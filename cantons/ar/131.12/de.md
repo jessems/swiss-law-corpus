@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "131.12"
 title: "Gesetz über die politischen Rechte"
 lang: "de"
-version: "2011-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/131.12/versions/589/show_as_json"
+version: "2014-12-12"
+source: "https://ar.clex.ch/api/de/texts_of_law/131.12/versions/966/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2342"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz<br>über die politischen Rechte
 
-vom 24.04.1988 (Stand 01.01.2011)
+vom 24.04.1988 (Stand 12.12.2014)
 
 Die Landsgemeinde des Kantons Appenzell A.Rh.,
 
@@ -324,7 +324,7 @@ beschliesst:
 
 <sup>1</sup> Wer für ein Amt vorgeschlagen wird, eine Wahl aber nicht annehmen will, hat die Wahlablehnung vor Ende der Wahl bekanntzugeben; andernfalls ist das Amt mindestens während einer Amtsdauer zu versehen.
 
-<sup>2</sup> Der Rücktritt aus kantonalen Behörden ist spätestens bis Ende November, der Rücktritt aus dem Kantonsrat und aus kommunalen Behörden ist spätestens bis Ende Januar schriftlich zu erklären.
+<sup>2</sup> Der Rücktritt aus kantonalen Behörden ist spätestens bis Ende September, der Rücktritt aus dem Kantonsrat und aus kommunalen Behörden ist spätestens bis Ende November schriftlich zu erklären. \*
 
 <sup>3</sup> Zurücktretende bleiben bis zum Amtsantritt der Neugewählten im Amt.
 
@@ -344,12 +344,12 @@ beschliesst:
 
 ###### Art. 46 \* Verteilung der Kantonsratssitze auf die Gemeinden
 
-<sup>1</sup> Die 65 Kantonsratssitze werden wie folgt auf die Gemeinden verteilt:
+<sup>1</sup> Die 65 Sitze des Kantonsrates werden nach folgendem Verfahren auf die Gemeinden verteilt: \*
 
-- 1. Jede Gemeinde erhält vorab einen Sitz.
-- 2. Die restlichen 45 Sitze werden wie folgt verteilt:
-  -  Die Zahl der Kantonseinwohner wird durch 45 geteilt (= Verhältniszahl). Anschliessend wird die Einwohnerzahl jeder Gemeinde durch die Verhältniszahl geteilt. Jeder Gemeinde werden soviele zusätzliche Sitze zugewiesen, als die Verhältniszahl in ihrer Einwohnerzahl enthalten ist.
-  -  Die verbleibenden Sitze werden der Reihe nach auf jene Gemeinden verteilt, die nach der Teilung ihrer Einwohnerzahl durch die Verhältniszahl die grössten Restzahlen aufweisen.
+- a. \* Die Einwohnerzahl jeder Gemeinde wird durch einen Verteilschlüssel geteilt. Ist das Teilungsergebnis kleiner als eins, wird es zu eins aufgerundet. Ist es grösser als eins, wird es zur nächstgelegenen ganzen Zahl gerundet. Das Ergebnis ist die Sitzzahl der betreffenden Gemeinde.
+- b. \* Der Regierungsrat bestimmt den Verteilschlüssel so, dass gemäss lit. a insgesamt 65 Kantonsratssitze vergeben werden. Er veröffentlicht den Verteilschlüssel und die Sitzverteilung im Amtsblatt.
+- c. \* Kommt es zu gleichwertigen Rundungsmöglichkeiten, so entscheidet der Regierungsrat durch Los.
+- 1.–2. \* …
 
 <sup>2</sup> Für die Verteilung der Kantonsratssitze auf die Gemeinden ist das amtlich veröffentlichte Ergebnis der letzten eidgenössischen Zählung der Wohnbevölkerung massgebend.
 
@@ -572,7 +572,7 @@ beschliesst:
 
 ###### Art. 65<sup>bis</sup> \* Verwaltungsgerichtsbeschwerde
 
-<sup>1</sup> Beschwerdeentscheide des Regierungsrates können innert 30 Tagen mit Beschwerde an das Verwaltungsgericht weitergezogen werden.
+<sup>1</sup> Beschwerdeentscheide des Regierungsrates können innert 30 Tagen mit Beschwerde an das Obergericht weitergezogen werden.
 
 <sup>2</sup> Die Verwaltungsgerichtsbeschwerde ist ferner zulässig gegen Entscheide des Regierungsrates über das Zustandekommen einer Volksinitiative oder eines Referendums.
 
@@ -666,6 +666,13 @@ Lf. Nr. / Abl. 861
 | 12.05.2003 | 01.01.2004 | Art. 61<sup>novies</sup> | eingefügt | 841 / 2003, S. 578 |
 | 13.09.2010 | 01.01.2011 | Art. 30<sup>bis</sup> Abs. 1 | geändert | 1173 / 2010, S. 1124 |
 | 13.09.2010 | 01.01.2011 | Art. 41<sup>bis</sup> Abs. 1, a) | geändert | 1173 / 2010, S. 1124 |
+| 22.09.2014 | 12.12.2014 | Art. 42<sup>bis</sup> Abs. 2 | geändert | 1274 / 2014, S. 1017 |
+| 22.09.2014 | 12.12.2014 | Art. 46 Abs. 1 | geändert | 1274 / 2014, S. 1017 |
+| 22.09.2014 | 12.12.2014 | Art. 46 Abs. 1, a. | eingefügt | 1274 / 2014, S. 1017 |
+| 22.09.2014 | 12.12.2014 | Art. 46 Abs. 1, b. | eingefügt | 1274 / 2014, S. 1017 |
+| 22.09.2014 | 12.12.2014 | Art. 46 Abs. 1, c. | eingefügt | 1274 / 2014, S. 1017 |
+| 22.09.2014 | 12.12.2014 | Art. 46 Abs. 1, 1. | aufgehoben | 1274 / 2014, S. 1017 |
+| 22.09.2014 | 12.12.2014 | Art. 46 Abs. 1, 2. | aufgehoben | 1274 / 2014, S. 1017 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -703,10 +710,17 @@ Lf. Nr. / Abl. 861
 | Art. 42<sup>bis</sup> | 28.04.1996 | 01.05.1996 | eingefügt | 588 / 1995, S. 889 |
 | Art. 42<sup>bis</sup> | 28.09.1997 | 28.09.1997 | totalrevidiert | 657 / 1997, S. 779 |
 | Art. 42<sup>bis</sup> | 27.09.1998 | 01.11.1998 | totalrevidiert | 696 / 1998, S. 677 |
+| Art. 42<sup>bis</sup> Abs. 2 | 22.09.2014 | 12.12.2014 | geändert | 1274 / 2014, S. 1017 |
 | Art. 43 | 28.04.1996 | 01.05.1996 | aufgehoben | 588 / 1995, S. 889 |
 | Art. 45 | 28.04.1996 | 01.05.1996 | totalrevidiert | 588 / 1995, S. 889 |
 | Art. 45 | 27.09.1998 | 01.11.1998 | totalrevidiert | 696 / 1998, S. 677 |
 | Art. 46 | 28.04.1996 | 01.05.1996 | totalrevidiert | 588 / 1995, S. 889 |
+| Art. 46 Abs. 1 | 22.09.2014 | 12.12.2014 | geändert | 1274 / 2014, S. 1017 |
+| Art. 46 Abs. 1, a. | 22.09.2014 | 12.12.2014 | eingefügt | 1274 / 2014, S. 1017 |
+| Art. 46 Abs. 1, b. | 22.09.2014 | 12.12.2014 | eingefügt | 1274 / 2014, S. 1017 |
+| Art. 46 Abs. 1, c. | 22.09.2014 | 12.12.2014 | eingefügt | 1274 / 2014, S. 1017 |
+| Art. 46 Abs. 1, 1. | 22.09.2014 | 12.12.2014 | aufgehoben | 1274 / 2014, S. 1017 |
+| Art. 46 Abs. 1, 2. | 22.09.2014 | 12.12.2014 | aufgehoben | 1274 / 2014, S. 1017 |
 | Art. 47 Abs. 1 | 12.05.2003 | 01.09.2003 | geändert | 841 / 2003, S. 578 |
 | Art. 47 Abs. 2 | 12.05.2003 | 01.09.2003 | aufgehoben | 841 / 2003, S. 578 |
 | Art. 47 Abs. 3 | 12.05.2003 | 01.09.2003 | aufgehoben | 841 / 2003, S. 578 |
