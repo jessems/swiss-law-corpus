@@ -4,8 +4,8 @@ sr: "946.231.143.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/61"
 title: "Ordonnance du 19 janvier 2011 instituant des mesures à l'encontre de la République islamique d'Iran"
 lang: "fr"
-version: "2014-12-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/61/20141206/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-61-20141206-fr-pdf-a.pdf"
+version: "2014-12-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/61/20141213/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-61-20141213-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ de la République islamique d’Iran
 
 946.231.143.6
 
-du 19 janvier 2011 (Etat le 6 décembre 2014)
+du 19 janvier 2011 (Etat le 13 décembre 2014)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -47,8 +47,8 @@ l’utilisation des fonds, à l’exception des actions administratives normales
 effectuées par des instituts financiers;
 
 c.2 transfert de fonds: toute opération effectuée par des moyens non électroniques, tels que le numéraire ou les chèques, ou par voie électronique, pour
-le compte d’un donneur d’ordre par l’intermédiaire d’un prestataire de services de paiement, en vue de mettre des fonds à la disposition d’un bénéficiaire, le donneur d’ordre et le bénéficiaire pouvant être ou non la même
-personne;
+le compte d’un donneur d’ordre par l’intermédiaire d’un prestataire de services de paiement, en vue de mettre des fonds à la disposition d’un bénéficiaire auprès d’un prestataire de services de paiement, le donneur d’ordre et le
+bénéficiaire pouvant être ou non la même personne;
 d.
 
 banque iranienne:
@@ -60,8 +60,8 @@ RO 2011 383
 1
 RS 946.231
 2
-Nouvelle teneur selon le ch. I de l’O du 29 janv. 2014, en vigueur du 30 janv. 2014 au
-12 août 2015 (RO 2014 433 2609 4695).
+Nouvelle teneur selon le ch. I de l’O du 4 juil. 2012, en vigueur depuis le 6 juil. 2012
+(RO 2012 3869).
 
 1
 
@@ -77,9 +77,7 @@ e.
 
 personne ou entité iranienne:
 1. l’Etat iranien ou toute autorité publique de cet Etat,
-2.3 toute personne physique résidant ou domiciliée en Iran, à l’exception
-des membres du personnel diplomatique de la Suisse et d’Etats tiers qui
-exercent une fonction officielle en Iran,
+2. toute personne physique résidant ou domiciliée en Iran,
 3. toute personne morale ou toute entité ayant son siège en Iran,
 4. toute personne morale ou toute entité à l’intérieur ou à l’extérieur de
 l’Iran, détenue ou contrôlée directement ou indirectement par une ou
@@ -119,35 +117,30 @@ destinés ou pourraient l’être, en totalité ou partie, aux activités de l�
 domaines de l’enrichissement de l’uranium, du retraitement de combustible nucléaire, de l’eau lourde ou du développement de vecteurs d’armes nucléaires.
 4 Les interdictions prévues aux al. 1 à 3 ne sont pas applicables:
 
-a.
-
-3
-
 2
+
+a.
 
 au transit de biens répondant au numéro de liste 0A001 et de l’uranium peu
 enrichi contenu dans des éléments combustibles destinés exclusivement à
 des réacteurs à eau légère dont la construction a débuté avant décembre
 2006;
 
-Nouvelle teneur selon le ch. I de l’O du 29 janv. 2014, en vigueur du 30 janv. 2014 au
-12 août 2015 (RO 2014 433 2609 4695).
-
-Mesures à l’encontre de la République islamique d’Iran. O
-
-946.231.143.6
-
 b.
 
 aux opérations prévues dans le cadre du programme de coopération technique de l’Agence internationale de l’énergie atomique (AIEA);
 
+Mesures à l’encontre de la République islamique d’Iran. O
+
 c.
 
+946.231.143.6
+
 aux biens destinés à être utilisés en Iran en raison d’obligations incombant à
-la Suisse au titre de la Convention du 13 janvier 1993 sur les armes chimiques (CAC)4.
+la Suisse au titre de la Convention du 13 janvier 1993 sur les armes chimiques (CAC)3.
 
 5 Dans le cadre de la procédure prévue à l’art. 16 de l’ordonnance du 25 juin 1997
-sur le contrôle des biens (OCB)5 et en conformité avec les décisions du Conseil de
+sur le contrôle des biens (OCB)4 et en conformité avec les décisions du Conseil de
 sécurité de l’ONU, ou du comité compétent en matière de sanctions, le Secrétariat
 d’Etat à l’économie (SECO) peut autoriser des dérogations aux interdictions prévues
 aux al. 1 à 3.
@@ -202,8 +195,10 @@ biens utilisés à des fins de répression interne
 
 sorte, y compris d’armes et de munitions, de véhicules et d’équipements militaires,
 de matériels paramilitaires, de même que de leurs accessoires et pièces de rechange,
+à des personnes ou des entités iraniennes ou à des fins d’utilisation en Iran sont
+interdits.
+3
 4
-5
 
 RS 0.515.08
 RS 946.202.1
@@ -214,8 +209,6 @@ RS 946.202.1
 
 Commerce extérieur
 
-à des personnes ou des entités iraniennes ou à des fins d’utilisation en Iran sont
-interdits.
 2 La vente, la livraison, l’exportation et le transit de biens cités à l’annexe 3 et susceptibles d’être utilisés à des fins de répression interne en Iran sont interdits.
 3 Les services de toute sorte, y compris les services financiers, les services de cour-
 
@@ -246,7 +239,7 @@ b.
 des armes de chasse et de sport, ainsi que leurs munitions, accessoires et
 pièces de rechange.
 
-Art. 5a6
+Art. 5a5
 
 Interdictions concernant les équipements, technologies et logiciels
 destinés à être utilisés pour la surveillance
@@ -265,7 +258,10 @@ disposition, la fabrication, l’entretien ou l’utilisation des biens visés �
 nications téléphoniques ou Internet au gouvernement iranien, à des organismes,
 entreprises et agences publics d’Iran, ou à des personnes ou entités agissant pour
 leur compte ou selon leurs instructions.
-6
+4 Le SECO peut, après avoir consulté les services compétents du DFAE, autoriser
+des dérogations aux interdictions prévues aux al. 1 et 2, dans la mesure où les biens
+
+5
 
 4
 
@@ -276,14 +272,11 @@ Mesures à l’encontre de la République islamique d’Iran. O
 
 946.231.143.6
 
-4 Le SECO peut, après avoir consulté les services compétents du DFAE, autoriser
-des dérogations aux interdictions prévues aux al. 1 et 2, dans la mesure où les biens
 et services concernés ne servent pas à la surveillance ou à l’interception de communications téléphoniques ou Internet.
-
 Art. 6
 
 Interdiction de livrer des biens utilisés dans l’industrie du pétrole et
-du gaz et l’industrie pétrochimique7
+du gaz et l’industrie pétrochimique6
 
 1 La vente, la livraison, l’exportation et le transit des biens, technologies et logiciels
 
@@ -304,36 +297,36 @@ visés à l’annexe 4, parties A et B, pour les contrats conclus avant le
 
 b.
 
-visés à l’annexe 4, partie C, pour les contrats conclus avant le 6 juillet 2012.8
+visés à l’annexe 4, partie C, pour les contrats conclus avant le 6 juillet 2012.7
 
-Art. 6a9
+Art. 6a8
 
-Déclaration obligatoire concernant le pétrole et les produits
-pétroliers10
+Déclaration obligatoire concernant le pétrole, les produits pétroliers
+et les produits pétrochimiques
 
 1 Doivent être déclarés sans délai au SECO:
 
 a.
 
-l’achat, la vente ou l’importation de pétrole ou de produits pétroliers cités à
-l’annexe 4a, si ceux-ci se trouvent en Iran, en sont originaires ou en ont été
+l’achat, la vente, l’importation ou le transport de pétrole ou de produits
+pétroliers cités à l’annexe 4a et de produits pétrochimiques cités à
+l’annexe 4b si ceux-ci se trouvent en Iran, en sont originaires ou en ont été
 exportés;
 
 b.
 
 la fourniture, directe ou indirecte, d’un financement, de services financiers
-ou d’un autre type d’aide financière, y compris de produits financiers dérivés, en relation avec les activités visées à la let. a.11
+ou d’un autre type d’aide financière, y compris de produits financiers dérivés, ainsi que de produits d’assurance et de réassurance, en relation avec les
+activités visées à la let. a.
 
 2 Les
 
 déclarations doivent contenir des indications détaillées sur les parties à
 l’opération, son objet et sa valeur.
 
+6
 7
 8
-9
-10
-11
 
 Nouvelle teneur selon le ch. I de l’O du 4 juil. 2012, en vigueur depuis le 6 juil. 2012
 (RO 2012 3869).
@@ -341,39 +334,34 @@ Nouvelle teneur selon le ch. I de l’O du 4 juil. 2012, en vigueur depuis le 6 
 (RO 2012 3869).
 Introduit par le ch. I de l’O du 4 juil. 2012, en vigueur depuis le 6 juil. 2012
 (RO 2012 3869).
-Nouvelle teneur selon le ch. I de l’O du 29 janv. 2014, en vigueur du 30 janv. 2014 au
-12 août 2015 (RO 2014 433 2609 4695).
-Nouvelle teneur selon le ch. I de l’O du 29 janv. 2014, en vigueur du 30 janv. 2014 au
-12 août 2015 (RO 2014 433 2609 4695).
 
 5
 
 946.231.143.6
-Art. 6b12
+Art. 6b9
 
 Commerce extérieur
 
-Interdictions concernant les diamants
+Interdictions concernant les métaux précieux et les diamants
 
 Il est interdit:
 a.
 
-de vendre, de fournir, de transférer ou d’exporter, directement ou indirectement, des diamants cités à l’annexe 4c au gouvernement iranien, à des organismes, entreprises et agences publics d’Iran et à toute personne ou entité
-agissant pour leur compte, selon leurs instructions, ou contrôlée par eux;
+de vendre, de fournir, de transférer ou d’exporter, directement ou indirectement, des métaux précieux et des diamants cités à l’annexe 4c au gouvernement iranien, à des organismes, entreprises et agences publics d’Iran et à
+toute personne ou entité agissant pour leur compte, selon leurs instructions,
+ou contrôlée par eux;
 
 b.
 
 d’acheter, d’importer ou de transporter, directement ou indirectement, des
-diamants cités à l’annexe 4c au gouvernement iranien, à des organismes,
-entreprises et agences publics d’Iran et à toute personne ou entité agissant
-pour leur compte, selon leurs instructions, ou contrôlée par eux;
+métaux précieux et des diamants cités à l’annexe 4c au gouvernement iranien, à des organismes, entreprises et agences publics d’Iran et à toute personne ou entité agissant pour leur compte, selon leurs instructions, ou contrôlée par eux;
 
 c.
 
 de fournir des services de courtage ou un financement pour les activités
 visées aux let. a et b.
 
-Art. 6c13
+Art. 6c10
 
 Déclaration obligatoire concernant les pièces et les billets
 
@@ -396,6 +384,20 @@ terme pour couvrir des opérations avec l’Iran.
 vivres, les prestations médicales et l’équipement médical, ainsi que les
 échanges commerciaux à des fins humanitaires ne sont pas concernés par les restrictions au soutien financier des échanges commerciaux citées aux al. 1 et 2.
 
+9
+10
+
+6
+
+Introduit par le ch. I de l’O du 4 juil. 2012, en vigueur depuis le 6 juil. 2012
+(RO 2012 3869).
+Introduit par le ch. I de l’O du 4 juil. 2012, en vigueur depuis le 6 juil. 2012
+(RO 2012 3869).
+
+Mesures à l’encontre de la République islamique d’Iran. O
+
+946.231.143.6
+
 Section 3
 
 Restrictions au financement et à la prise de participation
@@ -403,32 +405,13 @@ Restrictions au financement et à la prise de participation
 Art. 8
 
 Restrictions au financement dans le domaine du pétrole, du gaz et
-de la pétrochimie14
+de la pétrochimie11
 
 1 Il est interdit d’octroyer un prêt ou un crédit à des personnes ou entités iraniennes
 
 se livrant à l’exploration ou à la production de pétrole brut et de gaz naturel, au
-12
-
-13
-14
-
-6
-
-Introduit par le ch. I de l’O du 4 juil. 2012 (RO 2012 3869). Nouvelle teneur selon le
-ch. I de l’O du 29 janv. 2014, en vigueur du 30 janv. 2014 au 12 août 2015
-(RO 2014 433 2609 4695).
-Introduit par le ch. I de l’O du 4 juil. 2012, en vigueur depuis le 6 juil. 2012
-(RO 2012 3869).
-Nouvelle teneur selon le ch. I de l’O du 4 juil. 2012, en vigueur depuis le 6 juil. 2012
-(RO 2012 3869).
-
-Mesures à l’encontre de la République islamique d’Iran. O
-
-946.231.143.6
-
 raffinage de combustibles, à la liquéfaction du gaz naturel, ou à des activités dans le
-secteur pétrochimique.15
+secteur pétrochimique.12
 2 Il est interdit d’acquérir ou d’augmenter une participation dans toute personne ou
 
 toute entité iranienne exerçant des activités mentionnées à l’al. 1 et de créer une
@@ -456,7 +439,7 @@ aux contrats relatifs au pétrole et au gaz naturel conclus avant le 20 janvier
 b.
 
 aux contrats relatifs à l’industrie pétrochimique conclus avant le 6 juillet
-2012.16
+2012.13
 
 Art. 9
 
@@ -466,12 +449,10 @@ Interdiction de participation
 
 dans toute entreprise ou de créer une coentreprise avec une entreprise qui:
 
-15
-16
-17
-18
-
-19
+11
+12
+13
+14
 
 a.
 
@@ -485,30 +466,30 @@ c.
 
 développe ou fabrique les biens, technologies ou logiciels suivants:
 1. matières nucléaires citées à l’art. 1 de l’ordonnance du 10 décembre
-2004 sur l’énergie nucléaire17,
-2. biens, technologies ou logiciels cités à l’annexe 2, partie 1, OCB18,
-3. systèmes complets de fusées et de véhicules aériens sans pilote, y compris les sous-systèmes complets, ainsi que les biens, technologies ou
-logiciels susceptibles d’être utilisés avec les biens cités, et qui sont cités
-à l’annexe 2, partie 2, OCB, à l’annexe 3 OCB ou à l’annexe 1 de
-l’ordonnance du 25 février 1998 sur le matériel de guerre (OMG)19,
+2004 sur l’énergie nucléaire14,
+2. biens, technologies ou logiciels cités à l’annexe 2, partie 1, OCB15,
 
+Nouvelle teneur selon le ch. I de l’O du 4 juil. 2012, en vigueur depuis le 6 juil. 2012
+(RO 2012 3869).
 Nouvelle teneur selon le ch. I de l’O du 4 juil. 2012, en vigueur depuis le 6 juil. 2012
 (RO 2012 3869).
 Nouvelle teneur selon le ch. I de l’O du 4 juil. 2012, en vigueur depuis le 6 juil. 2012
 (RO 2012 3869).
 RS 732.11
-RS 946.202.1. L’annexe 2 peut être consultée sur le site du SECO à l’adresse:
-www.seco.admin.ch > Thèmes > Politique économique extérieure > Contrôles à
-l’exportation > Produits industriels > Bases légales/Liste des biens.
-RS 514.511
 
 7
 
 946.231.143.6
+3.
+
 4.
 
 Commerce extérieur
 
+systèmes complets de fusées et de véhicules aériens sans pilote, y compris les sous-systèmes complets, ainsi que les biens, technologies ou
+logiciels susceptibles d’être utilisés avec les biens cités, et qui sont cités
+à l’annexe 2, partie 2, OCB, à l’annexe 3 OCB ou à l’annexe 1 de
+l’ordonnance du 25 février 1998 sur le matériel de guerre (OMG)16,
 biens cités à l’annexe 2, partie 2, OCB avec numéros de liste portant les
 codes du régime de contrôle 101 à 299.
 
@@ -527,7 +508,7 @@ Gel des avoirs et des ressources économiques
 
 1 Les avoirs et les ressources économiques appartenant à ou sous contrôle des per-
 
-sonnes physiques, entreprises et entités citées aux annexes 5, 6 et 7 sont gelés.20
+sonnes physiques, entreprises et entités citées aux annexes 5, 6 et 7 sont gelés.17
 2 Il est interdit:
 
 a.
@@ -539,11 +520,20 @@ avoirs ou des ressources économiques;
 b.
 
 de fournir aux personnes physiques, entreprises et entités visées à l’al. 1 des
-services spécialisés de paiement utilisés pour échanger des données financières.21
+services spécialisés de paiement utilisés pour échanger des données financières.18
 
 3 Le SECO peut, exceptionnellement, autoriser des versements prélevés sur des
 
 comptes bloqués, des transferts de biens en capital gelés et le déblocage de ressources économiques gelées, afin:
+
+15
+
+16
+17
+18
+
+8
+
 a.
 
 d’éviter des cas de rigueur;
@@ -562,21 +552,12 @@ de permettre l’exercice des activités officielles de représentations diploma
 
 e.
 
-de sauvegarder des intérêts suisses.22
+de sauvegarder des intérêts suisses.19
 
-4 Le SECO autorise les dérogations visées à l’al. 3 après avoir consulté les services
-
-compétents du DFAE et du Département fédéral des finances (DFF) et, le cas
-échéant, en accord avec les résolutions pertinentes du Conseil de sécurité de l’ONU.
-
-20
-21
-22
-
-8
-
-Nouvelle teneur selon le ch. I de l’O du 4 juil. 2012, en vigueur depuis le 6 juil. 2012
-(RO 2012 3869).
+RS 946.202.1. L’annexe 2 peut être consultée sur le site du SECO à l’adresse:
+www.seco.admin.ch > Thèmes > Politique économique extérieure > Contrôles à
+l’exportation > Produits industriels > Bases légales/Liste des biens.
+RS 514.511
 Nouvelle teneur selon le ch. I de l’O du 4 juil. 2012, en vigueur depuis le 6 juil. 2012
 (RO 2012 3869).
 Nouvelle teneur selon le ch. I de l’O du 4 juil. 2012, en vigueur depuis le 6 juil. 2012
@@ -584,9 +565,13 @@ Nouvelle teneur selon le ch. I de l’O du 4 juil. 2012, en vigueur depuis le 6 
 
 Mesures à l’encontre de la République islamique d’Iran. O
 
-Art. 11
-
 946.231.143.6
+
+4 Le SECO autorise les dérogations visées à l’al. 3 après avoir consulté les services
+
+compétents du DFAE et du Département fédéral des finances (DFF) et, le cas
+échéant, en accord avec les résolutions pertinentes du Conseil de sécurité de l’ONU.
+Art. 11
 
 Obligation de déclarer les valeurs patrimoniales gelées
 
@@ -609,17 +594,17 @@ Art. 12
 Obligation de déclarer et régime de l’autorisation pour les transferts
 de fonds
 
-1 Les transferts de fonds supérieurs à 100 000 francs dont une personne ou une entité
+1 Les transferts de fonds supérieurs à 10 000 francs dont une personne ou une entité
 
 iranienne est le bénéficiaire ou le donneur d’ordre doivent être déclarés par écrit au
-SECO dans les cinq jours ouvrables suivant l’exécution ou la réception.23
-2 Avant d’exécuter ou de recevoir un transfert de fonds supérieur à 500 000 francs
+SECO dans les cinq jours ouvrables suivant l’exécution ou la réception.
+2 Avant d’exécuter ou de recevoir un transfert de fonds supérieur à 50 000 francs
 
 dont une personne ou une entité iranienne est le bénéficiaire ou le donneur d’ordre, il
 faut obtenir du SECO une autorisation en réponse à une demande écrite. Le SECO
 octroie l’autorisation si le transfert de fonds n’enfreint pas la présente ordonnance, la
-loi du 13 décembre 1996 sur le contrôle des biens (LCB)24 ou la loi fédérale du
-13 décembre 1996 sur le matériel de guerre (LFMG)25.26
+loi du 13 décembre 1996 sur le contrôle des biens (LCB)20 ou la loi fédérale du
+13 décembre 1996 sur le matériel de guerre (LFMG)21.
 3 Les al. 1 et 2 sont applicables même si le transfert de fonds est exécuté en plusieurs
 
 opérations connexes.
@@ -638,10 +623,20 @@ Relations bancaires interdites avec l’Iran
 
 1 Il est interdit aux banques:
 
-23
-24
-25
-26
+19
+20
+21
+
+Nouvelle teneur selon le ch. I de l’O du 4 juil. 2012, en vigueur depuis le 6 juil. 2012
+(RO 2012 3869).
+RS 946.202
+RS 514.51
+
+9
+
+946.231.143.6
+
+Commerce extérieur
 
 a.
 
@@ -650,19 +645,6 @@ d’ouvrir un compte auprès d’une banque iranienne;
 b.
 
 de nouer une nouvelle relation bancaire avec une banque iranienne;
-
-Nouvelle teneur selon le ch. I de l’O du 29 janv. 2014, en vigueur du 30 janv. 2014 au
-12 août 2015 (RO 2014 433 2609 4695).
-RS 946.202
-RS 514.51
-Nouvelle teneur selon le ch. I de l’O du 29 janv. 2014, en vigueur du 30 janv. 2014 au
-12 août 2015 (RO 2014 433 2609 4695).
-
-9
-
-946.231.143.6
-
-Commerce extérieur
 
 c.
 
@@ -694,7 +676,7 @@ des banques iraniennes
 Dans le cadre de leurs activités avec des banques et des bureaux de change iraniens,
 les banques se conforment aux obligations de diligence suivantes, afin d’éviter que
 leurs activités concourent à des activités nucléaires posant un risque de prolifération
-ou à la mise au point de vecteurs d’armes nucléaires:27
+ou à la mise au point de vecteurs d’armes nucléaires:22
 a.
 
 elles font constamment preuve de vigilance à l’égard de l’activité des
@@ -722,7 +704,7 @@ par l’Etat
 l’Etat émises après l’entrée en vigueur de la présente ordonnance, directement ou
 indirectement à:
 
-27
+22
 
 10
 
@@ -735,20 +717,20 @@ b.
 
 une banque iranienne;
 
+Nouvelle teneur selon le ch. I de l’O du 4 juil. 2012, en vigueur depuis le 6 juil. 2012
+(RO 2012 3869).
+
+Mesures à l’encontre de la République islamique d’Iran. O
+
+946.231.143.6
+
 c.
 
 une personne physique ou morale, ou à une entité agissant pour le compte ou
 selon les instructions d’une personne morale ou d’une entité visée à la let. a
 ou b;
 
-Nouvelle teneur selon le ch. I de l’O du 4 juil. 2012, en vigueur depuis le 6 juil. 2012
-(RO 2012 3869).
-
-Mesures à l’encontre de la République islamique d’Iran. O
-
 d.
-
-946.231.143.6
 
 une personne morale ou à une entité détenue par une personne ou une entité
 visée à la let. a, b, ou c.
@@ -768,7 +750,7 @@ Interdictions relatives aux produits d’assurance ou de réassurance
 1 Il est interdit de proposer des services de courtage relatifs à des contrats d’assu-
 
 rance ou de réassurance et de conclure, de prolonger ou de reconduire des contrats
-d’assurance ou de réassurance avec:28
+d’assurance ou de réassurance avec:23
 a.
 
 l’Iran ou son gouvernement, et ses organismes, entreprises et agences
@@ -787,7 +769,7 @@ ou b.
 2 L’al. 1, let. a et b, ne s’applique pas à la livraison de services d’assurance obliga-
 
 toire ou de responsabilité civile aux personnes et entités iraniennes établies en Suisse
-ou aux représentations diplomatiques ou consulaires iraniennes en Suisse.29
+ou aux représentations diplomatiques ou consulaires iraniennes en Suisse.24
 3 L’al. 1, let. c Interdiction de livrer des biens utilisés dans l’industrie du pétrole et
 
 du gaz et l’industrie pétrochimique, ne s’applique pas à la livraison de services
@@ -798,11 +780,11 @@ rance au propriétaire d’un navire, d’un aéronef ou d’un véhicule affré
 personne ou une entité visée à l’al. 1, let. a ou b.
 5 Les contrats d’assurance et de réassurance conclus avant le 20 janvier 2011 peu-
 
-vent être honorés.30
+vent être honorés.25
 
-28
-29
-30
+23
+24
+25
 
 Nouvelle teneur selon le ch. I de l’O du 4 juil. 2012, en vigueur depuis le 6 juil. 2012
 (RO 2012 3869).
@@ -873,10 +855,10 @@ Interdiction d’honorer certaines créances
 Il est interdit d’honorer les créances des personnes physiques, entreprises et entités
 suivantes lorsque ces créances se fondent sur un contrat ou une affaire dont
 l’exécution a été empêchée ou affectée directement ou indirectement par des mesures imposées par la présente ordonnance ou par l’ordonnance du 14 février 2007
-instituant des mesures à l’encontre de la République islamique d’Iran31:
+instituant des mesures à l’encontre de la République islamique d’Iran26:
 
-31
-32
+26
+27
 
 12
 
@@ -884,7 +866,7 @@ a.
 
 les personnes ou entités iraniennes;
 
-b.32
+b.27
 
 les personnes physiques, entreprises et entités citées aux annexes 5, 6 et 7;
 
@@ -926,27 +908,27 @@ Dispositions pénales
 
 1 Quiconque enfreint les dispositions des art. 2 à 6, 6b, 7 à 10, 12, al. 2, ou 13 à 19
 
-est puni conformément à l’art. 9 LEmb.33
-2 Quiconque enfreint les dispositions des art. 6a, 6c, 11 ou 12, al. 1, est puni conformément à l’art. 10 LEmb.34
+est puni conformément à l’art. 9 LEmb.28
+2 Quiconque enfreint les dispositions des art. 6a, 6c, 11 ou 12, al. 1, est puni conformément à l’art. 10 LEmb.29
 3 Le SECO poursuit et juge les infractions aux art. 9 et 10 LEmb; il peut ordonner
 
 des saisies ou des confiscations.
 
 Section 8
 
-Publication et entrée en vigueur35
+Publication et entrée en vigueur30
 
-Art. 21a36
+Art. 21a31
 
 Publication
 
 Le texte des annexes 5 à 7 n’est publié ni au Recueil officiel du droit fédéral (RO) ni
 au Recueil systématique du droit fédéral (RS).
 
-33
-34
-35
-36
+28
+29
+30
+31
 
 Nouvelle teneur selon le ch. I de l’O du 4 juil. 2012, en vigueur depuis le 6 juil. 2012
 (RO 2012 3869).
@@ -966,14 +948,14 @@ Commerce extérieur
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 14 février 2007 instituant des mesures à l’encontre de la République islamique d’Iran37 est abrogée.
+L’ordonnance du 14 février 2007 instituant des mesures à l’encontre de la République islamique d’Iran32 est abrogée.
 Art. 23
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 20 janvier 2011.
 
-37
+32
 
 14
 
@@ -983,7 +965,7 @@ La présente ordonnance entre en vigueur le 20 janvier 2011.
 
 Mesures à l’encontre de la République islamique d’Iran. O
 
-Annexe 138
+Annexe 133
 (art. 2, al. 1 et 2, et art. 3)
 
 Biens, technologies et logiciels visés par les interdictions prévues
@@ -991,14 +973,14 @@ aux art. 2 et 3
 A. Biens, technologies et logiciels
 1.
 
-Biens, technologies et logiciels cités à l’annexe 2 OCB39. Sont exclus les
+Biens, technologies et logiciels cités à l’annexe 2 OCB34. Sont exclus les
 biens, technologies et logiciels de la catégorie 5 portant les numéros de liste
 5A002, 5D002, 5E002.
 
 2.
 
 Matières nucléaires citées à l’art. 1 de l’ordonnance du 10 décembre 2004
-sur l’énergie nucléaire40.
+sur l’énergie nucléaire35.
 
 B. Autres biens
 N° de l’UE
@@ -1024,10 +1006,10 @@ dans la gamme de longueurs d’onde 500 nm–650 nm et
 ayant une âme d’un diamètre supérieur à 0,4 mm mais
 n’excédant pas 2 mm.
 
-38
-39
+33
+34
 
-40
+35
 
 Nouvelle teneur selon le ch. II al. 1 de l’O du 4 juil. 2012, en vigueur depuis le
 6 juil. 2012 (RO 2012 3869).
@@ -1135,8 +1117,8 @@ de substances radioactives (cellules chaudes).
 
 0B006
 
-0C001
 II.A0.013 «Uranium naturel» ou «uranium appauvri» ou thorium
+0C001
 sous la forme d’un métal, d’un alliage, d’un composé
 chimique ou d’un concentré et toute autre matière contenant une ou plusieurs des substances qui précèdent, autres
 que ceux visés sous 0C001.
@@ -1174,8 +1156,8 @@ a. ayant une résistance maximale à la traction égale
 ou supérieure à 460 MPa à 293 K (20 °C); ou
 b. ayant une résistance à la traction égale ou supérieure
 à 415 MPa à 298 K (25 °C).
-II.A1.008 Métaux magnétiques, de tous types et sous toutes
 1C003a
+II.A1.008 Métaux magnétiques, de tous types et sous toutes
 formes, présentant une perméabilité relative initiale égale
 ou supérieure à 120 000 et une épaisseur comprise
 entre 0,05 et 0,1 mm.
@@ -1550,8 +1532,8 @@ OCB
 
 Désignation
 
-2B350e
 II.A2.014 Contacteurs liquide-liquide (mélangeurs-décanteurs,
+2B350e
 colonnes d’échange pulsées et contacteurs centrifuges);
 et distributeurs de liquide, distributeurs de vapeur ou
 collecteurs de liquide conçus pour ces équipements, dans
@@ -1991,7 +1973,6 @@ Note: Les paramètres visés aux points I.a et I.b sont applicables dans chacune
 suivantes:
 1. vibration aléatoire d’entrée ayant une magnitude
 globale de 7,7 g (valeur efficace) dans la première
-demi-heure et une durée d’essai totale d’une heure
 33
 
 946.231.143.6
@@ -2002,6 +1983,7 @@ Commerce extérieur
 
 Désignation
 
+demi-heure et une durée d’essai totale d’une heure
 et demie par axe dans chacun des trois axes perpendiculaires, lorsque la vibration aléatoire répond aux
 conditions suivantes:
 a. une densité spectrale de puissance (DSP) constante de 0,04 g2/Hz sur un intervalle de fréquence
@@ -2030,6 +2012,7 @@ l’utilisation dans des opérations d’entretien de puits.
 A9. Aérospatiale et propulsion
 II.A9.001 Boulons explosifs.
 
+C. Autres technologies et logiciels
 34
 
 N° de référence
@@ -2040,10 +2023,13 @@ Mesures à l’encontre de la République islamique d’Iran. O
 
 946.231.143.6
 
-C. Autres technologies et logiciels
 N° de l’UE
 
 Désignation
+
+N° de référence
+dans l’annexe 2
+OCB
 
 II.B.001
 
@@ -2056,17 +2042,13 @@ II.B.002
 Technologies et logiciels requis pour la mise au point
 ou la production des articles énumérés à l’annexe 2.
 
-N° de référence
-dans l’annexe 2
-OCB
-
 35
 
 946.231.143.6
 
 Commerce extérieur
 
-Annexe 241
+Annexe 236
 (art. 4, al. 1)
 
 Biens, technologies et logiciels soumis au régime de l’autorisation
@@ -2097,7 +2079,18 @@ III.A0.017 Détecteurs de fuites d’hélium.
 0A001
 0B001c
 
-41
+A1. Matériaux, produits chimiques, «micro-organismes» et «toxines»
+III.A1.003 Joints annulaires d’un diamètre intérieur inférieur ou égal
+à 400 mm, constitués de l’un des matériaux suivants:
+a. copolymères de fluorure de vinylidène ayant une structure cristalline bêta de 75 % ou plus sans étirage;
+b. polyimides fluorés, contenant au moins 10 % en poids
+de fluor combiné;
+c. élastomères en phosphazène fluoré, contenant au moins
+30 % en poids de fluor combiné;
+d. polychlorotrifluoroéthylène (PCTFE), par exemple
+Kel-F ®;
+e. fluoroélastomères (p. ex. Viton ®, Tecnoflon ®);
+36
 
 36
 
@@ -2116,20 +2109,9 @@ OCB
 
 Désignation
 
-A1. Matériaux, produits chimiques, «micro-organismes» et «toxines»
-III.A1.003 Joints annulaires d’un diamètre intérieur inférieur ou égal
-à 400 mm, constitués de l’un des matériaux suivants:
-a. copolymères de fluorure de vinylidène ayant une structure cristalline bêta de 75 % ou plus sans étirage;
-b. polyimides fluorés, contenant au moins 10 % en poids
-de fluor combiné;
-c. élastomères en phosphazène fluoré, contenant au moins
-30 % en poids de fluor combiné;
-d. polychlorotrifluoroéthylène (PCTFE), par exemple
-Kel-F ®;
-e. fluoroélastomères (p. ex. Viton ®, Tecnoflon ®);
 f. polytétrafluoroéthylène (PTFE).
-1A004c
 III.A1.004 Equipement individuel pour détecter les rayonnements
+1A004c
 d’origine nucléaire, y compris les dosimètres personnels.
 Note: Ce numéro ne couvre pas les systèmes de détection
 nucléaire désignés sous 1A004c.
@@ -2163,21 +2145,7 @@ supérieure à 900 MPa, à 293 K (20 °C).
 
 Note: l’expression «alliages ‹ayant›» couvre les alliages
 avant ou après traitement thermique.
-37
-
-946.231.143.6
-
-de l’UE
-
-Commerce extérieur
-
-Désignation
-
 III.A1.024 Propergols et leurs composants chimiques, comme suit:
-
-N° de référence
-dans l’annexe 2
-OCB
 
 1C111
 
@@ -2191,7 +2159,21 @@ g) éther caprolactone à terminaison hydroxyle (HTCE).
 Note technique: Ce numéro vise la substance pure ainsi
 que tout mélange contenant au moins 50 % de l’un des
 produits chimiques mentionnés ci-dessus.
+37
+
+946.231.143.6
+
+de l’UE
+
+Commerce extérieur
+
+Désignation
+
 III.A1.025 ‹Substances lubrifiantes› contenant comme ingrédient
+
+N° de référence
+dans l’annexe 2
+OCB
 
 1C006
 
@@ -2323,8 +2305,8 @@ leurs composants spécialement conçus.
 
 2B001e1
 
-2B116
 III.A2.022 Appareil de surveillance des vibrations spécialement
+2B116
 conçu pour les rotors ou le matériel et les machines rotatifs, capable de mesurer n’importe quelle fréquence comprise entre 600 et 2000 Hz.
 III.A2.023 Pompes à vide à anneau liquide, ainsi que leurs composants spécialement conçus.
 
@@ -2540,8 +2522,8 @@ Annexe 3
 Biens susceptibles d’être utilisés à des fins de répression interne
 1
 
-Bombes et grenades autres que celles citées dans l’annexe 1 OMG42 et dans
-l’annexe 3 OCB43.
+Bombes et grenades autres que celles citées dans l’annexe 1 OMG37 et dans
+l’annexe 3 OCB38.
 
 2
 
@@ -2579,8 +2561,8 @@ f. 2,4,6-trinitrotoluène (TNT).
 Equipements de protection autres que ceux cités dans la rubrique ML 13 de
 l’annexe 3 de l’OCB ou ceux spécialement conçus pour le sport et la protection au travail, comme suit:
 
-42
-43
+37
+38
 
 RS 514.511
 RS 946.202.1. L’annexe 3 peut être consultée sur le site du SECO: www.seco.admin.ch >
@@ -2690,7 +2672,7 @@ l’utilisation des biens cités dans la présente liste.
 
 Commerce extérieur
 
-Annexe 3a44
+Annexe 3a39
 (art. 5a, al. 1)
 
 Equipements, technologies et logiciels destinés à être utilisés
@@ -2715,10 +2697,7 @@ Les «équipements, technologies et logiciels» visés à l’art. 5a sont les s
 
 A. Liste des équipements
 
-44
-45
-
-46
+39
 
 48
 
@@ -2746,35 +2725,46 @@ Equipements d’infection à distance.
 
 Equipements de reconnaissance et de traitement de la voix.
 
-–
-
-Equipements d’interception et de surveillance IMSI45, MSISDN46, IMEI47 et
-TMSI48.
-
-Introduite par le ch. II al. 3 de l’O du 4 juil. 2012, en vigueur depuis le 6 juil. 2012
-(RO 2012 3869).
-IMSI est le sigle de «International Mobile Subscriber Identity» (identité internationale
-d’abonné mobile). C’est le code d’identification unique de chaque appareil téléphonique
-mobile, qui est intégré dans la carte SIM et permet d’identifier celle-ci via les réseaux
-GSM et UMTS.
-MSISDN est le sigle de «Mobile Subscriber Integrated Services Digital Network Number» (numéro de réseau numérique à intégration de services de l’abonné mobile). C’est un
-numéro identifiant de façon unique un abonnement à un réseau mobile GSM ou UMTS.
-Pour simplifier, c’est le numéro de téléphone attribué à la carte SIM d’un téléphone mobile, qui identifie donc un abonné mobile aussi bien que l’IMSI, mais dont le but est de
-permettre l’acheminement des appels.
+Introduite par le ch. II al. 3 de l’O du 4 juil. 2012, en vigueur depuis le 6 juil. 2012 (RO
+2012 3869).
 
 Mesures à l’encontre de la République islamique d’Iran. O
+
+40
+
+41
+
+42
+
+43
+
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
 
 946.231.143.6
 
 –
 
-Equipements tactiques d’interception et de surveillance
-SMS49/GSM50/GPS51/GPRS52/UMTS53/CDMA54/PSTN55.
+Equipements d’interception et de surveillance IMSI40, MSISDN41, IMEI42 et
+TMSI43.
 
 –
 
-Equipements d’interception et de surveillance de données DHCP56/SMTP57
-et GTP58.
+Equipements tactiques d’interception et de surveillance
+SMS44/GSM45/GPS46/GPRS47/UMTS48/CDMA49/PSTN50.
+
+–
+
+Equipements d’interception et de surveillance de données DHCP51/SMTP52
+et GTP53.
 
 –
 
@@ -2796,24 +2786,14 @@ Equipements de violation de codes WEP et WPA.
 
 Equipements d’interception pour les protocoles VoIP propriétaires ou standard.
 
-B. Logiciels pour le développement, la production ou l’utilisation
-des équipements spécifiés au point A.
-
-47
-
-48
-
-49
-50
-51
-52
-53
-54
-55
-56
-57
-58
-
+IMSI est le sigle de «International Mobile Subscriber Identity» (identité internationale
+d’abonné mobile). C’est le code d’identification unique de chaque appareil téléphonique
+mobile, qui est intégré dans la carte SIM et permet d’identifier celle-ci via les réseaux
+GSM et UMTS.
+MSISDN est le sigle de «Mobile Subscriber Integrated Services Digital Network Number» (numéro de réseau numérique à intégration de services de l’abonné mobile). C’est un
+numéro identifiant de façon unique un abonnement à un réseau mobile GSM ou UMTS.
+Pour simplifier, c’est le numéro de téléphone attribué à la carte SIM d’un téléphone mobile, qui identifie donc un abonné mobile aussi bien que l’IMSI, mais dont le but est de
+permettre l’acheminement des appels.
 IMEI est le sigle de «International Mobile Equipment Identity» (identité internationale de
 l’équipement mobile). C’est un numéro, d’ordinaire unique, permettant d’identifier les
 téléphones mobiles GSM, WCDMA et IDEN, ainsi que certains téléphones satellitaires. Il
@@ -2846,6 +2826,8 @@ GTP est le sigle de «GPRS Tunneling Protocol» (protocole tunnel GPRS).
 
 Commerce extérieur
 
+B. Logiciels pour le développement, la production ou l’utilisation
+des équipements spécifiés au point A.
 C. Technologies pour le développement, la production ou l’utilisation
 l’utilisation des équipements spécifiés au point A.
 Les équipements, technologies et logiciels figurant dans ces catégories entrent dans
@@ -2857,7 +2839,7 @@ description générale des «systèmes d’interception et de surveillance des c
 Mesures à l’encontre de la République islamique d’Iran. O
 
 946.231.143.6
-Annexe 459
+Annexe 454
 (art. 6, al. 1 et 2)
 
 Biens, technologies et logiciels utilisés dans l’industrie du pétrole
@@ -2871,8 +2853,9 @@ Equipements, véhicules, navires et aéronefs d’étude géophysique spécialem
 2
 
 Capteurs spécialement conçus pour les opérations de fond de puits dans les
-puits de pétrole et de gaz, notamment les capteurs de mesure en cours de forage et les équipements associés spécialement conçus pour l’acquisition et le
-stockage de données provenant de ces capteurs.
+puits de pétrole et de gaz, notamment les capteurs de mesure en cours de
+forage et les équipements associés spécialement conçus pour l’acquisition et
+le stockage de données provenant de ces capteurs.
 
 3
 
@@ -2883,7 +2866,8 @@ d’autres hydrocarbures naturels.
 4
 
 Trépans, tiges de forage, masses-tiges, centreurs et autres équipements,
-spécialement conçus pour être utilisés dans et avec les équipements de forage de puits de pétrole et de gaz.
+spécialement conçus pour être utilisés dans et avec les équipements de
+forage de puits de pétrole et de gaz.
 
 5
 
@@ -2896,13 +2880,15 @@ a. Le «bloc obturateur de puits» est un dispositif installé en principe en
 surface (ou, en cas de forage sous-marin, au fond de la mer) destiné à
 empêcher l’écoulement accidentel de pétrole et/ou de gaz s’échappant
 du puits lors du forage.
-b. L’«arbre de Noël ou arbre de production» est un dispositif normalement
-utilisé pour réguler l’écoulement des fluides provenant du puits lorsqu’il est terminé et que la production de pétrole et/ou de gaz a commencé.FR 27.10.2010 Journal officiel de l’Union européenne L 281/47
+b. L’«arbre de Noël ou arbre de production» est un dispositif normalement utilisé pour réguler l’écoulement des fluides provenant du puits
+lorsqu’il est terminé et que la production de pétrole et/ou de gaz a
+commencé.FR 27.10.2010 Journal officiel de l’Union européenne L
+281/47
 c. Aux fins de la présente rubrique, les «spécifications API et ISO» concernées sont les spécifications 6A, 16A, 17D et 11IW de l’American
 Petroleum Institute et/ou les spécifications 10423 et 13533 de
-l’Organisation internationale de normalisation concernant les blocs ob-
+l’Organisation internationale de normalisation concernant les blocs
 
-59
+54
 
 Mise à jour par le ch. II al. 2 de l’O du 4 juil. 2012, en vigueur depuis le 6 juil. 2012
 (RO 2012 3869).
@@ -2913,7 +2899,7 @@ Mise à jour par le ch. II al. 2 de l’O du 4 juil. 2012, en vigueur depuis le 
 
 Commerce extérieur
 
-turateurs de puits, les têtes de puits et les arbres de Noël destinés à
+obturateurs de puits, les têtes de puits et les arbres de Noël destinés à
 équiper les puits de pétrole et/ou de gaz.
 6
 
@@ -2963,7 +2949,8 @@ et/ou formulés pour être utilisés dans les puits de pétrole et de gaz.
 Equipements spécialement conçus pour le prélèvement d’échantillons, les
 essais et l’analyse des propriétés effectués sur les roches, liquides, gaz et
 autres matériaux extraits d’un puits de pétrole et/ou de gaz, soit pendant soit
-après le forage, ou provenant des installations de premier traitement s’y rattachant.
+après le forage, ou provenant des installations de premier traitement s’y
+rattachant.
 
 3
 
@@ -2972,26 +2959,27 @@ d’informations concernant l’état physique et mécanique d’un puits de pé
 et/ou de gaz et pour la détermination des propriétés «in situ» de la formation
 rocheuse et de la couche pétrolifère.
 
-1.C Matériaux
-1
-
 52
-
-Boues de forage, additifs de boues de forage et leurs composants, spécialement formulés pour stabiliser les puits de pétrole et de gaz pendant le forage,
 
 Mesures à l’encontre de la République islamique d’Iran. O
 
 946.231.143.6
 
+1.C Matériaux
+1
+
+Boues de forage, additifs de boues de forage et leurs composants, spécialement formulés pour stabiliser les puits de pétrole et de gaz pendant le forage,
 pour récupérer les déblais de forage à la surface et pour lubrifier et refroidir
 les équipements de forage dans le puits.
+
 2
 
 Ciments et autres matériaux répondant aux «spécifications API et ISO» et
 destinés à être utilisés dans les puits de pétrole et de gaz.
 Note technique: Les «spécifications API et ISO» en question sont la spécification 10A de l’Institut américain du pétrole ou la spécification 10426 de
 l’Organisation internationale de normalisation concernant les ciments et
-autres matériaux spécialement formulés pour la cimentation des puits de pétrole et de gaz.
+autres matériaux spécialement formulés pour la cimentation des puits de
+pétrole et de gaz.
 
 3
 
@@ -3023,6 +3011,12 @@ telles installations.
 «Technologies» «nécessaires» au «développement», à la «production» et à
 «l’exploitation» des équipements visés aux points 1.A.01 à 1.A.11.
 
+53
+
+946.231.143.6
+
+Commerce extérieur
+
 B. Raffinage du pétrole brut et liquéfaction du gaz naturel
 2.A Equipements
 1
@@ -3035,19 +3029,18 @@ b. échangeurs de chaleur à serpentin spécialement conçus pour la liquéfacti
 
 Pompes cryogéniques pour le transport de matières à une température inférieure à –120 °C présentant une capacité de transport supérieure à 500 m3/h,
 ainsi que leurs composants spécialement conçus.
-53
 
-946.231.143.6
 3
 
-Commerce extérieur
-
 «Boîte froide» et équipements de «boîte froide» non compris au point 2.A1.
-Note technique: Les équipements de «boîte froide» désignent une construction spécialement conçue, qui est propre aux installations GNL et prend en
-charge la phase de liquéfaction. La «boîte froide» comprend des échangeurs
-de chaleur, des tuyauteries, divers instruments et des isolants thermiques. La
-température à l’intérieur de la «boîte froide» est d’environ –120 °C (conditions de condensation du gaz naturel). Elle a pour fonction d’assurer
-l’isolation thermique des équipements décrits plus haut.
+Note technique: Les équipements de «boîte froide» désignent une
+construction spécialement conçue, qui est propre aux installations GNL et
+prend en charge la phase de liquéfaction. La «boîte froide» comprend des
+échangeurs de chaleur, des tuyauteries, divers instruments et des isolants
+thermiques. La température à l’intérieur de la «boîte froide» est d’environ
+–120 °C (conditions de condensation du gaz naturel). Elle a pour
+fonction d’assurer l’isolation thermique des équipements décrits plus
+haut.
 
 4
 
@@ -3092,9 +3085,16 @@ Unités de raffinage pour l’isomérisation de coupes C5-C6, et unités de
 raffinage pour l’alkylation d’oléfines légers, destinées à améliorer l’indice
 d’octane des coupes d’hydrocarbures.
 
+54
+
+Mesures à l’encontre de la République islamique d’Iran. O
+
+946.231.143.6
+
 12
 
-Pompes spécialement conçues pour le transport de pétrole brut et de combustibles, d’une capacité égale ou supérieure à 50 m3/h, ainsi que leurs composants spécialement conçus.
+Pompes spécialement conçues pour le transport de pétrole brut et de combustibles, d’une capacité égale ou supérieure à 50 m3/h, ainsi que leurs
+composants spécialement conçus.
 
 13
 
@@ -3104,21 +3104,16 @@ a. aciers inoxydables contenant au minimum 23 % en poids de chrome;
 b. aciers inoxydables et alliages de nickel présentant un «indice PRE de
 résistance à la corrosion par piqûres» supérieur à 33.
 Note technique: L’indice PRE («Pitting Resistance Equivalent») de résistance à la corrosion par piqûres caractérise la résistance des aciers inoxydables et des alliages du nickel à la corrosion par piqûration ou à la corrosion caverneuse. La résistance à la corrosion des aciers inoxydables et des
-alliages de nickel est déterminée en premier lieu par leur composition, à sa-
-
-54
-
-Mesures à l’encontre de la République islamique d’Iran. O
-
-946.231.143.6
-
-voir: chrome, molybdène et azote. La formule mathématique de l’indice
+alliages de nickel est déterminée en premier lieu par leur composition, à
+savoir: chrome, molybdène et azote. La formule mathématique de l’indice
 PRE est la suivante: PRE = Cr + 3.3 % Mo + 30 % N
+
 14
 
 «Racleurs», ainsi que leurs composants spécialement conçus.
 Note technique: Le racleur est un appareil normalement utilisé pour nettoyer
-ou inspecter l’intérieur d’un pipeline (état de corrosion ou formation de fissures) et qui est propulsé par la pression du produit dans le pipeline.
+ou inspecter l’intérieur d’un pipeline (état de corrosion ou formation de
+fissures) et qui est propulsé par la pression du produit dans le pipeline.
 
 15
 
@@ -3135,7 +3130,8 @@ b. réservoirs à toit flottant.
 17
 
 Conduites sous-marines souples spécialement conçues pour le transport
-d’hydrocarbures et de fluides d’injection, d’eau ou de gaz, d’un diamètre supérieur à 50 mm.
+d’hydrocarbures et de fluides d’injection, d’eau ou de gaz, d’un diamètre
+supérieur à 50 mm.
 
 18
 
@@ -3163,6 +3159,11 @@ l’optimisation du processus de dessalage.
 1
 
 Diéthylèneglycol (CAS: 111-46-6), triéthylèneglycol (CAS: 112-27-6).
+55
+
+946.231.143.6
+
+Commerce extérieur
 
 2
 
@@ -3177,24 +3178,16 @@ craquage catalytique sur lit fluide ou pour la purification et/ou la déshydrata
 
 Catalyseurs de craquage et de conversion d’hydrocarbures, comme suit:
 a. métal unique (groupe du platine) sur support de type alumine ou zéolithe, spécialement conçu pour le procédé de reformage catalytique;
-b. espèce métallique mixte (platine combiné à d’autres métaux nobles) sur
-support de type alumine ou zéolithe, spécialement conçue pour le procédé de reformage catalytique; FR L 281/50 Journal officiel de l’Union
-européenne 27.10.2010
-
-55
-
-946.231.143.6
-c.
-d.
+b. espèce métallique mixte (platine combiné à d’autres métaux nobles)
+sur support de type alumine ou zéolithe, spécialement conçue pour le
+procédé de reformage catalytique; FR L 281/50 Journal officiel de
+l’Union européenne 27.10.2010
+c. catalyseurs au cobalt ou au nickel dopé au molybdène sur support de
+type alumine ou zéolithe, spécialement conçus pour le procédé de désulfuration catalytique;
+d. catalyseurs au palladium, au nickel, au chrome et au tungstène sur
+support de type alumine ou zéolithe, spécialement conçus pour le procédé d’hydrocraquage catalytique.
 
 5
-
-Commerce extérieur
-
-catalyseurs au cobalt ou au nickel dopé au molybdène sur support de
-type alumine ou zéolithe, spécialement conçus pour le procédé de désulfuration catalytique;
-catalyseurs au palladium, au nickel, au chrome et au tungstène sur support de type alumine ou zéolithe, spécialement conçus pour le procédé
-d’hydrocraquage catalytique.
 
 Additifs pour essence spécialement formulés pour accroître l’indice d’octane
 de l’essence.
@@ -3241,6 +3234,13 @@ Technologie de stockage du pétrole brut et des combustibles.
 
 «Technologies» «nécessaires» au «développement», à la «production» et à
 «l’exploitation» d’une raffinerie comme par exemple:
+
+56
+
+Mesures à l’encontre de la République islamique d’Iran. O
+
+946.231.143.6
+
 6.1 Technologie de conversion des oléfines légers en essence;
 6.2 Technologies de reformage catalytique et d’isomérisation;
 6.3 Technologies de craquage catalytique et thermique.
@@ -3249,30 +3249,18 @@ C. Industrie pétrochimique
 3.A Equipements
 1
 
-56
-
 Réacteurs:
-a) spécialement conçus pour la production de phosgène (CAS 506-77-4),
-et leurs composants spécialement conçus;
-
-Mesures à l’encontre de la République islamique d’Iran. O
-
-b)
-c)
-d)
-e)
-
-946.231.143.6
-
-de phosgénation spécialement conçus pour la production de HDI, TDI
-et MDI, et leurs composants spécialement conçus, à l’exception des réacteurs secondaires;
-spécialement conçus pour la polymérisation de l’éthylène et du propylène à basse pression (maximum de 40 bars), et leurs composants spécialement conçus;
-spécialement conçus pour le craquage thermique de l’EDC (dichlorure
+a) spécialement conçus pour la production de phosgène (CAS 506-77-4), et
+leurs composants spécialement conçus;
+b) de phosgénation spécialement conçus pour la production de HDI, TDI et
+MDI, et leurs composants spécialement conçus, à l’exception des réacteurs secondaires;
+c) spécialement conçus pour la polymérisation de l’éthylène et du propylène
+à basse pression (maximum de 40 bars), et leurs composants spécialement
+conçus;
+d) spécialement conçus pour le craquage thermique de l’EDC (dichlorure
 d’éthylène), et leurs composants spécialement conçus, à l’exception des
 réacteurs secondaires;
-spécialement conçus pour la chloration et l’oxychloration lors de la
-production de chlorure de vinyle, et leurs composants spécialement
-conçus,
+e) spécialement conçus pour la chloration et l’oxychloration lors de la production de chlorure de vinyle, et leurs composants spécialement conçus,
 à l’exception des réacteurs secondaires.
 
 2
@@ -3283,8 +3271,8 @@ matériaux résistants à l’acide acétique concentré à chaud, et leurs comp
 3
 
 Installations destinées à la séparation d’acide chlorhydrique par électrolyse,
-et leurs composants spécialement conçus, et les logiciels appropriés créés à
-cet effet.
+et leurs composants spécialement conçus, et les logiciels appropriés créés
+à cet effet.
 
 4
 
@@ -3294,25 +3282,32 @@ spécialement conçus.
 5
 
 Robinets à tournant sphérique, conique ou cylindrique en céramique, d’un
-diamètre nominal de 10 mm ou plus, et leurs composants spécialement conçus.
+diamètre nominal de 10 mm ou plus, et leurs composants spécialement
+conçus.
 
 6
 
 Compresseur centrifuge et/ou alternatif ayant une puissance installée supérieure à 2 MW et respectant la norme API610.
 
+57
+
+946.231.143.6
+
+Commerce extérieur
+
 3.B Equipements d’essai et d’inspection
 3.C Matériaux
 1
 
-Catalyseurs intervenant dans les processus de production du trinitrotoluène
-et du nitrate d’ammonium et dans d’autres processus chimiques et pétrochimiques utilisés dans la fabrication des explosifs, et les logiciels appropriés
+Catalyseurs intervenant dans les processus de production du trinitrotoluène et
+du nitrate d’ammonium et dans d’autres processus chimiques et pétrochimiques utilisés dans la fabrication des explosifs, et les logiciels appropriés
 créés à cet effet.
 
 2
 
-Catalyseurs utilisés dans la production de monomères tels que l’éthylène et
-le propylène (unités de vapocraquage et/ou unités de transformation du gaz
-en produits pétrochimiques [GTP]), et les logiciels appropriés créés à cet effet.
+Catalyseurs utilisés dans la production de monomères tels que l’éthylène et le
+propylène (unités de vapocraquage et/ou unités de transformation du gaz en
+produits pétrochimiques [GTP]), et les logiciels appropriés créés à cet effet.
 
 3.D Logiciels
 1
@@ -3324,12 +3319,6 @@ l’utilisation des équipements visés au point 3.A.
 
 Logiciels spécialement conçus pour l’utilisation dans les usines de méthanol
 
-57
-
-946.231.143.6
-
-Commerce extérieur
-
 3.E Technologies
 1
 
@@ -3340,8 +3329,8 @@ du gaz en produits pétrochimiques (GTP).
 2
 
 Technologies «nécessaires» au développement, à la production ou à
-l’«utilisation» des équipements conçus pour produire de l’ammoniaque et
-des usines de méthanol.
+l’«utilisation» des équipements conçus pour produire de l’ammoniaque et des
+usines de méthanol.
 
 3
 
@@ -3357,7 +3346,7 @@ technique» ou de l’«assistance technique».
 Mesures à l’encontre de la République islamique d’Iran. O
 
 946.231.143.6
-Annexe 4a60
+Annexe 4a55
 (art. 6a, al. 1)
 
 Pétrole et produits pétroliers
@@ -3399,10 +3388,10 @@ Mélanges bitumineux à base d’asphalte ou de bitume naturels,
 de bitume de pétrole, de goudron minéral ou de brai de goudron
 minéral (mastics bitumineux, cut-backs, p. ex.)
 
-60
+55
 
-Introduite par le ch. II al. 3 de l’O du 4 juil. 2012, en vigueur depuis le 6 juil. 2012
-(RO 2012 3869).
+Introduite par le ch. II al. 3 de l’O du 4 juil. 2012, en vigueur depuis le 6 juil. 2012 (RO
+2012 3869).
 
 59
 
@@ -3410,24 +3399,251 @@ Introduite par le ch. II al. 3 de l’O du 4 juil. 2012, en vigueur depuis le 6 
 
 Commerce extérieur
 
-Annexe 4b61
+Annexe 4b56
+(art. 6a, al. 1)
 
-61
+Produits prétrochimiques
+N° du tarif
+
+Désignation
+
+2812.1094
+
+Phosgène (chlorure de carbonyle)
+
+2814
+
+Ammoniac anhydre ou en solution aqueuse (ammoniaque)
+
+3102.30
+
+Nitrate d’ammonium, même en solution aqueuse
+
+2901.2100
+
+Ethylène
+
+2901.2200
+
+Propène (propylène)
+
+2902.2000
+
+Benzène
+
+2902.3000
+
+Toluène
+
+2902.4100
+
+o-xylène
+
+2902.4200
+
+m-xylène
+
+2902.4300
+
+p-xylène
+
+2902.4400
+
+Mélange d’isomères de xylène
+
+2902.5000
+
+Styrène
+
+2902.6000
+
+Ethylbenzène
+
+2902.7000
+
+Cumène
+
+2903.1100
+
+Chlorométhane (chlorure de méthyle) et chloroéthane (chlorure
+d’éthyle)
+
+2903.2900
+
+Autres dérivés chlorés non saturés des hydrocarbures acycliques
+
+2903.8100
+
+1,2,3,4,5,6-hexachlorocyclohexane (HCH [ISO]), y compris lindane
+(ISO, DCI)
+
+2903.8200
+
+Aldrine (ISO), chlordane (ISO) et heptachlore (ISO)
+
+2903.8990
+
+Autres dérivés halogénés des hydrocarbures
+
+2903.9100
+
+Chlorobenzène, o-dichlorobenzène et p-dichlorobenzène
+
+2903.9200
+
+Hexachlorobenzène (ISO) et DDT (ISO) (clofénotane [DCI],
+1,1,1-trichloro-2,2- bis[p-chlorophényl]éthane)
+
+2903.9990
+
+Autres dérivés halogénés des hydrocarbures aromatiques
+
+56
 
 60
 
-Introduite par le ch. II al. 3 de l’O du 4 juil. 2012 (RO 2012 3869). Abrogée par le
-ch. II al. 1 de l’O du 29 janvier 2014, avec effet du 30 janv. 2014 au 12 août 2015
-(RO 2014 433 2609 4695).
+Introduite par le ch. II al. 3 de l’O du 4 juil. 2012, en vigueur depuis le 6 juil. 2012
+(RO 2012 3869).
 
 Mesures à l’encontre de la République islamique d’Iran. O
 
 946.231.143.6
-Annexe 4c62
-(art. 6b)
+
+N° du tarif
+
+Désignation
+
+2909
+
+Ethers, éthers-alcools, éthers-phénols, éthers-alcools-phénols, peroxydes d’alcools, peroxydes d’éthers, peroxydes de cétones (de constitution chimique définie ou non), et leurs dérivés halogénés, sulfonés,
+nitrés ou nitrosés
+
+2909.41
+
+2,2’-oxydiéthanol (diéthylène-glycol)
+
+2909.43
+
+Ethers monobutyliques de l’éthylène-glycol ou du diéthylène-glycol
+
+2909.44
+
+Autres éthers monoalkyliques de l’éthylène-glycol ou du diéthylèneglycol
+
+2909.49
+
+Autres éthers, éthers-alcools, éthers-phénols, éthers-alcools-phénols,
+peroxydes d’alcools, peroxydes d’éthers, peroxydes de cétones (de
+constitution chimique définie ou non), et leurs dérivés halogénés,
+sulfonés, nitrés ou nitrosés
+
+2905.1100
+
+Méthanol (alcool méthylique)
+
+2905.1200
+
+Propane-1-ol (alcool propylique) et propan-2-ol (alcool isopropylique)
+
+2905.1300
+
+Butane-1-ol (alcool n-butylique)
+
+2905.3100
+
+Ethylène-glycol (éthanediol)
+
+2907.11 à
+2907.19
+
+Phénols
+
+2910.1000
+
+Oxiranne (oxyde d’éthylène)
+
+2910.2000
+
+Méthyloxirane (oxyde de propylène)
+
+2914.1100
+
+Acétone
+
+2917.1400
+
+Anhydride maléique (MA)
+
+2917.3500
+
+Anydride phtalique (PA)
+
+2917.3600
+
+Acide téréphtalique et ses sels
+
+2917.3700
+
+Téréphtalate de diméthyle (DMT)
+
+2926.1000
+
+Acrylonitrile
+
+ex 2929.10 Diisocyanate de méthylènediphényle (MDI)
+ex 2929.10 Diisocyanate d’hexaméthylène (HDI)
+ex 2929.10 Diisocyanate de toluène (TDI)
+3901
+
+Polymères de l’éthylène, sous formes primaires
+
+2707.10
+
+Benzols (benzènes)
+Tous les codes
+
+2707.20
+
+Toluols (toluènes)
+Tous les codes
+
+2707.30
+
+Xylols (xylènes)
+Tous les codes
+61
+
+946.231.143.6
+
+N° du tarif
+
+Désignation
+
+2707.40
+
+Naphtalène
+Tous les codes
+
+2707.9980
+
+Phénols
+
+2711.1400
+
+Ethylène, propylène, butylène et butadiène
+
+62
+
+Commerce extérieur
+
+Mesures à l’encontre de la République islamique d’Iran. O
+
+946.231.143.6
+Annexe 4c57
+(art. 6b, al. 1)
 
 Métaux précieux et diamants
-No du tarif
+N° du tarif
 
 Désignation
 
@@ -3435,28 +3651,58 @@ Désignation
 
 Diamants, même travaillés, mais non montés ni sertis
 
-62
+7106
 
-Introduite par le ch. II al. 3 de l’O du 4 juil. 2012 (RO 2012 3869). Nouvelle teneur selon
-le ch. II al. 2 de l’O du 29 janv. 2014, en vigueur du 30 janv. 2014 au 12 août 2015
-(RO 2014 433 2609 4695).
+Argent (y compris l’argent doré ou vermeil et l’argent platiné),
+sous formes brutes ou mi-ouvrées, ou en poudre
 
-61
+7108
+
+Or (y compris l’or platiné), sous formes brutes ou mi-ouvrées,
+ou en poudre
+
+7109
+
+Plaqué ou doublé d’or sur métaux communs ou sur argent,
+sous formes brutes ou mi-ouvrées
+
+7110
+
+Platine, sous formes brutes ou mi-ouvrées, ou en poudre
+
+7111
+
+Plaqué ou doublé de platine sur métaux communs, sur argent
+ou sur or, sous formes brutes ou mi-ouvrées
+
+7112
+
+Déchets et débris de métaux précieux ou de plaqué ou doublé de
+métaux précieux; autres déchets et débris contenant des métaux
+précieux ou des composés de métaux précieux du type de ceux
+utilisés principalement pour la récupération des métaux précieux
+
+57
+
+Introduite par le ch. II al. 3 de l’O du 4 juil. 2012, en vigueur depuis le 6 juil. 2012
+(RO 2012 3869).
+
+63
 
 946.231.143.6
 
 Commerce extérieur
 
-Annexe 563
+Annexe 558
 (art. 10, al. 1, 18, al. 1 et 2, et 19, let. b)
 
 Personnes physiques visées par les sanctions financières et par
 l’interdiction d’entrée et de transit, et entreprises et entités visées
 par les sanctions financières
 
-63
+58
 
-62
+64
 
 Non publiée au RO (voir RO 2013 255 955). Le texte de l’annexe peut être commandé au
 SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur
@@ -3466,33 +3712,33 @@ Mesures à l’encontre de la République islamique d’Iran. O
 
 946.231.143.6
 
-Annexe 664
+Annexe 659
 (art. 10, al. 1, 18, al. 1 et 3, et 19, let. b)
 
 Personnes physiques visées par les sanctions financières et par
 l’interdiction d’entrée et de transit, et entreprises et entités visées
 par les sanctions financières
 
-64
+59
 
 Non publiée au RO (voir RO 2013 255 955 2155 3285 5499, 2014 3055, 2014 3365).
 Le texte de l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36,
 3003 Berne ou consulté sur www.seco.admin.ch > Thèmes > Politique économique extérieure > Sanctions/Embargos.
 
-63
+65
 
 946.231.143.6
 
 Commerce extérieur
 
-Annexe 765
+Annexe 760
 (art. 10, al. 1, et art. 19, let. b)
 
 Personnes physiques visées par les sanctions financières
 
-65
+60
 
-64
+66
 
 Non publiée au RO (voir RO 2013 255). Le texte de l’annexe peut être commandé au
 SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur
