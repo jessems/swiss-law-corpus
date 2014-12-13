@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "740.13"
 title: "Verbundtarif des Zürcher Verkehrsverbunds (Auszug)"
 lang: "de"
-version: "2013-12-15"
-source: "https://www.lexfind.ch/tolv/120192/de"
+version: "2014-12-14"
+source: "https://www.lexfind.ch/tolv/120196/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21755"
 format: "pdf"
 ---
@@ -70,7 +70,7 @@ Ziff. 4.821 vorweisen kann.
 Reisende ohne gültigen Fahrausweis bezahlen
 den vollen Zuschlag.
 
-1. 1. 14 - 83
+1. 1. 15 - 87
 
 1
 
@@ -158,7 +158,7 @@ Die im ZVV ausgegebene Fahrpreispauschale
 gilt während 1 Stunde in allen ZVV-Zonen
 als gültiger Fahrausweis. Es sind keine Ermässigungen oder Vergünstigungen anrechenbar.
 
-1. 1. 14 - 83
+1. 1. 15 - 87
 
 740.13
 
@@ -178,11 +178,11 @@ Fr. 10.–
 4.83
 4.830
 4.831
-4.832
+4.8327
 4.833
 4.834
 4.835
-4.836
+4.8368
 4.837
 
 Verbundtarif des Zürcher Verkehrsverbunds
@@ -215,10 +215,10 @@ beschäftigte Person
 
 Fr. 100.–
 Fr. 200.–
+Fr. 40.–
 Fr. 50.–
 Fr. 50.–
 Fr. 50.–
-Fr. 200.–
 Fr. 25.–
 
 Hinweise:
@@ -239,9 +239,8 @@ Verbundtarif des Zürcher Verkehrsverbunds
 
 740.13
 
-Der vollständige Verbundtarif 2011 des Zürcher Verkehrsverbunds
-ist publiziert im Amtsblatt 2010, 2802. Er kann eingesehen und bezogen werden beim Zürcher Verkehrsverbund, Hofwiesenstrasse 370,
-8090 Zürich, oder unter www.zvv.ch.
+Der vollständige Verbundtarif des Zürcher Verkehrsverbunds kann
+eingesehen und bezogen werden beim Zürcher Verkehrsverbund, Hofwiesenstrasse 370, 8090 Zürich, oder unter www.zvv.ch.
 
 1
 
@@ -255,8 +254,11 @@ seit 1. Juni 2011.
 Kraft seit 15. Dezember 2013.
 6 Fassung gemäss B vom 2. Dezember 2013 (OS 68, 526; ABl 2013-12-13). In
 Kraft seit 15. Dezember 2013.
+7 Anpassung an den nationalen Tarif. In Kraft seit 1. März 2014.
+8 Fassung gemäss B vom 20. Juni 2014 (OS 69, 389; ABl 2014-07-18). In Kraft
+seit 14. Dezember 2014.
 2
 
-1. 1. 14 - 83
+1. 1. 15 - 87
 
 5
