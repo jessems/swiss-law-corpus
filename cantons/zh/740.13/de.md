@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "740.13"
 title: "Verbundtarif des Zürcher Verkehrsverbunds (Auszug)"
 lang: "de"
-version: "2013-12-15"
-source: "https://zh.odat.ch/cc/740.13-083.html"
+version: "2014-12-14"
+source: "https://zh.odat.ch/cc/740.13-087.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21755"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -60,11 +60,11 @@ Als Fahrgast «mit teilgültigem Fahrausweis» gilt, wer einen auf dem gesamten 
 | 4.83 | Zusatzgebühren zu Ziff. 4.82 |  |
 | 4.830 | Missbrauch sowie Angabe falscher Personalien und Adressen, Flucht | Fr. 100.– |
 | 4.831 | Vorweisen eines gefälschten Fahrausweises | Fr. 200.– |
-| 4.832 | Mahnung | Fr. 50.– |
+| 4.832<sup>[^7]</sup> | Mahnung | Fr. 40.– |
 | 4.833 | Erstellen einer Strafanzeige | Fr. 50.– |
 | 4.834 | offen |  |
 | 4.835 | Betreibung | Fr. 50.– |
-| 4.836 | Löschen des Betreibungsregistereintrags auf Antrag des Fahrgastes | Fr. 200.– |
+| 4.836<sup>[^8]</sup> | Löschen des Betreibungsregistereintrags auf Antrag des Fahrgastes | Fr. 50.– |
 | 4.837 | Zeittarif: je angebrochene ¼ Stunde und beschäftigte Person | Fr. 25.– |
 
 # Hinweise:
@@ -77,7 +77,7 @@ Als Fahrgast «mit teilgültigem Fahrausweis» gilt, wer einen auf dem gesamten 
 
 <sup>4</sup> Missbräuchlich verwendete Fahrausweise werden eingezogen.
 
-<sup>5</sup> Bei Vorfällen gemäss Ziff. 4.831 wird eine strafrechtliche Verfolgung eingeleitet. Gefälschte Fahrausweise werden eingezogen. Der vollständige Verbundtarif 2011 des Zürcher Verkehrsverbunds ist publiziert im Amtsblatt 2010, 2802 . Er kann eingesehen und bezogen werden beim Zürcher Verkehrsverbund, Hofwiesenstrasse 370, 8090 Zürich, oder unter www.zvv.ch.
+<sup>5</sup> Bei Vorfällen gemäss Ziff. 4.831 wird eine strafrechtliche Verfolgung eingeleitet. Gefälschte Fahrausweise werden eingezogen. Der vollständige Verbundtarif des Zürcher Verkehrsverbunds kann eingesehen und bezogen werden beim Zürcher Verkehrsverbund, Hofwiesenstrasse 370, 8090 Zürich, oder unter www.zvv.ch.
 
 [^1]: OS 65, 981. Inkrafttreten: 12. Dezember 2010.
 [^2]: Vom Regierungsrat genehmigt am 24. März 2010.
@@ -85,3 +85,5 @@ Als Fahrgast «mit teilgültigem Fahrausweis» gilt, wer einen auf dem gesamten 
 [^4]: Fassung gemäss B vom 2. Dezember 2013 (OS 68, 526; ABl 2013-12-13). In Kraft seit 15. Dezember 2013.
 [^5]: Eingefügt durch B vom 12. Mai 2011 (OS 66, 401; ABl 2011, 1516). In Kraft seit 1. Juni 2011.
 [^6]: Eingefügt durch B vom 2. Dezember 2013 (OS 68, 526; ABl 2013-12-13). In Kraft seit 15. Dezember 2013.
+[^7]: Anpassung an den nationalen Tarif. In Kraft seit 1. März 2014.
+[^8]: Fassung gemäss B vom 20. Juni 2014 (OS 69, 389; ABl 2014-07-18). In Kraft seit 14. Dezember 2014.
