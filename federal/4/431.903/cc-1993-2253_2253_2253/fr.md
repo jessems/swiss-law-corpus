@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/2253_2253_2253"
 title: "Ordonnance du 30 juin 1993 sur le Registre des entreprises et des établissements (OREE)"
 short: "OREE"
 lang: "fr"
-version: "2014-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2253_2253_2253/20140701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2253_2253_2253-20140701-fr-pdf-a.pdf"
+version: "2014-12-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2253_2253_2253/20141215/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2253_2253_2253-20141215-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le Registre des entreprises et des établissements
 431.903
 
 (OREE1)
-du 30 juin 1993 (Etat le 1er juillet 2014)
+du 30 juin 1993 (Etat le 15 décembre 2014)
 
 Le Conseil fédéral suisse,
 vu l’art. 10, al. 3, de la loi fédérale du 9 octobre 1992 sur la statistique fédérale
@@ -55,7 +55,9 @@ c.
 
 les autres services publics qui exécutent des tâches d’intérêt public.
 
-d.4 l’office statistique de la Commission européenne (Eurostat) pour la statistique des groupes d’entreprises multinationaux et de leurs unités.
+d.4
+
+l’office statistique de la Commission européenne (Eurostat) pour la statistique des groupes d’entreprises multinationaux et de leurs unités.
 
 RO 1993 2253
 1
@@ -359,7 +361,8 @@ k.26 les banques de données privées des entreprises;
 l.27 le registre des entreprises soumises à la taxe sur la valeur ajoutée de
 l’Administration fédérale des contributions (AFC);
 m.28 la banque de données STOLIS de l’AFC;
-n.29 la banque de données AGIS de l’Office fédéral de l’agriculture (OFAG);
+n.29 le Système d’information pour les données sur les exploitations, les structures et les contributions (AGIS) de l’Office fédéral de l’agriculture
+(OFAG);
 o.30 le registre IDE de l’OFS.
 Art. 5
 
@@ -403,8 +406,8 @@ Introduite par le ch. I de l’O du 13 juin 2000, en vigueur depuis le 1er août
 (RO 2000 1735).
 Introduite par le ch. I de l’O du 13 juin 2000, en vigueur depuis le 1er août 2000
 (RO 2000 1735).
-Introduite par le ch. I de l’O du 23 juin 2004, en vigueur depuis le 1er août 2004
-(RO 2004 3373).
+Introduite par le ch. I de l’O du 23 juin 2004 (RO 2004 3373). Nouvelle teneur selon le
+ch. I de l’O du 29 oct. 2014, en vigueur depuis le 15 déc. 2014 (RO 2014 3677).
 Introduite par le ch. 5 de l’annexe à l’O du 26 janv. 2011 sur le numéro d’identification
 des entreprises, en vigueur depuis le 1er avr. 2011 (RO 2011 533).
 Nouvelle expression selon le ch. I de l’O du 18 août 2010, en vigueur depuis le
@@ -488,13 +491,11 @@ statistiques et abrogeant le R (CEE) no 2186/93 du Conseil, teneur selon JO L 61
 5.3.2008, p. 6.
 R (CE) no 192/2009 de la Commission du 11 mars 2009 portant mise en œuvre du R (CE)
 no 177/2008 du Parlement européen et du Conseil établissant un cadre commun pour le
-développement de répertoires d’entreprises utilisés à des fins statistiques, en ce qui
-concerne l’échange de données confidentielles entre la Commission (Eurostat) et les Etats
+développement de répertoires d’entreprises utilisés à des fins statistiques, en ce qui concerne l’échange de données confidentielles entre la Commission (Eurostat) et les Etats
 membres, teneur selon JO L 67 du 12.3.2009, p. 14.
 R (UE) no 1097/2010 de la Commission du 26 nov. 2010 portant mise en œuvre du R CE)
 no 177/2008 du Parlement européen et du Conseil établissant un cadre commun pour le
-développement de répertoires d’entreprises utilisés à des fins statistiques, en ce qui
-concerne l’échange de données confidentielles entre la Commission (Eurostat) et les
+développement de répertoires d’entreprises utilisés à des fins statistiques, en ce qui concerne l’échange de données confidentielles entre la Commission (Eurostat) et les
 Banques centrales, teneur selon JO L 312 du 27.11.2010, p. 1.
 
 Registre des entreprises et des établissements. O
@@ -827,11 +828,12 @@ Registre des entreprises et des établissements. O
 431.903
 
 zbis.82 l’Office fédéral de la communication (OFCOM);
-zter.83 l’ARE.
+zter.83 l’ARE;
+zquater.84 la Commission fédérale de la poste (PostCom).
 3 Les modalités d’accès et le droit de traiter les données sont réglés en détail dans
 
 l’annexe.
-Art. 1284
+Art. 1285
 
 Publication des données
 
@@ -847,7 +849,7 @@ Emoluments
 services cantonaux ou communaux de statistique, ainsi qu’à d’autres services exécutant des tâches de la Confédération, est gratuite.
 3 Le calcul des émoluments se fonde sur les dispositions de l’ordonnance du 30 juin
 1993 sur les émoluments pour les prestations de services statistiques des unités
-administratives fédérales85.
+administratives fédérales86.
 
 Section 4
 
@@ -860,20 +862,23 @@ Droits des personnes concernées
 1 Les droits des personnes concernées, en particulier le droit d’accès aux données, de
 
 rectification et de destruction de celles-ci, sont réglés par les dispositions de la loi
-fédérale du 19 juin 1992 sur la protection des données86.
+fédérale du 19 juin 1992 sur la protection des données87.
 2 Les données inexactes doivent être rectifiées.
 
 82
 83
 84
 85
-
 86
+
+87
 
 Introduite par le ch. I de l’O du 19 août 2009 (RO 2009 4145). Nouvelle teneur selon le
 ch. I de l’O du 4 avr. 2012, en vigueur depuis le 1er mai 2012 (RO 2012 1779).
 Introduite par le ch. I de l’O du 18 août 2010 (RO 2010 3945). Nouvelle teneur selon le
 ch. I de l’O du 4 avr. 2012, en vigueur depuis le 1er mai 2012 (RO 2012 1779).
+Introduite par le ch. I de l’O du 29 oct. 2014, en vigueur depuis le 15 déc. 2014
+(RO 2014 3677).
 Nouvelle teneur selon le ch. I de l’O du 13 juin 2000, en vigueur depuis le 1er août 2000
 (RO 2000 1735).
 [RO 1993 2243, 1995 153 annexe 1 ch. 3, 2000 667 1555 art. 18. RO 2003 2197 art. 23].
@@ -885,15 +890,15 @@ RS 235.1
 11
 
 431.903
-Art. 1587
+Art. 1588
 
 Statistique
 
 Sécurité des données
 
 La sécurité des données est régie par l’ordonnance du 14 juin 1993 relative à la loi
-fédérale sur la protection des données88 et l’ordonnance du 26 septembre 2003 sur
-l’informatique dans l’administration fédérale89.
+fédérale sur la protection des données89 et l’ordonnance du 26 septembre 2003 sur
+l’informatique dans l’administration fédérale90.
 Art. 16
 
 Dispositions pénales
@@ -909,18 +914,18 @@ Art. 17
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 12 décembre 1988 sur la tenue d’un registre des entreprises et établissements90 est abrogée.
+L’ordonnance du 12 décembre 1988 sur la tenue d’un registre des entreprises et établissements91 est abrogée.
 Art. 18
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er août 1993.
 
-87
 88
 89
-
 90
+
+91
 
 12
 
@@ -932,77 +937,122 @@ RS 235.11
 l’administration fédérale (RS 172.010.58).
 [RO 1988 2187, 1990 521]
 
+431.903
+
 Registre des entreprises et des établissements. O
 
-431.903
-Annexe91
+Annexe92
 (art. 5, 9 et 10)
 
 Contenu du REE et accès au registre
 Abréviations et explication des codes
 Par ordre alphabétique:
 AFC
+
 Administration fédérale des contributions
+
 AFD
+
 Administration fédérale des douanes
+
 AI
+
 Offices cantonaux de l’assurance-invalidité
+
 ARE
+
 Office fédéral du développement territorial
+
 BFEG
+
 Bureau fédéral de l’égalité entre femmes et hommes
+
 BNS
+
 Banque nationale suisse
+
 CC
+
 Chimistes Cantonaux
+
 CCC
+
 Caisses cantonales de compensation
+
 CCh
+
 Caisses de chômage (reconnues)
+
 CCP
+
 Caisses de compensation professionnelles
+
 CFST
+
 Commission fédérale de coordination pour la sécurité au travail
+
 CNA
+
 Caisse nationale suisse d’assurance en cas d’accidents
+
 IVI
+
 Institut de virologie et d’immunologie
+
 OCA
+
 Offices cantonaux de l’agriculture
+
 OCET
+
 Offices cantonaux de l’économie et du travail
+
 OCS
+
 Offices cantonaux et communaux de statistique
+
 ODM
+
 Office fédéral des migrations
+
 OET
+
 Offices communaux et régionaux de l’économie et du travail
+
 OFAC
+
 Office fédéral de l’aviation civile
+
 OFAE
-Office fédéral pour l’approvisionnement économique du pays,
-Secrétariat domaine alimentation
+
+Office fédéral pour l’approvisionnement économique du pays
+
 OFAG
+
 Office fédéral de l’agriculture
+
 OFAS
+
 Office fédéral des assurances sociales
+
 OFCOM
+
 Office fédéral de la communication
+
 OFEV
+
 Office fédéral de l’environnement
+
 OFEN
+
 Office fédéral de l’énergie
-OFS
-Office fédéral de la statistique
-OFSP
-Office fédéral de la santé publique
-OSAV
-Office fédéral de la sécurité alimentaire et des affaires vétérinaires
-91
+
+92
 
 Nouvelle teneur selon le ch. II de l’O du 4 avr. 2012 (RO 2012 1779). Mise à jour selon le
 ch. II 1 de l’annexe 3 à l’O du 6 juin 2014 concernant les systèmes d’information du
-service vétérinaire public, en vigueur depuis le 1er juil. 2014 (RO 2014 1691).
+service vétérinaire public (RO 2014 1691) et par le ch. II de l’O du 29 oct. 2014, en
+vigueur depuis le 15 déc. 2014 (RO 2014 3677).
 
 13
 
@@ -1010,69 +1060,135 @@ service vétérinaire public, en vigueur depuis le 1er juil. 2014 (RO 2014 1691)
 
 Statistique
 
+OFS
+
+Office fédéral de la statistique
+
+OFSP
+
+Office fédéral de la santé publique
+
+OSAV
+
+Office fédéral de la sécurité alimentaire et des affaires vétérinaires
+
 OVC
-RCCC
-RFA
-SECO
-SEFRI
-SPE
-UFAL
 
 Offices vétérinaires cantonaux
+
+PostCom
+
+Commission fédérale de la poste
+
+RCCC
+
 Registres de la Confédération, des cantons et des communes
+
+RFA
+
 Régie fédérale des alcools
+
+SECO
+
 Secrétariat d’Etat à l’économie
+
+SEFRI
+
 Secrétariat d’Etat à la formation, à la recherche et à l’innovation
+
+SPE
+
 Services de protection de l’environnement des cantons
+
+UFAL
+
 Unité fédérale pour la filière alimentaire
 
 1
+
+Système d’information pour les données sur les exploitations,
+les structures et les contributions de l’OFAG
+
 2
 
-SIPA Système d’information de la politique agricole (OFAG)
-Système ASAN, système d’information pour les données
+Système ASAN, système d’information pour
 d’exécution du service vétérinaire public (OSAV)
-Système PLASTA Placement et statistique du marché du travail
-(SECO)
-SYMIC Système d’information central sur la migration Registre
-central des étrangers (ODM)
-–
-Système MOLIS (AFC), INSIEME
-Système STOLIS (AFC), INSIEME
-SIPAC Systèmes de paiement des caisses de chômage (SECO)
-Registres cantonaux et communaux
-Registres CCC et CCP
-Registre IDE
-EuroGroup Register (EGR)
 
 3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-X
-F
-–
-A
-B
-C
-D
 
-14
+Système PLASTA Placement et statistique du marché du travail
+(SECO)
+
+4
+
+SYMIC Système d’information central sur la migration Registre
+central des étrangers (ODM)
+
+5
+
+–
+
+6
+
+Système MOLIS (AFC)
+
+7
+
+Système STOLIS (AFC)
+
+les
+
+données
+
+8
+
+SIPAC Systèmes de paiement des caisses de chômage (SECO)
+
+9
+
+Registres cantonaux et communaux
+
+10
+
+Registres CCC et CCP
+
+11
+
+Registre IDE
+
+12
+
+EuroGroup Register (EGR)
+
+X
 
 Donnée obligatoire
+
+F
+
 Donnée facultative
+
+–
+
 Aucune donnée
+
+A
+
 Accès en ligne, lecture et annonce de mutation autorisées
+
+B
+
 Accès en ligne, lecture et saisie de mutation
+
+C
+
 Accès avec une clé commune (numéro d’identification)
-Accès durable sous une autre forme (listes, copies et supports
-électroniques)
+
+D
+
+Accès durable sous une autre forme (listes, copies et supports électroniques)
+
+14
 
 431.903
 
@@ -1167,8 +1283,8 @@ SECO
 
 AFC, AFD, AI, CCh, CFST, IVI,
 ODM, OCET, OET, OFAC,
-OFCOM, OFEN, OFFT, RFA,
-RCCC
+OFCOM, OFEN, PostCom, RFA,
+RCCC, SEFRI
 
 OFAS,
 CCC,
@@ -1182,7 +1298,7 @@ BNS
 
 BFEG CC, OFAG,
 OFAE, OCA,
-OVC, OFSP,
+OVC, OFSP
 OSAV, SPE,
 UFAL
 
@@ -1393,8 +1509,8 @@ SECO
 
 AFC, AFD, AI, CCh, CFST, IVI,
 ODM, OCET, OET, OFAC,
-OFCOM, OFEN, OFFT, RFA,
-RCCC
+OFCOM, OFEN, PostCom, RFA,
+RCCC, SEFRI
 
 OFAS,
 CCC,
@@ -1408,7 +1524,7 @@ BNS
 
 BFEG CC, OFAG,
 OFAE, OCA,
-OVC, OFSP,
+OVC, OFSP
 OSAV, SPE,
 UFAL
 
@@ -1617,8 +1733,8 @@ SECO
 
 AFC, AFD, AI, CCh, CFST, IVI,
 ODM, OCET, OET, OFAC,
-OFCOM, OFEN, OFFT, RFA,
-RCCC
+OFCOM, OFEN, PostCom, RFA,
+RCCC, SEFRI
 
 A,C,D A,C,D
 
@@ -1654,7 +1770,7 @@ A,C,D
 
 BFEG CC, OFAG,
 OFAE, OCA,
-OVC, OFSP,
+OVC, OFSP
 OSAV, SPE,
 UFAL
 
@@ -1751,8 +1867,8 @@ SECO
 
 AFC, AFD, AI, CCh, CFST, IVI,
 ODM, OCET, OET, OFAC,
-OFCOM, OFEN, OFFT, RFA,
-RCCC
+OFCOM, OFEN, PostCom, RFA,
+RCCC, SEFRI
 
 OFAS,
 CCC,
@@ -1768,6 +1884,6 @@ BNS
 
 BFEG CC, OFAG,
 OFAE, OCA,
-OVC, OFSP,
+OVC, OFSP
 OSAV, SPE,
 UFAL
