@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/81"
 title: "Ordinanza del 26 gennaio 2011 sul numero d'identificazione delle imprese (OIDI)"
 short: "OIDI"
 lang: "it"
-version: "2011-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/81/20110401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-81-20110401-it-pdf-a.pdf"
+version: "2014-12-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/81/20141215/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-81-20141215-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul numero d’identificazione delle imprese
 431.031
 
 (OIDI)
-del 26 gennaio 2011 (Stato 1° aprile 2011)
+del 26 gennaio 2011 (Stato 15 dicembre 2014)
 
 Il Consiglio federale svizzero,
 vista la legge federale del 18 giugno 20101 sul numero d’identificazione
@@ -30,6 +30,7 @@ Precisazione della definizione di unità IDI
 (art. 3 cpv. 1 lett. c n. 3, 5 e 6 LIDI)
 
 1 Sono unità IDI ai sensi dell’articolo 3 capoverso 1 lettera c numero 3 LIDI soltanto
+
 le persone fisiche iscritte presso almeno un servizio IDI.
 2 Non sono unità IDI ai sensi dell’articolo 3 capoverso 1 lettera c numero 5 LIDI i
 
@@ -72,24 +73,19 @@ RS 916.401
 
 Statistica
 
-b.
-
-registri settoriali: registri cantonali dell’agricoltura, raccolte di dati degli
+b.4 registri settoriali: registri cantonali dell’agricoltura, raccolte di dati degli
 uffici cantonali di veterinaria, raccolte di dati dei chimici o dei laboratori
-cantonali, registro dell’Ufficio federale dell’agricoltura, registro delle professioni mediche, registri cantonali degli avvocati, albi cantonali dei notai;
-
+cantonali, registro dell’Ufficio federale dell’agricoltura, registro delle professioni mediche, registro delle professioni sanitarie (NAREG), registri cantonali degli avvocati, albi cantonali dei notai;
 c.
 
 registri delle casse di compensazione AVS, registri fiscali cantonali, registro
 IVA;
 
-d.
-
-altri registri: registro delle imprese e degli stabilimenti dell’UST, raccolte di
+d.5 altri registri: registro delle imprese e degli stabilimenti dell’UST, raccolte di
 dati dell’Amministrazione federale delle dogane concernenti le imprese
-attive in ambito di esportazione o importazione, sistema d’informazione centrale sulla migrazione, registri dell’Istituto nazionale svizzero di assicurazione contro gli infortuni e degli assicuratori di cui all’articolo 68 della legge
-federale del 20 marzo 19814 sull’assicurazione contro gli infortuni.
-
+attive in ambito di esportazione o importazione, sistema d’informazione centrale sulla migrazione (SIMIC), registri dell’Istituto nazionale svizzero di
+assicurazione contro gli infortuni (Suva) e degli assicuratori di cui all’articolo 68 della legge federale del 20 marzo 19816 sull’assicurazione contro gli
+infortuni, il registro delle imprese del Principato del Liechtenstein.
 2 Gli altri servizi IDI hanno la facoltà di notificare unità IDI. La loro notifica è presa
 
 in considerazione unicamente se non sussiste alcuna notifica precedente da parte di
@@ -124,8 +120,18 @@ Struttura dell’IDI
 L’IDI è composto da:
 
 4
+5
+6
 
 2
+
+Nuovo testo giusta il n. I dell’O del 29 ott. 2014, in vigore dal 15 dic. 2014
+(RU 2014 3675).
+Nuovo testo giusta il n. I dell’O del 29 ott. 2014, in vigore dal 15 dic. 2014
+(RU 2014 3675).
+RS 832.20
+
+Numero d’identificazione delle imprese. O
 
 a.
 
@@ -138,10 +144,6 @@ un numero a otto cifre attribuito casualmente;
 c.
 
 una cifra di controllo.
-
-RS 832.20
-
-Numero d’identificazione delle imprese. O
 
 Art. 6
 
@@ -209,6 +211,12 @@ tiva.
 
 complemento IDI da parte delle unità IDI è facoltativa.
 
+3
+
+431.031
+
+Statistica
+
 Sezione 3: Registro IDI
 Art. 9
 
@@ -221,12 +229,8 @@ del registro IDI
 a.
 
 data di nascita, se necessaria per l’identificazione univoca;
-3
 
-431.031
 b.
-
-Statistica
 
 attività economica secondo la nomenclatura generale delle attività economiche (NOGA);
 
@@ -234,13 +238,12 @@ c.
 
 categoria di unità IDI;
 
-d.
-
-i seguenti numeri d’identificazione:
+d.7 i seguenti numeri d’identificazione:
 1. Authorised Economic Operator (AEO),
 2. Data Universal Numbering System (numero D-U-N-S),
-3. Global Location Number (GLN);
-
+3. Global Location Number (GLN),
+4. Numero d’impresa secondo il registro delle imprese del Principato del
+Liechtenstein;
 e.
 
 recapito dell’unità IDI se diverso dall’indirizzo della sede;
@@ -276,6 +279,10 @@ servizi IDI che hanno notificato dati sull’unità IDI;
 m. IDI determinante in caso di soppressione di un doppione.
 2 Nel registro IDI sono iscritte le seguenti caratteristiche del sistema:
 
+7
+
+4
+
 a.
 
 data dell’iscrizione nel registro IDI;
@@ -304,6 +311,13 @@ g.
 
 blocco dell’accesso ai dati IDI;
 
+Nuovo testo giusta il n. I dell’O del 29 ott. 2014, in vigore dal 15 dic. 2014
+(RU 2014 3675).
+
+Numero d’identificazione delle imprese. O
+
+431.031
+
 h.
 
 se del caso, indicazione del fatto che l’unità IDI è un servizio IDI;
@@ -326,12 +340,6 @@ Gestione e costi
 3 I servizi IDI si assumono i costi dell’adattamento alle interfacce standard del
 
 registro IDI.
-
-4
-
-Numero d’identificazione delle imprese. O
-
-431.031
 
 Sezione 4: Numero amministrativo
 Art. 11
@@ -380,7 +388,13 @@ gestione del registro.
 3 I servizi IDI indicano all’UST almeno il nome, la ditta o la designazione, nonché
 
 l’indirizzo dell’unità amministrativa.
+
+5
+
+431.031
 Art. 13
+
+Statistica
 
 Conversione di un’unità amministrativa in un’unità IDI
 (art. 4 cpv. 1 LIDI)
@@ -404,13 +418,7 @@ Trattamento dei dati delle unità amministrative nel registro IDI
 
 L’UST iscrive, modifica o cancella dati delle unità amministrative unicamente su
 richiesta dei servizi IDI che gestiscono tali unità nei loro registri.
-
-5
-
-431.031
 Art. 16
-
-Statistica
 
 Consultazione dei dati delle unità amministrative nel registro IDI
 (art. 10 cpv. 3 LIDI)
@@ -442,7 +450,14 @@ propri dati al registro di commercio cantonale competente.
 4 Le unità amministrative possono chiedere informazioni sui propri dati e doman-
 
 darne la rettifica al servizio IDI che gestisce i loro dati nel suo registro.
+
+6
+
+Numero d’identificazione delle imprese. O
+
 Art. 18
+
+431.031
 
 Diritto di consultazione delle unità IDI
 
@@ -455,7 +470,12 @@ Art. 19
 
 Diritto di consultazione dei servizi IDI
 
-I servizi IDI possono consultare le caratteristiche di base e le caratteristiche addizionali di tutte le unità IDI.
+1 I servizi IDI possono consultare le caratteristiche di base e le caratteristiche addi-
+
+zionali di tutte le unità IDI.
+2 Il servizio IDI del Principato del Liechtenstein può accedere esclusivamente ai dati
+
+delle unità IDI del proprio territorio.8
 Art. 20
 
 Comunicazione dell’IDI in caso di interrogazioni collettive
@@ -474,16 +494,10 @@ questi ultimi gestiscono già le unità IDI nelle proprie raccolte di dati.
 4 In caso di interrogazioni collettive di IDI da parte di privati sono comunicati uni-
 
 camente gli IDI accessibili pubblicamente.
-6
-
-Numero d’identificazione delle imprese. O
-
-431.031
-
 5 Per le interrogazioni collettive da parte di privati sono riscossi emolumenti. Questi
 
 ultimi sono stabiliti conformemente all’articolo 1 lettera h dell’ordinanza del
-25 giugno 20035 sugli emolumenti e le indennità per le prestazioni di servizi statistici delle unità amministrative della Confederazione.
+25 giugno 20039 sugli emolumenti e le indennità per le prestazioni di servizi statistici delle unità amministrative della Confederazione.
 Art. 21
 
 Protezione dei dati
@@ -501,12 +515,25 @@ tate.
 4 La trasmissione dei dati avviene secondo le disposizioni tecniche e organizzative
 
 della Confederazione.
+
+8
+9
+
+Introdotto dal n. I dell’O del 29 ott. 2014, in vigore dal 15 dic. 2014 (RU 2014 3675).
+RS 431.09
+
+7
+
+431.031
 Art. 22
+
+Statistica
 
 Conservazione dei dati delle unità IDI e amministrative cancellate
 (art. 12 LIDI)
 
 1 I dati delle unità IDI e delle unità amministrative contrassegnate come cancellate
+
 possono essere conservati al massimo per 30 anni dalla cancellazione. Durante tale
 periodo i servizi IDI possono continuare a consultarli.
 2 L’UST offre all’Archivio federale, per archiviazione, i dati destinati alla distruzione e in seguito li distrugge.
@@ -525,9 +552,6 @@ Disposizioni transitorie relative all’introduzione dell’IDI
 1 I servizi IDI competenti devono introdurre l’IDI entro il 31 dicembre 2013 per i
 
 seguenti registri:
-
-5
-
 a.
 
 registri cantonali di commercio;
@@ -547,13 +571,6 @@ registro dell’Ufficio federale dell’agricoltura
 e.
 
 registro delle professioni mediche;
-RS 431.09
-
-7
-
-431.031
-
-Statistica
 
 f.
 
@@ -587,6 +604,12 @@ di commercio
 1 L’UST attribuisce l’IDI alle unità giuridiche iscritte in forma elettronica nel regi-
 
 stro di commercio in base ai dati iscritti nel Registro delle imprese e degli stabilimenti.
+8
+
+Numero d’identificazione delle imprese. O
+
+431.031
+
 2 L’UST notifica l’IDI agli uffici cantonali del registro di commercio competenti,
 
 all’Ufficio federale del registro di commercio e al Foglio ufficiale svizzero di commercio.
@@ -599,26 +622,21 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° aprile 2011.
 
-8
-
-Numero d’identificazione delle imprese. O
+9
 
 431.031
+
+Statistica
+
 Allegato
 (art. 23)
 
 Modifica del diritto vigente
 Le seguenti ordinanze sono modificate come segue:
-…6
-
-6
-
-Le modifiche possono essere consultate alla RU 2011 533.
-
-9
-
-431.031
+…10
 
 10
 
-Statistica
+10
+
+Le mod. possono essere consultate alla RU 2011 533.
