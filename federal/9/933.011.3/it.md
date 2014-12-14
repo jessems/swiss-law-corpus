@@ -4,8 +4,8 @@ sr: "933.011.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/510"
 title: "Ordinanza dell'UFCL del 10 settembre 2014 sulla designazione di atti normativi d'esecuzione e atti normativi delegati europei relativi a prodotti da costruzione"
 lang: "it"
-version: "2014-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/510/20141001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-510-20141001-it-pdf-a.pdf"
+version: "2014-12-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/510/20141215/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-510-20141215-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,19 +16,19 @@ da costruzione
 
 933.011.3
 
-del 10 settembre 2014 (Stato 1° ottobre 2014)
+del 10 settembre 2014 (Stato 15 dicembre 2014)
 
 L’Ufficio federale delle costruzioni e della logistica (UFCL),
 previa consultazione della Segreteria di Stato dell’economia (SECO) e della
 Commissione federale dei prodotti da costruzione,
-visti gli articoli 9 capoverso 4 lettera a e 20 capoverso 2 dell’ordinanza del
-27 agosto 20141 sui prodotti da costruzione (OProdC),
+visti gli articoli 2 capoverso 1, 3, 4 capoverso 2, 9 capoverso 4 e 20 capoversi 2 e 3
+dell’ordinanza del 27 agosto 20141 sui prodotti da costruzione (OProdC),2
 ordina:
 
-Art. 1
-Quali prescrizioni tecniche per l’esecuzione della legge del 21 marzo 20142 sui
-prodotti da costruzione e dell’OProdC si applicano gli atti normativi dell’Unione
-europea di cui all’allegato.
+Art. 13
+Quali prescrizioni tecniche per l’esecuzione della legge del 21 marzo 20144 sui
+prodotti da costruzione (LProdC) e dell’OProdC si applicano gli atti normativi
+dell’Unione europea di cui agli allegati 1 e 2.
 Art. 2
 La presente ordinanza entra in vigore il 1° ottobre 2014.
 
@@ -36,6 +36,12 @@ RU 2014 3021
 1
 RS 933.01
 2
+Nuovo testo giusta il n. I dell’O dell’UFCL del 24 nov. 2014, in vigore dal
+15 dic. 2014 (RU 2014 4233).
+3
+Nuovo testo giusta il n. I dell’O dell’UFCL del 24 nov. 2014, in vigore dal
+15 dic. 2014 (RU 2014 4233).
+4
 RS 933.0
 
 1
@@ -44,16 +50,52 @@ RS 933.0
 
 Edilizia
 
-Allegato
+Allegato 15
+(art. 1)
 
-Atti normativi dell’Unione europea
+Atti normativi d’esecuzione dell’Unione europea secondo
+l’articolo 65 capoverso 2 del regolamento (UE) n. 305/2011
+con riferimento alla direttiva 89/106/CEE abrogata
+Gli atti normativi d’esecuzione applicabili nell’Unione europea in virtù dell’articolo 65 capoverso 2 del regolamento (UE) n. 305/20116 sono elencati nell’allegato 1, capitolo 16, sezione I dell’Accordo del 21 giugno 19997 tra la Confederazione Svizzera e la Comunità europea sul reciproco riconoscimento in materia di
+valutazione della conformità in quanto atti normativi dell’Unione europea. Fintanto
+che sono validi anche nell’Unione europea, questi atti normativi d’esecuzione sono
+disposizioni d’esecuzione ai sensi dell’articolo 35 capoverso 3 LProdC8.
+
+5
+6
+
+7
+8
+
+2
+
+Introdotto dal n. II cpv. 2 dell’O dell’UFCL del 24 nov. 2014, in vigore dal 15 dic. 2014
+(RU 2014 4233).
+Regolamento (UE) n. 305/2011 del Parlamento europeo e del Consiglio, del 9 marzo
+2011, che fissa condizioni armonizzate per la commercializzazione dei prodotti da costruzione e che abroga la direttiva 89/106/CEE del Consiglio, GU L 88 del 4.4.2011, pag. 5.
+RS 0.946.526.81
+RS 933.0
+
+Designazione di atti normativi d’esecuzione e atti normativi delegati europei
+relativi a prodotti da costruzione. O dell’UFCL
+
+933.011.3
+
+Allegato 29
+(art. 1)
+
+Atti normativi d’esecuzione e atti normativi delegati
+dell’Unione europea secondo il regolamento (UE) n. 305/2011
+Gli atti normativi d’esecuzione qui appresso sono disposizioni d’esecuzione ai sensi
+dell’articolo 35 capoverso 3 LProdC10.
 Categoria
 
-Atto normativo dell’UE
+Atto normativo dell’Unione europea
 
 Condizioni per la messa a
-disposizione della dichiarazione
-di prestazione su un sito web
+disposizione della
+dichiarazione di prestazione su
+un sito web
 (art. 9 cpv. 4 lett. a OProdC)
 
 Regolamento delegato (UE) n. 157/2014 della Commissione, del 30 ottobre 2013, relativo alle condizioni per
@@ -63,10 +105,23 @@ prestazione per i prodotti da costruzione, GU L 52 del
 
 Definizione del formato delle
 valutazioni tecniche europee
-(art. 19 cpv. 2 OProdC)
+(art. 20 cpv. 2 OProdC)
 
 Regolamento di esecuzione (UE) n. 1062/2013 della Commissione, del 30 ottobre 2013, relativo al formato della
 valutazione tecnica europea per i prodotti da costruzione,
 GU L 289 del 31.10.2013, pag. 42
 
-2
+9
+10
+
+Originario all. Nuovo testo giusta il n. II cpv. 1 dell’O dell’UFCL del 24 nov. 2014, in
+vigore dal 15 dic. 2014 (RU 2014 4233).
+RS 933.0
+
+3
+
+933.011.3
+
+4
+
+Edilizia

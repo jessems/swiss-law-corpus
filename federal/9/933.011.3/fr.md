@@ -4,8 +4,8 @@ sr: "933.011.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/510"
 title: "Ordonnance de l'OFCL du 10 septembre 2014 sur la désignation d'actes d'exécution et d'actes délégués européens concernant les produits de construction"
 lang: "fr"
-version: "2014-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/510/20141001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-510-20141001-fr-pdf-a.pdf"
+version: "2014-12-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/510/20141215/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-510-20141215-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,19 +13,19 @@ format: "pdf"
 Ordonnance de l’OFCL
 sur la désignation d’actes d’exécution et d’actes délégués
 européens concernant les produits de construction
-du 10 septembre 2014 (Etat le 1er octobre 2014)
+du 10 septembre 2014 (Etat le 15 décembre 2014)
 
 L’Office fédéral des constructions et de la logistique (OFCL),
 après avoir consulté le Secrétariat d’Etat à l’économie (SECO) et la Commission
 fédérale des produits de construction,
-vu les art. 9, al. 4, let. a, et 20, al. 2, de l’ordonnance du 27 août 2014 sur les
-produits de construction (OPCo)1,
+vu les art. 2, al. 1, 3, 4, al. 2, 9, al. 4, et 20, al. 2 et 3, de l’ordonnance
+du 27 août 2014 sur les produits de construction (OPCo)1,2
 arrête:
 
-Art. 1
-Les actes de l’Union européenne mentionnés à l’annexe sont applicables en tant que
-prescriptions techniques servant à l’exécution de la loi fédérale du 21 mars 2014 sur
-les produits de construction2 et de OPCo.
+Art. 13
+Les actes de l’Union européenne mentionnés dans les annexes 1 et 2 sont applicables
+en tant que prescriptions techniques servant à l’exécution de la loi fédérale du
+21 mars 2014 sur les produits de construction (LPCo)4 et de l’OPCo.
 Art. 2
 La présente ordonnance entre en vigueur le 1er octobre 2014.
 
@@ -33,6 +33,12 @@ RO 2014 3021
 1
 RS 933.01
 2
+Nouvelle teneur selon le ch. I de l’O de l’OFCL du 24 nov. 2014, en vigueur depuis le
+1er janv. 2015 (RO 2014 4233).
+3
+Nouvelle teneur selon le ch. I de l’O de l’OFCL du 24 nov. 2014, en vigueur depuis le
+1er janv. 2015 (RO 2014 4233).
+4
 RS 933.0
 
 1
@@ -41,20 +47,59 @@ RS 933.0
 
 Industrie de la construction
 
-Annexe
+Annexe 15
+(art. 1)
 
-Actes de l’Union européenne
+Actes d’exécution de l’Union européenne fondés sur
+la directive abrogée 89/106/CEE et applicables en vertu de
+l’art. 65, par. 2, du règlement (UE) no 305/2011
+Les actes d’exécution applicables dans l’Union européenne (UE) en vertu de
+l’art. 65, par. 2, du règlement (UE) no 305/20116 sont mentionnés en tant qu’actes de
+l’UE dans l’annexe I, chap. 16, section I, de l’Accord du 21 juin 1999 entre la
+Confédération suisse et la Communauté européenne relatif à la reconnaissance
+mutuelle en matière d’évaluation de la conformité7. Tant que ces actes d’exécution
+sont valables dans l’UE, ils constituent des dispositions d’exécution au sens de
+l’art. 35, al. 3, LPCo8.
+
+5
+6
+
+7
+8
+
+2
+
+Introduite par le ch. II al. 2 de l’O de l’OFCL du 24 nov. 2014, en vigueur depuis le
+1er janv. 2015 (RO 2014 4233).
+R (UE) no 305/2011 du Parlement européen et du Conseil du 9 mars 2011 établissant des
+conditions harmonisées de commercialisation pour les produits de construction et
+abrogeant la directive 89/106/CEE du Conseil, JO L 88 du 4.4.2011, p. 5.
+RS 0.946.526.81
+RS 933.0
+
+Désignation d’actes d’exécution et d’actes délégués européens concernant
+les produits de construction. O de l’OFCL
+
+933.011.3
+
+Annexe 29
+(art. 1)
+
+Actes d’exécution et actes délégués de l’Union européenne fondés
+sur le règlement (UE) no 305/2011
+Les actes d’exécution suivants constituent des dispositions d’exécution au sens de
+l’art. 35, al. 3, LPCo10.
 Catégorie
 
-Acte de l’UE
+Acte de l’Union européenne
 
 Conditions de la mise à disposition de la déclaration des performances sur un site Internet
 (art. 9, al. 4, let. a, OPCo)
 
 Règlement délégué (UE) no 157/2014 de la Commission
 du 30 octobre 2013 concernant les conditions de publication sur un site internet d’une déclaration des performances
-relative à des produits de construction,
-JO L 52 du 21.2.2014, p. 1
+relative à des produits de construction, JO L 52 du
+21.2.2014, p. 1
 
 Format des évaluations techniques européennes
 (art. 20, al. 2, OPCo)
@@ -64,4 +109,17 @@ Commission du 30 octobre 2013 relatif au format de
 l’évaluation technique européenne pour les produits de
 construction, JO L 289 du 31.10.2013, p. 42
 
-2
+9
+10
+
+Anciennement annexe. Nouvelle teneur selon le ch. II al. 1 de l’O de l’OFCL du
+24 nov. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 4233).
+RS 933.0
+
+3
+
+933.011.3
+
+4
+
+Industrie de la construction
