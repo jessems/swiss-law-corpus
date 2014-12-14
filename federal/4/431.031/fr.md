@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/81"
 title: "Ordonnance du 26 janvier 2011 sur le numéro d'identification des entreprises (OIDE)"
 short: "OIDE"
 lang: "fr"
-version: "2011-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/81/20110401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-81-20110401-fr-pdf-a.pdf"
+version: "2014-12-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/81/20141215/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-81-20141215-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le numéro d’identification des entreprises
 431.031
 
 (OIDE)
-du 26 janvier 2011 (Etat le 1er avril 2011)
+du 26 janvier 2011 (Etat le 15 décembre 2014)
 
 Le Conseil fédéral suisse,
 vu la loi fédérale du 18 juin 2010 sur le numéro d’identification des
@@ -75,27 +75,20 @@ RS 916.401
 
 Statistique
 
-b.
-
-registres de branches économiques: registres cantonaux de l’agriculture,
+b.4 registres de branches économiques: registres cantonaux de l’agriculture,
 fichiers de données des services vétérinaires cantonaux, fichiers de données
-des chimistes cantonaux ou laboratoires cantonaux, registre de l’Office fédéral de l’agriculture, registre des professions médicales, registres cantonaux
-des avocats, registres cantonaux des notaires;
-
+des chimistes cantonaux ou laboratoires cantonaux, registre de l’Office fédéral de l’agriculture, registre des professions médicales, registre des professions de la santé NAREG, registres cantonaux des avocats, registres cantonaux des notaires;
 c.
 
 registres des caisses de compensation AVS, registres fiscaux cantonaux,
 registre des assujettis à la TVA;
 
-d.
-
-autres registres: Registre des entreprises et des établissements de l’OFS,
+d. 5 autres registres: Registre des entreprises et des établissements de l’OFS,
 fichiers de données de l’Administration fédérale des douanes concernant les
 entreprises enregistrées sous l’appellation importatrices ou exportatrices,
 système d’information central sur la migration (SYMIC), registres de la
 caisse nationale d’assurance (Suva) et des assureurs au sens de l’art. 68 de la
-loi fédérale du 20 mars 1981 sur l’assurance-accidents4.
-
+loi fédérale du 20 mars 1981 sur l’assurance-accidents6, registre des entreprises de la Principauté du Liechtenstein.
 2 Les autres services IDE peuvent annoncer des entités IDE. Leur annonce est prise
 
 en compte pour autant qu’aucune annonce n’ait déjà été faite par un service IDE
@@ -123,20 +116,29 @@ l’art. 3, al. 1, let. c et d.
 l’OFS communique l’IDE existant aux services IDE concernés.
 
 4
+5
+6
 
 2
 
+Nouvelle teneur selon le ch. I de l’O du 29 oct. 2014, en vigueur depuis le 15 déc. 2014
+(RO 2014 3675).
+Nouvelle teneur selon le ch. I de l’O du 29 oct. 2014, en vigueur depuis le 15 déc. 2014
+(RO 2014 3675).
 RS 832.20
 
 Numéro d’identification des entreprises. O
 
 Section 2
+
+IDE et ajout IDE
+
 Art. 5
+
+Structure de l’IDE
 
 431.031
 
-IDE et ajout IDE
-Structure de l’IDE
 (art. 3, al. 1, let. a, LIDE)
 
 L’IDE se compose:
@@ -248,12 +250,14 @@ c.
 
 catégorie d’entité IDE;
 
-d.
+d.7
 
 numéros d’identification suivants:
 1. Authorised Economic Operator (AEO),
 2. Data Universal Numbering System (numéro D-U-N-S),
-3. Global Location Number (GLN);
+3. Global Location Number (GLN),
+4. Numéro d’entreprise selon le registre des entreprises de la Principauté
+du Liechtenstein;
 
 e.
 
@@ -291,6 +295,8 @@ services IDE qui ont communiqué les données de l’entité IDE;
 m. IDE valable en cas de suppression d’un doublon.
 2 Les caractères système suivants sont gérés dans le registre IDE:
 
+7
+
 4
 
 a.
@@ -310,6 +316,13 @@ d.
 service IDE qui a annoncé la dernière modification de données de l’entité
 IDE;
 
+Nouvelle teneur selon le ch. I de l’O du 29 oct. 2014, en vigueur depuis le 15 déc. 2014
+(RO 2014 3675).
+
+Numéro d’identification des entreprises. O
+
+431.031
+
 e.
 
 date de la radiation du registre IDE;
@@ -321,10 +334,6 @@ service IDE qui a annoncé la radiation d’une entité IDE;
 g.
 
 blocage de l’accès aux données IDE;
-
-Numéro d’identification des entreprises. O
-
-431.031
 
 h.
 
@@ -350,9 +359,11 @@ Exploitation et coûts
 registre IDE.
 
 Section 4
-Art. 11
 
 Numéro administratif
+
+Art. 11
+
 Structure du numéro administratif
 (art. 3, al. 1, let. e, LIDE)
 
@@ -481,8 +492,12 @@ Art. 19
 
 Droit de consultation des services IDE
 
-Les services IDE peuvent accéder aux caractères clés et aux caractères additionnels
+1 Les services IDE peuvent accéder aux caractères clés et aux caractères additionnels
+
 de toutes les entités IDE.
+2 Le service IDE de la Principauté du Liechtenstein ne peut accéder qu’aux données
+
+des entités IDE établies sur son territoire.8
 Art. 20
 
 Communication de l’IDE dans le cadre de requêtes par lots
@@ -506,7 +521,7 @@ dans le cadre de requêtes par lots.
 5 Un émolument est perçu auprès des particuliers qui font une requête par lots. Il est
 
 fixé conformément à l’art. 1, let. h, de l’ordonnance du 25 juin 2003 sur les émoluments et indemnités perçus pour les prestations de services statistiques des unités
-administratives de la Confédération5.
+administratives de la Confédération9.
 Art. 21
 
 Protection des données
@@ -515,16 +530,16 @@ Protection des données
 1 Les données IDE et celles des entités administratives ne peuvent être utilisées
 
 qu’aux fins prévues par la loi.
-2 L’OFS
+2 L’OFS met à disposition des interfaces standardisées pour les annonces et la con-
 
-met à disposition des interfaces standardisées pour les annonces et la
-consultation de données.
-
+sultation de données.
 3 Il veille au respect des dispositions sur la protection des données.
 4 Les données sont transmises conformément aux prescriptions techniques et organisationnelles de la Confédération.
+8
+9
 
-5
-
+Introduit par le ch. I de l’O du 29 oct. 2014, en vigueur depuis le 15 déc. 2014
+(RO 2014 3675).
 RS 431.09
 
 7
@@ -650,10 +665,10 @@ Annexe
 
 Modification du droit en vigueur
 Les actes mentionnés ci-après sont modifiés comme suit:
-…6
-
-6
+…10
 
 10
 
-Les modifications peuvent être consultées au RO 2011 533.
+10
+
+Les mod. peuvent être consultées au RO 2011 533.

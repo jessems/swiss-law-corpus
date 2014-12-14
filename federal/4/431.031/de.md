@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/81"
 title: "Verordnung vom 26. Januar 2011 über die Unternehmens-Identifikationsnummer (UIDV)"
 short: "UIDV"
 lang: "de"
-version: "2011-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/81/20110401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-81-20110401-de-pdf-a.pdf"
+version: "2014-12-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/81/20141215/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-81-20141215-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 431.031
 
 (UIDV)
-vom 26. Januar 2011 (Stand am 1. April 2011)
+vom 26. Januar 2011 (Stand am 15. Dezember 2014)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Bundesgesetz vom 18. Juni 20101 über die
@@ -56,9 +56,6 @@ Meldung von UID-Daten
 
 Register der UID-Stellen nach den Artikeln 5 Absatz 1 und 9 Absatz 1 UIDG in
 folgender Reihenfolge massgebend:
-a.
-
-Handelsregister: kantonale Handelsregister, Zentralregister des Eidgenössischen Amtes für das Handelsregister;
 
 AS 2011 533
 1
@@ -71,26 +68,23 @@ SR 916.401
 1
 
 431.031
+a.
 
 Statistik
 
-b.
+Handelsregister: kantonale Handelsregister, Zentralregister des Eidgenössischen Amtes für das Handelsregister;
 
-Branchenregister: kantonale Landwirtschaftsregister, Datensammlungen von
+b.4 Branchenregister: kantonale Landwirtschaftsregister, Datensammlungen von
 kantonalen Veterinärämtern, Datensammlungen von Kantonschemikern oder
-kantonalen Labors, Register des Bundesamtes für Landwirtschaft, Medizinalberuferegister, kantonale Anwaltsregister, kantonale Notariatsregister;
-
+kantonalen Labors, Register des Bundesamtes für Landwirtschaft, Medizinalberuferegister, Gesundheitsberuferegister NAREG, kantonale Anwaltsregister, kantonale Notariatsregister;
 c.
 
 Register der AHV-Ausgleichskassen, kantonale Steuerregister, Mehrwertsteuerregister;
 
-d.
-
-übrige Register: Betriebs- und Unternehmensregister des BFS, Datensammlungen der Eidgenössischen Zollverwaltung über im Import und Export
-registrierte Unternehmen, Zentrales Migrationsinformationssystem, Register
-der Schweizerischen Unfallversicherungsanstalt und der Versicherer nach
-Artikel 68 des Bundesgesetzes vom 20. März 19814 über die Unfallversicherung.
-
+d.5 übrige Register: Betriebs- und Unternehmensregister des BFS, Datensammlungen der Eidgenössischen Zollverwaltung über im Import und Export registrierte Unternehmen, Zentrales Migrationsinformationssystem (ZEMIS),
+Register der Schweizerischen Unfallversicherungsanstalt (Suva) und der
+Versicherer nach Artikel 68 des Bundesgesetzes vom 20. März 19816 über
+die Unfallversicherung, Unternehmensregister des Fürstentums Liechtenstein.
 2 Weitere UID-Stellen können UID-Einheiten melden. Ihre Meldung wird berück-
 
 sichtigt, soweit nicht bereits eine Meldung aus dem Register einer UID-Stelle nach
@@ -119,6 +113,22 @@ werden.
 
 eine Dublette vor, so meldet es den betroffenen UID-Stellen die bestehende UID.
 
+4
+5
+6
+
+2
+
+Fassung gemäss Ziff. I der V vom 29. Okt. 2014, in Kraft seit 15. Dez. 2014
+(AS 2014 3675).
+Fassung gemäss Ziff. I der V vom 29. Okt. 2014, in Kraft seit 15. Dez. 2014
+(AS 2014 3675).
+SR 832.20
+
+Unternehmens-Identifikationsnummer. V
+
+431.031
+
 2. Abschnitt: UID und UID-Ergänzung
 Art. 5
 
@@ -126,11 +136,6 @@ Aufbau der UID
 (Art. 3 Abs. 1 Bst. a UIDG)
 
 Die UID besteht aus:
-
-4
-
-2
-
 a.
 
 dem Präfix «CHE»;
@@ -142,13 +147,8 @@ einer nach dem Zufallsprinzip zugeteilten achtstelligen Zahl;
 c.
 
 einer Prüfziffer.
-SR 832.20
-
-Unternehmens-Identifikationsnummer. V
 
 Art. 6
-
-431.031
 
 Zuweisung der UID
 (Art. 4 Abs. 1 UIDG)
@@ -209,6 +209,13 @@ italienisch «IVA».
 4 Die Führung der UID-Ergänzung in den Datensammlungen der UID-Stellen ist
 
 freiwillig.
+
+3
+
+431.031
+
+Statistik
+
 5 Unter Vorbehalt spezialgesetzlicher Vorschriften ist die Verwendung der UID-
 
 Ergänzung durch die UID-Einheiten freiwillig.
@@ -224,12 +231,8 @@ Zusatz- und Systemmerkmale des UID-Registers
 a.
 
 Geburtsdatum, sofern es zur eindeutigen Identifikation notwendig ist;
-3
 
-431.031
 b.
-
-Statistik
 
 wirtschaftliche Tätigkeit gemäss Allgemeiner Systematik der Wirtschaftszweige (NOGA);
 
@@ -237,13 +240,11 @@ c.
 
 Kategorie der UID-Einheit;
 
-d.
-
-die folgenden Identifikationsnummern:
+d.7 die folgenden Identifikationsnummern:
 1. Authorised Economic Operator (AEO),
 2. Data Universal Numbering System (D-U-N-S-Nummer),
-3. Global Location Number (GLN);
-
+3. Global Location Number (GLN),
+4. Unternehmensnummer gemäss dem Unternehmensregister des Fürstentums Liechtenstein;
 e.
 
 von der Sitzadresse abweichende Zustelladresse der UID-Einheit;
@@ -280,6 +281,10 @@ UID-Stellen, die Daten zur UID-Einheit gemeldet haben;
 m. massgebende UID einer gelöschten Dublette.
 2 Als Systemmerkmale werden im UID-Register geführt:
 
+7
+
+4
+
 a.
 
 Datum der Eintragung in das UID-Register;
@@ -297,6 +302,11 @@ d.
 UID-Stelle, die die letzte Änderung von Daten der UID-Einheit gemeldet
 hat;
 
+Fassung gemäss Ziff. I der V vom 29. Okt. 2014, in Kraft seit 15. Dez. 2014
+(AS 2014 3675).
+
+Unternehmens-Identifikationsnummer. V
+
 e.
 
 Datum der Löschung im UID-Register;
@@ -304,6 +314,8 @@ Datum der Löschung im UID-Register;
 f.
 
 UID-Stelle, die eine UID-Einheit zur Löschung angemeldet hat;
+
+431.031
 
 g.
 
@@ -330,11 +342,6 @@ Betrieb und Kosten
 3 Die UID-Stellen tragen die Kosten für die Anpassungen an die standardisierten
 
 Schnittstellen des UID-Registers.
-4
-
-Unternehmens-Identifikationsnummer. V
-
-431.031
 
 4. Abschnitt: Administrativnummer
 Art. 11
@@ -382,7 +389,12 @@ für die Registerführung benötigen.
 3 Die UID-Stellen geben dem BFS mindestens Name, Firma oder Bezeichnung und
 
 Adresse der Administrativeinheit an.
+5
+
+431.031
 Art. 13
+
+Statistik
 
 Umwandlung einer Administrativeinheit in eine UID-Einheit
 (Art. 4 Abs. 1 UIDG)
@@ -394,25 +406,18 @@ rigen Administrativnummer gebildete UID zugewiesen.
 Art. 14
 
 Merkmale der Administrativeinheiten im UID-Register
+
 (Art. 6 Abs. 3 und 10 Abs. 3 UIDG)
 
 Das UID-Register enthält zu den Administrativeinheiten die Administrativnummer
 und die Merkmale, die zur Identifizierung der Administrativeinheiten erforderlich
 sind, höchstens jedoch die Merkmale, die zu UID-Einheiten aufgenommen werden.
-
-5
-
-431.031
-
-Statistik
-
 Art. 15
 
 Bearbeitung der Daten von Administrativeinheiten im UID-Register
 (Art. 10 Abs. 3 UIDG)
 
-Das BFS erfasst, ändert oder löscht Daten von Administrativeinheiten nur auf
-Gesuch der UID-Stellen, die diese Einheiten in ihren Registern führen.
+Das BFS erfasst, ändert oder löscht Daten von Administrativeinheiten nur auf Gesuch der UID-Stellen, die diese Einheiten in ihren Registern führen.
 Art. 16
 
 Einsicht in die Daten der Administrativeinheiten im UID-Register
@@ -444,7 +449,14 @@ zuständigen kantonalen Handelsregister anmelden.
 4 Die Administrativeinheiten können Auskunft über ihre Daten und deren Berichti-
 
 gung bei der UID-Stelle verlangen, deren Register ihre Daten enthält.
+
+6
+
+Unternehmens-Identifikationsnummer. V
+
 Art. 18
+
+431.031
 
 Einsichtsrecht der UID-Einheiten
 
@@ -458,15 +470,13 @@ Art. 19
 
 Einsichtsrecht der UID-Stellen
 
-Die UID-Stellen können die Kern- und Zusatzmerkmale aller UID-Einheiten einsehen.
+1 Die UID-Stellen können die Kern- und Zusatzmerkmale aller UID-Einheiten ein-
 
-6
+sehen.
+2 Die UID-Stelle des Fürstentums Liechtenstein hat lediglich Zugriff auf die Daten
 
-Unternehmens-Identifikationsnummer. V
-
+der UID-Einheiten auf liechtensteinischem Hoheitsgebiet.8
 Art. 20
-
-431.031
 
 Bekanntgabe der UID bei Sammelabfragen
 (Art. 11 Abs. 2 UIDG)
@@ -484,7 +494,7 @@ Einheiten bereits in ihren Datensammlungen führen.
 öffentlich zugänglich sind.
 5 Von Privaten wird für Sammelabfragen eine Gebühr erhoben. Diese richtet sich
 
-nach Artikel 1 Buchstabe h der Verordnung vom 25. Juni 20035 über die Gebühren
+nach Artikel 1 Buchstabe h der Verordnung vom 25. Juni 20039 über die Gebühren
 und Entschädigungen für statistische Dienstleistungen von Verwaltungseinheiten des
 Bundes.
 Art. 21
@@ -503,7 +513,20 @@ len zur Verfügung.
 
 Daten werden nach den technischen und organisatorischen Vorgaben des
 Bundes übermittelt.
+
+8
+9
+
+Eingefügt durch Ziff. I der V vom 29. Okt. 2014, in Kraft seit 15. Dez. 2014
+(AS 2014 3675).
+SR 431.09
+
+7
+
+431.031
 Art. 22
+
+Statistik
 
 Aufbewahrung von Daten zu gelöschten UID-Einheiten und
 Administrativeinheiten
@@ -523,16 +546,7 @@ Art. 23
 Änderung bisherigen Rechts
 
 Die Änderung bisherigen Rechts wird im Anhang geregelt.
-5
-
-SR 431.09
-
-7
-
-431.031
 Art. 24
-
-Statistik
 
 Übergangsbestimmung zur Einführung der UID
 (Art. 17 Abs. 2 UIDG)
@@ -587,7 +601,14 @@ Art. 25
 Die kantonale Koordinationsstelle nach Artikel 18 UIDG nimmt Informations-,
 Koordinations- und Planungsaufgaben wahr und berichtet dem BFS über den Stand
 der Einführung.
+
+8
+
+Unternehmens-Identifikationsnummer. V
+
 Art. 26
+
+431.031
 
 Übergangsbestimmungen zur Änderung der Handelsregisternummer
 (Art. 19 UIDG)
@@ -608,26 +629,21 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. April 2011 in Kraft.
 
-8
-
-Unternehmens-Identifikationsnummer. V
+9
 
 431.031
+
+Statistik
+
 Anhang
 (Art. 23)
 
 Änderung bisherigen Rechts
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…6
-
-6
-
-Die Änderungen können unter AS 2011 533 konsultiert werden.
-
-9
-
-431.031
+…10
 
 10
 
-Statistik
+10
+
+Die Änderungen können unter AS 2011 533 konsultiert werden.
