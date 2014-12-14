@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/2253_2253_2253"
 title: "Ordinanza del 30 giugno 1993 sul Registro delle imprese e degli stabilimenti (ORIS)"
 short: "ORIS"
 lang: "it"
-version: "2014-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2253_2253_2253/20140701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2253_2253_2253-20140701-it-pdf-a.pdf"
+version: "2014-12-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2253_2253_2253/20141215/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2253_2253_2253-20141215-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul Registro delle imprese e degli stabilimenti
 431.903
 
 (ORIS)1
-del 30 giugno 1993 (Stato 1° luglio 2014)
+del 30 giugno 1993 (Stato 15 dicembre 2014)
 
 Il Consiglio federale svizzero,
 visto l’articolo 10 capoverso 3 della legge del 9 ottobre 19922
@@ -53,7 +53,9 @@ c.
 
 altri servizi ufficiali che eseguono compiti di interesse pubblico;
 
-d.4 l’Ufficio statistico della Commissione europea (Eurostat) per la statistica dei
+d.4
+
+l’Ufficio statistico della Commissione europea (Eurostat) per la statistica dei
 gruppi di imprese multinazionali e delle loro unità.
 
 RU 1993 2253
@@ -332,7 +334,8 @@ j.36 Registri delle casse di compensazione professionali (CCP):
 k.37 Banche dati d’imprese private;
 l.38 Registro IVA dell’Amministrazione federale delle contribuzioni (AFC);
 m.39 Banca dati STOLIS dell’Amministrazione federale delle contribuzioni;
-n.40 Banca dati AGIS dell’Ufficio federale dell’agricoltura;
+n.40 Sistema d’informazione per i dati su aziende, strutture e contributi (AGIS)
+dell’Ufficio federale dell’agricoltura (UFAG);
 o.41 registro IDI dell’UST.
 Art. 5
 
@@ -380,7 +383,8 @@ Introdotta dal n. I dell’O del 13 giu. 2000, in vigore dal 1° ago. 2000 (RU 2
 Introdotta dal n. I dell’O del 13 giu. 2000, in vigore dal 1° ago. 2000 (RU 2000 1735).
 Introdotta dal n. I dell’O del 13 giu. 2000, in vigore dal 1° ago. 2000 (RU 2000 1735).
 Introdotta dal n. I dell’O del 13 giu. 2000, in vigore dal 1° ago. 2000 (RU 2000 1735).
-Introdotta dal n. I dell’O del 23 giu. 2004, in vigore dal 1° ago. 2004 (RU 2004 3373).
+Introdotta dal n. I dell’O del 23 giu. 2004 (RU 2004 3373). Nuovo testo giusta il n. I
+dell’O del 29 ott. 2014, in vigore dal 15 dic. 2014 (RU 2014 3677).
 Introdotta dal n. 5 dell’all. all’O del 26 gen. 2011 sul numero d’identificazione delle
 imprese, in vigore dal 1° apr. 2011 (RU 2011 533).
 Nuova espr. giusta il n. I dell’O del 18 ago. 2010, in vigore dal 1° ott. 2010
@@ -670,7 +674,7 @@ l’UFAS;
 d.70 l’Ufficio federale dell’ambiente (UFAM);
 e.
 
-l’Ufficio federale dell’agricoltura (UFAG);
+l’UFAG;
 
 f.71
 
@@ -750,7 +754,7 @@ x.91 la Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEF
 y.93 i RCCC;
 z.94 l’Ufficio federale dell’aviazione civile (UFAC);
 zbis.95 l’Ufficio federale delle comunicazioni (UFCOM);
-zter.96 l’ARE.
+zter.96 l’ARE;
 
 81
 82
@@ -806,10 +810,11 @@ Registro delle imprese e degli stabilimenti. O
 
 431.903
 
+zquater.97 la Commissione federale delle poste (PostCom).
 3 Le modalità d’accesso e il diritto di elaborare i dati sono disciplinati dettagliata-
 
 mente nell’allegato.
-Art. 1297
+Art. 1298
 
 Pubblicazione dei dati
 
@@ -827,7 +832,7 @@ mento.
 
 servizi statistici dei Cantoni e dei Comuni, nonché agli altri servizi che svolgono
 compiti della Confederazione è gratuita.
-3 Il calcolo degli emolumenti è effettuato conformemente all’ordinanza del 30 giugno 199398 sugli emolumenti per le prestazioni di servizi statistici delle unità amministrative della Confederazione.
+3 Il calcolo degli emolumenti è effettuato conformemente all’ordinanza del 30 giugno 199399 sugli emolumenti per le prestazioni di servizi statistici delle unità amministrative della Confederazione.
 
 Sezione 4: Protezione e sicurezza dei dati, disposizioni penali
 Art. 14
@@ -837,39 +842,34 @@ Diritti delle persone interessate
 1 I diritti delle persone interessate, in particolare il diritto di informazione, di rettifi-
 
 cazione e di cancellazione, sono disciplinati dalle disposizioni della legge federale
-del 19 giugno 199299 sulla protezione dei dati.
+del 19 giugno 1992100 sulla protezione dei dati.
 2 I dati inesatti devono essere rettificati.
 
-Art. 15100
-
-Sicurezza dei dati
-
-La sicurezza dei dati è garantita dalle disposizioni dell’ordinanza del 14 giugno
-1993101 relativa alla legge sulla protezione dei dati e da quelle dell’ordinanza del
-26 settembre 2003102 sull’informatica nell’Amministrazione federale.
-
 97
+98
 
+Introdotta dal n. I dell’O del 29 ott. 2014, in vigore dal 15 dic. 2014 (RU 2014 3677).
 Nuovo testo giusta il n. I dell’O del 13 giu. 2000, in vigore dal 1° ago. 2000
 (RU 2000 1735).
-98
+99
 [RU 1993 2243, 1995 153 all. 1 n. 3, 2000 667 1555 art. 18. RU 2003 2197 art. 23].
 Ora: O del 25 giu. 2003 sugli emolumenti e le indennità per le prestazioni di servizi
 statistici delle unità amministrative della Confederazione (RS 431.09).
-99
-RS 235.1
-100 Nuovo testo giusta il n. II 4 dell’all. all’O del 26 set. 2003 sull’informatica
-nell’amministrazione federale, in vigore dal 1° ott. 2003 (RU 2003 3687).
-101 RS 235.11
-102 [RU 2003 3687, 2007 3401 art. 22 cpv. 2, 2010 635 all n. 2, 2011 4491. RU 2011 6039
-art. 29 cpv. 1]. Vedi ora l’O del 9 dic. 2011 (RS 172.010.58).
+100 RS 235.1
 
 11
 
 431.903
-Art. 16
+Art. 15101
 
 Statistica
+
+Sicurezza dei dati
+
+La sicurezza dei dati è garantita dalle disposizioni dell’ordinanza del 14 giugno
+1993102 relativa alla legge sulla protezione dei dati e da quelle dell’ordinanza del
+26 settembre 2003103 sull’informatica nell’Amministrazione federale.
+Art. 16
 
 Disposizioni penali
 
@@ -881,7 +881,7 @@ Art. 17
 
 Abrogazione del diritto vigente
 
-L’ordinanza del 12 dicembre 1988103 sulla tenuta di un registro delle imprese e degli
+L’ordinanza del 12 dicembre 1988104 sulla tenuta di un registro delle imprese e degli
 stabilimenti è abrogata.
 Art. 18
 
@@ -889,16 +889,21 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° agosto 1993.
 
-103
+101
+
+Nuovo testo giusta il n. II 4 dell’all. all’O del 26 set. 2003 sull’informatica
+nell’amministrazione federale, in vigore dal 1° ott. 2003 (RU 2003 3687).
+102 RS 235.11
+103 [RU 2003 3687, 2007 3401 art. 22 cpv. 2, 2010 635 all n. 2, 2011 4491. RU 2011 6039
+art. 29 cpv. 1]. Vedi ora l’O del 9 dic. 2011 (RS 172.010.58).
+104 [RU 1988 2187, 1990 521]
 
 12
-
-[RU 1988 2187, 1990 521]
 
 Registro delle imprese e degli stabilimenti. O
 
 431.903
-Allegato104
+Allegato105
 (art. 5, 9 e 10)
 
 Contenuto e accesso al RIS
@@ -928,6 +933,8 @@ INSAI
 Istituto nazionale svizzero di assicurazione contro gli infortuni
 IVI
 Istituto di virologia e di immunologia
+PostCom
+Commissione federale delle poste
 RCCC
 Registri della Confederazione, dei Cantoni e dei Comuni
 RFA
@@ -949,24 +956,20 @@ Uffici cantonali di veterinaria
 UFAC
 Ufficio federale dell’aviazione civile
 UFAE
-Ufficio federale per l’approvvigionamento economico del Paese,
-Segreteria settore alimentazione
+Ufficio federale per l’approvvigionamento economico del Paese
 UFAG
 Ufficio federale dell’agricoltura
 UFAL
 Unità federale per la filiera alimentare
 UFAM
 Ufficio federale dell’ambiente
-UFAS
-Ufficio federale delle assicurazioni sociali
-UFCOM
-Ufficio federale delle comunicazioni
 
-104
+105
 
 Nuovo testo giusta il n. II dell’O del 4 apr. 2012 (RU 2012 1779). Aggiornato dall’all. 3
 n. II 1 all’O del 6 giu. 2014 concernente i sistemi dʼinformazione per il servizio
-veterinario pubblico, in vigore dal 1° lug. 2014 (RU 2014 1691).
+veterinario pubblico (RU 2014 1691) e dal n. II dell’O del 29 ott. 2014, in vigore dal
+15 dic. 2014 (RU 2014 3677).
 
 13
 
@@ -974,6 +977,8 @@ veterinario pubblico, in vigore dal 1° lug. 2014 (RU 2014 1691).
 
 Statistica
 
+UFAS
+UFCOM
 UFE
 UFM
 UFSP
@@ -982,6 +987,8 @@ URCEL
 USAV
 UST
 
+Ufficio federale delle assicurazioni sociali
+Ufficio federale delle comunicazioni
 Ufficio federale dell’energia
 Ufficio federale della migrazione
 Ufficio federale della sanità pubblica
@@ -992,16 +999,16 @@ Ufficio federale di statistica
 
 1
 
-Sistema AGIS – Sistema d’informazione della politica agricola
-(UFAG)
+Sistema d’informazione per i dati su aziende, strutture e contributi
+(AGIS) dell’UFAG
 Sistema ASAN, sistema dʼinformazione per i dati del servizio
 veterinario pubblico raccolti nell’ambito dellʼesecuzione
 Sistema COLSTA – Mediazione di posti di lavoro e statistica del
 mercato del lavoro (SECO)
 Sistema SIMIC – Registro centrale degli stranieri (UFM)
 –
-Sistema MOLIS (AFC), INSIEME
-Sistema STOLIS (AFC), INSIEME
+Sistema MOLIS (AFC)
+Sistema STOLIS (AFC)
 SPAD – Sistemi di pagamento delle casse di disoccupazione (SECO)
 Registri cantonali e comunali
 Registri CCC e CCP
@@ -1115,8 +1122,10 @@ X
 4,10,12
 
 UFAS,
+CCC,
+CCP
+
 INSAI UCS
-CCC, CCP
 
 BNS
 
@@ -1279,9 +1288,9 @@ A,C,D
 8,9,10,11,12
 
 AFC, AFD, AI, CD, CFSL, IVI,
-RCCC, RFA, UCEL, UFAC,
-UFCOM, UFE, SEFRI, UFM,
-URCEL
+PostCom, RCCC, RFA, SEFRI,
+UCEL, UFAC, UFCOM, UFE,
+UFM, URCEL
 
 D
 
@@ -1339,8 +1348,10 @@ Numero di telefono
 16
 
 UFAS,
+CCC,
+CCP
+
 INSAI UCS
-CCC, CCP
 
 BNS
 
@@ -1472,9 +1483,9 @@ X
 B
 
 AFC, AFD, AI, CD, CFSL, IVI,
-RCCC, RFA, UCEL, UFAC,
-UFCOM, UFE, SEFRI, UFM,
-URCEL
+PostCom, RCCC, RFA, SEFRI,
+UCEL, UFAC, UFCOM, UFE,
+UFM, URCEL
 
 A,C,D A,C,D
 
@@ -1574,13 +1585,15 @@ SECO,
 UFAM
 
 AFC, AFD, AI, CD, CFSL, IVI,
-RCCC, RFA, UCEL, UFAC,
-UFCOM, UFE, SEFRI, UFM,
-URCEL
+PostCom, RCCC, RFA, SEFRI,
+UCEL, UFAC, UFCOM, UFE,
+UFM, URCEL
 
 UFAS,
+CCC,
+CCP
+
 INSAI UCS
-CCC, CCP
 
 BNS
 
@@ -1718,13 +1731,15 @@ SECO,
 UFAM
 
 AFC, AFD, AI, CD, CFSL, IVI,
-RCCC, RFA, UCEL, UFAC,
-UFCOM, UFE, SEFRI, UFM,
-URCEL
+PostCom, RCCC, RFA, SEFRI,
+UCEL, UFAC, UFCOM, UFE,
+UFM, URCEL
 
 UFAS,
+CCC,
+CCP
+
 INSAI UCS
-CCC, CCP
 
 BNS
 
