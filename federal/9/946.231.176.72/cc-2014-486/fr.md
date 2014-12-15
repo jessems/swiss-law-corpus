@@ -4,8 +4,8 @@ sr: "946.231.176.72"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/486"
 title: "Ordonnance du 27 août 2014 instituant des mesures en lien avec la situation en Ukraine"
 lang: "fr"
-version: "2014-11-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/486/20141112/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-486-20141112-fr-pdf-a.pdf"
+version: "2014-12-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/486/20141216/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-486-20141216-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance
 instituant des mesures visant à empêcher le contournement
 de sanctions internationales en lien avec
 la situation en Ukraine
-du 27 août 2014 (Etat le 12 novembre 2014)
+du 27 août 2014 (Etat le 16 décembre 2014)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -513,8 +513,8 @@ par les mesures financières
 
 16
 
-Non publiée au RO (voir RO 2014 4059). Le texte de l’annexe peut être commandé au
-SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur
+Non publiée au RO (voir RO 2014 4059 4701). Le texte de l’annexe peut être commandé
+au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur
 www.seco.admin.ch > Thèmes > Politique économique extérieure > Sanctions/Embargos.
 
 9
