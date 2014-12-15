@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/889"
 title: "Ordonnance du 25 octobre 2008 de l'Autorité fédérale de surveillance des marchés financiers sur les bourses et le commerce des valeurs mobilières (Ordonnance de la FINMA sur les bourses, OBVM-FINMA)"
 short: "OBVM-FINMA"
 lang: "fr"
-version: "2013-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/889/20130501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-889-20130501-fr-pdf-a.pdf"
+version: "2014-12-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/889/20141216/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-889-20141216-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ des valeurs mobilières
 954.193
 
 (Ordonnance de la FINMA sur les bourses, OBVM-FINMA)
-du 25 octobre 2008 (Etat le 1er mai 2013)
+du 25 octobre 2008 (Etat le 16 décembre 2014)
 
 L’Autorité fédérale de surveillance des marchés financiers (FINMA),
 vu les art. 15, al. 3, 20, al. 5, et 32, al. 2 et 6, de la loi du 24 mars 1995
@@ -74,6 +74,10 @@ c.
 
 le cours réalisé ou attribué;
 
+d.
+
+le lieu de la transaction;
+
 RO 2008 6521
 1
 RS 954.1
@@ -83,10 +87,6 @@ RS 954.1
 954.193
 
 Bourses et commerce des valeurs mobilières
-
-d.
-
-le lieu de la transaction;
 
 e.
 
@@ -156,15 +156,16 @@ négoce d’une bourse suisse, dès lors qu’elles sont effectuées par la succ
 étrangère à pratiquer le négoce des valeurs mobilières et qui est soumise à
 l’obligation de tenir un journal sur place ou d’y déclarer ses transactions;
 
-Ordonnance de la FINMA sur les bourses
-
 c.
+
+les transactions qui portent sur des valeurs mobilières non admises au négoce d’une bourse suisse.
+
+O de la FINMA sur les bourses
 
 Art. 4
 
 954.193
 
-les transactions qui portent sur des valeurs mobilières non admises au négoce d’une bourse suisse.
 Contenu de la déclaration
 (art. 15 LBVM)
 
@@ -313,7 +314,7 @@ a.
 
 l’acquisition et l’aliénation par l’intermédiaire d’un tiers agissant juridiquement en son propre nom, mais pour le compte de l’ayant droit économique;
 
-Ordonnance de la FINMA sur les bourses
+O de la FINMA sur les bourses
 
 954.193
 
@@ -460,7 +461,7 @@ RS 954.11
 Nouvelle teneur selon le ch. I de l’O de la FINMA du 21 mars 2013, en vigueur depuis le
 1er mai 2013 (RO 2013 1117).
 
-Ordonnance de la FINMA sur les bourses
+O de la FINMA sur les bourses
 
 Art. 14
 
@@ -557,8 +558,8 @@ titres devant être ajoutés aux titres détenus par la banque ou par le négoci
 habilité à en faire usage ou non, indépendamment du fait que
 l’ensemble des droits de vote relatifs aux instruments financiers au sens
 de l’art. 15 atteigne, dépasse ou descende sous un seuil,
-5. en raison d’un transfert de titres de participation en vertu de la LBVM
-ou d’une décision judiciaire ou administrative;
+5.6 en raison d’un transfert de titres de participation en vertu de la loi ou
+d’une décision judiciaire ou administrative;
 
 b.
 
@@ -569,13 +570,14 @@ Art. 17
 Placements collectifs de capitaux
 (art. 20, al. 1, 3 et 5, LBVM)
 
-1 Les titulaires d’une autorisation (art. 13, al. 2, let. a à d, LPCC6 et art. 15 en rela-
+1 Les titulaires d’une autorisation (art. 13, al. 2, let. a à d, LPCC7 et art. 15 en rela-
 
 tion avec l’art. 120, al. 1, LPCC) sont tenus de déclarer les participations des placements collectifs de capitaux autorisés en vertu de la LPCC.
 2 Les règles suivantes s’appliquent à l’obligation de déclarer:
 
 5
 6
+7
 
 8
 
@@ -598,9 +600,10 @@ d.
 chaque compartiment d’un placement collectif ouvert divisé en compartiments constitue un placement collectif de capitaux au sens de l’al. 1.
 
 RS 951.31
+Erratum du 16 déc. 2014 (RO 2014 4563).
 RS 951.31
 
-Ordonnance de la FINMA sur les bourses
+O de la FINMA sur les bourses
 
 954.193
 
@@ -628,7 +631,7 @@ la société, et
 2. qu’aucune information pouvant avoir une incidence sur l’exercice des
 droits de vote n’est échangée ou ne circule entre la direction du fonds
 ou la société et la société-mère du groupe ou d’autres sociétés qu’elle
-domine.7
+domine.8
 
 3bis Dans les cas prévus à l’al. 3, le groupe doit remettre les documents suivants à
 l’instance pour la publicité des participations compétente:
@@ -641,10 +644,10 @@ modification de la liste doit être signalée;
 b.
 
 une déclaration attestant que les conditions d’indépendance selon l’al. 3 sont
-remplies et respectées.8
+remplies et respectées.9
 
 3ter Dans les cas prévus à l’al. 3, l’instance pour la publicité des participations compétente peut demander en tout temps d’autres pièces attestant que les conditions de
-l’indépendance sont remplies et respectées.9
+l’indépendance sont remplies et respectées.10
 4 Aucune indication sur l’identité des investisseurs n’est requise.
 
 Art. 18
@@ -657,9 +660,9 @@ Banques et négociants en valeurs mobilières
 prennent pas en considération, pour le calcul des positions d’acquisition (art. 12,
 al. 1, let. a) et des positions d’aliénation (art. 12, al. 1, let. b), les titres de participation et les instruments financiers suivants:
 
-7
 8
 9
+10
 
 Nouvelle teneur selon le ch. I de l’O de la FINMA du 23 nov. 2011, en vigueur depuis le
 1er janv. 2012 (RO 2011 6285).
@@ -703,7 +706,7 @@ Procédure d’offre publique d’acquisition
 
 1 Pendant la durée de la procédure d’offre publique d’acquisition (art. 31 LBVM;
 
-art. 38 de l’O du 21 août 2008 sur les OPA (OOPA)10, l’auteur de l’offre et les
+art. 38 de l’O du 21 août 2008 sur les OPA (OOPA)11, l’auteur de l’offre et les
 personnes agissant de concert avec lui ou sous forme de groupe organisé ne sont
 soumises qu’aux obligations de déclarer au sens du chap. 8 OOPA.
 2 A l’issue de la procédure d’offre publique d’acquisition, les personnes tenues de
@@ -714,7 +717,7 @@ la présente ordonnance.
 Art. 20
 
 Décision préalable
-(art. 20, al. 6, LBVM)
+art. 20, al. 6, LBVM)
 
 1 En règle générale, les demandes de décision préalable relatives à l’existence ou
 
@@ -737,7 +740,7 @@ Contenu de la déclaration
 
 a.
 
-10
+11
 
 10
 
@@ -745,7 +748,7 @@ le pourcentage des droits de vote, le type et le nombre de tous les titres de
 participation ou instruments financiers au sens de l’art. 15 détenus par les
 RS 954.195.1
 
-Ordonnance de la FINMA sur les bourses
+O de la FINMA sur les bourses
 
 954.193
 
@@ -824,19 +827,19 @@ le genre d’exercice;
 s’agissant des instruments financiers au sens de l’art. 15, al. 2: un renvoi à
 l’application de cette norme;
 
-f.11 s’agissant des placements collectifs de capitaux selon l’art. 17, al. 3: l’indication que les conditions de l’art. 17, al. 3bis, sont remplies.
+f.12 s’agissant des placements collectifs de capitaux selon l’art. 17, al. 3: l’indication que les conditions de l’art. 17, al. 3bis, sont remplies.
 3 Pour l’acquisition ou l’aliénation indirectes (art. 9), la déclaration contient des
 indications complètes concernant tant l’acquéreur ou l’aliénateur direct qu’indirect.
 Elle doit permettre de constater les rapports entre l’ayant droit économique et
 l’acquéreur ou l’aliénateur direct.
 4 Toute modification concernant les indications déclarées doit être notifiée dans les
 quatre jours de bourse suivant la naissance de l’obligation de déclarer à l’instance
-pour la publicité des participations compétente et à la société.12
+pour la publicité des participations compétente et à la société.13
 
 Art. 22
 
 Délais
-(art. 20, al. 5, LBVM)
+art. 20, al. 5, LBVM)
 
 1 La déclaration doit parvenir par écrit dans les quatre jours de bourse suivant la
 
@@ -856,16 +859,16 @@ Publication
 
 1 La société publie la déclaration prévue à l’art. 21 sur une plate-forme électronique
 publique exploitée par l’instance pour la publicité des participations compétente.
-Elle doit renvoyer à la publication précédente de la même personne tenue de déclarer.13
+Elle doit renvoyer à la publication précédente de la même personne tenue de déclarer.14
 2 Si l’instance pour la publicité des participations compétente n’exploite pas de
 
 plate-forme électronique publique, la société publie cette déclaration dans la Feuille
 officielle suisse du commerce (FOSC) et dans au moins un des médias électroniques
 importants qui diffusent des informations boursières.
 
-11
 12
 13
+14
 
 12
 
@@ -876,7 +879,7 @@ Nouvelle teneur selon le ch. I de l’O de la FINMA du 23 nov. 2011, en vigueur 
 Nouvelle teneur selon le ch. I de l’O de la FINMA du 23 nov. 2011, en vigueur depuis le
 1er juin 2012 (RO 2011 6285).
 
-Ordonnance de la FINMA sur les bourses
+O de la FINMA sur les bourses
 
 954.193
 
@@ -921,9 +924,11 @@ sujet de demandes relatives à des opérations déjà effectuées que si des cir
 exceptionnelles le justifient.
 
 Section 3
-Art. 25
 
 Surveillance
+
+Art. 25
+
 Instance pour la publicité des participations
 (art. 20, al. 5 et 6, et. 21 LBVM)
 
@@ -990,10 +995,10 @@ de bourse.
 6 S’il rejette une recommandation, le requérant doit le motiver par écrit dans un délai
 
 de cinq jours de bourse auprès de la FINMA. Sur demande, celle-ci peut prolonger
-ce délai.14
+ce délai.15
 7 Dans les cas selon l’al. 4, la FINMA ouvre immédiatement une procédure et en
 
-informe l’instance pour la publicité des participations ainsi que les parties concernées. Parallèlement, elle demande à cette instance de lui remettre ses dossiers.15
+informe l’instance pour la publicité des participations ainsi que les parties concernées. Parallèlement, elle demande à cette instance de lui remettre ses dossiers.16
 Art. 27
 
 Enquêtes
@@ -1002,8 +1007,8 @@ Enquêtes
 La FINMA peut ordonner aux instances pour la publicité des participations ou aux
 sociétés d’audit de procéder à des enquêtes.
 
-14
 15
+16
 
 14
 
@@ -1012,17 +1017,20 @@ Nouvelle teneur selon le ch. I de l’O de la FINMA du 23 nov. 2011, en vigueur 
 Introduit par le ch. I de l’O de la FINMA du 23 nov. 2011, en vigueur depuis le
 1er janv. 2012 (RO 2011 6285).
 
-Ordonnance de la FINMA sur les bourses
+O de la FINMA sur les bourses
 
 Chapitre 4
 Section 1
-Art. 28
-
-954.193
 
 Obligation de présenter une offre
 Offre obligatoire
+
+Art. 28
+
 Dispositions applicables
+
+954.193
+
 (art. 32, al. 6, LBVM)
 
 En sus de l’art. 32 LBVM et des dispositions ci-après, l’offre obligatoire est soumise
@@ -1139,17 +1147,19 @@ de ce délai pour justes motifs.
 
 16
 
-Ordonnance de la FINMA sur les bourses
+O de la FINMA sur les bourses
 
 Section 2
+
+Dérogations à l’obligation de présenter une offre
+
 Art. 38
+
+Dérogations générales
 
 954.193
 
-Dérogations à l’obligation de présenter une offre
-Dérogations générales
 (art. 32, al. 2, 3 et 6, LBVM)
-
 1 Il n’y a pas d’obligation de présenter une offre dans les cas suivants:
 
 a.
@@ -1184,7 +1194,8 @@ motifs.
 al. 2, LBVM:
 a.
 
-l’acquéreur ne peut contrôler la société visée, en particulier parce qu’une autre personne ou un groupe dispose d’un pourcentage de droits de vote supérieur;
+l’acquéreur ne peut contrôler la société visée, en particulier parce qu’une
+autre personne ou un groupe dispose d’un pourcentage de droits de vote supérieur;
 
 b.
 
@@ -1256,11 +1267,11 @@ pour un titre de participation par rapport à sa valeur nominale.
 
 l’acquisition préalable est calculé en fonction de leur valeur au moment de
 l’échange.
-4 Lorsque, dans le cadre d’une acquisition préalable, outre les prestations principa-
+4 Lorsque, dans le cadre d’une acquisition préalable, outre les prestations princi-
 
-les, l’acquéreur ou l’aliénateur fournit d’autres prestations importantes, telles l’octroi
-de garanties ou de prestations en nature, le prix de l’acquisition préalable est corrigé
-du montant correspondant à la valeur de ces prestations.
+pales, l’acquéreur ou l’aliénateur fournit d’autres prestations importantes, telles
+l’octroi de garanties ou de prestations en nature, le prix de l’acquisition préalable est
+corrigé du montant correspondant à la valeur de ces prestations.
 5 Dans son rapport, l’organe de contrôle (art. 25 LBVM) vérifie la valeur attribuée
 
 aux titres de participation conformément à l’al. 3, atteste que la correction visée à
@@ -1268,7 +1279,7 @@ l’al. 4 est équitable et expose les calculs.
 
 18
 
-Ordonnance de la FINMA sur les bourses
+O de la FINMA sur les bourses
 
 Art. 42
 
@@ -1312,7 +1323,9 @@ Art. 46
 (art. 20, al. 4 et 5, 34bis et 35 LBVM)
 1 La FINMA, la Commission des offres publiques d’acquisition et les instances
 
-d’admission, pour la publicité des participations et de surveillance au sein des bourses se livrent spontanément ou sur demande toutes les informations et tous les documents nécessaires pour l’accomplissement de leurs tâches. En particulier, elles
+d’admission, pour la publicité des participations et de surveillance au sein des
+bourses se livrent spontanément ou sur demande toutes les informations et tous les
+documents nécessaires pour l’accomplissement de leurs tâches. En particulier, elles
 s’informent lorsqu’elles ont des raisons de soupçonner une infraction dont l’instruction incombe à l’autorité ou à l’instance concernées.
 2 Les autorités et instances concernées veillent à préserver le secret de fonction, le
 secret professionnel et le secret des affaires; elles n’utilisent les informations et les
@@ -1333,7 +1346,7 @@ Art. 47
 
 Abrogation du droit en vigueur
 
-L’ordonnance de la CFB du 25 juin 1997 sur les bourses (OBVM-CFB)16 est abrogée.
+L’ordonnance de la CFB du 25 juin 1997 sur les bourses (OBVM-CFB)17 est abrogée.
 Art. 48
 
 Disposition transitoire
@@ -1341,9 +1354,9 @@ Disposition transitoire
 1 Les déclarations effectuées en vertu de l’ancien droit restent valables.
 2 Les faits survenus après l’entrée en vigueur de la présente ordonnance peuvent être
 
-déclarés conformément à l’ancien droit (art. 9 à 23 OBVM-CFB17) jusqu’au 30 juin
+déclarés conformément à l’ancien droit (art. 9 à 23 OBVM-CFB18) jusqu’au 30 juin
 2009, à condition de contenir une mention correspondante.
-Art. 48a18
+Art. 48a19
 
 Disposition transitoire de la modification du
 23 novembre 2011
@@ -1357,9 +1370,9 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2009.
 
-16
 17
 18
+19
 
 20
 
