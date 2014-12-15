@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/889"
 title: "Ordinanza del 25 ottobre 2008 dell'Autorità federale di vigilanza sui mercati finanziari sulle borse e il commercio di valori mobiliari (Ordinanza FINMA sulle borse, OBVM-FINMA)"
 short: "OBVM-FINMA"
 lang: "it"
-version: "2013-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/889/20130501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-889-20130501-it-pdf-a.pdf"
+version: "2014-12-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/889/20141216/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-889-20141216-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza
 dell’Autorità federale di vigilanza sui mercati finanziari
 sulle borse e il commercio di valori mobiliari
 (Ordinanza FINMA sulle borse, OBVM-FINMA)
-del 25 ottobre 2008 (Stato 1° maggio 2013)
+del 25 ottobre 2008 (Stato 16 dicembre 2014)
 
 L’Autorità federale di vigilanza sui mercati finanziari (FINMA),
 visti gli articoli 15 capoverso 3, 20 capoverso 5 e 32 capoversi 2 e 6 della legge
@@ -72,6 +72,10 @@ d.
 
 il luogo della transazione;
 
+e.
+
+la designazione della controparte;
+
 RU 2008 6521
 1
 RS 954.1
@@ -79,18 +83,14 @@ RS 954.1
 1
 
 954.193
+f.
 
 Borse e commercio di valori immobiliari
-
-e.
-
-la designazione della controparte;
-
-f.
 
 la data di valuta.
 
 4 Indipendentemente dal fatto che siano soggetti o no all’obbligo di dichiarazione
+
 secondo la sezione 2, gli ordini ricevuti e le transazioni effettuate devono di principio essere registrati in una forma standardizzata, cosicché possano essere fornite alla
 FINMA, su sua richiesta, informazioni complete e tempestive.
 5 La
@@ -149,7 +149,7 @@ c.
 le transazioni effettuate su valori mobiliari non ammessi al negozio in una
 borsa svizzera.
 
-Ordinanza FINMA sulle borse
+O FINMA sulle borse
 
 Art. 4
 
@@ -290,7 +290,7 @@ indipendenti tra loro, raggiunge, supera o scende al di sotto dei limiti ed è a
 
 4
 
-Ordinanza FINMA sulle borse
+O FINMA sulle borse
 
 954.193
 
@@ -431,7 +431,7 @@ RS 954.11
 Nuovo testo giusta il n. I dell’O della FINMA del 21 mar. 2013, in vigore dal 1° mag.
 2013 (RU 2013 1117).
 
-Ordinanza FINMA sulle borse
+O FINMA sulle borse
 
 Art. 13
 
@@ -535,7 +535,8 @@ mobiliari per proprio conto,
 4. soltanto in virtù della quota dei diritti di voto (esercitabili o no) rappresentati dalle azioni, a prescindere dal fatto che la quota totale dei diritti
 di voto, tenuto conto degli strumenti finanziari di cui all’articolo 15,
 raggiunga, superi o scenda al di sotto di un limite,
-5. in seguito a un trasferimento di titoli di partecipazione avvenuto d’ufficio o a seguito di una decisione giudiziaria o amministrativa;
+5.6 in seguito a un trasferimento di titoli di partecipazione avvenuto in virtù
+della legge o di una decisione giudiziaria o amministrativa;
 
 b.
 
@@ -549,34 +550,35 @@ Investimenti collettivi di capitale
 
 1 Gli obblighi di dichiarazione relativi alle partecipazioni in investimenti collettivi di
 
-capitale approvati secondo la LICol6 devono essere adempiuti dal titolare dell’autorizzazione (art. 13 cpv. 2 lett. a–d LICol nonché art. 15 in combinato disposto con
+capitale approvati secondo la LICol7 devono essere adempiuti dal titolare dell’autorizzazione (art. 13 cpv. 2 lett. a–d LICol nonché art. 15 in combinato disposto con
 l’art. 120 cpv. 1 LICol).
 2 Per l’adempimento dell’obbligo di dichiarazione sono applicabili i seguenti prin-
 
 cipi:
+a.
 
 5
 6
+7
 
 8
-
-a.
 
 gli obblighi di dichiarazione per più investimenti collettivi di capitale del
 medesimo titolare d’autorizzazione devono essere adempiuti globalmente e
 individualmente per ciascun investimento collettivo di capitale in cui la partecipazione raggiunga, superi o scenda al di sotto di un limite;
 
+RS 951.31
+Correzione del 16 dic. 2014 (RU 2014 4563).
+RS 951.31
+
+O FINMA sulle borse
+
+954.193
+
 b.
 
 per le direzioni di fondi all’interno di un gruppo non sussiste alcun obbligo
 di consolidamento con il gruppo;
-
-RS 951.31
-RS 951.31
-
-Ordinanza FINMA sulle borse
-
-954.193
 
 c.
 
@@ -609,7 +611,7 @@ gruppo garantisce che:
 influiscano, per mezzo di direttive o in altro modo, sull’esercizio dei
 diritti di voto della direzione del fondo o della società, e
 2. tra la direzione del fondo o la società e la società madre del gruppo o
-altre società da essa controllate non vengano scambiate o diffuse informazioni che possono ripercuotersi sull’esercizio del diritto di voto.7
+altre società da essa controllate non vengano scambiate o diffuse informazioni che possono ripercuotersi sull’esercizio del diritto di voto.8
 
 3bis Nei casi di cui al capoverso 3, il gruppo deve presentare al competente organo
 per la pubblicità i seguenti documenti:
@@ -621,17 +623,17 @@ un elenco delle denominazioni delle direzioni di fondi o delle società; qualsia
 b.
 
 una dichiarazione in base alla quale i requisiti di indipendenza di cui al
-capoverso 3 sono soddisfatti e rispettati.8
+capoverso 3 sono soddisfatti e rispettati.9
 
 3ter Nei casi di cui al capoverso 3, il competente organo per la pubblicità può richie-
 
 dere in qualsiasi momento ulteriori documenti a comprova del fatto che i requisiti di
-indipendenza sono soddisfatti e rispettati.9
+indipendenza sono soddisfatti e rispettati.10
 4 Indicazioni circa l’identità degli investitori non sono necessarie.
 
-7
 8
 9
+10
 
 Nuovo testo giusta il n. I dell’O della FINMA del 23 nov. 2011, in vigore dal 1° gen.
 2012 (RU 2011 6285).
@@ -685,7 +687,7 @@ Procedura di offerta pubblica d’acquisto
 
 O-COPA), l’offerente e chi con esso agisce d’intesa o come gruppo organizzato
 sono sottoposti unicamente agli obblighi di dichiarazione previsti dal capitolo 8
-dell’ordinanza commissionale OPA del 21 agosto 200810 (O-COPA).
+dell’ordinanza commissionale OPA del 21 agosto 200811 (O-COPA).
 2 Dopo la conclusione della procedura di offerta pubblica d’acquisto, le persone
 
 assoggettate all’obbligo di dichiarazione secondo il capoverso 1 devono nuovamente
@@ -703,13 +705,13 @@ pubblicità competente prima della transazione prevista.
 
 nare anche richieste concernenti operazioni già concluse.
 
-10
+11
 
 10
 
 RS 954.195.1
 
-Ordinanza FINMA sulle borse
+O FINMA sulle borse
 
 954.193
 
@@ -799,7 +801,7 @@ le modalità di esercizio;
 nel caso di strumenti finanziari secondo l’articolo 15 capoverso 2: il rinvio
 all’applicazione di questa disposizione;
 
-f.11 nel caso di investimenti collettivi di capitale secondo l’articolo 17 capoverso 3: l’indicazione che i requisiti di cui all’articolo 17 capoverso 3bis sono
+f.12 nel caso di investimenti collettivi di capitale secondo l’articolo 17 capoverso 3: l’indicazione che i requisiti di cui all’articolo 17 capoverso 3bis sono
 soddisfatti.
 3 In caso di acquisto o alienazione indiretti (art. 9) la dichiarazione deve contenere le
 
@@ -809,7 +811,7 @@ economicamente diritto e l’acquirente o l’alienante diretto.
 4 Ogni modifica delle indicazioni dichiarate deve essere annunciata al competente
 
 organo per la pubblicità e alla società entro quattro giorni di borsa dal sorgere
-dell’obbligo di dichiarazione.12
+dell’obbligo di dichiarazione.13
 Art. 22
 
 Termini
@@ -833,13 +835,13 @@ Pubblicazione
 
 1 La società pubblica la dichiarazione secondo l’articolo 21 sulla piattaforma elettro-
 
-nica gestita dal competente organo per la pubblicità. Deve segnalare la pubblicazione precedente della stessa persona soggetta all’obbligo di dichiarazione.13
+nica gestita dal competente organo per la pubblicità. Deve segnalare la pubblicazione precedente della stessa persona soggetta all’obbligo di dichiarazione.14
 2 Se il competente organo per la pubblicità non dispone di una piattaforma elettronica,
 
 la società pubblica tale dichiarazione sul Foglio ufficiale svizzero di commercio
-11
 12
 13
+14
 
 12
 
@@ -850,7 +852,7 @@ Nuovo testo giusta il n. I dell’O della FINMA del 23 nov. 2011, in vigore dal 
 Nuovo testo giusta il n. I dell’O della FINMA del 23 nov. 2011, in vigore dal 1° giu. 2012
 (RU 2011 6285).
 
-Ordinanza FINMA sulle borse
+O FINMA sulle borse
 
 954.193
 
@@ -959,11 +961,11 @@ di borsa.
 6 Il richiedente deve motivare il rifiuto di una raccomandazione per scritto alla
 
 FINMA entro cinque giorni di borsa. Su richiesta, la FINMA può prorogare tale
-termine.14
+termine.15
 7 Nei casi di cui al capoverso 4, la FINMA apre immediatamente un procedimento e
 
 ne informa l’organo per la pubblicità e le parti. Nel contempo invita l’organo per la
-pubblicità a trasmetterle gli atti.15
+pubblicità a trasmetterle gli atti.16
 Art. 27
 
 Indagini
@@ -972,8 +974,8 @@ Indagini
 La FINMA può ordinare agli organi per la pubblicità o ai revisori legali della borsa
 di effettuare indagini.
 
-14
 15
+16
 
 14
 
@@ -982,7 +984,7 @@ Nuovo testo giusta il n. I dell’O della FINMA del 23 nov. 2011, in vigore dal 
 Introdotto dal n. I dell’O della FINMA del 23 nov. 2011, in vigore dal 1° gen. 2012
 (RU 2011 6285).
 
-Ordinanza FINMA sulle borse
+O FINMA sulle borse
 
 954.193
 
@@ -1105,7 +1107,7 @@ concedere una proroga del termine.
 
 16
 
-Ordinanza FINMA sulle borse
+O FINMA sulle borse
 
 954.193
 
@@ -1236,7 +1238,7 @@ Acquisto anteriore indiretto
 Se l’acquisto anteriore è avvenuto indirettamente ai sensi dell’articolo 30 in combinato disposto con l’articolo 9 capoverso 3 lettera c, l’offerente deve pubblicare nel
 18
 
-Ordinanza FINMA sulle borse
+O FINMA sulle borse
 
 954.193
 
@@ -1274,7 +1276,6 @@ di acquisto e le borse
 Art. 46
 (art. 20 cpv. 4 e 5, 34bis e 35 LBVM)
 1 La FINMA, la Commissione delle offerte pubbliche di acquisto, nonché gli organi
-
 responsabili per le autorizzazioni, la pubblicità e la sorveglianza presso le borse, si
 forniscono a vicenda – spontaneamente o su domanda – tutte le informazioni e i
 documenti pertinenti, necessari a tali autorità e organi per adempiere i loro rispettivi
@@ -1296,7 +1297,7 @@ Art. 47
 
 Diritto previgente: abrogazione
 
-L’ordinanza della CFB del 25 giugno 199716 sulle borse (OBVM-CFB) è abrogata.
+L’ordinanza della CFB del 25 giugno 199717 sulle borse (OBVM-CFB) è abrogata.
 Art. 48
 
 Disposizioni transitorie
@@ -1305,8 +1306,8 @@ Disposizioni transitorie
 2 Le dichiarazioni relative a fatti che si verificano dopo l’entrata in vigore della
 
 presente ordinanza possono essere effettuate, facendone menzione all’atto della
-dichiarazione e della pubblicazione, entro il 30 giugno 2009 secondo il diritto anteriore (art. 9–23 OBVM-CFB17).
-Art. 48a18
+dichiarazione e della pubblicazione, entro il 30 giugno 2009 secondo il diritto anteriore (art. 9–23 OBVM-CFB18).
+Art. 48a19
 
 Disposizione transitoria della modifica del 23 novembre 2011
 
@@ -1319,9 +1320,9 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2009.
 
-16
 17
 18
+19
 
 20
 
