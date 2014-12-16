@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 45.05"
 title: "Règlement sur les activités admissibles en zone industrielle ou de développement industriel, respectivement en zone de développement d'activités mixtes"
 lang: "fr"
-version: "2013-08-28"
-source: "https://www.lexfind.ch/tolv/180181/fr"
+version: "2014-12-17"
+source: "https://www.lexfind.ch/tolv/180182/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31934"
 format: "pdf"
 ---
@@ -23,7 +23,8 @@ du 21 août 2013
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu la loi générale sur les zones de développement industriel ou d'activités mixtes, du 13 décembre 1984;
-vu la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987,
+vu la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987;
+vu l'article 2 de la loi sur l'exercice des compétences du Conseil d'Etat et l'organisation de l'administration, du 16 septembre 1993, (1)
 arrête :
 
 Chapitre I Dispositions générales
@@ -96,14 +97,22 @@ intérêt économique ou social soit établi, la fondation instruit le dossier e
 Art. 9 Gestion des zones de développement d’activités mixtes
 1 La fondation est compétente pour gérer et s'assurer de la répartition des surfaces brutes de plancher dévolues aux activités du secteur secondaire, respectivement aux activités du
 secteur tertiaire, telle que prévue par le plan directeur de zone de développement d'activités mixtes; ledit plan fixe l'échelle de l'application et les modalités de cette répartition. A cette
+
 fin, la fondation est notamment autorisée à exiger de chaque propriétaire ou superficiaire la production d'un état locatif annuel de toutes les surfaces brutes de plancher qu'il exploite en
 sa qualité de bailleur.
-
 2 Les compétences du département chargé des autorisations de construire demeurent réservées.
+Art. 9A (1) Décision du département
+Après examen de la demande définitive en autorisation de construire, le département chargé des autorisations de construire, en application de l'article 4, alinéa 1, lettre b, de la loi
+générale sur les zones de développement industriel ou d’activités mixtes, du 13 décembre 1984, fixe les conditions particulières conformément à cet article et statue sur l'application au
+projet présenté des normes de la zone de développement industriel, respectivement de la zone de développement d'activités mixtes.
 
 Chapitre V Dispositions finales et transitoires
 Art. 10 Entrée en vigueur
 Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d'avis officielle.
+Art. 11(1) Dispositions transitoires
+Modifications du 10 décembre 2014
+
+L'article 9A s'applique à toutes les demandes d'autorisation déposées après son entrée en vigueur.
 
 RSG
 
@@ -114,12 +123,19 @@ L 1 45.05
 R sur les activités admissibles en zone industrielle ou de développement industriel, respectivement en
 zone de développement d'activités mixtes
 
-Modification : néant
-
 Date
 d'adoption
-21.08.2013
 
 Entrée en
 vigueur
+
+21.08.2013
+
 28.08.2013
+
+10.12.2014
+
+17.12.2014
+
+Modifications :
+1. n. : 3°cons., 9A, 11
