@@ -4,15 +4,15 @@ sr: "946.231.172.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/394"
 title: "Ordinanza dell' 8 giugno 2012 che istituisce provvedimenti nei confronti della Siria"
 lang: "it"
-version: "2014-09-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20140910/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-394-20140910-it-pdf-a.pdf"
+version: "2014-12-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20141217/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-394-20141217-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.172.7
 Ordinanza
 che istituisce provvedimenti nei confronti della Siria
-dell’8 giugno 2012 (Stato 10 settembre 2014)
+dell’8 giugno 2012 (Stato 17 dicembre 2014)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb),
@@ -121,19 +121,23 @@ c.
 
 armi da caccia e per il tiro sportivo, nonché i relativi accessori, munizioni e
 pezzi di ricambio.
-Introdotto dal n. I dell’O del 19 dic. lug. 2012, in vigore dal 21 dic. 2012 (RU 2013 55).
-Nuovo testo giusta il n. I dell’O del 19 dic. lug. 2012, in vigore dal 21 dic. 2012
+Introdotto dal n. I dell’O del 19 dic. 2012, in vigore dal 21 dic. 2012 (RU 2013 55).
+Nuovo testo giusta il n. I dell’O del 19 dic. 2012, in vigore dal 21 dic. 2012
 (RU 2013 55).
 
 Provvedimenti nei confronti della Siria. O
 
 946.231.172.7
 
-5 L’esportazione temporanea di indumenti di protezione, inclusi i giubbotti antipro-
+5 L’esportazione temporanea di indumenti di protezione, inclusi i giubbotti anti-
 
-iettile e i caschi, destinati a un uso individuale da parte del personale delle Nazioni
-Unite, dell’Unione europea o della Confederazione, dei rappresentanti dei media e
-del personale umanitario è esclusa dai divieti di cui ai capoversi 1, 2 e 3.4
+proiettile e i caschi, destinati a un uso individuale da parte del personale delle Nazioni Unite, dell’Unione europea o della Confederazione, dei rappresentanti dei
+media e del personale umanitario è esclusa dai divieti di cui ai capoversi 1, 2 e 3.4
+6 La SECO può, d’intesa con i competenti uffici del DFAE, autorizzare deroghe ai
+
+divieti di cui ai capoversi 1–3 nella misura in cui l’attività in questione è finalizzata
+alla distruzione di armi chimiche o di impianti destinati alla fabbricazione di armi
+chimiche.5
 Art. 3
 
 Divieti concernenti il petrolio e i prodotti petroliferi
@@ -164,6 +168,9 @@ si applica ai contratti conclusi prima del 1° ottobre 2011.
 
 siriane che partecipano ad attività di cui al capoverso 4 e costituire joint venture con
 esse. Il divieto non si applica ai contratti conclusi prima del 1° ottobre 2011.
+6 La SECO può, d’intesa con i competenti uffici del DFAE, autorizzare deroghe a
+
+scopi umanitari ai divieti di cui ai capoversi 1, 2, 4 e 5.6
 Art. 4
 
 Divieti concernenti le attrezzature e le tecnologie per lo sfruttamento
@@ -175,10 +182,26 @@ e la liquefazione di gas naturale
 attrezzature o le tecnologie elencate nell’allegato 3 a qualsiasi persona, entità o organismo siriani, o per un uso in Siria.
 2 È vietato fornire assistenza tecnica o servizi di intermediazione relativi alle
 attrezzature e tecnologie elencate di cui al capoverso 1.
-3 Per rispettare i contratti esistenti la SECO, d’intesa con gli uffici competenti del
 
-Dipartimento federale degli affari esteri (DFAE), può concedere deroghe ai divieti di
-cui ai capoversi 1 e 2.
+4
+5
+6
+
+Nuovo testo giusta il n. I dell’O del 19 dic. 2012, in vigore dal 21 dic. 2012
+(RU 2013 55).
+Introdotto dal n. I dell’O del 17 dic. 2014, in vigore dal 17 dic. 2014 (RU 2015 45).
+Introdotto dal n. I dell’O del 17 dic. 2014, in vigore dal 17 dic. 2014 (RU 2015 45).
+
+3
+
+946.231.172.7
+
+Commercio con l’estero
+
+3 La SECO può, d’intesa con i competenti uffici del DFAE, autorizzare deroghe ai
+
+divieti di cui ai capoversi 1 e 2 per rispettare i contratti esistenti o adempiere a scopi
+umanitari.7
 Art. 5
 
 Divieti concernenti la produzione di energia elettrica
@@ -187,17 +210,6 @@ Divieti concernenti la produzione di energia elettrica
 
 finanziaria a qualsiasi persona, entità o organismo siriani che partecipa alla
 costruzione di nuove centrali per la produzione di energia elettrica.
-4
-
-Nuovo testo giusta il n. I dell’O del 19 dic. lug. 2012, in vigore dal 21 dic. 2012
-(RU 2013 55).
-
-3
-
-946.231.172.7
-
-Commercio con l’estero
-
 2 È vietato acquisire o aumentare partecipazioni a imprese siriane attive nella costru-
 
 zione di nuove centrali per la produzione di energia elettrica in Siria e costituire joint
@@ -207,10 +219,17 @@ tecnologia utilizzate, di cui all’allegato 4, per la costruzione o l’install
 4 È vietato fornire aiuti tecnici e finanziari, nonché mettere a disposizione assicura-
 
 zioni e riassicurazioni in relazione con la vendita, la fornitura, l’esportazione e il
-transito di attrezzature e tecnologia di cui all’allegato 4.5
-5 Per rispettare i contratti esistenti la SECO, d’intesa con gli uffici competenti del
+transito di attrezzature e tecnologia di cui all’allegato 4.8
+5 La SECO può, d’intesa con i competenti uffici del DFAE, autorizzare deroghe:
 
-DFAE, può autorizzare deroghe ai divieti di cui ai capoversi 3 e 4.
+a.
+
+ai divieti di cui ai capoversi 2–4 per rispettare i contratti esistenti;
+
+b.
+
+ai divieti di cui ai capoversi 1–4 per adempiere a scopi umanitari.9
+
 Art. 6
 
 Divieti concernenti le apparecchiature, la tecnologia e i software a
@@ -231,7 +250,24 @@ qualsiasi persona o entità che agisce per loro conto.
 4 D’intesa con gli uffici competenti del DFAE, la SECO può autorizzare deroghe ai
 
 divieti di cui ai capoversi 1 e 2, purché i beni e i servizi interessati non siano utilizzati per il controllo e l’intercettazione di Internet e del traffico telefonico.
+7
+8
+9
+
+4
+
+Nuovo testo giusta il n. I dell’O del 17 dic. 2014, in vigore dal 17 dic. 2014
+(RU 2015 45).
+Nuovo testo giusta il n. I dell’O del 19 dic. 2012, in vigore dal 21 dic. 2012
+(RU 2013 55).
+Nuovo testo giusta il n. I dell’O del 17 dic. 2014, in vigore dal 17 dic. 2014
+(RU 2015 45).
+
+Provvedimenti nei confronti della Siria. O
+
 Art. 7
+
+946.231.172.7
 
 Divieti concernenti banconote e monete
 
@@ -245,23 +281,11 @@ Divieti concernenti metalli preziosi e diamanti
 È vietato:
 a.
 
-5
-
-4
-
 vendere, fornire, trasferire o esportare, direttamente o indirettamente, metalli
 preziosi e diamanti di cui all’allegato 6 al governo della Siria, ai suoi enti,
-imprese e agenzie pubbliche, alla Banca centrale della Siria e a qualsiasi per-
-
-Nuovo testo giusta il n. I dell’O del 19 dic. lug. 2012, in vigore dal 21 dic. 2012
-(RU 2013 55).
-
-Provvedimenti nei confronti della Siria. O
-
-946.231.172.7
-
-sona, entità o organismo che agisca per loro conto o sotto la loro direzione,
+imprese e agenzie pubbliche, alla Banca centrale della Siria e a qualsiasi persona, entità o organismo che agisca per loro conto o sotto la loro direzione,
 ovvero a qualsiasi entità o organismo da essi posseduti o controllati;
+
 b.
 
 acquistare, importare o trasportare, direttamente o indirettamente, metalli
@@ -279,6 +303,44 @@ Divieti concernenti la fornitura di beni di lusso
 
 Sono vietati la vendita, la fornitura, l’esportazione e il transito di beni di lusso di cui
 all’allegato 8 verso la Siria.
+Art. 9a10
+
+Divieti in materia di beni culturali
+
+1 Sono vietati l’importazione, l’esportazione, il transito, la vendita, la distribuzione,
+
+l’intermediazione e l’acquisto di beni culturali appartenenti al patrimonio culturale
+della Siria e di altri beni che abbiano rilevanza archeologica, storica, culturale e
+religiosa, o costituiscano una rarità scientifica, compresi quelli elencati nell’allegato 9, qualora si possa ragionevolmente sospettare che i beni:
+a.
+
+siano stati rubati o sottratti ai legittimi proprietari;
+
+b.
+
+siano stati esportati illegalmente dalla Siria.
+
+2 Si può ragionevolmente sospettare che i beni siano usciti illegalmente dalla Siria in
+
+particolare se costituiscono parte integrante delle collezioni pubbliche figuranti negli
+inventari di musei, archivi, biblioteche o istituzioni religiose della Siria.
+3 Il divieto di cui al capoverso 1 non si applica se si può dimostrare che:
+
+a.
+10
+
+i beni culturali sono stati esportati dalla Siria prima del 19 maggio 2011;
+Introdotto dal n. I dell’O del 17 dic. 2014, in vigore dal 17 dic. 2014 (RU 2015 45).
+
+5
+
+946.231.172.7
+b.
+
+Commercio con l’estero
+
+i beni culturali vengono restituiti ai legittimi proprietari in Siria in condizioni
+di sicurezza.
 
 Sezione 3:
 Blocco dei valori patrimoniali e divieto di metterli a disposizione
@@ -311,28 +373,27 @@ d.
 
 tutelare interessi svizzeri;
 
-e.6
-
-sostenere finanziariamente i cittadini siriani non menzionati nell’allegato 7
+e.11 sostenere finanziariamente i cittadini siriani non menzionati nell’allegato 7
 che, in Svizzera:
 1. seguono una formazione generale o professionale, oppure
-2. effettuano attività di ricerca universitaria.
-
+2. effettuano attività di ricerca universitaria;
+f.12 utilizzarli a scopi umanitari;
+g.13 distruggere armi chimiche o impianti destinati alla fabbricazione di armi
+chimiche;
+h.14 adempiere agli scopi ufficiali di missioni diplomatiche o consolari siriane.
 4 La SECO, eccezionalmente, può autorizzare la liberazione di risorse economiche e
 
 averi bloccati della Banca centrale della Siria o risorse economiche e averi bloccati
-6
-
-Introdotta dal n. I dell’O del 19 dic. lug. 2012, in vigore dal 21 dic. 2012 (RU 2013 55).
-
-5
-
-946.231.172.7
-
-Commercio con l’estero
-
 da essa detenuti nonché la messa a disposizione di averi e risorse economiche alla
 Banca centrale della Siria per:
+
+11
+12
+13
+14
+
+6
+
 a.
 
 la fornitura di liquidità a istituti di credito e finanziari per il finanziamento di
@@ -342,7 +403,16 @@ b.
 
 l’impiego di crediti commerciali;
 
+Introdotta dal n. I dell’O del 19 dic. 2012, in vigore dal 21 dic. 2012 (RU 2013 55).
+Introdotta dal n. I dell’O del 17 dic. 2014, in vigore dal 17 dic. 2014 (RU 2015 45).
+Introdotta dal n. I dell’O del 17 dic. 2014, in vigore dal 17 dic. 2014 (RU 2015 45).
+Introdotta dal n. I dell’O del 17 dic. 2014, in vigore dal 17 dic. 2014 (RU 2015 45).
+
+Provvedimenti nei confronti della Siria. O
+
 c.
+
+946.231.172.7
 
 l’adempimento di contratti commerciali, purché il pagamento non contribuisca ad una delle attività proibite dalla presente ordinanza.
 
@@ -390,17 +460,34 @@ persona o un’organizzazione di cui al capoverso 1.
 vietato assistere una persona o un’organizzazione di cui al capoverso 1
 nell’emissione di obbligazioni pubbliche o garantite dalle autorità pubbliche prestando servizi di intermediazione, pubblicità o qualsiasi altro servizio relativo a dette
 obbligazioni.
+Art. 12a15
+
+Restrizione al sostegno finanziario al commercio
+
+1 L’Assicurazione svizzera contro i rischi delle esportazioni non contrae impegni a
+
+medio e lungo termine a copertura di operazioni con la Siria.
+2 Pone limitazioni allorché assume impegni a breve termine a copertura di opera-
+
+zioni con la Siria.
 Art. 13
 
 Relazioni bancarie vietate con la Siria
 
 1 Alle banche è fatto divieto di:
 
-6
-
 a.
+15
 
 aprire un conto presso una banca siriana;
+
+Introdotto dal n. I dell’O del 17 dic. 2014, in vigore dal 17 dic. 2014 (RU 2015 45).
+
+7
+
+946.231.172.7
+
+Commercio con l’estero
 
 b.
 
@@ -410,11 +497,7 @@ c.
 
 aprire una rappresentanza, una succursale o una filiale in Siria;
 
-Provvedimenti nei confronti della Siria. O
-
 d.
-
-946.231.172.7
 
 costituire una joint venture con una banca siriana.
 
@@ -429,6 +512,12 @@ b.
 acquisire una partecipazione o un qualsiasi altro diritto di proprietà in una
 banca.
 
+Art. 13a16
+
+Deroghe a scopi umanitari
+
+La SECO può, d’intesa con i competenti uffici del DFAE, autorizzare deroghe a
+scopi umanitari ai divieti di cui agli articoli 12–13.
 Art. 14
 
 Divieti concernenti assicurazioni e riassicurazioni
@@ -458,11 +547,25 @@ proprietari di navi, aeromobili o veicoli noleggiati da una persona o da un’or
 della presente ordinanza possono essere rispettati.
 
 Sezione 4: Ulteriori restrizioni
-Art. 157
+Art. 1517
 
 Divieti concernenti il traffico aereo
 
 1 Gli aeroporti svizzeri sono chiusi a tutti i voli effettuati dalla Syrian Arab Airlines.
+
+16
+17
+
+8
+
+Introdotto dal n. I dell’O del 17 dic. 2014, in vigore dal 17 dic. 2014 (RU 2015 45).
+Nuovo testo giusta il n. I dell’O del 19 dic. 2012, in vigore dal 21 dic. 2012
+(RU 2013 55).
+
+Provvedimenti nei confronti della Siria. O
+
+946.231.172.7
+
 2 Gli aeroporti sono inoltre chiusi a tutti i voli merci effettuati da imprese di trasporti
 
 siriane, ad eccezione dei voli misti passeggeri-merci.
@@ -474,24 +577,14 @@ Divieto di soddisfare determinati crediti
 
 È vietato soddisfare crediti di persone od organizzazioni siriane se vi è correlazione
 tra queste e un contratto o un’attività la cui esecuzione viene direttamente o indirettamente impedita o pregiudicata da misure previste dalla presente ordinanza.
-7
-
-Nuovo testo giusta il n. I dell’O del 19 dic. lug. 2012, in vigore dal 21 dic. 2012
-(RU 2013 55).
-
-7
-
-946.231.172.7
 Art. 17
-
-Commercio con l’estero
 
 Divieto d’entrata e di transito
 
 1 L’entrata in Svizzera o il transito attraverso la Svizzera sono vietati alle persone
 
 fisiche di cui all’allegato 7.
-2 L’Ufficio federale della migrazione (UFM) può concedere deroghe:
+2 La Segreteria di Stato della migrazione (SEM)18 può concedere deroghe:
 
 a.
 
@@ -506,24 +599,45 @@ c.
 per tutelare interessi svizzeri.
 
 Sezione 5: Esecuzione e disposizioni penali
-Art. 18
+Art. 1819
 
 Controllo ed esecuzione
 
-1 La SECO sorveglia l’esecuzione delle misure coercitive di cui agli articoli 2–14
+1 La SECO sorveglia l’esecuzione delle misure coercitive di cui agli articoli 2–9,
 
-e 16.
-L’Ufficio federale dell’aviazione civile sorveglia l’esecuzione delle misure di cui
-all’articolo 15.8
+10–14 e 16.
+2 L’Ufficio federale dell’aviazione civile sorveglia l’esecuzione delle misure di cui
 
-2
+all’articolo 15.
+3 La SEM sorveglia l’esecuzione del divieto di entrata e di transito di cui all’arti-
 
-3 L’UFM sorveglia l’esecuzione del divieto di entrata e di transito di cui all’articolo 17.
-4 Il controllo al confine è di competenza dell’Amministrazione federale delle dogane.
-5 Su indicazione della SECO, le autorità competenti adottano i provvedimenti necessari al blocco delle risorse economiche, ad esempio la menzione nel registro fondiario di un divieto di disporre dei beni, oppure il pignoramento o il suggellamento di
+colo 17.
+4 L’Ufficio federale della cultura sorveglia l’esecuzione delle misure coercitive di
+
+cui all’articolo 9a.
+5 Il
+
+controllo al confine è di competenza dell’Amministrazione federale delle
+dogane.
+
+6 Su indicazione della SECO, le autorità competenti adottano i provvedimenti necessari al blocco delle risorse economiche, ad esempio la menzione nel registro fondiario di un divieto di disporre dei beni, oppure il pignoramento o il suggellamento di
 beni di lusso.
+18
 
+19
+
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
+3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal
+1° gen. 2015. Di detta mod. é tenuto conto in tutto il presente testo.
+Nuovo testo giusta il n. I dell’O del 17 dic. 2014, in vigore dal 17 dic. 2014
+(RU 2015 45).
+
+9
+
+946.231.172.7
 Art. 19
+
+Commercio con l’estero
 
 Dichiarazioni obbligatorie
 
@@ -543,19 +657,9 @@ Disposizioni penali
 3 Le infrazioni di cui ai capoversi 1 e 2 sono perseguite e giudicate dalla SECO; essa
 
 può ordinare sequestri o confische.
-8
 
-8
-
-Nuovo testo giusta il n. I dell’O del 19 dic. lug. 2012, in vigore dal 21 dic. 2012
-(RU 2013 55).
-
-Provvedimenti nei confronti della Siria. O
-
-946.231.172.7
-
-Sezione 6: Pubblicazione e disposizioni finali9
-Art. 20a10
+Sezione 6: Pubblicazione e disposizioni finali20
+Art. 20a21
 
 Pubblicazione
 
@@ -565,7 +669,7 @@ Art. 21
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 18 maggio 201111 che istituisce provvedimenti nei confronti della
+L’ordinanza del 18 maggio 201122 che istituisce provvedimenti nei confronti della
 Siria è abrogata.
 Art. 22
 
@@ -573,9 +677,11 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 9 giugno 2012.
 
-9
+20
+21
+22
+
 10
-11
 
 Nuovo testo giusta il n. I 18 dell’O del 19 dic. 2012 sulla modifica della pubblicazione
 degli allegati alle ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255).
@@ -583,12 +689,9 @@ Introdotto dal n. I 18 dell’O del 19 dic. 2012 sulla modifica della pubblicazi
 allegati alle ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255).
 [RU 2011 2193 4483 4515 6269, 2012 1209 2339 3257]
 
-9
+Provvedimenti nei confronti della Siria. O
 
 946.231.172.7
-
-Commercio con l’estero
-
 Allegato 1
 (art. 2 cpv. 2)
 
@@ -596,8 +699,8 @@ Beni che possono essere utilizzati per la repressione interna
 1
 
 Bombe e bombe a mano non menzionate nell’allegato 1 dell’ordinanza del 25
-febbraio 199812 sul materiale bellico (OMB) e nell’allegato 3 dell’ordinanza
-del 25 giugno 199713 sul controllo dei beni a duplice impiego (OBDI).
+febbraio 199823 sul materiale bellico (OMB) e nell’allegato 3 dell’ordinanza
+del 25 giugno 199724 sul controllo dei beni a duplice impiego (OBDI).
 
 2
 
@@ -634,22 +737,22 @@ I seguenti equipaggiamenti di protezione, non menzionati al punto ML 13
 dell’allegato 3 OBDI e non appositamente progettati per discipline sportive o a
 fini di sicurezza e di lavoro:
 
-12
-13
+23
+24
 
 RS 514.511
 RS 946.202.1. L’all. 3 OBDI può essere consultato sul seguente sito Internet:
 www.seco.admin.ch (>Temi > Politica economica esterna > Controlli delle esportazioni >
 Prodotti industriali > Leggi ed elenchi dei beni).
 
-10
+11
 
-Provvedimenti nei confronti della Siria. O
+946.231.172.7
 
 4.1
 4.2
 
-946.231.172.7
+Commercio con l’estero
 
 giubbotti antiproiettile con protezione balistica e/o protezione contro gli
 attacchi all’arma bianca;
@@ -712,14 +815,14 @@ elettriche che l’utente porta con sé per autodifesa.
 
 13
 
+12
+
 Sostanze destinate a fini antisommossa o di autodifesa e relativa attrezzatura
 portatile per il loro rilascio:
 
-11
+Provvedimenti nei confronti della Siria. O
 
 946.231.172.7
-
-Commercio con l’estero
 
 13.1 dispositivi portatili a fini antisommossa o di autodifesa mediante somministrazione o rilascio di una sostanza chimica paralizzante, non menzionati al numero 1 dell’allegato 5 OBDI.
 Sono esclusi i dispositivi portatili individuali, anche quando contengano
@@ -736,11 +839,12 @@ presente elenco.
 Tecnologia specifica destinata allo sviluppo, alla fabbricazione e all’utilizzo
 degli articoli di cui al presente elenco.
 
-12
-
-Provvedimenti nei confronti della Siria. O
+13
 
 946.231.172.7
+
+Commercio con l’estero
+
 Allegato 2
 (art. 3 cpv. 1)
 
@@ -782,12 +886,11 @@ rocce asfaltiche;
 Miscele bituminose a base di asfalto o di bitume naturali, di bitume di petrolio, di catrame minerale o di pece di catrame minerale
 (ad esempio: mastici bituminosi, «cut-backs»).
 
-13
+14
+
+Provvedimenti nei confronti della Siria. O
 
 946.231.172.7
-
-Commercio con l’estero
-
 Allegato 3
 (art. 4 cpv. 1)
 
@@ -824,11 +927,11 @@ adattati per acquisire dati ai fini della prospezione del petrolio e del gas, e 
 e di gas, compresi sensori usati per le misurazioni durante la perforazione e attrezzature associate, appositamente progettate per acquisire e conservare i dati rilevati da
 tali sensori.
 
-14
-
-Provvedimenti nei confronti della Siria. O
+15
 
 946.231.172.7
+
+Commercio con l’estero
 
 3. Attrezzature per la perforazione progettate per formazioni rocciose, specificamente ai fini della prospezione o della produzione di petrolio, gas naturale ed altri
 idrocarburi di origine naturale.
@@ -871,11 +974,11 @@ dell’American Petroleum Institute e/o alla specifica 13268 dell’Organizzazio
 internazionale per la standardizzazione (ISO) relative ai sistemi di controllo della
 produzione sottomarina.
 
-15
+16
+
+Provvedimenti nei confronti della Siria. O
 
 946.231.172.7
-
-Commercio con l’estero
 
 11. Pompe, solitamente ad alta capacità e/o ad alta pressione (superiore a 0,3 m3
 /min e/o 40 bar), appositamente progettate per pompare fanghi di perforazione e/o
@@ -916,11 +1019,11 @@ valutare le caratteristiche fisiche e il comportamento dei reservoir di petrolio
 gas.
 3. «Software» appositamente progettato per l’«utilizzazione» di impianti di produzione e trattamento del petrolio o loro specifiche sotto-unità.
 
-16
-
-Provvedimenti nei confronti della Siria. O
+17
 
 946.231.172.7
+
+Commercio con l’estero
 
 1. E. Tecnologia
 1. «Tecnologia» «necessaria» per lo «sviluppo», la «produzione» e l’«utilizzazione»
@@ -964,11 +1067,11 @@ tal fine.
 9. Impianti di idrotrattamento appositamente progettati per la desolforazione di
 benzina, tagli di gasolio e kerosene e componenti appositamente progettati a tal fine.
 
-17
+18
+
+Provvedimenti nei confronti della Siria. O
 
 946.231.172.7
-
-Commercio con l’estero
 
 10. Impianti di reforming catalitico appositamente progettati per la conversione di
 benzina desolforata in benzina ad elevato numero di ottano, e componenti appositamente progettati a tal fine.
@@ -1014,11 +1117,11 @@ serbatoi a tetto galleggiante.
 benzina ad elevato numero di ottano a partire da idrocarburi leggeri, e componenti
 appositamente progettati a tal fine.
 
-18
-
-Provvedimenti nei confronti della Siria. O
+19
 
 946.231.172.7
+
+Commercio con l’estero
 
 2. B. Attrezzature per test ed ispezioni
 1. Attrezzature appositamente progettate per testare ed analizzare le qualità (proprietà) del petrolio greggio e dei combustibili.
@@ -1067,11 +1170,11 @@ l’«utilizzazione» di impianti di raffinazione del petrolio (e loro sotto-uni
 2. «Tecnologia» di liquefazione del gas naturale, compresa la «tecnologia» necessaria per lo «sviluppo», la «produzione» o l’«utilizzazione» di impianti di GNL.
 3. «Tecnologia» di trasporto del gas naturale liquefatto.
 
-19
+20
+
+Provvedimenti nei confronti della Siria. O
 
 946.231.172.7
-
-Commercio con l’estero
 
 4. «Tecnologia» «necessaria» per lo «sviluppo», la «produzione» o l’«utilizzazione» di navi appositamente progettate per il trasporto marittimo di gas naturale
 liquefatto.
@@ -1081,11 +1184,12 @@ liquefatto.
 6.2. Tecnologia di reforming catalitico e di isomerizzazione;
 6.3. Tecnologia di cracking catalitico e termico.
 
-20
-
-Provvedimenti nei confronti della Siria. O
+21
 
 946.231.172.7
+
+Commercio con l’estero
+
 Allegato 4
 (art. 5 cpv. 3–4)
 
@@ -1108,12 +1212,11 @@ ex 8501
 Tutti i motori e i generatori elettrici di potenza superiore a 3 MW
 o 5 000 kVA
 
-21
+22
+
+Provvedimenti nei confronti della Siria. O
 
 946.231.172.7
-
-Commercio con l’estero
-
 Allegato 5
 (art. 6 cpv. 1)
 
@@ -1139,9 +1242,6 @@ Per «apparecchiature, tecnologie e software» impiegati a scopo di sorveglianza
 intende quanto segue:
 
 A. Elenco delle apparecchiature
-
-22
-
 –
 
 apparecchiature per l’ispezione approfondita di pacchetti;
@@ -1167,42 +1267,46 @@ apparecchiature per la propagazione a distanza di virus informatici;
 
 apparecchiature per riconoscimento/trattamento vocale;
 
-Provvedimenti nei confronti della Siria. O
-
-14
-
-15
-
-16
-
-17
-18
-19
-20
-21
-22
 23
-24
-25
-26
-27
 
 946.231.172.7
 
+25
+
+26
+
+27
+
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+
+24
+
+Commercio con l’estero
+
 –
 
-apparecchiature per intercettazione e controllo IMSI14, MSISDN15, IMEI16
-und TMSI17;
+apparecchiature per intercettazione e controllo IMSI25, MSISDN26, IMEI27
+und TMSI28;
 
 –
 
-apparecchiature per intercettazione e controllo tattici SMS18/GSM19/
-GPS20/GPRS21/UMTS22/ CDMA23/PSTN24;
+apparecchiature per intercettazione e controllo tattici SMS29/GSM30/
+GPS31/GPRS32/UMTS33/ CDMA34/PSTN35;
 
 –
 
-apparecchiature per intercettazione e controllo di informazioni DHCP25/
-SMTP26 und GTP27;
+apparecchiature per intercettazione e controllo di informazioni DHCP36/
+SMTP37 und GTP38;
 
 –
 
@@ -1257,11 +1361,9 @@ DHCP è la sigla di «Dinamyc Host Configuration Protocol» (protocollo di confi
 SMTP è la sigla di «Simple Mail Transfer Protocol» (protocollo semplice per il trasferimento di posta).
 GTP è la sigla di «GPRS Tunneling Protocol» (protocollo di tunneling per il GPRS).
 
-23
+Provvedimenti nei confronti della Siria. O
 
 946.231.172.7
-
-Commercio con l’estero
 
 B. «Software» per lo «sviluppo», la «produzione» o l’«utilizzazione»
 delle apparecchiature specificate sopra in A.
@@ -1275,11 +1377,12 @@ Ai fini del presente allegato, per «controllo» si intende l’acquisizione, l�
 la decodificazione, la registrazione, il trattamento, l’analisi e l’archiviazione del
 contenuto di una chiamata o dei dati della rete.
 
-24
-
-Provvedimenti nei confronti della Siria. O
+25
 
 946.231.172.7
+
+Commercio con l’estero
+
 Allegato 6
 (art. 8)
 
@@ -1323,32 +1426,33 @@ ricoperti di metalli preziosi; altri cascami ed avanzi contenenti
 metalli preziosi o composti di metalli preziosi dei tipi utilizzati
 principalmente per il recupero dei metalli preziosi.
 
-25
+26
 
 946.231.172.7
 
-Commercio con l’estero
+Provvedimenti nei confronti della Siria. O
 
-Allegato 728
+Allegato 739
 (art. 10 cpv. 1, 17 cpv. 1)
 
 Persone fisiche interessate dalle sanzioni finanziarie e
 dal divieto di entrata e di transito nonché imprese e
 organizzazioni interessate dalle sanzioni finanziarie
 
-28
+39
 
-26
-
-Non pubblicato nella RU (vedi RU 2013 255 583 1369 3675, 2014 1891 2477 2941). È
-possibile ordinare il contenuto dell’allegato presso il settore Sanzioni della SECO,
+Non pubblicato nella RU (vedi RU 2013 255 583 1369 3675, 2014 1891 2477 2941
+4699). È possibile ordinare il contenuto dell’all. presso il settore Sanzioni della SECO,
 Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet:
 www.seco.admin.ch > Temi > Politica economica esterna > Sanzioni / Embarghi.
 
-Provvedimenti nei confronti della Siria. O
+27
 
 946.231.172.7
-Allegato 829
+
+Commercio con l’estero
+
+Allegato 840
 (art. 9)
 
 Beni di lusso
@@ -1395,6 +1499,9 @@ ex 7118 90
 7114, ex 7115,
 ex 8214, ex 8215,
 ex 9370
+6911 10 00,
+ex 6912 00 30,
+ex 6912 00 50
 
 Cavalli di razza pura
 Caviale e suoi succedanei; nel caso dei succedanei del caviale, se i
@@ -1403,8 +1510,9 @@ Tartufi
 Vini, acquaviti ed altre bevande contenenti alcole di distillazione il cui
 prezzo di vendita è superiore a 65 CHF per litro
 
-6911 10 00,
-29
+40
+
+28
 
 Sigari e sigaretti il cui prezzo unitario di vendita è superiore a 15 CHF
 Profumi e acque da toletta, il cui prezzo unitario di vendita è superiore a
@@ -1421,27 +1529,20 @@ oreficeria
 Monete e banconote non aventi corso legale
 Articoli di coltelleria di metalli preziosi o placcati/ricoperti di metalli
 preziosi
-
 Vasellame di porcellana, di gres, di maiolica o di terraglia, il cui prezzo
+unitario di vendita è superiore a 600 CHF
 
 Nuovo testo giusta il n. I cpv. 2 dell’O del DFE del 16 lug. 2012, in vigore dal
 18 lug. 2012 (RU 2012 4061).
 
-27
+Provvedimenti nei confronti della Siria. O
 
 946.231.172.7
-
-Commercio con l’estero
 
 Voce di tariffa
 doganale:
 
 Designazione delle merci
-
-ex 6912 00 30,
-ex 6912 00 50
-
-unitario di vendita è superiore a 600 CHF
 
 ex 7009 91 00,
 ex 7009 92 00,
@@ -1486,6 +1587,9 @@ Articoli di cristallo al piombo il cui prezzo unitario di vendita è superiore a
 
 97
 
+Oggetti d’arte, da collezione o di antichità
+Articoli ed attrezzature per lo sci, il golf, gli sport subacquei ed acquatici, se il prezzo unitario di vendita è superiore a 600 CHF
+
 ex 4015 19 00,
 ex 4015 90 00,
 ex 6112 20 00,
@@ -1499,8 +1603,8 @@ ex 6210 20 00,
 ex 6210 30 00,
 ex 6210 40 00,
 ex 6210 50 00,
-
-28
+ex 6211 11 00,
+ex 6211 12 00,
 
 Veicoli di lusso per il trasporto terrestre, aereo o marittimo di persone, e
 loro accessori; nel caso dei veicoli nuovi, se i prezzi di vendita sono
@@ -1510,16 +1614,13 @@ sono superiori a 20 000 CHF
 Orologi pregiati e loro parti se il prezzo unitario di vendita è superiore a
 1000 CHF
 
-Oggetti d’arte, da collezione o di antichità
-Articoli ed attrezzature per lo sci, il golf, gli sport subacquei ed acquatici, se il prezzo unitario di vendita è superiore a 600 CHF
+29
 
-Provvedimenti nei confronti della Siria. O
+946.231.172.7
 
 Voce di tariffa
 doganale:
 
-ex 6211 11 00,
-ex 6211 12 00,
 ex 6211 20,
 ex 6211 32 90,
 ex 6211 33 90,
@@ -1547,7 +1648,9 @@ ex 9504 30,
 ex 9504 40 00,
 ex 9504 90 80
 
-946.231.172.7
+30
+
+Commercio con l’estero
 
 Designazione delle merci
 
@@ -1555,10 +1658,117 @@ Articoli ed attrezzature per il biliardo, il bowling automatico, i giochi
 per casinò ed i giochi azionati da monete o banconote, se il prezzo
 unitario di vendita è superiore a 600 CHF
 
-29
+Provvedimenti nei confronti della Siria. O
+
+946.231.172.7
+Allegato 941
+(art. 9a cpv. 1)
+
+Beni culturali
+Sono considerati beni culturali ai sensi dell’articolo 9a:
+1.
+
+Reperti archeologici aventi più di 100 anni, provenienti da
+– scavi e scoperte terrestri o sottomarini,
+– siti archeologici,
+– collezioni archeologiche;
+
+2.
+
+Elementi costituenti parte integrante di monumenti artistici, storici o religiosi e provenienti dallo smembramento dei monumenti stessi, aventi più di
+100 anni;
+
+3.
+
+Quadri e pitture, diversi da quelli di cui ai numeri 4 o 5, fatti interamente a
+mano su qualsiasi supporto e con qualsiasi materiale, aventi più di 50 anni e
+non appartenenti all’autore;
+
+4.
+
+Acquerelli, guazzi e pastelli fatti interamente a mano su qualsiasi supporto,
+aventi più di 50 anni e non appartenenti all’autore;
+
+5.
+
+Mosaici, diversi da quelli di cui ai numeri 1 o 2, fatti interamente a mano,
+con qualsiasi materiale, e disegni fatti interamente a mano su qualsiasi supporto e con qualsiasi materiale, aventi più di 50 anni e non appartenenti
+all’autore;
+
+6.
+
+Incisioni, stampe, serigrafie e litografie originali e relative matrici, nonché
+manifesti originali, aventi più di 50 anni e non appartenenti all’autore;
+
+7.
+
+Opere originali dell’arte statuaria o dell’arte scultoria e copie ottenute con il
+medesimo procedimento dell’originale diverse da quelle di cui al numero 1,
+aventi più di 50 anni e non appartenenti all’autore;
+
+8.
+
+Fotografie, film e relativi negativi, aventi più di 50 anni e non appartenenti
+all’autore;
+
+9.
+
+Incunaboli e manoscritti, compresi le carte geografiche e gli spartiti musicali, isolati o in collezione, aventi più di 50 anni e non appartenenti all’autore;
+
+10.
+
+Libri aventi più di 100 anni, isolati o in collezione;
+
+11.
+
+Carte geografiche stampate aventi più di 200 anni;
+
+12.
+
+Archivi di qualsiasi natura e supporto, comprendenti elementi aventi più di
+50 anni;
+
+13.
+
+a.
+b.
+
+41
+
+collezioni ed esemplari provenienti da collezioni di zoologia, botanica,
+mineralogia, anatomia;
+collezioni aventi interesse storico, paleontologico, etnografico o
+numismatico;
+
+Introdotto dal n. II dell’O del 17 dic. 2014, in vigore dal 17 dic. 2014 (RU 2015 45).
+
+31
 
 946.231.172.7
 
-30
-
 Commercio con l’estero
+
+14.
+
+Mezzi di trasporto aventi più di 75 anni;
+
+15.
+
+Altri oggetti d’antiquariato diversi da quelli di cui ai numeri da 1 a 14:
+a. aventi fra 50 e 100 anni:
+– giocattoli, giochi
+– articoli di vetro
+– articoli di oreficeria
+– mobili
+– strumenti ottici, fotografici o cinematografici
+– strumenti musicali
+– orologeria
+– opere in legno
+– prodotti ceramici
+– arazzi
+– tappeti
+– carta da parati
+– armi,
+b. aventi più di 100 anni.
+
+32
