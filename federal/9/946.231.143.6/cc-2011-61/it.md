@@ -4,8 +4,8 @@ sr: "946.231.143.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/61"
 title: "Ordinanza del 19 gennaio 2011 che istituisce provvedimenti nei confronti della Repubblica Islamica dell'Iran"
 lang: "it"
-version: "2014-12-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/61/20141213/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-61-20141213-it-pdf-a.pdf"
+version: "2014-12-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/61/20141217/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-61-20141217-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza
 che istituisce provvedimenti nei confronti della
 Repubblica Islamica dell’Iran
-del 19 gennaio 2011 (Stato 13 dicembre 2014)
+del 19 gennaio 2011 (Stato 17 dicembre 2014)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb),
@@ -36,36 +36,41 @@ l’impiego degli averi, fatte salve le normali operazioni effettuate dagli isti
 finanziari;
 
 c.2 trasferimento di averi: qualsiasi transazione effettuata per via non elettronica, ad esempio mediante contanti e assegni o per via elettronica per conto
-di un ordinante, da un prestatore di servizi di pagamento allo scopo di mettere gli averi a disposizione del beneficiario del pagamento presso un prestatore di servizi di pagamento; l’ordinante e il beneficiario possono essere la
-medesima persona;
+di un ordinante, da un prestatore di servizi di pagamento allo scopo di mettere gli averi a disposizione del beneficiario del pagamento; l’ordinante e il
+beneficiario possono essere la medesima persona;
 d.
 
 banca iraniana:
 1. una banca con sede nella Repubblica Islamica dell’Iran (Iran), compresa la Banca centrale dell’Iran,
 2. le succursali e le filiali di una banca con sede in Iran,
-3. una banca non avente sede in Iran, ma controllata da persone od organizzazioni con sede in Iran;
+3. una banca non avente sede in Iran, ma controllata da persone od or-
+
+ganizzazioni con sede in Iran;
 
 RU 2011 383
 1
 RS 946.231
 2
-Nuovo testo giusta il n. I dell’O del 4 lug. 2012, in vigore dal 6 lug. 2012
-(RU 2012 3869).
+Nuovo testo giusta il n. I dell’O del 29 gen. 2014, in vigore dal 30 gen. 2014 sino al
+12 ago. 2015 (RU 2014 433 2609 4695).
 
 1
 
 946.231.143.6
+e.
 
 Commercio con l’estero
 
-e.
-
 persona od organizzazione iraniana:
 1. lo Stato iraniano e qualsiasi ente pubblico dell’Iran,
-2. qualsiasi persona fisica che si trovi o risieda in Iran,
+2.3 qualsiasi persona fisica che si trovi o risieda in Iran, tranne il personale
+diplomatico della Svizzera e di Stati terzi ufficialmente in funzione in
+Iran,
 3. qualsiasi persona giuridica od organizzazione con sede in Iran,
-4. qualsiasi persona giuridica od organizzazione, dentro o fuori dell’Iran,
-posseduta o controllata, direttamente o indirettamente, da una o più delle persone od organizzazioni suddette;
+4. qualsiasi persona giuridica od organizzazione, dentro o fuori
+
+dell’Iran, posseduta o controllata, direttamente o indirettamente, da
+una o più delle persone od organizzazioni suddette;
 
 f.
 
@@ -115,17 +120,19 @@ b.
 le transazioni commissionate dal programma di Cooperazione tecnica
 dell’Agenzia internazionale per l’energia atomica (AIEA);
 
-c.
-
-i beni che, sulla base degli impegni della Svizzera nell’ambito della Convenzione del 13 gennaio 19933 sulle armi chimiche (CAC), sono destinati a un
-uso in Iran.
-RS 0.515.08
+Nuovo testo giusta il n. I dell’O del 29 gen. 2014, in vigore dal 30 gen. 2014 sino al
+12 ago. 2015 (RU 2014 433 2609 4695).
 
 Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
 
+c.
+
 946.231.143.6
 
-5 La Segreteria di Stato dell’economia (SECO)4 può autorizzare, procedendo secondo l’articolo 16 dell’ordinanza del 25 giugno 19975 sul controllo dei beni a duplice
+i beni che, sulla base degli impegni della Svizzera nell’ambito della Convenzione del 13 gennaio 19934 sulle armi chimiche (CAC), sono destinati a un
+uso in Iran.
+
+5 La Segreteria di Stato dell’economia (SECO)5 può autorizzare, procedendo secondo l’articolo 16 dell’ordinanza del 25 giugno 19976 sul controllo dei beni a duplice
 impiego (OBDI), nonché in conformità alle decisioni del Consiglio di sicurezza
 dell’ONU o del suo comitato competente in materia di sanzioni, eventuali deroghe ai
 divieti di cui ai capoversi 1–3.
@@ -182,13 +189,13 @@ potrebbero essere utilizzati per la repressione interna
 
 vietati la vendita, la fornitura, l’esportazione e il transito di materiale
 d’armamento d’ogni genere, compresi armi e munizioni, veicoli ed equipaggiamento
-militari, attrezzature paramilitari, nonché i relativi accessori e pezzi di ricambio a
-persone od organizzazioni iraniane o per un uso in Iran.
 
 4
-
 5
 
+6
+
+RS 0.515.08
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta mod.
 è tenuto conto in tutto il presente testo.
@@ -200,6 +207,8 @@ RS 946.202.1
 
 Commercio con l’estero
 
+militari, attrezzature paramilitari, nonché i relativi accessori e pezzi di ricambio a
+persone od organizzazioni iraniane o per un uso in Iran.
 2 Sono vietati la vendita, la fornitura, l’esportazione e il transito a destinazione
 
 dell’Iran di beni di cui all’allegato 3 che potrebbero essere utilizzati per la repressione interna.
@@ -228,7 +237,7 @@ b.
 armi da caccia e per il tiro sportivo, nonché i relativi accessori, munizioni e
 pezzi di ricambio.
 
-Art. 5a6
+Art. 5a7
 
 Divieti concernenti le apparecchiature, la tecnologia e i software a
 fine di ispezione
@@ -246,11 +255,8 @@ concernenti la vendita, la fornitura, l’esportazione, il transito, la messa a 
 municazioni o di comunicazioni Internet al governo dell’Iran, ai suoi enti, imprese e
 agenzie pubblici nonché a qualsiasi persona od organizzazione che agisca per loro
 conto o sotto la loro direzione.
-4 D’intesa con gli uffici competenti del DFAE, la SECO può autorizzare deroghe ai
 
-divieti di cui ai capoversi 1 e 2, purché i beni e i servizi interessati non siano utilizzati per il controllo e l’intercettazione di Internet e del traffico telefonico.
-
-6
+7
 
 4
 
@@ -258,12 +264,15 @@ Introdotto dal n. I dell’O del 4 lug. 2012, in vigore dal 6 lug. 2012 (RU 2012
 
 Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
 
-Art. 6
-
 946.231.143.6
 
+4 D’intesa con gli uffici competenti del DFAE, la SECO può autorizzare deroghe ai
+
+divieti di cui ai capoversi 1 e 2, purché i beni e i servizi interessati non siano utilizzati per il controllo e l’intercettazione di Internet e del traffico telefonico.
+Art. 6
+
 Divieto di fornire beni all’industria petrolifera, petrolchimica e del
-gas7
+gas8
 
 1 Sono vietati la vendita, la fornitura, l’esportazione e il transito di beni di cui
 
@@ -283,73 +292,73 @@ di cui all’allegato 4, parti A e B, per contratti conclusi prima del 20 gennai
 
 b.
 
-di cui all’allegato 4, parte C, per contratti conclusi prima del 6 luglio 2012.8
+di cui all’allegato 4, parte C, per contratti conclusi prima del 6 luglio 2012.9
 
-Art. 6a9
+Art. 6a10
 
-Obbligo di notifica concernente il petrolio, i prodotti petroliferi e
-petrolchimici
+Obbligo di notifica concernente il petrolio e i prodotti petroliferi11
 
 1 Occorre notificare tempestivamente alla SECO:
 
 a.
 
-l’acquisto, la vendita, l’importazione o il trasporto di petrolio o di prodotti
-petroliferi di cui all’allegato 4a, nonché di prodotti petrolchimici di cui
-all’allegato 4b, qualora tali prodotti si trovino in Iran, siano originari
-dell’Iran o siano stati esportati dall’Iran;
+l’acquisto, la vendita o l’importazione di petrolio o di prodotti petroliferi di
+cui all’allegato 4a, qualora tali prodotti si trovino in Iran, siano originari
+dell’Iran o siano stati esportati dall’Iran.
 
 b.
 
 la messa a disposizione diretta e indiretta di mezzi finanziari, prestazioni
-finanziarie o di altri sostegni finanziari, inclusi i derivati, nonché di assicurazioni e riassicurazioni relative alle attività di cui alla lettera a.
+finanziarie o di altri sostegni finanziari, inclusi i derivati, relativi alle attività
+di cui alla lettera a.12
 
 2 Le notifiche devono contenere dati dettagliati sulle parti coinvolte nell’affare, non-
 
 ché sull’oggetto e sul valore dello stesso.
-Art. 6b10
 
-Divieto concernente i metalli preziosi e i diamanti
-
-È vietato:
-a.
-
-7
 8
 9
 10
-
-vendere, fornire, trasferire o esportare, direttamente o indirettamente, metalli
-preziosi e diamanti di cui all’allegato 4c al governo dell’Iran, ai suoi enti,
-imprese e agenzie pubbliche nonché a qualsiasi persona od organizzazione
-che agisca per loro conto o sotto la loro direzione o che sia da essi controllata;
+11
+12
 
 Nuovo testo giusta il n. I dell’O del 4 lug. 2012, in vigore dal 6 lug. 2012
 (RU 2012 3869).
 Nuovo testo giusta il n. I dell’O del 4 lug. 2012, in vigore dal 6 lug. 2012
 (RU 2012 3869).
 Introdotto dal n. I dell’O del 4 lug. 2012, in vigore dal 6 lug. 2012 (RU 2012 3869).
-Introdotto dal n. I dell’O del 4 lug. 2012, in vigore dal 6 lug. 2012 (RU 2012 3869).
+Nuovo testo giusta il n. I dell’O del 29 gen. 2014, in vigore dal 30 gen. 2014 sino al
+12 ago. 2015 (RU 2014 433 2609 4695).
+Nuovo testo giusta il n. I dell’O del 29 gen. 2014, in vigore dal 30 gen. 2014 sino al
+12 ago. 2015 (RU 2014 433 2609 4695).
 
 5
 
 946.231.143.6
+Art. 6b13
 
 Commercio con l’estero
 
+Divieto concernente i diamanti
+
+È vietato:
+a.
+
+vendere, fornire, trasferire o esportare, direttamente o indirettamente, diamanti di cui all’allegato 4c al governo dell’Iran, ai suoi enti, imprese e agenzie pubbliche nonché a qualsiasi persona od organizzazione che agisca per
+loro conto o sotto la loro direzione o che sia da essi controllata;
+
 b.
 
-acquistare, importare o trasportare, direttamente o indirettamente, metalli
-preziosi e diamanti di cui all’allegato 4c, provenienti dal governo dell’Iran,
-dai suoi enti, imprese e agenzie pubbliche nonché da qualsiasi persona od
-organizzazione che agisca per loro conto o sotto la loro direzione o che sia
-da essi controllata;
+acquistare, importare o trasportare, direttamente o indirettamente, diamanti
+di cui all’allegato 4c, provenienti dal governo dell’Iran, dai suoi enti,
+imprese e agenzie pubbliche nonché da qualsiasi persona od organizzazione
+che agisca per loro conto o sotto la loro direzione o che sia da essi controllata;
 
 c.
 
 mettere a disposizione servizi di intermediazione o mezzi finanziari alle attività di cui alle lettere a e b.
 
-Art. 6c11
+Art. 6c14
 
 Obbligo di notifica concernente le banconote e le monete
 
@@ -375,12 +384,30 @@ Sezione 3: Restrizioni al finanziamento e alle partecipazioni
 Art. 8
 
 Restrizioni al finanziamento nel settore petrolifero, petrolchimico e
-del gas12
+del gas15
 
 1 È vietato concedere prestiti o crediti a persone od organizzazioni iraniane che par-
 
 tecipano alla prospezione o all’estrazione di petrolio e gas naturale, alla raffinazione
-di combustibili, alla liquefazione di gas naturale o all’industria petrolchimica.13
+di combustibili, alla liquefazione di gas naturale o all’industria petrolchimica.16
+13
+
+14
+15
+
+6
+
+Introdotto dal n. I dell’O del 4 lug. 2012 (RU 2012 3869). Nuovo testo giusta il n. I dell’O
+del 29 gen. 2014, in vigore dal 30 gen. 2014 sino al 12 ago. 2015 (RU 2014 433 2609
+4695).
+Introdotto dal n. I dell’O del 4 lug. 2012, in vigore dal 6 lug. 2012 (RU 2012 3869).
+Nuovo testo giusta il n. I dell’O del 4 lug. 2012, in vigore dal 6 lug. 2012
+(RU 2012 3869).
+
+Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
+
+946.231.143.6
+
 2 È vietato acquisire partecipazioni in persone od organizzazioni iraniane che svol-
 
 gono attività di cui al capoverso 1 e costituire joint venture con esse.
@@ -388,27 +415,11 @@ gono attività di cui al capoverso 1 e costituire joint venture con esse.
 
 a.
 
-11
-12
-13
-
-6
-
 condividere le spese d’investimento in una catena di approvvigionamento
 integrata o gestita per la ricezione o fornitura di gas naturale direttamente da
 o verso l’Iran;
 
-Introdotto dal n. I dell’O del 4 lug. 2012, in vigore dal 6 lug. 2012 (RU 2012 3869).
-Nuovo testo giusta il n. I dell’O del 4 lug. 2012, in vigore dal 6 lug. 2012
-(RU 2012 3869).
-Nuovo testo giusta il n. I dell’O del 4 lug. 2012, in vigore dal 6 lug. 2012
-(RU 2012 3869).
-
-Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
-
 b.
-
-946.231.143.6
 
 cooperare direttamente a fini di investimento in impianti per il gas naturale
 liquefatto in Iran o in impianti per il gas naturale liquefatto connessi direttamente con l’Iran.
@@ -423,7 +434,7 @@ prima del 20 gennaio 2011;
 b.
 
 i contratti concernenti l’industria petrolchimica che sono stati conclusi prima
-del 6 luglio 2012.14
+del 6 luglio 2012.17
 
 Art. 9
 
@@ -444,23 +455,25 @@ c.
 
 sviluppano o fabbricano i beni, le tecnologie o i software seguenti:
 1. materiali nucleari di cui all’articolo 1 dell’ordinanza del 10 dicembre
-200415 sull’energia nucleare,
-2. beni, tecnologie e software di cui all’allegato 2 parte 1 OBDI16,
+200418 sull’energia nucleare,
+2. beni, tecnologie e software di cui all’allegato 2 parte 1 OBDI19,
 3. sistemi completi di razzi e aeromobili senza pilota, compresi sottosistemi completi nonché beni, tecnologie e software che possono essere
-impiegati in relazione con i beni citati e sono contemplati dall’allegato 2, parte 2 OBDI, dall’allegato 3 OBDI o dall’allegato 1 dell’ordinanza del 25 febbraio 199817 concernente il materiale bellico (OMB),
+impiegati in relazione con i beni citati e sono contemplati dall’allegato 2, parte 2 OBDI, dall’allegato 3 OBDI o dall’allegato 1 dell’ordinanza del 25 febbraio 199820 concernente il materiale bellico (OMB),
 4. i beni di cui all’allegato 2, parte 2 OBDI dal numero di controllo delle
 esportazioni codice 101−299.
 
 2 Alle persone od organizzazioni iraniane è fatto divieto di concedere prestiti o
 
 crediti a imprese di cui al capoverso 1.
-
-14
-15
 16
-
 17
+18
+19
 
+20
+
+Nuovo testo giusta il n. I dell’O del 4 lug. 2012, in vigore dal 6 lug. 2012
+(RU 2012 3869).
 Nuovo testo giusta il n. I dell’O del 4 lug. 2012, in vigore dal 6 lug. 2012
 (RU 2012 3869).
 RS 732.11
@@ -483,7 +496,7 @@ Blocco degli averi e delle risorse economiche
 
 1 Sono bloccati gli averi e le risorse economiche di proprietà o sotto il controllo delle
 
-persone fisiche, delle imprese e delle organizzazioni di cui agli allegati 5, 6 e 7.18
+persone fisiche, delle imprese e delle organizzazioni di cui agli allegati 5, 6 e 7.21
 2 È vietato:
 
 a.
@@ -494,7 +507,7 @@ b.
 
 prestare servizi specializzati di messaggistica finanziaria utilizzati per
 scambiare dati finanziari alle persone fisiche, imprese e organizzazioni di cui
-al capoverso 1.19
+al capoverso 1.22
 
 3 La SECO può in via eccezionale autorizzare prelievi da conti bloccati, trasfe-
 
@@ -520,7 +533,7 @@ oppure
 
 e.
 
-tutelare interessi svizzeri.20
+tutelare interessi svizzeri.23
 
 4 La SECO autorizza le deroghe di cui al capoverso 3 d’intesa con gli uffici compe-
 
@@ -539,9 +552,9 @@ indugio alla SECO.
 
 delle risorse economiche.
 
-18
-19
-20
+21
+22
+23
 
 8
 
@@ -561,16 +574,16 @@ Art. 12
 
 Obbligo di notifica e di autorizzazione per i trasferimenti di averi
 
-1 I trasferimenti di averi superiori a 10 000 franchi da parte o a beneficio di una
+1 I trasferimenti di averi superiori a 100 000 franchi da parte o a beneficio di una
 
 persona o un’organizzazione iraniana devono essere notificati per iscritto alla SECO
-entro cinque giorni lavorativi dalla data in cui sono stati effettuati o ricevuti.
-2 I trasferimenti di averi superiori a 50 000 franchi da parte o a beneficio di una
+entro cinque giorni lavorativi dalla data in cui sono stati effettuati o ricevuti.24
+2 I trasferimenti di averi superiori a 500 000 franchi da parte o a beneficio di una
 
 persona o un’organizzazione iraniana devono essere oggetto di una richiesta scritta
 di autorizzazione alla SECO. La SECO rilascia l’autorizzazione se il trasferimento
-di averi non viola la presente ordinanza, la legge del 13 dicembre 199621 sul controllo dei beni a duplice impiego (LBDI) e la legge del 13 dicembre 199622 sul materiale
-bellico (LMB).
+di averi non viola la presente ordinanza, la legge del 13 dicembre 199625 sul controllo dei beni a duplice impiego (LBDI) e la legge del 13 dicembre 199626 sul materiale
+bellico (LMB).27
 3 I capoversi 1 e 2 si applicano anche se il trasferimento di averi è effettuato in più
 
 operazioni collegate.
@@ -619,11 +632,17 @@ banca.
 vigilanza sui mercati finanziari (FINMA), la SECO può autorizzare deroghe ai
 divieti di cui ai capoversi 1 e 2.
 
-21
-22
+24
+25
+26
+27
 
+Nuovo testo giusta il n. I dell’O del 29 gen. 2014, in vigore dal 30 gen. 2014 sino al
+12 ago. 2015 (RU 2014 433 2609 4695).
 RS 946.202
 RS 514.51
+Nuovo testo giusta il n. I dell’O del 29 gen. 2014, in vigore dal 30 gen. 2014 sino al
+12 ago. 2015 (RU 2014 433 2609 4695).
 
 9
 
@@ -638,7 +657,7 @@ iraniane
 Nell’ambito delle loro attività con banche e uffici di cambio iraniani e per evitare
 che tali attività sostengano operazioni nucleari sensibili in termini di proliferazione o
 sviluppo di sistemi di lancio di armi nucleari, le banche osservano gli obblighi di
-diligenza seguenti:23
+diligenza seguenti:28
 a.
 
 esercitano una vigilanza costante sull’attività contabile, in particolare mediante i propri programmi di adeguata verifica della clientela e conformemente ai propri obblighi relativi al riciclaggio dei proventi di reato e al
@@ -692,7 +711,7 @@ vietato assistere una persona o un’organizzazione di cui al capoverso 1
 nell’emissione di obbligazioni pubbliche o garantite dalle autorità pubbliche prestando servizi di intermediazione, pubblicità o qualsiasi altro servizio relativo a dette
 obbligazioni.
 
-23
+28
 
 10
 
@@ -709,7 +728,7 @@ Divieti concernenti assicurazioni e riassicurazioni
 
 1 È vietato intermediare, stipulare, prorogare o rinnovare accordi di assicurazione o
 
-riassicurazione con:24
+riassicurazione con:29
 a.
 
 l’Iran o il suo governo e i suoi enti, imprese e agenzie pubblici;
@@ -725,7 +744,7 @@ la direzione di una persona giuridica o di un’organizzazione di cui alla lette
 
 Le lettere a e b del capoverso 1 non si applicano alle assicurazioni obbligatorie e
 alle assicurazioni di responsabilità civile per le persone o le organizzazioni iraniane
-in Svizzera nonché alle missioni diplomatiche o consolari iraniane in Svizzera.25
+in Svizzera nonché alle missioni diplomatiche o consolari iraniane in Svizzera.30
 
 2
 
@@ -737,7 +756,7 @@ riassicurazioni.
 proprietari di navi, aeromobili, o veicoli noleggiati da una persona o da un’organizzazione di cui al capoverso 1 lettere a e b.
 5 Gli accordi di assicurazione e riassicurazione conclusi prima del 20 gennaio 2011
 
-possono essere rispettati.26
+possono essere rispettati.31
 
 Sezione 6: Ulteriori restrizioni
 Art. 17
@@ -760,9 +779,9 @@ umanitari o per motivi di sicurezza.
 di qualunque altra persona od organizzazione responsabile del tentativo di fornitura,
 vendita, esportazione o transito illeciti.
 
-24
-25
-26
+29
+30
+31
 
 Nuovo testo giusta il n. I dell’O del 4 lug. 2012, in vigore dal 6 lug. 2012
 (RU 2012 3869).
@@ -808,13 +827,13 @@ Divieto di soddisfare determinati crediti
 
 È vietato soddisfare crediti delle seguenti persone fisiche, imprese e organizzazioni
 se vi è correlazione tra tali crediti e un contratto o un’attività la cui esecuzione viene
-direttamente o indirettamente impedita od ostacolata da misure previste dalla presente ordinanza o dall’ordinanza del 14 febbraio 200727 che istituisce provvedimenti nei
+direttamente o indirettamente impedita od ostacolata da misure previste dalla presente ordinanza o dall’ordinanza del 14 febbraio 200732 che istituisce provvedimenti nei
 confronti della Repubblica Islamica dell’Iran:
 a.
 
 persone od organizzazioni iraniane;
 
-b.28 persone fisiche, imprese e organizzazioni di cui agli allegati 5, 6 e 7;
+b.33 persone fisiche, imprese e organizzazioni di cui agli allegati 5, 6 e 7;
 c.
 
 persone fisiche, imprese e organizzazioni che operano su incarico o a favore
@@ -836,8 +855,8 @@ ne.
 3 L’UFM è responsabile dell’esecuzione dell’articolo 18.
 4 Su indicazione della SECO, le autorità competenti adottano i provvedimenti necessari al blocco delle risorse economiche, ad esempio la menzione nel registro fondia-
 
-27
-28
+32
+33
 
 12
 
@@ -857,16 +876,16 @@ Disposizioni penali
 
 1 Chiunque violi gli articoli 2−6, 6b, 7−10, 12 capoverso 2 o 13−19 della presente
 
-ordinanza è punito conformemente all’articolo 9 LEmb.29
+ordinanza è punito conformemente all’articolo 9 LEmb.34
 2 Chiunque violi gli articoli 6a, 6c, 11 o 12 capoverso 1 della presente ordinanza è
 
-punito conformemente all’articolo 10 LEmb.30
+punito conformemente all’articolo 10 LEmb.35
 3 Le infrazioni agli articoli 9 e 10 LEmb sono perseguite e giudicate dalla SECO;
 
 essa può disporre sequestri o confische.
 
-Sezione 8: Pubblicazione ed entrata in vigore31
-Art. 21a32
+Sezione 8: Pubblicazione ed entrata in vigore36
+Art. 21a37
 
 Pubblicazione
 
@@ -876,7 +895,7 @@ Art. 22
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 14 febbraio 200733 che istituisce provvedimenti nei confronti della
+L’ordinanza del 14 febbraio 200738 che istituisce provvedimenti nei confronti della
 Repubblica islamica dell’Iran è abrogata.
 Art. 23
 
@@ -884,11 +903,11 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 20 gennaio 2011.
 
-29
-30
-31
-32
-33
+34
+35
+36
+37
+38
 
 Nuovo testo giusta il n. I dell’O del 4 lug. 2012, in vigore dal 6 lug. 2012
 (RU 2012 3869).
@@ -906,7 +925,7 @@ allegati alle ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255
 
 Commercio con l’estero
 
-Allegato 134
+Allegato 139
 (art. 2 cpv. 1 e 2, art. 3)
 
 Beni, tecnologia e software che rientrano nell’ambito
@@ -915,13 +934,13 @@ d’applicazione dei divieti di cui agli articoli 2 e 3
 A. Beni, tecnologie e software
 1.
 
-Beni, tecnologie e software di cui all’allegato 2 OBDI35. Sono fatti salvi i
+Beni, tecnologie e software di cui all’allegato 2 OBDI40. Sono fatti salvi i
 beni, la tecnologia e i software della categoria 5 con i numeri di controllo
 delle esportazioni 5A002, 5D002, 5E002.
 
 2.
 
-Materiali nucleari di cui all’articolo 1 dell’ordinanza 10 dicembre 200436
+Materiali nucleari di cui all’articolo 1 dell’ordinanza 10 dicembre 200441
 sull’energia nucleare.
 
 B. Altri beni
@@ -949,10 +968,10 @@ II.A0.004 Fibre ottiche nell’intervallo di lunghezze d’onda
 nell’intervallo di lunghezze d’onda 500 nm–650 nm e con
 un diametro dell’anima superiore a 0,4 mm ma non
 superiore a 2 mm.
-34
-35
+39
+40
 
-36
+41
 
 14
 
@@ -1885,7 +1904,7 @@ ora «errore circolare probabile» (CEP) o
 inferiore (migliore), o
 2. specificati per funzionare a livelli di
 accelerazione lineare superiori a 10 g;
-
+b) sistemi di navigazione inerziale ibridi integrati con
 29
 
 946.231.143.6
@@ -1897,7 +1916,6 @@ Commercio con l’estero
 
 Designazione
 
-b) sistemi di navigazione inerziale ibridi integrati con
 sistemi globali di navigazione satellitare (GNSS) o
 con sistemi di «navigazione con riferimenti a basi di
 dati» («DBRN») per l’assetto, la guida o il controllo
@@ -1938,6 +1956,7 @@ di cui ai precedenti punti 1 o 2.
 Note tecniche:
 1. I.b si riferisce a sistemi in cui i sistemi di
 navigazione inerziale ed altri aiuti alla navigazione
+indipendenti sono inseriti (integrati) in un’unità
 30
 
 Numero di
@@ -1959,7 +1978,6 @@ OBDI
 
 Designazione
 
-indipendenti sono inseriti (integrati) in un’unità
 singola per assicurare migliori prestazioni.
 2. «Errore circolare probabile» (CEP): in una
 distribuzione circolare normale il raggio del cerchio
@@ -2009,7 +2027,7 @@ OBDI
 
 Commercio con l’estero
 
-Allegato 237
+Allegato 242
 (art. 4 cpv. 1)
 
 Beni, tecnologie e software che rientrano nell’ambito
@@ -2055,7 +2073,7 @@ c) elastomeri di fosfazene fluorurato, contenenti in peso
 30 % o più di fluoro combinato;
 d) policlorotrifluoroetilene (PCTFE, es. Kel-F ®);
 e) fluoroelastomeri (es. Viton ®, Tecnoflon ®);
-37
+42
 
 32
 
@@ -2122,7 +2140,8 @@ e) xilidina;
 f) polietere con gruppi terminali ossidrilici (HTPE);
 g) etere caprolattone con gruppi terminali ossidrilici
 (HTCE).
-
+Nota tecnica: questa voce si riferisce alle sostanze pure e a
+qualsiasi miscela composta per almeno il 50 % da una
 33
 
 946.231.143.6
@@ -2139,8 +2158,6 @@ riferimento
 nell’allegato 2
 OBDI
 
-Nota tecnica: questa voce si riferisce alle sostanze pure e a
-qualsiasi miscela composta per almeno il 50 % da una
 delle sostanze chimiche di cui sopra.
 III.A1.025 ‹Sostanze lubrificanti› contenenti come ingredienti
 principali uno dei composti o sostanze seguenti:
@@ -2181,7 +2198,10 @@ blocchi (nuclei) progettati per detti scambiatori di calore o
 unità di condensazione, in cui tutte le superfici a diretto
 contatto con il fluido/i fluidi sono fatte di uno dei materiali
 seguenti:
-
+1. acciaio inossidabile.
+Nota 1: per l’acciaio inossidabile contenente, in peso, più
+del 25 % di nichel e del 20 % di cromo si veda la voce
+II.A2.015a.
 34
 
 2B350d
@@ -2200,10 +2220,6 @@ OBDI
 
 Designazione
 
-1. acciaio inossidabile.
-Nota 1: per l’acciaio inossidabile contenente, in peso, più
-del 25 % di nichel e del 20 % di cromo si veda la voce
-II.A2.015a.
 Nota 2: questa voce non comprende i radiatori per veicoli.
 Nota tecnica: I materiali utilizzati per guarnizioni,
 dispositivi di tenuta e altre applicazioni di funzioni di
@@ -2239,7 +2255,12 @@ tuffo;
 b) Macchine a scarica elettrica con elettrodo a filo.
 Nota: Le macchine a scarica elettrica sono più conosciute
 come macchine per elettroerosione (EDM) a filo o a tuffo.
-
+III.A2.018 Macchine di misura a coordinate (CMM) con controllo a 2B006a
+calcolatore o con «controllo numerico», o macchine di
+2B206a
+controllo dimensionale, aventi un errore di indicazione
+massimo tridimensionale (volumetrico) tollerato (MPPE)
+in un punto qualunque della gamma di funzionamento
 35
 
 946.231.143.6
@@ -2256,12 +2277,6 @@ riferimento
 nell’allegato 2
 OBDI
 
-III.A2.018 Macchine di misura a coordinate (CMM) con controllo a 2B006a
-calcolatore o con «controllo numerico», o macchine di
-2B206a
-controllo dimensionale, aventi un errore di indicazione
-massimo tridimensionale (volumetrico) tollerato (MPPE)
-in un punto qualunque della gamma di funzionamento
 della macchina (ossia tra la lunghezza degli assi) uguale o
 minore (migliore) di (3 + L/1 000) μm (L rappresenta la
 lunghezza misurata espressa in millimetri), misurata in
@@ -2306,7 +2321,11 @@ III.A2.025 Filtri dell’aria, come sotto indicato, che presentano una o 2B352d
 più dimensioni fisiche superiori a 1000 mm:
 a) filtri antiparticolato ad elevata efficienza (HEPA);
 b) filtri dell’aria a bassissima penetrazione (ULPA).
-
+Nota: III.A2.025 non concerne i filtri dell’aria
+appositamente progettati per le apparecchiature mediche.
+A3. Materiali elettronici
+III.A3.004 Spettrometri e diffrattometri, progettati per la prova
+orientativa o l’analisi qualitativa della composizione
 36
 
 Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
@@ -2323,11 +2342,6 @@ OBDI
 
 Designazione
 
-Nota: III.A2.025 non concerne i filtri dell’aria
-appositamente progettati per le apparecchiature mediche.
-A3. Materiali elettronici
-III.A3.004 Spettrometri e diffrattometri, progettati per la prova
-orientativa o l’analisi qualitativa della composizione
 elementare di metalli o leghe senza decomposizione
 chimica del materiale.
 III.A3.005 ‹Variatori di frequenza›, generatori di frequenza e
@@ -2367,6 +2381,11 @@ segue:
 
 6B
 
+a) microscopi elettronici a scansione;
+b) microscopi Auger a scansione;
+c) microscopi elettronici a trasmissione;
+d) microscopi a forza atomica;
+e) microscopi a scansione di forza;
 37
 
 946.231.143.6
@@ -2383,11 +2402,6 @@ riferimento
 nell’allegato 2
 OBDI
 
-a) microscopi elettronici a scansione;
-b) microscopi Auger a scansione;
-c) microscopi elettronici a trasmissione;
-d) microscopi a forza atomica;
-e) microscopi a scansione di forza;
 f) attrezzature e rilevatori, appositamente progettati per
 essere utilizzati con i microscopi indicati alla voce
 III.A6.013 da a) a e), che applicano una qualsiasi delle
@@ -2430,25 +2444,15 @@ iniezione di combustibile, appositamente progettati per 9B004
 le turbine a gas che producono energia elettrica indicate
 alla voce III.A9.003a;
 c) Apparecchiature appositamente progettate per lo
+«sviluppo» e la «produzione» di turbine a gas per la
+produzione di energia elettrica specificate in III.
+A9.003a.
+
 38
 
 Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
 
 946.231.143.6
-
-Numero
-dell’UE
-
-Numero di
-riferimento
-nell’allegato 2
-OBDI
-
-Designazione
-
-«sviluppo» e la «produzione» di turbine a gas per la
-produzione di energia elettrica specificate in III.
-A9.003a.
 
 B. Tecnologie e software
 Numero
@@ -2480,8 +2484,8 @@ Allegato 3
 Beni che possono essere utilizzati per la repressione interna
 1
 
-Bombe e bombe a mano non menzionate nell’allegato 1 OMB38 e
-nell’allegato 3 OBDI39.
+Bombe e bombe a mano non menzionate nell’allegato 1 OMB43 e
+nell’allegato 3 OBDI44.
 
 2
 
@@ -2523,8 +2527,8 @@ d. tetranitrato di pentaeritrite (PETN);
 e. cloruro di picrile;
 f. 2,4,6 trinitrotoluene (TNT).
 
-38
-39
+43
+44
 
 RS 514.511
 RS 946.202.1. L’all. 3 OBDI può essere consultato sul seguente sito Internet (SECO):
@@ -2600,19 +2604,19 @@ manette aventi una dimensione totale massima in posizione allacciata (catene inc
 esterno di un bracciale al bordo esterno dell’altro, e che non presentano modifiche atte a causare dolore o sofferenze fisiche;
 11.3 serrapollici e viti schiacciapollici, compresi i serrapollici chiodati.
 
+12
+
+Dispositivi portatili per la somministrazione di scariche elettriche tra cui
+manganelli e scudi a scarica elettrica, fucili con proiettili di gomma e storditori elettrici (taser) con tensione a vuoto superiore a 10 000 V, non menzionati al numero 1 dell’allegato 5 OBDI.
+
 41
 
 946.231.143.6
 
-12
-
 Commercio con l’estero
 
-Dispositivi portatili per la somministrazione di scariche elettriche tra cui
-manganelli e scudi a scarica elettrica, fucili con proiettili di gomma e storditori elettrici (taser) con tensione a vuoto superiore a 10 000 V, non menzionati al numero 1 dell’allegato 5 OBDI.
 Sono esclusi i dispositivi individuali per la somministrazione di scariche
 elettriche che l’utente porta con sé per autodifesa.
-
 13
 
 Sostanze destinate a fini antisommossa o di autodifesa e relativa attrezzatura
@@ -2639,7 +2643,7 @@ degli articoli di cui al presente elenco.
 Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
 
 946.231.143.6
-Allegato 3a40
+Allegato 3a45
 (art. 5a cpv. 1)
 
 Attrezzature, tecnologie e software impiegati a scopo
@@ -2664,7 +2668,7 @@ secondo l’articolo 5a si intende quanto segue:
 
 A. Elenco delle apparecchiature
 
-40
+45
 
 –
 
@@ -2699,23 +2703,23 @@ Introdotto dal n. II cpv. 3 dell’O del 4 lug. 2012, in vigore dal 6 lug. 2012
 
 946.231.143.6
 
-41
-
-42
-
-43
-
-44
-45
 46
+
 47
+
 48
+
 49
 50
 51
 52
 53
 54
+55
+56
+57
+58
+59
 
 44
 
@@ -2723,18 +2727,18 @@ Commercio con l’estero
 
 –
 
-apparecchiature per intercettazione e controllo IMSI41, MSISDN42, IMEI43
-und TMSI44;
+apparecchiature per intercettazione e controllo IMSI46, MSISDN47, IMEI48
+und TMSI49;
 
 –
 
-apparecchiature per intercettazione e controllo tattici SMS45/GSM46/GPS47/
-GPRS48/UMTS49/CDMA50/PSTN51;
+apparecchiature per intercettazione e controllo tattici SMS50/GSM51/GPS52/
+GPRS53/UMTS54/CDMA55/PSTN56;
 
 –
 
-apparecchiature per intercettazione e controllo di informazioni DHCP52/
-SMTP53 und GTP54;
+apparecchiature per intercettazione e controllo di informazioni DHCP57/
+SMTP58 und GTP59;
 
 –
 
@@ -2812,7 +2816,7 @@ contenuto di una chiamata o dei dati della rete.
 
 Commercio con l’estero
 
-Allegato 455
+Allegato 460
 (art. 6 cpv. 1 e 2)
 
 Beni, tecnologia e software nel settore del petrolio e
@@ -2858,7 +2862,7 @@ e/o alle specifiche 10423 e 13533 dell’Organizzazione internazionale
 per la standardizzazione (ISO) relative ai blowout preventer, alle teste
 di pozzo e alle croci di produzione per l’utilizzazione nei pozzi di petrolio e/o gas naturale.
 
-55
+60
 
 46
 
@@ -2996,9 +3000,9 @@ b) Scambiatori di calore a serpentina (coil-wound) specialmente concepiti per la
 
 2
 
-Pompe criogeniche per il trasporto delle materie ad una temperatura inferiore ai – 120 °C e con una capacità di trasporto di più di 500 m3 /h, e componenti appositamente progettati a tal fine.
-
 48
+
+Pompe criogeniche per il trasporto delle materie ad una temperatura inferiore ai – 120 °C e con una capacità di trasporto di più di 500 m3 /h, e componenti appositamente progettati a tal fine.
 
 Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
 
@@ -3222,17 +3226,16 @@ a)
 appositamente progettati per la produzione di fosgene
 (CAS 506-77-4) e i relativi componenti appositamente progettati;
 
+b)
+
+per fosgenazione appositamente progettati per la produzione di HDI,
 51
 
 946.231.143.6
 
 Commercio con l’estero
 
-b)
-
-per fosgenazione appositamente progettati per la produzione di HDI,
 TDI, MDI e i relativi componenti appositamente progettati, ad eccezione dei reattori secondari;
-
 c)
 
 appositamente progettati per la polimerizzazione a bassa pressione
@@ -3301,19 +3304,19 @@ l’«utilizzazione» di attrezzature specificate sub 3.A.
 
 «Software» appositamente progettato per l’«utilizzazione» in impianti.
 
+3.E Tecnologia
+1
+
 52
+
+«Tecnologia» per lo «sviluppo», la «produzione» o l’«utilizzazione» di
+impianti di conversione del gas naturale in prodotti liquidi (GTL) o in
 
 Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
 
 946.231.143.6
 
-3.E Tecnologia
-1
-
-«Tecnologia» per lo «sviluppo», la «produzione» o l’«utilizzazione» di
-impianti di conversione del gas naturale in prodotti liquidi (GTL) o in
 prodotti petrolchimici (GTP).
-
 2
 
 «Tecnologia» «necessaria» per lo «sviluppo», la «produzione» o l’«utilizzazione» di attrezzature per la produzione di impianti di ammoniaca e
@@ -3333,7 +3336,7 @@ possono rivestire la forma sia di dati tecnici che di assistenza tecnica.
 
 Commercio con l’estero
 
-Allegato 4a56
+Allegato 4a61
 (art. 6a cpv. 1)
 
 Petrolio e prodotti petroliferi
@@ -3374,7 +3377,7 @@ rocce asfaltiche
 Miscele bituminose a base di asfalto o di bitume naturali, di
 bitume di petrolio, di catrame minerale o di pece di catrame minerale (ad esempio: mastici bituminosi, «cut-backs»)
 
-56
+61
 
 54
 
@@ -3384,114 +3387,15 @@ Introdotto dal n. II cpv. 3 dell’O del 4 lug. 2012, in vigore dal 6 lug. 2012
 Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
 
 946.231.143.6
-Allegato 4b57
-(art. 6a cpv. 1)
+Allegato 4b62
 
-Prodotti petrolchimici
-Codice NC
+...
 
-Designazione delle merci
+62
 
-2812.1094
-
-Fosgene (cloruro di carbonile)
-
-2814
-
-Ammoniaca
-
-3102 30
-
-Nitrato di ammonio
-
-2901.2100
-
-Etilene
-
-2901.2200
-
-Propene (propilene)
-
-2902.2000
-
-Benzene
-
-2902.3000
-
-Toluene
-
-2902.4100
-
-o-Xilene
-
-2902.4200
-
-m-Xilene
-
-2902.4300
-
-p-Xilene
-
-2902.4400
-
-Miscele di isomeri dello xilene
-
-2902.5000
-
-Stirene
-
-2902.6000
-
-Etilbenzene
-
-2902.7000
-
-Cumene
-
-2903.1100
-
-Clorometano
-
-2903.2900
-
-Derivati clorurati non saturi degli idrocarburi aciclici
-
-2903.8100
-
-1,2,3,4,5,6-esaclorocicloesano [(HCH (ISO)], compreso il lindano
-(ISO, DCI)
-
-2903.8200
-
-Aldrina (ISO), clordano (ISO) ed eptacloro (ISO)
-
-2903.8990
-
-Altri derivati alogenati degli idrocarburi
-
-2903.9100
-
-Clorobenzene, o-diclorobenzene e p-diclorobenzene
-
-2903.9200
-
-Esaclorobenzene (ISO) e DDT (ISO) [clofenotano (DCI),
-1,1,1- tricloro-2,2- bis(pclorofenil)etano]
-
-2903.9990
-
-Altri derivati alogenati degli idrocarburi aromatici
-
-2909
-
-Eteri, eteri-alcoli, eteri-fenoli, eteri alcoli-fenoli, perossidi di alcoli,
-perossidi di eteri, perossidi di chetoni (di costituzione chimica
-definita o no), e loro derivati alogenati, solfonati, nitrati o nitrosi
-
-57
-
-Introdotto dal n. II cpv. 3 dell’O del 4 lug. 2012, in vigore dal 6 lug. 2012
-(RU 2012 3869).
+Introdotto dal n. II cpv. 3 dell’O del 4 lug. 2012 (RU 2012 3869). Abrogato dal
+n. II cpv. 1 dell’O del 29 gen. 2014, con effetto dal 30 gen. 2014 sino al 12 ago. 2015
+(RU 2014 433 2609 4695).
 
 55
 
@@ -3499,134 +3403,10 @@ Introdotto dal n. II cpv. 3 dell’O del 4 lug. 2012, in vigore dal 6 lug. 2012
 
 Commercio con l’estero
 
-Codice NC
+Allegato 4c63
+(art. 6b)
 
-Designazione delle merci
-
-2909.41
-
-Ossidietanolo (dietilenglicole)
-
-2909.43
-
-Eteri monobutilici dell’etilenglicole o del dietilenglicole
-
-2909.44
-
-Altri eteri monoalchilici dell’etilenglicole o del dietilenglicole
-
-2909.49
-
-Altri eteri, eteri-alcoli, eteri-fenoli, eteri alcoli-fenoli, perossidi di
-alcoli, perossidi di eteri, perossidi di chetoni (di costituzione chimica
-definita o no), e loro derivati alogenati, solfonati, nitrati o nitrosi
-
-2905.1100
-
-Metanolo (alcole metilico)
-
-2905.1200
-
-Propan-1-olo (alcole propilico) e propan-2-olo (alcole isopropilico)
-
-2905.1300
-
-Butan-1-olo (alcole n-butilico)
-
-2905.3100
-
-Glicole etilenico (etandiolo)
-
-2907.11 –
-2907.19
-
-Fenoli
-
-2910.10 00
-
-Ossirano (ossido di etilene)
-
-2910.20 00
-
-Metilossirano (ossido di propilene)
-
-2914.1100
-
-Acetone
-
-2917.1400
-
-Anidride maleica (MA)
-
-2917.3500
-
-Anidride ftalica (PA)
-
-2917.3600
-
-Acido tereftalico e suoi sali
-
-2917.3700
-
-Dimetiltereftalato (DMT)
-
-2926.1000
-
-Acrilonitrile
-
-ex 2929.10
-
-Diisocianato di metilendifenile (MDI)
-
-ex 2929.10
-
-Diisocianato di esametilene (HDI)
-
-ex 2929.10
-
-Diisocianato di toluene (TDI)
-
-3901
-
-Polimeri di etilene, in forme primarie
-
-2707.10
-
-Benzolo (benzene)
-Tutti i codici
-
-2707.20
-
-Toluolo (toluene)
-Tutti i codici
-
-2707.30
-
-Xilolo (xileni)
-Tutti i codici
-
-2707.40
-
-Naftalina
-Tutti i codici
-
-2707.9980
-
-Fenoli
-
-2711.1400
-
-Etilene, propilene, butilene e butadilene
-
-56
-
-Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
-
-946.231.143.6
-Allegato 4c58
-(art. 6b cpv 1)
-
-Metalli preziosi e diamanti
+Diamanti
 Voce di tariffa doganale
 
 Designazione
@@ -3635,40 +3415,31 @@ Designazione
 
 Diamanti, anche lavorati, ma non montati né incastonati
 
-7106
+63
 
-Argento (compreso l’argento dorato e l’argento platinato) greggio o semilavorato, o in polvere
+56
 
-7108
+Introdotto dal n. II cpv. 3 dell’O del 4 lug. 2012 (RU 2012 3869). Nuovo testo
+giusta il n. II cpv. 2 dell’O del 29 gen. 2014, in vigore dal 30 gen. 2014 sino al
+12 ago. 2015 (RU 2014 433 2609 4695).
 
-Oro (compreso l’oro platinato), greggio o semilavorato, o in
-polvere
+Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
 
-7109
+946.231.143.6
 
-Metalli comuni o argento, placcati o ricoperti di oro, greggi o
-semilavorati
+Allegato 564
+(art. 10 cpv. 1, 18 cpv. 1 e 2, 19 lett. b)
 
-7110
+Persone fisiche interessate dalle sanzioni finanziarie e
+dal divieto di ingresso e di transito nonché imprese e
+organizzazioni interessate dalle sanzioni finanziarie
 
-Platino, greggio o semilavorato, o in polvere
+64
 
-7111
-
-Metalli comuni, argento o oro, placcati o ricoperti di platino,
-greggi o semilavorati
-
-7012
-
-Cascami ed avanzi di metalli preziosi o di metalli placcati o
-ricoperti di metalli preziosi; altri cascami ed avanzi contenenti
-metalli preziosi o composti di metalli preziosi dei tipi utilizzati
-principalmente per il recupero dei metalli preziosi
-
-58
-
-Introdotto dal n. II cpv. 3 dell’O del 4 lug. 2012, in vigore dal 6 lug. 2012
-(RU 2012 3869).
+Non pubblicato nella RU (vedi RU 2013 255 e 955). È possibile ordinare il contenuto
+degli all. presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure
+consultarli al seguente indirizzo Internet: www.seco.admin.ch > Temi > Politica
+economica esterna > Sanzioni / Embarghi.
 
 57
 
@@ -3676,56 +3447,42 @@ Introdotto dal n. II cpv. 3 dell’O del 4 lug. 2012, in vigore dal 6 lug. 2012
 
 Commercio con l’estero
 
-Allegato 559
-(art. 10 cpv. 1, 18 cpv. 1 e 2, 19 lett. b)
-
-Persone fisiche interessate dalle sanzioni finanziarie e
-dal divieto di ingresso e di transito nonché imprese e
-organizzazioni interessate dalle sanzioni finanziarie
-
-59
-
-58
-
-Non pubblicato nella RU (vedi RU 2013 255 e 955). È possibile ordinare il contenuto
-degli all. presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure
-consultarli al seguente indirizzo Internet: www.seco.admin.ch > Temi > Politica
-economica esterna > Sanzioni / Embarghi.
-
-Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
-
-946.231.143.6
-
-Allegato 660
+Allegato 665
 (art. 10 cpv. 1, 18 cpv. 1 e 3, 19 lett. b)
 
 Persone fisiche interessate dalle sanzioni finanziarie e
 dal divieto di ingresso e di transito nonché imprese e
 organizzazioni interessate dalle sanzioni finanziarie
 
-60
+65
 
-Non pubblicato nella RU (vedi RU 2013 255 955 2155 3285 5499, 2014 3055 e 3365).
-È possibile ordinare il contenuto dell’allegato presso il settore Sanzioni della SECO,
+58
+
+Non pubblicato nella RU (vedi RU 2013 255 955 2155 3285 5499, 2014 3055 3365 e
+4697). È possibile ordinare il contenuto dell’all. presso il settore Sanzioni della SECO,
 Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet:
 www.seco.admin.ch > Temi > Politica economica esterna > Sanzioni / Embarghi.
 
-59
+Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
 
 946.231.143.6
 
-Commercio con l’estero
-
-Allegato 761
+Allegato 766
 (art. 10 cpv. 1 e 19 lett. b)
 
 Persone fisiche interessate dalle sanzioni finanziarie
 
-61
-
-60
+66
 
 Non pubblicato nella RU (vedi RU 2013 255). È possibile ordinare il contenuto dell’all.
 presso il settore Sanzioni della SECO, 3003 Berna oppure consultarlo al seguente
 indirizzo Internet: www.seco.admin.ch > Temi > Politica economica esterna > Sanzioni /
 Embarghi
+
+59
+
+946.231.143.6
+
+60
+
+Commercio con l’estero
