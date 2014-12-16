@@ -4,8 +4,8 @@ sr: "946.231.123.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/150"
 title: "Ordonnance du 14 mars 2014 instituant des mesures à l'encontre de la République centrafricaine"
 lang: "fr"
-version: "2014-11-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/150/20141128/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-150-20141128-fr-pdf-a.pdf"
+version: "2014-12-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/150/20141217/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-150-20141217-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ République centrafricaine
 
 946.231.123.6
 
-du 14 mars 2014 (Etat le 28 novembre 2014)
+du 14 mars 2014 (Etat le 17 décembre 2014)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -281,7 +281,7 @@ visées par les sanctions financières
 5
 
 Cette annexe et ses mod. ne sont publiées ni au RO ni au RS (voir RO 2014 707 1211
-4421).
+4421 4691).
 Commande: SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne. Téléchargement:
 www.seco.admin.ch > Thèmes > Politique économique extérieure > Sanctions/Embargos.
 
