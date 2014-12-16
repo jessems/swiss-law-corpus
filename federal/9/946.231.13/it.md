@@ -4,8 +4,8 @@ sr: "946.231.13"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/77"
 title: "Ordinanza del 19 gennaio 2005 che istituisce provvedimenti nei confronti della Costa d'Avorio"
 lang: "it"
-version: "2013-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/77/20130201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-77-20130201-it-pdf-a.pdf"
+version: "2014-12-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/77/20141217/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-77-20141217-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ della Costa d’Avorio
 
 946.231.13
 
-del 19 gennaio 2005 (Stato 1° febbraio 2013)
+del 19 gennaio 2005 (Stato 17 dicembre 2014)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb);
@@ -61,6 +61,7 @@ loro concittadini conformemente al diritto internazionale.
 4 Sono fatte salve le disposizioni della legge del 13 dicembre 19964 sul controllo dei beni a
 
 duplice impiego e della legge del 13 dicembre 19965 sul materiale bellico.
+
 RU 2005 699
 1
 RS 946.231
@@ -68,8 +69,8 @@ RS 946.231
 www.un.org (Documentation, Maps/Security Council/Resolutions)
 3
 La designazione dell’unità amministrativa è stata adattata in applicazione
-dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta mod. è stato
-tenuto conto in tutto il presente testo.
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta mod. è tenuto
+conto in tutto il presente testo.
 4
 RS 946.202
 5
@@ -78,7 +79,7 @@ RS 514.51
 946.231.13
 Art. 2
 
-Commercio con l'estero
+Commercio con l’estero
 
 Blocco degli averi e delle risorse economiche
 
@@ -130,18 +131,19 @@ elencate nell’allegato.
 
 competente comitato del Consiglio di sicurezza delle Nazioni Unite oppure per tutelare interessi svizzeri.
 
-2
-
-946.231.13
-
-Provvedimenti nei confronti della Costa d’Avorio
-
 Sezione 2: Esecuzione e disposizioni penali
 Art. 5
 
 Controllo ed esecuzione
 
 1 La SECO sorveglia l’esecuzione delle misure coercitive di cui agli articoli 1 e 2.
+
+2
+
+946.231.13
+
+Provvedimenti nei confronti della Costa d’Avorio. O
+
 2 L’Ufficio federale della migrazione sorveglia l’esecuzione del divieto di entrata e di transito
 
 di cui all’articolo 4.
@@ -203,36 +205,28 @@ Pubblicazione
 
 Il contenuto dell’allegato non è pubblicato né nella Raccolta ufficiale delle leggi federali (RU)
 né nella Raccolta sistematica del diritto federale (RS).
-
-6
-7
-
-Nuovo testo giusta il n. I 7 dell’O del 19 dic. 2012 sulla modifica della pubblicazione degli allegati
-alle ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255).
-Introdotto dal n. I 7 dell’O del 19 dic. 2012 sulla modifica della pubblicazione degli allegati alle
-ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255).
-
-3
-
-946.231.13
 Art. 8
-
-Commercio con l'estero
 
 Entrata in vigore8
 
 La presente ordinanza entra in vigore il 20 gennaio 2005.
 
+6
+7
 8
 
-4
-
+Nuovo testo giusta il n. I 7 dell’O del 19 dic. 2012 sulla modifica della pubblicazione degli allegati
+alle ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255).
+Introdotto dal n. I 7 dell’O del 19 dic. 2012 sulla modifica della pubblicazione degli allegati alle
+ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255).
 Introdotta dal n. I 7 dell’O del 19 dic. 2012 sulla modifica della pubblicazione degli allegati alle
 ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255).
 
+3
+
 946.231.13
 
-Provvedimenti nei confronti della Costa d’Avorio
+Commercio con l’estero
 
 Allegato 19
 (art. 1 cpv. 1 e 3 cpv. 1 e 2)
@@ -243,14 +237,8 @@ organizzazioni interessate dalle sanzioni finanziarie
 
 9
 
-Non pubblicato nella RU (vedi RU 2013 255). È possibile ordinare il contenuto dell’allegato presso il
-settore Sanzioni della SECO, 3003 Berna oppure consultarlo al seguente indirizzo Internet:
-www.seco.admin.ch > Temi > Politica economica esterna > Sanzioni / Embarghi
+4
 
-5
-
-946.231.13
-
-6
-
-Commercio con l'estero
+Non pubblicato nella RU (vedi RU 2013 255, 2014 4693). È possibile ordinare il contenuto dell’all.
+presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente
+indirizzo Internet: www.seco.admin.ch > Temi > Politica economica esterna > Sanzioni / Embarghi.
