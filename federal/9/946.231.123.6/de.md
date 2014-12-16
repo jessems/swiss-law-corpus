@@ -4,8 +4,8 @@ sr: "946.231.123.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/150"
 title: "Verordnung vom 14. März 2014 über Massnahmen gegenüber der Zentralafrikanischen Republik"
 lang: "de"
-version: "2014-11-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/150/20141128/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-150-20141128-de-pdf-a.pdf"
+version: "2014-12-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/150/20141217/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-150-20141217-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Zentralafrikanischen Republik
 
 946.231.123.6
 
-vom 14. März 2014 (Stand am 28. November 2014)
+vom 14. März 2014 (Stand am 17. Dezember 2014)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -197,17 +197,15 @@ Ein- und Durchreiseverbot
 1 Die Einreise in die Schweiz und die Durchreise durch die Schweiz ist den im
 
 Anhang aufgeführten natürlichen Personen verboten.
+2 Das Bundesamt für Migration (BFM) kann Ausnahmen gewähren, wenn die Ein-
 
+oder Durchreise zur Durchführung eines Gerichtsverfahrens erforderlich ist oder in
+Übereinstimmung mit den Beschlüssen des zuständigen Komitees des Sicherheitsrats der Vereinten Nationen.
 3
 
 946.231.123.6
 
 Aussenhandel
-
-2 Das Bundesamt für Migration (BFM) kann Ausnahmen gewähren, wenn die Ein-
-
-oder Durchreise zur Durchführung eines Gerichtsverfahrens erforderlich ist oder in
-Übereinstimmung mit den Beschlüssen des zuständigen Komitees des Sicherheitsrats der Vereinten Nationen.
 
 2. Abschnitt: Vollzug und Strafbestimmungen
 Art. 5
@@ -273,8 +271,8 @@ Organisationen, gegen die sich die Finanzsanktionen richten
 5
 
 Der Anhang wird weder in der AS noch der SR veröffentlicht (siehe AS 2014 707 1211
-4421). Der Inhalt des Anhangs kann beim SECO, Ressort Sanktionen, Holzikofenweg 36,
-3003 Bern, bestellt oder unter www.seco.admin.ch > Themen > Aussenwirtschaft > Sanktionen/Embargos eingesehen werden.
+4421 4691). Der Inhalt des Anhangs kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern, bestellt oder unter www.seco.admin.ch > Themen > Aussenwirtschaft
+> Sanktionen/Embargos eingesehen werden.
 
 5
 
