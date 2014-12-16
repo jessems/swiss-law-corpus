@@ -4,8 +4,8 @@ sr: "946.231.13"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/77"
 title: "Verordnung vom 19. Januar 2005 über Massnahmen gegenüber Côte d'Ivoire"
 lang: "de"
-version: "2013-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/77/20130201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-77-20130201-de-pdf-a.pdf"
+version: "2014-12-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/77/20141217/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-77-20141217-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 946.231.13
 
-vom 19. Januar 2005 (Stand am 1. Februar 2013)
+vom 19. Januar 2005 (Stand am 17. Dezember 2014)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -137,7 +137,7 @@ Interessen Ausnahmen gewähren.
 
 2
 
-Massnahmen gegenüber Côte d’Ivoire
+Massnahmen gegenüber Côte d’Ivoire. V
 
 946.231.13
 
@@ -211,7 +211,7 @@ Diese Verordnung tritt am 20. Januar 2005 in Kraft.
 Eingefügt durch Ziff. I 7 der V vom 19. Dez. 2012 über die Änd. der Veröffentlichung
 der Anhänge von Embargoverordnungen, in Kraft seit 1. Febr. 2013 (AS 2013 255).
 
-Massnahmen gegenüber Côte d’Ivoire
+Massnahmen gegenüber Côte d’Ivoire. V
 
 946.231.13
 Anhang8
@@ -224,8 +224,8 @@ Finanzsanktionen richten
 
 8
 
-In der AS nicht veröffentlicht (siehe AS 2013 255). Der Inhalt des Anhangs kann beim
-SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt oder unter
+In der AS nicht veröffentlicht (siehe AS 2013 255, 2014 4693). Der Inhalt des Anhangs
+kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt oder unter
 www.seco.admin.ch > Themen > Aussenwirtschaft > Sanktionen/Embargos eingesehen
 werden.
 
