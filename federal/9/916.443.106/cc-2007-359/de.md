@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Verordnung des EDI vom 16. Mai 2007 über die Kontrolle der Ein- und Durchfuhr von Tieren und Tierprodukten (EDAV-Kontrollverordnung)"
 lang: "de"
-version: "2014-12-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20141211/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20141211-de-pdf-a.pdf"
+version: "2014-12-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20141218/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20141218-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ von Tieren und Tierprodukten
 916.443.106
 
 (EDAV-Kontrollverordnung)
-vom 16. Mai 2007 (Stand am 11. Dezember 2014)
+vom 16. Mai 2007 (Stand am 18. Dezember 2014)
 
 Das Eidgenössische Departement des Innern (EDI)1,
 gestützt auf die Artikel 39 Absatz 1 und 52 Absatz 2 Buchstabe a der Verordnung
@@ -222,7 +222,7 @@ Tiere und bestimmten frischen Fleisches in die Europäische
 Union zulässig ist, und zur Festlegung der diesbezüglichen
 Veterinärbescheinigungen, ABl. L 73 vom 20.3.2010, S. 1;
 zuletzt geändert durch Durchführungsverordnung (EU)
-Nr. 1218/2014, ABl. L 329 vom 14.11.2014, S. 20.
+Nr. 1044/2013, ABl. L 284 vom 26.10.2013, S. 12.
 Entscheidung 2007/453/EG der Kommission vom
 29. Juni 2007 zur Festlegung des BSE-Status von Mitgliedstaaten, Drittländern oder Gebieten davon nach ihrem
 BSE-Risiko, ABl. L 172 vom 30.6.2007, S. 84;
@@ -232,20 +232,8 @@ Beschluss 2011/163/EU der Kommission vom 16. März 2011
 zur Genehmigung der von Drittländern gemäss Artikel 29 der
 Richtlinie 96/23/EG des Rates vorgelegten Pläne, ABl. L 70
 vom 17.3.2011, S. 40;
-zuletzt geändert durch Durchführungsbeschluss 2014/355/EU,
-ABl. L 175 vom 14.6.2014, S. 32.
-
-2. Fleischerzeugnisse;
-behandelte Mägen, Blasen
-und Därme für den
-menschlichen Verzehr
-
-Entscheidung 2007/777/EG der Kommission vom
-29. November 2007 zur Festlegung der Tiergesundheits- und
-Hygienebedingungen und der Musterveterinärbescheinigungen
-für die Einfuhr bestimmter Fleischerzeugnisse und behandelter
-Mägen, Blasen und Därme für den menschlichen Verzehr aus
-Drittländern sowie zur Aufhebung der Entscheidung
+zuletzt geändert durch Durchführungsbeschluss 2014/891/EU,
+ABl. L 353 vom 10.12.2014, S. 17.
 
 20
 
@@ -266,8 +254,8 @@ vom 15. Mai 2014 (AS 2014 1209), vom 26. Mai 2014 (AS 2014 1265), vom 12. Juni
 2377), vom 16. Juli 2014 (AS 2014 2379), vom 30. Juli 2014 (AS 2014 2469), vom 6.
 Aug. 2014 (AS 2014 2497), vom 15. Sept. 2014 (AS 2014 3017), vom 24. Sept. 2014 (AS
 2014 3139), vom 7. Okt. 2014 (AS 2014 3191), vom 10. Nov. 2014 (AS 2014 4051), vom
-2. Dez. 2014 (AS 2014 4413) und vom 10. Dez. 2014, in Kraft seit 11. Dez. 2014 (AS
-2014 4679).
+2. Dez. 2014 (AS 2014 4413), vom 10. Dez. 2014 (AS 2014 4679) und vom 17. Dez.
+2014, in Kraft seit 18. Dez. 2014 (AS 2014 4683).
 
 916.443.106
 
@@ -277,6 +265,17 @@ Kategorie
 
 EU-Erlass
 
+2. Fleischerzeugnisse;
+behandelte Mägen, Blasen
+und Därme für den
+menschlichen Verzehr
+
+Entscheidung 2007/777/EG der Kommission vom
+29. November 2007 zur Festlegung der Tiergesundheits- und
+Hygienebedingungen und der Musterveterinärbescheinigungen
+für die Einfuhr bestimmter Fleischerzeugnisse und behandelter
+Mägen, Blasen und Därme für den menschlichen Verzehr aus
+Drittländern sowie zur Aufhebung der Entscheidung
 2005/432/EG, ABl. L 312 vom 30.11.2007, S. 49;
 zuletzt geändert durch Durchführungsbeschluss 2014/759/EU,
 ABl. L 311 vom 31.10.2014, S. 78.
@@ -288,8 +287,9 @@ Beschluss 2011/163/EU der Kommission vom 16. März 2011
 zur Genehmigung der von Drittländern gemäss Artikel 29 der
 Richtlinie 96/23/EG des Rates vorgelegten Pläne, ABl. L 70
 vom 17.3.2011, S. 40;
-zuletzt geändert durch Durchführungsbeschluss 2014/355/EU,
-ABl. L 175 vom 14.6.2014, S. 32.
+zuletzt geändert durch Durchführungsbeschluss 2014/891/EU,
+ABl. L 353 vom 10.12.2014, S. 17.
+
 3. Equiden; Equidensperma, -eizellen und
 -embryonen
 
@@ -324,8 +324,8 @@ Beschluss 2011/163/EU der Kommission vom 16. März 2011
 zur Genehmigung der von Drittländern gemäss Artikel 29 der
 Richtlinie 96/23/EG des Rates vorgelegten Pläne, ABl. L 70
 vom 17.3.2011, S. 40;
-zuletzt geändert durch Durchführungsbeschluss 2014/355/EU,
-ABl. L 175 vom 14.6.2014, S. 32.
+zuletzt geändert durch Durchführungsbeschluss 2014/891/EU,
+ABl. L 353 vom 10.12.2014, S. 17.
 
 5. Rinderembryonen
 
@@ -333,14 +333,6 @@ Entscheidung 2006/168/EG der Kommission vom
 4. Januar 2006 zur Festlegung der Veterinärbedingungen und
 Veterinärbescheinigungen für die Einfuhr von Rinderembryonen in die Gemeinschaft und zur Aufhebung der Entscheidung
 2005/217/EG, ABl. L 57 vom 28.2.2006, S. 19;
-zuletzt geändert durch Durchführungsbeschluss 2013/309/EU,
-ABl. L 172 vom 25.6.2013, S. 32.
-
-6. Rindersperma
-
-Durchführungsbeschluss 2011/630/EU der Kommission vom
-20. September 2011 über die Einfuhr von Rindersperma in die
-Europäische Union, ABl. L 247 vom 24.9.2011, S. 32;
 
 5
 
@@ -352,8 +344,16 @@ Landwirtschaftliche Produktion
 
 EU-Erlass
 
+zuletzt geändert durch Durchführungsbeschluss 2013/309/EU,
+ABl. L 172 vom 25.6.2013, S. 32.
+6. Rindersperma
+
+Durchführungsbeschluss 2011/630/EU der Kommission vom
+20. September 2011 über die Einfuhr von Rindersperma in die
+Europäische Union, ABl. L 247 vom 24.9.2011, S. 32;
 zuletzt geändert durch Verordnung (EU) Nr. 519/2013,
 ABl. L 158 vom 10.6.2013, S. 74.
+
 7. Sperma von Hausschweinen
 
 Durchführungsbeschluss 2012/137/EU der Kommission vom 1.
@@ -413,8 +413,6 @@ Beschluss 2011/163/EU der Kommission vom 16. März 2011
 zur Genehmigung der von Drittländern gemäss Artikel 29 der
 Richtlinie 96/23/EG des Rates vorgelegten Pläne, ABl. L 70
 vom 17.3.2011, S. 40;
-zuletzt geändert durch Durchführungsbeschluss 2014/355/EU,
-ABl. L 175 vom 14.6.2014, S. 32.
 
 6
 
@@ -426,23 +424,25 @@ Kategorie
 
 EU-Erlass
 
+zuletzt geändert durch Durchführungsbeschluss 2014/891/EU,
+ABl. L 353 vom 10.12.2014, S. 17.
 12. Landschnecken,
 Froschschenkel, Gelatine,
 Honig und Gelee Royal
 zum menschlichen Verzehr
 
-Entscheidung 2003/812/EG der Kommission vom
-17. November 2003 zur Festlegung der Listen von Drittländern, aus denen die Mitgliedstaaten die Einfuhr von bestimmten Erzeugnissen der Richtlinie 92/118/EWG des Rates zum
-menschlichen Verzehr zulassen, ABl. L 305 vom 22.11.2003,
-S. 17;
+Entscheidung 2003/812/EG der Kommission vom 17. November 2003 zur Festlegung der Listen von Drittländern, aus denen
+die Mitgliedstaaten die Einfuhr von bestimmten Erzeugnissen
+der Richtlinie 92/118/EWG des Rates zum menschlichen
+Verzehr zulassen, ABl. L 305 vom 22.11.2003, S. 17;
 zuletzt geändert durch Entscheidung 2006/696/EG,
 ABl. L 295 vom 25.10.2006, S. 1.
 Beschluss 2011/163/EU der Kommission vom 16. März 2011
 zur Genehmigung der von Drittländern gemäss Artikel 29 der
 Richtlinie 96/23/EG des Rates vorgelegten Pläne, ABl. L 70
 vom 17.3.2011, S. 40;
-zuletzt geändert durch Durchführungsbeschluss 2014/355/EU,
-ABl. L 175 vom 14.6.2014, S. 32.
+zuletzt geändert durch Durchführungsbeschluss 2014/891/EU,
+ABl. L 353 vom 10.12.2014, S. 17.
 
 13. tierische Nebenprodukte
 
@@ -494,8 +494,8 @@ Landwirtschaftliche Produktion
 
 EU-Erlass
 
-zuletzt geändert durch Durchführungsbeschluss 2014/355/EU,
-ABl. L 175 vom 14.6.2014, S. 32.
+zuletzt geändert durch Durchführungsbeschluss 2014/891/EU,
+ABl. L 353 vom 10.12.2014, S. 17.
 15. Fische, Weichtiere und
 Krebstiere der Aquakultur
 und ihre Erzeugnisse sowie
@@ -519,8 +519,8 @@ Beschluss 2011/163/EU der Kommission vom 16. März 2011
 zur Genehmigung der von Drittländern gemäss Artikel 29 der
 Richtlinie 96/23/EG des Rates vorgelegten Pläne, ABl. L 70
 vom 17.3.2011, S. 40;
-zuletzt geändert durch Durchführungsbeschluss 2014/355/EU,
-ABl. L 175 vom 14.6.2014, S. 32.
+zuletzt geändert durch Durchführungsbeschluss 2014/891/EU,
+ABl. L 353 vom 10.12.2014, S. 17.
 
 16. Fischereierzeugnisse,
 Muscheln, Stachelhäuter,
