@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "741.270"
 title: "Decreto esecutivo concernente le condizioni per l’ottenimento dei sussidi per la promozione dell’impiego parsimonioso e razionale dell’energia (efficienza energetica), della produzione e l’utilizzazione di energia da fonti indigene rinnovabili, della distribuzione di energia termica tramite reti di teleriscaldamento e per il sostegno alle politiche energetiche degli enti locali"
 lang: "it"
-version: "2014-01-21"
-source: "https://www.lexfind.ch/tolv/128875/it"
+version: "2014-12-19"
+source: "https://www.lexfind.ch/tolv/128880/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22958"
 format: "pdf"
 ---
@@ -440,11 +440,11 @@ fr. 20’000.– importo forfetario.
 non sono stati iniziati e se entro 36 mesi non sono stati terminati (la conclusione deve essere stata
 confermata alla SPAAS).
 Sensibilizzazione e politica energetica nei Comuni
-1Ai Comuni, membri dell’associazione «Città dell’energia», sono concessi sussidi per le
+1Ai Comuni, sono concessi sussidi per le seguenti attività approvate dal competente
 Art. 15
-seguenti attività approvate dal competente organo decisionale comunale:
+organo decisionale comunale (misure indirette):
 –
-Attività di informazione e sensibilizzazione (anche tramite una pianificazione annuale),
+Attività di informazione e sensibilizzazione (anche tramite una pianificazione annuale)
 –
 Piano energetico comunale
 –
@@ -455,17 +455,18 @@ Consulenze energetiche ai cittadini tramite uno «sportello energetico»
 Analisi e pianificazione del risanamento del parco immobiliare comunale (previa
 presentazione di un rapporto con le specifiche)
 –
-Certificazione «città dell’energia»
+Certificazione «città dell’energia» (costi effettivi sostenuti)
 13
 –
-Realizzazione di progetti comunali esemplari e innovativi.
+Altri di progetti comunali esemplari e innovativi
 2L’ammontare del sussidio corrisponde al 50% dei costi effettivi riconosciuti, ritenuto un minimo di
 14
 fr. 2’000.–.
-3L’ammontare complessivo dei sussidi per le attività di cui al capoverso 1 è stabilito in fr. 25’000.–.
+15
+3…
 4La SPAAS si riserva la facoltà di rifiutare l’incentivo a dipendenza della pertinenza e della qualità
 del rapporto.
-5...15
+5...16
 6Per lo stesso progetto o attività il comune non può beneficiare di altri sussidi ai sensi di questo
 decreto.
 Capitolo quarto
@@ -480,7 +481,7 @@ Abrogazione ed entrata in vigore
 Art. 17
 sussidi per la promozione dello sfruttamento dell’energia solare termica è abrogato.
 2Il presente decreto è pubblicato nel Bollettino ufficiale delle leggi e degli atti esecutivi ed entra
-16
+17
 immediatamente in vigore.
 3Esso decade con l’esaurimento del credito o al più tardi il 31 dicembre 2015.
 
@@ -489,13 +490,15 @@ Pubblicato nel BU 2011, 509.
 12
 
 Art. modificato dal DE 23.1.2013; in vigore dal 25.1.2013 - BU 2013, 17.
-Cpv. modificato dal DE 23.1.2013; in vigore dal 25.1.2013 - BU 2013, 17; precedente modifica: BU
-2012, 104.
+Cpv. modificato dal DE 17.12.2014; in vigore dal 19.12.2014 - BU 2014, 549; precedenti modifiche:
+BU 2012, 104; BU 2013, 17.
 14
 Cpv. modificato dal DE 14.1.2014; in vigore dal 21.1.2014 - BU 2014, 31; precedente modifica: BU
 2013, 17.
 15
-Cpv. abrogato dal DE 13.3.2012; in vigore dal 16.3.2012 - BU 2012, 104.
+Cpv. abrogato dal DE 17.12.2014; in vigore dal 19.12.2014 - BU 2014, 549.
 16
+Cpv. abrogato dal DE 13.3.2012; in vigore dal 16.3.2012 - BU 2012, 104.
+17
 Entrata in vigore: 14 ottobre 2011 - BU 2011, 509.
 13
