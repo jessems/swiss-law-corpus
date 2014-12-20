@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "410.150"
 title: "Übergangsverordnung betreffend den Übergang von der bisherigen Schullaufbahn zur neuen harmonisierten Schullaufbahn"
 lang: "de"
-version: "2013-04-14"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/410.150/versions/2578/show_as_json"
+version: "2014-12-21"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/410.150/versions/3252/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4796"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ format: "lexwork"
 
 (Übergangsverordnung Schulharmonisierung)
 
-Vom 31. Januar 2012 (Stand 14. April 2013)
+Vom 31. Januar 2012 (Stand 21. Dezember 2014)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -32,7 +32,7 @@ beschliesst:
 - a Die Schülerinnen und Schüler, die Ende des Schuljahres 2011/12 eine 1. oder 2. Klasse der Weiterbildungsschule oder eine 1.–4. Klasse des Gymnasiums oder einer anderen weiterführenden Schule erfolgreich besucht haben, schliessen die Schullaufbahn nach bisherigem Recht ab.
 - b) Die Schülerinnen und Schüler, die Ende des Schuljahres 2011/12 die 4. Klasse der Primarschule oder eine 1.–3. Klasse der Orientierungsschule erfolgreich besucht haben und nach der Orientierungsschule
   -  die WBS und die SBA, FMS, IMS, WMS oder BMS besuchen, schliessen die Schullaufbahn nach bisherigem Recht ab;
-  -  das Gymnasium besuchen, besuchen nach der 2. Klasse des Gymnasiums einen normalen vierjährigen Klassenzug (normaler Zug) oder einen beschleunigten dreijährigen Klassenzug (beschleunigter Zug) (siehe § 8).
+  -  das Gymnasium besuchen, besuchen nach der 2. Klasse des Gymnasiums einen normalen vierjährigen Klassenzug (normaler Zug) oder einen beschleunigten dreijährigen Klassenzug (beschleunigter Zug) (siehe § 8[^2]).
 - c) Die Schülerinnen und Schüler, die Ende des Schuljahres 2011/12 die 1. oder 2. Klasse des Kindergartens oder eine 1.–3. Klasse der Primarschule erfolgreich besucht haben, besuchen die Bildungsgänge nach neuem Recht.
 
 # 2. Wiederholen eines Schuljahres
@@ -77,30 +77,30 @@ beschliesst:
 
 # 3a. Übertritt von der Primarschule in die Sekundarschule im Schuljahr 2015/16 \*
 
-###### § 6a \* Berechtigung für den Übertritt in den E-Zug
+###### § 6a Berechtigung für den Übertritt in den E-Zug
 
-<sup>1</sup> In den E-Zug (sowie den A-Zug) können im Schuljahr 2015/16 die Schülerinnen und Schüler übertreten, die im Zeugnis des 8. Schuljahres die folgende Voraussetzung erfüllen: Die Summe der dreifach gezählten Zeugnisnoten in den Fächern Deutsch und Mathematik und den dreifach gezählten gerundeten Durchschnitt aus den Zeugnisnoten in den Fächern Geographie/Naturlehre und Geschichte und der eineinhalbfach gezählten Zeugnisnoten in den Fächern Französisch und Englisch und den einfach gezählten gerundeten Durchschnitt aus den Zeugnisnoten in den Fächern bildnerisches Gestalten, textiles Gestalten und technisches Gestalten und der einfach gezählten Zeugnisnoten in den Fächern Musik und Sport ergibt mindestens den Wert 67,5 (3\*D+3\*M+3\*GN/Gs+1,5\*F+1,5\*E+BG/TexG/TechG+Mu+Sp≥ 67,5).
+<sup>1</sup> In den E-Zug (sowie den A-Zug) können in den Schuljahren 2015/16 und 2016/17 die Schülerinnen und Schüler übertreten, die im Zeugnis des 8. Schuljahres die folgende Voraussetzung erfüllen: Die Summe der dreifach gezählten Zeugnisnoten in den Fächern Deutsch und Mathematik und den dreifach gezählten gerundeten Durchschnitt aus den Zeugnisnoten in den Fächern Geographie/Naturlehre und Geschichte und der eineinhalbfach gezählten Zeugnisnoten in den Fächern Französisch und Englisch und den einfach gezählten gerundeten Durchschnitt aus den Zeugnisnoten in den Fächern bildnerisches Gestalten, textiles Gestalten und technisches Gestalten und der einfach gezählten Zeugnisnoten in den Fächern Musik und Sport ergibt mindestens den Wert 67,5 (3\*D+3\*M+3\*GN/Gs+1,5\*F+1,5\*E+BG/TexG/TechG+Mu+Sp≥ 67,5). \*
 
-<sup>2</sup> In das Zeugnis wird «Berechtigung für den Übertritt in den E-Zug und den A-Zug» eingetragen.
+<sup>2</sup> In das Zeugnis wird «Berechtigung für den Übertritt in den E-Zug und den A-Zug» eingetragen. \*
 
-###### § 6b \* Berechtigung für den Übertritt in den P-Zug
+###### § 6b Berechtigung für den Übertritt in den P-Zug
 
-<sup>1</sup> In den P-Zug (sowie den E-Zug und den A-Zug) können im Schuljahr 2015/16 die Schülerinnen und Schüler übertreten, die im Zeugnis des 8. Schuljahres die folgende Voraussetzung erfüllen: Die Summe der dreifach gezählten Zeugnisnoten in den Fächern Deutsch und Mathematik und den dreifach gezählten gerundeten Durchschnitt aus den Zeugnisnoten in den Fächern Geographie/Naturlehre und Geschichte und der eineinhalbfach gezählten Zeugnisnoten in den Fächern Französisch und Englisch und den einfach gezählten gerundeten Durchschnitt aus den Zeugnisnoten in den Fächern bildnerisches Gestalten, textiles Gestalten und technisches Gestalten und der einfach gezählten Zeugnisnoten in den Fächern Musik und Sport ergibt mindestens den Wert 78,75 (3\*D+3\*M+3\*GN/Gs+1,5\*F+1,5\*E+BG/TexG/TechG+Mu+Sp≥ 78,75).
+<sup>1</sup> In den P-Zug (sowie den E-Zug und den A-Zug) können in den Schuljahren 2015/16 und 2016/17 die Schülerinnen und Schüler übertreten, die im Zeugnis des 8. Schuljahres die folgende Voraussetzung erfüllen: Die Summe der dreifach gezählten Zeugnisnoten in den Fächern Deutsch und Mathematik und den dreifach gezählten gerundeten Durchschnitt aus den Zeugnisnoten in den Fächern Geographie/Naturlehre und Geschichte und der eineinhalbfach gezählten Zeugnisnoten in den Fächern Französisch und Englisch und den einfach gezählten gerundeten Durchschnitt aus den Zeugnisnoten in den Fächern bildnerisches Gestalten, textiles Gestalten und technisches Gestalten und der einfach gezählten Zeugnisnoten in den Fächern Musik und Sport ergibt mindestens den Wert 78,75 (3\*D+3\*M+3\*GN/Gs+1,5\*F+1,5\*E+BG/TexG/TechG+Mu+Sp≥ 78,75). \*
 
-<sup>2</sup> In das Zeugnis wird «Berechtigung für den Übertritt in den P-, den E- und den A-Zug» eingetragen.
+<sup>2</sup> In das Zeugnis wird «Berechtigung für den Übertritt in den P-, den E- und den A-Zug» eingetragen. \*
 
 # 4. Änderung anderer Erlasse
 
 ###### § 7
 
-<sup>1</sup> Die nachfolgenden Erlasse werden wie folgt geändert:[^2]
+<sup>1</sup> Die nachfolgenden Erlasse werden wie folgt geändert:[^3]
 
-- 1. Verordnung über die Aufnahmebedingungen der Gymnasien (Aufnahmeverordnung Gymnasien) vom 9. Dezember 2003[^3]:
-- 2. Verordnung über die Zeugnisse, die Promotionen und Remotionen sowie die Lernberichte an den Gymnasien Basel-Stadt (Lernbeurteilungsverordnung Gymnasien) vom 23. Januar 1996[^4]:
+- 1. Verordnung über die Aufnahmebedingungen der Gymnasien (Aufnahmeverordnung Gymnasien) vom 9. Dezember 2003[^4]:
+- 2. Verordnung über die Zeugnisse, die Promotionen und Remotionen sowie die Lernberichte an den Gymnasien Basel-Stadt (Lernbeurteilungsverordnung Gymnasien) vom 23. Januar 1996[^5]:
 
 # 5. Schlussbestimmung
 
-¹ Diese Verordnung ist zu publizieren; sie wird sofort wirskam.[^5]
+¹ Diese Verordnung ist zu publizieren; sie wird sofort wirskam.[^6]
 
 ² Die Änderung der Aufnahmeverordnung Gymnasien wird am 1. Januar 2014 wirksam.
 
@@ -114,8 +114,10 @@ KB 04.02.2012
 |---|---|---|---|---|
 | 31.01.2012 | 05.02.2012 | Erlass | Erstfassung | KB 04.02.2012 |
 | 09.04.2013 | 14.04.2013 | Titel 3a. | eingefügt | - |
-| 09.04.2013 | 14.04.2013 | § 6a | eingefügt | - |
-| 09.04.2013 | 14.04.2013 | § 6b | eingefügt | - |
+| 09.04.2013 | 14.04.2013 | § 6a Abs. 2 | eingefügt | - |
+| 09.04.2013 | 14.04.2013 | § 6b Abs. 2 | eingefügt | - |
+| 16.12.2014 | 21.12.2014 | § 6a Abs. 1 | geändert | - |
+| 16.12.2014 | 21.12.2014 | § 6b Abs. 1 | geändert | - |
 
 # Änderungstabelle - Nach Artikel
 
@@ -123,11 +125,14 @@ KB 04.02.2012
 |---|---|---|---|---|
 | Erlass | 31.01.2012 | 05.02.2012 | Erstfassung | KB 04.02.2012 |
 | Titel 3a. | 09.04.2013 | 14.04.2013 | eingefügt | - |
-| § 6a | 09.04.2013 | 14.04.2013 | eingefügt | - |
-| § 6b | 09.04.2013 | 14.04.2013 | eingefügt | - |
+| § 6a Abs. 1 | 16.12.2014 | 21.12.2014 | geändert | - |
+| § 6a Abs. 2 | 09.04.2013 | 14.04.2013 | eingefügt | - |
+| § 6b Abs. 1 | 16.12.2014 | 21.12.2014 | geändert | - |
+| § 6b Abs. 2 | 09.04.2013 | 14.04.2013 | eingefügt | - |
 
 [^1]: SG 410.100. Anhang Ziff. 10
-[^2]: § 7: Die Änderungen werden hier nicht abgedruckt.
-[^3]: SG 413.800.
-[^4]: SG 413.810.
-[^5]: Wirksam seit 5. 2. 2012.
+[^2]: § 1 Abs. 1 lit. bb: Gemeint ist hier § 8 der Lernbeurteilungsverordnung Gymnasien (SG 413.810).
+[^3]: § 7: Die Änderungen werden hier nicht abgedruckt.
+[^4]: SG 413.800.
+[^5]: SG 413.810.
+[^6]: Wirksam seit 5. 2. 2012.
