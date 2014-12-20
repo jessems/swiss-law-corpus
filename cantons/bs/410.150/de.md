@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "410.150"
 title: "Übergangsverordnung betreffend den Übergang von der bisherigen Schullaufbahn zur neuen harmonisierten Schullaufbahn"
 lang: "de"
-version: "2013-04-14"
-source: "https://www.lexfind.ch/tolv/20986/de"
+version: "2014-12-21"
+source: "https://www.lexfind.ch/tolv/20989/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4796"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Schulharmonisierung: Übergangsverordnung
 Übergangsverordnung betreffend den Übergang von der
 bisherigen Schullaufbahn zur neuen harmonisierten
 Schullaufbahn (Übergangsverordnung Schulharmonisierung)
-Vom 31. Januar 2012 (Stand 14. April 2013)
+Vom 31. Januar 2012 (Stand 21. Dezember 2014)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf die Übergangsgsbestimmung zur Änderung des Schulgesetzes vom 19. Mai 2010 1),
 beschliesst:
@@ -41,16 +41,19 @@ bb)
 das Gymnasium besuchen, besuchen nach der 2.
 Klasse des Gymnasiums einen normalen vierjährigen
 Klassenzug (normaler Zug) oder einen beschleunigten dreijährigen Klassenzug (beschleunigter Zug)
-(siehe § 8).
+(siehe § 8 2)).
 c)
 Die Schülerinnen und Schüler, die Ende des Schuljahres
-2011/12 die 1. oder 2. Klasse des Kindergartens oder eine 1.–
-3. Klasse der Primarschule erfolgreich besucht haben, besuchen die Bildungsgänge nach neuem Recht.
+2011/12 die 1. oder 2. Klasse des Kindergartens oder eine 1.–3.
+Klasse der Primarschule erfolgreich besucht haben, besuchen
+die Bildungsgänge nach neuem Recht.
 1
 
 1)
+2)
 
 SG 410.100. Anhang Ziff. 10
+§ 1 Abs. 1 lit. bb: Gemeint ist hier § 8 der Lernbeurteilungsverordnung Gymnasien (SG 413.810).
 
 1
 
@@ -94,9 +97,7 @@ die 2. Klasse des E-Zugs der WBS in der 3. Klasse im Leistungszug E der Sekundar
 i)
 die 2. Klasse des Gymnasiums in der 3. Klasse im Leistungszug P der Sekundarschule des nachfolgenden Jahrgangs;
 j)
-die 1.–4. Klasse der FMS, IMS, WMS oder die BMS in der
-entsprechenden Klasse des nachfolgenden Jahrgangs nach
-neuem Recht;
+die 1.–4. Klasse der FMS, IMS, WMS oder die BMS in der entsprechenden Klasse des nachfolgenden Jahrgangs nach neuem Recht;
 k)
 die 3.–6. Klasse im normalen Zug des Gymnasiums in der
 entsprechenden Klasse des nachfolgenden Jahrgangs nach
@@ -141,8 +142,7 @@ Zugs des nachfolgenden Jahrgangs.
 Schülerinnen und Schüler, die in den Schuljahren 2011/12 bis 2019/20
 ein Schuljahr überspringen oder während des Schuljahres in eine
 nächsthöhere Klasse oder Schulstufe wechseln, wechseln in die
-Schullaufbahn der Schülerinnen und Schüler des vorangehenden
-Jahrgangs.
+Schullaufbahn der Schülerinnen und Schüler des vorangehenden Jahrgangs.
 1
 
 3
@@ -152,53 +152,59 @@ Jahrgangs.
 Schulen
 
 3a. Übertritt von der Primarschule in die Sekundarschule im
-Schuljahr 2015/16 2)
-§ 6a. 3)
+Schuljahr 2015/16 3)
+§ 6a.
 
 Berechtigung für den Übertritt in den E-Zug
 
-In den E-Zug (sowie den A-Zug) können im Schuljahr 2015/16 die
-Schülerinnen und Schüler übertreten, die im Zeugnis des 8. Schuljahres die folgende Voraussetzung erfüllen: Die Summe der dreifach gezählten Zeugnisnoten in den Fächern Deutsch und Mathematik
-und den dreifach gezählten gerundeten Durchschnitt aus den Zeugnisnoten in den Fächern Geographie/Naturlehre und Geschichte und
-der eineinhalbfach gezählten Zeugnisnoten in den Fächern Französisch und Englisch und den einfach gezählten gerundeten Durchschnitt aus den Zeugnisnoten in den Fächern bildnerisches Gestalten,
-textiles Gestalten und technisches Gestalten und der einfach gezählten Zeugnisnoten in den Fächern Musik und Sport ergibt mindestens
-den
-Wert
-67,5
-(3*D+3*M+3*GN/Gs+1,5*F+1,5*E+BG/TexG/TechG+Mu+Sp≥
-67,5).
-2
-In das Zeugnis wird «Berechtigung für den Übertritt in den E-Zug
-und den A-Zug» eingetragen.
-1
-
-§ 6b. 4)
-
-Berechtigung für den Übertritt in den P-Zug
-
-In den P-Zug (sowie den E-Zug und den A-Zug) können im Schuljahr 2015/16 die Schülerinnen und Schüler übertreten, die im Zeugnis
+In den E-Zug (sowie den A-Zug) können in den Schuljahren 2015/16
+und 2016/17 die Schülerinnen und Schüler übertreten, die im Zeugnis
 des 8. Schuljahres die folgende Voraussetzung erfüllen: Die Summe
-der dreifach gezählten Zeugnisnoten in den Fächern Deutsch und
-Mathematik und den dreifach gezählten gerundeten Durchschnitt aus
+der dreifach gezählten Zeugnisnoten in den Fächern Deutsch und Mathematik und den dreifach gezählten gerundeten Durchschnitt aus
 den Zeugnisnoten in den Fächern Geographie/Naturlehre und Geschichte und der eineinhalbfach gezählten Zeugnisnoten in den Fächern Französisch und Englisch und den einfach gezählten gerundeten Durchschnitt aus den Zeugnisnoten in den Fächern bildnerisches
 Gestalten, textiles Gestalten und technisches Gestalten und der einfach gezählten Zeugnisnoten in den Fächern Musik und Sport ergibt
 mindestens
 den
 Wert
-78,75
+67,5
 (3*D+3*M+3*GN/Gs+1,5*F+1,5*E+BG/TexG/TechG+Mu+Sp≥
-78,75).
+67,5). 4)
+2
+In das Zeugnis wird «Berechtigung für den Übertritt in den E-Zug
+und den A-Zug» eingetragen. 5)
+1
+
+§ 6b.
+
+Berechtigung für den Übertritt in den P-Zug
+
+In den P-Zug (sowie den E-Zug und den A-Zug) können in
+den Schuljahren 2015/16 und 2016/17 die Schülerinnen und Schüler
+übertreten, die im Zeugnis des 8. Schuljahres die folgende Voraussetzung erfüllen: Die Summe der dreifach gezählten Zeugnisnoten in den
+Fächern Deutsch und Mathematik und den dreifach gezählten gerundeten Durchschnitt aus den Zeugnisnoten in den Fächern Geographie/Naturlehre und Geschichte und der eineinhalbfach gezählten
+Zeugnisnoten in den Fächern Französisch und Englisch und den einfach gezählten gerundeten Durchschnitt aus den Zeugnisnoten in den
+Fächern bildnerisches Gestalten, textiles Gestalten und technisches
+Gestalten und der einfach gezählten Zeugnisnoten in den Fächern
+Musik und Sport ergibt mindestens den Wert 78,75
+(3*D+3*M+3*GN/Gs+1,5*F+1,5*E+BG/TexG/TechG+Mu+Sp≥
+78,75). 6)
 2
 In das Zeugnis wird «Berechtigung für den Übertritt in den P-, den
-E- und den A-Zug» eingetragen.
+E- und den A-Zug» eingetragen. 7)
 1
 
 Titel 3a eingefügt durch RRB vom 9. 4. 2013 (wirksam seit 14. 4. 2013).
-§ 6a eingefügt durch RRB vom 9. 4. 2013 (wirksam seit 14. 4. 2013).
-4)
-§ 6b beigefügt durch RRB vom 9. 4. 2013 (wirksam seit 14. 4. 2013).
-2)
+§ 6a Abs. 1 in der Fassung des RRB vom 16. 12. 2014 (wirksam seit 21. 12.
+2014).
+5)
+§ 6a Abs. 2 in der Fassung des RRB vom 9. 4. 2013 (wirksam seit 14. 4. 2013).
+6)
+§ 6b Abs. 1 in der Fassung des RRB vom 16. 12. 2014 (wirksam seit 21. 12.
+2014).
+7)
+§ 6b Abs. 2 in der Fassung des RRB vom 9. 4. 2013 (wirksam seit 14. 4. 2013).
 3)
+4)
 
 4
 
@@ -210,17 +216,18 @@ Schulharmonisierung: Übergangsverordnung
 § 7.
 1
 
-Die nachfolgenden Erlasse werden wie folgt geändert: 5)
+Die nachfolgenden Erlasse werden wie folgt geändert: 8)
 1.
 Verordnung über die Aufnahmebedingungen der Gymnasien
-(Aufnahmeverordnung Gymnasien) vom 9. Dezember
-2003 6):
+(Aufnahmeverordnung Gymnasien) vom 9. Dezember 2003 9):
 2.
-Verordnung über die Zeugnisse, die Promotionen und Remotionen sowie die Lernberichte an den Gymnasien BaselStadt (Lernbeurteilungsverordnung Gymnasien) vom 23. Januar 1996 7):
+Verordnung über die Zeugnisse, die Promotionen und Remotionen sowie die Lernberichte an den Gymnasien Basel-Stadt
+(Lernbeurteilungsverordnung Gymnasien) vom 23. Januar
+1996 10):
 
 5. Schlussbestimmung
 
-¹ Diese Verordnung ist zu publizieren; sie wird sofort wirskam. 8)
+¹ Diese Verordnung ist zu publizieren; sie wird sofort wirskam. 11)
 ² Die Änderung der Aufnahmeverordnung Gymnasien wird am 1. Januar 2014 wirksam.
 ³ Die Änderung der Lernbeurteilungsverordnung Gymnasien wird auf
 Beginn des Schuljahres 2013/14 am 12. August 2013 wirksam. Für
@@ -230,10 +237,11 @@ zum Jahr 2016 erreichen können, gilt die bisherige Regelung.
 § 7: Die Änderungen werden hier nicht abgedruckt.
 SG 413.800.
 SG 413.810.
-8)
+11)
 Wirksam seit 5. 2. 2012.
-5)
-6)
-7)
+8)
+9)
+
+10)
 
 5
