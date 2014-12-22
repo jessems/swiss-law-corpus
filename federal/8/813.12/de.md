@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/468"
 title: "Verordnung vom 18. Mai 2005 über das Inverkehrbringen von und den Umgang mit Biozidprodukten (Biozidprodukteverordnung, VBP)"
 short: "VBP"
 lang: "de"
-version: "2014-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/468/20141201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-468-20141201-de-pdf-a.pdf"
+version: "2014-12-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/468/20141223/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-468-20141223-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ mit Biozidprodukten
 813.12
 
 (Biozidprodukteverordnung, VBP)
-vom 18. Mai 2005 (Stand am 1. Dezember 2014)
+vom 18. Mai 2005 (Stand am 23. Dezember 2014)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Chemikaliengesetz vom 15. Dezember 20001 (ChemG),
@@ -2629,9 +2629,9 @@ den gefährlichen Stoffen und Zubereitungen nach der ChemV, sämtliche Biozidpro
 tigen.
 3 Biozidprodukte, die mit Lebensmitteln im Sinne des Lebensmittelgesetzes vom
 
-9. Oktober 1992106 oder mit Futtermitteln im Sinne von Artikel 2 Absatz 1 der
+9. Oktober 1992106 oder mit Futtermitteln im Sinne von Artikel 3 Absatz 1 der
 Futtermittel-Verordnung vom 26. Mai 1999107 verwechselt werden können, müssen
-so verpackt sein, dass die Wahrscheinlichkeit einer Verwechslung auf ein Mindestmass beschränkt ist.
+so verpackt sein, dass die Wahrscheinlichkeit einer Verwechslung auf ein Mindestmass beschränkt ist.108
 
 100
 101
@@ -2641,6 +2641,7 @@ so verpackt sein, dass die Wahrscheinlichkeit einer Verwechslung auf ein Mindest
 105
 106
 107
+108
 
 38
 
@@ -2656,6 +2657,7 @@ Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
 SR 813.11
 SR 817.0
 SR 916.307
+Berichtigung vom 23. Dez. 2014 (AS 2014 4719).
 
 Biozidprodukteverordnung
 
@@ -2667,7 +2669,7 @@ Denaturierung
 
 Biozidprodukte, die mit Lebensmitteln oder Futtermitteln verwechselt werden können und die für jedermann erhältlich sind, müssen Bestandteile enthalten, die vom
 Verzehr abhalten.
-Art. 38108
+Art. 38109
 
 Kennzeichnung
 
@@ -2684,7 +2686,7 @@ im Einklang mit der verfügten Zusammenfassung der Eigenschaften des Biozidprodu
 
 b.
 
-sinngemäss nach den Artikeln 34b und 34e ChemV109; dabei entsprechen:
+sinngemäss nach den Artikeln 34b und 34e ChemV110; dabei entsprechen:
 1. der Herstellerin nach der ChemV, die Inhaberin der Zulassung nach
 dieser Verordnung,
 2. den gefährlichen Stoffen und Zubereitungen nach der ChemV, sämtliche Biozidprodukte und Wirkstoffe zur Verwendung in Biozidprodukten nach dieser Verordnung.
@@ -2725,11 +2727,11 @@ g.
 der Hinweis, ob das Produkt Nanomaterialien enthält, sowie der Hinweis auf
 mögliche sich daraus ergebende spezifische Risiken, und nach jedem Hinweis auf Nanomaterialien das Wort «Nano» in Klammern;
 
-108
+109
 
 Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
 (AS 2014 2073).
-109 SR 813.11
+110 SR 813.11
 
 39
 
@@ -2780,7 +2782,7 @@ Wasserkontamination;
 
 c.
 
-für Biozidprodukte, die Mikroorganismen sind oder enthalten: die Kennzeichnungserfordernisse im Sinne der Richtlinie 2000/54/EG110.
+für Biozidprodukte, die Mikroorganismen sind oder enthalten: die Kennzeichnungserfordernisse im Sinne der Richtlinie 2000/54/EG111.
 
 5 Die Angaben nach den Absätzen 3 Buchstaben c, e, f, i‒l sowie 4 Buchstabe b sind
 anzubringen:
@@ -2797,7 +2799,7 @@ wenn dies wegen der Grösse oder der Funktion des Biozidprodukts erforderlich is
 
 Artikel 34b Absätze 1–3 ChemV sinngemäss.
 
-110
+111
 
 40
 
@@ -2806,7 +2808,7 @@ Richtlinie 2000/54/EG des Europäischen Parlaments und des Rates vom 18. Septemb
 
 Biozidprodukteverordnung
 
-Art. 39111
+Art. 39112
 
 813.12
 
@@ -2836,19 +2838,19 @@ Absatz 5 Buchstabe a oder b anzubringen.
 
 derten Mikroorganismen enthalten, deren Anteil weniger als 0,1 Masseprozent
 beträgt, bedürfen keiner Kennzeichnung.
-Art. 40112
+Art. 40113
 
 Sicherheitsdatenblatt
 
 1 Für Biozidprodukte und für Wirkstoffe zur Verwendung in Biozidprodukten müs-
 
-sen Sicherheitsdatenblätter sinngemäss nach den Artikeln 7 und 51–55 ChemV113
+sen Sicherheitsdatenblätter sinngemäss nach den Artikeln 7 und 51–55 ChemV114
 erstellt, übermittelt und aktualisiert werden; der Herstellerin nach der ChemV entspricht dabei die Gesuchstellerin nach dieser Verordnung.
 2 Die Expositionsszenarien nach Artikel 53 Absatz 3 ChemV müssen für Wirkstoffe,
 
 die in den Listen nach Artikel 9 Absatz 1 Buchstaben a–c aufgeführt sind, nicht
 beigefügt werden.
-Art. 40a114
+Art. 40a115
 
 Dokumentation und Proben
 
@@ -2867,14 +2869,14 @@ b.
 
 Aufzeichnungen der verschiedenen Herstellungsschritte;
 
-111
+112
 
 Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
 (AS 2014 2073).
-112 Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
+113 Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
 (AS 2014 2073).
-113 SR 813.11
-114 Eingefügt durch Ziff. I der V vom 28. Febr. 2007 (AS 2007 851). Fassung gemäss Ziff. I
+114 SR 813.11
+115 Eingefügt durch Ziff. I der V vom 28. Febr. 2007 (AS 2007 851). Fassung gemäss Ziff. I
 der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014 (AS 2014 2073).
 
 41
@@ -2892,7 +2894,7 @@ d.
 eine Beschreibung der Herstellungschargen.
 
 3 Die Herstellerin bewahrt Proben der Herstellungschargen auf.
-4 Die Dokumentation und die Proben müssen nach Artikel 58 Absatz 2 ChemV115
+4 Die Dokumentation und die Proben müssen nach Artikel 58 Absatz 2 ChemV116
 
 aufbewahrt werden.
 5 Sicherheitsdatenblätter müssen nach Artikel 56 ChemV aufbewahrt werden.
@@ -2909,30 +2911,30 @@ gefährden können.
 1bis Eine ordnungsgemässe Verwendung beinhaltet die vernünftige Anwendung einer
 Kombination physikalischer, biologischer, chemischer und gegebenenfalls sonst
 gebotener Massnahmen; dabei wird der Einsatz von Biozidprodukten auf das notwendige Mindestmass begrenzt und werden geeignete vorbeugende Massnahmen
-getroffen.116
+getroffen.117
 2 Die auf der Verpackung und dem Sicherheitsdatenblatt angegebenen Hinweise und
 
 die Gebrauchsanweisung müssen berücksichtigt werden.
 3 Das Biozidprodukt darf nur für den vorgesehenen Zweck verwendet werden. Es
 
 dürfen nur Geräte eingesetzt werden, die eine fachgerechte und gezielte Verwendung des Biozidprodukts ermöglichen.
-4 …117
+4 …118
 
-Art. 41a118
-Art. 42119
+Art. 41a119
+Art. 42120
 
 Aufbewahrung
 
-Für die Aufbewahrung von Biozidprodukten gelten die Artikel 72 und 77 ChemV120
+Für die Aufbewahrung von Biozidprodukten gelten die Artikel 72 und 77 ChemV121
 sinngemäss.
 
-115
 116
 117
 118
-
 119
+
 120
+121
 
 42
 
@@ -2950,7 +2952,7 @@ SR 813.11
 
 Biozidprodukteverordnung
 
-Art. 43121
+Art. 43122
 
 813.12
 
@@ -2963,7 +2965,7 @@ die Vorgaben der Verfügung nach Artikel 20;
 
 b.
 
-die Artikel 73, 74 und 78–81 ChemV122 sinngemäss.
+die Artikel 73, 74 und 78–81 ChemV123 sinngemäss.
 
 Art. 44
 
@@ -2975,32 +2977,31 @@ dukte, die nicht mehr verwendet werden, von der Verbraucherin zurücknehmen und
 sachgemäss entsorgen; im Kleinverkauf abgegebene Biozidprodukte müssen unentgeltlich zurückgenommen werden.
 2 Die Rückgabepflicht von Biozidprodukten richtet sich nach Anhang 2.4 Ziffer 5
 
-ChemRRV123.
-Art. 45124
+ChemRRV124.
+Art. 45125
 
 Diebstahl, Verlust, irrtümliches Inverkehrbringen
 
 Für Diebstahl, Verlust oder irrtümliches Inverkehrbringen von Biozidprodukten gilt
-Artikel 82 ChemV125 sinngemäss.
-Art. 46126
-Art. 47127
+Artikel 82 ChemV126 sinngemäss.
+Art. 46127
+Art. 47128
 
 Verwendungsbeschränkungen
 
 1 Für Biozidprodukte, die pathogene Mikroorganismen sind oder enthalten, gelten
 
-die Beschränkungen nach Artikel 13 FrSV128.
+die Beschränkungen nach Artikel 13 FrSV129.
 2 Für Biozidprodukte der Produktarten 6, 7, 8, 14 und 21 gelten zusätzlich die Be-
 
-schränkungen nach Anhang 2.4 ChemRRV129.
+schränkungen nach Anhang 2.4 ChemRRV130.
 Art. 48
 
 Anwendungsbewilligung
 
 Die Anwendung bestimmter Biozidprodukte bedarf einer Bewilligung; diese ist in
-den Artikeln 4–6 ChemRRV130 geregelt.
+den Artikeln 4–6 ChemRRV131 geregelt.
 
-121
 122
 123
 124
@@ -3010,6 +3011,7 @@ den Artikeln 4–6 ChemRRV130 geregelt.
 128
 129
 130
+131
 
 Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
 (AS 2014 2073).
@@ -3032,14 +3034,14 @@ SR 814.81
 
 Chemikalien
 
-Art. 49
+Art. 49132
 
 Fachbewilligung
 
 Wer Biozidprodukte nach Artikel 7 Absatz 1 Buchstabe a Ziffern 2–4 und Absatz 2
-ChemRRV131 verwendet, benötigt eine Fachbewilligung nach den Artikeln 7–13
+ChemRRV133 verwendet, benötigt eine Fachbewilligung nach den Artikeln 7–12
 ChemRRV.
-Art. 50132
+Art. 50134
 
 Werbung
 
@@ -3069,30 +3071,32 @@ b.
 4 Wer für gefährliche Biozidprodukte wirbt, welche die breite Öffentlichkeit kaufen
 
 kann, ohne vorher die Kennzeichnung gesehen zu haben, muss in allgemeinverständlicher und deutlich lesbarer oder hörbarer Form auf die gefährlichen Eigenschaften hinweisen.
-5 Im Übrigen gilt Artikel 75 ChemV133 und für Warenmuster Artikel 83 ChemV
+5 Im Übrigen gilt Artikel 75 ChemV135 und für Warenmuster Artikel 83 ChemV
 sinngemäss.
 
 7. Kapitel: Vollzug
 1. Abschnitt: Bund
-Art. 50a134
+Art. 50a136
 
 Harmonisierung des Vollzugs
 
 1 Beim Vollzug dieser Verordnung orientieren sich die schweizerischen Behörden
 
 am jeweils in der EU geltenden Recht, insbesondere an den von der Europäischen
-Kommission gestützt auf die Verordnung (EU) Nr. 528/2012135 erlassenen delegierten Rechtsakten oder Durchführungsrechtsakten sowie an den Technischen Anleitungen der Europäischen Kommission und der ECHA.
+Kommission gestützt auf die Verordnung (EU) Nr. 528/2012137 erlassenen delegierten Rechtsakten oder Durchführungsrechtsakten sowie an den Technischen Anleitungen der Europäischen Kommission und der ECHA.
 
-131
 132
+133
+134
 
+Berichtigung vom 23. Dez. 2014 (AS 2014 4719).
 SR 814.81
 Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
 (AS 2014 2073).
-133 SR 813.11
-134 Eingefügt durch Ziff. I der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
+135 SR 813.11
+136 Eingefügt durch Ziff. I der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
 (AS 2014 2073).
-135 Siehe Fussnote zu Art. 1b Abs. 3.
+137 Siehe Fussnote zu Art. 1b Abs. 3.
 
 44
 
@@ -3103,13 +3107,13 @@ Biozidprodukteverordnung
 2 Die Anmeldestelle erstellt im Einvernehmen mit den Beurteilungsstellen Richtli-
 
 nien zur Harmonisierung des Vollzugs. Sie veröffentlicht die Richtlinien auf ihrer
-Website136.
+Website138.
 Art. 51
 
 Anmeldestelle und Steuerungsausschuss
 
 Die Anmeldestelle und der dazugehörige Steuerungsausschuss sind in Artikel 89
-ChemV137 geregelt.
+ChemV139 geregelt.
 Art. 52
 
 Beurteilungsstellen
@@ -3128,8 +3132,8 @@ c.
 
 das Staatssekretariat für Wirtschaft (SECO): für die Belange des Arbeitnehmerschutzes;
 
-d.138 das BLW: für die agronomischen Belange;
-e.139 das BLV: für die Belange der Lebensmittelsicherheit und der Tiergesundheit.
+d.140 das BLW: für die agronomischen Belange;
+e.141 das BLV: für die Belange der Lebensmittelsicherheit und der Tiergesundheit.
 Art. 53
 
 Aufgaben der Anmeldestelle und Zusammenarbeit
@@ -3148,24 +3152,24 @@ c.
 
 Sie analysiert anhand von Stichproben die Zusammensetzung von in Verkehr gebrachten Biozidprodukten.
 
-d.140 Sie veröffentlicht in geeigneter Form folgende Listen:
+d.142 Sie veröffentlicht in geeigneter Form folgende Listen:
 1. die Liste nach Artikel 95 Absatz 1 der Verordnung (EU) Nr.
-528/2012141,
+528/2012143,
 2. die Liste der Personen, die folgende Unterlagen vorgelegt haben:
 
-136
-137
 138
+139
+140
 
 www.cheminfo.ch
 SR 813.11
 Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
 (AS 2014 2073).
-139 Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
+141 Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
 (AS 2014 2073).
-140 Eingefügt durch Ziff. I der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
+142 Eingefügt durch Ziff. I der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
 (AS 2014 2073).
-141 Siehe Fussnote zu Art. 1b Abs. 3.
+143 Siehe Fussnote zu Art. 1b Abs. 3.
 
 45
 
@@ -3175,16 +3179,13 @@ Chemikalien
 
 –
 
-3.
-
 Unterlagen nach Anhang II der Verordnung (EU) Nr. 528/2012
-oder nach Anhang IIA, IVA und gegebenenfalls IIIA der Richtlinie 98/8/EG142 oder
+oder nach Anhang IIA, IVA und gegebenenfalls IIIA der Richtlinie 98/8/EG144 oder
 – eine Zugangsbescheinigung für Daten über den Wirkstoff nach
 Buchstabe d Ziffer 2 erster Strich,
-die Liste der Personen, zu deren Gunsten sie Daten nach Artikel 29a
-Absatz 4 verwendet hat.
-
-e.143 Sie stellt die elektronischen Formate für das Einreichen von Zulassungsgesuchen und für Mitteilungen zur Verfügung.
+3.145 die Liste der Personen, zu deren Gunsten sie Daten nach Artikel 29a
+Absatz 5 verwendet hat.
+e.146 Sie stellt die elektronischen Formate für das Einreichen von Zulassungsgesuchen und für Mitteilungen zur Verfügung.
 2 Sie
 
 ersucht die kantonalen Vollzugsbehörden, gegebenenfalls auf Antrag der
@@ -3204,8 +3205,8 @@ Art. 54
 
 Auskunftsstelle für Vergiftungen
 
-Für die Auskunftsstelle für Vergiftungen gilt Artikel 91 ChemV144.
-Art. 54a145
+Für die Auskunftsstelle für Vergiftungen gilt Artikel 91 ChemV147.
+Art. 54a148
 
 Auskunftsstelle für Biozidprodukte
 
@@ -3221,18 +3222,20 @@ Unternehmen, und sonstige interessierte Kreise hinsichtlich ihrer jeweiligen Auf
 
 Anforderungen an die Daten nach Anhang 5 Ziffer 2.2 Absatz 1 abzuweichen. Sie
 bietet den Gesuchstellerinnen entsprechende Beratung an.
-Art. 55146
+Art. 55149
 
-142
-143
+144
+145
+146
 
 Siehe Fussnote zu Art. 28 Abs. 4.
+Berichtigung vom 23. Dez. 2014 (AS 2014 4719).
 Eingefügt durch Ziff. I der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
 (AS 2014 2073).
-144 SR 813.11
-145 Eingefügt durch Ziff. I der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
+147 SR 813.11
+148 Eingefügt durch Ziff. I der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
 (AS 2014 2073).
-146 Aufgehoben durch Ziff. I der V vom 20. Juni 2014, mit Wirkung seit 15. Juli 2014
+149 Aufgehoben durch Ziff. I der V vom 20. Juni 2014, mit Wirkung seit 15. Juli 2014
 (AS 2014 2073).
 
 46
@@ -3247,17 +3250,17 @@ Art. 56
 
 1 Die Zollstellen kontrollieren auf Ersuchen der Anmeldestelle, ob Biozidprodukte
 
-oder behandelte Waren den Bestimmungen dieser Verordnung entsprechen.147
+oder behandelte Waren den Bestimmungen dieser Verordnung entsprechen.150
 2 Die Beurteilungsstellen können die Anmeldestelle auffordern, ein Ersuchen nach
 
 Absatz 1 zu stellen.
-Art. 57148
+Art. 57151
 
 Gebühren und Kostenvorschuss
 
 1 Die Gebührenpflicht und die Gebührenbemessung für Verwaltungshandlungen der
 
-Bundesvollzugsbehörden nach dieser Verordnung richten sich nach der Chemikaliengebührenverordnung vom 18. Mai 2005149.
+Bundesvollzugsbehörden nach dieser Verordnung richten sich nach der Chemikaliengebührenverordnung vom 18. Mai 2005152.
 2 Die
 
 Anerkennung einer Unionszulassung nach Artikel 14a Absatz 2 ist nicht
@@ -3281,7 +3284,7 @@ Nachträgliche Kontrollen
 
 1 Die kantonalen Vollzugsbehörden kontrollieren in Verkehr gebrachte oder von den
 
-Herstellerinnen selber verwendete Biozidprodukte und behandelte Waren.150
+Herstellerinnen selber verwendete Biozidprodukte und behandelte Waren.153
 2 Sie überprüfen, ob:
 
 a.
@@ -3298,14 +3301,14 @@ die Verfügungen nach Artikel 20 eingehalten werden, insbesondere ob die
 Vorschriften über Verpackung und Kennzeichnung und über die Erstellung
 von Sicherheitsdatenblättern befolgt werden;
 
-147
+150
 
 Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
 (AS 2014 2073).
-148 Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
+151 Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
 (AS 2014 2073).
-149 SR 813.153.1
-150 Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
+152 SR 813.153.1
+153 Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
 (AS 2014 2073).
 
 47
@@ -3328,7 +3331,7 @@ die Bestimmungen für behandelte Waren nach den Artikeln 31 und 31a eingehalten 
 
 g.
 
-die Bestimmungen für den Parallelhandel nach Artikel 13a eingehalten werden.151
+die Bestimmungen für den Parallelhandel nach Artikel 13a eingehalten werden.154
 
 3 Sie erheben auf Ersuchen der Anmeldestelle Stichproben.
 4 Im Übrigen haben sie die Befugnisse nach Artikel 42 ChemG.
@@ -3336,7 +3339,7 @@ die Bestimmungen für den Parallelhandel nach Artikel 13a eingehalten werden.151
 
 die kontrollierende Behörde die Anmeldestelle und die nach Artikel 59 für die
 Verfügung zuständige kantonale Behörde.
-Art. 59152
+Art. 59155
 
 Verfügung der kantonalen Vollzugsbehörde
 
@@ -3354,22 +3357,20 @@ senen Aufgaben und Befugnisse ganz oder teilweise geeigneten öffentlichrechtlic
 2 Soweit der Vollzug des Gesundheitsschutzes betroffen ist, ist die Übertragung
 
 eingeschränkt auf:
-
-151
-
 a.
 
 die analytische Überprüfung von Stichproben (Art. 53 Abs. 1 Bst. c);
 
-b.
-
-die Prüfung von Gesuchen auf Vollständigkeit nach Artikel 16 Absatz 1 und
+b.156 die Prüfung von Gesuchen auf Vollständigkeit nach Artikel 16 Absatz 2 und
 die Bewertung der Unterlagen nach Artikel 17.
+
+154
 
 Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
 (AS 2014 2073).
-152 Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
+155 Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
 (AS 2014 2073).
+156 Berichtigung vom 23. Dez. 2014 (AS 2014 4719).
 
 48
 
@@ -3380,12 +3381,12 @@ Biozidprodukteverordnung
 4. Abschnitt: Weitergabe von Daten
 Art. 61
 Für die Weitergabe von Daten von Biozidprodukten gelten die Artikel 86–88
-ChemV153 sinngemäss.
+ChemV157 sinngemäss.
 
 8. Kapitel: Schlussbestimmungen
 1. Abschnitt:
-Übergangsbestimmungen zur Änderung vom 20. Juni 2014154
-Art. 62155
+Übergangsbestimmungen zur Änderung vom 20. Juni 2014158
+Art. 62159
 
 Hängige Gesuche
 
@@ -3409,7 +3410,7 @@ nach Artikel 11g, wenn der Wirkstoff gestützt auf den Entscheid der Europäisch
 
 treten der Änderung vom 20. Juni 2014 dieser Verordnung neu geltenden Bestimmungen problematisch sein könnten, so erhält die Gesuchstellerin Gelegenheit, der
 Anmeldestelle zusätzliche Informationen einzureichen.
-Art. 62a156
+Art. 62a160
 
 Nach bisherigem Recht in Verkehr gebrachte Biozidprodukte
 
@@ -3420,15 +3421,15 @@ und 38 in Verkehr gebracht wurden, dürfen bis zum Ablauf der Geltungsdauer ihre
 Zulassung oder Registrierung in Verkehr gebracht und danach nach Artikel 8 Absatz
 2 an Endverbraucherinnen abgegeben werden.
 
-153
-154
+157
+158
 
 SR 813.11
 Eingefügt durch Ziff. I der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
 (AS 2014 2073).
-155 Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
+159 Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
 (AS 2014 2073).
-156 Eingefügt durch Ziff. I der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
+160 Eingefügt durch Ziff. I der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
 (AS 2014 2073).
 
 49
@@ -3456,7 +3457,7 @@ SECO, auf begründetes Gesuch hin eine Fristerstreckung für die Einreichung des
 die Aufnahme oder Nicht-Aufnahme eines notifizierten Wirkstoffs in die Liste nach
 Anhang 2 innerhalb eines Jahres zu erwarten ist.
 
-Art. 62b157
+Art. 62b161
 
 Neu als Biozidprodukte geltende Produkte
 
@@ -3474,7 +3475,7 @@ Verkehr gebracht werden. Wird das Gesuch abgelehnt, so dürfen die Produkte noch
 
 geltenden Produkte nach dem 31. August 2017 nicht mehr in Verkehr gebracht
 werden. Sie dürfen ab diesem Datum noch während 180 Tagen an Endverbraucherinnen abgegeben werden.
-Art. 62c158
+Art. 62c162
 
 Behandelte Waren
 
@@ -3484,11 +3485,11 @@ dieser Verordnung in Abweichung von Artikel 31 Absatz 1 bis zum Zeitpunkt nach
 Absatz 2 in Verkehr gebracht werden, wenn sie eine der folgenden Voraussetzungen
 erfüllt:
 
-157
+161
 
 Eingefügt durch Ziff. I der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
 (AS 2014 2073).
-158 Eingefügt durch Ziff. I der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
+162 Eingefügt durch Ziff. I der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
 (AS 2014 2073).
 
 50
@@ -3533,7 +3534,7 @@ wurde oder der ein oder mehrere Biozidprodukte absichtlich zugesetzt wurden, die
 einen anderen Wirkstoff als diejenigen enthalten, auf die in Absatz 1 Buchstaben a–c
 verwiesen wird, darf noch bis zum 28. Februar 2017 in Verkehr gebracht werden.
 
-Art. 62d159
+Art. 62d163
 
 Zugang zu den Daten über den Wirkstoff
 
@@ -3543,7 +3544,7 @@ sung bis zum 1. September 2015 der Anmeldestelle folgende Informationen liefern:
 a.
 
 den Nachweis, dass die Personen, von denen die im Biozidprodukt enthaltenen Wirkstoffe bezogen werden, in der Liste gemäss Artikel 95 Absatz 1 der
-Verordnung (EU) Nr. 528/2012160 aufgeführt sind;
+Verordnung (EU) Nr. 528/2012164 aufgeführt sind;
 
 b.
 
@@ -3554,7 +3555,7 @@ oben genannte Liste;
 c.
 
 die Unterlagen nach Anhang II der Verordnung (EU) Nr. 528/2012 oder
-nach Anhang IIA, IVA und gegebenenfalls IIIA der Richtlinie 98/8/EG161;
+nach Anhang IIA, IVA und gegebenenfalls IIIA der Richtlinie 98/8/EG165;
 
 d.
 
@@ -3565,12 +3566,12 @@ e.
 
 die Bezeichnung der Daten, für welche die Schutzdauer nach Artikel 28 abgelaufen ist.
 
-159
+163
 
 Eingefügt durch Ziff. I der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
 (AS 2014 2073).
-160 Siehe Fussnote zu Art. 1b Abs. 3.
-161 Siehe Fussnote zu Art. 28 Abs. 4.
+164 Siehe Fussnote zu Art. 1b Abs. 3.
+165 Siehe Fussnote zu Art. 28 Abs. 4.
 
 51
 
@@ -3597,24 +3598,24 @@ Diese Verordnung tritt am 1. August 2005 in Kraft.
 
 Biozidprodukteverordnung
 
-Anhang 1162
+Anhang 1166
 (Art. 9 Abs. 1 Bst. a)
 
 Liste der unter Artikel 25 Buchstabe a der Verordnung (EU)
-Nr. 528/2012163 fallenden Wirkstoffe (vereinfachtes Verfahren)
+Nr. 528/2012167 fallenden Wirkstoffe (vereinfachtes Verfahren)
 EG-Nummer
 
 Name/Gruppe
 
 Einschränkung
 
-Kategorie 1 – Stoffe, die als Lebensmittelzusatzstoffe im Sinne der Verordnung (EG) Nr. 1333/2008164 zugelassen sind)
+Kategorie 1 – Stoffe, die als Lebensmittelzusatzstoffe im Sinne der Verordnung (EG) Nr. 1333/2008168 zugelassen sind)
 200-018-0
 Milchsäure
 Die Konzentration ist zu begrenzen,
 damit nicht für jedes Biozidprodukt eine
 Einstufung entweder nach der Richtlinie
-1999/45/EG165 oder nach der EU-CLPVerordnung166 erforderlich ist.
+1999/45/EG169 oder nach der EU-CLPVerordnung170 erforderlich ist.
 204-823-8
 Natriumacetat
 Die Konzentration ist zu begrenzen,
@@ -3645,12 +3646,12 @@ damit nicht für jedes Biozidprodukt eine
 Einstufung entweder nach der Richtlinie
 1999/45/EG oder nach der EU-CLPVerordnung erforderlich ist.
 
-162
-163
-164
-
-165
 166
+167
+168
+
+169
+170
 
 Bemerkung
 
@@ -3667,7 +3668,7 @@ E 260
 E 280
 
 Fassung gemäss Ziff. II Abs. 1 der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
-(AS 2014 2073).
+(AS 2014 2073). Bereinigt gemäss Berichtigung vom 23. Dez. 2014 (AS 2014 4719).
 Siehe Fussnote zu Art. 1b Abs. 3.
 Verordnung (EG) Nr. 1333/2008 des Europäischen Parlaments und des Rates vom
 16. Dezember 2008 über Lebensmittelzusatzstoffe, ABl. L 354 vom 31.12.2008, S. 16;
@@ -3689,7 +3690,7 @@ Einschränkung
 
 Bemerkung
 
-Kategorie 2 – In Anhang IV der EU-REACH-Verordnung167 aufgeführte
+Kategorie 2 – In Anhang IV der EU-REACH-Verordnung171 aufgeführte
 Stoffe
 200-066-2
 Ascorbinsäure
@@ -3698,21 +3699,19 @@ Leinsamenöl
 Kategorie 3 – Schwache Säuren
 Kategorie 4 – Traditionell verwendete Stoffe natürlichen Ursprungs
 Natürliches Öl Lavendelöl
-CAS-Nr.
-Natürliches Öl Pfefferminzöl
-CAS-Nr.
+Natürliches Öl
+
+Pfefferminzöl
+
 Kategorie 5 – Pheromone
 222-226-0
 Oct-1-en-ol
 Gemisch
 Pheromon der
 Kleidermotte
-
-0
-
 Kategorie 6 – Stoffe, für die ein Mitgliedstaat ein Wirkstoffdossier nach
 Artikel 7 Absatz 3 der Verordnung (EU) Nr. 528/2012 validiert oder
-ein solches Dossier nach Artikel 11 Absatz 1 der Richtlinie 98/8/EG168
+ein solches Dossier nach Artikel 11 Absatz 1 der Richtlinie 98/8/EG172
 akzeptiert hat
 204-696-9
 Kohlendioxid
@@ -3738,13 +3737,13 @@ Citronellal
 231-753-5
 Eisensulfat
 
-167
-168
+171
+172
 
 54
 
 Siehe Fussnote zu Art. 2 Abs. 2 Bst. a Ziff. 3.
-Siehe Fussnote zu Art. 53 Abs. 1 Bst. d Ziff. 2.
+Siehe Fussnote zu Art. 28 Abs. 4.
 
 CAS
 8000-28-0
@@ -3755,10 +3754,10 @@ CAS
 
 Biozidprodukteverordnung
 
-Anhang 2169
+Anhang 2173
 (Art. 7, 8, 9, 11, 17, 22, 31, 62, 62a und 62c)
 
-Liste der nach Artikel 9 der Verordnung (EU) Nr. 528/2012170 genehmigten Wirkstoffen
+Liste der nach Artikel 9 der Verordnung (EU) Nr. 528/2012174 genehmigten Wirkstoffen
 (Unionsliste genehmigter Wirkstoffe)
 Erläuterungen
 1 In der Kolonne «Zeitpunkt der Aufnahme» ist das Datum angegeben, an dem die Aufnahme des Wirkstoffs in Kraft tritt.
@@ -3767,7 +3766,7 @@ Abfolge vor Buchstabe in alphabetischer Abfolge.
 Gebräuchliche
 Bezeichnung
 
-IUPAC171-Bezeichnung
+IUPAC175-Bezeichnung
 Kennnummern
 
 1R-trans- Phenothrin
@@ -3781,7 +3780,7 @@ cyclopropancarboxylat
 EG-Nr.: 247-431-2
 CAS-Nr.: 26046-85-5
 
-169
+173
 
 Mindestreinheit
 des Wirkstoffs
@@ -3792,7 +3791,7 @@ der Aufnahme
 Aufnahme
 befristet bis
 
-ProSonderbestimmungen172
+ProSonderbestimmungen176
 duktart
 
 31. August 2025 18
@@ -3806,9 +3805,9 @@ Fassung gemäss Ziff. I der V des BAG vom 2. Nov. 2009 (AS 2009 5401). Bereinigt
 vom 26. Okt. 2010 (AS 2010 4925), vom 4. April 2011 (AS 2011 1403), vom 16. Sept. 2011 (AS 2011 4383), vom 26. März 2012 (AS 2012 1517), vom
 11. Okt. 2012 (AS 2012 5549), vom 21. Jan. 2013 (AS 2013 315), vom 11. Juni 2013 (AS 2013 1711), vom 27. Jan. 2014 (AS 2014 369), Ziff. II Abs. 2 der V
 vom 20. Juni 2014 (AS 2014 2073) und Ziff. I der V vom 17. Nov. 2014, in Kraft seit 1. Dez. 2014 (AS 2014 3871).
-170 Siehe Fussnote zu Art. 1b Abs. 3.
-171 International Union of Pure and Applied Chemistry (Internationale Union für reine und angewandte Chemie): www.iupac.org
-172 Für die Umsetzung der gemeinsamen Grundsätze von Anhang VI der Richtlinie 98/8/EG des Europäischen Parlaments und des Rates vom 16. Febr. 1998
+174 Siehe Fussnote zu Art. 1b Abs. 3.
+175 International Union of Pure and Applied Chemistry (Internationale Union für reine und angewandte Chemie): www.iupac.org
+176 Für die Umsetzung der gemeinsamen Grundsätze von Anhang VI der Richtlinie 98/8/EG des Europäischen Parlaments und des Rates vom 16. Febr. 1998
 über das Inverkehrbringen von Biozid-Produkten sind Inhalt und Schlussfolgerungen der Bewertungsberichte auf der folgenden Website der Kommission
 zu finden: http://ec.europa.eu/environment/biocides/index.htm
 
@@ -3846,8 +3845,8 @@ CAS-Nr.: 26002-80-2
 
 Abamectin
 
-173
-174
+177
+178
 
 56
 
@@ -3872,8 +3871,8 @@ werden kann, dass das Risiko auf andere Weise auf
 ein vertretbares Mass reduziert werden kann,
 2. bei 1R-trans-Phenothrin enthaltenden Produkten, bei
 denen Rückstände in Lebens- oder Futtermitteln auftreten können, prüfen die BS, ob es notwendig ist,
-gemäss der FIV173 neue Höchstkonzentrationen
-oder gemäss der FMBV174 neue Höchstwerte festzusetzen oder bestehende zu ändern, und sie treffen
+gemäss der FIV177 neue Höchstkonzentrationen
+oder gemäss der FMBV178 neue Höchstwerte festzusetzen oder bestehende zu ändern, und sie treffen
 geeignete Risikominderungsmassnahmen, um sicherzustellen, dass die geltenden Höchstkonzentrationen bzw. Höchstwerte nicht überschritten werden,
 3. gegebenenfalls sind Massnahmen zum Schutz von
 Honigbienen zu ergreifen.
@@ -4108,7 +4107,7 @@ israelensis
 Serotyp H14,
 Stamm AM65-52
 
-175
+179
 
 60
 
@@ -4134,7 +4133,7 @@ geeigneter persönlicher Schutzausrüstung verwendet
 werden, sofern im Gesuch auf Produktzulassung nicht
 nachgewiesen werden kann, dass das Risiko für gewerbliche Anwender durch andere Mittel auf ein vertretbares Mass reduziert werden kann. Bei Bacillus thuringiensis subsp. israelensis Serotyp H14, Stamm
 AM65-52 enthaltenden Produkten, bei denen Rückstände in Lebens- oder Futtermitteln auftreten können,
-prüfen die BS, ob es notwendig ist, gemäss der Fremdund Inhaltsstoffverordnung vom 26. Juni 1995175
+prüfen die BS, ob es notwendig ist, gemäss der Fremdund Inhaltsstoffverordnung vom 26. Juni 1995179
 (FIV) neue Höchstkonzentrationen oder gemäss der
 Fut-termittelbuch-Verordnung vom
 
@@ -4160,7 +4159,7 @@ befristet bis
 ProSonderbestimmungen
 duktart
 
-26. Oktober 2011176 (FMBV) neue Höchstwerte
+26. Oktober 2011180 (FMBV) neue Höchstwerte
 festzusetzen oder bestehende zu ändern, und sie treffen
 geeignete Risikominderungsmassnahmen, um sicherzustellen, dass die geltenden Höchstkonzentrationen
 bzw. Höchstwerte nicht überschritten werden.
@@ -4171,7 +4170,7 @@ Kupfercarbonat Kupfer(II)-hydroxid (1:1)
 EG-Nr.: 235-113-6
 CAS-Nr.: 12069-69-1
 
-176
+180
 
 61
 
@@ -4369,7 +4368,7 @@ um sicherzustellen, dass die geltenden Höchstkonzentrationen bzw. Höchstwerte 
 werden.
 Benzoesäure
 
-177
+181
 
 64
 
@@ -4405,7 +4404,7 @@ festzusetzen oder bestehende zu ändern, und sie
 treffen geeignete Risikominderungsmassnahmen,
 die eine Überschreitung der geltenden Höchstkonzentrationen bzw. Höchstwerte verhindern,
 3. Benzoesäure enthaltende Produkte dürfen nicht
-Materialien und Gegenständen im Sinne der Verordnung des EDI vom 23. November 2005177 über
+Materialien und Gegenständen im Sinne der Verordnung des EDI vom 23. November 2005181 über
 Bedarfsgegenstände beigemischt werden, die dazu
 
 813.12
@@ -4873,10 +4872,10 @@ Bromessigsäure zugesetzt wurde und erforderlichenfalls auch, wenn es unter norm
 für das Inverkehrbringen der behandelten Ware
 verantwortliche Person dafür Sorge, dass das Etikett Angaben über das Risiko der Hautsensibilisierung sowie die Angaben gemäss Artikel 58 Absatz
 3 zweiter Unterabsatz der Verordnung (EU) Nr.
-528/2012178 enthält.
+528/2012182 enthält.
 Chloralose
 
-178
+182
 
 72
 
@@ -5337,7 +5336,7 @@ duktart
 31. Oktober 2020 8
 
 Cyproconazol gilt als zu ersetzender Stoff im Sinne des
-Artikels 10 Absatz 1 Buchstaben a und d der Verordnung (EU) Nr. 528/2012179. Bei der Produktbewertung
+Artikels 10 Absatz 1 Buchstaben a und d der Verordnung (EU) Nr. 528/2012183. Bei der Produktbewertung
 sind insbesondere die Aspekte Exposition, Risiken und
 Wirksamkeit im Zusammenhang mit etwaigen Verwendungen zu berücksichtigen, die unter ein Zulassungsgesuch fallen, bei der Risikobewertung des
 Wirkstoffs der EU jedoch nicht berücksichtigt werden.
@@ -5401,7 +5400,7 @@ kann, dass das betreffende Produkt, gegebenenfalls
 durch Anwendung geeigneter Risikominderungsmassnahmen, keine unannehmbaren Risiken darstellt.
 Dazomet
 
-179
+183
 
 80
 
@@ -5533,8 +5532,8 @@ gegebenenfalls unter Anwendung geeigneter Risikominderungsmassnahmen den Anforde
 Artikeln 11 und 17 VBP genügt.
 Decansäure
 
-180
-181
+184
+185
 
 82
 
@@ -5566,8 +5565,8 @@ reduziert werden kann, werden die Produkte mit
 geeigneter persönlicher Schutzausrüstung verwendet.
 Für Produkte, die zu Rückständen in Lebens- und
 Futtermitteln führen können, ist zu überprüfen, ob
-gemäss der FIV180 neue Höchstkonzentrationen oder
-gemäss der FMBV181 neue Höchstwerte festgesetzt
+gemäss der FIV184 neue Höchstkonzentrationen oder
+gemäss der FMBV185 neue Höchstwerte festgesetzt
 
 813.12
 
@@ -5578,7 +5577,7 @@ Bezeichnung
 
 Decansäure
 
-182
+186
 
 83
 
@@ -5614,7 +5613,7 @@ oder bestehende geändert werden müssen, und es sind
 geeignete Risikominderungsmassnahmen zu treffen,
 um sicherzustellen, dass die geltenden Höchstkonzentrationen bzw. Höchstwerte nicht überschritten werden.
 Decansäure enthaltende Produkte dürfen nicht Materialien und Gegenständen im Sinne der Verordnung des
-EDI vom 23. November 2005182 über Bedarfsgegenstände beigemischt werden, die dazu bestimmt sind,
+EDI vom 23. November 2005186 über Bedarfsgegenstände beigemischt werden, die dazu bestimmt sind,
 unmittelbar oder mittelbar mit Lebensmitteln in Berührung zu kommen, es sei denn, das EDI hat spezifische
 Grenzwerte für die Migration von Decansäure in
 Lebensmittel festgesetzt oder nach Massgabe der
@@ -7002,7 +7001,7 @@ der Europäischen
 Norm EN
 13991:2003
 
-183
+187
 
 104
 
@@ -7038,7 +7037,7 @@ die Bevölkerungsgruppen und die Umweltkompartimente, die bei der Risikobewertun
 repräsentativ berücksichtigt wurden.
 Die Zulassung ist an folgende Bedingungen geknüpft:
 1. Kreosot darf nur unter den Bedingungen gemäss
-Anhang XVII Nr. 31 Spalte 2 Nummer 2 der Verordnung (EG) Nr. 1907/2006183 angewandt werden.
+Anhang XVII Nr. 31 Spalte 2 Nummer 2 der Verordnung (EG) Nr. 1907/2006187 angewandt werden.
 2. Kreosot darf nicht für die Behandlung von Holz
 zugelassen werden, das für die in Anhang XVII
 
@@ -7068,14 +7067,23 @@ Nr. 31 Spalte 2 Nummer 3 der Verordnung (EG)
 Nr. 1907/2006 genannten Anwendungen bestimmt
 ist.
 3. In Übereinstimmung mit der Verordnung (EG)
-Nr. 1907/2006 und der Richtlinie 2004/37/EG184
+Nr. 1907/2006 und der Richtlinie 2004/37/EG188
 werden geeignete Risikobegrenzungsmassnahmen
 getroffen, um Arbeiterinnen und Arbeiter, einschliesslich Hersteller, während der Imprägnierung
 und des Handlings von behandeltem Holz vor einer
 Exposition zu schützen.
+4. Es werden geeignete Risikobegrenzungsmassnahmen getroffen, um die Boden- und aquatischen
+Kompartimente zu schützen. Insbesondere wird auf
+Etiketten und gegebenenfalls Sicherheitsdatenblättern von zugelassenen Produkten angegeben, dass
+frisch behandeltes Holz nach der Behandlung
+geschützt oder auf undurchlässigem, harten Untergrund gelagert werden muss, um direktes Austreten
+in den Boden oder in Wasser zu verhindern, und
+dass gegebenenfalls austretendes Produkt zwecks
+Wiederverwendung oder Beseitigung aufgefangen
+werden muss.
 K-HDO
 
-184
+188
 
 105
 
@@ -7085,7 +7093,6 @@ diazen1-oxid, Kaliumsalz
 auch die hydrierten
 Formenvon K-HDO.)
 EG-Nr.: keine Angaben
-CAS-Nr.: 66603-10-9
 
 1. Juli 2010
 
@@ -7098,19 +7105,9 @@ Produkts gemäss den Artikeln 11 und 17 VBP bewerten die BS die Anwendungs- oder
 und die möglichen Expositionspopulationen, wenn
 diese bei der Risikobewertung der EU nicht ausreichend berücksichtigt wurden.
 Die Zulassung ist an folgende Bedingungen geknüpft:
-1. angesichts der möglichen Risiken für die Umwelt
-und für Arbeitnehmer dürfen Produkte ausserhalb
-industrieller, vollautomatisierter und geschlossener
-Systeme nur verwendet werden, wenn das Gesuch
-auf Produktzulassung nachweist, dass die Risiken
-in Übereinstimmung mit den Artikeln 11 und 17
-VBP auf ein annehmbares Niveau reduziert werden
-können,
-2. angesichts des festgestellten Anwenderrisikos müssen Produkte mit geeigneter persönlicher Schutzausrüstung aufgebracht werden, sofern das Gesuch
-auf Produktzulassung nicht belegt, dass das An-
 
 Richtlinie 2004/37/EG des Europäischen Parlaments und des Rates vom 29. April 2004 über den Schutz der Arbeitnehmer gegen Gefährdung durch Karzinogene oder Mutagene bei der Arbeit (Sechste Einzelrichtlinie im Sinne von Art. 16 Abs. 1 der Richtlinie 89/391/EWG des Rates) (kodifizierte Fassung), ABl. L
-158 vom 30.4.2004, S. 50.
+229 vom 29. Juni 2004, S. 23.
 
 813.12
 
@@ -7134,10 +7131,8 @@ befristet bis
 ProSonderbestimmungen
 duktart
 
-wenderrisiko mit anderen Mitteln auf ein annehmbares Niveau gesenkt werden kann,
-3. angesichts des festgestellten Risikos für Kleinkinder dürfen Produkte nicht zur Behandlung von Holz
-verwendet werden, mit dem Kleinkinder in direkten
-Kontakt kommen können.
+CAS-Nr.: 66603-10-9
+
 Kohlendioxid
 
 106
@@ -7146,6 +7141,19 @@ Kohlendioxid
 EG-Nr.: 204-696-9
 CAS-Nr.: 124-38-9
 
+1. angesichts der möglichen Risiken für die Umwelt
+und für Arbeitnehmer dürfen Produkte ausserhalb
+industrieller, vollautomatisierter und geschlossener
+Systeme nur verwendet werden, wenn das Gesuch
+auf Produktzulassung nachweist, dass die Risiken
+in Übereinstimmung mit den Artikeln 11 und 17
+VBP auf ein annehmbares Niveau reduziert werden
+können,
+2. angesichts des festgestellten Anwenderrisikos müssen Produkte mit geeigneter persönlicher Schutzausrüstung aufgebracht werden, sofern das Gesuch
+auf Produktzulassung nicht belegt, dass das Anwenderrisiko mit anderen Mitteln auf ein annehmbares Niveau gesenkt werden kann,
+3. angesichts des festgestellten Risikos für Kleinkinder dürfen Produkte nicht zur Behandlung von Holz
+verwendet werden, mit dem Kleinkinder in direkten
+Kontakt kommen können.
 990 ml/l
 
 1. November
@@ -7169,6 +7177,34 @@ wenn im Zulassungsgesuch gezeigt werden kann, dass
 die Risiken auf ein annehmbares Mass verringert
 werden können.
 
+813.12
+
+Biozidprodukteverordnung
+
+Gebräuchliche
+Bezeichnung
+
+IUPAC-Bezeichnung
+Kennnummern
+
+Kupferhydroxid Kupfer(II)-hydroxid
+EG-Nr.: 243-815-9
+CAS-Nr.: 20427-59-2
+
+107
+
+Mindestreinheit
+des Wirkstoffs
+
+Zeitpunkt
+der Aufnahme
+
+Aufnahme
+befristet bis
+
+ProSonderbestimmungen
+duktart
+
 990 ml/l
 
 1. November
@@ -7187,29 +7223,6 @@ Vor der Erteilung der Zulassung durch die AS bewerten die BS die damit verbunden
 anschliessend sicher, dass geeignete Massnahmen
 getroffen oder spezifische Bedingungen auferlegt
 werden, um die festgestellten Risiken zu vermindern.
-
-813.12
-
-Biozidprodukteverordnung
-
-Gebräuchliche
-Bezeichnung
-
-IUPAC-Bezeichnung
-Kennnummern
-
-Mindestreinheit
-des Wirkstoffs
-
-Zeitpunkt
-der Aufnahme
-
-Aufnahme
-befristet bis
-
-ProSonderbestimmungen
-duktart
-
 Die Zulassung ist an folgende Bedingungen geknüpft:
 1. das Produkt darf nur an speziell geschulte Fachkräfte verkauft und nur von diesen verwendet werden;
 2. es sind geeignete Massnahmen zum Schutz von
@@ -7217,19 +7230,12 @@ Anwendern zu treffen, um die Risiken auf ein Minimum zu reduzieren, einschliessl
 3. es sind geeignete Massnahmen zum Schutz von
 Umstehenden zu treffen, wie ihr Ausschluss von
 den Behandlungsflächen während der Begasung.
-Kupferhydroxid Kupfer(II)-hydroxid
-EG-Nr.: 243-815-9
-CAS-Nr.: 20427-59-2
-
-107
 
 965 g/kg
 
 1. Februar 2014
 
 31. Januar 2024
-
-8
 
 Bei der Prüfung eines Gesuchs auf Zulassung eines
 Produkts nach den Artikeln 11 und 17 VBP bewerten
@@ -7242,16 +7248,8 @@ Die Zulassung ist an folgende Bedingungen geknüpft:
 1. die Produkte werden nur dann für die Verwendung
 im Tauchverfahren zugelassen, wenn im Gesuch
 auf Produktzulassung Daten vorgelegt wurden, die
-belegen, dass das Produkt gegebenenfalls durch die
-Anwendung geeigneter Risikominderungsmassnahmen die Anforderungen der Artikel 11 und 17
-VBP erfüllt,
-2. für für industrielle Zwecke zugelassene Produkte
-werden sichere Betriebsverfahren aufgestellt und
-die Produkte werden mit geeigneter persönlicher
-Schutzausrüstung verwendet, sofern im Gesuch auf
-Produktzulassung nicht nachgewiesen werden kann,
-dass das Risiko für industrielle Anwender auf andere Weise auf ein vertretbares Mass reduziert werden
-kann,
+
+8
 
 813.12
 
@@ -7275,6 +7273,16 @@ befristet bis
 ProSonderbestimmungen
 duktart
 
+belegen, dass das Produkt gegebenenfalls durch die
+Anwendung geeigneter Risikominderungsmassnahmen die Anforderungen der Artikel 11 und 17
+VBP erfüllt,
+2. für für industrielle Zwecke zugelassene Produkte
+werden sichere Betriebsverfahren aufgestellt und
+die Produkte werden mit geeigneter persönlicher
+Schutzausrüstung verwendet, sofern im Gesuch auf
+Produktzulassung nicht nachgewiesen werden kann,
+dass das Risiko für industrielle Anwender auf andere Weise auf ein vertretbares Mass reduziert werden
+kann,
 3. auf Etiketten und, falls vorhanden, Sicherheitsdatenblättern von zugelassenen Produkten wird
 angegeben, dass frisch behandeltes Holz nach der
 Behandlung unter einer Abdeckung und/oder auf
@@ -7307,17 +7315,6 @@ Bei der Prüfung eines Gesuchs auf Zulassung eines
 Produkts nach den Artikeln 11 und 17 VBP bewerten
 die BS erforderlichenfalls für ein bestimmtes Produkt
 die Verwendungszwecke oder Expositionsszenarien
-und die Risiken für die Bevölkerungsgruppen und die
-Umweltkompartimente, die bei der Risikobewertung
-der EU nicht repräsentativ berücksichtigt wurden.
-Die Zulassung ist an folgende Bedingungen geknüpft:
-1. für für industrielle Zwecke zugelassene Produkte
-werden sichere Betriebsverfahren aufgestellt, und
-die Produkte werden mit geeigneter persönlicher
-Schutzausrüstung verwendet, sofern im Gesuch auf
-Produktzulassung nicht nachgewiesen werden kann,
-dass das Risiko für industrielle Anwender auf andere Weise auf ein vertretbares Mass reduziert werden
-kann,
 
 813.12
 
@@ -7341,6 +7338,17 @@ befristet bis
 ProSonderbestimmungen
 duktart
 
+und die Risiken für die Bevölkerungsgruppen und die
+Umweltkompartimente, die bei der Risikobewertung
+der EU nicht repräsentativ berücksichtigt wurden.
+Die Zulassung ist an folgende Bedingungen geknüpft:
+1. für für industrielle Zwecke zugelassene Produkte
+werden sichere Betriebsverfahren aufgestellt, und
+die Produkte werden mit geeigneter persönlicher
+Schutzausrüstung verwendet, sofern im Gesuch auf
+Produktzulassung nicht nachgewiesen werden kann,
+dass das Risiko für industrielle Anwender auf andere Weise auf ein vertretbares Mass reduziert werden
+kann,
 2. auf Etiketten und, falls vorhanden, Sicherheitsdatenblättern von zugelassenen Produkten wird
 angegeben, dass frisch behandeltes Holz nach der
 Behandlung unter einer Abdeckung und/oder auf
@@ -7360,7 +7368,6 @@ KupfersulfatPentahydrat
 
 KupfersulfatPentahydrat
 EG-Nr.: 231-847-6 (3 )
-CAS-Nr.: 7758-99-8
 
 999 g/kg
 
@@ -7373,6 +7380,33 @@ CAS-Nr.: 7758-99-8
 Bei der Produktbewertung sind insbesondere die
 Aspekte Exposition, Risiken und Wirksamkeit im
 Zusammenhang mit etwaigen Verwendungen zu
+
+813.12
+
+Chemikalien
+
+Gebräuchliche
+Bezeichnung
+
+IUPAC-Bezeichnung
+Kennnummern
+
+CAS-Nr.: 7758-99-8
+
+110
+
+Mindestreinheit
+des Wirkstoffs
+
+Zeitpunkt
+der Aufnahme
+
+Aufnahme
+befristet bis
+
+ProSonderbestimmungen
+duktart
+
 berücksichtigen, die unter ein Zulassungsgesuch fallen,
 bei der Risikobewertung des Wirkstoffs der EU jedoch
 nicht berücksichtigt werden. Die Zulassung ist an
@@ -7385,7 +7419,7 @@ geeigneter persönlicher Schutzausrüstung verwendet.
 
 813.12
 
-Chemikalien
+Biozidprodukteverordnung
 
 Gebräuchliche
 Bezeichnung
@@ -7400,7 +7434,7 @@ Reaktionsmasse aus (R)- 900 g/kg
 CAS-Nr.: 91465-08-6
 EG-Nr.: 415-130-7
 
-110
+111
 
 Mindestreinheit
 des Wirkstoffs
@@ -7442,7 +7476,7 @@ Höchstkonzentrationen bzw. Höchstwerte nicht überschritten werden.
 
 813.12
 
-Biozidprodukteverordnung
+Chemikalien
 
 Gebräuchliche
 Bezeichnung
@@ -7540,7 +7574,7 @@ Verwender berücksichtigt. Bei der Prüfung eines
 Gesuchs auf Zulassung eines Produkts nach den
 Artikeln 11 und 17 VBP bewerten die BS erforderlichenfalls für ein bestimmtes Produkt die Verwen-
 
-111
+112
 
 Undecan-2-on
 CAS-Nr.: 112-12-9
@@ -7553,7 +7587,7 @@ duktart
 
 813.12
 
-Chemikalien
+Biozidprodukteverordnung
 
 Gebräuchliche
 Bezeichnung
@@ -7628,7 +7662,7 @@ Menge und Häufigkeit des Auftragens des Produkts auf die Haut,
 die Haut, Haare oder Kleidung von Menschen bestimmt sind, ist anzugeben, dass das Produkt bei
 Kindern zwischen zwei und zwölf Jahren nur zur
 
-112
+113
 
 970 g/kg
 
@@ -7636,7 +7670,7 @@ Kindern zwischen zwei und zwölf Jahren nur zur
 
 813.12
 
-Biozidprodukteverordnung
+Chemikalien
 
 Gebräuchliche
 Bezeichnung
@@ -7715,11 +7749,11 @@ Aerosolen vermieden werden kann,
 b. die Zulassung von Produkten für die nicht gewerbliche Anwendung ist daran geknüpft, dass
 die Exposition der Anwender durch die Gestaltung der Verpackung so gering wie möglich ge-
 
-113
+114
 
 813.12
 
-Chemikalien
+Biozidprodukteverordnung
 
 Gebräuchliche
 Bezeichnung
@@ -7746,7 +7780,7 @@ Produkten erfolgt vorbehaltlich der Festlegung von
 sicheren Betriebsverfahren und Risikominderungsmassnahmen zum Schutz der Umwelt.
 Octansäure
 
-114
+115
 
 n-Octansäure
 EG-Nr.: 204-677-5
@@ -7788,7 +7822,7 @@ bestimmt sind, unmittelbar oder mittelbar mit
 
 813.12
 
-Biozidprodukteverordnung
+Chemikalien
 
 Gebräuchliche
 Bezeichnung
@@ -7814,7 +7848,7 @@ Migration von Octansäure in Lebensmittel festgesetzt oder nach Massgabe der gen
 nicht erforderlich sind.
 Octansäure
 
-115
+116
 
 n-Octansäure
 EG-Nr.: 204-677-5
@@ -7853,7 +7887,7 @@ Höchstkonzentrationen bzw. Höchstwerte nicht
 
 813.12
 
-Chemikalien
+Biozidprodukteverordnung
 
 Gebräuchliche
 Bezeichnung
@@ -7885,7 +7919,7 @@ CAS-Nr.: 20859-73-8
 
 31. August 2021 14
 
-116
+117
 
 ProSonderbestimmungen
 duktart
@@ -7916,7 +7950,7 @@ Anwenders auf ein akzeptables Niveau gesenkt ist,
 
 813.12
 
-Biozidprodukteverordnung
+Chemikalien
 
 Gebräuchliche
 Bezeichnung
@@ -7989,11 +8023,11 @@ an speziell geschulte Fachkräfte abgegeben und nur
 von diesen verwendet werden,
 2. angesichts der festgestellten Risiken für die Anwender müssen geeignete Risikominderungsmassnahmen getroffen werden. Dazu gehört unter ande-
 
-117
+118
 
 813.12
 
-Chemikalien
+Biozidprodukteverordnung
 
 Gebräuchliche
 Bezeichnung
@@ -8026,7 +8060,7 @@ von Wartezeiten, anzugeben, die gewährleisten,
 dass die Vorschriften der FIV eingehalten werden.
 Propiconazol
 
-118
+119
 
 1-[[2-(2,4-dichlorophenyl)-4-propyl-1,3dioxolan-2-yl]methyl]1H-1,2,4-triazol
 EG-Nr.: 262-104-4
@@ -8051,7 +8085,7 @@ und für aquatische Kompartimente müssen geeignete Risikobegrenzungsmassnahmen 
 
 813.12
 
-Biozidprodukteverordnung
+Chemikalien
 
 Gebräuchliche
 Bezeichnung
@@ -8081,7 +8115,7 @@ Wetter ausgesetztem Holz kann ein Produkt ausserdem nur zugelassen werden, wenn 
 17 VBP, gegebenenfalls unter Anwendung geeigneter Risikominderungsmassnahmen, entspricht.
 Propiconazol
 
-119
+120
 
 1-[[2-(2,4dichlorophenyl)-4propyl-1,3-dioxolan-2yl]methyl]-1H-1,2,4triazol
 EG-Nr: 262-104-4
@@ -8113,7 +8147,7 @@ Hautkontakt und der Freisetzung von Propiconazol
 
 813.12
 
-Chemikalien
+Biozidprodukteverordnung
 
 Gebräuchliche
 Bezeichnung
@@ -8141,7 +8175,7 @@ Artikel 58 Absatz 3 Unterabsatz 2 der Verordnung
 (EU) Nr. 528/2012 enthält.
 Pyriproxyfen
 
-120
+121
 
 4-Phenoxyphenyl (RS)-2- 970 g/kg
 (2-Pyridyloxy)propylether
@@ -8178,7 +8212,7 @@ kann, dass das Risiko durch andere Mittel auf ein
 
 813.12
 
-Biozidprodukteverordnung
+Chemikalien
 
 Gebräuchliche
 Bezeichnung
@@ -8250,7 +8284,7 @@ die BS erforderlichenfalls für ein bestimmtes Produkt
 die Verwendungszwecke oder Expositionsszenarien
 und die Risiken für die Bevölkerungsgruppen und die
 
-121
+122
 
 999 g/kg
 
@@ -8258,7 +8292,7 @@ und die Risiken für die Bevölkerungsgruppen und die
 
 813.12
 
-Chemikalien
+Biozidprodukteverordnung
 
 Gebräuchliche
 Bezeichnung
@@ -8291,7 +8325,7 @@ andere Mittel auf ein annehmbares Niveau gesenkt
 werden kann.
 Spinosad
 
-122
+123
 
 EG-Nr.: 434-300-1
 850 g/kg
@@ -8336,7 +8370,7 @@ neue Rückstandshöchstkonzentrationen festzusetzen und/oder bestehende zu ände
 
 813.12
 
-Biozidprodukteverordnung
+Chemikalien
 
 Gebräuchliche
 Bezeichnung
@@ -8364,7 +8398,7 @@ Spinosyn D
 CAS-Nr.: 131929-63-0
 Stickstoff
 
-123
+124
 
 Stickstoff
 EG-Nr.: 231-783-9
@@ -8399,7 +8433,7 @@ Die Zulassung ist an folgende Bedingungen geknüpft:
 
 813.12
 
-Chemikalien
+Biozidprodukteverordnung
 
 Gebräuchliche
 Bezeichnung
@@ -8476,11 +8510,11 @@ sonstigen geschlossenen Räumlichkeiten zu treffen,
 Produkte ist angegeben, dass vor der Begasung von
 geschlossenen Räumlichkeiten sämtliche Lebensmittel zu entfernen sind,
 
-124
+125
 
 813.12
 
-Biozidprodukteverordnung
+Chemikalien
 
 Gebräuchliche
 Bezeichnung
@@ -8547,7 +8581,7 @@ von Produkten, die für die industrielle Anwendung
 zugelassen sind, angegeben, dass frisch behandeltes
 Holz nach der Behandlung geschützt oder auf undurchlässigem, hartem Untergrund gelagert werden
 
-125
+126
 
 1-(4-chlorophenyl)-4,4- 950 g/kg
 dimethyl-3-(1,2,4-triazol1-ylmethyl)pentan-3-ol
@@ -8558,7 +8592,7 @@ CAS-Nr.: 107534-96-3
 
 813.12
 
-Chemikalien
+Biozidprodukteverordnung
 
 Gebräuchliche
 Bezeichnung
@@ -8624,11 +8658,11 @@ Tebuconazol gilt als zu ersetzender Stoff im Sinne von
 Artikel 10 Absatz 1 Buchstabe d der Verordnung (EU)
 Nr. 528/2012. Bei der Produktbewertung sind insbesondere die Aspekte Exposition, Risiken und Wirksamkeit im Zusammenhang mit etwaigen Verwendungen zu berücksichtigen, die unter ein Zulassungsgesuch
 
-126
+127
 
 813.12
 
-Biozidprodukteverordnung
+Chemikalien
 
 Gebräuchliche
 Bezeichnung
@@ -8664,7 +8698,7 @@ dass Risiken auf andere Weise auf ein vertretbares
 Mass reduziert werden können.
 Thiabendazol
 
-127
+128
 
 2-thiazol-4-yl-1Hbenzoimidazol
 EG-Nr.: 205-725-8
@@ -8691,7 +8725,7 @@ Gewässer müssen geeignete Risikobegrenzungsmassnahmen getroffen werden, um die
 
 813.12
 
-Chemikalien
+Biozidprodukteverordnung
 
 Gebräuchliche
 Bezeichnung
@@ -8725,7 +8759,7 @@ verwendet werden, wenn anhand von Daten nachgewiesen wird, dass das Produkt den 
 Risikominderungsmassnahmen – entspricht.
 Thiacloprid
 
-128
+129
 
 (Z)-3-(6-Chlor-3pyridylmethyl)- 1,3thiazolidin-2ylidencyanamid
 EG-Nr.: entfällt
@@ -8759,7 +8793,7 @@ Die Zulassung ist an folgende Bedingungen geknüpft:
 
 813.12
 
-Biozidprodukteverordnung
+Chemikalien
 
 Gebräuchliche
 Bezeichnung
@@ -8805,11 +8839,11 @@ zugelassen werden, wenn anhand vorgelegter Daten
 nachgewiesen wurde, dass das Produkt den Anforderungen nach den Artikeln 11 und 17 VBP –
 gegebenenfalls unter Anwendung geeigneter Risikobegrenzungsmassnahmen – entspricht.
 
-129
+130
 
 813.12
 
-Chemikalien
+Biozidprodukteverordnung
 
 Gebräuchliche
 Bezeichnung
@@ -8883,11 +8917,11 @@ Bei der Risikobewertung der EU wurden nicht alle
 möglichen Verwendungszwecke berücksichtigt;
 bestimmte Verwendungszwecke wie die Anwendung
 
-130
+131
 
 813.12
 
-Biozidprodukteverordnung
+Chemikalien
 
 Gebräuchliche
 Bezeichnung
@@ -8933,11 +8967,11 @@ sind, müssen mit geeigneter persönlicher Schutzausrüstung verwendet werden, s
 auf Produktzulassung nicht nachgewiesen werden
 kann, dass das Risiko für gewerbliche Anwender
 
-131
+132
 
 813.12
 
-Chemikalien
+Biozidprodukteverordnung
 
 Gebräuchliche
 Bezeichnung
@@ -8962,7 +8996,7 @@ durch andere Mittel auf ein vertretbares Mass reduziert werden kann,
 Honigbienen zu treffen.
 Tolylfluanid
 
-132
+133
 
 Dichlor-N[(dimethylamino)
 sulphonyl]fluor- N(p-tolyl)methansulphenamid
@@ -8997,7 +9031,7 @@ aufgefangen werden muss.
 
 813.12
 
-Biozidprodukteverordnung
+Chemikalien
 
 Gebräuchliche
 Bezeichnung
@@ -9048,7 +9082,7 @@ zu minimieren. Hierzu gehören insbesondere die
 Beschränkung auf die Anwendung durch berufsmässige Verwender, die Festlegung einer Packungshöchstgrösse und die Verpflichtung zur
 Verwendung manipulationssicherer und befestigbarer Köderboxen.
 
-133
+134
 
 Mindestreinheit
 des Wirkstoffs
@@ -9070,7 +9104,7 @@ duktart
 
 813.12
 
-Chemikalien
+Biozidprodukteverordnung
 
 Gebräuchliche
 Bezeichnung
@@ -9149,11 +9183,11 @@ sichere Betriebsverfahren und geeignete organisatorische Massnahmen festgelegt. 
 Mass reduziert werden kann, werden die Produkte
 mit geeigneter persönlicher Schutzausrüstung verwendet,
 
-134
+135
 
 813.12
 
-Biozidprodukteverordnung
+Chemikalien
 
 Gebräuchliche
 Bezeichnung
@@ -9200,11 +9234,11 @@ dass das Etikett Angaben über das Risiko der Hautsensibilisierung sowie die Ang
 58 Absatz 3 Unterabsatz 2 der Verordnung (EU)
 Nr. 528/2012 enthält.
 
-135
+136
 
 813.12
 
-Chemikalien
+Biozidprodukteverordnung
 
 Gebräuchliche
 Bezeichnung
@@ -9270,7 +9304,7 @@ Artikel 11 und 17 VBP erfüllt.
 Die Zulassung ist an folgende Bedingungen geknüpft:
 1. Für Produkte, die für die industrielle und gewerbliche Verwendung zugelassen wurden, werden sichere Betriebsverfahren aufgestellt, und Produkte werden mit geeigneter persönlicher Schutzausrüstung
 
-136
+137
 
 IUPAC-Bezeichnung
 Kennnummern
@@ -9285,7 +9319,7 @@ CAS-Nr.: 64359-81-5
 
 813.12
 
-Biozidprodukteverordnung
+Chemikalien
 
 Gebräuchliche
 Bezeichnung
@@ -9315,7 +9349,7 @@ verhindern, und dass etwaige Verluste bei der Verwendung des Produkts zur Wieder
 Beseitigung aufgefangen werden müssen.
 4,5-Dichlor-2octyl-2Hisothiazol-3-on
 
-137
+138
 
 4,5-Dichlor-2950 g/kg
 octylisothiazol-3(2H)-on
@@ -9349,7 +9383,7 @@ in der beiliegenden Gebrauchsanweisung
 
 813.12
 
-Chemikalien
+Biozidprodukteverordnung
 
 Gebräuchliche
 Bezeichnung
@@ -9394,11 +9428,11 @@ Verwendungsbedingungen des Gegenstands zu
 Hautkontakt und zur Freisetzung von 4,5-Dichlor2-octyl-2H-isothiazol-3-on kommen kann, trägt die
 für das Inverkehrbringen des Gegenstands verant-
 
-138
+139
 
 813.12
 
-Biozidprodukteverordnung
+Chemikalien
 
 Gebräuchliche
 Bezeichnung
@@ -9423,18 +9457,18 @@ Angaben über das Risiko der Hautsensibilisierung
 sowie die Angaben gemäss Artikel 58 Absatz 3
 der Verordnung (EU) Nr. 528/2012 enthält.
 
-139
+140
 
 813.12
 
-Chemikalien
+Biozidprodukteverordnung
 
-Anhang 3185
+Anhang 3189
 (Art. 2 Abs. 5)
 
 Entsprechungen von Ausdrücken, Erlassen und
 einzelnen Bestimmungen
-Für die korrekte Auslegung der Verordnung (EU) Nr. 528/2012186, auf die in dieser
+Für die korrekte Auslegung der Verordnung (EU) Nr. 528/2012190, auf die in dieser
 Verordnung verwiesen wird, gelten die folgenden Entsprechungen von Ausdrücken,
 Erlassen und einzelnen Bestimmungen:
 
@@ -9507,17 +9541,17 @@ Microorganisme
 
 Microorganismes selon l’art. 2, al. 2, let. d
 
-185
+189
 
 Fassung gemäss Ziff. II Abs. 1 der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
 (AS 2014 2073).
-186 Siehe Fussnote zu Art. 1b Abs. 3.
+190 Siehe Fussnote zu Art. 1b Abs. 3.
 
-140
+141
 
 813.12
 
-Biozidprodukteverordnung
+Chemikalien
 
 Ausdruck in den EU-Rechtsakten
 
@@ -9601,21 +9635,21 @@ Arbeitnehmerschutzgesetzgebung
 
 Richtlinie 2008/98/EG
 
-Technische Verordnung vom 10. Dezember 1990187 über Abfälle; Verordnung
-vom 22. Juni 2005188 über den Verkehr
+Technische Verordnung vom 10. Dezember 1990191 über Abfälle; Verordnung
+vom 22. Juni 2005192 über den Verkehr
 mit Abfällen
 
-187
-188
+191
+192
+
+142
 
 SR 814.600
 SR 814.610
 
-141
-
 813.12
 
-Chemikalien
+Biozidprodukteverordnung
 
 Rechtsakte und einzelne Bestimmungen in der EU
 
@@ -9624,16 +9658,16 @@ Recht
 
 Verordnung (EG) Nr. 850/2004
 
-Anhänge 1.1, 1.9 und 1.16 ChemRRV189
+Anhänge 1.1, 1.9 und 1.16 ChemRRV193
 
 Verordnung (EG) Nr. 689/2008
 
 PIC-Verordnung vom 10. November
-2004190
+2004194
 
 Art. 31 der EU-REACH-Verordnung
 
-Art. 53 ChemV191
+Art. 53 ChemV195
 
 Art. 59 der EU-REACH-Verordnung
 
@@ -9648,26 +9682,13 @@ Nr. 528/2012
 
 Anhang 10
 
-189
-190
-191
-
-142
+193
+194
+195
 
 SR 814.81
 SR 814.82
 SR 813.11
-
-813.12
-
-Biozidprodukteverordnung
-
-Anhang 4192
-
-192
-
-Aufgehoben durch Ziff. II Abs. 1 der V vom 28. Febr. 2007, mit Wirkung seit
-1. April 2007 (AS 2007 851).
 
 143
 
@@ -9675,7 +9696,20 @@ Aufgehoben durch Ziff. II Abs. 1 der V vom 28. Febr. 2007, mit Wirkung seit
 
 Chemikalien
 
-Anhang 5193
+Anhang 4196
+
+196
+
+144
+
+Aufgehoben durch Ziff. II Abs. 1 der V vom 28. Febr. 2007, mit Wirkung seit
+1. April 2007 (AS 2007 851).
+
+813.12
+
+Biozidprodukteverordnung
+
+Anhang 5197
 (Art. 14 Abs. 2 Bst. a)
 
 Gesuch um Zulassung ZL oder ZnL
@@ -9701,7 +9735,7 @@ Allgemeine Bestimmungen
 1 Die Unterlagen werden der Anmeldestelle in Form von technischen Unterlagen
 
 vorgelegt.
-2 Die Anforderungen der Anhänge der Verordnung (EU) Nr. 528/2012194 müssen
+2 Die Anforderungen der Anhänge der Verordnung (EU) Nr. 528/2012198 müssen
 
 nach dem neuesten Stand der wissenschaftlichen und technischen Entwicklung
 erfüllt sein.
@@ -9734,17 +9768,17 @@ sind.
 20 Absatz 1 Buchstabe a Ziffer ii der Verordnung (EU) Nr. 528/2012 vorgelegt
 werden.
 
-193
+197
 
 Fassung gemäss Ziff. II Abs. 1 der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
 (AS 2014 2073).
-194 Siehe Fussnote zu Art. 1b Abs. 3.
+198 Siehe Fussnote zu Art. 1b Abs. 3.
 
-144
-
-Biozidprodukteverordnung
+145
 
 813.12
+
+Chemikalien
 
 5 Abgesehen von den Unterlagen nach Artikel 18 kann die Anmeldestelle von der
 
@@ -9774,7 +9808,7 @@ Vorgeschriebene Nachweis- und Bestimmungsmethoden
 
 1 Nachweise und Bestimmungen sind nach Methoden durchzuführen, die in der
 
-Verordnung (EG) Nr. 440/2008195 beschrieben sind.
+Verordnung (EG) Nr. 440/2008199 beschrieben sind.
 2 Falls eine Methode ungeeignet oder nicht beschrieben ist, sollten möglichst inter-
 
 national anerkannte Methoden angewendet werden; diese müssen begründet werden.
@@ -9782,12 +9816,12 @@ national anerkannte Methoden angewendet werden; diese müssen begründet werden.
 
 a.
 
-in Übereinstimmung mit der Richtlinie 2010/63/EU196; und
+in Übereinstimmung mit der Richtlinie 2010/63/EU200; und
 
 b.
 
 unter Einhaltung der Grundsätze und Anforderungen der Guten Laborpraxis
-nach Artikel 34 Absätze 4 und 5 ChemV197.
+nach Artikel 34 Absätze 4 und 5 ChemV201.
 
 4 Absatz 3 gilt nicht für Nachweise und Bestimmungen, die vor dem 1. März 2000
 
@@ -9799,25 +9833,25 @@ Andere Nachweis- und Bestimmungsmethoden
 
 1 Sind vor Inkrafttreten dieser Verordnung Nachweis- und Bestimmungsergebnisse
 
-durch andere als die in Anhang V der Richtlinie 67/548/EWG198 vorgesehenen
-195
+durch andere als die in Anhang V der Richtlinie 67/548/EWG202 vorgesehenen
+199
 
 Verordnung (EG) Nr. 440/2008 der Kommission vom 30. Mai 2008 zur Festlegung von
 Prüfmethoden gemäss der Verordnung (EG) Nr. 1907/2006 des Europäischen Parlaments
 und des Rates zur Registrierung, Bewertung, Zulassung und Beschränkung chemischer
 Stoffe (REACH), ABl. L 142 vom 31.5.2008, S. 1; zuletzt geändert durch Verordnung
 (EG) Nr. 260/2014, ABl. L 81 vom 19.3.2014, S. 1.
-196 Richtlinie 2010/63/EU des Europäischen Parlaments und des Rates vom 22. September
+200 Richtlinie 2010/63/EU des Europäischen Parlaments und des Rates vom 22. September
 2010 zum Schutz der für wissenschaftliche Zwecke verwendeten Tiere, ABl. L 276 vom
 20.10.2010, S. 33.
-197 SR 813.11
-198 Siehe Fussnote zu Art. 2 Abs. 2 Bst. a Ziff. 1.
+201 SR 813.11
+202 Siehe Fussnote zu Art. 2 Abs. 2 Bst. a Ziff. 1.
 
-145
+146
+
+Biozidprodukteverordnung
 
 813.12
-
-Chemikalien
 
 Methoden gewonnen worden, so ist von Fall zu Fall zu entscheiden, ob diese Daten
 für die Zwecke dieser Verordnung ausreichen oder ob neue Nachweise und Bestimmungen nach Anhang V der Verordnung (EU) Nr. 440/2008 durchgeführt werden
@@ -9829,6 +9863,9 @@ müssen.
 Zugangsbescheinigung und Verweis
 
 Ist die Anmeldestelle bereits im Besitz der vollständigen Unterlagen nach den Ziffern 1 und 2, so kann die Gesuchstellerin:
+
+4
+
 a.
 
 eine Zugangsbescheinigung einreichen; oder
@@ -9837,8 +9874,6 @@ b.
 
 falls die Frist zum Schutz der Daten nach Artikel 28 abgelaufen ist: auf die
 Unterlagen verweisen.
-
-4
 
 Bewertung und Schlussfolgerung eines EU- oder
 EFTA-Mitgliedstaates
@@ -9850,12 +9885,13 @@ den Schlussfolgerungen nach Artikel 30 Absatz 3 der Verordnung (EU)
 Nr. 528/2012, beziehungsweise, für Wirkstoffe, nach Artikel 8 Absatz 1 der Verordnung (EU) Nr. 528/2012 einer zuständigen Behörde eines Mitgliedstaates der EU
 oder der EFTA beifügen.
 
-146
-
-Biozidprodukteverordnung
+147
 
 813.12
-Anhang 6199
+
+Chemikalien
+
+Anhang 6203
 (Art. 14 Abs. 2 Bst. b)
 
 Gesuch um vereinfachte Zulassung
@@ -9883,7 +9919,7 @@ vollständige Zusammensetzung des Biozidprodukts;
 
 e.
 
-eine Zusammenfassung der Eigenschaften des Biozidprodukts nach Artikel 20 Absatz 1 Buchstabe a Ziffer ii der Verordnung (EU) Nr. 528/2012200;
+eine Zusammenfassung der Eigenschaften des Biozidprodukts nach Artikel 20 Absatz 1 Buchstabe a Ziffer ii der Verordnung (EU) Nr. 528/2012204;
 
 f.
 
@@ -9910,19 +9946,19 @@ b.
 
 Verpackungsmuster, Entwürfe zur Kennzeichnung und zu Merkblättern sowie einen Etikettenentwurf.
 
-199
+203
 
 Fassung gemäss Ziff. II Abs. 1 der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
 (AS 2014 2073).
-200 Siehe Fussnote zu Art. 1b Abs. 3.
+204 Siehe Fussnote zu Art. 1b Abs. 3.
 
-147
+148
 
 813.12
 
-Chemikalien
+Biozidprodukteverordnung
 
-Anhang 7201
+Anhang 7205
 (Art. 14 Abs. 2 Bst. c und 14a)
 
 Gesuch um Anerkennung einer Zulassung
@@ -9941,7 +9977,7 @@ b.
 für die Anerkennung einer Unionszulassung:
 1. eine Zusammenfassung der Eigenschaften über das Biozidprodukt nach
 Artikel 20 Absatz 1 Buchstabe a Ziffer ii der Verordnung (EU)
-Nr. 528/2012202,
+Nr. 528/2012206,
 2. die Zugangsbescheinigung zu den im Biozidprodukt enthaltenen Wirkstoffen,
 3. Bewertungsberichte von Behörden der EU oder der EFTA oder die
 Stellungnahme der ECHA zur Zulassung des Biozidprodukts, wenn sie
@@ -9974,22 +10010,11 @@ b.
 
 der endgültige Bewertungsbericht und die Zusammenfassung der Eigenschaften des Biozidprodukts.
 
-201
+205
 
 Fassung gemäss Ziff. II Abs. 1 der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
 (AS 2014 2073).
-202 Siehe Fussnote zu Art. 1b Abs. 3.
-
-148
-
-Biozidprodukteverordnung
-
-813.12
-
-4 Die Anmeldestelle kann von der Gesuchstellerin für das Biozidprodukt und die
-
-darin enthaltenen Wirkstoffe die Unterlagen nach den Anhängen II, III und IV der
-Verordnung (EU) Nr. 528/2012 verlangen.
+206 Siehe Fussnote zu Art. 1b Abs. 3.
 
 149
 
@@ -9997,21 +10022,31 @@ Verordnung (EU) Nr. 528/2012 verlangen.
 
 Chemikalien
 
-Anhang 7bis 203
+4 Die Anmeldestelle kann von der Gesuchstellerin für das Biozidprodukt und die
 
-203
+darin enthaltenen Wirkstoffe die Unterlagen nach den Anhängen II, III und IV der
+Verordnung (EU) Nr. 528/2012 verlangen.
 
 150
+
+Biozidprodukteverordnung
+
+813.12
+Anhang 7bis 207
+
+207
 
 Eingefügt durch Ziff. II Abs. 3 der V vom 22. April 2009 (AS 2009 1759). Aufgehoben
 durch Ziff. II Abs. 3 der V vom 20. Juni 2014, mit Wirkung seit 15. Juli 2014
 (AS 2014 2073).
 
+151
+
 813.12
 
-Biozidprodukteverordnung
+Chemikalien
 
-Anhang 8204
+Anhang 8208
 (Art. 14 Abs. 2 Bst. d)
 
 Gesuch um Zulassung ZN
@@ -10076,7 +10111,7 @@ m. für Desinfektions- und Holzschutzmittel: den Nachweis, dass das Biozidproduk
 
 1.2
 
-…205
+…209
 
 2
 
@@ -10087,23 +10122,23 @@ Weitere Unterlagen
 verlangen:
 a.
 
-Versuchsberichte, wissenschaftliche Gutachten oder Publikationen oder andere Unterlagen, die ihre Angaben nach Ziffer 1 belegen;
+208
 
-204
+Versuchsberichte, wissenschaftliche Gutachten oder Publikationen oder andere Unterlagen, die ihre Angaben nach Ziffer 1 belegen;
 
 Fassung gemäss Ziff. II Abs. 1 der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
 (AS 2014 2073).
-205 Tritt am 1. Sept. 2015 in Kraft.
+209 Tritt am 1. Sept. 2015 in Kraft.
 
-151
+152
+
+Biozidprodukteverordnung
 
 813.12
 
-Chemikalien
-
 b.
 
-Angaben nach Anhang II der Verordnung (EG) Nr. 1896/2000206;
+Angaben nach Anhang II der Verordnung (EG) Nr. 1896/2000210;
 
 c.
 
@@ -10126,7 +10161,7 @@ Vorgeschriebene Nachweis- und Bestimmungsmethoden
 
 1 Nachweise und Bestimmungen sind grundsätzlich nach den Methoden durchzufüh-
 
-ren, die in der Verordnung (EG) Nr. 440/2008207 beschrieben sind.
+ren, die in der Verordnung (EG) Nr. 440/2008211 beschrieben sind.
 2 Falls eine Methode ungeeignet oder nicht beschrieben ist, sollten möglichst inter-
 
 national anerkannte Methoden angewendet werden; diese müssen begründet werden.
@@ -10134,12 +10169,12 @@ national anerkannte Methoden angewendet werden; diese müssen begründet werden.
 
 a.
 
-in Übereinstimmung mit der Richtlinie 2010/63/EU208; und
+in Übereinstimmung mit der Richtlinie 2010/63/EU212; und
 
 b.
 
 unter Einhaltung der Grundsätze und Anforderungen der Guten Laborpraxis
-nach Artikel 34 Absätze 4 und 5 ChemV209.
+nach Artikel 34 Absätze 4 und 5 ChemV213.
 
 4 Absatz 3 gilt nicht für Nachweise und Bestimmungen, die vor dem 1. März 2000
 
@@ -10151,20 +10186,18 @@ Andere Nachweis- und Bestimmungsmethoden
 
 1 Sind vor Inkrafttreten dieser Verordnung Nachweis- und Bestimmungsergebnisse
 
-durch andere als die in Anhang V der Richtlinie 67/548/EWG210 vorgesehenen
+durch andere als die in Anhang V der Richtlinie 67/548/EWG214 vorgesehenen
 Methoden gewonnen worden, so ist von Fall zu Fall zu entscheiden, ob diese Daten
 für die Zwecke dieser Verordnung ausreichen oder ob neue Nachweise und Bestimmungen nach der Verordnung (EG) 440/2008 durchgeführt werden müssen.
 2 Versuche an Wirbeltieren sind so weit wie möglich einzuschränken.
 
-206
-
-207
-208
-
-209
 210
 
-152
+211
+212
+
+213
+214
 
 Verordnung (EG) Nr. 1896/2000 der Kommission vom 7. September 2000 über die erste
 Phase des Programms gemäss Artikel 16 Absatz 2 der Richtlinie 98/8/EG des Europäischen Parlaments und des Rates über Biozid-Produkte, ABl. L 228 vom 8.9.2000, S. 6;
@@ -10177,11 +10210,13 @@ Richtlinie 2010/63/EU des Europäischen Parlaments und des Rates vom 22. Septemb
 SR 813.11
 Siehe Fussnote zu Art. 2 Abs. 2 Bst. a Ziff. 1.
 
+153
+
 813.12
 
-Biozidprodukteverordnung
+Chemikalien
 
-Anhang 8a211
+Anhang 8a215
 (Art. 14 Abs. 2 Bst. e)
 
 Gesuch um Zulassung für den Parallelhandel
@@ -10230,31 +10265,31 @@ Bezeichnung und Zulassungsnummer des Referenzprodukts.
 
 Buchstabe d genannten Original-Verwendungsvorschriften verlangen.
 
-211
-
-Eingefügt durch Ziff. II Abs. 4 der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
-(AS 2014 2073).
-
-153
-
-813.12
-
-Chemikalien
-
-Anhang 9212
-
-212
+215
 
 154
 
-Aufgehoben durch Ziff. II Abs. 3 der V vom 20. Juni 2014, mit Wirkung seit
-15. Juli 2014 (AS 2014 2073).
+Eingefügt durch Ziff. II Abs. 4 der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
+(AS 2014 2073).
 
 813.12
 
 Biozidprodukteverordnung
 
-Anhang 10213
+Anhang 9216
+
+216
+
+Aufgehoben durch Ziff. II Abs. 3 der V vom 20. Juni 2014, mit Wirkung seit
+15. Juli 2014 (AS 2014 2073).
+
+155
+
+813.12
+
+Chemikalien
+
+Anhang 10217
 (Art. 2 Abs. 1 Bst. b, 4 Abs. 1 und 50 Abs. 3 Bst. a sowie Anhänge 6–8)
 
 Produktarten
@@ -10269,6 +10304,10 @@ Bei den Produkten dieser Produktart handelt es sich um Biozidprodukte, die für 
 menschliche Hygiene verwendet und hauptsächlich zum Zwecke der Haut- oder
 Kopfhautdesinfektion auf die menschliche Haut beziehungsweise Kopfhaut aufgetragen werden oder damit in Berührung kommen.
 Produktart 2:
+
+Desinfektionsmittel und Algenbekämpfungsmittel, die
+nicht für eine direkte Anwendung bei Menschen und Tieren
+bestimmt sind
 
 a.
 
@@ -10298,11 +10337,9 @@ Gegenständen oder Stoffen, um behandelte Waren mit Desinfektionseigenschaften h
 Produktart 3:
 a.
 
-213
+217
 
-Desinfektionsmittel und Algenbekämpfungsmittel, die
-nicht für eine direkte Anwendung bei Menschen und Tieren
-bestimmt sind
+156
 
 Biozidprodukte für die Hygiene im Veterinärbereich
 
@@ -10311,12 +10348,11 @@ Produkte für die Hygiene im Veterinärbereich wie Desinfektionsmittel, desinfiz
 Fassung gemäss Ziff. II Abs. 1 der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014
 (AS 2014 2073).
 
-155
-
 813.12
-b.
 
-Chemikalien
+Biozidprodukteverordnung
+
+b.
 
 Produkte zur Desinfektion von Materialien und Oberflächen im Zusammenhang mit der Unterbringung oder Beförderung von Tieren.
 
@@ -10332,7 +10368,7 @@ Tiere Verwendung finden;
 
 b.
 
-Produkte zur Aufnahmen in Materialien, die mit Lebensmitteln in Berührung
+Produkte zur Aufnahme in Materialien, die mit Lebensmitteln in Berührung
 kommen können.
 
 Produktart 5:
@@ -10371,18 +10407,17 @@ Organismen, einschliesslich Insekten.
 Produktart 9:
 a.
 
-156
-
 Schutzmittel für Fasern, Leder, Gummi und polymerisierte
 Materialien
 
 Produkte zum Schutz von fasrigen oder polymerisierten Materialien wie Leder, Gummi, Papier und Textilerzeugnissen gegen mikrobielle Schädigung.
 
+157
+
 813.12
-
-Biozidprodukteverordnung
-
 b.
+
+Chemikalien
 
 Diese Produktart umfasst Stoffe, die der Ansiedlung von Mikroorganismen
 auf der Oberfläche von Materialien entgegenwirken und somit die Entwicklung von Gerüchen hemmen oder vermeiden oder Vorteile anderer Art mit
@@ -10440,13 +10475,14 @@ Produkte zur Bekämpfung von Fischen durch andere Mittel als Fernhaltung oder
 Köderung.
 Produktart 18:
 
+158
+
 Insektizide, Akarizide und Produkte gegen andere
 Arthropoden
-157
 
 813.12
 
-Chemikalien
+Biozidprodukteverordnung
 
 Produkte zur Bekämpfung von Arthropoden (z. B. Insekten, Spinnentiere und Schalentiere) durch andere Mittel als Fernhaltung oder Köderung.
 Produktart 19:
@@ -10479,4 +10515,10 @@ Flüssigkeiten für Einbalsamierung und Taxidermie
 Produkte zur Desinfektion und Konservierung von Leichen oder Tierkadavern oder
 von Teilen davon.
 
-158
+159
+
+813.12
+
+160
+
+Chemikalien
