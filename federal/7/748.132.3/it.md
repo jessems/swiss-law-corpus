@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2014/286"
 title: "Ordinanza del 14 maggio 2014 sui decolli e gli atterraggi di aeromobili fuori degli aerodromi (Ordinanza sugli atterraggi esterni, OAEs)"
 short: "OAEs"
 lang: "it"
-version: "2014-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/286/20140901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-286-20140901-it-pdf-a.pdf"
+version: "2014-12-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/286/20141223/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-286-20141223-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ degli aerodromi
 748.132.3
 
 (Ordinanza sugli atterraggi esterni, OAEs)
-del 14 maggio 2014 (Stato 1° settembre 2014)
+del 14 maggio 2014 (Stato 23 dicembre 2014)
 
 Il Consiglio federale svizzero,
 visto l’articolo 8 capoversi 2 e 6 della legge federale del 21 dicembre 19481 sulla
@@ -171,7 +171,7 @@ b.
 
 dirigibili;
 
-c.
+c.7
 
 elicotteri che non sono iscritti nella matricola svizzera degli aeromobili
 (elicotteri stranieri), salvo se sono impiegati da un’impresa con sede o stabile organizzazione in Svizzera.
@@ -181,7 +181,7 @@ elicotteri che non sono iscritti nella matricola svizzera degli aeromobili
 ammessi soltanto con un’autorizzazione dell’UFAC.
 3 Agli atterraggi esterni nel quadro di voli transfrontalieri si applica l’articolo 142
 
-dell’ordinanza del 1° novembre 20067 sulle dogane.
+dell’ordinanza del 1° novembre 20068 sulle dogane.
 Art. 7
 
 Autorizzazioni per determinate categorie di aeromobili
@@ -208,7 +208,9 @@ fondo le pubblicazioni aeronautiche pubbliche determinanti.
 se sono adempiute le condizioni di cui ai capoversi 1 e 2.
 
 7
+8
 
+La correzione del 23 dic. 2014 concerne soltanto il testo francese (RU 2014 4717).
 RS 631.01
 
 3
@@ -307,7 +309,7 @@ Art. 14
 
 Pubblicazione delle autorizzazioni
 
-L’UFAC pubblica il numero e il tipo di autorizzazioni periodicamente su Internet8.
+L’UFAC pubblica il numero e il tipo di autorizzazioni periodicamente su Internet9.
 Art. 15
 
 Comunicazione alla Direzione generale delle dogane
@@ -320,7 +322,7 @@ Art. 16
 
 luogo del decollo o dell’atterraggio.
 
-8
+9
 
 www.ufac.admin.ch
 
@@ -342,11 +344,11 @@ Capitolo 4: Responsabilità per gli atterraggi esterni
 Art. 17
 1 Della sicurezza di un atterraggio esterno è responsabile il comandante d’aero-
 
-mobile conformemente alle disposizioni dell’ordinanza del 22 gennaio 19609 su i
+mobile conformemente alle disposizioni dell’ordinanza del 22 gennaio 196010 su i
 diritti e i doveri del comandante d’aeromobile.
 2 Se è previsto che più di due aeromobili effettuino atterraggi esterni nello stesso
 
-periodo sulla stessa area, gli utenti devono redigere congiuntamente un piano concernente la sicurezza e l’esercizio.
+periodo sulla stessa area, gli utenti devono redigere congiuntamente un piano concernente la sicurezza e l’esercizio.11
 3 Nelle autorizzazioni che rilascia per grandi eventi d’importanza internazionale
 
 della durata di più giorni (art. 16 cpv. 3, 29 e 39 cpv. 4), l’UFAC designa un esercente responsabile per l’area d’atterraggio in questione.
@@ -367,23 +369,25 @@ Atterraggi esterni nelle zone protette
 
 seguenti zone:
 
-9
 10
 11
+12
+13
 
 6
 
 a.
 
 zone centrali dei parchi nazionali di cui all’articolo 23f capoverso 3 lettera a
-della legge federale del 1° luglio 196610 sulla protezione della natura e del
+della legge federale del 1° luglio 196612 sulla protezione della natura e del
 paesaggio;
 
 b.
 
-torbiere alte e torbiere di transizione di importanza nazionale di cui all’articolo 1 dell’ordinanza del 21 gennaio 199111 sulle torbiere alte;
+torbiere alte e torbiere di transizione di importanza nazionale di cui all’articolo 1 dell’ordinanza del 21 gennaio 199113 sulle torbiere alte;
 
 RS 748.225.1
+La correzione del 23 dic. 2014 concerne soltanto il testo francese (RU 2014 4717).
 RS 451
 RS 451.32
 
@@ -393,22 +397,22 @@ O sugli atterraggi esterni
 
 c.
 
-riserve d’importanza internazionale e nazionale d’uccelli acquatici e migratori di cui all’articolo 2 dell’ordinanza del 21 gennaio 199112 sulle riserve
+riserve d’importanza internazionale e nazionale d’uccelli acquatici e migratori di cui all’articolo 2 dell’ordinanza del 21 gennaio 199114 sulle riserve
 d’importanza internazionale e nazionale d’uccelli acquatici e migratori;
 
 d.
 
 paludi d’importanza nazionale di cui all’articolo 1 dell’ordinanza del
-7 settembre 199413 sulle paludi;
+7 settembre 199415 sulle paludi;
 
 e.
 
 zone golenali d’importanza nazionale di cui all’articolo 1 dell’ordinanza del
-28 ottobre 199214 sulle zone golenali;
+28 ottobre 199216 sulle zone golenali;
 
 f.
 
-bandite federali di cui all’articolo 2 dell’ordinanza del 30 settembre 199115
+bandite federali di cui all’articolo 2 dell’ordinanza del 30 settembre 199117
 sulle bandite federali.
 
 2 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comuni-
@@ -446,10 +450,10 @@ Nelle aree protette di cui all’articolo 19 capoversi 1 e 2, ai fini della prot
 natura, il DATEC può emanare restrizioni concernenti il sorvolo nell’ambito di
 atterraggi esterni di determinate categorie di aeromobili.
 
-12
-13
 14
 15
+16
+17
 
 RS 922.32
 RS 451.33
@@ -470,7 +474,7 @@ Disposizioni applicabili
 1 Agli atterraggi esterni di palloni, paracaduti, alianti da pendio e alianti si applicano
 
 soltanto gli articoli 4, 5, 17, 19, 20 e 22 nonché i titoli 5 e 6 della presente ordinanza;
-ai voli transfrontalieri si applica inoltre l’articolo 142 dell’ordinanza del 1° novembre 200616 sulle dogane.
+ai voli transfrontalieri si applica inoltre l’articolo 142 dell’ordinanza del 1° novembre 200618 sulle dogane.
 2 Ai palloni si applica inoltre il titolo 4 e agli alianti da pendio l’articolo 23 nonché il
 
 titolo 4.
@@ -493,7 +497,7 @@ Capitolo 1: Categorie
 Art. 24
 Gli atterraggi esterni sono classificati nelle seguenti categorie:
 
-16
+18
 
 8
 
@@ -613,7 +617,7 @@ Aviazione
 lavoro sono inoltre ammessi, sempreché siano effettuati su incarico di emittenti
 radiotelevisive concessionarie e in adempimento del mandato di programma. Il
 comandante deve notificarli all’UFAC al più tardi il giorno di lavoro successivo,
-indicandone i motivi.
+indicandone i motivi.19
 Art. 28
 
 Autorizzazioni per atterraggi esterni in zone protette
@@ -663,8 +667,11 @@ Atterraggi esterni in zone residenziali
 1 L’impresa di trasporti aerei concorda in anticipo con l’autorità competente secondo
 
 il diritto cantonale gli atterraggi esterni a scopo di lavoro in zone residenziali.
+19
 
 10
+
+La correzione del 23 dic. 2014 concerne soltanto il testo francese (RU 2014 4717).
 
 O sugli atterraggi esterni
 
@@ -699,10 +706,7 @@ d.
 
 dalle 12.15 alle 13.15, ad eccezione degli atterraggi per motivi di sicurezza.
 
-e.
-
-di notte, almeno dalle 20.00 alle 6.00;
-
+e.20 di notte, almeno dalle 20.00 alle 6.00;
 f.
 
 nel raggio di 100 m attorno a esercizi pubblici e ad assembramenti di persone all’aperto;
@@ -714,7 +718,7 @@ per più di quattro movimenti nell’arco di 30 giorni per comandante, nel raggi
 h.
 
 nelle zone palustri di particolare bellezza e di importanza nazionale di cui
-all’articolo 1 dell’ordinanza del 1° maggio 199617 sulle zone palustri;
+all’articolo 1 dell’ordinanza del 1° maggio 199621 sulle zone palustri;
 
 i.
 
@@ -728,6 +732,9 @@ Art. 33
 Definizione e campo d’applicazione
 
 1 Nella presente ordinanza sono considerati voli d’istruzione:
+
+20
+21
 
 a.
 
@@ -743,18 +750,19 @@ c.
 voli nell’ambito di esami svolti in presenza di esperti riconosciuti
 dall’UFAC.
 
-2 I voli d’istruzione per le persone al servizio di organizzazioni di salvataggio o di
-polizia sono retti dalla presente sezione e non dalla sezione 2 del presente capitolo.
-17
-
+La correzione del 23 dic. 2014 concerne soltanto il testo francese (RU 2014 4717).
 RS 451.35
 
 11
 
 748.132.3
-Art. 34
 
 Aviazione
+
+2 I voli d’istruzione per le persone al servizio di organizzazioni di salvataggio o di
+polizia sono retti dalla presente sezione e non dalla sezione 2 del presente capitolo.
+
+Art. 34
 
 Restrizioni
 
@@ -820,7 +828,6 @@ A una distanza inferiore a 1000 m dalle piste di un aeroporto o a meno di 500 m
 dalle piste di un campo d’aviazione civile o di un aerodromo militare, gli atterraggi
 esterni nell’ambito di voli d’istruzione sono ammessi soltanto con il consenso del
 capo d’aerodromo.
-
 12
 
 O sugli atterraggi esterni
@@ -871,11 +878,8 @@ b.
 
 maniche a vento;
 
-c.
-
-piccole superfici d’atterraggio con rivestimento duro e lievi modifiche del
+c.22 piccole superfici d’atterraggio con rivestimento duro e lievi modifiche del
 terreno.
-
 3 Non sono ammessi in particolare:
 
 a.
@@ -900,6 +904,10 @@ l’UFAC può autorizzare temporaneamente deroghe ai capoversi 1 e 3. Sente il
 Cantone d’ubicazione. È fatto salvo l’eventuale obbligo di ottenere l’autorizzazione
 edilizia.
 
+22
+
+La correzione del 23 dic. 2014 concerne soltanto il testo francese (RU 2014 4717).
+
 13
 
 748.132.3
@@ -911,7 +919,7 @@ Autorizzazione edilizia e obbligo di pianificare
 
 1 L’obbligo di ottenere un’autorizzazione edilizia è retto dall’articolo 22 capoverso 1
 
-della legge del 22 giugno 197918 sulla pianificazione del territorio (LPT) e dalle
+della legge del 22 giugno 197923 sulla pianificazione del territorio (LPT) e dalle
 relative disposizioni d’esecuzione cantonali.
 2 Sottostanno all’obbligo di pianificare secondo l’articolo 2 LPT in particolare le
 
@@ -959,7 +967,7 @@ Art. 43
 Direttiva
 
 D’intesa con l’UFAM e l’ARE, l’UFAC fissa in una direttiva i principi per l’esecuzione della presente ordinanza, in particolare degli articoli 10 capoverso 1, 16 capoverso 3, 28, 29 e 39 capoverso 4.
-18
+23
 
 14
 
@@ -1024,9 +1032,9 @@ Allegato
 
 Modifica del diritto vigente
 Gli atti normativi qui appresso sono modificati come segue:
-...19
+...24
 
-19
+24
 
 16
 
