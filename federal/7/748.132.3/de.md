@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2014/286"
 title: "Verordnung vom 14. Mai 2014 über das Abfliegen und Landen mit Luftfahrzeugen ausserhalb von Flugplätzen (Aussenlandeverordnung, AuLaV)"
 short: "AuLaV"
 lang: "de"
-version: "2014-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/286/20140901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-286-20140901-de-pdf-a.pdf"
+version: "2014-12-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/286/20141223/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-286-20141223-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 über das Abfliegen und Landen mit Luftfahrzeugen
 ausserhalb von Flugplätzen
 (Aussenlandeverordnung, AuLaV)
-vom 14. Mai 2014 (Stand am 1. September 2014)
+vom 14. Mai 2014 (Stand am 23. Dezember 2014)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 8 Absätze 2 und 6 des Luftfahrtgesetzes vom
@@ -53,7 +53,11 @@ VIL.
 
 staltungen; es gelten die Artikel 85–91 der Luftfahrtverordnung vom 14. November
 19734 (LFV).
+Art. 2
 
+Begriffe
+
+In dieser Verordnung bedeuten:
 AS 2014 1339
 1
 SR 748.0
@@ -68,13 +72,8 @@ SR 748.01
 
 748.132.3
 
-Art. 2
-
 Luftfahrt
 
-Begriffe
-
-In dieser Verordnung bedeuten:
 a.
 
 Gewerbsmässiger Flug: Flug nach Artikel 100 Absätze 1 und 2 LFV5;
@@ -123,6 +122,12 @@ vorsieht.
 
 ordnung dies allgemein (2. Titel) oder für einzelne Kategorien von Flügen (3. Titel)
 vorsieht.
+Art. 4
+
+Vorbehaltenes Privatrecht
+
+Die Rechte der an einem Grundstück Berechtigten insbesondere auf Abwehr von
+Besitzesstörungen und Ersatz ihres Schadens bleiben vorbehalten.
 
 5
 6
@@ -137,15 +142,9 @@ Zivilluftfahrt (BAZL), Mühlestrasse 2, 3063 Ittigen, www.bazl.admin.ch.
 
 Aussenlandeverordnung
 
-Art. 4
+Art. 5
 
 748.132.3
-
-Vorbehaltenes Privatrecht
-
-Die Rechte der an einem Grundstück Berechtigten insbesondere auf Abwehr von
-Besitzesstörungen und Ersatz ihres Schadens bleiben vorbehalten.
-Art. 5
 
 Verbot von Aussenlandungen bei Unfallstellen
 
@@ -170,17 +169,14 @@ b.
 
 Luftschiffe;
 
-c.
-
-Hubschrauber, die nicht im schweizerischen Luftfahrzeugregister eingetragen sind (ausländische Hubschrauber), es sei denn, sie werden von einem
+c.7 Hubschrauber, die nicht im schweizerischen Luftfahrzeugregister eingetragen sind (ausländische Hubschrauber), es sei denn, sie werden von einem
 Unternehmen mit Sitz oder Niederlassung in der Schweiz eingesetzt.
-
 2 Aussenlandungen auf öffentlichen Gewässern mit motorisierten Luftfahrzeugen
 
 sind nur mit einer Bewilligung des BAZL zulässig.
 3 Für Aussenlandungen bei grenzüberschreitenden Flügen gilt Artikel 142 der Zoll-
 
-verordnung vom 1. November 20067.
+verordnung vom 1. November 20068.
 Art. 7
 
 Bewilligungen für einzelne Luftfahrzeugkategorien
@@ -192,9 +188,6 @@ Flugplatzes oder Gebirgslandeplatzes erfolgen kann.
 2 Bewilligungen für ausländische Hubschrauber werden erteilt, wenn die Gesuch-
 
 stellerin oder der Gesuchsteller:
-
-7
-
 a.
 
 nachweist, dass die Kommandantin oder der Kommandant über die nötige
@@ -206,19 +199,22 @@ bestätigt, dass die Kommandantin oder der Kommandant die massgeblichen
 gesetzlichen Grundlagen kennt und mit den massgeblichen öffentlichen
 Luftfahrtpublikationen vertraut ist.
 
+3 Bewilligungen für ausländische Flugzeuge, Tragschrauber und Luftschiffe werden
+
+erteilt, wenn die Voraussetzungen sowohl von Absatz 1 als auch von Absatz 2 erfüllt
+sind.
+7
+8
+
+Die Berichtigung vom 23. Dez. 2014 betrifft nur den französischen Text (AS 2014 4717).
 SR 631.01
 
 3
 
 748.132.3
+Art. 8
 
 Luftfahrt
-
-3 Bewilligungen für ausländische Flugzeuge, Tragschrauber und Luftschiffe werden
-
-erteilt, wenn die Voraussetzungen sowohl von Absatz 1 als auch von Absatz 2 erfüllt
-sind.
-Art. 8
 
 Bewilligungen für Aussenlandungen auf öffentlichen Gewässern
 
@@ -268,17 +264,17 @@ Zeitlicher und räumlicher Geltungsbereich der Bewilligungen
 1 Bewilligungen gelten für eine bestimmte Anzahl von Aussenlandungen in einem
 
 bestimmten Zeitraum an einer bestimmten Stelle.
+2 Für Aussenlandungen mit ausländischen Hubschraubern können Bewilligungen
+
+mit Geltung für das gesamte Gebiet der Schweiz oder für ein Teilgebiet erteilt werden. Diese Bewilligungen werden für die Dauer von höchstens einem Jahr erteilt.
 
 4
 
 Aussenlandeverordnung
 
-748.132.3
-
-2 Für Aussenlandungen mit ausländischen Hubschraubern können Bewilligungen
-
-mit Geltung für das gesamte Gebiet der Schweiz oder für ein Teilgebiet erteilt werden. Diese Bewilligungen werden für die Dauer von höchstens einem Jahr erteilt.
 Art. 12
+
+748.132.3
 
 Persönlicher und sachlicher Geltungsbereich der Bewilligungen
 
@@ -311,7 +307,7 @@ Art. 14
 Veröffentlichung der Bewilligungen
 
 Das BAZL veröffentlicht die Anzahl und die Art der Bewilligungen periodisch im
-Internet8.
+Internet9.
 Art. 15
 
 Mitteilung an die Oberzolldirektion
@@ -319,7 +315,14 @@ Mitteilung an die Oberzolldirektion
 Das BAZL stellt der Oberzolldirektion Kopien aller Bewilligungen für ausländische
 Luftfahrzeuge (Art. 7 Abs. 2 und 3) zu.
 
-8
+3. Kapitel:
+Stationieren von Luftfahrzeugen ausserhalb von Flugplätzen
+Art. 16
+1 Luftfahrzeuge dürfen ausserhalb von Flugplätzen nicht länger als 48 Stunden am
+
+Ort des Abflugs oder der Landung stationiert werden.
+
+9
 
 www.bazl.admin.ch
 
@@ -329,12 +332,6 @@ www.bazl.admin.ch
 
 Luftfahrt
 
-3. Kapitel:
-Stationieren von Luftfahrzeugen ausserhalb von Flugplätzen
-Art. 16
-1 Luftfahrzeuge dürfen ausserhalb von Flugplätzen nicht länger als 48 Stunden am
-
-Ort des Abflugs oder der Landung stationiert werden.
 2 Für Flüge zu Arbeitszwecken ist eine längere Stationierung so lange erlaubt, wie
 
 die Flüge im Rahmen desselben Auftrags in derselben Region durchgeführt werden.
@@ -347,12 +344,12 @@ Art. 17
 1 Für die Sicherheit einer Aussenlandung ist die Kommandantin oder der Komman-
 
 dant des Luftfahrzeugs nach den Bestimmungen der Verordnung vom 22. Januar
-19609 über die Rechte und Pflichten des Kommandanten eines Luftfahrzeuges
+196010 über die Rechte und Pflichten des Kommandanten eines Luftfahrzeuges
 verantwortlich.
 2 Sollen mehr als zwei Luftfahrzeuge im gleichen Zeitraum an derselben Stelle
 
 Aussenlandungen durchführen, so müssen die Nutzerinnen und Nutzer gemeinsam
-ein Sicherheits- und Betriebskonzept erstellen.
+ein Sicherheits- und Betriebskonzept erstellen.11
 3 In Bewilligungen, die das BAZL für mehrtägige Grossanlässe von internationaler
 
 Bedeutung erteilt (Art. 16 Abs. 3, 29 und 39 Abs. 4), bestimmt es für die betreffende
@@ -374,43 +371,49 @@ Aussenlandungen in Schutzgebieten
 
 sowie Artikel 28 nicht zulässig:
 
-9
+10
+11
+12
+13
 
 6
 
+a.
+
+Kernzonen von Nationalparks nach Artikel 23f Absatz 3 Buchstabe a des
+Bundesgesetzes vom 1. Juli 196612 über den Natur- und Heimatschutz;
+
+b.
+
+Hoch- und Übergangsmoore von nationaler Bedeutung nach Artikel 1 der
+Hochmoorverordnung vom 21. Januar 199113;
+
 SR 748.225.1
+Die Berichtigung vom 23. Dez. 2014 betrifft nur den französischen Text (AS 2014 4717).
+SR 451
+SR 451.32
 
 Aussenlandeverordnung
 
 748.132.3
 
-a.
-
-Kernzonen von Nationalparks nach Artikel 23f Absatz 3 Buchstabe a des
-Bundesgesetzes vom 1. Juli 196610 über den Natur- und Heimatschutz;
-
-b.
-
-Hoch- und Übergangsmoore von nationaler Bedeutung nach Artikel 1 der
-Hochmoorverordnung vom 21. Januar 199111;
-
 c.
 
-Wasser- und Zugvogelreservate von internationaler und nationaler Bedeutung nach Artikel 2 der Verordnung vom 21. Januar 199112 über die Wasserund Zugvogelreservate von internationaler und nationaler Bedeutung;
+Wasser- und Zugvogelreservate von internationaler und nationaler Bedeutung nach Artikel 2 der Verordnung vom 21. Januar 199114 über die Wasserund Zugvogelreservate von internationaler und nationaler Bedeutung;
 
 d.
 
-Flachmoore von nationaler Bedeutung nach Artikel 1 der Flachmoorverordnung vom 7. September 199413;
+Flachmoore von nationaler Bedeutung nach Artikel 1 der Flachmoorverordnung vom 7. September 199415;
 
 e.
 
 Auengebiete von nationaler Bedeutung nach Artikel 1 der Auenverordnung
-vom 28. Oktober 199214;
+vom 28. Oktober 199216;
 
 f.
 
 eidgenössische Jagdbanngebiete nach Artikel 2 der Verordnung vom
-30. September 199115 über die eidgenössischen Jagdbanngebiete.
+30. September 199117 über die eidgenössischen Jagdbanngebiete.
 
 2 Das eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunika-
 
@@ -448,15 +451,19 @@ Das UVEK kann zum Schutz der Natur in Schutzgebieten nach Artikel 19 Absätze 1
 und 2 für bestimmte Kategorien von Luftfahrzeugen Einschränkungen für Überflüge
 im Zusammenhang mit Aussenlandungen erlassen.
 
-10
-11
-12
-13
+6. Kapitel: Nichtmotorisierte Luftfahrzeuge
+Art. 21
+
+Anwendbare Bestimmungen
+
+1 Für Aussenlandungen mit Ballonen, Fallschirmen, Hängegleitern und Segelflug-
+
+zeugen gelten nur die Artikel 4, 5, 17, 19, 20 und 22 sowie der 5. und 6. Titel dieser
 14
 15
+16
+17
 
-SR 451
-SR 451.32
 SR 922.32
 SR 451.33
 SR 451.31
@@ -468,15 +475,7 @@ SR 922.31
 
 Luftfahrt
 
-6. Kapitel: Nichtmotorisierte Luftfahrzeuge
-Art. 21
-
-Anwendbare Bestimmungen
-
-1 Für Aussenlandungen mit Ballonen, Fallschirmen, Hängegleitern und Segelflug-
-
-zeugen gelten nur die Artikel 4, 5, 17, 19, 20 und 22 sowie der 5. und 6. Titel dieser
-Verordnung; für grenzüberschreitende Flüge gilt zudem Artikel 142 der Zollverordnung vom 1. November 200616.
+Verordnung; für grenzüberschreitende Flüge gilt zudem Artikel 142 der Zollverordnung vom 1. November 200618.
 2 Für
 
 Ballone gelten zudem der 4. Titel, für Hängegleiter Artikel 23 sowie der
@@ -497,11 +496,6 @@ zum Schutz der Natur.
 1. Kapitel: Kategorien
 Art. 24
 Alle Aussenlandungen werden in eine der folgenden Kategorien eingeteilt:
-
-16
-
-8
-
 a.
 
 gewerbsmässige Flüge (2. Kapitel):
@@ -518,12 +512,6 @@ besondere Kategorien (4. Kapitel):
 1. Aussenlandungen bei Ausbildungsflügen (1. Abschnitt),
 2. Aussenlandungen zur Notfallhilfe sowie bei Polizeiflügen und Dienstflügen des Bundes (2. Abschnitt).
 
-SR 631.01
-
-Aussenlandeverordnung
-
-748.132.3
-
 2. Kapitel: Gewerbsmässige Flüge
 1. Abschnitt:
 Personentransporte zu touristischen oder sportlichen Zwecken
@@ -532,6 +520,15 @@ Art. 25
 Einschränkungen
 
 Zu folgenden Zeiten und an folgenden Orten sind Aussenlandungen bei Personentransporten zu touristischen oder sportlichen Zwecken nicht zulässig:
+
+18
+
+8
+
+SR 631.01
+
+Aussenlandeverordnung
+
 a.
 
 oberhalb von 1100 m über Meer;
@@ -539,6 +536,8 @@ oberhalb von 1100 m über Meer;
 b.
 
 in Wohngebieten;
+
+748.132.3
 
 c.
 
@@ -603,11 +602,6 @@ an Sonn- und Feiertagen;
 c.
 
 nachts.
-9
-
-748.132.3
-
-Luftfahrt
 
 2 An Sonn- und Feiertagen sowie von Beginn der bürgerlichen Morgendämmerung
 
@@ -617,8 +611,14 @@ spätestens am folgenden Arbeitstag unter Angabe der Gründe melden.
 3 An Sonn- und Feiertagen sowie nachts sind Aussenlandungen zu Arbeitszwecken
 
 zudem zulässig, sofern sie im Auftrag von konzessionierten Radio- und Fernsehveranstaltern durchgeführt werden und für die Erfüllung des Programmauftrags nötig
+9
+
+748.132.3
+
+Luftfahrt
+
 sind. Die Kommandantin oder der Kommandant muss sie dem BAZL spätestens am
-folgenden Arbeitstag unter Angabe der Gründe melden.
+folgenden Arbeitstag unter Angabe der Gründe melden.19
 Art. 28
 
 Bewilligungen für Aussenlandungen in Schutzgebieten
@@ -658,14 +658,7 @@ In einem Abstand von weniger als 1000 m von den Pisten eines Flughafens oder von
 weniger als 500 m von den Pisten eines zivilen Flugfeldes oder eines militärischen
 Flugplatzes sind Aussenlandungen zu Arbeitszwecken nur mit dem Einverständnis
 der Flugplatzleiterin oder des Flugplatzleiters zulässig.
-
-10
-
-Aussenlandeverordnung
-
 Art. 31
-
-748.132.3
 
 Aussenlandungen in Wohngebieten
 
@@ -673,6 +666,16 @@ Aussenlandungen in Wohngebieten
 
 zu Arbeitszwecken in Wohngebieten muss das Flugbetriebsunternehmen mit der nach kantonalem Recht zuständigen Behörde im Voraus
 absprechen.
+
+19
+
+10
+
+Die Berichtigung vom 23. Dez. 2014 betrifft nur den französischen Text (AS 2014 4717).
+
+Aussenlandeverordnung
+
+748.132.3
 
 2 Können sich die Parteien nicht einigen, so entscheidet das BAZL auf Antrag des
 
@@ -701,10 +704,7 @@ d.
 
 von 12.15 Uhr bis 13.15 Uhr; ausgenommen sind Landungen aus Sicherheitsgründen;
 
-e.
-
-nachts, mindestens jedoch von 20.00 Uhr bis 6.00 Uhr;
-
+e.20 nachts, mindestens jedoch von 20.00 Uhr bis 6.00 Uhr;
 f.
 
 im Umkreis von 100 m um Gaststätten und um Menschenansammlungen im
@@ -718,7 +718,7 @@ Kommandanten im Umkreis von 500 m um eine bestimmte Stelle;
 h.
 
 in Moorlandschaften von besonderer Schönheit und nationaler Bedeutung
-nach Artikel 1 der Moorlandschaftsverordnung vom 1. Mai 199617;
+nach Artikel 1 der Moorlandschaftsverordnung vom 1. Mai 199621;
 
 i.
 
@@ -734,15 +734,8 @@ Begriff und Geltungsbereich
 
 1 In dieser Verordnung gelten als Ausbildungsflüge:
 
-17
-
-SR 451.35
-
-11
-
-748.132.3
-
-Luftfahrt
+20
+21
 
 a.
 
@@ -754,7 +747,15 @@ b.
 
 Trainingsflüge unter Begleitung einer zur Ausbildung berechtigten Person;
 
+Die Berichtigung vom 23. Dez. 2014 betrifft nur den französischen Text (AS 2014 4717).
+SR 451.35
+
+11
+
+748.132.3
 c.
+
+Luftfahrt
 
 Flüge im Rahmen von Prüfungen, die von durch das BAZL anerkannten
 Expertinnen und Experten abgenommen werden.
@@ -819,21 +820,21 @@ an.
 
 Rahmen von Prüfungen zulässig, die von durch das BAZL anerkannten Expertinnen
 und Experten abgenommen werden.
-
-12
-
-Aussenlandeverordnung
-
 Art. 36
-
-748.132.3
 
 Bewilligungen für Aussenlandungen
 
 Das BAZL kann Aussenlandungen oberhalb von 2000 m über Meer oder in Schutzgebieten nach Artikel 19 bewilligen, wenn sie für die Ausbildung von Personen
 notwendig sind, die im Dienste von Rettungsorganisationen oder der Polizei stehen.
 Es erteilt die Bewilligung an die Rettungsorganisation oder die Polizei.
+
+12
+
+Aussenlandeverordnung
+
 Art. 37
+
+748.132.3
 
 Aussenlandungen in der Nähe von Flugplätzen
 
@@ -883,11 +884,10 @@ b.
 
 Windsäcke;
 
-c.
-
-kleinere befestigte Aufsetzflächen und kleinere Geländeanpassungen.
-
+c.22 kleinere befestigte Aufsetzflächen und kleinere Geländeanpassungen.
 3 Nicht zulässig sind insbesondere:
+
+22
 
 a.
 
@@ -896,11 +896,6 @@ ganz oder teilweise der Luftfahrt dienende Gebäude;
 b.
 
 fest installierte Tankstellen;
-13
-
-748.132.3
-
-Luftfahrt
 
 c.
 
@@ -909,6 +904,14 @@ Plattformen für Personentransporte zu touristischen oder sportlichen Zwecken;
 d.
 
 befestigte Pisten.
+
+Die Berichtigung vom 23. Dez. 2014 betrifft nur den französischen Text (AS 2014 4717).
+
+13
+
+748.132.3
+
+Luftfahrt
 
 4 Das
 
@@ -922,7 +925,7 @@ Baubewilligungs- und Planungspflicht
 
 1 Das Erfordernis einer Baubewilligung richtet sich nach Artikel 22 Absatz 1 des
 
-Raumplanungsgesetzes vom 22. Juni 197918 (RPG) und dessen kantonalen Ausführungsbestimmungen.
+Raumplanungsgesetzes vom 22. Juni 197923 (RPG) und dessen kantonalen Ausführungsbestimmungen.
 2 Der Planungspflicht nach Artikel 2 RPG unterstehen für Aussenlandungen vorge-
 
 sehene Stellen insbesondere dann, wenn sie während mehr als einem Jahr wiederholt
@@ -959,7 +962,7 @@ dem ARE.
 Art. 42
 Nach Artikel 91 Absatz 1 Buchstabe i LFG wird bestraft:
 
-18
+23
 
 14
 
@@ -1043,9 +1046,9 @@ Anhang
 
 Änderung anderer Erlasse
 Die nachstehenden Erlasse werden wie folgt geändert:
-…19
+…24
 
-19
+24
 
 16
 
