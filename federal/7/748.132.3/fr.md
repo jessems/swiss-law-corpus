@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2014/286"
 title: "Ordonnance du 14 mai 2014 sur le décollage et l'atterrissage d'aéronefs en dehors des aérodromes (Ordonnance sur les atterrissages en campagne, OSAC)"
 short: "OSAC"
 lang: "fr"
-version: "2014-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/286/20140901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-286-20140901-fr-pdf-a.pdf"
+version: "2014-12-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/286/20141223/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-286-20141223-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ dehors des aérodromes
 748.132.3
 
 (Ordonnance sur les atterrissages en campagne, OSAC)
-du 14 mai 2014 (Etat le 1er septembre 2014)
+du 14 mai 2014 (Etat le 23 décembre 2014)
 
 Le Conseil fédéral suisse,
 vu l’art. 8, al. 2 et 6, de la loi du 21 décembre 1948 sur l’aviation (LA)1,
@@ -32,9 +32,9 @@ Art. 1
 
 Objet et champ d’application
 
-1 La présente ordonnance régit les conditions auxquelles les atterrissages en campa-
+1 La présente ordonnance régit les conditions auxquelles les atterrissages en cam-
 
-gne et les constructions et installations prévues à cet effet sont admis.
+pagne et les constructions et installations prévues à cet effet sont admis.
 2 Sont réputés atterrissages en campagne le fait de décoller ou d’atterrir en dehors
 
 des aérodromes et de prendre ou de déposer des personnes ou des choses sans que
@@ -88,8 +88,8 @@ transports de personnes à des fins touristiques ou sportives: transports
 commerciaux de personnes qui:
 1. ont pour but la pratique d’une activité de loisir revêtant un caractère de
 divertissement prépondérant, ou
-2. n’entretiennent aucun lien étroit avec l’endroit où ont lieu les atterrissages en campagne et dont le lieu de départ ou de destination se trouve à
-plus de 1100 m d’altitude;
+2. n’entretiennent aucun lien étroit avec l’endroit où ont lieu les atterrissages en campagne et dont le lieu de départ ou de destination se trouve
+à plus de 1100 m d’altitude;
 
 c.
 
@@ -177,18 +177,15 @@ b.
 
 dirigeables;
 
-c.
-
-hélicoptères qui ne sont pas inscrits dans le registre matricule suisse des
-aéronefs (aéronefs étrangers), sauf s’ils sont exploités par une entreprise
+c.7 hélicoptères qui ne sont pas inscrits dans le registre matricule suisse des
+aéronefs (aéronefs étrangers), sauf s’ils sont engagés par une entreprise
 ayant son siège ou un établissement en Suisse.
+2 Les atterrissages en campagne d’aéronefs à moteur sur les étendues d’eau pu-
 
-2 Les atterrissages en campagne d’aéronefs à moteur sur les étendues d’eau publi-
-
-ques ne sont admis que sur autorisation de l’OFAC.
+bliques ne sont admis que sur autorisation de l’OFAC.
 3 Les atterrissages en campagne lors de vols transfrontaliers sont régis par l’art. 142
 
-de l’ordonnance du 1er novembre 2006 sur les douanes7.
+de l’ordonnance du 1er novembre 2006 sur les douanes8.
 Art. 7
 
 Autorisations pour certaines catégories d’aéronefs
@@ -203,11 +200,13 @@ ou d’une place d’atterrissage en montagne.
 a.
 
 7
+8
 
 prouve que le commandant d’aéronef possède l’expérience et la formation
 aéronautiques nécessaires pour atterrir en campagne dans des terrains à la
 topographie difficile, notamment en montagne; et
 
+Erratum du 23 déc. 2014 (RO 2014 4717).
 RS 631.01
 
 3
@@ -317,24 +316,24 @@ Art. 13
 Demande
 
 1 L’OFAC délivre les autorisations sur demande écrite.
-2 Il statue dès que possible, mais en règle générale dans un délai de dix jours ouvra-
+2 Il statue dès que possible, mais en règle générale dans un délai de dix jours ou-
 
-bles au maximum à compter du dépôt de la demande en bonne et due forme. Passé
-ce délai d’ordre, le requérant est en droit d’exiger que l’OFAC motive par écrit son
-retard ou lui communique la date à laquelle sa décision pourrait être rendue.
+vrables au maximum à compter du dépôt de la demande en bonne et due forme.
+Passé ce délai d’ordre, le requérant est en droit d’exiger que l’OFAC motive par
+écrit son retard ou lui communique la date à laquelle sa décision pourrait être rendue.
 Art. 14
 
 Publication des autorisations
 
 L’OFAC publie périodiquement sur Internet le nombre et le genre d’autorisations
-délivrées8.
+délivrées9.
 Art. 15
 
 Communication à la Direction générale des douanes
 
 L’OFAC adresse à la Direction générale des douanes copie de toutes les autorisations relatives aux aéronefs étrangers (art. 7, al. 2 et 3).
 
-8
+9
 
 www.bazl.admin.ch
 
@@ -367,12 +366,12 @@ Responsabilité liée à l’atterrissage en campagne
 
 Art. 17
 1 Conformément aux dispositions de l’ordonnance du 22 janvier 1960 sur les droits
-et devoirs du commandant d’aéronef9, il est de la responsabilité du commandant de
+et devoirs du commandant d’aéronef10, il est de la responsabilité du commandant de
 l’aéronef de veiller à ce que l’atterrissage en campagne se déroule en toute sécurité.
 2 Les usagers établissent conjointement un concept de sécurité et d’exploitation dès
 
-l’instant où plus de deux avions effectuent des atterrissages en campagne durant la
-même période et au même endroit.
+l’instant où plus de deux aéronefs effectuent des atterrissages en campagne durant la
+même période et au même endroit.11
 3 En délivrant les autorisations pour les grandes manifestations d’importance inter-
 
 nationale d’une durée de plusieurs jours (art. 16, al. 3, 29 et 39, al. 4), l’OFAC
@@ -399,15 +398,15 @@ Atterrissages en campagne dans des zones protégées
 réserve de l’al. 3 et de l’art. 28:
 a.
 
-9
 10
+11
 
 6
 
 les zones centrales des parcs nationaux visés à l’art. 23f, al. 3, let. a, de la loi
-fédérale du 1er juillet 1966 sur la protection de la nature et du paysage10;
+fédérale du 1er juillet 1966 sur la protection de la nature et du paysage12;
 RS 748.225.1
-RS 451
+Erratum du 23 déc. 2014 (RO 2014 4717).
 
 O sur les atterrissages en campagne
 
@@ -416,27 +415,27 @@ O sur les atterrissages en campagne
 b.
 
 les hauts-marais et les marais de transition d’importance nationale visés à
-l’art. 1 de l’ordonnance du 21 janvier 1991 sur les hauts-marais11;
+l’art. 1 de l’ordonnance du 21 janvier 1991 sur les hauts-marais13;
 
 c.
 
 les réserves d’oiseaux d’eau et migrateurs d’importance internationale et nationale visés à l’art. 2 de l’ordonnance du 21 janvier 1991 sur les réserves
-d’oiseaux d’eau et de migrateurs d’importance internationale et nationale12;
+d’oiseaux d’eau et de migrateurs d’importance internationale et nationale14;
 
 d.
 
 les bas-marais d’importance nationale visés à l’art. 1 de l’ordonnance du
-7 septembre 1994 sur les bas-marais13;
+7 septembre 1994 sur les bas-marais15;
 
 e.
 
 les zones alluviales d’importance nationale visées à l’art. 1 de l’ordonnance
-du 28 octobre 1992 sur les zones alluviales14;
+du 28 octobre 1992 sur les zones alluviales16;
 
 f.
 
 les districts francs fédéraux visés à l’art. 2 de l’ordonnance du 30 septembre
-1991 concernant les districts francs fédéraux15.
+1991 concernant les districts francs fédéraux17.
 
 2 Le Département de l’environnement, des transports, de l’énergie et de la communi-
 
@@ -475,12 +474,14 @@ Survol des zones protégées
 Dans l’intérêt de la protection de la nature, le DETEC peut, en relation avec les
 atterrissages en campagne, restreindre pour certaines catégories d’aéronefs le survol
 des zones protégées visées à l’art. 19, al. 1 et 2.
-11
 12
 13
 14
 15
+16
+17
 
+RS 451
 RS 451.32
 RS 922.32
 RS 451.33
@@ -505,7 +506,7 @@ Dispositions applicables
 
 sont exclusivement régis par les art. 4, 5, 17, 19, 20 et 22 ainsi que les titres 5 et 6 de
 la présente ordonnance; l’art. 142 de l’ordonnance du 1er novembre 2006 sur les
-douanes16 s’applique en outre aux vols transfrontaliers.
+douanes18 s’applique en outre aux vols transfrontaliers.
 2 En outre, le titre 4 s’applique aux ballons; l’art. 23 et le titre 4 s’appliquent aux
 
 planeurs de pente.
@@ -530,7 +531,7 @@ Chapitre 1 Catégories
 Art. 24
 Tous les atterrissages sont classés dans les catégories suivantes:
 
-16
+18
 
 8
 
@@ -644,16 +645,19 @@ la nuit.
 
 Aviation
 
-2 Les atterrissages en campagne à des fins de travail sont admis les dimanche et
+2 Les atterrissages en campagne à des fins de travail sont admis les dimanches et
 
 jours fériés ainsi que du commencement de l’aube civile à 06 h 00 du matin pour
 autant qu’ils revêtent un caractère urgent. Le commandant d’aéronef avise l’OFAC
 au plus tard le jour ouvrable qui suit en indiquant les motifs de l’atterrissage.
-3 De plus, les atterrissages en campagne à des fins de travail sont admis les diman-
+3 De
 
-ches et jours fériés ainsi que la nuit pour autant qu’ils soient effectués à la demande
-de diffuseurs de radio et de télévision et soient nécessaires à ces derniers pour remplir leur mandat. Le commandant d’aéronef avise l’OFAC au plus tard le jour
-ouvrable qui suit en indiquant les motifs de l’atterrissage.
+plus, les atterrissages en campagne à des fins de travail sont admis les
+dimanches et jours fériés ainsi que la nuit pour autant qu’ils soient effectués à la
+demande de diffuseurs de radio et de télévision concessionaires et soient nécessaires
+à ces derniers pour remplir leur mandat. Le commandant d’aéronef avise l’OFAC au
+plus tard le jour ouvrable qui suit en indiquant les motifs de l’atterrissage.19
+
 Art. 28
 
 Autorisations d’atterrissage en campagne dans des zones protégées
@@ -677,10 +681,9 @@ propriétaire de l’installation.
 4 L’OFAC statue après avoir entendu l’OFEV et l’Office fédéral du développement
 
 territorial (ARE). Il leur adresse une copie des autorisations.
-5 L’autorisation
+5 L’autorisation est publiée dans la Feuille fédérale si l’objectif de protection con-
 
-est publiée dans la Feuille fédérale si l’objectif de protection
-concerné est compromis.
+cerné est compromis.
 Art. 29
 
 Autorisations d’atterrissage en campagne dans le cadre de
@@ -698,8 +701,11 @@ A moins de 1000 m des pistes d’un aéroport ou à moins de 500 m des pistes d�
 champ d’aviation civil ou d’un aérodrome militaire, les atterrissages en campagne
 dans le cadre de vols à des fins de travail ne sont admis qu’avec l’accord du chef
 d’aérodrome.
+19
 
 10
+
+Erratum du 23 déc. 2014 (RO 2014 4717).
 
 O sur les atterrissages en campagne
 
@@ -728,9 +734,6 @@ Restrictions
 
 Les atterrissages en campagne dans le cadre de vols non commerciaux ne sont pas
 admis aux heures et lieux suivants:
-
-17
-
 a.
 
 à plus de 1100 m d’altitude;
@@ -748,9 +751,10 @@ d.
 de 12 h 15 à 13 h 15, sauf s’il s’agit d’atterrissages effectués par mesure de
 sécurité;
 
-e.
+e.20 la nuit et dans tous les cas entre 20 h 00 et 06 h 00;
 
-la nuit et dans tous les cas entre 22 h 00 et 06 h 00;
+20
+21
 
 f.
 
@@ -763,13 +767,14 @@ dans un rayon de 500 m autour d’un endroit donné;
 
 h.
 
-dans les sites marécageux d’une beauté particulière et d’importance nationale visés à l’art. 1 de l’ordonnance du 1er mai 1996 sur les sites marécageux17;
+dans les sites marécageux d’une beauté particulière et d’importance nationale visés à l’art. 1 de l’ordonnance du 1er mai 1996 sur les sites marécageux21;
 
 i.
 
 à moins de 1000 m des pistes d’un aéroport ou à moins de 500 m des pistes
 d’un champ d’aviation civil ou d’un aérodrome militaire;
 
+Erratum du 23 déc. 2014 (RO 2014 4717).
 RS 451.35
 
 11
@@ -803,10 +808,10 @@ c.
 
 les vols effectués dans le cadre d’examens de vol supervisés par un examinateur reconnu par l’OFAC.
 
-2 Les vols servant à l’instruction des personnes au service d’organismes de sauveta-
+2 Les vols servant à l’instruction des personnes au service d’organismes de sauve-
 
-ge ou de la police sont régis par la présente section et non par la section 2 du présent
-chapitre.
+tage ou de la police sont régis par la présente section et non par la section 2 du
+présent chapitre.
 Art. 34
 
 Restrictions
@@ -847,7 +852,7 @@ Atterrissages en campagne admis
 
 1 Les atterrissages en campagne afin d’instruire les personnes au service des orga-
 
-nismes de sauvetage ou de la police sont admis les dimanches et jours fériers ainsi
+nismes de sauvetage ou de la police sont admis les dimanches et jours féries ainsi
 que de 22 h 00 à 06 h 00, dans les cas où, sinon, l’instruction serait entravée de
 manière disproportionnée.
 2 Les atterrissages en campagne dans le cadre de l’instruction sont admis entre
@@ -940,10 +945,7 @@ b.
 
 les manches à air;
 
-c.
-
-les petites aires de poser revêtues et les petits aménagements du terrain.
-
+c.22 les petites aires d’atterrisage revêtues et les petits aménagements du terrain.
 3 N’y sont notamment pas admis:
 
 a.
@@ -974,7 +976,7 @@ Autorisation de construire et obligation d’aménager le territoire
 
 1 L’obligation d’obtenir une autorisation de construire est régie par l’art. 22, al. 1, de
 
-la loi fédérale du 22 juin 1979 sur l’aménagement du territoire (LAT)18 et par les
+la loi fédérale du 22 juin 1979 sur l’aménagement du territoire (LAT)23 et par les
 dispositions d’exécution cantonales s’y rapportant.
 2 Les terrains prévus pour les atterrissages en campagne sont soumis à l’obligation
 
@@ -1004,10 +1006,12 @@ commune compétente.
 
 l’OFEV et à l’ARE.
 
-18
+22
+23
 
 14
 
+Erratum du 23 déc. 2014 (RO 2014 4717).
 RS 700
 
 O sur les atterrissages en campagne
@@ -1109,9 +1113,9 @@ Annexe
 
 Modification d’autres actes
 Les actes suivants sont modifiés comme suit:
-…19
+…24
 
-19
+24
 
 Les mod. peuvent être consultées au RO 2014 1339.
 
