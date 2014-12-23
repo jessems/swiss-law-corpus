@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 5 05.01"
 title: "Règlement d’application de la loi sur l’exercice des droits politiques"
 lang: "fr"
-version: "2014-09-06"
-source: "https://www.lexfind.ch/tolv/172976/fr"
+version: "2014-12-24"
+source: "https://www.lexfind.ch/tolv/172977/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31194"
 format: "pdf"
 ---
@@ -270,9 +270,9 @@ Art. 14 Instructions
 Des instructions relatives à l’organisation et au dépouillement du scrutin sont adressées par le service aux responsables des locaux de vote, lors de chaque
 opération électorale.
 
-Section 2(12) Vote par Internet
-Art. 14A(12) Initialisation de l’opération
-Durant la phase d’initialisation, les données nécessaires à l’opération électorale sont importées dans le système de vote par Internet.
+Section 2(21) Vote électronique
+Art. 14A(21) Initialisation de l’opération
+Durant la phase d’initialisation, les données nécessaires à l’opération électorale sont importées dans le système de vote électronique.
 Art. 14B(12) Initialisation de l’urne électronique
 1 L’initialisation de l’urne électronique vise à garantir l’inviolabilité de l’urne.
 2 Une délégation de la commission électorale centrale y participe.
@@ -372,15 +372,11 @@ Dépôt d'un vote par un tiers
 
 6 Un électeur ne peut pas déposer le vote d'un tiers au local de vote. (20)
 
-Section 4(12) Vote par Internet
-Art. 24A(12) Procédure de vote
-1 L’électeur ne peut voter que s’il communique via Internet les informations suivantes :
-a) son numéro de carte de vote;
-b) son mot de passe;
-c) sa date de naissance;
-d) sa commune d’origine, sauf pour les étrangers votant sur le plan communal.
-2 L’électeur peut s’assurer du caractère officiel du serveur en vérifiant le certificat et en vérifiant son code de contrôle personnel durant la procédure de vote.
-3 A l’issue du vote, le serveur envoie à l’électeur une confirmation de l’enregistrement de son vote. Le vote est dès lors irrévocable et exclut le vote par
+Section 4(21) Vote électronique
+Art. 24A(21) Procédure de vote
+1 L’électeur peut voter de manière électronique dès réception du matériel électoral prévu pour le vote électronique, à savoir sa carte de vote et sa liste de codes
+permettant de vérifier son suffrage (vérifiabilité individuelle).
+2 A l’issue du vote, le serveur envoie à l’électeur une confirmation de l’enregistrement de son vote. Le vote est dès lors irrévocable et exclut le vote par
 correspondance ou à l’urne.
 
 Chapitre X Dépouillement
@@ -420,12 +416,12 @@ Art. 26A(12) Divergence sur un candidat
 Art. 26B(20) Jurés
 1 La chancellerie d’Etat désigne les personnes chargées de diriger, de surveiller ou de participer à la préparation des opérations électorales et au dépouillement
 – à l'exception des jurés électoraux qui sont désignés conformément à la procédure prévue par l'article 37 de la loi – selon les catégories suivantes :
-
 a) les jurés de dépouillement, qui sont chargés principalement du dépouillement des bulletins de vote et exercent leurs droits politiques dans le canton de
 Genève;
 b) les jurés professionnels, dont l'activité liée au dépouillement relève de leur cahier des charges au sein de l’administration cantonale;
 c) les jurés miliciens – qui exercent leurs droits politiques à Genève, dans un autre canton ou à l'étranger –, dont l'activité de préparation et d'aide au
 déroulement du dépouillement (support, organisation, etc.) s'exerce sans contact direct avec les bulletins de vote.
+
 2 Les jurés doivent avoir entre 18 ans et 65 ans révolus. Font exception :
 a) les jurés de dépouillement et miliciens âgés de 65 ans révolus mais dont la présence est indispensable au bon fonctionnement du service (par exemple
 pour les fonctions techniques ou d'encadrement en cas d'absence d'un remplaçant formé);
@@ -623,7 +619,6 @@ ANNEXE 3
 Modèle de compte de fonctionnement pour les groupements
 
 ANNEXE 4(19)
-
 Liste des communes ayant délégué le contrôle des signatures au service des votations et élections
 Aire-la-Ville
 
@@ -1116,6 +1111,7 @@ Veyrier
 
 ANNEXE 6(13)
 Nombre minimal d’emplacements d’affichage par commune (art. 10A)
+
 Le nombre minimal d’emplacements d’affichage par commune est le suivant :
 Affichages temporaires en
 grappes
@@ -1731,6 +1727,12 @@ a. : 30
 03.09.2014
 
 06.09.2014
+
+21. n.t. : section 2 du chap. VI, 14A, section 4 du chap. IX, 24A
+
+17.12.2014
+
+24.12.2014
 
 Modifications :
 
