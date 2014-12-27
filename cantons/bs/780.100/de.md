@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "780.100"
 title: "Umweltschutzgesetz Basel-Stadt"
 lang: "de"
-version: "2014-01-26"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/780.100/versions/3103/show_as_json"
+version: "2014-12-28"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/780.100/versions/3258/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4538"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Umweltschutzgesetz Basel-Stadt
 
 (USG BS)
 
-Vom 13. März 1991 (Stand 26. Januar 2014)
+Vom 13. März 1991 (Stand 28. Dezember 2014)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -299,6 +299,16 @@ beschliesst:
 
 <sup>4</sup> Nicht wiederverwertbare Abfälle müssen umweltverträglich beseitigt werden.
 
+###### § 20a \* Stadtsauberkeit und Abfallvermeidung
+
+<sup>1</sup> An öffentlichen Veranstaltungen auf öffentlichem Grund dürfen für Getränke und Esswaren nur bepfandetes Mehrweggeschirr sowie bepfandete PET-Flaschen verwendet werden. Dies gilt auch für öffentliche Veranstaltungen auf privatem Grund mit mehr als 500 Personen. Für Gebäude und Grundstücke des Kantons, die ausserhalb des Kantonsgebiets liegen, verpflichtet die zuständige Behörde die Nutzer auf die gleichen Regeln.
+
+<sup>2</sup> Von dieser Regelung ausgenommen ist die Fasnacht. Der Regierungsrat kann Ausnahmen für weitere öffentliche Veranstaltungen vorsehen, wenn der Einsatz von bepfandetem Mehrweggeschirr und bepfandeten PET-Flaschen nicht sinnvoll erscheint.
+
+<sup>3</sup> Der Regierungsrat kann für öffentliche Grossveranstaltungen einen zeitlich befristeten Rayon bestimmen, in dem Getränke und Esswaren, die zum unmittelbaren Verzehr bestimmt sind, nur in bepfandetem Mehrweggeschirr und bepfandeten PET-Flaschen abgegeben werden dürfen.
+
+<sup>4</sup> Wer Getränke oder Nahrungsmittel zum unmittelbaren Verzehr verkauft (Take-away), muss während der Öffnungszeiten vor dem Verkaufslokal Abfalleimer aufstellen und die Abfälle auf eigene Kosten entsorgen.
+
 ###### § 21 Übertragung und Übernahme von Aufgaben
 
 <sup>1</sup> Kanton und Landgemeinden können ihre Aufgaben bei der Abfallbewirtschaftung Privaten übertragen.
@@ -498,6 +508,12 @@ beschliesst:
 
 <sup>1</sup> Der Regierungsrat regelt die Zuständigkeiten und die Verfahren und stellt die Koordination zwischen den Departementen und zwischen den Verwaltungseinheiten sowie die durchgehende Beachtung der Umweltschutzerlasse in allen öffentlichen Betrieben sicher.
 
+###### § 42a \* Polizeiliche Kompetenzen Amt für Umwelt und Energie
+
+<sup>1</sup> Das Amt für Umwelt und Energie hat die Kompetenz, Ordnungsbussen in den Bereichen Abfall, Fischerei und verbotenes Plakatieren direkt zu verhängen und einzukassieren.
+
+<sup>2</sup> Das Amt für Umwelt und Energie ist befugt, nicht zugelassene oder andere Gebinde sowie unzeitig bereitgestellte, offizielle gebührenpflichtige Abfallsäcke zur Ermittlung der Verantwortlichen zu öffnen.
+
 ###### § 43 Information und Beratung
 
 <sup>1</sup> Die zuständigen Behörden informieren regelmässig über Fragen des Umweltschutzes, den Stand der Umweltbelastung und die Möglichkeiten zur Verminderung dieser Belastung.
@@ -608,6 +624,8 @@ KB 23.03.1991
 | 21.09.2011 | 01.01.2012 | § 19 | totalrevidiert | - |
 | 11.12.2013 | 26.01.2014 | § 17 | Titel geändert | - |
 | 11.12.2013 | 26.01.2014 | § 17 Abs. 1 | geändert | - |
+| 12.11.2014 | 28.12.2014 | § 20a | eingefügt | - |
+| 12.11.2014 | 28.12.2014 | § 42a | eingefügt | - |
 
 # Änderungstabelle - Nach Artikel
 
@@ -633,10 +651,12 @@ KB 23.03.1991
 | § 19 a | 09.12.2009 | 24.01.2010 | eingefügt | - |
 | § 19 b | 09.12.2009 | 24.01.2010 | eingefügt | - |
 | § 19c | 13.06.2011 | 01.07.2011 | eingefügt | - |
+| § 20a | 12.11.2014 | 28.12.2014 | eingefügt | - |
 | § 23 Abs. 3 | 11.11.1998 | 27.12.1998 | aufgehoben | - |
 | § 32 | 11.11.1998 | 27.12.1998 | aufgehoben | - |
 | Titel D.V. | 11.11.1998 | 27.12.1998 | eingefügt | - |
 | § 33 a | 11.11.1998 | 27.12.1998 | eingefügt | - |
+| § 42a | 12.11.2014 | 28.12.2014 | eingefügt | - |
 | § 49 | 07.06.2000 | 01.07.2001 | aufgehoben | - |
 
 [^1]: SR 814.01.
