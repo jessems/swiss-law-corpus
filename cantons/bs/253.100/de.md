@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "253.100"
 title: "Übertretungsstrafgesetz"
 lang: "de"
-version: "2014-07-01"
-source: "https://www.lexfind.ch/tolv/14172/de"
+version: "2014-12-28"
+source: "https://www.lexfind.ch/tolv/14173/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3409"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 253.100
 
 Übertretungsstrafgesetz 1)
-Vom 15. Juni 1978 (Stand 1. Juli 2014)
+Vom 15. Juni 1978 (Stand 28. Dezember 2014)
 Der Grosse Rat des Kantons Basel-Stadt,
 gestützt auf Art. 335 Ziff. 1 StGB 2), nach Einsichtnahme in den Ratschlag des Regierungsrates Nr. 05.0022.01 vom 18. Januar 2005 und
 den Bericht der Justiz-, Sicherheits- und Sportkommission
@@ -784,6 +784,8 @@ Wer gegen die Meldepflicht für gewerbliche und industrielle Anlagen, die Luftve
 3
 Wer in einer Feuerungs- oder Verbrennungsanlage einen verbotenen
 Brennstoff einsetzt.
+3bis
+Wer den Vorschriften über die Stadtsauberkeit und Abfallvermeidung zuwiderhandelt. 36)
 4
 Wer verwertbare Abfälle oder Sonderabfälle wiederholt oder in
 schwerwiegender Weise mit dem Siedlungsabfall vermischt.
@@ -813,10 +815,10 @@ Behandlung von verunreinigtem Aushub verstösst.
 14
 Wer vorschriftswidrig Auftaumittel verwendet.
 15
-Vorsätzliche Übertretungen werden mit Busse bis zu CHF 40 000
-bestraft, fahrlässige Übertretungen mit Busse bis zu CHF 10 000. Die
+Vorsätzliche Übertretungen werden mit Busse bis zu CHF 40'000
+bestraft, fahrlässige Übertretungen mit Busse bis zu CHF 10'000. Die
 Richterin oder der Richter ist nicht an diesen Betrag gebunden, wenn
-die Täterin oder der Täter aus Gewinnsucht handelt. 36)
+die Täterin oder der Täter aus Gewinnsucht handelt. 37)
 16
 Versuch und Gehilfenschaft sind strafbar.
 17
@@ -826,14 +828,16 @@ gelten für strafbare Handlungen nach diesem Gesetz.
 
 § 54a samt Titel eingefügt durch Energiespargesetz vom 30. 6. 1983 (wirksam
 seit 14. 8. 1983, SG 772.100).
+35)
 § 54b samt Titel eingefügt durch § 52 des Umweltschutzgesetzes vom 13. 3.
 1991 (wirksam seit 1. 1. 1992, SG 780.100).
 36)
+§ 54b Abs. 3bis eingefügt durch Ziff. II. des GRB vom 12. 11. 2014 (wirksam
+seit 28. 12. 2014; Geschäftsnr. 14.0248).
+37)
 § 54b Abs. 15 in der Fassung von Abschn. II Ziff. 2 des GRB vom 15. 11. 2006
 (wirksam seit 1. 1. 2007; Ratschlag Nr. 05.0022.01, Kommissionsbericht Nr. 05.0022.02).
 34)
-
-35)
 
 12
 
@@ -853,12 +857,12 @@ Eine Bestrafung erfolgt nur auf Antrag.
 
 § 56.
 
-Schutz des öffentlichen Raumes und der öffentlichen Anlagen 37)
+Schutz des öffentlichen Raumes und der öffentlichen Anlagen 38)
 
 Wer den Vorschriften über die Benützung des öffentlichen Raumes
-zuwiderhandelt. 38)
+zuwiderhandelt. 39)
 2
-Wer den öffentlichen Raum verunreinigt oder beschädigt. 39)
+Wer den öffentlichen Raum verunreinigt oder beschädigt. 40)
 3
 Wer ohne Bewilligung Strassen und Trottoirs aufreisst oder sie nicht
 vorschriftsgemäss wiederherstellt.
@@ -866,7 +870,7 @@ vorschriftsgemäss wiederherstellt.
 Wer in öffentlichen Anlagen Schaden anrichtet.
 1
 
-§ 56a. 40)
+§ 56a. 41)
 
 Wassernutzung und Abwassergebühren
 
@@ -903,18 +907,18 @@ oder beschädigt.
 
 § 56 Titel geändert durch § 51 Ziff. 3 lit. a des Gesetzes über die Nutzung des
 öffentlichen Raumes (NöRG) vom 16. 10. 2013 (wirksam seit 1. 1. 2014; Geschäftsnr. 12.0204).
-38)
+39)
 § 56 Abs. 1 geändert durch § 51 Ziff. 3 lit. a des Gesetzes über die Nutzung
 des öffenltichen Raumes (NöRG) vom 16. 10. 2013 (wirksam seit 1. 1. 2014;
 Geschäftsnr. 12.0204).
-39)
+40)
 § 56 Abs. 2 geändert durch § 51 Ziff. 3 lit. a des Gesetzes über die Nutzung
 des öffenltichen Raumes (NöRG) vom 16. 10. 2013 (wirksam seit 1. 1. 2014;
 Geschäftsnr. 12.0204).
-40)
+41)
 § 56a samt Titel eingefügt durch § 9 des Wassernutzungsgesetzes vom 15. 12.
 1983 (wirksam seit 29. 1. 1984; SG 771.500).
-37)
+38)
 
 13
 
@@ -990,7 +994,7 @@ Rechtsbüro oder ähnliches verwendet.
 
 Wer ohne Eintrag im Anwaltsregister berufsmässig Dritte vor Gericht vertritt oder gegenüber der Öffentlichkeit, ohne im Besitze eines
 Anwaltspatents zu sein, die Bezeichnung Anwältin, Anwalt, Advokatin, Advokat oder eine gleichwertige Bezeichnung verwendet. Die
-Strafe ist eine Busse bis zu CHF 20 000. 41)
+Strafe ist eine Busse bis zu CHF 20 000. 42)
 3
 Wer ohne Berechtigung die Bezeichnung Notar, Notariatsbüro oder
 ähnliches verwendet.
@@ -998,11 +1002,11 @@ Wer ohne Berechtigung die Bezeichnung Notar, Notariatsbüro oder
 
 § 66.
 
-Medizinalberufe und Tätigkeiten im Bereich der Komplementärmedizin 42)
+Medizinalberufe und Tätigkeiten im Bereich der Komplementärmedizin 43)
 
 Wer sich ohne Berechtigung als Medizinalperson ausgibt oder betätigt.
 2
-Wer den Vorschriften über die Berufsausübung und Berufsankündigung der Medizinalpersonen und im Bereich der Komplementärmedizin zuwiderhandelt. 43)
+Wer den Vorschriften über die Berufsausübung und Berufsankündigung der Medizinalpersonen und im Bereich der Komplementärmedizin zuwiderhandelt. 44)
 3
 Wer als praktizierender Arzt in dringenden Fällen seine Hilfe ohne
 genügenden Grund versagt.
@@ -1037,12 +1041,12 @@ Wer eine bewilligungspflichtige Tätigkeit ohne behördliche Bewilligung ausübt
 § 65 Abs. 2 in der Fassung von § 29 des Advokaturgesetzes vom 15. 5. 2002
 (wirksam seit 30. 6. 2002, SG 291.100); dadurch wurde der bisherige Abs. 2 zu
 Abs. 3.
-42)
+43)
 § 66 Titel in der Fassung von Abschn. II des GRB vom 14. 5. 1997 (Änderung
 des G betr. Ausübung der Berufe der Medizinalpersonen und der Komplementärmedizin, wirksam seit 1. 7. 1999).
-43)
+44)
 § 66 Abs. 2 in der Fassung von Abschn. II des GRB vom 14. 5. 1997 (Änderung des G betr. Ausübung der Berufe der Medizinalpersonen und der Kom plementärmedizin, wirksam seit 1. 7. 1999).
-41)
+42)
 
 15
 
@@ -1051,14 +1055,14 @@ des G betr. Ausübung der Berufe der Medizinalpersonen und der Komplementärmedi
 
 Übertretungsstrafrecht
 
-Öffentliche Ruhetage, Ladenschlusszeiten der Verkaufslokale 44)
+Öffentliche Ruhetage, Ladenschlusszeiten der Verkaufslokale 45)
 
 Wer den Vorschriften betreffend die öffentlichen Ruhetage oder den
 Vorschriften betreffend die Ladenschlusszeiten der Verkaufslokale an
 Werktagen zuwiderhandelt.
 1
 
-§ 71. 45)
+§ 71. 46)
 
 Preisangaben
 
@@ -1067,7 +1071,7 @@ Wer den Verkauf einer mit Preisangabe ausgeschriebenen oder ausgestellten Ware z
 Wer im Detailverkehr seine Verkaufspreise anders als in der Landeswährung ausdrückt oder sie nicht auf das volle Mass und Gewicht berechnet.
 1
 
-§ 72. 46)
+§ 72. 47)
 
 Wirtschaftsbetriebe
 
@@ -1121,11 +1125,11 @@ Wer den Vorschriften über die Privatdetektive zuwiderhandelt.
 § 70 samt Titel in der Fassung von § 12 des Ruhetags- und Ladenschlussgesetzes vom 13. 10. 1993 (wirksam seit 1. 1. 1994).
 § 71 samt Titel in der Fassung des GRB vom 14. 12. 1995 (wirksam seit 28. 1.
 1996).
-46)
+47)
 § 72 aufgehoben durch § 47 des Gastgewerbegesetzes vom 15. 9. 2004 (wirksam seit 1. 6. 2005, SG 563.100).
-44)
-
 45)
+
+46)
 
 16
 
@@ -1140,7 +1144,7 @@ Kaminfeger
 
 Wer den Vorschriften über das Kaminfegergewerbe zuwiderhandelt.
 
-§ 80. 47)
+§ 80. 48)
 
 Pfandleihgewerbe
 
@@ -1160,10 +1164,10 @@ Jugendliche Arbeitnehmer
 
 Wer den kantonalen Vorschriften über den Sonderschutz jugendlicher Arbeitnehmer zuwiderhandelt.
 2
-… 48)
+… 49)
 1
 
-§ 83. 49)
+§ 83. 50)
 § 84.
 
 Pflegekinder
@@ -1187,21 +1191,21 @@ Die Siegel, Stempel oder Zeichen können eingezogen werden.
 Baupolizeiliche Bestimmungen und Sicherungsmassnahmen bei Bauten
 
 Wer den baupolizeilichen Bestimmungen sowie den Vorschriften
-über die Kanalisation und die Zweckentfremdung von Wohnraum zuwiderhandelt. 50)
+über die Kanalisation und die Zweckentfremdung von Wohnraum zuwiderhandelt. 51)
 1
 
 § 80 samt Titel in der Fassung von Abschn. II Ziff. 1 des GRB vom 19. 1. 2011
 (wirksam seit 1. 7. 2011; Geschäftsnr. 10.0282).
-48)
+49)
 § 82 Abs. 2 gestrichen durch Abschn. II Ziff. 2 des GRB vom 15. 11. 2006
 (wirksam seit 1. 1. 2007; Ratschlag Nr. 05.0022.01, Kommissionsbericht Nr. 05.0022.02).
-49)
+50)
 § 83 aufgehoben durch § 6 des Wirtschaftsgesetzes vom 7. 1. 1988 (wirksam
 seit 1. 1. 1989).
-50)
+51)
 § 86 Abs. 1 in der Fassung von § 24 Ziff. 3 des Wohnraumfördergesetzes vom
 5. 6. 2013 (wirksam seit 1. 7. 2014; Geschäftsnr. 12.1202).
-47)
+48)
 
 17
 
@@ -1264,14 +1268,14 @@ Wer den Vorschriften über die Fischerei zuwiderhandelt.
 
 § 91.
 
-Natur- und Landschaftsschutz; Schädlingsbekämpfung 51)
+Natur- und Landschaftsschutz; Schädlingsbekämpfung 52)
 
 Wer Bestimmungen des Gesetzes über den Natur- und Landschaftsschutz oder gestützt darauf erlassene Vorschriften und Anordnungen
-übertritt. 52)
+übertritt. 53)
 1
 
-51)
 52)
+53)
 
 § 91 Titel in der Fassung des GRB vom 12. 3. 1997 (wirksam seit 27. 4. 1997).
 § 91 Abs. 1 in der Fassung des GRB vom 12. 3. 1997 (wirksam seit 27. 4. 1997).
@@ -1282,16 +1286,16 @@ Wer Bestimmungen des Gesetzes über den Natur- und Landschaftsschutz oder gestü
 
 253.100
 
-Wer eine den Wald gefährdende oder schädigende Handlung vornimmt oder gegen das kantonale Waldgesetz und seine Ausführungsbestimmungen verstösst. Versuch und Gehilfenschaft sind strafbar. 53)
+Wer eine den Wald gefährdende oder schädigende Handlung vornimmt oder gegen das kantonale Waldgesetz und seine Ausführungsbestimmungen verstösst. Versuch und Gehilfenschaft sind strafbar. 54)
 3
 Wer den behördlichen Massnahmen zur Bekämpfung von Tier- und
-Pflanzenkrankheiten oder zur Vertilgung von Schädlingen zuwiderhandelt. 54)
+Pflanzenkrankheiten oder zur Vertilgung von Schädlingen zuwiderhandelt. 55)
 4
-Wer den Vorschriften über den Schutz des Baumbestandes zuwiderhandelt. 55)
+Wer den Vorschriften über den Schutz des Baumbestandes zuwiderhandelt. 56)
 2
 
 H. Waffen, Munition, Sprengstoffe und Feuer
-§ 92. 56)
+§ 92. 57)
 
 Waffen und Munition
 
@@ -1316,7 +1320,7 @@ III. Schlussbestimmungen
 
 Aufhebung des bisherigen Rechts
 
-Mit Inkrafttreten dieses Gesetzes werden alle in Widerspruch zu diesem Gesetz stehenden Vorschriften aufgehoben, insbesondere: 57)
+Mit Inkrafttreten dieses Gesetzes werden alle in Widerspruch zu diesem Gesetz stehenden Vorschriften aufgehoben, insbesondere: 58)
 – Polizeistrafgesetz vom 23. September 1872.
 1
 
@@ -1330,16 +1334,16 @@ tritt sofort nach Eintritt der Rechtskraft in Wirksamkeit.
 
 § 91 Abs. 2 in der Fassung von § 40 des Waldgesetzes vom 16. 2. 2000 (wiksam
 seit 1. 1. 2002, SG 911.600).
-54)
-§ 91 Abs. 3 in der Fassung des GRB vom 12. 3. 1997 (wirskam seit 27. 4. 1997).
 55)
-§ 91 Abs. 4 in der Fassung des GRB vom 12. 3. 1997 (wirksam seit 27. 4. 1997).
+§ 91 Abs. 3 in der Fassung des GRB vom 12. 3. 1997 (wirskam seit 27. 4. 1997).
 56)
+§ 91 Abs. 4 in der Fassung des GRB vom 12. 3. 1997 (wirksam seit 27. 4. 1997).
+57)
 § 92 aufgehoben durch Abschn. II Ziff. 2 des GRB vom 15. 11. 2006 (wirksam
 seit 1. 1. 2007; Ratschlag Nr. 05.0022.01, Kommissionsbericht Nr. 05.0022.02).
-57)
+58)
 Von den aufgehobenen «Vorschriften» wird hier nur das Polizeistrafgesetz
 von 1872 aufgeführt. Die Aufhebung einzelner Bestimmungen anderer Erlasse ist bei diesen vermerkt.
-53)
+54)
 
 19
