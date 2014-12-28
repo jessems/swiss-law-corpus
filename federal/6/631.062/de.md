@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/538"
 title: "Verordnung vom 26. August 2009 über die operative Zusammenarbeit mit den anderen Schengen-Staaten zum Schutz der Aussengrenzen des Schengen-Raums (VZAG)"
 short: "VZAG"
 lang: "de"
-version: "2009-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/538/20091001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-538-20091001-de-pdf-a.pdf"
+version: "2014-12-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/538/20141229/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-538-20141229-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ der Aussengrenzen des Schengen-Raums
 631.062
 
 (VZAG)
-vom 26. August 2009 (Stand am 1. Oktober 2009)
+vom 26. August 2009 (Stand am 29. Dezember 2014)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 2 Absatz 2 und 130 des Zollgesetzes vom 18. März 20051
@@ -111,8 +111,7 @@ und darf zu diesem Zweck Vereinbarungen mit FRONTEX schliessen.
 
 a.
 
-die Einreichung von Ersuchen bei FRONTEX um Entsendung von Einsatzteams in die Schweiz sowie die Mitwirkung bei der Ausarbeitung des
-Einsatzplans;
+die Einreichung von Ersuchen bei FRONTEX um Entsendung von Einsatzteams in die Schweiz sowie die Mitwirkung bei der Ausarbeitung des Einsatzplans;
 
 b.
 
@@ -139,7 +138,7 @@ Einsätze im Ausland speziell aus- und weitergebildet wird.
 2
 
 Operative Zusammenarbeit mit den anderen Schengen-Staaten
-zum Schutz der Aussengrenzen des Schengen-Raums
+zum Schutz der Aussengrenzen des Schengen-Raums. V
 
 631.062
 
@@ -184,28 +183,31 @@ Einsätzen oder zu Ausbildungszwecken im Ausland benötigt, aus- und wiedereinf�
 2 Für
 
 die Aus- und Wiedereinfuhr von Diensthunden gilt die Verordnung vom
-18. April 20078 über die Einfuhr von Heimtieren sinngemäss.
-Art. 8
-
-Logistische Unterstützung
-
-Andere Verwaltungseinheiten unterstützen die Einsätze von schweizerischem Personal im Ausland auf Ersuchen soweit notwendig und möglich mit Material, Logistikund Transportdienstleistungen.
+28. November 20148 über die Ein-, Durch- und Ausfuhr von Heimtieren sinngemäss.9
 
 5
 6
 7
 8
+9
 
 SR 170.32
 SR 321.0
 SR 631.01
 SR 916.443.14
+Fassung gemäss Anhang 6 Ziff. II 2 der V vom 28. Nov. 2014 über die Ein-, Durch- und
+Ausfuhr von Heimtieren, in Kraft seit 29. Dez. 2014 (AS 2014 4521).
 
 3
 
 631.062
+Art. 8
 
 Zollordnung im Allgemeinen
+
+Logistische Unterstützung
+
+Andere Verwaltungseinheiten unterstützen die Einsätze von schweizerischem Personal im Ausland auf Ersuchen soweit notwendig und möglich mit Material, Logistikund Transportdienstleistungen.
 
 3. Abschnitt:
 Arbeitszeit, Ferien und Urlaub des schweizerischen Personals
@@ -255,23 +257,18 @@ Urlaub und Urlaubsreisen
 1 Das Personal hat Anspruch auf höchstens je zwei bezahlte Urlaubstage für das Ein-
 
 und Auspacken vor Beginn und am Ende des Einsatzes.
-2 Bei Hochzeiten, Geburten und Todesfällen sowie bei Erkrankungen und Unfällen
-
-nach Artikel 40 Absatz 3 der Verordnung des EFD vom 6. Dezember 20019 zur
-Bundespersonalverordnung (VBPV) kann der Urlaub für die Dauer der Reise,
-jedoch um höchstens vier Tage verlängert werden.
-
-9
 
 4
 
-SR 172.220.111.31
-
 Operative Zusammenarbeit mit den anderen Schengen-Staaten
-zum Schutz der Aussengrenzen des Schengen-Raums
+zum Schutz der Aussengrenzen des Schengen-Raums. V
 
 631.062
 
+2 Bei Hochzeiten, Geburten und Todesfällen sowie bei Erkrankungen und Unfällen
+
+nach Artikel 40 Absatz 3 der Verordnung des EFD vom 6. Dezember 200110 zur
+Bundespersonalverordnung (VBPV) kann der Urlaub für die Dauer der Reise, jedoch um höchstens vier Tage verlängert werden.
 3 Die OZD kann die Reisekosten in den Fällen nach Artikel 40 Absatz 3 Buchsta-
 
 ben a–e und g VBPV übernehmen. Artikel 10 Absatz 3 gilt sinngemäss.
@@ -291,7 +288,7 @@ Reisekosten
 
 1 Die OZD übernimmt die Reisekosten für den direkten Hin- und Rückweg. Diese
 
-werden nach den Artikeln 45, 46 und 47 Absatz 1 VBPV10 berechnet.
+werden nach den Artikeln 45, 46 und 47 Absatz 1 VBPV11 berechnet.
 2 Die Reisekosten werden nicht übernommen, wenn eine kostenlose Transportmög-
 
 lichkeit zur Verfügung steht.
@@ -319,29 +316,32 @@ Einsatzzulage
 
 dient der Abgeltung besonderer Einsatzbedingungen wie permanenter Verfügbarkeit, Entbehrungen und erhöhter Risiken sowie dem materiellen Ausgleich für die
 mit dem Einsatz direkt verbundenen Mehrkosten.
+10
+11
+
+SR 172.220.111.31
+SR 172.220.111.31
+
+5
+
+631.062
+
+Zollordnung im Allgemeinen
+
 2 Mit der Einsatzzulage gelten die im regulären Betrieb des GWK entstehenden
 
 Ansprüche aus Sonntags-, Nacht- und Schichtarbeit sowie dem Pikettdienst als
 abgegolten.
 3 Der Anspruch auf die Einsatzzulage besteht für die gesamte Dauer des Einsatzes.
 
-10
-
-SR 172.220.111.31
-
-5
-
-631.062
 Art. 16
-
-Zollordnung im Allgemeinen
 
 Kosten für Mahlzeiten und Übernachtungen
 
 1 Die Vergütung für Mahlzeiten und Übernachtungen richtet sich sinngemäss nach
 
 den vom EDA gestützt auf Artikel 67 der Verordnung des EDA vom 20. September
-200211 zur Bundespersonalverordnung festgesetzten Vergütungen.
+200212 zur Bundespersonalverordnung festgesetzten Vergütungen.
 2 Die OZD kann für die Mahlzeiten ein Taggeld ausrichten, das den ortsüblichen
 
 Kosten entspricht. Sie kann es nach 60 Tagen Einsatz kürzen.
@@ -360,7 +360,7 @@ gutschrift für Sonntags-, Nacht- und Schichtarbeit sowie Pikettdienst.
 2 Von
 
 der Vergütungsbeschränkung ausgenommen sind der Ortszuschlag nach
-Artikel 43 der Bundespersonalverordnung vom 3. Juli 200112 (BPV), die Arbeitsmarktzulage nach Artikel 50 BPV und die Funktionszulage nach Artikel 46 BPV.
+Artikel 43 der Bundespersonalverordnung vom 3. Juli 200113 (BPV), die Arbeitsmarktzulage nach Artikel 50 BPV und die Funktionszulage nach Artikel 46 BPV.
 Art. 18
 
 Versicherung
@@ -379,16 +379,9 @@ Gewaltanwendung sowie durch Kriegshandlungen, Revolutionen oder Aufruhr.
 
 eingesetzten schweizerischen Personal gelten insbesondere Krankheiten wegen
 hygienischer und besonderer Verhältnisse am Einsatzort.
-Art. 20
 
-Gesundheitsschutz
-
-Die OZD trifft die Massnahmen, die notwendig sind, um den Gesundheitsschutz der
-Angehörigen des Mitarbeiterpools zu wahren und zu verbessern und um deren
-physische und psychische Gesundheit zu gewährleisten.
-
-11
 12
+13
 
 6
 
@@ -396,11 +389,18 @@ SR 172.220.111.343.3
 SR 172.220.111.3
 
 Operative Zusammenarbeit mit den anderen Schengen-Staaten
-zum Schutz der Aussengrenzen des Schengen-Raums
+zum Schutz der Aussengrenzen des Schengen-Raums. V
 
-Art. 21
+Art. 20
 
 631.062
+
+Gesundheitsschutz
+
+Die OZD trifft die Massnahmen, die notwendig sind, um den Gesundheitsschutz der
+Angehörigen des Mitarbeiterpools zu wahren und zu verbessern und um deren
+physische und psychische Gesundheit zu gewährleisten.
+Art. 21
 
 Unterstützung in Verfahren
 
@@ -437,13 +437,23 @@ Art. 24
 
 Ausrüstung und Bewaffnung
 
-1 Das ausländische Personal darf Waffen und Ausrüstung nach Artikel 227 ZV13
+1 Das ausländische Personal darf Waffen und Ausrüstung nach Artikel 227 ZV14
 
 mitführen.
 2 Der Einsatz von Waffen und Zwangsmitteln richtet sich nach den Artikeln 229–
 
 232 ZV. Das GWK kann im Einzelfall Einschränkungen anordnen.
+
+14
+
+SR 631.01
+
+7
+
+631.062
 Art. 25
+
+Zollordnung im Allgemeinen
 
 Informationssysteme und Datenschutz
 
@@ -451,18 +461,7 @@ Informationssysteme und Datenschutz
 
 tionssysteme der Zollverwaltung wie die Mitarbeiterinnen und Mitarbeiter des
 GWK.
-
-13
-
-SR 631.01
-
-7
-
-631.062
-
-Zollordnung im Allgemeinen
-
-2 Die Datenbearbeitungsverordnung für die EZV vom 4. April 200714 ist anwendbar;
+2 Die Datenbearbeitungsverordnung für die EZV vom 4. April 200715 ist anwendbar;
 jedoch darf der Zugriff auf die Informationssysteme nur unter der Leitung von
 schweizerischem Personal erfolgen.
 3 Das GWK kann die Zugriffsrechte im Einzelfall einschränken.
@@ -478,27 +477,27 @@ Aus- oder Durchfuhrbewilligung. Für die Ein-, Aus- und Durchfuhr von Waffen und
 Material gilt der Dienstausweis als Legitimationsdokument.
 2 Für die Ein-, Aus- und Durchfuhr von Diensthunden gilt die Verordnung vom
 
-18. April 200715 über die Einfuhr von Heimtieren sinngemäss.
+18. April 200716 über die Einfuhr von Heimtieren sinngemäss.
 Art. 27
 
 Verantwortlichkeit
 
 1 Auf Schäden, die von ausländischem Personal in der Schweiz verursacht werden,
 
-ist das Verantwortlichkeitsgesetz vom 14. März 195816 anwendbar.
+ist das Verantwortlichkeitsgesetz vom 14. März 195817 anwendbar.
 2 Auf ausländisches Personal, das während eines Einsatzes in der Schweiz und unter
 
 der Leitung des GWK eine Straftat begeht, ist das Militärstrafgesetz vom 13. Juni
-192717 sinngemäss anwendbar.
+192718 sinngemäss anwendbar.
 
 6. Abschnitt: Inkrafttreten
 Art. 28
 Diese Verordnung tritt am 1. Oktober 2009 in Kraft.
 
-14
 15
 16
 17
+18
 
 8
 
@@ -508,7 +507,7 @@ SR 170.32
 SR 321.0
 
 Operative Zusammenarbeit mit den anderen Schengen-Staaten
-zum Schutz der Aussengrenzen des Schengen-Raums
+zum Schutz der Aussengrenzen des Schengen-Raums. V
 
 631.062
 
@@ -518,37 +517,35 @@ Anhang 1
 Schengen-Assoziierungsabkommen
 Die Schengen-Assoziierungsabkommen umfassen:
 
-18
 19
 20
 21
 22
+23
 
 a.
 
-das Abkommen vom 26. Oktober 200418 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei der Umsetzung, Anwendung
+das Abkommen vom 26. Oktober 200419 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei der Umsetzung, Anwendung
 und Entwicklung des Schengen-Besitzstands (SAA);
 
 b.
 
-das Abkommen vom 26. Oktober 200419 in Form eines Briefwechsels zwischen dem Rat der Europäischen Union und der Schweizerischen Eidgenossenschaft über die Ausschüsse, die die Europäische Kommission bei der
+das Abkommen vom 26. Oktober 200420 in Form eines Briefwechsels zwischen dem Rat der Europäischen Union und der Schweizerischen Eidgenossenschaft über die Ausschüsse, die die Europäische Kommission bei der
 Ausübung ihrer Durchführungsbefugnisse unterstützen;
 
 c.
 
-das Übereinkommen vom 17. Dezember 200420 zwischen der Schweizerischen Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die Umsetzung, Anwendung und Entwicklung des SchengenBesitzstands und über die Kriterien und Verfahren zur Bestimmung des
-zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in
+das Übereinkommen vom 17. Dezember 200421 zwischen der Schweizerischen Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die Umsetzung, Anwendung und Entwicklung des SchengenBesitzstands und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in
 Norwegen gestellten Asylantrags;
 
 d.
 
-das Abkommen vom 28. April 200521 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Umsetzung,
-Anwendung und Entwicklung derjenigen Teile des Schengen-Besitzstands,
-die auf Bestimmungen des Titels IV des Vertrags zur Gründung der Europäischen Gemeinschaft basieren;
+das Abkommen vom 28. April 200522 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Umsetzung, Anwendung und Entwicklung derjenigen Teile des Schengen-Besitzstands, die
+auf Bestimmungen des Titels IV des Vertrags zur Gründung der Europäischen Gemeinschaft basieren;
 
 e.
 
-das Protokoll vom 28. Februar 200822 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union, der Europäischen Gemeinschaft
+das Protokoll vom 28. Februar 200823 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union, der Europäischen Gemeinschaft
 und dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zu dem Abkommen zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über
 die Assoziierung der Schweizerischen Eidgenossenschaft bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands.
 
@@ -556,7 +553,7 @@ SR 0.362.31
 SR 0.362.1
 SR 0.362.32
 SR 0.362.33
-SR 0.362.311; noch nicht in Kraft
+SR 0.362.311
 
 9
 
