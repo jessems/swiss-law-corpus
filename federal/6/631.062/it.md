@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/538"
 title: "Ordinanza del 26 agosto 2009 sulla cooperazione operativa con gli altri Stati Schengen in materia di protezione delle frontiere esterne dello spazio Schengen (OCOFE)"
 short: "OCOFE"
 lang: "it"
-version: "2009-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/538/20091001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-538-20091001-it-pdf-a.pdf"
+version: "2014-12-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/538/20141229/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-538-20141229-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla cooperazione operativa con gli altri Stati Schengen
 in materia di protezione delle frontiere esterne
 dello spazio Schengen
 (OCOFE)
-del 26 agosto 2009 (Stato 1° ottobre 2009)
+del 26 agosto 2009 (Stato 29 dicembre 2014)
 
 Il Consiglio federale svizzero,
 visti gli articoli 2 capoverso 2 e 130 della legge del 18 marzo 20051 sulle dogane;
@@ -48,7 +48,7 @@ Nella presente ordinanza s’intende per:
 a.
 
 personale svizzero: i collaboratori delle autorità di frontiera svizzere che,
-sotto la direzione del Corpo delle guardie di confine (Cgcf), partecipano unitamente al personale estero a impieghi in altri Stati Schengen volti a proteg-
+sotto la direzione del Corpo delle guardie di confine (Cgcf), partecipano uni-
 
 RU 2009 4553
 1
@@ -71,9 +71,9 @@ distaccati, GU L 199 del 31.7.2007, pag. 30.
 
 631.062
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
-gere le frontiere esterne dello spazio Schengen o che operano in qualità di
+tamente al personale estero a impieghi in altri Stati Schengen volti a proteggere le frontiere esterne dello spazio Schengen o che operano in qualità di
 consulenti in materia di documenti in Stati Schengen o in Stati terzi;
 b.
 
@@ -147,7 +147,7 @@ in un ordine d’impiego. Quest’ultimo si fonda sull’ordine d’impiego di F
 2
 
 Cooperazione operativa in materia di protezione delle frontiere esterne
-dello spazio Schengen
+dello spazio Schengen. O
 
 Art. 5
 
@@ -189,7 +189,8 @@ Esportazione e reimportazione di armi, materiale e cani di servizio
 di cui necessita all’estero nell’ambito di impieghi o a scopo di formazione. La tessera di servizio vale come documento di legittimazione.
 2 All’esportazione e alla reimportazione di cani di servizio si applica per analogia
 
-l’ordinanza del 18 aprile 20078 concernente l’importazione di animali da compagnia.
+l’ordinanza del 28 novembre 20148 concernente l’importazione, il transito e
+l’esportazione di animali da compagnia.9
 Art. 8
 
 Supporto logistico
@@ -202,17 +203,21 @@ trasporto.
 6
 7
 8
+9
 
 RS 170.32
 RS 321.0
 RS 631.01
 RS 916.443.14
+Nuovo testo giusta il n. II 2 dell’all. 6 all’O del 28 nov. 2014 concernente
+l’importazione, il transito e l’esportazione di animali da compagnia, in vigore
+dal 29 dic. 2014 (RU 2014 4521).
 
 3
 
 631.062
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
 Sezione 3:
 Tempo di lavoro, vacanze e congedi del personale svizzero all’estero
@@ -263,18 +268,18 @@ Congedo e viaggi di congedo
 disfare i bagagli, sia all’inizio che al termine dell’impiego.
 2 In caso di matrimonio, nascita e decesso nonché in caso di malattia e infortunio ai
 
-sensi dell’articolo 40 capoverso 3 dell’ordinanza del DFF del 6 dicembre 20019
+sensi dell’articolo 40 capoverso 3 dell’ordinanza del DFF del 6 dicembre 200110
 concernente l’ordinanza sul personale federale (O-OPers), il congedo può essere
 prolungato per la durata del viaggio, tuttavia al massimo di quattro giorni.
 
-9
+10
 
 4
 
 RS 172.220.111.31
 
 Cooperazione operativa in materia di protezione delle frontiere esterne
-dello spazio Schengen
+dello spazio Schengen. O
 
 631.062
 
@@ -296,7 +301,7 @@ Spese di viaggio
 
 1 La DGD si assume i costi del viaggio diretto di andata e ritorno. Tali costi sono
 
-calcolati in conformità agli articoli 45, 46 e 47 capoverso 1 O-OPers10.
+calcolati in conformità agli articoli 45, 46 e 47 capoverso 1 O-OPers11.
 2 Le spese di viaggio non sono rimborsate quando è data la possibilità di viaggiare
 
 gratuitamente.
@@ -332,7 +337,7 @@ del regolare servizio del Cgcf, dal lavoro domenicale, notturno, a squadre e dal
 servizio di picchetto.
 3 Il diritto all’indennità d’impiego sussiste per l’intera durata dell’impiego.
 
-10
+11
 
 RS 172.220.111.31
 
@@ -341,13 +346,13 @@ RS 172.220.111.31
 631.062
 Art. 16
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
 Spese per pasti e pernottamenti
 
 1 Il rimborso dei pasti e dei pernottamenti si fonda, per analogia, sui rimborsi fissati
 
-all’articolo 67 dell’ordinanza del DFAE del 20 settembre 200211 concernente
+all’articolo 67 dell’ordinanza del DFAE del 20 settembre 200212 concernente
 l’ordinanza sul personale federale.
 2 La DGD può versare un’indennità giornaliera per i pasti corrispondente ai costi
 
@@ -366,7 +371,7 @@ Limitazione di indennità e compensazioni orarie
 per il lavoro domenicale, notturno, a squadre e per il servizio di picchetto.
 2 La limitazione non si applica all’indennità di residenza ai sensi dell’articolo 43
 
-dell’ordinanza del 3 luglio 200112 sul personale federale (OPers), all’indennità in
+dell’ordinanza del 3 luglio 200113 sul personale federale (OPers), all’indennità in
 funzione del mercato del lavoro ai sensi dell’articolo 50 OPers e all’indennità di
 funzione ai sensi dell’articolo 46 OPers.
 Art. 18
@@ -388,8 +393,8 @@ causa della loro funzione nonché in seguito ad azioni di guerra, rivoluzioni o 
 2 Per il personale svizzero impiegato all’estero sono considerate malattie professionali equiparabili a un infortunio professionale in particolare le malattie dovute alle
 condizioni igieniche e particolari nel luogo d’impiego.
 
-11
 12
+13
 
 6
 
@@ -397,7 +402,7 @@ RS 172.220.111.343.3
 RS 172.220.111.3
 
 Cooperazione operativa in materia di protezione delle frontiere esterne
-dello spazio Schengen
+dello spazio Schengen. O
 
 Art. 20
 
@@ -406,8 +411,7 @@ Art. 20
 Tutela della salute
 
 La DGD adotta le misure necessarie a salvaguardare e migliorare la tutela della
-salute dei membri del pool di collaboratori e ad assicurarne la salute fisica e
-psichica.
+salute dei membri del pool di collaboratori e ad assicurarne la salute fisica e psichica.
 Art. 21
 
 Assistenza nell’ambito di procedimenti
@@ -445,7 +449,7 @@ Equipaggiamento e armamento
 1 Il
 
 personale estero può portare con sé armi ed equipaggiamento ai sensi
-dell’articolo 227 OD13.
+dell’articolo 227 OD14.
 
 2 L’impiego di armi e di mezzi coattivi è retto dagli articoli 229–232 OD. Il Cgcf
 
@@ -458,7 +462,7 @@ Sistemi d’informazione e protezione dei dati
 
 dell’Amministrazione delle dogane di cui godono i collaboratori del Cgcf.
 
-13
+14
 
 RS 631.01
 
@@ -466,9 +470,9 @@ RS 631.01
 
 631.062
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
-2 È applicabile l’ordinanza del 4 aprile 200714 sul trattamento dei dati personali
+2 È applicabile l’ordinanza del 4 aprile 200715 sul trattamento dei dati personali
 nell’Amministrazione federale delle dogane; tuttavia, l’accesso ai sistemi d’informazione può avvenire soltanto sotto la direzione del personale svizzero.
 3 Il Cgcf può limitare i diritti d’accesso in singoli casi.
 
@@ -482,7 +486,7 @@ di servizio
 di transito per le armi e il materiale che porta con sé in Svizzera nell’ambito di
 impieghi o a scopo di formazione. La tessera di servizio vale come documento di
 legittimazione per l’importazione, l’esportazione e il transito di armi e materiale.
-2 L’ordinanza del 18 aprile 200715 concernente l’importazione di animali da compa-
+2 L’ordinanza del 18 aprile 200716 concernente l’importazione di animali da compa-
 
 gnia si applica per analogia all’importazione, all’esportazione e al transito di cani di
 servizio.
@@ -490,10 +494,10 @@ Art. 27
 
 Responsabilità
 
-1 La legge del 14 marzo 195816 sulla responsabilità è applicabile ai danni causati dal
+1 La legge del 14 marzo 195817 sulla responsabilità è applicabile ai danni causati dal
 
 personale estero in Svizzera.
-2 Il Codice penale militare del 13 giugno 192717 è applicabile per analogia al perso-
+2 Il Codice penale militare del 13 giugno 192718 è applicabile per analogia al perso-
 
 nale estero che commette un reato durante l’impiego in Svizzera e sotto la direzione
 del Cgcf.
@@ -502,10 +506,10 @@ Sezione 6: Entrata in vigore
 Art. 28
 La presente ordinanza entra in vigore il 1° ottobre 2009.
 
-14
 15
 16
 17
+18
 
 8
 
@@ -515,7 +519,7 @@ RS 170.32
 RS 321.0
 
 Cooperazione operativa in materia di protezione delle frontiere esterne
-dello spazio Schengen
+dello spazio Schengen. O
 
 631.062
 
@@ -525,39 +529,38 @@ Allegato 1
 Accordi di associazione alla normativa di Schengen
 Gli accordi di associazione alla normativa di Schengen sono:
 
-18
 19
 20
 21
 22
+23
 
 a.
 
-l’Accordo del 26 ottobre 200418 tra la Confederazione Svizzera, l’Unione
+l’Accordo del 26 ottobre 200419 tra la Confederazione Svizzera, l’Unione
 europea e la Comunità europea, riguardante l’associazione della Svizzera
 all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen
 (AAS);
 
 b.
 
-l’Accordo del 26 ottobre 200419 sotto forma di scambio di lettere tra il Consiglio dell’Unione europea e la Confederazione Svizzera concernente i comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi;
+l’Accordo del 26 ottobre 200420 sotto forma di scambio di lettere tra il Consiglio dell’Unione europea e la Confederazione Svizzera concernente i comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi;
 
 c.
 
-l’Accordo del 17 dicembre 200420 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo
-sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per
-determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
+l’Accordo del 17 dicembre 200421 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo
+sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
 
 d.
 
-l’Accordo del 28 aprile 200521 tra la Confederazione Svizzera e il Regno di
+l’Accordo del 28 aprile 200522 tra la Confederazione Svizzera e il Regno di
 Danimarca sull’attuazione, l’applicazione e lo sviluppo delle parti
 dell’acquis di Schengen basate sulle disposizioni del titolo IV del Trattato
 che istituisce la Comunità europea;
 
 e.
 
-il Protocollo del 28 febbraio 200822 tra la Confederazione svizzera, l’Unione
+il Protocollo del 28 febbraio 200823 tra la Confederazione svizzera, l’Unione
 europea, la Comunità europea e il Principato del Liechtenstein sull’adesione
 del Principato del Liechtenstein all’accordo tra la Confederazione svizzera,
 l’Unione europea e la Comunità europea riguardante l’associazione della
@@ -568,13 +571,13 @@ RS 0.362.31
 RS 0.362.1
 RS 0.362.32
 RS 0.362.33
-RS 0.362.311, non ancora in vigore.
+RS 0.362.311
 
 9
 
 631.062
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
 Allegato 2
 (art. 14 cpv. 3)
