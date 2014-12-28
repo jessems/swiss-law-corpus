@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/416"
 title: "Ordinanza del 23 aprile 2008 sulla protezione degli animali (OPAn)"
 short: "OPAn"
 lang: "it"
-version: "2014-09-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/416/20140923/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-416-20140923-it-pdf-a.pdf"
+version: "2014-12-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/416/20141229/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-416-20141229-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla protezione degli animali
 455.1
 
 (OPAn)
-del 23 aprile 2008 (Stato 23 settembre 2014)
+del 23 aprile 2008 (Stato 29 dicembre 2014)
 
 Il Consiglio federale svizzero,
 visto la legge federale del 16 dicembre 20051 sulla protezione degli animali (LPAn);
@@ -733,12 +733,38 @@ b.
 
 importare cani con orecchie o coda recise;
 
-c.25 sopprimere gli organi vocali;
-d.26 utilizzare animali vivi per addestrare o esaminare cani, ad eccezione
+bbis.25 importare o fare transitare cuccioli di età inferiore ai 56 giorni, se non sono
+accompagnati dalla rispettiva madre o da una nutrice;
+c.26 sopprimere gli organi vocali;
+d.27 utilizzare animali vivi per addestrare o esaminare cani, ad eccezione
 dell’addestramento e dell’esame di cani da caccia secondo l’articolo 75
 capoverso 1 e dell’addestramento di cani da protezione del bestiame e di
 cani da conduzione del bestiame;
+
+23
+24
+25
+
+26
+27
+
+10
+
+Introdotta dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3709).
+Introdotta dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3709).
+Introdotta dal n. II 1 dell’all. 6 all’O del 28 nov. 2014 concernente l’importazione,
+il transito e l’esportazione di animali da compagnia, in vigore dal 29 dic. 2014
+(RU 2014 4521).
+Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 3709).
+Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 3709).
+
+Protezione degli animali. O
+
 e.
+
+455.1
 
 offrire, vendere, regalare o esporre cani con orecchie o coda recise se
 l’intervento è stato eseguito violando le disposizioni svizzere sulla protezione degli animali.
@@ -747,24 +773,6 @@ l’intervento è stato eseguito violando le disposizioni svizzere sulla protezi
 
 in Svizzera se sono al seguito di detentori stranieri che si spostano per vacanze o
 brevi soggiorni oppure se sono importati a titolo di trasloco di masserizie. I cani
-23
-24
-25
-26
-
-10
-
-Introdotta dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3709).
-Introdotta dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3709).
-Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 3709).
-Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 3709).
-
-Protezione degli animali. O
-
-455.1
-
 importati in Svizzera a titolo di trasloco di masserizie non possono essere offerti,
 venduti, regalati o presentati in esposizioni.
 Art. 23
@@ -796,7 +804,7 @@ l’utilizzo di mezzi ausiliari che ledono le parti molli dei decapodi.
 2 Le deroghe ai divieti di ricorrere a pesci da esca vivi, di utilizzare lenze con ardi-
 
 glione e di trasportare pesci vivi su ghiaccio o in acqua ghiacciata sono disciplinate
-negli articoli 3 e 5b dell’ordinanza del 24 novembre 199327 concernente la legge
+negli articoli 3 e 5b dell’ordinanza del 24 novembre 199328 concernente la legge
 federale sulla pesca.
 Art. 24
 
@@ -822,8 +830,20 @@ d.
 
 utilizzare rivestimenti in carta vetrata nei posatoi per uccelli,
 
-e.28 tagliare il becco ai ratiti e applicare dispositivi che impediscono la chiusura
+e.29 tagliare il becco ai ratiti e applicare dispositivi che impediscono la chiusura
 del becco, nonché raccogliere piume da ratiti vivi.
+
+28
+29
+
+RS 923.01
+Introdotta dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3709).
+
+11
+
+455.1
+
+Protezione della natura e del paesaggio
 
 Sezione 4: Allevamento di animali
 Art. 25
@@ -832,31 +852,16 @@ Principi
 
 1 L’allevamento deve mirare all’ottenimento di animali sani, privi di proprietà o
 
-caratteristiche lesive della loro dignità.29
+caratteristiche lesive della loro dignità.30
 2 Gli obiettivi di allevamento che determinano limitazioni agli organi o alle funzioni
 
 sensoriali oppure differenze rispetto al comportamento tipico della specie sono
-27
-28
-29
-
-RS 923.01
-Introdotta dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3709).
-Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 3709).
-
-11
-
-455.1
-
-Protezione della natura e del paesaggio
-
 ammessi soltanto se possono essere compensati senza che il benessere dell’animale
 sia compromesso a livello di cura, detenzione o alimentazione, senza praticare
 interventi e senza eseguire cure mediche regolari.
 3 Sono vietati:
 
-a.30 l’allevamento di animali che potrebbe privare questi ultimi di parti del corpo
+a.31 l’allevamento di animali che potrebbe privare questi ultimi di parti del corpo
 o di organi tipici della specie o comportare malformazioni che causerebbero
 loro dolori, sofferenze o lesioni;
 b.
@@ -875,7 +880,7 @@ Metodi di riproduzione
 capacità di riproduzione naturale di una popolazione.
 2 Il capoverso 1 non si applica all’allevamento di pesci da ripopolamento e di pesci
 
-commestibili.31
+commestibili.32
 Art. 27
 
 Utilizzo di metodi di riproduzione artificiale
@@ -883,14 +888,35 @@ Utilizzo di metodi di riproduzione artificiale
 1 Chiunque
 
 utilizza metodi di riproduzione artificiale deve essere titolare di un
-diploma di veterinario o dell’attestato di capacità dell’USAV32 quale tecnico di
+diploma di veterinario o dell’attestato di capacità dell’USAV33 quale tecnico di
 inseminazione di cui all’articolo 51 capoverso 1 lettera c dell’ordinanza del 27
-giugno 199533 sulle epizoozie (OFE).
+giugno 199534 sulle epizoozie (OFE).
 
 2 Chiunque pratica l’inseminazione esclusivamente nel proprio effettivo deve essere
 
 titolare dell’attestato di capacità di tecnico di inseminazione operante nella propria
 azienda secondo l’articolo 51 capoverso 1 lettera a OFE.
+30
+31
+32
+33
+34
+
+12
+
+Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 3709).
+Correzione del 23 set. 2014. Concerne soltanto il testo francese (RU 2014 3039).
+Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 3709).
+Nuova espr. giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 3709). Di detta mod. é tenuto conto in tutto il presente testo.
+RS 916.401
+
+Protezione degli animali. O
+
+455.1
+
 3 Nell’allevamento di pesci commestibili e di pesci da ripopolamento le persone che
 
 utilizzano metodi di riproduzione artificiale devono avere conseguito una formazione di cui all’articolo 196.
@@ -903,24 +929,6 @@ Allevamento di cani e gatti
 
 mirare all’ottenimento di cani con un carattere equilibrato, una buona sociabilità e
 modesta aggressività nei confronti di persone e animali.
-30
-31
-32
-33
-
-12
-
-Correzione del 23 set. 2014. Concerne soltanto il testo francese (RU 2014 3039).
-Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 3709).
-Nuova espr. giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 3709). Di detta mod. é tenuto conto in tutto il presente testo.
-RS 916.401
-
-Protezione degli animali. O
-
-455.1
-
 3 Un cane che presenta un comportamento oltremodo aggressivo o un’ansietà supe-
 
 riore alla norma deve essere escluso dall’allevamento.
@@ -965,25 +973,21 @@ Essi devono soddisfare i requisiti di cui al capoverso 4.
 3 Se la persona che accudisce gli animali in un’azienda d’estivazione non possiede la
 
 formazione di cui al capoverso 1, il gestore dell’azienda d’estivazione è responsabile
-del fatto che il personale addetto all’accudimento degli animali sia sorvegliato da
-una persona in possesso di una formazione di cui al capoverso 1.
-4 Nelle detenzioni di piccole dimensioni, ovvero con al massimo 10 unità di bestia-
-
-me grosso, la persona responsabile della detenzione e dell’accudimento deve possedere un attestato di competenza di cui all’articolo 198 per la detenzione di:34
-a.
-
-34
-
-oltre 3 suini oppure oltre 10 ovini o caprini, senza contare i cuccioli dipendenti dalla madre;
-
-Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 3709).
 
 13
 
 455.1
 
 Protezione della natura e del paesaggio
+
+del fatto che il personale addetto all’accudimento degli animali sia sorvegliato da
+una persona in possesso di una formazione di cui al capoverso 1.
+4 Nelle detenzioni di piccole dimensioni, ovvero con al massimo 10 unità di bestia-
+
+me grosso, la persona responsabile della detenzione e dell’accudimento deve possedere un attestato di competenza di cui all’articolo 198 per la detenzione di:35
+a.
+
+oltre 3 suini oppure oltre 10 ovini o caprini, senza contare i cuccioli dipendenti dalla madre;
 
 b.
 
@@ -1036,6 +1040,17 @@ cui gli animali si riposano o si ritirano e nei nidi, purché gli animali abbian
 ottenuta con la luce naturale del giorno mediante investimenti sostenibili o lavori
 ragionevoli di posa di finestre o di superfici che permettano l’infiltrazione di luce,
 occorre utilizzare altre fonti di luce artificiale.
+35
+
+14
+
+Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 3709).
+
+Protezione degli animali. O
+
+455.1
+
 5 La fase di luce non può essere estesa artificialmente a più di 16 ore al giorno,
 
 eccetto nei primi tre giorni di vita dei pulcini, in cui può essere prolungata fino a
@@ -1044,14 +1059,7 @@ l’allevamento di galline ovaiole può essere abbreviata.
 6 Sono vietati i programmi di illuminazione che prevedono più di una fase di oscuri-
 
 tà nell’arco di 24 ore.
-
-14
-
-Protezione degli animali. O
-
 Art. 34
-
-455.1
 
 Pavimenti
 
@@ -1065,7 +1073,7 @@ Devono essere piani e gli elementi che li compongono devono essere inamovibili.
 Art. 35
 
 Dispositivi per dirigere il comportamento degli animali nella stalla e
-nell’area d’uscita35
+nell’area d’uscita36
 
 1 I dispositivi taglienti, acuminanti o a scarica elettrica per dirigere il comportamento
 
@@ -1074,8 +1082,11 @@ cui sotto.
 2 Per i bovini sono ammesse a titolo provvisorio recinzioni elettriche fisse nella
 
 stabulazione libera per consentire lo svolgimento dei lavori di stalla.
-3 Per i bovini non possono essere installate nuove poste munite di gioghi elettrici.36
+3 Per i bovini non possono essere installate nuove poste munite di gioghi elettrici.37
 4 Per l’impiego di gioghi elettrici vigono le disposizioni seguenti:
+
+36
+37
 
 a.
 
@@ -1106,10 +1117,21 @@ g.
 
 nei giorni che precedono il parto e fino a una settimana dopo lo stesso il giogo elettrico deve essere spostato fino alla posizione superiore.
 
+Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 3709).
+Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 3709).
+
+15
+
+455.1
+
+Protezione della natura e del paesaggio
+
 5 Le aree d’uscita possono essere delimitate da recinti elettrici se sono sufficiente-
 
 mente grandi e concepite in modo da permettere agli animali di tenersi a una
-distanza adeguata dal recinto e di evitarsi.37
+distanza adeguata dal recinto e di evitarsi.38
 Art. 36
 
 Detenzione permanente all’aperto
@@ -1118,22 +1140,6 @@ Detenzione permanente all’aperto
 
 condizioni meteorologiche estreme. Se in tali condizioni non vengono messi in
 stalla, gli animali devono disporre di una protezione adeguata, naturale o artificiale,
-35
-36
-37
-
-Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 3709).
-Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 3709).
-Introdotto dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3709).
-
-15
-
-455.1
-
-Protezione della natura e del paesaggio
-
 che offra un riparo a tutti gli animali nello stesso tempo e li protegga dall’umidità,
 dal vento o da una forte insolazione. Deve inoltre essere disponibile un settore di
 riposo sufficientemente asciutto.
@@ -1174,7 +1180,17 @@ gruppo, sempre che l’azienda conti più di un vitello. Sono eccettuati i vitel
 da soli in capannine con accesso permanente a un parco all’aperto.
 4 I vitelli tenuti da soli devono avere un contatto visivo con i conspecifici.
 
+38
+
+16
+
+Introdotto dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3709).
+
+Protezione degli animali. O
+
 Art. 39
+
+455.1
 
 Settore di riposo
 
@@ -1184,16 +1200,9 @@ avanzata, tori riproduttori, bufali e yak deve essere provvisto di una lettiera 
 2 Per gli altri bovini occorre mettere a disposizione un settore di riposo provvisto di
 
 una lettiera sufficiente e adeguata o di un materiale soffice e plastico.
-
-16
-
-Protezione degli animali. O
-
-455.1
-
 3 I bovini da ingrasso di età superiore a cinque mesi non possono essere tenuti in box
-ad area unica con lettiera profonda.38
 
+ad area unica con lettiera profonda.39
 Art. 40
 
 Stabulazione fissa
@@ -1235,7 +1244,18 @@ Art. 42
 Possibilità di raffrescamento per bufali e yak
 
 In caso di caldo intenso i bufali e gli yak devono avere la possibilità di rinfrescarsi.
+
+39
+
+Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 3709).
+
+17
+
+455.1
 Art. 43
+
+Protezione della natura e del paesaggio
 
 Detenzione di yak
 
@@ -1245,17 +1265,6 @@ Detenzione di yak
 
 misure minime previste per le vacche con un’altezza al garrese di 125 ± 5 cm di cui
 all’allegato 1 tabella 1.
-
-38
-
-Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 3709).
-
-17
-
-455.1
-
-Protezione della natura e del paesaggio
 
 Sezione 3: Suini
 Art. 44
@@ -1304,6 +1313,13 @@ Detenzione
 
 periodo di monta e i verri che hanno raggiunto la maturità sessuale.
 2 I suini non possono essere tenuti legati.
+
+18
+
+Protezione degli animali. O
+
+455.1
+
 3 I verri riproduttori e i suini da ingrasso non possono essere tenuti in gabbie.
 4 Le gabbie per scrofe possono essere utilizzate soltanto durante il periodo di monta
 
@@ -1315,13 +1331,6 @@ Stabulazione in gruppo
 1 I suini tenuti in gruppo possono essere legati nelle poste di foraggiamento o nelle
 
 gabbie soltanto al momento del pasto.
-
-18
-
-Protezione degli animali. O
-
-455.1
-
 2 In caso di alimentazione razionata e utilizzo di sistemi di distribuzione automatica
 
 degli alimenti occorre garantire che durante il foraggiamento i suini non possano
@@ -1362,7 +1371,12 @@ Detenzione
 te e adeguata.
 4 Gli ovini tenuti da soli devono avere un contatto visivo con i conspecifici.
 
+19
+
+455.1
 Art. 53
+
+Protezione della natura e del paesaggio
 
 Foraggiamento
 
@@ -1379,13 +1393,6 @@ Art. 54
 Tosatura
 
 1 Gli ovini da lana devono essere tosati almeno una volta all’anno.
-
-19
-
-455.1
-
-Protezione della natura e del paesaggio
-
 2 Gli animali appena tosati devono essere protetti da condizioni meteorologiche
 
 estreme.
@@ -1423,6 +1430,12 @@ appositi provvedimenti che il fabbisogno di acqua degli animali sia coperto.
 o altro foraggio grezzo adeguato. La paglia non può essere utilizzata come unica
 forma di foraggio grezzo.
 
+20
+
+Protezione degli animali. O
+
+455.1
+
 Sezione 6: Lama e alpaca
 Art. 57
 
@@ -1436,13 +1449,6 @@ visivo con i conspecifici.
 3 I lama e gli alpaca devono disporre di un settore di riposo provvisto di una lettiera
 
 sufficiente e adeguata o isolato sufficientemente dal freddo in altro modo.
-
-20
-
-Protezione degli animali. O
-
-455.1
-
 4 I lama e gli alpaca devono avere quotidianamente accesso per diverse ore a un
 
 parco all’aperto. Quest’ultimo deve essere provvisto di luoghi dove gli animali
@@ -1483,6 +1489,13 @@ determinato per la detenzione individuale di cavalli vecchi.
 5 I cavalli tenuti in gruppo, eccetto quelli giovani, devono potersi evitare o ritirare.
 
 Nelle scuderie non possono esserci vicoli ciechi.
+
+21
+
+455.1
+
+Protezione della natura e del paesaggio
+
 Art. 60
 
 Foraggiamento e cura
@@ -1502,14 +1515,9 @@ Movimento
 1 Ai cavalli occorre concedere ogni giorno sufficiente movimento. Il movimento
 
 comprende l’utilizzazione e l’uscita.
+2 L’area d’uscita deve presentare le dimensioni minime di cui nell’allegato 1 tabel-
 
-21
-
-455.1
-
-Protezione della natura e del paesaggio
-
-2 L’area d’uscita deve presentare le dimensioni minime di cui nell’allegato 1 tabella 7 cifra 3. Se possibile occorre mettere è disposizione le superfici di cui nell’allegato 1 tabella 7 cifra 4.
+la 7 cifra 3. Se possibile occorre mettere è disposizione le superfici di cui nell’allegato 1 tabella 7 cifra 4.
 3 In caso di estreme condizioni meteorologiche o del terreno, in via eccezionale è
 possibile far uscire i cavalli su una superficie coperta.
 4 Alle giumente d’allevamento con puledri, ai cavalli giovani e agli altri cavalli che
@@ -1539,8 +1547,8 @@ durante spettacoli equestri, competizioni sportive o esposizioni.
 
 7 L’uscita deve essere annotata in un apposito registro.
 
-Art. 6239
-Art. 6340
+Art. 6240
+Art. 6341
 
 Divieto dell’uso di filo spinato
 
@@ -1548,6 +1556,18 @@ Divieto dell’uso di filo spinato
 2 L’autorità cantonale può rilasciare un permesso di deroga a tempo determinato per
 
 l’uso di filo spinato se i pascoli sono vasti e dispongono di un’ulteriore delimitazione.
+40
+41
+
+22
+
+Abrogato dal n. I dell’O del 23 ott. 2013, con effetto dal 1° gen. 2014 (RU 2013 3709).
+Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 3709).
+
+Protezione degli animali. O
+
+455.1
 
 Sezione 8: Conigli domestici
 Art. 64
@@ -1561,21 +1581,7 @@ disporre in permanenza di oggetti da rodere.
 2 Gli animali giovani non possono essere tenuti individualmente nelle prime otto
 
 settimane di vita.
-
-39
-40
-
-22
-
-Abrogato dal n. I dell’O del 23 ott. 2013, con effetto dal 1° gen. 2014 (RU 2013 3709).
-Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 3709).
-
-Protezione degli animali. O
-
 Art. 65
-
-455.1
 
 Parchi
 
@@ -1621,8 +1627,14 @@ b.
 
 per il pollame domestico: nidi individuali o collettivi appropriati e protetti,
 provvisti di lettiera o di un rivestimento molle, come prati sintetici o tappeti
-di gomma; per i nidi individuali sono ammessi anche i contenitori di materiale sintetico;
 
+23
+
+455.1
+
+Protezione della natura e del paesaggio
+
+di gomma; per i nidi individuali sono ammessi anche i contenitori di materiale sintetico;
 c.
 
 per gli animali d’allevamento, le ovaiole e il pollame domestico riproduttore
@@ -1639,12 +1651,7 @@ bagnarsi con acqua fresca almeno una volta a settimana.
 
 4 Le attrezzature devono essere facilmente accessibili agli animali.
 
-23
-
-455.1
 Art. 67
-
-Protezione della natura e del paesaggio
 
 Illuminazione
 
@@ -1693,7 +1700,11 @@ Impiego dei cani
 
 a.
 
+24
+
 cani da lavoro;
+
+Protezione degli animali. O
 
 b.
 
@@ -1703,9 +1714,9 @@ c.
 
 cani da laboratorio.
 
-2 Sono considerati cani da lavoro:
+455.1
 
-24
+2 Sono considerati cani da lavoro:
 
 a.
 
@@ -1727,8 +1738,6 @@ e.
 
 cani da protezione del bestiame;
 
-Protezione degli animali. O
-
 f.
 
 cani da conduzione del bestiame;
@@ -1736,8 +1745,6 @@ cani da conduzione del bestiame;
 g.
 
 cani da caccia.
-
-455.1
 
 3 I cani di servizio sono i cani impiegati o destinati ad essere impiegati nell’esercito,
 
@@ -1753,7 +1760,7 @@ del possibile, con altri cani.
 
 visivo, acustico e olfattivo con un altro cane che si trova in un parco limitrofo. Sono
 eccettuati i cani che durante il giorno hanno contatto per almeno cinque ore al di
-fuori del parco con persone o altri cani.41
+fuori del parco con persone o altri cani.42
 3 Nel caso di cani da lavoro, tali contatti devono essere adeguati in funzione dello
 
 scopo di utilizzo degli animali.
@@ -1770,12 +1777,26 @@ Per quanto possibile, devono potersi muovere senza guinzaglio.
 2 Se non possono essere portati fuori, devono avere ogni giorno la possibilità di
 
 muoversi liberamente all’aperto. Il tempo in cui i cani restano nel canile o sono
-legati alla catena mobile non vale come uscita.42
+legati alla catena mobile non vale come uscita.43
 3 I cani tenuti legati devono potersi muovere liberamente per almeno cinque ore al
 
 giorno. Nel resto del tempo devono potersi muovere in un’area di almeno 20 m2
-attorno alla catena mobile. L’impiego del collare a strozzo è vietato.43
+attorno alla catena mobile. L’impiego del collare a strozzo è vietato.44
+
+42
+43
+
+Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 3709).
+Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 3709).
+
+25
+
+455.1
 Art. 72
+
+Protezione della natura e del paesaggio
 
 Ricovero, pavimenti
 
@@ -1788,29 +1809,12 @@ sorveglianza.
 4 In caso di detenzione in box o canili, i parchi devono soddisfare i requisiti di cui
 
 all’allegato 1 tabella 10. L’USAV stabilisce, in deroga all’allegato 1 tabella 10,
-41
-42
-43
-
-Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 3709).
-Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 3709).
-Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 3709).
-
-25
-
-455.1
-
-Protezione della natura e del paesaggio
-
 superfici minime particolari per i box nelle pensioni o nei rifugi per i cani il cui
 soggiorno dura al massimo tre settimane o che durante il giorno sono tenuti in
-gruppo in un grande parco esterno.44
+gruppo in un grande parco esterno.45
 4bis Nei box e nei canili ogni cane deve avere una superficie di riposo sopraelevata e
 la possibilità di ritirarsi. In casi motivati, in particolare se l’animale è malato o
-anziano, si può rinunciare a tale possibilità.45
+anziano, si può rinunciare a tale possibilità.46
 5 I canili o i box adiacenti devono essere muniti di schermi appropriati.
 
 Art. 73
@@ -1835,16 +1839,11 @@ utilizzare:
 2. collari con aculei interni,
 3. altri strumenti ausiliari di conduzione muniti di elementi sporgenti
 verso l’interno;
-c. trattare i cani con eccessivo rigore, ad esempio colpirli con oggetti duri.46
+c. trattare i cani con eccessivo rigore, ad esempio colpirli con oggetti duri.47
 
 3 Per il traino possono essere utilizzati soltanto cani idonei al riguardo. Non sono
 
 idonei, in particolare, gli animali malati, quelli in gestazione avanzata o in lattazione. I cani devono essere bardati adeguatamente.
-Art. 7447
-
-Addestramento per i servizi di difesa
-
-1 L’addestramento come cani per i servizi di difesa è consentito per:
 
 44
 45
@@ -1852,6 +1851,24 @@ Addestramento per i servizi di difesa
 47
 
 26
+
+Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 3709).
+Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 3709).
+Introdotto dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3709).
+Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 3709).
+
+Protezione degli animali. O
+
+Art. 7448
+
+455.1
+
+Addestramento per i servizi di difesa
+
+1 L’addestramento come cani per i servizi di difesa è consentito per:
 
 a.
 
@@ -1865,18 +1882,6 @@ c.
 
 i cani impiegati da imprese di sicurezza private autorizzate secondo il diritto
 cantonale o previsti per un tale impiego.
-
-Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 3709).
-Introdotto dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3709).
-Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 3709).
-Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 3709).
-
-Protezione degli animali. O
-
-455.1
 
 2 La persona responsabile dell’addestramento dei cani per i servizi di difesa deve
 
@@ -1902,7 +1907,7 @@ motivati, bastoni morbidi.
 da organizzazioni riconosciute dall’USAV. L’addestramento deve avvenire sotto la
 supervisione e in presenza di personale ausiliario istruito. Il regolamento per
 l’addestramento e l’esame deve essere approvato dall’USAV.
-Art. 7548
+Art. 7549
 
 Addestramento dei cani da caccia
 
@@ -1930,6 +1935,9 @@ L’animale selvatico deve potersi ritirare in qualsiasi momento in un riparo.
 animali selvatici vivi devono essere autorizzati dall’autorità cantonale.
 4 Una tana artificiale è autorizzata se:
 
+48
+49
+
 a.
 
 i canali orizzontali e il fondo sono scoperchiabili in qualsiasi punto;
@@ -1939,14 +1947,23 @@ b.
 i movimenti della volpe e del cane possono essere sorvegliati grazie ad
 appositi dispositivi; e
 
+Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 3709).
+Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 3709).
+
+27
+
+455.1
+
+Protezione della natura e del paesaggio
+
 c.
 
 il sistema delle serrande è concepito in modo che possa essere escluso un
 contatto diretto tra cane e volpe.
 
 5 Un recinto per la caccia al cinghiale è autorizzato se:
-
-48
 
 a.
 
@@ -1960,15 +1977,6 @@ i cinghiali sono impiegati soltanto in gruppo; e
 c.
 
 i cani da caccia sono addestrati ed esaminati singolarmente.
-
-Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 3709).
-
-27
-
-455.1
-
-Protezione della natura e del paesaggio
 
 6 Qualsiasi manifestazione nella quale i cani da caccia sono addestrati o esaminati
 
@@ -1984,13 +1992,13 @@ Mezzi ausiliari e apparecchi
 forti dolori oppure che lo irritano notevolmente o gli incutono paura.
 2 È vietato l’impiego di dispositivi a scarica elettrica e di dispositivi che emettono
 
-segnali acustici molto sgradevoli per il cane o che agiscono con sostanze chimiche.49
+segnali acustici molto sgradevoli per il cane o che agiscono con sostanze chimiche.50
 3 Su richiesta, l’autorità cantonale può autorizzare le persone che hanno le capacità
 
 richieste a utilizzare eccezionalmente, a scopi terapeutici, dispositivi a scarica elettrica o dispositivi che emettono segnali acustici molto sgradevoli per il cane. Essa
 verifica che la persona abbia le capacità richieste. Dopo aver consultato i Cantoni, il
 Dipartimento federale dell’interno (DFI) stabilisce il contenuto e la forma della
-formazione e dell’esame.50
+formazione e dell’esame.51
 4 Chiunque impiega apparecchi soggetti ad autorizzazione deve documentarlo e
 presentare all’autorità cantonale, al termine di ogni anno civile, un elenco di tutti gli
 impieghi degli apparecchi. Vanno menzionati:
@@ -2007,10 +2015,7 @@ c.
 
 il mandante;
 
-d.51
-
-la segnalazione e l’identificazione del cane;
-
+d.52 la segnalazione e l’identificazione del cane;
 e.
 
 il risultato dell’impiego dell’apparecchio.
@@ -2018,12 +2023,7 @@ il risultato dell’impiego dell’apparecchio.
 5 I mezzi ausiliari che vengono collocati sui denti del cane per evitare che morda
 
 devono rispettare la conformazione anatomica e permettergli una respirazione agevole.
-6 L’impiego di mezzi per impedire agli animali di emettere gridi ed esprimere dolore
 
-è vietato. Sono eccettuati gli apparecchi fissati al collare che, quando il cane abbaia,
-spruzzano esclusivamente acqua o aria compressa.52
-
-49
 50
 51
 52
@@ -2036,13 +2036,16 @@ Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 201
 (RU 2013 3709).
 Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
 (RU 2013 3709).
-Introdotto dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3709).
 
 Protezione degli animali. O
 
-Art. 7753
-
 455.1
+
+6 L’impiego di mezzi per impedire agli animali di emettere gridi ed esprimere dolore
+
+è vietato. Sono eccettuati gli apparecchi fissati al collare che, quando il cane abbaia,
+spruzzano esclusivamente acqua o aria compressa.53
+Art. 7754
 
 Responsabilità dei detentori o degli addestratori di cani
 
@@ -2074,30 +2077,25 @@ Verifica e misure
 1 Una volta ricevuta la notifica, il servizio cantonale competente procede alla verifi-
 
 ca dei fatti. A tal fine può avvalersi di esperti.
-2 ...54
+2 ...55
 3 Se dalla verifica dei fatti emerge un disturbo comportamentale del cane, in partico-
 
 lare un comportamento oltremodo aggressivo, il servizio cantonale competente
-dispone le misure necessarie.55
+dispone le misure necessarie.56
 4 Il servizio cantonale competente inserisce le notifiche e le misure ordinate nel
 
 sistema dʼinformazione per i dati del servizio veterinario pubblico raccolti
-nell’ambito dellʼesecuzione (ASAN) di cui allʼordinanza del 6 giugno 201456 concernente i sistemi dʼinformazione per il servizio veterinario pubblico.57
-
-Sezione 11: Gatti
-Art. 80
-1 I gatti tenuti da soli devono avere un contatto quotidiano con le persone o un
-
-contatto visivo con i conspecifici.
-2 I parchi devono essere conformi ai requisiti di cui all’allegato 1 tabella 11.
+nell’ambito dellʼesecuzione (ASAN) di cui allʼordinanza del 6 giugno 201457 concernente i sistemi dʼinformazione per il servizio veterinario pubblico.58
 
 53
 54
 55
-
 56
-57
 
+57
+58
+
+Introdotto dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3709).
 Nuovo testo giusta il n. II 1 dell’O del 6 nov. 2013, in vigore dal 1° gen. 2014
 (RU 2013 4315).
 Abrogato dal n. I dell’O del 23 ott. 2013, con effetto dal 1° gen. 2014 (RU 2013 3709).
@@ -2114,11 +2112,17 @@ il servizio veterinario pubblico, in vigore dal 1° lug. 2014 (RU 2014 1691).
 
 Protezione della natura e del paesaggio
 
+Sezione 11: Gatti
+Art. 80
+1 I gatti tenuti da soli devono avere un contatto quotidiano con le persone o un
+
+contatto visivo con i conspecifici.
+2 I parchi devono essere conformi ai requisiti di cui all’allegato 1 tabella 11.
 3 I gatti possono essere tenuti da soli in parchi soltanto in via temporanea. I gatti
 
 tenuti da soli devono potersi muovere al di fuori del parco possibilmente ogni
-giorno, ma almeno cinque giorni a settimana.58
-4 ...59
+giorno, ma almeno cinque giorni a settimana.59
+4 ...60
 5 I gatti maschi non possono essere tenuti in parchi nell’intervallo tra un accoppia-
 
 mento e l’altro.
@@ -2169,7 +2173,21 @@ singoli componenti sono già stati approvati.
 
 che soddisfano i requisiti della legislazione svizzera in materia di protezione degli
 animali.
+
+59
+60
+
+30
+
+Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 3709).
+Abrogato dal n. I dell’O del 23 ott. 2013, con effetto dal 1° gen. 2014 (RU 2013 3709).
+
+Protezione degli animali. O
+
 Art. 82
+
+455.1
 
 Procedura di rilascio dell’autorizzazione
 
@@ -2186,19 +2204,6 @@ stabulazione destinati alla verifica.
 4 L’USAV rilascia l’autorizzazione. Può limitarne la durata e vincolarla a condizioni
 
 e oneri.
-58
-59
-
-30
-
-Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 3709).
-Abrogato dal n. I dell’O del 23 ott. 2013, con effetto dal 1° gen. 2014 (RU 2013 3709).
-
-Protezione degli animali. O
-
-455.1
-
 5 L’autorizzazione può prevedere deroghe ai requisiti minimi di cui nell’allegato 1,
 
 purché i sistemi e gli impianti di stabulazione siano conformi a una detenzione
@@ -2214,10 +2219,10 @@ Commissione per gli impianti di stabulazione
 1 Il Consiglio federale nomina una Commissione consultiva. Essa è composta di 15
 
 membri al massimo e consta segnatamente di rappresentanti della Confederazione e
-dei Cantoni, come pure di scienziati e di specialisti in questioni concernenti la protezione e la detenzione degli animali nonché la costruzione di stalle.60
+dei Cantoni, come pure di scienziati e di specialisti in questioni concernenti la protezione e la detenzione degli animali nonché la costruzione di stalle.61
 2 Il Consiglio federale ne designa il presidente. Per il resto la Commissione si costi-
 
-tuisce da sé e redige il suo regolamento interno. L’USAV ne gestisce la segreteria. 61
+tuisce da sé e redige il suo regolamento interno. L’USAV ne gestisce la segreteria. 62
 3 L’USAV
 
 può far capo alla Commissione per tutte le questioni relative
@@ -2236,20 +2241,8 @@ rilasciate nonché delle condizioni e degli oneri ad esse connessi.
 3 L’USAV può pubblicare i risultati di studi scientifici condotti nell’ambito della
 
 procedura di autorizzazione.
-
-Capitolo 4: Animali selvatici
-Sezione 1: Disposizioni generali
-Art. 85
-
-Requisiti per le persone che detengono o accudiscono
-animali selvatici
-
-1 Nelle detenzioni di animali selvatici soggette ad autorizzazione gli animali devono
-
-essere accuditi sotto la responsabilità di un guardiano di animali.
-
-60
 61
+62
 
 Nuovo testo giusta il n. I 6.4 dell’O del 9 nov. 2011 (verifica delle commissioni
 extraparlamentari), in vigore dal 1° gen. 2012 (RU 2011 5227).
@@ -2262,6 +2255,16 @@ extraparlamentari), in vigore dal 1° gen. 2012 (RU 2011 5227).
 
 Protezione della natura e del paesaggio
 
+Capitolo 4: Animali selvatici
+Sezione 1: Disposizioni generali
+Art. 85
+
+Requisiti per le persone che detengono o accudiscono
+animali selvatici
+
+1 Nelle detenzioni di animali selvatici soggette ad autorizzazione gli animali devono
+
+essere accuditi sotto la responsabilità di un guardiano di animali.
 2 Nelle detenzioni di animali selvatici in cui esiste solo un gruppo di animali con
 
 esigenze di detenzione simili è sufficiente che la persona responsabile dell’accudimento abbia conseguito una formazione di cui all’articolo 197.
@@ -2322,6 +2325,12 @@ rispettando le istruzioni del veterinario.
 2 L’impiego di sostanze narcotiche senza l’indicazione del veterinario è consentito,
 
 fatte salve le disposizioni legislative sugli agenti terapeutici, su pesci non destinati al
+32
+
+Protezione degli animali. O
+
+455.1
+
 consumo immediato per ottenere prodotti della riproduzione, per la marchiatura o
 altra identificazione nonché per lo stordimento e l’uccisione di pesci da acquario. I
 pesci devono rimanere in osservazione fino alla cessazione degli effetti di tali
@@ -2331,11 +2340,6 @@ sostanze.
 immessi in un nuovo parco, la delimitazione di quest’ultimo deve essere ben riconoscibile dall’animale. A un gruppo esistente possono essere aggregati altri animali
 soltanto se sono stati previamente abituati al nuovo ambiente e in seguito tenuti in
 osservazione.
-32
-
-Protezione degli animali. O
-
-455.1
 
 Sezione 2: Detenzione privata e professionale di animali selvatici
 Art. 89
@@ -2343,7 +2347,7 @@ Art. 89
 Detenzione privata di animali selvatici
 
 La detenzione da parte di privati degli animali selvatici seguenti è soggetta ad autorizzazione:
-a.62 mammiferi, eccettuati i piccoli roditori e gli insettivori indigeni;
+a.63 mammiferi, eccettuati i piccoli roditori e gli insettivori indigeni;
 b.
 
 tutti i marsupiali;
@@ -2364,7 +2368,7 @@ e.
 pesci che, in libertà, raggiungono una lunghezza superiore a 1 metro, eccettuate le specie indigene menzionate nella legislazione sulla pesca; squali e
 razze;
 
-f.63 tartarughe marine (Cheloniidae, Dermochelyidae), testuggini giganti delle
+f.64 tartarughe marine (Cheloniidae, Dermochelyidae), testuggini giganti delle
 Galapagos e delle Seychelles (Dipsochelys spp., Chelonoidis nigra ssp.),
 testuggini dagli speroni (Geochelone [Centrochelys] sulcata), tartarughe
 alligatore (Chelydridae), tartarughe collo di serpente (Chelidae), tartarughe
@@ -2374,30 +2378,15 @@ oltre un metro, iguane delle Fiji, iguane terrestri delle Galapagos (Conolophus)
 adulta raggiungono una lunghezza totale di oltre un metro, Varanus mitchelli, Varanus semiremex; elodermi (Heloderma); tutti i camaleonti; idrosauri
 (Hidrosaurus), draghi volanti (Draco); serpenti giganti che in età adulta raggiungono una lunghezza totale di oltre tre metri, eccettuato il Boa constrictor; serpenti marini (Hydrophiinae);
 g.
-
-rana golia, salamandre giganti;
-
-h.64
-
-serpenti dotati di un apparato velenifero e in grado di usare il veleno (serpenti velenosi), eccettuati i serpenti velenosi non pericolosi definiti dall’USAV
-in un’ordinanza.
-
-Art. 90
-
-Detenzione professionale di animali selvatici
-
-1 Le detenzioni professionali di animali selvatici sottostanno all’obbligo di autoriz-
-
-zazione.
-62
 63
 64
 
+rana golia, salamandre giganti;
+
 Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
 (RU 2013 3709).
 Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
 (RU 2013 3709).
-Introdotta dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3709).
 
 33
 
@@ -2405,6 +2394,15 @@ Introdotta dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2
 
 Protezione della natura e del paesaggio
 
+h.65 serpenti dotati di un apparato velenifero e in grado di usare il veleno (serpenti velenosi), eccettuati i serpenti velenosi non pericolosi definiti dall’USAV
+in un’ordinanza.
+Art. 90
+
+Detenzione professionale di animali selvatici
+
+1 Le detenzioni professionali di animali selvatici sottostanno all’obbligo di autoriz-
+
+zazione.
 2 Per detenzioni professionali di animali selvatici si intendono:
 
 a.
@@ -2439,13 +2437,19 @@ gli acquari privati utilizzati per scopi ornamentali, anche se gestiti in connes
 c.
 
 le detenzioni di quaglie della specie Coturnix japonica, se sono tenuti al
-massimo 50 animali adulti.65
+massimo 50 animali adulti.66
 
 Art. 91
 
 Ricorso a specialisti
 
 Nelle detenzioni professionali di animali selvatici accessibili al pubblico:
+
+65
+66
+
+34
+
 a.
 
 un veterinario specializzato in malattie degli animali selvatici sorveglia regolarmente gli animali e prende provvedimenti profilattici;
@@ -2456,7 +2460,15 @@ uno specialista con conoscenza della biologia dei giardini zoologici consiglia
 la direzione dell’azienda in merito alla detenzione degli animali, alla loro
 cura, alla pianificazione degli effettivi nonché alla costruzione e alla concezione dei parchi prima dell’acquisto di nuove specie animali.
 
-Art. 9266
+Introdotta dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3709).
+Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 3709).
+
+Protezione degli animali. O
+
+Art. 9267
+
+455.1
 
 Autorizzazione con perizia
 
@@ -2464,12 +2476,6 @@ Autorizzazione con perizia
 
 soltanto se la perizia di uno specialista indipendente e riconosciuto comprova che i
 parchi e le attrezzature previste consentono una detenzione adeguata degli animali:
-
-65
-66
-
-34
-
 a.
 
 tutti i cetacei (Cetacea), sireni, lontre, otarie, foche e trichechi;
@@ -2483,18 +2489,10 @@ c.
 speoto, crisocione, licaone, protele, ienidi; tutti gli orsi, eccettuati i procioni,
 cercoletti, bassarischi e i nasua; lontra gigante, taira, ghiottone e moffetta;
 felini di grossa taglia quali pantera nebulosa, giaguaro, leopardo, irbis,
-puma, leone, tigre, ghepardo; oritteropo; tutti gli elefanti; tutti gli equidi selNuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 3709).
-Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 3709).
-
-Protezione degli animali. O
-
-455.1
-
-vatici; tapiri; tutti i rinoceronti, tutti i cinghiali, eccettuata la specie Sus scrofa; ippopotamo pigmeo, ippopotamo; tragulidi; okapi, giraffe; tutti i bovidi,
+puma, leone, tigre, ghepardo; oritteropo; tutti gli elefanti; tutti gli equidi selvatici; tapiri; tutti i rinoceronti, tutti i cinghiali, eccettuata la specie Sus scrofa; ippopotamo pigmeo, ippopotamo; tragulidi; okapi, giraffe; tutti i bovidi,
 eccettuati i camosci (Rupicapra rupicapra), lo stambecco delle Alpi (Capra
 ibex), il muflone, l’ammotrago, gli altri ovini e caprini selvatici;
+
 d.
 
 tutti i marsupiali, eccettuati i canguri di piccola taglia, ratti canguri, uallabie
@@ -2532,14 +2530,25 @@ rana golia; salamandre giganti.
 
 specialista. Per l’autorizzazione di parchi di cui all’articolo 95 capoverso 2 non è
 necessaria la perizia.
+
+67
+
+Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 3709).
+
+35
+
+455.1
 Art. 93
+
+Protezione della natura e del paesaggio
 
 Registro di controllo dell’effettivo degli animali
 
 1 Le detenzioni di animali selvatici, nonché le detenzioni e gli allevamenti di animali
 
 da preda devono tenere un registro di controllo dell’effettivo degli animali se sono
-soggette ad autorizzazione.67
+soggette ad autorizzazione.68
 2 Tranne nel caso delle aziende di piscicoltura, il registro di controllo dell’effettivo
 
 degli animali contiene, a seconda della specie, dati riguardanti:
@@ -2547,30 +2556,11 @@ a.
 
 l’aumento dell’effettivo (data; nascita o provenienza; numero);
 
-b.68
-
-la diminuzione dell’effettivo (data; nome e indirizzo dell’acquirente o
+b.69 la diminuzione dell’effettivo (data; nome e indirizzo dell’acquirente o
 decesso; causa del decesso, se conosciuta; modalità di uccisione; numero).
-
 3 Il registro di controllo dell’effettivo degli animali per le aziende di piscicoltura
 
-deve essere tenuto secondo l’articolo 276 capoversi 2 e 3 OFE69.
-
-67
-68
-69
-
-Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 3709).
-Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 3709).
-RS 916.401
-
-35
-
-455.1
-
-Protezione della natura e del paesaggio
+deve essere tenuto secondo l’articolo 276 capoversi 2 e 3 OFE70.
 
 Sezione 3: Autorizzazioni
 Art. 94
@@ -2600,15 +2590,35 @@ a.
 i locali, i parchi e gli impianti rispondono alle esigenze della specie e del
 numero degli animali, sono conformi allo scopo dell’azienda e non consentono la fuga degli animali;
 
-b.70 nelle aziende di cui all’articolo 90 capoverso 2 lettera b, il numero di animali
+b.71 nelle aziende di cui all’articolo 90 capoverso 2 lettera b, il numero di animali
 per unità di superficie è adeguato all’offerta di alimenti e all’utilizzo del
 suolo;
+
+68
+69
+70
+71
+
+36
+
+Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 3709).
+Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 3709).
+RS 916.401
+Nuovo testo giusta il n. I dell’O del 14 gen. 2009, in vigore dal 1° mar. 2009
+(RU 2009 565).
+
+Protezione degli animali. O
+
 c.
+
+455.1
 
 se necessario, gli animali sono protetti, grazie a provvedimenti edili o di
 altra natura, da condizioni meteorologiche avverse, da disturbi dovuti ai visitatori, dal rumore eccessivo e dai gas di scarico;
 
-d.71 il personale soddisfa i requisiti di cui all’articolo 85;
+d.72 il personale soddisfa i requisiti di cui all’articolo 85;
 e.
 
 la sorveglianza veterinaria regolare può essere comprovata; sono eccettuate
@@ -2624,24 +2634,10 @@ l’esposizione, gli animali possono essere collocati in un altro luogo adeguato
 
 a.
 
-70
-71
-
-36
-
 i parchi in cui si trovano animali che con frequenza e regolarità sono addestrati nel maneggio, allenati o presentati in pubblico, nel caso in cui le
 dimensioni limitate di alcuni luoghi non consentano di soddisfare tali requisiti;
 
-Nuovo testo giusta il n. I dell’O del 14 gen. 2009, in vigore dal 1° mar. 2009
-(RU 2009 565).
-Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 3709).
-
-Protezione degli animali. O
-
 b.
-
-455.1
 
 i parchi in cui gli animali sono tenuti solo per un breve periodo.
 
@@ -2662,7 +2658,7 @@ dieci anni per le detenzioni professionali.
 2 L’autorizzazione può essere vincolata a condizioni e oneri.
 
 Sezione 4: Pesci e decapodi
-Art. 9772
+Art. 9773
 
 Requisiti per le persone che si occupano di pesci e decapodi
 
@@ -2674,9 +2670,25 @@ cui all’articolo 196.
 polamento o decapodi deve aver conseguito una formazione di cui all’articolo 197.
 3 Chiunque cattura, marchia, detiene, alleva o uccide a titolo non professionale pesci
 
-commestibili, pesci da ripopolamento o decapodi deve fornire un attestato di competenza secondo l’articolo 5a dell’ordinanza del 24 novembre 199373 concernente la
+commestibili, pesci da ripopolamento o decapodi deve fornire un attestato di competenza secondo l’articolo 5a dell’ordinanza del 24 novembre 199374 concernente la
 legge federale sulla pesca o secondo l’articolo 198 della presente ordinanza. È
 consentito catturare e uccidere pesci senza tale attestato soltanto se, per la pesca
+72
+73
+74
+
+Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 3709).
+Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 3709).
+RS 923.01
+
+37
+
+455.1
+
+Protezione della natura e del paesaggio
+
 nelle acque pubbliche nel Cantone in questione, non è richiesta alcuna licenza o è
 richiesta soltanto una licenza di durata non superiore a un mese.
 Art. 98
@@ -2694,19 +2706,6 @@ mento professionale, la qualità dell’acqua deve soddisfare i requisiti minimi
 
 l’acqua affinché la sua qualità corrisponda a quella delle acque di provenienza.
 4 I pesci non possono essere esposti a scosse eccessive per un lungo periodo.
-
-72
-73
-
-Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 3709).
-RS 923.01
-
-37
-
-455.1
-
-Protezione della natura e del paesaggio
 
 Art. 99
 
@@ -2733,7 +2732,7 @@ sofferenza evitabile. I metodi e gli strumenti di cattura non devono causare inu
 lesioni agli animali.
 2 I pesci destinati al consumo devono essere uccisi immediatamente. Gli articoli 3 e
 
-5b dell’ordinanza del 24 novembre 199374 concernente la legge federale sulla pesca
+5b dell’ordinanza del 24 novembre 199375 concernente la legge federale sulla pesca
 disciplinano le deroghe.
 3 Chiunque gestisce impianti in cui sono immessi pesci che hanno raggiunto la
 
@@ -2745,19 +2744,23 @@ animali.
 acque ferme all’unico scopo di essere ricatturati possono essere pescati soltanto
 dopo un termine di attesa di almeno un giorno.
 
+75
+
+38
+
+RS 923.01
+
+Protezione degli animali. O
+
+455.1
+
 Capitolo 5: Trattamento professionale degli animali
-Sezione 1:75 Accudimento, cura, allevamento e detenzione degli animali
+Sezione 1:76 Accudimento, cura, allevamento e detenzione degli animali
 Art. 101
 
 Obbligo di autorizzazione
 
 Necessita di un’autorizzazione cantonale chiunque:
-
-74
-75
-
-38
-
 a.
 
 gestisce una pensione o un rifugio per animali con più di cinque posti;
@@ -2772,23 +2775,10 @@ cede a terzi più del seguente numero di animali all’anno:
 1. venti cani o tre figliate di cuccioli di cani,
 2. venti gatti o cinque figliate di cuccioli di gatti,
 3. 100 conigli, conigli nani o porcellini d’India,
-RS 923.01
-Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 3709).
-
-Protezione degli animali. O
-
-4.
-5.
-6.
-7.
-
-455.1
-
-300 topi, ratti, criceti o gerbilli,
-1000 pesci ornamentali,
-100 rettili,
-i discendenti di oltre venticinque coppie di uccelli di dimensioni pari al
+4. 300 topi, ratti, criceti o gerbilli,
+5. 1000 pesci ornamentali,
+6. 100 rettili,
+7. i discendenti di oltre venticinque coppie di uccelli di dimensioni pari al
 massimo a quelle di un pappagallo calopsitta, di oltre dieci coppie di
 uccelli di dimensioni maggiori di quelle dei pappagalli calopsitta
 oppure di oltre cinque coppie di ara o di cacatua;
@@ -2828,6 +2818,17 @@ all’articolo 209 capoverso 4 e capoverso 5.
 2 La durata massima dell’autorizzazione è di dieci anni.
 3 L’autorizzazione può essere vincolata a condizioni e oneri per quanto riguarda:
 
+76
+
+Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 3709).
+
+39
+
+455.1
+
+Protezione della natura e del paesaggio
+
 a.
 
 il numero degli animali e il volume dell’attività;
@@ -2859,13 +2860,6 @@ l’allevamento e la detenzione degli animali
 
 nale degli animali e negli allevamenti o nelle detenzioni professionali di animali da
 compagnia e di cani da lavoro gli animali devono essere accuditi sotto la responsabilità di un guardiano di animali.
-
-39
-
-455.1
-
-Protezione della natura e del paesaggio
-
 2 Nei seguenti casi è sufficiente che la persona responsabile dell’accudimento abbia
 
 conseguito una formazione di cui all’articolo 197:
@@ -2899,13 +2893,19 @@ animali selvatici professionali deve soddisfare i requisiti di cui all’articol
 dei cavalli deve aver conseguito una formazione di cui all’articolo 192 capoverso 1
 lettera a o b.
 
+40
+
+Protezione degli animali. O
+
+455.1
+
 Sezione 2: Commerico e pubblicità con animali
 Art. 103
 
 Requisiti per il personale che accudisce animali
 nel settore commerciale e pubblicitario
 
-Per il commercio o la pubblicità con animali, la persona responsabile dell’accudimento deve:76
+Per il commercio o la pubblicità con animali, la persona responsabile dell’accudimento deve:77
 a.
 
 nelle aziende che esercitano il commercio di animali a titolo professionale:
@@ -2915,38 +2915,20 @@ b.
 
 nel commercio di articoli zoologici: essere un guardiano di animali o aver
 conseguito l’attestato federale di capacità secondo l’articolo 38 della legge
-federale del 13 dicembre 200277 sulla formazione professionale (LFPr) in
+federale del 13 dicembre 200278 sulla formazione professionale (LFPr) in
 impiegato del commercio al dettaglio con indirizzo Commercio specializzato
 di animali, integrato da un perfezionamento specialistico riconosciuto
 dall’USAV;
 
-c.78 nelle aziende che esercitano il commercio di bestiame secondo l’articolo 20
-capoverso 2 della legge del 1° luglio 196679 sulle epizoozie (LFE): essere
+c.79 nelle aziende che esercitano il commercio di bestiame secondo l’articolo 20
+capoverso 2 della legge del 1° luglio 196680 sulle epizoozie (LFE): essere
 titolare della patente di commerciante del bestiame;
-76
-77
-78
-79
-
-40
-
-Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 3709).
-RS 412.10
-Nuovo testo giusta il n. I dell’O del 14 gen. 2009, in vigore dal 1° mar. 2009
-(RU 2009 565).
-RS 916.40
-
-Protezione degli animali. O
-
 d.
-
-455.1
 
 per le manifestazioni di durata limitata e per la pubblicità: essere titolare di
 un attestato di competenza;
 
-e.80 nelle aziende che commerciano esclusivamente pesci commestibili, pesci da
+e.81 nelle aziende che commerciano esclusivamente pesci commestibili, pesci da
 esca, pesci da ripopolamento o decapodi: aver conseguito una formazione di
 cui all’articolo 197.
 Art. 104
@@ -2958,12 +2940,38 @@ Obbligo di autorizzazione
 essere presentate all’autorità cantonale sul modello di formulario dell’USAV.
 2 Per il commercio di bestiame, la patente di commerciante di bestiame vale come
 
-autorizzazione (art. 34 OFE81).82
+autorizzazione (art. 34 OFE82).83
 3 Per le borse di settore, i mercatini e le esposizioni in cui si commercia con gli
 
 animali è necessaria un’autorizzazione secondo l’articolo 13 LPAn. Essa deve essere
 richiesta dall’organizzatore.
 4 L’autorità cantonale decide se è necessario presentare ulteriore documentazione.
+
+77
+78
+79
+80
+81
+82
+83
+
+Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 3709).
+RS 412.10
+Nuovo testo giusta il n. I dell’O del 14 gen. 2009, in vigore dal 1° mar. 2009
+(RU 2009 565).
+RS 916.40
+Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 3709).
+RS 916.401
+Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 3709).
+
+41
+
+455.1
+
+Protezione della natura e del paesaggio
 
 Art. 105
 
@@ -2986,7 +2994,7 @@ c.
 la persona responsabile del commercio ha il domicilio o la sede sociale in
 Svizzera;
 
-d.83 nel caso della pubblicità, è garantito che non provoca dolori o lesioni agli
+d.84 nel caso della pubblicità, è garantito che non provoca dolori o lesioni agli
 animali e non è lesiva in altro modo della loro dignità e che le condizioni di
 trasporto sono rispettate.
 2 Le persone responsabili dell’accudimento degli animali devono aver conseguito
@@ -3001,26 +3009,6 @@ Autorizzazione
 è rilasciata alla persona responsabile del commercio o della
 
 pubblicità.
-
-80
-81
-82
-83
-
-Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 3709).
-RS 916.401
-Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 3709).
-Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 3709).
-
-41
-
-455.1
-
-Protezione della natura e del paesaggio
-
 2 Essa è rilasciata per la durata prevista dell’attività, tuttavia al massimo per dieci
 anni.
 3 L’autorizzazione può essere vincolata a condizioni e oneri per quanto riguarda:
@@ -3062,7 +3050,19 @@ i requisiti per il personale addetto alla cura degli animali.
 la persona responsabile deve tenere un elenco nel quale figurino l’indirizzo, le specie
 animali e il numero di animali di ogni espositore. L’elenco deve essere esibito, su
 richiesta, all’autorità.
+
+84
+
+42
+
+Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 3709).
+
+Protezione degli animali. O
+
 Art. 107
+
+455.1
 
 Notifica di mutamenti importanti
 
@@ -3077,31 +3077,19 @@ I commerci zoologici devono tenere un registro di controllo per le tutte le spec
 animali selvatici di cui agli articoli 89 e 92 capoverso 2 nonché per conigli, cani e
 gatti domestici; a seconda delle specie deve contenere dati relativi all’aumento e alla
 diminuzione dell’effettivo. È necessario indicare la data, il numero, la causa dell’aumento dell’effettivo, la provenienza e la causa della diminuzione dell’effettivo.
-Art. 10984
+Art. 10985
 
 Autorizzazione di detenzione per il cessionario
 
 Gli animali per la cui detenzione è necessaria un’autorizzazione possono essere
 ceduti ad altre persone solo se queste sono titolari di un’autorizzazione corrispondente.
-
-84
-
-42
-
-Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 3709).
-
-Protezione degli animali. O
-
 Art. 110
-
-455.1
 
 Limite d’età per il cessionario
 
 Gli animali non possono essere venduti a persone di età inferiore a 16 anni senza
 l’esplicito consenso dei detentori dell’autorità parentale.
-Art. 11185
+Art. 11186
 
 Obbligo d’informazione
 
@@ -3118,6 +3106,20 @@ Art. 112
 Campo d’applicazione
 
 Le disposizioni del presente capitolo si applicano:
+85
+86
+
+Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 3709).
+Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 3709).
+
+43
+
+455.1
+
+Protezione della natura e del paesaggio
+
 a.
 
 ai vertebrati;
@@ -3144,17 +3146,6 @@ presente ordinanza in materia di detenzione di animali, trattamento, allevamento
 requisiti di spazio, trasporto, provenienza e marchiatura qualora esse siano necessarie per il raggiungimento dell’obiettivo sperimentale e siano state autorizzate. Esse
 devono essere motivate in ogni singolo caso e la loro durata dev’essere limitata il
 più possibile.
-
-85
-
-Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 3709).
-
-43
-
-455.1
-
-Protezione della natura e del paesaggio
 
 Sezione 2:
 Detenzione, allevamento e commercio di animali da laboratorio
@@ -3201,17 +3192,20 @@ eccettuati:
 
 a.
 
+44
+
 le persone con una formazione di responsabile d’esperimento;
 
-b.86
+Protezione degli animali. O
 
-nei centri di detenzione di animali da laboratorio senza linee o ceppi con
+455.1
+
+b.87 nei centri di detenzione di animali da laboratorio senza linee o ceppi con
 mutazioni patologiche e senza altri animali che necessitano di un accudimento e di una cura particolari: i guardiani di animali e le persone che dimostrano di possedere le conoscenze e le capacità richieste per accudire gli
 animali in modo adeguato.
-
 2 L’autorità cantonale ordina una formazione supplementare se le dimensioni del
 
-centro di detenzione, la specie animale, il modello animale o altre ragioni presuppongono conoscenze e capacità particolari.87
+centro di detenzione, la specie animale, il modello animale o altre ragioni presuppongono conoscenze e capacità particolari.88
 Art. 116
 
 Requisiti per il personale che accudisce gli animali da laboratorio
@@ -3219,26 +3213,11 @@ Requisiti per il personale che accudisce gli animali da laboratorio
 1 Nei centri di detenzione di animali da laboratorio la persona che accudisce gli
 
 animali deve essere un guardiano di animali.
-
-86
-87
-
-44
-
-Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 3709).
-Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 3709).
-
-Protezione degli animali. O
-
-455.1
-
 2 Il numero dei guardiani di animali deve consentire di regolamentare le supplenze,
 
 in particolare per la sorveglianza di animali geneticamente modificati secondo
-l’articolo 3 lettera d dell’ordinanza del 9 maggio 201288 sull’impiego confinato, di
-animali con mutazioni patologiche e per i lavori di documentazione prescritti.89
+l’articolo 3 lettera d dell’ordinanza del 9 maggio 201289 sull’impiego confinato, di
+animali con mutazioni patologiche e per i lavori di documentazione prescritti.90
 Art. 117
 
 Requisiti per i locali e i parchi
@@ -3259,14 +3238,36 @@ essere adeguabili alle esigenze degli animali.
 
 sentire di verificare lo stato generale di tutti gli animali senza arrecare loro notevole
 disturbo. Per le specie animali non elencate nell’allegato 3 sono applicabili i requisiti
-minimi di cui agli allegati 1 e 2.90
+minimi di cui agli allegati 1 e 2.91
 4 I centri di detenzione di animali da laboratorio devono avere o poter utilizzare
 
 sufficienti locali e impianti affinché:
 a.
 
+87
+88
+89
+90
+91
+
 gli animali malati e gli animali con uno stato igienico incerto possano essere
 isolati;
+
+Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 3709).
+Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 3709).
+RS 814.912
+Nuovo testo giusta il n. 2 dell’all. 5 all’O del 9 mag. 2012 sull’impiego confinato, in
+vigore dal 1° giu. 2012 (RU 2012 2777).
+Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 3709).
+
+45
+
+455.1
+
+Protezione della natura e del paesaggio
 
 b.
 
@@ -3291,22 +3292,6 @@ zione solo se appartengono a una specie difficile da allevare in numero sufficie
 4 I primati possono essere utilizzati nella sperimentazione animale solo se prove-
 
 nienti da un allevamento.
-88
-89
-90
-
-RS 814.912
-Nuovo testo giusta il n. 2 dell’all. 5 all’O del 9 mag. 2012 sull’impiego confinato, in
-vigore dal 1° giu. 2012 (RU 2012 2777).
-Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 3709).
-
-45
-
-455.1
-
-Protezione della natura e del paesaggio
-
 Art. 119
 
 Trattamento degli animali da laboratorio
@@ -3344,13 +3329,18 @@ Sorveglianza della salute
 Nei centri di detenzione di animali da laboratorio si devono sorvegliare la salute, il
 benessere e lo stato igienico degli animali.
 Art. 122
+1 Chiunque
 
 Autorizzazione per i centri di detenzione
 
-1 Chiunque
-
 detiene, alleva o commercia animali da laboratorio necessita di
 un’autorizzazione cantonale.
+
+46
+
+Protezione degli animali. O
+
+455.1
 
 2 La domanda deve essere presentata mediante il sistema d’informazione elettronico
 
@@ -3377,18 +3367,12 @@ d.
 la tenuta di un adeguato registro di controllo dell’effettivo degli animali;
 
 4 L’autorizzazione è rilasciata nominalmente al direttore del centro di detenzione di
-
 animali da laboratorio. La sua validità è limitata a dieci anni al massimo.
 5 L’autorizzazione può essere vincolata a condizioni e oneri riguardanti:
 
 a.
-46
 
 le specie, il numero degli animali e il volume del commercio;
-
-Protezione degli animali. O
-
-455.1
 
 b.
 
@@ -3418,13 +3402,27 @@ domestici, di animali selvatici e di animali da compagnia in cui sono tenuti sal
 Sezione 3:
 Detenzione, allevamento e commercio di animali geneticamente
 modificati e di animali con mutazioni patologiche
-Art. 12391
+Art. 12392
 
 Attestazione della modificazione genetica
 
 I discendenti di linee o ceppi con animali geneticamente modificati secondo
-l’articolo 3 lettera d dell’ordinanza del 9 maggio 201292 sull’impiego confinato sono
+l’articolo 3 lettera d dell’ordinanza del 9 maggio 201293 sull’impiego confinato sono
 considerati animali geneticamente modificati, salvo se è dimostrato che non presentano la modificazione genetica del genitore.
+
+92
+93
+
+Nuovo testo giusta il n. 2 dell’all. 5 all’O del 9 mag. 2012 sull’impiego confinato, in
+vigore dal 1° giu. 2012 (RU 2012 2777).
+RS 814.912
+
+47
+
+455.1
+
+Protezione della natura e del paesaggio
+
 Art. 124
 
 Rilevamento dell’aggravio
@@ -3444,19 +3442,6 @@ mutazioni patologiche deve essere consegnato un riassunto della documentazione
 concernente il rilevamento dell’aggravio.
 4 Qualora nell’acquisto di animali geneticamente modificati o di animali con mutazioni patologiche si riscontrino lacune nel rilevamento dell’aggravio, esse vanno
 colmate immediatamente.
-
-91
-92
-
-Nuovo testo giusta il n. 2 dell’all. 5 all’O del 9 mag. 2012 sull’impiego confinato, in
-vigore dal 1° giu. 2012 (RU 2012 2777).
-RS 814.912
-
-47
-
-455.1
-
-Protezione della natura e del paesaggio
 
 Art. 125
 
@@ -3481,6 +3466,8 @@ ad animali con mutazioni patologiche, il fatto deve essere notificato all’auto
 cantonale.
 2 La notifica deve riportare informazioni sugli aspetti seguenti:
 
+48
+
 a.
 
 caratterizzazione della linea o del ceppo;
@@ -3498,7 +3485,11 @@ d.
 utilità della linea o del ceppo per fini di ricerca, terapeutici o diagnostici
 sull’uomo o sull’animale.
 
+Protezione degli animali. O
+
 Art. 127
+
+455.1
 
 Decisione sull’ammissibilità di linee e ceppi con mutazioni
 patologiche
@@ -3518,12 +3509,6 @@ animali da laboratorio e può essere vincolata a condizioni e oneri.
 4 Le condizioni e gli oneri disposti devono essere integrati nella documentazione
 
 relativa all’aggravio.
-
-48
-
-Protezione degli animali. O
-
-455.1
 
 Sezione 4: Esecuzione di esperimenti
 Art. 128
@@ -3569,6 +3554,13 @@ sugli animali.
 
 dev’essere garantita la sua supplenza. Se vengono designati più responsabili, la loro
 sfera di competenze deve essere definita in modo inequivocabile.
+
+49
+
+455.1
+
+Protezione della natura e del paesaggio
+
 Art. 130
 
 Competenze del capounità
@@ -3600,12 +3592,6 @@ a.
 
 si assume la responsabilità, dal punto di vista scientifico e della protezione
 degli animali, per la pianificazione e una corretta esecuzione dell’esperimento;
-
-49
-
-455.1
-
-Protezione della natura e del paesaggio
 
 b.
 
@@ -3645,10 +3631,16 @@ ad essa demandati nell’ambito dell’esperimento.
 
 a.
 
+50
+
 si assume la responsabilità del benessere degli animali durante l’esecuzione
 di detti interventi e misure;
 
+Protezione degli animali. O
+
 b.
+
+455.1
 
 conosce il contenuto dell’autorizzazione per eseguire esperimenti sugli animali.
 
@@ -3668,14 +3660,7 @@ specifiche.
 numero delle persone che eseguono esperimenti è dettato dal numero e
 dall’onere degli interventi e delle misure necessarie e deve consentire di regolamentare le supplenze, in particolare per la sorveglianza di animali in esperimento e per i
 lavori di documentazione prescritti.
-
-50
-
-Protezione degli animali. O
-
 Art. 135
-
-455.1
 
 Esecuzione degli esperimenti
 
@@ -3712,12 +3697,19 @@ sono soddisfatti.
 8 Se un esperimento ha causato a un animale dolori, sofferenze, lesioni o ansietà di
 
 grado elevato oppure di grado medio ma per una durata media o lunga, occorre
+
+51
+
+455.1
+
+Protezione della natura e del paesaggio
+
 assicurare mediante misure adeguate che lo stesso animale non venga più utilizzato
 per tali esperimenti.
 9 Nei locali di detenzione non possono essere uccisi animali e non possono essere
 eseguiti interventi o misure che provochino dolori, sofferenze, lesioni o ansietà.
 L’USAV può stabilire deroghe per le misure o gli interventi che non compromettono
-il benessere degli animali che si trovano nello stesso locale, in particolare la marchiatura, le somministrazioni e i prelievi di campioni.93
+il benessere degli animali che si trovano nello stesso locale, in particolare la marchiatura, le somministrazioni e i prelievi di campioni.94
 
 Art. 136
 
@@ -3728,18 +3720,7 @@ Esperimenti che compromettono il benessere degli animali
 sensi del l’articolo 17 LPAn gli esperimenti nel cui ambito:
 a.
 
-93
-
 è compromesso il benessere degli animali;
-
-Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 3709).
-
-51
-
-455.1
-
-Protezione della natura e del paesaggio
 
 b.
 
@@ -3797,8 +3778,18 @@ che compromettono il benessere degli animali
 
 a.
 
+94
+
+52
+
 è connesso con il mantenimento o la protezione della vita e con la salute
 dell’uomo e dell’animale;
+Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 3709).
+
+Protezione degli animali. O
+
+455.1
 
 b.
 
@@ -3821,13 +3812,7 @@ neo per conseguire l’obiettivo dell’esperimento.
 modo tale che:
 a.
 
-52
-
 venga impiegato il minor numero possibile di animali e si persegua la riduzione al minimo della loro sofferenza;
-
-Protezione degli animali. O
-
-455.1
 
 b.
 
@@ -3868,7 +3853,20 @@ a scopi militari.
 
 2 La produzione di animali geneticamente modificati è ammessa soltanto per gli
 
-scopi di cui all’articolo 9 della legge del 21 marzo 200394 sull’ingegneria genetica.95
+scopi di cui all’articolo 9 della legge del 21 marzo 200395 sull’ingegneria genetica.96
+
+95
+96
+
+RS 814.91
+Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 3709).
+
+53
+
+455.1
+
+Protezione della natura e del paesaggio
 
 Sezione 5: Autorizzazione di esperimenti sugli animali
 Art. 139
@@ -3884,9 +3882,6 @@ di formulario dell’USAV.
 
 1bis Per ogni esperimento sugli animali la domanda deve contenere:
 
-94
-95
-
 a.
 
 il titolo e l’oggetto dell’esperimento;
@@ -3899,15 +3894,6 @@ c.
 
 lo scopo dell’esperimento secondo la classificazione riconosciuta sul piano
 internazionale;
-RS 814.91
-Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 3709).
-
-53
-
-455.1
-
-Protezione della natura e del paesaggio
 
 d.
 
@@ -3915,7 +3901,7 @@ il numero previsto di animali impiegati per ogni specie; e
 
 e.
 
-il grado di aggravio previsto.96
+il grado di aggravio previsto.97
 
 2 Se un esperimento concerne più Cantoni in seguito allo spostamento del luogo in
 
@@ -3936,6 +3922,10 @@ Condizioni per il rilascio dell’autorizzazione per esperimenti
 sugli animali
 
 1 Un esperimento che compromette il benessere degli animali è autorizzato se:
+
+97
+
+54
 
 a.
 
@@ -3963,6 +3953,11 @@ f.
 
 i requisiti riguardanti la detenzione e il trattamento degli animali, i locali e i
 parchi, la provenienza e la marchiatura sono soddisfatti;
+Introdotto dal n. I dell’O del 23 ott. 2013, in vigore dal 1° mag. 2014 (RU 2013 3709).
+
+Protezione degli animali. O
+
+455.1
 
 g.
 
@@ -3986,17 +3981,6 @@ Art. 141
 Contenuto dell’autorizzazione per esperimenti sugli animali
 
 1 L’autorizzazione è rilasciata nominalmente al capounità.
-
-96
-
-54
-
-Introdotto dal n. I dell’O del 23 ott. 2013, in vigore dal 1° mag. 2014 (RU 2013 3709).
-
-Protezione degli animali. O
-
-455.1
-
 2 L’autorizzazione è valida per esperimenti o serie di esperimenti eseguiti allo scopo
 
 di trovare risposte a domande precise oppure con finalità ben determinate. La sua
@@ -4066,17 +4050,16 @@ geneticamente modificati con metodi riconosciuti
 1 Le autorizzazioni per la produzione di animali geneticamente modificati mediante
 
 metodi riconosciuti sono rilasciate se:
-
-97
-
 a.
 
 si adottano soltanto metodi di modificazione genetica riconosciuti;
+55
 
-b.97
+455.1
 
-non si perseguono obiettivi inammissibili e si rispetta la dignità dell’animale;
+Protezione della natura e del paesaggio
 
+b.98 non si perseguono obiettivi inammissibili e si rispetta la dignità dell’animale;
 c.
 
 sono rispettate le disposizioni sull’esecuzione degli esperimenti;
@@ -4093,14 +4076,6 @@ il responsabile d’esperimento e le persone che eseguono l’esperimento soddis
 f.
 
 si redige un verbale secondo l’articolo 144.
-Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 3709).
-
-55
-
-455.1
-
-Protezione della natura e del paesaggio
 
 2 La validità dell’autorizzazione è limitata a quella del centro di detenzione di ani-
 
@@ -4141,7 +4116,7 @@ il ceppo o la linea.
 
 3 I verbali devono essere allestiti in modo ben comprensibile ed essere tenuti a
 
-disposizione delle autorità esecutive. Devono essere conservati per tre anni.98
+disposizione delle autorità esecutive. Devono essere conservati per tre anni.99
 Art. 144
 
 Verbale dell’esperimento
@@ -4151,8 +4126,18 @@ Verbale dell’esperimento
 per ogni animale o gruppo di animali:
 
 98
+99
 
 56
+
+Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 3709).
+Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 3709).
+
+Protezione degli animali. O
+
+455.1
 
 a.
 
@@ -4181,14 +4166,8 @@ eventi indesiderati;
 f.
 
 analisi degli esperimenti e utilizzabilità dei risultati;
-Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 3709).
-
-Protezione degli animali. O
 
 g.
-
-455.1
 
 conclusione dell’esperimento (data).
 
@@ -4229,7 +4208,7 @@ mutazioni patologiche, entro la fine di febbraio dell’anno successivo.
 2 Per ogni esperimento il capounità deve notificare all’autorità cantonale mediante
 sistema d’informazione elettronico per la gestione degli esperimenti sugli animali:
 
-a.99 la conclusione di un esperimento o di una serie di esperimenti, i dati
+a.100 la conclusione di un esperimento o di una serie di esperimenti, i dati
 sull’attività sperimentale durante l’anno in corso, i dati definitivi sul numero
 di animali per specie e sul grado di aggravio, la conferma della correttezza
 dei dati di cui all’articolo 139 capoverso 1bis lettere a–c: entro due mesi dalla
@@ -4237,8 +4216,19 @@ conclusione dell’esperimento o della serie di esperimenti, al più tardi però
 due mesi dopo la scadenza dell’autorizzazione;
 b.
 
+100
+
 le indicazioni sull’attività sperimentale nell’anno civile trascorso, entro la
 fine di febbraio per gli esperimenti pluriennali.
+
+Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° mag. 2014
+(RU 2013 3709).
+
+57
+
+455.1
+
+Protezione della natura e del paesaggio
 
 3 In casi motivati l’autorità cantonale può ammettere notifiche in forma cartacea sul
 
@@ -4247,8 +4237,6 @@ modello di formulario dell’USAV.
 
 per la gestione degli esperimenti sugli animali:
 a.
-
-99
 
 di volta in volta:
 1. le autorizzazioni per i centri di detenzione di animali da laboratorio di
@@ -4259,29 +4247,18 @@ l’articolo 142 e i documenti relativi alla domanda,
 esperimenti sugli animali secondo l’articolo 141 e tutti i documenti
 relativi alla notifica e alla domanda, nonché la proposta della commissione cantonale per gli esperimenti sugli animali secondo l’articolo 127
 capoverso 2 o l’articolo 139 capoverso 4,
-Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° mag. 2014
-(RU 2013 3709).
+3. le notifiche di cui al capoverso 2 lettera a,
+4. altre decisioni relative a esperimenti sugli animali e a centri di detenzione di animali da laboratorio;
 
-57
-
-455.1
-
-Protezione della natura e del paesaggio
-
-3.
-4.
 b.
 
-le notifiche di cui al capoverso 2 lettera a,
-altre decisioni relative a esperimenti sugli animali e a centri di detenzione di animali da laboratorio;
-
 entro la fine di aprile di ogni anno: le notifiche di cui ai capoversi 1 lettera b
-e 2 lettera b.100
+e 2 lettera b.101
 
 5 Dopo aver sentito le autorità cantonali, l’USAV può stabilire quali indicazioni
 
 possono essere trasmesse in forma diversa da quella elettronica.
-Art. 145a101
+Art. 145a102
 
 Informazione del pubblico
 
@@ -4303,6 +4280,19 @@ Statistica
 
 indicazioni necessarie per poter valutare l’applicazione della legislazione sulla protezione degli animali a livello di sperimentazione animale, animali da laboratorio e
 animali geneticamente modificati.
+
+101
+
+Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014, il cpv. 2
+lett. a e il cpv. 4 lett. a n. 3 entrano in vigore il 1° mag. 2014 (RU 2013 3709).
+102 Introdotto dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3709).
+
+58
+
+Protezione degli animali. O
+
+455.1
+
 2 Nel redigere e pubblicare la statistica l’USAV tiene conto di normative e racco-
 
 mandazioni internazionali.
@@ -4320,18 +4310,6 @@ Commissione federale per gli esperimenti sugli animali
 
 membri. Essa si compone di almeno un rappresentante dei Cantoni e di specialisti in
 materia di sperimentazione animale, detenzione di animali da laboratorio e protezione degli animali.
-100
-
-Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014, il cpv. 2
-lett. a e il cpv. 4 lett. a n. 3 entrano in vigore il 1° mag. 2014 (RU 2013 3709).
-101 Introdotto dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3709).
-
-58
-
-Protezione degli animali. O
-
-455.1
-
 2 Il Consiglio federale nomina i membri della Commissione e designa il presidente.
 
 Per il resto la Commissione si costituisce da sé e redige il suo regolamento interno.
@@ -4361,7 +4339,18 @@ sugli animali devono frequentare un corso d’introduzione di una giornata organ
 3 I membri devono dimostrare di aver seguito, sull’arco di quattro anni, quattro
 
 giorni di aggiornamento su temi della formazione teorica secondo gli articoli 132
-o 134.102
+o 134.103
+
+103
+
+Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 3709).
+
+59
+
+455.1
+
+Protezione della natura e del paesaggio
 
 Capitolo 7: Trasporto di animali
 Sezione 1: Formazione e responsabilità per il trasporto di animali
@@ -4382,17 +4371,6 @@ Art. 151
 Responsabilità dei detentori di animali
 
 1 Il detentore responsabile dell’azienda da cui l’animale è trasportato deve:
-
-102
-
-Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 3709).
-
-59
-
-455.1
-
-Protezione della natura e del paesaggio
 
 a.
 
@@ -4427,19 +4405,31 @@ d.
 
 comunicare immediatamente al destinatario l’arrivo degli animali;
 
-e.103 al momento della consegna degli animali al destinatario, annotare per scritto
+e.104 al momento della consegna degli animali al destinatario, annotare per scritto
 la durata del trasporto.
 2 L’autista è responsabile, dal ritiro alla consegna, del ricovero e dell’accudimento
 
 degli animali.
-Art. 152a104
+Art. 152a105
 
 Calcolo della durata del trasporto
 
 Il calcolo della durata del trasporto inizia da capo dopo una sosta se:
 a.
 
+104
+105
+
+60
+
 la sosta dura oltre due ore;
+
+Introdotta dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3709).
+Introdotto dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3709).
+
+Protezione degli animali. O
+
+455.1
 
 b.
 
@@ -4468,19 +4458,6 @@ Designazione di una persona responsabile
 1 Per ogni trasporto professionale deve essere designata una persona che si assuma la
 
 responsabilità del benessere degli animali durante il trasporto.
-
-103
-104
-
-60
-
-Introdotta dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3709).
-Introdotto dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3709).
-
-Protezione degli animali. O
-
-455.1
-
 2 La persona responsabile deve poter fornire in ogni momento agli organi di esecu-
 
 zione informazioni sull’organizzazione e sullo svolgimento del trasporto.
@@ -4516,6 +4493,13 @@ Personale incaricato di accudire gli animali durante il trasporto
 
 competenti o sufficientemente istruite. Queste ultime devono trattare gli animali con
 riguardo.
+
+61
+
+455.1
+
+Protezione della natura e del paesaggio
+
 2 Durante il trasporto, gli animali devono essere accompagnati da personale compe-
 
 tente o sufficientemente istruito che, se necessario, li abbeveri e li foraggi. Il personale controlla regolarmente gli animali e provvede affinché si riposino debitamente.
@@ -4540,22 +4524,16 @@ Carico e scarico degli animali
 1 I solipedi e gli ungulati, se non trasportati in contenitori, devono essere caricati e
 
 scaricati mediante rampe antisdrucciolevoli se la distanza tra il suolo e lo spigolo
-61
-
-455.1
-
-Protezione della natura e del paesaggio
-
 superiore del ponte di carico è uguale o superiore a 25 cm. Se la distanza è inferiore
 a 25 cm, non devono essere utilizzate rampe se gli animali possono entrare e uscire
-rivolti in avanti.105
+rivolti in avanti.106
 1bis Le rampe non devono essere troppo ripide né presentare fessure ampie a tal
-punto che gli animali potrebbero ferirsi.106
+punto che gli animali potrebbero ferirsi.107
 1ter Le rampe devono essere provviste di assi trasversali se l’inclinazione supera 10
 
 gradi e di protezioni laterali adeguate alla taglia e al peso degli animali, tranne se
 questi ultimi vengono condotti a mano, sono abituati al trasporto e l’altezza del
-ponte di carico non supera i 50 cm.107
+ponte di carico non supera i 50 cm.108
 2 Al momento del carico, l’interno del mezzo di trasporto deve essere ben illuminato
 
 senza tuttavia abbagliare gli animali.
@@ -4567,11 +4545,26 @@ Trattamento di determinate specie animali
 
 1 I cavalli, eccetto quelli giovani, devono essere legati durante il trasporto. È vietato
 
-legarli a cavezze di corda, a cavezze annodate oppure alle briglie.108
+legarli a cavezze di corda, a cavezze annodate oppure alle briglie.109
 2 È vietato servirsi delle corna, dell’anello nasale o di corde per legare i bovini.
 3 I bovini trasportati legati e il cui peso supera 500 kg non possono essere collocati
 
 di traverso se la larghezza del veicolo è inferiore a 2,5 metri.
+106
+
+Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 3709).
+107 Introdotto dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3709).
+108 Introdotto dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3709).
+109 Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 3709).
+
+62
+
+Protezione degli animali. O
+
+455.1
+
 4 I tori di età superiore a 18 mesi devono portare un anello nasale. Si può rinunciare
 
 all’anello nasale se, prima dello spostamento o della macellazione:
@@ -4594,28 +4587,7 @@ lazione se non è stata preventivamente abituata al trasporto.
 rane vive non possono essere trasportate ammassate l’una sull’altra. Se
 l’ammasso degli animali non può essere evitato durante il trasporto, occorre far
 uscire immediatamente gli animali dai contenitori usati per il trasporto una volta
-giunti al luogo di destinazione e trasferirli in un ambiente adatto.109
-
-105
-106
-107
-108
-109
-
-62
-
-Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 3709).
-Introdotto dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3709).
-Introdotto dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3709).
-Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 3709).
-Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 3709).
-
-Protezione degli animali. O
-
-455.1
+giunti al luogo di destinazione e trasferirli in un ambiente adatto.110
 
 8 Per il trasporto di animali nel corso di un esperimento o di animali con mutazioni
 
@@ -4650,6 +4622,18 @@ Pulizia e disinfezione
 
 I piani di carico e i contenitori devono essere puliti dopo il trasporto e disinfettati su
 disposizione degli organi di controllo ufficiali.
+
+110
+
+Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 3709).
+
+63
+
+455.1
+
+Protezione della natura e del paesaggio
+
 Art. 164
 
 Lettiera
@@ -4664,6 +4648,8 @@ Mezzi di trasporto
 
 1 I mezzi di trasporto devono soddisfare i requisiti seguenti:
 
+64
+
 a.
 
 le parti con le quali gli animali entrano in contratto devono essere costruite
@@ -4677,15 +4663,8 @@ durante il trasporto;
 
 c.
 
-mediante pavimenti antisdrucciolevoli, pareti divisorie, tramezzi e dispositivi di sostegno si deve evitare il rischio che gli animali scivolino o i conteni-
+mediante pavimenti antisdrucciolevoli, pareti divisorie, tramezzi e dispositivi di sostegno si deve evitare il rischio che gli animali scivolino o i contenitori si spostino. Le rampe che i responsabili portano con sé devono soddisfare i requisiti di cui all’articolo 159 capoverso 1;
 
-63
-
-455.1
-
-Protezione della natura e del paesaggio
-
-tori si spostino. Le rampe che i responsabili portano con sé devono soddisfare i requisiti di cui all’articolo 159 capoverso 1;
 d.
 
 i dispositivi d’attacco devono essere abbastanza resistenti da non spezzarsi
@@ -4724,7 +4703,11 @@ all’allegato 4, esclusi i volatili, deve essere indicata in modo chiaramente
 visibile dall’esterno la superficie di carico disponibile in m2, eventualmente
 per piano. Nel veicolo deve essere presente anche una copia dell’allegato 4;
 
+Protezione degli animali. O
+
 j.
+
+455.1
 
 sui veicoli utilizzati per il trasporto professionale di animali deve essere
 applicata in modo ben visibile, nella parte anteriore e in quella posteriore, la
@@ -4735,24 +4718,11 @@ scritta «Animali vivi» o un’indicazione analoga.
 riori a quattro ore soltanto se gli animali dispongono delle dimensioni minime di
 detenzione indicate nell’allegato 1, se hanno accesso all’acqua o, eventualmente, al
 latte e se vengono foraggiati negli intervalli di tempo consoni alla specie. Inoltre le
-condizioni climatiche devono essere adeguate alle esigenze degli animali.110
+condizioni climatiche devono essere adeguate alle esigenze degli animali.111
 3 Per l’utilizzo occasionale di mezzi di trasporto come ricovero temporaneo, l’USAV
 
-può prevedere deroghe alle dimensioni minime indicate nell’allegato 1, in particolare per impieghi di servizio, manifestazioni sportive, spettacoli ed esposizioni.111
-
-110
-
-Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 3709).
-111 Introdotto dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3709).
-
-64
-
-Protezione degli animali. O
-
+può prevedere deroghe alle dimensioni minime indicate nell’allegato 1, in particolare per impieghi di servizio, manifestazioni sportive, spettacoli ed esposizioni.112
 Art. 166
-
-455.1
 
 Merci trasportate insieme agli animali
 
@@ -4801,6 +4771,19 @@ senza che gli animali riescano a fuggire.
 2 I contenitori di trasporto in cui si trovano gli animali devono stare in posizione
 
 eretta. Non possono essere urtati, lanciati o rovesciati.
+
+111
+
+Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 3709).
+112 Introdotto dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3709).
+
+65
+
+455.1
+
+Protezione della natura e del paesaggio
+
 3 I contenitori di spedizione devono recare il simbolo di un animale oppure la scritta
 
 «Animali vivi». Su due fianchi opposti un segno deve indicare la parte superiore o
@@ -4823,12 +4806,6 @@ Deroghe
 
 Nei trasporti aerei sono ammesse deroghe alle prescrizioni di trasporto qualora siano
 necessarie a causa di condizioni particolari e a condizione che gli animali non soffrano né subiscano lesioni.
-
-65
-
-455.1
-
-Protezione della natura e del paesaggio
 
 Sezione 4: Trasporti internazionali di animali
 Art. 169
@@ -4859,13 +4836,19 @@ no presentare, su richiesta, un’autorizzazione rilasciata dall’autorità com
 detto Paese.
 5 Ogni partita di animali deve essere accompagnata da una copia dell’autorizzazione.
 
+66
+
+Protezione degli animali. O
+
 Art. 171
+
+455.1
 
 Notifica di violazioni
 
 L’USAV comunica allo Stato in cui è registrata l’impresa i dettagli sulle violazioni
 accertate se esso è parte contraente della Convenzione europea del 6 novembre
-2003112 sulla protezione degli animali nel trasporto internazionale.
+2003113 sulla protezione degli animali nel trasporto internazionale.
 Art. 172
 
 Piano di trasporto e libretto di bordo
@@ -4884,17 +4867,7 @@ Attrezzature particolari
 
 I veicoli devono essere muniti di attrezzature adeguate per il carico e lo scarico degli
 animali.
-112
-
-66
-
-RS 0.452
-
-Protezione degli animali. O
-
 Art. 174
-
-455.1
 
 Precauzioni particolari per i trasporti internazionali
 
@@ -4913,18 +4886,32 @@ periodo.
 4 Il capoverso 1 non si applica al trasporto di animali verso aziende d’estivazione
 
 situate nei Paesi esteri limitrofi.
-Art. 175113
+Art. 175114
 
 Transito di animali
 
 Il transito di bovini, ovini, caprini, suini, cavalli da macello e pollame da macello in
 Svizzera è limitato al traffico ferroviario o aereo.
+
+113
+114
+
+RS 0.452
+Nuovo testo giusta il n. I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011
+(RU 2011 1071).
+
+67
+
+455.1
+
+Protezione della natura e del paesaggio
+
 Art. 176
 
 Trasporto aereo
 
 Per il trasporto di animali per via aerea occorre tenere conto delle disposizioni
-tecniche riconosciute, in particolare di quelle contenute nella normativa IATA114.
+tecniche riconosciute, in particolare di quelle contenute nella normativa IATA115.
 
 Capitolo 8: Abbattimento e macellazione di animali
 Sezione 1: Disposizioni generali
@@ -4948,27 +4935,14 @@ b.
 
 lo stordimento e il dissanguamento degli animali negli impianti di macellazione.
 
-113
-
-Nuovo testo giusta il n. I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011
-(RU 2011 1071).
-114 Possono essere richieste informazioni al servizio veterinario di confine presso gli
-aeroporti di Ginevra e Zurigo oppure all’UFV.
-
-67
-
-455.1
-
-Protezione della natura e del paesaggio
-
-3 Per le persone con un attestato federale di capacità secondo l’articolo 38 LFPr115
+3 Per le persone con un attestato federale di capacità secondo l’articolo 38 LFPr116
 
 come macellaia/macellaio o macellaia-salumiere/macellaio-salumiere con l’indirizzo
 di specializzazione «Produzione» non è richiesta la formazione di cui al capoverso 2.
 4 Per le persone con una formazione agricola di cui all’articolo 194 non è richiesta la
 
 formazione di cui al capoverso 2 lettera a.
-Art. 177a116
+Art. 177a117
 
 Responsabilità nell’azienda di macellazione
 
@@ -4994,6 +4968,20 @@ l’istruzione del personale del macello.
 2 Su richiesta, il gestore dell’impianto di macellazione mette a disposizione degli
 
 organi esecutivi le istruzioni di lavoro.
+
+115
+
+Possono essere richieste informazioni al servizio veterinario di confine presso gli
+aeroporti di Ginevra e Zurigo oppure all’UFV.
+116 RS 412.10
+117 Introdotto dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3709).
+
+68
+
+Protezione degli animali. O
+
+455.1
+
 3 Nelle aziende di macellazione in cui ogni anno sono macellati oltre 1000 unità di
 
 bestiame grosso (mammiferi) o oltre 150 000 capi di volatili o di conigli deve essere
@@ -5024,11 +5012,6 @@ Obbligo di stordimento
 per ridurre al minimo dolori, sofferenze e ansietà.
 2 L’uccisione di un animale vertebrato senza stordimento è ammessa:
 
-115
-116
-
-68
-
 a.
 
 durante la caccia;
@@ -5037,19 +5020,12 @@ b.
 
 nell’ambito di misure consentite di lotta contro i parassiti;
 
-RS 412.10
-Introdotto dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3709).
-
-Protezione degli animali. O
-
-455.1
-
-c.117 se il metodo di uccisione usato fa cadere l’animale, immediatamente e senza
+c.118 se il metodo di uccisione usato fa cadere l’animale, immediatamente e senza
 dolori o sofferenze, in uno stato di insensibilità e di incoscienza.
 3 L’uccisione delle rane senza stordimento è inoltre ammessa se gli animali, al
 
 momento della macellazione, sono decapitati in stato di refrigerazione e se la testa
-viene distrutta immediatamente.118
+viene distrutta immediatamente.119
 Art. 179
 
 Metodi di uccisione
@@ -5066,6 +5042,19 @@ Consegna
 zione, il veterinario ufficiale controlla alla consegna lo stato di cura e di salute degli
 animali. Devono essere controllati anche la densità di occupazione dei veicoli di
 trasporto e le loro attrezzature.
+
+118
+119
+
+Introdotta dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3709).
+Introdotto dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3709).
+
+69
+
+455.1
+
+Protezione della natura e del paesaggio
+
 2 Nelle aziende in cui in genere il veterinario ufficiale non è presente al momento
 
 della consegna degli animali, l’ispezione e il controllo sono effettuati da una persona
@@ -5096,18 +5085,6 @@ degli animali.
 4 Gli animali che vengono macellati soltanto diverse ore dopo il loro arrivo vanno
 
 ricoverati secondo i requisiti minimi di detenzione di cui all’allegato 1 e protetti da
-117
-118
-
-Introdotta dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3709).
-Introdotto dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3709).
-
-69
-
-455.1
-
-Protezione della natura e del paesaggio
-
 condizioni meteorologiche estreme nonché abbeverati regolarmente ed eventualmente
 foraggiati.
 5 Gli animali incompatibili per specie, sesso, età o provenienza devono essere tenuti
@@ -5136,6 +5113,12 @@ l’animale condotto può allontanarsi per evitare l’azione dello strumento.
 4 Gli impianti di trasporto devono essere organizzati e gestiti in modo da evitare
 
 dolori e ferite agli animali.
+70
+
+455.1
+
+Protezione degli animali. O
+
 Art. 183
 
 Abbattimento dei pulcini
@@ -5151,8 +5134,6 @@ Art. 184
 Metodi di stordimento ammessi
 
 1 Sono ammessi i seguenti metodi di stordimento:
-
-70
 
 a.
 
@@ -5176,10 +5157,6 @@ per suini:
 – proiettile captivo o proiettile libero nel cervello,
 – elettronarcosi,
 – esposizione al biossido di carbonio;
-
-455.1
-
-Protezione degli animali. O
 
 d.
 
@@ -5249,7 +5226,13 @@ distruzione meccanica del cervello;
 2 Dopo aver consultato le autorità cantonali, l’USAV può ammettere altri metodi di
 
 stordimento.
+
+71
+
+455.1
 Art. 185
+
+Protezione della natura e del paesaggio
 
 Stordimento
 
@@ -5277,12 +5260,6 @@ Apparecchi e impianti di stordimento
 carne il funzionamento tutti i giorni lavorativi, almeno una volta all’inizio del lavoro
 e, se necessario, puliti più volte al giorno. Gli apparecchi di ricambio devono essere
 tenuti pronti per l’impiego.
-71
-
-455.1
-
-Protezione della natura e del paesaggio
-
 2 Durante l’attività, il funzionamento degli apparecchi e degli impianti di stordi-
 
 mento deve essere controllato verificando l’efficacia dello stordimento in modo da
@@ -5310,6 +5287,12 @@ va immediatamente sospeso.
 altre operazioni di macellazione se non dopo la morte dell’animale.
 5 Dopo lo stordimento i pesci possono essere eviscerati anziché dissanguati.
 
+72
+
+Protezione degli animali. O
+
+455.1
+
 Sezione 4:
 Coordinamento dei compiti di controllo nelle aziende di macellazione
 Art. 188
@@ -5320,20 +5303,10 @@ macellazione.
 2 Le ispezioni e i controlli devono essere effettuati in coordinazione con il controllo
 
 degli animali da macello e il controllo delle carni secondo l’ordinanza del
-23 novembre 2005119 concernente la macellazione e il controllo delle carni.
+23 novembre 2005120 concernente la macellazione e il controllo delle carni.
 3 Per la sorveglianza ufficiale dell’esecuzione della legislazione sulla protezione
 
 degli animali nell’ambito della macellazione non sono riscossi emolumenti.
-
-119
-
-72
-
-RS 817.190
-
-Protezione degli animali. O
-
-455.1
 
 Capitolo 9:
 Formazione, perfezionamento e aggiornamento in materia di
@@ -5363,12 +5336,25 @@ a.
 
 i guardiani di animali;
 
-b.120 i responsabili d’esperimento e le persone che eseguono gli esperimenti, nonché i direttori dei centri di detenzione di animali da laboratorio;
+b.121 i responsabili d’esperimento e le persone che eseguono gli esperimenti, nonché i direttori dei centri di detenzione di animali da laboratorio;
 c.
+
+120
+121
 
 le persone che offrono corsi di formazione per detentori di animali riconosciuti dall’USAV;
 
-d.121 gli impiegati del commercio al dettaglio con indirizzo Commercio specializzato di animali che hanno seguito un perfezionamento specialistico riconosciuto dall’USAV.
+RS 817.190
+Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 3709).
+
+73
+
+455.1
+
+Protezione della natura e del paesaggio
+
+d.122 gli impiegati del commercio al dettaglio con indirizzo Commercio specializzato di animali che hanno seguito un perfezionamento specialistico riconosciuto dall’USAV.
 2 Devono seguire un corso di aggiornamento per almeno un giorno sull’arco di tre
 
 anni:
@@ -5390,35 +5376,22 @@ dell’aggiornamento.
 perfezionamento per i responsabili d’esperimento in materia di sperimentazione
 animale nonché il perfezionamento per gli impiegati del commercio al dettaglio nel
 commercio specializzato di animali.
-
-120
-
-Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 3709).
-121 Introdotta dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3709).
-
-73
-
-455.1
-
-Protezione della natura e del paesaggio
-
 Art. 191
 
-Formazione ordinata dall’autorità cantonale122
+Formazione ordinata dall’autorità cantonale123
 
 1 Qualora vengano rilevate carenze a livello di alimentazione, accudimento o cura
 
 degli animali o altre violazioni alla legislazione sulla protezione degli animali,
 l’autorità cantonale può obbligare i detentori di animali, il personale o le aziende che
-accudiscono gli animali a seguire corsi di formazione.123
+accudiscono gli animali a seguire corsi di formazione.124
 2 L’autorità cantonale può obbligare i detentori di cani a frequentare corsi di educa-
 
 zione canina oppure verificare le conoscenze acquisite se ha accertato delle carenze
 nel modo di trattare il cane.
 3 I costi relativi alla formazione supplementare sono a carico delle aziende o dei
 
-detentori di animali.124
+detentori di animali.125
 
 Sezione 2: Tipi di formazione e indirizzi professionali
 Art. 192
@@ -5429,7 +5402,24 @@ Tipi di formazione
 
 a.
 
+122
+123
+
 una formazione specialistica professionale o universitaria oppure una formazione professionale o universitaria integrata da un perfezionamento specialistico;
+
+Introdotta dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3709).
+Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 3709).
+124 Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 3709).
+125 Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 3709).
+
+74
+
+Protezione degli animali. O
+
+455.1
 
 b.
 
@@ -5450,8 +5440,6 @@ Attestato di formazione
 
 1 Sono considerati attestati di formazione:
 
-122
-
 a.
 
 per una formazione di cui all’articolo 192 capoverso 1 lettera a: diploma
@@ -5467,23 +5455,10 @@ c.
 per una formazione di cui all’articolo 192 capoverso 1 lettera c: attestato di
 competenza.
 
-Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 3709).
-123 Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 3709).
-124 Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 3709).
-
-74
-
-Protezione degli animali. O
-
-455.1
-
 2 La formazione specialistica professionale o universitaria esonera dal consegui-
 
 mento di una formazione specialistica non legata a una professione; quest’ultima
-esonera dal conseguimento dell’attestato di competenza.125
+esonera dal conseguimento dell’attestato di competenza.126
 3 All’attestato di competenza di cui al capoverso 1 lettera c è equiparata la conferma
 ufficiale di un’esperienza almeno triennale con la specie animale in questione.
 4 L’USAV può prescrivere un formulario per l’attestazione della formazione richie-
@@ -5498,7 +5473,7 @@ Professioni agricole
 a.
 
 la formazione di agricoltrice o agricoltore con certificato federale di formazione pratica di cui all’articolo 37 o con attestato federale di capacità di cui
-all’articolo 38 LFPr126;
+all’articolo 38 LFPr127;
 
 b.
 
@@ -5516,6 +5491,19 @@ una formazione equivalente per una professione specifica nel settore agricolo.
 2 Alla formazione agricola di cui al capoverso 1 è equiparata qualsiasi altra forma-
 
 zione professionale di cui all’articolo 37 o 38 LFPr integrata:
+
+126
+
+Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 3709).
+127 RS 412.10
+
+75
+
+455.1
+
+Protezione della natura e del paesaggio
+
 a.
 
 da un corso di perfezionamento in ambito agricolo conseguito entro due anni
@@ -5531,39 +5519,18 @@ Guardiani di animali
 
 Ai sensi della presente ordinanza si intendono per guardiani di animali le persone
 titolari di:
-
-125
-126
-127
-128
-129
-
 a.
 
-un attestato federale di capacità di cui all’articolo 38 LFPr127;
+un attestato federale di capacità di cui all’articolo 38 LFPr128;
 
 b.
 
-un certificato di capacità secondo l’ordinanza del DFI del 22 agosto 1986128
+un certificato di capacità secondo l’ordinanza del DFI del 22 agosto 1986129
 concernente l’ottenimento del certificato di capacità di guardiano d’animali;
 
 c.
 
-un certificato di capacità rilasciato dall’USAV prima del 1998129.
-
-Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 3709).
-RS 412.10
-RS 412.10
-[RU 1986 1511. RU 2008 4303 art. 70]. Vedi ora l’O del 5 set. 2008 concernente le
-formazioni per la detenzione e il trattamento degli animali (RS 455.109.1).
-Art. 75 cpv. 2 dell’O del 27 mag. 1981 sulla protezione degli animali (RU 1981 572).
-
-75
-
-455.1
-
-Protezione della natura e del paesaggio
+un certificato di capacità rilasciato dall’USAV prima del 1998130.
 
 Art. 196
 
@@ -5573,7 +5540,7 @@ Rientrano nelle professioni legate alla pesca le formazioni seguenti:
 a.
 
 la formazione di pescatrice o pescatore professionista con attestato federale
-di capacità di cui all’articolo 42 LFPr130;
+di capacità di cui all’articolo 42 LFPr131;
 
 b.
 
@@ -5607,6 +5574,21 @@ Formazione con attestato di competenza
 base o competenze pratiche necessarie per la detenzione adeguata e il trattamento
 rispettoso degli animali.
 2 Essa può essere conseguita con un corso o un periodo di pratica.
+128
+129
+
+RS 412.10
+[RU 1986 1511. RU 2008 4303 art. 70]. Vedi ora l’O del 5 set. 2008 concernente le
+formazioni per la detenzione e il trattamento degli animali (RS 455.109.1).
+130 Art. 75 cpv. 2 dell’O del 27 mag. 1981 sulla protezione degli animali (RU 1981 572).
+131 RS 412.10
+
+76
+
+Protezione degli animali. O
+
+455.1
+
 3 Il DFI disciplina gli obiettivi di apprendimento, la forma, il contenuto e la durata
 
 della formazione.
@@ -5621,21 +5603,7 @@ Riconoscimento da parte dell’USAV e dell’autorità cantonale
 colo 198 capoverso 2 e il perfezionamento specialistico per gli impiegati del commercio al dettaglio con indirizzo Commercio specializzato di animali di cui
 all’articolo 103 lettera b. Pubblica la lista delle formazioni e dei perfezionamenti
 riconosciuti. Decide in merito all’equipollenza delle formazioni estere secondo gli
-articoli 197 e 198.131
-
-130
-131
-
-76
-
-RS 412.10
-Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 3709).
-
-Protezione degli animali. O
-
-455.1
-
+articoli 197 e 198.132
 2 Esso può affidare a organizzazioni esterne lo svolgimento o il controllo di qualità
 
 dei corsi di formazione e perfezionamento. Il capitolato d’oneri e i criteri di qualità
@@ -5653,7 +5621,7 @@ Criteri e procedura di riconoscimento
 
 corso di cui all’articolo 198 capoverso 2 o di un perfezionamento specifico per gli
 impiegati del commercio al dettaglio con indirizzo Commercio specializzato di
-animali deve essere presentata all’USAV in forma elettronica corredata della documentazione e del piano di studio.132
+animali deve essere presentata all’USAV in forma elettronica corredata della documentazione e del piano di studio.133
 2 La documentazione deve contenere dati sugli obiettivi di apprendimento, la forma,
 
 la durata e il contenuto della formazione nonché sulla formazione e l’esperienza
@@ -5662,13 +5630,27 @@ professionale del personale docente.
 4 Il riconoscimento può essere revocato dall’USAV se l’esecuzione non è conforme
 
 alla presente ordinanza o se differisce considerevolmente dalla documentazione
-presentata con la domanda di riconoscimento.133
+presentata con la domanda di riconoscimento.134
 5 L’USAV può vietare il rilascio degli attestati di formazione di cui all’articolo 193
 
-capoverso 1 lettere b e c alle persone che offrono le formazioni di cui all’articolo 197, i corsi di cui all’articolo 198 capoverso 2 o perfezionamenti specialistici
+capoverso 1 lettere b e c alle persone che offrono le formazioni di cui all’arti132
+
+Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 3709).
+133 Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 3709).
+134 Introdotto dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3709).
+
+77
+
+455.1
+
+Protezione della natura e del paesaggio
+
+colo 197, i corsi di cui all’articolo 198 capoverso 2 o perfezionamenti specialistici
 per gli impiegati del commercio al dettaglio con indirizzo Commercio specializzato
 di animali, se l’esecuzione non è conforme alla presente ordinanza o se differisce
-considerevolmente dalla documentazione presentata con la domanda di riconoscimento.134
+considerevolmente dalla documentazione presentata con la domanda di riconoscimento.135
 Art. 201
 
 Organizzazione delle formazioni specialistiche
@@ -5680,19 +5662,6 @@ associazioni di categoria.
 2 Le aziende addette alla macellazione di animali organizzano, in collaborazione con
 
 le associazioni di categoria, corsi di formazione e aggiornamento sul modo di trattare gli animali da macello.
-132
-
-Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 3709).
-133 Introdotto dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3709).
-134 Introdotto dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3709).
-
-77
-
-455.1
-
-Protezione della natura e del paesaggio
-
 3 Gli istituti e i laboratori di sperimentazione animale organizzano, in collaborazione
 
 con le associazioni di categoria, corsi di formazione, perfezionamento e aggiornamento sul modo di trattare gli animali da laboratorio e sull’esecuzione degli esperimenti.
@@ -5706,7 +5675,7 @@ Esame
 1 La formazione del personale addetto al trasporto degli animali e del personale del
 
 macello, nonché il perfezionamento specialistico riconosciuto dall’USAV per gli
-impiegati di commercio al dettaglio con indirizzo Commercio specializzato di animali devono concludersi con un esame.135
+impiegati di commercio al dettaglio con indirizzo Commercio specializzato di animali devono concludersi con un esame.136
 2 Il DFI emana il regolamento d’esame.
 
 Sezione 4: Requisiti per i formatori dei detentori di animali
@@ -5724,8 +5693,17 @@ concludersi con un esame. Il DFI emana il regolamento d’esame.
 
 sfare i requisiti di cui all’articolo 197, forniscano anche le conoscenze seguenti:
 a.
+135
+136
+
+78
 
 conoscenze di base in didattica e diritto;
+Introdotto dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3709).
+Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 3709).
+
+Protezione degli animali. O
 
 b.
 
@@ -5734,6 +5712,8 @@ conoscenze di base in formazione degli adulti;
 c.
 
 organizzazione di corsi.
+
+455.1
 
 3 La formazione deve essere conseguita presso un’organizzazione di cui all’arti-
 
@@ -5750,17 +5730,6 @@ Art. 205
 Requisiti per i centri di formazione
 
 Le formazioni di cui all’articolo 203 possono essere offerte da:
-135
-
-78
-
-Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 3709).
-
-Protezione degli animali. O
-
-455.1
-
 a.
 
 un istituto di diritto pubblico;
@@ -5773,7 +5742,7 @@ c.
 
 un’altra organizzazione che dimostri di avere il personale docente qualificato
 per impartire tale formazione e che un’organizzazione accreditata secondo
-l’ordinanza del 17 giugno 1996136 sull’accreditamento e sulla designazione
+l’ordinanza del 17 giugno 1996137 sull’accreditamento e sulla designazione
 esegue un controllo esterno di qualità.
 
 Art. 206
@@ -5785,19 +5754,33 @@ Requisiti per le aziende in cui si svolgono periodi di pratica
 o di un perfezionamento secondo la presente ordinanza deve disporre di un effettivo
 di animali che corrisponda almeno, a livello di dimensioni e di specie animale, a
 quello che il praticante intende accudire. La persona responsabile dell’azienda deve
-disporre della qualifica necessaria per l’accudimento di tale effettivo.137
+disporre della qualifica necessaria per l’accudimento di tale effettivo.138
 2 Il
 
 praticante deve ricevere istruzioni direttamente dalla persona responsabile
 dell’accudimento degli animali.
 
-Capitolo 9a:138 Infrazioni
+Capitolo 9a:139 Infrazioni
 Art. 206a
 Secondo l’articolo 28 capoverso 3 LPAn e se non è applicabile l’articolo 26 LPAn è
 punito chiunque, intenzionalmente o per negligenza:
 a.
 
 importa delfini o altri cetacei (Cetacea; art. 7 cpv. 3 LPAn);
+
+137
+138
+
+RS 946.512
+Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 3709).
+139 Introdotto dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3709).
+
+79
+
+455.1
+
+Protezione della natura e del paesaggio
 
 b.
 
@@ -5827,20 +5810,6 @@ g.
 esercita le attività di cui all’articolo 101 lettere b, c o e senza disporre
 dell’autorizzazione o senza soddisfare i requisiti in materia di personale di
 cui all’articolo 102;
-
-136
-137
-
-RS 946.512
-Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 3709).
-138 Introdotto dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3709).
-
-79
-
-455.1
-
-Protezione della natura e del paesaggio
 
 h.
 
@@ -5877,16 +5846,20 @@ Ordinanze dell’Ufficio federale e sistema informatico centrale
 2 Esso può obbligare le autorità cantonali competenti a inserire le autorizzazioni e i
 
 risultati dei controlli ufficiali nel sistema dʼinformazione per i dati del servizio
-veterinario pubblico raccolti nell’ambito dellʼesecuzione (ASAN) di cui allʼordinanza del 6 giugno 2014139 concernente i sistemi dʼinformazione per il servizio
-veterinario pubblico.140
+veterinario pubblico raccolti nell’ambito dellʼesecuzione (ASAN) di cui allʼordi-
+
+80
+
+Protezione degli animali. O
+
+455.1
+
+nanza del 6 giugno 2014140 concernente i sistemi dʼinformazione per il servizio
+veterinario pubblico.141
 3 Esso redige i modelli per i formulari previsti nella presente ordinanza.
 4 Il modello di formulario per le domande di autorizzazione per detenzioni di ani-
 
-mali nonché per il commercio e la pubblicità con animali contiene i dati seguenti:141
-
-139
-140
-
+mali nonché per il commercio e la pubblicità con animali contiene i dati seguenti:142
 a.
 
 persona responsabile e suo domicilio o sede sociale;
@@ -5903,19 +5876,6 @@ animali e il volume del commercio;
 d.
 
 le dimensioni, il numero e la configurazione delle unità di detenzione;
-
-RS 916.408
-Nuovo testo giusta l’all. 3 n. II 2 all’O del 6 giu. 2014 concernente i sistemi
-dʼinformazione per il servizio veterinario pubblico, in vigore dal 1° lug. 2014
-(RU 2014 1691).
-141 Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 3709).
-
-80
-
-Protezione degli animali. O
-
-455.1
 
 e.
 
@@ -5947,7 +5907,7 @@ specie animali, come pure genere e numero dei servizi offerti;
 
 d.
 
-formazione della persona che fornisce il servizio.142
+formazione della persona che fornisce il servizio.143
 
 Sezione 2: Compiti dei Cantoni
 Art. 210
@@ -5957,10 +5917,34 @@ Organi esecutivi cantonali
 1 Il veterinario cantonale dirige il servizio specializzato cantonale.
 2 Il Cantone impiega persone in numero tale da assicurare un’esecuzione efficace.
 
-Le esigenze sono disciplinate dall’ordinanza del 16 novembre 2011143 concernente
+Le esigenze sono disciplinate dall’ordinanza del 16 novembre 2011144 concernente
 la formazione, il perfezionamento e l’aggiornamento delle persone impiegate nel
-settore veterinario pubblico.144
+settore veterinario pubblico.145
+140
+141
+
+142
+143
+144
+145
+
+RS 916.408
+Nuovo testo giusta l’all. 3 n. II 2 all’O del 6 giu. 2014 concernente i sistemi
+dʼinformazione per il servizio veterinario pubblico, in vigore dal 1° lug. 2014
+(RU 2014 1691).
+Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 3709).
+Introdotto dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3709).
+RS 916.402
+Nuovo testo giusta il n. II 2 dell’all. 2 all’O del 16 nov. 2011 concernente la formazione,
+il perfezionamento e l’aggiornamento delle persone impiegate nel settore veterinario pubblico, in vigore dal 1° gen. 2012 (RU 2011 5803).
+
+81
+
+455.1
 Art. 211
+
+Protezione della natura e del paesaggio
 
 Cauzione
 
@@ -5982,25 +5966,9 @@ specie o la polizia sanitaria o se ha disatteso un ordine dell’autorità.
 2 L’autorità concedente revoca un’autorizzazione se i presupposti fondamentali non
 sono più adempiuti oppure se, nonostante avvertimento, le condizioni e gli oneri non
 sono rispettati.
-
-142
-143
-144
-
-Introdotto dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3709).
-RS 916.402
-Nuovo testo giusta il n. II 2 dell’all. 2 all’O del 16 nov. 2011 concernente la formazione,
-il perfezionamento e l’aggiornamento delle persone impiegate nel settore veterinario pubblico, in vigore dal 1° gen. 2012 (RU 2011 5803).
-
-81
-
-455.1
-
-Protezione della natura e del paesaggio
-
 3 Sono fatti salvi i provvedimenti di cui agli articoli 23 e 24 LPAn.
 
-Art. 212a145
+Art. 212a146
 
 Divieti di tenere animali
 
@@ -6010,8 +5978,8 @@ all’autorità del Cantone in cui la persona interessata ha il domicilio oppure
 sono tenuti o allevati gli animali.
 2 Le autorità cantonali competenti provvedono affinché i divieti di tenere animali
 
-secondo lʼarticolo 23 LPAn vengano inseriti in ASAN.146
-Art. 212b147
+secondo lʼarticolo 23 LPAn vengano inseriti in ASAN.147
+Art. 212b148
 
 Comunicazione di decisioni penali cantonali
 
@@ -6020,64 +5988,48 @@ abbandono del procedimento pronunciate in applicazione della legislazione sulla
 protezione degli animali.
 
 Sezione 3: Controlli
-Art. 213148
+Art. 213149
 
 Aziende agricole detentrici di animali
 
 1 Il servizio specializzato cantonale provvede affinché le detenzioni di bovini, lama,
 
 alpaca, equini, suini, caprini, ovini, conigli e volatili domestici siano controllate.
+146
+
+Introdotto dall’art. 26 dell’O del 29 ott. 2008 concernente il Sistema d’informazione per il
+Servizio veterinario pubblico (RU 2008 5589). Nuovo testo giusta il n. I dell’O del 23 ott.
+2013, in vigore dal 1° gen. 2014 (RU 2013 3709).
+147 Nuovo testo giusta l’all. 3 n. II 2 all’O del 6 giu. 2014 concernente i sistemi
+dʼinformazione per il servizio veterinario pubblico, in vigore dal 1° lug. 2014
+(RU 2014 1691).
+148 Introdotto dal n. I dell’O del 20 ott. 2010, in vigore dal 1° gen. 2011 (RU 2010 5001).
+149 Nuovo testo giusta il n. 1 dell’all. 2 dall’O del 26 ott. 2011 sul coordinamento dei
+controlli, in vigore dal 1° gen. 2012 (RU 2011 5297).
+
+82
+
+Protezione degli animali. O
+
+455.1
+
 2 La frequenza e il coordinamento dei controlli sono retti dall’ordinanza del 23 otto-
 
-bre 2013149 sul coordinamento dei controlli delle aziende agricole.150
+bre 2013150 sul coordinamento dei controlli delle aziende agricole.151
 3 Il servizio specializzato cantonale redige annualmente, secondo le disposizioni
 
 dell’USAV, un rapporto sulla propria attività di controllo e sulle misure disposte.
 4 Le autorità cantonali competenti provvedono affinché i risultati dei controlli uffi-
 
 ciali eseguiti negli effettivi degli animali da reddito siano inseriti nel sistema
-dʼinformazione per i dati sui controlli (Acontrol) di cui agli articoli 6–9 dellʼordinanza del 23 ottobre 2013151 sui sistemi dʼinformazione nel campo
-dellʼagricoltura.152
-145
-
-146
-
-147
-148
-33
-150
-151
-152
-
-82
-
-Introdotto dall’art. 26 dell’O del 29 ott. 2008 concernente il Sistema d’informazione per il
-Servizio veterinario pubblico (RU 2008 5589). Nuovo testo giusta il n. I dell’O del 23 ott.
-2013, in vigore dal 1° gen. 2014 (RU 2013 3709).
-Nuovo testo giusta l’all. 3 n. II 2 all’O del 6 giu. 2014 concernente i sistemi
-dʼinformazione per il servizio veterinario pubblico, in vigore dal 1° lug. 2014
-(RU 2014 1691).
-Introdotto dal n. I dell’O del 20 ott. 2010, in vigore dal 1° gen. 2011 (RU 2010 5001).
-Nuovo testo giusta il n. 1 dell’all. 2 dall’O del 26 ott. 2011 sul coordinamento dei
-controlli, in vigore dal 1° gen. 2012 (RU 2011 5297).
-RS 910.15
-Nuovo testo giusta il n. 1 dell’all. 3 dell’O del 23 ott. 2013 sul coordinamento dei
-controlli delle aziende agricole, in vigore dal 1° gen. 2014 (RU 2013 3867).
-RS 919.117.71
-Nuovo testo giusta l’all. 3 n. II 2 all’O del 6 giu. 2014 concernente i sistemi
-dʼinformazione per il servizio veterinario pubblico, in vigore dal 1° lug. 2014
-(RU 2014 1691).
-
-Protezione degli animali. O
-
-455.1
-
+dʼinformazione per i dati sui controlli (Acontrol) di cui agli articoli 6–9 dellʼordinanza del 23 ottobre 2013152 sui sistemi dʼinformazione nel campo
+dellʼagricoltura.153
 5 Un’organizzazione privata può essere incaricata di svolgere controlli unicamente
 
-se è accreditata secondo la norma europea ISO/IEC 17020153 «Criteri generali per il
+se è accreditata secondo la norma europea ISO/IEC 17020154 «Criteri generali per il
 funzionamento dei vari tipi di organismi che effettuano attività di ispezione» e
-secondo l’ordinanza del 17 giugno 1996154 sull’accreditamento e sulla designazione.
-Art. 214155
+secondo l’ordinanza del 17 giugno 1996155 sull’accreditamento e sulla designazione.
+Art. 214156
 
 Detenzioni di animali selvatici soggette ad autorizzazione
 
@@ -6102,7 +6054,37 @@ mercatini e le esposizioni in cui si commerciano animali nonché l’impiego di 
 2 Il servizio specializzato cantonale provvede affinché tutte le detenzioni e gli alle-
 
 vamenti di animali da compagnia nonché le pensioni o i rifugi per animali siano
-controllati ogni due anni. Se due controlli consecutivi non hanno dato adito a contestazioni, l’intervallo tra i controlli può essere prolungato fino a cinque anni al massimo.
+controllati ogni due anni. Se due controlli consecutivi non hanno dato adito a conte-
+
+33
+151
+152
+153
+
+154
+155
+156
+
+RS 910.15
+Nuovo testo giusta il n. 1 dell’all. 3 dell’O del 23 ott. 2013 sul coordinamento dei
+controlli delle aziende agricole, in vigore dal 1° gen. 2014 (RU 2013 3867).
+RS 919.117.71
+Nuovo testo giusta l’all. 3 n. II 2 all’O del 6 giu. 2014 concernente i sistemi
+dʼinformazione per il servizio veterinario pubblico, in vigore dal 1° lug. 2014
+(RU 2014 1691).
+Il testo di questa norma è ottenibile presso l’Associazione svizzera di normalizzazione,
+Bürglistrasse 29, 8400 Winterthur (www.snv.ch).
+RS 946.512
+Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 3709).
+
+83
+
+455.1
+
+Protezione della natura e del paesaggio
+
+stazioni, l’intervallo tra i controlli può essere prolungato fino a cinque anni al massimo.
 Art. 216
 
 Centri di detenzione di animali da laboratorio ed esperimenti
@@ -6127,20 +6109,6 @@ i requisiti riguardanti il personale;
 d.
 
 la tenuta del registro di controllo dell’effettivo degli animali e la documentazione relativa al rilevamento dell’aggravio di animali geneticamente modificati o di linee e ceppi con mutazioni patologiche.
-
-153
-
-Il testo di questa norma è ottenibile presso l’Associazione svizzera di normalizzazione,
-Bürglistrasse 29, 8400 Winterthur (www.snv.ch).
-154 RS 946.512
-155 Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 3709).
-
-83
-
-455.1
-
-Protezione della natura e del paesaggio
 
 3 Il servizio specializzato cantonale controlla ogni anno l’esecuzione degli esperi-
 
@@ -6183,6 +6151,12 @@ Verifica dell’attività di controllo delegata a privati
 Se ha delegato i controlli a privati, il servizio specializzato cantonale verifica per
 campionatura la loro attività di controllo.
 
+84
+
+455.1
+
+Protezione degli animali. O
+
 Sezione 4: Emolumenti cantonali
 Art. 219
 Il servizio specializzato cantonale può riscuotere i seguenti emolumenti per i servizi
@@ -6214,16 +6188,11 @@ Capitolo 11: Disposizioni finali
 Sezione 1: Abrogazione e modifica del diritto vigente
 Art. 220
 L’abrogazione e la modifica del diritto previgente sono disciplinate nell’allegato 6.
-84
-
-Protezione degli animali. O
-
-455.1
 
 Sezione 2: Disposizioni transitorie e derogatorie
 Art. 221
 
-Disposizione transitoria della modifica del 27 giugno 2001156
+Disposizione transitoria della modifica del 27 giugno 2001157
 
 Per le detenzioni di animali selvatici esistenti il 1° settembre 2001, per i parchi e i
 bacini esistenti – a eccezione dei parchi per ara, cacatua e iguane di grossa taglia – è
@@ -6242,7 +6211,20 @@ animali.
 2 Le persone in grado di dimostrare che il 1° settembre 2008 erano registrate come
 
 gestori di un’azienda di detenzione professionale di cavalli non devono presentare
-l’attestato di formazione di cui all’articolo 31 capoverso 5.157
+l’attestato di formazione di cui all’articolo 31 capoverso 5.158
+157
+158
+
+RU 2001 2063
+Nuovo testo giusta il n. I dell’O del 14 gen. 2009, in vigore dal 1° mar. 2009
+(RU 2009 565).
+
+85
+
+455.1
+
+Protezione della natura e del paesaggio
+
 3 I requisiti di formazione di cui all’articolo 132 per i responsabili d’esperimento e di
 
 cui all’articolo 134 per le persone che eseguono esperimenti sugli animali non
@@ -6251,7 +6233,7 @@ del 1° luglio 1999.
 4 Le persone in grado di dimostrare che il 1° settembre 2008 detenevano già un cane
 
 sono esonerate, per tale cane, dall’attestato di competenza di cui all’articolo 68
-capoverso 2.158
+capoverso 2.159
 Art. 223
 
 Disposizioni transitorie per gli esperimenti sugli animali
@@ -6265,22 +6247,6 @@ prima del 1° luglio 2008 si applica il diritto previgente.
 3 Agli esperimenti sugli animali che l’autorità cantonale ha dichiarato non soggetti
 
 all’obbligo di autorizzazione prima del 1° settembre 2008 si applica il diritto previgente fino al 1° settembre 2011.
-
-156
-157
-
-RU 2001 2063
-Nuovo testo giusta il n. I dell’O del 14 gen. 2009, in vigore dal 1° mar. 2009
-(RU 2009 565).
-158 Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 3709).
-
-85
-
-455.1
-
-Protezione della natura e del paesaggio
-
 Art. 224
 
 Disposizione transitoria per la deroga all’obbligo di anestesia
@@ -6293,7 +6259,7 @@ Art. 225
 Altre disposizioni derogatorie
 
 Altre disposizioni transitorie figurano nell’allegato 5.
-Art. 225a159
+Art. 225a160
 
 Disposizioni transitorie della modifica del 23 ottobre 2013
 
@@ -6303,6 +6269,9 @@ sarie autorizzazioni secondo il nuovo articolo 101 dal 1° gennaio 2017.
 2 Entro il 1° gennaio 2017 devono essere soddisfatti i requisiti riguardanti la forma-
 
 zione:
+
+159
+
 a.
 
 del personale che accudisce animali in forme di accudimento professionale
@@ -6315,6 +6284,16 @@ per la cessione di animali secondo l’articolo 101 lettera c: secondo l’artic
 c.
 
 per la cura degli unghioni dei bovini e degli zoccoli dei cavalli a titolo professionale: secondo l’articolo 102 capoverso 5.
+
+Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 3709).
+160 Introdotto dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3709).
+
+86
+
+Protezione degli animali. O
+
+455.1
 
 3 Le detenzioni autorizzate prima dell’entrata in vigore della presente ordinanza
 
@@ -6335,17 +6314,12 @@ Art. 226
 capoverso 1 lettera a e gli articoli 3 primo periodo, 5b e 5d dell’allegato 6 cifra II/4
 entrano in vigore il 1° gennaio 2009.
 
-159
+87
 
-86
-
-Introdotto dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3709).
+Protezione della natura e del paesaggio
 
 455.1
-
-Protezione degli animali. O
-
-Allegato 1160
+Allegato 1161
 (art. 10)
 
 Requisiti minimi per la detenzione di animali domestici
@@ -6366,9 +6340,10 @@ Categoria animale
 2 Stabulazione in box
 21 Larghezza
 22 Lunghezza
-160
 
-87
+161
+
+88
 
 Vitelli
 
@@ -6483,9 +6458,9 @@ cm
 
 Aggiornato dal n. II dell’O del 14 gen. 2009 (RU 2009 565) e dal n. II cpv. 1 dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3709).
 
-Protezione della natura e del paesaggio. O
-
 455.1
+
+Protezione degli animali. O
 
 Categoria animale
 
@@ -6508,14 +6483,13 @@ animale
 321 Larghezza box, per animale
 322 Lunghezza box contro parete
 323 Lunghezza box contrapposti
-della posta di foraggiamento,
-33 Larghezza
+33 Larghezza della posta di foraggiamento,
 per animale
 34 Profondità della posta di foraggiamento
 inclusa la corsia10
 35 Corsia retrostante una fila di box10
 
-88
+89
 
 Vacche e primipare in gestazione
 avanzata1 con un’altezza al garrese di
@@ -6659,7 +6633,7 @@ cm
 
 26012
 
-Protezione degli animali. O
+Protezione della natura e del paesaggio
 
 455.1
 
@@ -6680,7 +6654,7 @@ Osservazioni sulla tabella 1 – Bovini
 12
 13
 
-89
+90
 
 Sono considerate in gestazione avanzata le vacche e le primipare nei due mesi prima del parto.
 Nelle stalle già esistenti il 1° settembre 2008 nelle regioni d’estivazione la posta deve essere larga 99 cm e lunga 152 cm in caso di posta corta o 185 cm in caso
@@ -6705,9 +6679,9 @@ Vale per le aree di foraggiamento di nuova realizzazione.
 Vale per le corsie di nuova realizzazione.
 Nelle stalle realizzate prima del 1° settembre 2008 è ammessa una tolleranza di 1 cm per gli archetti pieghevoli non fissati posteriormente.
 
-Protezione della natura e del paesaggio. O
-
 455.1
+
+Protezione degli animali. O
 
 Bovini su pavimenti completamente perforati
 Categoria animale
@@ -6757,7 +6731,7 @@ di foraggiamento e di riposo
 31 Superficie complessiva per capo5
 32 Superficie di riposo per capo8
 
-90
+91
 
 Suinetti svezzati
 
@@ -6869,9 +6843,9 @@ m2
 67
 3
 
-455.1
+Protezione della natura e del paesaggio
 
-Protezione degli animali. O
+455.1
 
 Categoria animale
 
@@ -6992,7 +6966,7 @@ Osservazioni sulla tabella 3 – Suini (eccettuati i minipig)
 10
 11
 
-91
+92
 
 Queste misure valgono per i suini tenuti in gruppi composti esclusivamente da capi della stessa età.
 Per i trogoli esistenti il 1° settembre 2008 sono sufficienti 40 cm.
@@ -7010,9 +6984,9 @@ Di cui almeno 2,25 m2 nel settore di riposo della scrofa e dei lattonzoli. Nei b
 deve essere presente una superficie di riposo adiacente di almeno 1,2 m2 con una larghezza minima di 65 cm e una lunghezza minima di 125 cm. La larghezza
 minima dei box parto deve essere di almeno 150 cm. I box di dimensioni inferiori a 170 cm devono essere privi di installazioni nei 150 cm posteriori del box.
 
-Protezione della natura e del paesaggio. O
-
 455.1
+
+Protezione degli animali. O
 
 Ovini
 
@@ -7116,7 +7090,7 @@ Categoria animale
 1
 11
 
-92
+93
 
 Stabulazione fissa
 Larghezza posta per capo
@@ -7149,9 +7123,9 @@ oltre 70 kg
 
 60
 
-455.1
+Protezione della natura e del paesaggio
 
-Protezione degli animali. O
+455.1
 
 Categoria animale
 
@@ -7270,7 +7244,7 @@ Osservazioni sulla tabella 5 – Caprini
 3
 4
 
-93
+94
 
 Per le capre femmine è determinante il peso in condizione di non gravidanza.
 Le poste non possono presentare perforazioni nella lunghezza minima prescritta.
@@ -7278,9 +7252,9 @@ Almeno il 75 per cento dello spazio deve essere superficie di riposo. L’80 per
 riposo.
 La superficie del box deve essere di almeno 1 m2.
 
-Protezione della natura e del paesaggio. O
-
 455.1
+
+Protezione degli animali. O
 
 Lama e alpaca
 
@@ -7351,7 +7325,7 @@ Altezza al garrese
 11
 12
 
-94
+95
 
 Superficie per cavallo
 Box singoli1, 2 o di gruppo1, 3, 4
@@ -7388,9 +7362,9 @@ m2
 12
 10,5
 
-455.1
+Protezione della natura e del paesaggio
 
-Protezione degli animali. O
+455.1
 
 Categoria animale
 
@@ -7457,8 +7431,8 @@ Valori di tolleranza5
 
 Area d’uscita per equino 3,7
 costantemente accessibile dalla stalla, superficie minima m2
-non adiacente alla stalla, superficie minima
 m2
+non adiacente alla stalla, superficie minima
 
 12
 18
@@ -7513,7 +7487,7 @@ Osservazioni sulla tabella 7 – Cavalli
 6
 7
 
-95
+96
 
 Per le giumente con puledri di almeno due mesi, la superficie deve essere aumentata almeno del 30 per cento. Questo vale anche per i box parto.
 La larghezza dei box singoli deve essere almeno 1,5 volte l’altezza al garrese.
@@ -7523,11 +7497,11 @@ Le scuderie esistenti il 1° settembre 2008 che rispettano i valori di tolleranz
 La superficie di riposo e l’area d’uscita devono essere sempre raggiungibili da un corridoio largo o da due corridoi più stretti.
 Per i gruppi di cavalli giovani composti da 2–5 capi, la superficie minima dell’area d’uscita corrisponde a quella prevista per 5 cavalli giovani.
 
-Protezione della natura e del paesaggio. O
+455.1
+
+Protezione degli animali. O
 
 8
-
-455.1
 
 La superficie delle aree d’uscita non adiacenti alla scuderia allestite in modo da essere utilizzabili con qualsiasi condizione del tempo non può superare gli
 800 m2, nemmeno se sono detenuti più di 5 cavalli. In caso di stabulazione libera in gruppo con un’area d’uscita sempre accessibile è consigliabile aggiungere
@@ -7620,7 +7594,7 @@ Categoria animale
 4
 41
 
-96
+97
 
 Dimensioni minime per parchi senza superfici sopraelevate:
 Superficie di base
@@ -7638,9 +7612,9 @@ Animali giovani di adulti di oltre 2,3 kg
 
 4800
 
-455.1
+Protezione della natura e del paesaggio
 
-Protezione degli animali. O
+455.1
 
 Categoria animale
 
@@ -7721,16 +7695,31 @@ cm2
 1500
 1200
 
-Osservazioni sulla tabella 8 – Conigli domestici, cifra 6
-6
-Per gli animali giovani tenuti con la madre dal 36° o dal 57° giorno di vita (cfr. osservazione 1) fino alla maturità sessuale valgono le superfici minime riportate
-nelle cifre 6 e 7.
+Osservazioni sulla tabella 8 – Conigli domestici
+1
+2
+3
+4
+5
 
-97
+98
 
-Protezione della natura e del paesaggio. O
+Coniglie madri con figliata fino al 35° giorno di vita, maschi, coniglie senza figliata. Sul doppio della superficie minima (box doppio) può essere tenuta una
+coniglia con la figliata fino al 56° giorno di vita dei piccoli.
+Non è necessario adeguare le gabbie costruite prima del 1° dicembre 1991 se hanno più dell’85 per cento della superficie di cui alla tabella 8 cifra 11.
+Su questa superficie si possono tenere uno o due animali adulti compatibili, senza figliata.
+Almeno il 35 per cento della superficie complessiva deve avere quest’altezza.
+Nei gruppi con più di cinque animali la zona in cui gli animali possono ritirarsi deve essere accessibile da più lati; nei gruppi con oltre dieci animali essa deve
+essere suddivisa.
 
 455.1
+
+Protezione degli animali. O
+
+6
+
+Per gli animali giovani tenuti con la madre dal 36° o dal 57° giorno di vita (cfr. osservazione 1) fino alla maturità sessuale valgono le superfici minime riportate
+nelle cifre 6 e 7.
 
 Volatili domestici
 Tab. 9-1
@@ -7807,10 +7796,6 @@ n
 
 30
 
-12 Posatoi
-121 Lunghezza dei posatoi, per animale
-122 Distanza orizzontale fra i posatoi3
-
 cm
 cm
 
@@ -7822,22 +7807,6 @@ cm
 
 14
 30
-
-–
-–
-
-13 Luogo di deposizione delle uova
-131 Nidi individuali: 1 nido per (n) animali
-132 Superficie nei nidi collettivi4: 1 m2 per (n) animali
-
-Animali –
-Animali –
-
-–
-–
-
-5
-100
 
 –
 –
@@ -7859,8 +7828,11 @@ alla mangiatoia o al nastro
 unità di detenzione
 117 Abbeveratoi a coppa con acqua a libera disposizione2),
 1 per (n) animali
+12 Posatoi
+121 Lunghezza dei posatoi, per animale
+122 Distanza orizzontale fra i posatoi3
 
-98
+99
 
 Animali da
 ingrasso
@@ -7868,16 +7840,11 @@ ingrasso
 –
 21
 
-455.1
-
-Protezione degli animali. O
+Protezione della natura e del paesaggio
 
 Tab. 9-1
 
-14
-141
-142
-143
+455.1
 
 Pollame domestico
 
@@ -7898,9 +7865,21 @@ Dall’11a alla 18a
 
 A partire dalla 19a
 
-50
-30
-12
+Animali –
+Animali –
+
+–
+–
+
+5
+100
+
+–
+–
+
+cm
+cm
+%
 
 50
 30
@@ -7909,6 +7888,19 @@ A partire dalla 19a
 50
 30
 12
+
+501
+30
+0
+
+13 Luogo di deposizione delle uova
+131 Nidi individuali: 1 nido per (n) animali
+132 Superficie nei nidi collettivi4: 1 m2 per (n) animali
+
+14
+141
+142
+143
 
 Superfici calpestabili5
 Altezza libera sopra la superficie6
@@ -7919,19 +7911,15 @@ Tab. 9-1
 
 Pollame domestico
 
-cm
-cm
-%
 Categoria
 animale
 
 Pulcini
 
-Animali giovani
-
-501
+50
 30
-0
+12
+Animali giovani
 
 Galline ovaiole e animali d’allevamento
 
@@ -7974,45 +7962,82 @@ lettiera x 10,3 animali)
 12,5 animali)+ ½ x (m2 superficie
 lettiera x 7 animali)
 
-3
-31
-32
-33
-34
-
-Superficie calpestabile per animale7 in pollai8 con
-Fino a 20 animali: peso totale/m2
-21–40 animali:
+3 Superficie calpestabile per animale7 in pollai8 con
+31 Fino a 20 animali: peso totale/m2
+32 21–40 animali:
 peso totale/m2
-41–80 animali:
-peso totale/m2
-peso totale/m2
-oltre 80 animali:
 
 kg
 kg
-kg
-kg
 
-–
-–
 –
 –
 
 –
 –
-–
-–
 
 –
 –
+
+100
+
 –
 –
 
+15
+20
+
+455.1
+
+Protezione degli animali. O
+
+Tab. 9-1
+
+Pollame domestico
+
+33 41–80 animali:
+34 oltre 80 animali:
 4
+
+peso totale/m2
+peso totale/m2
 
 Superfici calpestabili per il pollame riproduttore,
 per animale
+
+Categoria
+animale
+
+Pulcini
+
+Animali giovani
+
+Galline ovaiole e animali d’allevamento
+
+Fino al termine Dall’11a al termine
+della 10a
+della 18a settimana di vita
+settimana di
+vita
+
+Fino a 2 kg
+
+Oltre 2 kg
+
+kg
+kg
+
+–
+–
+
+–
+–
+
+–
+–
+
+–
+–
 
 cm2
 
@@ -8022,41 +8047,39 @@ cm2
 
 1400
 
-99
+Animali da
+ingrasso
 
-–
-–
-–
-–
-
-15
-20
 25
 30
 –
 
-Protezione della natura e del paesaggio. O
-
-455.1
-
 Osservazioni sulla tabella 9-1 – Pollame domestico
 1
+2
+3
+4
+5
+6
+7
+8
 
 Questi valori valgono per gli animali da ingrasso con un peso superiore a 2 kg. Per gli animali più piccoli possono essere adeguatamente ridotti.
 In presenza di abbeveratoi a coppa di grandi dimensioni l’USAV può autorizzare un numero maggiore di animali nell’ambito della procedura di autorizzazione
 degli impianti di stabulazione secondo l’articolo 82 capoverso 5.
-3 Misura dell’asse.
-4 Se i nidi non sono dotati di tende, per ogni nido collettivo vanno previste diverse aperture.
-5 Gli escrementi non devono rimanere sulle superfici calpestabili.
-2
-
-6
-
+Misura dell’asse.
+Se i nidi non sono dotati di tende, per ogni nido collettivo vanno previste diverse aperture.
+Gli escrementi non devono rimanere sulle superfici calpestabili.
 Per le voliere l’USAV può autorizzare altezze inferiori nell’ambito della procedura di autorizzazione degli impianti di stabulazione secondo l’articolo 82
 capoverso 5.
-7 L’unità di detenzione minima in caso di sperimentazione animale deve soddisfare almeno i criteri seguenti:
+L’unità di detenzione minima in caso di sperimentazione animale deve soddisfare almeno i criteri seguenti:
 Superficie di base 4000 cm2 per al massimo 2 animali; altezza 80 cm; settore coperto da lettiera: ⅓ della superficie; posatoi sopraelevati.
-8 Se gli animali da ingrasso dispongono di posatoi sopraelevati, l’USAV può adeguare di conseguenza la disposizione relativa alla densità di occupazione.
+Se gli animali da ingrasso dispongono di posatoi sopraelevati, l’USAV può adeguare di conseguenza la disposizione relativa alla densità di occupazione.
+
+101
+
+Protezione della natura e del paesaggio
+
 Tab. 9-2
 
 1
@@ -8069,9 +8092,9 @@ Tab. 9–3
 11
 12
 
-100
-
 Tacchini domestici
+
+455.1
 
 Fino al termine della 6a settimana di vita
 
@@ -8108,10 +8131,6 @@ una larghezza minima di 1 m e un’altezza minima di 1,8 m
 3,06
 75 % del parco interno6
 
-455.1
-
-Protezione degli animali. O
-
 Osservazioni sulla tabella 9-3 – Piccioni domestici
 1
 2
@@ -8121,6 +8140,8 @@ Osservazioni sulla tabella 9-3 – Piccioni domestici
 6
 7
 
+102
+
 Le superfici minime valgono per le coppie da allevamento e per i loro piccoli fino allo svezzamento.
 In caso di detenzione di animali adulti al di fuori del periodo di allevamento e di animali giovani, la densità di occupazione può essere aumentata del 50 %.
 Se vengono fatti uscire dal parco una volta al giorno per volare liberamente all’esterno: parco interno in m2 + 50 %; parco esterno non necessario.
@@ -8128,6 +8149,10 @@ Se possono sempre volare liberamente fuori dal parco nelle ore diurne: densità 
 0,4 m2 per le razze piccole.
 Il parco esterno è sempre accessibile durante le ore diurne.
 Anche nel parco esterno devono essere collocati a diverse altezze posatoi sopraelevati adeguati all’età e al comportamento degli animali.
+
+455.1
+
+Protezione degli animali. O
 
 Cani domestici
 
@@ -8197,31 +8222,32 @@ m2
 16
 6
 
-101
-
-Protezione della natura e del paesaggio. O
-
 3
-31
-
-455.1
 
 Se durante il giorno i cani sono tenuti all’aperto, in gruppo, con possibilità di ritirarsi, e se vengono portati in box singoli soltanto per riposare e
 dormire, le superfici dei box devono avere almeno le dimensioni seguenti:
-Superficie di base per un cane
 m2
 2,2
 4,3
 5
+Superficie di base per un cane
+
+31
 
 Osservazioni sulla tabella 10 – Cani domestici
 1
 2
 
+103
+
 Per i cani che non possono essere integrati in gruppi o che non socializzano con alcun conspecifico, occorre rispettare la superficie minima del box per due cani.
 Se una cagna deve essere tenuta nel canile con la sua cucciolata, fino allo svezzamento deve avere a disposizione, oltre alla superficie del canile, anche un box
 sempre accessibile di almeno 2 m2 se il suo peso è inferiore ai 20 kg, di 4 m2 se il suo peso è compreso tra 20 e 45 kg, di 5 m2 se il suo peso è superiore ai
 45 kg.
+
+Protezione della natura e del paesaggio
+
+455.1
 
 Gatti domestici
 
@@ -8255,27 +8281,20 @@ per escrementi per ogni gatto
 Osservazioni sulla tabella 11 – Gatti domestici
 1
 2
+3
 
-102
+104
 
 È indicato il numero massimo ammesso di gatti per unità di superficie. Gli animali giovani possono essere tenuti nello stesso spazio fino allo svezzamento.
 Detenzione individuale temporanea per al massimo tre settimane: 1 m2 di superficie calpestabile su tre livelli al massimo, di cui almeno 0,5 m2 di superficie di
 base. Altezza di 1 m su almeno il 35 per cento della superficie di base.
+Il rapporto fra lunghezza e larghezza può essere al massimo di 2:1.
 
 Protezione degli animali. O
 
-3
-
-103
-
-Il rapporto fra lunghezza e larghezza può essere al massimo di 2:1.
-
 455.1
 
-Protezione della natura e del paesaggio. O
-
-455.1
-Allegato 2161
+Allegato 2162
 (art. 10)
 
 Requisiti minimi per la detenzione di animali selvatici (con o senza autorizzazione)
@@ -8313,13 +8332,13 @@ delle esigenze della specie interessata, p. es. aprendo finestre o porte e soffi
 un’adeguata temperatura, la luce diretta del sole o illuminando il parco con una luce artificiale che presenti uno spettro luminoso simile a
 quello della luce naturale. In questo caso le dimensioni del parco interno devono corrispondere almeno a quelle di un parco esterno o, se
 
-161
+162
 
-104
+105
 
 Nuovo testo giusta il n. II cpv. 2 dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3709).
 
-Protezione degli animali. O
+Protezione della natura e del paesaggio
 
 455.1
 
@@ -8375,13 +8394,13 @@ O.
 Nella concezione e gestione del parco occorre tenere in considerazione le possibilità di arricchire l’ambiente in cui vivono gli animali
 (p. es. stimoli quali odori estranei, nuovi oggetti da manipolare).
 
-105
-
-Protezione della natura e del paesaggio. O
-
-P.
+106
 
 455.1
+
+Protezione degli animali. O
+
+P.
 
 Indipendentemente dalle istruzioni fornite in dettaglio nelle tabelle, i parchi devono essere mantenuti e gestiti tenendo in debita considerazione anche le esigenze climatiche e igieniche delle varie specie.
 
@@ -8403,8 +8422,8 @@ Parco internoa)
 (n)
 
 Superfi- Volume
-m3
 cieb)
+m3
 m2
 
 Superficieb)
@@ -8599,21 +8618,25 @@ c)
 2) 7) 8)
 7) 8)
 
-106
+107
+
+Protezione della natura e del paesaggio
 
 455.1
-
-Protezione degli animali. O
 
 Parchi per mammiferi
 
 Per gruppi fino a n animali
-Numero Parco esternoa)
 
 Specie animali
 
 Per ogni animale in
 piùa)
+
+Numero Parco esternoa)
+
+Parco internoa)
+
 Esterno
 
 Interno
@@ -8621,14 +8644,13 @@ Interno
 (n)
 
 Superfi- Volume
-m3
 cieb)
+m3
 m2
 
 Superficieb)
 m2
 
-Parco internoa)
 Volume
 m3
 
@@ -8882,34 +8904,30 @@ mie cappuccine
 
 2) 6) 14)
 
-107
-
-Protezione della natura e del paesaggio. O
+108
 
 455.1
+
+Protezione degli animali. O
 
 Parchi per mammiferi
 
 Per gruppi fino a n animali
-
-Specie animali
+Numero Parco esternoa)
 
 Per ogni animale in
 piùa)
-
-Numero Parco esternoa)
-
-Parco internoa)
-
 Esterno
 
 Interno
 
+Specie animali
+
 (n)
 
 Superfi- Volume
-cieb)
 m3
+cieb)
 m2
 
 Superficieb)
@@ -8922,12 +8940,10 @@ m2
 
 m2
 
-Requisiti particolari
-
 28
 
-c)d)e)
 Scimmie ragno, macachi
+c)d)e)
 Scimmie lanose, cercopitechi, entelli di piccola taglia, c)e)
 lemuri variegati
 
@@ -9170,7 +9186,7 @@ corpo superiore a 10 cm
 40
 41
 
-108
+109
 
 Porcellino d’India, Cavia porcellus
 Criceto, Mesocricetus sp.
@@ -9178,17 +9194,27 @@ Criceto, Mesocricetus sp.
 d)f)g)
 d)
 
-455.1
+Parco internoa)
 
-Protezione degli animali. O
+Requisiti particolari
+
+Protezione della natura e del paesaggio
+
+455.1
 
 Parchi per mammiferi
 
 Per gruppi fino a n animali
-Numero Parco esternoa)
 
 Per ogni animale in
 piùa)
+
+Requisiti particolari
+
+Numero Parco esternoa)
+
+Parco internoa)
+
 Esterno
 
 Interno
@@ -9196,8 +9222,8 @@ Interno
 (n)
 
 Superfi- Volume
-m3
 cieb)
+m3
 m2
 
 Superficieb)
@@ -9454,29 +9480,26 @@ c)
 1) 3) 18) 19)
 3) 18) 19)
 
-109
+110
 
 d)
 d)
 d)
 
-Parco internoa)
-
-Requisiti particolari
-
 c)
 c)
 c)
 c)
 c)
-
-Protezione della natura e del paesaggio. O
 
 455.1
+
+Protezione degli animali. O
 
 Parchi per mammiferi
 
 Per gruppi fino a n animali
+Numero Parco esternoa)
 
 Specie animali
 
@@ -9485,11 +9508,6 @@ Specie animali
 
 Per ogni animale in
 piùa)
-
-Numero Parco esternoa)
-
-Parco internoa)
-
 Esterno
 
 Interno
@@ -9497,13 +9515,14 @@ Interno
 (n)
 
 Superfi- Volume
-cieb)
 m3
+cieb)
 m2
 
 Superficieb)
 m2
 
+Parco internoa)
 Volume
 m3
 
@@ -9753,21 +9772,25 @@ c)e)
 1) 2) 11) 14) 18) 21) 22)
 2) 4) 14) 18)
 
-110
+111
+
+Protezione della natura e del paesaggio
 
 455.1
-
-Protezione degli animali. O
 
 Parchi per mammiferi
 
 Per gruppi fino a n animali
-Numero Parco esternoa)
 
 Specie animali
 
 Per ogni animale in
 piùa)
+
+Numero Parco esternoa)
+
+Parco internoa)
+
 Esterno
 
 Interno
@@ -9775,14 +9798,13 @@ Interno
 (n)
 
 Superfi- Volume
-m3
 cieb)
+m3
 m2
 
 Superficieb)
 m2
 
-Parco internoa)
 Volume
 m3
 
@@ -10033,25 +10055,21 @@ c)
 6), 15) 18)
 6) 18)
 
-111
-
-Protezione della natura e del paesaggio. O
+112
 
 455.1
+
+Protezione degli animali. O
 
 Parchi per mammiferi
 
 Per gruppi fino a n animali
+Numero Parco esternoa)
 
 Specie animali
 
 Per ogni animale in
 piùa)
-
-Numero Parco esternoa)
-
-Parco internoa)
-
 Esterno
 
 Interno
@@ -10059,13 +10077,14 @@ Interno
 (n)
 
 Superfi- Volume
-cieb)
 m3
+cieb)
 m2
 
 Superficieb)
 m2
 
+Parco internoa)
 Volume
 m3
 
@@ -10293,24 +10312,26 @@ c)e)
 1) 6) 11) 21) 53)
 1) 3)
 
-112
+113
+
+Protezione della natura e del paesaggio
 
 455.1
-
-Protezione degli animali. O
 
 Parchi per mammiferi
 
 Per gruppi fino a n animali
-Numero Parco esternoa)
 
 Specie animali
 
 Per ogni animale in
 piùa)
-Parco internoa)
 
 Requisiti particolari
+
+Numero Parco esternoa)
+
+Parco internoa)
 
 Esterno
 
@@ -10319,8 +10340,8 @@ Interno
 (n)
 
 Superfi- Volume
-m3
 cieb)
+m3
 m2
 
 Superficieb)
@@ -10552,25 +10573,21 @@ c)
 8)
 8) 27)
 
-113
-
-Protezione della natura e del paesaggio. O
+114
 
 455.1
+
+Protezione degli animali. O
 
 Parchi per mammiferi
 
 Per gruppi fino a n animali
+Numero Parco esternoa)
 
 Specie animali
 
 Per ogni animale in
 piùa)
-
-Numero Parco esternoa)
-
-Parco internoa)
-
 Esterno
 
 Interno
@@ -10578,13 +10595,14 @@ Interno
 (n)
 
 Superfi- Volume
-cieb)
 m3
+cieb)
 m2
 
 Superficieb)
 m2
 
+Parco internoa)
 Volume
 m3
 
@@ -10806,21 +10824,25 @@ c)e)
 6) 52)
 4) 6) 52)
 
-114
+115
+
+Protezione della natura e del paesaggio
 
 455.1
-
-Protezione degli animali. O
 
 Parchi per mammiferi
 
 Per gruppi fino a n animali
-Numero Parco esternoa)
 
 Specie animali
 
 Per ogni animale in
 piùa)
+
+Numero Parco esternoa)
+
+Parco internoa)
+
 Esterno
 
 Interno
@@ -10828,14 +10850,13 @@ Interno
 (n)
 
 Superfi- Volume
-m3
 cieb)
+m3
 m2
 
 Superficieb)
 m2
 
-Parco internoa)
 Volume
 m3
 
@@ -10974,7 +10995,7 @@ b)
 c)
 d)
 
-115
+116
 
 Se le dimensioni dei parchi sono indicate in termini di superficie di base e volume, l’altezza deve corrispondere ad almeno l’80 % del quoziente (volume/superficie di base), salvo diversa indicazione. Nei requisiti per ogni animale in più, il volume deve essere aumentato proporzionalmente alla superficie di
 base.
@@ -10982,7 +11003,7 @@ Se nella tabella 3 sono previste dimensioni minime per i bacini, tale superficie
 Per la detenzione privata è necessaria un’autorizzazione secondo l’articolo 89.
 Se gli animali sono tenuti in centri autorizzati di detenzione di animali da laboratorio, la detenzione deve soddisfare almeno i requisiti di cui all’allegato 3.
 
-Protezione della natura e del paesaggio. O
+Protezione degli animali. O
 
 e)
 f)
@@ -11012,7 +11033,7 @@ Requisiti particolari
 14)
 15)
 
-116
+117
 
 Possibilità di scavare nel suolo.
 Possibilità di arrampicarsi su rami o rocce, a seconda della specie. Lo spessore dei rami dovrebbe corrispondere agli organi prensili dell’animale.
@@ -11036,7 +11057,7 @@ plastica e nascondendo il cibo in posti sempre diversi. I primati devono essere 
 A seconda della specie, luoghi sopraelevati ove potersi sdraiare (p. es. tamandua, scoiattoli giganti, felini) oppure luoghi di osservazione (lontre, manguste,
 ecc.).
 
-Protezione degli animali. O
+Protezione della natura e del paesaggio
 
 16)
 17)
@@ -11062,7 +11083,7 @@ Protezione degli animali. O
 37)
 38)
 
-117
+118
 
 455.1
 
@@ -11095,7 +11116,7 @@ Vacche in detenzione comune; è possibile tenerle legate per breve tempo solo pe
 zampe o per trattamenti veterinari.
 Struttura del suolo morbida ed elastica, con zona paludosa che permetta un accesso permanente all’acqua.
 
-Protezione della natura e del paesaggio. O
+Protezione degli animali. O
 
 39)
 40)
@@ -11134,11 +11155,11 @@ limatura degli artigli deve essere assicurata anche con attrezzature adeguate.
 55) Possono essere offerti anche ripiani se la superficie di base minima viene rispettata. L’altezza interna utilizzabile tra il suolo e il primo ripiano deve in tal caso
 corrispondere almeno alla semplice lunghezza del corpo (senza coda) di un animale adulto.
 
-118
+119
+
+Protezione della natura e del paesaggio
 
 455.1
-
-Protezione degli animali. O
 
 Parchi per uccelli
 
@@ -11182,12 +11203,6 @@ m2
 Superficie
 m2
 
-2
-3
-6
-2
-2
-
 1100
 1600
 500
@@ -11230,22 +11245,6 @@ m2
 2)34) 24) 26)
 1) 3) 24) 25) 26)
 
-12
-
-100
-
-45
-
-90
-
-3
-
-–
-
-3
-
-6) 7)
-
 1
 
 Struzzo comune
@@ -11264,9 +11263,31 @@ e)
 e)
 e)
 
+2
+3
+6
+2
+2
+
 5
 
 e)g)
+
+12
+
+100
+
+45
+
+90
+
+3
+
+–
+
+3
+
+6) 7)
 
 6
 
@@ -11436,11 +11457,11 @@ e)
 7) 10) 11)
 4) 7) 8) 10) 11)
 
-119
-
-Protezione della natura e del paesaggio. O
+120
 
 455.1
+
+Protezione degli animali. O
 
 Parchi per uccelli
 
@@ -11732,11 +11753,11 @@ e)f)
 5) 14) 16) 18) 19) 20)
 22)
 
-120
+121
+
+Protezione della natura e del paesaggio
 
 455.1
-
-Protezione degli animali. O
 
 Parchi per uccelli
 
@@ -11954,12 +11975,12 @@ Osservazioni sulla tabella 2 (Uccelli)
 a)
 b)
 
-121
+122
 
 Se nella colonna «Per ogni animale in più» non vi è alcuna indicazione, significa che in linea di massima non si possono tenere più di n animali.
 Se le dimensioni dei parchi sono indicate in termini di superficie di base e volume, l’altezza deve corrispondere ad almeno l’80 % del quoziente (volume/superficie di base), salvo diversa indicazione. Nei requisiti per ogni animale in più, il volume deve essere aumentato proporzionalmente alla superficie di base.
 
-Protezione della natura e del paesaggio. O
+Protezione degli animali. O
 
 c)
 d)
@@ -12003,9 +12024,9 @@ occorre prevedere un accesso al parco esterno o alle passeggiate («parata dei p
 11) Per le specie che non sopportano bene l’inverno deve essere disponibile un parco interno.
 12) Il parco interno deve essere collegato al parco esterno.
 
-122
+123
 
-Protezione degli animali. O
+Protezione della natura e del paesaggio
 
 455.1
 
@@ -12031,9 +12052,9 @@ sparso il mangime.
 ovaiole, di deporre indisturbate le uova in un nido o in un nascondiglio. Per i gruppi di oltre 10 animali devono essere disponibili per ogni parco almeno 2
 dispositivi di alimentazione e di abbeveraggio.
 
-123
+124
 
-Protezione della natura e del paesaggio. O
+Protezione degli animali. O
 
 455.1
 
@@ -12222,16 +12243,16 @@ Platanistidi asiaticib)
 2) 3) 4)
 2) 5)
 
-124
+125
 
 Per ogni animale in piùa) Requisiti particolari
 
 6)
 7)
 
-455.1
+Protezione della natura e del paesaggio
 
-Protezione degli animali. O
+455.1
 
 Bacini per mammiferi
 
@@ -12290,7 +12311,7 @@ Requisiti particolari
 6)
 7)
 
-125
+126
 
 Le dimensioni indicate sono applicabili unicamente ai bacini. È inoltre richiesta una parte di terreno adeguata. Dimensioni minime per animale: foca, 10 m2;
 leone marino, otaria, elefante marino e tricheco, 15 m2.
@@ -12303,9 +12324,9 @@ di acqua.
 Il bacino deve essere dotato di legno che i castori possono rosicchiare. Il legno deve essere rinnovato periodicamente.
 Il parco interno deve disporre anche di un bacino.
 
-Protezione della natura e del paesaggio. O
-
 455.1
+
+Protezione degli animali. O
 
 Bacini per uccelli
 
@@ -12339,10 +12360,10 @@ Requisiti particolari
 3
 
 Pinguini di grossa taglia (a partire dal pigoscelide papua)a) 12
+12
 Pigoscelide di Adeliaa)
-12
-12
 Pinguini di piccola tagliaa)
+12
 
 15
 15
@@ -12422,12 +12443,12 @@ Requisiti particolari
 1)
 2)
 
-126
+127
 
 Bacino con sponda alta e uscita.
 Profondità variabile con bassofondo.
 
-Protezione degli animali. O
+Protezione della natura e del paesaggio
 
 455.1
 
@@ -12464,11 +12485,11 @@ E.
 
 È indicata la profondità dell’acqua nel punto più basso del bacino. Per alcune specie devono inoltre essere disponibili settori meno profondi.
 
-127
-
-Protezione della natura e del paesaggio. O
+128
 
 455.1
+
+Protezione degli animali. O
 
 Rettili
 Parchi per rettili
@@ -12483,7 +12504,7 @@ Specie animali
 
 5
 
-128
+129
 
 Testudinidi (Testudinidae)
 a)
@@ -12627,9 +12648,7 @@ determinate specie 1)
 
 3) 5) 9) 12)
 
-455.1
-
-Protezione degli animali. O
+Protezione della natura e del paesaggio
 
 Parchi per rettili
 
@@ -12642,7 +12661,7 @@ Specie animali
 
 9
 
-129
+130
 
 Tartarughe dal guscio molle (Trionychidae)
 Tartarughe dal guscio molle di grossa taglia
@@ -12666,6 +12685,8 @@ Emydoidea blandingii, Emys spp.,
 Glyptemys spp., Graptemys spp., Malaclemys
 terrapin, Pseudemys spp., Deirochelys spp.,
 Trachemys spp.)
+
+455.1
 
 Per gruppi fino a n animali
 Numero Terreno
@@ -12768,9 +12789,9 @@ determinate specie 4)
 3) 5) 9) 18) 26)
 determinate specie 4)
 
-Protezione della natura e del paesaggio. O
-
 455.1
+
+Protezione degli animali. O
 
 Parchi per rettili
 
@@ -12785,7 +12806,7 @@ Furcifer, Kinyongia, Nadzikambia)
 15 Camaleonti nani terricoli
 (Brookesia, Rhampholeon, Rieppeleon)
 
-130
+131
 
 (n)
 
@@ -12917,8 +12938,8 @@ a)
 3)5) 8) 9) 15) 26)
 
 Pleurodira (Pleurodira)
-a)
 10 Pelomedusidae (Pelomedusidae)
+a)
 (Pelomedusa subrufa, Pelusios spp.)
 a)
 11 Tartarughe collo di serpente (Chelidae)
@@ -12941,9 +12962,9 @@ Specie animali
 
 Numero Terreno
 
-455.1
+Protezione della natura e del paesaggio
 
-Protezione degli animali. O
+455.1
 
 Parchi per rettili
 
@@ -12993,7 +13014,7 @@ C. pectinata, C. similis, Cyclura spp.)
 25 Lucertola vivipara, algiroidi
 (Zootoca vivipara, Algyroides spp.)
 
-131
+132
 
 a)
 a)
@@ -13131,9 +13152,9 @@ vivono tra le rocce 5)
 determinate specie 4) 13)
 1) 3) 13)
 
-Protezione della natura e del paesaggio. O
-
 455.1
+
+Protezione degli animali. O
 
 Parchi per rettili
 
@@ -13184,7 +13205,7 @@ Cordilidi (Cordylidae)
 Pseudocordylus spp.),
 platisauri (Platysaurus spp.)
 
-132
+133
 
 Per ogni animale in più
 
@@ -13331,9 +13352,9 @@ LC
 3) 8) 9)
 determinate specie 13) 26)
 
-455.1
+Protezione della natura e del paesaggio
 
-Protezione degli animali. O
+455.1
 
 Parchi per rettili
 
@@ -13366,26 +13387,26 @@ a)
 
 Varani (Varanidae)
 36 Varani terricoli di grossa taglia provenienti a)
-dalle zone aride162
+dalle zone aride163
 37 Varani terricoli di grossa taglia provenienti da a)
 zone semiaride e umide
 (V. bengalensis, V. komodoensis,
 V. nebulosus)
 38 Varani arboricoli di grossa taglia provenienti a)
-da zone umide163
+da zone umide164
 a)
 39 Varani semiacquatici di grossa taglia
 (Varanus niloticus, V. ornatus, V. salvator)
-a)
 40 Varani acquatici (V. mertens)
+a)
 41 Varani erbivori di grossa taglia
 a)
 (V. mabitang, V. olivaceus)
 
-162
 163
+164
 
-133
+134
 
 Per ogni animale in più
 
@@ -13528,9 +13549,9 @@ Varanus albigularis, V. exanthematicus, V. giganteus, V. gouldii, V. griseus, V.
 Varanus caerulivirens, V. cerambonensis, V. doreanus, V. dumerilii, V. finschi, V. indicus, V. jobiensis, V. juxtindicus, V. melinus, V. rudicollis, V. salvadorii,
 V. spinulosus, V. yuwonoi.
 
-Protezione della natura e del paesaggio. O
-
 455.1
+
+Protezione degli animali. O
 
 Parchi per rettili
 
@@ -13572,7 +13593,7 @@ LC
 Requisiti particolari
 
 Pitonidi (Pythonidae) e boidi (Boidae)
-42 Boidi di grossa taglia164
+42 Boidi di grossa taglia165
 
 a)
 
@@ -13746,15 +13767,15 @@ Pseudohaje goldii)
 50 Cobra reale (Ophiophagus hannah)
 51 Cobra d’acqua (Boulengerina annulata)
 
-164
+165
 
-134
+135
 
 Epicrates angulifer, Liasis olivaceus, L. oenpelliensis, L. papuanus, Morelia amethistina, M. boeleni, Python molurus, P. natalensis, P. reticulatus, P. sebae.
 
-455.1
+Protezione della natura e del paesaggio
 
-Protezione degli animali. O
+455.1
 
 Parchi per rettili
 
@@ -13830,7 +13851,7 @@ Vipere (Viperidae)
 54 Atractaspididae
 55 Vipere e crotali terricoli
 (Viperinae e Crotalinae)
-56 Viperidi e crotalini165
+56 Viperidi e crotalini166
 
 a)
 a)
@@ -13914,7 +13935,7 @@ determinate specie 13)
 4) 11) 12) 13) 23)
 
 Coccodrilli (Crocodilia)
-59 Alligatori, gaviali, caimani, coccodrilli166
+59 Alligatori, gaviali, caimani, coccodrilli167
 
 a)
 
@@ -13960,15 +13981,15 @@ a)
 58 Mocassino acquatico
 (Agkistrodon piscivorus)
 
-165
 166
+167
 
-135
+136
 
 Bitis peringueyi, B. schneideri, Cerastes spp., Crotalus cerastes, Eristicophis macmahoni, Pseudocerastes persicus.
 Alligatori, caimani, coccodrilli, gaviali, Mecistops, Melanosuchus, Paleosuchus, Osteolaemus, Tomistoma.
 
-Protezione della natura e del paesaggio. O
+Protezione degli animali. O
 
 455.1
 
@@ -13996,7 +14017,7 @@ Requisiti particolari
 16)
 17)
 
-136
+137
 
 Possibilità supplementare di uscire all’aperto fintantoché le condizioni meteorologiche lo consentono.
 Determinate specie devono poter fare il bagno in un bacino o in una piscina riscaldabile di dimensioni sufficienti; ciò vale anche per i parchi utilizzati per
@@ -14020,7 +14041,7 @@ Il parco deve essere ben areato (minimo 2 lati con recinzione in rete).
 Deve esserci un impianto di climatizzazione; ciò vale anche per i bacini.
 Il bacino deve avere una profondità massima di 0,6 m.
 
-Protezione degli animali. O
+Protezione della natura e del paesaggio
 
 18)
 19)
@@ -14042,11 +14063,11 @@ associazione.
 25) Deve essere dimostrata la capacità di fornire una quantità sufficiente di cibo adeguato alla specie.
 26) Per determinate specie attive di giorno occorre utilizzare lampade chiare (p. es. LED, HQL, HQI o lampade comparabili) per illuminare i luoghi di riscaldamento, tranne nel caso in cui gli animali siano tenuti all’aperto o in parchi con irraggiamento solare diretto. Non è consentito utilizzare esclusivamente il riscaldamento a terra o lampade a raggi infrarossi.
 
-137
-
-Protezione della natura e del paesaggio. O
+138
 
 455.1
+
+Protezione degli animali. O
 
 Anfibi
 Osservazioni preliminari
@@ -14081,7 +14102,7 @@ Specie animali
 1
 2
 
-138
+139
 
 Ilidi (Hylidae), iperolidi (Hyperolidae) e
 racoforidi (Rhacophoridae)
@@ -14157,9 +14178,7 @@ determinate specie 6)
 1) 2) 3) 4)
 determinate specie 6)
 
-455.1
-
-Protezione degli animali. O
+Protezione della natura e del paesaggio
 
 Parchi per anfibi
 
@@ -14178,7 +14197,7 @@ Specie animali
 
 9
 
-139
+140
 
 Dendrobatidi (Dendrobatidae)
 Dendrobatidi terricoli
@@ -14198,6 +14217,8 @@ tropicali e subtropicali, come rospo delle canne
 (Bufo marinus), rospo di Glennifer e rospo
 macchiato (Bufo pardalis, B. guttatus)
 Rospo del deserto di Sonora (Bufo alvarius)
+
+455.1
 
 Per gruppi fino a n animalia)
 
@@ -14343,9 +14364,9 @@ Bacino
 
 1) 2) 3) 7) 8)
 
-Protezione della natura e del paesaggio. O
-
 455.1
+
+Protezione degli animali. O
 
 Parchi per anfibi
 
@@ -14478,14 +14499,14 @@ a)
 b)
 c)
 
-140
+141
 
 Gli animali possono essere tenuti temporaneamente in parchi strutturati più piccoli in caso di quarantena, per il trattamento di malattia o di infortunio, per
 l’adattamento, per la riproduzione e l’allevamento, nonché per il letargo o l'estivazione.
 L’indicazione riguarda l’altezza media dei parchi; in certi punti essi possono essere più alti o più bassi.
 Per la detenzione privata è necessaria un’autorizzazione secondo l’articolo 89.
 
-Protezione degli animali. O
+Protezione della natura e del paesaggio
 
 455.1
 
@@ -14505,11 +14526,11 @@ un parco di dimensioni minime.
 10) Il bacino per gli animali che vivono prevalentemente in acqua deve avere un’infrastruttura sufficiente e offrire loro possibilità di nascondersi.
 11) Clima soggetto a forti variazioni stagionali. Forte calo della temperatura durante la notte.
 
-141
-
-Protezione della natura e del paesaggio. O
+142
 
 455.1
+
+Protezione degli animali. O
 
 Requisiti minimi per la detenzione e il trasporto di pesci commestibili e da ripopolamento
 
@@ -14625,7 +14646,7 @@ mg/l
 20
 6,5–9,0
 
-142
+143
 
 12
 
@@ -14638,10 +14659,9 @@ mg/l
 20
 6,5–9,0
 
+Protezione della natura e del paesaggio
+
 455.1
-
-Protezione degli animali. O
-
 Detenzione
 
 Trasporto
@@ -14725,11 +14745,11 @@ E.
 
 Per lunghezza del corpo si intende, nel caso dei pesci, la lunghezza complessiva.
 
-143
-
-Protezione della natura e del paesaggio. O
+144
 
 455.1
+
+Protezione degli animali. O
 
 Requisiti minimi per la detenzione di pesci a scopi ornamentalia)
 
@@ -14773,36 +14793,26 @@ a)
 b)
 c)
 
-144
+145
 
 Per la detenzione professionale è necessaria un’autorizzazione ai sensi dell’articolo 90.
 In almeno due terzi della superficie di base del recinto la profondità dell’acqua non può essere inferiore alla LC del pesce più grande.
 La lunghezza dei lati non deve essere inferiore a 15 cm.
 
-Protezione degli animali. O
+Protezione della natura e del paesaggio
 
 455.1
-
 Allegato 3
 (art. 10)
 
 Requisiti minimi per la detenzione di animali da laboratorio
 Osservazioni preliminari
 Le osservazioni preliminari di cui all’allegato 2 si applicano anche all’allegato 3.
-
-145
-
-Protezione della natura e del paesaggio. O
-
-455.1
-
 Roditori non utilizzati per l’allevamento: topi, ratti, criceti, gerbilli, porcellini d’India
 
 Tabella 1
 
 I valori valgono per parchi o locali ventilati. Negli altri casi valgono i valori di cui all’allegato 2.
-Specie, peso
-
 Superficie minima per ogni
 unità di detenzione
 cm2
@@ -14867,9 +14877,29 @@ Ratto (Rattus norvegicus)
 1) 3) 5) 6)
 1) 3) 5) 6)
 
+Specie, peso
+
 Criceto (Mesocricetus sp.; Cricetulus griseus)
-< 60 g
-> 60 g
+
+146
+
+Osservazioni
+
+455.1
+
+Protezione degli animali. O
+
+Superficie minima per ogni
+unità di detenzione
+cm2
+
+Superficie per animale
+
+Altezza
+
+cm2
+
+cm
 
 800
 800
@@ -14920,11 +14950,12 @@ Porcellino d’India (Cavia porcellus)
 1) 2) 3) 4)
 1) 2) 3) 4)
 
-146
+Specie, peso
+
+< 60 g
+> 60 g
 
 Osservazioni
-
-Protezione degli animali. O
 
 Osservazioni sulla tabella 1 – (Piccoli roditori non utilizzati per l’allevamento)
 1)
@@ -14946,9 +14977,7 @@ Possibilità di arrampicarsi, p.es. coperchio con griglia, supporto verticale.
 Lettiera adeguata per scavare una cavità o un tunnel non trasparente di almeno 20 cm di lunghezza che termina con una cavità in cui gli animali possono
 dormire.
 
-455.1
-
-Protezione della natura e del paesaggio. O
+Protezione della natura e del paesaggio
 
 455.1
 
@@ -14957,13 +14986,25 @@ Roditori utilizzati per l’allevamento: topi, ratti, criceti, gerbilli, porcell
 Tabella 2
 
 I valori valgono per parchi o locali ventilati. Negli altri casi valgono i valori di cui all’allegato 2.
+Specie, peso
+
+Topo (Mus musculus)
+Ratto (Rattus norvegicus)
+300–400 g
+> 400 g
+Criceto (Mesocricetus sp.; Cricetulus griseus)
+Gerbillo della Mongolia (Meriones sp.)
+Porcellino d’India (Cavia porcellus)
+
+148
+
 Superficie minima per ogni
 unità di detenzione
 cm2
 
 Altezza
 
-Topo (Mus musculus)
+Osservazioni
 
 500
 
@@ -14971,48 +15012,23 @@ Topo (Mus musculus)
 
 1) 3) 5) 6) 8) 9)
 
-Ratto (Rattus norvegicus)
-300–400 g
-> 400 g
-
 800
 1500
-
-18
-20
-
-1) 3) 5) 6) 10)
-1) 3) 5) 6) 10)
-
-Criceto (Mesocricetus sp.; Cricetulus griseus)
-
 800
-
-18
-
-1) 3) 5) 6) 11)
-
-Gerbillo della Mongolia (Meriones sp.)
-
 1500
-
-20
-
-1) 3) 5) 7) 8)
-
-Porcellino d’India (Cavia porcellus)
-
 3800
 
+18
+20
+18
+20
 30
 
+1) 3) 5) 6) 10)
+1) 3) 5) 6) 10)
+1) 3) 5) 6) 11)
+1) 3) 5) 7) 8)
 1) 2) 3) 4) 8) 12)
-
-Specie, peso
-
-148
-
-Osservazioni
 
 cm
 
@@ -15046,7 +15062,7 @@ la superficie per ogni madre può essere ridotta a 900 cm2.
 
 149
 
-Protezione della natura e del paesaggio. O
+Protezione della natura e del paesaggio
 
 455.1
 
@@ -15188,10 +15204,10 @@ Altezza
 
 cm
 
-Protezione della natura e del paesaggio. O
+Protezione della natura e del paesaggio
 
 455.1
-Allegato 4167
+Allegato 4168
 (art. 165 cpv. 1 lett. f)
 
 Spazio minimo per il trasporto di animali da reddito
@@ -15199,7 +15215,7 @@ Osservazioni preliminari
 Le misure indicano lo spazio minimo medio per animale, non sono ammesse misure inferiori.
 A seconda della durata del trasporto, delle condizioni degli animali e delle condizioni climatiche può essere necessario aumentare i valori minimi.
 
-167
+168
 
 152
 
@@ -15297,7 +15313,7 @@ Oltre 200 kg
 
 153
 
-Protezione della natura e del paesaggio. O
+Protezione della natura e del paesaggio
 
 455.1
 
@@ -15475,10 +15491,10 @@ giorno
 
 10
 
-Protezione della natura e del paesaggio. O
+Protezione della natura e del paesaggio
 
 455.1
-Allegato 5168
+Allegato 5169
 (art. 225)
 
 Disposizioni transitorie
@@ -15486,7 +15502,7 @@ Osservazioni preliminari
 Nella colonna C sono indicati i periodi transitori relativi agli articoli elencati qui di seguito. Tali periodi transitori valgono soltanto per il campo
 d’applicazione menzionato nella colonna D. Durante il periodo transitorio devono essere osservate le condizioni di cui alla colonna E.
 
-168
+169
 
 156
 
@@ -15586,6 +15602,16 @@ l’art. 224
 
 Art. 35 cpv. 3
 
+Divieto di installare nuove poste con gioghi 5 anni
+elettrici
+
+8
+
+Art. 35 cpv. 4
+lett. c
+
+Utilizzo di trasformatori autorizzati
+
 Cifra
 
 157
@@ -15593,10 +15619,12 @@ Cifra
 Fino al
 31.12.2009
 
-Divieto di installare nuove poste con gioghi 5 anni
-elettrici
+5 anni
 
-Protezione della natura e del paesaggio. O
+Detenzioni di animali esistenti
+il 1° settembre 2008
+
+Protezione della natura e del paesaggio
 
 455.1
 
@@ -15626,18 +15654,6 @@ Campo d’applicazione
 della disposizione transitoria
 
 Condizioni durante il periodo transitorio
-
-8
-
-Art. 35 cpv. 4
-lett. c
-
-Utilizzo di trasformatori autorizzati
-
-5 anni
-
-Detenzioni di animali esistenti
-il 1° settembre 2008
 
 9
 
@@ -15706,9 +15722,21 @@ beneficiano di una deroga
 
 Art. 40 cpv. 3
 
-Separazione dei vitelli in caso di stabulazione fissa delle madri o delle nutrici
+Separazione dei vitelli in caso di
+stabulazione fissa delle madri o delle
+nutrici
 
 5 anni
+
+Detenzioni di animali esistenti
+il 1° settembre 2008
+
+15
+
+Art. 41 cpv. 2
+secondo periodo
+
+Bordo rialzato nei box di riposo per i bovini 5 anni
 
 Detenzioni di animali esistenti
 il 1° settembre 2008
@@ -15753,16 +15781,6 @@ Campo d’applicazione
 della disposizione transitoria
 
 Condizioni durante il periodo transitorio
-
-15
-
-Art. 41 cpv. 2
-secondo periodo
-
-Bordo rialzato nei box di riposo per i bovini 5 anni
-
-Detenzioni di animali esistenti
-il 1° settembre 2008
 
 16
 
@@ -15822,12 +15840,10 @@ esistenti il
 
 Art. 49 cpv. 2
 
-Evitare tra i suini il reciproco allontanamento dal trogolo durante il pasto
+Evitare tra i suini il reciproco
+allontanamento dal trogolo durante il pasto
 
 15 anni
-
-Detenzioni di animali esistenti
-il 1° settembre 2008
 
 Cifra
 
@@ -15843,8 +15859,10 @@ essere di:
 Nei box di allevamento dei suinetti solo due terzi
 della superficie possono avere i pavimenti perforati
 (con fenditure o fori).
+Detenzioni di animali esistenti
+il 1° settembre 2008
 
-Protezione della natura e del paesaggio. O
+Protezione della natura e del paesaggio
 
 455.1
 
@@ -15865,9 +15883,10 @@ un periodo transitorio
 
 Periodo
 transitorio a
-partire dalla
-data dell’entrata in
-vigore
+partire
+dalla data
+dell’entrata
+in vigore
 
 Campo d’applicazione
 della disposizione transitoria
@@ -15894,9 +15913,6 @@ Art. 55 cpv. 1
 Uscita per i caprini tenuti legati
 
 2 anni
-
-Detenzioni di animali esistenti
-il 1° settembre 2008
 
 23
 
@@ -15945,6 +15961,19 @@ Aree d’uscita per i cavalli
 Detenzioni di animali esistenti
 il 1° settembre 2008
 
+27
+
+Art. 61 cpv. 4
+
+Uscita per le giumente d’allevamento con
+puledri, per i cavalli giovani e altri cavalli
+non utilizzati
+
+5 anni
+
+Detenzioni di animali esistenti
+il 1° settembre 2008
+
 Cifra
 
 160
@@ -15956,6 +15985,8 @@ nel periodo di foraggiamento invernale.
 2. Non possono essere tenuti legati ininterrottamente per oltre due settimane.
 3. L’uscita in inverno deve essere concessa entro il
 1° settembre 2010
+Detenzioni di animali esistenti
+il 1° settembre 2008
 
 455.1
 
@@ -15978,27 +16009,15 @@ un periodo transitorio
 
 Periodo
 transitorio a
-partire dalla
-data dell’entrata in
-vigore
+partire
+dalla data
+dell’entrata
+in vigore
 
 Campo d’applicazione
 della disposizione transitoria
 
 Condizioni durante il periodo transitorio
-
-27
-
-Art. 61 cpv. 4
-
-Uscita per le giumente d’allevamento con
-puledri, per i cavalli giovani e altri cavalli
-non utilizzati
-
-5 anni
-
-Detenzioni di animali esistenti
-il 1° settembre 2008
 
 28
 
@@ -16021,9 +16040,6 @@ Art. 63
 Divieto dell’uso di filo spinato
 
 2 anni
-
-Detenzioni di animali esistenti
-il 1° settembre 2008
 
 30
 
@@ -16052,50 +16068,6 @@ piccioni domestici
 Detenzioni di animali esistenti
 il 1° settembre 2008
 
-Cifra
-
-161
-
-Su richiesta del detentore di animali, l’autorità cantonale può prorogare il periodo transitorio per le
-aziende professionali esistenti il 1° luglio 2001 non
-oltre il 1° settembre 2023 se:
-1. l’area d’uscita necessaria non può essere allestita
-per mancanza di spazio;
-2. di norma i cavalli vengono utilizzati ogni giorno;
-3. l’azienda conta più di 10 cavalli; e
-4. sono adempiuti gli altri requisiti previsti dalla
-presente ordinanza.
-
-Protezione della natura e del paesaggio. O
-
-455.1
-
-A
-
-B
-
-C
-
-D
-
-E
-
-Articolo
-
-Contenuto della disposizione per la quale è previsto
-un periodo transitorio
-
-Periodo
-transitorio a
-partire dalla
-data dell’entrata in
-vigore
-
-Campo d’applicazione
-della disposizione transitoria
-
-Condizioni durante il periodo transitorio
-
 32
 
 Art. 66 cpv. 3 lett. d
@@ -16117,6 +16089,53 @@ Art. 68 cpv. 1
 Formazione prima dell’acquisto di un cane
 
 2 anni
+
+Cifra
+
+161
+
+Su richiesta del detentore di animali, l’autorità cantonale può prorogare il periodo transitorio per le
+aziende professionali esistenti il 1° luglio 2001 non
+oltre il 1° settembre 2023 se:
+1. l’area d’uscita necessaria non può essere allestita
+per mancanza di spazio;
+2. di norma i cavalli vengono utilizzati ogni giorno;
+3. l’azienda conta più di 10 cavalli; e
+4. sono adempiuti gli altri requisiti previsti dalla
+presente ordinanza.
+Detenzioni di animali esistenti
+il 1° settembre 2008
+
+Protezione della natura e del paesaggio
+
+455.1
+
+A
+
+B
+
+C
+
+D
+
+E
+
+Articolo
+
+Contenuto della disposizione per la quale è previsto
+un periodo transitorio
+
+Periodo
+transitorio a
+partire
+dalla data
+dell’entrata
+in vigore
+
+Campo d’applicazione
+della disposizione transitoria
+
+Condizioni durante il periodo transitorio
 
 34
 
@@ -16171,45 +16190,8 @@ tenuti animali da laboratorio
 
 2 anni
 
-Cifra
-
-162
-
 Detenzioni di animali esistenti
 il 1° settembre 2008
-
-Detenzioni di animali esistenti
-il 1° settembre 2008
-
-455.1
-
-Protezione degli animali. O
-
-A
-
-B
-
-C
-
-D
-
-E
-
-Articolo
-
-Contenuto della disposizione per la quale è previsto
-un periodo transitorio
-
-Periodo
-transitorio a
-partire dalla
-data dell’entrata in
-vigore
-
-Campo d’applicazione
-della disposizione transitoria
-
-Condizioni durante il periodo transitorio
 
 40
 
@@ -16245,6 +16227,44 @@ di animali
 
 2 anni
 
+Cifra
+
+162
+
+Detenzioni di animali esistenti
+il 1° settembre 2008
+
+455.1
+
+Protezione degli animali. O
+
+A
+
+B
+
+C
+
+D
+
+E
+
+Articolo
+
+Contenuto della disposizione per la quale è previsto
+un periodo transitorio
+
+Periodo
+transitorio a
+partire
+dalla data
+dell’entrata
+in vigore
+
+Campo d’applicazione
+della disposizione transitoria
+
+Condizioni durante il periodo transitorio
+
 43
 
 Art. 165 cpv. 1
@@ -16253,6 +16273,9 @@ lett. h
 Griglia sui veicoli di trasporto e i rimorchi
 
 2 anni
+
+Veicoli e rimorchi esistenti il
+1° settembre 2008
 
 44
 
@@ -16285,18 +16308,26 @@ Riconoscimento dei corsi per formatori
 Formazione per i detentori
 di cani
 
+47
+
+Art. 205 lett. c
+
+Attestazione del controllo esterno di qualità 2 anni
+per i centri di formazione
+
+Formazione per i detentori
+di cani
+
 Cifra
 
 163
 
-Veicoli e rimorchi esistenti il
-1° settembre 2008
 Durante il periodo transitorio nelle
 aziende di grandi dimensioni deve
 essere formato ogni anno almeno
 il 20 per cento del personale.
 
-Protezione della natura e del paesaggio. O
+Protezione della natura e del paesaggio
 
 455.1
 
@@ -16317,24 +16348,15 @@ un periodo transitorio
 
 Periodo
 transitorio a
-partire dalla
-data dell’entrata in
-vigore
+partire
+dalla data
+dell’entrata
+in vigore
 
 Campo d’applicazione
 della disposizione transitoria
 
 Condizioni durante il periodo transitorio
-
-47
-
-Art. 205 lett. c
-
-Attestazione del controllo esterno di qualità 2 anni
-per i centri di formazione
-
-Formazione per i detentori
-di cani
 
 48
 
@@ -16367,9 +16389,6 @@ Dimensione delle gabbie per scrofe
 
 5 anni
 
-Detenzioni di animali esistenti
-il 1° settembre 2008
-
 50
 
 Allegato 1 tabella 3
@@ -16379,9 +16398,6 @@ Superficie per i verri e lunghezza del box
 
 5 anni
 
-Detenzioni di animali esistenti
-il 1° settembre 2008
-
 Cifra
 
 164
@@ -16389,7 +16405,8 @@ Cifra
 Per gli animali giovani in posta corta con un peso
 tra 301 e 400 kg:
 – larghezza di 90 cm e lunghezza di 145 cm;
-per gli animali giovani in posta corta di oltre 400 kg:
+per gli animali giovani in posta corta di oltre 400
+kg:
 – larghezza di 100 cm e lunghezza di 155 cm;
 per le vacche con un’altezza al garrese di oltre
 130 cm:
@@ -16401,8 +16418,11 @@ larghezza di 110 cm e lunghezza di 200 cm;
 larghezza di 120 cm e lunghezza di 240 cm;
 – box contrapposti:
 larghezza di 120 cm e lunghezza di 220 cm.
-Non oltre un terzo delle gabbie può
+Detenzioni di animali esistenti Non oltre un terzo delle gabbie può
+il 1° settembre 2008
 misurare 55 cm x 170 cm.
+Detenzioni di animali esistenti
+il 1° settembre 2008
 
 455.1
 
@@ -16473,7 +16493,7 @@ essere di:
 La larghezza delle mangiatoie circolari può essere
 ridotta del 40 per cento.
 
-Protezione della natura e del paesaggio. O
+Protezione della natura e del paesaggio
 
 455.1
 
@@ -16518,8 +16538,6 @@ per i caprini
 Detenzioni
 di animali
 esistenti il
-1° settembre
-2008
 
 53
 
@@ -16530,12 +16548,6 @@ Poste perforate
 
 2 anni
 
-Detenzioni di animali esistenti
-il 1° settembre 2008
-
-Al massimo il 25 per cento della posta
-può essere perforato.
-
 54
 
 Allegato 1
@@ -16544,16 +16556,6 @@ tabella 7
 Superficie per cavalli
 
 2 anni
-
-Detenzioni di animali esistenti
-il 1° settembre 2008 se la
-superficie dei locali presenta
-dimensioni inferiori al 75 per
-cento delle dimensioni minime
-elencate nella tabella
-
-Possibilità di coricarsi, riposarsi e
-alzarsi nel modo tipico della specie
 
 Cifra
 
@@ -16564,12 +16566,26 @@ superficie di ogni box box deve essere di 2,5 m2 per
 le capre di oltre 12 mesi e di 3,0 m2 per i caproni.
 2. Per i box nelle stabulazioni libere esistenti il 1°
 settembre 2008 la superficie di ogni box deve essere
+1° settembre
 di 0,4 m2 per i capretti fino a tre mesi, di 0,9 m2per
+2008
 le capre fino a 12 mesi, di 1,0 m2 per le capre di oltre 12 mesi e di 1,5 m2 per i caproni.
 Almeno l’80 per cento dello spazio deve essere
 costituito da superficie di riposo.
 3. Per ogni animale deve esserci almeno una posta di
 foraggiamento.
+Detenzioni di animali esistenti Al massimo il 25 per cento della posta
+il 1° settembre 2008
+può essere perforato.
+Detenzioni di animali esistenti
+il 1° settembre 2008 se la
+superficie dei locali presenta
+dimensioni inferiori al 75 per
+cento delle dimensioni minime
+elencate nella tabella
+
+Possibilità di coricarsi, riposarsi e
+alzarsi nel modo tipico della specie
 
 455.1
 
@@ -16687,7 +16703,7 @@ Cifra
 
 167
 
-Protezione della natura e del paesaggio. O
+Protezione della natura e del paesaggio
 
 455.1
 
@@ -16751,16 +16767,16 @@ Allegato 6
 
 Abrogazione e modifica del diritto vigente
 I
-L’ordinanza del 27 maggio 1981169 sulla protezione degli animali è abrogata.
+L’ordinanza del 27 maggio 1981170 sulla protezione degli animali è abrogata.
 II
 Le seguenti ordinanze sono modificate come segue:
-...170
+...171
 
-169
+170
 
 [RU 1981 572, 1986 1408, 1991 2349, 1997 1121, 1998 2303, 2001 1337 all. n. 1 2063,
 2006 1427 5217 all. n. 2, 2007 1847 all. 3 n. 1]
-170 Le mod. possono essere consultate alla RU 2008 2985.
+171 Le mod. possono essere consultate alla RU 2008 2985.
 
 169
 
