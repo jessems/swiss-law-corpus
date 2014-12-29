@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "188.110"
 title: "Regolamento di applicazione della Legge organica patriziale"
 lang: "it"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/102016/it"
+version: "2014-12-30"
+source: "https://www.lexfind.ch/tolv/102019/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19821"
 format: "pdf"
 ---
@@ -37,8 +37,9 @@ d) numero degli aventi diritto al voto:
 e) l’impronta del sigillo patriziale.
 Ufficio patriziale (art. 1 cpv. 3 legge)
 Art. 3
-Il termine di Ufficio patriziale si estende anche agli esecutivi delle altre corporazioni di diritto
-pubblico secondo l’art. 1 cpv. 3 LOP segnatamente patriziati generali, corporazioni, degagne e vicinati.
+Il termine di Ufficio patriziale si estende anche agli esecutivi delle altre corporazioni di
+diritto pubblico secondo l’art. 1 cpv. 3 LOP segnatamente patriziati generali, corporazioni, degagne e
+vicinati.
 TITOLO II
 Dei beni patriziali
 Inventario beni patriziali
@@ -60,8 +61,6 @@ documentazione (art . 9 legge)
 Art. 6
 L’istanza di ratifica deve essere corredata dalla seguente documentazione:
 richiesta dell’istante;
-
-1
 
 -
 
@@ -127,15 +126,13 @@ decisione è comunicata all’Ufficio patriziale interessato e alla Sezione degl
 Nota marginale modificata dal R 24.10.2012; in vigore dal 1.1.2013 - BU 2012, 508.
 Art. modificato dal R 24.10.2012; in vigore dal 1.1.2013 - BU 2012, 508.
 
-2
-
 III) Forme (art. 22 cpv. 3 legge)
 1Il fondo di riserva forestale dev’essere costituito presso la Banca dello Stato o un altro
 Art. 13
 istituto di credito, previa autorizzazione della Sezione forestale, nella forma di un libretto o conto di
 deposito, oppure di un deposito di obbligazioni in valuta svizzera.
-2Il deposito delle quote dev’essere fatto entro la fine dell’anno successivo dalla decorrenza dell’obbligo
-di versamento.
+2Il deposito delle quote dev’essere fatto entro la fine dell’anno successivo dalla decorrenza
+dell’obbligo di versamento.
 IV) Vigilanza (art. 22 cpv. 3 legge)
 Art. 14
 La Sezione forestale si accerta presso la banca dei versamenti delle quote; essa è pure
@@ -182,15 +179,13 @@ Art. 19
 dedotti i debiti contratti per la sua acquisizione e gravanti il bene alienato al momento della cessione,
 come pure le spese legate alla vendita a carico del patriziato segnatamente spese notarili, spese per
 l’iscrizione, perizie e pubblicazioni inerenti la vendita.
-2Nel caso di vendite secondo l’art. 20 cpv. 2 della legge, è considerato unicamente il ricavato netto che
-eccede il fabbisogno per il risanamento delle finanze.
+2Nel caso di vendite secondo l’art. 20 cpv. 2 della legge, è considerato unicamente il ricavato netto
+che eccede il fabbisogno per il risanamento delle finanze.
 3
 4
 
 Nota marginale modificata dal R 24.10.2012; in vigore dal 1.1.2013 - BU 2012, 508.
 Art. modificato dal R 24.10.2012; in vigore dal 1.1.2013 - BU 2012, 508.
-
-3
 
 3Il ricavato della vendita di legname, in piedi o lavorato, non viene ritenuto fonte di reddito secondo i
 
@@ -210,8 +205,8 @@ debitamente documentate.
 4. Reddito dei diritti di superficie
 (art. 27 cpv. 2 lett. a legge)
 Art. 22
-Il reddito netto dei diritti di superficie è determinato dall’importo percepito dedotte le spese o
-contributi di urbanizzazione, di costituzione del diritto e le altre spese debitamente documentate
+Il reddito netto dei diritti di superficie è determinato dall’importo percepito dedotte le spese
+o contributi di urbanizzazione, di costituzione del diritto e le altre spese debitamente documentate
 necessarie per il conseguimento del reddito.
 V. Base di computo
 (art. 27 cpv. 2 lett. a legge)
@@ -227,15 +222,15 @@ L’aliquota applicata alle vendite di beni patriziali ai sensi dell’art. 19 �
 reddito netto.
 II) Altri redditi
 6
-Art. 23b L’aliquota applicata ai redditi di cui agli art. 20-22 è fissata al 8.5% del reddito netto.
+Art. 23b L’aliquota applicata ai redditi di cui agli art. 20-22 è fissata al 7.43% del reddito netto.
 Capitolo IIa
 Fondo per la gestione del territorio
 Fondo per la gestione del territorio
 I) Scopo del fondo; ente capofila
 (art. 27a legge)
 7
-Art. 23c 1Il fondo per la gestione del territorio è destinato al finanziamento di investimenti articolati in
-uno o più interventi da eseguire in un determinato periodo; essi sono stabiliti in un accordo
+Art. 23c 1Il fondo per la gestione del territorio è destinato al finanziamento di investimenti articolati
+in uno o più interventi da eseguire in un determinato periodo; essi sono stabiliti in un accordo
 programmatico fra il Comune ed uno o più Patriziati operanti sul suo territorio giurisdizionale.
 2L’ente capofila dev’essere un Patriziato; esso deve fornire garanzie di funzionalità amministrativa e di
 solidità finanziaria, in particolare dando prova:
@@ -244,20 +239,21 @@ b) di essere a giorno con l’approvazione dei conti preventivi e consuntivi;
 c) di essere finanziariamente sano;
 d) di affidabilità nello svolgimento dei propri compiti.
 3In casi eccezionali il ruolo di capofila può essere assunto dal Comune.
-II) Alimentazione del fondo
+
 5
 
 Art. introdotto dal R 24.10.2012; in vigore dal 1.1.2013 - BU 2012, 508.
-Art. introdotto dal R 24.10.2012; in vigore dal 1.1.2013 - BU 2012, 508.
+Art. modificato dal R 23.12.2014; in vigore dal 30.12.2014 - BU 2014, 596; precedente modifica: BU 2012,
+508.
 7
 Art. introdotto dal R 24.10.2012; in vigore dal 1.1.2013 - BU 2012, 508.
 6
 
-4
-
+II) Alimentazione del fondo
 (art. 27b cpv. 2 legge)
 8
-Art. 23d 1Il fondo è alimentato dal Cantone con un apporto annuo massimo di 1’000’000.– di franchi.
+Art. 23d 1Il fondo è alimentato dal Cantone con un apporto annuo massimo di 1’000’000.– di
+franchi.
 2L’importo non utilizzato a fine anno viene automaticamente trasposto contabilmente alla gestione
 corrente successiva.
 III) Interventi oggetto di incentivi
@@ -276,9 +272,8 @@ preparatori per la concretizzazione dei progetti.
 3Gli incentivi stanziati per il singolo programma non possono superare l’importo erogato dal Comune.
 IV) Domanda preliminare
 (art. 27a cpv. 1 legge)
-10 1
-Art. 23f
-L’ente capofila inoltra alla Sezione degli enti locali una domanda preliminare di incentivo
+10
+Art. 23f 1L’ente capofila inoltra alla Sezione degli enti locali una domanda preliminare di incentivo
 sottoscritta dagli Uffici patriziali e dal Municipio; la domanda deve essere corredata dai seguenti
 documenti:
 a) il programma d’intervento previsto;
@@ -286,8 +281,8 @@ b) il progetto di massima dell’investimento, composto dai piani, dalla relazio
 preventivo di spesa suddiviso per lotti e dal programma di attuazione;
 c) un progetto d’accordo programmatico fra le parti elaborato sotto forma di convenzione o di
 mandato di prestazione;
-d) un piano di finanziamento provvisorio comprendente la quota di partecipazione degli enti coinvolti,
-gli eventuali sussidi o partecipazioni esterne che si presumono, rispettivamente l’importo
+d) un piano di finanziamento provvisorio comprendente la quota di partecipazione degli enti
+coinvolti, gli eventuali sussidi o partecipazioni esterne che si presumono, rispettivamente l’importo
 mancante;
 e) l’autocertificazione di funzionalità amministrativa ed operativa da parte del Patriziato capofila.
 2La Commissione di cui all’art. 27b cpv. 1 della legge esamina la domanda; essa prende posizione in
@@ -306,8 +301,6 @@ di realizzazione dell’investimento, il riparto del finanziamento fra gli enti 
 b) il progetto e il preventivo definitivo;
 c) il credito stanziato, con termine entro il quale esso decade se non utilizzato, e il piano di
 finanziamento.
-3Alla domanda vanno inoltre allegate le risoluzioni dei legislativi degli enti coinvolti, i relativi messaggi e
-i rapporti commissionali.
 
 8
 
@@ -319,10 +312,10 @@ Art. introdotto dal R 24.10.2012; in vigore dal 1.1.2013 - BU 2012, 508.
 Art. introdotto dal R 24.10.2012; in vigore dal 1.1.2013 - BU 2012, 508.
 9
 
-5
+3Alla domanda vanno inoltre allegate le risoluzioni dei legislativi degli enti coinvolti, i relativi messaggi
 
+e i rapporti commissionali.
 4La Commissione di cui all’art. 27b cpv. 1 della legge sottopone con proprio preavviso la decisione di
-
 incentivo al Dipartimento delle istituzioni.
 VI) Versamento degli incentivi
 (art. 27b cpv. 2 legge)
@@ -370,28 +363,26 @@ regolamento.
 TITOLO VI
 Registro dei patrizi, dei votanti e dei fuochi
 Allestimento e aggiornamento registro (art. 57 legge)
-1La cancelleria comunale fornisce gratuitamente all’Ufficio patriziale i dati necessari per
-Art. 30
-l’allestimento e l’aggiornamento del registro dei patrizi, dei votanti e dei fuochi.
 
 12
 
 Art. introdotto dal R 24.10.2012; in vigore dal 1.1.2013 - BU 2012, 508.
 
-6
-
+1La cancelleria comunale fornisce gratuitamente all’Ufficio patriziale i dati necessari per
+Art. 30
+l’allestimento e l’aggiornamento del registro dei patrizi, dei votanti e dei fuochi.
 2È inoltre riservato l’accesso ai dati di Movpop secondo l’art. 8 cpv. 1 e 3 della legge di applicazione
-
 della legge federale sull’armonizzazione dei registri e concernente la banca dati movimento della
 13
 popolazione del 5 giugno 2000 e l’art. 30 cpv. 1 del regolamento di applicazione.
+
 TITOLO VII
 Del coordinamento
 Commissione di coordinamento (art. 129 cpv. 2 legge)
 1La Commissione di cui all’art. 129 della legge è composta da 6 membri e un Presidente
 Art. 31
 nominati, ogni quattro anni, dal Consiglio di Stato.
-2Il Consiglio di Stato designa pure il segretario della Commissione.14
+2Il Consiglio di Stato designa pure il segretario della Commissione. 14
 TITOLO VIII
 Del reclamo
 Art. 32
@@ -421,5 +412,3 @@ Cpv. modificato dal R 24.10.2012; in vigore dal 1.1.2013 - BU 2012, 508.
 15
 Art. abrogato dal R 24.10.2012; in vigore dal 1.1.2013 - BU 2012, 508.
 14
-
-7
