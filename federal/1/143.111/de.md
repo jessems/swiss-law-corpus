@@ -4,8 +4,8 @@ sr: "143.111"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/96"
 title: "Verordnung des EJPD vom 16. Februar 2010 über die Ausweise für Schweizer Staatsangehörige"
 lang: "de"
-version: "2014-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/96/20140301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-96-20140301-de-pdf-a.pdf"
+version: "2014-12-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/96/20141231/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-96-20141231-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des EJPD
 
 143.111
 
-vom 16. Februar 2010 (Stand am 1. März 2014)
+vom 16. Februar 2010 (Stand am 31. Dezember 2014)
 
 Das Eidgenössische Justiz- und Polizeidepartement (EJPD),
 gestützt auf die Artikel 4, 9 Absatz 2 und 58 Absatz 1 der Ausweisverordnung
@@ -582,18 +582,17 @@ Schweizer Staatsangehörige, die sich zurück in die Schweiz begeben wollen.
 2 Sie haben mindestens die Personalien, die Gültigkeitsdauer und eine Fotografie zu
 
 enthalten.
-Art. 33
-
-Gültigkeitsdauer und Geltungsbereich
-
-1 Die Gültigkeitsdauer wird auf das absolute Minimum beschränkt.
 
 9
 
 143.111
+Art. 33
 
 Ausweisschriften
 
+Gültigkeitsdauer und Geltungsbereich
+
+1 Die Gültigkeitsdauer wird auf das absolute Minimum beschränkt.
 2 Der Geltungsbereich wird auf die direkte Rückreise in die Schweiz beschränkt. Der
 
 Text des Laissez-passer ist neben mindestens einer schweizerischen Landessprache
@@ -606,56 +605,8 @@ Art. 34
 Analoge Anwendbarkeit
 
 Wo dieses Kapitel nicht etwas anderes bestimmt, sind die Bestimmungen der vorangehenden Kapitel analog anwendbar.
-Art. 35
-
-Blanko-Antragsformulare
-
-1 Die Antragsformulare werden den antragstellenden Behörden vom Bundesamt für
-
-Bauten und Logistik (BBL) zugestellt.
-2 Die Kontrolle sowie die Verbuchung der Antragsformulare obliegen den zustän-
-
-digen ausstellenden Behörden.
-3 Die Nummern der Antragsformulare werden zentral im ISA verwaltet. Das BBL
-
-verschickt die notwendigen Antragsformulare nach separater Vorankündigung an
-die antragstellenden Behörden.
-4 Treffen die Antragsformulare nicht innert nützlicher Frist nach Ankündigung des
-
-Versandes durch das BBL ein, muss die antragstellende Behörde die zuständige
-ausstellende Behörde unverzüglich über die Verspätung informieren. Diese informiert das Bundesamt und nimmt die allenfalls notwendige Blockierung der Antragsformulare im ISA vor.
-5 Beim Versand beschädigte oder sonstwie unbrauchbar gewordene Antragsformu-
-
-lare sind durch die antragstellende Behörde zu entwerten. Sie sind der zuständigen
-ausstellenden Behörde zur Verbuchung beziehungsweise zur anschliessenden Vernichtung zuzustellen.
-6 Die Antragsformulare sind sicher aufzubewahren. Diebstähle von Antragsformula-
-
-ren sind unverzüglich dem Bundesamt, der Polizei sowie der zuständigen ausstellenden Behörde zu melden, die eine Stornierung im ISA vornimmt.
-7 Stornierte sowie wieder aufgefundene Antragsformulare dürfen nicht mehr ver-
-
-wendet werden und sind der zuständigen ausstellenden Behörde zur Vernichtung
-zukommen zu lassen.
-8 Das
-
-Antragsformular darf aus Sicherheitsgründen nicht zum Ausfüllen an die
-antragstellende Person abgegeben werden. Dies gilt auch dann, wenn ausnahmsweise nach Artikel 12 Absatz 4 VAwG von der persönlichen Vorsprache abgesehen
-werden kann.
-
-14
-
-10
-
-Fassung gemäss Ziff. I der V des EJPD vom 29. Jan. 2014, in Kraft seit 1. März 2014
-(AS 2014 459).
-
-Ausweise für Schweizer Staatsangehörige. V des EJPD
-
-143.111
-
-9 Die antragstellende Behörde hat das Formular wahrheitsgetreu und mit Sorgfalt
-
-auszufüllen. Es muss durch die Verantwortliche oder den Verantwortlichen unterschrieben werden.
-Art. 35a15
+Art. 3515
+Art. 35a16
 
 Anforderungen an Hard- und Software
 
@@ -680,6 +631,13 @@ JPEG-Format.
 2 Die von der Wohnsitzgemeinde eingesetzte Software muss folgende Mindestan-
 
 forderungen erfüllen:
+
+14
+15
+16
+
+10
+
 a.
 
 Betriebssystem: Windows 7 oder höher;
@@ -700,76 +658,54 @@ e.
 
 durchgängige 32-Bit oder 64-Bit Architektur.
 
+Fassung gemäss Ziff. I der V des EJPD vom 29. Jan. 2014, in Kraft seit 1. März 2014
+(AS 2014 459).
+Aufgehoben durch Ziff. I der V des EJPD vom 29. Jan. 2014, mit Wirkung seit
+31. Dez. 2014 (AS 2014 459).
+Eingefügt durch Ziff. I der V des EJPD vom 29. Jan. 2014, in Kraft seit 1. März 2014
+(AS 2014 459).
+
+Ausweise für Schweizer Staatsangehörige. V des EJPD
+
 Art. 36
+
+143.111
 
 Datum der Antragstellung
 
 1 Das Datum der persönlichen Vorsprache der antragstellenden Person gilt als An-
 
 tragsdatum und dient als Grundlage für die Berechnung der Gültigkeitsdauer nach
-Artikel 5 Absatz 1 VAwG.16
-2 Nach Ablauf einer Frist von zwei Monaten verliert das ausgefüllte und nicht an die
-zuständige ausstellende Behörde zur weiteren Bearbeitung weitergeleitete Antragsformular seine Gültigkeit.
+Artikel 5 Absatz 1 VAwG.17
+2 …18
 
 Art. 37
 
 Fotografie
 
 Die Anforderungen an die mitzubringende Fotografie richten sich nach der Fotomustertafel (Art. 13).
-
-15
-16
-
-Eingefügt durch Ziff. I der V des EJPD vom 29. Jan. 2014, in Kraft seit 1. März 2014
-(AS 2014 459).
-Fassung gemäss Ziff. I der V des EJPD vom 29. Jan. 2014, in Kraft seit 1. März 2014
-(AS 2014 459).
-
-11
-
-143.111
-Art. 38
-
-Ausweisschriften
-
-Unterschrift der antragstellenden Person bzw. der gesetzlichen
-Vertretung
-
-1 Die Unterschrift ist innerhalb des entsprechenden Feldes gemäss der vom Bundes-
-
-amt zur Verfügung gestellten Schablone einzutragen.
-2 Die schriftliche Zustimmung der gesetzlichen Vertretung kann auch auf einem
-
-separaten Dokument dem Antragsformular beigelegt werden.
-3 Die Unterschrift muss gut erkennbar mit schwarzem oder blauem Stift geschrieben
-
-sein.
-Art. 39
-
-Übermittlung an die Ausfertigungsstelle
-
-1 Die
-
-antragstellende Behörde übermittelt das Antragsformular gleichentags mit
-uneingeschriebener A-Post an die zuständige ausstellende Behörde.
-
-2 Anlässlich
-
-der Erfassung der Ausweisdaten im ISA vergleicht die zuständige
-ausstellende Behörde diese mit bereits erfassten Daten im ISA. Wird festgestellt,
-dass die antragstellende Person bereits in Besitz eines Ausweises der gleichen Art
-ist, orientiert sie die antragstellende Behörde mit der Aufforderung um Abklärung
-und Bereinigung.
+Art. 38 und 3919
 
 7. Kapitel: Inkrafttreten
 Art. 40
 Diese Verordnung tritt am 1. März 2010 in Kraft.
 
-12
+17
+18
+19
+
+Fassung gemäss Ziff. I der V des EJPD vom 29. Jan. 2014, in Kraft seit 1. März 2014
+(AS 2014 459).
+Aufgehoben durch Ziff. I der V des EJPD vom 29. Jan. 2014, mit Wirkung seit
+31. Dez. 2014 (AS 2014 459).
+Aufgehoben durch Ziff. I der V des EJPD vom 29. Jan. 2014, mit Wirkung seit
+31. Dez. 2014 (AS 2014 459).
+
+11
 
 143.111
 
-Ausweise für Schweizer Staatsangehörige. V des EJPD
+Ausweisschriften
 
 Anhang
 (Art. 10 Abs. 2 und Art. 22)
@@ -807,6 +743,8 @@ ECMA-94 Latin 1 – ISO 8859/1 (True Type Schrift Arial)
 28
 29
 30 31
+
+12
 
 32 Space 64
 33
@@ -999,7 +937,6 @@ z
 |
 }
 ~
-
 
 128
 129
@@ -1259,11 +1196,9 @@ z
 þ
 ÿ
 
-13
+Ausweise für Schweizer Staatsangehörige. V des EJPD
 
 143.111
-
-Ausweisschriften
 
 Umsetzung (nur für die Phonetik-Tabellen)
 138: S
@@ -1290,4 +1225,10 @@ Bemerkung
 Im Namen und Vornamen dürfen nur die grau hinterlegten Zeichen gebraucht werden. Die dunkelgrauen Zeichen sind zusätzlich bei den amtlichen Ergänzungen
 zugelassen.
 
+13
+
+143.111
+
 14
+
+Ausweisschriften

@@ -4,8 +4,8 @@ sr: "143.111"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/96"
 title: "Ordinanza del DFGP del 16 febbraio 2010 sui documenti d'identità dei cittadini svizzeri"
 lang: "it"
-version: "2014-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/96/20140301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-96-20140301-it-pdf-a.pdf"
+version: "2014-12-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/96/20141231/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-96-20141231-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sui documenti d’identità dei cittadini svizzeri
 
 143.111
 
-del 16 febbraio 2010 (Stato 1° marzo 2014)
+del 16 febbraio 2010 (Stato 31 dicembre 2014)
 
 Il Dipartimento federale di giustizia e polizia (DFGP),
 visti gli articoli 4, 9 capoverso 2 e 58 capoverso 1 dell’ordinanza
@@ -111,14 +111,7 @@ nubile del coniuge o del partner.
 
 mento del matrimonio o dell’unione registrata, se il cognome ufficiale non è stato
 modificato al momento dello scioglimento.
-Art. 5
 
-Nome
-
-1 Il nome è iscritto nello stesso ordine figurante in Infostar, nel registro del controllo
-
-degli abitanti, nell’atto d’origine, nel registro delle famiglie o in ISA. Il nome usuale
-non è contrassegnato.
 5
 6
 
@@ -131,8 +124,16 @@ Introdotto dal n. I dell’O del DFGP del 29 gen. 2014, in vigore dal 1° mar. 2
 
 Documenti d’identità dei cittadini svizzeri. O del DFGP
 
+Art. 5
+
 143.111
 
+Nome
+
+1 Il nome è iscritto nello stesso ordine figurante in Infostar, nel registro del controllo
+
+degli abitanti, nell’atto d’origine, nel registro delle famiglie o in ISA. Il nome usuale
+non è contrassegnato.
 2 Per il rilascio di un passaporto sono disponibili per il nome al massimo 45 caratteri
 
 compresi gli spazi vuoti. Per il rilascio di una carta d’identità o in caso di un’offerta
@@ -162,8 +163,8 @@ Art. 7
 
 Sesso
 
-Il sesso è iscritto nel documento d’identità in forma abbreviata (F = femminile;
-M = maschile).
+Il sesso è iscritto nel documento d’identità in forma abbreviata (F = femminile; M =
+maschile).
 Art. 8
 
 Statura
@@ -186,17 +187,17 @@ comprende al massimo 380 caratteri compresi gli spazi vuoti.
 2 Su richiesta della persona richiedente è consentito inserire integrazioni d’ufficio in
 
 una lingua nazionale svizzera o in un’altra lingua, se ciò agevola i viaggi della
-persona richiedente. Sono consentiti unicamente i caratteri contenuti nella tabella dei
-caratteri allegata.
-3 Le limitazioni della validità del passaporto sono iscritte sotto forma di integrazioni
-
-d’ufficio.
 3
 
 143.111
 
 Documenti d’identità
 
+persona richiedente. Sono consentiti unicamente i caratteri contenuti nella tabella dei
+caratteri allegata.
+3 Le limitazioni della validità del passaporto sono iscritte sotto forma di integrazioni
+
+d’ufficio.
 4 La
 
 successiva iscrizione di un complemento ufficiale7 o la sua cancellazione
@@ -246,15 +247,7 @@ per cento della larghezza dell’immagine;
 
 c.9 gli occhi devono essere situati in una zona compresa tra il 50 e il 60 per
 cento dell’altezza dell’immagine misurata dal margine inferiore.
-5 La
 
-fotografia portata dalla persona richiedente è controllata con l’ausilio di
-un’immagine registrata sul posto e ulteriormente trattata nel sistema. Non esiste
-alcun diritto all’uso della fotografia se essa non soddisfa tutti i requisiti.
-
-6 Il fatto di portare una fotografia non comporta una riduzione dell’emolumento.
-
-Alla persona richiedente non sono rimborsate le spese.
 7
 8
 9
@@ -269,9 +262,18 @@ Nuovo testo giusta il n. I dell’O del DFGP del 29 gen. 2014, in vigore dal 1°
 
 Documenti d’identità dei cittadini svizzeri. O del DFGP
 
-Art. 13
-
 143.111
+
+5 La
+
+fotografia portata dalla persona richiedente è controllata con l’ausilio di
+un’immagine registrata sul posto e ulteriormente trattata nel sistema. Non esiste
+alcun diritto all’uso della fotografia se essa non soddisfa tutti i requisiti.
+
+6 Il fatto di portare una fotografia non comporta una riduzione dell’emolumento.
+
+Alla persona richiedente non sono rimborsate le spese.
+Art. 13
 
 Campionario di fotografie
 
@@ -315,16 +317,6 @@ sigla ufficiale del relativo Cantone.
 2 La grafia di un luogo di nascita all’estero si basa su quella riportata in Infostar,
 
 sull’atto d’origine o nel registro delle famiglie.
-3 Se il luogo di nascita è sconosciuto, si iscrivono tre asterischi (***).
-
-Art. 18
-
-Cognomi e nomi dei genitori
-
-1 È obbligatorio registrare i cognomi e i nomi ufficiali dei genitori al momento del
-
-sorgere del rapporto di filiazione.
-
 10
 11
 12
@@ -340,6 +332,15 @@ Nuova espr. giusta il n. I dell’O del DFGP del 29 gen. 2014, in vigore dal 1°
 
 Documenti d’identità
 
+3 Se il luogo di nascita è sconosciuto, si iscrivono tre asterischi (***).
+
+Art. 18
+
+Cognomi e nomi dei genitori
+
+1 È obbligatorio registrare i cognomi e i nomi ufficiali dei genitori al momento del
+
+sorgere del rapporto di filiazione.
 2 Se la madre o il padre non ha un cognome o un nome, se vi sono dubbi sui nomi o i
 
 cognomi oppure se il cognome, il nome o entrambi sono sconosciuti, si iscrivono tre
@@ -407,7 +408,21 @@ i documenti di cui all’articolo 25 relativi alla perdita di documenti d’iden
 2 Alla persona richiedente non sono rimborsate le spese sostenute per procurarsi la
 
 documentazione di cui al capoverso 1.
+
+13
+14
+
+6
+
+Nuovo testo giusta il n. I dell’O del DFGP del 29 gen. 2014, in vigore dal 1° mar. 2014
+(RU 2014 459).
+RS 143.1
+
+Documenti d’identità dei cittadini svizzeri. O del DFGP
+
 Art. 21
+
+143.111
 
 Registrazioni in ISA per le persone cui non è ancora stato rilasciato
 alcun documento d’identità ai sensi della LDI
@@ -415,21 +430,6 @@ alcun documento d’identità ai sensi della LDI
 In relazione al trattamento dei dati previsto all’articolo 13 LDI15 e all’articolo 29
 ODI, sono registrati in ISA cognome/i, nome/i, data e luogo di nascita, luogo
 d’origine, sesso e cognome dei genitori.
-
-13
-14
-15
-
-6
-
-Nuovo testo giusta il n. I dell’O del DFGP del 29 gen. 2014, in vigore dal 1° mar. 2014
-(RU 2014 459).
-RS 143.1
-RS 143.1
-
-Documenti d’identità dei cittadini svizzeri. O del DFGP
-
-143.111
 
 Capitolo 3: Richiesta, rilascio e perdita
 Sezione 1: Procedura di richiesta e di rilascio
@@ -474,6 +474,9 @@ Perdita del documento d’identità
 1 In caso di perdite frequenti di documenti d’identità ai sensi dell’articolo 5 capo-
 
 verso 3 ODI, l’autorità di rilascio competente esige dalla persona richiedente:
+
+15
+
 a.
 
 una notifica di perdita emessa dalla polizia;
@@ -482,7 +485,14 @@ b.
 
 una dettagliata descrizione scritta di tutti gli smarrimenti; e
 
+RS 143.1
+
+7
+
+143.111
 c.
+
+Documenti d’identità
 
 una conferma attestante che tale descrizione corrisponde alla verità in tutte le
 sue parti.
@@ -491,13 +501,7 @@ sue parti.
 
 rilascio competente notifica il caso all’Ufficio federale di polizia (Ufficio federale)
 mediante un rapporto sulle circostanze e sulle misure ordinate.
-
-7
-
-143.111
 Art. 26
-
-Documenti d’identità
 
 Invalidamento o distruzione del documento d’identità
 
@@ -541,19 +545,18 @@ diplomatica o consolare dopo la celebrazione del matrimonio.
 essere rilasciato al massimo 30 giorni lavorativi prima della celebrazione del matrimonio in cambio della consegna del vecchio documento d’identità. Se durante
 questo periodo la persona ha bisogno del vecchio documento d’identità, il nuovo
 documento d’identità può essere rilasciato contro sottoscrizione di un impegno di
-restituzione scritto. Se è restituito al titolare prima della celebrazione del matrimonio, il nuovo documento d’identità dev’essere depositato presso un’autorità fino alla
-celebrazione del matrimonio.
-3 L’autorità di rilascio competente deve provvedere affinché il titolare non sia con-
-
-temporaneamente in possesso di entrambi i documenti d’identità. Il nuovo documento d’identità può essere rilasciato soltanto se i dati personali corrispondono a
-quelli dell’atto di matrimonio. Il vecchio documento d’identità dev’essere ritirato al
-
-8
+restituzione scritto. Se è restituito al titolare prima della celebrazione del matrimo8
 
 Documenti d’identità dei cittadini svizzeri. O del DFGP
 
 143.111
 
+nio, il nuovo documento d’identità dev’essere depositato presso un’autorità fino alla
+celebrazione del matrimonio.
+3 L’autorità di rilascio competente deve provvedere affinché il titolare non sia con-
+
+temporaneamente in possesso di entrambi i documenti d’identità. Il nuovo documento d’identità può essere rilasciato soltanto se i dati personali corrispondono a
+quelli dell’atto di matrimonio. Il vecchio documento d’identità dev’essere ritirato al
 momento del rilascio di quello nuovo e restituito all’autorità di rilascio competente,
 che lo invalida o lo distrugge.
 4 I dati personali per il rilascio di un documento d’identità in caso di matrimonio
@@ -591,6 +594,12 @@ Se una persona richiede ripetutamente passaporti provvisori e vi è motivo di so
 l’Ufficio federale mediante un rapporto sulle circostanze, illustrando in particolare
 l’urgenza del rilascio e le misure adottate.
 
+9
+
+143.111
+
+Documenti d’identità
+
 Capitolo 5: Lasciapassare
 Art. 32
 
@@ -602,13 +611,7 @@ lari. Tali documenti fungono da documenti d’identità sostitutivi per i cittad
 2 I lasciapassare devono contenere almeno i dati personali, la durata di validità e una
 
 fotografia.
-
-9
-
-143.111
 Art. 33
-
-Documenti d’identità
 
 Durata e settore di validità
 
@@ -625,55 +628,8 @@ Applicazione analoga
 
 Ovunque il presente capitolo non disponga diversamente, si applicano per analogia
 le disposizioni del capitolo precedente.
-Art. 35
-
-Moduli di richiesta vergini
-
-1 L’Ufficio federale delle costruzioni e della logistica (UFCL) invia i moduli di
-
-richiesta alle autorità richiedenti.
-2 Spetta alle autorità di rilascio competenti controllare e registrare i moduli di richie-
-
-sta.
-3 I numeri dei moduli di richiesta sono gestiti centralmente in ISA. Dopo un preav-
-
-viso separato l’UFCL invia alle autorità richiedenti i moduli di richiesta necessari.
-4 Se i moduli di richiesta non arrivano a destinazione in tempo utile dopo il preav-
-
-viso dell’invio da parte dell’UFCL, l’autorità richiedente deve informare senza
-indugio del ritardo l’autorità di rilascio competente. Quest’ultima informa l’Ufficio
-federale e, se del caso, esegue il blocco dei moduli di richiesta in ISA.
-5 L’autorità richiedente invalida i moduli di richiesta danneggiati o altrimenti dive-
-
-nuti inutilizzabili. Essi devono essere inviati all’autorità di rilascio per la registrazione e la successiva distruzione.
-6 I moduli di richiesta devono essere conservati al sicuro. I furti di moduli di richie-
-
-sta sono comunicati senza indugio all’Ufficio federale, alla polizia e all’autorità di
-rilascio competente che ne esegue l’annullamento in ISA.
-7 I moduli di richiesta annullati o ritrovati non possono più essere utilizzati e sono
-
-inviati all’autorità di rilascio competente che provvede alla loro distruzione.
-8 Per motivi di sicurezza il modulo di richiesta non può essere consegnato alla per-
-
-sona richiedente per la compilazione. Ciò vale anche quando è possibile l’esonero
-dall’obbligo di presentarsi personalmente conformemente all’articolo 12 capoverso 4 ODI.
-9 L’autorità
-
-richiedente compila il modulo in modo veritiero e accurato. Esso
-dev’essere firmato dal responsabile.
-
-16
-
-10
-
-Nuovo testo giusta il n. I dell’O del DFGP del 29 gen. 2014, in vigore dal 1° mar. 2014
-(RU 2014 459).
-
-Documenti d’identità dei cittadini svizzeri. O del DFGP
-
-Art. 35a17
-
-143.111
+Art. 3517
+Art. 35a18
 
 Requisiti di hardware e software
 
@@ -697,6 +653,23 @@ fotocamera digitale con una risoluzione minima di 1980x1440 pixel nel formato JP
 2 Il software utilizzato dal Comune di domicilio deve soddisfare i seguenti requisiti
 
 minimi:
+16
+17
+18
+
+10
+
+Nuovo testo giusta il n. I dell’O del DFGP del 29 gen. 2014, in vigore dal 1° mar. 2014
+(RU 2014 459).
+Abrogato n. I dell’O del DFGP del 29 gen. 2014, con effetto dal 31 dic. 2014
+(RU 2014 459).
+Introdotto dal n. I dell’O del DFGP del 29 gen. 2014, in vigore dal 1° mar. 2014
+(RU 2014 459).
+
+Documenti d’identità dei cittadini svizzeri. O del DFGP
+
+143.111
+
 a.
 
 sistema operativo: Windows 7 o versioni successive;
@@ -724,9 +697,8 @@ Data della presentazione della richiesta
 1 La data in cui la persona richiedente si presenta personalmente presso l’autorità è
 
 considerata come data della richiesta e costituisce la base per il calcolo della validità
-ai sensi dell’articolo 5 capoverso 1 ODI.18
-2 Allo scadere di un termine di due mesi il modulo di richiesta compilato e non
-inoltrato all’autorità di rilascio per l’ulteriore trattamento perde la propria validità.
+ai sensi dell’articolo 5 capoverso 1 ODI.19
+2 ... 20
 
 Art. 37
 
@@ -734,52 +706,28 @@ Fotografia
 
 I requisiti che la fotografia deve soddisfare si basano sul campionario di fotografie
 (art. 13).
-Art. 38
-
-Firma della persona richiedente o del rappresentante legale
-
-1 La firma dev’essere effettuata all’interno del campo apposito conformemente al
-
-modello messo a disposizione dall’Ufficio federale.
-2 Il consenso scritto del rappresentante legale può anche essere un documento sepa-
-
-rato allegato al modulo di richiesta.
-3 La firma dev’essere effettuata con una penna nera o blu in modo ben riconoscibile.
-
-17
-18
-
-Introdotto dal n. I dell’O del DFGP del 29 gen. 2014, in vigore dal 1° mar. 2014
-(RU 2014 459).
-Nuovo testo giusta il n. I dell’O del DFGP del 29 gen. 2014, in vigore dal 1° mar. 2014
-(RU 2014 459).
-
-11
-
-143.111
-Art. 39
-
-Documenti d’identità
-
-Trasmissione al servizio preposto all’allestimento
-
-1 L’autorità richiedente invia il giorno stesso all’autorità di rilascio competente il
-
-modulo di richiesta per posta A non raccomandata.
-2 Quando registra in ISA i dati del documento d’identità, l’autorità di rilascio com-
-
-petente li confronta con i dati già registrati in ISA. Se constata che la persona richiedente possiede già un documento d’identità dello stesso tipo, l’autorità di rilascio
-informa l’autorità richiedente e la esorta a verificare e a correggere la situazione.
+Art. 38 e 3921
 
 Capitolo 7: Entrata in vigore
 Art. 40
 La presente ordinanza entra in vigore il 1° marzo 2010.
 
-12
+19
+20
+21
+
+Nuovo testo giusta il n. I dell’O del DFGP del 29 gen. 2014, in vigore dal 1° mar. 2014
+(RU 2014 459).
+Abrogato n. I dell’O del DFGP del 29 gen. 2014, con effetto dal 31 dic. 2014
+(RU 2014 459).
+Abrogati n. I dell’O del DFGP del 29 gen. 2014, con effetto dal 31 dic. 2014
+(RU 2014 459).
+
+11
 
 143.111
 
-Documenti d’identità dei cittadini svizzeri. O del DFGP
+Documenti d’identità
 
 Allegato
 (art. 10 cpv. 2 e art. 22)
@@ -817,6 +765,8 @@ ECMA-94 Latin 1 – ISO 8859/1 (True Type carattere Arial)
 28
 29
 30 31
+
+12
 
 32 Space 64
 33
@@ -1009,7 +959,6 @@ z
 |
 }
 ~
-
 
 128
 129
@@ -1269,11 +1218,9 @@ z
 þ
 ÿ
 
-13
+Documenti d’identità dei cittadini svizzeri. O del DFGP
 
 143.111
-
-Documenti d’identità
 
 Applicazione (solo per i fonemi)
 138: S
@@ -1301,4 +1248,10 @@ Nei cognomi e nei nomi è consentito utilizzare esclusivamente i segni evidenzia
 grigio chiaro. I segni evidenziati in grigio scuro sono anche consentiti nella rubrica
 delle integrazioni d’ufficio.
 
+13
+
+143.111
+
 14
+
+Documenti d’identità

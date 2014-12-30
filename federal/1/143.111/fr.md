@@ -4,15 +4,15 @@ sr: "143.111"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/96"
 title: "Ordonnance du DFJP du 16 février 2010 sur les documents d'identité des ressortissants suisses"
 lang: "fr"
-version: "2014-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/96/20140301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-96-20140301-fr-pdf-a.pdf"
+version: "2014-12-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/96/20141231/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-96-20141231-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 143.111
 Ordonnance du DFJP
 sur les documents d’identité des ressortissants suisses
-du 16 février 2010 (Etat le 1er mars 2014)
+du 16 février 2010 (Etat le 31 décembre 2014)
 
 Le Département fédéral de justice et police (DFJP),
 vu les art. 4, 9, al. 2, et 58, al. 1, de l’ordonnance du 20 septembre 2002
@@ -643,57 +643,8 @@ Applicabilité par analogie
 
 Sous réserve des dispositions du présent chapitre, les dispositions des chapitres
 précédents sont applicables par analogie.
-Art. 35
-
-Formules de demande vierges
-
-1 Les formules de demande sont envoyées par l’Office fédéral des constructions et
-
-de la logistique (OFCL) aux autorités chargées de transmettre la demande.
-2 Le contrôle et la comptabilisation des formules de demande incombent aux autori-
-
-tés d’établissement compétentes.
-3 Les numéros des formules de demande sont gérés de manière centralisée dans ISA.
-
-L’OFCL envoie les formules de demande nécessaires aux autorités chargées de
-transmettre la demande, après les avoir prévenues individuellement.
-4 Si les formules de demande ne parviennent pas à destination dans un délai raison-
-
-nable après l’annonce faite par l’OFCL, l’autorité chargée de transmettre la demande
-doit immédiatement informer l’autorité d’établissement compétente du retard. Cette
-dernière informe l’office et bloque, au besoin, les formules de demande dans ISA.
-5 L’autorité chargée de transmettre la demande met hors d’usage les formules de
-
-demande endommagées ou rendues inutilisables lors de l’envoi. Celles-ci doivent
-être envoyées à l’autorité d’établissement compétente pour comptabilisation et
-destruction.
-6 Les formules de demande doivent être conservées en lieu sûr. Les vols de formules
-
-de demande doivent être déclarés sans délai à l’office, à la police ainsi qu’à
-l’autorité d’établissement compétente, qui annule les formules de demande dans
-ISA.
-7 Les formules de demande annulées ou retrouvées ne doivent plus être utilisées et
-
-doivent être envoyées à l’autorité d’établissement compétente pour destruction.
-8 Pour des raisons de sécurité, la formule de demande ne doit pas être remise au
-
-requérant pour être remplie. Il en va de même lorsqu’exceptionnellement, conformément à l’art. 12, al. 4, OLDI, il peut être dérogé à l’obligation de se présenter en
-personne.
-9 L’autorité chargée de transmettre la demande doit remplir la formule de manière
-
-conforme à la vérité et avec soin. La formule doit être signée par le responsable.
-14
-
-10
-
-Nouvelle teneur selon le ch. I de l’O du DFJP du 29 janv. 2014, en vigueur depuis le
-1er mars 2014 (RO 2014 459).
-
-Documents d’identité des ressortissants suisses. O du DFJP
-
-Art. 35a15
-
-143.111
+Art. 3515
+Art. 35a16
 
 Exigences concernant le matériel informatique et le logiciel
 
@@ -720,6 +671,13 @@ pixels en format JPEG.
 2 Le logiciel utilisé par la commune de domicile doit répondre aux exigences mini-
 
 males suivantes:
+
+14
+15
+16
+
+10
+
 a.
 
 système d’exploitation: Windows 7 ou versions suivantes;
@@ -740,66 +698,33 @@ e.
 
 architecture entière de 32 bits ou de 64 bits.
 
+Nouvelle teneur selon le ch. I de l’O du DFJP du 29 janv. 2014, en vigueur depuis le
+1er mars 2014 (RO 2014 459).
+Abrogé par le ch. I de l’O du DFJP du 29 janv. 2014, avec effet au 31 déc. 2014
+(RO 2014 459).
+Introduit par le ch. I de l’O du DFJP du 29 janv. 2014, en vigueur depuis le
+1er mars 2014 (RO 2014 459).
+
+Documents d’identité des ressortissants suisses. O du DFJP
+
 Art. 36
+
+143.111
 
 Date de dépôt de la demande
 
 1 La date à laquelle le requérant s’est présenté en personne auprès de l’autorité est
 
 considérée comme étant la date de la demande et sert de base pour le calcul de la
-durée de validité au sens de l’art. 5, al. 1, OLDI.16
-2 La
+durée de validité au sens de l’art. 5, al. 1, OLDI.17
+2 …18
 
-formule de demande remplie et non transmise à l’autorité d’établissement
-compétente pour la poursuite du traitement est périmée à l’expiration d’un délai de
-deux mois.
 Art. 37
 
 Photographie
 
 Le tableau des photos-types (art. 13) détermine les exigences auxquelles la photographie doit satisfaire.
-Art. 38
-
-Signature du requérant ou du représentant légal
-
-1 La
-
-signature doit être intégralement apposée dans le champ correspondant,
-conformément au modèle fourni par l’office.
-
-15
-16
-
-Introduit par le ch. I de l’O du DFJP du 29 janv. 2014, en vigueur depuis le
-1er mars 2014 (RO 2014 459).
-Nouvelle teneur selon le ch. I de l’O du DFJP du 29 janv. 2014, en vigueur depuis le
-1er mars 2014 (RO 2014 459).
-
-11
-
-143.111
-
-Documents d’identité
-
-2 L’autorisation écrite du représentant légal peut également être jointe à la formule
-
-de demande sur un document séparé.
-3 La signature doit être bien identifiable et apposée au stylo ou au feutre de couleur
-
-noire ou bleue.
-Art. 39
-
-Transmission à l’autorité chargée de produire le document d’identité
-
-1 L’autorité chargée de transmettre la demande transmet la formule de demande le
-
-jour même en courrier A (non recommandé) à l’autorité d’établissement compétente.
-2 Au moment de l’inscription dans ISA des données figurant dans le document
-
-d’identité, l’autorité d’établissement compétente compare celles-ci avec les données
-déjà saisies dans ISA. Si elle constate que le requérant est déjà en possession d’un
-document d’identité du même type, elle en informe l’autorité chargée de transmettre
-la demande et la prie d’éclaircir la situation et d’y remédier.
+Art. 38 et 3919
 
 Chapitre 7
 
@@ -808,11 +733,22 @@ Entrée en vigueur
 Art. 40
 La présente ordonnance entre en vigueur le 1er mars 2010.
 
-12
+17
+18
+19
+
+Nouvelle teneur selon le ch. I de l’O du DFJP du 29 janv. 2014, en vigueur depuis le
+1er mars 2014 (RO 2014 459).
+Abrogé par le ch. I de l’O du DFJP du 29 janv. 2014, avec effet au 31 déc. 2014
+(RO 2014 459).
+Abrogés par le ch. I de l’O du DFJP du 29 janv. 2014, avec effet au 31 déc. 2014
+(RO 2014 459).
+
+11
 
 143.111
 
-Documents d’identité des ressortissants suisses. O du DFJP
+Documents d’identité
 
 Annexe
 (art. 10, al. 2, et art. 22)
@@ -850,6 +786,8 @@ ECMA-94 Latin 1 – ISO 8859/1 (police True Type Arial)
 28
 29
 30 31
+
+12
 
 32 Space 64
 33
@@ -1042,7 +980,6 @@ z
 |
 }
 ~
-
 
 128
 129
@@ -1302,11 +1239,9 @@ z
 þ
 ÿ
 
-13
+Documents d’identité des ressortissants suisses. O du DFJP
 
 143.111
-
-Documents d’identité
 
 Application (pour les tableaux de phonétique uniquement)
 138: S
@@ -1333,4 +1268,10 @@ Remarque
 Seuls les caractères surlignés en gris clair peuvent être utilisés pour les noms et les
 prénoms. Les caractères surlignés en gris foncé sont en plus autorisés pour la rubrique des compléments officiels.
 
+13
+
+143.111
+
 14
+
+Documents d’identité
