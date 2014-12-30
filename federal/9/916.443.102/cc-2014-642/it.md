@@ -4,8 +4,8 @@ sr: "916.443.102"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/642"
 title: "Ordinanza dell'USAV dell' 11 novembre 2014 che istituisce provvedimenti per evitare l'introduzione dell'influenza aviaria dalla Germania"
 lang: "it"
-version: "2014-12-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/642/20141206/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-642-20141206-it-pdf-a.pdf"
+version: "2014-12-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/642/20141231/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-642-20141231-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza dell’USAV
 che istituisce provvedimenti per evitare l’introduzione
 dell’influenza aviaria dalla Germania
-dell’11 novembre 2014 (Stato 6 dicembre 2014)
+dell’11 novembre 2014 (Stato 31 dicembre 2014)
 
 L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV),
 visto l’articolo 24 capoverso 3 lettera a della legge del 1° luglio 19661
@@ -75,14 +75,44 @@ Allegato 13
 
 Zone di protezione
 Sono state definite zone di protezione le seguenti aree della Germania:
-Al momento nessuna area è colpita.
+Codice postale
+
+Area
+
+26676 Barssel
+
+Nel comune di Barssel, distretto di Cloppenburg,
+Bassa Sassonia:
+Dall’incrocio tra la linea ferroviaria e il confine
+orientale del comune di Barssel seguendo il confine
+di tale comune in direzione sud, poi ovest e infine
+nord fino alla linea ferroviaria a Elisabethfehn; da lì
+lungo la linea ferroviaria in direzione est fino al
+punto di partenza situato all’incrocio tra la linea
+ferroviaria e il confine orientale del comune.
+Nei comuni di Apen ed Edewecht, distretto di
+Ammerland, Bassa Sassonia:
+Dall’incrocio tra il confine del distretto e Kortemoorstrasse, Kortemoorstrasse, Hübscher Berg, Lohorster
+Strasse, Wittenberger Strasse, Edewechter Strasse,
+Rothenmethen, Kanalstrasse, Am Vossbarg, la strada
+rurale tra «Am Vossbarg» e «Am Jagen», Am Jagen,
+Edewechter Strasse, Ocholter Strasse, Nordloher
+Strasse, la linea ferroviaria in direzione di Barssel
+fino al confine del distretto, poi seguendo tale confine in direzione sud-est fino all’incrocio tra il confine
+del distretto e Kortenmoorstrasse.
+La zona di protezione comprende tutte le aziende
+avicole presenti su entrambi i lati della strada che
+coincide con la linea di confine della zona.
+
+26689 Apen
+26188 Edewecht
 
 3
 
 2
 
-Nuovo testo giusta il n. I dell’O dell’USAV del 4 dic. 2014, in vigore dal 6 dic. 2014
-(RU 2014 4513).
+Nuovo testo giusta il n. I dell’O dell’USAV del 30 dic. 2014, in vigore dal 31 dic. 2014
+(RU 2015 29).
 
 Istituzione di provvedimenti per evitare l’introduzione
 dell’influenza aviaria dalla Germania. O dell’USAV
@@ -98,86 +128,81 @@ Codice postale
 
 Area
 
-17099
-17337
-17098
+26676 Barssel
+26683 Saterland
+26169 Friesoythe
 
-Comune di Galenbeck
-Comune di Schönhausen
-Comune di Friedland compresa l’area della Heinrichswalder Wald
-Comune di Heinrichswalde
-Comune di Schönbeck compresa l’area della Ratteyer Wald
-Comune di Voigtsdorf compresa l’area della cava di
-ghiaia
-Comune di Wilhelmsburg comprese le località:
-– Eichhof
-– complesso abitativo di Eichhof
-– Fleethof
-– Friedrichshagen
-– Grünhof
-– Johannesberg
-– Mariawerth
-– Mittagsberg
-– Mühlenhof
-– Wilhelmsburg
-Città di Strasburg comprese le località:
-– Gehren e Schwarzensee con le zone di Rosenthal
-e Klepelshagen
-– Burgwall
-– Wilhelmslust
-– Ziegelhausen
-– complesso abitativo di Schwarzensee
-– Schönburg
-– Marienfelde
-– Karlsfelde
-– Neuensund
-Comune di Altwigshagen comprese le località
-Altwigshagen e Demnitz
+Nel distretto di Cloppenburg, Bassa Sassonia:
+Dall’incrocio tra la B401 e la B72 in direzione nord
+lungo la B72 fino al confine del distretto, poi lungo
+tale confine in direzione est e sud-est fino alla L831
+a Edewechterdamm e da lì lungo la L831 (Altenoyther Strasse) in direzione sud-ovest fino a LaheAbleiter, poi lungo questo in direzione nord-ovest
+fino a Buchweizendamm, lungo questo poi seguendo
+Ringstrasse, Zum Kellerdamm, Vitusstrasse, An der
+Mehrenkamper Schule, Mehrenkamper Strasse e
+Lindenweg fino alla K297 (Schwaneburger Strasse),
+poi lungo questa in direzione nord-ovest fino alla
+B401 e lungo questa in direzione ovest fino al punto
+di partenza all’incrocio tra la B401 e la B72.
+Nei comuni di Apen, Bad Zwischenahn, Edewecht e
+nella città di Westerstede, distretto di Ammerland,
+Bassa Sassonia:
+Dall’incrocio tra il confine del distretto e Edamer
+Strasse, Edamer Strasse, Hauptstrasse, Auf der Loge,
+Zur Loge, Lienenweg, Zur Tonkuhle, Burgfelder
+Strasse, Wischenweg, Querensteder Strasse, Langer
+Damm, An den Feldkämpen, Pollerweg, Ocholter
+Strasse, Westerstede Strasse, Steegenweg, Rostruper
+Strasse, Rüschendamm, Torsholter Hauptstrasse,
+Südholter Strasse, Westersteder Strasse, Westerloyer
+Strasse, Strohen, In der Loge, Buernstrasse, Am
+Damm, Moorweg, Plackenweg, Ihausener Strasse,
+Eibenstrasse, Eichenstrasse, Klauhörner Strasse, Am
+Kanal, Aper Strasse, Stahlwerkstrasse, Ginsterweg,
+Am Uhlenmeer, Grüner Weg, Südgeorgsfehner
+Strasse, Schmuggelpadd, Wasserzug Bitsche e il
+confine del distretto, Hauptstrasse, lungo il confine
+del distretto in direzione sud-est fino all’incrocio tra
+il confine del distretto e Edamer Strasse.
 
-17379
-17349
-17349
-17379
-
-17335
-
-17379
+26689 Apen
+26160 Bad Zwischenahn
+26188 Edewecht
+26655 Westerstede
 
 4
 
-Nuovo testo giusta il n. I dell’O dell’USAV del 4 dic. 2014, in vigore dal 6 dic. 2014
-(RU 2014 4513).
+Nuovo testo giusta il n. I dell’O dell’USAV del 30 dic. 2014, in vigore dal 31 dic. 2014
+(RU 2015 29).
 
 3
 
 916.443.102
 
-Produzione agricola
-
 Codice postale
+
+26847 Detern
+
+4
+
+Produzione agricola
 
 Area
 
-17309
-
-Comune di Jatznick comprese le località:
-– Klein Luckow
-– Waldeshöhe
-– Groß Spiegelberg
-Comune di Ferdinandshof compresa la località
-Ferdinandshof
-Città di Torgelow compresa la località Heinrichsruh
-Comune di Groß Luckow
-Comune di Rothemühl
-Comune di Uckerland comprese le località Hansfelde
-e Wismar. L’area è delimitata a est, nord e ovest dal
-confine tra il Land Brandeburgo e il Land Meclemburgo-Pomerania Occidentale e a sud dall’autostrada
-A20.
-
-17379
-17358
-17337
-17379
-17337
-
-4
+La zona di sorveglianza comprende tutte le aziende
+avicole presenti su entrambi i lati della strada che
+coincide con la linea di confine della zona.
+Nel comune di Jümme, frazione di Detern, distretto
+di Leer, Bassa Sassonia:
+Dall’incrocio tra il confine dei distretti Cloppenburg
+e Leer e la B72 all’altezza di Ubbehausen in direzione nord verso l’angolo tra «Borgsweg» e «Lieneweg», poi in direzione nord verso «Deelenweg» e
+seguendo quest’ultima verso «Handwiserweg».
+Seguendo «Handwiserweg» in direzione nord-est
+fino alla «Barger Strasse», poi in direzione nord fino
+alla strada «Am Barger Schöpfswerkstief». Seguendo quest’ultima in direzione est e poi in direzione
+nord verso la strada «Fennen» e seguendo tale strada
+in direzione nord sulla strada «Zur Wassermühle». In
+direzione nord passando lo Jümme seguendo l’Aper
+Tief fino all’altezza di «Französischer Weg» e da lì
+verso «Osterstrasse». Da questo punto verso il confine del distretto a Ammerland e seguendo tale linea di
+confine fino al punto di partenza a Ubbehausen.
