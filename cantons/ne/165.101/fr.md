@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "165.101"
 title: "Règlement d'exécution de la loi sur la profession d'avocat ou d'avocate"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/56382/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/56384/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10609"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ d'avocate (RLAv)
 
 Etat au
 er
-1 août 2013
+1 janvier 2015
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la libre circulation des avocats (loi sur les avocats, LLCA),
@@ -141,13 +141,15 @@ stage
 Art. 7 L'autorité de surveillance est compétente pour toute demande
 d'interruption de stage.
 
-Places de stage
-auprès des
-magistrat-e-s
+Prolongation du
+stage en cas
+d'interruption
+involontaire
 
-Art. 86) La secrétaire ou le secrétaire général des autorités judiciaires tient à
-jour et à la disposition des intéressés la liste des places de stage disponibles
-auprès des membres de la magistrature de l'ordre judiciaire.
+Art. 7a6) 1Lorsqu'une ou un stagiaire est, pour des motifs personnels,
+empêché de poursuivre son stage pendant une durée supérieure à l'équivalent
+de trente jours ouvrables, consécutifs ou non, il en informe l'autorité de
+surveillance, qui décide dans quelle mesure le stage doit être prolongé.
 
 a) si les conditions de son octroi ne sont plus remplies;
 b) si le ou la stagiaire contrevient gravement aux règles professionnelles.
@@ -159,9 +161,29 @@ b) si le ou la stagiaire contrevient gravement aux règles professionnelles.
 
 Teneur selon A du 3 décembre 2007 (FO 2007 N° 92)
 er
-Teneur selon A du 18 janvier 2012 (FO 2012 N° 3) avec effet au 1 février 2012
+Introduit par A du 10 décembre 2014 (FO 2014 N° 50) avec effet au 1 janvier 2015
 
 165.101
+2
+
+Les motifs à prendre en considération sont notamment:
+
+a) la maladie;
+b) l'accident;
+c) le service militaire;
+d) la maternité.
+3
+
+L'obligation d'informer l'autorité de surveillance dans les meilleurs délais
+incombe également au maître ou à la maîtresse de stage.
+Places de stage
+auprès des
+magistrat-e-s
+
+Art. 87) La secrétaire ou le secrétaire général des autorités judiciaires tient à
+jour et à la disposition des intéressés la liste des places de stage disponibles
+auprès des membres de la magistrature de l'ordre judiciaire.
+
 Stage dans un
 service public:
 statut
@@ -191,7 +213,7 @@ Art. 12 Le secrétariat de la commission est assuré par le service.
 
 c) indemnités
 
-Art. 137)
+Art. 138)
 
 1
 
@@ -206,7 +228,7 @@ préparation des thèmes ..................... Fr. 400.– par thème
 Organisation
 a) sessions
 
-Art. 148) 1En principe, la commission organise les sessions d'examen en
+Art. 149) 1En principe, la commission organise les sessions d'examen en
 mars, juin, septembre et novembre.
 2
 
@@ -216,10 +238,26 @@ facultative.
 
 Elle en arrête les dates.
 
+7)
+8)
+9)
+
+er
+
+Teneur selon A du 18 janvier 2012 (FO 2012 N° 3) avec effet au 1 février 2012
+er
+Teneur selon A du 25 juin 2012 (FO 2012 N° 26) avec effet au 1 juillet 2012
+Teneur selon A du 23 août 2006 (FO 2006 N° 64) et A du 25 juin 2012 (FO 2012 N° 26) avec
+er
+effet au 1 juillet 2012
+
+3
+
+165.101
 b) formalités
 d'inscription
 
-Art. 159) 1Le candidat ou la candidate qui entend se présenter à l'examen en
+Art. 1510) 1Le candidat ou la candidate qui entend se présenter à l'examen en
 fait la demande écrite deux mois au plus avant la fin de son stage au service
 en justifiant qu'il ou elle remplit les conditions légales.
 2
@@ -234,27 +272,10 @@ demande est faite plus de trois mois après la fin du stage.
 A l'issue de son stage mais au plus tard avant le début de la session
 d'examen, le candidat ou la candidate doit faire parvenir au service les
 certificats des maîtres ou maîtresses de stage attestant la durée légale.
-
-7)
-8)
-
-9)
-
-er
-
-Teneur selon A du 25 juin 2012 (FO 2012 N° 26) avec effet au 1 juillet 2012
-Teneur selon A du 23 août 2006 (FO 2006 N° 64) et A du 25 juin 2012 (FO 2012 N° 26) avec
-er
-effet au 1 juillet 2012
-Teneur selon A du 23 août 2006 (FO 2006 N° 64) et A du 3 décembre 2007 (FO 2007 N° 92)
-
-3
-
-165.101
 c) délai
 d'inscription
 
-Art. 1610) 1La demande est adressée au service deux mois au moins avant le
+Art. 1611) 1La demande est adressée au service deux mois au moins avant le
 début de la session choisie.
 2
 
@@ -270,8 +291,8 @@ a) généralités
 b) épreuves
 écrites
 
-Art. 1711) L'examen comporte trois épreuves écrites et une épreuve orale.
-Art. 1812) 1L'examen comporte trois épreuves écrites, soit la rédaction d'un
+Art. 1712) L'examen comporte trois épreuves écrites et une épreuve orale.
+Art. 1813) 1L'examen comporte trois épreuves écrites, soit la rédaction d'un
 acte de procédure, d'un recours et d'une consultation, dans tout domaine du
 droit mais en tous les cas un en droit privé et un en droit public ou pénal.
 2
@@ -292,7 +313,7 @@ Les épreuves se déroulent chacune sur une journée, selon un horaire fixé par
 la commission d'examen.
 c) épreuve orale
 
-Art. 1913) 1L'examen oral débute par une plaidoirie d’une durée maximale de
+Art. 1914) 1L'examen oral débute par une plaidoirie d’une durée maximale de
 15 minutes, prononcée devant la commission sur la base d'un dossier mis à
 disposition pendant deux heures.
 2
@@ -309,10 +330,26 @@ ou de non réussi.
 
 En cas d'échec à l'examen oral, la réussite des écrits demeure acquise.
 
+10)
+
+Teneur selon A du 23 août 2006 (FO 2006 N° 64) et A du 3 décembre 2007 (FO 2007 N° 92)
+er
+Teneur selon A du 25 juin 2012 (FO 2012 N° 26) avec effet au 1 juillet 2012
+12)
+Teneur selon A du 3 décembre 2007 (FO 2007 N° 92)
+13)
+Teneur selon A du 3 décembre 2007 (FO 2007 N° 92)
+14)
+Teneur selon A du 3 décembre 2007 (FO 2007 N° 92)
+11)
+
+4
+
+165.101
 Attestations de
 participation
 
-Art. 2014) 1Le candidat ou la candidate doit obtenir, durant son stage, six
+Art. 2015) 1Le candidat ou la candidate doit obtenir, durant son stage, six
 attestations de participation, comme mandataire d’une partie ou comme
 assistant-e de son maître de stage, à une audience où il ou elle s'est exprimée ou pouvait être amené-e à le faire.
 2
@@ -328,23 +365,6 @@ Publicité
 
 Art. 21 L'examen n'est pas public.
 
-10)
-
-er
-
-Teneur selon A du 25 juin 2012 (FO 2012 N° 26) avec effet au 1 juillet 2012
-Teneur selon A du 3 décembre 2007 (FO 2007 N° 92)
-12)
-Teneur selon A du 3 décembre 2007 (FO 2007 N° 92)
-13)
-Teneur selon A du 3 décembre 2007 (FO 2007 N° 92)
-14)
-Teneur selon A du 3 décembre 2007 (FO 2007 N° 92)
-11)
-
-4
-
-165.101
 Directives
 
 Art. 22 La commission édicte au besoin les directives nécessaires au bon
@@ -352,7 +372,7 @@ déroulement de l'examen.
 
 Tricherie
 
-Art. 2315) Le candidat ou la candidate surpris-e à tricher est réputé-e avoir
+Art. 2316) Le candidat ou la candidate surpris-e à tricher est réputé-e avoir
 échoué à la session.
 
 Communication
@@ -397,6 +417,16 @@ ou surveillantes.
 Les candidats et les candidates se munissent de la documentation et des
 ouvrages indiqués par la commission.
 
+15)
+16)
+
+Teneur selon A du 3 décembre 2007 (FO 2007 N° 92)
+Teneur selon A du 3 décembre 2007 (FO 2007 N° 92)
+
+5
+
+165.101
+
 CHAPITRE 4
 Liste des avocates
 neuchâtelois
@@ -434,13 +464,6 @@ neuchâtelois en justifiant qu'il ou elle remplit les conditions légales.
 
 La requête doit mentionner:
 
-15)
-
-Teneur selon A du 3 décembre 2007 (FO 2007 N° 92)
-
-5
-
-165.101
 a) le nom, le prénom, la date de naissance et le lieu d'origine ou la nationalité
 de l'avocat-e;
 b) la ou les adresses professionnelles ainsi que, le cas échéant, le nom de
@@ -479,6 +502,10 @@ inscrit-e pendant trois ans au moins au tableau des avocats ou avocates
 pratiquant sous leur titre professionnel d'origine, accompagnée soit des
 justificatifs nécessaires à la constatation que, durant cette période, il ou elle
 a exercé une activité effective et régulière en droit suisse, soit d'une
+
+6
+
+165.101
 attestation de l'autorité de surveillance démontrant qu'il ou elle a passé avec
 succès un entretien de vérification de ses compétences professionnelles.
 Décision
@@ -513,9 +540,6 @@ Le service communique à toute personne qui le demande si un avocat ou une
 avocate est inscrit-e au registre et s'il ou elle fait l'objet d'une interdiction de
 pratiquer.
 
-6
-
-165.101
 CHAPITRE 6
 Inscription au tableau public des avocat-e-s des Etats membres de
 l'UE et de l'AELE
@@ -564,6 +588,9 @@ compétente de son Etat de provenance.
 
 Le service gère le tableau.
 
+7
+
+165.101
 Publication
 
 Art. 40 L'inscription au tableau public est publiée dans la Feuille officielle.
@@ -592,9 +619,7 @@ Transmission
 
 Art. 42 Le service transmet au département, qui statue, et, cas échéant, saisit
 la commission d'examen.
-7
 
-165.101
 Commission
 
 Art. 43 La commission arrête sa composition, conformément à l'article 22
@@ -628,7 +653,7 @@ de l'épreuve et l'intendance.
 Appréciation de
 l'épreuve
 
-Art. 4816) Les articles 18 et 19 sont applicables par analogie à l'appréciation
+Art. 4817) Les articles 18 et 19 sont applicables par analogie à l'appréciation
 de l'épreuve.
 
 Communication
@@ -644,6 +669,13 @@ membre de la commission, est transmise au service.
 
 Une expédition en est remise séance tenante à l'avocat-e.
 
+17)
+
+8
+
+Teneur selon A du 3 décembre 2007 (FO 2007 N° 92)
+
+165.101
 CHAPITRE 8
 Entretien de vérification des compétences professionnelles
 Requête
@@ -669,13 +701,6 @@ Transmission
 Art. 51 Le service transmet la requête au département, qui statue et, cas
 échéant, saisit la commission d'examen.
 
-16)
-
-8
-
-Teneur selon A du 3 décembre 2007 (FO 2007 N° 92)
-
-165.101
 Commission
 
 Art. 52 La commission arrête sa composition, conformément à l'article 22
@@ -707,12 +732,8 @@ l'entretien
 
 Art. 57 L'entretien est suffisant ou insuffisant.
 
-Communication du Art. 58
+Communication du Art. 58 1A la fin de l'entretien, le président ou la présidente de la commission
 résultat
-
-1
-
-A la fin de l'entretien, le président ou la présidente de la commission
 communique à l'avocat-e par écrit le résultat de l'entretien.
 2
 
@@ -726,8 +747,15 @@ CHAPITRE 9
 Assurance responsabilité civile
 Couverture exigée
 
-Art. 5917)
+Art. 5918)
 
+18)
+
+Abrogé par A du 3 décembre 2007 (FO 2007 N° 92)
+
+9
+
+165.101
 CHAPITRE 10
 Dispositions finales
 Abrogation du
@@ -735,9 +763,9 @@ droit antérieur
 
 Art. 60 Sont abrogés:
 a) le règlement d'exécution de la loi sur la profession d'avocat (RELAv), du 23
-décembre 199818);
+décembre 199819);
 b) l'arrêté d'exécution provisoire de la loi fédérale sur la libre circulation des
-avocats (loi sur les avocats; LLCA), du 8 juillet 200219).
+avocats (loi sur les avocats; LLCA), du 8 juillet 200220).
 
 Entrée en vigueur
 et publication
@@ -753,30 +781,24 @@ Le présent règlement entre en vigueur le 1er juin 2003.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-17)
-
-Abrogé par A du 3 décembre 2007 (FO 2007 N° 92)
-o
-FO 1999 N 1
-19)
-Non publié
-18)
-
-9
-
-165.101
-Disposition transitoire à la modification du 3 décembre 200720)
+Disposition transitoire à la modification du 3 décembre 200721)
 Le candidat ou la candidate qui, au moment de l’entrée en vigueur du présent
 arrêté, a commencé un stage peut, pour accéder à l’examen, présenter à son
 gré trois attestations de plaidoiries ou six attestations de participation. Il ou elle
 est au surplus tenu(e) de plaider devant la commission, conformément à
 l'article 19, alinéa 1, du présent arrêté.
 
+19)
+
+o
+
+FO 1999 N 1
+Non publié
+21)
+FO 2007 N° 92
 20)
 
 10
-
-FO 2007 N° 92
 
 165.101
 Règlement d'exécution de la loi sur la profession d'avocat ou
@@ -800,6 +822,7 @@ Demande d'autorisation de stage ................................................
 Retrait de l'autorisation de stage .........................................................
 Début du stage ....................................................................................
 Interruption du stage ...........................................................................
+Prolongation du stage en cas d'interruption involontaire.......................
 Places de stage auprès des magistrat-e-s ..........................................
 Stage dans un service public: statut ....................................................
 Formation ............................................................................................
@@ -836,6 +859,7 @@ CHAPITRE 5
 5
 6
 7
+7a
 8
 9
 10
@@ -880,16 +904,15 @@ a) pour les titulaires d'un brevet d'avocat-e cantonal .........................
 b) pour les avocat-e-s ressortissant-e-s d'un Etat membre de l'UE ou de
 l'AELE ............................................................................................
 Décision ..............................................................................................
-Inscription et publication ......................................................................
 
 29
 30
 31
 32
-33
 11
 
 165.101
+Inscription et publication ......................................................................
 Consultation ........................................................................................
 
 CHAPITRE 6
@@ -979,6 +1002,7 @@ Communication des résultats ...................................................
 
 CHAPITRE 8
 
+33
 34
 
 60
