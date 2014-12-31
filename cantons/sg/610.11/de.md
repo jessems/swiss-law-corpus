@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "610.11"
 title: "Landwirtschaftsverordnung"
 lang: "de"
-version: "2011-06-21"
-source: "https://www.lexfind.ch/tolv/73896/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/73902/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14623"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 610.11
 
 Landwirtschaftsverordnung
-vom 17. September 2002 (Stand 21. Juni 2011)
+vom 17. September 2002 (Stand 1. Januar 2015)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -42,8 +42,8 @@ Vollzug
 a) Landwirtschaftsamt
 
 Das Landwirtschaftsamt:
-a) vollzieht die Landwirtschaftsgesetzgebung4, soweit die kantonale Gesetzgebung5 nichts anderes bestimmt;
-b) sorgt für eine rationelle Abwicklung der gesetzlich vorgeschriebenen Betriebskontrollen und koordiniert die Zusammenarbeit mit anderen Stellen.
+a)* vollzieht die Landwirtschaftsgesetzgebung4, soweit die kantonale Gesetzgebung5 nichts anderes bestimmt;
+b)* sorgt für eine rationelle Abwicklung der gesetzlich vorgeschriebenen Kontrollen und koordiniert die Zusammenarbeit mit anderen Stellen.
 1
 
 1
@@ -57,8 +57,7 @@ Abgekürzt LaV. nGS 37–92. Im Amtsblatt veröffentlicht am 30. September 2002,
 2027; in Vollzug ab 1. Oktober 2002.
 BG über das bäuerliche Bodenrecht vom 4. Oktober 1991, SR 211.412.11; BG über die landwirtschaftliche Pacht vom 4. Oktober 1985, SR 221.213.2; SR 91 und sGS 610.1.
 BG über das bäuerliche Bodenrecht vom 4. Oktober 1991, SR 211.412.11; BG über die landwirtschaftliche Pacht vom 4. Oktober 1985, SR 221.213.2; SR 91 und sGS 610.1.
-Art. 24 LaG, sGS 610.1; V über die landwirtschaftliche Berufsbildung, sGS 611.21; VV zum
-MelG, sGS 633.11; VTG, sGS 643.12.
+Art. 24 LaG, sGS 610.1; VV zum MelG, sGS 633.11; VTG, sGS 643.12.
 
 nGS 37–92
 
@@ -86,9 +85,8 @@ Das Amt für Verbraucherschutz und Veterinärwesen vollzieht die Vorschriften
 über:
 a) den Schutz von Ursprungsbezeichnungen und geographischen Angaben für
 landwirtschaftliche Erzeugnisse und verarbeitete landwirtschaftliche Erzeugnisse12, ausgenommen die Mitwirkung im Eintragungsverfahren;
-b) die biologische Landwirtschaft und die Kennzeichnung biologisch produzierter Erzeugnisse und Lebensmittel;13
-c) die Zulassung von Pflanzenschutzmitteln 14, ausgenommen die Anwendung
-der Pflanzenschutzmittel in der Landwirtschaft;
+b)* die Kennzeichnung biologisch produzierter Erzeugnisse und Lebensmittel; 13
+c)* das Inverkehrbringen von Pflanzenschutzmitteln 14, ausgenommen die Anwendung der Pflanzenschutzmittel in der Landwirtschaft;
 d) das Inverkehrbringen von Düngern;15
 1
 
@@ -119,23 +117,150 @@ eidgV über den Schutz von Ursprungsbezeichnungen und geographischen Angaben fü
 eidgV über die biologische Landwirtschaft und die Kennzeichnung biologisch produzierter
 Erzeugnisse und Lebensmittel (Bio-Verordnung) vom 22. September 1997, SR 910.18.
 eidgV über die Zulassung von Pflanzenschutzmitteln (Pflanzenschutzmittel-Verordnung)
-vom 23. Juni 1999, SR 916.161.
+vom 12. Mai 2010, SR 916.161.
 eidgV über das Inverkehrbringen von Düngern (Dünger-Verordnung) vom 10. Januar 2001,
+SR 916.171.
 
 610.11
-e)
-
-die Deklaration für landwirtschaftliche Erzeugnisse aus in der Schweiz verbotener Produktion.16
-
+e)* die Deklaration für landwirtschaftliche Erzeugnisse aus in der Schweiz verbotener Produktion.16
 Art. 4a*
 
 d) Amt für Umwelt und Energie
 
 Das Amt für Umwelt und Energie vollzieht die Vorschriften über die Düngung
-der Weideflächen nach der Verordnung über Sömmerungsbeiträge vom 14. November 2007.1718
+der Weideflächen in Sömmerungsgebieten nach der eidgenössischen Verordnung
+über die Direktzahlungen an die Landwirtschaft vom 23. Oktober 201317.*
 1
 
-2. Staatsbeiträge
+1bis. Direktzahlungen*
+Art. 4b*
+
+(1.1bis.)
+
+Beitragssätze18
+a) Vernetzungsbeitrag
+
+Der Vernetzungsbeitrag je Jahr beträgt 19:
+a) je Hektare extensive Weide und Waldweide Fr. 500.00;
+b) je Hektare der Flächen nach Ziff. 3.1.1 Ziff. 1 bis 3, Ziff. 5 bis 11 und Ziff. 15
+von Anhang 7 zur eidgenössischen Verordnung über die Direktzahlungen an
+die Landwirtschaft vom 23. Oktober 201320 Fr. 1000.00;
+c) je Baum nach Ziff. 3.1.1 Ziff. 13 und 14 von Anhang 7 zur eidgenössischen
+Verordnung über die Direktzahlungen an die Landwirtschaft vom 23. Oktober
+201321 Fr. 5.00.
+1
+
+Art. 4c*
+
+b) Landschaftsqualitätsbeitrag
+
+Der Landschaftsqualitätsbeitrag zu Gunsten einzelner Betriebe beträgt je Jahr
+höchstens22:
+a) je Hektare landwirtschaftliche Nutzfläche von Betrieben mit vertraglichen
+Vereinbarungen Fr. 360.00;
+b) je Normalstoss des Normalbesatzes auf Sömmerungs- oder Gemeinschaftsweidebetrieben mit vertraglichen Vereinbarungen Fr. 240.00.
+1
+
+16
+17
+18
+19
+20
+21
+22
+
+eidgV über die Deklaration für landwirtschaftliche Erzeugnisse aus in der Schweiz verbotener Produktion (Landwirtschaftliche Deklarationsverordnung) vom 26. November 2003, SR
+916.51.
+SR 910.13; insbesondere Art. 30.
+Art. 31 Bst. abis des Landwirtschaftsgesetzes vom 21. Juni 2001, sGS 610.1.
+Vgl. Ziff. 3.2 von Anhang 7 zur eidgV über die Direktzahlungen an die Landwirtschaft vom
+23. Oktober 2013, SR 910.13.
+SR 910.13.
+SR 910.13.
+Vgl. Ziff. 4.1 von Anhang 7 der eidgV über die Direktzahlungen an die Landwirtschaft vom
+23. Oktober 2013, SR 910.13.
+
+3
+
+610.11
+Die Summe aller Landschaftsqualitätsbeiträge zu Gunsten eines Landschaftsqualitätsprojekts beträgt je Jahr höchstens 23:
+a) je Hektare landwirtschaftliche Nutzfläche im Projektperimeter Fr. 133.33;
+b) je Normalstoss des Normalbesatzes auf Sömmerungs- und Gemeinschaftsweiden im Projektperimeter Fr. 88.89.
+2
+
+3
+
+Das Umsetzungskonzept24 im Anhang C zu diesem Erlass regelt Einzelheiten.
+
+Art. 4d*
+
+Elektronische Einreichung
+a) Gesuche um Ausrichtung von Direktzahlungen25
+1. Fristen
+
+Das Landwirtschaftsamt legt die Fristen zur Einreichung von Gesuchen um Ausrichtung von Direktzahlungen fest.26
+1
+
+Art. 4e*
+
+2. zu unterzeichnende Gesuchsformulare
+
+Folgende Gesuchsformulare zur Ausrichtung von Direktzahlungen sind unterzeichnet oder mit einer anerkannten elektronischen Signatur versehen einzureichen:
+a) das Betriebsdatenblatt und das Mutationsprotokoll bei der politischen
+Gemeinde;
+b) das Formular für Sömmerungsbeiträge beim Landwirtschaftsamt.
+1
+
+Art. 4f*
+
+b) Geodaten27
+1. Bezeichnung des geografischen Informationssystems und Erlass von
+Weisungen
+
+Das Landwirtschaftsamt bezeichnet das geografische Informationssystem, in dem
+die Geodaten zu erfassen sind.
+1
+
+Es erlässt Weisungen zur Erfassung der Geodaten im geografischen Informationssystem.
+2
+
+23
+24
+25
+26
+27
+
+4
+
+Vgl. Art. 115 Abs. 10 der eidgV über die Direktzahlungen an die Landwirtschaft vom 23. Oktober 2013, SR 910.13.
+Art. 1c des Landwirtschaftsgesetzes vom 21. Juni 2001, sGS 610.1.
+Art. 26a Bst. a und Art. 31 Bst. ater des Landwirtschaftsgesetzes vom 21. Juni 2001, sGS 610.1.
+Vgl. Art. 99 der eidgV über die Direktzahlungen an die Landwirtschaft vom 23. Oktober
+2013, SR 910.13.
+Art. 26a Bst. b und Art. 31 Bst. aquater des Landwirtschaftsgesetzes vom 21. Juni 2001, sGS
+610.1.
+
+610.11
+Art. 4g*
+
+2. zu erfassende Geodaten
+
+Im geografischen Informationssystem sind auf Grundlage der eidgenössischen
+Verordnung über Geoinformation vom 21. Mai 200828 und der Geodatenmodelle
+des Bundesamtes für Landwirtschaft folgende Geodaten zu erfassen:
+a) Nutzungsarten der Flächen (Geobasisdatensatz 153.1) durch die Bewirtschafterin oder den Bewirtschafter eines Landwirtschaftsbetriebes mit mindestens
+einer Hektare landwirtschaftlicher Nutzfläche oder 30 Aren Spezialkulturen;
+b) Vernetzungsobjekte (Geobasisdatensatz 153.4) durch die Trägerschaft eines
+Vernetzungsprojektes;
+c) Landschaftsqualitätsobjekte (Geobasisdatensatz 153.8) durch die Trägerschaft
+von Landschaftsqualitätsprojekten.
+1
+
+Das Landwirtschaftsamt erlässt Weisungen zur Überprüfung der Geodaten. Die
+politische Gemeinde überprüft nach diesen Weisungen die Geodaten 29, insbesondere die Übereinstimmung mit der amtlichen Vermessung und den Bewirtschaftungseinheiten (Geobasisdatensatz 153.6).
+2
+
+2. Kantonsbeiträge*
 Art. 5
 
 (1.2.)
@@ -162,7 +287,8 @@ Art. 7
 
 Gesuch
 
-Wer Staatsbeiträge nachsucht, reicht der zuständigen Stelle ein schriftliches Gesuch mit den erforderlichen Unterlagen ein.
+Wer Kantonsbeiträge nachsucht, reicht der zuständigen Stelle ein schriftliches
+Gesuch mit den erforderlichen Unterlagen ein.*
 1
 
 Art. 8
@@ -173,24 +299,20 @@ Beitragsempfängerin und Beitragsempfänger legen der zuständigen Stelle innert
 sechs Monaten nach Abschluss einer unterstützten Massnahme einen Schlussbericht und eine Abrechnung vor.
 1
 
+28
+29
+
+Vgl. Anhang 1 der eidgV über Geoinformation vom 21. Mai 2008, SR 510.620.
+Art. 23 Abs. 1 Bst. a des Landwirtschaftsgesetzes vom 21. Juni 2001, sGS 610.1.
+
+5
+
+610.11
 Die zuständige Stelle kann:
 a) bei einfachen Vorhaben auf einen Schlussbericht verzichten;
 b) bei komplexen Vorhaben einen Zwischenbericht verlangen.
 2
 
-16
-17
-18
-
-SR 916.171.
-eidgV über die Deklaration für landwirtschaftliche Erzeugnisse aus in der Schweiz verbotener Produktion (Landwirtschaftliche Deklarationsverordnung) vom 3. November 1999, SR
-916.51.
-SR 910.133.
-Art. 15 der eidg V über Sömmerungsbeiträge vom 14. November 2007, SR 910.133.
-
-3
-
-610.11
 Art. 9*
 
 Rechtshilfe
@@ -208,31 +330,31 @@ Art. 10
 Weitergabe
 
 Das Landwirtschaftsamt gewährt amtlichen Stellen Zugang zu den Betriebsdaten,
-soweit dies für den Vollzug der Gesetzgebung über die Landwirtschaft 19, den Tierschutz20, die Raumplanung21, den Umweltschutz22, den Gewässerschutz 23, die Tierseuchen24 sowie den Natur- und Heimatschutz 25 notwendig ist.
+soweit dies für den Vollzug der Gesetzgebung über die Landwirtschaft 30, den Tierschutz31, die Raumplanung32, den Umweltschutz33, den Gewässerschutz 34, die Tierseuchen35 sowie den Natur- und Heimatschutz 36 notwendig ist.
 1
 
-4. Staatliche Betriebe und Produktionsstätten 26
+4. Kantonale Betriebe und Produktionsstätten 37*
 Art. 11
 
 (1.4.)
 
 Vertretung
 
-Das Landwirtschaftsamt vertritt die staatlichen Betriebe und Produktionsstätten,
-soweit sie nach der Landwirtschaftsgesetzgebung zusammen als ein Betrieb gelten.27
+Das Landwirtschaftsamt vertritt die kantonalen Betriebe und Produktionsstätten,
+soweit sie nach der Landwirtschaftsgesetzgebung zusammen als ein Betrieb gelten.38*
 1
 
-19
-20
-21
-22
-23
-24
-25
-26
-27
+30
+31
+32
+33
+34
+35
+36
+37
+38
 
-4
+6
 
 SR 91; BG über das bäuerliche Bodenrecht vom 4. Oktober 1991, SR 211.412.11; BG über die
 landwirtschaftliche Pacht vom 4. Oktober 1985, SR 221.213.2.
@@ -282,7 +404,7 @@ Art. 14
 (2.2.)
 
 Beiträge an Versuche und Entwicklungskosten
-a) Voraussetzungen28
+a) Voraussetzungen39
 
 Beiträge an Versuche und Entwicklungskosten werden ausgerichtet, wenn das
 Projekt:
@@ -310,11 +432,11 @@ Kosten für Versuche und einzelne Entwicklungsschritte.
 
 Nicht anrechenbar sind die Kosten der Vermarktung.
 
-28
+39
 
 Art. 2 Abs. 2 Bst. a LaG, sGS 610.1.
 
-5
+7
 
 610.11
 Art. 16
@@ -329,19 +451,19 @@ Art. 17
 
 (2.3.)
 
-Beiträge zur Registrierung29
+Beiträge zur Registrierung40
 
 Mit Beiträgen unterstützt wird die Registrierung von Ursprungsbezeichnungen
-und geographischen Angaben nach dem Bundesrecht.30
+und geographischen Angaben nach dem Bundesrecht.41
 1
 
 Anrechenbar sind die Kosten für die Ausarbeitung von Unterlagen, die für die
-Registrierung notwendig sind. 31
+Registrierung notwendig sind. 42
 2
 
 Art. 18
 
-Beiträge zur Qualitätssicherung32
+Beiträge zur Qualitätssicherung43
 
 Beiträge zur Förderung von Massnahmen im Bereich der Qualitätssicherung werden im Einzelfall für regionale Produktprogramme ausgerichtet.
 1
@@ -354,7 +476,7 @@ b) die Durchführung von Kontrollen bei bestehenden Zertifizierungen.
 Art. 19
 
 Beiträge zur Absatzförderung
-a) Voraussetzungen33
+a) Voraussetzungen44
 
 Regionale Absatzförderungsmassnahmen werden im Einzelfall unabhängig vom
 Bund unterstützt, wenn das Projekt:
@@ -362,13 +484,13 @@ a) zwei Drittel der erwarteten Wertschöpfung im Kanton St.Gallen realisiert;
 b) zur Hälfte mit landwirtschaftlichen Rohstoffen aus dem Kanton St.Gallen umgesetzt wird.
 1
 
-29
-30
-31
-32
-33
+40
+41
+42
+43
+44
 
-6
+8
 
 Art. 3 Abs. 1 Bst. a und Art. 3 Abs. 2 LaG, sGS 610.1.
 eidgV über den Schutz von Ursprungsbezeichnungen und geographischen Angaben für landwirtschaftliche Erzeugnisse und verarbeitete landwirtschaftliche Erzeugnisse vom 28. Mai
@@ -406,11 +528,11 @@ Art. 22
 (2.4.)
 
 Viehschauen
-a) Beitragsvoraussetzungen34
+a) Beitragsvoraussetzungen45
 
 Viehschauen werden mit Beiträgen unterstützt, wenn sie:
 a) einen Vergleich der züchterischen Qualität ermöglichen;
-b) von anerkannten Zuchtorganisationen35 durchgeführt werden;
+b) von anerkannten Zuchtorganisationen46 durchgeführt werden;
 c) eine fachlich anerkannte Beurteilung beinhalten.
 1
 
@@ -424,7 +546,7 @@ Leistungsvereinbarung fest.
 
 Art. 24
 
-c) Politische Gemeinde36
+c) Politische Gemeinde47
 
 Die politische Gemeinde des Schauortes sorgt für:
 a) einen geeigneten Viehschauplatz;
@@ -436,15 +558,15 @@ Mehrere politische Gemeinden können einen gemeinsamen Schauort festlegen.
 Sie beteiligen sich anteilmässig an den Kosten.
 2
 
-34
-35
-36
+45
+46
+47
 
 Art. 5 Abs. 2 Ziff. 2 LaG, sGS 610.1.
 Art. 2 ff. der eidgV über die Tierzucht vom 7. Dezember 1998, SR 916.310.
 Art. 23 Abs. 1 Bst. b LaG, sGS 610.1.
 
-7
+9
 
 610.11
 Art. 25
@@ -478,7 +600,7 @@ Art. 27
 
 (2.5.)
 
-Beitragsvoraussetzungen37
+Beitragsvoraussetzungen48
 
 Beiträge an umweltschonende Pflanzenschutzmassnahmen werden ausgerichtet,
 wenn diese:
@@ -500,9 +622,9 @@ Anrechenbare Kosten
 Anrechenbar sind die gegenüber den herkömmlichen Pflanzenschutzmassnahmen anfallenden Mehrkosten und Mindererträge.
 1
 
-37
+48
 
-8
+10
 
 Art. 7 Abs. 1 LaG, sGS 610.1.
 
@@ -526,7 +648,7 @@ III. Weinbau
 
 Art. 30*
 
-Systematische Weinlesekontrolle38
+Systematische Weinlesekontrolle49
 
 Das Landwirtschaftsamt:
 a) erlässt die zur Durchführung der systematischen Weinlesekontrolle notwendigen Weisungen;
@@ -537,34 +659,35 @@ c) veröffentlicht die Daten der Weinlesekontrolle.
 Art. 31*
 
 Bewilligung und Meldung von Rebpflanzungen
-a) Neuanpflanzung39
+a) Neuanpflanzung50
 
-Das Gesuch um Bewilligung einer Neuanpflanzung für die Weinerzeugung enthält:
+Das Gesuch um Bewilligung einer Neuanpflanzung für die Weinerzeugung
+enthält:
 a) die Angaben nach Art. 2 Abs. 2 der eidgenössischen Weinverordnung vom
-14. November 2007;40
+14. November 2007;51
 b) eine Planskizze samt Parzellen-Nummer und Rebfläche.
 1
 
-Vor Erteilung der Bewilligung wird das Amt für Natur, Jagd und Fischerei angehört.41
+Vor Erteilung der Bewilligung wird das Amt für Natur, Jagd und Fischerei angehört.52
 2
 
 3
 
-Neuanpflanzungen, die nicht der Weinerzeugung dienen, sind meldepflichtig. 42
+Neuanpflanzungen, die nicht der Weinerzeugung dienen, sind meldepflichtig. 53
 
 Art. 31a*
 1
 
-b) Erneuerung von Rebflächen43
+b) Erneuerung von Rebflächen54
 
 Die Meldung einer Erneuerung erfolgt bis 30. Juni des Pflanzjahres.
 
-38
-39
-40
-41
-42
-43
+49
+50
+51
+52
+53
+54
 
 Art. 28 ff. der eidg Weinverordnung vom 14. November 2007, SR 916.140.
 Art. 60 des BG über die Landwirtschaft vom 29. April 1998, SR 910.1, und Art. 2 der eidg
@@ -575,7 +698,7 @@ Art. 2 Abs. 3 der eidg Weinverordnung vom 14. November 2007, SR 916.140.
 Art. 60 des BG über die Landwirtschaft vom 29. April 1998, SR 910.1, und Art. 3 der eidg
 Weinverordnung vom 14. November 2007, SR 916.140.
 
-9
+11
 
 610.11
 Sie enthält folgende Angaben:
@@ -587,15 +710,15 @@ e) das Pflanzjahr.
 2
 
 Die Erneuerung nach Art. 3 Abs. 3 der eidgenössischen Weinverordnung vom
-14. November 200744 ist nicht meldepflichtig.
+14. November 200755 ist nicht meldepflichtig.
 3
 
 Art. 31b*
 
-Rebbaukataster45
+Rebbaukataster56
 
 Die Neuanpflanzung von Rebflächen nach Art. 2 Abs. 4 der eidgenössischen
-Weinverordnung vom 14. November 200746 wird im Rebbaukataster nicht erfasst.
+Weinverordnung vom 14. November 200757 wird im Rebbaukataster nicht erfasst.
 1
 
 Art. 32*
@@ -620,28 +743,28 @@ oder «AOC St.Gallen», wenn die Voraussetzungen für AOC-Wein erfüllt sind.
 Art. 35*
 
 Voraussetzungen für AOC-Wein
-a) Abgrenzung des geografischen Gebiets47
+a) Abgrenzung des geografischen Gebiets58
 
 AOC-Wein besteht zu wenigstens 90 Prozent aus Trauben, die aus dem Kanton
-St.Gallen stammen.48
+St.Gallen stammen.59
 1
 
 Art. 36*
 
-b) zugelassene Rebsorten49
+b) zugelassene Rebsorten60
 
 AOC-Wein besteht aus den vom Landwirtschaftsamt bezeichneten zugelassenen
 Rebsorten.
 1
 
-44
-45
-46
-47
-48
-49
+55
+56
+57
+58
+59
+60
 
-10
+12
 
 SR 916.140.
 Art. 4 der eidg Weinverordnung vom 14. November 2007, SR 916.140.
@@ -654,7 +777,7 @@ Art. 21 Abs. 2 Bst. b der eidg Weinverordnung vom 14. November 2007, SR 916.140.
 610.11
 Art. 37*
 
-c) zugelassene Anbaumethoden50
+c) zugelassene Anbaumethoden61
 
 AOC-Wein wird nach folgenden Anbaumethoden hergestellt:
 a) Stickelbau;
@@ -664,7 +787,7 @@ c) Drahtbau in Querterrassenanlagen.
 
 Art. 38*
 
-d) natürlicher Mindestzuckergehalt und Höchstertrag51.
+d) natürlicher Mindestzuckergehalt und Höchstertrag62.
 
 AOC-Wein weist den natürlichen Mindestzuckergehalt je Rebsorte sowie den
 Höchstertrag je Flächeneinheit und Rebsorte nach Anhang A dieses Erlasses auf.
@@ -672,10 +795,10 @@ Höchstertrag je Flächeneinheit und Rebsorte nach Anhang A dieses Erlasses auf.
 
 Art. 39*
 
-e) zulässiges Verfahren der Weinherstellung 52
+e) zulässiges Verfahren der Weinherstellung 63
 
 AOC-Wein wird in einem zulässigen önologischen Ver-fahren nach Anhang 1
-der Verordnung des EDI über alkoholische Getränke vom 23. November 2005 53
+der Verordnung des EDI über alkoholische Getränke vom 23. November 2005 64
 hergestellt.
 1
 
@@ -683,7 +806,7 @@ Art. 40*
 1
 
 f) analytische und organoleptische Prüfung des verkaufsfertigen Weins
-1. Grundsatz54
+1. Grundsatz65
 
 AOC-Wein unterliegt der analytischen und organoleptischen Prüfung.
 
@@ -703,15 +826,15 @@ Art. 41*
 
 2. Weisungen
 
-Der Kantonschemiker55 erlässt die für die analytische und organoleptische Prüfung des verkaufsfertigen Weins notwendigen Weisungen.
+Der Kantonschemiker66 erlässt die für die analytische und organoleptische Prüfung des verkaufsfertigen Weins notwendigen Weisungen.
 1
 
-50
-51
-52
-53
-54
-55
+61
+62
+63
+64
+65
+66
 
 Art. 21 Abs. 2 Bst. c der eidg Weinverordnung vom 14. November 2007, SR 916.140.
 Art. 21 Abs. 2 Bst. d und e der eidg Weinverordnung vom 14.November 2007, SR 916.140.
@@ -721,7 +844,7 @@ Art. 21 Abs. 2 Bst. g der eidg Weinverordnung vom 14. November 2007, SR 916.140.
 Art. 47 Abs. 2 der eidg Weinverordnung vom 14. November 2007, SR 916.140, und
 Art. 4 Bst. a LaV, sGS 610.11.
 
-11
+13
 
 610.11
 Art. 41a*
@@ -735,7 +858,8 @@ b) der politischen Gemeinde, wenn der nach Art. 35 dieses Erlasses vorgeschriebe
 und der Rest vollständig aus dem Produktionsgebiet stammt;
 c) des mit einem eigenen Namen bezeichneten Ortsteils einer politischen
 Gemeinde, wenn der Ortsteil wenigstens zwei Drittel der Rebfläche der politischen Gemeinde umfasst und der nach Art. 35 dieses Erlasses vorgeschriebene
-Traubenanteil zu wenigstens 60 Prozent aus dem Ortsteil und der Rest vollständig aus dem Produktionsgebiet stammt;
+Traubenanteil zu wenigstens 60 Prozent aus dem Ortsteil und der Rest
+vollständig aus dem Produktionsgebiet stammt;
 d) der Lage, wenn der nach Art. 35 dieses Erlasses vorgeschriebene Traubenanteil
 zu 100 Prozent aus der Lage stammt.
 1
@@ -761,13 +885,13 @@ Art. 41b*
 Weinspezifische Begriffe
 
 Die Verwendung weinspezifischer Begriffe richtet sich nach Art. 19 Abs. 1 und
-Anhang 1 der eidgenössischen Weinverordnung vom 14. November 200756 sowie
+Anhang 1 der eidgenössischen Weinverordnung vom 14. November 200767 sowie
 Anhang B zu diesem Erlass.
 1
 
-56
+67
 
-12
+14
 
 SR 916.140.
 
@@ -784,7 +908,7 @@ a) Bestand
 Der AOC-Degustationskommission gehören an:
 a) die Leiterin oder der Leiter der Fachstelle für Weinbau als Vorsitzende oder
 Vorsitzender;
-b) vier weitere Mitglieder, die vom Kantonschemiker 57 auf eine Amtsdauer von
+b) vier weitere Mitglieder, die vom Kantonschemiker 68 auf eine Amtsdauer von
 vier Jahren ernannt werden.
 1
 
@@ -798,7 +922,7 @@ Erlasses durch.
 
 2
 
-Sie erstattet dem Kantonschemiker58 Bericht über das Prüfungsergebnis.
+Sie erstattet dem Kantonschemiker69 Bericht über das Prüfungsergebnis.
 
 Art. 42c*
 
@@ -821,19 +945,19 @@ IV. Strukturverbesserungen und soziale Begleitmassnahmen
 
 Art. 43*
 
-Aufsicht59
+Aufsicht70
 
 Die Landwirtschaftliche Kreditgenosssenschaft des Kantons St.Gallen unterliegt
-im Bereich der übertragenen hoheitlichen Aufgaben der Aufsicht des Staates.
+im Bereich der übertragenen hoheitlichen Aufgaben der Aufsicht des Kantons.*
 1
 
 Statuten der Landwirtschaftlichen Kreditgenossenschaft des Kantons St.Gallen
 und Wahl der Geschäftsführerin oder des Geschäftsführers bedürfen der Genehmigung der Regierung.
 2
 
-57
-58
-59
+68
+69
+70
 
 Art. 47 Abs. 2 der eidg Weinverordnung vom 14. November 2007, SR 916.140, und
 Art. 4 Bst. a LaV, sGS 610.11.
@@ -841,16 +965,16 @@ Art. 47 Abs. 2 der eidg Weinverordnung vom 14. November 2007, SR 916.140, und
 Art. 4 Bst. a LaV, sGS 610.11.
 Art. 31 Bst. c LaG, sGS 610.1.
 
-13
+15
 
 610.11
 Art. 44*
 
-Haftung und Verantwortlichkeit60
+Haftung und Verantwortlichkeit71
 
 Die Haftung der Landwirtschaftlichen Kreditgenossenschaft des Kantons
 St.Gallen und die Verantwortlichkeit ihrer Organe und Angestellten richten sich
-im Bereich der übertragenen hoheitlichen Aufgaben nach dem Verantwortlichkeitsgesetz vom 7. Dezember 1959.61
+im Bereich der übertragenen hoheitlichen Aufgaben nach dem Verantwortlichkeitsgesetz vom 7. Dezember 1959.72
 1
 
 2. Ausserordentliche Strukturverbesserungsbeiträge
@@ -858,16 +982,16 @@ Art. 45
 
 (4.2.)
 
-Überbrückungsmassnahmen62
+Überbrückungsmassnahmen73
 
-Besteht keine Nachfolgeregelung, können ausserordentliche Beiträge an Strukturverbesserungen im Tier- und Gewässerschutz 63 gewährt werden, wenn:
+Besteht keine Nachfolgeregelung, können ausserordentliche Beiträge an Strukturverbesserungen im Tier- und Gewässerschutz 74 gewährt werden, wenn:
 a) eine Massnahme zur Erfüllung des ökologischen Leistungsnachweises notwendig ist;
 b) die Bewirtschafterin oder der Bewirtschafter wenigstens 45 und höchstens 60
 Jahre alt ist;
 c) die Existenz nur durch die Weiterführung der landwirtschaftlichen Tätigkeit
 gesichert werden kann;
-d) die Voraussetzungen für ordentliche einzelbetriebliche Strukturverbesserungsmassnahmen nach dem Bundesrecht 64 mit Ausnahme der längerfristigen
-Existenzsicherung65 erfüllt sind.
+d) die Voraussetzungen für ordentliche einzelbetriebliche Strukturverbesserungsmassnahmen nach dem Bundesrecht 75 mit Ausnahme der längerfristigen
+Existenzsicherung76 erfüllt sind.
 1
 
 V. Landwirtschaftliche Pacht
@@ -876,24 +1000,24 @@ Art. 46
 (5.)
 
 Sömmerungsweiden
-a) Pachtzinszuschlag66
+a) Pachtzinszuschlag77
 
-Zum Pachtzins für Sömmerungsweiden nach Art. 11 der eidgenössischen Pachtzinsverordnung vom 11. Februar 198767 kann ein Zuschlag vereinbart werden,
+Zum Pachtzins für Sömmerungsweiden nach Art. 11 der eidgenössischen Pachtzinsverordnung vom 11. Februar 198778 kann ein Zuschlag vereinbart werden,
 wenn die Alpeigentümerin oder der Alpeigentümer:
 a) die Kosten der Infrastruktur trägt;
 b) die notwendigen Alpverbesserungen vornimmt.
 1
 
-60
-61
-62
-63
-64
-65
-66
-67
+71
+72
+73
+74
+75
+76
+77
+78
 
-14
+16
 
 Art. 31 Bst. c LaG, sGS 610.1.
 sGS 161.1.
@@ -909,25 +1033,26 @@ Art. 47
 
 b) Zuschlagshöhe
 
-Der Pachtzinszuschlag beträgt höchstens:
-a) 30 Franken je Normalstoss für Schafe;
-b) 75 Franken je Grossvieheinheit für Milchkühe;
-c) 65 Franken je Normalstoss für die übrigen Tiere.
+Der Pachtzinszuschlag beträgt höchstens ein Viertel der Sömmerungsbeiträge
+nach der eidgenössischen Verordnung über die Direktzahlungen an die Landwirtschaft vom 23. Oktober 201379.*
+a)* …
+b)* …
+c)* …
 1
 
 Er beträgt höchstens die Hälfte der Ansätze nach Abs. 1 dieser Bestimmung,
 wenn der Pachtgegenstand nur den Boden oder nur die Gebäude umfasst.
 2
 
-VI. Entschädigung für staatliche Dienstleistungen im privaten
-Interesse68
+VI. Entschädigung für kantonale Dienstleistungen im privaten
+Interesse80*
 Art. 48
 
 (6.)
 
-Bemessung69
+Bemessung81
 
-Die Höhe der Entschädigung für Beratung und andere staatliche Dienstleistungen, die im privaten Interesse liegen, richtet sich nach dem Sach- und Zeitaufwand.
+Die Höhe der Entschädigung für Beratung und andere kantonale Dienstleistungen, die im privaten Interesse liegen, richtet sich nach dem Sach- und Zeitaufwand.*
 1
 
 Der Ansatz für die Entschädigung des Zeitaufwandes entspricht dem durchschnittlichen Besoldungsaufwand zuzüglich einem Gemeinkostenzuschlag von einem Drittel.
@@ -935,7 +1060,7 @@ Der Ansatz für die Entschädigung des Zeitaufwandes entspricht dem durchschnitt
 
 Art. 49
 
-Ausnahmen von der Entschädigungspflicht70
+Ausnahmen von der Entschädigungspflicht82
 
 Auf eine Entschädigung kann ganz oder teilweise verzichtet werden, wenn besondere Umstände es rechtfertigen.
 1
@@ -947,30 +1072,32 @@ b) wenn die Bezahlung der Entschädigung für die Leistungsempfängerin oder
 den Leistungsempfänger eine grosse Härte bedeuten würde.
 2
 
-68
-69
-70
+79
+80
+81
+82
 
+SR 910.13, insbesondere Art. 47 ff. und Ziff. 1.6 von Anhang 7.
 Art. 28 LaG, sGS 610.1.
 Art. 31 Bst. d LaG, sGS 610.1.
 Art. 31 Bst. d LaG, sGS 610.1.
 
-15
+17
 
 610.11
 
 VII. Schlussbestimmungen
 Art. 50
 
-71
+83
 
 Art. 51
 
-72
+84
 
 Art. 52
 
-73
+85
 
 Art. 53
 
@@ -980,14 +1107,14 @@ Aufhebung bisherigen Rechts
 
 Aufgehoben werden:
 a) die Verordnung zur Bundesgesetzgebung über wirtschaftliche Massnahmen
-zugunsten der Landwirtschaft vom 19. April 1983;74
+zugunsten der Landwirtschaft vom 19. April 1983;86
 b) die Vollzugsverordnung zu den Vorschriften über Investitionskredite und
-Betriebshilfe in der Landwirtschaft vom 15. Januar 1963;75
-c) die Verordnung zum Einführungsgesetz zum Bundesgesetz über das bäuerliche Bodenrecht vom 1. März 1994;76
+Betriebshilfe in der Landwirtschaft vom 15. Januar 1963;87
+c) die Verordnung zum Einführungsgesetz zum Bundesgesetz über das bäuerliche Bodenrecht vom 1. März 1994;88
 d) die Vollzugsverordnung zum Bundesgesetz über die landwirtschaftliche Pacht
-vom 1. Juli 1986;77
-e) die Weinbauverordnung vom 15. Dezember 1958;78
-f) der Beschluss über das Rebsortenverzeichnis vom 9. Juli 1992.79
+vom 1. Juli 1986;89
+e) die Weinbauverordnung vom 15. Dezember 1958;90
+f) der Beschluss über das Rebsortenverzeichnis vom 9. Juli 1992.91
 1
 
 Art. 54
@@ -997,17 +1124,17 @@ Vollzugsbeginn
 
 Diese Verordnung wird ab 1. Oktober 2002 angewendet.
 
-71
-72
-73
-74
-75
-76
-77
-78
-79
+83
+84
+85
+86
+87
+88
+89
+90
+91
 
-16
+18
 
 Änderungen bisherigen Rechts werden nicht aufgeführt.
 Änderungen bisherigen Rechts werden nicht aufgeführt.
@@ -1024,10 +1151,27 @@ sGS 631.311.
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
+Art. 2, Abs. 1, a)
+Art. 2, Abs. 1, b)
 Art. 3
 Art. 4
+Art. 4, Abs. 1, b)
+Art. 4, Abs. 1, c)
+Art. 4, Abs. 1, e)
 Art. 4a
+Art. 4a, Abs. 1
+Gliederungstitel 1.1bis.
+Art. 4b
+Art. 4c
+Art. 4d
+Art. 4e
+Art. 4f
+Art. 4g
+Gliederungstitel 1.2.
+Art. 7, Abs. 1
 Art. 9
+Gliederungstitel 1.4.
+Art. 11, Abs. 1
 Art. 30
 Art. 31
 Art. 31a
@@ -1045,18 +1189,29 @@ Art. 41
 Art. 41a
 Art. 41b
 Art. 42
-Art. 42a
-Art. 42b
-Art. 42c
-Gliederungstitel 4.1.
-Art. 43
-Art. 44
 
 Änderungstyp
 Grunderlass
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -1075,25 +1230,30 @@ geändert
 eingefügt
 eingefügt
 aufgehoben
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
 
 nGS-Fundstelle
 37–92
+2015-041
+2015-041
 45–94
 46–90
+2015-041
+2015-041
+2015-041
 44–84
+2015-041
+2015-041
+2015-041
+2015-041
+2015-041
+2015-041
+2015-041
+2015-041
+2015-041
+2015-041
 45–94
-45–94
-45–94
-45–94
-45–94
-45–94
-45–94
+2015-041
+2015-041
 45–94
 45–94
 45–94
@@ -1114,16 +1274,27 @@ nGS-Fundstelle
 
 Erlassdatum
 17.09.2002
+09.12.2014
+09.12.2014
 17.08.2010
 21.06.2011
+09.12.2014
+09.12.2014
+09.12.2014
 16.06.2009
+09.12.2014
+09.12.2014
+09.12.2014
+09.12.2014
+09.12.2014
+09.12.2014
+09.12.2014
+09.12.2014
+09.12.2014
+09.12.2014
 17.08.2010
-17.08.2010
-17.08.2010
-17.08.2010
-17.08.2010
-17.08.2010
-17.08.2010
+09.12.2014
+09.12.2014
 17.08.2010
 17.08.2010
 17.08.2010
@@ -1144,6 +1315,27 @@ Erlassdatum
 
 Vollzugsbeginn
 01.10.2002
+01.01.2015
+01.01.2015
+keine Angabe
+keine Angabe
+01.01.2015
+01.01.2015
+01.01.2015
+keine Angabe
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+keine Angabe
+01.01.2015
+01.01.2015
 keine Angabe
 keine Angabe
 keine Angabe
@@ -1161,16 +1353,89 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+
+19
+
+610.11
+Bestimmung
+Art. 42a
+Art. 42b
+Art. 42c
+Gliederungstitel 4.1.
+Art. 43
+Art. 43, Abs. 1
+Art. 44
+Art. 47, Abs. 1
+Art. 47, Abs. 1, a)
+Art. 47, Abs. 1, b)
+Art. 47, Abs. 1, c)
+Gliederungstitel 6.
+Art. 48, Abs. 1
+Anhang C
+
+Änderungstyp
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+eingefügt
+
+nGS-Fundstelle
+45–94
+45–94
+45–94
+45–94
+45–94
+2015-041
+45–94
+2015-041
+2015-041
+2015-041
+2015-041
+2015-041
+2015-041
+2015-041
+
+Erlassdatum
+17.08.2010
+17.08.2010
+17.08.2010
+17.08.2010
+17.08.2010
+09.12.2014
+17.08.2010
+09.12.2014
+09.12.2014
+09.12.2014
+09.12.2014
+09.12.2014
+09.12.2014
+09.12.2014
+
+Vollzugsbeginn
 keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+01.01.2015
 keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
 
 Änderungstyp
 Grunderlass
@@ -1179,10 +1444,46 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
 
 nGS-Fundstelle
 37–92
 44–84
+45–94
+45–94
+45–94
+45–94
+45–94
+45–94
+45–94
+45–94
+45–94
+45–94
+45–94
+45–94
+45–94
+45–94
+45–94
+45–94
+45–94
+45–94
 45–94
 45–94
 45–94
@@ -1196,9 +1497,47 @@ Erlassdatum
 17.08.2010
 17.08.2010
 17.08.2010
+17.08.2010
+17.08.2010
+17.08.2010
+17.08.2010
+17.08.2010
+17.08.2010
+17.08.2010
+17.08.2010
+17.08.2010
+17.08.2010
+17.08.2010
+17.08.2010
+17.08.2010
+17.08.2010
+17.08.2010
+17.08.2010
+17.08.2010
+17.08.2010
+
+20
 
 Vollzugsbeginn
 01.10.2002
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -1212,61 +1551,6 @@ Art. 3
 Art. 9
 Art. 30
 Art. 31
-
-17
-
-610.11
-Erlassdatum
-17.08.2010
-17.08.2010
-17.08.2010
-17.08.2010
-17.08.2010
-17.08.2010
-17.08.2010
-17.08.2010
-17.08.2010
-17.08.2010
-17.08.2010
-17.08.2010
-17.08.2010
-17.08.2010
-17.08.2010
-17.08.2010
-17.08.2010
-17.08.2010
-17.08.2010
-17.08.2010
-17.08.2010
-21.06.2011
-
-18
-
-Vollzugsbeginn
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-
-Bestimmung
 Art. 31a
 Art. 31b
 Art. 32
@@ -1285,58 +1569,164 @@ Art. 42
 Art. 42a
 Art. 42b
 Art. 42c
+
+610.11
+Erlassdatum
+17.08.2010
+17.08.2010
+17.08.2010
+21.06.2011
+09.12.2014
+09.12.2014
+09.12.2014
+09.12.2014
+09.12.2014
+09.12.2014
+09.12.2014
+09.12.2014
+09.12.2014
+09.12.2014
+09.12.2014
+09.12.2014
+09.12.2014
+09.12.2014
+09.12.2014
+09.12.2014
+09.12.2014
+09.12.2014
+09.12.2014
+09.12.2014
+09.12.2014
+09.12.2014
+09.12.2014
+09.12.2014
+09.12.2014
+
+Vollzugsbeginn
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+
+Bestimmung
 Gliederungstitel 4.1.
 Art. 43
 Art. 44
 Art. 4
+Art. 2, Abs. 1, a)
+Art. 2, Abs. 1, b)
+Art. 4, Abs. 1, b)
+Art. 4, Abs. 1, c)
+Art. 4, Abs. 1, e)
+Art. 4a, Abs. 1
+Gliederungstitel 1.1bis.
+Art. 4b
+Art. 4c
+Art. 4d
+Art. 4e
+Art. 4f
+Art. 4g
+Gliederungstitel 1.2.
+Art. 7, Abs. 1
+Gliederungstitel 1.4.
+Art. 11, Abs. 1
+Art. 43, Abs. 1
+Art. 47, Abs. 1
+Art. 47, Abs. 1, a)
+Art. 47, Abs. 1, b)
+Art. 47, Abs. 1, c)
+Gliederungstitel 6.
+Art. 48, Abs. 1
+Anhang C
 
 Änderungstyp
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
 eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 aufgehoben
 aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
 aufgehoben
+geändert
+geändert
 eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
 
 nGS-Fundstelle
 45–94
 45–94
 45–94
-45–94
-45–94
-45–94
-45–94
-45–94
-45–94
-45–94
-45–94
-45–94
-45–94
-45–94
-45–94
-45–94
-45–94
-45–94
-45–94
-45–94
-45–94
 46–90
+2015-041
+2015-041
+2015-041
+2015-041
+2015-041
+2015-041
+2015-041
+2015-041
+2015-041
+2015-041
+2015-041
+2015-041
+2015-041
+2015-041
+2015-041
+2015-041
+2015-041
+2015-041
+2015-041
+2015-041
+2015-041
+2015-041
+2015-041
+2015-041
+2015-041
+
+21
 
 610.11
 Anhang A1
@@ -1475,3 +1865,244 @@ Erntedatum gelesen wurden. Der natürliche Zuckergehalt muss mindestens 0,7 ° B
 Jahresdurchschnitt liegen.
 
 1	SR 916.140.
+
+610.11
+Anhang C1
+
+Umsetzungskonzept für Landschaftsqualitätsbeiträge
+1
+
+Massgebende Grundlagen auf Bundesebene
+
+1.1	Bundesrecht2 einschliesslich der Richtlinien des Bundesamtes für Landwirtschaft (BLW).
+1.2 Projektgenehmigung durch das BLW.
+1.3 Die Grundlagen nach Ziff. 1.1 und 1.2 betreffen insbesondere:
+a)	die Anforderungen an den Aufbau und den Betrieb von Landschaftsqualitätsprojekten;
+b) die Ausgestaltung des Beitragssystems (einschliesslich Beitragssätze);
+c)	die Vorgaben für den Projektablauf (einschliesslich Projektkontrolle und
+-evaluation).
+2
+
+Massgebende Grundlagen auf kantonaler Ebene
+
+Gestützt auf Art. 1b Abs. 2 Bst. b und Art. 1c des Landwirtschaftsgesetzes (sGS 610.1;
+abgekürzt LaG) erlässt die Regierung für die Ausrichtung von Landschaftsqualitätsbeiträgen (LQB) ein Umsetzungskonzept und legt gestützt auf Art. 31 Bst. abis
+LaG die Beitragssätze für Landschaftsqualitätsbeiträge durch Verordnung im Rahmen der Höchstsätze des Bundes fest; die Ausgestaltung des Beitragssystems regelt
+die Regierung im Umsetzungskonzept (vgl. Art. 4c der Landwirtschaftsverordnung
+[sGS 610.11; abgekürzt LaV]).
+3
+
+Ziele und allgemeine Vorgaben für Landschaftsqualitätsprojekte
+
+3.1 Wirkungsorientierung.
+3.2 Möglichst tiefe Kosten für Erarbeitung und Betrieb der Projekte.
+3.3	Effiziente administrative Prozesse (Zuhilfenahme von GIS und mobilen EDVAnwendungen).
+3.4 Einheitliche Vorgaben und einheitlicher Ablauf für alle Projekte.
+
+1
+Eingefügt durch IV. Nachtrag vom 9. Dezember 2014, nGS 2015-041.
+2	Insbesondere Art. 74 des Bundesgesetzes über die Landwirtschaft (SR 910.1; abgekürzt LwG),
+Art. 63 f. und Art. 115 Abs. 10 der eidgenössischen Direktzahlungsverordnung (SR 910.13;
+abgekürzt DZV) sowie Ziff. 4.1 von Anhang 7 zur DZV.
+
+610.11
+3.5 Gleichbehandlung aller Projekte im Kanton:
+a)	einheitlicher Massnahmenkatalog (siehe unten Ziff. 5.5) mit gleichen Beitragssätzen für alle Projekte;
+b) gleiche finanzielle Bedingungen für alle Projekte.
+4
+
+Anforderungen an den Aufbau von Landschaftsqualitätsprojekten
+
+4.1	Grundsatz: Es gilt der Bottom-up-Ansatz; die Initiative muss z. B. von nichtstaatlichen Akteuren oder den politischen Gemeinden ausgehen.
+4.2 Projektträgerschaft:
+a)	In der Projektträgerschaft wirken die wesentlichen Akteure wie Landwirtinnen und Landwirte, politische Gemeinden, grössere Bodeneigentümerinnen und Bodeneigentümer, Forstorgane, Nichtregierungsorganisationen
+wie St.Galler Bauernverband, Pro Natura, Worldwide Fund for Nature
+(WWF), BirdLife und andere zusammen;
+die Projektträgerschaft verfügt über eine geeignete Rechtsform. Es muss sich
+b)	
+gemäss Bundesvorgabe 3 um eine juristische Person handeln;
+c) die Projektträgerschaft ist verantwortlich für (siehe auch unten Ziff. 7):
+		 −	die Projekterarbeitung und -betreuung während der Laufdauer des Projekts;
+		 −	die Beschaffung weiterer Finanzmittel (z. B. für einmalige Massnahmen
+wie Instandstellung von Mauern, Anlage von Weihern, Pflanzung von
+Hecken);
+		 − das Berichtwesen mit Blick auf das Projektcontrolling.
+4.3	Die Aufgabenteilung Projektträgerschaft – Kanton wird geregelt durch einen
+Vertrag der Projektträgerschaft mit dem Landwirtschaftsamt.
+4.4	Jedes Projekt unterliegt der Genehmigung durch den Kanton (Landwirtschaftsamt) und durch das BLW.
+4.5	Zwischen dem Kanton (Landwirtschaftsamt) und dem BLW wird für jedes
+Projekt ein Finanzhilfevertrag abgeschlossen.
+4.6	Zwischen der einzelnen Landwirtin bzw. dem einzelnen Landwirt und dem
+Kanton (Landwirtschaftsamt) wird ein achtjähriger bzw. bis zum Ende der
+Laufzeit des Projekts laufender Vertrag abgeschlossen (Bundesvorgabe nach
+Art. 64 Abs. 4 DZV).
+
+3
+
+Vgl. Ziff. 1 der Richtlinie Landschaftsqualitätsbeitrag des BLW vom 7. November 2013.
+
+610.11
+5
+
+Ausgestaltung des Beitragssystems
+
+5.1 allgemeine Voraussetzungen für kantonale Beiträge:
+a) Einhaltung der Budgetvorgaben;
+b) Einhaltung des Umsetzungskonzepts;
+c)	
+positive Beurteilung der einzelnen Massnahmen durch das Volkswirtschaftsdepartement.
+5.2 Kriterien für die Unterstützung einzelner Massnahmen:
+Definierbarkeit der Massnahme (örtlich zuteilbar, qualitativ bewertbar, zähla)	
+und messbar);
+b)	Zweckmässigkeit der Massnahme mit Blick auf projektspezifische Ziel­
+setzung;
+Wirksamkeit der Massnahme (bezüglich Erhaltung, Förderung und Weiterc)	
+entwicklung der Landschaft);
+d) öffentliches Interesse an einer Massnahme;
+e)	Verhältnis zu anderen öffentlichen Mitteln und Dienstleistungen – z. B.
+­Direktzahlungsarten wie Biodiversitätsbeiträge, Pflanzenschutzmassnahmen gegen Feuerbrand oder Kirschessigfliege sowie Strukturverbesserungen, Abgeltung von ökologischen Leistungen (Amt für Natur, Jagd und
+Fischerei [ANJF]), Mittel aus dem Forst (Kantonsforstamt [KFA]) usw.;
+f)	Aufwand im Verhältnis zum öffentlichen Interesse (Kosten- / Nutzenverhältnis der Massnahme);
+g) Dauerhaftigkeit der Massnahme;
+h) Kontrollierbarkeit der Massnahme.
+5.3	Begrenzung der Beitragssätze durch den Bund (Art. 115 Abs. 10 DZV, Ziff. 4.1
+von Anhang 7 zur DZV):
+a)	Je Betrieb mit vertraglichen Vereinbarungen übernimmt der Bund je Jahr
+höchstens 90 Prozent der folgenden Beiträge:
+		 − je Hektare (ha) landwirtschaftliche Nutzfläche (LN): Fr. 360.–;
+je Normalstoss (NST = 1 Grossvieheinheit während 100 Tagen gesöm		 −	
+mert): Fr. 240.–.
+Die Summe aller Landschaftsqualitätsbeiträge im Kanton St.Gallen aus Bunb)	
+desmitteln für die Jahre 2014 bis 2017 beträgt je Jahr höchstens:
+		 − je ha LN im gesamten Kantonsgebiet: Fr. 120.–;
+		− je NST auf Sömmerungs- und Gemeinschaftsweiden im gesamten Kantonsgebiet: Fr. 80.–.
+		Dies führt bei einer LN von 70 949 ha und 22 277 NST im Kanton zu einem
+Plafond von 10,296 Mio. Franken für Landschaftsqualitätsbeiträge aus
+Bundesmitteln (gemäss Mitteilung des BLW vom 28. Januar 2014).
+
+610.11
+5.4 Beitragssätze von Bund und Kanton:
+a)	Es werden ein jährlicher Grundbeitrag sowie einmalige und jährlich wiederkehrende Beiträge für Massnahmen zur Verbesserung der Landschaftsqualität gewährt.
+Die Höchstsätze des Bundes auf Stufe Betrieb werden für den Kanton überb)	
+nommen (Fr. 360.– je ha LN / Fr. 240.– je NST, siehe oben Ziff. 5.3 Bst. a).
+c)	Für jedes Landschaftsqualitätsprojekt gilt bezogen auf den Projektperi­
+meter eine Gesamtlimite von Fr. 133.33 je ha LN und Fr. 88.89 je NST
+(Bundeslimite von Fr. 120.– je ha LN und von Fr. 80.– NST zuzüglich 10 Prozent Kantonsbeitrag von Fr. 13.33 je ha LN und Fr. 8.89 je NST).
+d)	Zusammenzug der Bundes- und Kantonsbeiträge für Landschaftsqualitätsprojekte:
+Beträge in Fr.
+
+Bund (BLW)
+(90 %)
+
+Kanton (LwA4)
+(10 %)
+
+Total LQB
+(100 %)
+
+Finanzierungs­
+begrenzung
+gemäss Art. 115
+Abs. 10 DZV
+Finanzierungs­
+begrenzung
+gemäss Ziff. 4.1
+von Anhang 7
+zur DZV
+
+120.– je ha LN
+80.– je NST
+
+13.33 je ha LN
+8.89 je NST
+
+133.33 je ha LN
+88.89 je NST
+
+324.– je ha LN
+216.– je NST
+
+36.– je ha LN
+24.– je NST
+
+360.– je ha LN
+240.– je NST
+
+5.5 Massnahmenkatalog:
+	Das Volkswirtschaftsdepartement erstellt einen Massnahmenkatalog für Landschaftsqualitätsbeiträge. Darin werden die einzelnen Massnahmen und deren
+Abgeltung festgelegt. Dieser Massnahmenkatalog muss bei jeder Projektbewilligung mit dem BLW abgeglichen werden.
+5.6 Prioritätenordnung:
+	Folgende Prioritätenordnung gilt für den Fall, dass innerhalb eines Landschaftsqualitätsprojekts der Mittelbedarf Fr. 133.33 je ha LN und Fr. 88.89 je
+NST übersteigt:
+a)	vertraglich vereinbarte wiederkehrende Massnahmen von Betrieben, die
+sich dem Projekt bereits angeschlossen haben;
+wiederkehrende Massnahmen von dem Projekt neu beitretenden Betrieben;
+b)	
+c)	
+zusätzliche wiederkehrende Massnahmen in Form von Vertragserweiterungen von bereits am Projekt teilnehmenden Betrieben;
+d) einmalige Massnahmen.
+
+4
+
+Landwirtschaftsamt.
+
+610.11
+6
+
+Vorgaben für den Projektablauf
+
+6.1	Eingabefrist beim Landwirtschaftsamt ist für neue Projekte mit Beginn bzw.
+Beiträgen im folgenden Jahr jeweils der 31. August.
+6.2 Im Rahmen des Projekts werden vorhandene Grundlagen (Landschaftsentwicklungskonzepte, Landschaftsanalysen der Regionen etc.) genutzt.
+6.3	Im Rahmen des Projekts wird eine Koordination mit Vernetzungsprojekten
+angestrebt.
+6.4	
+Die kantonale Kommission für Vernetzungs- und Landschaftsqualitätsprojekte
+mit Vertreterinnen bzw. Vertretern der betroffenen Ämter (LwA, ANJF und KFA)
+sowie der politischen Gemeinden und Regionen berät das Landwirtschaftsamt
+bei der Projektbeurteilung. Das Landwirtschaftsamt führt den Vorsitz.
+7
+
+Aufgaben der Projektträgerschaft
+
+7.1 Die Trägerschaft eines Landschaftsqualitätsprojekts:
+a)	ist für die Projektleitung zuständig und in allen Projektbelangen Ansprechpartnerin für das Landwirtschaftsamt und die Akteure im Projekt;
+b)	ist für die Finanzierung des Projekts besorgt. Gesuche um Coaching-Beiträge5 für die Projekterarbeitung müssen beim Landwirtschaftsamt eingereicht werden. Die Restkosten der Projekterarbeitung sind von der Trägerschaft zu beschaffen;
+c)	ist für die Ausarbeitung des Projektgesuchs zuständig, das dem Landwirtschaftsamt eingereicht wird. Die Anforderungen an dieses Projektgesuch
+richten sich nach den Vorgaben des Bundes6;
+d)	reicht das Projektgesuch bis zum 31. August des Vorjahres beim Landwirtschaftsamt ein. Sie erhält bis Ende März (des Beitragsjahres) eine Rückmeldung;
+e)	schliesst mit dem Landwirtschaftsamt einen Vertrag ab (siehe oben Ziff. 4),
+der die Rechte und Pflichten der Partner bestimmt;
+f)	handelt mit den Landwirtinnen und Landwirten die Massnahmen aus, die
+sie auf ihren Betrieben im Rahmen des Landschaftsqualitätsprojekts umsetzen wollen. Dies geschieht nach der Rückmeldung zum Projektbericht
+und bis spätestens Ende August des ersten Beitragsjahres. Diese Frist gilt
+jährlich auch für Betriebe, die im Verlauf der achtjährigen Projektperiode
+ins Projekt einsteigen. Die Trägerschaft erfasst sämtliche Massnahmen und
+reicht sie zusammen mit dem durch die Landwirtin bzw. den Landwirt
+unterzeichneten Vertrag (siehe oben Ziff. 4.6) beim Landwirtschaftsamt ein;
+5	Die auf Grundlage eines Mandats erbrachten und von der Trägerschaft bezahlten Leistungen
+können vom Bund mit 50 Prozent der fakturierten und von der Trägerschaft bezahlten Kosten
+oder höchstens Fr. 20 000.– unterstützt werden (vgl. Art. 136 Abs. 3bis des Bundesgesetzes
+über die Landwirtschaft [SR 910.1; abgekürzt LwG]).
+6
+Siehe www.landwirtschaft.sg.ch > Direktzahlungen > Landschaftsqualitätsbeiträge.
+
+610.11
+g)	stellt die Projektumsetzung sicher, stellt dem Landwirtschaftsamt die für
+die Beitragsauszahlung notwendigen Informationen zur Verfügung und ist
+für das Berichtwesen zuständig. Dazu gehört auch eine jährliche Finanzplanung unter Berücksichtigung der Prioritätenordnung nach Ziff. 5.6
+­dieses Anhangs;
+h)	legt gemäss der Prioritätenordnung von Ziff. 5.6 dieses Anhangs die zu
+­unterstützenden Massnahmen fest für den Fall, dass innerhalb ihres Projekts der Mittelbedarf Fr. 133.33 je ha LN und Fr. 88.89 je NST übersteigt;
+i) ist für die Information der betroffenen Akteure im Projektgebiet verantwortlich und organisiert regelmässige Treffen und den Erfahrungsaustausch;
+j)	erarbeitet zum Ende der achtjährigen Projektlaufzeit eine Evaluation zuhanden des Landwirtschaftsamtes;
+k)	reicht dem Landwirtschaftsamt zum Ende der achtjährigen Projektlaufzeit
+ein allfälliges Gesuch für die Projektweiterführung ein.
+8
+
+Rolle der politischen Gemeinden
+
+8.1	Die politischen Gemeinden können Trägerschaften auf ihrem Gebiet bei der
+Projekterarbeitung unterstützen.
+8.2	In der kantonalen Kommission für Vernetzungs- und Landschaftsqualitätsprojekte nimmt eine Vertreterin oder ein Vertreter der Vereinigung St.Galler
+Gemeindepräsidentinnen und Gemeindepräsidenten (VSGP) Einsitz.
