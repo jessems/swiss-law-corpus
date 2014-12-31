@@ -1,288 +1,183 @@
 ---
 jurisdiction: "UR"
 number: "20.3447"
-title: "VERORDNUNG über die Institutionen der Behindertenhilfe"
+title: "Verordnung über die Institutionen der Behindertenhilfe"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/90046/de"
+version: "2015-01-01"
+source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/20.3447/versions/843/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18150"
-format: "pdf"
+format: "lexwork"
 ---
 
 20.3447
-VERORDNUNG
-über die Institutionen der Behindertenhilfe
-(vom 17. November 2010 1 ; Stand am 1. Januar 2011)
+
+Verordnung<br>über die Institutionen der Behindertenhilfe
+
+Vom 17.11.2010 (Stand 01.01.2015)
 
 Der Landrat des Kantons Uri,
-gestützt auf Artikel 2 des Bundesgesetzes über die Institutionen zur
-Förderung der Eingliederung von invaliden Personen (IFEG) 2 sowie auf Artikel 40 des Gesetzes über die öffentliche Sozialhilfe 3 ,
+
+gestützt auf Artikel 2 des Bundesgesetzes über die Institutionen zur Förderung der Eingliederung von invaliden Personen (IFEG, SR 831.26) sowie auf Artikel 40 des Gesetzes über die öffentliche Sozialhilfe (RB 20.3421),
+
 beschliesst:
-1. Abschnitt:
-
-Allgemeine Bestimmungen
-
-Artikel 1
-
-Gegenstand und Zweck
-
-1 Diese
-
-Verordnung regelt die Planung, Steuerung, Anerkennung, Beaufsichtigung und Abgeltung von Einrichtungen, die der Eingliederung von erwachsenen Menschen mit Behinderung dienen (Institutionen der Behindertenhilfe).
-2 Sie bezweckt, erwachsenen Menschen mit Behinderung, die Wohnsitz im
-Kanton Uri haben, ein bedürfnis- und bedarfsgerechtes sowie qualitativ
-gutes Leistungsangebot nach den Grundsätzen der Ethik, der Wirksamkeit
-und der Wirtschaftlichkeit zur Verfügung zu stellen.
-Artikel 2
-
-Begriffe
-
-1 Als
-
-erwachsene Menschen mit Behinderung gelten Personen, die volljährig sind oder die obligatorische Schulzeit abgeschlossen haben und vor
-Erreichen des AHV-Alters invalid im Sinne von Artikel 8 des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts 4 geworden
-sind.
-2 Institutionen der Behindertenhilfe sind Einrichtungen oder deren Einheiten,
-die Leistungen nach Artikel 3, Absatz 1 erbringen.
-3 Der Wohnsitz einer Person bestimmt sich nach dem zivilrechtlichen
-Wohnsitz 5 .
-___________
-1
-
-AB vom 26. November 2010
-SR 831.26
-3
-RB 20.3421
-4
-ATSG; SR 830.1
-5
-Artikel 23 ff. ZGB; SR 210
-2
-
-1
-
-20.3447
-Artikel 3
-
-Leistungsbereich
-
-1 Leistungen der Behindertenhilfe sind die vom Kanton oder im Rahmen der
-
-Interkantonalen Vereinbarung für soziale Einrichtungen (IVSE) 6 anerkannten ambulanten oder stationären Angebote in:
-a) Werkstätten, die dauernd intern oder an dezentral ausgelagerten Arbeitsplätzen Menschen mit Behinderung beschäftigen, die unter üblichen
-Bedingungen keine Erwerbstätigkeit ausüben können;
-b) Wohnheimen und anderen betreuten kollektiven Wohnformen für Menschen mit Behinderung;
-c) Tagesstätten, in denen Menschen mit Behinderung Gemeinschaft
-pflegen und an Freizeit- und Beschäftigungsprogrammen teilnehmen
-können.
-2 Sonderpädagogische Leistungsangebote für Kinder und Jugendliche,
-Massnahmen zur beruflichen Eingliederung von erwachsenen Personen mit
-Behinderungen im Sinne der Artikel 16 und 17 des Bundesgesetzes über
-die Invalidenversicherung 7 , Einrichtungen des Straf- und Massnahmenvollzugs für Erwachsene gemäss Schweizerischem Strafgesetzbuch 8 sowie
-Angebote von Langzeitpflegeeinrichtungen, von Spitälern und anderen
-medizinischen Einrichtungen gelten nicht als Leistungen und Institutionen
-der Behindertenhilfe.
-3 Werden Leistungen nach Absatz 1 von Personen beansprucht, die altersbedingt pflegebedürftig im Sinne des Bundesgesetzes über die Krankenversicherung 9 sind, ist diese Verordnung nicht anwendbar.
-2. Abschnitt:
-
-Planung, Steuerung und Anerkennung
-
-Artikel 4
-
-Bedarfsplanung
-
-zuständige Direktion 10 erstellt ein Konzept und plant das bedarfsgerechte Angebot zur Förderung der Eingliederung von erwachsenen
-Menschen mit Behinderung. Die Planungsperioden betragen in der Regel
-drei Jahre.
-2 Das Konzept und die Planung bedürfen der Genehmigung des Regierungsrats.
-1 Die
-
-___________
-6
-
-RB 20.3481
-IVG; SR 831.20
-StGB; SR 311.0
-9
-KVG; SR 832.10
-10
-Gesundheits-, Sozial- und Umweltdirektion; siehe Organisationsreglement
-(ORR; RB 2.3322).
-7
-8
-
-2
-
-20.3447
-Artikel 5
-
-Anerkennung
-
-1 Die Institution der Behindertenhilfe bedarf einer Anerkennung durch die
-
-zuständige Direktion 11 .
-2 Die Anerkennung setzt voraus, dass die Institution die Voraussetzungen
-des Bundesgesetzes über die Institutionen zur Förderung der Eingliederung
-von invaliden Personen (IFEG)11 sowie der Richtlinien der Interkantonalen
-Vereinbarung für soziale Einrichtungen (IVSE) 12 erfüllt und insbesondere:
-a) über anerkannte Instrumente zur Sicherung der Qualität verfügt und den
-Nachweis für eine zweckmässige Betriebsführung erbringt;
-b) Angebot und Konzept der Institution einem ausgewiesenen quantitativen
-und qualitativen Bedarf des Kantons entsprechen und mit seiner Bedarfsplanung gemäss Artikel 4 übereinstimmen.
-3 Die Anerkennung wird für die ganze Institution oder einzelne ihrer Teilbereiche festgestellt. Sie kann befristet und mit Auflagen und Bedingungen
-verbunden werden.
-4 Die Anerkennung wird entzogen, wenn die Institution die Voraussetzungen
-nicht mehr erfüllt oder Auflagen und Bedingungen nicht erfüllt werden.
-Artikel 6
 
-Programmvereinbarungen
+# 1 Allgemeine Bestimmungen
 
-1 Der
+###### Artikel 1 Gegenstand und Zweck
 
-Regierungsrat schliesst mit den anerkannten Institutionen Programmvereinbarungen ab, die sich in der Regel über mehrere Jahre erstrecken.
-2 Die Programmvereinbarungen regeln insbesondere:
-a) die Grundsätze der Leistungserbringung;
-b) das Leistungsangebot;
-c) die Form und Höhe der Leistungsabgeltung;
-d) die Anrechnung von Aufwendungen und Erträgen der Institution;
-e) die Beiträge der Behinderten;
-f) die Rechnungsführung und Rechnungslegung;
-g) die Leistungsüberprüfung;
-h) die Folgen der Nichterfüllung oder Schlechterfüllung der Vereinbarung;
-i) die Anpassungsmodalitäten;
-k) das Verfahren zur Streitschlichtung und Vermittlung;
-l) die Einzelheiten der Finanzaufsicht.
-3 Die Beiträge der Behinderten sind so festzulegen, dass keine behinderte
-Person wegen ihres Aufenthalts in einer Institution der Behindertenhilfe Sozialhilfe benötigt. In diesem Sinn ist die behinderte Person höchstens mit
-___________
-11
+<sup>1</sup> Diese Verordnung regelt die Planung, Steuerung, Anerkennung, Beaufsichtigung und Abgeltung von Einrichtungen, die der Eingliederung von erwachsenen Menschen mit Behinderung dienen (Institutionen der Behindertenhilfe).
 
-Gesundheits-, Sozial- und Umweltdirektion; siehe Organisationsreglement
-(ORR; RB 2.3322).
-RB 20.3481
+<sup>2</sup> Sie bezweckt, erwachsenen Menschen mit Behinderung, die Wohnsitz im Kanton Uri haben, ein bedürfnis- und bedarfsgerechtes sowie qualitativ gutes Leistungsangebot nach den Grundsätzen der Ethik, der Wirksamkeit und der Wirtschaftlichkeit zur Verfügung zu stellen.
 
-12
+###### Artikel 2 Begriffe
 
-3
+<sup>1</sup> Als erwachsene Menschen mit Behinderung gelten Personen, die volljährig sind oder die obligatorische Schulzeit abgeschlossen haben und vor Erreichen des AHV-Alters invalid im Sinne von Artikel 8 des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts (SR 830.1) geworden sind.
 
-20.3447
-einer Selbstleistung zu belasten, die ihr als Ergänzungsleistung ausgerichtet
-wird.
-3. Abschnitt:
+<sup>2</sup> Institutionen der Behindertenhilfe sind Einrichtungen oder deren Einheiten, die Leistungen nach Artikel 3, Absatz 1 erbringen.
 
-Finanzierung
+<sup>3</sup> Der Wohnsitz einer Person bestimmt sich nach dem zivilrechtlichen Wohnsitz[^1].
 
-Artikel 7
+###### Artikel 3 Leistungsbereich
 
-Leistungsabgeltung
+<sup>1</sup> Leistungen der Behindertenhilfe sind die vom Kanton oder im Rahmen der Interkantonalen Vereinbarung für soziale Einrichtungen (IVSE, RB 20.3481) anerkannten ambulanten oder stationären Angebote in:
 
-1 Die Leistungen werden mit einer Leistungspauschale je Verrechnungsein-
+- a) Werkstätten, die dauernd intern oder an dezentral ausgelagerten Arbeitsplätzen Menschen mit Behinderung beschäftigen, die unter üblichen Bedingungen keine Erwerbstätigkeit ausüben können
+- b) Wohnheimen und anderen betreuten kollektiven Wohnformen für Menschen mit Behinderung
+- c) Tagesstätten, in denen Menschen mit Behinderung Gemeinschaft pflegen und an Freizeit- und Beschäftigungsprogrammen teilnehmen können
 
-heit abgegolten, die zum Voraus festgelegt wird.
-2 Grundlage für die Berechnung der Pauschale sind die anrechenbaren Be-
+<sup>2</sup> Sonderpädagogische Leistungsangebote für Kinder und Jugendliche, Massnahmen zur beruflichen Eingliederung von erwachsenen Personen mit Behinderungen im Sinne der Artikel 16 und 17 des Bundesgesetzes über die Invalidenversicherung (SR 831.20), Einrichtungen des Straf- und Massnahmenvollzugs für Erwachsene gemäss Schweizerischem Strafgesetzbuch (SR 311.0) sowie Angebote von Langzeitpflegeeinrichtungen, von Spitälern und anderen medizinischen Einrichtungen gelten nicht als Leistungen und Institutionen der Behindertenhilfe.
 
-triebskosten und Betriebserlöse gemäss den Richtlinien der Interkantonalen
-Vereinbarung für soziale Einrichtungen (IVSE) 13 .
-3 Soweit die Kosten nicht von anderen Leistungspflichtigen zu decken sind,
-trägt der Kanton die Kosten. Er leistet Kostenanteile bis zur vollen Höhe für
-die in den Programmvereinbarungen geregelten Leistungsabgeltungen.
-Artikel 8
+<sup>3</sup> Werden Leistungen nach Abs. 1 von Personen beansprucht, die altersbedingt pflegebedürftig im Sinne des Bundesgesetzes über die Krankenversicherung (SR 832.10) sind, ist diese Verordnung nicht anwendbar.
 
-Interkantonales Verhältnis
+# 2 Planung, Steuerung und Anerkennung
 
-Beansprucht ein erwachsener Mensch mit Behinderung Leistungen einer
-ausserkantonalen Institution, so bestimmt sich die Kostenabgeltung nach
-der Interkantonalen Vereinbarung für soziale Einrichtungen (IVSE) 14 .
-4. Abschnitt:
+###### Artikel 4 Bedarfsplanung
 
-Mitteilungspflicht und Zutrittsrecht
+<sup>1</sup> Die zuständige Direktion[^2] erstellt ein Konzept und plant das bedarfsgerechte Angebot zur Förderung der Eingliederung von erwachsenen Menschen mit Behinderung. Die Planungsperioden betragen in der Regel drei Jahre.
 
-Artikel 9
+<sup>2</sup> Das Konzept und die Planung bedürfen der Genehmigung des Regierungsrats.
 
-Informationspflicht
+###### Artikel 5 Anerkennung
 
-1 Institutionen, die dieser Verordnung unterstehen, haben den kantonalen
+<sup>1</sup> Die Institution der Behindertenhilfe bedarf einer Anerkennung durch die zuständige Direktion[^3].
 
-Behörden alle Informationen zu liefern, die sie benötigen, um ihre Aufgaben
-wahrnehmen zu können.
-2 Sie haben Änderungen hinsichtlich ihrer Organisation und ihres Leistungsangebots rechtzeitig schriftlich mitzuteilen. Vorkommnisse von besonderer
-Tragweite sind umgehend zu melden.
-Artikel 10
+<sup>2</sup> Die Anerkennung setzt voraus, dass die Institution die Voraussetzungen des Bundesgesetzes über die Institutionen zur Förderung der Eingliederung von invaliden Personen (IFEG, SR 831.26) sowie der Richtlinien der Interkantonalen Vereinbarung für soziale Einrichtungen (IVSE, RB 20.3481) erfüllt und insbesondere:
 
-Zutrittsrecht
+- a) über anerkannte Instrumente zur Sicherung der Qualität verfügt und den Nachweis für eine zweckmässige Betriebsführung erbringt
+- b) Angebot und Konzept der Institution einem ausgewiesenen quantitativen und qualitativen Bedarf des Kantons entsprechen und mit seiner Bedarfsplanung gemäss Artikel 4 übereinstimmen
 
-Den kantonalen Behörden ist auf Verlangen Zutritt zu den Räumlichkeiten
-zu gewähren.
+<sup>3</sup> Die Anerkennung wird für die ganze Institution oder einzelne ihrer Teilbereiche festgestellt. Sie kann befristet und mit Auflagen und Bedingungen verbunden werden.
 
-___________
-13
-14
+<sup>4</sup> Die Anerkennung wird entzogen, wenn die Institution die Voraussetzungen nicht mehr erfüllt oder Auflagen und Bedingungen nicht erfüllt werden.
 
-4
+###### Artikel 6 Programmvereinbarungen
 
-RB 20.3481
-RB 20.3481
+<sup>1</sup> Der Regierungsrat schliesst mit den anerkannten Institutionen Programmvereinbarungen ab, die sich in der Regel über mehrere Jahre erstrecken.
 
-20.3447
-5. Abschnitt:
+<sup>2</sup> Die Programmvereinbarungen regeln insbesondere:
 
-Schlussbestimmungen
+- a) die Grundsätze der Leistungserbringung
+- b) das Leistungsangebot
+- c) die Form und Höhe der Leistungsabgeltung
+- d) die Anrechnung von Aufwendungen und Erträgen der Institution
+- e) die Beiträge der Behinderten
+- f) die Rechnungsführung und Rechnungslegung
+- g) die Leistungsüberprüfung
+- h) die Folgen der Nichterfüllung oder Schlechterfüllung der Vereinbarung
+- i) die Anpassungsmodalitäten
+- k) das Verfahren zur Streitschlichtung und Vermittlung
+- l) die Einzelheiten der Finanzaufsicht
 
-Artikel 11
+<sup>2a</sup> Werden mit der Programmvereinbarung grössere bauliche Investitionen sowie deren Abschreibung und Verzinsung geregelt, gelten die ordentlichen Finanzkompetenzen der Kantonsverfassung (RB 1.1101). \*
 
-Schlichtungsverfahren
+<sup>3</sup> Die Beiträge der Behinderten sind so festzulegen, dass keine behinderte Person wegen ihres Aufenthalts in einer Institution der Behindertenhilfe Sozialhilfe benötigt. In diesem Sinn ist die behinderte Person höchstens mit einer Selbstleistung zu belasten, die ihr als Ergänzungsleistung ausgerichtet wird.
 
-1 Sämtliche Streitigkeiten aus einem Betreuungsverhältnis werden auf Ge-
+# 3 Finanzierung
 
-such einer betroffenen Person oder einer anerkannten Institution durch die
-zentrale Schlichtungsbehörde behandelt.
-2 Das Schlichtungsverfahren ist kostenlos; es werden keine Parteientschädigungen ausgerichtet.
-Artikel 12
+###### Artikel 7 Leistungsabgeltung
 
-Vollzug
+<sup>1</sup> Die Leistungen werden mit einer Leistungspauschale je Verrechnungseinheit abgegolten, die zum Voraus festgelegt wird.
 
-1 Der Regierungsrat übt die Oberaufsicht über den Vollzug dieser Verord-
+<sup>2</sup> Grundlage für die Berechnung der Pauschale sind die anrechenbaren Betriebskosten und Betriebserlöse gemäss den Richtlinien der Interkantonalen Vereinbarung für soziale Einrichtungen (IVSE, RB 20.3481). Vorbehalten ist Absatz 4. \*
 
-nung aus. Er erlässt die dazu erforderlichen Bestimmungen.
-2 Die zuständige Direktion 15 nimmt für den Regierungsrat die Aufsicht war.
+<sup>3</sup> Soweit die Kosten nicht von anderen Leistungspflichtigen zu decken sind, trägt der Kanton die Kosten. Er leistet Kostenanteile bis zur vollen Höhe für die in den Programmvereinbarungen geregelten Leistungsabgeltungen.
 
-zuständige Amt 16 vollzieht die Vorschriften zur Förderung der
-Eingliederung von Menschen mit Behinderung, soweit diese Verordnung
-oder dessen Ausführungsbestimmungen keine besonderen Zuständigkeiten
-festlegen. Es ist die Verbindungsstelle nach der Interkantonalen Vereinbarung für soziale Einrichtungen (IVSE) 17 .
-3 Das
+<sup>4</sup> Enthält die Berechnung der Leistungspauschale grössere bauliche Investitionen sowie deren Abschreibung und Verzinsung, gelten die ordentlichen Finanzkompetenzen der Kantonsverfassung. \*
 
-Artikel 13
+###### Artikel 8 Interkantonales Verhältnis
 
-Aufhebung bisherigen Rechts
+<sup>1</sup> Beansprucht ein erwachsener Mensch mit Behinderung Leistungen einer ausserkantonalen Institution, so bestimmt sich die Kostenabgeltung nach der Interkantonalen Vereinbarung für soziale Einrichtungen (IVSE, RB 20.3481).
 
-Die Verordnung vom 24. September 2007 über Betriebs- und Investitionsbeiträge an Institutionen der Behindertenhilfe 18 wird aufgehoben.
-Artikel 14
+# 4 Mitteilungspflicht und Zutrittsrecht
 
-Übergangsbestimmung
+###### Artikel 9 Informationspflicht
 
-Anerkennungen, die vor dem Inkrafttreten dieser Verordnung erteilt wurden,
-bleiben gültig und müssen nicht erneuert werden.
-Artikel 15
+<sup>1</sup> Institutionen, die dieser Verordnung unterstehen, haben den kantonalen Behörden alle Informationen zu liefern, die sie benötigen, um ihre Aufgaben wahrnehmen zu können.
 
-Inkrafttreten
+<sup>2</sup> Sie haben Änderungen hinsichtlich ihrer Organisation und ihres Leistungsangebots rechtzeitig schriftlich mitzuteilen. Vorkommnisse von besonderer Tragweite sind umgehend zu melden.
 
-1 Diese Verordnung untersteht dem fakultativen Referendum.
-2 Sie tritt am 1. Januar 2011 in Kraft.
+###### Artikel 10 Zutrittsrecht
 
-Im Namen des Landrats
-Der Präsident: Thomas Arnold
-Der Kanzleidirektor: Dr. Peter Huber
-___________
-15
+<sup>1</sup> Den kantonalen Behörden ist auf Verlangen Zutritt zu den Räumlichkeiten zu gewähren.
 
-Gesundheits-, Sozial- und Umweltdirektion; siehe Organisationsreglement
-(ORR; RB 2.3322).
-16
-Amt für Soziales; siehe Organisationsreglement (ORR; RB 2.3322).
-17
-RB 20.3481
-18
-RB 20.3447
+# 5 Schlussbestimmungen
 
-5
+###### Artikel 11 Schlichtungsverfahren
+
+<sup>1</sup> Sämtliche Streitigkeiten aus einem Betreuungsverhältnis werden auf Gesuch einer betroffenen Person oder einer anerkannten Institution durch die zentrale Schlichtungsbehörde behandelt.
+
+<sup>2</sup> Das Schlichtungsverfahren ist kostenlos; es werden keine Parteientschädigungen ausgerichtet.
+
+###### Artikel 12 Vollzug
+
+<sup>1</sup> Der Regierungsrat übt die Oberaufsicht über den Vollzug dieser Verordnung aus. Er erlässt die dazu erforderlichen Bestimmungen.
+
+<sup>2</sup> Die zuständige Direktion[^4] nimmt für den Regierungsrat die Aufsicht war.
+
+<sup>3</sup> Das zuständige Amt[^5] vollzieht die Vorschriften zur Förderung der Eingliederung von Menschen mit Behinderung, soweit diese Verordnung oder dessen Ausführungsbestimmungen keine besonderen Zuständigkeiten festlegen. Es ist die Verbindungsstelle nach der Interkantonalen Vereinbarung für soziale Einrichtungen (IVSE, RB 20.3481).
+
+###### Artikel 13 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Die Verordnung vom 24. September 2007 über Betriebs- und Investitionsbeiträge an Institutionen der Behindertenhilfe wird aufgehoben.
+
+###### Artikel 14 Übergangsbestimmung
+
+<sup>1</sup> Anerkennungen, die vor dem Inkrafttreten dieser Verordnung erteilt wurden, bleiben gültig und müssen nicht erneuert werden.
+
+###### Artikel 14a \* Übergangsbestimmung zur Änderung vom 21. Mai 2014
+
+<sup>1</sup> Rechtskräftig abgeschlossene Programmvereinbarungen unterstehen bis zu deren Ablauf dem bisherigen Recht.
+
+###### Artikel 15 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung untersteht dem fakultativen Referendum.
+
+<sup>2</sup> Sie tritt am 1. Januar 2011 in Kraft.
+
+AB 26.11.2010
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| 17.11.2010 | 01.01.2011 | Erlass | Erstfassung | AB 26.11.2010 |
+| 21.05.2014 | 01.01.2015 | Artikel 6 Abs. 2a | eingefügt | AB 30.05.2014 |
+| 21.05.2014 | 01.01.2015 | Artikel 7 Abs. 2 | geändert | AB 30.05.2014 |
+| 21.05.2014 | 01.01.2015 | Artikel 7 Abs. 4 | eingefügt | AB 30.05.2014 |
+| 21.05.2014 | 01.01.2015 | Artikel 14a | eingefügt | AB 30.05.2014 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 17.11.2010 | 01.01.2011 | Erstfassung | AB 26.11.2010 |
+| Artikel 6 Abs. 2a | 21.05.2014 | 01.01.2015 | eingefügt | AB 30.05.2014 |
+| Artikel 7 Abs. 2 | 21.05.2014 | 01.01.2015 | geändert | AB 30.05.2014 |
+| Artikel 7 Abs. 4 | 21.05.2014 | 01.01.2015 | eingefügt | AB 30.05.2014 |
+| Artikel 14a | 21.05.2014 | 01.01.2015 | eingefügt | AB 30.05.2014 |
+
+[^1]: Artikel 23 ff. ZGB, SR 210.
+[^2]: Gesundheits-, Sozial- und Umweltdirektion; siehe Organisationsreglement (RB 2.3322).
+[^3]: Gesundheits-, Sozial- und Umweltdirektion; siehe Organisationsreglement (RB 2.3322).
+[^4]: Gesundheits-, Sozial- und Umweltdirektion; siehe Organisationsreglement (RB 2.3322).
+[^5]: Amt für Soziales; siehe Organisationsreglement (RB 2.3322).
