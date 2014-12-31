@@ -4,8 +4,8 @@ sr: "916.140"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/833"
 title: "Ordinanza del 14 novembre 2007 concernente la viticoltura e l'importazione di vino (Ordinanza sul vino)"
 lang: "it"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/833/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-833-20140101-it-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/833/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-833-20150101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ concernente la viticoltura e l’importazione di vino
 916.140
 
 (Ordinanza sul vino)
-del 14 novembre 2007 (Stato 1° gennaio 2014)
+del 14 novembre 2007 (Stato 1° gennaio 2015)
 
 Il Consiglio federale svizzero,
 visti gli articoli 60 capoverso 4, 63 capoversi 2, 4 e 5, 64 capoversi 1, 2 e 4, 170
@@ -63,10 +63,6 @@ d.
 
 la natura del suolo;
 
-e.
-
-le condizioni idrologiche del suolo;
-
 RU 2007 6267
 1
 RS 910.1
@@ -81,15 +77,18 @@ Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 201
 1
 
 916.140
-f.
 
 Produzione agricola
 
+e.
+
+le condizioni idrologiche del suolo;
+
+f.
+
 l’importanza della superficie per quanto attiene alla protezione della natura.
 
-3 Per nuovi impianti non destinati alla produzione vinicola, i Cantoni possono sosti-
-
-tuire l’obbligo dell’autorizzazione con l’obbligo della notifica.
+3 Per nuovi impianti non destinati alla produzione vinicola, i Cantoni possono sostituire l’obbligo dell’autorizzazione con l’obbligo della notifica.
 4 Non abbisognano di autorizzazione i nuovi impianti unici di una superficie inferiore a 400 m2 i cui prodotti servono esclusivamente al fabbisogno privato del viticoltore, sempreché quest’ultimo non possieda né coltivi nessun’altra vigna. Il Cantone
 può nondimeno fissare una superficie inferiore a 400 m2 e prevedere l’obbligo di
 notifica.
@@ -132,6 +131,9 @@ Catasto viticolo
 1 Il catasto viticolo descrive le particelle con impianti di vigneti e quelle oggetto di
 
 una ricostituzione. Esso indica per ognuna di queste superfici:
+
+2
+
 a.
 
 il nome del viticoltore o del proprietario;
@@ -161,14 +163,11 @@ g.
 
 se del caso, l’esclusione della superficie viticola dalla produzione di vino.
 
-2 I Cantoni possono rilevare dati supplementari.
-
-2
-
 916.140
 
 O sul vino
 
+2 I Cantoni possono rilevare dati supplementari.
 3 Essi possono rinunciare a registrare le superfici con impianti di vigneti secondo
 
 l’articolo 2 capoverso 4.
@@ -190,7 +189,7 @@ sulle quali è stata praticata regolarmente prima del 1999 la produzione vinicol
 
 c.
 
-per le quali l’Ufficio federale dell’agricoltura (UFAG)5 ha autorizzato prima
+per le quali l’Ufficio federale dell’agricoltura (UFAG) 5 ha autorizzato prima
 del 1999 un impianto e sulle quali l’impianto di vigneti è stato
 effettivamente eseguito nel termine di dieci anni dal rilascio dell’autorizzazione.
 
@@ -219,6 +218,9 @@ Ammissione nell’elenco dei vitigni
 1 Per ammettere una varietà nell’elenco dei vitigni sono determinanti in particolare
 
 le seguenti proprietà:
+
+5
+
 a.
 
 la resa per unità di superficie;
@@ -235,12 +237,6 @@ d.
 
 la resistenza alle malattie.
 
-2 Per le varietà destinate alla produzione vinicola, sono inoltre esaminate le proprietà
-
-organolettiche dei vini da essi prodotti.
-3 L’UFAG emana le disposizioni d’esecuzione.
-5
-
 Nuova espr. giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
 (RU 2013 3965). Di detta mod. é tenuto conto in tutto il presente testo.
 
@@ -249,6 +245,11 @@ Nuova espr. giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 201
 916.140
 
 Produzione agricola
+
+2 Per le varietà destinate alla produzione vinicola, sono inoltre esaminate le proprietà
+
+organolettiche dei vini da essi prodotti.
+3 L’UFAG emana le disposizioni d’esecuzione.
 
 Sezione 2: ...
 Art. 8 a 186
@@ -290,21 +291,11 @@ Vini a denominazione di origine controllata
 
 con il nome di un Cantone o di un’area geografica di un Cantone.
 2 I Cantoni fissano i requisiti applicabili alle DOC; queste ultime devono prevedere:
-
 6
 7
 8
 
 4
-
-a.
-
-una delimitazione dell’area geografica nella quale è prodotta al minimo
-l’uva;
-
-b.
-
-un elenco dei vitigni autorizzati;
 
 Abrogati dal n. I dell’O del 23 ott. 2013, con effetto dal 1° gen. 2014 (RU 2013 3965).
 Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° ago. 2010
@@ -315,6 +306,15 @@ Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° ago. 2010
 916.140
 
 O sul vino
+
+a.
+
+una delimitazione dell’area geografica nella quale è prodotta al minimo
+l’uva;
+
+b.
+
+un elenco dei vitigni autorizzati;
 
 c.
 
@@ -347,8 +347,8 @@ b.
 la DOC comune sia sottoposta agli stessi requisiti.
 
 3bis L’area di produzione dell’uva può essere estesa a un’area limitrofa del territorio
-svizzero purché:
 
+svizzero purché:
 a.
 
 sia previsto da un accordo internazionale;
@@ -372,14 +372,13 @@ secondo il capoverso 2.
 5 Essi non possono fissare tenori minimi naturali di zucchero inferiori ai tenori
 
 seguenti:
-
-Regione Svizzera romanda
-
 Vitigni bianchi
 °Brix
 
 Vitigni rossi
 °Brix
+
+Regione Svizzera romanda
 
 15,2°
 
@@ -403,21 +402,14 @@ Regione Svizzera italiana
 6 Le rese delle unità di superficie fissate dai Cantoni non possono essere superiori
 
 alle rese seguenti:
-
-Regione Svizzera romanda
+Vitigni bianchi
+kg/m2
 
 9
 10
 
-Vitigni bianchi
-kg/m2
-
 Vitigni rossi
 kg/m2
-
-1,3
-
-1,2
 
 Introdotto dal n. I dell’O del 4 nov. 2009, in vigore dal 1° ago. 2010 (RU 2010 733).
 Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° ago. 2010
@@ -435,9 +427,15 @@ kg/m2
 Vitigni rossi
 kg/m2
 
+Regione Svizzera romanda
+
+1,4
+
+1,2
+
 Regione Svizzera tedesca
 
-1,3
+1,4
 
 1,2
 
@@ -447,9 +445,11 @@ Regione Svizzera italiana
 
 1,2
 
-Art. 2212
+.
 
-.11
+11
+
+Art. 2212
 
 Vini con indicazione geografica tipica
 
@@ -507,8 +507,8 @@ e c.
 
 6
 
-Nuovo testo giusta il n. I dell’O del 15 mag. 2013, in vigore dal 1° giu. 2013
-al 31 dic. 2014 (RU 2013 1461).
+Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° ago. 2010
+(RU 2010 733).
 RU 2008 3931
 RU 2008 3931
 

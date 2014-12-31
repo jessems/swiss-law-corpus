@@ -4,8 +4,8 @@ sr: "916.140"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/833"
 title: "Verordnung vom 14. November 2007 über den Rebbau und die Einfuhr von Wein (Weinverordnung)"
 lang: "de"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/833/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-833-20140101-de-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/833/20150101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-833-20150101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 916.140
 
 (Weinverordnung)
-vom 14. November 2007 (Stand am 1. Januar 2014)
+vom 14. November 2007 (Stand am 1. Januar 2015)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 60 Absatz 4, 63 Absätze 2, 4 und 5, 64 Absätze 1, 2 und 4,
@@ -56,10 +56,6 @@ b.
 
 die Hangneigung und -richtung;
 
-c.
-
-das Lokalklima;
-
 AS 2007 6267
 1
 SR 910.1
@@ -76,6 +72,10 @@ Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
 916.140
 
 Landwirtschafte Produktion
+
+c.
+
+das Lokalklima;
 
 d.
 
@@ -158,13 +158,13 @@ e.
 
 die Rebsorten und deren Flächenanteile;
 
-f.
-
-die für die Rebfläche zulässigen Weinbezeichnungen;
-
 916.140
 
 Weinverordnung
+
+f.
+
+die für die Rebfläche zulässigen Weinbezeichnungen;
 
 g.
 
@@ -237,8 +237,6 @@ die Krankheitsempfindlichkeit.
 2 Für Rebsorten, die der Weinerzeugung dienen, werden zusätzlich die sensorischen
 
 Eigenschaften der daraus hergestellten Weine geprüft.
-3 Das BLW erlässt die Ausführungsbestimmungen.
-
 5
 
 Ausdruck gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
@@ -249,6 +247,8 @@ Ausdruck gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
 916.140
 
 Landwirtschafte Produktion
+
+3 Das BLW erlässt die Ausführungsbestimmungen.
 
 2. Abschnitt: …
 Art. 8–186
@@ -292,16 +292,12 @@ dem Namen eines Kantons oder eines geografischen Gebiets eines Kantons bezeichne
 2 Die Kantone legen die Anforderungen an die kontrollierten Ursprungsbezeichnun-
 
 gen fest; diese umfassen insbesondere:
-a.
-
 6
 7
 8
 
 4
 
-eine Abgrenzung des geografischen Gebiets, in welchem zumindest die
-Trauben produziert werden;
 Aufgehoben durch Ziff. I der V vom 23. Okt. 2013, mit Wirkung seit 1. Jan. 2014
 (AS 2013 3965).
 Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Aug. 2010
@@ -312,6 +308,11 @@ Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Aug. 2010
 916.140
 
 Weinverordnung
+
+a.
+
+eine Abgrenzung des geografischen Gebiets, in welchem zumindest die
+Trauben produziert werden;
 
 b.
 
@@ -424,13 +425,13 @@ kg/m2
 
 Region Westschweiz
 
-1,3
+1,4
 
 1,2
 
 Region Deutschschweiz
 
-1,3
+1,4
 
 1,2
 
@@ -491,8 +492,8 @@ Anforderungen noch weitere Anforderungen fest.
 
 6
 
-Fassung gemäss Ziff. I der V vom 15. Mai 2013, in Kraft vom 1. Juni 2013 bis
-31. Dez. 2014 (AS 2013 1461).
+Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Aug. 2010
+(AS 2010 733).
 
 916.140
 
@@ -903,8 +904,7 @@ d.
 
 einen jährlichen Bericht mit den ausführlichen Kontrollergebnissen zuhanden des BLW zu erstellen. Dieser muss mindestens Angaben betreffend die
 Gesamtzahl der kontrollpflichtigen Betriebe, die Anzahl der im Laufe des
-Berichtsjahres kontrollierten Betriebe, die festgestellten Unregelmässigkeiten und Verstösse sowie die entsprechenden Folgen enthalten. Der
-Bericht muss dem BLW bis Ende März jedes Jahres eingereicht werden.
+Berichtsjahres kontrollierten Betriebe, die festgestellten Unregelmässigkeiten und Verstösse sowie die entsprechenden Folgen enthalten. Der Bericht muss dem BLW bis Ende März jedes Jahres eingereicht werden.
 
 Art. 36
 
