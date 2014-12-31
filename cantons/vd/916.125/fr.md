@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "916.125"
 title: "LOI sur la viticulture"
 lang: "fr"
-version: "2012-09-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/2f95bd45-3e20-4d76-9284-54f0e31d9772/html"
+version: "2015-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/76032c9b-4616-4981-b499-144d6bd52292/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20194"
 format: "portal-html"
 ---
@@ -19,7 +19,7 @@ du 21 novembre 1973
 
 LE GRAND CONSEIL DU CANTON DE VAUD
 
-vu la loi fédérale sur l'agriculture, du 3 octobre 1951 (articles 42 à 46)
+vu la loi fédérale sur l'agriculture, du 3 octobre 1951 (articles 42 à 46)[^1]
 
 vu le projet de la loi présenté par le Conseil d'Etat
 
@@ -31,7 +31,7 @@ décrète
 
 <sup>1</sup> La présente loi règle ce qui a trait à la viticulture et à l'économie vinicole.
 
-###### Art. 2 Mise en oeuvre des mesures de protection et d'encouragement[^1]
+###### Art. 2 Mise en oeuvre des mesures de protection et d'encouragement[^2]
 
 <sup>1</sup> Les mesures de protection et d'encouragement, au sens des législations fédérale et cantonale, s'appliquent aux vignes situées en zone du cadastre viticole (art. 3), à la condition que les règles de la présente loi soient respectées.
 
@@ -39,7 +39,7 @@ décrète
 
 # Chapitre II Biens-fonds viticoles
 
-###### Art. 3 Cadastre viticole[^2]
+###### Art. 3 Cadastre viticole[^3]
 
 <sup>1</sup> Le cadastre viticole désigne les terrains plantés en vignes ou ceux en cours de reconstitution (à l'exception de ceux mentionnés aux art. 4 et 5), que les facteurs naturels rendent propres à la production de qualité.
 
@@ -47,7 +47,7 @@ décrète
 
 <sup>3</sup> Les parcelles situées en zone du cadastre viticole et plantées en vigne doivent être inscrites comme telles au registre foncier. L'observation de cette règle incombe au propriétaire du bien-fonds.
 
-###### Art. 4 Exception[^3]
+###### Art. 4 Exception[^4]
 
 <sup>1</sup> La plantation de nouvelles vignes en dehors de la zone du cadastre viticole est interdite. Cette interdiction ne s'applique pas aux propriétaires fonciers ou fermiers qui ne possèdent ni n'exploitent de vigne. Ces derniers peuvent planter une surface ne dépassant pas deux cents mètres carrés s'ils la cultivent pour leur propre consommation.
 
@@ -57,34 +57,34 @@ décrète
 
 <sup>4</sup> Elle n'est pas inscrite en nature de vigne au registre foncier.
 
-###### Art. 5 Parcelles hors zone du cadastre viticole[^4]
+###### Art. 5 Parcelles hors zone du cadastre viticole[^5]
 
 <sup>1</sup> Les parcelles qui étaient déjà plantées en vignes au 1er janvier 1957 et qui sont situées en dehors d'une zone du cadastre viticole :
 
 - a. peuvent y être maintenues ;
-- b. peuvent être arrachées et replantées à condition que la replantation intervienne dans le délai prévu, pour la reconstitution des surfaces viticoles, par l'ordonnance fédérale sur la viticulture et l'importation de vin .
+- b. peuvent être arrachées et replantées à condition que la replantation intervienne dans le délai prévu, pour la reconstitution des surfaces viticoles, par l'ordonnance fédérale sur la viticulture et l'importation de vin[^6] .
 
 <sup>2</sup> Ces parcelles doivent être inscrites en nature de vigne au registre foncier, l'obligation incombant au propriétaire.
 
-###### Art. 6 Vignes plantées illicitement[^5]
+###### Art. 6 Vignes plantées illicitement[^7]
 
-<sup>1</sup> Les vignes plantées au mépris des règles prévues aux articles 4 et 5 ci-dessus doivent être arrachées sur décision du département en charge de la viticulture (ci-après : le département) , aux frais du viticulteur (propriétaire ou fermier).
+<sup>1</sup> Les vignes plantées au mépris des règles prévues aux articles 4 et 5 ci-dessus doivent être arrachées sur décision du département en charge de la viticulture (ci-après : le département)[^8] , aux frais du viticulteur (propriétaire ou fermier).
 
-###### Art. 7 Admission en zone du cadastre viticole[^6]
+###### Art. 7 Admission en zone du cadastre viticole[^9]
 
 <sup>1</sup> Le propriétaire qui entend demander l'admission d'une parcelle en zone du cadastre viticole adresse une requête écrite à la commission d'experts en matière de cadastre viticole (ci-après : la commission), par l'office, au plus tard dans l'année civile qui précède la plantation. L'office demande les préavis de la municipalité, du Service des forêts, de la faune et de la nature et du Service des eaux, sols et assainissement .
 
-<sup>2</sup> Dans le cadre d'un remaniement parcellaire, la commission de classification, au sens de l'article 33 de la loi sur les améliorations foncières[^7] , fait des propositions à la commission.
+<sup>2</sup> Dans le cadre d'un remaniement parcellaire, la commission de classification, au sens de l'article 33 de la loi sur les améliorations foncières[^10] , fait des propositions à la commission.
 
-###### Art. 7a Nouvelles plantations non destinées à la production vinicole[^8]
+###### Art. 7a Nouvelles plantations non destinées à la production vinicole[^11]
 
 <sup>1</sup> Le propriétaire qui entend créer, en dehors de la zone du cadastre viticole, une nouvelle plantation non destinée à la production vinicole, adresse une requête écrite à la commission, par l'office, au plus tard dans l'année civile qui précède la plantation. L'office demande les préavis de la municipalité, du Service des forêts, de la faune et de la nature , du Service des eaux, sols et assainissement et de la CIVV.
 
 <sup>2</sup> Ces plantations ne sont pas inscrites en nature de vigne au registre foncier.
 
-###### Art. 7b Commission d'experts en matière de cadastre viticole[^9] – a) Compétences
+###### Art. 7b Commission d'experts en matière de cadastre viticole[^12] – a) Compétences
 
-<sup>1</sup> La commission a pour mission d'appliquer la législation fédérale et cantonale[^10] en matière de cadastre viticole.
+<sup>1</sup> La commission a pour mission d'appliquer la législation fédérale[^6] et cantonale[^13] en matière de cadastre viticole.
 
 <sup>2</sup> Elle a notamment pour tâches :
 
@@ -93,7 +93,7 @@ décrète
 
 <sup>3</sup> La commission peut dans tous les cas subordonner une autorisation à la plantation de cépages qu'elle détermine.
 
-###### Art. 7c b) Composition et secrétariat[^11]
+###### Art. 7c b) Composition et secrétariat[^14]
 
 <sup>1</sup> La commission est composée comme suit :
 
@@ -109,17 +109,17 @@ décrète
 
 <sup>4</sup> Les membres de la commission sont nommés pour cinq ans par le Conseil d'Etat, sur proposition du chef du département, après consultation de la CIVV.
 
-###### Art. 7d c) Recours[^12]
+###### Art. 7d c) Recours[^15]
 
-<sup>1</sup> Les décisions prises par la commission peuvent faire l'objet d'un recours auprès du chef de département. La loi sur la procédure administrative[^13] est applicable.
+<sup>1</sup> Les décisions prises par la commission peuvent faire l'objet d'un recours auprès du chef de département. La loi sur la procédure administrative[^16] est applicable.
 
 <sup>2</sup> …
 
 <sup>3</sup> …
 
-###### Art. 8 …[^14]
+###### Art. 8 …[^17]
 
-###### Art. 9 Terrasses[^15]
+###### Art. 9 Terrasses[^18]
 
 <sup>1</sup> Sont réputées en terrasses, au sens de la présente loi, les vignes:
 
@@ -128,15 +128,15 @@ décrète
 
 <sup>2</sup> …
 
-###### Art. 9a Forte pente[^16]
+###### Art. 9a Forte pente[^19]
 
 <sup>1</sup> Sont réputées en forte pente les vignes dont la déclivité est de 30 % ou plus.
 
 # Chapitre III Bois à greffer, plants
 
-###### Art. 10 …[^17]
+###### Art. 10 …[^20]
 
-###### Art. 11 Bois à greffer[^18]
+###### Art. 11 Bois à greffer[^21]
 
 <sup>1</sup> La culture de champs de pied-mère doit être notifiée au département avant le 31 décembre de l'année de sa création.
 
@@ -144,9 +144,9 @@ décrète
 
 <sup>3</sup> …
 
-###### Art. 12 …[^19]
+###### Art. 12 …[^22]
 
-###### Art. 13 Contrôle de la culture[^20]
+###### Art. 13 Contrôle de la culture[^23]
 
 <sup>1</sup> Le département peut contrôler les champs de pied-mère, pour s'assurer de leur état sanitaire et de l'authenticité des plants.
 
@@ -156,20 +156,20 @@ décrète
 
 <sup>1</sup> Le métier de pépiniériste-viticulteur est soumis à autorisation et contrôle.
 
-<sup>2</sup> Le Conseil d'Etat règle, par voie d'arrêté[^21] , notamment :
+<sup>2</sup> Le Conseil d'Etat règle, par voie d'arrêté[^24] , notamment :
 
 - les conditions d'octroi et de retrait de l'autorisation ;
 - les exigences imposées aux pépiniéristes-viticulteurs quant à leur formation professionnelle et quant à l'obligation de tenir un registre des ventes et de fournir certains renseignements à l'autorité.
 
 <sup>3</sup> Le département délivre les autorisations d'exercer le métier de pépiniériste-viticulteur et contrôle l'exercice du métier.
 
-###### Art. 15 Exception[^22]
+###### Art. 15 Exception[^25]
 
 <sup>1</sup> Celui qui greffe, sans être pépiniériste-viticulteur autorisé, ne peut le faire que pour ses propres besoins de reconstitution.
 
 # Chapitre IV Plantations, reconstitutions, rapports de voisinage
 
-###### Art. 16 Subventionnement[^23]
+###### Art. 16 Subventionnement[^26]
 
 <sup>1</sup> Le Conseil d'Etat peut accorder des subventions pour des reconstitutions ou des surgreffages, en particulier lorsque l'encépagement doit être adapté aux besoins du marché.
 
@@ -177,13 +177,13 @@ décrète
 
 <sup>3</sup> Celui qui procède à des reconstitutions ou plantations doit, même s'il ne bénéficie d'aucune subvention, les annoncer au département, par l'intermédiaire des municipalités, avant le 31 juillet de l'année de leur création.
 
-###### Art. 17 …[^24]
+###### Art. 17 …[^27]
 
-###### Art. 18 Durée et remboursement[^25]
+###### Art. 18 Durée et remboursement[^28]
 
 <sup>1</sup> La vigne pour laquelle une subvention a été touchée, conformément à l'article 16 de la présente loi, doit être maintenue en culture pendant quinze ans au moins; à ce défaut, le propriétaire ou fermier doit rembourser la totalité de la subvention; en cas de vente de la parcelle, l'acheteur reste tenu de respecter cette charge de droit public.
 
-###### Art. 19 Distance et densité[^26]
+###### Art. 19 Distance et densité[^29]
 
 <sup>1</sup> La distance entre la limite de propriété et la première ligne de ceps doit être au minimum la moitié de la distance qu'il y a entre les lignes de ceps, sauf si les biens-fonds sont séparés par un mur qui dépasse d'un mètre au moins la surface plantée; dans ce cas, elle peut être de vingt centimètres au minimum.
 
@@ -193,9 +193,9 @@ décrète
 
 <sup>4</sup> Sur préavis de la CIVV, le Conseil d'Etat peut fixer la densité par voie d'arrêté.
 
-###### Art. 20 …[^27]
+###### Art. 20 …[^30]
 
-###### Art. 21 …[^28]
+###### Art. 21 …[^31]
 
 ###### Art. 22 Rapports de voisinage
 
@@ -203,20 +203,20 @@ décrète
 
 # Chapitre V Maladies de la vigne. Grêle. Risques non assurables
 
-###### Art. 23 Mesures[^29]
+###### Art. 23 Mesures[^32]
 
-<sup>1</sup> Le Conseil d'Etat peut fixer par voie d'arrêté[^30] les mesures imposées aux viticulteurs (propriétaire ou fermier) :
+<sup>1</sup> Le Conseil d'Etat peut fixer par voie d'arrêté[^33] les mesures imposées aux viticulteurs (propriétaire ou fermier) :
 
 - pour lutter contre les parasites et les maladies de la vigne ;
 - pour remettre en état les vignes abandonnées.
 
 <sup>2</sup> Les vignes dont la culture reste à l'abandon et qui peuvent porter préjudice aux cultures voisines doivent être arrachées sur décision et par les soins de la municipalité et aux frais du viticulteur (propriétaire ou fermier).
 
-###### Art. 24 Encouragement[^31]
+###### Art. 24 Encouragement[^34]
 
 <sup>1</sup> L'Etat peut encourager la lutte antigrêle.
 
-###### Art. 25 Risques non assurables[^32]
+###### Art. 25 Risques non assurables[^35]
 
 <sup>1</sup> L'Etat peut venir exceptionnellement en aide aux viticulteurs:
 
@@ -225,7 +225,7 @@ décrète
 
 <sup>2</sup> Le Conseil d'Etat décide le principe de l'action de secours et arrête le montant global qu'il entend lui affecter. Le département fixe le mode d'appréciation des dommages et le montant des indemnités.
 
-###### Art. 25a Fonds de prévoyance pour les risques non assurables[^33]
+###### Art. 25a Fonds de prévoyance pour les risques non assurables[^36]
 
 <sup>1</sup> Le Fonds de prévoyance pour les risques non assurables et ses produits sont réservés à toutes actions visant à soutenir et promouvoir une économie vitivinicole saine.
 
@@ -235,13 +235,13 @@ décrète
 
 # Chapitre VI Récolte
 
-###### Art. 26 Bans de vendanges[^34] – a) définition
+###### Art. 26 Bans de vendanges[^37] – a) définition
 
 <sup>1</sup> Les autorités communales peuvent par règlement instituer des bans de vendanges. En un tel cas elles fixent les dates de la mise à ban et après consultation des viticulteurs de la levée des bans.
 
 <sup>2</sup> La levée des bans tient compte de la maturité et de l'état sanitaire du raisin; elle peut être différente selon les cépages et selon qu'il s'agit de la cueillette de raisin de table ou de raisin de cuve.
 
-###### Art. 26a[^35] – b) portée
+###### Art. 26a[^38] – b) portée
 
 <sup>1</sup> Lorsque les autorités communales font usage de l'article 26, nul ne peut vendanger avant la date fixée.
 
@@ -251,25 +251,25 @@ décrète
 
 <sup>4</sup> Il est interdit de vendanger de nuit. Lors de vendanges mécanisées, il peut être dérogé à cette interdiction avec l'accord de l'acheteur de la vendange.
 
-###### Art. 27 Contrôle de la vendange[^36]
+###### Art. 27 Contrôle de la vendange[^39]
 
-<sup>1</sup> Le Conseil d'Etat organise le contrôle qualitatif et quantitatif de la vendange par la voie d'un règlement[^37] .
+<sup>1</sup> Le Conseil d'Etat organise le contrôle qualitatif et quantitatif de la vendange par la voie d'un règlement[^40] .
 
 <sup>2</sup> L'office décide, selon la procédure fixée par le Conseil d'Etat, en matière de registre des vignes, d'acquits et de contrôle quantitatif de la production.
 
-<sup>3</sup> Les décisions de l'office sont susceptibles de recours auprès du département. La loi sur la procédure administrative[^13] est applicable pour le surplus.
+<sup>3</sup> Les décisions de l'office sont susceptibles de recours auprès du département. La loi sur la procédure administrative[^16] est applicable pour le surplus.
 
 # Chapitre VII Economie
 
-###### Art. 28 Division du vignoble[^38]
+###### Art. 28 Division du vignoble[^41]
 
 <sup>1</sup> Le vignoble vaudois est divisé en six régions viticoles: Bonvillars, Chablais, La Côte, Les Côtes-de-l'Orbe, Lavaux et Vully.
 
-<sup>2</sup> Le Conseil d'Etat, par voie de règlement[^39] , délimite les régions viticoles et leurs subdivisions qui déterminent les appellations des vins. Il consulte préalablement les communes et les organisations professionnelles faîtières.
+<sup>2</sup> Le Conseil d'Etat, par voie de règlement[^42] , délimite les régions viticoles et leurs subdivisions qui déterminent les appellations des vins. Il consulte préalablement les communes et les organisations professionnelles faîtières.
 
-###### Art. 29 …[^40]
+###### Art. 29 …[^43]
 
-###### Art. 30 Coordination et encouragement[^41]
+###### Art. 30 Coordination et encouragement[^44]
 
 <sup>1</sup> Les actions individuelles ou collectives ayant pour but d'améliorer la culture, la vinification et d'assurer le placement des produits viticoles sont coordonnées et encouragées conformément aux dispositions ci-après.
 
@@ -277,22 +277,22 @@ décrète
 
 <sup>3</sup> Le chef du département décide des montants alloués dans les limites des intérêts et dividendes rapportés durant l'exercice précédent.
 
-###### Art. 31 Commissions consultatives[^42]
+###### Art. 31 Commissions consultatives[^45]
 
 <sup>1</sup> Le Conseil d'Etat institue une commission consultative des actions de blocage et de financement des vins vaudois, dont les membres sont choisis dans les milieux intéressés; elle est présidée par le chef de l'office.
 
 <sup>2</sup> Le Conseil d'Etat peut instituer d'autres commissions consultatives.
 
-###### Art. 32 Conseils et renseignements[^43]
+###### Art. 32 Conseils et renseignements[^46]
 
 <sup>1</sup> Le département, par l'office, est chargé :
 
-- a. d'exécuter les tâches spécifiques à la viticulture incombant au canton selon l'ordonnance fédérale sur la protection des végétaux ;
+- a. d'exécuter les tâches spécifiques à la viticulture incombant au canton selon l'ordonnance fédérale sur la protection des végétaux[^47] ;
 - b. à leur demande ou selon les nécessités, de donner des conseils aux viticulteurs et encaveurs et de fournir des renseignements aux organisations professionnelles.
 
 <sup>2</sup> Des émoluments couvrant les frais effectifs engendrés par les prestations fournies peuvent être perçus; ils sont toutefois dus pour les analyses selon un tarif fixé par le chef du département.
 
-###### Art. 33 Warrantage, blocage[^44]
+###### Art. 33 Warrantage, blocage[^48]
 
 <sup>1</sup> Indépendamment des actions de droit fédéral, le Conseil d'Etat peut :
 
@@ -309,7 +309,7 @@ décrète
 
 # Chapitre VIII Office des vins vaudois
 
-###### Art. 34 But et organisation[^45]
+###### Art. 34 But et organisation[^49]
 
 <sup>1</sup> L'Office des vins vaudois (ci-après : l'OVV) est une institution de droit public jouissant de la personnalité morale. Son siège est à Lausanne.
 
@@ -317,7 +317,7 @@ décrète
 
 <sup>3</sup> L'OVV possède un comité de direction, composé de 5 membres, nommés pour 5 ans par le Conseil d'Etat, sur proposition du chef du département et après consultation de la CIVV.
 
-<sup>4</sup> Les articles 54, 56 et 57 de la loi d'organisation du Conseil d'Etat[^46] sont applicables par analogie aux membres du comité de direction.
+<sup>4</sup> Les articles 54, 56 et 57 de la loi d'organisation du Conseil d'Etat[^50] sont applicables par analogie aux membres du comité de direction.
 
 <sup>5</sup> Le comité est organisé par la CIVV.
 
@@ -327,7 +327,7 @@ décrète
 
 <sup>8</sup> …
 
-###### Art. 35 Contrôle de l'Etat[^47]
+###### Art. 35 Contrôle de l'Etat[^51]
 
 <sup>1</sup> Le Conseil d'Etat nomme l'organe de révision.
 
@@ -335,7 +335,7 @@ décrète
 
 <sup>3</sup> Le Conseil d'Etat peut en tout temps demander un rapport sur les décisions prises par la CIVV concernant l'organisation et la gestion de l'OVV.
 
-###### Art. 36 Ressources[^48]
+###### Art. 36 Ressources[^52]
 
 <sup>1</sup> Les ressources de l'OVV sont constituées :
 
@@ -347,7 +347,7 @@ par des contributions fédérales ;
 
 le cas échéant, par un subside de l'Etat inscrit au budget.
 
-###### Art. 36a Définitions[^49]
+###### Art. 36a Définitions[^53]
 
 <sup>1</sup> Par producteur, on entend la personne physique ou morale bénéficiant des droits de production qui cultive ou fait cultiver par un tiers des terres dans le but d'en retirer les fruits et de les valoriser.
 
@@ -355,15 +355,17 @@ le cas échéant, par un subside de l'Etat inscrit au budget.
 
 # Chapitre IX Taxe en faveur de l'Office des vins vaudois
 
-###### Art. 37 Cercle des assujettis et mode de calcul des taxes[^50]
+###### Art. 37 Cercle des assujettis et mode de calcul des taxes[^54]
 
 <sup>1</sup> Chaque producteur est tenu de payer annuellement une taxe à la surface calculée sur l'ensemble des parcelles viticoles qu'il exploite.
 
-<sup>2</sup> Chaque encaveur est tenu de payer annuellement une taxe à l'encavage calculée sur le volume total de vin clair de classe 1 (AOC, Grand cru et Premier grand cru) encavé l'année qui précède celle de la taxation ; sa valorisation peut être différenciée selon les régions et/ou appellations.
+<sup>2</sup> Chaque encaveur est tenu de payer annuellement une taxe à l'encavage calculée sur le volume total de moût destiné à la vente et de vin clair de classe 1 (AOC, Grand cru et Premier grand cru) pressuré ou encavé l'année qui précède celle de la taxation ; sa valorisation peut être différenciée selon les régions ou les appellations.
+
+<sup>2bis</sup> Il est admis un rendement de 97 litres de vin clair pour 100 litres de moût débourbé, tous cépages confondus.
 
 <sup>3</sup> Les surfaces inférieures à un fossorier, soit 450 m², et les volumes inférieurs à 500 litres ne sont pas soumis à la taxe.
 
-###### Art. 38 Montants maximaux, affectation et fixation des taxes[^51]
+###### Art. 38 Montants maximaux, affectation et fixation des taxes[^55]
 
 <sup>1</sup> Les taxes ne doivent pas dépasser 8 centimes par mètre carré pour la taxe à la surface et 6 centimes par litre pour la taxe à l'encavage.
 
@@ -377,7 +379,7 @@ le cas échéant, par un subside de l'Etat inscrit au budget.
 
 <sup>4</sup> Les modalités de la procédure de consultation sont fixées par le département.
 
-###### Art. 39 Perception des taxes[^52]
+###### Art. 39 Perception des taxes[^56]
 
 <sup>1</sup> Les taxes sont prélevées par l'OVV. Elles sont exigibles le 30 juin de chaque année.
 
@@ -389,17 +391,17 @@ le cas échéant, par un subside de l'Etat inscrit au budget.
 
 <sup>5</sup> …
 
-###### Art. 39a Recours[^53]
+###### Art. 39a Recours[^57]
 
 <sup>1</sup> Le bordereau de taxation peut faire l'objet d'un recours auprès de l'office.
 
-<sup>2</sup> La décision de l'office est susceptible de recours auprès du Tribunal cantonal. Pour le surplus, la loi sur la procédure administrative[^13] est applicable.
+<sup>2</sup> La décision de l'office est susceptible de recours auprès du Tribunal cantonal. Pour le surplus, la loi sur la procédure administrative[^16] est applicable.
 
-###### Art. 40 …[^54]
+###### Art. 40 …[^58]
 
 # Chapitre X Autorités et organes d'exécution
 
-###### Art. 41 Compétences du Conseil d'Etat[^55]
+###### Art. 41 Compétences du Conseil d'Etat[^59]
 
 <sup>1</sup> Le Conseil d'Etat :
 
@@ -409,15 +411,15 @@ le cas échéant, par un subside de l'Etat inscrit au budget.
   - de soutien aux vignobles en forte pente et/ou en terrasses ;
 - b. peut octroyer, en cas de nécessité, des subventions à des institutions dont les buts sont en relation avec l'amélioration de la viticulture et de l'économie vinicole ;
 - c. exécute les autres tâches qui lui sont expressément confiées par la présente loi ;
-- d. règle enfin l'application de la législation fédérale[^56] dans la mesure où la présente loi ne le fait pas.
+- d. règle enfin l'application de la législation fédérale[^1] dans la mesure où la présente loi ne le fait pas.
 
-###### Art. 42 Contributions techniques et financières[^57]
+###### Art. 42 Contributions techniques et financières[^60]
 
 <sup>1</sup> Le département, par l'office, peut organiser des essais permanents ou temporaires et des démonstrations pouvant contribuer à l'amélioration des méthodes de culture de la vigne et d'utilisation de ses produits.
 
 <sup>2</sup> …
 
-###### Art. 43 Délégation de tâches et de compétences[^58]
+###### Art. 43 Délégation de tâches et de compétences[^61]
 
 <sup>1</sup> Le Conseil d'Etat peut confier des tâches et déléguer des compétences aux interprofessions et organisations de producteurs répondant aux critères de l'ordonnance sur les interprofessions et les organisations de producteurs.
 
@@ -425,7 +427,7 @@ le cas échéant, par un subside de l'Etat inscrit au budget.
 
 <sup>3</sup> D'entente avec les parties intéressées, il détermine le montant de la rétribution qui leur est allouée pour les tâches confiées et les compétences déléguées.
 
-###### Art. 44 Municipalités[^59]
+###### Art. 44 Municipalités[^62]
 
 <sup>1</sup> Les municipalités :
 
@@ -435,7 +437,7 @@ le cas échéant, par un subside de l'Etat inscrit au budget.
   - si des vignes ayant bénéficié d'une subvention ont été arrachées avant le délai de quinze ans (art. 18);
 - c. fournissent les renseignements administratifs et prestations requis par l'office tels que préavis en matière de cadastre viticole, contrôle du registre cantonal des vignes, établissement des acquits partiels, affichage de communiqués au pilier public.
 
-###### Art. 45 Contrôleurs viticoles[^60]
+###### Art. 45 Contrôleurs viticoles[^63]
 
 <sup>1</sup> Des contrôleurs viticoles peuvent être désignés par le département pour exercer, dans une région ou un groupe de communes, les attributions suivantes :
 
@@ -449,7 +451,7 @@ le cas échéant, par un subside de l'Etat inscrit au budget.
 
 # Chapitre XI Contraventions
 
-###### Art. 46 Contraventions[^61]
+###### Art. 46 Contraventions[^64]
 
 <sup>1</sup> Sont passibles d'amende de 500 à 10'000 francs les contraventions aux dispositions suivantes de la présente loi:
 
@@ -462,23 +464,23 @@ le cas échéant, par un subside de l'Etat inscrit au budget.
 - g. article 23, alinéa 2 (préjudice aux cultures voisines);
 - h. article 26a, alinéas premier et 4 (irrespect des bans et vendanges de nuit.)
 
-<sup>2</sup> Sont réservées les dispositions répressives de la législation fédérale en matière de viticulture .
+<sup>2</sup> Sont réservées les dispositions répressives de la législation fédérale en matière de viticulture[^6] .
 
-###### Art. 47 Base légale et prescription[^62]
+###### Art. 47 Base légale et prescription[^65]
 
-<sup>1</sup> La loi sur les contraventions[^63] est applicable à la répression des infractions énumérées à l'article précédent.
+<sup>1</sup> La loi sur les contraventions[^66] est applicable à la répression des infractions énumérées à l'article précédent.
 
 <sup>2</sup> La prescription de la poursuite est de deux ans; l'action pénale est prescrite à l'expiration d'un délai de cinq ans dès la commission de l'infraction.
 
 # Chapitre XII Dispositions transitoires, abrogatoires et finales
 
-###### Art. 48 …[^64]
+###### Art. 48 …[^67]
 
-###### Art. 49 …[^65]
+###### Art. 49 …[^68]
 
-###### Art. 50 …[^66]
+###### Art. 50 …[^69]
 
-###### Art. 51 …[^67]
+###### Art. 51 …[^70]
 
 ###### Art. 52 Abrogation
 
@@ -498,73 +500,73 @@ le cas échéant, par un subside de l'Etat inscrit au budget.
 
 <sup>1</sup> Le Conseil d'Etat est chargé de la publication et de l'exécution de la présente loi.
 
-[^1]: Historique: Modif. 6 du 16.03.2004 (Modification Art. 2; entrée en vigueur au 01.06.2004)
-[^2]: Historique: Modif. 6 du 16.03.2004 (Modification Art. 3; entrée en vigueur au 01.06.2004)
-[^3]: Historique: Modif. 5 du 18.11.1991 (Modification Art. 4; entrée en vigueur au 31.01.1992) / Modif. 6 du 16.03.2004 (Modification Al. 1,3; entrée en vigueur au 01.06.2004; Introduction Al. 4; entrée en vigueur au 01.06.2004)
-[^4]: Historique: Modif. 6 du 16.03.2004 (Modification Art. 5; entrée en vigueur au 01.06.2004)
-[^5]: Historique: Modif. 6 du 16.03.2004 (Modification Al. t; entrée en vigueur au 01.06.2004) / Modif. 7 du 06.05.2008 (Modification Art. 6; entrée en vigueur au 01.01.2009)
-[^6]: Historique: Modif. 6 du 16.03.2004 (Modification Art. 7; entrée en vigueur au 01.06.2004)
-[^7]: Loi du 29.11.1961 sur les améliorations foncières (BLV 913.11)
-[^8]: Historique: Modif. 6 du 16.03.2004 (Introduction Art. 7a; entrée en vigueur au 01.06.2004)
-[^9]: Historique: Modif. 6 du 16.03.2004 (Introduction Art. 7b; entrée en vigueur au 01.06.2004)
-[^10]: Voir la section RSV 916
-[^11]: Historique: Modif. 6 du 16.03.2004 (Introduction Art. 7c; entrée en vigueur au 01.06.2004) / Modif. 7 du 06.05.2008 (Modification Al. 4; entrée en vigueur au 01.01.2009)
-[^12]: Historique: Modif. 6 du 16.03.2004 (Introduction Art. 7d; entrée en vigueur au 01.06.2004) / Modif. 8 du 28.10.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009; Abrogation Al. 2-3; entrée en vigueur au 01.01.2009)
-[^13]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
-[^14]: Historique: Modif. 6 du 16.03.2004 (Abrogation Art. 8; entrée en vigueur au 01.06.2004)
-[^15]: Historique: Modif. 6 du 16.03.2004 (Modification Al. 1; entrée en vigueur au 01.06.2004; Abrogation Al. 2; entrée en vigueur au 01.06.2004)
-[^16]: Historique: Modif. 6 du 16.03.2004 (Introduction Art. 9a; entrée en vigueur au 01.06.2004)
-[^17]: Historique: Modif. 6 du 16.03.2004 (Abrogation Art. 10; entrée en vigueur au 01.06.2004)
-[^18]: Historique: Modif. 2 du 27.11.1984 (Modification Al. 3; entrée en vigueur au 01.01.1985) / Modif. 6 du 16.03.2004 (Modification Al. 1; entrée en vigueur au 01.06.2004; Abrogation Al. 2,3; entrée en vigueur au 01.06.2004)
-[^19]: Historique: Modif. 6 du 16.03.2004 (Abrogation Art. 12; entrée en vigueur au 01.06.2004)
-[^20]: Historique: Modif. 6 du 16.03.2004 (Modification Al. 1; entrée en vigueur au 01.06.2004)
-[^21]: Arrêté du 16.03.2005 sur les pépiniéristes-viticulteurs autorisés ( BLV 916.125.8)
-[^22]: Historique: Modif. 6 du 16.03.2004 (Modification Art. 15; entrée en vigueur au 01.06.2004)
-[^23]: Historique: Modif. 2 du 27.11.1984 (Modification Art. 16; entrée en vigueur au 01.01.1985) / Modif. 6 du 16.03.2004 (Modification Art. 16; entrée en vigueur au 01.06.2004)
-[^24]: Historique: Modif. 2 du 27.11.1984 (Abrogation Art. 17; entrée en vigueur au 01.01.1985)
-[^25]: Historique: Modif. 6 du 16.03.2004 (Modification Art. 18; entrée en vigueur au 01.06.2004)
-[^26]: Historique: Modif. 6 du 16.03.2004 (Modification Al. 1,4; entrée en vigueur au 01.06.2004; Abrogation Al. 2,3; entrée en vigueur au 01.06.2004)
-[^27]: Historique: Modif. 6 du 16.03.2004 (Abrogation Art. 20; entrée en vigueur au 01.06.2004)
-[^28]: Historique: Modif. 6 du 16.03.2004 (Abrogation Art. 21; entrée en vigueur au 01.06.2004)
-[^29]: Historique: Modif. 6 du 16.03.2004 (Modification Al. 1; entrée en vigueur au 01.06.2004)
-[^30]: Arrêté du 12.06.1950 relatif é la dégénérescence infectieuse de la vigne (RSV 916.125.7), abrogé par Règlement du 15.12.2010 sur la protection des végétaux (RSV 916.131.1)
-[^31]: Historique: Modif. 1 du 24.05.1983 (Modification Art. 24; entrée en vigueur au 02.08.1983)
-[^32]: Historique: Modif. 13 du 26.05.2026 (Modification Al. 1; entrée en vigueur au 01.09.2026; Modification Al. 1, Tiret 1-2; entrée en vigueur au 01.09.2026; Modification Al. 2; entrée en vigueur au 01.09.2026; Introduction Art. 25a, Al. 1, a-b; entrée en vigueur au 01.09.2026; Introduction Art. 30, Al. 2bis; entrée en vigueur au 01.09.2026)
-[^33]: Historique: Modif. 6 du 16.03.2004 (Introduction Art. 25a; entrée en vigueur au 01.06.2004) / Modif. 13 du 26.05.2026 (Modification Al. 1; entrée en vigueur au 01.09.2026; Introduction Al. 1, a-b; entrée en vigueur au 01.09.2026; Abrogation Al. 2; entrée en vigueur au 01.09.2026; Introduction Art. 30, Al. 2bis; entrée en vigueur au 01.09.2026)
-[^34]: Historique: Modif. 2 du 27.11.1984 (Modification Art. 26; entrée en vigueur au 01.01.1985) / Modif. 5 du 18.11.1991 (Modification Art. 26; entrée en vigueur au 31.01.1992)
-[^35]: Historique: Modif. 2 du 27.11.1984 (Introduction Art. 26a; entrée en vigueur au 01.01.1985) / Modif. 5 du 18.11.1991 (Modification Art. 26a; entrée en vigueur au 31.01.1992)
-[^36]: Historique: Modif. 2 du 27.11.1984 (Modification Al. 1; entrée en vigueur au 01.01.1985; Abrogation Al. 2; entrée en vigueur au 01.01.1985) / Modif. 9 du 31.08.2010 (Modification Al. 2,3; entrée en vigueur au 01.01.2011)
-[^37]: Règlement du 26.03.1993 sur la qualité des vins vaudois ( BLV 916.125.3), abrogé par règlement du 27.05.2009 sur les vins vaudois (BLV 916.125.2)
-[^38]: Historique: Modif. 2 du 27.11.1984 (Modification Art. 28; entrée en vigueur au 01.01.1985) / Modif. 6 du 16.03.2004 (Modification Al. 2; entrée en vigueur au 01.06.2004)
-[^39]: Règlement du 19.06.1985 sur les appellations d'origine des vins vaudois ( BLV 916.125.4), abrogé par règlement du 27.05.2009 sur les vins vaudois (BLV 916.125.2)
-[^40]: Historique: Modif. 2 du 27.11.1984 (Abrogation Art. 29; entrée en vigueur au 01.01.1985)
-[^41]: Historique: Modif. 6 du 16.03.2004 (Introduction Al. 2,3; entrée en vigueur au 01.06.2004) / Modif. 13 du 26.05.2026 (Introduction Art. 25a, Al. 1, a-b; entrée en vigueur au 01.09.2026; Modification tArt; entrée en vigueur au 01.09.2026; Modification Al. 1-2; entrée en vigueur au 01.09.2026; Introduction Al. 2bis; entrée en vigueur au 01.09.2026; Abrogation Al. 3; entrée en vigueur au 01.09.2026)
-[^42]: Historique: Modif. 6 du 16.03.2004 (Modification Art. 31; entrée en vigueur au 01.06.2004)
-[^43]: Historique: Modif. 6 du 16.03.2004 (Modification Art. 32; entrée en vigueur au 01.06.2004)
-[^44]: Historique: Modif. 3 du 27.05.1987 (Introduction Al. 2; entrée en vigueur au 04.08.1987) / Modif. 6 du 16.03.2004 (Modification Art. 33; entrée en vigueur au 01.06.2004)
-[^45]: Historique: Modif. 6 du 16.03.2004 (Modification Al. 1-5; entrée en vigueur au 01.06.2004; Abrogation Al. 6-8; entrée en vigueur au 01.06.2004) / Modif. 12 du 07.05.2024 (Modification Al. 3; entrée en vigueur au 01.09.2024; Abrogation Al. 4; entrée en vigueur au 01.09.2024)
-[^46]: Loi du 11.02.1970 sur l'organisation du Conseil d’Etat (BLV 172.115)
-[^47]: Historique: Modif. 6 du 16.03.2004 (Modification Art. 35; entrée en vigueur au 01.06.2004)
-[^48]: Historique: Modif. 6 du 16.03.2004 (Modification Art. 36; entrée en vigueur au 01.06.2004) / Modif. 10 du 19.06.2012 (Modification Al. 1; entrée en vigueur au 01.09.2012)
-[^49]: Historique: Modif. 10 du 19.06.2012 (Introduction Art. 36a; entrée en vigueur au 01.09.2012)
-[^50]: Historique: Modif. 2 du 27.11.1984 (Modification Al. 1; entrée en vigueur au 01.01.1985) / Modif. 6 du 16.03.2004 (Modification Art. 37; entrée en vigueur au 01.06.2004) / Modif. 10 du 19.06.2012 (Modification Al. t,1,2; entrée en vigueur au 01.09.2012; Introduction Al. 3; entrée en vigueur au 01.09.2012) / Modif. 11 du 09.12.2014 (Modification Al. 2; entrée en vigueur au 01.01.2015; Introduction Al. 2bis; entrée en vigueur au 01.01.2015)
-[^51]: Historique: Modif. 6 du 16.03.2004 (Modification Art. 38; entrée en vigueur au 01.06.2004) / Modif. 10 du 19.06.2012 (Modification Al. t,1,2; entrée en vigueur au 01.09.2012; Introduction Al. 3,4; entrée en vigueur au 01.09.2012)
-[^52]: Historique: Modif. 6 du 16.03.2004 (Modification Art. 39; entrée en vigueur au 01.06.2004) / Modif. 8 du 28.10.2008 (Modification Al. 2; entrée en vigueur au 01.01.2009; Abrogation Al. 4; entrée en vigueur au 01.01.2009) / Modif. 9 du 31.08.2010 (Modification Al. 2,3; entrée en vigueur au 01.01.2011) / Modif. 10 du 19.06.2012 (Modification Al. 1-3; entrée en vigueur au 01.09.2012; Abrogation Al. 5; entrée en vigueur au 01.09.2012)
-[^53]: Historique: Modif. 10 du 19.06.2012 (Introduction Art. 39a; entrée en vigueur au 01.09.2012)
-[^54]: Historique: Modif. 2 du 27.11.1984 (Abrogation Art. 40; entrée en vigueur au 01.01.1985)
-[^55]: Historique: Modif. 6 du 16.03.2004 (Modification Al. 1 a; entrée en vigueur au 01.06.2004; Abrogation Al. 1 d; entrée en vigueur au 01.06.2004)
-[^56]: Loi fédérale du 29.04.1998 sur l’agriculture (RS 910.1)
-[^57]: Historique: Modif. 6 du 16.03.2004 (Modification Art. 42; entrée en vigueur au 01.06.2004) / Modif. 9 du 31.08.2010 (Abrogation Al. 2; entrée en vigueur au 01.01.2011)
-[^58]: Historique: Modif. 6 du 16.03.2004 (Modification Art. 43; entrée en vigueur au 01.06.2004)
-[^59]: Historique: Modif. 2 du 27.11.1984 (Modification Al. 1 a; entrée en vigueur au 01.01.1985) / Modif. 4 du 18.12.1989 (Abrogation Al. 1 c; entrée en vigueur au 01.07.1991) / Modif. 6 du 16.03.2004 (Modification Art. 44; entrée en vigueur au 01.06.2004)
-[^60]: Historique: Modif. 6 du 16.03.2004 (Modification Art. 45; entrée en vigueur au 01.06.2004)
-[^61]: Historique: Modif. 2 du 27.11.1984 (Modification Al. 1; entrée en vigueur au 01.01.1985) / Modif. 6 du 16.03.2004 (Modification Al. 1 a,e,g,h; entrée en vigueur au 01.06.2004; Abrogation Al. 1 b,d; entrée en vigueur au 01.06.2004)
-[^62]: Historique: Modif. 6 du 16.03.2004 (Modification Al. t; entrée en vigueur au 01.06.2004)
-[^63]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
-[^64]: Historique: Modif. 6 du 16.03.2004 (Abrogation Art. 48; entrée en vigueur au 01.06.2004)
-[^65]: Historique: Modif. 6 du 16.03.2004 (Abrogation Art. 49; entrée en vigueur au 01.06.2004)
-[^66]: Historique: Modif. 6 du 16.03.2004 (Abrogation Art. 50; entrée en vigueur au 01.06.2004)
-[^67]: Historique: Modif. 6 du 16.03.2004 (Abrogation Art. 51; entrée en vigueur au 01.06.2004)
-[^68]: Voir l'organigramme de l'Etat de Vaud
-[^69]: Ordonnance du 28.02.2001 sur la protection des végétaux (RS 916.20)
-[^70]: Ordonnance du 07.12.1998 sur la viticulture et l’importation de vin (RS 916.140)
+[^1]: Loi fédérale du 29.04.1998 sur l’agriculture (RS 910.1)
+[^2]: Historique: Modif. 6 du 16.03.2004 (Modification Art. 2; entrée en vigueur au 01.06.2004)
+[^3]: Historique: Modif. 6 du 16.03.2004 (Modification Art. 3; entrée en vigueur au 01.06.2004)
+[^4]: Historique: Modif. 5 du 18.11.1991 (Modification Art. 4; entrée en vigueur au 31.01.1992) / Modif. 6 du 16.03.2004 (Modification Al. 1,3; entrée en vigueur au 01.06.2004; Introduction Al. 4; entrée en vigueur au 01.06.2004)
+[^5]: Historique: Modif. 6 du 16.03.2004 (Modification Art. 5; entrée en vigueur au 01.06.2004)
+[^6]: Ordonnance du 07.12.1998 sur la viticulture et l’importation de vin (RS 916.140)
+[^7]: Historique: Modif. 6 du 16.03.2004 (Modification Al. t; entrée en vigueur au 01.06.2004) / Modif. 7 du 06.05.2008 (Modification Art. 6; entrée en vigueur au 01.01.2009)
+[^8]: Voir l'organigramme de l'Etat de Vaud
+[^9]: Historique: Modif. 6 du 16.03.2004 (Modification Art. 7; entrée en vigueur au 01.06.2004)
+[^10]: Loi du 29.11.1961 sur les améliorations foncières (BLV 913.11)
+[^11]: Historique: Modif. 6 du 16.03.2004 (Introduction Art. 7a; entrée en vigueur au 01.06.2004)
+[^12]: Historique: Modif. 6 du 16.03.2004 (Introduction Art. 7b; entrée en vigueur au 01.06.2004)
+[^13]: Voir la section RSV 916
+[^14]: Historique: Modif. 6 du 16.03.2004 (Introduction Art. 7c; entrée en vigueur au 01.06.2004) / Modif. 7 du 06.05.2008 (Modification Al. 4; entrée en vigueur au 01.01.2009)
+[^15]: Historique: Modif. 6 du 16.03.2004 (Introduction Art. 7d; entrée en vigueur au 01.06.2004) / Modif. 8 du 28.10.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009; Abrogation Al. 2-3; entrée en vigueur au 01.01.2009)
+[^16]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[^17]: Historique: Modif. 6 du 16.03.2004 (Abrogation Art. 8; entrée en vigueur au 01.06.2004)
+[^18]: Historique: Modif. 6 du 16.03.2004 (Modification Al. 1; entrée en vigueur au 01.06.2004; Abrogation Al. 2; entrée en vigueur au 01.06.2004)
+[^19]: Historique: Modif. 6 du 16.03.2004 (Introduction Art. 9a; entrée en vigueur au 01.06.2004)
+[^20]: Historique: Modif. 6 du 16.03.2004 (Abrogation Art. 10; entrée en vigueur au 01.06.2004)
+[^21]: Historique: Modif. 2 du 27.11.1984 (Modification Al. 3; entrée en vigueur au 01.01.1985) / Modif. 6 du 16.03.2004 (Modification Al. 1; entrée en vigueur au 01.06.2004; Abrogation Al. 2,3; entrée en vigueur au 01.06.2004)
+[^22]: Historique: Modif. 6 du 16.03.2004 (Abrogation Art. 12; entrée en vigueur au 01.06.2004)
+[^23]: Historique: Modif. 6 du 16.03.2004 (Modification Al. 1; entrée en vigueur au 01.06.2004)
+[^24]: Arrêté du 16.03.2005 sur les pépiniéristes-viticulteurs autorisés ( BLV 916.125.8)
+[^25]: Historique: Modif. 6 du 16.03.2004 (Modification Art. 15; entrée en vigueur au 01.06.2004)
+[^26]: Historique: Modif. 2 du 27.11.1984 (Modification Art. 16; entrée en vigueur au 01.01.1985) / Modif. 6 du 16.03.2004 (Modification Art. 16; entrée en vigueur au 01.06.2004)
+[^27]: Historique: Modif. 2 du 27.11.1984 (Abrogation Art. 17; entrée en vigueur au 01.01.1985)
+[^28]: Historique: Modif. 6 du 16.03.2004 (Modification Art. 18; entrée en vigueur au 01.06.2004)
+[^29]: Historique: Modif. 6 du 16.03.2004 (Modification Al. 1,4; entrée en vigueur au 01.06.2004; Abrogation Al. 2,3; entrée en vigueur au 01.06.2004)
+[^30]: Historique: Modif. 6 du 16.03.2004 (Abrogation Art. 20; entrée en vigueur au 01.06.2004)
+[^31]: Historique: Modif. 6 du 16.03.2004 (Abrogation Art. 21; entrée en vigueur au 01.06.2004)
+[^32]: Historique: Modif. 6 du 16.03.2004 (Modification Al. 1; entrée en vigueur au 01.06.2004)
+[^33]: Arrêté du 12.06.1950 relatif é la dégénérescence infectieuse de la vigne (RSV 916.125.7), abrogé par Règlement du 15.12.2010 sur la protection des végétaux (RSV 916.131.1)
+[^34]: Historique: Modif. 1 du 24.05.1983 (Modification Art. 24; entrée en vigueur au 02.08.1983)
+[^35]: Historique: Modif. 13 du 26.05.2026 (Modification Al. 1; entrée en vigueur au 01.09.2026; Modification Al. 1, Tiret 1-2; entrée en vigueur au 01.09.2026; Modification Al. 2; entrée en vigueur au 01.09.2026; Introduction Art. 25a, Al. 1, a-b; entrée en vigueur au 01.09.2026; Introduction Art. 30, Al. 2bis; entrée en vigueur au 01.09.2026)
+[^36]: Historique: Modif. 6 du 16.03.2004 (Introduction Art. 25a; entrée en vigueur au 01.06.2004) / Modif. 13 du 26.05.2026 (Modification Al. 1; entrée en vigueur au 01.09.2026; Introduction Al. 1, a-b; entrée en vigueur au 01.09.2026; Abrogation Al. 2; entrée en vigueur au 01.09.2026; Introduction Art. 30, Al. 2bis; entrée en vigueur au 01.09.2026)
+[^37]: Historique: Modif. 2 du 27.11.1984 (Modification Art. 26; entrée en vigueur au 01.01.1985) / Modif. 5 du 18.11.1991 (Modification Art. 26; entrée en vigueur au 31.01.1992)
+[^38]: Historique: Modif. 2 du 27.11.1984 (Introduction Art. 26a; entrée en vigueur au 01.01.1985) / Modif. 5 du 18.11.1991 (Modification Art. 26a; entrée en vigueur au 31.01.1992)
+[^39]: Historique: Modif. 2 du 27.11.1984 (Modification Al. 1; entrée en vigueur au 01.01.1985; Abrogation Al. 2; entrée en vigueur au 01.01.1985) / Modif. 9 du 31.08.2010 (Modification Al. 2,3; entrée en vigueur au 01.01.2011)
+[^40]: Règlement du 26.03.1993 sur la qualité des vins vaudois ( BLV 916.125.3), abrogé par règlement du 27.05.2009 sur les vins vaudois (BLV 916.125.2)
+[^41]: Historique: Modif. 2 du 27.11.1984 (Modification Art. 28; entrée en vigueur au 01.01.1985) / Modif. 6 du 16.03.2004 (Modification Al. 2; entrée en vigueur au 01.06.2004)
+[^42]: Règlement du 19.06.1985 sur les appellations d'origine des vins vaudois ( BLV 916.125.4), abrogé par règlement du 27.05.2009 sur les vins vaudois (BLV 916.125.2)
+[^43]: Historique: Modif. 2 du 27.11.1984 (Abrogation Art. 29; entrée en vigueur au 01.01.1985)
+[^44]: Historique: Modif. 6 du 16.03.2004 (Introduction Al. 2,3; entrée en vigueur au 01.06.2004) / Modif. 13 du 26.05.2026 (Introduction Art. 25a, Al. 1, a-b; entrée en vigueur au 01.09.2026; Modification tArt; entrée en vigueur au 01.09.2026; Modification Al. 1-2; entrée en vigueur au 01.09.2026; Introduction Al. 2bis; entrée en vigueur au 01.09.2026; Abrogation Al. 3; entrée en vigueur au 01.09.2026)
+[^45]: Historique: Modif. 6 du 16.03.2004 (Modification Art. 31; entrée en vigueur au 01.06.2004)
+[^46]: Historique: Modif. 6 du 16.03.2004 (Modification Art. 32; entrée en vigueur au 01.06.2004)
+[^47]: Ordonnance du 28.02.2001 sur la protection des végétaux (RS 916.20)
+[^48]: Historique: Modif. 3 du 27.05.1987 (Introduction Al. 2; entrée en vigueur au 04.08.1987) / Modif. 6 du 16.03.2004 (Modification Art. 33; entrée en vigueur au 01.06.2004)
+[^49]: Historique: Modif. 6 du 16.03.2004 (Modification Al. 1-5; entrée en vigueur au 01.06.2004; Abrogation Al. 6-8; entrée en vigueur au 01.06.2004) / Modif. 12 du 07.05.2024 (Modification Al. 3; entrée en vigueur au 01.09.2024; Abrogation Al. 4; entrée en vigueur au 01.09.2024)
+[^50]: Loi du 11.02.1970 sur l'organisation du Conseil d’Etat (BLV 172.115)
+[^51]: Historique: Modif. 6 du 16.03.2004 (Modification Art. 35; entrée en vigueur au 01.06.2004)
+[^52]: Historique: Modif. 6 du 16.03.2004 (Modification Art. 36; entrée en vigueur au 01.06.2004) / Modif. 10 du 19.06.2012 (Modification Al. 1; entrée en vigueur au 01.09.2012)
+[^53]: Historique: Modif. 10 du 19.06.2012 (Introduction Art. 36a; entrée en vigueur au 01.09.2012)
+[^54]: Historique: Modif. 2 du 27.11.1984 (Modification Al. 1; entrée en vigueur au 01.01.1985) / Modif. 6 du 16.03.2004 (Modification Art. 37; entrée en vigueur au 01.06.2004) / Modif. 10 du 19.06.2012 (Modification Al. t,1,2; entrée en vigueur au 01.09.2012; Introduction Al. 3; entrée en vigueur au 01.09.2012) / Modif. 11 du 09.12.2014 (Modification Al. 2; entrée en vigueur au 01.01.2015; Introduction Al. 2bis; entrée en vigueur au 01.01.2015)
+[^55]: Historique: Modif. 6 du 16.03.2004 (Modification Art. 38; entrée en vigueur au 01.06.2004) / Modif. 10 du 19.06.2012 (Modification Al. t,1,2; entrée en vigueur au 01.09.2012; Introduction Al. 3,4; entrée en vigueur au 01.09.2012)
+[^56]: Historique: Modif. 6 du 16.03.2004 (Modification Art. 39; entrée en vigueur au 01.06.2004) / Modif. 8 du 28.10.2008 (Modification Al. 2; entrée en vigueur au 01.01.2009; Abrogation Al. 4; entrée en vigueur au 01.01.2009) / Modif. 9 du 31.08.2010 (Modification Al. 2,3; entrée en vigueur au 01.01.2011) / Modif. 10 du 19.06.2012 (Modification Al. 1-3; entrée en vigueur au 01.09.2012; Abrogation Al. 5; entrée en vigueur au 01.09.2012)
+[^57]: Historique: Modif. 10 du 19.06.2012 (Introduction Art. 39a; entrée en vigueur au 01.09.2012)
+[^58]: Historique: Modif. 2 du 27.11.1984 (Abrogation Art. 40; entrée en vigueur au 01.01.1985)
+[^59]: Historique: Modif. 6 du 16.03.2004 (Modification Al. 1 a; entrée en vigueur au 01.06.2004; Abrogation Al. 1 d; entrée en vigueur au 01.06.2004)
+[^60]: Historique: Modif. 6 du 16.03.2004 (Modification Art. 42; entrée en vigueur au 01.06.2004) / Modif. 9 du 31.08.2010 (Abrogation Al. 2; entrée en vigueur au 01.01.2011)
+[^61]: Historique: Modif. 6 du 16.03.2004 (Modification Art. 43; entrée en vigueur au 01.06.2004)
+[^62]: Historique: Modif. 2 du 27.11.1984 (Modification Al. 1 a; entrée en vigueur au 01.01.1985) / Modif. 4 du 18.12.1989 (Abrogation Al. 1 c; entrée en vigueur au 01.07.1991) / Modif. 6 du 16.03.2004 (Modification Art. 44; entrée en vigueur au 01.06.2004)
+[^63]: Historique: Modif. 6 du 16.03.2004 (Modification Art. 45; entrée en vigueur au 01.06.2004)
+[^64]: Historique: Modif. 2 du 27.11.1984 (Modification Al. 1; entrée en vigueur au 01.01.1985) / Modif. 6 du 16.03.2004 (Modification Al. 1 a,e,g,h; entrée en vigueur au 01.06.2004; Abrogation Al. 1 b,d; entrée en vigueur au 01.06.2004)
+[^65]: Historique: Modif. 6 du 16.03.2004 (Modification Al. t; entrée en vigueur au 01.06.2004)
+[^66]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
+[^67]: Historique: Modif. 6 du 16.03.2004 (Abrogation Art. 48; entrée en vigueur au 01.06.2004)
+[^68]: Historique: Modif. 6 du 16.03.2004 (Abrogation Art. 49; entrée en vigueur au 01.06.2004)
+[^69]: Historique: Modif. 6 du 16.03.2004 (Abrogation Art. 50; entrée en vigueur au 01.06.2004)
+[^70]: Historique: Modif. 6 du 16.03.2004 (Abrogation Art. 51; entrée en vigueur au 01.06.2004)
