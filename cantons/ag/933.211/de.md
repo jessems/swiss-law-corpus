@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "933.211"
 title: "Verordnung zum Jagdgesetz des Kantons Aargau"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/5410/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/5412/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1446"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 zum Jagdgesetz des Kantons Aargau (Jagdverordnung des
 Kantons Aargau, AJSV)
-Vom 23. September 2009 (Stand 1. Januar 2011)
+Vom 23. September 2009 (Stand 1. Januar 2015)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 4 Abs. 5, 8 Abs. 3, 10, 11 Abs. 3 und 4, 14 Abs. 2, 16 Abs. 2, 17
@@ -29,22 +29,21 @@ beschliesst:
 Jagdbehörden
 (§§ 29, 30 AJSG)
 1
-Das Departement Bau, Verkehr und Umwelt (Departement) vollzieht die
-Jagdgesetzgebung, wenn hiefür nachfolgend nicht die Abteilung Wald, Sektion Jagd
-und Fischerei (Fachstelle), oder eine andere Stelle als zuständig bezeichnet wird.
+Das Departement Bau, Verkehr und Umwelt (Departement) vollzieht die Jagdgesetzgebung, wenn hiefür nachfolgend nicht die Abteilung Wald, Sektion Jagd und
+Fischerei (Fachstelle), oder eine andere Stelle als zuständig bezeichnet wird.
 2
 Die Jagdprüfungskommission besteht aus fünf bis sieben Prüfungsexpertinnen und
-Prüfungsexperten. Für jedes Mitglied wird eine Stellvertretung gewählt. Die
-Fachstelle ist in der Kommission mit einer Person vertreten.
+Prüfungsexperten. Für jedes Mitglied wird eine Stellvertretung gewählt. Die Fachstelle ist in der Kommission mit einer Person vertreten.
 3
-Die Jagdkommission besteht aus maximal 10 Mitgliedern. Bei der Wahl werden
-die Interessen von Jagd, Land- und Waldwirtschaft, Natur- und Tierschutz sowie der
+Die Jagdkommission besteht aus maximal 10 Mitgliedern. Bei der Wahl werden die
+Interessen von Jagd, Land- und Waldwirtschaft, Natur- und Tierschutz sowie der
 Gemeinden berücksichtigt.
 
 1)
 
 SAR 933.200
 
+* Änderungstabellen am Schluss des Erlasses
 AGS 2009 S. 322
 
 1
@@ -59,10 +58,8 @@ Jagdreviere
 1
 Die Mindestgrösse für ein Jagdrevier beträgt 200 Hektaren.
 2
-Änderungen der Reviergrenzen können auf Beginn einer neuen Pachtperiode
-vorgenommen werden. Anträge der Jagdgesellschaften und der betroffenen
-Gemeinden auf Änderungen der Reviergrenzen sind der Fachstelle spätestens ein
-Jahr vor Beginn der neuen Pachtperiode mit Begründung einzureichen.
+Änderungen der Reviergrenzen können auf Beginn einer neuen Pachtperiode vorgenommen werden. Anträge der Jagdgesellschaften und der betroffenen Gemeinden
+auf Änderungen der Reviergrenzen sind der Fachstelle spätestens ein Jahr vor Beginn der neuen Pachtperiode mit Begründung einzureichen.
 3
 Bei wesentlichen und dauerhaften Veränderungen können Reviergrenzen auch
 während der Pachtperiode angepasst werden.
@@ -77,18 +74,16 @@ direkt an und informiert die betroffenen Gemeinden.
 2
 Die Pacht beginnt und endet jeweils mit dem Kalenderjahr.
 3
-In den Pachtverträgen können besondere Bestimmungen für den Jagdbetrieb
-festgelegt werden, wenn es die Arten- und Biotopschutzziele für Naturschutzzonen
-von kantonaler Bedeutung erfordern. Die Festlegung der Gebiete und der
-entsprechenden Bestimmungen erfolgt im Einvernehmen zwischen der Fachstelle
-und der Sektion Natur und Landschaft.
+In den Pachtverträgen können besondere Bestimmungen für den Jagdbetrieb festgelegt werden, wenn es die Arten- und Biotopschutzziele für Naturschutzzonen von
+kantonaler Bedeutung erfordern. Die Festlegung der Gebiete und der entsprechenden
+Bestimmungen erfolgt im Einvernehmen zwischen der Fachstelle und der Sektion
+Natur und Landschaft.
 § 4
 
 Jagdgesellschaft
 (§ 5 AJSG)
 1
-Jede Jagdgesellschaft benötigt ein Mitglied pro 200 Hektaren Revierfläche,
-mindestens aber drei Mitglieder.
+Jede Jagdgesellschaft benötigt ein Mitglied pro 200 Hektaren Revierfläche, mindestens aber drei Mitglieder.
 2
 Zusammenschlüsse von Jagdgesellschaften mit je eigenem Pachtvertrag gelten
 nicht als Unterpacht.
@@ -157,23 +152,21 @@ im Anschluss an die Prüfung.
 Eine nicht bestandene praktische oder theoretische Prüfung kann innert zwei
 Jahren einmal wiederholt werden.
 4
-Eine bei der theoretischen Prüfung nicht erfüllte Teilprüfung kann einzeln
-wiederholt werden. Werden drei Teilprüfungen nicht erfüllt, muss die ganze
-theoretische Prüfung wiederholt werden.
+Eine bei der theoretischen Prüfung nicht erfüllte Teilprüfung kann einzeln wiederholt werden. Werden drei Teilprüfungen nicht erfüllt, muss die ganze theoretische
+Prüfung wiederholt werden.
 3
 
 933.211
 5
 
-Ist die Jagdprüfung nicht bestanden, kann eine erneute Anmeldung erst nach
-Ablauf von zwei Jahren erfolgen.
+Ist die Jagdprüfung nicht bestanden, kann eine erneute Anmeldung erst nach Ab lauf von zwei Jahren erfolgen.
 § 8
 
 Jagdprüfung; Rechtsmittel und Gebühren
 (§ 10 AJSG)
 1
-Wer die Jagdprüfung nicht bestanden hat, kann innert 10 Tagen nach Eröffnung
-des Ergebnisses einen schriftlichen Prüfungsentscheid verlangen.
+Wer die Jagdprüfung nicht bestanden hat, kann innert 10 Tagen nach Eröffnung des
+Ergebnisses einen schriftlichen Prüfungsentscheid verlangen.
 2
 Gegen den Prüfungsentscheid der Jagdprüfungskommission kann innert 30 Tagen
 nach Zustellung beim Regierungsrat Beschwerde geführt werden.
@@ -184,12 +177,9 @@ Die Gebühren für die praktische und theoretische Prüfung betragen je Fr. 200.
 Jagdfähigkeitsausweis; Anerkennung
 (§ 10 AJSG)
 1
-Das Departement stellt nach bestandener Jagdprüfung den aargauischen
-Jagdfähigkeitsausweis aus.
+Das Departement stellt nach bestandener Jagdprüfung den aargauischen Jagdfähigkeitsausweis aus.
 2
-Die Jagdfähigkeitsausweise anderer Kantone, eines deutschen oder
-österreichischen Bundeslands sowie des Fürstentums Liechtenstein werden als
-gleichwertig anerkannt.
+Die Jagdfähigkeitsausweise anderer Kantone, eines deutschen oder österreichischen Bundeslands sowie des Fürstentums Liechtenstein werden als gleichwertig anerkannt.
 § 10
 
 Jagdpass
@@ -203,17 +193,15 @@ maximal sechs Tagesjagdpässe oder einen Mehrtagesjagdpass beziehen.
 Jagdgäste ohne anerkannten Jagdfähigkeitsausweis, die sich über ausreichende
 jagdliche Erfahrung ausweisen, können maximal drei Tagesjagdpässe beziehen.
 4
-Jagdgäste mit gültigen Jagdpässen angrenzender Kantone haben keinen
-zusätzlichen aargauischen Jagdpass zu beziehen, wenn der Nachweis der
-Schiessfertigkeit gemäss § 12 erbracht ist.
+Jagdgäste mit gültigen Jagdpässen angrenzender Kantone haben keinen zusätzlichen aargauischen Jagdpass zu beziehen, wenn der Nachweis der Schiessfertigkeit
+gemäss § 12 erbracht ist.
 5
 Die Gebühren betragen:
 a)
-Jahresjagdpass: Fr. 400.–, für Jagdberechtigte mit Wohnsitz im Kanton
-Aargau Fr. 200.–,
+Jahresjagdpass: Fr. 400.–, für Jagdberechtigte mit Wohnsitz im Kanton Aargau
+Fr. 200.–,
 b)
-Mehrtagesjagdpass für sechs Tage: Fr. 200.–, für Jagdberechtigte mit
-Wohnsitz im Kanton Aargau Fr. 100.– ,
+Mehrtagesjagdpass für sechs Tage: Fr. 200.–, für Jagdberechtigte mit Wohnsitz im Kanton Aargau Fr. 100.– ,
 c)
 Tagespass: Fr. 50.–, für Jagdberechtigte mit Wohnsitz im Kanton Aargau
 Fr. 30.–.
@@ -256,12 +244,10 @@ Abschussplanungen
 Die Jagdgesellschaften vereinbaren gestützt auf Wildbestandserhebungen mit den
 betroffenen Gemeinden und Forstrevieren alle zwei Jahre eine Abschussplanung
 beim Rehwild und stellen der Fachstelle eine Kopie der Vereinbarung zu. Kommt
-keine Vereinbarung zustande oder widerspricht die Vereinbarung kantonalen
-Richtlinien, entscheidet die Fachstelle über die Abschussplanung.
+keine Vereinbarung zustande oder widerspricht die Vereinbarung kantonalen Richtlinien, entscheidet die Fachstelle über die Abschussplanung.
 2
-Die Fachstelle legt die kantonsweit abzustimmenden Massnahmen zur
-Beeinflussung der Bestandesentwicklung, insbesondere für Wildschwein, Rothirsch,
-Gämse und Kormoran fest.
+Die Fachstelle legt die kantonsweit abzustimmenden Massnahmen zur Beeinflussung der Bestandesentwicklung, insbesondere für Wildschwein, Rothirsch, Gämse
+und Kormoran fest.
 § 14
 
 Jagdzeiten
@@ -282,42 +268,35 @@ Im Übrigen gelten die bundesrechtlich festgelegten Jagd- und Schonzeiten.
 Jagdmethoden
 (§ 14 AJSG)
 1
-Bewegungsjagden (Treib- und Drückjagden) sind vom 1. Oktober bis
-31. Dezember, für die Jagd auf Wildschweine bis 31. Januar erlaubt. Sie sind
-effizient und in der Anzahl zurückhaltend durchzuführen.
+Bewegungsjagden (Treib- und Drückjagden) sind vom 1. Oktober bis 31. Dezember, für die Jagd auf Wildschweine bis 31. Januar erlaubt. Sie sind effizient und in
+der Anzahl zurückhaltend durchzuführen.
 
 5
 
 933.211
 2
 
-Die Beizjagd (Falknerei) dürfen Personen ausüben, die eine Schweizerische
-Falknerprüfung abgelegt haben, im Kanton Aargau jagdberechtigt sind und für das
-betretene Jagdrevier eine Jagdkarte besitzen. Das freie Fliegenlassen von
-Greifvögeln gilt als Beizjagd.
+Die Beizjagd (Falknerei) dürfen Personen ausüben, die eine Schweizerische Falknerprüfung abgelegt haben, im Kanton Aargau jagdberechtigt sind und für das betretene Jagdrevier eine Jagdkarte besitzen. Das freie Fliegenlassen von Greifvögeln gilt
+als Beizjagd.
 3
 Lockfütterungen sind in Anzahl und Futtermenge zurückhaltend zu betreiben und
-über die Jagdreviergrenzen hinaus abzusprechen. Die Fachstelle kann
-Lockfütterungen in Gebieten mit grossen Wildschäden oder in Seuchenfällen
-einschränken oder verbieten.
+über die Jagdreviergrenzen hinaus abzusprechen. Die Fachstelle kann Lockfütterungen in Gebieten mit grossen Wildschäden oder in Seuchenfällen einschränken oder
+verbieten.
 § 16
 
 Jagdwaffen, Munition und Hilfsmittel
 (§ 14 AJSG)
 1
 Jagdwaffen und Munition müssen auf die geeignete Distanz tödlich wirken. Die
-Maximaldistanz für Schrotschüsse beträgt 30 m. Für Jagdkugelpatronen gelten
-folgende Anforderungen:
-a)
-für Hirsch und Wildschwein mindestens 2000 Joule Auftreffenergie auf
+Maximaldistanz für Schrotschüsse beträgt 30 m. Für Jagdkugelpatronen gelten folgende Anforderungen:
+a) * für Hirsch und Wildschwein mindestens 2000 Joule Auftreffenergie auf
 200 m,
 b)
 für Gämse mindestens 1500 Joule Auftreffenergie auf 150 m,
 c)
 für Reh mindestens 1000 Joule Auftreffenergie auf 100 m.
 2
-Das Rehwild darf nur in den Monaten November und Dezember mit Schrot
-beschossen werden.
+Das Rehwild darf nur in den Monaten November und Dezember mit Schrot beschossen werden.
 3
 Wildschweine dürfen mit Kugel oder Flintenlaufgeschoss, Frischlinge auch mit
 Schrot beschossen werden.
@@ -339,8 +318,7 @@ Verwendung von Jagdhunden
 Auf der Jagd sind zum Aufstöbern, zur Baujagd, zum Vorstehen, zur Nachsuche
 und zum Apportieren nur geeignete und eingeübte Hunde zu verwenden.
 2
-Als Stöberhunde sind ausser Deutschen Wachtelhunden, Spaniels, Laufhunden/Bracken nur Jagdhunde mit einer Risthöhe bis 42 cm zugelassen. Diese
-Einschränkung gilt nicht für die Wasserjagd.
+Als Stöberhunde sind ausser Deutschen Wachtelhunden, Spaniels, Laufhunden/Bracken nur Jagdhunde mit einer Risthöhe bis 42 cm zugelassen. Diese Einschränkung gilt nicht für die Wasserjagd.
 3
 Die Verwendung von spur- und fährtenlauten Stöberhunden ist in der Zeit vom
 1. Oktober bis 31. Dezember erlaubt. Für die Wasserjagd können Jagdhunde vom
@@ -358,14 +336,12 @@ Standard geprüfter Schweisshund zur Verfügung stehen.
 Jagdstatistik
 (§ 15 AJSG)
 1
-Die Jagdgesellschaften melden der Fachstelle die jagdstatistischen Angaben des
-abgelaufenen Pachtjahrs bis spätestens 31. Januar des Folgejahrs.
+Die Jagdgesellschaften melden der Fachstelle die jagdstatistischen Angaben des abgelaufenen Pachtjahrs bis spätestens 31. Januar des Folgejahrs.
 2
 Die Jagdstatistik umfasst die für den Bund und den Kanton benötigten Angaben zu
 Abschüssen, Fallwild und Beständen der wichtigsten Wildtierarten.
 3
-Die Fachstelle spricht zusätzliche Erhebungen für bestimmte jagdliche oder
-wildbiologische Projekte oder Fragestellungen mit der Jagdkommission ab.
+Die Fachstelle spricht zusätzliche Erhebungen für bestimmte jagdliche oder wildbiologische Projekte oder Fragestellungen mit der Jagdkommission ab.
 § 19
 
 Einschränkungen der Jagd
@@ -373,9 +349,8 @@ Einschränkungen der Jagd
 1
 In Wohn- und Ökonomiegebäuden und deren nächster Umgebung, in Friedhöfen,
 Baumschulen, Park- und Gartenanlagen sowie in eingezäunten Anlagen des Wein-,
-Obst-, Gemüse- und Beerenbaus ist die Jagd ohne Bewilligung der
-Grundeigentümerinnen und Grundeigentümer beziehungsweise der für die
-Bewirtschaftung des Grundeigentums zuständigen Personen verboten.
+Obst-, Gemüse- und Beerenbaus ist die Jagd ohne Bewilligung der Grundeigentümerinnen und Grundeigentümer beziehungsweise der für die Bewirtschaftung des
+Grundeigentums zuständigen Personen verboten.
 
 3. Arten- und Lebensraumschutz
 § 20
@@ -383,8 +358,7 @@ Bewirtschaftung des Grundeigentums zuständigen Personen verboten.
 Artenschutz
 (§ 17 AJSG)
 1
-Zusätzlich zu den bundesrechtlich geschützten Wildtierarten sind im Kanton
-Aargau geschützt:
+Zusätzlich zu den bundesrechtlich geschützten Wildtierarten sind im Kanton Aargau geschützt:
 a)
 der Baummarder (Edelmarder),
 b)
@@ -401,8 +375,7 @@ Hunde sind im Wald und am Waldrand vom 1. April bis 31. Juli an der Leine zu
 führen. In der übrigen Zeit können Hunde auf Waldstrassen unter direkter Aufsicht
 ohne Leine geführt werden.
 2
-Für Jagd- und Polizeihunde beim Einsatz und bei der Ausbildung gelten diese
-Einschränkungen nicht.
+Für Jagd- und Polizeihunde beim Einsatz und bei der Ausbildung gelten diese Einschränkungen nicht.
 
 7
 
@@ -413,11 +386,9 @@ Streunende Hunde und Katzen
 (§ 19 AJSG)
 1
 Mitglieder der Jagdgesellschaft sowie Jagdaufseherinnen und Jagdaufseher können
-streunende Hunde, die beim Wildern angetroffen werden oder für Wildtiere eine
-unmittelbare Gefahr darstellen und nicht eingefangen werden können, abschiessen,
+streunende Hunde, die beim Wildern angetroffen werden oder für Wildtiere eine unmittelbare Gefahr darstellen und nicht eingefangen werden können, abschiessen,
 wenn die Halterin oder der Halter schriftlich verwarnt worden oder nicht bekannt ist.
-Beim Reissen von Wild angetroffene Hunde dürfen auf der Stelle abgeschossen
-werden.
+Beim Reissen von Wild angetroffene Hunde dürfen auf der Stelle abgeschossen werden.
 2
 Die Mitglieder der Jagdgesellschaft sowie Jagdaufseherinnen und Jagdaufseher
 können streunende Katzen, die verwildert im Wald angetroffen werden, einfangen
@@ -426,67 +397,64 @@ oder abschiessen.
 4. Wildschaden 1)
 § 23
 Verhütungsmassnahmen (§ 21 AJSG)
-1 1)
+1 2)
 Massnahmen zur Verhütung von Wildschäden müssen zweckmässig und einer
 ordnungsgemässen Bewirtschaftung sowie Bejagung angepasst sein. Sie sollen dem
 Lebensraum, den Wechseln und den Fluchtwegen der Wildtiere Rechnung tragen.
 § 24
 Selbsthilfemassnahmen (§ 22 AJSG)
-Grundeigentümerinnen und Grundeigentümer beziehungsweise die für die
-Bewirtschaftung des Grundeigentums zuständigen Personen sind berechtigt,
-Selbsthilfemassnahmen gegen Wildtiere zu ergreifen, wenn diese erheblichen
-Schaden verursachen und sich der Schaden nicht anders abwenden lässt. Sie haften
-für den von ihnen bei der Ausübung der Selbsthilfemassnahmen verursachten
-Schaden.
-2 1)
+1 3)
+Grundeigentümerinnen und Grundeigentümer beziehungsweise die für die Bewirtschaftung des Grundeigentums zuständigen Personen sind berechtigt, Selbsthilfemassnahmen gegen Wildtiere zu ergreifen, wenn diese erheblichen Schaden verursachen und sich der Schaden nicht anders abwenden lässt. Sie haften für den von ihnen bei der Ausübung der Selbsthilfemassnahmen verursachten Schaden.
+2 4)
 Selbsthilfemassnahmen dürfen gegen folgende Wildtiere ergriffen werden:
 a)
 Dachs, Fuchs, Steinmarder, Marderhund und Waschbär (Haarraubwild),
 b)
-Rabenkrähe, Elster, Eichelhäher, Ringeltaube, Türkentaube, verwilderte
-Haustaube, Haussperling, Star und Amsel (Vögel).
-3 1)
+Rabenkrähe, Elster, Eichelhäher, Ringeltaube, Türkentaube, verwilderte Haustaube, Haussperling, Star und Amsel (Vögel).
+3 5)
 In Wohn- und Ökonomiegebäuden und deren nächster Umgebung, nicht aber im
 Wald, sind Selbsthilfemassnahmen gegen Haarraubwild und Vögel zulässig.
-4 1)
+4 6)
 In Friedhöfen, Baumschulen, Park- und Gartenanlagen, Anlagen des Wein-,
 Obst-, Gemüse- und Beerenbaus sowie Getreide- und Saatfeldern, nicht aber im
 Wald, sind Selbsthilfemassnahmen gegen Vögel zulässig.
-5 1)
-Selbsthilfemassnahmen gegen Haarraubwild sowie gegen Vögel gemäss
-Absatz 4 sind mit der zuständigen Jagdgesellschaft abzusprechen.
-1 1)
 
 1)
+2)
+3)
+4)
+5)
+6)
 
 8
 
 Inkrafttreten: 1. Januar 2011 (AGS 2009 S. 337)
+Inkrafttreten: 1. Januar 2011 (AGS 2009 S. 337)
+Inkrafttreten: 1. Januar 2011 (AGS 2009 S. 337)
+Inkrafttreten: 1. Januar 2011 (AGS 2009 S. 337)
+Inkrafttreten: 1. Januar 2011 (AGS 2009 S. 337)
+Inkrafttreten: 1. Januar 2011 (AGS 2009 S. 337)
 
 933.211
-6 1)
+5 1)
 
-Für Selbsthilfemassnahmen sind nur die für die Jagd erlaubten Jagdwaffen,
-Munition und sonstigen Hilfsmittel zulässig.
+Selbsthilfemassnahmen gegen Haarraubwild sowie gegen Vögel gemäss Absatz 4
+sind mit der zuständigen Jagdgesellschaft abzusprechen. *
+6 2)
+Für Selbsthilfemassnahmen sind nur die für die Jagd erlaubten Jagdwaffen, Munition und sonstigen Hilfsmittel zulässig.
 § 25
 Bagatellschaden (§ 23 AJSG)
-1 1)
-Als Bagatellschaden gilt ein Schaden, der Fr. 100.– im Einzelfall nicht überschreitet.
+1 3)
+Als Bagatellschaden gilt ein Schaden, der Fr. 150.– im Einzelfall nicht überschreitet. *
 § 26
 Abgeltung und Beiträge (§ 25 AJSG)
-Für Schäden, welche durch die gemäss Art. 13 Abs. 4 des Bundesgesetzes
-bestimmten, geschützten Wildtierarten verursacht werden, leistet der Kanton
-Abgeltungen.
-2 1)
+1 4)
+Für Schäden, welche durch die gemäss Art. 13 Abs. 4 des Bundesgesetzes bestimmten, geschützten Wildtierarten verursacht werden, leistet der Kanton Abgeltungen.
+2 5)
 Für die dauerhafte Einzäunung von Obstertrags- und Beerenanlagen leistet der
-Kanton einen einmaligen Beitrag in der Höhe der pauschalisierten Kosten des
-Zaunmaterials.
-3 1)
-Leistet der Kanton Beiträge an Massnahmen zur Waldverjüngung, werden bei
-deren Festsetzung die Kosten der Verhütungsmassnahmen gegen Wildschäden
-berücksichtigt. Die einzelnen Jagdgesellschaften sind in diesen Fällen von der
-Beitragspflicht gemäss § 24 Abs. 2 AJSG befreit.
-1 1)
+Kanton einen einmaligen Beitrag in der Höhe der pauschalisierten Kosten des Zaunmaterials.
+3 6)
+Leistet der Kanton Beiträge an Massnahmen zur Waldverjüngung, werden bei deren Festsetzung die Kosten der Verhütungsmassnahmen gegen Wildschäden berücksichtigt. Die einzelnen Jagdgesellschaften sind in diesen Fällen von der Beitragspflicht gemäss § 24 Abs. 2 AJSG befreit.
 
 5. Jagdaufsicht
 § 27
@@ -497,17 +465,33 @@ Aufgaben; Weiterbildung
 Jagdaufseherinnen und Jagdaufseher haben folgende Aufgaben zu erfüllen:
 a)
 Aufsicht über die Einhaltung der Bestimmungen zu den Schonzeiten jagdbarer
-Wildtiere, zum Arten- und Lebensraumschutz und zur Leinenpflicht für
-Hunde,
+Wildtiere, zum Arten- und Lebensraumschutz und zur Leinenpflicht für Hunde,
 b)
 Mitwirkung bei Erhebungen zur Jagdstatistik, bei Abschussplanungen, bei der
-Bekämpfung von Tierseuchen und beim Vollzug jagdrechtlicher
-Anordnungen,
+Bekämpfung von Tierseuchen und beim Vollzug jagdrechtlicher Anordnungen,
 c)
 Beratung der Grundeigentümerinnen und Grundeigentümer beziehungsweise
 der für die Bewirtschaftung des Grundeigentums zuständigen Personen in der
 Anwendung von Verhütungs- und Selbsthilfemassnahmen,
+1)
+2)
+3)
+4)
+5)
+6)
+
+Inkrafttreten: 1. Januar 2011 (AGS 2009 S. 337)
+Inkrafttreten: 1. Januar 2011 (AGS 2009 S. 337)
+Inkrafttreten: 1. Januar 2011 (AGS 2009 S. 337)
+Inkrafttreten: 1. Januar 2011 (AGS 2009 S. 337)
+Inkrafttreten: 1. Januar 2011 (AGS 2009 S. 337)
+Inkrafttreten: 1. Januar 2011 (AGS 2009 S. 337)
+
+9
+
+933.211
 d)
+
 Unterstützung der Jagdgesellschaften bei der Kontrolle der Jagdpässe und
 Jagdkarten,
 e)
@@ -516,13 +500,7 @@ mit Wildtieren, insbesondere bei Unfällen mit Wildtieren.
 2
 Jagdaufseherinnen und Jagdaufseher nehmen an den Weiterbildungskursen gemäss
 § 33 Abs. 1 AJSG teil.
-1)
 
-Inkrafttreten: 1. Januar 2011 (AGS 2009 S. 337)
-
-9
-
-933.211
 6. Bildung und Information
 § 28
 
@@ -531,17 +509,13 @@ Beiträge
 1
 Das Departement kann an kantonale Organisationen für qualitativ gute und breit
 genutzte Ausbildungs- und Weiterbildungsangebote Beiträge gemäss § 33 Abs. 2
-AJSG leisten. Voraussetzung für die Entrichtung von Beiträgen ist der Abschluss
-einer Leistungsvereinbarung.
+AJSG leisten. Voraussetzung für die Entrichtung von Beiträgen ist der Abschluss einer Leistungsvereinbarung.
 § 29
 
 Nachwuchsförderung
 (§ 33 AJSG)
-
 1
-
-Die Jagdgesellschaften fördern Kandidierende für die Jagdprüfung und
-ermöglichen ihnen den Jagdlehrgang im Revier.
+Die Jagdgesellschaften fördern Kandidierende für die Jagdprüfung und ermöglichen ihnen den Jagdlehrgang im Revier.
 
 7. Strafbestimmungen
 § 30
@@ -550,31 +524,25 @@ Fehlabschüsse
 (§ 36 AJSG)
 1
 Ein Fehlabschuss gemäss § 36 Abs. 4 AJSG liegt nur vor, wenn im Rahmen der
-Wildschweinbejagung vom 1. April bis 30. September versehentlich ein von
-gestreiften Frischlingen begleitetes Muttertier erlegt wird.
+Wildschweinbejagung vom 1. April bis 30. September versehentlich ein von gestreiften Frischlingen begleitetes Muttertier erlegt wird.
 2
-Die betreffende Jägerin oder der betreffende Jäger meldet Fehlabschüsse der
-Fachstelle innert zwei Arbeitstagen schriftlich. Die betreffende Jagdgesellschaft
-bestätigt mit ihrem Visum, dass sie von der Meldung Kenntnis genommen hat.
+Die betreffende Jägerin oder der betreffende Jäger meldet Fehlabschüsse der Fachstelle innert zwei Arbeitstagen schriftlich. Die betreffende Jagdgesellschaft bestätigt
+mit ihrem Visum, dass sie von der Meldung Kenntnis genommen hat.
 3
 Bei einem Fehlabschuss ist dem Kanton ein Betrag von Fr. 80.– abzuliefern.
 4
 Das Departement kann wiederholte oder von der betreffenden Jagdgesellschaft
-nicht bestätigte Fehlabschüsse den kantonalen Strafverfolgungsbehörden zur
-Anzeige bringen.
+nicht bestätigte Fehlabschüsse den kantonalen Strafverfolgungsbehörden zur Anzeige bringen.
 
 10
 
 933.211
-
 8. Schlussbestimmungen
 § 31
 Publikation, Inkrafttreten
 1
 Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt gleichzeitig
-mit dem Einführungsgesetz zum Bundesgesetz über die Jagd und den Schutz
-wildlebender Säugetiere und Vögel (Jagdgesetz des Kantons Aargau, AJSG) vom
-24. Februar 2009 1) in Kraft.
+mit dem Einführungsgesetz zum Bundesgesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Jagdgesetz des Kantons Aargau, AJSG) vom 24. Februar 2009 1) in Kraft.
 
 Aarau, 23. September 2009
 
@@ -594,3 +562,63 @@ SAR 933.200
 RRB vom 11. November 2009
 
 11
+
+933.211
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+23.09.2009
+23.09.2009
+17.12.2014
+
+12
+
+Inkrafttreten
+01.01.2011
+01.01.2011
+01.01.2015
+
+Element
+§ 16 Abs. 1, lit. a)
+§ 24 Abs. 5
+§ 25 Abs. 1
+
+Änderung
+geändert
+geändert
+geändert
+
+AGS Fundstelle
+AGS 2009 S. 337
+AGS 2009 S. 337
+AGS 2014/6-22
+
+933.211
+
+Änderungstabelle - Nach Paragraph
+Element
+§ 16 Abs. 1, lit. a)
+§ 24 Abs. 5
+§ 25 Abs. 1
+
+Beschluss
+23.09.2009
+23.09.2009
+17.12.2014
+
+Inkrafttreten
+01.01.2011
+01.01.2011
+01.01.2015
+
+Änderung
+geändert
+geändert
+geändert
+
+AGS Fundstelle
+AGS 2009 S. 337
+AGS 2009 S. 337
+AGS 2014/6-22
+
+13
