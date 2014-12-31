@@ -5,19 +5,17 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/785"
 title: "Verordnung vom 31. Oktober 2012 über die Beförderung gefährlicher Güter mit Eisenbahnen und Seilbahnen (RSD)"
 short: "RSD"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/785/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-785-20130101-de-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/785/20150101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-785-20150101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
+742.412
 Verordnung
 über die Beförderung gefährlicher Güter
 mit Eisenbahnen und Seilbahnen
-
-742.412
-
 (RSD)
-vom 31. Oktober 2012 (Stand am 1. Januar 2013)
+vom 31. Oktober 2012 (Stand am 1. Januar 2015)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 5 Absatz 1, 10 Absatz 4 und 14 des Gütertransportgesetzes
@@ -25,6 +23,7 @@ vom 19. Dezember 20081
 sowie auf Artikel 48a Absatz 1 des Regierungs- und
 Verwaltungsorganisationsgesetzes vom 21. März 19972,
 verordnet:
+
 Art. 1
 
 Gegenstand und Geltungsbereich
@@ -125,6 +124,12 @@ Art. 6
 wird oder nicht.
 2 Das UVEK passt den Anhang 1 an die Änderungen des RID an.
 
+Art. 7
+
+Auskunftspflicht
+
+Die unter den Geltungsbereich dieser Verordnung fallenden Personen müssen der
+zuständigen Behörde alle notwendigen Auskünfte zum Vollzug dieser Verordnung
 4
 5
 6
@@ -135,16 +140,10 @@ SR 0.742.403.1
 SR 0.742.403.12
 SR 930.111.4
 
-Beförderung gefährlicher Güter mit Eisenbahnen und Seilbahnen
-
-Art. 7
+Beförderung gefährlicher Güter mit Eisenbahnen und Seilbahnen. V
 
 742.412
 
-Auskunftspflicht
-
-Die unter den Geltungsbereich dieser Verordnung fallenden Personen müssen der
-zuständigen Behörde alle notwendigen Auskünfte zum Vollzug dieser Verordnung
 erteilen sowie Zutritt zum Betrieb für die notwendigen Untersuchungen ermöglichen.
 Art. 8
 
@@ -153,8 +152,7 @@ Verletzung der Bestimmungen über den Versand der Güter
 Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer:
 a.
 
-ein gefährliches Gut, das nach Anhang 2.1 oder 2.2 dieser Verordnung
-beziehungsweise nach Teil 2 oder 4 RID nicht befördert werden darf, versendet oder selbst befördert;
+ein gefährliches Gut, das nach Anhang 2.1 oder 2.2 dieser Verordnung beziehungsweise nach Teil 2 oder 4 RID nicht befördert werden darf, versendet oder selbst befördert;
 
 b.
 
@@ -205,26 +203,24 @@ gefährliche Güter in Tanks befördert oder befördern lässt, die den besonder
 2.2 dieser Verordnung beziehungsweise nach Teil 4, Teil 6 oder Kapitel 1.6
 RID nicht entsprechen, oder Beförderungsmittel benützt, die nicht ordnungsgemäss geprüft sind;
 
-3
-
-742.412
-
-Eisenbahnen
-
 b.
 
 die geforderten Sicherheits-, Melde- und Dokumentationspflichten sowie die
 übrigen Pflichten nach Anhang 2.1 und 2.2 dieser Verordnung beziehungsweise nach Kapitel 1.4, 1.7 oder 5.4 oder Abschnitt 1.8.5 RID nicht oder nur
 mangelhaft wahrnimmt;
 
+3
+
+742.412
 c.
+
+Art. 11
+
+Eisenbahnen
 
 die Bestimmungen über die Kennzeichnung und Identifikation von Beförderungsmitteln nach Anhang 2.1 oder 2.2 dieser Verordnung beziehungsweise
 nach Teil 5 RID, in denen gefährliche Güter befördert werden oder wurden,
 missachtet.
-
-Art. 11
-
 Vollzug
 
 Das BAV vollzieht diese Verordnung.
@@ -241,19 +237,24 @@ Diese Verordnung tritt am 1. Januar 2013 in Kraft.
 
 4
 
-Beförderung gefährlicher Güter mit Eisenbahnen und Seilbahnen
+Beförderung gefährlicher Güter mit Eisenbahnen und Seilbahnen. V
 
 742.412
-Anhang 1
+Anhang 17
 (Art. 3 Abs. 2)
 
 Gültige Fassung des RID
-Es gelten die Vorschriften des RID7 der Ausgabe 2013.
+Es gelten die Vorschriften des RID8 der Ausgabe 2015.
 
 7
+8
 
-Das RID (Anhang C zum Übereinkommen vom 9. Mai 1980 über den internationalen Eisenbahnverkehr; COTIF; SR 0.742.403.12) wird weder in der AS noch in der SR veröffentlicht. Separatdrucke mit Einschluss der Änderungen können beim Bundesamt für
-Bauten und Logistik, Verkauf Bundespublikationen, 3003 Bern oder direkt bei der Zwischenstaatlichen Organisation für den internationalen Eisenbahnverkehr (OTIF),
+Fassung gemäss Ziff. I Abs. 1 der V des UVEK vom 19. Nov. 2014, in Kraft seit
+1. Jan. 2015 (AS 2014 4349).
+Das RID (Anhang C zum Übereinkommen vom 9. Mai 1980 über den internationalen
+Eisenbahnverkehr; COTIF; SR 0.742.403.12) wird weder in der AS noch in der SR veröffentlicht. Separatdrucke mit Einschluss der Änderungen können beim Bundesamt für
+Bauten und Logistik, Verkauf Bundespublikationen, 3003 Bern oder direkt bei der
+Zwischenstaatlichen Organisation für den internationalen Eisenbahnverkehr (OTIF),
 www.otif.org bezogen werden.
 
 5
@@ -262,7 +263,7 @@ www.otif.org bezogen werden.
 
 Eisenbahnen
 
-Anhang 2.1
+Anhang 2.19
 (Art. 5 Abs. 1)
 
 Abweichungen von einzelnen Vorschriften des RID
@@ -277,7 +278,7 @@ mit Eisenbahnen im nationalen Verkehr
 1.1.4.4
 
 Die zur Beförderung im Huckepackverkehr aufgegebenen Strassenfahrzeuge sowie deren Inhalt müssen zusätzlich den Anforderungen
-des Anhangs 3 der Verordnung vom 29. November 20028 über die
+des Anhangs 3 der Verordnung vom 29. November 200210 über die
 Beförderung gefährlicher Güter auf der Strasse (SDR) entsprechen.
 Sprengmittel, die für den Einsatz in Lawinenhängen vorgesehen sind
 und fertig konfektioniert befördert werden müssen, unterliegen den
@@ -293,48 +294,57 @@ Rahmen einer Dienstfahrt.
 Durchführung der Beförderung notwendige Personal im Beförderungsmittel (Bahn, Seilbahn).
 – Die Sprengverantwortlichen verfügen über den notwendigen
 Ausweis nach den Artikeln 51–60 der Sprengstoffverordnung vom
-27. November 20009.
+27. November 200011.
 Zu Tauchzwecken verwendete Gefässe für Gase der Klassifizierungscode 1A und 1O müssen alle zweieinhalb Jahre einer Sichtprüfung
 und alle fünf Jahre einer vollständigen wiederkehrenden Prüfung
 unterzogen werden.
-Anstelle der Grosszettel (Placards) dürfen orange Klapptafeln an jeder
-Längsseite der für die Gefahrgutbeförderung verwendeten Wagen fix
-angebracht werden. Die Klapptafeln müssen die Anforderungen
-gemäss RID 5.3.2.1.8, 5.3.2.2.1, 5.3.2.2.4 und 5.3.2.2.5 erfüllen.
+An Wagen, in denen Gefahrgüter befördert werden, dürfen anstelle der
+Grosszettel (Placards) und des Kennzeichens für umweltgefährdende
+Stoffe orange Klapptafeln verwendet werden. Die Klapptafeln sind an
+den beiden Längsseiten der Wagen anzubringen und müssen die
+Anforderungen nach RID 5.3.2.1.8, 5.3.2.2.1, 5.3.2.2.4 und 5.3.2.2.5
+erfüllen.
 An Wagen, in denen Versandstücke mit Stoffen oder Gegenständen
-der Klasse 1 (ausgenommen Unterklasse 1.4 Verträglichkeitsgruppe
-S) befördert werden, sind an den beiden Längsseiten die entsprechenden Grosszettel anzubringen.
-An Wagen, in denen radioaktive Stoffe der Klasse 7 in Verpackungen
-oder Grossverpackungen (ausgenommen freigestellte Versandstücke)
-befördert werden, sind an den beiden Längsseiten die entsprechenden
-Grosszettel (Placards) anzubringen.
+der Klasse 1 (ausgenommen Unterklasse 1.4 Verträglichkeitsgruppe S) befördert werden, sind an den beiden Längsseiten die entsprechenden Grosszettel anzubringen.
 
 2.2.1.2
 
 4.1.4.1 P200 (9)
 
 5.3.1.5
+5.3.6
 
-8
 9
+10
+11
 
 6
 
+Bereinigt gemäss Ziff. I Abs. 2 der V des UVEK vom 19. Nov. 2014, in Kraft seit
+1. Jan. 2015 (AS 2014 4349).
 SR 741.621
 SR 941.411
 
-Beförderung gefährlicher Güter mit Eisenbahnen und Seilbahnen
-
-742.412
+Beförderung gefährlicher Güter mit Eisenbahnen und Seilbahnen. V
 
 Nummern der
 RID-Vorschriften
 
+5.4.1.1.1
+
+6
+
+7.6
+
+742.412
+
 Abweichende Vorschriften für die Beförderung gefährlicher Güter
 mit Eisenbahnen im nationalen Verkehr
 
-5.4.1.1.1
-
+An Wagen, in denen radioaktive Stoffe der Klasse 7 in Verpackungen
+oder Grossverpackungen (ausgenommen freigestellte Versandstücke)
+befördert werden, sind an den beiden Längsseiten die entsprechenden
+Grosszettel (Placards) anzubringen.
 Für die Bezeichnung des Gutes im Beförderungspapier darf auch wie
 folgt vorgegangen werden:
 Mit Ausnahme von Stoffen und Gegenständen der Klasse 7 darf eine
@@ -352,22 +362,11 @@ zugelassen wurden, dürfen als Grosspackmittel (IBC) für die Beförderung diese
 Vorschriften des RID entsprechen: 6.5.3, 6.5.4.4, 6.5.4.5 und 6.5.5.1
 mit Ausnahme von 6.5.5.1.5 und 6.5.5.1.6.
 Baustellentanks (BT):
-Baustellentanks sind für den Transport von Dieselkraftstoff (UN
-1202) zugelassen, wenn sie mit den Vorschriften von Ziffer 6.14 des
-Anhangs 1 SDR über Bau und Prüfung konform sind.
+Baustellentanks sind für den Transport von Dieselkraftstoff
+(UN 1202) zugelassen, sofern sie den Vorschriften der Kapitel 1.6 und
+6.14 des Anhangs 1 SDR über Bau und Prüfung entsprechen.
 Abschnitt 7.5.7 RID ist sinngemäss anzuwenden.
-Die Einrichtungen für die Gaspendelung während des Befüllens und
-Entleerens der Tanks, Batteriewagen und MEGC (siehe RID 4.3.2.3.3)
-gelten als Bedienungsausrüstung des Tanks. Diese Einrichtungen
-müssen bei der erstmaligen Prüfung, den wiederkehrenden Prüfungen
-und den Ausrüstungsprüfungen der Tanks von der Konformitätsbewertungsstelle auf Dampfdichtheit geprüft werden.
 Im Sinne dieses Absatzes gilt Rail Express als Expressgut.
-
-6
-
-6.8.2.4.3
-
-7.6
 
 7
 
@@ -423,7 +422,7 @@ Die Vorschriften sind nicht anwendbar.
 Tanks müssen entweder den Vorschriften des RID oder den Vorschriften des ADR entsprechen.
 Die Vorschriften sind nicht anwendbar.
 
-Beförderung gefährlicher Güter mit Eisenbahnen und Seilbahnen
+Beförderung gefährlicher Güter mit Eisenbahnen und Seilbahnen. V
 
 742.412
 Anhang 3
@@ -431,13 +430,13 @@ Anhang 3
 
 Aufhebung und Änderung bisherigen Rechts
 I
-Die Verordnung des UVEK vom 3. Dezember 199610 über die Beförderung gefährlicher Güter mit der Eisenbahn und mit Seilbahnen wird aufgehoben.
+Die Verordnung des UVEK vom 3. Dezember 199612 über die Beförderung gefährlicher Güter mit der Eisenbahn und mit Seilbahnen wird aufgehoben.
 II
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…11
+…13
 
-10
-11
+12
+13
 
 [AS 1996 3436, 2008 5747 Anhang Ziff. 19 5995]
 Die Änderungen können unter AS 2012 6541 konsultiert werden.

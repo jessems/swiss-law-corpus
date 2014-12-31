@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/785"
 title: "Ordinanza del 31 ottobre 2012 concernente il trasporto di merci pericolose per ferrovia e tramite impianti di trasporto a fune (RSD)"
 short: "RSD"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/785/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-785-20130101-it-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/785/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-785-20150101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza
 concernente il trasporto di merci pericolose per ferrovia
 e tramite impianti di trasporto a fune
 (RSD)
-del 31 ottobre 2012 (Stato 1° gennaio 2013)
+del 31 ottobre 2012 (Stato 1° gennaio 2015)
 
 Il Consiglio federale svizzero,
 visti gli articoli 5 capoverso 1, 10 capoverso 4 e 14 della legge del
@@ -23,6 +23,7 @@ visti gli articoli 5 capoverso 1, 10 capoverso 4 e 14 della legge del
 visto l’articolo 48a capoverso 1 della legge del 21 marzo 19972 sull’organizzazione
 del Governo e dell’Amministrazione,
 ordina:
+
 Art. 1
 
 Oggetto e campo d’applicazione
@@ -131,7 +132,7 @@ RS 0.742.403.1
 RS 0.742.403.12
 RS 930.111.4
 
-Trasporto di merci pericolose per ferrovia e tramite impianti di trasporto a fune
+Trasporto di merci pericolose per ferrovia e tramite impianti di trasporto a fune. O
 
 Art. 7
 
@@ -240,23 +241,27 @@ La presente ordinanza entra in vigore il 1° gennaio 2013.
 
 4
 
-Trasporto di merci pericolose per ferrovia e tramite impianti di trasporto a fune
+Trasporto di merci pericolose per ferrovia e tramite impianti di trasporto a fune. O
 
 742.412
-Allegato 1
+
+Allegato 17
 (art. 3 cpv. 2)
 
 Versione applicabile del RID
-Si applicano le prescrizioni dell’edizione 2013 del RID7.
+Si applicano le prescrizioni dell’edizione 2015 del RID8.
 
 7
+8
 
+Nuovo testo giusta il n. I cpv. 1 dell’O del DEFR del 19 nov. 2014, in vigore dal
+1° gen. 2015 (RU 2014 4349).
 Il RID (appendice C alla Conv. del 9 mag. 1980 relativa ai trasporti internazionali
 ferroviari, COTIF; RS 0.742.403.12) non è pubblicato né nella RU né nella RS. Estratti
 dell’allegato e delle sue modifiche possono essere richiesti all’Ufficio federale delle
-costruzioni e della logistica (UFCL), Vendita delle pubblicazioni federali, 3003 Berna,
-oppure direttamente all’Organizzazione intergovernativa per i trasporti internazionali per
-ferrovia (OTIF), www.otif.org
+costruzioni e della logistica (UFCL), Vendita delle pubblicazioni federali,
+3003 Berna, oppure direttamente all’Organizzazione intergovernativa per i trasporti
+internazionali per ferrovia (OTIF), www.otif.org.
 
 5
 
@@ -264,7 +269,7 @@ ferrovia (OTIF), www.otif.org
 
 Ferrovie
 
-Allegato 2.1
+Allegato 2.19
 (art. 5 cpv. 1)
 
 Deroghe a singole prescrizioni del RID per il trasporto
@@ -279,7 +284,7 @@ per ferrovia nel traffico nazionale
 
 I veicoli stradali trasportati per ferrovia (trasporto combinato) nonché
 il loro contenuto devono soddisfare anche i requisiti dell’allegato 3
-dell’ordinanza del 29 novembre 20028 concernente il trasporto di
+dell’ordinanza del 29 novembre 200210 concernente il trasporto di
 merci pericolose su strada (SDR).
 Gli esplosivi che sono destinati all’impiego su pendii a rischio valanga
 e che devono essere trasportati pronti per l’uso non soggiacciono alle
@@ -295,49 +300,58 @@ dell’orario pubblicato;
 impianto a fune) è presente solo il personale necessario per
 l’esecuzione del trasporto stesso;
 – i responsabili degli esplosivi dispongono del permesso necessario
-secondo gli articoli 51–60 dell’ordinanza del 27 novembre 20009
+secondo gli articoli 51–60 dell’ordinanza del 27 novembre 200011
 sugli esplosivi.
 I recipienti destinati alle immersioni sottomarine che contengono gas
 dei codici di classificazione 1A e 1O devono essere sottoposti a un
 esame visivo ogni due anni e mezzo e a un controllo periodico completo ogni cinque anni.
-Al posto delle placche, su entrambe le fiancate dei carri usati per
-il trasporto di merci pericolose possono essere apposti stabilmente
-pannelli ribaltabili color arancio che soddisfino i requisiti RID:
-5.3.2.1.8, 5.3.2.2.1, 5.3.2.2.4 e 5.3.2.2.5.
+Al posto delle placche e del contrassegno delle sostanze pericolose per
+l’ambiente, i carri usati per il trasporto di merci pericolose possono
+essere muniti di pannelli ribaltabili color arancio. I pannelli ribaltabili
+devono essere apposti su entrambe le fiancate dei carri e soddisfare i
+requisiti RID 5.3.2.1.8, 5.3.2.2.1, 5.3.2.2.4 e 5.3.2.2.5.
 Entrambe le fiancate dei carri che trasportano colli contenenti sostanze
 o oggetti della classe 1 (salvo la divisione 1.4, gruppo di compatibilità
 S) devono essere munite delle apposite placche.
 Entrambe le fiancate dei carri che trasportano sostanze radioattive
 della classe 7 in imballaggi o grandi imballaggi (salvo i colli esonerati) devono essere munite delle apposite placche.
+Per designare la merce nel documento di trasporto si può procedere
+come segue:
 
 2.2.1.2
 
 4.1.4.1 P200 (9)
 
 5.3.1.5
+5.3.6
 
-8
+5.4.1.1.1
+
 9
+10
+11
 
 6
 
+Aggiornato dal n. I cpv. 2 dell’O del DEFR del 19 nov. 2014, in vigore dal
+1° gen. 2015 (RU 2014 4349).
 RS 741.621
 RS 941.411
 
-Trasporto di merci pericolose per ferrovia e tramite impianti di trasporto a fune
-
-742.412
+Trasporto di merci pericolose per ferrovia e tramite impianti di trasporto a fune. O
 
 Numeri delle
 prescrizioni del RID
 
+6
+
+7.6
+
+742.412
+
 Prescrizioni deroganti al RID per il trasporto di merci pericolose
 per ferrovia nel traffico nazionale
 
-5.4.1.1.1
-
-Per designare la merce nel documento di trasporto si può procedere
-come segue:
 Ad eccezione delle sostanze e degli oggetti della classe 7, è ammessa
 una rubrica collettiva a condizione che al documento di trasporto sia
 allegata una lista (p. es. una bolla di consegna o un «titolo per il
@@ -348,29 +362,16 @@ RSD, cfr. lista allegata»).
 Non è necessario riportare una croce nel documento di trasporto.
 Misure transitorie
 I container-cisterna cubici (precedentemente denominati «contenitoricisterna») ammessi per il trasporto di determinate sostanze secondo le
-prescrizioni del numero 1.2.8.5 dell’appendice X, in vigore fino al 31
-dicembre 1987, possono essere riutilizzati come contenitori intermedi
-per il trasporto alla rinfusa (IBC) per il trasporto di tali sostanze a
-condizione che soddisfino le prescrizioni del RID: 6.5.3, 6.5.4.4,
+prescrizioni del numero 1.2.8.5 dell’appendice X, in vigore fino al
+31 dicembre 1987, possono essere riutilizzati come contenitori intermedi per il trasporto alla rinfusa (IBC) per il trasporto di tali sostanze
+a condizione che soddisfino le prescrizioni del RID: 6.5.3, 6.5.4.4,
 6.5.4.5 e 6.5.5.1 (eccezion fatta per 6.5.5.1.5 e 6.5.5.1.6).
 Container-cisterna di cantiere:
-I container-cisterna di cantiere possono essere impiegati per il trasporto di carburante diesel (n. ONU 1202) se conformi alle prescrizioni del
-numero 6.14 dell’allegato 1 SDR relative alla costruzione e ai controlli.
+I container-cisterna di cantiere possono essere impiegati per il
+trasporto di carburante diesel (n. ONU 1202) se conformi alle prescrizioni dei numeri 1.6 e 6.14 dell’allegato 1 SDR relative alla costruzione e ai controlli.
 La sezione 7.5.7 RID si applica per analogia.
-I dispositivi per il recupero dei gas durante le operazioni di riempimento e svuotamento di cisterne, carri-batteria e CGEM (cfr. 4.3.2.3.3
-RID) sono considerati equipaggiamenti di servizio delle cisterne. La
-tenuta al vapore di questi dispositivi deve essere verificata
-dall’organismo di valutazione della conformità in occasione del
-controllo e prova iniziali, dei controlli periodici e dei controlli
-dell’equipaggiamento della cisterna.
 Ai sensi di questo capitolo Rail Express è considerato un collo
 espresso.
-
-6
-
-6.8.2.4.3
-
-7.6
 
 7
 
@@ -431,7 +432,7 @@ Le cisterne devono soddisfare le prescrizioni del RID o le prescrizioni
 dell’ADR.
 Le prescrizioni non sono applicabili.
 
-Trasporto di merci pericolose per ferrovia e tramite impianti di trasporto a fune
+Trasporto di merci pericolose per ferrovia e tramite impianti di trasporto a fune. O
 
 742.412
 Allegato 3
@@ -439,14 +440,14 @@ Allegato 3
 
 Abrogazione e modifica del diritto vigente
 I
-L’ordinanza del DATEC del 3 dicembre 199610 concernente il trasporto di merci
+L’ordinanza del DATEC del 3 dicembre 199612 concernente il trasporto di merci
 pericolose per ferrovia e tramite impianti di trasporto a fune è abrogata.
 II
 Le ordinanze qui appresso sono modificate come segue:
-...11
+...13
 
-10
-11
+12
+13
 
 [RU 1996 3436, 2008 5747 all. n. 19 5995]
 Le mod. possono essere consultate alla RU 2012 6541.
