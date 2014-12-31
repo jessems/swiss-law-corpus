@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080"
 title: "Ordonnance du 10 novembre 1993 sur l'assurance militaire (OAM)"
 short: "OAM"
 lang: "fr"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3080_3080_3080-20140101-fr-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3080_3080_3080-20150101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’assurance militaire
 833.11
 
 (OAM)
-du 10 novembre 1993 (Etat le 1er janvier 2014)
+du 10 novembre 1993 (Etat le 1er janvier 2015)
 
 Le Conseil fédéral suisse,
 vu l’art. 81 de la loi fédérale du 6 octobre 2000 sur la partie générale du droit
@@ -54,14 +54,14 @@ RS 830.1
 2
 RS 833.1
 3
-Nouvelle teneur selon le ch. I de l’O du 27 avril 2005, en vigueur depuis le 1er juil. 2005
+Nouvelle teneur selon le ch. I de l’O du 27 avr. 2005, en vigueur depuis le 1er juil. 2005
 (RO 2005 2885).
 4
 RS 510.10
 5
 RS 512.21
 6
-Nouvelle teneur selon le ch. I de l’O du 27 avril 2005, en vigueur depuis le 1er juil. 2005
+Nouvelle teneur selon le ch. I de l’O du 27 avr. 2005, en vigueur depuis le 1er juil. 2005
 (RO 2005 2885).
 7
 Abrogé par le ch. I de l’O du 19 nov. 1997, avec effet au 1er janv. 1998 (RO 1997 2751).
@@ -70,7 +70,7 @@ RS 520.1
 9
 RS 520.11
 10
-Nouvelle teneur selon le ch. I de l’O du 27 avril 2005, en vigueur depuis le 1er juil. 2005
+Nouvelle teneur selon le ch. I de l’O du 27 avr. 2005, en vigueur depuis le 1er juil. 2005
 (RO 2005 2885).
 
 1
@@ -169,9 +169,9 @@ RS 510.10
 Nouvelle teneur selon l’art. 9 ch. 2 de l’O du 26 nov. 2003 concernant l’instruction
 prémilitaire, en vigueur depuis le 1er janv. 2004 (RO 2003 4599).
 
-833.11
+Assurance militaire. O
 
-O
+833.11
 
 d.
 
@@ -332,15 +332,15 @@ Nouvelle teneur selon le ch. I de l’O du 19 nov. 1997, en vigueur depuis le 1e
 (RO 1997 2751).
 Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 3937).
-Nouvelle teneur selon le ch. I de l’O du 27 avril 2005, en vigueur depuis le 1er juil. 2005
+Nouvelle teneur selon le ch. I de l’O du 27 avr. 2005, en vigueur depuis le 1er juil. 2005
 (RO 2005 2885).
 RS 193.9
 
-833.11
-
-O
+Assurance militaire. O
 
 Art. 7a24
+
+833.11
 
 Service civil
 
@@ -468,9 +468,9 @@ Introduit par le ch. I de l’O du 16 nov. 2005, en vigueur depuis le 1er janv. 
 (RO 2005 5645).
 RS 832.20
 
-833.11
+Assurance militaire. O
 
-O
+833.11
 
 Section 2
 
@@ -520,12 +520,12 @@ semi-hospitalier et à la réadaptation médicale.
 38
 39
 
-Nouvelle teneur selon le ch. I de l’O du 27 avril 2005, en vigueur depuis le 1er juil. 2005
+Nouvelle teneur selon le ch. I de l’O du 27 avr. 2005, en vigueur depuis le 1er juil. 2005
 (RO 2005 2885).
 Nouvelle teneur selon l’app. 3 ch. 8 de l’O du 11 sept. 1996 sur le service civil, en vigueur
 depuis le 1er oct. 1996 (RO 1996 2685).
-RS 834.1. Actuellement: loi fédérale sur les allocations pour perte de gain en cas de
-service et de maternité.
+RS 834.1. Actuellement: LF sur les allocations pour perte de gain en cas de service et de
+maternité.
 Nouvelle teneur selon l’app. 3 ch. 8 de l’O du 11 sept. 1996 sur le service civil, en vigueur
 depuis le 1er oct. 1996 (RO 1996 2685).
 
@@ -589,16 +589,16 @@ reils servant à la guérison.
 Nouvelle teneur selon le ch. I de l’O du 3 déc. 2004, en vigueur depuis le 1er janv. 2005
 (RO 2004 5081).
 RS 832.102
-Abrogé par le ch. I de l’O du 27 avril 2005, avec effet au 1er juil. 2005 (RO 2005 2885).
-Nouvelle teneur selon le ch. I de l’O du 27 avril 2005, en vigueur depuis le 1er juil. 2005
+Abrogé par le ch. I de l’O du 27 avr. 2005, avec effet au 1er juil. 2005 (RO 2005 2885).
+Nouvelle teneur selon le ch. I de l’O du 27 avr. 2005, en vigueur depuis le 1er juil. 2005
 (RO 2005 2885).
 RS 832.10
 Nouvelle teneur selon le ch. 5 de l’annexe à l’O du 27 juin 1995 sur l’assurance-maladie,
 en vigueur depuis le 1er janv. 1996 (RO 1995 3867).
 
-833.11
+Assurance militaire. O
 
-O
+833.11
 
 4 L’assuré qui se rend dans un établissement hospitalier, auquel l’accord tarifaire
 
@@ -612,7 +612,7 @@ de l’indemnité journalière ou de la rente d’invalidité
 1 Le montant du gain annuel maximum assuré selon l’art. 28, al. 4, de la loi, pris en
 
 compte pour le calcul de l’indemnité journalière et, selon l’art. 40, al. 3, de la loi,
-pour le calcul de la rente d’invalidité s’élève à 149 423 francs.46
+pour le calcul de la rente d’invalidité s’élève à 150 918 francs.46
 2 Le gain qui dépasse le montant maximum du gain assuré n’est pas pris en compte.
 
 Est réservée la détermination du taux d’incapacité de travail selon l’art. 28, al. 3, de
@@ -651,8 +651,8 @@ région.
 46
 47
 
-Nouvelle teneur selon l’art. 5 de l’O AM du 30 nov. 2012 sur l’adaptation, en vigueur
-depuis le 1er janv. 2013 (RO 2012 7167).
+Nouvelle teneur selon l’art. 5 de l’O AM du 5 nov. 2014 sur l’adaptation, en vigueur
+depuis le 1er janv. 2015 (RO 2014 3893).
 Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 3937).
 
@@ -699,16 +699,7 @@ de compensation et procède au décompte avec cette dernière.49
 survivants (RAVS)50 sur les cotisations dues par les assurés actifs après l’âge de
 64 ans ou après l’âge de 65 ans et sur le salaire de minime importance ne sont pas
 applicables.51
-Art. 20
 
-Cotisations aux assurances sociales pour les personnes
-de condition indépendante et pour les personnes n’exerçant
-aucune activité lucrative
-
-1 L’assurance militaire déduit de l’indemnité journalière qu’elle verse à une person-
-
-ne de condition indépendante ou à une personne n’exerçant aucune activité lucrative,
-les cotisations patronales et salariales dues à l’AVS, à l’assurance-invalidité et au
 48
 49
 50
@@ -724,12 +715,21 @@ RS 831.101
 Nouvelle teneur selon le ch. I de l’O du 30 sept. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 5189).
 
+Assurance militaire. O
+
+Art. 20
+
 833.11
 
-O
+Cotisations aux assurances sociales pour les personnes
+de condition indépendante et pour les personnes n’exerçant
+aucune activité lucrative
 
-régime des APG au taux applicable aux salariés. L’assurance militaire les verse à la
-Caisse fédérale de compensation et procède au décompte avec cette dernière.52
+1 L’assurance militaire déduit de l’indemnité journalière qu’elle verse à une per-
+
+sonne de condition indépendante ou à une personne n’exerçant aucune activité lucrative, les cotisations patronales et salariales dues à l’AVS, à l’assurance-invalidité et
+au régime des APG au taux applicable aux salariés. L’assurance militaire les verse à
+la Caisse fédérale de compensation et procède au décompte avec cette dernière.52
 2 Les dispositions des art. 6quater et 19 RAVS53 concernant les cotisations dues par
 les assurés actifs après l’âge de 65 ans ou par les assurées actives après l’âge de
 64 ans ainsi que les rémunérations de minime importance provenant d’une activité
@@ -784,7 +784,7 @@ bataires ayant à leur charge un enfant mineur ou qui fait un apprentissage ou d
 Nouvelle teneur selon le ch. I de l’O du 16 nov. 2005, en vigueur depuis le 1er janv. 2006
 (RO 2005 5645).
 RS 831.101
-Nouvelle teneur selon le ch. I de l’O du 27 avril 2005, en vigueur depuis le 1er juil. 2005
+Nouvelle teneur selon le ch. I de l’O du 27 avr. 2005, en vigueur depuis le 1er juil. 2005
 (RO 2005 2885).
 
 11
@@ -849,11 +849,11 @@ Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1
 Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 3937).
 
-833.11
-
-O
+Assurance militaire. O
 
 Art. 25
+
+833.11
 
 Fixation des rentes pour atteinte à l’intégrité
 
@@ -912,9 +912,9 @@ Nouvelle teneur selon le ch. I de l’O du 21 mai 2003, en vigueur depuis le 1er
 (RO 2003 3883).
 Nouvelle teneur selon l’art. 7 de l’O AM du 29 oct. 2008 sur l’adaptation, en vigueur
 depuis le 1er janv. 2009 (RO 2008 5193).
-Nouvelle teneur selon le ch. 7 de l’app. 2 à l’O du 10 avril 2002 sur le recrutement, en
+Nouvelle teneur selon le ch. 7 de l’app. 2 à l’O du 10 avr. 2002 sur le recrutement, en
 vigueur depuis le 1er mai 2002 (RO 2002 723).
-Nouvelle teneur selon le ch. I de l’O du 27 avril 2005, en vigueur depuis le 1er juil. 2005
+Nouvelle teneur selon le ch. I de l’O du 27 avr. 2005, en vigueur depuis le 1er juil. 2005
 (RO 2005 2885).
 
 13
@@ -978,14 +978,14 @@ une rente pour cette seconde atteinte lui verse la valeur capitalisée de cette 
 
 14
 
-Nouvelle teneur selon le ch. I de l’O du 27 avril 2005, en vigueur depuis le 1er juil. 2005
+Nouvelle teneur selon le ch. I de l’O du 27 avr. 2005, en vigueur depuis le 1er juil. 2005
 (RO 2005 2885).
 Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 3937).
 
-833.11
+Assurance militaire. O
 
-O
+833.11
 
 sans allocations de renchérissement, calculée selon les dispositions légales applicables pour lui.
 4 Lorsque l’accident est en rapport avec une atteinte préexistante à la santé, l’assu-
@@ -1006,8 +1006,9 @@ Imputation des prestations de l’AVS, de l’AI ou de l’AA
 vieillesse et survivants, de l’assurance-invalidité ou de l’assurance-accidents, sont
 entièrement pris en considération, sous réserve des al. 2 et 3:66
 a.67 les rentes de l’assurance-vieillesse et survivants et de l’assurance-invalidité
-ainsi que de l’assurance-accidents lorsqu’elles sont en concours avec les rentes de l’assurance militaire; les rentes de veuves ou de veufs et d’orphelins
-sont cumulées;
+ainsi que de l’assurance-accidents lorsqu’elles sont en concours avec les
+rentes de l’assurance militaire; les rentes de veuves ou de veufs et
+d’orphelins sont cumulées;
 b.
 
 les allocations de renchérissement;
@@ -1105,7 +1106,7 @@ décisions visées à l’al. 1.
 
 16
 
-Anciennement avant l’art. 33. Nouvelle teneur selon le ch. I de l’O du 27 avril 2005,
+Anciennement avant l’art. 33. Nouvelle teneur selon le ch. I de l’O du 27 avr. 2005,
 en vigueur depuis le 1er juil. 2005 (RO 2005 2885).
 Introduit par le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 3937).
@@ -1114,12 +1115,12 @@ Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1
 Introduit par le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 3937).
 Anciennement art. 35. Nouvelle teneur selon le ch. II 99 de l’O du 8 nov. 2006 portant
-adaptation d’ordonnances du Conseil fédéral à la révision totale de la procédure fédérale,
-en vigueur depuis le 1er janv. 2007 (RO 2006 4705).
+adaptation d’O du CF à la révision totale de la procédure fédérale, en vigueur depuis le
+1er janv. 2007 (RO 2006 4705).
+
+Assurance militaire. O
 
 833.11
-
-O
 
 Section 4a73 Communication de données
 Art. 34a
@@ -1173,14 +1174,14 @@ pour le compte du Centre de dommages du Département fédéral de la défense, d
 Introduite par le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001
 (RO 2000 2919).
 RS 172.041.0
-Abrogé par le ch. I de l’O du 27 avril 2005, avec effet au 1er juil. 2005 (RO 2005 2885).
+Abrogé par le ch. I de l’O du 27 avr. 2005, avec effet au 1er juil. 2005 (RO 2005 2885).
 Abrogé par le ch. I de l’O du 22 nov. 2000, avec effet au le 1er janv. 2001
 (RO 2000 2919).
 Introduit par le ch. I de l’O du 6 juin 1994, en vigueur depuis le 1er juil. 1994
 (RO 1994 1400).
-Nouvelle teneur selon le ch. I de l’O du 27 avril 2005, en vigueur depuis le 1er juil. 2005
+Nouvelle teneur selon le ch. I de l’O du 27 avr. 2005, en vigueur depuis le 1er juil. 2005
 (RO 2005 2885).
-Nouvelle teneur selon le ch. I de l’O du 27 avril 2005, en vigueur depuis le 1er juil. 2005
+Nouvelle teneur selon le ch. I de l’O du 27 avr. 2005, en vigueur depuis le 1er juil. 2005
 (RO 2005 2885).
 RS 510.10
 
@@ -1220,7 +1221,7 @@ La présente ordonnance entre en vigueur le 1er janvier 1994.
 
 18
 
-Abrogé par le ch. I de l’O du 27 avril 2005, avec effet au 1er juil. 2005 (RO 2005 2885).
+Abrogé par le ch. I de l’O du 27 avr. 2005, avec effet au 1er juil. 2005 (RO 2005 2885).
 Anciennement section 5.
 [RO 1964 258, 1971 994, 1983 1826, 1992 2100]
 [RO 1968 630, 1979 14]
