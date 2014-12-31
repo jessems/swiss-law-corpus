@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "764.110"
 title: "Wassernutzungsabgabendekret"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/5095/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/5096/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1381"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 764.110
 
 Wassernutzungsabgabendekret (WnD)
-Vom 18. März 2008 (Stand 1. Januar 2011)
+Vom 18. März 2008 (Stand 1. Januar 2015)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf § 82 Abs. 1 lit. f der Kantonsverfassung und die §§ 11 Abs. 2 und 32
@@ -38,10 +38,9 @@ für Althypotheken der Aargauischen Kantonalbank und bei den übrigen Nutzungen
 der Landesindex der Konsumentenpreise (jeweils Stand 1. November des Vorjahrs).
 § 2
 Verwaltungsgebühr
+1
 Für die Prüfung jedes Gesuchs um Erteilung, Änderung, Erneuerung oder Übertragung eines Nutzungsrechts ist eine einmalige Verwaltungsgebühr von Fr. 200.– bis
 Fr. 100'000.– zu entrichten. Sie wird entsprechend dem Aufwand festgesetzt. *
-
-1
 
 1)
 
@@ -55,8 +54,16 @@ AGS 2008 S. 224
 764.110
 § 3
 Auslagen
-1
 Die Gesuchstellenden und Nutzungsberechtigten haben dem Kanton alle entstehenden Auslagen (Untersuchungs-, Begutachtungs-, Neuberechnungs-, Publikationsund Druckkosten) zu vergüten.
+
+1
+
+§ 3a * Bezug hydrometrischer Daten
+Der Bezug publizierter Daten ist gebührenfrei. Eine weitergehende Aufbereitung
+der Daten und der Bezug besonderer Datenprodukte und Datenformate wird nach
+Aufwand verrechnet. Die Gebühr beträgt Fr. 20.– bis Fr. 2'000.–.
+1
+
 § 4
 Fälligkeit
 Verwaltungs- und einmalige Nutzungsgebühren sind innert 30 Tagen nach rechtskräftiger Festsetzung zu bezahlen.
@@ -69,9 +76,9 @@ Die Bestreitung der Abgabenpflicht oder ein anderes Beschwerdeverfahren schieben
 
 § 5
 Rückwirkung
+1
 Für die unbefugte Nutzung sind die Abgaben für die letzten 10 Jahre einschliesslich des aufgelaufenen Verzugszinses geschuldet. Dies gilt auch, wenn nachträglich
 ein Nutzungsrecht erteilt wird.
-1
 
 2. Nutzung der Wasserkraft
 § 6
@@ -87,9 +94,15 @@ Die Minimalgebühr beträgt für alle Kraftwerke Fr. 5'000.–. Dieser Betrag is
 Einreichung des Gesuchs zu leisten. *
 § 7
 Jährlicher Wasserzins
+1
 Für die Nutzung der Wasserkraft mit einer Bruttoleistung von mehr als
 1'000 Kilowatt ist ein jährlicher Wasserzins zu bezahlen.
+
 2
+
+764.110
+2
+
 Er beträgt bei einer Bruttoleistung
 a)
 zwischen 1'000 und 2'000 Kilowatt linear ansteigend von 0 bis 100 % des
@@ -98,13 +111,7 @@ b)
 von über 2'000 Kilowatt 100 % des bundesrechtlichen Höchstansatzes je Kilowatt mittlere Bruttoleistung.
 3
 …*
-1
-
-2
-
-764.110
 4
-
 Die für die Wasserzinsfestlegung massgebliche Bruttoleistung wird vom zuständigen Departement alle 10 Jahre sowie bei Änderungen an einer Kraftwerksanlage neu
 berechnet.
 5
@@ -115,7 +122,6 @@ Verfügung herabsetzen.
 3.1. Nutzung von Grundwasser, Heilquellen und Thermalwasser
 § 8
 Berechnung
-1
 Bei Wasserentnahmen aus unterirdischen Gewässern wird die jährliche Nutzungsgebühr aufgrund der installierten Pumpenleistung und des effektiven Wasserbezugs
 berechnet.
 2
@@ -127,26 +133,31 @@ werden können, wird die Gebühr nur für die Leistung derjenigen Pumpen geschul
 4
 Wird für die Wasserentnahme keine Pumpe verwendet, wird die Entnahmeleistung
 auf andere Weise festgelegt.
+1
+
 § 9
 Tarif
+1
 Für Wasserentnahmen aus unterirdischen Gewässern beträgt
 a)
-die
-jährliche
-feste
-Nutzungsgebühr
-für die Pumpenleistung
-Fr. 200.– pro l/s
+die jährliche feste Nutzungsgebühr für die Pumpenleistung
 b)
 die verbrauchsabhängige Nutzungsgebühr für Trinkund Brauchwasser
-Fr. 0.07 pro m³
 c)
 die verbrauchsabhängige Nutzungsgebühr für Heilquellen und Thermalwasser
-Fr. 0.07 pro m³
 d)
 die jährliche Minimalgebühr
+
+Fr. 200.– pro l/s
+Fr. 0.07 pro m³
+Fr. 0.07 pro m³
 Fr. 500.–
+
+3
+
+764.110
 2
+
 Die Angaben über den Verbrauch des Vorjahrs sind spätestens bis Ende Februar
 dem zuständigen Departement als Selbstdeklaration einzureichen.
 3
@@ -154,20 +165,13 @@ Grundwasserentnahmen auf dem eigenen Grundstück für den Eigenbedarf sind mit
 einer Pumpenleistung bis zu 1,5 l/s gebührenfrei. Bei bewilligungspflichtigen
 Grundwasserentnahmen über 1,5 l/s sind die ersten 1,5 l/s gebührenfrei. Für denselben Betrieb steht der Anspruch auf gebührenfreien Bezug der Eigentümerin oder
 dem Eigentümer nur einmal zu.
-1
-
-3
-
-764.110
 4
-
 Für den Entzug von Wärme aus dem geförderten Grundwasser wird keine Gebühr
 erhoben, wenn das Wasser wieder dem Grundwasser zugeführt wird.
 
 3.2. Nutzung des Oberflächenwassers
 § 10
 Berechnung
-1
 Bei Wasserentnahmen mit Pumpen wird die jährliche Nutzungsgebühr aufgrund
 der Pumpenleistung berechnet.
 2
@@ -185,6 +189,8 @@ basierend auf der festgelegten Entnahmemenge berechnet.
 5
 Bei Weihern und Fischzuchtanlagen wird die jährliche Nutzungsgebühr basierend
 auf der Fläche berechnet.
+1
+
 § 11
 Tarif
 1
@@ -207,18 +213,6 @@ bei einer Berechnung über den effektiven Verbrauch für
 industrielles und gewerbliches Brauchwasser
 2.
 Durchlaufkühlung
-c)
-bei Entnahmen mit einem Druckfass für
-1.
-industrielles und gewerbliches Brauchwasser
-2.
-bodenabhängige landwirtschaftliche Nutzung
-3.
-andere Nutzungsarten
-d)
-für Weiher ab einer Fläche von 100 m²
-1.
-für Fischzuchtanlagen
 
 4
 
@@ -229,26 +223,32 @@ Fr. 50.– pro l/s
 Fr. 100.– pro l/s
 Fr. 0.015 pro m³
 Fr. 0.010 pro m³
-Fr. 1.– pro m³
-Fr. 0.50 pro m³
-Fr. 1.– pro m³
-Fr. 0.40 pro m²
-Fr. 1.20 pro m²
 
 764.110
-2
+c)
 
+bei Entnahmen mit einem Druckfass für
+1.
+industrielles und gewerbliches Brauchwasser
+Fr. 1.– pro m³
+2.
+bodenabhängige landwirtschaftliche Nutzung
+Fr. 0.50 pro m³
+3.
+andere Nutzungsarten
+Fr. 1.– pro m³
+d)
+für Weiher ab einer Fläche von 100 m²
+Fr. 0.40 pro m²
+1.
+für Fischzuchtanlagen
+Fr. 1.20 pro m²
+2
 Folgende Nutzungen des Oberflächenwassers sind gebührenfrei:
 a)
 Nutzung von Wasser für Weiher unter 100 m2,
 b)
-Nutzung
-von
-Wasser
-für
-Naturschutzweiher
-gemäss
-Kulturlandplanung,
+Nutzung von Wasser für Naturschutzweiher gemäss Kulturlandplanung,
 c)
 Wasserentnahmen für den Wärmeentzug,
 d)
@@ -300,6 +300,7 @@ der Ansätze gemäss § 12 Abs. 1.
 2
 Die Versickerung von unverschmutztem Abwasser (wie Dach- und Sickerwasser)
 ist gebührenfrei.
+
 1
 
 5
@@ -371,7 +372,6 @@ werden, wird keine Nutzungsgebühr verlangt.
 
 § 15
 Einmalige Gebühren
-1
 Für folgende Gebietsnutzungen werden einmalige Nutzungsgebühren erhoben:
 a)
 Rohr- und Kabelleitungen bis 40 cm Aussendurchmesser
@@ -401,16 +401,18 @@ Gebietsnutzungen und Überbauungen von Gewässern
 bis 25 m²: Genutzte Fläche x 75 % des Verkehrswerts
 der angrenzenden Parzellen pro m² mindestens
 Fr. 25.–
+1
 
 3.5. Gemeinsame Bestimmungen
 § 16
 Minimalgebühr
-1
 Sofern in den einzelnen Tarifpositionen keine Minimalgebühr aufgeführt ist, beträgt diese Fr. 200.–.
 2
 Unterschreitet die jährliche Nutzungsgebühr die Minimalgebühr oder auf Wunsch
 der nutzungsberechtigten Person kann die jährliche Nutzungsgebühr bei befristeten
 Nutzungsrechten in eine einmalige Nutzungsgebühr umgewandelt werden. Die Ablösung richtet sich nach der Dauer des Nutzungsrechts.
+1
+
 § 17
 Sonderfälle
 1
@@ -418,13 +420,9 @@ Bei besonderen Verhältnissen ist unter Berücksichtigung der tatsächlichen Nut
 2
 Für die in diesem Dekret nicht aufgeführten bewilligungspflichtigen Nutzungsarten
 wird die Nutzungsgebühr von der Konzessions- beziehungsweise Bewilligungsbehörde in sinngemässer Anwendung der vorliegenden Tarife festgelegt.
-§ 18
-Reduktion der Nutzungsgebühr
-Zweckverbände, Gemeinden und andere Körperschaften des öffentlichen Rechts
-sowie gemeinnützige und staatliche Anstalten bezahlen die Hälfte der Nutzungsgebühr. Von dieser Gebührenreduktion ausgenommen sind Wasserentnahmen aus
-Oberflächengewässern und Gemeinschaftssteganlagen.
+§ 18 *
 
-1
+…
 
 7
 
@@ -432,7 +430,6 @@ Oberflächengewässern und Gemeinschaftssteganlagen.
 4. Schluss- und Übergangsbestimmungen
 § 19
 Übergangsrecht
-1
 Die Abgabentarife dieses Dekrets kommen bei den im Zeitpunkt seines Inkrafttretens bestehenden Nutzungsrechten nur zur Anwendung, wenn diese ausdrücklich
 eine Anpassungsklausel an künftiges kantonales Recht enthalten.
 2
@@ -444,13 +441,21 @@ Entnahmevorrichtung angenommen. Fehlen bei bestehenden Nutzungen nach
 4 Jahren seit Inkrafttreten dieses Dekrets die Messergebnisse eines vollen Kalenderjahrs, wird für die Bestimmung der jährlichen Nutzungsgebühr ein Dauerbetrieb
 mit der Höchstleistung der Entnahmevorrichtung angenommen. Die gleiche Regelung gilt, wenn nach Ablauf eines vollen Kalenderjahrs seit der Betriebsaufnahme
 von neuen Nutzungen keine Messergebnisse vorliegen.
+3
+Bei Änderungen dieses Dekrets, welche die Gebühren für die Wassernutzung betreffen, findet das neue Recht Anwendung, soweit die Nutzung unter neuem Recht
+erfolgt. Für die Festsetzung von Verwaltungsgebühren, die den Aufwand der Verwaltung abgelten, gilt das Recht zum Zeitpunkt der Einreichung des Gesuchs. *
+1
+
 § 20
 Ablösung von Wässerungsrechten
+1
 Wird die Ausübung eines staatlich anerkannten ehehaften Wässerungsrechts durch
 staatliche Eingriffe am Gewässer verunmöglicht oder verzichtet die nutzungsberechtigte Person freiwillig darauf, kann der nutzungsberechtigten Person mit dem grundbuchlich zu vollziehenden Verzicht auf das Wässerungsrecht in einem nach Zeit und
 Menge begrenzten Umfang eine gebührenfreie Wasserentnahme aus einem oberirdischen Gewässer bewilligt werden.
 
-1
+8
+
+764.110
 
 § 21
 Publikation, Inkrafttreten
@@ -469,9 +474,9 @@ Inkrafttreten: 1. September 2008 1)
 
 1)
 
-8
-
 RRB vom 4. Juni 2008
+
+9
 
 764.110
 
@@ -481,64 +486,94 @@ Beschluss
 02.11.2010
 02.11.2010
 02.11.2010
+25.11.2014
+25.11.2014
+25.11.2014
+
+10
 
 Inkrafttreten
 01.01.2011
 01.01.2011
 01.01.2011
 01.01.2011
+01.01.2015
+01.01.2015
+01.01.2015
 
 Element
 § 2 Abs. 1
 § 6 Abs. 3
 § 7 Abs. 3
 § 12 Abs. 1, lit. c), 2.
+§ 3a
+§ 18
+§ 19 Abs. 3
 
 Änderung
 geändert
 eingefügt
 aufgehoben
 geändert
+eingefügt
+aufgehoben
+eingefügt
 
 AGS Fundstelle
 AGS 2010/5-23
 AGS 2010/5-23
 AGS 2010/5-23
 AGS 2010/5-23
-
-9
+AGS 2014/6-20
+AGS 2014/6-20
+AGS 2014/6-20
 
 764.110
 
 Änderungstabelle - Nach Paragraph
 Element
 § 2 Abs. 1
+§ 3a
 § 6 Abs. 3
 § 7 Abs. 3
 § 12 Abs. 1, lit. c), 2.
-
-10
+§ 18
+§ 19 Abs. 3
 
 Beschluss
 02.11.2010
+25.11.2014
 02.11.2010
 02.11.2010
 02.11.2010
+25.11.2014
+25.11.2014
 
 Inkrafttreten
 01.01.2011
+01.01.2015
 01.01.2011
 01.01.2011
 01.01.2011
+01.01.2015
+01.01.2015
 
 Änderung
 geändert
 eingefügt
+eingefügt
 aufgehoben
 geändert
+aufgehoben
+eingefügt
 
 AGS Fundstelle
 AGS 2010/5-23
+AGS 2014/6-20
 AGS 2010/5-23
 AGS 2010/5-23
 AGS 2010/5-23
+AGS 2014/6-20
+AGS 2014/6-20
+
+11
