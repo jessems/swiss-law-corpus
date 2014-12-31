@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "731.1"
 title: "Gesetz über die Raumplanung und das öffentliche Baurecht"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/76225/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/76229/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15243"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Gesetz
 über die Raumplanung und das öffentliche Baurecht (Baugesetz)
-vom 6. Juni 1972 (Stand 19. April 2011)
+vom 6. Juni 1972 (Stand 1. Januar 2015)
 
 Der Grosse Rat des Kantons St.Gallen
 hat von der Botschaft des Regierungsrates vom 22. September 19701 Kenntnis genommen und erlässt
@@ -211,7 +211,8 @@ Art. 11
 b) Wohnzonen
 
 Wohnzonen umfassen Gebiete, die sich für Wohnzwecke und nichtstörende
-Gewerbebetriebe eignen. Sie sollen ruhige und gesunde Wohnverhältnisse gewährleisten.
+Gewerbebetriebe eignen. Sie sollen ruhige und gesunde Wohnverhältnisse
+gewährleisten.
 1
 
 Wohnzonen können insbesondere nach Gebäudeabmessungen, Geschosszahl,
@@ -278,14 +279,6 @@ wo nur Bauten und Anlagen zugelassen sind, die dem Kurbetrieb oder der Erho lung
 den Kurbetrieb und die Erholung stören.
 1
 
-Art. 16bis*
-
-gbis) Weilerzonen
-
-Weilerzonen dienen der Erhaltung bestehender Kleinsiedlungen ausserhalb der
-Bauzonen. Sie sind zulässig, wenn sie im kantonalen Richtplan vorgesehen sind.
-1
-
 9
 10
 
@@ -296,6 +289,14 @@ Vgl. Art. 99 und 101 dieses G.
 5
 
 731.1
+Art. 16bis*
+
+gbis) Weilerzonen
+
+Weilerzonen dienen der Erhaltung bestehender Kleinsiedlungen ausserhalb der
+Bauzonen. Sie sind zulässig, wenn sie im kantonalen Richtplan vorgesehen sind.
+1
+
 Die politische Gemeinde legt die zulässigen Nutzungen im Baureglement entsprechend den jeweiligen Bedürfnissen fest.
 2
 
@@ -309,9 +310,9 @@ des Siedlungsgebietes;
 b) Erhaltung und Schaffung von Sport-, Park- und Erholungsanlagen;
 c) Erhaltung von Schutzgegenständen nach Art. 98 dieses Gesetzes;
 d) Sicherung von Grundwasserschutzzonen oder Grundwasserschutzarealen.
+Im Zonenplan wird der Zweck der jeweiligen Grünzone bezeichnet.
 1
 
-Im Zonenplan wird der Zweck der jeweiligen Grünzone bezeichnet.
 Oberirdische Bauten und Anlagen sind zulässig, soweit der Zweck der Zone sie
 erfordert, unterirdische in den Fällen von Art. 17 Abs. 1 lit. a und b, wenn der
 Zweck der Zone nicht beeinträchtigt wird.*
@@ -776,22 +777,17 @@ f) Wasser- und Energieversorgung;
 g)* Abwasser- und Abfallbeseitigung.
 1
 
-Sie zeigen:*
-1. wie die raumwirksamen Tätigkeiten im Hinblick auf die anzustrebende Entwicklung aufeinander abgestimmt werden; 18
-2
-
 17
-18
 
 14
 
 Baudepartement; Art. 25 lit. abis GeschR, sGS 141.3.
-Vgl. Art. 8 des BG über die Raumplanung (Raumplanungsgesetz) vom 22. Juni 1979, SR 700
 
 731.1
-2.
-
-in welcher zeitlichen Folge und mit welchen Mitteln vorgesehen ist, die Aufgaben zu erfüllen.19
+Sie zeigen:*
+1. wie die raumwirksamen Tätigkeiten im Hinblick auf die anzustrebende Entwicklung aufeinander abgestimmt werden; 18
+2. in welcher zeitlichen Folge und mit welchen Mitteln vorgesehen ist, die Aufgaben zu erfüllen.19
+2
 
 Art. 39
 
@@ -840,17 +836,12 @@ a) Inhalt
 Der Staat erstellt die Grundlagen und den kantonalen Richtplan nach den Vorschriften des Bundesgesetzes über die Raumplanung 21.
 1
 
-Art. 43*
-1
-
-b) Erlass
-
-Die Regierung erlässt den kantonalen Richtplan.
-
+18
 19
 20
 21
 
+Vgl. Art. 8 des BG über die Raumplanung (Raumplanungsgesetz) vom 22. Juni 1979, SR 700
 Vgl. Art. 8 des BG über die Raumplanung (Raumplanungsgesetz) vom 22. Juni 1979, SR 700.
 V über die kantonale Raumplanung, sGS 731.11.
 BG über die Raumplanung (Raumplanungsgesetz) vom 22. Juni 1979, SR 700.
@@ -858,6 +849,13 @@ BG über die Raumplanung (Raumplanungsgesetz) vom 22. Juni 1979, SR 700.
 15
 
 731.1
+Art. 43*
+1
+
+b) Erlass
+
+Die Regierung erlässt den kantonalen Richtplan.
+
 Vor Erlass werden die politischen Gemeinden und die zuständigen Organe der
 betroffenen Regionen angehört.
 2
@@ -905,6 +903,13 @@ Massgebend für die Bemessung der Beiträge sind das Bedürfnis an der Planung
 und deren Zweckmässigkeit sowie das Interesse des Staates.
 2
 
+22
+
+16
+
+Art. 6 ff. der V über die kantonale Raumplanung, sGS 731.11.
+
+731.1
 Art. 48*
 
 Anrechenbare Kosten
@@ -913,14 +918,6 @@ Als anrechenbar gelten die Kosten für das Beschaffen planerischer Grundlagen
 und für das Aufstellen der Regionalplanungen. Vollzugsmassnahmen sind nicht
 beitragsberechtigt.
 1
-
-22
-
-16
-
-Art. 6 ff. der V über die kantonale Raumplanung, sGS 731.11.
-
-731.1
 
 DRITTER TEIL: BAUPOLIZEIRECHT
 I. Bauvoraussetzungen und Beschaffenheit der Bauten
@@ -959,12 +956,6 @@ die planmässige bauliche Entwicklung der Gemeinde nicht gestört wird. 25 Die e
 Die politische Gemeinde ist nicht verpflichtet, sich an den Kosten der Erschliessung eines Gebietes zu beteiligen, das überwiegend der Erstellung von Ferienhäusern, Ferien- und Zweitwohnungen dient.
 3
 
-Der Inhaber einer Deponie von regionaler oder kantonaler Bedeutung, für die
-der Deponieplan vom zuständigen Departement erlassen wurde, ist berechtigt, die
-Erschliessungsanlagen auf eigene Kosten zu erstellen und an das übergeordnete
-Netz anzuschliessen.*
-4
-
 23
 24
 25
@@ -979,6 +970,12 @@ SR 700; Art. 18 StrG, sGS 732.1.
 17
 
 731.1
+Der Inhaber einer Deponie von regionaler oder kantonaler Bedeutung, für die
+der Deponieplan vom zuständigen Departement erlassen wurde, ist berechtigt, die
+Erschliessungsanlagen auf eigene Kosten zu erstellen und an das übergeordnete
+Netz anzuschliessen.*
+4
+
 Art. 51*
 
 c) Beiträge
@@ -1030,10 +1027,6 @@ Die Gemeinde ist verpflichtet, im Baureglement die entsprechenden Vorschriften
 zu erlassen.
 2
 
-Sie kann zum Schutz von Wohnbauten gegen Lärm in Überbauungs- und Gestaltungsplänen besondere Vorschriften über Anordnung und Gestaltung der Bauten
-erlassen.*
-3
-
 26
 
 18
@@ -1041,6 +1034,10 @@ erlassen.*
 sGS 732.1.
 
 731.1
+Sie kann zum Schutz von Wohnbauten gegen Lärm in Überbauungs- und Gestaltungsplänen besondere Vorschriften über Anordnung und Gestaltung der Bauten
+erlassen.*
+3
+
 Art. 53bis*
 Art. 53ter*
 
@@ -1086,6 +1083,9 @@ Die Anforderungen gelten bei wesentlichen Umbauten und Erweiterungen für
 die umgebauten oder erweiterten Teile.
 3
 
+19
+
+731.1
 Art. 55ter*
 
 3. Ausnahmen
@@ -1095,9 +1095,6 @@ wenn unverhältnismässige Mehrkosten entstehen oder andere Interessen überwieg
 gewährt werden.
 1
 
-19
-
-731.1
 Art. 56*
 
 Abstände und Grösse der Bauten
@@ -1135,6 +1132,16 @@ Im Baureglement und gegebenenfalls in den Überbauungsplänen ist die Grösse
 der Gebäudeabstände festzulegen. Fehlen solche Vorschriften, so ist der Gebäudeabstand gleich der Summe der für die beiden Gebäude vorgeschriebenen Grenzabstände.
 2
 
+27
+28
+
+20
+
+Vgl. Art. 962 des Schweizerischen Zivilgesetzbuchs vom 10. Dezember 1907, SR 210;
+Art. 108 Ziff. 4 EV zum Schweizerischen Zivilgesetzbuch, sGS 911.11.
+Art. 100 ff. StrG, sGS 732.1.
+
+731.1
 Steht auf dem Nachbargrundstück ein Gebäude mit einem geringeren als dem
 geltenden Grenzabstand und stehen nicht wichtige Interessen entgegen, genügt anstelle des Gebäudeabstandes die Einhaltung des Grenzabstandes.
 3
@@ -1147,18 +1154,6 @@ einzuhalten.
 
 Die Gebäudeabstände der Feuerschutzgesetzgebung 29 bleiben vorbehalten.
 
-27
-28
-29
-
-20
-
-Vgl. Art. 962 des Schweizerischen Zivilgesetzbuchs vom 10. Dezember 1907, SR 210;
-Art. 108 Ziff. 4 EV zum Schweizerischen Zivilgesetzbuch, sGS 911.11.
-Art. 100 ff. StrG, sGS 732.1.
-Art. 11, 12 und 15 FSG, sGS 871.1; RRB über die Allgemeinverbindlicherklärung von Feuer-
-
-731.1
 Art. 58*
 
 3. Waldabstand
@@ -1195,6 +1190,13 @@ Verhältnisse möglich ist, der späteren Offenlegung des Gewässers fest. Für 
 Gesetzes unterschritten werden.*
 2
 
+29
+
+Art. 11, 12 und 15 FSG, sGS 871.1; RRB über die Allgemeinverbindlicherklärung von Feuerschutzvorschriften, sGS 871.14.
+
+21
+
+731.1
 Flüsse im Sinn von Abs. 1 sind:*
 a) Rhein;
 b) Alter Rhein ab Eisenbahnbrücke in St.Margrethen;
@@ -1204,18 +1206,15 @@ e) Thur ab Brücke Au in Ebnat-Kappel;
 f) Sitter.
 3
 
-schutzvorschriften, sGS 871.14.
-
-21
-
-731.1
 Von der Einhaltung des Gewässerabstandes ausgenommen sind:*
 a) öffentliche Strassen;
 b) Bauten und Anlagen, soweit es ihre Zweckbestimmung erfordert.
 4
 
-Im Baureglement, in Zonen-, Überbauungs- oder Gestaltungsplänen können andere Mindestabstände festgelegt werden, wenn es die örtlichen Verhältnisse rechtfertigen. In hochwasser- und erosionsgefährdeten Bereichen legt die Gemeinde
-grössere Mindestabstände fest.*
+Im Baureglement, in Zonen-, Überbauungs- oder Gestaltungsplänen können
+andere Mindestabstände festgelegt werden, wenn es die örtlichen Verhältnisse
+rechtfertigen. In hochwasser- und erosionsgefährdeten Bereichen legt die
+Gemeinde grössere Mindestabstände fest.*
 5
 
 Art. 60
@@ -1250,6 +1249,9 @@ g) unterirdische gewerbliche Lagerräume;
 h) Liftschächte.
 2
 
+22
+
+731.1
 Als anrechenbare Parzellenfläche gilt die von der Baueingabe erfasste Parzellenfläche innerhalb vermarkter Grenzen, soweit sie nicht bereits früher zur Ausnützung eingerechnet worden ist. Wird für Bau oder Korrektion öffentlicher Strassen
 und Trottoirs Boden abgetreten, so kann dieser zur anrechenbaren Parzellenfläche
 gerechnet werden.*
@@ -1259,9 +1261,6 @@ gerechnet werden.*
 
 …*
 
-22
-
-731.1
 Art. 62*
 
 b) Teilung eines überbauten Grundstücks
@@ -1300,6 +1299,15 @@ d) technisch bedingte Bauteile wie Kamine, Lüftungsrohre und dergleichen.
 Die anrechenbare Parzellenfläche berechnet sich nach Art. 61 Abs. 3 dieses Gesetzes.
 3
 
+30
+31
+
+Vgl. Art. 962 des Schweizerischen Zivilgesetzbuchs vom 10. Dezember 1907, SR 210.
+Vgl. Art. 962 des Schweizerischen Zivilgesetzbuchs vom 10. Dezember 1907, SR 210.
+
+23
+
+731.1
 Bei der Teilung eines überbauten Grundstückes findet Art. 62 dieses Gesetzes
 sachgemässe Anwendung. Die Inanspruchnahme anderer Grundstücke richtet sich
 sachgemäss nach Art. 63 dieses Gesetzes.
@@ -1312,15 +1320,6 @@ Art. 64*
 Die Überbauungsziffer ist die Verhältniszahl der Gebäudegrundfläche zur anrechenbaren Parzellenfläche.
 1
 
-30
-31
-
-Vgl. Art. 962 des Schweizerischen Zivilgesetzbuchs vom 10. Dezember 1907, SR 210.
-Vgl. Art. 962 des Schweizerischen Zivilgesetzbuchs vom 10. Dezember 1907, SR 210.
-
-23
-
-731.1
 Die anrechenbare Parzellenfläche berechnet sich nach Art. 61 Abs. 3 dieses Gesetzes.
 2
 
@@ -1361,12 +1360,7 @@ c) Gebäudehöhe: 8 m
 d) Firsthöhe: 12 m
 e) Gebäudelänge: 25 m
 f) Gebäudetiefe: 12 m
-g) Ausnützungsziffer: 0,5
 1
-
-Von diesen Vorschriften kann abgewichen werden, wenn die Bauten und Anlagen
-der Land- oder der Forstwirtschaft dienen und wenn ihre Zweckbestimmung es erfordert.
-2
 
 32
 
@@ -1376,6 +1370,11 @@ Im ursprünglichen Erlasstext war die tabellarische Darstellung nicht mit Aufzä
 versehen. Die Buchstaben wurden im September 2013 aus technischen Gründen hinzugefügt.
 
 731.1
+g) Ausnützungsziffer: 0,5
+Von diesen Vorschriften kann abgewichen werden, wenn die Bauten und Anlagen
+der Land- oder der Forstwirtschaft dienen und wenn ihre Zweckbestimmung es erfordert.
+2
+
 Art. 68
 
 11. Höhere Häuser*
@@ -1423,14 +1422,16 @@ auswirken, insbesondere Einkaufszentren, Freizeit- und Erholungsanlagen, sind
 unzulässig, wenn sie:
 a) der Ortsplanung, den Regionalplänen oder dem kantonalen Richtplan widersprechen;
 b) die Siedlungsstruktur der Gemeinden erheblich nachteilig beeinflussen;
-c) die Versorgung in Siedlungsgebieten mit Gütern des täglichen Bedarfs erheblich gefährden;
-d) ein Verkehrsaufkommen zur Folge haben, dem die öffentlichen Strassen nicht
-genügen.
 1
 
 25
 
 731.1
+c)
+
+die Versorgung in Siedlungsgebieten mit Gütern des täglichen Bedarfs erheblich gefährden;
+d) ein Verkehrsaufkommen zur Folge haben, dem die öffentlichen Strassen nicht
+genügen.
 Sie sind nur aufgrund von Überbauungs- oder Gestaltungsplänen zulässig. Darin
 sind insbesondere Erschliessung, Grösse und Gestaltung von Bauten und Anlagen
 zu regeln.
@@ -1481,14 +1482,6 @@ Bestehende Abstellflächen müssen, soweit sie vorgeschrieben werden können, ih
 geschaffen werden.
 4
 
-Art. 72bis*
-
-b) Verbot
-
-Die Erstellung von Abstellflächen für Motorfahrzeuge kann untersagt oder beschränkt werden, wenn:
-a) die Benützung den Verkehr erheblich stört;
-1
-
 33
 
 26
@@ -1496,10 +1489,18 @@ a) die Benützung den Verkehr erheblich stört;
 Vgl. Art. 2 ff. StrG, sGS 732.1.
 
 731.1
+Art. 72bis*
+
+b) Verbot
+
+Die Erstellung von Abstellflächen für Motorfahrzeuge kann untersagt oder beschränkt werden, wenn:
+a) die Benützung den Verkehr erheblich stört;
 b) die Baute oder die Anlage oder die Benützung Schutzgegenstände nach Art. 98
 dieses Gesetzes beeinträchtigt;
 c) Grünflächen nach Art. 75bis dieses Gesetzes zu erhalten sind;
 d) Erhaltung oder Förderung von Wohngebieten es erfordert.
+1
+
 Das Verbot der Erstellung kann im Baureglement, in Zonen-, Überbauungs- oder
 Gestaltungsplänen sowie in Schutzverordnungen oder durch Verfügung angeordnet werden.
 2
@@ -1537,6 +1538,9 @@ Bau von Mehrfamilienhäusern vorgeschrieben werden, überdachte Spielplätze
 oder Gemeinschaftsräume für Kinder zu erstellen.
 5
 
+27
+
+731.1
 Art. 73bis*
 
 abis) Gestaltung
@@ -1544,13 +1548,6 @@ abis) Gestaltung
 Die Spielplätze sind nach den Bedürfnissen von Kleinkindern, Kindern und Jugendlichen zu gestalten. Das zuständige Departement34 erlässt Richtlinien.
 1
 
-34
-
-Baudepartement; Art. 25 lit. b GeschR, sGS 141.3.
-
-27
-
-731.1
 Art. 74
 
 b) Ersatz
@@ -1595,18 +1592,20 @@ Die Interessen des Eigentümers sind angemessen zu berücksichtigen.
 im Grundbuch angemerkt.35
 3
 
-Art. 76bis*
-
+34
 35
 
 28
 
-…
-
+Baudepartement; Art. 25 lit. b GeschR, sGS 141.3.
 Vgl. Art. 962 des Schweizerischen Zivilgesetzbuchs vom 10. Dezember 1907, SR 210; Art. 109
 EV zum Schweizerischen Zivilgesetzbuch, sGS 911.11.
 
 731.1
+Art. 76bis*
+
+…
+
 Art. 77*
 
 Ausnahmebewilligungen
@@ -1649,12 +1648,12 @@ rechtmässig erstellt wurden, ohne Vergrösserung des anrechenbaren umbauten
 Raumes umgebaut oder in ihrem Zweck geändert werden.
 2
 
-Vorbehalten bleiben Anpassungs- und Sanierungspflichten nach besonderen Vorschriften.
-3
-
 29
 
 731.1
+Vorbehalten bleiben Anpassungs- und Sanierungspflichten nach besonderen Vorschriften.
+3
+
 Art. 77ter*
 
 b) Ausbau von Dach- und Untergeschossen
@@ -1695,10 +1694,6 @@ Bewilligungspflicht
 
 Errichten und Ändern von Bauten und Anlagen bedürfen einer Bewilligung.*
 
-Bewilligungspflichtig sind insbesondere:
-a) Neu-, Um-, An-, Auf- und Nebenbauten jeder Art;
-2
-
 36
 37
 38
@@ -1711,6 +1706,8 @@ Art. 24 c und Art. 24 d des BG über die Raumplanung vom 22. Juni 1979, SR 700.
 Art. 24 d Abs. 2 des BG über die Raumplanung vom 22. Juni 1979, SR 700.
 
 731.1
+Bewilligungspflichtig sind insbesondere:
+a) Neu-, Um-, An-, Auf- und Nebenbauten jeder Art;
 abis)* Ersatz oder Änderung energetisch wichtiger Bauteile, wie Aussenwände, Dächer, Fenster und haustechnische Anlagen. Die Regierung regelt die Ausnahmen durch Verordnung;
 b) bauliche Veränderungen im Innern mit baupolizeilich erheblichen Auswirkungen, wie Einbau und Abänderung von Liftanlagen, Umbauten mit statischen Änderungen von Bedeutung;
 c) provisorische Bauten;
@@ -1735,6 +1732,8 @@ q)* Zweckänderungen ausserhalb der Bauzonen;
 r)* Seilbahnen, Skilifte und ähnliche Transportanlagen, soweit sie nicht vorübergehend land- und forstwirtschaftlichen Zwecken dienen;
 s)* Anlagen zur Erzeugung und Gewinnung von Energie, die erhebliche Einwirkungen auf die Umgebung haben;
 t)* Neuanlage und Erweiterung von Flugplätzen, Flugfeldern und Helikopterlandeplätzen.
+2
+
 Die politische Gemeinde kann die Bewilligungspflicht auf alle Aussenreklamen
 sowie auf Radio- und Fernsehantennen ausdehnen.
 3
@@ -1769,8 +1768,7 @@ Für bewilligungspflichtige Bauten und Anlagen ist vor Beginn der Bauarbeiten
 bei der zuständigen Gemeindebehörde ein Baugesuch einzureichen.*
 1
 
-Das Baugesuch muss die für die baupolizeiliche Beurteilung notwendigen Unterlagen, wie Situationsplan, Grundriss, Ansichten, Schnitte und Kanalisationspläne,
-enthalten.
+Das Baugesuch muss die für die baupolizeiliche Beurteilung notwendigen Unterlagen, wie Situationsplan, Grundriss, Ansichten, Schnitte und Kanalisationspläne, enthalten.
 2
 
 Die zuständige Gemeindebehörde ist berechtigt, in besonderen Fällen ergänzende
@@ -2163,10 +2161,6 @@ f) künstlerisch oder geschichtlich wertvolle Bauten oder Bauteile;
 g) markante Einzelbäume und Gehölze.
 1
 
-Die Beseitigung oder die Beeinträchtigung von Schutzgegenständen darf nur bewilligt werden, wenn sich ein gewichtiges, das Interesse an der Erhaltung überwiegendes Bedürfnis nachweisen lässt. Für Lebensräume schutzwürdiger Tiere oder
-Pflanzen ist in der Regel Realersatz zu leisten.
-2
-
 58
 59
 60
@@ -2186,6 +2180,10 @@ Vgl. Art. 17 Abs. 1 des BG über die Raumplanung (Raumplanungsgesetz) vom 22. Ju
 SR 700.
 
 731.1
+Die Beseitigung oder die Beeinträchtigung von Schutzgegenständen darf nur bewilligt werden, wenn sich ein gewichtiges, das Interesse an der Erhaltung überwiegendes Bedürfnis nachweisen lässt. Für Lebensräume schutzwürdiger Tiere oder
+Pflanzen ist in der Regel Realersatz zu leisten.
+2
+
 Art. 99
 
 b) Schutzmassnahmen
@@ -2221,16 +2219,11 @@ Der Eigentümer hat an diese Instandstellungskosten einen Beitrag zu leisten, de
 dem wirtschaftlich nutzbaren Vorteil entspricht. Ist ihm das ohne erhebliche Beeinträchtigung seiner wirtschaftlichen Lage nicht möglich, so hat ihm die politische Gemeinde den Beitrag unter Aufrechnung der Zinsen angemessen zu stunden. Die Verfügung oder der Entscheid der politischen Gemeinde über die Beitragshöhe und über die Stundung kann durch Rekurs an die Verwaltungsrekurskommission66 weitergezogen werden.
 2
 
-Der Eigentümer kann innert dreissig Tagen seit der rechtskräftigen Festsetzung
-seines Beitrages die Enteignung67 des Schutzgegenstandes verlangen.
-3
-
 63
 64
 
 65
 66
-67
 
 Art. 962 des Schweizerischen Zivilgesetzbuchs vom 10. Dezember 1907, SR 210;
 Art. 108 Ziff. 4 EV zum Schweizerischen Zivilgesetzbuch, sGS 911.11.
@@ -2238,11 +2231,14 @@ Vgl. RRB über das Naturschutzgebiet Thurau bei Wil, sGS 671.511; RRB über das 
 Kasten-Kamor-Schwämme-Chienberg, sGS 671.513; RRB über das Naturschutzgebiet Dürrenmoos in Hemberg und St.Peterzell, sGS 671.514.
 Vgl. Art. 680 und 702 des Schweizerischen Zivilgesetzbuchs vom 10. Dezember 1907, SR 210.
 Art. 41 VRP, sGS 951.1.
-EntG, sGS 735.1.
 
 39
 
 731.1
+Der Eigentümer kann innert dreissig Tagen seit der rechtskräftigen Festsetzung
+seines Beitrages die Enteignung67 des Schutzgegenstandes verlangen.
+3
+
 Art. 101
 
 d) Zuständigkeit
@@ -2278,12 +2274,19 @@ Flächen zum ökologischen Ausgleich werden durch Vereinbarung gesichert.
 Flächen zum ökologischen Ausgleich, die aufgrund einer Vereinbarung neu geschaffen wurden, können nach Ablauf der Vereinbarung rückgängig gemacht werden, soweit diese nichts anderes bestimmt.
 3
 
+67
+
+40
+
+EntG, sGS 735.1.
+
+731.1
 Art. 103*
 
-Staatsbeiträge
+Kantonsbeiträge
+a) im Allgemeinen*
 
-Der Staat richtet der politischen Gemeinde, der die Kosten nicht allein zugemutet
-werden können, Beiträge aus:*
+Die Regierung richtet der politischen Gemeinde, der die Kosten nicht allein zugemutet werden können, Beiträge aus:*
 a) an die Kosten von Schutzmassnahmen für Natur- und Landschaftsschutz,
 wenn der Schutzgegenstand von wenigstens regionaler Bedeutung ist. Ausgenommen sind Beiträge an die Kosten nach dem Gesetz über die Abgeltung
 ökologischer Leistungen68;
@@ -2295,13 +2298,22 @@ wenigstens regionaler Bedeutung.
 
 ...*
 
-68
+Art. 103a*
 
-40
+b) Pärke von nationaler Bedeutung
 
-sGS 671.7.
+Der Kanton kann für die Errichtung, den Betrieb und die Erhaltung von Pärken
+von nationaler Bedeutung nach dem Bundesgesetz über den Natur- und Heimatschutz vom 1. Juni 196669 im Rahmen der vom Kantonsrat bewilligten Kredite Beiträge ausrichten.
+1
 
-731.1
+Die materiellen Voraussetzungen richten sich nach dem Bundesgesetz über den
+Natur- und Heimatschutz vom 1. Juni 196670.
+2
+
+Die Höhe des Beitrags wird in der Leistungsvereinbarung mit der Trägerschaft
+des Parks festgelegt.
+3
+
 Art. 104*
 
 …
@@ -2321,6 +2333,17 @@ oder ist eine Landumlegung angezeigt, kann die zuständige Gemeindebehörde das
 ganze Plangebiet oder Teile davon als Planungszone bestimmen.
 1
 
+68
+69
+70
+
+sGS 671.7.
+Art. 23e ff. des Bundesgesetzes über den Natur- und Heimatschutz vom 1. Juli 1966, SR 451.
+Art. 23e ff. des Bundesgesetzes über den Natur- und Heimatschutz vom 1. Juli 1966, SR 451.
+
+41
+
+731.1
 Art. 106*
 
 Wirkung
@@ -2358,9 +2381,6 @@ Einsprache, Rekurs und Beschwerde haben keine aufschiebende Wirkung. Einsprache-
 treffen. Die Verfügung ist endgültig.
 3
 
-41
-
-731.1
 Art. 108bis* Kantonale Planungszone
 Das zuständige Departement kann umgrenzte Gebiete als Planungszone bezeichnen, wenn:
 a) kein kantonaler Richtplan vorliegt oder dieser geändert werden muss;
@@ -2370,10 +2390,13 @@ d) die Anpassung von Baureglement, Zonen-, Überbauungs- und Gestaltungsplänen 
 ist;
 e) ein Deponieplan im Verfahren nach Art. 28ter dieses Gesetzes erlassen werden
 soll;
-f)* eine Schutzverordnung der Regierung nach Art. 101 dieses Gesetzes angezeigt
-ist.
 1
 
+42
+
+731.1
+f)* eine Schutzverordnung der Regierung nach Art. 101 dieses Gesetzes angezeigt
+ist.
 Wirkung und Dauer der Planungszone richten sich nach Art. 106 und 107 dieses
 Gesetzes.
 2
@@ -2393,7 +2416,7 @@ Einsprache, Rekurs und Beschwerde haben keine aufschiebende Wirkung. Einsprache-
 treffen. Die Verfügung ist endgültig.
 5
 
-II. Landumlegung69
+II. Landumlegung71
 Art. 109*
 
 (5.2.)
@@ -2404,15 +2427,6 @@ Eine Landumlegung kann zur Herbeiführung einer günstigen Parzelleneinteilung
 angeordnet werden, wenn:
 a) die zweckmässige Überbauung eines im wesentlichen nicht überbauten oder
 neu zu überbauenden Gebiets wegen Form oder Grösse der Grundstücke behindert wird oder
-1
-
-69
-
-42
-
-Siehe auch MelG, sGS 633.1, und VV dazu, sGS 633.11.
-
-731.1
 b) die Durchführung einer Güterzusammenlegung eine Landumlegung erfordert
 oder
 c) der Landerwerb für öffentliche Bauten und Anlagen oder für die Offenlegung
@@ -2420,6 +2434,8 @@ oder die Umlegung eines eingedolten Gewässers sonst nicht oder nur mit
 grossen Schwierigkeiten möglich ist oder
 d) der geordnete und zweckmässige Abbau in Kies- und Lehmgruben sowie in
 Steinbrüchen oder ihre Wiederherstellung eine Landumlegung erfordert.
+1
+
 2
 
 …
@@ -2428,6 +2444,13 @@ Steinbrüchen oder ihre Wiederherstellung eine Landumlegung erfordert.
 es im Interesse der Landumlegung notwendig ist. Ziehen die Eigentümer überbauter Grundstücke keinen Nutzen, so werden sie für Landabtretungen, bauliche Anpassungen oder andere Nachteile entschädigt.
 3
 
+71
+
+Siehe auch MelG, sGS 633.1, und VV dazu, sGS 633.11.
+
+43
+
+731.1
 Art. 110*
 
 Einleitung des Verfahrens
@@ -2443,7 +2466,7 @@ durchzuführen ist. Sie regelt das Verfahren durch Verordnung.
 
 Art. 110bis* b) Grundeigentümerversammlung
 Die zuständige Gemeindebehörde ordnet die Grundeigentümerversammlung an,
-macht sie amtlich bekannt70 und zeigt sie den Grundeigentümern im Beizugsgebiet
+macht sie amtlich bekannt72 und zeigt sie den Grundeigentümern im Beizugsgebiet
 mit eingeschriebenem Brief an.
 1
 
@@ -2454,20 +2477,11 @@ Art. 110ter* c) Durchführungsbeschluss
 Die zuständige Gemeindebehörde beschliesst nach der Grundeigentümerversammlung über die Durchführung der Landumlegung und über das Beizugsgebiet.
 1
 
-Sie legt den Beschluss öffentlich auf71 und setzt eine Einsprachefrist von dreissig
+Sie legt den Beschluss öffentlich auf73 und setzt eine Einsprachefrist von dreissig
 Tagen an. Die Grundeigentümer im Beizugsgebiet werden mit eingeschriebenem
 Brief benachrichtigt.
 2
 
-70
-71
-
-Art. 7 GG, sGS 151.2.
-Art. 9 GG, sGS 151.2.
-
-43
-
-731.1
 Der Einspracheentscheid der zuständigen Gemeindebehörde kann mit Rekurs an
 das zuständige Departement weitergezogen werden.
 3
@@ -2485,6 +2499,15 @@ Wird eine Landumlegung auf dem Gebiet mehrerer Gemeinden oder zugunsten
 Umlegungskommission einsetzen.
 2
 
+72
+73
+
+44
+
+Art. 7 GG, sGS 151.2.
+Art. 9 GG, sGS 151.2.
+
+731.1
 Art. 111bis* b) Bewilligungspflicht
 Rechtliche und tatsächliche Änderungen an Grundstücken im Beizugsgebiet bedürfen ab Durchführungsbeschluss der Bewilligung der zuständigen Behörde oder
 der Umlegungskommission.
@@ -2516,9 +2539,6 @@ e) Neuverteilung
 Das verbleibende Land wird den Grundeigentümern im Verhältnis des Wertes ihrer alten Grundstücke zum Beizugsgebiet zugeteilt.
 1
 
-44
-
-731.1
 Die neuen Grundstücke sollen sich in möglichst gleicher Lage wie die alten befinden und eine zweckmässige Überbauung ermöglichen.
 2
 
@@ -2538,6 +2558,9 @@ wird der Boden verhältnismässig auf die übrigen Grundeigentümer verteilt.
 Die Grundeigentümer zu kleiner Anteile, denen kein Boden zugeteilt wird, werden entschädigt.
 2
 
+45
+
+731.1
 Art. 114*
 
 g) Lastenbereinigung
@@ -2551,7 +2574,7 @@ Vor- und Nachteile werden in Geld ausgeglichen.
 
 3
 
-Die Ordnung der Grundpfandverhältnisse richtet sich nach Bundesrecht. 72
+Die Ordnung der Grundpfandverhältnisse richtet sich nach Bundesrecht. 74
 
 Art. 114bis* h) Bewertungszeitpunkt
 Für die Bewertung ist der Zeitpunkt der Auflage des Umlegungsplanes massgebend.
@@ -2572,23 +2595,16 @@ a) Baulinienplan;
 b)* Strassenprojekte und Strasseneinteilung;
 c) Abzüge nach Art. 111ter und 111quater dieses Gesetzes;
 d) Neuverteilungsplan;
-1
-
-72
-
-Art. 802 bis 804 des Schweizerischen Zivilgesetzbuchs vom 10. Dezember 1907, SR 210.
-
-45
-
-731.1
 e) Lastenbereinigung;
 f) Wertausgleich und Entschädigungen;
 g) Schlüssel für die Verlegung der Kosten der Erschliessung und des Verfahrens.
+1
+
 Art. 116*
 
 2. Auflage und Rechtsmittel
 
-Die zuständige Behörde oder die Umlegungskommission legt den Umlegungsplan öffentlich auf73 und setzt eine Einsprachefrist von dreissig Tagen an. Auf das
+Die zuständige Behörde oder die Umlegungskommission legt den Umlegungsplan öffentlich auf75 und setzt eine Einsprachefrist von dreissig Tagen an. Auf das
 Auflageverfahren kann verzichtet werden, wenn nur einzelne Grundeigentümer
 betroffen sind, diese zustimmen und keine öffentlichen Interessen berührt werden.
 1
@@ -2596,9 +2612,18 @@ betroffen sind, diese zustimmen und keine öffentlichen Interessen berührt werd
 Die Grundeigentümer und die Grundpfandgläubiger sowie die Inhaber aufgehobener oder abgeänderter Dienstbarkeiten und Grundlasten werden mit eingeschriebenem Brief benachrichtigt.
 2
 
+74
+75
+
+46
+
+Art. 802 bis 804 des Schweizerischen Zivilgesetzbuchs vom 10. Dezember 1907, SR 210.
+Art. 9 GG, sGS 151.2.
+
+731.1
 Der Einspracheentscheid kann mit Rekurs weitergezogen werden in Angelegenheiten nach:
 a)* Art. 115 lit. a bis c dieses Gesetzes an das zuständige Departement;
-b) Art. 115 lit. d bis g dieses Gesetzes an die Verwaltungsrekurskommission 74.
+b) Art. 115 lit. d bis g dieses Gesetzes an die Verwaltungsrekurskommission 76.
 3
 
 Art. 116bis* 3. vorzeitiger Besitzesantritt
@@ -2631,15 +2656,6 @@ Voraussetzungen
 Verhindert der Verlauf einer Grenze die zweckmässige Benützung oder Überbauung einer Liegenschaft, so kann die Grenze verlegt werden.
 1
 
-73
-74
-
-46
-
-Art. 9 GG, sGS 151.2.
-Art. 41 VRP, sGS 951.1.
-
-731.1
 Art. 119*
 
 Zuständigkeit
@@ -2664,6 +2680,13 @@ Verfahren
 
 Die zuständige Gemeindebehörde bestimmt die auszutauschenden Bodenflächen.
 
+76
+
+Art. 41 VRP, sGS 951.1.
+
+47
+
+731.1
 Kann über die Entschädigung keine Einigung erzielt werden, so wird sie durch
 die zuständige Gemeindebehörde festgesetzt. Sie kann damit die Schätzungskommission für Enteignungen beauftragen.
 2
@@ -2681,7 +2704,7 @@ Gegen die Durchführung der Grenzbereinigung und gegen die Festlegung der
 auszutauschenden Bodenflächen sowie gegen die Neuordnung von Dienstbarkeiten, Grundlasten und vor- und angemerkten Rechten kann Rekurs beim zuständigen Departement erhoben werden.276*
 1
 
-Gegen die Festlegung der Entschädigung kann bei der Verwaltungsrekurskommission75 Rekurs erhoben werden.
+Gegen die Festlegung der Entschädigung kann bei der Verwaltungsrekurskommission77 Rekurs erhoben werden.
 2
 
 SECHSTER TEIL: SCHUTZ DES GRUNDEIGENTUMS
@@ -2701,15 +2724,6 @@ Art. 126*
 
 …
 
-75
-
-(6.)
-
-Art. 41 VRP, sGS 951.1.
-
-47
-
-731.1
 Art. 127*
 
 …
@@ -2721,6 +2735,8 @@ Art. 128*
 SIEBTER TEIL: VERWALTUNGSZWANG UND STRAFEN
 Art. 129*
 
+(6.)
+
 (7.)
 
 Baupolizeiliche Sicherheit
@@ -2729,6 +2745,13 @@ Gefährden Bauten und Anlagen die öffentliche Sicherheit und Ordnung sowie die
 Sicherheit von Personen oder Sachen, so sind sie durch den Eigentümer instandzustellen oder zu beseitigen.
 1
 
+77
+
+48
+
+Art. 41 VRP, sGS 951.1.
+
+731.1
 Der Abbruch einer Baute oder Anlage kann verlangt werden, wenn sie nicht
 mehr benützt wird und wegen ihrer Baufälligkeit eine Gefährdung bewirkt oder
 verunstaltend wirkt.
@@ -2756,7 +2779,7 @@ Diese Vorschriften werden beim widerrechtlichen Abbruch von Bauten sachgemäss a
 
 Art. 131*
 
-Ersatzvornahme76
+Ersatzvornahme78
 
 Kommt der Pflichtige der Aufforderung der zuständigen Behörde zur Einstellung
 der Arbeiten, zur Schaffung des rechtmässigen Zustandes oder zur Entfernung der
@@ -2764,13 +2787,6 @@ Baute oder Anlage nicht nach, so kann diese die erforderlichen Massnahmen auf
 dessen Kosten ergreifen oder von einem Dritten durchführen lassen.
 1
 
-76
-
-48
-
-Vgl. Art. 105 VRP, sGS 951.1.
-
-731.1
 Wenn nicht Gefahr im Verzug liegt, muss die Ersatzvornahme unter Ansetzung
 einer angemessenen Frist angedroht werden.
 2
@@ -2783,9 +2799,19 @@ Mit Busse bis Fr. 30 000.– wird bestraft, wer vorsätzlich oder fahrlässig:
 a) ohne Bewilligung der zuständigen Behörde bewilligungspflichtige Bauten oder
 Anlagen erstellt, verändert oder abbricht;
 b) ohne Bewilligung der zuständigen Behörde von bewilligten Projekten abweicht oder Bedingungen und Auflagen von Baubewilligungen verletzt;
-c) gegen Schutzverordnungen oder öffentlich-rechtliche Eigentumsbeschränkungen, die im Interesse des Natur- und Heimatschutzes erlassen oder verfügt
-wurden, verstösst.
 1
+
+78
+
+Vgl. Art. 105 VRP, sGS 951.1.
+
+49
+
+731.1
+c)
+
+gegen Schutzverordnungen oder öffentlich-rechtliche Eigentumsbeschränkungen, die im Interesse des Natur- und Heimatschutzes erlassen oder verfügt
+wurden, verstösst.
 
 ACHTER TEIL: SCHLUSSBESTIMMUNGEN
 Art. 133
@@ -2796,52 +2822,66 @@ Aufhebung und Änderung bisherigen Rechts
 a) Organisationsgesetz
 
 Art. 54 des Gesetzes über die Organisation und die Verwaltung der Gemeinden
-und Bezirke (Organisationsgesetz) vom 29. Dezember 194777 wird aufgehoben.
+und Bezirke (Organisationsgesetz) vom 29. Dezember 194779 wird aufgehoben.
 1
 
-77
-
-sGS 151.1.
-
-49
-
-731.1
 Art. 134
-
-78
-
-Art. 135
-
-79
-
-Art. 136
 
 80
 
-Art. 137
+Art. 135
 
 81
 
-Art. 138
+Art. 136
 
 82
 
-Art. 139
+Art. 137
 
 83
+
+Art. 138
+
+84
+
+Art. 139
+
+85
 
 Art. 140
 
 Kommunale Vorschriften und Pläne
 a) Pflicht zum Erlass
 
-Politische Gemeinden, die noch über kein Baureglement mit Zonenplan verfügen, sind verpflichtet, innert drei Jahren ein solches dem zuständigen Departement84 zur Genehmigung vorzulegen.
+Politische Gemeinden, die noch über kein Baureglement mit Zonenplan verfügen, sind verpflichtet, innert drei Jahren ein solches dem zuständigen Departement86 zur Genehmigung vorzulegen.
 1
 
 2
 
 Die Regierung kann auf Gesuch hin diese Frist verlängern.*
 
+79
+80
+81
+82
+83
+84
+85
+86
+
+50
+
+sGS 151.1.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Baudepartement; Art. 25 lit. abis, ater und b GeschR, sGS 141.3.
+
+731.1
 Art. 141
 
 b) Anpassung
@@ -2858,30 +2898,11 @@ erwachsen, können beim Gemeinderat das Begehren um Anpassung stellen.*
 
 …*
 
-78
-79
-80
-81
-82
-83
-84
-
-50
-
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Baudepartement; Art. 25 lit. abis, ater und b GeschR, sGS 141.3.
-
-731.1
 Art. 142
 
 Vollzugsvorschriften und interkantonale Vereinbarungen
 
-Die Regierung erlässt die zum Vollzug dieses Gesetzes erforderlichen Vorschriften.85*
+Die Regierung erlässt die zum Vollzug dieses Gesetzes erforderlichen Vorschriften.87*
 1
 
 Solange eine Gemeinde kein Baureglement erlassen hat, gelten für sie die Vorschriften eines von der Regierung zu erlassenden Normalbaureglementes.*
@@ -2898,12 +2919,24 @@ Vollzugsbeginn
 
 Die Regierung bestimmt, wann dieses Gesetz in Vollzug tritt.*
 
-Übergangsbestimmung des Nachtragsgesetzes vom 6. Januar 198386
+Übergangsbestimmung des Nachtragsgesetzes vom 6. Januar 198388
 III.
 Mit dem Vollzugsbeginn dieses Nachtragsgesetzes werden widersprechende Vorschriften von Baureglementen aufgehoben. An ihre Stelle treten die entsprechenden Vorschriften dieses Nachtragsgesetzes.
 Politische Gemeinden mit landwirtschaftlich nutzbarem Land, die keine Landwirtschaftszone ausgeschieden haben, sind verpflichtet, diese längstens innert fünf
 Jahren nach Vollzugsbeginn dieses Nachtragsgesetzes auszuscheiden. Der Regierungsrat kann die Frist auf begründetes Gesuch hin verlängern.
-Übergangsbestimmung des III. Nachtragsgesetzes vom 1. Dezember 199687
+Übergangsbestimmung des III. Nachtragsgesetzes vom 1. Dezember 199689
+
+87
+88
+89
+
+V über die kantonale Raumplanung, sGS 731.11; Altautoverordnung, sGS 731.15.
+nGS 18–56.
+nGS 32–21.
+
+51
+
+731.1
 III.
 Mit dem Vollzugsbeginn dieses Nachtragsgesetzes werden widersprechende Vorschriften von Baureglementen aufgehoben. An ihre Stelle treten die entsprechenden Vorschriften dieses Nachtragsgesetzes.
 Die politischen Gemeinden legen Gewässerabstände in hochwasser- und erosionsgefährdeten Bereichen innert 5 Jahren nach Vollzugsbeginn dieses Nachtragsgesetzes fest. Die Regierung kann die Frist auf begründetes Gesuch hin verlängern.
@@ -2911,15 +2944,7 @@ Der vom Grossen Rat am 27. September 1989 erlassene Gesamtplan Natur- und
 Heimatschutz behält seine Gültigkeit bis zur allfälligen Ablösung durch den Richtplan.
 Wirkung, Dauer sowie Verlängerung von Bausperren, die vor Vollzugsbeginn dieses Nachtragsgesetzes erlassen wurden, richten sich nach bisherigem Recht.
 
-85
-86
-87
-
-V über die kantonale Raumplanung, sGS 731.11; Altautoverordnung, sGS 731.15.
-nGS 18–56.
-nGS 32–21.
-
-51
+52
 
 731.1
 
@@ -2964,8 +2989,6 @@ Art. 28septies
 Art. 28octies
 Art. 28novies
 Art. 29
-
-52
 
 Änderungstyp
 Grunderlass
@@ -3131,6 +3154,8 @@ keine Angabe
 keine Angabe
 keine Angabe
 
+53
+
 731.1
 Bestimmung
 Art. 29bis
@@ -3175,6 +3200,8 @@ Art. 53ter
 Art. 54
 Art. 55
 Art. 55bis
+
+54
 
 Änderungstyp
 geändert
@@ -3355,8 +3382,6 @@ keine Angabe
 keine Angabe
 keine Angabe
 
-53
-
 731.1
 Bestimmung
 Art. 55ter
@@ -3401,8 +3426,6 @@ Art. 78, Abs. 2, abis)
 Art. 78, Abs. 2, d)
 Art. 78, Abs. 2, g)
 Art. 78, Abs. 2, gbis)
-
-54
 
 Änderungstyp
 eingefügt
@@ -3583,6 +3606,8 @@ keine Angabe
 keine Angabe
 keine Angabe
 
+55
+
 731.1
 Bestimmung
 Art. 78, Abs. 2, i)
@@ -3620,14 +3645,15 @@ Art. 101, Abs. 3
 Art. 102
 Art. 102bis
 Art. 103
+Art. 103
+Art. 103, Abs. 1
 Art. 103, Abs. 1
 Art. 103, Abs. 2
+Art. 103a
 Art. 104
 Gliederungstitel 5.
-Gliederungstitel 5.1.
-Art. 105
-Art. 106
-Art. 107
+
+56
 
 Änderungstyp
 geändert
@@ -3665,13 +3691,12 @@ geändert
 aufgehoben
 eingefügt
 geändert
+Artikeltitel geändert
+geändert
 geändert
 aufgehoben
+eingefügt
 aufgehoben
-geändert
-geändert
-geändert
-geändert
 geändert
 
 nGS-Fundstelle
@@ -3710,14 +3735,7 @@ nGS-Fundstelle
 19–91
 26–141
 26–141
-32–21
-32–105
-18-56
-32–21
-32–21
-32–21
-32–21
-32–21
+2015-040
 
 Erlassdatum
 12.06.1988
@@ -3755,14 +3773,7 @@ Erlassdatum
 31.05.1984
 22.09.1991
 22.09.1991
-01.12.1996
-06.11.1997
-06.01.1983
-01.12.1996
-01.12.1996
-01.12.1996
-01.12.1996
-01.12.1996
+27.01.2015
 
 Vollzugsbeginn
 keine Angabe
@@ -3800,19 +3811,35 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
+01.01.2015
 
-55
+32–21
+2015-040
+32–105
+2015-040
+18-56
+32–21
+
+01.12.1996
+27.01.2015
+06.11.1997
+27.01.2015
+06.01.1983
+01.12.1996
+
+keine Angabe
+01.01.2015
+keine Angabe
+01.01.2015
+keine Angabe
+keine Angabe
 
 731.1
 Bestimmung
+Gliederungstitel 5.1.
+Art. 105
+Art. 106
+Art. 107
 Art. 108
 Art. 108bis
 Art. 108bis, Abs. 1, f)
@@ -3852,12 +3879,6 @@ Art. 131
 Art. 132
 Art. 140, Abs. 2
 Art. 141, Abs. 2
-Art. 141, Abs. 3
-Art. 142, Abs. 1
-Art. 142, Abs. 2
-Art. 142, Abs. 3
-
-56
 
 Änderungstyp
 geändert
@@ -3869,19 +3890,23 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
 geändert
 geändert
 geändert
 geändert
 eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
 aufgehoben
 geändert
 geändert
@@ -3896,15 +3921,15 @@ aufgehoben
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
-aufgehoben
 geändert
 geändert
 geändert
 
 nGS-Fundstelle
+32–21
+32–21
+32–21
+32–21
 32–21
 32–21
 32–21
@@ -3944,12 +3969,12 @@ nGS-Fundstelle
 42–30
 32–21
 32–21
-18–56
-32–21
-32–21
-32–21
 
 Erlassdatum
+01.12.1996
+01.12.1996
+01.12.1996
+01.12.1996
 01.12.1996
 01.12.1996
 01.12.1996
@@ -3987,10 +4012,6 @@ Erlassdatum
 01.06.2000
 01.06.2000
 21.11.2006
-01.12.1996
-01.12.1996
-06.01.1983
-01.12.1996
 01.12.1996
 01.12.1996
 
@@ -4039,19 +4060,91 @@ keine Angabe
 keine Angabe
 keine Angabe
 
+57
+
 731.1
 Bestimmung
+Art. 141, Abs. 3
+Art. 142, Abs. 1
+Art. 142, Abs. 2
+Art. 142, Abs. 3
 Art. 143, Abs. 1
 
 Änderungstyp
+aufgehoben
+geändert
+geändert
+geändert
 geändert
 
 nGS-Fundstelle
+18–56
+32–21
+32–21
+32–21
 32–21
 
-Erlassdatum Vollzugsbeginn
+Erlassdatum
+06.01.1983
 01.12.1996
+01.12.1996
+01.12.1996
+01.12.1996
+
+Vollzugsbeginn
 keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+
+Änderungstyp
+Grunderlass
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+Artikeltitel geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+
+nGS-Fundstelle
+32–47
+18–56
+18–56
+18–56
+18–56
+18–56
+18–56
+18–56
+18–56
+18–56
+18–56
+18–56
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -4116,15 +4209,7 @@ Art. 33
 06.01.1983
 06.01.1983
 06.01.1983
-06.01.1983
-06.01.1983
-06.01.1983
-06.01.1983
 
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -4166,51 +4251,9 @@ Art. 73
 Art. 73bis
 Art. 75bis
 Art. 76
-Art. 78, Abs. 1
-Art. 78, Abs. 2, d)
-Art. 78, Abs. 2, g)
-Art. 78, Abs. 2, gbis)
 
-Änderungstyp
-Grunderlass
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-Artikeltitel geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-aufgehoben
-eingefügt
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-eingefügt
+58
 
-nGS-Fundstelle
-32–47
 18–56
 18–56
 18–56
@@ -4231,23 +4274,6 @@ nGS-Fundstelle
 18–56
 18–56
 18–56
-18–56
-18–56
-18–56
-18–56
-18–56
-18–56
-18–56
-18–56
-18–56
-18–56
-18–56
-18–56
-18–56
-18–56
-18–56
-
-57
 
 731.1
 Erlassdatum
@@ -4274,6 +4300,10 @@ Erlassdatum
 06.01.1983
 06.01.1983
 06.01.1983
+06.01.1983
+06.01.1983
+06.01.1983
+06.01.1983
 31.05.1984
 31.05.1984
 31.05.1984
@@ -4290,12 +4320,6 @@ Erlassdatum
 09.11.1989
 09.11.1989
 09.11.1989
-22.09.1991
-22.09.1991
-12.08.1993
-09.11.1995
-
-58
 
 Vollzugsbeginn
 keine Angabe
@@ -4343,6 +4367,10 @@ keine Angabe
 keine Angabe
 
 Bestimmung
+Art. 78, Abs. 1
+Art. 78, Abs. 2, d)
+Art. 78, Abs. 2, g)
+Art. 78, Abs. 2, gbis)
 Art. 78, Abs. 2, p)
 Art. 78, Abs. 2, q)
 Art. 78, Abs. 2, s)
@@ -4382,12 +4410,12 @@ Art. 51ter
 Art. 53bis
 Art. 53ter
 Art. 78, Abs. 2, abis)
-Art. 102bis
-Art. 103
-Art. 46
-Art. 116, Abs. 3, a)
 
 Änderungstyp
+geändert
+geändert
+geändert
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -4427,12 +4455,12 @@ aufgehoben
 aufgehoben
 aufgehoben
 eingefügt
-eingefügt
-geändert
-aufgehoben
-geändert
 
 nGS-Fundstelle
+18–56
+18–56
+18–56
+18–56
 18–56
 18–56
 18–56
@@ -4472,15 +4500,17 @@ nGS-Fundstelle
 25–60
 25–60
 25–60
-26–141
-26–141
-28–99
-31–27
+
+59
 
 731.1
 Erlassdatum
+22.09.1991
+22.09.1991
+12.08.1993
 09.11.1995
 09.11.1995
+09.11.1995
 01.12.1996
 01.12.1996
 01.12.1996
@@ -4518,10 +4548,8 @@ Erlassdatum
 01.12.1996
 01.12.1996
 01.12.1996
-01.12.1996
-01.12.1996
-01.12.1996
-01.12.1996
+
+60
 
 Vollzugsbeginn
 keine Angabe
@@ -4569,6 +4597,10 @@ keine Angabe
 keine Angabe
 
 Bestimmung
+Art. 102bis
+Art. 103
+Art. 46
+Art. 116, Abs. 3, a)
 Art. 116bis, Abs. 2
 Art. 122, Abs. 1
 Ingress
@@ -4608,12 +4640,12 @@ Art. 40, Abs. 2
 Art. 42
 Art. 43
 Art. 44
-Art. 45, Abs. 1, c)
-Art. 47
-Art. 48
-Art. 49, Abs. 2, b)
 
 Änderungstyp
+eingefügt
+geändert
+aufgehoben
+geändert
 aufgehoben
 geändert
 geändert
@@ -4653,14 +4685,14 @@ geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
-geändert
 
 nGS-Fundstelle
+26–141
+26–141
+28–99
 31–27
 31–27
+31–27
 32–21
 32–21
 32–21
@@ -4698,15 +4730,13 @@ nGS-Fundstelle
 32–21
 32–21
 32–21
-32–21
-32–21
-32–21
-32–21
-
-59
 
 731.1
 Erlassdatum
+01.12.1996
+01.12.1996
+01.12.1996
+01.12.1996
 01.12.1996
 01.12.1996
 01.12.1996
@@ -4741,8 +4771,16 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
 
 Bestimmung
+Art. 45, Abs. 1, c)
+Art. 47
+Art. 48
+Art. 49, Abs. 2, b)
 Art. 50, Abs. 1
 Art. 50, Abs. 4
 Art. 54
@@ -4782,15 +4820,7 @@ Art. 68
 01.12.1996
 01.12.1996
 01.12.1996
-01.12.1996
-01.12.1996
-01.12.1996
-01.12.1996
 
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -4836,14 +4866,12 @@ Art. 97
 Art. 101, Abs. 1
 Art. 101, Abs. 3
 Art. 103, Abs. 1
-Gliederungstitel 5.
-Gliederungstitel 5.1.
-Art. 105
-Art. 106
-
-60
 
 Änderungstyp
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 aufgehoben
@@ -4877,10 +4905,6 @@ eingefügt
 geändert
 geändert
 aufgehoben
-geändert
-geändert
-geändert
-geändert
 geändert
 geändert
 geändert
@@ -4931,8 +4955,14 @@ nGS-Fundstelle
 32–21
 32–21
 
+61
+
 731.1
 Erlassdatum
+01.12.1996
+01.12.1996
+01.12.1996
+01.12.1996
 01.12.1996
 01.12.1996
 01.12.1996
@@ -4972,10 +5002,8 @@ Erlassdatum
 08.11.2001
 08.11.2001
 21.11.2006
-23.01.2007
-23.01.2007
-23.01.2007
-17.05.2009
+
+62
 
 Vollzugsbeginn
 keine Angabe
@@ -5023,6 +5051,10 @@ keine Angabe
 keine Angabe
 
 Bestimmung
+Gliederungstitel 5.
+Gliederungstitel 5.1.
+Art. 105
+Art. 106
 Art. 107
 Art. 108
 Art. 108bis
@@ -5062,12 +5094,12 @@ Art. 21
 Art. 69bis
 Art. 77quinquies
 Art. 132
-Art. 30bis
-Art. 31
-Art. 84
-Art. 28octies
 
 Änderungstyp
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -5107,12 +5139,12 @@ geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
-geändert
 
 nGS-Fundstelle
+32–21
+32–21
+32–21
+32–21
 32–21
 32–21
 32–21
@@ -5152,37 +5184,69 @@ nGS-Fundstelle
 36–89
 36–89
 42–30
-42–55
-42–55
-42–55
-44–116
-
-61
 
 731.1
 Erlassdatum
+23.01.2007
+23.01.2007
+23.01.2007
+17.05.2009
 17.05.2009
 17.05.2009
 19.04.2011
-
-62
+27.01.2015
 
 Vollzugsbeginn
 keine Angabe
 keine Angabe
 keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+01.01.2015
 
 Bestimmung
+Art. 30bis
+Art. 31
+Art. 84
+Art. 28octies
 Art. 82
 Art. 109
 Art. 76bis
+Art. 103
+
+27.01.2015
+27.01.2015
+
+01.01.2015
+01.01.2015
+
+Art. 103, Abs. 1
+Art. 103a
 
 Änderungstyp
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
 aufgehoben
+Artikeltitel geändert
+geändert
+eingefügt
 
 nGS-Fundstelle
+42–55
+42–55
+42–55
+44–116
 44–116
 44–116
 47–21
+2015-040
+2015-040
+2015-040
+
+63
