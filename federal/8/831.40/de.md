@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/797_797_797"
 title: "Bundesgesetz vom 25. Juni 1982 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG)"
 short: "BVG"
 lang: "de"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/797_797_797/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-797_797_797-20140101-de-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/797_797_797/20150101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-797_797_797-20150101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 831.40
 
 (BVG)
-vom 25. Juni 1982 (Stand am 1. Januar 2014)
+vom 25. Juni 1982 (Stand am 1. Januar 2015)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 34quater der Bundesverfassung1 und auf Artikel 11
@@ -70,7 +70,7 @@ Obligatorische Versicherung der Arbeitnehmer und der Arbeitslosen
 
 1 Arbeitnehmer, die das 17. Altersjahr überschritten haben und bei einem Arbeit-
 
-geber einen Jahreslohn von mehr als 21 060 Franken6 beziehen (Art. 7), unterstehen
+geber einen Jahreslohn von mehr als 21 150 Franken6 beziehen (Art. 7), unterstehen
 der obligatorischen Versicherung.
 2 Ist der Arbeitnehmer weniger als ein Jahr lang bei einem Arbeitgeber beschäftigt,
 
@@ -118,8 +118,8 @@ Vorsorgeeinrichtung müssen dauernd der beruflichen Vorsorge dienen.8
 
 Fassung gemäss Ziff. I des BG vom 3. Okt. 2003 (1. BVG-Revision), in Kraft seit
 1. Jan. 2005 (AS 2004 1677; BBl 2000 2637).
-Betrag gemäss Art. 5 der V vom 18. April 1984 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge in der Fassung der Änd. vom 21. Sept. 2012, in Kraft seit
-1. Jan. 2013 (AS 2012 6347).
+Betrag gemäss Art. 5 der V vom 18. April 1984 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge in der Fassung der Änd. vom 15. Okt. 2014, in Kraft seit
+1. Jan. 2015 (AS 2014 3343).
 Eingefügt durch Ziff. I des BG vom 3. Okt. 2003 (1. BVG-Revision), in Kraft seit
 1. Jan. 2005 (AS 2004 1677; BBl 2000 2637).
 Eingefügt durch Ziff. I des BG vom 3. Okt. 2003 (1. BVG-Revision), in Kraft seit
@@ -155,7 +155,7 @@ Art. 7
 
 Mindestlohn und Alter
 
-1 Arbeitnehmer, die bei einem Arbeitgeber einen Jahreslohn von mehr als 21 060
+1 Arbeitnehmer, die bei einem Arbeitgeber einen Jahreslohn von mehr als 21 150
 
 Franken12 beziehen, unterstehen ab 1. Januar nach Vollendung des 17. Altersjahres
 für die Risiken Tod und Invalidität, ab 1. Januar nach Vollendung des 24. Altersjahres auch für das Alter der obligatorischen Versicherung.13
@@ -178,8 +178,8 @@ Fassung gemäss Ziff. I des BG vom 3. Okt. 2003 (1. BVG-Revision), in Kraft seit
 SR 831.42
 Fassung gemäss Ziff. I des BG vom 17. Dez. 2010 (Finanzierung von Vorsorgeeinrichtungen öffentlich-rechtlicher Körperschaften), in Kraft seit 1. Jan. 2012 (AS 2011 3385;
 BBl 2008 8411).
-Betrag gemäss Art. 5 der V vom 18. April 1984 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge in der Fassung der Änd. vom 21. Sept. 2012, in Kraft seit
-1. Jan. 2013 (AS 2012 6347).
+Betrag gemäss Art. 5 der V vom 18. April 1984 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge in der Fassung der Änd. vom 15. Okt. 2014, in Kraft seit
+1. Jan. 2015 (AS 2014 3343).
 Fassung gemäss Ziff. I des BG vom 3. Okt. 2003 (1. BVG-Revision), in Kraft seit
 1. Jan. 2005 (AS 2004 1677; BBl 2000 2637).
 SR 831.10
@@ -193,10 +193,10 @@ Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
 
 Koordinierter Lohn
 
-1 Zu versichern ist der Teil des Jahreslohnes von 24 570 bis und mit 84 240 Fran-
+1 Zu versichern ist der Teil des Jahreslohnes von 24 675 bis und mit 84 600 Fran-
 
 ken15. Dieser Teil wird koordinierter Lohn genannt.16
-2 Beträgt der koordinierte Lohn weniger als 3510 Franken17 im Jahr, so muss er auf
+2 Beträgt der koordinierte Lohn weniger als 3525 Franken17 im Jahr, so muss er auf
 
 diesen Betrag aufgerundet werden.18
 3 Sinkt der Jahreslohn vorübergehend wegen Krankheit, Unfall, Arbeitslosigkeit,
@@ -247,12 +247,12 @@ c.
 
 der Mindestlohn unterschritten wird;
 
-Beträge gemäss Art. 5 der V vom 18. April 1984 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge in der Fassung der Änd. vom 21. Sept. 2012, in Kraft seit
-1. Jan. 2013 (AS 2012 6347).
+Beträge gemäss Art. 5 der V vom 18. April 1984 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge in der Fassung der Änd. vom 15. Okt. 2014, in Kraft seit
+1. Jan. 2015 (AS 2014 3343).
 Fassung gemäss Ziff. I des BG vom 3. Okt. 2003 (1. BVG-Revision), in Kraft seit
 1. Jan. 2005 (AS 2004 1677; BBl 2000 2637).
-Betrag gemäss Art. 5 der V vom 18. April 1984 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge in der Fassung der Änd. vom 21. Sept. 2012, in Kraft seit
-1. Jan. 2013 (AS 2012 6347).
+Betrag gemäss Art. 5 der V vom 18. April 1984 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge in der Fassung der Änd. vom 15. Okt. 2014, in Kraft seit
+1. Jan. 2015 (AS 2014 3343).
 Fassung gemäss Ziff. I des BG vom 3. Okt. 2003 (1. BVG-Revision), in Kraft seit
 1. Jan. 2005 (AS 2004 1677; BBl 2000 2637).
 SR 220
@@ -1484,7 +1484,7 @@ Erwerbstätigkeit im Dienste mehrerer Arbeitgeber
 
 1 Der nicht obligatorisch versicherte Arbeitnehmer, der im Dienste mehrerer Arbeit-
 
-geber steht und dessen gesamter Jahreslohn 21 060 Franken98 übersteigt, kann sich
+geber steht und dessen gesamter Jahreslohn 21 150 Franken98 übersteigt, kann sich
 entweder bei der Auffangeinrichtung oder bei der Vorsorgeeinrichtung, der einer
 seiner Arbeitgeber angeschlossen ist, freiwillig versichern lassen, sofern deren
 reglementarische Bestimmungen es vorsehen.99
@@ -1499,8 +1499,8 @@ er von den anderen Arbeitgebern erhält.
 
 22
 
-Betrag gemäss Art. 5 der V vom 18. April 1984 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge in der Fassung der Änd. vom 21. Sept. 2012, in Kraft seit
-1. Jan. 2013 (AS 2012 6347).
+Betrag gemäss Art. 5 der V vom 18. April 1984 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge in der Fassung der Änd. vom 15. Okt. 2014, in Kraft seit
+1. Jan. 2015 (AS 2014 3343).
 Fassung gemäss Ziff. I des BG vom 3. Okt. 2003 (1. BVG-Revision), in Kraft seit
 1. Jan. 2005 (AS 2004 1677; BBl 2000 2637).
 
@@ -1742,10 +1742,10 @@ e.
 
 das Verhältnis zu den Arbeitgebern, zu den Versicherten und zu den Anspruchsberechtigten.
 
-2 Diese Bestimmungen können in der Gründungsurkunde, in den Statuten, im Regle-
+2 Diese Bestimmungen können in der Gründungsurkunde, in den Statuten oder im
 
-ment oder bei einer Einrichtung des öffentlichen Rechts in den vom Bund, vom
-Kanton oder von der Gemeinde erlassenen Vorschriften enthalten sein.
+Reglement enthalten sein. Bei Einrichtungen des öffentlichen Rechts können entweder die Bestimmungen über die Leistungen oder jene über die Finanzierung von der
+betreffenden öffentlich-rechtlichen Körperschaft erlassen werden.123
 3 Die Vorschriften dieses Gesetzes gehen den von der Vorsorgeeinrichtung erlasse-
 
 nen Bestimmungen vor. Konnte die Vorsorgeeinrichtung jedoch guten Glaubens
@@ -1757,7 +1757,7 @@ Paritätische Verwaltung
 
 1 Arbeitnehmer und Arbeitgeber haben das Recht, in das oberste Organ der Vorsor-
 
-geeinrichtung die gleiche Zahl von Vertretern zu entsenden.123
+geeinrichtung die gleiche Zahl von Vertretern zu entsenden.124
 2 Die Vorsorgeeinrichtung hat die ordnungsgemässe Durchführung der paritätischen
 
 Verwaltung zu gewährleisten. Es sind namentlich zu regeln:
@@ -1772,17 +1772,11 @@ b.
 
 eine angemessene Vertretung der verschiedenen Arbeitnehmerkategorien;
 
-c.
-
-die paritätische Vermögensverwaltung;
-
-d.
-
-das Verfahren bei Stimmengleichheit.
-
 Eingefügt durch Anhang Ziff. 9 des BG vom 23. Juni 2006 (Neue AHVVersichertennummer), in Kraft seit 1. Dez. 2007 (AS 2007 5259; BBl 2006 501).
 122 Eingefügt durch Anhang Ziff. 9 des BG vom 23. Juni 2006 (Neue AHVVersichertennummer), in Kraft seit 1. Dez. 2007 (AS 2007 5259; BBl 2006 501).
-123 Fassung gemäss Ziff. I des BG vom 3. Okt. 2003 (1. BVG-Revision), in Kraft seit
+123 Fassung gemäss Ziff. I des BG vom 17. Dez. 2010 (Finanzierung von Vorsorgeeinrichtungen öffentlich-rechtlicher Körperschaften), in Kraft seit 1. Jan. 2015 (AS 2011 3385,
+2013 2253; BBl 2008 8411).
+124 Fassung gemäss Ziff. I des BG vom 3. Okt. 2003 (1. BVG-Revision), in Kraft seit
 1. April 2004 (AS 2004 1677; BBl 2000 2637).
 
 26
@@ -1791,21 +1785,26 @@ Eingefügt durch Anhang Ziff. 9 des BG vom 23. Juni 2006 (Neue AHVVersichertennu
 
 Bundesgesetz
 
+c.
+
+die paritätische Vermögensverwaltung;
+
+d.
+
+das Verfahren bei Stimmengleichheit.
+
 3 Die Versicherten wählen ihre Vertreter unmittelbar oder durch Delegierte. Ist dies
 
 wegen der Struktur der Vorsorgeeinrichtung, namentlich bei Sammelstiftungen,
-nicht möglich, so kann die Aufsichtsbehörde andere Formen der Vertretung zulassen. Den Vorsitz des paritätischen Organs führt abwechslungsweise ein Arbeitnehmer- und ein Arbeitgebervertreter. Das paritätische Organ kann jedoch die Zuordnung des Vorsitzes anders regeln.124
+nicht möglich, so kann die Aufsichtsbehörde andere Formen der Vertretung zulassen. Den Vorsitz des paritätischen Organs führt abwechslungsweise ein Arbeitnehmer- und ein Arbeitgebervertreter. Das paritätische Organ kann jedoch die Zuordnung des Vorsitzes anders regeln.125
 4 Ist das Verfahren bei Stimmengleichheit noch nicht geregelt, so entscheidet ein im
 gegenseitigen Einvernehmen bestimmter neutraler Schiedsrichter. Kommt keine
 Einigung über den Schiedsrichter zustande, so wird dieser von der Aufsichtsbehörde
 bezeichnet.
-5 Erlässt nach Artikel 50 Absatz 2 der Bund, der Kanton oder die Gemeinde die
+5 …126
+6 und 7 …127
 
-Bestimmungen der Vorsorgeeinrichtung, so ist das paritätisch besetzte Organ vorher
-anzuhören.
-6 und 7 …125
-
-Art. 51a126
+Art. 51a128
 
 Aufgaben des obersten Organs der Vorsorgeeinrichtung
 
@@ -1847,6 +1846,24 @@ g.
 
 Ausgestaltung des Rechnungswesens;
 
+125
+
+Fassung gemäss Ziff. I des BG vom 3. Okt. 2003 (1. BVG-Revision), in Kraft seit
+1. April 2004 (AS 2004 1677; BBl 2000 2637).
+126 Aufgehoben durch Ziff. I des BG vom 17. Dez. 2010 (Finanzierung von Vorsorgeeinrichtungen öffentlich-rechtlicher Körperschaften), mit Wirkung seit 1. Jan. 2015
+(AS 2011 3385, 2013 2253; BBl 2008 8411).
+127 Eingefügt durch Ziff. I des BG vom 3. Okt. 2003 (1. BVG-Revision) (AS 2004 1677;
+BBl 2000 2637). Aufgehoben durch Ziff. I des BG vom 19. März 2010 (Strukturreform),
+mit Wirkung seit 1. Jan. 2012 (AS 2011 3393; BBl 2007 5669).
+128 Eingefügt durch Ziff. I des BG vom 17. Dez. 2010 (Finanzierung von Vorsorgeeinrichtungen öffentlich-rechtlicher Körperschaften), in Kraft seit 1. Jan. 2012, mit Ausnahme
+von Abs. 6, in Kraft seit 1. Jan. 2015 (AS 2011 3385, 2013 2253; BBl 2008 8411).
+
+27
+
+831.40
+
+Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
+
 h.
 
 Bestimmung des Versichertenkreises und Sicherstellung ihrer Information;
@@ -1855,22 +1872,6 @@ i.
 
 Sicherstellung der Erstausbildung und Weiterbildung der Arbeitnehmer- und
 Arbeitgebervertreter;
-
-124
-
-Fassung gemäss Ziff. I des BG vom 3. Okt. 2003 (1. BVG-Revision), in Kraft seit
-1. April 2004 (AS 2004 1677; BBl 2000 2637).
-125 Eingefügt durch Ziff. I des BG vom 3. Okt. 2003 (1. BVG-Revision) (AS 2004 1677;
-BBl 2000 2637). Aufgehoben durch Ziff. I des BG vom 19. März 2010 (Strukturreform),
-mit Wirkung seit 1. Jan. 2012 (AS 2011 3393; BBl 2007 5669).
-126 Eingefügt durch Ziff. I des BG vom 17. Dez. 2010 (Finanzierung von Vorsorgeeinrichtungen öffentlich-rechtlicher Körperschaften), in Kraft seit 1. Jan. 2012, mit Ausnahme
-von Abs. 6, in Kraft seit 1. Jan. 2015 (AS 2011 3385, 2013 2253; BBl 2008 8411).
-
-27
-
-831.40
-
-Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
 
 j.
 
@@ -1911,9 +1912,11 @@ Teilnahme an Sitzungen und Schulungskursen.
 5 Bei Vorsorgeeinrichtungen in Form einer Genossenschaft kann die Verwaltung die
 
 Aufgaben nach den Absätzen 1–4 wahrnehmen, soweit diese Aufgaben nicht nach
-Artikel 879 des Obligationenrechts127 zu den unübertragbaren Befugnissen der
+Artikel 879 des Obligationenrechts129 zu den unübertragbaren Befugnissen der
 Generalversammlung gehören.
-Art. 51b128
+6 Vorbehalten bleibt Artikel 50 Absatz 2 zweiter Satz.
+
+Art. 51b130
 
 Integrität und Loyalität der Verantwortlichen
 
@@ -1927,8 +1930,8 @@ die Interessen der Versicherten der Vorsorgeeinrichtung wahren. Zu diesem Zweck
 sorgen sie dafür, dass aufgrund ihrer persönlichen und geschäftlichen Verhältnisse
 kein Interessenkonflikt entsteht.
 
-127
-128
+129
+130
 
 28
 
@@ -1940,7 +1943,7 @@ Eingefügt durch Ziff. I des BG vom 19. März 2010 (Strukturreform), in Kraft se
 
 Bundesgesetz
 
-Art. 51c129
+Art. 51c131
 
 Rechtsgeschäfte mit Nahestehenden
 
@@ -1960,13 +1963,13 @@ der Vorsorgeeinrichtung gewahrt sind.
 4 Experten, Anlageberater und Anlagemanager, die von der Vorsorgeeinrichtung
 
 beigezogen wurden, sind im Jahresbericht mit Name und Funktion aufzuführen.
-Art. 52130
+Art. 52132
 
 Verantwortlichkeit
 
 1 Alle mit der Verwaltung oder Geschäftsführung der Vorsorgeeinrichtung betrauten
 
-Personen sowie die Experten für berufliche Vorsorge sind für den Schaden verantwortlich, den sie ihr absichtlich oder fahrlässig zufügen.131
+Personen sowie die Experten für berufliche Vorsorge sind für den Schaden verantwortlich, den sie ihr absichtlich oder fahrlässig zufügen.133
 2 Der Anspruch auf Schadenersatz gegen die nach den vorstehenden Bestimmungen
 
 verantwortlichen Organe verjährt in fünf Jahren von dem Tage an, an dem der
@@ -1979,10 +1982,10 @@ als Organ einer Vorsorgeeinrichtung schadenersatzpflichtig wird, hat die
 für die Geltendmachung von Regressansprüchen nach diesem Absatz beginnt mit
 dem Zeitpunkt der Leistung von Schadenersatz.
 
-4 Für die Haftung der Revisionsstelle gilt Artikel 755 des Obligationenrechts132
+4 Für die Haftung der Revisionsstelle gilt Artikel 755 des Obligationenrechts134
 
-sinngemäss.133
-Art. 52a134
+sinngemäss.135
+Art. 52a136
 
 Prüfung
 
@@ -1991,12 +1994,12 @@ Prüfung
 die Prüfung bestimmt die Vorsorgeeinrichtung eine Revisionsstelle sowie
 einen Experten für berufliche Vorsorge.
 
-129
-130
 131
 132
 133
 134
+135
+136
 
 Eingefügt durch Ziff. I des BG vom 19. März 2010 (Strukturreform), in Kraft seit
 1. Aug. 2011 (AS 2011 3393; BBl 2007 5669).
@@ -2020,15 +2023,15 @@ Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
 
 der Aufsichtsbehörde und dem Experten für berufliche Vorsorge zuzustellen und
 den Versicherten zur Verfügung zu halten.
-Art. 52b135
+Art. 52b137
 
 Zulassung von Revisionsstellen für berufliche Vorsorge
 
 Als Revisionsstelle können natürliche Personen und Revisionsunternehmen tätig
 sein, die von der Eidgenössischen Revisionsaufsichtsbehörde als Revisionsexpertin
 oder Revisionsexperte nach dem Revisionsaufsichtsgesetz vom 16. Dezember
-2005136 zugelassen sind.
-Art. 52c137
+2005138 zugelassen sind.
+Art. 52c139
 
 Aufgaben der Revisionsstelle
 
@@ -2076,12 +2079,12 @@ oder Rückweisung der Jahresrechnung; diese ist dem Bericht beizulegen.
 Revisionsstelle erläutert bei Bedarf die Prüfungsergebnisse zuhanden des
 obersten Organs der Vorsorgeeinrichtung.
 
-135
+137
 
 Eingefügt durch Ziff. I des BG vom 19. März 2010 (Strukturreform), in Kraft seit
 1. Jan. 2012 (AS 2011 3393; BBl 2007 5669).
-136 SR 221.302
-137 Eingefügt durch Ziff. I des BG vom 19. März 2010 (Strukturreform), in Kraft seit
+138 SR 221.302
+139 Eingefügt durch Ziff. I des BG vom 19. März 2010 (Strukturreform), in Kraft seit
 1. Aug. 2011 (AS 2011 3393; BBl 2007 5669).
 
 30
@@ -2090,7 +2093,7 @@ Eingefügt durch Ziff. I des BG vom 19. März 2010 (Strukturreform), in Kraft se
 
 Bundesgesetz
 
-Art. 52d138
+Art. 52d140
 
 Zulassung von Experten für berufliche Vorsorge
 
@@ -2114,7 +2117,7 @@ ein guter Ruf und Vertrauenswürdigkeit.
 3 Die Oberaufsichtskommission kann die Voraussetzungen für die Zulassung näher
 
 umschreiben.
-Art. 52e139
+Art. 52e141
 
 Aufgaben des Experten für berufliche Vorsorge
 
@@ -2132,7 +2135,7 @@ Leistungen und die Finanzierung den gesetzlichen Vorschriften entsprechen.
 2 Er unterbreitet dem obersten Organ der Vorsorgeeinrichtung Empfehlungen insbe-
 
 sondere über:
-a.140 den technischen Zinssatz und die übrigen technischen Grundlagen;
+a.142 den technischen Zinssatz und die übrigen technischen Grundlagen;
 b.
 
 die Massnahmen, die im Falle einer Unterdeckung einzuleiten sind.
@@ -2141,19 +2144,19 @@ die Massnahmen, die im Falle einer Unterdeckung einzuleiten sind.
 
 Organ nicht befolgt und erscheint dadurch die Sicherheit der Vorsorgeeinrichtung
 gefährdet, meldet er dies der Aufsichtsbehörde.
-Art. 53141
-Art. 53a142
+Art. 53143
+Art. 53a144
 
 Ausführungsbestimmungen
 
 Der Bundesrat erlässt Bestimmungen über:
 a.
 
-138
-139
 140
 141
 142
+143
+144
 
 die Zulässigkeit von Eigengeschäften von Personen, die mit der Vermögensverwaltung betraut sind;
 
@@ -2178,7 +2181,7 @@ Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
 die Zulässigkeit und Offenlegung von Vermögensvorteilen, die Personen in
 Zusammenhang mit ihrer Tätigkeit für die Vorsorgeeinrichtungen erzielen.
 
-Art. 53b143
+Art. 53b145
 
 Teilliquidation
 
@@ -2201,14 +2204,14 @@ der Anschlussvertrag aufgelöst wird.
 2 Die reglementarischen Vorschriften über die Voraussetzungen und das Verfahren
 
 zur Teilliquidation müssen von der Aufsichtsbehörde genehmigt werden.
-Art. 53c144
+Art. 53c146
 
 Gesamtliquidation
 
 Bei der Aufhebung von Vorsorgeeinrichtungen (Gesamtliquidation) entscheidet die
 Aufsichtsbehörde, ob die Voraussetzungen und das Verfahren erfüllt sind, und
 genehmigt den Verteilungsplan.
-Art. 53d145
+Art. 53d147
 
 Verfahren bei Teil- oder Gesamtliquidation
 
@@ -2222,12 +2225,12 @@ einzusetzen.
 
 3 Vorsorgeeinrichtungen dürfen versicherungstechnische Fehlbeträge anteilsmässig
 
-abziehen, sofern dadurch nicht das Altersguthaben (Art. 15) geschmälert wird.146
+abziehen, sofern dadurch nicht das Altersguthaben (Art. 15) geschmälert wird.148
 4 Das paritätisch besetzte Organ oder das zuständige Organ legt im Rahmen der
 
 gesetzlichen Bestimmungen und des Reglements fest:
 
-143
+145
 
 a.
 
@@ -2247,11 +2250,11 @@ den Verteilungsplan.
 
 Eingefügt durch Ziff. I des BG vom 3. Okt. 2003 (1. BVG-Revision), in Kraft seit
 1. Jan. 2005 (AS 2004 1677; BBl 2000 2637).
-144 Eingefügt durch Ziff. I des BG vom 3. Okt. 2003 (1. BVG-Revision), in Kraft seit
+146 Eingefügt durch Ziff. I des BG vom 3. Okt. 2003 (1. BVG-Revision), in Kraft seit
 1. Jan. 2005 (AS 2004 1677; BBl 2000 2637).
-145 Eingefügt durch Ziff. I des BG vom 3. Okt. 2003 (1. BVG-Revision), in Kraft seit
+147 Eingefügt durch Ziff. I des BG vom 3. Okt. 2003 (1. BVG-Revision), in Kraft seit
 1. Jan. 2005 (AS 2004 1677; BBl 2000 2637).
-146 Fassung gemäss Ziff. I des BG vom 17. Dez. 2010 (Finanzierung von Vorsorgeeinrichtungen öffentlich-rechtlicher Körperschaften), in Kraft seit 1. Jan. 2012 (AS 2011 3385;
+148 Fassung gemäss Ziff. I des BG vom 17. Dez. 2010 (Finanzierung von Vorsorgeeinrichtungen öffentlich-rechtlicher Körperschaften), in Kraft seit 1. Jan. 2012 (AS 2011 3385;
 BBl 2008 8411).
 
 32
@@ -2269,15 +2272,15 @@ muss ihnen namentlich Einsicht in die Verteilungspläne gewähren.
 setzungen, das Verfahren und den Verteilungsplan bei der zuständigen Aufsichtsbehörde überprüfen und entscheiden zu lassen. Eine Beschwerde gegen den Entscheid der Aufsichtsbehörde hat nur aufschiebende Wirkung, wenn der Präsident der
 zuständigen Abteilung des Bundesverwaltungsgerichts oder der Instruktionsrichter
 dies von Amtes wegen oder auf Begehren des Beschwerdeführers verfügt. Wird
-keine aufschiebende Wirkung erteilt, so wirkt der Entscheid des Bundesverwaltungsgerichts nur zu Gunsten oder zu Lasten des Beschwerdeführers.147
-Art. 53e148
+keine aufschiebende Wirkung erteilt, so wirkt der Entscheid des Bundesverwaltungsgerichts nur zu Gunsten oder zu Lasten des Beschwerdeführers.149
+Art. 53e150
 
 Auflösung von Verträgen
 
 1 Bei
 
 der Auflösung von Verträgen zwischen Versicherungseinrichtungen und
-Vorsorgeeinrichtungen, die dem FZG149 unterstehen, besteht ein Anspruch auf das
+Vorsorgeeinrichtungen, die dem FZG151 unterstehen, besteht ein Anspruch auf das
 Deckungskapital.
 2 Der Anspruch nach Absatz 1 erhöht sich um eine anteilsmässige Beteiligung an
 
@@ -2298,16 +2301,16 @@ Rentenbezüger bei der bisherigen Vorsorgeeinrichtung.
 4bis Ist im Anschlussvertrag vorgesehen, dass die Rentenbezüger bei der Auflösung
 des Anschlussvertrages die bisherige Vorsorgeeinrichtung verlassen, so kann der
 Arbeitgeber diesen Vertrag erst auflösen, wenn eine neue Vorsorgeeinrichtung
-schriftlich bestätigt hat, dass sie diese Personen zu den gleichen Bedingungen übernimmt.150
+schriftlich bestätigt hat, dass sie diese Personen zu den gleichen Bedingungen übernimmt.152
 
-147
+149
 
 Fassung gemäss Ziff. I 14 der V der BVers vom 20. Dez. 2006 über die Anpassung von
 Erlassen an die Bestimmungen des Bundesgerichtsgesetzes und des Verwaltungsgerichtsgesetzes (AS 2006 5599; BBl 2006 7759).
-148 Eingefügt durch Ziff. I des BG vom 3. Okt. 2003 (1. BVG-Revision), in Kraft seit
+150 Eingefügt durch Ziff. I des BG vom 3. Okt. 2003 (1. BVG-Revision), in Kraft seit
 1. April 2004 (AS 2004 1677; BBl 2000 2637).
-149 SR 831.42
-150 Eingefügt durch Ziff. I des BG vom 20. Dez. 2006 (Wechsel der Vorsorgeeinrichtung),
+151 SR 831.42
+152 Eingefügt durch Ziff. I des BG vom 20. Dez. 2006 (Wechsel der Vorsorgeeinrichtung),
 in Kraft seit 1. Mai 2007 (AS 2007 1803; BBl 2005 5941 5953).
 
 33
@@ -2331,7 +2334,7 @@ aber vor der Auflösung des Anschlussvertrags eingetreten ist.
 8 Der Bundesrat regelt die Einzelheiten, insbesondere die Anforderungen an die
 
 Ausweisung der Kosten und die Berechnung des Deckungskapitals.
-Art. 53f151
+Art. 53f153
 
 Gesetzliches Kündigungsrecht
 
@@ -2356,7 +2359,7 @@ treten die wesentlichen Änderungen auf den angekündigten Termin in Kraft.
 
 nach Absatz 1 gelten:
 
-151
+153
 
 34
 
@@ -2390,14 +2393,14 @@ der Wegfall der vollen Rückdeckung.
 
 Änderung der rechtlichen Grundlagen sind.
 
-Zweiter Titel:152 Anlagestiftungen
+Zweiter Titel:154 Anlagestiftungen
 Art. 53g
 
 Zweck und anwendbares Recht
 
 1 Zur gemeinsamen Anlage und Verwaltung von Vorsorgegeldern können Stiftungen
 
-nach den Artikeln 80–89bis153 des Zivilgesetzbuches154 gegründet werden.
+nach den Artikeln 80–89bis155 des Zivilgesetzbuches156 gegründet werden.
 2 Anlagestiftungen sind Einrichtungen, die der beruflichen Vorsorge dienen. Sie
 
 unterstehen diesem Gesetz. Soweit dieses Gesetz und seine Ausführungsbestimmungen keine auf die Anlagestiftung anwendbare Regelung vorsehen, sind auf sie subsidiär die allgemeinen Bestimmungen des Stiftungsrechts anwendbar.
@@ -2434,13 +2437,13 @@ mehrerer Anleger.
 
 Anlagestiftung zugunsten von deren Anlegern abgesondert. Dasselbe gilt sinnge-
 
-152
+154
 
 Eingefügt durch Ziff. I des BG vom 19. März 2010 (Strukturreform), in Kraft seit
 1. Jan. 2012 (AS 2011 3393; BBl 2007 5669).
-153 Mit Inkrafttreten der Änderung vom 19. Dez. 2008 des Zivilgesetzbuches wird Art. 89bis
+155 Mit Inkrafttreten der Änderung vom 19. Dez. 2008 des Zivilgesetzbuches wird Art. 89bis
 zu Art. 89a.
-154 SR 210
+156 SR 210
 
 35
 
@@ -2502,7 +2505,7 @@ e.
 
 die Anlegerrechte.
 
-Dritter Titel:155 Sicherheitsfonds und Auffangeinrichtung
+Dritter Titel:157 Sicherheitsfonds und Auffangeinrichtung
 1. Kapitel: Rechtsträger
 Art. 54
 
@@ -2513,7 +2516,7 @@ Errichtung
 tätisch zu verwaltende Stiftungen.
 2 Der Bundesrat überträgt:
 
-155
+157
 
 36
 
@@ -2536,7 +2539,7 @@ Bundesgesetz
 de, so veranlasst der Bundesrat deren Gründung.
 4 Die Stiftungen gelten als Behörden im Sinne von Artikel 1 Absatz 2 Buchstabe e
 
-des Bundesgesetzes vom 20. Dezember 1968156 über das Verwaltungsverfahren.
+des Bundesgesetzes vom 20. Dezember 1968158 über das Verwaltungsverfahren.
 Art. 55
 
 Stiftungsräte
@@ -2555,7 +2558,7 @@ unabhängige Revisionsstelle als Kontrollorgan ein.
 vertritt.
 
 2. Kapitel: Sicherheitsfonds
-Art. 56157
+Art. 56159
 
 Aufgaben
 
@@ -2566,28 +2569,28 @@ a.
 richtet Zuschüsse an jene Vorsorgeeinrichtungen aus, die eine ungünstige
 Altersstruktur aufweisen;
 
-b.158 stellt die gesetzlichen Leistungen von zahlungsunfähig gewordenen oder im
+b.160 stellt die gesetzlichen Leistungen von zahlungsunfähig gewordenen oder im
 Falle von vergessenen Guthaben liquidierter Vorsorgeeinrichtungen sicher;
 c.
 
 stellt die über die gesetzlichen Leistungen hinausgehenden reglementarischen Leistungen von zahlungsunfähig gewordenen Vorsorgeeinrichtungen
 sicher, soweit diese Leistungen auf Vorsorgeverhältnissen beruhen, auf die
-das FZG159 anwendbar ist;
+das FZG161 anwendbar ist;
 
-d.160 entschädigt die Auffangeinrichtung für die Kosten, die ihr auf Grund ihrer
+d.162 entschädigt die Auffangeinrichtung für die Kosten, die ihr auf Grund ihrer
 Tätigkeit nach den Artikeln 11 Absatz 3bis und 60 Absatz 2 dieses Gesetzes
 sowie 4 Absatz 2 FZG entstehen und die nicht auf den Verursacher überwälzt werden können;
-156
-157
+158
+159
 
 SR 172.021
 Fassung gemäss Ziff. I des BG vom 21. Juni 1996, in Kraft seit 1. Jan. 1997
 (AS 1996 3067; BBl 1996 I 564 580). Siehe auch die UeB dieser Änd. am Ende
 dieses Textes.
-158 Fassung gemäss Ziff. II 1 des BG vom 18. Dez. 1998, in Kraft seit 1. Mai 1999
+160 Fassung gemäss Ziff. II 1 des BG vom 18. Dez. 1998, in Kraft seit 1. Mai 1999
 (AS 1999 1384; BBl 1998 5569).
-159 SR 831.42
-160 Fassung gemäss Ziff. I des BG vom 20. Dez. 2006 (Wechsel der Vorsorgeeinrichtung),
+161 SR 831.42
+162 Fassung gemäss Ziff. I des BG vom 20. Dez. 2006 (Wechsel der Vorsorgeeinrichtung),
 in Kraft seit 1. Mai 2007 (AS 2007 1803; BBl 2005 5941 5953).
 
 37
@@ -2600,36 +2603,36 @@ Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
 schliesst den Vorsorgeeinrichtungen im Falle einer Teil- oder Gesamtliquidation, die innerhalb von fünf Jahren seit Inkrafttreten des FZG erfolgt, eine
 durch die Anwendung dieses Gesetzes entstandene Deckungslücke;
 
-f.161 fungiert als Zentralstelle 2. Säule für die Koordination, die Übermittlung und
+f.163 fungiert als Zentralstelle 2. Säule für die Koordination, die Übermittlung und
 die Aufbewahrung der Angaben nach den Artikeln 24a–24f des FZG;
-g.162 ist für die Anwendung von Artikel 89a Verbindungsstelle zu den Mitgliedstaaten der Europäischen Gemeinschaft163 oder der Europäischen Freihandelsassoziation. Der Bundesrat erlässt die Ausführungsbestimmungen;
-h.164 entschädigt die Ausgleichskasse der AHV für die Kosten, die ihr auf Grund
+g.164 ist für die Anwendung von Artikel 89a Verbindungsstelle zu den Mitgliedstaaten der Europäischen Gemeinschaft165 oder der Europäischen Freihandelsassoziation. Der Bundesrat erlässt die Ausführungsbestimmungen;
+h.166 entschädigt die Ausgleichskasse der AHV für die Kosten, die ihr auf Grund
 ihrer Tätigkeit nach Artikel 11 entstehen und nicht auf den Verursacher
 überwälzt werden können.
 2 Die Sicherstellung nach Absatz 1 Buchstabe c umfasst höchstens die Leistungen,
 
 die sich aufgrund eines massgebenden Lohnes nach dem Bundesgesetz vom
-20. Dezember 1946165 über die Alters- und Hinterlassenenversicherung in der anderthalbfachen Höhe des oberen Grenzbetrages nach Artikel 8 Absatz 1 dieses Gesetzes ergeben.
+20. Dezember 1946167 über die Alters- und Hinterlassenenversicherung in der anderthalbfachen Höhe des oberen Grenzbetrages nach Artikel 8 Absatz 1 dieses Gesetzes ergeben.
 3 Sind einer Vorsorgeeinrichtung mehrere wirtschaftlich oder finanziell nicht eng
 
 miteinander verbundene Arbeitgeber oder mehrere Verbände angeschlossen, so ist
 das zahlungsunfähige Vorsorgewerk jedes einzelnen Arbeitgebers oder Verbandes
 den zahlungsunfähigen Vorsorgeeinrichtungen grundsätzlich gleichgestellt. Die
 Zahlungsunfähigkeit der Vorsorgewerke ist getrennt zu beurteilen. Der Bundesrat
-regelt die Einzelheiten.166
+regelt die Einzelheiten.168
 4 Der Bundesrat regelt die Leistungsvoraussetzungen.
 5 Der Sicherheitsfonds gewährt keine Sicherstellung der Leistungen, soweit seine
 
 Leistungen missbräuchlich in Anspruch genommen werden.
 6 Der Sicherheitsfonds führt für jede Aufgabe getrennt Rechnung.
 
-161
-162
-
 163
 164
+
 165
 166
+167
+168
 
 38
 
@@ -2651,25 +2654,25 @@ BBl 2008 8411).
 
 Bundesgesetz
 
-Art. 56a167
+Art. 56a169
 
 Rückgriff und Rückforderung
 
 1 Gegenüber
 
 Personen, die für die Zahlungsunfähigkeit der Vorsorgeeinrichtung
-oder des Vorsorgewerks ein Verschulden trifft, kann der Sicherheitsfonds im Zeitpunkt der Sicherstellung im Umfang der sichergestellten Leistungen in die Ansprüche der Vorsorgeeinrichtung eintreten.168
+oder des Vorsorgewerks ein Verschulden trifft, kann der Sicherheitsfonds im Zeitpunkt der Sicherstellung im Umfang der sichergestellten Leistungen in die Ansprüche der Vorsorgeeinrichtung eintreten.170
 
 2 Unrechtmässig bezogene Leistungen sind dem Sicherheitsfonds zurückzuerstatten.
 3 Der Rückforderungsanspruch nach Absatz 2 verjährt ein Jahr, nachdem der Sicher-
 
 heitsfonds vom unrechtmässigen Bezug der Leistung Kenntnis erhalten hat, spätestens aber fünf Jahre nach der Auszahlung der Leistung. Wird der Rückforderungsanspruch aus einer strafbaren Handlung hergeleitet, für welche das Strafrecht
 eine längere Verjährungsfrist festsetzt, so ist diese Frist massgebend.
-Art. 57169
+Art. 57171
 
 Anschluss an den Sicherheitsfonds
 
-Die dem FZG170 unterstellten Vorsorgeeinrichtungen sind dem Sicherheitsfonds
+Die dem FZG172 unterstellten Vorsorgeeinrichtungen sind dem Sicherheitsfonds
 angeschlossen.
 Art. 58
 
@@ -2704,15 +2707,15 @@ b.
 
 während mindestens sechs Monaten der obligatorischen Versicherung unterstellt waren und sich unmittelbar danach freiwillig versichern.
 
-167
+169
 
 Eingefügt durch Ziff. I des BG vom 21. Juni 1996, in Kraft seit 1. Jan. 1997
 (AS 1996 3067; BBl 1996 I 564 580).
-168 Fassung gemäss Ziff. I des BG vom 17. Dez. 2010 (Finanzierung von Vorsorgeeinrichtungen öffentlich-rechtlicher Körperschaften), in Kraft seit 1. Jan. 2012 (AS 2011 3385;
+170 Fassung gemäss Ziff. I des BG vom 17. Dez. 2010 (Finanzierung von Vorsorgeeinrichtungen öffentlich-rechtlicher Körperschaften), in Kraft seit 1. Jan. 2012 (AS 2011 3385;
 BBl 2008 8411).
-169 Fassung gemäss Ziff. I des BG vom 21. Juni 1996, in Kraft seit 1. Jan. 1997
+171 Fassung gemäss Ziff. I des BG vom 21. Juni 1996, in Kraft seit 1. Jan. 1997
 (AS 1996 3067; BBl 1996 I 564 580).
-170 SR 831.42
+172 SR 831.42
 
 39
 
@@ -2720,7 +2723,7 @@ BBl 2008 8411).
 
 Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
 
-Art. 59171
+Art. 59173
 
 Finanzierung
 
@@ -2728,12 +2731,12 @@ Finanzierung
 
 finanziert.
 2 Der Bundesrat regelt die Einzelheiten.
-3 Er regelt die Finanzierung der Aufgaben, welche vom Sicherheitsfonds nach Artikel 56 Absatz 1 Buchstabe f übernommen werden.172
+3 Er regelt die Finanzierung der Aufgaben, welche vom Sicherheitsfonds nach Artikel 56 Absatz 1 Buchstabe f übernommen werden.174
 4 Zur Überbrückung von Liquiditätsengpässen kann der Bund dem Sicherheitsfonds
 
 zur Finanzierung von Insolvenzleistungen gemäss Artikel 56 Absatz 1 Buchstaben b,
 c und d Darlehen zu marktkonformen Bedingungen gewähren. Die Gewährung
-dieser Darlehen kann an Bedingungen geknüpft werden.173
+dieser Darlehen kann an Bedingungen geknüpft werden.175
 
 3. Kapitel: Auffangeinrichtung
 Art. 60
@@ -2757,19 +2760,19 @@ d.
 
 die Leistungen nach Artikel 12 auszurichten;
 
-e.174 die Arbeitslosenversicherung anzuschliessen und für die von dieser Versicherung gemeldeten Bezüger von Taggeldern die obligatorische Versicherung durchzuführen.
+e.176 die Arbeitslosenversicherung anzuschliessen und für die von dieser Versicherung gemeldeten Bezüger von Taggeldern die obligatorische Versicherung durchzuführen.
 2bis Zur Erfüllung ihrer Aufgaben nach Absatz 2 Buchstaben a und b und Artikel 12
-Absatz 2 kann die Auffangeinrichtung Verfügungen erlassen. Diese sind vollstreckbaren Urteilen im Sinne von Artikel 80 des Bundesgesetzes vom 11. April 1889175
-über Schuldbetreibung und Konkurs gleichgestellt.176
+Absatz 2 kann die Auffangeinrichtung Verfügungen erlassen. Diese sind vollstreckbaren Urteilen im Sinne von Artikel 80 des Bundesgesetzes vom 11. April 1889177
+über Schuldbetreibung und Konkurs gleichgestellt.178
 3 Der Auffangeinrichtung dürfen keine wettbewerbsverzerrenden Vergünstigungen
 
 gewährt werden.
-171
-172
 173
 174
 175
 176
+177
+178
 
 40
 
@@ -2792,27 +2795,27 @@ Bundesgesetz
 4 Die Auffangeinrichtung schafft regionale Zweigstellen.
 5 Die Auffangeinrichtung führt Freizügigkeitskonten gemäss Artikel 4 Absatz 2 des
 
-FZG177. Sie führt darüber eine besondere Rechnung.178
+FZG179. Sie führt darüber eine besondere Rechnung.180
 6 Die Auffangeinrichtung ist nicht verpflichtet, laufende Rentenverpflichtungen zu
 
-übernehmen.179
+übernehmen.181
 
-Vierter Titel: Aufsicht und Oberaufsicht180
-1. Kapitel: Aufsicht181
-Art. 61182
+Vierter Titel: Aufsicht und Oberaufsicht182
+1. Kapitel: Aufsicht183
+Art. 61184
 
 Aufsichtsbehörde
 
 1 Die Kantone bezeichnen die zuständige Behörde für die Aufsicht über die Vorsor-
 
 geeinrichtungen sowie die Einrichtungen, die nach ihrem Zweck der beruflichen
-Vorsorge dienen, mit Sitz im Kantonsgebiet.183
+Vorsorge dienen, mit Sitz im Kantonsgebiet.185
 2 Die Kantone können gemeinsame Aufsichtsregionen bilden und dafür eine Auf-
 
 sichtsbehörde bezeichnen.
 3 Die Aufsichtsbehörde ist eine öffentlich-rechtliche Anstalt mit eigener Rechtsper-
 
-sönlichkeit. Sie unterliegt in ihrer Tätigkeit keinen Weisungen.184
+sönlichkeit. Sie unterliegt in ihrer Tätigkeit keinen Weisungen.186
 Art. 62
 
 Aufgaben
@@ -2820,19 +2823,19 @@ Aufgaben
 1 Die Aufsichtsbehörde wacht darüber, dass die Vorsorgeeinrichtungen, die Revi-
 
 sionsstellen für berufliche Vorsorge, die Experten für berufliche Vorsorge sowie die
-Einrichtungen, die nach ihrem Zweck der beruflichen Vorsorge dienen, die gesetzlichen Vorschriften einhalten und dass das Vorsorgevermögen zweckgemäss verwendet wird, indem sie insbesondere:185
+Einrichtungen, die nach ihrem Zweck der beruflichen Vorsorge dienen, die gesetzlichen Vorschriften einhalten und dass das Vorsorgevermögen zweckgemäss verwendet wird, indem sie insbesondere:187
 
-177
-178
 179
 180
 181
 182
 183
-
 184
-
 185
+
+186
+
+187
 
 SR 831.42
 Eingefügt durch Anhang Ziff. 3 des Freizügigkeitsgesetzes vom 17. Dez. 1993, in Kraft
@@ -2857,10 +2860,10 @@ Fassung gemäss Ziff. I des BG vom 19. März 2010 (Strukturreform), in Kraft sei
 
 Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
 
-a.186 die Übereinstimmung der statutarischen und reglementarischen Bestimmungen der Vorsorgeeinrichtungen und der Einrichtungen, die nach ihrem
+a.188 die Übereinstimmung der statutarischen und reglementarischen Bestimmungen der Vorsorgeeinrichtungen und der Einrichtungen, die nach ihrem
 Zweck der beruflichen Vorsorge dienen, mit den gesetzlichen Vorschriften
 prüft;
-b.187 von der Vorsorgeeinrichtung sowie von der Einrichtung, die nach ihrem
+b.189 von der Vorsorgeeinrichtung sowie von der Einrichtung, die nach ihrem
 Zweck der beruflichen Vorsorge dient, jährlich Berichterstattung fordern,
 namentlich über ihre Geschäftstätigkeit;
 c.
@@ -2872,16 +2875,16 @@ d.
 
 die Massnahmen zur Behebung von Mängeln trifft;
 
-e.188 Streitigkeiten betreffend das Recht der versicherten Person auf Information
+e.190 Streitigkeiten betreffend das Recht der versicherten Person auf Information
 gemäss den Artikeln 65a und 86b Absatz 2 beurteilen; dieses Verfahren ist
 für die Versicherten in der Regel kostenlos.
 2 Sie übernimmt bei Stiftungen auch die Aufgaben nach den Artikeln 85 und 86–86b
 
-des Zivilgesetzbuches189.190
+des Zivilgesetzbuches191.192
 3 Der Bundesrat kann Bestimmungen über die aufsichtsrechtliche Genehmigung von
 
-Fusionen und Umwandlungen sowie über die Ausübung der Aufsicht bei Liquidationen und Teilliquidationen von Vorsorgeeinrichtungen erlassen.191
-Art. 62a192
+Fusionen und Umwandlungen sowie über die Ausübung der Aufsicht bei Liquidationen und Teilliquidationen von Vorsorgeeinrichtungen erlassen.193
+Art. 62a194
 
 Aufsichtsmittel
 
@@ -2890,13 +2893,13 @@ Aufsichtsmittel
 der Experten für berufliche Vorsorge und der Revisionsstellen.
 2 Die Aufsichtsbehörde kann bei Bedarf:
 
-186
-187
 188
 189
 190
 191
 192
+193
+194
 
 42
 
@@ -2964,11 +2967,11 @@ Ordnungswidrigkeiten nach Artikel 79 ahnden.
 richtung oder Einrichtung, die nach ihrem Zweck der beruflichen Vorsorge dient,
 welche die Massnahme verursacht hat. Die Kosten für die Abberufung nach Absatz 2 Buchstabe h gehen zulasten der entsprechenden Revisionsstelle oder des
 Experten für berufliche Vorsorge.
-Art. 63193
-Art. 63a194
+Art. 63195
+Art. 63a196
 
-2. Kapitel: Oberaufsicht195
-Art. 64196
+2. Kapitel: Oberaufsicht197
+Art. 64198
 
 Oberaufsichtskommission
 
@@ -2981,16 +2984,16 @@ einem Vertreter zu berücksichtigen. Die Amtsdauer beträgt vier Jahre.
 des Bundesrats noch Weisungen des Departements des Innern. Sie kann in ihrem
 Reglement Kompetenzen an ihr Sekretariat delegieren.
 
-193
+195
 
 Aufgehoben durch Ziff. I des BG vom 19. März 2010 (Strukturreform), mit Wirkung seit
 1. Jan. 2012 (AS 2011 3393; BBl 2007 5669).
-194 Eingefügt durch Ziff. I des BG vom 3. Okt. 2003 (1. BVG-Revision) (AS 2004 1677;
+196 Eingefügt durch Ziff. I des BG vom 3. Okt. 2003 (1. BVG-Revision) (AS 2004 1677;
 BBl 2000 2637). Aufgehoben durch Ziff. I des BG vom 19. März 2010 (Strukturreform),
 mit Wirkung seit 1. Jan. 2012 (AS 2011 3393; BBl 2007 5669).
-195 Eingefügt durch Ziff. I des BG vom 19. März 2010 (Strukturreform), in Kraft seit
+197 Eingefügt durch Ziff. I des BG vom 19. März 2010 (Strukturreform), in Kraft seit
 1. Jan. 2012 (AS 2011 3393; BBl 2007 5669).
-196 Fassung gemäss Ziff. I des BG vom 19. März 2010 (Strukturreform), in Kraft seit
+198 Fassung gemäss Ziff. I des BG vom 19. März 2010 (Strukturreform), in Kraft seit
 1. Jan. 2012, mit Ausnahme von Abs. 1 in Kraft seit 1. Aug. 2011 (AS 2011 3393;
 BBl 2007 5669).
 
@@ -3005,9 +3008,9 @@ Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
 gehaftet, wenn wesentliche Amtspflichten verletzt worden sind und Schäden nicht
 auf Pflichtverletzungen einer beaufsichtigten Behörde oder Einrichtung gemäss
 Artikel 64a zurückzuführen sind.
-4 Im Übrigen gilt das Verantwortlichkeitsgesetz vom 14. März 1958197.
+4 Im Übrigen gilt das Verantwortlichkeitsgesetz vom 14. März 1958199.
 
-Art. 64a198
+Art. 64a200
 
 Aufgaben
 
@@ -3054,7 +3057,7 @@ Anlagestiftungen.
 3 Sie unterbreitet dem Bundesrat jährlich einen Tätigkeitsbericht und verkehrt mit
 
 dem Bundesrat über das Eidgenössische Departement des Innern.
-Art. 64b199
+Art. 64b201
 
 Sekretariat
 
@@ -3065,13 +3068,13 @@ Bundesamt für Sozialversicherungen zugewiesen ist.
 
 reglement der Oberaufsichtskommission in seine Zuständigkeit fallen.
 
-197
-198
+199
+200
 
 SR 170.32
 Eingefügt durch Ziff. I des BG vom 19. März 2010 (Strukturreform), in Kraft seit
 1. Jan. 2012 (AS 2011 3393; BBl 2007 5669).
-199 Eingefügt durch Ziff. I des BG vom 19. März 2010 (Strukturreform), in Kraft seit
+201 Eingefügt durch Ziff. I des BG vom 19. März 2010 (Strukturreform), in Kraft seit
 1. Jan. 2012 (AS 2011 3393; BBl 2007 5669).
 
 44
@@ -3080,7 +3083,7 @@ Eingefügt durch Ziff. I des BG vom 19. März 2010 (Strukturreform), in Kraft se
 
 Bundesgesetz
 
-Art. 64c200
+Art. 64c202
 
 Kosten
 
@@ -3109,7 +3112,7 @@ beim Sicherheitsfonds, bei der Auffangeinrichtung und bei den Anlagestiftungen n
 nungsverfahren im Einzelnen sowie den Gebührentarif fest.
 
 Vierter Teil: Finanzierung der Vorsorgeeinrichtungen
-Erster Titel: Allgemeine Bestimmungen201
+Erster Titel: Allgemeine Bestimmungen203
 Art. 65
 
 Grundsatz
@@ -3121,19 +3124,19 @@ Grundsatz
 
 Rahmen dieses Gesetzes bei Fälligkeit erbracht werden können. Dabei dürfen sie nur
 den vorhandenen Bestand an Versicherten sowie Rentnerinnen und Rentnern berücksichtigen (Grundsatz der Bilanzierung in geschlossener Kasse). Vorbehalten
-bleiben die Artikel 72a–72g.202
+bleiben die Artikel 72a–72g.204
 2bis Sämtliche Verpflichtungen einer Vorsorgeeinrichtung müssen durch Vorsorgevermögen gedeckt sein (Grundsatz der Vollkapitalisierung). Vorbehalten bleiben
-Artikel 65c sowie die Artikel 72a–72g.203
+Artikel 65c sowie die Artikel 72a–72g.205
 
-200
+202
 
 Eingefügt durch Ziff. I des BG vom 19. März 2010 (Strukturreform), in Kraft seit
 1. Jan. 2012 (AS 2011 3393; BBl 2007 5669).
-201 Eingefügt durch Ziff. I des BG vom 17. Dez. 2010 (Finanzierung von Vorsorgeeinrichtungen öffentlich-rechtlicher Körperschaften), in Kraft seit 1. Jan. 2012 (AS 2011 3385;
-BBl 2008 8411).
-202 Fassung gemäss Ziff. I des BG vom 17. Dez. 2010 (Finanzierung von Vorsorgeeinrichtungen öffentlich-rechtlicher Körperschaften), in Kraft seit 1. Jan. 2012 (AS 2011 3385;
-BBl 2008 8411).
 203 Eingefügt durch Ziff. I des BG vom 17. Dez. 2010 (Finanzierung von Vorsorgeeinrichtungen öffentlich-rechtlicher Körperschaften), in Kraft seit 1. Jan. 2012 (AS 2011 3385;
+BBl 2008 8411).
+204 Fassung gemäss Ziff. I des BG vom 17. Dez. 2010 (Finanzierung von Vorsorgeeinrichtungen öffentlich-rechtlicher Körperschaften), in Kraft seit 1. Jan. 2012 (AS 2011 3385;
+BBl 2008 8411).
+205 Eingefügt durch Ziff. I des BG vom 17. Dez. 2010 (Finanzierung von Vorsorgeeinrichtungen öffentlich-rechtlicher Körperschaften), in Kraft seit 1. Jan. 2012 (AS 2011 3385;
 BBl 2008 8411).
 
 45
@@ -3145,11 +3148,11 @@ Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
 3 Sie weisen ihre Verwaltungskosten in der Betriebsrechnung aus. Der Bundesrat
 
 erlässt Bestimmungen über die Verwaltungskosten und die Art und Weise, wie sie
-ausgewiesen werden müssen.204
-4 Der Bundesrat legt ein Anfangsvermögen und Garantieleistungen fest für Neugründungen von Sammel- und Gemeinschaftsstiftungen, welche dem Freizügigkeitsgesetz vom 17. Dezember 1993205 unterstellt sind, unabhängig von ihrer Rechtsoder Verwaltungsform. Nicht unter diese Bestimmung fallen Verbandseinrichtungen
-sowie Vorsorgeeinrichtungen mit mehreren wirtschaftlich oder finanziell eng miteinander verbundenen Arbeitgebern.206
+ausgewiesen werden müssen.206
+4 Der Bundesrat legt ein Anfangsvermögen und Garantieleistungen fest für Neugründungen von Sammel- und Gemeinschaftsstiftungen, welche dem Freizügigkeitsgesetz vom 17. Dezember 1993207 unterstellt sind, unabhängig von ihrer Rechtsoder Verwaltungsform. Nicht unter diese Bestimmung fallen Verbandseinrichtungen
+sowie Vorsorgeeinrichtungen mit mehreren wirtschaftlich oder finanziell eng miteinander verbundenen Arbeitgebern.208
 
-Art. 65a207
+Art. 65a209
 
 Transparenz
 
@@ -3194,14 +3197,14 @@ Vorsorgewerke ausgewiesen werden müssen.
 gewährleistet werden muss. Er erlässt dafür Rechnungslegungsvorschriften und legt
 die Anforderungen an die Kosten- und Ertragstransparenz fest.
 
-204
+206
 
 Fassung gemäss Ziff. I des BG vom 3. Okt. 2003 (1. BVG-Revision), in Kraft seit
 1. April 2004 (AS 2004 1677; BBl 2000 2637).
-205 SR 831.42
-206 Eingefügt durch Ziff. I des BG vom 19. März 2010 (Strukturreform), in Kraft seit
+207 SR 831.42
+208 Eingefügt durch Ziff. I des BG vom 19. März 2010 (Strukturreform), in Kraft seit
 1. Jan. 2012 (AS 2011 3393; BBl 2007 5669).
-207 Eingefügt durch Ziff. I des BG vom 3. Okt. 2003 (1. BVG-Revision), in Kraft seit
+209 Eingefügt durch Ziff. I des BG vom 3. Okt. 2003 (1. BVG-Revision), in Kraft seit
 1. April 2004 (AS 2004 1677; BBl 2000 2637).
 
 46
@@ -3210,7 +3213,7 @@ Fassung gemäss Ziff. I des BG vom 3. Okt. 2003 (1. BVG-Revision), in Kraft seit
 
 Bundesgesetz
 
-Art. 65b208
+Art. 65b210
 
 Ausführungsbestimmungen des Bundesrates
 
@@ -3227,7 +3230,7 @@ c.
 
 der Schwankungsreserven.
 
-Art. 65c209
+Art. 65c211
 
 Zeitlich begrenzte Unterdeckung
 
@@ -3247,7 +3250,7 @@ die Vorsorgeeinrichtung Massnahmen ergreift, um die Unterdeckung in einer angeme
 
 beitgeber, die Versicherten sowie die Rentnerinnen und Rentner über das Ausmass
 und die Ursachen der Unterdeckung sowie über ergriffene Massnahmen informieren.
-Art. 65d210
+Art. 65d212
 
 Massnahmen bei Unterdeckung
 
@@ -3269,13 +3272,13 @@ a.
 von Arbeitgeber und Arbeitnehmern Beiträge zur Behebung einer Unterdeckung erheben. Der Beitrag des Arbeitgebers muss mindestens gleich
 hoch sein wie die Summe der Beiträge der Arbeitnehmer;
 
-208
+210
 
 Eingefügt durch Ziff. I des BG vom 3. Okt. 2003 (1. BVG-Revision), in Kraft seit
 1. Jan. 2005 (AS 2004 1677; BBl 2000 2637).
-209 Eingefügt durch Ziff. I des BG vom 18. Juni 2004, in Kraft seit 1. Jan. 2005
+211 Eingefügt durch Ziff. I des BG vom 18. Juni 2004, in Kraft seit 1. Jan. 2005
 (AS 2004 4635; BBl 2003 6399).
-210 Eingefügt durch Ziff. I des BG vom 18. Juni 2004, in Kraft seit 1. Jan. 2005
+212 Eingefügt durch Ziff. I des BG vom 18. Juni 2004, in Kraft seit 1. Jan. 2005
 (AS 2004 4635; BBl 2003 6399).
 
 47
@@ -3298,7 +3301,7 @@ Renten bei Entstehung des Rentenanspruchs bleibt jedenfalls gewährleistet.
 Vorsorgeeinrichtung den Mindestzinssatz nach Artikel 15 Absatz 2 während der
 Dauer der Unterdeckung, höchstens jedoch während fünf Jahren unterschreiten. Die
 Unterschreitung darf höchstens 0,5 Prozent betragen.
-Art. 65e211
+Art. 65e213
 
 Arbeitgeberbeitragsreserve mit Verwendungsverzicht
 bei Unterdeckung
@@ -3335,7 +3338,7 @@ Aufteilung der Beiträge
 
 Arbeitnehmer in den reglementarischen Bestimmungen fest. Der Beitrag des Arbeitgebers muss mindestens gleich hoch sein wie die gesamten Beiträge aller seiner
 Arbeitnehmer. Ein höherer Anteil des Arbeitgebers kann nur mit dessen Einverständnis festgelegt werden.
-211
+213
 
 48
 
@@ -3358,7 +3361,7 @@ einrichtung festgelegten Beitragsanteil des Arbeitnehmers vom Lohn ab.
 4 Er überweist die Arbeitnehmer- und Arbeitgeberbeiträge bis spätestens zum Ende
 
 des ersten Monats nach dem Kalender- oder Versicherungsjahr, für das die Beiträge
-geschuldet sind, an die Vorsorgeeinrichtung.212
+geschuldet sind, an die Vorsorgeeinrichtung.214
 Art. 67
 
 Deckung der Risiken
@@ -3379,33 +3382,33 @@ und Versicherungseinrichtungen
 registrierten Vorsorgeeinrichtung übernehmen wollen, haben in ihre Angebote
 Tarife einzubeziehen, die lediglich die gesetzlich vorgeschriebenen Risiken für
 Todesfall und Invalidität abdecken. Der Bundesrat regelt die Einzelheiten.
-2 …213
+2 …215
 3 Die
 
 Versicherungseinrichtungen haben den Vorsorgeeinrichtungen die nötigen
-Angaben zu liefern, damit diese die in Artikel 65a geforderte Transparenz gewährleisten können.214
+Angaben zu liefern, damit diese die in Artikel 65a geforderte Transparenz gewährleisten können.216
 
 4 Zu diesen Angaben gehören insbesondere auch:
 
 a.
 
 eine jährliche, nachvollziehbare Abrechnung über die Überschussbeteiligung; aus der Abrechnung muss insbesondere ersichtlich sein, auf welchen
-Grundlagen die Überschussbeteiligung berechnet und nach welchen
-Grundsätzen sie verteilt wurde;
+Grundlagen die Überschussbeteiligung berechnet und nach welchen Grundsätzen sie verteilt wurde;
 
 b.
 
-eine Aufstellung über die Verwaltungskosten; der Bundesrat erlässt Bestimmungen über die Art und Weise, wie die Verwaltungskosten ausgewiesen werden müssen.215
+eine Aufstellung über die Verwaltungskosten; der Bundesrat erlässt Bestimmungen über die Art und Weise, wie die Verwaltungskosten ausgewiesen
+werden müssen.217
 
-212
+214
 
 Eingefügt durch Ziff. I des BG vom 3. Okt. 2003 (1. BVG-Revision), in Kraft seit
 1. Jan. 2005 (AS 2004 1677; BBl 2000 2637).
-213 Aufgehoben durch Anhang Ziff. II 3 des Versicherungsaufsichtsgesetzes vom
+215 Aufgehoben durch Anhang Ziff. II 3 des Versicherungsaufsichtsgesetzes vom
 17. Dez. 2004, mit Wirkung seit 1. Jan. 2006 (AS 2005 5269; BBl 2003 3789).
-214 Eingefügt durch Ziff. I des BG vom 3. Okt. 2003 (1. BVG-Revision), in Kraft seit
+216 Eingefügt durch Ziff. I des BG vom 3. Okt. 2003 (1. BVG-Revision), in Kraft seit
 1. April 2004 (AS 2004 1677; BBl 2000 2637).
-215 Eingefügt durch Ziff. I des BG vom 3. Okt. 2003 (1. BVG-Revision), in Kraft seit
+217 Eingefügt durch Ziff. I des BG vom 3. Okt. 2003 (1. BVG-Revision), in Kraft seit
 1. April 2004 (AS 2004 1677; BBl 2000 2637).
 
 49
@@ -3414,7 +3417,7 @@ Eingefügt durch Ziff. I des BG vom 3. Okt. 2003 (1. BVG-Revision), in Kraft sei
 
 Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
 
-Art. 68a216
+Art. 68a218
 
 Überschussbeteiligungen aus Versicherungsverträgen
 
@@ -3434,8 +3437,8 @@ bei Vorsorgeeinrichtungen, die nicht in Form einer Sammelstiftung geführt
 werden: wenn das paritätische Organ ausdrücklich einen anders lautenden
 Beschluss fasst und ihn der Versicherungseinrichtung mitteilt.
 
-Art. 69217
-Art. 70218
+Art. 69219
+Art. 70220
 Art. 71
 
 Vermögensverwaltung
@@ -3447,7 +3450,7 @@ Deckung des voraussehbaren Bedarfes an flüssigen Mitteln gewährleistet sind.
 2 Die Verpfändung oder Belastung von Ansprüchen einer Vorsorgeeinrichtung aus
 
 Kollektivlebensversicherungsvertrag oder aus Rückversicherungsvertrag ist nicht
-zulässig.219
+zulässig.221
 Art. 72
 
 Finanzierung der Auffangeinrichtung
@@ -3460,14 +3463,14 @@ Kasse zu finanzieren, soweit sie die Deckung der Risiken selbst übernimmt.
 Sicherheitsfonds nach Artikel 56 Absatz 1 Buchstabe b getragen.
 3 Die der Auffangeinrichtung für ihre Tätigkeit nach Artikel 60 Absatz 2 dieses
 
-Gesetzes sowie nach Artikel 4 Absatz 2 des FZG220 entstandenen Kosten, die nicht
-
-216
-217
+Gesetzes sowie nach Artikel 4 Absatz 2 des FZG222 entstandenen Kosten, die nicht
 
 218
 219
+
 220
+221
+222
 
 50
 
@@ -3485,9 +3488,9 @@ SR 831.42
 
 Bundesgesetz
 
-auf den Verursacher überwälzt werden können, werden vom Sicherheitsfonds getragen.221
+auf den Verursacher überwälzt werden können, werden vom Sicherheitsfonds getragen.223
 
-Zweiter Titel:222
+Zweiter Titel:224
 Finanzierung von Vorsorgeeinrichtungen öffentlich-rechtlicher
 Körperschaften im System der Teilkapitalisierung
 Art. 72a
@@ -3505,10 +3508,10 @@ a.
 
 die Verpflichtungen gegenüber den Rentnerinnen und Rentnern vollumfänglich gedeckt sind;
 
-b.223 die Ausgangsdeckungsgrade sowohl für sämtliche Verpflichtungen der Vorsorgeeinrichtung wie auch für deren Verpflichtungen gegenüber den aktiven
+b.225 die Ausgangsdeckungsgrade sowohl für sämtliche Verpflichtungen der Vorsorgeeinrichtung wie auch für deren Verpflichtungen gegenüber den aktiven
 Versicherten bis zum Übergang zum System der Vollkapitalisierung nicht
 unterschritten werden;
-c.224 ein Deckungsgrad aller Verpflichtungen gegenüber Rentnerinnen und Rentnern sowie aktiven Versicherten von mindestens 80 Prozent besteht;
+c.226 ein Deckungsgrad aller Verpflichtungen gegenüber Rentnerinnen und Rentnern sowie aktiven Versicherten von mindestens 80 Prozent besteht;
 d.
 
 künftige Leistungserhöhungen entsprechend dem Kapitaldeckungsverfahren
@@ -3527,15 +3530,15 @@ derung im Versichertenbestand eine Umlageschwankungsreserve vorsehen.
 bestimmen, dass bei einer Teilliquidation kein anteilsmässiger Anspruch auf die
 Umlageschwankungsreserve besteht.
 
-221
+223
 
 Eingefügt durch Anhang Ziff. 3 des Freizügigkeitsgesetzes vom 17. Dez. 1993
 (AS 1994 2386; BBl 1992 III 533). Fassung gemäss Ziff. I des BG vom 21. Juni 1996, in
 Kraft seit 1. Jan. 1997 (AS 1996 3067; BBl 1996 I 564 580).
-222 Eingefügt durch Ziff. I des BG vom 17. Dez. 2010 (Finanzierung von Vorsorgeeinrichtungen öffentlich-rechtlicher Körperschaften), in Kraft seit 1. Jan. 2012 (AS 2011 3385;
+224 Eingefügt durch Ziff. I des BG vom 17. Dez. 2010 (Finanzierung von Vorsorgeeinrichtungen öffentlich-rechtlicher Körperschaften), in Kraft seit 1. Jan. 2012 (AS 2011 3385;
 BBl 2008 8411).
-223 Siehe auch die UeB Änd. 17.12.2010 am Schluss des Textes.
-224 Siehe auch die UeB Änd. 17.12.2010 am Schluss des Textes.
+225 Siehe auch die UeB Änd. 17.12.2010 am Schluss des Textes.
+226 Siehe auch die UeB Änd. 17.12.2010 am Schluss des Textes.
 
 51
 
@@ -3624,7 +3627,7 @@ Fünfter Teil: Rechtspflege und Strafbestimmungen
 Erster Titel: Rechtspflege
 Art. 73
 
-Streitigkeiten und Verantwortlichkeitsansprüche225
+Streitigkeiten und Verantwortlichkeitsansprüche227
 
 1 Jeder Kanton bezeichnet ein Gericht, das als letzte kantonale Instanz über Streitig-
 
@@ -3632,7 +3635,7 @@ keiten zwischen Vorsorgeeinrichtungen, Arbeitgebern und Anspruchsberechtigten
 entscheidet. Dieses Gericht entscheidet auch über:
 a.
 
-Streitigkeiten mit Einrichtungen, welche der Erhaltung der Vorsorge im Sinne der Artikel 4 Absatz 1 und 26 Absatz 1 FZG226 dienen;
+Streitigkeiten mit Einrichtungen, welche der Erhaltung der Vorsorge im Sinne der Artikel 4 Absatz 1 und 26 Absatz 1 FZG228 dienen;
 
 b.
 
@@ -3644,7 +3647,7 @@ Verantwortlichkeitsansprüche nach Artikel 52;
 
 d.
 
-den Rückgriff nach Artikel 56a Absatz 1.227
+den Rückgriff nach Artikel 56a Absatz 1.229
 
 2 Die Kantone sehen ein einfaches, rasches und in der Regel kostenloses Verfahren
 
@@ -3652,9 +3655,9 @@ vor; der Richter stellt den Sachverhalt von Amtes wegen fest.
 3 Gerichtsstand ist der schweizerische Sitz oder Wohnsitz des Beklagten oder der
 
 Ort des Betriebes, bei dem der Versicherte angestellt wurde.
-4 …228
+4 …230
 
-Art. 74229
+Art. 74231
 
 Besonderheiten der Rechtspflege
 
@@ -3665,11 +3668,11 @@ verwaltungsgericht angefochten werden.
 
 Buchstabe e ist für die Versicherten kostenlos, es sei denn, sie handelten mutwillig
 oder leichtsinnig.
-225
-226
 227
 228
 229
+230
+231
 
 Fassung gemäss Ziff. I des BG vom 3. Okt. 2003 (1. BVG-Revision), in Kraft seit
 1. Jan. 2005 (AS 2004 1677; BBl 2000 2637).
@@ -3690,13 +3693,13 @@ Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
 3 Eine Beschwerde gegen eine Verfügung der Aufsichtsbehörde hat nur aufschie-
 
 bende Wirkung, wenn das Bundesverwaltungsgericht sie auf Begehren einer Partei
-verfügt.230
+verfügt.232
 4 Die Oberaufsichtskommission ist berechtigt, gegen Entscheide des Bundesverwal-
 
 tungsgerichts im Bereich der beruflichen Vorsorge beim Bundesgericht Beschwerde
-zu erheben.231
+zu erheben.233
 
-Zweiter Titel: Strafbestimmungen232
+Zweiter Titel: Strafbestimmungen234
 Art. 75
 
 Übertretungen
@@ -3707,7 +3710,7 @@ wer sich einer von der zuständigen Behörde angeordneten Kontrolle widersetzt o
 diese auf eine andere Weise verunmöglicht,
 wer die erforderlichen Formulare nicht oder nicht wahrheitsgetreu ausfüllt,
 wird mit Haft oder mit Busse bis zu 10 000 Franken bestraft, sofern nicht ein mit
-schwererer Strafe bedrohtes Vergehen des Strafgesetzbuches233 vorliegt.234
+schwererer Strafe bedrohtes Vergehen des Strafgesetzbuches235 vorliegt.236
 2. Bei geringfügigen Fällen kann von der Durchführung eines Verfahrens abgesehen werden.
 Art. 76
 
@@ -3719,15 +3722,15 @@ erwirkt, die ihm nicht zukommt,
 wer sich durch unwahre oder unvollständige Angaben oder in anderer Weise der
 Beitragspflicht gegenüber einer Vorsorgeeinrichtung oder dem Sicherheitsfonds entzieht,
 wer als Arbeitgeber einem Arbeitnehmer Beiträge vom Lohn abzieht und sie dem
-vorgesehenen Zweck entfremdet,235
+vorgesehenen Zweck entfremdet,237
 
-230
-231
 232
-
 233
 234
+
 235
+236
+237
 
 54
 
@@ -3755,12 +3758,12 @@ wer als Inhaber oder Mitglied einer Kontrollstelle oder als anerkannter Experte 
 berufliche Vorsorge die Pflichten nach Artikel 53 in grober Weise verletzt,
 wer unzulässige Eigengeschäfte tätigt, gegen die Offenlegungspflicht verstösst,
 indem er unwahre oder unvollständige Angaben macht oder sonst in grober Weise
-gegen die Interessen der Vorsorgeeinrichtung handelt,236
+gegen die Interessen der Vorsorgeeinrichtung handelt,238
 wer Vermögensvorteile oder Retrozessionen im Zusammenhang mit der Verwaltung
-von Vorsorgevermögen nicht offenlegt oder für sich einbehält, die nicht ausdrücklich im Vermögensverwaltungsvertrag als Entschädigung beziffert sind,237
+von Vorsorgevermögen nicht offenlegt oder für sich einbehält, die nicht ausdrücklich im Vermögensverwaltungsvertrag als Entschädigung beziffert sind,239
 wird, sofern nicht ein mit schwererer Strafe bedrohtes Vergehen oder Verbrechen
-des Strafgesetzbuches238 vorliegt, mit Gefängnis bis zu sechs Monaten oder mit
-Busse bis zu 30 000 Franken bestraft.239
+des Strafgesetzbuches240 vorliegt, mit Gefängnis bis zu sechs Monaten oder mit
+Busse bis zu 30 000 Franken bestraft.241
 Art. 77
 
 Widerhandlungen in Geschäftsbetrieben
@@ -3783,14 +3786,14 @@ oder Liquidatoren Anwendung.
 der nach den Absätzen 1–3 strafbaren Personen Untersuchungsmassnahmen bedingen, die im Hinblick auf die verwirkte Strafe unverhältnismässig wären, so kann von
 einer Verfolgung dieser Personen Umgang genommen und an ihrer Stelle die juristi-
 
-236
+238
 
 Eingefügt durch Ziff. I des BG vom 19. März 2010 (Strukturreform), in Kraft seit
 1. Jan. 2012 (AS 2011 3393; BBl 2007 5669).
-237 Eingefügt durch Ziff. I des BG vom 19. März 2010 (Strukturreform), in Kraft seit
+239 Eingefügt durch Ziff. I des BG vom 19. März 2010 (Strukturreform), in Kraft seit
 1. Jan. 2012 (AS 2011 3393; BBl 2007 5669).
-238 SR 311.0
-239 Fassung gemäss Ziff. I des BG vom 3. Okt. 2003 (1. BVG-Revision), in Kraft seit
+240 SR 311.0
+241 Fassung gemäss Ziff. I des BG vom 3. Okt. 2003 (1. BVG-Revision), in Kraft seit
 1. Jan. 2005 (AS 2004 1677; BBl 2000 2637).
 
 55
@@ -3800,8 +3803,8 @@ Eingefügt durch Ziff. I des BG vom 19. März 2010 (Strukturreform), in Kraft se
 Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
 
 sche Person, die Kollektiv- oder Kommanditgesellschaft oder die Einzelfirma zur
-Bezahlung der Busse verurteilt werden.240
-Art. 78241
+Bezahlung der Busse verurteilt werden.242
+Art. 78243
 
 Verfolgung und Beurteilung
 
@@ -3813,36 +3816,36 @@ Ordnungswidrigkeiten
 1 Wer einer Verfügung der zuständigen Aufsichtsbehörde trotz Mahnung und Hin-
 
 weis auf die Strafdrohung dieses Artikels innert nützlicher Frist nicht nachkommt,
-wird von der Aufsichtsbehörde mit einer Ordnungsbusse bis zu 4000 Franken bestraft.242 Bei geringfügigen Ordnungswidrigkeiten kann eine Verwarnung ausgesprochen werden.
+wird von der Aufsichtsbehörde mit einer Ordnungsbusse bis zu 4000 Franken bestraft.244 Bei geringfügigen Ordnungswidrigkeiten kann eine Verwarnung ausgesprochen werden.
 2 Gegen die Bussenverfügungen kann beim Bundesverwaltungsgericht Beschwerde
 
-geführt werden.243
+geführt werden.245
 
 Sechster Teil:
-Umfang der Leistungen, Steuerrecht und besondere Bestimmungen244
-Erster Titel: Umfang der Leistungen245
-Art. 79a246
+Umfang der Leistungen, Steuerrecht und besondere Bestimmungen246
+Erster Titel: Umfang der Leistungen247
+Art. 79a248
 
 Geltungsbereich
 
 Die Bestimmungen dieses Titels gelten für alle Vorsorgeverhältnisse, unabhängig
 davon, ob die Vorsorgeeinrichtung im Register für die berufliche Vorsorge eingetragen ist oder nicht.
-Art. 79b247
+Art. 79b249
 
 Einkauf
 
 1 Die Vorsorgeeinrichtung darf den Einkauf höchstens bis zur Höhe der reglementa-
 
 rischen Leistungen ermöglichen.
-240
-241
 242
 243
 244
 245
 246
-
 247
+248
+
+249
 
 56
 
@@ -3881,15 +3884,15 @@ sind.
 4 Von der Begrenzung ausgenommen sind die Wiedereinkäufe im Falle der Ehe-
 
 scheidung oder gerichtlichen Auflösung einer eingetragenen Partnerschaft nach
-Artikel 22c FZG248.249
-Art. 79c250
+Artikel 22c FZG250.251
+Art. 79c252
 
 Versicherbarer Lohn und versicherbares Einkommen
 
 Der nach dem Reglement der Vorsorgeeinrichtung versicherbare Lohn der Arbeitnehmer oder das versicherbare Einkommen der Selbständigerwerbenden ist auf den
 zehnfachen oberen Grenzbetrag nach Artikel 8 Absatz 1 beschränkt.
 
-Zweiter Titel: Steuerrechtliche Behandlung der Vorsorge251
+Zweiter Titel: Steuerrechtliche Behandlung der Vorsorge253
 Art. 80
 
 Vorsorgeeinrichtungen
@@ -3911,15 +3914,15 @@ gemeinen Gewinnsteuer oder mit einer speziellen Grundstückgewinnsteuer erfasst
 werden. Bei Fusionen und Aufteilungen von Vorsorgeeinrichtungen dürfen keine
 Gewinnsteuern erhoben werden.
 
-248
-249
+250
+251
 
 SR 831.42
 Eingefügt durch Art. 37 Ziff. 3 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft
 seit 1. Jan. 2007 (AS 2005 5269; BBl 2003 3789).
-250 Eingefügt durch Ziff. I des BG vom 3. Okt. 2003 (1. BVG-Revision), in Kraft seit
+252 Eingefügt durch Ziff. I des BG vom 3. Okt. 2003 (1. BVG-Revision), in Kraft seit
 1. Jan. 2006 (AS 2004 1677; BBl 2000 2637).
-251 Eingefügt durch Ziff. I 10 des BG vom 19. März 1999 über das Stabilisierungsprogramm 1998, in Kraft seit 1. Jan. 2001 (AS 1999 2374; BBl 1999 4).
+253 Eingefügt durch Ziff. I 10 des BG vom 19. März 1999 über das Stabilisierungsprogramm 1998, in Kraft seit 1. Jan. 2001 (AS 1999 2374; BBl 1999 4).
 
 57
 
@@ -3933,7 +3936,7 @@ Abzug der Beiträge
 1 Die Beiträge der Arbeitgeber an die Vorsorgeeinrichtung und die Einlagen in die
 
 Arbeitgeberbeitragsreserven, einschliesslich derjenigen nach Artikel 65e, gelten bei
-den direkten Steuern des Bundes, der Kantone und Gemeinden als Geschäftsaufwand.252
+den direkten Steuern des Bundes, der Kantone und Gemeinden als Geschäftsaufwand.254
 2 Die von den Arbeitnehmern und Selbständigerwerbenden an Vorsorgeeinrichtun-
 
 gen nach Gesetz oder reglementarischen Bestimmungen geleisteten Beiträge sind bei
@@ -3942,7 +3945,7 @@ den direkten Steuern des Bundes, der Kantone und Gemeinden abziehbar.
 
 Lohnausweis anzugeben; andere Beiträge sind durch die Vorsorgeeinrichtungen zu
 bescheinigen.
-Art. 81a253
+Art. 81a255
 
 Abzug des Beitrags der Rentnerinnen und Rentner
 
@@ -3965,7 +3968,7 @@ Besteuerung der Leistungen
 
 Die Leistungen aus Vorsorgeeinrichtungen und Vorsorgeformen nach den Artikeln 80 und 82 sind bei den direkten Steuern des Bundes, der Kantone und der
 Gemeinden in vollem Umfang als Einkommen steuerbar.
-Art. 83a254
+Art. 83a256
 
 Steuerliche Behandlung der Wohneigentumsförderung
 
@@ -3973,13 +3976,13 @@ Steuerliche Behandlung der Wohneigentumsförderung
 
 Erlös sind als Kapitalleistung aus Vorsorge steuerbar.
 
-252
+254
 
 Fassung gemäss Ziff. I des BG vom 18. Juni 2004, in Kraft seit 1. Jan. 2005
 (AS 2004 4635; BBl 2003 6399).
-253 Eingefügt durch Ziff. I des BG vom 18. Juni 2004, in Kraft seit 1. Jan. 2005
+255 Eingefügt durch Ziff. I des BG vom 18. Juni 2004, in Kraft seit 1. Jan. 2005
 (AS 2004 4635; BBl 2003 6399).
-254 Eingefügt durch Ziff. I des BG vom 17. Dez. 1993 über die Wohneigentumsförderung
+256 Eingefügt durch Ziff. I des BG vom 17. Dez. 1993 über die Wohneigentumsförderung
 mit Mitteln der beruflichen Vorsorge, in Kraft seit 1. Jan. 1995 (AS 1994 2372;
 BBl 1992 VI 237).
 
@@ -4011,7 +4014,7 @@ Ansprüche aus Vorsorge
 Vor ihrer Fälligkeit sind die Ansprüche aus Vorsorgeeinrichtungen und Vorsorgeformen nach den Artikeln 80 und 82 von den direkten Steuern des Bundes, der Kantone
 und der Gemeinden befreit.
 
-Dritter Titel: Besondere Bestimmungen255
+Dritter Titel: Besondere Bestimmungen257
 Art. 85
 
 Eidgenössische Kommission für die berufliche Vorsorge
@@ -4023,20 +4026,20 @@ Bundes und der Kantone sowie mehrheitlich aus Vertretern der Arbeitgeber, Arbeit
 2 Die Kommission begutachtet zuhanden des Bundesrates Fragen über die Durchfüh-
 
 rung und Weiterentwicklung der beruflichen Vorsorge.
-Art. 85a256
+Art. 85a258
 
 Bearbeiten von Personendaten
 
 Die mit der Durchführung, der Kontrolle oder der Beaufsichtigung der Durchführung dieses Gesetzes betrauten Organe sind befugt, die Personendaten, einschliesslich besonders schützenswerter Daten und Persönlichkeitsprofile, zu bearbeiten oder
-bearbeiten zu lassen, die sie benötigen, um die ihnen nach diesem Gesetz übertragenen Aufgaben zu erfüllen, namentlich um:257
+bearbeiten zu lassen, die sie benötigen, um die ihnen nach diesem Gesetz übertragenen Aufgaben zu erfüllen, namentlich um:259
 
-255
-256
+257
+258
 
 Ursprünglich: Zweiter Titel.
 Eingefügt durch Ziff. I des BG von 23. Juni 2000, in Kraft seit 1. Jan. 2001
 (AS 2000 2689; BBl 2000 255).
-257 Fassung gemäss Anhang Ziff. 9 des BG vom 23. Juni 2006 (Neue AHVVersichertennummer), in Kraft seit 1. Dez. 2007 (AS 2007 5259; BBl 2006 501).
+259 Fassung gemäss Anhang Ziff. 9 des BG vom 23. Juni 2006 (Neue AHVVersichertennummer), in Kraft seit 1. Dez. 2007 (AS 2007 5259; BBl 2006 501).
 
 59
 
@@ -4064,8 +4067,8 @@ e.
 
 Statistiken zu führen;
 
-f.258 die Versichertennummer der AHV zuzuweisen oder zu verifizieren.
-Art. 85b259
+f.260 die Versichertennummer der AHV zuzuweisen oder zu verifizieren.
+Art. 85b261
 
 Akteneinsicht
 
@@ -4099,19 +4102,19 @@ berechtigte Person gesundheitlich nachteilig auswirken könnte, so kann von ihr
 verlangt werden, dass sie einen Arzt oder eine Ärztin bezeichnet, der oder die ihr
 diese Daten bekannt gibt.
 
-Art. 86260
+Art. 86262
 
 Schweigepflicht
 
 Personen, die an der Durchführung sowie der Kontrolle oder der Beaufsichtigung
 der Durchführung dieses Gesetzes beteiligt sind, haben gegenüber Dritten Verschwiegenheit zu bewahren.
 
-258
+260
 
 Eingefügt durch Anhang Ziff. 9 des BG vom 23. Juni 2006 (Neue AHVVersichertennummer), in Kraft seit 1. Dez. 2007 (AS 2007 5259; BBl 2006 501).
-259 Eingefügt durch Ziff. I des BG von 23. Juni 2000, in Kraft seit 1. Jan. 2001
+261 Eingefügt durch Ziff. I des BG von 23. Juni 2000, in Kraft seit 1. Jan. 2001
 (AS 2000 2689; BBl 2000 255).
-260 Fassung gemäss Ziff. I des BG von 23. Juni 2000, in Kraft seit 1. Jan. 2001
+262 Fassung gemäss Ziff. I des BG von 23. Juni 2000, in Kraft seit 1. Jan. 2001
 (AS 2000 2689; BBl 2000 255).
 
 60
@@ -4120,7 +4123,7 @@ Eingefügt durch Anhang Ziff. 9 des BG vom 23. Juni 2006 (Neue AHVVersichertennu
 
 Bundesgesetz
 
-Art. 86a261
+Art. 86a263
 
 Datenbekanntgabe
 
@@ -4143,16 +4146,16 @@ eines Verbrechens oder eines Vergehens erforderlich sind;
 d.
 
 Betreibungsämter, nach den Artikeln 91, 163 und 222 des Bundesgesetzes
-vom 11. April 1889262 über Schuldbetreibung und Konkurs;
+vom 11. April 1889264 über Schuldbetreibung und Konkurs;
 
 e.
 
 Steuerbehörden, wenn sie sich auf die Ausrichtung von Leistungen der beruflichen Vorsorge beziehen und für die Anwendung der Steuergesetze erforderlich sind;
 
-f.263 die Kindes- und Erwachsenenschutzbehörden nach Artikel 448 Absatz 4
-ZGB264;
-g.265 den Nachrichtendienst des Bundes (NDB) oder die Sicherheitsorgane derKantone zuhanden des NDB, wenn die Voraussetzungen von Artikel 13a des
-Bundesgesetzes vom 21. März 1997266 über Massnahmen zur Wahrung der
+f.265 die Kindes- und Erwachsenenschutzbehörden nach Artikel 448 Absatz 4
+ZGB266;
+g.267 den Nachrichtendienst des Bundes (NDB) oder die Sicherheitsorgane derKantone zuhanden des NDB, wenn die Voraussetzungen von Artikel 13a des
+Bundesgesetzes vom 21. März 1997268 über Massnahmen zur Wahrung der
 inneren Sicherheit (BWIS) erfüllt sind.
 2 Sofern kein überwiegendes Privatinteresse entgegensteht, dürfen Daten bekannt
 
@@ -4166,15 +4169,15 @@ b.
 
 Organe einer anderen Sozialversicherung, wenn sich eine Pflicht zur Bekanntgabe aus einem Bundesgesetz ergibt;
 
-bbis.267 Organe einer anderen Sozialversicherung für die Zuweisung oder Verifizierung der Versichertennummer der AHV;
+bbis.269 Organe einer anderen Sozialversicherung für die Zuweisung oder Verifizierung der Versichertennummer der AHV;
 
-261
-262
 263
 264
 265
 266
 267
+268
+269
 
 Eingefügt durch Ziff. I des BG von 23. Juni 2000, in Kraft seit 1. Jan. 2001
 (AS 2000 2689; BBl 2000 255).
@@ -4195,26 +4198,26 @@ Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
 c.
 
 die für die Quellensteuer zuständigen Behörden, nach den Artikeln 88 und
-100 des Bundesgesetzes vom 14. Dezember 1990268 über die direkte Bundessteuer sowie den entsprechenden kantonalen Bestimmungen;
+100 des Bundesgesetzes vom 14. Dezember 1990270 über die direkte Bundessteuer sowie den entsprechenden kantonalen Bestimmungen;
 
 d.
 
 Organe der Bundesstatistik, nach dem Bundesstatistikgesetz vom 9. Oktober
-1992269;
+1992271;
 
 e.
 
 Strafuntersuchungsbehörden, wenn es die Anzeige oder die Abwendung
 eines Verbrechens erfordert;
 
-f.270 die IV-Stelle zur Früherfassung nach Artikel 3b IVG271 oder im Rahmen der
+f.272 die IV-Stelle zur Früherfassung nach Artikel 3b IVG273 oder im Rahmen der
 interinstitutionellen Zusammenarbeit nach Artikel 68bis IVG und an die privaten Versicherungseinrichtungen nach Artikel 68bis Absatz 1 Buchstabe b
 IVG;
-g.272 den NDB oder die Sicherheitsorgane der Kantone zuhanden des NDB, wenn
+g.274 den NDB oder die Sicherheitsorgane der Kantone zuhanden des NDB, wenn
 die Voraussetzungen von Artikel 13a BWIS erfüllt sind.
 3 Daten dürfen auch der zuständigen Steuerbehörde im Rahmen des Meldeverfah-
 
-rens nach Artikel 19 des Bundesgesetzes vom 13. Oktober 1965273 über die Verrechnungssteuer bekannt gegeben werden.
+rens nach Artikel 19 des Bundesgesetzes vom 13. Oktober 1965275 über die Verrechnungssteuer bekannt gegeben werden.
 4 Daten, die von allgemeinem Interesse sind und sich auf die Anwendung dieses
 
 Gesetzes beziehen, dürfen veröffentlicht werden. Die Anonymität der Versicherten
@@ -4242,18 +4245,18 @@ betroffenen Person.
 Bundesrat kann die Erhebung einer Gebühr vorsehen, wenn besonders aufwendige
 Arbeiten erforderlich sind.
 
-268
-269
 270
+271
+272
 
 SR 642.11
 SR 431.01
 Eingefügt durch Anhang Ziff. 5 des BG vom 6. Okt. 2006 (5. IV-Revision), in Kraft seit
 1. Jan. 2008 (AS 2007 5129; BBl 2005 4459).
-271 SR 831.20
-272 Eingefügt durch Anhang Ziff. 10 des BG vom 23. Dez. 2011, in Kraft seit 16. Juli 2012
+273 SR 831.20
+274 Eingefügt durch Anhang Ziff. 10 des BG vom 23. Dez. 2011, in Kraft seit 16. Juli 2012
 (AS 2012 3745; BBl 2007 5037, 2010 7841).
-273 SR 642.21
+275 SR 642.21
 
 62
 
@@ -4261,7 +4264,7 @@ Eingefügt durch Anhang Ziff. 5 des BG vom 6. Okt. 2006 (5. IV-Revision), in Kra
 
 Bundesgesetz
 
-Art. 86b274
+Art. 86b276
 
 Information der Versicherten
 
@@ -4292,7 +4295,7 @@ auf Anfrage hin über Beitragsausstände des Arbeitgebers zu orientieren. Die Vo
 reglementarische Beiträge innert drei Monaten nach dem vereinbarten Fälligkeitstermin noch nicht überwiesen worden sind.
 4 Artikel 75 ist anwendbar.
 
-Art. 87275
+Art. 87277
 
 Amts- und Verwaltungshilfe
 
@@ -4320,12 +4323,12 @@ e.
 
 den Rückgriff auf haftpflichtige Dritte.
 
-274
+276
 
 Eingefügt durch Ziff. I des BG vom 3. Okt. 2003 (1. BVG-Revision), Abs. 2 in Kraft seit
 1. April 2004, die übrigen Bestimmungen am 1. Jan. 2005 (AS 2004 1677;
 BBl 2000 2637).
-275 Fassung gemäss Ziff. I des BG von 23. Juni 2000, in Kraft seit 1. Jan. 2001
+277 Fassung gemäss Ziff. I des BG von 23. Juni 2000, in Kraft seit 1. Jan. 2001
 (AS 2000 2689; BBl 2000 255).
 
 63
@@ -4334,10 +4337,10 @@ BBl 2000 2637).
 
 Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
 
-Art. 88276
-Art. 89277
+Art. 88278
+Art. 89279
 
-Siebenter Teil:278 Verhältnis zum europäischen Recht
+Siebenter Teil:280 Verhältnis zum europäischen Recht
 Art. 89a
 
 Geltungsbereich
@@ -4346,28 +4349,28 @@ Geltungsbereich
 
 der Schweiz oder eines oder mehrerer Mitgliedstaaten der Europäischen Gemeinschaft im Bereich der sozialen Sicherheit gelten oder galten, soweit sie Staatsangehörige der Schweiz oder eines Mitgliedstaates der Europäischen Gemeinschaft sind
 oder als Staatenlose oder Flüchtlinge in der Schweiz oder im Gebiet eines Mitgliedstaates der Europäischen Gemeinschaft wohnen, sowie für deren Familienangehörige gelten in Bezug auf Leistungen im Anwendungsbereich dieses Gesetzes auch
-die die Koordinierung der Systeme der sozialen Sicherheit betreffenden Bestimmungen des Abkommens vom 21. Juni 1999279 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten
+die die Koordinierung der Systeme der sozialen Sicherheit betreffenden Bestimmungen des Abkommens vom 21. Juni 1999281 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten
 andererseits über die Freizügigkeit (Freizügigkeitsabkommen) in der Fassung der
-Protokolle vom 26. Oktober 2004280 und vom 27. Mai 2008281 über die Ausdehnung
-des Freizügigkeitsabkommens auf die neuen EG-Mitgliedstaaten.282
+Protokolle vom 26. Oktober 2004282 und vom 27. Mai 2008283 über die Ausdehnung
+des Freizügigkeitsabkommens auf die neuen EG-Mitgliedstaaten.284
 2 Für Arbeitnehmer und Selbständigerwerbende, für welche die Rechtsvorschriften
 
 der Schweiz, Islands, Liechtensteins oder Norwegens im Bereich der sozialen Sicherheit gelten oder galten, soweit sie Staatsangehörige der Schweiz oder Islands,
 Liechtensteins oder Norwegens sind oder als Staatenlose oder Flüchtlinge in der
 Schweiz oder im Gebiet Islands, Liechtensteins oder Norwegens wohnen, sowie für
 deren Familienangehörige gelten in Bezug auf Leistungen im Anwendungsbereich
-dieses Gesetzes auch die Bestimmungen des Abkommens vom 21. Juni 2001283 zur
+dieses Gesetzes auch die Bestimmungen des Abkommens vom 21. Juni 2001285 zur
 Änderung des Übereinkommens vom 4. Januar 1960 zur Errichtung der Europäischen Freihandelsassoziation (revidiertes EFTA-Abkommen) betreffend die Koordinierung der Systeme der Sozialen Sicherheit.
-276
-277
 278
-
 279
 280
+
 281
 282
-
 283
+284
+
+285
 
 64
 
@@ -4394,7 +4397,7 @@ Bundesgesetz
 3 Soweit Bestimmungen dieses Gesetzes den Ausdruck «Mitgliedstaaten der Euro-
 
 päischen Gemeinschaft» verwenden, sind darunter die Staaten zu verstehen, für die
-das in Absatz 1 genannte Abkommen gilt.284
+das in Absatz 1 genannte Abkommen gilt.286
 Art. 89b
 
 Gleichbehandlung
@@ -4402,10 +4405,10 @@ Gleichbehandlung
 1 Personen, die in der Schweiz oder im Gebiete eines Mitgliedstaates der Europäi-
 
 schen Gemeinschaft wohnen und für die Artikel 89a Absatz 1 gilt, haben, soweit das
-Freizügigkeitsabkommen285 nichts anderes vorsieht, die gleichen Rechte und Pflichten auf Grund dieses Gesetzes wie Schweizer Staatsangehörige.
+Freizügigkeitsabkommen287 nichts anderes vorsieht, die gleichen Rechte und Pflichten auf Grund dieses Gesetzes wie Schweizer Staatsangehörige.
 2 Personen, die in der Schweiz, Island, Liechtenstein oder Norwegen wohnen und
 
-für die Artikel 89a Absatz 2 gilt, haben, soweit das revidierte EFTA-Abkommen286
+für die Artikel 89a Absatz 2 gilt, haben, soweit das revidierte EFTA-Abkommen288
 nichts anderes vorsieht, die gleichen Rechte und Pflichten auf Grund dieses Gesetzes
 wie Schweizer Staatsangehörige.
 Art. 89c
@@ -4415,13 +4418,13 @@ Verbot von Wohnortsklauseln
 Der Anspruch auf Geldleistungen, der nach diesem Gesetz besteht, darf:
 a.
 
-soweit das Freizügigkeitsabkommen287 nichts anderes vorsieht, nicht deshalb gekürzt, geändert, zum Ruhen gebracht, entzogen oder beschlagnahmt
+soweit das Freizügigkeitsabkommen289 nichts anderes vorsieht, nicht deshalb gekürzt, geändert, zum Ruhen gebracht, entzogen oder beschlagnahmt
 werden, weil die berechtigte Person im Gebiet eines Mitgliedstaates der
 Europäischen Gemeinschaft wohnt;
 
 b.
 
-soweit das revidierte EFTA-Abkommen288 nichts anderes vorsieht, nicht
+soweit das revidierte EFTA-Abkommen290 nichts anderes vorsieht, nicht
 deshalb gekürzt, geändert, zum Ruhen gebracht, entzogen oder beschlagnahmt werden, weil die berechtigte Person im Gebiet von Island, Liechtenstein oder Norwegen wohnt.
 
 Art. 89d
@@ -4431,12 +4434,12 @@ Leistungsberechnung
 Leistungsansprüche im Anwendungsbereich dieses Gesetzes werden ausschliesslich
 auf Grund der Bestimmungen dieses Gesetzes festgestellt.
 
-284
-
-285
 286
+
 287
 288
+289
+290
 
 Eingefügt durch Art. 2 Ziff. 9 des BB vom 17. Dez. 2004 (Ausdehnung des Freizügigkeitsabkommens auf die neuen EU-Mitgliedstaaten sowie Revision der flankierenden
 Massnahmen), in Kraft seit 1. April 2006 (AS 2006 979; BBl 2004 5891 6565).
@@ -4451,7 +4454,7 @@ SR 0.632.31
 
 Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
 
-Achter Teil:289 Schlussbestimmungen
+Achter Teil:291 Schlussbestimmungen
 Erster Titel: Änderung von Bundesgesetzen
 Art. 90
 Die Änderungen des geltenden Bundesrechtes stehen im Anhang; dieser ist Bestandteil des Gesetzes.
@@ -4462,7 +4465,7 @@ Art. 91
 Garantie der erworbenen Rechte
 
 Dieses Gesetz greift nicht in Rechte der Versicherten ein, die sie vor seinem Inkrafttreten erworben haben.
-Art. 92–94290
+Art. 92–94292
 Art. 95
 
 Übergangsordnung für die Altersgutschriften
@@ -4492,18 +4495,18 @@ Frauen
 11
 13
 
-Art. 96291
-Art. 96a292
+Art. 96293
+Art. 96a294
 
-289
-290
+291
+292
 
 Ursprünglich Siebenter Teil.
 Aufgehoben durch Ziff. II 41 des BG vom 20. März 2008 zur formellen Bereinigung des
 Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
-291 Aufgehoben durch Ziff. II 41 des BG vom 20. März 2008 zur formellen Bereinigung des
+293 Aufgehoben durch Ziff. II 41 des BG vom 20. März 2008 zur formellen Bereinigung des
 Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
-292 Eingefügt durch Ziff. I 10 des BG vom 19. März 1999 über das Stabilisierungsprogramm
+294 Eingefügt durch Ziff. I 10 des BG vom 19. März 1999 über das Stabilisierungsprogramm
 1998 (AS 1999 2374; BBl 1999 4). Aufgehoben durch Ziff. II 41 des BG vom
 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit
 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
@@ -4527,11 +4530,11 @@ zur Durchführung der beruflichen Vorsorge.
 die Veröffentlichung von Informationen, die der Kontrolle über die Anwendung
 sowie der Evaluation über die Wirkung dieses Gesetzes dienen. Dabei sind insbesondere die Organisation und die Finanzierung der Vorsorgeeinrichtungen, die
 Leistungen und deren Empfänger sowie der Beitrag der beruflichen Vorsorge an die
-Fortsetzung der gewohnten Lebenshaltung zu analysieren.293
-2 Die Kantone erlassen die Ausführungsbestimmungen. …294
+Fortsetzung der gewohnten Lebenshaltung zu analysieren.295
+2 Die Kantone erlassen die Ausführungsbestimmungen. …296
 3 Die Kantone bringen die Ausführungsvorschriften dem Eidgenössischen Departe-
 
-ment des Innern zur Kenntnis.295
+ment des Innern zur Kenntnis.297
 Art. 98
 
 Inkrafttreten
@@ -4555,22 +4558,22 @@ b.
 innerhalb von 15 Jahren seit Inkrafttreten von Artikel 83 zu laufen beginnen
 oder fällig werden und auf einem Vorsorgeverhältnis beruhen, das bei Inkrafttreten bereits besteht.
 
-Datum des Inkrafttretens:296 1. Januar 1985
+Datum des Inkrafttretens:298 1. Januar 1985
 Art. 54, 55, 61, 63, 64 und 97: 1. Juli 1983
 Art. 48 und 93: 1. Januar 1984
 Art. 60: 1. Juli 1984
 Art. 81 Abs. 2 und 3, 82 und 83: 1. Januar 1987
 
-293
+295
 
 Eingefügt durch Ziff. I des BG vom 3. Okt. 2003 (1. BVG-Revision), in Kraft seit
 1. Jan. 2005 (AS 2004 1677; BBl 2000 2637).
-294 Satz aufgehoben durch Ziff. II 41 des BG vom 20. März 2008 zur formellen Bereinigung
+296 Satz aufgehoben durch Ziff. II 41 des BG vom 20. März 2008 zur formellen Bereinigung
 des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
-295 Fassung gemäss Ziff. II 411 des BG vom 15. Dez. 1989 über die Genehmigung
+297 Fassung gemäss Ziff. II 411 des BG vom 15. Dez. 1989 über die Genehmigung
 kantonaler Erlasse durch den Bund, in Kraft seit 1. Febr. 1991 (AS 1991 362;
 BBl 1988 II 1333).
-296 Art. 1 der V vom 29. Juni 1983 (AS 1983 827)
+298 Art. 1 der V vom 29. Juni 1983 (AS 1983 827)
 
 67
 
@@ -4578,10 +4581,10 @@ BBl 1988 II 1333).
 
 Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
 
-Übergangsbestimmungen der Änderung vom 21. Juni 1996297
+Übergangsbestimmungen der Änderung vom 21. Juni 1996299
 
 Übergangsbestimmungen der Änderung vom 3. Oktober 2003
-(1. BVG-Revision)298
+(1. BVG-Revision)300
 a. Laufende Alters-, Hinterlassenen- und Invalidenrenten
 1 Für Alters-, Hinterlassenen- und Invalidenrenten, die im Zeitpunkt des Inkrafttre-
 
@@ -4617,14 +4620,14 @@ b.
 den anwendbaren Mindestumwandlungssatz.
 
 c. Altersgutschriften
-Für die Berechnung der Altersgutschriften gilt der Ansatz von 18 Prozent für folgende Rentenalter der Frauen299:
+Für die Berechnung der Altersgutschriften gilt der Ansatz von 18 Prozent für folgende Rentenalter der Frauen301:
 
-297
+299
 
 AS 1996 3067. Aufgehoben durch Ziff. II 41 des BG vom 20. März 2008 zur formellen
 Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437;
 BBl 2007 6121).
-298 AS 2004 1677; BBl 2000 2637
+300 AS 2004 1677; BBl 2000 2637
 
 68
 
@@ -4646,7 +4649,7 @@ ab 6
 
 d. Deckungslücken
 Der Sicherheitsfonds schliesst innerhalb von fünf Jahren seit Inkrafttreten dieser
-Gesetzesänderung den Vorsorgeeinrichtungen nach Artikel 1 Absatz 2 FZG300 eine
+Gesetzesänderung den Vorsorgeeinrichtungen nach Artikel 1 Absatz 2 FZG302 eine
 Deckungslücke, die ihnen durch die Anwendung dieser Gesetzesänderung entstanden ist und die auf Grund der besonderen finanziellen Struktur der Vorsorgeeinrichtung nicht anderweitig gedeckt werden kann.
 e. Koordination mit der 11. AHV-Revision
 Der Bundesrat nimmt bei der Erhöhung des ordentlichen Rentenalters der Frauen
@@ -4662,27 +4665,27 @@ begonnen haben, unterstehen dem bisherigen Recht.
 2 Während zwei Jahren ab dem Inkrafttreten dieser Gesetzesänderung unterstehen
 
 die Invalidenrenten noch dem Recht, das nach Artikel 24 in der Fassung vom
-25. Juni 1982301 galt.
+25. Juni 1982303 galt.
 3 Sinkt der Invaliditätsgrad bei der Revision einer laufenden Rente, so ist auf diese
 
 noch das bisherige Recht anwendbar.
 4 Die Dreiviertel-Invalidenrenten werden erst nach dem Inkrafttreten der 4. IVG-
 
-Revision vom 21. März 2003302 eingeführt.
+Revision vom 21. März 2003304 eingeführt.
 5 Renten, die nach dem Ablauf von zwei Jahren nach Inkrafttreten dieser Gesetzes-
 
 änderung entstehen und die gestützt auf Absatz 4 noch als ganze Renten entstehen,
 werden bei Inkrafttreten der 4. IVG-Revision in dem Mass in Dreiviertelsrenten
 umgewandelt, als sie auch in der Invalidenversicherung zu Dreiviertelsrenten werden.
 
-299
+301
 
 Seit 1. Jan. 2005 für Frauen: Altersjahr 55–64 (Art. 62a Abs. 2 Bst. b der V vom
 18. April 1984 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge in der
 Fassung der Änd. vom 18. Aug. 2004 – AS 2004 4279 4653).
-300 SR 831.42
-301 AS 1983 797
-302 SR 831.20
+302 SR 831.42
+303 AS 1983 797
+304 SR 831.20
 
 69
 
@@ -4690,23 +4693,23 @@ Fassung der Änd. vom 18. Aug. 2004 – AS 2004 4279 4653).
 
 Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
 
-Übergangsbestimmungen zur Änderung vom 11. Dezember 2009303
+Übergangsbestimmungen zur Änderung vom 11. Dezember 2009305
 Koordination des Rentenalters
-1 Tritt die 11. AHV-Revision304 nicht spätestens gleichzeitig mit dieser Gesetzesänderung in Kraft, so nimmt der Bundesrat die notwendigen Anpassungen beim Rentenalter sowie beim Vorbezug und Aufschub der Altersleistung vor.
+1 Tritt die 11. AHV-Revision306 nicht spätestens gleichzeitig mit dieser Gesetzesänderung in Kraft, so nimmt der Bundesrat die notwendigen Anpassungen beim Rentenalter sowie beim Vorbezug und Aufschub der Altersleistung vor.
 2 Tritt die Änderung vom 19. Dezember 2008 des BVG (Mindestumwandlungs-
 
-satz)305 nicht spätestens gleichzeitig mit dieser Gesetzesänderung in Kraft, so nimmt
+satz)307 nicht spätestens gleichzeitig mit dieser Gesetzesänderung in Kraft, so nimmt
 der Bundesrat die notwendigen Anpassungen beim Rentenalter vor.
 
 Übergangsbestimmung zur Änderung vom 19. März 2010
-(Strukturreform)306
+(Strukturreform)308
 Vorsorgeeinrichtungen, die im Zeitpunkt des Inkrafttretens dieser Änderung unter
 Bundesaufsicht stehen, können für höchstens drei Jahre nach Inkrafttreten dieser
 Änderung unter Bundesaufsicht bleiben.
 
 Übergangsbestimmungen zur Änderung vom 17. Dezember 2010
 (Finanzierung von Vorsorgeeinrichtungen öffentlich-rechtlicher
-Körperschaften)307
+Körperschaften)309
 a. Bestimmung der Ausgangsdeckungsgrade
 Das oberste Organ der Vorsorgeeinrichtung bestimmt innerhalb von zwei Jahren
 nach Inkrafttreten dieser Änderung die Ausgangsdeckungsgrade nach Artikel 72a
@@ -4714,7 +4717,7 @@ Absatz 1 Buchstabe b.
 b. Rechtsform der Vorsorgeeinrichtungen
 Registrierte Vorsorgeeinrichtungen, die im Zeitpunkt des Inkrafttretens dieser Änderung die Rechtsform einer Genossenschaft haben, können bis zu ihrer Aufhebung
 oder Umwandlung in eine Stiftung in dieser Rechtsform weitergeführt werden. Auf
-sie finden subsidiär die Bestimmungen über die Genossenschaft nach den Artikeln 828–926 des Obligationenrechts308 Anwendung.
+sie finden subsidiär die Bestimmungen über die Genossenschaft nach den Artikeln 828–926 des Obligationenrechts310 Anwendung.
 c. Ungenügender Deckungsgrad
 1 Vorsorgeeinrichtungen
 
@@ -4722,12 +4725,12 @@ c. Ungenügender Deckungsgrad
 der Aufsichtsbehörde alle fünf Jahre einen Plan, der ausweist, wie sie spätestens
 innert 40 Jahren ab Inkrafttreten dieser Änderung den Mindestdeckungsgrad erreichen.
 
-303
-304
 305
 306
 307
 308
+309
+310
 
 70
 
@@ -4748,22 +4751,22 @@ Bundesgesetz
 ihren Vorsorgeeinrichtungen auf die Differenz den Zins nach Artikel 15 Absatz 2.
 
 Schlussbestimmung der Änderung vom 18. März 2011
-(6. IV-Revision, erstes Massnahmenpaket)309
+(6. IV-Revision, erstes Massnahmenpaket)311
 Überprüfung der Renten, die bei pathogenetisch-ätiologisch unklaren syndromalen
 Beschwerdebildern ohne nachweisbare organische Grundlage gesprochen wurden
 Wird in Anwendung der Schlussbestimmungen Buchstabe a der Änderung vom
-18. März 2011 des IVG310 eine Rente der Invalidenversicherung herabgesetzt oder
+18. März 2011 des IVG312 eine Rente der Invalidenversicherung herabgesetzt oder
 aufgehoben, so vermindert sich oder endet der Leistungsanspruch der versicherten
 Person auf Invalidenleistungen der beruflichen Vorsorge in Abweichung von Artikel
 26 Absatz 3 dieses Gesetzes auf den Zeitpunkt, ab dem der versicherten Person eine
 herabgesetzte Rente der Invalidenversicherung oder keine solche Rente mehr ausgerichtet wird. Diese Bestimmung gilt für alle Vorsorgeverhältnisse im Sinne von
-Artikel 1 Absatz 2 FZG311. Die versicherte Person hat im Zeitpunkt der Aufhebung
+Artikel 1 Absatz 2 FZG313. Die versicherte Person hat im Zeitpunkt der Aufhebung
 oder Herabsetzung ihrer Invalidenrente Anspruch auf eine Austrittsleistung nach
 Artikel 2 Absatz 1ter FZG.
 
-309
-310
 311
+312
+313
 
 AS 2011 5659; BBl 2010 1817
 SR 831.20
@@ -4778,9 +4781,9 @@ Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
 Anhang
 
 Änderung von Bundeserlassen
-…312
+…314
 
-312
+314
 
 72
 
