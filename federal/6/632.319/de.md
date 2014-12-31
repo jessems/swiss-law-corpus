@@ -4,8 +4,8 @@ sr: "632.319"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/2695_2695_2695"
 title: "Verordnung vom 27. Juni 1995 über die Zollansätze für Waren im Verkehr mit Freihandelspartnern (ausgenommen EU- und EFTA-Mitgliedstaaten) (Freihandelsverordnung 2)"
 lang: "de"
-version: "2014-08-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2695_2695_2695/20140829/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-2695_2695_2695-20140829-de-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2695_2695_2695/20150101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-2695_2695_2695-20150101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 über die Zollansätze für Waren im Verkehr mit
 Freihandelspartnern (ausgenommen EU- und EFTAMitgliedstaaten)
 (Freihandelsverordnung 2)1
-vom 27. Juni 1995 (Stand am 29. August 2014)
+vom 27. Juni 1995 (Stand am 1. Januar 2015)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 3 des Bundesgesetzes vom 25. Juni 19822 über
@@ -54,11 +54,12 @@ Fassung gemäss Ziff. I der V vom 7. März 2014, in Kraft seit 1. April 2014
 (AS 2014 605).
 6
 Fassung gemäss Ziff. I der V vom 11. Juni 2010, in Kraft seit 1. Juli 2010
-(AS 2010 2669), seit 1. Okt. 2010 für Serbien (AS 2010 4095), seit 1. Nov. 2010 für Albanien (AS 2010 4609) und seit 1. Juli 2014 für die Mitgliedstaaten des GCC (AS 2014
-1463).
+(AS 2010 2669), seit 1. Okt. 2010 für Serbien (AS 2010 4095), seit 1. Nov. 2010 für
+Albanien (AS 2010 4609) und seit 1. Juli 2014 für die Mitgliedstaaten des GCC
+(AS 2014 1463).
 7
 Fassung gemäss Ziff. I der V vom 20. Aug. 2014, in Kraft seit 29. Aug. 2014
-(AS 2014 2639).
+(AS 2014 2639) und seit 1. Jan. 2015 für Bosnien und Herzegowina (AS 2014 4499).
 8
 Botsuana, Lesotho, Namibia, Südafrika, Swasiland.
 9
@@ -66,7 +67,7 @@ Bahrain, Katar, Kuwait, Oman, Saudi-Arabien, Vereinigte Arabische Emirate.
 
 632.319
 
-Zollbehandlung EFTA
+Zolltarife
 
 kanischen Staaten (CAS; abgeschlossen mit Costa Rica [CR] und Panama
 [PA]) gelten die dort aufgeführten Zollansätze.
@@ -212,7 +213,7 @@ SR 631.01
 
 632.319
 
-Zollbehandlung EFTA
+Zolltarife
 
 f.
 
@@ -300,22 +301,10 @@ Republik Mazedonien (Art. 3–7) sowie Vereinbarung in Form eines Briefwechsels 
 
 30
 
-31
-32
-33
-34
-35
-36
-37
-38
-39
-40
-41
-
 Fassung gemäss Ziff. II der V vom 10. Juni 2011 (AS 2011 2455). Bereinigt gemäss
 Ziff. II Abs. 1 der V vom 15. Aug. 2012 (AS 2012 4247), vom 14. Sept. 2012
-(AS 2012 4909), vom 14. Juni 2013 (AS 2013 1877), vom 6. Juni 2014 (AS 2014 1465)
-und vom 20. Aug. 2014, in Kraft seit 29. Aug. 2014 (AS 2014 2639).
+(AS 2012 4909), vom 14. Juni 2013 (AS 2013 1877), vom 20. Aug. 2014 (AS 2014 2639)
+und vom 6. Juni 2014, in Kraft seit 1. Jan. 2015 (AS 2014 1465 4499).
 SR 0.632.317.631
 SR 0.632.317.631.1
 SR 0.632.314.491
@@ -328,12 +317,24 @@ SR 0.632.316.251.1
 SR 0.632.315.201.1
 SR 0.632.315.201.11
 
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+
 5
 
 632.319
 7.
 
-Zollbehandlung EFTA
+Zolltarife
 
 Freihandelsabkommen vom 27. November 200042 zwischen den EFTAStaaten und den Vereinigten Mexikanischen Staaten (Art. 3–7) sowie Landwirtschaftsabkommen vom 27. November 200043 zwischen der Schweizerischen Eidgenossenschaft und den Vereinigten Mexikanischen Staaten,
 
@@ -483,8 +484,8 @@ SR 0.632.313.211.1
 SR 0.632.312.32
 SR 0.632.312.321
 SR 0.946.294.632
-SR 0.632.312.741
-SR 0.632.312.741.1
+SR 0.632.311.491
+SR 0.632.311.491.1
 SR 0.632.312.631
 SR 0.632.312.631.1
 SR 0.632.311.231
@@ -496,7 +497,7 @@ SR 0.632.316.821.1
 
 632.319
 
-Zollbehandlung EFTA
+Zolltarife
 
 23.
 
@@ -567,7 +568,7 @@ SR 0.632.314.161.1
 SR 0.632.311.911; BBl 2014 1343
 SR 0.632.311.911.1; BBl 2014 1371
 SR 0.946.292.492
-SR 0.632.312.851; AS 2014 2535
+SR 0.632.312.851
 
 632.319
 
@@ -580,6 +581,9 @@ Einfuhrzölle: Waren, Zollansätze und begünstigte Länder
 Tarif-Nr.
 
 Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
+
+Zollkontingente; besondere Bestimmungen
+
 anwend- Normalanbarer satz minus
 
 0101. 21 10
@@ -621,12 +625,9 @@ frei
 31.50
 
 92 10
-
 83
 
 9
-
-frei
 
 frei
 
@@ -651,11 +652,9 @@ KR, SACU, CO
 CL, KR, SACU, CO, PE, CR
 CN
 10.— CL, CO, PE, CR
-KR, SACU
 
-Fassung gemäss Ziff. II Abs. 2 der V vom 20. Aug. 2014, in Kraft seit 29. Aug. 2014 (AS 2014 2639).
-
-Zollkontingente; besondere Bestimmungen
+Fassung gemäss Ziff. II Abs. 2 der V vom 20. Aug. 2014, in Kraft seit 29. Aug. 2014 (AS 2014 2639) und seit 1. Jan. 2015 für Bosnien und Herzegowina
+(AS 2014 4499).
 
 632.319
 
@@ -666,6 +665,7 @@ Tarif-Nr.
 Präferenz-Zollansatz Begünstigte Länder (ISO 2-Code bzw. Abkürzung)
 anwend- Normalanbarer satz minus
 
+frei
 92 20
 
 30.—
@@ -722,6 +722,7 @@ frei
 
 10
 
+KR, SACU
 2.— CN
 CL, KR, SACU, CO, PE, CR
 CN
