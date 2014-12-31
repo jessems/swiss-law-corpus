@@ -4,23 +4,22 @@ sr: "641.202.62"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/874"
 title: "Verordnung der ESTV vom 6. Dezember 2010 über die Höhe der Saldosteuersätze nach Branchen und Tätigkeiten"
 lang: "de"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/874/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-874-20110101-de-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/874/20150101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-874-20150101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
+641.202.62
 Verordnung der ESTV
 über die Höhe der Saldosteuersätze
 nach Branchen und Tätigkeiten
-
-641.202.62
-
-vom 6. Dezember 2010 (Stand am 1. Januar 2011)
+vom 6. Dezember 2010 (Stand am 1. Januar 2015)
 
 Die Eidgenössische Steuerverwaltung (ESTV),
 gestützt auf Artikel 37 Absatz 3 des Mehrwertsteuergesetzes vom 12. Juni 20091
 (MWSTG),
 verordnet:
+
 Art. 1
 
 Saldosteuersätze nach Branchen und Tätigkeiten
@@ -64,7 +63,7 @@ SR 641.201
 
 Steuern
 
-Anhang
+Anhang4
 (Art. 1)
 
 Liste der Saldosteuersätze nach Branchen und Tätigkeiten
@@ -73,13 +72,15 @@ Branchen und Tätigkeiten
 Abbruchunternehmen
 Abdichtungen aller Art
 Abschleppdienst
-Aerobic: Anbieten, ohne eigenes
-Fitnessstudio
 Akkordunternehmen/Anschläger im
 Baugewerbe
 Alarmaufschaltungen: alle Umsätze
 einschliesslich Entschädigungen für
 Fehlalarme
+Alkoholische Getränke: Handel,
+sofern nicht steuerbelastet bezogen
+Alkoholische Getränke: Handel,
+sofern steuerbelastet bezogen
 Altmaterial: Handel
 Anbieten von kostenpflichtigen
 Mehrwertdiensten, namentlich unter
@@ -91,15 +92,14 @@ Antiquitäten: Handel
 Anwaltsbüro
 Apotheke*
 Apparatebau
-Aqua-Fit: Anbieten, ohne eigenes
-Schwimmbad
-Architekturbüro
+Architekturbüro, einschliesslich
+Bauleitung
 Arztpraxis: Verkauf von Medikamenten und Verbandsmaterial*
 Aufbewahrungsleistungen
 Aufzüge: Service und Unterhalt
 Auto-Elektro-Werkstatt
-Auto-Karosseriespenglerei*
-Auto-Malerei/Auto-Spritzwerk*
+
+4
 
 2
 
@@ -111,15 +111,42 @@ SSS
 4,4 %
 4,4 %
 6,7 %
-6,7 %
 6,1 %
+6,7 %
+1,3 %
 4,4 %
 4,4 %
 
 Handel mit Parfümerieartikeln
 
-Andere Leistungen, die zum
-Normalsatz steuerbar sind
+Lieferung von Gegenständen
+zum Normalsatz
+
+2,9 %
+3,7 %
+5,2 %
+5,2 %
+6,1 %
+0,6 %
+3,7 %
+6,1 %
+0,6 %
+5,2 %
+5,2 %
+2,9 %
+
+Bereinigt gemäss Ziff. I der V der ESTV vom 17. Nov. 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 4619).
+
+Höhe der Saldosteuersätze nach Branchen und Tätigkeiten. V der ESTV
+
+641.202.62
+
+Branchen und Tätigkeiten
+
+Nebentätigkeiten bei Mischbranchen
+
+Auto-Karosseriespenglerei*
 
 Mechanische und elektrische
 Arbeiten an Fahrzeugen; Pneuhandel
@@ -127,26 +154,7 @@ Mechanische und elektrische
 Arbeiten an Fahrzeugen;
 Pneuhandel
 
-2,9 %
-3,7 %
-5,2 %
-5,2 %
-6,1 %
-0,6 %
-3,7 %
-6,7 %
-6,1 %
-0,6 %
-5,2 %
-5,2 %
-2,9 %
-4,4 %
-4,4 %
-
-Höhe der Saldosteuersätze nach Branchen und Tätigkeiten
-
-Branchen und Tätigkeiten
-
+Auto-Malerei/Auto-Spritzwerk*
 Auto-Neuwagen: Handel
 Auto-Occasionen bis 3,5 t: Handel
 Auto-Reparaturwerkstätte*
@@ -154,7 +162,7 @@ Autoverwertung
 Autowaschanlage
 Bäckerei*
 Baggerunternehmen
-Bankdienstleistungen
+Bankdienstleistungen/Finanzdienstleistungen
 Bar: Leistungen, die zum Normalsatz
 steuerbar sind
 Baugeschäft
@@ -178,15 +186,6 @@ Parahotellerie: Übernachtung mit
 Frühstück
 Beizwerkstatt
 Bergführertätigkeit
-Berufssport
-Bestattungen
-Betäubungsmittel: Handel
-Betäubungsmittel: Herstellung
-Bibliothek: Ausleihe von Büchern
-
-641.202.62
-
-Nebentätigkeiten bei Mischbranchen
 
 Karosseriearbeiten; Automalerarbeiten; Pneuhandel
 
@@ -195,6 +194,8 @@ zum Normalsatz steuerbar sind
 
 SSS
 
+4,4 %
+4,4 %
 0,6 %
 0,6 %
 2,9 %
@@ -221,21 +222,21 @@ gebrauchten Gegenständen
 2,1 %
 6,1 %
 6,1 %
-6,1 %
-3,7 %
-6,7 %
-6,7 %
-0,6 %
-
 3
 
 641.202.62
 
 Branchen und Tätigkeiten
 
+Berufssport
+Bestattungen
+Betäubungsmittel: Handel
+Betäubungsmittel: Herstellung
+Bibliothek: Ausleihe von Büchern
 Bibliothek: Zum Normalsatz steuerbare Leistungen wie die Ausleihe von
 DVDs, CDs und Videokassetten
 Bijouterie-/Uhrengeschäft*
+Bildhauerei aller Art: reine Bearbeitungen
 Billardcenter
 Blitzschutzanlagen: Lieferung mit
 Installation
@@ -260,12 +261,6 @@ Buchbinderei: Binden von zum reduzierten Satz steuerbaren Gegenständen
 Bücherrestaurationsatelier
 Buchhaltungsbüro
 Buchhandlung
-Buchverlag: Leistungen, die zum
-reduzierten Satz steuerbar sind
-Büromaschinen: Handel*
-Bus- und Carunternehmen
-Callcenter
-
 4
 
 Steuern
@@ -274,10 +269,16 @@ Nebentätigkeiten bei Mischbranchen
 
 SSS
 
+6,1 %
+3,7 %
+6,7 %
+6,7 %
+0,6 %
 3,7 %
 Reparatur- und Servicearbeiten
 
 2,1 %
+6,1 %
 5,2 %
 3,7 %
 
@@ -301,20 +302,16 @@ zum Normalsatz steuerbar sind
 1,3 %
 6,1 %
 0,6 %
-0,6 %
 
-Reparatur- und Servicearbeiten;
-Vermietungen; Handel mit
-gebrauchten Gegenständen
-
-2,1 %
-4,4 %
-5,2 %
-
-Höhe der Saldosteuersätze nach Branchen und Tätigkeiten
+Höhe der Saldosteuersätze nach Branchen und Tätigkeiten. V der ESTV
 
 Branchen und Tätigkeiten
 
+Buchverlag: Leistungen, die zum
+reduzierten Satz steuerbar sind
+Büromaschinen: Handel*
+Bus- und Carunternehmen
+Callcenter
 Camping: gastgewerbliche Leistungen
 Camping: sämtliche campingbezogenen Tätigkeiten ohne gastgewerbliche
 Leistungen
@@ -343,13 +340,6 @@ und Pläne
 Dolmetscherleistungen
 Drechslerei
 Dreschgenossenschaft: Erntearbeiten
-Dreschgenossenschaft: Maschinenvermietung
-Drogerie*
-Druckerei, soweit nicht anderswo
-genannt
-Druckvorstufenbetrieb
-Dünger: Handel
-Dünger: Herstellung
 
 641.202.62
 
@@ -357,6 +347,14 @@ Nebentätigkeiten bei Mischbranchen
 
 SSS
 
+0,6 %
+Reparatur- und Servicearbeiten;
+Vermietungen; Handel mit
+gebrauchten Gegenständen
+
+2,1 %
+4,4 %
+5,2 %
 5,2 %
 2,1 %
 
@@ -382,20 +380,22 @@ gebrauchten Gegenständen
 6,1 %
 3,7 %
 0,1 %
-2,9 %
-Lieferung von Parfümeriewaren
 
-1,3 %
-3,7 %
-5,2 %
-0,1 %
-0,1 %
 5
 
 641.202.62
 
 Branchen und Tätigkeiten
 
+Dreschgenossenschaft: Maschinenvermietung
+Drogerie*
+Druckerei, soweit nicht anderswo
+genannt
+Druckerei: Leistungen, die zum
+reduzierten Satz steuerbar sind
+Druckvorstufenbetrieb
+Dünger: Handel
+Dünger: Herstellung
 Edelsteinfasserei
 EDV-Serviceleistungen/EDVBeratungen
 Einrahmungen
@@ -419,17 +419,7 @@ Ferienwohnungen: Vermietung
 Feuerlöscher: Lieferung und Unterhalt
 Film- und Videoverleih
 Filmproduktion
-Finanzdienstleistungen
-Fitness-Center, mit Ausnahme der
-gastgewerblichen Leistungen
-Flugbetrieb: Flüge mit Fluggeräten
-wie Flugzeug, Helikopter, Ballon,
-Gleitschirm
-Flugzeugunterhalt
-Formenbau
-Forschung
-Forstwirtschaftliche Arbeiten
-Fotogeschäft*
+Fitness-Center: sämtliche branchenüblichen Leistungen
 
 6
 
@@ -439,6 +429,15 @@ Nebentätigkeiten bei Mischbranchen
 
 SSS
 
+2,9 %
+Lieferung von Parfümeriewaren
+
+1,3 %
+3,7 %
+0,1 %
+5,2 %
+0,1 %
+0,1 %
 6,1 %
 6,1 %
 3,7 %
@@ -458,23 +457,20 @@ SSS
 4,4 %
 3,7 %
 3,7 %
-6,1 %
 4,4 %
-2,9 %
 
-Alle branchenüblichen Leistungen, die nicht den Handel mit
-neuen Gegenständen betreffen
-
-2,9 %
-4,4 %
-5,2 %
-4,4 %
-2,1 %
-
-Höhe der Saldosteuersätze nach Branchen und Tätigkeiten
+Höhe der Saldosteuersätze nach Branchen und Tätigkeiten. V der ESTV
 
 Branchen und Tätigkeiten
 
+Flugbetrieb: Flüge mit Fluggeräten
+wie Flugzeug, Helikopter, Ballon,
+Gleitschirm
+Flugzeugunterhalt
+Formenbau
+Forschung
+Forstwirtschaftliche Arbeiten
+Fotogeschäft*
 Fotografinnen und Fotografen
 Fotokopien
 Foto-Labor
@@ -503,6 +499,55 @@ Urproduktion, die zum reduzierten
 Satz steuerbar sind*
 Gas wie Propan oder Butan: Handel in
 Flaschen
+
+641.202.62
+
+Nebentätigkeiten bei Mischbranchen
+
+SSS
+
+2,9 %
+
+Alle branchenüblichen Leistungen, die nicht den Handel mit
+neuen Gegenständen betreffen
+
+2,9 %
+4,4 %
+5,2 %
+4,4 %
+2,1 %
+5,2 %
+3,7 %
+3,7 %
+5,2 %
+5,2 %
+5,2 %
+5,2 %
+6,7 %
+6,7 %
+5,2 %
+0,1 %
+0,1 %
+5,2 %
+6,1 %
+4,4 %
+0,6 %
+4,4 %
+
+Lieferung von Gegenständen, die
+zum Normalsatz steuerbar sind
+
+4,4 %
+0,6 %
+
+2,1 %
+
+7
+
+641.202.62
+
+Branchen und Tätigkeiten
+
 Gastgewerblicher Betrieb: Leistungen,
 die zum Normalsatz steuerbar sind
 Gastgewerblicher Betrieb: Leistungen,
@@ -512,51 +557,6 @@ Gebäudereinigungen
 Gebrauchtwaren: Handel
 Geigenbau
 Gemüse: Handel
-
-641.202.62
-
-Nebentätigkeiten bei Mischbranchen
-
-SSS
-
-5,2 %
-3,7 %
-3,7 %
-5,2 %
-5,2 %
-5,2 %
-5,2 %
-6,7 %
-6,7 %
-5,2 %
-0,1 %
-0,1 %
-5,2 %
-6,1 %
-4,4 %
-0,6 %
-4,4 %
-
-Lieferung von Gegenständen, die
-zum Normalsatz steuerbar sind
-
-4,4 %
-0,6 %
-
-2,1 %
-5,2 %
-2,1 %
-6,1 %
-4,4 %
-4,4 %
-0,6 %
-
-7
-
-641.202.62
-
-Branchen und Tätigkeiten
-
 Gemüsebaubetrieb: Verkauf von im
 eigenen Betrieb gewonnenen Erzeugnissen der Urproduktion, die zum
 reduzierten Satz steuerbar sind
@@ -565,12 +565,14 @@ GU-Vertrags
 Geometerbüro
 Gerüstbau: Vermietung mit Montage
 Getränke: Handel*
+
 Giesserei
 Gipserei
 Glasbläserei
 Glaserei: Lieferung mit Einbau
 Goldschmiede-Atelier
-Grabstein-Bildhauerei
+Grabstein-Bildhauerei: Lieferung
+mit Bearbeitung
 Grabunterhalt
 Grafikatelier
 Gravier-Atelier: Gravuren
@@ -579,15 +581,6 @@ graviert werden
 Hafnerei
 Handel mit zum Normalsatz steuerbaren Gegenständen, soweit nicht
 anderswo genannt
-Handel mit zum reduzierten Satz
-steuerbaren Gegenständen, soweit
-nicht anderswo genannt
-Haushaltgeräte: Handel*
-Haushalthilfe
-Hauswartungen
-Heizöl: Handel
-Heizungen und Lüftungen: Lieferung
-mit Montage sowie Service
 
 8
 
@@ -597,16 +590,25 @@ Nebentätigkeiten bei Mischbranchen
 
 SSS
 
+5,2 %
+2,1 %
+6,1 %
+4,4 %
+4,4 %
+0,6 %
 0,1 %
 
 2,9 %
 
-Lieferung von Gegenständen, die
-zum Normalsatz steuerbar sind
+Lieferung von Gegenständen,
+die zum Normalsatz steuerbar
+sind und steuerbelastet bezogen
+wurden
 
 6,1 %
 5,2 %
 0,6 %
+
 3,7 %
 5,2 %
 3,7 %
@@ -619,22 +621,20 @@ zum Normalsatz steuerbar sind
 2,1 %
 2,9 %
 2,1 %
-0,6 %
 
-Reparatur- und Servicearbeiten;
-Vermietungen; Handel mit
-gebrauchten Gegenständen
-
-2,1 %
-6,7 %
-6,1 %
-0,6 %
-2,9 %
-
-Höhe der Saldosteuersätze nach Branchen und Tätigkeiten
+Höhe der Saldosteuersätze nach Branchen und Tätigkeiten. V der ESTV
 
 Branchen und Tätigkeiten
 
+Handel mit zum reduzierten Satz
+steuerbaren Gegenständen, soweit
+nicht anderswo genannt
+Haushaltgeräte: Handel*
+Haushalthilfe
+Hauswartungen
+Heizöl: Handel
+Heizungen und Lüftungen: Lieferung
+mit Montage sowie Service
 Herstellung von zum Normalsatz
 steuerbaren Gegenständen, soweit
 nicht anderswo genannt; gilt nicht für
@@ -645,7 +645,8 @@ nicht anderswo genannt; gilt nicht für
 reine Bearbeitungen und Lohnarbeiten
 Holz aus eigenem Wald: Verkauf
 Holz: Handel
-Holzbildhauerei/Holzschnitzerei
+Holzbildhauerei/Holzschnitzerei:
+Lieferung mit Bearbeitung
 Holzschnitzel, die zum Normalsatz
 steuerbar sind: Handel
 Holzschnitzel, die zum reduzierten
@@ -659,27 +660,27 @@ Hufschmiede
 Hundesalon
 Hundezucht
 Informatikdienstleistungen
-Ingenieurbüro
+Ingenieurbüro, einschliesslich
+Bauleitung
 Inkassobüro
 Innenarchitekturbüro
-Innendekorationen/Sattlerei
-Inneneinrichtungen: Handel
-Internet: Werbeeinnahmen
-Internet-Anbieter/Provider
-Internet-Café
-Internet-Dienstleistungen wie
-Web-Design, Hosting, DomainRegistrierung, Betreiben einer
-Datenbank
-Isolierungen
-Journalismus
-Kabelnetzbetreiber
-
-Nebentätigkeiten bei Mischbranchen
 
 641.202.62
 
+Nebentätigkeiten bei Mischbranchen
+
 SSS
 
+0,6 %
+Reparatur- und Servicearbeiten;
+Vermietungen; Handel mit
+gebrauchten Gegenständen
+
+2,1 %
+6,7 %
+6,1 %
+0,6 %
+2,9 %
 3,7 %
 
 0,1 %
@@ -699,22 +700,23 @@ SSS
 6,1 %
 6,1 %
 6,1 %
-2,9 %
-2,1 %
-4,4 %
-3,7 %
-5,2 %
-6,1 %
-
-4,4 %
-6,1 %
-2,1 %
 9
 
 641.202.62
 
 Branchen und Tätigkeiten
 
+Innendekorationen/Sattlerei
+Inneneinrichtungen: Handel
+Internet: Werbeeinnahmen
+Internet-Anbieter/Provider
+Internet-Café
+Internet-Dienstleistungen wie
+Web-Design, Hosting, DomainRegistrierung, Betreiben einer
+Datenbank
+Isolierungen
+Journalismus
+Kabelnetzbetreiber
 Kalibrieren von Gegenständen aller
 Art
 Kälte-, Klimaanlagen: Lieferung mit
@@ -738,17 +740,7 @@ Pacht nach der Abbaumenge bemessen
 wird und kein Eintrag im Grundbuch
 vorhanden ist
 Kinesiologiepraxis
-Kiosk: alle Umsätze mit Ausnahme
-der Provisionseinnahmen
-Kiosk: Provisionseinnahmen
-Klavierstimmen, eingeschlossen
-Reparaturen
-Kleideränderungsatelier
-Klima-, Lüftungsanlagen: Reinigen
-Kolonialwaren: Handel*
-Konditorei*
-Konfektionsgeschäft: Handel mit
-Bekleidung
+
 10
 
 Steuern
@@ -757,6 +749,16 @@ Nebentätigkeiten bei Mischbranchen
 
 SSS
 
+2,9 %
+2,1 %
+4,4 %
+3,7 %
+5,2 %
+6,1 %
+
+4,4 %
+6,1 %
+2,1 %
 6,1 %
 2,9 %
 6,1 %
@@ -779,25 +781,29 @@ sind
 6,7 %
 
 6,1 %
-0,6 %
-6,7 %
-5,2 %
 
-Lieferung von Gegenständen, die
-zum Normalsatz steuerbar sind
-Lieferung von Gegenständen, die
-zum Normalsatz steuerbar sind
-
-5,2 %
-5,2 %
-0,6 %
-0,6 %
-2,1 %
-
-Höhe der Saldosteuersätze nach Branchen und Tätigkeiten
+Höhe der Saldosteuersätze nach Branchen und Tätigkeiten. V der ESTV
 
 Branchen und Tätigkeiten
 
+Kiosk: alle branchenüblichen Umsätze
+mit Ausnahme der Einnahmen aus
+Provisionen und Agenturtätigkeit
+Kiosk: Einnahmen aus Provisionen
+und Agenturtätigkeit
+Klavierstimmen, eingeschlossen
+Reparaturen
+Kleideränderungsatelier
+Klima-, Lüftungsanlagen: Reinigen
+Kolonialwaren: Handel*
+Konditorei*
+Konfektionsgeschäft: Handel mit
+Bekleidung
+Körpertherapie, soweit nicht anderswo
+genannt
+Körpertraining mit Instruktion wie
+Aqua-Fit, Aerobic, Pilates, Zumba,
+Yoga
 Kosmetiksalon
 Kosmetische Produkte: Handel
 Kosmetische Produkte: Herstellung
@@ -813,12 +819,66 @@ Namen und auf fremde Rechnung
 Kunsthandwerk
 Kunststoffe und Kunststoffwaren:
 Herstellung
-Kurier-/Express-/Paketdienst
 Kürschnerei
 Labor
 Lagerung von Gegenständen aller Art
-Landmaschinen: sämtliche branchenüblichen Tätigkeiten
+Landmaschinen: sämtliche branchenüblichen Tätigkeiten*
+
+641.202.62
+
+Nebentätigkeiten bei Mischbranchen
+
+SSS
+
+0,6 %
+6,7 %
+5,2 %
+
+Lieferung von Gegenständen, die
+zum Normalsatz steuerbar sind
+Lieferung von Gegenständen, die
+zum Normalsatz steuerbar sind
+
+5,2 %
+5,2 %
+0,6 %
+0,6 %
+2,1 %
+6,1 %
+6,1 %
+5,2 %
+2,1 %
+3,7 %
+2,9 %
+3,7 %
+3,7 %
+5,2 %
+6,1 %
+5,2 %
+3,7 %
+
+Reparatur- und Servicearbeiten
+
+3,7 %
+5,2 %
+5,2 %
+1,3 %
+
+11
+
+641.202.62
+
+Steuern
+
+Branchen und Tätigkeiten
+
+Nebentätigkeiten bei Mischbranchen
+
 Landwirtschaftliche Genossenschaft*
+
+Lieferung von Gegenständen, die
+zum Normalsatz steuerbar sind
+
 Landwirtschaftliche Lohnarbeiten:
 zum reduzierten Satz steuerbare
 Arbeiten mit eigenen Maschinen
@@ -836,51 +896,6 @@ Lehrmittel, die zum reduzierten Satz
 steuerbar sind: Handel
 Leitungsisolierungen
 Lichtpausen: Herstellung
-
-641.202.62
-
-Nebentätigkeiten bei Mischbranchen
-
-SSS
-
-5,2 %
-2,1 %
-3,7 %
-2,9 %
-3,7 %
-3,7 %
-5,2 %
-6,1 %
-5,2 %
-3,7 %
-5,2 %
-3,7 %
-5,2 %
-5,2 %
-1,3 %
-Leistungen, die zum Normalsatz
-steuerbar sind
-
-0,1 %
-0,1 %
-1,3 %
-0,1 %
-
-Lieferung von Gegenständen, die
-zum Normalsatz steuerbar sind
-
-0,1 %
-0,6 %
-2,1 %
-0,6 %
-4,4 %
-4,4 %
-11
-
-641.202.62
-
-Branchen und Tätigkeiten
-
 Liegenschaften: Vermittlung
 Liegenschaften: Verwaltung
 Lizenzeinnahmen
@@ -898,6 +913,43 @@ Lohnsägerei
 Malerei/Tapeziererei
 Markt-Kaufleute: Handel mit Gegenständen, die zum Normalsatz steuerbar
 sind
+
+12
+
+SSS
+
+0,1 %
+0,1 %
+1,3 %
+0,1 %
+
+Lieferung von Gegenständen, die
+zum Normalsatz steuerbar sind
+
+0,1 %
+0,6 %
+2,1 %
+0,6 %
+4,4 %
+4,4 %
+6,1 %
+6,1 %
+5,2 %
+2,1 %
+6,1 %
+6,7 %
+1,3 %
+5,2 %
+1,3 %
+1,3 %
+5,2 %
+5,2 %
+2,1 %
+
+Höhe der Saldosteuersätze nach Branchen und Tätigkeiten. V der ESTV
+
+Branchen und Tätigkeiten
+
 Markt-Kaufleute: Handel mit Gegenständen, die zum reduzierten Satz
 steuerbar sind
 Marroni: Verkauf
@@ -913,48 +965,6 @@ Massagepraxen aller Art
 Maurerarbeiten
 Maurerarbeiten: reine Akkordarbeiten
 Mechanische Werkstätte*
-
-12
-
-Steuern
-
-Nebentätigkeiten bei Mischbranchen
-
-SSS
-
-6,1 %
-6,1 %
-5,2 %
-2,1 %
-6,1 %
-6,7 %
-1,3 %
-5,2 %
-1,3 %
-1,3 %
-5,2 %
-5,2 %
-2,1 %
-0,6 %
-0,6 %
-4,4 %
-3,7 %
-2,9 %
-0,1 %
-2,9 %
-0,1 %
-
-Handel; Lohnarbeiten
-
-6,1 %
-4,4 %
-6,7 %
-3,7 %
-
-Höhe der Saldosteuersätze nach Branchen und Tätigkeiten
-
-Branchen und Tätigkeiten
-
 Melkmaschinen: Lieferung mit
 Installation
 Messungen aller Art
@@ -968,7 +978,69 @@ Molkerei*
 Montagearbeiten ausserhalb
 des Baugewerbes
 Motoren: Handel*
+
+641.202.62
+
+Nebentätigkeiten bei Mischbranchen
+
+SSS
+
+0,6 %
+0,6 %
+4,4 %
+3,7 %
+2,9 %
+0,1 %
+2,9 %
+0,1 %
+
+Handel; Lohnarbeiten
+
+Handel mit Gegenständen, die
+zum reduzierten Satz steuerbar
+sind
+
+Handel mit Gegenständen, die
+zum reduzierten Satz steuerbar
+sind
+
+6,1 %
+4,4 %
+6,7 %
+3,7 %
+2,1 %
+6,1 %
+3,7 %
+0,1 %
+2,1 %
+5,2 %
+5,2 %
+6,7 %
+0,1 %
+6,1 %
+
+Reparatur- und Servicearbeiten;
+Vermietungen; Handel mit
+gebrauchten Gegenständen
+
+2,1 %
+
+13
+
+641.202.62
+
+Steuern
+
+Branchen und Tätigkeiten
+
+Nebentätigkeiten bei Mischbranchen
+
 Motorgeräte: Handel*
+
+Reparatur- und Servicearbeiten;
+Vermietungen; Handel mit
+gebrauchten Gegenständen
+
 Mühle
 Musikautomaten: Betrieb
 Musikinstrumente: Bau
@@ -984,46 +1056,32 @@ Niederspannungskontrollen
 Notariat
 Oberflächenveredelung, -bearbeitung
 von Uhrenbestandteilen und Schmuck
+Oberflächenveredelung, soweit nicht
+anderswo genannt
+Ofenbau
+Öl- und Gasbrennerservice,
+eingeschlossen Installationen
+Optikergeschäft: sämtliche branchenüblichen Tätigkeiten
+Orgelbau, eingeschlossen Reparaturen
+Orgelstimmen, eingeschlossen Reparaturen
+Orientteppiche: Handel
+Orthopädische Werkstätte: mit
+mindestens 10 % Handel
+Orthopädische Werkstätte: reine
+Herstellung
+Outdoor-Aktivitäten, soweit nicht
+anderswo genannt: Anbieten
+Paintball: Anbieten
 
-641.202.62
-
-Nebentätigkeiten bei Mischbranchen
-
-SSS
-
-2,1 %
-
-Handel mit Gegenständen, die
-zum reduzierten Satz steuerbar
-sind
-
-Handel mit Gegenständen, die
-zum reduzierten Satz steuerbar
-sind
-
-6,1 %
-3,7 %
-0,1 %
-2,1 %
-5,2 %
-5,2 %
-6,7 %
-0,1 %
-6,1 %
-
-Reparatur- und Servicearbeiten;
-Vermietungen; Handel mit
-gebrauchten Gegenständen
-Reparatur- und Servicearbeiten;
-Vermietungen; Handel mit
-gebrauchten Gegenständen
+14
 
 Reparatur- und Servicearbeiten;
 Stimmen; Vermietungen; Handel
 mit Musikalien; Handel mit
 gebrauchten Gegenständen
 
-2,1 %
+SSS
+
 2,1 %
 0,1 %
 3,7 %
@@ -1042,41 +1100,31 @@ Handel mit gebrauchten Gegenständen
 6,1 %
 6,1 %
 6,1 %
+4,4 %
+2,9 %
+4,4 %
+3,7 %
+4,4 %
+4,4 %
+2,1 %
+3,7 %
+4,4 %
+3,7 %
+3,7 %
 
-13
+Höhe der Saldosteuersätze nach Branchen und Tätigkeiten. V der ESTV
 
 641.202.62
 
 Branchen und Tätigkeiten
 
-Steuern
-
 Nebentätigkeiten bei Mischbranchen
 
-SSS
-
-Oberflächenveredelung, soweit nicht
-anderswo genannt
-Ofenbau
-Öl- und Gasbrennerservice,
-eingeschlossen Installationen
-Optikergeschäft: sämtliche branchenüblichen Tätigkeiten
-Orgelbau, eingeschlossen Reparaturen
-Orgelstimmen, eingeschlossen Reparaturen
-Orientteppiche: Handel
-Orthopädische Werkstätte: mit
-mindestens 10 % Handel
-
-4,4 %
-
-Orthopädische Werkstätte: reine
-Herstellung
-Outdoor-Aktivitäten, soweit nicht
-anderswo genannt: Anbieten
-Paintball: Anbieten
 Papeterie*
 
-4,4 %
+Lieferung von Gegenständen, die
+zum reduzierten Satz steuerbar
+sind
 
 Parahotellerie: Leistungen, die zum
 Normalsatz steuerbar sind
@@ -1085,7 +1133,9 @@ Sondersatz für Beherbergung steuerbar
 sind
 Parfümerie: Handel
 Parkett: Lieferung mit Verlegen
-Parkplätze: Vermietung
+Parkplätze im Freien oder in Unterständen: Vermietung
+Parkplätze in und auf Gebäuden:
+Vermietung
 Party-Service: Lieferung von alkoholischen Getränken ohne Serviceleistung
 bei der Kundin oder beim Kunden
 Party-Service: Lieferung von Nahrungsmitteln ohne Serviceleistung bei
@@ -1095,43 +1145,6 @@ der Kundin oder beim Kunden
 Patente: Handel
 Patenteinnahmen
 Pelzhandel und Kürschnerei*
-14
-
-2,9 %
-4,4 %
-3,7 %
-4,4 %
-4,4 %
-2,1 %
-3,7 %
-
-3,7 %
-
-Lieferung von Gegenständen, die
-zum reduzierten Satz steuerbar
-sind
-
-3,7 %
-2,1 %
-5,2 %
-2,1 %
-2,1 %
-3,7 %
-3,7 %
-1,3 %
-0,1 %
-5,2 %
-
-Kürschnerarbeiten
-
-2,1 %
-5,2 %
-2,9 %
-
-Höhe der Saldosteuersätze nach Branchen und Tätigkeiten
-
-Branchen und Tätigkeiten
-
 Personalverleih
 Perücken: Herstellung
 Pferde: Handel
@@ -1146,7 +1159,51 @@ Plakatwände: Nutzungsrecht
 Plandruckerei
 Plattenlegerei
 Plattenlegerei: reine Lohnarbeiten
+
+SSS
+
+2,1 %
+5,2 %
+2,1 %
+2,1 %
+3,7 %
+5,2 %
+3,7 %
+1,3 %
+0,1 %
+5,2 %
+
+Kürschnerarbeiten
+
+2,1 %
+5,2 %
+2,9 %
+6,7 %
+3,7 %
+0,6 %
+4,4 %
+0,1 %
+1,3 %
+0,1 %
+5,2 %
+3,7 %
+4,4 %
+6,7 %
+
+15
+
+641.202.62
+
+Steuern
+
+Branchen und Tätigkeiten
+
+Nebentätigkeiten bei Mischbranchen
+
 Pneu: Handel*
+
+Montagearbeiten; Reparaturarbeiten
+
 Polierwerkstatt
 Polsterei
 Postagentur: Vergütung durch die
@@ -1165,27 +1222,23 @@ Reinigungsunternehmen
 Reisebüro: reiner Retailer
 Reiseveranstalter
 Reitstall
-
-641.202.62
-
-Nebentätigkeiten bei Mischbranchen
+Reparaturen aller Art, soweit nicht
+anderswo genannt
+Restaurant: Leistungen, die zum
+Normalsatz steuerbar sind
+Restaurationsatelier
+Rollladen und Storen: Lieferung mit
+Montage*
+Sägerei
+Sandstrahlerei
+Sanitäre Installationen: Lieferung mit
+Montage, Service, Reparaturen
+Sanitätsgeschäft: Handel mit Gehhilfen, Rollstühlen, Badehilfen, Verbandsmaterial und anderen Sanitätsartikeln*
+Sauna, ohne Erotiksauna
+16
 
 SSS
 
-6,7 %
-3,7 %
-0,6 %
-4,4 %
-0,1 %
-1,3 %
-0,1 %
-
-Montagearbeiten; Reparaturarbeiten
-
-5,2 %
-3,7 %
-4,4 %
-6,7 %
 2,1 %
 6,1 %
 2,9 %
@@ -1213,26 +1266,27 @@ Handel mit gebrauchten Gegenständen
 0,6 %
 2,1 %
 4,4 %
+3,7 %
+5,2 %
 
-15
+Reparaturen
 
-641.202.62
+5,2 %
+2,9 %
+3,7 %
+4,4 %
+2,9 %
+
+Reparaturen
+
+2,9 %
+
+3,7 %
+
+Höhe der Saldosteuersätze nach Branchen und Tätigkeiten. V der ESTV
 
 Branchen und Tätigkeiten
 
-Reparaturen aller Art, soweit nicht
-anderswo genannt
-Restaurant: Leistungen, die zum
-Normalsatz steuerbar sind
-Restaurationsatelier
-Rollladen und Storen: Lieferung mit
-Montage*
-Sägerei
-Sandstrahlerei
-Sanitäre Installationen: Lieferung mit
-Montage, Service, Reparaturen
-Sanitätsgeschäft: Handel mit Gehhilfen, Rollstühlen, Badehilfen, Verbandsmaterial und anderen Sanitätsartikeln*
-Sauna, ohne Erotiksauna
 Schädlingsbekämpfung
 Schaufensterdekorationsatelier
 Schleifwerkstätte
@@ -1256,30 +1310,29 @@ Siebdruck
 Silberschmuck: Herstellung
 Ski-/Snowboardservice
 Skilift
-16
-
-Steuern
+Software: Programmierung/
+Entwicklung
+Solarium
+Souvenirartikel und Geschenke:
+Handel
+Spenglerei
+Spielautomaten: Betrieb von
+Geschicklichkeitsspielautomaten
+Spielsalon
+Spinnerei
+Sponsoringeinnahmen
+Sportanlagen wie Schwimmbad,
+Kunsteisbahn, Minigolfanlage,
+Kartbahn: alle branchenüblichen
+Umsätze mit Ausnahme jener aus
+gastgewerblichen Leistungen
 
 Nebentätigkeiten bei Mischbranchen
 
+641.202.62
+
 SSS
 
-3,7 %
-5,2 %
-
-Reparaturen
-
-5,2 %
-2,9 %
-3,7 %
-4,4 %
-2,9 %
-
-Reparaturen
-
-2,9 %
-
-3,7 %
 5,2 %
 4,4 %
 4,4 %
@@ -1301,30 +1354,35 @@ Reparaturen
 3,7 %
 5,2 %
 3,7 %
+6,1 %
+3,7 %
+2,1 %
+3,7 %
+3,7 %
+5,2 %
+3,7 %
+6,1 %
+3,7 %
 
-Höhe der Saldosteuersätze nach Branchen und Tätigkeiten
+17
+
+641.202.62
+
+Steuern
 
 Branchen und Tätigkeiten
 
-Software: Programmierung/
-Entwicklung
-Solarium
-Souvenirartikel und Geschenke:
-Handel
-Spenglerei
-Spielautomaten: Betrieb von
-Geschicklichkeitsspielautomaten
-Spielsalon
-Spinnerei
-Spirituosen: Handel
-Sponsoringeinnahmen
-Sportanlagen wie Schwimmbad,
-Kunsteisbahn, Minigolfanlage, Kartbahn: alle Umsätze mit Ausnahme
-jener aus gastgewerblichen Leistungen
+Nebentätigkeiten bei Mischbranchen
+
 Sportgeschäft*
+
+Reparatur- und Servicearbeiten;
+Vermietungen; Handel mit
+gebrauchten Gegenständen
+
 Stadion-/Bandenwerbung: Einnahmen
-Standbau
-Steinbildhauerei
+Standbau; gilt nicht für reine Montage
+Steinbildhauerei: Lieferung mit Bearbeitung
 Steinbruch
 Stickerei
 Strassenmarkierungsunternehmen
@@ -1341,27 +1399,24 @@ Normalsatz steuerbar sind
 Temporärfirma
 Teppich- und Polsterreinigung
 Teppiche: Handel
-
-641.202.62
-
-Nebentätigkeiten bei Mischbranchen
+Textilien: Handel
+Textilveredelung
+Tierarztpraxis: Behandlung von
+Kleintieren
+Tierarztpraxis: Behandlung von Vieh
+und Medikamentenverkauf
+Tiere ohne Vieh: Dressur, Ausbildung,
+Training
+Tiere, ausschliesslich Vieh: Dressur,
+Ausbildung, Training
+Tierfriedhof
+Tierheim/Tierhotel
+Tierkrematorium
+Tierpräparations-Atelier
+Tiersalon
+18
 
 SSS
-
-6,1 %
-3,7 %
-2,1 %
-3,7 %
-3,7 %
-5,2 %
-3,7 %
-1,3 %
-6,1 %
-3,7 %
-
-Reparatur- und Servicearbeiten;
-Vermietungen; Handel mit
-gebrauchten Gegenständen
 
 2,1 %
 5,2 %
@@ -1386,33 +1441,31 @@ zum Normalsatz steuerbar sind
 6,7 %
 5,2 %
 2,1 %
-17
+2,1 %
+3,7 %
+5,2 %
+0,6 %
+6,1 %
+1,3 %
+3,7 %
+5,2 %
+3,7 %
+5,2 %
+5,2 %
 
-641.202.62
+Höhe der Saldosteuersätze nach Branchen und Tätigkeiten. V der ESTV
 
 Branchen und Tätigkeiten
 
-Textilien: Handel
-Textilveredelung
-Tierarztpraxis: Behandlung von
-Kleintieren
-Tierarztpraxis: Behandlung von Vieh
-und Medikamentenverkauf
-Tiere ohne Vieh: Dressur, Ausbildung,
-Training
-Tiere, ausschliesslich Vieh: Dressur,
-Ausbildung, Training
-Tierfriedhof
-Tierheim
-Tierkrematorium
-Tierpräparations-Atelier
-Tiersalon
 Tonaufnahmestudio
 Tonträger: Handel mit neuen Tonträgern wie CDs und Kassetten
 Töpferei
 Tourenbegleitung
-Transport von Gütern, ohne Kurier-/
-Express-/Paketdienst
+Transport von Gegenständen, sofern
+mit Hilfe von Fahrrädern, Mofas oder
+Motorrädern erbracht
+Transport von Gegenständen, soweit
+nicht anderswo genannt
 Traxunternehmen
 Treibstoffverkauf auf Provisionsbasis
 Treibstoffverkauf im eigenen Namen
@@ -1430,28 +1483,27 @@ mit Installation und allenfalls Bedienung
 Vergoldungsarbeiten
 Verlag von Gegenständen, die zum
 Normalsatz steuerbar sind
-18
-
-Steuern
+Verlag: Inserateeinnahmen
+Verlag: Leistungen, die zum reduzierten Satz steuerbar sind
+Vermietung von zum Normalsatz
+steuerbaren Gegenständen, soweit
+nicht anderswo genannt
+Vermietung von zum reduzierten Satz
+steuerbaren Gegenständen, soweit
+nicht anderswo genannt
+Vermittlung von Dienstleistungen,
+soweit nicht anderswo genannt
 
 Nebentätigkeiten bei Mischbranchen
 
+641.202.62
+
 SSS
 
-2,1 %
-3,7 %
-5,2 %
-0,6 %
-6,1 %
-1,3 %
-3,7 %
-5,2 %
-3,7 %
-5,2 %
-5,2 %
 4,4 %
 2,1 %
 5,2 %
+6,1 %
 6,1 %
 4,4 %
 4,4 %
@@ -1464,25 +1516,22 @@ SSS
 5,2 %
 3,7 %
 6,1 %
+2,1 %
+3,7 %
+3,7 %
+3,7 %
+3,7 %
+0,6 %
+2,9 %
 1,3 %
-3,7 %
-3,7 %
-3,7 %
+6,1 %
 
-Höhe der Saldosteuersätze nach Branchen und Tätigkeiten
+19
+
+641.202.62
 
 Branchen und Tätigkeiten
 
-Verlag: Inserateeinnahmen
-Verlag: Leistungen, die zum reduzierten Satz steuerbar sind
-Vermietung von zum Normalsatz
-steuerbaren Gegenständen, soweit
-nicht anderswo genannt
-Vermietung von zum reduzierten Satz
-steuerbaren Gegenständen, soweit
-nicht anderswo genannt
-Vermittlung von Dienstleistungen,
-soweit nicht anderswo genannt
 Vermittlung von Gegenständen aller
 Art
 Vermittlung von Personal/Stellen/
@@ -1500,7 +1549,6 @@ Wäscherei/Glätterei
 Wasseraufbereitungsanlagen: Lieferung mit Montage sowie Service
 WC-Anlagen: Benutzungsgebühr
 Weberei
-Wein: Handel
 Weinbau
 Werbeagentur
 Werbetextbüro
@@ -1509,18 +1557,27 @@ Werkzeug-Schärferei
 Zahnarztpraxis: steuerbelastet bezogene Leistungen, die ohne Zuschlag und
 gesondert weiterfakturiert werden
 Zahntechnisches Labor
+Zäune: Herstellung, Lieferung mit
+Montage sowie Reparaturen
+Zeitschriftenverlag: Inserateeinnahmen
+Zeitschriftenverlag: Leistungen, die
+zum reduzierten Satz steuerbar sind
+Zeitungsverlag: Inserateeinnahmen
+Zeitungsverlag: Leistungen, die zum
+reduzierten Satz steuerbar sind
+Zeltbau: Vermietung mit Montage
+Zimmerei
+Zoo-Handlung: Handel mit zum
+Normalsatz steuerbaren Tieren und
+Gegenständen
+20
 
-641.202.62
+Steuern
 
 Nebentätigkeiten bei Mischbranchen
 
 SSS
 
-3,7 %
-0,6 %
-2,9 %
-1,3 %
-6,1 %
 6,1 %
 6,1 %
 6,1 %
@@ -1538,7 +1595,6 @@ Reparatur- und Servicearbeiten
 2,9 %
 5,2 %
 3,7 %
-1,3 %
 4,4 %
 5,2 %
 6,1 %
@@ -1546,39 +1602,6 @@ Reparatur- und Servicearbeiten
 4,4 %
 0,1 %
 5,2 %
-
-19
-
-641.202.62
-
-Branchen und Tätigkeiten
-
-Zäune: Herstellung, Lieferung mit
-Montage sowie Reparaturen
-Zeitschriftenverlag: Inserateeinnahmen
-Zeitschriftenverlag: Leistungen, die
-zum reduzierten Satz steuerbar sind
-Zeitungsverlag: Inserateeinnahmen
-Zeitungsverlag: Leistungen, die zum
-reduzierten Satz steuerbar sind
-Zeltbau: Vermietung mit Montage
-Zimmerei
-Zoo-Handlung: Handel mit zum
-Normalsatz steuerbaren Tieren und
-Gegenständen
-Zoo-Handlung: Handel mit zum reduzierten Satz steuerbaren Gegenständen
-Zügelunternehmen
-Zurverfügungstellen von Personal
-Zwirnerei
-
-20
-
-Steuern
-
-Nebentätigkeiten bei Mischbranchen
-
-SSS
-
 3,7 %
 3,7 %
 0,1 %
@@ -1587,7 +1610,31 @@ SSS
 3,7 %
 3,7 %
 2,1 %
+
+Höhe der Saldosteuersätze nach Branchen und Tätigkeiten. V der ESTV
+
+Branchen und Tätigkeiten
+
+Zoo-Handlung: Handel mit zum reduzierten Satz steuerbaren Gegenständen
+Zügelunternehmen
+Zurverfügungstellen von Personal
+Zwirnerei
+
+Nebentätigkeiten bei Mischbranchen
+
+641.202.62
+
+SSS
+
 0,1 %
 4,4 %
 6,7 %
 3,7 %
+
+21
+
+641.202.62
+
+22
+
+Steuern

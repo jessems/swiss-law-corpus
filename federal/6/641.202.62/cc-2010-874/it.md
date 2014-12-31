@@ -4,8 +4,8 @@ sr: "641.202.62"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/874"
 title: "Ordinanza dell'AFC del 6 dicembre 2010 concernente i valori delle aliquote saldo per settore e attività"
 lang: "it"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/874/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-874-20110101-it-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/874/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-874-20150101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,11 +15,12 @@ per settore e attività
 
 641.202.62
 
-del 6 dicembre 2010 (Stato 1° gennaio 2011)
+del 6 dicembre 2010 (Stato 1° gennaio 2015)
 
 L’Amministrazione federale delle contribuzioni (AFC),
 visto l’articolo 37 capoverso 3 della legge sull’IVA del 12 giugno 20091 (LIVA),
 ordina:
+
 Art. 1
 
 Aliquote saldo per settore e attività
@@ -63,7 +64,7 @@ RS 641.201
 
 Imposte
 
-Allegato
+Allegato4
 (art. 1)
 
 Elenco delle aliquote saldo per settore e attività
@@ -71,10 +72,7 @@ Settori e attività
 
 Acqua, apparecchi per il trattamento
 dell’–: fornitura con posa; manutenzione
-Acquafit: senza piscina propria
 Aerei: manutenzione
-Aerobica: senza centro di fitness
-proprio
 Affilatura, officine di –
 Agenzie postali: remunerazione da
 parte della Posta Svizzera
@@ -87,59 +85,64 @@ Albergheria e ristorazione: prestazioni
 imponibili all’aliquota speciale per
 l’alloggio
 Alberghi: prestazioni imponibili
-all’aliquota normale
-Alberghi: prestazioni imponibili
 all’aliquota speciale per l’alloggio
+Alberghi: prestazioni imponibili
+all’aliquota normale
 Alberi, arbusti: cura, potatura
 Alimentari: commercio*
-Alimentari: fabbricazione
-Alloggio nell’industria alberghiera
-e paralberghiera: pernottamento con
-prima colazione
-Animali, articoli per –: commercio di
-animali e beni imponibili all’aliquota
-normale
-Animali, articoli per –: commercio di
-beni imponibili all’aliquota ridotta
-Animali, cimitero per –
-2
 
 Attività secondarie nei settori misti
 
-AS
-
 2,9 %
-6,7 %
 2,9 %
-6,7 %
 4,4 %
 6,1 %
 0,1 %
 6,7 %
 5,2 %
 2,1 %
-5,2 %
 2,1 %
+5,2 %
 
 Fornitura di beni imponibili
 all’aliquota normale
 
+Alimentari: fabbricazione
+Allenamento fisico con istruzione:
+acquafit, aerobica, pilates, zumba,
+yoga ecc.
+Alloggio nell’industria alberghiera
+e paralberghiera: pernottamento con
+prima colazione
+Animali, albergo/pensioni per –
+Animali, articoli per –: commercio di
+animali e beni imponibili all’aliquota
+normale
+4
+
+2
+
+AS
+
+Aggiornato dal n. I dell’O dell’AFC del 17 nov. 2014, in vigore dal 1° gen. 2015
+(RU 2014 4619).
+
 4,4 %
 0,6 %
 0,1 %
+6,1 %
 2,1 %
+5,2 %
 2,1 %
-0,1 %
-3,7 %
 
-641.202.62
-
-Valori delle aliquote saldo per settore e attività
+Valori delle aliquote saldo per settore e attività. O dell’AFC
 
 Settori e attività
 
+Animali, articoli per –: commercio di
+beni imponibili all’aliquota ridotta
+Animali, cimitero per –
 Animali, crematorio per –
-Animali, pensioni per –
 Animali, saloni per
 Animali, salvo il bestiame: addestramento, formazione e allenamento
 Animali, unicamente bestiame:
@@ -153,8 +156,9 @@ Apparecchi automatici per i giochi
 di destrezza: gestione
 Apparecchi, fabbricazione di –
 Appartamenti di vacanza: locazione
-Architetti
 Architetti d’interni
+Architetti, compresa la direzione
+della costruzione
 Armaioli
 Armi, negozi di –*
 Arredamenti interni: commercio
@@ -170,14 +174,16 @@ commercio
 Automobili nuove: commercio
 Automobili: carrozzieri e lattonieri
 d’auto*
-Automobili: officine di riparazioni*
+
+641.202.62
 
 Attività secondarie nei settori misti
 
 AS
 
+0,1 %
 3,7 %
-5,2 %
+3,7 %
 5,2 %
 6,1 %
 1,3 %
@@ -189,14 +195,14 @@ di beni usati
 
 2,1 %
 3,7 %
-
-Lavori di riparazione
-e manutenzione
-
 3,7 %
 2,1 %
 6,1 %
 6,1 %
+
+Lavori di riparazione
+e manutenzione
+
 3,7 %
 2,1 %
 2,1 %
@@ -210,23 +216,31 @@ e manutenzione
 
 Lavori meccanici ed elettrici su
 veicoli; commercio di pneumatici
-Lavori di carrozzieri; lavori di
-verniciatori e spruzzatori d’auto;
-commercio di pneumatici
 
 0,6 %
 4,4 %
-2,9 %
 
 3
 
 641.202.62
 
+Imposte
+
 Settori e attività
+
+Attività secondarie nei settori misti
+
+Automobili: officine di riparazioni*
+
+Lavori di carrozzieri; lavori di
+verniciatori e spruzzatori d’auto;
+commercio di pneumatici
 
 Automobili: riciclaggio, smaltimento
 Automobili: verniciatori e spruzzatori
 d’auto*
+Autosili nonché parcheggi sotterranei
+e sopraelevati: locazione
 Avvocati
 Avvolgibili e tende: fornitura con
 posa*
@@ -235,7 +249,7 @@ di beni imponibili all’aliquota normale
 Bancarellisti di mercati: commercio
 di beni imponibili all’aliquota ridotta
 Banche dati: vendita di dati e informazioni di ogni genere
-Banche: prestazioni di servizi bancari
+Banche e operatori finanziari: prestazioni di servizi bancarie e finanziarie
 Bar: prestazioni imponibili all’aliquota
 normale
 Barche e accessori: commercio
@@ -245,6 +259,10 @@ Barche: locazione di posti di ormeggio
 Beni trovati: vendite
 Beni usati: commercio
 Bestiame: commercio
+Bevande alcoliche: commercio,
+se acquisto con IVA
+Bevande alcoliche: commercio,
+se acquisto senza IVA
 Bibite: commercio*
 Biblioteca: prestazioni imponibili
 all’aliquota normale quali il prestito
@@ -252,6 +270,49 @@ di DVD, CD e videocassette
 Biblioteche: prestito di libri
 Biciclette e motociclette, negozi di –:
 per tutte le attività usuali del settore
+4
+
+Lavori meccanici ed elettrici su
+veicoli; commercio di pneumatici
+
+AS
+
+2,9 %
+4,4 %
+4,4 %
+3,7 %
+
+Riparazioni
+
+6,1 %
+2,9 %
+2,1 %
+0,6 %
+6,1 %
+6,1 %
+5,2 %
+2,1 %
+4,4 %
+3,7 %
+6,7 %
+4,4 %
+0,6 %
+1,3 %
+6,7 %
+
+Fornitura di beni imponibili
+all’aliquota normale e acquistati
+con IVA
+
+0,6 %
+3,7 %
+0,6 %
+2,1 %
+
+Valori delle aliquote saldo per settore e attività. O dell’AFC
+
+Settori e attività
+
 Biliardo, centri di –
 Birrerie: produzione di birra alcolica
 Birrerie: produzione di birra analcolica
@@ -262,57 +323,6 @@ Bruciatori a nafta e gas: servizio,
 incl. installazione
 Calibratura di beni di ogni genere
 Callcenter
-4
-
-Imposte
-
-Attività secondarie nei settori misti
-
-Lavori meccanici ed elettrici su
-veicoli; commercio di pneumatici
-Riparazioni
-
-AS
-
-4,4 %
-4,4 %
-6,1 %
-2,9 %
-2,1 %
-0,6 %
-6,1 %
-6,1 %
-5,2 %
-2,1 %
-4,4 %
-
-Fornitura di beni imponibili
-all’aliquota normale
-
-3,7 %
-6,7 %
-4,4 %
-0,6 %
-0,6 %
-3,7 %
-0,6 %
-1,3 %
-5,2 %
-3,7 %
-0,1 %
-3,7 %
-2,1 %
-5,2 %
-4,4 %
-6,1 %
-5,2 %
-
-641.202.62
-
-Valori delle aliquote saldo per settore e attività
-
-Settori e attività
-
 Calzature, negozi di –: mero commercio
 Calzolai: riparazioni, copia di chiavi
 Camini: fornitura con posa
@@ -337,22 +347,22 @@ di calcestruzzo
 Cave di ghiaia: affitto, se è calcolato
 in base ai quantitativi estratti e se non
 vi sono iscrizioni a registro fondiario
-Cave di ghiaia: estrazione di pietre,
-pietrisco, ghiaia, sabbia
-Cave di pietra
-Chincaglierie e casalinghi, negozi di –
-Chinesiologia, studi di –
-Chioschi: ricavi da provvigioni
-Chioschi: salvo i ricavi da provvigioni
-Climatizzazione e di ventilazione,
-impianti di –: pulizia
-Collocamento temporaneo, agenzie
-di –
 
 Attività secondarie nei settori misti
 
+641.202.62
+
 AS
 
+5,2 %
+3,7 %
+0,1 %
+3,7 %
+2,1 %
+5,2 %
+4,4 %
+6,1 %
+5,2 %
 2,1 %
 3,7 %
 2,9 %
@@ -380,30 +390,28 @@ all’aliquota ridotta
 4,4 %
 2,9 %
 6,7 %
-2,9 %
-4,4 %
-2,1 %
-6,1 %
-6,7 %
-0,6 %
-5,2 %
-6,7 %
 
 5
 
 641.202.62
 
-Imposte
-
 Settori e attività
 
-Attività secondarie nei settori misti
-
+Cave di ghiaia: estrazione di pietre,
+pietrisco, ghiaia, sabbia
+Cave di pietra
+Chincaglierie e casalinghi, negozi di –
+Chinesiologia, studi di –
+Chioschi: ricavi da provvigioni
+e agenzia chiosco
+Chioschi: tutte le prestazioni usuali
+del settore salvo i ricavi da provvigioni
+e agenzia chiosco
+Climatizzazione e di ventilazione,
+impianti di –: pulizia
+Collocamento temporaneo, agenzie
+di –
 Coloniali: commercio*
-
-Fornitura di beni imponibili
-all’aliquota normale
-
 Commercio di beni imponibili
 all’aliquota normale: nella misura
 in cui non menzionato altrove
@@ -421,7 +429,6 @@ Contabilità, uffici di –
 Cooperative agricole*
 Copritetti
 Corderia
-Corrieri, espressi e pacchi, servizio –
 Cosmetici: commercio di prodotti –
 Cosmetici: fabbricazione di prodotti –
 Costruzione, imprese di –
@@ -429,6 +436,51 @@ Costumi, noleggio di –
 Cottimisti agricoli: lavori agricoli
 imponibili all’aliquota ridotta con
 macchine proprie
+6
+
+Imposte
+
+Attività secondarie nei settori misti
+
+AS
+
+2,9 %
+4,4 %
+2,1 %
+6,1 %
+6,7 %
+0,6 %
+5,2 %
+6,7 %
+Fornitura di beni imponibili
+all’aliquota normale
+
+0,6 %
+2,1 %
+0,6 %
+5,2 %
+0,1 %
+0,1 %
+2,1 %
+
+Fornitura di beni imponibili
+all’aliquota normale
+
+6,1 %
+6,1 %
+0,1 %
+3,7 %
+3,7 %
+2,1 %
+3,7 %
+4,4 %
+2,9 %
+0,1 %
+
+Valori delle aliquote saldo per settore e attività. O dell’AFC
+
+Settori e attività
+
 Cottimisti agricoli: lavori imponibili
 all’aliquota ridotta effettuati senza
 macchine proprie
@@ -441,47 +493,6 @@ Custodia
 Decapaggio, officine di –
 Decoratori d’interni e sellai
 Decoratori di vetrine, laboratori di –
-
-6
-
-AS
-
-0,6 %
-2,1 %
-0,6 %
-5,2 %
-0,1 %
-0,1 %
-2,1 %
-
-Prestazioni imponibili
-all’aliquota normale
-
-6,1 %
-6,1 %
-0,1 %
-3,7 %
-3,7 %
-5,2 %
-2,1 %
-3,7 %
-4,4 %
-2,9 %
-0,1 %
-1,3 %
-6,7 %
-3,7 %
-5,2 %
-6,1 %
-2,9 %
-4,4 %
-
-641.202.62
-
-Valori delle aliquote saldo per settore e attività
-
-Settori e attività
-
 Demolizione, imprese di –
 Dentistici, studi –: prestazioni acquisite gravate d’imposta e rifatturate
 separatamente e senza supplemento
@@ -507,21 +518,20 @@ Editori di riviste: ricavi da inserzioni
 Editori: pestazioni imponibili
 all’aliquota ridotta
 Editori: ricavi da inserzioni
-EED (elaborazione elettronica di dati):
-consulenza e manutenzione
-Elettrauto
-Elettricisti
-Elettrodomestici: commercio*
-Elettronica: fabbricazione di componenti elettronici, comandi, apparecchi
-e altri
-Eliografie: fabbricazione
-Energia segnatamente sotto forma di
-energia elettrica, gas e calore: fornitura
 
 Attività secondarie nei settori misti
 
+641.202.62
+
 AS
 
+1,3 %
+6,7 %
+3,7 %
+5,2 %
+6,1 %
+2,9 %
+4,4 %
 4,4 %
 0,1 %
 4,4 %
@@ -544,6 +554,56 @@ di profumeria
 3,7 %
 0,6 %
 3,7 %
+
+7
+
+641.202.62
+
+Settori e attività
+
+EED (elaborazione elettronica di dati):
+consulenza e manutenzione
+Elettrauto
+Elettricisti
+Elettrodomestici: commercio*
+Elettronica: fabbricazione di componenti elettronici, comandi, apparecchi
+e altri
+Eliografie: fabbricazione
+Energia segnatamente sotto forma di
+energia elettrica, gas e calore: fornitura
+Erotiche, prestazioni –: senza locali
+propri
+Escavatrici, imprese –
+Escursionistici, accompagnatori –
+Estintori: fornitura e manutenzione
+Fabbri ferrai
+Fabbri, officine di –
+Fabbricazione di beni imponibili
+all’aliquota normale, nella misura in
+cui non menzionata altrove; non applicabile alle mere lavorazioni e ai lavori
+a cottimo
+Fabbricazione di beni imponibili
+all’aliquota ridotta, nella misura in cui
+non menzionata altrove; non applicabile alle mere lavorazioni e ai lavori a
+cottimo
+Falegnami
+Farmacie*
+Ferraioli: cottimisti
+Fiduciari
+Filatura
+Filettatura: tornitura, fresatura, foratura
+con messa a disposizione di materiale
+da parte del cliente
+Film e video: locazione
+Film: produzione
+8
+
+Imposte
+
+Attività secondarie nei settori misti
+
+AS
+
 6,1 %
 
 Lavori di riparazione e manutenzione; locazione; commercio
@@ -555,66 +615,15 @@ di beni usati
 3,7 %
 4,4 %
 2,9 %
-
-7
-
-641.202.62
-
-Settori e attività
-
-Erotiche, prestazioni –: senza locali
-propri
-Escavatrici, imprese –
-Escursionistici, accompagnatori –
-Estintori: fornitura e manutenzione
-Fabbri ferrai
-Fabbri, officine di –
-Fabbricazione di beni imponibili
-all’aliquota ridotta, nella misura in cui
-non menzionata altrove; non applicabile alle mere lavorazioni e ai lavori a
-cottimo
-Fabbricazione di beni imponibili
-all’aliquota normale, nella misura in
-cui non menzionata altrove; non applicabile alle mere lavorazioni e ai lavori
-a cottimo
-Falegnami
-Farmacie*
-Ferraioli: cottimisti
-Fiduciari
-Filatura
-Filettatura: tornitura, fresatura, foratura
-con messa a disposizione di materiale
-da parte del cliente
-Film e video: locazione
-Film: produzione
-Finanziari, prestazioni di servizi –
-Fiori: negozi di –*
-Fitness, centri di –: salvo le prestazioni
-di ristorazione
-Fonderie
-Foraggi: commercio
-Foraggi: produzione
-Forestali, lavori –
-Forme, costruzione di –
-Fotocomposizione
-Fotocopie
-8
-
-Imposte
-
-Attività secondarie nei settori misti
-
-AS
-
 6,7 %
 4,4 %
 6,1 %
 4,4 %
 3,7 %
 3,7 %
-0,1 %
-
 3,7 %
+
+0,1 %
 
 Commercio di articoli
 di profumeria
@@ -625,29 +634,29 @@ di profumeria
 6,1 %
 3,7 %
 5,2 %
+3,7 %
+3,7 %
+
+Valori delle aliquote saldo per settore e attività. O dell’AFC
+
+Settori e attività
+
+Attività secondarie nei settori misti
+
+Fiori: negozi di –*
 
 Fornitura di beni imponibili
 all’aliquota normale
 
-3,7 %
-3,7 %
-6,1 %
-0,6 %
-4,4 %
-3,7 %
-0,1 %
-0,1 %
-4,4 %
-4,4 %
-5,2 %
-3,7 %
-
-641.202.62
-
-Valori delle aliquote saldo per settore e attività
-
-Settori e attività
-
+Fitness, centri di –: tutte le prestazioni
+usuali del settore
+Fonderie
+Foraggi: commercio
+Foraggi: produzione
+Forestali, lavori –
+Forme, costruzione di –
+Fotocomposizione
+Fotocopie
 Fotografi
 Fotografici, laboratori –
 Fotografici, negozi –*
@@ -674,24 +683,25 @@ di prodotti della propria azienda
 all’aliquota ridotta*
 Giardini, costruzione di –: forniture
 di piante fatturate separatamente
-Giardini, costruzione di –: salvo
-le forniture di piante fatturate separatamente
-Giardini: manutenzione di
-Gioielli d’argento: fabbricazione
-Gioiellieri e orologiai: commercio*
-Giornalismo
-Gommisti: commercio*
-Grafici
-Guide alpine, attività di –
 
-Attività secondarie nei settori misti
+641.202.62
+
+AS
+
+0,6 %
+4,4 %
 
 Tutte le prestazioni usuali del
 settore che non riguardano
 il commercio di beni nuovi
 
-AS
-
+3,7 %
+0,1 %
+0,1 %
+4,4 %
+4,4 %
+5,2 %
+3,7 %
 5,2 %
 3,7 %
 2,1 %
@@ -715,35 +725,23 @@ all’aliquota normale
 0,6 %
 
 0,6 %
-4,4 %
 
-Lavori di riparazione
-e manutenzione
-Lavori di montaggio; lavori
-di riparazione
-
-4,4 %
-3,7 %
-2,1 %
-6,1 %
-2,1 %
-5,2 %
-6,1 %
 9
 
 641.202.62
 
-Imposte
-
 Settori e attività
 
-Attività secondarie nei settori misti
-
+Giardini, costruzione di –: salvo
+le forniture di piante fatturate separatamente
+Giardini: manutenzione di
+Gioielli d’argento: fabbricazione
+Gioiellieri e orologiai: commercio*
+Giornalismo
+Gommisti: commercio*
+Grafici
+Guide alpine, attività di –
 Hardware e software: commercio*
-
-Lavori di riparazione e manutenzione; locazione; commercio
-di beni usati
-
 Imballaggio, prestazioni di –
 Imbottitori
 Immobili: amministrazione
@@ -755,8 +753,9 @@ Impianti di bassa tensione, controllo
 degli –
 Impianti sanitari: fornitura con posa;
 manutenzione; riparazione
-Impianti sportivi: piscine, piste di
-ghiaccio, minigolf, karting ecc., salvo
+Impianti sportivi quali piscine, piste
+di ghiaccio, minigolf, karting: tutte
+le prestazioni usuali del settore, salvo
 le prestazioni di ristorazione
 Imprese generali di costruzione:
 prestazioni in virtù di contratti
@@ -769,21 +768,31 @@ Incisori: lavori d’incisione
 Incorniciature
 Informatica: prestazioni di servizi
 informatici
-Ingegneri
-Ingegneria e tecnici, uffici d’ –
-Installazioni di materiale tecnico per
-manifestazioni: locazione con installazione, eventualmente con personale
-di servizio
-Internet caffè (cibercaffè)
-Internet provider: gestori d’accesso
-Internet: ricavi pubblicitari
-Internet: web design, hosting, registrazione domini, gestione banca dati ecc.
-Interpreti
-
 10
+
+Imposte
+
+Attività secondarie nei settori misti
 
 AS
 
+4,4 %
+
+Lavori di riparazione
+e manutenzione
+Lavori di montaggio; lavori
+di riparazione
+
+Lavori di riparazione e manutenzione; locazione; commercio
+di beni usati
+
+4,4 %
+3,7 %
+2,1 %
+6,1 %
+2,1 %
+5,2 %
+6,1 %
 1,3 %
 4,4 %
 2,9 %
@@ -794,6 +803,7 @@ AS
 6,1 %
 2,9 %
 3,7 %
+
 2,9 %
 6,1 %
 6,1 %
@@ -801,22 +811,22 @@ AS
 5,2 %
 3,7 %
 6,1 %
-6,1 %
-6,1 %
-3,7 %
 
-5,2 %
-3,7 %
-4,4 %
-6,1 %
-6,1 %
-
-641.202.62
-
-Valori delle aliquote saldo per settore e attività
+Valori delle aliquote saldo per settore e attività. O dell’AFC
 
 Settori e attività
 
+Ingegneri, compresa la direzione
+della costruzione
+Ingegneria e tecnici, uffici d’ –
+Installazioni di materiale tecnico per
+manifestazioni: locazione con installazione, eventualmente con personale
+di servizio
+Internet caffè (cibercaffè)
+Internet provider: gestori d’accesso
+Internet: ricavi pubblicitari
+Internet: web design, hosting, registrazione domini, gestione banca dati ecc.
+Interpreti
 Investigatori e agenzie investigative
 Isolazione di cavi, linee o condotte
 Isolazione, lavori di –
@@ -842,22 +852,22 @@ Legatorie: rilegatura di beni imponibili
 all’aliquota normale
 Legatorie: rilegatura di beni imponibili
 all’aliquota ridotta
-Legname del proprio bosco: vendita
-Legname: commercio
-Librerie
-Licenza, diritti di –: ricavi
-Licenze: commercio
-Liquori: commercio
-Liuterie
-Locali notturni: prestazioni imponibili
-all’aliquota normale
-Locazione di beni imponibili all’aliquota ridotta, nella misura in cui non
-menzionata altrove
 
 Attività secondarie nei settori misti
 
+641.202.62
+
 AS
 
+6,1 %
+6,1 %
+3,7 %
+
+5,2 %
+3,7 %
+4,4 %
+6,1 %
+6,1 %
 6,1 %
 4,4 %
 4,4 %
@@ -878,15 +888,6 @@ all’aliquota ridotta
 6,7 %
 5,2 %
 1,3 %
-2,9 %
-2,9 %
-0,6 %
-5,2 %
-2,1 %
-1,3 %
-4,4 %
-5,2 %
-1,3 %
 
 11
 
@@ -894,10 +895,20 @@ all’aliquota ridotta
 
 Settori e attività
 
+Legname del proprio bosco: vendita
+Legname: commercio
+Librerie
+Licenza, diritti di –: ricavi
+Licenze: commercio
+Liuterie
+Locali notturni: prestazioni imponibili
+all’aliquota normale
 Locazione di beni imponibili all’aliquota normale: nella misura in cui non
 menzionata altrove
+Locazione di beni imponibili all’aliquota ridotta, nella misura in cui non
+menzionata altrove
 Macchine agricole: tutte le attività
-usuali del settore
+usuali del settore*
 Macchine d’ufficio: commercio*
 Macchine da cucire: commercio*
 Macchine e utensili da costruzione:
@@ -916,16 +927,7 @@ Macchine: locazione con manovratore
 Macellai a cottimo e macellai
 a domicilio
 Macellerie*
-Magazzinaggio di beni di ogni genere
-Maniscalchi
-Marroni: vendita
-Massaggi di ogni genere
-Materiale didattico imponibile
-all’aliquota ridotta: commercio
-Materiali di costruzione: commercio
-Materiali sintetici e prodotti in materiale sintetico: fabbricazione
-Meccaniche, officine*
-Mediazione di beni di ogni genere
+
 12
 
 Imposte
@@ -935,7 +937,15 @@ Attività secondarie nei settori misti
 AS
 
 2,9 %
+2,9 %
+0,6 %
+5,2 %
+2,1 %
+4,4 %
+5,2 %
+2,9 %
 1,3 %
+Lavori di riparazione e manutenzione
 Lavori di riparazione e manutenzione; locazione; commercio
 di beni usati
 Lavori di riparazione e manutenzione; locazione; commercio
@@ -943,6 +953,7 @@ di beni usati
 Lavori di riparazione e manutenzione; locazione; commercio
 di beni usati
 
+1,3 %
 2,1 %
 2,9 %
 1,3 %
@@ -959,25 +970,21 @@ Commercio di beni imponibili
 all’aliquota ridotta
 
 0,1 %
-5,2 %
-0,1 %
-0,6 %
-6,1 %
-0,6 %
-2,1 %
-3,7 %
 
-Commercio e lavoro a cottimo
-
-3,7 %
-6,1 %
-
-641.202.62
-
-Valori delle aliquote saldo per settore e attività
+Valori delle aliquote saldo per settore e attività. O dell’AFC
 
 Settori e attività
 
+Magazzinaggio di beni di ogni genere
+Maniscalchi
+Marroni: vendita
+Massaggi di ogni genere
+Materiale didattico imponibile
+all’aliquota ridotta: commercio
+Materiali di costruzione: commercio
+Materiali sintetici e prodotti in materiale sintetico: fabbricazione
+Meccaniche, officine*
+Mediazione di beni di ogni genere
 Mediazione di prestazioni di servizi,
 nella misura in cui non menzionata
 altrove
@@ -991,7 +998,8 @@ Modellisti su legno
 Moderatori
 Montaggio al di fuori del settore
 edilizio
-Monumenti funebri, scultori di –
+Monumenti funebri, scultori di –:
+lavorazione con fornitura
 Motori: commercio*
 Mulini
 Muratori
@@ -1002,6 +1010,62 @@ Negozi di quartiere*
 Neve, sgombero della –
 Notai
 Odontotecnici
+
+641.202.62
+
+Attività secondarie nei settori misti
+
+AS
+
+5,2 %
+0,1 %
+0,6 %
+6,1 %
+0,6 %
+2,1 %
+3,7 %
+Commercio e lavoro a cottimo
+
+3,7 %
+6,1 %
+6,1 %
+
+Fornitura di beni imponibili
+all’aliquota normale
+
+0,6 %
+4,4 %
+3,7 %
+6,1 %
+2,1 %
+5,2 %
+5,2 %
+6,7 %
+6,1 %
+4,4 %
+
+Lavori di riparazione e manutenzione; locazione; commercio
+di beni usati
+
+Fornitura di beni imponibili
+all’aliquota normale
+
+2,1 %
+0,1 %
+4,4 %
+6,7 %
+6,1 %
+2,1 %
+0,6 %
+4,4 %
+6,1 %
+5,2 %
+13
+
+641.202.62
+
+Settori e attività
+
 Oggetti d’arte: commercio in nome e
 per conto di terzi
 Oggetti d’arte: commercio in proprio
@@ -1013,58 +1077,6 @@ Orefici
 Organi: accordatura, incl. riparazione
 Organi: costruzione, incl. riparazione
 Orologi e parti di orologi: assemblaggio
-
-Attività secondarie nei settori misti
-
-AS
-
-6,1 %
-Altre prestazioni imponibili
-all’aliquota normale
-
-0,6 %
-4,4 %
-3,7 %
-6,1 %
-2,1 %
-5,2 %
-5,2 %
-6,7 %
-6,1 %
-
-Lavori di riparazione e manutenzione; locazione; commercio
-di beni usati
-
-Fornitura di beni imponibili
-all’aliquota normale
-
-4,4 %
-2,1 %
-0,1 %
-4,4 %
-6,7 %
-6,1 %
-2,1 %
-0,6 %
-4,4 %
-6,1 %
-5,2 %
-6,1 %
-5,2 %
-0,6 %
-5,2 %
-3,7 %
-3,7 %
-4,4 %
-4,4 %
-6,1 %
-
-13
-
-641.202.62
-
-Settori e attività
-
 Orologiai: riparazioni
 Orticole, imprese –: vendita di prodotti
 della propria azienda (produzione
@@ -1089,18 +1101,8 @@ Paralberghiera, industria –: prestazioni
 imponibili all’aliquota speciale per
 l’alloggio
 Parassiti, trattamento dei –
-Parcheggi: locazione
-Parquet: fornitura con posa
-Parruccai: fabbricazione
-Parrucchieri, saloni di –*
-Pasticcerie*
-Pavimenti e tappeti: fornitura con posa
-Pedicure
-Pellicce, commercianti di –, pellicciai*
-Pellicciai, lavori di –
-Personale a prestito
-Personale e posti di lavoro,
-mediazione di –
+Parcheggi esterni o coperti: locazione
+
 14
 
 Imposte
@@ -1109,6 +1111,15 @@ Attività secondarie nei settori misti
 
 AS
 
+6,1 %
+5,2 %
+0,6 %
+5,2 %
+3,7 %
+3,7 %
+4,4 %
+4,4 %
+6,1 %
 5,2 %
 0,1 %
 4,4 %
@@ -1127,32 +1138,24 @@ all’aliquota normale
 3,7 %
 5,2 %
 2,1 %
-
-Commercio
-Fornitura di beni imponibili
-all’aliquota normale
-
-Lavori di pellicciaio
-
 5,2 %
-3,7 %
-3,7 %
-3,7 %
 5,2 %
-0,6 %
-3,7 %
-5,2 %
-2,9 %
-3,7 %
-6,7 %
-6,1 %
 
-641.202.62
-
-Valori delle aliquote saldo per settore e attività
+Valori delle aliquote saldo per settore e attività. O dell’AFC
 
 Settori e attività
 
+Parquet: fornitura con posa
+Parruccai: fabbricazione
+Parrucchieri, saloni di –*
+Pasticcerie*
+Pavimenti e tappeti: fornitura con posa
+Pedicure
+Pellicce, commercianti di –, pellicciai*
+Pellicciai, lavori di –
+Personale a prestito
+Personale e posti di lavoro,
+mediazione di –
 Personale, messa a disposizione di –
 Pianificazione del territorio e
 di urbanistica, uffici di –
@@ -1180,22 +1183,29 @@ Prodotti fitosanitari contenuti
 nell’Elenco dei prodotti fitosanitari:
 produzione
 Profumerie: commercio
-Pubblicità su recinzioni di stadi
-e balaustre: ricavi
-Pubblicitarie, agenzie –
-Pulitura a secco
-Pulizia di stabili, imprese di –
-Pulizia di tappeti e sedili imbottiti
-Pulizia, imprese di –
-Radio/TV, negozi di –*
-
-Radiofonici e televisivi, studi –:
-ricavi pubblicitari
 
 Attività secondarie nei settori misti
 
+Commercio
+Fornitura di beni imponibili
+all’aliquota normale
+
+Lavori di pellicciaio
+
+641.202.62
+
 AS
 
+3,7 %
+3,7 %
+5,2 %
+0,6 %
+3,7 %
+5,2 %
+2,9 %
+3,7 %
+6,7 %
+6,1 %
 6,7 %
 6,1 %
 5,2 %
@@ -1213,20 +1223,6 @@ AS
 3,7 %
 0,1 %
 2,1 %
-5,2 %
-
-Lavori di riparazione e manutenzione; costruzione di antenne;
-locazione; commercio di beni
-usati
-
-5,2 %
-5,2 %
-6,1 %
-5,2 %
-6,1 %
-2,1 %
-
-4,4 %
 
 15
 
@@ -1234,6 +1230,17 @@ usati
 
 Settori e attività
 
+Pubblicità su recinzioni di stadi
+e balaustre: ricavi
+Pubblicitarie, agenzie –
+Pulitura a secco
+Pulizia di stabili, imprese di –
+Pulizia di tappeti e sedili imbottiti
+Pulizia, imprese di –
+Radio/TV, negozi di –*
+
+Radiofonici e televisivi, studi –:
+ricavi pubblicitari
 Recinzioni: fabbricazione; fornitura
 con montaggio; riparazione
 Redattori pubblicitari
@@ -1260,19 +1267,6 @@ di –: fornitura con installazione; manutenzione
 Ristoranti: prestazioni imponibili
 all’aliquota normale
 Ritorcitura
-Sabbiatura, lavori di –
-Saldatura, officine di –
-Sale da gioco
-Sanitari, articoli –: commercio
-di deambulatori e stampelle, sedie a
-rotelle, bendaggi, dispositivi ausiliari
-per bagno ecc.*
-Sartorie
-Sauna: senza sauna erotica
-Saune e case erotiche
-Scavo, lavori di –
-Sci e snowboard service
-Scilift
 16
 
 Imposte
@@ -1281,6 +1275,20 @@ Attività secondarie nei settori misti
 
 AS
 
+5,2 %
+
+Lavori di riparazione e manutenzione; costruzione di antenne;
+locazione; commercio di beni
+usati
+
+5,2 %
+5,2 %
+6,1 %
+5,2 %
+6,1 %
+2,1 %
+
+4,4 %
 3,7 %
 6,1 %
 4,4 %
@@ -1299,31 +1307,31 @@ AS
 3,7 %
 2,9 %
 5,2 %
-
-Riparazioni
-
-3,7 %
-4,4 %
-3,7 %
-5,2 %
-2,9 %
-
-5,2 %
-3,7 %
-6,1 %
-4,4 %
-5,2 %
 3,7 %
 
-641.202.62
-
-Valori delle aliquote saldo per settore e attività
+Valori delle aliquote saldo per settore e attività. O dell’AFC
 
 Settori e attività
 
+Sabbiatura, lavori di –
+Saldatura, officine di –
+Sale da gioco
+Sanitari, articoli –: commercio
+di deambulatori e stampelle, sedie a
+rotelle, bendaggi, dispositivi ausiliari
+per bagno ecc.*
+Sartorie
+Sauna: senza sauna erotica
+Saune e case erotiche
+Scavo, lavori di –
+Sci e snowboard service
+Scilift
 Scuderie
-Scultori e intagliatori su legno
-Scultori su pietra
+Scultori e intagliatori su legno:
+lavorazione con fornitura
+Scultori su pietra: lavorazione
+con fornitura
+Scultura di tutti i tipi: solo lavorazione
 Seconda mano, negozi di –
 Segherie
 Segherie a cottimo
@@ -1345,28 +1353,30 @@ Sidrerie: lavoro a cottimo per sidro
 dolce
 Soccorso stradale
 Soffiatori di vetro
-Soffitti, rivestimenti di –: fornitura
-con posa
-Software, programmazione e sviluppo
-di –
-Solarium
-Sorveglianza, agenzie di –
-Sottofondi, costruzione di –
-Souvenir e regali: commercio
-Spazzacamini
-Sponsorizzazione, ricavi di –
-Sport, negozi di –*
-Sportivi professionisti
-Stampa in piano
-Stand: montaggio
 
 Attività secondarie nei settori misti
+
+Riparazioni
+
+641.202.62
 
 AS
 
 4,4 %
+3,7 %
+5,2 %
+2,9 %
+
+5,2 %
+3,7 %
+6,1 %
+4,4 %
+5,2 %
+3,7 %
+4,4 %
 5,2 %
 4,4 %
+6,1 %
 5,2 %
 3,7 %
 5,2 %
@@ -1382,28 +1392,27 @@ AS
 1,3 %
 4,4 %
 3,7 %
-3,7 %
-6,1 %
-
-Lavori di riparazione e manutenzione; locazione; commercio
-di beni usati
-
-3,7 %
-6,1 %
-3,7 %
-2,1 %
-6,1 %
-6,1 %
-2,1 %
-6,1 %
-3,7 %
-3,7 %
 17
 
 641.202.62
 
 Settori e attività
 
+Soffitti, rivestimenti di –: fornitura
+con posa
+Software, programmazione e sviluppo
+di –
+Solarium
+Sorveglianza, agenzie di –
+Sottofondi, costruzione di –
+Souvenir e regali: commercio
+Spazzacamini
+Sponsorizzazione, ricavi di –
+Sport, negozi di –*
+Sportivi professionisti
+Stampa in piano
+Stand: non applicabile per mero
+montaggio
 Stradale, imprese di pulizia –
 Strumenti musicali: commercio*
 
@@ -1425,33 +1434,33 @@ sul posto
 Take away: senza possibilità
 di consumo sul posto*
 Tampografia
-Tappeti orientali: commercio
-Tappeti: commercio
-Tassidermisti
-Tatuaggio, studi di –
-Taxi, centrale –
-Taxi, imprese di –
-Tea-room: prestazioni imponibili
-all’aliquota normale
-Teleferiche
-Terracotte, produzione di –
-Tessili, nobilitatura dei –
-Tessili: commercio
-Tessitura
-Tipografie: nella misura in cui non
-menzionate altrove
-Tombe, manutenzione di –
-Tornitori
 18
 
 Imposte
 
 Attività secondarie nei settori misti
 
+AS
+
+3,7 %
+6,1 %
+
+Lavori di riparazione e manutenzione; locazione; commercio
+di beni usati
+
+3,7 %
+6,1 %
+3,7 %
+2,1 %
+6,1 %
+6,1 %
+2,1 %
+6,1 %
+3,7 %
+3,7 %
+
 Lavori di riparazione e manutenzione; accordatura; locazione;
 commercio di partiture; commercio di beni usati
-
-AS
 
 4,4 %
 2,1 %
@@ -1471,45 +1480,92 @@ all’aliquota normale
 
 0,6 %
 4,4 %
-2,1 %
-2,1 %
-5,2 %
-5,2 %
-5,2 %
-5,2 %
-5,2 %
-3,7 %
-5,2 %
-3,7 %
-2,1 %
-3,7 %
-3,7 %
-4,4 %
-3,7 %
 
-641.202.62
-
-Valori delle aliquote saldo per settore e attività
+Valori delle aliquote saldo per settore e attività. O dell’AFC
 
 Settori e attività
 
+Tappeti orientali: commercio
+Tappeti: commercio
+Tassidermisti
+Tatuaggio, studi di –
+Taxi, centrale –
+Taxi, imprese di –
+Tea-room: prestazioni imponibili
+all’aliquota normale
+Teleferiche
+Terapia per il corpo, nella misura
+in cui non menzionata altrove
+Terracotte, produzione di –
+Tessili, nobilitatura dei –
+Tessili: commercio
+Tessitura
+Tipografie: nella misura in cui non
+menzionate altrove
+Tipografie: prestazioni imponibili
+all’aliquota ridotta
+Tombe, manutenzione di –
+Tornitori
 Traduttori
 Trasloco, imprese di –
-Trasporto di merci, salvo il servizio
-corrieri, espressi e pacchi
+Trasporto di beni effettuati con
+biciclette, ciclomotori o motocicli
+Trasporto di beni, nella misura
+in cui non menzionato altrove
 Trasporto di persone in carrozza e in
 calesse, su slitta a cavalli o con veicoli
 simili
-Trebbiatura, cooperative di –: lavori
-di raccolta
 Trebbiatura, cooperative di –:
 locazione di macchine
+Trebbiatura, cooperative di –: lavori
+di raccolta
 Trivellazione, imprese di –
 Trucioli imponibili all’aliquota
 normale: commercio
 Trucioli imponibili all’aliquota ridotta:
 commercio
 Utensili, affilatura e arrotatura di –
+
+Attività secondarie nei settori misti
+
+641.202.62
+
+AS
+
+2,1 %
+2,1 %
+5,2 %
+5,2 %
+5,2 %
+5,2 %
+5,2 %
+3,7 %
+6,1 %
+5,2 %
+3,7 %
+2,1 %
+3,7 %
+3,7 %
+0,1 %
+4,4 %
+3,7 %
+6,1 %
+4,4 %
+6,1 %
+4,4 %
+5,2 %
+2,9 %
+0,1 %
+4,4 %
+2,9 %
+0,6 %
+4,4 %
+19
+
+641.202.62
+
+Settori e attività
+
 Utensili: fabbricazione
 Veicoli, fabbricazione di –: incl.
 commercio
@@ -1526,50 +1582,11 @@ commercio
 Video, studi –: registrazione
 e riproduzione
 Videoteche
-Vini: commercio
 Vinificatori
 Visite guidate in musei, città ecc.
 Vivai: vendita di prodotti della propria
 azienda (produzione naturale)
 imponibili all’alliquota ridotta
-
-Attività secondarie nei settori misti
-
-AS
-
-6,1 %
-4,4 %
-4,4 %
-5,2 %
-0,1 %
-2,9 %
-4,4 %
-2,9 %
-0,6 %
-4,4 %
-4,4 %
-2,9 %
-4,4 %
-0,6 %
-0,6 %
-5,2 %
-3,7 %
-0,6 %
-2,1 %
-2,1 %
-3,7 %
-3,7 %
-1,3 %
-4,4 %
-6,7 %
-0,6 %
-
-19
-
-641.202.62
-
-Settori e attività
-
 Voli, servizio di –: con aeroplani,
 elicotteri, mongolfiere, parapendii ecc.
 Zincatura, lavori di –
@@ -1582,5 +1599,20 @@ Attività secondarie nei settori misti
 
 AS
 
+4,4 %
+2,9 %
+4,4 %
+0,6 %
+0,6 %
+5,2 %
+3,7 %
+0,6 %
+2,1 %
+2,1 %
+3,7 %
+3,7 %
+4,4 %
+6,7 %
+0,6 %
 2,9 %
 4,4 %
