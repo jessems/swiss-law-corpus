@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "145.11"
 title: "Dienstordnung der Sicherheitsdirektion"
 lang: "de"
-version: "2014-07-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/145.11/versions/951/show_as_json"
+version: "2015-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/145.11/versions/962/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3116"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Dienstordnung<br>der Sicherheitsdirektion \*
 
-Vom 23.10.1984 (Stand 01.07.2014)
+Vom 23.10.1984 (Stand 01.01.2015)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -33,7 +33,7 @@ beschliesst:
   -  Massnahmen staatsrechtlicher Natur im Verkehr mit anderen Kantonen, dem Bund oder dem Ausland,
   -  Aufsicht über die Erbschafts-, Grundbuch-, Betreibungs- und Konkursämter sowie über das Notariatswesen und das Handels- und Güterrechtsregister;
   -  Kindes- und Erwachsenenschutz,
-  -  administrative und organisatorische Aufsicht über die Staatsanwaltschaft,
+  -  die Staatsanwaltschaft,
   -  Aufsicht über die Stiftungen und die Einrichtungen der beruflichen Vorsorge,
   -  Bürgerrechtswesen,
   -  Aufsicht über den Datenschutz;
@@ -91,17 +91,18 @@ beschliesst:
 
 <sup>1</sup> Die Dienststellen sind folgenden Bereichen zugeordnet:
 
-- a. Bereich Generalsekretariat: umfassend das Generalsekretariat und die Motorfahrzeugprüfstation beider Basel,
-- b. Bereich Polizei: umfassend die Polizei Basel-Landschaft,
-- c. Bereich Sicherheit 1: umfassend das Amt für Migration, das Amt für Militär und Bevölkerungsschutz und die Motorfahrzeugkontrolle
-- d. Bereich Sicherheit 2: umfassend die Jugendanwaltschaft, das Massnahmenzentrum für junge Erwachsene Arxhof und die Staatsanwaltschaft,
-- e. Bereich Zivilrecht: umfassend die Bezirksschreiberei Arlesheim, die Bezirksschreiberei Binningen, die Bezirksschreiberei Laufen, die Bezirksschreiberei Liestal, die Bezirksschreiberei Sissach und die Bezirksschreiberei Waldenburg.
+- a. \* Bereich Generalsekretariat: umfassend das Generalsekretariat und die Motorfahrzeugprüfstation beider Basel;
+- b. \* Bereich Polizei: umfassend die Polizei Basel-Landschaft;
+- c. \* Bereich Sicherheit 1: umfassend das Amt für Migration, das Amt für Militär und Bevölkerungsschutz und die Motorfahrzeugkontrolle;
+- d. \* Bereich Sicherheit 2: umfassend die Jugendanwaltschaft und das Massnahmenzentrum für junge Erwachsene Arxhof;
+- e. \* Bereich Zivilrecht: umfassend die Bezirksschreiberei Arlesheim, die Bezirksschreiberei Binningen, die Bezirksschreiberei Laufen, die Bezirksschreiberei Liestal, die Bezirksschreiberei Sissach und die Bezirksschreiberei Waldenburg;
+- f. \* Bereich Staatsanwaltschaft.
 
 <sup>2</sup> Der Rechtsdienst des Regierungsrates ist keinem Bereich zugeordnet.
 
 ###### § 3 \* Direktionsvorsteherin oder Direktionsvorsteher
 
-<sup>1</sup> Die Direktionsvorsteherin oder der Direktionsvorsteher erlässt die Pflichtenhefte für die Bereichsleiterinnen und Bereichsleiter und regelt deren Stellvertretung.
+<sup>1</sup> Die Direktionsvorsteherin oder der Direktionsvorsteher erlässt die Stellenbeschriebe für die Bereichsleiterinnen und Bereichsleiter und regelt deren Stellvertretung. \*
 
 <sup>2</sup> Sie oder er oder die Generalsekretärin oder der Generalsekretär als Beauftragte/er überweist den Bereichen die in ihren Geschäftsbereich fallenden Aufgaben.
 
@@ -133,9 +134,9 @@ beschliesst:
 
 <sup>2</sup> Sie oder er kann die Unterschriftsberechtigung an Mitarbeitende delegieren, unter Vorbehalt von § 4 Absatz 2 2. Satz.
 
-<sup>3</sup> Sie oder er erlässt die Pflichtenhefte für die Abteilungs- und Ressortleiterinnen und -leiter.
+<sup>3</sup> Sie oder er erlässt die Stellenbeschriebe für die Abteilungs- und Ressortleiterinnen und -leiter. \*
 
-<sup>4</sup> Die Delegation der Unterschriftenberechtigung und die Pflichtenhefte bedürfen der Genehmigung der Direktionsvorsteherin oder des Direktionsvorstehers.
+<sup>4</sup> Die Delegation der Unterschriftsberechtigung und die Stellenbeschriebe bedürfen der Genehmigung der Direktionsvorsteherin oder des Direktionsvorstehers. \*
 
 ###### § 5a \* Direktionskonferenz
 
@@ -161,9 +162,9 @@ beschliesst:
 
 ###### § 11 \* Massnahmezentrum für junge Erwachsene Arxhof
 
-<sup>1</sup> Das Massnahmezentrum für junge Erwachsene Arxhof ist zuständig für den Vollzug von Massnahmen gemäss Artikeln 100<sup>bis</sup>, 93<sup>bis</sup> Absatz 2 und 95 Absatz 3 des Schweizerischen Strafgesetzbuches.
+<sup>1</sup> Das Massnahmenzentrum für junge Erwachsene Arxhof ist zuständig für den Vollzug von Massnahmen gemäss § 2 der Verordnung vom 21. Januar 2014[^5] über das Massnahmenzentrum für junge Erwachsene Arxhof. \*
 
-<sup>2</sup> Für die Organisation des Massnahmezentrums für junge Erwachsene Arxhof gilt die Verordnung vom 1. Juni 1993[^5] über das Massnahmezentrum für junge Erwachsene Arxhof. \*
+<sup>2</sup> Für die Organisation des Massnahmenzentrums für junge Erwachsene Arxhof gilt die Verordnung vom 21. Januar 2014[^6] über das Massnahmenzentrum für junge Erwachsene Arxhof. \*
 
 ###### § 12 Bezirksschreibereien
 
@@ -210,15 +211,15 @@ beschliesst:
   -  ...
   -  ...
   -  Von Amtes wegen zu erhebende Klagen auf Ungültigerklärung der Ehe und der eingetragenen Partnerschaft
-  -  Verfügungen und Entscheide im Bereich des Zivilstandswesens gemäss Dekret vom 12. März 1998[^6] über das Zivilstandswesen
-  -  Verfügungen im Bereich des Erwerbs und Verlusts des Bürgerrechts gemäss Bürgerrechtsgesetz vom 21. Januar 1993[^7]
+  -  Verfügungen und Entscheide im Bereich des Zivilstandswesens gemäss Dekret vom 12. März 1998[^7] über das Zivilstandswesen
+  -  Verfügungen im Bereich des Erwerbs und Verlusts des Bürgerrechts gemäss Bürgerrechtsgesetz vom 21. Januar 1993[^8]
 - b. \* Im Bereich Zivilrechtsabteilung 2: Verfügungen betreffend die Führung des Handelsregisters
 
 ###### § 12b \* Selbständige Aufgabenerledigung durch die Bereichsleitung Zivilrecht
 
 <sup>1</sup> Der Bereichsleitung Zivilrecht werden die folgenden Aufgaben der Sicherheitsdirektion zur selbständigen Erledigung übertragen:
 
-- 1. Bewilligung betreffend Verlängerung der Deliberationsfrist gemäss Artikel 587 Absatz 2 ZGB[^8].
+- 1. Bewilligung betreffend Verlängerung der Deliberationsfrist gemäss Artikel 587 Absatz 2 ZGB[^9].
 - 2. Prüfung von Bewilligungen betreffend das bäuerliche Bodenrecht und Verfügung über den allfälligen Beschwerdeverzicht.
 - 3. Prüfung von Bewilligungen betreffend Grundstückserwerb durch Personen im Ausland und Verfügung über den allfälligen Beschwerdeverzicht.
 - 4. Weisungen über die Amtsführung der Bezirksschreibereien (Notariate, Grundbuchämter, Erbschaftsämter, Betreibungs- und Konkursämter) sowie der privaten Notariate.
@@ -288,7 +289,7 @@ beschliesst:
 
 ###### § 19a \* Aufgaben der Staatsanwaltschaft
 
-<sup>1</sup> Die Aufgaben der Staatsanwaltschaft richten sich nach der Schweizerischen Strafprozessordnung[^9] sowie dem Einführungsgesetz zur Schweizerischen Strafprozessordnung[^10].
+<sup>1</sup> Die Aufgaben der Staatsanwaltschaft richten sich nach der Schweizerischen Strafprozessordnung[^10] sowie dem Einführungsgesetz zur Schweizerischen Strafprozessordnung[^11].
 
 ###### § 19b \* Administrative Zuordnung sowie Leitung
 
@@ -314,7 +315,7 @@ beschliesst:
 
 ###### § 19e \* Geschäftsleitung
 
-<sup>1</sup> Die Zusammensetzung und die Aufgaben der Geschäftsleitung richten sich nach dem Einführungsgesetz zur Schweizerischen Strafprozessordnung[^11].
+<sup>1</sup> Die Zusammensetzung und die Aufgaben der Geschäftsleitung richten sich nach dem Einführungsgesetz zur Schweizerischen Strafprozessordnung[^12].
 
 <sup>2</sup> Die Geschäftsleitung wird von der Ersten Staatsanwältin oder dem Ersten Staatsanwalt geleitet.
 
@@ -322,11 +323,11 @@ beschliesst:
 
 ###### § 19g \* Sachliche Zuständigkeit
 
-<sup>1</sup> Die Allgemeinen Hauptabteilungen sind für alle Delikte des Schweizerischen Strafgesetzbuchs[^12], des Nebenstrafrechts des Bundes sowie gemäss den kantonalen Gesetzen zuständig.
+<sup>1</sup> Die Allgemeinen Hauptabteilungen sind für alle Delikte des Schweizerischen Strafgesetzbuchs[^13], des Nebenstrafrechts des Bundes sowie gemäss den kantonalen Gesetzen zuständig.
 
 <sup>2</sup> Die Hauptabteilung Betäubungsmitteldelikte und Organisierte Kriminalität ist, unter Vorbehalt der Zuständigkeit der Bundesorgane, zuständig für:
 
-- a. die Verfolgung von Vergehen und Verbrechen gemäss Betäubungsmittelgesetz[^13];
+- a. die Verfolgung von Vergehen und Verbrechen gemäss Betäubungsmittelgesetz[^14];
 - b. die Verfolgung von Straftaten, die von einer Personenmehrheit ausgehen, deren Organisationsgrad jener einer blossen Bande deutlich übersteigt und nicht gleichzeitig der Wirtschaftskriminalität zugeordnet werden können;
 - c. Verfahren, in denen eine verdeckte Ermittlung angeordnet wird.
 
@@ -342,7 +343,7 @@ beschliesst:
 - c. Übertretungen und
 - d. Vergehen, sofern
   -  sie mit wenig Untersuchungshandlungen verbunden sind und
-  -  voraussichtlich keine Zwangsmassnahmen (ausgenommen Vorladungen gemäss Artikel 201-205 der Schweizerischen Strafprozessordnung[^14]) erforderlich sind und
+  -  voraussichtlich keine Zwangsmassnahmen (ausgenommen Vorladungen gemäss Artikel 201-205 der Schweizerischen Strafprozessordnung[^15]) erforderlich sind und
   -  voraussichtlich mittels Strafbefehl, Nichtanhandnahmeverfügung oder Einstellungsverfügung erledigt werden können.
 
 ###### § 19h \* Abweichende sachliche Zuständigkeiten
@@ -361,9 +362,9 @@ beschliesst:
 
 ###### § 21 Änderungen bisherigen Rechts
 
-<sup>1</sup> Die Regierungsratsverordnung über die Dienstordnung der Militärverwaltung vom 19. September 1978[^15] wird wie folgt geändert: ...[^16]
+<sup>1</sup> Die Regierungsratsverordnung über die Dienstordnung der Militärverwaltung vom 19. September 1978[^16] wird wie folgt geändert: ...[^17]
 
-<sup>2</sup> Die Regierungsratsverordnung über die Organisation der Kantonspolizei vom 10. Dezember 1974[^17] wird wie folgt geändert: ...[^18]
+<sup>2</sup> Die Regierungsratsverordnung über die Organisation der Kantonspolizei vom 10. Dezember 1974[^18] wird wie folgt geändert: ...[^19]
 
 ###### § 22 Inkrafttreten
 
@@ -440,6 +441,18 @@ GS 28.710
 | 25.06.2013 | 01.07.2014 | § 19d | totalrevidiert | GS 38.202 |
 | 25.06.2013 | 01.07.2014 | § 19g | totalrevidiert | GS 38.202 |
 | 25.06.2013 | 01.07.2014 | § 19h | totalrevidiert | GS 38.202 |
+| 28.10.2014 | 01.01.2015 | § 1 Abs. 1, Bst. a., 6. | geändert | GS 2014.107 |
+| 28.10.2014 | 01.01.2015 | § 2a Abs. 1, Bst. a. | geändert | GS 2014.107 |
+| 28.10.2014 | 01.01.2015 | § 2a Abs. 1, Bst. b. | geändert | GS 2014.107 |
+| 28.10.2014 | 01.01.2015 | § 2a Abs. 1, Bst. c. | geändert | GS 2014.107 |
+| 28.10.2014 | 01.01.2015 | § 2a Abs. 1, Bst. d. | geändert | GS 2014.107 |
+| 28.10.2014 | 01.01.2015 | § 2a Abs. 1, Bst. e. | geändert | GS 2014.107 |
+| 28.10.2014 | 01.01.2015 | § 2a Abs. 1, Bst. f. | eingefügt | GS 2014.107 |
+| 28.10.2014 | 01.01.2015 | § 3 Abs. 1 | geändert | GS 2014.107 |
+| 28.10.2014 | 01.01.2015 | § 5 Abs. 3 | geändert | GS 2014.107 |
+| 28.10.2014 | 01.01.2015 | § 5 Abs. 4 | geändert | GS 2014.107 |
+| 28.10.2014 | 01.01.2015 | § 11 Abs. 1 | geändert | GS 2014.107 |
+| 28.10.2014 | 01.01.2015 | § 11 Abs. 2 | geändert | GS 2014.107 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -453,6 +466,7 @@ GS 28.710
 | § 1 Abs. 1, Bst. a., 4. | 26.01.1999 | 01.02.1999 | geändert | GS 33.584 |
 | § 1 Abs. 1, Bst. a., 5. | 04.12.2012 | 01.01.2013 | geändert | wg. GS 37.1145 |
 | § 1 Abs. 1, Bst. a., 6. | 04.06.2013 | 01.07.2013 | geändert | GS 38.138 |
+| § 1 Abs. 1, Bst. a., 6. | 28.10.2014 | 01.01.2015 | geändert | GS 2014.107 |
 | § 1 Abs. 1, Bst. a., 8. | 17.12.2002 | 01.01.2003 | geändert | GS 34.760 |
 | § 1 Abs. 1, Bst. a., 9. | 13.08.1991 | 01.01.1992 | eingefügt | GS 30.639 |
 | § 1 Abs. 1, Bst. a., 10. | 26.01.1999 | 01.02.1999 | eingefügt | GS 33.584 |
@@ -467,11 +481,20 @@ GS 28.710
 | § 2 Abs. 2 | 13.12.1988 | 01.01.1989 | geändert | GS 29.794 |
 | § 2 Abs. 3 | 23.10.2007 | 01.10.2007 | aufgehoben | GS 36.329 |
 | § 2a | 23.10.2007 | 01.10.2007 | eingefügt | GS 36.329 |
+| § 2a Abs. 1, Bst. a. | 28.10.2014 | 01.01.2015 | geändert | GS 2014.107 |
+| § 2a Abs. 1, Bst. b. | 28.10.2014 | 01.01.2015 | geändert | GS 2014.107 |
+| § 2a Abs. 1, Bst. c. | 28.10.2014 | 01.01.2015 | geändert | GS 2014.107 |
+| § 2a Abs. 1, Bst. d. | 28.10.2014 | 01.01.2015 | geändert | GS 2014.107 |
+| § 2a Abs. 1, Bst. e. | 28.10.2014 | 01.01.2015 | geändert | GS 2014.107 |
+| § 2a Abs. 1, Bst. f. | 28.10.2014 | 01.01.2015 | eingefügt | GS 2014.107 |
 | § 3 | 23.10.2007 | 01.10.2007 | totalrevidiert | GS 36.329 |
+| § 3 Abs. 1 | 28.10.2014 | 01.01.2015 | geändert | GS 2014.107 |
 | § 3a | 23.10.2007 | 01.10.2007 | eingefügt | GS 36.329 |
 | § 3b | 23.10.2007 | 01.10.2007 | eingefügt | GS 36.329 |
 | § 4 Abs. 3 | 27.05.2008 | 01.07.2008 | eingefügt | GS 36.663 |
 | § 5 | 17.12.2002 | 01.01.2003 | totalrevidiert | GS 34.760 |
+| § 5 Abs. 3 | 28.10.2014 | 01.01.2015 | geändert | GS 2014.107 |
+| § 5 Abs. 4 | 28.10.2014 | 01.01.2015 | geändert | GS 2014.107 |
 | § 5a | 17.12.2002 | 01.01.2003 | totalrevidiert | GS 34.760 |
 | § 6 | 27.05.2008 | 01.07.2008 | totalrevidiert | GS 36.663 |
 | § 7 | 07.01.1986 | 01.01.1986 | aufgehoben | GS 29.188 |
@@ -479,7 +502,9 @@ GS 28.710
 | § 9 | 07.01.1986 | 01.01.1986 | aufgehoben | GS 29.188 |
 | § 10 | 17.12.2002 | 01.01.2003 | totalrevidiert | GS 34.760 |
 | § 11 | 23.10.2007 | 01.10.2007 | totalrevidiert | GS 36.329 |
+| § 11 Abs. 1 | 28.10.2014 | 01.01.2015 | geändert | GS 2014.107 |
 | § 11 Abs. 2 | 04.06.2013 | 01.07.2013 | geändert | GS 38.138 |
+| § 11 Abs. 2 | 28.10.2014 | 01.01.2015 | geändert | GS 2014.107 |
 | § 12 Abs. 1, Bst. f. | 17.12.2002 | 01.01.2003 | geändert | GS 34.760 |
 | § 12 Abs. 1, Bst. g. | 17.12.2002 | 01.01.2003 | eingefügt | GS 34.760 |
 | § 12 Abs. 4 | 23.10.2007 | 01.10.2007 | eingefügt | GS 36.329 |
@@ -515,17 +540,18 @@ GS 28.710
 [^2]: GS 28.448, SGS 140.1
 [^3]: GS 35.327, SGS 175.11
 [^4]: GS 33.1454, SGS 145.12
-[^5]: GS 31.246, SGS 266.11
-[^6]: GS 33.140, SGS 211.1A
-[^7]: GS 31.262, SGS 110
-[^8]: SR 210
-[^9]: SR 312.0
-[^10]: GS 37.85, SGS 250
+[^5]: GS 2014.008, SGS 266.11
+[^6]: GS 2014.008, SGS 266.11
+[^7]: GS 33.140, SGS 211.1A
+[^8]: GS 31.262, SGS 110
+[^9]: SR 210
+[^10]: SR 312.0
 [^11]: GS 37.85, SGS 250
-[^12]: SR 311.0
-[^13]: SR 812.121
-[^14]: SR 312.0
-[^15]: SGS 145.51, GS 26.779
-[^16]: GS 28.717, SGS
-[^17]: SGS 145.31, GS 25.671
-[^18]: GS 28.717
+[^12]: GS 37.85, SGS 250
+[^13]: SR 311.0
+[^14]: SR 812.121
+[^15]: SR 312.0
+[^16]: SGS 145.51, GS 26.779
+[^17]: GS 28.717, SGS
+[^18]: SGS 145.31, GS 25.671
+[^19]: GS 28.717
