@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "832.30"
 title: "Loi sur le financement des établissements médico-sociaux"
 lang: "fr"
-version: "2014-05-01"
-source: "https://www.lexfind.ch/tolv/57322/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/225901/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10845"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ sur le financement des établissements médico-sociaux
 (LFinEMS)
 
 Etat au
-er
-1 mai 2014
+1er janvier 2015
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 21 mai 2010,
@@ -70,13 +69,9 @@ rémunération de ces prestations.
 Il est autorisé à conclure des conventions avec d'autres cantons en vue de
 régler réciproquement les séjours de leurs habitants dans les EMS.
 
-o
-
-FO 2010 N 41
-1)
-RSN 800.1
-2)
-RS 832.10
+FO 2010 No 41
+1) RSN 800.1
+2) RS 832.10
 
 1
 
@@ -162,9 +157,7 @@ les modalités de versement de la part cantonale.
 
 2
 
-er
-
-Teneur selon L du 5 novembre 2013 (FO 2013 N° 47) avec effet rétroactif au 1 janvier 2013
+Teneur selon L du 5 novembre 2013 (FO 2013 N° 47) avec effet rétroactif au 1 er janvier 2013
 RS 831.30
 
 832.30
@@ -227,9 +220,7 @@ planification quinquennale des travaux de transformation et d'entretien de
 
 5)
 
-er
-
-Teneur selon L du 5 novembre 2013 (FO 2013 N° 47) avec effet rétroactif au 1 janvier 2013
+Teneur selon L du 5 novembre 2013 (FO 2013 N° 47) avec effet rétroactif au 1 er janvier 2013
 
 3
 
@@ -294,8 +285,8 @@ d'Etat.
 2
 
 Elles sont rémunérées sur la base d'un tarif cantonal unique établi sur la base
-de la dotation requise en personnel socio-hôtelier, mais au minimum entre 0,33
-et 0,36 EPT par résident, sous réserve de la prestation journalière loyer.
+de la dotation requise en personnel socio-hôtelier, sous réserve de la
+prestation journalière loyer.
 3
 
 Le résident est débiteur du montant des prestations socio-hôtelières.
@@ -312,7 +303,7 @@ chapitre 5.
 journalières
 LAMal
 
-Art. 20 1Les prestations journalières LAMal représentent les soins dispensés
+Art. 207) 1Les prestations journalières LAMal représentent les soins dispensés
 au sens de l'article 25a LAMal.
 2
 
@@ -320,18 +311,20 @@ Leur rémunération est effectuée conformément à l'article 8, alinéas 3 et 4
 
 6)
 
+7)
+
 4
 
-er
-
-Teneur selon L du 5 novembre 2013 (FO 2013 N° 47) avec effet rétroactif au 1 janvier 2013
+Teneur selon L du 5 novembre 2013 (FO 2013 N° 47) avec effet rétroactif au 1er janvier 2013
+et L du 2 décembre 2014 (FO 2014 N° 51) avec effet au 1 er janvier 2015
+Teneur selon L du 2 décembre 2014 (FO 2014 N° 51) avec effet au 1 er janvier 2015
 
 832.30
 3
 
 La part cantonale est versée à l'EMS sous forme d'indemnités établies sur la
-base de la dotation requise DELICES/PLAISIR, mais au minimum entre 90 et
-95% du requis DELICES/PLAISIR en personnel soignant.
+base de la dotation requise en personnel soignant, définie selon la méthode
+d'évaluation retenue par le Conseil d'Etat.
 3. Prestations
 spécifiques
 
@@ -349,7 +342,7 @@ Le résident est débiteur du montant des prestations spécifiques.
 Prestations
 d'intérêt public
 
-Art. 227) 1Les prestations d'intérêt public sont les autres prestations
+Art. 228) 1Les prestations d'intérêt public sont les autres prestations
 assumées par l'EMS dans le cadre du contrat de prestations et qui sont en
 relation avec l'exploitation de l'EMS sans être destinées spécifiquement aux
 résidents.
@@ -359,7 +352,7 @@ Leur rémunération est versée par l'Etat à l'EMS sous la forme d'indemnités.
 
 Aides individuelles
 
-Art. 238) 1Pour le résident qui n'a pas les ressources financières nécessaires
+Art. 239) 1Pour le résident qui n'a pas les ressources financières nécessaires
 pour assumer les frais des prestations qui lui incombent selon les articles 18 à
 20, l'EMS facture au moins la taxe pour l'hébergement (art. 7) et au plus un
 montant journalier équivalent à la taxe pour l'hébergement majorée du revenu
@@ -408,14 +401,11 @@ Le Conseil d'Etat fixe la valeur forfaitaire d'équipement mobilier par
 Dans le cadre du contrat de prestations, le département peut s'écarter de
 cette valeur pour tenir compte des infrastructures particulières en lien avec la
 mission de l'EMS.
-7)
 8)
+9)
 
-er
-
-Teneur selon L du 5 novembre 2013 (FO 2013 N° 47) avec effet rétroactif au 1 janvier 2013
-er
-Teneur selon L du 5 novembre 2013 (FO 2013 N° 47) avec effet rétroactif au 1 janvier 2013
+Teneur selon L du 5 novembre 2013 (FO 2013 N° 47) avec effet rétroactif au 1er janvier 2013
+Teneur selon L du 5 novembre 2013 (FO 2013 N° 47) avec effet rétroactif au 1 er janvier 2013
 
 5
 
@@ -447,7 +437,7 @@ LPJA
 
 Art. 29 Sous réserve des dispositions particulières de la présente loi, la
 procédure est régie par la loi sur la procédure et la juridiction administratives
-(LPJA), du 27 juin 19799).
+(LPJA), du 27 juin 197910).
 CHAPITRE 7
 Dispositions pénales et disciplinaires
 
@@ -462,7 +452,7 @@ Abrogation du droit Art. 31
 en vigueur
 
 La loi sur les établissements spécialisés pour personnes âgées
-(LESPA), du 21 mars 197210), est abrogée.
+(LESPA), du 21 mars 197211), est abrogée.
 
 Modification du
 droit en vigueur
@@ -473,7 +463,7 @@ Dispositions
 transitoires
 a) EMS
 
-Art. 3311) 1Pendant une période de trois ans dès l'entrée en vigueur de la
+Art. 3312) 1Pendant une période de trois ans dès l'entrée en vigueur de la
 présente loi, le Conseil d'Etat peut tenir compte de la situation financière
 particulière d'un EMS dans la fixation des tarifs pour la rémunération des
 prestations.
@@ -483,24 +473,19 @@ Lorsque des circonstances exceptionnelles le justifient, il peut prolonger cette
 période de deux années supplémentaires.
 b) Résidents
 
-Art. 33a12) 1Le Conseil d'Etat est chargé de prévoir un régime transitoire afin
+Art. 33a13) 1Le Conseil d'Etat est chargé de prévoir un régime transitoire afin
 de prévenir les conséquences de l'entrée en vigueur de la présente loi, pour
 les résidents présents avant le 31 mars 2013 dans les EMS non signataires
 d'un contrat de prestations, et nécessitant une aide individuelle. Au titre du
-9)
+10)
 
 RSN 152.130
 FO 2010 N°41
-11)
-er
-Teneur selon L du 5 novembre 2013 (FO 2013 N° 47) avec effet rétroactif au 1 janvier 2013
-12)
-er
-Introduit par L du 5 novembre 2013 (FO 2013 N° 47) avec effet rétroactif au 1 janvier 2013,
-er
-excepté l'alinéa 3 qui entre en vigueur avec effet rétroactif au 1 janvier 2014, selon L du 18
+12) Teneur selon L du 5 novembre 2013 (FO 2013 N° 47) avec effet rétroactif au 1 er janvier 2013
+13) Introduit par L du 5 novembre 2013 (FO 2013 N° 47) avec effet rétroactif au 1 er janvier 2013,
+excepté l'alinéa 3 qui entre en vigueur avec effet rétroactif au 1er janvier 2014, selon L du 18
 février 2014 (FO 2014 N° 11)
-10)
+11)
 
 6
 
@@ -541,52 +526,40 @@ L'entrée en vigueur est fixée au 1er janvier 2013.
 ANNEXE 1
 (Art. 32)
 Le droit en vigueur est modifié comme suit:
-1. Loi sur le contrôle des habitants (LCdH), du 3 février 199813)
+1. Loi sur le contrôle des habitants (LCdH), du 3 février 199814)
 Art. 14, al. 4, lettre b
-2. Loi de santé (LS), du 6 février 199514)
-Art. 73a (nouveau)15)
-Art. 78, lettre c16)
-Art. 83, al. 1bis (nouveau)17)
-Art. 84, al. 1, 2e phrase (nouvelle)18)
-Art. 9119)
-Art. 94, note marginale, texte actuel, al. 2 (nouveau)20)
-Art. 9521)
+2. Loi de santé (LS), du 6 février 199515)
+Art. 73a (nouveau)16)
+Art. 78, lettre c17)
+Art. 83, al. 1bis (nouveau)18)
+Art. 84, al. 1, 2e phrase (nouvelle)19)
+Art. 9120)
+Art. 94, note marginale, texte actuel, al. 2 (nouveau)21)
+Art. 9522)
 Abrogé
-Art. 105, al. 122)
-Art. 105a (nouveau)23)
-Art. 111, al. 324)
+Art. 105, al. 123)
+Art. 105a (nouveau)24)
+Art. 111, al. 325)
 3. Loi d'introduction de la loi fédérale sur les prestations
-complémentaires à l'AVS et à l'AI (LCPC), du 6 novembre 200725)
-Art. 4, al. 226)
+complémentaires à l'AVS et à l'AI (LCPC), du 6 novembre 200726)
+Art. 4, al. 227)
 Abrogé
-13)
+14)
 
 RSN 132.0
 RSN 800.1
+16) Texte inséré dans ladite L
+17) Texte inséré dans ladite L
+18) Texte inséré dans ladite L
+19) Texte inséré dans ladite L
+20) Texte inséré dans ladite L
+21) Texte inséré dans ladite L
+22) Texte inséré dans ladite L
+23) Texte inséré dans ladite L
+24) Texte inséré dans ladite L
+25) Texte inséré dans ladite L
+26) RSN 820.30
+27) Texte inséré dans ladite L
 15)
-Texte inséré dans ladite L
-16)
-Texte inséré dans ladite L
-17)
-Texte inséré dans ladite L
-18)
-Texte inséré dans ladite L
-19)
-Texte inséré dans ladite L
-20)
-Texte inséré dans ladite L
-21)
-Texte inséré dans ladite L
-22)
-Texte inséré dans ladite L
-23)
-Texte inséré dans ladite L
-24)
-Texte inséré dans ladite L
-25)
-RSN 820.30
-26)
-Texte inséré dans ladite L
-14)
 
 8
