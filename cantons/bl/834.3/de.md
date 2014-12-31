@@ -1,261 +1,311 @@
 ---
 jurisdiction: "BL"
 number: "834.3"
-title: "Dekret über das Ruhegehalt der Mitglieder des Regierungsrates"
+title: "Dekret über die berufliche Vorsorge für Mitglieder des Regierungsrates und über die Lohnleistungen beim Ausscheiden aus dem Amt"
 lang: "de"
-version: "1990-01-01"
-source: "https://www.lexfind.ch/tolv/14544/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/252175/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3476"
 format: "pdf"
 ---
 
-1
-
 834.3
 
-Dekret
-über das Ruhegehalt der Mitglieder des
-Regierungsrates *
-Vom 9. April 1979 (Stand 1. Januar 1990)
+1
 
-Der Landrat des Kantons Basel-Landschaft, gestützt auf § 28 des Beamtengesetzes vom 5. Juni 19781), beschliesst:
+Dekret
+über die berufliche Vorsorge für Mitglieder des
+Regierungsrates und über die Lohnleistungen beim
+Ausscheiden aus dem Amt
+Vom 27. November 2014 (Stand 1. Januar 2015)
+Der Landrat des Kantons Basel-Landschaft,
+gestützt auf § 67 Absatz 1 Buchstabe d der Verfassung des Kantons BaselLandschaft vom 17. Mai 19841) sowie auf § 30 des Gesetzes vom 25. September 19972) über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des
+Kantons (Personalgesetz),
+beschliesst:
 
 1 Allgemeine Bestimmungen
 § 1
 Zweck
 1
-Diese Verordnung hat zum Zweck, die Mitglieder des Regierungsrates (nachfolgend: Mitglieder) gegen die wirtschaftlichen Folgen des Alters, der Invalidität,
-des Todes und der Nichtwiederwahl zu schützen.
-2
-Für das einzelne Mitglied wird die Verordnung ab Amtsantritt wirksam.
-3
-Die Kosten der Verordnung werden der Verwaltungsrechnung belastet. Die
-Mitglieder entrichten Beiträge gemäss den §§ 3 und 4.
+Dieses Dekret hat zum Zweck, die Mitglieder des Regierungsrates vor den
+wirtschaftlichen Folgen des Alters, der Invalidität, des Todes und der Nichtwiederwahl zu schützen. Dazu regelt es die berufliche Vorsorge sowie Lohnleistungen nach dem Ausscheiden aus dem Amt.
+
+2 Reglementarische Vorsorge
 § 2
-Bemessungsgrundlagen
+Reglementarische Vorsorge der BLPK
 1
-Für die Bemessung der Ruhegehälter und anderer Leistungen sowie für die
-Berechnung der Beiträge ist der anrechenbare Lohn massgebend. Dieser entspricht dem um den Koordinationsabzug verminderten ordentlichen Lohn ohne
-Spezialzulagen.
+Die Mitglieder des Regierungsrates sind im Vorsorgewerk des Kantons bei
+der Basellandschaftlichen Pensionskasse (BLPK) versichert.
 2
-Der anrechenbare Lohn wird nach den Regeln errechnet, die in der Beamtenversicherungskasse gelten, mit Ausnahme der Limitierung gemäss den kantonalen Lohnklassen.
+Vorbehältlich der nachstehenden Bestimmungen gelten für die Mitglieder des
+Regierungsrates die Bestimmungen des Dekrets vom 16. Mai 2013 über die
+berufliche Vorsorge durch die Basellandschaftliche Pensionskasse3) (Pensionskassendekret) und des Vorsorgereglements der BLPK für das Kantonspersonal.
+1) GS 29.276, SGS 100
+2) GS 32.1008, SGS 150
+3) GS 38.0281, SGS 834.1
 
-2 Finanzierung
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2014.112
+
+2
+
+834.3
+
 § 3
-Einkaufssumme
+Massgebender Jahreslohn
 1
-Ungeachtet seines Alters hat sich das Mitglied beim Amtsantritt über die von
-den bisherigen Vorsorgeeinrichtungen empfangenen Mittel auszuweisen und
-diese in den Ausgleichsfonds einzulegen. Diese Mittel werden dem Mitglied
-persönlich gutgeschrieben. *
-1) GS 26.784, SGS 150
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 27.52
-
-2
-
-834.3
-
-2
-
-Ist das Mitglied bei seinem Amtsantritt mehr als 30 Jahre alt, so hat es für je des darüber hinausgehende Altersjahr eine Einkaufssumme von 7,5% des anrechenbaren Lohnes zu entrichten. *
-3
-Von der Einkaufssumme werden vorweg die von der bisherigen Vorsorgeeinrichtung zur Verfügung gestellten Mittel in Abzug gebracht. Der Rest der Einkaufssumme, höchstens aber 50% des anrechenbaren Lohnes, ist vom Mitglied zu entrichten.
-4
-Übersteigen die eingebrachten Mittel die nach den Regeln der Beamtenversicherungskasse errechnete Einkaufssumme, so wird der Mehrbetrag dem Mitglied in dem Masse zur Verrechnung gutgeschrieben, als die bei der letzten
-Vorsorgeeinrichtung versicherten Leistungen die neuen übersteigen.
+Für amtierende Mitglieder des Regierungsrates gilt der Lohn gemäss
+§ 31 Absatz 1 Buchstabe c des Dekrets vom 8. Juni 2000 zum Personalgesetz4) (Personaldekret) als massgebender Lohn für die Versicherung bei der
+BLPK.
 § 4
-Beiträge
-1
-Der Beitrag des Mitglieds beträgt 7,5% des anrechenbaren Lohnes. *
-2
-Bei Erhöhung des anrechenbaren Lohnes entrichtet das Mitglied ferner einen
-einmaligen Beitrag von 50% dieser Erhöhung.
-3
-Scheidet das Mitglied wegen Tod, Invalidität, Nichtwiederwahl oder Rücktritt
-aus dem Amt, so endet die Beitragspflicht mit dem Monat, der dem Ausscheiden vorangeht.
-§ 5
-Ausgleichsfonds
-1
-Um die aus dieser Verordnung anfallenden Lasten über eine längere Zeitspanne hinweg möglichst konstant zu halten, wird ein Ausgleichsfonds geschaffen.
-2
-Dem Ausgleichsfonds werden alle Mitgliederbeiträge gutgeschrieben.
-3
-Der Kanton ergänzt den Ausgleichsfonds auf den als angemessen erachteten
-Stand, mindestens aber auf den Gesamtbetrag der anrechenbaren Löhne.
 
-3 Leistungen
-§ 6
-Anspruch auf Ruhegehalt
+Anspruch auf eine Altersleistung während Lohnersatz oder
+Lohnfortzahlung
 1
-Das Mitglied hat Anspruch auf ein Ruhegehalt, wenn es nach 4 oder mehr
-Jahren aus dem Amt ausscheidet.
+Es besteht kein Anspruch auf Altersleistungen der BLPK, solange das ehemalige Mitglied des Regierungsrats Anspruch auf eine Lohnfortzahlung gemäss § 6 bzw. auf Lohnersatz gemäss § 7 hat.
+§ 5
+
+Beitrag zum Ausgleich der Rentenkürzung bei Pensionierung
+vor dem ordentlichen reglementarischen Rentenalter
+1
+Mitglieder des Regierungsrates, die nach Vollendung des 54. Altersjahres aus
+dem Amt ausscheiden, haben im Zeitpunkt des Ausscheidens Anspruch auf eine Einlage in der Höhe von maximal 24 monatlichen Sparbeiträgen gemäss
+§ 13 des Pensionskassendekrets, höchstens aber in der Höhe der Summe der
+monatlichen Beiträge zwischen dem Ausscheiden aus dem Amt und der
+Vollendung des ordentlichen reglementarischen Rentenalters.
 2
-Erzielt ein Ruhegehaltsbezüger aus Erwerbstätigkeit ein Einkommen, das zusammen mit dem Ruhegehalt den jeweiligen Lohn eines Regierungsrates übersteigt, wird der Ruhegehaltsanspruch entsprechend gekürzt. Zum Einkommen
-aus Erwerbstätigkeit werden die Leistungen der Eidgenössischen Invalidenversicherung und anderer Pensionskassen hinzugerechnet.
+Bemessungsgrundlagen sind der letzte, in der BLPK versicherte Lohn als
+amtierendes Mitglied des Regierungsrats und der für das Alter im Zeitpunkt
+des Ausscheidens geltende Sparbeitrag.
+
+3 Lohnfortzahlung und Lohnersatz
+§ 6
+Lohnfortzahlung
+1
+Das ehemalige Mitglied hat Anspruch auf eine Lohnfortzahlung während maximal 12 Monaten nach dem Ausscheiden aus dem Amt, längstens aber bis
+zum Ende des Monats, in dem es das 60. Altersjahr vollendet hat.
+2
+Die Lohnfortzahlung des ehemaligen Mitgliedes wird reduziert, soweit es ein
+AHV-pflichtiges Einkommen erzielt.
+§ 7
+Lohnersatz
+1
+Hat ein ehemaliges Mitglied, das nach Vollendung des 54. Altersjahres aus
+dem Amt ausgeschieden ist, 12 Monate nach Ausscheiden das 60. Altersjahr
+noch nicht vollendet, hat es Anspruch auf einen Lohnersatz gemäss der Tabelle im Anhang.
+4) GS 33.1248, SGS 150.1
 
 * Änderungstabellen am Schluss des Erlasses
 
-GS 27.52
+GS 2014.112
 
 3
 
 834.3
 
-§ 7*
-Höhe des Ruhegehaltes
-1
-Das Ruhegehalt beträgt nach 4 Amtsjahren 44% des anrechenbaren Lohnes.
-Es wird für jedes weitere volle Amtsjahr um 2% bis auf höchstens 60% des anrechenbaren Lohnes erhöht.
-2
-Für ein Mitglied ohne Kinderrentenanspruch gemäss § 9 Absatz 2 wird vor Erreichen des AHV-Alters eine Zusatzrente in Höhe der Ehepaar-AHV-Maximalrente ausgerichtet.
-§ 8
-Abfindung
-1
-Das Mitglied, das ohne Anspruch auf ein Ruhegehalt aus dem Amt ausscheidet, erhält eine Abfindung, die für jedes volle Amtsjahr 16% des letzten anrechenbaren Lohnes beträgt, zuzüglich der allenfalls geleisteten Einkaufssumme.
-2
-Die Freizügigkeitsvereinbarungen der Beamtenversicherungskasse bleiben
-vorbehalten.
-§ 9
-Übrige Festsetzungen
-1
-Soweit diese Verordnung nichts Abweichendes festlegt, gelten ab 1. Juli 1979
-unmittelbar oder sinngemäss die Statuten der Beamtenversicherungskasse.
-2
-Insbesondere gelten die Statuten der Beamtenversicherungskasse bei der
-Festlegung:
-a.
-der Invalidenrenten,
-b.
-der Witwenrenten,
-c.
-der Renten für Rentner mit Kindern,
-d.
-des Sterbegeldes,
-e.
-der Teuerungszulagen auf den Renten.
-
-4 Schlussbestimmungen
-§ 10
-Verwaltung
-1
-Die Verwaltung wird durch die Beamtenversicherungskasse besorgt. Die
-Rechnungsführung erfolgt separat.
-§ 11
-Übergangsordnung
-1
-Für die vor dem 1. Juli 1979 abgegebenen Pensionszusagen und für die laufenden Renten einschliesslich Zulagen aller Art bleibt der Besitzstand gewahrt.
-2
-Die laufenden Renten werden ab 1. Juli 1979 der Verwaltungsrechnung belastet.
+Der Anspruch auf Lohnersatz endet am Ende des Monats, in dem das ehemalige Mitglied das 60. Altersjahr vollendet.
 3
-Die Beamtenversicherungskasse dotiert den Ausgleichsfonds per 1. Juli 1979
-mit 840'000 Franken.
+Der Lohnersatz des ehemaligen Mitgliedes wird reduziert, soweit es ein AHVpflichtiges Einkommen erzielt, das zusammen mit dem Lohnersatz den letztmals erzielten Lohn als Mitglied des Regierungsrates inklusive Teuerungsausgleich übersteigt.
+2
+
+§ 8
+Besondere Bestimmungen
+1
+Lohnfortzahlung und Lohnersatz werden gemäss den Regeln zum Teuerungsausgleich für die Mitarbeitenden des Kantons angepasst.
+2
+Lohnfortzahlung und Lohnersatz werden jährlich an allfällige AHV-pflichtige
+Einkommen angepasst. Das ehemalige Mitglied des Regierungsrates meldet
+der kantonalen Verwaltung jährlich sein AHV-pflichtiges Einkommen zu Beginn
+des Kalenderjahres und bei wesentlichen Veränderungen auch während des
+Kalenderjahres.
+3
+Beim Ableben eines ehemaligen Mitglieds des Regierungsrates richten sich
+die Ansprüche auf Lohnnachgenuss sinngemäss nach kantonalem Personalrecht.
+§ 9
+Sozialversicherungen und Vorsorge
+1
+Während der Dauer der Lohnfortzahlung und des Lohnersatzes gelten die folgenden Grundsätze:
+a.
+Das ehemalige Mitglied ist während der Dauer der Lohnfortzahlung und
+des Lohnersatzes gemäss Pensionskassendekret und Vorsorgereglement zu versichern;
+b.
+die effektiv ausgerichtete Lohnfortzahlung gilt als für die Beitragserhebung massgebender Jahreslohn gemäss Pensionskassendekret und Vorsorgereglement;
+c.
+der effektiv ausgerichtete Lohnersatz gilt für die Beitragserhebung als
+versicherter Jahreslohn gemäss Pensionskassendekret und Vorsorgereglement;
+d.
+der im Zeitpunkt des Ausscheidens aus dem Amt in der BLPK versicherte
+Jahreslohn ist massgebend für die Risikoleistungen «Tod» und «Invalidität» bis zum Beginn des Anspruchs auf Altersleistungen. Allfällige Übertragungen der Freizügigkeitsleistung nach Ausscheiden führen zu einer
+entsprechenden Kürzung der Risikoleistungen;
+e.
+das ehemalige Mitglied und der Kanton entrichten die Beiträge gemäss
+Pensionskassendekret und Vorsorgereglement sowie die weiteren Sozialversicherungsbeiträge.
+
 * Änderungstabellen am Schluss des Erlasses
 
-GS 27.52
+GS 2014.112
 
 4
 
 834.3
 
-§ 12
-Inkrafttreten
+§ 10
+Verwaltung und Finanzierung
 1
-Diese Verordnung tritt am 1. Juli 1979 in Kraft.
+Die Lohnfortzahlung und der Lohnersatz werden von der kantonalen Verwaltung berechnet und verwaltet.
+2
+Die Leistungen gemäss Absatz 1 sowie der Beitrag zum Ausgleich der Rentenkürzung gemäss § 5 werden aus der Erfolgsrechnung finanziert.
+
+4 Übergangs- und Schlussbestimmungen
+§ 11
+Laufende Renten und Anwartschaften
+1
+Die Höhe der per 31. Dezember 2014 laufenden Renten sowie der Bestand
+und die Höhe der entsprechenden Anwartschaften gemäss bisherigem Dekret
+vom 9. April 1979 über das Ruhegehalt der Mitglieder des Regierungsrates 5)
+bleiben unter dem vorliegenden Dekret gewahrt.
+§ 12
+
+Überführung der Ansprüche der amtierenden Mitglieder des
+Regierungsrats; Besitzstand
+1
+Für die am 31. Dezember 2014 amtierenden Mitglieder des Regierungsrates,
+die zu diesem Zeitpunkt mindestens 4 Amtsjahre aufweisen, besteht per
+31. Dezember 2014 ein Freizügigkeitsanspruch. Dieser entspricht dem Barwert
+der erworbenen Leistungen gemäss Artikel 16 des Bundesgesetzes vom
+17. Dezember 19936) über die Freizügigkeit in der beruflichen Alters-, HinterlassenenundInvalidenvorsorge (Freizügigkeitsgesetz, FZG). Der Barwert wird vom
+Experten für berufliche Vorsorge der BLPK wie folgt bestimmt:
+a.
+Massgebend ist die am 31. Dezember 2014 erworbene Altersrente, wobei
+sich der Pro-rata-Anspruch nach dem bisherigen Dekret über das Ruhegehalt der Mitglieder des Regierungsrates richtet;
+b.
+der Barwert der erworbenen Leistungen entspricht der so bestimmten, erworbenen und mit dem per 31. Dezember 2014 massgebenden Tarif der
+BLPK multiplizierten Altersrente.
+2
+Für diejenigen Mitglieder des Regierungsrats, die per 31. Dezember 2014 weniger als 4 Amtsjahre aufweisen, wird der Freizügigkeitsanspruch per 31. Dezember 2014 gemäss Artikel 17 FZG bestimmt.
+3
+Ist die von der BLPK auszurichtende Altersrente tiefer als diejenige Rente,
+auf die per 31. Dezember 2014 gemäss bisherigem Dekret über das Ruhegehalt der Mitglieder des Regierungsrates Anspruch bestanden hätte, wird die Altersrente auf diesen Betrag erhöht.
+
+5) GS 27.52, SGS 834.3
+6) SR 831.42
 
 * Änderungstabellen am Schluss des Erlasses
 
-GS 27.52
-
-834.3
+GS 2014.112
 
 5
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+834.3
 
-Inkraft seit
+Wurde bis zum Beginn des Anspruchs auf eine Altersrente ein Teil des Freizügigkeitsanspruchs bar oder infolge Vorbezugs für Wohneigentum bezogen
+oder infolge Ehescheidung auf eine andere Einrichtung übertragen, wird der
+Besitzstand gemäss Absatz 3 entsprechend reduziert. Wird ein freiwilliger
+Einkauf getätigt, wird der Besitztand gemäss Absatz 3 entsprechend erhöht.
+5
+Die Kosten eines allfälligen Besitzstands sind der BLPK vom Kanton zu erstatten.
+4
 
-Element
+§ 13
+Überführung der laufenden Renten
+1
+Die per 31. Dezember 2014 gemäss bisherigem Dekret über das Ruhegehalt
+der Mitglieder des Regierungsrates laufenden Renten an ehemalige Mitglieder
+des Regierungsrates werden auf der Grundlage der per 31. Dezember 2014
+geltenden versicherungstechnischen Grundlagen und auf Basis des in diesem
+Zeitpunkt geltenden technischen Zinssatzes mit dem vor Ausfinanzierung für
+den Kantonsbestand massgebenden Deckungsgrad in das Vorsorgewerk des
+Kantons bei der BLPK überführt.
+2
+Zusätzlich werden die gemäss § 12 bestimmten Freizügigkeitsansprüche per
+1. Januar 2015 in die BLPK überführt.
+§ 14
+Kosten der Überführung
+1
+Zur Deckung der Kosten für die Überführung werden die Mittel des Ausgleichsfonds verwendet.
+2
+Reichen die Mittel nicht aus, bildet der Fehlbetrag Bestandteil der Forderung
+der BLPK gegenüber dem Kanton gemäss den Bestimmungen des Gesetzes
+vom 16. Mai 20137) über die berufliche Vorsorge durch die Basellandschaftliche Pensionskasse (Pensionskassengesetz).
+§ 15
+Ausgleichsfonds
+1
+Der Ausgleichsfonds gemäss § 5 des Dekrets vom 9. April 19798) über das
+Ruhegehalt der Mitglieder des Regierungsrates wird per 31. Dezember 2014
+aufgehoben.
+2
+Ein allfälliger Überschuss wird dem Vorsorgewerk des Kantons bei der BLPK
+als Rückstellung für die Kosten einer allfälligen Besitzstandswahrung gemäss
+§ 12 Absatz 3 gutgeschrieben.
+3
+Der nicht benötigte Teil der Rückstellung gemäss Absatz 2 wird dem Kanton
+auf einer Arbeitgeberbeitragsreserve gutgeschrieben.
 
-Wirkung
-
-Publiziert mit
-
-09.04.1979
-
-01.07.1979
-
-Erlass
-
-Erstfassung
-
-GS 27.52
-
-19.10.1989
-
-01.01.1990
-
-Erlasstitel
-
-geändert
-
-GS 30.151
-
-19.10.1989
-
-01.01.1990
-
-§ 3 Abs. 1
-
-geändert
-
-GS 30.151
-
-19.10.1989
-
-01.01.1990
-
-§ 3 Abs. 2
-
-geändert
-
-GS 30.151
-
-19.10.1989
-
-01.01.1990
-
-§ 4 Abs. 1
-
-geändert
-
-GS 30.151
-
-19.10.1989
-
-01.01.1990
-
-§7
-
-totalrevidiert
-
-GS 30.151
+7) GS 38.0273, SGS 834
+8) GS 27.52, SGS 834.3
 
 * Änderungstabellen am Schluss des Erlasses
 
-GS 27.52
-
-834.3
+GS 2014.112
 
 6
 
-Änderungstabelle - Nach Artikel
+834.3
+
+§ 16
+Aufhebung bisherigen Rechts
+1
+Das Dekret vom 9. April 19799) über das Ruhegehalt der Mitglieder des Regierungsrates wird unter Vorbehalt von § 11, § 12 Absatz 1 Buchstabe a und
+§ 12 Absatz 3 aufgehoben.
+§ 17
+Inkrafttreten
+1
+Dieses Dekret tritt am 1. Januar 2015 in Kraft.
+
+9) GS 27.52, SGS 834.3
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2014.112
+
+834.3
+
+7
+
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
+
+Inkraft seit
+
 Element
 
-Beschluss
+Wirkung
+
+Publiziert mit
+
+27.11.2014
+
+01.01.2015
+
+Erlass
+
+Erstfassung
+
+GS 2014.112
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2014.112
+
+834.3
+
+8
+
+Änderungstabelle - Nach Paragraf
+Element
+
+Beschlussdatum
 
 Inkraft seit
 
@@ -265,67 +315,17 @@ Publiziert mit
 
 Erlass
 
-09.04.1979
+27.11.2014
 
-01.07.1979
+01.01.2015
 
 Erstfassung
 
-GS 27.52
-
-Erlasstitel
-
-19.10.1989
-
-01.01.1990
-
-geändert
-
-GS 30.151
-
-§ 3 Abs. 1
-
-19.10.1989
-
-01.01.1990
-
-geändert
-
-GS 30.151
-
-§ 3 Abs. 2
-
-19.10.1989
-
-01.01.1990
-
-geändert
-
-GS 30.151
-
-§ 4 Abs. 1
-
-19.10.1989
-
-01.01.1990
-
-geändert
-
-GS 30.151
-
-§7
-
-19.10.1989
-
-01.01.1990
-
-totalrevidiert
-
-GS 30.151
+GS 2014.112
 
 * Änderungstabellen am Schluss des Erlasses
 
-GS 27.52
+GS 2014.112
 
 Erlasstitel
 
@@ -355,10 +355,189 @@ GS-Nr.
 
 In Kraft seit
 
+Bemerkungen
+
+27.11.2014
+
+2014.112
+
+01.01.2015
+
+2014/221, Totalrevision
+
 19.10.1989
 
 30.151
 
 01.01.1990
 
-Bemerkungen
+Anhang
+Lohnersatz zwischen vollendetem 55. und 60. Altersjahr in Prozenten des im Zeitpunkt
+des Ausscheidens in der BLPK versicherten Jahreslohns1
+Amtsjahre2
+12 +
+
+11
+
+10
+
+9
+
+8
+
+7
+
+6
+
+5
+
+4
+
+3
+
+2
+
+1
+
+Im AltersJahr3
+56
+
+60%
+
+58%
+
+56%
+
+54%
+
+52%
+
+50%
+
+48%
+
+46%
+
+44%
+
+42%
+
+40%
+
+38%
+
+57
+
+60%
+
+60%
+
+60%
+
+58%
+
+56%
+
+54%
+
+52%
+
+50%
+
+48%
+
+46%
+
+44%
+
+42%
+
+58
+
+60%
+
+60%
+
+60%
+
+60%
+
+60%
+
+58%
+
+56%
+
+54%
+
+52%
+
+50%
+
+48%
+
+46%
+
+59
+
+60%
+
+60%
+
+60%
+
+60%
+
+60%
+
+60%
+
+60%
+
+58%
+
+56%
+
+54%
+
+52%
+
+50%
+
+60
+
+60%
+
+60%
+
+60%
+
+60%
+
+60%
+
+60%
+
+60%
+
+60%
+
+60%
+
+58%
+
+56%
+
+54%
+
+1
+
+Vorbehältlich der Anpassungen gemäss § 8 Absatz 1
+
+2
+
+Mindestens ein Amtsjahr muss vollendet sein. Teile von Amtsjahren werden anteilmässig, auf
+vollendete Monate genau, angerechnet.
+3
+
+Massgebend ist das Alter ein Jahr nach dem Ausscheiden aus dem Amt.
