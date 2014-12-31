@@ -3,13 +3,14 @@ jurisdiction: "TI"
 number: "403.150"
 title: "Regolamento per l’uso degli spazi scolastici e degli impianti sportivi dello Stato"
 lang: "it"
-version: "2014-04-01"
-source: "https://www.lexfind.ch/tolv/131262/it"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/131268/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23344"
 format: "pdf"
 ---
 
-5.1.1.1.4
+403.150
+
 Regolamento
 per l’uso degli spazi scolastici e degli impianti
 sportivi dello Stato
@@ -20,29 +21,22 @@ decreta:
 Capitolo primo
 Disposizioni generali
 Scopo
-1
-Art. 1
+Art. 11
 Il presente regolamento disciplina l’uso degli spazi scolastici esterni e interni, nonché la
 messa a disposizione a pagamento degli spazi scolastici (di seguito spazi) e degli impianti sportivi
 dello Stato (di seguito impianti) quali palestre, piscine e infrastrutture sportive all’aperto. Locatore
 è la Repubblica e Cantone Ticino per il tramite dell’Istituto scolastico o del Servizio competente (di
 seguito locatore).
 Ordine e sicurezza
-2
-Art. 1a
-La Direzione scolastica può emanare direttive per assicurare l’ordine e la sicurezza
+Art. 1a2 La Direzione scolastica può emanare direttive per assicurare l’ordine e la sicurezza
 degli spazi scolastici esterni e interni.
-3
-
-Criteri per la messa a disposizione
-4
+Criteri per la messa a disposizione3
 1La scuola ha la priorità d’uso su tutti gli spazi e gli impianti.
-Art. 2
-2Per l’uso degli impianti vanno considerate in ordine di priorità le esigenze dell’Ufficio
-dell’educazione fisica scolastica, dell’Ufficio Gioventù e Sport, le attività giovanili nell’ambito dei
-programmi Gioventù e Sport e le attività sportive delle federazioni. Per le attività delle federazioni
-la priorità è riconosciuta unicamente qualora gli impianti siano utilizzati in stretta relazione con la
-disciplina esercitata.
+Art. 24
+2Per l’uso degli impianti vanno considerate in ordine di priorità le esigenze dell’educazione fisica
+scolastica, dell’Ufficio dello sport, delle attività giovanili nell’ambito dei programmi Gioventù e Sport
+e delle attività sportive delle federazioni. Per le attività delle federazioni la priorità è riconosciuta
+unicamente qualora gli impianti siano utilizzati in stretta relazione con la disciplina esercitata.5
 3Gli spazi e gli impianti sono messi a disposizione di associazioni, società o altre organizzazioni, a
 pagamento e all’infuori dell’orario scolastico. I servizi dello Stato, nell’ambito della loro attività
 istituzionale, sono esentati dal pagamento della tassa d’uso.
@@ -51,36 +45,29 @@ Uso regolare
 Art. 3
 Una regolare utilizzazione può creare un diritto di precedenza rispetto ad altri
 richiedenti.
-Sublocazione
-6
-Art. 4
-
-5
-
+Sublocazione6
+Art. 47
 La sublocazione da parte del locatario è vietata.
 Capitolo secondo
 Procedura
-
 Richieste d’uso
 Art. 5
 Le richieste devono essere presentate per iscritto al locatore.
 Convenzioni d’uso
 
-1
-
 Art. modificato dal R 18.3.2014; in vigore dal 1.4.2014 - BU 2014, 169; precedente modifica: BU 2012,
 310.
-2
-Art. introdotto dal R 3.7.2012; in vigore dal 1.7.2012 - BU 2012, 310.
-3
-Nota marginale modificata dal R 3.7.2012; in vigore dal 1.7.2012 - BU 2012, 310.
-4
-Art. modificato dal R 18.3.2014; in vigore dal 1.4.2014 - BU 2014, 169.
-5
-Nota marginale modificata dal R 18.3.2014; in vigore dal 1.4.2014 - BU 2014, 169.
-6
-Art. modificato dal R 18.3.2014; in vigore dal 1.4.2014 - BU 2014, 169.
+2 Art. introdotto dal R 3.7.2012; in vigore dal 1.7.2012 - BU 2012, 310.
+3 Nota marginale modificata dal R 3.7.2012; in vigore dal 1.7.2012 - BU 2012, 310.
+4 Art. modificato dal R 18.3.2014; in vigore dal 1.4.2014 - BU 2014, 169.
+5 Cpv. modificato dal R 14.10.2014; in vigore dal 1.1.2015 - BU 2014, 472.
+6 Nota marginale modificata dal R 18.3.2014; in vigore dal 1.4.2014 - BU 2014, 169.
+7 Art. modificato dal R 18.3.2014; in vigore dal 1.4.2014 - BU 2014, 169.
+1
 
+1
+
+403.150
 1Le convenzioni d’uso (in seguito convenzioni) possono essere stipulate per ogni
 Art. 6
 singola manifestazione o per un determinato periodo tramite i formulari ufficiali, sui quali il locatario
@@ -88,8 +75,7 @@ deve in particolare indicare il nominativo del responsabile nei confronti del lo
 2Le convenzioni di lunga durata sono di regola stipulate per un intero anno scolastico.
 3Una copia della convenzione, corredata del documento attestante l’avvenuto pagamento della
 tassa d’uso, deve essere trasmessa alla Sezione amministrativa del Dipartimento dell’educazione,
-7
-della cultura e dello sport al più tardi entro la fine dell’anno scolastico di competenza.
+della cultura e dello sport al più tardi entro la fine dell’anno scolastico di competenza.8
 4La rinuncia ad un uso regolare dell’impianto deve essere tempestivamente segnalata al locatore.
 
 Incasso tasse d’uso
@@ -98,16 +84,14 @@ Art. 7
 locatore.
 2Salvo casi eccezionali e motivati, non sono ammessi rimborsi per gli spazi e impianti locati e non
 utilizzati e in caso di rescissione anticipata della convenzione d’uso per i motivi previsti dall’art. 8
-8
-lett. a) e dall’art. 16.
+lett. a) e dall’art. 16.9
 Rescissione anticipata della convenzione d’uso
 Art. 8
 La convenzione d’uso stipulata per un determinato periodo può essere rescissa
 anticipatamente:
 a) quando non sono rispettate le condizioni previste dal Regolamento;
 b) quando gli spazi e impianti riservati non sono utilizzati senza preventiva e giustificata
-9
-segnalazione al locatore;
+segnalazione al locatore;10
 c) in caso di necessità scolastiche.
 Capitolo terzo
 Utilizzazione degli impianti
@@ -139,31 +123,28 @@ Art. 12
 utilizzati esclusivamente negli orari stabiliti.
 2In casi eccezionali il locatore può, su richiesta scritta, autorizzare l’uso degli impianti anche fuori
 dagli orari stabiliti dall’art. 11.
-3L’uso degli impianti può essere concesso, salvo casi particolari, al massimo per 1 ora e 30 minuti
-10
-(unità didattica) al giorno per ogni sua singola sezione.
-7
 
 Cpv. modificato dal R 18.3.2014; in vigore dal 1.4.2014 - BU 2014, 169.
 Cpv. modificato dal R 18.3.2014; in vigore dal 1.4.2014 - BU 2014, 169.
-9
-Lett. modificata dal R 18.3.2014; in vigore dal 1.4.2014 - BU 2014, 169.
+10 Lett. modificata dal R 18.3.2014; in vigore dal 1.4.2014 - BU 2014, 169.
 8
+9
 
+2
+
+403.150
+3L’uso degli impianti può essere concesso, salvo casi particolari, al massimo per 1 ora e 30 minuti
+
+(unità didattica) al giorno per ogni sua singola sezione.11
 Vacanze scolastiche
 Art. 13
 Gli impianti sono aperti tutto l’anno ad eccezione delle vacanze scolastiche. Durante le
 vacanze scolastiche gli impianti sono, nel limite del possibile, messi a disposizione e le relative
 spese di sorveglianza e di pulizia sono a carico del locatario.
 Capitolo quarto
-11
-Amministrazione degli spazi e degli impianti
-12
-
-Controllo, ritiro e consegna
-13
-1Il locatario è responsabile degli spazi o impianti locati durante il tempo d’uso. Essi
-Art. 14
+Amministrazione degli spazi e degli impianti12
+Controllo, ritiro e consegna13
+Art. 1414 1Il locatario è responsabile degli spazi o impianti locati durante il tempo d’uso. Essi
 sono aperti, controllati e chiusi dal responsabile designato dal locatario. Il locatore ha in ogni caso
 un diritto di sorveglianza nei confronti del locatario.
 2Per il ritiro e la consegna fanno stato le direttive specifiche per ogni singolo spazio o impianto.
@@ -171,14 +152,12 @@ Annunci
 1Se durante l’uso si verifica un danno al mobilio, alle apparecchiature tecniche,
 Art. 15
 all’arredo o alle infrastrutture fisse, il locatario è tenuto a notificarlo immediatamente al locatore
-14
-mediante l’apposito formulario.
+mediante l’apposito formulario.15
 2Parimenti devono essere segnalati manchevolezze, danneggiamenti e sporcizia.
 Infrazioni
 1Se il locatario non mantiene l’ordine e/o contravviene in altro modo alle disposizioni in
 Art. 16
-15
-vigore, lo stesso viene ammonito dal locatore.
+vigore, lo stesso viene ammonito dal locatore.16
 2In caso di ripetuta infrazione la convenzione è rescissa.
 Capitolo quinto
 Obblighi del locatario
@@ -187,81 +166,57 @@ Infrastrutture
 Art. 17
 2Agli spazi e impianti locati non possono in nessun caso essere apportate delle modifiche. Le
 attrezzature devono essere utilizzate unicamente allo scopo per cui sono state concepite. Le
-16
-riparazioni possono essere ordinate esclusivamente dal locatore.
-17
-
-Materiale privato
-18
-Art. 18
-Qualora ci fosse sufficiente spazio, il deposito di materiale privato è possibile nei posti
+riparazioni possono essere ordinate esclusivamente dal locatore.17
+Materiale privato18
+Art. 1819 Qualora ci fosse sufficiente spazio, il deposito di materiale privato è possibile nei posti
 debitamente attribuiti.
-19
-
-Disposizioni particolari per gli impianti
-20
-1Gli attrezzi delle palestre non possono essere portati all’esterno.
-Art. 19
+Disposizioni particolari per gli impianti20
+Art. 1921 1Gli attrezzi delle palestre non possono essere portati all’esterno.
 2Le palestre sono accessibili unicamente calzando scarpette con suola bianca destinate
 esclusivamente per l’interno. Le scarpette utilizzate per gli impianti all’aperto devono essere tolte
 prima di accedere all’interno.
 3Negli impianti esterni l’uso di scarpe con tacchetti fissi o intercambiabili è in generale vietato.
 4Ogni locatario deve provvedere al necessario materiale sanitario in relazione alle sue specifiche
 esigenze e normative.
-Ordine e pulizia
-10
-
 Cpv. modificato dal R 18.3.2014; in vigore dal 1.4.2014 - BU 2014, 169.
 Titolo modificato dal R 18.3.2014; in vigore dal 1.4.2014 - BU 2014, 169.
-12
-Nota marginale modificata dal R 18.3.2014; in vigore dal 1.4.2014 - BU 2014, 169.
-13
-Art. modificato dal R 18.3.2014; in vigore dal 1.4.2014 - BU 2014, 169.
-14
-Cpv. modificato dal R 18.3.2014; in vigore dal 1.4.2014 - BU 2014, 169.
-15
-Cpv. modificato dal R 18.3.2014; in vigore dal 1.4.2014 - BU 2014, 169.
-16
-Cpv. modificato dal R 18.3.2014; in vigore dal 1.4.2014 - BU 2014, 169.
-17
-Nota marginale modificata dal R 18.3.2014; in vigore dal 1.4.2014 - BU 2014, 169.
-18
-Art. modificato dal R 18.3.2014; in vigore dal 1.4.2014 - BU 2014, 169.
-19
-Nota marginale modificata dal R 18.3.2014; in vigore dal 1.4.2014 - BU 2014, 169.
-20
-Art. modificato dal R 18.3.2014; in vigore dal 1.4.2014 - BU 2014, 169.
+13 Nota marginale modificata dal R 18.3.2014; in vigore dal 1.4.2014 - BU 2014, 169.
+14 Art. modificato dal R 18.3.2014; in vigore dal 1.4.2014 - BU 2014, 169.
+15 Cpv. modificato dal R 18.3.2014; in vigore dal 1.4.2014 - BU 2014, 169.
+16 Cpv. modificato dal R 18.3.2014; in vigore dal 1.4.2014 - BU 2014, 169.
+17 Cpv. modificato dal R 18.3.2014; in vigore dal 1.4.2014 - BU 2014, 169.
+18 Nota marginale modificata dal R 18.3.2014; in vigore dal 1.4.2014 - BU 2014, 169.
+19 Art. modificato dal R 18.3.2014; in vigore dal 1.4.2014 - BU 2014, 169.
+20 Nota marginale modificata dal R 18.3.2014; in vigore dal 1.4.2014 - BU 2014, 169.
+21 Art. modificato dal R 18.3.2014; in vigore dal 1.4.2014 - BU 2014, 169.
 11
+12
 
-21
+3
 
-Art. 20
-Il locatario che sporca in modo eccessivo deve provvedere alla fine dell’attività alla
+403.150
+
+Ordine e pulizia
+Art. 2022 Il locatario che sporca in modo eccessivo deve provvedere alla fine dell’attività alla
 pulizia degli spazi, degli attrezzi e degli impianti. Qualora il locatario non procedesse alla
 necessaria pulizia, allo stesso saranno fatturate separatamente le conseguenti spese.
 Impianti all’aperto
 1Il locatore decide sull’utilizzazione dei campi in erba in caso di tempo incerto e/o
 Art. 21
 terreno molle.
-2…22
+2…23
 3Quando due o più utilizzatori sono attivi contemporaneamente nelle palestre di un istituto, gli
 stessi devono accordarsi circa l’uso degli impianti esterni, a meno che non esistano disposizioni
 specifiche.
-23
-
-…
-
 Art. 22
 
+…24
+
 Pubblicità
-24
-Art. 23
-Negli impianti è vietata l’esposizione di materiali pubblicitari o simili inerenti merci che
+Art. 2325 Negli impianti è vietata l’esposizione di materiali pubblicitari o simili inerenti merci che
 possono generare dipendenza.
 Cibo, bevande e fumo
-25
-1Salvo specifica deroga, negli spazi e impianti è proibito portare e consumare cibo,
-Art. 24
+Art. 2426 1Salvo specifica deroga, negli spazi e impianti è proibito portare e consumare cibo,
 mentre le bevande possono essere trasportate solo negli appositi contenitori (vetro escluso).
 2In ogni caso è vietato fumare.
 Responsabilità e assicurazioni
@@ -269,7 +224,7 @@ Responsabilità e assicurazioni
 Art. 25
 impianti causati volontariamente o per negligenza e/o per i danneggiamenti da lui causati che non
 rientrano nella normale usura.
-2Il locatario è responsabile per l’uso inappropriato delle attrezzature fisse e mobili.26
+2Il locatario è responsabile per l’uso inappropriato delle attrezzature fisse e mobili.27
 3Il locatario e i suoi membri devono assumersi privatamente i rischi derivanti da infortuni, incidenti
 e/o da eventuali danni da loro causati. A tale scopo il locatario deve stipulare un’assicurazione
 Responsabilità Civile.
@@ -288,39 +243,34 @@ sorveglianza previste dall’art. 29.
 3Per le manifestazioni commerciali la tassa d’uso e le spese di pulizia e sorveglianza sono fissate
 di volta in volta dal locatore.
 4L’unità didattica ha una durata di 1 ora e 30 minuti.
-27
+Tasse d’uso28
+Art. 2729
 
-Tasse d’uso
-28
-Art. 27
 Le tasse d’uso per unità didattica di occupazione sono le seguenti:
-–
-aule scolastiche fr. 15.–
-–
-aule scolastiche attrezzate (laboratori, informatica ecc.) fr. 100.–
-21
 
 Art. modificato dal R 18.3.2014; in vigore dal 1.4.2014 - BU 2014, 169.
 Cpv. abrogato dal R 18.3.2014; in vigore dal 1.4.2014 - BU 2014, 169.
-23
-Art. abrogato dal R 18.3.2014; in vigore dal 1.4.2014 - BU 2014, 169.
-24
-Art. modificato dal R 18.3.2014; in vigore dal 1.4.2014 - BU 2014, 169.
-25
-Art. modificato dal R 18.3.2014; in vigore dal 1.4.2014 - BU 2014, 169.
-26
-Cpv. modificato dal R 18.3.2014; in vigore dal 1.4.2014 - BU 2014, 169.
-27
-Nota marginale modificata dal R 18.3.2014; in vigore dal 1.4.2014 - BU 2014, 169.
-28
-Art. modificato dal R 18.3.2014; in vigore dal 1.4.2014 - BU 2014, 169.
+24 Art. abrogato dal R 18.3.2014; in vigore dal 1.4.2014 - BU 2014, 169.
+25 Art. modificato dal R 18.3.2014; in vigore dal 1.4.2014 - BU 2014, 169.
+26 Art. modificato dal R 18.3.2014; in vigore dal 1.4.2014 - BU 2014, 169.
+27 Cpv. modificato dal R 18.3.2014; in vigore dal 1.4.2014 - BU 2014, 169.
+28 Nota marginale modificata dal R 18.3.2014; in vigore dal 1.4.2014 - BU 2014, 169.
+29 Art. modificato dal R 18.3.2014; in vigore dal 1.4.2014 - BU 2014, 169.
 22
+23
 
+4
+
+403.150
+–
+–
 –
 –
 –
 –
 
+aule scolastiche fr. 15.–
+aule scolastiche attrezzate (laboratori, informatica ecc.) fr. 100.–
 aule magne normali fr. 50.–
 aula magna della SUPSI Trevano e ICEC Bellinzona da fr. 250.– a fr. 500.–
 palestre, per unità di campo fr. 20.–
@@ -366,5 +316,6 @@ Entrata in vigore
 Art. 31
 Il presente Regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti
 esecutivi del Cantone Ticino ed entra in vigore il 1° luglio 2009.
-
 Pubblicato nel BU 2009, 255.
+
+5
