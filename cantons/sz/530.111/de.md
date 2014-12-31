@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "530.111"
 title: "Feuerschutzverordnung"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/81848/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/81852/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16604"
 format: "pdf"
 ---
@@ -58,10 +58,11 @@ Kinderkrippen und –tagesstätten;
 e) Restaurants, Saalbauten, Jugendlokale, Dancings und dergleichen;
 f) Theater, Kinos, Ausstellungs- und Markthallen;
 g) Kirchen, Schulhäuser, Turn-, Sport- und Mehrzweckhallen;
-SRSZ 1.2.2014
+SRSZ 1.1.2015
 
 1
 
+530.111
 h) Gewerbe-, Industrie- und Bürogebäude sowie Lagerhallen ab 300 m2 Nutzfläche;
 i) Verkaufsgeschäfte ab 300 m2 Verkaufsfläche;
 j) Biogasanlagen;
@@ -180,10 +181,11 @@ obliegenden Arbeiten fachmännisch auszuführen.
 
 1
 
-SRSZ 1.2.2014
+SRSZ 1.1.2015
 
 3
 
+530.111
 Sie haben insbesondere:
 a) die Feuerungsanlagen zu kontrollieren und soweit notwendig zu reinigen;
 b) im Rahmen der Kontroll- und Reinigungsarbeiten festgestellte Mängel dem
@@ -291,9 +293,11 @@ interim ausgeübt werden. Die notwendigen Aus- und Weiterbildungskurse müssen
 bei der nächsten Gelegenheit nachgeholt werden.
 1
 
-SRSZ 1.2.2014
+SRSZ 1.1.2015
 
 5
+
+530.111
 
 E. Alarmierung
 § 20
@@ -350,15 +354,17 @@ Das kantonale Feuerwehrinspektorat überprüft periodisch Organisation, Alarmier
 IV. Finanzierung des Feuerschutzes
 
 A. Ersatzabgabe und Feuerwehrbeitrag
-§ 25
+§ 25 4
 
 1. Ersatzabgabe
 
-Grundlage für die Bemessung der Ersatzabgabe bildet das kantonal steuerbare
-Einkommen gemäss der letzten rechtskräftigen Steuerveranlagung.
+Massgebend sind die ersatzabgabepflichtigen Verhältnisse und der Wohnsitz
+am 31. Dezember des vorausgehenden Jahres, sofern nicht eine unterjährige
+Änderung eintritt, die im laufenden Jahr zu berücksichtigen ist.
 2
-Liegt keine rechtskräftige Steuerveranlagung vor, ist die Ersatzabgabe aufgrund
-der aktuellen Einkommensverhältnisse zu ermitteln.
+Grundlage für die Bemessung der Ersatzabgabe bildet das kantonal steuerbare
+Einkommen gemäss der letzten rechtskräftigen Steuerveranlagung. Liegt keine
+rechtskräftige Steuerveranlagung vor, ist die Ersatzabgabe aufgrund der aktuellen Einkommensverhältnisse zu ermitteln.
 3
 Ersatzabgabepflichtige, die in ungetrennter Ehe oder eingetragener Partnerschaft leben, haben eine gemeinsame Ersatzabgabe zu entrichten.
 1
@@ -399,17 +405,16 @@ Er berücksichtigt dabei die Grösse, die Bedeutung, den Aufgaben- und Einsatzbe
 Die Kantonsbeiträge werden aufgrund dieses Konzeptes sowie der Normpreise
 zugesichert und ausgerichtet.
 
+SRSZ 1.1.2015
+
+7
+
+530.111
 § 29
-1
 
 2. Beitragsberechtigung
 
 Beitragsberechtigte Bau- und Beschaffungsvorhaben sind:
-
-SRSZ 1.2.2014
-
-7
-
 a) der Neubau sowie die Erweiterung von Feuerwehrlokalen;
 b) die Beschaffung von Fahrzeugen für die Feuerwehr;
 c) die Beschaffung von persönlichen Ausrüstungen, Kommunikationsmitteln,
@@ -421,18 +426,20 @@ Die Ausrichtung der Beiträge setzt voraus, dass:
 a) das Bedürfnis für das Vorhaben und dessen Eignung nachgewiesen werden;
 b) und die technischen Anforderungen und der Ersatzturnus gemäss dem
 Raum- und Ausrüstungskonzept für die Feuerwehren erfüllt sind.
-§ 30
+1
+
+§ 30 5
 
 3. Beitragshöhe
 a) Grundbeitrag
 
 Der Grundbeitrag an beitragsberechtigte Bau- und Beschaffungsvorhaben der
-Gemeinden und Betriebe beträgt 25 Prozent der Normkosten.
+Gemeinden und Betriebe beträgt 15 Prozent des Normpreises.
 2
 Für Kleinmaterial wird ein jährlicher Sockelbeitrag ausgerichtet.
 1
 
-§ 31
+§ 31 6
 
 b) Zusatzbeitrag
 
@@ -442,7 +449,7 @@ ein regionaler Nutzen erzielt werden kann.
 Der Zusatzbeitrag beträgt:
 a) 10 Prozent für jene Bau- und Beschaffungsvorhaben, die zufolge der vertraglichen Zusammenarbeit der Feuerwehren mehrerer Gemeinden einmalig erforderlich sind;
 b) 20 Prozent für jene Bau- und Beschaffungsvorhaben, die zufolge des Zusammenschlusses der Feuerwehren mehrerer Gemeinden einmalig erforderlich sind;
-c) 25 Prozent für die Bau- und Beschaffungsvorhaben von Stützpunktfeuerwehren, die sie für ihre besonderen Aufgaben benötigen.
+c) 35 Prozent für die Bau- und Beschaffungsvorhaben von Stützpunktfeuerwehren, die sie für ihre besonderen Aufgaben benötigen.
 1
 
 § 32
@@ -450,29 +457,27 @@ c) 25 Prozent für die Bau- und Beschaffungsvorhaben von Stützpunktfeuerwehren,
 4. Beitragsverfahren
 a) Gesuch
 
-1
 Das begründete Gesuch für Kantonsbeiträge ist mit den erforderlichen Unterlagen dem Amt zur Prüfung einzureichen.
 2
 Dem Gesuch für Bauvorhaben nach § 29 Abs. 1 Bst. a sind die Planunterlagen, die Kubaturen- und Flächenberechnungen, die Kostenberechnung sowie der
 entsprechende Gemeinderatsbeschluss beizulegen.
 3
 Dem Gesuch für Beschaffungsvorhaben nach § 29 Abs. 1 Bst. b sind die gültige Offerte und der entsprechende Gemeinderatsbeschluss beizulegen.
-
-§ 33
-
-b) Fristen
-
-Bei Beschaffungsvorhaben nach § 29 Abs. 1 Bst. c ist das Gesuch für Beitragszusicherungen bis am 31. März einzureichen.
-
 1
 
 8
 
 530.111
+§ 33
+
+b) Fristen
+
+Bei Beschaffungsvorhaben nach § 29 Abs. 1 Bst. c ist das Gesuch für Beitragszusicherungen bis am 31. März einzureichen.
+2
 Bei den übrigen Beschaffungs- und Bauvorhaben ist die Einreichung des Gesuches grundsätzlich an keine Frist gebunden. Dem Amt ist für die Budget- und
 Finanzplanung jedoch bis am 31. März eine Vororientierung über das Vorhaben
 einzureichen.
-2
+1
 
 § 34
 
@@ -519,32 +524,35 @@ sind, müssen für kantonale Ausbildungskurse unentgeltlich zur Verfügung geste
 C. Finanzierung weiterer Aufgaben der Gemeindefeuerwehren
 § 38
 Die Finanzierung des Seerettungsdienstes und des sanitätsdienstlichen Ersteinsatzelementes als weitere Aufgaben der Feuerwehr ist von der Spezialfinanzierung des Feuerschutzwesens ausgenommen.
-2
+
+1
+
+SRSZ 1.1.2015
+
+9
+
+530.111
 Es werden für diese weiteren Aufgaben keine Kantonsbeiträge ausgerichtet.
-3
 Die Gemeinden haben Angehörige der Feuerwehr, welche im Seerettungsdienst
 oder im sanitätsdienstlichen Ersteinsatzelement eingesetzt sind, angemessen zu
 entschädigen und ausreichend zu versichern.
-1
-
-SRSZ 1.2.2014
-
-9
+2
+3
 
 D. Gebühren
 § 39
 Die Gebührenansätze für die gebührenpflichtigen Tätigkeiten des Amtes richten
 sich nach der Gebührenordnung für die Verwaltung und die Rechtspflege im
-Kanton Schwyz vom 20. Januar 1975 4 sowie nach den besonderen Gebührentarifen.
+Kanton Schwyz vom 20. Januar 1975 7 sowie nach den besonderen Gebührentarifen.
 V. Übergangs- und Schlussbestimmungen
 § 40
 
 1. Übergangsbestimmungen
 
-Feuerwehrpflichtige, die vor Inkrafttreten der Verordnung über die Schadenwehr vom 27. Januar 1994 5 von den Gemeinden aufgrund bisher geltender
+Feuerwehrpflichtige, die vor Inkrafttreten der Verordnung über die Schadenwehr vom 27. Januar 1994 8 von den Gemeinden aufgrund bisher geltender
 Gemeindereglemente von der Feuerwehrpflicht befreit wurden, bleiben befreit.
 2
-Bisherige Beitragszusicherungen gemäss § 31 der Verordnung über die Schadenwehr vom 27. Januar 1994 6 und §§ 15 ff. der Vollzugsverordnung zur Verordnung über die Schadenwehr vom 7. Februar 1995 7 fallen dahin, wenn die
+Bisherige Beitragszusicherungen gemäss § 31 der Verordnung über die Schadenwehr vom 27. Januar 1994 9 und §§ 15 ff. der Vollzugsverordnung zur Verordnung über die Schadenwehr vom 7. Februar 1995 10 fallen dahin, wenn die
 entsprechenden Bau- und Beschaffungsvorhaben bis zum 31. Dezember 2014
 nicht ausgeführt und abgerechnet sind.
 3
@@ -552,38 +560,44 @@ Die Feuerwehrreglemente der Gemeinden und Betriebe mit Betriebsfeuerwehren sind 
 dem Regierungsrat zur Genehmigung einzureichen.
 1
 
+§ 40a 11
+
+1a. Übergangsbestimmung zur Änderung vom 10. Dezember 2014
+
+Die Zusicherung und Auszahlung von Kantonsbeiträgen, die bis am 31. Dezember 2014 vollständig abgerechnet sind, erfolgen nach den bisherigen Beitragssätzen.
 § 41
 
 2. Aufhebung bisherigen Rechts
 
 Mit dem Inkrafttreten dieser Vollzugsverordnung wird die Vollzugsverordnung zur
-Verordnung über die Schadenwehr vom 7. Februar 1995 8 aufgehoben.
+Verordnung über die Schadenwehr vom 7. Februar 1995 12 aufgehoben.
 § 42
 
 3. Änderung von Erlassen
 
 Die nachstehenden Erlasse werden wie folgt geändert:
+
+10
+
+530.111
 a) Vollzugsverordnung über die Aufgaben und die Gliederung der Departemente
-und der Staatskanzlei vom 11. September 2007 9
+und der Staatskanzlei vom 11. September 2007 13
 § 5 Bst. k
 (Dem Sicherheitsdepartement sind folgende Aufgaben zugeteilt:)
 k) Feuerschutz, Störfallvorsorge, Katastrophenhilfe,
 Bst. a) bis j) sowie l) unverändert.
 b) Vollzugsverordnung zum Gesetz über den Finanzhaushalt der Bezirke und
-Gemeinden vom 19. Dezember 1995 10
+Gemeinden vom 19. Dezember 1995 14
 § 5 Abs. 1
 (1 Als Spezialfinanzierung sind zu führen:)
-10
-
-530.111
 a) Feuerschutzwesen;
 Bst. b) bis k) unverändert.
-c) Vollzugsverordnung zur Personal- und Besoldungsverordnung vom 4. Dezember 2007 11
+c) Vollzugsverordnung zur Personal- und Besoldungsverordnung vom 4. Dezember 2007 15
 § 33 Bst. g
 (Als Dienstabwesenheit werden anerkannt:)
 g) Feuerwehrdienst.
 Bst. a) bis f) unverändert.
-d) Vollzugsverordnung zur Personal- und Besoldungsverordnung für die Lehrpersonen an den Volksschulen vom 10. Dezember 2002 12
+d) Vollzugsverordnung zur Personal- und Besoldungsverordnung für die Lehrpersonen an den Volksschulen vom 10. Dezember 2002 16
 § 33 Bst. g
 (Als Dienstabwesenheit werden anerkannt:)
 g) Feuerwehrdienst.
@@ -594,38 +608,51 @@ Bst. a) bis f) unverändert.
 
 Diese Vollzugsverordnung wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 2
-Sie tritt rückwirkend auf den 1. Januar 2013 in Kraft. 13
+Sie tritt rückwirkend auf den 1. Januar 2013 in Kraft. 17
 1
 
 1
 
-GS 23-69 mit Änderungen vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
+GS 23-69 mit Änderungen vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97) und vom 10. Dezember 2014 (GS 24-23).
 2
 SRSZ 530.110.
 3
 SRSZ 400.100.
 4
-SRSZ 173.111.
+Abs. 1 und 2 in der Fassung vom 10. Dezember 2014.
 5
-GS 18-381.
+Abs. 1 in der Fassung vom 10. Dezember 2014.
+
+SRSZ 1.1.2015
+
+11
+
+530.111
 6
-GS 18-381.
-7
-GS 19-30.
+
+Abs. 2 Bst. c in der Fassung vom 10. Dezember 2014.
+SRSZ 173.111.
 8
 GS 18-381.
 9
-SRSZ 143.111.
+GS 18-381.
 10
-SRSZ 153.111.
+GS 19-30.
 11
-SRSZ 145.111.
+Neu eingefügt am 10. Dezember 2014.
 12
-SRSZ 612.111.
+GS 18-381.
 13
-Abl 2013 812; Änderungen vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in
-Kraft getreten.
+SRSZ 143.111.
+14
+SRSZ 153.111.
+15
+SRSZ 145.111.
+16
+SRSZ 612.111.
+17
+Abl 2013 812; Änderungen vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974)
+und vom 10. Dezember 2014 am 1. Januar 2015 (Abl 2014 2755) in Kraft getreten.
+7
 
-SRSZ 1.2.2014
-
-11
+12
