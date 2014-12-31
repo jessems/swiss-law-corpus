@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/63/837_843_843"
 title: "Loi fédérale du 20 décembre 1946 sur l'assurance-vieillesse et survivants (LAVS)"
 short: "LAVS"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/837_843_843/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-63-837_843_843-20130101-fr-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/837_843_843/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-63-837_843_843-20150101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’assurance-vieillesse et survivants
 831.10
 
 (LAVS)1
-du 20 décembre 1946 (Etat le 1er janvier 2013)
+du 20 décembre 1946 (Etat le 1er janvier 2015)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 34quater de la constitution2,3
@@ -25,7 +25,8 @@ arrête:
 
 Première partie
 L’assurance
-Chapitre I5 Applicabilité de la LPGA
+5
+Chapitre I Applicabilité de la LPGA
 Art. 1
 1 Les dispositions de la loi fédérale du 6 octobre 2000 sur la partie générale du droit
 
@@ -86,8 +87,7 @@ du 19 mars 1976 sur la coopération au développement et l’aide humanitaire in
 1bis Le Conseil fédéral règle les modalités en ce qui concerne l’al. 1, let. c.13
 2 Ne sont pas assurés:
 
-a.14 les ressortissants étrangers qui bénéficient de privilèges et d’immunités,
-conformément aux règles du droit international public;
+a.14 les ressortissants étrangers qui bénéficient de privilèges et d’immunités, conformément aux règles du droit international public;
 b.
 
 les personnes affiliées à une institution officielle étrangère d’assurance-vieillesse et survivants si l’assujettissement à la présente loi constituait pour elles
@@ -128,14 +128,14 @@ Introduit par le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 
 (RO 2000 2677; FF 1999 4601).
 Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision AVS), en vigueur
 depuis le 1er janv. 1997 (RO 1996 2466; FF 1990 II 1).
-Nouvelle teneur selon le ch. I de la LF du 7 juin 2011 (Amélioration de la mise en
+Nouvelle teneur selon le ch. I de la LF du 17 juin 2011 (Amélioration de la mise en
 oeuvre), en vigueur depuis le 1er janv. 2012 (RO 2011 4745; FF 2011 519).
 
-LAVS
-
-831.10
+Assurance-vieillesse et survivants. LF
 
 b.
+
+831.10
 
 les étudiants sans activité lucrative qui quittent leur domicile en Suisse pour
 effectuer leur formation à l’étranger, jusqu’au 31 décembre de l’année où ils
@@ -252,27 +252,27 @@ l’année où ils ont accompli leur 17e année;
 
 4
 
-Nouvelle expression selon le ch. I de la LF du 7 juin 2011 (Amélioration de la mise en
+Nouvelle expression selon le ch. I de la LF du 17 juin 2011 (Amélioration de la mise en
 oeuvre), en vigueur depuis le 1er janv. 2012 (RO 2011 4745; FF 2011 519). Il a été tenu
 compte de cette mod. dans tout le texte.
-Nouveau montant selon l’art. 2 de l’O 13 du 21 sept. 2012 sur les adaptations à
-l’évolution des salaires et des prix dans le régime de l’AVS, de l’AI et des APG, avec
-effet au 1er janv. 2013 (RO 2012 6333).
-Nouvelle teneur selon le ch. I de la LF du 7 juin 2011 (Amélioration de la mise en
+Nouveau montant selon l’art. 2 de l’O 15 du 15 oct. 2014 sur les adaptations à l’évolution
+des salaires et des prix dans le régime de l’AVS, de l’AI et des APG, en vigueur depuis le
+1er janv. 2015 (RO 2014 3335).
+Nouvelle teneur selon le ch. I de la LF du 17 juin 2011 (Amélioration de la mise en
 oeuvre), en vigueur depuis le 1er janv. 2012 (RO 2011 4745; FF 2011 519).
-Nouveau montant selon l’art. 2 de l’O 13 du 21 sept. 2012 sur les adaptations à
-l’évolution des salaires et des prix dans le régime de l’AVS, de l’AI et des APG, avec
-effet au 1er janv. 2013 (RO 2012 6333).
-Nouvelle teneur selon le ch. I de la LF du 7 juin 2011 (Amélioration de la mise en
+Nouveau montant selon l’art. 2 de l’O 15 du 15 oct. 2014 sur les adaptations à l’évolution
+des salaires et des prix dans le régime de l’AVS, de l’AI et des APG, en vigueur depuis le
+1er janv. 2015 (RO 2014 3335).
+Nouvelle teneur selon le ch. I de la LF du 17 juin 2011 (Amélioration de la mise en
 oeuvre), en vigueur depuis le 1er janv. 2012 (RO 2011 4745; FF 2011 519).
 Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision AVS), en vigueur
 depuis le 1er janv. 1997 (RO 1996 2466; FF 1990 II 1).
 Nouvelle teneur selon le ch. I de la LF du 21 déc. 1956, en vigueur depuis le
 1er janv. 1957 (RO 1957 264; FF 1956 I 1461).
 
-831.10
+Assurance-vieillesse et survivants. LF
 
-LAVS
+831.10
 
 b. et c.30 …
 d.31 les membres de la famille travaillant dans l’entreprise familiale, s’ils ne touchent aucun salaire en espèces, jusqu’au 31 décembre de l’année au cours de
@@ -334,13 +334,13 @@ Abrogé par le ch. I de la LF du 30 sept. 1953, avec effet au 1er janv. 1954 (RO
 FF 1953 II 73).
 Introduit par le ch. I de la LF du 7 oct. 1994 (10e révision AVS), en vigueur depuis le
 1er janv. 1997 (RO 1996 2466; FF 1990 II 1).
-Introduit par le ch. I de la LF du 7 juin 2011 (Amélioration de la mise en oeuvre), en
+Introduit par le ch. I de la LF du 17 juin 2011 (Amélioration de la mise en oeuvre), en
 vigueur depuis le 1er janv. 2012 (RO 2011 4745; FF 2011 519).
 Nouvelle teneur selon le ch. I de la LF du 24 juin 1977 (9e révision AVS), en vigueur
 depuis le 1er janv. 1979 (RO 1978 391; FF 1976 III 1).
 Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision AVS), en vigueur
 depuis le 1er janv. 1997 (RO 1996 2466; FF 1990 II 1).
-Nouvelle expression selon le ch. I de la LF du 7 juin 2011 (Amélioration de la mise en
+Nouvelle expression selon le ch. I de la LF du 17 juin 2011 (Amélioration de la mise en
 oeuvre), en vigueur depuis le 1er janv. 2012 (RO 2011 4745; FF 2011 519). Il a été tenu
 compte de cette mod. dans tout le texte.
 
@@ -413,16 +413,16 @@ par le ch. 6 de l’annexe à la LF du 17 juin 2005 sur le travail au noir, avec
 1er janv. 2008 (RO 2007 359; FF 2002 3371).
 Nouvelle teneur selon le ch. I de la LF du 24 juin 1977 (9e révision AVS), en vigueur
 depuis le 1er janv. 1998 (RO 1978 391; FF 1976 III 1; RO 1997 908; FF 1996 II 281).
-Nouvelle teneur selon le ch. I de la LF du 7 juin 2011 (Amélioration de la mise en
+Nouvelle teneur selon le ch. I de la LF du 17 juin 2011 (Amélioration de la mise en
 oeuvre), en vigueur depuis le 1er janv. 2012 (RO 2011 4745; FF 2011 519).
 Introduit par le ch. I de la LF du 7 oct. 1994 (10e révision AVS), en vigueur depuis le
 1er janv. 1997 (RO 1996 2466; FF 1990 II 1).
 
-831.10
-
-LAVS
+Assurance-vieillesse et survivants. LF
 
 Art. 744
+
+831.10
 
 3. Salaires globaux
 
@@ -437,7 +437,7 @@ d’une activité indépendante
 1 Une cotisation de 7,8 % est perçue sur le revenu provenant d’une activité indépen-
 
 dante. Pour calculer la cotisation, le revenu est arrondi au multiple de 100 francs
-immédiatement inférieur. S’il est inférieur à 56 200 francs mais s’élève au moins à
+immédiatement inférieur. S’il est inférieur à 56 400 francs mais s’élève au moins à
 9400 francs par an,46 le taux de cotisation est ramené jusqu’à 4,2 % selon un barème
 dégressif établi par le Conseil fédéral.
 2 Si le revenu annuel de l’activité indépendante est égal ou inférieur à 9300 francs,
@@ -480,19 +480,19 @@ toute autre utilisation soit exclue, ou pour des buts de pure utilité publique;
 48
 49
 
-Nouvelle teneur selon le ch. I de la LF du 7 juin 2011 (Amélioration de la mise en
+Nouvelle teneur selon le ch. I de la LF du 17 juin 2011 (Amélioration de la mise en
 oeuvre), en vigueur depuis le 1er janv. 2012 (RO 2011 4745; FF 2011 519).
-Nouvelle teneur selon le ch. I de la LF du 7 juin 2011 (Amélioration de la mise en
+Nouvelle teneur selon le ch. I de la LF du 17 juin 2011 (Amélioration de la mise en
 oeuvre), en vigueur depuis le 1er janv. 2012 (RO 2011 4745; FF 2011 519).
-Nouveaux montants selon l’art. 1 de l’O 13 du 21 sept. 2012 sur les adaptations à
-l’évolution des salaires et des prix dans le régime de l’AVS, de l’AI et des APG, avec
-effet au 1er janv. 2013 (RO 2012 6333).
-Nouveaux montants selon l’art. 2 de l’O 13 du 21 sept. 2012 sur les adaptations à
-l’évolution des salaires et des prix dans le régime de l’AVS, de l’AI et des APG, avec
-effet au 1er janv. 2013 (RO 2012 6333).
-Nouvelle teneur selon le ch. I de la LF du 7 juin 2011 (Amélioration de la mise en
+Nouveaux montants selon l’art. 1 de l’O 15 du 15 oct. 2014 sur les adaptations à
+l’évolution des salaires et des prix dans le régime de l’AVS, de l’AI et des APG, en
+vigueur depuis le 1er janv. 2015 (RO 2014 3335).
+Nouveaux montants selon l’art. 2 de l’O 15 du 15 oct. 2014 sur les adaptations à
+l’évolution des salaires et des prix dans le régime de l’AVS, de l’AI et des APG, en
+vigueur depuis le 1er janv. 2015 (RO 2014 3335).
+Nouvelle teneur selon le ch. I de la LF du 17 juin 2011 (Amélioration de la mise en
 oeuvre), en vigueur depuis le 1er janv. 2012 (RO 2011 4745; FF 2011 519).
-Nouvelle teneur selon le ch. I de la LF du 7 juin 2011 (Amélioration de la mise en
+Nouvelle teneur selon le ch. I de la LF du 17 juin 2011 (Amélioration de la mise en
 oeuvre), en vigueur depuis le 1er janv. 2012 (RO 2011 4745; FF 2011 519).
 
 7
@@ -540,29 +540,29 @@ du barème dégressif visé à l’art. 8 ainsi que la cotisation minimale fixé
 Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision AVS), en vigueur
 depuis le 1er janv. 1997 (RO 1996 2466; FF 1990 II 1).
 Introduit par le ch. I de la LF du 7 oct. 1994 (10e révision AVS; RO 1996 2466;
-FF 1990 II 1). Nouvelle teneur selon le ch. I de la LF du 7 juin 2011 (Amélioration de la
+FF 1990 II 1). Nouvelle teneur selon le ch. I de la LF du 17 juin 2011 (Amélioration de la
 mise en oeuvre), en vigueur depuis le 1er janv. 2012 (RO 2011 4745; FF 2011 519).
 Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision AVS), en vigueur
 depuis le 1er janv. 1997 (RO 1996 2466; FF 1990 II 1).
 RS 831.20
 RS 834.1
-Nouvelle teneur selon le ch. I de la LF du 7 juin 2011 (Amélioration de la mise en
+Nouvelle teneur selon le ch. I de la LF du 17 juin 2011 (Amélioration de la mise en
 oeuvre), en vigueur depuis le 1er janv. 2012 (RO 2011 4745; FF 2011 519). Voir aussi les
 disp. trans. de cette mod. à la fin du texte.
 Introduit par le ch. I de la LF du 24 juin 1977 (9e révision AVS; RO 1978 391;
-FF 1976 III 1). Nouvelle teneur selon le ch. I de la LF du 7 juin 2011 (Amélioration de la
-mise en oeuvre), en vigueur depuis le 1er janv. 2012 (RO 2011 4745; FF 2011 519).
+FF 1976 III 1). Nouvelle teneur selon le ch. I de la LF du 17 juin 2011 (Amélioration de
+la mise en oeuvre), en vigueur depuis le 1er janv. 2012 (RO 2011 4745; FF 2011 519).
+
+Assurance-vieillesse et survivants. LF
 
 831.10
-
-LAVS
 
 III. Les cotisations des assurés n’exerçant aucune activité lucrative
 Art. 1057
 1 Les assurés n’exerçant aucune activité lucrative paient une cotisation selon leur
-condition sociale. La cotisation minimale est de 392 francs, la cotisation maximale
+condition sociale. La cotisation minimale est de 392 francs58, la cotisation maximale
 correspond à 50 fois la cotisation minimale. Les assurés qui exercent une activité
-lucrative et qui paient moins de 392 francs58 pendant une année civile, y compris la
+lucrative et qui paient moins de 392 francs pendant une année civile, y compris la
 part d’un éventuel employeur, sont considérés comme des personnes sans activité
 lucrative. Le Conseil fédéral peut majorer ce montant selon la condition sociale de
 l’assuré pour les personnes qui n’exercent pas durablement une activité lucrative à
@@ -610,14 +610,14 @@ consent, la compétence de prélever les cotisations dues.62
 
 Nouvelle teneur selon le ch. I de la LF du 24 juin 1977 (9e révision AVS), en vigueur
 depuis le 1er janv. 1979 (RO 1978 391; FF 1976 III 1).
-Nouveaux montants selon l’art. 2 de l’O 13 du 21 sept. 2012 sur les adaptations à
-l’évolution des salaires et des prix dans le régime de l’AVS, de l’AI et des APG, avec
-effet au 1er janv. 2013 (RO 2012 6333).
-Nouvelle teneur selon le ch. I de la LF du 7 juin 2011 (Amélioration de la mise en
+Nouveau montant selon l’art. 2 de l’O 15 du 15 oct. 2014 sur les adaptations à l’évolution
+des salaires et des prix dans le régime de l’AVS, de l’AI et des APG, en vigueur depuis le
+1er janv. 2015 (RO 2014 3335).
+Nouvelle teneur selon le ch. I de la LF du 17 juin 2011 (Amélioration de la mise en
 oeuvre), en vigueur depuis le 1er janv. 2012 (RO 2011 4745; FF 2011 519).
-Nouvelle teneur selon le ch. I de la LF du 7 juin 2011 (Amélioration de la mise en
+Nouvelle teneur selon le ch. I de la LF du 17 juin 2011 (Amélioration de la mise en
 oeuvre), en vigueur depuis le 1er janv. 2012 (RO 2011 4745; FF 2011 519).
-Introduit par le ch. I de la LF du 7 juin 2011 (Amélioration de la mise en oeuvre), en
+Introduit par le ch. I de la LF du 17 juin 2011 (Amélioration de la mise en oeuvre), en
 vigueur depuis le 1er janv. 2012 (RO 2011 4745; FF 2011 519).
 Introduit par le ch. I de la LF du 7 oct. 1994 (10e révision AVS), en vigueur depuis le
 1er janv. 1997 (RO 1996 2466; FF 1990 II 1).
@@ -681,14 +681,14 @@ Nouvelle teneur selon le ch. I de la LF du 24 juin 1977 (9e révision AVS), en v
 depuis le 1er janv. 1979 (RO 1978 391; FF 1976 III 1).
 Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision AVS), en vigueur
 depuis le 1er janv. 1997 (RO 1996 2466; FF 1990 II 1).
-Nouvelle teneur selon le ch. I de la LF du 7 juin 2011 (Amélioration de la mise en
+Nouvelle teneur selon le ch. I de la LF du 17 juin 2011 (Amélioration de la mise en
 oeuvre), en vigueur depuis le 1er janv. 2012 (RO 2011 4745; FF 2011 519).
 Nouvelle teneur selon le ch. I de la LF du 24 juin 1977 (9e révision AVS), en vigueur
 depuis le 1er janv. 1979 (RO 1978 391; FF 1976 III 1).
 
-831.10
+Assurance-vieillesse et survivants. LF
 
-LAVS
+831.10
 
 C. La perception des cotisations
 Art. 14
@@ -792,11 +792,9 @@ avec la caisse de compensation, celle-ci le condamne à payer un supplément de 
 des cotisations dues. En cas de récidive, la caisse de compensation augmente le
 supplément à 100 % au plus des montants dus. Les suppléments ne peuvent être
 déduits du salaire de l’employé.
-2 L’obligation
+2 L’obligation de verser les suppléments présuppose que l’employeur ait été con-
 
-de verser les suppléments présuppose que l’employeur ait été
-condamné pour un délit ou une contravention au sens des art. 87 et 88.
-
+damné pour un délit ou une contravention au sens des art. 87 et 88.
 3 Les suppléments sont versés par la caisse de compensation au Fonds de compensa-
 
 tion AVS80. Le Conseil fédéral fixe la part que les caisses de compensation peuvent
@@ -831,17 +829,17 @@ Nouvelle teneur selon le ch. I de la LF du 24 juin 1977 (9e révision AVS), en v
 depuis le 1er janv. 1979 (RO 1978 391; FF 1976 III 1).
 Introduit par le ch. 6 de l’annexe à la LF du 17 juin 2005 sur le travail au noir, en vigueur
 depuis le 1er janv. 2008 (RO 2007 359; FF 2002 3371).
-Introduit par le ch. I de la LF du 7 juin 2011 (Amélioration de la mise en oeuvre), en
+Introduit par le ch. I de la LF du 17 juin 2011 (Amélioration de la mise en oeuvre), en
 vigueur depuis le 1er janv. 2012 (RO 2011 4745; FF 2011 519).
 Introduit par le ch. 6 de l’annexe à la LF du 17 juin 2005 sur le travail au noir, en vigueur
 depuis le 1er janv. 2008 (RO 2007 359; FF 2002 3371).
-Nouvelle expression selon le ch. I de la LF du 7 juin 2011 (Amélioration de la mise en
+Nouvelle expression selon le ch. I de la LF du 17 juin 2011 (Amélioration de la mise en
 oeuvre), en vigueur depuis le 1er janv. 2012 (RO 2011 4745; FF 2011 519). Il a été tenu
 compte de cette mod. dans tout le texte.
 
-831.10
+Assurance-vieillesse et survivants. LF
 
-LAVS
+831.10
 
 2 Les cotisations seront, en règle générale, recouvrées par voie de saisie également
 
@@ -894,14 +892,14 @@ RS 281.1
 Nouvelle teneur selon le ch. I de la LF du 30 sept 1953, en vigueur depuis le
 1er janv. 1954 (RO 1954 217; FF 1953 II 73).
 RS 830.1
-Nouvelle teneur des 1ère et 2ème phrases selon le ch. I de la LF du 7 juin 2011
+Nouvelle teneur des 1ère et 2ème phrases selon le ch. I de la LF du 17 juin 2011
 (Amélioration de la mise en oeuvre), en vigueur depuis le 1er janv. 2012 (RO 2011 4745;
 FF 2011 519).
 Nouvelle teneur de la phrase selon le ch. I de la LF du 7 oct. 1994 (10e révision AVS), en
 vigueur depuis le 1er janv. 1997 (RO 1996 2466; FF 1990 II 1).
 RS 210
 RS 281.1
-Nouvelle teneur de la phrase selon le ch. I de la LF du 7 juin 2011 (Amélioration de la
+Nouvelle teneur de la phrase selon le ch. I de la LF du 17 juin 2011 (Amélioration de la
 mise en oeuvre), en vigueur depuis le 1er janv. 2012 (RO 2011 4745; FF 2011 519).
 A l’art. 20 al. 3, dans la teneur du 30 sept. 1953, correspond actuellement l’art. 20 al. 2,
 dans la teneur du 7 oct. 1994.
@@ -953,7 +951,7 @@ la rente.99
 
 14
 
-Nouvelle teneur selon le ch. I de la LF du 7 juin 2011 (Amélioration de la mise en
+Nouvelle teneur selon le ch. I de la LF du 17 juin 2011 (Amélioration de la mise en
 oeuvre), en vigueur depuis le 1er janv. 2012 (RO 2011 4745; FF 2011 519).
 Abrogé par le ch. I de la LF du 4 oct. 1968, avec effet au 1er janv. 1969 (RO 1969 120;
 FF 1968 I 627).
@@ -973,12 +971,12 @@ depuis le 1er janv. 1997 (RO 1996 2466; FF 1990 II 1). Voir aussi la let. h des 
 de cette mod. à la fin du texte.
 Nouvelle teneur selon le ch. I de la LF du 30 juin 1972, en vigueur depuis le
 1er janv. 1973 (RO 1972 2537; FF 1971 II 1057).
-Introduit par le ch. I de la LF du 7 juin 2011 (Amélioration de la mise en oeuvre), en
+Introduit par le ch. I de la LF du 17 juin 2011 (Amélioration de la mise en oeuvre), en
 vigueur depuis le 1er janv. 2012 (RO 2011 4745; FF 2011 519).
 
-831.10
+Assurance-vieillesse et survivants. LF
 
-LAVS
+831.10
 
 3 Les cotisations payées conformément aux art. 5, 6, 8, 10 ou 13 par des étrangers
 
@@ -1124,11 +1122,11 @@ Introduit par le ch. 7 de l’annexe à la LF du 6 oct. 2000 sur la partie gén�
 assurances sociales, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181
 888, 1994 V 897, 1999 4168).
 
-831.10
-
-LAVS
+Assurance-vieillesse et survivants. LF
 
 Art. 22ter 116
+
+831.10
 
 Rente pour enfant
 
@@ -1281,9 +1279,9 @@ RS 831.20
 Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision AVS), en vigueur
 depuis le 1er janv. 1997 (RO 1996 2466; FF 1990 II 1).
 
-831.10
+Assurance-vieillesse et survivants. LF
 
-LAVS
+831.10
 
 4 Le droit à une rente d’orphelin prend naissance le premier jour du mois suivant le
 
@@ -1404,9 +1402,9 @@ AVS), en vigueur depuis le 1er janv. 1997 (RO 1996 2466; FF 1990 II 1).
 
 20
 
-831.10
+Assurance-vieillesse et survivants. LF
 
-LAVS
+831.10
 
 Art. 29quinquies 133 2. Revenus de l’activité lucrative
 Cotisations des personnes sans activité lucrative
@@ -1468,11 +1466,11 @@ fédéral règle les modalités, en particulier l’attribution de la bonificati
 Introduit par le ch. I de la LF du 7 oct. 1994 (10e révision AVS), en vigueur depuis le
 1er janv. 1997 (RO 1996 2466; FF 1990 II 1). Pour l’al. 3, voir aussi la let. c des disp. fin.
 de cette mod. à la fin du texte).
-Nouvelle teneur selon le ch. I de la LF du 7 juin 2011 (Amélioration de la mise en
+Nouvelle teneur selon le ch. I de la LF du 17 juin 2011 (Amélioration de la mise en
 oeuvre), en vigueur depuis le 1er janv. 2012 (RO 2011 4745; FF 2011 519).
-Nouvelle teneur selon le ch. I de la LF du 7 juin 2011 (Amélioration de la mise en
+Nouvelle teneur selon le ch. I de la LF du 17 juin 2011 (Amélioration de la mise en
 oeuvre), en vigueur depuis le 1er janv. 2012 (RO 2011 4745; FF 2011 519).
-Introduit par le ch. I de la LF du 7 juin 2011 (Amélioration de la mise en
+Introduit par le ch. I de la LF du 17 juin 2011 (Amélioration de la mise en
 oeuvre), en vigueur depuis le 1er janv. 2012 (RO 2011 4745; FF 2011 519).
 Introduit par le ch. I de la LF du 7 oct. 1994 (10e révision AVS), en vigueur depuis le
 1er janv. 1997 (RO 1996 2466; FF 1990 II 1).
@@ -1550,16 +1548,16 @@ Introduite par le ch. 5 de l’annexe à la LF du 26 juin 1998, en vigueur depui
 1er janv. 2000 (RO 1999 1118; FF 1996 I 1).
 140 Introduit par le ch. I de la LF du 7 oct. 1994 (10e révision AVS), en vigueur depuis le
 1er janv. 1997 (RO 1996 2466; FF 1990 II 1).
-141 Nouvelle teneur selon le ch. I de la LF du 7 juin 2011 (Amélioration de la mise en
+141 Nouvelle teneur selon le ch. I de la LF du 17 juin 2011 (Amélioration de la mise en
 oeuvre), en vigueur depuis le 1er janv. 2012 (RO 2011 4745; FF 2011 519).
-142 Nouvelle teneur selon le ch. I de la LF du 7 juin 2011 (Amélioration de la mise en
+142 Nouvelle teneur selon le ch. I de la LF du 17 juin 2011 (Amélioration de la mise en
 oeuvre), en vigueur depuis le 1er janv. 2012 (RO 2011 4745; FF 2011 519).
 
 22
 
-831.10
+Assurance-vieillesse et survivants. LF
 
-LAVS
+831.10
 
 4 La bonification pour tâches d’assistance correspond au triple du montant de la
 
@@ -1612,9 +1610,9 @@ Commission de rédaction de l’Ass. féd. (art. 33 LREC; RO 1974 1051).
 Introduit par le ch. I de la LF du 4 oct. 1968 (RO 1969 120; FF 1968 I 627). Nouvelle
 teneur selon le ch. I de la LF du 24 juin 1977 (9e révision AVS), en vigueur depuis le
 1er janv. 1979 (RO 1978 391; FF 1976 III 1).
-Nouvelle teneur selon le ch. I de la LF du 7 juin 2011 (Amélioration de la mise en
+Nouvelle teneur selon le ch. I de la LF du 17 juin 2011 (Amélioration de la mise en
 oeuvre), en vigueur depuis le 1er janv. 2012 (RO 2011 4745; FF 2011 519).
-Nouvelle teneur selon le ch. I de la LF du 7 juin 2011 (Amélioration de la mise en
+Nouvelle teneur selon le ch. I de la LF du 17 juin 2011 (Amélioration de la mise en
 oeuvre), en vigueur depuis le 1er janv. 2012 (RO 2011 4745; FF 2011 519).
 Nouvelle teneur de la phrase selon le ch. I de la LF du 7 oct. 1994 (10e révision AVS), en
 vigueur depuis le 1er janv. 1997 (RO 1996 2466; FF 1990 II 1).
@@ -1682,9 +1680,9 @@ Introduit par le ch. I de la LF du 4 oct. 1968, en vigueur depuis le 1er janv. 1
 (RO 1969 120; FF 1968 I 627).
 Introduit par le ch. 13 de l’annexe à la LF du 16 déc. 1994, en vigueur depuis le
 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
-Introduit par le ch. I de la LF du 7 juin 2011 (Amélioration de la mise en oeuvre), en
+Introduit par le ch. I de la LF du 17 juin 2011 (Amélioration de la mise en oeuvre), en
 vigueur depuis le 1er janv. 2012 (RO 2011 4745; FF 2011 519).
-Introduit par le ch. I de la LF du 7 juin 2011 (Amélioration de la mise en oeuvre), en
+Introduit par le ch. I de la LF du 17 juin 2011 (Amélioration de la mise en oeuvre), en
 vigueur depuis le 1er janv. 2012 (RO 2011 4745; FF 2011 519).
 Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision AVS), en vigueur
 depuis le 1er janv. 1997 (RO 1996 2466; FF 1990 II 1). Voir aussi la let. c des disp. fin. de
@@ -1692,11 +1690,11 @@ cette mod. à la fin du texte.
 Abrogé par le ch. I de la LF du 7 oct. 1994, avec effet au 1er janv. 1997 (10e révision
 AVS; RO 1996 2466; FF 1990 II 1).
 
-831.10
-
-LAVS
+Assurance-vieillesse et survivants. LF
 
 Art. 33154
+
+831.10
 
 Rentes de survivants
 
@@ -1837,11 +1835,11 @@ Nouvelle teneur selon le ch. I de la LF du 13 déc. 1991 (RO 1992 1286; FF 1991 
 Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision AVS), en vigueur
 depuis le 1er janv. 1997 (RO 1996 2466; FF 1990 II 1).
 
-LAVS
-
-831.10
+Assurance-vieillesse et survivants. LF
 
 b.
+
+831.10
 
 si le revenu annuel moyen déterminant est supérieur au montant minimal de
 la rente de vieillesse multiplié par 36, le montant fixe de la rente est égal au
@@ -1854,8 +1852,9 @@ variable au revenu annuel moyen déterminant multiplié par 8/600.
 dépasse pas douze fois son montant et la rente maximale lorsque le revenu annuel
 moyen déterminant correspond au moins à septante-deux fois le montant de la rente
 minimale.
-5 Le montant minimal de la rente de vieillesse complète de 1170 francs168 correspond à un indice des rentes de 100 points.
+5 Le montant minimal de la rente de vieillesse complète de 1175 francs correspond à
 
+un indice des rentes de 213,6 points.168
 Art. 35169
 
 2. Somme des deux rentes pour couples
@@ -1889,12 +1888,12 @@ maximal de la rente de vieillesse.
 
 167
 
-Nouvelle expression selon le ch. I de la LF du 7 juin 2011 (Amélioration de la mise en
+Nouvelle expression selon le ch. I de la LF du 17 juin 2011 (Amélioration de la mise en
 oeuvre), en vigueur depuis le 1er janv. 2012 (RO 2011 4745; FF 2011 519). Il a été tenu
 compte de cette mod. dans tout le texte.
-168 Nouveau montant selon l’art. 3 de l’O 13 du 21 sept. 2012 sur les adaptations à
-l’évolution des salaires et des prix dans le régime de l’AVS, de l’AI et des APG, avec
-effet au 1er janv. 2013 (RO 2012 6333).
+168 Nouveau montant et niveau de l’indice selon l’art. 3 et 4 de l’O 15 du 15 oct. 2014 sur les
+adaptations à l’évolution des salaires et des prix dans le régime de l’AVS, de l’AI et des
+APG, en vigueur depuis le 1er janv. 2015 (RO 2014 3335).
 169 Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision AVS), en vigueur
 depuis le 1er janv. 1997 (RO 1996 2466; FF 1990 II 1).
 170 Introduit par le ch. I de la LF du 19 déc. 1963 (RO 1964 277; FF 1963 II 497). Nouvelle
@@ -1926,11 +1925,11 @@ Art. 37173
 
 6. Rente d’orphelin
 
-1 La rente d’orphelin s’élève à 40 pour cent de la rente de vieillesse correspondant
+1 La rente d’orphelin s’élève à 40 % de la rente de vieillesse correspondant au reve-
 
-au revenu annuel moyen déterminant. La rente d’orphelin des enfants qui avaient un
-rapport de filiation avec le parent décédé seulement, s’élève à 60 % de la rente de
-vieillesse correspondant au revenu annuel moyen déterminant.
+nu annuel moyen déterminant. La rente d’orphelin des enfants qui avaient un rapport
+de filiation avec le parent décédé seulement, s’élève à 60 % de la rente de vieillesse
+correspondant au revenu annuel moyen déterminant.
 2 Si les deux parents sont décédés, les rentes d’orphelin doivent être réduites dans la
 
 mesure où leur somme excède 60 % de la rente de vieillesse maximale. L’art. 35 est
@@ -1960,9 +1959,9 @@ depuis le 1er janv. 1997 (RO 1996 2466; FF 1990 II 1).
 
 28
 
-831.10
+Assurance-vieillesse et survivants. LF
 
-LAVS
+831.10
 
 III. Les rentes partielles
 Art. 38175
@@ -2080,9 +2079,9 @@ en vigueur depuis le 1er janv. 2008 (RO 2007 5129; FF 2005 4215).
 Nouvelle teneur selon le ch. I de la LF du 24 juin 1977 (9e révision AVS), en vigueur
 depuis le 1er janv. 1980 (RO 1978 391, 1979 1365 art. 1; FF 1976 III 1).
 
-831.10
+Assurance-vieillesse et survivants. LF
 
-LAVS
+831.10
 
 C. Les rentes extraordinaires187
 Art. 42188
@@ -2220,9 +2219,9 @@ FF 2005 1911).
 Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 21 mars 2003 (4e révision AI), en
 vigueur depuis le 1er janv. 2004 (RO 2003 3837; FF 2001 3045).
 
-831.10
+Assurance-vieillesse et survivants. LF
 
-LAVS
+831.10
 
 4bis Le Conseil fédéral peut prévoir une contribution proportionnelle à l’allocation
 pour impotent de l’assurance-accidents lorsque l’impotence n’est que partiellement
@@ -2341,7 +2340,7 @@ Nouvelle numérotation selon le ch. I de la LF du 4 oct. 1968, en vigueur depuis
 1er janv. 1969 (RO 1969 120; FF 1968 I 627).
 Anciennement art. 43quater. Introduit par le ch. I de la LF du 24 juin 1977 (9e révision
 AVS), en vigueur depuis le 1er janv. 1979 (RO 1978 391: FF 1976 III 1).
-Nouvelle teneur selon le ch. I de la LF du 7 juin 2011 (Amélioration de la mise en
+Nouvelle teneur selon le ch. I de la LF du 17 juin 2011 (Amélioration de la mise en
 oeuvre), en vigueur depuis le 1er janv. 2012 (RO 2011 4745; FF 2011 519).
 RS 830.1
 Abrogé par le ch. 7 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
@@ -2352,9 +2351,9 @@ droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RO 2002 3371
 FF 1991 II 181 888, 1994 V 897, 1999 4168).
 RS 830.1
 
-831.10
+Assurance-vieillesse et survivants. LF
 
-LAVS
+831.10
 
 2 Si l’assuré fait valoir son droit à une allocation pour impotent plus de douze mois
 
@@ -2497,7 +2496,7 @@ RS 830.1
 Introduite par le ch. I de la LF du 23 juin 2006 (Nouveau numéro d’assuré AVS), en
 vigueur depuis le 1er déc. 2007 (RO 2007 5259; FF 2006 515).
 
-LAVS
+Assurance-vieillesse et survivants. LF
 
 831.10
 
@@ -2643,9 +2642,9 @@ Introduit par le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 
 RS 831.42
 RS 831.20
 
-831.10
+Assurance-vieillesse et survivants. LF
 
-LAVS
+831.10
 
 2 Le Conseil fédéral règle la responsabilité de la protection des données, les données
 
@@ -2677,9 +2676,9 @@ b.
 pour le contact avec un service ou une institution habilités à utiliser ce
 numéro systématiquement.
 
-3 La composition du numéro AVS ne doit permettre aucune déduction sur la person-
+3 La composition du numéro AVS ne doit permettre aucune déduction sur la per-
 
-ne à qui ce numéro a été attribué.
+sonne à qui ce numéro a été attribué.
 Art. 50d254
 
 Utilisation systématique du numéro AVS comme numéro
@@ -2689,10 +2688,9 @@ de sécurité sociale
 
 dehors de l’AVS sont habilités à utiliser systématiquement le numéro AVS à condition qu’une loi fédérale le prévoie et que le but de l’utilisation et les utilisateurs
 légitimés soient définis.
-2 Les services et les institutions qui assument des tâches de sécurité sociale cantona-
+2 Les services et les institutions qui assument des tâches de sécurité sociale canto-
 
-le sont autorisés à utiliser systématiquement le numéro AVS pour l’accomplissement
-de leurs tâches légales.
+nale sont autorisés à utiliser systématiquement le numéro AVS pour l’accomplissement de leurs tâches légales.
 Art. 50e255
 
 Utilisation systématique du numéro AVS dans d’autres domaines
@@ -2746,8 +2744,7 @@ Art. 50f256
 
 Divulgation du numéro AVS dans l’application du droit cantonal
 
-Les services et les institutions qui utilisent systématiquement le numéro AVS
-conformément aux art. 50d, al. 2, et 50e, al. 2 et 3, sont habilités à le divulguer pour
+Les services et les institutions qui utilisent systématiquement le numéro AVS conformément aux art. 50d, al. 2, et 50e, al. 2 et 3, sont habilités à le divulguer pour
 autant qu’aucun intérêt manifestement digne de protection de la personne concernée
 ne s’y oppose et que la divulgation des données:
 a.
@@ -2804,9 +2801,9 @@ vigueur depuis le 1er déc. 2007 (RO 2007 5259; FF 2006 515).
 
 40
 
-831.10
+Assurance-vieillesse et survivants. LF
 
-LAVS
+831.10
 
 B. Les employeurs
 Art. 51
@@ -2942,9 +2939,9 @@ depuis le 1er janv. 1997 (RO 1996 2466; FF 1990 II 1).
 Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision AVS), en vigueur
 depuis le 1er janv. 1997 (RO 1996 2466; FF 1990 II 1).
 
-831.10
+Assurance-vieillesse et survivants. LF
 
-LAVS
+831.10
 
 employés ou ouvriers englobés par la caisse de compensation, si toutes les autres
 associations d’employés ou d’ouvriers auxquelles appartiennent, à une seule ou
@@ -3095,11 +3092,11 @@ FF 1991 II 181 888, 1994 V 897, 1999 4168).
 
 44
 
-831.10
-
-LAVS
+Assurance-vieillesse et survivants. LF
 
 Art. 58
+
+831.10
 
 Organisation
 1. Le comité de direction de la caisse
@@ -3111,10 +3108,9 @@ comité de direction de la caisse.
 fondatrices et, le cas échéant, de représentants des associations d’employés ou d’ouvriers si, au total, 10 % au moins des employés ou ouvriers rattachés à la caisse de
 compensation en font partie. Le président, ainsi que la majorité des membres du
 comité de direction, sont nommés par les associations fondatrices. Les autres membres, mais qui doivent au moins former un tiers du comité de direction, sont nommés
-par les associations d’employés ou ouvriers intéressées, dans la proportion du nombre des employés ou ouvriers représentés par les associations et rattachés à la caisse
-de compensation. Ne peuvent être choisis comme membres du comité de direction
-que des ressortissants suisses qui appartiennent à la caisse en qualité d’assurés ou
-d’employeurs.
+par les associations d’employés ou ouvriers intéressées, dans la proportion du
+nombre des employés ou ouvriers représentés par les associations et rattachés à la
+caisse de compensation. Ne peuvent être choisis comme membres du comité de direction que des ressortissants suisses qui appartiennent à la caisse en qualité d’assurés ou d’employeurs.
 3 La composition du comité de direction des caisses de compensation professionnel-
 
 les gérées paritairement est fixée par le règlement de la caisse.
@@ -3237,9 +3233,9 @@ vigueur depuis le 1er janv. 2003 (RO 2002 3453; FF 2002 763).
 
 46
 
-831.10
+Assurance-vieillesse et survivants. LF
 
-LAVS
+831.10
 
 IV. Dispositions communes
 Art. 63
@@ -3371,9 +3367,9 @@ teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur dep
 
 48
 
-831.10
+Assurance-vieillesse et survivants. LF
 
-LAVS
+831.10
 
 5 Les employeurs, les personnes ayant une activité lucrative indépendante, les per-
 
@@ -3506,9 +3502,9 @@ des contributions aux frais d’administration différenciées selon leur capaci
 Nouvelle teneur selon le ch. I de la LF du 7 juin 2011 (Amélioration de la mise en
 oeuvre), en vigueur depuis le 1er janv. 2012 (RO 2011 4745; FF 2011 519).
 
-831.10
+Assurance-vieillesse et survivants. LF
 
-LAVS
+831.10
 
 nécessaires afin d’empêcher que les taux des contributions aux frais d’administration
 ne diffèrent trop d’une caisse à l’autre.
@@ -3634,11 +3630,11 @@ en vigueur depuis le 1er déc. 2007 (RO 2007 5259; FF 2006 515).
 
 52
 
-831.10
-
-LAVS
+Assurance-vieillesse et survivants. LF
 
 Art. 71a312
+
+831.10
 
 Responsabilité
 
@@ -3759,9 +3755,9 @@ RS 830.1
 Nouvelle teneur selon le ch. 107 de l’annexe à la LF du 17 juin 2005 sur le TAF, en
 vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
 
-831.10
+Assurance-vieillesse et survivants. LF
 
-LAVS
+831.10
 
 2 La procédure est gratuite pour les parties. Des frais judiciaires peuvent être mis à la
 charge de la partie qui agit de manière téméraire ou fait preuve de légèreté.326
@@ -3784,7 +3780,8 @@ celui qui, par des indications fausses ou incomplètes, ou de toute autre maniè
 éludé, en tout ou en partie, l’obligation de payer des cotisations,
 celui qui, en sa qualité d’employeur, aura versé à un salarié des salaires dont il aura
 déduit les cotisations et qui, au lieu de payer les cotisations salariales dues à la caisse
-de compensation, les aura utilisées pour lui-même ou pour régler d’autres créances,329
+de compensation, les aura utilisées pour lui-même ou pour régler d’autres
+créances,329
 celui qui n’aura pas observé l’obligation de garder le secret ou aura, dans l’application de la présente loi, abusé de sa fonction en tant qu’organe ou que fonctionnaire
 ou employé au détriment de tiers ou pour son propre profit,
 celui qui aura manqué à son obligation de communiquer (art. 31, al. 1, LPGA330),331
@@ -3871,11 +3868,11 @@ numéro d’assuré AVS), en vigueur depuis le 1er déc. 2007 (RO 2007 5259; FF 
 Nouvelle teneur selon le ch. I de la LF du 7 juin 2011 (Amélioration de la mise en
 oeuvre), en vigueur depuis le 1er janv. 2012 (RO 2011 4745; FF 2011 519).
 
-831.10
-
-LAVS
+Assurance-vieillesse et survivants. LF
 
 Art. 91338
+
+831.10
 
 Amendes d’ordre
 
@@ -4002,9 +3999,9 @@ RS 836.1
 Nouvelle teneur selon le ch. I de la LF du 7 oct. 1994 (10e révision AVS), en vigueur
 depuis le 1er janv. 1997 (RO 1996 2466; FF 1990 II 1).
 
-831.10
+Assurance-vieillesse et survivants. LF
 
-LAVS
+831.10
 
 Art. 95a353
 Art. 96354
@@ -4143,9 +4140,9 @@ Nouvelle teneur selon le ch. II let. c de la LF du 4 oct. 1968, en vigueur depui
 Nouvelle teneur selon le ch. I 1 de la LF du 5 oct. 1984, en vigueur depuis le
 1er janv. 1986 (RO 1985 2002; FF 1981 III 705).
 
-831.10
+Assurance-vieillesse et survivants. LF
 
-LAVS
+831.10
 
 2 L’allocation pour impotent est financée exclusivement par la Confédération.372
 
@@ -4243,11 +4240,11 @@ Administration
 
 1 Le Conseil fédéral nomme, sur proposition de la Commission fédérale de l’assu-
 
-rance vieillesse, survivants et invalidité, un conseil d’administration de onze membres. Les assurés, les associations économiques suisses et la Confédération seront
-équitablement représentés.382 Le conseil d’administration décide des placements du
-Fonds de compensation AVS; il surveille l’exécution de ses décisions et rend les
-comptes. Il peut nommer des sous-commissions pour exécuter ou surveiller des
-opérations particulières, ou certains genres d’opérations.
+rance vieillesse, survivants et invalidité, un conseil d’administration de onze
+membres. Les assurés, les associations économiques suisses et la Confédération
+seront équitablement représentés.382 Le conseil d’administration décide des placements du Fonds de compensation AVS; il surveille l’exécution de ses décisions et
+rend les comptes. Il peut nommer des sous-commissions pour exécuter ou surveiller
+des opérations particulières, ou certains genres d’opérations.
 2 Le Conseil fédéral édictera un règlement relatif à l’activité du conseil d’administra-
 
 tion et de ses sous-commissions, à l’organisation du secrétariat et à l’exécution de
@@ -4288,7 +4285,7 @@ droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RO 2002 3371
 FF 1991 II 181 888, 1994 V 897, 1999 4168).
 RS 830.1
 
-LAVS
+Assurance-vieillesse et survivants. LF
 
 831.10
 
@@ -4416,7 +4413,7 @@ fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
 RO 1974 1589. Abrogées par le ch. II 39 de la LF du 20 mars 2008 relative à la mise à
 jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
 
-LAVS
+Assurance-vieillesse et survivants. LF
 
 831.10
 
@@ -4537,7 +4534,7 @@ droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
 
 831.10
 
-LAVS
+Assurance-vieillesse et survivants. LF
 
 Année de naissance
 
@@ -4675,7 +4672,7 @@ qui ont pris naissance avant le 1er janvier 1997. Les prestations sont octroyée
 
 68
 
-LAVS
+Assurance-vieillesse et survivants. LF
 
 831.10
 
@@ -4765,9 +4762,8 @@ Dispositions finales de la modification du 19 décembre 2003425
 Dispositions finales de la modification du 17 décembre 2004426
 1 Si elles résident en République tchèque, en Estonie, à Chypre, en Lettonie, en
 
-Lituanie, en Hongrie, à Malte, en Pologne, en Slovénie ou en Slovaquie, les personnes qui sont soumises à l’assurance facultative au moment de l’entrée en vigueur du
-protocole du 26 octobre 2004 relatif à l’extension de l’accord sur la libre circulation
-des personnes aux nouveaux Etats membres de la CE427 peuvent rester assurées
+Lituanie, en Hongrie, à Malte, en Pologne, en Slovénie ou en Slovaquie, les personnes qui sont soumises à l’assurance facultative au moment de l’entrée en vigueur
+du protocole du 26 octobre 2004 relatif à l’extension de l’accord sur la libre circulation des personnes aux nouveaux Etats membres de la CE427 peuvent rester assurées
 pendant six années consécutives au maximum à compter de l’entrée en vigueur dudit
 protocole. Celles d’entre elles qui ont atteint l’âge de 50 ans au moment de l’entrée
 421
@@ -4787,7 +4783,7 @@ jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF
 
 70
 
-LAVS
+Assurance-vieillesse et survivants. LF
 
 831.10
 
@@ -4876,7 +4872,7 @@ RO 2009 2411; FF 2008 1927
 RS 0.142.112.681.1
 RO 2011 4745; FF 2011 519
 
-LAVS
+Assurance-vieillesse et survivants. LF
 
 831.10
 Annexe
