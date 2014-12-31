@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.741"
 title: "Verfügung über die Delegation von Zuständigkeiten der Baudirektion in den nachfolgend definierten Bereichen: Natur- und Heimatschutz an das Amt für Raumplanung; Baurecht an das Amt für Raumplanung bzw. an alle Ämter der Baudirektion; Wasserrecht, Gewässerschutz, Kehrichtbeseitigung an das Amt für Raumplanung; Schutz des ökologischen Gleichgewichts an das Amt für Umweltschutz"
 lang: "de"
-version: "2013-02-01"
-source: "https://www.lexfind.ch/tolv/105022/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/105024/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20099"
 format: "pdf"
 ---
@@ -21,7 +21,7 @@ der Baudirektion; Wasserrecht, Gewässerschutz,
 Kehrichtbeseitigung an das Amt für Raumplanung; Schutz
 des ökologischen Gleichgewichts an das Amt für
 Umweltschutz
-Vom 12. Mai 2003 (Stand 1. Februar 2013)
+Vom 12. Mai 2003 (Stand 1. Januar 2015)
 
 Die Baudirektion des Kantons Zug,
 gestützt auf §§ 5 und 6 Abs. 2 des Gesetzes über die Organisation der
@@ -79,36 +79,46 @@ Die Befugnisse der Baudirektion im Submissionsrecht werden wie folgt
 delegiert: *
 a) * Das Amt, das die Vergabe vorbereitet, bestimmt die Verfahrensart
 (§ 41 Abs. 1 Bst. c der Submissionsverordnung vom 20. September
-2005, SubV2)). Im Rahmen der Zeichnungsberechtigung können die
+2005, SubV2)). Im Rahmen der Anweisungsberechtigung können die
 Abteilungen und Mitarbeitenden die Verfahrensart selber bestimmen.
-b) * Die Zuschlagskompetenzen der Ämter, Abteilungen und Mitarbeitenden ergeben sich aus der Zeichnungsberechtigung.
-Ziff. 4
-1
-Die der Baudirektion (§ 3 Abs. 1 Ziff. 4 OG) gemäss § 3 Abs. 2 der Verordnung zum Gesetz über Strassen und Wege vom 18. Februar 19973) übertragene Kompetenz zur Erteilung von Konzessionen für Sondernutzungen
-an kantonalen Strassen und Wegen wird dem Tiefbauamt übertragen. *
+b) * Die Zuschlagskompetenzen der Ämter, Abteilungen und Mitarbeitenden ergeben sich aus der Anweisungsberechtigung.
+2
+Die Befugnis der Baudirektion zur Kreditfreigabe und zur Verabschiedung
+der Schlussabrechnung wird im Rahmen der Anweisungsberechtigung an
+die Amtsleitung bzw. die stellvertretende Amtsleitung delegiert, welche das
+Projekt führt. *
 
 1)
 2)
-3)
 
 2
 
 SR 700.1
 BGS 721.53
-BGS 751.141
 
 153.741
+Ziff. 4
+1
+Die der Baudirektion (§ 3 Abs. 1 Ziff. 4 OG) gemäss § 3 Abs. 2 der Verordnung zum Gesetz über Strassen und Wege vom 18. Februar 19971) übertragene Kompetenz zur Erteilung von Konzessionen für Sondernutzungen
+an kantonalen Strassen und Wegen wird dem Tiefbauamt übertragen. *
 Ziff. 5
 1
 Folgende der Baudirektion (§ 3 Abs. 1 Ziff. 4 OG; § 3 Abs. 1 des Gesetzes
-über die Gewässer vom 25. November 1999, GewG)3) zustehenden Befugnisse werden dem Amt für Raumplanung übertragen: *
-a) * Ausnahmen zur Eindeckung und Eindolung von Fliessgewässern gemäss § 38 Abs. 2 Bundesgesetz über den Schutz der Gewässer
-(Gewässerschutzgesetz, GSchG) vom 29. Januar 19914).
+über die Gewässer vom 25. November 1999, GewG)2) zustehenden Befugnisse werden dem Amt für Raumplanung übertragen: *
+a) * Ausnahmen zur Eindeckung und Eindolung von Fliessgewässern gemäss Art. 38 Abs. 2 Bundesgesetz über den Schutz der Gewässer
+(Gewässerschutzgesetz, GSchG) vom 24. Januar 19913).
 b) * …
 Ziff. 6 *
 
 …
 
+Ziff. 6a *
+1
+Folgende der Baudirektion (§ 3 Abs. 1 Ziff. 4 OG; § 2 Abs. 1 Einführungsgesetz zum Bundesgesetz über den Umweltschutz vom 29. Januar 1998,
+EG USG)4) zustehenden Befugnisse werden dem Amt für Umweltschutz
+übertragen:
+a) Bewilligung zur Veräusserung oder Teilung eines im Kataster der belasteten Standorte (KbS) eingetragenen Grundstücks gemäss
+Art. 32dbis Abs. 3 Bundesgesetz über den Umweltschutz vom 7. Oktober 1983 (USG)5).
 Ziff. 7
 1
 In strittigen Fällen, vor Praxisänderungen und bei Grundsatzentscheiden
@@ -116,12 +126,17 @@ ziehen die Ämter die Baudirektion zur Entscheidfindung bei.
 Ziff. 8
 1
 Dieser Beschluss tritt am 1. Juni 2003 in Kraft.
-
+1)
+2)
 3)
 4)
+5)
 
+BGS 751.141
 BGS 731.1
 SR 814.20
+BGS 811.1
+SR 814.01
 
 3
 
@@ -147,6 +162,11 @@ Beschluss
 12.03.2012
 12.03.2012
 16.01.2013
+17.12.2014
+17.12.2014
+17.12.2014
+17.12.2014
+17.12.2014
 
 4
 
@@ -169,6 +189,11 @@ Inkrafttreten
 01.04.2012
 01.04.2012
 01.02.2013
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
 
 Element
 Erlass
@@ -189,6 +214,11 @@ Ziff. 5 Abs. 1, b)
 Ziff. 6 Abs. 1
 Ziff. 6 Abs. 1, c)
 Ziff. 6
+Ziff. 3 Abs. 1, a)
+Ziff. 3 Abs. 1, b)
+Ziff. 3 Abs. 2
+Ziff. 5 Abs. 1, a)
+Ziff. 6a
 
 Änderung
 Erstfassung
@@ -209,6 +239,11 @@ aufgehoben
 geändert
 geändert
 aufgehoben
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
 
 GS Fundstelle
 GS 27, 751
@@ -229,6 +264,11 @@ GS 31, 423
 GS 31, 423
 GS 31, 423
 GS 2013/005
+GS 2014/071
+GS 2014/071
+GS 2014/071
+GS 2014/071
+GS 2014/071
 
 153.741
 
@@ -244,14 +284,19 @@ Ziff. 2 Abs. 1, d)
 Ziff. 2 Abs. 1, e)
 Ziff. 3 Abs. 1
 Ziff. 3 Abs. 1, a)
+Ziff. 3 Abs. 1, a)
 Ziff. 3 Abs. 1, b)
+Ziff. 3 Abs. 1, b)
+Ziff. 3 Abs. 2
 Ziff. 4 Abs. 1
 Ziff. 5 Abs. 1
+Ziff. 5 Abs. 1, a)
 Ziff. 5 Abs. 1, a)
 Ziff. 5 Abs. 1, b)
 Ziff. 6
 Ziff. 6 Abs. 1
 Ziff. 6 Abs. 1, c)
+Ziff. 6a
 
 Beschluss
 12.05.2003
@@ -264,14 +309,19 @@ Beschluss
 12.03.2012
 12.03.2012
 12.03.2012
+17.12.2014
+12.03.2012
+17.12.2014
+17.12.2014
 12.03.2012
 12.03.2012
 12.03.2012
-12.03.2012
+17.12.2014
 12.03.2012
 16.01.2013
 12.03.2012
 12.03.2012
+17.12.2014
 
 Inkrafttreten
 01.06.2003
@@ -284,14 +334,19 @@ Inkrafttreten
 01.04.2012
 01.04.2012
 01.04.2012
+01.01.2015
+01.04.2012
+01.01.2015
+01.01.2015
 01.04.2012
 01.04.2012
 01.04.2012
-01.04.2012
+01.01.2015
 01.04.2012
 01.02.2013
 01.04.2012
 01.04.2012
+01.01.2015
 
 Änderung
 Erstfassung
@@ -304,14 +359,19 @@ geändert
 eingefügt
 geändert
 eingefügt
+geändert
+eingefügt
+geändert
 eingefügt
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 aufgehoben
 geändert
 geändert
+eingefügt
 
 GS Fundstelle
 GS 27, 751
@@ -324,13 +384,18 @@ GS 31, 423
 GS 31, 423
 GS 31, 423
 GS 31, 423
+GS 2014/071
+GS 31, 423
+GS 2014/071
+GS 2014/071
 GS 31, 423
 GS 31, 423
 GS 31, 423
-GS 31, 423
+GS 2014/071
 GS 31, 423
 GS 2013/005
 GS 31, 423
 GS 31, 423
+GS 2014/071
 
 5
