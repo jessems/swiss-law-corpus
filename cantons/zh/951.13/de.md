@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "951.13"
 title: "Richtlinien für die Erfüllung des Leistungsauftrages der Zürcher Kantonalbank"
 lang: "de"
-version: "2006-01-30"
-source: "https://zh.odat.ch/cc/951.13-052.html"
+version: "2015-01-01"
+source: "https://zh.odat.ch/cc/951.13-102.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22951"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -16,7 +16,7 @@ Richtlinien für die Erfüllung des Leistungsauftrages der Zürcher Kantonalbank
 
 Der Bankrat der Zürcher Kantonalbank,
 
-gestützt auf § 15 Abs. 4 Ziff. 7 des Gesetzes über die Zürcher Kantonalbank vom 28. September 1997[^2],
+gestützt auf § 15 Abs. 3 Ziff. 7 des Kantonalbankgesetzes vom 28. September 1997[^2],
 
 erlässt die folgenden Richtlinien für die Erfüllung des Leistungsauftrages:
 
@@ -36,7 +36,7 @@ erlässt die folgenden Richtlinien für die Erfüllung des Leistungsauftrages:
 
 ###### § 3 Inhalt und Umfang des Leistungsauftrages
 
-<sup>1</sup> Als Kernaufgabe umfasst der Leistungsauftrag der Zürcher Kantonalbank einen Teil der in den §§ 5 und 6 des Organisationsreglementes der Zürcher Kantonalbank vom 16. Dezember 2004[^3] umschriebenen Geschäftstätigkeiten.
+<sup>1</sup> Als Kernaufgabe umfasst der Leistungsauftrag der Zürcher Kantonalbank die in § 8 Ziff. 1–16 des Reglements über die Organisation des Konzerns der Zürcher Kantonalbank vom 23. Juni 2011[^3] umschriebenen Geschäftstätigkeiten.[^4]
 
 <sup>2</sup> Zu den allgemeinen Grundbedürfnissen für Bankdienstleistungen im Sinne von § 2 dieser Richtlinien zählen namentlich das Anlage- und Spargeschäft, das Hypothekar- und Kreditgeschäft sowie der Zahlungsverkehr. Das Angebot von Bankdienstleistungen der Zürcher Kantonalbank berücksichtigt insbesondere auch Anliegen von kleinen und mittleren Unternehmen, Arbeitnehmerinnen und Arbeitnehmern, Landwirtschaft und öffentlich-rechtlichen Körperschaften.
 
@@ -82,11 +82,13 @@ Die Organe der Zürcher Kantonalbank verfolgen keine Geschäftstätigkeiten, die
 
 <sup>1</sup> Im Rahmen seiner Oberleitungs-, Kontroll- und Aufsichtsfunktion prüft der Bankrat regelmässig die Qualität und die Wirtschaftlichkeit der Erfüllung des Leistungsauftrages sowie dessen Auswirkungen.
 
-<sup>2</sup> Der Bankrat überträgt diese Aufgabe dem Bankpräsidium als Ausschuss gemäss § 15 a des Gesetzes über die Zürcher Kantonalbank vom 28. September 1997[^2] und § 18 des Organisationsreglementes der Zürcher Kantonalbank vom 16. Dezember 2004[^3].
+<sup>2</sup> Der Bankrat überträgt diese Aufgabe dem Bankpräsidium gemäss § 15 a des Kantonalbankgesetzes vom 28. September 1997[^2] und § 29 Abs. 2 des Reglementes über die Organisation des Konzerns der Zürcher Kantonalbank vom 23. Juni 2011[^3].[^4]
 
-###### § 10 Bankpräsidium
+###### § 10[^4] Bankpräsidium
 
-Als ständiger Ad-hoc-Ausschuss gemäss § 18 Abs. 2 des Organisationsreglementes der Zürcher Kantonalbank vom 16. Dezember 2004[^3] regelt das Bankpräsidium in Richtlinien, welche vom Bankrat zu genehmigen sind, die weiteren Einzelheiten zur Erfüllung seiner Aufgabe, namentlich die bankinterne Kontrolle und Berichterstattung.
+Als ständiger Ausschuss gemäss § 15 a des Kantonalbankgesetzes vom 28. September 1997[^2] und § 29 Abs. 2 des Reglements über die Organisation des Konzerns der Zürcher Kantonalbank vom 23. Juni 2011[^3]
+
+regelt das Bankpräsidium in Richtlinien, die vom Bankrat zu genehmigen sind, die weiteren Einzelheiten zur Erfüllung seiner Aufgabe, namentlich die bankinterne Kontrolle und Berichterstattung.
 
 ###### § 11 Fachgremium
 
@@ -106,9 +108,9 @@ Instrumente für die Steuerung und Kontrolle des Leistungsauftrages im Vornherei
 
 # E. Überwachung der Erfüllung des Leistungsauftrages durch die kantonsrätliche Kommission
 
-###### § 14 Kantonsrätliche Kommission
+###### § 14[^4] Kantonsrätliche Kommission
 
-Im Rahmen der gesetzlichen Vorschriften des Bundes und des Kantons Zürich überwacht die kantonsrätliche Kommission die Erfüllung des Leistungsauftrages durch die Zürcher Kantonalbank. Zu diesem Zweck erstattet der Bankrat der kantonsrätlichen Kommission jährlich Bericht. Die kantonsrätliche Kommission kann über Einzelheiten des Berichtes vom Bankrat weitere Aufschlüsse verlangen. Für Berichterstattung und Auskunftserteilung gilt der Vorbehalt des Bankgeheimnisses gemäss Art. 47 des Bundesgesetzes über die Banken und Sparkassen[^4] und § 12 Abs. 3 des Gesetzes über die Zürcher Kantonalbank vom 28. September 1997[^2].
+Im Rahmen der gesetzlichen Vorschriften des Bundes und des Kantons Zürich überwacht die kantonsrätliche Kommission die Erfüllung des Leistungsauftrages durch die Zürcher Kantonalbank. Zu diesem Zweck erstattet der Bankrat der kantonsrätlichen Kommission jährlich Bericht. Die kantonsrätliche Kommission kann über Einzelheiten des Berichts vom Bankrat weitere Aufschlüsse verlangen. Berichterstattung und Auskunftserteilung erfolgen gemäss § 12 Abs. 4 des Kantonalbankgesetzes vom 28. September 1997[^2].
 
 ###### § 15 Inhalt des Berichtes an die kantonsrätliche Kommission
 
@@ -127,5 +129,5 @@ Diese Richtlinien treten nach der Genehmigung durch den Kantonsrat[^5] am 30. Ja
 [^1]: OS 61, 60.
 [^2]: LS 951.1.
 [^3]: Nicht in LS.
-[^4]: SR 952.0.
+[^4]: Fassung gemäss B vom 6. Dezember 2013 (OS 70, 64; ABl 2014-04-25). In Kraft seit 1. Januar 2015.
 [^5]: Vom Kantonsrat genehmigt am 30. Januar 2006.
