@@ -1,251 +1,416 @@
 ---
 jurisdiction: "VS"
 number: "805.1"
-title: "Dekret über die Finanzierung der Langzeitpflege"
+title: "Gesetz über die Langzeitpflege"
 lang: "fr"
-version: "2010-09-01"
-source: "https://www.lexfind.ch/tolv/99525/fr"
+version: "2015-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/805.1/versions/2064/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19469"
-format: "pdf"
+format: "lexwork"
 ---
 
 805.1
--1-
 
-Décret
-concernant le financement des soins de longue
-durée
-du 5 mai 2010
+Loi<br>sur les soins de longue durée
+
+(LSLD)
+
+du 14.09.2011 (état 01.01.2015)
+
 Le Grand Conseil du canton du Valais
-vu les articles 31 alinéa 1, 32 alinéa 2 et 42 alinéa 3 de la Constitution
-cantonale;
-vu la loi fédérale sur l'assurance-maladie du 18 mars 1994 (LAMal);
-vu la loi fédérale sur le nouveau régime de financement des soins du 13 juin
-2008 introduisant en particulier l'article 25a LAMal et ses dispositions
-d'application;
-vu la loi sur la santé du 14 février 2008 (LS), en particulier l'article 139
-(participation du canton);
-vu la loi sur les établissements et institutions sanitaires du 12 octobre 2006
-(LEIS), en particulier le titre 2 chapitre I (planification) et chapitre
-II(conditions et modalités de subventionnement);
-sur la proposition du Conseil d'Etat,
-décrète:
 
-Chapitre 1: Dispositions générales
-Art. 1
-Objet et champ d'application
-Dans l'attente d'une législation spécifique, le présent décret porte sur:
-a) la contribution financière du canton et des communes aux soins aux
-assurés fondée sur la LAMal, en particulier la contribution financière au
-titre de financement résiduel des cantons selon l'article 25a LAMal
-(ci-après: contribution résiduelle);
-b) les subventions du canton et des communes aux établissements et
-institutions sanitaires, notamment aux organisations de soins et d'aide à
-domicile et aux établissements médico-sociaux (ci-après: EMS), fondées
-sur la législation sanitaire cantonale précitée.
+vu les articles 19, 31 et 42 de la Constitution cantonale;
 
-Chapitre 2: Contributions financières aux soins et subventions
-aux établissements et institutions
-Art. 2
-Contributions fondées sur la LAMal
-1
-Le nouveau régime de financement des soins au sens de la LAMal repose sur
-le financement exclusif:
-a) des assureurs-maladie;
-b) des assurés (participation des assurés);
-c) des cantons (contribution résiduelle).
-2
-Le Conseil d'Etat détermine annuellement la participation des assurés aux
-coûts des soins prévus aux articles 4 à 7 du présent décret non pris en charge
+vu la loi fédérale sur l’assurance-maladie du 18 mars 1994 (LAMal);
 
-805.1
--2par les assurances sociales, dans la limite fixée par la législation fédérale, à
-savoir 20 pour cent au plus de la contribution maximale fixée par le Conseil
-fédéral. Il fixe dans une ordonnance le taux ou le montant de la participation
-des assurés en veillant à favoriser les soins ambulatoires à domicile par
-rapport à ceux dispensés dans un établissement médico-social. Il peut aussi
-renoncer à exiger une participation pour certains types de soins ou pour
-certaines catégories d'assurés.
-3
-Les pouvoirs publics (canton et communes) financent, selon la répartition
-prévue aux articles 4 à 7 du présent décret, la contribution résiduelle aux soins
-dispensés, sur la base d'une prescription médicale et d'un besoin en soins
-avéré, sous forme ambulatoire aux assurés domiciliés en Valais, notamment
-dans les structures de soins de jour ou de nuit ainsi que dans les EMS.
-4
-Le Conseil d'Etat, après avoir entendu les fournisseurs de soins, détermine
-les coûts facturables pour les soins au sens de l'article 25a LAMal pour les
-assurés domiciliés en Valais ainsi que pour les assurés valaisans pris en charge
-dans d'autres cantons et fixe le montant de la contribution résiduelle des
-pouvoirs publics aux soins dispensés par:
-a) les EMS,
-b) les structures de soins de jour ou de nuit,
-c) les organisations de soins et d'aide à domicile,
-d) les infirmières et infirmiers indépendants.
-Il procède de même pour les lits d'attente hospitaliers selon l'article 50
-LAMal.
-5
-Le Conseil d'Etat fixe dans une ordonnance les conditions et modalités de la
-contribution résiduelle des pouvoirs publics portant notamment sur le respect
-des mandats de prestations confiés dans le cadre de la planification ainsi que
-sur les critères, à fixer par le Département par voie de directives, portant sur
-l'accès de tous les patients à des soins appropriés et de qualité.
-Art. 3
-Subventions fondées sur la législation sanitaire cantonale
-1
-En plus de la contribution résiduelle aux soins relevant de la LAMal, le
-Conseil d'Etat peut accorder, dans la mesure prévue par le présent décret, aux
-EMS, aux organisations de soins et d'aide à domicile et aux autres structures
-de soins reconnus d'utilité publique, une subvention cantonale aux dépenses
-d'exploitation retenues au sens de l'article 9 LEIS.
-2
-Le Conseil d'Etat fixe dans une ordonnance les conditions et modalités de la
-subvention cantonale en se référant aux dispositions générales de la LEIS et
-aux travaux de planification portant notamment sur:
-- le développement des unités d'accueil temporaire (lits de court séjour) dans
-les EMS,
-- le développement de structures de soins de jour ou de nuit,
-- le renforcement et le développement des soins palliatifs,
-- la formation continue du personnel de soins,
-- la dotation en personnel qualifié,
-- la mise en oeuvre des outils existants ou à développer pour la qualité des
-soins et la sécurité des patients,
-- le renforcement de la coordination des différentes structures de soins.
+vu la loi fédérale sur le nouveau régime de financement des soins du 13 juin 2008 introduisant en particulier l’article 25a LAMal et ses dispositions d’application;
 
-805.1
--3-
+vu la loi sur les établissements et institutions sanitaires du 17 mars 2011 (LEIS);
 
-Chapitre 3: Contributions financières et subventions spécifiques
-aux différents établissements et institutions
-Art. 4
-Soins dispensés dans les EMS
-1
-Le canton finance la contribution résiduelle aux soins pour les résidants des
-EMS relevant de l'article 25a LAMal.
-2
-En plus de la contribution résiduelle aux soins, le Conseil d'Etat peut
-accorder aux EMS reconnus d'utilité publique une subvention cantonale aux
-dépenses d'exploitation retenues au sens de l'article 9 LEIS selon les
-conditions et modalités prévues à l'article 3 alinéa 2 du présent décret.
-3
-La subvention du canton aux dépenses d'investissements des EMS en rapport
-avec la planification sanitaire s'élève à 30 pour cent des dépenses retenues.
-Art. 5
-Soins dispensés dans les lits d'attente hospitaliers
-1
-Le canton finance la contribution aux soins relevant de l'article 50 LAMal
-pour les assurés en attente de placement en EMS dans des lits d'attente
-hospitaliers.
-2
-En plus de la contribution aux soins, le Conseil d'Etat peut accorder, pour les
-lits d'attente hospitaliers, une subvention cantonale aux dépenses
-d'exploitation retenues au sens de l'article 9 LEIS selon les dispositions sur le
-financement hospitalier et selon les conditions et modalités prévues à l'article
-3 alinéa 2 du présent décret.
-3
-La subvention du canton aux dépenses d'investissements des lits d'attente
-hospitaliers en rapport avec la planification sanitaire est régie par les
-dispositions sur le financement hospitalier.
-Art. 6
+vu la loi sur la santé du 14 février 2008 (LS);
 
-Soins dispensés sous forme ambulatoire dans les organisations de
-soins et d'aide à domicile ainsi que par les infirmières et infirmiers
-indépendants
-1
-La contribution résiduelle aux soins relevant de l'article 25a LAMal
-dispensés sous forme ambulatoire dans les organisations de soins et d'aide à
-domicile ainsi que par les infirmières et infirmiers indépendants est financée à
-raison de 62,5 pour cent par le canton et de 37,5 pour cent par les communes.
-2
-La contribution des communes est basée sur le domicile de l'assuré. Les
-communes peuvent toutefois convenir d'autres critères de répartition.
-3
-En plus de la contribution résiduelle aux soins, la subvention du canton aux
-dépenses d'exploitation des organisations de soins et d'aide à domicile
-reconnues d'utilité publique s'élève à 62,5 pour cent de l'excédent de dépenses
-retenues, à savoir en particulier les dépenses liées au mandat de prestations.
-Le solde est pris en charge par les communes.
-4
-La subvention du canton aux dépenses d'investissements des organisations de
-soins et d'aide à domicile reconnues d'utilité publique s'élève à 50 pour cent
-des dépenses retenues. Le solde est à la charge des communes, à l'exception
-des investissements financés par le compte d'exploitation.
+sur la proposition du Conseil d’Etat,
 
-805.1
--4Art. 7
-Soins dispensés dans les structures de soins de jour ou de nuit
-1
-La contribution résiduelle aux soins relevant de l'article 25a LAMal est
-accordée pour les assurés pris en charge dans les structures de soins de jour ou
-de nuit à raison de 63 pour cent par le canton et de 37 pour cent par les
-communes. Le Conseil d'Etat fixe dans une ordonnance les conditions et
-modalités de la contribution résiduelle selon l'article 2 alinéa 5.
-2
-En plus de la contribution résiduelle aux soins, le Conseil d'Etat peut
-accorder, dans la mesure prévue par le présent décret, aux structures de soins
-de jour ou de nuit reconnues d'utilité publique une subvention aux dépenses
-d'exploitation retenues au sens de l'article 9 LEIS. Cette subvention est
-répartie à raison de 63 pour cent à la charge du canton et de 37 pour cent à la
-charge des communes. Le Conseil d'Etat fixe dans une ordonnance les
-conditions et modalités de la subvention selon l'article 3 alinéa 2.
+ordonne:
 
-Chapitre 4: Soins aigus et de transition
-Art. 8
-Soins aigus et de transition
-1
-Les soins aigus et de transition dispensés par les EMS, les organisations de
-soins et d'aide à domicile et les infirmières et infirmiers indépendants qui se
-révèlent nécessaires à la suite d'un séjour hospitalier et sont prescrits par un
-médecin de l'hôpital sont rémunérés par l'assurance obligatoire des soins et par
-les pouvoirs publics conformément à l'article 25a alinéa 2 LAMal. Les
-assureurs et les fournisseurs de prestations conviennent de forfaits.
-2
-La part des pouvoirs publics se monte à 55 pour cent au moins. Le Conseil
-d'Etat fixe cette part pour les assurés domiciliés en Valais.
-3
-Pour les EMS, la contribution des pouvoirs publics est prise en charge par le
-canton.
-4
-Pour les organisations de soins et d'aide à domicile et les infirmières et
-infirmiers indépendants, la contribution des pouvoirs publics est prise en
-charge par le canton, à raison de 62,5 pour cent et les communes, à raison de
-37,5 pour cent.
-5
-La contribution des communes est basée sur le domicile de l'assuré. Les
-communes peuvent toutefois convenir d'autres critères de répartition.
-6
-Le Conseil d'Etat fixe dans une ordonnance les modalités de rémunération
-des soins aigus et de transition.
+# 1 Principes généraux
 
-Chapitre 5: Dispositions finales et transitoires
-Art. 9
-Dispositions transitoires
-Les tarifs et conventions tarifaires valables au 1er janvier 2011 seront alignés,
-au besoin, dans un délai de trois ans, sur les contributions aux soins fixées par
-le Conseil fédéral. Le Conseil d'Etat règle cette adaptation, les assureurs
-entendus.
-Art. 10
-Abrogation
-Toutes les dispositions contraires au présent décret sont abrogées, en
-particulier l'article 139 de la loi sur la santé du 14 février 2008.
+###### Art. 1 Objet et champ d'application
 
-805.1
--5Art. 11
-Entrée en vigueur
-1
-Le présent décret a effet jusqu'à l'entrée en vigueur d'une législation
-spécifique, au plus tard au 31 décembre 2013.
-2
-Le présent décret est soumis au référendum résolutoire.
-3
-Le Conseil d'Etat fixe l'entrée en vigueur du présent décret.1
-Ainsi adopté en lecture unique (art. 101 RGC) en séance du Grand Conseil, à
-Sion, le 5 mai 2010.
-Le président du Grand Conseil: Gilbert Loretan
-Le chef du Service parlementaire: Claude Bumann
+<sup>1</sup> La présente loi porte sur les dispositions spécifiques concernant la planification et le financement des soins de longue durée.
 
-1
+<sup>2</sup> Elle précise et complète les dispositions de la loi sur la santé du 14 février 2008 (ci-après: LS) et de la loi sur les établissements et institutions sanitaires du 17 mars 2011 (ci-après: LEIS) applicables aux fournisseurs de soins de longue durée.
 
-Powered by TCPDF (www.tcpdf.org)
+<sup>3</sup> Les dispositions de la LS, en particulier son titre troisième (relations entre les patients et les professionnels de la santé, les établissements et institutions sanitaires) et son titre cinquième (surveillance des établissements et des institutions sanitaires) ainsi que les dispositions de la LEIS demeurent réservées.
 
-Entrée en vigueur le 1er janv. 2011 selon l'arrêté du 1er sept. 2010 (BO No 35/2010)
+###### Art. 2 But
+
+<sup>1</sup> La présente loi a pour but de favoriser la mise à disposition d’une offre complète et coordonnée de prestations de soins de longue durée répondant aux besoins de la population en général et des personnes âgées en particulier, répartie équitablement sur l’ensemble du territoire cantonal.
+
+###### Art. 3 Principes généraux
+
+<sup>1</sup> Les autorités et les institutions impliquées dans les soins de longue durée s’efforcent, dans la mesure compatible avec la maîtrise des coûts:
+
+- a) de garantir le respect de la dignité et l'égalité de traitement et d'accès à une prise en charge curative et palliative répondant aux besoins des patients;
+- b) d'assurer la qualité de vie du bénéficiaire de soins de longue durée en visant des objectifs de promotion de la santé et de prévention, notamment contre la maltraitance, pour favoriser l'autonomie;
+- c) de préserver les liens entre la personne âgée et son environnement socio-culturel;
+- d) de favoriser la poursuite de la vie à domicile;
+- e) d'encourager la complémentarité des prestations offertes par les services, les institutions et les associations;
+- f) d'utiliser judicieusement et rationnellement les structures existantes, et de les compléter ou les transformer selon les besoins;
+- g) de fournir des prestations de qualité en cherchant à atteindre le meilleur rapport entre les prestations et leur coût.
+
+###### Art. 4 Champ d'application
+
+<sup>1</sup> La présente loi s’applique:
+
+- a) aux établissements médico-sociaux (EMS) (lits de long séjour et lits de court séjour);
+- b) aux organisations de soins et d'aide à domicile, notamment aux centres médico-sociaux (CMS);
+- c) aux infirmières et infirmiers admis;
+- d) aux structures de soins de jour ou de nuit;
+- e) aux appartements à encadrement médico-social;
+- f) aux instances de coordination entre institutions;
+- g) aux autres établissements ou instutions de soins de longue durée au sens de l'article 35 de la présente loi.
+
+###### Art. 5 Principe d'égalité
+
+<sup>1</sup> Dans la présente loi, toute désignation de personne, de statut ou de fonction vise indifféremment l’homme ou la femme.
+
+# 2 Etablissements, institutions ou fournisseurs des soins de longue durée – Définitions
+
+###### Art. 6 Etablissements médico-sociaux (EMS)
+
+<sup>1</sup> Les EMS accueillent, sur un ou plusieurs sites de proximité, pour des longs et courts séjours, des personnes âgées dont l’état de santé, sans justifier un traitement hospitalier, exige des soins, ainsi que de l’aide pour accomplir les activités de la vie quotidienne. Ils offrent des prestations médicales, paramédicales, thérapeutiques, de suivi, de surveillance, hôtelières et d’animation.
+
+<sup>2</sup> Les lits de long séjour accueillent des personnes pour qui poursuivre la vie à domicile n’est durablement plus envisageable.
+
+<sup>3</sup> Les lits de court séjour sont des places d’accueil temporaire intégrées dans des EMS. Ils constituent un dispositif d’appui aux personnes âgées et à leur entourage et visent le retour de la personne âgée à son domicile.
+
+###### Art. 7 Organisations de soins et d'aide à domicile
+
+<sup>1</sup> Les organisations de soins et d’aide à domicile fournissent des prestations de soins et d’aide afin de permettre la poursuite de la vie à domicile dans le respect du choix des personnes.
+
+<sup>2</sup> Il s’agit notamment des centres médico-sociaux (CMS) qui ont pour mission, dans le domaine des soins de longue durée, d’organiser et promouvoir des prestations de prévention, de soins et d’aide à domicile pour les personnes de tous âges qui nécessitent des thérapies, des traitements et des soins curatifs et palliatifs, des examens, des prestations médico-sociales, de l’aide pour gérer les tâches de la vie quotidienne et participer à la vie sociale ainsi qu’un accompagnement sécuritaire à domicile.
+
+###### Art. 8 Infirmières et infirmiers admis
+
+<sup>1</sup> Les infirmières et infirmiers admis au sens de l’article 38 de la LAMal et de l’article 49 de l’ordonnance fédérale sur l’assurance-maladie (OAMal) dispensent des soins.
+
+###### Art. 9 Structures de soins de jour ou de nuit
+
+<sup>1</sup> Les structures de soins de jour ou de nuit offrent aux personnes âgées des soins et un encadrement médico-social de jour ou de nuit, occasionnel ou régulier, permettant la poursuite de la vie à domicile tout en soulageant les proches qui les soignent.
+
+###### Art. 10 Appartements à encadrement médico-social
+
+<sup>1</sup> Les appartements à encadrement médico-social regroupent un ou plusieurs appartements et se situent à proximité des lieux de services. Ils offrent une infrastructure et un aménagement sécuritaire adaptés aux besoins spécifiques de la population âgée. Ils préviennent l’isolement social et favorisent l’autonomie de personnes âgées dont le degré de dépendance ne nécessite pas une prise en charge en continu.
+
+<sup>2</sup> Les soins et l’aide dans les appartements à encadrement médico-social sont dispensés comme dans tout domicile par un fournisseur de soins et d’aide à domicile autorisé.
+
+<sup>3</sup> Le département en charge de la santé (ci-après: le département) peut délivrer une reconnaissance aux appartements répondant aux objectifs fixés aux alinéas précédents. Il édicte des directives à cette fin. La dénomination "appartement à encadrement médico-social" est réservée aux bénéficiaires d’une reconnaissance du département.
+
+# 3 Tâches cantonales
+
+###### Art. 11 Autorisations
+
+<sup>1</sup> Les institutions et fournisseurs de soins de longue durée définis aux articles 6 à 9 ci-dessus sont soumis à l’autorisation du département, conformément à la LS.
+
+<sup>2</sup> Le Conseil d’Etat fixe par voie d’ordonnance les modalités de ces autorisations.
+
+###### Art. 12 Planification
+
+<sup>1</sup> Conformément aux dispositions fédérales et cantonales en la matière, le Conseil d’Etat arrête la planification des soins de longue durée de manière à favoriser la poursuite du but énoncé à l’article 2 de la présente loi et délimite les régions sanitaires au sens de la LEIS.
+
+<sup>2</sup> Dans le cadre de la planification arrêtée par le Conseil d’Etat, le département attribue les nouveaux lits aux divers projets de construction et d’agrandissement d’EMS.
+
+<sup>3</sup> Le département détermine, par voie de directives, les critères portant sur l’accès de tous les patients à des soins appropriés et de qualité, ainsi que la proportion de lits de court séjour devant être mis à disposition dans chaque EMS ou en commun entre plusieurs EMS géographiquement proches.
+
+###### Art. 13 Liste cantonale et mandats de prestations
+
+<sup>1</sup> Le Conseil d’Etat établit la liste des EMS de façon à garantir la couverture des besoins et définit leur mandat de prestations, au sens de l’article 39 LAMal.
+
+<sup>2</sup> Le Conseil d’Etat peut confier des mandats de prestations aux organisations de soins et d’aide à domicile, notamment aux CMS afin qu’ils garantissent la couverture de l’ensemble du territoire cantonal.
+
+<sup>3</sup> Le Conseil d’Etat peut confier des mandats de prestations aux structures de soins de jour ou de nuit ainsi qu’à d’autres établissements ou institutions de soins de longue durée.
+
+###### Art. 14 EMS: critères pour l'inscription sur la liste cantonale
+
+<sup>1</sup> Chaque EMS figurant sur la liste cantonale est soumis:
+
+- a) au respect des critères fixés dans la LEIS pour l'inscription sur la liste hospitalière cantonale et pour l'octroi d'un mandat de prestations, qui s'appliquent par analogie aux EMS;
+- b) aux normes en personnel qualifié fixées par le département ainsi qu'aux directives sur l'introduction et le développement, de façon coordonnée, des outils indispensables à l'évaluation et à la gestion de la sécurité des patients et de la qualité des soins;
+- c) à l'obligation d'intégrer dans ses instances dirigeantes au minimum un représentant de sa commune siège;
+- d) au respect des critères portant sur l'accès de tous les patients à des soins appropriés et de qualité;
+- e) au respect de la proportion de lits de court séjour devant être mis à disposition dans chaque EMS ou en commun entre plusieurs EMS géographiquement proches.
+
+# 4 Tâches régionales
+
+###### Art. 15 Commissions régionales des soins de longue durée
+
+<sup>1</sup> Les commissions régionales des soins de longue durée sont les organes consultatifs du département en matière de mise en œuvre de la planification des soins de longue durée.
+
+<sup>2</sup> Elles ont pour mission de favoriser la coordination entre le canton et les communes ainsi qu’entre communes d’une même région sanitaire.
+
+<sup>3</sup> Elles veillent à la mise à disposition d’infrastructures et d’une offre de prestations médico-sociales adaptées aux besoins spécifiques de la population dans chaque région sanitaire. Elles transmettent leurs préavis au département sur les nouveaux projets en lien avec la planification des soins de longue durée.
+
+<sup>4</sup> Le Conseil d’Etat fixe par voie d’ordonnance la composition, la procédure de nomination et les attributions des commissions régionales des soins de longue durée.
+
+# 5 Tâches communales
+
+###### Art. 16 Mise en œuvre de la planification
+
+<sup>1</sup> Les communes ont pour mission de mettre en œuvre la planification arrêtée par le Conseil d’Etat.
+
+<sup>2</sup> Chaque commune veille à ce que sa population ait accès à tous les types de prestations de soins de longue durée, conformément à la planification arrêtée par le Conseil d’Etat, de manière à ce que chaque personne puisse bénéficier en tout temps de la prise en charge la mieux adaptée à ses besoins.
+
+###### Art. 17 Rattachement des communes aux EMS et aux organisations de soins et d'aide à domicile
+
+<sup>1</sup> Chaque commune se rattache à un ou plusieurs EMS figurant sur la liste cantonale. En concertation avec les commissions régionales des soins de longue durée, seule ou en association avec d’autres communes, chaque commune définit les modalités de ce rattachement, par exemple par conclusion de conventions.
+
+<sup>2</sup> Chaque commune se rattache à une ou plusieurs organisations de soins et d’aide à domicile, notamment à un CMS conformément à la planification sanitaire du Conseil d’Etat. En concertation avec les commissions régionales des soins de longue durée, seule ou en association avec d’autres communes, chaque commune définit les modalités de ce rattachement, par exemple par conclusion de conventions.
+
+<sup>3</sup> En l’absence de rattachement d’une commune à un EMS et à un CMS, le Conseil d’Etat fixe, après avoir consulté la commission régionale des soins de longue durée, les modalités de rattachement.
+
+# 6 Financement des soins selon l'article 25a alinéas 1, 3, 4 et 5 LAMal
+
+###### Art. 18 Contributions fondées sur la LAMal
+
+<sup>1</sup> Le régime de financement des soins au sens de la LAMal repose sur le financement exclusif:
+
+- a) des assureurs-maladie;
+- b) des assurés (participation des assurés);
+- c) du canton et des communes (contribution résiduelle).
+
+## 6.1 Participation des assurés aux coûts des soins
+
+###### Art. 19
+
+<sup>1</sup> La participation des assurés aux coûts des soins prévue à l’article 25a alinéa 5 LAMal non pris en charge par l’assurance obligatoire des soins est fixée à:
+
+- a) zéro pour cent pour les soins dispensés par les organisations de soins et d'aide à domicile;
+- b) zéro pour cent pour les soins dispensés dans les structures de soins de jour ou de nuit;
+- c) zéro pour cent pour les soins dispensés en EMS et dans les lits hospitaliers relevant des articles 49 alinéa 4 et 50 LAMal aux assurés au bénéfice de l'aide sociale et aux assurés dont la fortune nette imposable est inférieure à 100'000 francs;
+- d) cinq pour cent de la contribution maximale de l'assurance obligatoire des soins fixée par le Conseil fédéral pour les soins dispensés en EMS et dans les lits hospitaliers relevant des articles 49 alinéa 4 et 50 LAMal aux assurés dont la fortune nette imposable est comprise entre 100'000 et 199'999 francs;
+- e) dix pour cent de la contribution maximale de l'assurance obligatoire des soins fixée par le Conseil fédéral pour les soins dispensés en EMS et dans les lits hospitaliers relevant des articles 49 alinéa 4 et 50 LAMal aux assurés dont la fortune nette imposable est comprise entre 200'000 et 499'999 francs;
+- f) vingt pour cent de la contribution maximale de l'assurance obligatoire des soins fixée par le Conseil fédéral pour les soins dispensés en EMS et dans les lits hospitaliers relevant des articles 49 alinéa 4 et 50 LAMal aux assurés dont la fortune nette imposable est égale ou supérieure à 500'000 francs.
+
+<sup>2</sup> La participation des assurés aux coûts des soins fixée à l’alinéa 1 ne peut excéder 2'500 francs par année pour la lettre d, 5'000 francs par année pour la lettre e, 10'000 francs par année pour la lettre f.
+
+## 6.2 Contribution résiduelle aux soins
+
+###### Art. 20 Principes généraux
+
+<sup>1</sup> Le canton et les communes financent, selon les répartitions prévues par la présente loi, la contribution résiduelle aux soins dispensés, sur la base d’une prescription médicale et d’un besoin en soins avéré, sous forme ambulatoire aux assurés domiciliés en Valais, notamment dans les structures de soins de jour ou de nuit ainsi que dans les EMS.
+
+<sup>2</sup> Le Conseil d’Etat, après avoir entendu les fournisseurs de soins, détermine les coûts facturables pour les soins au sens de l’article 25a alinéas 1, 3, 4 et 5 LAMal pour les assurés domiciliés en Valais ainsi que pour les assurés valaisans pris en charge dans d’autres cantons et fixe le montant de la contribution résiduelle du canton et des communes aux soins dispensés par:
+
+- a) les EMS figurant sur la liste cantonale;
+- b) les structures de soins de jour ou de nuit;
+- c) les organisations de soins et d'aide à domicile;
+- d) les infirmières et infirmiers admis.
+
+<sup>3</sup> Le Conseil d’Etat précise, dans une ordonnance, les conditions et modalités de la contribution résiduelle du canton et des communes portant notamment sur le respect des mandats de prestations confiés dans le cadre de la planification, des critères portant sur l’accès de tous les patients à des soins appropriés et de qualité, ainsi que de la proportion de lits de court séjour devant être mis à disposition dans chaque EMS ou en commun entre plusieurs EMS géographiquement proches.
+
+<sup>4</sup> Le Conseil d’Etat est autorisé à conclure des conventions avec d’autres cantons en vue de régler réciproquement les séjours de leurs habitants dans les EMS. Il règle par voie d’ordonnance les modalités de financement pour les résidents d’autres cantons non couverts par de telles conventions.
+
+###### Art. 21 Répartition entre le canton et les communes
+
+<sup>1</sup> La contribution résiduelle aux soins est répartie à raison de 70 pour cent à charge du canton et 30 pour cent à charge des communes.
+
+<sup>2</sup> La répartition entre les communes est basée sur le domicile de l’assuré. Les communes peuvent toutefois convenir d’autres critères.
+
+# 7 Financement des soins aigus et de transition selon l'article 25a alinéa 2 LAMal
+
+###### Art. 22 Soins aigus et de transition
+
+<sup>1</sup> Les soins aigus et de transition dispensés aux assurés domiciliés en Valais par les EMS, les organisations de soins et d’aide à domicile et les infirmières et infirmiers admis qui se révèlent nécessaires à la suite d’un séjour hospitalier et sont prescrits par un médecin de l’hôpital sont rémunérés par l’assurance obligatoire des soins, le canton et les communes conformément aux articles 25a alinéa 2 et 49a LAMal. Les assureurs et les fournisseurs de prestations conviennent de forfaits.
+
+<sup>2</sup> La part du canton et des communes est déterminée conformément à la LAMal. Le Conseil d’Etat fixe cette part pour les assurés domiciliés en Valais.
+
+<sup>3</sup> Le Conseil d’Etat fixe dans une ordonnance les modalités de rémunération des soins aigus et de transition.
+
+###### Art. 23 Répartition entre le canton et les communes
+
+<sup>1</sup> La part du canton et des communes aux soins aigus et de transition est répartie à raison de 70 pour cent à charge du canton et 30 pour cent à charge des communes.
+
+<sup>2</sup> La répartition entre les communes est basée sur le domicile de l’assuré. Les communes peuvent toutefois convenir d’autres critères.
+
+# 8 Financement des soins selon les articles 49 alinéa 4 et 50 LAMal
+
+###### Art. 24
+
+<sup>1</sup> Le Conseil d’Etat fixe annuellement, par voie d’arrêté, les contributions du canton pour chaque niveau des soins dispensés aux assurés domiciliés en Valais occupant un lit hospitalier relevant des articles 49 alinéa 4 et 50 de la LAMal.
+
+<sup>2</sup> Les subventions du canton aux dépenses d’investissements y relatives sont régies par les dispositions sur le financement hospitalier.
+
+# 9 Subventions aux établissements et aux institutions de soins de longue durée fondées sur la législation cantonale
+
+## 9.1 Généralités
+
+###### Art. 25 Subventions aux établissements et institutions de soins de longue durée
+
+<sup>1</sup> En plus de la contribution résiduelle aux soins relevant de la LAMal, le canton et les communes subventionnent, dans la mesure prévue dans la présente loi, les établissements et institutions de soins de longue durée (EMS, organisations de soins et d’aide à domicile, structures de soins de jour ou de nuit) qui ne poursuivent pas un but lucratif ou les secteurs d’activités de soins de longue durée sans but lucratif d’établissements et institutions.
+
+<sup>2</sup> Ces subventions portent sur les dépenses d’exploitation et d’investissements retenues au sens de la LEIS, notamment pour:
+
+- a) le développement et l'exploitation des lits de court séjour dans les EMS;
+- b) le développement et l'exploitation de structures de soins de jour ou de nuit;
+- c) le développement des soins palliatifs;
+- d) la formation continue du personnel de soins;
+- e) la dotation en personnel qualifié;
+- f) la mise en œuvre des outils existants ou à développer pour la qualité des soins et la sécurité des patients;
+- g) le développement de la coordination des différentes structures de soins.
+
+<sup>3</sup> Ces subventions sont réparties entre le canton et les communes conformément à la présente loi.
+
+###### Art. 26 Conditions et modalités de subventionnement
+
+<sup>1</sup> Le subventionnement des dépenses d’exploitation et d’investissements des établissements et institutions de soins de longue durée est soumis aux conditions fixées par la LS et par la LEIS, notamment:
+
+- a) être reconnus indispensables à la couverture des besoins de santé de la population valaisanne conformément à la planification sanitaire;
+- b) accepter, pour les traitements et les soins, tout patient que leur équipement et leur mandat leur permettent de soigner;
+- c) respecter les normes en matière de qualité des prestations, notamment les normes en personnel qualifié fixées par le département ainsi que les directives du département sur l'introduction et le développement, de façon coordonnée, des outils indispensables à l'évaluation et à la gestion de la sécurité des patients et de la qualité des soins;
+- d) respecter les décisions et directives du Conseil d'Etat et du département pour la gestion financière et l'affectation des résultats;
+- e) respecter les décisions du département qui autorise les tarifs maxima concernant les prestations liées à la prise en charge des assurés, notamment celles relatives aux prix de pension en EMS et à l'aide au ménage des organisations de soins et d'aide à domicile subventionnées.
+
+<sup>2</sup> En complément aux conditions fixées par la LS et la LEIS, le subventionnement des dépenses d’exploitation et d’investissements des établissements et institutions de soins de longue durée est soumis aux conditions spécifiques supplémentaires suivantes:
+
+- a) respect des dispositions de planification, d'organisation et de subventionnement prévues dans la LEIS et précisées dans la présente loi, en particulier les critères portant sur l'accès de tous les patients à des soins appropriés et de qualité, ainsi que la proportion de lits de court séjour devant être mis à disposition dans chaque EMS ou en commun entre plusieurs EMS géographiquement proches;
+- b) adhésion à une organisation faîtière cantonale et respect de ses statuts.
+
+<sup>3</sup> Le Conseil d’Etat précise par voie d’ordonnance les modalités du subventionnement du canton et des communes portant sur:
+
+- a) les modalités de calcul des subventions;
+- b) le respect de la planification et des conditions de subventionnement;
+- c) le montant limite à partir duquel un projet de construction ou de transformation est considéré comme un investissement sous l'angle du subventionnement.
+
+## 9.2 Subventions d'exploitation
+
+###### Art. 27 Etablissements médico-sociaux (EMS)
+
+<sup>1</sup> En plus de la contribution résiduelle aux soins, le canton et les communes subventionnent les dépenses d’exploitation retenues des EMS remplissant les conditions fixées aux articles 25 et 26.
+
+###### Art. 28 Organisations de soins et d'aide à domicile
+
+<sup>1</sup> En plus de la contribution résiduelle aux soins, le canton et les communes prennent en charge l’excédent de dépenses d’exploitation retenues, y compris les charges liées aux investissements, des organisations de soins et d’aide à domicile remplissant les conditions fixées aux articles 25 et 26, à savoir en particulier les dépenses liées au mandat de prestations.
+
+<sup>2</sup> Pour les assurés valaisans, les prestations fournies par les organisations de soins et d’aide à domicile remplissant les conditions fixées aux articles 25 et 26 relevant d’assurances sociales autres que la LAMal (assurance-accidents, assurance-invalidité, assurance militaire) sont financées conformément à la législation fédérale applicable en la matière. Si cette législation ne garantit pas une couverture complète du coût des prestations concernées, la différence peut être prise en charge subsidiairement par le canton et les communes dans la mesure et selon les modalités fixées par le Conseil d’Etat par voie d’ordonnance.
+
+<sup>3</sup> Le financement des prestations sociales des CMS relève de la législation spécifique en la matière.
+
+###### Art. 29 Structures de soins de jour ou de nuit
+
+<sup>1</sup> En plus de la contribution résiduelle aux soins, le canton et les communes subventionnent les dépenses d’exploitation retenues des structures de soins de jour ou de nuit remplissant les conditions fixées aux articles 25 et 26.
+
+###### Art. 30 Répartition entre le canton et les communes
+
+<sup>1</sup> Les subventions du canton et des communes aux dépenses d’exploitation retenues au sens des articles 27 à 29 de la présente loi sont réparties à raison de 70 pour cent à charge du canton et 30 pour cent à charge des communes.
+
+<sup>2</sup> La répartition entre les communes est basée sur le domicile de l’assuré. Les communes peuvent toutefois convenir d’autres critères.
+
+###### Art. 31 Commissions régionales des soins de longue durée
+
+<sup>1</sup> Le canton prend en charge les frais de fonctionnement des commissions régionales des soins de longue durée dans la mesure et selon les modalités fixées par le Conseil d’Etat par voie d’ordonnance.
+
+## 9.3 Subventions d'investissements
+
+###### Art. 32 Etablissements médico-sociaux (EMS)
+
+<sup>1</sup> Le canton subventionne les dépenses d’investissements des EMS remplissant les conditions fixées aux articles 25 et 26 en rapport avec la planification sanitaire à hauteur de 20 pour cent des dépenses retenues, dans les limites prévues par voie d’ordonnance selon l’article 26 alinéa 3 lettre c de la présente loi.
+
+<sup>2</sup> Les communes sont libres d’allouer un subventionnement complémentaire aux investissements.
+
+<sup>3</sup> La subvention du canton peut être augmentée au prorata de la subvention communale. La subvention totale du canton ne peut excéder 30 pour cent des dépenses retenues.
+
+###### Art. 33 Structures de soins de jour ou de nuit
+
+<sup>1</sup> Le canton subventionne les dépenses d’investissements des structures de soins de jour ou de nuit remplissant les conditions fixées aux articles 25 et 26 en rapport avec la planification sanitaire à hauteur de 20 pour cent des dépenses retenues, dans les limites prévues par voie d’ordonnance selon l’article 26 alinéa 3 lettre c de la présente loi.
+
+<sup>2</sup> Les communes sont libres d’allouer un subventionnement complémentaire aux investissements.
+
+<sup>3</sup> La subvention du canton peut être augmentée au pro rata de la subvention communale. La subvention totale du canton ne peut excéder 30 pour cent des dépenses retenues.
+
+## 9.4 Dépenses des EMS ne relevant pas des soins au sens de la LAMal et non subventionnées
+
+###### Art. 34
+
+<sup>1</sup> Les dépenses des EMS ne relevant pas des soins au sens de la LAMal, déduction faite des subventions à l’exploitation, sont à la charge des assurés.
+
+<sup>2</sup> Le montant facturé à l’assuré peut varier selon son domicile en fonction du degré de participation financière volontaire de sa commune à l’EMS, notamment pour les charges liées aux investissements. Les modalités y relatives sont convenues dans le cadre des liens formalisés entre l’EMS et la commune de domicile de l’assuré selon l’article 17 de la présente loi, par exemple par une contribution communale supplémentaire ou par une participation supplémentaire de l’assuré.
+
+<sup>3</sup> En cas de désaccord, le Conseil d’Etat fixe les modalités de calcul en se fondant, notamment, sur les critères suivants:
+
+- a) investissements consentis dans le passé par les communes;
+- b) prestations offertes (nombre de journées en EMS);
+- c) préciput de la commune-siège et des communes qui en retirent un avantage économique notable.
+
+## 9.5 Autres établissements ou institutions de soins de longue durée
+
+###### Art. 35
+
+<sup>1</sup> Le Conseil d’Etat peut accorder, dans le cadre de ses compétences financières et du budget, des subventions aux dépenses d’exploitation ou d’investissements d’autres établissements ou institutions de soins de longue durée remplissant les conditions fixées aux articles 25 et 26.
+
+<sup>2</sup> Au sens de la présente disposition, on entend par autres établissements ou institutions de soins de longue durée notamment les nouvelles formes d’offres de soins de longue durée appelées à se développer à l’avenir.
+
+<sup>3</sup> Le Conseil d’Etat précise dans une ordonnance les modalités d’application en tenant compte de la planification sanitaire.
+
+# 10 Coordination entre institutions
+
+###### Art. 36 Coordination entre fournisseurs de soins
+
+<sup>1</sup> Une instance cantonale de coordination est constituée. Elle assure l’information et l’accompagnement des patients entre les institutions de soins, en garantissant la continuité de la prise en charge.
+
+<sup>2</sup> Ses activités sont déployées au niveau de chaque région sanitaire.
+
+<sup>3</sup> Les dépenses d’exploitation retenues au sens de la LEIS sont prises en charge par le canton.
+
+<sup>4</sup> Le Conseil d’Etat fixe les modalités d’organisation et de fonctionnement par voie d’ordonnance en intégrant les partenaires reconnus.
+
+###### Art. 37 Organisation faîtière des EMS et organisation faîtière de soins et d'aide à domicile
+
+<sup>1</sup> Les EMS subventionnés se réunissent au sein d’une organisation faîtière.
+
+<sup>2</sup> Les organisations de soins et d’aide à domicile subventionnées se réunissent au sein d’une organisation faîtière.
+
+<sup>3</sup> Le département est représenté dans les organisations faîtières à titre consultatif.
+
+<sup>4</sup> Dans le cadre de l’application de la présente loi, l’organisation faîtière des EMS et l’organisation faîtière de soins et d’aide à domicile sont les partenaires du département qui peut leur attribuer des mandats, notamment dans les domaines suivants:
+
+- a) participation au système global d'information sanitaire valaisan, notamment aux statistiques fédérales et cantonales;
+- b) introduction et développement, de façon coordonnée, d'un concept et des outils indispensables à l'évaluation et à la gestion de la sécurité des patients et de la qualité des soins;
+- c) harmonisation des conditions sociales et salariales du personnel des EMS subventionnés, respectivement du personnel des organisations de soins et d'aide à domicile subventionnées;
+- d) harmonisation des pratiques de placement et d'admission en EMS, respectivement de poursuite de la vie à domicile;
+- e) formation du personnel;
+- f) gestion de l'instance cantonale de coordination mentionnée à l'article 36.
+
+<sup>5</sup> Le département conclut avec l’organisation faîtière des EMS et avec l’organisation faîtière de soins et d’aide à domicile des contrats de prestations fixant les résultats attendus ainsi que les modalités de financement, d’évaluation, de suivi et de contrôle des mandats octroyés.
+
+<sup>6</sup> Les autres compétences de ces organisations faîtières, concernant en particulier les obligations des membres et la représentation des EMS, respectivement des organisations de soins et d’aide à domicile, auprès des autorités communales et des différents partenaires (Hôpital du Valais, autres organisations faîtières, associations régionales de communes, associations professionnelles, assureurs, syndicats, représentation des patients etc.) sont définies par leurs statuts qui sont soumis à l’approbation du département.
+
+# 11 Sanctions et mesures
+
+###### Art. 38 Surveillance, sanctions et mesures
+
+<sup>1</sup> En cas de non-respect des dispositions de la présente loi sont applicables les articles 49 et 50 de la loi sur les établissements et institutions sanitaires du 17 mars 2011 ainsi que les articles 133 à 137 de la loi sur la santé du 14 février 2008.
+
+# 12 Dispositions finales
+
+###### Art. 39 Abrogation
+
+<sup>1</sup> Toutes les dispositions contraires à la présente loi sont abrogées, en particulier le décret concernant le financement des soins de longue durée du 5 mai 2010.
+
+###### Art. 40 Référendum
+
+<sup>1</sup> L’acte unique RPT II traite du référendum et de l’entrée en vigueur de la présente loi.
+
+RCV BO/Abl. 38/2011, 43/2014
+
+# Tableau des modifications par date de décision
+
+| Adoption | Entrée en vigueur | Elément | Modification | Source publication |
+|---|---|---|---|---|
+| 14.09.2011 | 01.01.2015 | Acte législatif | première version | BO/Abl. 38/2011, 43/2014 |
+
+# Tableau des modifications par disposition
+
+| Elément | Adoption | Entrée en vigueur | Modification | Source publication |
+|---|---|---|---|---|
+| Acte législatif | 14.09.2011 | 01.01.2015 | première version | BO/Abl. 38/2011, 43/2014 |
