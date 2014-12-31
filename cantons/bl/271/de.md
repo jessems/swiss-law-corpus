@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "271"
 title: "Gesetz über die Verfassungs- und Verwaltungsprozessordnung"
 lang: "de"
-version: "2014-04-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/271/versions/1102/show_as_json"
+version: "2015-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/271/versions/1614/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2788"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Verfassungs- und Verwaltungsprozessordnung
 
 (Verwaltungsprozessordnung, VPO)
 
-Vom 16.12.1993 (Stand 01.04.2014)
+Vom 16.12.1993 (Stand 01.01.2015)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -231,7 +231,7 @@ beschliesst:[^2]
 
 ###### § 24 Vollstreckung
 
-<sup>1</sup> Die Justiz-, Polizei- und Militärdirektion ist für die Vollstreckung rechtskräftiger Urteile zuständig. \*
+<sup>1</sup> Die Sicherheitsdirektion ist für die Vollstreckung rechtskräftiger Urteile zuständig. \*
 
 <sup>2</sup> Der Regierungsrat regelt das Vollstreckungsverfahren.
 
@@ -323,7 +323,7 @@ beschliesst:[^2]
 - d. Beschlüsse des Landrates über Planungen,
 - e. Urteile der Gerichte in Zivil- und Strafsachen,
 - f. Entscheide der Aufsichtsbehörde über Schuldbetreibung und Konkurs,
-- g. \* Entscheide der Beschwerdeinstanz im Sinne von Artikel 20 StPO[^10] (§ 15 Absatz 2 EG StPO[^11]),
+- g. \* Entscheide der Beschwerdeinstanz im Sinne von Artikel 20 StPO[^10] (§ 15 Absatz 2 EG StPO}}),
 - h. \* Nutzungspläne des Kantons und der Gemeinden.
 
 ###### § 33 Beschwerdebefugnis
@@ -362,7 +362,7 @@ beschliesst:[^2]
 
 - a. Beschlüsse des Landrates;
 - b. Verfügungen und Entscheide des Regierungsrates bei Wahlen und Abstimmungen;
-- c. Verfügungen der Landeskanzlei nach dem Gesetz über die politischen Rechte[^12];
+- c. Verfügungen der Landeskanzlei nach dem Gesetz über die politischen Rechte[^11];
 - d. sonstige Handlungen und Unterlassungen des Landrates und des Regierungsrates, sofern ein Anfechtungsobjekt gemäss Buchstaben a–c dieses Absatzes fehlt.
 
 <sup>4</sup> Nicht angefochten werden kann die Dringlicherklärung eines Gesetzes.
@@ -377,11 +377,11 @@ beschliesst:[^2]
 
 <sup>1</sup> Die Beschwerde ist innert 10 Tagen seit der Eröffnung der Verfügung oder des Entscheids, seit der amtlichen Veröffentlichung oder der Entdeckung des Beschwerdegrundes schriftlich beim Verfassungsgericht einzureichen.
 
-<sup>2</sup> Betrifft die Beschwerde den Geltungsbereich des Gesetzes über die politischen Rechte[^13], ist sie innert 3 Tagen beim Verfassungsgericht einzureichen. \*
+<sup>2</sup> Betrifft die Beschwerde den Geltungsbereich des Gesetzes über die politischen Rechte[^12], ist sie innert 3 Tagen beim Verfassungsgericht einzureichen. \*
 
 ###### § 40 Wirkung der Beschwerdeeinreichung
 
-<sup>1</sup> Die Einreichung der Beschwerde hat keine aufschiebende Wirkung, wenn sie den Geltungsbereich des Gesetzes über die politischen Rechte[^14] betrifft. Auf Antrag oder von Amtes wegen kann die präsidierende Person die aufschiebende Wirkung anordnen.
+<sup>1</sup> Die Einreichung der Beschwerde hat keine aufschiebende Wirkung, wenn sie den Geltungsbereich des Gesetzes über die politischen Rechte[^13] betrifft. Auf Antrag oder von Amtes wegen kann die präsidierende Person die aufschiebende Wirkung anordnen.
 
 # 2.4 Beschwerde wegen Verletzung der Gemeindeautonomie
 
@@ -432,7 +432,7 @@ beschliesst:[^2]
 - a. \* beim Bundesverwaltungsgericht,
 - b. \* bei einer Bundesverwaltungsbehörde.
 
-<sup>2</sup> Mit Ausnahme der Streitigkeiten über zivilrechtliche Ansprüche und Verpflichtungen im Sinne von Artikel 6 EMRK[^15] ist die Beschwerde im weiteren unzulässig gegen:
+<sup>2</sup> Mit Ausnahme der Streitigkeiten über zivilrechtliche Ansprüche und Verpflichtungen im Sinne von Artikel 6 EMRK[^14] ist die Beschwerde im weiteren unzulässig gegen:
 
 - a. Verfügungen und Entscheide zur Wahrung der gestörten öffentlichen Ordnung;
 - b. \* die Genehmigung von Erlassen der Gemeinden;
@@ -489,7 +489,7 @@ beschliesst:[^2]
 
 - a. Streitigkeiten aus öffentlich-rechtlichen Verträgen und Konzessionen,
 - b. vermögensrechtliche Ansprüche aus öffentlichem Recht.
-- c. \* Haftungsforderungen Dritter nach Massgabe des Bundesrechts und nach dem Haftungsgesetz vom 24. April 2008[^16].
+- c. \* Haftungsforderungen Dritter nach Massgabe des Bundesrechts und nach dem Haftungsgesetz vom 24. April 2008[^15].
 
 <sup>2</sup> Die Klage ist unzulässig,
 
@@ -520,15 +520,15 @@ beschliesst:[^2]
 
 <sup>1</sup> Das Kantonsgericht beurteilt als Versicherungsgericht als einzige gerichtliche Instanz des Kantons folgende bundesrechtliche Streitigkeiten:
 
-- a. Beschwerden gegen Einspracheentscheide der Versicherungsträger oder gegen Verfügungen der Versicherungsträger, gegen welche eine Einsprache ausgeschlossen ist, gemäss Artikel 56 des Bundesgesetzes vom 6. Oktober 2000[^17] über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG);
-- b. Beschwerden gegen Verfügungen der kantonalen IV-Stelle gemäss Artikel 69 Absatz 1 Buchstabe a des Bundesgesetzes vom 19. Juni 1959[^18] über die Invalidenversicherung (IVG);
-- c. Streitigkeiten zwischen Vorsorgeeinrichtungen, Arbeitgebern und Anspruchsberechtigten gemäss Artikel 73 des Bundesgesetzes vom 25. Juni 1982[^19] über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG);
-- d. \* Streitigkeiten aus Zusatzversicherungen zur sozialen Krankenversicherung nach dem Bundesgesetz vom 18. März 1994[^20] über die Krankenversicherung. Für diese Streitigkeiten gilt die Schweizerische Zivilprozessordnung[^21].
+- a. Beschwerden gegen Einspracheentscheide der Versicherungsträger oder gegen Verfügungen der Versicherungsträger, gegen welche eine Einsprache ausgeschlossen ist, gemäss Artikel 56 des Bundesgesetzes vom 6. Oktober 2000[^16] über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG);
+- b. Beschwerden gegen Verfügungen der kantonalen IV-Stelle gemäss Artikel 69 Absatz 1 Buchstabe a des Bundesgesetzes vom 19. Juni 1959[^17] über die Invalidenversicherung (IVG);
+- c. Streitigkeiten zwischen Vorsorgeeinrichtungen, Arbeitgebern und Anspruchsberechtigten gemäss Artikel 73 des Bundesgesetzes vom 25. Juni 1982[^18] über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG);
+- d. \* Streitigkeiten aus Zusatzversicherungen zur sozialen Krankenversicherung nach dem Bundesgesetz vom 18. März 1994[^19] über die Krankenversicherung. Für diese Streitigkeiten gilt die Schweizerische Zivilprozessordnung[^20].
 
 <sup>2</sup> Das Kantonsgericht ist ferner für die Beurteilung folgender kantonalrechtlicher Sozialversicherungsstreitigkeiten zuständig:
 
-- a. \* Beschwerden gegen Verfügungen von Familienausgleichskassen gemäss § 40 des Einführungsgesetzes vom 7. Mai 2009[^22] zum Bundesgesetz über die Familienzulagen;
-- b. Beschwerden gegen Einspracheentscheide der Ausgleichskasse des Kantons Basel-Landschaft gemäss § 15 des Einführungsgesetzes vom 25. März 1996[^23] zum Bundesgesetz über die Krankenversicherung (EG KVG).
+- a. \* Beschwerden gegen Verfügungen von Familienausgleichskassen gemäss § 40 des Einführungsgesetzes vom 7. Mai 2009[^21] zum Bundesgesetz über die Familienzulagen;
+- b. Beschwerden gegen Einspracheentscheide der Ausgleichskasse des Kantons Basel-Landschaft gemäss § 15 des Einführungsgesetzes vom 25. März 1996[^22] zum Bundesgesetz über die Krankenversicherung (EG KVG).
 
 ###### § 55 Präsidialentscheid
 
@@ -556,7 +556,7 @@ beschliesst:[^2]
 
 <sup>1</sup> Die Beschwerde ist vorbehältlich spezialgesetzlicher Bestimmungen des Bundesrechts innerhalb von 30 Tagen nach Eröffnung des Einspracheentscheides oder der Verfügung einzureichen.
 
-<sup>2</sup> Die Artikel 38 - 41 des Bundesgesetzes vom 6. Oktober 2000[^24] über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG) sind sinngemäss anwendbar.
+<sup>2</sup> Die Artikel 38 - 41 des Bundesgesetzes vom 6. Oktober 2000[^23] über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG) sind sinngemäss anwendbar.
 
 ###### § 58 \* Änderung der angefochtenen Verfügung oder des Einspracheentscheides
 
@@ -606,60 +606,60 @@ beschliesst:[^2]
 
 ###### § 65 Änderung des Verantwortlichkeitsgesetzes
 
-<sup>1</sup> Das Gesetz vom 25. November 1851[^25] für Verantwortlichkeit der Behörden und Beamten (Verantwortlichkeitsgesetz) wird wie folgt geändert: ...[^26]
+<sup>1</sup> Das Gesetz vom 25. November 1851[^24] für Verantwortlichkeit der Behörden und Beamten (Verantwortlichkeitsgesetz) wird wie folgt geändert: ...[^25]
 
 ###### § 66 Änderung des Gerichtsverfassungsgesetzes
 
-<sup>1</sup> Das Gesetz vom 30. Oktober 1941[^27] betreffend die Organisation der richterlichen Behörden (Gerichtsverfassungsgesetz) wird wie folgt geändert: ...[^28]
+<sup>1</sup> Das Gesetz vom 30. Oktober 1941[^26] betreffend die Organisation der richterlichen Behörden (Gerichtsverfassungsgesetz) wird wie folgt geändert: ...[^27]
 
 ###### § 67 Änderung des Jugendstrafrechtspflegegesetzes
 
-<sup>1</sup> Das Gesetz vom 1. Dezember 1980[^29] über die Jugendstrafrechtspflege (Jugendstrafrechtspflegegesetz) wird wie folgt geändert: ...[^30]
+<sup>1</sup> Das Gesetz vom 1. Dezember 1980[^28] über die Jugendstrafrechtspflege (Jugendstrafrechtspflegegesetz) wird wie folgt geändert: ...[^29]
 
 ###### § 68 Änderung des Steuer- und Finanzgesetzes
 
-<sup>1</sup> Das Gesetz vom 7. Februar 1974[^31] über die Staats- und Gemeindesteuern und den Finanzausgleich (Steuer- und Finanzgesetz) wird wie folgt geändert: ...[^32]
+<sup>1</sup> Das Gesetz vom 7. Februar 1974[^30] über die Staats- und Gemeindesteuern und den Finanzausgleich (Steuer- und Finanzgesetz) wird wie folgt geändert: ...[^31]
 
 ###### § 69 Änderung des Enteignungsgesetzes
 
-<sup>1</sup> Das Gesetz vom 19. Juni 1950[^33] über die Enteignung (Enteignungsgesetz) wird wie folgt geändert: ...[^34]
+<sup>1</sup> Das Gesetz vom 19. Juni 1950[^32] über die Enteignung (Enteignungsgesetz) wird wie folgt geändert: ...[^33]
 
 ###### § 70 Änderung des Felderregulierungsgesetzes
 
-<sup>1</sup> Das Gesetz vom 2. September 1895[^35] betreffend Felderregulierungen und Anlegung von Feldwegen (Felderregulierungsgesetz) wird wie folgt geändert: ...[^36]
+<sup>1</sup> Das Gesetz vom 2. September 1895[^34] betreffend Felderregulierungen und Anlegung von Feldwegen (Felderregulierungsgesetz) wird wie folgt geändert: ...[^35]
 
 ###### § 71 Änderung des Gemeindegesetzes
 
-<sup>1</sup> Das Gesetz vom 28. Mai 1970[^37] über die Organisation und die Verwaltung der Gemeinden (Gemeindegesetz) wird wie folgt geändert: ...[^38]
+<sup>1</sup> Das Gesetz vom 28. Mai 1970[^36] über die Organisation und die Verwaltung der Gemeinden (Gemeindegesetz) wird wie folgt geändert: ...[^37]
 
 ###### § 72 Änderung des EG ZGB
 
-<sup>1</sup> Das Gesetz vom 30. Mai 1911[^39] über die Einführung des Zivilgesetzbuches (EG ZGB) wird wie folgt geändert: ...[^40]
+<sup>1</sup> Das Gesetz vom 30. Mai 1911[^38] über die Einführung des Zivilgesetzbuches (EG ZGB) wird wie folgt geändert: ...[^39]
 
 ###### § 73 Änderung des Verwaltungsverfahrensgesetzes
 
-<sup>1</sup> Das Verwaltungsverfahrensgesetz vom 13. Juni 1988[^41]wird wie folgt geändert: ...[^42]
+<sup>1</sup> Das Verwaltungsverfahrensgesetz vom 13. Juni 1988[^40]wird wie folgt geändert: ...[^41]
 
 ###### § 74 Änderung des Pflegekindergesetzes
 
-<sup>1</sup> Das Pflegekindergesetz vom 22. April 1982[^43] wird wie folgt geändert: ...[^44]
+<sup>1</sup> Das Pflegekindergesetz vom 22. April 1982[^42] wird wie folgt geändert: ...[^43]
 
 ###### § 75 Änderung des EG OR
 
-<sup>1</sup> Das Gesetz vom 19. November 1981[^45] über die Einführung des Obligationenrechts (EG OR) wird wie folgt geändert: ...[^46]
+<sup>1</sup> Das Gesetz vom 19. November 1981[^44] über die Einführung des Obligationenrechts (EG OR) wird wie folgt geändert: ...[^45]
 
 ###### § 76 Änderung des Advokaturgesetzes
 
-<sup>1</sup> Das Advokaturgesetz vom 6. Dezember 1976[^47] wird wie folgt geändert: ...[^48]
+<sup>1</sup> Das Advokaturgesetz vom 6. Dezember 1976[^46] wird wie folgt geändert: ...[^47]
 
 ###### § 77 Aufhebung bisherigen Rechts
 
 <sup>1</sup> Es werden aufgehoben:
 
-- a. das Gesetz vom 22. Juni 1959[^49] über die Rechtspflege in Verwaltungs- und Sozialversicherungssachen;
-- b. die Verordnung vom 13. Dezember 1984[^50] über die Rechtspflege in Sozialversicherungssachen;
-- c. das Gesetz vom 8. April 1878[^51] betreffend die Patentierung der Geschäftsmänner (Schuldenboten) und die Erhöhung der von denselben zu leistenden Kaution;
-- d. das Reglement vom 20. August 1878[^52] zu dem Gesetz vom 8. April 1878 betreffend Patentierung der Geschäftsmänner und deren Kaution.
+- a. das Gesetz vom 22. Juni 1959[^48] über die Rechtspflege in Verwaltungs- und Sozialversicherungssachen;
+- b. die Verordnung vom 13. Dezember 1984[^49] über die Rechtspflege in Sozialversicherungssachen;
+- c. das Gesetz vom 8. April 1878[^50] betreffend die Patentierung der Geschäftsmänner (Schuldenboten) und die Erhöhung der von denselben zu leistenden Kaution;
+- d. das Reglement vom 20. August 1878[^51] zu dem Gesetz vom 8. April 1878 betreffend Patentierung der Geschäftsmänner und deren Kaution.
 
 ###### § 78 Übergangsbestimmung
 
@@ -667,15 +667,15 @@ beschliesst:[^2]
 
 ###### § 79 Inkrafttreten
 
-<sup>1</sup> Der Regierungsrat beschliesst das Inkrafttreten[^53] dieses Gesetzes.
+<sup>1</sup> Der Regierungsrat beschliesst das Inkrafttreten[^52] dieses Gesetzes.
 
-<sup>2</sup> Die Bestimmungen über das Verfahren in Sozialversicherungssachen bedürfen der Genehmigung des Bundesrates[^54].
+<sup>2</sup> Die Bestimmungen über das Verfahren in Sozialversicherungssachen bedürfen der Genehmigung des Bundesrates[^53].
 
 GS 31.847
 
 # Anhänge
 
-- [Anhang 1: Vademekum](https://bl.clex.ch/api/annex_document_dictionaries/762)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/2122)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -766,6 +766,8 @@ GS 31.847
 | 21.06.2012 | 01.01.2013 | § 1 Abs. 3, Bst. h. | eingefügt | wg. GS 37.1049 |
 | 21.06.2012 | 01.01.2013 | § 1 Abs. 4 | eingefügt | wg. GS 37.1049 |
 | 21.06.2012 | 01.01.2013 | § 7 Abs. 2 | geändert | wg. GS 37.1049 |
+| 13.02.2014 | 01.01.2015 | § 24 Abs. 1 | geändert | GS 2014.067 |
+| 13.02.2014 | 01.01.2015 | Anhang 1 | Name und Inhalt geändert | GS 2014.067 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -800,6 +802,7 @@ GS 31.847
 | § 21 Abs. 4 | 24.01.2008 | 01.08.2008 | eingefügt | GS 36.678 |
 | § 22 Abs. 1 | 23.09.2010 | 01.01.2011 | geändert | GS 37.263 |
 | § 24 Abs. 1 | 22.02.2001 | 01.04.2002 | geändert | GS 34.203 |
+| § 24 Abs. 1 | 13.02.2014 | 01.01.2015 | geändert | GS 2014.067 |
 | § 25 Abs. 1 | 22.02.2001 | 01.04.2002 | geändert | GS 34.203 |
 | § 25 Abs. 1 | 22.02.2001 | 01.04.2002 | geändert | GS 34.203 |
 | § 25 Abs. 1, Bst. a. | 08.01.1998 | 01.01.1999 | geändert | GS 33.331 |
@@ -856,58 +859,58 @@ GS 31.847
 | § 63 Abs. 3 | 22.02.2001 | 01.04.2002 | geändert | GS 34.203 |
 | Titel 4. | 12.03.2009 | 01.01.2011 | aufgehoben | GS 37.106 |
 | § 64 | 12.03.2009 | 01.01.2011 | aufgehoben | GS 37.106 |
+| Anhang 1 | 13.02.2014 | 01.01.2015 | Name und Inhalt geändert | GS 2014.067 |
 
-[^1]: SGS 100, GS 29.276
+[^1]: GS 29.276, SGS 100
 [^2]: In der Volksabstimmung vom 12. Juni 1994 angenommen.
 [^3]: SR 830.1
 [^4]: SR 272
 [^5]: SR 272
-[^6]: SGS 175, GS 29.677
+[^6]: GS 29.677, SGS 175
 [^7]: SR 272
-[^8]: SGS 175, GS 29.677
+[^8]: GS 29.677, SGS 175
 [^9]: SR 281.1
 [^10]: SR 312.0
-[^11]: SR 312.0
-[^12]: SGS 120, GS 27.820
-[^13]: SGS 120, GS 27.820
-[^14]: SGS 120, GS 27.820
-[^15]: SR 0.101
-[^16]: SGS 105, GS 36.732
-[^17]: SR 830.1
-[^18]: SR 831.20
-[^19]: SR 831.40
-[^20]: SR 832.10
-[^21]: SR 272
-[^22]: SGS 838, GS 36.1200
-[^23]: SGS 362, GS 32.474
-[^24]: SR 830.1
-[^25]: GS 5.194, SGS 105
-[^26]: GS 31.862
-[^27]: GS 18.672, SGS 170
-[^28]: GS 31.862
-[^29]: GS 27.672, SGS 242
-[^30]: GS 31.865
-[^31]: GS 25.427, SGS 331
-[^32]: GS 31.866
-[^33]: GS 20.169, SGS 410
-[^34]: GS 31.867
-[^35]: GS 14.326, SGS 515 A
-[^36]: GS 31.867
-[^37]: GS 24.293, SGS 180
-[^38]: GS 31.867
-[^39]: GS 16.104, SGS 211
-[^40]: GS 31.868
-[^41]: GS 29.677, SGS 175
-[^42]: GS 31.868
-[^43]: GS 28.145, SGS 853
-[^44]: GS 31.869
-[^45]: GS 28.87, SGS 212
-[^46]: GS 31.869
-[^47]: GS 23.306, SGS 178
-[^48]: GS 31.869
-[^49]: GS 21.470
-[^50]: GS 28.731, SGS 271.1
-[^51]: GS 10.873, SGS 548
-[^52]: GS 10.875, SGS 548.11
-[^53]: In Kraft seit 1. Januar 1995
-[^54]: Genehmigt am 30. September 1994.
+[^11]: GS 27.820, SGS 120
+[^12]: GS 27.820, SGS 120
+[^13]: GS 27.820, SGS 120
+[^14]: SR 0.101
+[^15]: GS 36.732, SGS 105
+[^16]: SR 830.1
+[^17]: SR 831.20
+[^18]: SR 831.40
+[^19]: SR 832.10
+[^20]: SR 272
+[^21]: GS 36.1200, SGS 838
+[^22]: GS 32.474, SGS 362
+[^23]: SR 830.1
+[^24]: GS 5.194, SGS 105
+[^25]: GS 31.862
+[^26]: GS 18.672, SGS 170
+[^27]: GS 31.862
+[^28]: GS 27.672, SGS 242
+[^29]: GS 31.865
+[^30]: GS 25.427, SGS 331
+[^31]: GS 31.866
+[^32]: GS 20.169, SGS 410
+[^33]: GS 31.867
+[^34]: GS 14.326, SGS 515 A
+[^35]: GS 31.867
+[^36]: GS 24.293, SGS 180
+[^37]: GS 31.867
+[^38]: GS 16.104, SGS 211
+[^39]: GS 31.868
+[^40]: GS 29.677, SGS 175
+[^41]: GS 31.868
+[^42]: GS 28.145, SGS 853
+[^43]: GS 31.869
+[^44]: GS 28.87, SGS 212
+[^45]: GS 31.869
+[^46]: GS 23.306, SGS 178
+[^47]: GS 31.869
+[^48]: GS 21.470
+[^49]: GS 28.731, SGS 271.1
+[^50]: GS 10.873, SGS 548
+[^51]: GS 10.875, SGS 548.11
+[^52]: In Kraft seit 1. Januar 1995
+[^53]: Genehmigt am 30. September 1994.
