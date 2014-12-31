@@ -3,16 +3,14 @@ jurisdiction: "SZ"
 number: "612.110"
 title: "Personal- und Besoldungsgesetz für die Lehrpersonen an der Volksschule"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/84837/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/84840/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17196"
 format: "pdf"
 ---
 
 612.110
-Personal- und Besoldungsgesetz für die Lehrpersonen an der Volksschule (PGL)
-1
-
+Personal- und Besoldungsgesetz für die Lehrpersonen an der Volksschule (PGL) 1
 (Vom 27. Juni 2002)
 
 Der Kantonsrat des Kantons Schwyz,
@@ -65,7 +63,8 @@ b) Anstellungsbehörde
 Anstellungsbehörde ist:
 a) der Bezirksrat bzw. der Gemeinderat, wenn der Bezirk bzw. die Gemeinde
 Schulträger ist. Der Bezirks- bzw. Gemeinderat kann die Anstellungskompetenz ganz oder teilweise dem Schulrat oder der Schulleitung übertragen.
-SRSZ 1.2.2014
+
+SRSZ 1.1.2015
 
 1
 
@@ -198,7 +197,7 @@ Ist die Kündigung vor Beginn einer Sperrfrist erfolgt, aber die Kündigungsfris
 bis zum Beginn der Sperrfrist noch nicht abgelaufen, so wird die Kündigungsfrist bis zum Ablauf der Sperrfrist unterbrochen.
 1
 
-SRSZ 1.2.2014
+SRSZ 1.1.2015
 
 3
 
@@ -207,13 +206,13 @@ SRSZ 1.2.2014
 
 Auflösung aus wichtigen Gründen
 
+1
 Das Arbeitsverhältnis kann aus wichtigen Gründen jederzeit aufgelöst werden.
 Das rechtliche Gehör ist vor der Auflösung zu gewähren. Die Auflösung hat
 schriftlich und mit Begründung zu erfolgen.
 2
 Als wichtiger Grund gilt jeder Umstand, bei dessen Vorhandensein nach Treu
 und Glauben die Fortsetzung des Arbeitsverhältnisses nicht zumutbar ist.
-1
 
 § 16 4
 
@@ -233,7 +232,7 @@ b) Überbrückungsrente
 1
 Lehrpersonen, die sich vorzeitig pensionieren lassen oder die vorzeitig in den
 Ruhestand versetzt werden, haben frühestens ab Vollendung des 63. Altersjahres Anspruch auf eine monatliche Überbrückungsrente, wenn sie nach Massgabe
-des Gesetzes über die Pensionskasse des Kantons Schwyz 6 eine ganze Altersrente erhalten. Der Anspruch erlischt mit Erreichen des ordentlichen AHVRentenalters.
+des Vorsorgereglementes der Pensionskasse des Kantons Schwyz ganze Altersleistungen erhalten. Der Anspruch erlischt mit Erreichen des ordentlichen AHVRentenalters.
 2
 Die Höhe der Überbrückungsrente entspricht grundsätzlich der maximalen
 AHV-Altersrente, multipliziert mit dem durchschnittlichen Beschäftigungsgrad
@@ -260,7 +259,7 @@ finanzielle Ansprüche nach § 19, sofern die betroffene Lehrperson nicht wieder
 4
 
 612.110
-§ 19 7
+§ 19 6
 
 Abfindung und Entschädigung
 
@@ -307,7 +306,7 @@ Volksschulen oder des Schulträgers zu erfüllen.
 In den Vollzugserlassen werden die Zuständigkeit für die Gewährung von Urlaub, der besoldete Kurzurlaub für persönliche Anlässe sowie der Mutterschaftsurlaub geregelt.
 1
 
-SRSZ 1.2.2014
+SRSZ 1.1.2015
 
 5
 
@@ -346,7 +345,7 @@ Die Angaben haben sich auf die Art und Dauer des Arbeitsverhältnisses zu
 beschränken, wenn es die Lehrperson verlangt.
 1
 
-§ 26 8
+§ 26 7
 
 Weiterbildung
 a) Grundsatz
@@ -357,7 +356,7 @@ Obligatorische Weiterbildung kann vom Erziehungsrat, vom Schulrat oder vom
 Inspektorat angeordnet werden.
 1
 
-§ 26a 9
+§ 26a 8
 
 b) Begriffe
 
@@ -371,7 +370,7 @@ Der Schulträger kann Lehrkräften unter besonderen Voraussetzungen eine
 Intensivweiterbildung gewähren.
 1
 
-§ 26b 10
+§ 26b 9
 
 c) Finanzierung
 
@@ -389,7 +388,7 @@ Kantonsbeiträge ausrichten.
 Der Regierungsrat regelt die Einzelheiten durch Verordnung.
 2
 
-§ 26c 11
+§ 26c 10
 
 d) Auftragsurlaub
 
@@ -441,7 +440,7 @@ Die Lehrpersonen sind verpflichtet, ausnahmsweise und in zumutbarem Ausmass Zusa
 
 1
 
-SRSZ 1.2.2014
+SRSZ 1.1.2015
 
 7
 
@@ -505,7 +504,7 @@ der Lehrperson zu protokollieren.
 1
 
 IV. Besoldung
-§ 35 12
+§ 35 11
 1
 
 8
@@ -568,11 +567,10 @@ Der Regierungsrat regelt die Besoldung der Stellvertretungen und der Lehrpersone
 Die Lohnansätze gemäss Absatz 1 entsprechen dem Landesindex der Konsumentenpreise von 160.6 Punkten (Basisindex Dezember 1982 = 100).
 2
 
-§ 36 13
+§ 36 12
 
 Lohnanstieg
 
-1
 Der Lohnanstieg vom Minimum zum Maximum erfolgt insgesamt in 18 Lohnstufen von je 3 Prozent, und zwar jährlich bis und mit 15. Dienstjahr und anschliessend periodisch im 18., 21., 24. und 27. Dienstjahr.
 2
 Der Lohnanstieg erfolgt auf den 1. Januar des jeweiligen Dienstjahres.
@@ -584,6 +582,7 @@ vorübergehend aussetzen und zu diesem Zweck bestimmen, dass das betreffende Jah
 Die Anstellungsbehörde kann den Lohnanstieg nach Abs. 1 aussetzen, wenn
 der Lehrperson eine Bewährungsfrist im Sinne von § 12 Abs. 3 angesetzt worden
 ist.
+1
 
 § 37
 
@@ -595,7 +594,7 @@ des Eintrittsjahres unabhängig vom Eintrittsdatum.
 Ab dem zweiten Dienstjahr entspricht ein Dienstjahr einem Kalenderjahr.
 1
 
-§ 38 14
+§ 38 13
 
 Einreihung
 
@@ -605,7 +604,7 @@ Für die Einreihung in die Lohnstufen sind die erfüllten Dienstjahre massgebend
 1
 2
 
-SRSZ 1.2.2014
+SRSZ 1.1.2015
 
 9
 
@@ -642,7 +641,7 @@ Ist der entsprechende Voranschlagskredit bewilligt, kann der Schulrat jenen
 Lehrpersonen, die sich durch aussergewöhnlich gute Leistungen auszeichnen,
 eine Spontanhonorierung ausrichten.
 
-§ 42 15
+§ 42 14
 
 Treueprämie
 
@@ -692,7 +691,7 @@ Besoldungsaufwand
 Die Schulträger kommen für den Besoldungsaufwand ihrer Lehrpersonen und
 Stellvertretungen, für die Versicherungsbeiträge der Arbeitgeber sowie für die
 Überbrückungsrente bei vorzeitiger Pensionierung auf.
-§ 47 16
+§ 47 15
 
 Kantonsbeiträge
 
@@ -700,7 +699,7 @@ Die Beitragsleistung nach dem Volksschulgesetz setzt voraus, dass die Schulträg
 und Stellvertretungen sofort nach Abschluss dem zuständigen Departement
 einreichen. Der Regierungsrat kürzt oder verweigert die Beitragsleistungen, wenn
 die Beitragsvoraussetzungen nicht eingehalten werden.
-§ 48 17
+§ 48 16
 VI. Rechtsschutz
 § 49
 
@@ -720,7 +719,7 @@ nicht anerkennt.
 Für Streitigkeiten bis zu einem Streitwert von Fr. 30 000.-- werden den Parteien keine Kosten auferlegt.
 1
 
-SRSZ 1.2.2014
+SRSZ 1.1.2015
 
 11
 
@@ -755,12 +754,12 @@ so lange ausgerichtet, bis die Besoldung nach neuem Recht höher ist.
 Aufhebung bisherigen Rechts
 
 Mit Inkrafttreten dieses Erlasses wird die Verordnung über die Besoldung der
-Lehrkräfte an den Volksschulen vom 20. November 1968 18 aufgehoben.
+Lehrkräfte an den Volksschulen vom 20. November 1968 17 aufgehoben.
 § 53
 
 Änderung bisherigen Rechts
 
-a) Die Verordnung vom 25. Januar 1973 über die Volksschulen 19 wird wie folgt
+a) Die Verordnung vom 25. Januar 1973 über die Volksschulen 18 wird wie folgt
 geändert:
 
 § 39
@@ -835,7 +834,7 @@ ist.
 Er weist nach Anhören der Lehrerschaft den Lehrern ihre Klassen oder Abteilungen zu. Ihm obliegen ferner alle weiteren Aufgaben, die nicht einem andern
 Organ des Schulträgers zugewiesen sind.
 b) Das Gesetz vom 29. Oktober 1969 über die Organisation der Gemeinden
-und Bezirke 20 wird wie folgt geändert:
+und Bezirke 19 wird wie folgt geändert:
 
 § 60
 1
@@ -843,7 +842,7 @@ Der Gemeinderat stellt die Lehrer an. Er hört vorher den Schulrat an.
 2
 Der Gemeinderat kann die Anstellungskompetenz ganz oder teilweise dem
 Schulrat oder der Schulleitung übertragen.
-SRSZ 1.2.2014
+SRSZ 1.1.2015
 
 13
 
@@ -851,9 +850,10 @@ SRSZ 1.2.2014
 
 Die Anstellungsvoraussetzungen, das Arbeitsverhältnis und die Besoldung der
 Lehrer richten sich nach den kantonalen Vorschriften.
+
 3
 
-§ 54 21
+§ 54 20
 
 Referendum, Publikation
 
@@ -868,13 +868,14 @@ Der Regierungsrat wird mit dem Vollzug beauftragt.
 
 Inkrafttreten
 
-Diese Verordnung tritt am 1. Januar 2003 22 in Kraft.
+Diese Verordnung tritt am 1. Januar 2003 21 in Kraft.
 1
 
 Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS
 20-306 mit Änderungen vom 19. Mai 2004 (PensionskassenV, GS 20-567), vom 24. Juni 2004
 (GS 20-575), vom 19. Oktober 2005 (V über die Volksschule, GS 21-38b), vom 28. März 2012
-(GS 23-29) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 2397).
+(GS 23-29), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97)
+und vom 21. Mai 2014 (Pensionskassengesetz, GS 24-7b).
 2
 Bst. b in der Fassung vom 28. März 2012.
 3
@@ -882,43 +883,41 @@ Abs. 3 in der Fassung vom 28. März 2012.
 4
 Abs. 1 in der Fassung vom 19. Mai 2004.
 5
-Fassung vom 19. Mai 2004.
+Abs. 2 in der Fassung vom 19. Mai 2004; Abs. 1 in der Fassung vom 21. Mai 2014.
 6
-SRSZ 145.210.
-7
 Abs. 2 und 3 in der Fassung vom 28. März 2012.
-8
+7
 Überschrift in der Fassung vom 19. Oktober 2005.
+8
+Neu eingefügt am 19. Oktober 2005.
 9
 Neu eingefügt am 19. Oktober 2005.
 10
 Neu eingefügt am 19. Oktober 2005.
 11
-Neu eingefügt am 19. Oktober 2005.
-12
 Abs. 1, 2 und 3 in der Fassung vom 28. März 2012.
-13
+12
 Abs. 4 neu eingefügt am 28. März 2012.
-14
+13
 Abs. 4 neu eingefügt am 24. Juni 2004.
-15
+14
 Abs. 2 in der Fassung vom 28. März 2012.
-16
+15
 Fassung vom 19. Oktober 2005.
-17
+16
 Aufgehoben am 19. Oktober 2005.
-18
+17
 GS 15-559.
-19
+18
 SRSZ 611.210.
-20
+19
 SRSZ 152.100.
-21
+20
 Überschrift, Abs. 1 und 2 in der Fassung vom 17. Dezember 2013.
-22
+21
 Abl 2002 2118; Änderungen vom 19. Mai 2004 und vom 24. Juni 2004 am 1. Januar 2005
 (Abl 2004 1418, 1530), vom 19. Oktober 2005 am 1. August 2006 (Abl 2006 1058), vom 28.
-März 2012 am 1. August 2013 (Abl 2012 1538) und vom 17. Dezember 2013 am 1. Januar
-2014 (Abl 2013 2974) in Kraft getreten.
+März 2012 am 1. August 2013 (Abl 2012 1538), vom 17. Dezember 2013 am 1. Januar 2014
+(Abl 2013 2974) und vom 21. Mai 2014 am 1. Januar 2015 (Abl 2014 1906) in Kraft getreten.
 
 14
