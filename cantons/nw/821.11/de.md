@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "821.11"
 title: "Vollzugsverordnung zum Landwirtschaftsgesetz"
 lang: "de"
-version: "2014-03-01"
-source: "https://www.lexfind.ch/tolv/180876/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/180881/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32106"
 format: "pdf"
 ---
@@ -308,7 +308,7 @@ Empfehlungen der überkantonalen Begleitgruppe zum Ressourcenprojekt 28 fest.
 2. Beiträge
 
 1 Beiträge werden im Umfang von höchstens 60 Prozent der anrechenbaren Kosten ausgerichtet.
-1 Beiträge unter Fr. 1‘000.– werden nicht ausbezahlt. Für die gleiche bauliche Massnahme wird nur einmal ein Beitrag
+1 Beiträge unter Fr. 1'000.– werden nicht ausbezahlt. Für die gleiche bauliche Massnahme wird nur einmal ein Beitrag
 ausgerichtet.
 
 § 9k
@@ -404,13 +404,13 @@ Experten. 33
 Naturschutzverträge bestehen, ist die Fachstelle für Natur- und Landschaftsschutz für die Beurteilung und die Kontrolle
 zuständig.
 
-5.
-
 Landschaftsqualität 33
 
-§ 15
+5.
 
 Grundsatz 33
+
+§ 15
 
 1 Der Kanton fördert im Rahmen von Landschaftsqualitätsprojekten Massnahmen zur Erhaltung, Förderung und
 Weiterentwicklung vielfältiger Kulturlandschaften.
@@ -581,7 +581,7 @@ Beteiligten schriftlich Rechenschaft abzulegen.
 2 Die Betriebsleitung hat mindestens 50 Prozent der Kosten zu tragen.
 3 Je Betrieb werden innerhalb von fünf Jahren Beiträge von insgesamt höchstens Fr. 5'000.– ausbezahlt.
 
-§ 28 –31
+§ 28–31
 III.
 § 32
 
@@ -627,10 +627,10 @@ Betriebe mit mehr als 15'000 kg vermarkteter Verkehrsmilch gelten als Betriebe d
 Abs. 2 des kantonalen Landwirtschaftsgesetzes 2 .
 § 35
 
-Veröffentlichung der Projekte 33
+Veröffentlichung der Projekte 35
 
-Das Landwirtschaftsamt veröffentlicht Projekte für Bodenverbesserungen und landwirtschaftliche Gebäude im Amtsblatt
-unter Hinweis auf die Einsprachemöglichkeit und legt sie während 20 Tagen beim Landwirtschaftsamt zur Einsicht auf.
+Das Amt veröffentlicht Projekte für Bodenverbesserungen und landwirtschaftliche Gebäude im Amtsblatt unter Hinweis
+auf die Einwendungsmöglichkeit und legt sie während 20 Tagen zur Einsicht öffentlich auf.
 § 36
 
 Vertragliche Landumlegungen
@@ -965,3 +965,7 @@ Fassung gemäss Regierungsratsbeschluss vom 19. Februar 2014, A 2014, 258, in Kr
 34
 
 http://www.blw.admin.ch/themen/01471/01577/index.html?lang=de
+
+35
+
+Fassung gemäss Regierungsratsbeschluss vom 25. November 2014, A 2014, 2144; in Kraft seit 1. Januar 2015
