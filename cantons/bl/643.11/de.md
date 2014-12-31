@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "643.11"
 title: "Verordnung über das Gymnasium (Maturitätsschule und Fachmittelschule)"
 lang: "de"
-version: "2014-08-01"
-source: "https://www.lexfind.ch/tolv/7361/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/7366/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2034"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über das Gymnasium * (Maturitätsschule und
 Fachmittelschule)
-Vom 13. Mai 2003 (Stand 1. August 2014)
+Vom 13. Mai 2003 (Stand 1. Januar 2015)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Absatz 2 der Verfassung des Kantons Basel-Landschaft vom
@@ -127,61 +127,89 @@ von der Schulleitung eine schriftliche Bestätigung für die Zeit ihres Schulbes
 
 2 Klassen- und Kursbildung
 § 8*
-Einzugsgebiete
+Angebot Maturitätsprofile und Berufsfelder *
 1
-Die Einzugsgebiete der Gymnasien umfassen folgende Sekundarschulkreise:
-a.
-Gymnasium Liestal: Sekundarschulkreise Ergolz 1, ohne Schülerinnen
-und Schüler aus Giebenach, Ergolz 2 und Frenkentäler sowie Schülerinnen und Schüler aus angrenzenden Amtsbezirken des Kantons Solothurn.
-b.
-Gymnasium Muttenz: Sekundarschulkreis Rheintal sowie Schülerinnen
-und Schüler aus Giebenach sowie aus dem Fricktal.
-c.
-Gymnasium Münchenstein: Sekundarschulkreis Birseck, ohne Schülerinnen und Schüler aus Ettingen, Schülerinnen und Schüler aus angrenzenden Amtsbezirken des Kantons Solothurn sowie die Schülerinnen und
-Schüler für die Fachmittelschule und das Maturitätsprofil M aus dem Sekundarschulkreis Laufental und aus angrenzenden Amtsbezirken des
-Kantons Solothurn.
-d.
-Gymnasium Oberwil: Sekundarschulkreis Birsigtal sowie Schülerinnen
-und Schüler aus Ettingen und aus angrenzenden Amtsbezirken des
-Kantons Solothurn.
-e.
-Regionales Gymnasium Laufental-Thierstein: Sekundarschulkreis Laufental sowie Schülerinnen und Schüler aus angrenzenden Amtsbezirken des
-Kantons Solothurn.
-§ 9
-Klassenbildung
-1
-Die Schulleitungskonferenz koordiniert die Klassenbildung der Gymnasien
-und legt die Klassenbildungspläne der Dienststelle Gymnasien zur Genehmigung vor. *
+Der Kanton Basel-Landschaft bietet an den Maturitätsabteilungen nach den
+eidgenössischen und interkantonalen Bestimmungen folgende Maturitätsprofile
+an: *
+a. * Anwendungen der Mathematik und Physik,
+b. * Biologie und Chemie,
+c. * Latein,
+d. * Italienisch,
+e. * Spanisch,
+f. * Wirtschaft und Recht,
+g. * Bildnerisches Gestalten,
+h. * Musik (an den Gymnasien in Liestal, Münchenstein, Muttenz und
+Oberwil),
+*
+i.
+Griechisch (am Gymnasium Liestal),
+j. * Russisch (am Gymnasium Münchenstein).
 2
-Die Klassenbestände können durch folgende Massnahmen ausgeglichen
-werden:
+Das Angebot eines Maturitätsprofils wird an einem kantonalen Gymnasium
+geführt, sofern mindestens 4 Schülerinnen und Schüler für die Bildung eines
+Kurses der 1. Klasse zusammengefasst werden können. *
+3
+Der Kanton Basel-Landschaft bietet an Fachmittelschulen folgende Berufsfelder an: *
 a.
-durch Bildung profilgemischter Klassen;
+Pädagogik,
 b.
-durch Zuweisung von Schülerinnen und Schülern an ein Gymnasium ausserhalb des Einzugsgebietes.
-
+Gesundheit,
+c.
+Soziales,
+d.
+Kunst.
+§ 8a *
+Anmeldung
+1
+Schülerinnen und Schüler melden sich für ein öffentliches Gymnasium bzw.
+eine Fachmittelschule des Kantons Basel-Landschaft, Basel-Stadt, Aargau
+oder Solothurn an.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0985
 
+4
+
 643.11
 
-4
+2
+
+Mit der Anmeldung geben sie 2 Prioritäten betreffend Schulort oder Maturitätsprofil an.
 3
-
-Zuteilungen an ein Gymnasium ausserhalb des Einzugsgebietes auf Wunsch
-von Schülerinnen und Schülern sowie Erziehungsberechtigten sind möglich,
-sofern dadurch die Klassenbildung der beiden betroffenen Gymnasien nicht
-tangiert wird. *
+Mindestens ein Schulort muss innerhalb des Kantons Basel-Landschaft
+gewählt werden.
 4
-Die Schulleitung jedes Gymnasiums bringt den Klassenbildungsplan ihres
-Gymnasiums dem Schulrat zur Kenntnis. *
-§ 10 *
-
-Zuteilung von Schülerinnen und Schülern ausserhalb des Einzugsgebietes
+Es sind nur Maturitätsprofile wählbar, die im Kanton Basel-Landschaft angeboten werden.
+§ 9
+Klassenbildung
 1
-Über Zuteilungen ausserhalb des Einzugsgebietes entscheidet die Schulleitung des Gymnasiums des Einzugsgebietes in Rücksprache mit der Schuleitung des aufnehmenden Gymnasiums. Sie eröffnet ihren Entscheid den Erziehungsberechtigten bzw. den volljährigen Schülerinnen oder Schülern schriftlich
-mit einer Rechtsmittelbelehrung.
+Die Dienststelle Gymnasien koordiniert die Klassenbildung der Gymnasien in
+interkantonaler Absprache und genehmigt deren Klassenbildungspläne. *
+2
+Sie berücksichtigt dabei die verfügbaren Kapazitäten, die kantonalen Klassenbildungsnormen sowie die Bestimmungen des Regionalen Schulabkommens vom 19. August 20081), des Vertrags vom 27. November 20012) über das
+Regionale Gymnasium Laufental-Thierstein und des Vertrags vom 2. Juni
+19983) über die Aufnahme von Schülerinnen und Schülern des Kantons Aargau
+an basellandschaftlichen Gymnasien. *
+a. * …
+b. * …
+3
+…*
+4
+…*
+§ 10 *
+Zuteilung der Schülerinnen und Schüler *
+1
+Die Schülerinnen und Schüler haben Anspruch auf Zuteilung zu einem basellandschaftlichen Gymnasium bzw. einer basellandschaftlichen Fachmittelschule, in der Regel zu demjenigen bzw. derjenigen, welches bzw. welche ihrem
+Wohnort am nächsten liegt. *
+2
+Sie haben unter Vorbehalt von § 8 Absatz 2 Anspruch auf Zuteilung zu einem
+gewünschten Maturitätsprofil. *
+3
+Den Wünschen der Schülerinnen und Schüler in Bezug auf den Schulort wird
+nach Möglichkeit im Rahmen der Klassenbildung gemäss § 9 entsprochen. *
+4
+Die Dienststelle Gymnasien teilt den Erziehungsberechtigten bzw. den volljährigen Schülerinnen und Schülern die Zuteilung schriftlich mit. *
 § 11
 Kurse der Maturitätsschule *
 1
@@ -190,7 +218,19 @@ folgende Kursgrössen einzuhalten (( )* gilt für das Regionale Gymnasium Laufen
 a.
 Freifachpraktika: Chemie, Physik, Informatik, Biologie: min. 8 (6)* ,
 max. 12
+1) GS 37.189, SGS 649.2
+2) GS 34.543, SGS 643.12
+3) GS 34.548, SGS 649.221
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0985
+
+643.11
+
+5
 b.
+
 Freifächer, die in ein Ergänzungsfach bzw. einen Wahlkurs münden :
 min. 8 (6)* , max. 24
 c.
@@ -216,14 +256,6 @@ a.
 Computeranwendungen,
 b.
 Biologie-Praktikum,
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0985
-
-5
-
-643.11
-
 c.
 Chemie-Praktikum,
 d.
@@ -249,6 +281,14 @@ Chemie-Praktikum (Berufsfeld Gesundheit),
 Physik-Praktikum (Berufsfeld Gesundheit),
 4.
 Gestalten am Computer (Berufsfeld Kunst),
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0985
+
+6
+
+643.11
+
 5.
 Hauswirtschaft (Berufsfeld-Ergänzungskurs),
 6.
@@ -273,14 +313,6 @@ neben den Lehrerinnen und Lehrern externe Fachleute zugezogen werden.
 Für die Freifächer sind zu Beginn des Kurses folgende Schülerzahlen einzuhalten:
 a.
 Italienisch: mindestens 6,
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0985
-
-6
-
-643.11
-
 b.
 Ethik: mindestens 6,
 c.
@@ -307,7 +339,16 @@ Inhalt
 1
 Die Schulen definieren im Schulprogramm ihre Leitsätze und Zielsetzungen
 und legen fest, wie sie diese innert einer bestimmten Zeit umsetzen wollen.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0985
+
+7
+
+643.11
+
 2
+
 Das Schulprogramm enthält insbesondere:
 a.
 das pädagogische Konzept der Schule;
@@ -333,15 +374,6 @@ den Einsatz der finanziellen Mittel;
 k.
 die Massnahmen zur Förderung einer geschlechtergerechten Pädagogik
 und der Gleichstellung der Geschlechter.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0985
-
-7
-
-643.11
-
 3.2 Interne Evaluation
 § 15
 Zielsetzung
@@ -368,7 +400,17 @@ Die Schulleitung führt die interne Evaluation im Auftrag des Schulrates durch.
 3
 Das System der internen Evaluation wird im Rahmen des Schulprogramms
 durch die Schulleitung in Zusammenarbeit mit dem Lehrerinnen- und Lehrerkonvent festgelegt.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0985
+
+8
+
+643.11
+
 4
+
 Die Schulleitung wertet die Resultate der internen Evaluation zuhanden des
 Schulrates aus und setzt vom Schulrat beschlossene Massnahmen um.
 3.3 Externe Evaluation
@@ -388,15 +430,6 @@ Schule;
 d.
 die Beschaffung von Steuerungswissen für die Weiterentwicklung des
 kantonalen Bildungssystems.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0985
-
-8
-
-643.11
-
 § 19
 Inhalt
 1
@@ -425,15 +458,6 @@ Die externe Evaluation wird von interdisziplinär zusammengesetzten Evaluationst
 3
 Das Evaluationsteam legt in Absprache mit der Schulleitung den Ablauf der
 externen Evaluation fest.
-4
-Nach der Durchführung verfasst das Evaluationsteam zuhanden des Schulrats, der Schulleitung und der Evaluationsstelle einen Bericht, der seine Beobachtungen, eine Beurteilung und Empfehlungen zur Qualitätsentwicklung enthält. Die Evaluationsstelle und das Evaluationsteam haben kein Weisungsrecht
-gegenüber der Schule.
-§ 21 *
-Evaluationsstelle
-1
-Für die Koordination der externen Evaluationen ist das Generalsekretariat der
-Bildungs-, Kultur- und Sportdirektion verantwortlich.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0985
@@ -441,6 +465,16 @@ GS 34.0985
 9
 
 643.11
+
+4
+
+Nach der Durchführung verfasst das Evaluationsteam zuhanden des Schulrats, der Schulleitung und der Evaluationsstelle einen Bericht, der seine Beobachtungen, eine Beurteilung und Empfehlungen zur Qualitätsentwicklung enthält. Die Evaluationsstelle und das Evaluationsteam haben kein Weisungsrecht
+gegenüber der Schule.
+§ 21 *
+Evaluationsstelle
+1
+Für die Koordination der externen Evaluationen ist das Generalsekretariat der
+Bildungs-, Kultur- und Sportdirektion verantwortlich.
 
 4 Schulbeteiligte
 4.1 Schülerinnen und Schüler
@@ -469,6 +503,15 @@ Informationspflicht
 Die Schülerinnen und Schüler sind verpflichtet, die Klassenlehrerin oder den
 Klassenlehrer frühzeitig über besondere Umstände zu informieren, die ihre
 schulische Leistungsfähigkeit beeinträchtigten können.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0985
+
+10
+
+643.11
+
 4.2 Erziehungsberechtigte
 § 25
 Unterrichtsbesuche
@@ -480,15 +523,6 @@ Elternabende
 1
 Die Erziehungsberechtigten eines Drittels der Schülerinnen und Schüler einer
 Klasse können von der Klassenlehrerin oder dem Klassenlehrer die Durchführung eines Elternabends verlangen.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0985
-
-10
-
-643.11
-
 § 27
 Informationspflicht
 1
@@ -526,15 +560,6 @@ b.
 weitere Rechte und Pflichten der Mitglieder;
 c.
 die Leitung und das Protokoll;
-d.
-den allfälligen Beizug weiterer Personen, insbesondere des nichtunterrichtenden Schulpersonals;
-e.
-die Wahl der Lehrerinnen- und Lehrervertretung im Schulrat.
-§ 31
-Fachkonvente
-1
-Die Lehrerinnen und Lehrer der Gymnasien koordinieren ihre Aufgaben in
-Fachkonventen.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -543,6 +568,19 @@ GS 34.0985
 11
 
 643.11
+
+d.
+
+den allfälligen Beizug weiterer Personen, insbesondere des nichtunterrichtenden Schulpersonals;
+die Wahl der Lehrerinnen- und Lehrervertretung im Schulrat.
+
+e.
+
+§ 31
+Fachkonvente
+1
+Die Lehrerinnen und Lehrer der Gymnasien koordinieren ihre Aufgaben in
+Fachkonventen.
 
 5 Leitung und Aufsicht
 5.1 Schulleitung
@@ -581,6 +619,14 @@ Bei einer mehrköpfigen Schulleitung bestimmt der Schulrat deren Vorsitz
 Der Lehrerinnen- und Lehrerkonvent hat in Bezug auf den Vorsitz der Schulleitung ein Vorschlagsrecht.
 4
 Im Übrigen konstituiert sich die Schulleitung selbst.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0985
+
+12
+
+643.11
+
 § 34
 Pflichtenheft
 1
@@ -595,17 +641,9 @@ sie besucht die Lehrerinnen und Lehrer im Unterricht;
 d.
 sie führt die Mitarbeiterinnen- und Mitarbeitergespräche durch und führt
 die Personalakten;
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0985
-
-643.11
-
-12
 e.
-f.
-
 sie sorgt in Konfliktfällen für einen korrekten Verfahrensablauf;
+f.
 sie arbeitet zusammen mit dem Lehrerinnen- und Lehrerkonvent das
 Schulprogramm und schulinterne Erlasse aus und hat dabei die Federführung;
 g.
@@ -642,7 +680,15 @@ r.
 sie erstellt zuhanden der vorgesetzten Instanzen das Budget und die Abrechnung der Schule und führt die Budgetkontrolle;
 s.
 sie leitet das Sekretariat der Schule;
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0985
+
+643.11
+
+13
 t.
+
 sie beantragt dem Schulrat die Ermahnung oder das Aussprechen einer
 Busse gegenüber den Erziehungsberechtigten.
 2
@@ -651,19 +697,11 @@ Der Aufgabenkatalog kann nach den Bedürfnissen und Schulen ergänzt werden.
 
 …
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0985
-
-643.11
-
-13
 5.2 Schulrat
 § 36
 Zusammensetzung
 1
 Der Schulrat setzt sich aus 7 Mitgliedern zusammen.
-
 § 37
 Aufgaben
 1
@@ -696,11 +734,6 @@ Lehrerinnen- und Lehrervertretung
 1
 Die Vertretung der Lehrerinnen und Lehrer im Schulrat besteht aus 1 bis
 2 Personen, die für eine Amtszeit von 2 Jahren gewählt werden. Eine Wieder wahl ist möglich.
-§ 41
-Schülerinnen- und Schülervertretung
-1
-Die Schülerinnen- und Schülervertretung im Schulrat besteht aus 1 bis 2 Personen, die für eine Amtszeit von einem Jahr gewählt werden. Eine Wiederwahl
-ist möglich.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -709,6 +742,12 @@ GS 34.0985
 14
 
 643.11
+
+§ 41
+Schülerinnen- und Schülervertretung
+1
+Die Schülerinnen- und Schülervertretung im Schulrat besteht aus 1 bis 2 Personen, die für eine Amtszeit von einem Jahr gewählt werden. Eine Wiederwahl
+ist möglich.
 
 6 Disziplinarwesen
 § 42 *
@@ -721,9 +760,7 @@ b.
 zusätzliche Hausaufgaben,
 c.
 kurze Wegweisung vom Unterricht,
-*
-d.
-Zusatzarbeit innerhalb der Unterrichtszeit,
+d. * Zusatzarbeit innerhalb der Unterrichtszeit,
 e.
 Aussprache mit den Erziehungsberechtigten bzw. mit den volljährigen
 Schülerinnen und Schülern,
@@ -746,6 +783,15 @@ des Unterrichts unzumutbar, kann die Lehrerin oder der Lehrer bei der Schulleitu
 Schülers in eine andere Klasse für die Dauer des Verfahrens beantragen. Die
 Schulleitung verfügt die sofortige provisorische Versetzung, sofern sie nach einer summarischen Prüfung des Sachverhalts zur Auffassung gelangt, dass
 eine solche gerechtfertigt ist.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0985
+
+15
+
+643.11
+
 § 43 *
 Massnahmen der Schulleitung
 1
@@ -758,20 +804,10 @@ b.
 befristeter Ausschluss von einzelnen Schulfächern;
 c.
 Schulausschluss bis zu 10 Schultagen;
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0985
-
-15
-
-643.11
-
-d. *
-e. *
-
+*
+d.
 Versetzung in eine Parallelklasse oder in eine andere Schule;
-Androhung des Antrages an den Schulrat auf definitiven Schulausschluss.
-
+e. * Androhung des Antrages an den Schulrat auf definitiven Schulausschluss.
 § 43a * Massnahmen des Schulrates
 1
 Der Schulrat kann auf Antrag der Schulleitung einen definitiven Schulausschluss anordnen.
@@ -792,7 +828,15 @@ Schülerinnen und Schülern auch die Erziehungsberechtigten anzuhören. Bei
 volljährigen Schülerinnen und Schülern werden die Eltern oder Inhaberinnen
 oder Inhaber eines vormundschaftlichen Mandats, das die persönliche Fürsorge umfasst, informiert.
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0985
+
+643.11
+
+16
 7 Schlussbestimmungen
+
 § 44
 Aufhebung bisherigen Rechts
 1
@@ -804,29 +848,24 @@ Reglement vom 20. August 20022) über die Bildung von Klassen und
 Kursen an den Gymnasien (Klassenbildungsreglement Gymnasien);
 c.
 Verordnung vom 5. Januar 1988 3) über die Typenverteilung an den Gymnasien.
-
-1) GS 29.29, SGS 643.11
-2) GS 34.617, SGS 643.111
-3) GS 29.567, SGS 643.14
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0985
-
-16
-
-643.11
-
 § 44a * Übergangsbestimmung zur Änderung vom 17. Mai 2010
 1
 Für Schülerinnen und Schüler, die im Schuljahr 2011/2012 die 3. Klasse der
-FMS besuchen, gilt § 12a in der Fassung vom 11. Mai 20041).
+FMS besuchen, gilt § 12a in der Fassung vom 11. Mai 20044).
 § 45
 Inkrafttreten
 1
 Diese Verordnung tritt am 1. August 2003 in Kraft.
 
-1) GS 35.145
+1)
+2)
+3)
+4)
+
+GS 29.29, SGS 643.11
+GS 34.617, SGS 643.111
+GS 29.567, SGS 643.14
+GS 35.145
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1264,6 +1303,266 @@ aufgehoben
 
 wg. GS 38.147
 
+28.01.2014
+
+01.01.2015
+
+§8
+
+Titel geändert
+
+GS 2014.010
+
+28.01.2014
+
+01.01.2015
+
+§ 8 Abs. 1
+
+geändert
+
+GS 2014.010
+
+28.01.2014
+
+01.01.2015
+
+§ 8 Abs. 1, lit. a.
+
+geändert
+
+GS 2014.010
+
+28.01.2014
+
+01.01.2015
+
+§ 8 Abs. 1, lit. b.
+
+geändert
+
+GS 2014.010
+
+28.01.2014
+
+01.01.2015
+
+§ 8 Abs. 1, lit. c.
+
+geändert
+
+GS 2014.010
+
+28.01.2014
+
+01.01.2015
+
+§ 8 Abs. 1, lit. d.
+
+geändert
+
+GS 2014.010
+
+28.01.2014
+
+01.01.2015
+
+§ 8 Abs. 1, lit. e.
+
+geändert
+
+GS 2014.010
+
+28.01.2014
+
+01.01.2015
+
+§ 8 Abs. 1, lit. f.
+
+eingefügt
+
+GS 2014.010
+
+28.01.2014
+
+01.01.2015
+
+§ 8 Abs. 1, lit. g.
+
+eingefügt
+
+GS 2014.010
+
+28.01.2014
+
+01.01.2015
+
+§ 8 Abs. 1, lit. h.
+
+eingefügt
+
+GS 2014.010
+
+28.01.2014
+
+01.01.2015
+
+§ 8 Abs. 1, lit. i.
+
+eingefügt
+
+GS 2014.010
+
+28.01.2014
+
+01.01.2015
+
+§ 8 Abs. 1, lit. j.
+
+eingefügt
+
+GS 2014.010
+
+28.01.2014
+
+01.01.2015
+
+§ 8 Abs. 2
+
+eingefügt
+
+GS 2014.010
+
+28.01.2014
+
+01.01.2015
+
+§ 8 Abs. 3
+
+eingefügt
+
+GS 2014.010
+
+28.01.2014
+
+01.01.2015
+
+§ 8a
+
+eingefügt
+
+GS 2014.010
+
+28.01.2014
+
+01.01.2015
+
+§ 9 Abs. 1
+
+geändert
+
+GS 2014.010
+
+28.01.2014
+
+01.01.2015
+
+§ 9 Abs. 2
+
+geändert
+
+GS 2014.010
+
+28.01.2014
+
+01.01.2015
+
+§ 9 Abs. 2, lit. a.
+
+aufgehoben
+
+GS 2014.010
+
+28.01.2014
+
+01.01.2015
+
+§ 9 Abs. 2, lit. b.
+
+aufgehoben
+
+GS 2014.010
+
+28.01.2014
+
+01.01.2015
+
+§ 9 Abs. 3
+
+aufgehoben
+
+GS 2014.010
+
+28.01.2014
+
+01.01.2015
+
+§ 9 Abs. 4
+
+aufgehoben
+
+GS 2014.010
+
+28.01.2014
+
+01.01.2015
+
+§ 10
+
+Titel geändert
+
+GS 2014.010
+
+28.01.2014
+
+01.01.2015
+
+§ 10 Abs. 1
+
+geändert
+
+GS 2014.010
+
+28.01.2014
+
+01.01.2015
+
+§ 10 Abs. 2
+
+eingefügt
+
+GS 2014.010
+
+28.01.2014
+
+01.01.2015
+
+§ 10 Abs. 3
+
+eingefügt
+
+GS 2014.010
+
+28.01.2014
+
+01.01.2015
+
+§ 10 Abs. 4
+
+eingefügt
+
+GS 2014.010
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0985
@@ -1363,6 +1662,156 @@ totalrevidiert
 
 GS 37.530
 
+§8
+
+28.01.2014
+
+01.01.2015
+
+Titel geändert
+
+GS 2014.010
+
+§ 8 Abs. 1
+
+28.01.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.010
+
+§ 8 Abs. 1, lit. a.
+
+28.01.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.010
+
+§ 8 Abs. 1, lit. b.
+
+28.01.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.010
+
+§ 8 Abs. 1, lit. c.
+
+28.01.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.010
+
+§ 8 Abs. 1, lit. d.
+
+28.01.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.010
+
+§ 8 Abs. 1, lit. e.
+
+28.01.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.010
+
+§ 8 Abs. 1, lit. f.
+
+28.01.2014
+
+01.01.2015
+
+eingefügt
+
+GS 2014.010
+
+§ 8 Abs. 1, lit. g.
+
+28.01.2014
+
+01.01.2015
+
+eingefügt
+
+GS 2014.010
+
+§ 8 Abs. 1, lit. h.
+
+28.01.2014
+
+01.01.2015
+
+eingefügt
+
+GS 2014.010
+
+§ 8 Abs. 1, lit. i.
+
+28.01.2014
+
+01.01.2015
+
+eingefügt
+
+GS 2014.010
+
+§ 8 Abs. 1, lit. j.
+
+28.01.2014
+
+01.01.2015
+
+eingefügt
+
+GS 2014.010
+
+§ 8 Abs. 2
+
+28.01.2014
+
+01.01.2015
+
+eingefügt
+
+GS 2014.010
+
+§ 8 Abs. 3
+
+28.01.2014
+
+01.01.2015
+
+eingefügt
+
+GS 2014.010
+
+§ 8a
+
+28.01.2014
+
+01.01.2015
+
+eingefügt
+
+GS 2014.010
+
 § 9 Abs. 1
 
 14.02.2012
@@ -1372,6 +1821,46 @@ GS 37.530
 geändert
 
 GS 37.833
+
+§ 9 Abs. 1
+
+28.01.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.010
+
+§ 9 Abs. 2
+
+28.01.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.010
+
+§ 9 Abs. 2, lit. a.
+
+28.01.2014
+
+01.01.2015
+
+aufgehoben
+
+GS 2014.010
+
+§ 9 Abs. 2, lit. b.
+
+28.01.2014
+
+01.01.2015
+
+aufgehoben
+
+GS 2014.010
 
 § 9 Abs. 3
 
@@ -1383,6 +1872,16 @@ geändert
 
 GS 37.833
 
+§ 9 Abs. 3
+
+28.01.2014
+
+01.01.2015
+
+aufgehoben
+
+GS 2014.010
+
 § 9 Abs. 4
 
 14.02.2012
@@ -1393,6 +1892,16 @@ eingefügt
 
 GS 37.833
 
+§ 9 Abs. 4
+
+28.01.2014
+
+01.01.2015
+
+aufgehoben
+
+GS 2014.010
+
 § 10
 
 14.02.2012
@@ -1402,6 +1911,73 @@ GS 37.833
 totalrevidiert
 
 GS 37.833
+
+§ 10
+
+28.01.2014
+
+01.01.2015
+
+Titel geändert
+
+GS 2014.010
+
+§ 10 Abs. 1
+
+28.01.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.010
+
+§ 10 Abs. 2
+
+28.01.2014
+
+01.01.2015
+
+eingefügt
+
+GS 2014.010
+
+§ 10 Abs. 3
+
+28.01.2014
+
+01.01.2015
+
+eingefügt
+
+GS 2014.010
+
+§ 10 Abs. 4
+
+28.01.2014
+
+01.01.2015
+
+eingefügt
+
+GS 2014.010
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0985
+
+643.11
+
+20
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
 
 § 11
 
@@ -1662,23 +2238,6 @@ GS 37.530
 eingefügt
 
 GS 36.769
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0985
-
-643.11
-
-20
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 43c
 
