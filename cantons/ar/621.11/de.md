@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "621.11"
 title: "Steuergesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/621.11/versions/1619/show_as_json"
+version: "2015-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/621.11/versions/1622/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2059"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Steuergesetz
 
-vom 21.05.2000 (Stand 01.01.2013)
+vom 21.05.2000 (Stand 01.01.2015)
 
 Die Stimmberechtigten von Appenzell Ausserrhoden,
 
@@ -328,14 +328,14 @@ beschliessen:
 
 <sup>1</sup> Als Berufskosten werden abgezogen:
 
-- a) die notwendigen Kosten für Fahrten zwischen Wohn- und Arbeitsstätte;
+- a) \* die notwendigen Kosten für Fahrten zwischen Wohn- und Arbeitsstätte bis zu einem Höchstbetrag von Fr. 6'000.–;
 - b) die notwendigen Mehrkosten für Verpflegung ausserhalb der Wohnstätte und bei Schichtarbeit;
 - c) die übrigen für die Ausübung des Berufes erforderlichen Kosten;
 - d) die mit dem Beruf zusammenhängenden Weiterbildungs- und Umschulungskosten;
 - e) \* …
 - f) die Kosten für die Wiederaufnahme einer Erwerbstätigkeit für nicht-erwerbstätige Personen, welche Kinder unter ihrer elterlichen Sorge oder Obhut persönlich betreuen oder betreuten. Die Kosten sind in der laufenden oder den zwei folgenden Steuerperioden von den Erwerbseinkünften dieser Person in Abzug zu bringen.
 
-<sup>2</sup> Für die Berufskosten gemäss Abs. 1 lit. a–c legt der Regierungsrat Pauschalansätze fest; im Falle von Abs. 1 lit. a und c steht der steuerpflichtigen Person der Nachweis höherer Kosten offen.
+<sup>2</sup> Für die Berufskosten gemäss Abs. 1 lit. a–c legt der Regierungsrat Pauschalansätze fest; im Falle von Abs. 1 lit. c steht der steuerpflichtigen Person der Nachweis höherer Kosten offen. \*
 
 ###### Art. 30 3. Selbständige Erwerbstätigkeit a) Allgemeines
 
@@ -738,7 +738,7 @@ beschliessen:
 
 <sup>2</sup> … \*
 
-<sup>3</sup> Die in Abs. 1 lit. d bis lit. h und lit. j genannten juristischen Personen unterliegen jedoch in dem Fall der Grundstückgewinnsteuer. \*
+<sup>3</sup> Die in Abs. 1 lit. d bis lit. h und lit. j genannten juristischen Personen unterliegen jedoch in jedem Fall der Grundstückgewinnsteuer. \*
 
 ###### Art. 67 IX. Steuererleichterung
 
@@ -847,7 +847,7 @@ beschliessen:
 
 ###### Art. 77 \* III. Steuerberechnung 1. Kapitalgesellschaften und Genossenschaften
 
-<sup>1</sup> Der steuerbare Gewinn von Kapitalgesellschaften und Genossenschaften wird gesamthaft mit 6 Prozent besteuert.
+<sup>1</sup> Der steuerbare Gewinn von Kapitalgesellschaften und Genossenschaften wird gesamthaft mit 6.5 Prozent besteuert. \*
 
 ###### Art. 78 2. Beteiligungsgesellschaften a) Grundsatz
 
@@ -944,10 +944,10 @@ beschliessen:
 
 ###### Art. 90 II. Steuerberechnung
 
-<sup>1</sup> Die Kapitalsteuer beträgt für:
+<sup>1</sup> Die Kapitalsteuer beträgt: \*
 
-- a) \* für Holding- und Verwaltungsgesellschaften gesamthaft 0,15 Promille des steuerbaren Eigenkapitals, mindestens aber Fr. 300.–;
-- b) für die anderen juristischen Personen eine einfache Steuer von 0,1 Promille des steuerbaren Eigenkapitals, mindestens aber eine Steuer von Fr. 300.–.
+- a) \* für Holding- und Verwaltungsgesellschaften gesamthaft 0,15 Promille des steuerbaren Eigenkapitals, mindestens aber Fr. 900.–;
+- b) \* für die anderen juristischen Personen eine einfache Steuer von 0,1 Promille des steuerbaren Eigenkapitals, mindestens aber eine Steuer von Fr. 900.–.
 
 <sup>2</sup> Für Beteiligungsgesellschaften ermässigt sich die Steuer auf dem Eigenkapital im Verhältnis der Beteiligungen zu den gesamten Aktiven.
 
@@ -1738,7 +1738,7 @@ beschliessen:
 
 ###### Art. 188 Voraussetzungen
 
-<sup>1</sup> Der Einspracheentscheid kann innert 30 Tagen nach Eröffnung beim Verwaltungsgericht schriftlich mit Beschwerde angefochten werden. Die Beschwerde hat einen Antrag zu enthalten und ist zu begründen. Der angefochtene Entscheid ist beizulegen.
+<sup>1</sup> Der Einspracheentscheid kann innert 30 Tagen nach Eröffnung beim Obergericht schriftlich mit Beschwerde angefochten werden. Die Beschwerde hat einen Antrag zu enthalten und ist zu begründen. Der angefochtene Entscheid ist beizulegen.
 
 <sup>2</sup> Die Gemeinde kann Beschwerde erheben, wenn sie Einsprache erhoben hat.
 
@@ -1769,7 +1769,7 @@ beschliessen:
 
 ###### Art. 191 3. Rechtsmittel
 
-<sup>1</sup> Gegen den Entscheid über ein Revisionsbegehren oder den bei Gutheissung neu gefällten Entscheid kann Beschwerde an das Verwaltungsgericht erhoben werden.
+<sup>1</sup> Gegen den Entscheid über ein Revisionsbegehren oder den bei Gutheissung neu gefällten Entscheid kann Beschwerde an das Obergericht erhoben werden.
 
 <sup>2</sup> Die Erhebung einer Einsprache ist ausgeschlossen.
 
@@ -1777,7 +1777,7 @@ beschliessen:
 
 <sup>1</sup> Rechnungsfehler und Schreibversehen in rechtskräftigen Entscheiden können innert fünf Jahren nach Mitteilung auf Antrag oder von Amtes wegen von der Behörde, der sie unterlaufen sind, berichtigt werden.
 
-<sup>2</sup> Gegen die Berichtigung oder ihre Ablehnung kann Beschwerde an das Verwaltungsgericht erhoben werden.
+<sup>2</sup> Gegen die Berichtigung oder ihre Ablehnung kann Beschwerde an das Obergericht erhoben werden.
 
 ###### Art. 193 III. Nachsteuer 1. Ordentliche Nachbesteuerung \*
 
@@ -1915,13 +1915,13 @@ beschliessen:
 
 <sup>2</sup> Erben, Erbschaftsverwalter, Willensvollstrecker, Vermächtnisnehmer und andere mit der Teilung des Nachlasses betraute Personen müssen die Steuerbeträge von den Zuwendungen vor deren Ausrichtung abziehen.
 
-###### Art. 208 VI. Zahlungsfrist, Verzugszins und Vergütung
+###### Art. 208 VI. Zahlungsfrist und Verzugszins \*
 
 <sup>1</sup> Für Beträge, die mit der Akontozahlungsverfügung oder der Schlussrechnung in Rechnung gestellt werden, wird eine Zahlungsfrist von 30 Tagen gewährt. \*
 
 <sup>2</sup> Auf dem Steuerbetrag wird nach Ablauf der Zahlungsfrist, ungeachtet eines allfälligen Einsprache- oder Beschwerdeverfahrens, ein Verzugszins geschuldet.
 
-<sup>3</sup> Soweit der Bezug der Einkommens- und Vermögenssteuern in Raten erfolgt, wird zusätzlich eine Vergütung gewährt, wenn der ganze Steuerbetrag mit der ersten Rate bezahlt wird.
+<sup>3</sup> … \*
 
 ###### Art. 209 VII. Verzicht wegen Geringfügigkeit
 
@@ -1987,7 +1987,7 @@ beschliessen:
 
 <sup>2</sup> Die Sicherstellung muss in Geld, durch Hinterlegung sicherer, marktgängiger Wertschriften oder durch Bürgschaft geleistet werden.
 
-<sup>3</sup> Die steuerpflichtige Person kann gegen die Sicherstellungsverfügung innert 30 Tagen Beschwerde beim Einzelrichter des Verwaltungsgerichts führen.
+<sup>3</sup> Die steuerpflichtige Person kann gegen die Sicherstellungsverfügung innert 30 Tagen Beschwerde beim Einzelrichter des Obergerichts führen.
 
 <sup>4</sup> Die Beschwerde hemmt die Vollstreckung der Sicherstellungsverfügung nicht.
 
@@ -2005,7 +2005,7 @@ beschliessen:
 
 <sup>3</sup> Das Pfandrechtsverfahren wird mit Erlass der Pfandrechtsverfügung eingeleitet.
 
-<sup>4</sup> Die Pfandrechtsverfügung kann innert 30 Tagen nach Eröffnung beim Verwaltungsgericht mit schriftlicher Beschwerde angefochten werden. Die Beschwerde hat einen Antrag zu enthalten und ist zu begründen.
+<sup>4</sup> Die Pfandrechtsverfügung kann innert 30 Tagen nach Eröffnung beim Obergericht mit schriftlicher Beschwerde angefochten werden. Die Beschwerde hat einen Antrag zu enthalten und ist zu begründen.
 
 <sup>5</sup> Die Einzelheiten des Pfandrechtsverfahrens werden durch Verordnung geregelt.
 
@@ -2023,7 +2023,7 @@ beschliessen:
 
 <sup>1</sup> Gegen den Erlassentscheid kann die steuerpflichtige Person und die Gemeinde Einsprache und Beschwerde erheben.
 
-<sup>2</sup> Über die Beschwerde entscheidet ein Einzelrichter des Verwaltungsgerichts.
+<sup>2</sup> Über die Beschwerde entscheidet ein Einzelrichter des Obergerichts.
 
 # (2.) 2. Teil: Steuern der Gemeinden und von Körperschaften
 
@@ -2137,7 +2137,7 @@ beschliessen:
 
 <sup>3</sup> Das Pfandrechtsverfahren wird mit Erlass der Pfandrechtsverfügung eingeleitet.
 
-<sup>4</sup> Die Pfandrechtsverfügung kann innert 30 Tagen nach Eröffnung beim Verwaltungsgericht mit schriftlicher Beschwerde angefochten werden. Die Beschwerde hat einen Antrag zu enthalten und ist zu begründen.
+<sup>4</sup> Die Pfandrechtsverfügung kann innert 30 Tagen nach Eröffnung beim Obergericht mit schriftlicher Beschwerde angefochten werden. Die Beschwerde hat einen Antrag zu enthalten und ist zu begründen.
 
 <sup>5</sup> Die Einzelheiten des Pfandrechtsverfahrens werden durch Verordnung geregelt.
 
@@ -2145,7 +2145,7 @@ beschliessen:
 
 <sup>1</sup> Gegen die Veranlagungsverfügung kann beim Gemeinderat Einsprache erhoben werden.
 
-<sup>2</sup> Gegen den Entscheid des Gemeinderates kann Beschwerde beim Verwaltungsgericht erhoben werden.
+<sup>2</sup> Gegen den Entscheid des Gemeinderates kann Beschwerde beim Obergericht erhoben werden.
 
 ## (2.4.) 4. Steuern von öffentlich-rechtlichen Körperschaften
 
@@ -2276,7 +2276,7 @@ beschliessen:
 
 <sup>2</sup> Handelt es sich beim Gegenstand des Strafverfahrens nicht um einen Bagatellfall und bietet dieser in tatsächlicher oder rechtlicher Hinsicht Schwierigkeiten, denen die angeschuldigte Person nicht gewachsen ist, wird dieser auf ihr Begehren hin eine amtliche Verteidigung bestellt, wenn sie nicht über die Mittel zur Bezahlung der daraus erwachsenden Kosten verfügt.
 
-<sup>3</sup> Über das Begehren um Bestellung einer amtlichen Verteidigung entscheidet die Kantonale Steuerverwaltung und auf Beschwerde hin der Einzelrichter des Verwaltungsgerichts.
+<sup>3</sup> Über das Begehren um Bestellung einer amtlichen Verteidigung entscheidet die Kantonale Steuerverwaltung und auf Beschwerde hin der Einzelrichter des Obergerichts.
 
 ###### Art. 254 c) Übersetzung
 
@@ -2319,9 +2319,9 @@ beschliessen:
 
 <sup>2</sup> Die Verjährung wird durch jede Strafverfolgungshandlung gegenüber der steuerpflichtigen Person oder gegenüber einer der in Art. 245 genannten Personen unterbrochen. Die Unterbrechung wirkt sowohl gegenüber der steuerpflichtigen Person wie gegenüber diesen anderen Personen. Mit jeder Unterbrechung beginnt die Verjährungsfrist neu zu laufen; sie kann aber insgesamt nicht um mehr als die Hälfte ihrer ursprünglichen Dauer verlängert werden.
 
-###### Art. 261 5. Gerichtliche Beurteilung durch das Verwaltungsgericht a) Einsprache
+###### Art. 261 5. Gerichtliche Beurteilung durch das Obergericht a) Einsprache
 
-<sup>1</sup> Die angeschuldigte Person und die Gemeinde können innert 30 Tagen seit Zustellung der Strafverfügung bei der Kantonalen Steuerverwaltung schriftlich Beurteilung durch das Verwaltungsgericht verlangen. Hat die Gemeinde die Strafverfügung erlassen, ist die Einsprache bei dieser zu erheben. Die Gemeinde kann eine Beurteilung durch das Verwaltungsgericht auch bei einer Einstellungsverfügung verlangen, wenn die Strafverfügung oder die Einstellungsverfügung durch die Kantonale Steuerverwaltung erlassen wurde.
+<sup>1</sup> Die angeschuldigte Person und die Gemeinde können innert 30 Tagen seit Zustellung der Strafverfügung bei der Kantonalen Steuerverwaltung schriftlich Beurteilung durch das Obergericht verlangen. Hat die Gemeinde die Strafverfügung erlassen, ist die Einsprache bei dieser zu erheben. Die Gemeinde kann eine Beurteilung durch das Obergericht auch bei einer Einstellungsverfügung verlangen, wenn die Strafverfügung oder die Einstellungsverfügung durch die Kantonale Steuerverwaltung erlassen wurde.
 
 <sup>2</sup> Stellt die Gemeinde ein Begehren um gerichtliche Beurteilung, muss dieses einen Antrag und eine Begründung enthalten.
 
@@ -2331,7 +2331,7 @@ beschliessen:
 
 ###### Art. 262 b) Überweisung der Akten
 
-<sup>1</sup> Das Begehren um gerichtliche Beurteilung wird mit den Akten unverzüglich an das Verwaltungsgericht überwiesen.
+<sup>1</sup> Das Begehren um gerichtliche Beurteilung wird mit den Akten unverzüglich an das Obergericht überwiesen.
 
 ###### Art. 263 c) Anklage
 
@@ -2342,19 +2342,19 @@ beschliessen:
 
 ###### Art. 264 d) Vorbereitung der Hauptverhandlung
 
-<sup>1</sup> Das Verwaltungsgericht trifft von sich aus oder auf Antrag einer Partei die nötigen Vorkehren zur Ergänzung der Untersuchung.
+<sup>1</sup> Das Obergericht trifft von sich aus oder auf Antrag einer Partei die nötigen Vorkehren zur Ergänzung der Untersuchung.
 
 ###### Art. 265 e) Hauptverhandlung
 
-<sup>1</sup> Die Verhandlung ist mündlich und öffentlich. Zur Wahrung wesentlicher öffentlicher oder privater Interessen kann das Verwaltungsgericht von sich aus oder auf Antrag einer Partei die Öffentlichkeit von den Verhandlungen ganz oder teilweise ausschliessen.
+<sup>1</sup> Die Verhandlung ist mündlich und öffentlich. Zur Wahrung wesentlicher öffentlicher oder privater Interessen kann das Obergericht von sich aus oder auf Antrag einer Partei die Öffentlichkeit von den Verhandlungen ganz oder teilweise ausschliessen.
 
 ###### Art. 266 f) Erscheinungspflicht der angeschuldigten Person
 
-<sup>1</sup> Die angeschuldigte Person hat persönlich vor dem Verwaltungsgericht zu erscheinen. Die Präsidentin oder der Präsident kann das persönliche Erscheinen aus wichtigen Gründen erlassen.
+<sup>1</sup> Die angeschuldigte Person hat persönlich vor dem Obergericht zu erscheinen. Die Präsidentin oder der Präsident kann das persönliche Erscheinen aus wichtigen Gründen erlassen.
 
 <sup>2</sup> Bleibt die angeschuldigte Person der Verhandlung fern, ohne dass ihr das persönliche Erscheinen erlassen worden ist, wird Rückzug ihres Begehrens um gerichtliche Beurteilung angenommen.
 
-<sup>3</sup> War die angeschuldigte Person unverschuldet verhindert, an der Hauptverhandlung teilzunehmen, kann sie beim Verwaltungsgericht innert 30 Tagen seit Wegfall des Hindernisses erneut das Begehren um gerichtliche Beurteilung stellen.
+<sup>3</sup> War die angeschuldigte Person unverschuldet verhindert, an der Hauptverhandlung teilzunehmen, kann sie beim Obergericht innert 30 Tagen seit Wegfall des Hindernisses erneut das Begehren um gerichtliche Beurteilung stellen.
 
 ###### Art. 267 g) Bezug und Verteilung
 
@@ -2707,6 +2707,14 @@ Lf. Nr. / Abl. 1164
 | 29.10.2012 | 01.01.2013 | Art. 167 Abs. 1, d) | eingefügt | 1238 / 2012 S. 1298 |
 | 29.10.2012 | 01.01.2013 | Art. 175 Abs. 1, i) | eingefügt | 1238 / 2012 S. 1298 |
 | 29.10.2012 | 01.01.2013 | Art. 200 Abs. 4 | geändert | 1206 / 2012, S. 246 |
+| 16.06.2014 | 01.01.2015 | Art. 29 Abs. 1, a) | geändert | 1266 / 2014, S. 688 |
+| 16.06.2014 | 01.01.2015 | Art. 29 Abs. 2 | geändert | 1266 / 2014, S. 688 |
+| 16.06.2014 | 01.01.2015 | Art. 77 Abs. 1 | geändert | 1266 / 2014, S. 688 |
+| 16.06.2014 | 01.01.2015 | Art. 90 Abs. 1 | geändert | 1266 / 2014, S. 688 |
+| 16.06.2014 | 01.01.2015 | Art. 90 Abs. 1, a) | geändert | 1266 / 2014, S. 688 |
+| 16.06.2014 | 01.01.2015 | Art. 90 Abs. 1, b) | geändert | 1266 / 2014, S. 688 |
+| 16.06.2014 | 01.01.2015 | Art. 208 | Titel geändert | 1266 / 2014, S. 688 |
+| 16.06.2014 | 01.01.2015 | Art. 208 Abs. 3 | aufgehoben | 1266 / 2014, S. 688 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -2737,7 +2745,9 @@ Lf. Nr. / Abl. 1164
 | Art. 23b | 14.09.2009 | 01.01.2011 | eingefügt | 1122 / 2009, S. 1212 |
 | Art. 26 Abs. 1, f) | 20.06.2005 | 01.09.2005 | geändert | 915 / 2005, S. 162 |
 | Art. 27 Abs. 1, j) | 29.10.2012 | 01.01.2013 | eingefügt | 1238 / 2012 S. 1298 |
+| Art. 29 Abs. 1, a) | 16.06.2014 | 01.01.2015 | geändert | 1266 / 2014, S. 688 |
 | Art. 29 Abs. 1, e) | 29.10.2012 | 01.01.2013 | aufgehoben | 1238 / 2012 S. 1298 |
+| Art. 29 Abs. 2 | 16.06.2014 | 01.01.2015 | geändert | 1266 / 2014, S. 688 |
 | Art. 30 Abs. 2, d) | 21.10.2007 | 01.01.2008 | geändert | 991 / 2007, S. 451, 829, 855 |
 | Art. 30 Abs. 2, f) | 29.10.2012 | 01.01.2013 | aufgehoben | 1238 / 2012 S. 1298 |
 | Art. 30 Abs. 3 | 20.06.2005 | 01.09.2005 | eingefügt | 915 / 2005, S. 162 |
@@ -2808,6 +2818,7 @@ Lf. Nr. / Abl. 1164
 | Art. 76 | 21.10.2007 | 01.01.2008 | Titel geändert | 991 / 2007, S. 451, 829, 855 |
 | Art. 76 Abs. 3 | 21.10.2007 | 01.01.2008 | geändert | 991 / 2007, S. 451, 829, 855 |
 | Art. 77 | 21.10.2007 | 01.01.2008 | totalrevidiert | 991 / 2007, S. 451, 829, 855 |
+| Art. 77 Abs. 1 | 16.06.2014 | 01.01.2015 | geändert | 1266 / 2014, S. 688 |
 | Art. 78 Abs. 1 | 14.09.2009 | 01.01.2011 | geändert | 1122 / 2009, S. 1212 |
 | Art. 79 Abs. 1 | 14.09.2009 | 01.01.2011 | geändert | 1122 / 2009, S. 1212 |
 | Art. 79 Abs. 2, b) | 14.09.2009 | 01.01.2011 | geändert | 1122 / 2009, S. 1212 |
@@ -2823,7 +2834,10 @@ Lf. Nr. / Abl. 1164
 | Art. 87 Abs. 1 | 14.09.2009 | 01.01.2010 | geändert | 1122 / 2009, S. 1212 |
 | Art. 89 | 21.10.2007 | 01.01.2008 | Titel geändert | 991 / 2007, S. 451, 829, 855 |
 | Art. 89 Abs. 1, b) | 21.10.2007 | 01.01.2008 | geändert | 991 / 2007, S. 451, 829, 855 |
+| Art. 90 Abs. 1 | 16.06.2014 | 01.01.2015 | geändert | 1266 / 2014, S. 688 |
 | Art. 90 Abs. 1, a) | 21.10.2007 | 01.01.2008 | geändert | 991 / 2007, S. 451, 829, 855 |
+| Art. 90 Abs. 1, a) | 16.06.2014 | 01.01.2015 | geändert | 1266 / 2014, S. 688 |
+| Art. 90 Abs. 1, b) | 16.06.2014 | 01.01.2015 | geändert | 1266 / 2014, S. 688 |
 | Art. 90 Abs. 3 | 21.10.2007 | 01.01.2008 | geändert | 991 / 2007, S. 451, 829, 855 |
 | Art. 91 | 14.09.2009 | 01.01.2010 | totalrevidiert | 1122 / 2009, S. 1212 |
 | Art. 96 Abs. 4 | 21.10.2007 | 01.01.2008 | aufgehoben | 991 / 2007, S. 451, 829, 855 |
@@ -2859,7 +2873,9 @@ Lf. Nr. / Abl. 1164
 | Art. 204 Abs. 4 | 14.09.2009 | 01.01.2010 | eingefügt | 1122 / 2009, S. 1212 |
 | Art. 205 Abs. 2 | 14.09.2009 | 01.01.2010 | geändert | 1122 / 2009, S. 1212 |
 | Art. 205 Abs. 3 | 14.09.2009 | 01.01.2010 | eingefügt | 1122 / 2009, S. 1212 |
+| Art. 208 | 16.06.2014 | 01.01.2015 | Titel geändert | 1266 / 2014, S. 688 |
 | Art. 208 Abs. 1 | 14.09.2009 | 01.01.2010 | geändert | 1122 / 2009, S. 1212 |
+| Art. 208 Abs. 3 | 16.06.2014 | 01.01.2015 | aufgehoben | 1266 / 2014, S. 688 |
 | Art. 210 Abs. 1 | 14.09.2009 | 01.01.2010 | geändert | 1122 / 2009, S. 1212 |
 | Art. 217 | 14.09.2009 | 01.01.2010 | totalrevidiert | 1122 / 2009, S. 1212 |
 | Art. 220 | 20.06.2005 | 01.09.2005 | totalrevidiert | 915 / 2005, S. 162 |
