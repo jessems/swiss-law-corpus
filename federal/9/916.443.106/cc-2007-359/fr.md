@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordonnance du DFI du 16 mai 2007 sur le contrôle de l'importation et du transit d'animaux et de produits animaux (Ordonnance sur les contrôles OITE)"
 lang: "fr"
-version: "2014-12-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20141218/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20141218-fr-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20150101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ d’animaux et de produits animaux
 916.443.106
 
 (Ordonnance sur les contrôles OITE)
-du 16 mai 2007 (Etat le 18 décembre 2014)
+du 16 mai 2007 (Etat le 1er janvier 2015)
 
 Département fédéral de l’intérieur (DFI),1
 vu les art. 39, al. 1, et 52, al. 2, let. a, de l’ordonnance du 18 avril 2007 concernant
@@ -198,8 +198,8 @@ JO L 116 du 4.5.2007, p. 9; modifiée en dernier lieu par la D d’exécution 20
 JO L 21 du 24.1.2012, p. 1.
 Introduit par le ch. I de l’O du DFI du 27 août 2008, en vigueur depuis le 1er oct. 2008
 (RO 2008 4443).
-Introduit par le ch. I de l’O du DFI du 8 avr. 2009, en vigueur depuis le 1er mai 2009
-(RO 2009 1619).
+Introduit par le ch. I de l’O du DFI du 8 avr. 2009, en vigueur depuis le 1er mai 2009 (RO
+2009 1619).
 Les mod. peuvent être consultées au RO 2007 2717.
 Abrogé par le ch. I de l’O du DFI du 31 oct. 2008, avec effet au 1er janv. 2009
 (RO 2008 5273).
@@ -260,16 +260,16 @@ ch. I des O de l’OSAV du 29 mars 2012 (RO 2012 1607), du 11 juin 2012
 (RO 2013 801), du 26 mars 2013 (RO 2013 1061), du 26 juin 2013 (RO 2013 2129), du
 15 juil. 2013 (RO 2013 2343), du 6 août 2013 (RO 2013 2487), du 14 août 2013
 (RO 2013 2697), du 30 sept. 2013 (RO 2013 3265), du 6 nov. 2013 (RO 2013 4005), du
-11 nov. 2013 (RO 2013 4089), du 13 nov. 2013 (RO 2013 4093), du 11 déc. 2013
-(RO 2013 5345), du 7 janv. 2014 (RO 2014 203), du 24 janv. 2014 (RO 2014 391), du
-18 fév. 2014 (RO 2014 509), du 13 mars 2014 (RO 2014 705), du 2 avr. 2014
-(RO 2011 873), du 15 mai 2014 (RO 2014 1209), du 26 mai 2014 (RO 2014 1265), du
-12 juin 2014 (RO 2014 1711), du 19 juin 2014 (RO 2014 1887), du 15 juil. 2014
-(RO 2014 2377), du 16 juil. 2014 (RO 2014 2379) et du 30 juil. 2014 (RO 2014 2469), du
-6 août 2014 (RO 2014 2497), du 15 sept. 2014 (RO 2014 3017), du 24 sept. 2014
-(RO 2014 3139), du 7 oct. 2014 (RO 2014 3191), du 10 nov. 2014 (RO 2014 4051), du
-2 déc. 2014 (RO 2014 4413), du 10 déc. 2014 (RO 2014 4679) et du 17 déc. 2014, en
-vigueur depuis le 18 déc. 2014 (RO 2014 4683).
+11 nov. 2013 (RO 2013 4089), du 11 déc. 2013 (RO 2013 5345), du 7 janv. 2014
+(RO 2014 203), du 24 janv. 2014 (RO 2014 391), du 18 fév. 2014 (RO 2014 509), du
+13 mars 2014 (RO 2014 705), du 2 avr. 2014 (RO 2014 873), du 15 mai 2014
+(RO 2014 1209), du 26 mai 2014 (RO 2014 1265), du 12 juin 2014 (RO 2014 1711), du
+15 juil. 2014 (RO 2014 2377), du 16 juil. 2014 (RO 2014 2379), du 30 juil. 2014
+(RO 2014 2469), du 6 août 2014 (RO 2014 2497), du 15 sept. 2014 (RO 2014 3017), du
+24 sept. 2014 (RO 2014 3139), du 7 oct. 2014 (RO 2014 3191), du 10 nov. 2014
+(RO 2014 4051), du 2 déc. 2014 (RO 2014 4413), du 10 déc. 2014 (RO 2014 4679),
+du 17 déc. 2014 (RO 2014 4683) et du 4 déc. 2014, en vigueur depuis le 1er janv. 2015
+(RO 2014 4517).
 
 O du DFI sur les contrôles OITE
 
@@ -367,8 +367,8 @@ Décision d’exécution 2011/630/UE de la Commission du
 20 septembre 2011 relative aux importations dans l’Union de
 sperme d’animaux domestiques de l’espèce bovine, JO L 247
 du 24.9.2011, p. 32;
-modifiée en dernier lieu par le règlement (UE) no 519/2013,
-JO L 158 du 10.6.2013, p. 74.
+modifiée en dernier lieu par la décision d’exécution
+2014/199/UE, JO L 108 du 11.4.2014, p. 56.
 
 7. sperme de porcs
 domestiques
@@ -387,7 +387,7 @@ relative aux importations dans l’Union de sperme, d’ovules et
 d’embryons d’ovins et de caprins, JO L 228 du 31.8.2010,
 p. 74;
 modifiée en dernier lieu par la décision d’exécution
-2013/470/UE, JO L 252 du 24.9.2013, p. 32.
+2014/802/UE, JO L 331 du 18.11.2014, p. 28.
 
 9. ovules et embryons de
 l’espèce porcine
@@ -668,7 +668,7 @@ relative aux importations dans l’Union de sperme, d’ovules et
 d’embryons d’ovins et de caprins, JO L 228 du 31.8.2010,
 p. 74;
 modifiée en dernier lieu par la décision d’exécution
-2013/470/UE, JO L 252 du 24.9.2013, p. 32.
+2014/802/UE, JO L 331 du 18.11.2014, p. 28.
 Directive 92/65/CEE du Conseil du 13 juillet 1992 définissant
 les conditions de police sanitaire régissant les échanges et les
 importations dans la Communauté d’animaux, de spermes,
@@ -860,8 +860,8 @@ Décision d’exécution 2011/630/UE de la Commission du
 20 septembre 2011 relative aux importations dans l’Union de
 sperme d’animaux domestiques de l’espèce bovine, JO L 247
 du 24.9.2011, p. 32.
-modifiée en dernier lieu par le règlement (UE) no 519/2013,
-JO L 158 du 10.6.2013, p. 74.
+modifiée en dernier lieu par la décision d’exécution
+2014/199/UE, JO L 108 du 11.4.2014, p. 56.
 Décision 2005/290/CE de la Commission du 4 avril 2005
 établissant des certificats simplifiés pour l’importation de
 sperme de l’espèce bovine et de viandes fraîches de l’espèce
@@ -1154,7 +1154,7 @@ relative aux importations dans l’Union de sperme, d’ovules et
 d’embryons d’ovins et de caprins, JO L 228 du 31.8.2010,
 p. 74;
 modifiée en dernier lieu par la décision d’exécution
-2013/470/UE, JO L 252 du 24.9.2013, p. 32.
+2014/802/UE, JO L 331 du 18.11.2014, p. 28.
 
 26. miel et autres produits de
 l’apiculture
