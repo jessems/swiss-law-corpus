@@ -3,14 +3,14 @@ jurisdiction: "NW"
 number: "722.1"
 title: "Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/64392/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/64394/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12339"
 format: "pdf"
 ---
 
-722.1 Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer
-(Kantonales Gewässerschutzgesetz, kGSchG) 20
+722.1 Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer (Kantonales
+Gewässerschutzgesetz, kGSchG) 20
 vom 1. April 2009 1
 Der Landrat von Nidwalden,
 gestützt auf Art. 60 der Kantonsverfassung, in Ausführung von Art. 45 des Bundesgesetzes vom 24. Januar 1991 über
@@ -66,8 +66,9 @@ Art. 6
 2. Verfahren
 
 1 Der Gemeinderat legt den Plan und das Reglement während 30 Tagen öffentlich auf. Die Auflage ist unter Hinweis
-auf die Einsprachemöglichkeit zu veröffentlichen.
-2 Innerhalb der Auflagefrist kann beim Gemeinderat schriftlich und begründet Einsprache erhoben werden.
+auf die Einwendungsmöglichkeit zu veröffentlichen. 22
+2 Während der Auflagefrist kann beim Gemeinderat schriftlich, begründet und mit Anträgen Einwendung erhoben
+werden. 22
 3 Zonenausscheidung und Reglement bedürfen der Genehmigung des Regierungsrates.
 
 Art. 7
@@ -87,11 +88,11 @@ Art. 9
 Grundwasserschutzareale
 
 1 Der Regierungsrat scheidet nach Anhörung der Gemeinden in einem Plan Areale aus, die für die künftige Nutzung
-
 und Anreicherung von Grundwasservorkommen von Bedeutung sind.
-2 Der Plan wird während 30 Tagen öffentlich aufgelegt. Die Auflage ist unter Hinweis auf die Einsprachemöglichkeit zu
-veröffentlichen.
-3 Innerhalb der Auflagefrist kann schriftlich und begründet Einsprache erhoben werden.
+2 Der Plan wird während 30 Tagen öffentlich aufgelegt. Die Auflage ist unter Hinweis auf die Einwendungsmöglichkeit
+
+zu veröffentlichen. 22
+3 Während der Auflagefrist kann schriftlich, begründet und mit Anträgen Einwendung erhoben werden. 22
 
 III.
 
@@ -177,8 +178,8 @@ Art. 16
 Nicht verschmutztes Abwasser
 
 1 Die Gemeinden sorgen nach Massgabe der Entwässerungsplanung für die Versickerung oder Ableitung des nicht
-verschmutzten Abwassers.
 
+verschmutzten Abwassers.
 2 Sie erstellen, betreiben, unterhalten, sanieren und erneuern die notwendigen Entwässerungssysteme.
 3 Die Gemeinden erteilen die Bewilligung zum Anschluss an die Ableitsysteme für nicht verschmutztes Abwasser und
 legen die bautechnischen Auflagen und Bedingungen fest.
@@ -216,8 +217,7 @@ Finanzierung
 Sanierungs- und Ersatzkosten der Abwasserbeseitigungsanlagen einmalige Anschlussbeiträge und jährlich
 wiederkehrende Betriebsbeiträge.
 2 Die Gemeinden sorgen in einem Reglement dafür, dass diese Kosten im Rahmen einer Spezialfinanzierung gemäss
-
-Art. 181 des Gemeindegesetzes 6 vollumfänglich mit Beiträgen und Gebühren im Sinne von Art. 60a GSchG 2 den
+Art. 181 des Gemeindegesetzes 23 vollumfänglich mit Beiträgen und Gebühren im Sinne von Art. 60a GSchG 2 den
 Verursacherinnen und Verursachern überbunden werden.
 3 Erstellt, betreibt, unterhält, saniert und ersetzt der Kanton Teile des öffentlichen Entwässerungs- oder
 Kanalisationssystems, haben ihm die Gemeinden die Kosten abzugelten, die aufgrund von Einleitungen der Gemeinden
@@ -297,11 +297,10 @@ die unter den mittleren Grundwasserspiegel reichen;
 
 in Grundwasserschutzzonen und -arealen sowie für Grabungen, Erdbewegungen und ähnliche Arbeiten in diesen
 Gebieten.
+3 Die Baukontrolle gemäss der Planungs- und Baugesetzgebung 10 betreffend die Einhaltung der
 
-3 Die Baukontrolle gemäss Baugesetzgebung betreffend die Einhaltung der gewässerschutzrechtlichen Vorschriften
-erfolgt durch die Gemeinden, sofern sich nicht der Kanton im Rahmen einer kantonalen Bewilligung die entsprechende
-Kontrolle vorbehalten hat.
-
+gewässerschutzrechtlichen Vorschriften erfolgt durch die Gemeinden, sofern sich nicht der Kanton im Rahmen einer
+kantonalen Bewilligung die entsprechende Kontrolle vorbehalten hat. 22
 Art. 26
 
 Sicherheitsleistung
@@ -357,15 +356,15 @@ Strafbestimmungen
 1. Allgemeines
 
 1 Unter Vorbehalt der Strafbestimmungen des Bundesrechts wird mit Busse bestraft, wer vorsätzlich oder fahrlässig
+
 gegen die Vorschriften dieses Gesetzes sowie die darauf gestützten Ausführungsbestimmungen und Verfügungen
 verstösst, insbesondere wer Tankanlagen ohne gültige Vignette oder mit offensichtlichen Mängeln befüllt.
-
 2 Mit Busse bis zu 100'000 Franken wird bestraft, wer Abwasser, das einer Vorbehandlung unterzogen werden muss,
 ohne Bewilligung in die öffentliche Kanalisation, in eine Kläranlage oder in ein Gewässer einleitet oder versickern lässt.
 3 Versuch und Gehilfenschaft sind strafbar.
 4 Art. 6 und 7 des Bundesgesetzes über das Verwaltungsstrafrecht 8 gelten auch für strafbare Handlungen nach
-
 diesem Gesetz.
+
 Art. 32
 
 2. Anzeigepflicht
@@ -436,8 +435,8 @@ a) Grundsätze
 gewährleistet, den technischen Anforderungen genügt und wirtschaftlich ist; die Abwasserbeseitigungsanlagen müssen
 zudem die vorgeschriebene Abflussqualität erreichen.
 2 Die Anlagen müssen eine bestimmte Grösse aufweisen.
-3 An Provisorien werden keine Kantonsbeiträge ausgerichtet.
 
+3 An Provisorien werden keine Kantonsbeiträge ausgerichtet.
 4 Die Kantonsbeiträge sind aufgrund der subventionsberechtigten Kosten zu ermitteln.
 
 Art. 40
@@ -526,11 +525,12 @@ Art. 50
 Aufhebung bisherigen Rechts
 
 Folgende Erlasse werden aufgehoben:
+
 1.
 
 Einführungsgesetz vom 29. April 1973 zur Bundesgesetzgebung über den Schutz der Gewässer (Kantonales
-
 Gewässerschutzgesetz) 17 ;
+
 2.
 
 Vollziehungsverordnung vom 8. Dezember 1974 zum Einführungsgesetz zur Bundesgesetzgebung über den
@@ -629,3 +629,11 @@ vom Bund genehmigt am 25. Mai 2012
 21
 
 NG 214.1
+
+22
+
+Fassung gemäss Landratsbeschluss vom 21. Mai 2014, A 2014, 874, 2227, 2228; in Kraft seit 1. Januar 2015
+
+23
+
+heute Art. 49 GemFHG, NG 171.2
