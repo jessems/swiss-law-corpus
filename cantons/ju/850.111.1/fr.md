@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "850.111.1"
 title: "Arrêté fixant les normes applicables en matière d'aide sociale"
 lang: "fr"
-version: "2013-03-01"
-source: "https://www.lexfind.ch/tolv/49270/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/49272/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9297"
 format: "pdf"
 ---
@@ -156,9 +156,9 @@ accidents
 a) Primes de
 base
 
-Art. 8 Pour l’assurance obligatoire des soins, les bénéficiaires de l’aide
-sociale ont droit à la réduction totale des primes (art. 10, lettre b, de
-l’ordonnance concernant la réduction des primes dans l’assurance-maladie2)).
+Art. 87) 1 Pour l’assurance obligatoire des soins, les bénéficiaires de l’aide
+sociale ont droit à la réduction des primes conformément à l'ordonnance
+concernant la réduction des primes dans l’assurance-maladie2).
 
 b) Participations
 et franchise
@@ -178,11 +178,22 @@ soins dentaires
 
 Art. 11 1 Les frais pour des soins dentaires simples et adéquats tels que
 définis dans les normes CSIAS sont pris en charge par l’aide sociale.
+
+2
+
+La différence entre le montant touché conformément à l'alinéa précédent et la
+prime effectivement due est prise en charge par l'aide sociale jusqu'à ce que le
+contrat d'assurance puisse être résilié.
+
 2
 
 Pour des soins dentaires non urgents dépassant le montant de 1 000 francs,
 un devis approuvé par le dentiste cantonal de confiance ou un dentiste agréé
 est requis.
+
+3
+
+850.111.1
 
 SECTION 3 : Prestations circonstancielles et suppléments d'intégration
 Prestations
@@ -190,10 +201,6 @@ circonstancielles
 
 Art. 12 Les prestations circonstancielles sont versées en raison de besoins
 particuliers en rapport avec la situation économique et familiale du bénéficiaire.
-
-3
-
-850.111.1
 
 1. Montant pour
 les repas à
@@ -243,6 +250,11 @@ utilisation d'une voiture :
 En cas de circonstances exceptionnelles dûment justifiées, il peut être pris en
 compte les frais effectifs plus élevés, pour autant qu'ils demeurent dans une
 proportion raisonnable avec le revenu obtenu.
+
+4
+
+850.111.1
+
 3. Départ de la
 commune
 
@@ -253,9 +265,6 @@ a) l'entretien pour le mois suivant le départ conformément au montant versé
 jusque-là, sous déduction des frais de l'ancien logement;
 b) les frais de déménagement;
 c) le premier loyer mensuel au nouveau domicile;
-4
-
-850.111.1
 d) les articles d’aménagement du nouveau logement immédiatement
 indispensables;
 e) à titre exceptionnel, la prise en charge de la garantie de loyer du nouveau
@@ -301,6 +310,11 @@ AVS/AI
 Art. 19 1 La commune de domicile du bénéficiaire est tenue de prendre en
 charge les cotisations minimales dues à l'AVS et à l'AI, conformément à la
 législation en la matière.
+
+5
+
+850.111.1
+
 2
 
 Les cotisations ainsi versées ne sont pas remboursables par le bénéficiaire.
@@ -313,10 +327,6 @@ Art. 20 Les frais inhérents à la participation du bénéficiaire à une mesure
 d'insertion, tels que notamment frais de déplacement, frais de garde des
 enfants et toutes autres dépenses indispensables à la bonne réalisation de la
 mesure sont pris en considération.
-
-5
-
-850.111.1
 
 8. Frais
 funéraires
@@ -371,20 +381,19 @@ suppléments d'intégration est fixé à 850 francs par mois et par ménage.
 En cas de cumul de suppléments d'intégration et de franchises sur les
 revenus provenant d'activités lucratives, le plafond maximum s'élève à 1 200
 francs par mois et par ménage.
+
+6
+
+850.111.1
+
 SECTION 4 : Mesures favorisant l'autonomie et l'intégration sociales et
 professionnelles
-
 Montant
 d'incitation
 
 Art. 25 1 La personne qui participe à une mesure d'insertion touche, en sus du
 montant maximum de l'aide matérielle auquel elle a droit, le supplément
 d'intégration prévu à l'article 22, alinéa 2.
-
-6
-
-850.111.1
-
 2
 
 Lorsque le bénéficiaire cesse son activité en raison de maladie ou d'accident
@@ -432,6 +441,10 @@ Pour les apprentis, la franchise sur les revenus est fixée à 150 francs.
 Le plafond maximum en cas de cumul des franchises sur le revenu s'élève à
 850 francs par mois et par ménage.
 
+7
+
+850.111.1
+
 4
 
 En cas de cumul de franchises sur les revenus provenant d'activités
@@ -444,11 +457,6 @@ Art. 29 1 Si l'unité d'assistance comprend un ou plusieurs mineurs, les
 revenus réalisés par eux ne sont pris en considération qu'à concurrence des
 frais qu'ils occasionnent personnellement et inscrits au budget de l'aide
 matérielle de l'unité.
-
-7
-
-850.111.1
-
 2
 
 Les prestations périodiques destinées à l'entretien des enfants, telles que les
@@ -492,8 +500,12 @@ irréguliers
 
 Art. 32 Lorsque le bénéficiaire réalise des revenus irréguliers, un éventuel
 excédent est reporté sur les mois suivants.
-SECTION 6 : Prétentions financières à l'égard de tiers
 
+8
+
+850.111.1
+
+SECTION 6 : Prétentions financières à l'égard de tiers
 Congruence
 temporelle
 
@@ -502,10 +514,6 @@ l'autorité d'aide sociale fait valoir son droit au remboursement pour l'aide
 matérielle versée durant la période couverte par lesdites prestations
 (congruence temporelle).
 Art. 346)
-
-8
-
-850.111.1
 
 Communauté de
 résidence ou de
@@ -553,6 +561,10 @@ dépenses de l'action sociale s'élève au maximum à 105 francs par jour, pour
 autant que la personne chargée de l'accueil soit au bénéfice de la formation
 requise.
 
+9
+
+850.111.1
+
 c) Placement
 dans des
 institutions non
@@ -570,11 +582,6 @@ Art. 39 1 L'Autorité de protection de l'enfant et de l'adulte arrête la contri
 des parents au montant déterminé pour les placements à l'Institut St-Germain,
 selon l'arrêté annuel du Département fixant les prix de pension dans les
 institutions jurassiennes.5)
-
-9
-
-850.111.1
-
 2
 
 Lorsque les parents ne disposent pas de revenus ou ne disposent que de
@@ -611,6 +618,10 @@ REPUBLIQUE ET CANTON DU JURA
 Le président : Claude Hêche
 Le chancelier : Sigismond Jacquod
 
+10
+
+850.111.1
+
 1)
 2)
 3)
@@ -619,6 +630,7 @@ Le chancelier : Sigismond Jacquod
 5)
 
 6)
+7)
 
 RSJU 850.1
 RSJU 832.115
@@ -629,5 +641,11 @@ depuis le 1er mars 2013.
 Nouvelle teneur selon l'article 34 de l'ordonnance du 11 décembre 2012 concernant la
 protection de l'enfant et de l'adulte, en vigueur depuis le 1er janvier 2013 (RSJU 213.11)
 Abrogé par le ch. I de l'arrêté du 18 décembre 2012, en vigueur depuis le 1er mars 2013
+Nouvelle teneur selon le ch. I de l'ordonnance du 21 octobre 2014, en vigueur depuis le
+1er janvier 2015
 
-10
+11
+
+850.111.1
+
+12
