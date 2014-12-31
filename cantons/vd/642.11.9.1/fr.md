@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "642.11.9.1"
 title: "RÈGLEMENT sur la détermination de la valeur locative"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/96611/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/96617/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19035"
 format: "pdf"
 ---
 
-Adopté le 11.12.2000, entrée en vigueur le 01.01.2001 - Etat au 01.01.2014 (en vigueur)
+Adopté le 11.12.2000, entrée en vigueur le 01.01.2001 - Etat au 01.01.2015 (en vigueur)
 
 RÈGLEMENT
 sur la détermination de la valeur locative
@@ -66,7 +66,7 @@ tableaux annexés au présent règlement.
 3
 L'absence manifeste de confort du logement ou un environnement exceptionnellement défavorable sont des éléments qui,
 s'ils sont réalisés, ont chacun pour effet une réduction de 10 % de la valeur locative.
-Art. 4 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 13
+Art. 4 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 13, 14
 1
 
 Le taux d'adaptation de la valeur locative fondée sur les données du recensement fédéral de 1990 est fixé à 23% (indice
@@ -86,6 +86,7 @@ Le taux d'adaptation de la valeur locative fondée sur les données du recenseme
 –
 –
 –
+–
 
 R. détermination de la valeur locative
 
@@ -95,7 +96,8 @@ R. détermination de la valeur locative
 16% (indice 116) pour la période fiscale 2011 ;
 17% (indice 117) pour la période fiscale 2012 ;
 17% (indice 117) pour la période fiscale 2013 ;
-17% (indice 117) pour la période fiscale 2014.
+17% (indice 117) pour la période fiscale 2014 ;
+18% (indice 118) pour la période fiscale 2015.
 
 3
 
@@ -919,7 +921,7 @@ Yvorne
 0.85
 
 en vigueur
-Etat au 01.01.2014
+Etat au 01.01.2015
 
 Tableau des modifications ( RVLoc )
 
@@ -1305,6 +1307,31 @@ historique
 ev le 01.01.2015
 
 (RA/FAO 09.12.2014)
+Actes liés
+
+Art.
+4
+
+Alinéa(s)
+2
+
+642.11.9.1-15
+
+En vigueur le
+
+modif. en
+bloc le 16.12.2015
+
+Etat
+Modification
+
+(RA/FAO 29.12.2015)
+
+historique
+
+ev le 01.01.2016
+
+(RA/FAO 29.12.2015)
 Actes liés
 
 Art.
