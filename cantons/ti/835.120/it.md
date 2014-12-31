@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "835.120"
 title: "Decreto esecutivo che stabilisce le indennità ai corpi pompieri"
 lang: "it"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/113621/it"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/113624/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20967"
 format: "pdf"
 ---
@@ -25,9 +25,9 @@ in caso di incidente chimico e per il conteggio delle spese degli interventi del
 decreta:
 Corsi di istruzione e ispezioni:
 2
-1I membri del corpo pompieri che partecipano ai corsi di istruzione federali, cantonali,
+1I membri del corpo pompieri che partecipano ai corsi di istruzione federali,
 Art. 1
-regionali e comunali hanno diritto alle seguenti diarie e indennità:
+cantonali, regionali e comunali hanno diritto alle seguenti diarie e indennità:
 a) diaria
 a) fr. 335.– ai comandanti dei corsi;
 b) fr. 267.– agli istruttori federali e cantonali designati, ai partecipanti ai corsi federali, agli
@@ -67,14 +67,16 @@ BU 2003, 328.
 Art. modificato dal DE 25.11.2008; in vigore dal 1.1.2009 - BU 2008, 679; precedenti modifiche: BU
 2003, 328; BU 2008, 235.
 
-1
+4
 
 fr. 84.–
-all’ora agli ufficiali con il grado di maggiore;
+all’ora agli ufficiali con il grado di tenente colonnello;
+5
 fr. 81.–
-all’ora agli ufficiali con il grado di capitano;
+all’ora agli ufficiali con il grado di maggiore;
+6
 fr. 77.–
-all’ora agli ufficiali con il grado di I ten e tenente;
+all’ora agli ufficiali con il grado di capitano, I ten, tenente e quartiermastro;
 fr. 42.–
 all’ora ai suff;
 fr. 35.–
@@ -139,7 +141,7 @@ per ricarica di una bombola di aria compressa;
 l)
 fr. 20.–
 per ricarica di ogni estintore;
-4
+7
 m) fr. 16.–
 per tubo, per la riparazione e l’adattamento del raccordo.
 2Per quanto non previsto dal seguente decreto, per prestazioni speciali, valgono le tariffe
@@ -147,43 +149,37 @@ riconosciute dalla Società svizzera impresari costruttori, Sezione Ticino.
 Manutenzione automezzi e
 attrezzature antincendio
 a) per incendi
-5
-Art. 4
-Per la manutenzione del perfetto stato d’esercizio degli automezzi e delle
-attrezzature di proprietà del Fondo Incendi in dotazione ai Corpi, vengono versate al Comune, al
-Corpo o al Consorzio, alla fine di ogni anno, le seguenti indennità:
+
 3
 
 Art. modificato dal DE 25.11.2008; in vigore dal 1.1.2009 - BU 2008, 679; precedenti modifiche: BU
 2003, 328; BU 2008, 235.
 4
-Cpv. modificato dal DE 25.11.2008; in vigore dal 1.1.2009 - BU 2008, 679.
+Lett. modificata dal R 8.7.2014; in vigore dal 1.1.2015 - BU 2014, 385.
 5
-Art. modificato dal DE 19.11.2003; in vigore dal 1.1.2004 - BU 2003, 328.
+Lett. modificata dal R 8.7.2014; in vigore dal 1.1.2015 - BU 2014, 385.
+6
+Lett. modificata dal R 8.7.2014; in vigore dal 1.1.2015 - BU 2014, 385.
+7
+Cpv. modificato dal DE 25.11.2008; in vigore dal 1.1.2009 - BU 2008, 679.
 
-2
+8
 
-a)
-b)
-c)
-d)
-e)
-f)
-g)
-h)
-
-fr. 1250.– per veicolo leggero a quattro ruote motrici;
-fr. 1050.– per veicolo leggero come bus e veicolo comando;
-fr. 1900.– per veicolo pesante;
-fr. 2500.– per autoscale;
-fr. 650.– per motopompa;
-fr. 275.– per generatore di corrente, motopompa tipo 1 e altre piccole macchine con
+Art. 4
+Per la manutenzione del perfetto stato d’esercizio degli automezzi e delle
+attrezzature di proprietà del Fondo Incendi in dotazione ai Corpi, vengono versate al Comune,
+al Corpo o al Consorzio, alla fine di ogni anno, le seguenti indennità:
+a) fr. 1250.– per veicolo leggero a quattro ruote motrici;
+b) fr. 1050.– per veicolo leggero come bus e veicolo comando;
+c) fr. 1900.– per veicolo pesante;
+d) fr. 2500.– per autoscale;
+e) fr. 650.– per motopompa;
+f) fr. 275.– per generatore di corrente, motopompa tipo 1 e altre piccole macchine con
 motore a combustione;
-fr. 120.– per apparecchio per la protezione della respirazione ad aria compressa
+g) fr. 120.– per apparecchio per la protezione della respirazione ad aria compressa
 (controlli);
-fr. 280.– per apparecchio per la protezione della respirazione a circuito chiuso
+h) fr. 280.– per apparecchio per la protezione della respirazione a circuito chiuso
 (controlli).
-
 b) per inquinamento
 Art. 5
 Resta riservata al Consiglio di Stato la facoltà di stipulare convenzioni particolari per
@@ -192,7 +188,7 @@ manutenzione degli autoveicoli, delle attrezzature ed alla garanzia del servizio
 caso d’inquinamento.
 Riparazione e controlli
 a) riparazioni
-6
+9
 1Le riparazioni dei meccanici cantonali, operanti presso l’officina del corpo pompieri
 Art. 6
 di Lugano, per le riparazioni dei veicoli, aggregati e attrezzi in dotazione ai corpi pompieri, sono
@@ -201,8 +197,8 @@ fatturazione delle prestazioni deve avvenire sulla base di cartelle di lavoro, d
 fattura.
 2Le prestazioni dei meccanici dei Centri di soccorso per le riparazioni dei propri veicoli,
 aggregati e attrezzi in dotazione, sono retribuite in ragione di fr. 58.– all’ora (uso dell’Officina e
-piccolo materiale compreso); la fatturazione delle prestazioni deve avvenire sulla base di cartelle
-di lavoro, da allegare alla fattura.
+piccolo materiale compreso); la fatturazione delle prestazioni deve avvenire sulla base di
+cartelle di lavoro, da allegare alla fattura.
 3Per i corpi pompieri di categoria B e C, per semplici riparazioni, eseguite direttamente dal
 meccanico qualificato del corpo, viene riconosciuta un’indennità di fr. 30.– all’ora, tutto
 compreso.
@@ -219,22 +215,23 @@ Adeguamento delle indennità
 1Le indennità ai membri dei corpi pompieri fissate, dagli art. 1, 2, 3 e 6 sono
 Art. 7
 stabilizzate ai punti 105 dell’indice nazionale dei prezzi al consumo; il Dipartimento delle finanze
-e dell’economia d’intesa con il Dipartimento del territorio è autorizzato ad adeguarle ogni qualvolta
-7
-l’aumento dell’indice sarà stato di almeno il 10%.
+e dell’economia d’intesa con il Dipartimento del territorio è autorizzato ad adeguarle ogni
+10
+qualvolta l’aumento dell’indice sarà stato di almeno il 10%.
+
+8
+
+Art. modificato dal DE 19.11.2003; in vigore dal 1.1.2004 - BU 2003, 328.
+Art. modificato dal DE 25.11.2008; in vigore dal 1.1.2009 - BU 2008, 679.
+10
+Cpv. modificato dal DE 25.11.2008; in vigore dal 1.1.2009 - BU 2008, 679.
+9
+
 2Il Dipartimento delle finanze e dell’economia d’intesa con il Dipartimento del territorio, è pure
+
 autorizzato ad adeguare le indennità per l’uso dei mezzi meccanici in base al costo del
 carburante.
 Finanziamento
-
-6
-7
-
-Art. modificato dal DE 25.11.2008; in vigore dal 1.1.2009 - BU 2008, 679.
-Cpv. modificato dal DE 25.11.2008; in vigore dal 1.1.2009 - BU 2008, 679.
-
-3
-
 Art. 8
 Le indennità e le spese per gli interventi nei casi di inquinamento e di incidenti
 chimici, sono a carico del Dipartimento del Territorio; e le altre sono a carico del Fondo Incendi.
@@ -244,5 +241,3 @@ Bollettino ufficiale delle leggi e degli atti esecutivi del Cantone Ticino ed en
 effetto 1° gennaio 1995.
 
 Pubblicato nel BU 1994, 654.
-
-4
