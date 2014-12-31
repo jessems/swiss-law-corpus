@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 70.10"
 title: "Règlement sur la protection contre le bruit et les vibrations"
 lang: "fr"
-version: "2014-11-05"
-source: "https://www.lexfind.ch/tolv/174197/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/174198/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31308"
 format: "pdf"
 ---
@@ -104,14 +104,13 @@ existants (notamment les salles de concert, cinémas, scènes laser, dancings, c
 jeux);(15)
 b) de coordonner les décisions des autorités en matière de traitement des plaintes et l'exécution des mesures d'assainissement du bruit et des vibrations;
 c) de rendre régulièrement compte au Conseil d'Etat du suivi de ses activités.
-3 Elle est composée de représentants des services suivants, nommés par le Conseil d'Etat :
-a) le service spécialisé (12);
-b) l'office des autorisations de construire; (18)
-c) le service du commerce; (12)
-d) le service de la consommation et des affaires vétérinaires; (12)
-e) l’office cantonal de la protection de la population et des affaires militaires (14);(12)
-f) la gendarmerie; (12)
-g) l'office cantonal de l'inspection et des relations du travail. (15)
+3 Elle est composée de représentants des offices et services suivants, nommés par le Conseil d'Etat :
+a) le service spécialisé;
+b) l'office des autorisations de construire;
+c) le service de la consommation et des affaires vétérinaires;
+d) l’office cantonal de la protection de la population et des affaires militaires;
+e) la gendarmerie;
+f) l'office cantonal de l'inspection et des relations du travail, dont les services de l'inspection du travail et du commerce. (19)
 4 La commission est présidée par un représentant du service spécialisé. Pour le surplus, la commission s’organise librement. (12)
 Art. 8 Information au public
 1 Le service de l'information et de la communication élabore et exécute un plan de communication relatif aux mesures de réduction des nuisances sonores, à leur exécution et au bilan
@@ -181,6 +180,7 @@ gendarmerie, qui fait procéder aux expertises nécessaires. Ces expertises peuv
 
 Chapitre V Appareils et machines mobiles
 Art. 16 Protection contre le bruit des machines mobiles
+
 1 L’office des autorisations de construire prend toutes les décisions nécessaires à l'exécution de l'OPB lorsqu'il s'agit de nuisances sonores et de vibrations produites par des
 chantiers.(18)
 2 Le service spécialisé (12) est l'autorité compétente pour l'exécution de l'OPB (12) lorsqu'il s'agit de nuisances sonores et de vibrations produites par d'autres machines mobiles. Il
@@ -286,6 +286,10 @@ vigueur
 15.05.2014
 05.11.2014
 
+17.12.2014
+
+01.01.2015
+
 Modifications :
 1. n. : 7/3g, (d. : 9/2 >> 9/3) 9/2; n.t. : 4/1g
 2. n.t. : rectification selon 7C/1, B 2 05 (4, 5, 6, 12, 14, 17)
@@ -317,3 +321,4 @@ a. : 4/4 (d. : 4/5-6 >> 4/4-5), 20/3
 17. n.t. : rectification selon 7C/1, B 2 05 (6/3b, 6/3e, 14/1, 17/1, 21/2)
 18. n. : (d. : 6/3d-h >> 6/3e-i) 6/3d;
 n.t. : 7/3b, 10/1, 12/1, 13, 16/1
+19. n.t. : 7/3
