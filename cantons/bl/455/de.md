@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "455"
 title: "Gesetz über die Wasserversorgung der basellandschaftlichen Gemeinden"
 lang: "de"
-version: "2007-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/455/versions/1108/show_as_json"
+version: "2015-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/455/versions/1123/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2423"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Wasserversorgung der basellandschaftlichen Gemeinden
 
 (Wasserversorgungsgesetz)
 
-Vom 03.04.1967 (Stand 01.01.2007)
+Vom 03.04.1967 (Stand 01.01.2015)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -50,7 +50,7 @@ beschliesst als Gesetz:[^1]
 
 <sup>2</sup> Für die technischen, hygienischen, rechtlichen und finanziellen Belange der Gemeindewasserversorgung haben die Gemeinden den kantonalen Normalien angepasste Reglemente zu erlassen.
 
-<sup>3</sup> Die Gemeinden haben ihre Wasserbeschaffungsprojekte und -anlagen den Plänen des Kantons anzupassen. Zu diesem Zwecke sind die entsprechenden Projekte der Baudirektion zur Genehmigung zu unterbeiten.
+<sup>3</sup> Die Gemeinden haben ihre Wasserbeschaffungsprojekte und -anlagen den Plänen des Kantons anzupassen. Zu diesem Zwecke sind die entsprechenden Projekte der Bau- und Umweltschutzdirektion zur Genehmigung zu unterbreiten. \*
 
 <sup>4</sup> Die Gemeinden und von ihnen gegründeten Zweckverbände sind verpflichtet, zugunsten regionaler Bedürfnisse und Mangel leidender Gemeinden Wasser, das sie nicht selbst benötigen, gegen angemessene Entschädigungen abzugeben. Kann zwischen einzelnen Gemeinden oder Zweckverbänden keine Einigung erzielt werden, so entscheidet der Regierungsrat.
 
@@ -70,9 +70,9 @@ beschliesst als Gesetz:[^1]
 
 <sup>1</sup> Die Inhaber von privaten Wasserversorgungen sind verpflichtet, Wasserüberschüsse dem Staat, den Gemeinden oder den von ihnen mit der regionalen Wasserbeschaffung betrauten Organisationen gegen angemessene Entschädigung zur Verfügung zu stellen, sofern es das öffentliche Wohl erfordert.
 
-<sup>2</sup> Projekte und Anlagen von privaten Wasserversorgungen müssen den Plänen des Kantons und der Gemeinden angepasst werden. Zu diesem Zwecke sind die Projekte der Baudirektion und der Gemeinde zur Genehmigung zu unterbreiten.
+<sup>2</sup> Projekte und Anlagen von privaten Wasserversorgungen müssen den Plänen des Kantons und der Gemeinden angepasst werden. Zu diesem Zwecke sind die Projekte der Bau- und Umweltschutzdirektion und der Gemeinde zur Genehmigung zu unterbreiten. \*
 
-<sup>3</sup> Für die Messung der Wasserstände, des Wasserbezuges und der Wasserabgabe haben die Inhaber der privaten Wasserversorgungen die erforderlichen Einrichtungen auf eigene Kosten einzubauen, zu betreiben und zu unterhalten. Sie haben ihre Messresultate der Baudirektion und der Gemeinde zuzustellen. Die privaten Messeinrichtungen unterstehen der Kontrolle des Kantons.
+<sup>3</sup> Für die Messung der Wasserstände, des Wasserbezuges und der Wasserabgabe haben die Inhaber der privaten Wasserversorgungen die erforderlichen Einrichtungen auf eigene Kosten einzubauen, zu betreiben und zu unterhalten. Sie haben ihre Messresultate der Bau- und Umweltschutzdirektion und der Gemeinde zuzustellen. Die privaten Messeinrichtungen unterstehen der Kontrolle des Kantons. \*
 
 <sup>4</sup> Die Gemeinden sind berechtigt, die Kosten für die Untersuchung des aus privaten Anlagen geförderten Trinkwasser gemäss § 3 Absatz 6 ganz oder teilweise deren Inhabern in Rechnung zu stellen.
 
@@ -102,7 +102,7 @@ beschliesst als Gesetz:[^1]
 
 <sup>1</sup> Sofern dieses Gesetz nicht ausdrücklich etwas anderes bestimmt, entscheidet über alle mit dem Vollzug zusammenhängenden Fragen nicht privatrechtlicher Natur die Baudirektion.
 
-<sup>2</sup> Gegen Verfügungen der Bau- und Landwirtschaftsdirektion kann innert 10 Tagen beim Regierungsrat Beschwerde erhoben werden. \*
+<sup>2</sup> Gegen Verfügungen der Bau- und Umweltschutzdirektion kann innert 10 Tagen beim Regierungsrat Beschwerde erhoben werden. \*
 
 <sup>3</sup> Vorbehalten bleibt das Gesetz über die Enteignung vom 19. Juni 1950.
 
@@ -112,7 +112,7 @@ beschliesst als Gesetz:[^1]
 
 <sup>2</sup> Bei fahrlässigen Übertretungen kann eine Busse bis zu 10'000 Fr. ausgesprochen werden. \*
 
-<sup>3</sup> Die Gerichte sind verpflichtet, in allen Fällen auch die Vernehmlassung der Bau- und Sanitätsdirektion einzuholen und ihnen von ihren Urteilen Kenntnis zu geben.
+<sup>3</sup> Die Gerichte sind verpflichtet, in allen Fällen auch die Vernehmlassung der Bau- und Umweltschutzdirektion sowie der Volkswirtschafts- und Gesundheitsdirektion einzuholen und ihnen von ihren Urteilen Kenntnis zu geben. \*
 
 ###### § 13 Aufhebung früherer Vorschriften
 
@@ -126,7 +126,7 @@ GS 23.434
 
 # Anhänge
 
-- [Anhang 1: Vademekum](https://bl.clex.ch/api/annex_document_dictionaries/776)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/804)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -138,6 +138,12 @@ GS 23.434
 | 13.06.1988 | 01.01.1989 | § 11 Abs. 2 | geändert | GS 29.695 |
 | 21.04.2005 | 01.01.2007 | § 12 Abs. 1 | geändert | GS 35.1086 |
 | 21.04.2005 | 01.01.2007 | § 12 Abs. 2 | geändert | GS 35.1086 |
+| 13.02.2014 | 01.01.2015 | § 3 Abs. 3 | geändert | GS 2014.067 |
+| 13.02.2014 | 01.01.2015 | § 5 Abs. 2 | geändert | GS 2014.067 |
+| 13.02.2014 | 01.01.2015 | § 5 Abs. 3 | geändert | GS 2014.067 |
+| 13.02.2014 | 01.01.2015 | § 11 Abs. 2 | geändert | GS 2014.067 |
+| 13.02.2014 | 01.01.2015 | § 12 Abs. 3 | geändert | GS 2014.067 |
+| 13.02.2014 | 01.01.2015 | Anhang 1 | Name und Inhalt geändert | GS 2014.067 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -145,10 +151,16 @@ GS 23.434
 |---|---|---|---|---|
 | Erlass | 03.04.1967 | 04.06.1967 | Erstfassung | GS 23.434 |
 | § 2 Abs. 5 | 26.08.1976 | 01.01.1977 | geändert | GS 26.234 |
+| § 3 Abs. 3 | 13.02.2014 | 01.01.2015 | geändert | GS 2014.067 |
+| § 5 Abs. 2 | 13.02.2014 | 01.01.2015 | geändert | GS 2014.067 |
+| § 5 Abs. 3 | 13.02.2014 | 01.01.2015 | geändert | GS 2014.067 |
 | § 7 | 23.06.1982 | 01.01.1983 | aufgehoben | GS 28.167 |
 | § 11 Abs. 2 | 13.06.1988 | 01.01.1989 | geändert | GS 29.695 |
+| § 11 Abs. 2 | 13.02.2014 | 01.01.2015 | geändert | GS 2014.067 |
 | § 12 Abs. 1 | 21.04.2005 | 01.01.2007 | geändert | GS 35.1086 |
 | § 12 Abs. 2 | 21.04.2005 | 01.01.2007 | geändert | GS 35.1086 |
+| § 12 Abs. 3 | 13.02.2014 | 01.01.2015 | geändert | GS 2014.067 |
+| Anhang 1 | 13.02.2014 | 01.01.2015 | Name und Inhalt geändert | GS 2014.067 |
 
 [^1]: In der Volksabstimmung vom 4. Juni 1967 angenommen.
 [^2]: GS 21.24
