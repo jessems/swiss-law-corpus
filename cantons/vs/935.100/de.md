@@ -1,291 +1,172 @@
 ---
 jurisdiction: "VS"
 number: "935.100"
-title: "Allgemeine Verordnung Verordnung zum Gesetz über den Tourismus"
+title: "Verordnung zum Gesetz über den Tourismus"
 lang: "de"
-version: "1996-11-01"
-source: "https://www.lexfind.ch/tolv/97717/de"
+version: "2015-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/935.100/versions/2229/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19180"
-format: "pdf"
+format: "lexwork"
 ---
 
 935.100
--1-
 
-Allgemeine Verordnung
-Verordnung zum Gesetz über den Tourismus
-vom 26. Juni 1996
+Verordnung<br>zum Gesetz über den Tourismus
+
+vom 10.12.2014 (Stand 01.01.2015)
+
 Der Staatsrat des Kantons Wallis
-eingesehen den Artikel 57, Absatz 2 der Kantonsverfassung;
-eingesehen die Bestimmungen des Gesetzes über den Tourismus vom 9.
-Februar 1996;
-auf Antrag des Volkswirtschaftsdepartementes,
+
+eingesehen den Artikel 57 Absatz 2 der Kantonsverfassung;
+
+eingesehen die Bestimmungen des Gesetzes über den Tourismus vom 9. Februar 1996;
+
+auf Antrag des Departements für Volkswirtschaft, Energie und Raumentwicklung,
+
 verordnet:
 
-1. Kapitel:
+# 1 Allgemeine Bestimmungen
 
-Behörden
+###### Art. 1 Begriffe
 
-Art. 1
-Zuständige Behörde
-1
-Die zuständige kantonale Behörde ist das mit dem Tourismus beauftragte
-Departement (Departement).
-2
-Das Departement kann seine Zuständigkeiten an seine Dienststellen
-delegieren und andere Dienststellen des Staates zur Mitarbeit beiziehen.
-Art. 2
-Kontrollinstanz
-Die staatliche Kontrollinstanz im Sinne des Artikels 47 des Gesetzes über den
-Tourismus ist das kantonale Finanzinspektorat.
-Art. 3
-Kantonale Kommission für die Ausbildung
-1
-Der Staatsrat beauftragt eine kantonale Kommission zur Unterbreitung von
-Vorschlägen betreffend:
-a) den Normen für die Grundausbildung und Weiterbildung in den Berufen
-des Tourismus;
-b) den Mitteln zur Verbesserung sowie zur Koordination der
-Verwirklichungen in diesem Bereich;
-c) den Einbau von Übergangsmöglichkeiten zwischen den verschiedenen
-Bildungswegen;
-d) die Festlegung der Gleichwertigkeiten von Titeln, die zu anerkennen sind;
-e) die Regelung der Beziehungen zu den öffentlichen oder privaten
-Institutionen, namentlich betreffend die Rahmenbedingungen für die
-Zusammenarbeit und Anerkennung von Titeln.
-2
-Die Kommission setzt sich zusammen aus Vertretern der in der Ausbildung
-tätigen Kreise des Tourismus und des Staates.
+<sup>1</sup> Im Bereich des Gesetzes über den Tourismus, versteht man unter:
 
-2. Kapitel:
+- a) Gast: jede natürliche Person, die in einer Gemeinde übernachtet, ohne dort ihren Wohnsitz zu haben;
+- b) gelegentliche Vermietung: die Vermietung einer durch den Eigentümer genutzten Wohnung, wenn dieser sie nicht bewohnt;
+- c) Dauermieter: der Mieter dessen Mietvertrag gleich lang oder länger dauert als die Anzahl Tage, die durch die Gemeinde zur Berechnung der Jahrespauschale der Kurtaxe für die betreffende Beherbergungsform festgelegt wurde;
+- d) Erhebungsorgan: die Gemeinde oder die durch sie für das Inkasso der Tourismustaxen bezeichnete Stelle;
+- e) Beherberger: jede natürliche oder juristische Person, die gegen Entgelt einen Gast im Sinne des Gesetzes beherbergt.
 
-Organisationen
+###### Art. 2 Zuständige Behörde
 
-Art. 4
-Kantonale Politik
-1
-Die kantonale Tourismuspolitik wird in einem anpassbaren Dokument mit
-dem Titel «Walliser Tourismuspolitik» festgelegt. Sie ist verbindlich für die
+<sup>1</sup> Die zuständige kantonale Behörde ist das mit dem Tourismus beauftragte Departement (Departement).
 
-935.100
--2Tourismuskreise, die öffentlichen Körperschaften sowie die Regionen im
-Sinne des Artikels 2 des Gesetzes über den Tourismus. Sie trägt namentlich
-der Landwirtschaftspolitik und der Raumplanung Rechnung und achtet auf
-eine optimale Nutzung der bestehenden Strukturen sowie auf die Schaffung
-von qualitativ hochstehenden Arbeitsplätzen.
-2
-Bei der Erarbeitung der Regierungsrichtlinien und des Finanzplanes trägt der
-Staat der «Walliser Tourismuspolitik» Rechnung.
-Art. 5
-Dachverband
-Um als Organisation von allgemeinem Interesse anerkannt zu werden, muss
-der Dachverband dem Staatsrat seine Statuten zur Homologierung vorlegen,
-die:
-a) die Ausführung der ihm durch das Gesetz übertragenen Aufgaben
-ermöglichen;
-b) den Personen, Vereinigungen, Gemeinwesen oder Gruppierungen von
-Gemeinwesen, die sich für den Tourismus im Kanton interessieren, die
-Erlangung der Mitgliedschaft ermöglichen;
-c) den Einsitz der kantonalen Tourismusorganisationen fördern sowie deren
-geographisch und sprachlich ausgewogene Verteilung in seinen
-Entscheidungsorganen berücksichtigen;
-d) dem Staat mindestens ein Mitglied in allen Entscheidungsorganen
-sicherstellen.
-Art. 6
-Aufsicht
-1
-Der Dachverband unterbreitet dem Staatsrat sein Budget zwei Monate vor
-Beginn und seine Jahresrechnung vier Monate nach Ende des Geschäftsjahres.
-Das Jahresprogramm ist mit dem Budget, der Geschäftsbericht mit der
-Jahresrechnung vorzulegen.
-2
-Das Geschäftsjahr entspricht dem touristischen Jahr. Es beginnt jeweils am 1.
-November und endet am 31. Oktober.
-Art. 7
-Verkehrsverein
-Um als Organisation von allgemeinem Interesse anerkannt zu werden, muss
-der Verkehrsverein seine Statuten dem Gemeinderat zur Genehmigung und
-dem Volkswirtschaftsdepartement zur Homologierung vorlegen, die:
-a) die Ausführung der ihm durch das Gesetz beziehungsweise durch den
-Gemeinderat übertragenen Aufgaben ermöglichen;
-b) den Personen, Vereinigungen, den Gemeinwesen und Gruppierungen von
-Gemeinwesen, die sich für den örtlichen Tourismus interessieren, die
-Möglichkeit zur Mitgliedschaft ermöglichen.
-Art. 8
-Aufsicht
-1
-Der Verkehrsverein unterbreitet dem Gemeinderat jährlich sein Budget innert
-drei Monaten vor Beginn und seine Jahresrechnung innert drei Monaten nach
-Ende des Geschäftsjahres. Das Jahresprogramm ist mit dem Budget, der
-Geschäftsbericht mit der Jahresrechnung vorzulegen.
-2
-Die Bestimmungen des Artikels 6, Absatz 2 gelten sinngemäss auch für den
-Verkehrsverein.
+<sup>2</sup> Das Departement kann seine Zuständigkeiten an seine Dienststellen delegieren und andere Dienststellen des Staates zur Mitarbeit beiziehen.
 
-935.100
--3Art. 9
-Örtliches Tourismusbüro
-Die Gemeinden, die beabsichtigen ein örtliches Tourismusbüro zu errichten,
-stellen dem Departement ein entsprechendes Gesuch.
+###### Art. 3 Kontrollinstanz
 
-3. Kapitel:
+<sup>1</sup> Die staatliche Kontrollinstanz im Sinne des Artikels 47 des Gesetzes über den Tourismus ist das kantonale Finanzinspektorat.
 
-Finanzen
+###### Art. 4 Leitlinien
 
-Art. 10
-Kurtaxerhebung
-1
-Bis zum 15. des Monats, der dem Ende eines Trimesters des Geschäftsjahres
-des Verkehrsvereins folgt, überweist der Beherberger dem Erhebungsorgan
-die bei seinen Gästen einkassierte Kurtaxe. Gleichzeitig übergibt der
-Beherberger dem Erhebungsorgan eine Abrechnung der Übernachtungen von
-kurtaxenpflichtigen Gästen. Kurtaxenpflichtige Eigentümer und Dauermieter
-haben die gleichen Fristen für die Überweisung und Abrechnung einzuhalten.
-2
-Die Überweisung der Jahrespauschale erfolgt mittels einmaliger Zahlung bis
-zum 30. April. Wer berufsmässig Gäste beherbergt, kann die Überweisung in
-zwei Raten verlangen, nämlich bis zum 30. April und 31. Oktober.
-3
-Wer seine Unterkunft nicht vermietet oder nicht benutzt, teilt dies dem
-Erhebungsorgan jeweils vor dem 1. November unter Angabe der Zeitdauer
-mit. Wird innerhalb dieser Zeitdauer die Unterkunft vermietet oder benutzt,
-hat er dem Erhebungsorgan eine entsprechende Mitteilung zu machen.
-Art. 11
-Überweisung an den Verkehrsverein
-Ist der Verkehrsverein nicht der Taxenempfänger, überweist ihm das
-Erhebungsorgan den geschuldeten Betrag sowie die Zusammenstellung der
-taxpflichtigen Übernachtungen jeweils bis zum Ende des Monats, der dem
-Ende eines Trimesters des Geschäftsjahres des Verkehrsvereins folgt.
-Art. 12
-Ermässigungen und Befreiungen
-Die von der Gemeinde im Sinne des Artikels 20 des Gesetzes beschlossenen
-Taxenermässigungen und -befreiungen sind dem Departement zur
-Genehmigung zu unterbreiten.
-Art. 13
-Kontrolle
-Das Erhebungsorgan ist berechtigt, Kontrollen über die Ordnungsmässigkeit
-der Taxenüberweisungen durchzuführen.
-Art. 14
-Beherbergungstaxe
-1
-Die Bestimmungen der Artikel 10, 11 und 13 sind sinngemäss auch für die
-Beherbergungstaxe anwendbar.
-2
-Der
-Taxenschuldner
-ist
-der
-Beherberger,
-das
-heisst
-der
-Betriebsbewirtschafter.
-Art. 15
-Überweisung an den Dachverband
-1
-Der Taxenempfänger überweist dem Dachverband bis zum Ende des Monats,
-der dem Ende eines Trimesters des Geschäftsjahres folgt, den geschuldeten
-Betrag.
+<sup>1</sup> Damit die Reglemente über die Tourismustaxen vom Staatsrat homologiert werden können, müssen diesen die Leitlinien der örtlichen Tourismuspolitik beigelegt sein.
 
-935.100
--4Sie übermittelt ihm gleichzeitig die bereinigte Abrechnung der taxpflichtigen
-Übernachtungen.
-3
-Die Überweisung der ersten drei Trimester kann in Form von Anzahlungen
-erfolgen. Sie müssen mindestens 80 Prozent der Vorjahresbeträge der gleichen
-Trimester entsprechen.
-2
+<sup>2</sup> Die Leitlinien müssen mindestens die Vision, den Zusammenhang, die strategischen Ausrichtungen und die Tourismusorganisation beinhalten.
 
-Art. 16
-Tourismusförderungstaxe
-1
-Die Gemeinde überweist dem Verkehrsverein und dem Dachverband die
-geschuldeten Beträge jeweils bis zum 15. des Monats, der dem Ende eines
-Trimesters des touristischen Geschäftsjahres folgt.
-2
-Die Überweisung der ersten drei Trimester kann in Form von Anzahlungen
-erfolgen. Sie müssen mindestens 80 Prozent der Vorjahresbeträge der gleichen
-Trimester entsprechen.
-Art. 17
-Öffentliche Beihilfen
-Um Darlehen zu günstigen Bedingungen zu erhalten, müssen die Werke in
-einem Investitionskatalog aufgeführt sein und den Vorgaben der regionalen
-Entwicklungsprogramme entsprechen.
-Art. 18
-Bedingungen
-In erster Linie werden diejenigen Werke mit öffentlichen Beihilfen
-unterstützt, die den Kriterien entsprechen, welche in Artikel 1 des Gesetzes
-über den Tourismus und in der "Walliser Tourismuspolitik" festgelegt sind.
+<sup>3</sup> Die Gemeinden müssen in den Leitlinien aufzeigen, dass die lokalen Tourismusbeteiligten bei deren Ausarbeitung miteinbezogen wurden.
 
-4. Kapitel:
+###### Art. 5 Kantonale Tourismuspolitik
 
-Schlussbestimmungen
+<sup>1</sup> Die kantonale Tourismuspolitik wird in einem fortentwickelnden Dokument mit dem Titel "Walliser Tourismuspolitik" festgelegt. Sie ist verbindlich für die Tourismuskreise und die öffentlichen Körperschaften im Sinne von Artikel 2 des Gesetzes über den Tourismus.
 
-Art. 19
-Übernachtungsstatistik
-1
-Die erhobenen Logiernächte werden veröffentlicht unter Berücksichtigung
-folgender Kategorien:
-a) Hotel- und Kurbetriebe;
-b) Chalets und Ferienwohnungen;
-c) Campingbetriebe;
-d) Gruppenunterkünfte;
-sowie des Herkunftslandes der Gäste.
-2
-Der Beherberger teilt dem Verkehrsverein oder dem örtlichen Tourismusbüro
-die Zahl der erfassten Logiernächte jeweils bis zum 10. des folgenden Monats
-mit. Im Einverständnis mit dem Verkehrsverein oder dem örtlichen
-Tourismusbüro können für Chalets und Ferienwohnungen längere
-Zeitspannen festgelegt werden, längstens aber ein Semester. Die Meldungen
-haben bis zum 10. Mai respektive 10. November zu erfolgen.
-3
-Der Verkehrsverein oder das örtliche Tourismusbüro übermitteln dem
-Dachverband
-die
-bereinigten
-Zahlen,
-aufgeschlüsselt
-nach
-Beherbergungskategorien sowie nach Herkunftsland der Gäste bis zum 20. des
-nach Erhalt folgenden Monates.
-4
-Der Artikel 13 ist auch auf die Logiernächtestatistik anwendbar.
+# 2 Touristische Organisationen
 
-935.100
--5Art. 20
-Branchenstatistik
-1
-Die vom Departement einverlangten Angaben haben sich auf das
-touristische, kulturelle und sportliche Angebot sowie auf die diesbezügliche
-Infrastruktur und Unternehmen des Tourismus zu beschränken. Nur
-öffentliche Angaben dürfen eingeholt werden.
-2
-Die Auskünfte sind innert 30 Tagen nach Anfrage des Departements zu
-erteilen.
-Art. 21
-Amtliche Einschätzung
-1
-Es wird eine amtliche Einschätzung vorgenommen, wenn der Unterworfene
-nicht innert 30 Tagen nach Erhalt der durch den Gemeinderat
-ausgesprochenen Mahnung Folge leistet.
-2
-Der Betrag der amtlichen Einschätzung entspricht 150 Prozent der für die
-Kur- und Beherbergungstaxe anwendbaren Jahrespauschale. Bei der
-Tourismusförderungstaxe entspricht er 150 Prozent des durchschnittlichen
-Betrages, welchen die Taxenunterworfenen der entsprechenden Kategorie zu
-bezahlen haben.
-Art. 22
-Übergangsbestimmungen
-1
-Die zum Zeitpunkt des Inkrafttretens dieses Gesetzes laufenden Verfahren
-werden nach altem Recht fortgeführt.
-2
-Das Beschwerdeverfahren richtet sich nach dem neuen Recht.
-Art. 23
-Die vorliegende Verordnung wird im Amtsblatt publiziert und tritt am 1.
-November 1996 in Kraft.
-So verordnet im Staatsrat zu Sitten, den 26. Juni 1996.
-Der Präsident des Staatsrates: Serge Sierro
-Der Staatskanzler: Henri v. Roten
+###### Art. 6 Dachverband
 
-Powered by TCPDF (www.tcpdf.org)
+<sup>1</sup> Der Dachverband des Tourismus im Sinne des Artikels 4 des Gesetzes ist die Walliser Tourismuskammer.
+
+###### Art. 7 Verkehrsverein
+
+<sup>1</sup> Um als Organisation von allgemeinem Interesse anerkannt zu werden, muss der Verkehrsverein seine Statuten dem Gemeinderat zur Genehmigung und dem Departement zur Homologierung vorlegen, die:
+
+- a) die Ausführung der ihm durch das Gesetz und die Gemeinde übertragenen Aufgaben ermöglichen;
+- b) den Personen, Vereinigungen, Gemeinwesen und Gruppierungen von Gemeinwesen, die Verbindungen zum örtlichen Tourismus haben, die Möglichkeit zur Mitgliedschaft ermöglichen.
+
+###### Art. 8 Tourismusunternehmen - Leistungsvereinbarung und Übertragungsbeschluss
+
+<sup>1</sup> Die Leistungsvereinbarung, welche die Modalitäten der Zusammenarbeit zwischen den Gemeinden und den kommunalen oder interkommunalen Tourismusunternehmen regelt, legt mindestens die Leistungen sowie deren Finanzierung, Überwachung und Kontrolle fest.
+
+<sup>2</sup> Der Übertragungsbeschluss im Sinne der Artikel 6a und 16b des Gesetzes liegt in der Zuständigkeit des Gemeinderates.
+
+###### Art. 9 Übertragung des Inkassos der Kurtaxe und/oder Beherbergungstaxe
+
+<sup>1</sup> Im Fall der Übertragung des Inkassos der Kurtaxe und/oder Beherbergungstaxe durch die Gemeinde aufgrund der Artikel 21 Absatz 3<sup>ter</sup> und 25 Absatz 3<sup>ter</sup> des Gesetzes, muss das Gemeindereglement über die Kurtaxe und/oder die Beherbergungstaxe auch die Modalitäten des Inkassos und der Aufsicht näher bestimmen.
+
+###### Art. 10 Örtliches Büro für Tourismus
+
+<sup>1</sup> Die Gemeinden, die anstelle eines Verkehrsvereins ein örtliches Büro für Tourismus zu errichten beabsichtigen, stellen dem Departement ein entsprechendes Gesuch.
+
+<sup>2</sup> Das örtliche Büro für Tourismus führt die touristischen Aufgaben aus, die ihm von der Gemeinde übertragen sind.
+
+# 3 Finanzen
+
+###### Art. 11 Reglement über die Kurtaxe und/oder die Beherbergungstaxe
+
+<sup>1</sup> Das Reglement über die Kurtaxe und/oder die Beherbergungstaxe muss, bevor es der Urversammlung zur Genehmigung unterbreitet wird, den lokalen Tourismusbeteiligten zur Vernehmlassung unterbreitet werden.
+
+<sup>2</sup> Die Bestimmungen des Gemeindegesetzes sind anwendbar.
+
+###### Art. 12 Kontrolle
+
+<sup>1</sup> Das Erhebungsorgan ist berechtigt, Kontrollen über die Ordnungsmässigkeit der Überweisung der Kurtaxe und der Beherbergungstaxe durchzuführen.
+
+<sup>2</sup> Die Gemeinde muss dem kantonalen Kontrollorgan die gesetzeskonforme Verwendung der Taxen garantieren und nachweisen können, auch für den Fall der Übertragung des Inkassos der Taxen an den Verkehrsverein oder an das kommunale oder interkommunale Tourismusunternehmen.
+
+###### Art. 13 Öffentliche Beihilfen
+
+<sup>1</sup> Um Kredite zu günstigen Bedingungen zu erhalten, müssen die Projekte für touristische Ausstattungen den Bestimmungen betreffend Darlehen für Infrastrukturvorhaben gemäss kantonalem Gesetz über die Regionalpolitik entsprechen.
+
+<sup>2</sup> Um staatliche Sicherheitsleistungen zu erhalten, müssen die Projekte für touristische Ausstattungen von bestehenden oder sich im Aufbau befindenden Unternehmen getragen werden, welche ausreichende Nachweise über ihre Fähigkeit, der Gesamtheit ihrer Verpflichtungen nachzukommen, erbringen.
+
+<sup>3</sup> Die Behandlung der Gesuche für Sicherheitsleistungen und die entsprechenden Verpflichtungsentscheide werden an das Finanzkompetenzzentrum übertragen, welches gemäss Gesetzgebung über die kantonale Wirtschaftspolitik mit der Gewährung der finanziellen Beiträge an die Unternehmen beauftragt ist.
+
+<sup>4</sup> Die Kompetenzübertragung der Behandlung der Gesuche für Sicherheitsleistungen, beziehungsweise der Verpflichtungsentscheide, sind Bestandteil der abgeschlossenen Leistungsvereinbarung mit dem Finanzkompetenzzentrum.
+
+<sup>5</sup> Die Entscheide über die Gewährung von Sicherheitsleistungen müssen die anderen Verpflichtungen des Kantons berücksichtigen, die in Form von Darlehen oder über den kantonalen Tourismusfonds für dasselbe Projekt vorgesehen oder zugesprochen sind.
+
+# 4 Verschiedene Bestimmungen
+
+###### Art. 14 Übernachtungsstatistik
+
+<sup>1</sup> Die Anzahl erhobener Logiernächte wird veröffentlicht unter Angabe des Herkunftslands der Gäste samt Postleitzahl des Wohnsitzortes und indem folgende Beherbergungsformen unterschieden werden:
+
+- a) Hotel- und Kurbetriebe;
+- b) Chalets und Ferienwohnungen;
+- c) Campingbetriebe;
+- d) Gruppenunterkünfte.
+
+<sup>2</sup> Der Beherberger teilt dem Erhebungsorgan monatlich die Zahl der effektiven Logiernächte jeweils bis zum 10. des folgenden Monats mit. Im Einverständnis mit dem Verkehrsverein, dem örtlichen Büro für Tourismus oder dem kommunalen oder interkommunalen Tourismusunternehmen können Chalets- und Ferienwohnungsbeherberger die Anzahl Logiernächte für eine längere Zeitspanne mitteilen aber mindestens einmal pro Semester jeweils auf den 10. Mai und den 10. November.
+
+<sup>3</sup> Der Verkehrsverein, das Tourismusunternehmen oder das örtliche Büro für Tourismus übermitteln dem Walliser Tourismusobservatorium die bereinigten Zahlen bis zum 20. des auf den Erhalt folgenden Monats.
+
+<sup>4</sup> Das Erhebungsorgan ist berechtigt, Kontrollen über die Ordnungsmässigkeit der kommunizierten Zahlen durchzuführen.
+
+###### Art. 15 Branchenstatistik
+
+<sup>1</sup> Die vom Departement verlangten Angaben haben sich auf den touristischen, kulturellen und sportlichen Bereich sowie auf die diesbezügliche Infrastruktur und auf die Institutionen und Unternehmen des Tourismus zu beschränken. Nur öffentliche Daten dürfen eingeholt werden.
+
+<sup>2</sup> Die Auskünfte sind innert 30 Tagen nach Anfrage des Departements zu erteilen.
+
+###### Art. 16 Amtliche Einschätzung
+
+<sup>1</sup> Es wird eine amtliche Einschätzung vorgenommen, wenn der Unterworfene nicht innert 30 Tagen nach Erhalt der durch den Gemeinderat ausgesprochenen Mahnung Folge leistet.
+
+<sup>2</sup> Die amtliche Einschätzung hat möglichst genau die tatsächliche Situation des amtlich eingeschätzten Taxenschuldners wiederzugeben.
+
+# 5 Übergangs- und Schlussbestimmungen
+
+###### Art. 17 Übergangsbestimmungen
+
+<sup>1</sup> Für Gemeinden, welche noch kein Reglement über die Kurtaxe und/oder die Beherbergungstaxe ausgearbeitet haben, bleiben die bisherigen Bestimmungen anwendbar.
+
+###### Art. 18 Aufgehobene Bestimmung
+
+<sup>1</sup> Die vorliegende Verordnung hebt die Allgemeine Verordnung zum Gesetz über den Tourismus vom 26. Juni 1996 auf.
+
+###### Art. 19 Inkrafttreten
+
+<sup>1</sup> Die vorliegende Verordnung tritt am 1. Januar 2015 in Kraft.
+
+CSW BO/Abl. 51/2014
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| 10.12.2014 | 01.01.2015 | Erlass | Erstfassung | BO/Abl. 51/2014 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| Erlass | 10.12.2014 | 01.01.2015 | Erstfassung | BO/Abl. 51/2014 |
