@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/686"
 title: "Ordinanza del 17 ottobre 2007 sul registro di commercio (ORC)"
 short: "ORC"
 lang: "it"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/686/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-686-20120101-it-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/686/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-686-20150101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul registro di commercio
 221.411
 
 (ORC)
-del 17 ottobre 2007 (Stato 1° gennaio 2012)
+del 17 ottobre 2007 (Stato 1° gennaio 2015)
 
 Il Consiglio federale svizzero,
 visti gli articoli 929, 929a, 931 capoverso 2bis, 936, 936a e 938a del Codice
@@ -124,7 +124,7 @@ emanare direttive in materia di registro di commercio e di diritto delle ditte
 commerciali all’indirizzo delle autorità cantonali del registro di commercio;
 RS 951.31
 
-Registro di commercio
+Registro di commercio. O
 
 b.
 
@@ -286,7 +286,7 @@ approvate dall’UFRC. La corrispondenza in relazione all’iscrizione non è pu
 Nuovo testo giusta il n. 3 dell’all. all’O del 26 gen. 2011 sul numero d’identificazione
 delle imprese, in vigore dal 1° apr. 2011 (RU 2011 533).
 
-Registro di commercio
+Registro di commercio. O
 
 Art. 11
 
@@ -433,7 +433,7 @@ RS 272
 RS 272.1
 RS 272.1
 
-Registro di commercio
+Registro di commercio. O
 
 221.411
 
@@ -564,7 +564,7 @@ o rinvia ai documenti giustificativi menzionati singolarmente.
 Nuovo testo giusta il n. 1 dell’all. all’O del 23 set. 2011 sul registro fondiario, in vigore
 dal 1° gen. 2012 (RU 2011 4659).
 
-Registro di commercio
+Registro di commercio. O
 
 221.411
 
@@ -707,7 +707,7 @@ Nuovo testo giusta il n. 1 dell’all. all’O del 23 set. 2011 sul registro fon
 dal 1° gen. 2012 (RU 2011 4659).
 RS 281.1
 
-Registro di commercio
+Registro di commercio. O
 
 221.411
 
@@ -852,7 +852,7 @@ dell’articolo 12.
 
 12
 
-Registro di commercio
+Registro di commercio. O
 
 221.411
 
@@ -1002,7 +1002,7 @@ a.
 
 l’iscrizione è compatibile con lo scopo del registro di commercio; e
 
-Registro di commercio
+Registro di commercio. O
 
 b.
 
@@ -1136,7 +1136,7 @@ Nuova espr. giusta il n. 3 dell’all. all’O del 26 gen. 2011 sul numero d’i
 delle imprese, in vigore dal 1° apr. 2011 (RU 2011 533). Di detta mod. é tenuto conto
 in tutto il presente testo.
 
-Registro di commercio
+Registro di commercio. O
 
 c.
 
@@ -1317,7 +1317,7 @@ motivo della cancellazione.
 
 18
 
-Registro di commercio
+Registro di commercio. O
 
 221.411
 
@@ -1415,7 +1415,8 @@ Disposizioni di complemento e d’applicazione del CO
 
 d.
 
-la dichiarazione di ogni promotore circa il numero di azioni da lui sottoscritte, del loro valore nominale, della specie, della categoria e del prezzo di emissione, con l’impegno incondizionato di effettuare un conferimento corrispondente al prezzo di emissione;
+la dichiarazione di ogni promotore circa il numero di azioni da lui sottoscritte, del loro valore nominale, della specie, della categoria e del prezzo di
+emissione, con l’impegno incondizionato di effettuare un conferimento corrispondente al prezzo di emissione;
 
 e.
 
@@ -1504,7 +1505,7 @@ m. se sono emessi buoni di godimento, il loro numero e i diritti ad essi inerent
 
 20
 
-Registro di commercio
+Registro di commercio. O
 
 221.411
 
@@ -1680,7 +1681,7 @@ f.
 
 nel caso di conferimenti in natura, il loro oggetto e la stima, il nome del conferente e le azioni che gli sono attribuite;
 
-Registro di commercio
+Registro di commercio. O
 
 221.411
 
@@ -1876,7 +1877,7 @@ c.
 
 il prezzo di emissione;
 
-Registro di commercio
+Registro di commercio. O
 
 221.411
 
@@ -2043,7 +2044,7 @@ del capitale
 registro di commercio la modifica dello statuto per l’iscrizione.
 26
 
-Registro di commercio
+Registro di commercio. O
 
 221.411
 
@@ -2186,7 +2187,7 @@ Riduzione ordinaria del capitale
 fornire all’ufficio del registro di commercio i documenti giustificativi seguenti:
 28
 
-Registro di commercio
+Registro di commercio. O
 
 221.411
 
@@ -2351,7 +2352,8 @@ l’atto pubblico concernente la deliberazione dell’assemblea generale;
 
 b.
 
-i documenti giustificativi necessari per un aumento ordinario del capitale azionario;
+i documenti giustificativi necessari per un aumento ordinario del capitale
+azionario;
 
 c.
 
@@ -2369,7 +2371,7 @@ b.
 
 l’ammontare della riduzione del capitale azionario;
 
-Registro di commercio
+Registro di commercio. O
 
 221.411
 
@@ -2501,7 +2503,7 @@ l’iscrizione.
 
 32
 
-Registro di commercio
+Registro di commercio. O
 
 221.411
 
@@ -2683,7 +2685,7 @@ b.
 la dichiarazione dei promotori di costituire una società in accomandita per
 azioni;
 
-Registro di commercio
+Registro di commercio. O
 
 221.411
 
@@ -2870,7 +2872,7 @@ Ove dalla legge e dall’ordinanza non risulti diversamente, si applicano le pre
 
 36
 
-Registro di commercio
+Registro di commercio. O
 
 221.411
 
@@ -3057,7 +3059,7 @@ p.
 
 i gerenti;
 
-Registro di commercio
+Registro di commercio. O
 
 221.411
 
@@ -3228,7 +3230,7 @@ e.
 i documenti giustificativi sono stati esibiti al pubblico ufficiale e ai gerenti. I
 documenti giustificativi devono essere menzionati singolarmente.
 
-Registro di commercio
+Registro di commercio. O
 
 Art. 76
 
@@ -3413,7 +3415,7 @@ c.
 la menzione se la riduzione del capitale è effettuata mediante una riduzione
 del valore nominale o mediante un annullamento delle quote sociali;
 
-Registro di commercio
+Registro di commercio. O
 
 221.411
 
@@ -3555,7 +3557,7 @@ f.
 nel caso di cui all’articolo 117 capoverso 3, la dichiarazione del domiciliatario secondo la quale egli concede alla società un domicilio legale nel luogo
 di sede di quest’ultima;
 
-Registro di commercio
+Registro di commercio. O
 
 221.411
 
@@ -3742,7 +3744,7 @@ all’ufficio di revisione, allo scioglimento, alla revoca dello scioglimento e 
 cancellazione della società cooperativa.
 46
 
-Registro di commercio
+Registro di commercio. O
 
 221.411
 
@@ -3844,10 +3846,7 @@ i.
 nel caso di una responsabilità personale o di un obbligo di effettuare versamenti suppletivi dei membri dell’associazione, un rinvio allo statuto per i
 dettagli;
 
-j.
-
-...32
-
+j.32 ...
 k.
 
 i membri della direzione;
@@ -3910,7 +3909,7 @@ Abrogata dal n. 1 dell’all. all’O del 23 set. 2011 sul registro fondiario, c
 1° gen. 2012 (RU 2011 4659).
 Introdotta dall’art. 24 dell’O del 10 e 22 giu. 2011 concernente la vigilanza nella previdenza professionale, in vigore dal 1° gen. 2012 (RU 2011 3425).
 
-Registro di commercio
+Registro di commercio. O
 
 221.411
 
@@ -3952,10 +3951,7 @@ g.
 
 in caso di una riserva di modifica dello scopo a favore del fondatore, un rinvio allo statuto per i dettagli;
 
-h.
-
-...34
-
+h.34 ...
 i.
 
 i membri dell’organo superiore della fondazione;
@@ -4089,7 +4085,7 @@ d.
 
 la forma giuridica;
 
-Registro di commercio
+Registro di commercio. O
 
 221.411
 
@@ -4271,7 +4267,7 @@ dal 1° gen. 2012 (RU 2011 4659).
 Nuovo testo giusta il n. 1 dell’all. all’O del 23 set. 2011 sul registro fondiario, in vigore
 dal 1° gen. 2012 (RU 2011 4659).
 
-Registro di commercio
+Registro di commercio. O
 
 Art. 103
 
@@ -4457,7 +4453,7 @@ la forma giuridica;
 Nuovo testo giusta il n. 1 dell’all. all’O del 23 set. 2011 sul registro fondiario, in vigore
 dal 1° gen. 2012 (RU 2011 4659).
 
-Registro di commercio
+Registro di commercio. O
 
 d.
 
@@ -4610,7 +4606,7 @@ a.
 un estratto autenticato aggiornato del registro di commercio presso la sede
 dello stabilimento principale o, qualora l’estratto non contenga le indicazioni
 
-Registro di commercio
+Registro di commercio. O
 
 221.411
 
@@ -4745,7 +4741,8 @@ Sede, domicilio legale nonché altri indirizzi
 
 1 Come sede è iscritto il nome del Comune politico.
 2 È inoltre iscritto il domicilio legale conformemente all’articolo 2 lettera c.
-
+3 Se un ente giuridico non dispone di un domicilio legale nel luogo della sua sede,
+nell’iscrizione deve figurare presso chi si trova il domicilio legale (indirizzo c/o).
 47
 48
 
@@ -4756,12 +4753,10 @@ delle imprese, in vigore dal 1° apr. 2011 (RU 2011 533).
 Nuovo testo giusta il n. 1 dell’all. all’O del 23 set. 2011 sul registro fondiario, in vigore
 dal 1° gen. 2012 (RU 2011 4659).
 
-Registro di commercio
+Registro di commercio. O
 
 221.411
 
-3 Se un ente giuridico non dispone di un domicilio legale nel luogo della sua sede,
-nell’iscrizione deve figurare presso chi si trova il domicilio legale (indirizzo c/o).
 Con la notificazione per l’iscrizione occorre fornire una dichiarazione del domiciliatario secondo la quale egli concede all’ente giuridico un domicilio legale nel luogo
 di sede di quest’ultimo.
 4 Oltre all’indicazione della sede e del domicilio legale, ogni ente giuridico ha la
@@ -4806,13 +4801,17 @@ e.51 il Comune politico del domicilio o, in caso di domicilio all’estero, la l
 e lo Stato.
 f.52 i titoli accademici svizzeri ed esteri equivalenti, se documentati;
 g.53 la funzione che la persona riveste in seno all’ente giuridico;
-
+h.54 il tipo di diritto di firma o l’indicazione che la persona non è autorizzata a
+firmare.
 49
 50
 51
 52
 53
+54
 
+Nuovo testo giusta il n. 1 dell’all. all’O del 23 set. 2011 sul registro fondiario, in vigore
+dal 1° gen. 2012 (RU 2011 4659).
 Nuovo testo giusta il n. 1 dell’all. all’O del 23 set. 2011 sul registro fondiario, in vigore
 dal 1° gen. 2012 (RU 2011 4659).
 Nuovo testo giusta il n. 1 dell’all. all’O del 23 set. 2011 sul registro fondiario, in vigore
@@ -4830,8 +4829,6 @@ dal 1° gen. 2012 (RU 2011 4659).
 
 Disposizioni di complemento e d’applicazione del CO
 
-h.54 il tipo di diritto di firma o l’indicazione che la persona non è autorizzata a
-firmare.
 2 La grafia del cognome, del cognome prima del matrimonio e dei nomi rispetta
 
 quella che figura sul documento di identità usato per la rilevazione dei dati personali
@@ -4876,7 +4873,6 @@ Ogni iscrizione nel registro giornaliero contiene un riferimento alla pubblicazi
 nel Foglio ufficiale svizzero di commercio dell’ultima iscrizione concernente l’ente
 giuridico interessato. È necessario menzionare:
 
-54
 55
 56
 57
@@ -4893,13 +4889,11 @@ il numero di comunicazione della pubblicazione elettronica.
 
 Nuovo testo giusta il n. 1 dell’all. all’O del 23 set. 2011 sul registro fondiario, in vigore
 dal 1° gen. 2012 (RU 2011 4659).
-Nuovo testo giusta il n. 1 dell’all. all’O del 23 set. 2011 sul registro fondiario, in vigore
-dal 1° gen. 2012 (RU 2011 4659).
 RS 951.31
 Nuovo testo giusta il n. 1 dell’all. all’O del 23 set. 2011 sul registro fondiario, in vigore
 dal 1° gen. 2012 (RU 2011 4659).
 
-Registro di commercio
+Registro di commercio. O
 
 221.411
 
@@ -4981,7 +4975,8 @@ Disposizioni di complemento e d’applicazione del CO
 
 a.
 
-il fatto che in seguito al trasferimento della sede l’ente giuridico è stato iscritto nel registro di commercio presso la nuova sede con la menzione del
+il fatto che in seguito al trasferimento della sede l’ente giuridico è stato
+iscritto nel registro di commercio presso la nuova sede con la menzione del
 luogo della nuova sede;
 
 b.
@@ -5051,7 +5046,7 @@ RS 291
 Nuovo testo giusta il n. 1 dell’all. all’O del 23 set. 2011 sul registro fondiario, in vigore
 dal 1° gen. 2012 (RU 2011 4659).
 
-Registro di commercio
+Registro di commercio. O
 
 221.411
 
@@ -5184,7 +5179,7 @@ con gli atti riguardanti l’ente giuridico assuntore.
 RS 251
 RS 961.01
 
-Registro di commercio
+Registro di commercio. O
 
 Art. 131
 
@@ -5345,7 +5340,7 @@ c.
 
 le relazioni di revisione delle società partecipanti (art. 40 LFus);
 
-Registro di commercio
+Registro di commercio. O
 
 221.411
 
@@ -5515,7 +5510,7 @@ trasferente deve fornire i documenti giustificativi seguenti:
 
 68
 
-Registro di commercio
+Registro di commercio. O
 
 221.411
 
@@ -5668,7 +5663,7 @@ approva la fusione.
 
 70
 
-Registro di commercio
+Registro di commercio. O
 
 Art. 143
 
@@ -5796,7 +5791,7 @@ dal 1° gen. 2012 (RU 2011 4659).
 Introdotta dal n. 1 dell’all. all’O del 23 set. 2011 sul registro fondiario, in vigore
 dal 1° gen. 2012 (RU 2011 4659).
 
-Registro di commercio
+Registro di commercio. O
 
 221.411
 
@@ -5950,7 +5945,7 @@ mediante lettera raccomandata all’indirizzo dell’impresa soggetta a iscrizio
 Introdotta dal n. 3 dell’all. all’O del 26 gen. 2011 sul numero d’identificazione delle
 imprese, in vigore dal 1° apr. 2011 (RU 2011 533).
 
-Registro di commercio
+Registro di commercio. O
 
 b.
 
@@ -6106,7 +6101,7 @@ dal 1° gen. 2012 (RU 2011 4659).
 Introdotto dal n. 1 dell’all. all’O del 23 set. 2011 sul registro fondiario, in vigore
 dal 1° gen. 2012 (RU 2011 4659).
 
-Registro di commercio
+Registro di commercio. O
 
 3.
 b.
@@ -6241,7 +6236,7 @@ dal 1° gen. 2012 (RU 2011 4659).
 Introdotto dal n. 1 dell’all. all’O del 23 set. 2011 sul registro fondiario, in vigore
 dal 1° gen. 2012 (RU 2011 4659).
 
-Registro di commercio
+Registro di commercio. O
 
 Art. 157
 
@@ -6411,7 +6406,7 @@ non è stata fatta alcuna opposizione motivata entro tre mesi dalla pubblicazion
 Nuovo testo giusta il n. 1 dell’all. all’O del 23 set. 2011 sul registro fondiario, in vigore
 dal 1° gen. 2012 (RU 2011 4659).
 
-Registro di commercio
+Registro di commercio. O
 
 b.
 
@@ -6578,7 +6573,7 @@ b.
 
 la ricevuta della Posta Svizzera o del tribunale.
 
-Registro di commercio
+Registro di commercio. O
 
 Art. 164
 
@@ -6683,9 +6678,9 @@ Art. 167
 
 Consegna di atti in forma cartacea
 
-1 La consegna degli originali di atti degli uffici cantonali del registro di commercio
+1 La consegna degli originali in forma cartacea di atti degli uffici cantonali del
 
-in forma cartacea può essere richiesta per scritto dalle autorità seguenti:
+registro di commercio può essere richiesta per scritto dalle autorità seguenti:87
 a.
 
 il tribunale;
@@ -6708,26 +6703,33 @@ l’UFRC;
 
 f.
 
-l’autorità federale di vigilanza sulle banche e sui mercati finanziari.
+l’autorità federale di vigilanza sulle banche e sui mercati finanziari;
 
+g.88 l’Autorità federale di sorveglianza dei revisori.
 2 L’autorità conferma la ricezione degli atti. Gli originali sono restituiti al più tardi al
 
 termine della procedura per la quale sono stati utilizzati.
-3 Se
-
-gli atti non sono archiviati in forma elettronica, è conservata in luogo
-dell’originale una copia autenticata dell’atto consegnato unitamente alla ricevuta.
-
 86
+87
+88
 
 84
 
 Introdotto dal n. 1 dell’all. all’O del 23 set. 2011 sul registro fondiario, in vigore
 dal 1° gen. 2012 (RU 2011 4659).
+Nuovo testo giusta il n. 2 dell’all. all’O del 5 nov. 2014 sugli audit dei mercati finanziari,
+in vigore dal 1° gen. 2015 (RU 2014 4295).
+Introdotta dal n. 2 dell’all. all’O del 5 nov. 2014 sugli audit dei mercati finanziari, in
+vigore dal 1° gen. 2015 (RU 2014 4295).
 
-Registro di commercio
+Registro di commercio. O
 
 221.411
+
+3 Se
+
+gli atti non sono archiviati in forma elettronica, è conservata in luogo
+dell’originale una copia autenticata dell’atto consegnato unitamente alla ricevuta.
 
 4 I servizi autorizzati possono chiedere copie autenticate in luogo della consegna di
 
@@ -6751,7 +6753,8 @@ e l’integrità;
 
 b.
 
-il formato dei dati è indipendente da un produttore di determinati sistemi elettronici;
+il formato dei dati è indipendente da un produttore di determinati sistemi
+elettronici;
 
 c.
 
@@ -6792,15 +6795,9 @@ i provvedimenti da prendere in caso di problemi tecnici dei sistemi elettronici.
 3 L’UFRC può regolare mediante una direttiva la procedura dello scambio dei dati e
 
 la forma, il contenuto e la struttura dei dati trasmessi. L’UFRC può inoltre stabilire
-la forma, il contenuto e la struttura dei dati resi disponibili a terzi.87
+la forma, il contenuto e la struttura dei dati resi disponibili a terzi.89
 
-Titolo 8: Disposizioni finali
-Capitolo 1: Ufficio di revisione
-Art. 170
-Allo scopo di attuare le nuove disposizioni in materia di ufficio di revisione, l’UFRC
-può:
-
-87
+89
 
 Nuovo testo giusta il n. 1 dell’all. all’O del 23 set. 2011 sul registro fondiario, in vigore
 dal 1° gen. 2012 (RU 2011 4659).
@@ -6811,6 +6808,11 @@ dal 1° gen. 2012 (RU 2011 4659).
 
 Disposizioni di complemento e d’applicazione del CO
 
+Titolo 8: Disposizioni finali
+Capitolo 1: Ufficio di revisione
+Art. 170
+Allo scopo di attuare le nuove disposizioni in materia di ufficio di revisione, l’UFRC
+può:
 a.
 
 richiedere i dati degli uffici cantonali del registro di commercio;
@@ -6828,9 +6830,9 @@ sorveglianza dei revisori.
 Capitolo 2: Direttive, circolari e comunicazioni
 Art. 171
 Tutte le direttive, circolari e comunicazioni del Dipartimento federale di giustizia e
-polizia e dell’UFRC emanate in base all’ordinanza del 7 giugno 193788 sul registro
+polizia e dell’UFRC emanate in base all’ordinanza del 7 giugno 193790 sul registro
 di commercio sono abrogate, eccettuate:
-a. e b. ...89
+a. e b. ...91
 c.
 
 la direttiva dell’UFRC del 13 gennaio 1998 all’indirizzo degli uffici cantonali del registro di commercio sull’acquisto di fondi da parte di persone
@@ -6851,6 +6853,19 @@ Capitolo 3: Abrogazione e modifica del diritto vigente
 Art. 172
 L’abrogazione e la modifica del diritto vigente sono disciplinate nell’allegato.
 
+90
+91
+
+86
+
+[RU 53 577]
+Abrogate dal n. 1 dell’all. all’O del 23 set. 2011 sul registro fondiario, con effetto dal
+1° gen. 2012 (RU 2011 4659).
+
+Registro di commercio. O
+
+221.411
+
 Capitolo 4: Disposizioni transitorie
 Art. 173
 
@@ -6859,20 +6874,6 @@ Diritto applicabile
 1 I fatti notificati per l’iscrizione all’ufficio del registro di commercio dopo l’entrata
 
 in vigore della presente ordinanza soggiacciono al nuovo diritto.
-
-88
-89
-
-86
-
-[RU 53 577]
-Abrogate dal n. 1 dell’all. all’O del 23 set. 2011 sul registro fondiario, con effetto dal
-1° gen. 2012 (RU 2011 4659).
-
-Registro di commercio
-
-221.411
-
 2I
 
 fatti notificati per l’iscrizione all’ufficio del registro di commercio prima
@@ -6889,7 +6890,7 @@ Rinuncia a una revisione limitata
 La rinuncia a una revisione limitata conformemente all’articolo 62 della presente
 ordinanza può essere iscritta nel registro di commercio soltanto se un membro del
 consiglio d’amministrazione conferma per scritto che l’ufficio di revisione ha controllato il conto annuale dell’ultimo esercizio prima dell’entrata in vigore del nuovo
-diritto (art. 7 delle disp. trans. della mod. del 16 dic. 200590 del Codice delle obbligazioni, diritto della società a garanzia limitata e adeguamento del diritto della
+diritto (art. 7 delle disp. trans. della mod. del 16 dic. 200592 del Codice delle obbligazioni, diritto della società a garanzia limitata e adeguamento del diritto della
 società anonima, della società cooperativa, del registro di commercio e delle ditte
 commerciali).
 Art. 175
@@ -6898,29 +6899,21 @@ Notificazione e documenti giustificativi in forma elettronica
 
 Gli uffici del registro di commercio devono essere in grado di accettare le notificazioni e i documenti giustificativi in forma elettronica al più tardi cinque anni dopo
 l’entrata in vigore della presente ordinanza.
-Art. 175a91
+Art. 175a93
 Al più tardi dal 1° gennaio 2013, gli uffici del registro di commercio devono iscrivere i dati necessari all’identificazione delle persone fisiche secondo l’articolo 24b.
 Art. 176
 
 Diritto delle ditte commerciali
 
-Se, fondandosi sull’articolo 2 capoverso 4 delle disposizioni transitorie della modifica del Codice delle obbligazioni del 16 dicembre 200592 (diritto della società a
+Se, fondandosi sull’articolo 2 capoverso 4 delle disposizioni transitorie della modifica del Codice delle obbligazioni del 16 dicembre 200594 (diritto della società a
 garanzia limitata nonché adeguamento del diritto della società anonima, della società
 cooperativa, del registro di commercio e delle ditte commerciali), l’ufficio cantonale
 del registro di commercio completa d’ufficio la ditta di una società anonima o di una
 società cooperativa senza che l’ente giuridico abbia adeguato lo statuto, siffatto
 ufficio cantonale del registro di commercio respinge ogni ulteriore notificazione per
-l’iscrizione di una modifica statutaria fintantoché lo statuto non è stato adeguato per
-quanto concerne la ditta.
-Art. 177
-
-Nomi commerciali e insegne
-
-I nomi commerciali e le insegne iscritti nel registro di commercio sono cancellati
-d’ufficio entro due anni dopo l’entrata in vigore della presente ordinanza.
-90
-91
 92
+93
+94
 
 RU 2007 4791
 Introdotto dal n. 1 dell’all. all’O del 23 set. 2011 sul registro fondiario, in vigore
@@ -6933,6 +6926,14 @@ RU 2007 4791
 
 Disposizioni di complemento e d’applicazione del CO
 
+l’iscrizione di una modifica statutaria fintantoché lo statuto non è stato adeguato per
+quanto concerne la ditta.
+Art. 177
+
+Nomi commerciali e insegne
+
+I nomi commerciali e le insegne iscritti nel registro di commercio sono cancellati
+d’ufficio entro due anni dopo l’entrata in vigore della presente ordinanza.
 L’approvazione dell’UFRC e la pubblicazione nel Foglio ufficiale svizzero di commercio non sono necessarie. Le indicazioni già esistenti nella formulazione dello
 scopo riguardanti le insegne rimangono iscritte inalterate.
 Art. 178
@@ -6941,14 +6942,14 @@ Indice alfabetico delle ditte secondo il diritto previgente
 
 È concesso il diritto di consultare l’indice alfabetico delle ditte conformemente
 all’articolo 14 dell’ordinanza sul registro di commercio nel testo del 6 maggio
-197093.
+197095.
 Art. 179
 
 Documenti concernenti i revisori particolarmente qualificati
 
 La menzione, iscritta nel registro di commercio, dei documenti che attestano i requisiti professionali dei revisori particolarmente qualificati ai sensi dell’articolo 86a
 capoverso 2 dell’ordinanza sul registro di commercio nella versione del 9 giugno
-199294, è cancellata d’ufficio dal registro principale un anno dopo l’entrata in vigore
+199296, è cancellata d’ufficio dal registro principale un anno dopo l’entrata in vigore
 della presente ordinanza. L’approvazione dell’UFRC e la pubblicazione nel Foglio
 ufficiale svizzero di commercio non sono necessarie. I documenti sono conservati
 fino al 1° gennaio 2018.
@@ -6970,28 +6971,28 @@ Capitolo 5: Entrata in vigore
 Art. 182
 La presente ordinanza entra in vigore il 1° gennaio 2008.
 
-93
-94
+95
+96
 
 88
 
 RU 1970 733
 RU 1992 1213
 
-Registro di commercio
+Registro di commercio. O
 
 221.411
 Allegato
 (art. 172)
 
 Abrogazione e modifica del diritto vigente
-I. L’ordinanza del 7 giugno 193795 sul registro di commercio è abrogata.
+I. L’ordinanza del 7 giugno 193797 sul registro di commercio è abrogata.
 II. Le ordinanze qui di seguito sono modificate come segue:
-…96
+…98
 
-95
+97
 
-96
+98
 
 [RU 53 593, 1970 733, 1971 1844, 1982 558, 1989 2380, 1992 1213, 1996 2243 n. I 36,
 1997 2230, 2004 433 all. n. 4 2669 4937 all. n. II 1, 2005 4557, 2006 4705 n. II 22 5787
