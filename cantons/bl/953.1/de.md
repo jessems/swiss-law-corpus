@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "953.1"
 title: "Dekret über die Betäubungsmittel"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/13547/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/252248/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3280"
 format: "pdf"
 ---
@@ -15,8 +15,7 @@ format: "pdf"
 
 Dekret
 über die Betäubungsmittel *
-Vom 12. April 1973 (Stand 1. Januar 2013)
-
+Vom 12. April 1973 (Stand 1. Januar 2015)
 Der Landrat des Kantons Basel-Landschaft,
 in Ausführung der Artikel 15 und 34 des Bundesgesetzes vom 3. Oktober
 19511) sowie der Artikel 11–18 und 55 der eidgenössischen Vollziehungsverordnung vom 4. März 19522) über die Betäubungsmittel,
@@ -26,27 +25,21 @@ beschliesst:
 § 1
 Vollzugsbehörde
 1
-Die Sanitätsdirektion vollzieht die Bundesgesetzgebung, soweit damit die
-Kantone betraut sind. Sie übt u.a. die Aufsicht über den Verkehr mit Betäubungsmitteln aus und erteilt oder entzieht die Bewilligungen für die Herstellung,
-die Verarbeitung und den Handel mit Betäubungsmitteln.
+Die Volkswirtschafts- und Gesundheitsdirektion vollzieht die Bundesgesetzgebung, soweit damit die Kantone betraut sind. Sie übt u.a. die Aufsicht über den
+Verkehr mit Betäubungsmitteln aus und erteilt oder entzieht die Bewilligungen
+für die Herstellung, die Verarbeitung und den Handel mit Betäubungsmitteln. *
 § 2
 Kontrollstelle
 1
 Die kantonale Kontrollstelle für Betäubungsmittel ist zuständig für:
-a.
-die Behandlung der Gesuche um Bewilligung gemäss den Artikeln 4 und
-14 des Bundesgesetzes zuhanden der Sanitätsdirektion
-b.
-die Durchführung der notwendigen Kontrollen bei den Inhabern der Bewilligungen, bei den Medizinalpersonen, in Krankenanstalten und wissenschaftlichen Instituten (Artikel 16–18 des Bundesgesetzes und Artikel 55
-der Vollziehungsverordnung)
-c.
-die Meldungen an das Eidgenössische Gesundheitsamt gemäss Artikel 18 Absatz 2 Buchstabe a der Vollziehungsverordnung
-d.
-die Beschlagnahme von Betäubungsmitteln in Zusammenarbeit mit den
-Strafverfolgungsbehörden (Artikel 25 des Bundesgesetzes)
-e.
-die Anträge auf Entzug der Berechtigung zum Verkehr mit Betäubungsmitteln zuhanden der Sanitätsdirektion
-
+a. * Die Behandlung der Gesuche um Bewilligung gemäss den Artikeln 4 und
+14 des Bundesgesetzes zuhanden der Volkswirtschafts- und Gesundheitsdirektion;
+b. * die Durchführung der notwendigen Kontrollen bei den Inhabern der Bewilligungen, bei den Medizinalpersonen, in Krankenanstalten und wissenschaftlichen Instituten (Artikel 16–18 des Bundesgesetzes und Artikel 55
+der Vollziehungsverordnung);
+c. * die Meldungen an das Eidgenössische Gesundheitsamt gemäss Artikel 18 Absatz 2 Buchstabe a der Vollziehungsverordnung;
+d. * die Beschlagnahme von Betäubungsmitteln in Zusammenarbeit mit den
+Strafverfolgungsbehörden (Artikel 25 des Bundesgesetzes);
+e. * die Anträge auf Entzug der Berechtigung zum Verkehr mit Betäubungsmitteln zuhanden der Volkswirtschafts- und Gesundheitsdirektion;
 1) SR 812.121
 2) SR 812.121.1
 
@@ -115,12 +108,13 @@ private Einrichtungen von Betäubungsmittelabhängigen besucht oder für länger
 § 10
 Zuständigkeit
 1
-Aufsichtsbehörden sind die Sanitätsdirektion in 1., der Regierungsrat in 2. Instanz.
+Aufsichtsbehörden sind die Volkswirtschafts- und Gesundheitsdirektion in 1.,
+der Regierungsrat in 2. Instanz. *
 2
 Der Regierungsrat beschliesst die Vorkehren allgemeiner Natur wie die Organisation und den Betrieb der erforderlichen Einrichtungen.
 3
-Die Sanitätsdirektion trifft die Verfügungen im einzelnen und überwacht deren
-Ausführung in Zusammenarbeit mit der Erziehungsdirektion und der Polizeidirektion. Vorbehalten bleiben die Vorschriften über die Zuständigkeit bei fürsorgerischer Unterbringung. *
+Die Volkswirtschafts- und Gesundheitsdirektion trifft die Verfügungen im einzelnen und überwacht deren Ausführung in Zusammenarbeit mit der Erziehungsdirektion und der Polizeidirektion. Vorbehalten bleiben die Vorschriften
+über die Zuständigkeit bei fürsorgerischer Unterbringung. *
 § 11
 Organe
 1
@@ -145,7 +139,8 @@ Schulen
 Die Schulen sind ebenfalls Träger der Vorkehren gegen die Betäubungsmittelsucht.
 2
 Besteht die Vermutung von Betäubungsmittelkonsum unter Schülern, leitet
-das Rektorat in Zusammenarbeit mit dem Schulpsychologischen Dienst die Abklärung ein. Die Inhaber der elterlichen Gewalt sind rechtzeitig zu orientieren.
+die Schulleitung in Zusammenarbeit mit dem Schulpsychologischen Dienst die
+Abklärung ein. Die Inhaber der elterlichen Sorge sind rechtzeitig zu orientieren. *
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -160,7 +155,7 @@ GS 25.96
 § 14
 Kontaktstelle, Auskunft und Verbindung, Telefondienst
 1
-Die Sanitätsdirektion unterhält eine Informations- und Koordinationsstelle.
+Die Volkswirtschafts- und Gesundheitsdirektion unterhält eine Informationsund Koordinationsstelle. *
 2
 Diese Stelle hat zur Aufgabe:
 a.
@@ -178,7 +173,7 @@ oder zusammen mit anderen Institutionen geschaffen werden.
 § 15
 Zentrale Fürsorge
 1
-Die Sanitätsdirektion kann eine zentrale Fürsorgestelle einrichten.
+Die Volkswirtschafts- und Gesundheitsdirektion kann eine zentrale Fürsorgestelle einrichten. *
 2.3.2 Fachkommission
 § 16
 Fachkommission
@@ -194,7 +189,8 @@ Die Fachkommission konstituiert sich selbst. Sie kann Ausschüsse bilden.
 § 17
 Koordination
 1
-Die Fachkommission stellt die Verbindung zwischen den Vertretern der verschiedenen Sachgebiete her. Sie erörtert die Erfahrungen und die sich aufdrängenden Massnahmen. Sie arbeitet mit Organisationen gleicher Zielsetzung zusammen.
+Die Fachkommission stellt die Verbindung zwischen den Vertretern der verschiedenen Sachgebiete her. Sie erörtert die Erfahrungen und die sich aufdrängenden Massnahmen. Sie arbeitet mit Organisationen gleicher Zielsetzung
+zusammen.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -208,7 +204,8 @@ GS 25.96
 § 18
 Beratungsstellen
 1
-Die Beratung von Betäubungsmittelabhängigen oder deren Angehörigen sowie die Behandlung und Betreuung von Betäubungsmittelanfälligen und -süchtigen erfolgt durch die im Kanton bestehenden Stationen (Kinderpsychiatrischer und Schulpsychologischer Dienst, Psychiatrische Klinik) und die privaten Ärzte.
+Die Beratung von Betäubungsmittelabhängigen oder deren Angehörigen sowie die Behandlung und Betreuung von Betäubungsmittelanfälligen und -süchtigen erfolgt durch die im Kanton bestehenden Stationen (Kinderpsychiatrischer und Schulpsychologischer Dienst, Psychiatrische Klinik) und die privaten
+Ärzte.
 2
 Zur Erfüllung dieser Aufgaben können auch andere Organisationen beigezogen werden.
 § 19
@@ -251,7 +248,8 @@ GS 25.96
 Vertrauensarzt und Kantonsarzt
 1
 Meldungen von Ärzten über Fälle von Betäubungsmittelsucht, die behördliche
-Massnahmen erfordern, sind an den von der Sanitätsdirektion bestimmten Vertrauensarzt bzw. an den Kantonsarzt zu richten. Dieser setzt sich über das weitere Vorgehen mit der Fachkommission in Verbindung.
+Massnahmen erfordern, sind an den von der Volkswirtschafts- und Gesundheitsdirektion bestimmten Vertrauensarzt bzw. an den Kantonsarzt zu richten.
+Dieser setzt sich über das weitere Vorgehen mit der Fachkommission in Verbindung. *
 § 24
 Ermittlungsverfahren
 1
@@ -275,13 +273,13 @@ Zuschüsse und deren Kontrolle
 An Einrichtungen im Sinne von § 9 sollen regelmässige Betriebszuschüsse
 gewährt werden.
 2
-Die Sanitätsdirektion kontrolliert in geeigneter Weise die angemessene Verwendung der Mittel.
+Die Volkswirtschafts- und Gesundheitsdirektion kontrolliert in geeigneter Weise die angemessene Verwendung der Mittel. *
 § 28
 Beitragsvorschläge
 1
-Die Sanitätsdirektion legt die Vorschläge für finanzielle Beihilfe zu Vorkehren
-jeder Art, seien es persönliche Bemühungen oder bauliche Einrichtungen, dem
-Regierungsrat vor. Sie kann vorher die Meinung der Fachkommission einholen.
+Die Volkswirtschafts- und Gesundheitsdirektion legt die Vorschläge für finanzielle Beihilfe zu Vorkehren jeder Art, seien es persönliche Bemühungen oder
+bauliche Einrichtungen, dem Regierungsrat vor. Sie kann vorher die Meinung
+der Fachkommission einholen. *
 § 29
 Beihilfeformen
 1
@@ -289,7 +287,6 @@ Der Landrat bewilligt die erforderlichen Rahmenkredite und die periodischen
 Beiträge.
 2
 Die Zuschüsse an ausserkantonale oder regionale Einrichtungen sind im Einvernehmen mit den beteiligten Kantonen festzusetzen.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 25.96
@@ -313,16 +310,19 @@ Anwendbares Recht
 1
 Zur Ergänzung dieser Verordnung gelten als anwendbares Recht:
 a.
-das Organisationsgesetz vom 28. April 1958 1) insbesondere hinsichtlich
+das Organisationsgesetz vom 28. April 19583) insbesondere hinsichtlich
 der Rechtsmittel im Bewilligungsverfahren oder gegen behördliche Anordnungen gegen die Betäubungsmittelsucht
 b.
-das Gesetz vom 29. April 1965 2) betreffend das Fürsorgewesen für Alkoholgefährdete hinsichtlich spezieller Verfahrensfragen
+das Gesetz vom 29. April 1965 4) betreffend das Fürsorgewesen für Alkoholgefährdete hinsichtlich spezieller Verfahrensfragen
 c.
-das Gesetz vom 27. März 19393) betreffend die Armenfürsorge hinsichtlich der Fragen über Gewährung und Rückerstattung von Unterstützungen.
+das Gesetz vom 27. März 19395) betreffend die Armenfürsorge hinsichtlich der Fragen über Gewährung und Rückerstattung von Unterstützungen.
 § 32
 Berichterstattung
 1
-Die Sanitätsdirektion erstattet alljährlich zu Beginn des Jahres dem Regierungsrat zuhanden des Bundesrates, des Landrates und der Gemeinderäte Bericht über die Durchführung des Bundesgesetzes und die dabei gemachten Erfahrungen.
+Die Volkswirtschafts- und Gesundheitsdirektion erstattet alljährlich zu Beginn
+des Jahres dem Regierungsrat zuhanden des Bundesrates, des Landrates und
+der Gemeinderäte Bericht über die Durchführung des Bundesgesetzes und die
+dabei gemachten Erfahrungen. *
 § 33
 Gebühren
 1
@@ -333,9 +333,9 @@ Strafverfolgung
 Die Ahndung der Widerhandlungen (Artikel 19–22 des Bundesgesetzes) und
 die Anwendung der weiteren Strafbestimmungen (Artikel 23–27 des Bundesgesetzes) sind Sache der Strafverfolgungsbehörden.
 
-1) GS 21.303
-2) SGS 1175
-3) SGS 1170
+3) GS 21.303
+4) SGS 1175
+5) SGS 1170
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -348,13 +348,13 @@ GS 25.96
 § 35
 Schlussbestimmungen
 1
-Diese Verordnung tritt sofort in Kraft. Sie bedarf der Genehmigung des Bundesrates (Artikel 34 Absatz 2 des Bundesgesetzes).1)
+Diese Verordnung tritt sofort in Kraft. Sie bedarf der Genehmigung des Bundesrates (Artikel 34 Absatz 2 des Bundesgesetzes).6)
 2
-Die Vollziehungsverordnung vom 19. November 1953 2) zum Bundesgesetz
+Die Vollziehungsverordnung vom 19. November 1953 7) zum Bundesgesetz
 über die Betäubungsmittel vom 3. Oktober 1951 wird aufgehoben.
 
-1) Vom Bundesrat am 7. August 1973 genehmigt.
-2) GS 20.682
+6) Vom Bundesrat am 7. August 1973 genehmigt.
+7) GS 20.682
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -364,8 +364,8 @@ GS 25.96
 
 9
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -424,6 +424,166 @@ GS 32.859
 geändert
 
 wg. GS 37.893
+
+16.01.2014
+
+01.01.2015
+
+§ 1 Abs. 1
+
+geändert
+
+GS 2014.048
+
+16.01.2014
+
+01.01.2015
+
+§ 2 Abs. 1, Bst. a.
+
+geändert
+
+GS 2014.048
+
+16.01.2014
+
+01.01.2015
+
+§ 2 Abs. 1, Bst. b.
+
+geändert
+
+GS 2014.048
+
+16.01.2014
+
+01.01.2015
+
+§ 2 Abs. 1, Bst. c.
+
+geändert
+
+GS 2014.048
+
+16.01.2014
+
+01.01.2015
+
+§ 2 Abs. 1, Bst. d.
+
+geändert
+
+GS 2014.048
+
+16.01.2014
+
+01.01.2015
+
+§ 2 Abs. 1, Bst. e.
+
+geändert
+
+GS 2014.048
+
+16.01.2014
+
+01.01.2015
+
+§ 10 Abs. 1
+
+geändert
+
+GS 2014.048
+
+16.01.2014
+
+01.01.2015
+
+§ 10 Abs. 3
+
+geändert
+
+GS 2014.048
+
+16.01.2014
+
+01.01.2015
+
+§ 13 Abs. 2
+
+geändert
+
+GS 2014.048
+
+16.01.2014
+
+01.01.2015
+
+§ 14 Abs. 1
+
+geändert
+
+GS 2014.048
+
+16.01.2014
+
+01.01.2015
+
+§ 15 Abs. 1
+
+geändert
+
+GS 2014.048
+
+16.01.2014
+
+01.01.2015
+
+§ 23 Abs. 1
+
+geändert
+
+GS 2014.048
+
+16.01.2014
+
+01.01.2015
+
+§ 27 Abs. 2
+
+geändert
+
+GS 2014.048
+
+16.01.2014
+
+01.01.2015
+
+§ 28 Abs. 1
+
+geändert
+
+GS 2014.048
+
+16.01.2014
+
+01.01.2015
+
+§ 32 Abs. 1
+
+geändert
+
+GS 2014.048
+
+16.01.2014
+
+01.01.2015
+
+Anhang 1
+
+Name und Inhalt geändert
+
+GS 2014.048
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -433,10 +593,10 @@ GS 25.96
 
 10
 
-Änderungstabelle - Nach Artikel
+Änderungstabelle - Nach Paragraf
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -464,6 +624,76 @@ geändert
 
 GS 32.859
 
+§ 1 Abs. 1
+
+16.01.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.048
+
+§ 2 Abs. 1, Bst. a.
+
+16.01.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.048
+
+§ 2 Abs. 1, Bst. b.
+
+16.01.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.048
+
+§ 2 Abs. 1, Bst. c.
+
+16.01.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.048
+
+§ 2 Abs. 1, Bst. d.
+
+16.01.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.048
+
+§ 2 Abs. 1, Bst. e.
+
+16.01.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.048
+
+§ 10 Abs. 1
+
+16.01.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.048
+
 § 10 Abs. 3
 
 08.03.2012
@@ -473,6 +703,56 @@ GS 32.859
 geändert
 
 wg. GS 37.893
+
+§ 10 Abs. 3
+
+16.01.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.048
+
+§ 13 Abs. 2
+
+16.01.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.048
+
+§ 14 Abs. 1
+
+16.01.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.048
+
+§ 15 Abs. 1
+
+16.01.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.048
+
+§ 23 Abs. 1
+
+16.01.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.048
 
 § 25
 
@@ -493,6 +773,46 @@ GS 32.859
 aufgehoben
 
 GS 32.859
+
+§ 27 Abs. 2
+
+16.01.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.048
+
+§ 28 Abs. 1
+
+16.01.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.048
+
+§ 32 Abs. 1
+
+16.01.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.048
+
+Anhang 1
+
+16.01.2014
+
+01.01.2015
+
+Name und Inhalt geändert
+
+GS 2014.048
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -528,6 +848,14 @@ GS-Nr.
 In Kraft seit
 
 Bemerkungen
+
+16.01.2014
+
+2014.048
+
+01.01.2015
+
+LRV 2012/227
 
 08.03.2012
 
