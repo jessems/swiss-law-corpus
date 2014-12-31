@@ -1,512 +1,386 @@
 ---
 jurisdiction: "SG"
 number: "213.951"
-title: "Vollzugsverordnung zum Gesetz über die Staatsbeiträge an private Sonderschulen"
+title: "Verordnung über die Anerkennung und Finanzierung von privaten Sonderschulen"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/213.951/versions/1133/show_as_json"
+version: "2015-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/213.951/versions/1831/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14710"
 format: "lexwork"
 ---
 
 213.951
 
-Vollzugsverordnung<br>zum Gesetz über die Staatsbeiträge an private Sonderschulen (Sonderschulverordnung)
+Verordnung<br>über die Anerkennung und Finanzierung von privaten Sonderschulen (Sonderschulverordnung)
 
-vom 06.12.1977 (Stand 11.12.2007)
+vom 03.02.2015 (Stand 01.01.2015)
 
-Landammann und Regierungsrat des Kantons St.Gallen
+Die Regierung des Kantons St.Gallen erlässt
 
-erlassen
+in Ausführung von Art. 39ter des Volksschulgesetzes vom 13. Januar 1983[^1]
 
-in Ausführung von Art. 28 des Gesetzes über Kantonsbeiträge an private Sonderschulen vom 31. März 1977[^1]
+als Verordnung:[^2]
 
-in Ergänzung zum Bundesgesetz über die Invalidenversicherung vom 19. Juni 1959[^2], zum Bundesgesetz über Bundesbeiträge an Strafvollzugs- und Erziehungsanstalten vom 6. Oktober 1966[^3] und zu den eidgenössischen Vollzugsvorschriften dazu[^4]\*
+# (1.) I. Allgemeine Bestimmungen
 
-als Verordnung:[^5]
+###### Art. 1 Geltungsbereich
 
-# (1.) I. Geltungsbereich und Organisation
+<sup>1</sup> Diese Verordnung regelt die Anerkennung von privaten Sonderschulen und die Finanzierung der von ihnen erbrachten Leistungen.
 
-###### Art. 1\* Begriff der Sonderschulung (Art. 1 des G)[^6]
+<sup>2</sup> Sie wird sachgemäss auf die Anerkennung und Finanzierung von Durchführungsstellen der heilpädagogischen Frühförderung sowie der behinderungsspezifischen Beratung und Unterstützung angewendet.
 
-<sup>1</sup> Als Sonderschulung gelten:[^7]
+###### Art. 2 Begriffe
 
-- a) Unterricht und Förderung behinderter Kinder und Jugendlicher von 4 bis 20 Jahren in einer anerkannten Sonderschule, in Anlehnung an den Lehrplan nach dem Volksschulgesetz vom 13. Januar 1983[^8] und unter Einschluss von Therapien, Mittagsbetreuung sowie Erziehung und Förderung im Internat, nach Art. 19 Abs. 1 und 2 des Bundesgesetzes über die Invalidenversicherung vom 19. Juni 1959[^9] in der Fassung vor dem Bundesgesetz über die Schaffung und die Änderung von Erlassen zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA) vom 6. Oktober 2006[^10] sowie Art. 8 ff. der Verordnung über die Invalidenversicherung vom 17. Januar 1961[^11] in der Fassung vor dem Bundesgesetz über die Schaffung und die Änderung von Erlassen zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA) vom 6. Oktober 2006[^12];
-- b) behinderungsspezifische Unterstützung und Beratung beim Besuch der Volksschule, einschliesslich Anleitung und Beratung der Eltern, nach Art. 19 Abs. 3 des Bundesgesetzes über die Invalidenversicherung vom 19. Juni 1959[^13] in der Fassung vor dem Bundesgesetz über die Schaffung und die Änderung von Erlassen zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA) vom 6. Oktober 2006[^14] und Art. 105 Abs. 3 der Verordnung über die Invalidenversicherung vom 17. Januar 1961[^15] in der Fassung vor dem Bundesgesetz über die Schaffung und die Änderung von Erlassen zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA) vom 6. Oktober 2006[^16]. Bei Bedarf ist eine angemessene Fortsetzung möglich, längstens bis zum Erreichen des 20. Altersjahres;
-- c) Sprachheilbehandlung, Hörtraining und Ableseunterricht sowie heilpädagogische Früherziehung für behinderte Kinder zur Vorbereitung auf den Besuch einer anerkannten Sonderschule oder der Volksschule, einschliesslich Anleitung und Beratung der Eltern, nach Art. 19 Abs. 3 des Bundesgesetzes über die Invalidenversicherung vom 19. Juni 1959[^17] in der Fassung vor dem Bundesgesetz über die Schaffung und die Änderung von Erlassen zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA) vom 6. Oktober 2006[^18] sowie Art. 10 und 11 der Verordnung über die Invalidenversicherung vom 17. Januar 1961[^19] in der Fassung vor dem Bundesgesetz über die Schaffung und die Änderung von Erlassen zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA) vom 6. Oktober 2006[^20];
-- d) Sprachheilbehandlung sowie Hörtraining und Ableseunterricht zur Ermöglichung des Besuchs der Volksschule, einschliesslich Anleitung und Beratung der Eltern und Lehrer, nach Art. 19 Abs. 3 des Bundesgesetzes über die Invalidenversicherung vom 19. Juni 1959[^21] in der Fassung vor dem Bundesgesetz über die Schaffung und die Änderung von Erlassen zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA) vom 6. Oktober 2006[^22] und Art. 9 ff. der Verordnung über die Invalidenversicherung vom 17. Januar 1961[^23] in der Fassung vor dem Bundesgesetz über die Schaffung und die Änderung von Erlassen zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA) vom 6. Oktober 2006[^24]. Bei Bedarf ist eine angemessene Fortsetzung möglich, längstens bis zum Erreichen des 20. Altersjahrs.
+<sup>1</sup> In diesem Erlass bedeuten:
 
-<sup>2</sup> Die Begriffe Volksschule und Behinderung richten sich nach Art. 8 Abs. 3 und 4 Eidg V über die Invalidenversicherung vom 17. Januar 1961[^25] in der Fassung vor dem Bundesgesetz über die Schaffung und die Änderung von Erlassen zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA) vom 6. Oktober 2006[^26].
+- a) Trägerschaft: juristische Person, deren Zweck die Führung einer Sonderschule ist;
+- b) Bedarfsstufe: durchschnittlicher Grad des behinderungsbedingten Förder- und Betreuungsbedarfs der Schülerinnen und Schüler einer Sonderschule;
+- c) Betriebsnotwendige Infrastruktur: Immobilien sowie Hart- und Grünflächen einer Institution, die als Grundausstattung der Sonderschule für die Erbringung der Leistungen nach der Leistungsvereinbarung notwendig sind;
+- d) Betriebstag Schule: Kalendertag, an dem der Sonderschulbetrieb nach Stundenplan wenigstens die Blockzeiten nach Sonderpädagogik-Konzept abdeckt;
+- e) Betriebstag Wohnen: Tag, an dem das Internat der Sonderschule wenigstens eine Übernachtung mit darauffolgender Betreuung von wenigstens acht Stunden anbietet;
+- f) Präsenztag: nach Sonderpädagogik-Konzept verrechenbare und in der Präsenzliste erfasste Anwesenheit der Schülerin oder des Schülers in der Schule und im Internat.
 
-###### Art. 2\* …
+# (2.) II. Anerkennung
 
-###### Art. 3\* Zuständiges Departement
+## (2.1.) 1. Voraussetzungen
 
-<sup>1</sup> Das Erziehungsdepartement ist zuständig für alle Aufgaben des Kantons in der Sonderschulung, soweit Gesetze oder diese Verordnung nichts anderes bestimmen.
+###### Art. 3 Bedarf
 
-###### Art. 4\* Sonderschulkommission (Art. 3 des G) a) Zusammensetzung[^27]
+<sup>1</sup> Für das Angebot der Sonderschule besteht im Kanton nach Massgabe des Versorgungskonzepts für den Sonderschulunterricht[^3] ein Bedarf.
 
-<sup>1</sup> Der Regierungsrat wählt eine Sonderschulkommission von fünf bis sieben Mitgliedern.
+###### Art. 4 Gemeinnützigkeit
 
-<sup>2</sup> Die Kommission steht unter der Aufsicht des Bildungsdepartementes.
+<sup>1</sup> Die Trägerschaft verfolgt einen gemeinnützigen Zweck.
 
-###### Art. 5\* b) Aufgaben
+<sup>2</sup> Gemeinnützigkeit wird vermutet, wenn:
 
-<sup>1</sup> Die Sonderschulkommission hat neben den anderen, ihr durch diese Verordnung übertragenen Befugnissen folgende Aufgaben:
+- a) die Trägerschaft aufgrund ihres gemeinnützigen Zwecks von der Steuerpflicht befreit ist;
+- b) die Mitglieder des obersten Leitungsorgans keine oder eine minimale Entschädigung für ihre Leistungen und Spesenersatz beziehen.
 
-- a) ...
-- b) sie wirkt bei der Anerkennung und Überwachung der Sonderschulen durch den Kanton mit;
-- c) sie berät das Erziehungsdepartement in Fragen der Sonderschulung;
-- d) sie beaufsichtigt die Internatsbetriebe in sachgemässer Anwendung von Art. 6 bis 8 der Verordnung über Kinder- und Jugendheime vom 21. September 1999.[^28]
+###### Art. 5 Betriebskonzept
 
-# (2.) II. Kantonale Anerkennung der Sonderschulen[^29]
+<sup>1</sup> Die Sonderschule verfügt über ein Betriebskonzept, das Leistungen, Finanzierung, Führung und Organisation sowie Massnahmen zur Qualitätssicherung und -entwicklung regelt und die Erfüllung der Leistungsvereinbarung in pädagogischer, organisatorischer und finanzieller Hinsicht sicherstellt.
 
-## (2.1.) 1. Anerkennungsvoraussetzungen
+<sup>2</sup> Das Betriebskonzept untersteht der Genehmigung des Bildungsdepartementes.
 
-###### Art. 6 Gemeinnützigkeit (Art. 2 Abs. 2 des G)[^30]
+###### Art. 6 Leitung
 
-<sup>1</sup> Die Führung der Sonderschule muss einem öffentlichen Bedürfnis im Kanton entsprechen und darf keine Gewinnabsichten verfolgen.
+<sup>1</sup> Die Leitung der Sonderschule erfüllt die Ausbildungsanforderungen nach Sonderpädagogik-Konzept.
 
-###### Art. 7 Bewilligung als Privatschule
+<sup>2</sup> Das Amt für Volksschule kann Ausnahmen bewilligen.
 
-<sup>1</sup> Der Träger der Sonderschule muss über eine Bewilligung des Erziehungsrates zur Führung einer Privatschule verfügen.
+###### Art. 7 Fachpersonal
 
-###### Art. 8 Fachpersonal (Art. 2 Abs. 2 des G)[^31]
+<sup>1</sup> Die Lehrpersonen sowie das sonderpädagogisch, sozialpädagogisch und therapeutisch tätige Personal in Sonderschule und im Internat erfüllen die Ausbildungsanforderungen nach Sonderpädagogik-Konzept.
 
-<sup>1</sup> Der Leiter und die Personen, die mit der Schulung, Erziehung sowie der Durchführung pädagogisch-therapeutischer Massnahmen betraut sind, müssen über eine Bewilligung zur Berufsausübung der Sonderschulkommission verfügen. Die Sonderschulkommission entscheidet aufgrund der Ausbildung des Bewerbers.
+###### Art. 8 Interne Aufsicht
 
-<sup>2</sup> Soweit beim Stellenantritt die Ausbildungsanforderungen nicht vollständig erfüllt sind, kann die Sonderschulkommission eine befristete Bewilligung zur Berufsausübung erteilen. Sie kann die Bewilligung mit Auflagen versehen.
+<sup>1</sup> Das oberste Leitungsorgan stellt eine von der operativen Leitung unabhängige interne Aufsicht sicher.
 
-###### Art. 9 Schulleitung
+<sup>2</sup> Die interne Aufsicht:
 
-<sup>1</sup> Verfügt der Heimleiter nicht über ein Lehrerdiplom, ist die Schulleitung einem dazu befähigten Lehrer der Sonderschule zu übertragen.
+- a) prüft, ob die Institution den Qualitätsanforderungen nach Sonderpädagogik-Konzept genügt;
+- b) erstattet dem obersten Leitungsorgan regelmässig Bericht über ihre Tätigkeit.
 
-<sup>2</sup> Über Ausnahmen entscheidet die Sonderschulkommission.
+###### Art. 9 Betriebsnotwendige Infrastruktur
 
-###### Art. 10 Räume und Einrichtungen
+<sup>1</sup> Die betriebsnotwendige Infrastruktur der privaten Sonderschule ist zweckmässig, entspricht den Bedürfnissen der Schülerinnen und Schüler und gewährleistet einen ordnungsgemässen Unterricht sowie eine ausreichende Betreuung.
 
-<sup>1</sup> Die Räume und Einrichtungen der Sonderschule müssen einen zeitgemässen Unterricht gewährleisten.
-
-###### Art. 11 Internatsbetriebe
-
-<sup>1</sup> Internatsbetriebe müssen ausserdem den Vorschriften über die Pflegekinder und die Kinderheime[^32] genügen.
+<sup>2</sup> Das Bildungsdepartement bezeichnet in der Leistungsvereinbarung[^4] die betriebsnotwendige Infrastruktur.
 
 ## (2.2.) 2. Verfahren
 
-###### Art. 12\* Gesuch
+###### Art. 10 Zuständigkeit
 
-<sup>1</sup> Sonderschulen, die sich um die kantonale Anerkennung bewerben, haben dem Bildungsdepartement ein schriftliches Gesuch einzureichen. Mit dem Gesuch ist darzulegen, dass die Anerkennungsvoraussetzungen erfüllt sind.
+<sup>1</sup> Das Bildungsdepartement erteilt und entzieht die Anerkennung.[^5]
 
-###### Art. 13\* Entscheid
+<sup>2</sup> Die Trägerschaft reicht das Gesuch um Anerkennung beim Amt für Volksschule ein.
 
-<sup>1</sup> Über die Anerkennung entscheidet das Bildungsdepartement nach Anhören der Sonderschulkommission.
+###### Art. 11 Gesuch
 
-<sup>2</sup> Die Anerkennung kann an Bedingungen geknüpft und mit Auflagen versehen werden.
+<sup>1</sup> Das Gesuch um Anerkennung als Sonderschule enthält:
 
-###### Art. 14 Erneuerung
+- a) Statuten oder Stiftungsurkunde der Trägerschaft sowie Auszug aus dem Handelsregister;
+- b) Betriebskonzept;
+- c) Anzahl der angebotenen Plätze;
+- d) Personalien der Mitglieder des obersten Leitungsorgans sowie Angaben zu Entschädigung und zur Spesenausrichtung;
+- e) Angaben über die interne Organisation;
+- f) Personalien und Qualifikation der operativen Leitung, insbesondere Lebenslauf, Ausbildungsnachweise und Strafregisterauszug;
+- g) Angaben zur betriebsnotwendigen Infrastruktur und deren Verwendung;
+- h) Nachweis über Massnahmen zur Qualitätssicherung und -entwicklung;
+- i) Angaben zur internen Aufsicht und deren Unabhängigkeit sowie fachlichen Eignung sowie zum internen Beschwerdeweg;
+- j) Angaben zur Revisionsstelle.
 
-<sup>1</sup> Das Anerkennungsgesuch ist zu erneuern:
+<sup>2</sup> Das Amt für Volksschule kann weitere Unterlagen verlangen.
 
-- a) bei Übernahme der Sonderschule durch einen neuen Träger,
-- b) bei Änderung des Zwecks oder der Konzeption der Sonderschule.
+###### Art. 12 Anerkennung
 
-###### Art. 15\* Verzicht
+<sup>1</sup> Das Bildungsdepartement anerkennt eine Sonderschule nach Anhörung der Sonderschulkommission, wenn die Voraussetzungen nach Art. 3 bis 9 dieses Erlasses erfüllt sind.
 
-<sup>1</sup> Will eine Sonderschule auf die Anerkennung verzichten, so hat sie das Bildungsdepartement mindestens sechs Monate im voraus davon in Kenntnis zu setzen. Sie hat für den Übertritt der Schüler in eine andere anerkannte Sonderschule zu sorgen.
+<sup>2</sup> Es kann die Anerkennung an Bedingungen knüpfen und mit Auflagen versehen.
 
-<sup>2</sup> Der Verzicht auf die Anerkennung ist nur auf Ende eines Semesters zulässig.
+###### Art. 13 Erneuerung
 
-###### Art. 16\* Entzug
+<sup>1</sup> Die Trägerschaft stellt erneut ein Gesuch um Anerkennung:
 
-<sup>1</sup> Erfüllt eine anerkannte Sonderschule die Voraussetzungen gemäss Art. 6 bis 11 dieser Verordnung nicht mehr oder genügt sie ihrer Aufgabe in pädagogischer oder organisatorischer Hinsicht nicht mehr, so wird sie vom Bildungsdepartement verwarnt und aufgefordert, die beanstandeten Mängel innert angemessener Frist zu beheben.
+- a) bei einem Wechsel der Trägerschaft;
+- b) bei Änderung von Zweck oder Betriebskonzept der Sonderschule.
 
-<sup>2</sup> Entspricht die Sonderschule dieser Aufforderung nicht oder nur ungenügend, wird die Anerkennung vom Bildungsdepartement entzogen.
+###### Art. 14 Verzicht
 
-###### Art. 17\* Ausserkantonale Sonderschulen (Art. 2 Abs. 3 des G)[^33]
+<sup>1</sup> Die Trägerschaft kann unter Wahrung einer Frist von wenigstens 18 Monaten auf Ende eines Schuljahres auf die Anerkennung verzichten.
 
-<sup>1</sup> Für Sonderschulen ausserhalb des Kantons St.Gallen, die vom zuständigen Kanton nicht anerkannt sind, finden die Vorschriften für die Sonderschulen im Kanton St.Gallen sachgemäss Anwendung.
+## (2.3.) 3. Leistungsvereinbarung
 
-<sup>2</sup> Die Sonderschulkommission prüft die Anerkennungsvoraussetzungen.
+###### Art. 15 Grundsatz
 
-## (2.3.) 3. Pflichten der anerkannten Sonderschulen
+<sup>1</sup> Das Bildungsdepartement schliesst mit der Trägerschaft einer anerkannten privaten Sonderschule eine Leistungsvereinbarung ab.
 
-###### Art. 18 Finanzhaushalt a) im allgemeinen
+###### Art. 16 Inhalt
 
-<sup>1</sup> Die Sonderschulen haben ihre Ausgaben bei zweckmässiger Schul- und Betriebsorganisation auf das Notwendige zu beschränken.
+<sup>1</sup> Die Leistungsvereinbarung regelt insbesondere:
 
-<sup>2</sup> Vermögenszuflüsse und -erträge sind mit den Betriebskosten zu verrechnen.\*
+- a) Leistungsangebot;
+- b) Einzugsgebiet;
+- c) Öffnungszeiten und Platzangebot der ausserschulischen Betreuung für Tagesschülerinnen und -schüler sowie des Internats;
+- d) Bedarfsstufe in den Bereichen Schule und Internat;
+- e) Tarifstufe für den Transport;
+- f) Anzahl Notfallplätze im Internat;
+- g) betriebsnotwendige Infrastruktur;
+- h) jährliche Berichterstattung einschliesslich Bericht der internen Aufsicht.
 
-<sup>3</sup> Vermögen darf nicht zweckentfremdet werden.\*
+## (2.4.) 4. Aufsicht
 
-###### Art. 19 b) Kostengutsprache (Art. 17 Abs. 2 des G)[^34]
+###### Art. 17 Überprüfung
 
-<sup>1</sup> Für Kinder mit Wohnsitz ausserhalb des Kantons St.Gallen ist die Kostengutsprache vor dem Eintritt in die Sonderschule einzuholen.
+<sup>1</sup> Das Amt für Volksschule überprüft jährlich:
 
-###### Art. 20 Bevorzugung von St.Galler Kindern (Art. 20 des G)[^35]
+- a) das Erfüllen der Voraussetzungen der Anerkennung;
+- b) das Erfüllen der Leistungsvereinbarung;
+- c) die Betriebsrechnung der Sonderschule und die Einhaltung der Zweckgebundenheit des Mitteleinsatzes.
 
-<sup>1</sup> Die Sonderschulen haben Anmeldungen von Kindern mit Wohnsitz im Kanton St.Gallen, die eine dem Zweck der Schule entsprechende Behinderung aufweisen, gegenüber Anmeldungen von Kindern mit Wohnsitz ausserhalb des Kantons St.Gallen vorzuziehen.
+<sup>2</sup> Die Sonderschule reicht dem Amt für Volksschule jährlich die für die Überprüfung erforderlichen Unterlagen ein.
 
-###### Art. 21 Personal a) festangestelltes Personal
+<sup>3</sup> Das Amt für Volksschule legt Inhalt und Form der jährlichen Berichterstattung fest.
 
-<sup>1</sup> Mit den festangestellten Personen sind schriftliche Arbeitsverträge abzuschliessen.
+###### Art. 18 Meldepflicht
 
-###### Art. 22 b) Praktikanten
+<sup>1</sup> Die Trägerschaft meldet dem Amt für Volksschule:
 
-<sup>1</sup> Praktikanten dürfen nur unter Anleitung und Verantwortung von ausgebildeten Fachkräften eingesetzt werden.
+- a) Änderungen von Tatsachen, die Voraussetzungen der Anerkennung betreffen;
+- b) besondere Vorkommnisse, die negative Auswirkungen auf die betreuten Schülerinnen und Schüler oder den Betrieb der Sonderschule haben können.
 
-###### Art. 23\* c) Änderungen
+###### Art. 19 Entzug
 
-<sup>1</sup> Änderungen in der Leitung der Schule, im Lehrkörper und beim übrigen Fachpersonal sind dem Bildungsdepartement unaufgefordert zu melden.
+<sup>1</sup> Erfüllt die Sonderschule die Voraussetzungen nach Art. 3 bis 9 dieses Erlasses nicht mehr oder genügt sie ihrer Aufgabe in pädagogischer, organisatorischer oder finanzieller Hinsicht nicht mehr, wird die Trägerschaft vom Amt für Volksschule verwarnt und aufgefordert, die beanstandeten Mängel innert angemessener Frist zu beheben.
 
-###### Art. 24 d) Lehrerfortbildung
+<sup>2</sup> Entspricht die Trägerschaft dieser Aufforderung nicht oder ungenügend, entzieht das Bildungsdepartement die Anerkennung.
 
-<sup>1</sup> Die Lehrer der Sonderschulen sind in gleicher Weise wie die Lehrer an den öffentlichen Schulen zur Fortbildung verpflichtet. Die Sonderschulen haben den Lehrern den Besuch der Fortbildungsveranstaltungen zu ermöglichen.
+# (3.) III. Finanzierung
 
-<sup>2</sup> Die Fortbildung der Erzieher ist zu gewährleisten.
+## (3.1.) 1. Allgemeine Bestimmungen
 
-###### Art. 25 Auskunfterteilung
+###### Art. 20 Grundsatz
 
-<sup>1</sup> Die Sonderschulen sind verpflichtet, den zuständigen Aufsichtsbehörden die für die Erfüllung ihrer Aufgaben erforderlichen Auskünfte zu erteilen und Kontrollen zu ermöglichen.
+<sup>1</sup> Der Kanton trägt höchstens den Aufwand der Sonderschule für die Erfüllung der Leistungsvereinbarung nach Abzug der Beiträge der Unterhaltspflichtigen.
 
-## (2.4.) 4. Sonderschulung im Einzelfall
+<sup>2</sup> Die Abgeltung erfolgt durch leistungsabhängige Pauschalen.
 
-###### Art. 25<sup>bis</sup>\* Zulassung
+<sup>3</sup> Das Amt für Volksschule legt die Höhe der Beiträge der Unterhaltspflichtigen für Verpflegung sowie Betreuung und Pflege fest.
 
-<sup>1</sup> Die Bewilligung einer Sonderschulung im Einzelfall richtet sich sachgemäss nach den Vorschriften über die Bewilligung einer Privatschule[^36] und die Anerkennung einer Sonderschule.[^37]
+###### Art. 21 Ausserkantonale Schülerinnen und Schüler
 
-<sup>2</sup> Zuständig ist das Erziehungsdepartement.
+<sup>1</sup> Das Amt für Volksschule legt für ausserkantonale Schülerinnen und Schüler die für die Rechnungsstellung verbindliche Leistungsabgeltung[^6] fest.
 
-# (3.) III. Beiträge an die Sonderschulung in der Verantwortung anerkannter Sonderschulen[^38]\*
+<sup>2</sup> Für den Transport der Schülerinnen und Schüler holt die Sonderschule eine individuelle Kostengutsprache beim zuständigen Kanton ein.
 
-## (3.1.) 1. Anrechenbare Aufwendungen\*
+<sup>3</sup> Die Rechnungstellung an den zuständigen Kanton obliegt der Sonderschule.
 
-###### Art. 26 Baubeiträge (Art. 5 des G) a) Reparaturkosten[^39]
+## (3.2.) 2. Leistungsabhängige Pauschalen
 
-<sup>1</sup> Als Baukosten gelten auch Reparaturkosten, die den ordentlichen baulichen Unterhalt übersteigen.
+###### Art. 22 Arten
 
-###### Art. 27\* b) Schulen mit ausserkantonalen Schülern (Art. 6 des G)[^40]
+<sup>1</sup> Die Leistungen der Sonderschule werden mit den Pauschalen Schule, Wohnen, Transport und Infrastruktur abgegolten.
 
-<sup>1</sup> In Schulen mit ausserkantonalen Schülern wird für die Ermittlung des Anteils der Schüler mit Wohnsitz im Kanton St.Gallen auf die durchschnittliche Zahl der Schüler der drei vorangegangenen Rechnungsjahre abgestellt.
+###### Art. 23 Festlegung a) Pauschalen Schule, Wohnen und Transport
 
-###### Art. 28\* Betriebsbeiträge (Art. 11 ff. des G) a) im Allgemeinen[^41]
+<sup>1</sup> Das Bildungsdepartement legt die Pauschalen Schule, Wohnen und Transport jährlich fest. Bei der Festlegung wird die Entwicklung der Personalkosten und der Teuerung berücksichtigt.
 
-<sup>1</sup> Für die Ermittlung des Betriebsbeitrages werden nur jene Aufwendungen angerechnet, die zur Erfüllung der Aufgabe der Sonderschule notwendig sind und die allgemein üblichen Ansätze nicht übersteigen.
+<sup>2</sup> Der für die Berechnung der Pauschalen massgebende Personalaufwand richtet sich:
 
-<sup>2</sup> Voraussehbare Aufwendungen werden nur so weit angerechnet, als sie in dem vom Bildungsdepartement genehmigten Voranschlag enthalten sind.
+- a) für Lehrpersonen und therapeutisch tätiges Personal nach den Vorschriften über den Lohn der Volksschul-Lehrpersonen[^7];
+- b) für das übrige Personal nach dem Personalrecht für das Staatspersonal[^8].
 
-<sup>3</sup> Vorbehalten bleibt die Verrechnung nach Art. 18 Abs. 2 dieser Verordnung.
+###### Art. 24 b) Pauschale Infrastruktur
 
-###### Art. 28<sup>bis</sup>\* a bis) Transportkosten (Art. 11 Bst. b Ziff. 1 des G)[^42]
+<sup>1</sup> Das Bildungsdepartement legt die Pauschale Infrastruktur für die Sonderschule aufgrund einer statistischen Erhebung der Instandhaltungs- und Instandsetzungskosten fest. Die Pauschale Infrastruktur wird in der Regel nach zehn Jahren aktualisiert.
 
-<sup>1</sup> Entschädigt werden grundsätzlich die Transportkosten nach Art. 19 Abs. 2 Bst. d des Bundesgesetzes über die Invalidenversicherung vom 19. Juni 1959[^43] in der Fassung vor dem Bundesgesetz über die Schaffung und die Änderung von Erlassen zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA) vom 6. Oktober 2006[^44] und Art. 8<sup>quater</sup> der Verordnung über die Invalidenversicherung vom 17. Januar 1961[^45] in der Fassung vor dem Bundesgesetz über die Schaffung und die Änderung von Erlassen zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA) vom 6. Oktober 2006[^46].[^47]
+###### Art. 25 Höhe und Ausrichtung a) Pauschale Schule
 
-<sup>2</sup> Ist das Kind oder der Jugendliche wegen der Behinderung auf ein anderes Transportmittel angewiesen, werden dessen Kosten angerechnet. Geringfügige Auslagen für Fahrten im Ortskreis werden nicht angerechnet. Das Erziehungsdepartement regelt das Verfahren.
+<sup>1</sup> Die Pauschale Schule deckt ab:
 
-###### Art. 28<sup>ter</sup>\* ater) Kosten der behinderungsspezifischen Unterstützung und Beratung beim Besuch der Volksschule (Art. 11 Bst. b Ziff. 2 des G)[^48],[^49]
+- a) die schulische Förderung nach der Bedarfsstufe;
+- b) die ausserschulische Betreuung nach der Bedarfsstufe;
+- c) Leitung und Verwaltung sowie Dienste und Sachaufwand im Bereich Schule.
 
-<sup>1</sup> Entschädigt werden die Kosten behinderungsspezifischer Unterstützung und Beratung beim Besuch der Volksschule nach Art. 19 Abs. 3 des Bundesgesetzes über die Invalidenversicherung vom 19. Juni 1959[^50] in der Fassung vor dem Bundesgesetz über die Schaffung und die Änderung von Erlassen zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA) vom 6. Oktober 2006[^51] und Art. 105 Abs. 3 der Verordnung über die Invalidenversicherung vom 17. Januar 1961[^52] in der Fassung vor dem Bundesgesetz über die Schaffung und die Änderung von Erlassen zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA) vom 6. Oktober 2006[^53] für:[^54]
+<sup>2</sup> Sie wird je Schülerin oder Schüler und Präsenztag ausgerichtet.
 
-- a) blinde und sehbehinderte Kinder und Jugendliche mit einer korrigierten Sehschärfe unter 0,3 bei beidäugigem Sehen;
-- b) gehörlose und hörbehinderte Kinder und Jugendliche mit einem mittleren Hörverlust des besseren Ohrs im Reintonaudiogramm von wenigstens 30 dB oder einem äquivalenten Hörverlust im Sprachaudiogramm;
-- c) schwer körperbehinderte Kinder und Jugendliche.
+<sup>3</sup> Bei einem nach Sonderpädagogik-Konzept unvorhersehbaren Austritt einer Schülerin oder eines Schülers mit schulrechtlichem Aufenthalt im Kanton St.Gallen während des Semesters wird die Pauschale bis Ende Semester ausgerichtet. Vorbehalten bleibt die Belegung des Platzes durch eine andere Schülerin oder einen anderen Schüler.
 
-<sup>2</sup> Vorbehalten sind Therapien und Stützunterricht nach der Gesetzgebung über die Volksschule.[^55]
+###### Art. 26 b) Pauschale Wohnen
 
-###### Art. 29\* b) Gehaltsansätze für das Fachpersonal
+<sup>1</sup> Die Pauschale Wohnen deckt ab:
 
-<sup>1</sup> Für das notwendige Fachpersonal sind die tatsächlichen Gehaltsaufwendungen anrechenbar. Höchstens anrechenbar sind jedoch:
+- a) die Betreuung im Internat nach der Bedarfsstufe;
+- b) Leitung und Verwaltung sowie Dienste und Sachaufwand im Bereich Wohnen.
 
-- a) für Lehrer und Kindergärtnerinnen die vom Gesetz über die Besoldung der Volksschullehrer vorgesehenen Leistungen;
-- b) für Heim- und Schulleiter, Sozialpädagogen sowie Erziehungshilfen:
-  -  die vom Bildungsdepartement im Rahmen von Richtlinien vorgesehenen Grundgehälter;
-  -  Gehaltszahlungen an Ruhetagen und bei Ferien oder Urlaub, Entschädigungen für Überzeitarbeit, Zulagen, Bezüge, Vergütungen, Fortzahlungen, Treueprämien und der Teuerungsausgleich in sachgemässer Anwendung der Dienst- und Besoldungsordnung für das Staatspersonal;
-- c) für Psychologen und Therapeuten die von der Dienst- und Besoldungsordnung für das Staatspersonal[^56] für entsprechende Funktionen an Spitälern und Kliniken vorgesehenen Leistungen; bei stundenweisen Einsätzen die mit der eidgenössischen Invalidenversicherung für den kantonalen schulpsychologischen Dienst vereinbarten Ansätze;
-- d) für Psychiater die von der Dienst- und Besoldungsordnung für das Staatspersonal[^57] für Spezialärzte an Kliniken vorgesehenen Leistungen.
+<sup>2</sup> Sie wird je Schülerin oder Schüler und Präsenztag ausgerichtet.
 
-###### Art. 30\* …
+<sup>3</sup> Bei einem nach Sonderpädagogik-Konzept unvorhersehbaren Austritt einer Schülerin oder eines Schülers mit schulrechtlichem Aufenthalt im Kanton St.Gallen während des Semesters wird die Pauschale bis Ende Semester ausgerichtet. Vorbehalten bleibt die Belegung des Platzes durch eine andere Schülerin oder einen anderen Schüler.
 
-###### Art. 31 d) Personalversicherungsprämien
+###### Art. 27 c) Pauschale Transport
 
-<sup>1</sup> Personalversicherungsprämien werden angerechnet, soweit sie die in den öffentlichen Volksschulen geltenden Ansätze nicht übersteigen.
+<sup>1</sup> Grundlage zur Berechnung der Pauschale ist:
 
-###### Art. 32 e) Betriebskosten für Schul- und Internatsräumlichkeiten (Art. 14 Abs. 3 des G)[^58]
+- a) die durchschnittliche Distanz vom Wohnort der Schülerinnen und Schüler zur Sonderschule;
+- b) die Art der Transportmittel nach Leistungsvereinbarung.
 
-<sup>1</sup> Als anrechenbare Betriebskosten für Schul- und Internatsräumlichkeiten werden anerkannt:
+<sup>2</sup> Die Pauschale wird:
 
-- a) Amortisationsquoten und Schuldzinsen;
-- b) Aufwendungen für Heizung, Beleuchtung und Reinigung;
-- c) Aufwendungen für den ordentlichen baulichen Unterhalt.
+- a) für die Tagessonderschule je Schülerin oder Schüler und Präsenztag ausgerichtet;
+- b) für die Sonderschule mit Internat für zwei Fahrten je fünf Präsenztage je Schülerin oder Schüler ausgerichtet.
 
-###### Art. 32<sup>bis</sup>\* Defizitbeitrag (Art. 18<sup>bis</sup> des G)[^59]
+<sup>3</sup> Bei einem nach Sonderpädagogik-Konzept unvorhersehbaren Austritt einer Schülerin oder eines Schülers mit schulrechtlichem Aufenthalt im Kanton St.Gallen während des Semesters wird die Pauschale bis Ende Semester ausgerichtet. Vorbehalten bleibt die Belegung des Platzes durch eine andere Schülerin oder einen anderen Schüler.
 
-<sup>1</sup> . Die durchschnittlichen Kosten für einen Primarschüler im Kanton werden aufgrund der vorletzten Jahresrechnung der Schulgemeinden ermittelt.
+###### Art. 28 d) Pauschale Infrastruktur
 
-<sup>2</sup> Der Defizitbeitrag wird angepasst, wenn sich die durchschnittlichen Kosten um wenigstens 5 Prozent verändert haben.
+<sup>1</sup> Die Pauschale Infrastruktur wird zur Instandhaltung und Instandsetzung der betriebsnotwendigen Infrastruktur ausgerichtet.
 
-###### Art. 32<sup>ter</sup>\* Beitrag an eine Sonderschulung im Einzelfall (Art. 16<sup>bis</sup> des G)[^60]
+<sup>2</sup> Sie wird jährlich ausgerichtet.
 
-<sup>1</sup> An eine Sonderschulung im Einzelfall werden ausgerichtet:
+###### Art. 29 Verwendung
 
-- a) von der Schulgemeinde an den Kanton ein Beitrag im Umfang der durchschnittlichen Kosten für einen Schüler der Kleinklasse;
-- b) vom Kanton an den Träger der Sonderschulung im Einzelfall:[^61]
-- 1. ein Schulgeldbeitrag nach Art. 8<sup>bis</sup> der Verordnung über die Invalidenversicherung vom 17. Januar 1961[^62] in der Fassung vor dem Bundesgesetz über die Schaffung und die Änderung von Erlassen zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA) vom 6. Oktober 2006[^63] und ein Kostgeldbeitrag nach Art. 8<sup>ter</sup> der Verordnung über die Invalidenversicherung vom 17. Januar 1961[^64] in der Fassung vor dem Bundesgesetz über die Schaffung und die Änderung von Erlassen zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA) vom 6. Oktober 2006[^65];
-- 2. ein zusätzlicher Beitrag von Fr. 6000.–.
+<sup>1</sup> Die Sonderschule verwendet die Pauschalen im Rahmen der Leistungsvereinbarung eigenverantwortlich, aber zweckgebunden.
 
-## (3.2.) 2. Verfahren
+<sup>2</sup> Bei den Personalkosten gelten die Gehaltsansätze nach anwendbarem Personalrecht[^9] und Sonderpädagogik-Konzept als zweckgebunden.
 
-###### Art. 33 Baubeitragsgesuch (Art. 8 des G)[^66]
+<sup>3</sup> Die Pauschale Infrastruktur wird nicht verwendet für:
 
-<sup>1</sup> Das Gesuch um Ausrichtung eines Baubeitrages muss über den Zweck, die Finanzierung und das Bedürfnis für das Bauvorhaben Aufschluss geben.
+- a) kapazitätserweiternde Investitionen, die nicht durch die Leistungsvereinbarung gedeckt sind;
+- b) Investitionen, die nicht betriebsnotwendig sind.
 
-###### Art. 34\* Raumprogramm
+###### Art. 30 Leistungsabrechnung
 
-<sup>1</sup> Mit der Ausarbeitung des Ausführungsprojektes darf erst begonnen werden, nachdem das Bildungsdepartement das Raumprogramm genehmigt hat.
+<sup>1</sup> Die Sonderschule reicht dem Amt für Volksschule monatlich eine Leistungsabrechnung ein.
 
-###### Art. 35 Zusicherung des Baubeitrages
+<sup>2</sup> Das Bildungsdepartement erlässt Weisungen zur monatlichen Leistungsabrechnung und zur Rechnungslegung.
 
-<sup>1</sup> Die Zusicherung des Baubeitrages erfolgt zusammen mit der Genehmigung des Ausführungsprojektes.
+###### Art. 31 Datenerfassung und -lieferung
 
-###### Art. 36\* Betriebsbeitragsgesuche
+<sup>1</sup> Die Sonderschule erfasst:
 
-<sup>1</sup> Über Verfahren, Termine und Beilagen für die Einreichung von Gesuchen um Ausrichtung eines Betriebsbeitrages erlässt das Bildungsdepartement die erforderlichen Weisungen.
+- a) Betriebstage Schule;
+- b) Betriebstage Wohnen;
+- c) Präsenztage der Schülerinnen und Schüler in Schule und Internat.
 
-###### Art. 37\* Kostengutsprache
+<sup>2</sup> Sie reicht die Daten dem Amt für Volksschule mit der monatlichen Leistungsabrechnung ein.
 
-<sup>1</sup> Das Erziehungsdepartement verfügt die Kostengutsprache für den Schulbesuch[^67], wenn der Schulrat auf der Grundlage von Bericht und Antrag eines schulpsychologischen Dienstes[^68] den Besuch einer Sonderschule angeordnet hat.
+## (3.3.) 3. Schwankungsfonds
 
-<sup>2</sup> Es verfügt die Kostengutsprache für behinderungsspezifische Unterstützung und Beratung beim Besuch der Volksschule[^69] nach Art. 19 Abs. 3 des Bundesgesetzes über die Invalidenversicherung vom 19. Juni 1959[^70] in der Fassung vor dem Bundesgesetz über die Schaffung und die Änderung von Erlassen zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA) vom 6. Oktober 2006[^71] und Art. 105 Abs. 3 der Verordnung über die Invalidenversicherung vom 17. Januar 1961[^72] in der Fassung vor dem Bundesgesetz über die Schaffung und die Änderung von Erlassen zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA) vom 6. Oktober 2006[^73] im Einzelfall.[^74]
+###### Art. 32 Arten und Verwendung
 
-###### Art. 37<sup>bis</sup>\* Sonderschulung im Einzelfall
+<sup>1</sup> Die Sonderschule führt als Schwankungsfonds:
 
-<sup>1</sup> Vor Beginn der Sonderschulung im Einzelfall ist:
+- a) einen Betriebsfonds zum Ausgleich des Betriebsergebnisses;
+- b) einen Infrastrukturfonds zur Finanzierung der Instandsetzung der betriebsnotwendigen Infrastruktur.
 
-- a) beim Schulrat Kostengutsprache einzuholen;
-- b) beim Bildungsdepartement die Beitragsberechtigung feststellen zu lassen.
+<sup>2</sup> Die Sonderschule verwendet die Schwankungsfonds eigenverantwortlich, aber zweckgebunden.
 
-<sup>2</sup> Das Bildungsdepartement verfügt über die Beitragsberechtigung, wenn der Schulrat den Besuch einer Sonderschule angeordnet hat.
+###### Art. 33 Betriebsfonds
 
-<sup>3</sup> Bei Einreichung des Gesuchs nach Schuleintritt werden in der Regel ab diesem Zeitpunkt Staatsbeiträge gewährt.
+<sup>1</sup> Dem Betriebsfonds werden nach Abschluss der Betriebsrechnung Überschüsse aus den Pauschalen Schule, Wohnen und Transport zugewiesen.
 
-## (3.3.) 3. Auszahlung
+<sup>2</sup> Aus dem Betriebsfonds werden allfällige Unterdeckungen in den Bereichen Schule, Wohnen oder Transport ausgeglichen.
 
-###### Art. 38 Baubeiträge
+<sup>3</sup> Erreicht der Betriebsfonds 20 Prozent des kumulierten Betrags aus den Pauschalen Schule, Wohnen und Transport des vorangehenden Kalenderjahres, werden allfällige Überschüsse aus den Pauschalen Schule, Wohnen und Transport dem Kanton zurückerstattet.
 
-<sup>1</sup> Baubeiträge werden nach Massgabe des Baufortschrittes und der Dringlichkeit im Rahmen der vom Grossen Rat bewilligten Kredite ausbezahlt.
+###### Art. 34 Infrastrukturfonds
 
-###### Art. 39\* Betriebsbeiträge
+<sup>1</sup> Dem Infrastrukturfonds werden zugewiesen:
 
-<sup>1</sup> Betriebsbeiträge werden wie folgt ausbezahlt:
+- a) die Mittel aus der Pauschale Infrastruktur für die Instandsetzung;
+- b) der Erlös aus der Veräusserung von Immobilien, die ganz oder teilweise durch den Kanton finanziert wurden.
 
-- a) Teilzahlungen am Ende eines Quartals;
-- b) Schlusszahlung aufgrund der durch das Erziehungsdepartement genehmigten Jahresrechnung.
+<sup>2</sup> Die Verwendung der Mittel aus dem Infrastrukturfonds richtet sich nach Art. 29 und 30 dieses Erlasses.
 
-###### Art. 40\* …
+<sup>3</sup> Erreicht der Fonds das Fünffache der jährlichen Pauschale Infrastruktur, werden nicht verwendete Mittel aus der Pauschale Infrastruktur und Erlöse aus der Veräusserung von Immobilien, die ganz oder teilweise durch den Kanton finanziert wurden, dem Kanton zurückerstattet.
 
-###### Art. 41\* …
+###### Art. 35 Ersatzinvestitionen
 
-# (3<sup>bis</sup>.) IIIbis. Beiträge an andere Massnahmen der Sonderschulung[^75]\*
+<sup>1</sup> Ersatzinvestitionen, die durch die Pauschale Infrastruktur oder den Infrastrukturfonds finanziert werden und den Betrag von Fr. 100 000.– je Objekt übersteigen, unterliegen der Genehmigung des Bildungsdepartementes.
 
-###### Art. 41<sup>bis</sup>\* Vorbereitung auf den Sonder- und Volksschulunterricht (Art. 1 Abs. 3 des G)[^76],[^77]
+<sup>2</sup> Das Bildungsdepartement prüft unter Beizug des Baudepartementes die Betriebsnotwendigkeit und Zweckmässigkeit der Ersatzinvestitionen. Es verfügt Anpassungen am Bauprojekt, soweit dies zur Erfüllung der Leistungsvereinbarung nötig ist.
 
-<sup>1</sup> Das Erziehungsdepartement verfügt die Kostengutsprache für Massnahmen zur Vorbereitung auf den Sonder- und Volksschulunterricht nach Art. 19 Abs. 3 des Bundesgesetzes über die Invalidenversicherung vom 19. Juni 1959[^78] in der Fassung vor dem Bundesgesetz über die Schaffung und die Änderung von Erlassen zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA) vom 6. Oktober 2006[^79] sowie Art. 10 und 11 der Verordnung über die Invalidenversicherung vom 17. Januar 1961[^80] in der Fassung vor dem Bundesgesetz über die Schaffung und die Änderung von Erlassen zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA) vom 6. Oktober 2006[^81] auf der Grundlage des Berichts und des Antrags einer anerkannten, in der Regel von der Durchführungsstelle unabhängigen Abklärungsstelle.
+## (3.4) 4. Darlehen
 
-<sup>2</sup> Für die Transportkosten wird Art. 28<sup>bis</sup> dieses Erlasses sachgemäss angewendet.
+###### Art. 36 Darlehen
 
-<sup>3</sup> Das Erziehungsdepartement bezeichnet im Rahmen von Art. 27 des Bundesgesetzes über die Invalidenversicherung vom 19. Juni 1959[^82] in der Fassung vor dem Bundesgesetz über die Schaffung und die Änderung von Erlassen zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA) vom 6. Oktober 2006[^83] die Abklärungs- sowie die Durchführungsstellen und regelt die Einzelheiten.[^84]
+<sup>1</sup> Der Kanton kann der Trägerschaft Darlehen für die Instandsetzung der betriebsnotwendigen Infrastruktur gewähren.
 
-###### Art. 41<sup>ter</sup>\* Ermöglichung des Besuchs der Volksschule (Art. 1<sup>bis</sup> des G)[^85],[^86]
+<sup>2</sup> Die Darlehen werden gesichert und innerhalb einer festgelegten Laufzeit in jährlichen Teilbeträgen zuzüglich eines marktüblichen Zinses zurückbezahlt.
 
-<sup>1</sup> Der Kantonsbeitrag an Massnahmen zur Ermöglichung des Besuchs der Volksschule nach Art. 19 Abs. 3 des Bundesgesetzes über die Invalidenversicherung vom 19. Juni 1959[^87] in der Fassung vor dem Bundesgesetz über die Schaffung und die Änderung von Erlassen zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA) vom 6. Oktober 2006[^88] und Art. 9 ff. der Verordnung über die Invalidenversicherung vom 17. Januar 1961[^89] in der Fassung vor dem Bundesgesetz über die Schaffung und die Änderung von Erlassen zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA) vom 6. Oktober 2006[^90] richtet sich nach der vom Erziehungsdepartement bestimmten Pauschale und Bezugsgrösse.[^91]
+<sup>3</sup> Das Bildungsdepartement erlässt Richtlinien über das Verfahren zur Darlehensgewährung.
 
-# (4.) IV. Schluss- und Übergangsbestimmungen
+###### Art. 37 [^10]
 
-###### Art. 42 [^92]
+###### Art. 38 [^11]
 
-###### Art. 43 Aufhebung bisherigen Rechts
+###### Art. 39 [^12]
 
-<sup>1</sup> …
+# (4.) IV. Schlussbestimmungen
 
-###### Art. 44 Übergangsbestimmung
+###### Art. 40 Übergangsbestimmungen a) Jahre 2015 bis 2017
 
-<sup>1</sup> Für das Fachpersonal, das bei Vollzugsbeginn dieser Verordnung an einer Sonderschule fest angestellt ist, gelten die Ausbildungsanforderungen von Art. 8 Abs. 1 dieser Verordnung als erfüllt, wenn nicht die Sonderschulkommission innert eines halben Jahres ausdrücklich Einwendungen erhebt.
+<sup>1</sup> Voranschlag und Rechnung der Sonderschule für die Jahre 2015 bis 2017 unterliegen der Genehmigung des Bildungsdepartementes. Grundlage für die Genehmigung ist die Rechnung 2013 unter Berücksichtigung der Entwicklung der Personalkosten und der Teuerung.
 
-###### Art. 45 Vollzugsbeginn
+<sup>2</sup> Der Kanton gleicht ein allfälliges Defizit teilweise aus. Das Bildungsdepartement legt die Ausgleichsquote fest. Massgebend sind die revidierte Rechnung des betreffenden Jahres und ein genehmigungsfähiger Sanierungsplan.
 
-<sup>1</sup> Diese Verordnung wird ab 1. Januar 1978 angewendet.
+<sup>3</sup> Die Sonderschule zahlt zwei Drittel eines Überschusses in den Jahren 2015 bis 2017 im Vergleich zur Rechnung 2013 dem Kanton zur Entlastung des Defizitausgleichs nach Abs. 2 dieser Bestimmung zurück.
 
-nGS 25–76
+###### Art. 41 b) Sondersanierungspauschale
+
+<sup>1</sup> Der Kanton kann der Sonderschule eine Pauschale zur Deckung der Abschreibung sowie der Verzinsung des Fremdkapitals ausrichten, wenn ein dringender Sanierungsbedarf im Raumprogramm nach bisherigem Recht anerkannt war und bauliche Massnahmen zur Erfüllung der Leistungsvereinbarung notwendig sind.
+
+<sup>2</sup> Die Sondersanierungspauschale wird vom Bildungsdepartement festgelegt und während 25 Jahren jährlich ausgerichtet.
+
+<sup>3</sup> Die Sondersanierungspauschale entfällt oder wird gekürzt, wenn die erstellte Infrastruktur nicht mehr oder nur noch in Teilen betriebsnotwendig ist.
+
+###### Art. 42 [^13]
+
+nGS 2015-020
 
 # \* Änderungstabelle - Nach Bestimmung
 
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
-| Erlass | Grunderlass | 25–76 | 06.12.1977 | 01.01.1978 |
-| Ingress | geändert | 43–6 | 11.12.2007 | *keine Angabe* |
-| Art. 1 | geändert | 43–6 | 11.12.2007 | *keine Angabe* |
-| Art. 2 | aufgehoben | 43–6 | 11.12.2007 | *keine Angabe* |
-| Art. 3 | geändert | 43–6 | 11.12.2007 | *keine Angabe* |
-| Art. 4 | geändert | 42–101 | 30.10.2007 | *keine Angabe* |
-| Art. 5 | geändert | 43–6 | 11.12.2007 | *keine Angabe* |
-| Art. 12 | geändert | 42–101 | 30.10.2007 | *keine Angabe* |
-| Art. 13 | geändert | 42–101 | 30.10.2007 | *keine Angabe* |
-| Art. 15 | geändert | 42–101 | 30.10.2007 | *keine Angabe* |
-| Art. 16 | geändert | 42–101 | 30.10.2007 | *keine Angabe* |
-| Art. 17 | geändert | 43–6 | 11.12.2007 | *keine Angabe* |
-| Art. 18, Abs. 2 | eingefügt | 29–2 | 07.12.1993 | *keine Angabe* |
-| Art. 18, Abs. 3 | eingefügt | 29–2 | 07.12.1993 | *keine Angabe* |
-| Art. 23 | geändert | 42–101 | 30.10.2007 | *keine Angabe* |
-| Art. 25<sup>bis</sup> | eingefügt | 43–6 | 11.12.2007 | *keine Angabe* |
-| Gliederungstitel 3. | geändert | 43–6 | 11.12.2007 | *keine Angabe* |
-| Gliederungstitel 3.1. | geändert | 43–6 | 11.12.2007 | *keine Angabe* |
-| Art. 27 | geändert | 43–6 | 11.12.2007 | *keine Angabe* |
-| Art. 28 | geändert | 42–101 | 30.10.2007 | *keine Angabe* |
-| Art. 28<sup>bis</sup> | eingefügt | 43–6 | 11.12.2007 | *keine Angabe* |
-| Art. 28<sup>ter</sup> | eingefügt | 43–6 | 11.12.2007 | *keine Angabe* |
-| Art. 29 | geändert | 42–101 | 30.10.2007 | *keine Angabe* |
-| Art. 30 | aufgehoben | 23–4 | 18.08.1987 | *keine Angabe* |
-| Art. 32<sup>bis</sup> | eingefügt | 23–4 | 18.08.1987 | *keine Angabe* |
-| Art. 32<sup>ter</sup> | eingefügt | 43–6 | 11.12.2007 | *keine Angabe* |
-| Art. 34 | geändert | 42–101 | 30.10.2007 | *keine Angabe* |
-| Art. 36 | geändert | 42–101 | 30.10.2007 | *keine Angabe* |
-| Art. 37 | geändert | 43–6 | 11.12.2007 | *keine Angabe* |
-| Art. 37<sup>bis</sup> | geändert | 42–101 | 30.10.2007 | *keine Angabe* |
-| Art. 39 | geändert | 43–6 | 11.12.2007 | *keine Angabe* |
-| Art. 40 | aufgehoben | 43–6 | 11.12.2007 | *keine Angabe* |
-| Art. 41 | aufgehoben | 43–6 | 11.12.2007 | *keine Angabe* |
-| Gliederungstitel 3<sup>bis</sup>. | eingefügt | 43–6 | 11.12.2007 | *keine Angabe* |
-| Art. 41<sup>bis</sup> | eingefügt | 43–6 | 11.12.2007 | *keine Angabe* |
-| Art. 41<sup>ter</sup> | eingefügt | 43–6 | 11.12.2007 | *keine Angabe* |
+| Erlass | Grunderlass | 2015-020 | 03.02.2015 | 01.01.2015 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
 | Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
 |---|---|---|---|---|
-| 06.12.1977 | 01.01.1978 | Erlass | Grunderlass | 25–76 |
-| 18.08.1987 | *keine Angabe* | Art. 30 | aufgehoben | 23–4 |
-| 18.08.1987 | *keine Angabe* | Art. 32<sup>bis</sup> | eingefügt | 23–4 |
-| 07.12.1993 | *keine Angabe* | Art. 18, Abs. 2 | eingefügt | 29–2 |
-| 07.12.1993 | *keine Angabe* | Art. 18, Abs. 3 | eingefügt | 29–2 |
-| 30.10.2007 | *keine Angabe* | Art. 4 | geändert | 42–101 |
-| 30.10.2007 | *keine Angabe* | Art. 12 | geändert | 42–101 |
-| 30.10.2007 | *keine Angabe* | Art. 13 | geändert | 42–101 |
-| 30.10.2007 | *keine Angabe* | Art. 15 | geändert | 42–101 |
-| 30.10.2007 | *keine Angabe* | Art. 16 | geändert | 42–101 |
-| 30.10.2007 | *keine Angabe* | Art. 23 | geändert | 42–101 |
-| 30.10.2007 | *keine Angabe* | Art. 28 | geändert | 42–101 |
-| 30.10.2007 | *keine Angabe* | Art. 29 | geändert | 42–101 |
-| 30.10.2007 | *keine Angabe* | Art. 34 | geändert | 42–101 |
-| 30.10.2007 | *keine Angabe* | Art. 36 | geändert | 42–101 |
-| 30.10.2007 | *keine Angabe* | Art. 37<sup>bis</sup> | geändert | 42–101 |
-| 11.12.2007 | *keine Angabe* | Ingress | geändert | 43–6 |
-| 11.12.2007 | *keine Angabe* | Art. 1 | geändert | 43–6 |
-| 11.12.2007 | *keine Angabe* | Art. 2 | aufgehoben | 43–6 |
-| 11.12.2007 | *keine Angabe* | Art. 3 | geändert | 43–6 |
-| 11.12.2007 | *keine Angabe* | Art. 5 | geändert | 43–6 |
-| 11.12.2007 | *keine Angabe* | Art. 17 | geändert | 43–6 |
-| 11.12.2007 | *keine Angabe* | Art. 25<sup>bis</sup> | eingefügt | 43–6 |
-| 11.12.2007 | *keine Angabe* | Gliederungstitel 3. | geändert | 43–6 |
-| 11.12.2007 | *keine Angabe* | Gliederungstitel 3.1. | geändert | 43–6 |
-| 11.12.2007 | *keine Angabe* | Art. 27 | geändert | 43–6 |
-| 11.12.2007 | *keine Angabe* | Art. 28<sup>bis</sup> | eingefügt | 43–6 |
-| 11.12.2007 | *keine Angabe* | Art. 28<sup>ter</sup> | eingefügt | 43–6 |
-| 11.12.2007 | *keine Angabe* | Art. 32<sup>ter</sup> | eingefügt | 43–6 |
-| 11.12.2007 | *keine Angabe* | Art. 37 | geändert | 43–6 |
-| 11.12.2007 | *keine Angabe* | Art. 39 | geändert | 43–6 |
-| 11.12.2007 | *keine Angabe* | Art. 40 | aufgehoben | 43–6 |
-| 11.12.2007 | *keine Angabe* | Art. 41 | aufgehoben | 43–6 |
-| 11.12.2007 | *keine Angabe* | Gliederungstitel 3<sup>bis</sup>. | eingefügt | 43–6 |
-| 11.12.2007 | *keine Angabe* | Art. 41<sup>bis</sup> | eingefügt | 43–6 |
-| 11.12.2007 | *keine Angabe* | Art. 41<sup>ter</sup> | eingefügt | 43–6 |
+| 03.02.2015 | 01.01.2015 | Erlass | Grunderlass | 2015-020 |
 
-[^1]: sGS 213.95
-[^2]: BG über die Invalidenversicherung vom 19. Juni 1959, SR 831.20.
-[^3]: Aufgehoben. Siehe nunmehr BG über die Leistungen des Bundes für den Straf- und Massnahmenvollzug vom 5. Oktober 1984, SR 341.
-[^4]: Siehe insbesondere V des Eidgenössischen Departementes des Innern über die Zulassung von Sonderschulen in der Invalidenversicherung vom 11. September 1972, SR 831.232.41, und eidgV über die Leistungen des Bundes für den Straf- und Massnahmenvollzug vom 29. Oktober 1986, SR 341.1.
-[^5]: nGS 25–76; nGS 42–109; nGS 43–52. In Vollzug ab 1. Januar 1978.
-[^6]: SoG, sGS 213.95.
-[^7]: Im ursprünglichen Erlasstext waren die übergangsrechtlichen Verweise auf das Bundesrecht abgekürzt, nur in der Fussnote ausgeschrieben und mit einem Stern gekennzeichnet. Damit wurde zum Ausdruck gebracht, dass diese Fussnoten Bestandteil des Erlasstextes sind. Die Verweise wurden im September 2013 aus technischen Gründen in die Bestimmung übernommen.
-[^8]: sGS 213.1.
-[^9]: SR 831.20.
-[^10]: AS 2007, 5779 ff.
-[^11]: SR 831.201.
-[^12]: AS 2007, 5779 ff.
-[^13]: SR 831.20.
-[^14]: AS 2007, 5779 ff.
-[^15]: SR 831.201.
-[^16]: AS 2007, 5779 ff.
-[^17]: SR 831.20.
-[^18]: AS 2007, 5779 ff.
-[^19]: SR 831.201.
-[^20]: AS 2007, 5779 ff.
-[^21]: SR 831.20.
-[^22]: AS 2007, 5779 ff.
-[^23]: SR 831.201.
-[^24]: AS 2007, 5779 ff.
-[^25]: SR 831.20.
-[^26]: AS 2007, 5779 ff.
-[^27]: SoG, sGS 213.95.
-[^28]: sGS 912.4.
-[^29]: Eingefügt durch IV. Nachtrag.
-[^30]: SoG, sGS 213.95.
-[^31]: SoG, sGS 213.95.
-[^32]: PKV, sGS 912.3.
-[^33]: SoG, sGS 213.95.
-[^34]: SoG, sGS 213.95.
-[^35]: SoG, sGS 213.95.
-[^36]: Art. 115 ff. VSG, sGS 213.1.
-[^37]: Art. 2 SoG, sGS 213.95, und Art. 6 ff. dieses Erlasses.
-[^38]: Art. 1 Abs. 1 Bst. 1 und b dieses Erlasses
-[^39]: SoG, sGS 213.95.
-[^40]: SoG, sGS 213.95.
-[^41]: SoG, sGS 213.95.
-[^42]: SoG, sGS 213.95.
-[^43]: SR 831.20.
-[^44]: AS 2007, 5779 ff.
-[^45]: SR 831.201.
-[^46]: AS 2007, 5779 ff.
-[^47]: Im ursprünglichen Erlasstext waren die übergangsrechtlichen Verweise auf das Bundesrecht abgekürzt, nur in der Fussnote ausgeschrieben und mit einem Stern gekennzeichnet. Damit wurde zum Ausdruck gebracht, dass diese Fussnoten Bestandteil des Erlasstextes sind. Die Verweise wurden im September 2013 aus technischen Gründen in die Bestimmung übernommen.
-[^48]: SoG, sGS 213.95.
-[^49]: Art. 1 Abs. 1 Bst. b dieses Erlasses.
-[^50]: SR 831.20.
-[^51]: AS 2007, 5779 ff.
-[^52]: SR 831.201.
-[^53]: AS 2007, 5779 ff.
-[^54]: Im ursprünglichen Erlasstext waren die übergangsrechtlichen Verweise auf das Bundesrecht abgekürzt, nur in der Fussnote ausgeschrieben und mit einem Stern gekennzeichnet. Damit wurde zum Ausdruck gebracht, dass diese Fussnoten Bestandteil des Erlasstextes sind. Die Verweise wurden im September 2013 aus technischen Gründen in die Bestimmung übernommen.
-[^55]: Art. 34 f. VSG, sGS 213.1.
-[^56]: sGS 143.2.
-[^57]: sGS 143.2.
-[^58]: SoG, sGS 213.95.
-[^59]: SoG, sGS 213.95.
-[^60]: SoG, sGS 213.95.
-[^61]: Im ursprünglichen Erlasstext waren die übergangsrechtlichen Verweise auf das Bundesrecht abgekürzt, nur in der Fussnote ausgeschrieben und mit einem Stern gekennzeichnet. Damit wurde zum Ausdruck gebracht, dass diese Fussnoten Bestandteil des Erlasstextes sind. Die Verweise wurden im September 2013 aus technischen Gründen in die Bestimmung übernommen.
-[^62]: SR 831.20.
-[^63]: AS 2007, 5779 ff.
-[^64]: SR 831.201.
-[^65]: AS 2007, 5779 ff.
-[^66]: SoG, sGS 213.95.
-[^67]: Art. 1 Abs. 1 Bst. a dieses Erlasses.
-[^68]: Art. 8 VVU, sGS 213.12.
-[^69]: Art. 115 ff. VSG, sGS 213.1.
-[^70]: SR 831.20.
-[^71]: AS 2007, 5779 ff.
-[^72]: SR 831.201.
-[^73]: AS 2007, 5779 ff.
-[^74]: Im ursprünglichen Erlasstext waren die übergangsrechtlichen Verweise auf das Bundesrecht abgekürzt, nur in der Fussnote ausgeschrieben und mit einem Stern gekennzeichnet. Damit wurde zum Ausdruck gebracht, dass diese Fussnoten Bestandteil des Erlasstextes sind. Die Verweise wurden im September 2013 aus technischen Gründen in die Bestimmung übernommen.
-[^75]: Art.1 Abs.1 Bst. c und d dieses Erlasses.
-[^76]: SoG, sGS 213.95.
-[^77]: Art. 1 Abs. 1 Bst. c dieses Erlasses
-[^78]: SR 831.20.
-[^79]: AS 2007, 5779 ff.
-[^80]: SR 831.201.
-[^81]: AS 2007, 5779 ff.
-[^82]: SR 831.20.
-[^83]: AS 2007, 5779 ff.
-[^84]: Im ursprünglichen Erlasstext waren die übergangsrechtlichen Verweise auf das Bundesrecht abgekürzt, nur in der Fussnote ausgeschrieben und mit einem Stern gekennzeichnet. Damit wurde zum Ausdruck gebracht, dass diese Fussnoten Bestandteil des Erlasstextes sind. Die Verweise wurden im September 2013 aus technischen Gründen in die Bestimmung übernommen.
-[^85]: SoG, sGS 213.95.
-[^86]: Art. 1 Abs. 1 Bst. d dieses Erlasses.
-[^87]: SR 831.20.
-[^88]: AS 2007, 5779 ff.
-[^89]: SR 831.201.
-[^90]: AS 2007, 5779 ff.
-[^91]: Im ursprünglichen Erlasstext waren die übergangsrechtlichen Verweise auf das Bundesrecht abgekürzt, nur in der Fussnote ausgeschrieben und mit einem Stern gekennzeichnet. Damit wurde zum Ausdruck gebracht, dass diese Fussnoten Bestandteil des Erlasstextes sind. Die Verweise wurden im September 2013 aus technischen Gründen in die Bestimmung übernommen.
-[^92]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^1]: sGS 213.1; abgekürzt VSG.
+[^2]: Abgekürzt SOV. Im Amtsblatt veröffentlicht am 16. Februar 2015, ABl 2015, 409 ff.; in Vollzug ab 1. Januar 2015.
+[^3]: Art. 37<sup>bis</sup> VSG, sGS 213.1.
+[^4]: Art. 40<sup>bis</sup> Bst. a VSG, sGS 213.1; Art. 15 f. dieses Erlasses.
+[^5]: Art. 39 Abs. 2 VSG, sGS 213.1.
+[^6]: Art. 20 ff. der Interkantonalen Vereinbarung für soziale Einrichtungen IVSE, sGS 381.31.
+[^7]: Gesetz über den Lohn der Volksschullehrer, sGS 213.51; Verordnung über das Arbeitsverhältnis der Volksschul-Lehrpersonen, sGS 213.14.
+[^8]: Personalgesetz, sGS 143.1; Personalverordnung, sGS 143.11.
+[^9]: Art. 23 dieses Erlasses.
+[^10]: Die Änderung bisherigen Rechts wird nicht aufgeführt.
+[^11]: Die Änderung bisherigen Rechts wird nicht aufgeführt.
+[^12]: Die Aufhebung bisherigen Rechts wird nicht aufgeführt.
+[^13]: Der Vollzugsbeginn wird nicht aufgeführt.
