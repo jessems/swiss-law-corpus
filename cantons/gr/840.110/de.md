@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "840.110"
 title: "Verordnung zum Brandschutzgesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/52123/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/52129/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9825"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 840.110
 
 Verordnung zum Brandschutzgesetz
-Vom 26. Oktober 2010 (Stand 1. Januar 2013)
+Vom 26. Oktober 2010 (Stand 1. Januar 2015)
 
 Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung1)
 von der Regierung erlassen am 26. Oktober 2010
@@ -32,10 +32,8 @@ Definition
 1. Gebäude und Anlagen ohne besondere Gefährdung
 1
 Als Gebäude und Anlagen ohne besondere Gefährdung gelten:
-a)
-Wohnbauten in massiver Bauart bis zur Hochhausgrenze;
-b)
-Wohnbauten brennbarer Bauart mit nicht mehr als drei Geschossen;
+a) * Wohnbauten in massiver Bauart der Kategorie geringer und mittlerer Höhe;
+b) * Wohnbauten brennbarer Bauart der Kategorie geringer Höhe;
 c)
 Einstellräume für Motorfahrzeuge mit einer Grundfläche bis 600 m²;
 d)
@@ -43,12 +41,10 @@ Landwirtschaftliche Ökonomie- und Betriebsbauten mit einem Rauminhalt bis
 3000 m³;
 e)
 Kleingewerbebetriebe, welche nicht feuer- oder explosionsgefährlich sind;
-f)
-Gastwirtschaftsbetriebe mit einer Belegung bis maximal 100 Personen;
-g)
-Nebenbauten (z.B. Gartenhäuser, Velounterstände, Kleintierställe, Kleinlager);
-h)
-technische Brandschutzeinrichtungen und haustechnische Anlagen für die Gebäude und Anlagen gemäss Litera a bis g.
+f) * ebenerdige Gastwirtschaftsbetriebe und Verkaufsräume mit einer Belegung bis
+maximal 100 Personen;
+g) * Gebäude mit geringen Abmessungen;
+h) * Nebenbauten (z.B. Gartenhäuser, Velounterstände, Kleintierställe, Kleinlager);
 1)
 
 BR 110.100
@@ -58,6 +54,10 @@ BR 110.100
 1
 
 840.110
+i) *
+
+technische Brandschutzeinrichtungen und haustechnische Anlagen für die Gebäude und Anlagen gemäss Litera a bis h.
+
 Art. 3
 2. Gebäude und Anlagen mit besonderer Gefährdung
 1
@@ -77,8 +77,8 @@ a)
 Anlässe mit einer Personenbelegung, welche die für die Festlegung der erforderlichen Fluchtwege massgebende Personenbelegung der Räume übersteigt;
 b)
 Anlässe mit Aktivitäten, welche nicht auf die Fluchtwege der Räume abgestimmt sind;
-c)
-Anlässe im Freien ab 500 Personen und in Fahrnisbauten ab 200 Personen.
+c) * Anlässe im Freien ab 1000 Personen und in Zelten oder Fahrnisbauten ab 300
+Personen.
 Art. 5
 Bewilligungsfreie Lagermengen
 1
@@ -167,53 +167,38 @@ Art. 10
 Alle zwei Jahre sind zu kontrollieren:
 a)
 Gebäude, welche feuer- und explosionsgefährdet sind;
-b)
-Beherbergungsbetriebe wie Spitäler, Alters- und Pflegeheime, in denen zehn
-oder mehr Personen aufgenommen werden, die auf fremde Hilfe angewiesen
-sind;
-c)
-Verkaufsgeschäfte mit einer gesamten Verkaufsfläche von mehr als 1200 m²;
-d)
-Bauten und Anlagen mit Räumen mit grosser Personenbelegung, insbesondere
-Mehrzweck-, Sport- und Ausstellungshallen, Schulbauten mit Sälen, Bahnhofgebäude, Theater, Kinos, Restaurants und ähnliche Gebäuden mit Räumen, in
-denen sich mehr als 100 Personen aufhalten können;
-e)
-Gewerbe- und Industriebetriebe.
+b) * Verkaufsgeschäfte mit einer gesamten, brandabschnittsmässig zusammenhängenden Fläche von mehr als 2400 m².
+c) * …
+d) * …
+e) * …
 2
 Alle fünf Jahre sind zu kontrollieren:
-a)
-Beherbergungsbetriebe wie Hotels, Pensionen und Ferienheime, in denen 15
-oder mehr Personen aufgenommen werden, die nicht auf fremde Hilfe angewiesen sind;
-b)
-abgelegene Beherbergungsbetriebe;
-c)
-Hochhäuser, deren oberstes Geschoss mehr als 22 m über dem der Feuerwehr
-dienenden angrenzenden Terrain liegt beziehungsweise mehr als 25 m Traufhöhe aufweist;
-d)
-Landwirtschaftliche Ökonomie- und Betriebsbauten mit einem Rauminhalt
-von mehr als 3000 m³;
-e)
-Verkaufsräume mit einer Verkaufsfläche von weniger als 1200 m², sofern die
-maximale Personenanzahl 100 Personen übersteigt;
-f)
-Einstellräume für Motorfahrzeuge mit einer Grundfläche von mehr als
-600 m²;
-g)
-Kleingewerbebetriebe, welche nicht feuer- oder explosionsgefährlich sind;
-h)
-Gastwirtschaftsbetriebe bis maximal 100 Personen.
+a) * Beherbergungsbetriebe wie Krankenhäuser, Alters- und Pflegeheime, in denen
+dauernd oder vorübergehend 20 oder mehr Personen aufgenommen werden,
+die auf fremde Hilfe angewiesen sind;
+b) * Beherbergungsbetriebe wie Hotels, Pensionen und Ferienheime, in denen dauernd oder vorübergehend 20 oder mehr Personen aufgenommen werden, die
+nicht auf fremde Hilfe angewiesen sind;
+c) * abgelegene, nicht vollständig erschlossene Beherbergungsbetriebe, in denen
+dauernd oder vorübergehend 20 oder mehr berggängige Personen aufgenommen werden;
+d) * Hochhäuser mit mehr als 30 m Gesamthöhe;
+e) * landwirtschaftliche Ökonomie- und Betriebsbauten mit einem Rauminhalt von
+mehr als 3000 m³;
+f) * Verkaufsgeschäfte mit einer gesamten brandabschnittsmässig zusammenhängenden Fläche von mehr als 1200 bis 2400 m²;
+g) * Verkaufsräume mit einer Verkaufsfläche von mehr als 600 bis 1200 m²;
+h) * Räume mit grosser Personenbelegung, in denen sich mehr als 300 Personen
+aufhalten können, insbesondere Mehrzweck-, Sport-, und Ausstellungshallen,
+Säle, Theater, Kinos, Restaurants und ähnliche Versammlungsstätten;
+i) * Parkings mit einer Grundfläche von mehr als 600 m²;
+k) * Gewerbe- und Industriebetriebe;
+l) * Schulbauten, Kindergärten, Kindertagesstätten.
 3
 Alle zehn Jahre sind zu kontrollieren:
-a)
-Wohngebäude mit Einzelfeuerungen;
-b)
-Parkhäuser und Einstellräume für Motorfahrzeuge mit einer Grundfläche bis
-600 m²;
-c)
-Büro- und Verwaltungsgebäude;
-d)
-Verkaufsräume mit einer Verkaufsfläche von weniger als 1200 m², sofern die
-maximale Personenzahl 100 Personen nicht übersteigt.
+a) * Einstellräume für Motorfahrzeuge mit einer Grundfläche von 150 bis 600 m²;
+b) * Büro- und Verwaltungsgebäude;
+c) * Verkaufsräume mit einer Verkaufsfläche von 100 bis 600 m²;
+d) * Räume mit geringer Personenbelegung, in denen sich 50 bis 300 Personen
+aufhalten können, insbesondere Mehrzweck-, Sport- und Ausstellungshallen,
+Säle, Theater, Kinos, Restaurants.
 4
 Die zuständige Kontrollbehörde kann den Zeitabstand der periodischen Kontrolle
 für Gebäude und Anlagen mit einer günstigen feuerpolizeilichen Risikobeurteilung
@@ -222,7 +207,6 @@ mangelhafter brandschutztechnischer Ordnung verkleinern.
 5
 Die Brandschutzbehörde kann Dritte mit den erforderlichen Kenntnissen mit der
 Kontrolle beauftragen.
-
 4
 
 840.110
@@ -543,18 +527,152 @@ AGS 1995, 3449; BR 838.350
 Änderungstabelle - Nach Beschluss
 Beschluss
 26.10.2010
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
 
 Inkrafttreten
 01.01.2011
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
 
 Element
 Erlass
+Art. 2 Abs. 1, a)
+Art. 2 Abs. 1, b)
+Art. 2 Abs. 1, f)
+Art. 2 Abs. 1, g)
+Art. 2 Abs. 1, h)
+Art. 2 Abs. 1, i)
+Art. 4 Abs. 1, c)
+Art. 10 Abs. 1, b)
+Art. 10 Abs. 1, c)
+Art. 10 Abs. 1, d)
+Art. 10 Abs. 1, e)
+Art. 10 Abs. 2, a)
+Art. 10 Abs. 2, b)
+Art. 10 Abs. 2, c)
+Art. 10 Abs. 2, d)
+Art. 10 Abs. 2, e)
+Art. 10 Abs. 2, f)
+Art. 10 Abs. 2, g)
+Art. 10 Abs. 2, h)
+Art. 10 Abs. 2, i)
+Art. 10 Abs. 2, k)
+Art. 10 Abs. 2, l)
+Art. 10 Abs. 3, a)
+Art. 10 Abs. 3, b)
+Art. 10 Abs. 3, c)
+Art. 10 Abs. 3, d)
+Anhang 1
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+Inhalt geändert
 
 AGS Fundstelle
--
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
 
 11
 
@@ -563,25 +681,159 @@ AGS Fundstelle
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 2 Abs. 1, a)
+Art. 2 Abs. 1, b)
+Art. 2 Abs. 1, f)
+Art. 2 Abs. 1, g)
+Art. 2 Abs. 1, h)
+Art. 2 Abs. 1, i)
+Art. 4 Abs. 1, c)
+Art. 10 Abs. 1, b)
+Art. 10 Abs. 1, c)
+Art. 10 Abs. 1, d)
+Art. 10 Abs. 1, e)
+Art. 10 Abs. 2, a)
+Art. 10 Abs. 2, b)
+Art. 10 Abs. 2, c)
+Art. 10 Abs. 2, d)
+Art. 10 Abs. 2, e)
+Art. 10 Abs. 2, f)
+Art. 10 Abs. 2, g)
+Art. 10 Abs. 2, h)
+Art. 10 Abs. 2, i)
+Art. 10 Abs. 2, k)
+Art. 10 Abs. 2, l)
+Art. 10 Abs. 3, a)
+Art. 10 Abs. 3, b)
+Art. 10 Abs. 3, c)
+Art. 10 Abs. 3, d)
+Anhang 1
 
 12
 
 Beschluss
 26.10.2010
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
 
 Inkrafttreten
 01.01.2011
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+Inhalt geändert
 
 AGS Fundstelle
--
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
 
 840.110-A1
 
 Anhang 1: Art. 1
-(Stand 1. Januar 2013)
+(Stand 1. Januar 2015)
 
 1.
 Brandschutzvorschriften der Vereinigung Kantonaler
@@ -590,7 +842,7 @@ Feuerversicherungen
 BRANDSCHUTZNORM
 –
 
-Brandschutznorm, Nr. 1-03
+Brandschutznorm, Nr. 1-15
 
 BRANDSCHUTZRICHTLINIEN
 –
@@ -611,58 +863,33 @@ BRANDSCHUTZRICHTLINIEN
 –
 –
 –
+–
 
-Brandverhütung, Sicherheit in Betrieben und auf Baustellen, Nr. 11-03
-Baustoffe und Bauteile – Klassierung, Nr. 12-03
-Verwendung brennbarer Baustoffe, Nr. 13-03
-Tragwerke, Nr. 14-03
-Schutzabstände, Brandabschnitte, Nr. 15-03
-Flucht- und Rettungswege, Nr. 16-03
-Kennzeichnung von Fluchtwegen, Sicherheitsbeleuchtung, Sicherheitsstromversorgung, Nr. 17-03
-Löscheinrichtungen, Nr. 18-03
-Sprinkleranlagen, Nr. 19-03
-Brandmeldeanlagen, Nr. 20-03
-Gasmeldeanlagen, Nr. 21-03
-Rauch- und Wärmeabzugsanlagen, Nr. 22-03
-Blitzschutzanlagen, Nr. 23-03
-Aufzugsanlagen, Nr. 24-03
-Wärmetechnische Anlagen, Nr. 25-03
-Lufttechnische Anlagen, Nr. 26-03
-Gefährliche Stoffe, Nr. 27-03
-Brennbare Flüssigkeiten, Nr. 28-03
+Begriffe und Definitionen, Nr. 10-15
+Qualitätssicherung im Brandschutz, Nr. 11-15
+Brandverhütung und organisatorischer Brandschutz, Nr. 12-15
+Baustoffe und Bauteile, Nr. 13-15
+Verwendung von Baustoffen, Nr. 14-15
+Brandschutzabstände Tragwerke Brandabschnitte, Nr. 15-15
+Flucht- und Rettungswege, Nr. 16-15
+Kennzeichnung von Fluchtwegen, Sicherheitsbeleuchtung, Sicherheitsstromversorgung, Nr. 17-15
+Löscheinrichtungen, Nr. 18-15
+Sprinkleranlagen, Nr. 19-15
+Brandmeldeanlagen, Nr. 20-15
+Rauch- und Wärmeabzugsanlagen, Nr. 21-15
+Blitzschutzsysteme, Nr. 22-15
+Beförderungsanlagen, Nr. 23-15
+Wärmetechnische Anlagen, Nr. 24-15
+Lufttechnische Anlagen, Nr. 25-15
+Gefährliche Stoffe, Nr. 26-15
+Nachweisverfahren im Brandschutz, Nr. 27-15
+Anerkennungsverfahren, Nr. 28-15
 
 1
 
 840.110-A1
 
 2.
-Von der Vereinigung Kantonaler Feuerversicherungen
-verbindlich erklärte Richtlinien und Leitsätze von
-Fachorganisationen
-
-FLÜSSIGGAS-RICHTLINIEN DER EIDG. KOORDINATIONSKOMMISSION FÜR ARBEITSSICHERHEIT (EKAS) ÜBER:
-–
-–
-
-Teil 1: Behälter, Lagern, Umschlagen und Abfüllen
-Teil 2: Verwendung von Flüssiggas in Haushalt, Gewerbe und Industrie
-
-RICHTLINIEN DES SCHWEIZERISCHEN VEREINS DES GASUND WASSERFACHES (SVGW) ÜBER:
-–
-–
-–
-
-Gasleitsätze (Gasinstallationen, Aufstellung von Gasapparaten, Hausanschlussleitungen), G1
-Gasheizungen mit Nennwärmeleistung grösser als 70 KW und einem Betriebsdruck bis 5 bar, G3
-Gasstrahler und Gaslufterhitzer-Anlagen, G5
-
-LEITSÄTZE DES SCHWEIZERISCHEN ELEKTROTECHNISCHEN VEREINS (ELECTROSUISSE) ÜBER:
-–
-–
-
-3.
-–
-–
 –
 –
 –
@@ -672,54 +899,14 @@ LEITSÄTZE DES SCHWEIZERISCHEN ELEKTROTECHNISCHEN VEREINS (ELECTROSUISSE) ÜBER:
 
 2
 
-4022: Blitzschutzsysteme
-4113: Fundamenterder
-
 Weisungen der Gebäudeversicherung
-Weisung GR Nr. 01 „Brandschutzorganisation in den Gemeinden“
-Weisung GR Nr. 02 „Schutzabstände“
-Weisung GR Nr. 03 „Holzschindeldächer“
-Weisung GR Nr. 04 „Löscheinrichtungen“
-Weisung GR Nr. 05 „Aufdoppelung bei EI 30 Türen“
-Weisung GR Nr. 06 „Ausrichtung von Beiträgen an Brandmelde-, Feuerlöschund Blitzschutzanlagen“
-Weisung GR Nr. 07 „Brandschutz auf Baustellen“
-Weisung GR Nr. 08 „Brandschutzklappen bei Wohn- und Bürobauten“
-
-840.110-A1
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
-Weisung GR Nr. 09 „Projektprüfung, Abnahme und periodische Kontrolle von
-Sprinkleranlagen“
-Weisung GR Nr. 10 „Kontroll- und Reinigungsfristen von Feuerungsanlagen“
-Weisung GR Nr. 11 „Pflichtenheft für Sicherheitsbeauftragte in Hotels, Heimen,
-Anstalten, Spitäler und dergleichen"
-Weisung GR Nr. 12 „Maschinelle Rauch- und Wärmeabzugsanlagen (RWA) in
-Parkhäusern und Einstellräumen für Motorfahrzeuge“
-Weisung GR Nr. 13 „Zeltbauten / Temporäre Bauten“
-Weisung GR Nr. 14 „Garagen und Unterstände für Motorfahrzeuge mit einer
-Grundrissfläche bis 150 m2“
-Weisung GR Nr. 15 „Rauch- und Wärmeabzugsanlagen (RWA) in Räumen mit
-grosser Personenbelegung und in Verkaufsräumen“
-Weisung GR Nr. 16 „Ausbau von Kombi- und Grossraumbüros“
-Weisung GR Nr. 17 „Rauch- und Wärmeabzugsanlagen in Verkaufsgeschäften“
-Weisung GR Nr. 18 „Rauch- und Wärmeabzugsanlagen (RWA) in Industrie-,
-Gewerbe- und Lagerräumen“
-Weisung GR Nr. 19 „Dimensionierung und Konstruktion von Treppen in
-Wohnbauten“
-Weisung GR Nr. 20 „Schaltgerätekombinationen in Fluchtwegen“
-
-3
+Weisung „Brandschutzorganisation in den Gemeinden“
+Weisung „Ausrichtung von Beiträgen an Brandmelde-, Feuerlösch- und Blitzschutzanlagen“
+Weisung „Brandschutz auf Baustellen“
+Weisung „Projektprüfung, Abnahme und periodische Kontrolle von Sprinkleranlagen“
+Weisung „Kontroll- und Reinigungsfristen von Feuerungsanlagen“
+Weisung „Pflichtenheft für Sicherheitsbeauftragte in Hotels, Heimen, Anstalten,
+Spitäler und dergleichen"
 
 840.110-A2
 
