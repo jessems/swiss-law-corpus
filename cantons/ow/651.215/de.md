@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "651.215"
 title: "Ausführungsbestimmungen über die Fischerei im Lungerersee"
 lang: "de"
-version: "2014-07-01"
-source: "https://www.lexfind.ch/tolv/70123/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/70126/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13840"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 651.215
 Ausführungsbestimmungen
 über die Fischerei im Lungerersee
-vom 22. Juni 2010 (Stand 1. Juli 2014)
+vom 22. Juni 2010 (Stand 1. Januar 2015)
 Der Regierungsrat des Kantons Obwalden,
 gestützt auf Artikel 1 Absatz 1 der Fischereiverordnung vom 18. Dezember 19971),
 beschliesst:
@@ -49,7 +49,8 @@ ist erforderlich für den Erwerb von Patenten mit einer Gültigkeitsdauer von
 
 Der Sachkunde-Nachweis wird durch das Schweizer Sportfischerbrevet,
 den schweizerischen Sachkunde-Nachweis oder einen gleichwertigen
-Nachweis erbracht. Über die Gleichwertigkeit entscheidet die Fischereiverwaltung.
+Nachweis erbracht. Über die Gleichwertigkeit entscheidet das Amt für
+Landwirtschaft und Umwelt. *
 1)
 2)
 3)
@@ -65,7 +66,8 @@ OGS 2010, 39
 Art. 4
 1
 
-Die Einwohnergemeinde Lungern legt die Patentgebühren für die Ausübung der Angelfischerei am Lungerersee fest. Es gilt der Gebührenrahmen gemäss Art. 15 Abs. 2 der Fischereiverordnung 4). Die Patentgebühren sind durch die Fischereiverwaltung genehmigen zu lassen.
+Die Einwohnergemeinde Lungern legt die Patentgebühren für die Ausübung der Angelfischerei am Lungerersee fest. Es gilt der Gebührenrahmen gemäss Art. 15 Abs. 2 der Fischereiverordnung 4). Die Patentgebühren sind durch das Amt für Landwirtschaft und Umwelt genehmigen zu
+lassen. *
 2
 
 Kinder und Jugendliche mit gesetzlichem Wohnsitz in Obwalden, welche
@@ -197,7 +199,7 @@ Zahlenmässige Fangbeschränkung
 1
 
 Die Einwohnergemeinde Lungern kann für die verschiedenen Patente
-und Fischarten eine zahlenmässige Fangbeschränkung festlegen. Fangbeschränkungen sind durch die Fischereiverwaltung genehmigen zu lassen.
+und Fischarten eine zahlenmässige Fangbeschränkung festlegen. Fangbeschränkungen sind durch das Amt für Landwirtschaft und Umwelt genehmigen zu lassen. *
 Art. 11
 
 Örtliche und zeitliche Einschränkungen
@@ -237,11 +239,12 @@ Einführen und Einsetzen fremder Fische und Krebse
 
 Das Einführen und Einsetzen fremder Fische und Krebse richtet sich
 nach den Bestimmungen der Bundesgesetzgebung über die Fischerei 7).
-Bewilligungsgesuche sind mit einem begründeten Antrag an die Fischereiverwaltung einzureichen.
+Bewilligungsgesuche sind mit einem begründeten Antrag an das Amt für
+Landwirtschaft und Umwelt einzureichen. *
 2
 
 Beim Einsetzen fremder Fischarten ist ein Überwachungskonzept nach
-Vorgabe der Fischereiverwaltung zu erarbeiten und umzusetzen.
+Vorgabe des Amts für Landwirtschaft und Umwelt zu erarbeiten und umzusetzen. *
 6. Schlussbestimmungen
 Art. 13
 
@@ -250,15 +253,6 @@ Statistik
 1
 
 Jede patentinhabende Person ist gemäss den Ausführungsbestimmungen über die Fischfangstatistik 8) zur wahrheitsgetreuen Führung und Abgabe der Fangstatistik verpflichtet. Die Einwohnergemeinde Lungern bezeichnet eine oder mehrere Stellen, wo die Fangstatistik abgegeben werden kann.
-
-7)
-8)
-
-SR 923.0 und 923.01
-GDB 651.213
-5
-
-651.215
 Art. 13a *
 
 Administrativmassnahmen
@@ -269,6 +263,15 @@ Bei leichten Verstössen gegen die Fischereigesetzgebung wie Missachtung der ör
 Ufer, Lagerplätzen und Gewässern, widerrechtliche Verwendung von Widerhaken, Lebendhälterung von Regenbogenforellen oder Nichteintragen
 der behändigten Fische in die Statistik können die Kontrollorgane eine
 Verwarnung aussprechen und eine Behandlungsgebühr von Fr. 50.– erheben.
+
+7)
+8)
+
+SR 923.0 und 923.01
+GDB 651.213
+5
+
+651.215
 Art. 14
 
 Inkrafttreten
@@ -286,6 +289,8 @@ für Umwelt, Verkehr, Energie und Kommunikation (UVEK) genehmigt am
 - Nachtrag vom 20. Mai 2014, vom Eidgenössischen Departement für
 Umwelt, Verkehr, Energie und Kommunikation (UVEK) genehmigt am 18.
 Juli 2014, in Kraft seit 1. Juli 2014 (OGS 2014, 23)
+- Nachtrag zu den AB über die Fischerei vom 4. November 2014, in Kraft
+seit 1. Januar 2015 (OGS 2014, 49)
 
 9)
 
@@ -315,6 +320,11 @@ Fundstelle
 20.05.2014
 20.05.2014
 20.05.2014
+04.11.2014
+04.11.2014
+04.11.2014
+04.11.2014
+04.11.2014
 
 01.01.2011
 01.01.2013
@@ -325,6 +335,11 @@ Fundstelle
 01.07.2014
 01.07.2014
 01.07.2014
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
 
 Erlass
 Art. 9 Abs. 1, e.
@@ -335,6 +350,11 @@ Art. 8 Abs. 1, c.
 Art. 8 Abs. 1, f.
 Art. 8 Abs. 1, g.
 Art. 11 Abs. 2a
+Art. 3 Abs. 2
+Art. 4 Abs. 1
+Art. 10 Abs. 1
+Art. 12 Abs. 1
+Art. 12 Abs. 2
 
 Erstfassung
 aufgehoben
@@ -345,6 +365,11 @@ geändert
 geändert
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
 
 OGS 2010, 39
 OGS 2012, 63
@@ -355,6 +380,11 @@ OGS 2014, 23
 OGS 2014, 23
 OGS 2014, 23
 OGS 2014, 23
+OGS 2014, 49
+OGS 2014, 49
+OGS 2014, 49
+OGS 2014, 49
+OGS 2014, 49
 
 7
 
@@ -372,33 +402,48 @@ Inkrafttreten
 Fundstelle
 
 Erlass
+Art. 3 Abs. 2
+Art. 4 Abs. 1
 Art. 8 Abs. 1, a.
 Art. 8 Abs. 1, b.
 Art. 8 Abs. 1, c.
 Art. 8 Abs. 1, f.
 Art. 8 Abs. 1, g.
 Art. 9 Abs. 1, e.
+Art. 10 Abs. 1
 Art. 11 Abs. 2a
+Art. 12 Abs. 1
+Art. 12 Abs. 2
 Art. 13a
 
 22.06.2010
+04.11.2014
+04.11.2014
 20.05.2014
 20.05.2014
 20.05.2014
 20.05.2014
 20.05.2014
 13.11.2012
+04.11.2014
 20.05.2014
+04.11.2014
+04.11.2014
 13.11.2012
 
 01.01.2011
+01.01.2015
+01.01.2015
 01.07.2014
 01.07.2014
 01.07.2014
 01.07.2014
 01.07.2014
 01.01.2013
+01.01.2015
 01.07.2014
+01.01.2015
+01.01.2015
 01.01.2013
 
 Erstfassung
@@ -406,19 +451,29 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 eingefügt
 aufgehoben
+geändert
 eingefügt
+geändert
+geändert
 eingefügt
 
 OGS 2010, 39
+OGS 2014, 49
+OGS 2014, 49
 OGS 2014, 23
 OGS 2014, 23
 OGS 2014, 23
 OGS 2014, 23
 OGS 2014, 23
 OGS 2012, 63
+OGS 2014, 49
 OGS 2014, 23
+OGS 2014, 49
+OGS 2014, 49
 OGS 2012, 63
 
 8
