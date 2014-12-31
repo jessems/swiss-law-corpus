@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "331.1"
 title: "Gesetz über den Natur- und Landschaftsschutz"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/65876/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/65879/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12770"
 format: "pdf"
 ---
@@ -262,10 +262,10 @@ Eigentümerinnen und Eigentümern oder den Bewirtschafterinnen und Bewirtschafte
 werden insbesondere über angepasste land- und forstwirtschaftliche Nutzungen sowie Pflegemassnahmen getroffen.
 Art. 13
 
-Schutzzonen der Gemeinden
+Schutzzonen der Gemeinden 18
 
 Der Erlass von Schutzzonen im Zonenplan und von Vorschriften im Bau- und Zonenreglement der Gemeinde richtet sich
-nach der Baugesetzgebung 4 .
+nach der Planungs- und Baugesetzgebung 4 .
 Art. 14
 
 Schutzverordnungen des Kantons
@@ -275,8 +275,8 @@ Verordnung.
 2 Die Schutzverordnung und die dazugehörenden Pläne sind in den betroffenen Gemeinden während 30 Tagen
 öffentlich aufzulegen. Die Auflage ist im Amtsblatt bekannt zu machen und den betroffenen Eigentümerinnen und
 Eigentümern mitzuteilen.
-3 Während der Auflagefrist kann beim Regierungsrat schriftlich und begründet Einsprache erhoben werden. Dieser
-entscheidet über die Einsprachen gleichzeitig mit dem Erlass der Verordnung.
+3 Während der Auflagefrist kann beim Regierungsrat schriftlich und begründet Einwendung erhoben werden. Dieser
+entscheidet über die Einwendungen gleichzeitig mit dem Erlass der Verordnung. 18
 4 Schutzverordnungen sind im Amtsblatt zu veröffentlichen und in die Gesetzessammlung aufzunehmen.
 
 Art. 15
@@ -303,10 +303,11 @@ Art. 17
 Vorsorglicher Schutz
 
 1 Ist ein schutzwürdiges Gebiet oder Naturobjekt in seinem Fortbestand unmittelbar bedroht, kann die zuständige
+
 Direktion beziehungsweise der Gemeinderat vorsorgliche Schutzmassnahmen verfügen.
 2 Vorsorgliche Schutzmassnahmen fallen nach einem Jahr dahin. Die Frist steht während des ordentlichen
 Unterschutzstellungsverfahrens still.
-3 Vorbehalten bleiben die Bestimmungen über die Planungszonen gemäss Art. 103–107 des Baugesetzes 4 .
+3 Vorbehalten bleiben die Bestimmungen über die Planungszonen in der Planungs- und Baugesetzgebung 4 . 18
 
 Art. 18
 
@@ -386,8 +387,8 @@ Art. 24
 Pflanzensammeln und Tierfang, Bewilligungspflicht
 
 1 Das Sammeln wildwachsender Pflanzen und Pilze sowie das Fangen freilebender Tiere zu Erwerbszwecken
+bedürfen der Bewilligung der Fachstelle für Natur- und Landschaftsschutz.
 
-bedürfen der Bewilligung der Fachstelle für Natur- und Landschaftsschutz .
 2 Von dieser Bewilligungspflicht ausgenommen sind die land- und forstwirtschaftliche Nutzung sowie das Sammeln von
 Pilzen, Beeren, Tee- und Heilkräutern im ortsüblichen Umfang, soweit es sich nicht um geschützte Arten handelt.
 3 Das Sammeln von Pilzen in Mengen von mehr als 1 kg je Person und Tag überschreitet den ortsüblichen Umfang
@@ -479,8 +480,8 @@ nationaler Bedeutung;
 2.
 
 die Zuständigkeiten und Aufgaben des Kantons im Zusammenhang mit der Errichtung, dem Betrieb und der
-
 Qualitätssicherung der Pärke von nationaler Bedeutung.
+
 IV.
 
 ABGELTUNGEN, BEITRÄGE, FINANZIERUNG
@@ -493,8 +494,8 @@ Enteignungsentschädigung
 Verfügungen ergeben, begründen einen Anspruch auf volle Entschädigung, wenn sie in ihrer Wirkung einer Enteignung
 gleichkommen.
 2 Das Verfahren und die Entschädigung bei enteignungsähnlichen Eigentumsbeschränkungen richten sich nach dem
-Enteignungsgesetz 5 .
 
+Enteignungsgesetz 5 .
 Art. 28
 
 Abgeltung von Schutzmassnahmen
@@ -574,8 +575,8 @@ den Betrieb und die Qualitätssicherung, wenn die bundesrechtlichen Anforderunge
 2 Die Höhe der Beiträge richtet sich nach der Wirksamkeit der Massnahmen. Der Regierungsrat legt den Umfang der
 kantonalen Beteiligung in einer Verordnung fest.
 3 Die zweckkonforme Verwendung kantonaler Beiträge an die Errichtung, den Betrieb und die Qualitätssicherung eines
-
 Parks von nationaler Bedeutung wird mittels Leistungsvereinbarung mit der jeweiligen Parkträgerschaft sichergestellt.
+
 Art. 31
 
 Einstellung, Rückerstattung
@@ -664,6 +665,7 @@ Gemeinden
 
 1 Die Gemeinden bezeichnen für ihren Bereich die mit dem Natur- und Landschaftsschutz beauftragten Organe und
 deren Aufgaben.
+
 2 Bezeichnen die Gemeinden keine Organe, ist der Gemeinderat zuständig.
 
 Art. 38
@@ -684,9 +686,9 @@ Aufsicht und Betreuung
 Pflanzenschutzgebiete sowie der geschützten Naturobjekte, soweit sich dies als nötig erweist.
 2 Sie beaufsichtigen die geschützten Gebiete und Naturobjekte und wachen in Zusammenarbeit mit den Polizei-, Forst, Wildhut- und Fischereiaufsichtsorganen über die Einhaltung der Vorschriften dieses Gesetzes.
 3 Ist Gefahr im Verzug, können die Aufsichtsorgane gesammelte, feilgebotene oder angeeignete Pflanzen, Pilze und
+
 Tiere zuhanden der Staatsanwaltschaft gemäss Art. 263 der Schweizerischen Strafprozessordnung (StPO 15 ) vorläufig
 sicherstellen. 14
-
 Art. 40
 
 Unterhalts- und Duldungspflicht
@@ -741,9 +743,10 @@ Beschwerdebefugnis
 
 1 Die Fachstelle ist im Rahmen ihrer sachlichen Zuständigkeit befugt, Verfügungen des Gemeinderates beim
 Regierungsrat anzufechten.
-
 2 Die Beschwerdebefugnis der Gemeinden und Organisationen zur Anfechtung von kommunalen oder kantonalen
-Verfügungen und Entscheiden in Erfüllung einer Bundesaufgabe richtet sich nach dem Bundesgesetz über den Naturund Heimatschutz (NHG) 3 . 13
+Verfügungen und Entscheiden in Erfüllung einer Bundesaufgabe richtet sich nach dem Bundesgesetz über den Natur-
+
+und Heimatschutz (NHG) 3 . 13
 3 Die Rechtsmittel gegen kommunale und kantonale Verfügungen, Entscheide und Erlasse, welche die Interessen des
 Natur- und Landschaftsschutzes berühren, stehen kantonalen sowie überkantonalen Organisationen und den Sektionen
 schweizerischer Vereinigungen offen, wenn:
@@ -882,3 +885,7 @@ vom Bund genehmigt am 25. Mai 2012
 17
 
 NG 214.1
+
+18
+
+Fassung gemäss Landratsbeschluss vom 21. Mai 2014, A 2014, 874, 2227, 2228; in Kraft seit 1. Januar 2015
