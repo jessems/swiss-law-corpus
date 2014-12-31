@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "487.11"
 title: "Verordnung über die Kleinschifffahrt"
 lang: "de"
-version: "2012-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/487.11/versions/955/show_as_json"
+version: "2015-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/487.11/versions/970/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2351"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Verordnung<br>über die Kleinschifffahrt \*
 
-Vom 29.07.1980 (Stand 01.01.2012)
+Vom 29.07.1980 (Stand 01.01.2015)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
-gestützt auf § 74 Absatz 2 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^1] sowie Artikel 58 und 62 des Bundesgesetzes vom 3. Oktober 1975[^2] über die Binnenschifffahrt (BSG), \*
+gestützt auf § 74 Absatz 2 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^1], § 55b Absatz 1 Buchstabe c des Polizeigesetzes vom 28. November 1996[^2] sowie Artikel 58 und 62 des Bundesgesetzes vom 3. Oktober 1975[^3] über die Binnenschifffahrt (BSG), \*
 
 beschliesst:
 
@@ -37,7 +37,7 @@ beschliesst:
 
 <sup>2</sup> Windsurfing ist ausschliesslich auf der Wasserskistrecke in der Stauhaltung Birsfelden zwischen Rhein-km 156,5 und 159,0 gestattet.
 
-<sup>3</sup> Das Wasserskifahren ist ausschliesslich im Rahmen der Verordnung vom 5. September 1977[^3] über das Wasserskifahren unterhalb Rheinfelden zulässig. \*
+<sup>3</sup> Das Wasserskifahren ist ausschliesslich im Rahmen der Verordnung vom 5. September 1977[^4] über das Wasserskifahren unterhalb Rheinfelden zulässig. \*
 
 ###### § 5 Befahren von Schleusenvorhäfen
 
@@ -102,7 +102,7 @@ beschliesst:
 
 ###### § 9 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Die interkantonale Verordnung vom 24. März 1970[^4] betreffend die Kleinschiffahrt für die Rheinstrecke Basel-Rheinfelden wird aufgehoben.
+<sup>1</sup> Die interkantonale Verordnung vom 24. März 1970[^5] betreffend die Kleinschiffahrt für die Rheinstrecke Basel-Rheinfelden wird aufgehoben.
 
 ###### § 10 Inkrafttreten
 
@@ -124,6 +124,7 @@ GS 27.519
 | 13.12.2011 | 01.01.2012 | § 3 | aufgehoben | GS 37.745 |
 | 13.12.2011 | 01.01.2012 | § 6 | totalrevidiert | GS 37.745 |
 | 13.12.2011 | 01.01.2012 | § 7 Abs. 1 | geändert | GS 37.745 |
+| 28.10.2014 | 01.01.2015 | Ingress | geändert | GS 2014.107 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -132,6 +133,7 @@ GS 27.519
 | Erlass | 29.07.1980 | 01.01.1981 | Erstfassung | GS 27.519 |
 | Erlasstitel | 13.12.2011 | 01.01.2012 | geändert | GS 37.745 |
 | Ingress | 13.12.2011 | 01.01.2012 | geändert | GS 37.745 |
+| Ingress | 28.10.2014 | 01.01.2015 | geändert | GS 2014.107 |
 | § 1 | 26.10.1982 | 01.01.1983 | totalrevidiert | GS 28.214 |
 | § 2 | 13.12.2011 | 01.01.2012 | totalrevidiert | GS 37.745 |
 | § 3 | 13.12.2011 | 01.01.2012 | aufgehoben | GS 37.745 |
@@ -141,6 +143,7 @@ GS 27.519
 | § 7 Abs. 1 | 13.12.2011 | 01.01.2012 | geändert | GS 37.745 |
 
 [^1]: GS 29.276, SGS 100
-[^2]: SR 747.201
-[^3]: SGS 487.2
-[^4]: GS 24.246
+[^2]: GS 32.778, SGS 700
+[^3]: SR 747.201
+[^4]: SGS 487.2
+[^5]: GS 24.246
