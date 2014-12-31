@@ -1,96 +1,93 @@
 ---
 jurisdiction: "FR"
 number: "412.2.14"
-title: "Verordnung über die Aufnahmebeschränkung an der Pädagogischen Hochschule Freiburg für das Schuljahr 2014/15"
+title: "Verordnung über die Zulassungsbeschränkung an der Pädagogischen Hochschule Freiburg für das Schuljahr 2015/16 --> 433.14"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/27126/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/27128/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5872"
 format: "pdf"
 ---
 
 412.2.14
 Verordnung
-vom 15. Oktober 2013
+vom 20. Januar 2015
 
-über die Aufnahmebeschränkung an der Pädagogischen
-Hochschule Freiburg für das Schuljahr 2014/15
+über die Zulassungsbeschränkung an der Pädagogischen
+Hochschule Freiburg für das Schuljahr 2015/16
+
 Der Staatsrat des Kantons Freiburg
 gestützt auf Artikel 10 Abs. 4 des Gesetzes vom 4. Oktober 1999 über die
-Pädagogische Hochschule (PHG);
-gestützt auf die Verordnung vom 17. Mai 2011 über die Aufnahme in die
+Pädagogische Hochschule;
+gestützt auf die Verordnung vom 20. Januar 2015 über die Aufnahme in die
 Grundausbildung der Pädagogischen Hochschule Freiburg;
 in Erwägung:
-In den Schuljahren 2004/05 bis 2007/08 beschränkte der Staatsrat die Zahl
-der Aufnahmen für beide Abteilungen erst auf 130, dann auf 110
-Studierende. Denn eine Ausbildung von hohem Niveau ist nur möglich,
-solange die Aufnahmekapazität der HEP-PH FR nicht überschritten wird.
-Diese richtet sich im Allgemeinen nach den verfügbaren Praktikumsplätzen
-in den Schulen, den Betreuungskapazitäten für den Unterricht in Gruppen,
-dem Mentorat und der Praktikumsbetreuung sowie nach den verfügbaren
-Kursräumen.
-Für das Schuljahr 2008/09 genehmigte der Staatsrat eine Erhöhung dieser
-Zahl auf 150, da viele Studierende ihr Studium nach dem ersten Jahr aus
-unterschiedlichen Gründen abbrechen. Dies hat zur Folge, dass sich die
-Bestände im zweiten und dritten Ausbildungsjahr etwas verringern.
-Im Jahr 2009 erliess der Staatsrat die letzte Verordnung zur
-Zulassungsbeschränkung: Da sich ein Rückgang der Anzahl Lehrerinnen
-und Lehrer abzuzeichnen begann, zog es der Staatsrat vor, den Zugang zur
-Hochschule zu erweitern und mehr junge Lehrerinnen und Lehrer
-auszubilden.
-Die Zunahme der Studienanwärterinnen und Studienanwärter im
-1. Studienjahr hatte jedoch einen starken Einfluss auf die Gesamtzahl der
-Studierenden in der Grundausbildung der HEP-PH FR: Diese stieg von 310
-im Jahr 2008 auf 400 im Jahr 2012 und auf 470 im Jahr 2013. Angesichts
-dieser hohen Zahl sowie der vom Staatsrat beschlossenen Struktur- und
-Sparmassnahmen sieht dieser sich nun gezwungen, diese Beschränkung
-wieder einzuführen.
-1
-
-412.2.14
-Vor diesem Hintergrund kann die Zahl der Aufnahmen auf 150 festgelegt
-werden, und zwar 100 Plätze für die französischsprachige Abteilung und 50
-Plätze für die deutschsprachige Abteilung.
+Im Schuljahr 2014/15 beschränkte der Staatsrat die Zahl der Aufnahmen für
+beide Abteilungen auf 150 Studierende, nämlich 100 in der
+französischsprachigen und 50 in der deutschsprachigen Abteilung. Die
+Pädagogische Hochschule Freiburg (HEP-PH FR) kann eine Ausbildung
+von hohem Niveau nur dann anbieten, wenn ihre Aufnahmekapazität nicht
+überschritten wird. Diese richtet sich im Allgemeinen nach den verfügbaren
+Praktikumsplätzen in den Schulen, dem Betreuungsverhältnis für den
+Unterricht in Gruppen, dem Mentorat und der Praktikumsbetreuung sowie
+nach den verfügbaren Hörsälen.
+Da sich die Aufnahmekapazität und das Betreuungsverhältnis gegenüber
+dem Vorjahr nicht geändert haben, wird die Aufnahmebeschränkung für
+das Schuljahr 2015/16 beibehalten.
 Auf Antrag der Direktion für Erziehung, Kultur und Sport,
 
 beschliesst:
 Art. 1
 Geltungsbereich und Zweck
-1 Diese Verordnung gilt für die Grundausbildung der Pädagogischen
-Hochschule Freiburg (HEP-PH FR) im Schuljahr 2014/15.
-2 Sie regelt die Aufnahmebeschränkung, die sich auf ein selektives
-Aufnahmeverfahren stützt.
+1 Diese Verordnung gilt für die Aufnahme von Personen nach den Artikeln
+4 Abs. 1 Bst. a, d, e und f und 5 der Verordnung vom 20. Januar 2015 über
+die Aufnahme in die Grundausbildung der Pädagogischen Hochschule
+Freiburg.
+2 Sie regelt für das Schuljahr 2015/16 die Zulassungsbeschränkung zum
+Studium, die sich auf ein selektives Aufnahmeverfahren stützt.
+1
+
+412.2.14
 Art. 2
+
 Aufnahmekapazität
-Die maximale Aufnahmekapazität beträgt für die französischsprachige
-Abteilung 100 Plätze und für die deutschsprachige Abteilung 50 Plätze.
+
+Die maximale Aufnahmekapazität beträgt in der französischsprachigen
+Abteilung 100 Plätze und in der deutschsprachigen Abteilung 50 Plätze.
 Art. 3
+
 Selektionskriterien
+
 1 Übersteigt die Zahl der Personen, die ein Aufnahmegesuch eingereicht
+
 haben, die Aufnahmekapazität nach Artikel 2 dieser Verordnung, so wird
-eine Selektion der Aufnahmegesuche vorgenommen. Massgeblich für den
-Aufnahmeentscheid sind in diesem Fall die schulischen Ergebnisse in der
-Erstsprache und der Zweitsprache sowie in Mathematik, so wie sie im
-Abschlusszeugnis, das zur Aufnahme berechtigt, aufgeführt sind.
+eine Selektion der Aufnahmegesuche vorgenommen. Für den
+Aufnahmeentscheid sind dann massgebend:
+a) der Notendurchschnitt aus Erstsprache, Zweitsprache und Mathematik,
+wie er im Abschlusszeugnis, das zur Aufnahme berechtigt, aufgeführt
+ist;
+b) die Summe der Notenabweichungen von 4 nach unten für die drei
+genannten Fächer.
 2 Die Aufnahmekommission teilt den Kandidatinnen und Kandidaten den
-definitiven Entscheid über ihr Aufnahmegesuch bis zum 13. Juli 2014 mit.
+definitiven Entscheid über ihr Aufnahmegesuch bis zum 15. Juli 2015 mit.
 Art. 4
+
 Organisation
+
 Das Aufnahmeverfahren wird von der Aufnahmekommission für die
 Grundausbildung der HEP-PH FR gemäss der Verordnung über die
 Aufnahme zur Grundausbildung der Pädagogischen Hochschule Freiburg
 organisiert.
 Art. 5
-
 Aufhebung bisherigen Rechts
-
-Die Verordnung vom 3. Januar 2009 über die Aufnahmebeschränkung an der
-Pädagogischen Hochschule Freiburg für das Schuljahr 2009/10 (SGF
+Die Verordnung vom 15. Oktober 2013 über die Aufnahmebeschränkung
+an der Pädagogischen Hochschule Freiburg für das Schuljahr 2014/15 (SGF
 412.2.14) wird aufgehoben.
 Art. 6
 
 Inkrafttreten
 
-Diese Verordnung tritt am 1. Januar 2014 in Kraft.
+Diese Verordnung wird rückwirkend auf den 1. Januar 2015 in Kraft
+gesetzt.
 
 2
