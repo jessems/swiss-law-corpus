@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "832.105"
 title: "Verordnung über die obligatorische Krankenversicherung und die individuellen Prämienverbilligungen"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/94034/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/94037/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18677"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 
 Verordnung
 über die obligatorische Krankenversicherung und
-die individuellen Prämienverbilligungen
+die individuellen Prämienverbilligungen (VüIVP)
 vom 16. November 2011
 Der Staatsrat des Kantons Wallis
 eingesehen den Artikel 17 des kantonalen Gesetzes über die
@@ -116,18 +116,22 @@ Ausserordentliche Fälle
 Auf begründetes Gesuch hin kann das Departement im Härtefall unabhängig
 vom massgebenden Einkommen eine zeitlich begrenzte individuelle
 Prämienverbilligung gewähren.
-Art. 5
-Referenzprämien für kantonale Prämienverbilligung
+Art. 5 1, 3
 1
-Die Referenzprämien für Erwachsene und junge Erwachsene zwischen 19
-und 25 Jahren sowie für Kinder sind jene, die jährlich vom Bund festgelegt
-werden.1
+
+Referenzprämien für kantonale Prämienverbilligung
+
+Die Referenzprämien, die für die Berechnung der Prämienverbilligung für
+die Bezüger von AHV/IV-Ergänzungsleistungen und für Sozialhilfeempfänger
+benützt werden, sind diejenigen, die jährlich vom Bund für die Berechnung
 
 832.105
--32
-
-Aufgehoben1
-
+-3der Ergänzungsleistungen bestimmt werden.
+2
+Die Referenzprämien für die Berechnung der Prämienverbilligung für die
+anderen Bezüger sind diejenigen, die vom Bund jährlich für die Berechnung
+der Ergänzungsleistungen bestimmt werden und die durch einen Koeffizient
+von 0.95 multipliziert und auf einen Franken gerundet werden.
 Art. 6
 Berechnung
 1
@@ -176,15 +180,17 @@ Abzügen (Ziffer 2400) der Steuerrechnung. Dabei wird die Steuerperiode
 berücksichtigt, die zwei Jahre vor dem Jahr liegt, für welches eine individuelle
 Prämienverbilligung angestrebt wird (Jahr x - 2 Jahre). Zum Einkommen
 wird:1
-a) fünf Prozent des eingeschätzten Nettovermögens sowie die Beiträge für
+
+832.105
+-4a) fünf Prozent des eingeschätzten Nettovermögens sowie die Beiträge für
 die verschiedenen, anerkannten individuellen Altersvorsorgen (3. Säule)
 bis zum Maximalbetrag des Angestelltenlohns, den im Ausland
 erworbenen Einkommens- und Vermögenselementen sowie der negativen
 Einkommen aus Liegenschaften dazugerechnet;1
-
-832.105
--4b) die aufgrund des Familienrechts oder einer Vereinbarung bezahlten
+b) die aufgrund des Familienrechts oder einer Vereinbarung bezahlten
 Unterhaltsbeiträge sowie die erhaltenen Kapitalleistungen abgezogen.1
+1bis
+Das Einkommen aus einer selbständigen Tätigkeit wird um 20% erhöht.3
 2
 Das eingeschätzte Nettovermögen entspricht dem eingeschätzten
 Bruttovermögen abzüglich Schulden und Pauschalabzüge. Der Wert der
@@ -236,8 +242,9 @@ Für die Bestimmung des Anrechts auf Gewährung von individuellen
 Prämienverbilligungen werden die anwendbaren Bestimmungen für die
 Berechnung der Kantonssteuer herangezogen, vorbehalten bleiben die in
 folgenden Absätzen vorgesehenen Bestimmungen.
-2
-Massgebend ist das familiäre Verhältnis am 31. Dezember des Vorjahres, für
+
+832.105
+-5Massgebend ist das familiäre Verhältnis am 31. Dezember des Vorjahres, für
 welche eine individuelle Prämienverbilligung angestrebt wird.
 3
 Während des Jahres eingetretene Änderungen der familiären oder
@@ -245,19 +252,25 @@ persönlichen Verhältnisse werden im folgenden Jahr berücksichtigt.
 4
 Wenn sich seit der Mitteilung der Gewährung der individuellen
 Prämienverbilligung das massgebende Einkommen gegenüber dem
-
-832.105
--5vorangegangenen Jahr wesentlich und dauernd erhöht hat, beispielsweise bei
+vorangegangenen Jahr wesentlich und dauernd erhöht hat, beispielsweise bei
 Personen, die nach einer Ausbildung erwerbstätig werden, wird die
 Gewährung einer Prämienverbilligung aufgrund der Steuerperiode berechnet,
 die dem Jahr der finanziellen Unterstützung vorangeht (Jahr X - 1 Jahr).1
 5
 Wenn die finanzielle Situation im Jahr vor der finanziellen Unterstützung im
 Sinne von Artikel 8 um 30 Prozent oder mehr vom massgebenden
-Einkommen gesunken ist, kann aus Billigkeitsgründen auf begründetes
-Gesuch hin das massgebende Einkommen auf der Grundlage der vom
-Gesuchsteller ausgefüllten Steuererklärung des Jahres vor der angestrebten
-individuellen Prämienverbilligung berechnet werden.1
+Einkommen wesentlich und dauernd gesunken ist, kann aus
+Billigkeitsgründen auf begründetes Gesuch hin das massgebende Einkommen
+auf der Grundlage der vom Gesuchsteller ausgefüllten Steuererklärung des
+Jahres vor der angestrebten individuellen Prämienverbilligung berechnet
+werden.1, 3
+5bis
+Als wesentliche und dauerhafte Senkung wird angesehen: die
+Berufsänderung, der Übergang von einer Vollzeit- zu einer Teilzeittätigkeit,
+der Übergang von einer unselbständigen zu einer selbständigen Tätigkeit
+(oder umgekehrt), die Aufgabe einer Tätigkeit, die Pensionierung, die
+Einstellung von AHV/IV-Rentenzahlungen und/oder von Alimenten sowie
+das Ende des Bezugsrechts für Arbeitslosenentschädigungen.3
 6
 Wenn sich die finanzielle Situation während des Jahres, für das eine
 finanzielle Unterstützung gewährt wurde, stark verschlechtert, befindet die
@@ -277,6 +290,8 @@ sind
 Empfänger
 von
 Ergänzungsleistungen der AHV/IV und Sozialhilfeempfänger.
+2
+
 Art. 11
 Mitteilung der Gewährung der individuellen Prämienverbilligung
 1
@@ -292,7 +307,9 @@ Prämienerhöhung erhalten, müssen bei der Ausgleichskasse innerhalb der
 zwingenden Frist von fünf Jahren ab dem 31. Dezember des Jahres, in dem
 eine finanzielle Unterstützung gewährt werden könnte, ein begründetes
 Gesuch einreichen.
-Art. 12
+
+832.105
+-6Art. 12
 Sondergesuche
 1
 Besondere Situationen werden aufgrund eines begründeten Sondergesuchs
@@ -307,9 +324,7 @@ c) Versicherte im Alter von 18 bis 20 Jahren, die nicht den gleichen
 steuerlichen und gesetzlichen Wohnsitz haben wie ihre Eltern im Sinne
 von Artikel 9 Absatz 2 der vorliegenden Verordnung;2 de la présente
 ordonnance;
-
-832.105
--6d) Verlegung des Wohnsitzes in den Kanton Wallis für Empfänger von
+d) Verlegung des Wohnsitzes in den Kanton Wallis für Empfänger von
 Ergänzungsleistungen der AHV/IV und Sozialhilfeempfänger im Sinne
 von Artikel 10 Absatz 8 der vorliegenden Verordnung;
 e) ausserordentliche Fälle im Sinne von Artikel 4 der vorliegenden
@@ -350,7 +365,9 @@ c) auf Anfrage übergeben sie dem Kanton Personendaten im Sinne von
 Artikel 105g der Bundesverordnung über die Krankenversicherung vom
 27. Juni 1995 (KVV) sowie Daten aller ihrer Versicherten im Wallis in
 Zusammenhang mit der Deckung der KVG-Versicherung.1
-Art. 15
+
+832.105
+-7Art. 15
 Aufgaben der Ausgleichskasse
 1
 Die Ausgleichskasse nimmt folgende Aufgaben wahr:
@@ -365,9 +382,7 @@ e) sie bereitet die Zahlungsaufträge für die individuelle Prämienverbilligung
 und die Zahlungsausstände vor;
 f) sie informiert gemäss KVV die Versicherer der Begünstigten einer
 finanziellen Unterstützung;
-
-832.105
--7g) sie erteilt Auskünfte an die Versicherten, die Versicherer und die
+g) sie erteilt Auskünfte an die Versicherten, die Versicherer und die
 Gemeindeverwaltungen;
 h) sie erstellt eine Abrechnung über die Verwaltungskosten;
 i) sie stellt der Dienststelle für Gesundheitswesen alle nötigen Informationen
@@ -406,12 +421,15 @@ Art. 18
 Der Kanton überweist die finanzielle Unterstützung durch regelmässige
 Anzahlungen an die Versicherer, die diese ihren Versicherten im laufenden
 Jahr in Form einer Prämienermässigung gutschreiben.
-2
-Die Ausgleichskasse muss gemäss den Bestimmungen der KVV im
+
+832.105
+-8Die Ausgleichskasse muss gemäss den Bestimmungen der KVV im
 laufenden Jahr über die finanzielle Unterstützung informiert werden, die
 namentlich aufgrund Tod, Wegzug ins Ausland oder eines länger als 60 Tage
 währenden Militärdienstes nicht von den Prämien des laufenden Jahres
 abgezogen werden können.
+2
+
 Art. 19
 Rückerstattung der finanziellen Unterstützung
 1
@@ -422,15 +440,13 @@ muss vom Empfänger oder dessen Erben zurückerstattet werden.
 2
 Die Rückerstattung wird nicht verlangt, wenn die betreffende Person
 gutgläubig war und die Rückerstattung sie übermässig belasten würde.
-
-832.105
--8Auf Information der Ausgleichskasse sind die Krankenversicherungen
+3
+Auf Information der Ausgleichskasse sind die Krankenversicherungen
 beauftragt, die Rückerstattungsgesuche des laufenden Jahres zu verwalten.1
 4
 Die Ausgleichskasse wird in Zusammenarbeit mit der Dienststelle für
 Gesundheitswesen mit der Behandlung der Rückerstattungsgesuche
 beauftragt.1
-3
 
 4. Abschnitt:
 
@@ -467,8 +483,9 @@ Finanzierung
 Am Ende der Inkasso- und Eintreibungsverfahren durch die Versicherer
 übernimmt gemäss den Bundesbestimmungen die Dienststelle für
 Gesundheitswesen die strittigen ausstehenden Forderungen.
-2
-Die Versicherer müssen die Forderungen der obligatorischen
+
+832.105
+-9Die Versicherer müssen die Forderungen der obligatorischen
 Krankenversicherung getrennt von jenen der Zusatzversicherung weiter
 behandeln.
 3
@@ -488,9 +505,8 @@ Dienststelle für Sozialwesen gemäss einem vom Staatsrat festgelegten
 Pauschalsatz in Rechnung. Der Staatsrat ist beauftragt, diesen gemäss dem
 Gesetz über die Harmonisierung der Finanzierung der Sozialsysteme sowie
 der Systeme für die soziale und berufliche Eingliederung zwischen den
-
-832.105
--9Gemeinden aufzuteilen.
+Gemeinden aufzuteilen.
+2
 
 5. Abschnitt:
 
@@ -534,20 +550,11 @@ zuständig.
 Die vorliegende Verordnung wird im Amtsblatt veröffentlicht und tritt am 1.
 Januar 2012 in Kraft.
 So angenommen im Staatsrat zu Sitten, den 16. November 2011.
-Der Präsident des Staatsrates: Jacques Melly
-Der Staatskanzler: Philipp Spörri
 
 832.105
-- 10 -
-
-Powered by TCPDF (www.tcpdf.org)
-
+- 10 Der Präsident des Staatsrates: Jacques Melly
+Der Staatskanzler: Philipp Spörri
 Titel und Änderungen
-
-Veröffentlichung
-
-Inkrafftreten
-
 Verordnung über die obligatorische
 Krankenversicherung und die individuellen
 Prämienverbilligungen vom 16. November
@@ -556,13 +563,21 @@ Prämienverbilligungen vom 16. November
 Änderung vom 18.09.2013
 2
 Änderung vom 19. Februar 2014
+3
+Änderung vom 22. Oktober 2014
 
+Powered by TCPDF (www.tcpdf.org)
+
+Veröffentlichung
 Abl. Nr. 48/2011
 
+Inkrafftreten
 01.01.2012
 
 Abl. Nr. 39/2013
 Abl. Nr. 9/2014
+Abl. Nr. 44/2014
 
 01.01.2014
 01.01.14
+01.01.2015
