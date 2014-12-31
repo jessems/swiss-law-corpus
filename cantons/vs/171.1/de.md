@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "171.1"
 title: "Gesetz über die Organisation der Räte und die Beziehungen zwischen den Gewalten"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/95057/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/95059/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18819"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 
 Gesetz
 über die Organisation der Räte und die
-Beziehungen zwischen den Gewalten
+Beziehungen zwischen den Gewalten (GORBG)
 vom 28. März 1996
 Der Grosse Rat des Kantons Wallis
 eingesehen die Artikel 30 ff., 100 bis 102 und 104 der Kantonsverfassung;
@@ -1500,13 +1500,24 @@ in Form einer Ordnungsmotion, einer Motion oder einer Resolution an das
 zuständige Organ des Grossen Rates überwiesen.
 3
 Der Erstunterzeichner gilt als Urheber des Vorstosses.
-Art. 105 Vorprüfung
+Art. 105
+
+Vorgängige Prüfung und finanzielle Auswirkungen 8
+
 1
+
 Die parlamentarischen Vorstösse unterliegen einer Zulässigkeitsprüfung
 durch ein Organ, welches vom Reglement bezeichnet wird. Das Reglement
 kann Massnahmen zur Verhinderung von Missbräuchen vorsehen.
 2
 Wird der Entscheid bestritten, entscheidet der Grosse Rat.
+3
+Die finanziellen Auswirkungen der parlamentarischen Vorstösse werden
+vom Staatsrat baldmöglichst, spätestens aber anlässlich der Behandlung
+beurteilt. Zu diesem Zweck wird jeweils eine aktualisierte Übersicht über die
+finanziellen Auswirkungen (Kosten und Finanzierung) sämtlicher vom
+Grossen Rat seit dem 1. Mai 2013 angenommener Motionen und Postulate
+erstellt.8
 Art. 106 4 Dringlichkeit
 1
 
@@ -1519,7 +1530,9 @@ dringlich zu behandeln ist.
 3
 Ist Dringlichkeit beschlossen, wird der Vorstoss in der gleichen Session
 behandelt.
-Art. 107 Stand der Interventionen
+
+171.1
+- 24 Art. 107 Stand der Interventionen
 1
 Die parlamentarischen Vorstösse werden innert den vom Reglement des
 Grossen Rates festgesetzten Fristen behandelt.
@@ -1528,12 +1541,10 @@ Der Staatsrat berichtet jedes Jahr in einer besonderen Rubrik des
 Geschäftsberichtes über den Stand der noch zu behandelnden Vorstösse und
 über den Vollzug der vom Grossen Rat angenommenen parlamentarischen
 Vorstösse.
-
-171.1
-- 24 Parlamentarische Initiativen, Motionen und Postulate, die erfüllt oder nicht
+3
+Parlamentarische Initiativen, Motionen und Postulate, die erfüllt oder nicht
 mehr weiter zu bearbeiten sind, erklärt der Grosse Rat bei dieser Gelegenheit
 als erledigt, bzw. abgeschrieben.
-3
 
 b) Parlamentarische Initiativen
 Art. 108 Begriff
@@ -1571,14 +1582,13 @@ Art. 112 Begriff
 1
 Die Interpellation ist ein Gesuch an die Adresse des Staatsrates um Auskunft
 über eine wichtige Begebenheit aus der Politik oder der kantonalen
-Verwaltung.
+
+171.1
+- 25 Verwaltung.
 2
 Die Interpellation kann sich nur auf einen einzigen Gegenstand beziehen.
 3
 Nach der Diskussion über eine Interpellation erfolgt keine Abstimmung.
-
-171.1
-- 25 -
 
 f) Resolution
 Art. 113 1 Begriff
@@ -1633,14 +1643,14 @@ widerspricht, nur als teilungültig erklären, sofern die verschiedenen Teile an
 sich, beziehungsweise die Teile, die übrig bleiben, gültig sind oder nicht.
 3
 Der Beschluss des Grossen Rates wird im Amtsblatt veröffentlicht.
-Art. 117 Aufgaben des Staatsrates
+
+171.1
+- 26 Art. 117 Aufgaben des Staatsrates
 1
 Der Staatsrat überweist die Volksinitiative an den Grossen Rat zusammen
 mit einer Botschaft und den Anträgen innert einem Jahr seit Inkrafttreten des
 Beschlusses des Grossen Rates über deren Gültigkeit oder im Verlaufe des
-
-171.1
-- 26 Jahres, das der Übermittlung der Vormeinung der Justizkommission folgt.
+Jahres, das der Übermittlung der Vormeinung der Justizkommission folgt.
 2
 Beantragt der Staatsrat die Verwerfung der Initiative, kann er dem Grossen
 Rat einen Gegenentwurf zur Beurteilung überweisen. In diesem Fall kann die
@@ -1689,14 +1699,15 @@ verwirklichen.
 3
 Verwirft sie der Grosse Rat, unterbreitet er sie mit einer Stellungnahme, die
 in einer einzigen Beratung angenommen wird, der Volksabstimmung.
-4
-Stimmt er einer Einheitsinitiative mit weniger als 6000 Unterschriften nicht
+
+171.1
+- 27 Stimmt er einer Einheitsinitiative mit weniger als 6000 Unterschriften nicht
 zu, kann der Grosse Rat sie ungültig erklären, wenn die Initiative weder auf
 Gesetzesebene noch durch einen Verwaltungsakt ohne Verletzung von der
 Kantonsverfassung verwirklicht werden kann.
+4
 
-171.1
-- 27 Art. 122 Fristen
+Art. 122 Fristen
 1
 Der Grosse Rat befindet innert einer Frist von zwei Jahren über die Texte
 einer Initiative in Form der allgemeinen Anregung, die vom Volk
@@ -1739,20 +1750,21 @@ Petitionen sind Begehren von Behörden oder Einzelpersonen, die Vorschläge
 oder Kritiken beinhalten und die nicht in einer besonderen Rechtsform
 eingereicht werden müssen.
 
+171.1
+- 28 -
+
 e) Begnadigungs- und Einbürgerungsgesuche
 Art. 126 3,4
-1
 
 Begnadigungsgesuche und Einbürgerungsbegehren
+
+1
 
 Die Begnadigungsgesuche und Einbürgerungsbegehren werden gemäss der
 Spezialgesetzgebung in der Mai- und Novembersession behandelt.
 2
 Falls nötig und um das Einbürgerunsverfahren zu beschleunigen, können die
 Einbürgerungsbegehren auch anlässlich anderer Sessionen behandelt werden.
-
-171.1
-- 28 -
 
 2. Titel:
 
@@ -1802,7 +1814,9 @@ a) verlangen, dass der Staatsrat die Dossier herausgibt und in alle Dossier
 Einsicht nehmen;
 b) durch ihre Sektionen Inspektionen und Besuche in der kantonalen
 Verwaltung vornehmen, wobei im Allgemeinen der zuständige Staatsrat
-vorgängig zu informieren ist;
+
+171.1
+- 29 vorgängig zu informieren ist;
 c) selber oder durch ihre Sektionen jeden Beamten der kantonalen
 Verwaltung anhören, wobei der zuständige Staatsrat zu informieren ist; auf
 Begehren findet die Anhörung in Abwesenheit des hierarchisch
@@ -1810,11 +1824,7 @@ Begehren findet die Anhörung in Abwesenheit des hierarchisch
 d) vom Finanzinspektorat die für die Ausführung ihrer Aufgaben
 notwendigen Auskünfte verlangen und ihm Aufträge für Spezialkontrollen
 anvertrauen.
-
-171.1
-- 29 Art. 130bis
-
-2
+Art. 130bis 2
 
 Geschäftsprüfungskommission
 
@@ -1861,7 +1871,9 @@ Verwaltung, den Behördenmitgliedern, den Beamten der kantonalen
 Verwaltung und Privatpersonen verlangen;
 d) im Einvernehmen mit dem Präsidium Experten beiziehen, wenn der
 Auftrag besondere Kenntnisse erfordert;
-e) die Herausgabe aller Akten der kantonalen Verwaltung und des Staatsrates
+
+171.1
+- 30 e) die Herausgabe aller Akten der kantonalen Verwaltung und des Staatsrates
 sowie der Verwaltungsdossiers der Gerichtsbehörden verlangen,
 f) Ortsschauen vornehmen.
 2
@@ -1878,16 +1890,13 @@ Solange der Bericht nicht veröffentlicht wurde, unterliegen sämtliche
 Personen, die an den Sitzungen und Anhörungen teilgenommen haben, der
 Schweigepflicht. Die Bestimmungen über die Vertraulichkeit der
 Kommis-sionssitzungen gelten auch nach der Hinterlegung des Berichts.
-
-171.1
-- 30 Die Kommission kann während der Untersuchung beschliessen, über ihre
+4
+Die Kommission kann während der Untersuchung beschliessen, über ihre
 Arbeit zu informieren.
 5
 Sollte die Kommission während der Untersuchung auf Fakten stossen,
 welche auf eine strafbare Handlung hinweisen, die von Amtes wegen zu
 verfolgen ist, so erstattet sie Anzeige.
-4
-
 Art. 133bis 1
 
 Rechte der betroffenen Personen
@@ -1933,21 +1942,22 @@ können für Befragungen durch Kommissionen und ihre Ausschüsse nur durch
 den Staatsrat von dem für sie geltenden Amtsgeheimnis entbunden und zur
 Herausgabe von Akten ermächtigt werden, die dem Amtsgeheimnis
 unterstehen. Vorbehalten bleiben Artikel 136 und 137.
-2
-Der Staatsrat kann anstelle der Herausgabe von Amtsakten einen besonderen
+
+171.1
+- 31 Der Staatsrat kann anstelle der Herausgabe von Amtsakten einen besonderen
 Bericht erstatten, wenn dies zur Wahrung eines Amtsgeheimnisses
 unerlässlich ist.
 3
 Beim Begehren der Justizkommission steht die entsprechende Befugnis dem
 Präsidenten des Kantonsgerichts zu.
+2
+
 Art. 136 1 Einsichtnahme in die Akten
 1
 
 Soweit es im Rahmen der Oberaufsicht notwendig ist, können die
 Oberaufsichtskommissionen und ihre Sektionen nach Vorliegen eines
-
-171.1
-- 31 allfälligen Berichtes gemäss Artikel 135, Absatz 2 und nach Anhören des
+allfälligen Berichtes gemäss Artikel 135, Absatz 2 und nach Anhören des
 Staatsrates oder des Präsidenten des Kantonsgerichts in die dem
 Amtsgeheimnis unterstellten Akten Einsicht nehmen.
 2
@@ -1970,13 +1980,12 @@ Schluss- und Übergangsbestimmungen
 
 1. Titel:
 Art. 138
+1
 
 Veröffentlichung - Gesetzgebung
 1
 
 Veröffentlichung der Dokumente des Grossen Rates
-
-1
 
 Der Staatsrat organisiert die amtlichen Veröffentlichungen durch das
 Amtsblatt, das wöchentlich in französischer und deutscher Sprache erscheint.
@@ -1998,7 +2007,14 @@ Die anderen Beschlüsse des Grossen Rates sowie das Ergebnis der Wahlen
 und Ernennungen werden entweder im Amtsblatt oder im Memorial des
 Grossen Rates veröffentlicht. Im Einvernehmen mit dem Staatsrat entscheidet
 das Präsidium darüber.
-Art. 139 1 Gesetzessammlung
+
+171.1
+- 32 Art. 139
+
+1
+
+Gesetzessammlung
+
 1
 
 Der Staat gibt jedes Jahr die Sammlung der kantonalen Gesetzgebung, der
@@ -2013,9 +2029,7 @@ nachgeführt.
 Beim Neudruck von Gesetzestexten ist die Staatskanzlei befugt, die zum
 Zeitpunkt des Drucks geltende neue Bezeichnung der Gesetzesgrundlagen
 sowie die vom Staatsrat angenommene neue Benennung der
-
-171.1
-- 32 Verwaltungs-einheiten in die bestehenden Texte einzufügen.
+Verwaltungs-einheiten in die bestehenden Texte einzufügen.
 Art. 140 Inkraftsetzung der gesetzgeberischen Erlasse
 1
 Der Staatsrat beschliesst die Veröffentlichung der gesetzgeberischen Erlasse
@@ -2054,7 +2068,9 @@ Absatz 2 Buchstabe c: die Justizkommission.
 Artikel 23:
 Absatz 1: aufgehoben.
 Absatz 2: Die Justizkommission hat namentlich zur Aufgabe:
-Art. 143 Anwendung des neuen Rechts
+
+171.1
+- 33 Art. 143 Anwendung des neuen Rechts
 Die bei Inkrafttreten dieses Gesetzes bereits ernannten Kommissionen bleiben
 bestehen. Die neuen Kommissionen werden anlässlich der ersten Session, die
 dem Inkrafttreten dieses Gesetzes folgt, ernannt und ersetzen gegebenenfalls
@@ -2068,9 +2084,7 @@ Gesetzes umschriebenen Bezeichnungen anzupassen.
 2
 Die anderen Anpassungen materieller Art an das neue Verfassungsrecht
 müssen grundsätzlich gleichzeitig mit jeder Gesetzesänderung vorgenommen
-
-171.1
-- 33 werden.
+werden.
 Art. 145 Referendum und Inkrafttreten
 1
 Dieses Gesetz untersteht dem fakultativen Referendum.
@@ -2083,9 +2097,9 @@ So angenommen in zweiter Lesung im Grossen Rate zu Sitten, den 28. März
 Der Präsident des Grossen Rates: Jean-René Fournier
 Die Schriftführer: Herbert Marty, Florian Boisset
 Titel und Änderungen
-G über die Organisation der Räte und die
-Beziehungen zwischen den Gewalten vom
-28. März 1996
+Gesetz über die Organisation der Räte und
+die Beziehungen zwischen den Gewalten
+(GORBG) vom 28. März 1996
 1
 Änderung vom 28. Juni 2001: n.: Art. 70bis,
 71bis, 133bis, 133ter; n.W.: Art. 2, 12, 16, 18,
@@ -2107,18 +2121,19 @@ Art. 126
 n.W.: Art. 129, 133
 6
 Änderung vom 16. Juni 2010: n.W.: Art. 100
-
-Powered by TCPDF (www.tcpdf.org)
+a.: aufgehoben; n.: neu; n.W: neuer Wortlaut
+7
+Änderung vom 15. Februar 2013 (Gesetz über
 
 Veröffentlichung
 GS/VS 1997, 8
 
 Inkrafftreten
-1.3.1997
+01.03.1997
 
 Abl. Nr.33/2001
 
-1.5.2002
+01.05.2002
 
 GS/VS 2005, 45
 
@@ -2137,13 +2152,27 @@ Abl. Nr. 13/2009
 1.1.2011
 
 Abl. Nr. 28/2010
-a.: aufgehoben; n.: neu; n.W: neuer Wortlaut
-7
-Änderung vom 15. Februar 2013 (Gesetz über Abl. Nr. 9/2013, BO
-den Bevölkerungsschutz und die Bewältigung
-No 52/2013
-von besonderen und ausserordentlichen Lagen
-vom 15. Februar 2013, Art. 45)
 
 1.1.2011
-01.01.14
+
+Abl. Nr. 9/2013,
+
+01.01.2014
+
+171.1
+- 34 den Bevölkerungsschutz und die Bewältigung
+von besonderen und ausserordentlichen Lagen
+vom 15. Februar 2013, Art. 45)
+8
+Änderung vom 12. März 2014 (Dekret über
+die erste Phase der Prüfung der Aufgaben und
+Strukturen des Staates vom 12. März 2014
+(PAS 1), Ziff. 1)
+
+Powered by TCPDF (www.tcpdf.org)
+
+Abl. Nr. 52/2013
+Abl. Nr. 15/2014,
+Abl. Nr. 41/2014
+
+01.01.2015
