@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VI C/1/5"
 title: "Verordnung über die Quellensteuer natürlicher und juristischer Personen"
 lang: "de"
-version: "2008-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VI%20C/1/5/versions/907/show_as_json"
+version: "2015-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VI%20C/1/5/versions/1670/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7329"
 format: "lexwork"
 ---
@@ -13,15 +13,15 @@ VI C/1/5
 
 Verordnung über die Quellensteuer natürlicher und juristischer Personen
 
-Vom 14.12.1994 (Stand 01.01.2008)
+Vom 14.12.1994 (Stand 01.01.2015)
 
 Der Landrat,
 
-gestützt auf Artikel 194 des Gesetzes vom 10. Mai 1970 über das Steuerwesen (Steuergesetz, StG)[^1],
+gestützt auf Artikel 251 Absatz 1 des Steuergesetzes vom 7. Mai 2000 (StG)[^1], \*
 
 verordnet:
 
-# 1. Natürliche Personen mit steuerrechtlichem Wohnsitz oder Aufenthalt im Kanton (Art. 183–185 StG)
+# 1. Natürliche Personen mit steuerrechtlichem Wohnsitz oder Aufenthalt im Kanton (Art. 86 ff. StG) \*
 
 ###### Art. 1 Steuerabzug
 
@@ -29,23 +29,23 @@ verordnet:
 
 ###### Art. 2 Ergänzende ordentliche Veranlagung
 
-<sup>1</sup> Bei der Ermittlung der ergänzenden ordentlichen Veranlagung gemäss Artikel 185 Absatz 1 des Steuergesetzes werden Abzüge und steuerfreie Beträge nur abgerechnet, soweit sie nicht im Quellensteuertarif berücksichtigt werden.
+<sup>1</sup> Bei der Ermittlung der ergänzenden ordentlichen Veranlagung gemäss Artikel 92 Absatz 1 StG werden Abzüge und steuerfreie Beträge nur abgerechnet, soweit sie nicht im Quellensteuertarif berücksichtigt werden. \*
 
 ###### Art. 3 Nachträgliche ordentliche Veranlagung
 
-<sup>1</sup> Die nachträgliche ordentliche Veranlagung gemäss Artikel 185 Absatz 2 des Steuergesetzes wird durchgeführt, wenn die Bruttoeinkünfte in einem Kalenderjahr 120 000 Franken übersteigen. Die Anpassung an den für die direkte Bundessteuer geltenden Betrag erfolgt durch den Regierungsrat.
+<sup>1</sup> Die nachträgliche ordentliche Veranlagung gemäss Artikel 92 Absatz 2 StG wird durchgeführt, wenn die Bruttoeinkünfte in einem Kalenderjahr 120'000 Franken übersteigen. Die Anpassung an den für die direkte Bundessteuer geltenden Betrag erfolgt durch den Regierungsrat. \*
 
-# 2. Natürliche und juristische Personen ohne steuerrechtlichen Wohnsitz oder Aufenthalt in der Schweiz (Art. 186–190 StG)
+# 2. Natürliche und juristische Personen ohne steuerrechtlichen Wohnsitz oder Aufenthalt in der Schweiz (Art. 93 ff. StG) \*
 
 ###### Art. 4 Künstler, Sportler und Referenten
 
-<sup>1</sup> Als Tageseinkünfte gelten die steuerbaren Einkünfte gemäss Artikel 187 Absatz 3 des Steuergesetzes, aufgeteilt auf die Auftritts- und Probetage.
+<sup>1</sup> Als Tageseinkünfte gelten die steuerbaren Einkünfte gemäss Artikel 94 Absatz 3 StG, aufgeteilt auf die Auftritts- und Probetage. \*
 
 <sup>2</sup> Ist bei Gruppen der Anteil des einzelnen Mitglieds nicht bekannt oder schwer zu ermitteln, wird für die Bestimmung des Steuersatzes das durchschnittliche Tageseinkommen pro Kopf berechnet.
 
 <sup>3</sup> Anstelle der tatsächlichen Gewinnungskosten kann ein Pauschalabzug von 20 Prozent der Bruttoeinkünfte geltend gemacht werden. Der Nachweis höherer Kosten bleibt vorbehalten.
 
-<sup>4</sup> Die Bewertung von Naturalleistungen erfolgt gemäss Artikel 183 Absatz 5 des Steuergesetzes.
+<sup>4</sup> Die Bewertung von Naturalleistungen erfolgt gemäss Artikel 87 Absatz 3 StG. \*
 
 # 3. Gemeinsame Bestimmungen
 
@@ -67,7 +67,7 @@ verordnet:
 <sup>2</sup> Für die übrigen Quellensteuerpflichtigen beträgt die Abrechnungsperiode
 
 - 1. sechs Kalendermonate für Hypothekarschuldner;
-- 2. ein Kalenderjahr für juristische Personen bezüglich der Leistungen, welche nach Artikel 188 des Steuergesetzes ausgerichtet werden.
+- 2. \* ein Kalenderjahr für juristische Personen bezüglich der Leistungen, welche nach Artikel 95 StG ausgerichtet werden.
 
 In den übrigen Fällen gilt der Kalendermonat als Abrechnungsperiode.
 
@@ -79,13 +79,11 @@ In den übrigen Fällen gilt der Kalendermonat als Abrechnungsperiode.
 
 ###### Art. 8 Steuersätze
 
-<sup>1</sup> Für die Berechnung der Gemeindesteuern wird auf die Ansätze der Gemeindesteuern des Vorjahres abgestellt (Art. 184 Abs. 5 StG).
+<sup>1</sup> Für die Berechnung der Gemeindesteuern wird auf die Ansätze der Gemeindesteuern des Vorjahres abgestellt (Art. 88 Abs. 3 StG). \*
 
 # 4. Vereinfachtes Abrechnungsverfahren \*
 
-###### Art. 8a \* Anwendbares Recht
-
-<sup>1</sup> Sofern sich aus den Artikeln 35a und 86 Absatz 1 StG nichts anderes ergibt, gelten die Bestimmungen des Steuergesetzes über die Quellensteuer.
+###### Art. 8a \* …
 
 ###### Art. 8b \* Besteuerungsgrundlage
 
@@ -109,17 +107,11 @@ In den übrigen Fällen gilt der Kalendermonat als Abrechnungsperiode.
 
 ###### Art. 8e \* Bezugsprovision der AHV-Ausgleichskassen
 
-<sup>1</sup> Das Recht auf eine Bezugsprovision nach Artikel 101 Absatz 4 StG wird auf die zuständige AHV-Ausgleichskasse übertragen.
+<sup>1</sup> Das Recht auf eine Bezugsprovision nach Artikel 91 Absatz 4 StG wird auf die zuständige AHV-Ausgleichskasse übertragen. \*
 
 # 5. Übergangs- und Schlussbestimmungen \*
 
-###### Art. 9 Einführung des Steuerabzuges
-
-<sup>1</sup> Der Besteuerung nach den Vorschriften dieser Verordnung unterliegen alle nach dem 31. Dezember 1994 ausgerichteten Leistungen.
-
-###### Art. 10 Ausserordentliche Einkünfte
-
-<sup>1</sup> Soweit der Steuerabzug an der Quelle die ordentliche Veranlagung ersetzt, unterliegen die vor dem 1. Januar 1995 zugeflossenen ausserordentlichen Einkünfte einer Jahressteuer gemäss Artikel 30 und 31 des Steuergesetzes.
+###### Art. 9–10 \* …
 
 ###### Art. 11 Aufhebung bisherigen Rechts
 
@@ -143,18 +135,44 @@ SBE V/8 460
 | 19.12.2007 | 01.01.2008 | Art. 8d | eingefügt | SBE X/6 433 |
 | 19.12.2007 | 01.01.2008 | Art. 8e | eingefügt | SBE X/6 433 |
 | 19.12.2007 | 01.01.2008 | Titel 5. | eingefügt | SBE X/6 433 |
+| 25.06.2014 | 01.01.2015 | Ingress | geändert | SBE 2014 48 |
+| 25.06.2014 | 01.01.2015 | Titel 1. | geändert | SBE 2014 48 |
+| 25.06.2014 | 01.01.2015 | Art. 2 Abs. 1 | geändert | SBE 2014 48 |
+| 25.06.2014 | 01.01.2015 | Art. 3 Abs. 1 | geändert | SBE 2014 48 |
+| 25.06.2014 | 01.01.2015 | Titel 2. | geändert | SBE 2014 48 |
+| 25.06.2014 | 01.01.2015 | Art. 4 Abs. 1 | geändert | SBE 2014 48 |
+| 25.06.2014 | 01.01.2015 | Art. 4 Abs. 4 | geändert | SBE 2014 48 |
+| 25.06.2014 | 01.01.2015 | Art. 6 Abs. 2, 2. | geändert | SBE 2014 48 |
+| 25.06.2014 | 01.01.2015 | Art. 8 Abs. 1 | geändert | SBE 2014 48 |
+| 25.06.2014 | 01.01.2015 | Art. 8a | aufgehoben | SBE 2014 48 |
+| 25.06.2014 | 01.01.2015 | Art. 8e Abs. 1 | geändert | SBE 2014 48 |
+| 25.06.2014 | 01.01.2015 | Art. 9 | aufgehoben | SBE 2014 48 |
+| 25.06.2014 | 01.01.2015 | Art. 10 | aufgehoben | SBE 2014 48 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 14.12.1994 | 01.01.1995 | Erstfassung | SBE V/8 460 |
+| Ingress | 25.06.2014 | 01.01.2015 | geändert | SBE 2014 48 |
+| Titel 1. | 25.06.2014 | 01.01.2015 | geändert | SBE 2014 48 |
+| Art. 2 Abs. 1 | 25.06.2014 | 01.01.2015 | geändert | SBE 2014 48 |
+| Art. 3 Abs. 1 | 25.06.2014 | 01.01.2015 | geändert | SBE 2014 48 |
+| Titel 2. | 25.06.2014 | 01.01.2015 | geändert | SBE 2014 48 |
+| Art. 4 Abs. 1 | 25.06.2014 | 01.01.2015 | geändert | SBE 2014 48 |
+| Art. 4 Abs. 4 | 25.06.2014 | 01.01.2015 | geändert | SBE 2014 48 |
+| Art. 6 Abs. 2, 2. | 25.06.2014 | 01.01.2015 | geändert | SBE 2014 48 |
+| Art. 8 Abs. 1 | 25.06.2014 | 01.01.2015 | geändert | SBE 2014 48 |
 | Titel 4. | 19.12.2007 | 01.01.2008 | geändert | SBE X/6 433 |
 | Art. 8a | 19.12.2007 | 01.01.2008 | eingefügt | SBE X/6 433 |
+| Art. 8a | 25.06.2014 | 01.01.2015 | aufgehoben | SBE 2014 48 |
 | Art. 8b | 19.12.2007 | 01.01.2008 | eingefügt | SBE X/6 433 |
 | Art. 8c | 19.12.2007 | 01.01.2008 | eingefügt | SBE X/6 433 |
 | Art. 8d | 19.12.2007 | 01.01.2008 | eingefügt | SBE X/6 433 |
 | Art. 8e | 19.12.2007 | 01.01.2008 | eingefügt | SBE X/6 433 |
+| Art. 8e Abs. 1 | 25.06.2014 | 01.01.2015 | geändert | SBE 2014 48 |
 | Titel 5. | 19.12.2007 | 01.01.2008 | eingefügt | SBE X/6 433 |
+| Art. 9 | 25.06.2014 | 01.01.2015 | aufgehoben | SBE 2014 48 |
+| Art. 10 | 25.06.2014 | 01.01.2015 | aufgehoben | SBE 2014 48 |
 
-[^1]: GS VI C/1/1
+[^1]: GS VI C/1/5
