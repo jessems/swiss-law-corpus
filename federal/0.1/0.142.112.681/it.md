@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/243"
 title: "Accordo del 21 giugno 1999 tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall'altra, sulla libera circolazione delle persone (con allegati, protocolli e atto finale)"
 short: "ALC"
 lang: "it"
-version: "2014-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/243/20140601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-243-20140601-it-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/243/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-243-20150101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Approvato dall’Assemblea federale l’8 ottobre 19991
 Ratificato con strumenti depositati il 16 ottobre 2000
 Entrato in vigore il 1° giugno 2002
 
-(Stato 1° giugno 2014)
+(Stato 1° gennaio 2015)
 
 La Confederazione svizzera
 da una parte,
@@ -442,33 +442,21 @@ quattro mesi e inferiore a un
 anno
 
 31 maggio 2005
-
-900
-
-9 000
-
 31 maggio 2006
-
-1300
-
-12 400
-
 31 maggio 2007
-
-1700
-
-15 800
-
 31 maggio 2008
-
-2200
-
-19 200
-
 31 maggio 2009
 
+900
+1300
+1700
+2200
 2600
 
+9 000
+12 400
+15 800
+19 200
 22 600
 
 (3b.)17 Dall’entrata in vigore del Protocollo al presente Accordo relativo alla partecipazione, in qualità di parti contraenti, della Repubblica di Bulgaria e della Romania e fino alla fine del periodo definito al paragrafo 1b, la Svizzera riserva su base
@@ -500,6 +488,7 @@ e in vigore dal 1° giu. 2009 (RU 2009 2421 2411, 2012 4479; FF 2008 1823).
 Questi permessi sono rilasciati in aggiunta rispetto ai contingenti di cui all’art. 10
 dell’accordo, riservati ai lavoratori dipendenti e autonomi che sono cittadini degli Stati
 membri al momento della firma dell’accordo (21 giu. 1999) o degli Stati membri che sono
+diventati parti contraenti del presente accordo in virtù del protocollo del 2004. Questi
 
 0.142.112.681
 
@@ -560,7 +549,6 @@ seguente:
 
 20
 
-diventati parti contraenti del presente accordo in virtù del protocollo del 2004. Questi
 permessi sono anche in aggiunta rispetto a quelli concessi in base ad accordi bilaterali
 esistenti di scambi di tirocinanti, conclusi tra la Svizzera e i nuovi Stati membri.
 Introdotto dall’art. 2 lett. b del Prot. del 26 ott. 2004 relativo all’estensione dell’Acc. sulla
@@ -586,15 +574,12 @@ quattro mesi e inferiore a un
 anno
 
 31 maggio 2010
-
-2800
-
-26 000
-
 30 aprile 2011
 
+2800
 3000
 
+26 000
 29 000
 
 (4b)21 Qualora Malta subisca o preveda perturbazioni del suo mercato del lavoro che
@@ -629,21 +614,18 @@ un periodo superiore a quattro mesi e
 inferiore a un anno
 
 sesto anno
-
-1126
-
-10 457
-
 settimo anno
 
+1126
 1207
 
+10 457
 11 664
 
 (5) Le disposizioni transitorie dei paragrafi da 1 a 4, segnatamente quelle del paragrafo 2 relative alla priorità concessa al lavoratore integrato nel mercato regolare del
 lavoro e al controllo delle condizioni di retribuzione e di lavoro, non si applicano ai
 lavoratori dipendenti e autonomi che, all’entrata in vigore del presente Accordo,
-21
+sono autorizzati ad esercitare un’attività economica sul territorio delle parti con21
 
 22
 
@@ -660,7 +642,7 @@ Libera circolazione delle persone. Acc. con la CE
 
 0.142.112.681
 
-sono autorizzati ad esercitare un’attività economica sul territorio delle parti contraenti. Questi ultimi godono, in particolare, di una mobilità geografica e professionale. I titolari di una carta di soggiorno di durata inferiore a un anno hanno diritto al
+traenti. Questi ultimi godono, in particolare, di una mobilità geografica e professionale. I titolari di una carta di soggiorno di durata inferiore a un anno hanno diritto al
 rinnovo del proprio permesso di soggiorno senza che possa essere contestato loro
 l’esaurimento dei contingenti. I titolari di una carta di soggiorno di durata uguale o
 superiore a un anno hanno automaticamente diritto alla proroga della propria carta di
@@ -670,8 +652,7 @@ particolare all’articolo 7.
 (5a)23 Le disposizioni transitorie dei paragrafi 1a, 2a, 3a, 4a e 4b, segnatamente
 quelle del paragrafo 2a relative alla priorità concessa al lavoratore integrato nel
 mercato regolare del lavoro e al controllo delle condizioni di retribuzione e di lavoro, non si applicano ai lavoratori dipendenti e autonomi che, all’entrata in vigore del
-protocollo al presente accordo relativo alla partecipazione, in qualità di parti contraenti, dei nuovi Stati membri di cui ai precitati paragrafi, sono autorizzati ad esercitare un’attività economica sul territorio delle parti contraenti. Questi ultimi godono, in
-particolare, di una mobilità geografica e professionale.
+protocollo al presente accordo relativo alla partecipazione, in qualità di parti contraenti, dei nuovi Stati membri di cui ai precitati paragrafi, sono autorizzati ad esercitare un’attività economica sul territorio delle parti contraenti. Questi ultimi godono, in particolare, di una mobilità geografica e professionale.
 I titolari di una carta di soggiorno di durata inferiore a un anno hanno diritto al
 rinnovo del proprio permesso di soggiorno senza che possa essere contestato loro
 l’esaurimento dei contingenti. I titolari di una carta di soggiorno di durata uguale o
@@ -690,7 +671,9 @@ I titolari di un permesso di soggiorno di durata inferiore a un anno hanno dirit
 rinnovo del proprio permesso di soggiorno senza che possa essere contestato loro
 l’esaurimento dei limiti quantitativi. I titolari di un permesso di soggiorno di durata
 uguale o superiore a un anno hanno automaticamente diritto alla proroga del proprio
-permesso di soggiorno. Di conseguenza, a decorrere dall’entrata in vigore del suddetto Protocollo, questi lavoratori, dipendenti e autonomi, godranno dei diritti con23
+permesso di soggiorno. Di conseguenza, a decorrere dall’entrata in vigore del suddetto Protocollo, questi lavoratori, dipendenti e autonomi, godranno dei diritti con-
+
+23
 
 24
 
@@ -987,7 +970,8 @@ hanno diritto di soggiornare e di esercitare un’attività economica nel territ
 dell’altra parte contraente conformemente alle disposizioni previste nei capi da II a
 IV. Tale diritto è comprovato dal rilascio di una carta di soggiorno o di una carta
 speciale per i frontalieri.
-
+I cittadini delle parti contraenti hanno altresì il diritto di recarsi in un’altra parte
+contraente o di rimanervi al termine di un impiego di durata inferiore a un anno, per
 32
 
 Aggiornato dagli art. 2 lett. c e 5 del Prot. del 26 ott. 2004 relativo all’estensione
@@ -1001,8 +985,6 @@ giu. 2008 e in vigore dal 1° giu. 2009 (RU 2009 2421 2411, 2012 4479; FF 2008 1
 
 Migrazione
 
-I cittadini delle parti contraenti hanno altresì il diritto di recarsi in un’altra parte
-contraente o di rimanervi al termine di un impiego di durata inferiore a un anno, per
 cercare un impiego e soggiornarvi per un periodo ragionevole, che può essere di sei
 mesi, che consenta loro di informarsi in merito alle offerte di lavoro corrispondenti
 alle loro qualifiche professionali e di prendere, all’occorrenza, le misure necessarie
@@ -1060,15 +1042,15 @@ b)
 un documento rilasciato dall’autorità competente dello Stato di origine o di
 provenienza attestante l’esistenza del vincolo di parentela;
 
-Libera circolazione delle persone. Acc. con la CE
-
 c)
-
-0.142.112.681
 
 per le persone a carico, un documento rilasciato dall’autorità competente
 dello Stato d’origine o di provenienza, da cui risulti che sono a carico della
 persona di cui al paragrafo 1 o che convivono con essa in detto Stato.
+
+Libera circolazione delle persone. Acc. con la CE
+
+0.142.112.681
 
 (4) La carta di soggiorno rilasciata a un membro della famiglia ha la medesima validità di quella rilasciata alla persona da cui dipende.
 (5) Il coniuge e i figli minori di 21 anni o a carico di una persona avente il diritto di
@@ -1101,6 +1083,13 @@ pubblica sanità.
 64/221/CEE (GU L 56 del 1964, pag. 850)35, 72/94/CEE (GU L 121 del 1972,
 pag. 32)36 e 75/35/CEE (GU L 14 del 1975, pag. 10)37.
 
+II. Lavoratori dipendenti
+Art. 6
+
+Disciplina del soggiorno
+
+(1) Il lavoratore dipendente cittadino di una parte contraente (in appresso denominato lavoratore dipendente) che occupa un impiego di durata uguale o superiore a un
+anno al servizio di un datore di lavoro dello Stato ospitante riceve una carta di soggiorno della durata di almeno 5 anni a decorrere dalla data del rilascio, automaticamente rinnovabile per almeno 5 anni. In occasione del primo rinnovo, la validità
 33
 34
 35
@@ -1119,13 +1108,6 @@ Secondo il testo in vigore al momento della firma dell’Acc.
 
 Migrazione
 
-II. Lavoratori dipendenti
-Art. 6
-
-Disciplina del soggiorno
-
-(1) Il lavoratore dipendente cittadino di una parte contraente (in appresso denominato lavoratore dipendente) che occupa un impiego di durata uguale o superiore a un
-anno al servizio di un datore di lavoro dello Stato ospitante riceve una carta di soggiorno della durata di almeno 5 anni a decorrere dalla data del rilascio, automaticamente rinnovabile per almeno 5 anni. In occasione del primo rinnovo, la validità
 della carta di soggiorno può essere limitata, per un periodo non inferiore ad un anno,
 qualora il possessore si trovi in una situazione di disoccupazione involontaria da
 oltre 12 mesi consecutivi.
@@ -1162,13 +1144,6 @@ Lavoratori dipendenti frontalieri
 (1) Il lavoratore dipendente frontaliero è un cittadino di una parte contraente che ha
 la sua residenza sul territorio di una parte contraente e che esercita un’attività retribuita sul territorio dell’altra parte contraente e ritorna al luogo del proprio domicilio
 di norma ogni giorno, o almeno una volta alla settimana.
-
-20
-
-Libera circolazione delle persone. Acc. con la CE
-
-0.142.112.681
-
 (2) I lavoratori frontalieri non hanno bisogno del rilascio di una carta di soggiorno.
 Tuttavia, l’autorità competente dello Stato d’impiego può rilasciare al lavoratore
 frontaliero dipendente una carta speciale valida per almeno cinque anni o per la
@@ -1182,6 +1157,12 @@ Mobilità professionale e geografica
 
 (1) I lavoratori dipendenti hanno diritto alla mobilità professionale e geografica su
 tutto il territorio dello Stato ospitante.
+20
+
+Libera circolazione delle persone. Acc. con la CE
+
+0.142.112.681
+
 (2) La mobilità professionale comprende il cambiamento di datore di lavoro, di
 impiego, di professione e il passaggio da un’attività dipendente a un’attività autonoma. La mobilità geografica comprende il cambiamento di luogo di lavoro e di
 soggiorno.
@@ -1202,13 +1183,6 @@ non nazionali cittadini delle parti contraenti.
 dell’altra parte contraente, beneficia della parità di trattamento per quanto riguarda
 l’iscrizione alle organizzazioni sindacali e l’esercizio dei diritti sindacali, ivi compreso il diritto di voto e l’accesso ai posti amministrativi o direttivi di un’organizzazione sindacale. Egli può essere escluso dalla partecipazione alla gestione di organismi di diritto pubblico e dall’esercizio di una funzione di diritto pubblico. Gode
 inoltre del diritto di eleggibilità negli organi di rappresentanza dei lavoratori dipendenti dell’impresa.
-
-21
-
-0.142.112.681
-
-Migrazione
-
 Queste disposizioni non infirmano le norme legislative o regolamentari che, nello
 Stato ospitante, accordano diritti più ampi ai lavoratori dipendenti provenienti
 dall’altra parte contraente.
@@ -1219,6 +1193,13 @@ per quanto riguarda l’alloggio, ivi compreso l’accesso alla proprietà dell�
 cui necessita.
 Detto lavoratore può iscriversi, nella regione in cui è occupato, allo stesso titolo dei
 cittadini nazionali, negli elenchi dei richiedenti alloggio nelle località ove tali elenchi esistono, e gode dei vantaggi e precedenze che ne derivano.
+
+21
+
+0.142.112.681
+
+Migrazione
+
 La sua famiglia, rimasta nello Stato di provenienza, è considerata a tal fine come se
 fosse residente nella predetta regione, nei limiti in cui un’analoga presunzione valga
 per i lavoratori nazionali.
@@ -1249,15 +1230,8 @@ autonomo) riceve una carta di soggiorno della durata di almeno cinque anni a dec
 essersi stabilito o di volersi stabilire a tal fine.
 (2) La carta di soggiorno è automaticamente rinnovabile per almeno cinque anni
 purché il lavoratore autonomo dimostri alle autorità nazionali competenti di esercitare un’attività economica indipendente.
-
-22
-
-Libera circolazione delle persone. Acc. con la CE
-
-0.142.112.681
-
-(3) Per il rilascio dei documenti di soggiorno, le parti contraenti possono esigere dal
-lavoratore autonomo soltanto la presentazione:
+(3) Per il rilascio dei documenti di soggiorno, le parti contraenti possono esigere
+dal lavoratore autonomo soltanto la presentazione:
 a)
 
 del documento in forza del quale è entrato nel territorio;
@@ -1273,7 +1247,14 @@ di soggiorno.
 (6) La carta di soggiorno in corso di validità non può essere ritirata alle persone di
 cui al paragrafo 1 per il solo fatto di non esercitare più un’attività a causa di una
 incapacità temporanea di lavoro dovuta a malattia o a infortunio.
+
+22
+
+Libera circolazione delle persone. Acc. con la CE
+
 Art. 13
+
+0.142.112.681
 
 Lavoratori autonomi frontalieri
 
@@ -1301,13 +1282,7 @@ Parità di trattamento
 (1) Il lavoratore autonomo riceve nel paese ospitante, per quanto riguarda l’accesso
 a un’attività indipendente e al suo esercizio, lo stesso trattamento riservato ai cittadini nazionali.
 (2) Le disposizioni dell’articolo 9 del presente Allegato si applicano, mutatis mutandis, ai lavoratori autonomi di cui al presente capo.
-
-23
-
-0.142.112.681
 Art. 16
-
-Migrazione
 
 Esercizio della pubblica potestà
 
@@ -1325,7 +1300,12 @@ a)
 qualsiasi limitazione a una prestazione di servizi transfrontaliera sul territorio di una parte contraente, che non superi 90 giorni di lavoro effettivo per
 anno civile;
 
+23
+
+0.142.112.681
 b)
+
+Migrazione
 
 qualsiasi limitazione relativa all’ingresso e al soggiorno nei casi di cui all’articolo 5, paragrafo 2 del presente Accordo per quanto riguarda:
 i) i cittadini degli Stati membri della Comunità europea o della Svizzera
@@ -1349,12 +1329,6 @@ Art. 20
 diritto di prestare un servizio, non occorre un documento di soggiorno per soggiorni
 di durata inferiore o uguale a 90 giorni. Il soggiorno è coperto dai documenti di cui
 all’articolo 1, in forza dei quali dette persone sono entrate nel territorio.
-24
-
-Libera circolazione delle persone. Acc. con la CE
-
-0.142.112.681
-
 (2) Le persone di cui all’articolo 17, lettera b), del presente Allegato che hanno il
 diritto di prestare un servizio di durata superiore a 90 giorni, o che siano state autorizzate a prestare un servizio, ricevono, per comprovare tale diritto, un documento di
 soggiorno della stessa durata della prestazione.
@@ -1362,6 +1336,9 @@ soggiorno della stessa durata della prestazione.
 membro della Comunità europea interessato.
 (4) Per il rilascio dei documenti di soggiorno, le parti contraenti possono richiedere
 alle persone di cui all’articolo 17, lettera b), del presente Allegato soltanto:
+
+24
+
 a)
 
 il documento in forza del quale sono entrate nel loro territorio;
@@ -1369,6 +1346,10 @@ il documento in forza del quale sono entrate nel loro territorio;
 b)
 
 la prova che esse effettuano o desiderano effettuare una prestazione di servizi.
+
+Libera circolazione delle persone. Acc. con la CE
+
+0.142.112.681
 
 Art. 21
 (1) La durata complessiva di una prestazione di servizi di cui all’articolo 17, lettera a) del presente Allegato – che si tratti di una prestazione ininterrotta o di prestazioni successive –, non può superare 90 giorni di lavoro effettivo per anno civile.
@@ -1386,9 +1367,6 @@ pag. 1)38 relativa al distacco dei lavoratori nell’ambito di una prestazione d
 (3) Le disposizioni dell’articolo 17, lettera a), e dell’articolo 19 del presente Allegato non pregiudicano l’applicabilità delle disposizioni legislative, regolamentari e
 amministrative vigenti in ciascuna parte contraente all’entrata in vigore del presente
 Accordo per quanto riguarda:
-
-38
-
 i)
 
 l’attività delle agenzie di collocamento per impieghi temporanei e interinali;
@@ -1398,14 +1376,6 @@ ii)
 i servizi finanziari la cui prestazione esige un’autorizzazione preliminare sul
 territorio di una parte contraente e il cui prestatore è soggetto a vigilanza
 prudenziale da parte delle autorità pubbliche di detta parte contraente.
-
-Secondo il testo in vigore al momento della firma dell’Acc.
-
-25
-
-0.142.112.681
-
-Migrazione
 
 (4) Le disposizioni dell’articolo 17, lettera a) e dell’articolo 19 del presente Allegato non pregiudicano l’applicabilità delle disposizioni legislative, regolamentari e
 amministrative di ciascuna parte contraente per quanto riguarda le prestazioni di
@@ -1420,6 +1390,15 @@ non occorre una carta di soggiorno qualora la durata del soggiorno sia inferiore
 uguale a tre mesi. Per soggiorni di durata superiore a tre mesi, il destinatario di servizi riceve una carta di soggiorno della stessa durata della prestazione. Egli può
 essere escluso dall’assistenza sociale durante il soggiorno.
 (2) La carta di soggiorno è valida in tutto il territorio dello Stato che l’ha rilasciata.
+38
+
+Secondo il testo in vigore al momento della firma dell’Acc.
+
+25
+
+0.142.112.681
+
+Migrazione
 
 V. Persone che non esercitano un’attività economica
 Art. 24
@@ -1453,17 +1432,6 @@ di una parte contraente possono soggiornarvi purché soddisfino le condizioni st
 diritto conformemente alle disposizioni della legislazione nazionale, integrata se del
 caso dalle disposizioni dell’allegato II, vanno considerati mezzi finanziari ai sensi
 del paragrafo 1, lettera a) e del paragrafo 2 del presente articolo.
-39
-
-26
-
-In Svizzera, la copertura dell’assicurazione malattia per le persone che non hanno il
-domicilio nel paese deve comprendere anche prestazioni in caso d’infortunio e maternità.
-
-Libera circolazione delle persone. Acc. con la CE
-
-0.142.112.681
-
 (4) Una carta di soggiorno la cui validità è limitata alla durata della formazione
 oppure a un anno se la durata della formazione è superiore ad un anno, è rilasciato
 allo studente che non gode di un diritto di soggiorno sul territorio dell’altra parte
@@ -1476,6 +1444,18 @@ disciplina né l’accesso alla formazione professionale, né l’aiuto concesso
 mantenimento agli studenti di cui al presente articolo.
 (5) La carta di soggiorno viene rinnovata automaticamente per almeno cinque anni,
 purché siano soddisfatte le condizioni d’ammissione. Per lo studente, la carta di
+
+39
+
+26
+
+In Svizzera, la copertura dell’assicurazione malattia per le persone che non hanno il
+domicilio nel paese deve comprendere anche prestazioni in caso d’infortunio e maternità.
+
+Libera circolazione delle persone. Acc. con la CE
+
+0.142.112.681
+
 soggiorno è rinnovata di anno in anno per una durata corrispondente alla durata
 residua della formazione.
 (6) Le interruzioni del soggiorno che non superino sei mesi consecutivi e le assenze
@@ -1498,6 +1478,12 @@ svolgimento di un’attività economica; tali diritti non implicano alcun obblig
 alienazione quando egli lasci lo Stato ospitante. Egli può essere altresì autorizzato ad
 acquistare una seconda casa o un’abitazione per le vacanze. Per questa categoria di
 cittadini, il presente Accordo non incide sulle norme vigenti in materia di investimento di capitali e il commercio di terreni non edificati e di abitazioni.
+(3) Un frontaliero gode dei medesimi diritti conferiti a un cittadino nazionale per
+quanto riguarda l’acquisto degli immobili necessari allo svolgimento di un’attività
+economica e di una seconda casa; tali diritti non implicano alcun obbligo di alienazione quando egli lasci lo Stato ospitante. Egli può essere altresì autorizzato ad
+acquistare un’abitazione per le vacanze. Per questa categoria di cittadini, il presente
+Accordo non incide sulle norme vigenti nello Stato ospitante in materia di investimento di capitali e il commercio di terreni non edificati e di abitazioni.
+
 40
 
 Vedi tuttavia le misure transitorie per l’acquisto di terreni e di residenze secondarie
@@ -1509,12 +1495,6 @@ alla fine del presente allegato e quelle dell’allegato 1 del prot. del 27 mag.
 0.142.112.681
 
 Migrazione
-
-(3) Un frontaliero gode dei medesimi diritti conferiti a un cittadino nazionale per
-quanto riguarda l’acquisto degli immobili necessari allo svolgimento di un’attività
-economica e di una seconda casa; tali diritti non implicano alcun obbligo di alienazione quando egli lasci lo Stato ospitante. Egli può essere altresì autorizzato ad
-acquistare un’abitazione per le vacanze. Per questa categoria di cittadini, il presente
-Accordo non incide sulle norme vigenti nello Stato ospitante in materia di investimento di capitali e il commercio di terreni non edificati e di abitazioni.
 
 VII. Disposizioni transitorie ed evoluzione dell’Accordo
 Art. 26
@@ -1542,14 +1522,22 @@ possa essere contestato loro l’eventuale esaurimento del numero garantito
 delle carte di soggiorno.
 b)
 
-41
-
-28
+Art. 28
 
 Coloro che abbiano occupato precedentemente un posto di lavoro stagionale
 sul territorio dello Stato ospitante della durata complessiva di almeno
 50 mesi negli ultimi 15 anni, e che non soddisfino le condizioni necessarie
-per avere diritto a una carta di soggiorno in base alle disposizioni della let-
+per avere diritto a una carta di soggiorno in base alle disposizioni della lettera a) del presente paragrafo, hanno automaticamente il diritto di accettare
+un posto di lavoro di durata illimitata.
+Lavoratori dipendenti frontalieri
+
+(1) Il lavoratore frontaliero dipendente è un cittadino di una parte contraente che ha
+il suo domicilio regolare principale nelle zone frontaliere della Svizzera o degli Stati
+limitrofi, esercita un’attività retribuita nelle zone frontaliere dell’altra parte contraente e ritorna alla propria residenza principale di norma ogni giorno o almeno una
+volta alla settimana. Sono considerate zone frontaliere ai sensi del presente Accordo
+41
+
+28
 
 Essi non sono soggetti né alla precedenza data ai lavoratori cittadini nazionali, né al
 controllo del rispetto delle condizioni di lavoro e di retribuzione nel settore e nel posto.
@@ -1558,16 +1546,6 @@ Libera circolazione delle persone. Acc. con la CE
 
 0.142.112.681
 
-tera a) del presente paragrafo, hanno automaticamente il diritto di accettare
-un posto di lavoro di durata illimitata.
-Art. 28
-
-Lavoratori dipendenti frontalieri
-
-(1) Il lavoratore frontaliero dipendente è un cittadino di una parte contraente che ha
-il suo domicilio regolare principale nelle zone frontaliere della Svizzera o degli Stati
-limitrofi, esercita un’attività retribuita nelle zone frontaliere dell’altra parte contraente e ritorna alla propria residenza principale di norma ogni giorno o almeno una
-volta alla settimana. Sono considerate zone frontaliere ai sensi del presente Accordo
 le zone definite dagli accordi conclusi tra la Svizzera e i suoi Stati limitrofi in materia di circolazione frontaliera.
 (2) La carta speciale è valida per tutta la zona frontaliera dello Stato che l’ha rilasciata.
 Art. 29
@@ -1604,12 +1582,6 @@ Disciplina del soggiorno dei lavoratori autonomi
 Il cittadino di una parte contraente che desideri stabilirsi sul territorio di un’altra
 parte contraente per esercitare un’attività indipendente (in appresso denominato
 lavoratore autonomo) riceve una carta di soggiorno della durata di sei mesi. Egli
-29
-
-0.142.112.681
-
-Migrazione
-
 riceve una carta di soggiorno della durata di almeno cinque anni purché dimostri alle
 autorità nazionali competenti, prima del termine del periodo di sei mesi, di esercitare
 un’attività indipendente. Tale periodo di sei mesi può, all’occorrenza, essere prorogato di due mesi al massimo qualora il lavoratore possa effettivamente presentare la
@@ -1620,6 +1592,12 @@ Lavoratori autonomi frontalieri
 
 (1) Il lavoratore frontaliero autonomo è un cittadino di una parte contraente che ha il
 suo domicilio regolare principale nelle zone frontaliere della Svizzera o degli Stati
+29
+
+0.142.112.681
+
+Migrazione
+
 limitrofi, esercita un’attività autonoma nelle zone frontaliere dell’altra parte contraente e ritorna alla propria residenza principale di norma ogni giorno o almeno una
 volta alla settimana. Sono considerate zone frontaliere ai sensi del presente Accordo
 le zone definite dagli accordi conclusi tra la Svizzera e gli Stati limitrofi in materia
@@ -1645,14 +1623,7 @@ quattro anni e purché dimostri alle autorità nazionali competenti di poter ese
 un’attività economica.
 (3) I giovani che hanno lasciato il territorio di una parte contraente dopo avervi soggiornato per almeno cinque anni prima di compiere 21 anni potranno ritornarvi entro
 quattro anni ed esercitare un’attività economica.
-
-30
-
-Libera circolazione delle persone. Acc. con la CE
-
 Art. 34
-
-0.142.112.681
 
 Mobilità geografica e professionale dei lavoratori autonomi
 
@@ -1665,6 +1636,12 @@ realative all’acquisto di terreni e di residenze secondarie
 a. La Repubblica Ceca può mantenere in vigore, per cinque anni a decorrere dalla
 data della sua adesione all’UE, le norme stabilite nella legge n. 219/1995 Sb. sulla
 valuta estera modificata, per quanto riguarda l’acquisto di residenze secondarie da
+30
+
+Libera circolazione delle persone. Acc. con la CE
+
+0.142.112.681
+
 parte di cittadini svizzeri non residenti nella Repubblica Ceca e di società costituite
 secondo le leggi svizzere e che non sono stabilite nel territorio della Repubblica
 Ceca né vi hanno succursali o agenzie di rappresentanza.
@@ -1693,11 +1670,6 @@ f. Se vi sono prove sufficienti che, alla scadenza del periodo transitorio, vi s
 gravi perturbazioni o il rischio di gravi perturbazioni sul mercato dei terreni agricoli
 della Repubblica Ceca, il Comitato misto, su richiesta della Repubblica Ceca, decide
 in merito alla proroga, per un massimo di tre anni, del periodo transitorio.
-31
-
-0.142.112.681
-
-Migrazione
 
 2. Estonia
 a. L’Estonia può mantenere in vigore, per sette anni a decorrere dalla data della sua
@@ -1710,6 +1682,12 @@ presente protocollo, o essere trattato in modo più restrittivo rispetto a un ci
 un paese terzo. Conformemente a questa legislazione, l’Estonia ha adottato la legge
 sulle restrizioni all’acquisto di beni immobili e le modifiche alla legge sulla riforma
 agraria, entrambe in vigore dal 12 febbraio 2003.
+31
+
+0.142.112.681
+
+Migrazione
+
 b. I cittadini svizzeri che desiderano stabilirsi come agricoltori autonomi e risiedere
 in Estonia, e che vi hanno risieduto legalmente ed esercitato un’attività agricola per
 almeno tre anni in modo continuativo, non sono soggetti alle disposizioni di cui alla
@@ -1744,12 +1722,6 @@ imprese in settori considerati vantaggiosi per l’economia cipriota.
 
 La legge sopramenzionata è stata modificata dalla legge n. 54(I)/2003 del 2003
 sull’acquisto di beni immobili (da parte di stranieri) (modifica). La nuova legge non
-32
-
-Libera circolazione delle persone. Acc. con la CE
-
-0.142.112.681
-
 impone alcuna restrizione ai cittadini dell’UE e alle società registrate nell’UE per
 quanto riguarda l’acquisto di beni immobili legati a una residenza primaria e a
 investimenti esteri diretti, né per quanto riguarda l’acquisto di beni immobili da
@@ -1758,6 +1730,12 @@ residenze secondarie, la legge stabilisce che, per un periodo di cinque anni a d
 l’amministrazione centrale o la sede principale a Cipro, non possono acquistare beni
 immobili per usarli come residenza secondaria senza previa autorizzazione del
 Consiglio dei Ministri, che ha delegato la sua autorità, come sopra indicato, ai funzionari distrettuali.
+
+32
+
+Libera circolazione delle persone. Acc. con la CE
+
+0.142.112.681
 
 4. Lettonia
 a. La Lettonia può mantenere in vigore, per sette anni a decorrere dalla data della
@@ -1787,12 +1765,6 @@ cittadino svizzero può, per quanto riguarda l’acquisto di terreni agricoli e 
 essere trattato meno favorevolmente di quanto previsto alla data della firma del
 presente protocollo, o essere trattato in modo più restrittivo rispetto a un cittadino di
 un paese terzo. Conformemente a questa legislazione, i cittadini e le persone giuridiche svizzeri, così come le organizzazioni costituite in Svizzera senza lo status di
-33
-
-0.142.112.681
-
-Migrazione
-
 persone giuridiche, ma dotate della capacità civile prevista dalla legislazione svizzera, non possono acquistare terreni agricoli e foreste prima della fine del periodo
 transitorio di sette anni definito nel trattato di adesione della Repubblica di Lituania
 all’Unione europea.
@@ -1804,6 +1776,12 @@ Lituania.
 c. Un riesame generale di queste misure transitorie è svolto nel terzo anno successivo alla data di adesione della Lituania all’UE. A tal fine la Commissione presenta
 una relazione al Comitato misto. Il Comitato misto può decidere di abbreviare o di
 porre fine al periodo transitorio indicato alla lettera a.
+33
+
+0.142.112.681
+
+Migrazione
+
 d. Se vi sono prove sufficienti che, alla scadenza del periodo transitorio, vi saranno
 gravi perturbazioni o il rischio di gravi perturbazioni sul mercato dei terreni agricoli
 della Lituania il Comitato misto, su richiesta della Lituania, decide in merito alla
@@ -1833,12 +1811,6 @@ dell’Ungheria.
 e. Un riesame generale di queste misure transitorie è svolto nel terzo anno successivo alla data di adesione dell’Ungheria all’UE. A tal fine la Commissione presenta
 una relazione al Comitato misto. Il Comitato misto può decidere di abbreviare o di
 porre fine al periodo transitorio indicato alla lettera c.
-34
-
-Libera circolazione delle persone. Acc. con la CE
-
-0.142.112.681
-
 f. Nel caso in cui l’Ungheria applichi procedure di autorizzazione per l’acquisto di
 terreni agricoli durante il periodo transitorio, tali procedure devono essere basate su
 criteri oggettivi, stabili, trasparenti e pubblici. Tali criteri sono applicati in modo non
@@ -1847,6 +1819,12 @@ g. Se vi sono prove sufficienti che, alla scadenza del periodo transitorio, vi s
 gravi perturbazioni o il rischio di gravi perturbazioni sul mercato dei terreni agricoli
 dell’Ungheria il Comitato misto, su richiesta dell’Ungheria, decide in merito alla
 proroga, per un massimo di tre anni, del periodo transitorio.
+
+34
+
+Libera circolazione delle persone. Acc. con la CE
+
+0.142.112.681
 
 7. Malta
 L’acquisto di beni immobili nelle isole maltesi è disciplinato dalla legge sulla proprietà immobiliare (acquisto da parte di non residenti) (Cap. 246 della legislazione di
@@ -1889,12 +1867,6 @@ b. I cittadini svizzeri che hanno risieduto legalmente in Polonia per quattro an
 modo continuativo non sono soggetti, per quanto riguarda l’acquisto di residenze
 secondarie, alle disposizioni di cui alla lettera a o a qualsiasi procedura diversa da
 quelle cui sono soggetti i cittadini della Polonia.
-35
-
-0.142.112.681
-
-Migrazione
-
 c. La Polonia può mantenere in vigore, per dodici anni a decorrere dalla data della
 sua adesione all’UE, la sua legislazione relativa all’acquisto di terreni agricoli e
 foreste. In nessun caso i cittadini svizzeri o le persone giuridiche costituite secondo
@@ -1904,6 +1876,13 @@ del presente protocollo. Conformemente a tale legislazione, un cittadino svizzer
 deve soddisfare le condizioni stabilite nella legge del 24 marzo 1920 sull’acquisto di
 beni immobili da parte di stranieri modificata (Dz.U. 1996, Nr. 54, poz. 245 con
 emendamenti).
+
+35
+
+0.142.112.681
+
+Migrazione
+
 d. I cittadini svizzeri che desiderano stabilirsi come agricoltori autonomi e che
 hanno risieduto legalmente ed hanno affittato terreni in Polonia come persone fisiche
 o giuridiche per almeno tre anni in modo continuativo, non sono soggetti alle disposizioni di cui alla lettera c o a qualsiasi procedura diversa da quelle cui sono soggetti
@@ -1936,12 +1915,6 @@ a. Se, fino alla fine di un periodo di al massimo sette anni a decorrere dall’
 della Slovenia all’UE, sorgono difficoltà che sono gravi e possono persistere sul
 mercato dei beni immobili, o che potrebbero comportare un serio deterioramento del
 mercato dei beni immobili in una data area, la Slovenia può chiedere l’autorizzazione ad adottare misure di protezione per risollevare la situazione di tale mercato.
-36
-
-Libera circolazione delle persone. Acc. con la CE
-
-0.142.112.681
-
 b. Su richiesta della Slovenia il Comitato misto determina, con procedura
 d’urgenza, le misure di protezione che ritiene necessarie, specificando le condizioni
 e le modalità della loro attuazione.
@@ -1950,6 +1923,12 @@ Slovenia, il Comitato misto delibera entro cinque giorni lavorativi dal ricevime
 della richiesta accompagnata dalle informazioni necessarie. Le misure così decise
 sono applicabili immediatamente e tengono conto degli interessi di tutte le parti
 interessate.
+36
+
+Libera circolazione delle persone. Acc. con la CE
+
+0.142.112.681
+
 d. Le misure autorizzate in virtù della lettera b possono comportare deroghe alle
 disposizioni del presente accordo in una misura e per i periodi strettamente necessari
 per raggiungere gli obiettivi di cui alla lettera a.
@@ -2012,30 +1991,59 @@ figurano nel protocollo annesso al presente allegato.
 
 Sezione A
 Atti giuridici cui si fa riferimento
-1.
+1. Regolamento (CE) n. 883/2004 del Parlamento europeo e del Consiglio, del 29
+aprile 200443, relativo al coordinamento dei sistemi di sicurezza sociale,
+modificato da:
 
 42
+
 43
-44
 
 38
 
-Regolamento (CE) n. 883/2004 del Parlamento europeo e del Consiglio, del
-29 aprile 200443, relativo al coordinamento dei sistemi di sicurezza sociale,
-modificato dal regolamento (CE) n. 988/2009 del Parlamento europeo e
-del Consiglio, del 16 settembre 200944, che modifica il regolamento (CE)
-
-Nuovo testo giusta l’art. 1 della Dec. n. 1/2012 del Comitato misto, del 31 mar. 2012, in
-vigore dal 1° apr. 2012 (RU 2012 2345).
+Nuovo testo giusta l’art. 1 della Dec. n. 1/2012 del Comitato misto del 31 mar. 2012 (RU
+2012 2345). Aggiornato dall’art. 1 della Dec. n. 1/2014 del Comitato misto del 28 nov.
+2014, in vigore per la Svizzera dal 1° gen. 2015 (RU 2015 333).
 GU L 166 del 30.4.2004, pag. 1; RS 0.831.109.268.1
-GU L 284 del 30.10.2009, pag. 43.
 
 Libera circolazione delle persone. Acc. con la CE
 
 0.142.112.681
 
-n. 883/2004 relativo al coordinamento dei sistemi di sicurezza sociale e determina il contenuto dei relativi allegati.
+–
+
+regolamento (CE) n. 988/2009 del Parlamento europeo e del Consiglio, del
+16 settembre 2009, che modifica il regolamento (CE) n. 883/2004 relativo al
+coordinamento dei sistemi di sicurezza sociale e determina il contenuto dei
+relativi allegati44;
+
+–
+
+regolamento (UE) n. 1244/2010 della Commissione, del 9 dicembre 2010,
+recante modifica del regolamento (CE) n. 883/2004 del Parlamento europeo
+e del Consiglio relativo al coordinamento dei sistemi di sicurezza sociale e
+del regolamento (CE) n. 987/2009 del Parlamento europeo e del Consiglio
+che stabilisce le modalità di applicazione del regolamento (CE)
+n. 883/200445;
+
+–
+
+regolamento (UE) n. 465/2012 del Parlamento europeo e del Consiglio, del
+22 maggio 2012, che modifica il regolamento (CE) n. 883/2004 relativo al
+coordinamento dei sistemi di sicurezza sociale e il regolamento (CE)
+n. 987/2009 che stabilisce le modalità di applicazione del regolamento (CE)
+n. 883/200446;
+
+–
+
+regolamento (UE) n. 1224/2012 della Commissione, del 18 dicembre 2012,
+recante modifica del regolamento (CE) n. 883/2004 del Parlamento europeo
+e del Consiglio relativo al coordinamento dei sistemi di sicurezza sociale e
+del regolamento (CE) n. 987/2009 del Parlamento europeo e del Consiglio
+che stabilisce le modalità di applicazione del regolamento (CE)
+n. 883/200447.
 Ai fini del presente accordo, il regolamento (CE) n. 883/2004 è così modificato:
+
 a) all’allegato I, sezione I, è aggiunto il testo seguente:
 «Svizzera
 Legislazione cantonale riguardante gli anticipi sugli assegni alimentari basata
@@ -2046,20 +2054,30 @@ b) all’allegato I, sezione II, è aggiunto il testo seguente:
 Gli assegni di nascita e di adozione in applicazione della legislazione cantonale
 pertinente sulla base dell’articolo 3, capoverso 2, della legge federale sugli assegni
 familiari.»;
-c) all’allegato II è aggiunto il testo seguente:
-«Germania-Svizzera
 
+44
 45
 46
 47
-48
-49
 
+GU L 284 del 30.10.2009, pag. 43.
+GU L 338 del 22.12.2010, pag. 35.
+GU L 149 dell’8.6.2012, pag. 4.
+GU L 349 del 19.12.2012, pag. 45.
+
+39
+
+0.142.112.681
+
+Migrazione
+
+c) all’allegato II è aggiunto il testo seguente:
+«Germania-Svizzera
 a)
 
 Per quanto concerne la convenzione di sicurezza sociale del 25 febbraio
-196445, modificata dagli accordi completivi n. 1, del 9 settembre 197546, e
-n. 2, del 2 marzo 198947:
+196448, modificata dagli accordi completivi n. 1, del 9 settembre 197549, e
+n. 2, del 2 marzo 198950:
 i) il punto 9b, paragrafo 1, punti da 1 a 4, del protocollo finale (legislazione applicabile e diritto alle prestazioni di malattia in natura per i
 residenti dell’exclave tedesca di Büsingen);
 ii) il punto 9e, paragrafo 1, lettera b, frasi 1, 2 e 4 del protocollo finale
@@ -2069,33 +2087,54 @@ un trasferimento in Germania).
 b)
 
 Per quanto concerne l’Accordo di assicurazione disoccupazione del
-20 ottobre 198248, modificato dal protocollo aggiuntivo del 22 dicembre
-199249:
+20 ottobre 198251, modificato dal protocollo aggiuntivo del 22 dicembre
+199252:
 i) l’articolo 8, paragrafo 5. La Germania (comune di Büsingen) partecipa,
 per un importo pari al contributo cantonale secondo il diritto svizzero,
 al costo dei posti effettivi di misure relative al mercato del lavoro occupati da lavoratori soggetti a tale disposizione.
+
+Spagna-Svizzera
+Il punto 17 del protocollo finale della convenzione sulla sicurezza sociale del
+13 ottobre 196953 modificata dall’accordo aggiuntivo dell’11 giugno 198254; le
+persone assicurate nell’ambito dell’assicurazione spagnola in forza di tale disposizione sono esentate dall’affiliazione all’assicurazione malattie svizzera.
+Italia-Svizzera
+Articolo 9, paragrafo 1, della convenzione di sicurezza sociale del 14 dicembre
+196255, modificata dall’accordo complementare del 18 dicembre 196356, l’accordo
+aggiuntivo n. 1, del 4 luglio 196957, il protocollo aggiuntivo del 25 febbraio 197458 e
+l’accordo aggiuntivo n. 2, del 2 aprile 198059.»;
+
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+
+40
 
 RS 0.831.109.136.1
 RS 0.831.109.136.121
 RS 0.831.109.136.122
 RS 0.837.913.6
 RS 0.837.913.61
+RS 0.831.109.332.2
+RU 1983 1369
+RS 0.831.109.454.2
+RS 0.831.109.454.22
+RS 0.831.109.454.21
+RS 0.831.109.454.211
+RS 0.831.109.454.24
 
-39
+Libera circolazione delle persone. Acc. con la CE
 
 0.142.112.681
 
-Migrazione
-
-Spagna-Svizzera
-Il punto 17 del protocollo finale della convenzione sulla sicurezza sociale del
-13 ottobre 196950 modificata dall’accordo aggiuntivo dell’11 giugno 198251; le
-persone assicurate nell’ambito dell’assicurazione spagnola in forza di tale disposizione sono esentate dall’affiliazione all’assicurazione malattie svizzera.
-Italia-Svizzera
-Articolo 9, paragrafo 1, della convenzione di sicurezza sociale del 14 dicembre
-196252, modificata dall’accordo complementare del 18 dicembre 196353, l’accordo
-aggiuntivo n. 1, del 4 luglio 196954, il protocollo aggiuntivo del 25 febbraio 197455 e
-l’accordo aggiuntivo n. 2, del 2 aprile 198056.»;
 d) all’allegato IV è aggiunto il testo seguente:
 «Svizzera»;
 e) all’allegato VIII, parte 1, è aggiunto il testo seguente:
@@ -2113,33 +2152,10 @@ g) nell’allegato IX, parte II, è aggiunto il testo seguente:
 «Svizzera
 Rendite per i superstiti e d’invalidità del regime di previdenza professionale (legge
 federale sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità).»;
-
-50
-51
-52
-53
-54
-55
-56
-
-40
-
-RS 0.831.109.332.2
-RU 1983 1369
-RS 0.831.109.454.2
-RS 0.831.109.454.22
-RS 0.831.109.454.21
-RS 0.831.109.454.211
-RS 0.831.109.454.24
-
-Libera circolazione delle persone. Acc. con la CE
-
-0.142.112.681
-
 h) all’allegato X è aggiunto il testo seguente:
 «Svizzera
-1. Le prestazioni complementari (legge federale sulle prestazioni complementari del
-19 marzo 1965) e le prestazioni analoghe previste dalle legislazioni cantonali.
+1. Le prestazioni complementari (legge federale del 6 ottobre 2006 sulle prestazioni
+complementari) e le prestazioni analoghe previste dalle legislazioni cantonali.
 2. Le rendite per casi di rigore ai sensi dell’assicurazione per l’invalidità (articolo
 28, capoverso 1bis), della legge federale sull’assicurazione per l’invalidità, del
 19 giugno 1959, così come modificata il 7 ottobre 1994).
@@ -2152,6 +2168,12 @@ i) nell’allegato XI è aggiunto il testo seguente:
 «Svizzera
 1. L’articolo 2 della legge federale sull’assicurazione per la vecchiaia e per i superstiti come anche l’articolo 1 della legge federale sull’assicurazione invalidità, che
 disciplinano l’assicurazione facoltativa per questi ambiti assicurativi per i cittadini
+41
+
+0.142.112.681
+
+Migrazione
+
 svizzeri che risiedono in uno Stato in cui il presente accordo non si applica, si applicano alle persone che risiedono fuori dalla Svizzera e che sono cittadini degli altri
 Stati cui si applica il presente accordo, nonché ai rifugiati e agli apolidi residenti sul
 territorio di tali Stati, allorché tali persone dichiarino la loro adesione all’assicurazione facoltativa entro e non oltre un anno a decorrere dal giorno in cui esse hanno
@@ -2175,12 +2197,6 @@ i) le persone soggette alle disposizioni legali svizzere in forza del titolo II
 del regolamento;
 ii) le persone per le quali la Svizzera si fa carico dei costi delle prestazioni
 ai sensi degli articoli 24, 25 e 26 del regolamento;
-41
-
-0.142.112.681
-
-Migrazione
-
 iii) le persone che beneficiano delle prestazioni di disoccupazione
 dell’assicurazione svizzera;
 iv) i familiari delle persone di cui ai punti i) e iii) o di un lavoratore subordinato o di un lavoratore autonomo che risiede in Svizzera ed è assicurato nell’ambito dell’assicurazione malattia svizzera, salvo che tali
@@ -2188,6 +2204,7 @@ familiari risiedano in uno dei seguenti Stati: Danimarca, Spagna, Ungheria, Port
 v) i familiari delle persone di cui al punto ii) o di un pensionato che risiede
 in Svizzera ed è assicurato nell’ambito dell’assicurazione malattia svizzera, salvo che tali familiari risiedano in uno dei seguenti Stati: Danimarca, Portogallo, Svezia o Regno Unito.
 Sono considerati familiari le persone che sono definite familiari ai sensi della legislazione dello Stato di residenza.
+
 b)
 
 Le persone di cui alla lettera a) possono, su richiesta, essere esentate
@@ -2195,11 +2212,17 @@ dall’assicurazione obbligatoria se e finché risiedono in uno dei seguenti Sta
 e possono dimostrare che vi beneficiano di copertura in caso di malattia:
 Germania, Francia, Italia, Austria, e, per le persone di cui alla lettera a), punti iv) e v), Finlandia e, per le persone di cui alla lettera a), punto ii), Portogallo.
 Detta richiesta:
+
+42
+
+Libera circolazione delle persone. Acc. con la CE
+
+0.142.112.681
+
 aa) dev’essere depositata entro i tre mesi successivi all’insorgenza
 dell’obbligo di assicurarsi in Svizzera; se, in casi giustificati, la richiesta è depositata dopo tale termine, l’esenzione prende effetto dall’inizio
 dell’obbligo di assicurazione;
 bb) si applica a tutti i familiari che risiedono nello stesso Stato.
-
 4. Quando una persona soggetta alle disposizioni giuridiche svizzere in forza del
 titolo II del regolamento è assoggettata ai fini dell’assicurazione malattia alle disposizioni giuridiche di un altro Stato che fa parte del presente accordo in applicazione
 del punto 3, lettera b), i costi delle prestazioni in natura in caso di infortunio non
@@ -2213,13 +2236,6 @@ un’assicurazione obbligatoria nel loro Stato di residenza conformemente al pun
 lettera b), nonché i loro familiari, beneficeranno delle disposizioni dell’articolo 19
 del regolamento durante un soggiorno in Svizzera.
 6. Ai fini dell’applicazione degli articoli 18, 19, 20 e 27 del regolamento in Svizzera, l’assicuratore competente prende a suo carico la totalità dei costi fatturati.
-
-42
-
-Libera circolazione delle persone. Acc. con la CE
-
-0.142.112.681
-
 7. I periodi di assicurazione d’indennità giornaliera compiuti presso l’assicurazione
 di un altro Stato cui si applica il presente accordo sono conteggiati per ridurre o
 togliere un’eventuale riserva sull’assicurazione di indennità giornaliera in caso di
@@ -2233,44 +2249,14 @@ ripreso una nuova attività al di fuori della Svizzera.».
 2.
 
 Regolamento (CE) n. 987/2009 del Parlamento europeo e del Consiglio, del
-16 settembre 200957, che stabilisce le modalità di applicazione del regolamento (CE) n. 883/2004 relativo al coordinamento dei sistemi di sicurezza
-sociale.
-Ai fini del presente accordo, il regolamento (CE) n. 987/2009 è così adattato:
+16 settembre 200960, che stabilisce le modalità di applicazione del regolamento (CE) n. 883/2004 relativo al coordinamento dei sistemi di sicurezza
+sociale,
 
-all’allegato 1 è aggiunto il testo seguente:
-«Accordo franco-svizzero, del 26 ottobre 200458, che fissa le modalità particolari di
-gestione e rimborso dei crediti reciproci per spese sanitarie
-Accordo italo-svizzero, del 20 dicembre 200559, che fissa le modalità particolari di
-gestione e rimborso dei crediti reciproci per spese sanitarie».
-3.
+modificato da:
 
-Regolamento (CEE) n. 1408/71 del Consiglio, del 14 giugno 197160, relativo
-all’applicazione dei regimi di sicurezza sociale ai lavoratori subordinati, ai
-lavoratori autonomi e ai loro familiari che si spostano all’interno della
-Comunità, modificato da ultimo dal regolamento (CE) n. 592/2008 del Parlamento europeo e del Consiglio, del 17 giugno 200861, applicabile tra la
-Svizzera e gli Stati membri prima dell’entrata in vigore della presente decisione, quando vi si fa riferimento nel regolamento (CE) n. 883/2004 o nel
-regolamento (CE) n. 987/2009 o quando si tratta di casi verificatisi in passato.
-
-4.
-
-Regolamento (CEE) n. 574/72 del Consiglio, del 21 marzo 197262, che
-stabilisce le modalità di applicazione del regolamento (CEE) n. 1408/71
-relativo all’applicazione dei regimi di sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari che si spostano all’interno
-della Comunità, modificato da ultimo dal regolamento (CE) n. 120/2009 del-
-
-57
-58
-59
 60
-61
-62
 
 GU L 284 del 30.10.2009, pag. 1; RS 0.831.109.268.11
-Non pubblicato nella RU.
-Non pubblicato nella RU.
-RU 2004 121, 2008 4219 4237, 2009 4831
-GU L 177 del 4.7.2008, pag. 1.
-RU 2005 3909, 2008 4273, 2009 621 4845
 
 43
 
@@ -2278,13 +2264,81 @@ RU 2005 3909, 2008 4273, 2009 621 4845
 
 Migrazione
 
-la Commissione del 9 febbraio 200963, applicabile tra la Svizzera e gli Stati
+–
+
+regolamento (UE) n. 1244/2010 della Commissione, del 9 dicembre 2010,
+recante modifica del regolamento (CE) n. 883/2004 del Parlamento europeo
+e del Consiglio relativo al coordinamento dei sistemi di sicurezza sociale e
+del regolamento (CE) n. 987/2009 del Parlamento europeo e del Consiglio
+che stabilisce le modalità di applicazione del regolamento (CE)
+n. 883/200461;
+
+–
+
+regolamento (UE) n. 465/2012 del Parlamento europeo e del Consiglio, del
+22 maggio 2012, che modifica il regolamento (CE) n. 883/2004 relativo al
+coordinamento dei sistemi di sicurezza sociale e il regolamento (CE)
+n. 987/2009 che stabilisce le modalità di applicazione del regolamento (CE)
+n. 883/200462;
+
+–
+
+regolamento (UE) n. 1224/2012 della Commissione, del 18 dicembre 2012,
+recante modifica del regolamento (CE) n. 883/2004 del Parlamento europeo
+e del Consiglio relativo al coordinamento dei sistemi di sicurezza sociale e
+del regolamento (CE) n. 987/2009 del Parlamento europeo e del Consiglio
+che stabilisce le modalità di applicazione del regolamento (CE)
+n. 883/200463.
+Ai fini del presente accordo, il regolamento (CE) n. 987/2009 è così adattato:
+
+all’allegato 1 è aggiunto il testo seguente:
+«Accordo franco-svizzero, del 26 ottobre 200464, che fissa le modalità particolari di
+gestione e rimborso dei crediti reciproci per spese sanitarie».
+3.
+
+Regolamento (CEE) n. 1408/71 del Consiglio, del 14 giugno 197165, relativo
+all’applicazione dei regimi di sicurezza sociale ai lavoratori subordinati, ai
+lavoratori autonomi e ai loro familiari che si spostano all’interno della
+Comunità, modificato da ultimo dal regolamento (CE) n. 592/2008 del Parlamento europeo e del Consiglio, del 17 giugno 200866, applicabile tra la
+Svizzera e gli Stati membri prima dell’entrata in vigore della presente decisione, quando vi si fa riferimento nel regolamento (CE) n. 883/2004 o nel
+regolamento (CE) n. 987/2009 o quando si tratta di casi verificatisi in passato.
+
+4.
+
+Regolamento (CEE) n. 574/72 del Consiglio, del 21 marzo 197267, che
+stabilisce le modalità di applicazione del regolamento (CEE) n. 1408/71
+relativo all’applicazione dei regimi di sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari che si spostano all’interno
+della Comunità, modificato da ultimo dal regolamento (CE) n. 120/2009 del-
+
+61
+62
+63
+64
+65
+66
+67
+
+44
+
+GU L 338 del 22.12.2010, pag. 35.
+GU L 149 dell’8.6.2012, pag. 4.
+GU L 349 del 19.12.2012, pag. 45.
+Non pubblicato nella RU.
+RU 2004 121, 2008 4219 4237, 2009 4831
+GU L 177 del 4.7.2008, pag. 1.
+RU 2005 3909, 2008 4273, 2009 621 4845
+
+Libera circolazione delle persone. Acc. con la CE
+
+0.142.112.681
+
+la Commissione del 9 febbraio 200968, applicabile tra la Svizzera e gli Stati
 membri prima dell’entrata in vigore della presente decisione, quando vi si fa
 riferimento nel regolamento (CE) n. 883/2004 o nel regolamento (CE)
 n. 987/2009 o quando si tratta di casi verificatisi in passato.
 5.
 
-Direttiva 98/49/CE del Consiglio, del 29 giugno 199864, relativa alla salvaguardia dei diritti a pensione complementare dei lavoratori subordinati e dei
+Direttiva 98/49/CE del Consiglio, del 29 giugno 199869, relativa alla salvaguardia dei diritti a pensione complementare dei lavoratori subordinati e dei
 lavoratori autonomi che si spostano all’interno della Comunità europea.
 
 Sezione B
@@ -2292,46 +2346,44 @@ Atti giuridici di cui le parti contraenti tengono debito conto
 1.
 
 Decisione A1 della Commissione amministrativa per il coordinamento dei
-sistemi di sicurezza sociale, del 12 giugno 200965, relativa all’introduzione
+sistemi di sicurezza sociale, del 12 giugno 200970, relativa all’introduzione
 di una procedura di dialogo e di conciliazione riguardante la validità di documenti, la determinazione della legislazione applicabile e i benefici concessi ai sensi del regolamento (CE) n. 883/2004 del Parlamento europeo e del
 Consiglio.
 
 2.
 
 Decisione A2 della Commissione amministrativa per il coordinamento dei
-sistemi di sicurezza sociale, del 12 giugno 200966, riguardante l’interpretazione dell’articolo 12 del regolamento (CE) n. 883/2004 del Parlamento europeo e del Consiglio sulla legislazione applicabile ai lavoratori distaccati e
+sistemi di sicurezza sociale, del 12 giugno 200971, riguardante l’interpretazione dell’articolo 12 del regolamento (CE) n. 883/2004 del Parlamento europeo e del Consiglio sulla legislazione applicabile ai lavoratori distaccati e
 ai lavoratori autonomi che lavorano temporaneamente al di fuori dello Stato
 di competenza.
 
 3.
 
 Decisione A3 della Commissione amministrativa per il coordinamento dei
-sistemi di sicurezza sociale, del 17 dicembre 200967, relativa alla totalizzazione dei periodi di distacco ininterrotti maturati a norma del regolamento
+sistemi di sicurezza sociale, del 17 dicembre 200972, relativa alla totalizzazione dei periodi di distacco ininterrotti maturati a norma del regolamento
 (CEE) n. 1408/71 e del regolamento (CE) n. 883/2004 del Parlamento europeo e del Consiglio.
 
 4.
 
 Decisione E1 della Commissione amministrativa per il coordinamento dei
-sistemi di sicurezza sociale, del 12 giugno 200968, riguardante le disposizioni pratiche per il periodo transitorio previsto per lo scambio dei dati con
+sistemi di sicurezza sociale, del 12 giugno 200973, riguardante le disposizioni pratiche per il periodo transitorio previsto per lo scambio dei dati con
 mezzi elettronici di cui all’articolo 4 del regolamento (CE) n. 987/2009 del
 Parlamento europeo e del Consiglio.
 
 5.
 
 Decisione F1 della Commissione amministrativa per il coordinamento dei
-sistemi di sicurezza sociale, del 12 giugno 200969, relativa all’interpretazione dell’articolo 68 del regolamento (CE) n. 883/2004 del Parlamento
+sistemi di sicurezza sociale, del 12 giugno 200974, relativa all’interpretazione dell’articolo 68 del regolamento (CE) n. 883/2004 del Parlamento
 europeo e del Consiglio riguardo alle regole di priorità in caso di cumulo
 delle prestazioni familiari.
 
-63
-64
-65
-66
-67
 68
 69
-
-44
+70
+71
+72
+73
+74
 
 GU L 39 del 10.2.2009, pag. 29.
 GU L 209 del 25.7.1998, pag. 46.
@@ -2341,14 +2393,16 @@ GU C 149 dell’8.6.2010 pag. 3.
 GU C 106 del 24.4.2010, pag. 9.
 GU C 106 del 24.4.2010, pag.11.
 
-Libera circolazione delle persone. Acc. con la CE
+45
 
 0.142.112.681
+
+Migrazione
 
 6.
 
 Decisione H1 della Commissione amministrativa per il coordinamento dei
-sistemi di sicurezza sociale, del 12 giugno 200970, riguardante la transizione
+sistemi di sicurezza sociale, del 12 giugno 200975, riguardante la transizione
 dai regolamenti del Consiglio (CEE) n. 1408/71 e (CEE) n. 574/72 ai regolamenti del Parlamento europeo e del Consiglio (CE) n. 883/2004 e (CE)
 n. 987/2009 nonché l’applicazione delle decisioni e delle raccomandazioni
 della Commissione amministrativa per il coordinamento di sistemi di sicurezza sociale.
@@ -2356,13 +2410,13 @@ della Commissione amministrativa per il coordinamento di sistemi di sicurezza so
 7.
 
 Decisione H2 della Commissione amministrativa per il coordinamento dei
-sistemi di sicurezza sociale, del 12 giugno 200971, riguardante le modalità di
+sistemi di sicurezza sociale, del 12 giugno 200976, riguardante le modalità di
 funzionamento e la composizione della Commissione tecnica per l’elaborazione elettronica dei dati presso la Commissione amministrativa per il coordinamento dei sistemi di sicurezza sociale.
 
 8.
 
 Decisione H3 della Commissione amministrativa per il coordinamento dei
-sistemi di sicurezza sociale, del 15 ottobre 200972, riguardante la data da
+sistemi di sicurezza sociale, del 15 ottobre 200977, riguardante la data da
 prendere in considerazione per determinare il tasso di cambio di cui
 all’articolo 90 del regolamento (CE) n. 987/2009 del Parlamento europeo e
 del Consiglio.
@@ -2370,35 +2424,37 @@ del Consiglio.
 9.
 
 Decisione H4 della Commissione amministrativa per il coordinamento dei
-sistemi di sicurezza sociale, del 22 dicembre 200973, relativa alla composizione e ai metodi di lavoro della Commissione di controllo dei conti della
+sistemi di sicurezza sociale, del 22 dicembre 200978, relativa alla composizione e ai metodi di lavoro della Commissione di controllo dei conti della
 commissione amministrativa per il coordinamento dei regimi di sicurezza
 sociale.
 
 10.
 
 Decisione H5 della Commissione amministrativa per il coordinamento dei
-sistemi di sicurezza sociale, del 18 marzo 201074, concernente la cooperazione nella lotta alla frode e agli errori nel quadro del regolamento (CE)
+sistemi di sicurezza sociale, del 18 marzo 201079, concernente la cooperazione nella lotta alla frode e agli errori nel quadro del regolamento (CE)
 n. 883/2004 e (CE) del Consiglio e del regolamento n. 987/2009 del Parlamento europeo e del Consiglio relativi al coordinamento dei sistemi di sicurezza sociale.
 
 11.
 
 Decisione P1 della Commissione amministrativa per il coordinamento dei
-sistemi di sicurezza sociale, del 12 giugno 200975, relativa all’interpretazione dell’articolo 50, paragrafo 4, dell’articolo 58 e dell’articolo 87, paragrafo 5 del regolamento (CE) n. 883/2004 del Parlamento europeo e del
+sistemi di sicurezza sociale, del 12 giugno 200980, relativa all’interpretazione dell’articolo 50, paragrafo 4, dell’articolo 58 e dell’articolo 87, paragrafo 5 del regolamento (CE) n. 883/2004 del Parlamento europeo e del
 Consiglio, che riguardano le pensioni di invalidità, di vecchiaia e ai superstiti.
 
 12.
 
 Decisione S1 della Commissione amministrativa per il coordinamento dei
-sistemi di sicurezza sociale, del 12 giugno 200976, riguardante la tessera
+sistemi di sicurezza sociale, del 12 giugno 200981, riguardante la tessera
 europea di assicurazione malattia.
 
-70
-71
-72
-73
-74
 75
 76
+77
+78
+79
+80
+81
+
+46
 
 GU C 106 del 24.4.2010, pag. 13.
 GU C 106 del 24.4.2010, pag. 17.
@@ -2408,35 +2464,33 @@ GU C 149 dell’8.6.2010, pag. 5.
 GU C 106 del 24.4.2010, pag. 21.
 GU C 106 del 24.4.2010, pag. 23.
 
-45
+Libera circolazione delle persone. Acc. con la CE
 
 0.142.112.681
-
-Migrazione
 
 13.
 
 Decisione S2 della Commissione amministrativa per il coordinamento dei
-sistemi di sicurezza sociale, del 12 giugno 200977, riguardante le caratteristiche tecniche della tessera europea di assicurazione malattia.
+sistemi di sicurezza sociale, del 12 giugno 200982, riguardante le caratteristiche tecniche della tessera europea di assicurazione malattia.
 
 14.
 
 Decisione S3 della Commissione amministrativa per il coordinamento dei
-sistemi di sicurezza sociale, del 12 giugno 200978, che definisce le prestazioni di cui all’articolo 19, paragrafo 1, e all’articolo 27, paragrafo 1, del
+sistemi di sicurezza sociale, del 12 giugno 200983, che definisce le prestazioni di cui all’articolo 19, paragrafo 1, e all’articolo 27, paragrafo 1, del
 regolamento (CE) n. 883/2004 del Parlamento europeo e del Consiglio nonché all’articolo 25, lettera A), paragrafo 3, del regolamento (CE) n.
 987/2009.
 
 15.
 
 Decisione S4 della Commissione amministrativa per il coordinamento dei
-sistemi di sicurezza sociale, del 2 ottobre 200979, riguardante le procedure di
+sistemi di sicurezza sociale, del 2 ottobre 200984, riguardante le procedure di
 rimborso relative all’applicazione degli articoli 35 e 41 del regolamento
 (CE) n. 883/2004 del Parlamento europeo e del Consiglio.
 
 16.
 
 Decisione S5 della Commissione amministrativa per il coordinamento dei
-sistemi di sicurezza sociale, del 2 ottobre 200980, relativa all’interpretazione
+sistemi di sicurezza sociale, del 2 ottobre 200985, relativa all’interpretazione
 della nozione di «prestazioni in natura» definita all’articolo 1, lettera v bis),
 del regolamento (CE) n. 883/2004 del Parlamento europeo e del Consiglio in
 caso di malattia o maternità di cui agli articoli 17, 19, 20 e 22, all’articolo
@@ -2449,34 +2503,32 @@ europeo e del Consiglio.
 17.
 
 Decisione S6 della Commissione amministrativa per il coordinamento dei
-sistemi di sicurezza sociale, del 22 dicembre 200981, concernente l’iscrizione
+sistemi di sicurezza sociale, del 22 dicembre 200986, concernente l’iscrizione
 nello Stato membro di residenza ai sensi dell’articolo 24 del regolamento
 (CE) n. 987/2009 e la compilazione degli inventari di cui all’articolo 64, paragrafo 4, del regolamento (CE) n. 987/2009.
 
 18.
 
 Decisione S7 della Commissione amministrativa per il coordinamento dei
-sistemi di sicurezza sociale, del 22 dicembre 200982, relativa al passaggio
+sistemi di sicurezza sociale, del 22 dicembre 200987, relativa al passaggio
 dai regolamenti (CEE) n. 1408/71 e (CEE) n. 574/72 ai regolamenti (CE)
 n. 883/2004 e (CE) n. 987/2009 e all’applicazione delle procedure di rimborso.
 
 19.
 
 Decisione U1 della Commissione amministrativa per il coordinamento dei
-sistemi di sicurezza sociale, del 12 giugno 200983, riguardante l’articolo 54,
+sistemi di sicurezza sociale, del 12 giugno 200988, riguardante l’articolo 54,
 paragrafo 3, del regolamento (CE) n. 987/2009 del Parlamento europeo e del
 Consiglio concernente gli aumenti delle indennità di disoccupazione per
 familiari a carico.
 
-77
-78
-79
-80
-81
 82
 83
-
-46
+84
+85
+86
+87
+88
 
 GU C 106 del 24.4.2010, pag. 26.
 GU C 106 del 24.4.2010, pag. 40.
@@ -2486,14 +2538,16 @@ GU C 107 del 27.4.2010, pag. 6.
 GU C 107 del 27.4.2010, pag. 8.
 GU C 106 del 24.4.2010, pag. 42.
 
-Libera circolazione delle persone. Acc. con la CE
+47
 
 0.142.112.681
+
+Migrazione
 
 20.
 
 Decisione U2 della Commissione amministrativa per il coordinamento dei
-sistemi di sicurezza sociale, del 12 giugno 200984, riguardante il campo
+sistemi di sicurezza sociale, del 12 giugno 200989, riguardante il campo
 d’applicazione dell’articolo 65, paragrafo 2, del regolamento (CE)
 n. 883/2004 del Parlamento europeo e del Consiglio, relativo al diritto
 all’indennità di disoccupazione per persone in disoccupazione completa, diverse dai lavoratori frontalieri, residenti nel corso della loro ultima attività
@@ -2503,25 +2557,89 @@ competente.
 21.
 
 Decisione U3 della Commissione amministrativa per il coordinamento dei
-sistemi di sicurezza sociale, del 12 giugno 200985, riguardante la portata del
+sistemi di sicurezza sociale, del 12 giugno 200990, riguardante la portata del
 concetto di «disoccupazione parziale» applicabile ai disoccupati di cui
 all’articolo 65, paragrafo 1, del regolamento (CE) n. 883/2004 del Parlamento europeo e del Consiglio.
+
+22.
+
+Decisione n. E2 della Commissione amministrativa per il coordinamento dei
+sistemi di sicurezza sociale, del 3 marzo 2010, relativa all’instaurazione di
+una procedura di gestione delle modifiche applicabile alle coordinate degli
+organismi quali definiti all’articolo 1 del regolamento (CE) n. 883/2004 del
+Parlamento europeo e del Consiglio e figuranti nell’elenco elettronico che è
+parte integrante del sistema EESSI91.
+
+23.
+
+Decisione E3 della Commissione amministrativa per il coordinamento dei
+sistemi di sicurezza sociale, del 19 ottobre 2011, concernente il periodo transitorio quale definito all’articolo 95 del regolamento (CE) n. 987/2009 del
+Parlamento europeo e del Consiglio92.
+
+24.
+
+Decisione H6 della Commissione amministrativa per il coordinamento dei
+sistemi di sicurezza sociale, del 16 dicembre 2010, concernente l’applicazione dei principi riguardanti la totalizzazione dei periodi a norma
+dell’articolo 6 del regolamento (CE) n. 883/2004 sul coordinamento dei
+sistemi di sicurezza sociale93.
+
+25.
+
+Decisione S8 della Commissione amministrativa per il coordinamento dei
+sistemi di sicurezza sociale, del 15 giugno 2011, relativa alla concessione di
+protesi, di grandi apparecchi e di altre prestazioni in natura di notevole importanza di cui all’articolo 33 del regolamento (CE) n. 883/2004 relativo al
+coordinamento dei sistemi di sicurezza sociale94.
+
+26.
+
+Decisione U4 della Commissione amministrativa per il coordinamento dei
+sistemi di sicurezza sociale, del 13 dicembre 2011, relativa alle procedure di
+rimborso di cui all’articolo 65, paragrafi 6 e 7, del regolamento (CE)
+n. 883/2004 e all’articolo 70 del regolamento (CE) n. 987/200995.
+
+89
+90
+91
+92
+93
+94
+95
+
+48
+
+GU C 106 del 24.4.2010, pag. 43.
+GU C 106 del 24.4.2010, pag. 45.
+GU C 187 del 10.7.2010, pag. 5 (Scambio elettronico di informazioni della sicurezza
+sociale).
+GU C 12 del 14.1.2012, pag. 6.
+GU C 45 del 12.2.2011, pag. 5.
+GU C 262 del 6.9.2011, pag. 6.
+GU C 57 del 25.2.2012, pag. 4.
+
+Libera circolazione delle persone. Acc. con la CE
+
+0.142.112.681
 
 Sezione C
 Atti giuridici di cui le parti contraenti prendono atto
 1.
 
-Raccomandazione U1 della Commissione amministrativa per il coordinamento dei sistemi di sicurezza sociale, del 12 giugno 200986, riguardante la
+Raccomandazione U1 della Commissione amministrativa per il coordinamento dei sistemi di sicurezza sociale, del 12 giugno 200996, riguardante la
 legislazione applicabile a disoccupati che esercitano un’attività professionale
 o commerciale a tempo parziale in uno Stato membro diverso dallo Stato di
 residenza.
 
 2.
 
-Raccomandazione U2 della Commissione amministrativa per il coordinamento dei sistemi di sicurezza sociale, del 12 giugno 200987, riguardante
+Raccomandazione U2 della Commissione amministrativa per il coordinamento dei sistemi di sicurezza sociale, del 12 giugno 200997, riguardante
 l’applicazione dell’articolo 64, paragrafo 1, lettera a), del regolamento (CE)
 n. 883/2004 del Parlamento europeo e del Consiglio a persone disoccupate
 che accompagnano il coniuge o il partner che esercita un’attività professionale o commerciale in uno Stato membro diverso dallo Stato competente.
+
+3.
+
+Raccomandazione S1 della Commissione amministrativa per il coordinamento dei sistemi di sicurezza sociale, del 15 marzo 2012, concernente gli
+aspetti finanziari delle donazioni transfrontaliere di organi da viventi98.
 
 Protocollo
 dell’allegato II dell’accordo
@@ -2530,23 +2648,6 @@ Le seguenti disposizioni si applicano ai lavoratori che sono cittadini della Rep
 di Lituania, della Repubblica di Ungheria, della Repubblica di Polonia, della Repubblica di Slovenia e della Repubblica slovacca fino al 30 aprile 2011 e ai lavoratori
 che sono cittadini della Repubblica di Bulgaria e della Romania fino al 31 maggio
 2016.
-
-84
-85
-86
-87
-
-GU C 106 del 24.4.2010, pag. 43.
-GU C 106 del 24.4.2010, pag. 45.
-GU C 106 del 24.4.2010, pag. 49.
-GU C 106 del 24.4.2010, pag. 51.
-
-47
-
-0.142.112.681
-
-Migrazione
-
 1.
 
 Per quanto concerne l’assicurazione contro la disoccupazione dei lavoratori
@@ -2556,20 +2657,37 @@ anno, si applica il seguente regime:
 1.1
 
 Soltanto i lavoratori che hanno versato i loro contributi in Svizzera per il
-periodo minimo prescritto dalla legge federale sull’assicurazione obbligatoria contro la disoccupazione e l’indennità per insolvenza (LADI)88 e che
+periodo minimo prescritto dalla legge federale sull’assicurazione obbligatoria contro la disoccupazione e l’indennità per insolvenza (LADI)99 e che
 soddisfano inoltre le altre condizioni che danno diritto all’indennità di disoccupazione hanno diritto alle prestazioni dell’assicurazione contro la disoccupazione alle condizioni previste dalla legge.
 
 1.2
 
 Una parte dei contributi ricevuti per i lavoratori che hanno versato contributi
 per un periodo troppo breve per aver diritto all’indennità di disoccupazione
-in Svizzera in forza del punto 1.1 è retrocessa al loro Stato di origine conformemente alle modalità previste al punto 1.3 a titolo di contributo ai costi
+in Svizzera in forza del punto 1.1 è retrocessa al loro Stato di origine con-
+
+96
+97
+98
+99
+
+GU C 106 del 24.4.2010, pag. 49.
+GU C 106 del 24.4.2010, pag. 51.
+GU C 240 del 10.8.2012, pag. 3.
+Dodici mesi.
+
+49
+
+0.142.112.681
+
+Migrazione
+
+formemente alle modalità previste al punto 1.3 a titolo di contributo ai costi
 delle prestazioni versate a detti lavoratori in caso di disoccupazione completa; detti lavoratori non hanno d’altronde diritto alle prestazioni dell’assicurazione contro la disoccupazione in caso di disoccupazione completa in
 Svizzera. Tuttavia, essi hanno diritto alle indennità in caso di intemperie e di
 insolvenza del datore di lavoro. Lo Stato d’origine si fa carico delle prestazioni, in caso di disoccupazione completa, a condizione che i lavoratori si
 mettano a disposizione dei servizi dell’occupazione in detto Stato. I periodi
 di assicurazione completati in Svizzera sono conteggiati come se fossero stati completati nello Stato d’origine.
-
 1.3
 
 La parte dei contributi ricevuti per i lavoratori di cui al punto 1.2 è rimborsata annualmente conformemente alle seguenti disposizioni legali:
@@ -2578,7 +2696,7 @@ base del numero annuale dei lavoratori occupati e della media dei contributi ann
 lavoro e del lavoratore).
 b) Dell’importo così calcolato, una parte corrispondente alla percentuale
 delle indennità di disoccupazione rispetto a tutti gli altri tipi di indennità di cui al punto 1.2 è rimborsata agli Stati di origine dei lavoratori e
-una riserva per le prestazioni ulteriori è mantenuta dalla Svizzera89.
+una riserva per le prestazioni ulteriori è mantenuta dalla Svizzera100.
 c) La Svizzera trasmette annualmente il conteggio dei contributi retrocessi. Essa indica agli Stati di origine, se questi ne fanno richiesta, le basi
 di calcolo e l’importo delle retrocessioni. Gli Stati di origine comunicano annualmente alla Svizzera il numero dei beneficiari di prestazioni di
 disoccupazione secondo il punto 1.2.
@@ -2589,19 +2707,6 @@ In caso di difficoltà per uno Stato membro con la fine del sistema delle
 retrocessioni o per la Svizzera con il sistema della totalizzazione, il Comitato
 misto può essere adito da una delle parti contraenti.
 
-88
-89
-
-Dodici mesi.
-Contributi retrocessi per lavoratori che eserciteranno il loro diritto all’assicurazione
-contro la disoccupazione in Svizzera dopo aver versato contributi per un periodo di almeno dodici mesi – durante soggiorni ripetuti – nell’arco di due anni.
-
-48
-
-Libera circolazione delle persone. Acc. con la CE
-
-0.142.112.681
-
 II. Assegni per grandi invalidi
 Gli assegni per grandi invalidi previsti dalla legge federale del 19 giugno 1959
 sull’assicurazione per l’invalidità (LAI) e della legge federale del 20 dicembre 1946
@@ -2610,17 +2715,28 @@ sull’assicurazione per la vecchiaia e per i superstiti (LAVS), modificata l’
 
 III. Previdenza professionale per la vecchiaia, i superstiti e l’invalidità
 Fatto salvo l’articolo 10, paragrafo 2 del regolamento (CEE) n. 1408/71, la prestazione di uscita prevista dalla legge federale del 17 dicembre 1993 sul libero passaggio nella previdenza professionale per la vecchiaia, i superstiti e l’invalidità è versata
+100
+
+50
+
+Contributi retrocessi per lavoratori che eserciteranno il loro diritto all’assicurazione
+contro la disoccupazione in Svizzera dopo aver versato contributi per un periodo di almeno dodici mesi – durante soggiorni ripetuti – nell’arco di due anni.
+
+Libera circolazione delle persone. Acc. con la CE
+
+0.142.112.681
+
 a richiesta a un lavoratore dipendente o autonomo che intenda lasciare definitivamente la Svizzera e che non sarà più soggetto alla legislazione svizzera in forza del
 titolo II del regolamento, a condizione che detta persona lasci la Svizzera entro
 cinque anni dall’entrata in vigore del presente accordo.
 
-49
+51
 
 0.142.112.681
 
 Migrazione
 
-Allegato III90
+Allegato III101
 
 Reciproco riconoscimento delle qualifiche professionali
 (Diplomi, certificati e altri titoli)
@@ -2649,9 +2765,9 @@ qualifiche professionali (GU L 320 del 6.12.2007, pag. 3),
 – regolamento (CE) n. 755/2008 della Commissione, del 31 luglio 2008,
 recante modifica dell’allegato II della direttiva 2005/36/CE del Parlamento europeo e del Consiglio relativa al riconoscimento delle qualifiche professionali (GU L 205 dell’1.8.2008, pag. 10),
 
-90
+101
 
-50
+52
 
 Nuovo testo giusta l’art. 1 della Dec. n. 2/2011 del Comitato misto UE-Svizzera, del
 30 set. 2011, approvata dall’AF il 14 dic. 2012, in vigore a titolo provvisorio dal
@@ -2721,14 +2837,14 @@ Direttiva 2005/36/CE relativa al riconoscimento delle qualifiche professionali (
 rettifica della direttiva 2005/36/CE del Parlamento europeo e del Consiglio, del 7 settembre 2005, relativa al riconoscimento delle qualifiche
 professionali (GU L 271 del 16.10.2007, pag. 18),
 
-51
+53
 
 0.142.112.681
 –
 
 b.
 
-52
+54
 
 Migrazione
 
@@ -2816,7 +2932,7 @@ lavoratore autonomo che dipendente.
 – Odontotecnico, maestro, diplomierter Zahntechnikermeister, technicien
 dentiste, maître
 
-53
+55
 
 0.142.112.681
 
@@ -2853,7 +2969,7 @@ nove anni di istruzione di base, quattro anni di istruzione e di formazione prof
 un’esperienza professionale di quattro anni, seguiti da due anni di corsi
 di studio e di esperienza a titolo di apprendistato e da un esame professionale finale. Il titolare di tale attestato può esercitare questa professione a titolo indipendente.»
 
-54
+56
 
 0.142.112.681
 
@@ -2964,7 +3080,7 @@ Anestesiologia
 Anästhesiologie
 Anesthésiologie
 
-55
+57
 
 0.142.112.681
 
@@ -3018,11 +3134,20 @@ Durata minima della specializzazione: 3 anni
 
 Svizzera
 
-56
-
 Otorinolaringoiatria
 Oto-Rhino-Laryngologie
 Oto-rhino-laryngologie
+Pediatria
+
+Durata minima della specializzazione: 4 anni
+
+Svizzera
+
+58
+
+Pediatria
+Kinder- und Jugendmedizin
+Pédiatrie
 
 Libera circolazione delle persone. Acc. con la CE
 
@@ -3032,16 +3157,8 @@ Paese
 
 Denominazione
 
-Pediatria
-Durata minima della specializzazione: 4 anni
-Svizzera
-
-Pediatria
-Kinder- und Jugendmedizin
-Pédiatrie
 Malattie dell’apparato respiratorio
 Durata minima della specializzazione: 4 anni
-
 Svizzera
 
 Pneumologia
@@ -3079,19 +3196,9 @@ Svizzera
 Neurologia
 Neurologie
 Neurologie
-
-57
-
-0.142.112.681
-
-Paese
-
-Migrazione
-
-Denominazione
-
 Psichiatria
 Durata minima della specializzazione: 4 anni
+
 Svizzera
 
 Psichiatria e psicoterapia
@@ -3105,9 +3212,19 @@ Svizzera
 Radiologia
 Radiologie
 Radiologie
+
+59
+
+0.142.112.681
+
+Paese
+
+Migrazione
+
+Denominazione
+
 Radioterapia
 Durata minima della specializzazione: 4 anni
-
 Svizzera
 
 Radio-oncologia/radioterapia
@@ -3134,22 +3251,12 @@ Durata minima della specializzazione: 5 anni
 
 Svizzera
 
-58
-
 Chirurgia pediatrica
 Kinderchirurgie
 Chirurgie pédiatrique
-
-Libera circolazione delle persone. Acc. con la CE
-
-Paese
-
-0.142.112.681
-
-Denominazione
-
 Cardiologia
 Durata minima della specializzazione: 4 anni
+
 Svizzera
 
 Cardiologia
@@ -3168,12 +3275,22 @@ Durata minima della specializzazione: 4 anni
 
 Svizzera
 
+60
+
 Reumatologia
 Rheumatologie
 Rhumatologie
+
+Libera circolazione delle persone. Acc. con la CE
+
+Paese
+
+0.142.112.681
+
+Denominazione
+
 Ematologia generale
 Durata minima della specializzazione: 3 anni
-
 Svizzera
 
 Ematologia
@@ -3195,19 +3312,9 @@ Svizzera
 Medicina fisica e riabilitazione
 Physikalische Medizin und Rehabilitation
 Médecine physique et réadaptation
-
-59
-
-0.142.112.681
-
-Paese
-
-Migrazione
-
-Denominazione
-
 Dermatologia e venerologia
 Durata minima della specializzazione: 3 anni
+
 Svizzera
 
 Dermatologia e venerologia
@@ -3227,7 +3334,7 @@ Durata minima della specializzazione: 4 anni
 Svizzera
 
 Psichiatria e psicoterapia infantile e dell’adolescenza
-Kinder - und Jugendpsychiatrie und –psychotherapie
+Kinder- und Jugendpsychiatrie und -psychotherapie
 Psychiatrie et psychothérapie d’enfants et d’adolescents
 Malattie renali
 Durata minima della specializzazione: 4 anni
@@ -3237,9 +3344,19 @@ Svizzera
 Nefrologia
 Nephrologie
 Néphrologie
+
+61
+
+0.142.112.681
+
+Paese
+
+Migrazione
+
+Denominazione
+
 Malattie infettive
 Durata minima della specializzazione: 4 anni
-
 Svizzera
 
 Malattie infettive
@@ -3250,22 +3367,12 @@ Durata minima della specializzazione: 4 anni
 
 Svizzera
 
-60
-
 Prevenzione e salute pubblica
 Prävention und Gesundheitswesen
 Prévention et santé publique
-
-Libera circolazione delle persone. Acc. con la CE
-
-Paese
-
-0.142.112.681
-
-Denominazione
-
 Farmacologia
 Durata minima della specializzazione: 4 anni
+
 Svizzera
 
 Farmacologia e tossicologia cliniche
@@ -3306,12 +3413,13 @@ Mund-, Kiefer- und Gesichtschirurgie
 Chirurgie orale et maxillo-faciale
 »
 
-61
+62
 
 0.142.112.681
-h.
 
-Migrazione
+Libera circolazione delle persone. Acc. con la CE
+
+h.
 
 Nell’allegato V, punto 5.1.4., della direttiva è aggiunto il testo seguente:
 
@@ -3402,7 +3510,6 @@ diplomierter
 Pflegefachmann
 Infirmière diplômée et infirmier
 diplômé
-
 2. Bachelor
 of Science in cure
 infermieristiche
@@ -3417,19 +3524,17 @@ infirmier
 
 Pflegefachfrau,
 Pflegefachmann
-
 Infirmière,
 infirmier
 
 »
 
-62
+63
 
 0.142.112.681
-
-Libera circolazione delle persone. Acc. con la CE
-
 j.
+
+Migrazione
 
 Nell’allegato V, punto 5.3.2., della direttiva è aggiunto il testo seguente:
 
@@ -3525,11 +3630,11 @@ Département fédéral de
 l’intérieur et Société Suisse
 d’Odonto-stomatologie
 
-63
+64
 
 0.142.112.681
 
-Migrazione
+Libera circolazione delle persone. Acc. con la CE
 
 Chirurgia odontostomatologica
 Paese
@@ -3612,11 +3717,11 @@ riferimento
 
 »
 
-64
+65
 
 0.142.112.681
 
-Libera circolazione delle persone. Acc. con la CE
+Migrazione
 
 m. Nell’allegato V, punto 5.5.2., della direttiva è aggiunto il testo seguente:
 «
@@ -3644,7 +3749,7 @@ Bildungsgänge
 durchführen
 Ecoles qui proposent des filières de
 formation reconnues
-par l’État
+par l’Etat
 
 Levatrice
 
@@ -3703,12 +3808,13 @@ riferimento
 
 »
 
-65
+66
 
 0.142.112.681
-o.
 
-Migrazione
+Libera circolazione delle persone. Acc. con la CE
+
+o.
 
 Nell’allegato V, punto 5.7.1., della direttiva è aggiunto il testo seguente:
 
@@ -3772,8 +3878,8 @@ Fachhochschule (BFH)
 2007–2008
 
 Master of Arts FHNW Fachhochschule
-Nordwestschweiz
 in Architektur
+Nordwestschweiz
 FHNW
 
 –
@@ -3826,13 +3932,12 @@ Eidgenössische Technische Hochschule Zürich
 
 »
 
-66
-
-Libera circolazione delle persone. Acc. con la CE
-
-p.
+67
 
 0.142.112.681
+p.
+
+Migrazione
 
 Nell’allegato VI della direttiva è aggiunto il testo seguente:
 
@@ -3847,21 +3952,21 @@ di riferimento
 Svizzera
 
 1. arch. dipl. PF
+Dipl. Arch. ETH,
+arch. dipl. EPF,
 
 2004–2005
 
-Dipl. Arch. ETH,
-arch. dipl. EPF,
 2. Architecte diplômé EAUG
 
 2004–2005
 
 3. Architetto REG A
+Architekt REG A
+Architecte REG A
 
 2004–2005
 
-Architekt REG A
-Architecte REG A
 »
 2 a.
 
@@ -3885,25 +3990,28 @@ della Repubblica di Slovenia e della Repubblica slovacca e agli adattamenti dei 
 motivo dell’adesione della Bulgaria e della Romania (GU L 363 del
 20.12.2006, pag. 141).
 
-67
-
-0.142.112.681
-
-Migrazione
-
 b.
+
+68
 
 Ai fini del presente accordo, la direttiva 77/249/CEE è così modificata:
 1) all’articolo 1, paragrafo 2, è aggiunto il testo seguente:
 «Svizzera:
 Advokat, Rechtsanwalt, Anwalt, Fürsprecher, Fürsprech
-Avocat
-Avvocato».
-2) L’articolo 8 non si applica. Tuttavia, il coordinatore svizzero designato
-dalla Svizzera conformemente all’articolo 56 della direttiva
-2005/36/CE informa la Commissione, inviandone una copia al Comitato misto, delle leggi adottate sulla base della direttiva 77/249/CEE.
+
+Libera circolazione delle persone. Acc. con la CE
+
+2)
 
 3 a.
+
+0.142.112.681
+
+Avocat
+Avvocato».
+L’articolo 8 non si applica. Tuttavia, il coordinatore svizzero designato
+dalla Svizzera conformemente all’articolo 56 della direttiva
+2005/36/CE informa la Commissione, inviandone una copia al Comitato misto, delle leggi adottate sulla base della direttiva 77/249/CEE.
 
 398 L 0005: Direttiva 98/5/CE del Parlamento europeo e del Consiglio, del
 16 febbraio 1998, volta a facilitare l’esercizio della professione di avvocato
@@ -3922,8 +4030,6 @@ motivo dell’adesione della Bulgaria e della Romania (GU L 363 del
 
 b.
 
-68
-
 Ai fini del presente accordo, la direttiva 98/5/CE è così modificata:
 1) all’articolo 1, paragrafo 2, lettera a), è aggiunto il testo seguente:
 «Svizzera:
@@ -3938,10 +4044,6 @@ La Commissione comunica agli Stati membri le informazioni relative
 alle autorità competenti designate dalla Svizzera, non appena la Svizzera abbia informato la Commissione, inviando copia al Comitato
 misto.
 
-Libera circolazione delle persone. Acc. con la CE
-
-0.142.112.681
-
 4 a.
 
 374 L 0556: Direttiva 74/556/CEE del Consiglio, del 4 giugno 1974, relativa
@@ -3952,14 +4054,23 @@ intermediari (GU L 307 del 18.11.1974, pag. 1).
 b.
 
 Ai fini del presente accordo, la direttiva 74/556/CEE è così modificata:
-1) all’articolo 4, il paragrafo 3 è così modificato:
+69
+
+0.142.112.681
+1)
+
+2)
+
+5 a.
+
+Migrazione
+
+all’articolo 4, il paragrafo 3 è così modificato:
 La Commissione comunica agli Stati membri le informazioni relative
 alle autorità competenti designate dalla Svizzera, non appena la Svizzera abbia informato la Commissione, inviando copia al Comitato
 misto.
-2) L’articolo 7 non si applica. Tuttavia, il coordinatore svizzero designato dalla Svizzera conformemente all’articolo 56 della direttiva
+L’articolo 7 non si applica. Tuttavia, il coordinatore svizzero designato dalla Svizzera conformemente all’articolo 56 della direttiva
 2005/36/CE informa la Commissione, inviandone una copia al Comitato misto, delle leggi adottate sulla base della direttiva 74/556/CEE.
-
-5 a.
 
 374 L 0557: Direttiva 74/557/CEE del Consiglio, del 4 giugno 1974, relativa
 all’attuazione della libertà di stabilimento e della libera prestazione di servizi
@@ -3982,31 +4093,27 @@ Romania (GU L 363 del 20.12.2006, pag. 238).
 
 b.
 
+70
+
 Ai fini del presente accordo, la direttiva 74/557/CEE è così modificata:
 1) in Svizzera:
 Tutti i prodotti e le sostanze tossiche di cui alla legge sui prodotti tossici (Raccolta sistematica del diritto federale (RS 813.1) e in particolare
 quelli di cui alle ordinanze relative (RS 813) e a quelle sulle sostanze
 tossiche per l’ambiente (RS 814.812.31, 814.812.32 e 814.812.33).
-
-69
-
-0.142.112.681
-2)
-
-3)
-
-6 a.
-
-b.
-
-Migrazione
-
-All’articolo 7, il paragrafo 5 è così modificato:
+2) All’articolo 7, il paragrafo 5 è così modificato:
 La Commissione comunica agli Stati membri le informazioni relative
 alle autorità competenti designate dalla Svizzera, non appena la Svizzera abbia informato la Commissione, inviando copia al Comitato
 misto.
-L’articolo 8 non si applica. Tuttavia, il coordinatore svizzero designato dalla Svizzera conformemente all’articolo 56 della direttiva
+3) L’articolo 8 non si applica. Tuttavia, il coordinatore svizzero designato dalla Svizzera conformemente all’articolo 56 della direttiva
+
+Libera circolazione delle persone. Acc. con la CE
+
+0.142.112.681
+
 2005/36/CE informa la Commissione, inviandone una copia al Comitato misto, delle leggi adottate sulla base della direttiva 74/557/CEE.
+6 a.
+
+b.
 
 386 L 0653: Direttiva 86/653/CEE del Consiglio, del 18 dicembre 1986,
 relativa al coordinamento dei diritti degli Stati Membri concernenti gli
@@ -4022,14 +4129,8 @@ Atti di cui le parti contraenti prendono atto
 Le parti contraenti prendono atto del contenuto del seguente atto:
 7.
 
-70
-
 389 X 0601: Raccomandazione 89/601/CEE della Commissione, dell’8 novembre 1989, riguardante la formazione in oncologia del personale sanita
 rio (GU L 346 del 27.11.1989, pag. 1).
-
-Libera circolazione delle persone. Acc. con la CE
-
-0.142.112.681
 
 Protocollo sulle residenze secondarie in Danimarca
 Le Parti contraenti convengono che il Protocollo n. 1 del trattato che istituisce la
@@ -4048,6 +4149,7 @@ Finlandia all’Unione europea, concernente le Isole Åland, si applica anche al
 Migrazione
 
 Atto finale
+
 I plenipotenziari:
 della Confederazione Svizzera, da una parte, e
 del Regno del Belgio, del Regno di Danimarca, della Repubblica federale
@@ -4099,7 +4201,7 @@ comunitario» ai cittadini dell’altra Parte contraente conformemente all’acc
 Dichiarazione comune in merito a futuri negoziati supplementari
 La Comunità europea e la Confederazione svizzera dichiarano che intendono avviare
 negoziati per la conclusione di accordi nei settori di comune interesse quali
-l’aggiornamento del protocollo n. 291 dell’accordo di libero scambio del 1972 e la
+l’aggiornamento del protocollo n. 2102 dell’accordo di libero scambio del 1972 e la
 partecipazione svizzera a determinati programmi comunitari per la formazione, la
 gioventù, i media, le statistiche e l’ambiente. I negoziati dovranno essere preparati
 rapidamente una volta conclusi i negoziati bilaterali attualmente in corso.
@@ -4116,7 +4218,7 @@ prospettiva essa è disposta a partecipare al sistema di coordinamento dell’UE
 materia di domande d’asilo e propone l’avvio di negoziati per la conclusione di una
 convenzione parallela alla convenzione di Dublino (convenzione sulla determinazione dello Stato competente per l’esame di una domanda di asilo presentata in uno
 degli Stati membri delle Comunità europee, firmata a Dublino il 15 giugno 1990).
-91
+102
 
 RS 0.632.401.2
 
@@ -4163,9 +4265,9 @@ concorrenza nel settore dei trasporti aerei.
 I rappresentanti della Svizzera non presenziano alle votazioni dei comitati.
 Per quanto riguarda gli altri comitati che si occupano dei settori contemplati dei presenti accordi, per i quali la Svizzera ha ripreso l’«acquis comunitario» o lo applica
 per equivalenza, la Commissione consulterà gli esperti della Svizzera in conformità
-dell’articolo 100 dell’accordo SEE92.
+dell’articolo 100 dell’accordo SEE103.
 
-92
+103
 
 74
 
