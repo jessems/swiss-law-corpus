@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/3867_3867_3867"
 title: "Verordnung vom 27. Juni 1995 über die Krankenversicherung (KVV)"
 short: "KVV"
 lang: "de"
-version: "2014-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3867_3867_3867/20141101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3867_3867_3867-20141101-de-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3867_3867_3867/20150101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3867_3867_3867-20150101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 832.102
 
 (KVV)
-vom 27. Juni 1995 (Stand am 1. November 2014)
+vom 27. Juni 1995 (Stand am 1. Januar 2015)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 81 des Bundesgesetzes vom 6. Oktober 20001
@@ -2825,7 +2825,7 @@ Art. 59abis 174 Rechnungsstellung im ambulanten Bereich und
 in den Bereichen Rehabilitation und Psychiatrie
 Für den ambulanten Bereich sowie die Bereiche Rehabilitation und Psychiatrie
 erlässt das Departement ausführende Bestimmungen zur Erhebung, Bearbeitung und
-Weitergabe der Diagnosen und Prozeduren unter Wahrung des Verhältnismässigkeitsprinzips.
+Weitergabe der Diagnosen und Prozeduren unter Wahrung des Verhältnismässigkeitsprinzips. Darin legt es die für die Codierung schweizweit anwendbaren Klassifikationen fest.
 Art. 59ater 175 Datensichernde Massnahmen und Aufbewahrung
 1 Für die Bearbeitung der medizinischen Angaben nach Artikel 59 Absatz 1 treffen
 
@@ -2839,8 +2839,9 @@ Verschlüsselung darf nur durch den Vertrauensarzt oder die Vertrauensärztin er
 174
 
 SR 235.1
-Eingefügt durch Ziff. I der V vom 4. Juli 2012, in Kraft seit 1. Jan. 2013
-(AS 2012 4089).
+Eingefügt durch Ziff. I der V vom 4. Juli 2012 (AS 2012 4089). Fassung gemäss Ziff. I
+der V vom 14. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4391). Siehe auch die UeB
+dieser Änd. am Schluss des Textes.
 175 Eingefügt durch Ziff. I der V vom 4. Juli 2012, in Kraft seit 1. Jan. 2013
 (AS 2012 4089).
 176 SR 235.11
@@ -3298,6 +3299,7 @@ Unabhängigkeit der Preisüberprüfungen
 
 Die Preisüberprüfungen nach den Artikeln 65a–65f werden unabhängig voneinander
 durchgeführt.
+Art. 66a202
 
 199
 200
@@ -3306,15 +3308,15 @@ Eingefügt durch Ziff. I der V vom 1. Juli 2009, in Kraft seit 1. Okt. 2009 (AS 
 Eingefügt durch Ziff. I der V vom 8. Mai 2013, in Kraft seit 1. Juni 2013 (AS 2013 1353).
 Siehe auch die UeB der Änd. 8. Mai 2013 am Schluss des Textes.
 201 Fassung gemäss Ziff. I der V vom 8. Mai 2013, in Kraft seit 1. Juni 2013 (AS 2013 1353).
+202 Eingefügt durch Ziff. I der V vom 26. April 2006 (AS 2006 1717). Aufgehoben durch
+Ziff. I der V vom 8. Mai 2013, mit Wirkung seit 1. Juni 2013 (AS 2013 1353).
 
 49
 
 832.102
+Art. 66b203
 
 Kranken- und Unfallversicherung
-
-Art. 66a202
-Art. 66b203
 
 Co-Marketing-Arzneimittel
 
@@ -3351,7 +3353,14 @@ für Arzneimittel, die aufgrund der Einteilung des Instituts nicht verschreibung
 Bewilligung des BAG. Die Bewilligung kann nur erteilt werden, wenn:
 a.
 
-202
+das Arzneimittel die Aufnahmebedingungen noch erfüllt;
+
+b.
+
+seit der Aufnahme oder der letzten Preiserhöhung mindestens zwei Jahre
+verstrichen sind.
+
+2bis …209
 203
 204
 205
@@ -3359,12 +3368,10 @@ a.
 207
 208
 
+209
+
 50
 
-das Arzneimittel die Aufnahmebedingungen noch erfüllt;
-
-Eingefügt durch Ziff. I der V vom 26. April 2006 (AS 2006 1717). Aufgehoben durch
-Ziff. I der V vom 8. Mai 2013, mit Wirkung seit 1. Juni 2013 (AS 2013 1353).
 Eingefügt durch Ziff. I der V vom 26. April 2006 (AS 2006 1717). Fassung gemäss Ziff. I
 der V vom 8. Mai 2013, in Kraft seit 1. Juni 2013 (AS 2013 1353).
 Siehe die SchlB der Änd. vom 2. Okt. 2000 am Ende dieser Verordnung.
@@ -3377,17 +3384,13 @@ Eingefügt durch Ziff. I der V vom 2. Okt. 2000, in Kraft seit 1. Jan. 2001
 Eingefügt durch Ziff. I der V vom 2. Okt. 2000 (AS 2000 2835). Fassung gemäss Ziff. I
 der V vom 1. Juli 2009, in Kraft seit 1. Okt. 2009 (AS 2009 4245). Siehe auch die SchlB
 dieser Änd. am Ende dieser Verordnung.
+Eingefügt durch Ziff. I der V vom 26. Juni 2002 (AS 2002 2129). Aufgehoben durch
+Ziff. I der V vom 1. Juli 2009, mit Wirkung seit 1. Okt. 2009 (AS 2009 4245).
 
 Krankenversicherung. V
 
-b.
-
 832.102
 
-seit der Aufnahme oder der letzten Preiserhöhung mindestens zwei Jahre
-verstrichen sind.
-
-2bis …209
 2ter Übersteigt der bei der Aufnahme eines Arzneimittels in die Spezialitätenliste
 
 dem verfügten Höchstpreis zugrunde gelegte Fabrikabgabepreis den bei der Überprüfung der Wirtschaftlichkeit ermittelten Fabrikabgabepreis um mehr als 3 Prozent
@@ -3418,8 +3421,11 @@ e.215 die Gebühren oder Kosten nach Artikel 71 nicht rechtzeitig entrichtet wer
 f.216 die Zulassungsinhaberin sich nach Aufforderung des BAG weigert, ihrer
 Meldepflicht gemäss Artikel 65f Absatz 4 nachzukommen;
 g.217 die Zulassungsinhaberin sich weigert, erzielte Mehreinnahmen nach Artikel 67 Absatz 2ter einzuzahlen.
+2 Streichungen werden drei Monate nach ihrer Veröffentlichung im Bulletin des
 
-209
+BAG (Art. 72 Bst. a) wirksam. Beim Vorliegen besonderer Gründe werden sie mit
+der Veröffentlichung wirksam.218
+
 210
 211
 212
@@ -3428,9 +3434,8 @@ g.217 die Zulassungsinhaberin sich weigert, erzielte Mehreinnahmen nach Artikel 
 215
 216
 217
+218
 
-Eingefügt durch Ziff. I der V vom 26. Juni 2002 (AS 2002 2129). Aufgehoben durch
-Ziff. I der V vom 1. Juli 2009, mit Wirkung seit 1. Okt. 2009 (AS 2009 4245).
 Eingefügt durch Ziff. I der V vom 26. Juni 2002 (AS 2002 2129). Fassung gemäss Ziff. I
 der V vom 26. April 2006, in Kraft seit 10. Mai 2006 (AS 2006 1717).
 Aufgehoben durch Ziff. I der V vom 1. Juli 2009, mit Wirkung seit 1. Okt. 2009
@@ -3444,18 +3449,15 @@ Eingefügt durch Ziff. I der V vom 26. Juni 2002, in Kraft seit 1. Juli 2002
 (AS 2002 2129).
 Eingefügt durch Ziff. I der V vom 8. Mai 2013, in Kraft seit 1. Juni 2013 (AS 2013 1353).
 Eingefügt durch Ziff. I der V vom 8. Mai 2013, in Kraft seit 1. Juni 2013 (AS 2013 1353).
+Fassung gemäss Ziff. I der V vom 15. Juni 1998, in Kraft seit 1. Aug. 1998
+(AS 1998 1818).
 
 51
 
 832.102
+Art. 69219
 
 Kranken- und Unfallversicherung
-
-2 Streichungen werden drei Monate nach ihrer Veröffentlichung im Bulletin des
-
-BAG (Art. 72 Bst. a) wirksam. Beim Vorliegen besonderer Gründe werden sie mit
-der Veröffentlichung wirksam.218
-Art. 69219
 
 Gesuche
 
@@ -3487,8 +3489,7 @@ Art. 70a225
 Nähere Vorschriften
 
 Das Departement erlässt nähere Vorschriften:
-a.
-218
+
 219
 220
 221
@@ -3499,9 +3500,18 @@ a.
 
 52
 
+a.
+
 zum Verfahren der Aufnahme eines Arzneimittels in die Spezialitätenliste;
-Fassung gemäss Ziff. I der V vom 15. Juni 1998, in Kraft seit 1. Aug. 1998
-(AS 1998 1818).
+
+b.
+
+über die Wirksamkeits-, Zweckmässigkeits- und Wirtschaftlichkeitskriterien;
+
+c.
+
+zum Verfahren der Überprüfung der Aufnahmebedingungen nach den Artikeln 65d und 65e.
+
 Fassung gemäss Ziff. I der V vom 26. Juni 2002, in Kraft seit 1. Juli 2002
 (AS 2002 2129).
 Fassung gemäss Ziff. I der V vom 26. April 2006, in Kraft seit 10. Mai 2006
@@ -3517,17 +3527,9 @@ Eingefügt durch Ziff. I der V vom 1. Juli 2009, in Kraft seit 1. Okt. 2009 (AS 
 
 Krankenversicherung. V
 
-832.102
-
-b.
-
-über die Wirksamkeits-, Zweckmässigkeits- und Wirtschaftlichkeitskriterien;
-
-c.
-
-zum Verfahren der Überprüfung der Aufnahmebedingungen nach den Artikeln 65d und 65e.
-
 Art. 71226
+
+832.102
 
 Gebühren
 
@@ -3573,6 +3575,7 @@ Versicherers nach vorgängiger Konsultation des Vertrauensarztes oder der Vertra
 
 therapeutischen Nutzen stehen. Der Versicherer bestimmt die Höhe der Vergütung.
 Der in der Spezialitätenliste aufgeführte Preis gilt als Höchstpreis.
+
 226
 227
 228
@@ -5822,23 +5825,16 @@ licher Basis eine Fortdauer des Versicherungsschutzes nach dem 31. Dezember 1996
 anbieten. Der Vertrag kann bei der gleichen Krankenkasse oder bei einem anderen
 Versicherer nach Artikel 11 des Gesetzes abgeschlossen werden. Die Finanzierung
 von Leistungen, welche denjenigen der obligatorischen Krankenpflegeversicherung
-entsprechen, richtet sich nach den Grundsätzen der sozialen Krankenversicherung.
-Die Versicherungsverhältnisse unterliegen dem Versicherungsvertragsgesetz352.353
 
 348
-349
-350
-351
-352
 
 Fassung gemäss Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001
 (AS 2000 2911).
-Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
+349 Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 3908).
-SR 172.041.0
-Aufgehoben durch Ziff. IV 51 der V vom 22. Aug. 2007 zur formellen Bereinigung des
+350 SR 172.041.0
+351 Aufgehoben durch Ziff. IV 51 der V vom 22. Aug. 2007 zur formellen Bereinigung des
 Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
-SR 221.229.1
 
 87
 
@@ -5846,6 +5842,8 @@ SR 221.229.1
 
 Kranken- und Unfallversicherung
 
+entsprechen, richtet sich nach den Grundsätzen der sozialen Krankenversicherung.
+Die Versicherungsverhältnisse unterliegen dem Versicherungsvertragsgesetz352.353
 4 Läuft eine vor dem 1. Januar 1997 begonnene Behandlung nach diesem Datum
 
 weiter, so hat die Krankenkasse das Versicherungsverhältnis bis zum Abschluss dieser Behandlung nach altem Recht weiterzuführen.354
@@ -5884,6 +5882,7 @@ Qualitätssicherung
 Die Verträge nach Artikel 77 Absatz 1 der Verordnung sind bis zum 31. Dezember
 1997 abzuschliessen.
 
+352
 353
 354
 355
@@ -5893,6 +5892,7 @@ Die Verträge nach Artikel 77 Absatz 1 der Verordnung sind bis zum 31. Dezember
 
 88
 
+SR 221.229.1
 Eingefügt durch Ziff. I der V vom 25. Nov. 1996, in Kraft seit 1. Jan. 1997
 (AS 1996 3139).
 Eingefügt durch Ziff. I der V vom 25. Nov. 1996, in Kraft seit 1. Jan. 1997
@@ -6140,7 +6140,9 @@ Dänemark, Grossbritannien, den Niederlanden, Frankreich und Österreich aufgrun
 von Regelungen der entsprechenden Behörden oder Verbände. Es lässt diese Fabrikabgabepreise von einer zeichnungsberechtigten Person der jeweiligen Länderniederlassung bestätigen. Die Anzahl der in der Schweiz verkauften Packungen des
 Originalpräparates der letzten 12 Monate muss für sämtliche Handelsformen ausgewiesen und von einer zeichnungsberechtigten Person des Unternehmens in der
 Schweiz bestätigt werden.
+3 Das Unternehmen, welches das Originalpräparat vertreibt, muss dem BAG die am
 
+1. Oktober 2009 gültigen Fabrikabgabepreise bis zum 30. November 2009 mitteilen.
 381
 382
 383
@@ -6160,9 +6162,6 @@ AS 2009 4245
 
 Kranken- und Unfallversicherung
 
-3 Das Unternehmen, welches das Originalpräparat vertreibt, muss dem BAG die am
-
-1. Oktober 2009 gültigen Fabrikabgabepreise bis zum 30. November 2009 mitteilen.
 Das BAG ermittelt den durchschnittlichen Fabrikabgabepreis anhand der geltenden
 Preise in Deutschland, Dänemark, Grossbritannien, den Niederlanden, Frankreich
 und Österreich sowie den durchschnittlichen Wechselkurs der Monate April bis
@@ -6198,6 +6197,9 @@ Frankreich und Österreich.386
 Übergangsbestimmungen zur Änderung vom 3. Dezember 2010387
 1 Die Versicherer müssen dem BAG das Anlagereglement innerhalb eines Jahres
 nach dem Inkrafttreten der Änderung vom 3. Dezember 2010 zur Kenntnis bringen.
+2 Sie müssen ihr Vermögen bis zum Jahresabschluss vom 31. Dezember 2011 nach
+
+den Artikeln 80–80i anlegen. Anlagen nach Artikel 80d Absatz 1 Buchstabe d müssen bis zum 31. Dezember 2015 nach den Artikeln 80–80i angelegt werden.
 
 386
 
@@ -6211,9 +6213,6 @@ Krankenversicherung. V
 
 832.102
 
-2 Sie müssen ihr Vermögen bis zum Jahresabschluss vom 31. Dezember 2011 nach
-
-den Artikeln 80–80i anlegen. Anlagen nach Artikel 80d Absatz 1 Buchstabe d müssen bis zum 31. Dezember 2015 nach den Artikeln 80–80i angelegt werden.
 3 Die Versicherer müssen Anlagen nach Artikel 80d Absatz 1 Buchstabe e, die bei
 
 Inkrafttreten der Änderung vom 3. Dezember 2010 bestehen, dem BAG innerhalb
@@ -6250,6 +6249,9 @@ In Bezug auf Island, Liechtenstein und Norwegen gilt bis zum Inkrafttreten der
 annahmestelle nach Artikel 59a Absatz 6 verfügen. Solange der Versicherer über
 keine zertifizierte Datenannahmestelle verfügt, ist eine systematische Weitergabe
 nach Artikel 59a Absatz 3 von medizinischen Angaben nur möglich, wenn diese
+direkt an den Vertrauensarzt oder die Vertrauensärztin nach Artikel 57 des Gesetzes
+übermittelt werden.
+
 388
 389
 390
@@ -6270,42 +6272,38 @@ AS 2012 4089
 
 Kranken- und Unfallversicherung
 
-direkt an den Vertrauensarzt oder die Vertrauensärztin nach Artikel 57 des Gesetzes
-übermittelt werden.
-2 Das Departement erlässt bis zum 31. Dezember 2014 für den ambulanten Bereich
+2 Bis zur Festlegung der für sie anwendbaren Klassifikationen durch das Departe-
 
-sowie die Bereiche Rehabilitation und Psychiatrie Bestimmungen zur Erhebung,
-Bearbeitung und Weitergabe der Diagnosen und Prozeduren und gibt die für die
-Codierung schweizweit anwendbaren Klassifikationen heraus. Bis zur Herausgabe
-der für sie anwendbaren Klassifikationen geben die Leistungserbringer im ambulanten Bereich sowie in den Bereichen Rehabilitation und Psychiatrie die Diagnosen
-und Prozeduren nach den in den anwendbaren Tarifverträgen vereinbarten Modalitäten und Codierungen weiter.
+ment (Art. 59abis) geben die Leistungserbringer im ambulanten Bereich sowie in den
+Bereichen Rehabilitation und Psychiatrie die Diagnosen und Prozeduren nach den in
+den anwendbaren Tarifverträgen vereinbarten Modalitäten und Codierungen weiter.394
 
-Übergangsbestimmung zur Änderung vom 8. Mai 2013394
+Übergangsbestimmung zur Änderung vom 8. Mai 2013395
 Artikel 65f gilt auch für Gesuche um Indikationserweiterung oder um Änderung
 oder Aufhebung einer Limitierung, welche beim Inkrafttreten dieser Änderung noch
 beim BAG hängig sind.
 
-Übergangsbestimmungen zur Änderung vom 29. November 2013395
+Übergangsbestimmungen zur Änderung vom 29. November 2013396
 1 Die von den Kantonen gestützt auf Artikel 2 Absatz 4bis ausgesprochenen Befreiungen bleiben bis zu ihrem Ablauf gültig.
 2 Für Leistungen, die vor dem 1. März 2014 erbracht werden, gilt Artikel 104 Ab-
 
-satz 2 Buchstabe c in der Fassung der Änderung vom 3. Dezember 2010396. Massgebend ist das Behandlungsdatum.
+satz 2 Buchstabe c in der Fassung der Änderung vom 3. Dezember 2010397. Massgebend ist das Behandlungsdatum.
 
 394
-395
-396
+
+Fassung gemäss Ziff. I der V vom 14. Nov. 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 4391).
+395 AS 2013 1353
+396 AS 2013 4523
+397 AS 2010 6161
 
 96
-
-AS 2013 1353
-AS 2013 4523
-AS 2010 6161
 
 832.102
 
 Krankenversicherung. V
 
-Anhang 1397
+Anhang 1398
 (Art. 71)
 
 Gebühren für Eintragungen in der Spezialitätenliste
@@ -6346,7 +6344,7 @@ g. Wiedererwägung
 2. Jahresgebühr pro aufgenommenes Arzneimittel und aufgeführte
 Packung
 
-397
+398
 
 30
 
@@ -6359,13 +6357,12 @@ Eingefügt durch Ziff. II der V vom 8. Mai 2013, in Kraft seit 1. Jan. 2014
 
 Kranken- und Unfallversicherung
 
-Anhang 2398
+Anhang 2399
 
 Aufhebung und Änderung von Verordnungen
 
 1. Es werden aufgehoben:
 
-398
 399
 400
 401
@@ -6374,49 +6371,50 @@ Aufhebung und Änderung von Verordnungen
 404
 405
 406
+407
 
 98
 
 a.
 
-Die Verordnung I vom 22. Dezember 1964399 über die Krankenversicherung
+Die Verordnung I vom 22. Dezember 1964400 über die Krankenversicherung
 betreffend das Rechnungswesen und die Kontrolle der vom Bund anerkannten Krankenkassen und Rückversicherungsverbände sowie die Berechnung
 der Bundesbeiträge;
 
 b.
 
-die Verordnung II vom 22. Dezember 1964400 über die Krankenversicherung
+die Verordnung II vom 22. Dezember 1964401 über die Krankenversicherung
 betreffend die Kollektivversicherung bei den vom Bund anerkannten Krankenkassen;
 
 c.
 
-die Verordnung III vom 15. Januar 1965401 über die Krankenversicherung
+die Verordnung III vom 15. Januar 1965402 über die Krankenversicherung
 betreffend die Leistungen der vom Bund anerkannten Krankenkassen und
 Rückversicherungsverbände;
 
 d.
 
-die Verordnung IV vom 15. Januar 1965402 über die Krankenversicherung
+die Verordnung IV vom 15. Januar 1965403 über die Krankenversicherung
 betreffend die Anerkennung kantonaler Befähigungsausweise der Chiropraktoren für die Krankenversicherung;
 
 e.
 
-die Verordnung V vom 2. Februar 1965403 über die Krankenversicherung
+die Verordnung V vom 2. Februar 1965404 über die Krankenversicherung
 betreffend die Anerkennung von Krankenkassen und Rückversicherungsverbänden sowie ihre finanzielle Sicherheit;
 
 f.
 
-die Verordnung VI vom 11. März 1966404 über die Krankenversicherung betreffend die Zulassung von medizinischen Hilfspersonen zur Betätigung für
+die Verordnung VI vom 11. März 1966405 über die Krankenversicherung betreffend die Zulassung von medizinischen Hilfspersonen zur Betätigung für
 die Krankenversicherung;
 
 g.
 
-die Verordnung VII vom 29. März 1966405 über die Krankenversicherung
+die Verordnung VII vom 29. März 1966406 über die Krankenversicherung
 betreffend die Zulassung von Laboratorien zur Betätigung für die Krankenversicherung;
 
 h.
 
-die Verordnung VIII vom 30. Oktober 1968406 über die Krankenversicherung betreffend die Auswahl von Arzneimitteln und Analysen;
+die Verordnung VIII vom 30. Oktober 1968407 über die Krankenversicherung betreffend die Auswahl von Arzneimitteln und Analysen;
 
 Ursprünglich Anhang.
 [AS 1964 1289, 1974 978, 1986 685, 1990 1675, 1991 609 2547, 1992 1738 Art. 18]
@@ -6436,13 +6434,13 @@ i
 
 832.102
 
-die Verordnung vom 22. November 1989407 über den Betrieb anderer Versicherungsarten durch anerkannte Krankenkassen.
+die Verordnung vom 22. November 1989408 über den Betrieb anderer Versicherungsarten durch anerkannte Krankenkassen.
 
 2.‒10.
-…408
+…409
 
-407
 408
+409
 
 [AS 1989 2430]
 Die Änderungen können unter AS 1995 3867 konsultiert werden.
