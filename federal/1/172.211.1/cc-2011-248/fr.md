@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/248"
 title: "Ordonnance du 20 avril 2011 sur l'organisation du Département fédéral des affaires étrangères (Org DFAE)"
 short: "Org DFAE"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/248/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-248-20130101-fr-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/248/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-248-20150101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des affaires étrangères
 172.211.1
 
 (Org DFAE)
-du 20 avril 2011 (Etat le 1er janvier 2013)
+du 20 avril 2011 (Etat le 1er janvier 2015)
 
 Le Conseil fédéral suisse,
 vu les art. 43, al. 2, et 47, al. 2, de la loi du 21 mars 1997 sur l’organisation
@@ -83,13 +83,13 @@ RS 172.010.1
 
 172.211.1
 
-Chancellerie fédérale et départements fédéraux
+Conseil fédéral et administration fédérale
 
 c.
 
 il est responsable de l’aide humanitaire de la Confédération et élabore, en
-collaboration avec le Département fédéral de l’économie (DFE), la politique
-de développement de la Confédération;
+collaboration avec le Département fédéral de l’économie, de la formation et
+de la recherche3, la politique de développement de la Confédération;
 
 d.
 
@@ -150,15 +150,21 @@ Art. 5
 1 Le Secrétariat général (SG-DFAE) exerce les fonctions définies à l’art. 42 LOGA
 
 et accomplit en particulier les tâches suivantes:
-a.
+
+3
 
 2
 
-il soutient le/la chef du DFAE dans ses activités de membre du Conseil fédéral et de chef de département;
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
 
-Organisation du DFAE
+Organisation du DFAE. O
 
 172.211.1
+
+a.
+
+il soutient le/la chef du DFAE dans ses activités de membre du Conseil fédéral et de chef de département;
 
 b.
 
@@ -226,15 +232,11 @@ c.
 dispose, en tant que représentant du/de la chef du DFAE, d’un pouvoir
 d’instruction étendu vis-à-vis des directeurs.
 
-d.3 est responsable pour les relations avec l’Union Européenne et assume les
+d.4 est responsable pour les relations avec l’Union Européenne et assume les
 tâches de surveillance y relatives au sein du département et les tâches de
 coordination pertinentes pour l’administration fédérale.
-3 Le Secrétariat d’Etat:
+4
 
-a.
-3
-
-développe les stratégies et les lignes directrices de la politique extérieure;
 Introduite par le ch. I 3 de l’O du 15 juin 2012 (Réorganisation des départements), en
 vigueur depuis le 1er janv. 2013 (RO 2012 3631).
 
@@ -242,7 +244,13 @@ vigueur depuis le 1er janv. 2013 (RO 2012 3631).
 
 172.211.1
 
-Chancellerie fédérale et départements fédéraux
+Conseil fédéral et administration fédérale
+
+3 Le Secrétariat d’Etat:
+
+a.
+
+développe les stratégies et les lignes directrices de la politique extérieure;
 
 b.
 
@@ -309,7 +317,8 @@ la politique des sanctions;
 c.
 
 elle participe, dans les organisations et enceintes internationales qui relèvent
-de la compétence d’autres départements, au traitement des questions politiques, des questions institutionnelles, des questions de personnel et des questions de budget;
+de la compétence d’autres départements, au traitement des questions politiques, des questions institutionnelles, des questions de personnel et des
+questions de budget;
 
 d.
 
@@ -317,19 +326,18 @@ elle traite les questions relatives au statut de la Suisse en tant qu’Etat hô
 d’organisations internationales et à la présence de ressortissants suisses dans
 les organisations internationales;
 
+Organisation du DFAE. O
+
 e.
-
-elle s’occupe de la politique de sécurité internationale et de désarmement,
-apporte son concours au contrôle des armements, soutient la direction du
-Département en matière de gestion de crises et gère un centre d’analyse, de
-documentation et de planification ainsi qu’un service historique.
-
-Organisation du DFAE
 
 Art. 8
 
 172.211.1
 
+elle s’occupe de la politique de sécurité internationale et de désarmement,
+apporte son concours au contrôle des armements, soutient la direction du
+Département en matière de gestion de crises et gère un centre d’analyse, de
+documentation et de planification ainsi qu’un service historique.
 Direction du droit international public
 
 1 La Direction du droit international public (DDIP) traite les questions juridiques se
@@ -395,27 +403,20 @@ compétence d’autres départements,
 2. questions juridiques relatives à la sécurité internationale et à la neutralité,
 3. droit diplomatique et consulaire.
 
+5
+
+172.211.1
 Art. 9
+
+Conseil fédéral et administration fédérale
 
 Direction du développement et de la coopération
 
 1 La Direction du développement et de la coopération (DDC) poursuit les objectifs
 
 fixés dans la loi fédérale du 19 mars 1976 sur la coopération au développement et
-l’aide humanitaire internationale4 et dans la loi fédérale du 24 mars 2006 sur la
-coopération avec les Etats d’Europe de l’Est5.
-4
-5
-
-RS 974.0
-RS 974.1
-
-5
-
-172.211.1
-
-Chancellerie fédérale et départements fédéraux
-
+l’aide humanitaire internationale5 et dans la loi fédérale du 24 mars 2006 sur la
+coopération avec les Etats d’Europe de l’Est6.
 2 A cet effet, elle élabore, en collaboration avec le Secrétariat d’Etat à l’économie
 
 (SECO) et le DFF, les lignes directrices de la contribution suisse à la coopération
@@ -425,7 +426,7 @@ cas de catastrophe à l’étranger.
 4 Elle gère le centre de compétence en contrats et marchés publics pour l’ensemble
 
 du DFAE.
-Art. 9a6
+Art. 9a7
 
 Direction des affaires européennes
 
@@ -468,10 +469,20 @@ Direction des ressources
 DFAE pour tout ce qui a trait aux ressources. Elle assure la disponibilité et le pilotage des ressources et fournit les prestations nécessaires à une gestion axée sur les
 résultats.
 2 Elle poursuit les objectifs suivants:
+5
+6
+7
 
 6
 
-6
+RS 974.0
+RS 974.1
+Introduit par le ch. I 3 de l’O du 15 juin 2012 (Réorganisation des départements), en
+vigueur depuis le 1er janv. 2013 (RO 2012 3631).
+
+Organisation du DFAE. O
+
+172.211.1
 
 a.
 
@@ -486,15 +497,9 @@ besoins de la politique extérieure et des Suisses à l’étranger;
 c.
 
 elle crée les conditions nécessaires à une gestion efficace et axée sur les
-résultats dans les représentations suisses à l’étranger en fournissant les serIntroduit par le ch. I 3 de l’O du 15 juin 2012 (Réorganisation des départements), en
-vigueur depuis le 1er janv. 2013 (RO 2012 3631).
-
-Organisation du DFAE
-
-172.211.1
-
-vices appropriés et en mettant à leur disposition des instruments de gestion
+résultats dans les représentations suisses à l’étranger en fournissant les services appropriés et en mettant à leur disposition des instruments de gestion
 et de contrôle opérationnel;
+
 d.
 
 elle soutient les représentations suisses à l’étranger dans l’accomplissement
@@ -511,9 +516,9 @@ logistique et de télématique;
 
 b.
 
-elle adopte, sous réserve de la compétence d’autres départements, des mesures propres à assurer la protection et la sécurité des collaborateurs, des biens
-matériels et des informations du DFAE en Suisse et à l’étranger, ainsi que le
-bon fonctionnement de l’administration dans l’ensemble du DFAE;
+elle adopte, sous réserve de la compétence d’autres départements, des mesures propres à assurer la protection et la sécurité des collaborateurs, des
+biens matériels et des informations du DFAE en Suisse et à l’étranger, ainsi
+que le bon fonctionnement de l’administration dans l’ensemble du DFAE;
 
 c.
 
@@ -535,6 +540,9 @@ la Centrale des voyages de la Confédération.
 5 La Centrale des voyages de la Confédération fournit notamment les prestations
 
 suivantes au profit ou sur mandat de la Confédération:
+
+8
+
 a.
 
 prestations de voyage dans le monde entier, en garantissant de bonnes conditions économiques;
@@ -546,9 +554,16 @@ l’expulsion de ressortissants étrangers;
 
 c.
 
-prestations de services dans le cadre de l’organisation de conférences.7
+prestations de services dans le cadre de l’organisation de conférences.8
 
+Nouvelle teneur selon le ch. I 3 de l’O du 15 juin 2012 (Réorganisation des départements), en vigueur depuis le 1er janv. 2013 (RO 2012 3631).
+
+7
+
+172.211.1
 Art. 11
+
+Conseil fédéral et administration fédérale
 
 Direction consulaire
 
@@ -556,8 +571,6 @@ Direction consulaire
 
 efficaces et tournées vers la clientèle.
 2 A cet effet, elle exerce les fonctions suivantes:
-
-7
 
 a.
 
@@ -570,24 +583,13 @@ b.
 elle aide les services consulaires à l’étranger à assurer leurs prestations,
 notamment en mettant des outils de travail adéquats à leur disposition;
 
-Nouvelle teneur selon le ch. I 3 de l’O du 15 juin 2012 (Réorganisation des départements), en vigueur depuis le 1er janv. 2013 (RO 2012 3631).
-
-7
-
-172.211.1
-
-Chancellerie fédérale et départements fédéraux
-
 c.
 
 elle fait office d’interface et de plateforme d’information entre les représentations à l’étranger et les interlocuteurs en Suisse et à l’étranger;
 
-d.
-
-elle s’occupe des cas de protection consulaire et défend les intérêts des Suisses de l’étranger, sous réserve de la compétence du Département fédéral de
-justice et police dans le domaine de l’assistance des Suisses de l’étranger et
-de l’enlèvement international d’enfants;
-
+d.9 elle s’occupe des cas de protection consulaire et défend les intérêts des
+Suisses de l’étranger sous réserve de la compétence du Département fédéral
+de justice et police dans le domaine de l’enlèvement international d’enfants;
 e.
 
 elle coordonne et optimise la coopération en matière de prestations consulaires au sein du DFAE, avec d’autres services fédéraux et organismes cantonaux, ainsi qu’avec des partenaires internationaux d’autres ministères des
@@ -612,8 +614,23 @@ DFAE, sont autorisés à traiter directement avec les autorités ou les administ
 
 buées à la Direction des ressources par l’art. 10.
 
-Section 5 …
-Art. 138
+9
+
+8
+
+Nouvelle teneur selon le ch. I 1 de l’O du 5 nov. 2014 (Transfert de l’unité «Aide sociale
+aux Suisses de l’étranger» du DFJP au DFAE), en vigueur depuis le 1er janv. 2015
+(RO 2014 3789).
+
+Organisation du DFAE. O
+
+Section 5
+
+172.211.1
+
+…
+
+Art. 1310
 
 Chapitre 3
 
@@ -623,25 +640,12 @@ Art. 14
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 29 mars 2000 sur l’organisation du Département fédéral des affaires étrangères9 est abrogée.
-8
-9
-
-8
-
-Abrogé par le ch. I 3 de l’O du 15 juin 2012 (Réorganisation des départements), avec
-effet au 1er janv. 2013 (RO 2012 3631).
-[RO 2000 1239, 2002 1155 2056, 2006 2625, 2008 6419 art. 8 ch. 2]
-
-Organisation du DFAE
-
+L’ordonnance du 29 mars 2000 sur l’organisation du Département fédéral des affaires étrangères11 est abrogée.
 Art. 15
-
-172.211.1
 
 Modification du droit en vigueur
 
-…10
+…12
 Art. 16
 
 Entrée en vigueur
@@ -649,7 +653,12 @@ Entrée en vigueur
 La présente ordonnance entre en vigueur le 15 mai 2011.
 
 10
+11
+12
 
+Abrogé par le ch. I 3 de l’O du 15 juin 2012 (Réorganisation des départements), avec
+effet au 1er janv. 2013 (RO 2012 3631).
+[RO 2000 1239, 2002 1155 2056, 2006 2625, 2008 6419 art. 8 ch. 2]
 La mod. peut être consultée au RO 2011 1631.
 
 9
@@ -658,4 +667,4 @@ La mod. peut être consultée au RO 2011 1631.
 
 10
 
-Chancellerie fédérale et départements fédéraux
+Conseil fédéral et administration fédérale

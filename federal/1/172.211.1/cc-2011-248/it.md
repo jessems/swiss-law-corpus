@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/248"
 title: "Ordinanza del 20 aprile 2011 sull'organizzazione del Dipartimento federale degli affari esteri (OOrg-DFAE)"
 short: "OOrg-DFAE"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/248/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-248-20130101-it-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/248/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-248-20150101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ degli affari esteri
 172.211.1
 
 (OOrg-DFAE)
-del 20 aprile 2011 (Stato 1° gennaio 2013)
+del 20 aprile 2011 (Stato 1° gennaio 2015)
 
 Il Consiglio federale svizzero,
 visti gli articoli 43 capoverso 2 e 47 capoverso 2 della legge del 21 marzo 19971
@@ -77,13 +77,13 @@ RS 172.010.1
 
 172.211.1
 
-Cancelleria federale e Dipartimenti federali
+Consiglio federale e Amministrazione federale
 
 c.
 
 è responsabile dell’aiuto umanitario della Confederazione ed elabora,
-d’intesa con il Dipartimento federale dell’economia (DFE), la politica di
-sviluppo della Svizzera;
+d’intesa con il Dipartimento federale dell’economia, della formazione e della
+ricerca3, la politica di sviluppo della Svizzera;
 
 d.
 
@@ -138,20 +138,25 @@ Art. 5
 1 La Segreteria generale (SG-DFAE) svolge le funzioni di cui all’articolo 42 LOGA
 e adempie segnatamente i seguenti compiti:
 
-2
-
 a.
 
+3
+
+2
+
 sostiene il capo del Dipartimento nella sua funzione di membro del Consiglio federale e di capo del DFAE;
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto
+dal 1° gen. 2013.
+
+Organizzazione del DFAE. O
+
+172.211.1
 
 b.
 
 pianifica, coordina, controlla e avvia gli affari del Dipartimento e segue in
 particolare gli affari interdipartimentali importanti;
-
-Organizzazione del DFAE
-
-172.211.1
 
 c.
 
@@ -210,15 +215,13 @@ c.
 dispone, come rappresentante del capo del DFAE, di un ampio potere di
 impartire istruzioni ai direttori;
 
-d.3 è responsabile per le relazioni con l’Unione europea e assume i relativi compiti di vigilanza in seno al Dipartimento e i pertinenti compiti di coordinamento per l’Amministrazione federale.
+d.4 è responsabile per le relazioni con l’Unione europea e assume i relativi compiti di vigilanza in seno al Dipartimento e i pertinenti compiti di coordinamento per l’Amministrazione federale.
 3 La Segreteria di Stato:
 
 a.
-
-3
+4
 
 sviluppa strategie e concetti di politica estera;
-
 Introdotta dal n. I 3 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in vigore
 dal 1° gen. 2013 (RU 2012 3631).
 
@@ -226,7 +229,7 @@ dal 1° gen. 2013 (RU 2012 3631).
 
 172.211.1
 
-Cancelleria federale e Dipartimenti federali
+Consiglio federale e Amministrazione federale
 
 b.
 
@@ -297,7 +300,7 @@ e.
 si occupa della politica internazionale in materia di sicurezza e disarmo, contribuisce al controllo degli armamenti, sostiene la direzione del Dipartimento
 nell’ambito della gestione delle crisi e gestisce un centro di analisi, documentazione e pianificazione, nonché un servizio storico.
 
-Organizzazione del DFAE
+Organizzazione del DFAE. O
 
 Art. 8
 
@@ -375,9 +378,9 @@ Direzione dello sviluppo e della cooperazione
 
 1 La Direzione dello sviluppo e della cooperazione (DSC) persegue gli obiettivi
 
-fissati nella legge federale del 19 marzo 19764 sulla cooperazione allo sviluppo e
+fissati nella legge federale del 19 marzo 19765 sulla cooperazione allo sviluppo e
 
-4
+5
 
 RS 974.0
 
@@ -385,9 +388,9 @@ RS 974.0
 
 172.211.1
 
-Cancelleria federale e Dipartimenti federali
+Consiglio federale e Amministrazione federale
 
-l’aiuto umanitario internazionali nonché nella legge federale del 24 marzo 20065
+l’aiuto umanitario internazionali nonché nella legge federale del 24 marzo 20066
 sulla cooperazione con gli Stati dell’Europa dell’Est.
 2 Nel perseguire questi obiettivi essa elabora, d’intesa con la Segreteria di Stato
 dell’economia (SECO) e con il DFF, il programma globale del contributo svizzero
@@ -397,7 +400,7 @@ alla cooperazione internazionale allo sviluppo.
 in caso di catastrofe all’estero.
 4 Essa dirige infine il centro di competenza Contratti e acquisti per tutto il DFAE.
 
-Art. 9a6
+Art. 9a7
 
 Direzione degli affari europei
 
@@ -439,8 +442,8 @@ DFAE per le questioni relative alle risorse. Essa assicura le risorse, le gestis
 fornisce le prestazioni necessarie per una gestione in funzione dei risultati.
 2 Persegue in merito i seguenti obiettivi:
 
-5
 6
+7
 
 6
 
@@ -461,7 +464,7 @@ RS 974.1
 Introdotto dal n. I 3 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in vigore
 dal 1° gen. 2013 (RU 2012 3631).
 
-Organizzazione del DFAE
+Organizzazione del DFAE. O
 
 d.
 
@@ -514,7 +517,7 @@ dell’espulsione di stranieri;
 
 c.
 
-prestazioni di servizi nell’ambito dell’organizzazione di conferenze.7
+prestazioni di servizi nell’ambito dell’organizzazione di conferenze.8
 
 Art. 11
 
@@ -527,7 +530,7 @@ efficienti e rispettose degli utenti.
 
 2 Nel perseguire questo obiettivo la Direzione consolare svolge le seguenti funzioni:
 
-7
+8
 
 a.
 
@@ -550,14 +553,10 @@ vigore dal 1° gen. 2013 (RU 2012 3631).
 
 172.211.1
 
-Cancelleria federale e Dipartimenti federali
+Consiglio federale e Amministrazione federale
 
-d.
-
-si occupa dei casi di protezione consolare, nonché delle questioni riguardanti
-gli Svizzeri all’estero; sono fatte salve le competenze del Dipartimento federale di giustizia e polizia nell’ambito dell’aiuto sociale agli Svizzeri
-all’estero e del rapimento internazionale di minori;
-
+d.9 si occupa dei casi di protezione consolare, nonché delle questioni riguardanti
+gli Svizzeri all’estero; sono fatte salve le competenze del Dipartimento federale di giustizia e polizia nell’ambito del rapimento internazionale di minori;
 e.
 
 coordina e ottimizza la collaborazione nella fornitura di prestazioni consolari
@@ -581,26 +580,31 @@ autorità e gli uffici esteri.
 delle risorse di cui all’articolo 10.
 
 Sezione 5: …
-Art. 138
+Art. 1310
 
 Capitolo 3: Disposizioni finali
 Art. 14
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 29 marzo 20009 sull’organizzazione del Dipartimento federale degli
-affari esteri è abrogata.
+L’ordinanza del 29 marzo 200011 sull’organizzazione del Dipartimento federale
+degli affari esteri è abrogata.
 
-8
 9
 
+10
+11
+
 8
 
+Nuovo testo giusta il n. I 1 dell’O del 5 nov. 2014 (adeguamento delle disposizioni legali
+in seguito al trasferimento del settore «Aiuto sociale agli Svizzeri all’estero» dal DFGP al
+DFAE), in vigore dal 1° gen. 2015 (RU 2014 3789).
 Abrogato dal n. I 3 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), con
 effetto dal 1° gen. 2013 (RU 2012 3631).
 [RU 2000 1239, 2002 1155 2055, 2006 2625, 2008 6419 art. 8 n. 2]
 
-Organizzazione del DFAE
+Organizzazione del DFAE. O
 
 Art. 15
 
@@ -608,14 +612,14 @@ Art. 15
 
 Modifica del diritto vigente
 
-…10
+…12
 Art. 16
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 15 maggio 2011.
 
-10
+12
 
 La mod. può essere consultata alla RU 2011 1631.
 
@@ -625,4 +629,4 @@ La mod. può essere consultata alla RU 2011 1631.
 
 10
 
-Cancelleria federale e Dipartimenti federali
+Consiglio federale e Amministrazione federale
