@@ -3,147 +3,265 @@ jurisdiction: "BL"
 number: "146.94"
 title: "Dienstordnung der Fachstelle Erwachsenenbildung"
 lang: "de"
-version: "2010-02-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/146.94/versions/1052/show_as_json"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/12273/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3081"
-format: "lexwork"
+format: "pdf"
 ---
+
+1
 
 146.94
 
-Dienstordnung<br>der Fachstelle Erwachsenenbildung
-
-Vom 19.01.2010 (Stand 01.02.2010)
+Dienstordnung
+der Fachstelle Erwachsenenbildung
+Vom 14. April 2015 (Stand 1. Januar 2015)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
-
-gestützt auf § 8 des Gesetzes vom 6. Juni 1983[^1] über die Organisation des Regierungsrates und der kantonalen Verwaltung (Verwaltungsorganisationsgesetz) und § 6 des Dekrets vom 6. Juni 1983[^2]) zum Verwaltungsorganisationsgesetz,
-
+gestützt auf § 8 des Gesetzes vom 6. Juni 19831) über die Organisation des
+Regierungsrates und der kantonalen Verwaltung (Verwaltungsorganisationsgesetz) und § 6 des Dekrets vom 6. Juni 19832) zum Verwaltungsorganisationsgesetz,
 beschliesst:
+§ 1
+Unterstellung
+1
+Die Fachstelle Erwachsenenbildung (FEBL) ist eine Dienststelle der Bildungs-, Kultur- und Sportdirektion (BKSD) und untersteht deren Vorsteherin
+oder Vorsteher.
+§ 2
+Aufgaben
+1
+Die FEBL hat folgende Aufgaben:
+a.
+Erstellung von Konzepten und Massnahmenkatalogen zuhanden politischer Instanzen;
+b.
+Förderung und Weiterentwicklung der Quartärstufe, mit Ausnahme der
+berufsorientierten Weiterbildung, als eigenständigen Bildungsbereich;
+c.
+subsidiäre Förderung des lebenslangen Lernens und des chancengleichen Zugangs zu Bildung;
+d.
+Informations- und Koordinationsfunktion von kantonal geförderter Weiterbildung im Bereich der nicht berufsorientierten Weiterbildung von Erwachsenen;
+e.
+Bereitstellung von Weiterbildungsangeboten im Schulbereich.
+2
+Im Fokus der Aufgaben b bis e der FEBL stehen strukturell benachteiligte Erwachsene und Bildungsthemen von hohem öffentlichem Interesse.
+§ 3
+Gliederung
+1
+Die FEBL gliedert sich in:
+a.
+die Dienststellenleitung;
+1) SGS 140, GS 28.436
+2) SGS 140.1, GS 28.448
 
-###### § 1 Unterstellung
+* Änderungstabellen am Schluss des Erlasses
 
-<sup>1</sup> Die Fachstelle Erwachsenenbildung (FEBL) ist eine Dienststelle der Bildungs-, Kultur- und Sportdirektion (Direktion) und untersteht deren Vorsteherin oder Vorsteher.
+GS 2015.025
 
-###### § 2 Aufgaben
+146.94
 
-<sup>1</sup> Der Dienststelle obliegt die Informations- und Koordinationsfunktion sowie die Förderung und fachliche Weiterentwicklung im gesamten Erwachsenenbildungsbereich des Kantons sowie die Koordination und Bereitstellung des Weiterbildungsangebotes im Schulbereich.
+2
+b.
 
-###### § 3 Dienststellenleitung
+c.
 
-<sup>1</sup> Die Dienststellenleitung führt die Dienststelle gemäss Leistungsauftrag der Dienststelle sowie den Führungsrichtlinien der Direktion.
+die Abteilungen
+1.
+Weiterbildung Schulbereich;
+2.
+Weiterbildung Quartärbereich;
+die Zentralen Dienste und die Kommunikation.
 
-<sup>2</sup> Zu den Aufgaben der Dienststellenleitung gehören insbesondere:
+§ 4
+Dienststellenleitung
+1
+Die Dienststellenleiterin oder der Dienststellenleiter führt die FEBL gemäss
+Leistungsauftrag der FEBL sowie den Führungsrichtlinien der BKSD.
+2
+Zu den Aufgaben der Dienststellenleiterin oder des Dienststellenleiters
+gehören insbesondere:
+a.
+Führung der FEBL, der Abteilungen, der Zentralen Dienste und der Kommunikation;
+b.
+Vertretung der FEBL nach aussen;
+c.
+Sicherstellung des Geschäftsverkehrs der FEBL;
+d.
+Beratung der Vorsteherin oder des Vorstehers der BKSD sowie der mit
+schulischen Themen befassten Dienststellen der BKSD in allen Fragen
+der Weiterbildung im Schulbereich sowie im Bereich der nicht berufsorientierten Erwachsenenbildung;
+e.
+Leitung der wichtigsten Projekte der Dienststelle im Schul- und Quartärbereich.
+3
+Bei Abwesenheit der Dienststellenleiterin oder des Dienststellenleiters übernimmt die Stellvertreterin oder der Stellvertreter deren Aufgaben mit allen dazu
+gehörenden Rechten und Pflichten.
+§ 5
+Abteilung Weiterbildung Schulbereich
+1
+Die Abteilung Weiterbildung Schulbereich hat insbesondere folgende Aufgaben:
+a.
+Entwicklung und Umsetzung von Weiterbildungsprojekten und Weiterbildungsangeboten im pädagogischen Bereich im Sinne des lebenslangen
+Lernens;
+b.
+Unterstützung von Leistungsempfangenden mit Fachwissen im Bereich
+der Weiterbildung sowie Kooperation und Koordination im Bereich schulische Weiterbildung auf kantonaler und interkantonaler Ebene;
+c.
+Erstellung des Weiterbildungsprogramms für Schulbeteiligte;
+d.
+nicht formalisierte Weiterbildung durch Beratung und Begleitung von Organisationsentwicklungsprozessen im schulischen Umfeld;
+e.
+Erteilung von Kostengutsprachen für schulbeteiligte Personen für externe
+Weiterbildungsveranstaltungen;
+f.
+inhaltliche und finanzielle Unterstützung für die Organisation und Durchführung der «Schulinternen Weiterbildung» (SCHIWE);
+* Änderungstabellen am Schluss des Erlasses
 
-- a. Führung der Dienststelle nach innen;
-- b. Vertretung der Dienststelle nach aussen;
-- c. Erlass der Stellenbeschriebe für die Mitarbeiterinnen und Mitarbeiter;
-- d. Verantwortung für das Budget der Dienststelle;
-- e. Verantwortung für Personalfragen.
+GS 2015.025
 
-<sup>3</sup> Die Dienststellenleitung berät die Direktion in allen Fragen der Erwachsenenbildung und der Weiterbildung im Schulbereich.
+3
 
-###### § 4 Organisation
+146.94
 
-<sup>1</sup> Die Dienststelle gliedert sich in folgende Ressorts:
+g.
 
-- a. Weiterbildungsmonitoring
-- b. Angebote
-- c. Projekte
-- d. Förderung
+Aufnahme und Zusammenstellung des Weiterbildungsbedarfs an Schulen
+im Kanton;
+Repräsentation und Mitarbeit in fachspezifischen Gremien auf kantonaler,
+regionaler und nationaler Ebene.
 
-<sup>2</sup> Den Ressortleitungen obliegen insbesondere folgende Aufgaben:
+h.
 
-- a. selbständige Führung ihrer Ressorts in fachlicher Hinsicht;
-- b. Führung der ihnen unterstellten Mitarbeiterinnen und Mitarbeiter.
+§ 6
+Abteilung Weiterbildung Quartärbereich
+1
+Die Abteilung Weiterbildung Quartärbereich hat insbesondere folgende Aufgaben:
+a.
+Förderung und Weiterentwicklung der Erwachsenenbildung mit Ausnahme der berufsorientierten Weiterbildung;
+b.
+subsidiäre finanzielle Förderung und Unterstützung von Massnahmen und
+Angeboten der Erwachsenenbildung sowie Förderung von Rahmenbedingungen und Förderstrukturen;
+c.
+Steuerung, Umsetzung und Weiterentwicklung der kantonalen Sprachförderung für erwachsene Migrantinnen und Migranten sowie Koordination
+der gesamten kantonalen Sprachförderung;
+d.
+Aufnahme von fachlichen und politischen Entwicklungen sowie Förderung
+von deren Umsetzung im kantonalen Kontext;
+e.
+Entwicklung von Konzepten und Massnahmenkatalogen zuhanden politischer oder umsetzender Instanzen;
+f.
+Ausarbeitung und Controlling von programmbezogenen Leistungsvereinbarungen und Projektvereinbarungen;
+g.
+Repräsentation und Mitarbeit in fachspezifischen Gremien auf kantonaler,
+regionaler und nationaler Ebene.
+§ 7
+Zentrale Dienste und Kommunikation
+1
+Die Zentralen Dienste und die Kommunikation haben insbesondere folgende
+Aufgaben:
+a.
+Unterstützung der FEBL in allen Belangen der Administration;
+b.
+Sachbearbeitung für die Kursteilnehmenden und Kursleitungen;
+c.
+Bewirtschaftung von Kursräumen;
+d.
+Verantwortung für die Funktionalität der technischen Einrichtungen und
+die Materialbewirtschaftung;
+e.
+Aufbereitung und Zurverfügungstellung von interner und externer Information und Kommunikation;
+f.
+situationsspezifische und adressatengerechte Aufbereitung von Information und Zurverfügungstellung von Information in geeigneten Formaten.
+§ 8
+Organigramm
+1
+Das Organigramm gemäss Anhang ist Bestandteil dieser Dienstordnung.
+* Änderungstabellen am Schluss des Erlasses
 
-###### § 5 Geschäftsleitung
+GS 2015.025
 
-<sup>1</sup> Die Dienststellenleitung bildet zusammen mit den Ressortleitungen die Geschäftsleitung.
+146.94
 
-<sup>2</sup> Der Geschäftsleitung obliegen insbesondere folgende Aufgaben:
+4
 
-- a. Beratung der Dienststellenleitung in Strategie- und Grundsatzfragen;
-- b. Beratung der Dienststellenleitung in finanziellen Belangen;
-- c. Planung und Koordination von ressortübergreifenden Projekten und Geschäften;
-- d. Vorschlag der Mitglieder für die Arbeitsgruppen zur Vernetzung.
+Änderungstabelle - Nach Beschluss
+Beschluss
 
-###### § 6 Organigramm
+Inkraft seit
 
-<sup>1</sup> Das Organigramm gemäss Anhang ist Bestandteil dieser Dienstordnung.
+Element
 
-###### § 7 Ressort Weiterbildungsmonitoring
+Wirkung
 
-<sup>1</sup> Das Ressort Weiterbildungsmonitoring hat insbesondere folgende Aufgaben:
+Publiziert mit
 
-- a. Systematische Beobachtung, Erhebung und Aufbereitung von Informationen und aktuellem Fachwissen zu Weiterbildung und Lebenslangem Lernen;
-- b. Beratung und Unterstützung der politischen Instanzen zu Fachfragen im Bereich Weiterbildung und Aufbereitung von Entscheidungsgrundlagen für die Weiterbildungspolitik und -planung, Ausarbeitung von Konzepten zu Rahmenbedingungen von Weiterbildung;
-- c. Öffentlichkeitsarbeit zu Weiterbildungspolitik, -entwicklungen und -angeboten für diverse Kundengruppen;
-- d. Unterhalt einer anwenderfreundlichen Internetseite;
-- e. Repräsentation und Mitarbeit in fachspezifischen Gremien auf regionaler, kantonaler und schweizerischer Ebene.
+14.04.2015
 
-###### § 8 Ressort Angebote
+01.01.2015
 
-<sup>1</sup> Das Ressort Angebote hat insbesondere folgende Aufgaben:
+Erlass
 
-- a. Bereitstellung von formalisierten und/oder fallspezifischen Weiterbildungsangeboten und Support in den Bereichen Weiterbildung Schule, Schulberatung, ICT Schulen (Informations- und Kommunikationstechnologien für Schulen);
-- b. Erstellung des Weiterbildungsprogramms für Schulbeteiligte zum Erwerb oder zur Weiterentwicklung unterschiedlichster Kompetenzen;
-- c. Vermittlung des methodisch-didaktischen Wissens zur Integration der Informations- und Kommunikationstechnologien im Unterricht sowie deren Support;
-- d. professionelle und situationsgerechte Beratung für Schulbeteiligte in Form von nicht formalisierter Weiterbildung bei strukturellen und inhaltlichen Entwicklungen;
-- e. Repräsentation und Mitarbeit in fachspezifischen Gremien auf regionaler, kantonaler und schweizerischer Ebene.
+Erstfassung
 
-<sup>2</sup> Die Ressortleitung obliegt der Dienststellenleitung.
+GS 2015.025
 
-###### § 9 Ressort Projekte
+* Änderungstabellen am Schluss des Erlasses
 
-<sup>1</sup> Das Ressort Projekte hat insbesondere folgende Aufgaben:
+GS 2015.025
 
-- a. Entwicklung und Leitung von Projekten in der Erwachsenenbildung und im pädagogischen Bereich;
-- b. Aufnahme von fachlichen und politischen Entwicklungen sowie Förderung von deren Umsetzung und Verknüpfung bezüglich der praktischen Bedürfnisse im kantonalen Kontext;
-- c. Entwicklung von entsprechenden Konzepten und Massnahmenkatalogen zuhanden politischer oder umsetzender Instanzen;
-- d. Erstellen von Weiterbildungskonzepten und Massnahmen aufgrund politischer Entscheide für die gezielte Weiterbildung von Schulbeteiligten;
-- e. Repräsentation und Mitarbeit in fachspezifischen Gremien auf kantonaler, regionaler und schweizerischer Ebene.
+146.94
 
-###### § 10 Ressort Förderung
+5
 
-<sup>1</sup> Das Ressort Förderung hat insbesondere folgende Aufgaben:
+Änderungstabelle - Nach Artikel
+Element
 
-- a. Initiierung, Begleitung und Unterstützung von Massnahmen zu gesellschaftlich relevanten Themen und der Förderung des Lebenslangen Lernens, Konzeption und Umsetzung gezielter Kampagnen zu aktuellen gesellschaftlichen Themen;
-- b. subsidiäre finanzielle Unterstützung von Angeboten, Projekten und Erwachsenenbildungs-Institutionen gemäss den kantonalen Förderkriterien und der Verordnung über die Weiterbildung;
-- c. Abschluss und Controlling von programmbezogenen Leistungsvereinbarungen und Projektvereinbarungen bis max. 50'000 Fr. Die Leistungs- und Projektvereinbarungen werden vor Vertragsabschluss der Rechtsabteilung und dem Controlling der Direktion zur Prüfung eingereicht;
-- d. Erteilung von Kostengutsprachen für Schulleitungen und Lehrpersonen für SCHIWE (Schulinterne Weiterbildung) und von externen Weiterbildungsveranstaltungen;
-- e. Repräsentation und Mitarbeit in fachspezifischen Gremien auf regionaler, kantonaler und schweizerischer Ebene.
+Beschluss
 
-###### § 11 Vernetzungsgremien
+Inkraft seit
 
-<sup>1</sup> Mit dem Ziel, den Austausch zu aktuellen Bildungsentwicklungen und dem daraus resultierenden Weiterbildungsbedarf zwischen den an Weiterbildung beteiligten Dienststellen und Schulstufenvertretungen sowie Wirtschaft und Weiterbildungsanbietenden zu fördern, kann die Dienststelle bei der Direktion Antrag auf Einsetzung von entsprechenden Arbeitsgruppen stellen. Die Dienststelle schlägt die Mitglieder für diese Arbeitsgruppen vor.
+Wirkung
 
-###### § 12 Aufhebung bisherigen Rechts
+Publiziert mit
 
-<sup>1</sup> Die Dienstordnung vom 9. September 2003[^3] der Fachstelle Erwachsenenbildung wird aufgehoben.
+Erlass
 
-###### § 13 Inkrafttreten
+14.04.2015
 
-<sup>1</sup> Diese Dienstordnung tritt am 1. Februar 2010 in Kraft.
+01.01.2015
 
-GS 37.0009
+Erstfassung
 
-# Anhänge
+GS 2015.025
 
-- [Anhang 1: Organigramm](https://bl.clex.ch/api/annex_document_dictionaries/652)
+* Änderungstabellen am Schluss des Erlasses
 
-# Änderungstabelle - Nach Beschlussdatum
+GS 2015.025
 
-| Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
-|---|---|---|---|---|
-| 19.01.2010 | 01.02.2010 | Erlass | Erstfassung | GS 37.0009 |
+Organigramm
+Leitung
 
-# Änderungstabelle - Nach Paragraf
+Kommunikation
 
-| Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
-|---|---|---|---|---|
-| Erlass | 19.01.2010 | 01.02.2010 | Erstfassung | GS 37.0009 |
+Weiterbildung
+Schulbereich
+-Weiterbildungsprogramm Schule
+-Schulberatung
+-SCHIWE
+-Intensivweiterbildung
+-Entwicklung
+-Expertenausbildung
+und –Netzwerk
+-Plattformen/Foren
 
-[^1]: GS 28.436, SGS 140
-[^2]: GS 28.448, SGS 140.1
-[^3]: GS 34.1179, SGS 146.94
+KV-Lernende
+
+Zentrale Dienste
+
+Weiterbildung
+Quartärbereich
+-Koordination/
+Kooperation
+-Entwicklung
+-Förderung
+-Sprachförderung
+
+Muttenz, 24.01.2014
+www.febl.ch
