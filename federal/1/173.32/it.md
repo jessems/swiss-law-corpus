@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/352"
 title: "Legge del 17 giugno 2005 sul Tribunale amministrativo federale (LTAF)"
 short: "LTAF"
 lang: "it"
-version: "2013-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/352/20130701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-352-20130701-it-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/352/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-352-20150101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul Tribunale amministrativo federale
 173.32
 
 (LTAF)
-del 17 giugno 2005 (Stato 1° luglio 2013)
+del 17 giugno 2005 (Stato 1° gennaio 2015)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 191a della Costituzione federale1,
@@ -128,7 +128,7 @@ e del Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 10
 Introdotto dal n. II 6 dell’all. alla L del 19 mar. 2010 sull’organizzazione delle autorità
 penali, in vigore dal 1° gen. 2011 (RU 2010 3267; FF 2008 7093).
 
-Tribunale amministrativo federale
+Tribunale amministrativo federale. L
 
 Art. 8
 
@@ -199,7 +199,7 @@ Art. 126
 5
 6
 
-Nuovo testo giusta il n. I 1 della LF del 16 mar. 2012 (Innalzamentodell’età massima dei
+Nuovo testo giusta il n. I 1 della LF del 16 mar. 2012 (Innalzamento dell’età massima dei
 giudici), in vigore dal 1° dic. 2012 (RU 2012 5647; FF 2011 7975 7993).
 Abrogato dal n. 4 dell’all. alla LF del 17 giu. 2011 (Richieste di soppressione
 dell’immunità), con effetto dal 5 dic. 2011 (RU 2011 4627; FF 2010 6497 6537).
@@ -285,7 +285,7 @@ e.
 la designazione delle corti e la nomina dei loro presidenti su proposta della
 Commissione amministrativa;
 
-Tribunale amministrativo federale
+Tribunale amministrativo federale. L
 
 173.32
 
@@ -454,7 +454,7 @@ b.
 
 la non entrata nel merito di impugnazioni manifestamente inammissibili.
 
-Tribunale amministrativo federale
+Tribunale amministrativo federale. L
 
 173.32
 
@@ -592,7 +592,7 @@ RS 172.010
 RS 152.3
 RS 711
 
-Tribunale amministrativo federale
+Tribunale amministrativo federale. L
 
 173.32
 
@@ -632,10 +632,7 @@ c.
 le decisioni in materia di salario al merito del personale federale, in quanto
 non concernano la parità dei sessi;
 
-d.
-
-l’approvazione dell’istituzione e gestione di una scuola universitaria professionale;
-
+d.16 ...
 e.
 
 le decisioni nel settore dell’energia nucleare concernenti:
@@ -644,13 +641,8 @@ le decisioni nel settore dell’energia nucleare concernenti:
 3. la chiusura di depositi geologici in profondità,
 4. la prova dello smaltimento;
 
-f.16 le decisioni in materia di rilascio o estensione di concessioni di infrastrutture
+f.17 le decisioni in materia di rilascio o estensione di concessioni di infrastrutture
 ferroviarie;
-
-14
-15
-16
-
 g.
 
 le decisioni dell’autorità indipendente di ricorso in materia radiotelevisiva;
@@ -659,9 +651,20 @@ h.
 
 le decisioni in materia di rilascio di concessioni per case da gioco.
 
+2 Il ricorso è inoltre inammissibile contro:
+
+14
+15
+16
+
+17
+
 Nuovo testo giusta il n. 4 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati
 finanziari, in vigore dal 1° feb. 2008 (RU 2008 5207; FF 2006 2625).
 RS 172.021
+Abrogata dal n. II 1 dell’all. alla LF del 30 set. 2011 sulla promozione e sul
+coordinamento del settore universitario svizzero, con effetto dal 1° gen. 2015
+(RU 2014 4103; FF 2009 3925).
 Nuovo testo giusta il n. I 3 della LF del 16 mar. 2012 sulla seconda fase della Riforma
 delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
 
@@ -670,8 +673,6 @@ delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 
 173.32
 
 Autorità giudiziarie federali
-
-2 Il ricorso è inoltre inammissibile contro:
 
 a.
 
@@ -694,24 +695,23 @@ a.
 del Consiglio federale e degli organi dell’Assemblea federale in materia di
 rapporti di lavoro del personale federale, compreso il rifiuto dell’autorizzazione a procedere penalmente;
 
-b.17 del Consiglio federale concernenti:
+b.18 del Consiglio federale concernenti:
 1. la destituzione di un membro del Consiglio della banca o della direzione generale o di un loro supplente secondo la legge del 3 ottobre
-200318 sulla Banca nazionale,
+200319 sulla Banca nazionale,
 2. la revoca di un membro del consiglio di amministrazione dell’Autorità
 federale di vigilanza sui mercati finanziari o l’approvazione dello scioglimento del rapporto di lavoro del direttore da parte del consiglio di
-amministrazione secondo la legge del 22 giugno 200719 sulla vigilanza
+amministrazione secondo la legge del 22 giugno 200720 sulla vigilanza
 dei mercati finanziari,
-3.20 il blocco di valori patrimoniali secondo la legge del 1° ottobre 201021
+3.21 il blocco di valori patrimoniali secondo la legge del 1° ottobre 201022
 sulla restituzione degli averi di provenienza illecita,
-4.22 il divieto di svolgere un’attività secondo la legge federale del 21 marzo
-199723 sulle misure per la salvaguardia della sicurezza interna,
-24
-5. la revoca di un membro del Consiglio d’istituto dell’Istituto federale di
-metrologia secondo la legge federale del 17 giugno 201125 sull’Istituto
-federale di metrologia;
-c.
+4.23 il divieto di svolgere un’attività secondo la legge federale del 21 marzo
+199724 sulle misure per la salvaguardia della sicurezza interna,
+5.25 la revoca di un membro del Consiglio d’istituto dell’Istituto federale di
+metrologia secondo la legge federale del 17 giugno 201126 sull’Istituto
+federale di metrologia,
+6.27 la revoca di un membro del consiglio di amministrazione dell’Autorità
+federale di sorveglianza dei revisori o l’approvazione dello sciogli-
 
-17
 18
 19
 20
@@ -720,11 +720,10 @@ c.
 23
 24
 25
+26
+27
 
 10
-
-del Tribunale penale federale in materia di rapporti di lavoro dei suoi giudici
-e del suo personale;
 
 Nuovo testo giusta il n. 4 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati
 finanziari, in vigore dal 1° feb. 2008 (RU 2008 5207; FF 2006 2625).
@@ -739,20 +738,30 @@ RS 120
 Introdotto dal n. 1 dell’art 26 della LF sull’Istituto federale di metrologia, in vigore dal
 1° gen. 2013 (RU 2011 6515; FF 2010 7073).
 RS 941.27
+Introdotta dal n. 2 dell’all. alla L del 20 giu. 2014 (Concentrazione della sorveglianza
+sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014
+4073; FF 2013 5901).
 
-Tribunale amministrativo federale
+Tribunale amministrativo federale. L
 
 173.32
 
-cbis.26 del Tribunale federale dei brevetti in materia di rapporti di lavoro dei suoi
+mento del rapporto di lavoro del direttore da parte del consiglio di
+amministrazione secondo la legge del 16 dicembre 200528 sui revisori;
+c.
+
+del Tribunale penale federale in materia di rapporti di lavoro dei suoi giudici
+e del suo personale;
+
+cbis.29 del Tribunale federale dei brevetti in materia di rapporti di lavoro dei suoi
 giudici e del suo personale;
-cter.27 dell’autorità di vigilanza sul Ministero pubblico della Confederazione concernenti i provvedimenti nei confronti dei membri del Ministero pubblico
+cter.30 dell’autorità di vigilanza sul Ministero pubblico della Confederazione concernenti i provvedimenti nei confronti dei membri del Ministero pubblico
 della Confederazione eletti dall’Assemblea federale plenaria che abbiano
 violato doveri d’ufficio;
-cquater.28 del procuratore generale della Confederazione in materia di rapporti di
+cquater.31 del procuratore generale della Confederazione in materia di rapporti di
 lavoro dei procuratori pubblici federali da lui nominati e del personale del
 Ministero pubblico della Confederazione;
-cquinquies.29 dell’autorità di vigilanza sul Ministero pubblico della Confederazione
+cquinquies.32 dell’autorità di vigilanza sul Ministero pubblico della Confederazione
 in materia di rapporti di lavoro del personale della sua segreteria;
 d.
 
@@ -781,21 +790,16 @@ i.
 delle autorità cantonali, in quanto una legge federale preveda che le loro
 decisioni sono impugnabili mediante ricorso dinanzi al Tribunale amministrativo federale.
 
-Art. 3430
+Art. 3433
 
-Sezione 2: Azione31
-Art. 35
-
-Principio
-
-Il Tribunale amministrativo federale giudica su azione in prima istanza:
-26
-27
 28
 29
 30
 31
+32
+33
 
+RS 221.302
 Introdotta dal n. 3 dell’all. alla LF del 20 mar. 2009 sul Tribunale federale dei brevetti, in
 vigore dal 1° gen. 2012 (RU 2010 513, 2011 2241; FF 2008 349).
 Introdotta dal n. II 6 dell’all. alla L del 19 mar. 2010 sull’organizzazione delle autorità
@@ -806,9 +810,6 @@ Introdotta dal n. II 6 dell’all. alla L del 19 mar. 2010 sull’organizzazione
 penali, in vigore dal 1° gen. 2011 (RU 2010 3267; FF 2008 7093).
 Abrogato dal n. II della LF del 21 dic. 2007 (Finanziamento ospedaliero), con effetto
 dal 1° gen. 2009 (RU 2008 2049; FF 2004 4903).
-Nuovo testo giusta il n. 4 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità
-federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207;
-FF 2006 2625).
 
 11
 
@@ -816,6 +817,12 @@ FF 2006 2625).
 
 Autorità giudiziarie federali
 
+Sezione 2: Azione34
+Art. 35
+
+Principio
+
+Il Tribunale amministrativo federale giudica su azione in prima istanza:
 a.
 
 le controversie derivanti da contratti di diritto pubblico sottoscritti dalla
@@ -825,15 +832,15 @@ b.
 
 le controversie concernenti raccomandazioni nel settore del diritto privato
 formulate dall’Incaricato della protezione dei dati (art. 29 cpv. 4 della LF del
-19 giu. 199232 sulla protezione dei dati);
+19 giu. 199235 sulla protezione dei dati);
 
 c.
 
 le controversie tra la Confederazione e la Banca nazionale concernenti le
 convenzioni sui servizi bancari e sulla distribuzione dell’utile;
 
-d.33 le domande di confisca di valori patrimoniali conformemente alla legge del
-1° ottobre 201034 sulla restituzione degli averi di provenienza illecita.
+d.36 le domande di confisca di valori patrimoniali conformemente alla legge del
+1° ottobre 201037 sulla restituzione degli averi di provenienza illecita.
 Art. 36
 
 Eccezione
@@ -841,7 +848,7 @@ Eccezione
 L’azione è inammissibile se un’altra legge federale deferisce la controversia a una
 delle autorità menzionate nell’articolo 33.
 
-Sezione 3:35
+Sezione 3:38
 Divergenze di opinione in materia di assistenza amministrativa
 e giudiziaria a livello nazionale
 Art. 36a
@@ -851,24 +858,18 @@ dica le divergenze di opinione in materia di assistenza amministrativa e giudizi
 tra autorità federali e tra autorità della Confederazione e dei Cantoni.
 2 I terzi non possono partecipare alla procedura
 
-Capitolo 3: Procedura
-Sezione 1: Disposizioni generali
-Art. 37
-
-Principio
-
-La procedura dinanzi al Tribunale amministrativo federale è retta dalla PA36, in
-quanto la presente legge non disponga altrimenti.
-
-32
-33
 34
-35
 
+35
 36
+37
+38
 
 12
 
+Nuovo testo giusta il n. 4 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità
+federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207;
+FF 2006 2625).
 RS 235.1
 Introdotta dal n. 1 dell’all. alla L del 1° ott. 2010 sulla restituzione degli averi di
 provenienza illecita, in vigore dal 1° feb. 2011 (RU 2011 275; FF 2010 2871).
@@ -876,17 +877,24 @@ RS 196.1
 Introdotta dal n. 4 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità federale
 di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207;
 FF 2006 2625).
-RS 172.021
 
-Tribunale amministrativo federale
-
-Art. 38
+Tribunale amministrativo federale. L
 
 173.32
 
+Capitolo 3: Procedura
+Sezione 1: Disposizioni generali
+Art. 37
+
+Principio
+
+La procedura dinanzi al Tribunale amministrativo federale è retta dalla PA39, in
+quanto la presente legge non disponga altrimenti.
+Art. 38
+
 Ricusazione
 
-Le disposizioni della legge del 17 giugno 200537 sul Tribunale federale concernenti
+Le disposizioni della legge del 17 giugno 200540 sul Tribunale federale concernenti
 la ricusazione si applicano per analogia alla procedura dinanzi al Tribunale amministrativo federale.
 Art. 39
 
@@ -907,7 +915,7 @@ Dibattimento
 
 1 Laddove si debbano giudicare diritti di carattere civile o accuse penali a tenore
 
-dell’articolo 6 paragrafo 1 della Convenzione del 4 novembre 195038 per la salvaguardia dei diritti dell’uomo e delle libertà fondamentali, il giudice dell’istruzione
+dell’articolo 6 paragrafo 1 della Convenzione del 4 novembre 195041 per la salvaguardia dei diritti dell’uomo e delle libertà fondamentali, il giudice dell’istruzione
 ordina un dibattimento pubblico:
 a.
 
@@ -915,7 +923,7 @@ ad istanza di parte; o
 
 b.
 
-qualora importanti interessi pubblici lo giustifichino.39
+qualora importanti interessi pubblici lo giustifichino.42
 
 2 Il presidente della corte o il giudice unico può ordinare un dibattimento pubblico
 
@@ -931,6 +939,22 @@ Deliberazione
 1 Di regola, il Tribunale amministrativo federale giudica mediante circolazione degli
 
 atti.
+39
+40
+41
+42
+
+RS 172.021
+RS 173.110
+RS 0.101
+Nella versione francese della L, il cpv. 1 non comporta nessuna struttura.
+
+13
+
+173.32
+
+Autorità giudiziarie federali
+
 2 Delibera oralmente se:
 
 a.
@@ -945,20 +969,7 @@ l’unanimità.
 3 Nei casi di cui al capoverso 2 lettera b, la deliberazione orale è pubblica se il
 presidente della corte lo ordina o se un giudice lo chiede.
 
-37
-38
-39
-
-RS 173.110
-RS 0.101
-Nella versione francese della L, il cpv. 1 non comporta nessuna struttura.
-
-13
-
-173.32
 Art. 42
-
-Autorità giudiziarie federali
 
 Pronuncia della sentenza
 
@@ -977,10 +988,10 @@ Sezione 2:
 Disposizioni particolari per i procedimenti promossi mediante azione
 Art. 44
 1 Se il Tribunale amministrativo federale giudica in prima istanza, la procedura è
-retta dagli articoli 3–73 e 79–85 della legge del 4 dicembre 194740 di procedura
+retta dagli articoli 3–73 e 79–85 della legge del 4 dicembre 194743 di procedura
 civile federale.
 2 Il Tribunale amministrativo federale accerta d’ufficio i fatti.
-3 Le tasse di giustizia e le spese ripetibili sono rette dagli articoli 63–65 PA41.42
+3 Le tasse di giustizia e le spese ripetibili sono rette dagli articoli 63–65 PA44.45
 
 Capitolo 4: Revisione, interpretazione e rettifica
 Sezione 1: Revisione
@@ -988,21 +999,13 @@ Art. 45
 
 Principio
 
-Gli articoli 121–128 della legge del 17 giugno 200543 sul Tribunale federale si
+Gli articoli 121–128 della legge del 17 giugno 200546 sul Tribunale federale si
 applicano per analogia alla revisione delle sentenze del Tribunale amministrativo
 federale.
-Art. 46
-
-Rapporto con il ricorso
-
-Le censure che avrebbero potuto essere sollevate in un ricorso contro la sentenza del
-Tribunale amministrativo federale non possono essere fatte valere in una domanda di
-revisione.
-
-40
-41
-42
 43
+44
+45
+46
 
 14
 
@@ -1012,20 +1015,27 @@ Introdotto dal n. 2 dell’all. alla L del 1° ott. 2010 sulla restituzione degl
 provenienza illecita, in vigore dal 1° feb. 2011 (RU 2011 275; FF 2010 2871).
 RS 173.110
 
-Tribunale amministrativo federale
+Tribunale amministrativo federale. L
 
-Art. 47
+Art. 46
 
 173.32
+
+Rapporto con il ricorso
+
+Le censure che avrebbero potuto essere sollevate in un ricorso contro la sentenza del
+Tribunale amministrativo federale non possono essere fatte valere in una domanda di
+revisione.
+Art. 47
 
 Domanda di revisione
 
 Per il contenuto, la forma, il miglioramento e il completamento della domanda di
-revisione è applicabile l’articolo 67 capoverso 3 PA44.
+revisione è applicabile l’articolo 67 capoverso 3 PA47.
 
 Sezione 2: Interpretazione e rettifica
 Art. 48
-1 L’articolo 129 della legge del 17 giugno 200545 sul Tribunale federale si applica
+1 L’articolo 129 della legge del 17 giugno 200548 sul Tribunale federale si applica
 
 per analogia all’interpretazione e alla rettifica delle sentenze del Tribunale amministrativo federale.
 2 Dall’interpretazione o dalla rettifica decorre nuovamente un eventuale termine di
@@ -1044,23 +1054,11 @@ federali che, nonostante siano in contraddizione con la presente legge, non sono
 modificate formalmente dalla stessa.
 Art. 50
 
-Coordinamento con la legge del 18 marzo 200546 sulle dogane
+Coordinamento con la legge del 18 marzo 200549 sulle dogane
 (nuova legge sulle dogane)
-
-…47
-Art. 51
-
-Coordinamento con il decreto federale del 17 dicembre 200448
-che approva e traspone nel diritto svizzero gli accordi bilaterali con
-l’UE per l’associazione della Svizzera alla normativa di Schengen e
-Dublino, art. 3 n. 7 (art. 182 cpv. 2 della LF del 14 dic. 199049
-sull’imposta federale diretta, LIFD)
 
 …50
 
-44
-45
-46
 47
 48
 49
@@ -1070,21 +1068,28 @@ RS 172.021
 RS 173.110
 RS 631.0
 La mod. può essere consultata alla RU 2006 2197.
-RS 362
-RS 642.11
-La mod. può essere consultata alla RU 2006 2197.
 
 15
 
 173.32
-Art. 52
 
 Autorità giudiziarie federali
 
-Coordinamento con la legge del 17 dicembre 200451 sulla
+Art. 51
+
+Coordinamento con il decreto federale del 17 dicembre 200451
+che approva e traspone nel diritto svizzero gli accordi bilaterali con
+l’UE per l’associazione della Svizzera alla normativa di Schengen e
+Dublino, art. 3 n. 7 (art. 182 cpv. 2 della LF del 14 dic. 199052
+sull’imposta federale diretta, LIFD)
+
+…53
+Art. 52
+
+Coordinamento con la legge del 17 dicembre 200454 sulla
 sorveglianza degli assicuratori (nuova LSA)
 
-…52
+…55
 Art. 53
 
 Disposizioni transitorie
@@ -1105,29 +1110,34 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà a referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 200753
+Data dell’entrata in vigore: 1° gennaio 200756
 
 51
 52
 53
+54
+55
+56
 
 16
 
+RS 362
+RS 642.11
+La mod. può essere consultata alla RU 2006 2197.
 RS 961.01
 La mod. può essere consultata alla RU 2006 2197.
 Art. 1 lett. b dell’O del 1° mar. 2006 (RU 2006 1069).
 
-Tribunale amministrativo federale
+Tribunale amministrativo federale. L
 
 173.32
 Allegato
 (art. 49 cpv. 1)
 
 Modifica del diritto vigente
-Gli atti normativi qui appresso sono modificati come segue:
-…54
+…57
 
-54
+57
 
 Le mod. possono essere consultate alla RU 2006 2197.
 
