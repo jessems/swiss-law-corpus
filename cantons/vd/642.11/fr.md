@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "642.11"
 title: "LOI sur les impôts directs cantonaux"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/113470/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/113531/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20913"
 format: "pdf"
 ---
 
-Adopté le 04.07.2000, entrée en vigueur le 01.01.2001 - Etat au 01.01.2014 (en vigueur)
+Adopté le 04.07.2000, entrée en vigueur le 01.01.2001 - Etat au 01.01.2015 (en vigueur)
 
 LOI
 sur les impôts directs cantonaux
@@ -415,7 +415,7 @@ SECTION II
 PRODUIT DE L'ACTIVITÉ LUCRATIVE DÉPENDANTE
 
 Art. 20
-Principe 26
+Principe 26, 30
 1
 Sont imposables tous les revenus provenant d'une activité exercée dans le cadre de rapports de travail, qu'elle soit régie
 par le droit privé ou par le droit public, y compris les revenus accessoires, tels que les indemnités pour prestations
@@ -427,8 +427,11 @@ appréciables en argent.
 
 L. impôts directs cantonaux
 
-2
+1bis
 
+Quel que soit leur montant, les frais de formation et de perfectionnement à des fins professionnelles assumés par
+l’employeur, frais de reconversion compris, ne constituent pas des avantages appréciables en argent au sens de l’alinéa 1.
+2
 Les versements de capitaux provenant d'une institution de prévoyance en relation avec une activité dépendante et les
 versements de capitaux analogues versés par l'employeur sont imposables d'après les dispositions de l'article 49.
 Art. 20a
@@ -502,15 +505,16 @@ indépendante est différée jusqu'à l'aliénation de l'immeuble.
 2
 L'affermage d'une exploitation commerciale n'est considéré comme un transfert dans la fortune privée qu'à la demande du
 contribuable.
-3
-Lorsque, en cas de partage successoral, seule une partie des héritiers poursuit l'exploitation commerciale, ceux-ci peuvent
-demander que l'imposition des réserves latentes soit différée jusqu'à la réalisation ultérieure, pour autant que les valeurs
-déterminantes pour l'impôt sur le revenu soient reprises.
 
 Impôts cantonaux sur le revenu et la fortune
 
 642.11
 
+3
+
+Lorsque, en cas de partage successoral, seule une partie des héritiers poursuit l'exploitation commerciale, ceux-ci peuvent
+demander que l'imposition des réserves latentes soit différée jusqu'à la réalisation ultérieure, pour autant que les valeurs
+déterminantes pour l'impôt sur le revenu soient reprises.
 Art. 21b
 Imposition partielle des revenus produits par les participations commerciales 15
 1
@@ -577,15 +581,16 @@ capitaux ou d'une société coopérative.
 2
 Le produit de la vente de droits de souscription ne fait pas partie du rendement de la fortune, à condition que les droits
 patrimoniaux appartiennent à la fortune privée du contribuable.
-3
-Le remboursement d'apports, d'agios et de versements supplémentaires effectués par les détenteurs des droits de
-participation après le 31 décembre 1996 est traité de la même manière que le remboursement du capital-actions ou du
-capital social.
 
 642.11
 
 L. impôts directs cantonaux
 
+3
+
+Le remboursement d'apports, d'agios et de versements supplémentaires effectués par les détenteurs des droits de
+participation après le 31 décembre 1996 est traité de la même manière que le remboursement du capital-actions ou du
+capital social.
 Art. 23a
 Cas particuliers9
 1
@@ -667,14 +672,14 @@ Art. 27
 Autres revenus29
 1
 Sont également imposables :
-a. tout revenu acquis en lieu et place du revenu d'une activité lucrative ;
-b. les sommes uniques ou périodiques obtenues à la suite de décès, de dommages corporels permanents ou d'atteinte
-durable à la santé ;
 
 Impôts cantonaux sur le revenu et la fortune
 
 642.11
 
+a. tout revenu acquis en lieu et place du revenu d'une activité lucrative ;
+b. les sommes uniques ou périodiques obtenues à la suite de décès, de dommages corporels permanents ou d'atteinte
+durable à la santé ;
 c. les indemnités obtenues lors de la cessation d'une activité ou de la renonciation à l'exercice de celle-ci ;
 d. les indemnités obtenues en échange de la renonciation à l'exercice d'un droit ;
 e. les gains de loterie et d'autres institutions semblables de plus de 1'000 francs, à l'exception des gains provenant des
@@ -735,21 +740,20 @@ SECTION II
 ACTIVITÉ LUCRATIVE DÉPENDANTE
 
 Art. 30
-Activité lucrative dépendante
+Activité lucrative dépendante30
 1
 Les frais professionnels qui peuvent être déduits sont :
 a. les frais de transport nécessaires du contribuable de son domicile à son lieu de travail, à la condition qu'ils ne soient
 pas remboursés par l'employeur ;
 b. les frais supplémentaires résultant des repas pris hors du domicile et du travail par équipes ;
-c. les autres frais indispensables à l'exercice de la profession ;
-d. les frais de perfectionnement et de reconversion professionnels en rapport avec l'activité exercée.
 
 642.11
 
 L. impôts directs cantonaux
 
+c. les autres frais indispensables à l'exercice de la profession ; l'article 37, alinéa 1, lettre 1 est réservé ;
+d. ...
 2
-
 Les frais professionnels mentionnés à l'alinéa 1, lettres a à c, sont estimés forfaitairement, sur la base de tarifs établis par
 le Département des finances; dans les cas de l'alinéa 1, lettres a et c, le contribuable peut justifier des frais plus élevés.
 
@@ -758,7 +762,7 @@ SECTION III
 ACTIVITÉ LUCRATIVE INDÉPENDANTE
 
 Art. 31
-En général
+En général30
 1
 Les contribuables exerçant une activité lucrative indépendante peuvent déduire les frais qui sont justifiés par l'usage
 commercial ou professionnel.
@@ -768,8 +772,11 @@ a. les amortissements et les provisions au sens des articles 32 et 33 ;
 b. les pertes effectives sur des éléments de la fortune commerciale, à condition qu'elles aient été comptabilisées ;
 c. les versements à des institutions de prévoyance en faveur du personnel de l'entreprise, à condition que toute
 utilisation contraire à leur but soit exclue ;
-d. les intérêts des dettes commerciales ainsi que les intérêts versés sur les participations visées à l'article 21, alinéa 2.
+d. les intérêts des dettes commerciales ainsi que les intérêts versés sur les participations visées à l'article 21, alinéa 2 ;
+e. les frais de formation et de perfectionnement à des fins professionnelles du personnel de l'entreprise, frais de
+reconversion compris.
 3
+
 Ne sont pas déductibles les commissions occultes, au sens du droit pénal suisse, qui ont été versées à des agents publics
 suisses ou étrangers.
 Art. 32
@@ -823,7 +830,11 @@ l'entreprise à l'intérieur de la Suisse.
 4
 L'article 6, alinéas 4 et 5, demeure réservé.
 
+Impôts cantonaux sur le revenu et la fortune
+
 SECTION IV
+
+642.11
 
 DÉDUCTIONS LIÉES À LA FORTUNE
 
@@ -834,11 +845,6 @@ Le contribuable peut déduire de son revenu :
 a. les frais d'administration par des tiers de sa fortune mobilière privée et les impôts à la source étrangers qui ne
 peuvent être ni remboursés ni imputés ;
 b. les frais nécessaires à l'entretien de ses immeubles privés, les frais de remise en état d'immeubles acquis récemment,
-
-Impôts cantonaux sur le revenu et la fortune
-
-642.11
-
 les primes d'assurances qui les concernent et les frais d'administration par des tiers. Le Conseil d'Etat détermine dans
 quelle mesure les investissements destinés à économiser l'énergie et à ménager l'environnement peuvent être
 assimilés aux frais d'entretien A.
@@ -855,7 +861,7 @@ SECTION V
 DÉDUCTIONS GÉNÉRALES
 
 Art. 37
-Déductions générales 4, 8, 15, 21, 29
+Déductions générales 4, 8, 15, 21, 29, 30
 1
 Sont déduits du revenu :
 a. les intérêts passifs privés à concurrence du rendement imposable de la fortune au sens des articles 23, 23a et 24,
@@ -893,6 +899,11 @@ requises.
 h. les frais provoqués par la maladie et les accidents du contribuable ou d'une personne à l'entretien de laquelle il subvient,
 lorsque le contribuable supporte lui-même ces frais et que ceux-ci excèdent 5% du revenu net diminué des déductions
 prévues aux articles 37, alinéa 1, lettre k, 39, 40 et 42 ;
+
+642.11
+
+L. impôts directs cantonaux
+
 hbis : les frais liés au handicap du contribuable ou d'une personne à l'entretien de laquelle il subvient lorsque le
 contribuable ou cette personne est handicapée au sens de la Loi fédérale du 13 décembre 2002 sur l'égalité pour les
 handicapés et que le contribuable supporte lui-même les frais ;
@@ -900,11 +911,6 @@ i. les dons en espèce et sous forme d'autres valeurs patrimoniales à des perso
 sont exonérées de l'impôt en raison de leur but de service public ou de pure utilité publique (art.90, al.1, let. g), jusqu'à
 concurrence de 20% du revenu net diminué des déductions prévues aux articles 37, alinéa 1, lettre k, 39, 40 et 42 à
 condition que ces dons s'élèvent au moins à 100 francs par année fiscale. Les dons en faveur de la Confédération, des
-
-642.11
-
-L. impôts directs cantonaux
-
 cantons, des communes et de leurs établissements (art.90, al.1, let. a à c) sont déductibles dans la même mesure ;
 j. les cotisations et les versements à concurrence d'un montant de 10'000 francs en faveur d'un parti politique, à l'une des
 conditions suivantes :
@@ -914,7 +920,12 @@ politiques,
 3. avoir obtenu au moins 3% des voix lors des dernières élections au parlement d'un canton ;
 k. un montant de 7'000 francs au maximum pour chaque enfant dont la garde est assurée par un tiers, si l'enfant a moins
 de 14 ans et vit dans le mêmeménage que le contribuable assurant son entretien et si les frais de garde, documentés, ont un
-lien de causalité direct avec l'activité lucrative, la formation ou l'incapacité de gain du contribuable.
+lien de causalité direct avec l'activité lucrative, la formation ou l'incapacité de gain du contribuable ;
+l. les frais de formation et de perfectionnement à des fins professionnelles, frais de reconversion compris, jusqu'à
+concurrence de 12'000 francs pour autant que le contribuable remplisse l'une des conditions suivantes :
+1. il est titulaire d'un diplôme du degré secondaire II,
+2. il a atteint l'âge de 20 ans et suit une formation visant à l'obtention d'un dimplôme autre qu'un premier diplôme du
+degré secondaire II.
 2
 
 Lorsque les époux vivent en ménage commun, un montant de 1'500 francs est déduit du produit du travail qu'obtient l'un
@@ -930,12 +941,12 @@ SECTION VI
 FRAIS ET DÉPENSES NON DÉDUCTIBLES
 
 Art. 38
-Frais et dépenses non déductibles
+Frais et dépenses non déductibles30
 1
 Ne peuvent être déduits les autres frais et dépenses, en particulier :
 a. les frais d'entretien du contribuable et de sa famille, y compris les dépenses privées résultant de sa situation
 professionnelle ;
-b. les frais de formation professionnelle ;
+b. ...
 c. les dépenses affectées au remboursement des dettes ;
 d. les frais d'acquisition, de production ou d'amélioration d'éléments de fortune ;
 e. les impôts directs de la Confédération, des cantons et des communes ainsi que les impôts étrangers analogues.
@@ -962,6 +973,11 @@ Déduction pour personne à charge
 Une déduction de 2'900 francs est accordée au contribuable qui pourvoit à l'entretien d'une personne incapable de subvenir
 seule à ses besoins, pour autant que l'aide atteigne au moins ce montant et qu'aucun abattement ne soit accordé en
 application des articles 37, alinéa 1, lettre c et 43.
+
+Impôts cantonaux sur le revenu et la fortune
+
+642.11
+
 Art. 41 15, 21 …
 Art. 42
 Déduction pour contribuable modeste 7, 21
@@ -980,13 +996,7 @@ Déduction supplémentaire pour couples mariés et familles monoparentales 15, 2
 1
 Une déduction supplémentaire est accordée aux époux vivant en ménage commun et aux contribuables visés à l'article 43,
 alinéa 2, lettre c.
-
-Impôts cantonaux sur le revenu et la fortune
-
-642.11
-
 2
-
 Pour les revenus nets ne dépassant pas 116'000 francs, la déduction supplémentaire se monte à :
 - 1'300 francs pour les couples mariés
 - 2'700 francs pour les famille monoparentales (art. 43, al. 2, let. c)
@@ -1040,8 +1050,11 @@ Le Conseil d'Etat arrête les dispositions réglant la répartition des déducti
 42, alinéa 2 in fine entre les père et mère imposés séparément lorsqu'aucune contribution pour l'entretien de l'enfant n'est
 déductible A.
 
+642.11
 Chapitre V
 SECTION I
+
+L. impôts directs cantonaux
 
 Calcul de l'impôt
 BARÈME
@@ -1051,11 +1064,6 @@ Arrondis
 1
 Pour le calcul du revenu imposable et du revenu déterminant pour le taux d'imposition, les fractions inférieures à 100
 francs sont abandonnées.
-
-642.11
-
-L. impôts directs cantonaux
-
 Art. 47
 Taux d'imposition 3
 1
@@ -1125,7 +1133,11 @@ d'imposition. Le quotient familial des époux sans enfant (art. 43) leur est app
 5
 Les époux qui vivent en ménage commun répondent solidairement du montant global de l'impôt (art. 14, al. 1).
 
+Impôts cantonaux sur le revenu et la fortune
+
 TITRE III
+
+642.11
 
 IMPÔT SUR LA FORTUNE
 1
@@ -1138,11 +1150,6 @@ L'impôt sur la fortune est perçu sur la fortune nette.
 La fortune grevée d'usufruit est imposable auprès de l'usufruitier.
 3
 Le mobilier de ménage et les objets personnels d'usage courant ne sont pas imposés.
-
-Impôts cantonaux sur le revenu et la fortune
-
-642.11
-
 Art. 51
 Dettes
 1
@@ -1208,6 +1215,11 @@ Fortune non imposable
 1
 La fortune nette n'est pas imposable lorsque son montant n'atteint pas 50'000 francs; ce montant est doublé pour les époux
 vivant en ménage commun.
+
+642.11
+
+L. impôts directs cantonaux
+
 Art. 59
 Taux d'imposition
 1
@@ -1223,14 +1235,9 @@ Chaque contribuable bénéficie du taux d'imposition des catégories inférieure
 3
 Pour le calcul de la fortune imposable, les fractions inférieures à 1'000 francs sont abandonnées.
 
-642.11
-
 TITRE IV
 
-L. impôts directs cantonaux
-
 COMPENSATION DES EFFETS DE LA PROGRESSION À FROID
-
 Art. 60
 Compensation des effets de la progression à froid 1, 21, 27
 1
@@ -1244,7 +1251,6 @@ L'adaptation correspond à l'augmentation de l'indice suisse des prix à la cons
 jusqu'au 30 juin de l'année précédant la période fiscale. La compensation est exclue si le renchérissement est négatif.
 L'adaptation qui a lieu après un renchérissement négatif se fait sur la base de l'indice déterminant lors de la dernière
 compensation.
-
 TITRE V
 
 IMPÔT SUR LES GAINS IMMOBILIERS
@@ -1288,7 +1294,13 @@ Aliénation
 1
 Constitue une aliénation imposable tout acte qui transfère la propriété d'un immeuble, telle que la vente, l'expropriation ou
 la cession d'une part de propriété commune.
+
+Impôts cantonaux sur le revenu et la fortune
+
+642.11
+
 2
+
 Sont assimilés à l'aliénation de tout ou partie de l'immeuble :
 a. son transfert de la fortune privée du contribuable dans sa fortune commerciale, ainsi que son apport à une société de
 personnes;
@@ -1302,17 +1314,11 @@ manière durable et importante et qu'elles donnent lieu à une indemnité, ainsi
 servitudes contre une indemnité;
 f. tout acte qui a pour effet de transférer à un tiers le pouvoir de disposition réel et économique de tout ou partie de
 l'immeuble.
-
-Impôts cantonaux sur le revenu et la fortune
-
-642.11
-
 3
-
 Sont considérées comme sociétés immobilières les personnes morales qui ont pour activité principale la construction,
 l'exploitation, l'achat ou la vente d'immeubles.
 Art. 65
-Report d'imposition 1
+Report d'imposition 1, 30
 1
 L'imposition est différée :
 a. en cas de transfert de propriété par succession (dévolution d'hérédité, partage successoral, legs), avancement d'hoirie
@@ -1332,8 +1338,8 @@ f. en cas d'aliénation de l'habitation (immeuble ou part d'immeuble) ayant dura
 propre usage de l'aliénateur, dans la mesure où le produit ainsi obtenu est affecté, dans un délai approprié, à
 l'acquisition ou à la construction en Suisse d'une habitation servant au même usage.
 2
-La soulte ou le produit de l'aliénation non réinvesti, dans les cas prévus sous lettres d à f, sont entièrement imposables
-dans la mesure où ils représentent un gain.
+Le produit de l’aliénation non réinvesti, dans les cas prévus sous lettres e et f, est entièrement imposable dans la mesure
+où il représente un gain.
 3
 Lorsque l'immeuble acquis en remploi (al. 1, let. e et f) est sis à l'extérieur du canton et qu'il est aliéné ultérieurement, les
 gains qui ont fait l'objet d'une imposition différée dans le canton sont soumis à l'impôt.
@@ -1364,27 +1370,32 @@ contribuable n'est pas tenu de rembourser sont déduites du prix d'acquisition a
 Est déterminante pour le calcul de la durée de possession la date de l'acte juridique en vertu duquel l'immeuble est
 transféré au Registre foncier ou celle de l'acte ou du fait qui donne lieu au transfert économique de l'immeuble selon
 l'article 64, alinéa 2.
-Art. 68
-Calcul du gain en cas de report d'imposition 12
-1
-En cas d'aliénation d'immeuble acquis lors d'une opération dont l'imposition a été différée selon l'article 65, alinéa 1,
-lettres a à c, le précédent transfert imposé est déterminant pour fixer le prix d'acquisition et la durée de possession.
-L'article 67, alinéa 3, s'applique aux gains dont l'imposition a été différée, selon l'article 65, alinéa 1, lettre c.
-2
-En cas d'aliénation d'un immeuble acquis lors d'une opération dont l'imposition a été différée selon l'article 65, alinéa 1,
-lettres d à f, le prix d'acquisition de l'immeuble cédé lors de l'opération est déterminant pour fixer le prix d'acquisition de
-l'immeuble aliéné. Pour le gain dont l'imposition a été différée, la durée de possession se calcule à partir de la dernière
-aliénation imposée. Le gain réalisé sur l'immeuble acquis en remplacement est imposé selon la durée de possession de cet
-immeuble.
-3
-Lorsque le contribuable invoque comme prix d'acquisition l'estimation fiscale en vertu de l'article 67, alinéa 2, LI, le gain
-immobilier imposable sera au moins égal à celui dont l'imposition a été différée selon l'article 65, alinéa 1, lettres a, b, d, e
-et f.
 
 642.11
 
 L. impôts directs cantonaux
 
+Art. 68
+Calcul du gain en cas de report d'imposition 12, 30
+1
+En cas d'aliénation d'immeuble acquis lors d'une opération dont l'imposition a été différée selon l'article 65, alinéa 1,
+lettres a à c, le précédent transfert imposé est déterminant pour fixer le prix d'acquisition et la durée de possession.
+L'article 67, alinéa 3, s'applique aux gains dont l'imposition a été différée, selon l'article 65, alinéa 1, lettre c.
+1bis
+En cas d’aliénation d’immeuble acquis lors d’une opération dont l'imposition a été différée selon l’article 65, alinéa 1,
+lettre d, le prix d’acquisition de l’immeuble cédé lors de l’opération est déterminant pour fixer le prix d’acquisition de
+l’immeuble aliéné. Le précédent transfert imposé est déterminant pour fixer la durée de possession. La soulte payée
+constitue une impense, respectivement s’ajoute au produit de l’aliénation pour celui qui l’a reçue.
+2
+En cas d’aliénation d’un immeuble acquis lors d’une opération dont l’imposition a été différée selon l’article 65, alinéa 1,
+lettres e et f, le prix d’acquisition de l’immeuble cédé lors de l’opération est déterminant pour fixer le prix d’acquisition de
+l’immeuble aliéné. Pour le gain dont l’imposition a été différée, la durée de possession se calcule à partir de la dernière
+aliénation imposée. Le gain réalisé sur l’immeuble acquis en remplacement est imposé selon la durée de possession de cet
+immeuble.
+3
+Lorsque le contribuable invoque comme prix d'acquisition l'estimation fiscale en vertu de l'article 67, alinéa 2, LI, le gain
+immobilier imposable sera au moins égal à celui dont l'imposition a été différée selon l'article 65, alinéa 1, lettres a, b, d, e
+et f.
 Art. 69
 Aliénation partielle
 1
@@ -1884,7 +1895,7 @@ prépondérante, à des entreprises qui leur sont proches sont évaluées au pri
 production majoré d'une marge appropriée ou à leur prix de vente final actuel diminué d'une marge de bénéfice; le résultat
 de chaque entreprise est ajusté en conséquence.
 Art. 95
-Charges justifiées par l'usage commercial 8
+Charges justifiées par l'usage commercial 8, 30
 1
 Les charges justifiées par l'usage commercial comprennent également :
 a. les impôts cantonaux, communaux et fédéraux, mais pas les amendes fiscales ;
@@ -1900,8 +1911,11 @@ et sont exonérées de l'impôt en raison de leur but de service public ou de pu
 jusqu'à concurrence de 20% du bénéfice net. Les dons en faveur de la Confédération, des cantons, des communes et
 de leurs établissements (art. 90, al. 1, let. a) à c) sont déductibles dans la même mesure;
 d. les rabais, escomptes, bonifications et ristournes accordés sur la contre-valeur de livraisons et de prestations, ainsi
-que les parts de bénéfice des compagnies d'assurances destinées à être réparties entre les assurés.
+que les parts de bénéfice des compagnies d'assurances destinées à être réparties entre les assurés ;
+e. les frais de formation et de perfectionnement à des fins professionnelles du personnel de l'entreprise, frais de
+reconversion compris.
 2
+
 Ne font pas partie des charges justifiées par l'usage commercial les commissions occultes, au sens du droit pénal suisse,
 qui ont été versées à des agents publics suisses ou étrangers.
 Art. 96
@@ -4427,7 +4441,7 @@ de la Constitution cantonale et la mettra en vigueur, par voie d'arrêté, confo
 Entrée en vigueur : 01.01.2001.
 
 en vigueur
-Etat au 01.01.2014
+Etat au 01.01.2015
 
 Tableau des modifications ( LI )
 
@@ -6590,7 +6604,7 @@ Actes liés
 
 L'arrêté du 14 décembre 2005 suspendant provisoirement l'application de la loi du 4 juillet 2000 sur les impôts directs cantonaux (imposition de la
 famille) étant devenu caduc le 31 décembre 2010, les articles 39, alinéa 2, 42, alinéa 2, 43, alinéea 2, lettre c et 49, alinéa 4 ont retrouvé leur teneur
-au 1er jullet 2005 (version no 6).Les modiﬁcations 19, 20 et 21 entrent en vigueur au 1er janvier 2011. Cependant, en raison d'un bug informatique,
+au 1er juillet 2005 (version no 6).Les modiﬁcations 19, 20 et 21 entrent en vigueur au 1er janvier 2011. Cependant, en raison d'un bug informatique,
 des dates d'entrée en vigueur différentes sont mentionnées.
 Art.
 37
@@ -6873,29 +6887,33 @@ historique
 
 3
 
-642.11-26
-
 Introduction
+
+historique
+
+642.11-26
 
 modif. en
 bloc le 02.10.2012
 
 (RA/FAO 19.10.2012)
 
-historique
-
 ev le 31.12.2012
 
-(RA/FAO 07.12.2012)
-Actes liés
+EMPL :
+Législature 20122017 TOME 1 Conseil
+d'Etat 67
+
+1er débat :
+TOME 1 Grand Conseil 465
+
+2ème débat :
+TOME 1 Grand Conseil 468
 
 Art.
 T3, P5, C4
 
 Alinéa(s)
-
-5
-20
 
 En vigueur le
 
@@ -6904,11 +6922,15 @@ Modification
 
 historique
 
+5
+
 1b
 
 Modification
 
 historique
+
+20
 
 t,1
 
@@ -6945,6 +6967,9 @@ historique
 Introduction
 
 historique
+
+(RA/FAO 07.12.2012)
+Actes liés
 
 131
 
@@ -7012,12 +7037,14 @@ historique
 modif. en
 bloc le 18.12.2012
 
-(RA/FAO 21.12.2012)
+EMPL :
+Législature 2012-2017,
+TOME 2 Conseil d'Etat. 4
 
-ev le 01.01.2013
-
-(RA/FAO 12.02.2013)
-Actes liés
+1er débat :
+2ème débat :
+TOME 2 Grand Conseil. 520 TOME 3 Grand Conseil. 36,
+52
 
 Art.
 28
@@ -7025,16 +7052,21 @@ Art.
 Alinéa(s)
 1 gbis
 
+En vigueur le
+
 60
 
 2
 
-642.11-28
+(RA/FAO 21.12.2012)
 
-En vigueur le
+ev le 01.01.2013
 
-modif. en
-bloc le 30.04.2013
+(RA/FAO 12.02.2013)
+
+3ème débat :
+Actes liés
+TOME 3 Grand Conseil. 141
 
 Etat
 Introduction
@@ -7045,7 +7077,22 @@ Modification
 
 historique
 
+642.11-28
+
+modif. en
+bloc le 30.04.2013
+
 (RA/FAO 14.05.2013)
+
+EMPL :
+Législature 2012-2017,
+TOME 4 Conseil d'Etat 318
+
+1er débat :
+TOME 4 Grand Conseil 455
+
+2ème débat :
+TOME 5 Grand Conseil 19
 
 ev le 02.01.2013
 
@@ -7061,6 +7108,8 @@ Alinéa(s)
 1
 
 116
+
+En vigueur le
 
 Etat
 Modification
@@ -7103,8 +7152,6 @@ historique
 
 642.11-29
 
-En vigueur le
-
 modif. en
 bloc le 08.10.2013
 
@@ -7113,6 +7160,20 @@ bloc le 08.10.2013
 ev le 01.01.2014
 
 (RA/FAO 24/27/31.12.2013)
+
+EMPL :
+Législature 2012-2017,
+TOME 6 Conseil d'Etat 601
+
+1er débat :
+TOME 6 Grand Conseil 323
+
+2ème débat :
+TOME 6 Grand Conseil 360
+
+3ème débat :
+TOME 6 Grand Conseil 361
+
 Actes liés
 
 Art.
@@ -7121,12 +7182,14 @@ Art.
 Alinéa(s)
 1e
 
-28
+En vigueur le
 
 Etat
 Modification
 
 historique
+
+28
 
 1k
 
@@ -7167,8 +7230,6 @@ Modification
 historique
 
 642.11-30
-
-En vigueur le
 
 modif. diff. le 07.10.2014 (RA/FAO 17.10.2014)
 
@@ -7269,11 +7330,43 @@ historique
 
 1e
 
+01.01.2016
+
 Introduction
 
 historique
 
-01.01.2016
+modif. en
+bloc le 08.12.2015
+
+(RA/FAO 15.12.2015)
+
+642.11-31
+
+ev le 01.01.2018
+
+(RA/FAO 08.03.2016)
+Actes liés
+
+Art.
+103a
+
+Alinéa(s)
+
+111
+
+2
+
+En vigueur le
+
+Etat
+Introduction
+
+historique
+
+Modification
+
+historique
 
 Tableau des commentaires (LI)
 
