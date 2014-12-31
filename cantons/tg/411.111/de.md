@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "411.111"
 title: "Verordnung des Regierungsrates über die Volksschule"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/90917/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/90920/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18316"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 411.111
 
 Verordnung des Regierungsrates über die Volksschule
-vom 11. Dezember 2007 (Stand 1. Januar 2014)
+vom 11. Dezember 2007 (Stand 1. Januar 2015)
 
 1. Aufsicht und kantonale Leistungen
 1.1. Aufsicht
@@ -249,7 +249,7 @@ der Schule anordnen oder bewilligen.
 Pensum für Schulleitungen
 1 Das einzuräumende Minimalpensum für die Schulleitungsaufgabe bemisst sich
 nach folgender Formel:
-[(90 x Anzahl unterstellte Kinder) / 380] + 10 = Anzahl Stellenprozente *
+[(90 x Anzahl unterstellte Kinder) / 380] + 10 pro angefangene 380 = Minimalpensum in Prozent *
 2 Massgeblich ist die durchschnittliche Kinderzahl der letzten drei Jahre. Bei einer
 Abweichung von über 10 % während mindestens dreier Jahre ist eine Anpassung
 vorzunehmen.
@@ -273,14 +273,16 @@ Schulleitungen mit Unterrichtspensen
 1 Schulleiter und Schulleiterinnen, die in der gleichen Gemeinde an der Volksschule
 oder einem Kindergarten im Teilpensum unterrichten, werden einheitlich in der
 Rechtsstellung als Schulleiter oder Schulleiterin angestellt.
-2 Für den Unterrichtsteil gelten die Pflichten für Volksschul- oder Kindergartenlehrpersonen sinngemäss. Namentlich gilt für diesen Teil der Berufsauftrag wie für eine
-Teilzeitlehrperson.
 
 6
 
 RRV Volksschule (RRV VG)
 
 411.111
+
+Für den Unterrichtsteil gelten die Pflichten für Volksschul- oder Kindergartenlehrpersonen sinngemäss. Namentlich gilt für diesen Teil der Berufsauftrag wie für eine
+Teilzeitlehrperson.
+2
 
 § 22 *
 Besoldung
@@ -591,6 +593,7 @@ Erlass
 § 14 Abs. 1, 2a.
 § 16 Abs. 1
 § 19 Abs. 1
+§ 19 Abs. 1
 § 20
 § 22
 § 23a
@@ -635,6 +638,7 @@ Beschluss
 28.05.2013
 28.09.2010
 28.09.2010
+12.08.2014
 15.12.2009
 15.12.2009
 28.05.2013
@@ -679,6 +683,7 @@ Inkrafttreten
 01.01.2014
 01.01.2011
 01.01.2011
+01.01.2015
 01.01.2010
 01.01.2010
 01.01.2014
@@ -725,6 +730,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 eingefügt
 geändert
@@ -767,6 +773,7 @@ ABl. 50/2007
 22/2013
 39/2010
 39/2010
+33/2014
 51/2009
 51/2009
 22/2013
@@ -804,3 +811,9 @@ ABl. 50/2007
 39/2010
 
 15
+
+411.111
+
+16
+
+RRV Volksschule (RRV VG)
