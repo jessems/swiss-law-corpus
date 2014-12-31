@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "640.11"
 title: "Verordnung des Regierungsrates zum Gesetz über die Staats- und Gemeindesteuern"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/86620/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/86625/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17607"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung des Regierungsrates zum Gesetz über die
 Staats- und Gemeindesteuern
-vom 10. November 1992 (Stand 1. Januar 2014)
+vom 10. November 1992 (Stand 1. Januar 2015)
 
 1. Allgemeine Bestimmungen
 § 1
@@ -198,11 +198,11 @@ bei Liegenschaften, die von Dritten vorwiegend geschäftlich genutzt werden;
 3.
 bei Liegenschaften, deren Bruttomietertrag Fr. 50 000.– im Jahr übersteigt.
 § 10a * Vermögensverwaltungskosten
-1 Für die Verwahrung und Verwaltung von Wertschriften (ohne Darlehen, Bankguthaben aller Art und Beteiligungen nach § 37 Absatz 3 des Gesetzes) durch Dritte
+1 Für die Verwahrung und Verwaltung von Wertschriften (ohne Darlehen, Bankguthaben aller Art und Beteiligungen nach § 22 Absatz 2 des Gesetzes) durch Dritte
 können für sämtliche abzugsfähigen Kosten pauschal 2,5 Promille des Steuerwertes
 der durch Dritte verwalteten Wertschriften des Privatvermögens, maximal
 Fr. 6 000.– abgezogen werden. Der Nachweis höherer abzugsfähiger Kosten bleibt
-vorbehalten.
+vorbehalten. *
 § 11
 Anlagekosten
 1 Bau- und Landkreditzinsen während der Bauphase gelten als Anlagekosten im Sinne von § 34 Absatz 1 Ziffer 3 des Gesetzes.
@@ -811,7 +811,8 @@ Bezugslimiten
 2 Beträgt die Liegenschaftensteuer für einen Steuerpflichtigen weniger als Fr. 20.–,
 wird sie nicht bezogen.
 3 Grundstückgewinnsteuerbeträge unter Fr. 50.– werden nicht erhoben.
-4 Steuerbeträge einschliesslich Ausgleichszinsen aufgrund einer Schlussrechnung sowie Verzugszinsen werden nicht bezogen und Rückerstattungszinsen werden nicht
+4 Steuerbeträge einschliesslich Ausgleichszinsen aufgrund einer Schlussrechnung,
+Verzugs- sowie Rückerstattungszinsen werden nicht bezogen beziehungsweise nicht
 ausbezahlt, wenn sie nicht mehr als Fr. 30.– betragen. *
 § 49
 Weisungsrecht
@@ -849,7 +850,7 @@ Lebenshaltungskosten übersteigen.
 1 Ein Härtefall liegt vor, wenn der ganze geschuldete Betrag in einem Missverhältnis
 zur finanziellen Leistungsfähigkeit der steuerpflichtigen Person steht. Bei natürlichen Personen ist ein Missverhältnis insbesondere dann gegeben, wenn die Steuerschuld trotz Einschränkung der Lebenshaltungskosten auf das Existenzminimum in
 absehbarer Zeit nicht vollumfänglich beglichen werden kann. Für die Bezahlung des
-geschuldeten Betrags ist ein Eingriff in die Vermögenssubstanz grundsätzlich zumutbar
+geschuldeten Betrags ist ein Eingriff in die Vermögenssubstanz grundsätzlich zumutbar.
 
 22
 
@@ -861,7 +862,7 @@ Ist die Überschuldung auf ausserordentliche Umstände (insbesondere Erwerbsunf�
 von der steuerpflichtigen Person verschuldet sind, liegt darin eine den Erlass rechtfertigende Ursache vor, unbesehen davon, ob allfällige, übrige Gläubiger im glei chen prozentualen Umfang auf ihre Forderungen verzichten.
 3 Ist die Überschuldung von der steuerpflichtigen Person verschuldet, kann ein Erlass nur dann gewährt werden, wenn die übrigen Gläubiger, deren Forderungen
 ebenfalls der 3. Klasse gemäss Artikel 219 Absatz 4 SchKG angehören, im gleichen
-prozentualen Umfang auf ihre Forderungen verzichten
+prozentualen Umfang auf ihre Forderungen verzichten.
 2
 
 8.4. Steuersicherung
@@ -1051,6 +1052,7 @@ Titel 2.2.
 §8
 § 9 Abs. 2, 1.
 § 10a
+§ 10a Abs. 1
 § 11a
 § 11a
 § 11b
@@ -1061,7 +1063,6 @@ Titel 2.2.
 § 11c Abs. 1
 § 11c Abs. 1
 § 11c Abs. 1
-§ 12 Abs. 2
 
 Beschluss
 10.11.1992
@@ -1096,6 +1097,7 @@ Beschluss
 07.12.2004
 28.11.2000
 02.12.2008
+02.12.2014
 18.08.1998
 07.12.2004
 23.10.2001
@@ -1106,7 +1108,6 @@ Beschluss
 08.12.2009
 30.11.2010
 29.11.2011
-11.11.2003
 
 Inkrafttreten
 01.01.1993
@@ -1141,6 +1142,7 @@ Inkrafttreten
 01.01.2005
 01.01.2001
 01.01.2009
+01.01.2015
 01.01.1999
 01.01.2005
 01.01.2002
@@ -1151,7 +1153,6 @@ Inkrafttreten
 01.01.2010
 01.01.2011
 01.01.2012
-01.01.2004
 
 Änderung
 Erstfassung
@@ -1186,17 +1187,17 @@ geändert
 geändert
 geändert
 eingefügt
-eingefügt
 geändert
 eingefügt
 geändert
 eingefügt
+geändert
+eingefügt
 eingefügt
 eingefügt
 geändert
 geändert
 geändert
-eingefügt
 
 Amtsblatt
 ABl. 51/1992
@@ -1231,6 +1232,7 @@ ABl. 49/2004
 ABl. 49/2004
 ABl. 48/2000
 ABl. 49/2008
+ABl. 49/2014
 ABl. 33/1998
 ABl. 49/2004
 ABl. 44/2001
@@ -1241,12 +1243,12 @@ ABl. 49/2004
 ABl. 50/2009
 ABl. 48/2010
 ABl. 48/2011
-ABl. 45/2003
 
 27
 
 640.11
 Element
+§ 12 Abs. 2
 § 12a
 Titel 2.3.
 Titel 2.3.
@@ -1291,13 +1293,13 @@ b.
 § 22a Abs. 2
 § 22b
 § 22b Abs. 2
-§ 22b Abs. 3
 
 28
 
 RRV Staats- und Gemeindesteuern (StV)
 
 Beschluss
+11.11.2003
 07.12.2004
 18.08.1998
 02.12.2008
@@ -1331,6 +1333,7 @@ Beschluss
 26.11.2013
 
 Inkrafttreten
+01.01.2004
 01.01.2005
 01.01.1999
 01.01.2009
@@ -1365,6 +1368,7 @@ Inkrafttreten
 
 Änderung
 eingefügt
+eingefügt
 aufgehoben
 eingefügt
 aufgehoben
@@ -1397,6 +1401,7 @@ geändert
 eingefügt
 
 Amtsblatt
+ABl. 45/2003
 ABl. 49/2004
 ABl. 33/1998
 ABl. 49/2008
@@ -1447,7 +1452,6 @@ ABl. 48/2013
 26.11.2013
 18.10.1994
 26.11.2013
-26.11.2013
 
 01.01.2014
 01.01.2014
@@ -1459,7 +1463,6 @@ ABl. 48/2013
 01.01.2014
 01.01.1995
 01.01.2014
-01.01.2014
 
 eingefügt
 eingefügt
@@ -1469,7 +1472,6 @@ eingefügt
 eingefügt
 eingefügt
 geändert
-eingefügt
 eingefügt
 eingefügt
 
@@ -1483,13 +1485,13 @@ ABl. 48/2013
 ABl. 48/2013
 ABl. 42/1994
 ABl. 48/2013
-ABl. 48/2013
 
 640.11
 
 RRV Staats- und Gemeindesteuern (StV)
 
 Element
+§ 22b Abs. 3
 § 23
 § 23 Abs. 1
 § 23a
@@ -1534,9 +1536,9 @@ Titel 4.3.
 § 40 Abs. 5
 § 40a
 § 41
-§ 41a
 
 Beschluss
+26.11.2013
 18.10.1994
 07.12.2004
 28.11.2000
@@ -1581,9 +1583,9 @@ Beschluss
 28.11.2000
 23.10.2001
 28.11.2000
-28.11.2000
 
 Inkrafttreten
+01.01.2014
 01.01.1995
 01.01.2005
 01.01.2001
@@ -1628,9 +1630,9 @@ Inkrafttreten
 01.01.2001
 01.01.2002
 01.01.2001
-01.01.2001
 
 Änderung
+eingefügt
 geändert
 geändert
 eingefügt
@@ -1675,9 +1677,9 @@ geändert
 aufgehoben
 eingefügt
 geändert
-eingefügt
 
 Amtsblatt
+ABl. 48/2013
 ABl. 42/1994
 ABl. 49/2004
 ABl. 48/2000
@@ -1722,12 +1724,12 @@ ABl. 24/2005
 ABl. 48/2000
 ABl. 44/2001
 ABl. 48/2000
-ABl. 48/2000
 
 29
 
 640.11
 Element
+§ 41a
 § 41b
 § 41b
 § 41b
@@ -1743,6 +1745,7 @@ Element
 § 47
 § 48
 § 48 Abs. 1
+§ 48 Abs. 4
 § 48 Abs. 4
 § 50 Abs. 4
 § 50a
@@ -1771,14 +1774,13 @@ Titel 10.
 § 61
 Titel 11.
 § 62a
-§ 62a
-§ 62b
 
 30
 
 RRV Staats- und Gemeindesteuern (StV)
 
 Beschluss
+28.11.2000
 28.11.2000
 07.12.2004
 29.11.2011
@@ -1795,6 +1797,7 @@ Beschluss
 18.08.1998
 30.11.2010
 28.11.2000
+02.12.2014
 11.11.2003
 23.10.2001
 11.11.2003
@@ -1822,10 +1825,9 @@ Beschluss
 30.11.2010
 27.11.2012
 28.11.2000
-30.11.2010
-18.08.1998
 
 Inkrafttreten
+01.01.2001
 01.01.2001
 01.01.2005
 01.01.2012
@@ -1842,6 +1844,7 @@ Inkrafttreten
 01.01.1999
 01.01.2011
 01.01.2001
+01.01.2015
 01.01.2004
 01.01.2002
 01.01.2004
@@ -1869,10 +1872,9 @@ Inkrafttreten
 01.01.2011
 01.01.2013
 01.01.2001
-01.01.2011
-01.01.1999
 
 Änderung
+eingefügt
 eingefügt
 geändert
 geändert
@@ -1889,6 +1891,7 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
 eingefügt
 eingefügt
 aufgehoben
@@ -1916,10 +1919,9 @@ geändert
 aufgehoben
 geändert
 aufgehoben
-eingefügt
-eingefügt
 
 Amtsblatt
+ABl. 48/2000
 ABl. 48/2000
 ABl. 49/2004
 ABl. 48/2011
@@ -1936,6 +1938,7 @@ ABl. 48/2000
 ABl. 33/1998
 ABl. 48/2010
 ABl. 48/2000
+ABl. 49/2014
 ABl. 45/2003
 ABl. 44/2001
 ABl. 45/2003
@@ -1963,14 +1966,14 @@ ABl. 48/2000
 ABl. 48/2010
 ABl. 48/2012
 ABl. 48/2000
-ABl. 48/2010
-ABl. 33/1998
 
 640.11
 
 RRV Staats- und Gemeindesteuern (StV)
 
 Element
+§ 62a
+§ 62b
 § 62b
 § 62c
 § 62c
@@ -1990,6 +1993,8 @@ Element
 § 63c
 
 Beschluss
+30.11.2010
+18.08.1998
 08.12.2009
 18.08.1998
 08.12.2009
@@ -2009,6 +2014,8 @@ Beschluss
 27.11.2012
 
 Inkrafttreten
+01.01.2011
+01.01.1999
 01.01.2010
 01.01.1999
 01.01.2010
@@ -2028,6 +2035,8 @@ Inkrafttreten
 01.01.2013
 
 Änderung
+eingefügt
+eingefügt
 aufgehoben
 eingefügt
 aufgehoben
@@ -2047,6 +2056,8 @@ aufgehoben
 eingefügt
 
 Amtsblatt
+ABl. 48/2010
+ABl. 33/1998
 ABl. 50/2009
 ABl. 33/1998
 ABl. 50/2009
