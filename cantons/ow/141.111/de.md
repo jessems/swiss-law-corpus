@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "141.111"
 title: "Ausführungsbestimmungen über die Stellenbewertung und Entlöhnung"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/66790/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/66792/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12989"
 format: "pdf"
 ---
@@ -12,21 +12,9 @@ format: "pdf"
 141.111
 Ausführungsbestimmungen
 über die Stellenbewertung und Entlöhnung
-vom 23. Juni 1998 (Stand 1. Januar 2013)
+vom 23. Juni 1998 (Stand 1. Januar 2015)
 Der Regierungsrat des Kantons Obwalden,
-in Ausführung von Artikel 46 Buchstabe d,
-Personalverordnung vom 29. Januar 19981),
-
-e,
-
-f
-
-und
-
-i
-
-der
-
+in Ausführung von Artikel 46 Buchstabe d, e, f und i der Personalverordnung vom 29. Januar 19981),
 beschliesst:
 1. Stellenbewertung und Funktionsstufen
 Art. 1
@@ -43,13 +31,10 @@ Funktionswert
 
 1
 
-Der Funktionswert einer Stelle ergibt sich aus der Summe der
-Einzelbewertungen.
+Der Funktionswert einer Stelle ergibt sich aus der Summe der Einzelbewertungen.
 2
 
-Die Funktionswerte der Stellen sowie die Zuordnung zu den
-Funktionsstufen werden durch das Personalamt in einer Liste
-festgehalten.
+Die Funktionswerte der Stellen sowie die Zuordnung zu den Funktionsstufen werden durch das Personalamt in einer Liste festgehalten.
 Art. 3
 
 Bewertung von Stellen
@@ -60,14 +45,11 @@ Wird bei Stellenbewertungen kein Einvernehmen zwischen Personalamt
 und dem zuständigen Departement erzielt, so entscheidet die Personalkommission.
 2
 
-Die Stellenbewertungen des Personalamtes und des zuständigen
-Departementes können von betroffenen Angestellten innert 20 Tagen mit
-Beschwerde bei der Personalkommission angefochten werden.
+Die Stellenbewertungen des Personalamtes und des zuständigen Departementes können von betroffenen Angestellten innert 20 Tagen mit Beschwerde bei der Personalkommission angefochten werden.
 3
 
-Entscheide der Personalkommission können innert 20 Tagen beim
-Regierungsrat angefochten werden.
-1
+Entscheide der Personalkommission können innert 20 Tagen beim Regierungsrat angefochten werden.
+1)
 
 GDB 141.11
 
@@ -135,19 +117,15 @@ Gesamtbeurteilung
 
 1
 
-Die Gesamtbeurteilung durch die Vorgesetzten wird wie folgt
-zusammengefasst:
+Die Gesamtbeurteilung durch die Vorgesetzten wird wie folgt zusammengefasst:
 a.
 Bewertung «C»: Die Aufgaben werden gemäss Vorgaben gut erfüllt
 und die Zusammenarbeit im Team ist aufbauend und unterstützend.
 Diese Gesamtbeurteilung entspricht der SOLL-Erwartung.
 b.
-Bewertung «B» oder «A»: Übersteigt die Gesamtleistung die SOLLVorgabe «C», so kann dies mit der Bewertung «B» oder «A»
-ausgedrückt werden. «A» entspricht der höchsten Bewertung.
-c. * Bewertung «D»: Die Gesamtbeurteilung fällt genügend aus; die
-Gesamtbeurteilungen entsprechen aber noch nicht oder nicht mehr
-der SOLL-Erwartung gemäss Gesamtbeurteilung «C»: Die
-Gesamtleistung muss verbessert werden.
+Bewertung «B» oder «A»: Übersteigt die Gesamtleistung die SOLLVorgabe «C», so kann dies mit der Bewertung «B» oder «A» ausgedrückt werden. «A» entspricht der höchsten Bewertung.
+c. * Bewertung «D»: Die Gesamtbeurteilung fällt genügend aus; die Gesamtbeurteilungen entsprechen aber noch nicht oder nicht mehr der
+SOLL-Erwartung gemäss Gesamtbeurteilung «C»: Die Gesamtleistung muss verbessert werden.
 d.
 Bewertung «E»: Die Gesamtbeurteilung fällt ungenügend aus. Im
 Personalgespräch sind besondere Massnahmen zur Lösung des
@@ -156,9 +134,7 @@ die Zuordnung anderer Aufgaben, können von der für die Anstellung
 zuständigen Stelle bestimmt werden.
 2
 
-Die direkten Vorgesetzten besprechen ihre Gesamtbeurteilung im
-Hinblick auf die Lohngerechtigkeit im Quervergleich vor dem
-Personalgespräch mit den indirekten Vorgesetzten.
+Die direkten Vorgesetzten besprechen ihre Gesamtbeurteilung im Hinblick auf die Lohngerechtigkeit im Quervergleich vor dem Personalgespräch mit den indirekten Vorgesetzten.
 Art. 9
 
 Berechnung der persönlichen Lohnentwicklung
@@ -166,22 +142,13 @@ Berechnung der persönlichen Lohnentwicklung
 1
 
 Die persönliche Lohnentwicklung ist von zwei Variablen abhängig: Von
-der Position im Vergleich zur Lohnleitlinie und von der
-Gesamtbeurteilung.
+der Position im Vergleich zur Lohnleitlinie und von der Gesamtbeurteilung.
 2
 
-Die
-persönliche
-Lohnentwicklung
-wird
-mittels
-einer
-Lohnentwicklungsmatrix gemäss Anhang C berechnet. In den Feldern der
-Matrix werden vom Regierungsrat den Ausprägungskombinationen der
-zwei unabhängigen Variablen (Position und Gesamtbeurteilung)
-Indexzahlen zugeordnet. Die Indexzahl 100 entspricht dabei dem
-Prozentsatz, den der Regierungsrat aufgrund des Voranschlags für
-leistungsbezogene Lohnanpassungen zur Verfügung stellt.
+Die persönliche Lohnentwicklung wird mittels einer Lohnentwicklungsmatrix gemäss Anhang C berechnet. In den Feldern der Matrix werden
+vom Regierungsrat den Ausprägungskombinationen der zwei unabhängigen Variablen (Position und Gesamtbeurteilung) Indexzahlen zugeordnet.
+Die Indexzahl 100 entspricht dabei dem Prozentsatz, den der Regierungsrat aufgrund des Voranschlags für leistungsbezogene Lohnanpassungen
+zur Verfügung stellt.
 
 3
 
@@ -189,25 +156,10 @@ leistungsbezogene Lohnanpassungen zur Verfügung stellt.
 3
 
 Für Angestellte, deren Lohn auf Grund einer aufsteigenden Lohnleitlinie
-zu berechnen ist, wird zusätzlich zum Ergebnis gemäss Absatz 2 das
-Ergebnis des Berechnungsfaktors gemäss Anhang D addiert. Der
-Berechnungsfaktor
-bemisst
-sich
-einerseits
-an
-der
-Lohnentwicklungsmatrix, anderseits am Steigungsfaktor der Lohnleitlinie.
-Die
-beiden
-Prozentsätze
-aus
-Lohnentwicklungsmatrix
-bzw.
-Berechnungsfaktor addiert ergeben den Faktor, der für die individuelle
-Lohnentwicklung mit dem bisherigen Lohn zu multiplizieren ist. Der
-Berechnungsfaktor kann je nach Gewichtung auf 0 bis 100 Prozent
-eingestellt werden. Der Regierungsrat legt fest, wie stark der
+zu berechnen ist, wird zusätzlich zum Ergebnis gemäss Absatz 2 das Ergebnis des Berechnungsfaktors addiert. Der Berechnungsfaktor bemisst
+sich einerseits an der Lohnentwicklungsmatrix, anderseits am Steigungsfaktor der Lohnleitlinie. Die beiden Prozentsätze aus Lohnentwicklungsmatrix bzw. Berechnungsfaktor addiert ergeben den Faktor, der für
+die individuelle Lohnentwicklung mit dem bisherigen Lohn zu multiplizieren ist. Der Berechnungsfaktor kann je nach Gewichtung auf 0 bis
+100 Prozent eingestellt werden. Der Regierungsrat legt fest, wie stark der
 Berechnungsfaktor gewichtet wird. *
 Art. 10
 
@@ -215,11 +167,7 @@ Berechnung der Löhne für das Folgejahr
 
 1
 
-Die Lohnvorschläge werden auf Grund der Bandposition und
-Gesamtbeurteilung mittels Lohnentwicklungsmatrix (Anhang C) sowie des
-Berechnungsfaktors (Anhang D) im Rahmen der für die persönliche
-Lohnentwicklung zur Verfügung stehenden Mittel für das folgende Jahr
-berechnet. *
+Die Lohnvorschläge werden auf Grund der Bandposition und Gesamtbeurteilung mittels Lohnentwicklungsmatrix (Anhang C) sowie des Berechnungsfaktors im Rahmen der für die persönliche Lohnentwicklung zur Verfügung stehenden Mittel für das folgende Jahr berechnet. *
 2
 
 Die Berechnung erfolgt in zwei Schritten:
@@ -227,20 +175,12 @@ a. * Berechnung der Lohnvorschläge auf Grund der Bandposition und
 der Gesamtbeurteilung gemäss Lohnentwicklungsmatrix sowie auf
 Grund des Berechnungsfaktors, wobei die Lohnerhöhung, welche
 von den für die individuelle Lohnentwicklung bewilligten Mitteln und
-der Indexzahl der Lohnentwicklungsmatrix abhängt, sich auf der
-Basis des Funktionslohnes errechnet;
+der Indexzahl der Lohnentwicklungsmatrix abhängt, sich auf der Basis des Funktionslohnes errechnet;
 b. * entspricht die Summe aller Lohnvorschläge nicht den zur Verfügung
-gestellten
-Mitteln,
-so
-werden
-die
-Indexzahlen
-der
-Lohnentwicklungsmatrix um den Prozentsatz korrigiert, der sich aus
-dem Verhältnis zwischen finanzieller Vorgabe und der Summe aller
-Lohnvorschläge gemäss Rechenschritt nach Buchstabe a ergibt. Die
-Monatslöhne werden auf zehn Franken gerundet.
+gestellten Mitteln, so werden die Indexzahlen der Lohnentwicklungsmatrix um den Prozentsatz korrigiert, der sich aus dem Verhältnis
+zwischen finanzieller Vorgabe und der Summe aller Lohnvorschläge
+gemäss Rechenschritt nach Buchstabe a ergibt. Die Monatslöhne
+werden auf zehn Franken gerundet.
 Art. 11
 
 Lohnanpassungen durch die Vorgesetzten *
@@ -249,12 +189,11 @@ Lohnanpassungen durch die Vorgesetzten *
 
 Die vom Personalamt aufgrund von Art. 10 dieser Ausführungsbestimmungen berechneten Lohnvorschläge werden den Vorgesetzten
 schriftlich mitgeteilt. Sie können diese Lohnvorschläge noch anpassen,
-sind dabei jedoch an die ihrer Amtsstelle zur Verfügung stehende
-Lohnsumme gebunden.
+sind dabei jedoch an die ihrer Amtsstelle zur Verfügung stehende Lohnsumme gebunden.
 2
 
-Die Lohnliste wird von den direkten und indirekten Vorgesetzten
-unterschrieben. Sie gilt als Beleg für die Lohnauszahlung.
+Die Lohnliste wird von den direkten und indirekten Vorgesetzten unterschrieben. Sie gilt als Beleg für die Lohnauszahlung.
+
 4
 
 141.111
@@ -265,9 +204,7 @@ Berechnung
 
 1
 
-Prämien werden in Prozenten des Lohnes oder als Einzelbeträge
-ausgerichtet. Die Höhe bestimmt sich nach der Bedeutung der erbrachten
-Leistungen.
+Prämien werden in Prozenten des Lohnes oder als Einzelbeträge ausgerichtet. Die Höhe bestimmt sich nach der Bedeutung der erbrachten Leistungen.
 2
 
 Prämien gehören nicht zum massgebenden Lohn für die Berechnung
@@ -281,52 +218,26 @@ Leistungsprämien für besondere persönliche Leistungen
 
 Persönliche Leistungsprämien sind für einmalige und ausserordentliche
 Leistungen gedacht und werden aufgrund der Gesamtbeurteilung
-gewährt. Die Vorgesetzten berücksichtigen bei den Leistungsprämien
-insbesondere den erfolgreichen Abschluss bedeutender Projektaufgaben
-oder hervorragende Leistungen in besonderen Teilgebieten zur
-Erreichung wichtiger Ziele.
+gewährt. Die Vorgesetzten berücksichtigen bei den Leistungsprämien insbesondere den erfolgreichen Abschluss bedeutender Projektaufgaben
+oder hervorragende Leistungen in besonderen Teilgebieten zur Erreichung wichtiger Ziele.
 2
 
 Die Vorgesetzten oder bei übergreifenden Projektaufgaben die für die
-Projektsteuerung verantwortlichen Personen können persönliche
-Leistungsprämien beantragen. Über die Höhe und die Gewährung
-entscheidet
-der
-Departementsvorsteher
-oder
-die
-Departementsvorsteherin.
+Projektsteuerung verantwortlichen Personen können persönliche Leistungsprämien beantragen. Über die Höhe und die Gewährung entscheidet
+der Departementsvorsteher oder die Departementsvorsteherin.
 Art. 14
 
 Leistungsprämien für besondere Gruppenleistungen
 
 1
 
-Steht bei einmaligen und ausserordentlichen Leistungen die
-Gesamtleistung einer Arbeitsgruppe im Vordergrund, so sollen deren
-Leistungen
-nach
-dem
-erfolgreichen
-Abschluss
-bedeutender
-Projektaufgaben oder aufgrund hervorragender Leistungen in besonderen
-Teilgebieten gesamthaft mit einer Gruppenleistungsprämie gewürdigt
-werden.
+Steht bei einmaligen und ausserordentlichen Leistungen die Gesamtleistung einer Arbeitsgruppe im Vordergrund, so sollen deren Leistungen
+nach dem erfolgreichen Abschluss bedeutender Projektaufgaben oder
+aufgrund hervorragender Leistungen in besonderen Teilgebieten gesamthaft mit einer Gruppenleistungsprämie gewürdigt werden.
 2
 
 Die Vorgesetzten oder bei übergreifenden Projektaufgaben die für die
-Projektsteuerung verantwortlichen Personen können eine Gruppenleistungsprämie beantragen. Über die Höhe und die Gewährung
-entscheidet
-der
-Departementsvorsteher
-oder
-die
-Departementsvorsteherin.
-
-5
-
-141.111
+Projektsteuerung verantwortlichen Personen können eine Gruppenleistungsprämie beantragen. Über die Höhe und die Gewährung entscheidet der Departementsvorsteher oder die Departementsvorsteherin.
 Art. 15
 
 Anerkennungsprämien
@@ -334,9 +245,10 @@ Anerkennungsprämien
 1
 
 Anerkennungsprämien für persönliche Leistungen im Einzelfall werden
-vom direkten Vorgesetzten gewährt, wenn kurzfristig besondere
-Leistungen erbracht und ausserordentliche Arbeitseinsätze geleistet
-wurden.
+vom direkten Vorgesetzten gewährt, wenn kurzfristig besondere Leistungen erbracht und ausserordentliche Arbeitseinsätze geleistet wurden.
+5
+
+141.111
 2
 
 Anerkennungsprämien können über das Personalamt beschafft werden.
@@ -349,34 +261,25 @@ Personalbedarf
 1
 
 Die führungsverantwortlichen Vorgesetzten beantragen aufgrund der im
-Rahmen des Amtsauftrages und der Jahresziele zu erbringenden
-Leistungen den Personalbedarf, d.h. die im Stellenplan mit dem
-Voranschlag zu bewilligenden Pensen.
+Rahmen des Amtsauftrages und der Jahresziele zu erbringenden Leistungen den Personalbedarf, d.h. die im Stellenplan mit dem Voranschlag zu
+bewilligenden Pensen.
 2
 
-Der gesamte Personalaufwand für das Folgejahr wird aufgrund des
-bereinigten Stellenplans berechnet.
+Der gesamte Personalaufwand für das Folgejahr wird aufgrund des bereinigten Stellenplans berechnet.
 5. Schlussbestimmungen
 Art. 17
-1
 
 Inkrafttreten
 
-Das
-Personalrecht
-gemäss
-Art. 45
-bis
-49
-Staatsverwaltungsgesetzes2) tritt auf den 1. Juli 1998 in Kraft.
-2
+1
 
-des
+Das Personalrecht gemäss Art. 45 bis 49 des Staatsverwaltungsgesetzes2) tritt auf den 1. Juli 1998 in Kraft.
+2
 
 Die Personalverordnung, soweit diese nicht bereits auf den 1. April 1998
 (Art. 6 und 22) in Kraft gesetzt worden ist, sowie diese Ausführungsbestimmungen treten auf den 1. Januar 1999 in Kraft.
 
-2
+2)
 
 6
 
@@ -416,7 +319,9 @@ Lehrpersonen vom 21. September 2010, in Kraft seit 1. Januar 2011
 - Nachtrag vom 22. November 2011, in Kraft seit 1. Januar 2012 (OGS
 2011, 67),
 - Nachtrag vom 4. Dezember 2012, in Kraft seit 1. Januar 2013 (OGS
-2012, 73)
+2012, 73),
+- Nachtrag vom 22. September 2014, in Kraft seit 1. Januar 2015 (OGS
+2014, 41)
 
 7
 
@@ -495,21 +400,33 @@ geändert
 09.09.2008
 09.09.2008
 25.11.2008
+22.09.2014
+22.09.2014
+22.09.2014
 
 01.01.2003
 01.01.2009
 01.01.2009
 01.01.2009
+01.01.2015
+01.01.2015
+01.01.2015
 
 Art. 4
 Art. 4 Abs. 1
 Art. 6 Abs. 2
 Art. 11
+Art. 9 Abs. 3
+Art. 10 Abs. 1
+Anhang 1
 
 totalrevidiert
 geändert
 geändert
 Titel geändert
+geändert
+geändert
+Inhalt geändert
 
 OGS 2002,
 74/77
@@ -517,6 +434,9 @@ OGS 2003, 14
 OGS 2008, 72
 OGS 2008, 72
 OGS 2008, 99
+OGS 2014, 41
+OGS 2014, 41
+OGS 2014, 41
 
 8
 
@@ -556,6 +476,8 @@ geändert
 Art. 6 Abs. 2
 Art. 8 Abs. 1, c.
 Art. 9 Abs. 3
+Art. 9 Abs. 3
+Art. 10 Abs. 1
 Art. 10 Abs. 1
 Art. 10 Abs. 2,
 a.
@@ -564,22 +486,29 @@ a.
 Art. 10 Abs. 2,
 b.
 Art. 11
+Anhang 1
 
 09.09.2008
 02.11.1999
 12.12.2000
+22.09.2014
 12.12.2000
+22.09.2014
 02.11.1999
 
 01.01.2009
 01.01.2000
 01.01.2001
+01.01.2015
 01.01.2001
+01.01.2015
 01.01.2000
 
 geändert
 geändert
 eingefügt
+geändert
+geändert
 geändert
 geändert
 
@@ -591,7 +520,9 @@ OGS 2002,
 OGS 2008, 72
 OGS 1999, 109
 OGS 2000, 57
+OGS 2014, 41
 OGS 2000, 57
+OGS 2014, 41
 OGS 1999, 109
 
 12.12.2000
@@ -611,16 +542,21 @@ geändert
 OGS 1999, 109
 
 25.11.2008
+22.09.2014
 
 01.01.2009
+01.01.2015
 
 Titel geändert
+Inhalt geändert
 
 OGS 2008, 99
+OGS 2014, 41
 
 9
 
 141.111
+
 Anhang A:
 Merkmalskatalog (BSG), Stand 23. Juni 1998
 Merkmal für Bewertung
@@ -670,6 +606,7 @@ Körperbelastung
 über
 
 141.111
+
 längere Zeit oder starke kurzzeitige
 Belastung
 4: Starke Körperbelastung über längere
@@ -810,8 +747,11 @@ Stress)
 Extrembedingungen
 
 141.111
+
 Anhang B: 1
+
 Funktionsstufen und Lohnleitlinien
+Lohnerhöhungen
 Funktionsstufe
 
 Funktionswert
@@ -819,7 +759,6 @@ Funktionswert
 Startjahr
 
 Lohnminimum
-2013
 
 1
 
@@ -840,10 +779,7 @@ Lohnminimum
 4
 5
 
-Lohnerhöhungen
-
 Lohnmaximum
-2013
 
 1.-5.
 Jahr
@@ -987,7 +923,7 @@ Jahr
 
 28
 
-7'860
+7'880
 
 4.0%
 
@@ -997,7 +933,7 @@ Jahr
 
 0.0%
 
-12'576
+12'608
 
 10
 
@@ -1005,7 +941,7 @@ Jahr
 
 28
 
-8'670
+8'690
 
 4.0%
 
@@ -1015,7 +951,7 @@ Jahr
 
 0.0%
 
-13'872
+13'904
 
 11
 
@@ -1023,7 +959,7 @@ Jahr
 
 28
 
-9'510
+9'530
 
 4.0%
 
@@ -1033,7 +969,7 @@ Jahr
 
 0.0%
 
-15'216
+15'248
 
 12
 
@@ -1041,7 +977,7 @@ Jahr
 
 28
 
-10'450
+10'470
 
 4.0%
 
@@ -1051,11 +987,12 @@ Jahr
 
 0.0%
 
-16'720
+16'752
 
 Anhang C: 2
 Beispiel Lohnentwicklungsmatrix
 Gesamtbeurteilung
+
 Bandposition
 
 1
@@ -1131,63 +1068,13 @@ e
 
 –125
 
-Fassung von Anhang B gemäss Nachtrag vom 4. Dezember 2012
+Fassung von Anhang B gemäss Nachtrag vom 22. September 2014
 Fassung von Anhang C gemäss Nachtrag vom 10. Dezember 2002
 
 141.111
+
 Anhang D: 3
-Berechnungsfaktor bei aufsteigenden Lohnleitlinien
-Berechnungsbeispiel für den Berechnungsfaktor (0 – 100 %)
-Annahmen:
-bewilligte Mittel:
-
-1,2 % der budgetierten Lohnsumme
-(ind. Lohnentwicklung)
-
-2 Personen:
-
-Person A (Alter: 30 Jahre) bzw.
-Person B (Alter: 50 Jahre)
-
-Funktionsstufe:
-
-beide 5
-
-Bandposition:
-
-beide c
-
-Gesamtbeurteilung:
-
-beide B
-
-Lohnentwicklungsmatrix:
-
-Indexwert für beide 200
-
-Steigung der Lohnleitlinie:
-
-3,0 % bzw. 0,0 %
-
-Berechnungsfaktor:
-
-auf 24 % eingestellt (1/5 der Lohnerhöhung)
-
-Lohnentwicklung:
-
-3,8 % bzw. 2,4 %
-
-Berechnung:
-je für Person A und B:
-1,2 % (bewilligte Mittel) x 200 (Indexwert LEM) = 2,4 %
-100
-
-zusätzlich nur für Person A:
-[200 (Indexwert LEM) x 3,0 % (Steigung Lohnleitlinie)] x 24 % (Berechnungsfaktor) =
-1,4 %
-
-100
 
 3
 
-Fassung von Anhang D gemäss Nachtrag vom 7. September 2004
+Aufgehoben durch Nachtrag vom 22. September 2014
