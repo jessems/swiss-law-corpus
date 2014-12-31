@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "721.800"
 title: "Reglement betreffend die Ausführung des Gesetzes über die Nutzbarmachung der Wasserkräfte"
 lang: "fr"
-version: "2013-12-20"
-source: "https://www.lexfind.ch/tolv/95627/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/95629/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18904"
 format: "pdf"
 ---
@@ -435,8 +435,7 @@ Art. 36
 Fonds de préfinancement des FMV (art. 71, al. 2, LFH-VS)
 1
 Le fonds créé par l'article 71, alinéa 2, LFH-VS est un fonds spécial géré par
-le Département des finances, à qui il incombe de placer les sommes déposées
-aux meilleures conditions de rendement et de sécurité.
+le département des finances.2
 2
 Lorsque le capital social des Forces motrices valaisannes SA est augmenté,
 l'administration de la société demandera au Conseil d'Etat de mettre des
@@ -478,12 +477,12 @@ cause est invitée, par un avis du Département de l'énergie publié dans deux
 numéros consécutifs du Bulletin officiel et aux criées ordinaires de la ou des
 communes respectives, à les consigner dans les 30 jours auprès de ce
 département.
+4
+Les droits d'eau fondés sur des concessions accordées par l'Etat ou par des
+communes avec l'approbation du Conseil d'Etat n'ont pas à être consignés.
 
 721.800
--9Les droits d'eau fondés sur des concessions accordées par l'Etat ou par des
-communes avec l'approbation du Conseil d'Etat n'ont pas à être consignés.
-5
-Un registre provisoire des droits d'eau est ensuite établi pour chaque
+-9Un registre provisoire des droits d'eau est ensuite établi pour chaque
 commune sur la base des consignes faites et des données résultant des
 registres officiels.
 6
@@ -501,7 +500,7 @@ lors de l'épuration, sont présumés éteints. Ils ne peuvent être inscrits
 ultérieurement dans le registre que sur production d'un titre d'acquisition, d'un
 jugement rendu par l'autorité judiciaire compétente ou d'un autre document de
 même portée juridique.
-4
+5
 
 Art. 39
 Installations de transport d'énergie (art. 84 LFH-VS)
@@ -528,24 +527,31 @@ Le chancelier d'Etat: Henri v. Roten
 
 721.800
 - 10 Intitulé et modifications
+
+Publication
+
 Règlement concernant l'exécution de la loi
+RO/VS 1990, 211
 sur l'utilisation des forces hydrauliques du 4
 juillet 1990, approuvé par le Grand Conseil
 le 25 septembre 1990.
 1
 Modifications des 25 septembre et 9
+BO No 51/2013
 décembre 2013, approuvé en séance du Grand
 Conseil à Sion le 12 décembre 2013.
+2
+Modification du 18 décembre 2013 (La durée BO No 15/2014; BO
+de la présente modification est limitée à la
+No 41/2014
+durée de validité du décret concernant la
+première phase de l'examen des tâches et des
+structures de l'Etat (ETS1) du 12 mars 2014)
 
 Powered by TCPDF (www.tcpdf.org)
-
-Publication
 
 Entrée en
 vigueur
 
-RO/VS 1990, 211
-
-BO No 51/2013
-
 20.12.13
+01.01.2015
