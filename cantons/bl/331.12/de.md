@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "331.12"
 title: "Regierungsratsbeschluss über die Bewertung der Aktien für die Vermögensbesteuerung"
 lang: "de"
-version: "1975-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/331.12/versions/1026/show_as_json"
+version: "2015-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/331.12/versions/1027/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2747"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Regierungsratsbeschluss über die Bewertung der Aktien für die Vermögensbesteuerung
 
-Vom 21.01.1975 (Stand 01.01.1975)
+Vom 21.01.1975 (Stand 01.01.2015)
 
 Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 46 Absatz 4 des Steuer- und Finanzgesetzes vom 7. Februar 1974[^1], beschliesst:
 
@@ -33,7 +33,7 @@ Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 46 Absatz 4 des
 
 ###### § 3
 
-<sup>1</sup> Der Verkehrswert der nicht kotierten und nicht regelmässig vor- oder ausserbörslich gehandelten Wertpapiere ist von der kantonalen Steuerverwaltung nach § 19 Absatz 2 der Vollziehungsverordnung vom 19. September 1974[^2] zum Steuer- und Finanzgesetz zu schätzen.
+<sup>1</sup> Der Verkehrswert der nicht kotierten und nicht regelmässig vor- oder ausserbörslich gehandelten Wertpapiere ist von der kantonalen Steuerverwaltung nach § 15 Absatz 2 des Dekrets vom 19. Februar 2009[^2] zum Steuergesetz zu schätzen. \*
 
 ###### § 4
 
@@ -46,12 +46,14 @@ GS 25.727
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 21.01.1975 | 01.01.1975 | Erlass | Erstfassung | GS 25.727 |
+| 16.09.2014 | 01.01.2015 | § 3 Abs. 1 | geändert | GS 2014.095 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 21.01.1975 | 01.01.1975 | Erstfassung | GS 25.727 |
+| § 3 Abs. 1 | 16.09.2014 | 01.01.2015 | geändert | GS 2014.095 |
 
 [^1]: GS 25.427, SGS 331
-[^2]: GS 25.541, SGS 331.1
+[^2]: GS 36.0958, SGS 331.1
