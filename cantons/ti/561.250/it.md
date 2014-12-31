@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "561.250"
 title: "Decreto esecutivo concernente le tasse per prestazioni della polizia cantonale"
 lang: "it"
-version: "2014-07-04"
-source: "https://www.lexfind.ch/tolv/111719/it"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/111722/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20761"
 format: "pdf"
 ---
@@ -131,10 +131,10 @@ fr. 150.–
 – ricerca polvere da sparo, per ogni mano
 fr. 50.–
 – ricerca tracce biologiche
-- test indicativi (Peroxtesmo, Hemastix,
+– test indicativi (Peroxtesmo, Hemastix,
 Phosphatesmo, ecc.)
 fr. 50.–
-- test di conferma (OBTI-test, PSA, ecc.)
+– test di conferma (OBTI-test, PSA, ecc.)
 fr. 150.–
 – esame di lampadine, per ogni lampadina
 fr. 100.–
@@ -193,8 +193,9 @@ h)
 i)
 
 k)
+2
 
-- per formati straordinari: supplemento secondo le
+– per formati straordinari: supplemento secondo le
 maggiori
 spese effettive
 – diapositive a colori, per copia
@@ -225,33 +226,36 @@ fr. 20.–
 Prestazioni varie
 Assistenza procedure esecutive
 – sequestro targhe e licenza di circolazione di
+fr 100.–
 veicoli a motore ordinate da autorità
-fr. 100.–
 – intimazione di documenti ordinata da autorità in
+fr. 100.–
 seguito a impedimento colpevole della notifica
 postale
-fr. 100.–
 – assistenza nelle procedure d’esecuzione e
-fallimento:
-secondo la tariffa federale
+fallimento: secondo la tariffa federale
 Ricerche d’archivio e ricerche statistiche
 – tassa base
 fr. 30.–
-– supplemento per costi del personale come alla lett
-a)
+– supplemento per costi del personale come alla
+lett. a)
+Procedura di cui all’art. 5 della legge sull’esercizio
+fr. 100.–
+2
+della prostituzione del 25 giugno 2001
 Gestione reperti
 Deposito nei magazzini del Servizio reperti
 – spese di deposito degli oggetti
-- collo fino a 0.25 mc
+– collo fino a 0.25 mc
 fr. 8.–/ mese
-- collo da 0.25 a 0.5 mc
+– collo da 0.25 a 0.5 mc
 fr. 15.–/ mese
-- collo da 0.5 a 1 mc
+– collo da 0.5 a 1 mc
 fr. 30.–/ mese
 – spese di custodia e parcheggio automobili
-- all’esterno
+– all’esterno
 fr. 15.–/giorno
-- all’interno
+– all’interno
 fr. 20.–/giorno
 – spese di custodia parcheggio motocicli all’interno
 fr. 8.–/giorno
@@ -284,11 +288,13 @@ Costi effettivi
 Costi effettivi
 prestazioni varie dipendenti da libero impegno contrattuale
 Prestazioni di selezione
+
+Lett. modificata dal DE 8.10.2014; in vigore dal 1.1.2015 - BU 2014, 469.
+
 – organizzazione e gestione delle procedure di
 Costi effettivi
 selezione
 Prestazioni di formazione
-
 – organizzazione e gestione della formazione per
 Costi effettivi
 aspiranti agenti di polizia, assistenti e ausiliari di
@@ -300,7 +306,7 @@ polizia
 – organizzazione e gestione di ogni altro corso a
 Costi effettivi
 favore di terzi, o per partecipazione, da parte di
-2
+3
 terzi, a corsi organizzati dalla polizia
 2Le prestazioni previste al cpv. 1 sono assoggettate all’Imposta sul valore aggiunto (IVA)
 conformemente alla legge sull’IVA del 12 giugno 2009.
@@ -326,6 +332,6 @@ esecutivi ed entra in vigore con effetto al 1° gennaio 2012.
 
 Pubblicato nel BU 2011, 607.
 
-2
+3
 
 Lett. introdotta dal DE 1.7.2014; in vigore dal 4.7.2014 - BU 2014, 336.
