@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "912.5"
 title: "Einführungsgesetz zur Bundesgesetzgebung über das Kindes- und Erwachsenenschutzrecht"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/84503/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/84507/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17113"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Gesetzessammlung des Kantons St.Gallen
 Einführungsgesetz
 zur Bundesgesetzgebung über das Kindes- und
 Erwachsenenschutzrecht
-vom 24. April 2012 (Stand 1. Januar 2014)
+vom 24. April 2012 (Stand 1. Januar 2015)
 
 Der Kantonsrat des Kantons St.Gallen
 hat von der Botschaft der Regierung vom 18. Oktober 20111 Kenntnis genommen
@@ -149,24 +149,22 @@ Erwachsenenschutzbehörde oder auf die nach Art. 33 des Sozialhilfegesetzes vom
 27. September 199811 für die Aufsicht zuständige Stelle.*
 1
 
-Hat die Trägerschaft der Kindes- und Erwachsenenschutzbehörde oder die nach
-Art. 33 des Sozialhilfegesetzes vom 27. September 199812 für die Aufsicht zuständige Stelle dem Kanton nach Abs. 1 dieser Bestimmung Ersatz zu leisten, so steht
-ihr der Rückgriff auf die Personen zu, die den Schaden vorsätzlich oder grobfahrlässig verursacht haben.*
-2
-
 9
 10
 11
-12
 
 SR 935.61.
 sGS 151.2.
-sGS 381.1.
 sGS 381.1.
 
 3
 
 912.5
+Hat die Trägerschaft der Kindes- und Erwachsenenschutzbehörde oder die nach
+Art. 33 des Sozialhilfegesetzes vom 27. September 199812 für die Aufsicht zuständige Stelle dem Kanton nach Abs. 1 dieser Bestimmung Ersatz zu leisten, so steht
+ihr der Rückgriff auf die Personen zu, die den Schaden vorsätzlich oder grobfahrlässig verursacht haben.*
+2
+
 Soweit das Bundesrecht keine abweichende Regelung enthält, werden die Bestimmungen des Verantwortlichkeitsgesetzes vom 7. Dezember 195913 sachgemäss angewendet.
 3
 
@@ -204,6 +202,21 @@ In Verfahren der fürsorgerischen Unterbringung kann auf eine Unterzeichnung
 des Anhörungsprotokolls durch die befragte Person verzichtet werden.
 1
 
+12
+13
+14
+15
+16
+
+4
+
+sGS 381.1.
+sGS 161.1.
+sGS 951.1.
+sGS 951.1.
+SR 272.
+
+912.5
 Art. 13
 
 Ausschluss der Öffentlichkeit
@@ -223,19 +236,6 @@ Für gesetzlich und behördlich angesetzte Fristen gilt kein Fristenstillstand.
 
 Die am Verfahren beteiligten Personen werden auf den Fristenlauf hingewiesen.
 
-13
-14
-15
-16
-
-4
-
-sGS 161.1.
-sGS 951.1.
-sGS 951.1.
-SR 272.
-
-912.5
 2. Verfahren vor der Kindes- und Erwachsenenschutzbehörde
 Art. 15
 
@@ -273,18 +273,11 @@ b) Kindesschutzverfahren
 
 Einzelzuständigkeit im Kindesschutzverfahren besteht für:
 a) Antragstellung auf Neuregelung der elterlichen Sorge (Art. 134 Abs. 1 ZGB);
-b) Genehmigung von Unterhaltsverträgen sowie Neuregelung der elterlichen
-Sorge bei Einigkeit der Eltern (Art. 134 Abs. 3 und Art. 287 ZGB);
+b)* Genehmigung von Unterhaltsverträgen sowie Neuregelung der elterlichen
+Sorge bei Einigkeit der Eltern oder wenn ein Elternteil verstorben ist
+(Art. 134 Abs. 3 und Art. 287 ZGB);
 c) Antragstellung zur Anordnung einer Kindesvertretung im Scheidungs- oder
 Trennungsprozess (Art. 299 Abs. 2 Bst. b der Schweizerischen Zivilprozessordnung vom 19. Dezember 200817);
-d) Zustimmung zur Adoption des bevormundeten Kindes (Art. 265 Abs. 3 ZGB);
-e) Entgegennahme der Zustimmungserklärung von Vater und Mutter zur Adoption (Art. 265 a Abs. 2 ZGB);
-f) Übertragung der elterlichen Sorge auf den Vater (Art. 298 Abs. 2 ZGB) oder
-von einem Elternteil auf den anderen auf gemeinsamen Antrag der unverheirateten Eltern (Abs. 3);
-g) Übertragung der gemeinsamen elterlichen Sorge auf gemeinsamen Antrag
-(Art. 298 a Abs. 1 ZGB);
-h) Ernennung des Beistandes zur Vaterschaftsabklärung (Art. 309 Abs. 1 und
-Abs. 2 ZGB);
 1
 
 17
@@ -294,15 +287,24 @@ SR 272.
 5
 
 912.5
-i)
-
-Anordnung der Inventaraufnahme sowie der periodischen Rechnungsstellung
+d) Zustimmung zur Adoption des bevormundeten Kindes (Art. 265 Abs. 3 ZGB);
+e) Entgegennahme der Zustimmungserklärung von Vater und Mutter zur Adoption (Art. 265 a Abs. 2 ZGB);
+f)* Übertragung der elterlichen Sorge auf den Vater (Art. 298 b Abs. 4 ZGB);
+g)* …
+h)* Ernennung des Beistandes zur Wahrung des Unterhaltsanspruchs des Kindes
+und zur Vaterschaftsabklärung (Art. 308 Abs. 2 ZGB);
+i) Anordnung der Inventaraufnahme sowie der periodischen Rechnungsstellung
 und Berichterstattung über das Kindesvermögen (Art. 318 Abs. 3 und
 Art. 322 Abs. 2 ZGB) sowie Entgegennahme des Kindesvermögensinventars
 nach Tod eines Elternteils (Art. 318 Abs. 2 ZGB);
+ibis)* Prüfung und Genehmigung der Rechnung und des Berichts (Art. 415 Abs. 1
+und 2) sowie der Schlussrechnung und des Schlussberichts (Art. 425 Abs. 2);
+iter)* Übertragung der bestehenden Massnahme an die Behörde des neuen Wohnsitzes und Übernahme der Massnahme (Art. 442 Abs. 5 und Art. 444 Abs. 2
+ZGB);
 j) Anordnung einer Vertretungsbeistandschaft für das ungeborene Kind zur
 Wahrung erbrechtlicher Ansprüche (Art. 544 Abs. 1bis ZGB);
 k) Vollstreckung (Art. 450 g ZGB).
+l)* Ausübung des Strafantragsrechts (Art. 30 Abs. 2 des Schweizerischen Strafgesetzbuches vom 21. Dezember 193718).
 Art. 19
 
 c) Erwachsenenschutzverfahren
@@ -320,15 +322,6 @@ und 2, Art. 425 Abs. 2 ZGB);
 g) Vollstreckung (Art. 450 g ZGB);
 h) Auskunftserteilung über das Vorliegen und die Wirkungen einer Massnahme
 des Erwachsenenschutzes (Art. 451 Abs. 2 ZGB) und Gewährung des Akteneinsichtsrechts (Art. 449 b ZGB);
-i) Übertragung der bestehenden Massnahme an die Behörde des neuen Wohnsitzes (Art. 442 und 444 ZGB);
-j) Ausübung des Strafantragsrechts (Art. 30 Abs. 2 des Schweizerischen Strafgesetzbuches vom 21. Dezember 193718).
-1
-
-Art. 20
-
-d) Vorsorgliche Massnahmen
-
-Die oder der Vorsitzende oder das zuständige Mitglied der Kindes- und Erwach senenschutzbehörde kann vorsorgliche Massnahmen nach Art. 445 ZGB verfügen.
 1
 
 18
@@ -338,6 +331,16 @@ Die oder der Vorsitzende oder das zuständige Mitglied der Kindes- und Erwach se
 SR 311.0.
 
 912.5
+i)* Übertragung der bestehenden Massnahme an die Behörde des neuen Wohnsitzes und Übernahme der Massnahme (Art. 442 Abs. 5 und Art. 444 Abs. 2
+ZGB);
+j) Ausübung des Strafantragsrechts (Art. 30 Abs. 2 des Schweizerischen Strafgesetzbuches vom 21. Dezember 193719).
+Art. 20
+
+d) Vorsorgliche Massnahmen
+
+Die oder der Vorsitzende oder das zuständige Mitglied der Kindes- und Erwach senenschutzbehörde kann vorsorgliche Massnahmen nach Art. 445 ZGB verfügen.
+1
+
 Art. 21
 
 Massgeblicher Sitz (Art. 25 Abs. 2 und Art. 26 ZGB)
@@ -378,6 +381,13 @@ Zeugeneinvernahmen und Anhörungen
 Die Zeugeneinvernahme nach Art. 446 Abs. 2 ZGB oder die persönliche Anhörung nach Art. 447 Abs. 1 ZGB erfolgt durch wenigstens ein für das Verfahren zuständiges Mitglied.
 1
 
+19
+
+SR 311.0.
+
+7
+
+912.5
 Auf Verlangen der betroffenen Person erfolgt die persönliche Anhörung nach
 Art. 447 Abs. 1 ZGB durch sämtliche für den Fall zuständigen Mitglieder.
 2
@@ -394,17 +404,30 @@ Kostenvorschuss verlangt.
 
 Die Verfahrenskosten werden in der Verfügung über die Hauptsache festgelegt.
 
-7
-
-912.5
 Art. 26
 
 Mitteilung an andere Behörden und Stellen
+a) Grundsatz*
 
 Die Kindes- und Erwachsenenschutzbehörde informiert andere Behörden und
 Stellen über angeordnete Kindes- und Erwachsenenschutzmassnahmen, soweit
 diese zur Erfüllung ihrer gesetzlichen oder öffentlichen Aufgaben auf die Information angewiesen sind und das öffentliche Interesse an der Information gegenüber den Persönlichkeitsrechten der betroffenen Personen überwiegt.
 1
+
+Art. 26a*
+
+b) Einwohneramt
+
+Die Kindes- und Erwachsenenschutzbehörde informiert unmittelbar nach
+Rechtskraft des Entscheids das Einwohneramt am Wohnsitz der betroffenen Person über:
+a) die Errichtung, Übernahme oder Aufhebung einer umfassenden Beistandschaft oder einer Beistandschaft, mit welcher die Handlungsfähigkeit eingeschränkt wird;
+b) das Wirksamwerden eines Vorsorgeauftrags sowie sein Erlöschen, wenn der
+Kindes- und Erwachsenenschutzbehörde dieser Umstand bekannt ist;
+c) die Errichtung, Übernahme oder Aufhebung einer Vormundschaft.
+1
+
+Die Kindes- und Erwachsenenschutzbehörde informiert bei einem Wohnsitzwechsel einer Person, die unter Beistandschaft steht oder für die ein Vorsorgeauf trag wirksam ist, das neu zuständige Einwohneramt über die errichtete Beistandschaft oder den Vorsorgeauftrag nach Abs. 1 dieser Bestimmung.
+2
 
 3. Verfahren vor den gerichtlichen Beschwerdeinstanzen
 Art. 27
@@ -419,6 +442,9 @@ der Kindes- und Erwachsenenschutzbehörde sowie Verfügungen nach Art. 439
 ZGB.
 1
 
+8
+
+912.5
 Die Einzelrichterin oder der Einzelrichter beurteilt Beschwerden gegen Verfügungen eines Mitglieds der Kindes- und Erwachsenenschutzbehörde sowie Verfügungen des zuständigen Departementes über die unentgeltliche Rechtspflege und
 Rechtsverbeiständung im Kindes- und Erwachsenenschutzrecht.
 2
@@ -453,10 +479,6 @@ Stellungnahme der Verwaltungsrekurskommission
 Das Kantonsgericht gibt der Verwaltungsrekurskommission Gelegenheit zur Stellungnahme.
 1
 
-8
-
-912.5
-
 IV. Beistandschaf
 Art. 31
 
@@ -476,6 +498,9 @@ Die politischen Gemeinden sorgen dafür, dass genügend Berufsbeiständinnen
 und Berufsbeistände zur Verfügung stehen.
 3
 
+9
+
+912.5
 Art. 32
 
 Entschädigung und Spesenersatz
@@ -521,9 +546,6 @@ sie diese für notwendig erachtet.
 Die Kindes- und Erwachsenenschutzbehörde entscheidet über die Weiterführung.
 2
 
-9
-
-912.5
 Art. 36
 
 Verlegung in eine andere Einrichtung
@@ -545,6 +567,9 @@ Die Einrichtung und die untergebrachte Person können beim Austritt auf Antrag
 der behandelnden Ärztin oder des behandelnden Arztes eine geeignete Nachbetreuung vereinbaren.
 1
 
+10
+
+912.5
 Art. 38
 
 Ambulante Massnahmen
@@ -581,68 +606,67 @@ Vertrauensperson
 Die betroffene Person kann eine Person ihres Vertrauens für die Dauer der ambulanten Massnahmen beiziehen. Art. 432 ZGB wird sachgemäss angewendet.
 1
 
-10
+11
 
 912.5
 
 VI. Schlussbestimmungen
 Art. 41
 
-19
+20
 
 Art. 42
 
-20
+21
 
 Art. 43
 
-21
+22
 
 Art. 44
 
-22
+23
 
 Art. 45
 
-23
+24
 
 Art. 46
 
-24
+25
 
 Art. 47
 
-25
+26
 
 Art. 48
 
-26
+27
 
 Art. 49
 
-27
+28
 
 Art. 50
 
-28
+29
 
 Art. 51
 
-29
+30
 
 Art. 52
 
-30
+31
 
 Art. 53
 
-31
+32
 
 Art. 54
 
-32
+33
 
-19
 20
 21
 22
@@ -656,30 +680,31 @@ Art. 54
 30
 31
 32
+33
+
+12
+
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
 
 (6.)
-
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-
-11
 
 912.5
 Art. 55
 
-33
+34
 
 Art. 56
 
@@ -689,11 +714,11 @@ Vollzugsbeginn
 
 Die Regierung bestimmt den Vollzugsbeginn dieses Erlasses.
 
-33
-
-12
+34
 
 Änderungen bisherigen Rechts werden nicht aufgeführt.
+
+13
 
 912.5
 
@@ -702,51 +727,158 @@ Bestimmung
 Erlass
 Art. 9, Abs. 1
 Art. 9, Abs. 2
+Art. 18, Abs. 1, b)
+Art. 18, Abs. 1, f)
+Art. 18, Abs. 1, g)
+Art. 18, Abs. 1, h)
+Art. 18, Abs. 1, ibis)
+Art. 18, Abs. 1, iter)
+Art. 18, Abs. 1, l)
+Art. 19, Abs. 1, i)
+Art. 26
+Art. 26a
 
 Änderungstyp
 Grunderlass
 geändert
 geändert
+geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+Artikeltitel geändert
+eingefügt
 
 nGS-Fundstelle
 47–149
 2014-028
 2014-028
+2015-017
+2015-017
+2015-017
+2015-017
+2015-017
+2015-017
+2015-017
+2015-017
+2015-017
 
 Erlassdatum
 24.04.2012
 28.01.2014
 28.01.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
 
 Vollzugsbeginn
 01.01.2013
 01.01.2014
 01.01.2014
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+
+2015-017
+
+18.11.2014
+
+01.01.2015
 
 Änderungstyp
 Grunderlass
 geändert
 geändert
+geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+Artikeltitel geändert
+eingefügt
 
 nGS-Fundstelle
 47–149
 2014-028
 2014-028
+2015-017
+2015-017
+2015-017
+2015-017
+2015-017
+2015-017
+2015-017
+2015-017
+2015-017
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
 24.04.2012
 28.01.2014
 28.01.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
 
 Vollzugsbeginn
 01.01.2013
 01.01.2014
 01.01.2014
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
 
 Bestimmung
 Erlass
 Art. 9, Abs. 1
 Art. 9, Abs. 2
+Art. 18, Abs. 1, b)
+Art. 18, Abs. 1, f)
+Art. 18, Abs. 1, g)
+Art. 18, Abs. 1, h)
+Art. 18, Abs. 1, ibis)
+Art. 18, Abs. 1, iter)
+Art. 18, Abs. 1, l)
+Art. 19, Abs. 1, i)
+Art. 26
 
-13
+18.11.2014
+
+01.01.2015
+
+Art. 26a
+
+14
+
+2015-017
