@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "661.135"
 title: "Verordnung über die von der Kantonspolizei zu beziehenden Gebühren"
 lang: "de"
-version: "2013-07-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/661.135/versions/1838/show_as_json"
+version: "2015-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/661.135/versions/2063/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/790"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die von der Kantonspolizei zu beziehenden Gebühren
 
-Vom 24.04.1996 (Stand 01.07.2013)
+Vom 24.04.1996 (Stand 01.01.2015)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -91,10 +91,10 @@ beschliesst:
 
 ###### § 2k \* Private Sicherheitsdienste
 
-<sup>1</sup> Die Gebühren im Bereich der privaten Sicherheitsdienste betragen je nach Aufwand:
+<sup>1</sup> Die Gebühr für Leistungen im Bereich der privaten Sicherheitsdienste, wie die Bearbeitung von Bewilligungsgesuchen, Änderungen, Entzug von Bewilligungen, Bearbeitung von Meldungen zu Anstellungen von Personen mit Sicherheitsaufgaben, etc., beträgt Fr. 120.– pro Stunde und Einsatzkraft. Teile einer Stunde werden anteilsmässig berechnet. \*
 
-- a) Bearbeitung von Bewilligungsgesuchen, Änderungen, Entzug von Bewilligungen etc.
-- b) Bearbeitung von Meldungen zu Anstellungen von Personen mit Sicherheitsaufgaben
+- a) \* …
+- b) \* …
 
 ###### § 3 Kanzleigebühren
 
@@ -161,6 +161,9 @@ Gut
 | 27.09.2006 | 01.01.2007 | § 2 Abs. 3 | eingefügt | 2006 S. 186 |
 | 27.09.2006 | 01.01.2007 | § 2k | eingefügt | 2006 S. 186 |
 | 15.05.2013 | 01.07.2013 | § 2d Abs. 3 | eingefügt | 2013/3-23 |
+| 17.12.2014 | 01.01.2015 | § 2k Abs. 1 | geändert | 2014/6-22 |
+| 17.12.2014 | 01.01.2015 | § 2k Abs. 1, lit. a) | aufgehoben | 2014/6-22 |
+| 17.12.2014 | 01.01.2015 | § 2k Abs. 1, lit. b) | aufgehoben | 2014/6-22 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -186,6 +189,9 @@ Gut
 | § 2h | 04.09.2002 | 01.01.2003 | eingefügt | 2002 S. 300 |
 | § 2i | 04.09.2002 | 01.01.2003 | eingefügt | 2002 S. 300 |
 | § 2k | 27.09.2006 | 01.01.2007 | eingefügt | 2006 S. 186 |
+| § 2k Abs. 1 | 17.12.2014 | 01.01.2015 | geändert | 2014/6-22 |
+| § 2k Abs. 1, lit. a) | 17.12.2014 | 01.01.2015 | aufgehoben | 2014/6-22 |
+| § 2k Abs. 1, lit. b) | 17.12.2014 | 01.01.2015 | aufgehoben | 2014/6-22 |
 | § 3 Abs. 2 | 04.09.2002 | 01.01.2003 | eingefügt | 2002 S. 300 |
 | § 4 | 04.09.2002 | 01.01.2003 | totalrevidiert | 2002 S. 300 |
 | § 5 Abs. 2 | 04.09.2002 | 01.01.2003 | eingefügt | 2002 S. 300 |
