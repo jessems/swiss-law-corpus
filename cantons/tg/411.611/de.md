@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "411.611"
 title: "Verordnung des Regierungsrates zum Gesetz über Beitragsleistungen an die Schulgemeinden"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/411.611/versions/872/show_as_json"
+version: "2015-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/411.611/versions/1097/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17853"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung des Regierungsrates zum Gesetz über Beitragsleistungen an die Schulg
 
 (Beitragsverordnung)
 
-vom 28.09.2010 (Stand 01.01.2014)
+vom 28.09.2010 (Stand 01.01.2015)
 
 # 1. Beiträge an den Besoldungsaufwand
 
@@ -35,13 +35,13 @@ vom 28.09.2010 (Stand 01.01.2014)
 
 - 1. Kindergarten:
 - 2. Primarschule:
-- 3. Sekundarschule:
+- 3. \* Sekundarschule:
 
 <sup>2</sup> Die Lektionenfaktoren betragen: \*
 
 - 1. Kindergarten:
 - 2. Primarschule:
-- 3. Sekundarschule:
+- 3. \* Sekundarschule:
 
 ###### § 3 Besoldung Schulleitung
 
@@ -65,8 +65,8 @@ vom 28.09.2010 (Stand 01.01.2014)
 
 <sup>1</sup> Der zusätzliche Beitrag für Sekundarschulen wird auf der Basis des Lektionenfaktors mit folgenden zusätzlichen Lektionenfaktoren angerechnet:
 
-- 1. Schulen bis 120 Schülerinnen und Schüler:
-- 2. Schulen ab 121 bis 180 Schülerinnen und Schüler :
+- 1. \* Schulen bis 120 Schülerinnen und Schüler:
+- 2. \* Schulen ab 121 bis 180 Schülerinnen und Schüler:
 
 <sup>2</sup> Schulgemeinden, bei welchen der Wechsel zur nächsten Kategorie zu einer Reduktion der Anzahl Lektionen führt, wird die Differenz zum Faktor aufgerechnet. Ausgangspunkt ist die Situation vor dem Wechsel der Kategorie.
 
@@ -108,14 +108,9 @@ vom 28.09.2010 (Stand 01.01.2014)
 
 ###### § 12 Begabtenförderung
 
-<sup>1</sup> Der Kanton richtet den anerkannten Schulen mit Begabtenförderung in Sport oder Musik einen Koordinationsbeitrag von Fr. 1 800.– pro anerkannter Schülerin oder anerkanntem Schüler aus.
+<sup>1</sup> Der Kanton richtet den anerkannten Schulen mit Begabtenförderung in Sport oder Tanz und Musik einen Koordinationsbeitrag von pauschal Fr. 8 000.– sowie Fr. 500.– pro anerkannte Schülerin oder anerkannten Schüler aus. \*
 
-###### § 13 Timeout-Klassen
-
-<sup>1</sup> Schulgemeinden, welche eine Timeout-Klasse führen, erhalten pro Schultag der Schülerinnen und Schüler folgende Beiträge:
-
-- 1. vom Kanton Fr. 160.–;
-- 2. von der abgebenden Schulgemeinde Fr. 100.–.
+###### § 13 \* …
 
 ###### § 14 Abgangsentschädigung
 
@@ -180,14 +175,23 @@ ABl. 39/2010
 | Erlass | 28.09.2010 | 01.01.2011 | Erstfassung | ABl. 39/2010 |
 | § 1 Abs. 3 | 20.12.2011 | 01.01.2012 | geändert | 51/2011 |
 | § 1 Abs. 3 | 17.12.2013 | 01.01.2014 | geändert | 51/2013 |
+| § 2 Abs. 1, 3. | 12.08.2014 | 01.01.2015 | geändert | 33/2014 |
 | § 2 Abs. 2 | 20.12.2011 | 01.01.2012 | geändert | 51/2011 |
+| § 2 Abs. 2, 3. | 12.08.2014 | 01.01.2015 | geändert | 33/2014 |
 | § 3 Abs. 3 | 18.12.2012 | 01.01.2013 | geändert | 51/2012 |
 | § 5 | 28.05.2013 | 01.01.2014 | Titel geändert | 22/2013 |
 | § 5 Abs. 1 | 28.05.2013 | 01.01.2014 | geändert | 22/2013 |
+| § 6 Abs. 1, 1. | 12.08.2014 | 01.01.2015 | geändert | 33/2014 |
+| § 6 Abs. 1, 2. | 12.08.2014 | 01.01.2015 | geändert | 33/2014 |
 | § 9 Abs. 3 | 17.12.2013 | 01.01.2014 | geändert | 51/2013 |
 | § 10 Abs. 1, 1. | 17.12.2013 | 01.01.2014 | geändert | 51/2013 |
+| § 10 Abs. 1, 1. | 12.08.2014 | 01.01.2015 | geändert | 33/2014 |
 | § 10 Abs. 1, 2. | 17.12.2013 | 01.01.2014 | geändert | 51/2013 |
+| § 10 Abs. 1, 2. | 12.08.2014 | 01.01.2015 | geändert | 33/2014 |
 | § 10 Abs. 1, 3. | 17.12.2013 | 01.01.2014 | geändert | 51/2013 |
+| § 10 Abs. 1, 3. | 12.08.2014 | 01.01.2015 | geändert | 33/2014 |
+| § 12 Abs. 1 | 12.08.2014 | 01.01.2015 | geändert | 33/2014 |
+| § 13 | 12.08.2014 | 01.01.2015 | aufgehoben | 33/2014 |
 | § 18 Abs. 1 | 17.12.2013 | 01.01.2014 | geändert | 51/2013 |
 | § 18 Abs. 2 | 17.12.2013 | 01.01.2014 | geändert | 51/2013 |
 | § 21 | 17.12.2013 | 01.01.2014 | aufgehoben | 51/2013 |
