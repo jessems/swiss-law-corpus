@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "454"
 title: "Gesetz über die Nutzung und den Schutz des Grundwassers"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/8782/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/183045/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2429"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Gesetz
 über die Nutzung und den Schutz des Grundwassers
 (Grundwassergesetz)
-Vom 3. April 1967 (Stand 1. Januar 2007)
+Vom 3. April 1967 (Stand 1. Januar 2015)
 
 Der Landrat des Kantons Basel-Landschaft beschliesst als Gesetz:
 
@@ -47,8 +47,8 @@ Alle Eingriffe in die Grundwasservorkommen sind bewilligungspflichtig.
 § 5
 Bewilligung
 1
-Die Baudirektion erteilt die Bewilligung für Sondierungen. Die Gemeinden sind
-vor der Erteilung der Bewilligung anzuhören.
+Die Bau- und Umweltschutzdirektion erteilt die Bewilligung für Sondierungen.
+Die Gemeinden sind vor der Erteilung der Bewilligung anzuhören. *
 * Änderungstabellen am Schluss des Erlasses
 
 GS 23.439
@@ -68,36 +68,35 @@ Der Kanton ist berechtigt, von sich aus Sondierungen durchzuführen.
 Duldungspflicht der Grundeigentümer
 1
 Der Grundeigentümer muss nach vorheriger Anzeige Sondierungen sowie
-Beobachtungen und Untersuchungen durch den Kanton oder den Inhaber einer
-Bewilligung gemäss § 5 dulden. Er hat Anspruch auf Ersatz des entstehenden
-Schadens.
+Beobachtungen und Untersuchungen durch den Kanton oder den Inhaber einer Bewilligung gemäss § 5 dulden. Er hat Anspruch auf Ersatz des entstehenden Schadens.
 
 3 Konzession zur Erschliessung und Nutzung des Grundwassers
 § 8
 Gesuch um Erteilung und Abänderung der Konzession
 1
-Das Gesuch um Erteilung oder Abänderung und Erweiterung einer Konzession zur Erschliessung und Nutzung des Grundwassers ist der Baudirektion
-einzureichen.
+Das Gesuch um Erteilung oder Abänderung und Erweiterung einer Konzession zur Erschliessung und Nutzung des Grundwassers ist der Bau- und Umweltschutzdirektion einzureichen. *
 2
-Im Sinne von § 40 Absatz 3 des Enteignungsgesetzes lässt die Baudirektion
-das Gesuch in der betreffenden Gemeinde während 20 Tagen öffentlich auflegen. Einsprachen gegen die Erteilung einer Konzession müssen spätestens
-10 Tage nach Ablauf der Planauflage beim Gemeinderat schriftlich eingereicht
-werden.
+Im Sinne von § 40 Abs. 3 des Enteignungsgesetzes1) lässt die Bau- und Umweltschutzdirektion das Gesuch in der betreffenden Gemeinde während 20 Tagen öffentlich auflegen. Einsprachen gegen die Erteilung einer Konzession
+müssen spätestens 10 Tage nach Ablauf der Planauflage beim Gemeinderat
+schriftlich eingereicht werden. *
 § 9
 Erschliessung durch den Kanton
 1
 Der Kanton kann Grundwasser selbst erschliessen. Der Entscheid über eine
 solche Erschliessung steht dem Landrat zu.
 2
-Planauflageverfahren und Einsprachen richten sich im übrigen nach § 8 Absatz 2.
+Planauflageverfahren und Einsprachen richten sich im übrigen nach
+§ 8 Abs. 2.
 § 10
 Erteilung der Konzession
 1
-Über Einsprachen und über die Erteilung der Konzession entscheidet der Regierungsrat. Er setzt auch die Konzessionsbedingungen fest.
+Über Einsprachen und über die Erteilung der Konzession entscheidet der Re gierungsrat. Er setzt auch die Konzessionsbedingungen fest.
 2
 In dringenden Fällen kann die Konzession unter Vorbehalt der im Streite liegenden privaten Rechte erteilt werden.
 3
-Die Konzession kann, auch wenn eine Beeinträchtigung bestehender Nutzungen zu erwarten ist, erteilt werden, falls die neue Anlage dem öffentlichen Wohle dient und überwiegende öffentliche Interessen es verlangen.
+Die Konzession kann, auch wenn eine Beeinträchtigung bestehender Nutzungen zu erwarten ist, erteilt werden, falls die neue Anlage dem öffentlichen
+Wohle dient und überwiegende öffentliche Interessen es verlangen.
+1) SGS 410
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -113,7 +112,7 @@ Unter mehreren Projekten gebührt demjenigen der Vorzug, das dem öffentlichen W
 § 11
 Verweigerung oder bedingte Erteilung
 1
-Die Erteilung der Konzession kann aufgehoben, ganz oder teilweise verweigert, an Bedingungen geknüpft oder von der Leistung einer angemessenen Sicherheit abhängig gemacht werden, insbesondere wenn
+Die Erteilung der Konzession kann aufgehoben, ganz oder teilweise verweigert, an Bedingungen geknüpft oder von der Leistung einer angemessenen Sicherheit abhängig gemacht werden, insbesondere wenn:
 1.
 eine Beeinträchtigung der bestehenden öffentlichen Rechte oder der bereits bewilligten oder zukünftigen öffentlichen Nutzungen zu befürchten
 ist;
@@ -125,8 +124,8 @@ andere wichtige öffentliche Interessen oder die qualitative oder quantitative E
 § 12
 Dauer der Konzession
 1
-Die Konzession zur Erschliessung und Nutzung von Grundwasser wird für private Wasserversorgungen auf die Dauer von 10 bis 30 Jahren, für öffentliche
-Werke auf die Dauer von 30 bis 50 Jahren erteilt. Sie kann erneuert werden.
+Die Konzession zur Erschliessung und Nutzung von Grundwasser wird für private Wasserversorgungen auf die Dauer von 10–30 Jahren, für öffentliche
+Werke auf die Dauer von 30–50 Jahren erteilt. Sie kann erneuert werden.
 § 13
 Nachträgliche Bedingungen
 1
@@ -158,12 +157,13 @@ GS 23.439
 § 16
 Mitbenützung
 1
-Jeder Nutzungsberechtigte kann dazu angehalten werden, seine Anlagen anderen privaten oder öffentlichen Unternehmen zur Mitbenützung zur Verfügung
-zu stellen.
+Jeder Nutzungsberechtigte kann dazu angehalten werden, seine Anlagen
+anderen privaten oder öffentlichen Unternehmen zur Mitbenützung zur Verfügung zu stellen.
 § 17
 Wassermangel
 1
-Bei Wassermangel kann der Regierungsrat bestehende Grundwassernutzungen vorübergehend ganz oder teilweise einstellen bzw. das Wasser unter billiger Abwägung der beteiligten Interessen für andere, dringlichere Bedürfnisse verwenden oder verwenden lassen.
+Bei Wassermangel kann der Regierungsrat bestehende Grundwassernutzungen vorübergehend ganz oder teilweise einstellen bzw. das Wasser unter billiger Abwägung der beteiligten Interessen für andere, dringlichere Bedürfnisse
+verwenden oder verwenden lassen.
 § 18
 Haftung des Konzessionärs
 1
@@ -177,7 +177,7 @@ einzutragen.
 § 20
 Übertragung der Konzession
 1
-Eine Übertragung der Konzession bedarf der Genehmigung des Regierungsrates.
+Eine Übertragung der Konzession bedarf der Genehmigung des Regierungsrats.
 § 21
 Erlöschen der Konzession
 1
@@ -192,7 +192,7 @@ bei Verzicht.
 Widerruf
 1
 Eine Konzession kann jederzeit ohne Entschädigung widerrufen, ganz oder
-teilweise abgeändert werden, wenn
+teilweise abgeändert werden, wenn:
 1.
 der Konzessionär trotz vorangegangener Verwarnung den in der Verleihungsurkunde aufgestellten Bestimmungen zuwiderhandelt oder gesetzliche Vorschriften verletzt;
 2.
@@ -226,11 +226,11 @@ Wasserentnahme beschränken oder untersagen.
 Ableitung von Quellen und Grundwasser
 1
 Die Ableitung oder Veränderung des Abflusses von Quell- und Grundwasser
-bedarf der Bewilligung des Regierungsrates (Artikel 705 ZGB), insbesondere
+bedarf der Bewilligung des Regierungsrats (Art. 705 ZGB1)), insbesondere
 wenn:
 1.
 das Wasser über den häuslichen, landwirtschaftlichen oder gewerblichen
-Eigenbedarf des Ursprungsgrundstückes hinaus von einem grösseren
+Eigenbedarf des Ursprungsgrundstücks hinaus von einem grösseren
 Kreis von Anliegern benützt wird oder werden soll;
 2.
 das Wasser für die Fruchtbarkeit des Bodens in einem grösseren Umkreis unentbehrlich ist;
@@ -247,6 +247,8 @@ auf Ersatz. Alle übrigen Beschränkungen sind entschädigungslos zu dulden.
 2
 Im Streitfall entscheidet die Expropriationskommission über Voraussetzung
 und Umfang der Entschädigung.
+
+1) SR 210
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -267,12 +269,14 @@ gelten sinngemäss dieselben Gesetzesbestimmungen wie für die Konzessionierung 
 § 29 *
 Schutzzonen
 1
-Die Gemeinden scheiden in ihren Zonenplänen Schutzzonen für die im öffentlichen Interesse liegenden Grundwasserfassungen (inkl. Quellen) und Grundwasseranreicherungsanlagen aus.
+Die Gemeinden scheiden in ihren Zonenplänen Schutzzonen für die im öffentlichen Interesse liegenden Grundwasserfassungen (inkl. Quellen) und
+Grundwasseranreicherungsanlagen aus.
 § 30 *
 Erhaltung des Grundwassers
 1
-Die Gemeinden und die Inhaber von Wassergewinnungsanlagen treffen im Interesse der Erhaltung des Grundwassers (inkl. Quellwassers) Massnahmen für
-einen haushälterischen Umgang mit Wasser.
+Die Gemeinden und die Inhaber von Wassergewinnungsanlagen treffen im
+Interesse der Erhaltung des Grundwassers (inkl. Quellwassers) Massnahmen
+für einen haushälterischen Umgang mit Wasser.
 § 31 *
 
 …
@@ -314,26 +318,27 @@ Zieht ein Konzessionär aus einem öffentlichen Werk zur Speicherung oder Infilt
 § 35
 Sicherheitsleistungen
 1
-Die Baudirektion kann von Amtes wegen oder auf Antrag eines benachbarten
-Grundeigentümers oder Nutzungsberechtigten vom Bewerber eine angemessene Sicherheitsleistung verlangen, bevor sie eine Bewilligung zur Durchführung von Sondierungen oder eine Konzession zur Grundwassernutzung oder
--anreicherung erteilt.
+Die Bau- und Umweltschutzdirektion kann von Amtes wegen oder auf Antrag
+eines benachbarten Grundeigentümers oder Nutzungsberechtigten vom Bewerber eine angemessene Sicherheitsleistung verlangen, bevor sie eine Bewilligung zur Durchführung von Sondierungen oder eine Konzession zur
+Grundwassernutzung oder -anreicherung erteilt. *
 2
-Der Umfang der Sicherheitsleistung wird von der Baudirektion festgesetzt.
+Der Umfang der Sicherheitsleistung wird von der Bau- und Umweltschutzdirektion festgesetzt. *
 
 7 Zuständigkeit und Strafbestimmungen
 § 36
 Zuständigkeit
 1
-Sofern dieses Gesetz nicht ausdrücklich etwas anderes bestimmt, entscheidet über alle mit dem Vollzug zusammenhängenden Fragen nicht privatrechtlicher Natur die Baudirektion. Sie hat bei Trinkwasserfragen die Vernehmlassung der Sanitätsdirektion einzuholen.
+Sofern dieses Gesetz nicht ausdrücklich etwas anderes bestimmt, entscheidet über alle mit dem Vollzug zusammenhängenden Fragen nicht privatrechtlicher Natur die Bau- und Umweltschutzdirektion. Sie hat bei Trinkwasserfragen
+die Vernehmlassung der Volkswirtschafts- und Gesundheitsdirektion einzuholen. *
 § 37
 Strafbestimmungen
 1
 Wer den Bestimmungen dieses Gesetzes und der gestützt darauf erlassenen
 Vorschriften zuwiderhandelt, wird mit Busse bestraft. *
 2
-Bei fahrlässigen Übertretungen kann eine Busse bis zu 10'000 Fr. ausgesprochen werden. *
+Bei fahrlässigen Übertretungen kann eine Busse bis zu CHF 10'000.– ausgesprochen werden. *
 3
-Die Gerichte sind verpflichtet, in allen Fällen die Vernehmlassung der Bauund Sanitätsdirektion einzuholen und ihnen von ihren Urteilen Kenntnis zu geben.
+Die Gerichte sind verpflichtet, in allen Fällen die Vernehmlassung der Bauund Umweltschutzdirektion sowie der Volkswirtschafts- und Gesundheitsdirektion einzuholen und ihnen von ihren Urteilen Kenntnis zu geben. *
 4
 Unabhängig von der Strafverfolgung kann der Regierungsrat die Entfernung
 oder Abänderung vorschriftswidrig erstellter Anlagen verfügen und gegebenenfalls die Ersatzvornahme auf Kosten der Eigentümer anordnen.
@@ -342,11 +347,11 @@ oder Abänderung vorschriftswidrig erstellter Anlagen verfügen und gegebenenfal
 
 GS 23.439
 
-8
-
 454
 
+8
 8 Vollzug des Gesetzes
+
 § 38
 Bestehende Nutzungen
 1
@@ -355,16 +360,17 @@ Regierungsrat nach Inkrafttreten des Gesetzes innert 2 Jahren Konzessionsgesuche
 2
 Der Regierungsrat entscheidet über die Erteilung der Konzession für bestehende Anlagen.
 3
-Die Konzession wird im Rahmen des bisherigen Umfanges erteilt, sofern nicht
-erhebliche öffentliche Interessen entgegenstehen.
+Die Konzession wird im Rahmen des bisherigen Umfanges erteilt, sofern
+nicht erhebliche öffentliche Interessen entgegenstehen.
 4
 Sofern die Verweigerung der Konzessionserteilung einer Enteignung gleichkommt, ist der Gesuchsteller angemessen zu entschädigen. Für das Verfahren
 gelten die Bestimmungen des kantonalen Gesetzes über die Enteignung.
 § 39
 Wasserkataster
 1
-Die Grundwassernutzungs- und -anreicherungsanlagen sind in einen Wasserkataster einzutragen, der von der Baudirektion zu führen ist. Er hat alle Angaben über die rechtlichen und technischen Verhältnisse der konzessionierten
-Anlagen zu enthalten.
+Die Grundwassernutzungs- und -anreicherungsanlagen sind in einen Wasserkataster einzutragen, der von der Bau- und Umweltschutzdirektion zu führen
+ist. Er hat alle Angaben über die rechtlichen und technischen Verhältnisse der
+konzessionierten Anlagen zu enthalten. *
 § 40
 Auflage des Wasserkatasters
 1
@@ -372,7 +378,7 @@ Der Wasserkataster ist gemeinde- oder regionsweise während 30 Tagen öffentlich
 § 41
 Interkantonale und internationale Vereinbarungen
 1
-Der Landrat ist befugt, mit anderen Kantonen und, unter Vorbehalt des Bundesrechtes, mit anderen Staaten Vereinbarungen über gemeinsame Massnahmen zur Nutzung und zum Schutze des Grundwassers abzuschliessen.
+Der Landrat ist befugt, mit anderen Kantonen und, unter Vorbehalt des Bundesrechts, mit anderen Staaten Vereinbarungen über gemeinsame Massnahmen zur Nutzung und zum Schutze des Grundwassers abzuschliessen.
 
 9 Schluss- und Übergangsbestimmungen
 § 42
@@ -475,6 +481,96 @@ geändert
 
 GS 35.1086
 
+13.02.2014
+
+01.01.2015
+
+§ 5 Abs. 1
+
+geändert
+
+GS 2014.067
+
+13.02.2014
+
+01.01.2015
+
+§ 8 Abs. 1
+
+geändert
+
+GS 2014.067
+
+13.02.2014
+
+01.01.2015
+
+§ 8 Abs. 2
+
+geändert
+
+GS 2014.067
+
+13.02.2014
+
+01.01.2015
+
+§ 35 Abs. 1
+
+geändert
+
+GS 2014.067
+
+13.02.2014
+
+01.01.2015
+
+§ 35 Abs. 2
+
+geändert
+
+GS 2014.067
+
+13.02.2014
+
+01.01.2015
+
+§ 36 Abs. 1
+
+geändert
+
+GS 2014.067
+
+13.02.2014
+
+01.01.2015
+
+§ 37 Abs. 3
+
+geändert
+
+GS 2014.067
+
+13.02.2014
+
+01.01.2015
+
+§ 39 Abs. 1
+
+geändert
+
+GS 2014.067
+
+13.02.2014
+
+01.01.2015
+
+Anhang 1
+
+Name und Inhalt geändert
+
+GS 2014.067
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 23.439
@@ -503,6 +599,36 @@ Erlass
 Erstfassung
 
 GS 23.439
+
+§ 5 Abs. 1
+
+13.02.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.067
+
+§ 8 Abs. 1
+
+13.02.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.067
+
+§ 8 Abs. 2
+
+13.02.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.067
 
 § 29
 
@@ -544,6 +670,36 @@ geändert
 
 GS 28.162
 
+§ 35 Abs. 1
+
+13.02.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.067
+
+§ 35 Abs. 2
+
+13.02.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.067
+
+§ 36 Abs. 1
+
+13.02.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.067
+
 § 37 Abs. 1
 
 21.04.2005
@@ -563,6 +719,36 @@ GS 35.1086
 geändert
 
 GS 35.1086
+
+§ 37 Abs. 3
+
+13.02.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.067
+
+§ 39 Abs. 1
+
+13.02.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.067
+
+Anhang 1
+
+13.02.2014
+
+01.01.2015
+
+Name und Inhalt geändert
+
+GS 2014.067
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -597,6 +783,14 @@ GS-Nr.
 In Kraft seit
 
 Bemerkungen
+
+13.02.2014
+
+2014.067
+
+01.01.2015
+
+LRV 2013-198
 
 21.04.2005
 
