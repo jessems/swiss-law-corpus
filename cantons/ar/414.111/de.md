@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "414.111"
 title: "Verordnung zum Einführungsgesetz zum Bundesgesetz über die Berufsbildung"
 lang: "de"
-version: "2008-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/414.111/versions/399/show_as_json"
+version: "2015-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/414.111/versions/888/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2151"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Einführungsgesetz zum Bundesgesetz über die Berufsbildung
 
 (kant. BBV)
 
-vom 11.12.2007 (Stand 01.01.2008)
+vom 11.12.2007 (Stand 01.01.2015)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 
@@ -37,7 +37,7 @@ verordnet:
 
 <sup>1</sup> Der Vollzug der Bestimmungen der Berufsbildungsgesetzgebung obliegt dem Amt für Mittel- und Hochschulen und Berufsbildung[^2].
 
-###### Art. 3 Schulreglement und Lehrpläne der Berufsfachschule
+###### Art. 3 Schulreglement der Berufsfachschule und Lehrpläne \*
 
 <sup>1</sup> Das Departement Bildung erlässt für die Berufsfachschule ein Schulreglement. Dieses bestimmt mindestens:
 
@@ -47,7 +47,7 @@ verordnet:
 - d) das Absenzenwesen;
 - e) die Disziplinarmassnahmen.
 
-<sup>2</sup> Das Departement Bildung erlässt Rahmenlehrpläne für diejenigen Ausbildungen, welche nicht bereits geregelt sind.
+<sup>2</sup> Das Departement Bildung erlässt Rahmenlehrpläne für diejenigen Ausbildungen, welche nicht bereits geregelt sind und legt die Schwerpunkte innerhalb der Vorgaben des Bundes fest. \*
 
 ###### Art. 4 Berufsbildungskommission
 
@@ -68,6 +68,34 @@ verordnet:
 - c) Kenntnisnahme der Berichte der Kantonalen Berufs- und Weiterbildung, der kantonalen Berufsfachschulen und weiterführenden Schulen, der Prüfungskommission sowie privaten Bildungsinstitutionen, mit welchen eine Leistungsvereinbarung abgeschlossen wurde.
 
 <sup>7</sup> Die Mitglieder der Berufsbildungskommission haben in Absprache mit der Schulleitung das Recht, den Unterricht in Brückenangeboten und der beruflichen Grundbildung zu besuchen.
+
+# (2a) IIa Lehrende \*
+
+###### Art. 4a \* Inhalt des Berufsauftrags für Lehrende der Berufsfachschule
+
+<sup>1</sup> Die Berufsauftragsbereiche umfassen insbesondere:
+
+- a) Lehren und Unterricht: Durchführung des Unterrichts; Durchführung von Lernkontrollen und Abschlussprüfungen.
+- b) Vor- und Nachbereitung des Unterrichts: Planung, Vorbereitung und Auswertung des Unterrichts, Beratung und Beurteilung der Lernenden, Zusammenarbeit mit Eltern, Koordination von Unterrichtseinheiten mit andern Lehrenden; Administrative und organisatorischer Aufgaben im Zusammenhang mit den zugeteilten Lernenden.
+- c) Gemeinschaftsarbeit Schule: Zusammenarbeit mit anderen Lehrenden, Schulleitungen, Behörden und Kommissionen; Mitwirkung an der Gestaltung und Entwicklung der eigenen Schule;
+- d) Fort- und Weiterbildung: Persönliche Weiterbildung; Gegenseitiger Unterrichtsbesuch mit Besprechung.
+
+###### Art. 4b \* Verteilung der Netto-Gesamtarbeitszeit auf Berufsauftragsbereiche
+
+<sup>1</sup> Die Unterrichtsverpflichtung für die Lehrenden am Berufsbildungszentrum Herisau beträgt 25 Wochenlektionen zu 45 Minuten.
+
+<sup>2</sup> Die Netto-Gesamtarbeitszeit verteilt sich für sie wie folgt auf die Berufsauftragsbereiche nach Art. 4a:
+
+- a) Lehren und Unterricht 37.5%;
+- b) Vor- und Nachbereitung Unterricht 47.5%;
+- c) Gemeinschaftsarbeit Schule 10%;
+- d) Fort- und Weiterbildung 5%.
+
+###### Art. 4c \* Verschiebungen zwischen den Aufgabenbereichen
+
+<sup>1</sup> Die Schulleitung kann für einzelne Lehrende zeitlich definierte Verschiebungen der Arbeitszeiten zwischen den einzelnen Aufgabenbereichen bewilligen oder anordnen. Dabei sind die Eignungen, die Fähigkeiten und das Alter der Lehrenden sowie die Interessen der Schule angemessen zu berücksichtigen.
+
+<sup>2</sup> Zusatzaufgaben können mit einer Entlastung vom normalen Pensum abgegolten werden: Stundenplaneraufgaben; Bereichsleitungsaufgaben; besondere Projekte im Auftrag der Schulleitung.
 
 # (3.) III. Bildungsangebot
 
@@ -111,6 +139,8 @@ verordnet:
 
 <sup>1</sup> Das Amt entscheidet auf schriftliches Gesuch der oder des Lernenden resp. der oder des Ausbildenden über individuelle Verkürzungen der Bildungsgänge sowie Dispensationen von Teilen des Qualifikationsverfahrens in der beruflichen Grundbildung und in der Nachholbildung.
 
+<sup>2</sup> Die Schulleitung kann Lernende vom Unterricht in einzelnen Fächern dispensieren, sofern ein Nachweis über den Erwerb der entsprechenden Kompetenzen erbracht wird. \*
+
 ###### Art. 11 Zuweisung zu Berufsfachschulen
 
 <sup>1</sup> Die Zuweisung von Lernenden an ausserkantonale Berufsfachschulen erfolgt grundsätzlich nach Berufen.
@@ -119,15 +149,19 @@ verordnet:
 
 <sup>3</sup> Der Besuch von vollschulischen Angeboten der beruflichen Grundbildung setzt eine Bewilligung des Amtes voraus.
 
-###### Art. 12 Berufsmaturitätsschulen
+###### Art. 12 Berufsmaturität \*
 
-<sup>1</sup> Die kantonalen Berufsfachschulen können Berufsmaturitätsklassen führen. Die Berufsmaturitätsschule kann berufsbegleitend oder als Vollzeitschule absolviert werden.
+<sup>1</sup> Die kantonale Berufsfachschule und die kantonale Mittelschule können Angebote der Berufsmaturität führen. Die Berufsmaturität kann berufsbegleitend oder in einer Vollzeitausbildung erworben werden. \*
+
+<sup>2</sup> Für die Aufnahme in die kantonalen Angebote der Berufsmaturität wird eine einheitliche Aufnahmeprüfung durchgeführt. Das Amt kann Lernende ohne Aufnahmeprüfung zulassen, wenn ein mindestens gleichwertiges anderes Aufnahmeverfahren erfolgreich bestanden wurde. Im Übrigen gilt hinsichtlich des Aufnahmeverfahrens die Verordnung über die Mittel- und Hochschulen[^4] sinngemäss. \*
+
+<sup>3</sup> Das zuständige Amt koordiniert das Angebot mit den Nachbarkantonen und dem Fürstentum Liechtenstein[^5]. \*
 
 ###### Art. 13 Berufsmaturitätszeugnisse
 
 <sup>1</sup> Lernende, welche die Abschlussprüfung erfolgreich absolviert haben, erhalten das Berufsmaturitätszeugnis, sofern sie auch das Qualifikationsverfahren für das eidgenössische Fähigkeitszeugnis bestanden haben.
 
-<sup>2</sup> Absolvierende der Berufsfachsschule Wirtschaft an der Kantonsschule erhalten das Berufsmaturitätszeugnis nach bestandenem Handelsdiplom, einjährigem kaufmännischem Praktikum sowie bestandener Berufsmaturitätsprüfung.
+<sup>2</sup> Absolvierende der Berufsfachschule Wirtschaft an der kantonalen Mittelschule erhalten das Berufsmaturitätszeugnis nach bestandenem Handelsdiplom, einjährigem kaufmännischem Praktikum sowie bestandener Berufsmaturitätsprüfung. \*
 
 ###### Art. 14 Fachkundige individuelle Begleitung
 
@@ -194,7 +228,7 @@ verordnet:
 
 ###### Art. 22 Ausbildungsverträge
 
-<sup>1</sup> Ausbildungsverträge für die berufliche Grundbildung, die kantonale Anlehre sowie Praktikumsverträge ab einer bestimmten Dauer[^4] sind auf den offiziellen Formularen zur Genehmigung einzureichen.
+<sup>1</sup> Ausbildungsverträge für die berufliche Grundbildung, die kantonale Anlehre sowie Praktikumsverträge ab einer bestimmten Dauer[^6] sind auf den offiziellen Formularen zur Genehmigung einzureichen.
 
 <sup>2</sup> Änderungen dieser Verträge müssen durch das Amt genehmigt werden, insbesondere:
 
@@ -243,7 +277,7 @@ verordnet:
 
 ###### Art. 27 Abschlussprüfung nach Art. 32 BBV
 
-<sup>1</sup> Personen ohne Lehrvertrag, welche die Abschlussprüfung nach Art. 32 Berufsbildungsverordnung[^5] ablegen wollen, melden sich beim zuständigen Amt schriftlich an.
+<sup>1</sup> Personen ohne Lehrvertrag, welche die Abschlussprüfung nach Art. 32 Berufsbildungsverordnung[^7] ablegen wollen, melden sich beim zuständigen Amt schriftlich an.
 
 <sup>2</sup> Das zuständige Amt entscheidet über die Zulassung.
 
@@ -253,7 +287,7 @@ verordnet:
 
 ###### Art. 29 Andere anerkannte Qualifikationsverfahren
 
-<sup>1</sup> Das Amt regelt die Durchführung der anderen anerkannten Qualifikationsverfahren nach Bundesrecht[^6].
+<sup>1</sup> Das Amt regelt die Durchführung der anderen anerkannten Qualifikationsverfahren nach Bundesrecht[^8].
 
 ###### Art. 30 Dispensation und Verhinderung bei Qualifikationsverfahren
 
@@ -294,7 +328,7 @@ verordnet:
 
 ###### Art. 33 Betriebsbeiträge an Überbetriebliche Kurse
 
-<sup>1</sup> Die Höhe der Pauschalbeiträge für Überbetriebliche Kurse richtet sich nach Massgabe der in der jeweiligen Bildungsverordnung des Bundes vorgeschriebenen und tatsächlich durchgeführten Anzahl Kursstunden und nach den einschlägigen interkantonalen Vereinbarungen[^7].
+<sup>1</sup> Die Höhe der Pauschalbeiträge für Überbetriebliche Kurse richtet sich nach Massgabe der in der jeweiligen Bildungsverordnung des Bundes vorgeschriebenen und tatsächlich durchgeführten Anzahl Kursstunden und nach den einschlägigen interkantonalen Vereinbarungen[^9].
 
 <sup>2</sup> Die Pauschalen orientieren sich am effektiven Aufwand und können je nach Beruf unterschiedlich hoch sein.
 
@@ -302,11 +336,11 @@ verordnet:
 
 ###### Art. 34 Beiträge an Kurse für Berufsbildnerinnen und Berufsbildner in Lehrbetrieben
 
-<sup>1</sup> Der Kanton trägt das Kursgeld der vom Amt angeordneten bzw. bewilligten Kurse für Berufsbildnerinnen und Berufsbildner in Lehrbetrieben[^8].
+<sup>1</sup> Der Kanton trägt das Kursgeld der vom Amt angeordneten bzw. bewilligten Kurse für Berufsbildnerinnen und Berufsbildner in Lehrbetrieben[^10].
 
 ###### Art. 35 Betriebsbeiträge an die höhere Berufsbildung
 
-<sup>1</sup> Die Höhe der Beiträge an private Angebote zur Vorbereitung auf eidgenössische Berufsprüfungen und höhere Fachprüfungen sowie an Schulen der höheren Berufsbildung mit privater Trägerschaft richtet sich nach den einschlägigen interkantonalen Vereinbarungen[^9].
+<sup>1</sup> Die Höhe der Beiträge an private Angebote zur Vorbereitung auf eidgenössische Berufsprüfungen und höhere Fachprüfungen sowie an Schulen der höheren Berufsbildung mit privater Trägerschaft richtet sich nach den einschlägigen interkantonalen Vereinbarungen[^11].
 
 ###### Art. 36 Abrechnungspflicht
 
@@ -330,7 +364,7 @@ verordnet:
 
 ###### Art. 39
 
-<sup>1</sup> Nebst den im Berufsbildungsgesetz genannten Disziplinarmassnahmen[^10] sind die weiteren möglichen Disziplinarmassnahmen:
+<sup>1</sup> Nebst den im Berufsbildungsgesetz genannten Disziplinarmassnahmen[^12] sind die weiteren möglichen Disziplinarmassnahmen:
 
 - a) zusätzliche Arbeit;
 - b) Wegweisung aus einer Unterrichtsstunde durch die Lehrende resp. den Lehrenden;
@@ -352,20 +386,46 @@ Lf. Nr. / Abl. 1058
 | Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | 11.12.2007 | 01.01.2008 | Erlass | Erstfassung | 1058 |
+| 09.12.2014 | 01.01.2015 | Art. 3 | Titel geändert | 1277 / 2014, S. 1356 |
+| 09.12.2014 | 01.01.2015 | Art. 3 Abs. 2 | geändert | 1277 / 2014, S. 1356 |
+| 09.12.2014 | 01.01.2015 | Titel 2a | eingefügt | 1277 / 2014, S. 1356 |
+| 09.12.2014 | 01.01.2015 | Art. 4a | eingefügt | 1277 / 2014, S. 1356 |
+| 09.12.2014 | 01.01.2015 | Art. 4b | eingefügt | 1277 / 2014, S. 1356 |
+| 09.12.2014 | 01.01.2015 | Art. 4c | eingefügt | 1277 / 2014, S. 1356 |
+| 09.12.2014 | 01.01.2015 | Art. 10 Abs. 2 | eingefügt | 1277 / 2014, S. 1356 |
+| 09.12.2014 | 01.01.2015 | Art. 12 | Titel geändert | 1277 / 2014, S. 1356 |
+| 09.12.2014 | 01.01.2015 | Art. 12 Abs. 1 | geändert | 1277 / 2014, S. 1356 |
+| 09.12.2014 | 01.01.2015 | Art. 12 Abs. 2 | eingefügt | 1277 / 2014, S. 1356 |
+| 09.12.2014 | 01.01.2015 | Art. 12 Abs. 3 | eingefügt | 1277 / 2014, S. 1356 |
+| 09.12.2014 | 01.01.2015 | Art. 13 Abs. 2 | geändert | 1277 / 2014, S. 1356 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 11.12.2007 | 01.01.2008 | Erstfassung | 1058 |
+| Art. 3 | 09.12.2014 | 01.01.2015 | Titel geändert | 1277 / 2014, S. 1356 |
+| Art. 3 Abs. 2 | 09.12.2014 | 01.01.2015 | geändert | 1277 / 2014, S. 1356 |
+| Titel 2a | 09.12.2014 | 01.01.2015 | eingefügt | 1277 / 2014, S. 1356 |
+| Art. 4a | 09.12.2014 | 01.01.2015 | eingefügt | 1277 / 2014, S. 1356 |
+| Art. 4b | 09.12.2014 | 01.01.2015 | eingefügt | 1277 / 2014, S. 1356 |
+| Art. 4c | 09.12.2014 | 01.01.2015 | eingefügt | 1277 / 2014, S. 1356 |
+| Art. 10 Abs. 2 | 09.12.2014 | 01.01.2015 | eingefügt | 1277 / 2014, S. 1356 |
+| Art. 12 | 09.12.2014 | 01.01.2015 | Titel geändert | 1277 / 2014, S. 1356 |
+| Art. 12 Abs. 1 | 09.12.2014 | 01.01.2015 | geändert | 1277 / 2014, S. 1356 |
+| Art. 12 Abs. 2 | 09.12.2014 | 01.01.2015 | eingefügt | 1277 / 2014, S. 1356 |
+| Art. 12 Abs. 3 | 09.12.2014 | 01.01.2015 | eingefügt | 1277 / 2014, S. 1356 |
+| Art. 13 Abs. 2 | 09.12.2014 | 01.01.2015 | geändert | 1277 / 2014, S. 1356 |
 
 [^1]: EG zum BBG (bGS 414.11)
 [^2]: Nachfolgend Amt genannt.
 [^3]: Art. 7 Abs. 3 BBV (SR 412.101)
-[^4]: 6 Monate, Art. 15 Abs. 4 Berufsbildungsverordnung (BBV; SR 412.101)
-[^5]: BBV (SR 412.101)
-[^6]: Vgl. Art. 33 Berufsbildungsgesetz (BBG; SR 412.10)
-[^7]: Insbesondere nach der Interkantonalen Berufsfachschulvereinbarung vom 22. Juni 2006 (Beitritt von Appenzell Ausserrhoden durch Regierungsratsbeschluss Nr. 540 vom 4. September 2007).
-[^8]: Art. 44 Berufsbildungsverordnung (BBV; SR 412.101)
-[^9]: Insbesondere nach der Interkantonalen Fachschulvereinbarung vom 27. August 1998 (Beitritt von Appenzell Ausserrhoden durch Kantonsratsbeschluss vom 16. November 1998).
-[^10]: Art. 36 Abs. 2 EG zum BBG
+[^4]: bGS 413.11
+[^5]: insb. Vereinbarung über die Leistung von Schulbeiträgen für Auszubildende an Schulen der Sekundarstufe II (bGS 411.7)
+[^6]: 6 Monate, Art. 15 Abs. 4 Berufsbildungsverordnung (BBV; SR 412.101)
+[^7]: BBV (SR 412.101)
+[^8]: Vgl. Art. 33 Berufsbildungsgesetz (BBG; SR 412.10)
+[^9]: Insbesondere nach der Interkantonalen Berufsfachschulvereinbarung vom 22. Juni 2006 (Beitritt von Appenzell Ausserrhoden durch Regierungsratsbeschluss Nr. 540 vom 4. September 2007).
+[^10]: Art. 44 Berufsbildungsverordnung (BBV; SR 412.101)
+[^11]: Insbesondere nach der Interkantonalen Fachschulvereinbarung vom 27. August 1998 (Beitritt von Appenzell Ausserrhoden durch Kantonsratsbeschluss vom 16. November 1998).
+[^12]: Art. 36 Abs. 2 EG zum BBG
