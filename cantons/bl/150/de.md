@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "150"
 title: "Gesetz über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons"
 lang: "de"
-version: "2013-07-01"
-source: "https://www.lexfind.ch/tolv/12131/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/12139/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3061"
 format: "pdf"
 ---
@@ -16,10 +16,9 @@ format: "pdf"
 Gesetz
 über die Arbeitsverhältnisse der Mitarbeiterinnen und
 Mitarbeiter des Kantons (Personalgesetz)
-Vom 25. September 1997 (Stand 1. Juli 2013)
-
+Vom 25. September 1997 (Stand 1. Januar 2015)
 Der Landrat des Kantons Basel-Landschaft,
-gestützt auf § 81 Absatz 1 Buchstabe b der Verfassung des Kantons Basel-Landschaft vom 17. Mai 19841),
+gestützt auf § 81 Absatz 1 Buchstabe b der Verfassung des Kantons BaselLandschaft vom 17. Mai 19841),
 beschliesst:2)
 
 1 Allgemeine Bestimmungen
@@ -53,7 +52,7 @@ Vorbehalten bleiben abweichende Bestimmungen in anderen Gesetzen.
 Weitere Unterstellungen
 1
 Unter Vorbehalt abweichender Regelungen in anderen Gesetzen gilt dieses
-Gesetz auch für
+Gesetz auch für:
 a.
 die nebenamtlichen Richterinnen und Richter;
 1) GS 29.276, SGS 100
@@ -131,7 +130,8 @@ d.
 für nachhaltig ausgestaltete Anstellungen sorgen und das nachhaltige
 Verhalten fördern;
 e.
-eine offene Information und partizipative Entscheidungsfindung gewährleisten;
+eine offene Information und partizipative Entscheidungsfindung
+gewährleisten;
 f.
 die berufliche Entwicklung der Mitarbeitenden fördern sowie deren
 Arbeitsfähigkeit und Gesundheit schützen;
@@ -173,11 +173,11 @@ GS 32.1008
 
 150
 
-3
-
 Die Vorgesetzten streben die Delegation von Aufgaben, Kompetenzen und
 Verantwortung an. Sie informieren die Mitarbeitenden frühzeitig und vollständig
 über Tatsachen und Vorhaben, die für deren Tätigkeit von Bedeutung sind.
+3
+
 1.4 Datenschutz
 § 10
 Erhebung, Aufbewahrung und Vernichtung von Daten
@@ -241,7 +241,7 @@ Die Verordnung bezeichnet die hoheitlichen Funktionen und regelt die Ausnahmen v
 Entstehung des Arbeitsverhältnisses
 1
 Das Arbeitsverhältnis entsteht durch schriftlichen Vertrag, sofern Verfassung
-oder Gesetz nicht die Wahl durch das Volk, den Landrat oder den Regierungsrat vorsehen. *
+oder Gesetz nicht die Wahl durch das Volk, den Landrat oder den Regierungs rat vorsehen. *
 2
 Die Verordnung regelt das Verfahren der Anstellung.
 § 14
@@ -270,9 +270,9 @@ GS 32.1008
 
 150
 
+Für vom Volk, vom Landrat oder vom Regierungsrat gewählte Mitarbeiterinnen und Mitarbeiter gilt keine Probezeit. *
 4
 
-Für vom Volk, vom Landrat oder vom Regierungsrat gewählte Mitarbeiterinnen und Mitarbeiter gilt keine Probezeit. *
 2.3 Beendigung
 § 16
 Beendigungsarten
@@ -393,14 +393,18 @@ der Zusprechung einer Teilinvalidenrente ist das Arbeitsverhältnis neu abzuschl
 Erreichen der Altersgrenze
 1
 Das Arbeitsverhältnis endet grundsätzlich am letzten Tag des Monates, in
-dem die Mitarbeiterinnen und Mitarbeiter das 64. Altersjahr vollendet haben. *
+dem die Mitarbeiterinnen und Mitarbeiter das 65. Altersjahr vollendet haben. *
 2
-Das Arbeitsverhältnis kann im gegenseitigen Einvernehmen über die Altersgrenze hinaus bis zum Ende des laufenden Kalender- oder Schuljahres verlängert werden.
+Das Arbeitsverhältnis kann im gegenseitigen Einvernehmen über die Altersgrenze hinaus bis höchstens zur Vollendung des 70. Altersjahres verlängert
+werden. *
 3
 Lehrkräfte können durch die Anstellungsbehörde verpflichtet werden, das
 Schulsemester zu vollenden, in dem sie die Altersgrenze erreichen.
 4
 Für Mitarbeiterinnen und Mitarbeiter, die im Rahmen befristeter Arbeitsverhältnisse beschäftigt werden, gilt keine Altersgrenze.
+5
+Im Falle einer Teilpensionierung darf die Summe des Teilpensionierungs- und
+des Beschäftigungsgrads nicht höher als 100% sein. *
 § 24
 Beendigung im gegenseitigen Einvernehmen
 1
@@ -428,7 +432,6 @@ nach § 19 Absatz 3 Buchstabe b dieses Gesetzes unverschuldet unzumutbare
 Folgen erleiden, einmalig eine Härtefallleistung gewähren.
 2
 Das Nähere regelt die Verordnung.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.1008
@@ -449,7 +452,7 @@ sind nach Ablauf der Probezeit sinngemäss anzuwenden. Im Falle unverschuldeter 
 § 27
 Schutz der Persönlichkeit
 1
-Der Kanton achtet und schützt die Würde und Persönlichkeit der Mitarbeiterinnen und Mitarbeiter.
+Der Kanton achtet und schützt die Würde und Persönlichkeit der Mitarbeite rinnen und Mitarbeiter.
 2
 Er schützt Mitarbeiterinnen und Mitarbeiter vor Angriffen, die im Zusammenhang mit ihrer Aufgabenerfüllung stehen.
 § 28
@@ -539,7 +542,6 @@ Angaben über die Art und Dauer des Arbeitsverhältnisses zu beschränken.
 Schutz vor ungerechtfertigten Angriffen, Kostenersatz
 1
 Der Kanton gewährt Mitarbeitenden Rechtsschutz, wenn gegen sie von Dritten im Zusammenhang mit ihrer Tätigkeit für den Kanton ein gerichtliches Verfahren angehoben wird.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.1008
@@ -547,8 +549,6 @@ GS 32.1008
 11
 
 150
-
-2
 
 Mitarbeitende, die sich veranlasst sehen, gegen jemanden wegen Vorkommnissen im Zusammenhang mit ihrer Tätigkeit beim Kanton gerichtlich vorzugehen, können beim Kanton um Rechtsschutz ersuchen.
 3
@@ -558,6 +558,8 @@ Rechtsschutzes.
 Der Regierungsrat bzw. die Geschäftsleitung des Kantonsgerichts kann von
 den betroffenen Mitarbeitenden je nach Ausgang des gerichtlichen Verfahrens
 voll oder teilweise Ersatz für seine Leistungen fordern bzw. die Kosten nachträglich voll, teilweise oder nicht übernehmen.
+2
+
 3.2 Pflichten
 § 36
 Grundsatz
@@ -600,15 +602,15 @@ GS 32.1008
 
 150
 
-3
-
 Die Mitarbeiterinnen und Mitarbeiter können im Rahmen der Zumutbarkeit
 vorübergehend über die ordentliche und die vereinbarte Arbeitszeit hinaus in
 Anspruch genommen werden, wenn es der Arbeitsanfall erfordert. Überstunden müssen in der Regel kompensiert werden. Die Einzelheiten regelt die Verordnung.
+3
+
 § 40
 
-Vorübergehende Zuweisung von anderer Arbeit, Verlegung
-des Arbeitsortes
+Vorübergehende Zuweisung von anderer Arbeit, Verlegung des
+Arbeitsortes
 1
 Die Vorgesetzten können Mitarbeiterinnen und Mitarbeitern vorübergehend
 eine ihren Fähigkeiten entsprechende Arbeit zuweisen, auch wenn eine solche
@@ -762,19 +764,17 @@ GS 32.1008
 
 150
 
-2
-
 Einer Mitarbeiterin oder einem Mitarbeiter darf infolge einer Tätigkeit in einer
 Betriebskommission, in der Arbeitsgemeinschaft oder in einem Personalverband kein Nachteil erwachsen.
+2
 
 5 Versicherungswesen und Haftung
 § 53
 Sozialversicherungen
 1
-Es besteht eine Vorsorgeeinrichtung als rechtsfähige Körperschaft des öffentlichen Rechts gemäss Bundesgesetz über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge.
+…*
 2
-Der Landrat regelt in den Statuten die Organisation, die Beitrittspflicht, die
-Beitragsleistungen der Versicherten und der angeschlossenen Arbeitgeberinnen und Arbeitgeber sowie die Leistungen der Vorsorgeeinrichtung.
+…*
 3
 Der Regierungsrat kann zur Absicherung der Folgen von Krankheit und Unfall
 Kollektivversicherungen abschliessen.
@@ -797,6 +797,15 @@ Der Kanton haftet den Mitarbeiterinnen und Mitarbeitern nach den Bestimmungen de
 Das Verfahren für die Geltendmachung von Forderungen gegen den Kanton
 richtet sich nach den §§ 71 und 72 dieses Gesetzes.
 
+6 Bestimmungen für auf Amtsperiode Gewählte
+§ 56
+Dauer des Arbeitsverhältnisses
+1
+Für vom Volk, vom Landrat oder vom Regierungsrat gewählte Mitarbeiterinnen und Mitarbeiter entspricht die Dauer des Arbeitsverhältnisses der Dauer
+der jeweiligen Amtsperiode. *
+2
+Das Arbeitsverhältnis der auf Amtsperiode Gewählten endet mit dem Tage
+des Ablaufes der Amtsperiode.
 1) SGS 100
 2) GS 36.732, SGS 105
 
@@ -808,15 +817,6 @@ GS 32.1008
 
 150
 
-6 Bestimmungen für auf Amtsperiode Gewählte
-§ 56
-Dauer des Arbeitsverhältnisses
-1
-Für vom Volk, vom Landrat oder vom Regierungsrat gewählte Mitarbeiterinnen und Mitarbeiter entspricht die Dauer des Arbeitsverhältnisses der Dauer
-der jeweiligen Amtsperiode. *
-2
-Das Arbeitsverhältnis der auf Amtsperiode Gewählten endet mit dem Tage
-des Ablaufes der Amtsperiode.
 § 57
 Auflösung des Arbeitsverhältnisses
 1
@@ -856,6 +856,12 @@ Sind seit dem Vorfall 5 Jahre verflossen, so kann kein Disziplinarverfahren
 mehr eingeleitet werden.
 4
 Das Nähere regelt das Dekret.
+§ 60
+Disziplinarbehörden
+1
+Disziplinarbehörden sind: *
+a. * der Landrat gegenüber den Präsidentinnen und Präsidenten sowie Richterinnen und Richtern des Kantonsgerichts, den Mitgliedern der Fachkommission Aufsicht Staatsanwaltschaft und Jugendanwaltschaft, den Vorsteherinnen bzw. Vorstehern der Besonderen Behörden sowie den Leitenden Staatsanwältinnen und Staatsanwälten;
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.1008
@@ -864,12 +870,8 @@ GS 32.1008
 
 150
 
-§ 60
-Disziplinarbehörden
-1
-Disziplinarbehörden sind: *
-a. * der Landrat gegenüber den Präsidentinnen und Präsidenten sowie Richterinnen und Richtern des Kantonsgerichts, den Mitgliedern der Fachkommission Aufsicht Staatsanwaltschaft und Jugendanwaltschaft, den Vorsteherinnen bzw. Vorstehern der Besonderen Behörden sowie den Leitenden Staatsanwältinnen und Staatsanwälten;
 b.
+
 die Geschäftsleitung des Kantonsgerichts gegenüber den Präsidentinnen
 und Präsidenten, Richterinnen und Richtern der erstinstanzlichen Gerichte und den Friedensrichterinnen und Friedensrichtern;
 c.
@@ -907,6 +909,12 @@ Wahl
 1
 Inhaberinnen und Inhaber von Nebenämtern werden durch Volk, Landrat oder
 Regierungsrat auf Amtsperiode gewählt.
+§ 65 *
+Vergütung, Auslagen, Schadenersatz
+1
+Das Dekret regelt die Vergütung.
+2
+Die Verordnung regelt den Auslagen- und den Schadenersatz.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -916,12 +924,6 @@ GS 32.1008
 
 150
 
-§ 65 *
-Vergütung, Auslagen, Schadenersatz
-1
-Das Dekret regelt die Vergütung.
-2
-Die Verordnung regelt den Auslagen- und den Schadenersatz.
 § 66 *
 Übrige Leistungen
 1
@@ -963,6 +965,9 @@ Anhörung
 1
 Die Mitarbeiterinnen und Mitarbeiter sind vor Erlass einer sie belastenden
 Verfügung anzuhören.
+2
+Wenn ein sofortiger Entscheid im öffentlichen Interesse notwendig ist, kann er
+vorläufig gefällt werden. Die Anhörung ist sobald wie möglich nachzuholen.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -971,10 +976,7 @@ GS 32.1008
 150
 
 19
-2
 
-Wenn ein sofortiger Entscheid im öffentlichen Interesse notwendig ist, kann er
-vorläufig gefällt werden. Die Anhörung ist sobald wie möglich nachzuholen.
 § 71 *
 Beschwerde gegen Verfügungen der Anstellungsbehörde
 1
@@ -983,7 +985,7 @@ a.
 beim Regierungsrat gegen Verfügungen der verwaltungsinternen Anstellungsbehörde, unter Vorbehalt von Absatz 2;
 b. * beim Kantonsgericht gegen Verfügungen der gerichtlichen Anstellungsbehörde sowie des Ombudsman.
 2
-Die Anfechtbarkeit von Verfügungen des Regierungsrates als Anstellungsbehörde richtet sich nach der Verwaltungsprozessordnung (VPO)1).
+Die Anfechtbarkeit von Verfügungen des Regierungsrates als Anstellungsbehörde richtet sich nach der Verwaltungsprozessordnung (VPO) 1).
 3
 Das Beschwerdeverfahren ist unter Vorbehalt von § 20 Absatz 2 des Verwaltungsverfahrensgesetzes Basel-Landschaft vom 13. Juni 19882) kostenlos. *
 4
@@ -1001,7 +1003,7 @@ Disziplinarentscheide des Landrates und des Regierungsrates;
 b.
 Disziplinarentscheide der Geschäftsleitung Gerichte.
 3
-Für das Verfahren vor dem Kantonsgericht sind die Bestimmungen der Verwaltungsprozessordnung (VPO)3) sinngemäss anwendbar. *
+Für das Verfahren vor dem Kantonsgericht sind die Bestimmungen der Verwaltungsprozessordnung (VPO) 3) sinngemäss anwendbar. *
 
 9 Übergangsbestimmungen
 § 73
@@ -1041,12 +1043,12 @@ Gesetz über die Einführung des Zivilgesetzbuches: Das Gesetz vom 30.
 Mai 19111) über die Einführung des Zivilgesetzbuches wird wie folgt geändert: ...2)
 b.
 Gesetz betreffend die Amtsvormundschaft: Das Gesetz vom 19. Juni
-19613) betreffend die Amtsvormundschaft wird wie folgt geändert: ...4)
+19613) betreffend die Amtsvormundschaft wird wie folgt geändert: ... 4)
 c.
 Gesetz über die Jugendstrafrechtspflege: Das Gesetz vom 1. Dezember
-19805) über die Jugendstrafrechtspflege wird wie folgt geändert: ...6)
+19805) über die Jugendstrafrechtspflege wird wie folgt geändert: ... 6)
 d.
-Gesetz über die Verfassungs- und Verwaltungsprozessordnung: Das Gesetz vom 16. Dezember 19937) über die Verfassungs- und Verwaltungsprozessordnung wird wie folgt geändert: ...8)
+Gesetz über die Verfassungs- und Verwaltungsprozessordnung: Das Gesetz vom 16. Dezember 19937) über die Verfassungs- und Verwaltungsprozessordnung wird wie folgt geändert: ... 8)
 e.
 Polizeigesetz: Das Polizeigesetz vom 28. November 1996 9) wird wie folgt
 geändert: ...10)
@@ -1054,16 +1056,16 @@ f.
 Schulgesetz: Das Schulgesetz vom 26. April 1979 11) wird wie folgt geändert: ...12)
 g.
 Gesetz über die Berufsbildung: Das Gesetz vom 10. Juni 1985 13) über die
-Berufsbildung wird wie folgt geändert: ...14)
+Berufsbildung wird wie folgt geändert: ... 14)
 h.
 Gesetz über die Kinder- und Erziehungsheime: Das Gesetz vom 24. September 195115) über die Kinder- und Erziehungsheime wird wie folgt geändert: ...16)
 i.
 Spitalgesetz vom 24. Juni 1976: Das Spitalgesetz vom 24. Juni 1976 17)
-wird wie folgt geändert: ...18)
+wird wie folgt geändert: ... 18)
 j.
-Gesetz betreffend die Organisation der richterlichen Behörden (Gerichtsverfassungsgesetz): Das Gesetz vom 30. Oktober 194119) betreffend die
+Gesetz betreffend die Organisation der richterlichen Behörden (Gerichtsverfassungsgesetz): Das Gesetz vom 30. Oktober 1941 19) betreffend die
 Organisation der richterlichen Behörden (Gerichtsverfassungsgesetz)
-wird wie folgt geändert: ...20)
+wird wie folgt geändert: ... 20)
 1) GS 16.104, SGS 211
 2) GS 32.1024
 3) GS 21.746, SGS 214
@@ -1096,7 +1098,7 @@ GS 32.1008
 k.
 
 Gesetz über den Schutz von Personendaten (Datenschutzgesetz): Das
-Gesetz vom 7. März 19911) über den Schutz von Personendaten (Datenschutzgesetz) wird wie folgt geändert: ...2)
+Gesetz vom 7. März 19911) über den Schutz von Personendaten (Datenschutzgesetz) wird wie folgt geändert: ... 2)
 
 11 Schlussbestimmungen
 § 76
@@ -1504,23 +1506,23 @@ wg. GS 37.1049
 
 16.05.2013
 
-01.07.2013
+01.01.2015
 
-§1
+§ 23 Abs. 1
 
-totalrevidiert
+geändert
 
-GS 38.223
+GS 38.0273
 
 16.05.2013
 
-01.07.2013
+01.01.2015
 
-§6
+§ 23 Abs. 2
 
-totalrevidiert
+geändert
 
-GS 38.223
+GS 38.0273
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1538,6 +1540,66 @@ Element
 Wirkung
 
 Publiziert mit
+
+16.05.2013
+
+01.01.2015
+
+§ 23 Abs. 5
+
+eingefügt
+
+GS 38.0273
+
+16.05.2013
+
+01.01.2015
+
+§ 53 Abs. 1
+
+aufgehoben
+
+GS 38.0273
+
+16.05.2013
+
+01.01.2015
+
+§ 53 Abs. 2
+
+aufgehoben
+
+GS 38.0273
+
+16.05.2013
+
+01.01.2015
+
+Anhang 1
+
+Name und Inhalt geändert
+
+GS 38.0273
+
+16.05.2013
+
+01.07.2013
+
+§1
+
+totalrevidiert
+
+GS 38.223
+
+16.05.2013
+
+01.07.2013
+
+§6
+
+totalrevidiert
+
+GS 38.223
 
 16.05.2013
 
@@ -1908,6 +1970,36 @@ geändert
 
 GS 33.1280
 
+§ 23 Abs. 1
+
+16.05.2013
+
+01.01.2015
+
+geändert
+
+GS 38.0273
+
+§ 23 Abs. 2
+
+16.05.2013
+
+01.01.2015
+
+geändert
+
+GS 38.0273
+
+§ 23 Abs. 5
+
+16.05.2013
+
+01.01.2015
+
+eingefügt
+
+GS 38.0273
+
 § 25
 
 14.06.2012
@@ -1968,6 +2060,26 @@ geändert
 
 wg. GS 37.1165
 
+§ 53 Abs. 1
+
+16.05.2013
+
+01.01.2015
+
+aufgehoben
+
+GS 38.0273
+
+§ 53 Abs. 2
+
+16.05.2013
+
+01.01.2015
+
+aufgehoben
+
+GS 38.0273
+
 § 55
 
 24.04.2008
@@ -1977,6 +2089,23 @@ wg. GS 37.1165
 totalrevidiert
 
 GS 36.737
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 32.1008
+
+150
+
+25
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
 
 § 56 Abs. 1
 
@@ -2027,23 +2156,6 @@ GS 34.1065
 totalrevidiert
 
 GS 34.1065
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 32.1008
-
-150
-
-25
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 67 Abs. 2
 
@@ -2135,6 +2247,18 @@ aufgehoben
 
 GS 37.887
 
+Anhang 1
+
+16.05.2013
+
+01.01.2015
+
+Name und Inhalt geän-
+
+GS 38.0273
+
+dert
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.1008
@@ -2169,6 +2293,14 @@ GS-Nr.
 In Kraft seit
 
 Bemerkungen
+
+16.05.2013
+
+38.0273
+
+01.01.2015
+
+LRV 2012/176
 
 16.05.2013
 
