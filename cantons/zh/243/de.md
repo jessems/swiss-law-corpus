@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "243"
 title: "Notariatsgebührenverordnung"
 lang: "de"
-version: "2013-03-01"
-source: "https://zh.odat.ch/cc/243-080.html"
+version: "2015-01-01"
+source: "https://zh.odat.ch/cc/243-087.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23069"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -139,23 +139,26 @@ Ansatz/Fr. Grundbuchgebühren siehe Ziff.:
 
 |  | Enthält ein zu beurkundendes Rechtsgeschäft weitere damit im Zusammenhang stehende beurkundungspflichtige Tatbestände, vermindert sich die Beurkundungsgebühr auf die Hälfte der dafür festgesetzten Ansätze. Die Gebühren dieser Ziffer sind auch für Verträge über ausserhalb des Kantons (auch im Ausland) gelegene Grundstücke geschuldet. |  |  |
 |---|---|---|---|
-| 1.1 | Verträge auf Eigentumsübertragung |  |  |
-| 1.1.1 | Im Allgemeinen (auch Vorvertrag, Vertragsübertragung, Begrün |  | 2.2.1, 2.2.2, |
-|  | dung und Übertragung von Kaufs-, Rückkaufs- und limitierten Vorkaufsrechten, Sacheinlage und Vermögensübertragung) vom Verkehrswert des Grundstücks bzw. von dem von der Eigentumsänderung betroffenen Wertanteil bei einer Gesamthandschaft mindestens | 1‰ 100 | 2.2.4, 2.2.9, 2.5.1 |
+| 1.1 Verträge auf Eigentumsübertragung |  |  |  |
+| 1.1.1 | Im Allgemeinen (auch Vorvertrag, Vertragsübertragung, Begründung und Übertragung von Kaufs-, Rückkaufs- und limitierten Vorkaufsrechten, Sacheinlage und Vermögensübertragung) vom Verkehrswert des Grundstücks bzw. von dem von der Eigentumsänderung betroffenen Wertanteil bei einer Gesamthandschaft mindestens | 1‰ 100 | 2.2.1, 2.2.2, 2.2.4, 2.2.9, 2.5.1 |
 | 1.1.2 | Eigentumsänderungen an Strassen |  |  |
 | 1.1.2.1 | Unentgeltliche Abtretung von Flurwegen und Privatstrassen pro Grundstück | 50 | 2.2.3.1 |
 | 1.1.2.2 | Abtretung an öffentliches Strassengebiet pro Abtretungsobjekt | 50 | 2.2.3.2 |
-| 1.2 | Grundpfandrechte |  |  |
-| 1.2.1 | Errichtung und Erhöhung von der Pfandsumme oder vom Erhöhungsbetrag mindestens | 1‰ 100 | 2.3.1 |
+| 1.1.3<sup>[^9]</sup> | Steuerbefreite Eigentumsänderung bei Vermögensübertragungen und Sacheinlagen pro Stunde | 120 | 2.2.9 |
 
 |  |  | Ansatz/Fr. | Grundbuchgebühren siehe Ziff.: |
 |---|---|---|---|
+| 1.2 | Grundpfandrechte |  |  |
+| 1.2.1 | Errichtung und Erhöhung von der Pfandsumme oder vom Erhöhungsbetrag mindestens | 1‰ 100 | 2.3.1 |
 | 1.2.2 | Errichtung und Erhöhung von Pfandrechten bei gleichzeitiger Löschung oder Teillöschung solcher Rechte zulasten des gleichen Pfandes – vom Betrag, um den der neue Gesamtbetrag der Pfandsumme den bisherigen übersteigt pro neues Pfandrecht mindestens – wenn die neue Pfandsumme die bisherige nicht übersteigt, pro neues Pfandrecht | 1‰ 100 100 | 2.3.2 |
 | 1.2.3 | Pfandrechtserneuerung von der Pfandsumme mindestens | 0,5‰ 100 | 2.3.5.4 |
 | 1.2.4 | Pfandeinsetzung, pro Pfandrecht vom Verkehrswert des einzusetzenden Pfandes mindestens jedoch höchstens 1‰ der Pfandsumme | 0,5‰ 50 | 2.3.3 |
 | 1.2.5 | Festsetzung oder Erhöhung des Maximal-zinsfusses sofern nicht gleichzeitig Gebühren nach den Ziff. 1.2.1, 1.2.2 oder 1.2.3 geschuldet werden | 50 | 2.3.5.1 |
 | 1.2.6 | Umwandlung eines Schuldbriefs | 50 | 2.3.5.3 |
 | 1.3 | Begründung von Stockwerkeigentum pro Einheit pro aufgeteiltes Grundstück mindestens | 50–100 1000 | 2.1 |
+
+|  |  | Ansatz/Fr. | Grundbuchgebühren siehe Ziff.: |
+|---|---|---|---|
 | 1.4 | Einräumung und Änderung anderer dinglicher oder persönlicher Rechte |  |  |
 | 1.4.1 | Dienstbarkeiten und Grundlasten |  | 2.1, 2.4 |
 | 1.4.1.1 | Begründung und Ausdehnung – vom Wert der Gegenleistung (bei wiederkehrenden Leistungen höchstens vom 20-fachen Wert der Jahresleistung) | 1‰ |  |
@@ -195,7 +198,7 @@ Ansatz/Fr. Grundbuchgebühren siehe Ziff.:
 | im Rahmen von | 100–300 |  |  |
 | 2.2.7 | Eigentumsänderung infolge Einbringen eines Grundstücks in ein Gesamthandverhältnis, Übernahme eines Grundstücks durch einen Beteiligten einer Gesamthandschaft, Ein- oder Austritt eines Gesamthänders vom Verkehrswert berechnet von dem von der Eigentumsänderung betroffenen Wertanteil mindestens | 1,5‰ 100 |  |
 | 2.2.8 | Umwandlung eines Gesamthandverhältnisses in ein anderes ohne Veränderung im Personenbestand (Erbengemeinschaft, einfache Gesellschaft, Kollektivgesellschaft, Kommanditgesellschaft, Gütergemeinschaft) pro Grundstück im Rahmen von | 50 100–300 |  |
-| 2.2.9 | Steuerbefreite Eigentumsänderung durch Fusion, Spaltung, Vermögensübertragung oder Sacheinlage, oder infolge entsprechender Tatbestände nach öffentlichem Recht pro Grundstück |  | 1.1.1 |
+| 2.2.9<sup>[^10]</sup> | Steuerbefreite Eigentumsänderung durch Fusion, Spaltung, Vermögensübertragung oder Sacheinlage oder infolge entsprechender Tatbestände nach öffentlichem Recht pro Grundstück |  | 1.1.3, 4.4.3.2 |
 | – bis fünf Grundstücke | 250 |  |  |
 | – jedes weitere Grundstück | 100 |  |  |
 | mindestens | 500 |  |  |
@@ -292,7 +295,7 @@ Beurkundungsgebühren siehe Ziff.:
 
 # 2.8 Einführung des Grundbuchs
 
-| 2.8.1 | Bereinigung der Rechtsverhältnisse, sofern damit eine Neufassung von Dienstbarkeiten, Grundlasten und angemerkten Rechtsverhältnissen oder die Eintragung bereits bestehender dinglicher Rechte (Art. 43 SchlT ZGB<sup>[^9]</sup>) verbunden ist, inbegriffen die Einvernahme der Grundeigentümerin oder des Grundeigentümers und die Protokollführung pro Grundstück | 50–250 |
+| 2.8.1 | Bereinigung der Rechtsverhältnisse, sofern damit eine Neufassung von Dienstbarkeiten, Grundlasten und angemerkten Rechtsverhältnissen oder die Eintragung bereits bestehender dinglicher Rechte (Art. 43 SchlT ZGB<sup>[^11]</sup>) verbunden ist, inbegriffen die Einvernahme der Grundeigentümerin oder des Grundeigentümers und die Protokollführung pro Grundstück | 50–250 |
 |---|---|---|
 | 2.8.2 | Sühnverhandlung inbegriffen Protokollführung, Weisung und Amtsbericht oder Ausarbeitung eines Vergleichs. Es wird die gleiche Gebühr wie im Sühnverfahren vor der Friedensrichterin oder dem Friedensrichter erhoben. |  |
 | 2.9 | Selbstständiger besonderer Eintrag wofür keine andere Gebühr vorgesehen ist (sofern nicht § 3 oder § 4 Anwendung findet) pro Grundstück im Rahmen von | 50 100–300 |
@@ -324,21 +327,22 @@ vom Inventarwert aller Aktiven, pro angefangenen oder ganzen Monat
 - 3.3.1 durch das Amt allein
   - vom erzielten oder erzielbaren Miet- oder Pachtzins 5%
   - bei Beträgen über Fr. 200 000 pro Jahr und Gebäude 3–5% auf das Jahr gerechnet mindestens 10 000
+  - bei nicht vermietbaren Objekten pro Stunde 180
 
-|  | – bei nicht vermietbaren Objekten pro Stunde | 180 |
-|---|---|---|
-| 3.3.2 | unter Mitwirkung von Dritten – vom erzielten oder erzielbaren Miet- oder Pachtzins | 1% |
-| – bei Beträgen über Fr. 200 000 pro Jahr und Gebäude | 0,5–1% |  |
-| auf das Jahr gerechnet mindestens | 2000 |  |
+| 3.3.2 unter Mitwirkung von Dritten – vom erzielten oder erzielbaren Miet- oder Pachtzins | 1% |
+|---|---|
+| – bei Beträgen über Fr. 200 000 pro Jahr |  |
+| und Gebäude | 0,5–1% |
+| auf das Jahr gerechnet mindestens | 2000 |
 
-# 3.4 Verwertungen
+# 3.4[^10] Verwertungen
 
 von den Bruttoerlösen
 
 - der Grundstücke 1‰
 - der Fahrhabe 1% mindestens 50
 - der Wertschriften 1‰
-- der Guthaben und sonstigen Ansprüche 0,5‰ pro Inventarposition mindestens 20 Erfordert die Verwertung, gemessen am Erlös, erhebliche Umtriebe, wird die Hälfte des Zeitaufwands zusätzlich verrechnet.
+- der Guthaben und sonstigen Ansprüche 0,5% pro Inventarposition mindestens 20 Erfordert die Verwertung, gemessen am Erlös, erhebliche Umtriebe, wird die Hälfte des Zeitaufwands zusätzlich verrechnet.
 
 # 3.5 Besondere Entschädigung in Fällen, die durch die Ziff. 3.1–3.4 nicht erfassbar sind
 
@@ -346,45 +350,40 @@ Festsetzung durch das Notariat pro Fall bis 2000 Soll die Gebühr höher angeset
 
 Ansatz/Fr.
 
-# 4 Öffentliche Beurkundungen ausserhalb des Sachenrechts und andere notarielle Verrichtungen 4.1 Personenrecht
+# 4 Öffentliche Beurkundungen ausserhalb des Sachenrechts und andere notarielle Verrichtungen
 
-Stiftung
-
-| – bei Grundstücken, vom Verkehrswert | 1‰ |
-|---|---|
-| – vom übrigen Vermögen | 1‰ |
-| mindestens | 300 |
-
-# 4.2 Familien- und Partnerschaftsrecht
-
-| 4.2.1 | Ehevertrag, Vermögensvertrag | 200–5000 |
+| 4.1 | Personenrecht |  |
 |---|---|---|
+|  | Stiftung |  |
+|  | – bei Grundstücken, vom Verkehrswert | 1‰ |
+| – vom übrigen Vermögen | 1‰ |  |
+| mindestens | 300 |  |
+| 4.2 | Familien- und Partnerschaftsrecht |  |
+| 4.2.1 | Ehevertrag, Vermögensvertrag | 200–5000 |
 | 4.2.2 | Inventar mit Urkunde über die Vermögenswerte der Ehegatten bzw. der eingetragenen Partnerinnen oder Partner | 150–1000 |
-
-# 4.3 Erbrecht
-
-- 4.3.1 Testamentsentwurf, inbegriffen die Beratung 50–2500
-- 4.3.2 Öffentliche letztwillige Verfügung 200–5000
-- 4.3.3 Erbvertrag 300–7500
-- 4.3.4 Deposition einer Verfügung von Todes wegen
-- 4.3.4.1 Deposition 150
-- 4.3.4.2 Periodische Revision 10
+| 4.2.3<sup>[^9]</sup> | Vorsorgeauftrag (Beratung, Errichtung, Widerruf) pro Stunde | 180 |
+| 4.3 | Erbrecht |  |
+| 4.3.1 | Testamentsentwurf, inbegriffen die Beratung | 50–2500 |
+| 4.3.2 | Öffentliche letztwillige Verfügung | 200–5000 |
+| 4.3.3 | Erbvertrag | 300–7500 |
+| 4.3.4 | Deposition einer Verfügung von Todes wegen |  |
+| 4.3.4.1 | Deposition | 150 |
+| 4.3.4.2 | Periodische Revision | 10 |
 
 # 4.4 Obligationenrecht
 
-| 4.4.1 | Bürgschaft, pro Beurkundungsakt vom verbürgten Höchstbetrag | 0,5‰ |
-|---|---|---|
-| im Rahmen von | 100–500 |  |
-
-- 4.4.2 Verpfründungsvertrag Grundgebühr 300–500 – für Grundstücke zusätzlich die Gebühr nach Ziff. 1.1.1 – für übriges Vermögen zusätzlich 1‰
+- 4.4.1 Bürgschaft, pro Beurkundungsakt vom verbürgten Höchstbetrag 0,5‰ im Rahmen von 100–500
+- 4.4.2 Verpfründungsvertrag Grundgebühr 300–500
+  - für Grundstücke zusätzlich die Gebühr nach Ziff. 1.1.1
+  - für übriges Vermögen zusätzlich 1‰
 - 4.4.3 Gesellschaftsrechtliche Beurkundungen
 - 4.4.3.1 Gründung oder Kapitalerhöhung einer AG oder GmbH vom Kapital oder vom Erhöhungsbetrag 1‰
-  - für Publikumsgesellschaften gemäss Art. 727 Abs. 1 Ziff. 1 OR[^10] im Rahmen von 500–15 000
-- für grössere Unternehmen gemäss Art. 727 Abs. 1 Ziff. 2 und 3 OR[^10] im Rahmen von 500–10 000 – für die übrigen Gesellschaften im Rahmen von 500–5000
+  - für Publikumsgesellschaften gemäss Art. 727 Abs. 1 Ziff. 1 OR[^12] im Rahmen von 500–15 000
+- für grössere Unternehmen gemäss Art. 727 Abs. 1 Ziff. 2 und 3 OR[^12] im Rahmen von 500–10 000 – für die übrigen Gesellschaften im Rahmen von 500–5000
 - 4.4.3.2 Übrige gesellschaftsrechtliche Urkunden, wie Statutenänderung, Feststellungen usw. vom Kapital 0,2–0,5‰
-  - Publikumsgesellschaften gemäss Art. 727 Abs. 1 Ziff. 1 OR[^10] im Rahmen von 250–7500
+  - Publikumsgesellschaften gemäss Art. 727 Abs. 1 Ziff. 1 OR[^12] im Rahmen von 250–7500
 
-| – für grössere Unternehmen gemäss Art. 727 Abs. 1 Ziff. 2 und 3 OR<sup>[^10]</sup> im Rahmen von | 250–5000 |
+| – für grössere Unternehmen gemäss Art. 727 Abs. 1 Ziff. 2 und 3 OR<sup>[^12]</sup> im Rahmen von | 250–5000 |
 |---|---|
 | – für die übrigen Gesellschaften im Rahmen von Für Geschäfte mit geringerer Bedeutung setzt die Finanzdirektion die Höchstbeträge bis auf 40% herab. | 250–2500 |
 
@@ -395,7 +394,7 @@ Stiftung
 # 4.5 Beglaubigungen
 
 - 4.5.1 Beglaubigung einer Unterschrift oder eines Handzeichens 20–250
-- 4.5.2 Beglaubigung einer Abschrift, einer Fotokopie oder eines Auszuges pro ganze oder angefangene Seite 3–5 mindestens 20
+- 4.5.2 Beglaubigung einer Abschrift, einer Fotokopie oder eines Auszuges pro ganze oder angefangene Seite 3–5 mindestens 20 Ansatz/Fr.
 - 4.5.3 Zusätzliche Feststellungen rechtlicher oder tatsächlicher Verhältnisse im Zusammenhang mit einer Beglaubigung zusätzlich zur Gebühr nach den Ziff. 4.5.1 oder 4.5.2 10–300
 
 # 4.6 Öffentliche Beurkundung von Willenserklärungen, die in Ziff. 4 nicht genannt sind,
@@ -415,9 +414,10 @@ die nicht unter § 3 fallen
 
 # 5.1 Schriftliche Eigentümerauskünfte
 
-| – pro Eigentümerin oder Eigentümer erste Seite | 20 |
-|---|---|
+- pro Eigentümerin oder Eigentümer erste Seite 20
+
 | jede weitere Seite | 5 |
+|---|---|
 | – nach Grundstücken erstes Grundstück | 20 |
 | für jedes weitere Grundstück | 5 |
 
@@ -432,9 +432,9 @@ die nicht unter § 3 fallen
 
 die nicht unter § 3 fällt pro Stunde 180
 
-# 7 Mündliche Auskunft
+# <sup>7</sup>[^10] Mündliche Auskunft
 
-die nicht unter § 3 fällt und für die nicht eine Gebühr nach Ziff. 4.3.1 (Testamentsentwurf) erhoben wird, samt den dafür nötigen Nachschlagungen die erste halbe Stunde ist unentgeltlich für jede weitere Stunde<sup>90</sup>
+die nicht unter § 3 fällt und für die nicht eine Gebühr nach Ziff. 4.3.1 (Testamentsentwurf) oder Ziff. 4.2.3 (Vorsorgeauftrag) erhoben wird, samt den dafür nötigen Nachschlagungen die erste halbe Stunde ist unentgeltlich für jede weitere Stunde 90
 
 Ansatz/Fr.
 
@@ -478,5 +478,7 @@ Werden im Zusammenhang mit Verrichtungen auf Verlangen einer Kundin oder eines K
 [^6]: LS 813.20.
 [^7]: SR 151.3.
 [^8]: SR 281.1.
-[^9]: SR 210.
-[^10]: SR 220.
+[^9]: Eingefügt durch B vom 20. Oktober 2014 (OS 69, 507; ABl 2013-12-06). In Kraft seit 1. Januar 2015.
+[^10]: Fassung gemäss B vom 20. Oktober 2014 (OS 69, 507; ABl 2013-12-06). In Kraft seit 1. Januar 2015.
+[^11]: SR 210.
+[^12]: SR 220.
