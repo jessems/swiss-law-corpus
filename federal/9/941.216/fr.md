@@ -4,8 +4,8 @@ sr: "941.216"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/163"
 title: "Ordonnance du DFJP du 9 mars 2010 sur les instruments de mesure audiométriques (Ordonnance sur l'audiométrie)"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/163/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-163-20130101-fr-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/163/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-163-20150101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,13 +15,14 @@ sur les instruments de mesure audiométriques
 941.216
 
 (Ordonnance sur l’audiométrie)
-du 9 mars 2010 (Etat le 1er janvier 2013)
+du 9 mars 2010 (Etat le 1er janvier 2015)
 
 Le Département fédéral de justice et police (DFJP),
 vu les art. 5, al. 2, 8, al. 2, 16, al. 2, 17, al. 2, 24, al. 3, et 33 de l’ordonnance
 du 15 février 2006 sur les instruments de mesure (ordonnance sur les instruments
 de mesure)1,2
 arrête:
+
 Art. 1
 
 Objet
@@ -69,8 +70,6 @@ b.
 audiomètre: un instrument de mesure servant à la détermination du seuil
 d’audibilité des sons de différentes fréquences ou de la compréhensibilité de
 la parole, y compris les sources sonores comme les dispositifs de reproduction avec leurs supports sonores et fichiers, ainsi que les transducteurs
-acoustiques tels que casques d’écoute, ossivibrateurs ou haut-parleurs en
-champ libre;
 
 RO 2010 1077
 1
@@ -82,9 +81,12 @@ en métrologie), en vigueur depuis le 1er janv. 2013 (RO 2012 7183).
 1
 
 941.216
-c.
 
 Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
+
+acoustiques tels que casques d’écoute, ossivibrateurs ou haut-parleurs en
+champ libre;
+c.
 
 cabine d’audiométrie: une cabine de mesure dont le revêtement intérieur
 absorbe les sons et dans laquelle sont réalisés des examens audiométriques.
@@ -133,11 +135,7 @@ Disposition transitoire
 
 Les instruments de mesure qui ont été mis sur le marché avant l’entrée en vigueur de
 la présente ordonnance peuvent continuer à être utilisés dans la mesure où ils répondent aux exigences de l’art. 4.
-Art. 9
 
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 1er avril 2010.
 3
 
 2
@@ -146,10 +144,23 @@ La désignation de l’unité administrative a été adaptée au 1er janv. 2013 
 l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
 été tenu compte de cette mod. dans tout le texte.
 
-Ordonnance sur l’audiométrie
+O sur l’audiométrie
+
+Art. 9
 
 941.216
-Annexe
+
+Entrée en vigueur
+
+La présente ordonnance entre en vigueur le 1er avril 2010.
+
+3
+
+941.216
+
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
+
+Annexe4
 (art. 4)
 
 Exigences applicables à la vérification des audiomètres
@@ -180,16 +191,18 @@ Vérification des audiomètres
 
 2.1
 
-On distingue deux procédés de vérification, désignées «A» et «B» (voir les
-tableaux 1 à 4). Les audiomètres sont vérifiés chaque année alternativement
-selon le procédé A ou B. Les nouveaux audiomètres sont vérifiés la première
-fois selon le procédé B. Une vérification inclut des mesures comprenant:
-– un casque et une oreille artificielle (pour la conduction aérienne):
+Les tableaux 1 à 4 distinguent deux procédés de vérification, désignés «A»
+et «B». Les audiomètres sont soumis aux deux procédés de vérification à
+chaque installation, que ce soit la première fois après l’achat ou de nouveau
+après une nouvelle installation comme lors d’un déménagement. Ensuite, ils
+sont vérifiés chaque année, alternativement selon le procédé A ou B, en
+commençant par le procédé A. Une vérification comprend des mesures
+effectuées avec:
+– un casque et une oreille artificielle pour la conduction aérienne:
 tableau 1;
-– un ossivibrateur et une mastoïde (pour la conduction osseuse):
-tableau 2;
-– un haut-parleur en cabine (pour le champ libre): tableau 3;
-– des signaux électriques purs (linéarité); tableau 4.
+– un ossivibrateur et une mastoïde pour la conduction osseuse: tableau 2;
+– un haut-parleur en cabine pour le champ libre: tableau 3;
+– des signaux électriques purs pour contrôler la linéarité: tableau 4.
 
 2.2
 
@@ -201,12 +214,18 @@ lecteurs utilisés (si nécessaire, réalisation d’une liste des valeurs de
 réglage pour les différents lecteurs);
 – contrôle des bruits parasites dans la cabine, contrôle du bruit de la ventilation;
 
-3
+4
+
+4
+
+Mise à jour selon le ch. I l’O du DFJP du 19 nov. 2914, en vigueur depuis le
+1er janv. 2015 (RO 2014 4549).
 
 941.216
-2.3
 
-Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
+O sur l’audiométrie
+
+2.3
 
 Pour la vérification du signal vocal, le niveau doit être indiqué en dB SPL:
 La mesure est effectuée avec les réglages de fréquence Impuls et Linear. Elle
@@ -220,161 +239,134 @@ Paramètre
 
 Domaine de mesure
 
-Tolérance
-
-Côté
-
-Procédé
-
 Signal
 sinusoïdal
 
 Fréquence
 
+±5%
 125 Hz à 8 kHz
 (11 pts de mesure)
-à un niveau entre
-75 et 110 dBHL
-
-±5%
-
-Gauche (L)
-et droit (R)
-
-A et B
+à un niveau entre 75 ± 3 dB
+(125 Hz–4 kHz)
+et 110 dBHL
+± 5 dB
+(4 kHz–8 kHz)
 
 Niveau
 
 Distorsion
 
+Tolérance
+
 ± 3 dB
-(125 Hz–4 kHz)
-± 5 dB
-(4 kHz–8 kHz)
-
-125 Hz à 4 kHz
-(9 pts de mesure)
-à un niveau entre
-75 et 110 dBHL
-
-2,5 %
-
-Bruit à
-Niveau
-bande étroite
-
 125 Hz à 8 kHz
-(11 pts de mesure)
-à un niveau entre
-60 et 80 dBHL
-
-± 3 dB
-(125 Hz–4 kHz)
-± 5 dB
+(11 pts de mesure) (125 Hz–4 kHz)
+à un niveau entre 60 ± 5 dB
 (4 kHz–8 kHz)
+et 80 dBHL
 
 Bruit blanc
 
-à un niveau entre
-70 et 90 dBHL Le
+à un niveau entre 70 ± 5 dB
+et 90 dBHL Le
 niveau du signal
 vocal doit être
 mesuré avec les
 réglages Linear /
-Impuls, et
-l’ajustage doit être
-effectué sans
-facteur de correction.
+Impuls, et l’ajustage
+doit être effectué
+sans facteur de
+correction.
 
-± 5 dB
-
-Bruit vocal
 Signal vocal
-
-4
-
-941.216
-
-Ordonnance sur l’audiométrie
-
-Tableau 2
-Conduction osseuse: mesures avec ossivibrateur et mastoïde
-Type de signal
-
-Paramètre
-
-Domaine de mesure
-
-Tolérance
-
-Côté
 
 Procédé
 
-Signal
-sinusoïdal
+Gauche (L) et A et B
+droit (R)
 
-Fréquence
+2,5 %
+125 Hz à 4 kHz
+(9 pts de mesure)
+à un niveau entre 75
+et 110 dBHL
 
-250 Hz à 6 kHz
-(8 pts de mesure)
-à un niveau entre
-20 et 60 dBHL
-
-±5%
-
-Gauche (L)
-et droit (R)
-
-A et B
-
-Niveau
-
-Distorsion
-
-± 3 dB
-(250 Hz–4 kHz)
-± 5 dB
-(4 kHz–6 kHz)
-
-250 Hz à 4 kHz
-(8 pts de mesure)
-à un niveau entre
-20 et 60 dBHL
-
-5,5 %
-
-Bruit à
-Niveau
-bande étroite
-
-250 Hz à 6 kHz
-(8 pts de mesure)
-à un niveau entre
-20 et 60 dBHL
-
-± 3 dB
-(250 Hz–4 kHz)
-± 5 dB
-(4 kHz–6 kHz)
-
-Bruit blanc
-
-à un niveau entre
-20 et 60 dBHL
-
-± 5 dB
-
-Libre
+Bruit à bande Niveau
+étroite
 
 Bruit vocal
-Signal vocal
+
+Côté
 
 5
 
 941.216
 
 Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
+
+Tableau 2
+Conduction osseuse: mesures avec ossivibrateur et mastoïde
+Type de signal
+
+Signal
+sinusoïdal
+
+Paramètre
+
+Domaine de mesure
+
+Fréquence
+
+±5%
+250 Hz à 6 kHz
+(8 pts de mesure)
+à un niveau entre 20 ± 3 dB
+(250 Hz–4 kHz)
+et 60 dBHL
+± 5 dB
+(4 kHz–6 kHz)
+
+Niveau
+
+Distorsion
+
+Tolérance
+
+Procédé
+
+Gauche (L) et A et B
+droit (R)
+
+5,5 %
+250 Hz à 4 kHz
+(8 pts de mesure)
+à un niveau entre 20
+et 60 dBHL
+
+Bruit à bande Niveau
+étroite
+
+± 3 dB
+250 Hz à 6 kHz
+(250 Hz–4 kHz)
+(8 pts de mesure)
+à un niveau entre 20 ± 5 dB
+(4 kHz–6 kHz)
+et 60 dBHL
+
+Bruit blanc
+
+à un niveau entre 20 ± 5 dB
+et 60 dBHL
+
+Bruit vocal
+
+Côté
+
+Libre
+
+Signal vocal
 
 Tableau 3
 Champ libre: mesures avec haut-parleur dans la cabine
@@ -384,44 +376,42 @@ Paramètre
 
 Domaine de mesure
 
+Son ululé
+
+Niveau
+
+± 3 dB
+125 Hz à 8 kHz
+(11 pts de mesure) (125 Hz–4 kHz)
+à un niveau entre 60 ± 5 dB
+(4 kHz–8 kHz)
+et 90 dBHL
+
+Bruit à bande
+étroite
+Bruit blanc
+Bruit vocal
+Signal vocal
+
+6
+
 Tolérance
+
+à un niveau entre 60 ± 5 dB
+et 90 dBHL
 
 Côté
 
 Procédé
 
-Son ululé
-
-Niveau
-
-125 Hz à 8 kHz
-(11 pts de mesure)
-à un niveau entre
-60 et 90 dBHL
-
-± 3 dB
-(125 Hz–4 kHz)
-± 5 dB
-(4 kHz–8 kHz)
-
-Gauche (L)
-et droit (R)
-
-A
-
-à un niveau entre
-60 et 90 dBHL
-
-± 5 dB
-
-Bruit à
-bande étroite
+Gauche (L) et A
+droit (R)
 
 A et B
 
-Bruit blanc
-Bruit vocal
-Signal vocal
+941.216
+
+O sur l’audiométrie
 
 Tableau 4
 Mesures électriques
@@ -433,34 +423,23 @@ Domaine de mesure
 
 Tolérance
 
-Côté
-
-Procédé
-
 Signal
 sinusoïdal
 
 Linéarité
 
-20 dB à 120 dB
-par tranche de 5
-dB
-
-± 3 dB sur tout
+20 dB à 120 dB par ± 3 dB sur tout
+tranche de 5 dB
 le domaine;
 ± 1 dB entre
 chaque tranche;
 
-Gauche (L)
-et droit (R)
+Côté
 
-B
+Procédé
 
-6
-
-941.216
-
-Ordonnance sur l’audiométrie
+Gauche (L) et B
+droit (R)
 
 3
 
