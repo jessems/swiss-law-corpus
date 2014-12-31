@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "752.100"
 title: "Legge sui trasporti pubblici"
 lang: "it"
-version: "2014-02-01"
-source: "https://www.lexfind.ch/tolv/104022/it"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/104027/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19994"
 format: "pdf"
 ---
@@ -66,9 +66,9 @@ Competenza per autorizzazioni, tasse e sorveglianza
 5
 1In applicazione della legislazione federale sul trasporto di viaggiatori e l’accesso alle
 Art. 5a
-professioni di trasportatore su strada, il Consiglio di Stato rilascia le autorizzazioni che conferiscono
-il diritto di trasportare regolarmente ed a titolo professionale viaggiatori su strada, che non sono
-sottoposte a concessione o autorizzazione federale.
+professioni di trasportatore su strada, il Consiglio di Stato rilascia le autorizzazioni che
+conferiscono il diritto di trasportare regolarmente ed a titolo professionale viaggiatori su strada, che
+non sono sottoposte a concessione o autorizzazione federale.
 
 1
 
@@ -85,8 +85,8 @@ Art. introdotto dalla L 10.3.1998; in vigore dal 1.5.1998 - BU 1998, 155.
 2A tal fine riscuote delle tasse comprese tra fr. 250.-- e fr. 1’000.--, che possono essere adeguate
 
 all’evoluzione dell’indice nazionale dei prezzi al consumo.
-3Il Consiglio di Stato esercita inoltre la sorveglianza sul trasporto pubblico e sulle autorizzazioni per
-il trasporto di viaggiatori su strada.
+3Il Consiglio di Stato esercita inoltre la sorveglianza sul trasporto pubblico e sulle autorizzazioni
+per il trasporto di viaggiatori su strada.
 TITOLO II
 Pianificazione cantonale dei trasporti pubblici
 6
@@ -148,6 +148,7 @@ CAPITOLO II
 Offerta di trasporto per le linee d’importanza locale
 Offerta:
 a) contenuti
+
 6
 
 Nota marginale modificata dalla L 12.3.1997; in vigore dal 25.4.1997 - BU 1997, 185.
@@ -210,9 +211,9 @@ rispettive norme della Legge sulle strade; per interventi a favore di linee d’
 10
 strade comunali, il finanziamento avviene in base all’articolo 30.
 Studi, ricerche, promozione
-1Il Cantone collabora con le imprese di trasporto nello svolgimento di rilievi dell’utenza e
+1Il Cantone collabora con le imprese di trasporto nello svolgimento di rilievi dell’utenza
 Art. 21
-pubblica periodicamente un rapporto sull’evoluzione dei servizi.
+e pubblica periodicamente un rapporto sull’evoluzione dei servizi.
 2Può eseguire o contribuire all’allestimento di studi, ricerche ed alla sperimentazione di nuove
 tecniche o servizi che perseguono un miglioramento delle prestazioni, una razionalizzazione
 dell’esercizio o la riduzione dell’impatto ambientale.
@@ -299,11 +300,11 @@ Cpv. abrogato dal DL 4.11.2013; in vigore dal 1.2.2014 - BU 2014, 16.
 Art. modificato dalla L 25.2.2003; in vigore dal 25.4.2003 - BU 2003, 154.
 12
 
-1Le imprese beneficiarie del contributo, in sintonia con l’offerta stabilita, possono essere
+1Le imprese beneficiarie del contributo, in sintonia con l’offerta stabilita, possono
 Art. 28
-obbligate in particolare a collaborare tra di loro e ad associarsi per taluni obiettivi, come l’acquisto
-di materiale standard, l’utilizzazione comune di officine e depositi, la partecipazione a comunità
-tariffali ed altri scopi analoghi.
+essere obbligate in particolare a collaborare tra di loro e ad associarsi per taluni obiettivi, come
+l’acquisto di materiale standard, l’utilizzazione comune di officine e depositi, la partecipazione a
+comunità tariffali ed altri scopi analoghi.
 2I contributi possono essere subordinati ad una cooperazione o fusione con altre imprese o ad un
 cambiamento del modo di trasporto o ad altre misure di razionalizzazione in funzione dell’offerta
 stabilita.
@@ -319,8 +320,8 @@ d’importanza cantonale e richiede la partecipazione dei Comuni.
 gestione delle linee regionali secondo le normative federali, delle linee che servono località
 periferiche o servizi centrali e delle linee transfrontaliere.
 3I Comuni serviti dalle linee urbane d’importanza cantonale e dalle linee che servono i posteggi di
-corrispondenza per utenti proveniente prevalentemente dall’esterno (Park and Ride) partecipano al
-finanziamento del costo non coperto delle spese di gestione.
+corrispondenza per utenti proveniente prevalentemente dall’esterno (Park and Ride) partecipano
+al finanziamento del costo non coperto delle spese di gestione.
 4Nel caso di investimenti per opere del sistema ferroviario regionale di cui beneficiano più regioni
 del Cantone, i Comuni possono essere esonerati dal versamento di contributi.
 5L’impegno finanziario per gli aiuti di cui al cpv. 1 è determinato ogni 4 anni dal Gran Consiglio
@@ -347,8 +348,8 @@ d) fino al 50% per interventi infrastrutturali a favore di linee d’importanza 
 comunali, di cui all’art. 20 cpv. 3.
 3Il contributo dei Comuni per gli investimenti è stabilito in funzione dei vantaggi loro derivanti,
 come, ad esempio, il miglioramento dell’accessibilità e della sicurezza locali, la riduzione delle
-immissioni, la migliore sistemazione urbanistica. Nello stabilire il contributo si tiene pure conto della
-capacità economica dei Comuni stessi.
+immissioni, la migliore sistemazione urbanistica. Nello stabilire il contributo si tiene pure conto
+della capacità economica dei Comuni stessi.
 Art. 31
 
 18
@@ -358,9 +359,9 @@ Art. 31
 Ripartizione della partecipazione tra i Comuni
 1I Comuni stabiliscono consensualmente le rispettive quote di partecipazione.
 Art. 32
-2In caso di mancato accordo o di inerzia, la ripartizione è stabilita dal Consiglio di Stato, nell’ambito
-dell’offerta di trasporto, in base ai vantaggi, alle prestazioni offerte, alla popolazione residente ed
-alla forza finanziaria.
+2In caso di mancato accordo o di inerzia, la ripartizione è stabilita dal Consiglio di Stato,
+nell’ambito dell’offerta di trasporto, in base ai vantaggi, alle prestazioni offerte, alla popolazione
+residente ed alla forza finanziaria.
 Convenzioni con Cantoni o regioni confinanti
 1I rapporti con i Cantoni o le regioni confinanti che hanno per oggetto servizi di
 Art. 33
@@ -391,29 +392,33 @@ Le spese per le linee d’importanza locale competono ai Comuni.
 CAPITOLO IV
 Partecipazione finanziaria dei privati
 
-Tassa di collegamento
-1I titolari di diritti reali o personali su edifici ed impianti privati, generatori di importanti
-Art. 35
-correnti di traffico, sono tenuti a partecipare alle spese per il collegamento alla rete di trasporto
-pubblico e per l’esercizio della relativa linea.
-2L’ammontare della tassa, che non può superare il 50% del disavanzo d’esercizio, è fissato dal
-Consiglio di Stato.
-3L’importo a carico di ciascun obbligato è definito in funzione del volume di traffico generato e dei
-vantaggi particolari ottenuti.
-4Il Regolamento stabilisce le ulteriori condizioni.
-5I privati interessati possono ricorrere contro il suo ammontare al Tribunale cantonale
 19
-amministrativo, nel termine di 30 giorni dall’approvazione dell’offerta da parte del Gran Consiglio.
+
+Principio
 20
+Art. 35
+Chi genera importanti correnti di traffico è tenuto a contribuire al finanziamento
+dell’offerta di trasporto pubblico tramite il versamento di una tassa di collegamento.
+21
 
 CAPITOLO V
 Traffico regionale
 Art. 35a
 
-21
+22
 
 …
 
+Norma transitoria
+
+23
+
+Il Consiglio di Stato presenta al Gran Consiglio, durante il 2015, previa un’apposita consultazione
+dei diretti interessati, un messaggio e il relativo disegno di modifica della legge sui trasporti
+pubblici del 6 dicembre 1994, concernente le disposizioni sulla tassa di collegamento di cui al
+principio dell’art. 35. Il Consiglio di Stato è autorizzato a compiere tutti gli atti preparatori necessari
+conseguenti, segnatamente il conteggio dei parcheggi privati potenzialmente oggetto della tassa di
+collegamento.
 TITOLO V
 Servizi integrativi
 Definizione
@@ -434,29 +439,34 @@ c) i costi d’esercizio non sono coperti ed il loro rapporto con la qualità de
 d’impiego è conveniente.
 2La competenza ad accordare i contributi avviene conformemente all’art. 26.
 b) contributi: destinazione ed entità
-1I contributi ai servizi integrativi d’importanza cantonale sono concessi secondo i principi
+1I contributi ai servizi integrativi d’importanza cantonale sono concessi secondo i
 Art. 38
-stabiliti agli articoli da 22 a 24.
+principi stabiliti agli articoli da 22 a 24.
 2La ripartizione del finanziamento tra Cantone e Comuni è stabilita secondo le modalità indicate
 agli articoli 30 e 31; quella tra i Comuni secondo l’articolo 32.
 Servizi d’importanza locale
 Art. 39
 I Comuni possono sostenere servizi integrativi a livello locale.
+
+19
+
+Nota marginale modificata dalla L 17.12.2014; in vigore dal 1.1.2015 - BU 2015, 34.
+Art. modificato dalla L 17.12.2014; in vigore dal 1.1.2015 - BU 2015, 34; precedente modifica: BU
+2006, 233.
+21
+Capitolo introdotto dalla L 10.3.1998; in vigore dal 1.5.1998 - BU 1998, 155.
+22
+Art. abrogato dalla L 14.12.2004; in vigore dal 1.1.2005 - BU 2005, 53; introdotto dalla L 10.3.1998 BU 1998, 155.
+23
+Norma transitoria introdotta dalla L 17.12.2014; in vigore dal 1.1.2015 - BU 2015, 34.
+20
+
 Convenzione
 1I rapporti con i beneficiari dei contributi sono regolati da convenzioni che indicano in
 Art. 40
 particolare la loro durata, il servizio prestato, le modalità d’esecuzione ed il contributo concesso.
 2La Convenzione è stipulata dal Consiglio di Stato.
-19
-
-Cpv. modificato dalla L 10.5.2006; in vigore dal 14.7.2006 - BU 2006, 233.
-Capitolo introdotto dalla L 10.3.1998; in vigore dal 1.5.1998 - BU 1998, 155.
-21
-Art. abrogato dalla L 14.12.2004; in vigore dal 1.1.2005 - BU 2005, 53; introdotto dalla L 10.3.1998 BU 1998, 155.
-20
-
 3A livello comunale la Convenzione è stipulata dal Municipio con la ratifica del suo legislativo.
-
 Rapporti e controlli
 1I beneficiari del contributo sono tenuti a sottoporre al Consiglio di Stato rispettivamente
 Art. 41
@@ -491,10 +501,10 @@ Entrata in vigore
 1Decorsi i termini per l’esercizio del diritto di referendum la presente legge è pubblicata
 Art. 46
 nel Bollettino ufficiale delle leggi e degli atti esecutivi.
-2Il Consiglio di Stato ne fissa la data di entrata in vigore.22
+2Il Consiglio di Stato ne fissa la data di entrata in vigore.24
 
 Pubblicata nel BU 1995, 39.
 
-22
+24
 
 Entrata in vigore: 1° marzo 1995 - BU 1995, 39.
