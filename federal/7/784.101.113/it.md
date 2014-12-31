@@ -4,8 +4,8 @@ sr: "784.101.113"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/480_480_480"
 title: "Ordinanza dell'UFCOM del 9 dicembre 1997 sui servizi di telecomunicazione e gli elementi d'indirizzo"
 lang: "it"
-version: "2014-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20140701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20140701-it-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20150101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,17 +13,21 @@ format: "pdf"
 Ordinanza
 dell’Ufficio federale delle comunicazioni sui servizi
 di telecomunicazione e gli elementi d’indirizzo
-del 9 dicembre 1997 (Stato 1° luglio 2014)
+del 9 dicembre 1997 (Stato 1° gennaio 2015)
 
 L’Ufficio federale delle comunicazioni (UFCOM),
 visto l’articolo 28 della legge del 30 aprile 19971 sulle telecomunicazioni;
-visti gli articoli 7 capoverso 4, 15 capoverso 3, 16 capoverso 3, 21 capoverso 2,
-30 capoverso 3, 31 capoverso 5, 61 capoverso 3 e 105 capoverso 1 dell’ordinanza
-del 9 marzo 20072 sui servizi di telecomunicazione;
-visti gli articoli 2 capoverso 1, 13m capoverso 2, 18, 24a capoverso 1, 24b, 31a, 32 e
-52 capoverso 1 dell’ordinanza del 6 ottobre 19973 concernente gli elementi
-d’indirizzo nel settore delle telecomunicazioni,4
+visti gli articoli 7 capoverso 4, 15 capoverso 3, 16 capoverso 3, 17 capoverso 5,
+21 capoverso 2, 30 capoverso 3, 31 capoverso 5, 96 capoverso 2 e 105 capoverso 1
+dell’ordinanza del 9 marzo 20072 sui servizi di telecomunicazione;
+visti gli articoli 2 capoverso 1, 13m capoverso 2, 18, 20 capoverso 3,
+24a capoverso 1, 24b, 24e capoverso 3, 24h capoverso 1, 31a e 52 capoverso 1
+dell’ordinanza del 6 ottobre 19973 concernente gli elementi d’indirizzo nel settore
+delle telecomunicazioni;
+visti gli articoli 9 capoverso 3, 24 capoversi 3 e 4, 25 capoverso 1 lettera a e
+60 capoverso 1 dell’ordinanza del 5 novembre 20144 sui domini Internet,5
 ordina:
+
 Art. 1
 La lista delle prescrizioni tecniche e amministrative relative ai servizi di telecomunicazione figura nell’allegato 1.
 Art. 2
@@ -39,8 +43,10 @@ RS 784.101.1
 3
 RS 784.104
 4
-Nuovo testo giusta il n. I dell’O dell’UFCOM del 9 mar. 2007, in vigore dal 1° apr. 2007
-(RU 2007 989).
+RS 784.104.2
+5
+Nuovo testo giusta il n. I dell’O dell’UFCOM del 14 nov. 2014, in vigore dal
+1° gen. 2015 (RU 2014 4353).
 
 1
 
@@ -48,28 +54,29 @@ Nuovo testo giusta il n. I dell’O dell’UFCOM del 9 mar. 2007, in vigore dal 
 
 Telecomunicazioni
 
-Allegato 1
+Allegato 16
 (art. 1)
 
-Prescrizioni tecniche e amministrative relative
-ai servizi di telecomunicazione5
+Prescrizioni tecniche e amministrative relative ai servizi
+di telecomunicazione7
 
-5
+6
+7
 
 2
 
 1.
 
 Prescrizioni tecniche e amministrative relative agli elenchi degli abbonati al
-servizio telefonico pubblico (5a edizione)
+servizio telefonico pubblico (6a edizione)
 
 2.
 
-Prescrizioni tecniche e amministrative relative alla qualità del servizio universale (6a edizione)
+Prescrizioni tecniche e amministrative relative alla qualità del servizio universale (7a edizione)
 
 3.
 
-Prescrizioni tecniche e amministrative relative all’istradamento e alla localizzazione delle chiamate d’emergenza (12a edizione)
+Prescrizioni tecniche e amministrative relative all’istradamento e alla localizzazione delle chiamate d’emergenza (13a edizione)
 
 4.
 
@@ -95,36 +102,35 @@ chiamante (2a edizione)
 
 Prescrizioni tecniche e amministrative relative alla segnalazione di interferenze sulle reti (1a edizione)
 
-Il testo delle prescrizioni tecniche e amministrative non è pubblicato né nella RU né
-nella RS. È ottenibile presso l’UFCOM, rue de l’Avenir 44, casella postale, 2501 Bienne
-o consultabile all’indirizzo Internet www.ufcom.admin.ch > L’UFCOM > Basi legali >
-Prassi d’esecuzione > Telecomunicazione. (vedi RU 2001 3130, 2002 2673 4226, 2003
-3246 4769, 2005 673 2327 5033, 2007 989, 2009 715 5831, 2012 369, 2013 1095 e 2014
-535).
+Aggiornato dal n. II dell’O dell’UFCOM del 14 nov. 2014, in vigore dal 1° gen. 2015
+(RU 2014 4353).
+Il testo delle prescrizioni tecniche e amministrative non è pubblicato né nella RU né nella
+RS. È ottenibile presso l’UFCOM, rue de l’Avenir 44, casella postale, 2501 Bienne o consultabile all’indirizzo Internet: www.ufcom.admin.ch > L’UFCOM > Basi legali > Prassi
+d’esecuzione > Telecomunicazione
 
 Servizi di telecomunicazione e elementi d’indirizzo. O dell’UFCOM
 
 784.101.113
-Allegato 2
+Allegato 28
 (art. 2)
 
-Piani nazionali di numerazione e prescrizioni tecniche e
-amministrative relative agli elementi d’indirizzo6
+Piani nazionali di numerazione e prescrizioni tecniche
+e amministrative relative agli elementi d’indirizzo9
 1.
 
 …
 
 2.
 
-Piano di numerazione E.164 (6a edizione)7
+Piano di numerazione E.164 (6a edizione)10
 
 3.
 
-Piano di numerazione Telex F.69 (2a edizione)8
+Piano di numerazione Telex F.69 (2a edizione)11
 
 4.
 
-Piano di numerazione X.1219
+Piano di numerazione X.12112
 
 5.
 
@@ -137,41 +143,40 @@ Piano di numerazione X.1219
 7.
 
 Prescrizioni tecniche e amministrative relative alla gestione dei parametri di
-comunicazione (6a edizione)
+comunicazione (7a edizione)
 
 8.
 
 Prescrizioni tecniche e amministrative relative alla ripartizione dei numeri
-E.164 (14a edizione)
+E.164 (15a edizione)
 
 9.
 
 …
 
 10. Prescrizioni tecniche e amministrative relative all’attribuzione di numeri
-individuali (7a edizione)
-11. …
+individuali (8a edizione)
+11. ...
 12. Prescrizioni tecniche e amministrative relative ai numeri brevi dei servizi
-d’informazione sugli elenchi (6a edizione)
+d’informazione sugli elenchi (7a edizione)
 13. Prescrizioni tecniche e amministrative relative all’attribuzione e alla gestione
-di nomi di dominio di secondo livello che dipendono dal dominio «.ch» (6a
+di nomi di dominio di secondo livello che dipendono dal dominio «.ch» (7a
 edizione)
-14. Prescrizioni tecniche e amministrative relative alla ripartizione del piano di
-numerazione Telex F.69 (2a edizione)
-15. Prescrizioni tecniche e amministrative relative all’utilizzazione degli elementi d’indirizzo senza attribuzione formale (2a edizione)
+14. ...
+15. Prescrizioni tecniche e amministrative relative all’utilizzazione degli elementi d’indirizzo senza attribuzione formale (3a edizione)
 
-6
-
-7
 8
 9
 
-Il testo delle prescrizioni tecniche e amministrative non è pubblicato né nella RU né
-nella RS. È ottenibile presso l’UFCOM, rue de l’Avenir 44, casella postale, 2501 Bienne
-o consultabile all’indirizzo Internet www.ufcom.admin.ch > L’UFCOM > Basi legali >
-Prassi d’esecuzione > Telecomunicazione. (vedi RU 1999 600 2470 3589, 2000 1056
-2066 2229 3009, 2001 1024 2145 3130, 2002 2673, 2003 276 368 3246, 2004 1031, 2005
-673 4625 5033, 2006 4907, 2007 989, 2009 5831 e 2013 1095).
+10
+11
+12
+
+Aggiornato dal n. II dell’O dell’UFCOM del 14 nov. 2014, in vigore dal 1° gen. 2015
+(RU 2014 4353).
+Il testo delle prescrizioni tecniche e amministrative non è pubblicato né nella RU né nella
+RS. È ottenibile presso l’UFCOM, rue de l’Avenir 44, casella postale, 2501 Bienne o consultabile all’indirizzo Internet: www.ufcom.admin.ch > L’UFCOM > Basi legali > Prassi
+d’esecuzione > Telecomunicazione
 Approvato dalla Commissione federale delle comunicazioni il 29 ott. 2009.
 Approvato dalla Commissione federale delle comunicazioni il 28 feb. 2007.
 Approvato dalla Commissione federale delle comunicazioni il 9 dic. 1997.
