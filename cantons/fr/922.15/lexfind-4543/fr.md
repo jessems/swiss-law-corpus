@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "922.15"
 title: "Verordnung über die Ausübung der Jagd in den Jahren 2012, 2013 und 2014"
 lang: "fr"
-version: "2012-07-01"
-source: "https://www.lexfind.ch/tolv/19653/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/19654/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4543"
 format: "pdf"
 ---
@@ -14,6 +14,7 @@ Ordonnance
 du 22 mai 2012
 
 sur l’exercice de la chasse en 2012, 2013 et 2014
+
 Le Conseil d’Etat du canton de Fribourg
 Vu la loi fédérale du 20 juin 1986 sur la chasse et la protection des
 mammifères et oiseaux sauvages et son ordonnance du 29 février 1988 ;
@@ -40,9 +41,7 @@ forêts,
 Arrête :
 1. PERMIS DE CHASSE
 Art. 1
-
 Prix
-
 Les prix des permis sont les suivants :
 1
 
@@ -52,63 +51,34 @@ Exercice de la chasse en 2012, 2013 et 2014 – O
 Fr.
 
 a) Permis de base
-–
-
-taxe de base obligatoire
+– taxe de base obligatoire
+b) Permis A (chamois)
+– 1 chamois
+c) Permis B (chevreuil)
+– 1 chevreuil de moins de 13 kilogrammes
+– 1 chevreuil de 13 kilogrammes ou plus
+– 1 chevreuil de 13 kilogrammes ou plus
+et 1 chevreuil de moins de 13 kilogrammes
+– 2 chevreuils de 13 kilogrammes ou plus
+et 1 chevreuil de moins de 13 kilogrammes
+d) Permis C (cerf)
+e) Permis D (sanglier)
+f) Permis E (gibier à plumes)
+g) Permis F (lac de Neuchâtel)
+h) Permis G (lac de Morat)
+Art. 2
 
 200.–
-
-b) Permis A (chamois)
-–
-
-1 chamois
-
 250.–
-
-c) Permis B (chevreuil)
-–
-
-1 chevreuil de moins de 13 kilogrammes
-
 80.–
-
-–
-–
-
-1 chevreuil de 13 kilogrammes ou plus
-1 chevreuil de 13 kilogrammes ou plus
-et 1 chevreuil de moins de 13 kilogrammes
-2 chevreuils de 13 kilogrammes ou plus
-et 1 chevreuil de moins de 13 kilogrammes
-
 160.–
-
-–
-
 240.–
 400.–
-
-d) Permis C (cerf)
-
 200.–
-
-e) Permis D (sanglier)
-
 100.–
-
-f) Permis E (gibier à plumes)
-
 100.–
-
-g) Permis F (lac de Neuchâtel)
-
 150.–
-
-h) Permis G (lac de Morat)
-
 150.–
-
-Art. 2
 
 Taxe et dépôt
 
@@ -117,12 +87,9 @@ Taxe et dépôt
 Fr.
 
 a) en faveur du fonds de la faune
-–
-–
-
-personnes domiciliées dans le canton de Fribourg
+– personnes domiciliées dans le canton de Fribourg
 130.–
-personnes non domiciliées dans le canton de
+– personnes non domiciliées dans le canton de
 Fribourg
 390.–
 b) à titre de dépôt pour le carnet de contrôle et de
@@ -135,18 +102,18 @@ Art. 3
 Date de délivrance et remboursement
 
 1 Les permis sont délivrés jusqu’au 1er septembre de l’année en cours.
+2
 
 Passé ce délai, ces permis ne peuvent plus être modifiés. Leur
 remboursement aux conditions fixées par l’article 22 al. 4 LCha demeure
 réservé.
-
-2
-
 2
 
 Exercice de la chasse en 2012, 2013 et 2014 – O
 
 922.15
+
+3
 
 Sur présentation d’une attestation délivrée par un garde-faune si le
 chamois adulte abattu pèse moins de 16 kilogrammes (dans la peau, avec la
@@ -159,12 +126,8 @@ entièrement vidé, sans le cœur ni les poumons) mais que la taxe pour un
 chevreuil de 13 kilogrammes ou plus avait été payée, la préfecture qui a
 délivré le permis rembourse un montant de 80 francs (240 francs si la
 majoration de prix prévue à l’article 22 al. 3 LCha a été appliquée).
-3
-
 Art. 4
-
 Territoires de montagne
-
 Les territoires de montagne comprennent les secteurs de faune suivants :
 – Nos 0507 (le Schwyberg et environs), 0508 (l’Ättenberg et environs),
 0509 (le Hohberg et environs), 0510 (Muschera, les Gantrisch et
@@ -190,58 +153,41 @@ Art. 5
 
 Permis de base
 a) En dehors des territoires de montagne
-
 1 En dehors des territoires de montagne définis à l’article 4, le permis de
-
 base confère à son titulaire le droit de tirer :
-–
+– les renards, les blaireaux, les chats harets, les martres, les fouines ;
 
-les renards, les blaireaux, les chats harets, les martres, les fouines ;
 3
 
 Exercice de la chasse en 2012, 2013 et 2014 – O
 
-–
-–
-
 922.15
+
+–
 
 les pigeons ramiers, les pigeons domestiques retournés à l’état sauvage,
 les tourterelles turques ;
-les grands corbeaux, les corneilles noires, les corneilles mantelées, les
+– les grands corbeaux, les corneilles noires, les corneilles mantelées, les
 pies, les geais des chênes.
-
 2 La chasse des animaux mentionnés à l’alinéa 1 est autorisée :
-
-du 1er septembre au lundi du Jeûne fédéral uniquement hors des forêts
+– du 1er septembre au lundi du Jeûne fédéral uniquement hors des forêts
 et ensuite jusqu’au 15 février (le blaireau jusqu’au 15 janvier), à
 l’exclusion des mardis et des vendredis des mois de septembre et
 d’octobre et des vendredis du 1er novembre au 15 février.
 3 A partir du 1er novembre, les carnassiers ne peuvent être tirés qu’à la
 grenaille.
-–
-
 Art. 6
-
 b) Dans les territoires de montagne
-
 1 Dans les territoires de montagne définis à l’article 4, le permis de base
-
 confère à son titulaire le droit de tirer à grenaille, exclusivement dans les
 bâtiments et à leurs abords immédiats :
-–
-
-les renards, les blaireaux, les fouines et les martres.
-
+– les renards, les blaireaux, les fouines et les martres.
 2 La chasse des animaux mentionnés à l’alinéa 1 est autorisée :
-
-du 1er septembre au lundi du Jeûne fédéral uniquement hors des forêts
+– du 1er septembre au lundi du Jeûne fédéral uniquement hors des forêts
 et ensuite jusqu’au 31 décembre, à l’exclusion des vendredis des mois
 de novembre et de décembre.
 3 Durant la période de la chasse au chamois au sens de l’article 8, les
 renards et les blaireaux peuvent être tirés à balle.
-–
-
 Art. 7
 
 c) Utilisation de miradors
@@ -255,11 +201,15 @@ concerné doit être informé de son emplacement.
 3 Tout mirador installé en non-conformité de ce qui précède est séquestré
 par le Service des forêts et de la faune (ci-après : le Service).
 Art. 8
+
 Chasse du chamois
+
 1 Le permis A confère à son titulaire le droit de tirer, dans les territoires de
+
 montagne définis à l’article 4 :
 – un chamois de tout âge, mâle ou femelle (à l’exception de la chèvre
 suitée).
+
 4
 
 Exercice de la chasse en 2012, 2013 et 2014 – O
@@ -280,7 +230,6 @@ chamois selon le présent article. Le chasseur qui obtient le droit de tirer un
 éterle à la chasse spéciale n’a pas le droit de tirer de chamois mâle adulte
 selon le présent article.
 4 La chasse en battue est interdite.
-
 Art. 9
 
 Chasse spéciale du chamois
@@ -295,7 +244,6 @@ Il établit un plan de tir pour chacune d’elles. Le plan de tir fixe le nombre
 de chamois à tirer ainsi que la répartition des sexes et des âges (adultes,
 éterles).
 3 Les chasseurs qui veulent participer à cette chasse spéciale doivent :
-
 a) être titulaires du permis de chasse A pour la saison de chasse en cours
 et avoir payé les taxes fixées à l’article 1 ;
 b) avoir déposé auprès du Service, jusqu’au 1er juillet de l’année en cours,
@@ -340,31 +288,22 @@ Chasse du chevreuil
 
 –
 
-–
-
-–
-–
-
 un chevreuil mâle de 13 kilogrammes ou plus, un chevreuil femelle de
 13 kilogrammes ou plus (sauf la chevrette suitée) et un chevreuil pesant
 moins de 13 kilogrammes, si son titulaire a payé le prix de trois
 chevreuils ; les chevreuils de 13 kilogrammes ou plus peuvent être
 remplacés par des chevreuils pesant moins de 13 kilogrammes ;
-un chevreuil mâle ou femelle de 13 kilogrammes ou plus (sauf la
+– un chevreuil mâle ou femelle de 13 kilogrammes ou plus (sauf la
 chevrette suitée) et un chevreuil pesant moins de 13 kilogrammes, si
 son titulaire a payé le prix de deux chevreuils seulement ; le chevreuil
 de 13 kilogrammes ou plus peut être remplacé par un chevreuil pesant
 moins de 13 kilogrammes ;
-un chevreuil de tout âge et de tout poids (sauf la chevrette suitée), si son
+– un chevreuil de tout âge et de tout poids (sauf la chevrette suitée), si son
 titulaire a payé le prix d’un seul chevreuil de 13 kilogrammes ou plus ;
-un chevreuil pesant moins de 13 kilogrammes, si son titulaire a payé le
+– un chevreuil pesant moins de 13 kilogrammes, si son titulaire a payé le
 prix pour un tel chevreuil seulement.
-
 2 La chasse du chevreuil en plaine est autorisée :
-
-–
-
-durant quatre semaines dès le lundi du Jeûne fédéral ainsi que durant
+– durant quatre semaines dès le lundi du Jeûne fédéral ainsi que durant
 une cinquième semaine selon le plan(+) établi par le Service, à
 l’exclusion des mardis et des vendredis.
 3 Les chevreuils ne peuvent être abattus qu’en dehors des territoires de
@@ -392,19 +331,14 @@ chevreuil uniquement dans le secteur de faune défini par le Service.
 bracelets peuvent chasser dans les secteurs de faune définis par le Service.
 8 Pour tous les participants à une chasse en battue, le tir à balle avec l’arme
 à canon rayé est interdit.
+
 Art. 11
 Chasse du cerf
 1 Le permis C confère à son titulaire le droit de tirer, dans les territoires
 ouverts à la chasse (montagne et plaine) :
-–
-
-un cerf mâle ou femelle (à l’exception de la biche suitée).
-
+– un cerf mâle ou femelle (à l’exception de la biche suitée).
 2 La chasse du cerf est autorisée :
-
-–
-
-durant une semaine à partir du lundi de la semaine précédant le lundi du
+– durant une semaine à partir du lundi de la semaine précédant le lundi du
 Jeûne fédéral et, après une interruption de quatre semaines, pour une
 période de trois semaines.
 Dans les territoires de plaine, cette chasse n’est pas autorisée les mardis
@@ -416,29 +350,12 @@ du mois de novembre.
 et des faons peuvent être tirés.
 4 Les taxes supplémentaires suivantes, dont le Service pourvoit à
 l’encaissement, sont dues par les chasseurs qui abattent un cerf :
-–
-
-100 francs en cas de tir d’un daguet ;
-
-–
-
-200 francs en cas de tir d’un mâle avec quatre cors ;
-
-–
-
-300 francs en cas de tir d’un mâle avec six cors ;
-
-–
-
-400 francs en cas de tir d’un mâle avec huit cors ;
-
-–
-
-600 francs en cas de tir d’un mâle avec dix cors ;
-
-–
-
-800 francs en cas de tir d’un mâle avec plus que dix cors.
+– 100 francs en cas de tir d’un daguet ;
+– 200 francs en cas de tir d’un mâle avec quatre cors ;
+– 300 francs en cas de tir d’un mâle avec six cors ;
+– 400 francs en cas de tir d’un mâle avec huit cors ;
+– 600 francs en cas de tir d’un mâle avec dix cors ;
+– 800 francs en cas de tir d’un mâle avec plus que dix cors.
 En cas de nombre impair de cors, le montant plus élevé est dû.
 
 7
@@ -457,11 +374,8 @@ déroulement de la chasse du cerf est mis à la disposition des chasseurs par
 le Service.
 7 Dans les dix jours qui suivent le tir, le chasseur doit transmettre au gardefaune du secteur les mâchoires inférieures propres du cerf.
 Art. 12
-
 Chasses complémentaires
-
 1 Si, eu égard à l’équilibre entre la forêt et le gibier ainsi qu’aux dégâts
-
 causés aux cultures agricoles, la régulation des populations d’ongulés par la
 chasse prévue par la présente ordonnance est insuffisante, le Service
 organise des chasses complémentaires.
@@ -473,24 +387,24 @@ les animaux prévus pour ces chasses complémentaires.
 3 Le Service règle toutes les autres modalités de ces chasses
 complémentaires.
 Art. 13
-Chasse du sanglier en montagne
-1 Le permis D confère à son titulaire le droit de tirer le sanglier dans les
-secteurs de faune définis par le Service dans les territoires de montagne.
-2 Cette chasse est autorisée :
 
-–
+Chasse du sanglier en montagne
+
+1 Le permis D confère à son titulaire le droit de tirer le sanglier dans les
+
+secteurs de faune définis par le Service dans les territoires de montagne.
+
+2 Cette chasse est autorisée :
 
 du 1er septembre au lundi du Jeûne fédéral uniquement hors des forêts
 et ensuite jusqu’au 31 décembre, à l’exclusion des vendredis des mois
 de novembre et de décembre.
-
 3 Seules la chasse à l’affût et la chasse en poussée sont autorisées.
 4 L’emploi de chiens est interdit, sauf l’emploi d’un chien par chasseur pour
-
 pister ; ce chien doit toujours être tenu en laisse. L’emploi de chiens de
 rouge pour la recherche du gibier blessé est également autorisé.
-
 5 Le tir des laies qui conduisent des marcassins rayés est interdit.
+–
 
 Art. 14
 
@@ -515,9 +429,8 @@ Direction) peut prolonger cette chasse jusqu’à la fin du mois de février.
 3 L’utilisation de la grenaille est interdite pour le tir du sanglier. Pour la
 chasse en battue du sanglier, le tir à balle avec l’arme à canon rayé est
 autorisé à partir du 1er novembre.
-–
-
 4 Le tir des laies qui conduisent des marcassins rayés est interdit.
+–
 
 Art. 15
 
@@ -528,13 +441,10 @@ migrateurs de Chevroux–Portalban définie par l’article 3 ch. 4 de
 l’ordonnance du 20 mai 2003 concernant les zones protégées pour les
 animaux sauvages.
 2 Cette chasse est autorisée :
-
-–
-
-du 15 octobre au 31 décembre, avec possibilité de fermer cette chasse
+– du 15 octobre au 31 décembre, avec possibilité de fermer cette chasse
 au 15 décembre si la régulation est jugée suffisante par le Service, à
 l’exclusion des mardis et des vendredis du mois d’octobre et des
-vendredis des mois de novembre et de décembre.
+vendredis des mois de novembre et de décembre. 1)
 3 Cette chasse n’est autorisée qu’aux chasseurs titulaires du permis D pour
 la saison de chasse en cours.
 4 Seul le tir à l’affût est autorisé ; il ne peut être effectué que depuis des
@@ -562,13 +472,13 @@ trente minutes après l’heure de fermeture de la chasse.
 9 L’emploi de chiens est interdit, sauf l’emploi de chiens de rouge pour la
 recherche du gibier blessé.
 10 Le tir des laies qui conduisent des marcassins rayés est interdit.
+1) Chasse prolongée jusqu’au 31.1.2015 par ordonnance du 15.1.2015 (ROF
+
+2015_003).
 
 Art. 16
-
 Chasse du gibier à plumes en plaine
-
 1 Le permis E confère à son titulaire le droit de tirer en plaine :
-
 a) les canards colverts, les sarcelles d’hiver, les fuligules milouins et
 morillons, les grèbes huppés, les foulques macroules, les cormorans,
 – du lundi du Jeûne fédéral au 15 janvier, à l’exclusion des mardis et
@@ -580,56 +490,45 @@ vendredis du mois d’octobre et des vendredis des mois de novembre
 et décembre.
 Il est interdit de tirer plus de deux bécasses par jour.
 2 A partir du 1er novembre, le gibier d’eau peut seulement être tiré :
-
-–
-
-–
-
-sur les cours d’eau suivants, à l’exclusion de leurs affluents et des
+– sur les cours d’eau suivants, à l’exclusion de leurs affluents et des
 tronçons situés dans les zones protégées : la Sarine, la Glâne, la
 Neirigue, la Sionge, la Sonnaz, la Bibera (y compris les canaux de
 Fräschels et de Galmiz), la Broye, le canal de la Broye, l’Arbogne (sur
 le territoire des communes de Dompierre et de Domdidier seulement),
 la Petite-Glâne, le Bainoz, l’Arignon, le Glânet, la Singine, la SingineChaude et la Singine-Froide, la Taverna, le ruisseau de Courtepin et le
 Corjon ;
-sur les rives des lacs de Neuchâtel, de Schiffenen, de la Gruyère, de
+– sur les rives des lacs de Neuchâtel, de Schiffenen, de la Gruyère, de
 Montsalvens (y compris sur ses rives situées dans les territoires de
 montagne), de Lessoc et de Lussy, à l’exclusion des endroits situés dans
 les zones protégées ;
-
-–
-
-sur les étangs de Grandsivaz (Gours), de Lentigny et de Villarimboud ;
-
-–
-
-en bateau sur les lacs de la Gruyère, de Montsalvens et de Schiffenen.
-
+– sur les étangs de Grandsivaz (Gours), de Lentigny et de Villarimboud ;
+– en bateau sur les lacs de la Gruyère, de Montsalvens et de Schiffenen.
 3 La chasse sur terre ferme n’est autorisée que jusqu’à 100 mètres au plus à
-
 partir de la rive. Hors de cette limite, les armes doivent être déchargées. La
-chasse en bateau est interdite, sauf sur les lacs de la Gruyère, de
-
 10
 
 Exercice de la chasse en 2012, 2013 et 2014 – O
 
 922.15
 
+chasse en bateau est interdite, sauf sur les lacs de la Gruyère, de
 Montsalvens et de Schiffenen. Sur les cours d’eau délimitant les réserves, la
 chasse n’est autorisée que de la rive opposée à celles-là.
 4 Le tir du grèbe huppé n’est autorisé qu’à partir du 16 octobre.
 5 Le tir du cormoran n’est pas autorisé sur les lacs de Schiffenen et de la
-
 Gruyère et il n’est pas autorisé à moins de 100 mètres des rives des lacs de
 Neuchâtel, de Morat, de Schiffenen et de la Gruyère.
 Art. 17
+
 Chasse sur le lac de Neuchâtel
+
 Le permis F confère à son titulaire le droit de tirer le gibier d’eau, en
 bateau, sur le lac de Neuchâtel, dans les limites fixées par le concordat
 concernant la chasse sur le lac de Neuchâtel, du 1er octobre au 31 janvier.
 Art. 18
+
 Chasse sur le lac de Morat
+
 Le permis G confère à son titulaire le droit de tirer le gibier d’eau, en
 bateau, sur le lac de Morat, dans les limites fixées par le concordat
 concernant la chasse sur le lac de Morat, du 1er octobre au 31 janvier.
@@ -653,30 +552,27 @@ une marque de contrôle (bracelet) pour le chamois.
 2 Avec le permis B, il est délivré, selon les taxes payées :
 
 –
-–
 
 une ou deux marques de contrôle (bracelet) pour chevreuil de 13
 kilogrammes ou plus ;
-une marque de contrôle (bracelet) pour chevreuil de moins de 13
+– une marque de contrôle (bracelet) pour chevreuil de moins de 13
 kilogrammes.
-
 3 Avec le permis C, il est délivré :
-
-–
-
-une marque de contrôle (bracelet) pour cerf.
-
-4 Les formules de contrôle sont intégrées dans le carnet de contrôle.
-
+– une marque de contrôle (bracelet) pour cerf.
 11
 
 Exercice de la chasse en 2012, 2013 et 2014 – O
 
 922.15
 
+4 Les formules de contrôle sont intégrées dans le carnet de contrôle.
+
 Art. 21
+
 Animaux abattus par erreur
+
 1 En cas de tir par erreur et dans la mesure où les conditions fixées par
+
 l’article 44 al. 2 RExCha sont remplies, le chasseur doit payer les
 indemnités suivantes :
 – 200 francs pour un chamois mâle âgé de 3½ ans et plus, selon l’article 8
@@ -687,19 +583,10 @@ celui qui a été attribué selon l’article 9 ou pour un chamois âgé de 3½
 ans et plus au lieu d’un éterle ; pour un chamois âgé de 2½ ans au lieu
 d’un éterle, cette indemnité est de 100 francs ; en outre, le trophée est
 séquestré ;
-–
-
-200 francs pour une chèvre de chamois suitée ;
-
-–
-
-300 francs pour une biche suitée ;
-
-–
-–
-
-200 francs pour une chevrette suitée ;
-150 francs pour un chevreuil de 13 kilogrammes ou plus tiré à la place
+– 200 francs pour une chèvre de chamois suitée ;
+– 300 francs pour une biche suitée ;
+– 200 francs pour une chevrette suitée ;
+– 150 francs pour un chevreuil de 13 kilogrammes ou plus tiré à la place
 d’un chevreuil de moins de 13 kilogrammes ou pour un brocard tiré à la
 place d’une chevrette ou l’inverse ; en outre, le trophée du brocard est
 séquestré.
@@ -725,9 +612,7 @@ Exercice de la chasse en 2012, 2013 et 2014 – O
 
 4. DISPOSITIONS PÉNALES ET FINALES
 Art. 22
-
 Contraventions
-
 Les infractions aux dispositions de la présente ordonnance constituent des
 contraventions au sens de l’article 54 al. 1 let. b et al. 3 LCha.
 Art. 23
