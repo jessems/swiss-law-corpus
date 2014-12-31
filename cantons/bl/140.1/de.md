@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "140.1"
 title: "Dekret zum Verwaltungsorganisationsgesetz"
 lang: "de"
-version: "2013-07-01"
-source: "https://www.lexfind.ch/tolv/13004/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/13008/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3199"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Dekret
 zum Verwaltungsorganisationsgesetz *
-Vom 6. Juni 1983 (Stand 1. Juli 2013)
+Vom 6. Juni 1983 (Stand 1. Januar 2015)
 
 Der Landrat des Kantons Basel-Landschaft,
 gestützt auf § 48 des Gesetzes vom 6. Juni 19831) über die Organisation des
@@ -73,16 +73,12 @@ e. * Bildungs-, Kultur- und Sportdirektion.
 Bereiche
 1
 Die Sicherheitsdirektion umfasst folgende Bereiche:
-a.
-Generalsekretariat
-b.
-Polizei
-c.
-Sicherheit 1
-d.
-Sicherheit 2
-e.
-Zivilrecht
+a. * Generalsekretariat,
+b. * Polizei,
+c. * Sicherheit 1,
+d. * Sicherheit 2,
+e. * Staatsanwaltschaft,
+f. * Zivilrecht.
 2
 Die Bau- und Umweltschutzdirektion umfasst folgende Bereiche: *
 a.
@@ -103,7 +99,9 @@ Die Direktionen und die Landeskanzlei umfassen die folgenden Dienststellen:
 Amt für Berufsbildung und Berufsberatung
 2.
 Amt für industrielle Betriebe
-3. * ...
+*
+3.
+...
 4.
 Amt für Kultur
 5.
@@ -118,7 +116,6 @@ Amt für Umweltschutz und Energie
 Amt für Volksschulen
 10. Bauinspektorat
 11. Bezirksschreibereien
-12. Dienststelle Gymnasien
 * Änderungstabellen am Schluss des Erlasses
 
 GS 28.448
@@ -127,6 +124,7 @@ GS 28.448
 
 140.1
 
+12.
 13.
 14.
 15.
@@ -146,6 +144,7 @@ GS 28.448
 29.
 30.
 
+Dienststelle Gymnasien
 Fachstelle Erwachsenenbildung
 Fachstelle für Sonderschulung, Jugend- und Behindertenhilfe
 Finanzverwaltung
@@ -443,6 +442,76 @@ aufgehoben
 
 GS 38.96
 
+16.01.2014
+
+01.01.2015
+
+§ 3a Abs. 1, lit. a.
+
+geändert
+
+GS 2014.048
+
+16.01.2014
+
+01.01.2015
+
+§ 3a Abs. 1, lit. b.
+
+geändert
+
+GS 2014.048
+
+16.01.2014
+
+01.01.2015
+
+§ 3a Abs. 1, lit. c.
+
+geändert
+
+GS 2014.048
+
+16.01.2014
+
+01.01.2015
+
+§ 3a Abs. 1, lit. d.
+
+geändert
+
+GS 2014.048
+
+16.01.2014
+
+01.01.2015
+
+§ 3a Abs. 1, lit. e.
+
+geändert
+
+GS 2014.048
+
+16.01.2014
+
+01.01.2015
+
+§ 3a Abs. 1, lit. f.
+
+eingefügt
+
+GS 2014.048
+
+16.01.2014
+
+01.01.2015
+
+Anhang 1
+
+Name und Inhalt geändert
+
+GS 2014.048
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 28.448
@@ -542,6 +611,66 @@ eingefügt
 
 GS 37.208
 
+§ 3a Abs. 1, lit. a.
+
+16.01.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.048
+
+§ 3a Abs. 1, lit. b.
+
+16.01.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.048
+
+§ 3a Abs. 1, lit. c.
+
+16.01.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.048
+
+§ 3a Abs. 1, lit. d.
+
+16.01.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.048
+
+§ 3a Abs. 1, lit. e.
+
+16.01.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.048
+
+§ 3a Abs. 1, lit. f.
+
+16.01.2014
+
+01.01.2015
+
+eingefügt
+
+GS 2014.048
+
 § 3a Abs. 2
 
 18.10.2012
@@ -602,6 +731,16 @@ eingefügt
 
 GS 32.721
 
+Anhang 1
+
+16.01.2014
+
+01.01.2015
+
+Name und Inhalt geändert
+
+GS 2014.048
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 28.448
@@ -640,6 +779,14 @@ GS-Nr.
 In Kraft seit
 
 Bemerkungen
+
+16.01.2014
+
+2014.048
+
+01.01.2015
+
+LRV 2012/227
 
 18.10.2012
 
