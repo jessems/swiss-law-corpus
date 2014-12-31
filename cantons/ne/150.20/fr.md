@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "150.20"
 title: "Loi sur la publication des actes officiels"
 lang: "fr"
-version: "1992-11-16"
-source: "https://www.lexfind.ch/tolv/62587/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/62589/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11839"
 format: "pdf"
 ---
@@ -16,6 +16,10 @@ mars
 
 Loi
 sur la publication des actes officiels
+
+Etat au
+er
+1 janvier 2015
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat,
@@ -78,7 +82,6 @@ Une convention passée entre le Conseil d'Etat et le fermier fixe:
 
 a) le tarif auxquels sont payés les avis officiels;
 b) le prix des abonnements et de la vente au numéro;
-
 RLN IV 829
 
 1
@@ -99,12 +102,10 @@ Sont tenus de s'abonner à la Feuille officielle:
 a) les communes;
 b) les avocats et les notaires qui exercent leur profession pour leur propre
 compte dans le canton;
-c) les titulaires d'une patente pour l'exploitation d'un établissement public ou
-d'un cercle, qui a été délivrée en application de la loi sur les établissements
-publics, les cercles, les débits de boissons, alcooliques et autres
-établissements analogues, du 2 juillet 1962, à l'exception des personnes qui
-sont titulaires d'une patente de logeur.
-Art. 72)
+c) les titulaires d'une autorisation de tenir un établissement public délivrée en
+application de la loi sur la police du commerce (LPCom), du 18 février
+20142), sous réserve des exceptions prévues par le Conseil d'Etat.
+Art. 73)
 3. Recueil
 systématique
 de la législation
@@ -123,7 +124,7 @@ Les modifications apportées aux textes publiés dans le recueil systématique
 sont indiquées dans le corps même de ces textes.
 b) Contenu
 
-Art. 8a3) 1Le recueil systématique contient toutes les prescriptions de droit
+Art. 8a4) 1Le recueil systématique contient toutes les prescriptions de droit
 cantonal qui sont de portée générale, sont édictées pour une durée
 indéterminée ou supérieure à une année et émanent du peuple, du Grand
 Conseil, du Conseil d'Etat, d'un département de l'administration cantonale ou
@@ -147,14 +148,19 @@ e) ont trait à la gestion financière de l'Etat ou de ses établissements;
 f) règlent des questions de détail relatives au fonctionnement des services de
 l'administration cantonale ou des établissements de l'Etat.
 1)
+
 2)
 3)
+4)
 
 2
 
 er
 
-Teneur selon L du 25 juin 1990 (RLN XV 145) avec effet au 1 janvier 1991
+Teneur selon L du 25 juin 1990 (RLN XV 145) avec effet au 1 janvier 1991 et L du 18 février
+er
+2014 (RSN 933.10; FO 2014 N° 11) avec effet au 1 janvier 2015
+RSN 941.01
 o
 Abrogé par L du 16 novembre 1992 (FO 1992 N 91)
 o
@@ -169,7 +175,7 @@ autre que le cocontractant.
 4. Disposition
 commune
 
-Art. 8b4) En cas de divergence entre un texte porté à la connaissance du
+Art. 8b5) En cas de divergence entre un texte porté à la connaissance du
 public par la voie de la Feuille officielle et un texte publié dans le Recueil
 systématique de la législation neuchâteloise, la priorité est accordée au
 premier de ces textes.
@@ -187,7 +193,7 @@ formalités du référendum, à la promulgation et à l'exécution de la présen
 
 Loi promulguée par le Conseil d'Etat le 19 mai 1972, avec effet immédiat.
 
-4)
+5)
 
 o
 
