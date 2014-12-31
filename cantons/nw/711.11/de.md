@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "711.11"
 title: "Vollzugsverordnung zum Gesundheitsgesetz"
 lang: "de"
-version: "2009-03-01"
-source: "https://www.lexfind.ch/tolv/181357/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/181359/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32145"
 format: "pdf"
 ---
@@ -225,12 +225,14 @@ Fähigkeitsausweise nach Massgabe des Bundesrechts und des schweizerischen Staat
 
 Meldung
 
-Gesundheitsfachpersonen haben der Bewilligungsinstanz die Aufnahme der Tätigkeit, das Praxisdomizil sowie
-dessen Änderung, Namensänderungen und die definitive Aufgabe der beruflichen Tätigkeit binnen 30 Tagen zu melden.
+Gesundheitsfachpersonen haben der Bewilligungsinstanz die Aufnahme der Tätigkeit, das Praxisdomizil sowie dessen
+Änderung, Namensänderungen und die definitive Aufgabe der beruflichen Tätigkeit binnen 30 Tagen zu melden.
 C.
-§ 6
 
 Stellvertretung
+
+§ 6
+
 Voraussetzungen
 
 1 Wer eine Stellvertretung übernimmt, muss in der Regel dieselben Voraussetzungen erfüllen wie diejenige
@@ -658,9 +660,11 @@ Tagen zu melden. Dies gilt insbesondere für wesentliche Änderungen der Betrieb
 Schliessung und Wiedereröffnung der Institution, Handänderungen und Wechsel der fachtechnisch verantwortlichen
 Person.
 B.
-§ 25
 
 Spezielle Bewilligungsvoraussetzungen
+
+§ 25
+
 Betriebsführung
 
 Die Inhaberin beziehungsweise der Inhaber der Betriebsbewilligung sorgt dafür, dass der Betrieb vorschriftsgemäss
@@ -678,6 +682,29 @@ beziehungsweise der Bewohnerinnen und Bewohner stehen. Die Betreuung und Pflege 
 sicherzustellen.
 3 Mit der Betriebsbewilligung ist die Auflage zu verbinden, dass sich die Institution an beruflichen Aus-, Fort- und
 Weiterbildungen beteiligt.
+
+Ba.
+§ 26a
+
+Investitionsdarlehen für Pflegebetten 14
+Gesuch 14
+
+1 Das Gesuch um Investitionsdarlehen ist bei der Direktion einzureichen.
+2 Dem Gesuch sind insbesondere die Baugesuchsunterlagen und ein Kostenvoranschlag beizulegen; die Direktion
+kann weitere Beilagen einfordern.
+
+§ 26b
+
+Auszahlung 14
+
+1 Die Direktion veranlasst die Auszahlung des Investitionsdarlehens nach Abschluss der Bauarbeiten; sie kann auf
+Gesuch hin entsprechend dem Fortschreiten der Bauarbeiten aufgrund von Zwischenabrechnungen die teilweise
+Auszahlung des Darlehens bewilligen.
+2 Der Leistungserbringer hat nach dem Abschluss der Bauarbeiten der Direktion eine detaillierte Bauabrechnung und
+
+die Ausführungspläne einzureichen.
+3 Die Direktion ist berechtigt, vor der Auszahlung des Investitionsdarlehens vom Leistungserbringer Auskünfte und
+Unterlagen, wie Rechnungs- und Zahlungsausweise, zu verlangen.
 
 C.
 
@@ -702,9 +729,9 @@ Unabhängigkeit
 1 Die fachlich verantwortliche Person darf im freien Entscheid in Fachfragen nicht behindert werden.
 Entgegenstehende Vertragsbestimmungen und Weisungen sind unzulässig.
 2 Die verantwortliche Person und die Betriebsinhaberin oder der Betriebsinhaber haben auf Verlangen Auskunft über
-
 die Verpflichtungen und Weisungen, welche die Geschäftsführung betreffen, zu erteilen und diesbezüglich Unterlagen
 zur Einsicht vorzulegen.
+
 § 29
 
 Baupläne
@@ -719,6 +746,7 @@ Die Baupläne sind vor Baubeginn der Kantonsapothekerin oder dem Kantonsapotheke
 Fachtechnisch verantwortliche Person
 
 1 Jede öffentliche Apotheke muss von einer oder mehreren fachtechnisch verantwortlichen Personen geleitet werden.
+
 Diese müssen im Besitz einer Berufsausübungsbewilligung sein. Die Stellvertretung richtet sich nach Art. 22 GesG 2
 und § 6.
 2 Folgende Arbeiten sind von der fachtechnisch verantwortlichen Person persönlich vorzunehmen oder zu
@@ -765,6 +793,7 @@ Feuer- und Säurekeller beziehungsweise -schrank.
 3 Werden eine Apotheke und eine Drogerie in den gleichen Räumlichkeiten geführt, sind die beiden Bereiche klar zu
 trennen.
 4 Die für die beruflichen Verrichtungen erforderliche Ausrüstung muss in gebrauchsbereitem Zustand vorhanden sein.
+
 5 Alle die Ausübung des Apothekerberufs betreffenden Erlasse sowie die unerlässlichen Hand- und
 Nachschlagebücher müssen vorhanden oder elektronisch abrufbar sein.
 
@@ -792,7 +821,6 @@ Rezepte
 Verantwortung ausgeführt werden.
 2 Ist ein Rezept unklar abgefasst oder scheint ein Irrtum vorzuliegen, muss die fachtechnisch verantwortliche Person
 mit der rezeptausstellenden Fachperson Kontakt aufnehmen. Ist dies vor der Ausführung des Rezeptes nicht möglich,
-
 sind für die Heilmittelabgabe die Vorschriften der Pharmakopöe beziehungsweise die Fachliteratur massgebend. Die
 rezeptausstellende Fachperson ist nachträglich zu orientieren.
 3 Die Apothekerin oder der Apotheker ist verpflichtet, die Patientinnen und Patienten auf den sachgerechten Gebrauch
@@ -869,6 +897,7 @@ Fachtechnisch verantwortliche Person
 
 Jede Spital- oder Heimapotheke muss von mindestens einer fachtechnisch verantwortlichen Person mit
 Berufsausübungsbewilligung als Apothekerin oder Apotheker geleitet oder betreut werden.
+
 § 37
 
 Weitere Bestimmungen
@@ -885,9 +914,11 @@ Spitäler und Heime, die keine Spital- oder Heimapotheke führen, sondern ledigl
 Patienten verwalten oder auf ärztliches Rezept hin in einer öffentlichen Apotheke beschaffen, haben diese Tätigkeit
 gemäss Art. 23 GesG 2 der Bewilligungsinstanz zu melden.
 4.
-§ 39
 
 Privatapotheken
+
+§ 39
+
 Verantwortung
 
 Die Abgabe von Heilmitteln in Privatapotheken gemäss Art. 84 GesG 2 hat unter der unmittelbaren Aufsicht und
@@ -969,9 +1000,11 @@ Kundschaft auf die nötige ärztliche Beurteilung hinzuweisen.
 2 Für die Räumlichkeiten und Einrichtungen ist § 31 sinngemäss anwendbar.
 
 III.
-§ 44
 
 HEILMITTEL
+
+§ 44
+
 Verschreibung von Heilmitteln
 
 1 Rezepte müssen nach den Vorschriften der Pharmakopöe ausgestellt werden.
@@ -990,7 +1023,6 @@ Inverkehrbringen von Medizinprodukten
 
 1 Soweit das Inverkehrbringen bestimmter Medizinprodukte vom Bundesrat für bewilligungspflichtig erklärt und diese
 Verpflichtung an die Kantone delegiert wird, erteilt das Amt die entsprechende Bewilligung.
-
 2 Für die Gültigkeit eines Rezepts ist § 44 Abs. 2 und 3 sinngemäss anwendbar.
 
 IV.
@@ -1113,3 +1145,7 @@ A 1932, 288
 13
 
 A 1949, 564
+
+14
+
+Fassung gemäss Regierungsratsbeschluss vom 16. Dezember 2014; A 2014, 2365; in Kraft seit 1. Januar 2015
