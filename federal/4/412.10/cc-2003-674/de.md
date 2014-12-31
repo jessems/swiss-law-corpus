@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/674"
 title: "Bundesgesetz vom 13. Dezember 2002 über die Berufsbildung (Berufsbildungsgesetz, BBG)"
 short: "BBG"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/674/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-674-20130101-de-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/674/20150101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-674-20150101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 412.10
 
 (Berufsbildungsgesetz, BBG)
-vom 13. Dezember 2002 (Stand am 1. Januar 2013)
+vom 13. Dezember 2002 (Stand am 1. Januar 2015)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 63 der Bundesverfassung1,
@@ -79,7 +79,7 @@ BBl 2000 5686
 
 412.10
 
-Spezialausbildung
+Berufsbildung
 
 e.
 
@@ -221,7 +221,7 @@ den Lernenden angemessene Mitspracherechte ein.
 412.10
 Art. 11
 
-Spezialausbildung
+Berufsbildung
 
 Private Anbieter
 
@@ -357,7 +357,7 @@ seit 1. Okt. 2012 (AS 2012 3953; BBl 2009 8189).
 
 412.10
 
-Spezialausbildung
+Berufsbildung
 
 2 Die Vermittlung der beruflichen Grundbildung findet in der Regel an folgenden
 Lernorten statt:
@@ -504,7 +504,7 @@ Eingefügt durch Art. 21 Ziff. 2 des Publikationsgesetzes vom 18. Juni 2004, in 
 
 412.10
 
-Spezialausbildung
+Berufsbildung
 
 b.
 
@@ -634,7 +634,7 @@ einen Lehrvertrag aufheben.
 
 412.10
 
-Spezialausbildung
+Berufsbildung
 
 5. Abschnitt: Eidgenössische Berufsmaturität
 Art. 25
@@ -718,9 +718,7 @@ stellt in Zusammenarbeit mit den zuständigen Organisationen für die eidgenöss
 Anerkennung der Bildungsgänge und Nachdiplomstudien an höheren Fachschulen
 Mindestvorschriften auf. Sie betreffen die Zulassungsbedingungen, Lerninhalte,
 Qualifikationsverfahren, Ausweise und Titel.
-4
-
-Die Kantone können selber Bildungsgänge anbieten.
+4 Die Kantone können selber Bildungsgänge anbieten.
 
 5 Die Kantone üben die Aufsicht über die höheren Fachschulen aus, soweit sie
 
@@ -764,7 +762,7 @@ in Kraft seit 1. Jan. 2013 (AS 2012 3655). Diese Änd. wurde im ganzen Erlass be
 
 412.10
 
-Spezialausbildung
+Berufsbildung
 
 2 Er unterstützt insbesondere Angebote, die darauf ausgerichtet sind:
 
@@ -857,9 +855,7 @@ Eidgenössisches Berufsmaturitätszeugnis
 higkeitszeugnis besitzt und die vom Bund anerkannte Berufsmaturitätsprüfung
 bestanden oder ein gleichwertiges Qualifikationsverfahren erfolgreich durchlaufen
 hat.
-2 Es berechtigt nach den Bestimmungen des Fachhochschulgesetzes vom 6. Oktober
-
-199513 zum prüfungsfreien Zugang an eine Fachhochschule.
+2 …13
 3 Die
 
 Kantone sorgen für die Durchführung der Berufsmaturitätsprüfungen und
@@ -890,13 +886,14 @@ Wiederholung der Prüfung sind Gebühren zulässig.
 
 13
 
-SR 414.71
+Aufgehoben durch Anhang Ziff. II 2 des Hochschulförderungs- und -koordinationsgesetzes vom 30. Sept. 2011, mit Wirkung seit 1. Jan. 2015 (AS 2014 4103;
+BBl 2009 4561).
 
 13
 
 412.10
 
-Spezialausbildung
+Berufsbildung
 
 3. Abschnitt: Höhere Berufsbildung
 Art. 42
@@ -1041,7 +1038,7 @@ Eingefügt durch Anhang Ziff. 1 des BG vom 18. Juni 2010, in Kraft seit 1. Jan. 
 412.10
 c.
 
-Spezialausbildung
+Berufsbildung
 
 keine bedeutenden zusätzlichen sachlichen und personellen Mittel erfordern.
 
@@ -1095,7 +1092,7 @@ Kosten der Berufsbildung nach diesem Gesetz.
 
 Aufgaben nach Artikel 53. Die Kantone leiten diese Beiträge in dem Ausmass an
 Dritte weiter, in dem diesen die genannten Aufgaben übertragen sind.
-3 Den Rest seines Beitrags leistet der Bund an:
+
 17
 
 16
@@ -1105,6 +1102,8 @@ SR 837.0
 Berufsbildungsgesetz
 
 412.10
+
+3 Den Rest seines Beitrags leistet der Bund an:
 
 a.
 
@@ -1167,7 +1166,7 @@ Fassung gemäss Ziff. II 4 des BG vom 6. Okt. 2006 über die Neugestaltung des F
 412.10
 Art. 54
 
-Spezialausbildung
+Berufsbildung
 
 Beiträge für Projekte zur Entwicklung der Berufsbildung
 und zur Qualitätsentwicklung
@@ -1314,7 +1313,7 @@ dungsfonds für alle Betriebe der Branche verbindlich erklären und diese zur En
 
 412.10
 
-Spezialausbildung
+Berufsbildung
 
 gen des Bundesgesetzes vom 28. September 195619 über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen.
 4 Voraussetzung für die Verbindlicherklärung ist, dass:
@@ -1359,7 +1358,7 @@ a.
 eine vom Kanton bezeichnete kantonale Behörde für Verfügungen kantonaler Behörden und von Anbietern mit kantonalem Auftrag;
 
 b.20 das SBFI für andere Verfügungen von Organisationen ausserhalb der Bundesverwaltung.
-c. und d. …21
+c. und d.21 …
 2 Im Übrigen richtet sich das Verfahren nach den allgemeinen Bestimmungen über
 
 die Bundesverwaltungsrechtspflege.
@@ -1456,7 +1455,7 @@ SR 241
 412.10
 Art. 66
 
-Spezialausbildung
+Berufsbildung
 
 Kantone
 
@@ -1575,7 +1574,7 @@ BRB vom 19. Nov. 2003
 
 412.10
 
-Spezialausbildung
+Berufsbildung
 
 Anhang
 (Art. 72)
