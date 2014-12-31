@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.111"
 title: "Verordnung über die öffentliche Sozialhilfe"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/102237/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/102281/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19815"
 format: "pdf"
 ---
@@ -165,13 +165,13 @@ erfüllt Aufgaben nach der besonderen Gesetzgebung, namentlich im Bereich des Er
 
 regelmässige fachliche Beratung und Betreuung erforderlich ist.
 Art. 4 [Fassung vom 2. 11. 2011]
-Kommission für Sozial- und Existenzsicherungspolitik
-1. Ziele
+Kommission für Sozial-, Existenzsicherungs- und Familienpolitik
+1. Ziele [Fassung vom 29. 10. 2014]
 1 Die Kommission berät den Regierungsrat, die Verwaltung und die Gemeinden bei der Umsetzung des
 
-Sozialhilfegesetzes und richtet ihre Arbeit auf eine ganzheitliche Sozial- und Existenzsicherungspolitik des
+Sozialhilfegesetzes und richtet ihre Arbeit auf eine ganzheitliche Sozial-, Existenzsicherungs- und
 
-Kantons aus.
+Familienpolitik [Fassung vom 29. 10. 2014] des Kantons aus.
 2 Die Ganzheitlichkeit der Existenzsicherungspolitik liegt in der Koordination und Vernetzung der
 
 Sozialhilfegesetzgebung mit anderen Rechts- und Politikbereichen, die direkte oder indirekte
@@ -183,17 +183,19 @@ Die Kommission
 a
 
 nimmt Stellung und gibt Empfehlungen ab zu grundlegenden Fragen und
-Rechtsetzungsprojekten mit Bezug zur Sozial- und Existenzsicherungspolitik,
+Rechtsetzungsprojekten mit Bezug zur Sozial-, Existenzsicherungs- und Familienpolitik [Fassung
+vom 29. 10. 2014],
 
 b
 
-verfolgt die kantonale, gesamtschweizerische und internationale Entwicklung der Sozial- und
-Existenzsicherungspolitik,
+verfolgt die kantonale, gesamtschweizerische und internationale Entwicklung der Sozial-,
+Existenzsicherungs- und Familienpolitik [Fassung vom 29. 10. 2014] ,
 
 c
 
 fördert den Informations- und Erfahrungsaustausch zwischen Kanton, Gemeinden,
-Fachorganisationen und Sozialpartnern in Fragen der Sozial- und Existenzsicherungspolitik,
+Fachorganisationen und Sozialpartnern in Fragen der Sozial-, Existenzsicherungs- und
+Familienpolitik [Fassung vom 29. 10. 2014] ,
 
 d
 
@@ -241,14 +243,20 @@ im Verhinderungsfall an Sitzungen vertreten lassen.
 Organisations- und Geschäftsreglement geregelt.
 2. Leistungsangebote der individuellen Sozialhilfe (Art. 22 bis 57 SHG)
 2.1 Wirtschaftliche Hilfe
-Art. 8 [Fassung vom 2. 11. 2011]
+Art. 8 [Fassung vom 29. 10. 2014]
 Ausrichtung und Bemessung der wirtschaftlichen Hilfe
-Die Richtlinien für die Ausgestaltung und Bemessung der Sozialhilfe der Schweizerischen Konferenz für
-Sozialhilfe (SKOS-Richtlinien) [Die SKOS-Richtlinien können bei der Schweizerischen Konferenz für Sozialhilfe, Monbijoustrasse 22, Postfach, 3000 Bern 14, bezogen werden.] in der Fassung der vierten überarbeiteten
-Ausgabe vom April 2005 mit den Ergänzungen 12/05, 12/07, 12/08 und 12/10 sind für den Vollzug der
-individuellen Sozialhilfe verbindlich, soweit das Sozialhilfegesetz und diese Verordnung keine andere
-Regelung vorsehen.
+1 Die Richtlinien für die Ausgestaltung und Bemessung der Sozialhilfe der Schweizerischen Konferenz für
 
+Sozialhilfe (SKOS-Richtlinien) [Die SKOS-Richtlinien können bei der Schweizerischen Konferenz für Sozialhilfe,
+Monbijoustrasse 22, Postfach, 3000 Bern 14, bezogen werden.] in der Fassung der vierten überarbeiteten
+Ausgabe vom April 2005 mit den Ergänzungen 12/05, 12/07, 12/08, 12/10, 12/12 und 12/14 sind für den
+
+Vollzug der individuellen Sozialhilfe verbindlich, soweit das Sozialhilfegesetz und diese Verordnung keine
+andere Regelung vorsehen.
+2 Der Betrag für den Grundbedarf des Lebensunterhalts richtet sich nach Ziffer B.2.2 der SKOS-
+
+Richtlinien in der Fassung der vierten überarbeiteten Ausgabe vom April 2005 mit den Ergänzungen 12/05,
+12/07, 12/08 und 12/10.
 Art. 8a [Fassung vom 27. 10. 2010]
 Integrationszulagen
 1 Jede bedürftige Person, welche die obligatorische Schulzeit oder das 16. Lebensjahr vollendet hat und
@@ -257,20 +265,23 @@ nicht erwerbstätig ist, hat Anspruch auf eine minimale Integrationszulage (MIZ)
 Monat, wenn sie nachweislich nicht in der Lage ist, eine Eigenleistung zu erbringen.
 2 Jede bedürftige Person, welche die obligatorische Schulzeit oder das 16. Lebensjahr vollendet hat und
 
-nicht erwerbstätig ist, hat Anspruch auf eine Integrationszulage für Nichterwerbstätige (IZU) von [Absatz 2
-Fassung vom 4. 12. 2013]
+nicht erwerbstätig ist, hat Anspruch auf eine Integrationszulage für Nichterwerbstätige (IZU) von [ Fassung
+vom 4. 12. 2013]
 
 a
 
 100 Franken pro Monat, wenn sie sich nachweislich angemessen um ihre soziale und berufliche
 Integration bemüht, im Rahmen einer Ehe oder einer Partnerschaft Betreuungsaufgaben
-übernimmt oder eine anerkannte Ausbildung auf Sekundar- oder Tertiärstufe absolviert,
+übernimmt oder eine anerkannte Ausbildung auf Sekundar- oder Tertiärstufe absolviert, [Fassung
+vom 4. 12. 2013]
 
 b
 
-200 Franken pro Monat, wenn sie als Alleinerziehende ein Kind unter vier Jahren, mehrere
-Kinder oder ein Kind mit einer Behinderung über vier Jahre betreut und wenn sie wegen ihrer
-Betreuungsaufgaben keiner Erwerbstätigkeit nachgehen kann.
+200 Franken pro Monat, wenn sie alleinerziehend ein Kind unter vier Jahren, mehrere Kinder
+oder ein Kind mit einer Behinderung über vier Jahre betreut und wegen dieser
+Betreuungsaufgaben keiner Erwerbstätigkeit nachgehen kann oder neben diesen
+Betreuungsaufgaben an einer Massnahme nach Artikel 72 SHG teilnimmt. [Fassung vom 29. 10.
+2014]
 
 3 ... [Aufgehoben am 4. 12. 2013]
 4 ... [Aufgehoben am 4. 12. 2013]
@@ -307,6 +318,7 @@ Anspruch auf eine Integrationszulage gemäss Artikel 8a Absatz 2 Buchstabe a [Fa
 
 anrechenbaren Einkommen berücksichtigt. [Eingefügt am 17. 1. 2007]
 Art. 8e [Eingefügt am 21. 9. 2005]
+
 2. Bemessung
 1 Der Freibetrag beträgt bis zu einem Beschäftigungsgrad von 20 Prozent 200 Franken pro Monat und
 
@@ -379,6 +391,7 @@ direkt dem Krankenversicherer aus.
 Art. 8i [Eingefügt am 23. 10. 2013]
 Situationsbedingte Leistungen
 1. Grundsatz
+
 1 Aufgrund von besonderen gesundheitlichen, wirtschaftlichen oder familiären Umständen können
 
 bedürftigen Personen situationsbedingte Leistungen gewährt werden.
@@ -389,7 +402,6 @@ stehen.
 3 Besteht bezüglich einer situationsbedingten Leistung eine Auswahl gleichermassen zweckmässiger
 
 Angebote, ist die kostengünstigste Leistung zu gewähren.
-
 4 Die GEF erlässt eine Verordnung zur Bemessung von situationsbedingten Leistungen.
 
 Art. 8k [Eingefügt am 23. 10. 2013]
@@ -451,6 +463,7 @@ Einkommenspfändung
 Die wirtschaftliche Hilfe wird bei einer laufenden Einkommenspfändung nach dem betreibungsrechtlichen
 Existenzminimum bemessen, sofern dieses unter dem Ansatz der SKOS-Richtlinien liegt.
 Art. 10
+
 Schuldentilgung
 1 Für das Tilgen von Schulden wird in der Regel keine wirtschaftliche Hilfe gewährt.
 2 Schulden können bei der Bemessung der wirtschaftlichen Hilfe ausnahmsweise berücksichtigt und
@@ -458,7 +471,6 @@ Schuldentilgung
 getilgt werden, wenn dadurch eine bestehende oder drohende Notlage behoben oder vermieden werden
 kann.
 Art. 10a [Eingefügt am 2. 11. 2011]
-
 Gesetzliche Grundpfandrechte
 Keine Verpflichtung gemäss Artikel 34 Absatz 4 SHG zur Eintragung eines gesetzlichen
 Grundpfandrechts besteht, wenn
@@ -526,6 +538,7 @@ unter Berücksichtigung der finanziellen und persönlichen Situation unverhältn
 2.2 Zuständigkeit
 Art. 11d [Eingefügt am 2. 11. 2011]
 Wohnsitz
+
 Die Gemeinde, in der die bedürftige Person ihre Ausweisschriften hinterlegt hat, gilt als
 Wohnsitzgemeinde, wenn nicht nachgewiesen ist, dass der Wohnsitz sich nicht dort befindet.
 Art. 12
@@ -533,7 +546,6 @@ Aufenthaltsgemeinde
 1 Als Aufenthaltsgemeinde gemäss Artikel 46 Absatz 2 SHG [BSG 860.1] zuständig ist diejenige
 
 Gemeinde, in der die Bedürftigkeit aufgetreten ist.
-
 2 Die Zuständigkeit der Aufenthaltsgemeinde bleibt bestehen, bis ein Wohnsitz oder neuer Aufenthalt
 
 begründet wird oder bis die Wohnsitzgemeinde Hilfe zu gewähren imstande ist. Die Unterbringung in einer
@@ -586,6 +598,7 @@ das SOA.
 3 Die Wiederaufnahme der burgerlichen Sozialhilfe nach dem Rücktritt ist nicht zulässig.
 
 Art. 19
+
 4. Entzug
 1 Das SOA kann einer Burgergemeinde oder einer burgerlichen Korporation, die ihre Pflichten
 
@@ -594,7 +607,6 @@ burgerlichen Sozialhilfe nach vorgängiger Mahnung entziehen.
 2 Die Folgen des Entzugs sind die gleichen wie beim Rücktritt.
 
 Art. 20 [Fassung vom 21. 9. 2005]
-
 Burgergutsbeiträge
 1. Beitrags- und Bemessungsperiode
 1 Das SOA setzt die Burgergutsbeiträge jeweils für eine vierjährige Beitragsperiode fest.
@@ -656,6 +668,7 @@ im Sicherheitsbereich.
 2 Sie verfügen über die erforderlichen Rechtskenntnisse, insbesondere im Bereich des Sozialhilferechts
 
 und des Verfahrensrechts.
+
 Art. 23b [Eingefügt am 2. 11. 2011]
 Sozialinspektionsauftrag
 1 Aufträge für Sozialinspektionen werden schriftlich erteilt.
@@ -725,11 +738,12 @@ vom 23. März 1994 [BSG 641.111] (StBV).
 Art. 25a [Eingefügt am 2. 11. 2011]
 Pflegekosten im stationären Bereich
 1. Beitrag des Kantons
+
 1 Das Alters- und Behindertenamt (ALBA) vergütet den Erbringern von Leistungen der stationären Pflege
 
 die nicht von den Sozialversicherungen und den Leistungsempfängerinnen und Leistungsempfängern
 gedeckten Pflegekosten der Leistungsempfängerinnen und Leistungsempfänger mit Wohnsitz im Kanton
-Bern: [Fassung vom 4. 12. 2013]
+Bern: [Fassung vom 17. 9. 2014]
 CHF
 a
 
@@ -747,61 +761,61 @@ c
 
 bei Pflegestufe 3
 
-3.10
+3.70
 
 d
 
 bei Pflegestufe 4
 
-14.75
+15.60
 
 e
 
 bei Pflegestufe 5
 
-26.45
+27.50
 
 f
 
 bei Pflegestufe 6
 
-38.10
+39.40
 
 g
 
 bei Pflegestufe 7
 
-49.80
+51.30
 
 h
 
 bei Pflegestufe 8
 
-61.45
+63.25
 
 i
 
 bei Pflegestufe 9
 
-73.15
+75.15
 
 k
 
 bei Pflegestufe 10
 
-84.80
+87.05
 
 l
 
 bei Pflegestufe 11
 
-96.50
+98.95
 
 m
 
 bei Pflegestufe 12
 
-108.15
+110.90
 
 2 Die Leistungserbringer müssen für ihre Leistungen folgende Angaben separat ausweisen:
 
@@ -856,6 +870,7 @@ Grundpflege
 15.95.
 
 Art. 25d [Eingefügt am 2. 11. 2011]
+
 2. Kostenbeteiligung der Leistungsempfängerinnen und Leistungsempfänger
 1 Leistungsempfängerinnen und Leistungsempfänger, die das 65. Altersjahr vollendet haben, beteiligen
 
@@ -864,7 +879,6 @@ sich im Rahmen ihrer finanziellen Leistungsfähigkeit an den Pflegekosten.
 3 Bis zu einem massgebenden Einkommen von 50 000 Franken sind die Leistungsempfängerinnen und
 
 Leistungsempfänger von der Kostenbeteiligung befreit.
-
 4 Ab einem massgebenden Einkommen von 100 000 Franken wird die maximale Kostenbeteiligung
 
 erhoben.
@@ -927,12 +941,12 @@ Tarife
 2 Die GEF wird zum Erlass von Tarifvorschriften ermächtigt.
 
 Art. 30
+
 Rechnungsführung
 1 Die Leistungserbringer haben nach einheitlichen Vorschriften Rechnung zu führen.
 2 Die GEF wird zum Erlass entsprechender Vorschriften ermächtigt.
 
 Art. 31
-
 Pilotversuche
 Die GEF, oder mit ihrer Ermächtigung die Gemeinden, können im Rahmen von Versuchen und
 Pilotprojekten besondere Formen der Leistungsabgeltung erproben.
@@ -975,7 +989,7 @@ Person verursacht.
 Art. 31e [Eingefügt am 23. 10. 2013]
 Aus- und Weiterbildungsleistung
 1. Grundsatz
-Das Alters- und Behindertenamt legt die vom Leistungserbringer geforderte Aus- und
+Das Spitalamt [Fassung vom 29. 10. 2014] legt die vom Leistungserbringer geforderte Aus- und
 Weiterbildungsleistung in Form von Ausbildungspunkten und in Form des Frankenbetrags fest.
 Art. 31f [Eingefügt am 23. 10. 2013]
 2. In Form von Aus- und Weiterbildungspunkten
@@ -985,6 +999,7 @@ Summe der Aus- und Weiterbildungspunkte gemäss Absatz 2 und 3.
 2 Sie ergibt sich für die einzelnen von einem Wohn- und Pflegeheim erbrachten Aus- oder
 
 Weiterbildungen aus der Multiplikation von
+
 a
 
 Anzahl Vollzeitstellen gemäss Richtstellenplan des Wohn- und Pflegeheims,
@@ -1075,7 +1090,7 @@ der Leistungserbringer nach Artikel 31g Absatz 1 im betreffenden Rechnungsjahr e
 die Ausgleichszahlung dem dreifachen Betrag, der sich aus der Multiplikation der prozentualen
 Abweichung zwischen verfügter und effektiv erbrachter Aus- und Weiterbildungsleistung mit der verfügten
 Abgeltung ergibt.
-4 Das Alters- und Behindertenamt legt die Ausgleichszahlung durch Verfügung fest.
+4 Das Spitalamt [Fassung vom 29. 10. 2014] legt die Ausgleichszahlung durch Verfügung fest.
 
 4. Lastenausgleich (Art. 78 bis 83 SHG )
 4.1 Aufwand des Kantons
@@ -1173,7 +1188,7 @@ Kostenersatz gemäss Artikel 26 Absatz 2 und Artikel 47 Absatz 2 SHG,
 
 b
 
-familienrechtliche Unterhalts- und Unterstützungsbeiträge gemäss Artikel 37 und 38 SHG,
+... [Aufgehoben am 4. 12. 2013]
 
 c
 
@@ -1209,22 +1224,22 @@ Besoldungs- und Weiterbildungsaufwendungen
 individuellen Sozialhilfe tätigen Fach- und Administrativpersonals der Sozialdienste mit Pauschalen in den
 Lastenausgleich ein. Sie berücksichtigen dabei insbesondere auch die Aufgabenteilung gemäss Artikel 3c
 Absatz 2. [Fassung vom 4. 12. 2013]
-2 Die Pauschale beträgt für jede bewilligte Stelle [Absatz 2 Fassung vom 6. 3. 2014] :
+2 Die Pauschale beträgt für jede bewilligte Stelle [Absatz 2 Fassung vom 4. 5. 2015] :
 
 a
 
 für Sozialarbeiterinnen und Sozialarbeiter
-131 200 Franken
+132 800 Franken
 
 b
 
 für Administrativpersonal
-109 100 Franken
+110 400 Franken
 
 3 Für Personen in berufsbegleitender Ausbildung zur Sozialarbeiterin oder zum Sozialarbeiter und für
 
 Personen gemäss Artikel 3b Absatz 2, solange deren Anerkennung mit einer Auflage verbunden ist, wird
-die Pauschale um 23 100 Franken [Fassung vom 6. 3. 2014] gekürzt. [Fassung vom 4. 12. 2013]
+die Pauschale um 23 400 Franken [Fassung vom 4. 5. 2015] gekürzt. [Fassung vom 4. 12. 2013]
 4 Für das leitende Personal wird für jede bewilligte Stelle einer Sozialarbeiterin oder eines Sozialarbeiters
 
 pauschal ein Betrag von zehn Prozent einer Pauschale gemäss Absatz 2 Buchstabe a zum
@@ -1234,8 +1249,51 @@ Lastenausgleich zugelassen. [Fassung vom 2. 11. 2011]
 Sozialarbeiterinnen und Sozialarbeiter und des Administrativpersonals lastenausgleichsberechtigt.
 [Fassung vom 4. 12. 2013]
 
-Art. 35
+Art. 34a [Eingefügt am 4. 12. 2013]
+Verwaltungskosten Inkasso und Bevorschussung von Unterhaltsbeiträgen
+1. Allgemeines
+1 Die Gemeinden können ihre Verwaltungskosten für die Besoldung und Weiterbildung des im Vollzug des
 
+Inkassos und der Bevorschussung von Unterhaltsleistungen tätigen Personals in den Lastenausgleich
+eingeben, soweit sie diese Aufgaben [Absatz 1 Fassung vom 29. 10. 2014]
+a
+
+durch ihren eigenen Sozialdienst erfüllen,
+
+b
+
+ausnahmsweise einem anderen Sozialdienst im Kanton oder einer gemeinnützigen Organisation
+übertragen.
+
+2 Die Verwaltungskosten werden mit Pauschalbeträgen in den Lastenausgleich einbezogen.
+3 Eine jährlich Pauschale beträgt für eine Stelle mit einem Beschäftigungsgrad von 100 Prozent 110 400
+
+Franken. [Fassung vom 4. 5. 2015]
+4 Sofern die Gemeinde die Aufgaben an eine Institution nach Absatz 1 Buchstabe b überträgt, sorgt sie
+
+dafür, dass die Institution ihr die erforderlichen Daten liefert, um diese dem eigenen Sozialdienst zu
+melden. [Fassung vom 29. 10. 2014]
+5 Der eigene Sozialdienst reicht beim SOA rechtzeitig das Gesuch für die Genehmigung der
+
+Besoldungskosten für das Folgejahr ein. [Eingefügt am 29. 10. 2014]
+Art. 34b [Fassung vom 29. 10. 2014]
+2. Anforderungen an das Personal
+1 Als Personal im Vollzug des Inkassos und der Bevorschussung von Unterhaltsbeiträgen gelten
+
+Personen, die
+a
+
+einen Fachkurs oder eine entsprechende Aus- oder Weiterbildung absolviert haben oder
+berufsbegleitend absolvieren oder
+
+b
+
+seit mindestens fünf Jahren mit einem Pensum von mindestens 50 Stellenprozenten in diesem
+Bereich tätig sind.
+
+2 Das Personal hat die Anforderungen nach Absatz 1 ab dem 1. Januar 2018 zu erfüllen.
+
+Art. 35
 Praktikantinnen und Praktikanten
 Lastenausgleichsberechtigt sind auch die effektiven Besoldungsaufwendungen für Personen, welche in
 einer Fachausbildung im Sozialbereich stehen und bei einem Sozialdienst ein Praktikum absolvieren.
@@ -1254,39 +1312,45 @@ Lastenausgleich neue Aufgabenteilung
 Die GEF führt die Mehrkosten des Kantons, die sich aus Artikel 34 Absatz 4 ergeben, dem
 Lastenausgleich neue Aufgabenteilung gemäss Artikel 29b des Gesetzes vom 27. November 2000 über
 den Finanz- und Lastenausgleich (FILAG [BSG 631.1]) zu.
-Art. 38
+
+Art. 38 [Fassung vom 4. 12. 2013]
 Festlegung der Stellen
 1 Das SOA legt jährlich, im ersten Quartal des Kalenderjahres, die Zahl der im Bereich der individuellen
 
 Sozialhilfe benötigten Fach- und Administrativpersonalstellen und der beim Vollzug des Inkassos und der
-Bevorschussung von Unterhaltsbeiträgen benötigten Stellen fest. [Fassung vom 4. 12. 2013]
+Bevorschussung von Unterhaltsbeiträgen benötigten Stellen fest.
 2 Die Trägerschaften der Sozialdienste reichen dem SOA für das laufende Kalenderjahr bis Ende Januar
 
-einen Stellenplan zur Genehmigung ein. [Fassung vom 4. 12. 2013]
-3 Das SOA überprüft den von den Trägerschaften der Sozialdienste nachzuweisenden Stellenbedarf im
+einen Stellenplan zur Genehmigung ein.
+3 Das SOA überprüft den nachzuweisenden Stellenbedarf im Bereich der individuellen Sozialhilfe und des
 
-Bereich der individuellen Sozialhilfe. [Fassung vom 19. 9. 2012] Es berücksichtigt die Zahl der bearbeiteten
-Fälle, deren Zusammensetzung und Veränderung sowie spezifische regionale Verhältnisse.
-4 ... [Aufgehoben am 2. 11. 2011]
-5 ... [Aufgehoben am 2. 11. 2011]
+Inkassos und der Bevorschussung von Unterhaltsbeiträgen.
+4 Es berücksichtigt die Zahl der bearbeiteten Fälle, deren Zusammensetzung und Veränderung sowie
 
+spezifische regionale Verhältnisse.
 Art. 38a [Eingefügt am 2. 11. 2011]
 Stellenbemessung
-1 Als Richtgrösse für eine angemessene Belastung gilt die Bearbeitung von
+1 Als Richtgrösse für eine angemessene Belastung für eine Stelle mit einem Beschäftigungsgrad von 100
 
+Prozent pro Jahr gelten folgende Fallbelastungen: [Absatz 1 Fassung vom 4. 12. 2013]
 a
 
-80 bis 100 Fällen pro Sozialarbeiterin oder Sozialarbeiter und Jahr,
+80 bis 100 Fälle je Sozialarbeiterin oder Sozialarbeiter,
 
 b
 
-160 bis 200 Fällen pro Administrativstelle und Jahr.
+160 bis 200 Fälle je Mitarbeiterin oder Mitarbeiter Administration,
+
+c
+
+300 Fälle je Mitarbeiterin oder Mitarbeiter im Vollzug des Inkassos und der Bevorschussung von
+Unterhaltsbeiträgen.
 
 2 ... [Aufgehoben am 19. 9. 2012]
-3 Im Bereich Sozialhilfe ist die Anzahl der zum Bedarfsnachweis zugelassenen Fälle im Bereich
+3 Im Bereich der individuellen Sozialhilfe ist die Anzahl der zum Bedürfnisnachweis zugelassenen Fälle in
 
-präventive Beratung und Förderung der Integration in städtischen Agglomerationen auf 20 Prozent und in
-ländlichen Gebieten auf 33,3 Prozent der Fälle begrenzt.
+der präventiven Beratung und Förderung der Integration in städtischen Gebieten auf 20 Prozent und in
+ländlichen Gebieten auf 33,3 Prozent der Fälle beschränkt. [Fassung vom 4. 12. 2013]
 4 Die Stellenbemessung im Bereich der interinstitutionellen Zusammenarbeit legt das SOA aufgrund einer
 
 gesamtkantonalen Planung fest.
@@ -1418,6 +1482,7 @@ für die Leerwohnungsziffer die Daten des Bundesamtes für Statistik. [Eingefüg
 5 Die Auswirkungen des Bonus-Malus-Systems werden regelmässig evaluiert und das System wird bei
 
 Bedarf angepasst. Die Berechnungsformel wird periodisch aktualisiert.
+
 6 Bei regionalen Sozialdiensten wird der Bonus oder Malus den angeschlossenen Gemeinden nach
 
 Massgaben des Bevölkerungsanteils gutgeschrieben oder belastet.
@@ -1459,7 +1524,6 @@ für Gemeinden und Raumordnung (AGR) über den Finanzhaushalt der Gemeinden einh
 2 Die Weiterentwicklung der Buchungsweisungen des AGR im Bereich der Sozialhilfe erfolgt im
 
 Einvernehmen mit dem SOA.
-
 Art. 44
 Datenlieferung
 1 Die Gemeinden sind verpflichtet, dem SOA bis Ende März jedes Jahres die statistischen Angaben über
@@ -1480,6 +1544,7 @@ Einführungsfristen
 1 Die Gemeinden haben ihre Behördenorganisation (Sozialbehörde und Sozialdienst) bis spätestens 31.
 
 Dezember 2004 an die Bestimmungen des SHG anzupassen.
+
 2 Die Gemeinden haben im Bereich der individuellen Sozialhilfe bis spätestens 31. Dezember 2004 ein
 
 Controllingsystem nach den Vorschriften der GEF einzuführen.
@@ -1519,7 +1584,6 @@ Sprachheilschule Münchenbuchsee, BSG 862.61] (Schulheimverordnung, SHV) wird wi
 Art. 49
 Aufhebung von Erlassen
 Folgende Erlasse werden aufgehoben:
-
 1. Verordnung vom 28. Juni 1995 über den Tarif für ärztliche Leistungen auf Kosten der
 Fürsorgebehörden (Ärztlicher Fürsorgetarif, AFT),
 2. Verordnung vom 28. Juni 1978 zum Bundesgesetz über die Zuständigkeit für die Unterstützung
@@ -1537,6 +1601,7 @@ Inkrafttreten
 
 über die Fachhochschulen [Aufgehoben durch G vom 19. 6. 2003 über die Berner Fachhochschule, BSG
 435.411] (FaG).
+
 Bern, 24. Oktober 2001
 Im Namen des Regierungsrates
 Der Präsident: Luginbühl
@@ -1570,7 +1635,6 @@ erhoben wird (CHF 100 000)
 Anhang 2 [Fassung vom 23. 10. 2013]
 Zu Artikel 31a
 Nicht universitäre Gesundheitsberufe sind:
-
 a
 
 Berufliche Grundbildung (Sekundarstufe II):
@@ -1633,7 +1697,6 @@ Die Aus- und Weiterbildungen in den Gesundheitsberufen gemäss Anhang 2 werden f
 gewichtet:
 Ausbildungsgewicht
 Berufswahlvorbereitung
-
 Einblickstag Gesundheitsberufe
 Berufswahlpraktika Gesundheitsberufe
 
@@ -1761,6 +1824,7 @@ Gesundheit
 0.00
 
 Höhere Berufsbildung
+
 Eignungspraktikum Höhere
 Fachschule Pflege
 
@@ -1909,6 +1973,7 @@ zum Ausländer- und zum Asylgesetz, BAG 09–123 (Art. 16), in Kraft am 1. 1. 20
 18.1.2010 V
 BAG 10–18, in Kraft am 1. 1. 2010
 27.4.2010 V
+
 BAG 10–37, in Kraft am 1. 1. 2010
 27.10.2010 V
 BAG 10–100, in Kraft am 1. 1. 2011
@@ -1948,7 +2013,14 @@ Weiterbildungsleistung nach Artikel 31f Absatz 1 liegt.
 23.10.2013 V
 BAG 13–92, in Kraft am 1. 1. 2014
 4.12.2013 V
-BAG 14–10, in Kraft am 1. 1. 2014
-
+BAG 14–10, in Kraft am 1. 1. 2014 bzw. 1. 1. 2015
+1. Diese Änderung tritt, unter Vorbehalt von Ziffer 2, am 1. Januar 2014 in Kraft.
+2. Die Artikel 33, 34a, 34b, 38 Absätze 3 und 4 und 38a treten am 1. Januar 2015 in Kraft.
 6.3.2014 V
 BAG 14–34, in Kraft am 1. 1. 2014
+17.9.2014 V
+BAG 14–85, in Kraft am 1. 1. 2015
+29.10.2014 V
+BAG 14–107, in Kraft am 1. 1. 2015
+4.5.2015 V
+BAG 15–40, in Kraft am 1. 1. 2015
