@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "170"
 title: "Gesetz über die Organisation der Gerichte"
 lang: "de"
-version: "2014-04-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/170/versions/2139/show_as_json"
+version: "2015-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/170/versions/2140/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2998"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Organisation der Gerichte \*
 
 (Gerichtsorganisationsgesetz, GOG)
 
-Vom 22.02.2001 (Stand 01.04.2014)
+Vom 22.02.2001 (Stand 01.01.2015)
 
 Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
@@ -243,6 +243,8 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 <sup>1</sup> Das Zwangsmassnahmengericht besteht aus einem Präsidium.
 
 <sup>2</sup> Die Präsidien des Strafgerichts üben die Funktion des Zwangsmassnahmengerichts gemäss Art. 18 der Schweizerischen Strafprozessordnung[^3] im jährlichen Turnus aus. Diese Funktion wird als zur Aufgabe gehörend bezeichnet.
+
+<sup>3</sup> Die Präsidien sowie die Vizepräsidien des Strafgerichts können das Präsidium des Zwangsmassnahmengerichts vertreten. \*
 
 ## 1.9 Steuer- und Enteignungsgericht
 
@@ -646,7 +648,7 @@ GS 34.0161
 
 # Anhänge
 
-- [Anhang 1: Vademekum](https://bl.clex.ch/api/annex_document_dictionaries/4060)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/4062)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -735,6 +737,8 @@ GS 34.0161
 | 21.06.2012 | 01.01.2013 | § 47 Abs. 3 | eingefügt | GS 37.1049 |
 | 21.06.2012 | 01.01.2013 | Titel 3.9 | geändert | GS 37.1049 |
 | 21.06.2012 | 01.01.2013 | § 53a | eingefügt | GS 37.1049 |
+| 16.01.2014 | 01.01.2015 | § 21 Abs. 3 | eingefügt | GS 2014.045 |
+| 16.01.2014 | 01.01.2015 | Anhang 1 | Name und Inhalt geändert | GS 2014.045 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -774,6 +778,7 @@ GS 34.0161
 | § 20a | 12.03.2009 | 01.01.2011 | eingefügt | GS 37.98 |
 | Titel 1.8 | 12.03.2009 | 01.01.2011 | geändert | GS 37.98 |
 | § 21 | 12.03.2009 | 01.01.2011 | totalrevidiert | GS 37.98 |
+| § 21 Abs. 3 | 16.01.2014 | 01.01.2015 | eingefügt | GS 2014.045 |
 | § 25 Abs. 3 | 12.03.2009 | 01.01.2011 | aufgehoben | GS 37.98 |
 | § 25 Abs. 3 | 12.03.2009 | 01.01.2011 | aufgehoben | GS 37.98 |
 | Titel 2 | 12.03.2009 | 01.01.2011 | aufgehoben | GS 37.98 |
@@ -823,6 +828,7 @@ GS 34.0161
 | § 52 Abs. 1 | 12.03.2009 | 01.01.2011 | geändert | GS 37.98 |
 | § 52 Abs. 3 | 12.03.2009 | 01.01.2011 | geändert | GS 37.98 |
 | § 53a | 21.06.2012 | 01.01.2013 | eingefügt | GS 37.1049 |
+| Anhang 1 | 16.01.2014 | 01.01.2015 | Name und Inhalt geändert | GS 2014.045 |
 
 [^1]: In der Volksabstimmung vom 10. Juni 2001 angenommen.
 [^2]: GS 32.581, SGS 112
