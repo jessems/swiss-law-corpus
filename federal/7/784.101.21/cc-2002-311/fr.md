@@ -4,8 +4,8 @@ sr: "784.101.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/311"
 title: "Ordonnance de l'Office fédéral de la communication du 14 juin 2002 sur les installations de télécommunication"
 lang: "fr"
-version: "2014-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20140501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20140501-fr-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20150101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,13 +15,14 @@ sur les installations de télécommunication
 
 784.101.21
 
-du 14 juin 2002 (Etat le 1er mai 2014)
+du 14 juin 2002 (Etat le 1er janvier 2015)
 
 L’Office fédéral de la communication (OFCOM),
 vu l’art. 31, al. 2 et 5, de la loi du 30 avril 1997 sur les télécommunications (LTC)1,
 vu les art. 3, 7, al. 4, 9, al. 4, 11, al. 3, 16a, al. 3, 20a, 21, al. 4bis, et 31, al. 1, de
 l’ordonnance du 14 juin 2002 sur les installations de télécommunication (OIT)2,3
 arrête:
+
 Art. 1
 
 Exigences essentielles et interfaces
@@ -51,7 +52,6 @@ dans l’intérêt de la sécurité publique
 Pour obtenir une autorisation d’offrir et de mettre sur le marché des installations de
 télécommunication perturbatrices ou des systèmes de localisation et de surveillance
 engagés dans l’intérêt de la sécurité publique, le requérant doit disposer d’un chef
-technique au sens de l’art. 39, al. 2, de l’ordonnance du 9 mars 2007 sur la gestion
 RO 2002 2111
 1
 RS 784.10
@@ -75,6 +75,7 @@ Introduit par le ch. I de l’O de l’OFCOM du 26 nov. 2012, en vigueur depuis 
 
 Télécommunications
 
+technique au sens de l’art. 39, al. 2, de l’ordonnance du 9 mars 2007 sur la gestion
 des fréquences et les concessions de radiocommunication (OGC)7. L’art. 39, al. 3,
 OGC s’applique par analogie.
 Art. 2
@@ -296,29 +297,26 @@ dont l’exploitation est interdite ou soumise à
 restriction, concession ou autorisation:
 Autres installations
 
-Aucun
-
-2 L’identificateur de catégorie doit accompagner la marque de conformité et avoir la
-
-même hauteur que cette dernière.18
 16
 17
-18
 
 4
 
+Aucun
+
 Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 17 août 2009, en vigueur depuis le
 1er sept. 2009 (RO 2009 4229).
-Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 28 avril 2008, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 28 avr. 2008, en vigueur depuis le
 15 mai 2008 (RO 2008 1907).
-Introduit par le ch. I de l’O de l’OFCOM du 7 avril 2011, en vigueur depuis le
-1er mai 2011 (RO 2011 1391).
 
 Installations de télécommunication. O de l’OFCOM
 
-Art. 6
-
 784.101.21
+
+2 L’identificateur de catégorie doit accompagner la marque de conformité et avoir la
+
+même hauteur que cette dernière, mais au minimum 5 millimètres.18
+Art. 6
 
 Remise d’installations de télécommunication
 
@@ -356,12 +354,17 @@ Les installations de télécommunication usagées pour lesquelles les normes tec
 que les prescriptions sur leur mise en place et leur exploitation sont énumérées dans
 l’annexe 3.
 
+18
+
 19
 20
 21
 
 22
 
+Introduit par le ch. I de l’O de l’OFCOM du 7 avr. 2011 (RO 2011 1391). Nouvelle
+teneur selon le ch. I de l’O de l’OFCOM du 24 nov. 2014, en vigueur depuis le
+1er janv. 2015 (RO 2014 4357).
 Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 17 août 2009, en vigueur depuis le
 1er sept. 2009 (RO 2009 4229).
 RS 784.102.1
@@ -464,6 +467,14 @@ Ed. 2
 
 Prescriptions techniques et administratives concernant les équipements de radiocommunication soumis
 à l’arrangement régional relatif au service radiotéléphonique sur les voies de navigation intérieure.
+
+Installations de radiocommunication pour la
+navigation intérieure/
+art. 7, al. 4, let. e, OIT
+
+PTA 02
+Ed. 4
+
 Prescriptions techniques et administratives concernant les équipements hertziens marins utilisés à bord
 des navires non soumis à la convention SOLAS27,
 en vue de participer au système mondial de détresse
@@ -478,14 +489,8 @@ concernant la garantie de l’accès des balises de
 localisation Cospas-Sarsat aux services d’urgence.
 
 Installations de radiocommunication pour la
-navigation intérieure/
-art. 7, al. 4, let. e, OIT
-Installations de radiocommunication pour la
 navigation en haute-mer/
 art. 7, al. 4, let. e, OIT
-
-PTA 02
-Ed. 4
 
 PTA 03
 Ed. 2
@@ -552,6 +557,7 @@ RIR0806
 RIR0808
 RIR0809
 RIR1001
+RIR1002
 
 Prescription technique d’interface: document de base
 Communication aéronautique
@@ -559,7 +565,7 @@ Navigation aéronautique
 Surveillance aéronautique
 Systèmes de détresse aéronautique
 Emetteurs de radiodiffusion terrestre
-Installations auxiliaires à la radiodiffusion (ENG/OB et SAP/SAB)
+Installations auxiliaires à la radiodiffusion (SAP/SAB et ENG/OB)
 Faisceaux hertziens point à multipoint
 Faisceaux hertziens point à point
 Téléphonie digitale cellulaire
@@ -570,7 +576,7 @@ Installations de radiocommunication PMR/PAMR
 Systèmes intelligents de transport (ITS)
 Terminaux pour le système global de détresse et de sûreté maritime
 Communication maritime
-Navigation maritime
+Radionavigation maritime
 Sondes météorologiques
 Radars météorologiques
 Wind-Profiler
@@ -578,6 +584,7 @@ Stations terriennes fixes de communication par satellite (FSS)
 Stations terriennes mobiles de communication par satellite (MSS)
 Systèmes de radionavigation par satellite (RNSS)
 Systèmes d’alarme
+Applications ferroviaires
 
 5
 5
@@ -585,7 +592,7 @@ Systèmes d’alarme
 4
 1
 10
-14
+15
 7
 20
 11
@@ -596,7 +603,7 @@ Systèmes d’alarme
 3
 6
 6
-6
+7
 3
 4
 3
@@ -604,6 +611,7 @@ Systèmes d’alarme
 11
 1
 9
+8
 
 28
 
@@ -617,8 +625,8 @@ l’OFCOM du 7 avril 2011 (RO 2011 1391) et du 5 sept. 2011 (RO 2011 4339), le c
 des O de l’OFCOM du 14 nov. 2011 (RO 2011 5265), du 12 avril 2012 (RO 2012 1921),
 du 13 août 2012 (RO 2012 4337), le ch. II de l’O de l’OFCOM du 26 nov. 2012
 (RO 2012 6565), le ch. I des O de l’OFCOM du 12 août 2013 (RO 2013 2649), du
-25 nov. 2013 (RO 2013 4129) et du 8 avril 2014, en vigueur depuis le 1er mai 2014
-(RO 2014 919).
+25 nov. 2013 (RO 2013 4129), du 8 avr. 2014 (RO 2014 919) et le ch. II de l’O de
+l’OFCOM du 24 nov. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 4357).
 Les interfaces prescrites peuvent être obtenues auprès de l’Office fédéral de la
 communication, rue de l’Avenir 44, case postale, 2501 Bienne ou à l’adresse Internet suivante: www.ofcom.ch > L’OFCOM > Bases légales > Pratique en matière d’exécution >
 Appareils et installations > Prescriptions techniques d’interface (RIR).
@@ -633,7 +641,6 @@ Nº
 
 Titre du document
 
-RIR1002
 RIR1003
 RIR1004
 RIR1005
@@ -651,30 +658,28 @@ RIR1101
 RIR1102
 RIR1108
 
-Applications ferroviaires
-8
 Recherche, suivi et acquisition de données
-9
+10
 Radiorepérage
 11
 9
 Applications inductives
 Applications sans fil dans le domaine de la santé
-10
+11
 Télécommandes de modèles réduits
 6
 Applications à courte portée non spécifiques
-13
+14
 Microphones sans fil
-17
+18
 Systèmes de transmission de données à large bande
-11
-7
+12
+8
 Identification par fréquence radio (RFID)
-Télématique des transports et du trafic
-7
+Télématique des transports et du trafic (TTT)
+8
 Applications audio sans fil
-11
+12
 Télécommande, transmission de données et télémétrie à puissance élevée 9
 Applications à bande ultra large (UWB)
 7
@@ -683,7 +688,7 @@ Equipements radioamateurs
 6
 Equipements radio CB
 Radiolocalisation (civil)
-4
+5
 
 10
 
