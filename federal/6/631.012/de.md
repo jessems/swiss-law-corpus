@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Verordnung des EFD vom 4. April 2007 über Zollerleichterungen für Waren je nach Verwendungszweck (Zollerleichterungsverordnung, ZEV)"
 short: "ZEV"
 lang: "de"
-version: "2014-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20141101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20141101-de-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20150101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20150101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ je nach Verwendungszweck
 631.012
 
 (Zollerleichterungsverordnung, ZEV)
-vom 4. April 2007 (Stand am 1. November 2014)
+vom 4. April 2007 (Stand am 1. Januar 2015)
 
 Das Eidgenössische Finanzdepartement (EFD),
 gestützt auf die Artikel 14 Absätze 1 Buchstabe b, 2 und 5 des Zollgesetzes
@@ -94,8 +94,8 @@ Zollbefreiung
 
 Die Waren nach Anhang 2 der Agrareinfuhrverordnung vom 26. Oktober 20115 sind
 zollfrei, wenn sie zu den Zollansätzen der Tariflinien «zu Futterzwecken» veranlagt
-worden sind, und die Analyse durch die Eidgenössische Forschungsanstalt für Nutztiere und Milchwirtschaft einen energetischen Gehalt von weniger als 0,5 Prozent
-des täglichen Futterbedarfes eines Tieres ergibt.
+worden sind, und die Analyse durch Agroscope6 einen energetischen Gehalt von
+weniger als 0,5 Prozent des täglichen Futterbedarfes eines Tieres ergibt.
 Art. 5
 
 Gesuch um Herabsetzung von Zollansätzen
@@ -108,6 +108,7 @@ Artikel 14 Absatz 1 ZG muss bei der OZD eingereicht werden.
 
 4
 5
+6
 
 2
 
@@ -144,19 +145,22 @@ h.
 
 Verkaufspreis der Fertigprodukte je 100 kg Eigenmasse;
 
+Fassung gemäss Anhang 7 Ziff. 2 der Agrareinfuhrverordnung vom 26. Okt. 2011, in
+Kraft seit 1. Jan. 2012 (AS 2011 5325).
+SR 916.01
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2014 angepasst.
+
+Zollerleichterungsverordnung
+
+631.012
+
 i.
 
 gegebenenfalls prozentualer Gewichtsanteil der ins Zollgebiet verbrachten
 Ware am Fertigprodukt;
-Fassung gemäss Anhang 7 Ziff. 2 der Agrareinfuhrverordnung vom 26. Okt. 2011, in
-Kraft seit 1. Jan. 2012 (AS 2011 5325).
-SR 916.01
-
-Zollerleichterungsverordnung
 
 j.
-
-631.012
 
 als tragbar erachteter reduzierter Zollansatz.
 
@@ -266,11 +270,11 @@ Zollbefreite Waren
 
 1 Zollbefreit sind Waren nach:
 
-a.6 Anhang 2 der Agrareinfuhrverordnung vom 26. Oktober 20117, wenn sie zu
+a.7 Anhang 2 der Agrareinfuhrverordnung vom 26. Oktober 20118, wenn sie zu
 den Zollansätzen der Tariflinien «zu Futterzwecken» veranlagt worden sind;
 
-6
 7
+8
 
 4
 
@@ -282,10 +286,10 @@ Zollerleichterungsverordnung
 
 631.012
 
-b.8 Anhang 2 Ziffer 1 zur Verordnung des WBF9 vom 7. Dezember 199810 über
-Zollbegünstigungen, Ausbeuteziffern und Standardrezepturen, wenn sie zu
-den Zollansätzen der Tariflinien «zur menschlichen Ernährung», «zu technischen Zwecken» oder «zur Herstellung von Nahrungsmitteln» veranlagt
-worden sind.
+b.9 Anhang 2 Ziffer 1 zur Verordnung des WBF10 vom 7. Dezember 199811
+über Zollbegünstigungen, Ausbeuteziffern und Standardrezepturen, wenn sie
+zu den Zollansätzen der Tariflinien «zur menschlichen Ernährung», «zu
+technischen Zwecken» oder «zur Herstellung von Nahrungsmitteln» veranlagt worden sind.
 2 Sie sind zollfrei, wenn sie an folgende Tiere verfüttert werden:
 
 a.
@@ -345,10 +349,10 @@ eine Zusammenstellung der hergestellten oder verkauften Menge je Futterart.
 3 Genügt das Gesuch den Anforderungen nicht, so räumt die OZD der gesuchstel-
 
 lenden Person eine kurze Frist zur Nachbesserung ein.
-8
 9
-
 10
+
+11
 
 Fassung gemäss Ziff. I der V des EFD vom 4. Aug. 2010, in Kraft seit 1. Sept. 2010
 (AS 2010 3503).
@@ -419,7 +423,7 @@ Verkaufs- und Lieferdokumente.
 
 3 Für weitergegebene Waren, für die eine Rückerstattung gewährt wurde oder ge-
 
-währt wird, muss in den Verkaufs- und Lieferdokumenten der Verwendungsvorbehalt nach Anhang 2 angebracht werden.11
+währt wird, muss in den Verkaufs- und Lieferdokumenten der Verwendungsvorbehalt nach Anhang 2 angebracht werden.12
 Art. 18
 
 Fabrikationskontrolle und Verkaufsstatistik
@@ -428,7 +432,7 @@ Fabrikationskontrolle und Verkaufsstatistik
 
 Produkt enthalten:
 
-11
+12
 
 6
 
@@ -628,11 +632,11 @@ Aufhebung bisherigen Rechts
 Folgende Verordnungen werden aufgehoben:
 1.
 
-Zollbegünstigungsverordnung vom 20. September 199912;
+Zollbegünstigungsverordnung vom 20. September 199913;
 
 2.
 
-Verordnung vom 20. Mai 199613 über die Rückerstattung von Zöllen auf
+Verordnung vom 20. Mai 199614 über die Rückerstattung von Zöllen auf
 Futtermitteln für Zoo-, Labor- und andere Tiere.
 
 Art. 29
@@ -640,9 +644,9 @@ Art. 29
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Mai 2007 in Kraft.
-12
-
 13
+
+14
 
 [AS 1999 2474, 2004 81 453 1841 2351 2965 3381 4127 4349 4563 4969, 2005 501 727
 1247 1827 2125 2509 4237 4567 4729 4955 5731 5733, 2006 75 217 1073 1257 1431
@@ -655,12 +659,12 @@ Diese Verordnung tritt am 1. Mai 2007 in Kraft.
 
 Zollordnung im Allgemeinen
 
-Anhang 114
+Anhang 115
 (Art. 3)
 
 Zollerleichterungen je nach Verwendungszweck
 
-14
+15
 
 10
 
@@ -707,14 +711,14 @@ vom 24. Mai 2013 (AS 2013 1539), vom 24. Juni 2013 (AS 2013 2063), vom 30. Juli
 65), vom 28. Jan. 2014 (AS 2014 367), vom 26. Febr. 2014 (AS 2014 563), vom 23. April
 2014 (AS 2014 985), vom 23. Mai 2014 (AS 2014 1331), vom 23. Juni 2014 (AS 2014
 2071), vom 28. Juli 2014 (AS 2014 2397), vom 21. Aug. 2014 (AS 2014 2637), vom 29.
-Sept. 2014 (AS 2014 3125) und vom 24. Okt. 2014, in Kraft seit 1. Nov. 2014 (AS 2014
-3681).
+Sept. 2014 (AS 2014 3125), vom 24. Okt. 2014 (AS 2014 3681) und vom 19. Dez. 2014,
+in Kraft seit 1. Jan. 2015 (AS 2015 21).
 
 631.012
 
 Zollerleichterungsverordnung
 
-Tarifnummer15 Warenbezeichnung
+Tarifnummer16 Warenbezeichnung
 
 Verwendung
 
@@ -791,7 +795,7 @@ Stückgewicht
 von nicht mehr als 100 g und mit
 einer Länge von weniger als 20 cm
 
-15
+16
 
 zur Herstellung von
 Tierfutter für andere
@@ -839,7 +843,7 @@ SR 632.10 Anhang
 
 Zollordnung im Allgemeinen
 
-Tarifnummer15 Warenbezeichnung
+Tarifnummer16 Warenbezeichnung
 
 Verwendung
 
@@ -853,6 +857,43 @@ zur Herstellung von
 pharmazeutischen
 Produkten
 zur Mastkükenproduktion
+
+50.—
+
+als Verarbeitungseier
+für die Nahrungsmittelindustrie
+Verarbeitungseier für die
+Nahrungsmittelindustrie,
+zur Gewinnung von
+Flüssigeigelb und für die
+industrielle Herstellung
+von
+Produkten der Tarifnummer 2103.9000
+zur industriellen
+Herstellung von
+Produkten der
+Tarifnummer 2103.9000
+zur Herstellung von
+Tierfutter für andere als
+landwirtschaftliche
+Nutztiere
+(als landwirtschaftliche
+Nutztiere gelten: Tiere
+der Pferde-, Rindvieh-,
+Schweine-, Schaf- und
+Ziegengattung sowie
+Kaninchen und das
+Hausgeflügel)
+zum Austreiben, für
+die Schnittblumenproduktion
+zur Fabrikation von
+Kaffeesurrogaten
+zur Herstellung von
+Konfitüre
+zur Herstellung von
+Spirituosen
+
+35.—
 
 0405.
 0407.
@@ -907,48 +948,13 @@ Kirschen
 
 12
 
-als Verarbeitungseier
-für die Nahrungsmittelindustrie
-Verarbeitungseier für die
-Nahrungsmittelindustrie,
-zur Gewinnung von
-Flüssigeigelb und für die
-industrielle Herstellung
-von
-Produkten der Tarifnummer 2103.9000
-zur industriellen
-Herstellung von
-Produkten der
-Tarifnummer 2103.9000
-zur Herstellung von
-Tierfutter für andere als
-landwirtschaftliche
-Nutztiere
-(als landwirtschaftliche
-Nutztiere gelten: Tiere
-der Pferde-, Rindvieh-,
-Schweine-, Schaf- und
-Ziegengattung sowie
-Kaninchen und das
-Hausgeflügel)
-zum Austreiben, für
-die Schnittblumenproduktion
-zur Fabrikation von
-Kaffeesurrogaten
-zur Herstellung von
-Konfitüre
-zur Herstellung von
-Spirituosen
-
 Zollansatz
 Fr. je 100 kg
 brutto
 
-50.—
-
 20.––
 1.—
-35.—
+
 1.—
 
 1.—
@@ -964,7 +970,7 @@ brutto
 
 Zollerleichterungsverordnung
 
-Tarifnummer15 Warenbezeichnung
+Tarifnummer16 Warenbezeichnung
 
 Verwendung
 
@@ -1055,7 +1061,7 @@ brutto
 
 Zollordnung im Allgemeinen
 
-Tarifnummer15 Warenbezeichnung
+Tarifnummer16 Warenbezeichnung
 
 Verwendung
 
@@ -1180,7 +1186,7 @@ frei
 
 Zollerleichterungsverordnung
 
-Tarifnummer15 Warenbezeichnung
+Tarifnummer16 Warenbezeichnung
 
 Verwendung
 
@@ -1289,10 +1295,10 @@ brutto
 1.50
 frei
 1.50
-8.50
-8.50
-8.––
-8.50
+6.50
+6.50
+7.00
+6.50
 20.—
 20.—
 20.—
@@ -1308,7 +1314,7 @@ frei
 
 Zollordnung im Allgemeinen
 
-Tarifnummer15 Warenbezeichnung
+Tarifnummer16 Warenbezeichnung
 
 13 90 – – von Mais
 – – von anderem Getreide
@@ -1412,12 +1418,11 @@ Futtermittelanfall
 
 Zollerleichterungsverordnung
 
-Tarifnummer15 Warenbezeichnung
+Tarifnummer16 Warenbezeichnung
 
 19 29 – – – von Gerste
 19 99 – – – von anderem Getreide
-19 99 – – – Flocken von anderem
-Getreide
+19 99 – – – Flocken von anderem Getreide
 – Anders bearbeitete Getreidekörner (z.B. geschält, gerollt, geschnitten oder geschrotet)
 22 20 – – von Hafer
 22 20 – – von Hafer
@@ -1510,7 +1515,7 @@ Futtermittelanfall
 40.—
 ––.35
 10.—
-13.20
+11.40
 10.—
 
 17
@@ -1519,7 +1524,7 @@ Futtermittelanfall
 
 Zollordnung im Allgemeinen
 
-Tarifnummer15 Warenbezeichnung
+Tarifnummer16 Warenbezeichnung
 
 29 99 – – – von anderem Getreide
 29 99 – – – von anderem Getreide
@@ -1638,7 +1643,7 @@ frei
 
 Zollerleichterungsverordnung
 
-Tarifnummer15 Warenbezeichnung
+Tarifnummer16 Warenbezeichnung
 
 14 90 – Maniokstärke
 19 99 – andere Stärken
@@ -1775,7 +1780,7 @@ Zwecken
 
 Zollordnung im Allgemeinen
 
-Tarifnummer15 Warenbezeichnung
+Tarifnummer16 Warenbezeichnung
 
 Verwendung
 
@@ -1877,7 +1882,7 @@ brutto
 
 Zollerleichterungsverordnung
 
-Tarifnummer15 Warenbezeichnung
+Tarifnummer16 Warenbezeichnung
 
 Verwendung
 
@@ -1960,7 +1965,7 @@ brutto
 
 Zollordnung im Allgemeinen
 
-Tarifnummer15 Warenbezeichnung
+Tarifnummer16 Warenbezeichnung
 
 Verwendung
 
@@ -2051,7 +2056,7 @@ brutto
 
 Zollerleichterungsverordnung
 
-Tarifnummer15 Warenbezeichnung
+Tarifnummer16 Warenbezeichnung
 
 Verwendung
 
@@ -2147,7 +2152,7 @@ brutto
 
 Zollordnung im Allgemeinen
 
-Tarifnummer15 Warenbezeichnung
+Tarifnummer16 Warenbezeichnung
 
 Verwendung
 
@@ -2238,7 +2243,7 @@ brutto
 
 Zollerleichterungsverordnung
 
-Tarifnummer15 Warenbezeichnung
+Tarifnummer16 Warenbezeichnung
 
 Verwendung
 
@@ -2323,7 +2328,7 @@ brutto
 
 Zollordnung im Allgemeinen
 
-Tarifnummer15 Warenbezeichnung
+Tarifnummer16 Warenbezeichnung
 
 Verwendung
 
@@ -2408,7 +2413,7 @@ brutto
 
 Zollerleichterungsverordnung
 
-Tarifnummer15 Warenbezeichnung
+Tarifnummer16 Warenbezeichnung
 
 1513.
 
@@ -2501,7 +2506,7 @@ brutto
 
 Zollordnung im Allgemeinen
 
-Tarifnummer15 Warenbezeichnung
+Tarifnummer16 Warenbezeichnung
 
 Verwendung
 
@@ -2602,7 +2607,7 @@ der Raffination: Entsäuern, Entfärben, Desodorieren.)
 
 Zollerleichterungsverordnung
 
-Tarifnummer15 Warenbezeichnung
+Tarifnummer16 Warenbezeichnung
 
 Verwendung
 
@@ -2695,7 +2700,7 @@ brutto
 
 Zollordnung im Allgemeinen
 
-Tarifnummer15 Warenbezeichnung
+Tarifnummer16 Warenbezeichnung
 
 Verwendung
 
@@ -2809,7 +2814,7 @@ pharmazeutischer Produkte
 
 Zollerleichterungsverordnung
 
-Tarifnummer15 Warenbezeichnung
+Tarifnummer16 Warenbezeichnung
 
 Verwendung
 
@@ -2844,7 +2849,7 @@ Waren aus der Europäischen Gemeinschaft, aus der Europäischen
 Freihandelsassoziation und aus
 begünstigten Ländern gemäss
 Verordnung vom
-27. Juni 199516 über die Zollansätze
+27. Juni 199517 über die Zollansätze
 für Waren im Verkehr mit Staaten,
 mit denen Freihandelsabkommen
 bestehen: Fr. 4.80.
@@ -2886,7 +2891,7 @@ Pulpen
 99 11
 99 96
 
-16
+17
 
 zur Herstellung von
 Fertigsaucen
@@ -2919,7 +2924,7 @@ SR 632.319
 
 Zollordnung im Allgemeinen
 
-Tarifnummer15 Warenbezeichnung
+Tarifnummer16 Warenbezeichnung
 
 Verwendung
 
@@ -3072,7 +3077,7 @@ Nahrungsmittelzubereitungen
 
 Zollerleichterungsverordnung
 
-Tarifnummer15 Warenbezeichnung
+Tarifnummer16 Warenbezeichnung
 
 Verwendung
 
@@ -3223,7 +3228,7 @@ Faserzement
 
 Zollordnung im Allgemeinen
 
-Tarifnummer15 Warenbezeichnung
+Tarifnummer16 Warenbezeichnung
 
 Verwendung
 
@@ -3332,7 +3337,7 @@ Karton zu Verpackungszwecken oder Displays
 
 Zollerleichterungsverordnung
 
-Tarifnummer15 Warenbezeichnung
+Tarifnummer16 Warenbezeichnung
 
 4804.
 
@@ -3462,7 +3467,7 @@ der Tarifnummer 5607
 
 Zollordnung im Allgemeinen
 
-Tarifnummer15 Warenbezeichnung
+Tarifnummer16 Warenbezeichnung
 
 Verwendung
 
@@ -3492,6 +3497,28 @@ oder Bindfäden (Schnüren), Seilen und Tauen
 der Tarifnummer 5607
 gewerbsmässige
 Stickerei
+
+––.10
+
+gewerbsmässige
+Stickerei
+
+10.—
+
+zur Konfektion von
+Bettdecken (andere als
+solche mit elektrischer
+Heizvorrichtung) der
+Tarifnummer 6301 oder
+von Bettwäsche der
+Tarifnummer 6302
+gewerbsmässige
+Stickerei
+
+––.10
+
+zur Herstellung von
+Schleifmittelunterlagen
 
 ––.10
 
@@ -3552,35 +3579,13 @@ brutto
 
 50.—
 
-gewerbsmässige
-Stickerei
-
-10.—
-
-zur Konfektion von
-Bettdecken (andere als
-solche mit elektrischer
-Heizvorrichtung) der
-Tarifnummer 6301 oder
-von Bettwäsche der
-Tarifnummer 6302
-gewerbsmässige
-Stickerei
-
-––.10
-
-zur Herstellung von
-Schleifmittelunterlagen
-
-––.10
-
 20.—
 
 631.012
 
 Zollerleichterungsverordnung
 
-Tarifnummer15 Warenbezeichnung
+Tarifnummer16 Warenbezeichnung
 
 Verwendung
 
@@ -3698,7 +3703,7 @@ brutto
 
 Zollordnung im Allgemeinen
 
-Tarifnummer15 Warenbezeichnung
+Tarifnummer16 Warenbezeichnung
 
 Verwendung
 
@@ -3818,7 +3823,7 @@ der Tarifnummer 6302
 
 Zollerleichterungsverordnung
 
-Tarifnummer15 Warenbezeichnung
+Tarifnummer16 Warenbezeichnung
 
 Verwendung
 
@@ -3929,7 +3934,7 @@ brutto
 
 Zollordnung im Allgemeinen
 
-Tarifnummer15 Warenbezeichnung
+Tarifnummer16 Warenbezeichnung
 
 5513.
 
@@ -4040,7 +4045,7 @@ Teppichunterlagen
 
 Zollerleichterungsverordnung
 
-Tarifnummer15 Warenbezeichnung
+Tarifnummer16 Warenbezeichnung
 
 Verwendung
 
@@ -4182,7 +4187,7 @@ Edelmetallen
 
 631.012
 
-Tarifnummer15 Warenbezeichnung
+Tarifnummer16 Warenbezeichnung
 
 7113.
 
@@ -4284,7 +4289,7 @@ Anhang 2
 
 Text des Verwendungsvorbehaltes (Art. 8 Abs. 1)
 Die gelieferte Ware wurde zu einem reduzierten Zollansatz eingeführt. Sie darf nur
-zu [17] verwendet werden. Eine allfällige Änderung des Verwendungszweckes muss
+zu [18] verwendet werden. Eine allfällige Änderung des Verwendungszweckes muss
 der Oberzolldirektion vorgängig gemeldet und die Differenz der Einfuhrabgaben
 muss nachentrichtet werden (Art. 14 und 26 des Zollgesetzes vom 18. März 2005).
 
@@ -4297,7 +4302,7 @@ Einfuhrabgaben müssen nachentrichtet werden (Art. 14 und 26 des Zollgesetzes vo
 18. März 2005).
 Als landwirtschaftliche Nutztiere gelten Tiere der Pferde-, Rinder-, Schaf-, Ziegenund Schweinegattung sowie Kaninchen und Hausgeflügel.
 
-17
+18
 
 Verwendungszweck, zu dem die Ware veranlagt wurde, einsetzen.
 

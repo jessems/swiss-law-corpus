@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordinanza del DFF del 4 aprile 2007 sulle agevolazioni doganali per le merci in base allo scopo d'impiego (Ordinanza sulle agevolazioni doganali, OADo)"
 short: "OADo"
 lang: "it"
-version: "2014-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20141101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20141101-it-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20150101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ in base allo scopo d’impiego
 631.012
 
 (Ordinanza sulle agevolazioni doganali, OADo)
-del 4 aprile 2007 (Stato 1° novembre 2014)
+del 4 aprile 2007 (Stato 1° gennaio 2015)
 
 Il Dipartimento federale delle finanze (DFF),
 visto l’articolo 14 capoversi 1 lettera b, 2 e 5 della legge del 18 marzo 20051 sulle
@@ -103,8 +103,7 @@ Franchigia doganale
 Le merci secondo l’allegato 2 all’ordinanza del 26 ottobre 20115 sulle importazioni
 agricole sono ammesse in franchigia doganale se sono state tassate alle aliquote di
 dazio delle linee tariffali «per l’alimentazione di animali» e se dalle analisi effettuate
-dalla Stazione federale di ricerca per la produzione animale e lattiera risulta un
-contenuto energetico inferiore allo 0,5 per cento del fabbisogno alimentare giornaliero di un animale.
+da Agroscope6 risulta un contenuto energetico inferiore allo 0,5 per cento del fabbisogno alimentare giornaliero di un animale.
 Art. 5
 
 Domanda di riduzione delle aliquote di dazio per determinati
@@ -117,6 +116,7 @@ l’articolo 14 capoverso 1 LD deve essere inoltrata alla DGD.
 
 4
 5
+6
 
 2
 
@@ -141,17 +141,21 @@ e.
 
 possibilità d’approvvigionamento in Paesi con i quali esistono accordi di libero scambio;
 
-f.
-
-valore franco confine della merce non tassata, per 100 chilogrammi massa
-netta;
 Nuovo testo giusta il n. 2 dell’all. 7 all’O del 26 ott. 2011 sulle importazioni agricole,
 in vigore dal 1° gen. 2012 (RU 2011 5325).
 RS 916.01
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto
+dal 1° gen. 2014.
 
 O sulle agevolazioni doganali
 
 631.012
+
+f.
+
+valore franco confine della merce non tassata, per 100 chilogrammi massa
+netta;
 
 g.
 
@@ -211,7 +215,13 @@ aver utilizzato le merci conformemente all’impegno d’impiego.
 2 Se utilizza le merci nella propria azienda, egli deve tenere un controllo della fab-
 
 bricazione o addurre la prova in un altro modo confacente.
+
+3
+
+631.012
 Art. 8
+
+Ordinamento generale delle dogane
 
 Consegna di merci intatte fruenti di agevolazioni doganali
 
@@ -222,12 +232,6 @@ documenti di vendita e fornitura la riserva d’impiego secondo l’allegato 2.
 
 d’impiego del beneficiario o alla riserva d’impiego deve inoltrare alla DGD una
 nuova dichiarazione doganale.
-
-3
-
-631.012
-
-Ordinamento generale delle dogane
 
 Capitolo 3: Modifica dello scopo d’impiego
 Sezione 1: In generale
@@ -278,23 +282,15 @@ Merci ammesse in franchigia doganale
 
 1 Sono ammesse in franchigia doganale le merci secondo:
 
-a.6 l’allegato 2 all’ordinanza del 26 ottobre 20117 sulle importazioni agricole, se
-sono state tassate alle aliquote di dazio delle linee tariffali «per l’alimentazione di animali»;
-
-6
-7
-
 4
-
-Nuovo testo giusta il n. 2 dell’all. dell’all. 7 all’O del 26 ott. 2011 sulle importazioni
-agricole, vigore dal 1° gen. 2012 (RU 2011 5325).
-RS 916.01
 
 O sulle agevolazioni doganali
 
 631.012
 
-b.8 l’allegato 2 cifra 1 all’ordinanza del DEFR9 del 7 dicembre 199810 concernente le agevolazioni doganali, i valori di resa e le ricette standard, se sono
+a.7 l’allegato 2 all’ordinanza del 26 ottobre 20118 sulle importazioni agricole, se
+sono state tassate alle aliquote di dazio delle linee tariffali «per l’alimentazione di animali»;
+b.9 l’allegato 2 cifra 1 all’ordinanza del DEFR10 del 7 dicembre 199811 concernente le agevolazioni doganali, i valori di resa e le ricette standard, se sono
 state tassate alle aliquote di dazio delle linee tariffali «per l’alimentazione
 umana», «per usi tecnici» o «per la fabbricazione di derrate alimentari».
 2 Esse sono ammesse in franchigia doganale se sono destinate all’alimentazione di:
@@ -338,11 +334,34 @@ successivo al periodo di conteggio secondo il capoverso 1, unitamente ai seguent
 documenti:
 a.
 
+7
+8
+9
+10
+
+11
+
 gli originali delle decisioni d’imposizione concernenti le singole materie
 prime e una loro copia o, se l’acquisto ha avuto luogo presso un importatore,
 la fattura di vendita completata con le indicazioni relative all’imposizione
 (numero della decisione d’imposizione, data, ufficio doganale e aliquota di
 dazio);
+
+Nuovo testo giusta il n. 2 dell’all. dell’all. 7 all’O del 26 ott. 2011 sulle importazioni
+agricole, vigore dal 1° gen. 2012 (RU 2011 5325).
+RS 916.01
+Nuovo testo giusta il n. I dell’O del DFF del 4 ago. 2010, in vigore dal 1° set. 2010
+(RU 2010 3503).
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto
+dal 1° gen. 2013.
+RS 916.112.231
+
+5
+
+631.012
+
+Ordinamento generale delle dogane
 
 b.
 
@@ -356,24 +375,7 @@ o venduti.
 3 Se la domanda non soddisfa le esigenze, la DGD assegna al richiedente un breve
 termine per completarla.
 
-8
-9
-
-10
-
-Nuovo testo giusta il n. I dell’O del DFF del 4 ago. 2010, in vigore dal 1° set. 2010
-(RU 2010 3503).
-La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
-cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto
-dal 1° gen. 2013.
-RS 916.112.231
-
-5
-
-631.012
 Art. 16
-
-Ordinamento generale delle dogane
 
 Computo della quantità che dà diritto alla restituzione
 
@@ -430,19 +432,26 @@ i documenti di vendita e di fornitura.
 3 Per le merci consegnate per le quali è stata accordata o viene accordata una restitu-
 
 zione occorre apporre sui documenti di vendita e di fornitura la riserva d’impiego
-secondo l’allegato 2.11
+secondo l’allegato 2.12
+
+12
+
+6
+
+Nuovo testo giusta il n. I dell’O del DFF del 17 lug. 2007, in vigore dal 1° lug. 2009
+(RU 2009 3731).
+
+O sulle agevolazioni doganali
+
 Art. 18
+
+631.012
 
 Controllo della fabbricazione e statistica di vendita
 
 1 Il controllo della fabbricazione deve contenere almeno i seguenti dati concernenti il
 
 prodotto:
-
-11
-
-6
-
 a.
 
 la ricetta;
@@ -454,13 +463,6 @@ la quantità prodotta;
 c.
 
 la data di fabbricazione.
-
-Nuovo testo giusta il n. I dell’O del DFF del 17 lug. 2007, in vigore dal 1° lug. 2009
-(RU 2009 3731).
-
-O sulle agevolazioni doganali
-
-631.012
 
 2 La statistica di vendita deve contenere almeno i seguenti dati concernenti il pro-
 
@@ -519,15 +521,16 @@ Consenso preliminare per un impiego diverso
 1 La merce può essere utilizzata o consegnata per uno scopo diverso solo previo
 
 consenso della DGD.
-2 Se una merce è utilizzata o consegnata per uno scopo diverso senza il consenso
-
-della DGD, il diritto alla restituzione decade.
 
 7
 
 631.012
 
 Ordinamento generale delle dogane
+
+2 Se una merce è utilizzata o consegnata per uno scopo diverso senza il consenso
+
+della DGD, il diritto alla restituzione decade.
 
 Capitolo 4: Disposizioni comuni
 Sezione 1: Obblighi generali del beneficiario
@@ -584,15 +587,15 @@ b.
 
 le quantità mancanti;
 
+O sulle agevolazioni doganali
+
 c.
+
+631.012
 
 ogni irregolarità in correlazione con merci fruenti di agevolazioni doganali.
 
-O sulle agevolazioni doganali
-
 Art. 26
-
-631.012
 
 Pagamento posticipato dell’obbligazione doganale
 
@@ -632,25 +635,38 @@ b.
 per le altre merci: entro la fine di febbraio dell’anno successivo a quello in
 cui è stata effettuata la trasformazione.
 
+9
+
+631.012
+
+Ordinamento generale delle dogane
+
 Capitolo 5: Disposizioni finali
 Art. 28
 
 Diritto previgente: abrogazione
 
 Le seguenti ordinanze sono abrogate:
-
-12
-
-13
-
 1.
 
-Ordinanza del 20 settembre 199912 sulle agevolazioni doganali;
+Ordinanza del 20 settembre 199913 sulle agevolazioni doganali;
 
 2.
 
-Ordinanza del 20 maggio 199613 concernente la restituzione di dazi riscossi
+Ordinanza del 20 maggio 199614 concernente la restituzione di dazi riscossi
 sugli alimenti per animali di giardini zoologici, di laboratorio e altri.
+
+Art. 29
+
+Entrata in vigore
+
+La presente ordinanza entra in vigore il 1° maggio 2007.
+
+13
+
+14
+
+10
 
 [RU 1999 2474, 2001 129, 2004 81 453 1841 2351 2965 3381 4127 4349 4563 4969,
 2005 501 727 1247 1827 2125 2509 4237 4567 4729 4955 5731 5733, 2006 75 217 1073
@@ -658,28 +674,15 @@ sugli alimenti per animali di giardini zoologici, di laboratorio e altri.
 1301]
 [RU 1996 2122, 1997 1476, 1999 1068]
 
-9
-
-631.012
-Art. 29
-
-Ordinamento generale delle dogane
-
-Entrata in vigore
-
-La presente ordinanza entra in vigore il 1° maggio 2007.
-
-10
-
 631.012
 
 O sulle agevolazioni doganali
 
-Allegato 114
+Allegato 115
 (art. 3)
 
 Agevolazioni doganali in base allo scopo d’impiego
-Voce di tariffa15 Designazione della merce
+Voce di tariffa16 Designazione della merce
 
 Impiego
 
@@ -692,9 +695,9 @@ Animali della specie suina, vivi
 10 90
 91 90
 
-14
-
 15
+
+16
 
 Dazio di
 favore
@@ -742,8 +745,8 @@ della DGD dei 19 nov. 2012 (RU 2013 25), del 25 gen. 2013 (RU 2013 393), del 25 
 2013 4127), del 24 dic. 2013 (RU 2014 65), del 28 gen. 2014 (RU 2014 367), del
 26 feb. 2014 (RU 2014 563), del 23 apr. 2014 (RU 2014 985), del 23 mag. 2014
 (RU 2014 1331), del 23 giu. 2014 (RU 2014 2071), del 28 lug. 2014 (RU 2014 2397), del
-21 ago. 2014 (RU 2014 2637), del 29 set. 2014 (RU 2014 3125) e del 24 ott. 2014, in
-vigore dal 1° nov. 2014 (RU 2014 3681).
+21 ago. 2014 (RU 2014 2637), del 29 set. 2014 (RU 2014 3125), del 24 ott. 2014 (RU
+2014 3681) e del 19 dic. 2014, in vigore 1° gen. 2015 (RU 2015 21).
 RS 632.10 all.
 
 11
@@ -1390,13 +1393,13 @@ peso lordo
 
 1.50
 
-8.50
+6.50
 
-8.50
+6.50
 
-8.––
+7.00
 
-8.50
+6.50
 
 20.—
 20.—
@@ -1628,7 +1631,7 @@ per il foraggiamento
 ––.20
 
 10.—
-13.20
+11.40
 
 10.—
 10.—
@@ -2970,7 +2973,7 @@ Grani di cereali, frantumati e preparati
 Merci nel traffico con la Comunità
 economica europea, con l’Associazione
 europea di libero scambio e con paesi
-che beneficiano di agevolazioni secondo l’ordinanza del 25 giugno 199516
+che beneficiano di agevolazioni secondo l’ordinanza del 25 giugno 199517
 sulle aliquote di dazio per le merci nel
 traffico con gli Stati con cui esistono
 accordi di libero scambio: fr. 4.80.
@@ -2992,7 +2995,7 @@ composti di pomodori e acqua, con o
 senza aggiunta di sale o altre sostanze
 di conservazione o di condimento
 
-16
+17
 
 32
 
@@ -4518,7 +4521,7 @@ Allegato 2
 
 Testo della riserva d’impiego (art. 8 cpv. 1)
 La merce fornita è stata importata a un’aliquota di dazio ridotta. Essa può essere
-utilizzata solo per [17]. Un’eventuale modifica dello scopo d’impiego deve essere
+utilizzata solo per [18]. Un’eventuale modifica dello scopo d’impiego deve essere
 previamente notificata alla Direzione generale delle dogane e la differenza dei tributi
 d’entrata deve essere pagata a posteriori (art. 14 e 26 LD).
 
@@ -4533,7 +4536,7 @@ devono essere pagati a posteriori (art. 14 e 26 LD).
 Per animali da reddito nell’agricoltura s’intendono gli animali delle specie equina,
 bovina, ovina, caprina e suina nonché i conigli e il pollame domestico.
 
-17
+18
 
 44
 
