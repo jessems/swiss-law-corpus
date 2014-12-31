@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "132.100"
 title: "Gesetz über Wahlen und Abstimmungen"
 lang: "de"
-version: "2014-06-22"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/132.100/versions/2971/show_as_json"
+version: "2015-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/132.100/versions/3112/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3739"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über Wahlen und Abstimmungen[^1]
 
 (Wahlgesetz)
 
-Vom 21. April 1994 (Stand 22. Juni 2014)
+Vom 21. April 1994 (Stand 1. Januar 2015)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -31,7 +31,7 @@ beschliesst:[^3]
 
 - a) für die kantonalen Wahlen und Abstimmungen;
 - b) für die Durchführung der eidgenössischen Wahlen und Abstimmungen, sofern diese nicht durch Bundesrecht geregelt ist;
-- c) für die Wahlen und Abstimmungen der Land- und Bürgergemeinden, sofern deren Wahl- und Abstimmungsordnungen auf dieses Gesetz verweisen.
+- c) \* für die Wahlen und Abstimmungen der Einwohnergemeinden Bettingen und Riehen und der Bürgergemeinden, sofern deren Wahl- und Abstimmungsordnungen auf dieses Gesetz verweisen.
 
 ## 1.A. Stimmrecht und Stimmabgabe[^4]
 
@@ -97,9 +97,11 @@ beschliesst:[^3]
 
 ###### § 9 Stimmabgabe durch Dritte
 
-<sup>1</sup> Stimmberechtigte, die durch eine körperliche Behinderung nicht in der Lage sind, die für die Stimmabgabe erforderlichen Handlungen (Ausfüllen der Wahl- bzw. Stimmzettel usw.) selbst vorzunehmen, können diese durch andere Stimmberechtigte ausführen lassen.
+<sup>1</sup> Stimmberechtigte, die durch eine körperliche Behinderung oder dauernd aus einem anderen Grund nicht in der Lage sind, die für die Stimmabgabe erforderlichen Handlungen (Ausfüllen der Wahl- bzw. Stimmzettel usw.) selbst vorzunehmen, können diese durch andere Stimmberechtigte ausführen lassen. \*
 
 <sup>2</sup> Eine weitergehende oder organisierte Stellvertretung ist nicht zulässig.
+
+<sup>3</sup> Der Regierungsrat regelt die Modalitäten der Stimmabgabe durch Dritte. \*
 
 ## 1.B. Organisation
 
@@ -115,11 +117,25 @@ beschliesst:[^3]
 
 <sup>2</sup> Die Mitglieder des Wahlbüros nehmen die Auszählung der Stimmen vor und ermitteln nach Schliessung des Wahllokals das Wahl- und Abstimmungsergebnis. Sie übermitteln ihr Ergebnis dem Zentralwahlbüro.
 
+<sup>2<sup>bis</sup></sup> Bei Abstimmungen und Majorzwahlen übermitteln die Mitglieder des Wahlbüros der Stadt Basel alle an der Urne abgegebenen Wahl- und Stimmzettel dem Zentralwahlbüro zur Auszählung der Stimmen und zur Ermittlung der Ergebnisse. \*
+
+<sup>2<sup>ter</sup></sup> In den Einwohnergemeinden Bettingen und Riehen kann der Gemeinderat bei Abstimmungen und Majorzwahlen die jeweils andere Einwohnergemeinde oder das Zentralwahlbüro um Auszählung der Stimmen und Ermittlung der Ergebnisse ersuchen. \*
+
 <sup>3</sup> Die Einzelheiten werden durch Verordnung geregelt.
 
 ###### § 12 Zentralwahlbüro
 
 <sup>1</sup> Ein vom Regierungsrat bestelltes Zentralwahlbüro fasst die Teilergebnisse der Wahllokale zusammen und ermittelt das kantonale Endergebnis.
+
+###### § 12a \* Technische Hilfsmittel
+
+<sup>1</sup> Zur Ermittlung des Wahl- und Abstimmungsergebnisses können technische Hilfsmittel eingesetzt werden.
+
+<sup>2</sup> In diesem Zusammenhang können die einzelnen Stimmzettel fortlaufend nummeriert auf einem Stimmbogen zusammengeführt werden. Stimmzettel für Abstimmungsvorlagen des Bundes werden auf dem Stimmbogen an erster Stelle, kantonale Stimmzettel an zweiter Stelle aufgeführt.
+
+<sup>3</sup> Bei der Ausgestaltung eines beidseitig bedruckten Stimmbogens ist darauf zu achten, dass bei der persönlichen Stimmabgabe das Stimmgeheimnis gewahrt wird.
+
+<sup>4</sup> Die Einwohnergemeinden Bettingen und Riehen können kommunale Stimmzettel zusammen mit denjenigen eidgenössischer und kantonaler Abstimmungen auf demselben Stimmbogen und an dritter Stelle aufführen lassen.
 
 ###### § 13 \* Beauftragte des Regierungsrates
 
@@ -149,14 +165,15 @@ beschliesst:[^3]
 
 ## 2.B. Fehlerhafte Stimmabgabe
 
-###### § 18 Ungültige Wahl- und Stimmzettel
+###### § 18 \* Ungültige Wahl- und Stimmzettel
 
-<sup>1</sup> Wahl- und Stimmzettel sind ungültig, wenn sie:
+<sup>1</sup> Wahl- und Stimmzettel sind ungültig, wenn:
 
-- a) nicht amtlich sind;
-- b) im Vervielfältigungsverfahren ausgefüllt sind;
-- c) bei persönlicher Stimmabgabe vom Wahlbüro nicht abgestempelt sind;
-- d) ehrverletzende Bemerkungen enthalten.
+- a) sie nicht amtlich sind;
+- b) sie im Vervielfältigungsverfahren ausgefüllt sind;
+- c) sie bzw. der Stimmbogen gemäss § 12a Abs. 2 bei persönlicher Stimmabgabe vom Wahlbüro nicht abgestempelt sind;
+- d) sie ehrverletzende Bemerkungen enthalten;
+- e) bei Majorzwahlen die Zahl der gemäss § 68 angekreuzten und auf die leeren Linien geschriebenen Namen die Zahl der zu besetzenden Ämter übersteigt.
 
 ###### § 19 Ungültige Stimmen
 
@@ -168,6 +185,8 @@ beschliesst:[^3]
 ###### § 20 Leere Wahl- und Stimmzettel
 
 <sup>1</sup> Wahl- und Stimmzettel sind leer, wenn sie überhaupt nicht ausgefüllt worden sind.
+
+<sup>2</sup> Bei Majorzwahlen gelten Wahlzettel überdies als leer, wenn sämtliche gemäss § 68 angekreuzten und auf die leeren Linien geschriebenen Namen wieder durchgestrichen sind. \*
 
 ###### § 21 Leere Stimmen
 
@@ -183,7 +202,7 @@ beschliesst:[^3]
 
 ###### § 23 Protokolle
 
-<sup>1</sup> Das Ergebnis der Wahlen oder Abstimmungen wird von jedem Wahlbüro in einem von mindestens drei Mitgliedern zu unterzeichnenden Protokoll festgehalten.
+<sup>1</sup> Das Ergebnis der Wahlen oder Abstimmungen wird von jedem Wahlbüro bzw., soweit es die Auszählung der Stimmen vornimmt, vom Zentralwahlbüro in einem von mindestens drei Mitgliedern zu unterzeichnenden Protokoll festgehalten. \*
 
 <sup>2</sup> Das Zentralwahlbüro nimmt ein Schlussprotokoll auf.
 
@@ -216,6 +235,10 @@ beschliesst:[^3]
 ###### § 28 Bedingte Eventualabstimmung
 
 <sup>1</sup> Abstimmungen mit mehr als einer Frage sind mit bedingter Eventualabstimmung (doppeltes Ja mit Stichfrage) gemäss § 28 Abs. 1 IRG durchzuführen.
+
+###### § 28a \* Amtliche Stimmzettel
+
+<sup>1</sup> Der amtliche Stimmzettel enthält die Abstimmungsfragen und neben jeder Frage Felder zum Ankreuzen der möglichen Antworten.
 
 ###### § 29 Annahme
 
@@ -515,7 +538,7 @@ beschliesst:[^3]
 
 <sup>1</sup> Wählbar ist, wer die gesetzlichen Voraussetzungen für das betreffende Amt erfüllt, auch wenn kein Wahlvorschlag eingereicht worden ist.
 
-<sup>2</sup> Wählbar als Regierungspräsidentin oder Regierungspräsident ist eine Person, die auf dem gleichen Wahlzettel als Mitglied des Regierungsrates gewählt wird oder als Mitglied des Regierungsrates bereits gewählt ist. \*
+<sup>2</sup> Wählbar als Regierungspräsidentin oder Regierungspräsident ist eine Person, die von der bzw. dem jeweiligen Stimmberechtigten gleichzeitig als Mitglied des Regierungsrates gewählt wird oder als Mitglied des Regierungsrates bereits gewählt ist. \*
 
 ### 4.C.I.II. Bereinigte Wahlvorschläge
 
@@ -523,9 +546,13 @@ beschliesst:[^3]
 
 <sup>1</sup> Die gemäss § 41 bereinigten Wahlvorschläge werden mit Ordnungsnummern versehen und mit ihren Bezeichnungen sowie den Ordnungsnummern im Kantonsblatt publiziert.
 
-###### § 66 Amtliche Wahlzettel
+###### § 66 \* Amtliche Wahlzettel
 
-<sup>1</sup> Den Stimmberechtigten sind als Wahlzettel die bereinigten Wahlvorschläge mit ihren Bezeichnungen und Ordnungsnummern sowie ein unbedruckter Wahlzettel zuzustellen. Alle Wahlzettel haben so viele Linien zu enthalten, wie Ämter zu besetzen sind.
+<sup>1</sup> Der amtliche Wahlzettel enthält
+
+- a) die bereinigten Wahlvorschläge in der Reihenfolge der ihnen zugewiesenen Ordnungsnummern und mit ihren Bezeichnungen;
+- b) leere Linien in der Zahl der zu wählenden Kandidatinnen und Kandidaten;
+- c) neben jedem Namen und jeder leeren Linie ein Feld zum Ankreuzen.
 
 ### 4.C.I.III. Wahlhandlung
 
@@ -535,13 +562,13 @@ beschliesst:[^3]
 
 <sup>2</sup> Für jede Kandidatin und für jeden Kandidaten darf nur eine Stimme abgegeben werden.
 
-###### § 68 Ausfüllen der Wahlzettel
+###### § 68 \* Ausfüllen der Wahlzettel
 
-<sup>1</sup> Die Stimmberechtigten können:
+<sup>1</sup> Die Stimmberechtigten können auf dem Wahlzettel:
 
-- a) einen bedruckten Wahlzettel unverändert belassen;
-- b) einen bedruckten Wahlzettel abändern und ergänzen;
-- c) den unbedruckten Wahlzettel ausfüllen.
+- a) vorgedruckte Namen von Kandidatinnen und Kandidaten ankreuzen;
+- b) Namen von wählbaren Personen auf die leeren Linien schreiben;
+- c) angekreuzte vorgedruckte Namen oder auf leere Linien geschriebene Namen wieder durchstreichen.
 
 ### 4.C.I.IV. Auszählung
 
@@ -690,7 +717,7 @@ Beim Regierungsrat kann Beschwerde erhoben werden:
 
 ###### § 87 Ausübung des Mandates
 
-<sup>1</sup> Die gemäss § 56 gewählten Mitglieder des Grossen Rates haben bis zur Aufhebung der Wahl Sitz und Stimme. \*
+<sup>1</sup> Sofern einer Beschwerde nicht ausdrücklich die aufschiebende Wirkung erteilt wird, haben die Gewählten bis zur Aufhebung der Wahl Sitz und Stimme. \*
 
 <sup>2</sup> In den übrigen Fällen üben die Gewählten ihr Amt bis zur Aufhebung der Wahl aus, sofern der gemäss § 81 oder § 84 erhobenen Beschwerde nicht die aufschiebende Wirkung erteilt wird. \*
 
@@ -754,7 +781,6 @@ KB 16.11.1994
 | 21.09.2011 | 06.11.2011 | § 5 Abs. 2 | aufgehoben | - |
 | 21.09.2011 | 06.11.2011 | § 32 Abs. 3 | geändert | - |
 | 21.09.2011 | 06.11.2011 | § 35 Abs. 2 | aufgehoben | - |
-| 21.09.2011 | 06.11.2011 | § 64 Abs. 2 | geändert | - |
 | 21.09.2011 | 06.11.2011 | § 70 Abs. 2 | eingefügt | - |
 | 21.09.2011 | 06.11.2011 | § 71 Abs. 2 | eingefügt | - |
 | 21.09.2011 | 06.11.2011 | Titel 4.C.II.I. | geändert | - |
@@ -763,8 +789,21 @@ KB 16.11.1994
 | 21.09.2011 | 06.11.2011 | § 76a | aufgehoben | - |
 | 21.09.2011 | 06.11.2011 | § 76b | aufgehoben | - |
 | 21.09.2011 | 06.11.2011 | § 76c | totalrevidiert | - |
+| 13.11.2013 | 01.01.2015 | § 1 Abs. 1, lit. c) | geändert | - |
 | 13.11.2013 | 22.06.2014 | § 3 | totalrevidiert | - |
 | 13.11.2013 | 22.06.2014 | § 3 Abs. 1 | geändert | KB 09.04.2014 |
+| 13.11.2013 | 01.01.2015 | § 9 Abs. 1 | geändert | - |
+| 13.11.2013 | 01.01.2015 | § 9 Abs. 3 | eingefügt | - |
+| 13.11.2013 | 01.01.2015 | § 11 Abs. 2<sup>bis</sup> | eingefügt | - |
+| 13.11.2013 | 01.01.2015 | § 11 Abs. 2<sup>ter</sup> | eingefügt | - |
+| 13.11.2013 | 01.01.2015 | § 12a | eingefügt | - |
+| 13.11.2013 | 01.01.2015 | § 18 | totalrevidiert | - |
+| 13.11.2013 | 01.01.2015 | § 20 Abs. 2 | eingefügt | - |
+| 13.11.2013 | 01.01.2015 | § 23 Abs. 1 | geändert | - |
+| 13.11.2013 | 01.01.2015 | § 28a | eingefügt | - |
+| 13.11.2013 | 01.01.2015 | § 64 Abs. 2 | geändert | - |
+| 13.11.2013 | 01.01.2015 | § 66 | totalrevidiert | - |
+| 13.11.2013 | 01.01.2015 | § 68 | totalrevidiert | - |
 | 13.11.2013 | 22.06.2014 | § 87 Abs. 2 | geändert | - |
 
 # Änderungstabelle - Nach Artikel
@@ -772,6 +811,7 @@ KB 16.11.1994
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 21.04.1994 | 30.12.1994 | Erstfassung | KB 16.11.1994 |
+| § 1 Abs. 1, lit. c) | 13.11.2013 | 01.01.2015 | geändert | - |
 | § 3 | 13.11.2013 | 22.06.2014 | totalrevidiert | - |
 | § 3 Abs. 1 | 13.11.2013 | 22.06.2014 | geändert | KB 09.04.2014 |
 | § 4 Abs. 3 | 27.06.2007 | 13.09.2007 | geändert | - |
@@ -781,9 +821,18 @@ KB 16.11.1994
 | § 6 Abs. 1 | 17.12.2008 | 01.01.2009 | eingefügt | - |
 | § 8 | 27.06.2007 | 13.09.2007 | totalrevidiert | - |
 | § 8a | 17.12.2008 | 01.01.2009 | eingefügt | - |
+| § 9 Abs. 1 | 13.11.2013 | 01.01.2015 | geändert | - |
+| § 9 Abs. 3 | 13.11.2013 | 01.01.2015 | eingefügt | - |
+| § 11 Abs. 2<sup>bis</sup> | 13.11.2013 | 01.01.2015 | eingefügt | - |
+| § 11 Abs. 2<sup>ter</sup> | 13.11.2013 | 01.01.2015 | eingefügt | - |
+| § 12a | 13.11.2013 | 01.01.2015 | eingefügt | - |
 | § 13 | 12.09.2001 | 28.10.2001 | totalrevidiert | - |
 | § 15 | 27.06.2007 | 13.09.2007 | totalrevidiert | - |
+| § 18 | 13.11.2013 | 01.01.2015 | totalrevidiert | - |
+| § 20 Abs. 2 | 13.11.2013 | 01.01.2015 | eingefügt | - |
+| § 23 Abs. 1 | 13.11.2013 | 01.01.2015 | geändert | - |
 | § 25 Abs. 1 | 15.11.2006 | 13.07.2006 | eingefügt | - |
+| § 28a | 13.11.2013 | 01.01.2015 | eingefügt | - |
 | § 31 Abs. 1, lit. a<sup>bis</sup>) | 27.06.2007 | 13.09.2007 | eingefügt | - |
 | § 31 Abs. 1, lit. d) | 15.11.2006 | 13.07.2006 | aufgehoben | - |
 | § 32 Abs. 3 | 21.09.2011 | 06.11.2011 | geändert | - |
@@ -804,7 +853,9 @@ KB 16.11.1994
 | § 55 | 08.06.2011 | *keine Angabe* | aufgehoben | - |
 | § 58a | 27.06.2007 | 04.02.2009 | eingefügt | - |
 | § 59 | 27.06.2007 | 04.02.2009 | totalrevidiert | - |
-| § 64 Abs. 2 | 21.09.2011 | 06.11.2011 | geändert | - |
+| § 64 Abs. 2 | 13.11.2013 | 01.01.2015 | geändert | - |
+| § 66 | 13.11.2013 | 01.01.2015 | totalrevidiert | - |
+| § 68 | 13.11.2013 | 01.01.2015 | totalrevidiert | - |
 | § 70 Abs. 2 | 21.09.2011 | 06.11.2011 | eingefügt | - |
 | § 71 Abs. 2 | 21.09.2011 | 06.11.2011 | eingefügt | - |
 | § 72 Abs. 3 | 27.06.2007 | 13.09.2007 | eingefügt | - |
