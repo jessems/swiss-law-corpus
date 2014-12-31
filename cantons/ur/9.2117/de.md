@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "9.2117"
 title: "REGLEMENT zum Gesetz über die Einführung des Kindes- und Erwachsenenschutzrechts"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/90789/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/90792/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18286"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 REGLEMENT
 zum Gesetz über die Einführung des Kindes- und
 Erwachsenenschutzrechts
-(vom 15. Mai 2012 1 ; Stand am 1. Januar 2014)
+(vom 15. Mai 2012 1 ; Stand am 1. Januar 2015)
 
 Der Regierungsrat des Kantons Uri,
 gestützt auf Artikel 5, 9 und 28 des Gesetzes über die Einführung des Kindes- und Erwachsenenschutzrechts (EG/KESR) 2 ,
@@ -28,30 +28,32 @@ Dieses Gesetz vollzieht das EG/KESR, soweit der Regierungsrat dazu zuständig is
 
 Organisatorische Bestimmungen
 
-Artikel 2
-
-Erreichbarkeit und Beschlussfähigkeit
-
-Die Kindes- und Erwachsenenschutzbehörde stellt sicher, dass sie jederzeit
-erreichbar und beschlussfähig ist.
-Artikel 3
+Artikel 2 3
+Artikel 3 4
 
 Unterstützende Dienste
 
-1 Der Regierungsrat wählt die Leiterin oder den Leiter der unterstützenden
+1 Die Gesundheits-, Sozial und Umweltdirektion wählt die Leiterin oder den
 
-Dienste. Die Gesundheits-, Sozial- und Umweltdirektion wählt und beauftragt die übrigen Mitarbeitenden der unterstützenden Dienste.
-2 Die Leiterin oder der Leiter der unterstützenden Dienste ist stellvertretendes Mitglied der Kindes- und Erwachsenenschutzbehörde.
-3 Sie oder er nimmt an den Sitzungen der Kindes- und Erwachsenenschutzbehörde mit beratender Stimme teil, sofern sie oder er nicht als stellvertretendes Mitglied mitzuentscheiden hat.
-4 Angestellte oder Beauftragte, die im Rahmen der unterstützenden Dienste
+Leiter der unterstützenden Dienste. Sie wählt und beauftragt die übrigen
+Mitarbeitenden der unterstützenden Dienste. Vorbehalten bleibt die Zuständigkeit des Regierungsrats nach Artikel 3 Buchstabe a des Personalreglements 5 .
+2 Angestellte oder Beauftragte, die im Rahmen der unterstützenden Dienste
 für die Kindes- und Erwachsenenschutzbehörde tätig sind, dürfen keine
 Beistandschaften führen.
 ___________
 1
-2
 
 AB vom 25. Mai 2012
 RB 9.2113
+Aufgehoben durch RRB vom 16. Dezember 2014, in Kraft gesetzt auf den
+1. Januar 2015 (AB vom 9. Januar 2015).
+4
+Fassung gemäss RRB vom 16. Dezember 2014, in Kraft gesetzt auf den 1. Januar 2015
+(AB vom 9. Januar 2015).
+5
+RB 2.4213
+2
+3
 
 1
 
@@ -70,7 +72,7 @@ Hinterlegung ausserhalb der Kindes- und Erwachsenenschutzbehörde erfolgt.
 
 Zuständigkeiten
 
-Artikel 5 3
+Artikel 5 6
 
 Entscheidungen der einzelnen Mitglieder
 a) im Bereich des Kindesschutzes
@@ -78,11 +80,11 @@ a) im Bereich des Kindesschutzes
 1 Jedes Mitglied der Kindes- und Erwachsenenschutzbehörde ist befugt, im
 
 Bereich des Kindesschutzes als einzelnes Behördenmitglied:
-a) beim Scheidungs- oder Trennungsgericht eine Neuregelung der elterlichen Sorge zu beantragen (Art. 134 Abs. 1 Schweizerisches Zivilgesetzbuch [ZGB] 4 );
+a) beim Scheidungs- oder Trennungsgericht eine Neuregelung der elterlichen Sorge zu beantragen (Art. 134 Abs. 1 Schweizerisches Zivilgesetzbuch [ZGB] 7 );
 b) bei Einigkeit der Eltern eine Neuregelung der elterlichen Sorge zu genehmigen (Art. 134 Abs. 3 ZGB);
 c) die Zustimmung zur Adoption des bevormundeten Kindes zu erteilen
 (Art. 265 Abs. 3 ZGB);
-d) die Anordnung einer Kindesvertretung im Scheidungs- oder Trennungsprozess zu beantragen (Art. 299 Abs. 2 lit. b ZPO 5 );
+d) die Anordnung einer Kindesvertretung im Scheidungs- oder Trennungsprozess zu beantragen (Art. 299 Abs. 2 lit. b ZPO 8 );
 e) die Zustimmungserklärung von Vater und Mutter zur Adoption entgegenzunehmen (Art. 265a Abs. 2 ZGB);
 f) Unterhaltsverträge für das Kind zu genehmigen (Art. 287 ZGB);
 g) die elterliche Sorge dem Vater zuzuteilen (Art. 298 Abs. 2 ZGB);
@@ -95,13 +97,13 @@ j) die Beistandschaft zur Vertretung der Kindesinteressen anzuordnen
 k) dem Kind einen Beistand zu ernennen, der die Eltern in ihrer Sorge um
 das Kind unterstützt (Art.308 Abs. 1 ZGB);
 ___________
-3
+6
 
 Fassung gemäss RRB vom 10. Dezember 2013, in Kraft gesetzt auf den 1. Januar 2014
 (AB vom 20. Dezember 2013).
-4
+7
 SR 210
-5
+8
 SR 272
 
 2
@@ -119,10 +121,10 @@ q) den Eltern zu bewilligen, das Kindesvermögens anzugreifen (Art. 320
 Abs. 2 ZGB);
 r) eine Vertretungsbeistandschaft für das ungeborene Kind zur Wahrung
 erbrechtlicher Ansprüche anzuordnen (Art. 544 Abs. 1bis ZGB);
-s) dem Betreibungsamt die Ernennung des Beistands oder Vormunds mitzuteilen (Art. 68c SchKG 6 ).
+s) dem Betreibungsamt die Ernennung des Beistands oder Vormunds mitzuteilen (Art. 68c SchKG 9 ).
 2 Wenn die Art der Entscheidung es erfordert, kann das zuständige Mitglied
 eine Entscheidung der Kindes- und Erwachsenenschutzbehörde in Dreierbesetzung verlangen.
-Artikel 6 7
+Artikel 6 10
 
 b) im Bereich des Erwachsenenschutzes
 
@@ -145,12 +147,12 @@ bestimmen (Art. 381 und 382 Abs. 3 ZGB);
 g) eine Beistandschaft ohne Vermögensverwaltung aufzuheben (Art. 399
 Abs. 2);
 ___________
-6
+9
 
 SR 281.1
 Fassung gemäss RRB vom 10. Dezember 2013, in Kraft gesetzt auf den 1. Januar 2014
 (AB vom 20. Dezember 2013).
-7
+10
 
 3
 
@@ -158,7 +160,7 @@ Fassung gemäss RRB vom 10. Dezember 2013, in Kraft gesetzt auf den 1. Januar 20
 h) zusammen mit der Beiständin oder dem Beistand ein Inventar aufzunehmen oder die Aufnahme eines öffentlichen Inventars anzuordnen
 (Art. 405 Abs. 2 und 3 ZGB);
 i) die periodischen Rechnungen, die Schlussrechnung und den Schlussbericht zu prüfen und zu genehmigen (Art. 415 Abs. 1 und 425 Abs. 2
-ZGB 8 );
+ZGB 11 );
 j) von der Pflicht, einen Schlussbericht und eine Schlussrechnung abzulegen, zu entbinden (Art. 425 Abs. 1 Satz 2 ZGB);
 k) die Übertragung der bestehenden Massnahme an die Behörde des neuen Wohnsitzes einzuleiten (Art. 442 Abs. 5 und 444 ZGB);
 l) vorsorgliche Massnahmen anzuordnen (Art. 445 ZGB);
@@ -176,34 +178,55 @@ ZGB);
 t) die Zuständigkeit für die Entlassung einer Person der Einrichtung zu
 übertragen (Art. 428 Abs. 2 ZGB);
 u) dem Betreibungsamt die Ernennung der Beiständin oder des Beistands
-mitzuteilen (Art. 68d SchKG 9 );
-v) Strafantrag gemäss Artikel 30 Absatz 2 Schweizerisches Strafgesetzbuch (StGB) 10 zu stellen.
-Artikel 6a 11
+mitzuteilen (Art. 68d SchKG 12 );
+v) Strafantrag gemäss Artikel 30 Absatz 2 Schweizerisches Strafgesetzbuch (StGB) 13 zu stellen.
+Artikel 6a 14
 
 Unabhängige Instanz für Transplantationen
 
 Die Kindes- und Erwachsenenschutzbehörde ist für die Zustimmung zur
 Entnahme regenerierbarer Gewebe oder Zellen bei urteilsunfähigen oder
 minderjährigen Personen nach dem Bundesgesetz vom 8. Oktober 2004
-über die Transplantation von Organen, Geweben und Zellen (Transplantationsgesetz) 12 zuständig.
+über die Transplantation von Organen, Geweben und Zellen (Transplantationsgesetz) 15 zuständig.
 ___________
-8
+11
 
 SR 210
 SR 281.1
 SR 311.0
-11
+14
 Eingefügt durch RRB vom 10. Dezember 2013, in Kraft gesetzt auf den 1. Januar 2014
 (AB vom 20. Dezember 2013).
-12
+15
 SR 810.21
-9
-
-10
+12
+13
 
 4
 
 9.2117
+Artikel 6b 16
+
+Meldepflichten
+
+1 Die Kindes- und Erwachsenenschutzbehörde teilt den Einwohnergemein-
+
+den zur Nachführung der kantonalen Datenplattform alle massgeblichen
+Entscheide unaufgefordert mit, insbesondere folgende:
+a) Erklärung über die gemeinsame elterliche Sorge an die Einwohnergemeinde des Kindes und an die Einwohnergemeinde des im Kanton Uri
+wohnhaften Elternteils;
+b) angeordnete Erteilung, Entzug und Abänderung der elterlichen Sorge
+durch die Kindes- und Erwachsenenschutzbehörde an die Einwohnergemeinde des Kindes und des im Kanton Uri wohnhaften Elternteils;
+c) zugestellte Gerichtsentscheide über Erteilung, Entzug und Anpassung
+der elterlichen Sorge;
+d) Errichtung und Aufhebung von Vormundschaften Minderjähriger an die
+Einwohnergemeinde des Kindes und der Einwohnergemeinde der im
+Kanton Uri wohnhaften Eltern;
+e) vom Zivilstandsamt zugestellte Kindesanerkennung an die Einwohnergemeinde des Kindes und Einwohnergemeinde der im Kanton Uri wohnhaften Eltern;
+f) Entziehung der elterlichen Obhut;
+g) Einschränkung der Handlungsfähigkeit bezüglich Ausweiserstellung
+(ID/Pass) und bezüglich An- und Abmeldung sowie Melderecht zur Ausstellung von Dokumenten.
+2 Auf Anfrage teilt die Kindes- und Erwachsenenschutzbehörde der Einwohnergemeinde die zur Ausstellung des Handlungsfähigkeitszeugnisses notwendige Information über die Handlungsfähigkeit mit.
 4. Abschnitt:
 
 Verfahren vor der Kindes- und
@@ -223,10 +246,25 @@ Spruchgebühren
 
 Spruchgebühren der Kindes- und Erwachsenenschutzbehörde sind
 mit dem Entscheid in der Sache zu verfügen. Sie richten sich grundsätzlich
-nach der Gebührenverordnung 13 und nach dem Gebührenreglement 14 .
+nach der Gebührenverordnung 17 und nach dem Gebührenreglement 18 .
+
+___________
+16
+
+Eingefügt durch RRB vom 16. Dezember 2014, in Kraft gesetzt auf den 1. Januar 2015
+(AB vom 9. Januar 2015).
+17
+RB 3.2512
+18
+RB 3.2521
+
+5
+
+9.2117
 2 Gebühren werden dem Vermögen der betreuten Person belastet.
 3 Kostenvorschüsse werden nur ausnahmsweise verlangt.
 4 Minderjährigen werden in der Regel keine Kosten auferlegt. Den Eltern
+
 minderjähriger Betroffener können Kosten auferlegt werden, sofern sie nicht
 bedürftig sind.
 5 Der Regierungsrat kann zu den Gebühren eine Tarifordnung erlassen.
@@ -254,16 +292,6 @@ d) Rechnungsführung und Rechenschaftsbericht;
 e) Steuererklärung und Verrechnungssteuerantrag;
 f) Anträge für Sozialhilfeleistungen, wie AHV/IV, Ergänzungsleistungen,
 Versicherungsleistungen, Stipendien und dergleichen;
-___________
-13
-14
-
-RB 3.2512
-RB 3.2521
-
-5
-
-9.2117
 g) Organisation von Therapiestellen, Unterkunft, Haushaltsauflösungen
 usw.
 4 Werden Teile dieser Aufgaben nicht erfüllt oder Dritten delegiert, mindert
@@ -280,10 +308,13 @@ b) Höhe der Pauschalentschädigung
 a) fünf Prozent der verwalteten laufenden Einkünfte (ohne Rückerstattungen, Ergänzungsleistungen, Sozialhilfeleistungen und Liegenschaftsund Kapitalerträge);
 b) drei Prozent des Bruttoliegenschaftsertrags, sofern die Beiständin oder
 der Beistand die Verwaltung selbst besorgt;
+6
+
+9.2117
 c) drei Promille des verwalteten Vermögens (ohne Liegenschaften).
 2 Die Entschädigungen nach Absatz 1 werden kumuliert.
-3 Betreut die Beiständin oder der Beistand einen Minderjährigen ohne die
-Pflicht, eine Rechnung zu führen, soll ihr oder ihm die Mindestentschädigung nach Artikel 11 ausgerichtet werden.
+3 19
+
 Artikel 11
 
 c) Mindestentschädigung
@@ -295,7 +326,8 @@ zweijährige Berichtsperiode folgende Entschädigung zugesprochen werden:
 a) 2 400 Franken bei einer Betreuung mit Rechnungsführung;
 b) 2 000 Franken bei einer Betreuung ohne nennenswerten Geldverkehr
 oder bei Rechnungsführung ohne nennenswerte Betreuung;
-c) 1 000 Franken bei geringem Aufwand ohne Rechnungsführung.
+c) 1 000 Franken bei geringem Aufwand ohne Rechnungsführung;
+d) 1 000 Franken für die Betreuung von Minderjährigen ohne Rechnungsführung. 20
 2 In begründeten Fällen soll die Mindestentschädigung nach Absatz 1 nach
 oben oder unten korrigiert werden. Abweichungen sollen begründet werden.
 6. Abschnitt:
@@ -303,19 +335,30 @@ oben oder unten korrigiert werden. Abweichungen sollen begründet werden.
 Barauslagen und Spesen der Beiständin
 oder des Beistands
 
-Artikel 12
-1 Die Beiständin oder der Beistand hat Anspruch auf Rückerstattung ihrer
+Artikel 12 21
+1 Die Beiständin oder der Beistand hat Anspruch auf eine pauschale Spe-
 
-oder seiner Barauslagen und Spesen.
+senvergütung für Fahrspesen, Verpflegung, Fotokopien, Porto, Telefon usw.
+von 120 Franken pro Jahr.
+2 Wer höhere Spesen geltend machen will, muss diese detailliert ausweisen. Dabei richtet sich die Entschädigung nach den Ansätzen des Personalreglements 22 .
 
-6
+___________
+19
+
+Aufgehoben durch RRB vom 16. Dezember 2014, in Kraft gesetzt auf den
+1. Januar 2015 (AB vom 9. Januar 2015).
+20
+Eingefügt durch RRB vom 16. Dezember 2014, in Kraft gesetzt auf den 1. Januar 2015
+(AB vom 9. Januar 2015).
+21
+Fassung gemäss RRB vom 16. Dezember 2014, in Kraft gesetzt auf den 1. Januar 2015
+(AB vom 9. Januar 2015).
+22
+RB 2.4213
+
+7
 
 9.2117
-2 Die
-
-Entschädigung für Fahrkosten, Verpflegung und Unterkunft der
-Beiständin oder des Beistands richtet sich nach den Ansätzen des kantonalen Personalreglements 15 .
-
 7. Abschnitt:
 
 Auszahlung der Entschädigung, der Spesen
@@ -328,7 +371,7 @@ Auszahlung der Entschädigung
 1 Die Entschädigung der Beiständin oder des Beistands wird dem Vermö-
 
 gen der betreuten Person belastet, wenn dieses 15 000 Franken übersteigt.
-Andernfalls bevorschusst der Kanton die Entschädigung.
+Andernfalls übernimmt der Kanton die Entschädigung. 23
 2 Die beschlossene Entschädigung ist der betreuten Person mit einer Verfügung zu eröffnen.
 Artikel 14
 
@@ -340,8 +383,8 @@ den aus dem Vermögen der betreuten Person bezahlt.
 2 Übersteigt das betreute Vermögen 15 000 Franken, kann die Beiständin
 
 oder der Beistand ihre oder seine Spesen und Barauslagen laufend aus
-dem betreuten Vermögen beziehen. Andernfalls bevorschusst der Kanton
-die Spesen und die Barauslagen.
+dem betreuten Vermögen beziehen. Andernfalls übernimmt der Kanton die
+Spesen und die Barauslagen. 24
 Artikel 15
 
 Beim Tod der betreuten Person
@@ -357,11 +400,15 @@ Beiständin oder des Beistands gelten sinngemäss für den Vormund einer
 oder eines Minderjährigen.
 
 ___________
-15
+23
 
-RB 2.4213
+Fassung gemäss RRB vom 16. Dezember 2014, in Kraft gesetzt auf den 1. Januar 2015
+(AB vom 9. Januar 2015).
+24
+Fassung gemäss RRB vom 16. Dezember 2014, in Kraft gesetzt auf den 1. Januar 2015
+(AB vom 9. Januar 2015).
 
-7
+8
 
 9.2117
 9. Abschnitt:
@@ -374,7 +421,7 @@ Artikel 17
 
 1 Der
 
-Kanton übernimmt die von den Gemeinden eingerichtete Amtsvormundschaft als Berufsbeistandschaft im Sinne von Artikel 13 ff. EG/KESR 16 .
+Kanton übernimmt die von den Gemeinden eingerichtete Amtsvormundschaft als Berufsbeistandschaft im Sinne von Artikel 13 ff. EG/KESR 25 .
 2 Das von den Gemeinden angestellte Personal wird entsprechend dem
 kantonalen Personalrecht übernommen, sofern die betroffenen Angestellten
 dem zustimmen.
@@ -391,8 +438,8 @@ Der Landammann: Markus Züst
 Der Kanzleidirektor: Roman Balli
 
 ___________
-16
-
-8
+25
 
 RB 9.2113
+
+9
