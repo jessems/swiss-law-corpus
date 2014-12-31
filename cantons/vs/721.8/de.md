@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "721.8"
 title: "Gesetz über die Nutzbarmachung der Wasserkräfte"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/94009/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/94010/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18674"
 format: "pdf"
 ---
@@ -1204,11 +1204,7 @@ Art. 70 2
 
 Fonds zum Erwerb von Wasserkraftanlagen
 
-Zehn Prozent der vom Kanton erhobenen Wasserzinsen und der besonderen
-Wasserkraftsteuer werden nach den üblichen Bedingungen in einen
-verzinslichen Spezialfonds angelegt, der vom zuständigen Departement
-verwaltet wird.
-2
+Aufgehoben.5
 Dieser Fonds wird in Anwendung des Heimfallrechts zum Rückkauf von
 Wasserkraftanlagen oder zum Erwerb von Beteiligungsrechten an
 Gesellschaften, die solche Anlagen betreiben, verwendet. Dieser Fonds kann
@@ -1219,9 +1215,11 @@ Elektrizitätsgesellschaft festgelegten Ziele verwendet werden.
 3
 Falls die ordentlichen Mittel des Finanzierungsfonds nicht zur Deckung der
 Bedürfnisse der Walliser Elektrizitätsgesellschaft AG ausreichen, kann der
+Staatsrat dem Fonds Vorschüsse in Form von Darlehen gewähren.
+2
 
 721.8
-- 21 Staatsrat dem Fonds Vorschüsse in Form von Darlehen gewähren.
+- 21 -
 
 3. Kapitel:
 Art. 71
@@ -1243,12 +1241,7 @@ Inbetriebsetzung des Werkes an, eine besondere Wasserkraftsteuer, welche
 60 Prozent des nach dem Bundesgesetz über die Nutzbarmachung der
 Wasserkräfte vorgesehenen Höchstansatzes beträgt.
 2
-15 Prozent der gesamten vom Kanton beziehbaren besonderen,
-Wasserkraftsteuer werden jedes Jahr in einem Finanzierungsfonds angelegt,
-der zur Erhöhung des Aktienkapitals der Walliser Elektrizitätsgesellschaft
-(WEG) dient. Dieser Fonds wird dem Kanton und den Gemeinden zur
-Verfügung gestellt, welche ihn im Verhältnis zu ihren Rechten an der nach
-diesem Gesetz organisierten Gesellschaft benützen.
+Aufgehoben.5
 3
 Dieser Fonds ist von allen Steuern befreit und wird vom zuständigen
 Departement verwaltet.
@@ -1282,9 +1275,7 @@ die Verbesserung der Energiequalität oder der Energieproduktion zum Inhalt
 haben, kann der Kanton während der Bauzeit und auf Begehren des
 Konzessionärs die besondere Wasserkraftsteuer auf die wirklich genutzte
 Wasserkraft erheben.
-
-721.8
-- 22 Art. 74
+Art. 74
 Ausführungsreglement des Kantons
 Der Staatsrat erlässt in einem Ausführungsreglement Bestimmungen über die
 Modalitäten der Berechnungsart und des Bezuges der Wasserzinse, der
@@ -1295,6 +1286,9 @@ kantonalen und kommunalen Gewässer, den Rückkaufsfonds von
 Wasserkraftanlagen und den kantonalen Fonds für die Vorausfinanzierung des
 Aktienkapitals der WEG und über deren Veranlagungs-, Einsprache und
 Rekursverfahren.
+
+721.8
+- 22 -
 
 4. Kapitel:
 
@@ -1344,9 +1338,6 @@ Messanlagen und -ge-räten. Es kann vom Konzessionär insbesondere die für
 die Überprüfung dieser Angaben notwendigen Daten und Unterlagen
 verlangen.
 
-721.8
-- 23 -
-
 5. Kapitel:
 
 Wasserrechtsverzeichnis
@@ -1361,9 +1352,11 @@ Ermittlung der Wasserrechte
 1
 Nach dem Inkrafttreten dieses Gesetzes kann der Staatsrat die Aufnahme der
 an den öffentlichen Gewässern bestehenden Wasserrechte anordnen.
-2
-Die im Laufe des Aufgebotsverfahrens nicht angemeldeten Rechte werden
+
+721.8
+- 23 Die im Laufe des Aufgebotsverfahrens nicht angemeldeten Rechte werden
 als untergegangen vermutet (Art. 75 Abs. 3 WRG).
+2
 
 6. Kapitel:
 
@@ -1406,9 +1399,7 @@ Zusammenschluss der Leitungsnetze mehrerer Elektrizitätsunternehmen
 anordnen oder vorbehalten.
 2
 Die Kosten gehen zu Lasten der Elektrizitätsunternehmen.
-
-721.8
-- 24 Art. 83
+Art. 83
 
 Verpflichtung des Unternehmens zur Versorgung seines
 Verteilkreises
@@ -1422,7 +1413,9 @@ seinem Vorteil oder zugunsten eines Dritten das Monopol für die
 Inneninstallationen und den Materialverkauf zu beanspruchen und es ist
 gehalten, Berufsleuten im Sinne der einschlägigen Bundesvorschriften die
 Bewilligung zur Erstellung der Inneneinrichtungen zu erteilen.
-Art. 84
+
+721.8
+- 24 Art. 84
 Dem Kanton zu übergebende Urkunden
 Die Eigentümer von elektrischen Transportanlagen, deren Spannung 65 kV
 und mehr beträgt, sind verpflichtet, dem zuständigen Departement auf
@@ -1448,12 +1441,13 @@ WRG).
 Art. 87 bis 93
 Aufgehoben
 Art. 93bis 2
-1
 
 Walliser Elektrizitätsgesellschaft
 2
 
 Staatsgarantien
+
+1
 
 Hinsichtlich einer Kompensation der Lasten, die sich aus den in Artikel 2 des
 Gesetzes über die Walliser Elektrizitätsgesellschaft festgelegten öffentlichen
@@ -1465,9 +1459,6 @@ erweisen.
 2
 Die Gewährung der Bürgschaften liegt in der ausschliesslichen und
 unbeschränkten Kompetenz des Grossen Rates.
-
-721.8
-- 25 -
 
 8. Kapitel:
 
@@ -1484,7 +1475,9 @@ Gegen die vom Staatsrat gefällten Entscheide, welche eine kommunale
 Verfügung aufheben oder abändern, können die Gemeinden beim kantonalen
 Verwaltungsgericht Beschwerde einreichen. Sie können mit der Beschwerde
 Rechtsverletzungen und die Unzweckmässigkeit der Entscheide rügen.
-Art. 95
+
+721.8
+- 25 Art. 95
 Streitigkeiten: a) Im allgemeinen
 Streitigkeiten, die sich aus der Anwendung dieses Gesetzes ergeben, werden
 vom Staatsrat auf Antrag des zuständigen Departements entschieden, soweit
@@ -1526,9 +1519,7 @@ Franken bestraft.
 2
 Wenn die Zuwiderhandlung in der Geschäftsführung einer juristischen
 Person, einer Kollektivgesellschaft oder einer anderen Gemeinschaft ohne
-
-721.8
-- 26 Rechtspersönlichkeit begangen wird, ist es erlaubt auf die Verfolgung der
+Rechtspersönlichkeit begangen wird, ist es erlaubt auf die Verfolgung der
 strafbaren Person zu verzichten und an deren Stelle die juristische Person, die
 Kollektivgesellschaft oder die Gemeinschaft ohne Rechtspersönlichkeit zur
 Zahlung der Busse zu verurteilen.
@@ -1538,7 +1529,9 @@ a) die Verwirkung der Wasserrechtskonzession zu verfügen (Art. 52 dieses
 Gesetzes)
 b) die Wiederherstellung des dem Gesetz oder der Wasserrechtskonzession
 entsprechenden Zustandes anzuordnen.
-Art. 100 Strafverfahren und Verjährung
+
+721.8
+- 26 Art. 100 Strafverfahren und Verjährung
 1
 Das zuständige Departement ahndet die in Artikel 99 des vorliegenden
 Gesetzes vorgesehenen Zuwiderhandlungen. Zur Anwendung kommen dabei
@@ -1582,9 +1575,7 @@ Bundesgesetz über die Fischerei vom 14. Dezember 1973 und zum
 kantonalen Gesetz vom 14. Mai 1915 über die Fischerei, soweit die
 zuständige Behörde für die Beschlussfassung über die Sonderbewilligung
 für technische Eingriffe in Fischgewässern nicht der Staatsrat sei;
-
-721.8
-- 27 c) die Artikel 9, 10 und 47 Absatz 1 Buchstabe f des Gesetzes vom 6. Juli
+c) die Artikel 9, 10 und 47 Absatz 1 Buchstabe f des Gesetzes vom 6. Juli
 1932 über die Wasserläufe;
 d) namentlich die Artikel 7, 22, 31 und 34 des Gesetzes vom 16. November
 1978 betreffend die Vollziehung des Bundesgesetzes über den Schutz der
@@ -1594,7 +1585,9 @@ Sandausbeutung;
 e) die Artikel 3 und 33 bis 43 des Gesetzes vom 23. Januar 1987 zur
 Ausführung des Bundesgesetzes über die Raumplanung;
 f) die Artikel 4 und 20 bis 42 der Bauverordnung vom 5. Januar 1983;
-g) die Artikel 5, 6 und 8 der Verordnung vom 18. Juni 1982 betreffend die
+
+721.8
+- 27 g) die Artikel 5, 6 und 8 der Verordnung vom 18. Juni 1982 betreffend die
 Organisation und die Aufgabe der Kommission für Naturschutz,
 Landschaftsschutz und Heimatschutz;
 h) die Artikel 15, 38 bis 49 und 228 bis 233 des Strassengesetzes vom 3.
@@ -1640,18 +1633,17 @@ der
 Wasserrechtskonzessionen in Kraft stand, sofern in diesen die Geltung des
 neuen Rechtes nicht im Einzelnen und ausdrücklich vorbehalten worden
 ist.
-
-721.8
-- 28 Für Wasserrechtskonzessionen, die vor dem Inkrafttreten des kantonalen
+4
+Für Wasserrechtskonzessionen, die vor dem Inkrafttreten des kantonalen
 Gesetzes vom 5. Februar 1957 über die Nutzbarmachung der Wasserkräfte,
 aber nach der Inkraftsetzung des Bundesgesetzes über die Nutzbarmachung
 der Wasserkräfte vom 22. Dezember 1916 (formell in Kraft getreten am
 1. Januar 1918, rückwirkend anwendbar für alle seit dem 25. Oktober 1908
 erteilten Konzessionen) erteilt worden sind, gelten die bundesrechtlichen
 Bestimmungen.
-4
 
-Art. 103 b) Steuerbefreiung beim Heimfall
+721.8
+- 28 Art. 103 b) Steuerbefreiung beim Heimfall
 1
 Anlagen und Installationen, welche dem verfügungsberechtigten
 Gemeinwesen in Ausübung der Heimfallrechte oder durch Rückkauf anfallen
@@ -1699,9 +1691,7 @@ Verbindlichkeiten haftbar.
 Art. 106 Ausschluss der Ersitzung
 An öffentlichen Gewässern kann kein Recht gestützt auf das vorliegende
 Gesetz durch Ersitzung erworben werden.
-
-721.8
-- 29 Art. 107 Vollzugsbestimmungen
+Art. 107 Vollzugsbestimmungen
 Der Staatsrat erlässt das zum Vollzug dieses Gesetzes erforderliche
 Ausführungsreglement, das dem Grossen Rat zur Genehmigung zu
 unterbreiten ist.
@@ -1710,7 +1700,9 @@ Art. 108 Volksabstimmung und Inkrafttreten
 Das vorliegende Gesetz wird der Volksabstimmung unterbreitet.
 2
 Der Staatsrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes.
-So angenommen in zweiter Lesung, im Grossen Rate zu Sitten, den 28. März
+
+721.8
+- 29 So angenommen in zweiter Lesung, im Grossen Rate zu Sitten, den 28. März
 1990.
 Der Präsident des Grossen Rates: Gerald Jordan
 Die Schriftenführer: Hermann Fux, Jean-Dominique Cipolla
@@ -1730,6 +1722,11 @@ die zweite Etappe der Neugestaltung des
 Finanzausgleichs und der Aufgabenteilung
 zwischen Bund, Kanton und Gemeinden vom
 15.09.2011
+5
+Änderung vom 12. März 2014 (Dekret über
+die erste Phase der Prüfung der Aufgaben und
+Strukturen des Staates vom 12. März 2014
+(PAS 1), Ziff. 9)
 
 Powered by TCPDF (www.tcpdf.org)
 
@@ -1750,3 +1747,8 @@ Abl. Nr. 38/2011
 
 1.01.2009
 1.01.2012
+
+Abl. Nr. 15/2014;
+Abl. Nr. 41/2014
+
+01.01.2015
