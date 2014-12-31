@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 4 04.01"
 title: "Règlement d'exécution de la loi sur l'insertion et l'aide sociale individuelle"
 lang: "fr"
-version: "2014-09-01"
-source: "https://www.lexfind.ch/tolv/178973/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/178974/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31755"
 format: "pdf"
 ---
@@ -149,17 +149,16 @@ a) 200 F pour l'enfant à charge, âgé de 15 ans à 18 ans révolus, scolarisé
 et/ou de sa mère;
 b) 300 F pour l'enfant à charge, âgé de 18 ans à 25 ans révolus, scolarisé, en formation ou aux études dûment attestées, dès la naissance du droit aux prestations de son père
 et/ou de sa mère.
-Art. 7A (3) Suppléments d’intégration non pris en compte dans le calcul du droit aux prestations d'aide financière
+Art. 7A (20) Suppléments d’intégration non pris en compte dans le calcul du droit aux prestations d'aide financière
 1 En application de l'article 25, alinéa 1, lettre a, de la loi, un supplément d’intégration mensuel de 100 F est accordé :
 a) à la signature du contrat d’aide sociale individuel (CASI), pour une durée d’un mois;
 b) au bénéficiaire incapable de fournir une prestation d’intégration ou de signer un contrat d’aide sociale individuel malgré sa bonne disposition avérée.
-2 Un supplément d’intégration mensuel de 200 F est accordé :
-a) au bénéficiaire seul, sans activité lucrative, ayant à charge un enfant de moins de 2 ans révolus;
-b) au bénéficiaire en âge AVS ou invalide. (18)
-3 Un supplément d’intégration de 150 F est accordé :
+2 Un supplément d’intégration mensuel de 200 F est accordé au bénéficiaire seul, sans activité lucrative, ayant à charge un enfant de moins de 2 ans révolus.
+3 Un supplément d’intégration mensuel de 225 F est accordé au bénéficiaire en âge AVS ou invalide visé par l'article 3, alinéa 2, de la loi.
+4 Un supplément d’intégration mensuel de 225 F est accordé :
 a) au bénéficiaire qui atteint l’objectif mensuel fixé dans son contrat d’aide sociale individuel. En cas d’objectif non atteint, le supplément d’intégration est supprimé;
 b) au bénéficiaire ou à son conjoint qui suit une première formation reconnue et qualifiante ou effectue un programme emploi formation (PEF);
-c) au bénéficiaire qui suit une formation professionnelle qualifiante et certifiante au sens et dans les limites de l'article 42C, alinéa 6, de la loi. (18)
+c) au bénéficiaire qui suit une formation professionnelle qualifiante et certifiante au sens et dans les limites de l'article 42C, alinéa 6, de la loi.
 Art. 8 (3) Franchise sur le revenu provenant d’une activité lucrative
 1 En application de l'article 22, alinéa 2, lettre f, de la loi, une franchise mensuelle sur le revenu provenant d’une activité lucrative, à l'exception du revenu provenant d’un apprentissage
 ou d’un stage de formation rémunéré, est accordée aux personnes qui ont 18 ans et plus.
@@ -201,8 +200,8 @@ Autres primes d'assurance
 ou plus, sur présentation du contrat d’assurance et du décompte annuel de prime. Les franchises pour les sinistres reconnus par l’assurance peuvent être prises en charge, à
 concurrence de 300 F par an.(7)
 8 La prime d'assurance-vie à concurrence de 80 F par mois est prise en charge sur présentation du contrat, s’il est préjudiciable pour le bénéficiaire de résilier ce contrat ou s’il est
-
 impossible de suspendre les versements.
+
 9 La prime de l'assurance perte de gain en cas de maladie est prise en charge, sur présentation du contrat, lorsque le paiement de cette prime permet d'obtenir des prestations
 d'assurance.
 10 Les primes d’assurance-maladie complémentaire ne sont remboursées que s’il est préjudiciable de résilier le contrat pour des raisons médicales, en particulier pour éviter
@@ -303,8 +302,8 @@ Art. 14 Jeunes adultes sans formation qui ne suivent aucune formation
 suit aucune formation.
 2 L’aide financière exceptionnelle est accordée pour une période initiale de trois mois au maximum, durant laquelle l'Hospice général fait une évaluation et un bilan portant sur les
 compétences, aptitudes et souhaits professionnels du jeune adulte.
-
 3 Au terme de cette évaluation, l’aide financière en faveur du jeune adulte sans formation est maintenue s'il s’engage dans une démarche d’insertion ou dans la recherche d’un emploi.
+
 Cette aide est complétée par un supplément d’intégration.
 4 L’aide financière est suspendue en cas de refus de collaborer, d’entrer dans une démarche d’insertion ou de recherche d’emploi.
 5 Elle est rétablie, sans effet rétroactif, dès que le jeune adulte accepte d’entrer dans une démarche d’insertion ou de recherche d’emploi.
@@ -392,8 +391,8 @@ versement dans le pays de retour de l'aide financière pour la réalisation du p
 Chapitre III Personnes séjournant dans un établissement
 Art. 20(3) Personnes majeures
 1 En application de l’article 12, alinéa 1, de la loi, les personnes majeures qui séjournent à des fins thérapeutiques, socio-éducatives ou d'hébergement social dans un établissement
-
 reconnu bénéficient d’une aide financière lorsque leurs ressources, après déduction de la franchise sur le revenu provenant d'une activité lucrative au sens de l'article 8 du présent
+
 règlement, sont insuffisantes pour couvrir le prix de pension et les dépenses prévues à l’alinéa 4, lettres a, b et c.
 2 Le prix de pension fait l’objet d’une convention entre l’établissement de séjour et l’Hospice général. En cas de séjour dans un établissement situé en dehors du canton de Genève et
 soumis à la convention intercantonale relative aux institutions sociales, du 13 décembre 2002, le prix de pension est fixé dans la demande de garantie financière établie par le canton
@@ -458,7 +457,7 @@ suivi continu, de sorte à ne pas interrompre le processus de réinsertion; il v
 adéquation avec la cible professionnelle retenue; à tout moment le service peut revoir et modifier le plan de réinsertion si les cibles définies doivent être adaptées.
 3 Afin d'éviter un double suivi financier des dossiers et pour autant qu'aucune personne dans le dossier ne soit suivie par un centre d'action sociale, le service assure le versement des
 prestations financières. Pour les dossiers dont la gestion financière est assurée par un centre d'action sociale mais dans lesquels une personne est prise en charge par le service, le
-supplément d'intégration est fixé en principe à 150 F et versé mensuellement. Le service peut donner des indications différentes en application de l'article 7A.(19)
+supplément d'intégration est fixé en principe à 225 F et versé mensuellement. Le service peut donner des indications différentes en application de l'article 7A.(20)
 4 Le suivi de la personne par le service se termine ou s'interrompt :
 a) lorsqu'elle a été réinsérée et qu'aucune autre mesure professionnelle n'est nécessaire pour accompagner sa reprise d'emploi;
 b) si sa situation personnelle a évolué de telle sorte qu'elle ne remplit plus les conditions pour la mise en œuvre d'un plan de réinsertion professionnelle; elle est alors transférée à
@@ -488,8 +487,8 @@ Section 2(7) Stage d'évaluation à l'emploi et mesures d'insertion professionne
 Art. 23D(7) Inscription au stage d'évaluation à l'emploi
 1 Avant toute inscription au stage d'évaluation à l'emploi, l'Hospice général vérifie que le bénéficiaire dispose de la pleine disponibilité nécessaire pour pouvoir participer au stage de
 manière efficace.
-2 Le stage n'est pas assimilé à une activité non rémunérée au sens de l'article 5, alinéa 5. Néanmoins, un supplément d'intégration de 150 F est automatiquement octroyé à l'issue du
-stage, sans qu'il soit possible pour la même personne de le cumuler avec un autre supplément d'intégration.(19)
+2 Le stage n'est pas assimilé à une activité non rémunérée au sens de l'article 5, alinéa 5. Néanmoins, un supplément d'intégration de 225 F est automatiquement octroyé à l'issue du
+stage, sans qu'il soit possible pour la même personne de le cumuler avec un autre supplément d'intégration.(20)
 Art. 23E (7) Déroulement du stage d'évaluation à l'emploi
 1 Le stage d'évaluation à l'emploi est d'une durée fixe de 4 semaines qui ne peut être ni réduite, ni prolongée. Il doit en principe être suivi à plein temps. De manière exceptionnelle, les
 personnes ayant une disponibilité comprise entre 50% et 100% peuvent le suivre à temps partiel. Les personnes ayant une disponibilité inférieure à 50% ne suivent pas le stage.
@@ -567,8 +566,8 @@ Art. 25 Prestations en fonction de la situation personnelle
 Centre de santé migrants des Hôpitaux universitaires de Genève, les mineurs non accompagnés ou les personnes âgées sont logées dans des foyers pour requérants d'asile adaptés à
 leur situation.
 2 En dérogation à l'article 24, lettre b, elles peuvent toucher des prestations financières de 10 F par jour destinées à couvrir les frais de nourriture. Les prestations financières sont
-
 adaptées en fonction de la composition du groupe familial, jusqu'à concurrence de :
+
 a) 17,50 F pour 2 personnes;
 b) 23,00 F pour 3 personnes;
 c) 27,00 F pour 4 personnes;
@@ -765,6 +764,7 @@ l'office de l'enfance et de la jeunesse » : 5/6
 18. n. : (d. : 23F-23H >> 23G-23I) 23F;
 n.t. : 7A/2, 7A/3
 19. n.t. : 23B/3, 23D/2
+20. n.t. : 7A, 23B/3, 23D/2
 
 10.12.2007 01.01.2008
 11.11.2008 11.11.2008
@@ -786,3 +786,4 @@ n.t. : 7A/2, 7A/3
 15.05.2014 15.05.2014
 11.06.2014 01.09.2014
 23.07.2014 01.09.2014
+04.02.2015 01.01.2015
