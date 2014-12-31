@@ -4,8 +4,8 @@ sr: "0.814.515.141"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/809"
 title: "Vereinbarung vom 14. September 2010 zwischen dem Schweizerischen Bundesrat und der Regierung des Fürstentums Liechtenstein betreffend die Zusammenarbeit im Bereich des Strahlenschutzes (mit Anlagen)"
 lang: "de"
-version: "2010-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/809/20101201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-809-20101201-de-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/809/20150101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-809-20150101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,12 +20,13 @@ Zusammenarbeit im Bereich des Strahlenschutzes
 Abgeschlossen am 14. September 2010
 In Kraft getreten am 1. Dezember 2010
 
-(Stand am 1. Dezember 2010)
+(Stand am 1. Januar 2015)
 
 Der Schweizerische Bundesrat
 und
 die Regierung des Fürstentums Liechtenstein
 sind wie folgt übereingekommen:
+
 Art. 1
 
 Gegenstand
@@ -53,7 +54,6 @@ Grundsatz der Zusammenarbeit
 des Fürstentums Liechtenstein.
 (2) Die zuständigen liechtensteinischen Behörden und Fachstellen werden in der
 Anlage 2 zu dieser Vereinbarung bezeichnet.
-
 AS 2010 5713
 1
 SR 0.631.112.514
@@ -482,9 +482,7 @@ Das BAG und das ALKVW arbeiten bei der Überwachung der Lebensmittel sowie
 bei der Überwachung der Umwelt durch Überprüfung der Radioaktivität in Lebensmitteln wie folgt zusammen:
 –
 
-Das ALKVW erhebt die zur Überwachung der Umwelt notwendigen
-Lebensmittelproben nach den Vorgaben des BAG gemäss Artikel 104 und
-Artikel 105 StSV.
+Das ALKVW erhebt die zur Überwachung der Umwelt notwendigen Lebensmittelproben nach den Vorgaben des BAG gemäss Artikel 104 und Artikel 105 StSV.
 
 –
 
@@ -531,8 +529,7 @@ a)
 
 Das BAG wird bei der Überwachung und der Entsorgung von im Fürstentum
 Liechtenstein entstandenen radioaktiven Abfällen beigezogen und unterstützt das AFU bei folgenden Aufgaben:
-– Ausarbeitung von Bewilligungen, Festlegung der Abgaberate und
-Abgabekonzentration, Emissionsüberwachung sowie Überwachung von
+– Ausarbeitung von Bewilligungen, Festlegung der Abgaberate und Abgabekonzentration, Emissionsüberwachung sowie Überwachung von
 Betrieben in Zusammenhang mit der kontrollierten Abgabe von radioaktiven Abfällen (Art. 79–83 StSV)
 – Expertisen, Projektbetreuung und Beratungstätigkeiten im Bereich der
 Entsorgung von radioaktiven Abfällen
@@ -582,8 +579,7 @@ Expertise zum Entzug einer Bewilligung (Art. 34 StSG)
 
 –
 
-Kontrolle von Betrieben, die über eine Bewilligung für den Umgang mit
-ionisierender Strahlung verfügen (Art. 37 StSG)
+Kontrolle von Betrieben, die über eine Bewilligung für den Umgang mit ionisierender Strahlung verfügen (Art. 37 StSG)
 SR 814.56
 SR 814.50
 
@@ -653,8 +649,7 @@ Expertise zum Entzug einer Bewilligung (Art. 34 StSG)
 
 –
 
-Kontrolle von Betrieben, die über eine Bewilligung für den Umgang mit
-ionisierender Strahlung verfügen (Art. 37 StSG)
+Kontrolle von Betrieben, die über eine Bewilligung für den Umgang mit ionisierender Strahlung verfügen (Art. 37 StSG)
 
 –
 
@@ -713,25 +708,28 @@ SR 814.52
 
 Schutz des ökologischen Gleichgewichts
 
-Anlage 4
+Anlage 47
 
 Abgeltung des Aufwands der schweizerischen Behörden
 und Fachstellen im Rahmen der Vereinbarung nach Art. 5
 der Vereinbarung
 Die in der Anlage 3 aufgeführten Dienstleistungen des BAG werden pauschal mit
-40 000 Franken pro Jahr abgegolten.
+20 000 Franken pro Jahr abgegolten.
 Die Entgeltung der Suva erfolgt mittels Pauschalbetrag, welcher in einer separaten
 Vereinbarung zwischen dem AVW und der Suva festgelegt wird.
 Sammelstelle des Bundes (ablieferungspflichtige Abfälle): die Sammelstelle erhebt
-gemäss GStSV7 und dem Verursacherprinzip (Art. 4 StSG8) die Gebühren für die
+gemäss GStSV8 und dem Verursacherprinzip (Art. 4 StSG9) die Gebühren für die
 Entsorgung der radioaktiven Abfälle direkt beim Verursacher.
 Die im Rahmen der Versorgung der Bevölkerung des Fürstentums Liechtenstein mit
 Jodtabletten anfallenden Kosten werden nach Rechnung vergütet.
 
 7
 8
+9
 
 14
 
+Bereinigt gemäss Notenaustausch vom 12. Aug. 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 4431).
 SR 814.56
 SR 814.50
