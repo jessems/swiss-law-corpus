@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/684"
 title: "Verordnung des VBS vom 4. Dezember 2003 über die ausserdienstliche Tätigkeit in den militärischen Gesellschaften und Dachverbänden (VATV-VBS)"
 short: "VATV-VBS"
 lang: "de"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/684/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-684-20040101-de-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/684/20150101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-684-20150101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,9 +15,10 @@ Verordnung des VBS
 über die ausserdienstliche Tätigkeit
 in den militärischen Gesellschaften und Dachverbänden
 (VATV-VBS)
-vom 4. Dezember 2003 (Stand am 22. Dezember 2003)
+vom 4. Dezember 2003 (Stand am 1. Januar 2015)
 
-Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport,
+Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport
+(VBS),
 gestützt auf Artikel 19 der Verordnung vom 26. November 20031 über die ausserdienstliche Tätigkeit in den militärischen Gesellschaften und Dachverbänden,
 verordnet:
 
@@ -71,7 +72,7 @@ SR 512.30
 
 512.301
 
-Ausbildung
+Militärische Ausbildung
 
 2. Abschnitt:
 Ausserdienstliche militärische Ausbildung, Fachausbildung
@@ -123,8 +124,8 @@ Die Anerkennung von sportlichen Anlässen als freiwillige ausserdienstliche Tät
 
 2
 
-Ausserdienstliche Tätigkeit in den militärischen Gesellschaften
-und Dachverbänden - V des VBS
+Ausserdienstliche Tätigkeit
+in den militärischen Gesellschaften und Dachverbänden. V des VBS
 
 512.301
 
@@ -145,6 +146,51 @@ gung die Jahresrechnung und den intern genehmigten Voranschlag einzureichen.
 2 Die Überweisung der Entschädigungen erfolgt erst nach Kontrolle der Jahresrech-
 
 nung und des Voranschlags nach Absatz 1.
+Art. 10a2
+
+Ausrüstungsgegenstände
+
+1 Für die Dauer ihrer Aktivmitgliedschaft in einem anerkannten militärischen Verein
+
+oder Verband können den Mitgliedern die erforderlichen Ausrüstungsgegenstände
+leihweise zur Verfügung gestellt werden.
+2 Entsprechende Gesuche sind zusammen mit der Bestätigung der Aktivmitglied-
+
+schaft an die LBA zur richten.
+3 Für den Bezug von Leihwaffen gelten die Bestimmungen der Schiessverordnung
+
+VBS vom 11. Dezember 20033.
+Art. 10b4
+
+Rückforderung
+
+Die LBA kann die leihweise abgegebenen Ausrüstungsgegenstände bei Bedarf
+zurückfordern.
+Art. 10c5
+
+Instandhaltung und Sorgfalt
+
+Bezüglich Instandhaltung und Sorgfalt gelten die Verpflichtungen der Angehörigen
+der Armee sinngemäss.
+
+2
+3
+4
+5
+
+Eingefügt durch Ziff. III 1 der V des VBS vom 1. Dez. 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 4495).
+SR 512.311
+Eingefügt durch Ziff. III 1 der V des VBS vom 1. Dez. 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 4495).
+Eingefügt durch Ziff. III 1 der V des VBS vom 1. Dez. 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 4495).
+
+3
+
+512.301
+
+Militärische Ausbildung
 
 6. Abschnitt: Versicherungsschutz
 Art. 11
@@ -191,31 +237,25 @@ Art. 13
 Vollzug
 
 Die Gruppe Verteidigung vollzieht diese Verordnung und erlässt die nötigen Weisungen.
-
-3
-
-512.301
 Art. 14
-
-Ausbildung
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung des VBS vom 12. Januar 19992 über die ausserdienstliche Ausbildung in den militärischen Gesellschaften und Dachverbänden wird aufgehoben.
+Die Verordnung des VBS vom 12. Januar 19996 über die ausserdienstliche Ausbildung in den militärischen Gesellschaften und Dachverbänden wird aufgehoben.
 Art. 15
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2004 in Kraft.
 
-2
+6
 
 4
 
 [AS 1999 1291]
 
-Ausserdienstliche Tätigkeit in den militärischen Gesellschaften
-und Dachverbänden - V des VBS
+Ausserdienstliche Tätigkeit
+in den militärischen Gesellschaften und Dachverbänden. V des VBS
 
 512.301
 
@@ -287,4 +327,4 @@ Besichtigungen, Demonstrationen und PR-Aktionen.
 
 6
 
-Ausbildung
+Militärische Ausbildung

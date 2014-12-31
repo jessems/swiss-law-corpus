@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/684"
 title: "Ordinanza del DDPS del 4 dicembre 2003 sull''attività fuori del servizio nelle società militari e nelle associazioni militari mantello (OASAM-DDPS)"
 short: "OASAM-DDPS"
 lang: "it"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/684/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-684-20040101-it-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/684/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-684-20150101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,10 +17,10 @@ e nelle associazioni militari mantello
 512.301
 
 (OASAM-DDPS)
-del 4 dicembre 2003 (Stato 22 dicembre 2003)
+del 4 dicembre 2003 (Stato 1° gennaio 2015)
 
 Il Dipartimento federale della difesa, della protezione della popolazione e dello
-sport,
+sport (DDPS),
 visto l’articolo 19 dell’ordinanza del 26 novembre 20031 sull’attività fuori del
 servizio nelle società militari e nelle associazioni mantello,
 ordina:
@@ -30,7 +30,8 @@ Art. 1
 
 Libretto delle prestazioni militari
 
-Chi organizza un’attività volontaria fuori del servizio è autorizzato a iscrivere la partecipazione a tale attività nel libretto delle prestazioni militari dei partecipanti.
+Chi organizza un’attività volontaria fuori del servizio è autorizzato a iscrivere la
+partecipazione a tale attività nel libretto delle prestazioni militari dei partecipanti.
 Art. 2
 
 Moduli d’istruzione
@@ -75,10 +76,11 @@ RS 512.30
 
 512.301
 
-Istruzione
+Istruzione militare
 
-Sezione 2: Istruzione militare fuori del servizio, istruzione specialistica
-e gare specialistiche
+Sezione 2:
+Istruzione militare fuori del servizio, istruzione specialistica e gare
+specialistiche
 Art. 3
 
 Istruzione generale
@@ -116,8 +118,8 @@ Direzione
 
 L’istruzione e le gare specialistiche di cui agli articoli 3-5 si svolgono sotto la direzione di un ufficiale o di un sottufficiale idoneo.
 
-Sezione 3: Informazioni in materia di politica di sicurezza e di politica
-militare
+Sezione 3:
+Informazioni in materia di politica di sicurezza e di politica militare
 Art. 7
 L’organizzazione mantello, le società militari e le associazioni militari mantello possono organizzare conferenze e seminari per trasmettere informazioni in materia di
 politica di sicurezza e di politica militare.
@@ -129,8 +131,8 @@ servizio incombe all’Istruzione delle Forze terrestri.
 
 2
 
-Attività fuori del servizio nelle società militari e nelle
-associazioni militari mantello - O del DDPS
+Attività fuori del servizio nelle società militari
+e nelle associazioni militari mantello. O del DDPS
 
 512.301
 
@@ -151,6 +153,49 @@ pamento Difesa il conto annuale e il preventivo approvato internamente.
 2 Le indennità sono versate soltanto dopo il controllo del conto annuale e del pre-
 
 ventivo di cui al capoverso 1.
+Art. 10a2
+
+Oggetti d’equipaggiamento
+
+1 Per la durata della loro affiliazione attiva a una società o un’associazione militare
+
+riconosciuta, i membri possono ottenere in prestito gli oggetti d’equipaggiamento
+necessari.
+2 Le pertinenti domande devono essere indirizzate alla BLEs unitamente all’attesta-
+
+zione di membro attivo.
+3 Per la consegna di armi in prestito si applicano le disposizioni dell’ordinanza del
+
+DDPS dell’11 dicembre 20033 sul tiro.
+Art. 10b4
+
+Restituzione
+
+In caso di necessità la BLEs può chiedere la restituzione degli oggetti d’equipaggiamento dati in prestito.
+Art. 10c5
+
+Manutenzione e cura
+
+Per quanto riguarda la manutenzione e la cura dell’equipaggiamento, sono applicabili per analogia gli obblighi dei militari.
+
+2
+3
+4
+5
+
+Introdotto dal n. III 1 dell’O del DDPS del 1° dic. 2014, in vigore dal 1° gen. 2015
+(RU 2014 4495).
+RS 512.311
+Introdotto dal n. III 1 dell’O del DDPS del 1° dic. 2014, in vigore dal 1° gen. 2015
+(RU 2014 4495).
+Introdotto dal n. III 1 dell’O del DDPS del 1° dic. 2014, in vigore dal 1° gen. 2015
+(RU 2014 4495).
+
+3
+
+512.301
+
+Istruzione militare
 
 Sezione 6: Copertura assicurativa
 Art. 11
@@ -196,16 +241,11 @@ Esecuzione
 
 L’Aggruppamento Difesa è incaricato dell’esecuzione della presente ordinanza ed
 emana le istruzioni necessarie.
-3
-
-512.301
 Art. 14
-
-Istruzione
 
 Diritto previgente: abrogazione
 
-L’ordinanza del DDPS del 12 gennaio 19992 sull’istruzione fuori del servizio nelle
+L’ordinanza del DDPS del 12 gennaio 19996 sull’istruzione fuori del servizio nelle
 società militari e nelle associazioni militari mantello è abrogata.
 Art. 15
 
@@ -213,14 +253,14 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2004.
 
-2
+6
 
 4
 
 [RU 1999 1291]
 
-Attività fuori del servizio nelle società militari e nelle
-associazioni militari mantello - O del DDPS
+Attività fuori del servizio nelle società militari
+e nelle associazioni militari mantello. O del DDPS
 
 512.301
 
@@ -228,11 +268,13 @@ Allegato
 (art. 9)
 
 Indennità
+
 1
 
 Punti
 
-Le associazioni militari mantello e le società militari aventi diritto alle indennità sono indennizzate in base ai punti (P) ottenuti annualmente:
+Le associazioni militari mantello e le società militari aventi diritto alle indennità
+sono indennizzate in base ai punti (P) ottenuti annualmente:
 P = M + T1 + (T2 x 0.2)
 
 2
@@ -292,4 +334,4 @@ visite, dimostrazioni e campagne di PR.
 
 6
 
-Istruzione
+Istruzione militare
