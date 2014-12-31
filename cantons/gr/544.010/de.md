@@ -3,222 +3,127 @@ jurisdiction: "GR"
 number: "544.010"
 title: "Vollziehungsverordnung zum Einführungsgesetz zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und die Invalidenversicherung"
 lang: "de"
-version: "2010-12-01"
-source: "https://www.lexfind.ch/tolv/44821/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/263161/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8331"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-544.010
+Vollziehungsverordnung zum Einführungsgesetz zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und die Invalidenversicherung[^1] (VVzEGzAHVG/IVG)
 
-Vollziehungsverordnung zum Einführungsgesetz zu den
-Bundesgesetzen über die Alters- und
-Hinterlassenenversicherung und die
-Invalidenversicherung1) (VVzEGzAHVG/IVG)
-Vom 28. Mai 1993 (Stand 1. Dezember 2010)
+Vom 28. Mai 1993 (Stand 1. Januar 2015)
 
-Gestützt auf Art. 15 Abs. 3 der Kantonsverfassung 2) und Art. 18 des Einführungsgesetzes3) zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung 4)
-und die Invalidenversicherung5) (EGzAHV/IV)
-vom Grossen Rat erlassen am 28. Mai 19936)
+Gestützt auf Art. 15 Abs. 3 der Kantonsverfassung[^2] und Art. 18 des Einführungsgesetzes[^3] zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung[^4] und die Invalidenversicherung[^5] (EGzAHV/IV)
 
-1)
+vom Grossen Rat erlassen am 28. Mai 1993[^6]
 
-2)
-3)
-4)
-5)
-6)
+# 1. Die Sozialversicherungsanstalt des Kantons Graubünden
 
-Anmerkung der Redaktionskommission: Die in diesem Erlass verwendeten Funktions- und
-Berufsbezeichnungen beziehen sich auf beide Geschlechter.
-In der neuen KV Art. 32 Abs. 1; BR 110.100
-BR 544.100
-SR 831.10
-SR 831.20
-B vom 16. Februar 1993, 42; GRP 1993/94, 183
+###### Art. 1 Aufgaben
 
-* Änderungstabellen am Schluss des Erlasses
+<sup>1</sup> Der Sozialversicherungsanstalt des Kantons Graubünden werden vom Kanton folgende weitere Aufgaben übertragen:
 
-1
+- a) Vollzug des Gesetzes über kantonale Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung[^7];
+- b) Geschäftsführung der Familienausgleichskasse des Kantons Graubünden;
+- c) Kontrolle über die Einhaltung der Versicherungspflicht und Information der Arbeitgeber.
 
-544.010
-1. Die Sozialversicherungsanstalt des Kantons Graubünden
-Art. 1
-Aufgaben
-1
-Der Sozialversicherungsanstalt des Kantons Graubünden werden vom Kanton folgende weitere Aufgaben übertragen:
-a)
-Vollzug des Gesetzes über kantonale Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung 1);
-b)
-Geschäftsführung der Familienausgleichskasse des Kantons Graubünden;
-c)
-Kontrolle über die Einhaltung der Versicherungspflicht und Information der
-Arbeitgeber.
-Art. 2
-Reglement
-1
-Die Regierung erlässt das Reglement über die Organisation der Sozialversicherungsanstalt, soweit die Vorschriften des Bundes dafür noch Raum lassen.
-Art. 3
+###### Art. 2 Reglement
 
-Verwaltungskommission
-1. Amtsverhältnis
-1
-Das Amtsverhältnis der Mitglieder der Verwaltungskommission richtet sich nach
-der Verordnung für die nebenamtlichen Mitarbeiter des Kantons Graubünden.
-Art. 4
-2. Beschlussfassung
-1
-Die Beschlussfassung erfolgt bei mündlicher Beratung in der Regel durch offene
-Abstimmung. Auf Verlangen von mindestens einem Mitglied wird geheim abgestimmt.
-2
-Für die Beschlussfassung müssen fünf Mitglieder der Verwaltungskommission anwesend sein. Für die gültige Beschlussfassung bedarf es der Zustimmung der Mehrheit der Stimmenden. Bei Stimmengleichheit entscheidet der Präsident.
-3
-Beschlüsse können auch auf dem Wege der schriftlichen Zustimmung gefasst wer den, sofern nicht ein Mitglied die mündliche Beratung verlangt. Die Vorschriften der
-mündlichen Beratung gelten sinngemäss.
-Art. 5
-Personal
-1
-Bei Einreihungen und Stellenschaffungen ist das Personal- und Organisationsamt
-anzuhören. Bei Mitarbeitern der IV-Stelle ist die Genehmigung der zuständigen
-Bundesbehörde einzuholen.
-2
-Verfügungen und Beschlüsse personalrechtlicher Natur sind durch das Personalund Organisationsamt vorzubereiten.
+<sup>1</sup> Die Regierung erlässt das Reglement über die Organisation der Sozialversicherungsanstalt, soweit die Vorschriften des Bundes dafür noch Raum lassen.
 
-1)
+###### Art. 3 \*…
 
-2
+###### Art. 4 2. Beschlussfassung
 
-BR 544.300
+<sup>1</sup> Die Beschlussfassung erfolgt bei mündlicher Beratung in der Regel durch offene Abstimmung. Auf Verlangen von mindestens einem Mitglied wird geheim abgestimmt.
 
-544.010
-Art. 6
-Zweigstelle
-1
-Die Gemeinde wählt unter Vorbehalt der Genehmigung der Direktion den Zweigstellenleiter und dessen Stellvertreter.
-2
-Wo eine Gemeindekanzlei vorhanden ist, soll nach Möglichkeit diese als Zweig stelle bezeichnet werden. In jedem Fall müssen die notwendigen Voraussetzungen
-für die ordnungsgemässe Erfüllung der Aufgaben vorhanden sein.
-3
-Der Leiter der Ausgleichskasse hat das Recht, den Gemeindezweigstellen im Rahmen der gesetzlichen Bestimmungen Weisungen zu erteilen.
-Art. 7
-Fehlbare Zweigstellenleiter
-1
-Erfüllt ein Zweigstellenleiter die ihm übertragenen Aufgaben nicht oder nicht ordnungsgemäss, kann die Verwaltungskommission dessen Absetzung verlangen.
-Art. 8
-Zuschüsse
-1
-Den Gemeinden werden für die Führung der Zweigstellen Zuschüsse bezahlt. Ein
-Anspruch besteht nur, wenn die Zweigstelle rationell und ordnungsgemäss geführt
-wird.
-2
-Die Höhe der Zuschüsse setzt jedes Jahr die Verwaltungskommission nach Bedarf
-fest.
+<sup>2</sup> Für die Beschlussfassung müssen fünf Mitglieder der Verwaltungskommission anwesend sein. Für die gültige Beschlussfassung bedarf es der Zustimmung der Mehrheit der Stimmenden. Bei Stimmengleichheit entscheidet der Präsident.
 
-2. Verschiedene Bestimmungen
-Art. 9
-Kontrollstelle
-1
-Zur Kontrolle der Zweigstellen und Arbeitgeber wird eine interne Kontrollstelle
-geschaffen.
-2
-Mit Arbeitgeberkontrollen können auch externe Kontrollorgane betraut werden.
-Art. 10
-Veröffentlichungen
-1
-Mitteilungen, Anordnungen und Weisungen der Sozialversicherunganstalt und der
-Zweigstellen sind im Kantonsamtsblatt und in anderer geeigneter Weise zu publizieren. Mit der Publikation werden diese für jedermann verbindlich.
-Art. 11
-Erlass von Beiträgen
-1
-Beitragserlassgesuche sind der Zweigstelle am Wohnsitz einzureichen. Die
-Gemeinde hat unverzüglich das Gesuch zusammen mit ihrer Stellungnahme an die
-Ausgleichskasse weiterzuleiten.
+<sup>3</sup> Beschlüsse können auch auf dem Wege der schriftlichen Zustimmung gefasst werden, sofern nicht ein Mitglied die mündliche Beratung verlangt. Die Vorschriften der mündlichen Beratung gelten sinngemäss.
 
-3
+###### Art. 5 Personal
 
-544.010
-Art. 11a *
-Verwendung der Versichertennummer
-1
-Die Dienststellen der Kantonalen Verwaltung und die Gebäudeversicherung Graubünden sind für die Erfüllung ihrer gesetzlichen Aufgaben zur systematischen Führung der Versichertennummer berechtigt.
+<sup>1</sup> Bei Einreihungen und Stellenschaffungen ist das Personal- und Organisationsamt anzuhören. Bei Mitarbeitern der IV-Stelle ist die Genehmigung der zuständigen Bundesbehörde einzuholen.
 
-3. Schlussbestimmungen
-Art. 12
+<sup>2</sup> Verfügungen und Beschlüsse personalrechtlicher Natur sind durch das Personal- und Organisationsamt vorzubereiten.
 
-Änderung von Erlassen1)
+###### Art. 6 Zweigstelle
 
-Art. 13
-Aufhebung von Erlassen
-1
-Mit Inkrafttreten dieser Verordnung werden alle mit ihr in Widerspruch stehenden
-Bestimmungen aufgehoben, insbesondere:
-a)
-Ausführungsverordnung zum Bundesgesetz über die Alters- und Hinterlassenenversicherung vom 26. November 19472);
-b)
-Ausführungsverordnung zum Bundesgesetz über die Invalidenversicherung
-vom 21. November 19593).
-Art. 14
-Inkrafttreten
-1
-Diese Verordnung tritt zusammen mit dem Einführungsgesetz zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und die Invalidenversicherung
-in Kraft4).
+<sup>1</sup> Die Gemeinde wählt unter Vorbehalt der Genehmigung der Direktion den Zweigstellenleiter und dessen Stellvertreter.
 
-1)
-2)
-3)
-4)
+<sup>2</sup> Wo eine Gemeindekanzlei vorhanden ist, soll nach Möglichkeit diese als Zweigstelle bezeichnet werden. In jedem Fall müssen die notwendigen Voraussetzungen für die ordnungsgemässe Erfüllung der Aufgaben vorhanden sein.
 
-4
+<sup>3</sup> Der Leiter der Ausgleichskasse hat das Recht, den Gemeindezweigstellen im Rahmen der gesetzlichen Bestimmungen Weisungen zu erteilen.
 
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-BR 544.110
-BR 544.460
-Mit RB vom 5. Juli 1994 auf den 1. Januar 1995 in Kraft gesetzt.
+###### Art. 7 Fehlbare Zweigstellenleiter
 
-544.010
+<sup>1</sup> Erfüllt ein Zweigstellenleiter die ihm übertragenen Aufgaben nicht oder nicht ordnungsgemäss, kann die Verwaltungskommission dessen Absetzung verlangen.
+
+###### Art. 8 Zuschüsse
+
+<sup>1</sup> Den Gemeinden werden für die Führung der Zweigstellen Zuschüsse bezahlt. Ein Anspruch besteht nur, wenn die Zweigstelle rationell und ordnungsgemäss geführt wird.
+
+<sup>2</sup> Die Höhe der Zuschüsse setzt jedes Jahr die Verwaltungskommission nach Bedarf fest.
+
+# 2. Verschiedene Bestimmungen
+
+###### Art. 9 Kontrollstelle
+
+<sup>1</sup> Zur Kontrolle der Zweigstellen und Arbeitgeber wird eine interne Kontrollstelle geschaffen.
+
+<sup>2</sup> Mit Arbeitgeberkontrollen können auch externe Kontrollorgane betraut werden.
+
+###### Art. 10 Veröffentlichungen
+
+<sup>1</sup> Mitteilungen, Anordnungen und Weisungen der Sozialversicherunganstalt und der Zweigstellen sind im Kantonsamtsblatt und in anderer geeigneter Weise zu publizieren. Mit der Publikation werden diese für jedermann verbindlich.
+
+###### Art. 11 Erlass von Beiträgen
+
+<sup>1</sup> Beitragserlassgesuche sind der Zweigstelle am Wohnsitz einzureichen. Die Gemeinde hat unverzüglich das Gesuch zusammen mit ihrer Stellungnahme an die Ausgleichskasse weiterzuleiten.
+
+###### Art. 11a \* Verwendung der Versichertennummer
+
+<sup>1</sup> Die Dienststellen der Kantonalen Verwaltung und die Gebäudeversicherung Graubünden sind für die Erfüllung ihrer gesetzlichen Aufgaben zur systematischen Führung der Versichertennummer berechtigt.
+
+# 3. Schlussbestimmungen
+
+###### Art. 12 Änderung von Erlassen[^8]
+
+###### Art. 13 Aufhebung von Erlassen
+
+<sup>1</sup> Mit Inkrafttreten dieser Verordnung werden alle mit ihr in Widerspruch stehenden Bestimmungen aufgehoben, insbesondere:
+
+- a) Ausführungsverordnung zum Bundesgesetz über die Alters- und Hinterlassenenversicherung vom 26. November 1947[^9];
+- b) Ausführungsverordnung zum Bundesgesetz über die Invalidenversicherung vom 21. November 1959[^10].
+
+###### Art. 14 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt zusammen mit dem Einführungsgesetz zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und die Invalidenversicherung in Kraft[^11].
 
 Änderungstabelle - Nach Beschluss
-Beschluss
-28.05.1993
-26.10.2010
 
-Inkrafttreten
-01.01.1995
-01.12.2010
-
-Element
-Erlass
-Art. 11a
-
-Änderung
-Erstfassung
-eingefügt
-
-AGS Fundstelle
--
-
-5
-
-544.010
+| Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| 28.05.1993 | 01.01.1995 | Erlass | Erstfassung | - |
+| 26.10.2010 | 01.12.2010 | Art. 11a | eingefügt | - |
+| 16.12.2014 | 01.01.2015 | Art. 3 | aufgehoben | 2014-036 |
 
 Änderungstabelle - Nach Artikel
-Element
-Erlass
-Art. 11a
 
-6
+| Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 28.05.1993 | 01.01.1995 | Erstfassung | - |
+| Art. 3 | 16.12.2014 | 01.01.2015 | aufgehoben | 2014-036 |
+| Art. 11a | 26.10.2010 | 01.12.2010 | eingefügt | - |
 
-Beschluss
-28.05.1993
-26.10.2010
-
-Inkrafttreten
-01.01.1995
-01.12.2010
-
-Änderung
-Erstfassung
-eingefügt
-
-AGS Fundstelle
--
+[^1]: Anmerkung der Redaktionskommission: Die in diesem Erlass verwendeten Funktions- und Berufsbezeichnungen beziehen sich auf beide Geschlechter.
+[^2]: In der neuen KV Art. 32 Abs. 1; BR 110.100
+[^3]: BR 544.100
+[^4]: SR 831.10
+[^5]: SR 831.20
+[^6]: B vom 16. Februar 1993, 42; GRP 1993/94, 183
+[^7]: BR 544.300
+[^8]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^9]: BR 544.110
+[^10]: BR 544.460
+[^11]: Mit RB vom 5. Juli 1994 auf den 1. Januar 1995 in Kraft gesetzt.
