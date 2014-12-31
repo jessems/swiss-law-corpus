@@ -5,17 +5,19 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1973/1976_1976_1976"
 title: "Bundesgesetz vom 21. März 1973 über Sozialhilfe und Darlehen an Schweizer Staatsangehörige im Ausland (BSDA)"
 short: "BSDA"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1976_1976_1976/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1973-1976_1976_1976-20130101-de-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1976_1976_1976/20150101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1973-1976_1976_1976-20150101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-852.1
 Bundesgesetz
 über Sozialhilfe und Darlehen an
 Schweizer Staatsangehörige im Ausland
+
+852.1
+
 (BSDA)1
-vom 21. März 1973 (Stand am 1. Januar 2013)
+vom 21. März 1973 (Stand am 1. Januar 2015)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 40 und 54 der Bundesverfassung2,3
@@ -61,7 +63,7 @@ ganzen Text vorgenommen.
 852.1
 Art. 3
 
-Fürsorge
+Auslandschweizerinnen und Auslandschweizer
 
 Unterstützung bei Heimkehr
 
@@ -193,7 +195,7 @@ der Aufenthaltsstaat aufkommen.
 
 852.1
 
-Fürsorge
+Auslandschweizerinnen und Auslandschweizer
 
 4. Abschnitt: Verfahrensvorschriften
 Art. 13
@@ -206,22 +208,21 @@ für ihn zuständige schweizerische diplomatische oder konsularische Vertretung 
 wenden.
 2 Die schweizerische Vertretung prüft und ergänzt das Gesuch und überweist es mit
 
-Bericht und Antrag dem Bundesamt für Justiz9 des Eidgenössischen Justiz- und
-Polizeidepartements (Bundesamt).
+Bericht und Antrag an die Konsularische Direktion (KD).9
 Art. 14
 
 Entscheid
 
-1 Das Bundesamt entscheidet über die ihm unterbreiteten Gesuche und leistet für die
+1 Die KD entscheidet über die ihr unterbreiteten Gesuche und leistet für die von ihr
 
-von ihm bewilligte Hilfe Gutsprache.
+bewilligte Hilfe Gutsprache.10
 2 In dringlichen Fällen gewährt die schweizerische Vertretung die unumgängliche
 
-Überbrückungshilfe; sie verständigt das Bundesamt.
-3 Das
+Überbrückungshilfe; sie verständigt die KD.11
+3 Die
 
-Bundesamt kann überdies die schweizerischen Vertretungen ermächtigen,
-andere Unterstützungen von sich aus zu gewähren.
+KD kann überdies die schweizerischen Vertretungen ermächtigen, andere
+Unterstützungen von sich aus zu gewähren.12
 
 4 Ablehnende Verfügungen und Entscheide sind schriftlich zu begründen und mit
 
@@ -245,28 +246,35 @@ Amtshilfe
 
 Die Amtsstellen des Bundes, der Kantone und Gemeinden sind verpflichtet, bei der
 Abklärung der Verhältnisse unentgeltlich mitzuwirken.
-Art. 17a10
+9
+
+10
+
+11
+
+12
+
+4
+
+Fassung gemäss Ziff. I 5 der V vom 5. Nov. 2014 (Verschiebung des Bereichs «Sozialhilfe für Auslandschweizerinnen und -schweizer» vom EJPD ins EDA), in Kraft seit
+1. Jan. 2015 (AS 2014 3789).
+Fassung gemäss Ziff. I 5 der V vom 5. Nov. 2014 (Verschiebung des Bereichs «Sozialhilfe für Auslandschweizerinnen und -schweizer» vom EJPD ins EDA), in Kraft seit
+1. Jan. 2015 (AS 2014 3789).
+Fassung gemäss Ziff. I 5 der V vom 5. Nov. 2014 (Verschiebung des Bereichs «Sozialhilfe für Auslandschweizerinnen und -schweizer» vom EJPD ins EDA), in Kraft seit
+1. Jan. 2015 (AS 2014 3789).
+Fassung gemäss Ziff. I 5 der V vom 5. Nov. 2014 (Verschiebung des Bereichs «Sozialhilfe für Auslandschweizerinnen und -schweizer» vom EJPD ins EDA), in Kraft seit
+1. Jan. 2015 (AS 2014 3789).
+
+Sozialhilfe und Darlehen an Schweizer Staatsangehörige im Ausland. BG
+
+Art. 17a13
+
+852.1
 
 Datenbearbeitung
 
 Zur Prüfung von Gesuchen führen die in Artikel 13 Absatz 2 genannten Behörden
-eine Datensammlung über Personen, die ein Gesuch gestellt haben. Die Daten9
-
-10
-
-4
-
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung
-wurde im ganzen Erlass vorgenommen.
-Eingefügt durch Anhang Ziff. 2 des BG vom 24. März 2000 über die Bearbeitung von
-Personendaten im EDA, in Kraft seit 1. Sept. 2000 (AS 2000 1915; BBl 1999 9005).
-
-Sozialhilfe und Darlehen an Schweizer Staatsangehörige im Ausland. BG
-
-852.1
-
-sammlung kann Angaben über die Vermögens- und Einkommensverhältnisse sowie
+eine Datensammlung über Personen, die ein Gesuch gestellt haben. Die Datensammlung kann Angaben über die Vermögens- und Einkommensverhältnisse sowie
 besonders schützenswerte Daten über Sozialhilfeleistungen und über die Gesundheit
 enthalten.
 
@@ -286,22 +294,41 @@ Rückerstattung
 bedarf und ein angemessener Lebensunterhalt für ihn und seine Familie gesichert ist.
 2 Unterstützungen, die jemand vor seiner Volljährigkeit oder für seine Ausbildung
 
-über diesen Zeitpunkt hinaus bezogen hat, werden nicht zurückgefordert.11
+über diesen Zeitpunkt hinaus bezogen hat, werden nicht zurückgefordert.14
 3 Wer eine Unterstützung für sich oder einen andern wissentlich durch unwahre oder
 
 unvollständige Angaben erwirkt hat, ist in allen Fällen zur Rückerstattung verpflichtet.
 4 Erben sind zur Rückerstattung der vom Erblasser bezogenen Unterstützungen ver-
 
 pflichtet, soweit sie aus dem Nachlass bereichert werden.
-5 Über die Rückerstattung entscheidet das Bundesamt. Es kann ganz oder teilweise
+5 Über die Rückerstattung entscheidet die KD. Sie kann ganz oder teilweise auf die
 
-auf die Rückerstattung verzichten, sofern es die Umstände rechtfertigen.
-Art. 20
+Rückerstattung verzichten, sofern es die Umstände rechtfertigen.15
+Art. 2016
 
 Befristung und Unverzinslichkeit
 
-Eine Sozialhilfeleistung kann zehn Jahre nach der Ausrichtung nicht mehr zurückgefordert werden, wenn die Forderung nicht vertraglich oder durch das Bundesamt
-festgesetzt worden ist. Rückerstattungsforderungen sind unverzinslich.
+Eine Sozialhilfeleistung kann zehn Jahre nach der Ausrichtung nicht mehr zurückgefordert werden, wenn die Forderung nicht vertraglich oder durch die KD festgesetzt worden ist. Rückerstattungsforderungen sind unverzinslich.
+
+13
+14
+15
+
+16
+
+Eingefügt durch Anhang Ziff. 2 des BG vom 24. März 2000 über die Bearbeitung von
+Personendaten im EDA, in Kraft seit 1. Sept. 2000 (AS 2000 1915; BBl 1999 9005).
+Fassung gemäss Anhang Ziff. 34 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
+Fassung gemäss Ziff. I 5 der V vom 5. Nov. 2014 (Verschiebung des Bereichs «Sozialhilfe für Auslandschweizerinnen und -schweizer» vom EJPD ins EDA), in Kraft seit
+1. Jan. 2015 (AS 2014 3789).
+Fassung gemäss Ziff. I 5 der V vom 5. Nov. 2014 (Verschiebung des Bereichs «Sozialhilfe für Auslandschweizerinnen und -schweizer» vom EJPD ins EDA), in Kraft seit
+1. Jan. 2015 (AS 2014 3789).
+
+5
+
+852.1
+
+Auslandschweizerinnen und Auslandschweizer
 
 6. Abschnitt: Kostenverteilung
 Art. 21
@@ -312,22 +339,11 @@ stützungen.
 
 Schweiz zurückfordern kann, sind durch das zuständige Gemeinwesen des Heimatkantons zu tragen.
 
-11
-
-Fassung gemäss Anhang Ziff. 34 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
-
-5
-
-852.1
-
-Fürsorge
-
 7. Abschnitt: Beschwerde
-Art. 2212
-Verfügungen schweizerischer Vertretungen unterliegen der Beschwerde an das
-Bundesamt.
+Art. 2217
+Verfügungen schweizerischer Vertretungen unterliegen der Beschwerde an die KD.
 
-2. Kapitel:13
+2. Kapitel:18
 Darlehen an vorübergehend im Ausland weilende Schweizer
 Staatsangehörige in Not
 Art. 22a
@@ -346,6 +362,12 @@ Voraussetzungen
 zinslose Darlehen (Vorschüsse) gewähren.
 2 Die Gewährung von Vorschüssen ist möglich:
 
+17
+
+18
+
+6
+
 a.
 
 für die Finanzierung der Heimreise in die Schweiz;
@@ -358,37 +380,22 @@ c.
 
 für Spital- und Arztkosten.
 
-3. Kapitel: Schlussbestimmungen14
-Art. 2315
-
-12
-13
-
-14
-
-15
-
-6
-
-Fassung gemäss Anhang Ziff. 120 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+Fassung gemäss Ziff. I 5 der V vom 5. Nov. 2014 (Verschiebung des Bereichs «Sozialhilfe für Auslandschweizerinnen und -schweizer» vom EJPD ins EDA), in Kraft seit
+1. Jan. 2015 (AS 2014 3789).
 Eingefügt durch Ziff. I 2 des BG vom 20. März 2009 über die Schaffung gesetzlicher
 Grundlagen für die finanzielle Unterstützung von Schweizer Staatsangehörigen im Ausland, in Kraft seit 1. Jan. 2010 (AS 2009 5685; BBl 2008 3551).
-Ursprünglich 8. Abschn. Fassung gemäss Ziff. I 2 des BG vom 20. März 2009 über die
-Schaffung gesetzlicher Grundlagen für die finanzielle Unterstützung von Schweizer
-Staatsangehörigen im Ausland, in Kraft seit 1. Jan. 2010 (AS 2009 5685; BBl 2008 3551).
-Aufgehoben durch Ziff. II 48 des BG vom 20. März 2008 zur formellen Bereinigung des
-Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
 
 Sozialhilfe und Darlehen an Schweizer Staatsangehörige im Ausland. BG
 
-Art. 24
-
 852.1
+
+3. Kapitel: Schlussbestimmungen19
+Art. 2320
+Art. 24
 
 Ausserordentliche Hilfeleistungen
 
-1 …16
+1 …21
 2 Geraten grössere Gruppen von Auslandschweizern durch ausserordentliche Um-
 
 stände in Not, so ist der Bundesrat befugt, von den in Artikel 3 Absatz 1 genannten
@@ -405,11 +412,19 @@ Schlussbestimmung
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 197417
+Datum des Inkrafttretens: 1. Januar 197422
 
-16
-17
+19
 
+20
+21
+22
+
+Ursprünglich 8. Abschn. Fassung gemäss Ziff. I 2 des BG vom 20. März 2009 über die
+Schaffung gesetzlicher Grundlagen für die finanzielle Unterstützung von Schweizer
+Staatsangehörigen im Ausland, in Kraft seit 1. Jan. 2010 (AS 2009 5685; BBl 2008 3551).
+Aufgehoben durch Ziff. II 48 des BG vom 20. März 2008 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
 Aufgehoben durch Ziff. II 48 des BG vom 20. März 2008 zur formellen Bereinigung des
 Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
 BRB vom 26. Nov. 1973
@@ -420,4 +435,4 @@ BRB vom 26. Nov. 1973
 
 8
 
-Fürsorge
+Auslandschweizerinnen und Auslandschweizer

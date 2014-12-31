@@ -5,19 +5,19 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1973/1976_1976_1976"
 title: "Loi fédérale du 21 mars 1973 sur l'aide sociale et les prêts alloués aux ressortissants suisses à l'étranger (LAPE)"
 short: "LAPE"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1976_1976_1976/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1973-1976_1976_1976-20130101-fr-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1976_1976_1976/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1973-1976_1976_1976-20150101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 Loi fédérale
-sur l'aide sociale et les prêts alloués
+sur l’aide sociale et les prêts alloués
 aux ressortissants suisses à l’étranger
 
 852.1
 
 (LAPE)1
-du 21 mars 1973 (Etat le 1er janvier 2010)
+du 21 mars 1973 (Etat le 1er janvier 2015)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 40 et 54 de la Constitution2,3
@@ -43,36 +43,35 @@ ont leur domicile à l’étranger ou qui y résident depuis plus de trois mois.
 RO 1975 498
 1
 Nouvelle teneur selon le ch. I 2 de la LF du 20 mars 2009 sur la création de bases légales
-pour l'aide financière allouée aux ressortissants suisses à l'étranger, en vigueur depuis le
+pour l’aide financière allouée aux ressortissants suisses à l’étranger, en vigueur depuis le
 1er janv. 2010 (RO 2009 5685 5687; FF 2008 3165).
 2
 RS 101
 3
 Nouvelle teneur selon le ch. I 2 de la LF du 20 mars 2009 sur la création de bases légales
-pour l'aide financière allouée aux ressortissants suisses à l'étranger, en vigueur depuis le
+pour l’aide financière allouée aux ressortissants suisses à l’étranger, en vigueur depuis le
 1er janv. 2010 (RO 2009 5685 5687; FF 2008 3165).
 4
 FF 1972 II 540
 5
 Introduit par le ch. I 2 de la LF du 20 mars 2009 sur la création de bases légales pour
-l'aide financière allouée aux ressortissants suisses à l'étranger, en vigueur depuis le
+l’aide financière allouée aux ressortissants suisses à l’étranger, en vigueur depuis le
 1er janv. 2010 (RO 2009 5685 5687; FF 2008 3165).
 6
-Les chapitres 1 à 7 sont remplacés par des sections selon le ch. I 2 de la LF du
-20 mars 2009 sur la création de bases légales pour l'aide financière allouée aux
-ressortissants suisses à l'étranger, en vigueur depuis le 1er janv. 2010 (RO 2009 5685
-5687; FF 2008 3165).
+Les chap. 1 à 7 sont remplacés par des sections selon le ch. I 2 de la LF du 20 mars 2009
+sur la création de bases légales pour l’aide financière allouée aux ressortissants suisses à
+l’étranger, en vigueur depuis le 1er janv. 2010 (RO 2009 5685 5687; FF 2008 3165).
 7
 Nouveau terme selon le ch. I 2 de la LF du 20 mars 2009 sur la création de bases légales
-pour l'aide financière allouée aux ressortissants suisses à l'étranger, en vigueur depuis le
+pour l’aide financière allouée aux ressortissants suisses à l’étranger, en vigueur depuis le
 1er janv. 2010 (RO 2009 5685 5687; FF 2008 3165). Il a été tenu compte de cette
-modification dans tout le présent texte.
+mod. dans tout le texte.
 
 1
 
 852.1
 
-Assistance
+Suisses de l’étranger
 
 Aide sociale8 en cas de retour en Suisse
 
@@ -138,11 +137,13 @@ c.
 s’il refuse de renseigner les organes de l’aide sociale sur sa situation personnelle ou de les autoriser à prendre des informations;
 
 Nouveau terme selon le ch. I 2 de la LF du 20 mars 2009 sur la création de bases légales
-pour l'aide financière allouée aux ressortissants suisses à l'étranger, en vigueur depuis le
-1er janv. 2010 (RO 2009 5685 5687; FF 2008 3165). Il a été tenu compte de cette modification dans tout le présent texte.
+pour l’aide financière allouée aux ressortissants suisses à l’étranger, en vigueur depuis le
+1er janv. 2010 (RO 2009 5685 5687; FF 2008 3165). Il a été tenu compte de cette mod.
+dans tout le texte.
 Nouveau terme selon le ch. I 2 de la LF du 20 mars 2009 sur la création de bases légales
-pour l'aide financière allouée aux ressortissants suisses à l'étranger, en vigueur depuis le
-1er janv. 2010 (RO 2009 5685 5687; FF 2008 3165). Il a été tenu compte de cette modification dans tout le présent texte.
+pour l’aide financière allouée aux ressortissants suisses à l’étranger, en vigueur depuis le
+1er janv. 2010 (RO 2009 5685 5687; FF 2008 3165). Il a été tenu compte de cette mod.
+dans tout le texte.
 
 Aide sociale et prêts alloués aux ressortissants suisses à l'étranger. LF
 
@@ -208,7 +209,7 @@ de résidence n’y pourvoient pas.
 
 852.1
 
-Assistance
+Suisses de l’étranger
 
 Section 4
 
@@ -223,21 +224,20 @@ Demande de prestations d'aide sociale
 doit s’adresser à la représentation diplomatique ou consulaire suisse dont elle relève.
 2 La représentation suisse examine et complète la demande et la transmet, avec un
 
-rapport et une proposition, à l’Office fédéral de la justice10 du Département fédéral
-de justice et police (office fédéral).
+rapport et une proposition, à la Direction consulaire (DC).10
 Art. 14
 
 Décision
 
-1 L’office fédéral statue sur les demandes qui lui sont soumises et délivre une garan-
+1 La DC statue sur les demandes qui lui sont soumises et délivre une garantie pour
 
-tie pour l’aide qu’il accorde.
+l’aide qu’elle accorde.11
 2 Dans les cas urgents, la représentation suisse accorde l’aide indispensable; elle en
 
-informe l’office fédéral.
-3 L’office fédéral peut en outre autoriser les représentations suisses à allouer de leur
+informe la DC.12
+3 La DC peut en outre autoriser les représentations suisses à allouer de leur propre
 
-propre chef d’autres prestations d’aide sociale.
+chef d’autres prestations d’aide sociale.13
 4 Les décisions négatives doivent être motivées par écrit et indiquer les voies de
 
 droit.
@@ -263,14 +263,30 @@ gratuitement leur concours pour élucider les cas.
 
 10
 
+11
+
+12
+
+13
+
 4
 
-La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
-l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+Nouvelle teneur selon le ch. I 5 de l’O du 5 nov. 2014 (Transfert de l’unité «Aide sociale
+aux Suisses de l’étranger» du DFJP au DFAE), en vigueur depuis le 1er janv. 2015
+(RO 2014 3789).
+Nouvelle teneur selon le ch. I 5 de l’O du 5 nov. 2014 (Transfert de l’unité «Aide sociale
+aux Suisses de l’étranger» du DFJP au DFAE), en vigueur depuis le 1er janv. 2015
+(RO 2014 3789).
+Nouvelle teneur selon le ch. I 5 de l’O du 5 nov. 2014 (Transfert de l’unité «Aide sociale
+aux Suisses de l’étranger» du DFJP au DFAE), en vigueur depuis le 1er janv. 2015
+(RO 2014 3789).
+Nouvelle teneur selon le ch. I 5 de l’O du 5 nov. 2014 (Transfert de l’unité «Aide sociale
+aux Suisses de l’étranger» du DFJP au DFAE), en vigueur depuis le 1er janv. 2015
+(RO 2014 3789).
 
 Aide sociale et prêts alloués aux ressortissants suisses à l'étranger. LF
 
-Art. 17a11
+Art. 17a14
 
 852.1
 
@@ -279,7 +295,7 @@ Traitement des données
 Les autorités mentionnées à l’art. 13, al. 2, gèrent des fichiers sur les personnes
 ayant présenté une demande, pour l’examen de ces demandes. Ces fichiers peuvent
 contenir des données sur le revenu et la fortune ainsi que des données sensibles
-portant sur les prestations d’aide sociale12 et sur la santé.
+portant sur les prestations d’aide sociale15 et sur la santé.
 
 Section 5
 Obligations d’entretien et aliments; remboursement des prestations
@@ -298,7 +314,7 @@ Remboursement
 besoin d’aide et que son entretien et celui de sa famille sont assurés.
 2 Le remboursement des prestations d’aide sociale qu’une personne a reçues avant sa
 
-majorité ou, par la suite, en vue de sa formation n’est pas réclamé.13
+majorité ou, par la suite, en vue de sa formation n’est pas réclamé.16
 3 Celui qui a obtenu, pour lui-même ou pour autrui, des prestations d’aide sociale en
 
 faisant sciemment des déclarations inexactes ou incomplètes, est tenu de les restituer
@@ -306,38 +322,42 @@ dans tous les cas.
 4 Les héritiers sont tenus de rembourser les prestations d’aide sociale dont a bénéfi-
 
 cié le défunt, dans la mesure où ils tirent profit de la succession.
-5 L’office
+5 La DC statue sur le remboursement des prestations. Elle peut renoncer entièrement
 
-fédéral statue sur le remboursement des prestations. Il peut renoncer
-entièrement ou partiellement à exiger le remboursement si les circonstances le justifient.
-Art. 20
+ou partiellement à exiger le remboursement si les circonstances le justifient.17
+
+14
+
+15
+
+16
+17
+
+Introduit par le ch. 2 de l’annexe à la LF du 24 mars 2000 sur le traitement des données
+personnelles au DFAE, en vigueur depuis le 1er sept. 2000 (RO 2000 1915;
+FF 1999 8381).
+Nouveau terme selon le ch. I 2 de la LF du 20 mars 2009 sur la création de bases légales
+pour l’aide financière allouée aux ressortissants suisses à l’étranger, en vigueur depuis le
+1er janv. 2010 (RO 2009 5685 5687; FF 2008 3165).
+Nouvelle teneur selon le ch. II 7 de la LF du 7 oct. 1994, en vigueur depuis le
+1er janv. 1996 (RO 1995 1126 1132; FF 1993 I 1093).
+Nouvelle teneur selon le ch. I 5 de l’O du 5 nov. 2014 (Transfert de l’unité «Aide sociale
+aux Suisses de l’étranger» du DFJP au DFAE), en vigueur depuis le 1er janv. 2015
+(RO 2014 3789).
+
+5
+
+852.1
+Art. 2018
+
+Suisses de l’étranger
 
 Délai de remboursement; créances sans intérêt
 
 Le remboursement d’une prestation d’aide sociale ne peut plus être réclamé dix ans
 après qu’elle a été allouée, à moins que la créance n’ait été établie contractuellement
-ou par décision de l’office fédéral. Les créances découlant de l’obligation de rembourser les prestations ne portent pas intérêt.
-
-11
-
-12
-
-13
-
-Introduit par le ch. 2 de l’annexe à la LF du 24 mars 2000 sur le traitement des données
-personnelles au Département fédéral des affaires étrangères, en vigueur depuis le
-1er sept. 2000 (RS 235.2).
-Nouveau terme selon le ch. I 2 de la LF du 20 mars 2009 sur la création de bases légales
-pour l'aide financière allouée aux ressortissants suisses à l'étranger, en vigueur depuis le
-1er janv. 2010 (RO 2009 5685 5687; FF 2008 3165).
-Nouvelle teneur selon le ch. II 7 de la LF du 7 oct. 1994, en vigueur depuis le
-1er janv. 1996 (RO 1995 1126 1132; FF 1993 I 1093).
-
-5
-
-852.1
-
-Assistance
+ou par décision de la DC. Les créances découlant de l’obligation de rembourser les
+prestations ne portent pas intérêt.
 
 Section 6
 
@@ -355,11 +375,11 @@ Section 7
 
 Recours
 
-Art. 2214
-Les décisions des représentations suisses peuvent faire l’objet d’un recours devant
-l’office fédéral.
+Art. 2219
+Les décisions des représentations suisses peuvent faire l’objet d’un recours devant la
+DC.
 
-Chapitre 215
+Chapitre 220
 Prêts accordés aux ressortissants suisses en difficulté séjournant
 temporairement à l’étranger
 Art. 22a
@@ -369,7 +389,30 @@ Champ d’application
 Les personnes qui peuvent bénéficier d’une aide selon le présent chapitre sont les
 ressortissants suisses, les réfugiés reconnus et les apatrides domiciliés en Suisse qui
 séjournent à l’étranger depuis moins de trois mois.
+
+18
+
+19
+
+20
+
+6
+
+Nouvelle teneur selon le ch. I 5 de l’O du 5 nov. 2014 (Transfert de l’unité «Aide sociale
+aux Suisses de l’étranger» du DFJP au DFAE), en vigueur depuis le 1er janv. 2015
+(RO 2014 3789).
+Nouvelle teneur selon le ch. I 5 de l’O du 5 nov. 2014 (Transfert de l’unité «Aide sociale
+aux Suisses de l’étranger» du DFJP au DFAE), en vigueur depuis le 1er janv. 2015
+(RO 2014 3789).
+Introduit par le ch. I 2 de la LF du 20 mars 2009 sur la création de bases légales pour
+l’aide financière allouée aux ressortissants suisses à l’étranger, en vigueur depuis le
+1er janv. 2010 (RO 2009 5685 5687; FF 2008 3165).
+
+Aide sociale et prêts alloués aux ressortissants suisses à l'étranger. LF
+
 Art. 22b
+
+852.1
 
 Conditions
 
@@ -377,11 +420,6 @@ Conditions
 
 intérêt (avances) aux personnes en difficulté.
 2 Les avances peuvent être accordées dans les buts suivants:
-
-14
-15
-
-6
 
 a.
 
@@ -395,26 +433,16 @@ c.
 
 couvrir les frais d’hospitalisation et de médecin.
 
-Nouvelle teneur selon le ch. 120 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
-Introduit par le ch. I 2 de la LF du 20 mars 2009 sur la création de bases légales pour
-l'aide financière allouée aux ressortissants suisses à l'étranger, en vigueur depuis le
-1er janv. 2010 (RO 2009 5685 5687; FF 2008 3165).
-
-Aide sociale et prêts alloués aux ressortissants suisses à l'étranger. LF
-
 Chapitre 3
 
-852.1
+Dispositions finales21
 
-Dispositions finales16
-
-Art. 2317
+Art. 2322
 Art. 24
 
 Aide extraordinaire
 
-1 ...18
+1 …23
 2 Si des groupes importants de Suisses de l’étranger tombent dans le besoin par suite
 
 de circonstances extraordinaires, le Conseil fédéral est autorisé à déroger aux délais
@@ -432,22 +460,22 @@ Entrée en vigueur
 1 La présente loi est soumise au référendum facultatif.
 2 Le Conseil fédéral fixe la date de son entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er janvier 197419
+Date de l’entrée en vigueur: 1er janvier 197424
 
-16
+21
 
-17
-18
-19
+22
+23
+24
 
-Anciennement chap. 8. Nouvelle teneur selon le ch. I 2 de la LF du 20 mars 2009 sur
-la création de bases légales pour l'aide financière allouée aux ressortissants suisses à
-l'étranger, en vigueur depuis le 1er janv. 2010 (RO 2009 5685 5687; FF 2008 3165).
+Anciennement chap. 8. Nouvelle teneur selon le ch. I 2 de la LF du 20 mars 2009 sur la
+création de bases légales pour l’aide financière allouée aux ressortissants suisses à
+l’étranger, en vigueur depuis le 1er janv. 2010 (RO 2009 5685 5687; FF 2008 3165).
 Abrogé par le ch. II 48 de la LF du 20 mars 2008 relative à la mise à jour formelle du
 droit fédéral, avec effet au 1er août 2008 (RO 2008 3437 3452; FF 2007 5789).
 Abrogé par le ch. II 48 de la LF du 20 mars 2008 relative à la mise à jour formelle du
 droit fédéral, avec effet au 1er août 2008 (RO 2008 3437 3452; FF 2007 5789).
-ACF du 26 nov. 1973 (RO 1973 1982)
+ACF du 26 nov. 1973
 
 7
 
@@ -455,4 +483,4 @@ ACF du 26 nov. 1973 (RO 1973 1982)
 
 8
 
-Assistance
+Suisses de l’étranger

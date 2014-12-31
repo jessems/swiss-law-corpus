@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1973/1976_1976_1976"
 title: "Legge federale del 21 marzo 1973 sull'aiuto sociale e i prestiti ai cittadini svizzeri all'estero (LAPE)"
 short: "LAPE"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1976_1976_1976/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1973-1976_1976_1976-20130101-it-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1976_1976_1976/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1973-1976_1976_1976-20150101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Legge federale
 sull’aiuto sociale e i prestiti ai cittadini svizzeri all’estero
 (LAPE)1
-del 21 marzo 1973 (Stato 1° gennaio 2010)
+del 21 marzo 1973 (Stato 1° gennaio 2015)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 40 e 54 della Costituzione federale2;3
@@ -60,13 +60,13 @@ basi legali per il sostegno finanziario ai cittadini svizzeri all’estero, in v
 7
 Nuovo termine giusta il n. I 2 della LF del 20 mar. 2009 sull’istituzione di basi legali per
 il sostegno finanziario ai cittadini svizzeri all’estero, in vigore dal 1° gen. 2010 (RU 2009
-5685 5688; FF 2008 3009). Di detta modifica é stato tenuto conto in tuttoil presente testo.
+5685 5688; FF 2008 3009). Di detta mod. é stato tenuto conto in tuttoil presente testo.
 
 1
 
 852.1
 
-Assistenza
+Svizzeri all’estero
 
 Aiuto sociale8 in caso di rimpatrio
 
@@ -132,7 +132,7 @@ dichiarazioni inesatte o incomplete;
 
 Nuovo termine giusta il n. I 2 della LF del 20 mar. 2009 sull’istituzione di basi legali per
 il sostegno finanziario ai cittadini svizzeri all’estero, in vigore dal 1° gen. 2010 (RU 2009
-5685 5688; FF 2008 3009). Di detta modifica é stato tenuto conto in tuttoil presente testo.
+5685 5688; FF 2008 3009). Di detta mod. é tenuto conto in tuttoil presente testo.
 Nuovo testo giusta il n. I 2 della LF del 20 mar. 2009 sull’istituzione di basi legali per il
 sostegno finanziario ai cittadini svizzeri all’estero, in vigore dal 1° gen. 2010 (RU 2009
 5685 5688; FF 2008 3009).
@@ -210,7 +210,7 @@ parenti o lo Stato di residenza.
 
 852.1
 
-Assistenza
+Svizzeri all’estero
 
 Sezione 4: Prescrizioni procedurali
 Art. 13
@@ -221,28 +221,26 @@ Richiesta
 
 deve rivolgersi alla rappresentanza diplomatica o consolare svizzera dalla quale
 dipende.
-2 La rappresentanza svizzera esamina e completa la richiesta e la trasmette, con rap-
+2 La rappresentanza svizzera esamina e completa la richiesta e la trasmette, con
 
-porto e proposta, all’Ufficio federale di giustizia12 del Dipartimento federale di giustizia e polizia (Ufficio federale).
+rapporto e proposta, alla Direzione consolare (DC).12
 Art. 14
 
 Decisione
 
-1 L’Ufficio federale decide sulle richieste sottopostegli e si fa garante dell’aiuto che
-
-accorda.
+1 La DC decide sulle richieste sottopostele e si fa garante dell’aiuto che accorda.13
 2 In casi urgenti, la rappresentanza svizzera concede l’aiuto indispensabile; essa ne
 
-informa l’Ufficio federale.
-3 L’Ufficio federale può inoltre autorizzare le rappresentanze svizzere a concedere di
+informa la DC.14
+3 La DC può inoltre autorizzare le rappresentanze svizzere a concedere di moto
 
-moto proprio altre prestazioni di aiuto sociale.
+proprio altre prestazioni di aiuto sociale.15
 4 Le decisioni negative devono essere motivate per scritto e indicare i rimedi giuri-
 
 dici.
 Art. 15
 
-Collaborazione delle società di soccorso13
+Collaborazione delle società di soccorso16
 
 Le rappresentanze svizzere possono chiedere la collaborazione delle società svizzere
 di soccorso all’estero.
@@ -252,29 +250,46 @@ Assistenza dopo il rimpatrio
 
 Spetta all’autorità competente secondo il diritto cantonale di collocare ed assistere
 gli Svizzeri indigenti rimpatriati, anche se le spese sono a carico della Confederazione.
+
+12
+
+13
+
+14
+
+15
+
+16
+
+4
+
+Nuovo testo giusta il n. I 5 dell’O del 5 nov. 2014 (trasferimento del settore «Aiuto
+sociale agli Svizzeri all’estero» dal DFGP al DFAE), in vigore dal 1° gen. 2015
+(RU 2014 3789).
+Nuovo testo giusta il n. I 5 dell’O del 5 nov. 2014 (trasferimento del settore «Aiuto
+sociale agli Svizzeri all’estero» dal DFGP al DFAE), in vigore dal 1° gen. 2015
+(RU 2014 3789).
+Nuovo testo giusta il n. I 5 dell’O del 5 nov. 2014 (trasferimento del settore «Aiuto
+sociale agli Svizzeri all’estero» dal DFGP al DFAE), in vigore dal 1° gen. 2015
+(RU 2014 3789).
+Nuovo testo giusta il n. I 5 dell’O del 5 nov. 2014 (trasferimento del settore «Aiuto
+sociale agli Svizzeri all’estero» dal DFGP al DFAE), in vigore dal 1° gen. 2015
+(RU 2014 3789).
+Nuovo termine giusta il n. I 2 della LF del 20 mar. 2009 sull’istituzione di basi legali per
+il sostegno finanziario ai cittadini svizzeri all’estero, in vigore dal 1° gen. 2010 (RU 2009
+5685 5688; FF 2008 3009). Di detta mod. é stato tenuto conto in tuttoil presente testo.
+
+Aiuto sociale e prestiti ai cittadini svizzeri all’estero. LF
+
 Art. 17
+
+852.1
 
 Collaborazione amministrativa
 
 I servizi della Confederazione, dei Cantoni e dei Comuni sono tenuti a collaborare
 gratuitamente al chiarimento dei casi.
-
-12
-13
-
-4
-
-La designazione dell’unità amministrativa è stata adattata in applicazione
-dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
-Nuovo termine giusta il n. I 2 della LF del 20 mar. 2009 sull’istituzione di basi legali per
-il sostegno finanziario ai cittadini svizzeri all’estero, in vigore dal 1° gen. 2010 (RU 2009
-5685 5688; FF 2008 3009). Di detta modifica é stato tenuto conto in tuttoil presente testo.
-
-Aiuto sociale e prestiti ai cittadini svizzeri all’estero. LF
-
-Art. 17a14
-
-852.1
+Art. 17a17
 
 Trattamento dei dati
 
@@ -294,65 +309,67 @@ Art. 19
 
 Restituzione
 
-1 Le prestazioni di aiuto sociale devono essere restituite se il beneficiario15 non ha
+1 Le prestazioni di aiuto sociale devono essere restituite se il beneficiario18 non ha
 
 più bisogno d’aiuto ed è garantito un adeguato sostentamento per lui e la sua famiglia.
 2 Non devono essere restituite le prestazioni di aiuto sociale ricevute prima del
 
 conseguimento della maggiore età, o da questo momento in poi a titolo d’aiuto
-all’istruzione.16
+all’istruzione.19
 3 Chiunque ha ottenuto per sé o per altri prestazioni di aiuto sociale dando sciente-
 
 mente indicazioni inesatte o incomplete è tenuto in tutti i casi alla restituzione.
 4 Gli eredi sono tenuti a restituire le prestazioni di aiuto sociale di cui ha beneficiato
 
 il defunto, nella misura in cui si trovano arricchiti dall’eredità.
-5 L’Ufficio federale decide circa la restituzione. Se le circostanze lo giustificano,
+5 La DC decide circa la restituzione. Se le circostanze lo giustificano, esso può
 
-esso può rinunciare interamente o parzialmente alla ripetizione.
-Art. 20
+rinunciare interamente o parzialmente alla ripetizione.20
 
-Termini e crediti senza interessi
+17
+18
 
-Una prestazione di aiuto sociale non può più essere ripetuta dieci anni dopo che è
-stata concessa, salvo che il credito sia stato stabilito contrattualmente o per decisione
-dell’Ufficio federale. I crediti derivanti dall’obbligo alla restituzione non fruttano
-interessi.
-
-14
-15
-
-16
+19
+20
 
 Introdotto dal n. 2 dell’all. alla LF del 24 mar. 2000 sul trattamento di dati personali in
-seno al DFAE, in vigore dal 1° set. 2000 (RS 235.2).
+seno al DFAE, in vigore dal 1° set. 2000 (RU 2000 1915; FF 1999 7979).
 Nuovo termine giusta il n. I 2 della LF del 20 mar. 2009 sull’istituzione di basi legali per
 il sostegno finanziario ai cittadini svizzeri all’estero, in vigore dal 1° gen. 2010 (RU 2009
 5685 5688; FF 2008 3009).
 Nuovo testo giusta il n. II 7 della LF del 7 ott. 1994, in vigore dal 1° gen. 1996
 (RU 1995 1126 1132; FF 1993 I 921).
+Nuovo testo giusta il n. I 5 dell’O del 5 nov. 2014 (trasferimento del settore «Aiuto
+sociale agli Svizzeri all’estero» dal DFGP al DFAE), in vigore dal 1° gen. 2015
+(RU 2014 3789).
 
 5
 
 852.1
+Art. 2021
 
-Assistenza
+Svizzeri all’estero
+
+Termini e crediti senza interessi
+
+Una prestazione di aiuto sociale non può più essere ripetuta dieci anni dopo che è
+stata concessa, salvo che il credito sia stato stabilito contrattualmente o per decisione
+della DC. I crediti derivanti dall’obbligo alla restituzione non fruttano interessi.
 
 Sezione 6: Ripartizione delle spese
 Art. 21
 1 La Confederazione assume le spese derivanti dalle prestazioni di aiuto sociale con-
 
-cesse in base alla presente legge.17
+cesse in base alla presente legge.22
 2 Le spese che la Svizzera dovesse, in base ad una convenzione d’assistenza, rimbor-
 
 sare ad un altro Stato, sono a carico della collettività competente del Cantone d’origine.
 
 Sezione 7: Ricorso
-Art. 2218
-Contro le decisioni delle rappresentanze svizzere è ammesso il ricorso all’Ufficio
-federale.
+Art. 2223
+Contro le decisioni delle rappresentanze svizzere è ammesso il ricorso alla DC.
 
-Capitolo 2:19
+Capitolo 2:24
 Prestiti ai cittadini svizzeri in soggiorno temporaneo all’estero
 che si trovano nel bisogno
 Art. 22a
@@ -362,7 +379,35 @@ Campo d’applicazione
 Beneficiano dell’aiuto secondo il presente capitolo i cittadini svizzeri, i rifugiati
 riconosciuti e gli apolidi, domiciliati in Svizzera, che soggiornano all’estero da meno
 di tre mesi.
+
+21
+
+22
+
+23
+
+24
+
+6
+
+Nuovo testo giusta il n. I 5 dell’O del 5 nov. 2014 (trasferimento del settore «Aiuto
+sociale agli Svizzeri all’estero» dal DFGP al DFAE), in vigore dal 1° gen. 2015
+(RU 2014 3789).
+Nuovo testo giusta il n. I 2 della LF del 20 mar. 2009 sull’istituzione di basi legali per il
+sostegno finanziario ai cittadini svizzeri all’estero, in vigore dal 1° gen. 2010 (RU 2009
+5685 5688; FF 2008 3009).
+Nuovo testo giusta il n. I 5 dell’O del 5 nov. 2014 (trasferimento del settore «Aiuto
+sociale agli Svizzeri all’estero» dal DFGP al DFAE), in vigore dal 1° gen. 2015
+(RU 2014 3789).
+Introdotto dal n. I 2 della LF del 20 mar. 2009 sull’istituzione di basi legali per il sostegno
+finanziario ai cittadini svizzeri all’estero, in vigore dal 1° gen. 2010 (RU 2009 5685 5688;
+FF 2008 3009).
+
+Aiuto sociale e prestiti ai cittadini svizzeri all’estero. LF
+
 Art. 22b
+
+852.1
 
 Condizioni
 
@@ -370,13 +415,6 @@ Condizioni
 
 ressi (anticipi) alle persone che si trovano nel bisogno.
 2 Gli anticipi possono essere concessi:
-
-17
-
-18
-19
-
-6
 
 a.
 
@@ -390,26 +428,13 @@ c.
 
 per il pagamento delle spese ospedaliere e mediche.
 
-Nuovo testo giusta il n. I 2 della LF del 20 mar. 2009 sull’istituzione di basi legali per il
-sostegno finanziario ai cittadini svizzeri all’estero, in vigore dal 1° gen. 2010 (RU 2009
-5685 5688; FF 2008 3009).
-Nuovo testo giusta il n. 120 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RS 173.32).
-Introdotto dal n. I 2 della LF del 20 mar. 2009 sull’istituzione di basi legali per il sostegno
-finanziario ai cittadini svizzeri all’estero, in vigore dal 1° gen. 2010 (RU 2009 5685 5688;
-FF 2008 3009).
-
-Aiuto sociale e prestiti ai cittadini svizzeri all’estero. LF
-
-852.1
-
-Capitolo 3: Disposizioni finali20
-Art. 2321
+Capitolo 3: Disposizioni finali25
+Art. 2326
 Art. 24
 
 Aiuto straordinario
 
-1 ...22
+1 ...27
 2 Se importanti gruppi di Svizzeri all’estero si trovano in situazione d’indigenza in
 
 seguito a circostante straordinarie, il Consiglio federale può derogare ai termini
@@ -426,13 +451,13 @@ Entrata in vigore
 1 La presente legge soggiace al referendum facoltativo.
 2 Il Consiglio federale stabilisce la data dell’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 197423
+Data dell’entrata in vigore: 1° gennaio 197428
 
-20
+25
 
-21
-22
-23
+26
+27
+28
 
 Originario Capo VIII. Nuovo testo giusta il n. I 2 della LF del 20 mar. 2009
 sull’istituzione di basi legali per il sostegno finanziario ai cittadini svizzeri all’estero,
@@ -441,7 +466,7 @@ Abrogato dal n. II 48 della LF del 20 mar. 2008 concernente l’aggiornamento fo
 diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437 3453; FF 2007 5575).
 Abrogato dal n. II 48 della LF del 20 mar. 2008 concernente l’aggiornamento formale del
 diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437 3453; FF 2007 5575).
-DCF del 26 nov. 1973 (RU 1973 1982).
+DCF del 26 nov. 1973.
 
 7
 
@@ -449,4 +474,4 @@ DCF del 26 nov. 1973 (RU 1973 1982).
 
 8
 
-Assistenza
+Svizzeri all’estero
