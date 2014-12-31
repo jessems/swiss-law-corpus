@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "830.110"
 title: "Verordnung zum Gesetz über die Gebäudeversicherung im Kanton Graubünden"
 lang: "it"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/52061/it"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/52066/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9821"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza relativa alla legge concernente l'Assicurazione
 fabbricati nel Cantone dei Grigioni (O relativa alla legge
 sull'Assicurazione fabbricati; OLAFab)
-del 26 ottobre 2010 (stato 1 gennaio 2011)
+del 26 ottobre 2010 (stato 1 gennaio 2015)
 
 emanata dal Governo il 26 ottobre 2010
 visto l'art. 45 cpv. 1 della Costituzione cantonale1)
@@ -178,6 +178,12 @@ Fabbricati con un valore attuale del 30 percento e inferiore vengono esclusi dai
 3
 
 830.110
+4
+
+L'esclusione di un fabbricato dalla copertura assicurativa e la sua riammissione devono essere comunicate al proprietario e ai creditori con pegno immobiliare tramite
+una decisione impugnabile. In virtù della decisione cresciuta in giudicato, l'esclusione relativa al fondo interessato va menzionata nel registro fondiario. Al momento
+della riammissione, la menzione va cancellata. *
+
 4. Rapporto di assicurazione
 Art. 10
 Inizio e fine dell'assicurazione
@@ -189,15 +195,14 @@ diminuito di oltre il 20 percento.
 Art. 11
 Eccezioni all'assicurazione del valore a nuovo
 1
-Un motivo importante per l'esclusione dall'assicurazione al valore a nuovo sussiste:
+Un motivo importante per l'esclusione dall'assicurazione al valore a nuovo sussiste: *
 a)
 se un fabbricato non rispetta le norme di polizia delle costruzioni o di polizia
 del fuoco oppure le regole dell'arte edilizia;
 b)
 se il fabbricato non verrà ricostruito dopo un danno totale;
-c)
-se un fabbricato non viene più utilizzato per il suo scopo e il proprietario lo ha
-abbandonato.
+c) * se un fabbricato non viene più utilizzato per il suo scopo o la manutenzione
+del fabbricato viene trascurata.
 Art. 12
 Rilevamento dei dati
 1
@@ -211,9 +216,14 @@ Senza stima ufficiale possono essere ammessi nell'assicurazione o possono essere
 stabiliti i nuovi valori di assicurazione di:
 a)
 piccole costruzioni con un valore a nuovo inferiore ai 20 000 franchi;
-b)
-trasformazioni e rinnovi fino a un massimo di 300 000 franchi, nella misura in
-cui i costi non superano del 15 percento il valore a nuovo dell'ultima stima ufficiale.
+b) * trasformazioni e rinnovi con costi incrementanti il valore pari ad al massimo
+100 000 franchi, indipendentemente dal valore del fabbricato;
+c) * trasformazioni e rinnovi con costi incrementanti il valore pari ad al massimo
+500 000 franchi, nella misura in cui i costi non superino il 15 per cento del va lore a nuovo indicizzato dell'ultima stima ufficiale.
+
+4
+
+830.110
 Art. 14
 Indicizzazione
 1
@@ -225,114 +235,87 @@ Modifica sostanziale dell'utilizzazione
 È data una modifica sostanziale dell'utilizzazione quando la valutazione dei rischi
 comporta un cambiamento della classe di supplemento.
 
-4
-
-830.110
 5. Finanziamento
 Art. 16
 
 Classi dei fabbricati
 1. suddivisione
 1
-Per quanto riguarda il rischio d'incendio, nell'ambito della stima ufficiale i fabbricati vengono attribuiti a tre classi a seconda e del loro tipo di costruzione:
-a)
-1a classe: fabbricati di struttura massiccia
-b)
-2a classe: fabbricati di struttura mista
-c)
-3a classe: fabbricati di struttura non massiccia
+Per quanto riguarda il rischio di danni, nell'ambito della stima ufficiale i fabbricati
+vengono attribuiti alla classe A o B. *
+a) * …
+b) * …
+c) * …
 2
-Per l'attribuzione delle classi dei fabbricati sono determinanti le pareti esterne del
-fabbricato e l'involucro esterno. La combustibilità di una parte del fabbricato o di un
-materiale da costruzione è determinata in base alle prescrizioni di protezione antincendio.
+…*
 3
-Nella determinazione della classe di fabbricato non si considerano le parti combustibili non portanti di pareti esterne (rivestimenti delle facciate), se esse non ammon tano a più di un terzo di ogni superficie visibile (percentuali superiori: 2a classe),
-così come le porte, i telai delle finestre, le imposte, i rivestimenti combustibili inter ni di pareti esterne e gli isolamenti esterni intonacati.
+…*
 Art. 17
-2. fabbricati di struttura massiccia
+2. classe dei fabbricati A *
 1
-Fanno parte della 1a classe i fabbricati le cui pareti perimetrali sono completamen te incombustibili.
+Fanno parte della classe A tutti i fabbricati le cui pareti perimetrali portanti sono
+combustibili per al massimo un terzo. *
 Art. 18
-3. fabbricati di struttura mista
+3. classe dei fabbricati B *
 1
-Rientrano nella 2a classe tutti i fabbricati non appartenenti alla la o alla 3a classe.
+Nella classe B rientrano tutti gli altri fabbricati. *
 2
-I fabbricati di struttura massiccia e mista annessi senza muro tagliafuoco a fabbricati di struttura non massiccia rientrano nella 2a classe.
-Art. 19
-4. fabbricati di struttura non massiccia
-1
-Fanno parte della 3a classe:
-a)
-i fabbricati le cui pareti perimetrali portanti sono combustibili per più di un
-terzo;
-b)
-i fabbricati con tetto combustibile. Lucernari a cupola, lastre trasparenti, lucernari e simili in materiale combustibile non vengono presi in considerazione.
+…*
+Art. 19 *
+
+…
+
 Art. 20
-Classi di supplemento
+Premio per il rischio elementare *
 1
-Per i fabbricati che a seguito del loro utilizzo o della loro posizione sono soggetti
-ad accresciuto pericolo di incendio o di danni di natura vengono riscossi premi addizionali distinti nelle seguenti classi di supplemento:
-a)
-classe di supplemento 1: fabbricati con rischio leggermente accresciuto;
-b)
-classe di supplemento 2: fabbricati con rischio moderatamente accresciu-to;
+Fabbricati che a seguito del metodo con cui sono stati costruiti o della loro posizio ne sono soggetti ad accresciuto pericolo di danni di natura, vengono gravati da un
+premio per il rischio. *
+a) * …
+b) * …
+c) * …
+
 5
 
 830.110
-c)
-classe di supplemento 3: fabbricati con rischio fortemente accresciuto.
 2
-L'Assicurazione fabbricati attribuisce i fabbricati alle classi di supplemento nelle
-disposizioni complementari all'ordinanza.
+
+L'Assicurazione fabbricati indica nelle disposizioni complementari all'ordinanza i
+fabbricati gravati da un premio per il rischio elementare. *
 Art. 21
 
 Premi
 1. in generale
 1
 Per ogni fabbricato viene calcolato un premio, inclusa la tassa di prevenzione. Esso
-è composto dal premio base e da un eventuale premio addizionale.
+è composto dal premio base e da un eventuale premio per il rischio elementare. *
 Art. 22
 2. premio base
 1
 Il premio base ammonta per ogni mille franchi di somma assicurata:
-a)
-per la classe dei fabbricati 1: a 30 centesimi
-b)
-per la classe dei fabbricati 2: a 35 centesimi
-c)
-per la classe dei fabbricati 3: a 50 centesimi
+a) * per la classe dei fabbricati A: a 29 centesimi
+b) * per la classe dei fabbricati B: a 49 centesimi
+c) * …
 2
 Nel premio base è contenuta una tassa di prevenzione di dieci centesimi ogni mille
 franchi di somma assicurata.
 Art. 23
 3. premio addizionale
 1
-Il premio addizionale ammonta per ogni mille franchi di somma assicurata:
-a)
-per la classe di supplemento 1: a 30 centesimi
-b)
-per la classe di supplemento 2: a 60 centesimi
-c)
-per la classe di supplemento 3: a 90 centesimi
+Il premio per il rischio elementare ammonta a 30 centesimi per ogni mille franchi
+di somma assicurata. *
+a) * …
+b) * …
+c) * …
 2
-Qualora un fabbricato sia esposto a diversi rischi d'incendio, esso viene classificato
-secondo il maggiore di questi rischi.
+…*
 3
-Se sia il rischio di incendio, sia quello di danni della natura sono accresciuti, vanno
-riscossi premi addizionali separati per ognuno di questi rischi.
+…*
 4
-I premi addizionali vengono calcolati a partire dalla fine della costruzione.
-Art. 24
-Riduzione dei premi addizionali
-1
-Il premio addizionale viene ridotto:
-a)
-se sono stati presi provvedimenti efficaci per prevenire o combattere i danni;
-b)
-se i locali soggetti a supplemento occupano meno della metà del fabbricato.
-2
-La riduzione massima ammessa dei premi addizionali ammonta all'80 percento. La
-commissione amministrativa disciplina i dettagli.
+…*
+Art. 24 *
+
+…
+
 Art. 25
 
 Premio minimo
@@ -340,16 +323,16 @@ Premio minimo
 1
 Il premio minimo annuo per ogni fattura ammonta a dieci franchi più tassa di bollo
 e tassa per la Cassa per i danni di natura.
-
-6
-
-830.110
 Art. 26
 2. aumento a posteriori e rimborso del premio
 1
 Se modifiche della valutazione o del premio durante l'anno portano a un aumento a
 posteriori o a un rimborso del premio inferiore a dieci franchi, l'importo non viene
 fatturato, rispettivamente rimborsato.
+
+6
+
+830.110
 Art. 27
 Scadenza
 1
@@ -362,11 +345,14 @@ Art. 28
 Premio per l'assicurazione di fabbricati in costruzione
 1
 Il premio per il periodo di costruzione, compresa la tassa di prevenzione, va versato
-a partire dall'inizio dei lavori di costruzione. Esso viene stabilito una volta disponibile la stima ufficiale.
+dall'inizio alla fine dei lavori di costruzione. Esso viene stabilito una volta disponibile la stima ufficiale. La fine dei lavori corrisponde al momento in cui il fabbricato
+può essere consegnato. *
 2
 Esso viene fissato a 2 terzi del valore di assicurazione.
 3
-In caso di un periodo di costruzione superiore a quattro anni l'Assicurazione fabbricati emette una fattura intermedia.
+In caso di un periodo di costruzione superiore a quattro anni, l'Assicurazione fabbricati emette una fattura intermedia. A questo scopo, essa può commissionare una
+perizia all'Ufficio delle stime per stabilire il valore a nuovo e il valore attuale per
+fabbricati in costruzione. *
 4
 Il premio è dovuto da chi è proprietario al momento della stima.
 Art. 29
@@ -375,7 +361,10 @@ Debitore del premio
 La fattura del premio deve essere saldata da chi al momento dell'emissione della
 fattura è proprietario del fabbricato.
 2
-In caso di proprietà per piani, il fabbricato è assicurato obbligatoriamente in blocco.
+Il premio viene fatturato per l'intero fabbricato. *
+3
+In caso di proprietà per piani, la comunione dei proprietari per piani è debitrice del
+premio. *
 
 6. Sinistro
 Art. 30
@@ -383,15 +372,20 @@ Accertamento del danno
 1
 Se almeno la metà di un fabbricato è danneggiata, il danno viene accertato sulla
 base dei resti ancora utilizzabili. Nella valutazione dei resti utilizzabili è determinan te la misura in cui questi potrebbero essere utilizzati per la ricostruzione di un fabbricato dello stesso genere.
+2
+L'Ufficio delle stime sostiene l'Assicurazione fabbricati in caso di sinistri medi e
+gravi. Esso accetta notifiche dall'Assicurazione fabbricati per danni assicurati, le verifica ed elabora i sinistri. L'indennizzo si conforma alle aliquote di compensazione
+per prestazioni dell'Amministrazione cantonale a favore di terzi. *
+
+7
+
+830.110
 Art. 31
 Mancato ripristino e modifica della destinazione
 1
 In caso di sinistro, l'Assicurazione fabbricati può adeguare il valore attuale del fabbricato al deprezzamento, se l'ultima stima risale a più di tre anni prima.
 2
 Un fabbricato è considerato ricostruito all'incirca nelle stesse dimensioni se vengo no ricostruiti almeno i tre quarti della cubatura.
-7
-
-830.110
 Art. 32
 Franchigia generale
 1
@@ -415,11 +409,27 @@ Diritto transitorio
 1
 La suddivisione dei fabbricati in classi di fabbricati e classi di supplemento comprese eventuali riduzioni dei premi addizionali, avvenuta sulla base delle disposizioni esecutive di diritto previgente, rimane valida fino alla prossima stima ufficiale o
 fino alla valutazione del rischio da parte dell'Assicurazione fabbricati.
+Art. 34a *
+
+Regolamentazione transitoria relativa alla revisione parziale del 25
+novembre 2014
+1
+Tutte le fatture dei premi allestite a partire dal 1° gennaio 2015, incluse quelle per
+l'assicurazione per fabbricati in costruzione, vengono calcolate secondo il nuovo regolamento tariffario.
 Art. 35
 Abrogazione del diritto previgente
 1
 La presente ordinanza entra in vigore insieme alla legge concernente l'assicurazio ne fabbricati nel Cantone dei Grigioni del 15 giugno 20101).
+
+1)
+
+8
+
+CSC 830.100; 1° gennaio 2011
+
+830.110
 2
+
 A tale data sono abrogati i seguenti atti normativi:
 a)
 Disposizioni esecutive della legge concernente l'assicurazione fabbricati nel
@@ -435,58 +445,464 @@ Ordinanza concernente la delimitazione fra l'assicurazione fabbricati e l'assicu
 e)
 Ordinanza sulla stima dei danni del 10 dicembre 19706).
 
-1)
 2)
 3)
 4)
 5)
 6)
 
-8
-
-CSC 830.100; 1° gennaio 2011
 AGS 2000, 3894; CSC 830.120
 AGS 1970, 392; CSC 830.200
 AGS 1993, 2915; CSC 830.300
 AGS 1971, CSC 830.400
 AGS 1990, 2420; CSC 830.500
 
+9
+
 830.110
 
 Tabella modifiche - Secondo decisione
 Decisione
 26.10.2010
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+
+10
 
 Entrata in vigore
 01.01.2011
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
 
 Elemento
 atto normativo
+Art. 9 cpv. 4
+Art. 11 cpv. 1
+Art. 11 cpv. 1, c)
+Art. 13 cpv. 1, b)
+Art. 13 cpv. 1, c)
+Art. 16 cpv. 1
+Art. 16 cpv. 1, a)
+Art. 16 cpv. 1, b)
+Art. 16 cpv. 1, c)
+Art. 16 cpv. 2
+Art. 16 cpv. 3
+Art. 17
+Art. 17 cpv. 1
+Art. 18
+Art. 18 cpv. 1
+Art. 18 cpv. 2
+Art. 19
+Art. 20
+Art. 20 cpv. 1
+Art. 20 cpv. 1, a)
+Art. 20 cpv. 1, b)
+Art. 20 cpv. 1, c)
+Art. 20 cpv. 2
+Art. 21 cpv. 1
+Art. 22 cpv. 1, a)
+Art. 22 cpv. 1, b)
+Art. 22 cpv. 1, c)
+Art. 23 cpv. 1
+Art. 23 cpv. 1, a)
+Art. 23 cpv. 1, b)
+Art. 23 cpv. 1, c)
+Art. 23 cpv. 2
+Art. 23 cpv. 3
+Art. 23 cpv. 4
+Art. 24
+Art. 28 cpv. 1
+Art. 28 cpv. 3
+Art. 29 cpv. 2
+Art. 29 cpv. 3
+Art. 30 cpv. 2
+Art. 34a
 
 Cambiamento
 prima versione
+introduzione
+modifica
+modifica
+modifica
+introduzione
+modifica
+abrogazione
+abrogazione
+abrogazione
+abrogazione
+abrogazione
+modifica titolo
+modifica
+modifica titolo
+modifica
+abrogazione
+abrogazione
+modifica titolo
+modifica
+abrogazione
+abrogazione
+abrogazione
+modifica
+modifica
+modifica
+modifica
+abrogazione
+modifica
+abrogazione
+abrogazione
+abrogazione
+abrogazione
+abrogazione
+abrogazione
+abrogazione
+modifica
+modifica
+modifica
+introduzione
+introduzione
+introduzione
 
 Rimando AGS
--
-
-9
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
 
 830.110
 
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
-
-10
+Art. 9 cpv. 4
+Art. 11 cpv. 1
+Art. 11 cpv. 1, c)
+Art. 13 cpv. 1, b)
+Art. 13 cpv. 1, c)
+Art. 16 cpv. 1
+Art. 16 cpv. 1, a)
+Art. 16 cpv. 1, b)
+Art. 16 cpv. 1, c)
+Art. 16 cpv. 2
+Art. 16 cpv. 3
+Art. 17
+Art. 17 cpv. 1
+Art. 18
+Art. 18 cpv. 1
+Art. 18 cpv. 2
+Art. 19
+Art. 20
+Art. 20 cpv. 1
+Art. 20 cpv. 1, a)
+Art. 20 cpv. 1, b)
+Art. 20 cpv. 1, c)
+Art. 20 cpv. 2
+Art. 21 cpv. 1
+Art. 22 cpv. 1, a)
+Art. 22 cpv. 1, b)
+Art. 22 cpv. 1, c)
+Art. 23 cpv. 1
+Art. 23 cpv. 1, a)
+Art. 23 cpv. 1, b)
+Art. 23 cpv. 1, c)
+Art. 23 cpv. 2
+Art. 23 cpv. 3
+Art. 23 cpv. 4
+Art. 24
+Art. 28 cpv. 1
+Art. 28 cpv. 3
+Art. 29 cpv. 2
+Art. 29 cpv. 3
+Art. 30 cpv. 2
+Art. 34a
 
 Decisione
 26.10.2010
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
 
 Entrata in vigore
 01.01.2011
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
 
 Cambiamento
 prima versione
+introduzione
+modifica
+modifica
+modifica
+introduzione
+modifica
+abrogazione
+abrogazione
+abrogazione
+abrogazione
+abrogazione
+modifica titolo
+modifica
+modifica titolo
+modifica
+abrogazione
+abrogazione
+modifica titolo
+modifica
+abrogazione
+abrogazione
+abrogazione
+modifica
+modifica
+modifica
+modifica
+abrogazione
+modifica
+abrogazione
+abrogazione
+abrogazione
+abrogazione
+abrogazione
+abrogazione
+abrogazione
+modifica
+modifica
+modifica
+introduzione
+introduzione
+introduzione
 
 Rimando AGS
--
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+2014-032
+
+11
