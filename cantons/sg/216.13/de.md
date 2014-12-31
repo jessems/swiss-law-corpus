@@ -1,25 +1,25 @@
 ---
 jurisdiction: "SG"
 number: "216.13"
-title: "Gebührentarif der Pädagogischen Hochschule des Kantons St.Gallen"
+title: "Gebührentarif der Pädagogischen Hochschule St.Gallen"
 lang: "de"
-version: "2014-09-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/216.13/versions/1760/show_as_json"
+version: "2015-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/216.13/versions/1935/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15825"
 format: "lexwork"
 ---
 
 216.13
 
-Gebührentarif<br>der Pädagogischen Hochschule des Kantons St.Gallen
+Gebührentarif<br>der Pädagogischen Hochschule St.Gallen\*
 
-vom 16.08.2007 (Stand 01.09.2014)
+vom 16.08.2007 (Stand 01.01.2015)
 
-Der Rat der Pädagogischen Hochschule des Kantons St.Gallen
+Der Rat der Pädagogischen Hochschule St.Gallen
 
 erlässt
 
-gestützt auf Art. 6 und 14 Bst. a des Gesetzes über die Pädagogische Hochschule des Kantons St.Gallen vom 19. April 2006[^1]
+gestützt auf Art. 6 und 14 Bst. a des Gesetzes über die Pädagogische Hochschule St.Gallen vom 19. April 2006[^1]\*
 
 als Gebührentarif:[^2]
 
@@ -27,7 +27,7 @@ als Gebührentarif:[^2]
 
 ###### Art. 1 Geltungsbereich
 
-<sup>1</sup> Der Gebührentarif der Pädagogischen Hochschule des Kantons St.Gallen (im Folgenden: PHSG) regelt die Erhebung:
+<sup>1</sup> Der Gebührentarif der Pädagogischen Hochschule St.Gallen (im Folgenden: PHSG) regelt die Erhebung:\*
 
 - a) von Gebühren bei immatrikulierten Studierenden sowie übrigen Teilnehmenden an Lehrveranstaltungen;
 - b) von Administrativ-, Benützungs- und übrigen Gebühren.
@@ -70,9 +70,7 @@ als Gebührentarif:[^2]
 
 # (4.) IV. Prüfungsgebühren
 
-###### Art. 9 Aufnahmeprüfung Studiengang Kindergarten- und Primarstufe
-
-<sup>1</sup> Die Gebühr für die Aufnahmeprüfung für den Studiengang Kindergarten- und Primarstufe wird bei der Anmeldung erhoben.
+###### Art. 9\* …
 
 ###### Art. 10 Zwischenprüfung und Studienabschluss\*
 
@@ -131,6 +129,10 @@ nGS 42–111
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 42–111 | 16.08.2007 | 01.09.2007 |
+| Erlasstitel | geändert | 2015-066 | 24.06.2015 | 01.01.2015 |
+| Ingress | geändert | 2015-066 | 24.06.2015 | 01.01.2015 |
+| Art. 1, Abs. 1 | geändert | 2015-066 | 24.06.2015 | 01.01.2015 |
+| Art. 9 | aufgehoben | 2015-066 | 24.06.2015 | 01.01.2015 |
 | Art. 10 | Artikeltitel geändert | 2014-063 | 18.06.2014 | 01.09.2014 |
 | Art. 10, Abs. 1 | geändert | 2014-063 | 18.06.2014 | 01.09.2014 |
 | Art. 11 | Artikeltitel geändert | 2014-063 | 18.06.2014 | 01.09.2014 |
@@ -145,9 +147,13 @@ nGS 42–111
 | 18.06.2014 | 01.09.2014 | Art. 10, Abs. 1 | geändert | 2014-063 |
 | 18.06.2014 | 01.09.2014 | Art. 11 | Artikeltitel geändert | 2014-063 |
 | 18.06.2014 | 01.09.2014 | Art. 11, Abs. 1 | geändert | 2014-063 |
+| 24.06.2015 | 01.01.2015 | Erlasstitel | geändert | 2015-066 |
+| 24.06.2015 | 01.01.2015 | Ingress | geändert | 2015-066 |
+| 24.06.2015 | 01.01.2015 | Art. 1, Abs. 1 | geändert | 2015-066 |
+| 24.06.2015 | 01.01.2015 | Art. 9 | aufgehoben | 2015-066 |
 
 [^1]: sGS 216.0.
 [^2]: Von der Regierung genehmigt am 18. September 2007; im Amtsblatt veröffentlicht am 1. Oktober 2007, ABl 2007, 2821 ff.; in Vollzug ab 1. September 2007.
-[^3]: In der Gesetzessammlung nicht veröffentlicht; zu beziehen beim Rektorat der Pädagogischen Hochschule des Kantons St.Gallen, Notkerstrasse 27, 9000 St.Gallen.
+[^3]: In der Gesetzessammlung nicht veröffentlicht; zu beziehen beim Rektorat der Pädagogischen Hochschule St.Gallen, Notkerstrasse 27, 9000 St.Gallen.
 [^4]: sGS 215.15.
 [^5]: nGS 38–71 (sGS 216.13).
