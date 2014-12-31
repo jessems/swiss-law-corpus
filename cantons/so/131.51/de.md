@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "131.51"
 title: "Verordnung über die Harmonisierung amtlicher Register"
 lang: "de"
-version: "2008-09-01"
-source: "https://www.lexfind.ch/tolv/81041/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/81043/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16400"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 131.51
 Verordnung über die Harmonisierung
 amtlicher Register (RegV)
-Vom 12. März 2008 (Stand 1. September 2008)
+Vom 12. März 2008 (Stand 1. Januar 2015)
 
 Der Kantonsrat von Solothurn
 gestützt auf Artikel 71 der Verfassung des Kantons Solothurn vom 8. Juni
@@ -66,7 +66,8 @@ Datenlieferung
 1
 Die Gemeinden übermitteln die Daten des Einwohner-, des Stimm- und
 des Steuerregisters dem Kanton oder den Bundesbehörden unentgeltlich
-in elektronischer Form nach den Vorgaben des zuständigen Departementes oder des Bundes.
+in elektronischer Form nach den Vorgaben des zuständigen Departementes
+oder des Bundes.
 § 5
 Inhalt des Einwohnerregisters
 1
@@ -125,15 +126,15 @@ die physischen Wohnungsnummern auf dem Mietvertrag aufzudrucken.
 § 10
 Bereitstellung der Daten und Datenaustausch bei Umzug
 1
-Die Gemeinden stellen dem zuständigen Bundesamt die Daten der amtlich geführten Personenregister unentgeltlich zur Verfügung.
+Die Gemeinden oder der Kanton stellen dem ersuchenden Bundesamt
+und die Gemeinden der Einwohnerregister- und der Stimmregisterplattform die Daten der amtlich geführten Personenregister unentgeltlich zur
+Verfügung.*
 2
-Sie tauschen die Daten bei Weg- und Zuzügen von Einwohnerinnen und
-Einwohnern direkt mit der Informatik- und Kommunikationsplattform des
-Bundes aus.
+Die Gemeinden tauschen die Daten bei Weg- und Zuzügen von Einwohnerinnen und Einwohnern direkt mit der Informatik- und Kommunikationsplattform des Bundes aus.*
 3
 Datenlieferung und -austausch erfolgen elektronisch und nach den Bestimmungen des Bundesgesetzes über die elektronische Signatur in verschlüsselter Form.
 4
-Der Regierungsrat kann die Gemeinden verpflichten, die Daten ihrer amtlich geführten Personenregister ebenfalls an eine Datenplattform des Kantons zu übermitteln.
+…*
 
 3. Meldepflicht
 § 11
@@ -158,8 +159,7 @@ zu erteilen:
 a)
 Arbeitgeber über die bei ihnen beschäftigten Personen;
 b)
-Vermieter, Vermieterinnen und Liegenschaftsverwaltungen über
-einziehende, ausziehende und wohnhafte Mieterinnen und Mieter;
+Vermieter, Vermieterinnen und Liegenschaftsverwaltungen über einziehende, ausziehende und wohnhafte Mieterinnen und Mieter;
 c)
 Logisgeber über die in ihrem Haushalt wohnenden Personen.
 
@@ -180,3 +180,61 @@ Inkrafttreten am 1. September 2008.
 Publiziert im Amtsblatt vom 23. August 2008.
 
 4
+
+131.51
+* Änderungstabelle - Nach Beschluss
+Beschluss
+05.11.2014
+05.11.2014
+05.11.2014
+
+Inkrafttreten
+01.01.2015
+01.01.2015
+01.01.2015
+
+Element
+§ 10 Abs. 1
+§ 10 Abs. 2
+§ 10 Abs. 4
+
+Änderung
+geändert
+geändert
+aufgehoben
+
+GS Fundstelle
+GS 2014, 60
+GS 2014, 60
+GS 2014, 60
+
+5
+
+131.51
+* Änderungstabelle - Nach Artikel
+Element
+§ 10 Abs. 1
+§ 10 Abs. 2
+§ 10 Abs. 4
+
+6
+
+Beschluss
+05.11.2014
+05.11.2014
+05.11.2014
+
+Inkrafttreten
+01.01.2015
+01.01.2015
+01.01.2015
+
+Änderung
+geändert
+geändert
+aufgehoben
+
+GS Fundstelle
+GS 2014, 60
+GS 2014, 60
+GS 2014, 60
