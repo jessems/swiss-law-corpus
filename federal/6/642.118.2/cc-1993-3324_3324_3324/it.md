@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/3324_3324_3324"
 title: "Ordinanza del DFF del 19 ottobre 1993 sull'imposta alla fonte nel quadro dell'imposta federale diretta (Ordinanza sull'imposta alla fonte, OIFo)"
 short: "OIFo"
 lang: "it"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3324_3324_3324/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3324_3324_3324-20140101-it-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3324_3324_3324/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3324_3324_3324-20150101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ dell’imposta federale diretta
 642.118.2
 
 (Ordinanza sull’imposta alla fonte, OIFo)1
-del 19 ottobre 1993 (Stato 1° gennaio 2014)
+del 19 ottobre 1993 (Stato 1° gennaio 2015)
 
 Il Dipartimento federale delle finanze (DFF),
 visti gli articoli 88 capoverso 4, 90 capoverso 2, 92 capoverso 5,
@@ -396,27 +396,27 @@ Ammontari minimi di riscossione
 
 L’imposta alla fonte non è riscossa se i proventi lordi imponibili non raggiungono
 gli importi stabiliti nel numero 4 dell’appendice.
-Art. 13
+Art. 1316
 
 Provvigione di riscossione
 
-1 Per la sua collaborazione il debitore della prestazione imponibile riceve una prov-
+1 La provvigione di riscossione per il debitore della prestazione imponibile non deve
 
-vigione di riscossione (art. 88 cpv. 4 e 100 cpv. 3 LIFD) la cui aliquota e le cui
-modalità sono fissate dal Cantone; l’aliquota non deve tuttavia essere inferiore al 2
-per cento né superare il 4 per cento dell’ammontare complessivo dell’imposta alla
-fonte; può essere differenziata a seconda della natura e dell’ammontare delle entrate
-imponibili.
+essere inferiore all’1 per cento né superare il 3 per cento dell’ammontare complessivo dell’imposta alla fonte.
 2 L’autorità fiscale competente può ridurre o revocare la provvigione di riscossione
 
-se il debitore della prestazione imponibile viola gli obblighi procedurali.16
+se il debitore della prestazione imponibile viola gli obblighi procedurali.
+3 I Cantoni stabiliscono l’aliquota e le modalità della provvigione di riscossione;
+
+possono graduare la provvigione a seconda della natura e dell’ammontare delle
+entrate imponibili e stabilire un importo massimo per prestazione imponibile.
 
 16
 
 6
 
-Introdotto dal n. I dell’O del DFF del 25 feb. 2013, in vigore dal 1° gen. 2014
-(RU 2013 783).
+Nuovo testo giusta n. I dell’O del DFF del 25 feb. 2013, in vigore dal 1° gen. 2014,
+i cpv. 1 e 3 entrano in vigore il 1° gen. 2015 (RU 2013 783).
 
 Imposta alla fonte
 
@@ -550,13 +550,21 @@ effettuata quando in un anno civile le entrate lorde superano 120 000 franchi.
 3.
 
 L’imposta alla fonte riscossa sull’ammontare lordo delle prestazioni in capitale secondo l’articolo 11 capoverso 1 OIFo è fissata, tenuto conto degli articoli 36, 38 e 204 LIFD, come segue:
-– sui primi
-– sui seguenti
-– sui seguenti
-– sui seguenti
-– sui seguenti
-– sui seguenti
-– sui seguenti
+–
+–
+–
+–
+–
+–
+–
+
+sui primi
+sui seguenti
+sui seguenti
+sui seguenti
+sui seguenti
+sui seguenti
+sui seguenti
 
 25 000 franchi
 25 000 franchi

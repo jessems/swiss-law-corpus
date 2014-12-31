@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/3324_3324_3324"
 title: "Verordnung des EFD vom 19. Oktober 1993 über die Quellensteuer bei der direkten Bundessteuer (Quellensteuerverordnung, QStV)"
 short: "QStV"
 lang: "de"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3324_3324_3324/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3324_3324_3324-20140101-de-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3324_3324_3324/20150101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3324_3324_3324-20150101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung des EFD
 über die Quellensteuer bei der direkten Bundessteuer1
 (Quellensteuerverordnung, QStV)
-vom 19. Oktober 1993 (Stand am 1. Januar 2014)
+vom 19. Oktober 1993 (Stand am 1. Januar 2015)
 
 Das Eidgenössische Finanzdepartement (EFD),
 gestützt auf die Artikel 88 Absatz 4, 90 Absatz 2, 92 Absatz 5, 100 Absatz 3
@@ -402,25 +402,31 @@ Bezugsminima
 
 Die Quellensteuer wird nicht erhoben, wenn die steuerbaren Bruttoeinkünfte weniger
 als die in Ziffer 4 des Anhangs festgelegten Beträge ausmachen.
-Art. 13
+Art. 1316
 
 Bezugsprovision
 
-1 Der Schuldner der steuerbaren Leistung erhält für seine Mitwirkung eine Bezugs-
+1 Die Bezugsprovision für den Schuldner der steuerbaren Leistung beträgt mindestens
 
-provision (Art. 88 Abs. 4 und 100 Abs. 3 DBG), deren Ansatz und Modalitäten der
-Kanton festlegt, jedoch mindestens 2 und höchstens 4 Prozent des gesamten Quellensteuerbetrages; sie kann nach Art und Höhe der steuerbaren Einkünfte abgestuft
-werden.
+1 und höchstens 3 Prozent des gesamten Quellensteuerbetrags.
+2 Die zuständige Steuerbehörde kann die Bezugsprovision kürzen oder streichen,
+
+wenn der Schuldner der steuerbaren Leistung die Verfahrenspflichten verletzt.
+16
 
 6
+
+Fassung gemäss Ziff. I der V des EFD vom 25. Febr. 2013, in Kraft seit 1. Jan. 2014, Abs. 1
+und 3 in Kraft seit 1. Jan. 2015 (AS 2013 783).
 
 Quellensteuerverordnung
 
 642.118.2
 
-2 Die zuständige Steuerbehörde kann die Bezugsprovision kürzen oder streichen,
+3 Die Kantone legen den Ansatz und die Modalitäten der Bezugsprovision fest. Sie
 
-wenn der Schuldner der steuerbaren Leistung die Verfahrenspflichten verletzt.16
+können die Bezugsprovision nach Art und Höhe der steuerbaren Einkünfte abstufen
+sowie einen Höchstbetrag pro steuerbare Leistung festlegen.
 Art. 13a17
 Art. 14
 
@@ -460,11 +466,8 @@ mit dem Kanton aufgrund einheitlicher Berechnungskriterien fest.
 
 Monats bei ihnen eingegangenen Beträgen bis zum Ende des folgenden Monats ab.
 
-16
 17
 
-Eingefügt durch Ziff. I der V des EFD vom 25. Febr. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 783).
 Eingefügt durch Ziff. I der V des EFD vom 13. Mai 2002 (AS 2002 1621). Aufgehoben
 durch Ziff. I der V des EFD vom 25. Febr. 2013, mit Wirkung seit 1. Jan. 2014
 (AS 2013 783).
@@ -558,13 +561,21 @@ erfolgt, wenn die Bruttoeinkünfte in einem Kalenderjahr 120 000 Franken
 
 Die Quellensteuer auf dem Bruttobetrag der Kapitalleistungen nach Artikel 11 Absatz 1 QStV beträgt in Berücksichtigung der Artikel 36, 38 und 204
 DBG:
-– auf den ersten
-– auf den weiteren
-– auf den weiteren
-– auf den weiteren
-– auf den weiteren
-– auf den weiteren
-– auf den weiteren
+–
+–
+–
+–
+–
+–
+–
+
+auf den ersten
+auf den weiteren
+auf den weiteren
+auf den weiteren
+auf den weiteren
+auf den weiteren
+auf den weiteren
 
 25 000 Franken
 25 000 Franken

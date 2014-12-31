@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/3324_3324_3324"
 title: "Ordonnance du DFF du 19 octobre 1993 sur l'imposition à la source dans le cadre de l'impôt fédéral direct (Ordonnance sur l'imposition à la source, OIS)"
 short: "OIS"
 lang: "fr"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3324_3324_3324/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3324_3324_3324-20140101-fr-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3324_3324_3324/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3324_3324_3324-20150101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,14 +17,14 @@ de l’impôt fédéral direct
 642.118.2
 
 (Ordonnance sur l’imposition à la source, OIS)1
-du 19 octobre 1993 (Etat le 1er janvier 2014)
+du 19 octobre 1993 (Etat le 1er janvier 2015)
 
 Le Département fédéral des finances (DFF),
 vu les art. 88, al. 4, 90, al. 2, 92, al. 5, 100, al. 3, et 161, al. 1,
 de la loi fédérale du 14 décembre 19902 sur l’impôt fédéral direct (LIFD);
 vu l’art. 1, let. b, de l’ordonnance du 18 décembre 19913
-sur la délégation d’attributions au Département des finances en matière
-d’impôt fédéral direct,
+sur la délégation d’attributions au Département des finances en matière d’impôt
+fédéral direct,
 arrête:
 
 Section 1
@@ -51,8 +51,7 @@ exerce une activité lucrative;
 
 c.
 
-barème C: couples mariés vivant en ménage commun, dont les deux
-conjoints exercent une activité lucrative;
+barème C: couples mariés vivant en ménage commun, dont les deux conjoints exercent une activité lucrative;
 
 d.
 
@@ -303,8 +302,8 @@ Introduit par le ch. I de l’O du DFF du 25 fév. 2013, en vigueur depuis le 1e
 (RO 2013 783).
 Abrogé par le ch. I de l’O du DFF du 25 fév. 2013, avec effet au 1er janv. 2014
 (RO 2013 783).
-Nouvelle teneur selon le ch. I de l’O du DFF du 23 mars 2001, en vigueur depuis
-le 1er janv. 2001 (RO 2001 1055).
+Nouvelle teneur selon le ch. I de l’O du DFF du 23 mars 2001, en vigueur depuis le
+1er janv. 2001 (RO 2001 1055).
 
 Imposition à la source
 
@@ -400,19 +399,22 @@ Perception minimale
 
 L’impôt à la source n’est pas prélevé lorsque les revenus bruts soumis à l’impôt
 n’atteignent pas les montants fixés au ch. 4 de l’appendice.
-Art. 13
+Art. 1316
 
 Commission de perception
 
-1 Pour sa collaboration, le débiteur de la prestation imposable reçoit une commission
+1 La commission de perception en faveur du débiteur de la prestation imposable se
 
-de perception (art. 88, al. 4, et 100, al. 3, LIFD) dont le taux et les modalités sont
-fixés par les cantons, mais qui ne peut toutefois être inférieure à 2 % ni excéder 4 %
-du montant de l’impôt à la source perçu; son taux peut être échelonné en fonction de
-la nature et du montant des recettes imposables.
+situe entre 1 % au moins et 3 % au maximum du montant de l’impôt à la source
+perçu.
 2 L’autorité fiscale compétente peut réduire ou supprimer la commission de percep-
 
-tion si le débiteur de la prestation imposable viole les obligations de procédure.16
+tion si le débiteur de la prestation imposable viole les obligations de procédure.
+3 Les cantons fixent le taux et les modalités de la commission de perception. Ils
+
+peuvent échelonner la commission de perception en fonction de la nature et du
+montant des recettes imposables ainsi que fixer une limite supérieure en francs pour
+chaque prestation imposable.
 Art. 13a17
 Art. 14
 
@@ -424,16 +426,13 @@ la source conformément aux barèmes et aux instructions en vigueur dans le cant
 où il a son domicile, son siège ou son établissement stable et doit le verser à ce
 même canton. Si l’impôt ne lui revient pas selon l’art. 107 LIFD, le canton qui l’a
 encaissé le rétrocède au canton concerné.
-2 En accord avec les cantons concernés, le débiteur de la prestation imposable peut
-
-dans les cas se rapportant à l’alinéa premier, deuxième phrase, retenir l’impôt à la
 16
 17
 
 6
 
-Introduit par le ch. I de l’O du DFF du 25 fév. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 783).
+Nouvelle teneur selon le ch. I de l’O du DFF du 25 fév. 2013, en vigueur depuis le
+1er janv. 2014, les al. 1 et 3 depuis le 1er janv. 2015 (RO 2013 783).
 Introduit par le ch. I de l’O du DFF du 13 mai 2002 (RO 2002 1621). Abrogé par le ch. I
 de l’O du DFF du 25 fév. 2013, avec effet au 1er janv. 2014 (RO 2013 783).
 
@@ -441,6 +440,9 @@ Imposition à la source
 
 642.118.2
 
+2 En accord avec les cantons concernés, le débiteur de la prestation imposable peut
+
+dans les cas se rapportant à l’alinéa premier, deuxième phrase, retenir l’impôt à la
 source en appliquant directement les tarifs du canton compétent et verser ensuite la
 retenue directement à ce canton.
 Art. 15
@@ -485,26 +487,24 @@ Base d’imposition
 
 L’impôt est prélevé sur la base du salaire brut déclaré par l’employeur à la caisse de
 compensation AVS.
+
+18
+
+Introduite par le ch. 1 de l’annexe à l’O du 6 sept. 2006 sur le travail au noir, en vigueur
+depuis le 1er janv. 2008 (RO 2007 373).
+
+7
+
+642.118.2
 Art. 17c
+
+Impôts
 
 Paiement de l’impôt à la source par l’employeur
 
 1 Les dispositions du règlement du 31 octobre 1947 sur l’assurance-vieillesse et
 
 survivants19 relatives à la procédure simplifiée s’appliquent par analogie au
-18
-19
-
-Introduite par le ch. 1 de l’annexe à l’O du 6 sept. 2006 sur le travail au noir, en vigueur
-depuis le 1er janv. 2008 (RO 2007 373).
-RS 831.101
-
-7
-
-642.118.2
-
-Impôts
-
 décompte et au versement de l’impôt à la source à la caisse de compensation AVS
 compétente.
 2 Si, après sommation de la caisse de compensation AVS, l’employeur ne verse pas
@@ -530,10 +530,12 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1995.
 
+19
 20
 
 8
 
+RS 831.101
 Abrogé par le ch. I de l’O du DFF du 25 fév. 2013, avec effet au 1er janv. 2014
 (RO 2013 783).
 
@@ -561,13 +563,21 @@ lorsque le revenu brut dépasse 120 000 francs au cours d’une année civile.
 L’impôt à la source sur le montant brut de la prestation en capital selon
 l’art. 11, al. 1, OIS est calculé selon le barème suivant compte tenu des
 art. 36, 38 et 204 LIFD:
-– sur les premiers
-– sur les
-– sur les
-– sur les
-– sur les
-– sur les
-– sur les
+–
+–
+–
+–
+–
+–
+–
+
+sur les premiers
+sur les
+sur les
+sur les
+sur les
+sur les
+sur les
 
 25 000 francs
 25 000 francs suivants
@@ -589,19 +599,16 @@ L’impôt à la source sur les prestations en capital supérieures à 900 000
 francs s’élève uniformément à 2,30 % du montant brut.
 4.
 
-21
-
 L’impôt à la source n’est pas prélevé conformément à l’art. 12 OIS, lorsque
 les revenus bruts imposables sont inférieurs à:
-– pour les artistes, sportifs et
-conférenciers (art. 92 LIFD)
-
-300 fr.
+– pour les artistes, sportifs et conférenciers 300 fr.
+(art. 92 LIFD)
 au total par débiteur de la
 prestation imposable;
 
-– pour les administrateurs
-(art. 93 LIFD)
+21
+
+– pour les administrateurs (art. 93 LIFD)
 
 300 fr.
 par année civile;
@@ -617,9 +624,9 @@ par année civile;
 1000 fr.
 par année civile.
 
-Introduit par le ch. I du l’O du DFF du 2 aoùt 1994 (RO 1994 1788). Mis à jour selon
-le ch. I des O du DFF du 28 sept. 2010 (RO 2010 4481), du 18 août 2011 (RO 2011 4329)
-et le ch. II de l’O du 25 fév. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 783).
+Introduit par le ch. I du l’O du DFF du 2 aoùt 1994 (RO 1994 1788). Mis à jour selon le
+ch. I des O du DFF du 28 sept. 2010 (RO 2010 4481), du 18 août 2011 (RO 2011 4329) et
+le ch. II de l’O du 25 fév. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 783).
 
 9
 
