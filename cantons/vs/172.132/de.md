@@ -1,461 +1,335 @@
 ---
 jurisdiction: "VS"
 number: "172.132"
-title: "Reglement für eine Ruhegehaltsordnung der Magistraten der Exekutive, der Justiz und der Staatsanwaltschaft"
+title: "Reglement über die Ruhegehaltsordnung der Magistraten"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/97678/de"
+version: "2015-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/172.132/versions/1609/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19174"
-format: "pdf"
+format: "lexwork"
 ---
 
 172.132
--1-
 
-Reglement
-für eine Ruhegehaltsordnung der Magistraten der
-Exekutive, der Justiz und der Staatsanwaltschaft
-vom 30. März 1979
+Reglement<br>über die Ruhegehaltsordnung der Magistraten \*
+
+vom 30.03.1979 (Stand 01.01.2015)
+
 Der Grosse Rat des Kantons Wallis
-erwägend, dass es gerechtfertigt ist, die Bestimmungen über die Pensionen an
-die Mitglieder des Staatsrates, des Kantonsgerichtes, des kantonalen
-Verwaltungsgerichtes,
-den
-Staatskanzler,
-die
-Mitglieder
-der
-Staatsanwaltschaft und der Bezirksgerichte anzupassen und am früheren
-Wortlaut einige Änderungen vorzunehmen.
-eingesehen den Artikel 44, Ziffer 12, der Kantonsverfassung vom 2. März
-1907;
+
+erwägend, dass es gerechtfertigt ist, die Bestimmungen über die Pensionen an die Mitglieder des Staatsrates, des Kantonsgerichtes, des kantonalen Verwaltungsgerichtes, den Staatskanzler, die Mitglieder der Staatsanwaltschaft und der Bezirksgerichte anzupassen und am früheren Wortlaut einige Änderungen vorzunehmen;
+
+eingesehen den Artikel 44 Absatz 1 Buchstabe l der Kantonsverfassung;
+
 auf Vorschlag des Staatsrates,
+
 beschliesst:
 
-1. Allgemeines
-Art. 1 1
+# 1 Allgemeines
 
-Geltungsbereich
+###### Art. 1 Geltungsbereich
 
-1
+<sup>1</sup> Das vorliegende Reglement ist anwendbar auf die Mitglieder des Staatsrates, welche weiterhin der Ruhegehaltsordnung gemäss Artikel 3 Absatz 2 des Gesetzes über die berufliche Vorsorge der Magistraten vom 23. Juni 1999 unterstehen. \*
 
-Die vorliegende Ruhegehaltsordnung ist für die Mitglieder des Staatsrates
-anwendbar. Sie findet ebenfalls Anwendung auf Magistraten der Justiz und
-der Staatsanwaltschaft und den Staatskanzler, die am 1. Januar 2000 im Amt
-sind, das erfüllte 50. Altersjahr erreicht haben oder zwölf Dienstjahre
-(Kantonsrichter) bzw. 16 Dienstjahre (andere Magistraten) aufweisen.
-2
-Aufgehoben
-Art. 2
-Gedeckte Risiken
-Im Rahmen der in Artikel 3 ff. dieser Ruhegehaltsordnung vorgesehenen
-Bestimmungen sind die wirtschaftlichen Folgen versichert, die durch die
-Nicht-Wiederwahl, die Demission, den Rücktritt aus Altersgründen, im
-folgenden "Rücktritt" genannt, die Invalidität und den Tod entstehen können.
-Art. 2bis 1 Gleichstellung
-Im vorliegenden Reglement gilt jede Bezeichnung der Person oder der
-Funktion in gleicher Weise für Mann und Frau.
-Art. 2ter 2 Eingetragene Partnerschaften
-Die Person, die durch eine eingetragene Partnerschaft im Sinne des
-Bundesgesetzes über die eingetragene Partnerschaft gleichgeschlechtlicher
-Paare vom 18. Juni 2004 gebunden ist, wird einem Ehegatten gleichgestellt.
+<sup>2</sup> … \*
 
-172.132
--2-
+###### Art. 2 Gedeckte Risiken
 
-2. Voraussetzungen für die Gewährung einer Pension
-Art. 3
-Anspruch auf eine Pension bei Demission oder Rücktritt
-1
-Die Mitglieder des Staatsrates, die von ihrem Amt demissionieren, haben
-Anspruch auf eine Pension, falls sie während acht Jahren der kantonalen
-Exekutive angehört haben.
-2
-Für die Magistraten der Justiz, der Staatsanwaltschaft und den Staatskanzler
-entspricht das Pensionsalter jenem der AHV. Falls sie ihr Amt früher
-verlassen, haben sie Anspruch auf eine Pension, sofern sie 12 Jahre Mitglied
-des Kantonsgerichtes oder des kantonalen Verwaltungsgerichtes bzw. 16
-Jahre Staatsanwalt, Staatskanzler oder Instruktionsrichter waren.
-Art. 4
-Anspruch auf eine Pension bei Nicht-Wiederwahl
-Der Magistrat, der nicht wiedergewählt wird, hat ungeachtet der Dauer seiner
-Amtstätigkeit Anspruch auf eine Pension.
-Art. 5
-Anspruch auf eine Pension bei Invalidität
-Der Magistrat hat bei Invalidität Anspruch auf eine Pension, sofern diese
-durch einen vom Staatsrat bestimmten Vertrauensarzt bestätigt wird.
-Art. 6 1
+<sup>1</sup> Im Rahmen der in Artikel 3 ff. dieser Ruhegehaltsordnung vorgesehenen Bestimmungen sind die wirtschaftlichen Folgen versichert, die durch die Nicht-Wiederwahl, die Demission, den Rücktritt aus Altersgründen (nachfolgend: Rücktritt), die Invalidität und den Tod entstehen können.
 
-Anspruch auf eine Pension beim Tod
+###### Art. 2a \* Gleichstellung
 
-1
+<sup>1</sup> Im vorliegenden Reglement gilt jede Bezeichnung der Person oder der Funktion in gleicher Weise für Mann und Frau.
 
-Beim Tod des im Amt stehenden oder pensionierten Magistraten hat der
-überlebende Ehegatte Anrecht auf eine Pension. Die Waisen im Sinne der
-Vorsorgekasse für das Personal des Staates Wallis haben ebenfalls Anspruch
-auf eine Pension.
-2
-Der Anspruch des überlebenden Ehegatten erlischt bei dessen
-Wiederverheiratung.
-3
-Anspruch auf Waisenrente besteht bis zum erfüllten 18. Altersjahr. Sie wird
-jedoch bis zum erfüllten 25. Altersjahr ausgerichtet, falls das Kind einem
-Studium obliegt, in einer Berufslehre steht oder infolge Gebrechlichkeit
-arbeitsunfähig ist.
-4
-Aufgehoben.
-Art. 7
-Beginn des Anspruchs auf eine Pension
-1
-Für die Magistraten beginnt der Anspruch auf eine Pension an dem Tag, da
-er keinerlei Gehalt mehr bezieht.
-2
-Für die Hinterbliebenen beginnt der Anspruch auf eine Pension an dem Tag,
-da der Magistrat kein Gehalt oder keine Pension mehr bezieht.
-Art. 8
-Unabtretbarkeit
-Die Pension ist persönlich und unabtretbar.
+###### Art. 2b \* Eingetragene Partnerschaften
 
-172.132
--3-
+<sup>1</sup> Die Person, die durch eine eingetragene Partnerschaft im Sinne des Bundesgesetzes über die eingetragene Partnerschaft gleichgeschlechtlicher Paare vom 18. Juni 2004 gebunden ist, wird einem Ehegatten gleichgestellt.
 
-3. Höhe der Leistungen
-Art. 9 1
+# 2 Voraussetzungen für die Gewährung einer Pension
 
-Berechnungsgrundlagen für die Pensionen
+###### Art. 3 \* …
 
-1
+###### Art. 4 Anspruch auf eine Pension bei Nicht-Wiederwahl
 
-Das massgebende Gehalt entspricht dem jährlichen Grundgehalt mit
-Ausnahme der Präsidialentschädigung.
-2
-Das versicherte Gehalt entspricht dem letzten massgebenden Gehalt,
-abzüglich eines Koordinationssatzes von 15% für die Magistraten der Justiz
-und der Staatsanwaltschaft sowie den Staatskanzler, und eines
-Koordinationsabzuges in der Höhe der maximalen einfachen AHV-Altersrente
-für die Mitglieder des Staatsrates.
-3
-Der Betrag der auszurichtenden Pension richtet sich nach der Höhe des
-massgebenden Gehalts sowie der Amtsdauer.
-4
-Zur Berechnung der Amtsdauer werden die in der Walliser Magistratur
-absolvierten
-Amtsjahre
-zusammengezählt,
-soweit
-keinerlei
-Freizügigkeits-Forderungen bewilligt wurden.
-Art. 10 1 Pensionsskala
-Sind die Voraussetzungen für den Bezug einer Pension erfüllt, werden die
-Leistungen wie folgt festgelegt:
-1. Bei Rücktritt, Demission oder Nicht-Wiederwahl:
-1. Staatsrat
-2. übrige Magistraten
-in Prozent des
-in Prozent des
-Im Verlaufe des
-versicherten Gehaltes versicherten Gehaltes
-1. Dienstjahres
-30
-30
-2.
-30
-30
-3.
-35
-35
-4.
-40
-40
-5.
-42,5
-42
-6.
-45
-44
-7.
-47,5
-46
-8.
-50
-48
-9.
-52,5
-50
-10.
-55
-52
-11.
-57,5
-54
-12.
-60 Maximum
-56
-13.
--57
-14.
--58
-15.
--59
-16.
--60 Maximum
-Entsteht bei der Demission eines Magistraten der Justiz, der
-Staatsanwaltschaft und des Staatskanzlers der Anspruch auf eine Pension vor
-Erfüllen des 60. Altersjahres, wird der Betrag der Pension für jedes volle oder
+<sup>1</sup> Der Magistrat, der nicht wiedergewählt wird, hat ungeachtet der Dauer seiner Amtstätigkeit Anspruch auf eine Pension.
 
-172.132
--4-
+###### Art. 5 Anspruch auf eine Pension bei Invalidität
 
-angefangene Jahr der Differenz zwischen dem Alter des Bezugsberechtigten
-beim Beginn des Anspruchs auf eine Pension und seinem 60. Altersjahr um
-2% gekürzt. Im Falle des Rücktritts oder Nicht-Wiederwahl eines Mitglieds
-des Staatsrates vor Erfüllen des 58 Altersjahres wird der Betrag der Pension
-für jedes Jahr oder jeden Bruchteil eines Jahres zwischen dem Alter des
-Begünstigten bei Beginn des Pensionsanspruches und dem 58. Altersjahr um
-zwei Prozent vermindert.
-2. Bei Invalidität wird die Pension zu jenem Ansatz berechnet, auf den der Magistrat Anspruch
-gehabt hätte, falls er bis zur Erreichung der durch die AHV festgesetzten Altersgrenze im
-Amt geblieben wäre. Bei Teilinvalidität wird die Pension im Verhältnis zur verbleibenden
-Arbeitsfähigkeit gekürzt.
-3. Im Todesfall
-- entspricht die Pension des überlebenden Ehegatten 36% des versicherten Gehaltes des
-Magistraten;
-- hat jedes Waisenkind Anspruch auf eine Pension im Betrage von 10% des versicherten
-Gehaltes. Beim Tod des Vaters und der Mutter werden diese Leistungen verdoppelt.
-Art. 11 2
+<sup>1</sup> Der Magistrat hat bei Invalidität Anspruch auf eine Pension, sofern diese durch einen vom Staatsrat bestimmten Vertrauensarzt bestätigt wird.
 
-Anpassung der Pensionen
+###### Art. 6 Anspruch auf eine Pension beim Tod
 
-1
+<sup>1</sup> Im Todesfall eines im Amt stehenden oder pensionierten Magistraten hat der überlebende Ehegatte Anspruch auf eine Pension. Die Waisen, welche die Kriterien der PKWAL erfüllen, haben ebenfalls Anspruch auf eine Pension. \*
 
-Die Anpassung der laufenden Renten an die Teuerung wird vom Grossen Rat
-auf Vorschlag des Staatsrates im Rahmen des Voranschlages des Staates
-beschlossen.
-2
-Bei den Beschlüssen über die Teuerungsanpassung wird insbesondere der
-finanziellen Situation des Staates Rechnung getragen.
-3
-Diese Beschlüsse werden in den Jahresberichten der Ruhegehaltsordnung
-erläutert.
-Art. 12 1
+<sup>2</sup> Der Anspruch des überlebenden Ehegatten erlischt bei dessen Wiederverheiratung. \*
 
-Begrenzung bei Zusammentreffen mit anderen Einkünften
+<sup>3</sup> Anspruch auf Waisenrente besteht bis zum erfüllten 18. Altersjahr. Sie wird jedoch bis zum erfüllten 25. Altersjahr ausgerichtet, falls das Kind einem Studium obliegt, in einer Berufslehre steht oder infolge Gebrechlichkeit arbeitsunfähig ist.
 
-1
+<sup>4</sup> … \*
 
-Falls der Betrag der dem Magistraten zustehenden Pension (inkl.
-Teuerungszulage) zusammen mit dem Einkommen aus einer Erwerbstätigkeit,
-einer AHV-IV-Rente, einer Rente der Militärversicherung, einer Rente der
-SUVA oder einer Leistung einer privaten Versicherung, an die der Staat
-Beiträge geleistet hat, den Betrag des massgebenden Gehalts des
-entsprechenden Amtes übersteigt, wird sie entsprechend gekürzt. Der Rentner
-ist gehalten, die kantonale Steuerverwaltung zu ermächtigen, der zuständigen
-Abteilung alle für die Berechnung der Pension benötigten Elemente zur
-Verfügung zu stellen.
-2
-Der Gesamtbetrag der Leistungen, der an den überlebenden Ehegatten und an
-die Waisen ausgerichtet wird, darf 60 % des massgebenden Gehalts nicht
-überschreiten.
-Art. 13 1
-1
+###### Art. 7 Beginn des Anspruchs auf eine Pension
 
-Freizügigkeit
+<sup>1</sup> Für die Magistraten beginnt der Anspruch auf eine Pension an dem Tag, da er keinerlei Gehalt mehr bezieht.
 
-Tritt ein Magistrat zurück, ohne dass er Anspruch auf eine Pension hat, so
-erhält er eine Freizügigkeitsleistung.
-2
-Der Betrag der Freizügigkeitsleistung entspricht dem Barwert der Altersrente
-und der ihm zustehenden Rente des Ehegatten, die bei Aufgabe des
-Amtsverhältnisses erworben ist. Dieser Barwert wird berechnet, indem der
-Ansatz gemäss Beilage zur Verordnung über die berufliche Vorsorge der
+<sup>2</sup> Für die Hinterbliebenen beginnt der Anspruch auf eine Pension an dem Tag, da der Magistrat kein Gehalt oder keine Pension mehr bezieht.
 
-172.132
--5Magistraten der Exekutive, der Justiz und der Staatsanwaltschaft vom 13.
-Oktober 1999, der dem Alter im Zeitpunkt der Aufgabe des Amtsverhältnisses
-entspricht, mit dem letzten versicherten Gehalt und mit der Anzahl der
-Amtsjahre multipliziert wird. Bruchteile eines Jahres werden pro rata temporis
-berücksichtigt.
-3
-Vorbehalten bleiben die Veränderungen der Freizügigkeitsleistung im Sinne
-der Artikel 17bis und 17ter.
-Art. 13bis 2
+###### Art. 8 Unabtretbarkeit
 
-Zahlung und Art der Leistungen
+<sup>1</sup> Die Pension ist persönlich und unabtretbar.
 
-1
+# 3 Höhe der Leistungen
 
-Die Leistungen der Ruhegehaltsordnung sind wie folgt zahlbar:
-a) Die Renten: monatlich am Ende jeden Monats,
-b) Die Kapitalleistungen: innert 30 Tagen nach ihrer Fälligkeit, frühestens
-aber nachdem die Berechtigten sicher bekannt sind.
-2
-Grundsätzlich werden die Pensionsleistungen in Form von Renten
-ausbezahlt; allerdings kann der Magistrat im Maximum einen Viertel seines
-minimalen BVG-Altersguthabens in Form einer Kapitalleistung verlangen.
-3
-Diese Wahl muss mindestens sechs Monate vor Beginn des
-Leistungsanspruchs schriftlich mitgeteilt werden.
-4
-Falls der Magistrat verheiratet ist, ist die Zahlung einer Kapitalleistung nur
-möglich, wenn der Ehegatte sein schriftliches Einverständnis gibt.
-5
-Bei Zahlung eines Teils der Pension in Kapitalform wird die Rente im
-Verhältnis zwischen dem Kapital und dem Betrag der Freizügigkeitsleistung
-am letzten Tag der Magistratentätigkeit gekürzt.
+###### Art. 9 \* Berechnungsgrundlagen für die Pensionen
 
-4. Deckung der Ausgaben
-Art. 14
-Übernahme durch den Staat
-Die zur Zahlung der Pensionen nötigen Aufwendungen gehen zulasten des
-Budgets des Staates.
-Art. 15 1
+<sup>1</sup> Das massgebende Gehalt entspricht dem jährlichen Grundgehalt, dreizehnter Monatslohn und Präsidialentschädigung nicht inbegriffen. \*
 
-Beiträge der Magistraten
+<sup>2</sup> Das versicherte Gehalt entspricht dem letzten massgebenden Gehalt, abzüglich eines Koordinationsbetrags in Höhe der maximalen einfachen AHV-Altersrente. \*
 
-1
+<sup>3</sup> Der Betrag der auszurichtenden Pension richtet sich nach der Höhe des massgebenden Gehalts sowie der Amtsdauer.
 
-Das beitragspflichtige Gehalt, auf dem die Beiträge berechnet werden,
-entspricht dem massgebenden Gehalt, abzüglich des in Artikel 9 vorgesehenen
-Koordinationssatzes beziehungsweise Koordinationsbetrages.
-2
-Die Beiträge der Mitglieder des Staatsrates werden auf 9,4 % des
-beitragspflichtigen Gehalts festgelegt.
-3
-Die Beiträge der anderen Magistraten werden auf 8,4 % des
-beitragspflichtigen Gehalts festgelegt.
+<sup>4</sup> Zur Berechnung der Amtsdauer werden die in der Eigenschaft als Mitglied des Staatsrates absolvierten Amtsjahre addiert, soweit keinerlei Freizügigkeits-Forderungen und keine Entschädigungen gewährt wurden. \*
 
-5. Organisation und verschiedene Bestimmungen
-Art. 16 2 Anwendung und Verwaltung
-Das mit den Finanzen beauftragte Departement wird mit der Anwendung des
-vorliegenden Reglements beauftragt; es kann die Verwaltung der
-Ruhegehaltsordnung ganz oder teilweise der Direktion der Vorsorgekasse für
-das Personal des Staates Wallis übertragen (VPSW).
+###### Art. 10 Pensionsskala
 
-172.132
--62
+<sup>1</sup> Sind die Voraussetzungen für den Bezug einer Pension erfüllt, werden die Leistungen wie folgt festgelegt:
 
-Art. 17
-Beschwerderecht
-Streitigkeiten im Zusammenhang mit der Anwendung der Bestimmungen über
-die Ruhegehaltsordnung fallen in die Zuständigkeit des Kantonsgerichts,
-Abteilung für Sozialversicherungen.
-Art. 17bis 1
+- a) \* bei Demission, Rücktritt oder Nicht-Wiederwahl:
+  -  im Verlaufe des 1. Dienstjahres
+  -  im Verlaufe des 2. Dienstjahres
+  -  im Verlaufe des 3. Dienstjahres
+  -  im Verlaufe des 4. Dienstjahres
+  -  im Verlaufe des 5. Dienstjahres
+  -  im Verlaufe des 6. Dienstjahres
+  -  im Verlaufe des 7. Dienstjahres
+  -  im Verlaufe des 8. Dienstjahres
+  -  im Verlaufe des 9. Dienstjahres
+  -  im Verlaufe des 10. Dienstjahres
+  -  im Verlaufe des 11. Dienstjahres
+  -  im Verlaufe des 12. Dienstjahres
+- b) bei Invalidität wird die Pension zu jenem Ansatz berechnet, auf den der Magistrat Anspruch gehabt hätte, falls er bis zur Erreichung der durch die AHV festgesetzten Altersgrenze im Amt geblieben wäre. Bei Teilinvalidität wird die Pension im Verhältnis zur verbleibenden Arbeitsfähigkeit gekürzt;
+- c) im Todesfall:
+  -  entspricht die Pension des überlebenden Ehegatten 36 Prozent des versicherten Gehalts beziehungsweise 60 Prozent der Pension des Magistraten,
+  -  hat jedes Waisenkind Anspruch auf eine Pension in Höhe von 10 Prozent des versicherten Gehalts beziehungsweise 16 Prozent der Pension des Magistraten. Beim Tod des Vaters und der Mutter werden diese Leistungen verdoppelt.
 
-Übertragung der Freizügigkeitsleistung bei Ehescheidung
+###### Art. 11 \* Anpassung der Pensionen
 
-1
+<sup>1</sup> Die Anpassung der laufenden Renten an die Teuerung wird vom Grossen Rat auf Vorschlag des Staatsrates im Rahmen des Voranschlages des Staates beschlossen.
 
-Bei Ehescheidung kann das Gericht entscheiden, dass ein Teil der während
-der Ehedauer vom Magistraten erworbenen Freizügigkeitsleistung an die
-Vorsorgeeinrichtung des Ehegatten überwiesen wird.
-2
-In einem solchen Fall werden die versicherten Leistungen im gleichen
-Verhältnis gekürzt wie die Freizügigkeitsleistung vermindert wurde.
-Massgebend sind diesbezüglich im Falle der Demission, des Rücktritts oder
-der Nicht-Wiederwahl die Verhältnisse zum Zeitpunkt der Beendigung des
-Amtsverhältnisses. Bei Invalidität oder Todesfall werden die theoretischen
-Verhältnisse beim ordentlichen Alter zum Zeitpunkt der Entstehung des
-Anspruchs auf eine ordentliche AHV-Altersrente berücksichtigt.
-3
-Der Magistrat kann die übertragene Freizügigkeitsleistung wieder ganz oder
-teilweise einkaufen. Der Einkauf erfolgt auf der Grundlage der
-zurückgekauften Freizügigkeitsleistung oder des entsprechenden Anteils,
-zuzüglich eines Verzugszinses zu jenem Satz, welcher der Bundesrat für die
-Zahlung von Leistungen festlegt.
-4
-Der Einkauf bezweckt die Erhöhung der versicherten Leistungen nach dem
-umgekehrten System von Absatz 2 vorstehend, der für die Kürzung der
-Leistungen gilt.
-Art. 17ter 1,2
+<sup>2</sup> Bei den Beschlüssen über die Teuerungsanpassung wird insbesondere der finanziellen Situation des Staates Rechnung getragen.
 
-Wohneigentumsförderung
+<sup>3</sup> Diese Beschlüsse werden in den Jahresberichten der Ruhegehaltsordnung erläutert.
 
-1
+###### Art. 12 \* Begrenzung bei Zusammentreffen mit anderen Einkünften
 
-Die Bundesbestimmungen über die Wohneigentumsförderung mit Mitteln
-der beruflichen Vorsorge finden auf die Magistraten Anwendung.
-2
-Im Falle einer vorzeitigen Auszahlung oder der Pfandverwertung werden die
-versicherten Leistungen nach den gleichen Grundsätzen gekürzt wie bei der
-Übertragung der Freizügigkeitsleistung bei Ehescheidung gemäss Artikel
-17bis, Absatz 2.
-3
-Der Magistrat kann den Vorbezug ganz oder teilweise zurückzahlen. Die
-Rückzahlung erfolgt auf der Grundlage des vorbezogenen Betrages zuzüglich
-eines Verzugszinses ab dem Zeitpunkt des Vorbezuges zu jenem Satz, den der
-Bundesrat für die Zahlung dieser Leistung festlegt.
-4
-Die Rückzahlung bezweckt die Erhöhung der versicherten Leistungen nach
-dem gleichen System, wie in Artikel 17bis Absatz 4 für den Rückkauf von
-Freizügigkeitsleistungen, die bei Ehescheidung übertragen werden,
-vorgesehen wurde.
-5
-Im
-Übrigen
-sind
-die
-Bestimmungen
-der
-VPSW
-zur
-Wohneigentumsförderung analog anwendbar.
-Art. 17quater 2
-Verzugszins
-Für jeden Rückstand bei der Bezahlung der von den Magistraten, vom
-Arbeitgeber oder von der Ruhegehaltsordnung geschuldeten Beträge beträgt
+<sup>1</sup> Falls der Betrag der dem Magistraten zustehenden Pension (inkl. Teuerungszulage) zusammen mit dem Einkommen aus einer Erwerbstätigkeit, einer AHV/IV-Rente, einer Rente der Militärversicherung, der Suva oder einer anderen Versicherung, an die der Staat Beiträge geleistet hat, den Betrag des Gehalts des Amtes (einschliesslich 13. Monatslohn) übersteigt, wird die Pension entsprechend gekürzt. \*
 
-172.132
--7der anwendbare Zinssatz fünf Prozent pro Jahr ab Fälligkeit. Der auch die
-Freizügigkeitsleistungen anwendbare Verzugszins entspricht jedoch jenem
-Zinssatz, der diesbezüglich durch den Bundesrat festgesetzt wird.
-Art. 17quinquies 2
-Verjährung
-Die Bestimmungen von Artikel 41 BVG zur Verjährung sind anwendbar.
+<sup>2</sup> Falls der Pensionierte eine Kapitalleistung von einer Versicherung erhalten hat, an die der Staat Beiträge geleistet hat, wird dieses Kapital ebenfalls bis zur jährlichen Rente, welche diesem entspricht, berücksichtigt. \*
 
-6. Schlussbestimmungen
-Art. 18
-Übergangsbestimmungen
-Die bei Inkrafttreten dieses Reglementes ausgerichteten Pensionen bleiben
-unverändert. Die Bestimmungen des Artikels 12 Absatz 1, sind jedoch ab
-sofort anwendbar.
-Art. 19
-Aufhebungsklausel
-Mit Inkrafttreten dieses Reglementes, wird jenes vom 13. November 1968
-über die Ruhegehälter der Magistraten der Exekutive, der Justiz und der
-Staatsanwaltschaft ausser Kraft gesetzt.
-Art. 20
-Inkraftsetzung
-Die vorliegende Ruhegehaltsordnung tritt am 1. Januar 1980 ohne
-Rückwirkung in Kraft.
-So angenommen im Grossen Rat zu Sitten, am 30. März 1979.
-Der Präsident des Grossen Rates: W. Ferrez
-Die Schriftführer: M.-J. de Torrenté, B. Bumann
-Titel und Änderungen
-R für eine Ruhegehaltsordnung der
-Magistraten der Exekutive, der Justiz und
-der Staatsanwaltschaft vom 30. März 1979
-1
-Änderung vom 13. Oktober 1999: n.: Art.
-2bis, 17bis, 17ter; n.W. Art. 1, 6, 9, 10, 12, 13,
-15
-2
-Änderung vom 11. März 2008: n.: Art. 2ter,
-13bis, 17quater, 17quinquies; n.W.: Art. 11,
-16, 17, 17ter
-a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut
+<sup>3</sup> Der Pensionierte ist gehalten, die kantonale Steuerverwaltung zu ermächtigen, dem zuständigen Organ alle für die Berechnung der Pension benötigten Elemente zur Verfügung zu stellen.
 
-Powered by TCPDF (www.tcpdf.org)
+<sup>4</sup> Der Gesamtbetrag der Leistungen, der an den überlebenden Ehegatten und an die Waisen ausgerichtet wird, darf 60 Prozent des Gehalts des Amtes nicht überschreiten.
 
-Veröffentlichung
-GS/VS 1979, 175
+###### Art. 13 \* …
 
-Inkrafftreten
-1.1.1980
+###### Art. 13a \* Zahlung und Art der Leistungen
 
-GS/VS 1999, 159
+<sup>1</sup> Die Leistungen der Ruhegehaltsordnung sind wie folgt zahlbar:
 
-1.1.2000
+- a) \* die Renten: monatlich am Ende jeden Monats;
+- b) \* die Entschädigungen: innert dreissig Tagen nach Beendigung der Funktion des Magistraten.
 
-Abl. Nr. 14/2008
+<sup>2</sup> … \*
 
-1.1.2008
+<sup>3</sup> … \*
+
+<sup>4</sup> … \*
+
+<sup>5</sup> … \*
+
+# 4 … \*
+
+###### Art. 14 \* …
+
+###### Art. 15 \* …
+
+# 5 Organisation und verschiedene Bestimmungen \*
+
+###### Art. 16 \* Anwendung, Verwaltung und Kontrolle
+
+<sup>1</sup> Das für die Finanzen zuständige Departement wird mit der Anwendung des vorliegenden Reglements beauftragt. Es kann die Verwaltung der Ruhegehaltsordnung ganz oder teilweise der Direktion der PKWAL übertragen.
+
+<sup>2</sup> Die Verwaltungskosten für die Anwendung des Reglements werden in der Rechnung des Staates verbucht und stellen einen Aufwand dar.
+
+<sup>3</sup> Das Finanzinspektorat kontrolliert die Rechnung und die finanzielle Geschäftsführung der Ruhegehaltsordnung.
+
+###### Art. 17 \* Verfahren und Beschwerderecht
+
+<sup>1</sup> Streitigkeiten im Zusammenhang mit der Anwendung der Bestimmungen über die Ruhegehaltsordnung fallen in die Zuständigkeit des für die Finanzen zuständigen Departements beziehungsweise infolge Delegierung in die Zuständigkeit der Direktion der PKWAL.
+
+<sup>2</sup> Gegen Entscheide dieser Organe besteht innert 30 Tagen seit Eröffnung ein Recht zur Verwaltungsbeschwerde beim Staatsrat.
+
+<sup>3</sup> Die Bestimmungen des Gesetzes über das Verwaltungsverfahren und die Verwaltungsrechtspflege sind anwendbar.
+
+###### Art. 17a \* …
+
+###### Art. 17b \* …
+
+###### Art. 17c \* Verzugszins
+
+<sup>1</sup> Für jeden Rückstand bei der Bezahlung der von den Magistraten, vom Arbeitgeber oder von der Ruhegehaltsordnung geschuldeten Beträge beträgt der anwendbare Zinssatz fünf Prozent pro Jahr ab Fälligkeit. \*
+
+###### Art. 17d \* Verjährung
+
+<sup>1</sup> Forderungen auf periodische Beiträge und Leistungen verjähren nach fünf Jahren, andere nach zehn Jahren. Die Artikel 129 bis 142 des Obligationenrechts sind analog anwendbar. \*
+
+# 6 Schlussbestimmungen
+
+###### Art. 18 Übergangsbestimmungen
+
+<sup>1</sup> Die bei Inkrafttreten dieses Reglementes ausgerichteten Pensionen bleiben unverändert. Die Bestimmungen des Artikels 12 Absatz 1, sind jedoch ab sofort anwendbar.
+
+###### Art. 19 Aufhebungsklausel
+
+<sup>1</sup> Mit Inkrafttreten dieses Reglementes, wird jenes über die Ruhegehälter der Magistraten der Exekutive, der Justiz und der Staatsanwaltschaft vom 13. November 1968 ausser Kraft gesetzt.
+
+###### Art. 20 Inkraftsetzung
+
+<sup>1</sup> Die vorliegende Ruhegehaltsordnung tritt am 1. Januar 1980 ohne Rückwirkung in Kraft.
+
+# T1 Übergangsbestimmung der Änderung vom 27.08.2014 \*
+
+###### Art. T1-1 \*
+
+<sup>1</sup> Auf die per 31. Dezember 2014 erworbenen Freizügigkeitsleistungen wird jährlich ein Zins gewährt, der dem minimalen Zinssatz gemäss den Bundesbestimmungen über die berufliche Vorsorge entspricht.
+
+<sup>2</sup> Im Übrigen sind auf diese Leistungen die Bestimmungen des Reglements und der Verordnung in ihrem Wortlaut vor der vorliegenden Änderung anwendbar.
+
+<sup>3</sup> Die zur Zahlung allfälliger Freizügigkeitsleistungen einschliesslich des Jahreszinses notwendigen Beträge werden über die Staatsrechnung bezahlt und stellen einen Aufwand dar.
+
+CSW RO/AGS 1979 f 178 | d 175
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| 30.03.1979 | 01.01.1980 | Erlass | Erstfassung | RO/AGS 1979 f 178 \| d 175 |
+| 13.10.1999 | 01.01.2000 | Art. 1 Abs. 1 | geändert | RO/AGS 1999 f 152 \| d 159 |
+| 13.10.1999 | 01.01.2000 | Art. 1 Abs. 2 | aufgehoben | RO/AGS 1999 f 152 \| d 159 |
+| 13.10.1999 | 01.01.2000 | Art. 2a | eingefügt | RO/AGS 1999 f 152 \| d 159 |
+| 13.10.1999 | 01.01.2000 | Art. 6 Abs. 1 | geändert | RO/AGS 1999 f 152 \| d 159 |
+| 13.10.1999 | 01.01.2000 | Art. 6 Abs. 2 | geändert | RO/AGS 1999 f 152 \| d 159 |
+| 13.10.1999 | 01.01.2000 | Art. 6 Abs. 4 | aufgehoben | RO/AGS 1999 f 152 \| d 159 |
+| 13.10.1999 | 01.01.2000 | Art. 9 | totalrevidiert | RO/AGS 1999 f 152 \| d 159 |
+| 13.10.1999 | 01.01.2000 | Art. 10 Abs. 1, a) | geändert | RO/AGS 1999 f 152 \| d 159 |
+| 13.10.1999 | 01.01.2000 | Art. 10 Abs. 1, c), 1. | geändert | RO/AGS 1999 f 152 \| d 159 |
+| 13.10.1999 | 01.01.2000 | Art. 10 Abs. 1, c), 2. | geändert | RO/AGS 1999 f 152 \| d 159 |
+| 13.10.1999 | 01.01.2000 | Art. 12 Abs. 1 | geändert | RO/AGS 1999 f 152 \| d 159 |
+| 13.10.1999 | 01.01.2000 | Art. 12 Abs. 2 | geändert | RO/AGS 1999 f 152 \| d 159 |
+| 13.10.1999 | 01.01.2000 | Art. 13 Abs. 1 | geändert | RO/AGS 1999 f 152 \| d 159 |
+| 13.10.1999 | 01.01.2000 | Art. 13 Abs. 2 | geändert | RO/AGS 1999 f 152 \| d 159 |
+| 13.10.1999 | 01.01.2000 | Art. 13 Abs. 3 | geändert | RO/AGS 1999 f 152 \| d 159 |
+| 13.10.1999 | 01.01.2000 | Art. 13 Abs. 4 | aufgehoben | RO/AGS 1999 f 152 \| d 159 |
+| 13.10.1999 | 01.01.2000 | Art. 15 | totalrevidiert | RO/AGS 1999 f 152 \| d 159 |
+| 13.10.1999 | 01.01.2000 | Titel 5 | geändert | RO/AGS 1999 f 152 \| d 159 |
+| 13.10.1999 | 01.01.2000 | Art. 17a | eingefügt | RO/AGS 1999 f 152 \| d 159 |
+| 13.10.1999 | 01.01.2000 | Art. 17b | eingefügt | RO/AGS 1999 f 152 \| d 159 |
+| 11.03.2008 | 01.01.2008 | Art. 2b | eingefügt | BO/Abl. 14/2008 |
+| 11.03.2008 | 01.01.2008 | Art. 11 | totalrevidiert | BO/Abl. 14/2008 |
+| 11.03.2008 | 01.01.2008 | Art. 13a | eingefügt | BO/Abl. 14/2008 |
+| 11.03.2008 | 01.01.2008 | Art. 16 | totalrevidiert | BO/Abl. 14/2008 |
+| 11.03.2008 | 01.01.2008 | Art. 17 | totalrevidiert | BO/Abl. 14/2008 |
+| 11.03.2008 | 01.01.2008 | Art. 17b Abs. 5 | geändert | BO/Abl. 14/2008 |
+| 11.03.2008 | 01.01.2008 | Art. 17c | eingefügt | BO/Abl. 14/2008 |
+| 11.03.2008 | 01.01.2008 | Art. 17d | eingefügt | BO/Abl. 14/2008 |
+| 27.08.2014 | 01.01.2015 | Erlasstitel | geändert | BO/Abl. 51/2014 |
+| 27.08.2014 | 01.01.2015 | Art. 1 Abs. 1 | geändert | BO/Abl. 51/2014 |
+| 27.08.2014 | 01.01.2015 | Art. 3 | aufgehoben | BO/Abl. 51/2014 |
+| 27.08.2014 | 01.01.2015 | Art. 6 Abs. 1 | geändert | BO/Abl. 51/2014 |
+| 27.08.2014 | 01.01.2015 | Art. 9 Abs. 1 | geändert | BO/Abl. 51/2014 |
+| 27.08.2014 | 01.01.2015 | Art. 9 Abs. 2 | geändert | BO/Abl. 51/2014 |
+| 27.08.2014 | 01.01.2015 | Art. 9 Abs. 4 | geändert | BO/Abl. 51/2014 |
+| 27.08.2014 | 01.01.2015 | Art. 10 Abs. 1, a) | geändert | BO/Abl. 51/2014 |
+| 27.08.2014 | 01.01.2015 | Art. 10 Abs. 1, c), 1. | geändert | BO/Abl. 51/2014 |
+| 27.08.2014 | 01.01.2015 | Art. 10 Abs. 1, c), 2. | geändert | BO/Abl. 51/2014 |
+| 27.08.2014 | 01.01.2015 | Art. 12 | totalrevidiert | BO/Abl. 51/2014 |
+| 27.08.2014 | 01.01.2015 | Art. 13 | aufgehoben | BO/Abl. 51/2014 |
+| 27.08.2014 | 01.01.2015 | Art. 13a Abs. 1, a) | geändert | BO/Abl. 51/2014 |
+| 27.08.2014 | 01.01.2015 | Art. 13a Abs. 1, b) | geändert | BO/Abl. 51/2014 |
+| 27.08.2014 | 01.01.2015 | Art. 13a Abs. 2 | aufgehoben | BO/Abl. 51/2014 |
+| 27.08.2014 | 01.01.2015 | Art. 13a Abs. 3 | aufgehoben | BO/Abl. 51/2014 |
+| 27.08.2014 | 01.01.2015 | Art. 13a Abs. 4 | aufgehoben | BO/Abl. 51/2014 |
+| 27.08.2014 | 01.01.2015 | Art. 13a Abs. 5 | aufgehoben | BO/Abl. 51/2014 |
+| 27.08.2014 | 01.01.2015 | Titel 4 | aufgehoben | BO/Abl. 51/2014 |
+| 27.08.2014 | 01.01.2015 | Art. 14 | aufgehoben | BO/Abl. 51/2014 |
+| 27.08.2014 | 01.01.2015 | Art. 15 | aufgehoben | BO/Abl. 51/2014 |
+| 27.08.2014 | 01.01.2015 | Art. 16 | totalrevidiert | BO/Abl. 51/2014 |
+| 27.08.2014 | 01.01.2015 | Art. 17 | totalrevidiert | BO/Abl. 51/2014 |
+| 27.08.2014 | 01.01.2015 | Art. 17a | aufgehoben | BO/Abl. 51/2014 |
+| 27.08.2014 | 01.01.2015 | Art. 17b | aufgehoben | BO/Abl. 51/2014 |
+| 27.08.2014 | 01.01.2015 | Art. 17c Abs. 1 | geändert | BO/Abl. 51/2014 |
+| 27.08.2014 | 01.01.2015 | Art. 17d Abs. 1 | geändert | BO/Abl. 51/2014 |
+| 27.08.2014 | 01.01.2015 | Titel T1 | eingefügt | BO/Abl. 51/2014 |
+| 27.08.2014 | 01.01.2015 | Art. T1-1 | eingefügt | BO/Abl. 51/2014 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| Erlass | 30.03.1979 | 01.01.1980 | Erstfassung | RO/AGS 1979 f 178 \| d 175 |
+| Erlasstitel | 27.08.2014 | 01.01.2015 | geändert | BO/Abl. 51/2014 |
+| Art. 1 Abs. 1 | 13.10.1999 | 01.01.2000 | geändert | RO/AGS 1999 f 152 \| d 159 |
+| Art. 1 Abs. 1 | 27.08.2014 | 01.01.2015 | geändert | BO/Abl. 51/2014 |
+| Art. 1 Abs. 2 | 13.10.1999 | 01.01.2000 | aufgehoben | RO/AGS 1999 f 152 \| d 159 |
+| Art. 2a | 13.10.1999 | 01.01.2000 | eingefügt | RO/AGS 1999 f 152 \| d 159 |
+| Art. 2b | 11.03.2008 | 01.01.2008 | eingefügt | BO/Abl. 14/2008 |
+| Art. 3 | 27.08.2014 | 01.01.2015 | aufgehoben | BO/Abl. 51/2014 |
+| Art. 6 Abs. 1 | 13.10.1999 | 01.01.2000 | geändert | RO/AGS 1999 f 152 \| d 159 |
+| Art. 6 Abs. 1 | 27.08.2014 | 01.01.2015 | geändert | BO/Abl. 51/2014 |
+| Art. 6 Abs. 2 | 13.10.1999 | 01.01.2000 | geändert | RO/AGS 1999 f 152 \| d 159 |
+| Art. 6 Abs. 4 | 13.10.1999 | 01.01.2000 | aufgehoben | RO/AGS 1999 f 152 \| d 159 |
+| Art. 9 | 13.10.1999 | 01.01.2000 | totalrevidiert | RO/AGS 1999 f 152 \| d 159 |
+| Art. 9 Abs. 1 | 27.08.2014 | 01.01.2015 | geändert | BO/Abl. 51/2014 |
+| Art. 9 Abs. 2 | 27.08.2014 | 01.01.2015 | geändert | BO/Abl. 51/2014 |
+| Art. 9 Abs. 4 | 27.08.2014 | 01.01.2015 | geändert | BO/Abl. 51/2014 |
+| Art. 10 Abs. 1, a) | 13.10.1999 | 01.01.2000 | geändert | RO/AGS 1999 f 152 \| d 159 |
+| Art. 10 Abs. 1, a) | 27.08.2014 | 01.01.2015 | geändert | BO/Abl. 51/2014 |
+| Art. 10 Abs. 1, c), 1. | 13.10.1999 | 01.01.2000 | geändert | RO/AGS 1999 f 152 \| d 159 |
+| Art. 10 Abs. 1, c), 1. | 27.08.2014 | 01.01.2015 | geändert | BO/Abl. 51/2014 |
+| Art. 10 Abs. 1, c), 2. | 13.10.1999 | 01.01.2000 | geändert | RO/AGS 1999 f 152 \| d 159 |
+| Art. 10 Abs. 1, c), 2. | 27.08.2014 | 01.01.2015 | geändert | BO/Abl. 51/2014 |
+| Art. 11 | 11.03.2008 | 01.01.2008 | totalrevidiert | BO/Abl. 14/2008 |
+| Art. 12 | 27.08.2014 | 01.01.2015 | totalrevidiert | BO/Abl. 51/2014 |
+| Art. 12 Abs. 1 | 13.10.1999 | 01.01.2000 | geändert | RO/AGS 1999 f 152 \| d 159 |
+| Art. 12 Abs. 2 | 13.10.1999 | 01.01.2000 | geändert | RO/AGS 1999 f 152 \| d 159 |
+| Art. 13 | 27.08.2014 | 01.01.2015 | aufgehoben | BO/Abl. 51/2014 |
+| Art. 13 Abs. 1 | 13.10.1999 | 01.01.2000 | geändert | RO/AGS 1999 f 152 \| d 159 |
+| Art. 13 Abs. 2 | 13.10.1999 | 01.01.2000 | geändert | RO/AGS 1999 f 152 \| d 159 |
+| Art. 13 Abs. 3 | 13.10.1999 | 01.01.2000 | geändert | RO/AGS 1999 f 152 \| d 159 |
+| Art. 13 Abs. 4 | 13.10.1999 | 01.01.2000 | aufgehoben | RO/AGS 1999 f 152 \| d 159 |
+| Art. 13a | 11.03.2008 | 01.01.2008 | eingefügt | BO/Abl. 14/2008 |
+| Art. 13a Abs. 1, a) | 27.08.2014 | 01.01.2015 | geändert | BO/Abl. 51/2014 |
+| Art. 13a Abs. 1, b) | 27.08.2014 | 01.01.2015 | geändert | BO/Abl. 51/2014 |
+| Art. 13a Abs. 2 | 27.08.2014 | 01.01.2015 | aufgehoben | BO/Abl. 51/2014 |
+| Art. 13a Abs. 3 | 27.08.2014 | 01.01.2015 | aufgehoben | BO/Abl. 51/2014 |
+| Art. 13a Abs. 4 | 27.08.2014 | 01.01.2015 | aufgehoben | BO/Abl. 51/2014 |
+| Art. 13a Abs. 5 | 27.08.2014 | 01.01.2015 | aufgehoben | BO/Abl. 51/2014 |
+| Titel 4 | 27.08.2014 | 01.01.2015 | aufgehoben | BO/Abl. 51/2014 |
+| Art. 14 | 27.08.2014 | 01.01.2015 | aufgehoben | BO/Abl. 51/2014 |
+| Art. 15 | 13.10.1999 | 01.01.2000 | totalrevidiert | RO/AGS 1999 f 152 \| d 159 |
+| Art. 15 | 27.08.2014 | 01.01.2015 | aufgehoben | BO/Abl. 51/2014 |
+| Titel 5 | 13.10.1999 | 01.01.2000 | geändert | RO/AGS 1999 f 152 \| d 159 |
+| Art. 16 | 11.03.2008 | 01.01.2008 | totalrevidiert | BO/Abl. 14/2008 |
+| Art. 16 | 27.08.2014 | 01.01.2015 | totalrevidiert | BO/Abl. 51/2014 |
+| Art. 17 | 11.03.2008 | 01.01.2008 | totalrevidiert | BO/Abl. 14/2008 |
+| Art. 17 | 27.08.2014 | 01.01.2015 | totalrevidiert | BO/Abl. 51/2014 |
+| Art. 17a | 13.10.1999 | 01.01.2000 | eingefügt | RO/AGS 1999 f 152 \| d 159 |
+| Art. 17a | 27.08.2014 | 01.01.2015 | aufgehoben | BO/Abl. 51/2014 |
+| Art. 17b | 13.10.1999 | 01.01.2000 | eingefügt | RO/AGS 1999 f 152 \| d 159 |
+| Art. 17b | 27.08.2014 | 01.01.2015 | aufgehoben | BO/Abl. 51/2014 |
+| Art. 17b Abs. 5 | 11.03.2008 | 01.01.2008 | geändert | BO/Abl. 14/2008 |
+| Art. 17c | 11.03.2008 | 01.01.2008 | eingefügt | BO/Abl. 14/2008 |
+| Art. 17c Abs. 1 | 27.08.2014 | 01.01.2015 | geändert | BO/Abl. 51/2014 |
+| Art. 17d | 11.03.2008 | 01.01.2008 | eingefügt | BO/Abl. 14/2008 |
+| Art. 17d Abs. 1 | 27.08.2014 | 01.01.2015 | geändert | BO/Abl. 51/2014 |
+| Titel T1 | 27.08.2014 | 01.01.2015 | eingefügt | BO/Abl. 51/2014 |
+| Art. T1-1 | 27.08.2014 | 01.01.2015 | eingefügt | BO/Abl. 51/2014 |
