@@ -3,30 +3,32 @@ jurisdiction: "BL"
 number: "233.12"
 title: "Verordnung über den Online-Zugriff auf die Protokolle und Register der Betreibungs- und Konkursämter"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/10461/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/10467/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2826"
 format: "pdf"
 ---
 
-1
-
 233.12
+
+1
 
 Verordnung
 über den Online-Zugriff auf die Protokolle und Register
 der Betreibungs- und Konkursämter
-Vom 6. Dezember 2005 (Stand 1. Januar 2012)
+Vom 6. Dezember 2005 (Stand 1. Januar 2015)
 
-Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 74 Absatz 2
-der Verfassung vom 17. Mai 19841) des Kantons Basel-Landschaft sowie
-§ 2a Absatz 2 des Einführungsgesetzes vom 19. September 19962) zum Bundesgesetz über Schuldbetreibung und Konkurs (EG SchKG), beschliesst:
+Der Regierungsrat des Kantons Basel-Landschaft,
+gestützt auf § 74 Absatz 2 der Verfassung vom 17. Mai 19841) des Kantons
+Basel-Landschaft sowie § 2a Absatz 2 des Einführungsgesetzes vom 19. September 19962) zum Bundesgesetz über Schuldbetreibung und Konkurs (EG
+SchKG),
+beschliesst:
 § 1
 Online-Zugriff, Umfang
 1
 Zur Erfüllung ihrer gesetzlichen Aufgaben erhalten die berechtigten Gerichtsund Verwaltungsbehörden einen Online-Zugriff auf die Protokolle und Register
-der Betreibungs- und Konkursämter im Rahmen von Artikel 8a Absätze 3 und 4
-SchKG.
+der Betreibungs- und Konkursämter im Rahmen von Artikel 8a Absätze 3 und
+4 SchKG.
 2
 Die Suche erfolgt nach Vorname und Name der Schuldnerschaft.
 3
@@ -36,7 +38,8 @@ Betreibungen: Gläubigerschaft, Gläubigervertretung, Forderung, Ergebnis, Resta
 b.
 Verlustscheine: Gläubigerschaft, Gläubigervertretung, Art des Verlustscheins, Verlustscheinsbetrag, Grund und Datum der Löschung des Verlustscheins;
 c.
-Konkurse: Die öffentlich publizierten Verfahrensschritte wie Datum Konkurseröffnung, Datum Konkursschluss usw. sowie die Konkursverlustschein-Summe.
+Konkurse: Die öffentlich publizierten Verfahrensschritte wie Datum
+Konkurseröffnung, Datum Konkursschluss usw. sowie die Konkursverlustschein-Summe.
 § 2*
 Berechtigte Gerichts- und Verwaltungsbehörden
 1
@@ -45,13 +48,9 @@ a.
 das Amt für Migration;
 b.
 das Amt für Militär und Bevölkerungsschutz: Wehrpflichtersatz;
-c.
-das Besondere Untersuchungsrichteramt;
-d.
-die Bezirksgerichte: Inkasso;
 *
-e.
-der Bereich Zivilrecht: Inkasso, Betreibungsämter, Erbschaftsämter, Konkursämter, Bürgerrechts- und Adoptionswesen;
+c.
+…
 1) GS 29.276, SGS 100
 2) GS 32.753, SGS 233
 
@@ -59,12 +58,29 @@ der Bereich Zivilrecht: Inkasso, Betreibungsämter, Erbschaftsämter, Konkursäm
 
 GS 35.0883
 
-2
-
 233.12
 
+2
+d. *
+e. *
 f.
+g.
+h. *
+i. *
+j.
+k.
+l.
+m.
+n.
+o.
+p.
+q. *
+r.
+s. *
 
+die Zivilkreisgerichte: Inkasso;
+der Bereich Zivilrecht: Inkasso, Betreibungsämter, Erbschaftsämter,
+Konkursämter, Bürgerrechts- und Adoptionswesen;
 das Generalsekretariat der Bau- und Umweltschutzdirektion: Inkasso,
 Wirtschaft und Finanzen, Zentrale Beschaffungsstelle;
 das Generalsekretariat der Finanz- und Kirchendirektion: Steuererlass;
@@ -82,20 +98,6 @@ die Sozialversicherungsanstalt Basel-Landschaft: Ausgleichskasse;
 die Staatsanwaltschaft;
 die Steuerverwaltung: Steuerbezug, Revisorat, Quellensteuer.
 die Jugendanwaltschaft.
-
-g.
-h. *
-i. *
-j.
-k.
-l.
-m.
-n.
-o.
-p.
-q. *
-r.
-s. *
 
 § 3
 Bewilligung und Modalitäten des Online-Datenbezugs
@@ -116,13 +118,6 @@ bestimmungsgemäss erfolgt ist. *
 Zu Lasten der zugriffsberechtigten Gerichts- und Verwaltungsbehörden können externe Fachleute für die Kontrolle beigezogen werden.
 3
 Bei Missbrauch kann der Online-Zugriff entzogen werden.
-§ 5
-Rechtswirkungen der Online-Daten
-1
-Die im Abrufverfahren bezogenen Daten der Betreibungs- und Konkursämter
-stellen nur ein Informationsmittel dar.
-2
-Für die Richtigkeit dieser Daten wird jede Gewährleistung ausgeschlossen.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -132,14 +127,20 @@ GS 35.0883
 
 233.12
 
+§ 5
+Rechtswirkungen der Online-Daten
+1
+Die im Abrufverfahren bezogenen Daten der Betreibungs- und Konkursämter
+stellen nur ein Informationsmittel dar.
+2
+Für die Richtigkeit dieser Daten wird jede Gewährleistung ausgeschlossen.
 3
-
-Rechtswirkung haben nur die von den Betreibungs- und Konkursämtern ausgestellten Registerauszüge.
+Rechtswirkung haben nur die von den Betreibungs- und Konkursämtern aus gestellten Registerauszüge.
 § 6
-In-Kraft-Treten
+Inkrafttreten
 1
 Sobald die Genehmigung des Bundes vorliegt 1), legt der Regierungsrat den
-Zeitpunkt des In-Kraft-Tretens fest2).
+Zeitpunkt des Inkrafttretens fest2).
 
 1) Vom Bund genehmigt am 11. Januar 2006.
 2) Vom Regierungsrat am 24. Januar 2006 auf den 1. Februar 2006 in Kraft gesetzt.
@@ -253,6 +254,26 @@ eingefügt
 
 mit GS 37.681
 
+28.10.2014
+
+01.01.2015
+
+§ 2 Abs. 1, lit. c.
+
+aufgehoben
+
+GS 2014.107
+
+28.10.2014
+
+01.01.2015
+
+§ 2 Abs. 1, lit. d.
+
+geändert
+
+GS 2014.107
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 35.0883
@@ -291,6 +312,26 @@ GS 35.0883
 totalrevidiert
 
 GS 35.987
+
+§ 2 Abs. 1, lit. c.
+
+28.10.2014
+
+01.01.2015
+
+aufgehoben
+
+GS 2014.107
+
+§ 2 Abs. 1, lit. d.
+
+28.10.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.107
 
 § 2 Abs. 1, lit. e.
 
