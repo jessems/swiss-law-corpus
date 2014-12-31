@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "760.510"
 title: "Regolamento di applicazione della Legge sulle imposte e tasse di circolazione dei veicoli a motore"
 lang: "it"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/121052/it"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/121054/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21900"
 format: "pdf"
 ---
@@ -37,17 +37,17 @@ Ecoincentivi
 3
 a) Coefficiente di moltiplicazione
 4
-1L’imposta delle automobili entrate in circolazione per la prima volta a partire dal 1° gennaio
+1L’imposta delle automobili entrate in circolazione per la prima volta a partire dal 1°
 Art. 1b
-2009 è data dall’importo calcolato in base all’art. 1 cpv. 1 lett. e) della legge, moltiplicato per il
+gennaio 2009 è data dall’importo calcolato in base all’art. 1 cpv. 1 lett. e) della legge, moltiplicato per il
 corrispondente coefficiente di moltiplicazione indicato nell’allegato 1 del presente regolamento.
 2Il valore di emissione di CO2 determinante è quello figurante sull’approvazione del tipo,
 rispettivamente sulla scheda tecnica. La Sezione circolazione è incaricata di emanare Direttive per il
 calcolo delle emissioni di CO2, come pure per la definizione dei codici di emissione.
 3La modifica dell’imposizione è sempre possibile sulla base di nuovi elementi accertati.
-5
-
 Art. 1c - 1d - 1e …
+
+5
 
 b) Definizione della neutralità e adeguamento
 6
@@ -85,9 +85,9 @@ positive o negative, superino l’importo di fr. 500’000.--.
 d’imposizione.
 Esonero dall’imposta di circolazione
 Art. 2
-La Sezione circolazione concede l’esonero parziale o totale dell’imposta di circolazione per i
+La Sezione circolazione concede l’esonero parziale o totale dell’imposta di circolazione per
 8
-veicoli:
+i veicoli:
 a) dello Stato
 b) dei Corpi pompieri
 c) destinati alla protezione civile
@@ -130,8 +130,8 @@ Chi intende beneficiare dell’esonero per il proprio veicolo deve presentare is
 apposito formulario alla Sezione circolazione, allegando:
 a) un certificato medico attestante l’infermità del richiedente nonché la sua necessità di dover
 disporre per normali suoi spostamenti del mezzo di locomozione per il quale ha chiesto l’esonero;
-b) una dichiarazione della competente Cassa Malati attestante che il richiedente beneficia dei sussidi
-previsti dalla legge cantonale sull’assicurazione obbligatoria contro le malattie.
+b) una dichiarazione della competente Cassa Malati attestante che il richiedente beneficia dei
+sussidi previsti dalla legge cantonale sull’assicurazione obbligatoria contro le malattie.
 Targhe temporanee
 a) Imposta di circolazione
 
@@ -177,10 +177,10 @@ b) fr. 500.-- se si tratta di viaggi all’estero.
 loro scadenza.
 c) Supplementi
 13
-1Chi non restituisce le licenze e le targhe di controllo temporanee entro il termine stabilito, è
+1Chi non restituisce le licenze e le targhe di controllo temporanee entro il termine stabilito,
 Art. 4c
-tenuto a versare i supplementi dell’imposta di circolazione e del premio di assicurazione come previsto
-dall’art. 21 cpv. 2 OAV.
+è tenuto a versare i supplementi dell’imposta di circolazione e del premio di assicurazione come
+previsto dall’art. 21 cpv. 2 OAV.
 2Se la licenza e le targhe di controllo scadute non sono restituite, la Sezione circolazione, provvede al
 loro formale annullamento.
 d) Perdita o furto
@@ -280,7 +280,7 @@ c) Libretti di lavoro
 
 CAPITOLO II
 Disposizioni concernenti i veicoli
-Tasse concernenti i veicoli, competenza e importi
+
 16
 
 Cifra modificata dal R 12.12.2012; in vigore dal 1.1.2013 - BU 2012, 586; precedente modifica: BU 2011,
@@ -299,6 +299,7 @@ Cifra abrogata dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 548.
 22
 Cifra modificata dal R 25.11.2008; in vigore dal 1.1.2009 - BU 2008, 678.
 
+Tasse concernenti i veicoli, competenza e importi
 a) Sezione circolazione
 Art. 6
 La Sezione circolazione riscuote le seguenti tasse:
@@ -352,8 +353,8 @@ Furgoncino
 Autobus
 Autofurgone
 Autocarro
-Carro con motore
-Carro con motore agricolo
+Carro a motore
+Carro a motore agricolo
 Trattore
 Trattore agricolo
 Trattore a sella leggero
@@ -371,43 +372,64 @@ Rimorchio trainato da veicolo pesante
 Semirimorchio
 Supplemento di tassa per il collaudo di un veicolo
 speciale, di un veicolo non omologato o parzialmente
-omologato o che ha subito delle aggiunte o modifiche,
-secondo il genere del veicolo e il tempo consacrato
+omologato o che ha subito delle aggiunte o
+modifiche, secondo il genere del veicolo e il tempo
+da 20.-consacrato
 30a Supplemento di tassa per il collaudo di un veicolo
-importato, esonerato dall’approvazione del tipo, non
-al beneficio di privilegi doganali, secondo il genere del
-veicolo e il tempo consacrato
+da 20.-importato, esonerato dall’approvazione del tipo, non
+al beneficio di privilegi doganali, secondo il genere
+del veicolo e il tempo consacrato
 31. Supplemento di tassa per il collaudo di un veicolo
 cisterna adibito al trasporto di merci pericolose
 31a Supplemento per collaudo effettuato fuori sede, in
 aggiunta alla tassa base prevista ai punti da 1 a 29
-32. Misurazione dei rumori o controllo dei gas di scarico o
-del fumo, secondo il genere del veicolo ed il tempo
+da 20.-32. Misurazione dei rumori o controllo dei gas di scarico
+o del fumo, secondo il genere del veicolo ed il tempo
 consacrato
-33. Prova di frenaggio, di accelerazione, di decelerazione,
-taratura del tachimetro, ripartizioni supplementari di
-23
+da 20.-23
 
 Fr.
-20.-35.-35.-40.-60.-30.-30.-70.–
-140.–
-70.-70.-140.-70.-140.-60.-30.-140.-30.-70.-140.-160.-200.-200.-120.-80.-80.-30.-30.-50.-80.-80.--
+20.-35.-35.-40.-60.-30.-30.-80.–
+150.–
+80.–
+80.–
+150.–
+80.–
+150.–
+70.–
+40.–
+150.–
+40.–
+80.–
+150.–
+170.–
+210.–
+210.–
+130.–
+90.–
+90.–
+40.–
+30.-50.-80.-80.--
 
-da 20.-- a 500.-da 20.-- a 500.--
+a 500.-a 500.--
 
-50.-da 20.-- a 100.--
+50.-a 100.--
 
-da 20.-- a 500.--
+a 500.--
 
-Lett. modificata dal R 12.12.2012; in vigore dal 1.1.2013 - BU 2012, 586; precedenti modifiche: BU 1996,
-505; BU 2008, 678.
+Lett. modificata dal R 23.12.2014; in vigore dal 1.1.2015 - BU 2014, 596; precedenti modifiche: BU 1996,
+505; BU 2008, 678; BU 2012, 586.
 
-peso o altri controlli tecnici secondo il genere del
-veicolo, le apparecchiature utilizzate ed il tempo
-consacrato
+33. Prova di frenaggio, di accelerazione, di
+decelerazione, taratura del tachimetro, ripartizioni
+supplementari di peso o altri controlli tecnici secondo
+il genere del veicolo, le apparecchiature utilizzate ed
+il tempo consacrato
 34. Ogni pesatura di controllo
 
 da 20.-- a 500.-10.--
+
+24
 
 24
 
@@ -425,13 +447,14 @@ semirimorchio o rinnovo
 - del certificato di capacità per conducenti
 3 Sostituzione o emissione di un duplicato:
 - della licenza di circolazione, della licenza di circolazione
-collettiva, della licenza di circolazione per un veicolo di riserva
+collettiva, della licenza di circolazione per un veicolo di
+riserva
 - della licenza di circolazione per ciclomotori
-4 Modifica della licenza di circolazione, della licenza di circolazione
-collettiva, della licenza di circolazione per un veicolo di riserva o
-della licenza di circolazione per ciclomotori ad eccezione del
+4 Modifica della licenza di circolazione, della licenza di
+circolazione collettiva, della licenza di circolazione per un veicolo
+di riserva o della licenza di circolazione per ciclomotori ad
 27
-cambiamento di indirizzo
+eccezione del cambiamento di indirizzo
 c) Targhe
 1 Rilascio:
 - di una coppia di targhe o relativa ristampa
@@ -456,10 +479,6 @@ d) Tassa di prima immatricolazione
 
 10.-20.--
 
-e) Permessi speciali
-
-24
-
 50.--
 
 40.-20.-35.--
@@ -469,11 +488,6 @@ e) Permessi speciali
 15.--
 
 40.-20.-10.-30.-15.--
-
-Permesso Permesso
-unico Fr. duraturo
-annuale
-Fr.
 
 Lett. modificata dal R 19.10.2011; in vigore dal 1.1.2012 - BU 2011, 515.
 Cifra modificata dal R 13.11.2013; in vigore dal 1.1.2014 - BU 2013, 450.
@@ -491,6 +505,13 @@ Cifra modificata dal R 25.11.2008; in vigore dal 1.1.2009 - BU 2008, 678; preced
 31
 Cifra introdotta dal R 23.12.1996; in vigore dal 1.1.1997 - BU 1996, 505.
 25
+
+e) Permessi speciali
+
+Permesso Permesso
+unico Fr. duraturo
+annuale
+Fr.
 
 1 Tassa base per l’emissione di un permesso
 speciale in deroga alle indicazioni stabilite dalle
@@ -559,30 +580,25 @@ Fr.
 34
 
 2. Esame di controllo per maestro conducente
-3.
-
-300.--
-
-4. Omologazione di una sala di teoria
-5. Ispezione periodica o supplementare di una scuola di guida
-
-200.-fino a
-
-35
-
 32
 
 Cifra modificata dal R 10.6.2005; in vigore dal 17.6.2005 - BU 2005, 192.
 Cifra modificata dal R 19.10.2011; in vigore dal 1.1.2012 - BU 2011, 515.
 34
 Cifra abrogata dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 548.
-35
-Cifra abrogata dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 548.
 33
 
-200.--
+300.--
 
+3.
+35
+
+4. Omologazione di una sala di teoria
+5. Ispezione periodica o supplementare di una scuola di guida
+
+200.-fino a
 36
+200.--
 
 b) Informazioni
 1 Informazioni sull’identità del detentore di una targa o del suo
@@ -595,9 +611,9 @@ da 10.-- a 10000.-4 Ricerche, analisi, programmazioni diverse,
 statistiche e altre comunicazioni analoghe, secondo
 i mezzi utilizzati ed il tempo consacrato
 da 10.-- a 3000.-c) Tasse diverse
-1 Esame e decisione concernente una manifestazione
-sportiva o altro, soggetta ad un’autorizzazione
-secondo l’art. 52 LCS
+1 Esame e decisione concernente una
+manifestazione sportiva o altro, soggetta ad
+un’autorizzazione secondo l’art. 52 LCS
 2 Esame e decisione concernente il rilascio della
 licenza di circolazione collettiva con targhe
 professionali
@@ -636,26 +652,28 @@ esami dei veicoli, può essere riscossa l’intera tassa dovuta.
 2Nei casi in cui gli esami di guida o gli esami dei veicoli non possono essere svolti per cause da
 ascrivere all’utente, può essere riscossa l’intera tassa dovuta.
 Tassa per l’allestimento della licenza di condurre
-1All’emissione della licenza per allievo conducente viene riscosso l’importo totale delle
-Art. 10
-tasse corrispondenti alla procedura completa per l’ottenimento della categoria scelta dall’interessato
-(rilascio della licenza per allievo conducente, esame teorico, esame pratico, rilascio della licenza di
-condurre).
 
-36
+35
 
+Cifra abrogata dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 548.
 Cifra modificata dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 548
+37
 Cifra introdotta dal R 19.10.2011; in vigore dal 1.1.2012 - BU 2011, 515.
 38
 Art. introdotto dal R 10.6.2005; in vigore dal 17.6.2005 - BU 2005, 192.
 39
 Art. modificato dal R 13.11.2013; in vigore dal 1.1.2014 - BU 2013, 450.
-37
+36
 
+1All’emissione della licenza per allievo conducente viene riscosso l’importo totale delle
+Art. 10
+tasse corrispondenti alla procedura completa per l’ottenimento della categoria scelta dall’interessato
+(rilascio della licenza per allievo conducente, esame teorico, esame pratico, rilascio della licenza di
+condurre).
 2Se l’interessato non completa la procedura per l’ottenimento della licenza di condurre desiderata, su
-
 esplicita richiesta gli viene restituita la somma corrispondente alla differenza tra l’importo iniziale
 versato e la somma delle tasse per le prestazioni ricevute.
+
 Tassa per permessi speciali duraturi
 1La tassa annuale per permessi speciali è prelevata in dodicesimi, proporzionalmente ai
 Art. 11
@@ -702,9 +720,6 @@ Da grammi
 131
 151
 171
-191
-201
-231
 1)
 
 CO2
@@ -717,9 +732,6 @@ A grammi
 150
 170
 190
-200
-230
-270
 
 Coefficiente
 0.20
@@ -730,16 +742,22 @@ Coefficiente
 1.00
 1.05
 1.10
-1.20
-1.30
-1.40
 
 Allegato introdotto dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 548.
 
+191
+201
+231
 271
 ≥ 401
 
+200
+230
+270
 400
 
+1.20
+1.30
+1.40
 1.50
 1.60
