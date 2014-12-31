@@ -4,8 +4,8 @@ sr: "361.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/23"
 title: "Ordinanza del 6 dicembre 2013 sul trattamento dei dati segnaletici di natura biometrica"
 lang: "it"
-version: "2014-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/23/20140901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-23-20140901-it-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/23/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-23-20150101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ di natura biometrica
 
 361.3
 
-del 6 dicembre 2013 (Stato 1° settembre 2014)
+del 6 dicembre 2013 (Stato 1° gennaio 2015)
 
 Il Consiglio federale svizzero,
 visto l’articolo 354 capoverso 4 del Codice penale1,
@@ -129,6 +129,8 @@ di AFIS i dati segnaletici di natura biometrica:
 
 4
 
+5
+
 2
 
 a.
@@ -137,7 +139,7 @@ i servizi di fedpol competenti per la Polizia giudiziaria federale e per la coop
 
 b.
 
-i servizi dell’Ufficio federale della migrazione (UFM) competenti per
+i servizi della Segreteria di Stato della migrazione (SEM)5 competenti per
 l’identificazione dei richiedenti l’asilo e delle persone bisognose di protezione, per l’esame delle condizioni d’entrata e per le procedure in materia di diritto degli stranieri;
 
 c.
@@ -155,24 +157,26 @@ le rappresentanze svizzere all’estero competenti per il rilascio di visti;
 f.
 
 il Servizio delle attività informative della Confederazione (SIC);
+ISO/IEC 17025: 2005 Requisiti generali per la competenza dei laboratori di prova e di
+taratura. Le norme possono essere consultate gratuitamente presso fedpol o richieste
+all’Associazione svizzera di normalizzazione (SNV), Bürglistr. 29, 8400 Winterthur,
+www.snv.ch.
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
+3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal
+1° gen. 2015. Di detta mod. é tenuto conto in tutto il presente testo.
+
+Trattamento dei dati segnaletici di natura biometrica. O
+
+361.3
 
 g.
 
 i servizi di polizia incaricati in virtù del diritto cantonale del rilevamento segnaletico e dell’identificazione delle persone nei Cantoni;
 
-ISO/IEC 17025: 2005 Requisiti generali per la competenza dei laboratori di prova e di
-taratura. Le norme possono essere consultate gratuitamente presso fedpol o richieste
-all’Associazione svizzera di normalizzazione (SNV), Bürglistr. 29, 8400 Winterthur,
-www.snv.ch.
-
-Trattamento dei dati segnaletici di natura biometrica. O
-
 h.
 
-361.3
-
 le autorità dei Cantoni competenti in materia di stranieri e asilo, sempre che
-siano autorizzate dall’UFM a confrontare i dati in AFIS.
+siano autorizzate dalla SEM a confrontare i dati in AFIS.
 
 2 Il servizio cantonale d’identificazione di cui al capoverso 1 lettera g funge da
 
@@ -185,7 +189,7 @@ Diritti delle persone interessate
 1 I diritti delle persone interessate, in particolare il diritto d’accesso e il diritto alla
 
 rettifica e alla distruzione di dati, sono retti dalle disposizioni della legge federale
-del 19 giugno 19925 sulla protezione dei dati (LPD).
+del 19 giugno 19926 sulla protezione dei dati (LPD).
 2 La persona interessata che intende far valere i propri diritti deve comprovare la
 
 propria identità e presentare una domanda scritta a fedpol.
@@ -194,7 +198,7 @@ Art. 6
 Archiviazione dei dati
 
 La consegna all’Archivio federale di dati contenuti nei sistemi d’informazione è
-retta dall’articolo 21 LPD6 e dalla legge federale del 26 giugno 19987 sull’archiviazione.
+retta dall’articolo 21 LPD7 e dalla legge federale del 26 giugno 19988 sull’archiviazione.
 
 Sezione 2: AFIS
 Art. 7
@@ -219,18 +223,15 @@ Contenuto di AFIS
 
 a.
 
-5
 6
 7
 8
 
 i dati segnaletici di natura biometrica rilevati:
-1. per accertare l’identità delle persone nel corso di una procedura preliminare ai sensi del Codice di procedura penale8,
-2. nel quadro di indagini volte a chiarire un reato,
+
 RS 235.1
 RS 235.1
 RS 152.1
-RS 312.0
 
 3
 
@@ -238,12 +239,15 @@ RS 312.0
 
 Coordinamento e prestazioni di servizio della polizia
 
+1.
+2.
 3.
+b.
 
+per accertare l’identità delle persone nel corso di una procedura preliminare ai sensi del Codice di procedura penale9,
+nel quadro di indagini volte a chiarire un reato,
 da un’autorità svizzera o estera di polizia nel quadro dell’assistenza
 amministrativa internazionale;
-
-b.
 
 i dati segnaletici di natura biometrica rilevati per accertare l’identità di:
 1. persone decedute,
@@ -298,17 +302,21 @@ vengono trasmessi.
 3 Il servizio responsabile della gestione di AFIS registra i dati dattiloscopici in un
 
 indice separato dal sistema d’informazione.
-4 Le autorità ordinano la cancellazione dei dati dattiloscopici dall’indice non appena
 
-l’attività della persona in questione non ne richiede più la registrazione.
+9
 
 4
 
+RS 312.0
+
 Trattamento dei dati segnaletici di natura biometrica. O
 
-Art. 11
-
 361.3
+
+4 Le autorità ordinano la cancellazione dei dati dattiloscopici dall’indice non appena
+
+l’attività della persona in questione non ne richiede più la registrazione.
+Art. 11
 
 Indice per il controllo del processo di trattamento
 
@@ -338,27 +346,27 @@ Sicurezza dei dati
 La sicurezza dei dati è retta da:
 a.
 
-l’ordinanza del 14 giugno 19939 relativa alla legge federale sulla protezione
+l’ordinanza del 14 giugno 199310 relativa alla legge federale sulla protezione
 dei dati;
 
 b.
 
-l’ordinanza del 9 dicembre 201110 sull’informatica nell’Amministrazione
+l’ordinanza del 9 dicembre 201111 sull’informatica nell’Amministrazione
 federale.
 
 Sezione 3: Trattamento dei dati in altri sistemi d’informazione
 Art. 15
 1 Il numero di controllo del processo e i corrispondenti dati personali o inerenti al
 
-caso sono trattati in IPAS oppure nel sistema d’informazione centrale sulla migrazione (SIMIC) dell’UFM.
+caso sono trattati in IPAS oppure nel sistema d’informazione centrale sulla migrazione (SIMIC) della SEM.
 2 Il
 
 numero di controllo del processo è collegato dal servizio competente della
 gestione di AFIS agli altri dati personali o inerenti alle tracce contenuti in IPAS o
 SIMIC.
 
-9
 10
+11
 
 RS 235.11
 RS 172.010.58
@@ -429,7 +437,7 @@ Trattamento dei dati segnaletici di natura biometrica. O
 in materia di diritto d’asilo).
 2 Se le impronte digitali rilevate da servizi di polizia esteri coincidono con quelle
 
-dell’UFM, quest’ultimo decide se è lecito trasmettere i risultati alle autorità estere.
+della SEM, quest’ultimo decide se è lecito trasmettere i risultati alle autorità estere.
 
 Sezione 5: Cancellazione dei dati
 Art. 17
@@ -471,7 +479,7 @@ g.
 
 cinque anni dopo un’ammonizione, dopo la fine di una prestazione personale
 o dopo il pagamento di una multa ai sensi degli articoli 22–24 del diritto
-penale minorile del 20 giugno 200311 (DPMin);
+penale minorile del 20 giugno 200312 (DPMin);
 
 h.
 
@@ -489,23 +497,33 @@ dell’articolo 25 DPMin;
 
 k.
 
-dieci anni dopo la fine dell’esecuzione di un collocamento ai sensi dell’articolo 15 DPMin.
+dieci anni dopo la fine dell’esecuzione di un collocamento ai sensi dell’articolo 15 DPMin;
 
-2 Nei
-
-casi di cui al capoverso 1 lettere c e d, i dati non sono cancellati se
-l’assoluzione o l’abbandono del procedimento sono avvenuti per non imputabilità
-dell’autore.
-
-11
+l.13 dieci anni dopo la fine dell’interdizione di esercitare un’attività ai sensi degli
+articoli 67 del Codice penale, 50 del Codice penale militare del 13 giugno
+192714 (CPM) o 16a capoverso 1 DPMin;
+12
+13
+14
 
 RS 311.1
+Introdotta dal n. I dell’O del 28 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4479).
+RS 321.0
 
 7
 
 361.3
 
 Coordinamento e prestazioni di servizio della polizia
+
+m.15 dieci anni dopo la fine del divieto di avere contatti e di accedere ad aree
+determinate ai sensi degli articoli 67b del Codice penale, 50b CPM o 16a
+capoverso 2 DPMin.
+2 Nei
+
+casi di cui al capoverso 1 lettere c e d, i dati non sono cancellati se
+l’assoluzione o l’abbandono del procedimento sono avvenuti per non imputabilità
+dell’autore.
 
 3 Tutti i dati che non sono stati cancellati in virtù del capoverso 1 sono cancellati,
 
@@ -550,16 +568,23 @@ committente chiede al servizio competente per la gestione di AFIS di cancellare 
 dati.
 3 Si può prescindere dal chiedere il consenso a un’autorità estera.
 
+15
+
+8
+
+Introdotta dal n. I dell’O del 28 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4479).
+
+Trattamento dei dati segnaletici di natura biometrica. O
+
 Art. 20
+
+361.3
 
 Cancellazione di tracce e dei dati segnaletici di natura biometrica
 di persone decedute
 
 Fedpol cancella una traccia e i dati segnaletici di natura biometrica di una persona
 deceduta nonché i dati inerenti al caso:
-
-8
-
 a.
 
 su richiesta dell’autorità che ha fornito i dati; essa esige la cancellazione in
@@ -574,11 +599,7 @@ c.
 
 d’ufficio dopo 30 anni, eccetto per le tracce di reati imprescrittibili.
 
-Trattamento dei dati segnaletici di natura biometrica. O
-
 Art. 21
-
-361.3
 
 Cancellazione dei dati segnaletici di natura biometrica rilevati
 al di fuori di un procedimento penale
@@ -624,29 +645,26 @@ Art. 23
 
 Trattamento delle comunicazioni di cancellazione
 
-Il servizio competente per la gestione di AFIS cancella, sulla base della comunicazione di cui all’articolo 22, i dati in IPAS conformemente all’articolo 9 dell’ordinanza IPAS del 15 ottobre 200812. Al contempo fa cancellare i dati segnaletici di
+Il servizio competente per la gestione di AFIS cancella, sulla base della comunicazione di cui all’articolo 22, i dati in IPAS conformemente all’articolo 9 dell’ordinanza IPAS del 15 ottobre 200816. Al contempo fa cancellare i dati segnaletici di
 natura biometrica in AFIS.
+16
+
+RS 361.2
+
+9
+
+361.3
+
+Coordinamento e prestazioni di servizio della polizia
 
 Sezione 6: Disposizioni finali
 Art. 24
 
 Abrogazione di un altro atto normativo
 
-L’ordinanza del 21 novembre 200113 sul trattamento dei dati segnaletici di natura
+L’ordinanza del 21 novembre 200117 sul trattamento dei dati segnaletici di natura
 biometrica è abrogata.
-
-12
-13
-
-RS 361.2
-[RU 2002 171, 2004 2577 4813 all. n. 11, 2006 957 1945 all. 3 n. 7, 2008 4943 n. I 13]
-
-9
-
-361.3
 Art. 25
-
-Coordinamento e prestazioni di servizio della polizia
 
 Modifica di altri atti normativi
 
@@ -670,7 +688,11 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° settembre 2014.
 
+17
+
 10
+
+[RU 2002 171, 2004 2577 4813 all. n. 11, 2006 957 1945 all. 3 n. 7, 2008 4943 n. I 13]
 
 Trattamento dei dati segnaletici di natura biometrica. O
 
@@ -681,9 +703,9 @@ Allegato
 Modifica di altri atti normativi
 Modifica di altri atti normativi
 Gli atti normativi qui appresso sono modificati come segue:
-…14
+…18
 
-14
+18
 
 Le mod. possono essere consultate alla RU 2014 163.
 
