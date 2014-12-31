@@ -3,15 +3,15 @@ jurisdiction: "LU"
 number: "892a"
 title: "Sozialhilfeverordnung"
 lang: "de"
-version: "2014-07-01"
-source: "https://www.lexfind.ch/tolv/57909/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/57910/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10955"
 format: "pdf"
 ---
 
 Nr. 892a
 Sozialhilfeverordnung
-vom 13. Juli 1990* (Stand 1. Juli 2014)
+vom 13. Juli 1990* (Stand 1. Januar 2015)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 30 Absatz 3, 46 Unterabsatz d, 56 Absatz 2 und 70 des Sozialhilfegesetzes vom 24. Oktober 1989 1, 2
@@ -220,15 +220,21 @@ www.skos.ch
 
 Nr. 892a
 
-§ 13b 17
-
 5
+
+§ 13abis 17 Grundbedarf für Personen in Zweck-Wohngemeinschaften
+Für Personen in Zweck-Wohngemeinschaften wird der Grundbedarf für den Lebensunterhalt unabhängig von der gesamten Haushaltsgrösse festgelegt. Er bemisst sich nach
+der Anzahl Personen in der Unterstützungseinheit. In Abweichung von den SKOSRichtlinien wird der entsprechende Grundbedarf bei einer Person in einer Unterstützungseinheit um 20 Prozent und bei mehreren Personen in einer Unterstützungseinheit
+um 15 Prozent reduziert.
+
+§ 13b 18
+
 Integrationszulage für Nichterwerbstätige
 
 In Abweichung von den SKOS-Richtlinien beträgt die Integrationszulage für Nichterwerbstätige, die das 16. Altersjahr vollendet haben, je nach der erbrachten Leistung und
 ihrer Bedeutung für den Integrationsprozess Fr. 100.– bis 200.– pro Person und Monat.
 
-§ 13c 18
+§ 13c 19
 
 Einkommens-Freibeträge für Erwerbstätige
 
@@ -271,18 +277,11 @@ Fr. 500.–
 2
 Erwerbseinkommen von weniger als Fr. 100.– pro Person und Monat gelten als Freibeträge und werden nicht mit der wirtschaftlichen Sozialhilfe verrechnet.
 
-§ 13d 19
-
-Obergrenze der kumulierten Integrationszulagen
-und der Erwerbsfreibeträge
-Die Obergrenze der kumulierten Integrationszulagen und der Erwerbsfreibeträge beträgt
-pro Haushalt und pro Monat Fr. 850.–.
-
 17
 
+Eingefügt durch Änderung vom 9. Dezember 2014, in Kraft seit dem 1. Januar 2015 (G 2014 418).
 Eingefügt durch Änderung vom 18. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 427).
 Die bisherigen §§ 13b und 13c wurden neu zu den §§ 13c und 13d.
-Fassung gemäss Änderung vom 26. April 2005, in Kraft seit dem 1. Juli 2005 (G 2005 111).
 19
 Fassung gemäss Änderung vom 26. April 2005, in Kraft seit dem 1. Juli 2005 (G 2005 111).
 18
@@ -290,6 +289,13 @@ Fassung gemäss Änderung vom 26. April 2005, in Kraft seit dem 1. Juli 2005 (G 
 6
 
 Nr. 892a
+
+§ 13d 20
+
+Obergrenze der kumulierten Integrationszulagen
+und der Erwerbsfreibeträge
+Die Obergrenze der kumulierten Integrationszulagen und der Erwerbsfreibeträge beträgt
+pro Haushalt und pro Monat Fr. 850.–.
 
 2. Kostenersatzpflicht nach kantonalem Recht
 a. Verfahren zwischen den Gemeinden
@@ -302,19 +308,17 @@ Meldung an die kostenersatzpflichtige Gemeinde
 
 Ist die Gemeinde des Wohnsitzes oder des Aufenthaltsorts des Hilfebedürftigen nicht
 kostenpflichtig (§§ 34 und 35 des Sozialhilfegesetzes), meldet das Sozialamt innert 20
-Tagen seit der Gewährung der wirtschaftlichen Sozialhilfe den Entscheid an das Sozialamt der kostenersatzpflichtigen Gemeinde (§ 74 Sozialhilfegesetz). 20
-
+Tagen seit der Gewährung der wirtschaftlichen Sozialhilfe den Entscheid an das Sozialamt der kostenersatzpflichtigen Gemeinde (§ 74 Sozialhilfegesetz). 21
 2
 
 Bestehen Zweifel über die Kostenersatzpflicht einer Gemeinde, meldet das Sozialamt
 den Entscheid an das Sozialamt der vorherigen Wohnsitzgemeinde und der Heimatgemeinde des Hilfebedürftigen.
 3
-
 Das meldende Sozialamt teilt dem Sozialamt der kostenersatzpflichtigen Gemeinde
 oder der vorherigen Wohnsitzgemeinde sowie der Heimatgemeinde die Gründe für die
-Gewährung der wirtschaftlichen Sozialhilfe und für die Kostenersatzpflicht mit. 21
+Gewährung der wirtschaftlichen Sozialhilfe und für die Kostenersatzpflicht mit. 22
 
-§ 15 22
+§ 15 23
 
 Nichtanerkennung
 
@@ -323,15 +327,33 @@ Nichtanerkennung
 Anerkennt das Sozialamt den Entscheid des meldenden Sozialamtes über die wirtschaftliche Sozialhilfe oder das Begehren auf Kostenersatzpflicht nicht, hat es beim
 meldenden Sozialamt innert 20 Tagen begründet Widerspruch zu erheben.
 2
+
 Wird die Frist nicht eingehalten, kann das meldende Sozialamt die von ihm geleistete
 wirtschaftliche Sozialhilfe bis zum Eingang des Widerspruchs in Rechnung stellen.
+
 3
 
 Streitige Ansprüche auf Kostenersatz sind mit verwaltungsrechtlicher Klage nach den
-§§ 164–172 des Gesetzes über die Verwaltungsrechtspflege 23 geltend zu machen.
+§§ 164–172 des Gesetzes über die Verwaltungsrechtspflege 24 geltend zu machen.
 
-§ 16 24
+20
 
+Fassung gemäss Änderung vom 26. April 2005, in Kraft seit dem 1. Juli 2005 (G 2005 111).
+Fassung gemäss Änderung vom 2. September 2003, in Kraft seit dem 1. Januar 2003 (G 2003 298).
+Gemäss Änderung vom 13. Dezember 1994, in Kraft seit dem 1. Januar 1995 (G 1994 500), wurde
+Absatz 3 eingefügt.
+23
+Fassung gemäss Änderung vom 13. Dezember 1994, in Kraft seit dem 1. Januar 1995 (G 1994 500).
+24
+SRL Nr. 40
+21
+22
+
+Nr. 892a
+
+§ 16 25
+
+7
 Meldung an die vorletzte Wohnsitzgemeinde
 
 1
@@ -339,28 +361,12 @@ Meldung an die vorletzte Wohnsitzgemeinde
 Wird im Widerspruch dargetan, die vorletzte Wohnsitzgemeinde des Hilfebedürftigen
 sei kostenersatzpflichtig, hat das meldende Sozialamt dies der vorletzten Wohnsitzgemeinde des Hilfebedürftigen innert 20 Tagen seit Eingang des Widerspruchs anzuzeigen. § 14 Absatz 3 der Verordnung gilt sinngemäss.
 2
-
 Anerkennt das Sozialamt der vorletzten Wohnsitzgemeinde den Entscheid über die
 wirtschaftliche Sozialhilfe oder die Kostenersatzpflicht nicht, gilt das Verfahren gemäss
 § 15.
-20
-
-Fassung gemäss Änderung vom 2. September 2003, in Kraft seit dem 1. Januar 2003 (G 2003 298).
-Gemäss Änderung vom 13. Dezember 1994, in Kraft seit dem 1. Januar 1995 (G 1994 500), wurde
-Absatz 3 eingefügt.
-22
-Fassung gemäss Änderung vom 13. Dezember 1994, in Kraft seit dem 1. Januar 1995 (G 1994 500).
-23
-SRL Nr. 40
-24
-Fassung gemäss Änderung vom 13. Dezember 1994, in Kraft seit dem 1. Januar 1995 (G 1994 500).
-21
-
-Nr. 892a
 
 § 17
 
-7
 Rechnungsstellung
 
 1
@@ -374,19 +380,18 @@ Die Rechnung ist innert 30 Tagen zu begleichen.
 
 3
 
-... 25
+... 26
 
 b. Verfahren zwischen den Gemeinden und dem Kanton
 
-§ 18 26
+§ 18 27
 
 Meldung bei Kostenersatzpflicht des Kantons
-
 Ist der Kanton kostenersatzpflichtig (§ 33 Sozialhilfegesetz), erlässt das Sozialamt der
 Wohnsitzgemeinde oder des Aufenthaltsorts des Hilfebedürftigen innert 20 Tagen seit
 der Gewährung der wirtschaftlichen Sozialhilfe eine Meldung an die Dienststelle Soziales und Gesellschaft.
 
-§ 19 27
+§ 19 28
 
 Meldung bei Kostenersatzpflicht einer Gemeinde
 
@@ -394,30 +399,20 @@ Ist eine Gemeinde gegenüber dem Kanton kostenersatzpflichtig (§ 34 Sozialhilfe
 erlässt die Dienststelle Soziales und Gesellschaft innert 20 Tagen seit der Meldung des
 Wohnsitz- oder Aufenthaltskantons eine Meldung an das Sozialamt der kostenersatzpflichtigen Gemeinde.
 
-§ 20 28
+§ 20 29
 
 Rechtsverweis
+
 Im Verhältnis zwischen den Gemeinden und dem Kanton sind im übrigen die Bestimmungen des § 14 Absätze 2 und 3 und der §§ 15–17 sinngemäss anzuwenden.
-
-3. Kostenersatzpflicht nach Bundesrecht
-§ 21
-
-Zuständigkeiten
-
-1
-
-Zuständige kantonale Stelle nach den Artikeln 29 und 33 des Bundesgesetzes über die
-Zuständigkeit für die Unterstützung Bedürftiger vom 24. Juni 1977 29 ist die Dienststelle
-Soziales und Gesellschaft.
 25
 
+Fassung gemäss Änderung vom 13. Dezember 1994, in Kraft seit dem 1. Januar 1995 (G 1994 500).
 Aufgehoben durch Änderung vom 1. September 1998, in Kraft seit dem 1. Juli 1998 (G 1998 306).
 Fassung gemäss Änderung vom 2. September 2003, in Kraft seit dem 1. Januar 2003 (G 2003 298).
-Fassung gemäss Änderung vom 2. September 2003, in Kraft seit dem 1. Januar 2003 (G 2003 298).
 28
-Fassung gemäss Änderung vom 13. Dezember 1994, in Kraft seit dem 1. Januar 1995 (G 1994 500).
+Fassung gemäss Änderung vom 2. September 2003, in Kraft seit dem 1. Januar 2003 (G 2003 298).
 29
-SR 851.1
+Fassung gemäss Änderung vom 13. Dezember 1994, in Kraft seit dem 1. Januar 1995 (G 1994 500).
 26
 27
 
@@ -425,11 +420,21 @@ SR 851.1
 
 Nr. 892a
 
-2
-Zuständig zum Erlass von Abweisungsbeschlüssen und zur Beschwerdeführung nach
-Artikel 34 des Bundesgesetzes über die Zuständigkeit für die Unterstützung Bedürftiger 30 ist das Gesundheits- und Sozialdepartement.
+3. Kostenersatzpflicht nach Bundesrecht
+§ 21
 
-4. Rückerstattung und Verwandtenunterstützung 31
+Zuständigkeiten
+Zuständige kantonale Stelle nach den Artikeln 29 und 33 des Bundesgesetzes über die
+Zuständigkeit für die Unterstützung Bedürftiger vom 24. Juni 1977 30 ist die Dienststelle
+Soziales und Gesellschaft.
+1
+
+2
+
+Zuständig zum Erlass von Abweisungsbeschlüssen und zur Beschwerdeführung nach
+Artikel 34 des Bundesgesetzes über die Zuständigkeit für die Unterstützung Bedürftiger 31 ist das Gesundheits- und Sozialdepartement.
+
+4. Rückerstattung und Verwandtenunterstützung 32
 § 22
 
 Zuständigkeiten
@@ -439,8 +444,9 @@ Zuständigkeiten
 Für Rückerstattungsentscheide ist die Sozialbehörde der Gemeinde zuständig, welche
 die wirtschaftliche Sozialhilfe zuletzt geleistet hat.
 2
+
 Für die Geltendmachung der Verwandtenunterstützung (§ 36 Sozialhilfegesetz) ist die
-Sozialbehörde der Gemeinde zuständig, welche die wirtschaftliche Sozialhilfe leistet. 32
+Sozialbehörde der Gemeinde zuständig, welche die wirtschaftliche Sozialhilfe leistet. 33
 
 III. Inkassohilfe und Bevorschussung
 1. Inkassohilfe
@@ -457,29 +463,30 @@ die Schuldner des unterhaltspflichtigen Elternteils (Art. 291 ZGB) und die Siche
 
 Dem Gesuch um unentgeltliche Inkassohilfe sind der Rechtstitel gemäss § 24 der Verordnung und der Schriftenempfangsschein beizulegen.
 
-2. Bevorschussung
-§ 24
-
-Rechtstitel
-
-1
-
-Rechtstitel im Sinn von § 45 Absatz 2 des Sozialhilfegesetzes sind
-a. rechtskräftige Urteile und Entscheide über vorsorgliche Massnahmen, die schweizerische Gerichte gefällt haben,
 30
-31
-32
 
 SR 851.1
+SR 851.1
 Fassung gemäss Änderung vom 13. Dezember 1994, in Kraft seit dem 1. Januar 1995 (G 1994 500).
+33
 Fassung gemäss Änderung vom 13. Dezember 1994, in Kraft seit dem 1. Januar 1995 (G 1994 500).
+31
+32
 
 Nr. 892a
 
 9
 
+2. Bevorschussung
+§ 24
+
+Rechtstitel
+Rechtstitel im Sinn von § 45 Absatz 2 des Sozialhilfegesetzes sind
+a. rechtskräftige Urteile und Entscheide über vorsorgliche Massnahmen, die schweizerische Gerichte gefällt haben,
 b. Unterhaltsverträge, die von der Kindes- und Erwachsenenschutzbehörde oder vom
-Richter genehmigt wurden (Art. 287 Abs. 1 und 3 ZGB) 33.
+Richter genehmigt wurden (Art. 287 Abs. 1 und 3 ZGB) 34.
+1
+
 2
 
 Rechtskräftige Urteile und Entscheide über vorsorgliche Massnahmen im Sinn von Absatz 1 Unterabsatz a sind
@@ -493,59 +500,59 @@ Massnahmen im Unterhaltsverfahren (Art. 281 ZGB).
 3
 Andere Rechtstitel berechtigen nur zu einer Bevorschussung, wenn sie vorher von der
 Sozialbehörde anerkannt worden sind. Dazu gehören insbesondere
-a. schriftliche Vereinbarungen oder Schuldanerkennungen über Unterhaltsbeiträge ohne die Genehmigung der Kindes- und Erwachsenenschutzbehörde oder des Richters, 34
+a. schriftliche Vereinbarungen oder Schuldanerkennungen über Unterhaltsbeiträge ohne die Genehmigung der Kindes- und Erwachsenenschutzbehörde oder des Richters, 35
 b. ausländische Urteile.
 
 § 25
 
 Einkommensgrenze
+
+1
+
 Kein Anspruch auf Bevorschussung besteht, wenn das Reineinkommen nach Steuergesetz
 a. des Elternteils, in dessen Haushalt das unterhaltsberechtigte Kind lebt, Fr. 33 000.–
 pro Jahr übersteigt oder
 b. des Stiefelternteils, in dessen Haushalt das unterhaltsberechtigte Kind lebt,
-Fr. 50 000.– pro Jahr übersteigt. 35
-1
-
+Fr. 50 000.– pro Jahr übersteigt. 36
 2
 
 Für jedes Kind, das vom Eltern- beziehungsweise Stiefelternteil unterhalten wird, erhöhen sich die in Absatz 1 festgesetzten Einkommensgrenzen um Fr. 10 000.– pro
-Jahr. 36
-3
+Jahr. 37
 
+34
+
+Fassung gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 353).
+Fassung gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 353).
+Fassung gemäss Änderung vom 22. Dezember 1992, in Kraft seit dem 1. Januar 1993 (G 1993 112).
+37
+Fassung gemäss Änderung vom 11. Dezember 2001, in Kraft seit dem 1. Januar 2002 (G 2001 501).
+35
+36
+
+10
+
+Nr. 892a
+
+3
 Massgebend ist das Reineinkommen gemäss der letzten Steuerveranlagung abzüglich
-bevorschusster Unterhaltsbeiträge. 37
+bevorschusster Unterhaltsbeiträge. 38
 4
 
 Weichen die tatsächlichen Verhältnisse bei der Einreichung des Gesuchs oder während
 der Bevorschussung um mehr als 15 Prozent vom massgebenden Reineinkommen ab,
 werden die tatsächlichen Verhältnisse berücksichtigt.
 
-33
-
-Fassung gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 353).
-Fassung gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 353).
-Fassung gemäss Änderung vom 22. Dezember 1992, in Kraft seit dem 1. Januar 1993 (G 1993 112).
-36
-Fassung gemäss Änderung vom 11. Dezember 2001, in Kraft seit dem 1. Januar 2002 (G 2001 501).
-37
-Fassung gemäss Änderung vom 19. August 2008, in Kraft seit dem 1. Januar 2009 (G 2008 355).
-34
-35
-
-10
-
 § 26
 
-Nr. 892a
 Vermögensgrenze
 
 1
 
-Kein Anspruch auf Bevorschussung besteht, wenn das Reinvermögen nach Steuergesetz 38, 39
+Kein Anspruch auf Bevorschussung besteht, wenn das Reinvermögen nach Steuergesetz 39, 40
 a. des Elternteils, in dessen Haushalt das unterhaltsberechtigte Kind lebt, Fr. 33 000.–
 übersteigt oder
 b. des Stiefelternteils, in dessen Haushalt das unterhaltsberechtigte Kind lebt,
-Fr. 55 000.– übersteigt. 40
+Fr. 55 000.– übersteigt. 41
 2
 
 Massgebend ist das Reinvermögen gemäss der letzten Steuerveranlagung.
@@ -559,30 +566,40 @@ werden die tatsächlichen Verhältnisse berücksichtigt.
 § 27
 
 Beginn der Bevorschussung
-
 Bevorschusst werden die Unterhaltsbeiträge, welche im Monat der Einreichung des Gesuchs fällig werden.
 
 § 28
-
 Kinderzulagen
-
 Kinderzulagen, die der unterhaltspflichtige Elternteil zusätzlich zu den Unterhaltsbeiträgen zu bezahlen hat, werden nicht bevorschusst.
-
 § 29
 
 Dauer der Bevorschussung
-Die Unterhaltsbeiträge werden jeweils während längstens eines Jahres bevorschusst.
-Nachher hat das Sozialamt zu prüfen, ob eine Anpassung im Sinn von § 13 des Sozialhilfegesetzes notwendig ist.
 
 1
 
+Die Unterhaltsbeiträge werden jeweils während längstens eines Jahres bevorschusst.
+Nachher hat das Sozialamt zu prüfen, ob eine Anpassung im Sinn von § 13 des Sozialhilfegesetzes notwendig ist.
 2
 
 Die Bevorschussung endet mit der Volljährigkeit des unterhaltsberechtigten Kindes.
 Vorbehalten bleibt Artikel 277 Absatz 2 ZGB.
 
+38
+
+Fassung gemäss Änderung vom 19. August 2008, in Kraft seit dem 1. Januar 2009 (G 2008 355).
+SRL Nr. 620
+Fassung gemäss Steuerverordnung vom 12. Dezember 2000, in Kraft seit dem 1. Januar 2001
+(G 2000 430).
+41
+Fassung gemäss Änderung vom 22. Dezember 1992, in Kraft seit dem 1. Januar 1993 (G 1993 112).
+39
+40
+
+Nr. 892a
+
 § 30
 
+11
 Unterlagen zum Gesuch
 
 1
@@ -591,20 +608,6 @@ Das unterhaltsberechtigte Kind beziehungsweise sein Vertreter hat zum Gesuch fol
 a. einen Rechtstitel gemäss § 25 der Verordnung,
 b. den Schriftenempfangsschein,
 c. die letzte Steuerveranlagung und das Doppel der letzten Steuererklärung des Elternbzw. Stiefelternteils, in dessen Haushalt das unterhaltsberechtigte Kind lebt,
-
-38
-
-SRL Nr. 620
-Fassung gemäss Steuerverordnung vom 12. Dezember 2000, in Kraft seit dem 1. Januar 2001
-(G 2000 430).
-40
-Fassung gemäss Änderung vom 22. Dezember 1992, in Kraft seit dem 1. Januar 1993 (G 1993 112).
-39
-
-Nr. 892a
-
-11
-
 d. den neusten Lohnausweis des Eltern- beziehungsweise Stiefelternteils, in dessen
 Haushalt das unterhaltsberechtigte Kind lebt,
 e. allfällige Unterlagen über das Einkommen und Vermögen des unterhaltsberechtigten
@@ -631,39 +634,35 @@ Verwendung eingehender Zahlungen
 1
 
 Die Verwendung eingehender Zahlungen richtet sich nach den Artikeln 85 ff. des
-Schweizerischen Obligationenrechts (OR) vom 30. März 1911 41.
+Schweizerischen Obligationenrechts (OR) vom 30. März 1911 42.
 2
 
 Das Sozialamt hat dem unterhaltsberechtigten Kind einen allfälligen Überschuss auszubezahlen.
 
+42
+
+SR 220
+
+12
+
+Nr. 892a
+
 IV. Mutterschaftsbeihilfe
-§§ 33–34 42
-§ 35 43
+§§ 33–34 43
+§ 35 44
 
 Umfang
 
 Für den Umfang der Mutterschaftsbeihilfe gelten die SKOS-Richtlinien sowie die
 §§ 13a–13c.
 
-41
-
-SR 220
-Aufgehoben durch Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008
-(G 2007 422).
-43
-Fassung gemäss Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 422).
-42
-
-12
-
 § 36
 
-Nr. 892a
 Vermögensgrenze
 
 1
 
-Der Anspruch auf Mutterschaftsbeihilfe entfällt, wenn das Reinvermögen nach Steuergesetz bei der alleinstehenden Mutter Fr. 33 000.– und bei im gleichen Haushalt lebenden Eltern Fr. 44 000.– übersteigt. 44
+Der Anspruch auf Mutterschaftsbeihilfe entfällt, wenn das Reinvermögen nach Steuergesetz bei der alleinstehenden Mutter Fr. 33 000.– und bei im gleichen Haushalt lebenden Eltern Fr. 44 000.– übersteigt. 45
 2
 
 Massgebend ist das Reinvermögen gemäss der letzten Steuerrechnung.
@@ -680,6 +679,9 @@ die Mutter schriftlich zu verpflichten, die bezogene Mutterschaftsbeihilfe zurü
 § 37
 
 Unterlagen zum Gesuch
+
+1
+
 Die anspruchsberechtigte Mutter hat zum Gesuch folgende Unterlagen beizubringen:
 a. eine ärztliche Bescheinigung über den mutmasslichen Geburtstermin und den Geburtsschein,
 b. den Schriftenempfangsschein,
@@ -687,89 +689,85 @@ c. die letzte Steuerrechnung und das Doppel der letzten Steuererklärung,
 d. den neusten Lohnausweis,
 e. den Mietvertrag,
 f. den Versicherungsausweis der Krankenkasse.
-1
-
 2
 
 Das Sozialamt kann weitere Unterlagen einverlangen.
 
-§§ 38–39 45
+§§ 38–39 46
+43
 
-V. Sozialhilfe für Personen aus dem Asylbereich 46
-... 47
-
-44
-
+Aufgehoben durch Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008
+(G 2007 422).
+Fassung gemäss Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 422).
+45
 Fassung gemäss Änderung vom 11. Dezember 2001, in Kraft seit dem 1. Januar 2002 (G 2001 501).
+46
 Aufgehoben durch Änderung vom 2. September 2003, in Kraft seit dem 1. Januar 2003
 (G 2003 298).
-46
-Fassung gemäss Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 422).
-47
-Die Zwischentitel «1. Verfahren» sowie «a. Ordentliches Verfahren» wurden gemäss Änderung vom 30.
-November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 422), aufgehoben.
-45
+44
 
 Nr. 892a
 
 13
 
-§ 40 48
-Die Einzelheiten der Sozialhilfe für Personen aus dem Asylbereich sind in der Kantonalen Asylverordnung vom 30. November 2007 49 geregelt.
+V. Sozialhilfe für Personen aus dem Asylbereich 47
+... 48
+§ 40 49
+Die Einzelheiten der Sozialhilfe für Personen aus dem Asylbereich sind in der Kantonalen Asylverordnung vom 30. November 2007 50 geregelt.
 
-§§ 41–42 50
+§§ 41–42 51
 
-... 51
+... 52
 
-§ 43 52
+§ 43 53
 
-... 53
-§§ 44–46 54
+... 54
+§§ 44–46 55
 
-… 55
-§§ 47–48 56
-§ 49 57
+… 56
 
-48
+47
 
 Fassung gemäss Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 422).
-SRL Nr. 892b
+Die Zwischentitel «1. Verfahren» sowie «a. Ordentliches Verfahren» wurden gemäss Änderung vom 30.
+November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 422), aufgehoben.
+49
+Fassung gemäss Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 422).
 50
+SRL Nr. 892b
+51
 Aufgehoben durch Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008
 (G 2007 422).
-51
-Der Zwischentitel «b. Vereinfachtes Verfahren» sowie § 43 wurden gemäss Änderung vom
-30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 422), aufgehoben.
 52
 Der Zwischentitel «b. Vereinfachtes Verfahren» sowie § 43 wurden gemäss Änderung vom
 30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 422), aufgehoben.
 53
-Der Zwischentitel «2. Zuständigkeiten» sowie die §§ 44–46 wurden gemäss Änderung vom
+Der Zwischentitel «b. Vereinfachtes Verfahren» sowie § 43 wurden gemäss Änderung vom
 30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 422), aufgehoben.
 54
 Der Zwischentitel «2. Zuständigkeiten» sowie die §§ 44–46 wurden gemäss Änderung vom
 30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 422), aufgehoben.
 55
-Der Zwischentitel «3. Höhe und Berechnung der Baukostenbeiträge» und die §§ 47 und 48 wurden
-gemäss Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 422), aufgehoben.
+Der Zwischentitel «2. Zuständigkeiten» sowie die §§ 44–46 wurden gemäss Änderung vom
+30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 422), aufgehoben.
 56
 Der Zwischentitel «3. Höhe und Berechnung der Baukostenbeiträge» und die §§ 47 und 48 wurden
 gemäss Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 422), aufgehoben.
-57
-Aufgehoben durch Änderung vom 9. April 1991, in Kraft seit dem 1. Mai 1991 (G 1991 130).
-49
+48
 
 14
 
 Nr. 892a
 
-§§ 50–51 58
+§§ 47–48 57
+§ 49 58
+§§ 50–51 59
 
-... 59
-§ 52 60
+... 60
+§ 52 61
 
-... 61
-§ 53 62
+... 62
+§ 53 63
 
 VII. Aufnahme von Personen in Privathaushalte,
 Heime und sonstige Einrichtungen
@@ -780,71 +778,91 @@ Bewilligungsvoraussetzungen
 1
 
 Die Gemeinde beziehungsweise das Gesundheits- und Sozialdepartement erteilt die
-Bewilligung zur Aufnahme von Betagten über 65 Jahren, Behinderten und Betreuungsbedürftigen, wenn der Gesuchsteller nachweist, dass 63
-a. der Leiter und die Mitarbeiter aufgrund ihrer Persönlichkeit, Gesundheit und Ausbildung für die vorgesehene Aufgabe geeignet sind,
-b. die Anzahl Mitarbeiter dafür ausreicht,
-c. für gesunde und abwechslungsreiche Ernährung und für gute Pflege gesorgt ist,
-d. die ärztliche Versorgung jederzeit gewährleistet ist,
-e. das Betreuungsverhältnis hinreichend geregelt und die Taxe angemessen ist, 64
+Bewilligung zur Aufnahme von Betagten über 65 Jahren, Behinderten und Betreuungsbedürftigen, wenn der Gesuchsteller nachweist, dass 64
 
+57
+
+Der Zwischentitel «3. Höhe und Berechnung der Baukostenbeiträge» und die §§ 47 und 48 wurden
+gemäss Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 422), aufgehoben.
 58
-
+Aufgehoben durch Änderung vom 9. April 1991, in Kraft seit dem 1. Mai 1991 (G 1991 130).
+59
 Aufgehoben durch Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008
 (G 2007 422).
-Der Zwischentitel «4. Auszahlung der Baukostenbeiträge» sowie § 52 wurden gemäss Änderung vom
-30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 422), aufgehoben.
 60
 Der Zwischentitel «4. Auszahlung der Baukostenbeiträge» sowie § 52 wurden gemäss Änderung vom
 30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 422), aufgehoben.
 61
-Der Zwischentitel «VI. Betriebskostenbeiträge an Pflegeheime» und § 53 wurden durch Änderung vom
-19. Juni 1998, in Kraft seit dem 1. Juli 1998 (G 1998 172), aufgehoben.
+Der Zwischentitel «4. Auszahlung der Baukostenbeiträge» sowie § 52 wurden gemäss Änderung vom
+30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 422), aufgehoben.
 62
 Der Zwischentitel «VI. Betriebskostenbeiträge an Pflegeheime» und § 53 wurden durch Änderung vom
 19. Juni 1998, in Kraft seit dem 1. Juli 1998 (G 1998 172), aufgehoben.
 63
-Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
+Der Zwischentitel «VI. Betriebskostenbeiträge an Pflegeheime» und § 53 wurden durch Änderung vom
+19. Juni 1998, in Kraft seit dem 1. Juli 1998 (G 1998 172), aufgehoben.
 64
-Gemäss Änderung vom 13. Mai 2008, in Kraft seit dem 1. Juni 2008 (G 2008 210), wurde der Absatz
-1e neu gefasst und die Absätze 1h und 2 wurden eingefügt. Die bisherigen Absätze 2 und 3 wurden neu
-zu den Absätzen 3 und 4.
-59
+Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
 
 Nr. 892a
 
 15
 
-f.
-
-die Gebäulichkeiten und Einrichtungen den Erfordernissen einer sachgerechten
+a. der Leiter und die Mitarbeiter aufgrund ihrer Persönlichkeit, Gesundheit und Ausbildung für die vorgesehene Aufgabe geeignet sind,
+b. die Anzahl Mitarbeiter dafür ausreicht,
+c. für gesunde und abwechslungsreiche Ernährung und für gute Pflege gesorgt ist,
+d. die ärztliche Versorgung jederzeit gewährleistet ist,
+e. das Betreuungsverhältnis hinreichend geregelt und die Taxe angemessen ist, 65
+f. die Gebäulichkeiten und Einrichtungen den Erfordernissen einer sachgerechten
 Pflege, der Wohnhygiene und des Brandschutzes entsprechen,
 g. eine ausreichende wirtschaftliche Grundlage vorhanden ist,
-h. ein angemessener Versicherungsschutz besteht 65.
-
+h. ein angemessener Versicherungsschutz besteht 66.
 2
 
 Einrichtungen, die mehr als drei Personen aufnehmen, haben eine prozessorientierte
 Qualitätssicherung einzurichten, die Aussagen über die Qualität der Betriebsstruktur, der
-Arbeitsabläufe und der Dienstleistungen ermöglicht. 66
+Arbeitsabläufe und der Dienstleistungen ermöglicht. 67
 3
 
-Die Bewilligung kann mit Auflagen verbunden und befristet werden. 67
+Die Bewilligung kann mit Auflagen verbunden und befristet werden. 68
 
 4
 
 Vorbehalten bleiben die Bestimmungen des Gastgewerbegesetzes vom 15. September
-1997 68. 69
+1997 69. 70
 
 § 55
 
 Meldepflicht
-
 Der Bewilligungsinhaber hat der Bewilligungsinstanz wesentliche Änderungen in der
 Organisation oder an den Gebäulichkeiten und Einrichtungen rechtzeitig vorher zu melden. Dies gilt insbesondere für eine allfällige Erweiterung, Verlegung oder Einstellung
 des Betriebs sowie für den Wechsel des Leiters.
 
-§ 56 70
+65
 
+Gemäss Änderung vom 13. Mai 2008, in Kraft seit dem 1. Juni 2008 (G 2008 210), wurde der Absatz
+1e neu gefasst und die Absätze 1h und 2 wurden eingefügt. Die bisherigen Absätze 2 und 3 wurden neu
+zu den Absätzen 3 und 4.
+66
+Gemäss Änderung vom 13. Mai 2008, in Kraft seit dem 1. Juni 2008 (G 2008 210), wurde der Absatz 1e neu gefasst und die Absätze 1h und 2 wurden eingefügt. Die bisherigen Absätze 2 und 3 wurden
+neu zu den Absätzen 3 und 4.
+67
+Gemäss Änderung vom 13. Mai 2008, in Kraft seit dem 1. Juni 2008 (G 2008 210), wurde der Absatz 1e neu gefasst und die Absätze 1h und 2 wurden eingefügt. Die bisherigen Absätze 2 und 3 wurden
+neu zu den Absätzen 3 und 4.
+68
+Gemäss Änderung vom 13. Mai 2008, in Kraft seit dem 1. Juni 2008 (G 2008 210), wurde der Absatz 1e neu gefasst und die Absätze 1h und 2 wurden eingefügt. Die bisherigen Absätze 2 und 3 wurden
+neu zu den Absätzen 3 und 4.
+69
+SRL Nr. 980
+70
+Gemäss Änderung vom 13. Mai 2008, in Kraft seit dem 1. Juni 2008 (G 2008 210), wurde der Absatz 1e neu gefasst und die Absätze 1h und 2 wurden eingefügt. Die bisherigen Absätze 2 und 3 wurden
+neu zu den Absätzen 3 und 4.
+
+16
+
+§ 56 71
+
+Nr. 892a
 Aufnahmeverbot
 
 Die bewilligungsfreie Aufnahme von Personen in Privathaushalte, Heime und sonstige
@@ -853,40 +871,19 @@ Einrichtungen gemäss § 71 des Sozialhilfegesetzes wird untersagt, wenn die Vor
 § 57
 
 Aufsicht
-Die Mitarbeiter des Sozialamtes beziehungsweise der Dienststelle Soziales und Gesellschaft besuchen periodisch mindestens alle zwei Jahre diejenigen Privathaushalte, Heime und sonstigen Einrichtungen, die Betagte über 65 Jahre, Behinderte und Betreuungsbedürftige aufnehmen. Sie prüfen, ob deren Wohlergehen gewährleistet ist, und erstatten
-der Bewilligungsinstanz Bericht.
 
 1
 
-65
-
-Gemäss Änderung vom 13. Mai 2008, in Kraft seit dem 1. Juni 2008 (G 2008 210), wurde der Absatz 1e neu gefasst und die Absätze 1h und 2 wurden eingefügt. Die bisherigen Absätze 2 und 3 wurden
-neu zu den Absätzen 3 und 4.
-66
-Gemäss Änderung vom 13. Mai 2008, in Kraft seit dem 1. Juni 2008 (G 2008 210), wurde der Absatz 1e neu gefasst und die Absätze 1h und 2 wurden eingefügt. Die bisherigen Absätze 2 und 3 wurden
-neu zu den Absätzen 3 und 4.
-67
-Gemäss Änderung vom 13. Mai 2008, in Kraft seit dem 1. Juni 2008 (G 2008 210), wurde der Absatz 1e neu gefasst und die Absätze 1h und 2 wurden eingefügt. Die bisherigen Absätze 2 und 3 wurden
-neu zu den Absätzen 3 und 4.
-68
-SRL Nr. 980
-69
-Gemäss Änderung vom 13. Mai 2008, in Kraft seit dem 1. Juni 2008 (G 2008 210), wurde der Absatz 1e neu gefasst und die Absätze 1h und 2 wurden eingefügt. Die bisherigen Absätze 2 und 3 wurden
-neu zu den Absätzen 3 und 4.
-70
-Fassung gemäss Änderung vom 13. Mai 2008, in Kraft seit dem 1. Juni 2008 (G 2008 210).
-
-16
-
-Nr. 892a
-
+Die Mitarbeiter des Sozialamtes beziehungsweise der Dienststelle Soziales und Gesellschaft besuchen periodisch mindestens alle zwei Jahre diejenigen Privathaushalte, Heime und sonstigen Einrichtungen, die Betagte über 65 Jahre, Behinderte und Betreuungsbedürftige aufnehmen. Sie prüfen, ob deren Wohlergehen gewährleistet ist, und erstatten
+der Bewilligungsinstanz Bericht.
 2
+
 Ihnen ist jederzeit Einsicht zu geben in
 a. die Personalliste mit Personalien und Ausbildung,
 b. die Liste der vorhandenen und belegten Plätze,
 c. die Liste der Pensionäre, aus der Name, Herkunft, Eintrittsdatum, Art der Pflege und
 gegebenenfalls der gesetzliche Vertreter und der Versorger ersichtlich sind,
-d. die Regelung des Betreuungsverhältnisses und die Taxordnung, 71
+d. die Regelung des Betreuungsverhältnisses und die Taxordnung, 72
 e. die Hausordnung.
 Die Unterlagen gemäss Absatz 2a–c sind stets nachzuführen.
 3
@@ -894,7 +891,7 @@ Die Unterlagen gemäss Absatz 2a–c sind stets nachzuführen.
 Ihnen ist Auskunft zu geben über
 a. die ärztliche Versorgung,
 b. die Gebäulichkeiten und Einrichtungen,
-c. die Versicherungen 72.
+c. die Versicherungen 73.
 4
 Einrichtungen, die mehr als drei Personen aufnehmen, haben die Aufsichtsbehörde zu
 dokumentieren über
@@ -903,43 +900,38 @@ b. das Leistungsprofil,
 c. die Organisation,
 d. die Qualitätssicherung,
 e. die periodischen Beurteilungsberichte und die daraus abgeleiteten Massnahmen,
-f. die letzte abgeschlossene Rechnung mit Genehmigung des zuständigen Organs. 73
+f. die letzte abgeschlossene Rechnung mit Genehmigung des zuständigen Organs. 74
 
-VIII. Alters- und Pflegeheime sowie Pflegewohnungen 74
-§ 58 75
-1
-
-Das Gesundheits- und Sozialdepartement übt die Aufsicht über die Alters- und Pflegeheime sowie die Pflegewohnungen aus. Diese Einrichtungen sind periodisch, mindestens
-alle vier Jahre, zu besuchen.
-
-2
-
-Das Gesundheits- und Sozialdepartement prüft, ob die Heime und die Pflegewohnungen über eine Qualitätssicherung verfügen und sie wirksam anwenden. Es überprüft insbesondere die Anwendung von Zwangsmassnahmen und den Umgang mit vollständig
 71
 
-Gemäss Änderung vom 13. Mai 2008, in Kraft seit dem 1. Juni 2008 (G 2008 210), wurde der Absatz 2d neu gefasst und die Absätze 3c und 4 wurden eingefügt.
-72
+Fassung gemäss Änderung vom 13. Mai 2008, in Kraft seit dem 1. Juni 2008 (G 2008 210).
 Gemäss Änderung vom 13. Mai 2008, in Kraft seit dem 1. Juni 2008 (G 2008 210), wurde der Absatz 2d neu gefasst und die Absätze 3c und 4 wurden eingefügt.
 73
 Gemäss Änderung vom 13. Mai 2008, in Kraft seit dem 1. Juni 2008 (G 2008 210), wurde der Absatz 2d neu gefasst und die Absätze 3c und 4 wurden eingefügt.
 74
-Fassung gemäss Änderung vom 13. Mai 2008, in Kraft seit dem 1. Juni 2008 (G 2008 210).
-75
-Fassung gemäss Verordnung über die Gemeindeaufsicht vom 7. April 2014, in Kraft seit dem
-1. Juli 2014 (G 2014 181).
+Gemäss Änderung vom 13. Mai 2008, in Kraft seit dem 1. Juni 2008 (G 2008 210), wurde der Absatz 2d neu gefasst und die Absätze 3c und 4 wurden eingefügt.
+72
 
 Nr. 892a
 
 17
 
+VIII. Alters- und Pflegeheime sowie Pflegewohnungen 75
+§ 58 76
+1
+Das Gesundheits- und Sozialdepartement übt die Aufsicht über die Alters- und Pflegeheime sowie die Pflegewohnungen aus. Diese Einrichtungen sind periodisch, mindestens
+alle vier Jahre, zu besuchen.
+2
+
+Das Gesundheits- und Sozialdepartement prüft, ob die Heime und die Pflegewohnungen über eine Qualitätssicherung verfügen und sie wirksam anwenden. Es überprüft insbesondere die Anwendung von Zwangsmassnahmen und den Umgang mit vollständig
 oder teilweise urteilsunfähigen Personen. Die §§ 54 Absätze 1–3 und 57 Absätze 2–4
 der Verordnung gelten sinngemäss.
 
-... 76
-§§ 58a–58c 77
+... 77
+§§ 58a–58c 78
 
 X. Übergangs- und Schlussbestimmungen
-§ 59 78
+§ 59 79
 § 60
 
 Weisungen und Formulare
@@ -947,36 +939,38 @@ Weisungen und Formulare
 Das Gesundheits- und Sozialdepartement erlässt die für den Vollzug dieser Verordnung
 notwendigen Weisungen und Formulare.
 
-§ 60a 79
-§§ 60b–61 80
-§ 62
+§ 60a 80
 
-Aufhebung eines Erlasses
+75
 
-Die Vollzugsverordnung zum Armengesetz vom 11. Dezember 1978 81 wird aufgehoben.
-
-76
-
-Der Zwischentitel «IX. Lastenausgleich» sowie die §§ 58a–58c wurden gemäss Änderung vom
-30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 422), aufgehoben.
+Fassung gemäss Änderung vom 13. Mai 2008, in Kraft seit dem 1. Juni 2008 (G 2008 210).
+Fassung gemäss Verordnung über die Gemeindeaufsicht vom 7. April 2014, in Kraft seit dem
+1. Juli 2014 (G 2014 181).
 77
 Der Zwischentitel «IX. Lastenausgleich» sowie die §§ 58a–58c wurden gemäss Änderung vom
 30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 422), aufgehoben.
 78
-Aufgehoben durch Änderung vom 26. April 2005, in Kraft seit dem 1. Juli 2005 (G 2005 111).
+Der Zwischentitel «IX. Lastenausgleich» sowie die §§ 58a–58c wurden gemäss Änderung vom
+30. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 422), aufgehoben.
 79
 Aufgehoben durch Änderung vom 26. April 2005, in Kraft seit dem 1. Juli 2005 (G 2005 111).
 80
-Aufgehoben durch Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008
-(G 2007 422).
-81
-G 1978 197 (SRL Nr. 892a)
+Aufgehoben durch Änderung vom 26. April 2005, in Kraft seit dem 1. Juli 2005 (G 2005 111).
+76
 
 18
 
+Nr. 892a
+
+§§ 60b–61 81
+§ 62
+
+Aufhebung eines Erlasses
+
+Die Vollzugsverordnung zum Armengesetz vom 11. Dezember 1978 82 wird aufgehoben.
+
 § 63
 
-Nr. 892a
 Inkrafttreten
 
 Die Verordnung tritt am 1. Januar 1991 in Kraft. Sie ist zu veröffentlichen.
@@ -985,3 +979,11 @@ Luzern, 13. Juli 1990
 Im Namen des Regierungsrates
 Der Schultheiss: Muff
 Der Staatsschreiber: Baumeler
+
+81
+
+Aufgehoben durch Änderung vom 30. November 2007, in Kraft seit dem 1. Januar 2008
+(G 2007 422).
+G 1978 197 (SRL Nr. 892a)
+
+82
