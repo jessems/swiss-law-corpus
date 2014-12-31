@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "861.514"
 title: "Reglement über die Bemessung der Eigenleistung von betreuten Personen an die Kosten für den Aufenthalt in einer sozialen Einrichtung"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/116854/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/116857/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21289"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Reglement
 über die Bemessung der Eigenleistung von betreuten
 Personen an die Kosten für den Aufenthalt in einer sozialen
 Einrichtung
-Vom 2. Februar 2011 (Stand 1. Januar 2013)
+Vom 2. Februar 2011 (Stand 1. Januar 2015)
 
 Die Direktion des Innern des Kantons Zug,
 gestützt auf § 25 des Gesetzes über soziale Einrichtungen (SEG) vom
@@ -53,8 +53,8 @@ GS 31, 49
 861.514
 2
 
-Für die Arbeit in Werkstätten sowie bei einer von zu Hause aus besuchter
-Ausbildung (sog. Attestausbildung bzw. -lehre) wird keine Eigenleistung erhoben. *
+Für die Arbeit in Werkstätten (sog. Tagesstruktur mit Lohn) sowie bei einer von zu Hause aus besuchten Ausbildung (sog. Attestausbildung bzw.
+-lehre) wird keine Eigenleistung erhoben. *
 3
 Individuelle Nebenkosten, die im Rahmen eines Aufenthalts in einer stationären Einrichtung anfallen, werden der betreuten Person zusätzlich zur
 Eigenleistung in Rechnung gestellt.
@@ -79,7 +79,7 @@ darf nicht von der stationären Einrichtung in Rechnung gestellt werden. *
 Erwachsene mit Aufenthalt in einer Tages- oder
 Beschäftigungsstätte
 1
-Die Eigenleistung für den Aufenthalt in einer Tages- oder Beschäftigungsstätte beträgt Fr. 35.– pro Anwesenheitstag.
+Die Eigenleistung für den Aufenthalt in einer Tages- oder Beschäftigungsstätte (sog. Tagesstruktur ohne Lohn) beträgt Fr. 35.– pro Anwesenheitstag. *
 2
 Es wird keine Herabsetzung der Eigenleistung bei Abwesenheit gewährt.
 
@@ -95,7 +95,7 @@ Soziale Einrichtungen (IVSE)1) anerkannten stationären
 Einrichtung
 1
 Die Eigenleistung für den Aufenthalt in einer von der IVSE anerkannten
-stationären Einrichtung beträgt Fr. 180.50 pro Kalendertag zuzüglich einer
+stationären Einrichtung beträgt Fr. 181.30 pro Kalendertag zuzüglich einer
 allfälligen Hilflosenentschädigung (HE) pro Aufenthaltstag. *
 2
 Die Herabsetzung der Eigenleistung bei Abwesenheit beträgt Fr. 30.– pro
@@ -140,7 +140,8 @@ BGS 861.52
 § 9*
 Übergangsbestimmung
 1
-Betreffend die am 1. Januar 2013 gültigen individuellen Kostenübernahmegarantien (KÜG) gelangen die Eigenleistungen und deren Herabsetzungen bei Abwesenheit gemäss diesem Reglement per 1. Januar 2013 zur Anwendung.
+Betreffend die am 1. Januar 2015 gültigen individuellen Kostenübernahmegarantien (KÜG) gelangen die Eigenleistungen und deren Herabsetzungen bei Abwesenheit gemäss diesem Reglement rückwirkend per 1. Januar
+2015 zur Anwendung. *
 
 4
 
@@ -171,6 +172,10 @@ Inkrafttreten
 19.12.2012
 19.12.2012
 19.12.2012
+23.12.2014
+23.12.2014
+23.12.2014
+23.12.2014
 
 01.01.2013
 01.01.2013
@@ -180,6 +185,10 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
 
 Element
 Erlass
@@ -197,6 +206,10 @@ e)
 §5
 §6
 §9
+§ 1 Abs. 2
+§ 3 Abs. 1
+§ 4 Abs. 1
+§ 9 Abs. 1
 
 Änderung
 Erstfassung
@@ -222,6 +235,10 @@ geändert
 aufgehoben
 Titel geändert
 eingefügt
+geändert
+geändert
+geändert
+geändert
 
 GS 2013/002
 GS 2013/002
@@ -231,6 +248,10 @@ GS 2013/002
 GS 2013/002
 GS 2013/002
 GS 2013/002
+GS 2015/001
+GS 2015/001
+GS 2015/001
+GS 2015/001
 
 5
 
@@ -246,13 +267,17 @@ d)
 § 1 Abs. 1,
 e)
 § 1 Abs. 2
+§ 1 Abs. 2
 § 1 Abs. 4
 § 2 Abs. 1
 § 2 Abs. 3
+§ 3 Abs. 1
+§ 4 Abs. 1
 § 4 Abs. 1
 §5
 §6
 §9
+§ 9 Abs. 1
 
 6
 
@@ -289,37 +314,53 @@ aufgehoben
 GS 2013/002
 
 19.12.2012
+23.12.2014
 19.12.2012
 19.12.2012
 19.12.2012
+23.12.2014
+19.12.2012
+23.12.2014
 19.12.2012
 19.12.2012
 19.12.2012
-19.12.2012
+23.12.2014
 
 01.01.2013
+01.01.2015
 01.01.2013
 01.01.2013
 01.01.2013
+01.01.2015
+01.01.2013
+01.01.2015
 01.01.2013
 01.01.2013
 01.01.2013
-01.01.2013
+01.01.2015
 
+geändert
 geändert
 eingefügt
 geändert
 eingefügt
+geändert
+geändert
 geändert
 aufgehoben
 Titel geändert
 eingefügt
+geändert
 
 GS 2013/002
+GS 2015/001
 GS 2013/002
 GS 2013/002
 GS 2013/002
+GS 2015/001
+GS 2013/002
+GS 2015/001
 GS 2013/002
 GS 2013/002
 GS 2013/002
-GS 2013/002
+GS 2015/001
