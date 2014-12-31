@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 2 10.01"
 title: "Règlement sur l’occupation des eaux publiques"
 lang: "fr"
-version: "2014-07-02"
-source: "https://www.lexfind.ch/tolv/179386/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/179387/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31806"
 format: "pdf"
 ---
@@ -98,7 +98,7 @@ a) sur estacade, par mètre linéaire
 b) au large (pour 3 pontons au maximum) 606 F (13)
 3 Les activités commerciales ou sportives dans ou en bordure des eaux publiques, telles les terrasses de café et installations analogues, sont soumises au paiement d'une redevance
 annuelle de 64 F par m 2 de surface occupée. (13)
-4 Pour l'adaptation en 2013, le niveau de l'indice s'élève à 103,8 points. (13)
+4 Pour l'adaptation en 2015, le niveau de l'indice s'élève à 103,8 points. (17)
 5 Les installations provisoires et occasionnelles sont soumises au paiement des redevances suivantes :
 Redevances fixes
 a) pour une durée de 7 jours maximum, par m 2
@@ -189,6 +189,7 @@ Entrée en vigueur
 11.09.2013
 15.05.2014
 25.06.2014
+25.02.2015
 
 03.09.2012
 01.01.2013
@@ -196,6 +197,7 @@ Entrée en vigueur
 18.09.2013
 15.05.2014
 02.07.2014
+01.01.2015
 
 Modifications et commentaire :
 1. n. : 5/2
@@ -219,3 +221,4 @@ n.t. : 5/1, 5/2
 14. n.t. : 2/1
 15. n.t. : rectification selon 7C/1, B 2 05 (2/1)
 16. n.t. : 4
+17. n.t. : 5/4
