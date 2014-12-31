@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.753"
 title: "Verfügung über die Delegation von Entscheid- und Unterzeichnungsbefugnissen in der Sicherheitsdirektion"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/115478/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/115484/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21152"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Zug
 
 Verfügung über die Delegation von Entscheid- und
 Unterzeichnungsbefugnissen in der Sicherheitsdirektion
-Vom 12. Dezember 2007 (Stand 1. Januar 2014)
+Vom 12. Dezember 2007 (Stand 1. Januar 2015)
 
 Die Sicherheitsdirektion des Kantons Zug,
 gestützt auf § 5 und § 6 Abs. 2 des Gesetzes über die Organisation der
@@ -131,11 +131,12 @@ Polizei
 1
 Abgesehen von der bereits erfolgten Delegation von Entscheid- und Unterzeichnungsbefugnissen im Bereich des Straf- und Massnahmenvollzugs 3)
 entscheidet die Polizei über Gesuche
-a) zur Durchführung motor- und radsportlicher Veranstaltungen
-(§ 10 Abs. 1 der Verordnung über den Strassenverkehr und die
-Strassensignalisation vom 22. Februar 19774));
-b) zur Benützung von Kantonsstrassen für Umzüge (§ 10 Abs. 3 der Verordnung über den Strassenverkehr und die Strassensignalisation vom
-22. Februar 1977);
+a) * …
+b) * …
+c) * …
+d) zur Bewilligung von Versuchsfahrten und nautischen Veranstaltungen
+(§ 3 Abs. 3 Bst. c des Einführungsgesetzes zum Bundesgesetz über die
+Binnenschifffahrt vom 29. September 19884));
 
 1)
 2)
@@ -145,30 +146,27 @@ b) zur Benützung von Kantonsstrassen für Umzüge (§ 10 Abs. 3 der Verordnung 
 BGS 942.41
 BGS 942.48
 BGS 153.751
-BGS 751.21
+BGS 753.1
 
 3
 
 153.753
-c)
+e)
 
-von Strassenreklamen im Bereich von National- und Kantonsstrassen
-ausserorts (§ 13 Abs. 1 Ziff. 1 der Verordnung über den Strassenverkehr und die Strassensignalisation vom 22. Februar 1977);
-d) zur Bewilligung von Versuchsfahrten und nautischen Veranstaltungen
-(§ 3 Abs. 3 Bst. c des Einführungsgesetzes zum Bundesgesetz über die
-Binnenschifffahrt vom 29. September 19883));
-e) zur Bewilligung des gewerbsmässigen oder in Vereinen bzw. vereinsähnlichen Körperschaften organisierten Ausübens des Wakeboardens
+zur Bewilligung des gewerbsmässigen oder in Vereinen bzw. vereinsähnlichen Körperschaften organisierten Ausübens des Wakeboardens
 und anderer vergleichbarer Wassersportarten (§ 6 Abs. 2 der Verordnung über das Wakeboarden auf dem Zuger- und dem Ägerisee vom
-29. Juni 20044)); die Polizei führt auch das Bewilligungsverfahren
+29. Juni 20041)); die Polizei führt auch das Bewilligungsverfahren
 durch (§ 6 Abs. 1 der Verordnung über das Wakeboarden auf dem Zuger- und dem Ägerisee vom 29. Juni 2004).
 2
 Die Delegation der Entscheid- und Unterzeichnungsbefugnis umfasst jeweils auch die entsprechende Delegation zum Bewilligungsentzug.
 3
-Die Polizei nimmt zudem Stellung zu Gesuchen um Erteilung der Bewilligung von nicht temporären Strassenreklamen im Bereich von Kantonsstrassen innerorts in jenen Fällen, in denen die Gemeinde über kein vom Regierungsrat genehmigtes Reklamereglement verfügt (§ 13 Abs. 2 der Verordnung über den Strassenverkehr und die Strassensignalisation vom 22. Februar 19775)).
+Die Polizei nimmt zudem gegenüber der kantonalen Koordinationsstelle
+Stellung zu dauernden Strassenreklamen im Bereich von Kantonsstrassen
+(§ 13 Abs. 2 der Verordnung über den Strassenverkehr und die Strassensignalisation vom 22. Februar 19772)). *
 4
 Die Polizei entscheidet über die Freigabe gefrorener Seeflächen zum
 Betreten (§ 3 Abs. 3 Bst. g des Einführungsgesetzes zum Bundesgesetz über
-die Binnenschifffahrt vom 29. September 19886)).
+die Binnenschifffahrt vom 29. September 19883)).
 5
 Die Polizei trifft im Zusammenhang mit dem Betrieb des Durchgangsplatzes für Fahrende in Oberwil bei Cham die erforderlichen administrativen
 Vorkehrungen, um *
@@ -176,45 +174,36 @@ a) die An- und Abmeldung von Fahrenden, die den Durchgangsplatz benützen, bei e
 nehmen,
 b) die Sicherheitsleistungen für die Benützung des Platzes zu regeln und
 c) die Gebühren einzuziehen.
-
-3)
-4)
-5)
-6)
-
-4
-
-BGS 753.1
-BGS 753.6
-BGS 751.21
-BGS 753.1
-
-153.753
 § 8
 Strassenverkehrsamt
 1
 Das Strassenverkehrsamt entscheidet über
-a) Gesuche um vorzeitige Erteilung des Führerausweises für Motorfahrräder an Jugendliche vor Erreichen des 14. Altersjahres (§ 12 der Verordnung über den Strassenverkehr und die Strassensignalisation vom
-22. Februar 19771));
-b) SVG-Administrativmassnahmen (§§ 15 ff. der Verordnung über den
-Strassenverkehr und die Strassensignalisation vom 22. Februar 1977);
+a) * …
+b) * …
 c) Gesuche von Invaliden um Erlass der Motorfahrzeugsteuer (§ 5 Abs. 2
 des Gesetzes über die Steuern im Strassenverkehr vom 30. Oktober
-19862));
+19864));
 d) den Entzug des Schiffsführerausweises (§ 3 Abs. 3 Bst. b des Einführungsgesetzes zum Bundesgesetz über die Binnenschifffahrt vom
-29. September 19883)).
+29. September 19885)).
+1)
+2)
+3)
+4)
+5)
+
+4
+
+BGS 753.6
+BGS 751.21
+BGS 753.1
+BGS 751.22
+BGS 753.1
+
+153.753
 § 9
 Inkrafttreten
 1
 Diese Verfügung tritt am 1. Januar 2008 in Kraft.
-
-1)
-2)
-3)
-
-BGS 751.21
-BGS 751.22
-BGS 753.1
 
 5
 
@@ -225,6 +214,12 @@ Beschluss
 12.12.2007
 27.05.2010
 13.11.2013
+04.09.2014
+04.09.2014
+04.09.2014
+04.09.2014
+04.09.2014
+04.09.2014
 
 6
 
@@ -232,21 +227,45 @@ Inkrafttreten
 01.01.2008
 01.06.2010
 01.01.2014
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
 
 Element
 Erlass
 § 7 Abs. 5
 § 5a
+§ 7 Abs. 1, a)
+§ 7 Abs. 1, b)
+§ 7 Abs. 1, c)
+§ 7 Abs. 3
+§ 8 Abs. 1, a)
+§ 8 Abs. 1, b)
 
 Änderung
 Erstfassung
 eingefügt
 eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
 
 GS Fundstelle
 GS 29, 585
 GS 30, 483
 GS 2013/075
+GS 2014/052
+GS 2014/052
+GS 2014/052
+GS 2014/052
+GS 2014/052
+GS 2014/052
 
 153.753
 
@@ -254,26 +273,56 @@ GS 2013/075
 Element
 Erlass
 § 5a
+§ 7 Abs. 1, a)
+§ 7 Abs. 1, b)
+§ 7 Abs. 1, c)
+§ 7 Abs. 3
 § 7 Abs. 5
+§ 8 Abs. 1, a)
+§ 8 Abs. 1, b)
 
 Beschluss
 12.12.2007
 13.11.2013
+04.09.2014
+04.09.2014
+04.09.2014
+04.09.2014
 27.05.2010
+04.09.2014
+04.09.2014
 
 Inkrafttreten
 01.01.2008
 01.01.2014
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
 01.06.2010
+01.01.2015
+01.01.2015
 
 Änderung
 Erstfassung
 eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
 eingefügt
+aufgehoben
+aufgehoben
 
 GS Fundstelle
 GS 29, 585
 GS 2013/075
+GS 2014/052
+GS 2014/052
+GS 2014/052
+GS 2014/052
 GS 30, 483
+GS 2014/052
+GS 2014/052
 
 7
