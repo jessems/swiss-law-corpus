@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "831.4"
 title: "Loi sur l'harmonisation et la coordination des prestations sociales"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/60648/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/60650/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11478"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ sociales (LHaCoPS)
 
 Etat au
 er
-1 janvier 2014
+1 janvier 2015
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu l'article 34 de la Constitution de la République et Canton de Neuchâtel, du
@@ -251,8 +251,8 @@ des guichets sociaux qu'il reconnaît.
 3
 
 Par charge de fonctionnement, il faut entendre les frais de personnel des
-guichets sociaux régionaux répartis selon les modalités fixées à l'article 65 de
-la loi sur l'action sociale (LASoc), du 25 juin 19968).
+guichets sociaux régionaux répartis selon les modalités fixées aux articles 65,
+alinéa 2 et 66 de la loi sur l'action sociale (LASoc), du 25 juin 19968).
 4
 
 L'Etat définit les principes de fonctionnement des guichets sociaux et veille à
@@ -319,7 +319,10 @@ L'entrée en vigueur est fixée avec effet au 1er mai 2005.
 
 er
 
-Teneur selon L du 5 novembre 2013 (FO 2013 N° 47) avec effet au 1 janvier 2014
+Teneur selon L du 5 novembre 2013 (FO 2013 N° 47) avec effet au 1 janvier 2014 et L du
+er
+18 février 2014 (FO 2014 N° 11) avec effet au 1 janvier 2015
+8)
 RSN 831.0
 9)
 er
@@ -327,6 +330,5 @@ Teneur selon L du 5 novembre 2013 (FO 2013 N° 47) avec effet au 1 janvier 2014
 10)
 er
 Teneur selon L du 5 novembre 2013 (FO 2013 N° 47) avec effet au 1 janvier 2014
-8)
 
 4
