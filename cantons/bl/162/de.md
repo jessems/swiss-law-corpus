@@ -3,20 +3,19 @@ jurisdiction: "BL"
 number: "162"
 title: "Gesetz über die Information und den Datenschutz"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/11678/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/11688/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3003"
 format: "pdf"
 ---
 
-162
-
 1
+
+162
 
 Gesetz
 über die Information und den Datenschutz (Informationsund Datenschutzgesetz, IDG)
-Vom 10. Februar 2011 (Stand 1. Januar 2013)
-
+Vom 10. Februar 2011 (Stand 1. Januar 2015)
 Der Landrat des Kantons Basel-Landschaft,
 gestützt auf § 63 Absatz 1 sowie § 6 Absatz 2 Buchstabe g und § 56 Absätze 2
 und 3 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 19841),
@@ -28,7 +27,7 @@ Gegenstand und Zweck
 1
 Dieses Gesetz regelt den Umgang der öffentlichen Organe mit Informationen.
 2
-Es bezweckt,
+Es bezweckt:
 a.
 das Handeln der öffentlichen Organe transparent zu gestalten und damit
 die freie Meinungsbildung und die Wahrnehmung der demokratischen
@@ -38,7 +37,12 @@ die Grundrechte von Personen zu schützen, über welche die öffentlichen
 Organe Personendaten bearbeiten.
 3
 Regierungsrat und Landrat sorgen dafür, dass interkantonale Institutionen mit
-basellandschaftlicher Beteiligung einen gleichwertigen Datenschutz gewährleisten.
+basellandschaftlicher
+Beteiligung
+einen
+gleichwertigen
+Datenschutz
+gewährleisten.
 § 2
 Geltungsbereich
 1
@@ -53,7 +57,7 @@ in hängigen Verfahren der Zivilrechts- und Strafrechtspflege;
 c.
 in hängigen Verfahren der Verfassungs- und Verwaltungsgerichtsbarkeit.
 1) GS 29.276, SGS 100
-2) Vom Landrat mit Vierfünftelmehr beschlossen. Referendumsfrist unbenützt abgelaufen am 14. April 2011.
+2) Vom Landrat mit 4/5-Mehr beschlossen. Referendumsfrist unbenützt abgelaufen am 14. April 2011.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -63,10 +67,10 @@ GS 37.1165
 
 162
 
-3
-
 Abweichende und ergänzende Bestimmungen in anderen Gesetzen bleiben
 vorbehalten, sofern sie den Schutz der Grundrechte von Personen, über welche die öffentlichen Organe Personendaten bearbeiten, im Sinne dieses Gesetzes sicherstellen.
+3
+
 § 3
 Begriffe
 1
@@ -199,7 +203,7 @@ Wenn eine Bearbeitung von Personendaten aufgrund der Art der Bearbeitung
 oder der zu bearbeitenden Daten geeignet ist, besondere Risiken für die Rechte und die Freiheit der betroffenen Personen mit sich zu bringen, muss diese
 Bearbeitung vorab der oder dem Datenschutzbeauftragten zur Kontrolle vorgelegt werden.
 2
-Die oder der Datenschutzbeauftragte gibt die Beurteilung in Form einer Empfehlung gemäss § 43 ab.
+Die oder der Datenschutzbeauftragte gibt die Beurteilung in Form einer Emp fehlung gemäss § 43 ab.
 § 13
 Datenvermeidung und Datensparsamkeit bei IT-Systemen
 1
@@ -214,15 +218,15 @@ GS 37.1165
 
 162
 
-2
-
 Insbesondere ist von den Möglichkeiten der Anonymisierung und Pseudonymisierung Gebrauch zu machen, soweit dies möglich ist und der Aufwand
 in einem angemessenen Verhältnis zum angestrebten Schutzzweck steht.
+2
+
 § 14
 Erkennbarkeit der Datenbeschaffung
 1
 Die betroffene Person muss erkennen können, welche Personendaten über
-sie beschafft und zu welchem Zweck sie bearbeitet werden, soweit und solange dadurch nicht die Erfüllung der gesetzlichen Aufgabe ernsthaft gefährdet
+sie beschafft und zu welchem Zweck sie bearbeitet werden, soweit und solan ge dadurch nicht die Erfüllung der gesetzlichen Aufgabe ernsthaft gefährdet
 wird.
 2
 Werden Personendaten systematisch, namentlich mit Fragebogen oder Onlineerfassungen, erhoben, müssen Rechtsgrundlage und Zweck der Bearbeitung angegeben sein.
@@ -258,14 +262,14 @@ GS 37.1165
 
 162
 
-4
-
 Über hängige Verfahren darf das öffentliche Organ informieren, wenn dies zur
 Berichtigung oder Vermeidung falscher Meldungen erforderlich ist oder wenn in
 einem besonders schweren oder Aufsehen erregenden Fall angezeigt ist, unverzüglich zu informieren.
 5
 Der Regierungsrat regelt die Informationstätigkeit für die kantonale Verwaltung. Die Informationen erfolgen in sachlicher, einfacher und kostengünstiger
 Weise und vorzugsweise über das Internet.
+4
+
 § 18
 Bekanntgabe von Personendaten
 1
@@ -319,15 +323,15 @@ GS 37.1165
 
 162
 
-3
-
 Privaten werden Personendaten nur bekannt gegeben, wenn sie sich zusätzlich verpflichten, die Daten nicht für andere Zwecke zu bearbeiten und sie nicht
 an Dritte weiter zu geben sowie für die Datensicherung gesorgt ist.
+3
+
 § 21
 Grenzüberschreitende Bekanntgabe von Personendaten
 1
 Öffentliche Organe dürfen Personendaten anderen Organen oder Privaten,
-die nicht der Rechtshoheit eines Staates unterstehen, der dem Europaratsübereinkommen zum Schutz des Menschen bei der automatischen Verarbeitung personenbezogener Daten beigetreten ist, nur bekannt geben, wenn:
+die nicht der Rechtshoheit eines Staates unterstehen, der dem Europarats übereinkommen zum Schutz des Menschen bei der automatischen Verarbeitung personenbezogener Daten beigetreten ist, nur bekannt geben, wenn:
 a.
 die Gesetzgebung des Empfängerstaates einen angemessenen Schutz
 gewährleistet;
@@ -447,7 +451,8 @@ a.
 die Bekanntgabe der Information oder der Zugang zur Information den
 Schutz der Privatsphäre beeinträchtigt oder
 b.
-die Bekanntgabe der Information oder der Zugang zur Information Berufs-, Fabrikations- oder Geschäftsgeheimnisse offenbart oder Urheberrechte verletzt oder
+die Bekanntgabe der Information oder der Zugang zur Information
+Berufs-, Fabrikations- oder Geschäftsgeheimnisse offenbart oder Urheberrechte verletzt oder
 c.
 die Bekanntgabe von oder der Zugang zu Informationen verlangt wird, die
 dem öffentlichen Organ von Dritten freiwillig mitgeteilt worden sind und
@@ -564,7 +569,8 @@ Kantonale Aufsichtsstelle
 Der Kanton führt unter dem Namen «Die Datenschutzbeauftragte» oder «Der
 Datenschutzbeauftragte» eine unabhängige Aufsichtsstelle.
 2
-Er kann die Aufsichtsstelle aufgrund eines Staatsvertrags gemeinsam mit anderen Kantonen führen.
+Er kann die Aufsichtsstelle aufgrund eines Staatsvertrags gemeinsam mit
+anderen Kantonen führen.
 § 36
 Stellung
 1
@@ -574,7 +580,7 @@ Die Mitglieder des Landrats sowie der Landrat und der Regierungsrat als Behörde
 3
 Der Landrat übt die Oberaufsicht über die Aufsichtsstelle aus.
 4
-Die Aufsichtsstelle ist administrativ der Sicherheitsdirektion zugeordnet.
+Die Aufsichtsstelle ist administrativ der Landeskanzlei zugeordnet. *
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.1165
@@ -624,6 +630,9 @@ von einem öffentlichen Organ mit dem Bearbeiten von Personendaten beauftragt si
 Geheimhaltungspflichten, schriftlich oder mündlich Auskunft über Datenbearbeitungen einholen, Einsicht in alle Unterlagen nehmen, Besichtigungen durchführen und sich Bearbeitungen vorführen lassen.
 2
 Die öffentlichen Organe und die beauftragten Dritten sind verpflichtet, die Aufsichtsstelle bei der Erfüllung ihrer Aufgaben zu unterstützen. Sie wirken insbesondere an der Feststellung des Sachverhalts mit.
+3
+Die Berichte, welche die Aufsichtsstelle im Rahmen der Kontrolltätigkeit erstellt oder erstellen lässt, sind samt den ihnen zugrunde liegenden Materialien
+nicht öffentlich im Sinne von § 23 Absatz 1. *
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -671,7 +680,6 @@ gleichen Aufgaben erfüllen, zusammen.
 Verschwiegenheit
 1
 Die Leiterin oder der Leiter und die Mitarbeitenden der Aufsichtsstelle unterstehen bezüglich der Informationen, die sie bei ihrer Tätigkeit zur Kenntnis nehmen, der gleichen Pflicht zur Verschwiegenheit wie das bearbeitende öffentliche Organ.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.1165
@@ -680,9 +688,9 @@ GS 37.1165
 
 162
 
+Die Pflicht zur Verschwiegenheit gilt über die Beendigung der Funktion hinaus.
 2
 
-Die Pflicht zur Verschwiegenheit gilt über die Beendigung der Funktion hinaus.
 § 47
 Berichterstattung
 1
@@ -728,20 +736,20 @@ GS 37.1165
 1
 Es werden geändert:
 1.
-Kantonales Statistikgesetz: Das Kantonale Statistikgesetz vom 21. Februar 20081) wird wie folgt geändert: ...2)
+Kantonales Statistikgesetz: Das Kantonale Statistikgesetz vom 21. Februar 20081) wird wie folgt geändert: ... 2)
 2.
 Anmeldungs- und Registergesetz; Das Anmeldungs- und Registergesetz
-(ARG) vom 19. Juni 20083) wird wie folgt geändert: ...4)
+(ARG) vom 19. Juni 20083) wird wie folgt geändert: ... 4)
 3.
 Landratsgesetz: Das Gesetz vom 21. November 1994 5) über die Organisation und die Geschäftsführung des Landrats (Landratsgesetz, LRG)
-wird wie folgt geändert: ...6)
+wird wie folgt geändert: ... 6)
 4.
 Verwaltungsorganisationsgesetz: Das Gesetz vom 6. Juni 1983 7) über die
-Organisation des Regierungsrates und der kantonalen Verwaltung (Verwaltungsorganisationsgesetz) wird wie folgt geändert: ...8)
+Organisation des Regierungsrates und der kantonalen Verwaltung (Verwaltungsorganisationsgesetz) wird wie folgt geändert: ... 8)
 5.
-Personalgesetz: Das Gesetz vom 25. September 1997 9) über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons (Personalgesetz) wird wie folgt geändert: ...10)
+Personalgesetz: Das Gesetz vom 25. September 1997 9) über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons (Personalgesetz) wird wie folgt geändert: ... 10)
 6.
-Archivierungsgesetz: Das Gesetz vom 11. Mai 2006 11) über die Archivierung (Archivierungsgesetz) wird wie folgt geändert: ...12)
+Archivierungsgesetz: Das Gesetz vom 11. Mai 2006 11) über die Archivierung (Archivierungsgesetz) wird wie folgt geändert: ... 12)
 7.
 Gemeindegesetz: Das Gesetz vom 28. Mai 1970 13) über die Organisation
 und die Verwaltung der Gemeinden (Gemeindegesetz) wird wie folgt geändert: ...14)
@@ -754,21 +762,21 @@ Aufhebung bisherigen Rechts
 Das Gesetz vom 7. März 1991 17) über den Schutz von Personendaten (Datenschutzgesetz) wird aufgehoben.
 
 1) GS 36.685, SGS 107
-2) Vgl. GS 37.1165
+2) Vgl. GS 37.1165.
 3) GS 36.752, SGS 111
-4) Vgl. GS 37.1165
+4) Vgl. GS 37.1165.
 5) GS 32.58, SGS 131
-6) Vgl. GS 37.1165
+6) Vgl. GS 37.1165.
 7) GS 28.436, SGS 140
-8) Vgl. GS 37.1165
+8) Vgl. GS 37.1165.
 9) GS 32.1008, SGS 150
-10) Vgl. GS 37.1165
+10) Vgl. GS 37.1165.
 11) GS 35.948, SGS 163
-12) Vgl. GS 37.1165
+12) Vgl. GS 37.1165.
 13) GS 24.293, SGS 180
-14) Vgl. GS 37.1165
+14) Vgl. GS 37.1165.
 15) GS 32.778, SGS 700
-16) Vgl. GS 37.1165
+16) Vgl. GS 37.1165.
 17) GS 30.625, SGS 162
 
 * Änderungstabellen am Schluss des Erlasses
@@ -824,6 +832,36 @@ Erstfassung
 
 GS 37.1165
 
+18.09.2014
+
+01.01.2015
+
+§ 36 Abs. 4
+
+geändert
+
+GS 2014.120
+
+18.09.2014
+
+01.01.2015
+
+§ 41 Abs. 3
+
+eingefügt
+
+GS 2014.120
+
+18.09.2014
+
+01.01.2015
+
+Anhang 1
+
+Name und Inhalt geändert
+
+GS 2014.120
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.1165
@@ -852,6 +890,36 @@ Erlass
 Erstfassung
 
 GS 37.1165
+
+§ 36 Abs. 4
+
+18.09.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.120
+
+§ 41 Abs. 3
+
+18.09.2014
+
+01.01.2015
+
+eingefügt
+
+GS 2014.120
+
+Anhang 1
+
+18.09.2014
+
+01.01.2015
+
+Name und Inhalt geändert
+
+GS 2014.120
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -925,22 +993,30 @@ LRV 2008-059
 
 Datum
 
+GS-Nr.
+
+In Kraft seit
+
+Bemerkungen
+
 12.12.2007
 
 36.709
 
 01.07.2008
 
+18.09.2014
+
+2014.120
+
+01.01.2015
+
+LRV 2013/379
+
 11.05.2006
 
 35.948
 
 01.10.2006
-
-GS-Nr.
-
-In Kraft seit
-
-Bemerkungen
 
 LRV 2005-193
