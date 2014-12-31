@@ -4,8 +4,8 @@ sr: "351.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/1"
 title: "Ordonnance du 16 décembre 2009 sur le système de gestion de personnes, de dossiers et d'affaires (PAGIRUS) de l'Office fédéral de la justice (Ordonnance PAGIRUS)"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/1/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-1-20130101-fr-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/1/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-1-20150101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance
 sur le système de gestion de personnes, de dossiers et
 d’affaires (PAGIRUS) de l’Office fédéral de la justice
 (Ordonnance PAGIRUS)
-du 16 décembre 2009 (Etat le 1er janvier 2013)
+du 16 décembre 2009 (Etat le 1er janvier 2015)
 
 Le Conseil fédéral suisse,
 vu l’art. 57h de la loi du 21 mars 1997 sur l’organisation du gouvernement et
@@ -62,6 +62,15 @@ Autorité responsable
 2 Il établit un règlement de traitement qui décrit notamment les principes régissant le
 
 traitement des données.
+Art. 3
+
+Domaines d’application
+
+PAGIRUS contient les données relevant des domaines d’application suivants:
+a.
+
+données se rapportant aux tâches incombant à l’OFJ dans le domaine de
+l’entraide judiciaire internationale en matière pénale, notamment en ce qui
 
 RO 2010 1
 1
@@ -75,17 +84,7 @@ RS 351.1
 
 Entraide judiciaire
 
-Art. 3
-
-Domaines d’application
-
-PAGIRUS contient les données relevant des domaines d’application suivants:
-a.
-
-données se rapportant aux tâches incombant à l’OFJ dans le domaine de
-l’entraide judiciaire internationale en matière pénale, notamment en ce qui
 concerne l’extradition, les autres actes d’entraide, la délégation de la poursuite et de la répression d’une infraction et, enfin, le transfèrement de personnes condamnées;
-
 b.
 
 données se rapportant aux tâches incombant à l’OFJ dans les domaines du
@@ -96,11 +95,10 @@ c.
 
 données se rapportant aux tâches de l’OFJ en matière d’entraide administrative internationale;
 
-d.
-
-données se rapportant aux tâches de l’OFJ en matière d’aide sociale aux ressortissants suisses à l’étranger et d’aide sociale aux ressortissants étrangers
-en Suisse, dans la mesure où cette dernière se fonde sur un traité international.
-
+d.3 données collectées avant le 1er janvier 2015 se rapportant aux tâches de
+l’OFJ en matière d’aide sociale aux ressortissants suisses à l’étranger et
+d’aide sociale aux ressortissants étrangers en Suisse, dans la mesure où cette
+dernière se fonde sur un traité international.
 Art. 4
 
 But de PAGIRUS
@@ -141,6 +139,8 @@ Données traitées
 
 1 PAGIRUS contient les données suivantes:
 
+3
+
 2
 
 a.
@@ -151,14 +151,17 @@ b.
 
 données nécessaires à la localisation et à la gestion correcte des dossiers;
 
-Ordonnance PAGIRUS
-
 c.
-
-351.12
 
 données des documents relatifs aux affaires enregistrées électroniquement et
 aux entrées électroniques.
+Nouvelle teneur selon le ch. I 3 de l’O du 5 nov. 2014 (Transfert de l’unité «Aide sociale
+aux Suisses de l’étranger» du DFJP au DFAE), en vigueur depuis le 1er janv. 2015
+(RO 2014 3789).
+
+351.12
+
+O PAGIRUS
 
 2 Par identité des personnes au sens de l’al. 1, let a, on entend notamment les noms
 et prénoms, les noms d’emprunt, le sexe, la date de naissance, la nationalité, le lieu
@@ -193,16 +196,16 @@ données au sens de l’al. 1.
 enregistrée par la voie électronique.
 
 Section 3
-Accès en ligne de l’Office fédéral des migrations, de l’Office fédéral
+Accès en ligne du Secrétariat d’Etat aux migrations4, de l’Office fédéral
 de la police et du Service de renseignement de la Confédération
 Art. 6
 
-Accès de l’Office fédéral des migrations
+Accès du Secrétariat dֹ’Etat aux migrations
 
-1 Les unités organisationnelles ci-après de l’Office fédéral des migrations ont accès
+1 Les unités organisationnelles ci-après du Secrétariat d’Etat aux migrations ont
 
-en ligne à l’identité des personnes au sujet desquelles l’OFJ traite des données dans
-le domaine de l’entraide judiciaire internationale en matière pénale:
+accès en ligne à l’identité des personnes au sujet desquelles l’OFJ traite des données
+dans le domaine de l’entraide judiciaire internationale en matière pénale:
 a.
 
 Domaine de direction Travail, intégration et nationalité: la section Naturalisation et la section Nationalité suisse;
@@ -218,25 +221,31 @@ Domaine de direction Procédure d’asile.
 
 2 Dans la mesure où le dossier pertinent a été établi avant le 1er janvier 2002, les
 
-unités organisationnelles de l’Office fédéral des migrations qui sont énumérées à
+unités organisationnelles du Secrétariat d’Etat aux migrations qui sont énumérées à
 l’al. 1, let. a à c, ont en outre accès en ligne:
 a.
+
+4
 
 à l’identité des personnes au sujet desquelles l’OFJ traite des données dans
 le domaine du droit international privé et de la procédure civile internationale conformément à l’art. 3, let. b, sauf si ces données concernent le recouvrement international d’aliments, l’enlèvement international d’enfants, les
 adoptions internationales et la protection internationale des mineurs;
 
-b.
+La désignation de l’unité administrative a été adaptée au 1er janv. 2015 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a
+été tenu compte de cette mod. dans tout le texte.
 
-à l’identité des personnes au sujet desquelles l’OFJ traite des données dans
-le domaine de l’entraide administrative, conformément à l’art. 3, let. c.
 3
 
 351.12
+b.
+
 Art. 7
 
 Entraide judiciaire
 
+à l’identité des personnes au sujet desquelles l’OFJ traite des données dans
+le domaine de l’entraide administrative, conformément à l’art. 3, let. c.
 Accès de l’Office fédéral de la police
 
 1 Les unités organisationnelles ci-après de l’Office fédéral de la police ont accès en
@@ -264,7 +273,7 @@ e.
 Etat-major: section Service juridique et protection des données, Bureau de
 communication en matière de blanchiment d’argent MROS;
 
-f.3
+f.5
 
 Service de protection des témoins de la Confédération.
 
@@ -294,21 +303,20 @@ la Division centrale d’engagement de fedpol de la Division principale Coopéra
 policière internationale a en outre accès en ligne:
 a.
 
-3
+5
 
 4
 
 aux données relevant du domaine du droit international privé et de la procédure civile internationale visés à l’art. 3, let. b, qui sont nécessaires à la localisation des dossiers; à l’exception des données afférentes au recouvrement
-international d’aliments, à l’enlèvement international d’enfants, aux adoptions internationales et à la protection internationale des enfants;
-
 Introduite par le ch. 5 de l’annexe à l’O du 7 nov. 2012 sur la protection extraprocédurale
 des témoins, en vigueur depuis le 1er janv. 2013 (RO 2012 6731).
 
-Ordonnance PAGIRUS
-
-b.
-
 351.12
+
+O PAGIRUS
+
+international d’aliments, à l’enlèvement international d’enfants, aux adoptions internationales et à la protection internationale des enfants;
+b.
 
 aux données relatives à l’entraide administrative visée à l’art. 3, let. c, qui
 sont nécessaires à la localisation des dossiers.
@@ -320,7 +328,7 @@ Accès du Service de renseignement de la Confédération
 1 Les unités organisationnelles du Service de renseignement de la Confédération qui
 
 sont compétentes pour l’exécution de la loi fédérale du 21 mars 1997 instituant des
-mesures visant au maintien de la sûreté intérieure4 ont accès en ligne à l’identité des
+mesures visant au maintien de la sûreté intérieure6 ont accès en ligne à l’identité des
 personnes au sujet desquelles l’OFJ traite des données dans le domaine de l’entraide
 judiciaire internationale en matière pénale.
 2 Dans la mesure où le dossier pertinent a été établi avant le 1er janvier 2002, les
@@ -362,9 +370,7 @@ Droits des unités de l’OFJ de traiter les données
 autorisés à traiter directement dans le système les données enregistrées qui relèvent
 des domaines d’application visés à l’art. 3, let. a, b et c, dans la mesure où ils sont
 chargés de tâches en rapport avec ces domaines, sauf si ces données concernent le
-recouvrement international d’aliments, l’enlèvement international d’enfants, les
-adoptions internationales et la protection internationale des mineurs.
-4
+6
 
 RS 120
 
@@ -374,6 +380,8 @@ RS 120
 
 Entraide judiciaire
 
+recouvrement international d’aliments, l’enlèvement international d’enfants, les
+adoptions internationales et la protection internationale des mineurs.
 2 Les collaborateurs de l’unité Droit international privé sont autorisés à traiter directement dans le système les données enregistrées qui relèvent des domaines
 d’application visés à l’art. 3, let. b, dans la mesure où ils sont chargés de tâches en
 rapport avec ces domaines.
@@ -422,11 +430,11 @@ tude des données enregistrées dans son domaine d’activité.
 
 6
 
-Ordonnance PAGIRUS
+351.12
+
+O PAGIRUS
 
 Art. 13
-
-351.12
 
 Sécurité informatique
 
@@ -435,11 +443,11 @@ Sécurité informatique
 a.
 
 ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des
-données5;
+données7;
 
 b.
 
-dispositions de la section sur la sécurité informatique fixées dans l’ordonnance du 26 septembre 2003 sur l’informatique dans l’administration fédérale6;
+dispositions de la section sur la sécurité informatique fixées dans l’ordonnance du 26 septembre 2003 sur l’informatique dans l’administration fédérale8;
 
 c.
 
@@ -458,11 +466,11 @@ Journalisation
 
 faire l’objet d’une journalisation électronique; les journaux sont conservés pendant
 un an à compter de la date de leur établissement.
-2 Tout accès de l’Office fédéral des migrations, de l’Office fédéral de la police et du
+2 Tout accès du Secrétariat d’Etat aux migrations, de l’Office fédéral de la police et
 
-Service de renseignement de la Confédération à PAGIRUS doit faire l’objet d’une
-journalisation électronique. Les journaux sont conservés pendant un an à compter de
-la date de leur établissement.
+du Service de renseignement de la Confédération à PAGIRUS doit faire l’objet
+d’une journalisation électronique. Les journaux sont conservés pendant un an à
+compter de la date de leur établissement.
 Art. 15
 
 Durée de conservation et archivage
@@ -480,15 +488,15 @@ Statistiques
 1 L’utilisation à des fins de statistique de données personnelles enregistrées dans
 
 PAGIRUS est régie par l’art. 22 de la loi fédérale du 19 juin 1992 sur la protection
-des données7.
+des données9.
 2 Les données utilisées et publiées à des fins de statistique doivent être présentées
 
 sous une forme qui empêche toute identification des personnes concernées.
 
-5
-6
-
 7
+8
+
+9
 
 RS 235.11
 [RO 2003 3687, 2007 3401 art. 22 al. 2, 2010 635 annexe ch. 2, 2011 4491. RO 2011

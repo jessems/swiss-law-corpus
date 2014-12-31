@@ -4,8 +4,8 @@ sr: "351.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/1"
 title: "Verordnung vom 16. Dezember 2009 über das Personen-, Akten- und Geschäftsverwaltungssystem PAGIRUS des Bundesamtes für Justiz (PAGIRUS-Verordnung)"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/1/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-1-20130101-de-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/1/20150101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-1-20150101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des Bundesamtes für Justiz
 351.12
 
 (PAGIRUS-Verordnung)
-vom 16. Dezember 2009 (Stand am 1. Januar 2013)
+vom 16. Dezember 2009 (Stand am 1. Januar 2015)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 57h des Regierungs- und Verwaltungsorganisationsgesetzes
@@ -92,12 +92,9 @@ c.
 
 Daten im Zusammenhang mit den Aufgaben des BJ im Bereich der internationalen Amtshilfe;
 
-d.
-
-Daten im Zusammenhang mit den Aufgaben des BJ im Bereich der Sozialhilfe zugunsten von schweizerischen Staatsangehörigen im Ausland sowie
-der Sozialhilfe für Ausländerinnen und Ausländern in der Schweiz, soweit
-sich diese auf einen Staatsvertrag stützt.
-
+d.3 vor dem 1. Januar 2015 beschaffte Daten im Zusammenhang mit den Aufgaben des BJ im Bereich der Sozialhilfe zugunsten von schweizerischen
+Staatsangehörigen im Ausland sowie der Sozialhilfe für Ausländerinnen und
+Ausländern in der Schweiz, soweit sich diese auf einen Staatsvertrag stützt.
 Art. 4
 
 Zweck von PAGIRUS
@@ -109,6 +106,11 @@ der Bearbeitungszweck nach Artikel 11a Absatz 1 IRSG.
 
 in den Anwendungsbereichen gemäss Artikel 3 Buchstaben b‒d erfassten
 Daten dürfen bearbeitet werden, um:
+
+3
+
+2
+
 a.
 
 festzustellen, ob über eine bestimmte Person Daten bearbeitet werden;
@@ -129,14 +131,19 @@ e.
 
 Statistiken zu erstellen.
 
+Fassung gemäss Ziff. I 3 der V vom 5. Nov. 2014 (Verschiebung des Bereichs «Sozialhilfe für Auslandschweizerinnen und -schweizer» vom EJPD ins EDA), in Kraft seit
+1. Jan. 2015 (AS 2014 3789).
+
+PAGIRUS-Verordnung
+
+351.12
+
 2. Abschnitt: Erfassung und Bearbeitung der Daten
 Art. 5
 
 Bearbeitete Daten
 
 1 PAGIRUS enthält:
-
-2
 
 a.
 
@@ -150,10 +157,6 @@ Dossiers erforderlich sind;
 c.
 
 Daten in Dokumenten zu elektronisch gespeicherten Geschäften und Einträgen.
-
-PAGIRUS-Verordnung
-
-351.12
 
 2 Als Personalien im Sinne von Absatz 1 Buchstabe a gelten insbesondere Vornamen
 
@@ -189,20 +192,32 @@ Absatz 1.
 nisch erfasste Korrespondenz.
 
 3. Abschnitt:
-Online-Zugriffe des Bundesamtes für Migration und des Bundesamtes
-für Polizei sowie des Nachrichtendienstes des Bundes
+Online-Zugriffe des Staatssekretariates für Migration4 und des
+Bundesamtes für Polizei sowie des Nachrichtendienstes des Bundes
 Art. 6
 
-Zugriffe des Bundesamtes für Migration
+Zugriffe des Staatssekretariates für Migration
 
 1 Auf die Personalien derjenigen Personen, über die das BJ im Anwendungsbereich
 
 der internationalen Rechtshilfe in Strafsachen Daten bearbeitet, haben die folgenden
-Organisationseinheiten des Bundesamtes für Migration mittels Abrufverfahren
+Organisationseinheiten des Staatssekretariates für Migration mittels Abrufverfahren
 Zugriff:
 a.
 
+4
+
 Direktionsbereich Arbeit, Integration und Bürgerrecht: die Sektion Einbürgerungen und die Sektion Bürgerrecht;
+
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2015
+angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
+
+3
+
+351.12
+
+Rechtshilfe
 
 b.
 
@@ -216,8 +231,8 @@ Direktionsbereich Asylverfahren.
 2 Sofern das entsprechende Dossier vor dem 1. Januar 2002 erstellt worden ist,
 
 haben die in Absatz 1 Buchstaben a–c aufgeführten Organisationseinheiten des
-Bundesamtes für Migration mittels Abrufverfahren zudem Zugriff auf die folgenden
-Daten:
+Staatssekretariates für Migration mittels Abrufverfahren zudem Zugriff auf die
+folgenden Daten:
 a.
 
 Personalien der Personen, über die das BJ im Anwendungsbereich internationales Privat- und Zivilprozessrecht gemäss Artikel 3 Buchstabe b Daten
@@ -227,12 +242,6 @@ b.
 
 Personalien der Personen, über die das BJ im Anwendungsbereich Amtshilfe
 gemäss Artikel 3 Buchstabe c Daten bearbeitet.
-
-3
-
-351.12
-
-Rechtshilfe
 
 Art. 7
 
@@ -263,7 +272,7 @@ e.
 Abteilung Stab: Sektion Rechtsdienst/Datenschutz und Sektion Meldestelle
 für Geldwäscherei MROS;
 
-f.3
+f.5
 
 Zeugenschutzstelle des Bundes.
 
@@ -273,6 +282,11 @@ das entsprechende Dossier vor dem 1. Januar 2002 erstellt worden ist,
 haben die in Absatz 1 Buchstaben a‒e aufgeführten Organisationseinheiten des
 Bundesamtes für Polizei mittels Abrufverfahren zudem Zugriff auf die folgenden
 Daten:
+
+5
+
+4
+
 a.
 
 Personalien der Personen, über die das BJ im Anwendungsbereich internationales Privat- und Zivilprozessrecht gemäss Artikel 3 Buchstabe b Daten
@@ -283,6 +297,13 @@ b.
 Personalien der Personen, über die das BJ im Anwendungsbereich Amtshilfe
 gemäss Artikel 3 Buchstabe c Daten bearbeitet.
 
+Eingefügt durch Anhang Ziff. 5 der V vom 7. Nov. 2012 über den ausserprozessualen
+Zeugenschutz, in Kraft seit 1. Jan. 2013 (AS 2012 6731).
+
+PAGIRUS-Verordnung
+
+351.12
+
 3 Die Abteilung Einsatzzentrale der Hauptabteilung internationale Polizeikoopera-
 
 tion hat dann, wenn sie Aufgaben des BJ im Sinne von Artikel 11a Absatz 3 IRSG
@@ -292,11 +313,6 @@ Dossiers erforderlich sind.
 
 die Abteilung Einsatzzentrale der Hauptabteilung internationale Polizeikooperation
 dann, wenn sie Aufgaben des BJ im Sinne von Artikel 11a Absatz 3 IRSG wahrnimmt, mittels Abrufverfahren auch Zugriff auf die Daten:
-
-3
-
-4
-
 a.
 
 des Anwendungsbereichs internationales Privat- und Zivilprozessrecht gemäss Artikel 3 Buchstabe b, die für die Lokalisierung der Dossiers erforderlich sind, unter Ausschluss der Gebiete der internationalen Alimentensachen,
@@ -308,18 +324,11 @@ b.
 des Anwendungsbereichs Amtshilfe gemäss Artikel 3 Buchstabe c, die für
 die Lokalisierung der Dossiers erforderlich sind.
 
-Eingefügt durch Anhang Ziff. 5 der V vom 7. Nov. 2012 über den ausserprozessualen
-Zeugenschutz, in Kraft seit 1. Jan. 2013 (AS 2012 6731).
-
-PAGIRUS-Verordnung
-
 Art. 8
-
-351.12
 
 Zugriffe des Nachrichtendienstes des Bundes
 
-1 Die für den Vollzug des Bundesgesetzes vom 21. März 19974 über Massnahmen
+1 Die für den Vollzug des Bundesgesetzes vom 21. März 19976 über Massnahmen
 
 zur Wahrung der inneren Sicherheit zuständigen Einheiten des Nachrichtendienstes
 des Bundes haben mittels Abrufverfahren Zugriff auf die Personalien derjenigen
@@ -329,6 +338,9 @@ Strafsachen Daten bearbeitet.
 
 haben die in Absatz 1 erwähnten Einheiten des Nachrichtendienstes des Bundes
 mittels Abrufverfahren zudem Zugriff auf die folgenden Daten:
+
+6
+
 a.
 
 Personalien der Personen, über die das BJ im Anwendungsbereich internationales Privat- und Zivilprozessrecht gemäss Artikel 3 Buchstabe b Daten
@@ -338,6 +350,14 @@ b.
 
 Personalien der Personen, über die das BJ im Anwendungsbereich Amtshilfe
 gemäss Artikel 3 Buchstabe c Daten bearbeitet.
+
+SR 120
+
+5
+
+351.12
+
+Rechtshilfe
 
 4. Abschnitt:
 Zugriffe und Bearbeitungsrechte der Dienststellen des BJ und
@@ -363,17 +383,6 @@ Bearbeitungsrechte der Dienststellen des BJ
 
 und Mitarbeiter des Direktionsbereichs Internationale Rechtshilfe die für die Anwendungsbereiche gemäss Artikel 3 Buchstaben a‒c erfassten Daten direkt im
 System bearbeiten; ausgenommen davon sind die Gebiete der internationalen Alimentensachen, der internationalen Kindsentführungen, der internationalen Adoptionen und des internationalen Minderjährigenschutzes.
-
-4
-
-SR 120
-
-5
-
-351.12
-
-Rechtshilfe
-
 2 Die Mitarbeiterinnen und Mitarbeiter des Fachbereichs Internationales Privatrecht
 
 dürfen die für die Anwendungsbereiche gemäss Artikel 3 Buchstabe b erfassten
@@ -390,7 +399,7 @@ der Systemadministration dürfen die für alle Anwendungsbereiche gemäss Artike
 erfassten Daten zur Erfassung und Verwaltung der Daten sowie zur technischen
 Überwachung und der Behebung von technischen Problemen direkt im System
 bearbeiten.
-5 Das BJ kann weitere Mitarbeiterinnen und Mitarbeitern dazu berechtigen, Daten
+5 Das BJ kann weitere Mitarbeiterinnen und Mitarbeiter dazu berechtigen, Daten
 
 direkt im System zu bearbeiten, soweit sie mit Aufgaben aus einem der Anwendungsbereiche gemäss Artikel 3 betraut werden.
 Art. 11
@@ -400,6 +409,13 @@ Bekanntgabe von Daten an weitere Behörden
 1 Das BJ kann auf schriftliches und begründetes Gesuch im Einzelfall Behörden des
 
 Bundes sowie Behörden der Kantone Daten aus PAGIRUS bekanntgeben, wenn für
+
+6
+
+PAGIRUS-Verordnung
+
+351.12
+
 den Empfänger die Daten für die Erfüllung seiner gesetzlichen Aufgaben unentbehrlich sind.
 2 In dringenden Fällen können die Anfrage und die Auskunftserteilung telefonisch
 
@@ -420,13 +436,7 @@ Richtigkeit der Daten
 erfassten Daten auf ihre Richtigkeit.
 2 Falsche Daten sind von Amtes wegen zu berichtigen.
 
-6
-
-PAGIRUS-Verordnung
-
 Art. 13
-
-351.12
 
 Informatiksicherheit
 
@@ -434,12 +444,12 @@ Informatiksicherheit
 
 a.
 
-der Verordnung vom 14. Juni 19935 zum Bundesgesetz über den Datenschutz;
+der Verordnung vom 14. Juni 19937 zum Bundesgesetz über den Datenschutz;
 
 b.
 
 dem Abschnitt über die Informatiksicherheit in der Verordnung vom
-26. September 20036 über die Informatik und Telekommunikation in der
+26. September 20038 über die Informatik und Telekommunikation in der
 Bundesverwaltung;
 
 c.
@@ -461,10 +471,24 @@ Bearbeitungsvorgang in den Anwendungsbereichen gemäss Artikel 3 ist
 elektronisch zu protokollieren; die entsprechenden Protokolle sind während eines
 Jahres ab Erstellung aufzubewahren.
 
-2 Jeder Zugriff des Bundesamtes für Migration, des Bundesamtes für Polizei und des
-Nachrichtendienstes des Bundes ist elektronisch zu protokollieren. Die entsprechenden Protokolle sind während eines Jahres ab Erstellung aufzubewahren.
+2 Jeder Zugriff des Staatssekretariates für Migration, des Bundesamtes für Polizei
 
+und des Nachrichtendienstes des Bundes ist elektronisch zu protokollieren. Die
+entsprechenden Protokolle sind während eines Jahres ab Erstellung aufzubewahren.
+7
+8
+
+SR 235.11
+[AS 2003 3687, 2007 3401 Art. 22 Abs. 2, 2010 635 Anhang Ziff. 2, 2011 4491.
+AS 2011 6093 Art. 29 Abs. 1]. Siehe heute: die Bundesinformatikverordnung vom
+9. Dez. 2011 (SR 172.010.58).
+
+7
+
+351.12
 Art. 15
+
+Rechtshilfe
 
 Aufbewahrungsdauer und Archivierung
 
@@ -480,29 +504,12 @@ Statistik
 
 1 Die Verwendung von im PAGIRUS erfassten Personendaten für statistische Zwe-
 
-cke richtet sich nach Artikel 22 des Bundesgesetzes vom 19. Juni 19927 über den
+cke richtet sich nach Artikel 22 des Bundesgesetzes vom 19. Juni 19929 über den
 Datenschutz.
 2 Die für statistische Zwecke verwendeten und veröffentlichten Daten müssen so
 
 aufbereitet werden, dass jegliche Rückschlüsse auf konkrete Personen vermieden
 werden.
-
-5
-6
-
-7
-
-SR 235.11
-[AS 2003 3687, 2007 3401 Art. 22 Abs. 2, 2010 635 Anhang Ziff. 2, 2011 4491.
-AS 2011 6093 Art. 29 Abs. 1]. Siehe heute: die Bundesinformatikverordnung vom
-9. Dez. 2011 (SR 172.010.58).
-SR 235.1
-
-7
-
-351.12
-
-Rechtshilfe
 
 6. Abschnitt: Schlussbestimmung
 Art. 17
@@ -511,4 +518,8 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Februar 2010 in Kraft.
 
+9
+
 8
+
+SR 235.1
