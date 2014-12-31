@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/243"
 title: "Abkommen vom 21. Juni 1999 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit (mit Anhängen, Prot. und Schlussakte)"
 short: "FZA"
 lang: "de"
-version: "2014-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/243/20140601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-243-20140601-de-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/243/20150101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-243-20150101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Von der Bundesversammlung genehmigt am 8. Oktober 19991
 Schweizerische Ratifikationsurkunde hinterlegt am 16. Oktober 2000
 In Kraft getreten am 1. Juni 2002
 
-(Stand am 1. Juni 2014)
+(Stand am 1. Januar 2015)
 
 Die Schweizerische Eidgenossenschaft
 einerseits
@@ -57,7 +57,7 @@ in Kraft seit 1. Juni 2009 (AS 2009 2421 2411, 2012 4479; BBl 2008 2135).
 
 0.142.112.681
 
-Freundschaft. Niederlassung und Aufenthalt
+Migration
 
 I. Grundbestimmungen
 Art. 1
@@ -188,7 +188,7 @@ auf Umwandlung einer befristeten in eine ständige Aufenthaltserlaubnis.
 0.142.112.681
 Art. 8
 
-Freundschaft. Niederlassung und Aufenthalt
+Migration
 
 Koordinierung der Systeme der sozialen Sicherheit
 
@@ -296,7 +296,7 @@ vom 28. Mai 2014 (AS 2014 1893).
 
 0.142.112.681
 
-Freundschaft. Niederlassung und Aufenthalt
+Migration
 
 ben. Diese Mitgliedstaaten sind berechtigt, für dieselben Zeiträume dieselben
 Höchstzahlen für Staatsangehörige der Schweiz einzuführen.
@@ -389,7 +389,7 @@ Nr. 1882/2003 des Europäischen Parlaments und des Rates vom 29. Sept. 2003
 
 0.142.112.681
 
-Freundschaft. Niederlassung und Aufenthalt
+Migration
 
 ten13 und für Personen aufrechterhalten werden, die nach Artikel 5 Absatz 1 des
 Abkommens Dienstleistungen in den vier oben genannten Sektoren erbringen.
@@ -553,7 +553,7 @@ werden.
 
 0.142.112.681
 
-Freundschaft. Niederlassung und Aufenthalt
+Migration
 
 dige der Europäischen Gemeinschaft einseitig auf den Durchschnitt der drei vorangegangenen Jahre plus 5 % begrenzen. Im darauffolgenden Jahr kann diese Zahl auf
 die gleiche Höhe begrenzt werden.
@@ -672,7 +672,7 @@ Eingefügt durch Art. 2 Bst. b des Prot. vom 26. Okt. 2004 über die Ausdehnung 
 
 0.142.112.681
 
-Freundschaft. Niederlassung und Aufenthalt
+Migration
 
 Gebiet der Vertragsparteien berechtigt sind. Sie haben insbesondere ein Recht auf
 geografische und berufliche Mobilität.
@@ -767,7 +767,7 @@ zur Festlegung von dessen Mandat enthält.
 0.142.112.681
 Art. 15
 
-Freundschaft. Niederlassung und Aufenthalt
+Migration
 
 Anhänge und Protokolle
 
@@ -858,7 +858,7 @@ gegenseitigen Einvernehmen eine Regelung für die Anwartschaften.
 0.142.112.681
 Art. 24
 
-Freundschaft. Niederlassung und Aufenthalt
+Migration
 
 Räumlicher Geltungsbereich
 
@@ -940,7 +940,7 @@ französischer, griechischer, italienischer, niederländischer, portugiesischer,
 
 0.142.112.681
 
-Freundschaft. Niederlassung und Aufenthalt
+Migration
 
 Anhang I32
 
@@ -1037,7 +1037,7 @@ b und c genannten Familienangehörigen, denen der Staatsangehörige einer Vertra
 
 0.142.112.681
 
-Freundschaft. Niederlassung und Aufenthalt
+Migration
 
 partei Unterhalt gewährt oder mit denen er im Herkunftsland in einer häuslichen
 Gemeinschaft lebt.
@@ -1149,7 +1149,7 @@ In der zum Zeitpunkt der Unterzeichnung dieses Abk. geltenden Fassung.
 0.142.112.681
 Art. 7
 
-Freundschaft. Niederlassung und Aufenthalt
+Migration
 
 Abhängig beschäftigte Grenzgänger
 
@@ -1235,7 +1235,7 @@ selbstständigen Erwerbstätigkeit im Hoheitsgebiet einer anderen Vertragspartei
 
 0.142.112.681
 
-Freundschaft. Niederlassung und Aufenthalt
+Migration
 
 derlassen will (im Folgenden «Selbstständiger» genannt), erhält eine Aufenthaltserlaubnis mit einer Gültigkeitsdauer von mindestens fünf Jahren, gerechnet ab dem
 Zeitpunkt der Erteilung, sofern er den zuständigen nationalen Behörden nachweist,
@@ -1335,7 +1335,7 @@ Hauptniederlassung im Gebiet einer Vertragspartei haben.
 
 0.142.112.681
 
-Freundschaft. Niederlassung und Aufenthalt
+Migration
 
 Art. 19
 Der Dienstleistungserbringer, der zur Erbringung von Dienstleistungen berechtigt ist
@@ -1373,7 +1373,8 @@ der Dienstleistung unberührt und gilt nicht im Falle höherer Gewalt.
 Art. 22
 (1) Von der Anwendung der Bestimmungen der Artikel 17 und 19 dieses Anhangs
 ausgenommen sind die Tätigkeiten, die auch nur gelegentlich die Ausübung hoheitlicher Befugnisse im Gebiet der betroffenen Vertragspartei umfassen.
-(2) Die Artikel 17 und 19 dieses Anhangs sowie die auf Grund dieser Artikel getroffenen Massnahmen lassen die Rechts- und Verwaltungsvorschriften über die Arbeits- und Beschäftigungsbedingungen für die im Rahmen der Erbringung von
+(2) Die Artikel 17 und 19 dieses Anhangs sowie die auf Grund dieser Artikel getroffenen Massnahmen lassen die Rechts- und Verwaltungsvorschriften über die
+Arbeits- und Beschäftigungsbedingungen für die im Rahmen der Erbringung von
 Dienstleistungen entsandten Arbeitnehmer unberührt. Gemäss Artikel 16 dieses
 26
 
@@ -1438,7 +1439,7 @@ dort wählen, auch Leistungen bei Unfall und Mutterschaft abdecken.
 
 0.142.112.681
 
-Freundschaft. Niederlassung und Aufenthalt
+Migration
 
 Die Vertragsparteien können, wenn sie dies für erforderlich erachten, nach Ablauf
 der beiden ersten Jahre des Aufenthalts eine Erneuerung der Aufenthaltserlaubnis
@@ -1532,7 +1533,7 @@ BBl 2008 2135).
 
 0.142.112.681
 
-Freundschaft. Niederlassung und Aufenthalt
+Migration
 
 nalen Behörden nachweist, dass er eine Erwerbstätigkeit ausüben kann. Eine neue
 Aufenthaltserlaubnis wird erteilt, sofern der Arbeitnehmer nachweist, dass er eine
@@ -1620,17 +1621,18 @@ Hauptwohnsitz zurückkehrt. Als Grenzgebiete im Sinne dieses Abkommens gelten
 die in den Abkommen zwischen der Schweiz und ihren Nachbarstaaten über den
 kleinen Grenzverkehr festgelegten Gebiete.
 (2) Ein Staatsangehöriger einer Vertragspartei, der als selbstständiger Grenzgänger
-eine Erwerbstätigkeit im Grenzgebiet der Schweiz oder ihrer Nachbarstaaten ausüben will, erhält im Voraus eine Sonderbescheinigung mit einer Gültigkeitsdauer
-von sechs Monaten. Er erhält eine Sonderbescheinigung mit einer Gültigkeitsdauer
-von mindestens fünf Jahren, sofern er vor Ablauf des Sechsmonatszeitraums den
-zuständigen nationalen Behörden nachweist, dass er eine selbstständige Erwerbstätigkeit ausübt. Dieser Sechsmonatszeitraum kann bei Bedarf um höchstens zwei
+eine Erwerbstätigkeit im Grenzgebiet der Schweiz oder ihrer Nachbarstaaten ausüben will, erhält im Voraus eine Sonderbescheinigung mit einer Gültigkeitsdauer von
+sechs Monaten. Er erhält eine Sonderbescheinigung mit einer Gültigkeitsdauer von
+mindestens fünf Jahren, sofern er vor Ablauf des Sechsmonatszeitraums den zuständigen nationalen Behörden nachweist, dass er eine selbstständige Erwerbstätigkeit
+ausübt. Dieser Sechsmonatszeitraum kann bei Bedarf um höchstens zwei Monate
 31
 
 0.142.112.681
 
-Freundschaft. Niederlassung und Aufenthalt
+Migration
 
-Monate verlängert werden, wenn echte Aussichten auf die Erbringung dieses Nachweises bestehen.
+verlängert werden, wenn echte Aussichten auf die Erbringung dieses Nachweises
+bestehen.
 (3) Die Sonderbescheinigung gilt für das gesamte Grenzgebiet des Staates, der sie
 ausgestellt hat.
 Art. 33
@@ -1714,7 +1716,7 @@ Landwirtschaft tätig waren, dürfen weder den Bestimmungen des Buchstaben a noc
 
 0.142.112.681
 
-Freundschaft. Niederlassung und Aufenthalt
+Migration
 
 anderen Verfahren unterworfen werden, als sie für estnische Staatsangehörige gelten.
 c. Im dritten Jahr nach dem Beitritt Estlands zur EU wird eine allgemeine Überprüfung dieser Übergangsmassnahmen vorgenommen. Die Kommission wird dem
@@ -1800,7 +1802,7 @@ zu beenden.
 
 0.142.112.681
 
-Freundschaft. Niederlassung und Aufenthalt
+Migration
 
 d. Gibt es hinreichende Anzeichen dafür, dass nach Ablauf des Übergangszeitraums
 schwere Störungen des Markts für landwirtschaftliche Flächen in Litauen eintreten
@@ -1843,8 +1845,7 @@ Freizügigkeit. Abk. mit der EG
 0.142.112.681
 
 7. Malta
-Der Erwerb von Grundbesitz auf den maltesischen Inseln wird durch das Immobiliengesetz (Erwerb durch Gebietsfremde) (Kap. 246 der maltesischen Gesetze)
-geregelt. Dieses Gesetz sieht Folgendes vor:
+Der Erwerb von Grundbesitz auf den maltesischen Inseln wird durch das Immobiliengesetz (Erwerb durch Gebietsfremde) (Kap. 246 der maltesischen Gesetze) geregelt. Dieses Gesetz sieht Folgendes vor:
 a.
 
 b.
@@ -1891,16 +1892,16 @@ mit Änderungen) (geänderte Fassung) festgelegt sind.
 
 0.142.112.681
 
-Freundschaft. Niederlassung und Aufenthalt
+Migration
 
 d. Schweizer Staatsangehörige, die sich als selbstständige Landwirte niederlassen
 wollen, mindestens drei Jahre lang ununterbrochen ihren rechtmässigen Wohnsitz in
 Polen hatten und dort mindestens drei Jahre lang ununterbrochen als natürliche oder
 juristische Person Land gepachtet hatten, dürfen ab dem Tag des Beitritts Polens zur
 EU beim Erwerb von landwirtschaftlichen Flächen und Wäldern weder den Bestimmungen des Buchstaben c noch anderen Verfahren als denjenigen unterworfen
-werden, die für polnische Staatsangehörige gelten. In den Woiwodschaften Warmińsko-Mazurskie, Pomorskie, Kujawsko-Pomorskie, Zachodniopomorskie, Lubuskie, Dolnoślakie, Opolskie und Wielkopolskie wird der im vorstehenden Satz
-genannte Wohnsitz- und Pachtzeitraum auf sieben Jahre verlängert. Der Pachtzeitraum vor dem Erwerb des Landes wird für jeden Schweizer Staatsangehörigen, der
-in Polen Land gepachtet hat, individuell ab dem beglaubigten Datum der ursprünglichen Pachtvereinbarung berechnet. Selbstständige Landwirte, die das Land nicht
+werden, die für polnische Staatsangehörige gelten. In den Woiwodschaften Warmińsko-Mazurskie, Pomorskie, Kujawsko-Pomorskie, Zachodniopomorskie, Lubuskie, Dolnoślakie, Opolskie und Wielkopolskie wird der im vorstehenden Satz genannte Wohnsitz- und Pachtzeitraum auf sieben Jahre verlängert. Der Pachtzeitraum
+vor dem Erwerb des Landes wird für jeden Schweizer Staatsangehörigen, der in
+Polen Land gepachtet hat, individuell ab dem beglaubigten Datum der ursprünglichen Pachtvereinbarung berechnet. Selbstständige Landwirte, die das Land nicht
 als natürliche, sondern als juristische Personen gepachtet haben, können die sich aus
 der Pachtvereinbarung ergebenden Rechte der juristischen Person auf sich selbst als
 natürliche Person übertragen. Für die Berechnung des dem Recht auf Erwerb vorausgehenden Pachtzeitraums wird der Zeitraum der Pacht als juristische Person
@@ -1970,7 +1971,7 @@ drei Jahren.
 
 0.142.112.681
 
-Freundschaft. Niederlassung und Aufenthalt
+Migration
 
 Anhang II42
 
@@ -1994,24 +1995,58 @@ Hinterlassenen- und Invalidenvorsorge betreffen, sind in dem Protokoll zu diesem
 Anhang enthalten.
 2. Das Protokoll ist Bestandteil dieses Anhangs.
 
-42
-
-40
-
-Fassung gemäss Art. 1 des Beschlusses Nr. 1/2012 des Gemischten Ausschusses vom
-31. März 2012, in Kraft seit 1. April 2012 (AS 2012 2345).
-
-Freizügigkeit. Abk. mit der EG
-
-0.142.112.681
-
 Abschnitt A:
 Rechtsakte, auf die Bezug genommen wird
 1.
 
 Verordnung (EG) Nr. 883/2004 des Europäischen Parlaments und des Rates
-vom 29. April 200443 zur Koordinierung der Systeme der sozialen Sicherheit, geändert durch die Verordnung (EG) Nr. 988/2009 des Europäischen
-Parlaments und des Rates vom 16. September 200944 zur Änderung der Verordnung (EG) Nr. 883/2004 zur Koordinierung der Systeme der sozialen Sicherheit und zur Festlegung des Inhalts ihrer Anhänge.
+vom 29. April 200443 zur Koordinierung der Systeme der sozialen Sicherheit
+
+geändert durch:
+42
+
+43
+
+40
+
+Fassung gemäss Art. 1 des Beschlusses Nr. 1/2012 des Gemischten Ausschusses vom
+31. März 2012 (AS 2012 2345). Bereinigt gemäss Art. 1 des Beschlusses Nr. 1/2014 des
+Gemischten Ausschusses vom 28. Nov. 2014, in Kraft getreten für die Schweiz am
+1. Jan. 2015 (AS 2015 333).
+ABl. L 166 vom 30.4.2004, S. 1; SR 0.831.109.268.1
+
+Freizügigkeit. Abk. mit der EG
+
+0.142.112.681
+
+–
+
+Verordnung (EG) Nr. 988/2009 des Europäischen Parlaments und des
+Rates vom 16. September 200944 zur Änderung der Verordnung (EG)
+Nr. 883/2004 zur Koordinierung der Systeme der sozialen Sicherheit und zur
+Festlegung des Inhalts ihrer Anhänge;
+
+–
+
+Verordnung (EU) Nr. 1244/2010 der Kommission vom 9. Dezember 201045
+zur Änderung der Verordnung (EG) Nr. 883/2004 des Europäischen Parlaments und des Rates zur Koordinierung der Systeme der sozialen Sicherheit
+und der Verordnung (EG) Nr. 987/2009 des Europäischen Parlaments und
+des Rates zur Festlegung der Modalitäten für die Durchführung der Verordnung (EG) Nr. 883/2004;
+
+–
+
+Verordnung (EU) Nr. 465/2012 des Europäischen Parlaments und des Rates
+vom 22. Mai 201246 zur Änderung der Verordnung (EG) Nr. 883/2004 zur
+Koordinierung der Systeme der sozialen Sicherheit und der Verordnung
+(EG) Nr. 987/2009 zur Festlegung der Modalitäten für die Durchführung der
+Verordnung (EG) Nr. 883/2004;
+
+–
+
+Verordnung (EU) Nr. 1224/2012 der Kommission vom 18. Dezember
+201247 zur Änderung der Verordnung (EG) Nr. 883/2004 des Europäischen
+Parlaments und des Rates zur Koordinierung der Systeme der sozialen Sicherheit und der Verordnung (EG) Nr. 987/2009 des Europäischen Parlaments und des Rates zur Festlegung der Modalitäten für die Durchführung
+der Verordnung (EG) Nr. 883/2004.
 Die Verordnung (EG) Nr. 883/2004 gilt für die Zwecke dieses Abkommens
 mit folgenden Anpassungen:
 
@@ -2024,57 +2059,53 @@ b) Anhang I Teil II wird wie folgt ergänzt:
 Geburts- und Adoptionszulagen nach den einschlägigen kantonalen Rechtsvorschriften auf der Grundlage von Artikel 3 Absatz 2 des Bundesgesetzes über Familienzulagen.»;
 c) Anhang II wird wie folgt ergänzt:
 «Deutschland-Schweiz
-a)
 
-43
 44
 45
 46
 47
 
-Abkommen vom 25. Februar 196445 über soziale Sicherheit, geändert durch
-das Erste Zusatzabkommen vom 9. September 197546 und das Zweite Zusatzabkommen vom 2. März 198947:
+ABl. L 284 vom 30.10.2009, S. 43
+ABl. L 338 vom 22.12.2010, S. 35
+ABl. L 149 vom 8.6.2012, S. 4
+ABl. L 349 vom 19.12.2012, S. 45
+
+41
+
+0.142.112.681
+
+Migration
+
+a)
+
+Abkommen vom 25. Februar 196448 über soziale Sicherheit, geändert durch
+das Erste Zusatzabkommen vom 9. September 197549 und das Zweite Zusatzabkommen vom 2. März 198950:
 i) Nummer 9b Absatz 1 Nummern 1 bis 4 des Schlussprotokolls (geltende
 Rechtsvorschriften und Anspruch auf Sachleistungen im Krankheitsfall
 für Einwohner der deutschen Exklave Büsingen);
 ii) Nummer 9e Absatz 1 Buchstabe b Sätze 1, 2 und 4 des Schlussprotokolls (Zugang zur freiwilligen Krankenversicherung in Deutschland bei
 Verlegung des gewöhnlichen Aufenthalts nach Deutschland).
 
-ABl. L 166 vom 30.4.2004, S. 1; SR 0.831.109.268.1
-ABl. L 284 vom 30.10.2009, S. 43.
-SR 0.831.109.136.1
-SR 0.831.109.136.121
-SR 0.831.109.136.122
-
-41
-
-0.142.112.681
 b)
 
-Freundschaft. Niederlassung und Aufenthalt
-
-Abkommen vom 20. Oktober 198248 über Arbeitslosenversicherung, geändert durch das Zusatzabkommen vom 22. Dezember 199249:
+Abkommen vom 20. Oktober 198251 über Arbeitslosenversicherung, geändert durch das Zusatzabkommen vom 22. Dezember 199252:
 i) Artikel 8 Absatz 5, Deutschland (die Gemeinde Büsingen) beteiligt sich
 in Höhe des nach den schweizerischen Rechtsvorschriften vorgesehenen kantonalen Beitrags an den Kosten für die von Arbeitnehmern, die
 unter diese Bestimmung fallen, tatsächlich belegten Plätze in arbeitsmarktlichen Massnahmen.
 
 Spanien-Schweiz
-Nummer 17 des Schlussprotokolls zum Abkommen vom 13. Oktober 196950 über
-soziale Sicherheit, geändert durch das Zusatzabkommen vom 11. Juni 198251; die
+Nummer 17 des Schlussprotokolls zum Abkommen vom 13. Oktober 196953 über
+soziale Sicherheit, geändert durch das Zusatzabkommen vom 11. Juni 198254; die
 gemäss dieser Bestimmung in der spanischen Versicherung versicherten Personen
 sind von der Versicherung in der schweizerischen Krankenversicherung befreit.
 Italien-Schweiz
-Artikel 9 Absatz 1 des Abkommens vom 14. Dezember 196252 über soziale Sicherheit, geändert durch das Erste Zusatzabkommen vom 18. Dezember 196353, die
-Zusatzvereinbarung vom 4. Juli 196954, das Zusatzprotokoll vom 25. Februar 197455
-und die Zweite Zusatzvereinbarung vom 2. April 198056.»;
+Artikel 9 Absatz 1 des Abkommens vom 14. Dezember 196255 über soziale Sicherheit, geändert durch das Erste Zusatzabkommen vom 18. Dezember 196356, die
+Zusatzvereinbarung vom 4. Juli 196957, das Zusatzprotokoll vom 25. Februar 197458
+und die Zweite Zusatzvereinbarung vom 2. April 198059.»;
 d) Anhang IV wird wie folgt ergänzt:
 «Schweiz»;
 e) Anhang VIII Teil 1 wird wie folgt ergänzt:
 «Schweiz
-Alle Anträge auf Alters-, Hinterlassenen- und Invalidenrenten des Grundsystems
-(Bundesgesetz über die Alters- und Hinterlassenenversicherung und Bundesgesetz
-über die Invalidenversicherung) sowie auf gesetzliche Altersrenten des gesetzlichen
-Systems der beruflichen Vorsorge (Bundesgesetz über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge).»;
 
 48
 49
@@ -2085,9 +2116,15 @@ Systems der beruflichen Vorsorge (Bundesgesetz über die berufliche Alters-, Hin
 54
 55
 56
+57
+58
+59
 
 42
 
+SR 0.831.109.136.1
+SR 0.831.109.136.121
+SR 0.831.109.136.122
 SR 0.837.913.6
 SR 0.837.913.61
 SR 0.831.109.332.2
@@ -2102,6 +2139,10 @@ Freizügigkeit. Abk. mit der EG
 
 0.142.112.681
 
+Alle Anträge auf Alters-, Hinterlassenen- und Invalidenrenten des Grundsystems
+(Bundesgesetz über die Alters- und Hinterlassenenversicherung und Bundesgesetz
+über die Invalidenversicherung) sowie auf gesetzliche Altersrenten des gesetzlichen
+Systems der beruflichen Vorsorge (Bundesgesetz über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge).»;
 f) Anhang VIII Teil 2 wird wie folgt ergänzt:
 «Schweiz
 Alters-, Hinterlassenen- und Invalidenrenten des gesetzlichen Systems der beruflichen Vorsorge (Bundesgesetz über die berufliche Alters-, Hinterlassenen- und
@@ -2112,7 +2153,7 @@ Hinterlassenen- und Invalidenrenten des gesetzlichen Systems der beruflichen
 Vorsorge (Bundesgesetz über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge).»;
 h) Anhang X wird wie folgt ergänzt:
 «Schweiz
-1. Ergänzungsleistungen (Bundesgesetz vom 19. März 1965 über Ergänzungsleistungen) und gleichartige in kantonalen Rechtsvorschriften vorgesehene Leistungen.
+1. Ergänzungsleistungen (Bundesgesetz vom 6. Oktober 2006 über Ergänzungsleistungen) und gleichartige in kantonalen Rechtsvorschriften vorgesehene Leistungen.
 2. Härtefallrenten der Invalidenversicherung (Artikel 28 Absatz 1bis des Bundesgesetzes vom 19. Juni 1959 über die Invalidenversicherung in seiner geänderten Fassung vom 7. Oktober 1994).
 3. Beitragsunabhängige Mischleistungen bei Arbeitslosigkeit nach kantonalen
 Rechtsvorschriften.
@@ -2126,14 +2167,15 @@ anwendbar auf ausserhalb der Schweiz wohnende Staatsangehörige der anderen
 Staaten, für die dieses Abkommen gilt, sowie auf Flüchtlinge und Staatenlose, die
 im Gebiet dieser Staaten wohnen, wenn diese Personen spätestens ein Jahr nach dem
 Tag, ab dem sie nach einer ununterbrochenen Versicherungszeit von mindestens
-fünf Jahren nicht mehr in der schweizerischen Alters-, Hinterlassenen- und Invalidenversicherung versichert sind, ihren Beitritt zur freiwilligen Versicherung erklären.
+fünf Jahren nicht mehr in der schweizerischen Alters-, Hinterlassenen- und Invali-
 
 43
 
 0.142.112.681
 
-Freundschaft. Niederlassung und Aufenthalt
+Migration
 
+denversicherung versichert sind, ihren Beitritt zur freiwilligen Versicherung erklären.
 2. Ist eine Person nach einer ununterbrochenen Versicherungszeit von mindestens
 fünf Jahren nicht mehr in der Alters-, Hinterlassenen- und Invalidenversicherung
 versichert, ist sie berechtigt, die Versicherung mit Zustimmung des Arbeitgebers
@@ -2170,13 +2212,11 @@ Die in Buchstabe a genannten Personen können auf Antrag von der Versicherungspf
 wohnen und nachweisen, dass sie dort für den Krankheitsfall gedeckt sind:
 Deutschland, Frankreich, Italien, Österreich und – was die unter Buchstabe a
 Ziffern iv und v genannten Personen angeht – Finnland und – was die unter
-Buchstabe a Ziffer ii genannten Personen angeht – Portugal.57
+Buchstabe a Ziffer ii genannten Personen angeht – Portugal.60
 Dieser Antrag:
 aa) ist innerhalb von drei Monaten nach Entstehung der Versicherungspflicht in der Schweiz zu stellen; wird in begründeten Fällen der Antrag
-nach diesem Zeitraum gestellt, so wird die Befreiung ab dem Zeitpunkt
-der Entstehung der Versicherungspflicht wirksam;
 
-57
+60
 
 44
 
@@ -2186,6 +2226,8 @@ Freizügigkeit. Abk. mit der EG
 
 0.142.112.681
 
+nach diesem Zeitraum gestellt, so wird die Befreiung ab dem Zeitpunkt
+der Entstehung der Versicherungspflicht wirksam;
 bb) schliesst sämtliche im selben Staat wohnenden Familienangehörigen
 ein.
 4. Unterliegt eine nach Titel II der Verordnung den schweizerischen Rechtsvorschriften unterliegende Person in Anwendung von Nummer 3 Buchstabe b für die
@@ -2214,11 +2256,10 @@ ausserhalb der Schweiz aufnimmt.».
 2.
 
 Verordnung (EG) Nr. 987/2009 des Europäischen Parlaments und des Rates
-vom 16. September 200958 zur Festlegung der Modalitäten für die Durchführung der Verordnung (EG) Nr. 883/2004 über die Koordinierung der Systeme der sozialen Sicherheit
-Die Verordnung (EG) Nr. 987/2009 gilt für die Zwecke dieses Abkommens
-mit folgenden Anpassungen:
+vom 16. September 200961 zur Festlegung der Modalitäten für die Durchführung der Verordnung (EG) Nr. 883/2004 über die Koordinierung der Systeme der sozialen Sicherheit
 
-58
+geändert durch:
+61
 
 ABl. L 284 vom 30.10.2009, S. 1; SR 0.831.109.268.11
 
@@ -2226,204 +2267,227 @@ ABl. L 284 vom 30.10.2009, S. 1; SR 0.831.109.268.11
 
 0.142.112.681
 
-Freundschaft. Niederlassung und Aufenthalt
+Migration
+
+–
+
+Verordnung (EU) Nr. 1244/2010 der Kommission vom 9. Dezember 201062
+zur Änderung der Verordnung (EG) Nr. 883/2004 des Europäischen Parlaments und des Rates zur Koordinierung der Systeme der sozialen Sicherheit
+und der Verordnung (EG) Nr. 987/2009 des Europäischen Parlaments und
+des Rates zur Festlegung der Modalitäten für die Durchführung der Verordnung (EG) Nr. 883/2004;
+
+–
+
+Verordnung (EU) Nr. 465/2012 des Europäischen Parlaments und des Rates
+vom 22. Mai 201263 zur Änderung der Verordnung (EG) Nr. 883/2004 zur
+Koordinierung der Systeme der sozialen Sicherheit und der Verordnung
+(EG) Nr. 987/2009 zur Festlegung der Modalitäten für die Durchführung der
+Verordnung (EG) Nr. 883/2004;
+
+–
+
+Verordnung (EU) Nr. 1224/2012 der Kommission vom 18. Dezember
+201264 zur Änderung der Verordnung (EG) Nr. 883/2004 des Europäischen
+Parlaments und des Rates zur Koordinierung der Systeme der sozialen Sicherheit und der Verordnung (EG) Nr. 987/2009 des Europäischen Parlaments und des Rates zur Festlegung der Modalitäten für die Durchführung
+der Verordnung (EG) Nr. 883/2004.
+Die Verordnung (EG) Nr. 987/2009 gilt für die Zwecke dieses Abkommens
+mit folgenden Anpassungen:
 
 Anhang 1 wird wie folgt ergänzt:
-«Vereinbarung zwischen der Schweiz und Frankreich vom 26. Oktober 200459 zur
-Festlegung der besonderen Verfahren für die Erstattung von Krankenpflegeleistungen
-Vereinbarung zwischen der Schweiz und Italien vom 20. Dezember 200560 zur
+«Vereinbarung zwischen der Schweiz und Frankreich vom 26. Oktober 200465 zur
 Festlegung der besonderen Verfahren für die Erstattung von Krankenpflegeleistungen».
 3.
 
-Verordnung (EWG) Nr. 1408/71 des Rates vom 14. Juni 197161 zur Anwendung der Systeme der sozialen Sicherheit auf Arbeitnehmer und Selbständige sowie deren Familienangehörige, die innerhalb der Gemeinschaft zu- und
+Verordnung (EWG) Nr. 1408/71 des Rates vom 14. Juni 197166 zur Anwendung der Systeme der sozialen Sicherheit auf Arbeitnehmer und Selbständige sowie deren Familienangehörige, die innerhalb der Gemeinschaft zu- und
 abwandern, zuletzt geändert durch die Verordnung (EG) Nr. 592/2008 des
-Europäischen Parlaments und des Rates vom 17. Juni 200862 in der zwischen der Schweiz und den Mitgliedstaaten vor dem Inkrafttreten des vorliegenden Beschlusses geltenden Fassung, soweit darauf in den Verordnungen
+Europäischen Parlaments und des Rates vom 17. Juni 200867 in der zwischen der Schweiz und den Mitgliedstaaten vor dem Inkrafttreten des vorliegenden Beschlusses geltenden Fassung, soweit darauf in den Verordnungen
 (EG) Nr. 883/2004 oder (EG) Nr. 987/2009 Bezug genommen wird oder
 Fälle aus der Vergangenheit betroffen sind.
 
 4.
 
-Verordnung (EWG) Nr. 574/72 des Rates vom 21. März 197263 über die
+Verordnung (EWG) Nr. 574/72 des Rates vom 21. März 197268 über die
 Durchführung der Verordnung (EWG) Nr. 1408/71 über die Anwendung der
 Systeme der sozialen Sicherheit auf Arbeitnehmer und Selbständige sowie
-deren Familienangehörige, die innerhalb der Gemeinschaft zu- und abwandern, zuletzt geändert durch die Verordnung (EG) Nr. 120/2009 der Kommission vom 9. Februar 200964 in der zwischen der Schweiz und den Mitgliedstaaten vor dem Inkrafttreten des vorliegenden Beschlusses geltenden
-Fassung, soweit darauf in den Verordnungen (EG) Nr. 883/2004 oder (EG)
-Nr. 987/2009 Bezug genommen wird oder Fälle aus der Vergangenheit betroffen sind.
+deren Familienangehörige, die innerhalb der Gemeinschaft zu- und abwan-
 
-5.
-
-Richtlinie 98/49/EG des Rates vom 29. Juni 199865 zur Wahrung ergänzender Rentenansprüche von Arbeitnehmern und Selbständigen, die innerhalb
-der Europäischen Gemeinschaft zu- und abwandern.
-
-59
-60
-61
 62
 63
 64
 65
+66
+67
+68
 
 46
 
-In der AS nicht veröffentlicht
+ABl. L 338 vom 22.12.2010, S. 35
+ABl. L 149 vom 8.6.2012, S. 4
+ABl. L 349 vom 19.12.2012, S. 45
 In der AS nicht veröffentlicht
 AS 2004 121, 2008 4219 4273, 2009 4831
 ABl. L 177 vom 4.7.2008, S. 1.
 AS 2005 3909, 2008 4273, 2009 621 4845
-ABl. L 39 vom 10.2.2009, S. 29.
-ABl. L 209 vom 25.7.1998, S. 46.
 
 Freizügigkeit. Abk. mit der EG
 
 0.142.112.681
+
+dern, zuletzt geändert durch die Verordnung (EG) Nr. 120/2009 der Kommission vom 9. Februar 200969 in der zwischen der Schweiz und den Mitgliedstaaten vor dem Inkrafttreten des vorliegenden Beschlusses geltenden
+Fassung, soweit darauf in den Verordnungen (EG) Nr. 883/2004 oder (EG)
+Nr. 987/2009 Bezug genommen wird oder Fälle aus der Vergangenheit betroffen sind.
+5.
+
+Richtlinie 98/49/EG des Rates vom 29. Juni 199870 zur Wahrung ergänzender Rentenansprüche von Arbeitnehmern und Selbständigen, die innerhalb
+der Europäischen Gemeinschaft zu- und abwandern.
 
 Abschnitt B
 Rechtsakte, die die Vertragsparteien berücksichtigen
 1.
 
 Beschluss Nr. A1 der Verwaltungskommission für die Koordinierung der
-Systeme der sozialen Sicherheit vom 12. Juni 200966 über die Einrichtung
+Systeme der sozialen Sicherheit vom 12. Juni 200971 über die Einrichtung
 eines Dialog- und Vermittlungsverfahrens zu Fragen der Gültigkeit von Dokumenten, der Bestimmung der anzuwendenden Rechtsvorschriften und der
 Leistungserbringung gemäss der Verordnung (EG) Nr. 883/2004 des Europäischen Parlaments und des Rates.
 
 2.
 
 Beschluss Nr. A2 der Verwaltungskommission für die Koordinierung der
-Systeme der sozialen Sicherheit vom 12. Juni 200967 zur Auslegung des Artikels 12 der Verordnung (EG) Nr. 883/2004 des Europäischen Parlaments
+Systeme der sozialen Sicherheit vom 12. Juni 200972 zur Auslegung des Artikels 12 der Verordnung (EG) Nr. 883/2004 des Europäischen Parlaments
 und des Rates hinsichtlich der auf entsandte Arbeitnehmer sowie auf Selbständige, die vorübergehend eine Tätigkeit in einem anderen als dem zuständigen Mitgliedstaat ausüben, anzuwendenden Rechtsvorschriften.
 
 3.
 
 Beschluss Nr. A3 der Verwaltungskommission für die Koordinierung der
-Systeme der sozialen Sicherheit vom 17. Dezember 200968 über die Zusammenrechnung ununterbrochener Entsendezeiten, die gemäss den Verordnungen (EWG) des Rates Nr. 1408/71 und (EG) Nr. 883/2004 des Europäischen
+Systeme der sozialen Sicherheit vom 17. Dezember 200973 über die Zusammenrechnung ununterbrochener Entsendezeiten, die gemäss den Verordnungen (EWG) des Rates Nr. 1408/71 und (EG) Nr. 883/2004 des Europäischen
 Parlaments und des Rates zurückgelegt wurden.
 
 4.
 
 Beschluss Nr. E1 der Verwaltungskommission für die Koordinierung der
-Systeme der sozialen Sicherheit vom 12. Juni 200969 über die praktischen
+Systeme der sozialen Sicherheit vom 12. Juni 200974 über die praktischen
 Verfahren für die Zeit des Übergangs zum elektronischen Datenaustausch
 gemäss Artikel 4 der Verordnung (EG) Nr. 987/2009 des Europäischen Parlaments und des Rates.
 
 5.
 
 Beschluss Nr. F1 der Verwaltungskommission für die Koordinierung der
-Systeme der sozialen Sicherheit vom 12. Juni 200970 zur Auslegung des Artikels 68 der Verordnung (EG) Nr. 883/2004 des Europäischen Parlaments
-und des Rates hinsichtlich der Prioritätsregeln beim Zusammentreffen von
-Familienleistungen.
+Systeme der sozialen Sicherheit vom 12. Juni 200975 zur Auslegung des Artikels 68 der Verordnung (EG) Nr. 883/2004 des Europäischen Parlaments
 
-6.
-
-Beschluss Nr. H1 der Verwaltungskommission für die Koordinierung der
-Systeme der sozialen Sicherheit vom 12. Juni 200971 über die Rahmenbedingungen für den Übergang von den Verordnungen (EWG) Nr. 1408/71
-und (EWG) Nr. 574/72 des Rates zu den Verordnungen (EG) Nr. 883/2004
-und (EG) Nr. 987/2009 des Europäischen Parlaments und des Rates sowie
-über die Anwendung der Beschlüsse und Empfehlungen der Verwaltungskommission für die Koordinierung der Systeme der sozialen Sicherheit.
-
-66
-67
-68
 69
 70
 71
+72
+73
+74
+75
 
+ABl. L 39 vom 10.2.2009, S. 29.
+ABl. L 209 vom 25.7.1998, S. 46.
 ABl. C 106 vom 24.4.2010, S. 1.
 ABl. C 106 vom 24.4.2010, S. 5.
 ABl. C 149 vom 8.6.2010, S. 3.
 ABl. C 106 vom 24.4.2010, S.9.
 ABl. C 106 vom 24.4.2010, S.11.
-ABl. C 106 vom 24.4.2010, S.13.
 
 47
 
 0.142.112.681
 
-Freundschaft. Niederlassung und Aufenthalt
+Migration
+
+und des Rates hinsichtlich der Prioritätsregeln beim Zusammentreffen von
+Familienleistungen.
+6.
+
+Beschluss Nr. H1 der Verwaltungskommission für die Koordinierung der
+Systeme der sozialen Sicherheit vom 12. Juni 200976 über die Rahmenbedingungen für den Übergang von den Verordnungen (EWG) Nr. 1408/71
+und (EWG) Nr. 574/72 des Rates zu den Verordnungen (EG) Nr. 883/2004
+und (EG) Nr. 987/2009 des Europäischen Parlaments und des Rates sowie
+über die Anwendung der Beschlüsse und Empfehlungen der Verwaltungskommission für die Koordinierung der Systeme der sozialen Sicherheit.
 
 7.
 
 Beschluss Nr. H2 der Verwaltungskommission für die Koordinierung der
-Systeme der sozialen Sicherheit vom 12. Juni 200972 über die Arbeitsweise
+Systeme der sozialen Sicherheit vom 12. Juni 200977 über die Arbeitsweise
 und Zusammensetzung des Fachausschusses für Datenverarbeitung der
 Verwaltungskommission für die Koordinierung der Systeme der sozialen Sicherheit.
 
 8.
 
 Beschluss Nr. H3 der Verwaltungskommission für die Koordinierung der
-Systeme der sozialen Sicherheit vom 15. Oktober 200973 über den Bezugszeitpunkt für die Festlegung der Umrechnungskurse gemäss Artikel 90 der
+Systeme der sozialen Sicherheit vom 15. Oktober 200978 über den Bezugszeitpunkt für die Festlegung der Umrechnungskurse gemäss Artikel 90 der
 Verordnung (EG) Nr. 987/2009 des Europäischen Parlaments und des Rates.
 
 9.
 
 Beschluss Nr. H4 der Verwaltungskommission für die Koordinierung der
-Systeme der sozialen Sicherheit vom 22. Dezember 200974 über die Zusammensetzung und die Arbeitsweise des Rechnungsausschusses der Verwaltungskommission für die Koordinierung der Systeme der sozialen Sicherheit.
+Systeme der sozialen Sicherheit vom 22. Dezember 200979 über die Zusammensetzung und die Arbeitsweise des Rechnungsausschusses der Verwaltungskommission für die Koordinierung der Systeme der sozialen Sicherheit.
 
 10.
 
 Beschluss Nr. H5 der Verwaltungskommission für die Koordinierung der
-Systeme der sozialen Sicherheit vom 18. März 201075 über die Zusammenarbeit zur Bekämpfung von Betrug und Fehlern im Rahmen der Verordnungen (EG) Nr. 883/2004 des Rates und (EG) Nr. 987/2009 des Europäischen
+Systeme der sozialen Sicherheit vom 18. März 201080 über die Zusammenarbeit zur Bekämpfung von Betrug und Fehlern im Rahmen der Verordnungen (EG) Nr. 883/2004 des Rates und (EG) Nr. 987/2009 des Europäischen
 Parlaments und des Rates zur Koordinierung der Systeme der sozialen Sicherheit.
 
 11.
 
 Beschluss Nr. P1 der Verwaltungskommission für die Koordinierung der
-Systeme der sozialen Sicherheit vom 12. Juni 200976 zur Auslegung der Artikel 50 Absatz 4, 58 und 87 Absatz 5 der Verordnung (EG) Nr. 883/2004
+Systeme der sozialen Sicherheit vom 12. Juni 200981 zur Auslegung der Artikel 50 Absatz 4, 58 und 87 Absatz 5 der Verordnung (EG) Nr. 883/2004
 des Europäischen Parlaments und des Rates hinsichtlich der Feststellung von
 Leistungen bei Invalidität und Alter sowie Leistungen an Hinterbliebene.
 
 12.
 
 Beschluss Nr. S1 der Verwaltungskommission für die Koordinierung der
-Systeme der sozialen Sicherheit vom 12. Juni 200977 betreffend die europäische Krankenversicherungskarte.
+Systeme der sozialen Sicherheit vom 12. Juni 200982 betreffend die europäische Krankenversicherungskarte.
 
-13.
-
-Beschluss Nr. S2 der Verwaltungskommission für die Koordinierung der
-Systeme der sozialen Sicherheit vom 12. Juni 200978 betreffend die technischen Merkmale der europäischen Krankenversicherungskarte.
-
-14.
-
-Beschluss Nr. S3 der Verwaltungskommission für die Koordinierung der
-Systeme der sozialen Sicherheit vom 12. Juni 200979 zur Bestimmung der
-durch Artikel 19 Absatz 1 und Artikel 27 Absatz 1 der Verordnung (EG)
-Nr. 883/2004 des Europäischen Parlaments und des Rates sowie Artikel 25
-Buchstabe A Absatz 3 der Verordnung (EG) Nr. 987/2009 des Europäischen
-Parlaments und des Rates abgedeckten Leistungen.
-
-72
-73
-74
-75
 76
 77
 78
 79
+80
+81
+82
 
 48
 
+ABl. C 106 vom 24.4.2010, S.13.
 ABl. C 106 vom 24.4.2010, S.17.
 ABl. C 106 vom 24.4.2010, S.56.
 ABl. C 107 vom 27.4.2010, S.3.
 ABl. C 149 vom 8.6.2010, S. 5.
 ABl. C 106 vom 24.4.2010, S.21.
 ABl. C 106 vom 24.4.2010, S.23.
-ABl. C 106 vom 24.4.2010, S.26.
-ABl. C 106 vom 24.4.2010, S.40.
 
 Freizügigkeit. Abk. mit der EG
 
 0.142.112.681
 
+13.
+
+Beschluss Nr. S2 der Verwaltungskommission für die Koordinierung der
+Systeme der sozialen Sicherheit vom 12. Juni 200983 betreffend die technischen Merkmale der europäischen Krankenversicherungskarte.
+
+14.
+
+Beschluss Nr. S3 der Verwaltungskommission für die Koordinierung der
+Systeme der sozialen Sicherheit vom 12. Juni 200984 zur Bestimmung der
+durch Artikel 19 Absatz 1 und Artikel 27 Absatz 1 der Verordnung (EG)
+Nr. 883/2004 des Europäischen Parlaments und des Rates sowie Artikel 25
+Buchstabe A Absatz 3 der Verordnung (EG) Nr. 987/2009 des Europäischen
+Parlaments und des Rates abgedeckten Leistungen.
+
 15.
 
 Beschluss Nr. S4 der Verwaltungskommission für die Koordinierung der
-Systeme der sozialen Sicherheit vom 2. Oktober 200980 über Erstattungsverfahren zur Durchführung der Artikel 35 und 41 der Verordnung (EG)
+Systeme der sozialen Sicherheit vom 2. Oktober 200985 über Erstattungsverfahren zur Durchführung der Artikel 35 und 41 der Verordnung (EG)
 Nr. 883/2004 des Europäischen Parlaments und des Rates.
 
 16.
 
 Beschluss Nr. S5 der Verwaltungskommission für die Koordinierung der
-Systeme der sozialen Sicherheit vom 2. Oktober 200981 zur Auslegung des
+Systeme der sozialen Sicherheit vom 2. Oktober 200986 zur Auslegung des
 in Artikel 1 Buchstabe va der Verordnung (EG) Nr. 883/2004 des Europäischen Parlaments und des Rates definierten Begriffs «Sachleistungen» bei
 Krankheit und Mutterschaft gemäss den Artikeln 17, 19, 20, 22, 24 Absatz 1,
 25, 26, 27 Absätze 1, 3, 4 und 5, 28, 34 und 36 Absätze 1 und 2 der Verordnung (EG) Nr. 883/2004 sowie zur Berechnung der Erstattungsbeträge nach
@@ -2432,14 +2496,14 @@ den Artikeln 62, 63 und 64 der Verordnung (EG) Nr. 987/2009 des Europäischen Pa
 17.
 
 Beschluss Nr. S6 der Verwaltungskommission für die Koordinierung der
-Systeme der sozialen Sicherheit vom 22. Dezember 200982 über die Eintragung im Wohnmitgliedstaat gemäss Artikel 24 der Verordnung (EG)
+Systeme der sozialen Sicherheit vom 22. Dezember 200987 über die Eintragung im Wohnmitgliedstaat gemäss Artikel 24 der Verordnung (EG)
 Nr. 987/2009 und die Erstellung der in Artikel 64 Absatz 4 der Verordnung
 (EG) Nr. 987/2009 vorgesehenen Verzeichnisse.
 
 18.
 
 Beschluss Nr. S7 der Verwaltungskommission für die Koordinierung der
-Systeme der sozialen Sicherheit vom 22. Dezember 200983 betreffend den
+Systeme der sozialen Sicherheit vom 22. Dezember 200988 betreffend den
 Übergang von den Verordnungen (EWG) Nrn. 1408/71 und 574/72 zu den
 Verordnungen (EG) Nrn. 883/2004 und 987/2009 sowie die Anwendung der
 Erstattungsverfahren.
@@ -2447,57 +2511,120 @@ Erstattungsverfahren.
 19.
 
 Beschluss Nr. U1 der Verwaltungskommission für die Koordinierung der
-Systeme der sozialen Sicherheit vom 12. Juni 200984 zu Artikel 54 Absatz 3
+Systeme der sozialen Sicherheit vom 12. Juni 200989 zu Artikel 54 Absatz 3
 der Verordnung (EG) Nr. 987/2009 des Europäischen Parlaments und des
 Rates hinsichtlich der Familienzuschläge zu Leistungen bei Arbeitslosigkeit.
 
-20.
-
-Beschluss Nr. U2 der Verwaltungskommission für die Koordinierung der
-Systeme der sozialen Sicherheit vom 12. Juni 200985 zum Geltungsbereich
-des Artikels 65 Absatz 2 der Verordnung (EG) Nr. 883/2004 des Europäischen Parlaments und des Rates über den Anspruch auf Leistungen wegen
-Arbeitslosigkeit bei anderen Vollarbeitslosen als Grenzgängern, die während
-ihrer letzten Beschäftigung oder selbstständigen Erwerbstätigkeit im Gebiet
-eines anderen als des zuständigen Mitgliedstaats gewohnt haben.
-
-80
-81
-82
 83
 84
 85
+86
+87
+88
+89
 
+ABl. C 106 vom 24.4.2010, S.26.
+ABl. C 106 vom 24.4.2010, S.40.
 ABl. C 106 vom 24.4.2010, S.52.
 ABl. C 106 vom 24.4.2010, S.54.
 ABl. C 107 vom 27.4.2010, S.6.
 ABl. C 107 vom 27.4.2010, S.8.
 ABl. C 106 vom 24.4.2010, S.42.
-ABl. C 106 vom 24.4.2010, S.43.
 
 49
 
 0.142.112.681
+
+Migration
+
+20.
+
+Beschluss Nr. U2 der Verwaltungskommission für die Koordinierung der
+Systeme der sozialen Sicherheit vom 12. Juni 200990 zum Geltungsbereich
+des Artikels 65 Absatz 2 der Verordnung (EG) Nr. 883/2004 des Europäischen Parlaments und des Rates über den Anspruch auf Leistungen wegen
+Arbeitslosigkeit bei anderen Vollarbeitslosen als Grenzgängern, die während
+ihrer letzten Beschäftigung oder selbstständigen Erwerbstätigkeit im Gebiet
+eines anderen als des zuständigen Mitgliedstaats gewohnt haben.
+
 21.
 
-Freundschaft. Niederlassung und Aufenthalt
-
 Beschluss Nr. U3 der Verwaltungskommission für die Koordinierung der
-Systeme der sozialen Sicherheit vom 12. Juni 200986 zur Bedeutung des
-Begriffs «Kurzarbeit» im Hinblick auf die in Artikel 65 Absatz 1 der Verordnung (EG) Nr. 883/2004 des Europäischen Parlaments und des Rates genannten Personen.
+Systeme der sozialen Sicherheit vom 12. Juni 200991 zur Bedeutung des Begriffs «Kurzarbeit» im Hinblick auf die in Artikel 65 Absatz 1 der Verordnung (EG) Nr. 883/2004 des Europäischen Parlaments und des Rates genannten Personen.
+
+22.
+
+Beschluss Nr. E2 der Verwaltungskommission für die Koordinierung der
+Systeme der sozialen Sicherheit vom 3. März 201092 über die Einführung
+eines Verfahrens für die Vornahme von Änderungen an den Angaben zu den
+in Artikel 1 der Verordnung (EG) Nr. 883/2004 des Europäischen Parlaments und des Rates genannten Stellen, die in dem elektronischen Verzeichnis, das Bestandteil von EESSI ist, aufgeführt sind,
+
+23.
+
+Beschluss Nr. E3 der Verwaltungskommission für die Koordinierung der
+Systeme der sozialen Sicherheit vom 19. Oktober 201193 über die Übergangszeit gemäss Artikel 95 der Verordnung (EG) Nr. 987/2009 des Europäischen Parlaments und des Rates,
+
+24.
+
+Beschluss Nr. H6 der Verwaltungskommission für die Koordinierung der
+Systeme der sozialen Sicherheit vom 16. Dezember 201094 über die Anwendung bestimmter Grundsätze für die Zusammenrechnung der Zeiten gemäss
+Artikel 6 der Verordnung (EG) Nr. 883/2004 zur Koordinierung der Systeme
+der sozialen Sicherheit,
+
+25.
+
+Beschluss Nr. S8 der Verwaltungskommission für die Koordinierung der
+Systeme der sozialen Sicherheit vom 15. Juni 201195 über die Zuerkennung
+des Anspruchs auf Körperersatzstücke, grössere Hilfsmittel oder andere
+Sachleistungen von erheblicher Bedeutung gemäss Artikel 33 der Verordnung (EG) Nr. 883/2004 zur Koordinierung der Systeme der sozialen Sicherheit,
+
+26.
+
+Beschluss Nr. U4 der Verwaltungskommission für die Koordinierung der
+Systeme der sozialen Sicherheit vom 13. Dezember 201196 über die Erstattungsverfahren gemäss Artikel 65 Absätze 6 und 7 der Verordnung
+(EG) Nr. 883/2004 und Artikel 70 der Verordnung (EG) Nr. 987/2009.
+
+90
+91
+92
+93
+94
+95
+96
+
+50
+
+ABl. C 106 vom 24.4.2010, S.43.
+ABl. C 106 vom 24.4.2010, S.45.
+ABl. C 187 vom 10.7.2010, S. 5 (Elektronischer Austausch von Information der sozialen
+Sicherheit)
+ABl. C 12 vom 14.1.2012, S. 6
+ABl. C 45 vom 12.2.2011, S. 5
+ABl. C 262 vom 6.9.2011, S. 6
+ABl. C 57 vom 25.2.2012, S. 4
+
+Freizügigkeit. Abk. mit der EG
+
+0.142.112.681
 
 Abschnitt C
 Rechtsakte, die die Vertragsparteien zur Kenntnis nehmen
 1.
 
 Empfehlung Nr. U1 der Verwaltungskommission für die Koordinierung der
-Systeme der sozialen Sicherheit vom 12. Juni 200987 über die Rechtsvorschriften, die auf Arbeitslose anzuwenden sind, die in einem anderen Mitgliedstaat als dem Wohnstaat eine Teilzeittätigkeit ausüben.
+Systeme der sozialen Sicherheit vom 12. Juni 200997 über die Rechtsvorschriften, die auf Arbeitslose anzuwenden sind, die in einem anderen Mitgliedstaat als dem Wohnstaat eine Teilzeittätigkeit ausüben.
 
 2.
 
 Empfehlung Nr. U2 der Verwaltungskommission für die Koordinierung der
-Systeme der sozialen Sicherheit vom 12. Juni 200988 zur Anwendung des
+Systeme der sozialen Sicherheit vom 12. Juni 200998 zur Anwendung des
 Artikels 64 Absatz 1 Buchstabe a der Verordnung (EG) Nr. 883/2004 des
 Europäischen Parlaments und des Rates auf Arbeitslose, die ihren Ehepartner oder Partner begleiten, der in einem anderen Mitgliedstaat als dem zuständigen Staat eine Erwerbstätigkeit ausübt.
+
+3.
+
+Empfehlung Nr. S1 der Verwaltungskommission für die Koordinierung der
+Systeme der sozialen Sicherheit vom 15. März 2012 über die finanziellen
+Aspekte grenzübergreifender Lebendorganspenden99.
 
 Protokoll
 zu Anhang II des Abkommens
@@ -2514,36 +2641,37 @@ folgende Regelung:
 1.1
 
 Nur die Arbeitnehmer, die während des vom schweizerischen Bundesgesetz
-über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung (AVIG) vorgesehenen Mindestzeitraums89 in der Schweiz Beiträge
+über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung (AVIG) vorgesehenen Mindestzeitraums100 in der Schweiz Beiträge
 entrichtet haben und auch die übrigen Voraussetzungen für den Anspruch
 auf Arbeitslosenentschädigung erfüllen, haben gemäss den gesetzlichen
 Vorschriften Anspruch auf die Leistungen der Arbeitslosenversicherung.
-
-86
-87
-88
-89
-
-50
-
-ABl. C 106 vom 24.4.2010, S.45.
-ABl. C 106 vom 24.4.2010, S.49.
-ABl. C 106 vom 24.4.2010, S.51.
-Derzeit 12 Monate.
-
-Freizügigkeit. Abk. mit der EG
-
-0.142.112.681
 
 1.2
 
 Ein Teil aller eingenommenen Beiträge für die Arbeitnehmer, die während
 eines zu kurzen Zeitraums Beiträge entrichtet haben, um gemäss Nummer 1.1 Anspruch auf Arbeitslosenentschädigung in der Schweiz zu haben,
-wird ihren Heimatstaaten gemäss dem unter Nummer 1.3 vorgesehenen Verfahren als Beitrag zu den Kosten für die Leistungen erstattet, die diese Arbeitnehmer bei Vollarbeitslosigkeit erhalten; somit haben diese Arbeitnehmer bei Vollarbeitslosigkeit in der Schweiz keinen Anspruch auf Leistungen
+wird ihren Heimatstaaten gemäss dem unter Nummer 1.3 vorgesehenen Verfahren als Beitrag zu den Kosten für die Leistungen erstattet, die diese Ar-
+
+97
+98
+99
+100
+
+ABl. C 106 vom 24.4.2010, S.49.
+ABl. C 106 vom 24.4.2010, S.51.
+ABl. C 240 vom 10.8.2012, S. 3
+Derzeit 12 Monate.
+
+51
+
+0.142.112.681
+
+Migration
+
+beitnehmer bei Vollarbeitslosigkeit erhalten; somit haben diese Arbeitnehmer bei Vollarbeitslosigkeit in der Schweiz keinen Anspruch auf Leistungen
 der Arbeitslosenversicherung. Dagegen haben sie Anspruch auf Schlechtwetterentschädigung und auf Entschädigung bei Zahlungsunfähigkeit des
 Arbeitgebers. Die Leistungen bei Vollarbeitslosigkeit übernimmt der Heimatstaat unter der Voraussetzung, dass sich die betreffenden Arbeitnehmer
 dort den Arbeitsämtern zur Verfügung stellen. Die in der Schweiz zurückgelegten Versicherungszeiten werden dabei so angerechnet, als ob sie im Herkunftsland zurückgelegt worden wären.
-
 1.3
 
 Der Teil der für die Arbeitnehmer gemäss Nummer 1.2 eingenommenen
@@ -2553,7 +2681,7 @@ Land anhand der Anzahl der pro Jahr beschäftigten Arbeitnehmer und
 der für jeden Arbeitnehmer durchschnittlich entrichteten jährlichen Beiträge (Beiträge der Arbeitgeber und der Arbeitnehmer) berechnet.
 b) Von dem so errechneten Betrag wird der Teil, der dem Prozentsatz der
 Arbeitslosenentschädigung verglichen mit allen übrigen unter Nummer 1.2 genannten Entschädigungen entspricht, den Heimatstaaten der
-Arbeitnehmer erstattet, während die Schweiz für spätere Leistungen eine Rücklage einbehält90.
+Arbeitnehmer erstattet, während die Schweiz für spätere Leistungen eine Rücklage einbehält101.
 c) Die Schweiz übermittelt jedes Jahr eine Abrechnung der erstatteten
 Beiträge. Auf Anfrage gibt sie den Heimatstaaten die Berechnungsgrundlagen sowie den Betrag der Erstattungen bekannt. Die Heimatstaaten teilen der Schweiz jährlich die Zahl der Empfänger von Arbeitslosenleistungen gemäss Nummer 1.2 mit.
 
@@ -2564,25 +2692,26 @@ der Beendigung der Rückerstattungsregelung oder für die Schweiz wegen
 der Zusammenrechnung Schwierigkeiten, so kann der Gemischte Ausschuss
 von einer der Vertragsparteien damit befasst werden.
 
-90
-
-Erstattete Leistungen für die Arbeitnehmer, die ihren Anspruch auf Leistungen der
-Arbeitslosenversicherung in der Schweiz geltend machen werden, nachdem sie – während
-mehrerer Aufenthalte – innerhalb eines Zeitraums von zwei Jahren mindestens 12 Monate
-lang Beiträge gezahlt haben.
-
-51
-
-0.142.112.681
-
-Freundschaft. Niederlassung und Aufenthalt
-
 II. Hilflosenentschädigung
 Die Hilflosenentschädigungen im Rahmen des Bundesgesetzes vom 19. Juni 1959
 über die Invalidenversicherung und des Bundesgesetzes vom 20. Dezember 1946
 über die Alters- und Hinterlassenenversicherung in der geänderten Fassung vom
 8. Oktober 1999 werden nur dann gewährt, wenn die betreffende Person in der
 Schweiz wohnt.
+
+101
+
+52
+
+Erstattete Leistungen für die Arbeitnehmer, die ihren Anspruch auf Leistungen der
+Arbeitslosenversicherung in der Schweiz geltend machen werden, nachdem sie – während
+mehrerer Aufenthalte – innerhalb eines Zeitraums von zwei Jahren mindestens 12 Monate
+lang Beiträge gezahlt haben.
+
+Freizügigkeit. Abk. mit der EG
+
+0.142.112.681
+
 III. Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
 Ungeachtet des Artikels 10 Absatz 2 der Verordnung (EWG) Nr. 1408/71 wird die
 Austrittsleistung nach dem schweizerischen Bundesgesetz vom 17. Dezember 1993
@@ -2591,12 +2720,13 @@ Schweiz endgültig zu verlassen, und der den schweizerischen Rechtsvorschriften
 nach den Bestimmungen des Titels II der Verordnung nicht mehr unterworfen ist,
 ausgezahlt, sofern diese Person die Schweiz innerhalb von fünf Jahren nach Inkrafttreten dieses Abkommens verlässt.
 
-52
-
-Freizügigkeit. Abk. mit der EG
+53
 
 0.142.112.681
-Anhang III91
+
+Migration
+
+Anhang III102
 
 Gegenseitige Anerkennung von Berufsqualifikationen
 (Diplome, Prüfungszeugnisse und sonstige Befähigungsnachweise)
@@ -2627,7 +2757,9 @@ Berufsqualifikationen (ABl. L 320 vom 6.12.2007, S. 3),
 Änderung des Anhangs II der Richtlinie 2005/36/EG des Europäischen
 Parlaments und des Rates über die Anerkennung von Berufsqualifikationen (ABl. L 205 vom 1.8.2008, S. 10),
 
-91
+102
+
+54
 
 Fassung gemäss Art. 1 des Beschlusses Nr. 2/2011 des Gemischten Ausschusses
 EU-Schweiz vom 30. Sept. 2011, von der BVers genehmigt am 14. Dez, 2012,
@@ -2635,32 +2767,29 @@ vorläufig angewendet ab 1. Nov. 2011 und in Kraft seit 1. Sept. 2013 (AS 2011 4
 2013 2415 3033; BBl 2012 4401). Die Schweiz wendet die erworbenen Rechte, die in der
 Richtlinie 2005/36/EG vorgesehen sind, gemäss der in diesem Beschluss und seinem Anhang festgelegten Bedingungen uneingeschränkt an (Art. 2 des genannten Beschlusses).
 
-53
+Freizügigkeit. Abk. mit der EG
+
+–
+
+–
+
+–
+–
+–
+–
+–
+–
+
+–
+–
+
+–
+–
+–
+–
+–
 
 0.142.112.681
-–
-
-–
-
-–
-–
-–
-–
-–
-–
-
-–
-–
-
-–
-–
-–
-–
-–
-
-54
-
-Freundschaft. Niederlassung und Aufenthalt
 
 Verordnung (EG) Nr. 279/2009 der Kommission vom 6. April 2009 zur
 Änderung des Anhangs II der Richtlinie 2005/36/EG des Europäischen
@@ -2694,18 +2823,23 @@ Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen (Anhang V)
 Mitteilung der Kommission – Meldung von Ausbildungsnachweisen –
 Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen (Anhang V) (ABl. C 337 vom 14.12.2010, S. 10),
 Berichtigung der Richtlinie 2005/36/EG des Europäischen Parlaments
-und des Rates vom 7. September 2005 über die Anerkennung von Berufsqualifikationen (ABl. L 271 vom 16.10.2007, S. 18),
+und des Rates vom 7. September 2005 über die Anerkennung von
+Berufsqualifikationen (ABl. L 271 vom 16.10.2007, S. 18),
 
-Freizügigkeit. Abk. mit der EG
+55
 
+0.142.112.681
 –
 
 b.
 
-0.142.112.681
+56
+
+Migration
 
 Berichtigung der Richtlinie 2005/36/EG des Europäischen Parlaments
-und des Rates vom 7. September 2005 über die Anerkennung von Berufsqualifikationen (ABl. L 93 vom 4.4.2008, S. 28).
+und des Rates vom 7. September 2005 über die Anerkennung von
+Berufsqualifikationen (ABl. L 93 vom 4.4.2008, S. 28).
 
 Die Richtlinie 2005/36/EG gilt für die Zwecke dieses Abkommens mit folgenden Anpassungen:
 1. Die in den folgenden Artikeln der Richtlinie festgelegten Verfahren
@@ -2735,9 +2869,8 @@ der Mindestdauer der Ausbildung zum Fachzahnarzt,
 – Artikel 46 Absatz 2 – Verfahren für die Aktualisierung der Kenntnisse und Fähigkeiten des Architekten,
 – Artikel 61 – Ausnahmebestimmung.
 
-55
+Freizügigkeit. Abk. mit der EG
 
-0.142.112.681
 2.
 
 3.
@@ -2746,7 +2879,7 @@ der Mindestdauer der Ausbildung zum Fachzahnarzt,
 
 c.
 
-Freundschaft. Niederlassung und Aufenthalt
+0.142.112.681
 
 Artikel 56 Absätze 3 und 4 werden wie folgt durchgeführt:
 Die Kommission unterrichtet die Mitgliedstaaten über die von der
@@ -2770,14 +2903,11 @@ Sehtests durchzuführen.
 Erforderlich ist eine Schul- und Ausbildungszeit von insgesamt mindestens 15 Jahren, einschliesslich einer mindestens neunjährigen allgemeinen Schulbildung und einer dreijährigen beruflichen Ausbildung, die
 zum Teil im Unternehmen und zum Teil in einer berufsbildenden Einrichtung absolviert wird, sowie drei Jahren Lehrausbildung oder Berufspraktikum, einschliesslich Privatausbildung, sowie einer Berufsprüfung. Das Bestehen dieser Prüfung berechtigt den Inhaber des
 Fachausweises, diesen Beruf als Selbständiger oder abhängig Beschäftigter auszuüben.
-– diplomierter Orthopädie-Schuhmachermeister, Bottier-orthopédiste
-diplômé, calzolaio ortopedico diplomato
+– diplomierter Orthopädie-Schuhmachermeister, Bottier-orthopédiste diplômé, calzolaio ortopedico diplomato
 Erforderlich ist eine Schul- und Ausbildungszeit von insgesamt mindestens 17 Jahren, einschliesslich einer mindestens neunjährigen allgemeinen Schulbildung und einer vierjährigen beruflichen Ausbildung, die
-zum Teil im Unternehmen und zum Teil in einer berufsbildenden Einrichtung absolviert wird, sowie vier Jahren Lehrausbildung oder Be-
+zum Teil im Unternehmen und zum Teil in einer berufsbildenden Einrichtung absolviert wird, sowie vier Jahren Lehrausbildung oder Be57
 
-56
-
-Freizügigkeit. Abk. mit der EG
+0.142.112.681
 
 –
 
@@ -2785,7 +2915,7 @@ Freizügigkeit. Abk. mit der EG
 
 d.
 
-0.142.112.681
+Migration
 
 rufspraktikum, einschliesslich Privatausbildung, sowie einer höheren
 Fachprüfung. Das Bestehen dieser Prüfung berechtigt den Inhaber des
@@ -2816,11 +2946,12 @@ avec brevet fédéral, Maestro di sport sulla neve con attestato professionale f
 Erforderlich ist eine Schul- und Ausbildungszeit von insgesamt mindestens 15 Jahren, einschliesslich einer mindestens neunjährigen allgemeinen Schulbildung und einer vierjährigen beruflichen Ausbildung, die
 zum Teil im Unternehmen und zum Teil an einer berufsbildenden Einrichtung absolviert wird, bzw. eine vierjährige Berufserfahrung sowie
 eine zweijährige Lehrausbildung und eine Berufsprüfung. Das Bestehen
-57
+
+58
 
 0.142.112.681
 
-Freundschaft. Niederlassung und Aufenthalt
+Freizügigkeit. Abk. mit der EG
 
 dieser Prüfung berechtigt den Inhaber des Fachausweises zur unabhängigen Ausübung dieses Berufes.»
 e.
@@ -2918,17 +3049,17 @@ Anästhesiologie
 Mindestdauer der fachärztlichen Weiterbildung: 3 Jahre
 Schweiz
 
-58
-
 Anästhesiologie
 Anesthésiologie
 Anestesiologia
 
-Freizügigkeit. Abk. mit der EG
+59
+
+0.142.112.681
 
 Land
 
-0.142.112.681
+Migration
 
 Bezeichnung
 
@@ -2979,19 +3110,9 @@ Schweiz
 Oto-Rhino-Laryngologie
 Oto-rhino-laryngologie
 Otorinolaringoiatria
-
-59
-
-0.142.112.681
-
-Land
-
-Freundschaft. Niederlassung und Aufenthalt
-
-Bezeichnung
-
 Kinderheilkunde
 Mindestdauer der fachärztlichen Weiterbildung: 4 Jahre
+
 Schweiz
 
 Kinder- und Jugendmedizin
@@ -3000,14 +3121,24 @@ Pediatria
 Lungen- und Bronchialheilkunde
 Mindestdauer der fachärztlichen Weiterbildung: 4 Jahre
 
+60
+
+Freizügigkeit. Abk. mit der EG
+
+Land
+
+Bezeichnung
+
 Schweiz
 
 Pneumologie
 Pneumologie
 Pneumologia
+
+0.142.112.681
+
 Urologie
 Mindestdauer der fachärztlichen Weiterbildung: 5 Jahre
-
 Schweiz
 
 Urologie
@@ -3034,22 +3165,12 @@ Mindestdauer der fachärztlichen Weiterbildung: 4 Jahre
 
 Schweiz
 
-60
-
 Neurologie
 Neurologie
 Neurologia
-
-Freizügigkeit. Abk. mit der EG
-
-Land
-
-0.142.112.681
-
-Bezeichnung
-
 Psychiatrie
 Mindestdauer der fachärztlichen Weiterbildung: 4 Jahre
+
 Schweiz
 
 Psychiatrie und Psychotherapie
@@ -3069,11 +3190,20 @@ Mindestdauer der fachärztlichen Weiterbildung: 4 Jahre
 Schweiz
 
 Radio-Onkologie/Strahlentherapie
+61
+
+0.142.112.681
+
+Land
+
+Migration
+
+Bezeichnung
+
 Radio-oncologie/radiothérapie
 Radio-oncologia/radioterapia
 Plastische Chirurgie
 Mindestdauer der fachärztlichen Weiterbildung: 5 Jahre
-
 Schweiz
 
 Plastische, Rekonstruktive und Ästhetische Chirurgie
@@ -3095,19 +3225,9 @@ Schweiz
 Kinderchirurgie
 Chirurgie pédiatrique
 Chirurgia pediatrica
-
-61
-
-0.142.112.681
-
-Land
-
-Freundschaft. Niederlassung und Aufenthalt
-
-Bezeichnung
-
 Kardiologie
 Mindestdauer der fachärztlichen Weiterbildung: 4 Jahre
+
 Schweiz
 
 Kardiologie
@@ -3134,12 +3254,22 @@ Mindestdauer der fachärztlichen Weiterbildung: 3 Jahre
 
 Schweiz
 
+62
+
 Hämatologie
 Hématologie
 Ematologia
+
+Freizügigkeit. Abk. mit der EG
+
+Land
+
+0.142.112.681
+
+Bezeichnung
+
 Endokrinologie
 Mindestdauer der fachärztlichen Weiterbildung: 3 Jahre
-
 Schweiz
 
 Endokrinologie-Diabetologie
@@ -3150,22 +3280,12 @@ Mindestdauer der fachärztlichen Weiterbildung: 3 Jahre
 
 Schweiz
 
-62
-
 Physikalische Medizin und Rehabilitation
 Médecine physique et réadaptation
 Medicina fisica e riabilitazione
-
-Freizügigkeit. Abk. mit der EG
-
-Land
-
-0.142.112.681
-
-Bezeichnung
-
 Haut- und Geschlechtskrankheiten
 Mindestdauer der fachärztlichen Weiterbildung: 3 Jahre
+
 Schweiz
 
 Dermatologie und Venerologie
@@ -3205,25 +3325,24 @@ Infectiologie
 Malattie infettive
 Öffentliches Gesundheitswesen und Sozialmedizin
 Mindestdauer der fachärztlichen Weiterbildung: 4 Jahre
+63
+
+0.142.112.681
+
+Migration
+
+Land
+
+Bezeichnung
 
 Schweiz
 
 Prävention und Gesundheitswesen
 Prévention et santé publique
 Prevenzione e salute pubblica
-
-63
-
-0.142.112.681
-
-Land
-
-Freundschaft. Niederlassung und Aufenthalt
-
-Bezeichnung
-
 Pharmakologie
 Mindestdauer der fachärztlichen Weiterbildung: 4 Jahre
+
 Schweiz
 
 Klinische Pharmakologie und Toxikologie
@@ -3325,8 +3444,7 @@ Schweiz
 Pflegefachfrau,
 diplomierter
 Pflegefachmann
-Infirmière
-diplômée et infirmier
+Infirmière diplômée et infirmier
 diplômé
 
 Schulen, die staatlich anerkannte
@@ -3383,7 +3501,7 @@ infermiere
 0.142.112.681
 j.
 
-Freundschaft. Niederlassung und Aufenthalt
+Migration
 
 Anhang V Ziffer 5.3.2 der Richtlinie wird wie folgt ergänzt:
 
@@ -3473,13 +3591,14 @@ Dipartimento federale
 dell’interno e Società Svizzera
 di Odontologia e Stomatologia
 
+Oralchirurgie/Mundchirurgie
+
 66
 
 0.142.112.681
 
 Freizügigkeit. Abk. mit der EG
 
-Oralchirurgie/Mundchirurgie
 Land
 
 Ausbildungsnachweis
@@ -3596,16 +3715,17 @@ Sage-femme
 Levatrice
 
 »
-67
-
-0.142.112.681
 n.
-
-Freundschaft. Niederlassung und Aufenthalt
 
 Anhang V Ziffer 5.6.2 der Richtlinie wird wie folgt ergänzt:
 
 «
+67
+
+0.142.112.681
+
+Migration
+
 Land
 
 Ausbildungsnachweis
@@ -3704,8 +3824,8 @@ Akademisches
 Bezugsjahr
 
 Master of Arts FHNW Fachhochschule
-in Architektur
 Nordwestschweiz
+in Architektur
 FHNW
 
 –
@@ -3715,28 +3835,11 @@ FHNW
 Master of Arts FHZ
 in Architektur
 
+Fachhochschule Zentralschweiz (FHZ)
+
 –
 
 2007–2008
-
-Fachhochschule Zentralschweiz (FHZ)
-
-0.142.112.681
-
-Freizügigkeit. Abk. mit der EG
-
-Land
-
-Ausbildungsnachweis
-
-Ausstellende
-Stelle
-
-Zusätzliche
-Bescheinigung
-
-Akademisches
-Bezugsjahr
 
 Master of Arts ZFH
 in Architektur
@@ -3757,14 +3860,31 @@ Bauingenieurwesen
 
 Master of Science
 MSc in Architecture,
-Architecte (arch.
-dipl. EPF)
 
 Ecole Polytechnique
 Fédérale de Lausanne
 
 2007–2008
 
+0.142.112.681
+
+Freizügigkeit. Abk. mit der EG
+
+Land
+
+Ausbildungsnachweis
+
+Ausstellende
+Stelle
+
+Zusätzliche
+Bescheinigung
+
+Akademisches
+Bezugsjahr
+
+Architecte (arch.
+dipl. EPF)
 Master of Science
 ETH in Architektur,
 «MSc ETH Arch»
@@ -3781,12 +3901,12 @@ Anhang VI der Richtlinie wird wie folgt ergänzt:
 «
 Land
 
-Schweiz
-
 Ausbildungsnachweis
 
 Akademisches
 Bezugsjahr
+
+Schweiz
 
 1. Dipl. Arch. ETH,
 
@@ -3813,26 +3933,22 @@ der Rechtsanwälte (ABl. L 78 vom 26.3.1977, S. 17),
 geändert durch:
 – 1 79 H: Akte über die Bedingungen des Beitritts der Republik Griechenland und die Anpassungen der Verträge (ABl. L 291 vom
 19.11.1979, S. 91),
+– 1 85 I: Akte über die Bedingungen des Beitritts des Königreichs Spanien und der Portugiesischen Republik und die Anpassungen der Verträge
+(ABl. L 302 vom 15.11.1985, S. 160),
+– Beschluss des Rates der Europäischen Union 95/1/EG, Euratom, EGKS
+vom 1. Januar 1995 zur Anpassung der Dokumente betreffend den Beitritt neuer Mitgliedstaaten zur Europäischen Union (ABl. L 1 vom
+1.1.1995, S. 1),
+– 1 2003 T: Akte über die Bedingungen des Beitritts der Tschechischen
+Republik, der Republik Estland, der Republik Zypern, der Republik
+Lettland, der Republik Litauen, der Republik Ungarn, der Republik
+Malta, der Republik Polen, der Republik Slowenien und der Slowakischen Republik und die Anpassungen der Verträge auf denen die Europäische Union beruht (ABl. L 236 vom 23.9.2003, S. 33),
 69
 
 0.142.112.681
 –
-–
 
-–
+Migration
 
-–
-
-Freundschaft. Niederlassung und Aufenthalt
-
-1 85 I: Akte über die Bedingungen des Beitritts des Königreichs Spanien und der Portugiesischen Republik und die Anpassungen der Verträge (ABl. L 302 vom 15.11.1985, S. 160),
-Beschluss des Rates der Europäischen Union 95/1/EG, Euratom, EGKS
-vom 1. Januar 1995 zur Anpassung der Dokumente betreffend den Beitritt neuer Mitgliedstaaten zur Europäischen Union (ABl. L 1 vom
-1.1.1995, S. 1),
-1 2003 T: Akte über die Bedingungen des Beitritts der Tschechischen
-Republik, der Republik Estland, der Republik Zypern, der Republik
-Lettland, der Republik Litauen, der Republik Ungarn, der Republik
-Malta, der Republik Polen, der Republik Slowenien und der Slowakischen Republik und die Anpassungen der Verträge auf denen die Europäische Union beruht (ABl. L 236 vom 23.9.2003, S. 33),
 Richtlinie 2006/100/EG des Rates vom 20. November 2006 zur Anpassung bestimmter Richtlinien im Bereich Freizügigkeit anlässlich des
 Beitritts Bulgariens und Rumäniens (ABl. L 363 vom 20.12.2006,
 S. 141).
@@ -3865,13 +3981,9 @@ Malta, der Republik Polen, der Republik Slowenien und der Slowakischen Republik 
 Beitritts Bulgariens und Rumäniens (ABl. L 363 vom 20.12.2006,
 S. 141).
 
-70
-
-Freizügigkeit. Abk. mit der EG
-
-0.142.112.681
-
 b.
+
+70
 
 Die Richtlinie 98/5/EG gilt für die Zwecke dieses Abkommens mit folgenden Anpassungen:
 1. In Artikel 1 Absatz 2 Buchstabe a wird folgender Wortlaut angefügt:
@@ -3882,7 +3994,14 @@ Avvocato».
 2. Die Artikel 16 und 17 finden keine Anwendung. Der Schweizer Koordinator, der gemäss Artikel 56 der Richtlinie 2005/36/EG von der
 Schweiz benannt wird, unterrichtet die Kommission mit Kopie an den
 Gemischten Ausschuss über die Rechtsvorschriften, die auf der Grundlage der Richtlinie 98/5/EG angenommen wurden.
-3. Artikel 14 wird wie folgt durchgeführt:
+
+Freizügigkeit. Abk. mit der EG
+
+3.
+
+0.142.112.681
+
+Artikel 14 wird wie folgt durchgeführt:
 Die Kommission unterrichtet die Mitgliedstaaten über die von der
 Schweiz benannten zuständigen Behörden, sobald die Schweiz die
 Kommission hiervon – mit Kopie an den Gemischten Ausschuss – in
@@ -3914,13 +4033,6 @@ wird, unterrichtet die Kommission mit Kopie an den Gemischten Ausschuss über di
 Verwirklichung der Niederlassungsfreiheit und des freien Dienstleistungsverkehrs für die selbständigen Tätigkeiten und die Vermittlertätigkeiten des
 Handels mit und der Verteilung von Giftstoffen (ABl. L 307 vom
 18.11.1974, S. 5),
-
-71
-
-0.142.112.681
-
-Freundschaft. Niederlassung und Aufenthalt
-
 geändert durch:
 – Beschluss des Rates der Europäischen Union 95/1/EG, Euratom, EGKS
 vom 1. Januar 1995 zur Anpassung der Dokumente betreffend den Beitritt neuer Mitgliedstaaten zur Europäischen Union (ABl. L 1 vom
@@ -3932,6 +4044,13 @@ Malta, der Republik Polen, der Republik Slowenien und der Slowakischen Republik 
 – Richtlinie 2006/101/EG des Rates vom 20. November 2006 zur Anpassung der Richtlinien 73/239/EWG, 74/557/EWG und 2002/83/EG im
 Bereich freier Dienstleistungsverkehr anlässlich des Beitritts Bulgariens
 und Rumäniens (ABl. L 363 vom 20.12.2006, S. 238).
+
+71
+
+0.142.112.681
+
+Migration
+
 b.
 
 Die Richtlinie 74/557/EWG gilt für die Zwecke dieses Abkommens mit folgenden Anpassungen:
@@ -3966,26 +4085,20 @@ Artikel 22 findet keine Anwendung. Der Schweizer Koordinator, der gemäss
 Artikel 56 der Richtlinie 2005/36/EG von der Schweiz benannt wird, unterrichtet die Kommission mit Kopie an den Gemischten Ausschuss über die
 Rechtsvorschriften, die auf der Grundlage der Richtlinie 86/653/EWG angenommen wurden.
 
-72
-
-Freizügigkeit. Abk. mit der EG
-
-0.142.112.681
-
 Abschnitt B:
 Rechtsakte, die die Vertragsparteien zur Kenntnis nehmen
 Die Vertragsparteien nehmen folgenden Rechtsakt zur Kenntnis:
 7.
 
+72
+
 389 X 0601: Empfehlung 89/601/EWG der Kommission vom 8. November
 1989 über die Ausbildung des Gesundheitspersonals in Krebsfragen (ABl.
 L 346 vom 27.11.1989, S. 1).
 
-73
+Freizügigkeit. Abk. mit der EG
 
 0.142.112.681
-
-Freundschaft. Niederlassung und Aufenthalt
 
 Protokoll über Zweitwohnungen in Dänemark
 Die Vertragsparteien kommen überein, das Protokoll Nr. 1 des Vertrags zur Gründung der Europäischen Gemeinschaft betreffend den Erwerb von Immobilien in
@@ -3997,11 +4110,11 @@ Die Vertragsparteien kommen überein, das Protokoll Nr. 2 der Akte über den Bei
 Finnlands zur Europäischen Union über die Ålandinseln auch auf dieses Abkommen
 anzuwenden.
 
-74
-
-Freizügigkeit. Abk. mit der EG
+73
 
 0.142.112.681
+
+Migration
 
 Schlussakte
 
@@ -4034,11 +4147,11 @@ Erklärung zur Teilnahme der Schweiz an den Ausschüssen.
 Geschehen zu Luxemburg am einundzwanzigsten Juni neunzehnhundertneunundneunzig.
 (Es folgen die Unterschriften)
 
-75
+74
+
+Freizügigkeit. Abk. mit der EG
 
 0.142.112.681
-
-Freundschaft. Niederlassung und Aufenthalt
 
 Gemeinsame Erklärung über eine allgemeine Liberalisierung
 der Dienstleistungen
@@ -4061,7 +4174,7 @@ Gemeinsame Erklärung über künftige zusätzliche Verhandlungen
 Die Europäische Gemeinschaft und die Schweizerische Eidgenossenschaft erklären,
 dass sie beabsichtigen, Verhandlungen aufzunehmen im Hinblick auf den Abschluss
 von Abkommen in Bereichen von gemeinsamem Interesse wie der Aktualisierung
-des Protokolls 292 des Freihandelsabkommens von 1972 und der Beteiligung der
+des Protokolls 2103 des Freihandelsabkommens von 1972 und der Beteiligung der
 Schweiz an bestimmten Gemeinschaftsprogrammen in den Bereichen Bildung,
 Jugend, Medien, Statistik und Umwelt. Diese Verhandlungen sollten bald nach
 Abschluss der derzeitigen bilateralen Verhandlungen vorbereitet werden.
@@ -4070,20 +4183,20 @@ Erklärung der Schweiz über die Verlängerung des Abkommens
 Die Schweiz erklärt, dass sie nach ihren geltenden innerstaatlichen Verfahren im
 siebten Jahr der Anwendung des Abkommens ihren Standpunkt zu dessen Verlängerung festlegen wird.
 
-92
-
-76
-
-SR 0.632.401.2
-
-Freizügigkeit. Abk. mit der EG
-
-0.142.112.681
-
 Erklärung der Schweiz zur Migrations- und Asylpolitik
 Die Schweiz bekräftigt ihren Willen zur Intensivierung der Zusammenarbeit mit der
 EU und ihren Mitgliedstaaten im Bereich der Migrations- und Asylpolitik. Mit Blick
 darauf ist die Schweiz bereit, an dem System der EU-Koordinierung im Bereich
+103
+
+SR 0.632.401.2
+
+75
+
+0.142.112.681
+
+Migration
+
 Asylanträge teilzunehmen, und schlägt die Aufnahme von Verhandlungen im Hinblick auf den Abschluss eines Parallelübereinkommens zum Dubliner Übereinkommen vor (Übereinkommen über die Bestimmung des zuständigen Staates für die
 Prüfung eines in einem Mitgliedstaat der Europäischen Gemeinschaften gestellten
 Asylantrags, unterzeichnet am 15. Juni 1990 in Dublin).
@@ -4120,18 +4233,10 @@ Koordinierungsgruppe für die Anerkennung der Hochschuldiplome
 Beratende Ausschüsse über Flugstrecken und die Anwendung der Wettbewerbsregeln im Luftverkehr.
 
 Diese Ausschüsse treten ohne die Vertreter der Schweiz zu Abstimmungen zusammen.
-
-77
-
-0.142.112.681
-
-Freundschaft. Niederlassung und Aufenthalt
-
 Was die übrigen Ausschüsse betrifft, die Bereiche behandeln, die unter diese Abkommen fallen und in denen die Schweiz den gemeinschaftlichen Besitzstand übernommen hat oder gleichwertige Rechtsvorschriften anwendet, so wird die Kommission die schweizerischen Sachverständigen gemäss der Regelung des Artikels 100
-EWR-Abkommen93 konsultieren.
+EWR-Abkommen104 konsultieren.
+104
 
-93
-
-78
+76
 
 BBl 1992 IV 668

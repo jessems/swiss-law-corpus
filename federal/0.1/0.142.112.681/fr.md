@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/243"
 title: "Accord du 21 juin 1999 entre la Confédération suisse d'une part, et la Communauté européenne et ses États membres, d'autre part, sur la libre circulation des personnes (avec annexes, prot. et acte final)"
 short: "ALCP"
 lang: "fr"
-version: "2014-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/243/20140601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-243-20140601-fr-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/243/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-243-20150101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Approuvé par l’Assemblée fédérale le 8 octobre 19991
 Instrument de ratification suisse déposé le 16 octobre 2000
 Entré en vigueur le 1er juin 2002
 
-(Etat le 1er juin 2014)
+(Etat le 1er janvier 2015)
 
 La Confédération suisse,
 d’une part,
@@ -138,9 +138,8 @@ ou, lorsque les conditions mentionnées sous point a) ne sont pas réunies, si
 l’autorisation de fournir un service lui a été accordée par les autorités compétentes de la partie contractante concernée.
 
 (3) Des personnes physiques ressortissantes d’un Etat membre de la Communauté
-européenne ou de la Suisse qui ne se rendent sur le territoire d’une des parties
-contractantes qu’en tant que destinataires de services bénéficient du droit d’entrée et
-de séjour.
+européenne ou de la Suisse qui ne se rendent sur le territoire d’une des parties contractantes qu’en tant que destinataires de services bénéficient du droit d’entrée et de
+séjour.
 (4) Les droits visés par le présent article sont garantis conformément aux dispositions des annexes I, II et III. Les limites quantitatives de l’art. 10 ne sont pas opposables aux personnes visées dans le présent article.
 Art. 6
 
@@ -374,24 +373,20 @@ l’absence de notification, la période transitoire prend fin le 31 mai 2007.
 A la fin de la période transitoire définie dans le présent paragraphe, toutes les restrictions visées ci dessus dans le présent paragraphe sont supprimées.
 (2b)11 La Suisse, la République de Bulgarie et la Roumanie peuvent, jusqu’à la fin
 de la deuxième année à compter de l’entrée en vigueur du protocole au présent
-accord concernant la participation, en tant que parties contractantes, de la République de Bulgarie et de la Roumanie, maintenir, à l’égard des travailleurs de l’une de
-ces parties contractantes employés sur leur territoire, les contrôles de la priorité du
-travailleur intégré dans le marché régulier du travail et des conditions de salaire et de
-travail applicables aux ressortissants de l’autre partie contractante en question. Les
-mêmes contrôles peuvent être maintenus pour les personnes prestataires de services,
-visées à l’art. 5, par. 1, du présent accord, dans les quatre secteurs suivants: services
-dans le domaine de l’horticulture; construction et branches connexes; activités dans
-le domaine de la sécurité et nettoyage industriel (codes NACE12 01.41; 45.1 à 4;
-74.60 et 74.70 respectivement). Pendant les périodes transitoires mentionnées aux
-par. 1b, 2b, 3b et 4c, la Suisse donne la préférence aux travailleurs ressortissants des
-nouveaux Etats membres par rapport aux travailleurs ressortissants de pays hors UE
-et hors AELE en ce qui concerne l’accès à son marché du travail. Les prestataires de
-services libéralisés par un accord spécifique relatif à la prestation de services entre
-les parties contractantes (y compris l’accord sur certains aspects relatifs aux marchés
-publics dans la mesure où il couvre la prestation de services) ne sont pas soumis au
-contrôle de la priorité du travailleur intégré dans le marché régulier du travail. Pour
-la même période, des conditions de qualification peuvent être maintenues pour les
-titres de séjour d’une durée inférieure à quatre mois13 et pour les personnes prestatai-
+accord concernant la participation, en tant que parties contractantes, de la République de Bulgarie et de la Roumanie, maintenir, à l’égard des travailleurs de l’une
+de ces parties contractantes employés sur leur territoire, les contrôles de la priorité
+du travailleur intégré dans le marché régulier du travail et des conditions de salaire
+et de travail applicables aux ressortissants de l’autre partie contractante en question.
+Les mêmes contrôles peuvent être maintenus pour les personnes prestataires de
+services, visées à l’art. 5, par. 1, du présent accord, dans les quatre secteurs suivants:
+services dans le domaine de l’horticulture; construction et branches connexes; activités dans le domaine de la sécurité et nettoyage industriel (codes NACE12 01.41; 45.1
+à 4; 74.60 et 74.70 respectivement). Pendant les périodes transitoires mentionnées
+aux par. 1b, 2b, 3b et 4c, la Suisse donne la préférence aux travailleurs ressortissants
+des nouveaux Etats membres par rapport aux travailleurs ressortissants de pays hors
+UE et hors AELE en ce qui concerne l’accès à son marché du travail. Les prestataires de services libéralisés par un accord spécifique relatif à la prestation de services entre les parties contractantes (y compris l’accord sur certains aspects relatifs
+aux marchés publics dans la mesure où il couvre la prestation de services) ne sont
+pas soumis au contrôle de la priorité du travailleur intégré dans le marché régulier du
+travail. Pour la même période, des conditions de qualification peuvent être maintenues pour les titres de séjour d’une durée inférieure à quatre mois13 et pour les
 
 9
 10
@@ -419,8 +414,8 @@ contingents mentionnés au par. 3b même pour une durée inférieure à quatre m
 
 Migration
 
-res de services, visées à l’art. 5, par. 1, du présent accord, dans les quatre secteurs
-susmentionnés.
+personnes prestataires de services, visées à l’art. 5, par. 1, du présent accord, dans
+les quatre secteurs susmentionnés.
 Dans les deux ans à compter de l’entrée en vigueur du protocole au présent accord
 concernant la participation, en tant que parties contractantes, de la République de
 Bulgarie et de la Roumanie, le Comité mixte examine le fonctionnement des mesures transitoires prévues au présent paragraphe sur la base d’un rapport établi par
@@ -442,8 +437,7 @@ une base annuelle (pro rata temporis), à l’intérieur de ses contingents glob
 les pays tiers, pour les travailleurs salariés occupant un emploi en Suisse et pour les
 indépendants, qui sont ressortissants de la République tchèque, de la République
 d’Estonie, de la République de Lettonie, de la République de Lituanie, de la République de Hongrie, de la République de Pologne, de la République de Slovénie et de
-la République slovaque, un nombre minimum de nouveaux titres de séjour16
-conformément au calendrier suivant:
+la République slovaque, un nombre minimum de nouveaux titres de séjour16 conformément au calendrier suivant:
 
 14
 15
@@ -613,7 +607,7 @@ le droit de prendre des mesures réciproques équivalentes vis-à-vis de Malte.
 Malte et la Suisse peuvent recourir à cette procédure jusqu’au 30 avril 2011.
 (4c)22 A la fin de la période décrite au par. 1b et au présent paragraphe et jusqu’à la
 fin de la dixième année à compter de l’entrée en vigueur du protocole au présent
-accord concernant la participation, en tant que parties contractantes, de la Républi-
+accord concernant la participation, en tant que parties contractantes, de la Répu-
 
 19
 
@@ -641,7 +635,7 @@ vigueur depuis le 1er juin 2009 (RO 2009 2421 2411, 2012 4479; FF 2008 1927).
 
 Libre circulation des personnes. Ac. avec la CE
 
-que de Bulgarie et de la Roumanie, les dispositions de l’art. 10, par. 4, du présent
+blique de Bulgarie et de la Roumanie, les dispositions de l’art. 10, par. 4, du présent
 accord sont applicables aux ressortissants de ces nouveaux Etats membres.
 En cas de perturbations graves ou de menace de perturbations graves de leur marché
 du travail, la Suisse et chacun des nouveaux Etats membres ayant appliqué des
@@ -717,7 +711,8 @@ Les titulaires d’un titre de séjour d’une durée inférieure à une année 
 renouvellement de leur titre de séjour; le dépassement des limites quantitatives ne
 leur est pas opposable. Les titulaires d’un titre de séjour d’une durée égale ou supérieure à un an ont automatiquement droit à la prolongation de leur titre de séjour. En
 conséquence, ces travailleurs salariés et indépendants jouiront, à partir de l’entrée en
-vigueur du protocole susmentionné, des droits liés à la libre circulation des personnes établis dans les dispositions de base du présent accord, et notamment son art. 7.
+vigueur du protocole susmentionné, des droits liés à la libre circulation des personnes établis dans les dispositions de base du présent accord, et notamment son art.
+7.
 (6) La Suisse communique régulièrement et rapidement au Comité mixte les statistiques et informations utiles, y compris les mesures de mise en œuvre du par. 2. Chacune des parties contractantes peut demander un examen de la situation au sein du
 Comité mixte.
 (7) Aucune limitation quantitative n’est applicable aux travailleurs frontaliers.
@@ -1869,10 +1864,11 @@ b.
 
 Un ressortissant suisse peut acquérir un immeuble à Malte en vue de
 l’utiliser lui-même comme résidence (pas nécessairement principale) à
-condition qu’il ne possède pas déjà une autre résidence à Malte. De telles acquisitions ne sont pas subordonnées à la condition que la personne
-ait le droit de séjourner à Malte, mais elles sont soumises à une autorisation qui (sous réserve de quelques exceptions prévues par la législation) ne peut être refusée si la valeur de l’immeuble est supérieure à un
-montant donné indexé annuellement (actuellement, 30 000 Lm pour un
-appartement et 50 000 Lm pour une maison).
+condition qu’il ne possède pas déjà une autre résidence à Malte. De
+telles acquisitions ne sont pas subordonnées à la condition que la personne ait le droit de séjourner à Malte, mais elles sont soumises à une
+autorisation qui (sous réserve de quelques exceptions prévues par la législation) ne peut être refusée si la valeur de l’immeuble est supérieure
+à un montant donné indexé annuellement (actuellement, 30 000 Lm
+pour un appartement et 50 000 Lm pour une maison).
 
 2.
 
@@ -1908,21 +1904,18 @@ protocole. Selon cette législation, un ressortissant suisse doit satisfaire aux
 prévues dans la loi du 24 mars 1920 sur l’acquisition d’immeubles par des étrangers
 ((Dz.U. 1996, Nr. 54, poz. 245 et modifications), modifiée.
 d. Les ressortissants suisses qui souhaitent s’établir comme agriculteurs indépendants en Pologne et qui y ont légalement résidé et loué des terres en tant que personnes physiques ou morales pendant au moins trois années sans interruption ne sont
-pas soumis aux dispositions du point c ni à des procédures autres que celles auxquelles sont soumis les ressortissants de la République de Pologne en ce qui concerne l’acquisition de terres agricoles et de forêts à compter de l’adhésion à l’UE. Dans
-les régions de Warminsko-Mazurskie, Pomorskie, Kujawsko-Pomorskie, Zachodniopomorskie, Lubuskie, Dolnoślasskie, Opolskie et Wielkopolskie, la période de
-résidence et de location indiquée dans la phrase précédente est portée à sept années.
-La période de location précédant l’acquisition de terres est calculée individuellement
-pour chaque ressortissant suisse qui a loué des terres en Pologne à compter de la date
-certifiée du contrat de location original. Les agriculteurs indépendants qui ont loué
-des terres non pas en tant que personnes physiques mais en tant que personnes
-morales peuvent transférer les droits des personnes morales en vertu du contrat de
-location à eux-mêmes en tant que personnes physiques. Pour calculer la période de
-location précédant le droit d’acquisition, la période de location en tant que personnes
-morales est comptée. Les contrats de location par des personnes physiques peuvent
-être fournis avec une date certifiée rétroactivement et la période de location entière
-des contrats certifiés est comptée. Le droit des agriculteurs indépendants de transformer leur contrat de location actuel en contrat conclu en tant que personnes physiques ou en contrat écrit portant une date certifiée n’est soumis à aucune limite de
-temps. La procédure de transformation des contrats de location est transparente et ne
-constitue en aucun cas un nouvel obstacle.
+pas soumis aux dispositions du point c ni à des procédures autres que celles auxquelles sont soumis les ressortissants de la République de Pologne en ce qui concerne l’acquisition de terres agricoles et de forêts à compter de l’adhésion à l’UE.
+Dans les régions de Warminsko-Mazurskie, Pomorskie, Kujawsko-Pomorskie,
+Zachodniopomorskie, Lubuskie, Dolnoślasskie, Opolskie et Wielkopolskie, la période de résidence et de location indiquée dans la phrase précédente est portée à sept
+années. La période de location précédant l’acquisition de terres est calculée individuellement pour chaque ressortissant suisse qui a loué des terres en Pologne à compter de la date certifiée du contrat de location original. Les agriculteurs indépendants
+qui ont loué des terres non pas en tant que personnes physiques mais en tant que
+personnes morales peuvent transférer les droits des personnes morales en vertu du
+contrat de location à eux-mêmes en tant que personnes physiques. Pour calculer la
+période de location précédant le droit d’acquisition, la période de location en tant
+que personnes morales est comptée. Les contrats de location par des personnes physiques peuvent être fournis avec une date certifiée rétroactivement et la période de
+location entière des contrats certifiés est comptée. Le droit des agriculteurs indépendants de transformer leur contrat de location actuel en contrat conclu en tant que
+personnes physiques ou en contrat écrit portant une date certifiée n’est soumis à aucune limite de temps. La procédure de transformation des contrats de location est
+transparente et ne constitue en aucun cas un nouvel obstacle.
 e. Ces mesures transitoires font l’objet d’un réexamen général dans le courant de la
 troisième année suivant l’adhésion de la République de Pologne à l’UE. A cet effet,
 la Commission soumet un rapport au Comité mixte. Le Comité mixte peut décider
@@ -2012,16 +2005,9 @@ survivants et invalidité sont exposées dans le protocole joint à la présente
 
 38
 
-Mise à jour selon l’art. 1 de la D no 2/2003 du Comité mixte UE-Suisse du 15 juil. 2003
-(RO 2004 1277), l’art. 5 du Prot. du 26 oct. 2004 (Extension de l’Ac. sur la libre
-circulation des personnes aux nouveaux Etats membres de la CE), approuvé par
-l’Ass. féd. le 17 déc. 2004 (RO 2006 995 979; FF 2004 5523 6187), l’art. 1 de la D
-no 1/2006 du Comité mixte UE-Suisse du 6 juil. 2006 (RO 2006 5851) et l’art. 4 ch. 1 du
-Prot. du 27 mai 2008 (Participation de la Bulgarie et de la Roumanie à la suite de leur
-adhésion à l’UE), approuvé par l’Ass. féd. le 13 juin 2008, en vigueur depuis le
-1er juin 2009 (RO 2009 2421 2411; FF 2008 1927). Nouvelle teneur selon le ch. 1 de la
-D no 1/2012 du Comité mixte du 31 mars 2012, en vigueur depuis le 1er avril 2012
-(RO 2012 2345).
+Nouvelle teneur selon le ch. 1 de la D no 1/2012 du Comité mixte du 31 mars 2012
+(RO 2012 2345). Mise à jour selon l’art. 1 de la D n° 1/2014 du Comité mixte du
+28 nov. 2014, en vigueur depuis le 1er janv. 2015 (RO 2015 333).
 
 Libre circulation des personnes. Ac. avec la CE
 
@@ -2033,11 +2019,35 @@ Actes juridiques auxquels il est fait référence
 
 Règlement (CE) no 883/2004 du Parlement européen et du Conseil du
 29 avril 2004 portant sur la coordination des systèmes de sécurité sociale43,
-modifié par le règlement (CE) no 988/2009 du Parlement européen et du
-Conseil du 16 septembre 2009 modifiant le règlement (CE) no 883/2004 portant sur la coordination des systèmes de sécurité sociale, et déterminant le
-contenu de ses annexes44.
-Aux fins du présent accord, le règlement (CE) no 883/2004 est adapté
-comme suit:
+modifié par:
+–
+
+le règlement (CE) no 988/2009 du Parlement européen et du Conseil du
+16 septembre 2009 modifiant le règlement (CE) no 883/2004 portant sur la
+coordination des systèmes de sécurité sociale, et déterminant le contenu de
+ses annexes44,
+
+–
+
+le règlement (UE) no 1244/2010 de la Commission du 9 décembre 2010
+modifiant le règlement (CE) no 883/2004 du Parlement européen et du
+Conseil portant sur la coordination des systèmes de sécurité sociale et le
+règlement (CE) no 987/2009 du Parlement européen et du Conseil fixant les
+modalités d’application du règlement (CE) no 883/200445,
+
+–
+
+le règlement (UE) no 465/2012 du Parlement européen et du Conseil du
+22 mai 2012 modifiant le règlement (CE) no 883/2004 portant sur la coordination des systèmes de sécurité sociale et le règlement (CE) no 987/2009
+fixant les modalités d’application du règlement (CE) no 883/200446 ,
+
+–
+
+le règlement (UE) no 1224/2012 de la Commission du 18 décembre 2012
+modifiant le règlement (CE) no 883/2004 du Parlement européen et du
+Conseil portant sur la coordination des systèmes de sécurité sociale et le
+règlement (CE) no 987/2009 du Parlement européen et du Conseil fixant les
+modalités d’application du règlement (CE) no 883/200447.
 
 a) A l’annexe I, section I, le texte suivant est ajouté:
 «Suisse
@@ -2055,14 +2065,24 @@ c) A l’annexe II, le texte suivant est ajouté:
 45
 46
 47
-48
-49
+
+JO L 166 du 30.4.2004, p. 1; RS 0.831.109.268.1.
+JO L 284 du 30.10.2009, p. 43.
+JO L 338 du 22.12.2010, p. 35.
+JO L 149 du 8.6.2012, p. 4.
+JO L 349 du 19.12.2012, p. 45.
+
+39
+
+0.142.112.681
+
+Migration
 
 a)
 
-En ce qui concerne la convention de sécurité sociale du 25 février 196445,
-modifiée par les conventions complémentaires no 1 du 9 septembre 197546 et
-no 2 du 2 mars 198947:
+En ce qui concerne la convention de sécurité sociale du 25 février 196448,
+modifiée par les conventions complémentaires no 1 du 9 septembre 197549 et
+no 2 du 2 mars 198950:
 i) le point 9b, par. 1, points 1 à 4 du protocole final (législation applicable
 aux résidents de l’enclave allemande de Büsingen et droit de ceux-ci
 aux prestations de maladie en nature);
@@ -2073,37 +2093,56 @@ résidence).
 b)
 
 En ce qui concerne la convention d’assurance chômage du 20 octobre
-198248, modifiée par le protocole additionnel du 22 décembre 199249:
+198251, modifiée par le protocole additionnel du 22 décembre 199252:
 i) En application de l’art. 8, par. 5, l’Allemagne (commune de Büsingen)
 participe, à hauteur du montant de la contribution cantonale selon le
+droit suisse, au coût des places effectives de mesures relatives au marché du travail occupées par des travailleurs soumis à cette disposition.
 
-JO L 166 du 30.4.2004, p. 1; RS 0.831.109.268.1.
-JO L 284 du 30.10.2009, p. 43.
+Espagne-Suisse
+Le point 17 du protocole final de la convention de sécurité sociale du 13 octobre
+196953, modifiée par la convention complémentaire du 11 juin 198254; les personnes
+affiliées au régime d’assurance espagnol en application de cette disposition sont
+exemptées de l’affiliation à l’assurance-maladie suisse.
+Italie-Suisse
+L’art. 9, par. 1, de la convention de sécurité sociale du 14 décembre 196255, modifiée par la convention complémentaire no 1 du 18 décembre 196356, l’accord complémentaire du 4 juillet 196957, le protocole supplémentaire du 25 février 197458 et
+l’accord complémentaire no 2 du 2 avril 198059.»;
+d) A l’annexe IV, le texte suivant est ajouté:
+«Suisse»;
+e) A l’annexe VIII, partie 1, le texte suivant est ajouté:
+«Suisse
+
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+
+40
+
 RS 0.831.109.136.1
 RS 0.831.109.136.121
 RS 0.831.109.136.122
 RS 0.837.913.6
 RS 0.837.913.61
+RS 0.831.109.332.2
+RO 1983 1369
+RS 0.831.109.454.2
+RS 0.831.109.454.22
+RS 0.831.109.454.21
+RS 0.831.109.454.211
+RS 0.831.109.454.24
 
-39
+Libre circulation des personnes. Ac. avec la CE
 
 0.142.112.681
 
-Migration
-
-droit suisse, au coût des places effectives de mesures relatives au marché du travail occupées par des travailleurs soumis à cette disposition.
-Espagne-Suisse
-Le point 17 du protocole final de la convention de sécurité sociale du 13 octobre
-196950, modifiée par la convention complémentaire du 11 juin 198251; les personnes
-affiliées au régime d’assurance espagnol en application de cette disposition sont
-exemptées de l’affiliation à l’assurance-maladie suisse.
-Italie-Suisse
-L’art. 9, par. 1, de la convention de sécurité sociale du 14 décembre 196252, modifiée par la convention complémentaire no 1 du 18 décembre 196353, l’accord complémentaire du 4 juillet 196954, le protocole supplémentaire du 25 février 197455 et
-l’accord complémentaire no 2 du 2 avril 198056.»;
-d) A l’annexe IV, le texte suivant est ajouté:
-«Suisse»;
-e) A l’annexe VIII, partie 1, le texte suivant est ajouté:
-«Suisse
 Toutes les demandes de rentes de vieillesse, de survivants et d’invalidité au titre du
 régime de base (loi fédérale sur l’assurance vieillesse et survivants et loi fédérale sur
 l’assurance invalidité) ainsi que les rentes de vieillesse au titre du régime obligatoire
@@ -2118,32 +2157,10 @@ g) A l’annexe IX, partie II, le texte suivant est ajouté:
 Les rentes de survivants et d’invalidité au titre du régime obligatoire de prévoyance
 professionnelle (loi fédérale sur la prévoyance professionnelle vieillesse, survivants
 et invalidité).»;
-
-50
-51
-52
-53
-54
-55
-56
-
-40
-
-RS 0.831.109.332.2
-RO 1983 1369
-RS 0.831.109.454.2
-RS 0.831.109.454.22
-RS 0.831.109.454.21
-RS 0.831.109.454.211
-RS 0.831.109.454.24
-
-Libre circulation des personnes. Ac. avec la CE
-
-0.142.112.681
-
 h) A l’annexe X, le texte suivant est ajouté:
 «Suisse
-1. Les prestations complémentaires (Loi fédérale sur les prestations complémentaires du 19 mars 1965) et les prestations similaires prévues par les législations cantonales.
+1. Les prestations complémentaires (Loi fédérale sur les prestations complémentaires du 6 octobre 2006) et les prestations similaires prévues par les législations
+cantonales.
 2. Les rentes pour cas pénibles au titre de l’assurance invalidité (art. 28, al. 1bis), de
 la loi fédérale sur l’assurance invalidité du 19 juin 1959, dans sa version révisée du 7
 octobre 1994).
@@ -2163,6 +2180,13 @@ Suisse qui sont des ressortissants des autres Etats auxquels le présent accord
 s’applique ainsi qu’aux réfugiés et apatrides résidant sur le territoire de ces Etats,
 lorsque ces personnes déclarent leur adhésion à l’assurance facultative au plus tard
 une année à compter du jour où elles ont cessé d’être couvertes par l’assurance
+
+41
+
+0.142.112.681
+
+Migration
+
 vieillesse, survivants et invalidité suisse après une période d’assurance ininterrompue d’au moins cinq ans.
 2. Lorsqu’une personne cesse d’être couverte par l’assurance vieillesse, survivants
 et invalidité suisse après une période d’assurance ininterrompue d’au moins cinq
@@ -2179,13 +2203,6 @@ i) les personnes soumises aux dispositions juridiques suisses en vertu du
 titre II du règlement;
 ii) les personnes pour lesquelles la Suisse assumera la charge des prestations en vertu des art. 24, 25 et 26 du règlement;
 iii) les personnes au bénéfice de prestations de l’assurance chômage suisse;
-
-41
-
-0.142.112.681
-
-Migration
-
 iv) les membres de la famille des personnes visées aux points i) et iii) ou
 d’un travailleur salarié ou non salarié résidant en Suisse qui est assuré
 au titre du régime d’assurance maladie suisse, sauf si ces membres de la
@@ -2197,6 +2214,7 @@ dans l’un des Etats suivants: le Danemark, le Portugal, la Suède ou le
 Royaume-Uni.
 On entend par «membres de la famille», les personnes qui sont des membres
 de la famille au sens de la législation de l’Etat de résidence.
+
 b)
 
 Les personnes visées au point a) peuvent, à leur demande, être exemptées de
@@ -2210,6 +2228,12 @@ demande est déposée après ce délai, l’exemption entre en vigueur dès le
 début de l’assujettissement à l’obligation d’assurance;
 bb) vaut pour l’ensemble des membres de la famille résidant dans le même
 Etat.
+
+42
+
+Libre circulation des personnes. Ac. avec la CE
+
+0.142.112.681
 
 4. Lorsqu’une personne soumise à la législation suisse en vertu du titre II du règlement est assujettie, pour l’assurance maladie, conformément au point 3, let. b), aux
 dispositions juridiques d’un autre Etat relevant du champ d’application du présent
@@ -2227,13 +2251,6 @@ couvertes par une assurance obligatoire dans leur Etat de résidence en vertu du
 19 du règlement pendant leur séjour en Suisse.
 6. Aux fins de l’application des art. 18, 19, 20 et 27 du règlement en Suisse,
 l’assureur compétent prend en charge la totalité des coûts facturés.
-
-42
-
-Libre circulation des personnes. Ac. avec la CE
-
-0.142.112.681
-
 7. Les périodes d’assurance d’indemnités journalières accomplies dans l’assurance
 d’un autre Etat auquel le présent accord s’applique sont prises en compte pour
 réduire ou lever une éventuelle réserve dans l’assurance d’indemnités journalières en
@@ -2250,21 +2267,50 @@ pas repris une nouvelle activité hors de Suisse.».
 
 Règlement (CE) no 987/2009 du Parlement européen et du Conseil du
 16 septembre 2009 fixant les modalités d’application du règlement (CE)
-no 883/2004 portant sur la coordination des systèmes de sécurité sociale57.
-Aux fins du présent accord, le règlement (CE) no 987/2009 est adapté comme suit:
+no 883/2004 portant sur la coordination des systèmes de sécurité sociale60:
+modifié par:
+
+60
+61
+
+–
+
+le règlement (UE) no 1244/2010 de la Commission du 9 décembre 2010 modifiant le règlement (CE) no 883/2004 du Parlement européen et du Conseil
+portant sur la coordination des systèmes de sécurité sociale et le règlement
+(CE) no 987/2009 du Parlement européen et du Conseil fixant les modalités
+d’application du règlement (CE) no 883/200461,
+
+–
+
+le règlement (UE) no 465/2012 du Parlement européen et du Conseil du
+22 mai 2012 modifiant le règlement (CE) no 883/2004 portant sur la coordiJO L 284 du 30.10.2009, p. 1; RS 0.831.109.268.11.
+JO L 338 du 22.12.2010, p. 35.
+
+43
+
+0.142.112.681
+
+Migration
+
+nation des systèmes de sécurité sociale et le règlement (CE) no 987/2009
+fixant les modalités d’application du règlement (CE) no 883/200462,
+–
+
+le règlement (UE) no 1224/2012 de la Commission du 18 décembre 2012
+modifiant le règlement (CE) no 883/2004 du Parlement européen et du Conseil portant sur la coordination des systèmes de sécurité sociale et le règlement (CE) no 987/2009 du Parlement européen et du Conseil fixant les modalités d’application du règlement (CE) no 883/200463.
+Aux fins du présent accord, le règlement (CE) no 987/2009 est adapté
+comme suit:
 
 A l’annexe 1, le texte suivant est ajouté:
-«L’accord franco-suisse du 26 octobre 200458 fixant les modalités particulières de
-règlement des créances de soin de santé
-L’accord italo-suisse du 20 décembre 200559 fixant les modalités particulières de
-règlement des créances de soin de santé».
+«L’accord franco-suisse du 26 octobre 200464 fixant les modalités particulières de
+règlement des créances de soin de santé.»
 3.
 
 Règlement (CEE) no 1408/71 du Conseil, du 14 juin 1971, relatif à
 l’application des régimes de sécurité sociale aux travailleurs salariés, aux
 travailleurs non salariés et aux membres de leur famille qui se déplacent à
-l’intérieur de la Communauté60, modifié en dernier lieu par le règlement
-(CE) no 592/2008 du Parlement européen et du Conseil du 17 juin 200861, tel
+l’intérieur de la Communauté65, modifié en dernier lieu par le règlement
+(CE) no 592/2008 du Parlement européen et du Conseil du 17 juin 200866, tel
 qu’applicable entre la Suisse et les Etats membres avant l’entrée en vigueur
 de la présente décision, dans la mesure où le règlement (CE) no 883/2004 ou
 (CE) no 987/2009 y fait référence ou lorsque des affaires qui ont eu lieu par
@@ -2275,37 +2321,41 @@ le passé sont concernées.
 Règlement (CEE) nº 574/72 du Conseil, du 21 mars 1972, fixant les modalités d’application du règlement (CEE) no 1408/71 relatif à l’application des
 régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non
 salariés et aux membres de leur famille qui se déplacent à l’intérieur de la
-Communauté62, modifié en dernier lieu par le règlement (CE) no 120/2009
-
-57
-58
-59
-60
-61
-62
-
-JO L 284 du 30.10.2009, p. 1; RS 0.831.109.268.11.
-Pas publié au RO.
-Pas publié au RO.
-RO 2004 121, 2008 4219 4273, 2009 4831.
-JO L 177 du 4.7.2008, p. 1.
-RO 2005 3909, 2008 4273, 2009 621 4845
-
-43
-
-0.142.112.681
-
-Migration
-
-du 9 février 200963, tel qu’applicable entre la Suisse et les Etats membres
+Communauté67, modifié en dernier lieu par le règlement (CE) no 120/2009
+du 9 février 200968, tel qu’applicable entre la Suisse et les Etats membres
 avant l’entrée en vigueur de la présente décision, dans la mesure où le
 règlement (CE) no 883/2004 ou (CE) no 987/2009 y fait référence ou lorsque
 des affaires qui ont eu lieu par le passé sont concernées.
+
 5.
 
 Directive 98/49/CE du Conseil du 29 juin 1998 relative à la sauvegarde des
 droits à pension complémentaire des travailleurs salariés et non salariés qui
-se déplacent à l’intérieur de la Communauté64.
+se déplacent à l’intérieur de la Communauté69.
+
+62
+63
+64
+65
+66
+67
+68
+69
+
+44
+
+JO L 149 du 8.6.2012, p. 4.
+JO L 349 du 19.12.2012, p. 45.
+Pas publié au RO.
+RO 2004 121, 2008 4219 4273, 2009 4831.
+JO L 177 du 4.7.2008, p. 1.
+RO 2005 3909, 2008 4273, 2009 621 4845
+JO L 39 du 10.2.2009, p. 29.
+JO L 209 du 25.7.1998, p. 46.
+
+Libre circulation des personnes. Ac. avec la CE
+
+0.142.112.681
 
 Section B
 Actes juridiques que les parties contractantes
@@ -2317,16 +2367,15 @@ systèmes de sécurité sociale du 12 juin 2009 concernant l’établissement
 d’une procédure de dialogue et de conciliation relative à la validité des
 documents, à la détermination de la législation applicable et au service des
 prestations au titre du règlement (CE) no 883/2004 du Parlement européen et
-du Conseil65.
+du Conseil70.
 
 2.
 
 Décision A2 de la commission administrative pour la coordination des
 systèmes de sécurité sociale du 12 juin 2009 concernant l’interprétation de
-l’art. 12 du règlement (CE) no 883/2004 du Parlement européen et du
-Conseil relatif à la législation applicable aux travailleurs salariés détachés et
-aux travailleurs non salariés qui exercent temporairement une activité en
-dehors de l’Etat compétent66.
+l’art. 12 du règlement (CE) no 883/2004 du Parlement européen et du Conseil relatif à la législation applicable aux travailleurs salariés détachés et aux
+travailleurs non salariés qui exercent temporairement une activité en dehors
+de l’Etat compétent71.
 
 3.
 
@@ -2334,69 +2383,68 @@ Décision A3 de la commission administrative pour la coordination des
 systèmes de sécurité sociale du 17 décembre 2009 concernant la totalisation
 des périodes de détachement ininterrompues accomplies conformément au
 règlement (CEE) no 1408/71 du Conseil et au règlement (CE) no 883/2004
-du Parlement européen et du Conseil67.
+du Parlement européen et du Conseil72.
 
 4.
 
 Décision E1 de la commission administrative pour la coordination des
 systèmes de sécurité sociale du 12 juin 2009 établissant les modalités pratiques concernant la période transitoire aux fins de l’échange de données par
 voie électronique visé à l’art. 4 du règlement (CE) no 987/2009 du Parlement
-européen et du Conseil68.
+européen et du Conseil73.
 
 5.
 
 Décision F1 de la commission administrative pour la coordination des systèmes de sécurité sociale du 12 juin 2009 concernant l’interprétation de
-l’art. 68 du règlement (CE) no 883/2004 du Parlement européen et du
+l’art. 68 du règlement (CE) no 883/2004 du Parlement européen et du Conseil relatif aux règles de priorité en cas de cumul de prestations familiales74.
 
-63
-64
-65
-66
-67
-68
-
-44
-
-JO L 39 du 10.2.2009, p. 29.
-JO L 209 du 25.7.1998, p. 46.
-JO C 106 du 24.4.2010, p. 1.
-JO C 106 du 24.4.2010, p. 5.
-JO C 149 du 8.6.2010, p. 3.
-JO C 106 du 24.4.2010, p. 9.
-
-Libre circulation des personnes. Ac. avec la CE
-
-0.142.112.681
-
-Conseil relatif aux règles de priorité en cas de cumul de prestations familiales69.
 6.
 
 Décision H1 de la commission administrative pour la coordination des
 systèmes de sécurité sociale du 12 juin 2009 concernant la transition des
 règlements du Conseil (CEE) no 1408/71 et (CEE) no 574/72 aux règlements
 du Parlement européen et du Conseil (CE) no 883/2004 et (CE) no 987/2009
-et l’application des décisions et recommandations de la commission administrative pour la coordination des systèmes de sécurité sociale70.
+et l’application des décisions et recommandations de la commission administrative pour la coordination des systèmes de sécurité sociale75.
 
 7.
 
 Décision H2 de la commission administrative pour la coordination des
 systèmes de sécurité sociale du 12 juin 2009 concernant le mode de fonctionnement et la composition de la commission technique pour le traitement
-de l’information près la commission administrative pour la coordination des
-systèmes de sécurité sociale71.
 
+70
+71
+72
+73
+74
+75
+
+JO C 106 du 24.4.2010, p. 1.
+JO C 106 du 24.4.2010, p. 5.
+JO C 149 du 8.6.2010, p. 3.
+JO C 106 du 24.4.2010, p. 9.
+JO C 106 du 24.4.2010, p. 11.
+JO C 106 du 24.4.2010, p. 13.
+
+45
+
+0.142.112.681
+
+Migration
+
+de l’information près la commission administrative pour la coordination des
+systèmes de sécurité sociale76.
 8.
 
 Décision H3 de la commission administrative pour la coordination des
 systèmes de sécurité sociale du 15 octobre 2009 relative à la date à prendre
 en compte pour établir les taux de change visée à l’art. 90 du règlement (CE)
-no 987/2009 du Parlement européen et du Conseil72.
+no 987/2009 du Parlement européen et du Conseil77.
 
 9.
 
 Décision H4 de la commission administrative pour la coordination des
 systèmes de sécurité sociale du 22 décembre 2009 concernant la composition et les modalités de fonctionnement de la commission des comptes près
 la commission administrative pour la coordination des systèmes de sécurité
-sociale73.
+sociale78.
 
 10.
 
@@ -2405,101 +2453,37 @@ systèmes de sécurité sociale du 18 mars 2010 concernant la coopération dans
 le domaine de la lutte contre les fraudes et les erreurs dans le cadre des
 règlements (CE) no 883/2004 du Conseil et (CE) no 987/2009 du Parlement
 européen et du Conseil portant sur la coordination des systèmes de sécurité
-sociale74.
+sociale79.
 
 11.
 
 Décision P1 de la commission administrative pour la coordination des systèmes de sécurité sociale du 12 juin 2009 concernant l’interprétation de
 l’art. 50, par. 4, de l’art. 58 et de l’art. 87, par. 5, du règlement (CE)
 no 883/2004 du Parlement européen et du Conseil pour la liquidation des
-prestations d’invalidité, de vieillesse et de survivant75.
+prestations d’invalidité, de vieillesse et de survivant80.
 
 12.
 
 Décision S1 de la commission administrative pour la coordination des systèmes de sécurité sociale du 12 juin 2009 concernant la carte européenne
-d’assurance-maladie76.
-
-69
-70
-71
-72
-73
-74
-75
-76
-
-JO C 106 du 24.4.2010, p. 11.
-JO C 106 du 24.4.2010, p. 13.
-JO C 106 du 24.4.2010, p. 17.
-JO C 106 du 24.4.2010, p. 56.
-JO C 107 du 27.4.2010, p. 3.
-JO C 149 du 8.6.2010, p. 5.
-JO C 106 du 24.4.2010, p. 21.
-JO C 106 du 24.4.2010, p. 23.
-
-45
-
-0.142.112.681
-
-Migration
+d’assurance-maladie81.
 
 13.
 
 Décision S2 de la commission administrative pour la coordination des systèmes de sécurité sociale du 12 juin 2009 concernant les caractéristiques
-techniques de la carte européenne d’assurance-maladie77.
+techniques de la carte européenne d’assurance-maladie82.
 
 14.
 
 Décision S3 de la commission administrative pour la coordination des systèmes de sécurité sociale du 12 juin 2009 définissant les prestations visées
 par l’art. 19, par. 1, et l’art. 27, par. 1, du règlement (CE) no 883/2004 du
 Parlement européen et du Conseil ainsi que par l’art. 25, section A, par. 3, du
-règlement (CE) no 987/2009 du Parlement européen et du Conseil78.
+règlement (CE) no 987/2009 du Parlement européen et du Conseil83.
 
 15.
 
 Décision S4 de la commission administrative pour la coordination des systèmes de sécurité sociale du 2 octobre 2009 concernant les modalités de
-remboursement aux fins de l’application des art. 35 et 41 du règlement (CE)
-no 883/2004 du Parlement européen et du Conseil79.
 
-16.
-
-Décision S5 de la commission administrative pour la coordination des systèmes de sécurité sociale du 2 octobre 2009 concernant l’interprétation de la
-notion de «prestations en nature» définie à l’art. 1, point v bis), du règlement
-(CE) no 883/2004 du Parlement européen et du Conseil en cas de maladie ou
-de maternité et visée aux art. 17, 19, 20 et 22, à l’art. 24, par. 1, aux art. 25 et
-26, à l’art. 27, par. 1, 3, 4 et 5, aux art. 28 et 34 et à l’art. 36, par. 1 et 2, du
-règlement (CE) no 883/2004, et concernant la détermination des montants à
-rembourser en vertu des art. 62, 63 et 64 du règlement (CE) no 987/2009 du
-Parlement européen et du Conseil80.
-
-17.
-
-Décision no S6 de la commission administrative pour la coordination des
-systèmes de sécurité sociale du 22 décembre 2009 concernant l’inscription
-dans l’Etat membre de résidence prévue à l’art. 24 du règlement (CE)
-no 987/2009 et l’établissement des inventaires prévus à l’art. 64, par. 4, dudit
-règlement81.
-
-18.
-
-Décision no S7 de la commission administrative pour la coordination des
-systèmes de sécurité sociale du 22 décembre 2009 concernant la transition
-des règlements (CEE) no 1408/71 et (CEE) no 574/72 aux règlements (CE)
-no 883/2004 et (CE) no 987/2009 et l’application des procédures de remboursement82.
-
-19.
-
-Décision U1 de la commission administrative pour la coordination des
-systèmes de sécurité sociale du 12 juin 2009 concernant l’art. 54, par. 3, du
-règlement (CE) nº 987/2009 du Parlement européen et du Conseil relatif aux
-majorations des prestations de chômage pour charge de famille83.
-
-20.
-
-Décision U2 de la commission administrative pour la coordination des
-systèmes de sécurité sociale du 12 juin 2009 concernant la portée de
-l’art. 65, par. 2, du règlement (CE) nº 883/2004 du Parlement européen et du
-
+76
 77
 78
 79
@@ -2510,26 +2494,126 @@ l’art. 65, par. 2, du règlement (CE) nº 883/2004 du Parlement européen et d
 
 46
 
+JO C 106 du 24.4.2010, p. 17.
+JO C 106 du 24.4.2010, p. 56.
+JO C 107 du 27.4.2010, p. 3.
+JO C 149 du 8.6.2010, p. 5.
+JO C 106 du 24.4.2010, p. 21.
+JO C 106 du 24.4.2010, p. 23.
 JO C 106 du 24.4.2010, p. 26.
 JO C 106 du 24.4.2010, p. 40.
-JO C 106 du 24.4.2010, p. 52.
-JO C 106 du 24.4.2010, p. 54.
-JO C 107 du 27.4.2010, p. 6.
-JO C 107 du 27.4.2010, p. 8.
-JO C 106 du 24.4.2010, p. 42.
 
 Libre circulation des personnes. Ac. avec la CE
 
 0.142.112.681
 
+remboursement aux fins de l’application des art. 35 et 41 du règlement (CE)
+no 883/2004 du Parlement européen et du Conseil84.
+16.
+
+Décision S5 de la commission administrative pour la coordination des systèmes de sécurité sociale du 2 octobre 2009 concernant l’interprétation de la
+notion de «prestations en nature» définie à l’art. 1, point v bis), du règlement
+(CE) no 883/2004 du Parlement européen et du Conseil en cas de maladie ou
+de maternité et visée aux art. 17, 19, 20 et 22, à l’art. 24, par. 1, aux art. 25 et
+26, à l’art. 27, par. 1, 3, 4 et 5, aux art. 28 et 34 et à l’art. 36, par. 1 et 2, du
+règlement (CE) no 883/2004, et concernant la détermination des montants à
+rembourser en vertu des art. 62, 63 et 64 du règlement (CE) no 987/2009 du
+Parlement européen et du Conseil85.
+
+17.
+
+Décision no S6 de la commission administrative pour la coordination des
+systèmes de sécurité sociale du 22 décembre 2009 concernant l’inscription
+dans l’Etat membre de résidence prévue à l’art. 24 du règlement (CE)
+no 987/2009 et l’établissement des inventaires prévus à l’art. 64, par. 4, dudit
+règlement86.
+
+18.
+
+Décision no S7 de la commission administrative pour la coordination des
+systèmes de sécurité sociale du 22 décembre 2009 concernant la transition
+des règlements (CEE) no 1408/71 et (CEE) no 574/72 aux règlements (CE)
+no 883/2004 et (CE) no 987/2009 et l’application des procédures de remboursement87.
+
+19.
+
+Décision U1 de la commission administrative pour la coordination des
+systèmes de sécurité sociale du 12 juin 2009 concernant l’art. 54, par. 3, du
+règlement (CE) nº 987/2009 du Parlement européen et du Conseil relatif aux
+majorations des prestations de chômage pour charge de famille88.
+
+20.
+
+Décision U2 de la commission administrative pour la coordination des
+systèmes de sécurité sociale du 12 juin 2009 concernant la portée de
+l’art. 65, par. 2, du règlement (CE) nº 883/2004 du Parlement européen et du
 Conseil, relatif au droit aux prestations de chômage des personnes en chômage complet autres que les travailleurs frontaliers qui résidaient sur le territoire d’un Etat membre autre que l’Etat compétent au cours de leur dernière
-période d’emploi ou d’activité non salariée84.
+période d’emploi ou d’activité non salariée89.
+
 21.
 
 Décision U3 de la commission administrative pour la coordination des
 systèmes de sécurité sociale du 12 juin 2009 relative à la portée de la notion
 de «chômage partiel» applicable aux chômeurs visés à l’art. 65, par. 1, du
-règlement (CE) no 883/2004 du Parlement européen et du Conseil85.
+règlement (CE) no 883/2004 du Parlement européen et du Conseil90.
+
+22.
+
+Décision no E2 de la commission administrative pour la coordination des
+systèmes de sécurité sociale du 3 mars 2010 concernant la mise en place
+
+84
+85
+86
+87
+88
+89
+90
+
+JO C 106 du 24.4.2010, p. 52.
+JO C 106 du 24.4.2010, p. 54.
+JO C 107 du 27.4.2010, p. 6.
+JO C 107 du 27.4.2010, p. 8.
+JO C 106 du 24.4.2010, p. 42.
+JO C 106 du 24.4.2010, p. 43.
+JO C 106 du 24.4.2010, p. 45.
+
+47
+
+0.142.112.681
+
+Migration
+
+d’une procédure de gestion de la modification des informations relatives aux
+organismes définis à l’article premier du règlement (CE) no 883/2004 du
+Parlement européen et du Conseil et figurant dans le répertoire électronique
+faisant partie intégrante de l’EESSI91.
+23.
+
+Décision no E3 de la commission administrative pour la coordination des
+systèmes de sécurité sociale du 19 octobre 2011 concernant la période transitoire définie à l’art. 95 du règlement (CE) no 987/2009 du Parlement européen et du Conseil92.
+
+24.
+
+Décision no H6 de la commission administrative pour la coordination des
+systèmes de sécurité sociale du 16 décembre 2010 relative à l’application de
+certains principes concernant la totalisation des périodes en vertu de l’art. 6
+du règlement (CE) no 883/2004 portant sur la coordination des systèmes de
+sécurité sociale93.
+
+25.
+
+Décision no S8 de la commission administrative pour la coordination des
+systèmes de sécurité sociale du 15 juin 2011 concernant l’octroi de prothèses, de grands appareillages ou d’autres prestations en nature d’une
+grande importance visés à l’art. 33 du règlement (CE) no 883/2004 portant
+sur la coordination des systèmes de sécurité sociale94.
+
+26.
+
+Décision no U4 de la commission administrative pour la coordination des
+systèmes de sécurité sociale du 13 décembre 2011 concernant les procédures
+de remboursement au titre de l’art. 65, par. 6 et 7, du règlement (CE)
+no 883/2004 et de l’art. 70 du règlement (CE) no 987/200995.
 
 Section C
 Actes juridiques dont les parties contractantes prennent acte
@@ -2538,14 +2622,42 @@ Actes juridiques dont les parties contractantes prennent acte
 Recommandation U1 de la commission administrative pour la coordination
 des systèmes de sécurité sociale du 12 juin 2009 relative à la législation
 applicable aux chômeurs exerçant une activité professionnelle à temps réduit
-dans un Etat membre autre que l’Etat de résidence86.
+dans un Etat membre autre que l’Etat de résidence96.
 
 2.
 
 Recommandation U2 de la commission administrative pour la coordination
 des systèmes de sécurité sociale du 12 juin 2009 concernant l’application de
 l’art. 64, par. 1, point a), du règlement (CE) no 883/2004 du Parlement européen et du Conseil aux chômeurs qui accompagnent leur conjoint ou partenaire exerçant une activité professionnelle dans un Etat membre autre que
-l’Etat compétent87.
+l’Etat compétent97.
+
+91
+92
+93
+94
+95
+96
+97
+
+48
+
+JO C 187 du 10.7.2010, p. 5. [Echange électronique d’informations sur la sécurité
+sociale.]
+JO C 12 du 14.1.2012, p. 6.
+JO C 45 du 12.2.2011, p. 5.
+JO C 262 du 6.9.2011, p. 6.
+JO C 57 du 25.2.2012, p. 4.
+JO C 106 du 24.4.2010, p. 49.
+JO C 106 du 24.4.2010, p. 51.
+
+Libre circulation des personnes. Ac. avec la CE
+
+3.
+
+0.142.112.681
+
+Recommandation S1 de la commission administrative pour la coordination
+des systèmes de sécurité sociale du 15 mars 2012 relative aux aspects financiers des dons transfrontaliers d’organes de donneurs vivants98.
 
 Protocole
 à l’annexe II de l’accord
@@ -2553,7 +2665,8 @@ I. Assurance chômage
 Les dispositions suivantes s’appliqueront aux travailleurs ressortissants de la République tchèque, de la République d’Estonie, de la République de Lettonie, de la
 République de Lituanie, de la République de Hongrie, de la République de Pologne,
 de la République de Slovénie et de la République slovaque jusqu’au 30 avril 2011 et
-aux travailleurs ressortissants de la République de Bulgarie et de la Roumanie jusqu’au 31 mai 2016.
+aux travailleurs ressortissants de la République de Bulgarie et de la Roumanie
+jusqu’au 31 mai 2016.
 1.
 
 En ce qui concerne l’assurance chômage des travailleurs salariés au bénéfice
@@ -2564,28 +2677,9 @@ applicable:
 
 Seuls les travailleurs qui ont cotisé en Suisse pendant la période minimale
 exigée par la loi fédérale sur l’assurance chômage obligatoire et l’indemnité
-en cas d’insolvabilité (LACI)88 et qui remplissent, en outre, les autres condi-
-
-84
-85
-86
-87
-88
-
-JO C 106 du 24.4.2010, p. 43.
-JO C 106 du 24.4.2010, p. 45.
-JO C 106 du 24.4.2010, p. 49.
-JO C 106 du 24.4.2010, p. 51.
-Qui est de 12 mois.
-
-47
-
-0.142.112.681
-
-Migration
-
-tions du droit à l’indemnité de chômage ont droit aux prestations de
+en cas d’insolvabilité (LACI)99 et qui remplissent, en outre, les autres conditions du droit à l’indemnité de chômage ont droit aux prestations de
 l’assurance chômage dans les conditions prévues par la loi.
+
 1.2
 
 Une partie du produit des cotisations perçues pour les travailleurs ayant
@@ -2594,8 +2688,7 @@ chômage en Suisse conformément au point 1.1 est rétrocédée à leurs Etats
 d’origine selon les modalités prévues au point 1.3, à titre de contribution aux
 coûts des prestations versées à ces travailleurs en cas de chômage complet;
 ces travailleurs n’ont dès lors pas droit aux prestations de l’assurance chômage en cas de chômage complet en Suisse. Cependant, ils ont droit aux
-indemnités en cas d’intempéries et d’insolvabilité de l’employeur. Les prestations en cas de chômage complet sont assumées par l’Etat d’origine à
-condition que les travailleurs s’y mettent à la disposition des services de
+indemnités en cas d’intempéries et d’insolvabilité de l’employeur. Les prestations en cas de chômage complet sont assumées par l’Etat d’origine à condition que les travailleurs s’y mettent à la disposition des services de
 l’emploi. Les périodes d’assurance accomplies en Suisse sont prises en
 compte comme si elles avaient été accomplies dans l’Etat d’origine.
 
@@ -2608,15 +2701,31 @@ base du nombre annuel des travailleurs occupés et de la moyenne des
 cotisations annuelles versées pour chaque travailleur (cotisations de
 l’employeur et du travailleur).
 b) Du montant ainsi calculé, une partie correspondant au pourcentage des
-indemnités de chômage par rapport à toutes les autres sortes d’indemnités mentionnées au point 1.2 sera remboursée aux Etats d’origine des
+indemnités de chômage par rapport à toutes les autres sortes d’indem-
+
+98
+99
+
+JO C 240 du 10.8.2012, p. 3.
+Qui est de 12 mois.
+
+49
+
+0.142.112.681
+
+c)
+
+2.
+
+Migration
+
+nités mentionnées au point 1.2 sera remboursée aux Etats d’origine des
 travailleurs et une partie sera retenue par la Suisse à titre de réserve
-pour les prestations ultérieures89.
-c) La Suisse transmet chaque année le décompte des cotisations rétrocédées. Elle indiquera aux Etats d’origine, si ceux-ci en font la demande,
+pour les prestations ultérieures100.
+La Suisse transmet chaque année le décompte des cotisations rétrocédées. Elle indiquera aux Etats d’origine, si ceux-ci en font la demande,
 les bases de calcul et le montant des rétrocessions. Les Etats d’origine
 communiquent annuellement à la Suisse le nombre des bénéficiaires de
 prestations de chômage visés au point 1.2.
-
-2.
 
 En cas de difficulté pour un Etat membre, en raison de la fin du système des
 rétrocessions, ou pour la Suisse, en raison du système de la totalisation, le
@@ -2627,18 +2736,6 @@ Les allocations pour impotents prévues par la loi fédérale du 19 juin 1959 su
 l’assurance invalidité (LAI) et par la loi fédérale du 20 décembre 1946 sur
 l’assurance vieillesse et survivants (LAVS), dans leurs versions révisées du 8 octobre 1999, seront versées uniquement si la personne concernée réside en Suisse.
 
-89
-
-48
-
-Cotisations rétrocédées pour des travailleurs qui exercent leur droit à l’assurance chômage
-en Suisse après avoir cotisé pendant 12 mois au moins - en plusieurs séjours - en l’espace
-de deux ans.
-
-Libre circulation des personnes. Ac. avec la CE
-
-0.142.112.681
-
 III. Prévoyance professionnelle vieillesse, survivants et invalidité
 Nonobstant l’art. 10, par. 2, du règlement (CEE) no 1408/71 du Conseil, la prestation
 de sortie prévue par la loi fédérale suisse sur le libre passage dans la prévoyance
@@ -2648,13 +2745,18 @@ Suisse définitivement et qui ne sera plus soumis à la législation suisse selo
 dispositions du titre II du règlement, à la condition que cette personne quitte la
 Suisse dans les 5 ans suivant l’entrée en vigueur du présent accord.
 
-49
+100
+
+50
+
+Cotisations rétrocédées pour des travailleurs qui exercent leur droit à l’assurance chômage
+en Suisse après avoir cotisé pendant 12 mois au moins - en plusieurs séjours - en l’espace
+de deux ans.
+
+Libre circulation des personnes. Ac. avec la CE
 
 0.142.112.681
-
-Migration
-
-Annexe III90
+Annexe III101
 
 Reconnaissance mutuelle des qualifications professionnelles
 (Diplômes, certificats et autres titres)
@@ -2688,9 +2790,7 @@ professionnelles (JO L 320 du 6.12.2007, p. 3),
 – le règlement (CE) no 755/2008 de la Commission du 31 juillet 2008
 modifiant l’annexe II de la directive 2005/36/CE du Parlement européen et du Conseil relative à la reconnaissance des qualifications professionnelles (JO L 205 du 1.8.2008, p. 10),
 
-90
-
-50
+101
 
 Nouvelle teneur selon l’art. 1 de la D no 2/2011 du Comité mixte UE-CH du
 30 sept. 2011, approuvé par l’Ass. féd. le 14 déc. 2012, appliquée provisoirement depuis
@@ -2699,29 +2799,32 @@ FF 2012 4103). La Suisse applique sans restrictions les droits acquis en vertu d
 directive 2005/36/CE, conformément aux conditions énoncées dans la présente D et dans
 son annexe (art. 2 de cette D).
 
-Libre circulation des personnes. Ac. avec la CE
-
-–
-
-–
-
-–
-–
-–
-–
-–
-–
-
-–
-–
-
-–
-–
-–
-–
-–
+51
 
 0.142.112.681
+–
+
+–
+
+–
+–
+–
+–
+–
+–
+
+–
+–
+
+–
+–
+–
+–
+–
+
+52
+
+Migration
 
 le règlement (CE) no 279/2009 de la Commission du 6 avril 2009 modifiant l’annexe II de la directive 2005/36/CE du Parlement européen et
 du Conseil relative à la reconnaissance des qualifications professionnelles (JO L 93 du 7.4.2009, p. 11),
@@ -2753,16 +2856,13 @@ la communication de la Commission – Notification de titres de formation – Di
 le rectificatif à la directive 2005/36/CE du Parlement européen et du
 Conseil du 7 septembre 2005 relative à la reconnaissance des qualifications professionnelles (JO L 271 du 16.10.2007, p. 18),
 
-51
+Libre circulation des personnes. Ac. avec la CE
 
-0.142.112.681
 –
 
 b.
 
-52
-
-Migration
+0.142.112.681
 
 le rectificatif à la directive 2005/36/CE du Parlement européen et du
 Conseil du 7 septembre 2005 relative à la reconnaissance des qualifications professionnelles (JO L 93 du 4.4.2008, p. 28),
@@ -2805,7 +2905,9 @@ des compétences relatives au métier d’architecte,
 2. A l’art. 56, les par. 3 et 4 sont mis en œuvre comme suit:
 La Commission communique aux Etats membres les informations relatives aux autorités compétentes et au coordonnateur désignés par la
 
-Libre circulation des personnes. Ac. avec la CE
+53
+
+0.142.112.681
 
 3.
 
@@ -2813,9 +2915,10 @@ Libre circulation des personnes. Ac. avec la CE
 
 c.
 
-0.142.112.681
+Migration
 
-Suisse dès que cette dernière l’en a informée, en mettant le Comité mixte en copie.
+Suisse dès que cette dernière l’en a informée, en mettant le Comité
+mixte en copie.
 A l’art. 57, le deuxième alinéa est mis en œuvre comme suit:
 Le coordonnateur désigné par la Suisse informe la Commission en mettant le Comité mixte en copie.
 L’art. 63 ne s’applique pas. Toutefois, le coordonnateur suisse désigné
@@ -2850,15 +2953,15 @@ autorisé à exercer sa profession, soit à titre d’indépendant, soit à titr
 salarié.
 – Technicien dentiste, maître, diplomierter Zahntechnikermeister, odontotecnico, maestro
 
-53
+54
 
-0.142.112.681
+Libre circulation des personnes. Ac. avec la CE
 
 –
 
 d.
 
-Migration
+0.142.112.681
 
 Requiert au minimum 18 ans d’enseignement consistant en au moins
 9 ans d’enseignement général, 4 ans d’éducation et de formation professionnelles dispensées en partie sur le lieu de travail et en partie par
@@ -2892,13 +2995,12 @@ le tout sanctionné par un examen de formation professionnelle. Le
 détenteur de ce diplôme est autorisé à exercer sa profession à titre
 d’indépendant.»
 
-54
+55
 
 0.142.112.681
-
-Libre circulation des personnes. Ac. avec la CE
-
 e.
+
+Migration
 
 L’annexe V, point 5.1.1., de la directive, est complétée par le texte suivant:
 
@@ -2998,17 +3100,17 @@ Anesthésiologie
 Durée minimale de formation: 3 ans
 Suisse
 
+56
+
 Anesthésiologie
 Anästhesiologie
 Anestesiologia
 
-55
-
-0.142.112.681
+Libre circulation des personnes. Ac. avec la CE
 
 Pays
 
-Migration
+0.142.112.681
 
 Dénomination
 
@@ -3064,22 +3166,21 @@ Durée minimale de formation: 4 ans
 
 Suisse
 
-56
-
 Pédiatrie
 Kinder- und Jugendmedizin
 Pediatria
-
-Libre circulation des personnes. Ac. avec la CE
-
-Pays
+Pneumologie
+Durée minimale de formation: 4 ans
+57
 
 0.142.112.681
 
+Migration
+
+Pays
+
 Dénomination
 
-Pneumologie
-Durée minimale de formation: 4 ans
 Suisse
 
 Pneumologie
@@ -3128,16 +3229,6 @@ Psichiatria e psicoterapia
 Radiodiagnostic
 Durée minimale de formation: 4 ans
 
-57
-
-0.142.112.681
-
-Migration
-
-Pays
-
-Dénomination
-
 Suisse
 
 Radiologie
@@ -3146,14 +3237,24 @@ Radiologia
 Radiothérapie
 Durée minimale de formation: 4 ans
 
+58
+
+Libre circulation des personnes. Ac. avec la CE
+
+Pays
+
+Dénomination
+
 Suisse
 
 Radio-oncologie/radiothérapie
 Radio-Onkologie/Strahlentherapie
 Radio-oncologia/radioterapia
+
+0.142.112.681
+
 Chirurgie esthétique
 Durée minimale de formation: 5 ans
-
 Suisse
 
 Chirurgie plastique, reconstructive et esthétique
@@ -3188,22 +3289,12 @@ Durée minimale de formation: 4 ans
 
 Suisse
 
-58
-
 Gastroentérologie
 Gastroenterologie
 Gastroenterologia
-
-Libre circulation des personnes. Ac. avec la CE
-
-Pays
-
-0.142.112.681
-
-Dénomination
-
 Rhumatologie
 Durée minimale de formation: 4 ans
+
 Suisse
 
 Rhumatologie
@@ -3211,6 +3302,16 @@ Rheumatologie
 Reumatologia
 Hématologie générale
 Durée minimale de formation: 3 ans
+
+59
+
+0.142.112.681
+
+Migration
+
+Pays
+
+Dénomination
 
 Suisse
 
@@ -3257,18 +3358,9 @@ Suisse
 Psychiatrie et psychothérapie d’enfants et d’adolescents
 Kinder - und Jugendpsychiatrie und –psychotherapie
 Psichiatria e psicoterapia infantile e dell’adolescenza
-59
-
-0.142.112.681
-
-Pays
-
-Migration
-
-Dénomination
-
 Maladies rénales
 Durée minimale de formation: 4 ans
+
 Suisse
 
 Néphrologie
@@ -3277,14 +3369,24 @@ Nefrologia
 Maladies contagieuses
 Durée minimale de formation: 4 ans
 
+60
+
+Libre circulation des personnes. Ac. avec la CE
+
+Pays
+
+Dénomination
+
 Suisse
 
 Infectiologie
 Infektiologie
 Malattie infettive
+
+0.142.112.681
+
 Santé publique et médecine sociale
 Durée minimale de formation: 4 ans
-
 Suisse
 
 Prévention et santé publique
@@ -3319,23 +3421,13 @@ Durée minimale de formation: 4 ans
 
 Suisse
 
-60
-
 Médecine nucléaire
 Nuklearmedizin
 Medicina nucleare
-
-0.142.112.681
-
-Libre circulation des personnes. Ac. avec la CE
-
-Pays
-
-Dénomination
-
 Chirurgie dentaire, orale et maxillo-faciale
 (formation médicale de base et formation dentaire)
 Durée minimale de formation: 4 ans
+
 Suisse
 
 Chirurgie orale et maxillo-faciale
@@ -3348,6 +3440,12 @@ h.
 L’annexe V, point 5.1.4, de la directive, est complétée par le texte suivant:
 
 «
+61
+
+0.142.112.681
+
+Migration
+
 Pays
 
 Titre de formation
@@ -3419,6 +3517,11 @@ Ecoles qui proposent des filières
 de formation
 reconnues par
 l’Etat
+Schulen, die staatlich anerkannte
+Bildungsgänge
+durchführen
+Scuole che propongono dei cicli di
+formazione riconosciuti dallo Stato
 
 Infirmière,
 infirmier
@@ -3441,24 +3544,19 @@ infermiere
 30 septembre
 2011
 
-61
-
-0.142.112.681
-
-Migration
-
-Schulen, die staatlich anerkannte
-Bildungsgänge
-durchführen
-Scuole che propongono dei cicli di
-formazione riconosciuti dallo Stato
-
 Pflegefachfrau,
 Pflegefachmann
 Infermiera,
 infermiere
 
 »
+
+62
+
+0.142.112.681
+
+Libre circulation des personnes. Ac. avec la CE
+
 j.
 
 L’annexe V, point 5.3.2, de la directive, est complétée par le texte suivant:
@@ -3554,12 +3652,6 @@ Dipartimento federale
 dell’interno e Società Svizzera
 di Odontologia e Stomatologia
 
-62
-
-0.142.112.681
-
-Libre circulation des personnes. Ac. avec la CE
-
 Oralchirurgie/Mundchirurgie
 Pays
 
@@ -3591,9 +3683,23 @@ des Innern und Schweizerische
 Zahnärzte-Gesellschaft
 Dipartimento federale
 dell’interno e Società Svizzera
+63
+
+0.142.112.681
+
+Migration
+
+Oralchirurgie/Mundchirurgie
+Pays
+
+Titre de formation
+
+Organisme qui délivre le titre de formation
+
+Stichtag
+
 di Odontologia e Stomatologia
 »
-
 l.
 
 L’annexe V, point 5.4.2, de la directive, est complétée par le texte suivant:
@@ -3679,12 +3785,7 @@ Hebamme
 Levatrice
 
 »
-63
-
-0.142.112.681
 n.
-
-Migration
 
 L’annexe V, point 5.6.2, de la directive, est complétée par le texte suivant:
 
@@ -3709,11 +3810,8 @@ de l’intérieur
 Eidgenössisches
 Departement des
 Innern
-Dipartimento federale
-dell’interno
 
-Diploma federale
-di farmacista
+64
 
 Certificat qui accompagne
 le titre de formation
@@ -3723,6 +3821,30 @@ référence
 
 1er juin
 2002
+
+0.142.112.681
+
+Libre circulation des personnes. Ac. avec la CE
+
+Pays
+
+Titre
+de formation
+
+Organisme qui délivre
+le titre de formation
+
+Diploma federale
+di farmacista
+
+Dipartimento federale
+dell’interno
+
+Certificat qui accompagne
+le titre de formation
+
+Date de
+référence
 
 »
 o.
@@ -3736,6 +3858,14 @@ Titre de formation
 
 Organisme qui délivre
 le titre de formation
+
+Certificat qui
+accompagne le titre
+de formation
+
+Année
+académique de
+référence
 
 Suisse
 
@@ -3781,19 +3911,9 @@ Berner Fachhochschule (BFH)
 2007–2008
 
 Master of Arts FHNW Fachhochschule
-in Architektur
 Nordwestschweiz
+in Architektur
 FHNW
-
-64
-
-Certificat qui
-accompagne le titre
-de formation
-
-Année
-académique de
-référence
 
 –
 
@@ -3815,35 +3935,16 @@ Zürcher Fachhochschule (ZFH),
 Zürcher Hochschule
 für Angewandte
 Wissenschaften
-
-–
-
-2007–2008
-
-0.142.112.681
-
-Libre circulation des personnes. Ac. avec la CE
-
-Pays
-
-Titre de formation
-
-Organisme qui délivre
-le titre de formation
-
-Certificat qui
-accompagne le titre
-de formation
-
-Année
-académique de
-référence
-
 (ZHAW),
 Departement
 Architektur,
 Gestaltung und
 Bauingenieurwesen
+
+–
+
+2007–2008
+
 Master of Science
 MSc in Architecture,
 Architecte (arch.
@@ -3856,11 +3957,33 @@ Fédérale de Lausanne
 
 Master of Science
 ETH in Architektur,
-«MSc ETH Arch»
 
 Eidgenössische Technische Hochschule Zürich
 
 2007–2008
+
+65
+
+0.142.112.681
+
+Pays
+
+Titre de formation
+
+Migration
+
+Organisme qui délivre
+le titre de formation
+
+Certificat qui
+accompagne le titre
+de formation
+
+Année
+académique de
+référence
+
+«MSc ETH Arch»
 
 »
 p.
@@ -3905,28 +4028,25 @@ modifiée par:
 de la République portugaise et aux adaptations des traités (JO L 302 du
 15.11.1985, p. 160),
 – la décision 95/1/CE, Euratom, CECA, du Conseil de l’Union européenne, du 1er janvier 1995, portant adaptation des instruments relatifs à
-65
-
-0.142.112.681
-
-–
-
-–
-
-Migration
-
 l’adhésion de nouveaux Etats membres à l’Union Européenne (JO L 1
 du 1.1.1995, p. 1),
-1 2003 T: acte relatif aux conditions d’adhésion de la République tchèque, de la République d’Estonie, de la République de Chypre, de la
+– 1 2003 T: acte relatif aux conditions d’adhésion de la République
+tchèque, de la République d’Estonie, de la République de Chypre, de la
 République de Lettonie, de la République de Lituanie, de la République
 de Hongrie, de la République de Malte, de la République de Pologne,
 de la République de Slovénie et de la République slovaque et aux adaptations des traités qui fondent l’Union européenne (JO L 236 du
 23.9.2003, p. 33),
-la directive 2006/100/CE du Conseil du 20 novembre 2006 portant
+– la directive 2006/100/CE du Conseil du 20 novembre 2006 portant
 adaptation de certaines directives dans le domaine de la libre circulation
+
+66
+
+Libre circulation des personnes. Ac. avec la CE
+
+0.142.112.681
+
 des personnes, en raison de l’adhésion de la Bulgarie et de la Roumanie
 (JO L 363 du 20.12.2006, p. 141).
-
 b.
 
 Aux fins du présent accord, la directive 77/249/CEE est adaptée comme suit:
@@ -3947,7 +4067,8 @@ législation adoptée sur la base de la directive 77/249/CEE.
 d’avocat dans un Etat membre autre que celui où la qualification a été
 acquise (JO L 77 du 14.3.1998, p. 36),
 modifiée par:
-– 1 2003 T: acte relatif aux conditions d’adhésion de la République tchèque, de la République d’Estonie, de la République de Chypre, de la
+– 1 2003 T: acte relatif aux conditions d’adhésion de la République
+tchèque, de la République d’Estonie, de la République de Chypre, de la
 République de Lettonie, de la République de Lituanie, de la République
 de Hongrie, de la République de Malte, de la République de Pologne,
 de la République de Slovénie et de la République slovaque et aux
@@ -3960,30 +4081,25 @@ des personnes, en raison de l’adhésion de la Bulgarie et de la Roumanie
 
 b.
 
-66
-
 Aux fins du présent accord, la directive 98/5/CE est adaptée comme suit:
 1. A l’art. 1, par. 2, le point a) est complété par le texte suivant:
 «Suisse:
 Advokat, Rechtsanwalt, Anwalt, Fürsprecher, Fürsprech
-
-Libre circulation des personnes. Ac. avec la CE
-
-2.
-
-3.
-
-0.142.112.681
-
 Avocat
 Avvocato.».
-Les art. 16 et 17 ne s’appliquent pas. Toutefois, le coordonnateur
+2. Les art. 16 et 17 ne s’appliquent pas. Toutefois, le coordonnateur
 suisse désigné par la Suisse conformément à l’art. 56 de la directive
 2005/36/CE informe la Commission, en mettant le Comité mixte en
 copie, de la législation adoptée sur la base de la directive 98/5/CE.
-L’art. 14 est mis en œuvre comme suit:
+3. L’art. 14 est mis en œuvre comme suit:
 La Commission communique aux Etats membres les informations relatives aux autorités compétentes désignées par la Suisse dès que cette
 dernière l’en a informée, en mettant le Comité mixte en copie.
+
+67
+
+0.142.112.681
+
+Migration
 
 4 a.
 
@@ -4014,34 +4130,39 @@ modifiée par:
 – la décision 95/1/CE, Euratom, CECA, du Conseil de l’Union européenne du 1er janvier 1995 portant adaptation des instruments relatifs à
 l’adhésion de nouveaux Etats membres à l’Union Européenne (JO L 1
 du 1.1.1995, p. 1),
-– 1 2003 T: acte relatif aux conditions d’adhésion de la République tchèque, de la République d’Estonie, de la République de Chypre, de la
+– 1 2003 T: acte relatif aux conditions d’adhésion de la République
+tchèque, de la République d’Estonie, de la République de Chypre, de la
 République de Lettonie, de la République de Lituanie, de la République
 de Hongrie, de la République de Malte, de la République de Pologne,
 de la République de Slovénie et de la République slovaque et aux adaptations des traités qui fondent l’Union européenne (JO L 236 du
 23.9.2003, p. 33),
 – la directive 2006/101/CE du Conseil du 20 novembre 2006 portant
 adaptation des directives 73/239/CEE, 74/557/CEE et 2002/83/CE dans
-
-67
-
-0.142.112.681
-
-Migration
-
 le domaine de la libre prestation de services, en raison de l’adhésion de
 la Bulgarie et de la Roumanie (JO L 363 du 20.12.2006, p. 238).
+
 b.
+
+68
 
 Aux fins du présent accord, la directive 74/557/CEE est adaptée comme suit:
 1. en Suisse:
-Tous les produits et substances toxiques visés dans la loi sur les toxiques [compilation classifiée de la législation fédérale (RS 813.1)],
+Tous les produits et substances toxiques visés dans la loi sur les
+toxiques [compilation classifiée de la législation fédérale (RS 813.1)],
 et notamment ceux figurant dans les ordonnances y afférentes (RS 813)
 et les substances toxiques pour l’environnement (RS 814.812.31,
 814.812.32 et 814.812.33).
 2. A l’art. 7, le par. 5 est mis en œuvre comme suit:
+
+Libre circulation des personnes. Ac. avec la CE
+
+3.
+
+0.142.112.681
+
 La Commission communique aux Etats membres les informations relatives aux autorités compétentes désignées par la Suisse dès que cette
 dernière l’en a informée, en mettant le Comité mixte en copie.
-3. L’art. 8 ne s’applique pas. Toutefois, le coordonnateur suisse désigné
+L’art. 8 ne s’applique pas. Toutefois, le coordonnateur suisse désigné
 par la Suisse conformément à l’art. 56 de la directive 2005/36/CE
 informe la Commission, en mettant le Comité mixte en copie, de la
 législation adoptée sur la base de la directive 74/557/CEE.
@@ -4064,14 +4185,8 @@ Actes dont les parties prennent acte
 Les parties contractantes prennent acte de la teneur de l’acte suivant:
 7.
 
-68
-
 389 X 0601: recommandation 89/601/CEE de la Commission, du 8 novembre 1989, concernant la formation des personnels de santé en matière de
 cancer (JO L 346 du 27.11.1989, p. 1).
-
-Libre circulation des personnes. Ac. avec la CE
-
-0.142.112.681
 
 Protocole sur les résidences secondaires au Danemark
 Les Parties contractantes conviennent que le Protocole no 1 du Traité instituant la
@@ -4145,7 +4260,7 @@ l’accord conclu entre elles.
 Déclaration commune relative à des futures négociations additionnelles
 La Communauté européenne et la Confédération suisse déclarent leur intention
 d’engager des négociations en vue de conclure des accords dans les domaines
-d’intérêt commun tels que la mise à jour du Protocole 291 de l’Accord de libreéchange de 1972, la participation suisse à certains programmes communautaires
+d’intérêt commun tels que la mise à jour du Protocole 2102 de l’Accord de libreéchange de 1972, la participation suisse à certains programmes communautaires
 pour la formation, la jeunesse, les médias, les statistiques et l’environnement. Ces
 négociations devraient être préparées rapidement après la conclusion des négociations bilatérales actuelles.
 
@@ -4155,8 +4270,9 @@ La Suisse déclare qu’elle se déterminera, sur base de ses procédures intern
 Déclaration de la Suisse sur la politique de migration et d’asile
 La Suisse réaffirme sa volonté de renforcer la coopération avec l’UE et ses Etats
 membres dans le domaine de la politique de migration et d’asile. Dans cette perspective, la Suisse est prête à participer au système de coordination de l’UE en
-matière de demandes d’asile et propose l’engagement de négociations pour la
-conclusion d’une convention parallèle à la Convention de Dublin (Convention relative à la détermination de l’Etat responsable de l’examen d’une demande d’asile pré91
+matière de demandes d’asile et propose l’engagement de négociations pour la conclusion d’une convention parallèle à la Convention de Dublin (Convention relative à
+la détermination de l’Etat responsable de l’examen d’une demande d’asile présentée
+102
 
 RS 0.632.401.2
 
@@ -4166,8 +4282,8 @@ RS 0.632.401.2
 
 Migration
 
-sentée dans l’un des Etats membres des Communautés européennes, signée à Dublin
-le 15 juin 1990).
+dans l’un des Etats membres des Communautés européennes, signée à Dublin le
+15 juin 1990).
 
 Déclaration de la Suisse sur la reconnaissance
 des diplômes d’architectes
@@ -4211,9 +4327,9 @@ votes.
 En ce qui concerne les autres Comités traitant des domaines couverts par les présents
 accords et pour lesquels la Suisse, soit a repris l’acquis communautaire, soit
 l’applique par équivalence, la Commission consultera les experts de la Suisse selon
-la formule de l’art. 100 de l’accord EEE92.
+la formule de l’art. 100 de l’accord EEE103.
 
-92
+103
 
 72
 
