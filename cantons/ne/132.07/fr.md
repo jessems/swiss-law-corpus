@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "132.07"
 title: "Arrêté concernant les émoluments perçus en application de la loi fédérale sur les étrangers"
 lang: "fr"
-version: "2014-06-11"
-source: "https://www.lexfind.ch/tolv/55720/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/55721/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10497"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ concernant les émoluments perçus en application de la loi
 fédérale sur les étrangers (Aem-LEtr)
 
 Etat au
-11 juin 2014
+er
+1 janvier 2015
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l’Accord du 21 juin 1999 entre la Confédération suisse, d’une part, et
@@ -45,8 +46,8 @@ en application de la LEtr et de l'ALCP, ainsi que de la Convention instituant
 l’AELE et des accords d’association à Schengen.
 2
 
-En dérogation à l'alinéa 1, l'office cantonal de la population perçoit
-l'émolument lié au relevé et à la saisie des données biométriques.
+En dérogation à l'alinéa 1, le service de la justice perçoit l'émolument lié au
+relevé et à la saisie des données biométriques.
 3
 
 Demeurent réservés les émoluments perçus pour l’octroi d’autorisations en
@@ -78,7 +79,9 @@ RS 143.5; teneur selon A du 11 juin 2014 (FO 2014 N° 24) avec effet immédiat
 RSN 152.150
 5)
 er
-Teneur selon A du 16 mars 2011 (FO 2011 N° 11) avec effet rétroactif au 1 mars 2011
+Teneur selon A du 16 mars 2011 (FO 2011 N° 11) avec effet rétroactif au 1 mars 2011 et A
+er
+du 19 novembre 2014 (FO 2014 N° 47) avec effet rétroactif au 1 septembre 2014
 
 1
 
@@ -118,8 +121,8 @@ Répartition des
 
 Art. 67) 1Après déduction de l'émolument pour le traitement des données
 dans le système d'information central sur la migration (SYMIC) dû à l'Office
-fédéral des migrations, les communes de domicile ont droit à la moitié du
-produit des émoluments perçus conformément à l'article 9 lettres b à h et j.
+fédéral des migrations, les communes de domicile ont droit au tiers du produit
+des émoluments perçus conformément à l'article 9, lettres b à h et j.
 2
 
 L'alinéa 1 ne s'applique pas aux émoluments liés à la procédure d'autorisation
@@ -161,13 +164,10 @@ place ou de profession (décisions internes) ..............................
 
 95.–
 
-d) autorisation d’établissement .....................................................
-
-95.–
-
 6)
 
 7)
+
 8)
 9)
 
@@ -175,12 +175,19 @@ d) autorisation d’établissement .............................................
 
 Teneur selon A du 2 février 2011 (FO 2011 N° 5) avec effet rétroactif au 24 janvier 2011 et A
 du 11 juin 2014 (FO 2014 N° 24) avec effet immédiat
-Teneur selon A du 2 février 2011 (FO 2011 N° 5) avec effet rétroactif au 24 janvier 2011
+Teneur selon A du 2 février 2011 (FO 2011 N° 5) avec effet rétroactif au 24 janvier 2011 et A
+er
+er
+du 1 décembre 2014 (FO 2014 N° 49) avec effet au 1 janvier 2015
 Abrogé par A du 2 février 2011 (FO 2011 N° 5) avec effet rétroactif au 24 janvier 2011
 Teneur selon A du 2 février 2011 (FO 2011 N° 5) avec effet rétroactif au 24 janvier 2011 et A
 du 11 juin 2014 (FO 2014 N° 24) avec effet immédiat
 
 132.07
+d) autorisation d’établissement .....................................................
+
+95.–
+
 e) prolongation de l'autorisation de séjour de courte durée, de
 séjour ou frontalière ..................................................................
 
