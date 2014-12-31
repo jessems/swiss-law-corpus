@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "923.1"
 title: "Kantonales Fischereigesetz"
 lang: "fr"
-version: "1999-01-01"
-source: "https://www.lexfind.ch/tolv/94938/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/94939/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18801"
 format: "pdf"
 ---
@@ -821,12 +821,10 @@ Le département ordonne la confiscation ou la dévolution à l'Etat lorsque
 l'infraction relève de sa compétence.
 
 Chapitre 8: Dispositions transitoires et finales
-Art. 67
-Fonds piscicole
-Un fonds piscicole destiné à favoriser la réalisation des buts de la présente loi
+Art. 67 1 Fonds piscicole
+Le fonds piscicole destiné à favoriser la réalisation des buts de la présente loi
 est alimenté notamment par le produit des confiscations et des dévolutions,
-ainsi que par les versements compensatoires. Ce fonds est géré par le
-Département des finances et porte intérêts.
+ainsi que par les versements compensatoires.
 Art. 68
 Droit transitoire
 1
@@ -870,6 +868,26 @@ Le président du Grand Conseil: Hermann Fux
 Les secrétaires: Florian Boisset, Herbert Marty
 1
 
+Entrée en vigueur le 1er janvier 1999.
+
+Intitulé et modifications
+Loi cantonale sur la pêche du 15 novembre
+1996
+1
+Modification du 12 mars 2014 (Décret
+concernant la première phase de l'examen des
+tâches et des structures de l'Etat du 12 mars
+2014 (ETS 1), chiff. 10)
+
 Powered by TCPDF (www.tcpdf.org)
 
-Entrée en vigueur le 1er janvier 1999.
+Publication
+
+Entrée en
+vigueur
+01.01.1999
+
+BO No 15/2014; BO
+No 41/2014
+
+01.01.2015
