@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "910.03"
 title: "LOI sur l'agriculture vaudoise"
 lang: "fr"
-version: "2014-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/b38313c4-e391-4026-a6f7-a82d5df41d7c/html"
+version: "2015-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/910.03?id=584fcfc3-b5e1-41b4-aae3-9cafb54147f1"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24253"
 format: "portal-html"
 ---
@@ -19,13 +19,13 @@ du 7 septembre 2010
 
 LE GRAND CONSEIL DU CANTON DE VAUD
 
-vu l'article 59 de la Constitution vaudoise du 14 avril 2003
+vu l'article 59 de la Constitution vaudoise du 14 avril 2003[^1]
 
-vu la loi fédérale du 29 avril 1998 sur l'agriculture[^1]
+vu la loi fédérale du 29 avril 1998 sur l'agriculture[^2]
 
-vu la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^2]
+vu la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^3]
 
-vu la loi fédérale du 22 juin 1979 sur l'aménagement du territoire[^3]
+vu la loi fédérale du 22 juin 1979 sur l'aménagement du territoire[^4]
 
 vu le projet de loi présenté par le Conseil d'Etat
 
@@ -39,7 +39,7 @@ décrète
 
 <sup>1</sup> La présente loi a pour but de maintenir et de promouvoir une production agricole vivrière et de qualité, rémunératrice, respectueuse de l'environnement et répondant aux besoins du marché et de la société. Elle s'inscrit dans le respect des principes de développement durable et de souveraineté alimentaire.
 
-<sup>2</sup> Elle règle dans le Canton de Vaud l'application de la loi fédérale sur l'agriculture[^1] et institue des dispositions propres au canton.
+<sup>2</sup> Elle règle dans le Canton de Vaud l'application de la loi fédérale sur l'agriculture[^2] et institue des dispositions propres au canton.
 
 ###### Art. 2 Objectifs
 
@@ -61,9 +61,9 @@ décrète
 - b. le traitement, le stockage et la vente des produits dans l'exploitation de production ;
 - c. l'exploitation de surfaces proches de leur état naturel.
 
-<sup>2</sup> Elle s'applique de manière restreinte et dans une mesure similaire à la loi fédérale sur l'agriculture[^1] , à l'horticulture productrice, à la pêche exercée à titre professionnel, à la pisciculture et à l'apiculture.
+<sup>2</sup> Elle s'applique de manière restreinte et dans une mesure similaire à la loi fédérale sur l'agriculture[^2] , à l'horticulture productrice, à la pêche exercée à titre professionnel, à la pisciculture et à l'apiculture.
 
-<sup>3</sup> Les législations spéciales, relatives à la viticulture[^4] et aux améliorations foncières[^5] , sont réservées.
+<sup>3</sup> Les législations spéciales, relatives à la viticulture[^5] et aux améliorations foncières[^6] , sont réservées.
 
 ###### Art. 4 Statut du conjoint non exploitant
 
@@ -83,11 +83,11 @@ décrète
 
 <sup>2</sup> Au moins une fois par législature, il présente un rapport sur cette politique et ses effets au Grand Conseil qui en prend acte.
 
-<sup>3</sup> Il peut conclure des conventions avec d'autres cantons, d'autres régions limitrophes ou transfrontalières, et adhérer à des organismes particuliers, publics ou privés. Il peut déléguer cette compétence au chef du département en charge de l'agriculture .
+<sup>3</sup> Il peut conclure des conventions avec d'autres cantons, d'autres régions limitrophes ou transfrontalières, et adhérer à des organismes particuliers, publics ou privés. Il peut déléguer cette compétence au chef du département en charge de l'agriculture[^7] .
 
 ###### Art. 7 Département en charge de l'agriculture
 
-<sup>1</sup> Le département en charge de l'agriculture (ci-après : le département) est l'autorité compétente en matière d'agriculture. Sauf disposition contraire, il accomplit les tâches qui lui sont attribuées par la présente loi et qui sont attribuées à l'autorité cantonale par le droit fédéral.
+<sup>1</sup> Le département en charge de l'agriculture (ci-après : le département)[^7] est l'autorité compétente en matière d'agriculture. Sauf disposition contraire, il accomplit les tâches qui lui sont attribuées par la présente loi et qui sont attribuées à l'autorité cantonale par le droit fédéral.
 
 <sup>2</sup> Il exerce ses compétences et tâches par l'intermédiaire du service en charge de l'agriculture (ci-après : le service), sous réserve des compétences attribuées au chef du département.
 
@@ -103,7 +103,7 @@ décrète
 
 ###### Art. 9 Collaboration et coordination
 
-<sup>1</sup> Dans les missions qui lui sont attribuées par la présente loi ou ses dispositions d'exécution, le département collabore avec les autres services de l'Etat, la Confédération, les cantons et les communes.
+<sup>1</sup> Dans les missions qui lui sont attribuées par la présente loi ou ses dispositions d'exécution[^8], le département collabore avec les autres services de l'Etat, la Confédération, les cantons et les communes.
 
 <sup>2</sup> Il coordonne les mesures et les aides fondées sur la présente loi avec les autorités en charge notamment des politiques de la formation professionnelle, de la santé publique et animale, de la viticulture, de la promotion économique, du développement régional, du logement et du tourisme, des améliorations foncières et de l'aménagement du territoire, de la nature et du paysage, ainsi que de l'environnement.
 
@@ -133,7 +133,7 @@ décrète
 
 ###### Art. 13 Formation professionnelle initiale et supérieure
 
-<sup>1</sup> Sous réserve de dispositions contraires de la présente loi, la formation initiale agricole et la formation supérieure agricole sont régies par la législation sur la formation professionnelle[^6] .
+<sup>1</sup> Sous réserve de dispositions contraires de la présente loi, la formation initiale agricole et la formation supérieure agricole sont régies par la législation sur la formation professionnelle[^9] .
 
 <sup>2</sup> Le Conseil d'Etat organise et peut soutenir par une aide financière les filières de formation supérieure pour les métiers de l'agriculture, notamment celle de la paysanne professionnelle.
 
@@ -169,7 +169,7 @@ décrète
 
 ###### Art. 16 Vulgarisation
 
-<sup>1</sup> En application de l'article 136, alinéa 2 LAgr[^1] , le département assure des prestations de formation continue et de vulgarisation utiles au développement de l'agriculture et de l'espace rural et qui permettent aux exploitations agricoles de s'adapter à l'évolution des conditions cadres.
+<sup>1</sup> En application de l'article 136, alinéa 2 LAgr[^2] , le département assure des prestations de formation continue et de vulgarisation utiles au développement de l'agriculture et de l'espace rural et qui permettent aux exploitations agricoles de s'adapter à l'évolution des conditions cadres.
 
 <sup>2</sup> La législation fédérale définit les bénéficiaires, les domaines d'activité et les prestations offertes.
 
@@ -234,7 +234,7 @@ décrète
 
 <sup>1</sup> Le Conseil d'Etat favorise la consommation de produits agricoles locaux dans les manifestations, organisées par ses services ou ayant bénéficié de subventions, ainsi que dans les établissements gérés par l'administration cantonale.
 
-<sup>2</sup> La législation en matière de marchés publics[^7] est réservée.
+<sup>2</sup> La législation en matière de marchés publics[^10] est réservée.
 
 ## Chapitre III Promotion et valorisation des produits
 
@@ -291,11 +291,21 @@ décrète
 
 ###### Art. 29 Projets de développement régional agricole
 
-<sup>1</sup> Le département peut soutenir par une aide financière et offrir des prestations de services lors de l'étude et de la phase de démarrage de projets de développement régional agricole au sens des articles 93, alinéa 1, lettre c) et 107, alinéa 1, lettre d) LAgr[^1] .
+<sup>1</sup> Le département peut soutenir par une aide financière et offrir des prestations de services lors de l'étude et de la phase de démarrage de projets de développement régional agricole au sens des articles 93, alinéa 1, lettre c) et 107, alinéa 1, lettre d) LAgr[^2] .
 
 <sup>2</sup> L'aide financière est fixée notamment en fonction de l'intervention de la Confédération et des critères du droit fédéral.
 
 <sup>3</sup> Le chef du département est compétent pour approuver les projets et signer les conventions avec la Confédération et les prestataires de services.
+
+###### Art. 29a Conversion des vergers[^11]
+
+<sup>1</sup> Le département peut soutenir par une aide individuelle les exploitants arboricoles pour les plantations fruitières visant la conversion du verger commercial aux conditions du marché et à l'évolution des conditions de production et environnementales.
+
+<sup>2</sup> L'aide financière est versée en une fois sur la base d'un forfait par espèce fruitière et à la surface nouvellement plantée sur territoire vaudois, aux conditions fixées par le Conseil d'Etat. Un montant maximal par exploitation peut être fixé en fonction des disponibilités budgétaires.
+
+<sup>3</sup> L'aide porte sur une surface minimale de 2'000 m<sup>2</sup>par exploitation et le demandeur doit être au bénéfice d'une formation arboricole spécialisée.
+
+<sup>4</sup> Dans les cinq ans après la date de plantation, le département peut exiger la restitution de l'aide en cas de cessation de production ou de défaut d'entretien majeur, cas de rigueur exclus.
 
 ### Section III Marchés agricoles
 
@@ -350,7 +360,7 @@ décrète
 
 <sup>4</sup> Le service est compétent pour percevoir les taxes auprès des assujettis.
 
-<sup>5</sup> Les décisions d'assujettissement peuvent être contestées par voie de réclamation au sens de la loi vaudoise sur la procédure administrative[^8] .
+<sup>5</sup> Les décisions d'assujettissement peuvent être contestées par voie de réclamation au sens de la loi vaudoise sur la procédure administrative[^12] .
 
 ###### Art. 36 Montant et modalités
 
@@ -415,7 +425,7 @@ décrète
 
 <sup>1</sup> L'Etat contribue au financement des besoins d'investissements et de trésorerie de l'agriculture par :
 
-- a. la gestion et l'octroi des aides fédérales et cantonales aux exploitations paysannes (art. 78ss LAgr) ;
+- a. la gestion et l'octroi des aides fédérales et cantonales aux exploitations paysannes (art. 78ss LAgr[^2]) ;
 - b. l'octroi et la gestion des crédits d'investissements fédéraux (art. 105ss LAgr) ;
 - c. l'établissement d'un régime cantonal de soutien à l'investissement rural ;
 - d. l'octroi des contributions aux améliorations structurelles (art. 93ss LAgr) dont dispose la loi sur les améliorations foncières ;
@@ -451,7 +461,7 @@ décrète
 
 <sup>2</sup> Le Conseil d'administration, en tant qu'organe commun, gère et administre ces établissements.
 
-###### Art. 44 Frais d'administration et de gestion[^9]
+###### Art. 44 Frais d'administration et de gestion[^13]
 
 <sup>1</sup> L'Etat couvre l'entier des frais d'administration et de gestion du FIA par une subvention.
 
@@ -469,7 +479,7 @@ décrète
 
 <sup>1</sup> La détermination des risques de perte, la constitution de provisions y afférentes, la gestion du contentieux et le recouvrement des créances du FIA, du FIR et de l'OVCA peuvent être confiés à une institution indépendante de mutualisation des risques.
 
-<sup>2</sup> Le FIA, le FIR et l'OVCA peuvent, avec d'autres institutions publiques de crédits, accepter de leurs débiteurs la constitution de garanties, mobilières ou immobilières, communes pour leurs créances. Les conditions ainsi que les relations entre les institutions créancières sont réglées entre elles par convention soumise à l'approbation du Conseil d'Etat. Les articles 73 et suivants de la loi fédérale sur le droit foncier rural sont réservés.
+<sup>2</sup> Le FIA, le FIR et l'OVCA peuvent, avec d'autres institutions publiques de crédits, accepter de leurs débiteurs la constitution de garanties, mobilières ou immobilières, communes pour leurs créances. Les conditions ainsi que les relations entre les institutions créancières sont réglées entre elles par convention soumise à l'approbation du Conseil d'Etat. Les articles 73 et suivants de la loi fédérale sur le droit foncier rural[^14] sont réservés.
 
 <sup>3</sup> Le Conseil d'Etat arrête les exigences en matière de garanties.
 
@@ -479,7 +489,7 @@ décrète
 
 <sup>1</sup> Dans le cadre de l'exécution des mesures fédérales, le Conseil d'administration est compétent pour :
 
-- a. octroyer, demander la restitution et révoquer l'aide aux exploitations paysannes (art. 79, 82 et 83 LAgr) ;
+- a. octroyer, demander la restitution et révoquer l'aide aux exploitations paysannes (art. 79, 82 et 83 LAgr[^2]) ;
 - b. octroyer, demander la restitution et révoquer les crédits d'investissements pour l'amélioration des structures (art. 91, al. 1, litt. b), 105 et 109 LAgr) ;
 - c. assurer la surveillance des crédits d'investissements en vertu de l'article 92 LAgr.
 
@@ -498,7 +508,7 @@ décrète
 - a. la reprise et l'acquisition d'entreprises agricoles ou d'immeubles complémentaires ;
 - b. les investissements des entreprises ou des groupements d'entreprises agricoles ;
 - c. les investissements des groupements d'entreprises, ou de personnes morales à prépondérance agricole regroupées en filières, pour le stockage, la transformation et la commercialisation collective des produits agricoles ;
-- d. l'aménagement d'infrastructures d'intérêt régional dans l'espace rural, dans le cadre de projets de développement régional agricole au sens de l'article 107, alinéa 1, lettre d) LAgr[^1] .
+- d. l'aménagement d'infrastructures d'intérêt régional dans l'espace rural, dans le cadre de projets de développement régional agricole au sens de l'article 107, alinéa 1, lettre d) LAgr[^2] .
 
 <sup>2</sup> Des prêts extraordinaires, ne dépassant pas 70% du coût total de l'investissement prévu, peuvent également être octroyés en vue de favoriser :
 
@@ -568,7 +578,7 @@ décrète
 
 ## Chapitre IV Office vaudois de cautionnement agricole
 
-###### Art. 55 Cautionnement agricole[^10]
+###### Art. 55 Cautionnement agricole[^15]
 
 <sup>1</sup> Le Grand Conseil octroie la garantie financière de l'Etat à l'OVCA.
 
@@ -584,7 +594,7 @@ décrète
 
 <sup>2</sup> Dans les limites de la législation fédérale, les organismes génétiquement modifiés sont exclus de la production des aliments et des végétaux.
 
-<sup>3</sup> Les aides individuelles du présent Titre ne sont octroyées que si les dispositions de la législation sur la protection des eaux[^11] , de l'environnement[^12] et des animaux[^13] applicables à l'agriculture sont respectées.
+<sup>3</sup> Les aides individuelles du présent Titre ne sont octroyées que si les dispositions de la législation sur la protection des eaux[^16] , de l'environnement[^17] et des animaux[^18] applicables à l'agriculture sont respectées.
 
 ## Chapitre I Agriculture respectueuse de l'environnement
 
@@ -657,7 +667,7 @@ décrète
 
 ###### Art. 65 Mesure de protection de la nature
 
-<sup>1</sup> Le département peut soutenir par l'octroi d'indemnités compensatoires les exploitants dont les biens-fonds sont en tout ou partie dignes de protection au sens de la législation sur la protection de la nature et du paysage et qui s'engagent par convention à les exploiter de façon appropriée.
+<sup>1</sup> Le département peut soutenir par l'octroi d'indemnités compensatoires les exploitants dont les biens-fonds sont en tout ou partie dignes de protection au sens de la législation sur la protection de la nature et du paysage[^19] et qui s'engagent par convention à les exploiter de façon appropriée.
 
 <sup>2</sup> Le Conseil d'Etat fixe le montant des indemnités en fonction de la surface et de la nature des biens-fonds, du rendement potentiel et des frais d'entretien.
 
@@ -695,7 +705,7 @@ décrète
 
 ###### Art. 71 Autorités et procédure
 
-<sup>1</sup> Le département est l'autorité cantonale compétente pour l'exécution de la législation fédérale sur la protection des végétaux sur l'ensemble du territoire vaudois.
+<sup>1</sup> Le département est l'autorité cantonale compétente pour l'exécution de la législation fédérale sur la protection des végétaux[^20] sur l'ensemble du territoire vaudois.
 
 <sup>2</sup> Il doit notamment :
 
@@ -709,7 +719,7 @@ décrète
 
 <sup>4</sup> Le Conseil d'Etat détermine les compétences respectives du département, des services et des communes, les modalités de la coordination avec les autres législations, la procédure, ainsi que les mesures de prévention ou de lutte.
 
-<sup>5</sup> Le Code rural et foncier[^14] est réservé.
+<sup>5</sup> Le Code rural et foncier[^21] est réservé.
 
 ## Chapitre II Gestion des risques naturels d'origine biologique
 
@@ -721,7 +731,7 @@ décrète
 
 ###### Art. 73 Exploitation des terres en friche
 
-<sup>1</sup> Le département délivre les autorisations au sens de l'article 71, alinéa 3 LAgr[^1] .
+<sup>1</sup> Le département délivre les autorisations au sens de l'article 71, alinéa 3 LAgr[^2] .
 
 <sup>2</sup> Le Conseil d'Etat fixe les conditions générales d'application, la procédure et les obligations des tiers intéressés.
 
@@ -753,13 +763,13 @@ décrète
 
 <sup>3</sup> En cas d'abandon de la formation, le boursier restitue le montant total octroyé. Un intérêt est perçu sur le solde encore dû après 5 ans.
 
-<sup>4</sup> La loi sur l'aide aux études et à la formation professionnelle[^15] s'applique par analogie.
+<sup>4</sup> La loi sur l'aide aux études et à la formation professionnelle[^22] s'applique par analogie.
 
 # Titre VIII Subventions
 
 ###### Art. 78 Types de subventions
 
-<sup>1</sup> Le département peut accorder des subventions, au sens de la loi sur les subventions[^16] , à des tiers :
+<sup>1</sup> Le département peut accorder des subventions, au sens de la loi sur les subventions[^23] , à des tiers :
 
 - a. sous forme d'indemnités, en compensation de l'accomplissement de tâches dont la présente loi prévoit la délégation ;
 - b. sous forme d'aides financières, lorsque la présente loi le prévoit expressément.
@@ -874,11 +884,11 @@ décrète
 - c. de contrôle ponctuel par sondage ;
 - d. d'analyses comparatives.
 
-<sup>3</sup> L'article 19 de la loi sur les subventions[^16] est applicable aux bénéficiaires directs et indirects de la subvention. Cas échéant, les bénéficiaires mettent en œuvre, dans la mesure décidée par l'autorité de contrôle, la récolte d'informations auprès de tiers.
+<sup>3</sup> L'article 19 de la loi sur les subventions[^23] est applicable aux bénéficiaires directs et indirects de la subvention. Cas échéant, les bénéficiaires mettent en œuvre, dans la mesure décidée par l'autorité de contrôle, la récolte d'informations auprès de tiers.
 
 ###### Art. 92 Sanctions
 
-<sup>1</sup> Le département décide, en application des articles 29 à 31 de la loi sur les subventions[^16] , à l'encontre des bénéficiaires directs ou indirects, de la suppression, de la réduction ou de la restitution des subventions octroyées en application de la présente loi.
+<sup>1</sup> Le département décide, en application des articles 29 à 31 de la loi sur les subventions[^23] , à l'encontre des bénéficiaires directs ou indirects, de la suppression, de la réduction ou de la restitution des subventions octroyées en application de la présente loi.
 
 <sup>2</sup> En cas de retrait ou de suppression de subventions fédérales, les subventions cantonales accordées de manière connexe et selon les mêmes critères sont retirées ou réduites dans la même mesure.
 
@@ -908,7 +918,7 @@ décrète
 
 ###### Art. 97 Sanctions pénales
 
-<sup>1</sup> Les contraventions aux prescriptions de la présente loi ou de ses règlements d'exécution sont punies de l'amende conformément à la loi sur les contraventions[^17] .
+<sup>1</sup> Les contraventions aux prescriptions de la présente loi ou de ses règlements d'exécution sont punies de l'amende conformément à la loi sur les contraventions[^24] .
 
 <sup>2</sup> Demeurent réservées les sanctions prévues par les législations spécifiques.
 
@@ -961,7 +971,7 @@ décrète
 
 ###### Art. 103 Régime transitoire pour les FIA et FIR
 
-<sup>1</sup> Les créances de la "Fondation d'investissement rural" consenties au titre de la participation cantonale au financement de l'aide aux exploitations paysannes, en vertu de l'article 9, alinéa 3 de la loi du 13 septembre 1976 sur les mesures de compensation liées à la création de zones agricoles[^18] , sont abandonnées dans leur intégralité en faveur du "Fonds d'investissements agricoles" (FIA/AEP) à l'entrée en vigueur de la présente loi.
+<sup>1</sup> Les créances de la "Fondation d'investissement rural" consenties au titre de la participation cantonale au financement de l'aide aux exploitations paysannes, en vertu de l'article 9, alinéa 3 de la loi du 13 septembre 1976 sur les mesures de compensation liées à la création de zones agricoles[^25] , sont abandonnées dans leur intégralité en faveur du "Fonds d'investissements agricoles" (FIA/AEP) à l'entrée en vigueur de la présente loi.
 
 <sup>2</sup> Les fonds cantonaux du FIA se composent d'un montant minimal de 10'812'528 francs pour l'aide aux exploitations paysannes, auquel s'ajoutent les montants constitués au titre de réserves ou de provisions pour couverture des pertes sur débiteurs à la date d'entrée en vigueur de la présente loi.
 
@@ -971,7 +981,7 @@ décrète
 
 ###### Art. 104 Fonds cantonaux arboricole et maraîcher
 
-<sup>1</sup> Le Fonds arboricole cantonal institué par la loi du 23 novembre 1964 sur l'arboriculture fruitière[^19] et le Fonds maraîcher cantonal institué par la loi du 18 novembre 1957 instituant un office central de la culture maraîchère[^20] sont portés au bilan de l'Etat en application de l'article 37.
+<sup>1</sup> Le Fonds arboricole cantonal institué par la loi du 23 novembre 1964 sur l'arboriculture fruitière[^26] et le Fonds maraîcher cantonal institué par la loi du 18 novembre 1957 instituant un office central de la culture maraîchère[^27] sont portés au bilan de l'Etat en application de l'article 37.
 
 <sup>2</sup> Le Conseil d'Etat règle dans un délai de 2 ans la reprise des droits et obligations de l'Office arboricole professionnel et de l'Office central vaudois de la culture maraîchère en vue de la cessation de leur statut public.
 
@@ -979,31 +989,32 @@ décrète
 
 <sup>1</sup> Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à l'article 84, alinéa 1, lettre a) de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
 
-[^1]: Loi fédérale du 29.04.1998 sur l’agriculture (RS 910.1)
-[^2]: Loi fédérale du 13.12.2002 sur la formation professionnelle (RS 412.10)
-[^3]: Loi fédérale du 22.06.1979 sur l'aménagement du territoire (RS 700)
-[^4]: Loi du 21.11.1973 sur la viticulture (BLV 916.125)
-[^5]: Loi du 29.11.1961 sur les améliorations foncières (BLV 913.11)
-[^6]: BLV 413
-[^7]: Voir la section BLV 726
-[^8]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
-[^9]: Historique: Modif. 1 du 10.12.2013 (Modification Al. 2; entrée en vigueur au 01.01.2014; Introduction Al. 2bis; entrée en vigueur au 01.01.2014)
-[^10]: Historique: Modif. 1 du 10.12.2013 (Modification Al. 2; entrée en vigueur au 01.01.2014)
-[^11]: Loi fédérale du 24.01.1991 sur la protection des eaux (RS 814.20)
-[^12]: Loi fédérale du 07.10.1983 sur la protection de l’environnement (RS 814.01)
-[^13]: Loi fédérale du 16.12.2005 sur la protection des animaux (RS 455)
-[^14]: Code rural et foncier du 08.12.1987 (BLV 211.41)
-[^15]: Loi du 01.07.2014 sur l'aide aux études et à la formation professionnelle (BLV 416.11)
-[^16]: Loi du 22.02.2005 sur les subventions (BLV 610.15)
-[^17]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
-[^18]: Loi du 13.09.1976 sur les mesures de compensation liées à la création de zones agricoles (BLV 700.21)
-[^19]: Loi du 23.11.1964 sur l’arboriculture fruitière (BLV 916.115)
-[^20]: Règlement du 20.05.1977 d'exécution de la loi du 18.11.1957 instituant un office central de la culture maraîchère (RSV 916.106.1). Abrogé par réglement du 15.12.2010 sur la promotion de l'économie agricole (RSV 910.11.1).
-[^21]: Loi fédérale du 04.10.1991 sur le droit foncier rural (RS 211.412.11)
-[^22]: Ordonnance du 28.02.2001 sur la protection des végétaux (RS 916.20)
-[^23]: Voir l'organigramme de l'Etat de Vaud
-[^24]: Loi fédérale du 01.07.1966 sur la protection de la nature et du paysage (RS 451)
-[^25]: Loi du 09.06.2009 sur la formation professionnelle (BLV 413.01)
-[^26]: Loi du 24.06.1996 sur les marchés publics (BLV 726.01)
-[^27]: Règlement du 15.12.2010 d'application de la loi sur l'agriculture vaudoise (BLV 910.03.1)
-[^28]: Constitution du Canton de Vaud du 14.04.2003 (BLV 101.01)
+[^1]: Constitution du Canton de Vaud du 14.04.2003 (BLV 101.01)
+[^2]: Loi fédérale du 29.04.1998 sur l’agriculture (RS 910.1)
+[^3]: Loi fédérale du 13.12.2002 sur la formation professionnelle (RS 412.10)
+[^4]: Loi fédérale du 22.06.1979 sur l'aménagement du territoire (RS 700)
+[^5]: Loi du 21.11.1973 sur la viticulture (BLV 916.125)
+[^6]: Loi du 29.11.1961 sur les améliorations foncières (BLV 913.11)
+[^7]: Voir l'organigramme de l'Etat de Vaud
+[^8]: Règlement du 15.12.2010 d'application de la loi sur l'agriculture vaudoise (BLV 910.03.1)
+[^9]: Loi du 09.06.2009 sur la formation professionnelle (BLV 413.01)
+[^10]: Loi du 24.06.1996 sur les marchés publics (BLV 726.01)
+[^11]: Historique: Modif. 2 du 09.12.2014 (Introduction Art. 29a; entrée en vigueur au 01.01.2015)
+[^12]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[^13]: Historique: Modif. 1 du 10.12.2013 (Modification Al. 2; entrée en vigueur au 01.01.2014; Introduction Al. 2bis; entrée en vigueur au 01.01.2014)
+[^14]: Loi fédérale du 04.10.1991 sur le droit foncier rural (RS 211.412.11)
+[^15]: Historique: Modif. 1 du 10.12.2013 (Modification Al. 2; entrée en vigueur au 01.01.2014)
+[^16]: Loi fédérale du 24.01.1991 sur la protection des eaux (RS 814.20)
+[^17]: Loi fédérale du 07.10.1983 sur la protection de l’environnement (RS 814.01)
+[^18]: Loi fédérale du 16.12.2005 sur la protection des animaux (RS 455)
+[^19]: Loi fédérale du 01.07.1966 sur la protection de la nature et du paysage (RS 451)
+[^20]: Ordonnance du 28.02.2001 sur la protection des végétaux (RS 916.20)
+[^21]: Code rural et foncier du 08.12.1987 (BLV 211.41)
+[^22]: Loi du 01.07.2014 sur l'aide aux études et à la formation professionnelle (BLV 416.11)
+[^23]: Loi du 22.02.2005 sur les subventions (BLV 610.15)
+[^24]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
+[^25]: Loi du 13.09.1976 sur les mesures de compensation liées à la création de zones agricoles (BLV 700.21)
+[^26]: Loi du 23.11.1964 sur l’arboriculture fruitière (BLV 916.115)
+[^27]: Règlement du 20.05.1977 d'exécution de la loi du 18.11.1957 instituant un office central de la culture maraîchère (RSV 916.106.1). Abrogé par réglement du 15.12.2010 sur la promotion de l'économie agricole (RSV 910.11.1).
+[^28]: BLV 413
+[^29]: Voir la section BLV 726
