@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "430.261.1"
 title: "Verordnung für die Wahl der Delegierten der Bernischen Lehrerversicherungskasse"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/116322/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/116331/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21230"
 format: "pdf"
 ---
@@ -17,7 +17,8 @@ für die Wahl der Delegierten der
 Bernischen Lehrerversicherungskasse (BLVK WV)
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 29 Absatz 4 und Artikel 46 Absatz 1 des Gesetzes vom 14. Dezember 2004 über die
-Bernische Lehrerversicherungskasse (BLVKG [BSG 430.261]),
+Bernische Lehrerversicherungskasse (BLVKG [Aufgehoben durch G vom 18. 5. 2014 über die kantonalen
+Pensionskassen; BSG 153.41]),
 auf Antrag der Erziehungsdirektion,
 beschliesst:
 1. Allgemeines
@@ -135,9 +136,9 @@ stattfinden. Vorbehalten bleibt Absatz 5. [Fassung vom 2. 5. 2012]
 die laufende Amtsdauer für den Wahlkreis beenden, in dem sie gewählt wurde. [Eingefügt am 2. 5. 2012]
 Art. 8
 Amtsdauer
-1 Die Amtsdauer der Delegierten (Artikel 29 Absatz 2 BLVKG [BSG 430.261]) beginnt jeweils am 1.
+1 Die Amtsdauer der Delegierten (Artikel 29 Absatz 2 BLVKG [Aufgehoben durch G vom 18. 5. 2014 über die
 
-August.
+kantonalen Pensionskassen; BSG 153.41]) beginnt jeweils am 1. August.
 2 Ersatzwahlen erfolgen für den Rest der Amtsdauer.
 
 1.4 Vorstand
@@ -426,7 +427,7 @@ Bern, 24. August 2005
 Im Namen des Regierungsrates
 Der Präsident: Annoni
 Der Staatsschreiber: Nuspliger
-Anhang 1 [Fassung vom 13. 11. 2013]
+Anhang 1 [Fassung vom 12. 11. 2014]
 Zu Artikel 1 Absatz 2
 Gemeinde
 
@@ -436,15 +437,7 @@ Belprahon
 
 Berner Jura
 
-Bévilard
-
-Berner Jura
-
 Champoz
-
-Berner Jura
-
-Châtelat
 
 Berner Jura
 
@@ -488,23 +481,11 @@ La Ferrière
 
 Berner Jura
 
-La Heutte
-
-Berner Jura
-
 La Neuveville
 
 Berner Jura
 
 Loveresse
-
-Berner Jura
-
-Malleray
-
-Berner Jura
-
-Monible
 
 Berner Jura
 
@@ -528,15 +509,15 @@ Perrefitte
 
 Berner Jura
 
-Péry
+Péry-La Heutte
+
+Berner Jura
+
+Petit-Val
 
 Berner Jura
 
 Plateau de Diesse
-
-Berner Jura
-
-Pontenet
 
 Berner Jura
 
@@ -592,15 +573,7 @@ Sonvilier
 
 Berner Jura
 
-Sornetan
-
-Berner Jura
-
 Sorvilier
-
-Berner Jura
-
-Souboz
 
 Berner Jura
 
@@ -609,6 +582,10 @@ Tavannes
 Berner Jura
 
 Tramelan
+
+Berner Jura
+
+Valbirse
 
 Berner Jura
 
@@ -1909,3 +1886,5 @@ BAG 12–41, in Kraft am 1. 7. 2012
 über die Regionalkonferenzen, BAG 13–98 (II.), in Kraft am 1. 1. 2014
 13.11.2013 V
 über die Regionalkonferenzen, BAG 13–101 (II.), in Kraft am 1. 1. 2014
+12.11.2014 V
+über die Regionalkonferenzen, BAG 14–111 (II.), in Kraft am 1. 1. 2015

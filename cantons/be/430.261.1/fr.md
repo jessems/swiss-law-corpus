@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "430.261.1"
 title: "Verordnung für die Wahl der Delegierten der Bernischen Lehrerversicherungskasse"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/116322/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/116331/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21230"
 format: "pdf"
 ---
@@ -423,7 +423,7 @@ Berne, le 24 août 2005
 Au nom du Conseil-exécutif,
 le président: Annoni
 le chancelier: Nuspliger
-Annexe [Teneur du 13. 11. 2013]
+Annexe [Teneur du 12. 11. 2014]
 à l'article 1, alinéa 2
 Commune
 
@@ -433,15 +433,7 @@ Belprahon
 
 Jura bernois
 
-Bévilard
-
-Jura bernois
-
 Champoz
-
-Jura bernois
-
-Châtelat
 
 Jura bernois
 
@@ -485,23 +477,11 @@ La Ferrière
 
 Jura bernois
 
-La Heutte
-
-Jura bernois
-
 La Neuveville
 
 Jura bernois
 
 Loveresse
-
-Jura bernois
-
-Malleray
-
-Jura bernois
-
-Monible
 
 Jura bernois
 
@@ -525,15 +505,15 @@ Perrefitte
 
 Jura bernois
 
-Péry
+Péry-La Heutte
+
+Jura bernois
+
+Petit-Val
 
 Jura bernois
 
 Plateau de Diesse
-
-Jura bernois
-
-Pontenet
 
 Jura bernois
 
@@ -589,15 +569,7 @@ Sonvilier
 
 Jura bernois
 
-Sornetan
-
-Jura bernois
-
 Sorvilier
-
-Jura bernois
-
-Souboz
 
 Jura bernois
 
@@ -606,6 +578,10 @@ Tavannes
 Jura bernois
 
 Tramelan
+
+Jura bernois
+
+Valbirse
 
 Jura bernois
 
@@ -1907,3 +1883,5 @@ ROB 12–104 (II.) O sur les conférences régionales (OCR); en vigueur dès le 
 ROB 13–98 (II.); O sur les conférences régionales (OCR); en vigueur dès le 1. 1. 2014
 13.11.2013 O
 ROB 13–101 (II.); O sur les conférences régionales (OCR); en vigueur dès le 1. 1. 2014
+12.11.2014 O
+ROB 14–111 (II.); O sur les conférences régionales (OCR); en vigueur dès le 1. 1. 2015
