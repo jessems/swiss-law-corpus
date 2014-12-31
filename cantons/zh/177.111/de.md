@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "177.111"
 title: "Vollzugsverordnung zum Personalgesetz"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/119842/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/119843/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21707"
 format: "pdf"
 ---
@@ -38,7 +38,7 @@ Mitarbeiterbeurteilung.
 3 Das Obergericht und das Verwaltungsgericht erlassen für ihre
 Bereiche entsprechende Richtlinien.36
 
-1. 1. 12 - 75
+1. 1. 15 - 87
 
 1
 
@@ -128,7 +128,7 @@ von ihr bezeichnete Stelle.
 3 Die Ausschreibung erfolgt in weiblicher und in männlicher oder
 in geschlechtsneutraler Form. Sie enthält gegebenenfalls Hinweise auf
 die Eignung der Stelle für Teilzeitbeschäftigung und für den beruflichen Wiedereinstieg.
-1. 1. 12 - 75
+1. 1. 15 - 87
 
 3
 
@@ -220,7 +220,7 @@ verkürzt werden.
 Kündigung ausschliesslich als Folge einer Neubesetzung der Anstellungs- oder Aufsichtsbehörde erfolgt.
 a.
 
-1. 1. 12 - 75
+1. 1. 15 - 87
 
 5
 
@@ -367,7 +367,7 @@ für das übrige Personal.
 Arbeitsverhältnisses ausbezahlt, sofern nicht an Stelle einer Abfindung
 eine Verlängerung des Anstellungsverhältnisses vereinbart wurde.
 
-1. 1. 12 - 75
+1. 1. 15 - 87
 
 7
 
@@ -443,7 +443,7 @@ mente, die sich mit Angestellten und deren Arbeitsverhältnis befassen. Grundsä
 a. Personalakten
 2 Zu den Personalakten gehören insbesondere
 a. der Personalbogen und andere Akten mit Personalien und Angaben über persönliche Verhältnisse,
-1. 1. 12 - 75
+1. 1. 15 - 87
 
 9
 
@@ -525,7 +525,7 @@ Aufbewahrungspflichten, für die Erteilung von Referenzauskünften
 oder im Zusammenhang mit Ansprüchen des oder der Angestellten
 aus dem Arbeitsverhältnis notwendig oder geeignet sind.
 
-1. 1. 12 - 75
+1. 1. 15 - 87
 
 11
 
@@ -604,7 +604,7 @@ A. Allgemeine Bestimmungen
 1: Administrative Funktionen,
 2: Technische und handwerkliche Funktionen,
 3: Funktionen der Justiz (ohne Rechtspflege) und der Polizei,
-1. 1. 12 - 75
+1. 1. 15 - 87
 
 13
 
@@ -697,7 +697,7 @@ muss vom Amt, Gericht oder Notariat schriftlich bewilligt werden.
 verhältnisses im Verlaufe eines Monats wird der Lohn nach den zum des Ein- und
 Lohn berechtigenden Tagen einschliesslich der Sonntage berechnet. Austritts
 
-1. 1. 12 - 75
+1. 1. 15 - 87
 
 15
 
@@ -796,7 +796,7 @@ Monate vor Fälligkeit erklären, ob die Auszahlung gewünscht wird.
 C. 13. Monatslohn
 § 50. Der 13. Monatslohn wird jeweils im Dezember ausgerichtet. Auszahlung
 
-1. 1. 12 - 75
+1. 1. 15 - 87
 
 17
 
@@ -892,7 +892,7 @@ kommen durch Lohnkürzung oder durch Anrechnung der Taggelder Unfall
 unter die Mindesthöhe gemäss dem massgebenden Bundesrecht und
 dem kantonalen Einführungsrecht fällt.
 
-1. 1. 12 - 75
+1. 1. 15 - 87
 
 19
 
@@ -988,7 +988,7 @@ an die Mittagsverpflegung, insbesondere an Lunch-Checks und die
 Vergünstigungen in Personalrestaurants.
 4 Wenn es im dienstlichen Interesse liegt, können Angestellte Drittpersonen einladen. Es werden die Gesamtkosten vergütet.
 
-1. 1. 12 - 75
+1. 1. 15 - 87
 
 21
 
@@ -1093,7 +1093,7 @@ Vom Beginn des Kalenderjahres an, in dem sie das
 60. Altersjahr vollenden
 6 Wochen
 
-1. 1. 12 - 75
+1. 1. 15 - 87
 
 23
 
@@ -1188,7 +1188,7 @@ der eigenen Partnerschaft
 
 3 Arbeitstage
 
-1. 1. 12 - 75
+1. 1. 15 - 87
 
 25
 
@@ -1344,7 +1344,7 @@ Sinne von Abs. 1 und 2 beschäftigt sind, berücksichtigen, soweit möglich, bei
 kursen werden pro Kalenderjahr höchstens 20 Arbeitstage Urlaub Tätigkeiten
 gewährt. Den Instruktorinnen und Instruktoren sowie für Einsätze in
 Ernstfällen wird die notwendige Zeit gewährt.
-1. 1. 12 - 75
+1. 1. 15 - 87
 
 27
 
@@ -1441,7 +1441,7 @@ Mutterschaftsurlaub angerechnet.
 Gesuch der Angestellten unter Wahrung des Urlaubsanspruches reduziert werden, soweit die dienstlichen Verhältnisse es zulassen.
 4 Der Mutter kann zusätzlich unbezahlter Urlaub gewährt werden.
 
-1. 1. 12 - 75
+1. 1. 15 - 87
 
 29
 
@@ -1533,7 +1533,7 @@ Dienstaussetzung; die Abklärung erfolgt innerhalb der ersten zwei
 Monate Abwesenheit,
 b. bei Feststellung einer möglicherweise länger dauernden Leistungseinbusse am Arbeitsplatz, die auf Krankheit oder Unfall zurückgeführt werden kann.
 
-1. 1. 12 - 75
+1. 1. 15 - 87
 
 31
 
@@ -1619,7 +1619,7 @@ e. die Durchführung einer vertrauensärztlichen Untersuchung verweigert oder ve
 Personalamt oder das zuständige oberste kantonale Gericht den Lohn
 fest.
 
-1. 1. 12 - 75
+1. 1. 15 - 87
 
 33
 
@@ -1703,7 +1703,7 @@ die beiden darauf folgenden Monate weiter ausgerichtet. Hätte ein
 befristetes Arbeitsverhältnis weniger lang gedauert, besteht der Anspruch in beiden Fällen nur bis zum Zeitpunkt der vorgesehenen Beendigung.30
 2 Für die Bemessung ist der volle Lohn, unabhängig von einer vorausgegangenen Kürzung, massgebend. Es besteht kein Anspruch auf Ausrichtung eines Dienstaltersgeschenkes.
 
-1. 1. 12 - 75
+1. 1. 15 - 87
 
 35
 
@@ -1797,7 +1797,7 @@ festgesetzt.
 Sonntage fallen, werden nicht nachgewährt. Die gleiche Regelung gilt
 sinngemäss für Ämter, in denen am Samstag oder Sonntag voll oder
 teilweise gearbeitet wird.
-1. 1. 12 - 75
+1. 1. 15 - 87
 
 37
 
@@ -1892,7 +1892,7 @@ werden.
 Gründen möglich, gilt Arbeitsleistung gemäss Abs. 1 und 2 nicht als
 Überzeit.
 4 Als Überzeit gilt in jedem Fall die durch die Vorgesetzten angeordnete Beanspruchung an dienstfreien Tagen.
-1. 1. 12 - 75
+1. 1. 15 - 87
 
 39
 
@@ -1968,8 +1968,8 @@ B. Nacht-, Sonntags-, Schicht- und Pikettdienst
 § 132. 1 Für sich aus dem Arbeitsverhältnis ergebende Arbeits- Vergütung
 leistungen in der Nacht zwischen 20.00 und 06.00 Uhr sowie an Sams- für Nacht-,
 und
-tagen und Sonntagen zwischen 06.00 und 20.00 Uhr wird eine Vergü- SonntagsSchichtdienst,
-tung von Fr. 5.25 pro Stunde ausgerichtet.20
+tagen und Sonntagen zwischen 06.00 und 20.00 Uhr wird eine Ver- SonntagsSchichtdienst,
+gütung von Fr. 5.75 pro Stunde ausgerichtet.38
 Zeitgutschrift
 2 Die Angestellten erhalten für einen Nachtdienst von mindestens
 acht Stunden zwischen 20.00 und 06.00 Uhr pro geleistete Stunde eine
@@ -1983,7 +1983,7 @@ unfreiwilligen Arbeitsverhinderungen zusammen mit dem Lohn weiter ausgerichtet.
 dazu ermächtigten Ämter, Gerichte und das Notariatsinspektorat können bei besondern dienstlichen Verhältnissen für Angestellte Pikettdienst anordnen.
 2 Pikettdienst ist entweder Präsenzzeit am Arbeitsort oder Bereitschaft ausserhalb desselben.
 
-1. 1. 12 - 75
+1. 1. 15 - 87
 
 41
 
@@ -1991,9 +1991,9 @@ dazu ermächtigten Ämter, Gerichte und das Notariatsinspektorat können bei bes
 
 Vollzugsverordnung zum Personalgesetz
 
-3 Pikettdienst gilt nicht als Arbeitszeit, wird jedoch mit Fr. 2.75 pro
-Stunde Präsenzdienst und mit Fr. 1.60 pro Stunde Bereitschaftsdienst
-vergütet. Dienstleistungen während der Pikettstellung gelten als angeordnete Überzeit, die auszugleichen oder zu vergüten ist.20
+3 Pikettdienst gilt nicht als Arbeitszeit, wird jedoch mit Fr. 3.00 pro
+Stunde Präsenzdienst und mit Fr. 1.75 pro Stunde Bereitschaftsdienst
+vergütet. Dienstleistungen während der Pikettstellung gelten als angeordnete Überzeit, die auszugleichen oder zu vergüten ist.38
 
 Besondere
 Verhältnisse
@@ -2069,7 +2069,7 @@ Arbeitszeugnis
 3 Im Übrigen bestimmen die Direktionen oder die von ihnen ermächtigten Ämter die Zuständigkeiten. Mit dem Ausstellen von Arbeitszeugnissen können insbesondere die Personaldienste beauftragt werden.
 4 Für das Personal der Rechtspflege bestimmen die obersten kantonalen Gerichte die Zuständigkeiten.
 
-1. 1. 12 - 75
+1. 1. 15 - 87
 
 43
 
@@ -2149,7 +2149,7 @@ dung im Eigentum des Kantons. Bei Computerprogrammen liegt das rechte
 Computerausschliessliche Verwendungsrecht beim Kanton. Die Direktion kann programmen
 den Angestellten die Auswertung oder das Verwendungsrecht überlassen.
 
-1. 1. 12 - 75
+1. 1. 15 - 87
 
 45
 
@@ -2229,7 +2229,7 @@ k. erledigt weitere ihm zugewiesene Aufgaben im Personalbereich.
 Direktionen erheben dazu Kennzahlen.
 2 Das Personalamt wertet die Kennzahlen zuhanden des Regierungsrates aus, erstattet diesem regelmässig Bericht und schlägt Massnahmen vor.
 
-1. 1. 12 - 75
+1. 1. 15 - 87
 
 47
 
@@ -2319,7 +2319,7 @@ des Hochbauamtes unterstellt. Das Hausdienstpersonal für alle Gebäude und Räu
 zuständigen Direktionen beziehungsweise Organen der Rechtspflege
 bezeichneten Vorgesetzten der betreffenden Dienststelle unterstellt.
 
-1. 1. 12 - 75
+1. 1. 15 - 87
 
 49
 
@@ -2413,7 +2413,7 @@ Bezirksverwaltung, einschliesslich Universität und Fachhochschulen, der Dienstj
 den Gerichten und Notariaten vor dem Inkrafttreten dieser Verordnung Bestand hatten, werden ungeachtet des Beschäftigungsgrades für
 die Berechnung der Dienstjahre mit berücksichtigt.
 
-1. 1. 12 - 75
+1. 1. 15 - 87
 
 51
 
@@ -2511,7 +2511,9 @@ In Kraft seit 1. Januar 2011.
 In Kraft seit 1. Dezember 2011.
 37 Fassung gemäss RRB vom 2. November 2011 (OS 66, 978; ABl 2011, 3236).
 In Kraft seit 1. Januar 2012.
-1. 1. 12 - 75
+38 Fassung gemäss RRB vom 10. Dezember 2014 (OS 69, 618; ABl 2014-12-19).
+In Kraft seit 1. Januar 2015.
+1. 1. 15 - 87
 
 53
 
@@ -2600,7 +2602,7 @@ Verwaltungsangestellte/r
 Waldarbeiter/in
 Weibel/in
 
-1. 1. 12 - 75
+1. 1. 15 - 87
 
 55
 
@@ -2697,7 +2699,7 @@ Tierpfleger/in
 Verwaltungssekretär/in
 Weibel/in
 
-1. 1. 12 - 75
+1. 1. 15 - 87
 
 57
 
@@ -2797,7 +2799,7 @@ Hauswirtschaftliche/r Betriebsleiter/in
 Hebamme
 Informatiker/in mbA
 Instruktor/in des Zivilschutzes
-1. 1. 12 - 75
+1. 1. 15 - 87
 
 59
 
@@ -2897,7 +2899,7 @@ Fachfrau/-mann Operationstechnik HF mbA
 Hauswirtschaftliche/r Betriebsleiter/in mbA
 Hebamme mbA
 Hebamme/Geburtshelfer FH
-1. 1. 12 - 75
+1. 1. 15 - 87
 
 61
 
@@ -2999,7 +3001,7 @@ Rechnungssekretär/in
 Revisor/in
 Sektorleiter/in
 Sozialarbeiter/in
-1. 1. 12 - 75
+1. 1. 15 - 87
 
 63
 
@@ -3099,7 +3101,7 @@ Logopäde/-pädin
 Notar/-Stellvertreter/in
 Oberassistent/in
 Organisator/in
-1. 1. 12 - 75
+1. 1. 15 - 87
 
 65
 
@@ -3199,7 +3201,7 @@ Wissenschaftliche/r Abteilungsleiter/in
 Wissenschaftliche/r Bibliothekar/in mbA
 Wissenschaftliche/r Mitarbeiter/in mbA
 
-1. 1. 12 - 75
+1. 1. 15 - 87
 
 67
 
@@ -3298,7 +3300,7 @@ Jugendanwalt/-anwältin
 Leitende/r Arzt/Ärztin
 Notariatsinspektor/in
 Oberarzt/-ärztin
-1. 1. 12 - 75
+1. 1. 15 - 87
 
 69
 
@@ -3357,7 +3359,7 @@ Kommandant/in (Oberst) des Polizeikorps
 Leitende/r Oberstaatsanwalt/-anwältin
 Staatsschreiber/in
 
-1. 1. 12 - 75
+1. 1. 15 - 87
 
 71
 
@@ -3938,7 +3940,7 @@ Beträge der Lohnklassen
 
 Vollzugsverordnung zum Personalgesetz
 
-1. 1. 12 - 75
+1. 1. 15 - 87
 
 177.111
 
