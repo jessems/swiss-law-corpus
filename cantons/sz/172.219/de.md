@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "172.219"
 title: "Verordnung über den Wechsel der zeitlichen Bemessung bei natürlichen Personen"
 lang: "de"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/85788/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/85790/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17444"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 172.219
 Verordnung über den Wechsel der zeitlichen Bemessung bei natürlichen
 1
-Personen (Übergangsverordnung; ÜbeV)
+Personen (Übergangsverordnung, ÜbeV)
 (Vom 19. Dezember 2000)
 
 Der Regierungsrat des Kantons Schwyz,
@@ -54,7 +54,7 @@ ausserordentlichen Einkünfte.
 Sind für die Jahressteuer mehrere ausserordentliche Einkünfte zusammenzurechnen, richtet sich die Steuerpflicht ausschliesslich nach den Verhältnissen
 am Ende des Jahres, wenn Abs. 1 keine einheitliche örtliche oder tarifarische
 Zuordnung ergibt.
-SRSZ 31.1.2001
+SRSZ 1.1.2015
 
 1
 
@@ -80,6 +80,7 @@ Bezug
 
 Der Bezug der separaten Jahressteuer obliegt der kantonalen Finanzverwaltung.
 Auf das Bezugsverfahren finden die Vorschriften für Sondersteuern der Verordnung über den Einzug der Steuern vom 21. Oktober 1968 sinngemäss Anwendung.
+
 2
 
 III. Ausserordentliche Aufwendungen (§ 241 StG)
@@ -179,6 +180,6 @@ SRSZ 172.200.
 Abl 2001 296.
 2
 
-SRSZ 31.1.2001
+SRSZ 1.1.2015
 
 3
