@@ -4,8 +4,8 @@ sr: "414.110.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/16"
 title: "Ordonnance du 19 novembre 2003 sur le domaine des écoles polytechniques fédérales (Ordonnance sur le domaine des EPF)"
 lang: "fr"
-version: "2013-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/16/20130701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-16-20130701-fr-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/16/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-16-20150101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur le domaine des écoles polytechniques fédérales
 414.110.3
 
 (Ordonnance sur le domaine des EPF)
-du 19 novembre 2003 (Etat le 1er juillet 2013)
+du 19 novembre 2003 (Etat le 1er janvier 2015)
 
 Le Conseil fédéral suisse,
 vu l’art. 39, al. 2, de la loi du 4 octobre 1991 sur les EPF1,
@@ -129,7 +129,7 @@ Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1e
 (RO 2013 1797).
 RS 172.220.113
 
-Domaine des EPF
+O sur le domaine des EPF
 
 Art. 4
 
@@ -293,7 +293,7 @@ Introduit par le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 
 (RO 2013 1797).
 RS 172.220.12
 
-Domaine des EPF
+O sur le domaine des EPF
 
 414.110.3
 
@@ -325,9 +325,11 @@ de la direction de leur école ou de leur établissement de recherche.
 Art. 918
 
 Section 4
-Art. 10
 
 Mandat de prestations et réalisation
+
+Art. 10
+
 Préparation du mandat de prestations
 (art. 33 loi sur les EPF)
 
@@ -369,7 +371,8 @@ Contrats d’objectifs et allocation des ressources
 
 ments de recherche pour des périodes de quatre ans sur la base des dispositions du
 mandat de prestations et du plafond de dépenses. Il prend en considération sa planification stratégique ainsi que les plans de développement approuvés des EPF et des
-établissements de recherche. Si aucun accord n’intervient, le Conseil des EPF tranche.
+établissements de recherche. Si aucun accord n’intervient, le Conseil des EPF
+tranche.
 2 Dans le cadre des contrats d’objectifs, les ressources sont allouées aux EPF et aux
 
 établissements de recherche sur la base du plafond de dépenses.
@@ -394,163 +397,34 @@ Rapport intermédiaire
 
 1 Le DEFR procède à une évaluation générale du mandat au milieu de la période de
 
-prestations sur la base d’évaluations et des rapports annuels. Dans ce cadre il mandate un groupe international d’experts indépendants à cet effet.
+prestations sur la base d’évaluations et des rapports de gestion du Conseil des EPF.19
+Dans ce cadre il mandate un groupe international d’experts indépendants à cet effet.
 2 Le rapport intermédiaire est pris en considération lors de l’élaboration du mandat
 
 de prestations de la période suivante.
 
 Section 5
 
-Finances du domaine des EPF
+…
 
-Art. 15
+Art. 15 à 1920
+Art. 19a21
 
-Budget et comptes
-(art. 35, al. 1, loi sur les EPF)
-
-1 Le Conseil des EPF établit le budget annuel consolidé du domaine des EPF ainsi
-
-que le comptes annuels consolidés.
-2 Le budget et les comptes sont soumis à l’approbation des Chambres fédérales en
-
-annexe du budget et du compte d’Etat de la Confédération.
+19
+20
+21
 
 6
 
-Domaine des EPF
+Nouvelle teneur selon l’art. 39 ch. 1 de l’O du 5 déc. 2014 sur les finances et la
+comptabilité du domaine des EPF, en vigueur depuis le 1er janv. 2015 (RO 2014 4579).
+Abrogés par l’art. 39 ch. 1 de l’O du 5 déc. 2014 sur les finances et la comptabilité du
+domaine des EPF, avec effet au 1er janv. 2015 (RO 2014 4579).
+Introduit par le ch. I de l’O du 31 janv. 2007 (RO 2007 355). Abrogé par l’art. 39 ch. 1 de
+l’O du 5 déc. 2014 sur les finances et la comptabilité du domaine des EPF, avec effet au
+1er janv. 2015 (RO 2014 4579).
 
-Art. 16
-
-414.110.3
-
-Présentation
-(art. 35, al. 1, loi sur les EPF)
-
-1 Les comptes annuels du domaine des EPF comprennent:
-
-a.
-
-le bilan;
-
-b.
-
-le compte de résultats;
-
-c.
-
-le compte d’investissement;
-
-d.
-
-le compte des flux de fonds;
-
-e.
-
-l’annexe.
-
-2 Le bilan comprend l’ensemble des actifs (actifs circulants, actifs immobilisés) et
-
-des passifs (fonds étrangers, fonds à affectation déterminée, fonds propres). Les
-comptes doivent être équilibrés à moyen terme.
-3 Le compte de résultats comprend les charges et les revenus de l’exercice. L’exercice court du 1er janvier au 31 décembre.
-4 Le
-
-compte d’investissement comprend les dépenses relatives à l’acquisition
-d’immobilisations ainsi que les revenus de la cession d’immobilisations.
-
-5 Le compte des flux de fonds renseigne sur les flux de trésorerie provenant des acti-
-
-vités courantes (cash flow), des activités d’investissement et des activités de financement.
-6 L’annexe présente les principes comptables, les engagements conditionnels ainsi
-
-que les participations à des personnes morales de droit public ou privé.
-Art. 17
-
-Prestations de services entre les institutions du domaine des EPF et
-les services fédéraux
-
-Les prestations des services fédéraux en faveur du domaine des EPF ainsi que les
-prestations des institutions du domaine des EPF en faveur d’autres unités de
-l’Administration fédérale sont facturées réciproquement.
-Art. 18
-
-Fonds de tiers
-(art. 34c loi sur les EPF)
-
-1 Tous les fonds ne provenant pas de la contribution financière de la Confédération
-
-sont réputés fonds de tiers.
-2 Le contrat de trésorerie entre l’Administration fédérale des finances et le domaine
-
-des EPF règle les intérêts sur les fonds de tiers.
-Art. 19
-
-Trésorerie et trafic des paiements
-(art. 40, al. 2, ch. 1, loi sur les EPF)
-
-1 La
-
-trésorerie du domaine des EPF est réglée dans un contrat conclu entre
-l’Administration fédérale des finances et le domaine des EPF.
-
-2 Le trafic des paiements du domaine des EPF se fait par l’intermédiaire de comptes
-
-ouverts auprès d’instituts financiers de droit privé ou public.
-7
-
-414.110.3
-Art. 19a19
-
-Haute école
-
-Gestion des risques
-
-1 Les EPF et les établissements de recherche procèdent à une gestion des risques.
-2 Le Conseil des EPF règle les principes de la gestion des risques dans des direc-
-
-tives. Il fixe en particulier:
-a.
-
-les objectifs de la politique de gestion des risques et les responsabilités lors
-de son application;
-
-b.
-
-la saisie des risques;
-
-c.
-
-l’évaluation des risques;
-
-d.
-
-la maîtrise et le financement des risques;
-
-e.
-
-le contrôle des risques.
-
-3 Les EPF et les établissements de recherche assument leurs risques eux-mêmes;
-
-l’al. 4 et les dispositions figurant dans des lois spéciales sont réservés.
-4 Si un dommage survenant dans les EPF ou dans les établissements de recherche
-
-met en péril l’accomplissement des tâches que la législation fédérale leur confie, le
-Conseil des EPF demande après avoir consulté l’Administration fédérale des finances (AFF) au DEFR à l’attention du Conseil fédéral:
-a.
-
-une modification du mandat de prestations (art. 33, al. 5, de la loi sur les
-EPF); ou
-
-b.
-
-une augmentation de la contribution financière de la Confédération et, si
-nécessaire, du plafond de dépenses (art. 34b de la loi sur les EPF).
-
-5 Le Conseil des EPF informe le Secrétariat général du DEFR et l’AFF des évolu-
-
-tions importantes de la situation des risques et des couvertures d’assurance dans les
-EPF et les établissements de recherche.
+O sur le domaine des EPF
 
 Section 6
 
@@ -559,6 +433,8 @@ Dispositions finales
 Art. 20
 
 Abrogation et modification du droit en vigueur
+
+414.110.3
 
 L’abrogation et la modification du droit en vigueur sont réglées en annexe.
 Art. 21
@@ -570,22 +446,8 @@ Dispositions transitoires
 domaine des EPF au 1er janvier 2005 et passent au patrimoine des EPF et des établissements de recherche.
 2 Les dispositions promulguées sur la base de l’ordonnance du 6 décembre 1999 sur
 
-le domaine des EPF20 restent en vigueur jusqu’à leur remplacement par de nouvelles
-
-19
-20
-
-8
-
-Introduit par le ch. I de l’O du 31 janv. 2007, en vigueur depuis le 1er fév. 2007
-(RO 2007 355).
-[RO 2000 198]
-
-Domaine des EPF
-
-414.110.3
-
-dispositions fondées sur la modification du 21 mars 200321 de la loi sur les EPF ou
+le domaine des EPF22 restent en vigueur jusqu’à leur remplacement par de nouvelles
+dispositions fondées sur la modification du 21 mars 200323 de la loi sur les EPF ou
 sur la présente ordonnance.
 3 Les dispositions de la législation sur les finances fédérales s’appliquent subsidiai-
 
@@ -597,11 +459,13 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2004.
 
-21
+22
+23
 
+[RO 2000 198]
 RO 2003 4265
 
-9
+7
 
 414.110.3
 
@@ -616,44 +480,44 @@ Sont abrogées:
 1.
 
 l’ordonnance du 6 décembre 1999 sur le domaine des écoles polytechniques
-fédérales22;
+fédérales24;
 
 2.
 
-l’ordonnance du 13 janvier 1993 sur les Ecoles polytechniques fédérales23;
+l’ordonnance du 13 janvier 1993 sur les Ecoles polytechniques fédérales25;
 
 3.
 
-l’ordonnance du 13 janvier 1993 concernant l’Institut fédéral pour l’aménagement, l’épuration et la protection des eaux24;
+l’ordonnance du 13 janvier 1993 concernant l’Institut fédéral pour l’aménagement, l’épuration et la protection des eaux26;
 
 4.
 
-l’ordonnance du 13 janvier 1993 concernant l’Institut Paul Scherrer25;
+l’ordonnance du 13 janvier 1993 concernant l’Institut Paul Scherrer27;
 
 5.
 
 l’ordonnance du 13 janvier 1993 concernant l’Institut fédéral de recherches
-sur la forêt, la neige et le paysage26;
+sur la forêt, la neige et le paysage28;
 
 6.
 
 l’ordonnance du 13 janvier 1993 concernant le Laboratoire fédéral d’essai
-des matériaux et de recherche27.
+des matériaux et de recherche29.
 
 II
 Les ordonnances suivantes sont modifiées comme suit:
 
-…28
+…30
 
-22
-23
 24
 25
 26
 27
 28
+29
+30
 
-10
+8
 
 [RO 2000 198, 2001 2197 annexe ch. II 5]
 [RO 1993 832, 1995 3852]
