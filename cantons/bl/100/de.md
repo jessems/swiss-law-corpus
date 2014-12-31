@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "100"
 title: "Verfassung des Kantons Basel-Landschaft"
 lang: "de"
-version: "2014-04-01"
-source: "https://www.lexfind.ch/tolv/15810/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/15817/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3696"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verfassung
 des Kantons Basel-Landschaft
-Vom 17. Mai 1984 (Stand 1. April 2014)
+Vom 17. Mai 1984 (Stand 1. Januar 2015)
 
 Das Baselbieter Volk, eingedenk seiner Verantwortung vor Gott für Mensch,
 Gemeinschaft und Umwelt, im Willen, Freiheit und Recht im Rahmen seiner
@@ -1560,6 +1560,8 @@ den Nachbarkantonen und dem benachbarten Ausland ausgearbeitet. Die Gemeinden wi
 Der Kanton stellt Vorschriften über die öffentlichen Sachen auf.
 2
 Er übt die Hoheit über Gewässer und Kantonsstrassen aus.
+3
+Der Kanton kann im Gesetz Parkierungserleichterungen für gewerblich genutzte Fahrzeuge vorsehen, die für alle Gemeinde- und Kantonsstrassen gelten; er regelt die Gebührenerhebung. *
 § 119
 Bau- und Vermessungswesen
 1
@@ -1584,9 +1586,6 @@ einer vielseitigen Wirtschaftsstruktur und die Vollbeschäftigung an.
 2
 Die Förderungsmassnahmen haben den Belangen der kleinen und mittleren
 Unternehmungen, der Landwirtschaft, der Raumordnung und des Umweltschutzes Rechnung zu tragen.
-3
-Der Kanton richtet die eigenen volkswirtschaftlich bedeutsamen Tätigkeiten
-auf die Ziele der kantonalen Wirtschafts- und Sozialpolitik aus.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 29.276
@@ -1595,8 +1594,11 @@ GS 29.276
 
 100
 
-4
+3
 
+Der Kanton richtet die eigenen volkswirtschaftlich bedeutsamen Tätigkeiten
+auf die Ziele der kantonalen Wirtschafts- und Sozialpolitik aus.
+4
 Der Kanton trifft Massnahmen, um die Regelungsdichte und die administrative Belastung für die kleinen und mittleren Unternehmen (KMU), insbesondere
 für die Kleinst- und Kleinunternehmen, so gering wie möglich zu halten. Das
 Nähere regelt das Gesetz. *
@@ -1638,12 +1640,7 @@ Wirtschaftspolizeiliche Vorschriften
 1
 Kanton und Gemeinden erlassen Vorschriften für eine geordnete Ausübung
 der wirtschaftlichen Tätigkeiten.
-§ 126
-Regalrechte
-1
-Dem Kanton stehen das Salzregal, das Bergregal und das Verfügungsrecht
-über das Grundwasser, den Gemeinden das Jagd- und das Fischereiregal zu.
-Bestehende Privatrechte bleiben vorbehalten.
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 29.276
@@ -1652,8 +1649,13 @@ GS 29.276
 
 100
 
+§ 126
+Regalrechte
+1
+Dem Kanton stehen das Salzregal, das Bergregal und das Verfügungsrecht
+über das Grundwasser, den Gemeinden das Jagd- und das Fischereiregal zu.
+Bestehende Privatrechte bleiben vorbehalten.
 2
-
 Die Regalien vermitteln die ausschliessliche Befugnis zur Betätigung und wirtschaftlichen Nutzung.
 3
 Kanton und Gemeinden können diese Befugnis selbst wahrnehmen oder Dritten übertragen.
@@ -1684,14 +1686,6 @@ Kanton und Gemeinden sorgen für eine auf die öffentlichen Aufgaben abgestimmte
 Alle Aufgaben und Ausgaben sind vor der entsprechenden Beschlussfassung
 und in der Folge periodisch auf ihre Notwendigkeit und Zweckmässigkeit sowie
 auf ihre finanziellen Auswirkungen und deren Tragbarkeit hin zu prüfen.
-§ 130
-Einnahmen
-1
-Kanton, Gemeinden und Zweckverbände erheben die zur Erfüllung ihrer Aufgaben notwendigen Abgaben.
-2
-Ihre Ausgaben werden ferner gedeckt durch:
-a.
-Erträgnisse des Vermögens;
 
 1) In der Volksabstimmung vom 6. Dezember 1992 angenommen; mit Bundesbeschluss vom 14. Dezember 1993 gewährleistet (GS 31.539).
 
@@ -1703,8 +1697,15 @@ GS 29.276
 
 100
 
+§ 130
+Einnahmen
+1
+Kanton, Gemeinden und Zweckverbände erheben die zur Erfüllung ihrer Aufgaben notwendigen Abgaben.
+2
+Ihre Ausgaben werden ferner gedeckt durch:
+a.
+Erträgnisse des Vermögens;
 b.
-
 Beiträge und Anteile an Einnahmen des Bundes und anderer öffentlicher
 Körperschaften, Unternehmungen und Einrichtungen;
 c.
@@ -1757,12 +1758,6 @@ Bei der Ausgestaltung der Steuern sind zu beachten:
 a.
 die Grundsätze der Allgemeinheit, der Solidarität und der wirtschaftlichen
 Leistungsfähigkeit,
-b.
-die Erhaltung des Leistungswillens des einzelnen,
-c.
-die Schranken der Eigentumsgarantie und die Gesamtbelastung der Steuerpflichtigen mit Abgaben,
-d.
-die Auswirkungen auf Wirtschaftsablauf und Wettbewerbsverhältnisse,
 * Änderungstabellen am Schluss des Erlasses
 
 GS 29.276
@@ -1771,8 +1766,14 @@ GS 29.276
 
 100
 
-e.
+b.
+c.
 
+die Erhaltung des Leistungswillens des einzelnen,
+die Schranken der Eigentumsgarantie und die Gesamtbelastung der Steuerpflichtigen mit Abgaben,
+d.
+die Auswirkungen auf Wirtschaftsablauf und Wettbewerbsverhältnisse,
+e.
 die Möglichkeit der Steuerflucht und der Verringerung des Steuersubstrates,
 f.
 die Gleichbehandlung juristischer Personen, ungeachtet ihrer Rechtsform,
@@ -1810,9 +1811,6 @@ Kirchen und Religionsgemeinschaften
 Die Evangelisch-reformierte, die Römisch-katholische und die Christkatholische Kirche werden als Landeskirchen anerkannt.
 2
 Sie sind öffentlichrechtliche Körperschaften mit eigener Rechtspersönlichkeit.
-3
-Andere Religionsgemeinschaften können die kantonale Anerkennung erlangen. Das Gesetz regelt Voraussetzungen, Inhalt und Verfahren.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 29.276
@@ -1821,6 +1819,9 @@ GS 29.276
 
 100
 
+3
+
+Andere Religionsgemeinschaften können die kantonale Anerkennung erlangen. Das Gesetz regelt Voraussetzungen, Inhalt und Verfahren.
 § 137
 Selbständigkeit der Landeskirchen
 1
@@ -1859,12 +1860,7 @@ Der Ertrag der von den juristischen Personen erhobenen kantonalen Kirchensteuern
 verteilt.
 3
 Der Kanton leistet Beiträge an die Landeskirchen nach Massgabe des Gesetzes.
-§ 141
-Rechtspflege
-1
-Die Landeskirchen richten eine Instanz zur Beurteilung streitiger Rechtsverhältnisse und Erlasse ein. Diese kann von Kirchengliedern und Kirchgemeinden angerufen werden.
-2
-Die Landeskirchen können den Kirchgemeinden die Einrichtung einer Vorinstanz gestatten oder vorschreiben.
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 29.276
@@ -1873,8 +1869,13 @@ GS 29.276
 
 100
 
+§ 141
+Rechtspflege
+1
+Die Landeskirchen richten eine Instanz zur Beurteilung streitiger Rechtsverhältnisse und Erlasse ein. Diese kann von Kirchengliedern und Kirchgemeinden angerufen werden.
+2
+Die Landeskirchen können den Kirchgemeinden die Einrichtung einer Vorinstanz gestatten oder vorschreiben.
 3
-
 Erlasse und letztinstanzliche Entscheide der Landeskirchen können durch Kirchenglieder und Kirchgemeinden beim Verwaltungsgericht angefochten werden.
 4
 Das Verwaltungsgericht überprüft die Übereinstimmung des angefochtenen
@@ -1908,6 +1909,15 @@ oder zeitlich gestaffelt, vorgelegt werden.
 4
 Wird ein Entwurf vom Volk abgelehnt, so hat der Verfassungsrat einen zweiten Entwurf vorzulegen. Wird auch dieser abgelehnt, so gilt die Totalrevision
 als gescheitert.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 29.276
+
+100
+
+36
+
 § 145
 Teilrevision
 1
@@ -1917,15 +1927,7 @@ Beschliesst der Landrat eine Teilrevision oder stimmt er einem Volks- oder
 Gemeindebegehren auf Teilrevision zu, so kann er diesen Beschluss dem Volk
 zur Abstimmung unterbreiten.
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 29.276
-
-100
-
-36
 10 Übergangsbestimmungen
-
 § 146
 Inkrafttreten
 1
@@ -1955,16 +1957,6 @@ Fakultatives Referendum
 1
 Wird ein Begehren auf Volksabstimmung nach altem Recht gestellt, so beträgt die Frist acht Wochen, auch wenn sie vor dem Inkrafttreten der neuen
 Verfassung zu laufen begonnen hat.
-§ 151
-Mitwirkung der Gemeinden
-1
-Bis zum Erlass gesetzlicher Bestimmungen gilt folgende Regelung:
-a.
-Gemeindebegehren gemäss § 49 Absatz 1 werden durch die Gemeindeversammlung bzw. durch den Einwohnerrat gestellt. Diese Beschlüsse
-unterstehen dem Referendum nicht.
-b.
-Das Recht der Gemeinden, gemäss § 49 Absatz 3 angehört zu werden,
-nimmt der Gemeinderat wahr.
 
 1) In der Volksabstimmung vom 4. November 1984 angenommen.
 2) Mit Bundesbeschluss vom 11. Juni 1986 gewährleistet, § 115 Absatz 2 Satz 2 jedoch unter dem Vorbehalt von Artikel 24quinquies der Bundesverfassung und der darauf beruhenden Bundesgesetzgebung (BBI 1986 II 681).
@@ -1979,6 +1971,16 @@ GS 29.276
 
 100
 
+§ 151
+Mitwirkung der Gemeinden
+1
+Bis zum Erlass gesetzlicher Bestimmungen gilt folgende Regelung:
+a.
+Gemeindebegehren gemäss § 49 Absatz 1 werden durch die Gemeindeversammlung bzw. durch den Einwohnerrat gestellt. Diese Beschlüsse
+unterstehen dem Referendum nicht.
+b.
+Das Recht der Gemeinden, gemäss § 49 Absatz 3 angehört zu werden,
+nimmt der Gemeinderat wahr.
 § 152
 Behörden und Beamte
 1
@@ -2011,13 +2013,23 @@ a.
 Leiterinnen und Leiter der Statthalterämter;
 b.
 Leiterin oder Leiter des besonderes Untersuchungsrichteramtes.
+
+1) GS 21.470, SGS 271
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 29.276
+
+38
+
+100
+
 § 157 * Amtsperiode des Verfahrensgerichts in Strafsachen
 1
 Die Amtsperiode 2010-2014 des Präsidiums und der übrigen Mitglieder des
 Verfahrensgerichts in Strafsachen endet, sobald sämtliche Rechtsmittelverfahren im Sinne von Artikel 453 Absatz 1 der Schweizerischen Strafprozessordnung2) abgeschlossen sind. Danach ist das Kantonsgericht, Abteilung Strafrecht, die Nachfolgebehörde des Verfahrensgerichts in Strafsachen, sofern das
 Bundesrecht nicht eine andere Zuständigkeit vorsieht.
 
-1) GS 21.470, SGS 271
 2) SR 312.0
 
 * Änderungstabellen am Schluss des Erlasses
@@ -2026,7 +2038,7 @@ GS 29.276
 
 100
 
-38
+39
 
 Änderungstabelle - Nach Beschluss
 Beschluss
@@ -2425,7 +2437,7 @@ GS 29.276
 
 100
 
-39
+40
 Beschluss
 
 Inkraft seit
@@ -2676,13 +2688,33 @@ eingefügt
 
 GS 2014.023
 
+13.02.2014
+
+01.01.2015
+
+§ 118 Abs. 3
+
+eingefügt
+
+GS 2014.059
+
+13.02.2014
+
+01.01.2015
+
+Anhang 1
+
+Name und Inhalt geändert
+
+GS 2014.059
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 29.276
 
 100
 
-40
+41
 
 Änderungstabelle - Nach Artikel
 Element
@@ -3081,7 +3113,7 @@ GS 29.276
 
 100
 
-41
+42
 Element
 
 Beschluss
@@ -3242,6 +3274,16 @@ eingefügt
 
 GS 2014.023
 
+§ 118 Abs. 3
+
+13.02.2014
+
+01.01.2015
+
+eingefügt
+
+GS 2014.059
+
 § 121 Abs. 4
 
 05.06.2005
@@ -3332,6 +3374,16 @@ eingefügt
 
 GS 37.112
 
+Anhang 1
+
+13.02.2014
+
+01.01.2015
+
+Name und Inhalt geändert
+
+GS 2014.059
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 29.276
@@ -3365,6 +3417,22 @@ GS-Nr.
 In Kraft seit
 
 Bemerkungen
+
+13.02.2014
+
+2014.059
+
+01.01.2015
+
+LRV 2013-198
+
+10.04.2014
+
+2014.098
+
+01.07.2015
+
+wg. Geschäftsführung Landrat
 
 05.09.2013
 
@@ -3500,6 +3568,7 @@ LRV 1998-143
 
 LRV 1998-103
 
+2
 11.06.1998
 
 33.498
@@ -3516,7 +3585,6 @@ LRV 1997-045
 
 LRV 1997-223
 
-2
 12.03.1998
 
 33.749
