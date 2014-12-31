@@ -1,322 +1,284 @@
 ---
 jurisdiction: "GR"
 number: "919.200"
-title: "Schulordnung für das landwirtschaftliche Bildungs- und Beratungszentrum Plantahof (LBBZ)"
+title: "Schulordnung für das landwirtschaftliche Bildungs- und Beratungszentrum Plantahof"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/40150/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/40155/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7789"
 format: "pdf"
 ---
 
 919.200
 
-Schulordnung für das landwirtschaftliche Bildungsund Beratungszentrum Plantahof (LBBZ)
-Gestützt auf Art. 36 des Landwirtschaftsgesetzes 1) und Art. 10 der Landwirtschaftsverordnung 2) des Kantons Graubünden
-Von der Regierung erlassen am 8. Oktober 2001
+Schulordnung für das landwirtschaftliche Bildungs- und
+Beratungszentrum Plantahof
+Vom 16. September 2014 (Stand 1. Januar 2015)
 
-I.
-
-Allgemeine Bestimmungen
-
+Gestützt auf Art. 36 Abs. 1 des Gesetzes über die Erhaltung und Förderung der
+Landwirtschaft1) und Art. 10 der Landwirtschaftsverordnung2)
+von der Regierung erlassen am 16. September 2014
 Art. 1
-Die Schule vermittelt unter besonderer Berücksichtigung der Bergland- Zweck
-wirtschaft und der Entwicklung des ländlichen Raums den Schülerinnen
-und Schülern eine Ausbildung, die sie befähigt, in ihrem Beruf oder in einer weiterführenden Ausbildung erfolgreich zu sein. Sie fördert die Persönlichkeitsbildung der Schülerinnen und Schüler und lehrt das ganzheitliche Denken.
+Zweck und Geltungsbereich
+1
+Die Schulordnung dient zur Sicherstellung eines geordneten Schulbetriebs.
+2
+Sie gilt für die Lernenden und die mit Aufgaben im Rahmen der landwirtschaftli chen Bildung betrauten Personen der landwirtschaftlichen Schule am landwirtschaftlichen Bildungs- und Beratungszentrum Plantahof (Plantahof).
 Art. 2
+Auftrag
 1
-Das landwirtschaftliche Bildungs- und Beratungszentrum bietet insbe- Bildungsangebot
-sondere die landwirtschaftliche Grundbildung an.
-2
-Als Ausbildungsgänge werden hauptsächlich angeboten:
-a) Handels-, Touristik- und Verwaltungskurs
-b) Betriebsleiterschule
-c) Berufsmaturität
+Der Plantahof vermittelt unter besonderer Berücksichtigung der Berglandwirtschaft
+und der Entwicklung des ländlichen Raums den Lernenden eine Ausbildung, die sie
+befähigt, in ihrem Beruf oder in einer weiterführenden Ausbildung erfolgreich zu
+sein. Er fördert die Persönlichkeit der Lernenden und lehrt das ganzheitliche Denken.
 Art. 3
-Die Schule nimmt bei der Gestaltung der Lehrpläne und im Erteilen des UnterrichtsUnterrichts angemessen Rücksicht auf die Dreisprachigkeit des Kantons. sprache
-Unterrichtssprache ist in der Regel das Deutsche.
+Bildungsangebot
+1
+Der Plantahof bietet im Rahmen der landwirtschaftlichen Grundbildung folgende
+Abschlüsse an:
+a)
+eidgenössisches Berufsattest als Agrarpraktikerin oder Agrarpraktiker;
+b)
+eidgenössisches Fähigkeitszeugnis als Landwirtin oder Landwirt.
+2
+Im Rahmen der höheren Berufsbildung werden insbesondere folgende berufsbegleitende Lehrgänge angeboten:
+a)
+die Betriebsleiterschule mit den Abschlüssen eidgenössischer Fachausweis
+und eidgenössisches Diplom;
+1)
+2)
+
+BR 910.000
+BR 910.050
+
+* Änderungstabellen am Schluss des Erlasses
+
+1
+
+919.200
+b)
+
+die Ausbildung zur Bäuerin mit eidgenössischem Fachausweis und eidgenössischem Diplom.
+3
+Der Plantahof kann mit Zustimmung des Departements für Volkswirtschaft und Soziales (Departement) weitere Bildungsangebote, auch zusammen mit anderen Schulen, führen.
 Art. 4
-1
-Der Unterricht der beruflichen Grundbildung ist unentgeltlich. Über die Kosten
-Kosten für Verpflegung und Unterkunft sowie über das Schulgeld anderer
-Ausbildungsgänge erlässt die Regierung ein besonderes Reglement 3).
-
-1) BR 910.000
-2) BR 910.050
-3) BR 919.300
-
-1.01.2009
-
-1
-
-919.200
-
-Schulordnung für das LBBZ Plantahof
-Den Schülerinnen und Schülern werden die Kosten für Exkursionen,
-Lehrmittel und Materialien in Rechnung gestellt.
-3
-Bei Wahl- und Freifächern sowie Fächern, die zu einem Spezialabschluss führen, kann eine Kostenbeteiligung verlangt werden.
-2
-
-Versicherungen
-
-Art. 5
-1
-Es ist Sache der Inhaber der elterlichen Sorge beziehungsweise der volljährigen Schülerinnen und Schüler, eine Versicherung gegen Unfälle während des Schulunterrichts, der Freizeit und der Ferien abzuschliessen.
-2
-Eine private Haftpflichtversicherung, die Schäden gegenüber der Schule
-und Dritten übernimmt, ist von allen Schülerinnen und Schülern abzuschliessen.
-
-Haftung
-
-Art. 6
-Die Schule haftet nicht für Eigentum und Besitz der Schülerinnen, Schüler
-und Kursteilnehmer.
-
-Aufsicht
-
-Art. 6a 1)
-Die Aufsicht über die landwirtschaftliche Schule Plantahof obliegt dem
-Departement.
-
-Organisation des
-Schulbetriebs
-
-Art. 7
-Die Direktion sorgt für eine zweckmässige Organisation des Schulbetriebs
-und erlässt die dazu nötigen Regelungen in schriftlicher Form.
-
-II.
-Schulleitung
-
-Leitung eines
-Ausbildungsgangs
-
-Klassenlehrerin
-oder
-Klassenlehrer
-
-Schulleitung
-
-Art. 8
-Die Schulleitung wird von der Bereichsleiterin oder dem Bereichsleiter
-„Bildung“ wahrgenommen.
-Art. 9
-Die einzelnen Ausbildungsgänge werden von einer Lehrkraft geführt, die
-durch die Direktion bestimmt wird.
-Art. 10
-1
-Die Leiterin oder der Leiter des Ausbildungsgangs ernennt für jede
-Klasse eine Klassenlehrerin oder einen Klassenlehrer.
-2
-Die Direktion legt die Aufgaben dieser Lehrkräfte fest.
-1) Einfügung gemäss Art. 1 Ziff. 21 der Verordnung betreffend die Übertragung
-
-von Befugnissen der Regierung auf die Departemente und Dienststellen, BR
-170.340; am 1. Januar 2009 in Kraft getreten.
-
-2
-
-1.01.2009
-
-Schulordnung für das LBBZ Plantahof
-
-919.200
-
-Art. 11
-Die Schulleitung sowie die Leiterin oder der Leiter und die Hauptlehrerin- Lehrernen und die Hauptlehrer des jeweiligen Ausbildungsgangs bilden die Leh- konferenzen
-rerkonferenz. Ihr steht die Leiterin oder der Leiter des jeweiligen Ausbildungsgangs vor.
-
-III.
-
-Eintritt und Austritt
-
-Art. 12
-1
-Die Direktion legt die Aufnahmebedingungen fest, soweit keine überge- Einritt
-ordneten Aufnahmeregelungen bestehen.
-2
-Die Schulleitung entscheidet über die Zulassung.
-Art. 13
-1
-Wer vorzeitig aus der Schule austreten will, hat eine schriftliche Erklä- Austritt
-rung der gesetzlichen Vertreter beizubringen. Volljährige Schülerinnen
-und Schüler unterzeichnen die schriftliche Erklärung selber.
-2
-Die Schule kann ein allfällig zu leistendes Schulgeld für das angefangene Semester voll in Rechnung stellen.
-3
-Für unvollständig besuchte Ausbildungsgänge wird in der Regel kein
-Zeugnis ausgestellt.
-
-IV.
-
-Schulbesuch
-
-Art. 14
-Die Schülerinnen und Schüler sind verpflichtet, sämtliche Unterrichts- Anwesenheit
-stunden und Veranstaltungen zu besuchen, die von der Schule als Pflichtoder Wahlpflichtfächer angeboten werden.
-Art. 15
-Auf begründetes Gesuch hin entscheidet die Schulleitung über eine Dis- Dispens
-pensation. Diese kann mit Bedingungen und Auflagen verknüpft sein.
-Eine Dispensation gibt keinen Anspruch auf Rückerstattung von Verpflegungs-, Unterkunfts- oder eines allenfalls geleisteten Schuldgelds.
-Art. 16
-Mittels Eintrag im Absenzenbüchlein begründet die Schülerin oder der Absenzen
-Schüler die Abwesenheit. Absenzen bis zu einem halben Tag visiert die
-Klassenlehrerin oder der Klassenlehrer, längere die Leiterin oder der Leiter des Ausbildungsgangs.
-
-1.01.2009
-
-3
-
-919.200
-
-Schulordnung für das LBBZ Plantahof
-
-V.
 Internat
+1
+Die Ausbildung kann im Internat, im Halbinternat oder im Externat besucht werden.
+2
+Beim Eintritt ins Internat ist eine Kaution zu leisten. Sie dient zur Verrechnung von
+Forderungen des Kantons aus Verlusten überlassener Sachen wie Schlüssel sowie
+aus Beschädigungen im Internat.
+Art. 5
+Kosten
+1
+Der Unterricht der beruflichen Grundbildung und die diesbezüglich durchgeführten
+Prüfungen sind unentgeltlich. In der höheren Berufsbildung tragen die Lernenden
+das Schuldgeld und die Prüfungsgebühren.
+2
+Die Kosten für Verpflegung und Unterkunft sowie für Exkursionen, Lehrmittel und
+Materialien tragen die Lernenden.
+3
+Bei Wahl- und Freifächern sowie Fächern oder Modulen, die zu einem Spezialabschluss führen, kann eine Kostenbeteiligung der Lernenden vorgesehen werden.
+Art. 6
+Führung der Schule
+1
+Die strategische Führung der Schule obliegt der Direktion des Plantahofs.
+2
+Die Direktion ernennt eine Schulleitung, welcher die operative, betriebliche und
+pädagogische Führung der Schule obliegt. Die Schulleitung erlässt die dazu notwendigen Reglemente wie beispielsweise die Hausordnung.
+Art. 7
+Lehrpersonen
+1
+Die Schulleitung umschreibt die Aufgaben der Lehrpersonen.
+2
+Sie bezeichnet die Lehrpersonen, welche die einzelnen Lehrgänge führen und in
+diesen unterrichten.
+3
+Sie bestimmt für jede Klasse eine Klassenlehrperson sowie die Internatsleitung.
+Art. 8
+Lehrerkonferenzen
+1
+Für jeden Lehrgang besteht eine Lehrerkonferenz.
+2
+Die den Lehrgang führende Lehrperson, die Klassenlehrpersonen dieses Lehrgangs
+sowie die Schulleitung bilden die jeweilige Lehrerkonferenz. Die Schulleitung kann
+weitere Lehrpersonen des Lehrgangs einbeziehen.
+3
+Die den Lehrgang führende Lehrperson hat den Vorsitz.
+2
 
-Leitung
-
-Art. 17
-Mit der Schule wird ein Internat geführt. Die Ausbildung kann im Internat, Halbinternat oder Externat besucht werden.
-Art. 18
-Die Direktion bestimmt die Internatsleitung.
-
-VI.
+919.200
+Art. 9
+Zulassung
+1
+Die Schulleitung erlässt im Rahmen der übergeordneten Bestimmungen ein Reglement über die Zulassung zu den einzelnen Lehrgängen.
+2
+Sie entscheidet über die Zulassung.
+Art. 10
 Promotion
-
+1
+Die Lehrerkonferenz des entsprechenden Lehrgangs entscheidet aufgrund der Leistungen anhand der übergeordneten Promotionsbestimmungen über die Promotion.
+Art. 11
 Zeugnisse
+1
+Das Zeugnis bewertet die Leistungen und Kompetenzen der Lernenden.
+2
+In der Grundbildung dient es zudem der Orientierung der gesetzlichen Vertretung
+sowie der Berufsbildnerinnen und -bildner.
+Art. 12
+Anwesenheitspflicht
+1
+Die Lernenden der Grundbildung haben sämtliche Unterrichtsstunden und Veranstaltungen der Pflicht- und Wahlpflichtfächer zu besuchen.
+2
+Für die Lehrgänge der höheren Berufsbildung erlässt die Schulleitung ein Reglement über die Anwesenheitspflicht.
+Art. 13
+Dispensation
+1
+Dispensationsgesuche sind schriftlich und begründet bei der Schulleitung einzureichen. Gesuche von nicht volljährigen Lernenden bedürfen der schriftlichen Bestätigung der gesetzlichen Vertretung oder der Berufsbildnerin beziehungsweise des Berufsbildners.
+2
+Die Schulleitung entscheidet über eine Dispensation.
+3
+Eine Dispensation gibt keinen Anspruch auf Rückerstattung der Kosten für Verpflegung und Unterkunft oder des Schulgelds.
+Art. 14
+Austritt ausserhalb der Grundbildung
+1
+Wer während eines Lehrgangs aus der Schule austreten will, hat dies schriftlich zu
+erklären. Nicht volljährige Lernende haben der Erklärung eine schriftliche Bestätigung der gesetzlichen Vertretung beizulegen.
+2
+Schulgelder und Kostenbeteiligungen können für das angefangene Semester oder
+Modul voll in Rechnung gestellt werden. Es besteht kein Anspruch auf Rückerstattung bereits geleisteter Schulgelder oder Kostenbeteiligungen für das angefangene
+Semester oder Modul.
+3
+Für unvollständig besuchte Lehrgänge wird grundsätzlich kein Zeugnis ausgestellt.
 
-Prüfungsgebühren
+3
 
+919.200
+Art. 15
 Suchtmittel
+1
+Der Konsum von Drogen sowie das Rauchen sind auf dem ganzen Schulareal verboten.
+2
+Der Konsum von Alkohol ist für Lernende der Grundbildung auf dem ganzen
+Schulareal verboten.
+3
+Die Schulleitung kann betreffend Alkoholkonsum Ausnahmen gestatten, insbesondere für Feierlichkeiten oder Anlässe.
+Art. 16
+Schuldisziplin
+1
+Das Verhalten in der Schule, auf Exkursionen und auf dem Schulareal ist von Anstand, Gerechtigkeit, Ehrlichkeit, Kollegialität, Toleranz und gegenseitiger Achtung
+geprägt.
+2
+Die Lernenden haben die Schulordnung und die Reglemente der Schulleitung zu
+befolgen. Ebenso ist den Anordnungen der Lehrpersonen, der Internats- und Schulleitung sowie der Mitarbeitenden des Betriebsunterhalts Folge zu leisten.
+3
+Die Lernenden tragen Sorge zu Schuleinrichtungen und -material sowie zur Umwelt.
+Art. 17
 
+Sanktionen
+1. Erzieherische Massnahmen
+1
+Verstösse gegen die Schuldisziplin können mit Wegweisung aus dem Unterricht,
+schriftlicher Verwarnung oder Strafarbeit bis zu einem halben Tag geahndet werden.
+2
+Als Strafarbeit werden die Lernenden am Plantahof in einer Weise beschäftigt, die
+ihrer Bildung oder Erziehung förderlich ist.
+Art. 18
+2. Ausschluss
+1
+Ein Ausschluss aus der Schule oder dem Internat wird verfügt oder angedroht,
+wenn eine Lernende oder ein Lernender:
+a)
+mehrfach oder in schwerer Weise gegen die Schuldisziplin verstösst;
+b)
+die Schülergemeinschaft oder Lernende gefährdet;
+c)
+Schuleinrichtungen oder Schulmaterial vorsätzlich beschädigt;
+d)
+illegale Drogen konsumiert, besitzt oder damit handelt;
+e)
+Gegenstände der Schule oder von Lernenden stiehlt.
+2
+Ein Ausschluss aus dem Internat kann auch befristet erfolgen.
+3
+Bei angedrohtem Ausschluss und erneutem Verstoss gemäss Absatz 1 wird der
+Ausschluss angeordnet.
+Art. 19
+3. Zuständigkeit
+1
+Für die Anordnung und die Androhung von Ausschlüssen aus der Schule ist das
+Departement zuständig, für die Anordnung und die Androhung von Ausschlüssen
+aus dem Internat die Direktion.
 4
 
-Promotion und Zeugnis
-
-Art. 19
-Die Lehrerkonferenz des entsprechendne Ausbildungsgangs entscheidet
-aufgrund der Leistungen über die Promotion. Das Nähere regeln die jeweiligen Promotionsreglemente.
-Art. 20
-1
-Das Zeugnis bewertet die Leistungen und Kompetenzen der Schülerinnen und Schüler. Es dient der Orientierung von Eltern, Schülerinnen,
-Schülern und der Lehrmeister.
-2
-Die gesetzlichen Vertreter werden nur informiert, wenn die Schülerin
-oder der Schüler minderjährig ist oder der Schulleitung eine schriftliche
-Ermächtigung dazu erteilt hat.
-3
-Das Zeugnis ist von der gesetzlich dazu befugten Person zu unterschreiben. Es können Zwischenberichte abgegeben werden.
-Art. 21
-Für die Prüfungen in der Grundbildung werden keine Gebühren erhoben.
-Für alle anderen Prüfungen richtet sich der Tarif nach den jeweiligen Prüfungsreglementen.
-
-VII.
-Verhaltensregeln
-
-Internat
-
-Verhalten in der Schule und auf dem Schulareal
-
-Art. 22
-1
-Das Verhalten in der Schule und auf dem Schulareal soll von Fairness,
-Toleranz und gegenseitiger Achtung geprägt sein. Die Schülerinnen und
-Schüler sind verpflichtet, Weisungen der Schulleitung, der Lehrer- und
-Mitarbeiterschaft zu befolgen.
-Art. 23
-1
-Es ist auf dem gesamten Plantahofareal verboten, Alkohol zu geniessen
-und zu rauchen. Die Direktion kann Ausnahmen gestatten.
-1.01.2009
-
-Schulordnung für das LBBZ Plantahof
-
 919.200
-
-Art. 24
-Die Schülerinnen und Schüler haben am Anfang des Semesters ein Haft- Haftgeld
-geld zu hinterlegen. Die Kosten für allfällige Verluste von Schlüsseln und
-Beschädigungen im Internat können vom Haftgeld in Abzug gebracht
-werden.
-
-VIII. Strafen und andere Massnahmen
-Art. 25
-1
-Verstossen Schülerinnen oder Schüler gegen die Schulordnung oder de- Strafen
-ren ausführende Erlasse oder missachten sie Weisungen der Direktion, der
-Schulleitung, oder der Lehrer- und Mitarbeiterschaft, werden sie mit Verweis oder Strafarbeit bestraft.
 2
-Bei der Strafarbeit sind die Schülerinnen und Schüler sinnvoll zu beschäftigen.
-Art. 26
-1
-Der Ausschluss aus der Schule oder dem Internat kann angedroht (Ulti- Massnahmen
-matum) oder verfügt werden, wenn eine Schülerin oder ein Schüler:
-a) in schwerer Weise gegen die Schulordnung, die Hausordnung oder
-die Schuldisziplin verstösst;
-b) die Schulgemeinschaft oder einzelne Schüler gefährdet;
-c) Schuleinrichtungen und Schulmaterial böswillig beschädigt;
-d) illegale oder harte Drogen konsumiert, besitzt oder damit handelt;
-e) Gegenstände der Schule oder von Mitschülerinnen und Mitschülern
-gestohlen hat.
-2
-Ein Ausschluss aus dem Internat kann auch befristet verfügt werden.
-Art. 27
-Werden eine Schülerin oder ein Schüler trotz Androhung des Ausschlusses Folgen des
-Ultimatums
-nochmals straffällig, erfolgt der Antrag auf Ausschluss.
-Art. 28
-1
-Strafen werden von der Schulleitung oder der Lehrerschaft gefällt. Die Kompetenzen
-Lehrerinnen oder Lehrer dürfen Strafarbeit bis zu zwei Stunden, die
-Schul- oder Internatsleitung längere Strafarbeiten aussprechen.
-2
-Ein Ultimatum und der Ausschluss vom Internat werden von der Direktorin oder vom Direktor verfügt.
-3
-Über den Ausschluss von der Schule befindet das Departement. Der Antrag ist von der Direktion zu stellen.
 
-1.01.2009
+Erzieherische Massnahmen können von der Schul- und Internatsleitung ergriffen
+werden. Lehrpersonen dürfen Wegweisungen aus dem Unterricht sowie Strafarbeiten für die Dauer von bis zu zwei Stunden anordnen.
+Art. 20
+Rechtspflege
+1
+Entscheide der Direktion, der Schulleitung oder der Lehrerkonferenz können innert
+30 Tagen mit Beschwerde an das Departement weitergezogen werden.
+2
+Gegen Entscheide über erzieherische Massnahmen kann innert fünf Tagen Einsprache bei der Direktion erhoben werden. Diese entscheidet endgültig.
+Art. 21
+Aussprache
+1
+Lernende, gegen welche Massnahmen erlassen werden, können eine persönliche
+Aussprache mit der Klassenlehrperson, der Schulleitung oder der Direktion verlangen.
+Art. 22
+Aufhebung bisherigen Rechts, Inkrafttreten
+1
+Die Schulordnung für das landwirtschaftliche Bildungs- und Beratungszentrum
+Plantahof (LBBZ) vom 8. Oktober 20011) wird aufgehoben.
+2
+Diese Schulordnung tritt am 1. Januar 2015 in Kraft.
+
+1)
+
+AGS 2001, 3394 und AGS 2008, 4366
 
 5
 
 919.200
 
-Schulordnung für das LBBZ Plantahof
-
-Rechtliches
-Gehör
-
-Art. 29
-Schülerinnen oder Schüler, die bestraft werden, können eine persönliche
-Aussprache mit der Klassenlehrerin oder dem Klassenlehrer, der Schulleitung oder mit der Direktorin oder dem Direktor verlangen.
-
-Mitteilung
-
-Rechtsmittel
-
-Art. 30
-Verweis, Ultimatum und Ausschluss müssen schriftlich unter Angabe der
-Weiterzugsmöglichkeiten mitgeteilt werden. Bei minderjährigen Schülerinnen und Schülern erfolgt die Meldung auch an den gesetzlichen Vertreter und die Lehrmeisterin oder den Lehrmeister.
-Art. 31
-1
-Gegen verfügte Strafen kann innert 10 Tagen Beschwerde bei der Direktorin oder beim Direktor eingelegt werden.
-2
-Gegen Verfügungen oder Entscheide der Direktorin oder des Direktors
-kann innert 10 Tagen beim Departement Beschwerde geführt werden.
-
-IX.
-In-Kraft-Treten,
-Aufhebung
-bisherigen Rechts
-
-In-Kraft-Treten
-
-Art. 32
-Diese Schuldordnung tritt am 1. November 2001 in Kraft und ersetzt diejenige vom 11. Juli 1977 1).
-
-1) AGS 1977, 192; AGS 1985, 1417 und AGS 1993, 2739
+Änderungstabelle - Nach Beschluss
+Beschluss
+16.09.2014
 
 6
 
-1.01.2009
+Inkrafttreten
+01.01.2015
+
+Element
+Erlass
+
+Änderung
+Erstfassung
+
+AGS Fundstelle
+-
+
+919.200
+
+Änderungstabelle - Nach Artikel
+Element
+Erlass
+
+Beschluss
+16.09.2014
+
+Inkrafttreten
+01.01.2015
+
+Änderung
+Erstfassung
+
+AGS Fundstelle
+-
+
+7
