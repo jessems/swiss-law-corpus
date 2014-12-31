@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "850.110"
 title: "Verordnung über die amtlichen Schätzungen"
 lang: "rm"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/41104/rm"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/41110/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7874"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 850.110
 
 Ordinaziun davart las stimaziuns uffizialas (OSU)
-dals 19-12-2006 (versiun dals 01-01-2012)
+dals 19-12-2006 (versiun dals 01-01-2015)
 
 sa basond sin l'art. 4 da la lescha davart las stimaziuns uffizialas 1)
 relaschada da la regenza ils 19 da december 2006
@@ -194,16 +194,20 @@ experts.
 Art. 9
 Introducziun
 1
-Las proprietarias ed ils proprietaris, l'institut d'assicuranza d'edifizis 1) e las
-autoritads chantunalas da taglia pon pretender da tut temp en scrit sin agens custs ina
-stimaziun nova dal bain immobigliar, e quai tar il district da stimaziun cumpetent.
+Las proprietarias ed ils proprietaris, l'assicuranza d'edifizis dal Grischun e las
+autoritads chantunalas e communalas da taglia pon pretender da tut temp en scrit sin
+agens custs ina stimaziun nova dal bain immobigliar, e quai tar il district da
+stimaziun cumpetent. *
 2
 Sche la proprietaria u sch'il proprietari tralascha da dumandar la stimaziun per ses
 edifizi entaifer 6 mais dapi che las lavurs da construcziun essenzialas èn finidas, sto
 il bain immobigliar vegnir stimà d'uffizi u sin dumonda da la vischnanca.
 3
-Sco essenzialas valan midadas da construcziuns e renovaziuns, sche l'import
-surpassa 15 pertschient da la valur da nov u 300 000 francs. *
+Sco essenzialas valan midadas da construcziuns e renovaziuns, sche la summa che
+vegn impundida per edifizi: *
+a) * surpassa 100 000 francs ed importa passa 15 pertschient da la valur indexada
+che l'edifizi aveva da nov;
+b) * surpassa 500 000 francs.
 Art. 10
 Inspecziun
 1
@@ -230,6 +234,9 @@ concret, sche ed en tge dimensiun che l'inspecziun vegn fatga.
 En cas d'ina inspecziun sto vegnir dada als organs da stimaziun la pussaivladad
 d'entrar en tut ils locals.
 
+4
+
+850.110
 4. Valurs da stimaziun
 4.1. VALUR DA NOV E VALUR ACTUALA
 Art. 11
@@ -239,14 +246,6 @@ Valur da nov
 1
 La valur da nov correspunda als custs ch'èn necessaris per construir in edifizi da
 medem gener, da la medema grondezza e dal medem standard.
-
-1)
-
-4
-
-ussa assicuranza d'edifizis dal Grischun
-
-850.110
 Art. 12
 
 2. calculaziun
@@ -289,23 +288,24 @@ a)
 la valur actuala da l'edifizi;
 b)
 la valur dal terren;
-c)
-las lavurs da preparaziun e dal stgav dal fundament;
-d)
-la valur actuala dals conducts ordaifer l'edifizi, spezialmain per aua,
-electricitad, gas, chanalisaziun;
-e)
-las taxas da colliaziun per aua, per forza electrica, per gas, per la chanalisaziun
-e.u.v.;
-f)
-la valur actuala da las lavurs da conturn e da l'architectura d'iert;
-g)
-la valur actuala da las parts integralas ed accessoricas, uschenavant ch'ellas na
-vegnan betg assicuradas cun ils edifizis.
-
 5
 
 850.110
+c)
+d)
+e)
+f)
+g)
+
+las lavurs da preparaziun e dal stgav dal fundament;
+la valur actuala dals conducts ordaifer l'edifizi, spezialmain per aua,
+electricitad, gas, chanalisaziun;
+las taxas da colliaziun per aua, per forza electrica, per gas, per la chanalisaziun
+e.u.v.;
+la valur actuala da las lavurs da conturn e da l'architectura d'iert;
+la valur actuala da las parts integralas ed accessoricas, uschenavant ch'ellas na
+vegnan betg assicuradas cun ils edifizis.
+
 Art. 16
 
 Valitaziun
@@ -348,6 +348,9 @@ sa basà sin la productivitad potenziala.
 Bunificaziuns per custs accessorics sco stgaudament, provediment d'aua chauda,
 nettegiament da las stgalas, illuminaziun, ascensur, maschina da lavar sco er
 bunificaziuns per il mobigliar na tutgan betg latiers.
+6
+
+850.110
 Art. 20
 
 Calculaziun
@@ -355,10 +358,6 @@ Calculaziun
 1
 La valur da rendita resulta da la chapitalisaziun da la rendita da locaziun netta cun
 in pertschient da chapitalisaziun adequat.
-
-6
-
-850.110
 Art. 21
 2. pertschient da chapitalisaziun
 1
@@ -409,14 +408,15 @@ Art. 24
 1
 Il retgav net correspunda a la rendita da locaziun netta main ils custs effectivs per
 l'administraziun.
+7
+
+850.110
 2
+
 Sche la cumprova dals custs effectivs per l'administraziun è avant maun, resulta la
 valur da rendita or da la chapitalisaziun dal retgav net cun la tariffa dal tschains dal
 chapital correspundenta.
 
-7
-
-850.110
 4.4. VALUR COMMERZIALA
 Art. 25
 Noziun
@@ -458,6 +458,9 @@ b)
 c)
 1 – 6 per l'hotellaria, per immobiglias da fatschenta, da mastergn e d'industria.
 
+8
+
+850.110
 5. Objects da stimaziun spezials
 5.1. MASTERGN ED INDUSTRIA EN GENERAL
 Art. 28
@@ -470,11 +473,7 @@ per l'avegnir.
 2
 Sch'i mancan las pussaivladads da cumparegliar, sto vegnir calculada la rendita da
 locaziun netta tenor la svieuta da la fatschenta dals ultims 3 onns.
-8
-
-850.110
 3
-
 Tar manaschis novs u tar midadas essenzialas dal manaschi e da la construcziun è
 decisiva la svieuta da la fatschenta che po vegnir spetgada.
 
@@ -507,6 +506,10 @@ Noziun
 1
 Sco implants da transport valan spezialmain sutgeras, runals, denticularas e
 telefericas sco er funicularas e pendicularas.
+
+9
+
+850.110
 Art. 32
 Valur reala
 1
@@ -527,12 +530,7 @@ amortisaziuns cudeschadas;
 expensas che augmentan la valur;
 4.
 amortisaziuns che n'appartegnan betg al manaschi;
-
-9
-
-850.110
 b)
-
 main:
 1.
 amortisaziuns calculatoricas;
@@ -571,6 +569,10 @@ manaschi d'hotellaria ston vegnir stimads separadamain.
 2
 Da quai fan part surtut negozis, kioscs, tancadis, manaschis agriculs ed abitaziuns
 da locaziun.
+
+10
+
+850.110
 Art. 36
 Valur da rendita
 1
@@ -598,9 +600,7 @@ i)
 media dal tschains sin il chapital dal manaschi;
 j)
 amortisaziuns sin l'inventari da cumpra.
-10
 
-850.110
 5.5. MINIERAS, CHAVAS DA CRAPPA, IMPLANTS DA GERA
 Art. 37
 Noziun
@@ -629,6 +629,9 @@ Bains immobigliars surbajegiads cun singulas plantas u cun pitschnas gruppas da
 plantas che n'èn betg objects da la cultivaziun forestala, vegnan valitads directamain
 dals organs da stimaziun.
 
+11
+
+850.110
 6. Part dals custs e taxas
 Art. 40
 Parts dals custs
@@ -646,10 +649,6 @@ La proprietaria ed il proprietari u la petenta ed il petent ston pajar las suand
 taxas:
 a) * per l'emprima stimaziun da bains immobigliars sco er tar edifizis novs,
 inclusiv parts integralas ed accessoricas, 1,0 promil da la valur commerziala;
-
-11
-
-850.110
 b) * per l'emprima stimaziun da proprietad en condomini, da cumproprietad cun
 urden da giudida e d'administraziun, inclusiv parts integralas ed accessoricas,
 1,0 promils da la valur commerziala, la quala vegn incassada a quint da las
@@ -664,8 +663,8 @@ u renovaziuns vi dal bain immobigliar dapi l'ultima stimaziun, 1,0 promil da
 l'import impundì; latiers na dastga la taxa betg surpassar l'import d'ina
 emprima stimaziun;
 e)
-per stimaziuns da revisiuns e per stimaziuns novas, sch'igl è vegnida fatga
-dapi l'ultima stimaziun ina transfurmaziun en proprietad en condomini u en
+per stimaziuns da revisiun e per stimaziuns novas, sch'igl è vegnida fatga dapi
+l'ultima stimaziun ina transfurmaziun en proprietad en condomini u en
 cumproprietad cun urden da giudida e d'administraziun, 0,3 promils da la
 valur commerziala.
 2
@@ -675,6 +674,14 @@ reducziun è la tabella en l'agiunta 1). Ils imports ch'èn decisivs per la fact
 singuls stgalims na dastgan betg sutpassar l'import maximal dal proxim stgalim pli
 bass. *
 
+1)
+
+12
+
+tenor l'art. 16 al. 1 LSU importa il rom da las taxas 100 francs fin 20 000 francs per mintga
+bain immobigliar
+
+850.110
 7. Disposiziuns finalas
 Art. 42
 Aboliziun dal dretg vertent
@@ -682,33 +689,29 @@ Aboliziun dal dretg vertent
 Ils suandants relaschs vegnan abolids cun l'entrada en vigur da questa ordinaziun:
 1.
 las disposiziuns executivas tar l'ordinaziun davart las stimaziuns uffizialas
-dals 25 da settember 20012);
+dals 25 da settember 20011);
 2.
-il reglament da stimaziun dals 25 da settember 20013);
+il reglament da stimaziun dals 25 da settember 20012);
 3.
 la tariffa da custs e da taxas per las stimaziuns uffizialas dals 29 da november
-19994).
+19993).
 Art. 43
 Entrada en vigur
 1
 Questa ordinaziun entra en vigur il medem mument sco la lescha davart las
-stimaziuns uffizialas5).
+stimaziuns uffizialas4).
 
 1)
-
 2)
 3)
 4)
-5)
 
-12
-
-tenor l'art. 16 al. 1 LSU importa il rom da las taxas 100 francs fin 20 000 francs per mintga
-bain immobigliar
 CUL 2001, FUC 2001 4191 e CUL 2004, FUC 2004 2186
 CUL 2001, FUC 2001 4180; CUL 2002, FUC 2002 3050 e CUL 2003, FUC 2003 3842
 CUL 1999, 4559; CUL 2003, FUC 2003 3843 e CUL 2003, FUC 2003 3970
 1. da schaner 2007
+
+13
 
 850.110
 
@@ -725,6 +728,12 @@ Conclus
 28-06-2011
 15-11-2011
 15-11-2011
+02-12-2014
+02-12-2014
+02-12-2014
+02-12-2014
+
+14
 
 Entrada en vigur
 01-01-2007
@@ -738,6 +747,10 @@ Entrada en vigur
 01-08-2011
 01-01-2012
 01-01-2012
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
 
 Element
 relasch
@@ -751,6 +764,10 @@ Art. 41 al. 1, b)
 Art. 41 al. 1, d)
 Art. 7
 Art. 7 al. 1
+Art. 9 al. 1
+Art. 9 al. 3
+Art. 9 al. 3, a)
+Art. 9 al. 3, b)
 
 Modificaziun
 emprima versiun
@@ -764,11 +781,16 @@ midada
 midada
 midada dal titel
 midada
+midada
+midada
+integraziun
+integraziun
 
 Publicaziun en la CUL
--
-
-13
+2014-034
+2014-034
+2014-034
+2014-034
 
 850.110
 
@@ -779,14 +801,16 @@ Art. 5
 Art. 6 al. 4
 Art. 7
 Art. 7 al. 1
+Art. 9 al. 1
 Art. 9 al. 3
+Art. 9 al. 3
+Art. 9 al. 3, a)
+Art. 9 al. 3, b)
 Art. 40 al. 2
 Art. 41 al. 1, a)
 Art. 41 al. 1, b)
 Art. 41 al. 1, d)
 Art. 41 al. 2
-
-14
 
 Conclus
 19-12-2006
@@ -794,7 +818,11 @@ Conclus
 28-10-2008
 15-11-2011
 15-11-2011
+02-12-2014
 28-06-2011
+02-12-2014
+02-12-2014
+02-12-2014
 28-06-2011
 28-06-2011
 28-06-2011
@@ -807,7 +835,11 @@ Entrada en vigur
 01-01-2009
 01-01-2012
 01-01-2012
+01-01-2015
 01-08-2011
+01-01-2015
+01-01-2015
+01-01-2015
 01-08-2011
 01-08-2011
 01-08-2011
@@ -823,12 +855,22 @@ midada
 midada
 midada
 midada
+integraziun
+integraziun
+midada
+midada
 midada
 midada
 midada
 
 Publicaziun en la CUL
+2014-034
+2014-034
+2014-034
+2014-034
 -
+
+15
 
 850.110-A1
 

@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "850.110"
 title: "Verordnung über die amtlichen Schätzungen"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/41104/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/41110/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7874"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 850.110
 
 Verordnung über die amtlichen Schätzungen (SchV)
-Vom 19. Dezember 2006 (Stand 1. Januar 2012)
+Vom 19. Dezember 2006 (Stand 1. Januar 2015)
 
 Gestützt auf Art. 4 des Gesetzes über die amtlichen Schätzungen 1)
 von der Regierung erlassen am 19. Dezember 2006
@@ -77,7 +77,8 @@ seit der Durchführung mitzuteilen.
 Art. 4
 2. Massgebende Faktoren
 1
-Für die Schätzung sind alle den betreffenden Wert beeinflussenden Faktoren zu berücksichtigen, insbesondere:
+Für die Schätzung sind alle den betreffenden Wert beeinflussenden Faktoren zu
+berücksichtigen, insbesondere:
 a)
 Bauart, Alter, Zustand und Zweckbestimmung der Gebäude;
 b)
@@ -112,7 +113,8 @@ Schätzungsbezirke
 1
 Der Kanton wird in folgende Schätzungsbezirke eingeteilt:
 a)
-Schätzungsbezirk 1: Kreise Chur, Churwalden, Fünf Dörfer, Maienfeld, Rhäzüns, Schanfigg, , Gemeinden Tamins und Felsberg;
+Schätzungsbezirk 1: Kreise Chur, Churwalden, Fünf Dörfer, Maienfeld,
+Rhäzüns, Schanfigg, , Gemeinden Tamins und Felsberg;
 2
 
 850.110
@@ -138,7 +140,8 @@ Art. 6
 Die Schätzungsbezirke sind mit Ausnahme der Transport- und Wasserkraftanlagen
 für die Schätzungen der in ihren Bezirken gelegenen Objekte zuständig.
 2
-Liegt ein Objekt in verschiedenen Schätzungsbezirken, bestimmt das Amt den zuständigen Schätzungsbezirk.
+Liegt ein Objekt in verschiedenen Schätzungsbezirken, bestimmt das Amt den
+zuständigen Schätzungsbezirk.
 3
 Das Amt kann die Schätzungsorgane auch mit Schätzungen in anderen Bezirken
 beauftragen.
@@ -172,15 +175,18 @@ beigezogen werden.
 Art. 9
 Einleitung
 1
-Eigentümer und Eigentümerinnen, die Gebäudeversicherungsanstalt 1) und die
-kantonalen Steuerbehörden können jederzeit auf eigene Kosten beim zuständigen
-Schätzungsbezirk schriftlich eine Neuschätzung des Grundstückes beantragen.
+Eigentümer und Eigentümerinnen, die Gebäudeversicherung Graubünden, die
+kantonalen und kommunalen Steuerbehörden können jederzeit auf eigene Kosten
+beim zuständigen Schätzungsbezirk schriftlich eine Neuschätzung des Grundstückes
+beantragen. *
 2
 Unterlassen es die Eigentümer oder Eigentümerinnen, für ihr Gebäude innert sechs
 Monaten nach Abschluss von wesentlichen Bauarbeiten die Schätzung zu beantragen, ist das Grundstück von Amtes wegen oder auf Antrag der Gemeinde zu schätzen.
 3
 Als wesentlich gelten Um- und Erneuerungsbauten, wenn der aufgewendete Betrag
-15 Prozent des Neuwertes oder 300 000 Franken übersteigt. *
+pro Gebäude: *
+a) * 100 000 Franken übersteigt und mehr als 15 Prozent des indexierten Neuwertes des Gebäudes beträgt;
+b) * 500 000 Franken übersteigt.
 Art. 10
 Besichtigung
 1
@@ -204,11 +210,7 @@ konkreten Einzelfall, ob und in welchem Umfang eine Besichtigung stattfindet.
 Im Falle einer Besichtigung ist den Schätzungsorganen Zutritt zu allen Räumen zu
 gewähren.
 
-1)
-
 4
-
-Nunmehr Gebäudeversicherung Graubünden
 
 850.110
 4. Schätzungswerte
@@ -644,6 +646,10 @@ Beschluss
 28.06.2011
 15.11.2011
 15.11.2011
+02.12.2014
+02.12.2014
+02.12.2014
+02.12.2014
 
 14
 
@@ -659,6 +665,10 @@ Inkrafttreten
 01.08.2011
 01.01.2012
 01.01.2012
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
 
 Element
 Erlass
@@ -672,6 +682,10 @@ Art. 41 Abs. 1, b)
 Art. 41 Abs. 1, d)
 Art. 7
 Art. 7 Abs. 1
+Art. 9 Abs. 1
+Art. 9 Abs. 3
+Art. 9 Abs. 3, a)
+Art. 9 Abs. 3, b)
 
 Änderung
 Erstfassung
@@ -685,9 +699,16 @@ geändert
 geändert
 Titel geändert
 geändert
+geändert
+geändert
+eingefügt
+eingefügt
 
 AGS Fundstelle
--
+2014-034
+2014-034
+2014-034
+2014-034
 
 850.110
 
@@ -698,7 +719,11 @@ Art. 5
 Art. 6 Abs. 4
 Art. 7
 Art. 7 Abs. 1
+Art. 9 Abs. 1
 Art. 9 Abs. 3
+Art. 9 Abs. 3
+Art. 9 Abs. 3, a)
+Art. 9 Abs. 3, b)
 Art. 40 Abs. 2
 Art. 41 Abs. 1, a)
 Art. 41 Abs. 1, b)
@@ -711,7 +736,11 @@ Beschluss
 28.10.2008
 15.11.2011
 15.11.2011
+02.12.2014
 28.06.2011
+02.12.2014
+02.12.2014
+02.12.2014
 28.06.2011
 28.06.2011
 28.06.2011
@@ -724,7 +753,11 @@ Inkrafttreten
 01.01.2009
 01.01.2012
 01.01.2012
+01.01.2015
 01.08.2011
+01.01.2015
+01.01.2015
+01.01.2015
 01.08.2011
 01.08.2011
 01.08.2011
@@ -740,11 +773,19 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+eingefügt
+geändert
+geändert
 geändert
 geändert
 geändert
 
 AGS Fundstelle
+2014-034
+2014-034
+2014-034
+2014-034
 -
 
 15
