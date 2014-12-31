@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "121.2"
 title: "Geschäftsreglement des Kantonsrates von Solothurn"
 lang: "de"
-version: "2014-03-01"
-source: "https://www.lexfind.ch/tolv/78340/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/78344/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15713"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 121.2
 Geschäftsreglement des Kantonsrates
 von Solothurn
-Vom 10. September 1991 (Stand 1. März 2014)
+Vom 10. September 1991 (Stand 1. Januar 2015)
 
 Der Kantonsrat von Solothurn
 gestützt auf § 55 des Kantonsratsgesetzes vom 24. September 1989 1)
@@ -537,14 +537,12 @@ die Reiseentschädigung nur einmal ausgerichtet.
 Pro Sitzungstag des Kantonsrates und seiner Gremien wird eine Verpflegungsentschädigung für eine Hauptmahlzeit ausgerichtet. Diese bemisst
 sich nach den für das Staatspersonal geltenden Ansätzen.*
 
-4.3. Erwerbsausfall- und Auslagenersatz
+4.3. Auslagenersatz*
 § 38*
 1
-Ratsmitglieder, die durch die Teilnahme an Rats- und Kommissionssitzungen des Kantonsrates nachweisbar einen Erwerbsausfall erleiden, erhalten
-pro Sitzungshalbtag eine Entschädigung von 100 Franken.
+…*
 2
-Unselbständigerwerbende müssen den Erwerbsausfall mit einer Bestätigung des Arbeitgebers nachweisen; Selbständigerwerbende müssen das
-Gesuch glaubhaft begründen.
+…*
 3
 Ratsmitgliedern, die für die Betreuung von bis zu 12jährigen Kindern
 oder pflegebedürftigen Angehörigen verantwortlich sind und dafür regelmässige Auslagen haben, wird auf begründetes Gesuch hin eine Entschädigung von 100 Franken pro Sitzungshalbtag ausgerichtet.
@@ -562,13 +560,12 @@ Der Präsident kann die Sitzung für eine halbstündige Pause unterbrechen.
 Präsenz
 1
 Die Namen der anwesenden und der entschuldigt und unentschuldigt abwesenden Mitglieder werden festgestellt.*
+2
+Entschuldigungen sind dem Ratssekretär mitzuteilen.
+
 10
 
 121.2
-2
-
-Entschuldigungen sind dem Ratssekretär mitzuteilen.
-
 § 41
 Beratungs- und Beschlussfähigkeit
 1
@@ -622,14 +619,14 @@ Volksabstimmung über Einzelpunkte
 Nach Abschluss der Detailberatung und der Behandlung allfälliger Rückkommensanträge entscheidet der Rat über Anträge, welche verlangen,
 dass einzelne Bestimmungen eines Gesetzes oder eines Beschlusses dem
 Volk gesondert, allenfalls mit Varianten, zur Abstimmung vorgelegt werden (Art. 35 Abs. 2 der Kantonsverfassung).
+2
+Hat der Rat beschlossen, einen Entwurf zweimal zu beraten, sind Anträge
+auf Einzelpunkt- Abstimmungen erst nach der zweiten Lesung zulässig.
 11
 
 121.2
-2
-
-Hat der Rat beschlossen, einen Entwurf zweimal zu beraten, sind Anträge
-auf Einzelpunkt- Abstimmungen erst nach der zweiten Lesung zulässig.
 3
+
 Heisst der Rat einen solchen Antrag gut, findet über die beantragten Varianten eine Detailberatung statt. Der Rat kann auch solche Varianten zur
 Überarbeitung an die vorberatende Kommission zurückweisen.
 § 47
@@ -687,14 +684,12 @@ Wer zu einem Gegenstand sprechen oder einen Antrag stellen will, meldet sich bei
 Niemand darf mehr als zweimal zum gleichen Gegenstand sprechen. Davon ausgenommen sind die Sprecher der Kommissionen, des Regierungsrates und der Fraktionen.
 3
 Für Ordnungsanträge, Berichtigungen und die Erwiderung auf persönliche Bemerkungen steht das Wort jederzeit offen.
-
+4
+Für Fraktionserklärungen zu nicht traktandierten Gegenständen wird das
+Wort nur erteilt, wenn die Ratsleitung einen entsprechenden Antrag gutheisst.
 12
 
 121.2
-4
-
-Für Fraktionserklärungen zu nicht traktandierten Gegenständen wird das
-Wort nur erteilt, wenn die Ratsleitung einen entsprechenden Antrag gutheisst.
 § 52
 Beschränkung der Redezeit
 1
@@ -749,15 +744,15 @@ Wenn zu einem Antrag kein Gegenantrag gestellt wird, so erklärt ihn der
 Präsident ohne Abstimmung zum Beschluss des Kantonsrates. Jedes Ratsmitglied kann jedoch verlangen, dass eine Abstimmung durchgeführt wird.
 2
 Eine Schlussabstimmung ist in jedem Fall durchzuführen.
-13
-
-121.2
 § 58
 Hauptanträge und Abänderungsanträge
 1
 Hauptanträge sind:
 a)
 der Antrag der vorberatenden Kommission;
+13
+
+121.2
 b)
 Anträge, welche diesen Antrag integral ersetzen wollen;
 c)
@@ -807,10 +802,6 @@ Die Stimmabgabe durch Stellvertretung ist nicht zulässig.*
 4
 Die Kommissionssprecher stimmen am Platz des Kommissionssprechers,
 die übrigen Ratsmitglieder an ihrem angestammten Platz.*
-
-14
-
-121.2
 § 61bis* Veröffentlichung der Abstimmungsdaten
 1
 Das elektronische Abstimmungssystem zählt und speichert die abgegebenen Stimmen bei jeder Abstimmung. Bei öffentlicher Stimmabgabe werden
@@ -819,7 +810,11 @@ angezeigt und in einer Namensliste gespeichert. Bei geheimer Abstimmung wird nur
 werden nicht gespeichert.
 2
 Der Präsident gibt das Ergebnis bekannt.
+14
+
+121.2
 3
+
 Die Ergebnisse der Abstimmungen werden in einer Namensliste als Anhang zum Protokoll veröffentlicht.
 4
 Auf der Namensliste wird für jedes Ratsmitglied vermerkt, ob es:
@@ -866,11 +861,7 @@ In offenkundigen Fällen stellt der Präsident fest, ob das notwendige Mehr
 zustandegekommen ist.
 2
 Im Zweifelsfall oder wenn ein Ratsmitglied es verlangt, werden die Stimmen ausgezählt.
-15
-
-121.2
 3
-
 Bei geheimen Abstimmungen werden die Stimmen in jedem Fall ausgezählt. Leere Zettel und ungültige Stimmen fallen ausser Betracht.
 § 64
 Stimmengleichheit
@@ -878,7 +869,12 @@ Stimmengleichheit
 Bei Stimmengleichheit gilt derjenige Antrag als angenommen, dem der
 Präsident zugestimmt hat. Hat der Präsident nicht mitgestimmt, gibt er
 den Stichentscheid.
+
+15
+
+121.2
 2
+
 Besteht in Begnadigungsfällen Stimmengleichheit, gilt der für den Gesuchsteller mildere Antrag als angenommen.
 
 5.4. Wahlen
@@ -923,13 +919,6 @@ erster und zweiter Wahlgang
 Im ersten und im zweiten Wahlgang können die Stimmen jeder teilnahmeberechtigten Person zugewendet werden.
 2
 Gewählt ist, wer das absolute Mehr erreicht.
-1)
-
-16
-
-BGS 126.1.
-
-121.2
 § 69
 dritter, vierter und fünfter Wahlgang
 1
@@ -938,7 +927,15 @@ viele Kandidaten das absolute Mehr, als Stellen zu besetzen sind, finden
 weitere Wahlgänge statt, wobei
 a)
 für den dritten Wahlgang aus der Wahl fällt, wer im zweiten Wahlgang weniger als drei Stimmen erhalten hat;
+1)
+
+16
+
+BGS 126.1.
+
+121.2
 b)
+
 für den vierten und fünften Wahlgang aus der Wahl fällt, wer im
 vorhergehenden Wahlgang die wenigsten Stimmen erhalten hat.
 2
@@ -990,10 +987,6 @@ Für die Feststellung des absoluten Mehrs werden die ungültigen und leeren Stim
 Haben mehr Kandidaten das absolute Mehr erreicht, als Stellen zu besetzen sind, so sind die Kandidaten mit den höchsten Stimmenzahlen
 gewählt. Bei Stimmengleichheit zweier Kandidaten findet § 69 Absatz 3
 sinngemäss Anwendung.
-
-17
-
-121.2
 § 73
 Eröffnung
 1
@@ -1004,7 +997,12 @@ b)
 der leeren, ungültigen und gültigen Stimmzettel;
 c)
 des absoluten Mehrs;
+
+17
+
+121.2
 d)
+
 der auf jeden wählbaren Kandidaten entfallenen Stimmen. 2 Formfehler sind sofort geltend zu machen. Der Rat entscheidet über an gefochtene Wahlen.
 2
 Formfehler sind sofort geltend zu machen. Der Rat entscheidet über angefochtene Wahlen.
@@ -1839,18 +1837,41 @@ GS 2012, 83
 121.2
 Beschluss
 06.11.2013
+06.11.2013
 
 Inkrafttreten
+01.03.2014
 01.03.2014
 
 Element
 § 30ter
+Anhang 1
+
+03.09.2014
+03.09.2014
+03.09.2014
+
+01.01.2015
+01.01.2015
+01.01.2015
+
+Titel 4.3.
+§ 38 Abs. 1
+§ 38 Abs. 2
 
 Änderung
 eingefügt
+Inhalt geändert
+geändert
+aufgehoben
+aufgehoben
 
 GS Fundstelle
 GS 2013, 47
+GS 2013, 47
+GS 2014, 40
+GS 2014, 40
+GS 2014, 40
 
 27
 
@@ -1960,12 +1981,12 @@ Titel 4.1.
 § 36 Abs. 1
 § 37 Abs. 1
 § 37 Abs. 3
+Titel 4.3.
 § 38
+§ 38 Abs. 1
+§ 38 Abs. 2
 § 40 Abs. 1
 § 41 Abs. 1
-§ 41bis
-§ 61 Abs. 1
-§ 61 Abs. 2
 
 03.09.2003
 12.12.2012
@@ -1981,12 +2002,12 @@ Titel 4.1.
 04.12.2007
 19.06.2002
 04.12.2007
+03.09.2014
 19.06.2002
+03.09.2014
+03.09.2014
 12.12.2012
 12.12.2012
-07.11.2006
-12.12.2012
-19.06.2002
 
 01.01.2005
 07.05.2013
@@ -2002,12 +2023,12 @@ Titel 4.1.
 01.01.2008
 03.05.2005
 01.01.2008
+01.01.2015
 03.05.2005
+01.01.2015
+01.01.2015
 12.12.2012
 12.12.2012
-02.03.2007
-12.12.2012
-03.05.2005
 
 28
 
@@ -2055,9 +2076,9 @@ totalrevidiert
 geändert
 geändert
 geändert
+geändert
 totalrevidiert
-geändert
-geändert
+aufgehoben
 aufgehoben
 geändert
 geändert
@@ -2069,13 +2090,17 @@ GS 2012, 83
 GS 2012, 83
 GS 2012, 83
 GS 2013, 47
+GS 2014, 40
+GS 2014, 40
+GS 2014, 40
 GS 2012, 83
 GS 2012, 83
-GS 2012, 83
--
 
 121.2
 Element
+§ 41bis
+§ 61 Abs. 1
+§ 61 Abs. 2
 § 61 Abs. 2
 § 61 Abs. 3
 § 61 Abs. 3
@@ -2112,6 +2137,9 @@ Element
 § 88quinquies
 
 Beschluss
+07.11.2006
+12.12.2012
+19.06.2002
 12.12.2012
 19.06.2002
 12.12.2012
@@ -2148,6 +2176,9 @@ Beschluss
 12.12.2012
 
 Inkrafttreten
+02.03.2007
+12.12.2012
+03.05.2005
 12.12.2012
 03.05.2005
 12.12.2012
@@ -2194,6 +2225,7 @@ GS 2012, 83
 GS 2012, 83
 GS 2012, 83
 GS 2012, 83
+GS 2012, 83
 GS 2012, 7
 GS 2012, 83
 GS 2012, 83
@@ -2202,6 +2234,9 @@ GS 2012, 83
 07.05.2013
 
 Änderung
+aufgehoben
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -2254,10 +2289,6 @@ Titel 6bis
 § 95bis Abs. 2,
 a)
 § 95bis Abs. 3
-§ 95bis Abs. 3,
-a)
-§ 95bis Abs. 3,
-b)
 
 12.12.2012
 12.12.2012
@@ -2303,22 +2334,10 @@ geändert
 -
 
 24.01.2012
-24.01.2012
 
-18.05.2012
 18.05.2012
 
 geändert
-aufgehoben
-
-GS 2012, 7
-GS 2012, 7
-
-24.01.2012
-
-18.05.2012
-
-aufgehoben
 
 GS 2012, 7
 
@@ -2328,21 +2347,45 @@ GS 2012, 83
 
 121.2
 Element
+§ 95bis Abs. 3,
+a)
+§ 95bis Abs. 3,
+b)
 § 98
+Anhang 1
 
 30
 
 Beschluss
-03.09.2003
+24.01.2012
 
 Inkrafttreten
-01.01.2005
+18.05.2012
 
 Änderung
-eingefügt
+aufgehoben
 
 GS Fundstelle
--
+GS 2012, 7
+
+24.01.2012
+
+18.05.2012
+
+aufgehoben
+
+GS 2012, 7
+
+03.09.2003
+06.11.2013
+
+01.01.2005
+01.03.2014
+
+eingefügt
+Inhalt geändert
+
+GS 2013, 47
 
 121.2
 Anhang
