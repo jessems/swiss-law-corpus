@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "172.125"
 title: "LOI sur la rémunération et les pensions des membres du Conseil d'Etat"
 lang: "fr"
-version: "2009-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/0034efab-bd37-44d8-829f-dd551e7bc2af/html"
+version: "2015-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/57d22685-aa61-47c9-a26b-fc8a81e9b4a3/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19470"
 format: "portal-html"
 ---
@@ -41,7 +41,7 @@ décrète
 
 ###### Art. 2a Loi fédérale sur la prévoyance professionnelle[^5] {7}{9}[^6]
 
-<sup>1</sup> Les membres du Conseil d'Etat versent à l'Etat une cotisation de 9 pour cent de leur salaire à titre de participation à leur prévoyance professionnelle.
+<sup>1</sup> Les membres du Conseil d'Etat versent à l'Etat une cotisation de 10 pour cent de leur salaire à titre de participation à leur prévoyance professionnelle.
 
 ###### Art. 2b …[^7]
 
@@ -142,13 +142,13 @@ elles excèdent le traitement d'un conseiller d'Etat en fonction (art. 1, al. 1)
 
 <sup>1</sup> Le membre du Conseil d'Etat qui quitte sa charge sans avoir droit à une pension obtient une indemnité de départ équivalente à son dernier salaire annuel, pour autant qu'il ait été en fonction durant deux années civiles complètes ; si cette condition n'est pas remplie, l'indemnité de départ est équivalente à six mois du dernier salaire annuel.
 
-<sup>2</sup> Les articles 71 à 73 de la loi sur la Caisse de pensions de l'Etat de Vaud s'appliquent par analogie au transfert et au versement de la créance.
+<sup>2</sup> Les dispositions de la loi fédérale sur le libre passage dans la prévoyance professionnelle vieillesse, survivants et invalidité[^24] s'appliquent par analogie au transfert et au versement de la créance.
 
-###### Art. 11 g) Loi fédérale sur la prévoyance professionnelle[^24]
+###### Art. 11 g) Loi fédérale sur la prévoyance professionnelle[^25]
 
 <sup>1</sup> Les membres du Conseil d'Etat ont droit au minimum aux prestations obligatoires selon la loi fédérale sur la prévoyance professionnelle[^5] .
 
-###### Art. 11a Information[^25]
+###### Art. 11a Information[^26]
 
 <sup>1</sup> L'ancien conseiller d'Etat ou ses ayants droit fournissent au Département des finances, à sa demande, tous renseignements permettant d'appliquer la présente loi.
 
@@ -158,9 +158,9 @@ elles excèdent le traitement d'un conseiller d'Etat en fonction (art. 1, al. 1)
 
 <sup>2</sup> Elle abroge la loi du 28 mai 1952 sur les pensions des membres du Conseil d'Etat et du Tribunal cantonal, modifiée le 20 février 1961, et le décret du 5 septembre 1955 fixant le traitement des membres du Conseil d'Etat et du Tribunal cantonal et celui du procureur général, modifié le 4 septembre 1961.
 
-###### Art. 13 …[^26]
+###### Art. 13 …[^27]
 
-###### Art. 14 Dispositions transitoires et finales[^27]
+###### Art. 14 Dispositions transitoires et finales[^28]
 
 <sup>1</sup> Les pensions qui ont pris cours avant le 1er janvier 1985, ainsi que celles qui en découleront, sont servies sans modification conformément à la législation abrogée sous laquelle elles sont nées.
 
@@ -193,8 +193,8 @@ elles excèdent le traitement d'un conseiller d'Etat en fonction (art. 1, al. 1)
 [^21]: Loi fédérale du 20.12.1946 sur l’assurance-vieillesse et survivants (RS 831.10)
 [^22]: Historique: Modif. 7 du 18.06.1984 (Modification Art. 9; entrée en vigueur au 01.01.1985) / Modif. 10 du 18.01.2005 (Modification Al. 1; entrée en vigueur au 01.03.2005)
 [^23]: Historique: Modif. 3 du 24.05.1978 (Modification Art. 10; entrée en vigueur au 26.07.1978) / Modif. 7 du 18.06.1984 (Modification Art. 10; entrée en vigueur au 01.01.1985) / Modif. 12 du 20.11.2007 (Modification Al. t,1; entrée en vigueur au 01.05.2008) / Modif. 14 du 11.11.2014 (Modification Al. 2; entrée en vigueur au 01.01.2015)
-[^24]: Historique: Modif. 3 du 24.05.1978 (Modification Art. 11; entrée en vigueur au 26.07.1978) / Modif. 7 du 18.06.1984 (Abrogation Art. 11; entrée en vigueur au 01.01.1985) / Modif. 9 du 29.05.1990 (Modification Art. 11; entrée en vigueur au 01.04.1990)
-[^25]: Historique: Modif. 3 du 24.05.1978 (Introduction Art. 11a; entrée en vigueur au 26.07.1978) / Modif. 7 du 18.06.1984 (Modification Art. 11a; entrée en vigueur au 01.01.1985) / Modif. 9 du 29.05.1990 (Modification Art. 11a; entrée en vigueur au 01.04.1990)
-[^26]: Historique: Modif. 7 du 18.06.1984 (Abrogation Art. 13; entrée en vigueur au 01.01.1985)
-[^27]: Historique: Modif. 7 du 18.06.1984 (Modification Art. 14; entrée en vigueur au 01.01.1985)
-[^28]: Loi fédérale du 17.12.1993 sur le libre passage dans la prévoyance professionnelle vieillesse, survivants et invalidité (RS 831.42)
+[^24]: Loi fédérale du 17.12.1993 sur le libre passage dans la prévoyance professionnelle vieillesse, survivants et invalidité (RS 831.42)
+[^25]: Historique: Modif. 3 du 24.05.1978 (Modification Art. 11; entrée en vigueur au 26.07.1978) / Modif. 7 du 18.06.1984 (Abrogation Art. 11; entrée en vigueur au 01.01.1985) / Modif. 9 du 29.05.1990 (Modification Art. 11; entrée en vigueur au 01.04.1990)
+[^26]: Historique: Modif. 3 du 24.05.1978 (Introduction Art. 11a; entrée en vigueur au 26.07.1978) / Modif. 7 du 18.06.1984 (Modification Art. 11a; entrée en vigueur au 01.01.1985) / Modif. 9 du 29.05.1990 (Modification Art. 11a; entrée en vigueur au 01.04.1990)
+[^27]: Historique: Modif. 7 du 18.06.1984 (Abrogation Art. 13; entrée en vigueur au 01.01.1985)
+[^28]: Historique: Modif. 7 du 18.06.1984 (Modification Art. 14; entrée en vigueur au 01.01.1985)
