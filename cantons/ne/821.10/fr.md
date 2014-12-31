@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "821.10"
 title: "Loi d'introduction de la loi fédérale sur l'assurance-maladie"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/56632/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/56635/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10693"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ de la loi fédérale sur l'assurance-maladie (LILAMal)
 
 Etat au
 er
-1 janvier 2014
+1 janvier 2015
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l'assurance-maladie (LAMal), du 18 mars 19941), et ses
@@ -446,7 +446,7 @@ d'Etat et qui ne reçoit pas de secours de l'aide sociale, sont présumés dispo
 d'un revenu déterminant dépassant les normes de classification.
 2
 
-Il sont classifiés dans le groupe des assurés non bénéficiaires à moins qu'ils
+Ils sont classifiés dans le groupe des assurés non bénéficiaires à moins qu'ils
 ne prouvent que leur situation ou celle de leur famille justifie néanmoins l'octroi
 de subsides.
 3
@@ -605,27 +605,26 @@ après l'octroi du subside.
 Si le droit naît d'un acte punissable pour lequel la loi pénale prévoit un délai
 de prescription plus long, ce délai est déterminant.
 
-CHAPITRE 3
-Application
-Recouvrements
-a) autorité
-compétente
+Section 4: Financement33)
+Répartition des
+dépenses entre
+l'Etat et les
+communes
 
-Art. 3033) L'office est l'autorité cantonale compétente au sens de l'article 64a
-de la loi fédérale sur l'assurance-maladie, du 18 mars 1994, et de l'article
-105bter de l'ordonnance du Conseil fédéral sur l'assurance-maladie, du 27 juin
-1995.
+Art. 29a34) Le montant total net des subsides accordés pour la réduction des
+primes de l'assurance obligatoire des soins est supporté à raison de 60% par
+l'Etat et de 40% par l'ensemble des communes.
 
-b) liste des
-assurés
+Répartition des
+Art. 29b35) La part incombant
+dépenses entre les fonction de la population.
+communes
+Modalités
 
-Art. 3134) 1Le canton établit une liste des assurés qui ne paient pas leurs
-primes, conformément à l'article 64a, alinéa 7 de la loi sur l'assurance-maladie.
-2
+aux communes est répartie entre elles en
 
-Le Conseil d'Etat fixe le contenu, les responsabilités et les modalités de
-traitement des données personnelles figurant dans la liste, conformément à la
-législation sur la protection des données.
+Art. 29c36) Le Conseil d'Etat fixe les modalités du versement de la part des
+communes à l'Etat.
 
 31)
 
@@ -636,23 +635,51 @@ er
 Teneur selon L du 7 décembre 2011 (FO 2011 N° 50) avec effet au 1 janvier 2012
 33)
 er
-Teneur selon L du 7 décembre 2011 (FO 2011 N° 50) avec effet au 1 janvier 2012
+Introduit par L du 18 février 2014 (FO 2014 N° 11) avec effet au 1 janvier 2015
 34)
 er
-Teneur selon L du 7 décembre 2011 (FO 2011 N° 50) avec effet au 1 janvier 2012
+Introduit par L du 18 février 2014 (FO 2014 N° 11) avec effet au 1 janvier 2015
+35)
+er
+Introduit par L du 18 février 2014 (FO 2014 N° 11) avec effet au 1 janvier 2015
+36)
+er
+Introduit par L du 18 février 2014 (FO 2014 N° 11) avec effet au 1 janvier 2015
 32)
 
 7
 
 821.10
+CHAPITRE 3
+Application
+Recouvrements
+a) autorité
+compétente
+
+Art. 3037) L'office est l'autorité cantonale compétente au sens de l'article 64a
+de la loi fédérale sur l'assurance-maladie, du 18 mars 1994, et de l'article
+105bter de l'ordonnance du Conseil fédéral sur l'assurance-maladie, du 27 juin
+1995.
+
+b) liste des
+assurés
+
+Art. 3138) 1Le canton établit une liste des assurés qui ne paient pas leurs
+primes, conformément à l'article 64a, alinéa 7 de la loi sur l'assurance-maladie.
+2
+
+Le Conseil d'Etat fixe le contenu, les responsabilités et les modalités de
+traitement des données personnelles figurant dans la liste, conformément à la
+législation sur la protection des données.
+
 c) procédure
 
 Exécution
 
-Art. 3235) La procédure de recouvrement des primes impayées, de
+Art. 3239) La procédure de recouvrement des primes impayées, de
 transmission des données et de répartition du contentieux, entre le canton et
 les assureurs, est régie par le droit fédéral.
-Art. 3336) Le Conseil d'Etat arrête, pour le surplus, les dispositions d'exécution
+Art. 3340) Le Conseil d'Etat arrête, pour le surplus, les dispositions d'exécution
 nécessaires.
 
 CHAPITRE 4
@@ -661,7 +688,7 @@ Décisions de
 l'office
 a) opposition
 
-Art. 3437) 1Les décisions rendues par l'office peuvent faire l’objet d’une
+Art. 3441) 1Les décisions rendues par l'office peuvent faire l’objet d’une
 opposition écrite dans les 30 jours à compter de la notification.
 2
 
@@ -674,7 +701,7 @@ alloué de dépens.
 b) procédure de
 recours
 
-Art. 3538) 1Les décisions sur opposition rendues par l'office peuvent faire
+Art. 3542) 1Les décisions sur opposition rendues par l'office peuvent faire
 l'objet d'un recours auprès du département, puis au Tribunal cantonal, à
 l’exception:
 a) des décisions sur opposition au sens de l’article 7;
@@ -683,8 +710,37 @@ qui font directement l’objet d’un recours auprès du Tribunal cantonal.
 2
 
 La procédure de recours est régie par la loi sur la partie générale du droit des
-assurances sociales (LPGA), du 6 octobre 200039), et la loi sur la procédure et
-la juridiction administratives (LPJA), du 27 juin 197940).
+
+37)
+
+er
+
+Teneur selon L du 7 décembre 2011 (FO 2011 N° 50) avec effet au 1 janvier 2012
+er
+Teneur selon L du 7 décembre 2011 (FO 2011 N° 50) avec effet au 1 janvier 2012
+39)
+Teneur selon L du 2 septembre 2003 (FO 2003 N° 69) et L du 7 décembre 2011 (FO 2011
+er
+N° 50) avec effet au 1 janvier 2012
+40)
+Teneur selon L du 3 décembre 2008 (FO 2008 N° 56)
+41)
+Teneur selon L du 2 septembre 2003 (FO 2003 N° 69), L du 7 novembre 2007 (FO 2007 N°
+er
+86) et L du 7 décembre 2011 (FO 2011 N° 50) avec effet au 1 janvier 2012
+42)
+Teneur selon L du 7 novembre 2007 (FO 2007 N° 86), L du 2 novembre 2010 (FO 2010 N°
+er
+er
+45) avec effet au 1 janvier 2011 et L du 7 décembre 2011 (FO 2011 N° 50) avec effet au 1
+janvier 2012
+38)
+
+8
+
+821.10
+assurances sociales (LPGA), du 6 octobre 200043), et la loi sur la procédure et
+la juridiction administratives (LPJA), du 27 juin 197944).
 Décisions sur
 opposition des
 assureurs et
@@ -692,7 +748,7 @@ décisions
 Tribunal cantonal
 des assurances
 
-Art. 3641) 1Les décisions sur opposition rendues par les assureurs, au sens
+Art. 3645) 1Les décisions sur opposition rendues par les assureurs, au sens
 de l'article 52 LPGA, et celles contre lesquelles la voie de l'opposition n'est pas
 ouverte, peuvent faire l'objet d'un recours au Tribunal cantonal (art. 56 et 57
 LPGA).
@@ -700,44 +756,13 @@ LPGA).
 
 Le recours peut aussi être formé lorsque l'assureur n'a pas rendu de décision
 ni de décision sur opposition, en dépit de la demande de l'assuré.
-Art. 3742)
+Art. 3746)
 
-35)
-
-Teneur selon L du 2 septembre 2003 (FO 2003 N° 69) et L du 7 décembre 2011 (FO 2011
-er
-N° 50) avec effet au 1 janvier 2012
-36)
-Teneur selon L du 3 décembre 2008 (FO 2008 N° 56)
-37)
-Teneur selon L du 2 septembre 2003 (FO 2003 N° 69), L du 7 novembre 2007 (FO 2007 N°
-er
-86) et L du 7 décembre 2011 (FO 2011 N° 50) avec effet au 1 janvier 2012
-38)
-Teneur selon L du 7 novembre 2007 (FO 2007 N° 86), L du 2 novembre 2010 (FO 2010 N°
-er
-er
-45) avec effet au 1 janvier 2011 et L du 7 décembre 2011 (FO 2011 N° 50) avec effet au 1
-janvier 2012
-39)
-RS 830.1
-40)
-RSN 152.130
-41)
-Teneur selon L du 2 septembre 2003 (FO 2003 N° 69) et L du 7 novembre 2007 (FO 2007
-er
-N° 86) et L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-42)
-Abrogé par L du 2 septembre 2003 (FO 2003 N° 69)
-
-8
-
-821.10
 Tribunal arbitral
 cantonal
 a) composition
 
-Art. 3843) 1Le Tribunal arbitral cantonal prévu à l'article 89 de la loi fédérale
+Art. 3847) 1Le Tribunal arbitral cantonal prévu à l'article 89 de la loi fédérale
 sur l'assurance-maladie se compose:
 a) d'un président désigné en son sein par le Tribunal cantonal à chaque
 renouvellement des autorités judiciaires;
@@ -761,7 +786,7 @@ administratif.
 Les dispositions de la loi sur la procédure et la juridiction administratives,
 notamment l'article 60 et, par renvoi, les articles 51 à 56, sont applicables par
 analogie.
-d) désignation des Art. 4144) 1Dès que l'échange des écritures est terminé, le président invite les
+d) désignation des Art. 4148) 1Dès que l'échange des écritures est terminé, le président invite les
 arbitres
 parties à désigner leur arbitre.
 2
@@ -777,22 +802,41 @@ e) rémunération
 Art. 42 Le Conseil d'Etat arrête la rémunération des membres du Tribunal
 arbitral.
 
+43)
+
+RS 830.1
+RSN 152.130
+45)
+Teneur selon L du 2 septembre 2003 (FO 2003 N° 69) et L du 7 novembre 2007 (FO 2007
+er
+N° 86) et L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+46)
+Abrogé par L du 2 septembre 2003 (FO 2003 N° 69)
+47)
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45)
+48)
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45)
+44)
+
+9
+
+821.10
 Contestations
 relatives aux
 assurances
 complémentaires
 
-Art. 4345) 1Les contestations relatives aux assurances complémentaires à
+Art. 4349) 1Les contestations relatives aux assurances complémentaires à
 l'assurance-maladie sociale, au sens de l'article 12, alinéa 2, LAMal, sont
 tranchées par le Tribunal d'instance, quelle que soit la valeur litigieuse.
 2
 
 La procédure est arrêtée par le Conseil d'Etat, conformément à l'article 47,
 alinéas 2 et 3, de la loi fédérale sur la surveillance des institutions
-d'assurances privées (LSA), du 23 juin 197846).
+d'assurances privées (LSA), du 23 juin 197850).
 Contraventions
 
-Art. 43a47)
+Art. 43a51)
 
 1
 
@@ -805,23 +849,6 @@ l'office, respectivement au guichet social régional, un changement de
 situation pouvant entraîner leur modification;
 c) aura, plus généralement, contrevenu à la présente loi ou à ses dispositions
 d'exécution;
-43)
-
-Teneur selon L du 2 novembre 2010 (FO 2010 N° 45)
-Teneur selon L du 2 novembre 2010 (FO 2010 N° 45)
-45)
-er
-Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-46)
-RS 961.01
-47)
-er
-Introduit par L du 5 novembre 2013 (FO 2013 N° 47) avec effet au 1 janvier 2014
-44)
-
-9
-
-821.10
 sera passible de l'amende jusqu'à 40.000 francs.
 2
 
@@ -844,11 +871,11 @@ abrogées
 
 Art. 45 Sont abrogées dès l'entrée en vigueur de la présente loi:
 a) la loi sur l'assurance-maladie obligatoire pour la couverture des frais
-médicaux et pharmaceutiques, du 26 juin 197948);
-b) la loi sur l'assurance-maladie des personnes âgées, du 25 mars 198649);
+médicaux et pharmaceutiques, du 26 juin 197952);
+b) la loi sur l'assurance-maladie des personnes âgées, du 25 mars 198653);
 c) la loi concernant l'organisation du Tribunal arbitral prévu à l'article 25 de la
 loi fédérale sur l'assurance en cas de maladie et d'accidents, du 20 octobre
-198050).
+198054).
 
 Référendum
 
@@ -858,34 +885,50 @@ Promulgation
 
 Art. 47 Le Conseil d'Etat pourvoit, s'il y a lieu, à la promulgation et à
 l'exécution de la présente loi, laquelle entre en vigueur le 1er janvier 1996.
-Modification temporaire du 4 décembre 201251)
+
+49)
+
+er
+
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+RS 961.01
+51)
+er
+Introduit par L du 5 novembre 2013 (FO 2013 N° 47) avec effet au 1 janvier 2014
+52)
+RLN VII 318
+53)
+RLN XI 386
+54)
+RLN VII 835
+50)
+
+10
+
+821.10
+Modification temporaire du 4 décembre 201255)
 1
 
 Pour l'année 2013, et en dérogation à l'article 15, alinéa 2, de la loi, les primes
 des personnes bénéficiaires de l'aide sociale matérielle sont subsidiées à
 hauteur de la catégorie ordinaire la plus élevée, le solde étant reporté pour
-moitié conformément à l'article 65 de la loi sur l'action sociale (LASoc)52), du 25
+moitié conformément à l'article 65 de la loi sur l'action sociale (LASoc)56), du 25
 juin 1996, l'autre moitié étant prise en charge par l'Etat.
 2
 
-Pour l'année 2014, les primes des personnes bénéficiaires de l'aide sociale
-matérielle sont subsidiées à hauteur de la catégorie ordinaire la plus élevée, le
-solde étant entièrement reporté conformément à l'article 65 LASoc.
+Abrogé.
 
 Loi promulguée par le Conseil d'Etat le 29 novembre 1995.
 L'entrée en vigueur est fixée avec effet au 1er janvier 1996.
 
-48)
+55)
 
-RLN VII 318
-RLN XI 386
-50)
-RLN VII 835
-51)
 er
-Teneur selon L du 4 décembre 2012 (FO 2012 N° 50) avec effet au 1 janvier 2013
-52)
-RSN 831.0
-49)
 
-10
+Teneur selon L du 4 décembre 2012 (FO 2012 N° 50) avec effet au 1 janvier 2013 et L du
+er
+18 février 2014 (FO 2014 N° 11) avec effet au 1 janvier 2015
+56)
+RSN 831.0
+
+11
