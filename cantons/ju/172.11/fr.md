@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "172.11"
 title: "Loi d’organisation du Gouvernement et de l’administration cantonale"
 lang: "fr"
-version: "2010-12-01"
-source: "https://www.lexfind.ch/tolv/47040/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/47042/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8843"
 format: "pdf"
 ---
@@ -101,9 +101,9 @@ l'administration cantonale et celle d'autres institutions ou personnes
 chargées de tâches administratives.
 3
 
-Il nomme les fonctionnaires et toute personne chargée d'une fonction
-publique cantonale, dans la mesure où cette compétence n'appartient
-pas à une autre autorité.
+Sous réserve des dispositions spéciales, en particulier de la législation
+relative au personnel, il engage les employés de l’Etat ainsi que toute
+personne chargée d'une fonction publique cantonale.14)
 Participation à
 la procédure
 législative
@@ -189,11 +189,13 @@ Délégation de
 compétences
 administratives
 
-Art. 11 Sous réserve de l'article 10 de la présente loi, le Gouvernement
-peut, par voie d'ordonnance, déléguer aux départements, à la
-Chancellerie, à des services ou offices subordonnés et à certains
-fonctionnaires, la compétence de prendre des décisions et autres
-mesures administratives et celle de conclure des contrats.
+Art. 1114)
+Sous réserve de l'article 10 de la présente loi, le
+Gouvernement peut, par voie d'ordonnance, déléguer aux départements,
+à la Chancellerie, à des services ou offices subordonnés et à certains
+employés de l’administration cantonale, la compétence de prendre des
+décisions et autres mesures administratives et celle de conclure des
+contrats.
 
 3
 
@@ -265,18 +267,28 @@ département et le chancelier;
 4
 
 172.11
-c) il informe régulièrement ses collègues des affaires gouvernementales
-en cours;
+c)
+
+il
+informe
+régulièrement
+ses
+collègues
+des
+affaires
+gouvernementales en cours;
 d) il veille, en collaboration avec le chancelier, à ce que la population
 soit informée des travaux du Gouvernement et de l'administration;
-e) il veille à ce que le Gouvernement exerce efficacement la surveillance
-de l'administration cantonale; il peut proposer à ce sujet les mesures
-qu'il estime opportunes;
-f) il coordonne l'activité du Gouvernement avec les travaux du
+e) il veille à ce que le Gouvernement exerce efficacement la
+surveillance de l'administration cantonale; il peut proposer à ce
+sujet les mesures qu'il estime opportunes;
+f)
+il coordonne l'activité du Gouvernement avec les travaux du
 Parlement;
-g) il représente le Gouvernement dans le Canton et à l'extérieur de
-celui-ci; il peut être secondé dans cette tâche par les autres membres
-du Gouvernement, par le chancelier et des fonctionnaires supérieurs.
+g)14) il représente le Gouvernement dans le Canton et à l'extérieur de
+celui-ci; il peut être secondé dans cette tâche par les autres
+membres du Gouvernement, par le chancelier et des employés de
+l’administration cantonale.
 Décisions
 présidentielles
 
@@ -630,6 +642,10 @@ liés à la prolongation de la législature, en vigueur depuis le 1er décembre 
 Nouvelle teneur du titre selon le ch. IV de la loi du 1er septembre 2010 modifiant les
 actes législatifs liés à la prolongation de la législature, en vigueur depuis le
 1er décembre 2010
+14)
+Nouvelle teneur selon le ch. III de la loi du 1er octobre 2014 portant modification des
+actes législatifs liés au changement de statut des magistrats, fonctionnaires,
+employés de l’Etat et des enseignants, en vigueur depuis le 1er janvier 2015
 2)
 
 10
