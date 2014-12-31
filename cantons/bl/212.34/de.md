@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "212.34"
 title: "Verordnung über den Normalarbeitsvertrag für Hauspersonal"
 lang: "de"
-version: "2013-03-01"
-source: "https://www.lexfind.ch/tolv/10709/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/10715/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2867"
 format: "pdf"
 ---
@@ -15,18 +15,21 @@ format: "pdf"
 
 Verordnung
 über den Normalarbeitsvertrag für Hauspersonal
-Vom 15. Dezember 1998 (Stand 1. März 2013)
+Vom 15. Dezember 1998 (Stand 1. Januar 2015)
 
-Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 3 des Gesetzes über die Einführung des Obligationenrechts vom 19. November 1981 1) (EG
-OR), beschliesst:
+Der Regierungsrat des Kantons Basel-Landschaft,
+gestützt auf § 3 des Gesetzes über die Einführung des Obligationenrechts vom
+19. November 19811) (EG OR),
+beschliesst:
 
 1 Allgemeine Bestimmungen
 § 1
 Örtlicher und sachlicher Geltungsbereich
 1
-Dieser Normalarbeitsvertrag (NAV) findet Anwendung auf alle im Kanton Basel-Landschaft bestehenden Arbeitsverhältnisse zwischen Arbeitgebenden und
+Dieser Normalarbeitsvertrag (NAV) findet Anwendung auf alle im Kanton Ba sel-Landschaft bestehenden Arbeitsverhältnisse zwischen Arbeitgebenden und
 Arbeitnehmenden (nachfolgend Hauspersonal genannt), die ausschliesslich
-oder überwiegend hauswirtschaftliche Arbeiten in einem Privathaushalt oder einem Kollektivhaushalt (Pension, Heim oder Krankenhaus) verrichten.
+oder überwiegend hauswirtschaftliche Arbeiten in einem Privathaushalt oder
+einem Kollektivhaushalt (Pension, Heim oder Krankenhaus) verrichten.
 2
 Hauswirtschaftliche Praktika und «Au-pair»-Verhältnisse sind eingeschlossen.
 3
@@ -41,6 +44,17 @@ Vereinbarungen, die von den Regeln dieses Normalarbeitsvertrages zuungunsten des
 6
 Wo weder durch diesen Normalarbeitsvertrag noch durch Parteiabrede etwas
 Besonderes geregelt wird, gelten die Bestimmungen des OR.
+
+1) GS 28.87, aufgehoben per 1. April 2003 und ersetzt durch die Fassung vom 17. Oktober 2002, GS 34.0809, SGS 212
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0455
+
+2
+
+212.34
+
 § 2
 Persönlicher Geltungsbereich
 1
@@ -48,31 +62,19 @@ Als Hauspersonal gelten alle Personen, die voll- oder teilzeitig im Hausdienst
 gegen Entgelt beschäftigt sind, gleichgültig, ob sie bei der Arbeitgeberschaft
 wohnen oder nicht.
 2
-Als hauswirtschaftliche Arbeiten im Sinne von § 1 Absatz 1 dieser Verordnung
-gelten insbesondere:
+Als hauswirtschaftliche Arbeiten im Sinne von § 1 Absatz 1 dieser Verordnung gelten insbesondere:
 a.
 das Leiten eines Haushaltes;
-1) GS 28.87, SGS 212
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0455
-
-212.34
-
-2
 b.
-c.
-d.
-e.
-f.
-
 Reinigungsarbeiten im Haushalt;
+c.
 die Besorgung der Wäsche;
+d.
 die allgemeine Pflege des Haushaltes;
+e.
 das Kochen;
+f.
 die Mithilfe bei der Kindererziehung.
-
 § 3
 Allgemeine gegenseitige Pflichten
 1
@@ -85,9 +87,8 @@ muss sich an die Hausordnung halten.
 3
 Gegen Unfall- und Krankheitsgefahren trifft die Arbeitgeberschaft die notwendigen und zumutbaren Schutzmassnahmen.
 4
-Bei Hauspersonal, das durch ein Unternehmen für temporäre Arbeit angestellt
-wird, trägt dieses Unternehmen die Pflichten der Arbeitgeberschaft. Zusätzlich
-ist der Einsatzhaushalt für die Einhaltung derjenigen Fürsorgepflichten verantwortlich, die sich aus der Arbeitsleistung am Arbeitsort ergeben.
+Bei Hauspersonal, das durch ein Unternehmen für temporäre Arbeit angestellt wird, trägt dieses Unternehmen die Pflichten der Arbeitgeberschaft. Zusätzlich ist der Einsatzhaushalt für die Einhaltung derjenigen Fürsorgepflichten
+verantwortlich, die sich aus der Arbeitsleistung am Arbeitsort ergeben.
 
 2 Arbeits- und Ruhezeit, Freizeit, Sonn- und Feiertage, Ferien,
 Weiterbildung
@@ -102,14 +103,6 @@ b.
 Au-pair-Personal: 25 Stunden.
 2
 Dem Hauspersonal ist eine tägliche Ruhezeit von mindestens 11 aufeinanderfolgenden Stunden zu gewähren.
-3
-Die Ruhezeit kann für erwachsenes Hauspersonal einmal in der Woche bis
-auf 8 Stunden herabgesetzt werden, sofern die Dauer von 8 Stunden im Durchschnitt von 2 Wochen eingehalten wird.
-4
-Bei Jugendlichen bis zum vollendeten 19. Altersjahr muss eine zusammenhängende Ruhezeit von 12 Stunden eingehalten werden. In Ausnahmefällen
-dürfen Jugendliche bis zum vollendeten 16. Altersjahr bis spätestens 20 Uhr
-und Jugendliche von mehr als 16 Jahren bis spätestens 22 Uhr beschäftigt
-werden.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -119,47 +112,52 @@ GS 33.0455
 
 212.34
 
-5
+3
 
+Die Ruhezeit kann für erwachsenes Hauspersonal einmal in der Woche bis
+auf 8 Stunden herabgesetzt werden, sofern die Dauer von 8 Stunden im
+Durchschnitt von 2 Wochen eingehalten wird.
+4
+Bei Jugendlichen bis zum vollendeten 19. Altersjahr muss eine zusammenhängende Ruhezeit von 12 Stunden eingehalten werden. In Ausnahmefällen
+dürfen Jugendliche bis zum vollendeten 16. Altersjahr bis spätestens 20 Uhr
+und Jugendliche von mehr als 16 Jahren bis spätestens 22 Uhr beschäftigt
+werden.
+5
 Zum Hüten der Kinder am Abend darf das Hauspersonal höchstens zweimal
 in der Woche angehalten werden. Diese Betreuungszeit gilt als Arbeitszeit und
 ist zu kompensieren oder als Überstundenarbeit zu vergüten.
 6
-Au-pair-Personal darf in der Regel nur halbtags im Haushalt mithelfen, die übrige Zeit soll der sprachlichen Aus- und Weiterbildung dienen.
+Au-pair-Personal darf in der Regel nur halbtags im Haushalt mithelfen, die
+übrige Zeit soll der sprachlichen Aus- und Weiterbildung dienen.
 7
-Nachtarbeit in der Zeit zwischen 23.00 und 06.00 Uhr ist nur in Ausnahmefällen zulässig und mit einem Zuschlag von 25% auf den Bruttolohn zu vergüten.
+Nachtarbeit in der Zeit zwischen 23.00 und 06.00 Uhr ist nur in Ausnahmefäl len zulässig und mit einem Zuschlag von 25% auf den Bruttolohn zu vergüten.
 § 5
 Überstunden
 1
 Werden über die vereinbarte Arbeitszeit hinaus Überstunden angeordnet, so
-ist das Hauspersonal zu deren Leistung soweit verpflichtet, als es diese zu leisten vermag und sie ihm nach Treu und Glauben zugemutet werden können.
+ist das Hauspersonal zu deren Leistung soweit verpflichtet, als es diese zu
+leisten vermag und sie ihm nach Treu und Glauben zugemutet werden können.
 2
-Überstundenarbeit ist durch Freizeit auszugleichen. Ist eine Zeitkompensation
-nicht möglich, ist Lohn zu bezahlen, der sich nach dem Bruttolohn inklusive Naturallohn bemisst. Zusätzlich zum Lohn ist ein Zuschlag von mindestens 25%
-zu entrichten.
+Überstundenarbeit ist durch Freizeit auszugleichen. Ist eine Zeitkompensation nicht möglich, ist Lohn zu bezahlen, der sich nach dem Bruttolohn inklusive
+Naturallohn bemisst. Zusätzlich zum Lohn ist ein Zuschlag von mindestens
+25% zu entrichten.
 3
 Bei Jugendlichen bis zum vollendeten 19. Altersjahr ist die Überstundenarbeit
 in allen Fällen durch entsprechende Freizeit auszugleichen.
 § 6
 Freizeit
 1
-Dem Hauspersonal sind jede Woche zwei freie Tage, in der Regel der Sonntag sowie ein freier Werktag oder zwei halbe Werktage, zu gewähren. Ein halber freier Tag soll in der Regel nachmittags um 14.00 Uhr beginnen und den
-Abend miteinschliessen.
+Dem Hauspersonal sind jede Woche 2 freie Tage, in der Regel der Sonntag
+sowie ein freier Werktag oder 2 halbe Werktage, zu gewähren. Ein halber freier
+Tag soll in der Regel nachmittags um 14.00 Uhr beginnen und den Abend mit einschliessen.
 2
 Kann nicht regelmässig ein ganzer Sonntag freigegeben werden, ist ein
 Werktag als entsprechender wöchentlicher Ruhetag einzuräumen.
 3
-Mindestens einmal im Monat ist die wöchentliche Freizeit von zwei Tagen zusammenhängend zu gewähren.
+Mindestens einmal im Monat ist die wöchentliche Freizeit von 2 Tagen zusammenhängend zu gewähren.
 4
-Das bei der Arbeitgeberschaft wohnende Hauspersonal hat auch an den freien Tagen und Halbtagen gemäss Absatz 1 Anspruch auf die übliche Verpflegung. Auf Wunsch des Hauspersonals ist an deren Stelle eine Barvergütung
-für nicht bezogene Mahlzeiten zu gewähren, die sich nach den Verpflegungs-Ansätzen der AHV richtet.
-§ 7
-Arbeit an Sonn- und Feiertagen
-1
-Wenn das Hauspersonal an einem nicht auf einen Sonntag fallenden gesetzlich anerkannten Feiertag arbeitet, ist ihm dafür ein zusätzlicher freier Tag einzuräumen.
-2
-Mindestens einmal im Jahr sind zwei aufeinanderfolgende Feiertage zusammenhängend freizugeben.
-
+Das bei der Arbeitgeberschaft wohnende Hauspersonal hat auch an den frei en Tagen und Halbtagen gemäss Absatz 1 Anspruch auf die übliche Verpflegung. Auf Wunsch des Hauspersonals ist an deren Stelle eine Barvergütung
+für nicht bezogene Mahlzeiten zu gewähren, die sich nach den VerpflegungsAnsätzen der AHV richtet.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.0455
@@ -168,11 +166,16 @@ GS 33.0455
 
 212.34
 
+§ 7
+Arbeit an Sonn- und Feiertagen
+1
+Wenn das Hauspersonal an einem nicht auf einen Sonntag fallenden gesetzlich anerkannten Feiertag arbeitet, ist ihm dafür ein zusätzlicher freier Tag einzuräumen.
+2
+Mindestens einmal im Jahr sind 2 aufeinanderfolgende Feiertage zusammenhängend freizugeben.
 3
-
-An Sonn- und Feiertagen ist die Arbeit auf das dringend Notwendige zu beschränken. Der zu entrichtende Lohn bemisst sich nach dem Bruttolohn inklusive Naturallohn und einem Zuschlag von mindestens 50%.
+An Sonn- und Feiertagen ist die Arbeit auf das dringend Notwendige zu be schränken. Der zu entrichtende Lohn bemisst sich nach dem Bruttolohn inklu sive Naturallohn und einem Zuschlag von mindestens 50%.
 4
-Bei Arbeitsverhältnissen, die ausschliesslich für die Arbeitsleistung an Sonntagen und an gesetzlichen Feiertagen eingegangen werden oder solche Arbeit
+Bei Arbeitsverhältnissen, die ausschliesslich für die Arbeitsleistung an Sonn tagen und an gesetzlichen Feiertagen eingegangen werden oder solche Arbeit
 fest einbeziehen, kann der Lohnzuschlag direkt in den entsprechend höheren
 Lohn eingerechnet werden.
 5
@@ -210,14 +213,8 @@ Arztbesuche
 Bei Vollzeitbeschäftigten und bei Teilzeitbeschäftigten mit einem Pensum von
 mindestens 70% wird die für ärztliche und zahnärztliche Behandlung erforderliche Zeit als Arbeitszeit angerechnet.
 2
-Bei mehr als 2 Behandlungen pro Woche kann eine Verrechnung mit der Freizeit stattfinden.
-§ 10
-Ferienanspruch
-1
-Das Hauspersonal hat Anspruch auf folgende bezahlte Ferien pro Jahr:
-a.
-bis zum vollendeten 20. Altersjahr: 5 Wochen;
-
+Bei mehr als 2 Behandlungen pro Woche kann eine Verrechnung mit der
+Freizeit stattfinden.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.0455
@@ -226,8 +223,13 @@ GS 33.0455
 
 212.34
 
+§ 10
+Ferienanspruch
+1
+Das Hauspersonal hat Anspruch auf folgende bezahlte Ferien pro Jahr:
+a.
+bis zum vollendeten 20. Altersjahr: 5 Wochen;
 b.
-
 zwischen dem vollendeten 20. und dem vollendeten 50. Altersjahr: 4 Wochen;
 c.
 nach dem vollendeten 50. Altersjahr: 5 Wochen.
@@ -241,7 +243,7 @@ Die Arbeitgeberschaft kann den Zeitpunkt der Ferien bestimmen. Sie nimmt
 dabei auf die Wünsche des Hauspersonals soweit wie möglich Rücksicht.
 2
 Die Ferien sind im Verlaufe des betreffenden Anstellungsjahres zu gewähren.
-Mindestens zwei Wochen müssen zusammenhängend gewährt werden.
+Mindestens 2 Wochen müssen zusammenhängend gewährt werden.
 3
 Während der Dauer des Arbeitsverhältnisses dürfen die Ferien nicht durch
 Geldleistungen oder andere Vergünstigungen abgegolten werden. Vorbehalten
@@ -249,10 +251,9 @@ bleibt § 13 Absatz 2.
 § 12
 Kürzung des Ferienanspruches
 1
-Bei Verhinderung des Hauspersonals an der Arbeitsleistung infolge Krankheit,
-Unfall, Schwangerschaft, Niederkunft oder Erfüllung gesetzlicher Pflichten bis
-insgesamt zwei Monate im Kalenderjahr dürfen die Ferien nicht gekürzt werden. Bei längerer Arbeitsunfähigkeit kann die Arbeitgeberschaft die Ferien für
-jeden weiteren vollen Monat der Verhinderung um einen Zwölftel kürzen.
+Bei Verhinderung des Hauspersonals an der Arbeitsleistung infolge Krank heit, Unfall, Schwangerschaft, Niederkunft oder Erfüllung gesetzlicher Pflichten
+bis insgesamt 2 Monate im Kalenderjahr dürfen die Ferien nicht gekürzt werden. Bei längerer Arbeitsunfähigkeit kann die Arbeitgeberschaft die Ferien für
+jeden weiteren vollen Monat der Verhinderung um 1/12 kürzen.
 § 13
 Vergütung der Ferien
 1
@@ -268,10 +269,6 @@ a.
 bei 4 Wochen Ferien 8,33% des Stundenlohnes;
 b.
 bei 5 Wochen Ferien 10,64% des Stundenlohnes.
-§ 14
-Weiterbildung
-1
-Die Arbeitgeberschaft fördert die fachliche Weiterbildung des Hauspersonals.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -280,6 +277,11 @@ GS 33.0455
 6
 
 212.34
+
+§ 14
+Weiterbildung
+1
+Die Arbeitgeberschaft fördert die fachliche Weiterbildung des Hauspersonals.
 
 3 Entlöhnung, Schadenersatz
 § 15
@@ -308,23 +310,14 @@ Naturallohn nach den Verpflegungs-Ansätzen der AHV zu entrichten, ohne
 dass das Hauspersonal zur Nachleistung verpflichtet ist.
 2
 Verweigert die Arbeitgeberschaft dem Hauspersonal ohne hinreichenden
-Grund den Antritt der Arbeitsstelle, so hat dieses ohne Verpflichtung zur Nachleistung Anspruch auf einen Viertel des Bruttolohnes für einen Monat. Ausserdem hat es Anspruch auf Ersatz weiteren Schadens.
+Grund den Antritt der Arbeitsstelle, so hat dieses ohne Verpflichtung zur Nachleistung Anspruch auf 1/4 des Bruttolohnes für einen Monat. Ausserdem hat es
+Anspruch auf Ersatz weiteren Schadens.
 § 17
 Lohn bei verschuldeter Verhinderung des Hauspersonals
 1
 Bleibt das Hauspersonal ohne hinreichenden Grund der Arbeit fern, so hat es
 für diese Zeit keinen Lohnanspruch.
-§ 18
-Lohn bei unverschuldeter Verhinderung des Hauspersonals
-1
-Wird das Hauspersonal ohne Verschulden durch Krankheit, Unfall, Erfüllung
-gesetzlicher Pflichten oder Ausübung eines öffentlichen Amtes an der Arbeitsleistung verhindert, so hat es in folgendem Umfang Anspruch auf Lohnfortzahlung, Unterhalt und eventuelle Pflege, soweit nicht die Kranken- oder Unfallversicherung dafür aufkommt:
-a.
-in den ersten drei Anstellungsmonaten insgesamt 1 Woche;
-b.
-danach im 1. Anstellungsjahr insgesamt 3 Wochen;
-c.
-im 2. und 3. Anstellungsjahr insgesamt je 2 Monate;
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.0455
@@ -333,6 +326,17 @@ GS 33.0455
 
 212.34
 
+§ 18
+Lohn bei unverschuldeter Verhinderung des Hauspersonals
+1
+Wird das Hauspersonal ohne Verschulden durch Krankheit, Unfall, Erfüllung
+gesetzlicher Pflichten oder Ausübung eines öffentlichen Amtes an der Arbeits leistung verhindert, so hat es in folgendem Umfang Anspruch auf Lohnfortzahlung, Unterhalt und eventuelle Pflege, soweit nicht die Kranken- oder Unfallversicherung dafür aufkommt:
+a.
+in den ersten 3 Anstellungsmonaten insgesamt 1 Woche;
+b.
+danach im 1. Anstellungsjahr insgesamt 3 Wochen;
+c.
+im 2. und 3. Anstellungsjahr insgesamt je 2 Monate;
 d.
 im 4. bis 10. Anstellungsjahr insgesamt je 3 Monate;
 e.
@@ -347,9 +351,8 @@ Arbeitsunfähigkeit wegen Schwangerschaft und Niederkunft zählt als Krankheit. 
 Wohnt das Hauspersonal nicht bei der Arbeitgeberschaft, entfällt der Anspruch auf die Pflege.
 4
 Ist das Hauspersonal aus gesundheitlichen Gründen an der Arbeitsleistung
-verhindert, so kann die Arbeitgeberschaft ab dem dritten Tag der Absenz ein
-ärztliches Zeugnis verlangen. In Zweifelsfällen kann die Arbeitgeberschaft auf
-ihre Kosten die Begutachtung der Arbeitsunfähigkeit durch eine von ihr zu bestimmende Vertrauensärzteschaft verlangen.
+verhindert, so kann die Arbeitgeberschaft ab dem 3. Tag der Absenz ein ärztliches Zeugnis verlangen. In Zweifelsfällen kann die Arbeitgeberschaft auf ihre
+Kosten die Begutachtung der Arbeitsunfähigkeit durch eine von ihr zu bestimmende Vertrauensärzteschaft verlangen.
 5
 Die Arbeitgeberschaft hat den Lohn gemäss Absatz 1 und 2 nicht zu entrichten, wenn sie mindestens zur Hälfte auf eigene Kosten zugunsten des Hauspersonals eine auch Schwangerschaft und Niederkunft einschliessende Krankentaggeldversicherung abgeschlossen hat, die während 720 von 900 aufeinanderfolgenden Tagen mindestens 80% des Bruttolohnes erbringt, auch wenn
 das Arbeitsverhältnis vor Krankheitsende aufgelöst worden ist.
@@ -367,21 +370,21 @@ Fachkenntnisse, die zur Ausführung der Arbeiten verlangt werden, sowie der
 Fähigkeiten und Eigenschaften des Hauspersonals, welche die Arbeitgeberschaft gekannt hat oder hätte kennen müssen.
 2
 Die Ersatzpflicht ist auf höchstens die Hälfte eines monatlichen Barlohnes beschränkt.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0455
+
+8
+
+212.34
+
 § 20
 Verrechnung von Schadenersatzforderungen
 1
 Die Arbeitgeberschaft darf Gegenforderungen mit der Lohnforderung nur soweit verrechnen, als diese pfändbar ist, jedoch dürfen Ersatzforderungen für
 absichtlich zugefügten Schaden unbeschränkt verrechnet werden.
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0455
-
-212.34
-
-8
 4 Schwangerschaft und Mutterschaft
-
 § 21
 Beschäftigung und Schutz
 1
@@ -397,9 +400,8 @@ Schwangere Frauen dürfen nur mit ihrem Einverständnis zwischen 20.00 Uhr
 und 6.00 Uhr beschäftigt werden. Ab der 8. Woche vor der Niederkunft dürfen
 sie nicht zwischen 20.00 Uhr und 6.00 Uhr beschäftigt werden.
 5
-Weibliches Hauspersonal darf nach der Niederkunft während acht Wochen
-nicht und danach bis zur 16. Woche nur mit seinem Einverständnis beschäftigt
-werden.
+Weibliches Hauspersonal darf nach der Niederkunft während 8 Wochen nicht
+und danach bis zur 16. Woche nur mit seinem Einverständnis beschäftigt werden.
 
 5 Versicherungen
 § 22
@@ -408,13 +410,10 @@ Unfallversicherung
 Gemäss dem Bundesgesetz vom 20. März 1981 1) über die Unfallversicherung
 (UVG) hat die Arbeitgeberschaft das Hauspersonal gegen Berufs-, Nichtberufsunfälle und Berufskrankheiten zu versichern.
 2
-Die Arbeitgeberschaft hat das teilzeitbeschäftigte Hauspersonal, welches weniger als 8 Stunden pro Woche arbeitet, nur gegen Berufsunfälle und -krankheiten zu versichern. *
+Die Arbeitgeberschaft hat das teilzeitbeschäftigte Hauspersonal, welches weniger als 8 Stunden pro Woche arbeitet, nur gegen Berufsunfälle und -krank heiten zu versichern. *
 3
 Die Arbeitgeberschaft übernimmt die Prämie für die obligatorische Versicherung der Berufsunfälle und -krankheiten. Die Prämie für die obligatorische
 Versicherung der Nichtberufsunfälle kann sie zur Hälfte jeweils Ende des Monats vom Lohnguthaben des Hauspersonals in Abzug bringen.
-§ 23
-
-Berufliche Vorsorge
 
 1) SR 832.20
 
@@ -426,13 +425,14 @@ GS 33.0455
 
 212.34
 
+§ 23
+Berufliche Vorsorge
 1
-
-Die Arbeitgeberschaft ist verpflichtet, das Hauspersonal, welches das 17. Altersjahr vollendet hat, nach den Vorschriften des Bundesgesetzes vom 25. Juni
-19821) über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG)
-bei einer registrierten Vorsorgeeinrichtung zu versichern. Sie hat das Hauspersonal dann zu versichern, wenn das Arbeitsverhältnis für eine Dauer von mehr
-als drei Monaten eingegangen worden ist und der Bruttolohn inklusive Naturallohn die Mindesthöhe des koordinierten Lohnes gemäss den Bestimmungen
-des BVG erreicht.
+Die Arbeitgeberschaft ist verpflichtet, das Hauspersonal, welches das 17. Altersjahr vollendet hat, nach den Vorschriften des Bundesgesetzes vom
+25. Juni 19822) über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG) bei einer registrierten Vorsorgeeinrichtung zu versichern. Sie hat
+das Hauspersonal dann zu versichern, wenn das Arbeitsverhältnis für eine
+Dauer von mehr als 3 Monaten eingegangen worden ist und der Bruttolohn inklusive Naturallohn die Mindesthöhe des koordinierten Lohnes gemäss den
+Bestimmungen des BVG erreicht.
 2
 Die Arbeitgeberschaft hat mindestens gleich hohe Beiträge zu entrichten wie
 das Hauspersonal.
@@ -450,10 +450,11 @@ Kündigung
 Die Kündigung hat schriftlich zu erfolgen. Sie muss schriftlich begründet werden, wenn die andere Partei dies verlangt.
 2
 Nach Ablauf der Probezeit kann das Arbeitsverhältnis im 1. Anstellungsjahr
-mit einer Kündigungsfrist von einem Monat, im 2. bis und mit dem 9. Anstellungsjahr mit einer Frist von 2 Monaten und danach mit einer Frist von 3 Monaten je auf das Ende eines Monats gekündigt werden.
+mit einer Kündigungsfrist von einem Monat, im 2. bis und mit dem 9. Anstel lungsjahr mit einer Frist von 2 Monaten und danach mit einer Frist von 3 Monaten je auf das Ende eines Monats gekündigt werden.
 3
-Die Arbeitgeberschaft hat sowohl dem vollzeitbeschäftigten als auch dem teilzeitbeschäftigten Hauspersonal nach erfolgter Kündigung für das Aufsuchen einer anderen Stelle ausserhalb der normalen Freizeit die angemessene Zeit einzuräumen. Das Hauspersonal hat jedoch die Interessen der Arbeitgeberschaft
-zu berücksichtigen.
+Die Arbeitgeberschaft hat sowohl dem vollzeitbeschäftigten als auch dem teil zeitbeschäftigten Hauspersonal nach erfolgter Kündigung für das Aufsuchen
+einer anderen Stelle ausserhalb der normalen Freizeit die angemessene Zeit
+einzuräumen. Das Hauspersonal hat jedoch die Interessen der Arbeitgeberschaft zu berücksichtigen.
 § 26
 Kündigung zur Unzeit
 1
@@ -464,7 +465,7 @@ während das Hauspersonal Zivilschutzdienst, Militärdienst, militärischen
 Frauendienst oder Rotkreuzdienst leistet sowie, sofern die Dienstleistung
 mehr als 11 Tage dauert, während 4 Wochen vorher und nachher;
 
-1) SR 831.40
+2) SR 831.40
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -477,9 +478,9 @@ GS 33.0455
 b.
 
 während das Hauspersonal ohne eigenes Verschulden durch Krankheit
-oder durch Unfall ganz oder teilweise an der Arbeitsleistung verhindert ist,
-und zwar im 1. Anstellungsjahr während 30 Tagen, ab 2. bis und mit 5.
-Anstellungsjahr während 90 Tagen und ab 6. Anstellungsjahr während
+oder durch Unfall ganz oder teilweise an der Arbeitsleistung verhindert
+ist, und zwar im 1. Anstellungsjahr während 30 Tagen, ab 2. bis und mit
+5. Anstellungsjahr während 90 Tagen und ab 6. Anstellungsjahr während
 180 Tagen;
 c.
 während der Schwangerschaft und in den 16 Wochen nach der Niederkunft.
@@ -490,7 +491,8 @@ der Sperrfrist fortgesetzt.
 § 27
 Sofortige Auflösung des Arbeitsverhältnisses
 1
-Aus wichtigen Gründen können sowohl das Hauspersonal als auch die Arbeitgeberschaft das Arbeitsverhältnis jederzeit fristlos auflösen.
+Aus wichtigen Gründen können sowohl das Hauspersonal als auch die
+Arbeitgeberschaft das Arbeitsverhältnis jederzeit fristlos auflösen.
 2
 Als wichtiger Grund ist namentlich jeder Umstand anzusehen, bei dessen
 Vorhandensein der kündigenden Person nach Treu und Glauben die Fortsetzung des Arbeitsverhältnisses nicht mehr zugemutet werden darf.
@@ -506,11 +508,11 @@ Grund, so hat dieses Anspruch auf Ersatz dessen, was es verdient hätte, wenn
 das Arbeitsverhältnis unter Einhaltung der Kündigungsfrist oder durch Ablauf
 der bestimmten Vertragszeit beendigt worden wäre.
 2
-Das Hauspersonal muss sich daran anrechnen lassen, was es infolge der Beendigung des Arbeitsverhältnisses erspart hat und was es durch anderweitige
-Arbeit verdient oder zu verdienen absichtlich unterlassen hat.
+Das Hauspersonal muss sich daran anrechnen lassen, was es infolge der
+Beendigung des Arbeitsverhältnisses erspart hat und was es durch anderweitige Arbeit verdient oder zu verdienen absichtlich unterlassen hat.
 3
 Der Richter kann die Arbeitgeberschaft verpflichten, dem Hauspersonal eine
-Entschädigung zu bezahlen, die er nach freiem Ermessen nach Würdigung al ler Umstände festlegt. Diese Entschädigung darf jedoch den Lohn des Hauspersonals für sechs Monate nicht übersteigen.
+Entschädigung zu bezahlen, die er nach freiem Ermessen nach Würdigung aller Umstände festlegt. Diese Entschädigung darf jedoch den Lohn des Haus personals für 6 Monate nicht übersteigen.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -527,26 +529,23 @@ Arbeitsstelle
 1
 Tritt das Hauspersonal ohne wichtigen Grund die Stelle nicht an oder verlässt
 es diese ohne wichtigen Grund und ohne Einhaltung der Kündigungsfrist, so
-hat die Arbeitgeberschaft Anspruch auf eine Entschädigung, die einem Viertel
-des Barlohnes für einen Monat entspricht. Ausserdem hat sie Anspruch auf
-Ersatz weiteren Schadens.
+hat die Arbeitgeberschaft Anspruch auf eine Entschädigung, die 1/4 des Bar lohnes für einen Monat entspricht. Ausserdem hat sie Anspruch auf Ersatz
+weiteren Schadens.
 2
 Ist der Arbeitgeberschaft kein Schaden oder ein geringerer Schaden erwachsen, als der Entschädigung gemäss Absatz 1 entspricht, so kann sie der
 Richter nach seinem Ermessen herabsetzen.
 3
 Wird der Anspruch auf Entschädigung nicht verrechnet, so ist dieser durch
-Klage oder Betreibung innert 30 Tagen seit dem Nichtantritt oder Verlassen der
-Stelle geltend zu machen; andernfalls ist der Anspruch verwirkt.
+Klage oder Betreibung innert 30 Tagen seit dem Nichtantritt oder Verlassen
+der Stelle geltend zu machen; andernfalls ist der Anspruch verwirkt.
 § 30
 Auflösung des Arbeitsverhältnisses im Todesfall
 1
 Mit dem Tod des Hauspersonals hat die Arbeitgeberschaft den Lohn für einen
-weiteren Monat und nach fünfjähriger Anstellungsdauer für zwei weitere Monate, gerechnet vom Todestag an, zu entrichten, sofern das Hauspersonal eine
-Ehepartnerin bzw. einen Ehepartner oder eine Partnerin bzw. einen Partner in
-eingetragener Partnerschaft oder minderjährige Kinder oder bei Fehlen dieser
-Erben andere Personen hinterlässt, denen gegenüber es eine Unterstützungspflicht erfüllt hat. *
+weiteren Monat und nach fünfjähriger Anstellungsdauer für 2 weitere Monate,
+gerechnet vom Todestag an, zu entrichten, sofern das Hauspersonal eine Ehepartnerin bzw. einen Ehepartner oder eine Partnerin bzw. einen Partner in eingetragener Partnerschaft oder minderjährige Kinder oder bei Fehlen dieser Erben andere Personen hinterlässt, denen gegenüber es eine Unterstützungspflicht erfüllt hat. *
 2
-Mit dem Tod der Arbeitgeberschaft geht das Arbeitsverhältnis auf deren Erben über.
+Mit dem Tod der Arbeitgeberschaft geht das Arbeitsverhältnis auf deren Er ben über.
 § 31
 Abgangsentschädigung
 1
@@ -580,17 +579,16 @@ GS 33.0455
 § 32
 Zeugnis
 1
-Das Hauspersonal kann jederzeit von der Arbeitgeberschaft ein Zeugnis verlangen, das sich über die Art und Dauer des Arbeitsverhältnisses sowie über
+Das Hauspersonal kann jederzeit von der Arbeitgeberschaft ein Zeugnis ver langen, das sich über die Art und Dauer des Arbeitsverhältnisses sowie über
 die Leistungen und das Verhalten ausspricht.
 2
-Auf besonderes Verlangen des Hauspersonals hat sich das Zeugnis auf Angaben über die Art und Dauer des Arbeitsverhältnisses zu beschränken.
+Auf besonderes Verlangen des Hauspersonals hat sich das Zeugnis auf An gaben über die Art und Dauer des Arbeitsverhältnisses zu beschränken.
 
 7 Schlussbestimmungen
 § 33
 Streitigkeiten und Auskunftsstellen
 1
-Streitigkeiten aus dem Arbeitsverhältnis sind beim zuständigen Bezirksgericht
-anhängig zu machen.
+Streitigkeiten aus dem Arbeitsverhältnis sind beim zuständigen Zivilkreisgericht anhängig zu machen. *
 2
 Auskünfte über die Anwendung des Normalarbeitsvertrages können beim
 KIGA, Kantonales Amt für Industrie, Gewerbe und Arbeit, in Pratteln eingeholt
@@ -599,12 +597,13 @@ bezogen werden.
 § 34
 Schriftenkontrolle, Arbeitsbewilligung
 1
-Arbeitgeberschaft und Hauspersonal haben die Vorschriften über die Einwohnerkontrolle (Schriftenabgabe), die Beitragspflicht an AHV, IV und BVG sowie
-die Erwerbsersatzordnung (EO) zu beachten.
+Arbeitgeberschaft und Hauspersonal haben die Vorschriften über die
+Einwohnerkontrolle (Schriftenabgabe), die Beitragspflicht an AHV, IV und BVG
+sowie die Erwerbsersatzordnung (EO) zu beachten.
 2
 Die Arbeitgeberschaft, die ausländisches Personal anstellen will, hat sich vor
-Vertragsabschluss beim Amt für Migration und beim Kantonalen Amt für Industrie, Gewerbe und Arbeit über die erforderlichen Bewilligungen und Auflagen zu
-erkundigen. *
+Vertragsabschluss beim Amt für Migration und beim Kantonalen Amt für Industrie, Gewerbe und Arbeit über die erforderlichen Bewilligungen und Auflagen
+zu erkundigen. *
 § 35
 Aufhebung bisherigen Rechts
 1
@@ -700,6 +699,16 @@ geändert
 
 wg. GS 38.12
 
+28.10.2014
+
+01.01.2015
+
+§ 33 Abs. 1
+
+geändert
+
+GS 2014.107
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.0455
@@ -768,6 +777,16 @@ GS 34.439
 geändert
 
 GS 35.1105
+
+§ 33 Abs. 1
+
+28.10.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.107
 
 § 34 Abs. 2
 
