@@ -3,209 +3,99 @@ jurisdiction: "OW"
 number: "830.114"
 title: "Tarif des Kantonsspitals für den Rettungsdienst"
 lang: "de"
-version: "2005-09-01"
-source: "https://www.lexfind.ch/tolv/70374/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/70376/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13905"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-830.114
-Tarif
-des Kantonsspitals für den Rettungsdienst
-vom 16. August 2005 1
+Tarif des Kantonsspitals für den Rettungsdienst
+
+vom 2. Dezember 2014 (Stand 1. Januar 2015)
+
 Der Regierungsrat des Kantons Obwalden,
-gestützt auf Artikel 8 Buchstabe g des Gesundheitsgesetzes vom
-20. Oktober 1991 2,
-genehmigt folgenden Tarif:
-I.
-1.
 
-Für den Rettungsdienst des Kantonsspitals gelten
-folgende Taxen, falls keine Pauschale angewendet wird:
+gestützt auf Artikel 8 Buchstabe g des Gesundheitsgesetzes vom 20. Oktober 19911),
 
-1.1
+beschliesst:
 
-Grundtaxe
-Zuschlag je Kilometer, eingeschlossen Chauffeur und
-eine Begleitperson
-– bis 100 km
-– 101 bis 200 km
-– 201 bis 400 km
-– ab 401 km
+###### Art. 1 Genehmigung
 
-250.00
+1 Der Tarif Rettungsdienst 2015 des Kantonsspitals gemäss Anhang wird genehmigt.
 
-1.2
+###### Art. 2 Aufhebung bisherigen Rechts
 
-Mindesttaxe
+1 Der Tarif des Kantonsspitals für den Rettungsdienst vom 16. August 20052 wird aufgehoben.
 
-Keine
+###### Art. 3 Inkrafttreten
 
-1.3
+1 Der Tarif tritt am 1. Januar 2015 in Kraft.
 
-Zuschläge für Wartezeiten
-Über ¼ Std. wird jede volle und angebrochene
-Viertelstunde berechnet mit
+Anhang (Tarif Rettungsdienst 2015)
 
-50.00
+| 1.1 Grundtaxe Primäreinsatz | (Pauschaltarif) | 900.–3 |
+|---|---|---|
+| Notfalleinsatz Dringlichkeitsstufen D1, D2, D3<br>(Besatzung: mind. 1 Dipl. RS)<br>Bis 100 km sind in Grundtaxe enthalten |  |  |
+| 1.2 Grundtaxe Sekundäreinsatz | (Pauschaltarif) | 550.– |
+| Geplanter Einsatz Dringlichkeitsstufen D1, D2, D3<br>(Besatzung: mind. 1 Dipl. RS)<br>Bis 100 km sind in Grundtaxe enthalten |  |  |
+| 1.3 Grundtaxe Leerfahrt | (Pauschaltarif) | 900.– |
+| Dringlichkeitsstufen D1, D2, D3<br>- Einsatz ohne Patiententransport, ambulant (verrechenbar) - Einsatz ohne Patientenkontakt (nicht verrechenbar)<br>(Besatzung: mind. 1 Dipl. RS) |  |  |
+| Bis 100 km sind in Grundtaxe enthalten |  |  |
+| 1.4 Zuschlag für km |  |  |
+| 1.4.1 Ab 101 km / pro km |  | 6.– |
+| 1.5 Zuschlag zweite Begleitperson | (Pauschaltarif) | 300.– |
+| (z.B. Hebamme, IPS-Begleitung, andere zusätzliche Fachperson) |  |  |
+| 1.6 Zuschlag Notarzt |  |  |
+| 1.6.1 Für erste Stunde<br>1.6.2 Für jede weitere ½ Stunde<br>Notarzteinsätze für Fremdrettungsdienste mit Pauschaltarif und Zeitzuschlägen berechnen | 440.–<br>100.– |  |
+| 1.7 Zuschlag für Einsatzleiter EL-Sanität | (Pauschaltarif) |  |
+| Für Gross- und/oder Spezialeinsatz mit Patientenbeteiligung<br>1.7.1 Einsatzleiter EL-Sanität bei 1 Patient<br>1.7.2 Einsatzleiter EL-Sanität ab 2 Patienten (je Patient) | 250.–<br>125.– |  |
+| 1.8 Zuschlag Nacht-, Sonn- und Feiertage |  |  |
+| 25% Zuschlag auf Tarifposition 1.1 – 1.3 / 1.10<br>Nachtzuschlag: 20.00 – 06.00 Uhr<br>Sonn- und Feiertage: 24.00 – 24.00 Uhr<br>(Zuschlag für Nacht-, Sonn- oder Feiertag) |  |  |
 
-1.4
+| 1.9 Medizinische Leistungen | (Pauschalstufentarife) |  |
+|---|---|---|
+| 1.9.1 Verrechnungsstufe 1<br>Kleine medizinische Leistung und Sachaufwand<br>(Monitoring, einfache Überwachung, Pat-Transfer<br>mit Hilfsmittel, Lagerung, Immobilisation, Sauerstoff) | 100.– |  |
+| 1.9.2 Verrechnungsstufe 2<br>Mittlere medizinische Leistung und Sachaufwand<br>(zusätzlich Medikamente, Infusion) | 200.– |  |
+| 1.9.3 Verrechnungsstufe 3<br>Grosse medizinische Leistung und Sachaufwand<br>(zusätzliche Massnahmen wie 12er-EKG-Transmission, aufwendige Rettungsaktion | 300.– |  |
+| 1.9.4 Verrechnungsstufe 4<br>Komplexe medizinische Leistungen und Sachaufwand<br>(zusätzliche Massnahmen wie Reanimation, Einsatz Autopulse, I.O. Bohrer, Einsätze mit Indikation Schockraum, aufwendige IPS-Verlegungen | 400.– |  |
+| 1.10 Pauschaltarife Sekundäreinsätze |  |  |
+| Luzerner Kantonsspital LU nach Stans (34) | 550.– |  |
+| Luzerner Kantonsspital LU nach Sarnen (48) | 550.– |  |
+| Luzerner Kantonsspital LU nach Zug (60) | 550.– |  |
+| Luzerner Kantonsspital LU nach Aarau (100) | 550.– |  |
+| Luzerner Kantonsspital LU nach St. Urban (100) | 550.– |  |
+| Luzerner Kantonsspital LU nach Zürich USZ (112) | 622.– |  |
+| Luzerner Kantonsspital LU nach Bern Inselspital (226) | 1 300.– |  |
+| Luzerner Kantonsspital LU nach Luzerner Kantonsspital WO (46) | 550.– |  |
+| Luzerner Kantonsspital LU nach Luzerner Kantonsspital SU (51) | 550.– |  |
+| Luzerner Kantonsspital LU nach Montana (325) | 1 900.– |  |
+| Luzerner Kantonsspital LU nach Nottwil (40) | 500.– |  |
+| Luzerner Kantonsspital SU nach Luzerner Kantonsspital WO (46) | 550.– |  |
+| Luzerner Kantonsspital SU nach Nottwil (9) | 320.– |  |
+| Luzerner Kantonsspital WO nach Nottwil (32) | 490.– |  |
+| Luzerner Kantonsspital SU nach St. Urban (60) | 550.– |  |
+| Luzerner Kantonsspital WO nach St. Urban (63) | 550.– |  |
+| Spital Stans nach Sarnen (38) | 550.– |  |
+| \* zuzüglich allfällige Zuschläge |  |  |
+| 1.11 Mehrfachtransporte |  |  |
+| 1.11.1 Mehrere Personen (bei 2 Personen) | = je ¾ des Gesamttarifs |  |
+| 1.11.2 Mehrere Personen (bei 3 + Personen) | = je ½ des Gesamttarifs |  |
 
-Zuschlag für Isoletten-Transport per ¼ Std.,
-eingeschlossen KISPI-Team
+| 1.12 Einsätze ausserhalb des Kantonsgebiets |  |  |  |
+|---|---|---|---|
+| Für Einsätze ausserhalb Kantonsgebiet gelten Tarifpositionen 1.1 – 1.12<br>Zusätzlich effektive Gebühren für Bahnverlad, Fähren- oder Tunnelbenutzung, Verpflegung, Unterkunft (wenn Einsätze mehr als 6 Stunden dauern) |  |  |  |
+| 1.12.1 Gebühren für Bahnverlad |  |  |  |
+| 1.12.2 Gebühren für Fähren- oder Tunnelbenutzung |  |  |  |
+| 1.12.3 Autostrassengebühren |  |  |  |
+| 1.12.4 Verpflegung für Equipe |  |  |  |
+| 1.12.5 Unterkunft |  |  |  |
+| 1.13 Einsätze Ausland |  |  |  |
+| Für Auslandeinsätze in jedem Fall über die SNZ 144 eine Richtofferte einholen lassen und Kostengutsprache abklären. Für Auslandeinsätze gelten Tarifpositionen 1.1 – 1.9 und 1.11 abzüglich 20% Kostenermässigung auf die erwähnten Tarifpositionen.<br>Anfallende Spezialgebühren sind mit effektiven Kosten gemäss Tarifposition 1.12.1 – 1.12.5 zu berechnen. |  |  |  |
+| 1.14 Event- und Spezialeinsätze |  |  |  |
+| Für geplante Event- und Spezialeinsätze muss in jedem Fall über Leitung Fachbereich Notorganisation & Spezialdienste eine Offerte eingeholt werden.<br>(Preise gemäss Spezialreglement) |  |  |  |
+| 1.15 Isoletten-Transport |  |  |  |
+| 1.15.1 Isoletten-Transport mit Tarifpositionen 1.1 – 1.4 / 1.10 / 1.12 / 1.13<br>berechnen |  |  |  |
+| 7.15.2 zusätzliche Transportpauschale<br>zusätzliche Leistungen für KISPI-Team werden separat via KISPI verrechnet. | (Pauschaltarif) | 400.– |  |
 
-100.00
-
-1.5
-
-Zuschlag für zweite Begleitperson pro ¼ Std.,
-eingeschlossen Leistungen
-(Anästhesie/Notarzt/Hebamme)
-
-90.00
-
-1.6
-
-Zuschlag für Wagenreinigung pro ¼ Std.
-
-40.00
-
-1.7
-
-Zuschläge für medizinische Leistungen, pauschal
-– Verrechnungsstufe 0
-
-Keine
-
-1
-2
-
-OGS 2005, 50
-GDB 810.1
-
-Fr.
-
-7.50
-7.10
-6.80
-5.00
-
-830.114
-– Verrechnungsstufe 1 (Transport mit einfachem therap.
-Aufwand)
-– Verrechnungsstufe 2 (Transport mit mittlerem therap.
-Aufwand)
-– Verrechnungsstufe 3 (Transport mit hohem therap.
-Aufwand)
-1.8
-
-Sonstige Zuschläge auf die Ansätze
-Nachtzuschlag (18.00 bis 07.00)
-Samstags-/Sonntags-/Feiertagszuschlag (07.00 bis
-18.00)
-
-2.
-
-Für nachstehende Fahrten gelten folgende Pauschalen,
-zuzüglich allfällige Zuschläge:
-
-KS Luzern – KS Nidwalden
-KS Luzern – KS Obwalden
-KS Luzern – KS Zug
-KS Luzern – KS Aarau
-KS Luzern – Spital Wolhusen
-KS Luzern – Spital Sursee
-KS Luzern – PK St. Urban
-KS Luzern – Zürich USZ
-KS Luzern – Bern Inselspital
-KS Luzern – Montana
-KS Luzern – PZ Nottwil
-Spital Sursee – Spital Wolhusen
-Spital Sursee – PZ Nottwil
-KS Nidwalden – KS OW
-KS Zug – Zürich USZ
-KS Zug – Zürich Triemli
-
-500.00
-610.00
-700.00
-1 000.00
-590.00
-630.00
-1 000.00
-1 040.00
-1 780.00
-2 460.00
-550.00
-590.00
-310.00
-530.00
-760.00
-740.00
-
-320.00
-
-25 %
-
-Gleichzeitiger Mehrfachtransport
-– je 75 Prozent des Tarifs bei zwei Patienten
-– je 50 Prozent des Tarifs bei drei und mehr Patienten
-
-Fr.
-
-160.00
-
-25 %
-
-1.9
-
-Tag
-
-80.00
-
-Nacht/
-Wochenende/
-Feiertag
-Fr.
-
-Kilometer
-
-625.00
-762.50
-875.00
-1 250.00
-737.50
-787.50
-1 250.00
-1 300.00
-2 225.00
-3 075.00
-687.50
-737.50
-387.50
-662.50
-950.00
-925.00
-
-34
-48
-60
-100
-46
-51
-100
-112
-226
-325
-40
-46
-9
-38
-68
-66
-
-Besteht für eine Fahrt keine Pauschale, so werden die Einzeltarife
-angewendet.
-II.
-Der Tarif tritt auf den 1. September 2005 in Kraft.
-2
+[^1]: GDB 810.1 2 OGS 2005, 50
+[^2]: Beträge in Franken
