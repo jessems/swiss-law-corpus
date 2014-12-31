@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "750.1"
 title: "Energiegesetz"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/7194/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/7196/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1992"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Energiegesetz
 (kEnG)
-vom 24. September 2001 (Stand 1. Januar 2012)
+vom 24. September 2001 (Stand 1. Januar 2015)
 
 Der Kantonsrat von Appenzell Ausserrhoden,
 gestützt auf das eidgenössische Energiegesetz vom 26. Juni 19981) sowie
@@ -554,28 +554,26 @@ Art. 18a * Energiefonds
 
 Der Kanton errichtet einen Fonds zur Finanzierung von Massnahmen nach
 Art. 18 Abs. 1.
+2
 
+Der Fonds wird im Rahmen der verfügbaren Mittel geäufnet bis zu einer
+maximalen Höhe von 4,5 Millionen Franken. *
 10
 
 Ausserrhodische Gesetzessammlung
 
-750.1
-
-2
-
-Der Fonds wird geäufnet mit einem Drittel der Erträge aus Beteiligungen an
-Energiegesellschaften sowie aus allgemeinen Staatsmitteln bis zu einer maximalen Höhe von 4,5 Millionen Franken.
 3
 
-Der Kantonsrat legt den Beitrag des Kantons im Voranschlag so fest, dass
-der Fonds für das Voranschlagsjahr eine minimale Höhe von 1,5 Millionen
-Franken aufweist.
+Der Kantonsrat legt den Beitrag des Kantons im Voranschlag fest. *
+
 4
 
 Der Fonds ist Bestandteil der Staatsrechnung.
 
 V. Schlussbestimmungen
 Art. 19
+
+750.1
 
 (5.)
 
@@ -617,25 +615,27 @@ Kantonale Behörden erheben Gebühren nach dem Gesetz über die Gebühren in Ver
 
 Die Gemeinden erheben Gebühren nach dem Gesetz über die Gebühren
 der Gemeinden2).
+Art. 22
+
+Übergangsbestimmung
+
+1
+
+Dieses Gesetz wird auf alle laufenden Verfahren angewendet.
+
 1)
-2)
 
 bGS 233.2
 bGS 153.2
 
+2)
+
 11
 
 750.1
-Art. 22
-1
+Art. 23
 
 Ausserrhodische Gesetzessammlung
-
-Übergangsbestimmung
-
-Dieses Gesetz wird auf alle laufenden Verfahren angewendet.
-
-Art. 23
 
 Aufhebung bisherigen Rechts
 
@@ -954,6 +954,8 @@ Beschluss
 21.02.2011
 21.02.2011
 21.02.2011
+16.06.2014
+16.06.2014
 
 14
 
@@ -963,21 +965,29 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2012
+01.01.2015
+01.01.2015
 
 Element
 Art. 18 Abs. 2
 Art. 18a
 Art. 23 Abs. 1
+Art. 18a Abs. 2
+Art. 18a Abs. 3
 
 Änderung
 geändert
 eingefügt
+geändert
+geändert
 geändert
 
 Lf. Nr. / Abl.
 1196 / 2011, S. 248
 1196 / 2011, S. 248
 1196 / 2011, S. 248
+1266 / 2014, S. 688
+1266 / 2014, S. 688
 
 Ausserrhodische Gesetzessammlung
 
@@ -1244,6 +1254,8 @@ Lf. Nr. / Abl.
 750.1
 Element
 Art. 18a
+Art. 18a Abs. 2
+Art. 18a Abs. 3
 Art. 23 Abs. 1
 Art. 25 Abs. 2
 
@@ -1253,11 +1265,15 @@ Ausserrhodische Gesetzessammlung
 
 Beschluss
 21.02.2011
+16.06.2014
+16.06.2014
 21.02.2011
 13.09.2010
 
 Inkrafttreten
 01.01.2012
+01.01.2015
+01.01.2015
 01.01.2012
 01.01.2011
 
@@ -1265,8 +1281,12 @@ Inkrafttreten
 eingefügt
 geändert
 geändert
+geändert
+geändert
 
 Lf. Nr. / Abl.
 1196 / 2011, S. 248
+1266 / 2014, S. 688
+1266 / 2014, S. 688
 1196 / 2011, S. 248
 1173 / 2010, S. 1124
