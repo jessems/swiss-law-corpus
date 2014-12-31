@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/679"
 title: "Ordonnance du DDPS du 28 novembre 2003 concernant l'instruction prémilitaire (OInstr prém DDPS)"
 short: "OInstr prém DDPS"
 lang: "fr"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/679/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-679-20140101-fr-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/679/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-679-20150101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernant l’instruction prémilitaire
 512.151
 
 (OInstr prém DDPS)
-du 28 novembre 2003 (Etat le 1er janvier 2014)
+du 28 novembre 2003 (Etat le 1er janvier 2015)
 
 Le Département fédéral de la défense, de la protection de la population et
 des sports (DDPS),
@@ -92,53 +92,27 @@ Direction et organisation
 1 Les cours d’instruction prémilitaire et les cours de formation des moniteurs sont
 
 organisés en Suisse, sous la direction et le contrôle des unités structurelles suivantes:
-a.
-
-Cours pour explorateurs radio
-
+a. Cours pour explorateurs radio
 Formation d’application des transmissions et d’aide au commandement
-
-b.
-
-Cours de musique militaire
-
+b. Cours de musique militaire
 Centre de compétences de la musique
 militaire
-
-c.
-
-Cours pour pontonniers
-
+c. Cours pour pontonniers
 Formation d’application du génie/
 du sauvetage
-
-d.
-
-Ccours pour jeunes automobilistes
-
+d. Cours pour jeunes automobilistes
 Formation d’application de la
 logistique
-
-e.
-
-Cours du train et cours vétérinaires
-
+e. Cours du train et cours vétérinaires
 Centre de compétence animalier et
 vétérinaire de l’armée
-
-f.
-
-Cours pour maréchaux-ferrants
-
+f. Cours pour maréchaux-ferrants
 Centre de compétence animalier et
 vétérinaire de l’armée
-
 g.3 Cours sanitaires
-
 Formation d’application de
 la logistique/Affaires sanitaires
 de la Base logistique de l’armée
-
 2 En accord avec le commandant des Forces terrestres, les unités structurelles diri-
 
 geantes peuvent confier à des sociétés militaires ou à des associations faîtières militaires l’organisation des cours d’instruction.
@@ -284,7 +258,7 @@ Non publiée au RO.
 
 Instruction prémilitaire. O du DDPS
 
-Annexe
+Annexe7
 (art. 6, al. 1)
 
 Indemnités
@@ -321,28 +295,14 @@ Indemnités de cours versées aux commissaires et aux participants
 
 1 Les indemnités journalières suivantes sont versées:
 
-a.
-
-aux inspecteurs
-
-80 francs
-
-b.
-
-aux conférenciers
+a. aux inspecteurs
+b. aux conférenciers
+c. aux chefs des cours de formation des moniteurs
+d. aux participants à des cours de formation des moniteurs
 
 80 francs
-
-c.
-
-aux chefs des cours de formation des moniteurs
-
+80 francs
 60 francs
-
-d.
-
-aux participants à des cours de formation des moniteurs
-
 40 francs
 
 2 Le temps consacré à l’activité est calculé depuis le départ du lieu de travail ou de
@@ -359,19 +319,26 @@ Ch. 3
 Indemnités pour frais de transport versées aux commissaires et aux
 participants
 
-1 Les commissaires et les participants aux cours d’instruction prémilitaire et aux
-cours de formation des moniteurs reçoivent une carte de légitimation leur donnant
-droit au billet 2e classe à demi-tarif pour se rendre de leur domicile au lieu du cours
-et retour.
-2 Les officiers et les sous-officiers supérieurs qui voyagent en uniforme reçoivent sur
+1 Les fonctionnaires et les participants aux cours d’instruction prémilitaire et aux
 
-présentation du billet une indemnité équivalente au montant de la moitié du prix du
-billet de 1re classe.
+cours de formation des moniteurs reçoivent un bon leur permettant d’obtenir un
+billet de chemin de fer 2e classe à demi-tarif pour se rendre de leur domicile au lieu
+du cours et en revenir.
+
+7
+
+Mise à jour selon le ch. III 2 de l’O du DDPS du 1er déc. 2014, en vigueur depuis le
+1er janv. 2015 (RO 2014 4495).
 
 5
 
 512.151
 
-6
-
 Instruction
+
+2 Les officiers et les sous-officiers supérieurs qui voyagent en uniforme reçoivent sur
+
+présentation du billet une indemnité équivalente au montant de la moitié du prix du
+billet de 1re classe.
+
+6
