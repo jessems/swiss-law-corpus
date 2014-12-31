@@ -1,292 +1,416 @@
 ---
 jurisdiction: "VS"
 number: "805.1"
-title: "Dekret über die Finanzierung der Langzeitpflege"
+title: "Gesetz über die Langzeitpflege"
 lang: "de"
-version: "2010-09-01"
-source: "https://www.lexfind.ch/tolv/99525/de"
+version: "2015-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/805.1/versions/2064/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19469"
-format: "pdf"
+format: "lexwork"
 ---
 
 805.1
--1-
 
-Dekret
-über die Finanzierung der Langzeitpflege
-vom 5. Mai 2010
+Gesetz<br>über die Langzeitpflege
+
+(GLP)
+
+vom 14.09.2011 (Stand 01.01.2015)
+
 Der Grosse Rat des Kantons Wallis
-eingesehen die Artikel 31 Absatz 1, 32 Absatz 2 und 42 Absatz 3 der
-Kantonsverfassung;
-eingesehen das Bundesgesetz über die Krankenversicherung vom 18. März
-1994 (KVG);
-eingesehen das Bundesgesetz über die Neuordnung der Pflegefinanzierung
-vom 13. Juni 2008, insbesondere mit der Einführung von Artikel 25a KVG
-samt seinen Ausführungsbestimmungen;
-eingesehen das Gesundheitsgesetz vom 14. Februar 2008 (GesG),
-insbesondere Artikel 139 (Beteiligung des Kantons);
-eingesehen das Gesetz über die Krankenanstalten und -institutionen vom 12.
-Oktober 2006 (GKAI), insbesondere den 2. Titel, Kapitel I
-(Gesundheitsplanung) und Kapitel II (Subventionsbedingungen und
--modalitäten);
+
+eingesehen die Artikel 19, 31 und 42 der Kantonsverfassung;
+
+eingesehen das Bundesgesetz über die Krankenversicherung vom 18. März 1994 (KVG);
+
+eingesehen das Bundesgesetz über die Neuordnung der Pflegefinanzierung vom 13. Juni 2008, insbesondere mit der Einführung von Artikel 25a KVG samt seinen Ausführungsbestimmungen;
+
+eingesehen das Gesetz über die Krankenanstalten und -institutionen vom 17. März 2011 (GKAI);
+
+eingesehen das Gesundheitsgesetz vom 14. Februar 2008 (GG);
+
 auf Antrag des Staatsrates,
+
 verordnet:
 
-1. Kapitel:
+# 1 Allgemeine Grundsätze
 
-Allgemeine Bestimmungen
+###### Art. 1 Gegenstand und Anwendungsbereich
 
-Art. 1
-Gegenstand und Anwendungsbereich
-In Erwartung einer spezifischen Gesetzgebung behandelt das vorliegende
-Dekret:
-a) den auf das KVG gestützten finanziellen Beitrag des Kantons und der
-Gemeinden an die Pflegeleistungen für die Versicherten, insbesondere den
-finanziellen Beitrag der Kantone als Restfinanzierung gemäss Artikel 25a
-KVG (im Folgenden ''Restbeitrag'' genannt);
-b) die Subventionen des Kantons und der Gemeinden an die
-Krankenanstalten und institutionen, insbesondere an die Organisationen
-der
-Krankenpflege
-und
-Hilfe
-zu
-Hause
-(nachstehend:
-"Spitex-Organisationen") und an die Pflegeheime, die auf der
-vorgenannten kantonalen Gesundheitsgesetzgebung beruhen.
+<sup>1</sup> Das vorliegende Gesetz enthält die Bestimmungen über die Planung und Finanzierung der Langzeitpflege.
 
-2. Kapitel:
+<sup>2</sup> Es präzisiert und ergänzt die Bestimmungen des Gesundheitsgesetzes vom 14. Februar 2008 (nachstehend: GG) und des Gesetzes über die Krankenanstalten und -institutionen vom 17. März 2011 (nachstehend: GKAI), die auf die Leistungserbringer für Langzeitpflege Anwendung finden.
 
-Finanzielle Beiträge an die Pflegeleistungen und
-Subventionen an die Anstalten und Institutionen
+<sup>3</sup> Die Bestimmungen des GG, insbesondere sein dritter Titel (Beziehungen zwischen den Patienten und den Gesundheitsfachpersonen sowie den Krankenanstalten und -institutionen) und sein fünfter Titel (Aufsicht über die Krankenanstalten und -institutionen) sowie die Bestimmungen des GKAI bleiben vorbehalten.
 
-Art. 2
-Beiträge aufgrund des KVG
-1
-Die Neuordnung der Pflegefinanzierung im Sinn des KVG beruht auf der
-ausschliesslichen Finanzierung:
-a) der Krankenversicherer;
-b) der Versicherten (Beteiligung der Versicherten);
+###### Art. 2 Zweck
 
-805.1
--2c) der Kantone (Restbeitrag).
-2
-Der Staatsrat legt jährlich die Beteiligung der Versicherten an den Kosten der
-Pflegeleistungen fest, die in den Artikeln 4 bis 7 des vorliegenden Dekrets
-vorgesehen und nicht durch Sozialversicherungen gedeckt sind, und zwar im
-bundesrechtlich festgelegten Rahmen, also höchstens 20 Prozent des vom
-Bundesrat festgesetzten Höchstbeitrages. Er bestimmt in einer Verordnung
-den Satz oder den Betrag der Beteiligung der Versicherten und ist darauf
-bedacht, die ambulanten Pflegeleistungen zu Hause gegenüber den Leistungen
-in einem Pflegeheim zu bevorzugen. Er kann auch darauf verzichten, für
-gewisse Pflegeleistungen oder bestimmte Kategorien von Versicherten eine
-Beteiligung zu verlangen.
-3
-Die öffentliche Hand (Kanton und Gemeinden) finanziert anhand der
-Aufteilung, wie sie in den Artikeln 4 bis 7 des vorliegenden Dekrets
-vorgesehen ist, den Restbeitrag an die Pflegeleistungen, die aufgrund einer
-ärztlichen Anordnung und eines ausgewiesenen Pflegebedarfs ambulant für
-die im Wallis wohnhaften Versicherten erbracht werden, insbesondere in den
-Tages- oder Nachtpflegestrukturen sowie in den Pflegeheimen.
-4
-Nach Anhörung der Pflegeleistungserbringer bestimmt der Staatsrat die
-fakturierbaren Kosten für die Pflegeleistungen im Sinne von Artikel 25a KVG
-für die Versicherten, die im Wallis wohnhaft sind, sowie für die Walliser
-Versicherten, die in anderen Kantonen gepflegt werden, und er bestimmt den
-Restbeitrag der öffentlichen Hand für erbrachte Pflegeleistungen von:
-a) Pflegeheimen,
-b) Tages- oder Nachtpflegestrukturen,
-c) Spitex-Organisationen,
-d) selbständigen Pflegefachpersonen.
-Er geht gleichermassen vor für die Wartebetten im Spital nach Artikel 50
-KVG.
-5
-Der Staatsrat legt die Bedingungen und Modalitäten des Restbeitrags der
-öffentlichen Hand in einer Verordnung fest. Diese beinhaltet insbesondere die
-Einhaltung der im Rahmen der Planung vergebenen Leistungsaufträge sowie
-die Kriterien des Zugangs aller Patienten zu geeigneten Pflegeleistungen in
-entsprechender Qualität, welche vom Departement in Richtlinien festzulegen
-sind.
-Art. 3
-Subventionen aufgrund der kantonalen Gesundheitsgesetzgebung
-1
-Zusätzlich zum Restbeitrag zu den KVG-Pflegeleistungen kann der Staatsrat
-den Pflegeheimen, den Spitex-Organisationen und den sonstigen als
-gemeinnützig anerkannten Pflegestrukturen im Umfang des vorliegenden
-Dekrets eine kantonale Subvention für die berücksichtigten Betriebsausgaben
-im Sinne von Artikel 9 GKAI gewähren.
-2
-Der Staatsrat legt die Bedingungen und Modalitäten der kantonalen
-Subvention in einer Verordnung fest, wobei er sich auf die allgemeinen
-Bestimmungen des GKAI und auf die Planungsarbeiten bezieht, die
-insbesondere folgende Elemente behandeln:
-- die
-Entwicklung
-von
-temporären
-Aufnahmeeinheiten
-(Kurzaufenthaltsbetten) in den Pflegeheimen,
-- die Entwicklung von Tages oder Nachtpflegestrukturen,
+<sup>1</sup> Das vorliegende Gesetz bezweckt die Förderung eines vollständigen und koordinierten Leistungsangebots für die Langzeitpflege. Dieses Angebot soll den Bedürfnissen der Bevölkerung im Allgemeinen und der betagten Personen im Besonderen entsprechen und in angemessener Weise auf das gesamte Kantonsgebiet verteilt sein.
 
-805.1
--3- die Stärkung und Entwicklung der Palliativpflege,
-- die Weiterbildung des Pflegepersonals,
-- den Bestand an qualifiziertem Personal,
-- die Umsetzung der bestehenden oder zu schaffenden Mittel für die
-Pflegequalität und die Patientensicherheit,
-- die Stärkung der Koordination der verschiedenen Pflegestrukturen.
+###### Art. 3 Allgemeine Grundsätze
 
-3. Kapitel:
+<sup>1</sup> Die Behörden und Institutionen, die sich mit der Langzeitpflege befassen, sind, soweit dies mit der Kostenentwicklung vereinbar ist, danach bestrebt:
 
-Finanzielle Beiträge und spezifische Subventionen
-für die verschiedenen Anstalten und Institutionen
+- a) die Achtung der Würde sowie die Gleichbehandlung und den Zugang zu einer den Bedürfnissen der Patienten entsprechenden kurativen und palliativen Betreuung zu gewährleisten;
+- b) die Lebensqualität der auf Langzeitpflege angewiesenen Person zu gewährleisten, indem Ziele der Gesundheitsförderung und der Prävention, insbesondere gegen Misshandlung, verfolgt werden, um die Autonomie zu fördern;
+- c) die Beziehungen zwischen der betagten Person und ihrem soziokulturellen Umfeld zu erhalten;
+- d) die Weiterführung des Lebens zu Hause zu fördern;
+- e) die gegenseitige Ergänzung der Leistungen zu fördern, die von den Diensten, Institutionen und Vereinigungen angeboten werden;
+- f) die bestehenden Strukturen sinnvoll und rationell zu nutzen und sie den Bedürfnissen entsprechend zu ergänzen oder umzugestalten;
+- g) Leistungen von hoher Qualität zu erbringen, indem das beste Verhältnis zwischen den Leistungen und ihren Kosten gesucht wird.
 
-Art. 4
-In den Pflegeheimen erbrachte Pflegeleistungen
-1
-Der Kanton finanziert den Restbeitrag an die Pflegeleistungen für die
-Bewohner der Pflegeheime gemäss Artikel 25a KVG.
-2
-Zusätzlich zum Restbeitrag an die Pflegeleistungen kann der Staatsrat den als
-gemeinnützig anerkannten Pflegeheimen eine kantonale Subvention für die
-berücksichtigten Betriebsausgaben im Sinne von Artikel 9 GKAI zu den
-Bedingungen und Modalitäten, wie sie in Artikel 3 Absatz 2 des vorliegenden
-Dekrets vorgesehen sind, zusprechen.
-3
-Die Subvention des Kantons für die Investitionsausgaben der Pflegeheime in
-Verbindung mit der Gesundheitsplanung beträgt 30 Prozent der
-berücksichtigten Ausgaben.
-Art. 5
-In den Wartebetten der Spitäler erbrachte Pflegeleistungen
-1
-Der Kanton finanziert den Beitrag an die Pflegeleistungen nach Artikel 50
-KVG für die Versicherten, die in Spitalbetten auf die Unterbringung in einem
-Pflegeheim warten.
-2
-Zusätzlich zum Beitrag an die Pflegeleistungen kann der Staatsrat für die
-Wartebetten der Spitäler gemäss den Bestimmungen über die
-Spitalfinanzierung und zu den Bedingungen und Modalitäten, wie sie in
-Artikel 3 Absatz 2 des vorliegenden Dekrets vorgesehen sind, eine kantonale
-Subvention für die berücksichtigten Betriebsausgaben im Sinne von Artikel 9
-GKAI zusprechen.
-3
-Die Subvention des Kantons für die Investitionsausgaben der Wartebetten
-der Spitäler in Verbindung mit der Gesundheitsplanung unterliegt den
-Bestimmungen über die Spitalfinanzierung.
-Art. 6
+###### Art. 4 Anwendungsbereich
 
-In den Spitex-Organisationen sowie von den selbständigen
-Pflegefachpersonen ambulant erbrachte Pflegeleistungen
-1
-Der Restbeitrag an die Pflegeleistungen gemäss Artikel 25a KVG, die in den
-Spitex-Organisationen und von den selbständigen Pflegefachpersonen
-ambulant erbracht werden, wird zu 62,5 Prozent vom Kanton und zu 37,5
-Prozent von den Gemeinden finanziert.
-2
-Der Beitrag der Gemeinden richtet sich nach dem Wohnsitz des
-Versicherten. Die Gemeinden können indessen andere Aufteilungskriterien
-vereinbaren.
-3
-Zusätzlich zum Restbeitrag zu den Pflegeleistungen beträgt die Subvention
-des Kantons für die Betriebsausgaben der als gemeinnützig anerkannten
+<sup>1</sup> Das vorliegende Gesetz findet Anwendung:
 
-805.1
--4Spitex-Organisationen
-62,5
-Prozent
-des
-berücksichtigten
-Ausgabenüberschusses, insbesondere für die mit dem Leistungsauftrag
-verbundenen Ausgaben. Der Restbetrag wird von den Gemeinden
-übernommen.
-4
-Die Subvention des Kantons für die Investitionsausgaben der als
-gemeinnützig anerkannten Spitex-Organisationen beträgt 50 Prozent der
-berücksichtigten Ausgaben. Der Restbetrag geht zulasten der Gemeinden, mit
-Ausnahme der Investitionen, die über die Betriebsrechnung finanziert werden.
-Art. 7
-In Tages- oder Nachtpflegestrukturen erbrachte Pflegeleistungen
-1
-Ein Restbeitrag an die Pflegeleistungen gemäss Artikel 25a KVG wird für
-die Versicherten gewährt, die in Tages- oder Nachtpflegestrukturen betreut
-werden, und zwar zu 63 Prozent vom Kanton und zu 37 Prozent von den
-Gemeinden. Der Staatsrat legt die Bedingungen und Modalitäten des
-Restbeitrags nach Artikel 2 Absatz 5 in einer Verordnung fest.
-2
-Zusätzlich zum Restbeitrag an die Pflegeleistungen kann der Staatsrat im
-Rahmen des vorliegenden Dekrets den als gemeinnützig anerkannten Tagesoder Nachtpflegestrukturen eine kantonale Subvention für die
-berücksichtigten Betriebsausgaben im Sinne von Artikel 9 GKAI zusprechen.
-Diese Subvention wird zu 63 Prozent zulasten des Kantons und zu 37 Prozent
-zulasten der Gemeinden aufgeteilt. Der Staatsrat legt die Bedingungen und
-Modalitäten der Subvention nach Artikel 3 Absatz 2 in einer Verordnung fest.
+- a) auf Pflegeheime (Langzeitbetten und Kurzaufenthaltsbetten);
+- b) auf Organisationen der Krankenpflege und Hilfe zu Hause, insbesondere auf die sozialmedizinischen Zentren (SMZ);
+- c) auf zugelassene Pflegefachfrauen und Pflegefachmänner;
+- d) auf Tages- oder Nachtstrukturen;
+- e) auf Wohnungen mit sozialmedizinischer Betreuung;
+- f) auf Instanzen für die Koordination zwischen den Institutionen;
+- g) auf sonstige Anstalten und Institutionen der Langzeitpflege im Sinne von Artikel 35 des vorliegenden Gesetzes.
 
-4. Kapitel:
+###### Art. 5 Grundsatz der Gleichheit
 
-Akut- und Übergangspflege
+<sup>1</sup> Im vorliegenden Gesetz gilt jede Bezeichnung der Person, des Status oder der Funktion in gleicher Weise für Mann oder Frau.
 
-Art. 8
-Akut- und Übergangspflege
-1
-Die von den Pflegeheimen, den Spitex-Organisationen und den selbständigen
-Pflegefachpersonen erbrachten Akut- und Übergangspflegeleistungen, die sich
-im Anschluss an einen Spitalaufenthalt als notwendig erweisen und im Spital
-ärztlich angeordnet werden, werden von der obligatorischen
-Krankenpflegeversicherung und von der öffentlichen Hand gemäss Artikel
-25a Absatz 2 KVG vergütet. Versicherer und Leistungserbringer vereinbaren
-Pauschalen.
-2
-Der Anteil der öffentlichen Hand beträgt mindestens 55 Prozent. Der
-Staatsrat legt diesen Anteil für die im Wallis wohnhaften Versicherten fest.
-3
-Für die Pflegeheime wird der Beitrag der öffentlichen Hand vom Kanton
-übernommen.
-4
-Für die Spitex-Organisationen und die selbständigen Pflegefachpersonen
-wird der Beitrag der öffentlichen Hand zu 62,5 Prozent vom Kanton und zu
-37,5 Prozent von den Gemeinden übernommen.
-5
-Der Beitrag der Gemeinden richtet sich nach dem Wohnsitz des
-Versicherten. Die Gemeinden können indessen andere Aufteilungskriterien
-vereinbaren.
-6
-Der Staatsrat legt die Vergütungsmodalitäten für die Akut- und
-Übergangspflegeleistungen in einer Verordnung fest.
+# 2 Anstalten, Institutionen oder Erbringer von Langzeitpflegeleistungen – Definitionen
 
-805.1
--5-
+###### Art. 6 Pflegeheime
 
-5. Kapitel:
+<sup>1</sup> Die Pflegeheime nehmen an einem oder mehreren Standorten im Nahbereich für Lang- und Kurzzeitaufenthalte betagte Personen auf, deren Gesundheitszustand Pflege und Hilfe für die Bewältigung von Alltagsaufgaben erforderlich macht, ohne eine Spitalbehandlung zu rechtfertigen. Sie bieten medizinische, paramedizinische und therapeutische Leistungen sowie Betreuungs-, Beaufsichtigungs-, Beherbergungs- und Animationsleistungen an.
 
-Schluss- und Übergangsbestimmungen
+<sup>2</sup> Die Langzeitbetten nehmen Personen auf, für die das Leben zu Hause auf Dauer nicht mehr möglich ist.
 
-Art. 9
-Übergangsbestimmungen
-Die Tarife und Tarifverträge, die am 1. Januar 2011 gültig sind, werden
-nötigenfalls innert drei Jahren an die vom Bundesrat festgesetzten Beiträge
-angeglichen. Der Staatsrat regelt diese Angleichung nach Anhörung der
-Versicherer.
-Art. 10
-Aufhebung
-Alle Bestimmungen, die dem vorliegenden Dekret zuwiderlaufen,
-insbesondere Artikel 139 des Gesundheitsgesetzes vom 14. Februar 2008,
-werden aufgehoben.
-Art. 11
-Inkrafttreten
-1
-Das vorliegende Dekret bleibt bis zum Inkrafttreten einer spezifischen
-Gesetzgebung in Kraft, längstens bis am 31. Dezember 2013.
-2
-Das vorliegende Dekret unterliegt dem Resolutivreferendum.
-3
-Der Staatsrat bestimmt das Inkrafttreten des vorliegenden Dekrets.1
-So angenommen in einziger Lesung (Art. 101 RGR) im Grossen Rat in Sitten,
-den 5. Mai 2010.
-Der Präsident des Grossen Rates: Gilbert Loretan
-Der Chef des Parlamentsdienstes: Claude Bumann
+<sup>3</sup> Die Kurzaufenthaltsbetten sind in Pflegeheime integrierte Plätze für vorübergehende Aufenthalte. Sie bilden eine Unterstützungseinrichtung für betagte Personen und ihr Umfeld und streben die Rückkehr der betagten Person nach Hause an.
 
-1
+###### Art. 7 Organisationen der Krankenpflege und Hilfe zu Hause
 
-Powered by TCPDF (www.tcpdf.org)
+<sup>1</sup> Die Organisationen der Krankenpflege und Hilfe zu Hause erbringen Pflege- und Hilfeleistungen, um die Weiterführung des Lebens zu Hause unter Beachtung der von den Personen getroffenen Wahl zu ermöglichen.
 
-Inkrafttreten am 1. Jan. 2011 gemäss Beschluss vom 1. Sept. 2010 (Abl. Nr. 35/2010)
+<sup>2</sup> Es handelt sich insbesondere um die sozialmedizinischen Zentren (SMZ), deren Aufgabe im Bereich der Langzeitpflege darin besteht, Leistungen der Prävention, Pflege und Hilfe zu Hause für Personen jeden Alters zu organisieren und zu fördern, welche Therapien, kurative und palliative Behandlungen und Pflege, Untersuchungen, sozialmedizinische Leistungen, Hilfe zur Bewältigung von alltäglichen Aufgaben und zur Teilnahme am sozialen Leben sowie ein gesichertes Umfeld zu Hause benötigen.
+
+###### Art. 8 Zugelassene Pflegefachfrauen und Pflegefachmänner
+
+<sup>1</sup> Die Pflegefachfrauen und –männer, die im Sinne von Artikel 38 KVG und Artikel 49 der eidgenössischen Verordnung über die Krankenversicherung (KVV) zugelassen sind, erbringen Pflegeleistungen.
+
+###### Art. 9 Tages- oder Nachtstrukturen
+
+<sup>1</sup> Die Tages- oder Nachtstrukturen bieten den betagten Personen tagsüber oder nachts, gelegentlich oder regelmässig Pflegeleistungen und sozialmedizinische Betreuung an, die eine Weiterführung des Lebens zu Hause und eine Entlastung der pflegenden Angehörigen ermöglichen.
+
+###### Art. 10 Wohnungen mit sozialmedizinischer Betreuung
+
+<sup>1</sup> Die Wohnungen mit sozialmedizinischer Betreuung umfassen eine oder mehrere Wohnungen und liegen in der Nähe von Dienstleistungsstellen. Sie bieten eine Infrastruktur und eine Sicherheitseinrichtung, die den spezifischen Bedürfnissen der betagten Bevölkerung angepasst ist. Sie beugen der sozialen Isolation vor und fördern die Autonomie der betagten Personen, deren Abhängigkeitsgrad keine durchgehende Betreuung nötig macht.
+
+<sup>2</sup> Die Pflege und Hilfe in den Wohnungen mit sozialmedizinischer Betreuung werden wie zu Hause von einem zugelassenen Leistungserbringer der Krankenpflege und Hilfe zu Hause erbracht.
+
+<sup>3</sup> Das Departement, das für das Gesundheitswesen zuständig ist (nachstehend: das Departement) kann den Wohnungen, welche die in den vorangehenden Absätzen festgelegten Zielsetzungen erfüllen, eine Anerkennung erteilen. Es erlässt zu diesem Zweck Richtlinien. Die Bezeichnung "Wohnung mit sozialmedizinischer Betreuung" ist den Empfängern einer Anerkennung des Departements vorbehalten.
+
+# 3 Kantonale Aufgaben
+
+###### Art. 11 Bewilligungen
+
+<sup>1</sup> Die Institutionen und die Leistungserbringer für Langzeitpflege, die in den obigen Artikeln 6 bis 9 bezeichnet sind, unterstehen laut GG der Bewilligung des Departements.
+
+<sup>2</sup> Der Staatsrat legt die Modalitäten dieser Bewilligungen auf dem Verordnungsweg fest.
+
+###### Art. 12 Planung
+
+<sup>1</sup> Den einschlägigen Bestimmungen von Bund und Kanton entsprechend legt der Staatsrat die Planung der Langzeitpflege so fest, dass der in Artikel 2 des vorliegenden Gesetzes aufgeführte Zweck verfolgt wird, und grenzt die Gesundheitsregionen gemäss GKAI gegeneinander ab.
+
+<sup>2</sup> Im Rahmen der vom Staatsrat festgelegten Planung teilt das Departement den verschiedenen Bau- und Vergrösserungsprojekten für Pflegeheime neue Betten zu.
+
+<sup>3</sup> Das Departement bestimmt mittels Richtlinien die Kriterien für den Zugang aller Patienten zu angemessenen Pflegeleistungen von hoher Qualität sowie den Anteil an Kurzaufenthaltsbetten, die in jedem Pflegeheim oder gemeinsam von mehreren Pflegeheimen, die geographisch nahe beieinander liegen, zur Verfügung gestellt werden müssen.
+
+###### Art. 13 Kantonale Liste und Leistungsaufträge
+
+<sup>1</sup> Der Staatsrat erstellt die Liste der Pflegeheime, so dass die Bedarfsdeckung gewährleistet ist, und legt ihren Leistungsauftrag im Sinne von Artikel 39 KVG fest.
+
+<sup>2</sup> Der Staatsrat kann Organisationen der Krankenpflege und Hilfe zu Hause Leistungsaufträge erteilen. Dies gilt insbesondere für die SMZ, damit die Abdeckung des gesamten Kantonsgebiets sicherstellt ist.
+
+<sup>3</sup> Der Staatsrat kann den Tages- oder Nachtstrukturen sowie anderen Anstalten oder Institutionen der Langzeitpflege Leistungsaufträge erteilen.
+
+###### Art. 14 Pflegeheime: Kriterien für die Aufnahme in die kantonale Liste
+
+<sup>1</sup> Jedes Pflegeheim auf der kantonalen Liste unterliegt:
+
+- a) der Einhaltung der Kriterien, die im GKAI zur Aufnahme in die kantonale Spitalliste und zur Erteilung eines Leistungsauftrags festgesetzt sind, und die analog auf die Pflegeheime Anwendung finden;
+- b) den vom Departement festgelegten Normen für qualifiziertes Personal sowie den Richtlinien über die Einführung und koordinierte Entwicklung der erforderlichen Instrumente für die Evaluierung und Handhabung der Patientensicherheit und der Pflegequalität;
+- c) der Pflicht, mindestens einen Vertreter seiner Standortgemeinde in seine leitenden Instanzen aufzunehmen;
+- d) der Einhaltung der Kriterien für den Zugang aller Patienten zu angemessenen Pflegeleistungen von hoher Qualität;
+- e) der Einhaltung des Anteils der Kurzaufenthaltsbetten, die in jedem Pflegeheim oder gemeinsam von mehreren Pflegeheimen, die geographisch nahe beieinander liegen, zur Verfügung gestellt werden müssen.
+
+# 4 Regionale Aufgaben
+
+###### Art. 15 Regionale Langzeitpflegekommissionen
+
+<sup>1</sup> Die regionalen Langzeitpflegekommissionen sind die beratenden Organe des Departements im Bereich der Umsetzung der Planung der Langzeitpflege.
+
+<sup>2</sup> Ihre Aufgabe besteht in der Förderung der Koordination zwischen dem Kanton und den Gemeinden sowie zwischen den Gemeinden innerhalb einer Gesundheitsregion.
+
+<sup>3</sup> Sie sorgen für die Bereitstellung von Infrastrukturen und eines Angebots an sozialmedizinischen Leistungen, die den spezifischen Bedürfnissen der Bevölkerung in jeder Gesundheitsregion angepasst sind. Sie übermitteln dem Departement ihre Vormeinungen zu neuen Projekten im Zusammenhang mit der Planung der Langzeitpflege.
+
+<sup>4</sup> Der Staatsrat legt die Zusammensetzung, das Ernennungsverfahren und die Befugnisse der regionalen Langzeitpflegekommissionen auf dem Verordnungsweg fest.
+
+# 5 Aufgaben der Gemeinden
+
+###### Art. 16 Umsetzung der Planung
+
+<sup>1</sup> Die Gemeinden haben den Auftrag, die vom Staatsrat festgelegte Planung umzusetzen.
+
+<sup>2</sup> Jede Gemeinde sorgt dafür, dass ihre Bevölkerung zu allen Arten von Leistungen der Langzeitpflege Zugang hat, wie es der vom Staatsrat festgelegten Planung entspricht, so dass jede Person jederzeit die Betreuung erhält, die ihren Bedürfnissen am Besten entspricht.
+
+###### Art. 17 Anschluss der Gemeinden an Pflegeheime und an Organisationen der Krankenpflege und Hilfe zu Hause
+
+<sup>1</sup> Jede Gemeinde schliesst sich einem oder mehreren Pflegeheimen an, die auf der kantonalen Liste stehen. Jede Gemeinde legt im Einvernehmen mit den regionalen Langzeitpflegekommissionen allein oder zusammen mit anderen Gemeinden die Modalitäten dieses Anschlusses fest, indem sie zum Beispiel Vereinbarungen abschliesst.
+
+<sup>2</sup> Jede Gemeinde schliesst sich gemäss der Gesundheitsplanung des Staatsrates einer oder mehreren Organisationen der Krankenpflege und Hilfe zu Hause, namentlich einem SMZ, an. Jede Gemeinde legt im Einvernehmen mit den regionalen Langzeitpflegekommissionen allein oder zusammen mit anderen Gemeinden die Modalitäten dieses Anschlusses fest, indem sie zum Beispiel Vereinbarungen abschliesst.
+
+<sup>3</sup> Wenn der Anschluss einer Gemeinde an ein Pflegeheim und an ein SMZ ausbleibt, legt der Staatsrat nach Anhörung der regionalen Langzeitpflegekommission die Modalitäten des Anschlusses fest.
+
+# 6 Pflegefinanzierung nach Artikel 25a Absätze 1, 3, 4 und 5 KVG
+
+###### Art. 18 Auf dem KVG beruhende Beiträge
+
+<sup>1</sup> Die Regelung der Pflegefinanzierung im Sinne des KVG beruht auf der ausschliesslichen Finanzierung:
+
+- a) der Krankenversicherer;
+- b) der Versicherten (Beteiligung der Versicherten);
+- c) des Kantons und der Gemeinden (Restbeiträge).
+
+## 6.1 Beteiligung der Versicherten an den Pflegekosten
+
+###### Art. 19
+
+<sup>1</sup> Die Beteiligung der Versicherten an den Pflegekosten, die in Artikel 25a Absatz 5 KVG vorgesehen ist und nicht von der obligatorischen Krankenpflegeversicherung übernommen wird, beträgt:
+
+- a) null Prozent für die von Organisationen der Krankenpflege und Hilfe zu Hause erteilte Pflege;
+- b) null Prozent für die in Tages- oder Nachtstrukturen erteilte Pflege;
+- c) null Prozent für die in Pflegeheimen und Spitalbetten gemäss Artikel 49 Absatz 4 und Artikel 50 KVG erteilte Pflege für Versicherte, die Sozialhilfe empfangen und für Versicherte, deren steuerbares Reinvermögen weniger als 100'000 Franken beträgt;
+- d) fünf Prozent des vom Bundesrat festgesetzten Höchstbeitrags der obligatorischen Krankenpflegeversicherung für in Pflegeheimen und Spitalbetten gemäss Artikel 49 Absatz 4 und Artikel 50 KVG erteilte Pflege für Versicherte, deren steuerbares Reinvermögen zwischen 100'000 und 199'999 Franken beträgt;
+- e) zehn Prozent des vom Bundesrat festgelegten Höchstbeitrags der obligatorischen Krankenpflegeversicherung für in Pflegeheimen und Spitalbetten gemäss Artikel 49 Absatz 4 und Artikel 50 KVG erteilte Pflege für Versicherte, deren steuerbares Reinvermögen zwischen 200'000 und 499'999 Franken beträgt;
+- f) zwanzig Prozent des vom Bundesrat festgelegten Höchstbeitrags der obligatorischen Krankenpflegeversicherung für in Pflegeheimen und Spitalbetten gemäss Artikel 49 Absatz 4 und Artikel 50 KVG erteilte Pflege für Versicherte, deren steuerbares Reinvermögen 500'000 Franken oder mehr beträgt.
+
+<sup>2</sup> Die in Absatz 1 festgelegten Beiträge der Versicherten an den Pflegekosten dürfen 2'500 Franken pro Jahr für Buchstabe d, 5'000 Franken pro Jahr für Buchstabe e und 10'000 Franken pro Jahr für Buchstabe f nicht überschreiten.
+
+## 6.2 Restbeitrag an die Pflegeleistungen
+
+###### Art. 20 Allgemeine Grundsätze
+
+<sup>1</sup> Gemäss der im vorliegenden Gesetz vorgesehenen Aufteilungen finanzieren der Kanton und die Gemeinden den Restbeitrag an die Pflegeleistungen, die den im Wallis wohnhaften Versicherten auf der Grundlage einer ärztlichen Verordnung und eines ausgewiesenen Pflegebedarfs in ambulanter Form erbracht werden, insbesondere in den Tages- oder Nachtstrukturen sowie in den Pflegeheimen.
+
+<sup>2</sup> Nach Anhörung der Pflegeleistungserbringer bestimmt der Staatsrat die fakturierbaren Kosten für die Pflegeleistungen im Sinne von Artikel 25a Absätze 1, 3, 4 und 5 KVG für die im Wallis wohnhaften Versicherten sowie für die Walliser Versicherten, die in anderen Kantonen behandelt werden, und legt die Höhe des Restbeitrags des Kantons und der Gemeinden für die Pflegeleistungen fest, die erbracht werden von:
+
+- a) den Pflegeheimen, die auf der kantonalen Liste stehen;
+- b) den Tages- oder Nachtstrukturen;
+- c) den Organisationen der Krankenpflege und Hilfe zu Hause;
+- d) den zugelassenen Pflegefachfrauen und -männern.
+
+<sup>3</sup> Der Staatsrat präzisiert auf dem Verordnungsweg die Bedingungen und Modalitäten des Restbeitrags des Kantons und der Gemeinden. Diese umfassen insbesondere die Einhaltung der im Rahmen der Planung erteilten Leistungsaufträge, die Kriterien für den Zugang aller Patienten zu angemessenen Pflegeleistungen von hoher Qualität und den Anteil der Kurzaufenthaltsbetten, die in jedem Pflegeheim oder gemeinsam von mehreren Pflegeheimen, die geographisch nahe beieinander liegen, zur Verfügung gestellt werden müssen.
+
+<sup>4</sup> Der Staatsrat ist befugt, mit den anderen Kantonen Vereinbarungen abzuschliessen, um gegenseitig die Aufenthalte ihrer Einwohner in den APH zu regeln. Er legt auf dem Verordnungsweg die Finanzierungsmodalitäten für die Heimbewohner aus anderen Kantonen fest, die durch solche Vereinbarungen nicht gedeckt sind.
+
+###### Art. 21 Aufteilung zwischen dem Kanton und den Gemeinden
+
+<sup>1</sup> Der Restbeitrag an die Pflegeleistungen wird zu 70 Prozent zulasten des Kantons und zu 30 Prozent zulasten der Gemeinden aufgeteilt.
+
+<sup>2</sup> Für die Aufteilung zwischen den Gemeinden ist der Wohnsitz des Versicherten massgeblich. Die Gemeinden können allerdings andere Kriterien vereinbaren.
+
+# 7 Finanzierung der Akut- und Übergangspflege nach Artikel 25a Absatz 2 KVG
+
+###### Art. 22 Akut- und Übergangspflege
+
+<sup>1</sup> Die von den Pflegeheimen, den Organisationen der Krankenpflege und Hilfe zu Hause und den zugelassenen Pflegefachfrauen und -männern den im Wallis wohnhaften Versicherten erbrachten Akut- und Übergangspflegeleistungen, die sich im Anschluss an einen Spitalaufenthalt als notwendig erweisen und von einem Spitalarzt verordnet werden, werden von der obligatorischen Krankenpflegeversicherung, vom Kanton und von den Gemeinden gemäss Artikel 25a Absatz 2 KVG und Artikel 49a KVG vergütet. Versicherer und Leistungserbringer vereinbaren Pauschalen.
+
+<sup>2</sup> Der Anteil des Kantons und der Gemeinden wird dem KVG entsprechend angesetzt. Der Staatsrat bestimmt diesen Anteil für die im Wallis wohnhaften Versicherten.
+
+<sup>3</sup> Der Staatsrat legt die Vergütungsmodalitäten für die Akut- und Übergangspflege in einer Verordnung fest.
+
+###### Art. 23 Aufteilung zwischen dem Kanton und den Gemeinden
+
+<sup>1</sup> Der Anteil des Kantons und der Gemeinden an der Akut- und Übergangspflege wird zu 70 Prozent zulasten des Kantons und zu 30 Prozent zulasten der Gemeinden aufgeteilt.
+
+<sup>2</sup> Für die Aufteilung zwischen den Gemeinden ist der Wohnsitz des Versicherten massgeblich. Die Gemeinden können allerdings andere Kriterien vereinbaren.
+
+# 8 Pflegefinanzierung nach Artikel 49 Absatz 4 und Artikel 50 KVG
+
+###### Art. 24
+
+<sup>1</sup> Der Staatsrat bestimmt jährlich mit einem Beschluss die Kantonsbeiträge für jede Pflegestufe für die im Wallis wohnhaften Versicherten, die ein Spitalbett gemäss Artikel 49 Absatz 4 und Artikel 50 KVG belegen.
+
+<sup>2</sup> Die Subventionen des Kantons für die diesbezüglichen Investitionsausgaben werden durch die Bestimmungen über die Spitalfinanzierung geregelt.
+
+# 9 Subventionen für die Anstalten und Institutionen der Langzeitpflege gestützt auf die kantonale Gesetzgebung
+
+## 9.1 Allgemeines
+
+###### Art. 25 Subventionen für die Anstalten und Institutionen der Langzeitpflege
+
+<sup>1</sup> Zusätzlich zum Restbeitrag an die KVG-Pflege subventionieren der Kanton und die Gemeinden im Rahmen des vorliegenden Gesetzes die nicht gewinnorientierten Anstalten und Institutionen der Langzeitpflege (Pflegeheime, Organisationen der Krankenpflege und Hilfe zu Hause, Tages- oder Nachtstrukturen) oder die nicht gewinnorientierten Tätigkeitsbereiche der Langzeitpflege der Anstalten und Institutionen.
+
+<sup>2</sup> Diese Subventionen umfassen die berücksichtigten Betriebs- und Investitionsausgaben gemäss GKAI, insbesondere für:
+
+- a) die Entwicklung und den Betrieb der Kurzaufenthaltsbetten in den Pflegeheimen;
+- b) die Entwicklung und den Betrieb von Tages- oder Nachtstrukturen;
+- c) die Entwicklung der Palliativpflege;
+- d) die Weiterbildung des Pflegepersonals;
+- e) den Bestand an qualifiziertem Personal;
+- f) die Umsetzung der bestehenden oder zu entwickelnden Instrumente für die Pflegequalität und die Patientensicherheit;
+- g) die Weiterentwicklung der Koordination der verschiedenen Pflegestrukturen.
+
+<sup>3</sup> Diese Subventionen werden dem vorliegenden Gesetz entsprechend zwischen dem Kanton und den Gemeinden aufgeteilt.
+
+###### Art. 26 Bedingungen und Modalitäten der Subventionierung
+
+<sup>1</sup> Die Subventionierung der Betriebs- und Investitionsausgaben der Anstalten und Institutionen der Langzeitpflege unterliegt den Bedingungen gemäss GG und GKAI, namentlich:
+
+- a) für die Bedarfsdeckung der Gesundheitsleistungen für die Walliser Bevölkerung gemäss der Gesundheitsplanung als unentbehrlich anerkannt sein;
+- b) für die Behandlungen und Pflege jeden Patienten aufnehmen, solange die Arbeitsmittel und der Auftrag es erlauben;
+- c) die Normen im Bereich der Leistungsqualität einhalten, insbesondere die vom Departement festgesetzten Normen für das qualifizierte Personal sowie die Richtlinien des Departements über die koordinierte Einführung und Entwicklung der erforderlichen Instrumente für die Evaluierung und die Handhabung der Pflegequalität und der Patientensicherheit;
+- d) die Entscheide und Richtlinien des Staatsrates und des Departements für die Finanzführung und die Verwendung der Ergebnisse beachten;
+- e) die Entscheide des Departements, das die Maximaltarife für die Leistungen im Zusammenhang mit der Betreuung der Versicherten bewilligt, beachten, insbesondere jene für die Beherbergungskosten im Pflegeheim und für die Haushaltshilfe der subventionierten Organisationen der Krankenpflege und Hilfe zu Hause.
+
+<sup>2</sup> In Ergänzung zu den im GG und im GKAI gestellten Bedingungen unterliegt die Subventionierung der Betriebs- und Investitionsausgaben der Anstalten und Institutionen der Langzeitpflege den folgenden spezifischen Zusatzbedingungen:
+
+- a) Einhaltung der im GKAI vorgesehenen und im vorliegenden Gesetz präzisierten Planungs-, Organisations- und Subventionsbedingungen, insbesondere die Kriterien für den Zugang aller Patienten zu angemessenen Pflegeleistungen von hoher Qualität und für den Anteil der Kurzaufenthaltsbetten, die in jedem Pflegeheim oder gemeinsam von mehreren Pflegeheimen, die geographisch nahe beieinander liegen, zur Verfügung gestellt werden müssen;
+- b) Beitritt zu einer kantonalen Dachorganisation und Einhaltung ihrer Statuten.
+
+<sup>3</sup> Der Staatsrat präzisiert auf dem Verordnungsweg die Modalitäten der Subventionierung durch den Kanton und die Gemeinden in Bezug auf:
+
+- a) die Modalitäten für die Subventionsberechnung;
+- b) die Einhaltung der Planung und der Subventionsbedingungen;
+- c) den Grenzbetrag, ab welchem ein Neubau- oder Umbauprojekt unter dem Gesichtspunkt der Subventionierung als Investition betrachtet wird.
+
+## 9.2 Betriebssubventionen
+
+###### Art. 27 Pflegeheime
+
+<sup>1</sup> Zusätzlich zum Restbeitrag an die Pflege subventionieren der Kanton und die Gemeinden die berücksichtigten Betriebsausgaben der Pflegeheime, welche die Bedingungen, die in den Artikeln 25 und 26 festgelegt wurden, erfüllen.
+
+###### Art. 28 Organisationen der Krankenpflege und Hilfe zu Hause
+
+<sup>1</sup> Zusätzlich zum Restbeitrag an die Pflege übernehmen der Kanton und die Gemeinden den Ausgabenüberschuss der berücksichtigten Betriebsausgaben, einschliesslich des Investitionsaufwands, der Organisationen der Krankenpflege und Hilfe zu Hause, welche die in den Artikeln 25 und 26 festgelegten Bedingungen erfüllen, namentlich die mit dem Leistungsauftrag verbundenen Ausgaben.
+
+<sup>2</sup> Für die Walliser Versicherten werden die Leistungen, die von den Organisationen der Krankenpflege und Hilfe zu Hause, welche die in den Artikeln 25 und 26 aufgeführten Bedingungen erfüllen, erbracht werden und die in den Zuständigkeitsbereich anderer Sozialversicherungen als der Krankenversicherung fallen (Unfallversicherung, Invalidenversicherung, Militärversicherung), anhand der massgebenden Bundesgesetzgebung finanziert. Falls diese Versicherung keine vollständige Deckung der Kosten der betreffenden Leistungen gewährt, kann die Differenz durch den Kanton und die Gemeinden subsidiär in dem Ausmass und zu den Modalitäten übernommen werden, wie sie vom Staatsrat auf dem Verordnungsweg festgelegt werden.
+
+<sup>3</sup> Die Finanzierung der Leistungen im Sozialbereich der SMZ untersteht der betreffenden Spezialgesetzgebung.
+
+###### Art. 29 Tages- oder Nachtstrukturen
+
+<sup>1</sup> Zusätzlich zum Restbeitrag an die Pflege subventionieren der Kanton und die Gemeinden die berücksichtigten Betriebsausgaben der Tages- oder Nachstrukturen, welche die in den Artikeln 25 und 26 aufgeführten Bedingungen erfüllen.
+
+###### Art. 30 Aufteilung zwischen dem Kanton und den Gemeinden
+
+<sup>1</sup> Die Subventionen des Kantons und der Gemeinden für die berücksichtigten Betriebsausgaben im Sinne der Artikel 27 bis 29 des vorliegenden Gesetzes werden zu 70 Prozent zulasten des Kantons und zu 30 Prozent zulasten der Gemeinden aufgeteilt.
+
+<sup>2</sup> Für die Aufteilung zwischen den Gemeinden ist der Wohnsitz des Versicherten massgeblich. Die Gemeinden können allerdings andere Kriterien vereinbaren.
+
+###### Art. 31 Regionale Langzeitpflegekommissionen
+
+<sup>1</sup> Der Kanton übernimmt die Betriebskosten der regionalen Langzeitpflegekommissionen im Umfang und zu den vom Staatsrat auf dem Verordnungsweg festgelegten Modalitäten.
+
+## 9.3 Investitionssubventionen
+
+###### Art. 32 Pflegeheime
+
+<sup>1</sup> Der Kanton subventioniert im Rahmen der Gesundheitsplanung die Investitionsausgaben der Pflegeheime, welche die in den Artikeln 25 und 26 aufgeführten Bedingungen erfüllen, in Höhe von 20 Prozent der berücksichtigten Ausgaben; dies innerhalb der Grenzen, die in der Verordnung nach Artikel 26 Absatz 3 Buchstabe c des vorliegenden Gesetzes vorgesehen sind.
+
+<sup>2</sup> Den Gemeinden steht es frei, eine zusätzliche Subventionierung der Investitionen zu gewähren.
+
+<sup>3</sup> Die Subvention des Kantons kann proportional zur Gemeindesubvention erhöht werden. Die gesamte Subvention des Kantons darf nicht mehr als 30 Prozent der berücksichtigten Ausgaben betragen.
+
+###### Art. 33 Tages- oder Nachtstrukturen
+
+<sup>1</sup> Der Kanton subventioniert im Rahmen der Gesundheitsplanung die Investitionsausgaben der Tages- oder Nachtstrukturen, welche die in den Artikeln 25 und 26 aufgeführten Bedingungen erfüllen, in Höhe von 20 Prozent der berücksichtigten Ausgaben; dies innerhalb der Grenzen, die in der Verordnung nach Artikel 26 Absatz 3 Buchstabe c des vorliegenden Gesetzes vorgesehen sind.
+
+<sup>2</sup> Den Gemeinden steht es frei, eine zusätzliche Subventionierung der Investitionen zu gewähren.
+
+<sup>3</sup> Die Subvention des Kantons kann proportional zur Gemeindesubvention erhöht werden. Die gesamte Subvention des Kantons darf nicht mehr als 30 Prozent der berücksichtigten Ausgaben betragen.
+
+## 9.4 Nicht unter die Krankenpflege nach KVG fallende und nicht subventionierte Ausgaben der Pflegeheime
+
+###### Art. 34
+
+<sup>1</sup> Die Ausgaben der Pflegeheime, die nicht unter die Krankenpflege im Sinne des KVG fallen, gehen nach Abzug der Betriebssubventionen zulasten der Versicherten.
+
+<sup>2</sup> Der Betrag, der dem Versicherten in Rechnung gestellt wird, kann sich je nach seinem Wohnsitz und je nach Grad der freiwilligen finanziellen Beteiligung seiner Gemeinde am Pflegeheim ändern, insbesondere für die mit den Investitionen verbundenen Ausgaben. Die diesbezüglichen Modalitäten werden im Rahmen der formalisierten Beziehungen zwischen dem Pflegeheim und der Wohnsitzgemeinde des Versicherten nach Artikel 17 des vorliegenden Gesetzes vereinbart, zum Beispiel mittels eines Zusatzbeitrags der Gemeinde oder einer zusätzlichen Beteiligung des Versicherten.
+
+<sup>3</sup> Bei Uneinigkeit legt der Staatsrat die Modalitäten der Berechnung fest, indem er sich insbesondere auf die folgenden Kriterien stützt:
+
+- a) in der Vergangenheit von den Gemeinden vorgenommene Investitionen;
+- b) angebotene Leistungen (Anzahl Tage im Pflegeheim);
+- c) vorab geleistete Beteiligung der Standortgemeinde und der Gemeinden, die einen bedeutenden wirtschaftlichen Vorteil daraus ziehen.
+
+## 9.5 Sonstige Anstalten oder Institutionen der Langzeitpflege
+
+###### Art. 35
+
+<sup>1</sup> Der Staatsrat kann im Rahmen seiner Finanzkompetenzen und des Budgets Subventionen für die Betriebs- oder Investitionsausgaben sonstiger Anstalten oder Institutionen der Langzeitpflege gewähren, welche die in den Artikeln 25 und 26 aufgeführten Bedingungen erfüllen.
+
+<sup>2</sup> Unter sonstigen Anstalten oder Institutionen der Langzeitpflege im Sinne der vorliegenden Bestimmung versteht man insbesondere die neuen Formen von Angeboten von Langzeitpflegeleistungen, die künftig entwickelt werden.
+
+<sup>3</sup> Der Staatsrat präzisiert die Ausführungsmodalitäten unter Berücksichtigung der Gesundheitsplanung in einer Verordnung.
+
+# 10 Koordination zwischen Institutionen
+
+###### Art. 36 Koordination zwischen Pflegeleistungserbringern
+
+<sup>1</sup> Es wird eine kantonale Koordinationsinstanz geschaffen. Sie sichert die Information und die Begleitung der Patienten zwischen den Pflegeinstitutionen, indem sie die Kontinuität der Betreuung gewährleistet.
+
+<sup>2</sup> Ihre Tätigkeiten werden auf der Ebene jeder Gesundheitsregion ausgeübt.
+
+<sup>3</sup> Die berücksichtigten Betriebsausgaben im Sinne des GKAI werden vom Kanton übernommen.
+
+<sup>4</sup> Der Staatsrat legt die Organisations- und Betriebsmodalitäten auf dem Verordnungsweg mit Einbezug der anerkannten Partner fest.
+
+###### Art. 37 Dachorganisation der Pflegeheime und Dachorganisation der Krankenpflege und Hilfe zu Hause
+
+<sup>1</sup> Die subventionierten Pflegeheime schliessen sich zu einer Dachorganisation zusammen.
+
+<sup>2</sup> Die subventionierten Organisationen der Krankenpflege und Hilfe zu Hause schliessen sich zu einer Dachorganisation zusammen.
+
+<sup>3</sup> Das Departement ist mit beratender Funktion in den Dachorganisationen vertreten.
+
+<sup>4</sup> Im Rahmen der Ausführung des vorliegenden Gesetzes sind die Dachorganisation der Pflegeheime und die Dachorganisation der Krankenpflege und Hilfe zu Hause die Partner des Departements, das ihnen Aufträge erteilen kann, insbesondere in den folgenden Bereichen:
+
+- a) Beteiligung am globalen Walliser Gesundheitsinformationssystem, insbesondere an den Statistiken von Bund und Kanton;
+- b) koordinierte Einführung und Entwicklung eines Konzepts und der erforderlichen Instrumente zur Evaluierung und Handhabung der Patientensicherheit und der Pflegequalität;
+- c) Harmonisierung der Lohn- und Sozialbedingungen des Personals der subventionierten Pflegeheime beziehungsweise des Personals der subventionierten Organisationen der Krankenpflege und Hilfe zu Hause;
+- d) Harmonisierung der Platzierungs- und Aufnahmepraxis in die Pflegeheime beziehungsweise der Weiterführung des Lebens zu Hause;
+- e) Ausbildung des Personals;
+- f) Verwaltung der in Artikel 36 genannten kantonalen Koordinationsinstanz.
+
+<sup>5</sup> Das Departement schliesst mit der Dachorganisation der Pflegeheime und mit der Dachorganisation der Krankenpflege und Hilfe zu Hause Leistungsverträge ab, welche die geforderten Ziele sowie die Modalitäten der Finanzierung, Evaluation, Überwachung und Kontrolle der erteilten Aufträge festlegen.
+
+<sup>6</sup> Die anderen Kompetenzen dieser Dachorganisationen, insbesondere in Bezug auf die Pflichten der Mitglieder und die Vertretung der Pflegeheime beziehungsweise der Organisationen der Krankenpflege und Hilfe zu Hause bei den Gemeindebehörden und den verschiedenen Partnern (Spital Wallis, andere Dachorganisationen, regionale Vereinigungen von Gemeinden, Berufsverbände, Versicherer, Gewerkschaften, Vertreter der Patienten usw.), sind in ihren Statuten festgelegt, die der Genehmigung durch das Departement unterliegen.
+
+# 11 Sanktionen und Massnahmen
+
+###### Art. 38 Aufsicht, Sanktionen und Massnahmen
+
+<sup>1</sup> Im Falle der Nichteinhaltung der Bestimmungen des vorliegenden Gesetzes sind die Artikel 49 und 50 des Gesetzes über die Krankenanstalten und -institutionen vom 17. März 2011 sowie die Artikel 133 bis 137 des Gesundheitsgesetzes vom 14. Februar 2008 anwendbar.
+
+# 12 Schlussbestimmungen
+
+###### Art. 39 Aufhebung
+
+<sup>1</sup> Alle Bestimmungen, die dem vorliegenden Gesetz zuwiderlaufen, werden aufgehoben, insbesondere das Dekret über die Finanzierung der Langzeitpflege vom 5. Mai 2010.
+
+###### Art. 40 Referendum
+
+<sup>1</sup> Der Mantelerlass NFA II behandelt das Referendum und das Inkrafttreten des vorliegenden Gesetzes.
+
+CSW BO/Abl. 38/2011, 43/2014
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| 14.09.2011 | 01.01.2015 | Erlass | Erstfassung | BO/Abl. 38/2011, 43/2014 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| Erlass | 14.09.2011 | 01.01.2015 | Erstfassung | BO/Abl. 38/2011, 43/2014 |
