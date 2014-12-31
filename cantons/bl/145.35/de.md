@@ -3,21 +3,24 @@ jurisdiction: "BL"
 number: "145.35"
 title: "Verordnung über die Gebühren der Polizei Basel-Landschaft"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/12485/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/12489/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3110"
 format: "pdf"
 ---
 
-145.35
-
 1
+
+145.35
 
 Verordnung
 über die Gebühren der Polizei Basel-Landschaft
-Vom 19. Juni 2001 (Stand 1. Januar 2012)
+Vom 19. Juni 2001 (Stand 1. Januar 2015)
 
-Der Regierungsrat des Kantons Basel-Landschaft beschliesst:
+Der Regierungsrat des Kantons Basel-Landschaft,
+gestützt auf § 74 Absatz 2 der Verfassung vom 17. Mai 19841) des Kantons Basel-Landschaft sowie § 55b und § 55c des Polizeigesetzes vom 28. November
+19962), *
+beschliesst:
 § 1
 Geltungsbereich, Umfang der Gebühren
 1
@@ -34,34 +37,27 @@ Die Gebühren fallen unabhängig vom Ausgang des Geschäfts an.
 5
 Eine allfällige Mehrwertsteuer bleibt vorbehalten.
 § 2
-Fälligkeit, Verzugszins, Zustellung, Erlass
+Mahnung, Verzugszins, Zustellung, Erlass *
 1
-Die Gebühren werden mit Zustellung der Rechnung fällig. Die Zahlungsfrist
-beträgt 30 Tage ab Fälligkeit. Nach Ablauf dieser Frist fällt eine Mahngebühr
-von 30 Fr. sowie ein Verzugszins gemäss dem für die Staatssteuer geltenden
-Zinssatz an.
+Die Gebühr für jede Mahnung beträgt CHF 30. *
 2
 Für die persönliche polizeiliche Zustellung einer Verfügung bei Nichtabholung
-werden 100 Fr. in Rechnung gestellt.
+werden CHF 100 in Rechnung gestellt.
 3
 Für den polizeilichen Einzug des Führerausweises oder der Kontrollschilder
-gilt eine Gebühr von 100 Fr.
+gilt eine Gebühr von CHF 100.
 4
-Die Voraussetzungen für den Gebührenerlass richten sich nach dem Verwaltungsverfahrensgesetz1). *
+Die Voraussetzungen für den Gebührenerlass richten sich nach dem Verwaltungsverfahrensgesetz3). *
 5
 Zuständig für den Gebührenerlass ist: *
 a.
-bis 2'000 Fr. die Polizei Basel-Landschaft;
-*
-b.
-von 2'001 bis 10'000 Franken die Sicherheitsdirektion;
+bis CHF 2'000 die Polizei Basel-Landschaft;
+b. * von CHF 2'001 bis 10'000 die Sicherheitsdirektion;
 c.
-ab 10'001 Fr. der Regierungsrat.
-§ 3
-
-Kostenersatz für Polizeieinsätze bei Veranstaltungen
-
-1) SGS 175
+ab CHF 10'001 der Regierungsrat.
+1) SGS 100, GS 29.276
+2) SGS 700, GS 32.778
+3) SGS 175, GS 29.677
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -71,11 +67,31 @@ GS 34.0137
 
 145.35
 
+§ 2a *
+Ordnungsbussenkurs
 1
-
-Sicherheits-, kriminal- und verkehrspolizeiliche Einsätze gemäss § 55 Absatz 3 des Polizeigesetzes1) werden zu folgenden Ansätzen berechnet: *
+Für die Durchführung des Ordnungsbussenkurses im Hinblick auf die Übertragung der Ordnungsbussenkompetenz (§§ 7 ff. Polizeigesetz1)) werden pro Teilnehmerin oder Teilnehmer folgende Gebühren erhoben:
 a.
-für Veranstaltungen mit kommerziellem Zweck zu 100% der Kosten gemäss § 4;
+Grundgebühr Kursadministration
+CHF 217.50
+b.
+zusätzlich Kursgebühr inklusive Prüfung
+1.
+bei 1 Teilnehmerin oder Teilnehmer
+CHF 652.50
+2.
+bei 2 Teilnehmerinnen oder Teilnehmern
+CHF 326.25
+3.
+bei 3 und mehr Teilnehmerinnen oder Teilnehmern
+CHF 217.50
+§ 3
+Kostenersatz für Polizeieinsätze bei Veranstaltungen
+1
+Sicherheits-, kriminal- und verkehrspolizeiliche Einsätze gemäss § 55 Absatz 3 des Polizeigesetzes2) werden zu folgenden Ansätzen berechnet: *
+a.
+für Veranstaltungen mit kommerziellem Zweck zu 100% der Kosten
+gemäss § 4;
 b. * für Veranstaltungen mit ganz oder teilweise ideellem Charakter gemäss
 Entscheid der Polizeileitung nach vorheriger Rücksprache mit der Sicherheitsdirektion;
 *
@@ -85,10 +101,9 @@ spezielle Vereinbarungen mit privaten Veranstalterinnen und Veranstaltern sind m
 Tarif für Polizeieinsätze
 1
 Der Tarif für den Kostenersatz für polizeiliche Einsätze wird wie folgt festgelegt:
-a. * Die Grundgebühr für den Einsatz einer Mitarbeiterin oder eines Mitarbeiters der Polizei Basel-Landschaft beträgt 145 Franken pro Stunde. Für
-angebrochene Stunden wird bis 30 Minuten die Hälfte davon erhoben,
-darüber hinaus die volle Gebühr. Die Gebühr ist unabhängig vom Dienstgrad und beinhaltet Inkonvenienz-Entschädigungen sowie die Kosten für
-persönliche Ausrüstung und Verpflegung.
+a. * Die Grundgebühr für den Einsatz einer Mitarbeiterin oder eines Mitarbeiters der Polizei Basel-Landschaft beträgt CHF 145 pro Stunde. Für angebrochene Stunden wird bis 30 Minuten die Hälfte davon erhoben, darüber
+hinaus die volle Gebühr. Die Gebühr ist unabhängig vom Dienstgrad und
+beinhaltet Inkonvenienz-Entschädigungen sowie die Kosten für persönliche Ausrüstung und Verpflegung.
 b.
 Allfällige zusätzliche Kosten für Motorfahrzeuge und Spezialdienste, für
 technische Geräte und Material sowie für administrative Arbeiten werden
@@ -98,33 +113,62 @@ Verwendung von Motorfahrzeugen und Spezialdiensten
 1
 Die Gebühren betragen für:
 a.
-kantonseigene und private Personenwagen: 1.00 Fr. pro km; Grundgebühr: 60 Fr.
-b.
-kantonseigene Kleinbusse und Kastenwagen: 1.10 Fr. pro km; Grundgebühr: 80 Fr.
-c.
-kantonseigene und private Motorräder: 0.40 Fr. pro km; Grundgebühr:
-30 Fr.
-*
-d.
-Alarmanlagen bei Überfall und Einbruch. Das Aufschalten von Einbruchund Überfallmeldeanlagen auf die Polizei Basel-Landschaft ist bewilligungs- und gebührenpflichtig.
-1.
-Einmalige Aufschaltgebühr zu den Alarmeinrichtungen der Polizei
-Basel-Landschaft: 300 Fr.
-2.
-Einmalige Gebühr für die Erstellung eines Interventionsdossiers:
-600 Fr.
-3.
-Jährliche Anschlussgebühren an die Alarmeinrichtungen der Polizei
-Basel-Landschaft: 400 Fr.
-1) GS 32.778, SGS 700
+kantonseigene und private Personenwagen: CHF 1.-- pro km; Grundgebühr: CHF 60;
+1) SGS 700, GS 32.778
+2) SGS 700, GS 32.778
 
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0137
 
+3
+
 145.35
 
-3
+b.
+
+kantonseigene Kleinbusse und Kastenwagen: CHF 1.10 pro km; Grundgebühr: CHF 80;
+kantonseigene und private Motorräder: CHF 0.40 pro km; Grundgebühr:
+CHF 30;
+Alarmanlagen bei Überfall und Einbruch:
+1. * Einmalige Aufschaltgebühr zu den Alarmeinrichtungen der Polizei
+Basel-Landschaft: CHF 300;
+2.
+einmalige Gebühr für die Erstellung eines Interventionsdossiers:
+CHF 600;
+3.
+jährliche Anschlussgebühren an die Alarmeinrichtungen der Polizei
+Basel-Landschaft: CHF 400;
+4.
+Ausrücken bei Fehlalarm, pauschal pro Einsatz: CHF 390;
+Hundeführerin und Hundführer, pro Stunde pauschal: CHF 195;
+Taucherin und Taucher:
+1.
+Grundgebühr: CHF 200;
+2. * zusätzlich pro Taucherin oder Taucher und Stunde pauschal: CHF
+195;
+3.
+Füllen einer Flaschenbatterie: CHF 50;
+Sicherstellen entwendeter Fahrzeuge:
+1.
+Rückgabe an Halterin oder Halter von Fahrrädern und Motorfahrrädern: CHF 20;
+2.
+Rückgabe an Halterin oder Halter von Motorrädern und Motorwagen: CHF 50;
+3.
+Entsorgung von Fahrrädern und Motorfahrrädern: CHF 50;
+4.
+Entsorgung von Motorrädern: CHF 100;
+5.
+Entsorgung von Motorwagen: CHF 500;
+Benutzung und Lagerung weiteren Materials: nach Aufwand;
+Einsatzboot: Gebühr pro Stunde: CHF 120;
+Motor-Schlauchboot: Gebühr pro Stunde: CHF 50;
+Kran Einsatzboot: Gebühr pro Stunde: CHF 40;
+Tauchpumpe: Gebühr pro Stunde: CHF 12;
+Lärmmessgerät: CHF 100 - 400.
+
+c.
+d. *
 
 e. *
 f.
@@ -138,65 +182,18 @@ l. *
 m. *
 n. *
 
-4.
-Ausrücken bei Fehlalarm, pauschal pro Einsatz: 390 Fr.
-Hundeführerin und Hundführer, pro Stunde pauschal: 195 Fr.
-Taucherin und Taucher
-1.
-Grundgebühr: 200 Fr.
-2. * zusätzlich pro Taucherin oder Taucher und Stunde pauschal:
-195 Fr.
-3.
-Füllen einer Flaschenbatterie: 50 Fr.
-Sicherstellen entwendeter Fahrzeuge:
-1.
-Rückgabe an Halterin oder Halter von Fahrrädern und Motorfahrrädern: 20 Fr.
-2.
-Rückgabe an Halterin oder Halter von Motorrädern und Motorwagen: 50 Fr.
-3.
-Entsorgung von Fahrrädern und Motorfahrrädern: 50 Fr.
-4.
-Entsorgung von Motorrädern: 100 Fr.
-5.
-Entsorgung von Motorwagen: 500 Fr.
-Benutzung und Lagerung weiteren Materials: nach Aufwand
-Einsatzboot: Gebühr pro Stunde: 120 Fr.
-Motor-Schlauchboot: Gebühr pro Stunde: 50 Fr.
-Kran Einsatzboot: Gebühr pro Stunde: 40 Fr.
-Tauchpumpe: Gebühr pro Stunde: 12 Fr.
-Lärmmessgerät: 100 - 400 Fr.
-
 § 6*
 Einsatz von technischen Geräten und Material
 1
 Die Gebühren pro Einsatz betragen für:
 a.
-Alkoholtestapparate: 50 Fr.
+Alkoholtestapparate: CHF 50;
 b.
-Drogenschnelltests: 85 Fr.
+Drogenschnelltests: CHF 85;
 c.
-Halogenweitstrahler: 60 Fr.
+Halogenweitstrahler: CHF 60;
 d.
-Lichtmast / Beleuchtungskörper: 70 Fr.
-e.
-Metallsuchgeräte: 50 - 500 Fr.
-f.
-Mitraluxscheinwerfer: 50 Fr.
-g.
-Mobile Alarmanlagen: 300 - 1'000 Fr.
-h.
-Wegfahrsperre (Sheriffklammer): 100 Fr.
-i.
-Einsatz anderer technischer Geräte: 20 - 1'000 Fr.
-k.
-Einsatzzelt: 130 Fr.
-l.
-Bremsprüfstand: 140 Fr.
-m. Notstromaggregat: pro Stunde 105 Fr.
-n.
-Katastrophenmaterial: nach Aufwand
-o.
-Bremsverzögerungsmessgerät: 110 Fr.
+Lichtmast / Beleuchtungskörper: CHF 70;
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0137
@@ -205,76 +202,98 @@ GS 34.0137
 
 145.35
 
+e.
+Metallsuchgeräte: CHF 50 - 500;
+f.
+Mitraluxscheinwerfer: CHF 50;
+g.
+mobile Alarmanlagen: CHF 300 - 1'000;
+h.
+Wegfahrsperre (Sheriffklammer): CHF 100;
+i.
+Einsatz anderer technischer Geräte: CHF 20 - 1'000;
+k.
+Einsatzzelt: CHF 130;
+l.
+Bremsprüfstand: CHF 140;
+m. Notstromaggregat: pro Stunde CHF 105;
+n.
+Katastrophenmaterial: nach Aufwand
+o.
+Bremsverzögerungsmessgerät: CHF 110;
 p.
-Abregelgeschwindigkeitsmessgerät: 50 - 500 Fr.
+Abregelgeschwindigkeitsmessgerät: CHF 50 - 500;
 q.
-Dosisleistungsmessgerät Gefahrgut: 50 - 200 Fr.
+Dosisleistungsmessgerät Gefahrgut: CHF 50 - 200.
 2
 Die Gebühren betragen für:
 a.
-mikroskopische und ballistische Untersuchungen: 200 - 1'000 Fr.
+mikroskopische und ballistische Untersuchungen: CHF 200 - 1'000;
 b.
 Laboruntersuchungen Kriminaltechnik:
 1.
-Chemische Bedampfungen: 20 - 500 Fr.
+chemische Bedampfungen: CHF 20 - 500;
 2.
-Beleuchtungssystem für die Daktyloskopie: 30 - 500 Fr.
+Beleuchtungssystem für die Daktyloskopie: CHF 30 - 500;
 3.
-Dokumentenprüfgerät: 30 - 500 Fr.
+Dokumentenprüfgerät: CHF 30 - 500;
 c.
-Diebesfallen: 150 - 500 Fr.
+Diebesfallen: CHF 150 - 500;
 d.
-Phantombilderstellung: 200 - 500 Fr.
+Phantombilderstellung: CHF 200 - 500;
 e.
-Spezielles Spurensicherungsmaterial: 35 - 320 Fr.
+spezielles Spurensicherungsmaterial: CHF 35 - 320;
 f.
-10-Fingerabdruckbogen für Private: 55 Fr.
+10-Fingerabdruckbogen für Private: CHF 55;
 g.
-Digitale Fotoapparate, pro Aufnahme inkl. Beleuchtungsmittel
+digitale Fotoapparate, pro Aufnahme inkl. Beleuchtungsmittel:
 1.
-Beschriftete Fotoseite, Format A4; Laserqualität: 35 Fr.
+beschriftete Fotoseite, Format A4; Laserqualität: CHF 35;
 2.
-Fotoindex: pauschal 75 Fr.
+Fotoindex: pauschal CHF 75;
 3.
-CD: pauschal 80 Fr.
+CD: pauschal CHF 80;
 h.
-Videoaufnahmen
+Videoaufnahmen:
 1.
-Grundgebühr: 100 Fr.
+Grundgebühr: CHF 100;
 2.
-Videokopie, DVD, CD: pro Medienträger: 55 Fr.
+Videokopie, DVD, CD: pro Medienträger: CHF 55;
 i.
-Unfalltechnische Untersuchungen
+unfalltechnische Untersuchungen:
 1.
-Bremswegberechnungen: 150 - 500 Fr.
+Bremswegberechnungen: CHF 150 - 500;
 2.
-Unfalldatenschreiber Visualisierung (UDS): 155 Fr.
+Unfalldatenschreiber Visualisierung (UDS): CHF 155;
 3.
-Fahrdatenauswertung (analog / digital): 100 - 500 Fr.
+Fahrdatenauswertung (analog / digital): CHF 100 - 500;
 4.
-Makroskopische Untersuchungen (Gurten, Diagrammscheiben
-usw.): 155 Fr.
+makroskopische Untersuchungen (Gurten, Diagrammscheiben
+usw.): CHF 155;
 k.
-Messaufnahmen (Innen/- und Aussenaufnahmen)
+Messaufnahmen (Innen/- und Aussenaufnahmen):
 1.
-Grundgebühr: 90 Fr.
+Grundgebühr: CHF 90;
 2.
-pro erstelltes Modell: 55 Fr.
-l.
-Radlast-Waage: pro Fahrzeug: 50 Fr.
-m. Ölbinder und Reinigungsmaterial: pro Einsatz 30 Fr.
-n.
-technisches Material für Spuren- und Asservatsicherungen: 30 - 200 Fr.
-o.
-Motometer-Bremsprüfung: pro geprüfte Achse 25 Fr.
-
+pro erstelltes Modell: CHF 55;
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0137
 
+5
+
 145.35
 
-5
+l.
+m.
+n.
+
+Radlast-Waage: pro Fahrzeug: CHF 50;
+Ölbinder und Reinigungsmaterial: pro Einsatz CHF 30;
+technisches Material für Spuren- und Asservatsicherungen: CHF 30 200;
+Motometer-Bremsprüfung: pro geprüfte Achse 25 Fr.
+
+o.
 § 7*
 
 Administrative Massnahmen im Zusammenhang mit dem Lernfahr- oder Führerausweis
@@ -284,7 +303,7 @@ mit Lernfahr- oder Führerausweisen zählen namentlich Verwarnungen, Entzüge, V
 Fahreignung oder Fahrfähigkeit.
 2
 Die Gebühren werden zum durchschnittlichen Vollkostensatz berechnet und
-betragen zwischen 50 - 600 Fr.
+betragen zwischen CHF 50 - 600.
 3
 In aussergewöhnlich zeitintensiven Fällen kann über den Gebührenrahmen
 gemäss Absatz 2 hinaus der belegte Mehraufwand berechnet werden.
@@ -300,29 +319,29 @@ Strassen (Artikel 33 VVV3)), Nacht- und Sonntagsfahrten (Artikel 92 und 93
 VRV), Polizeibegleitung, Parkierungserleichterungen, Benützung der kantonalen Allmend (Artikel 95 VRV) und Vorschriftssignale (Artikel 2a, 16-34 und 69
 SSV4)).
 2
-Die Gebühren werden pro Transport berechnet. Bewilligungspflichtige Leerfahrten werden separat berechnet. Die Gültigkeit einer Einzelbewilligung beträgt maximal 1 Monat.
+Die Gebühren werden pro Transport berechnet. Bewilligungspflichtige Leerfahrten werden separat berechnet. Die Gültigkeit einer Einzelbewilligung
+beträgt maximal 1 Monat.
 3
 Für die Gesuchsbehandlung werden erhoben:
 a.
-Für die Offerte, Streckenabklärung und sonstigen Abklärungen:
-30 - 7'000 Fr.
+für die Offerte, Streckenabklärung und sonstigen Abklärungen: CHF
+30 - 7'000;
 b.
-Für die Bewilligungsausstellung (Grundgebühr): 30 Fr.
+für die Bewilligungsausstellung (Grundgebühr): CHF 30;
 c.
-Für die Bewilligungsänderung, -annullation oder -verlängerung: 30 Fr.
+für die Bewilligungsänderung, -annullation oder -verlängerung: CHF 30;
 d.
 Zuschlag für kurzfristige Gesuchsbehandlung, innert 1 Arbeitstag (24
-Std.): 30 Fr.
-
+Std.): CHF 30.
 1)
 2)
 3)
 4)
 
-Verkehrsregelnverordnung vom 13. November 1962 (SR 741.11)
-Verordnung vom 19. Juni 1995 über die technischen Anforderungen an Strassenfahrzeuge (SR 741.41)
-Verkehrsversicherungsverordnung vom 20. November 1959 (SR 741.31)
-Signalisationsverordnung vom 5. September 1979 (SR 741.21)
+Verkehrsregelnverordnung vom 13. November 1962 (SR 741.11).
+Verordnung vom 19. Juni 1995 über die technischen Anforderungen an Strassenfahrzeuge (SR 741.41).
+Verkehrsversicherungsverordnung vom 20. November 1959 (SR 741.31).
+Signalisationsverordnung vom 5. September 1979 (SR 741.21).
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -341,35 +360,35 @@ a.
 Einzelbewilligung
 1.
 Überschreiten der zulässigen Länge (Artikel 65 VRV): bis 30 m:
-30 Fr.; über 30 m: 60 Fr.
+CHF 30; über 30 m: CHF 60;
 2.
-Überschreiten der zulässigen Breite (Artikel 64 VRV): bis 3.50 m:
-50 Fr.; von 3.51 bis 4.00 m: 80 Fr.; von 4.01 bis 5.00 m: 100 Fr.;
-über 5.00 m: 110 Fr.
+Überschreiten der zulässigen Breite (Artikel 64 VRV): bis 3,50 m:
+CHF 50; von 3,51 bis 4,00 m: CHF 80; von 4,01 bis 5,00 m: CHF
+100; über 5,00 m: CHF 110;
 3.
-Überschreiten der zulässigen Höhe (Artikel 66 VRV): bis 4.50 m:
-30 Fr.; 4.51 m bis 5.00 m: 60 Fr.; über 5.00 m: 90 Fr.
+Überschreiten der zulässigen Höhe (Artikel 66 VRV): bis 4,50 m:
+CHF 30; 4,51 m bis 5,00 m: CHF 60; über 5,00 m: CHF 90;
 4,
 Überschreiten des zulässigen Überhangs (Artikel 73 Absatz 3 VRV):
-über 3.00 m vorn bzw. über 5.00 m hinten: 30 Fr.
+über 3,00 m vorn bzw. über 5,00 m hinten: CHF 30;
 5.
-Überschreiten des zulässigen gesetzlichen Gesamtgewichts (Artikel 67 Absatz 1 VRV): bis 10 Tonnen: 50 Fr.; für jede weiteren angebrochenen 10 Tonnen: 30 Fr.
+Überschreiten des zulässigen gesetzlichen Gesamtgewichts (Artikel 67 Absatz 1 VRV): bis 10 Tonnen: CHF 50; für jede weiteren angebrochenen 10 Tonnen: CHF 30;
 6.
 Überschreiten der zulässigen Achslasten (Artikel 67 Absätze 2 und
-9 VRV): über 12.0 Tonnen pro angebrochene Tonne und pro Achse:
-20 Fr.
+9 VRV): über 12,0 Tonnen pro angebrochene Tonne und pro Achse:
+CHF 20.
 b.
 Dauerbewilligung (Artikel 78 Absatz 2 VRV)
 1.
-Für die Dauerbewilligung wird die 10fache Gebühr der Einzelbewilligung erhoben.
+Für die Dauerbewilligung wird die 10-fache Gebühr der Einzelbewilligung erhoben.
 2.
-Die Dauerbewilligung wird für das Kalenderjahr erteilt. Für eine im
-zweiten Halbjahr eingeholte Bewilligung wird die halbe Gebühr erhoben.
+Die Dauerbewilligung wird für das Kalenderjahr erteilt. Für eine im 2.
+Halbjahr eingeholte Bewilligung wird die halbe Gebühr erhoben.
 c.
 Streckendauerbewilligung für zusamengehörende gleiche Transporte auf
 derselben Strecke (Artikel 78 Absatz 2 Buchstabe a VRV): der mehrfache
-Betrag der Einzelbewilligung, höchstens aber der 20fache Betrag pro
-Fahrzeug mit Gültigkeit für maximal 6 Monate
+Betrag der Einzelbewilligung, höchstens aber der 20-fache Betrag pro
+Fahrzeug mit Gültigkeit für maximal 6 Monate.
 d.
 Interkantonale Bewilligung (Artikel 79 Absatz 2 VRV): Für Sonderbewilligungen über die Kantonsgrenze hinaus gelten die Gebührenansätze der
 Einzelbewilligungen.
@@ -390,46 +409,47 @@ f.
 Einzel- und Dauerbewilligungen für landwirtschaftliche Fahrzeuge (Artikel
 90 VRV)
 1.
-Gewerbliche Verwendung von landwirtschaftlichen Fahrzeugen: Einzelbewilligung: 20 Fr.; Dauerbewilligung: 50 Fr.
+Gewerbliche Verwendung von landwirtschaftlichen Fahrzeugen: Einzelbewilligung: CHF 20; Dauerbewilligung: CHF 50;
 2.
-Verwendung von landwirtschaftlichen Ausnahmefahrzeugen und Anhängern (Artikel 27 Absatz 1 und 2 VTS): Einzelbewilligung: 20 Fr.;
-Dauerbewilligung: 50 Fr.
+Verwendung von landwirtschaftlichen Ausnahmefahrzeugen und Anhängern (Artikel 27 Absatz 1 und 2 VTS): Einzelbewilligung: CHF
+20; Dauerbewilligung: CHF 50.
 Einzel- und Dauerbewilligungen für Sonderfälle
 1.
-Einsatz von Motorfahrzeugen mit mehr als 2.30 m Breite auf für diese nicht geöffneten Strassen (Artikel 80 Absatz 3 VRV): Einzelbewilligung: 20 Fr.; Dauerbewilligung: 100 Fr.
+Einsatz von Motorfahrzeugen mit mehr als 2,30 m Breite auf für diese nicht geöffneten Strassen (Artikel 80 Absatz 3 VRV): Einzelbewilligung: CHF 20; Dauerbewilligung: CHF 100;
 2.
-Warenbeförderung auf Arbeitsmaschinen, Warenumschlag im werkinternen Verkehr (Artikel 77 Absatz 2 VRV): 100 Fr.
+Warenbeförderung auf Arbeitsmaschinen, Warenumschlag im werkinternen Verkehr (Artikel 77 Absatz 2 VRV): CHF 100;
 3.
 Veteranenfahrzeuge, Oldtimers und andere Ausnahmefahrzeuge
-(Artikel 78 Absatz 1 VRV und Artikel 25 Absatz 3 VTS): 100 Fr.
+(Artikel 78 Absatz 1 VRV und Artikel 25 Absatz 3 VTS): CHF 100;
 4.
 Motorschlitten oder Schlittenanhänger (Artikel 77 Absatz 3 VRV):
-50 Fr.
+CHF 50;
 5.
 Mitführen von 2 Anhängern oder Containern (Artikel 82 Absatz 2
-VRV): Einzelbewilligung: 20 Fr.; Dauerbewilligung: 100 Fr.
+VRV): Einzelbewilligung: CHF 20; Dauerbewilligung: CHF 100;
 6.
-Erhöhung der Abschleppgeschwindigkeit (Artikel 5 Absatz 1 Buchstabe c VRV): Einzelbewilligung: 20 Fr.; Dauerbewilligung: 100 Fr.
+Erhöhung der Abschleppgeschwindigkeit (Artikel 5 Absatz 1 Buchstabe c VRV): Einzelbewilligung: CHF 20; Dauerbewilligung: CHF
+100;
 7.
 Bewilligung für unbegleitete kombinierte Transporte (Bahn/Strasse)
-(Artikel 83 Absatz VRV): Kombinierter Verkehr bis maximal 44 Tonnen Gesamtgewicht: 1'200 Fr.
+(Artikel 83 Absatz VRV): Kombinierter Verkehr bis maximal 44 Tonnen Gesamtgewicht: CHF 1'200;
 8.
 Bewilligung beim Transport gefährlicher Güter (Artikel 6 und 13
-SDR1): 100 Fr.
+SDR1): CHF 100.
 Werkinterner Verkehr auf öffentlichen Strassen (Artikel 33 VVV)
 1.
-Dauerbewilligung: Fahrzeuge bis 3.5 Tonnen: 100 Fr.; Fahrzeuge
-bis 12 Tonnen: 150 Fr.; Fahrzeuge über 12 Tonnen: 300 Fr.; Mitführen von Anhängern und Containern: 100 Fr.
+Dauerbewilligung: Fahrzeuge bis 3,5 Tonnen: CHF 100; Fahrzeuge
+bis 12 Tonnen: CHF 150; Fahrzeuge über 12 Tonnen: CHF 300; Mitführen von Anhängern und Containern: CHF 100.
 2.
 Für mehrere Fahrzeuge der gleichen Firma der mehrfache, höchstens der 20-fache Betrag der Jahresbewilligung.
 Polizeibegleitung: Die Grundgebühr pro Mitarbeiterin oder Mitarbeiter der
-Polizei Basel-Landschaft beträgt 100 Fr. pro Stunde. Für angebrochene
+Polizei Basel-Landschaft beträgt CHF 100 pro Stunde. Für angebrochene
 Stunden wird bis 30 Minuten die Hälfte davon erhoben, darüber hinaus
 die volle Gebühr. Die Hinfahrt zum Abgangsort und allfällige Wartezeiten
 werden zum gleichen Tarif berechnet.
 Nacht- und Sonntagsfahrten (Artikel 92 und 93 VRV)
 1.
-Einzelbewilligung: 1 Nacht/Tag: 20 Fr.; 1 Woche: 100 Fr.
+Einzelbewilligung: 1 Nacht/Tag: CHF 20; 1 Woche: CHF 100;
 
 g.
 
@@ -439,7 +459,7 @@ i.
 
 k.
 
-1) Verordnung vom 29. November 2002 über die Beförderung gefährlicher Güter auf der Strasse (SR 741.621)
+1) Verordnung vom 29. November 2002 über die Beförderung gefährlicher Güter auf der Strasse (SR 741.621).
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -450,14 +470,14 @@ GS 34.0137
 8
 2.
 
-Dauerbewilligung: 1 Monat: 200 Fr.; pro weiterer Monat: 50 Fr.; 1
-Halbjahr: 450 Fr.; 1 Jahr: 700 Fr.
+Dauerbewilligung: 1 Monat: CHF 200; pro weiterer Monat: CHF 50;
+1 Halbjahr: CHF 450; 1 Jahr: CHF 700.
 5
 Weitere Gebühren:
 a.
 Bewilligungen für Parkierungserleichterungen
 1.
-Ärztin/Arzt im Dienst, Hebamme im Dienst: 50 Fr.
+Ärztin/Arzt im Dienst, Hebamme im Dienst: CHF 50
 *
 2.
 Gemeindeschwester im Dienst: gebührenfrei
@@ -465,18 +485,18 @@ b.
 Bewilligungen für die Benützung der kantonalen Allmend (Artikel 95
 VRV):
 1.
-Bewilligungspflichtige Veranstaltungen: 50 - 500 Fr.
+Bewilligungspflichtige Veranstaltungen: CHF 50 - 500
 2.
-Sportliche Veranstaltungen: 50 - 500 Fr.
+Sportliche Veranstaltungen: CHF 50 - 500
 3.
-Motorsportliche Veranstaltungen: 100 - 1'000 Fr.
+Motorsportliche Veranstaltungen: CHF 100 - 1'000
 c.
 Ausnahmebewilligungen Vorschriftssignale (Artikel 2a, 16-34 und 69
-SSV); Bewilligungsgebühr (Grundgebühr): 30 Fr.
+SSV); Bewilligungsgebühr (Grundgebühr): CHF 30
 1.
-Einzelbewilligung 1 Tag: 20 Fr.; bis 1 Monat: 50 Fr.
+Einzelbewilligung 1 Tag: CHF 20; bis 1 Monat: CHF 50
 2.
-Dauerbewilligung bis 1 Jahr: 100 Fr.; bis 2 Jahre: 200 Fr.
+Dauerbewilligung bis 1 Jahr: CHF 100; bis 2 Jahre: CHF 200
 § 9
 Übernahme von Kosten Dritter
 1
@@ -506,10 +526,10 @@ c.
 d.
 
 Gebühren für die Erteilung einer Bewilligung an Private für Tätigkeiten im
-Verkehrs- und Sicherheitsbereich (einmalig): 150 - 500 Fr.
-Gutachten: 500 - 5'000 Fr.
-Pläne: 50 - 500 Fr.
-Computerplan, EDV-Stunde: 150 Fr.
+Verkehrs- und Sicherheitsbereich (einmalig): CHF 150 - 500
+Gutachten: CHF 500 - 5'000
+Pläne: CHF 50 - 500
+Computerplan, EDV-Stunde: CHF 150
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -523,13 +543,13 @@ e.
 
 Kopien von Unfallrapporten an Versicherungen:
 1.
-Bearbeitungsgebühr pro Satz Kopien: 50 Fr.
+Bearbeitungsgebühr pro Satz Kopien: CHF 50
 2.
 Kopien von Unfallrapporten ausländischer Beteiligter an die zuständige Versicherung, Jahrespauschalbetrag gemäss Weisung des
-Bundesamtes für Polizeiwesen: 2'600 Fr.
-Expertinnen- resp. Exptertentätigkeit, Stundenansatz: 150 Fr.
+Bundesamtes für Polizeiwesen: CHF 2'600
+Expertinnen- resp. Exptertentätigkeit, Stundenansatz: CHF 150
 Lagerung von sichergestellten und beschlagnahmten Gegenständen:
-50 - 2'000 Fr.
+CHF 50 - 2'000
 Akteneinsicht in polizeilichen Verfahren: unentgeltlich
 
 g.
@@ -539,7 +559,7 @@ i.
 § 11
 Aufhebung bisherigen Rechts
 1
-Die Verordnung vom 9. Juni 19951) über die Gebühren der Kantonspolizei(5)
+Die Verordnung vom 9. Juni 1992 1) über die Gebühren der Kantonspolizei
 wird aufgehoben.
 § 12
 Inkrafttreten
@@ -807,6 +827,66 @@ geändert
 
 GS 37.743
 
+28.10.2014
+
+01.01.2015
+
+Ingress
+
+geändert
+
+GS 2014.107
+
+28.10.2014
+
+01.01.2015
+
+§2
+
+Titel geändert
+
+GS 2014.107
+
+28.10.2014
+
+01.01.2015
+
+§ 2 Abs. 1
+
+geändert
+
+GS 2014.107
+
+28.10.2014
+
+01.01.2015
+
+§ 2a
+
+eingefügt
+
+GS 2014.107
+
+28.10.2014
+
+01.01.2015
+
+§ 5 Abs. 1, lit. d.
+
+geändert
+
+GS 2014.107
+
+28.10.2014
+
+01.01.2015
+
+§ 5 Abs. 1, lit. d., 1.
+
+geändert
+
+GS 2014.107
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0137
@@ -836,6 +916,16 @@ Erstfassung
 
 GS 34.0137
 
+Ingress
+
+28.10.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.107
+
 § 1 Abs. 2
 
 13.12.2011
@@ -845,6 +935,26 @@ GS 34.0137
 geändert
 
 GS 37.743
+
+§2
+
+28.10.2014
+
+01.01.2015
+
+Titel geändert
+
+GS 2014.107
+
+§ 2 Abs. 1
+
+28.10.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.107
 
 § 2 Abs. 4
 
@@ -875,6 +985,16 @@ GS 36.585
 geändert
 
 GS 37.743
+
+§ 2a
+
+28.10.2014
+
+01.01.2015
+
+eingefügt
+
+GS 2014.107
 
 § 3 Abs. 1
 
@@ -935,6 +1055,26 @@ GS 37.743
 geändert
 
 GS 37.743
+
+§ 5 Abs. 1, lit. d.
+
+28.10.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.107
+
+§ 5 Abs. 1, lit. d., 1.
+
+28.10.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.107
 
 § 5 Abs. 1, lit. e.
 
