@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/551"
 title: "Legge federale del 20 giugno 2003 sul diritto penale minorile (Diritto penale minorile, DPMin)"
 short: "DPMin"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/551/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-551-20130101-it-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/551/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-551-20150101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul diritto penale minorile
 311.1
 
 (Diritto penale minorile, DPMin)
-del 20 giugno 2003 (Stato 1° gennaio 2013)
+del 20 giugno 2003 (Stato 1° gennaio 2015)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 123 della Costituzione federale1;
@@ -36,10 +36,7 @@ disciplina le sanzioni applicabili nei confronti delle persone che hanno
 commesso, prima del compimento del 18° anno di età, un atto per cui il
 Codice penale3 (CP) o un’altra legge federale commina una pena;
 
-b.
-
-...4
-
+b.4 ...
 2 A complemento della presente legge si applicano per analogia le seguenti disposi-
 
 zioni del CP:
@@ -165,7 +162,7 @@ in vigore dal 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607).
 RS 311.0 in fine
 RS 311.0
 
-Diritto penale minorile
+Diritto penale minorile. LF
 
 Art. 4
 
@@ -175,8 +172,8 @@ Atti commessi prima del 10° anno di età
 
 Se nel corso di un procedimento l’autorità competente accerta che un atto è stato
 compiuto da un fanciullo di età inferiore ai dieci anni, essa ne informa i rappresentanti legali del fanciullo stesso. Qualora vi siano indizi secondo i quali il fanciullo
-necessita di un aiuto particolare, va informata anche l’autorità tutoria o il servizio di
-aiuto alla gioventù designato dal diritto cantonale.
+necessita di un aiuto particolare, va informata anche l’autorità tutoria10 o il servizio
+di aiuto alla gioventù designato dal diritto cantonale.
 
 Capitolo 2: Istruzione
 Art. 5
@@ -185,7 +182,7 @@ Misure protettive cautelari
 
 Durante l’istruzione l’autorità competente può ordinare le misure protettive cautelari
 di cui agli articoli 12–15.
-Art. 6 a 810
+Art. 6 a 811
 Art. 9
 
 Inchiesta in merito alla situazione personale, osservazione e perizia
@@ -215,20 +212,26 @@ Misure protettive
 dall’inchiesta risulti che egli necessita di un sostegno educativo speciale o di un
 trattamento terapeutico, l’autorità giudicante ordina le misure protettive richieste dalle
 circostanze, indipendentemente dal fatto che egli abbia agito in modo colpevole.
-2 Se il minore non dimora abitualmente in Svizzera, l’autorità giudicante può pre-
-
-scindere dall’ordinare una misura protettiva.
 10
 
+11
+
+Dall’entrata in vigore della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle
+persone e diritto della filiazione; RU 2011 725) il 1° gen. 2013: autorità di protezione dei
+minori.
 Abrogati dal n. 1 dell’all alla Procedura penale minorile del 20 mar. 2009, con effetto dal
 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607).
 
 3
 
 311.1
-Art. 11
 
 Codice penale svizzero
+
+2 Se il minore non dimora abitualmente in Svizzera, l’autorità giudicante può pre-
+
+scindere dall’ordinare una misura protettiva.
+Art. 11
 
 Pene
 
@@ -264,7 +267,7 @@ compiti educativi e assista il minore.
 2 L’autorità giudicante può conferire alla persona incaricata del sostegno esterno
 determinati poteri per quanto concerne l’educazione, il trattamento e la formazione
 del minore e limitare di conseguenza l’autorità parentale. In deroga all’articolo 323
-capoverso 1 del Codice civile11 (CC), può affidarle anche l’amministrazione del
+capoverso 1 del Codice civile12 (CC), può affidarle anche l’amministrazione del
 reddito lavorativo del minore.
 3 Se il minore è sotto tutela, il sostegno esterno non può essere ordinato.
 4 Dopo il raggiungimento della maggiore età il sostegno esterno può essere ordinato
@@ -278,21 +281,20 @@ Trattamento ambulatoriale
 
 lità, è tossicomane o altrimenti affetto da dipendenza, l’autorità giudicante può
 ordinare che egli sia sottoposto a un trattamento ambulatoriale.
-2 Il trattamento ambulatoriale può essere combinato con la sorveglianza (art. 12), con il
-
-sostegno esterno (art. 13) o con il collocamento in un istituto educativo (art. 15 cpv. 1).
-
-11
+12
 
 4
 
 RS 210
 
-Diritto penale minorile
-
-Art. 15
+Diritto penale minorile. LF
 
 311.1
+
+2 Il trattamento ambulatoriale può essere combinato con la sorveglianza (art. 12), con il
+
+sostegno esterno (art. 13) o con il collocamento in un istituto educativo (art. 15 cpv. 1).
+Art. 15
 
 Collocamento
 a. Contenuto e presupposti
@@ -321,21 +323,58 @@ perizia medica o psicologica, sempre che questa non sia già stata effettuata su
 scorta dell’articolo 9 capoverso 3.
 4 Se il minore è sotto tutela, l’autorità giudicante comunica l’ordine di collocamento
 
-all’autorità tutoria.
+all’autorità tutoria13.
 Art. 16
 
 b. Esecuzione
 
 1 Per la durata del collocamento l’autorità d’esecuzione disciplina l’esercizio del
 
-diritto dei genitori o di terzi di mantenere relazioni personali con il minore conformemente agli articoli 273 segg. CC12.
+diritto dei genitori o di terzi di mantenere relazioni personali con il minore conformemente agli articoli 273 segg. CC14.
 2 Nell’esecuzione di una misura disciplinare il minore può essere separato dagli altri
 
 minori soltanto eccezionalmente e comunque per non più di sette giorni consecutivi.
 3 Se il minore ha già compiuto i 17 anni, la misura può essere eseguita o proseguita
 
-in un istituto per giovani adulti (art. 61 CP13).
-4 Per l’esecuzione delle misure si può far capo a istituti privati.14
+in un istituto per giovani adulti (art. 61 CP15).
+4 Per l’esecuzione delle misure si può far capo a istituti privati.16
+
+13
+
+14
+15
+16
+
+Dall’entrata in vigore della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle
+persone e diritto della filiazione; RU 2011 725) il 1° gen. 2013: autorità di protezione dei
+minori.
+RS 210
+RS 311.0
+Introdotto dal n. 1 dell’all. alla Procedura penale minorile del 20 mar. 2009, in vigore dal
+1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607).
+
+5
+
+311.1
+Art. 16a17
+
+Codice penale svizzero
+
+Interdizione di esercitare unʼattività e divieto di avere
+contatti e di accedere ad aree determinate
+
+1 Lʼautorità giudicante può vietare al minore di esercitare determinate attività professionali o extraprofessionali organizzate, se sussiste il rischio che abusi di tali
+attività per commettere reati sessuali su minori o su altre persone particolarmente
+vulnerabili.
+2 Se sussiste il rischio che il minore commetta reati nel caso in cui abbia contatti con
+
+persone determinate o con i membri di un gruppo determinato, lʼautorità giudicante
+può vietargli di avere contatti con tali persone o di trattenersi in determinati luoghi.
+3 Lʼautorità dʼesecuzione designa una persona idonea che accompagni il minore
+durante unʼinterdizione o un divieto e le faccia rapporto.
+4 Per eseguire il divieto o lʼinterdizione di cui al capoverso 2, lʼautorità dʼesecuzione
+può impiegare apparecchi tecnici fissati sul minore. Tali apparecchi possono servire
+in particolare a localizzare il minore.
 
 Art. 17
 
@@ -350,22 +389,7 @@ necessarie istruzioni e stabilisce con quale frequenza le si deve fare rapporto.
 3 Nell’esecuzione delle misure occorre provvedere affinché il minore riceva un’istru-
 
 zione e una formazione adeguate.
-
-12
-13
-14
-
-RS 210
-RS 311.0
-Introdotto dal n. 1 dell’all. alla Procedura penale minorile del 20 mar. 2009, in vigore dal
-1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607).
-
-5
-
-311.1
 Art. 18
-
-Codice penale svizzero
 
 Sostituzione delle misure
 
@@ -384,10 +408,30 @@ Soppressione delle misure
 soppressa. Pone fine alla misura quando ne sia raggiunto lo scopo o accertato che
 essa non ha più alcun effetto educativo o terapeutico.
 2 Tutte le misure cessano con il compimento del 22° anno d’età.
+
+17
+
+6
+
+Introdotto dal n. I 3 della LF del 13 dic. 2013 interdizione di esercitare unʼattività e
+divieto di avere contatti e di accedere ad aree determinate, in vigore dal 1° gen. 2015
+(RU 2014 2055; FF 2012 7765).
+
+Diritto penale minorile. LF
+
+311.1
+
 3 Qualora la soppressione di una misura protettiva comporti gravi svantaggi, non
 
 altrimenti evitabili, per l’interessato stesso o per la sicurezza altrui, l’autorità
-d’esecuzione chiede per tempo l’applicazione di misure tutorie appropriate.
+d’esecuzione chiede per tempo l’applicazione di misure tutorie18 appropriate.
+4 Qualora la soppressione di unʼinterdizione o di un divieto secondo lʼarticolo 16a
+comporti gravi svantaggi per la sicurezza altrui, lʼautorità dʼesecuzione chiede per
+tempo al giudice del domicilio del minore di stabilire se siano adempiuti i presupposti di unʼinterdizione o di un divieto ai sensi degli articoli 67 o 67b CP19. In
+caso affermativo, il giudice pronuncia unʼinterdizione o un divieto conformemente
+al diritto applicabile agli adulti. Se sono adempiuti i presupposti per unʼinterdizione
+secondo lʼarticolo 67 capoverso 3 o 4 CP, il giudice fissa una durata dellʼinterdizione compresa tra uno e dieci anni.20
+
 Art. 20
 
 Collaborazione tra autorità civili e autorità penali minorili
@@ -432,15 +476,28 @@ Impunità
 
 1 L’autorità giudicante prescinde da una punizione se:
 
-a.
+18
 
-6
+19
+20
 
-la punizione dovesse compromettere lo scopo di una misura protettiva ordinata in precedenza o da ordinare nel procedimento in corso;
+Dall’entrata in vigore della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle
+persone e diritto della filiazione; RU 2011 725) il 1° gen. 2013: misure di protezione del
+minore.
+RS 311.0
+Introdotto dal n. I 3 della LF del 13 dic. 2013 interdizione di esercitare unʼattività e
+divieto di avere contatti e di accedere ad aree determinate, in vigore dal 1° gen. 2015
+(RU 2014 2055; FF 2012 7765).
 
-Diritto penale minorile
+7
 
 311.1
+
+Codice penale svizzero
+
+a.
+
+la punizione dovesse compromettere lo scopo di una misura protettiva ordinata in precedenza o da ordinare nel procedimento in corso;
 
 b.
 
@@ -471,7 +528,7 @@ dal fatto è trascorso un periodo relativamente lungo, il minore si è ben compo
 
 dimora abitualmente ha già avviato un procedimento a causa dell’atto commesso dal
 minore o si è dichiarato disposto a farlo.
-3 ...15
+3 ...21
 
 Art. 22
 
@@ -501,19 +558,19 @@ ad attività analoghe.
 3 La durata massima della prestazione personale è di dieci giorni. Per i minori che al
 
 momento del fatto avevano compiuto i 15 anni e hanno commesso un crimine o un
-delitto, la prestazione personale può essere ordinata per una durata massima di tre
-mesi ed essere combinata con la residenza coatta.
-15
+21
+
+8
 
 Abrogato dal n. 1 dell’all. alla Procedura penale minorile del 20 mar. 2009, con effetto dal
 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607).
 
-7
+Diritto penale minorile. LF
 
 311.1
 
-Codice penale svizzero
-
+delitto, la prestazione personale può essere ordinata per una durata massima di tre
+mesi ed essere combinata con la residenza coatta.
 4 Se la prestazione non è fornita entro il termine stabilito o è fornita in modo incom-
 
 pleto, l’autorità d’esecuzione diffida il minore assegnandogli un termine perentorio.
@@ -567,21 +624,22 @@ anno.
 la privazione della libertà fino a quattro anni se:
 a.
 
-8
-
 ha commesso un crimine per il quale il diritto applicabile agli adulti prevede
 una pena detentiva non inferiore ai tre anni;
 
-Diritto penale minorile
-
-b.
-
-Art. 26
+9
 
 311.1
 
-ha commesso un atto di cui agli articoli 122, 140 numero 3 o 184 CP16 agendo con particolare mancanza di scrupoli, segnatamente con movente,
+Codice penale svizzero
+
+b.
+
+ha commesso un atto di cui agli articoli 122, 140 numero 3 o 184 CP22 agendo con particolare mancanza di scrupoli, segnatamente con movente,
 scopo o modalità particolarmente perversi.
+
+Art. 26
+
 b. Commutazione in prestazione personale
 
 Su richiesta del minore l’autorità giudicante può commutare una privazione della
@@ -595,7 +653,7 @@ c. Esecuzione
 
 1 La privazione della libertà fino a un anno può essere eseguita sotto forma di semi-
 
-prigionia (art. 77b CP17). La privazione della libertà fino a un mese può essere
+prigionia (art. 77b CP23). La privazione della libertà fino a un mese può essere
 eseguita per giorni (art. 79 cpv. 2 CP) o sotto forma di semiprigionia.
 2 La privazione della libertà dev’essere eseguita in un istituto per minori nel quale a
 
@@ -612,7 +670,7 @@ gno e dimostri disponibilità.
 5 Qualora la privazione della libertà sia superiore a un mese, una persona idonea,
 
 indipendente dall’istituto, accompagna il minore e lo aiuta a tutelare i suoi interessi.
-6 Per l’esecuzione delle pene si può far capo a istituti privati.18
+6 Per l’esecuzione delle pene si può far capo a istituti privati.24
 
 Art. 28
 
@@ -628,23 +686,23 @@ se non si debba presumere che commetterà nuovi crimini o delitti.
 zionalmente. Chiede a tal fine una relazione alla direzione dell’istituto e una alla
 persona che accompagna il minore. Il minore dev’essere sentito se l’autorità d’esecuzione intende rifiutare la liberazione condizionale.
 
-16
-17
-18
+22
+23
+24
+
+10
 
 RS 311.0
 RS 311.0
 Introdotto dal n. 1 dell’all. alla Procedura penale minorile del 20 mar. 2009, in vigore dal
 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607).
 
-9
+Diritto penale minorile. LF
 
 311.1
 
-Codice penale svizzero
-
 3 Se la privazione della libertà è stata inflitta conformemente all’articolo 25 capoverso 2, l’autorità d’esecuzione decide dopo aver sentito una commissione costituita
-secondo l’articolo 62d capoverso 2 CP19.
+secondo l’articolo 62d capoverso 2 CP25.
 4 Se non concede la liberazione condizionale, l’autorità competente riesamina la
 
 questione almeno una volta ogni sei mesi.
@@ -694,20 +752,20 @@ ammonire il minore e prorogare il periodo di prova di un anno al massimo. Se
 subentra al termine del periodo di prova, la proroga decorre a partire dal giorno in
 cui è stata ordinata.
 
-19
-
-10
+25
 
 RS 311.0
 
-Diritto penale minorile
+11
 
 311.1
+
+Codice penale svizzero
 
 4 Il ripristino dell’esecuzione non può più essere ordinato trascorsi due anni dalla
 
 fine del periodo di prova.
-5 Se per il giudizio del nuovo fatto è applicabile il CP20, l’autorità giudicante appli-
+5 Se per il giudizio del nuovo fatto è applicabile il CP26, l’autorità giudicante appli-
 
 ca, per quanto concerne la revoca, l’articolo 89 CP.
 Art. 32
@@ -757,23 +815,22 @@ in parte prima e in parte dopo il raggiungimento del limite d’età determinant
 l’inflizione di una prestazione personale sino a tre mesi (art. 23 cpv. 3), di una multa
 (art. 24 cpv. 1) o di una privazione della libertà (art. 25 cpv. 1 e 2).
 Art. 35
+1 L’autorità
 
 Sospensione condizionale della pena
-
-1 L’autorità
 
 giudicante sospende completamente o in parte l’esecuzione di una
 multa, di una prestazione personale o di una privazione della libertà non superiore ai
 
-20
+26
+
+12
 
 RS 311.0
 
-11
+Diritto penale minorile. LF
 
 311.1
-
-Codice penale svizzero
 
 30 mesi se una pena senza condizionale non sembra necessaria per trattenere il
 minore dal commettere nuovi crimini o delitti.
@@ -802,11 +859,11 @@ c.
 
 in un anno, se secondo il diritto applicabile agli adulti per il reato è comminata un’altra pena.
 
-2 In caso di reati secondo gli articoli 111–113, 122, 189–191, 195 e 196 CP21, diretti
-
+2 In caso di reati secondo gli articoli 111–113, 122, 189–191, 195 e 196 CP27, diretti
 contro una persona minore di 16 anni, l’azione penale non si prescrive in nessun
 caso prima che la vittima compia il 25° anno di età. Ciò vale anche se il reato è stato
 commesso prima dell’entrata in vigore della presente legge e a tale momento l’azione penale non si è ancora prescritta.
+
 Art. 37
 
 Prescrizione della pena
@@ -827,25 +884,25 @@ in due anni, se si tratta di un’altra pena.
 ciata conformemente alla presente legge.
 
 Capitolo 5: ...
-Art. 38 a 4322
+Art. 38 a 4328
 
-21
-22
-
-12
+27
+28
 
 RS 311.0. Ora: secondo gli art. 111–113, 122, 182, 189–191 e 195.
 Abrogati dal n. 1 dell’all. alla Procedura penale minorile del 20 mar. 2009, con effetto dal
 1° gen. 2011 (RU 2010 1573; FF 2006 989, 2008 2607).
 
-Diritto penale minorile
+13
 
 311.1
+
+Codice penale svizzero
 
 Capitolo 6: Disposizioni finali
 Sezione 1: Modifica del diritto vigente
 Art. 44
-...23
+...29
 
 Sezione 2: Disposizioni transitorie
 Art. 45
@@ -854,17 +911,17 @@ Fanciulli di età compresa tra i sette e i dieci anni
 
 1 Le misure educative, i trattamenti speciali e le pene disciplinari ordinati in virtù
 
-degli ex articoli 84, 85 o 87 CP24 nei confronti di fanciulli che al momento del fatto
+degli ex articoli 84, 85 o 87 CP30 nei confronti di fanciulli che al momento del fatto
 non avevano ancora compiuto i dieci anni e non ancora eseguiti o eseguiti soltanto in
 parte non sono più eseguiti dopo l’entrata in vigore della presente legge.
 2 Qualora vi siano indizi secondo i quali il fanciullo necessita di un aiuto particolare,
 
-l’autorità d’esecuzione ne informa l’autorità tutoria o il servizio di aiuto alla gioventù designato dal diritto cantonale.
+l’autorità d’esecuzione ne informa l’autorità tutoria31 o il servizio di aiuto alla gioventù designato dal diritto cantonale.
 Art. 46
 
 Esecuzione della privazione della libertà
 
-1 Ai minori che in virtù dell’ex articolo 95 numero 1 primo comma CP25 sono stati
+1 Ai minori che in virtù dell’ex articolo 95 numero 1 primo comma CP32 sono stati
 
 condannati alla carcerazione si applicano le seguenti disposizioni della presente
 legge:
@@ -889,26 +946,32 @@ gli articoli 28–31 sulla liberazione condizionale.
 2 Fino a quando i Cantoni non abbiano creato gli istituti necessari per l’esecuzione
 
 della privazione della libertà secondo l’articolo 27 della presente legge (art. 48), l’ex
-articolo 95 numero 3 primo comma CP26 rimane applicabile. La privazione della
+articolo 95 numero 3 primo comma CP33 rimane applicabile. La privazione della
 libertà dev’essere eseguita per quanto possibile conformemente all’articolo 27
 capoversi 2–4 della presente legge.
 
-23
-24
-25
-26
+29
+30
+31
+
+32
+33
+
+14
 
 Le mod. possono essere consultate alla RU 2006 3545.
 RU 1971 777
+Dall’entrata in vigore della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle
+persone e diritto della filiazione; RU 2011 725) il 1° gen. 2013: autorità di protezione dei
+minori.
 RU 1971 777
 RU 1971 777
 
-13
+Diritto penale minorile. LF
 
-311.1
 Art. 47
 
-Codice penale svizzero
+311.1
 
 Decisione e esecuzione di misure protettive
 
@@ -918,7 +981,7 @@ anche quando un atto è stato commesso o giudicato prima dell’entrata in vigor
 presente legge. Le misure protettive cessano al più tardi quando l’interessato compie
 il ventesimo anno di età se sono state ordinate per atti ch’egli aveva commesso
 prima di aver compiuto i 15 anni e prima dell’entrata in vigore della presente legge.
-2 I trattamenti speciali ai sensi degli ex articoli 85 e 92 CP27 vengono proseguiti
+2 I trattamenti speciali ai sensi degli ex articoli 85 e 92 CP34 vengono proseguiti
 
 sotto forma di trattamento ambulatoriale (art. 14) o di collocamento (art. 15). Se i
 presupposti per queste misure protettive non sono adempiuti, l’autorità d’esecuzione
@@ -934,21 +997,27 @@ legge gli istituti necessari per l’esecuzione del collocamento (art. 15) e del
 Sezione 3: Referendum ed entrata in vigore
 Art. 49
 1 La presente legge sottostà al referendum facoltativo.
-2 Entra in vigore contemporaneamente alla modifica del 13 dicembre 200228 del
+2 Entra in vigore contemporaneamente alla modifica del 13 dicembre 200235 del
 
-Codice penale e alla modifica del 21 marzo 200329 del Codice penale militare.
+Codice penale e alla modifica del 21 marzo 200336 del Codice penale militare.
 3 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 200730
+Data dell’entrata in vigore: 1° gennaio 200737
 
-27
-28
-29
-30
-
-14
+34
+35
+36
+37
 
 RU 1971 777
 RU 2006 3459
 RU 2006 3389
 DCF del 5 lug. 2006.
+
+15
+
+311.1
+
+16
+
+Codice penale svizzero
