@@ -1,29 +1,29 @@
 ---
 jurisdiction: "GE"
 number: "D 3 05.30"
-title: "Arrêté approuvant le nombre des centimes additionnels à percevoir pour l'année 2014 par les communes du canton de Genève à l'exception de la commune de Carouge"
+title: "Arrêté approuvant le nombre des centimes additionnels à percevoir pour l'année 2015 par les communes du canton de Genève à l'exception de la commune de Carouge"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/171305/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/171306/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31022"
 format: "pdf"
 ---
 
 Arrêté approuvant le nombre de centimes
-additionnels à percevoir pour l’année 2014 par les
+additionnels à percevoir pour l’année 2015 par les
 communes du canton de Genève
-(ArCA-2014)
+(ArCA-2015)
 
 D 3 05.30
 
 Tableau historique
-du 26 février 2014
-(Entrée en vigueur : 1 er janvier 2014)
+du 18 février 2015
+(Entrée en vigueur : 1 er janvier 2015)
 
 Le CONSEIL D’ÉTAT,
 vu l’article 74 de la loi sur l’administration des communes, du 13 avril 1984,
 arrête :
-Les délibérations des conseils municipaux des communes du canton de Genève indiquées ci-dessous, fixant comme suit le taux des centimes additionnels pour l’année 2014, sont
+Les délibérations des conseils municipaux des communes du canton de Genève indiquées ci-dessous, fixant comme suit le taux des centimes additionnels pour l’année 2015, sont
 approuvées :
 Communes
 
@@ -55,7 +55,7 @@ Bardonnex
 
 Bellevue
 
-42
+41
 
 Bernex
 
@@ -175,7 +175,7 @@ Puplinge
 
 Russin
 
-42
+40
 
 Satigny
 
@@ -203,7 +203,7 @@ Vernier
 
 Versoix
 
-47
+45,5
 
 Veyrier
 
@@ -217,11 +217,11 @@ Date d'adoption Entrée en vigueur
 
 D 3 05.30
 
-ACE approuvant le nombre de centimes additionnels à percevoir pour l’année 2014 par les communes
+ACE approuvant le nombre de centimes additionnels à percevoir pour l’année 2015 par les communes
 du canton de Genève
 
-26.02.2014
+18.02.2015
 
 Modification : néant
 
-01.01.2014
+01.01.2015
