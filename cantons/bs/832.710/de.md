@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "832.710"
 title: "Verordnung betreffend Ergänzungsleistungen und kantonale Beihilfen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/13299/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/13301/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3239"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Ergänzungsleistungen zur AHV/ IV: Verordnung
 Verordnung betreffend Ergänzungsleistungen und kantonale
 Beihilfen zur Alters-, Hinterlassenen- und
 Invalidenversicherung 1) (VELG)
-Vom 12. Dezember 1989 (Stand 1. Januar 2013)
+Vom 12. Dezember 1989 (Stand 1. Januar 2015)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf das Gesetz über die Einführung des Bundesgesetzes
 über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung sowie über die Ausrichtung von kantonalen Beihilfen (EG/ELG) vom 11. November 1987 2),
@@ -69,9 +69,10 @@ zu berücksichtigende Betrag beschränkt auf die Taxen der Allgemeinabteilung ge
 die staatlichen Spitäler des Kantons Basel-Stadt. 9)
 2
 Für Patientinnen und Patienten, welche nicht mindestens für die Behandlung in der Allgemeinabteilung der öffentlichen Spitäler des
-Kantons Basel-Stadt versichert sind, werden die Taxen der Allgemeinabteilung gemäss der Tarifordnung des Gesundheitsdepartements für die staatlichen Spitäler des Kantons Basel-Stadt als Ausgabe berücksichtigt. Werden Aufenthalte solcher Patientinnen und Patienten in der Privatabteilung eines Spitals durch Versicherung oder
-Dritte gedeckt, ist diese Deckung als Einnahme anzurechnen im Ausmass der Differenz zwischen der Taxe der Allgemeinabteilung und
-der Eigenleistung gemäss Abs. 1. 10)
+Kantons Basel-Stadt versichert sind, werden die Taxen der Allgemeinabteilung gemäss der Tarifordnung des Gesundheitsdepartements für
+die staatlichen Spitäler des Kantons Basel-Stadt als Ausgabe berücksichtigt. Werden Aufenthalte solcher Patientinnen und Patienten in
+der Privatabteilung eines Spitals durch Versicherung oder Dritte gedeckt, ist diese Deckung als Einnahme anzurechnen im Ausmass der
+Differenz zwischen der Taxe der Allgemeinabteilung und der Eigenleistung gemäss Abs. 1. 10)
 3
 Für Behandlungen in auswärtigen Heilanstalten wird die für die
 Krankenkassen massgebende Taxe (Allgemeinabteilung) berücksichtigt.
@@ -81,10 +82,11 @@ Krankenkassen massgebende Taxe (Allgemeinabteilung) berücksichtigt.
 
 (I.)V. Heimtaxen
 § 5. 12)
-Als Heimtaxen, welche bei der Berechnung von Ergänzungsleistungen berücksichtigt werden, gelten bei Vertragsheimen mit Alterspflege die durch die Abteilung Langzeitpflege des Gesundheitsdepartements vereinbarten Taxen, bei gemäss der Verordnung zur Anerkennung von Institutionen zur Förderung der Eingliederung von invaliden Erwachsenen (Anerkennungsverordnung) vom 16. Oktober 2007
-anerkannten Institutionen die durch die Abteilung Behindertenhilfe
-des Departements für Wirtschaft, Soziales und Umwelt vereinbarten
-Taxen und bei den übrigen Heimen (Nichtvertragsheime) die als
+Als Heimtaxen, welche bei der Berechnung von Ergänzungsleistungen berücksichtigt werden, gelten bei Vertragsheimen mit Alterspflege
+die durch die Abteilung Langzeitpflege des Gesundheitsdepartements
+vereinbarten Taxen, bei gemäss der Verordnung zur Anerkennung von
+Institutionen zur Förderung der Eingliederung von invaliden Erwachsenen (Anerkennungsverordnung) vom 16. Oktober 2007 anerkannten Institutionen die durch die Abteilung Behindertenhilfe des
+Departements für Wirtschaft, Soziales und Umwelt vereinbarten Taxen und bei den übrigen Heimen (Nichtvertragsheime) die als
 Höchstbetrag festgesetzten Taxen gemäss § 8 dieser Verordnung. 13)
 1
 
@@ -113,7 +115,8 @@ Departements für Wirtschaft, Soziales und Umwelt gemäss der Verordnung betreff
 3
 Versicherungsleistungen für Pflege, Unterkunft und Verpflegung
 werden als Einkünfte angerechnet, Hilflosenentschädigungen nur,
-wenn in der Taxe auch die Kosten für die Pflege einer hilflosen Person enthalten sind.
+wenn in der Taxe auch die Kosten für die Pflege einer hilflosen Person
+enthalten sind.
 4
 Solange bei vorübergehendem Aufenthalt im Heim der Betrag für
 den allgemeinen Lebensbedarf anerkannt wird, wird die berücksichtigte Heimtaxe wie beim vorübergehenden Spitalaufenthalt gemäss
@@ -157,9 +160,10 @@ Heimbewohners frei, findet während höchstens 30 Tagen die Reservationstaxe (Pe
 AHV und IV / Alters- und Invalidenhilfe
 
 Bleibt ein Heimplatz wegen vorübergehenden Spitalaufenthalts frei,
-wird während höchstens 60 Tagen die Reservationstaxe berücksichtigt. Längere Freihaltungen werden bei Bezügerinnen und Bezügern
-von AHV-Leistungen nur mit Zustimmung des Gesundheitsdepartements, Abteilung Langzeitpflege, bei Bezügerinnen und Bezügern
-von IV-Leistungen nur mit Zustimmung des Departements für Wirtschaft, Soziales und Umwelt, Abteilung Behindertenhilfe, anerkannt. 16)
+wird während höchstens 60 Tagen die Reservationstaxe berücksichtigt.
+Längere Freihaltungen werden bei Bezügerinnen und Bezügern von
+AHV-Leistungen nur mit Zustimmung des Gesundheitsdepartements,
+Abteilung Langzeitpflege, bei Bezügerinnen und Bezügern von IVLeistungen nur mit Zustimmung des Departements für Wirtschaft, Soziales und Umwelt, Abteilung Behindertenhilfe, anerkannt. 16)
 2
 
 § 8. 17)
@@ -167,11 +171,13 @@ von IV-Leistungen nur mit Zustimmung des Departements für Wirtschaft, Soziales 
 Nichtvertragsheime
 
 Für Aufenthalte in Nichtvertragsheimen kann für Unterkunft und
-Verpflegung ein nachgewiesener Aufwand von höchstens CHF 79,
-unter Einbezug der Leichtpflege von höchstens CHF 105, unter Einbezug von mittlerer Pflege von CHF 132 und unter Einbezug von voller Pflege von höchstens CHF 158 pro Tag berücksichtigt werden.
+Verpflegung ein nachgewiesener Aufwand von höchstens CHF 79, unter Einbezug der Leichtpflege von höchstens CHF 105, unter Einbezug von mittlerer Pflege von CHF 132 und unter Einbezug von voller
+Pflege von höchstens CHF 158 pro Tag berücksichtigt werden.
 2
-Der Pflegebedarf gemäss Abs. 1 ist anhand eines anerkannten Pflegebedarfserfassungssystems nachzuweisen. Das Amt für Sozialbeiträge kann die Berücksichtigung der erhöhten Taxe von der Zustimmung der Abteilung Langzeitpflege des Gesundheitsdepartements
-abhängig machen.
+Der Pflegebedarf gemäss Abs. 1 ist anhand eines anerkannten Pflegebedarfserfassungssystems nachzuweisen. Das Amt für Sozialbeiträge
+kann die Berücksichtigung der erhöhten Taxe von der Zustimmung
+der Abteilung Langzeitpflege des Gesundheitsdepartements abhängig
+machen.
 1
 
 § 9. 18)
@@ -188,8 +194,8 @@ auf CHF 385 pro Monat festgesetzt.
 § 11. 20)
 
 § 7 Abs. 2 erster Satz in der Fassung des RRB vom 18. 12. 2007 (wirksam seit
-1. 1. 2008); Abs. 2 zweiter Satz in der Fassung von § 3 Ziff. 109 der ZuständigkeitsV vom 9. 12. 2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009,
-SG 153.110).
+1. 1. 2008); Abs. 2 zweiter Satz in der Fassung von § 3 Ziff. 109 der Zuständig keitsV vom 9. 12. 2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG
+153.110).
 17)
 § 8 samt Titel in der Fassung des RRB vom 18. 12. 2007 (wirksam seit 1. 1.
 2008).
@@ -217,33 +223,33 @@ a)
 Alleinstehende
 aa)
 ohne Kinder
-CHF 20'210
+Fr. 20'290
 ab)
 1. und 2. Kind je
-CHF 10'035
+Fr. 10'080
 ac)
 3. und 4. Kind je
-CHF 6'690
+Fr. 6'720
 ad)
 5. und weitere Kinder je
-CHF 3'345
+Fr. 3'360
 b)
 Ehepaare und eingetragene Partnerschaften
 ba)
 ohne Kinder
-CHF 30'315
+Fr. 30'435
 bb)
 1. und 2. Kind je
-CHF 10'035
+Fr. 10'080
 bc)
 3. und 4. Kind je
-CHF 6'690
+Fr. 6'720
 bd)
 5. und weitere Kinder je
-CHF 3'345
+Fr. 3'360
 c)
 Waisen
-CHF 10'535
+Fr. 10'580
 1
 
 (I.)IX. Pflegebeihilfe
@@ -266,14 +272,14 @@ im gemeinsamen Haushalt lebenden Ehegatten oder eingetragenen Partners.
 1
 
 Titel VIII in der Fassung des RRB vom 20. 12. 2011 (wirksam seit 1. 1. 2012).
-§ 12 in der Fassung des RRB vom 18. 12. 2012 (wirksam seit 1. 1. 2013).
+§ 12 in der Fassung des RRB vom 9. 12. 2014 (wirksam seit 1. 1. 2015).
 § 13 aufgehoben durch RRB vom 18. 12. 2007 (wirksam seit 1. 1. 2008).
 24)
 § 14 Abs. 2 lit. b aufgehoben durch RRB vom 4. 5. 1993 (wirksam seit 1. 1.
 1993, publiziert am 8. 5. 1993).
 25)
-§ 14 Abs. 2 lit. c in der Fassung des RRB vom 11. 7. 2006 (wirksam seit 10.
-12. 2006).
+§ 14 Abs. 2 lit. c in der Fassung des RRB vom 11. 7. 2006 (wirksam seit 10. 12.
+2006).
 21)
 22)
 23)
@@ -315,13 +321,12 @@ Pflegeheime das Gesundheitsdepartement, für den Bereich der Behindertenheime da
 § 14 Abs. 4 in der Fassung des RRB vom 11. 7. 2006 (wirksam seit 10. 12.
 2006).
 27)
-Titel XI eingefügt durch RRB vom 15. 10. 2002 (wirksam seit 1. 1. 2003, pu bliziert am 21. 6. 2003).
+Titel XI eingefügt durch RRB vom 15. 10. 2002 (wirksam seit 1. 1. 2003, publiziert am 21. 6. 2003).
 28)
 § 14a eingefügt durch RRB vom 15. 10. 2002 (wirksam seit 1. 1. 2003, publiziert am 21. 6. 2003).
 29)
-§ 15 Abs. 2 in der Fassung des RRB vom 18. 12. 2007 (wirksam seit 1. 1.
-2008) und geändert durch § 3 Ziff. 109 der ZuständigkeitsV vom 9. 12. 2009
-(wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
+§ 15 Abs. 2 in der Fassung des RRB vom 18. 12. 2007 (wirksam seit 1. 1. 2008)
+und geändert durch § 3 Ziff. 109 der ZuständigkeitsV vom 9. 12. 2009 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
 26)
 
 6
@@ -336,8 +341,10 @@ Aufsicht
 
 Das Gesundheitsdepartement überwacht die Leistungen für Pflege,
 Unterkunft und Verpflegung und die Einhaltung vertraglicher Abmachungen; es kontrolliert die Voraussetzungen für Leistungen gemäss
-den Bestimmungen des EG/ELG im Bereich der Alters- und Pflegeheime, der Spitäler sowie der ambulanten Leistungen für Betagte.
-Das Departement für Wirtschaft, Soziales und Umwelt erfüllt dieselben Funktionen im Bereich der Behindertenheime und der ambulanten Leistungen für Behinderte.
+den Bestimmungen des EG/ELG im Bereich der Alters- und Pflegeheime, der Spitäler sowie der ambulanten Leistungen für Betagte. Das
+Departement für Wirtschaft, Soziales und Umwelt erfüllt dieselben
+Funktionen im Bereich der Behindertenheime und der ambulanten
+Leistungen für Behinderte.
 1
 
 § 17. 31)
@@ -369,38 +376,39 @@ oder Bettingen bei der Gemeindekanzlei Riehen. 34)
 … 35)
 1
 
-§ 16 in der Fassung des RRB vom 18. 12. 2007 (wirksam seit 1. 1. 2008).
-Zweiter Satz geändert durch § 3 Ziff. 109 der ZuständigkeitsV vom 9. 12.
-2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
-31)
-§ 17 in der Fassung des RRB vom 18. 12. 2007 (wirksam seit 1. 1. 2008).
-32)
-§ 17 Titel in der Fassung des RRB vom 15. 10. 2002 (wirksam seit 1. 1. 2003).
-33)
-§ 18 Abs. 1: VO über die Alters- und Hinterlassenenversicherung vom 31.
-10. 1947 (SR 831.101).
-34)
-§ 18 Abs. 2 in der Fassung des RRB vom 18. 12. 2007 (wirksam seit 1. 1.
-2008).
-35)
-§ 18 Abs. 3 aufgehoben durch RRB vom 15. 10. 2002 (wirksam seit 1. 1.
-2003).
-30)
-
-7
-
-832.710
 § 19. 36)
-
-AHV und IV / Alters- und Invalidenhilfe
 
 Fristen bei Heimtaxen
 
 Heimtaxen können rückwirkend ab dem Tag des Heimeintrittes als
 Ausgaben berücksichtigt werden.
-2
-Bei Verminderung der Pflegebedürftigkeit, bei Austritt aus der Pflegeabteilung oder Übertritt in ein Spital ändert sich der zu berücksichtigende Ausgabenbetrag unmittelbar auf den Zeitpunkt der Veränderung der Verhältnisse. Die Mutationen sind der Abteilung Langzeitpflege des Gesundheitsdepartements innert zehn Tagen zu melden.
 1
+
+§ 16 in der Fassung des RRB vom 18. 12. 2007 (wirksam seit 1. 1. 2008). Zweiter Satz geändert durch § 3 Ziff. 109 der ZuständigkeitsV vom 9. 12. 2008
+(wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
+31)
+§ 17 in der Fassung des RRB vom 18. 12. 2007 (wirksam seit 1. 1. 2008).
+32)
+§ 17 Titel in der Fassung des RRB vom 15. 10. 2002 (wirksam seit 1. 1. 2003).
+33)
+§ 18 Abs. 1: VO über die Alters- und Hinterlassenenversicherung vom 31. 10.
+1947 (SR 831.101).
+34)
+§ 18 Abs. 2 in der Fassung des RRB vom 18. 12. 2007 (wirksam seit 1. 1. 2008).
+35)
+§ 18 Abs. 3 aufgehoben durch RRB vom 15. 10. 2002 (wirksam seit 1. 1. 2003).
+36)
+§ 19 in der Fassung des RRB vom 18. 12. 2007 (wirksam seit 1. 1. 2008).
+30)
+
+7
+
+832.710
+
+AHV und IV / Alters- und Invalidenhilfe
+
+Bei Verminderung der Pflegebedürftigkeit, bei Austritt aus der Pflegeabteilung oder Übertritt in ein Spital ändert sich der zu berücksichtigende Ausgabenbetrag unmittelbar auf den Zeitpunkt der Veränderung der Verhältnisse. Die Mutationen sind der Abteilung Langzeitpflege des Gesundheitsdepartements innert zehn Tagen zu melden.
+2
 
 § 20.
 
@@ -415,7 +423,8 @@ Die Akten haben über die persönlichen und wirtschaftlichen Verhältnisse der B
 
 Das Amt für Sozialbeiträge überprüft periodisch die Anspruchsberechtigung der Ergänzungsleistungs- und Beihilfebezügerinnen und
 -bezüger. Die massgeblichen Einkommensverhältnisse werden jährlich gegebenenfalls unter Beizug der dafür notwendigen Steuerdaten
-überprüft; spätestens jedes vierte Jahr findet eine Gesamtüberprüfung statt.
+überprüft; spätestens jedes vierte Jahr findet eine Gesamtüberprüfung
+statt.
 2
 Solange über einen ausländischen Rentenanspruch keine rechtskräftige Verfügung vorliegt, wird der Anspruch auf Ergänzungsleistungen
 jährlich überprüft. Anträge auf Beihilfe bleiben hängig und werden
@@ -430,18 +439,6 @@ Geschäftsführung zu erstrecken. Die Durchführung der Revision obliegt der Fin
 Bundesamt für Sozialversicherungen in doppelter Ausfertigung zuzustellen.
 1
 
-36)
-37)
-
-8
-
-§ 19 in der Fassung des RRB vom 18. 12. 2007 (wirksam seit 1. 1. 2008).
-§ 22 in der Fassung des RRB vom 18. 12. 2007 (wirksam seit 1. 1. 2008).
-
-Ergänzungsleistungen zur AHV/ IV: Verordnung
-
-832.710
-
 III. Schlussbestimmungen
 § 23.
 
@@ -451,7 +448,17 @@ Diese Verordnung ersetzt die Verordnung betreffend Ergänzungsleistungen zur Alt
 (VELG) vom 16. Dezember 1986.
 1
 
+37)
+
+8
+
+§ 22 in der Fassung des RRB vom 18. 12. 2007 (wirksam seit 1. 1. 2008).
+
+Ergänzungsleistungen zur AHV/ IV: Verordnung
+
 § 24.
+
+832.710
 
 Publikation und Wirksamkeit
 
