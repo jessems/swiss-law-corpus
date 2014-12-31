@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 45"
 title: "Loi générale sur les zones de développement industriel ou d’activités mixtes"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/178128/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/178129/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31675"
 format: "pdf"
 ---
@@ -68,7 +68,7 @@ développement d’activités mixtes par le Conseil d’Etat,
 du marché.(12)
 Constructions et installations de peu d’importance
 
-2 Si la demande porte sur une construction ou une installation de peu d’importance ou provisoire, le département de l’aménagement, du logement et de l’énergie (14) (ci-après :
+2 Si la demande porte sur une construction ou une installation de peu d’importance ou provisoire, le département de l’aménagement, du logement et de l’énergie (15) (ci-après :
 département) peut délivrer d’emblée l’autorisation de construire après en avoir, si nécessaire, fixé les conditions particulières.(6)
 3 En dérogation à l'alinéa 1, lettre a, le Conseil d'Etat peut, après consultation du Conseil administratif ou du maire de la commune, renoncer à l'établissement d'un plan et règlement
 directeur ou d’un plan localisé de quartier au sens de l’alinéa 1, lettre a :
@@ -85,8 +85,8 @@ du 29 juin 1957, qui leur est applicable par analogie.
 Art. 6 Participation aux frais
 1 Les propriétaires ou superficiaires sont tenus de participer aux frais d’équipement et d’aménagement publics de la zone, comprenant notamment :
 a) le coût d’acquisition des terrains nécessaires à l’équipement et à l’aménagement de la zone;
-b) le coût des travaux d’infrastructure (voies et canalisations publiques) et des mesures d’intégration au site telles qu’arborisation et création d’écrans de verdure, à l’exclusion des
-coûts d’entretien ultérieurs,
+b) le coût des travaux d’infrastructure (voies publiques) et des mesures d’intégration au site telles qu’arborisation et création d’écrans de verdure, à l’exclusion des coûts
+d’entretien ultérieurs,(14)
 par le paiement d’une taxe proportionnelle à la surface de leurs terrains ou à la surface brute de plancher comprise dans le périmètre de la zone. (12)
 2 Les contributions prévues par la loi sur les eaux, du 5 juillet 1961, sont réservées.
 Art. 7 Délégation
@@ -96,8 +96,8 @@ b) de gérer les zones de développement industriel et les zones de développeme
 alinéa 1, lettre b.(12)
 
 Chapitre III(12) Mise en valeur des zones de développement industriel et des zones de développement
-d’activités mixtes
 
+d’activités mixtes
 Section 1 Expropriation
 Art. 8 Principe
 Est déclarée d’utilité publique, au sens de la loi sur l’expropriation pour cause d’utilité publique, du 10 juin 1933, l’acquisition : (12)
@@ -182,8 +182,13 @@ c) les articles 2 à 14 de la loi concernant l’aménagement d’une zone indus
 Art. 20(12) Dispositions transitoires
 Modifications du 22 mars 2012
 
-Les modifications de la loi intervenues le 22 mars 2012 ne sont pas applicables aux zones de développement industriel adoptées avant cette date, sauf adaptation de celles-ci par le
+1 Les modifications de la loi intervenues le 22 mars 2012 ne sont pas applicables aux zones de développement industriel adoptées avant cette date, sauf adaptation de celles-ci par le
 biais d’une modification des limites de zone.
+Abattement de la taxe d’équipement – Modification du 29 novembre 2013
+
+2 Les propriétaires ou superficiaires peuvent bénéficier d’un abattement de la taxe d’équipement tant que les montants de ladite taxe fixés par le règlement directeur de la zone
+concernée n’ont pas été adaptés suite aux nouvelles dispositions de la loi sur les eaux entrées en vigueur le 1er janvier 2015.(14)
+3 Le calcul de cet abattement est fixé transitoirement par le règlement relatif aux taxes d’assainissement des eaux. (14)
 
 RSG
 
@@ -228,9 +233,11 @@ Entrée en vigueur
 28.08.2013
 
 03.09.2012
+29.11.2013
 15.05.2014
 
 03.09.2012
+01.01.2015
 15.05.2014
 
 Modifications :
@@ -248,4 +255,5 @@ Modifications :
 12. n. : 2/1l, 2/1m, 2/2, 20;
 n.t. : intitulé de la loi, 1, 2/1 phr. 1, 2/1a, 2/1d, 2/1e, 2/1f, 3 phr. 1, 3/a, 4/1 phr. 1, 4/1b, 6/1b, 7/b, chap. III, 8 phr. 1, 8/b, 10, 11
 13. n.t. : rectification selon 7C/1, B 2 05 (4/2)
-14. n.t. : rectification selon 7C/1, B 2 05 (4/2)
+14. n. : 20/2, 20/3; n.t. : 6/1b
+15. n.t. : rectification selon 7C/1, B 2 05 (4/2)
