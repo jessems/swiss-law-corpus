@@ -1,252 +1,483 @@
 ---
 jurisdiction: "VD"
 number: "414.93"
-title: "CONCORDAT intercantonal de coordination universitaire"
+title: "ACCORD INTERCANTONAL sur le domaine suisse des hautes écoles (concordat sur les hautes écoles)"
 lang: "fr"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/95865/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/251764/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18939"
 format: "pdf"
 ---
 
-Adopté le 09.12.1999, entrée en vigueur le 01.01.2001 - Etat au 01.04.2004 (en vigueur)
+Entrée en vigueur dès le 01.01.2015 (Actuelle)
+Document généré le : 12.04.2025
 
-CONCORDAT
-intercantonal de coordination universitaire
-(C-CooUni)
-
+ACCORD INTERCANTONAL
 414.93
-
-du 9 décembre 1999
-
-Les cantons parties au présent concordat, A
-vu l'article 4 de l'Accord intercantonal universitaire du 20 février 1997, en vue de renforcer la collaboration entre eux et
-avec la Confédération, B
-arrêtent
+sur le domaine suisse des hautes écoles (concordat sur les
+hautes écoles)
+(A-HE)
+du 20 juin 2013
+vu l'article 63a, alinéas 3 et 4 de la Constitution fédérale (Cst.)[A]
+arrête
+[A] Constitution fédérale de la Confédération suisse du 18.04.1999, RS 101
 
 Chapitre I
+Art. 1
 
 Dispositions générales
+But
 
-Art. 1
-Buts
-1
-Les cantons parties au présent concordat (ci-après : les cantons parties) entendent mener une politique universitaire
-nationale coordonnée, pour promouvoir la qualité de l'enseignement et de la recherche universitaires. A cet effet, ils
-collaborent entre eux d'une part et avec la Confédération d'autre part.
-2
-Pour promouvoir la qualité de l'enseignement et de la recherche, ils encouragent :
-a. la création de réseaux et de centres de compétences dans le domaine des hautes écoles;
-b. la compétition entre les hautes écoles universitaires;
-c. la création de conditions propices à la coopération internationale dans le domaine des hautes écoles;
-d. la valorisation des connaissances acquises par la recherche.
+1 L'accord règle la collaboration des cantons concordataires entre eux et avec la Confédération pour la
+
+coordination qu'ils exercent dans le domaine suisse des hautes écoles. Il crée en particulier les bases
+nécessaires à la réalisation, avec la Confédération, des tâches communes définies dans la loi fédérale
+sur l'encouragement des hautes écoles et la coordination dans le domaine suisse des hautes écoles
+(LEHE)[B] , à savoir :
+a.
+
+veiller à la coordination, à la qualité et à la compétitivité du domaine suisse des hautes écoles, en
+particulier en instituant des organes communs ;
+
+b.
+
+réglementer l'assurance de la qualité et l'accréditation ;
+
+c.
+
+assurer la répartition des tâches dans les domaines particulièrement onéreux ;
+
+d.
+
+mettre en oeuvre les objectifs définis à l'article 3 LEHE.
+[B] Loi fédérale du 08.10.1999 sur l’aide aux universités et la coopération dans le domaine des
+
+hautes écoles (RS 414.20)
+
 Art. 2
-Définitions
-1
-Sont réputées hautes écoles au sens du présent concordat les hautes écoles universitaires selon l'article 3, alinéa 1 LAU et
-les hautes écoles spécialisées.
-2
-On entend par cantons universitaires les cantons qui assument la charge principale d'une université reconnue comme ayant
-droit à une subvention fédérale en vertu de la loi fédérale sur l'aide aux universités du 08.10.1999.
+
+Cantons concordataires
+
+1 Les cantons concordataires sont membres de la Conférence suisse des hautes écoles et participent
+
+de ce fait à la coordination exercée avec la Confédération dans le domaine des hautes écoles.
+
+2 Un canton est considéré comme canton ayant une haute école du moment qu'il est collectivité
+
+responsable d'une haute école reconnue ou d'une institution concernée par l'article 3, lettre d.
+
 Art. 3
-Collaboration entre les hautes écoles universitaires
+
+Champ d'application
+
+1 L'accord s'applique aux
+
 1
-Les hautes écoles universitaires mettent en oeuvre la coordination et la collaboration nécessaires à l'application des
-décisions de la Conférence universitaire suisse selon l'article 5 du présent concordat.
-2
-Sous réserve des attributions de la Conférence universitaire suisse mentionnées à l'article 5 du présent concordat, les
-hautes écoles universitaires et les autorités cantonales conservent la compétence de prendre des mesures de coordination et
-de coopération.
 
-Chapitre II
+a.
 
-Organisation
+universités cantonales et intercantonales,
+
+b.
+
+hautes écoles spécialisées (HES) cantonales et intercantonales,
+
+c.
+
+hautes écoles pédagogiques (HEP) cantonales et intercantonales, et
+
+d.
+
+institutions cantonales dispensant un enseignement de niveau haute école, actives dans le domaine
+de la formation initiale et reconnues par la Confédération comme ayant droit aux contributions.
 
 Art. 4
-Conférence universitaire suisse
-1
-La Confédération et les cantons parties peuvent créer, sur la base d'une convention de coopération, un organe commun
-(Conférence universitaire suisse) chargé de coordonner à l'échelle de la Suisse les activités de la Confédération (y compris
-le domaine des EPF) et des cantons dans le domaine des hautes écoles universitaires. Les cantons parties autorisent leurs
-gouvernements respectifs à conclure cette convention.
-2
-La Conférence universitaire suisse est composée
-a. de deux représentants de la Confédération;
-b. d'un représentant de chacun des cantons parties;
-c. de deux représentants des cantons non universitaires.
-3
-Les cantons parties participent à la couverture des frais de la Conférence universitaire suisse, au maximum à raison de 50
-pour cent.
-4
-La convention de coopération fixe les principes du règlement de la Conférence universitaire.
 
-414.93
+Collaboration avec la Confédération
 
-C-coordination universitaire
+1 Afin de réaliser les tâches communes, les cantons concordataires concluent avec la Confédération
 
+une convention de coopération conformément à l'article 6 LEHE[B] .
+
+2 La Conférence des cantons concordataires peut conclure avec la Confédération d'autres conventions
+
+d'exécution pour remplir le but décrit à l'article 1.
+
+3 En cas de non-conclusion ou d'abrogation de la convention de coopération, les cantons
+
+concordataires prennent les mesures nécessaires pour coordonner leur politique des hautes écoles.
+[B] Loi fédérale du 08.10.1999 sur l’aide aux universités et la coopération dans le domaine des
+
+hautes écoles (RS 414.20)
+
+Chapitre II
 Art. 5
-Attributions
-1
-La convention de coopération peut déclarer la Conférence universitaire suisse compétente pour :
-a. édicter des directives sur la durée normale des études et la reconnaissance des acquis et des qualifications qui lient
-toutes les parties concernées;
-b. octroyer des contributions liées à des projets au sens de la loi fédérale sur l'aide aux universités du 08.10.1999;
-c. évaluer périodiquement l'attribution des pôles de recherche nationaux dans l'optique de la répartition des tâches entre
-les universités sur le plan national;
-d. reconnaître des institutions ou des filières d'études;
-e. édicter des directives sur l'évaluation de l'enseignement et de la recherche;
-f. édicter des directives relatives à la valorisation des connaissances acquises par la recherche.
-2
-La Conférence universitaire suisse émet à l'adresse de la Confédération et des cantons universitaires des recommandations
-relatives à la collaboration, à la planification pluriannuelle et à la répartition des tâches dans le domaine des hautes écoles
-universitaires.
+
+Organes communs
+
+Principe
+
+1 Par leur convention de coopération, les cantons concordataires et la Confédération créent les organes
+
+prévus par la LEHE[B] pour la coordination qu'ils exercent ensemble dans le domaine suisse des hautes
+écoles.
+2 La Conférence suisse des hautes écoles est l'organe commun de la Confédération et des cantons.
+3 Les autres organes communs sont les suivants :
+
+a.
+
+la Conférence des recteurs des hautes écoles suisses ;
+
+b.
+
+le Conseil suisse d'accréditation et l'Agence suisse d'accréditation et d'assurance de la qualité.
+
+4 Les compétences, l'organisation et les procédures de décision des organes communs sont réglées
+
+par la LEHE et la convention de coopération.
+
+[B] Loi fédérale du 08.10.1999 sur l’aide aux universités et la coopération dans le domaine des
+
+hautes écoles (RS 414.20)
+
 Art. 6
-Décisions
-1
-Chaque membre de la Conférence universitaire suisse dispose d'une voix.
+
+Conférence suisse des hautes écoles
+
+1 La Conférence suisse des hautes écoles est l'organe politique supérieur des hautes écoles. Qu'elle
+
+siège en Conférence plénière ou en Conseil des hautes écoles, elle veille à la coordination exercée par
+la Confédération et les cantons dans le domaine suisse des hautes écoles, dans les limites des
+compétences et procédures définies par la LEHE[B] .
 2
-Les décisions au sens de l'article 5, 1er alinéa, lettres a, et c à f sont prises à la majorité qualifiée des deux tiers des voix de
-l'ensemble des membres. Ces décisions sont valables dans la mesure où les membres de la Conférence universitaire suisse
-qui les ont approuvées représentent plus de la moitié des étudiants immatriculés dans les hautes écoles universitaires
-représentées dans le cadre de la Conférence universitaire suisse.
-3
-Les décisions au sens de l'article 5, 1er alinéa, lettre b sont prises à la majorité simple des voix de l'ensemble des
-membres; elles doivent en outre être approuvées par les membres qui contribuent financièrement aux projets.
-4
-Les autres décisions sont prises à la majorité simple des voix de l'ensemble des membres. En cas d'égalité des voix, celle
-du président est prépondérante.
+
+2 Les directeurs et directrices de l'instruction publique des cantons concordataires sont membres de la
+
+Conférence suisse des hautes écoles en tant que Conférence plénière.
+
+3 Les dix directeurs ou directrices de l'instruction publique des cantons universitaires qui ont adhéré au
+
+concordat intercantonal de coordination universitaire du 9 décembre 1999 siègent dans le Conseil des
+hautes écoles. La Conférence des cantons concordataires élit pour quatre ans, parmi les autres
+cantons responsables d'une haute école, les quatre directeurs ou directrices de l'instruction publique
+appelés à siéger également au Conseil. Les hautes écoles représentées par les membres du Conseil
+ainsi que le nombre de points qui leur est attribué sont indiqués dans l'annexe.
+4 Les directeurs et directrices de l'instruction publique exercent leur mandat personnellement. En cas
+
+d'empêchement et pour autant que les circonstances l'exigent, ils peuvent cependant se faire
+remplacer par une personne qui dispose alors du droit de vote.
+
+[B] Loi fédérale du 08.10.1999 sur l’aide aux universités et la coopération dans le domaine des
+
+hautes écoles (RS 414.20)
+
 Art. 7
-Accréditation et assurance qualité
-1
-La Confédération, les cantons parties et les hautes écoles universitaires assurent et développent la qualité de
-l'enseignement et de la recherche.
-2
-A cet effet, les cantons parties autorisent leurs gouvernements respectifs à instituer avec la Confédération un organe
-indépendant qui exécute les tâches suivantes à l'intention de la Conférence universitaire suisse :
-a. définir les exigences liées à l'assurance qualité et vérifier régulièrement qu'elles sont remplies;
-b. formuler des propositions en vue de mettre en place à l'échelle nationale une procédure permettant d'agréer les
-institutions qui souhaitent obtenir l'accréditation soit pour elles-mêmes, soit pour certaines de leurs filières d'études;
-c. vérifier à la lumière des directives arrêtées par la Conférence universitaire la légitimité de l'accréditation.
-3
-La convention de coopération fixe les modalités techniques concernant notamment l'organisation et le financement.
-4
-Les cantons parties assument au maximum 50 % des dépenses liées à la surveillance de l'assurance qualité et à
-l'accréditation qui donnent droit à une subvention.
+
+Pondération des voix pour les décisions du Conseil des hautes écoles
+
+1 Afin de pondérer les voix pour les décisions du Conseil des hautes écoles conformément à
+
+l'article 17 LEHE[B] , chaque membre cantonal du Conseil des hautes écoles se voit attribuer un nombre
+de points proportionnel au nombre d'étudiantes et étudiants immatriculés dans les hautes écoles de
+son canton et dans les hautes écoles intercantonales ou leurs établissements membres qui sont sis
+sur le territoire de son canton. Les membres du Conseil obtiennent au minimum un point. L'attribution
+des points figure dans l'annexe.
+[B] Loi fédérale du 08.10.1999 sur l’aide aux universités et la coopération dans le domaine des
+
+hautes écoles (RS 414.20)
+
 Art. 8
-Coopération avec l'organe commun des directions des hautes écoles universitaires
-1
-La Conférence universitaire suisse collabore avec l'organe commun des instances dirigeantes des hautes écoles
-universitaires.
-2
-Elle peut charger de la préparation et de la mise en oeuvre de ses décisions l'organe commun des instances dirigeantes des
-hautes écoles universitaires. Les frais qui en résultent sont pris en charge par le budget de la Conférence universitaire
-suisse. La Convention de coopération règle les modalités.
-Art. 9
-Collaboration avec les instances nationales du domaine des hautes écoles spécialisées
-1
-La Conférence universitaire suisse collabore avec les instances nationales du domaine des hautes écoles spécialisées.
-Art. 10
-Consultation
-1
-La Conférence universitaire suisse consulte les milieux intéressés sur des questions importantes de la politique
-universitaire suisse, en particulier :
-a. les instances dirigeantes des hautes écoles universitaires;
-b. le corps professoral, le corps intermédiaire et les étudiants;
-c. les organisations de l'économie.
+
+Financement des organes communs
+
+1 Les cantons concordataires participent pour une hauteur maximale de 50 % aux coûts de la
+
+Conférence suisse des hautes écoles, conformément à l'article 9, alinéa 2 LEHE[B] .
+
+2 La participation prévue à l'alinéa 1 est financée par les cantons concordataires selon la clé de
+
+répartition suivante :
+a.
+
+une moitié au prorata de leur population ;
+
+b.
+
+l'autre moitié par les collectivités responsables d'une haute école, au prorata du nombre d'étudiantes
+et étudiants qu'elles représentent.
+
+3 Les collectivités responsables d'une haute école participent pour une hauteur maximale de 50 %, au
+
+prorata du nombre d'étudiantes et étudiants qu'elles représentent,
+a.
+
+aux coûts de la Conférence des recteurs résultant de l'accomplissement des tâches prévues par la
+LEHE,
+
+b.
+
+et aux coûts du Conseil suisse d'accréditation et de l'Agence d'accréditation, pour autant qu'ils ne
+soient pas couverts par les émoluments prévus à l'article 35, alinéa 1 LEHE.
+
+3
+
+4 Les collectivités intercantonales définissent librement la manière dont ces coûts sont répartis entre
+
+les cantons concernés.
+
+5 Les principes selon lesquels la Conférence suisse des hautes écoles règle la prise en charge des
+
+coûts de la Conférence des recteurs sont inscrits dans la convention de coopération.
+
+[B] Loi fédérale du 08.10.1999 sur l’aide aux universités et la coopération dans le domaine des
+
+hautes écoles (RS 414.20)
 
 Chapitre III
+Art. 9
+
+Conférence des cantons concordataires
+
+Composition et organisation
+
+1 La Conférence des cantons concordataires se compose des directeurs et directrices de l'instruction
+
+publique des cantons qui ont adhéré à l'accord. Elle se constitue elle-même.
+
+2 Elle prend ses décisions à la majorité des deux tiers des membres présents.
+
+Art. 10
+
+Tâches et compétences
+
+1 La Conférence des cantons concordataires est responsable de l'exécution de l'accord. Elle a en
+
+particulier compétence pour conclure des conventions au sens de l'article 4, alinéas 1 et 2, pour décider
+des mesures à prendre au sens de l'article 4, alinéa 3, et pour fixer tous les deux ans les points servant
+à la pondération des voix au sein du Conseil des hautes écoles conformément à l'article 7.
+2 Elle propose à la Conférence plénière deux directeurs ou directrices de l'instruction publique pour
+
+l'élection à la vice-présidence de la Conférence suisse des hautes écoles.
+
+Chapitre IV
+Art. 11
+
+Financement intercantonal des hautes écoles
+
+Contributions intercantonales aux hautes écoles
+
+1 Les contributions intercantonales aux hautes écoles sont versées sur la base de l'accord
+
+intercantonal universitaire du 20 février 1997 (AIU)[C] et de l'accord intercantonal du 12 juin 2003 sur les
+hautes écoles spécialisées (AHES)[D] .
+[C] Accord intercantonal du 20.02.1997 sur la participation au financement des universités dès
+
+l'année 1999 ( BLV 414.91)
+[D] Accord intercantonal du 12.06.2003 sur les hautes écoles spécialisées à partir
+
+de 2005 (BLV 419.91)
+
+Chapitre V
+Art. 12
+
+Protection des titres
+
+Protection des appellations et des titres
+
+1 La protection de l'appellation haute école est assurée conformément à l'article 62 LEHE[B] .
+
+4
+
+2 Toute personne qui porte un titre protégé par le droit cantonal ou intercantonal sans posséder le
+
+diplôme reconnu conférant ce titre ou qui se sert d'un titre laissant accroire qu'elle a obtenu un
+diplôme reconnu est punie de l'amende. La négligence est punissable. La poursuite pénale est du
+ressort des cantons.
+
+[B] Loi fédérale du 08.10.1999 sur l’aide aux universités et la coopération dans le domaine des
+
+hautes écoles (RS 414.20)
+
+Chapitre VI
+Art. 13
 
 Dispositions finales
 
-Art. 11
-Adhésion au concordat
-1
-Tout canton universitaire peut adhérer au présent concordat.
-
-Conventions (université)
-
-414.93
-
-2
-
-L'adhésion est communiquée au secrétariat général de la Conférence suisse des directeurs cantonaux de l'instruction
-publique.
-Art. 12
-Nombre minimal de cantons signataires
-1
-Le présent concordat n'entre en vigueur que si plus de la moitié des cantons universitaires y ont adhéré. Il reste en vigueur
-aussi longtemps que le nombre minimal de cantons signataires est atteint.
-Art. 13
 Exécution
-1
-Les gouvernements des cantons parties sont chargés de l'exécution du présent concordat. Ils sont en particulier chargés de
-conclure avec le Conseil fédéral une convention de coopération au sens du présent concordat en y intégrant les Ecoles
-polytechniques fédérales.
-2
-Dans le cas où la convention de coopération ne peut pas être conclue ou devient caduque, les cantons parties prennent les
-mesures nécessaires pour assurer la coordination de leur politique universitaire.
+
+1 Le Secrétariat général de la CDIP assure la gestion des affaires relevant de l'exécution de l'accord. En
+
+association avec les cheffes et chefs des services cantonaux concernés, il traite les affaires courantes
+de la Conférence des cantons concordataires ainsi que les autres dossiers de la CDIP relevant de la
+politique des hautes écoles en l'absence de compétence distincte et collabore avec l'office fédéral
+compétent.
+2 La collaboration avec ledit office fédéral pour la gestion des affaires du Conseil des hautes écoles est
+
+assurée par les cheffes et chefs de service des cantons représentés au Conseil et par une personne
+appartenant au Secrétariat général de la CDIP.
+
+3 Les coûts occasionnés par l'exécution de l'accord sont répartis entre les cantons concordataires en
+
+fonction de leur population, sous réserve de l'article 8.
+
 Art. 14
+
+Règlement des différends
+
+1 Les différends issus du présent accord se règlent selon la procédure prévue dans l'accord-cadre
+
+du 24 juin 2005 pour la collaboration intercantonale assortie d'une compensation des charges (ACI)[E] .
+2 Si le différend ne peut se régler, le Tribunal fédéral tranche par voie d'action en application de
+
+l'article 120, alinéa 1, lettre b, de la loi sur le Tribunal fédéral[F] .
+
+[E] Accord-cadre du 24.06.2005 pour la collaboration intercantonale assortie d'une compensation
+
+des charges (BLV 610.95)
+[F] Loi fédérale du 17.06.2005 sur le Tribunal fédéral (RS 173.110)
+
+Art. 15
+
+Adhésion
+
+1 L'adhésion au présent accord se fait par déclaration au Comité de la Conférence suisse des directeurs
+
+cantonaux de l'instruction publique (CDIP).
+
+Art. 16
+
 Résiliation
-1
-Le présent concordat peut être résilié avec effet à la fin d'une année civile, le délai de résiliation étant de trois ans.
 
-Tableau des modifications ( C-CooUni )
+1 La résiliation de l'accord doit se faire par déclaration au Comité de la CDIP. Elle prend effet à la fin de
 
-414.93
+la troisième année civile qui suit ladite déclaration.
 
-en vigueur
-Etat au 01.04.2004
+2 Toutes les conventions au sens de l'article 4 sont également dénoncées par la résiliation de l'accord,
 
-Concordat intercantonal de coordination universitaire (C-CooUni)
-EMPL :
-10.10.2000 am 3364
+avec effet à la même date.
 
-du 09.12.1999
+5
 
-(RA/FAO 2000 706)
+Art. 17
 
-1er débat :
-10.10.2000 am 3389
+Entrée en vigueur
 
-2ème débat :
-31.10.2000 pm 3598
+1 Le Comité de la CDIP décide de l'entrée en vigueur de l'accord dès que ce dernier a reçu l'adhésion
 
-ev le 01.01.2001
+d'au moins 14 cantons, dont au moins huit cantons signataires du concordat intercantonal de
+coordination universitaire du 9 décembre 1999. L'entrée en vigueur de l'accord prend cependant effet
+au plus tôt à la date d'entrée en vigueur de la LEHE.
+2 La Confédération est informée de cette entrée en vigueur.
 
-(RA/FAO 2000 706)
+Annexes
+1. Annexe
 
-Abrogé et remplacé par Accord intercantonal du 20.06.2013 sur le domaine suisse des hautes écoles (RSV 414.93)
+6
 
-414.93-99
-Art.
+Annexe
 
-acte
-abrogé le 20.06.2013
-Alinéa(s)
+Annexe
+Représentation au Conseil des hautes écoles conformément à l'article 6 et
+attribution des points servant à pondérer les voix pour les décisions dudit
+Conseil conformément à l'article 7
+Les points sont calculés tous les deux ans sur la base des moyennes des années
+précédentes. La Conférence des cantons concordataires publie le résultat de ce
+calcul en actualisant la présente annexe. Les points figurant ci-après sont basés
+sur la moyenne des effectifs estudiantins 2010/2011 et 2011/2012 (source :
+Office fédéral de la statistique) et sur les indications fournies par les cantons.
+Représentation au Conseil des hautes écoles et attribution des points
+1. Représentation des cantons universitaires
 
-(RA/FAO 07.10.2014)
+Points
 
-En vigueur le
+Zurich : Université de Zurich, Haute école spécialisée zurichoise, Haute
+école pédagogique de Zurich, Haute école intercantonale de pédagogie
+spécialisée
 
-ev le 01.01.2015
+42
 
-Etat
+Berne : Université de Berne, Haute école spécialisée bernoise, Haute école
+pédagogique de Berne (alémanique), sites de la Haute école pédagogique
+BEJUNE sis dans le canton de Berne
 
-(RA/FAO 16.12.2014)
+22
 
-Tableau des commentaires (C-CooUni)
+Vaud : Université de Lausanne, Haute école pédagogique du canton de
+Vaud, sites de la Haute école spécialisée de Suisse occidentale sis dans le
+canton de Vaud
 
-414.93
+19
 
-en vigueur
+Genève : Université de Genève, sites de la Haute école spécialisée de
+Suisse occidentale sis dans le canton de Genève
 
-lien vers acte en vigueur
+18
 
-Concordat intercantonal de coordination universitaire (C-CooUni)
-du 09.12.1999
+Bâle-Ville : Université de Bâle, sites de la Haute école spécialisée de
+Suisse nord-occidentale sis dans le canton de Bâle-Ville
 
-Préambule
-Comm. A : Par décret du 31.10.2000 (R 2000 p.706), le Grand Conseil a autorisé le Conseil d'Etat à
-adhérer au présent concordat, lequel y a adhéré par arrêté du 15.01.2001 (FAO 6/01, p.169)
-Comm. B : Accord intercantonal du 20.02.1997 sur la participation au ﬁnancement des universités dès
-l'année 1999 ( RSV 414.91)
+15
+
+Fribourg : Université de Fribourg, Haute école pédagogique
+fribourgeoise, sites de la Haute école spécialisée de Suisse occidentale sis
+dans le canton de Fribourg
+
+11
+
+Saint-Gall : Université de Saint-Gall, Haute école pédagogique du canton
+de Saint-Gall, sites de la Haute école spécialisée de Suisse orientale sis
+dans le canton de Saint-Gall
+
+11
+
+Lucerne : Université de Lucerne, sites de la Haute école spécialisée de
+Suisse centrale sis dans le canton de Lucerne (Haute école de Lucerne),
+Haute école pédagogique de Lucerne (à partir de 2013)
+
+9
+
+Neuchâtel : Université de Neuchâtel, sites de la Haute école spécialisée de
+Suisse occidentale sis dans le canton de Neuchâtel, sites de la Haute école
+pédagogique BEJUNE sis dans le canton de Neuchâtel
+
+6
+
+Tessin : Université de la Suisse italienne, Haute école spécialisée de la
+Suisse italienne
+
+6
+
+2. Autres représentations conformément à l'article 6, alinéa 3
+L'article 6, alinéa 3, prévoit que la Conférence des cantons concordataires élit
+pour quatre ans, parmi les autres cantons responsables d'une haute école, les
+quatre directeurs ou directrices de l'instruction publique appelés à siéger
+également au Conseil. Conformément à cette disposition, peuvent être élus au
+Conseil les directeurs ou directrices de l'instruction publique des cantons
+responsables des hautes écoles suivantes :
+•
+•
+•
+•
+•
+•
+•
+•
+•
+•
+
+Haute école pédagogique du Valais
+Haute école pédagogique des Grisons
+Haute école pédagogique de Thurgovie
+Haute école pédagogique de Schaffhouse
+Haute école pédagogique de Schwyz (à partir de 2013)
+Haute école pédagogique de Zoug (à partir de 2013)
+Sites de la Haute école pédagogique BEJUNE sis dans le canton du Jura
+Sites de la Haute école spécialisée de Suisse nord-occidentale sis dans les cantons
+d'Argovie, de Bâle-Campagne et de Soleure
+Sites de la Haute école spécialisée de Suisse occidentale sis dans les cantons du
+Valais et du Jura
+Sites de la Haute école spécialisée de Suisse orientale sis dans le canton des Grisons
+
+Le nombre des étudiantes et étudiants de l'ensemble des hautes écoles
+correspond à un total de 170 points, dont 11 reviennent aux hautes écoles
+mentionnées au chiffre 2 de l'annexe.
