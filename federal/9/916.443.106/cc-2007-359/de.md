@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Verordnung des EDI vom 16. Mai 2007 über die Kontrolle der Ein- und Durchfuhr von Tieren und Tierprodukten (EDAV-Kontrollverordnung)"
 lang: "de"
-version: "2014-12-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20141218/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20141218-de-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20150101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20150101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ von Tieren und Tierprodukten
 916.443.106
 
 (EDAV-Kontrollverordnung)
-vom 16. Mai 2007 (Stand am 18. Dezember 2014)
+vom 16. Mai 2007 (Stand am 1. Januar 2015)
 
 Das Eidgenössische Departement des Innern (EDI)1,
 gestützt auf die Artikel 39 Absatz 1 und 52 Absatz 2 Buchstabe a der Verordnung
@@ -246,16 +246,16 @@ vom 16. Nov. 2012 (AS 2012 6439), vom 29. Nov. 2012 (AS 2012 6883), vom 28. Febr
 2013 (AS 2013 801), vom 26. März 2013 (AS 2013 1061), vom 26. Juni 2013 (AS 2013
 2129), vom 15. Juli 2013 (AS 2013 2343), vom 14. Aug. 2013 (AS 2013 2697), vom 30.
 Sept. 2013 (AS 2013 3265), vom 6. Nov. 2013 (AS 2013 4005), vom 11. Nov. 2013 (AS
-2013 4089), vom 13. Nov. 2013 (AS 2013 4093), vom 11. Dez. 2013 (AS 2013 5345),
-vom 7. Jan. 2014 (AS 2014 203), vom 24. Jan. 2014 (AS 2014 391), vom 18. Febr. 2014
-(AS 2014 509), vom 13. März 2014 (AS 2014 705), vom 2. April 2014 (AS 2014 873),
-vom 15. Mai 2014 (AS 2014 1209), vom 26. Mai 2014 (AS 2014 1265), vom 12. Juni
-2014 (AS 2014 1711), vom 19. Juni 2014 (AS 2014 1887), vom 15. Juli 2014 (AS 2014
-2377), vom 16. Juli 2014 (AS 2014 2379), vom 30. Juli 2014 (AS 2014 2469), vom 6.
-Aug. 2014 (AS 2014 2497), vom 15. Sept. 2014 (AS 2014 3017), vom 24. Sept. 2014 (AS
-2014 3139), vom 7. Okt. 2014 (AS 2014 3191), vom 10. Nov. 2014 (AS 2014 4051), vom
-2. Dez. 2014 (AS 2014 4413), vom 10. Dez. 2014 (AS 2014 4679) und vom 17. Dez.
-2014, in Kraft seit 18. Dez. 2014 (AS 2014 4683).
+2013 4089), vom 11. Dez. 2013 (AS 2013 5345), vom 7. Jan. 2014 (AS 2014 203), vom
+24. Jan. 2014 (AS 2014 391), vom 18. Febr. 2014 (AS 2014 509), vom 13. März 2014
+(AS 2014 705), vom 2. April 2014 (AS 2014 873), vom 15. Mai 2014 (AS 2014 1209),
+vom 26. Mai 2014 (AS 2014 1265), vom 12. Juni 2014 (AS 2014 1711), vom 15. Juli
+2014 (AS 2014 2377), vom 16. Juli 2014 (AS 2014 2379), vom 30. Juli 2014 (AS 2014
+2469), vom 6. Aug. 2014 (AS 2014 2497), vom 15. Sept. 2014 (AS 2014 3017), vom 24.
+Sept. 2014 (AS 2014 3139), vom 7. Okt. 2014 (AS 2014 3191), vom 10. Nov. 2014 (AS
+2014 4051), vom 2. Dez. 2014 (AS 2014 4413), vom 10. Dez. 2014 (AS 2014 4679), vom
+17. Dez. 2014 (AS 2014 4683) und vom 4. Dez. 2014, in Kraft seit 1. Jan. 2015 (AS 2014
+4517).
 
 916.443.106
 
@@ -351,8 +351,8 @@ ABl. L 172 vom 25.6.2013, S. 32.
 Durchführungsbeschluss 2011/630/EU der Kommission vom
 20. September 2011 über die Einfuhr von Rindersperma in die
 Europäische Union, ABl. L 247 vom 24.9.2011, S. 32;
-zuletzt geändert durch Verordnung (EU) Nr. 519/2013,
-ABl. L 158 vom 10.6.2013, S. 74.
+zuletzt geändert durch Durchführungsbeschluss 2014/199/EU,
+ABl. L 108 vom 11.4.2014, S. 56.
 
 7. Sperma von Hausschweinen
 
@@ -369,8 +369,8 @@ Beschluss 2010/472/EU der Kommission vom 26. August 2010
 über die Einfuhr von Samen, Eizellen und Embryonen von
 Schafen und Ziegen in die Union, ABl. L 228 vom 31.8.2010,
 S. 74;
-zuletzt geändert durch Durchführungsbeschluss 2013/470/EU,
-ABl. L 252 vom 24.9.2013, S. 32.
+zuletzt geändert durch Durchführungsbeschluss 2014/802/EU,
+ABl. L 331 vom 18.11.2014, S. 28.
 
 9. Eizellen und Embryonen
 von Schweinen
@@ -638,8 +638,8 @@ Landwirtschaftliche Produktion
 
 EU-Erlass
 
-zuletzt geändert durch Durchführungsbeschluss 2013/470/EU,
-ABl. L 252 vom 24.9.2013, S. 32.
+zuletzt geändert durch Durchführungsbeschluss 2014/802/EU,
+ABl. L 331 vom 18.11.2014, S. 28.
 Richtlinie 92/65/EWG des Rates vom 13. Juli 1992 über die
 tierseuchenrechtlichen Bedingungen für den Handel mit Tieren,
 Samen, Eizellen und Embryonen in der Gemeinschaft sowie für
@@ -825,8 +825,8 @@ ABl. L 172 vom 25.6.2013, S. 32.
 Durchführungsbeschluss 2011/630/EU der Kommission vom
 20. September 2011 über die Einfuhr von Rindersperma in die
 Europäische Union, ABl. L 247 vom 24.9.2011, S. 32;
-zuletzt geändert durch Verordnung (EU) Nr. 519/2013,
-ABl. L 158 vom 10.6.2013, S. 74.
+zuletzt geändert durch Durchführungsbeschluss 2014/199/EU,
+ABl. L 108 vom 11.4.2014, S. 56.
 Entscheidung 2005/290/EG der Kommission vom
 4. April 2005 über vereinfachte Veterinärbescheinigungen für
 die Einfuhr von Rindersperma und frischem Schweinefleisch
@@ -1102,8 +1102,8 @@ Beschluss 2010/472/EU der Kommission vom
 26. August 2010 über die Einfuhr von Samen, Eizellen und
 Embryonen von Schafen und Ziegen in die Union, ABl. L 228
 vom 31.8.2010, S. 74;
-zuletzt geändert durch Durchführungsbeschluss 2013/470/EU,
-ABl. L 252 vom 24.9.2013, S. 32.
+zuletzt geändert durch Durchführungsbeschluss 2014/802/EU,
+ABl. L 331 vom 18.11.2014, S. 28.
 
 26. Honig und andere
 Imkereierzeugnisse
