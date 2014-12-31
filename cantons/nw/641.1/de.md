@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "641.1"
 title: "Gesetz über die sparsame Energienutzung und die Förderung erneuerbarer Energien"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/65027/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/65029/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12574"
 format: "pdf"
 ---
@@ -150,10 +150,10 @@ Raumluft;
 4.
 
 Erneuerung, Umbau oder Änderung haustechnischer Anlagen.
-2 Für energierelevante Massnahmen gemäss Art. 13–22, die der Baubewilligungspflicht gemäss Baugesetz 3
+2 Für energierelevante Massnahmen gemäss Art. 13–22, die der Baubewilligungspflicht gemäss der Planungs- und
 
-unterstehen, ist der Nachweis zu erbringen, dass die Vorschriften dieses Gesetzes eingehalten werden
-(Energienachweis).
+Baugesetzgebung 3 unterstehen, ist der Nachweis zu erbringen, dass die Vorschriften dieses Gesetzes eingehalten
+werden (Energienachweis). 8
 Art. 12
 
 Ausnahmen
@@ -218,7 +218,7 @@ Wasserwärmer, Warmwasser- und Wärmespeicher;
 
 3.
 
-Wärmeverteilung und –abgabe;
+Wärmeverteilung und -abgabe;
 
 4.
 
@@ -341,13 +341,13 @@ Energienachweis im Baubewilligungsverfahren
 
 1 Der Energienachweis bildet eine Voraussetzung für die Erteilung der Baubewilligung. Er ist spätestens bis zum
 Baubeginn zu erbringen.
-2 Das Verfahren richtet sich nach den Bestimmungen der Baugesetzgebung 3 .
+2 Das Verfahren richtet sich nach den Bestimmungen der Planungs- und Baugesetzgebung 3 . 8
 
 Art. 25
 
 Gebühren
 
-1 Die Gebühren richten sich nach den Bestimmungen der Baugesetzgebung 3 .
+1 Die Gebühren richten nach den Bestimmungen der Planungs- und Baugesetzgebung 3 . 8
 2 Die Beratung und weitere Dienstleistungen der Energiefachstelle erfolgen grundsätzlich unentgeltlich.
 
 IV.
@@ -431,15 +431,15 @@ Beschwerde
 werden.
 2 Gegen Verfügungen und Entscheide des Regierungsrates kann binnen 20 Tagen nach erfolgter Zustellung beim
 Verwaltungsgericht Beschwerde erhoben werden.
-3 Im Rahmen eines Baubewilligungsverfahrens sind die Rechtsschutzbestimmungen der Baugesetzgebung 3
+3 Im Rahmen eines Baubewilligungsverfahrens sind die Rechtsschutzbestimmungen der Planungs- und
+Baugesetzgebung 3 anwendbar. 8
 
-anwendbar.
 Art. 31
 
 Strafbestimmungen
 
 1 Vorsätzliche und fahrlässige Widerhandlungen gegen Vorschriften dieses Gesetzes sowie gestützt darauf erlassene
-Vorschriften oder Verfügungen werden mit Busse bis zu Fr. 40‘000.– bestraft. Strafbar macht sich insbesondere, wer:
+Vorschriften oder Verfügungen werden mit Busse bis zu Fr. 40'000.– bestraft. Strafbar macht sich insbesondere, wer:
 
 1.
 
@@ -537,4 +537,8 @@ NG 611.11
 
 7
 
-Fassung gemäss Landratsbeschluss vom 27. März 2913, A 2013, 501, 1060; in Kraft seit 1. Januar 2014
+Fassung gemäss Landratsbeschluss vom 27. März 2013, A 2013, 501, 1060; in Kraft seit 1. Januar 2014
+
+8
+
+Fassung gemäss Landratsbeschluss vom 21. Mai 2014, A 2014, 874, 2227, 2228; in Kraft seit 1. Januar 2015
