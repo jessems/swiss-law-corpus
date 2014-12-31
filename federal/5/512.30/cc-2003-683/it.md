@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/683"
 title: "Ordinanza del 26 novembre 2003 sull'attività fuori del servizio nelle società militari e nelle associazioni militari mantello (OASAM)"
 short: "OASAM"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/683/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-683-20070101-it-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/683/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-683-20150101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ militari e nelle associazioni militari mantello
 512.30
 
 (OASAM)
-del 26 novembre 2003 (Stato 5 dicembre 2006)
+del 26 novembre 2003 (Stato 1° gennaio 2015)
 
 Il Consiglio federale svizzero,
 visti gli articoli 62 capoverso 3 e 150 capoverso 1 della legge militare
@@ -85,7 +85,7 @@ RS 510.10
 
 512.30
 
-Istruzione
+Istruzione militare
 
 2 Nell’ambito dell’attività volontaria fuori del servizio sono incoraggiati anche l’idea
 
@@ -164,8 +164,8 @@ della presente ordinanza.
 
 RS 210
 
-Attività fuori del servizio nelle società militari e nelle
-associazioni militari mantello – O
+Attività fuori del servizio nelle società militari e nelle associazioni
+militari mantello. O
 
 Art. 7
 
@@ -241,12 +241,13 @@ RS 210
 
 512.30
 
-Istruzione
+Istruzione militare
 
 Sezione 4: Prestazioni della Confederazione
 Art. 10
 
-Materiale dell’esercito, infrastruttura e personale specializzato
+Materiale dell’esercito, infrastruttura di proprietà
+della Confederazione, personale specializzato e buoni4
 
 1 Nei
 
@@ -260,10 +261,19 @@ b.
 
 gli organizzatori hanno a disposizione personale adeguatamente istruito.
 
-2 Il materiale dell’esercito, l’infrastruttura e il personale specializzato vengono messi
+2 Il materiale dell’esercito, l’infrastruttura di proprietà della Confederazione e il
 
-a disposizione gratuitamente. In occasione di impieghi a favore di terzi, gli organizzatori sono tenuti a pagare gli emolumenti conformemente all’ordinanza del DDPS
-del 9 dicembre 19984 sugli emolumenti per prestazioni.
+personale specializzato vengono messi a disposizione gratuitamente. In occasione di
+impieghi a favore di terzi, gli organizzatori sono tenuti a pagare gli emolumenti
+conformemente all’ordinanza dell’8 novembre 20065 sugli emolumenti del DDPS.6
+3 I funzionari interessati e i partecipanti a attività fuori del servizio ricevono su
+
+richiesta un buono per il ritiro di un biglietto di seconda classe a metà prezzo per il
+viaggio di andata e ritorno dal luogo di domicilio al luogo in cui si tiene l’attività
+fuori del servizio.7
+4 Il DDPS disciplina i dettagli amministrativi concernenti la consegna di materiale
+
+dell’esercito.8
 Art. 11
 
 Indennità finanziaria
@@ -279,6 +289,29 @@ autorizzata è stata organizzata in Svizzera.
 
 associazioni mantello, nonché a favore delle società e delle sezioni loro affiliate.
 5 Le indennità sono calcolate in base al numero:
+
+4
+5
+6
+7
+8
+
+4
+
+Nuovo testo giusta il n. II 1 dell’O del 28 nov. 2014, in vigore dal 1° gen. 2015
+(RU 2014 4493).
+RS 172.045.103
+Nuovo testo giusta il n. II 1 dell’O del 28 nov. 2014, in vigore dal 1° gen. 2015
+(RU 2014 4493).
+Introdotto dal n. II 1 dell’O del 28 nov. 2014, in vigore dal 1° gen. 2015
+(RU 2014 4493).
+Introdotto dal n. II 1 dell’O del 28 nov. 2014, in vigore dal 1° gen. 2015
+(RU 2014 4493).
+
+Attività fuori del servizio nelle società militari e nelle associazioni
+militari mantello. O
+
+512.30
 
 a.
 
@@ -302,18 +335,6 @@ altro materiale privato.
 3 L’impiego di veicoli civili avviene a spese e a rischio delle società e delle associa-
 
 zioni mantello riconosciute, nonché delle società e delle sezioni loro affiliate.
-
-4
-
-4
-
-[RU 1999 662. RU 2006 4787 n. I 1]. Vedi ora l'O dell'8 nov. 2006 sugli emolumenti del
-DDPS (RS 172.045.103).
-
-Attività fuori del servizio nelle società militari e nelle
-associazioni militari mantello – O
-
-512.30
 
 Sezione 5: Assicurazioni
 Art. 13
@@ -346,6 +367,13 @@ di vigilanza.
 2 L’Aggruppamento Difesa può prendere misure nei confronti delle società e delle
 
 associazioni mantello, nonché delle società e sezioni loro affiliate, che si oppongono
+
+5
+
+512.30
+
+Istruzione militare
+
 alle istruzioni o la cui direzione amministrativa o tecnica, a più riprese, ha dovuto
 essere oggetto di reclami. Esso può:
 a.
@@ -372,14 +400,8 @@ Il DDPS può revocare il riconoscimento all’organizzazione mantello conformeme
 all’articolo 7 della presente ordinanza, se quest’ultima non si attiene alle prescrizioni
 della presente ordinanza.
 
-5
-
-512.30
-
-Istruzione
-
-Sezione 7:5 ...
-Art. 17 e 18
+Sezione 7: ...
+Art. 17 e 189
 
 Sezione 8: Disposizioni finali
 Art. 19
@@ -391,7 +413,7 @@ Art. 20
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 7 dicembre 19986 sull’istruzione fuori del servizio nelle società
+L’ordinanza del 7 dicembre 199810 sull’istruzione fuori del servizio nelle società
 militari e nelle associazioni militari mantello è abrogata.
 Art. 21
 
@@ -399,13 +421,13 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2004.
 
-5
+9
+
+10
 
 6
 
-6
-
-Abrogata dal n. II 36 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del
+Abrogati dal n. II 36 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del
 Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale,
 con effetto dal 1° gen. 2007 (RU 2006 4705).
 [RU 1999 1323]
