@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/848"
 title: "Regolamento di previdenza del 17 settembre 2012 per gli impiegati e i beneficiari di rendite della Cassa di previdenza METAS (RP-METAS)"
 short: "RP-METAS"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/848/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-848-20130101-it-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/848/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-848-20150101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ della Cassa di previdenza METAS1
 172.220.143.9
 
 (RP-METAS)
-del 17 settembre 2012 (Stato 1° gennaio 2013)
+del 17 settembre 2012 (Stato 1° gennaio 2015)
 
 Entrata in vigore: 1° gennaio 2013
 
@@ -25,9 +25,9 @@ Entrata in vigore: 1° gennaio 2013
 
 Questo R di previdenza fa parte del contratto d’affiliazione del 17 set. 2012 alla Cassa di
 previdenza METAS (FF 2012 8351).
-Non è pubblicato né nella RU né nella RS (RU 2012 6975). Può essere richiesto presso
-PUBLICA. Il testo è pure disponibile in Internet all’indirizzo www.publica.ch > Casse di
-previdenza.
+Non è pubblicato né nella RU né nella RS (RU 2012 6975 e 2014 3465). Può essere
+richiesto presso PUBLICA. Il testo è pure disponibile in Internet all’indirizzo
+www.publica.ch > Casse di previdenza.
 
 1
 
