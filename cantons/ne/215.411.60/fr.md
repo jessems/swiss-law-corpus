@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "215.411.60"
 title: "Arrêté concernant le tarif des émoluments fixes du registre foncier"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/61567/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/61569/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11632"
 format: "pdf"
 ---
@@ -15,12 +15,12 @@ février
 2005
 
 Arrêté
-concernant le tarif des émoluments fixes
-du registre foncier
+concernant le tarif des émoluments fixes du registre
+foncier
 
 Etat au
 er
-1 août 2013
+1 janvier 2015
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu les articles 954 du code civil suisse (CC)1) et 104 de la loi cantonale
@@ -177,12 +177,12 @@ RSN 152.130
 Renseignement,
 recherche
 
-Art. 10 1Les renseignements fournis ou les recherches effectuées
+Art. 109) 1Les renseignements fournis ou les recherches effectuées
 par les offices du registre foncier ainsi que les cas où aucun
 émolument proportionnel n'est perçu sont facturés selon le temps
 consacré, à raison du tarif horaire de .............................................
 
-80.–
+150.–
 
 2
 
@@ -272,16 +272,25 @@ copropriété immatriculée de .................................................
 
 2
 
+Pour l'inscription du nom de l'administrateur de la PPE, il est dû un
+émolument fixe de ..........................................................................
+
+9)
+
+20.–
+
+er
+
+Teneur selon A du 26 novembre 2014 (FO 2014 N° 48) avec effet au 1 janvier 2015
+
+3
+
+215.411.60
 Modification dans
 la titularité d'un
 immeuble
 a) sans transfert
 de propriété
-
-Pour l'inscription du nom de l'administrateur de la PPE, il est dû un
-émolument fixe de ..........................................................................
-
-20.–
 
 Art. 15 Pour toute modification dans la titularité d'un immeuble, sans
 transfert de propriété, il est dû ........................................................
@@ -292,9 +301,6 @@ ainsi que par immeuble .........................................................
 
 10.–
 
-3
-
-215.411.60
 b) avec transfert
 de propriété
 (succession)
@@ -344,9 +350,8 @@ Report,
 modification ou
 suppression de
 servitudes,
-application des
-articles 743 et 744
-CC
+application de
+l'article 743 CC
 
 Art. 19 Pour la modification de chacune des inscriptions prévues à
 l'article 12, alinéa 1, lettre c, il est dû par immeuble .......................
@@ -361,15 +366,15 @@ fixe de ........................................................................
 
 170.–
 
-Art. 21 1Pour le report, la modification ou la suppression des servitudes lors
-de l'établissement d'un plan cadastral, conformément aux articles 743 et 744
-CC, il est dû par servitude et par objet:
+Art. 2110) 1Pour le report, la modification ou la suppression des servitudes lors
+de l'établissement d'un plan de mutation, conformément à l'article 743 CC, il
+est dû par servitude et par objet:
 a) pour le premier immeuble ..........................................................
 b) pour chacun des suivants ..........................................................
 c) minimum (plan de cadastration, etc.) .........................................
 
-30.–
-10.–
+45.–
+15.–
 15.–
 
 2
@@ -403,43 +408,52 @@ par nouveau titre, à l'exclusion d'un émolument ad valorem.
 2
 
 Il est en outre dû un émolument de ...............................................
-par titre radié.
+
+10)
+
+4
+
+er
+
+Teneur selon A du 26 novembre 2014 (FO 2014 N° 48) avec effet au 1 janvier 2015
 
 160.–
 
 130.–
 10.–
 
+215.411.60
+par titre radié.
 Duplicata d'un titre Art. 24
 
-Pour l'établissement d'un duplicata d'une cédule
-hypothécaire, il est dû .................................................................... .
-
-4
-
-130.–
-
-215.411.60
 Indication
 concernant les
 gages immobiliers
 
-Art. 25 1Pour toute indication de parité de rang ou de postposition,
+Pour l'établissement d'un duplicata d'une cédule
+hypothécaire, il est dû .................................................................... .
+
+130.–
+
+Art. 2511) 1Pour toute indication de parité de rang ou de postposition,
 pour toute annotation du profit des cases libres, constitution d'une
 case réservée, toute inscription de cession, subrogation, rang
 conventionnel, réduction du capital, modification du taux de l'intérêt ou
-des conditions du titre et, en règle générale, toute indication
-quelconque concernant les gages immobiliers, il est dû .................
+des conditions du titre, transformation d'une cédule hypothécaire sur
+papier en cédule hypothécaire de registre et, en règle générale, toute
+indication quelconque concernant les gages immobiliers, il est dû .
+
+25.–
+
 ainsi qu'un émolument de ..............................................................
 par immeuble résultant d'un plan de mutation.
 
-25.–
 6.–
 
 2
 
-Pour toute indication de nantissement ou d'identité du porteur du
-titre, il est dû ..................................................................................
+Pour toute indication de nantissement, d'identité du porteur du titre et
+inscription du créancier d'une cédule de registre, il est dû ..............
 Attestation
 d'inscription
 
@@ -513,10 +527,19 @@ Maximum ........................................................................
 
 Cet émolument n'est perçu qu'une seule fois par immeuble.
 
+11)
+
+er
+
+Teneur selon A du 26 novembre 2014 (FO 2014 N° 48) avec effet au 1 janvier 2015
+
+5
+
+215.411.60
 Droit d'accès (par
 Internet) en ligne
 
-Art. 309) 1Le droit d'accès en ligne à la base de données du registre foncier
+Art. 3012) 1Le droit d'accès en ligne à la base de données du registre foncier
 est sujet à la tarification suivante:
 a) par requête relative au nom du propriétaire ...............................
 
@@ -524,15 +547,9 @@ a) par requête relative au nom du propriétaire ...............................
 
 b) par requête relative à un numéro d'immeuble:
 – pour les notaires (accès à tous les droits inscrits) .................
-9)
 
 3.–
 
-Teneur selon A du 5 mars 2008 (FO 2008 N° 16)
-
-5
-
-215.411.60
 – pour les autres titulaires faisant valoir un intérêt légitime (accès
 à tous les droits inscrits) ........................................................
 
@@ -547,8 +564,8 @@ c) Les services et offices de l'administration cantonale ainsi que les
 communes sont exempts de frais.
 2
 
-Le service de la géomatique et du registre foncier effectue la facturation deux
-fois par année, à fin juin et fin décembre.
+Abrogé.
+
 Service et offices
 du registre foncier
 
@@ -560,9 +577,9 @@ service et les offices du registre foncier peuvent percevoir un émolument de
 Pour les prestations que le service fournit dans le cadre des opérations
 géométriques subventionnées ou non par les pouvoirs publics, en application
 des articles 56, 63 à 66 de la loi sur les améliorations structurelles dans
-l'agriculture, du 10 novembre 199910), et 4, 58 à 62 du règlement d'exécution
+l'agriculture, du 10 novembre 199913), et 4, 58 à 62 du règlement d'exécution
 de la loi sur les améliorations structurelles dans l'agriculture, du 19 janvier
-200011), il est perçu:
+200014), il est perçu:
 a) remaniement et réunion parcellaire, par propriétaire ..................
 
 500.–
@@ -611,6 +628,25 @@ foncier fédéral ..............................................................
 
 5.–
 
+12)
+
+Teneur selon A du 5 mars 2008 (FO 2008 N° 16) et A du 26 novembre 2014 (FO 2014 N°
+er
+48) avec effet au 1 janvier 2015
+13)
+RSN 913.1
+14)
+RSN 913.10
+
+6
+
+215.411.60
+
+Opérations
+soumises à des
+émoluments
+spéciaux
+
 c) par gage immobilier ...................................................................
 comprenant l'édition d'un nouveau titre hypothécaire
 
@@ -619,20 +655,6 @@ comprenant l'édition d'un nouveau titre hypothécaire
 minimum de ...............................................................................
 
 10.–
-
-10)
-11)
-
-6
-
-RSN 913.1
-RSN 913.10
-
-215.411.60
-Opérations
-soumises à des
-émoluments
-spéciaux
 
 Art. 34 1Toutes les opérations en relation directe avec l'introduction du
 registre foncier fédéral sont régies par les articles 32 et 33.
@@ -648,7 +670,7 @@ Dispositions finales
 Abrogation
 
 Art. 35 L'arrêté concernant le tarif des émoluments fixes du registre foncier,
-du 18 septembre 200212), est abrogé.
+du 18 septembre 200215), est abrogé.
 
 Entrée en vigueur
 et publication
@@ -665,14 +687,14 @@ Le présent arrêté entre en vigueur avec effet rétroactif au 1er février
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-12)
+15)
 
 FO 2002 N° 71
 
 7
 
 215.411.60
-ARRÊTÉ CONCERNANT LE TARIF DES ÉMOLUMENTS FIXES
+ARRETE CONCERNANT LE TARIF DES EMOLUMENTS FIXES
 DU REGISTRE FONCIER
 TABLE DES MATIERES
 Articles
@@ -728,7 +750,7 @@ Modification ...................................................................
 Droit distinct et permanent ..............................................................
 20
 Report, modification ou suppression de servitudes,
-application des articles 743 et 744 CC ............................................
+application des articles 743 CC ......................................................
 21
 Gage immobilier, établissement d’une cédule
 hypothécaire ...................................................................................
