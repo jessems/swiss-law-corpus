@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "544"
 title: "Gesetz über Spielautomaten, Spiellokale und Spielbanken"
 lang: "de"
-version: "2007-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/544/versions/1109/show_as_json"
+version: "2015-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/544/versions/2807/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2188"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz<br>über Spielautomaten, Spiellokale und Spielbanken
 
-Vom 18.05.2000 (Stand 01.01.2007)
+Vom 18.05.2000 (Stand 01.01.2015)
 
 Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
@@ -41,17 +41,17 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
 <sup>1</sup> Der gewerbsmässige Betrieb von Spielautomaten ist bewilligungspflichtig.
 
-<sup>2</sup> Die Bewilligung wird für Spielautomaten in Spiellokalen nach § 6 Absatz 1 und für Spielautomaten in Gastwirtschaften nach § 6 Absatz 2 durch die Justiz-, Polizei- und Militärdirektion erteilt.
+<sup>2</sup> Die Bewilligung wird für Spielautomaten in Spiellokalen nach § 6 Absatz 1 und für Spielautomaten in Gastwirtschaften nach § 6 Absatz 2 durch die Sicherheitsdirektion erteilt. \*
 
 <sup>3</sup> Die Bewilligung wird für die Dauer eines Kalenderjahres ausgestellt. Sie lautet auf einen bestimmten Apparat in einer bestimmten Lokalität und kann mit Auflagen verbunden werden.
 
 ###### § 5 Funktionstüchtigkeit und Betriebssicherheit; Entzug der Bewilligung; Beschlagnahme von Spielautomaten
 
-<sup>1</sup> Die Justiz-, Polizei- und Militärdirektion ist befugt, die Spielautomaten jederzeit auf ihre Funktionstüchtigkeit und Betriebssicherheit zu überprüfen.
+<sup>1</sup> Die Sicherheitsdirektion ist befugt, die Spielautomaten jederzeit auf ihre Funktionstüchtigkeit und Betriebssicherheit zu überprüfen. \*
 
-<sup>2</sup> Fehlt die Funktionstüchtigkeit oder Betriebssicherheit des Spielautomaten oder ist eine Auflage der Bewilligung nicht erfüllt, so kann die Justiz-, Polizei- und Militärdirektion die Bewilligung vorübergehend oder dauernd entziehen.
+<sup>2</sup> Fehlt die Funktionstüchtigkeit oder Betriebssicherheit des Spielautomaten oder ist eine Auflage der Bewilligung nicht erfüllt, so kann die Sicherheitsdirektion die Bewilligung vorübergehend oder dauernd entziehen. \*
 
-<sup>3</sup> Unzulässige, unbefugterweise aufgestellte oder nicht bewilligungsgemäss betriebene Spielautomaten können von der Justiz-, Polizei- und Militärdirektion mit den Spielgeldern beschlagnahmt werden. Wenn Gewähr für eine korrekte weitere Verwendung erbracht wird, werden die Spielautomaten, gegebenenfalls unter Auflagen, der berechtigten Person zurückgegeben; andernfalls kann die Justiz-, Polizei- und Militärdirektion sie verwerten, vernichten oder unbrauchbar machen lassen. Die Verwendung allfälliger beschlagnahmter Spielgelder oder des Verwertungserlöses regelt der Strafentscheid.
+<sup>3</sup> Unzulässige, unbefugterweise aufgestellte oder nicht bewilligungsgemäss betriebene Spielautomaten können von der Sicherheitsdirektion mit den Spielgeldern beschlagnahmt werden. Wenn Gewähr für eine korrekte, weitere Verwendung erbracht wird, werden die Spielautomaten, gegebenenfalls unter Auflagen, der berechtigten Person zurückgegeben; andernfalls kann die Sicherheitsdirektion sie verwerten, vernichten oder unbrauchbar machen lassen. Die Verwendung allfälliger, beschlagnahmter Spielgelder oder des Verwertungserlöses regelt der Strafentscheid. \*
 
 <sup>4</sup> Die Bestimmungen von § 12 Absätze 2 - 4 gelten sinngemäss.
 
@@ -159,7 +159,7 @@ GS 33.1366
 
 # Anhänge
 
-- [Anhang 1: Vademekum](https://bl.clex.ch/api/annex_document_dictionaries/778)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/8679)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -167,13 +167,23 @@ GS 33.1366
 |---|---|---|---|---|
 | 18.05.2000 | 01.01.2001 | Erlass | Erstfassung | GS 33.1366 |
 | 21.04.2005 | 01.01.2007 | § 17 | totalrevidiert | GS 35.1087 |
+| 13.02.2014 | 01.01.2015 | § 4 Abs. 2 | geändert | GS 2014.067 |
+| 13.02.2014 | 01.01.2015 | § 5 Abs. 1 | geändert | GS 2014.067 |
+| 13.02.2014 | 01.01.2015 | § 5 Abs. 2 | geändert | GS 2014.067 |
+| 13.02.2014 | 01.01.2015 | § 5 Abs. 3 | geändert | GS 2014.067 |
+| 13.02.2014 | 01.01.2015 | Anhang 1 | Name und Inhalt geändert | GS 2014.067 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 18.05.2000 | 01.01.2001 | Erstfassung | GS 33.1366 |
+| § 4 Abs. 2 | 13.02.2014 | 01.01.2015 | geändert | GS 2014.067 |
+| § 5 Abs. 1 | 13.02.2014 | 01.01.2015 | geändert | GS 2014.067 |
+| § 5 Abs. 2 | 13.02.2014 | 01.01.2015 | geändert | GS 2014.067 |
+| § 5 Abs. 3 | 13.02.2014 | 01.01.2015 | geändert | GS 2014.067 |
 | § 17 | 21.04.2005 | 01.01.2007 | totalrevidiert | GS 35.1087 |
+| Anhang 1 | 13.02.2014 | 01.01.2015 | Name und Inhalt geändert | GS 2014.067 |
 
 [^1]: In der Volksabstimmung vom 24. September 2000 angenommen.
 [^2]: SR 935.52
