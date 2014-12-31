@@ -3,101 +3,67 @@ jurisdiction: "NE"
 number: "780"
 title: "Loi d'introduction de la loi fédérale sur la surveillance de la correspondance par poste et télécommunication"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/63741/fr"
+version: "2015-01-01"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/780.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12170"
-format: "pdf"
+format: "portal-html"
 ---
 
-780
-3
-septembre
-2008
+3 septembre 2008
 
-Loi
-d'introduction de la loi fédérale sur la surveillance
-de la correspondance par poste et télécommunication
+Loi d'introduction de la loi fédérale sur la surveillance de la correspondance par poste et télécommunication
+
 (LI-LSCPT)
 
-Etat au
-er
-1 janvier 2011
+[^1]
+
+Etat au 1<sup>er</sup> janvier 2015
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
-vu la loi fédérale sur la surveillance de la correspondance par poste et
-télécommunication (LSCPT), du 6 octobre 20001);
+
+vu la loi fédérale sur la surveillance de la correspondance par poste et télécommunication (LSCPT), du 6 octobre 2000[^2];
+
 sur la proposition du Conseil d'Etat, du 2 juin 2008,
+
 décrète:
 
-But
+###### Article premier[^3] But
 
-Article premier2) 1La présente loi désigne les autorités cantonales
-compétentes pour l'application des dispositions de la loi fédérale sur la
-surveillance de la correspondance par poste et télécommunication (LSCPT),
-du 6 octobre 2000.
-2
+<sup>1</sup> La présente loi désigne les autorités cantonales compétentes pour l'application des dispositions de la loi fédérale sur la surveillance de la correspondance par poste et télécommunication (LSCPT), du 6 octobre 2000.
 
-Abrogé
+<sup>2</sup> *Abrogé.*
 
-Officiers de la
-police cantonale
+###### Art. 2[^4] Officiers de la police neuchâteloise
 
-Art. 23) Les officiers de la police cantonale sont compétents pour ordonner
-une surveillance en dehors d'une procédure pénale.
+Les officiers de la police neuchâteloise sont compétents pour ordonner une surveillance en dehors d'une procédure pénale.
 
-Tribunal des
-mesures de
-contrainte
+###### Art. 3[^5] Tribunal des mesures de contrainte
 
-Art. 34) Le Tribunal des mesures de contrainte est l'autorité judiciaire
-compétente pour autoriser la surveillance.
+Le Tribunal des mesures de contrainte est l'autorité judiciaire compétente pour autoriser la surveillance.
 
-Autorité de recours Art. 45)
-en matière pénale
+*Autorité de recours en matière pénale*
 
-L'autorité de recours en matière pénale est désignée comme autorité
-de recours.
-2
+> Art. 4[^6] L'autorité de recours en matière pénale est désignée comme autorité de recours.
 
-Abrogé
+<sup>2</sup> *Abrogé*
 
-Référendum
-facultatif
+###### Art. 5 Référendum facultatif
 
-Art. 5 La présente loi est soumise au référendum facultatif.
+La présente loi est soumise au référendum facultatif.
 
-Entrée en vigueur
-et promulgation
+###### Art. 6 Entrée en vigueur et promulgation
 
-Art. 6
+<sup>1</sup> Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 
-1
-
-Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
-
-2
-
-Il pourvoit, s'il y a lieu, à sa promulgation et à son exécution.
+<sup>2</sup> Il pourvoit, s'il y a lieu, à sa promulgation et à son exécution.
 
 Loi promulguée par le Conseil d'Etat le 15 octobre 2008.
-L'entrée en vigueur est fixée avec effet au 1er novembre 2008.
 
-o
+L'entrée en vigueur est fixée avec effet au 1<sup>er</sup> novembre 2008.
 
-FO 2008 N 43
-1)
-RS 780.1
-2)
-er
-Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-3)
-er
-Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-4)
-er
-Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-5)
-er
-Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-
-1
+[^1]: FO 2008 No 43
+[^2]: RS 780.1
+[^3]: Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1<sup>er</sup> janvier 2011
+[^4]: Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1<sup>er</sup> janvier 2011 et L du 4 novembre 2014 (RSN 561.1; FO 2014 N° 47) avec effet au 1<sup>er</sup> janvier 2015
+[^5]: Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1<sup>er</sup> janvier 2011
+[^6]: Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1<sup>er</sup> janvier 2011
