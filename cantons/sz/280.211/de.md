@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "280.211"
 title: "Anwaltsreglement"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/84381/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/84384/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17081"
 format: "pdf"
 ---
@@ -63,7 +63,7 @@ Person zu erfolgen. Die Anwaltskommission bezeichnet die geeigneten Stellen,
 wo die restliche Praktikumszeit erfüllt werden kann.
 1
 
-SRSZ 1.2.2014
+SRSZ 1.1.2015
 
 1
 
@@ -187,14 +187,13 @@ geprüft werden. Zu berücksichtigen sind insbesondere die Fächer, deren Kenntn
 Schweiz ist.
 1
 
-SRSZ 1.2.2014
+SRSZ 1.1.2015
 
 3
 
 280.211
 Die Zulassung zur Eignungsprüfung sowie deren Durchführung richtet sich im
 Übrigen nach den Bestimmungen zur Anwaltsprüfung.
-
 3
 
 § 12
@@ -224,7 +223,7 @@ V. Gebühren
 
 Die Gebühr für die Zulassung zum Praktikum wird durch die Anwaltskommission
 festgesetzt.
-§ 14
+§ 14 3
 
 2. Prüfungsgebühren
 
@@ -232,19 +231,19 @@ festgesetzt.
 Die Gebühren für die kantonale Anwaltsprüfung bzw. die Eignungsprüfung
 betragen:
 a) für eine ganze Prüfung
-Fr. 1000.-b) für eine schriftliche Arbeit bzw. Wiederholung
-Fr. 200.-c) für die mündliche Prüfung bzw. Wiederholung
+Fr. 2000.-b) für eine schriftliche Arbeit bzw. Wiederholung
+Fr. 750.-c) für die mündliche Prüfung bzw. Wiederholung
 Fr. 500.-2
 Wird die schriftliche Prüfung nicht bestanden, werden Fr. 500.-- zurückerstattet.
 
-§ 15
+§ 15 4
 
 3. Gesprächsgebühr
 
 Die Gebühren für ein Gespräch zur Prüfung der beruflichen Fähigkeiten betragen:
 a) erstmaliges Gespräch
-Fr. 600.-b) wiederholtes Gespräch
-Fr. 400.-4
+Fr. 1000.-b) wiederholtes Gespräch
+Fr. 1000.-4
 
 280.211
 V. Übergangs- und Schlussbestimmungen
@@ -262,19 +261,18 @@ angemeldet haben, legen die Prüfung nach neuem Recht ab.
 
 § 17
 
-2. Abänderung des Prüfungsreglements für Notare 3
+2. Abänderung des Prüfungsreglements für Notare 5
 
 § 1 Abs. 2
 Die Präsidentin oder der Präsident der Prüfungskommission nimmt die Anmeldungen für die Prüfung entgegen, bestimmt den Referenten für die schriftliche
 Prüfung und verteilt die Fächer der Prüfung auf die Mitglieder der Kommission.
-
 § 18
 
 3. Aufhebung bisherigen Rechts und Inkrafttreten
 
 Dieses Reglement tritt mit der Aufhebung des Reglements für die Erteilung
-und den Entzug des Rechtsanwaltspatentes vom 28. Oktober 1952 4 durch den
-Kantonsrat in Kraft. 5
+und den Entzug des Rechtsanwaltspatentes vom 28. Oktober 1952 6 durch den
+Kantonsrat in Kraft. 7
 2
 Mit dem Inkrafttreten des Reglements wird der Beschluss über die Gebühren
 für die Anwaltsprüfung vom 18. März 1977 aufgehoben.
@@ -285,17 +283,23 @@ die Gesetzsammlung aufgenommen.
 
 1
 
-Abl 2003 202 mit Änderungen vom 16. Dezember 2013 (GGE 2013 3).
+Abl 2003 202 mit Änderungen vom 16. Dezember 2013 (Abl 2014 82) und vom 29. November
+2014 (GS 24-22).
+2
 SRSZ 280.110.
 3
-SRSZ 213.511.
+Abs. 1 in der Fassung vom 29. November 2014.
 4
-GS 13-415.
+Fassung vom 29. November 2014.
 5
+SRSZ 213.511.
+6
+GS 13-415.
+7
 In Kraft getreten am 5. Februar 2003; Änderungen vom 16. Dezember 2013 am 1. Januar
-2014 (Abl 2014 82) in Kraft getreten.
-2
+2014 (Abl 2014 82) und vom 29. November 2014 am 1. Januar 2015 (Abl 2014 2696) in Kraft
+getreten.
 
-SRSZ 1.2.2014
+SRSZ 1.1.2015
 
 5
