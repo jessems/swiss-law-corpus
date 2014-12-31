@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "673.325"
 title: "Allgemeine Versicherungsbedingungen für die Gebäudewasserversicherung"
 lang: "de"
-version: "2014-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/673.325/versions/1873/show_as_json"
+version: "2015-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/673.325/versions/1999/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1575"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Allgemeine Versicherungsbedingungen für die Gebäudewasserversicherung
 
 (AVB Gebäudewasser)
 
-Vom 27.04.2012 (Stand 01.01.2014)
+Vom 27.04.2012 (Stand 01.01.2015)
 
 Der Verwaltungsrat der Aargauischen Gebäudeversicherung,
 
-gestützt auf § 36 Abs. 3 des Gesetzes über die Gebäudeversicherung (Gebäudeversicherungsgesetz, GebVG) vom 19. September 2006[^1],
+gestützt auf die §§ 34 und 36 Abs. 3 des Gesetzes über die Gebäudeversicherung (Gebäudeversicherungsgesetz, GebVG) vom 19. September 2006[^1], \*
 
 beschliesst:
 
@@ -57,10 +57,10 @@ beschliesst:
 
 <sup>1</sup> Es kann eine Zusatzversicherung mit folgendem Leistungsumfang abgeschlossen werden:
 
-- a) Erhöhung der in § 3 lit. a vorgesehenen Entschädigung auf insgesamt höchstens Fr. 20'000.–,
-- b) Kosten für ein Wasserleitungsprovisorium, soweit dieses im Zusammenhang mit einem versicherten Schaden notwendig wird, bis höchstens Fr. 1'000.–,
+- a) \* Erhöhung der in § 3 Abs. 1 lit. a vorgesehenen Entschädigung auf maximal den für das versicherte Gebäude festgelegten Versicherungswert,
+- b) \* Kosten für ein Wasserleitungsprovisorium, soweit dieses im Zusammenhang mit einem versicherten Schaden notwendig wird, bis höchstens Fr. 3'000.–,
 - c) Kosten für die Reparatur der beschädigten und das Spülen flüssigkeitsführender Leitungen, soweit im Zusammenhang mit einem versicherten Schaden notwendig, bis höchstens Fr. 500.–,
-- d) Kosten bis höchstens Fr. 2'000.– für die zweckmässige Suche nach der Ursache eines versicherten Schadens, wenn dieser nicht im Zusammenhang mit einem Leitungsbruch steht,
+- d) \* Kosten bis höchstens Fr. 3'000.– für die zweckmässige Suche nach der Ursache eines versicherten Schadens, wenn dieser nicht im Zusammenhang mit einem Leitungsbruch steht,
 - e) Schäden an dem in der Police bezeichneten Gebäude durch
   -  Wasser, das aus im Freien aufgestellten Bade- und Planschbecken ausgelaufen ist,
   -  Kondenswasser, das aus Kühlanlagen (z.B. Gefrierschränken und Gefriertruhen, Klimaanlagen) ausgelaufen ist. Nicht versichert sind Schäden an den Kühlanlagen selbst,
@@ -71,7 +71,7 @@ beschliesst:
 <sup>1</sup> Von der Gebäudewasserversicherung ausgeschlossen sind:
 
 - a) Schäden, die durch Bodensenkung, schlechten Baugrund oder im Wesentlichen durch fehlerhafte Konstruktion oder mangelhaften Unterhalt verursacht werden,
-- b) Kosten für die Behebung der Schadenursache, z.B. Reinigung, Ersatz oder Reparatur der schadenverursachenden Leitungen, Anlagen, Einrichtungen und Apparate, ausgenommen bei Frostschäden,
+- b) \* Kosten für die Behebung der Schadenursache, zum Beispiel Reinigung, Ersatz oder Reparatur der schadenverursachenden Gebäudebestandteile, ausgenommen bei Frostschäden,
 - c) Unterhalts- und Schadenverhütungskosten,
 - d) Schäden durch Grund-, Regen-, Schnee-, Schmelzwasser an der Hausfassade (Aussenmauern samt Isolation) und am Dach (an der tragenden Konstruktion, dem Dachbelag und der Isolation) sowie Schäden infolge Eindringens von Wasser durch Hausfassaden, offene Fenster, Türen, Oberlichter und durch Öffnungen im Dach bei Neubauten, Umbauarbeiten und anderen Arbeiten,
 - e) Kosten für das Auftauen und Reparieren von Dachrinnen und Aussenablaufrohren sowie für das Wegräumen von Schnee und Eis,
@@ -152,6 +152,20 @@ beschliesst:
 
 <sup>3</sup> Die Prämie wird mit Versicherungsbeginn, die wiederkehrende Jahresprämie mit Beginn des Kalenderjahres fällig und ist an dem in der Rechnung bezeichneten Datum zahlbar.
 
+###### § 15a \* Schadenfreiheitsrabatt
+
+<sup>1</sup> Die AGV gewährt auf der Prämie für die ordentliche Versicherung einen Rabatt von 15 %, sofern sie in den vorangegangenen drei Jahren keine Entschädigung leisten musste. Die Beobachtungsperiode endet am 1. Oktober.
+
+<sup>2</sup> Wird der AGV ein Schadenfall gemeldet, entfällt der Rabatt.
+
+<sup>3</sup> Der Rabatt wird nach drei aufeinanderfolgenden Versicherungsjahren, in denen die AGV keine Entschädigungen leisten musste, erneut gewährt.
+
+<sup>4</sup> Musste die AGV keine Entschädigung leisten oder vergütet die Versicherungsnehmerin beziehungsweise der Versicherungsnehmer der AGV innert 30 Tagen, nachdem sie beziehungsweise er von der Erledigung Kenntnis erhalten hat, alle von der AGV dafür geleisteten Entschädigungen zurück, so wird der Rabatt weiterhin gewährt.
+
+###### § 15b \* Überschussbeteiligung
+
+<sup>1</sup> Die AGV kann den Versicherten bei einem guten Geschäftsgang auf der nachfolgenden Jahresprämie eine Überschussbeteiligung ausrichten.
+
 ###### § 16 Einstellung der Leistungspflicht
 
 <sup>1</sup> Versicherte, die ihrer Zahlungspflicht nicht innert 30 Tagen nachkommen, werden unter Androhung der Säumnisfolgen schriftlich aufgefordert, innert 14 Tagen Zahlung zu leisten. Bleibt die Mahnung ohne Erfolg, ruht die Leistungspflicht der AGV vom Ablauf der Mahnfrist an bis zur vollständigen Zahlung der Prämien und Kosten (Deckungsunterbruch).
@@ -219,12 +233,26 @@ Troglia
 | 16.08.2013 | 01.01.2014 | § 20 Abs. 1 | geändert | 2013/6-09 |
 | 16.08.2013 | 01.01.2014 | § 20 Abs. 2 | geändert | 2013/6-09 |
 | 16.08.2013 | 01.01.2014 | § 21 | aufgehoben | 2013/6-09 |
+| 24.06.2014 | 01.01.2015 | Ingress | geändert | 2014/4-04 |
+| 24.06.2014 | 01.01.2015 | § 4 Abs. 1, lit. a) | geändert | 2014/4-04 |
+| 24.06.2014 | 01.01.2015 | § 4 Abs. 1, lit. b) | geändert | 2014/4-04 |
+| 24.06.2014 | 01.01.2015 | § 4 Abs. 1, lit. d) | geändert | 2014/4-04 |
+| 24.06.2014 | 01.01.2015 | § 5 Abs. 1, lit. b) | geändert | 2014/4-04 |
+| 24.06.2014 | 01.01.2015 | § 15a | eingefügt | 2014/4-04 |
+| 24.06.2014 | 01.01.2015 | § 15b | eingefügt | 2014/4-04 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 27.04.2012 | 01.07.2012 | Erstfassung | 2012/3-12 |
+| Ingress | 24.06.2014 | 01.01.2015 | geändert | 2014/4-04 |
+| § 4 Abs. 1, lit. a) | 24.06.2014 | 01.01.2015 | geändert | 2014/4-04 |
+| § 4 Abs. 1, lit. b) | 24.06.2014 | 01.01.2015 | geändert | 2014/4-04 |
+| § 4 Abs. 1, lit. d) | 24.06.2014 | 01.01.2015 | geändert | 2014/4-04 |
+| § 5 Abs. 1, lit. b) | 24.06.2014 | 01.01.2015 | geändert | 2014/4-04 |
+| § 15a | 24.06.2014 | 01.01.2015 | eingefügt | 2014/4-04 |
+| § 15b | 24.06.2014 | 01.01.2015 | eingefügt | 2014/4-04 |
 | § 20 | 16.08.2013 | 01.01.2014 | Titel geändert | 2013/6-09 |
 | § 20 Abs. 1 | 16.08.2013 | 01.01.2014 | geändert | 2013/6-09 |
 | § 20 Abs. 2 | 16.08.2013 | 01.01.2014 | geändert | 2013/6-09 |
