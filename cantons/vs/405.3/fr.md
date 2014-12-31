@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "405.3"
 title: "Gesetz über die Besoldung des Personals der obligatorischen Schulzeit und der allgemeinen Mittelschule und Berufsfachschule"
 lang: "fr"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/94886/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/94889/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18796"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 Loi
 sur le traitement du personnel de la scolarité
 obligatoire et de l'enseignement secondaire du
-deuxième degré général et professionnel
+deuxième degré général et professionnel (LTSO)
 du 14 septembre 2011
 Le Grand Conseil du canton du Valais
 vu les articles 31 alinéa 1 chiffre 1 et 42 alinéa 1 de la Constitution cantonale;
@@ -362,8 +362,8 @@ Enseignement de l’école enfantine et primaire
 Art. 29
 Nombre de périodes d’enseignement
 1
-En principe, le temps d’enseignement face aux élèves correspond à 30
-périodes/semaine.
+En principe, le temps d’enseignement face aux élèves correspond à 33
+périodes/semaine.1
 2
 Les enseignants, dont l’horaire hebdomadaire des élèves est inférieur au leur
 (école enfantine, 1-2 primaire), sont tenus de remplir les activités
@@ -571,8 +571,7 @@ Dispositions transitoires
 1
 La présente loi entre en vigueur au début de l’année scolaire 2012-2013.
 2
-L’article 29 alinéa 1 entre en vigueur en même temps que la loi sur
-l’enseignement primaire.
+Abrogé.1
 3
 L’entrée en vigueur des articles 32 et 34 est fixée au plus tard pour le début
 de l’année scolaire 2015-2016.
@@ -583,10 +582,32 @@ Ainsi adopté en deuxième lecture en séance du Grand Conseil, à Sion, le 14
 septembre 2011.
 Le président du Grand Conseil: Jean-Albert Ferrez
 Le chef du Service parlementaire: Claude Bumann
+Intitulé et modifications
+
+Publication
+
+Loi sur le traitement du personnel de la
+scolarité obligatoire et de l'enseignement
+secondaire du deuxième degré général et
+professionnel du 14 septembre 2011
+1
+Modification du 16 décembre 2014 (Décret
+BO No 4/2015; BO
+concernant l'application des dispositions sur le No 18/2015; BO No
+frein aux dépenses et à l'endettement dans le
+50/2015
+cadre du budget 2015, ch. 2)
+
+Entrée en
+vigueur
+01.09.2012
+
+01.01.2015
 
 405.3
 - 11 -
 
+Annexe
 Annexe:
 Niveau
 
