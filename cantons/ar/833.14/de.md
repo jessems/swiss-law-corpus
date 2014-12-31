@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "833.14"
 title: "Gesetz über die Einführung des Bundesgesetzes über die Krankenversicherung"
 lang: "de"
-version: "2011-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/833.14/versions/225/show_as_json"
+version: "2015-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/833.14/versions/866/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1819"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Einführung des Bundesgesetzes über die Krankenversicherung
 
 (EG zum KVG)
 
-vom 14.09.2009 (Stand 01.01.2011)
+vom 14.09.2009 (Stand 01.01.2015)
 
 Der Kantonsrat von Appenzell Ausserrhoden,
 
@@ -119,7 +119,7 @@ beschliesst:
 
 <sup>1</sup> Die Prämienverbilligung soll Versicherte in bescheidenen wirtschaftlichen Verhältnissen, insbesondere Familien, Alleinerziehende, junge Erwachsene in Ausbildung sowie AHV-Bezügerinnen und -Bezüger, finanziell entlasten.
 
-<sup>2</sup> Bis zur Obergrenze von steuerbarem Einkommen oder Vermögen besteht der Anspruch auf vollständige Prämienverbilligung für Kinder und junge Erwachsene in Ausbildung, für deren Unterhalt die steuerpflichtige Person zur Hauptsache aufkommt.
+<sup>2</sup> Bis zur Obergrenze von steuerbarem Einkommen oder Vermögen besteht der Anspruch auf eine Prämienverbilligung von 75 % für Kinder und junge Erwachsene in Ausbildung, für deren Unterhalt die steuerpflichtige Person zur Hauptsache aufkommt. \*
 
 ###### Art. 12 Obergrenzen der Bezugsberechtigung
 
@@ -295,12 +295,14 @@ Lf. Nr. / Abl. 1126
 | 14.09.2009 | 01.01.2010 | Erlass | Erstfassung | 1126 |
 | 13.09.2010 | 01.01.2011 | Art. 27 Abs. 2 | geändert | 1173 / 2010, S. 1124 |
 | 13.09.2010 | 01.01.2011 | Art. 27 Abs. 3 | geändert | 1173 / 2010, S. 1124 |
+| 16.06.2014 | 01.01.2015 | Art. 11 Abs. 2 | geändert | 1266 / 2014, S. 688 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 14.09.2009 | 01.01.2010 | Erstfassung | 1126 |
+| Art. 11 Abs. 2 | 16.06.2014 | 01.01.2015 | geändert | 1266 / 2014, S. 688 |
 | Art. 27 Abs. 2 | 13.09.2010 | 01.01.2011 | geändert | 1173 / 2010, S. 1124 |
 | Art. 27 Abs. 3 | 13.09.2010 | 01.01.2011 | geändert | 1173 / 2010, S. 1124 |
 
