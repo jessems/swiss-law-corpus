@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "601.3"
 title: "Loi sur le contrôle des finances"
 lang: "fr"
-version: "2013-05-28"
-source: "https://www.lexfind.ch/tolv/63102/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/63105/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12006"
 format: "pdf"
 ---
@@ -18,7 +18,8 @@ Loi
 sur le contrôle des finances (LCCF)
 
 Etat au
-28 mai 2013
+er
+1 janvier 2015
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu les articles 69 et 77 de la Constitution de la République et Canton de
@@ -110,8 +111,9 @@ réviseur externe doit être agréé au sens des dispositions de la loi sur la
 surveillance de la révision. Il peut s'agir d'une société fiduciaire.
 3
 
-Le réviseur mandaté informe le Conseil d'Etat et la commission des finances
-du Grand Conseil des résultats de ses activités.
+Le réviseur mandaté informe le Conseil d'Etat ainsi que la commission de
+gestion et la commission des finances du Grand Conseil des résultats de ses
+activités.
 
 TITRE III
 Budget et émoluments
@@ -164,15 +166,18 @@ c) les structures dépourvues de la personnalité juridique dépendant de l'Etat
 
 Sur décision du Conseil d'Etat, l'activité du CCF peut en outre s'exercer
 notamment sur:
-a) les établissements cantonaux de droit public dotés de la personnalité
-juridique;
+
 2)
 
 2
 
 Teneur selon L du 30 octobre 2012 (RSN 151.10; FO 2012 N° 45) avec effet au 28 mai 2013
+er
+et L du 20 janvier 2015 (FO 2015 N° 5) avec effet rétroactif au 1 janvier 2015
 
 601.3
+a) les établissements cantonaux de droit public dotés de la personnalité
+juridique;
 b) les personnes morales et autres organismes de droit privé dans lesquels
 l'Etat détient une participation majoritaire;
 c) les structures et les personnes privées bénéficiant de subventions
@@ -183,13 +188,14 @@ f) les organismes intercantonaux et interrégionaux.
 Tâches
 essentielles
 
-Art. 13
+Art. 133)
 
 1
 
 Le CCF a pour tâches essentielles:
 
-a) de vérifier la tenue régulière et le bouclement des comptes de l'Etat;
+a) de vérifier la conformité aux exigences légales de la comptabilité et des
+comptes annuels de l'Etat;
 b) de contrôler la gestion financière des comptes des unités administratives
 (révision des services et offices);
 c) de contrôler les activités d'investissement de l'Etat;
@@ -199,7 +205,6 @@ comptable;
 f) de procéder à la révision des comptes annuels des entités prévues à
 l'article 12, alinéa 2;
 g) de remplir les mandats de contrôle attribués par la Confédération.
-
 Surveillance en
 dehors de
 l'administration
@@ -224,19 +229,25 @@ Si une entité mentionnée à l'alinéa 3 refuse le contrôle, le CCF en informe
 Conseil d'Etat, qui prend les mesures appropriées.
 Mandats spéciaux
 
-Art. 153) 1Le CCF peut assumer des mandats spéciaux sur demande du
-Conseil d'Etat, de la commission des finances du Grand Conseil, du Conseil de
-la magistrature ou de toute autre entité habilitée à le faire.
+Art. 154) 1Le CCF peut assumer des mandats spéciaux sur demande du
+Conseil d'Etat, de la commission de gestion ou de la commission des finances
+du Grand Conseil, du Conseil de la magistrature ou de toute autre entité
+habilitée à le faire.
 2
 
 Dans le cadre de son indépendance, le CCF peut refuser les mandats de
 contrôle spéciaux qui lui sont proposés, notamment s'ils n'entrent pas dans
 son domaine de compétence ou s'ils empêchent la réalisation des tâches
 essentielles définies à l'article 13.
-
 3)
+4)
 
+er
+
+Teneur selon L du 24 juin 2014 (RSN 601; FO 2014 N° 28) avec effet au 1 janvier 2015
 Teneur selon L du 30 octobre 2012 (RSN 151.10; FO 2012 N° 45) avec effet au 28 mai 2013
+er
+et L du 20 janvier 2015 (FO 2015 N° 5) avec effet rétroactif au 1 janvier 2015
 
 3
 
@@ -271,7 +282,7 @@ sont eux-mêmes tenus au secret. Il en est de même pour les mandataires (art.
 10) auxquels recourt le CCF.
 Communication
 
-Art. 184) 1Le secrétariat général du Grand Conseil remet au CCF tout acte du
+Art. 185) 1Le secrétariat général du Grand Conseil remet au CCF tout acte du
 Grand Conseil ayant une portée financière.
 2
 
@@ -290,16 +301,17 @@ régulièrement le chef ou la cheffe du CCF pour un échange de vues.
 Relations avec le
 Grand Conseil
 
-Art. 205) En cas de besoin, les organes du Grand Conseil s'adressent au CCF
-par la commission des finances. Cette dernière entretient des contacts
-réguliers avec le CCF.
+Art. 206) En cas de besoin, les organes du Grand Conseil s'adressent au
+CCF par la commission de gestion ou par la commission des finances. Ces
+dernières entretiennent des contacts réguliers avec le CCF.
 
 TITRE VII
 Rapports
 Rapports de
-contrôle
+contrôle d'audit
+interne
 
-Art. 21 1Le CCF consigne le résultat de ses investigations dans un rapport
+Art. 217) 1Le CCF consigne le résultat de ses investigations dans un rapport
 qu'il adresse aux membres du Conseil d'Etat, au chancelier d'Etat et à l'organe
 contrôlé, ainsi qu'aux services centraux de l'administration cantonale s'ils sont
 concernés par une partie des observations émises.
@@ -312,56 +324,67 @@ délai pour y remédier; il peut formuler des propositions.
 Le CCF invite les organes contrôlés à prendre position, dans un délai
 déterminé, sur les observations et les recommandations émises dans ses
 rapports. Si l'organe contrôlé ne se prononce pas dans le délai fixé, ou s'il ne
-donne pas suite aux recommandations émises, le CCF soumet le cas, avec
-ses propositions, au chef ou à la cheffe du département intéressé et au
-président ou à la présidente du Conseil d'Etat.
-4)
 5)
+6)
+
+7)
 
 4
 
 Teneur selon L du 30 octobre 2012 (RSN 151.10; FO 2012 N° 45) avec effet au 28 mai 2013
 Teneur selon L du 30 octobre 2012 (RSN 151.10; FO 2012 N° 45) avec effet au 28 mai 2013
+er
+et L du 20 janvier 2015 (FO 2015 N° 5) avec effet rétroactif au 1 janvier 2015
+er
+Teneur selon L du 24 juin 2014 (RSN 601; FO 2014 N° 28) avec effet au 1 janvier 2015
 
 601.3
+donne pas suite aux recommandations émises, le CCF soumet le cas, avec
+ses propositions, au chef ou à la cheffe du département intéressé et au
+président ou à la présidente du Conseil d'Etat.
 4
 
 En cas de divergence, le chef ou la cheffe du département intéressé ou le
 président ou la présidente du Conseil d'Etat saisit le Conseil d'Etat qui statue
 définitivement.
+Rapport d'audit sur Art. 21a8) 1Le CCF établit un rapport succinct sur les comptes annuels de
+les comptes
+l'Etat et l'adresse au Grand Conseil.
+annuels de l'Etat
+2
+
+Il établit un rapport détaillé sur les comptes annuels de l'Etat et l'adresse aux
+membres du Conseil d'Etat, à la chancelière ou au chancelier d'Etat, à la
+commission des finances du Grand Conseil, au service financier ainsi qu'aux
+autres services centraux de l'administration cantonale s'ils sont concernés par
+une partie des observations émises. L'article 21, alinéas 2 à 4, est applicable
+par analogie.
 Découverte
 d'irrégularités
 
-Art. 226) 1S'il découvre des irrégularités, le CCF prend immédiatement les
-mesures conservatoires nécessaires et avise sans tarder le chef ou la cheffe
-du département intéressé, le Conseil d'Etat et le bureau de la commission des
-finances du Grand Conseil.
+Art. 229) 1S'il découvre des irrégularités propres à entraîner le dépôt de
+mesures conservatoires, le CCF prend immédiatement toutes les mesures
+nécessaires et avise sans tarder le chef ou la cheffe du département intéressé,
+le Conseil d'Etat et les bureaux de la commission des finances et de la
+commission de gestion du Grand Conseil.
 2
 
 Le CCF signale au ministère public les infractions qui se poursuivent d'office
 et dont il a connaissance dans le cadre de ses activités.
-1
-
-Rapport de gestion Art. 237)
+Rapport de gestion Art. 2310) 1Le CCF présente au Conseil d'Etat un rapport annuel de gestion.
 et d'activité
-
-Le CCF présente au Conseil d'Etat un rapport annuel de gestion.
 Ce rapport est communiqué au Grand Conseil.
 2
 
 Le CCF établit en outre un rapport annuel d'activité, qui est communiqué à
-chaque membre du Conseil d'Etat, au chancelier d'Etat et à la commission des
-finances du Grand Conseil.
+chaque membre du Conseil d'Etat, au chancelier d'Etat, à la commission de
+gestion et à la commission des finances du Grand Conseil.
 Consultation et
 publicité des
 documents
 
-Art. 24
-
-1
-
-Les rapports cités à l'article 23 sont publics.
-
+Art. 2411) 1Les rapports cités à l'article 21a, alinéa 1, et à l'article 23, alinéa 1,
+sont publics.
 2
 
 Les autres documents remis au CCF ou émanant de celui-ci ne sont pas
@@ -374,13 +397,33 @@ l'un de ses rapports public. Le CCF peut également décider d'un accès limité
 ou assorti de charges comme le prévoit la loi sur la transparence aux articles
 24 et 25.
 
+8)
+
+er
+
+Introduit par L du 24 juin 2014 (RSN 601; FO 2014 N° 28) avec effet au 1 janvier 2015
+Teneur selon L du 30 octobre 2012 (RSN 151.10; FO 2012 N° 45) avec effet au 28 mai 2013
+er
+et L du 20 janvier 2015 (FO 2015 N° 5) avec effet rétroactif au 1 janvier 2015
+10)
+Teneur selon L du 30 octobre 2012 (RSN 151.10; FO 2012 N° 45) avec effet au 28 mai 2013
+er
+et L du 20 janvier 2015 (FO 2015 N° 5) avec effet rétroactif au 1 janvier 2015
+11)
+er
+Teneur selon L du 24 juin 2014 (RSN 601; FO 2014 N° 28) avec effet au 1 janvier 2015
+9)
+
+5
+
+601.3
 TITRE VIII
 Dispositions finales
 Modification du
 droit en vigueur
 
 Art. 25 Les modifications du droit en vigueur figurent en annexe.
-Art. 268)
+Art. 2612)
 
 Entrée en vigueur
 
@@ -399,17 +442,15 @@ Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 Il pourvoit, s'il y a lieu, à sa promulgation et à son exécution.
 
 Loi promulguée par le Conseil d’Etat le 4 décembre 2006.
-L’entrée en vigueur est fixée avec effet au 1 er janvier 2007.
+L’entrée en vigueur est fixée avec effet au 1er janvier 2007.
 
-6)
-7)
-8)
+12)
 
-Teneur selon L du 30 octobre 2012 (RSN 151.10; FO 2012 N° 45) avec effet au 28 mai 2013
-Teneur selon L du 30 octobre 2012 (RSN 151.10; FO 2012 N° 45) avec effet au 28 mai 2013
-Abrogé par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
+6
 
-5
+er
+
+Abrogé par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
 
 601.3
 Annexe
@@ -417,33 +458,33 @@ Annexe
 
 Modification du droit en vigueur
 Le droit en vigueur est modifié comme suit:
-1. Loi sur les finances, du 21 octobre 19809)
+1. Loi sur les finances, du 21 octobre 198013)
 Art. 48 à 57
 Abrogés
 2. Le terme "inspection des finances" est remplacé par celui de "contrôle
 cantonal des finances" dans les textes suivants:
-a) article 33, alinéa 2, de la loi sur la viticulture (LVit), du 30 juin 1976 10);
+a) article 33, alinéa 2, de la loi sur la viticulture (LVit), du 30 juin 197614);
 b) chiffre 3 de l'annexe intitulée "Liste des fonctions de l'administration
 cantonale incompatibles avec le mandat de député au Grand Conseil" à
-la loi sur les droits politiques (LDP), du 17 octobre 1984 11);
+la loi sur les droits politiques (LDP), du 17 octobre 198415);
 c) article 7, alinéa 1, lettre b, de la loi sur la haute surveillance de la gestion
 du Tribunal cantonal et l'exercice des autres compétences du Grand
 Conseil en matière judiciaire (loi sur la haute surveillance, LHS), du 27
-janvier 200412);
+janvier 200416);
 d) article 38, alinéa 2, du décret portant adhésion du canton de Neuchâtel à
 la convention visant à la création de la Haute école ARC NeuchâtelBerne-Jura et portant abrogation des dispositions légales relatives à la
-Haute école neuchâteloise (HEN), du 28 janvier 200413).
+Haute école neuchâteloise (HEN), du 28 janvier 200417).
 
-9)
+13)
 
 RSN 601
 RSN 916.120
-11)
+15)
 RSN 141
-12)
+16)
 RSN 151.110
-13)
+17)
 RSN 416.67
-10)
+14)
 
-6
+7
