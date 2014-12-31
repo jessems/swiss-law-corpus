@@ -4,8 +4,8 @@ sr: "916.140"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/833"
 title: "Ordonnance du 14 novembre 2007 sur la viticulture et l'importation de vin (Ordonnance sur le vin)"
 lang: "fr"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/833/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-833-20140101-fr-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/833/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-833-20150101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur la viticulture et l’importation de vin
 916.140
 
 (Ordonnance sur le vin)
-du 14 novembre 2007 (Etat le 1er janvier 2014)
+du 14 novembre 2007 (Etat le 1er janvier 2015)
 
 Le Conseil fédéral suisse,
 vu les art. 60, al. 4, 63, al 2, 4 et 5, 64, al. 1, 2 et 4, 170, al. 3, et 177 de la loi du
@@ -71,10 +71,6 @@ e.
 
 des conditions hydrologiques du sol;
 
-f.
-
-de l’importance de la surface au regard de la protection de la nature.
-
 RO 2007 6267
 1
 RS 910.1
@@ -86,10 +82,14 @@ RS 0.916.026.81
 1
 
 916.140
+f.
 
 Production agricole
 
+de l’importance de la surface au regard de la protection de la nature.
+
 3 Pour les nouvelles plantations non destinées à la production vinicole, le canton
+
 peut remplacer le régime de l’autorisation par la notification obligatoire.
 4 Aucune
 
@@ -195,8 +195,9 @@ sur lesquelles la production vinicole professionnelle a été légalement pratiq
 
 c.
 
-pour lesquelles l’Office fédéral de l’agriculture (OFAG4) a délivré l’autorisation de planter avant 1999 et qui ont été plantées en vignes dans un délai de
-dix ans au maximum après l’octroi de ladite autorisation.
+pour lesquelles lesquelles l’Office fédéral de l’agriculture (OFAG4) a délivré
+l’autorisation de planter avant 1999 et qui ont été plantées en vignes dans un
+délai de dix ans au maximum après l’octroi de ladite autorisation.
 
 2 Si l’exploitation d’une surface viticole est interrompue durant plus de dix ans,
 
@@ -422,13 +423,13 @@ kg/m2
 
 Région Suisse romande
 
-1,3
+1,4
 
 1,2
 
 Région Suisse allemande
 
-1,3
+1,4
 
 1,2
 
@@ -448,8 +449,8 @@ Introduit par le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er août 2
 (RO 2010 733).
 Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er août 2010
 (RO 2010 733).
-Nouvelle teneur selon le ch. I de l’O du 15 mai 2013, en vigueur du 1er juin 2013 au
-31 déc. 2014 (RO 2013 1461).
+Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er août 2010
+(RO 2010 733).
 
 5
 
@@ -1661,8 +1662,13 @@ Nouvelle teneur selon le ch. II de l’O du 4 nov. 2009, en vigueur depuis le 1e
 
 916.140
 
+20
+
 Production agricole
 
+O sur le vin
+
+916.140
 Annexe 334
 (art. 23, al. 1, let. b)
 
@@ -1681,25 +1687,20 @@ Païen ou Heida (VS)
 
 34
 
-20
-
 Nouvelle teneur selon le ch. II de l’O du 4 nov. 2009, en vigueur depuis le 1er août 2010
 (RO 2010 733).
-
-O sur le vin
-
-916.140
-Annexe 435
-
-35
-
-Abrogée par le ch. II al. 1 de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 3965).
 
 21
 
 916.140
 
+Production agricole
+
+Annexe 435
+
+35
+
 22
 
-Production agricole
+Abrogée par le ch. II al. 1 de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 3965).
