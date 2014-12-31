@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "622.1"
 title: "Gesetz über den Bau und Unterhalt der Strassen"
 lang: "de"
-version: "2014-10-01"
-source: "https://www.lexfind.ch/tolv/65155/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/65158/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12603"
 format: "pdf"
 ---
@@ -323,18 +323,18 @@ Kantonsstrassen zusätzliche Gemeindestrassen zu planen und zu erstellen.
 
 Art. 21
 
-2. Verkehrsrichtpläne 21
+2. Verkehrsrichtpläne 31
 
 Der Kanton und die Gemeinden haben Verkehrsrichtpläne zu erlassen. Das Verfahren, der Inhalt und die Wirkung
-richten sich nach den Bestimmungen der Baugesetzgebung 7 .
+richten sich nach den Bestimmungen der Planungs- und Baugesetzgebung 7 .
 Art. 22
 
-... 21
+… 21
 
-Art. 22a –22c
+Art. 22a–22c
 Art. 22d
 
-... 21
+… 21
 
 3. Projektierung 16
 a) Aufgabe
@@ -410,7 +410,7 @@ Art. 27
 
 Ausarbeitung der Ausführungsprojekte
 
-1 Sobald ein generelles Projekt gemäss Art. 22d–Art. 22f rechtskräftig geworden ist, hat das Strassenbauorgan das
+1 Sobald ein generelles Projekt gemäss Art. 22d–22f rechtskräftig geworden ist, hat das Strassenbauorgan das
 Ausführungsprojekt auszuarbeiten.
 2 Dieses gibt Aufschluss über Art, Umfang und Lage des Werkes, die Einzelheiten seiner bautechnischen Gestaltung
 und die Baulinien.
@@ -427,9 +427,9 @@ a) Festlegung
 1 In den Ausführungsprojekten sind beidseitig der projektierten Strasse Baulinien festzulegen.
 2 Bei ihrer Bemessung ist namentlich auf die Anforderungen der Verkehrssicherheit und der Wohnhygiene sowie auf
 die Bedürfnisse eines allfälligen künftigen Ausbaus der Strasse Rücksicht zu nehmen.
-3 Die Strassenabstände gemäss Baugesetz 7 können durch den Gemeinderat mit Zustimmung der zuständigen
+3 Die Strassenabstände nach der Planungs- und Baugesetzgebung 7 können durch den Gemeinderat, bei
 
-Direktion:
+Kantonsstrassen mit Genehmigung der Direktion:
 1.
 
 herabgesetzt oder aufgehoben werden, wenn es zum Schutze bestehender oder für die planerische Gestaltung
@@ -438,11 +438,11 @@ neuer Ortskerne erforderlich ist;
 2.
 
 im Rahmen von Gestaltungsplänen herabgesetzt werden, sofern es die Gestaltung erfordert und die
-Verkehrssicherheit nicht beeinträchtigt wird;
+Verkehrssicherheit und die Verkehrsentwicklung nicht beeinträchtigt werden;
 
 3.
 
-herabgesetzt werden, wenn die Verkehrssicherheit nicht beeinträchtigt wird. 21
+herabgesetzt werden, wenn die Verkehrssicherheit und die Verkehrsentwicklung nicht beeinträchtigt werden. 31
 4 Bei der Festlegung oder Abänderung der Baulinien ist das Verfahren gemäss Art. 31 zu beobachten.
 
 Art. 29
@@ -466,34 +466,34 @@ enthalten sowie die Verleihungsgebühren festlegen.
 
 Art. 31
 
-Einspracheverfahren
+Einwendungsverfahren 31
 
 1 Das Strassenbauorgan legt das Ausführungsprojekt in den Gemeinden öffentlich auf; die durch den Strassenbau
 bedingten Veränderungen im Gelände sind durch Aussteckungen kenntlich zu machen.
-2 Binnen der Auflagefrist von 30 Tagen können bei Ausführungsprojekten für Kantonsstrassen beim Kanton und bei
+2 Während der Auflagefrist von 30 Tagen kann bei Ausführungsprojekten für Kantonsstrassen beim Kanton und bei
 solchen für Gemeindestrassen, öffentliche Strassen privater Eigentümer und Privatstrassen bei der Gemeinde
-Einsprachen gegen das Ausführungsprojekt oder die darin enthaltenen Baulinien erhoben werden.
-3 Einspracheberechtigt sind Personen, die vom Ausführungsprojekt oder von den Baulinien in ihren Rechten oder
+Einwendung gegen das Ausführungsprojekt oder die darin enthaltenen Baulinien erhoben werden.
+3 Einwendungsberechtigt sind Personen, die vom Ausführungsprojekt oder von den Baulinien in ihren Rechten oder
 rechtlich geschützten Interessen mittelbar oder unmittelbar beeinträchtigt werden.
-4 Über die Einsprachen entscheidet der Regierungsrat beziehungsweise der Gemeinderat.
+4 Über die Einwendungen entscheidet der Regierungsrat beziehungsweise der Gemeinderat.
 
 Art. 32
 
-Abänderung von Ausführungsprojekten
+Abänderung von Ausführungsprojekten 31
 
 1 Die Vorschriften von Art. 31 gelten sinngemäss auch für die Abänderung von Ausführungsprojekten.
 2 Auf die nochmalige öffentliche Auflage und die Veröffentlichung kann verzichtet werden, wenn den durch die
-Abänderung oder Ergänzung betroffenen Einspracheberechtigten Gelegenheit gegeben wird, in die neuen Pläne Einsicht
-zu nehmen und Einsprache zu erheben.
+Abänderung oder Ergänzung betroffenen Einwendungsberechtigten Gelegenheit gegeben wird, in die neuen Pläne
+Einsicht zu nehmen und Einwendung zu erheben.
 
 Art. 33
 
 Genehmigung der Ausführungsprojekte
 
-1 Nach Abschluss des Einspracheverfahrens sind Ausführungsprojekte für Kantonsstrassen durch den Regierungsrat,
-solche für Gemeindestrassen, öffentliche Strassen privater Eigentümer und Privatstrassen durch den Gemeinderat zu
-genehmigen.
-2 Die mit den Ausführungsprojekten genehmigten Baulinien sind in der Gemeinden öffentlich bekanntzumachen und
+1 Nach Abschluss des Einwendungsverfahrens sind Ausführungsprojekte für Kantonsstrassen durch den
+Regierungsrat, solche für Gemeindestrassen, öffentliche Strassen privater Eigentümer und Privatstrassen durch den
+Gemeinderat zu genehmigen. 31
+2 Die mit den Ausführungsprojekten genehmigten Baulinien sind in den Gemeinden öffentlich bekanntzumachen und
 die Pläne zur Einsicht offenzuhalten.
 3 Die Baulinien werden mit ihrer Veröffentlichung rechtswirksam.
 
@@ -509,9 +509,9 @@ Eigentumsbeschränkung (Art. 33 Abs. 3) massgebend.
 Kanton für Kantonsstrassen und bei der Gemeinde für Gemeindestrassen anzumelden; werden die Ansprüche ganz
 oder teilweise bestritten, so ist das durch das kantonale Enteignungsrecht 8 vorgeschriebene Verfahren einzuleiten.
 
-4 Das Recht des Betroffenen, die Übernahme des Grundstückes durch die Gemeinde zu verlangen, bleibt vorbehalten
+4 Das Recht, gestützt auf Art. 89 des Planungs- und Baugesetzes 7 die Übernahme des Grundstücks durch die
 
-(Art. 12 Baugesetz 9 ).
+Gemeinde zu verlangen, bleibt vorbehalten. 31
 2.
 
 Landerwerb
@@ -599,8 +599,7 @@ Art. 42
 
 1 Die Gemeindeversammlung beschliesst den Bau neuer und den Ausbau bestehender Gemeindestrassen; sie kann
 diese Befugnis generell oder für ein einzelnes Projekt dem Gemeinderat übertragen.
-2 Für den Beschluss bis zum Betrag von Fr. 50 000.– ist der Gemeinderat zuständig; vorbehalten bleibt dessen
-
+2 Für den Beschluss bis zum Betrag von Fr. 50'000.– ist der Gemeinderat zuständig; vorbehalten bleibt dessen
 weitergehende Finanzkompetenz nach der Gemeindeordnung. 23
 
 Art. 43
@@ -974,11 +973,11 @@ das Strassenbauorgan diese Arbeit anzuordnen.
 
 Art. 71
 
-... 18
+… 18
 
 Art. 72
 
-... 18
+… 18
 
 Art. 73
 
@@ -1176,22 +1175,21 @@ Bis zum Inkrafttreten der Gesetzgebung über das Verwaltungsgericht können Verf
 Regierungsrates beim Obergericht angefochten werden.
 Art. 88a
 
-Übergangsbestimmungen zur Änderung
-vom 11. Juni 2014 29
+Übergangsbestimmungen zur Änderung vom 11. Juni 2014 29
 
 Bei Neuanlagen und Ausbauprojekte von Strassen, für welche beim Inkrafttreten der Änderung vom 11. Juni 2014
 bereits Kredite für die Ausführung beschlossen wurden, gelten bezüglich Kostenverteilung, Finanzkompetenz und
-Referendumsrecht weiterhin die bisherigen Bestimmungen 3 .
+Referendumsrecht weiterhin die bisherigen Bestimmungen 30 .
 Art. 89
 
 Änderung bestehender Gesetze
 1. Baugesetz 13
 
-...
+…
 2. Einführungsgesetz zum Schweizerischen Zivilgesetzbuch 14
 
 Art. 90
-...
+…
 Art. 91
 
 Rechtskraft
@@ -1344,3 +1342,12 @@ Fassung gemäss Landratsbeschluss vom 1. April 2009, A 2009, 517, 1288; in Kraft
 29
 
 Fassung gemäss Landratsbeschluss vom 11. Juni 2014, A 2014, 1119, 1578; in Kraft seit 1. Oktober 2014
+
+30
+
+A 1966, 554; A 1981, 513, 517; A 1987, 692; A 1988, 994; A 1990, 838; A 1994, 675; A 1996, 569; A 1997, 539, 859; A
+2005, 117, 547; A 2005, 176, 547; A 2006, 1705; A 2007, 5, 1734; A 2008, 92; A 2009, 517, 1288
+
+31
+
+Fassung gemäss Landratsbeschluss vom 21. Mai 2014, A 2014, 874, 2227, 2228; in Kraft seit 1. Januar 2015
