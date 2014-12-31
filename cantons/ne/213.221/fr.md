@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "213.221"
 title: "Loi sur le recouvrement et l'avance des contributions d'entretien"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/61039/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/61040/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11549"
 format: "pdf"
 ---
@@ -15,12 +15,12 @@ juin
 1978
 
 Loi
-sur le recouvrement et l'avance
-des contributions d'entretien (LRACE)
+sur le recouvrement et l'avance des contributions
+d'entretien (LRACE)
 
 Etat au
 er
-1 janvier 2014
+1 janvier 2015
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu les articles 290 et 293 du code civil suisse1);
@@ -187,19 +187,34 @@ sera passible de l'amende jusqu'à 40.000 francs.
 
 La tentative et la complicité sont punissables.
 
+Répartition des
+dépenses entre
+l'Etat et les
+communes
+
+Art. 11b17) Le montant total net des avances des contributions d'entretien
+accordées est supporté à raison de 60% par l'Etat et de 40% par l'ensemble
+des communes.
+
+Répartition des
+Art. 11c18) La part incombant
+dépenses entre les fonction de la population.
+communes
+
+aux communes est répartie entre elles en
+
+Modalités
+
+Art. 11d19) Le Conseil d'Etat fixe les modalités du versement de la part des
+communes à l'Etat.
+
 E. Modification du
 droit antérieur
 
 Art. 12 La loi relative à la désignation des autorités investies du droit de
-porter plainte pour violation d'une obligation d'entretien, du 24 mai 195617), est
+porter plainte pour violation d'une obligation d'entretien, du 24 mai 195620), est
 modifiée comme il suit:
-Article premier18)
-
-F. Promulgation et Art. 13 Le Conseil d'Etat est chargé de pourvoir, s'il y a lieu, après les
-exécution
-formalités du référendum, à la promulgation et à l'exécution de la présente loi.
-
-Loi promulguée par le Conseil d'Etat le 8 août 1978.
+Article premier21)
 
 13)
 
@@ -213,9 +228,27 @@ RSN 152.130
 er
 Introduit par L du 5 novembre 2013 (FO 2013 N° 47) avec effet au 1 janvier 2014
 17)
-RSN 311.02
+er
+Introduit par L du 18 février 2014 (FO 2014 N° 11) avec effet au 1 janvier 2015
 18)
+er
+Introduit par L du 18 février 2014 (FO 2014 N° 11) avec effet au 1 janvier 2015
+19)
+er
+Introduit par L du 18 février 2014 (FO 2014 N° 11) avec effet au 1 janvier 2015
+20)
+RSN 311.02
+21)
 Texte inséré dans ladite loi
 14)
 
 3
+
+213.221
+F. Promulgation et Art. 13 Le Conseil d'Etat est chargé de pourvoir, s'il y a lieu, après les
+exécution
+formalités du référendum, à la promulgation et à l'exécution de la présente loi.
+
+Loi promulguée par le Conseil d'Etat le 8 août 1978.
+
+4
