@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "632.11"
 title: "Verordnung zum Steuergesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/106555/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/106558/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20254"
 format: "pdf"
 ---
@@ -15,11 +15,11 @@ Kanton Zug
 
 Verordnung
 zum Steuergesetz
-Vom 30. Januar 2001 (Stand 1. Januar 2013)
+Vom 30. Januar 2001 (Stand 1. Januar 2015)
 
 Der Regierungsrat des Kantons Zug,
-gestützt auf §§ 7 Abs. 4, 14 Abs. 4, 20 Abs. 1, 45 Abs. 2, 54 Abs. 4, 156,
-158 Abs. 1 und 233 des Steuergesetzes vom 25. Mai 20001),
+gestützt auf §§ 7 Abs. 4, 14 Abs. 4, 20 Abs. 2, 54 Abs. 4, 156, 158 Abs. 1
+und 233 des Steuergesetzes vom 25. Mai 20001), *
 beschliesst:
 
 1. Natürliche Personen
@@ -147,6 +147,10 @@ Steuerfreie Einkünfte
 1
 Als steuerfreie Einkünfte gelten auch Renten der Militärversicherung, die
 vor dem 1. Januar 1994 zu laufen begannen oder fällig wurden.
+2
+Der Sold der Milizfeuerwehrleute ist bis zum Betrag von jährlich 5000
+Franken steuerfrei für Dienstleistungen im Zusammenhang mit der Erfüllung der Kernaufgaben der Feuerwehr (Übungen, Pikettdienste, Kurse, Inspektionen und Ernstfalleinsätze zur Rettung, Brandbekämpfung, allgemeinen Schadenwehr, Elementarschadenbewältigung und dergleichen); ausgenommen sind Pauschalzulagen für Kader, Funktionszulagen sowie Entschädigungen für administrative Arbeiten und für Dienstleistungen, welche die
+Feuerwehr freiwillig erbringt. *
 § 10
 Berufsauslagen
 1
@@ -164,12 +168,12 @@ a) im Geschäftsjahr bestehende Verpflichtungen, deren Höhe noch unbestimmt ist
 b) Verlustrisiken, die mit Aktiven des Umlaufvermögens, insbesondere
 mit Waren und Debitoren, verbunden sind;
 c) andere unmittelbar drohende Verlustrisiken, die im Geschäftsjahr bestehen.
-2
-Bisherige Rückstellungen werden dem steuerbaren Einkommen zugerechnet, soweit sie nicht mehr begründet sind.
-
 4
 
 632.11
+2
+
+Bisherige Rückstellungen werden dem steuerbaren Einkommen zugerechnet, soweit sie nicht mehr begründet sind.
 § 13
 Liegenschaftsunterhalt
 1
@@ -481,7 +485,7 @@ d) bei Konkurseröffnung über die steuerpflichtige Person.
 Skonto
 1
 Natürliche Personen, die bis zum 31. Juli des laufenden Steuerjahres die
-ganze provisorische Jahressteuer bezahlen, erhalten einen Skonto von 2 Prozent.
+ganze provisorische Jahressteuer bezahlen, erhalten einen Skonto von 1 Prozent. *
 2
 Die Finanzdirektion kann den Skonto bei wesentlich geänderten Verhältnissen auf maximal 3 Prozent erhöhen.
 3
@@ -780,6 +784,9 @@ Beschluss
 02.10.2012
 02.10.2012
 02.10.2012
+19.08.2014
+19.08.2014
+25.11.2014
 
 Inkrafttreten
 01.01.2001
@@ -810,6 +817,9 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
+01.01.2015
+01.01.2015
+01.01.2015
 
 Element
 Erlass
@@ -840,6 +850,9 @@ Erlass
 § 19bis
 § 31bis
 § 56
+Ingress
+§ 9 Abs. 2
+§ 36 Abs. 1
 
 Änderung
 Erstfassung
@@ -870,6 +883,9 @@ aufgehoben
 eingefügt
 eingefügt
 aufgehoben
+geändert
+eingefügt
+geändert
 
 GS Fundstelle
 GS 27, 1
@@ -900,6 +916,9 @@ GS 31, 631
 GS 31, 631
 GS 31, 631
 GS 31, 631
+GS 2014/045
+GS 2014/045
+GS 2014/061
 
 19
 
@@ -908,7 +927,9 @@ GS 31, 631
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Ingress
 §2
+§ 9 Abs. 2
 § 11
 § 13 Abs. 3, a)
 § 14 Abs. 1
@@ -931,6 +952,7 @@ Erlass
 § 19bis
 § 26
 § 31bis
+§ 36 Abs. 1
 § 47bis
 § 56
 § 56
@@ -940,7 +962,9 @@ Erlass
 
 Beschluss
 30.01.2001
+19.08.2014
 28.11.2006
+19.08.2014
 28.11.2006
 01.12.2009
 02.10.2007
@@ -963,6 +987,7 @@ Beschluss
 02.10.2012
 28.11.2006
 02.10.2012
+25.11.2014
 09.12.2008
 28.11.2006
 07.12.2010
@@ -970,7 +995,9 @@ Beschluss
 
 Inkrafttreten
 01.01.2001
+01.01.2015
 01.01.2007
+01.01.2015
 01.01.2007
 01.01.2010
 01.01.2008
@@ -993,6 +1020,7 @@ Inkrafttreten
 01.01.2013
 01.01.2007
 01.01.2013
+01.01.2015
 01.01.2009
 01.01.2007
 01.01.2011
@@ -1000,7 +1028,9 @@ Inkrafttreten
 
 Änderung
 Erstfassung
+geändert
 aufgehoben
+eingefügt
 aufgehoben
 aufgehoben
 geändert
@@ -1023,6 +1053,7 @@ aufgehoben
 eingefügt
 aufgehoben
 eingefügt
+geändert
 eingefügt
 aufgehoben
 wieder in Kraft
@@ -1030,7 +1061,9 @@ aufgehoben
 
 GS Fundstelle
 GS 27, 1
+GS 2014/045
 GS 28, 869
+GS 2014/045
 GS 28, 869
 GS 30, 341
 GS 29, 349
@@ -1053,6 +1086,7 @@ GS 30, 791
 GS 31, 631
 GS 28, 869
 GS 31, 631
+GS 2014/061
 GS 29, 1029
 GS 28, 869
 GS 30, 791
