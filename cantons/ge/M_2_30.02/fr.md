@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 2 30.02"
 title: "Règlement d’application des ordonnances fédérales sur les paiements directs et les contributions à la culture des champs"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/175564/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/175565/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31436"
 format: "pdf"
 ---
@@ -39,8 +39,8 @@ c) les autorités cantonales chargées d'appliquer les législations sur la prot
 de la nature et du paysage.
 Art. 2 Experts cantonaux à la culture des champs
 1 Le département, sur préavis de la direction générale, nomme des experts cantonaux à la culture des champs (ci-après : experts cantonaux).
-2 Les experts cantonaux doivent exécuter les tâches qui leur sont confiées par la direction générale, notamment en application du règlement d'exécution de la loi visant à encourager
-l'implantation, la sauvegarde et l'entretien de surfaces de compensation écologique, du 20 février 2002, et communiquer à la direction générale tous les renseignements utiles.
+2 Les experts cantonaux doivent exécuter les tâches qui leur sont confiées par la direction générale, notamment en application du règlement d'application de la loi visant à promouvoir
+des mesures en faveur de la biodiversité et de la qualité du paysage en agriculture, du 14 janvier 2015, et communiquer à la direction générale tous les renseignements utiles.(3)
 3 Nommés pour une durée indéterminée, ils sont considérés comme démissionnaires dès qu'ils atteignent l'âge de 70 ans révolus.
 4 Ils peuvent en tout temps démissionner de leur fonction pour la fin d'une année, moyennant un préavis de 3 mois.
 5 En cas de faute ou de négligence grave, ils peuvent être révoqués par le département sur préavis de la direction générale.
@@ -93,7 +93,6 @@ Art. 13 Recours
 département.
 
 Chapitre III Sanctions administratives et pénales
-
 Art. 14 Mesures et sanctions
 1 Les diverses mesures et sanctions pouvant être prises sont celles prévues dans la loi fédérale sur l'agriculture, du 29 avril 1998, ainsi que dans les ordonnances fédérales. Elles
 peuvent faire l'objet d'une directive édictée par la direction générale.
@@ -124,10 +123,13 @@ des champs
 
 03.09.2012
 15.05.2014
+14.01.2015
 
 03.09.2012
 15.05.2014
+01.01.2015
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (1/1)
 2. n.t. : rectification selon 7C/1, B 2 05 (1/1)
+3. n.t. : 2/2
