@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "173.11"
 title: "Loi sur le personnel de l'Etat"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/49488/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/49492/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9343"
 format: "pdf"
 ---
@@ -74,8 +74,8 @@ e) le chef du Contrôle des finances;
 f) le secrétaire du Parlement.
 2
 
-Seuls les articles 21, 23, 25, 26, 27, 31, alinéa 1, et 63 à 66 sont applicables
-aux membres du Gouvernement.
+Seuls les articles 21, 23, 25, 26, 27, 31, alinéa 1, 44 et 63 à 66 sont
+applicables aux membres du Gouvernement.12)
 
 3
 
@@ -1719,5 +1719,8 @@ RSJU 410.11
 RSJU 170.41
 11)
 RSJU 555.1
+12)
+Nouvelle teneur selon ch. I de la loi du 18 décembre 2013, en vigueur depuis le 1er janvier
+2015
 
 28
