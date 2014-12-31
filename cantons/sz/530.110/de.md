@@ -3,17 +3,14 @@ jurisdiction: "SZ"
 number: "530.110"
 title: "Feuerschutzgesetz"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/83255/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/83257/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16856"
 format: "pdf"
 ---
 
 530.110
-Feuerschutzgesetz (FSG)
-
-1
-
+Feuerschutzgesetz (FSG) 1
 (Vom 12. Dezember 2012)
 
 Der Kantonsrat des Kantons Schwyz,
@@ -59,10 +56,11 @@ b) Pflichten zur Reinigung und Wartung der Feuerungsanlagen;
 c) Bemessung der Kantonsbeiträge.
 1
 
-SRSZ 1.2.2014
+SRSZ 1.1.2015
 
 1
 
+530.110
 §5
 
 b) Departement
@@ -181,12 +179,14 @@ b) Verfahren
 Die Brandschutzbewilligung wird mit der Baubewilligung erteilt, sofern darin
 nicht eine technische Bewilligung im Sinne von § 81 Abs. 3 des Planungs- und
 Baugesetzes vom 14. Mai 1987 (PBG) 4 vorbehalten bleibt.
+
 1
 
-SRSZ 1.2.2014
+SRSZ 1.1.2015
 
 3
 
+530.110
 Besteht keine Baubewilligungspflicht, wird die Brandschutzbewilligung im
 jeweils anwendbaren Verfahren erteilt.
 3
@@ -302,10 +302,11 @@ Das zuständige Amt überwacht den Ausbau einer effizienten Löschwasserversorgu
 1
 2
 
-SRSZ 1.2.2014
+SRSZ 1.1.2015
 
 5
 
+530.110
 § 21
 
 b) Versorgung
@@ -429,9 +430,11 @@ j) Finanzierung der Feuerwehr.
 Das Reglement bedarf der Genehmigung des Regierungsrates.
 1
 
-SRSZ 1.2.2014
+SRSZ 1.1.2015
 
 7
+
+530.110
 
 B. Betriebsfeuerwehren
 § 29
@@ -531,22 +534,26 @@ Instruktions- und Weiterbildungskurse durch, welche von ihm als obligatorisch
 erklärt werden können.
 1
 
-§ 36
+§ 36 6
 
 2. Anforderungen
 
 1
 Die Gemeinde-, Betriebs- und Stützpunktfeuerwehren sind gemäss den kantonalen Vorgaben so aus- und weiterzubilden, dass sie rasch und wirkungsvoll
-eingesetzt werden können.
+eingesetzt werden können. Die Gemeinden und Betriebe beteiligten sich hälftig
+an den Kosten der von den Angehörigen ihrer Feuerwehren absolvierten Aus- und
+Weiterbildungen des Kantons.
 2
 Die Ernennung und Beförderung von Feuerwehrspezialisten, -kader, -instruktoren und -fachinstruktoren setzen das erfolgreiche Bestehen der vorgeschriebenen Ausbildung voraus.
 3
 Die Ernennung und Beförderung der Feuerwehrinstruktoren und -fachinstruktoren erfolgen durch das zuständige Amt. Die übrigen Ernennungen und
 Beförderungen sind Sache der Gemeinden und Betriebe.
 
-SRSZ 1.2.2014
+SRSZ 1.1.2015
 
 9
+
+530.110
 
 F. Alarmierung
 § 37
@@ -620,15 +627,15 @@ Beschwerde an das kantonale Verwaltungsgericht erhoben werden.
 1
 2
 
-§ 42
+§ 42 7
 
 4. Kostendeckung
 
 Der Ertrag der Ersatzabgabe, des Feuerwehrbeitrages und der Entschädigung
 aus den Einsätzen der Feuerwehr nach §§ 16 – 17 sind zweckgebunden zu
 verwenden für:
-a) die Ausrüstung und den Betriebsaufwand der Feuerwehr, ausgenommen
-davon sind der Seerettungsdienst und das sanitätsdienstliche Ersteinsatzelement;
+a) die Ausrüstung, die Aus- und Weiterbildung sowie den Betriebsaufwand der
+Feuerwehr, ausgenommen davon sind der Seerettungsdienst und das sanitätsdienstliche Ersteinsatzelement;
 b) die Feuerwehrlokale und –fahrzeuge;
 c) die Löschwasserversorgung;
 d) die Kosten des vorbeugenden Brandschutzes.
@@ -652,7 +659,7 @@ Stützpunktfeuerwehren angemessen zu besolden.
 Die Gemeinden und die Betriebe mit einer Betriebsfeuerwehr sind verpflichtet,
 die für die Feuerwehr notwendigen Personen-, Sach- und Haftpflichtversicherungen abzuschliessen.
 
-§ 44
+§ 44 8
 
 6. Kantonsbeiträge
 
@@ -666,15 +673,16 @@ Voraussetzungen für eine Beitragsleistung sind das ausgewiesene Bedürfnis,
 die Eignung der Bauten, Fahrzeuge und Gerätschaften sowie deren Einbezug in
 die Zusammenarbeit der Feuerwehren.
 3
-Für die Beiträge werden Pauschalsätze festgesetzt. Sie betragen 25% und
+Für die Beiträge werden Pauschalsätze festgesetzt. Sie betragen 15% und
 können bis auf 50% erhöht werden, wenn ein Objekt oder eine Beschaffung
 einem regionalen Nutzen dient.
 1
 
-SRSZ 1.2.2014
+SRSZ 1.1.2015
 
 11
 
+530.110
 § 45
 
 7. Gebühren
@@ -695,11 +703,11 @@ f) die Duldungs- und Mitwirkungspflicht verletzt (§ 22);
 g) die Feuerwehrpflicht verletzt (§ 25).
 2
 Ist das Verhalten auch nach einem anderen Erlass strafbar, namentlich nach
-dem Planungs- und Baugesetz vom 14. Mai 1987, 6 gilt die vorliegende Strafbestimmung nur subsidiär.
+dem Planungs- und Baugesetz vom 14. Mai 1987, 9 gilt die vorliegende Strafbestimmung nur subsidiär.
 3
 Die Strafverfolgung verjährt in sieben Jahren. Im Übrigen richtet sich das
 Verfahren nach den Vorschriften der Schweizerischen Strafprozessordnung vom
-5. Oktober 2007. 7
+5. Oktober 2007. 10
 1
 
 § 47
@@ -719,12 +727,12 @@ anzupassen.
 
 3. Aufhebung und Änderung von Erlassen
 
-Mit dem Inkrafttreten dieses Erlasses wird die Verordnung über die Schadenwehr vom 27. Januar 1994 8 aufgehoben.
+Mit dem Inkrafttreten dieses Erlasses wird die Verordnung über die Schadenwehr vom 27. Januar 1994 11 aufgehoben.
 2
 Die nachstehenden Erlasse werden wie folgt geändert:
 1
 
-a) Steuergesetz vom 9. Februar 2000 9
+a) Steuergesetz vom 9. Februar 2000 12
 
 § 25 Bst. f
 (Der Einkommenssteuer sind nicht unterworfen:)
@@ -734,7 +742,7 @@ a) Steuergesetz vom 9. Februar 2000 9
 
 f) der Sold für Milizfeuerwehrdienst bis zum Betrag von jährlich Fr. 5000.--,
 der Sold für Militär- und Schutzdienst sowie das Taschengeld für Zivildienst;
-b) Verordnung über die Kantonspolizei vom 22. März 2000 10
+b) Verordnung über die Kantonspolizei vom 22. März 2000 13
 
 § 19 Bst. b
 (Die Kantonspolizei kann vorübergehend Personen von einem Ort wegweisen
@@ -743,7 +751,7 @@ b) Einsätze zur Wiederherstellung oder Aufrechterhaltung der Sicherheit und
 Ordnung, insbesondere durch Polizeikräfte, Feuerwehr oder Rettungsdienste,
 behindern;
 c) Kantonale Verordnung zum Bundesgesetz über den Schutz der Gewässer
-vom 19. April 2000 11
+vom 19. April 2000 14
 
 § 25 Überschrift, Abs. 1 und 3
 
@@ -754,9 +762,9 @@ Der Gemeinde obliegt die Sorge für die Gewässer vor Ort und die örtliche Hilf
 3
 Im Übrigen gilt die Verordnung über den Feuerschutz vom 12. Dezember 2012
 sowie das Gesetz über den Bevölkerungsschutz und den Zivilschutz vom
-16. März 2005. 12
+16. März 2005. 15
 
-§ 49 13
+§ 49 16
 
 4. Referendum, Publikation, Inkrafttreten
 
@@ -764,14 +772,14 @@ Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfa
 2
 Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 3
-Der Regierungsrat wird mit dem Vollzug beauftragt und bestimmt den Zeitpunkt des lnkrafttretens. 14
+Der Regierungsrat wird mit dem Vollzug beauftragt und bestimmt den Zeitpunkt des lnkrafttretens. 17
 1
 
 1
 
 Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS
 23-61 mit Änderungen vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung,
-GS 23-97).
+GS 23-97) und vom 21. Mai 2014 (KRB Entlastungsprogramm 2014-2017, GS 24-10d).
 2
 SRSZ 311.410.1.
 3
@@ -781,24 +789,37 @@ SRSZ 400.100.
 5
 SRSZ 234.110.
 6
-SRSZ 400.100.
+Abs. 1 in der Fassung vom 21. Mai 2014.
 7
-SR 312.0.
+Abs. 1 Bst. a in der Fassung vom 21. Mai 2014.
 8
-GS 18-381.
+Abs. 3 in der Fassung vom 21. Mai 2014.
 9
-SRSZ 172.200.
+SRSZ 400.100.
 10
-SRSZ 520.110.
+SR 312.0.
 11
-SRSZ 712.110.
+GS 18-381.
 12
-SRSZ 512.100.
-13
-Überschrift, Abs. 1 und 2 in der Fassung vom 17. Dezember 2013.
-14
-Am 1. Januar 2013 in Kraft getreten (Abl 2013 813); Änderungen vom 17. Dezember 2013
-am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
-SRSZ 1.2.2014
+SRSZ 172.200.
+
+SRSZ 1.1.2015
 
 13
+
+530.110
+13
+
+SRSZ 520.110.
+SRSZ 712.110.
+15
+SRSZ 512.100.
+16
+Überschrift, Abs. 1 und 2 in der Fassung vom 17. Dezember 2013.
+17
+Am 1. Januar 2013 in Kraft getreten (Abl 2013 813); Änderungen vom 17. Dezember 2013
+am 1. Januar 2014 (Abl 2013 2974) und vom 21. Mai 2014 am 1. Januar 2015 (Abl 2014
+2178) in Kraft getreten.
+14
+
+14
