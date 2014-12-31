@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/68_68_68"
 title: "Legge federale del 24 marzo 1995 sulle borse e il commercio di valori mobiliari (Legge sulle borse, LBVM)"
 short: "LBVM"
 lang: "it"
-version: "2013-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/68_68_68/20130501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-68_68_68-20130501-it-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/68_68_68/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-68_68_68-20150101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle borse e il commercio di valori mobiliari
 954.1
 
 (Legge sulle borse, LBVM)
-del 24 marzo 1995 (Stato 1° maggio 2013)
+del 24 marzo 1995 (Stato 1° gennaio 2015)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 95 capoverso 1, 98 capoverso 1 e 122 della Costituzione federale1;2
@@ -52,6 +52,7 @@ secondario;
 d.
 
 commercianti di valori mobiliari (commercianti): le persone fisiche o giuridiche o le società di persone che, agendo per proprio conto in vista di una rivendita a breve scadenza, oppure per conto di terzi, acquistano e alienano a
+titolo professionale valori mobiliari sul mercato secondario, li offrono al
 
 RU 1997 68
 1
@@ -69,9 +70,8 @@ elettrico, in vigore dal 1° gen. 2008 (RU 2007 3425; FF 2005 1447).
 
 954.1
 
-Credito
+Borse e commercio di valori mobiliari
 
-titolo professionale valori mobiliari sul mercato secondario, li offrono al
 pubblico sul mercato primario o creano essi stessi derivati e li offrono al
 pubblico;
 e.
@@ -123,6 +123,11 @@ b.
 
 la borsa e i suoi collaboratori responsabili dimostrano di disporre delle indispensabili conoscenze professionali e offrono garanzia di un’attività irreprensibile;
 
+c.
+
+gli organi ottemperano ai requisiti minimi che possono essere fissati dal
+Consiglio federale.
+
 Introdotta dal n. I della LF del 28 set. 2012, in vigore dal 1° mag. 2013 (RU 2013 1103;
 FF 2011 6109).
 Introdotto dal n. 4 dell’all. alla L del 23 mar. 2007 sull’approvvigionamento elettrico,
@@ -136,12 +141,7 @@ federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 20
 
 954.1
 
-Legge sulle borse
-
-c.
-
-gli organi ottemperano ai requisiti minimi che possono essere fissati dal
-Consiglio federale.
+L sulle borse
 
 3 Il Consiglio federale stabilisce le condizioni per il rilascio dell’autorizzazione alle
 borse straniere che desiderano operare in Svizzera senza avervi la loro sede.
@@ -202,7 +202,7 @@ parità di trattamento.
 
 954.1
 
-Credito
+Borse e commercio di valori mobiliari
 
 Art. 8
 
@@ -271,7 +271,7 @@ Introdotto dal n. 2 dell’all. alla LF del 16 dic. 2005 sui revisori, in vigore
 
 954.1
 
-Legge sulle borse
+L sulle borse
 
 d.
 
@@ -340,7 +340,7 @@ RS 951.11
 
 954.1
 
-Credito
+Borse e commercio di valori mobiliari
 
 b.
 
@@ -415,31 +415,33 @@ RS 952.0
 
 954.1
 
-Legge sulle borse
+L sulle borse
 
 2 Deve comunicare tutte le informazioni necessarie alla trasparenza dei mercati.
 3 La FINMA stabilisce la natura, la forma e i destinatari di queste informazioni.
 4 Ove lo scopo della legge lo esiga, il Consiglio federale può sottoporre le persone e
 
-le società che acquistano e alienano professionalmente valori mobiliari senza il concorso di un commerciante all’obbligo di comunicare informazioni giusta il capoverso 2. Le società devono incaricare una società di audit abilitata20 di controllare
-l’osservanza di questo obbligo e sono tenute a comunicare alla FINMA le informazioni richieste.
-Art. 1621
+le società che acquistano e alienano professionalmente valori mobiliari senza il concorso di un commerciante all’obbligo di comunicare informazioni giusta il capoverso 2. Le società devono incaricare una società di audit abilitata dall’Autorità
+federale di sorveglianza dei revisori conformemente all’articolo 9a capoverso 1 della
+legge del 16 dicembre 200520 sui revisori di controllare l’osservanza di questo
+obbligo e sono tenute a comunicare alla FINMA le informazioni richieste.21
+Art. 1622
 
 Presentazione dei conti
 
-1 Le disposizioni della legge dell’8 novembre 193422 sulle banche concernenti la
+1 Le disposizioni della legge dell’8 novembre 193423 sulle banche concernenti la
 
 presentazione dei conti delle banche si applicano per analogia ai commercianti.
 2 Il Consiglio federale può derogare al capoverso 1 se le particolarità del commercio
 
 di valori mobiliari lo giustificano.
-Art. 1723
+Art. 1724
 
 Verifica
 
-Gli articoli 18 e 23 della legge dell’8 novembre 193424 sulle banche sono applicabili
+Gli articoli 18 e 23 della legge dell’8 novembre 193425 sulle banche sono applicabili
 per analogia.
-Art. 18 e 1925
+Art. 18 e 1926
 
 Sezione 4: Pubblicità delle partecipazioni
 Art. 20
@@ -450,20 +452,21 @@ Obbligo di dichiarazione
 
 con terzi, azioni o diritti di acquisto o alienazione concernenti azioni di una società
 che ha sede in Svizzera e i cui titoli di partecipazione sono interamente o parzialmente quotati in Svizzera, o di una società che ha sede all’estero e i cui titoli di
-partecipazione sono interamente o parzialmente quotati principalmente in Svizzera,
-ottenendo in tal modo una partecipazione che supera, raggiunge o scende al di sotto
-20
 
+20
 21
+
 22
 23
-
 24
-25
 
-Nuova espr. giusta il n. 16 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità
-federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207
-5205; FF 2006 2625). Di detta mod. è tenuto conto in tutto il presente testo.
+25
+26
+
+RS 221.302
+Nuovo testo del per. giusta il n. 6 dell’all. alla L del 20 giu. 2014 (Concentrazione della
+sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015
+(RU 2014 4073; FF 2013 5901).
 Nuovo testo giusta il n. 8 dell’all. alla LF del 23 dic. 2011 (Diritto contabile), in vigore
 dal 1° gen. 2013 (RU 2012 6679; FF 2008 1321).
 RS 952.0
@@ -479,16 +482,18 @@ FF 2006 2625).
 
 954.1
 
-Credito
+Borse e commercio di valori mobiliari
 
+partecipazione sono interamente o parzialmente quotati principalmente in Svizzera,
+ottenendo in tal modo una partecipazione che supera, raggiunge o scende al di sotto
 dei limiti del 3, 5, 10, 15, 20, 25, 33⅓, 50 o 66⅔ per cento dei diritti di voto, deve
 informarne la società e le borse presso le quali i titoli di partecipazione sono quotati,
-a prescindere dal fatto che possa o meno esercitare tali diritti.26
+a prescindere dal fatto che possa o meno esercitare tali diritti.27
 2 La conversione in azioni di buoni di partecipazione o di godimento e l’esercizio dei
 
 diritti di conversione o di acquisto sono parificati a un acquisto. L’esercizio di diritti
-di alienazione è parificato a un’alienazione.27
-2bis Per acquisto indiretto s’intendono segnatamente anche le operazioni con strumenti finanziari che sotto il profilo economico consentono di acquisire titoli di partecipazione in vista di un’offerta pubblica di acquisto.28
+di alienazione è parificato a un’alienazione.28
+2bis Per acquisto indiretto s’intendono segnatamente anche le operazioni con strumenti finanziari che sotto il profilo economico consentono di acquisire titoli di partecipazione in vista di un’offerta pubblica di acquisto.29
 3 I gruppi organizzati su base convenzionale o in altra maniera sottostanno parimenti
 
 all’obbligo di dichiarazione conformemente al capoverso 1 in quanto gruppi e devono indicare:
@@ -511,24 +516,24 @@ i rappresentanti del gruppo.
 4 Se la società o le borse hanno motivo di pensare che un azionista non ha ottempe-
 
 rato al suo obbligo di dichiarazione esse ne informano la FINMA.
-4bis ...29
+4bis ...30
 5 La FINMA emana disposizioni sull’estensione dell’obbligo di dichiarazione, sul
 trattamento dei diritti di acquisto e di alienazione, sul calcolo dei diritti di voto,
 nonché sui termini entro i quali deve essere osservato l’obbligo di dichiarazione ed
 entro i quali una società deve rendere pubbliche le modificazioni intervenute nei
 rapporti di proprietà giusta il capoverso 1. La Commissione delle offerte pubbliche
 d’acquisto può presentare proposte. Fondandosi su standard internazionalmente
-riconosciuti, la FINMA può prevedere, nei confronti delle banche e dei commercianti di valori mobiliari, deroghe all’obbligo di dichiarazione e di pubblicazione.30
+riconosciuti, la FINMA può prevedere, nei confronti delle banche e dei commercianti di valori mobiliari, deroghe all’obbligo di dichiarazione e di pubblicazione.31
 6 Chi intende acquistare valori mobiliari può richiedere dalla FINMA una decisione
 
 sull’esistenza o l’assenza di un obbligo di pubblicità.
 
-26
 27
 28
 29
-
 30
+
+31
 
 8
 
@@ -546,7 +551,7 @@ Nuovo testo giusta il n. I della LF del 22 giu. 2007, in vigore dal 1° dic. 200
 
 954.1
 
-Legge sulle borse
+L sulle borse
 
 Art. 21
 
@@ -569,7 +574,7 @@ con sede in Svizzera e i cui titoli di partecipazione sono interamente o parzial
 
 b.
 
-con sede all’estero e i cui titoli di partecipazione sono interamente o parzialmente quotati principalmente in Svizzera.31
+con sede all’estero e i cui titoli di partecipazione sono interamente o parzialmente quotati principalmente in Svizzera.32
 
 1bis Se il diritto svizzero e il diritto estero si applicano simultaneamente a un’offerta
 pubblica di acquisto, si può rinunciare ad applicare le disposizioni del diritto svizzero se:
@@ -581,7 +586,7 @@ l’applicazione del diritto svizzero entra in conflitto con il diritto estero; 
 b.
 
 il diritto estero garantisce una protezione degli investitori equivalente a
-quella garantita dal diritto svizzero.32
+quella garantita dal diritto svizzero.33
 
 2 Prima della quotazione dei loro titoli di partecipazione giusta il capoverso 1, le
 
@@ -590,24 +595,24 @@ un’offerta pubblica d’acquisto ai sensi degli articoli 32 e 52.
 3 Una società può introdurre in qualsiasi momento una disposizione giusta il capo-
 
 verso 2 nei propri statuti, purché questo non costituisca nei confronti degli azionisti
-un pregiudizio ai sensi dell’articolo 706 del Codice delle obbligazioni33.
+un pregiudizio ai sensi dell’articolo 706 del Codice delle obbligazioni34.
 Art. 23
 
-Commissione delle offerte pubbliche di acquisto34
+Commissione delle offerte pubbliche di acquisto35
 
 1 Previa
 
 consultazione delle borse, la FINMA istituisce una commissione delle
-offerte pubbliche di acquisto (commissione)35. Tale commissione è composta di
-rappresentanti specializzati dei commercianti di valori mobiliari, delle società quotate e degli investitori. L’organizzazione e la procedura della commissione36 devono
+offerte pubbliche di acquisto (commissione)36. Tale commissione è composta di
+rappresentanti specializzati dei commercianti di valori mobiliari, delle società quotate e degli investitori. L’organizzazione e la procedura della commissione37 devono
 essere sottoposti all’approvazione della FINMA.
 
-31
 32
 33
 34
 35
 36
+37
 
 Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mag. 2013
 (RU 2013 1103; FF 2011 6109).
@@ -622,20 +627,20 @@ RU 1997 858
 
 954.1
 
-Credito
+Borse e commercio di valori mobiliari
 
 2 Le
 
-disposizioni emanate giusta la presente legge dalla commissione37 devono
+disposizioni emanate giusta la presente legge dalla commissione38 devono
 essere sottoposte all’approvazione della FINMA.
 
 3 La commissione sorveglia di volta in volta l’osservanza delle disposizioni applica-
 
-bili alle offerte pubbliche di acquisto (OPA).38
-4 Essa fa rapporto almeno una volta all’anno alla FINMA sulla sua attività.39
+bili alle offerte pubbliche di acquisto (OPA).39
+4 Essa fa rapporto almeno una volta all’anno alla FINMA sulla sua attività.40
 5 Le borse assumono i costi della commissione. Quest’ultima può prelevare tasse
 
-dagli offerenti, dalle società mirate e dagli azionisti che hanno qualità di parte.40
+dagli offerenti, dalle società mirate e dagli azionisti che hanno qualità di parte.41
 Art. 24
 
 Obblighi dell’offerente
@@ -655,32 +660,28 @@ Controllo dell’offerta
 
 1 Prima della pubblicazione, l’offerente deve sottoporre l’offerta al controllo di una
 
-società di audit abilitata dalla FINMA o di un commerciante di valori mobiliari.
+società di audit abilitata dall’Autorità federale di sorveglianza dei revisori conformemente all’articolo 9a capoverso 1 della legge del 16 dicembre 200542 sui revisori
+o di un commerciante di valori mobiliari.43
 2 L’organo di controllo verifica se l’offerta è conforme alla legge e alle disposizioni
 
-di esecuzione.41
+di esecuzione.44
 Art. 26
 
 Diritto di recesso del venditore
 
 Il venditore può recedere dal contratto o annullare un contratto già concluso se esso
 è stato concluso o effettuato sulla base di un’offerta vietata.
-Art. 27
 
-Pubblicazione dell’esito dell’offerta e proroga del termine
-
-1 L’offerente deve pubblicare l’esito dell’offerta allo spirare della sua durata.
-2 Se le condizioni dell’offerta sono adempite, l’offerente deve prorogarne il termine
-
-per i portatori di azioni e altri titoli di partecipazione che non l’hanno ancora accettata.
-
-37
 38
-
 39
 
 40
+
 41
+42
+43
+
+44
 
 10
 
@@ -693,12 +694,23 @@ federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 20
 5205; FF 2006 2625).
 Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mag. 2013
 (RU 2013 1103; FF 2011 6109).
+RS 221.302
+Nuovo testo giusta il n. 6 dell’all. alla L del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015
+(RU 2014 4073; FF 2013 5901).
 RU 2009 1267
 
 954.1
 
-Legge sulle borse
+L sulle borse
 
+Art. 27
+
+Pubblicazione dell’esito dell’offerta e proroga del termine
+
+1 L’offerente deve pubblicare l’esito dell’offerta allo spirare della sua durata.
+2 Se le condizioni dell’offerta sono adempite, l’offerente deve prorogarne il termine
+
+per i portatori di azioni e altri titoli di partecipazione che non l’hanno ancora accettata.
 Art. 28
 
 Disposizioni supplementari
@@ -716,9 +728,10 @@ c.
 
 le norme di lealtà in materia di offerte pubbliche di acquisto:
 
-d.
+d.45
 
-la verifica dell’offerta da parte di una società di audit o di un commerciante
+la verifica dell’offerta da parte di una società di audit abilitata dall’Autorità
+federale di sorveglianza dei revisori conformemente all’articolo 9a capoverso 1 della legge del 16 dicembre 200546 sui revisori o di un commerciante
 di valori mobiliari;
 
 e.
@@ -729,7 +742,7 @@ f.
 
 le operazioni effettuate d’intesa con terzi;
 
-g.42 la sua procedura.
+g.47 la sua procedura.
 Art. 29
 
 Obblighi della società mirata
@@ -745,7 +758,24 @@ siano state emanate prima o dopo la pubblicazione dell’offerta.
 3 La commissione emana disposizioni sul rapporto del consiglio di amministrazione
 
 della società mirata e sui provvedimenti intesi a prevenire o impedire in modo illecito la riuscita dell’offerta.
+45
+
+46
+47
+
+Nuovo testo giusta il n. 6 dell’all. alla L del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015
+(RU 2014 4073; FF 2013 5901).
+RS 221.302
+Introdotta dal n. 16 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità federale
+di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205;
+FF 2006 2625).
+
+11
+
+954.1
 Art. 30
+
+Borse e commercio di valori mobiliari
 
 Offerte concorrenti
 
@@ -762,24 +792,11 @@ Obbligo di dichiarazione
 1 Dal momento della pubblicazione dell’offerta sino allo spirare del termine d’offer-
 
 ta, l’offerente o le persone che direttamente, indirettamente o d’intesa con terzi
-
-42
-
-Introdotta dal n. 16 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità federale
-di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205;
-FF 2006 2625).
-
-11
-
-954.1
-
-Credito
-
 detengono una partecipazione di almeno il 3 per cento dei diritti di voto, esercitabili
 o meno, della società mirata, oppure di un’altra società i cui titoli di partecipazione
 sono offerti in permuta, devono dichiarare alla commissione e alle borse presso le
 quali i titoli sono quotati ogni acquisto o vendita di titoli di partecipazione di detta
-società.43
+società.48
 2 I gruppi organizzati su base convenzionale o in altra maniera sottostanno all’ob-
 
 bligo di dichiarazione giusta il capoverso 1 soltanto in quanto gruppi.
@@ -806,12 +823,22 @@ pazione che sommati con quelli che già detiene superano il valore limite del
 presentare un’offerta relativa a tutti i titoli di partecipazione di questa società quotati
 in borsa. Nei loro statuti le società mirate possono aumentare questo limite sino al
 49 per cento dei diritti di voto.
-2 Ove sia giustificato, la commissione delle offerte pubbliche di acquisto può concedere deroghe all’obbligo di presentare un’offerta, in particolare:44
+2 Ove sia giustificato, la commissione delle offerte pubbliche di acquisto può concedere deroghe all’obbligo di presentare un’offerta, in particolare:49
 
-43
-44
+48
+49
 
 12
+
+Nuovo testo giusta il n. I della LF del 22 giu. 2007, in vigore dal 1° dic. 2007
+(RU 2007 5291; FF 2006 2625).
+Nuovo testo giusta il n. 16 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità
+federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207
+5205; FF 2006 2625).
+
+954.1
+
+L sulle borse
 
 a.
 
@@ -834,16 +861,6 @@ se i titoli di partecipazione sono acquisiti a titolo gratuito o se l’acquiren
 esercitato un diritto di sottoscrizione preferenziale in seguito ad un aumento
 del capitale;
 
-Nuovo testo giusta il n. I della LF del 22 giu. 2007, in vigore dal 1° dic. 2007
-(RU 2007 5291; FF 2006 2625).
-Nuovo testo giusta il n. 16 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità
-federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207
-5205; FF 2006 2625).
-
-954.1
-
-Legge sulle borse
-
 e.
 
 se i titoli di partecipazione sono acquistati in vista di un risanamento.
@@ -861,7 +878,7 @@ il corso in borsa;
 b.
 
 il prezzo più elevato che negli ultimi dodici mesi l’offerente ha pagato per
-titoli di partecipazione della società mirata.45
+titoli di partecipazione della società mirata.50
 
 5 Se la società ha emesso più categorie di titoli di partecipazione, il rapporto tra i
 prezzi offerti per queste diverse categorie deve essere ragionevole.
@@ -880,7 +897,7 @@ b.
 
 vietare a questa persona di acquistare direttamente, indirettamente o d’intesa
 con terzi altre azioni o diritti di acquisto o alienazione concernenti azioni
-della società mirata.46
+della società mirata.51
 
 Art. 33
 
@@ -891,10 +908,25 @@ Annullamento dei titoli restanti
 voto della società mirata, l’offerente può chiedere al giudice entro un termine di tre
 mesi di annullare i titoli di partecipazione restanti. A tale scopo l’offerente deve
 intentare azione contro la società. Gli altri azionisti possono intervenire nella procedura.
+
+50
+51
+
+Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mag. 2013
+(RU 2013 1103; FF 2011 6109).
+Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mag. 2013
+(RU 2013 1103; FF 2011 6109).
+
+13
+
+954.1
+
+Borse e commercio di valori mobiliari
+
 2 La società procede ad una nuova emissione di questi titoli e li consegna all’offe-
 
 rente, contro il pagamento del prezzo dell’offerta o l’esecuzione dell’offerta di permuta, a favore dei proprietari dei titoli annullati.
-Art. 33a47
+Art. 33a52
 
 Compiti della commissione
 
@@ -902,25 +934,6 @@ Compiti della commissione
 
 della presente sezione e delle sue disposizioni di esecuzione e sorveglia l’osservanza
 delle prescrizioni legali e regolamentari. Essa può pubblicare le sue decisioni.
-
-45
-46
-47
-
-Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mag. 2013
-(RU 2013 1103; FF 2011 6109).
-Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mag. 2013
-(RU 2013 1103; FF 2011 6109).
-Introdotto dal n. 16 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità federale
-di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205;
-FF 2006 2625).
-
-13
-
-954.1
-
-Credito
-
 2 Le persone e società sottoposte all’obbligo di comunicazione ai sensi dell’arti-
 
 colo 31, nonché le persone e società che possono assumere la qualità di parti ai sensi
@@ -933,13 +946,13 @@ alla soppressione delle irregolarità.
 
 presente legge, la commissione ne informa le competenti autorità di perseguimento
 penale.
-Art. 33b48
+Art. 33b53
 
 Procedura dinanzi alla commissione
 
 1 Fatte salve le seguenti eccezioni, alla procedura della commissione si applicano le
 
-disposizioni della legge federale del 20 dicembre 196849 sulla procedura amministrativa.
+disposizioni della legge federale del 20 dicembre 196854 sulla procedura amministrativa.
 2 Nelle procedure concernenti offerte pubbliche di acquisto hanno qualità di parte:
 
 a.
@@ -956,14 +969,37 @@ la società mirata.
 
 3 Gli azionisti che detengono almeno il tre per cento dei diritti di voto, esercitabili o
 
-non esercitabili, della società mirata hanno parimenti la qualità di parte se lo richiedono alla commissione.50
+non esercitabili, della società mirata hanno parimenti la qualità di parte se lo richiedono alla commissione.55
 4 Alle procedure in materia di offerte pubbliche di acquisto non si applicano le
 
 disposizioni legali sulla sospensione dei termini.
-5 La presentazione di atti mediante telefax o per via elettronica è ammessa nella cor-
 
-rispondenza con la commissione e riconosciuta ai fini dell’osservanza dei termini.
-Art. 33c51
+52
+
+53
+
+54
+55
+
+14
+
+Introdotto dal n. 16 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità federale
+di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205;
+FF 2006 2625).
+Introdotto dal n. 16 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità federale
+di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205;
+FF 2006 2625).
+RS 172.021
+Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mag. 2013
+(RU 2013 1103; FF 2011 6109).
+
+954.1
+
+L sulle borse
+
+5 La presentazione di atti mediante telefax o per via elettronica è ammessa nella corrispondenza con la commissione e riconosciuta ai fini dell’osservanza dei termini.
+
+Art. 33c56
 
 Procedura di ricorso alla FINMA
 
@@ -975,49 +1011,26 @@ cinque giorni di borsa dinanzi alla FINMA.
 2 L’impugnazione deve essere effettuata per scritto alla FINMA e deve essere moti-
 
 vata. In tale caso la commissione trasmette i suoi atti alla FINMA.
-
-48
-
-49
-50
-51
-
-14
-
-Introdotto dal n. 16 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità federale
-di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205;
-FF 2006 2625).
-RS 172.021
-Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mag. 2013
-(RU 2013 1103; FF 2011 6109).
-Introdotto dal n. 16 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità federale
-di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205;
-FF 2006 2625).
-
-954.1
-
-Legge sulle borse
-
 3 L’articolo 33b capoversi 1, 4 e 5 si applica alla procedura di ricorso dinanzi alla
 
-FINMA.52
-Art. 33d53
+FINMA.57
+Art. 33d58
 
 Procedura di ricorso al Tribunale amministrativo federale
 
 1 Le decisioni della FINMA in materia di offerte pubbliche di acquisto possono
 
 essere impugnate con ricorso al Tribunale amministrativo federale conformemente
-alla legge del 17 giugno 200554 sul Tribunale amministrativo federale.
+alla legge del 17 giugno 200559 sul Tribunale amministrativo federale.
 2 Il ricorso deve essere presentato entro un termine di dieci giorni a contare dalla
 
 notifica della decisione. Il ricorso non ha effetto sospensivo.
 3 Alle procedure in materia di offerte pubbliche di acquisto dinanzi al Tribunale
 
 amministrativo federale non si applicano le disposizioni legali sulla sospensione dei
-termini.55
+termini.60
 
-Sezione 5a:56
+Sezione 5a:61
 Comportamenti non ammessi dal diritto in materia di vigilanza
 Art. 33e
 
@@ -1026,6 +1039,36 @@ Sfruttamento di informazioni privilegiate
 1 Agisce in maniera illecita chiunque, detenendo un’informazione di cui sa o deve
 
 sapere che si tratta di un’informazione privilegiata:
+
+56
+
+57
+58
+
+59
+60
+61
+
+Introdotto dal n. 16 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità federale
+di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205;
+FF 2006 2625).
+Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mag. 2013
+(RU 2013 1103; FF 2011 6109).
+Introdotto dal n. 16 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità federale
+di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205;
+FF 2006 2625).
+RS 173.32
+Introdotto dal n. I della LF del 28 set. 2012, in vigore dal 1° mag. 2013 (RU 2013 1103;
+FF 2011 6109).
+Introdotta dal n. I della LF del 28 set. 2012, in vigore dal 1° mag. 2013 (RU 2013 1103;
+FF 2011 6109).
+
+15
+
+954.1
+
+Borse e commercio di valori mobiliari
+
 a.
 
 la sfrutta per acquistare o alienare valori mobiliari ammessi al commercio in
@@ -1044,14 +1087,6 @@ borsa in Svizzera o per raccomandare ad altri l’impiego di strumenti finanziar
 2 Il Consiglio federale emana disposizioni sull’impiego lecito di informazioni privi-
 
 legiate, in particolare in relazione:
-
-52
-53
-
-54
-55
-56
-
 a.
 
 a operazioni su titoli per la preparazione di un’offerta pubblica di acquisto;
@@ -1059,23 +1094,6 @@ a operazioni su titoli per la preparazione di un’offerta pubblica di acquisto;
 b.
 
 allo statuto giuridico particolare del destinatario dell’informazione.
-
-Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mag. 2013
-(RU 2013 1103; FF 2011 6109).
-Introdotto dal n. 16 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità federale
-di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205;
-FF 2006 2625).
-RS 173.32
-Introdotto dal n. I della LF del 28 set. 2012, in vigore dal 1° mag. 2013 (RU 2013 1103;
-FF 2011 6109).
-Introdotta dal n. I della LF del 28 set. 2012, in vigore dal 1° mag. 2013 (RU 2013 1103;
-FF 2011 6109).
-
-15
-
-954.1
-
-Credito
 
 Art. 33f
 
@@ -1107,15 +1125,33 @@ b.
 
 programmi di riacquisto di valori mobiliari propri.
 
-Sezione 6: Vigilanza57
-Art. 3458
+Sezione 6: Vigilanza62
+Art. 3463
 
 Strumenti di vigilanza
 
 Gli strumenti di vigilanza secondo gli articoli 29 capoverso 1, 30, 32, 34 e 35 della
-legge del 22 giugno 200759 sulla vigilanza dei mercati finanziari si applicano a tutte
+legge del 22 giugno 200764 sulla vigilanza dei mercati finanziari si applicano a tutte
 le persone che violano gli articoli 20, 21, 33e o 33f.
-Art. 34a60
+62
+
+63
+64
+
+16
+
+Nuovo testo giusta il n. 16 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità
+federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207
+5205; FF 2006 2625).
+Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mag. 2013
+(RU 2013 1103; FF 2011 6109).
+RS 956.1
+
+954.1
+
+L sulle borse
+
+Art. 34a65
 
 Collaborazione con altre autorità di vigilanza e con la Banca
 nazionale svizzera
@@ -1127,29 +1163,7 @@ mercati finanziari e alla Banca nazionale le informazioni e i documenti non acce
 
 sistemi di gestione delle operazioni su titoli sottoposti alla presente legge. Coordina
 le sue attività con quelle della Banca nazionale e sente quest’ultima prima di pronunciare una decisione.
-
-57
-
-58
-59
-60
-
-16
-
-Nuovo testo giusta il n. 16 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità
-federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207
-5205; FF 2006 2625).
-Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mag. 2013
-(RU 2013 1103; FF 2011 6109).
-RS 956.1
-Originario art. 34bis. Introdotto dal n. II 6 dell’all. alla L del 3 ott. 2003 sulla sulla Banca
-nazionale, in vigore dal 1° mag. 2004 (RU 2004 1985; FF 2002 5413).
-
-954.1
-
-Legge sulle borse
-
-Art. 34b61
+Art. 34b66
 
 Sospensione del diritto di voto e divieto di acquisto
 
@@ -1165,7 +1179,7 @@ vietare a questa persona di acquistare direttamente, indirettamente o d’intesa
 con terzi altre azioni, nonché diritti di acquisto o alienazione concernenti
 azioni della società interessata.
 
-Art. 3562
+Art. 3567
 
 Obbligo di informazione
 
@@ -1173,32 +1187,22 @@ Le persone sottoposte a un obbligo di dichiarazione ai sensi dell’articolo 31 
 possono avere qualità di parte ai sensi dell’articolo 33b capoversi 2 e 3 devono
 fornire alla FINMA tutte le informazioni e i documenti necessari all’adempimento
 del suo compito.
-Art. 35a63
+Art. 35a68
 
 Divieto di esercitare l’attività
 
 La FINMA può vietare durevolmente o temporaneamente l’esercizio dell’attività
 alle persone che effettuano il commercio di valori mobiliari in qualità di collaboratori responsabili di un commerciante di valori mobiliari e che violano gravemente la
 presente legge, le disposizioni di esecuzione o le prescrizioni interne.
-Art. 3664
-
-Conseguenze del ritiro dell’autorizzazione
-
-Il ritiro, da parte della FINMA, dell’autorizzazione d’esercizio a un commerciante di
-valori mobiliari determina lo scioglimento delle persone giuridiche e delle società in
-nome collettivo e in accomandita e la radiazione dal registro di commercio delle ditte individuali. La FINMA designa il liquidatore e ne sorveglia l’attività. La FINMA
-può rinunciare al ritiro dell’autorizzazione nel caso dei commercianti di valori
-mobiliari sottoposti alla legge dell’8 novembre 193465 sulle banche, sempreché l’autorizzazione di esercitare come banca non debba anch’essa essere ritirata.
-
-61
-62
-
-63
-
-64
 
 65
+66
+67
 
+68
+
+Originario art. 34bis. Introdotto dal n. II 6 dell’all. alla L del 3 ott. 2003 sulla sulla Banca
+nazionale, in vigore dal 1° mag. 2004 (RU 2004 1985; FF 2002 5413).
 Introdotto dal n. I della LF del 28 set. 2012, in vigore dal 1° mag. 2013 (RU 2013 1103;
 FF 2011 6109).
 Nuovo testo giusta il n. 16 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità
@@ -1207,22 +1211,27 @@ federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 20
 Introdotto dal n. 16 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità federale
 di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205;
 FF 2006 2625).
-Nuovo testo giusta il n. 16 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità
-federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207
-5205; FF 2006 2625).
-RS 952.0
 
 17
 
 954.1
 
-Credito
+Borse e commercio di valori mobiliari
 
-Art. 36a66
+Art. 3669
+
+Conseguenze del ritiro dell’autorizzazione
+
+Il ritiro, da parte della FINMA, dell’autorizzazione d’esercizio a un commerciante di
+valori mobiliari determina lo scioglimento delle persone giuridiche e delle società in
+nome collettivo e in accomandita e la radiazione dal registro di commercio delle ditte individuali. La FINMA designa il liquidatore e ne sorveglia l’attività. La FINMA
+può rinunciare al ritiro dell’autorizzazione nel caso dei commercianti di valori
+mobiliari sottoposti alla legge dell’8 novembre 193470 sulle banche, sempreché l’autorizzazione di esercitare come banca non debba anch’essa essere ritirata.
+Art. 36a71
 
 Applicazione delle disposizioni sull’insolvenza bancaria
 
-Gli articoli 25–37l della legge dell’8 novembre 193467 sulle banche si applicano per
+Gli articoli 25–37l della legge dell’8 novembre 193472 sulle banche si applicano per
 analogia.
 
 Sezione 7: Relazioni internazionali
@@ -1235,7 +1244,7 @@ stranieri se lo Stato della sua sede o del domicilio delle persone che la domina
 garantisce alle borse svizzere un vero e proprio accesso al mercato e le medesime
 condizioni di concorrenza offerte alle borse nazionali. Il rilascio dell’autorizzazione
 ai commercianti sottostà alle medesime condizioni.
-Art. 3868
+Art. 3873
 
 Assistenza amministrativa
 
@@ -1247,9 +1256,34 @@ informazioni e i documenti necessari all’esecuzione della presente legge.
 informazioni e documenti pertinenti non accessibili al pubblico soltanto se:
 a.
 
+69
+
+70
+71
+
+72
+73
+
+18
+
 le informazioni sono utilizzate esclusivamente per attuare regolamentazioni
 in materia di borse, commercio di valori mobiliari e commercianti di valori
 mobiliari o sono trasmesse a tal fine ad altre autorità, tribunali o organi;
+
+Nuovo testo giusta il n. 16 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità
+federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207
+5205; FF 2006 2625).
+RS 952.0
+Introdotto dal n. II 2 della LF del 3 ott. 2003 (RU 2004 2767; FF 2002 7175). Nuovo testo
+giusta il n. 4 dell’all. alla LF del 18 mar. 2011 (Garanzia dei depositi), in vigore dal 1° set.
+2011 (RU 2011 3919; FF 2010 3513).
+RS 952.0
+Nuovo testo giusta il n. I della LF del 7 ott. 2005, in vigore dal 1° feb. 2006
+(RU 2006 197; FF 2004 5987).
+
+954.1
+
+L sulle borse
 
 b.
 
@@ -1258,38 +1292,17 @@ l’informazione del pubblico su simili procedimenti.
 
 3 Se le informazioni da trasmettere concernono singoli clienti di commercianti di
 
-valori mobiliari, è applicabile la legge federale del 20 dicembre 196869 sulla procedura amministrativa, fatti salvi i capoversi 4 e 5.
+valori mobiliari, è applicabile la legge federale del 20 dicembre 196874 sulla procedura amministrativa, fatti salvi i capoversi 4 e 5.
 4 La procedura amministrativa è eseguita sollecitamente. La FINMA tiene conto del
 
 principio di proporzionalità. Non è ammessa la trasmissione di informazioni concernenti persone manifestamente non implicate.
 5 Il cliente può impugnare entro dieci giorni mediante ricorso al Tribunale amministrativo federale la decisione della FINMA concernente la trasmissione di informazioni alle autorità estere di vigilanza sui mercati finanziari. L’articolo 22a della
-
-66
-
-67
-68
-69
-
-18
-
-Introdotto dal n. II 2 della LF del 3 ott. 2003 (RU 2004 2767; FF 2002 7175). Nuovo testo
-giusta il n. 4 dell’all. alla LF del 18 mar. 2011 (Garanzia dei depositi), in vigore dal 1° set.
-2011 (RU 2011 3919; FF 2010 3513).
-RS 952.0
-Nuovo testo giusta il n. I della LF del 7 ott. 2005, in vigore dal 1° feb. 2006
-(RU 2006 197; FF 2004 5987).
-RS 172.021
-
-954.1
-
-Legge sulle borse
-
-legge federale del 20 dicembre 196870 sulla procedura amministrativa non è applicabile.71
+legge federale del 20 dicembre 196875 sulla procedura amministrativa non è applicabile.76
 6 D’intesa con l’Ufficio federale di giustizia, la FINMA può permettere che le informazioni trasmesse siano comunicate alle autorità penali per uno scopo diverso da
 quello previsto nel capoverso 2 lettera a, a condizione che l’assistenza giudiziaria in
 materia penale non sia esclusa. La legge federale del 20 dicembre 1968 sulla procedura amministrativa è applicabile.
 
-Art. 38a72
+Art. 38a77
 
 Verifiche transfrontaliere
 
@@ -1297,35 +1310,22 @@ Verifiche transfrontaliere
 
 lanza sulle borse e sui commercianti di valori mobiliari intendono accedere a informazioni riguardanti singoli clienti di commercianti di valori mobiliari, la FINMA
 rileva essa stessa le informazioni e le trasmette alle autorità richiedenti.
-2 La procedura è disciplinata dalla legge federale del 20 dicembre 196873 sulla
+2 La procedura è disciplinata dalla legge federale del 20 dicembre 196878 sulla
 
 procedura amministrativa.
 3 Non è ammessa la trasmissione di informazioni concernenti persone che manife-
 
 stamente non sono coinvolte nell’affare inquisito.
 
-Sezione 8: …
-Art. 3974
-
-Sezione 9: Disposizioni penali
-Art. 4075
-
-Sfruttamento di informazioni privilegiate
-
-1 È punito con una pena detentiva sino a tre anni o con una pena pecuniaria chi-
-
-unque, in qualità di organo o di membro di un organo di direzione o di vigilanza di
-un emittente o di una società che domina l’emittente o ne è dominata, oppure in
-
-70
-71
-
-72
-
-73
 74
 75
+76
 
+77
+
+78
+
+RS 172.021
 RS 172.021
 Nuovo testo giusta il n. I 17 dell’O dell’AF del 20 dic. 2006 che adegua taluni atti
 normativi alle disposizioni della L sul Tribunale federale e della L sul Tribunale
@@ -1335,17 +1335,25 @@ Nuovo testo giusta il n. 16 dell’all. alla LF del 22 giu. 2007 concernente l�
 federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207
 5205; FF 2006 2625).
 RS 172.021
-Abrogato dal n. 146 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
-Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mag. 2013
-(RU 2013 1103; FF 2011 6109).
 
 19
 
 954.1
 
-Credito
+Borse e commercio di valori mobiliari
 
+Sezione 8: …
+Art. 3979
+
+Sezione 9: Disposizioni penali
+Art. 4080
+
+Sfruttamento di informazioni privilegiate
+
+1 È punito con una pena detentiva sino a tre anni o con una pena pecuniaria chi-
+
+unque, in qualità di organo o di membro di un organo di direzione o di vigilanza di
+un emittente o di una società che domina l’emittente o ne è dominata, oppure in
 qualità di persona che, in virtù della sua partecipazione o della sua attività, ha accesso a informazioni privilegiate, ottiene per sé o per altri un vantaggio patrimoniale:
 a.
 
@@ -1380,7 +1388,22 @@ ai capoversi 1–3, ottiene per sé o per altri un vantaggio patrimoniale sfrutt
 un’informazione privilegiata per acquistare o alienare valori mobiliari ammessi al
 commercio in una borsa o in un’istituzione analoga alla borsa in Svizzera, oppure
 per impiegare strumenti finanziari che ne sono derivati.
-Art. 40a76
+
+79
+80
+
+20
+
+Abrogato dal n. 146 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
+Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mag. 2013
+(RU 2013 1103; FF 2011 6109).
+
+954.1
+
+L sulle borse
+
+Art. 40a81
 
 Manipolazione dei corsi
 
@@ -1400,18 +1423,6 @@ effettua acquisti e vendite di siffatti valori mobiliari direttamente o indirett
 
 unque, commettendo un atto di cui al capoverso 1, ottiene un vantaggio patrimoniale
 di oltre un milione di franchi.
-
-76
-
-20
-
-Introdotto dal n. I della LF del 28 set. 2012, in vigore dal 1° mag. 2013 (RU 2013 1103;
-FF 2011 6109).
-
-954.1
-
-Legge sulle borse
-
 Art. 41
 
 Violazione dell’obbligo di dichiarazione
@@ -1427,21 +1438,52 @@ b.
 
 omette, in quanto detentore di una partecipazione qualificata in una società
 mirata, di dichiarare l’acquisto o la vendita di titoli di partecipazione di detta
-società (art. 31).77
+società (art. 31).82
 
-2 ...78
-3 Chi ha agito per negligenza è punito con la multa sino a 1 000 000 di franchi.79
+2 ...83
+3 Chi ha agito per negligenza è punito con la multa sino a 1 000 000 di franchi.84
 4 In caso di recidiva entro cinque anni da una condanna passata in giudicato, la multa
 
-è di almeno 10 000 franchi.80
-Art. 41a81
+è di almeno 10 000 franchi.85
+Art. 41a86
 
 Violazione dell’obbligo di presentare un’offerta
 
 È punito con la multa sino a 10 milioni di franchi chiunque, intenzionalmente, non
 dà seguito a una decisione passata in giudicato che accerta l’obbligo di presentare
 un’offerta (art. 32).
-Art. 4282
+
+81
+82
+83
+84
+
+85
+
+86
+
+Introdotto dal n. I della LF del 28 set. 2012, in vigore dal 1° mag. 2013 (RU 2013 1103;
+FF 2011 6109).
+Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mag. 2013
+(RU 2013 1103; FF 2011 6109).
+Abrogato dal n. I della LF del 28 set. 2012, con effetto dal 1° mag. 2013 (RU 2013 1103;
+FF 2011 6109).
+Introdotto dal n. 16 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità federale
+di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205;
+FF 2006 2625).
+Nuovo testo giusta il n. 16 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità
+federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207
+5205; FF 2006 2625).
+Introdotto dal n. I della LF del 28 set. 2012, in vigore dal 1° mag. 2013 (RU 2013 1103;
+FF 2011 6109).
+
+21
+
+954.1
+
+Borse e commercio di valori mobiliari
+
+Art. 4287
 
 Violazione degli obblighi della società mirata
 
@@ -1460,39 +1502,7 @@ fornisce in questo parere indicazioni inveritiere o incomplete (art. 29 cpv. 1).
 3 In caso di recidiva entro cinque anni da una condanna passata in giudicato, la multa
 
 è di almeno 10 000 franchi.
-
-77
-78
-79
-
-80
-
-81
-82
-
-Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mag. 2013
-(RU 2013 1103; FF 2011 6109).
-Abrogato dal n. I della LF del 28 set. 2012, con effetto dal 1° mag. 2013 (RU 2013 1103;
-FF 2011 6109).
-Introdotto dal n. 16 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità federale
-di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205;
-FF 2006 2625).
-Nuovo testo giusta il n. 16 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità
-federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207
-5205; FF 2006 2625).
-Introdotto dal n. I della LF del 28 set. 2012, in vigore dal 1° mag. 2013 (RU 2013 1103;
-FF 2011 6109).
-Nuovo testo giusta il n. 16 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità
-federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207
-5205; FF 2006 2625).
-
-21
-
-954.1
-
-Credito
-
-Art. 42a83
+Art. 42a88
 
 Violazione degli obblighi del commerciante di valori mobiliari
 
@@ -1511,19 +1521,15 @@ viola gli obblighi di dichiarazione di cui all’articolo 15.
 3 In caso di recidiva entro cinque anni da una condanna passata in giudicato, la multa
 
 è di almeno 10 000 franchi.
-Art. 4384
+Art. 4389
 
 Violazione del segreto professionale
 
 1 È punito con una pena detentiva sino a tre anni o con una pena pecuniaria chiun-
 
 que, intenzionalmente:
-a.
-
-rivela un segreto che gli è confidato nella sua qualità di organo, di impiegato, di mandatario o di liquidatore di una borsa o di un commerciante di valori
-mobiliari oppure come organo o collaboratore di una società di audit o di cui
-ha notizia a ragione della sua carica o funzione;
-
+a.90 rivela un segreto che gli è confidato nella sua qualità di organo, di impiegato, di mandatario o di liquidatore di una borsa o di un commerciante di
+valori mobiliari o di cui ha notizia per la sua carica o funzione;
 b.
 
 tenta di istigare a una simile violazione del segreto professionale.
@@ -1532,6 +1538,33 @@ tenta di istigare a una simile violazione del segreto professionale.
 3 In caso di recidiva entro cinque anni da una condanna passata in giudicato, la pena
 
 pecuniaria è di almeno 45 aliquote giornaliere.
+
+87
+
+88
+
+89
+
+90
+
+22
+
+Nuovo testo giusta il n. 16 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità
+federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207
+5205; FF 2006 2625).
+Introdotto dal n. 16 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità federale
+di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205;
+FF 2006 2625).
+Nuovo testo giusta il n. 16 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità
+federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207
+5205; FF 2006 2625).
+Nuovo testo giusta il n. 6 dell’all. alla L del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015
+(RU 2014 4073; FF 2013 5901).
+
+954.1
+
+L sulle borse
+
 4 La rivelazione del segreto è punibile anche dopo la cessazione della carica, della
 
 funzione o dell’esercizio della professione.
@@ -1541,38 +1574,14 @@ di dare informazioni all’autorità e sull’obbligo di testimoniare in giudizi
 6 Il perseguimento e il giudizio delle azioni punibili in conformità di queste disposi-
 
 zioni competono ai Cantoni. Sono applicabili le disposizioni generali del Codice
-penale85.
-Art. 4486
+penale91.
+Art. 4492
 
 Competenza
 
 1 Il perseguimento e il giudizio delle azioni punibili in conformità degli articoli 40
 
 e 40a competono alla giurisdizione federale.
-
-83
-
-84
-
-85
-86
-
-22
-
-Introdotto dal n. 16 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità federale
-di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205;
-FF 2006 2625).
-Nuovo testo giusta il n. 16 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità
-federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207
-5205; FF 2006 2625).
-RS 311.0
-Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mag. 2013
-(RU 2013 1103; FF 2011 6109).
-
-954.1
-
-Legge sulle borse
-
 2 La delega di questa competenza alle autorità cantonali è esclusa.
 
 Sezione 10: Disposizioni finali
@@ -1585,12 +1594,12 @@ Art. 46
 
 Modifica del Codice penale
 
-…87
+…93
 Art. 47
 
 Modifica della legge sulle banche
 
-…88
+…94
 Art. 48
 
 Legislazione cantonale
@@ -1605,7 +1614,24 @@ mobiliari non si applicano più alle borse e ai commercianti che hanno ottenuto 
 
 anno dopo l’entrata in vigore della presente legge, quelle concernenti i commercianti
 tre anni dopo la sua entrata in vigore.
+
+91
+92
+93
+94
+
+RS 311.0
+Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mag. 2013
+(RU 2013 1103; FF 2011 6109).
+La mod. può essere consultata alla RU 1997 68.
+La mod. può essere consultata alla RU 1997 68.
+
+23
+
+954.1
 Art. 49
+
+Borse e commercio di valori mobiliari
 
 Disposizioni transitorie per le borse
 
@@ -1626,23 +1652,10 @@ e di due anni per conformarsi alle esigenze legali. La FINMA può ridurre o pror
 2 Di norma la FINMA statuisce sul rilascio dell’autorizzazione entro tre anni a
 
 contare dall’entrata in vigore della presente legge.
-
-87
-88
-
-La mod. può essere consultata alla RU 1997 68.
-La mod. può essere consultata alla RU 1997 68.
-
-23
-
-954.1
-
-Credito
-
 3 Le persone che il 31 dicembre 1992 erano ammesse a una borsa svizzera in quanto
 
 stranieri o società dominate da stranieri non sono tenute a comprovare l’adempimento delle condizioni di reciprocità ai sensi dell’articolo 37.
-Art. 5189
+Art. 5195
 Art. 52
 
 Obbligo di presentare un’offerta
@@ -1652,7 +1665,7 @@ indirettamente o d’intesa con terzi titoli di partecipazione che assicurano lo
 società mirata devono presentare un’offerta relativa a tutti i titoli di partecipazione di
 questa società quotati in borsa, se con l’acquisto di titoli di partecipazione superano
 il limite del 50 per cento dei diritti di voto.
-Art. 5390
+Art. 5396
 
 Disposizioni transitorie della modifica del 28 settembre 2012
 
@@ -1663,24 +1676,9 @@ partecipazione retta per la prima volta dall’articolo 20, deve dichiarare la s
 
 modifica del 28 settembre 2012, sono rette per la prima volta dalle disposizioni della
 sezione 5.
-Art. 5491
-Art. 55
 
-Referendum ed entrata in vigore
-
-1 La presente legge sottostà al referendum facoltativo.
-2 Il Consiglio federale ne determina l’entrata in vigore.
-
-Data dell’entrata in vigore: 1° febbraio 199792
-Gli art. 2 lett. e, 20 cpv. 1–4 e 6, 21, 22, 23 cpv. 3–5, 24–27, 29 cpv. 1 e 2, 30 cpv. 1,
-31 cpv. 1–4, 32 cpv. 1–5 e 7, 33, 35 cpv. 2 lett. d ed e, 41 cpv. 1 lett. a e b, nonché cpv. 2,
-42 e 51–54: 1° gennaio 1998.93
-
-89
-90
-91
-92
-93
+95
+96
 
 24
 
@@ -1688,7 +1686,37 @@ Abrogato dal n. I della LF del 28 set. 2012, con effetto dal 1° mag. 2013 (RU 2
 FF 2011 6109).
 Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mag. 2013
 (RU 2013 1103; FF 2011 6109).
+
+954.1
+
+L sulle borse
+
+Art. 5497
+Art. 55
+
+Referendum ed entrata in vigore
+
+1 La presente legge sottostà al referendum facoltativo.
+2 Il Consiglio federale ne determina l’entrata in vigore.
+
+Data dell’entrata in vigore: 1° febbraio 199798
+Gli art. 2 lett. e, 20 cpv. 1–4 e 6, 21, 22, 23 cpv. 3–5, 24–27, 29 cpv. 1 e 2, 30 cpv. 1,
+31 cpv. 1–4, 32 cpv. 1–5 e 7, 33, 35 cpv. 2 lett. d ed e, 41 cpv. 1 lett. a e b, nonché cpv. 2,
+42 e 51–54: 1° gennaio 1998.99
+
+97
+98
+99
+
 Abrogato dal n. I della LF del 28 set. 2012, con effetto dal 1° mag. 2013 (RU 2013 1103;
 FF 2011 6109).
-DCF del 2 dic. 1996 (RU 1997 84).
+DCF del 2 dic. 1996.
 Art. 1 dell’O del 13 ago. 1997 (RU 1997 2044).
+
+25
+
+954.1
+
+26
+
+Borse e commercio di valori mobiliari
