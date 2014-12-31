@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "620.1"
 title: "Gesetz über die Walliser Kantonalbank"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/94470/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/94472/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18741"
 format: "pdf"
 ---
@@ -63,12 +63,16 @@ Interesse der Walliser Wirtschaft liegen.
 Aufgehoben.
 Art. 5
 Staatsgarantie
+1
 Der Staat haftet für alle Verbindlichkeiten der Bank.
+2
+Die Bank entschädigt diese Garantie durch die jährliche Zahlung eines
+Betrags an den Staat, der 0,7 Prozent der erforderlichen Eigenmittel im Sinne
 
 620.1
--22
-
-Art. 6
+-2der Bundesgesetzgebung über die Banken entspricht und aufgrund der
+Vorjahresrechnung der Bank festgelegt wird.4
+Art. 6 2
 Übrige anwendbare Bestimmungen
 Nebst dem vorliegenden Gesetz wird die Bank geregelt durch die
 anwendbaren Bestimmungen des Bundesgesetzes über die Banken und
@@ -118,23 +122,26 @@ Die Organe der Bank sind:
 - die Generaldirektion,
 - der Revisor gemäss Obligationenrecht.
 Art. 11 2
-1
 
 Generalversammlung
 
+1
+
 Die Generalversammlung ist das oberste Organ der Bank.
-2
 Die Generalversammlung hat insbesondere folgende Kompetenzen:
 a) sie beschliesst und ändert die Statuten;
 b) aufgehoben;
-c) sie genehmigt den Jahresbericht und die Jahresrechnung nach
+c) sie genehmigt den Jahresbericht und die Jahresrechnung
 Kenntnisnahme des Berichts des Revisors gemäss OR;
 d) sie erteilt dem Verwaltungsrat Entlastung;
-e) sie beschliesst über die Verwendung des Reingewinnes und legt
-insbesondere die auszuschüttende Dividende fest;
+2
+
+nach
 
 620.1
--3f) sie beschliesst über die Herausgabe von Titeln mit Anspruch auf den
+-3e) sie beschliesst über die Verwendung des Reingewinnes und legt
+insbesondere die auszuschüttende Dividende fest;
+f) sie beschliesst über die Herausgabe von Titeln mit Anspruch auf den
 Gewinn und den Liquidationssaldo;
 g) sie wählt die Mitglieder des Verwaltungsrates und bezeichnet auf
 Vorschlag des Staatsrates seinen Präsidenten und seinen Vizepräsidenten;
@@ -413,6 +420,12 @@ n.W.: Art. 2, 4, 6, 10 bis 12, 14 bis 19, 21 bis
 a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut
 3
 Änderung vom 14. Juni 2013
+4
+
+Änderung vom 12. März 2014 (Dekret über
+die erste Phase der Prüfung der Aufgaben und
+Strukturen des Staates vom 12. März 2014
+(PAS 1), Ziff. 7)
 
 Powered by TCPDF (www.tcpdf.org)
 
@@ -432,5 +445,8 @@ GS/VS 2001, 56
 
 Abl. Nr. 27/2013,
 Abl. Nr. 49/2013
+Abl. Nr. 15/2014;
+Abl. Nr. 41/2014
 
 01.01.14
+01.01.2015
