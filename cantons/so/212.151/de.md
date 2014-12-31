@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "212.151"
 title: "Einführungsgesetz über die BVG- und Stiftungsaufsicht"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/81243/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/81245/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16447"
 format: "pdf"
 ---
@@ -12,10 +12,10 @@ format: "pdf"
 212.151
 Einführungsgesetz über die BVG- und
 Stiftungsaufsicht (EG Stiftungsaufsicht)
-Vom 8. November 2011 (Stand 1. Januar 2012)
+Vom 8. November 2011 (Stand 1. Januar 2015)
 
 Der Kantonsrat von Solothurn
-gestützt auf Artikel 52 des Schlusstitels des Schweizerischen Zivilgesetzbuches vom 10. Dezember 19071) sowie auf Artikel 61 und 97 des Bundesgesetzes über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
+gestützt auf Artikel 52 des Schlusstitels des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907 1) sowie auf Artikel 61 und 97 des Bundesgesetzes über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
 vom 19. März 20102) sowie auf Artikel 35, 71 Absatz 1 und 85 Absatz 1 der
 Verfassung des Kantons Solothurn vom 8. Juni 1986 3)
 nach Kenntnisnahme von Botschaft und Entwurf des Regierungsrates vom
@@ -33,6 +33,36 @@ Aufgaben
 1
 Die BVG- und Stiftungsaufsicht erfüllt die dem Kanton nach der Bundesgesetzgebung übertragenen Aufsichtsaufgaben bei Vorsorgeeinrichtungen
 und klassischen Stiftungen.
+§ 2bis* Gebühren
+1
+Die BVG- und Stiftungsaufsicht Solothurn erhebt folgende Gebühren:
+a)
+jährliche Aufsichtsgebühren;
+b)
+Gebühren für einzelne Prüfungen, Verfügungen und weitere Dienstleistungen;
+c)
+eine Gebühr zur Deckung der jährlichen Aufsichtsabgaben sowie allfälliger Abgaben für Verfügungen und Dienstleistungen an die
+Oberaufsichtskommission BVG.
+2
+Die Gebühren decken grundsätzlich die gesamten Kosten der BVG- und
+Stiftungsaufsicht einschliesslich der Abgaben an die Oberaufsichtskommission und allfälliger Einlagen in einen Reservefonds.
+3
+Von den Sammel- und Gemeinschaftseinrichtungen wird ein pauschaler
+Zuschlag erhoben.
+
+1)
+2)
+3)
+
+SR 210.
+SR 831.40.
+BGS 111.1.
+
+GS 2011, 23
+
+1
+
+212.151
 § 3
 Ausübung
 1
@@ -51,24 +81,10 @@ Verfügung von Todes wegen im Sinne von Artikel 86a ZGB. Sie nimmt auch
 unwesentliche Änderungen der Stiftungsurkunden im Sinne von Artikel
 86b ZGB vor.
 3
-Über die Aufhebung von Stiftungen im Sinne von Artikel 88 Absatz 1 Zif fern 1 und 2 ZGB entscheidet die BVG- und Stiftungsaufsicht.
-1)
-2)
-3)
-
-SR 210.
-SR 831.40.
-BGS 111.1.
-
-GS 2011, 23
-
-1
-
-212.151
+Über die Aufhebung von Stiftungen im Sinne von Artikel 88 Absatz 1 Ziffern 1 und 2 ZGB entscheidet die BVG- und Stiftungsaufsicht.
+4
 Für Personalfürsorgestiftungen und Vorsorgeeinrichtungen bleibt das
 Bundesrecht vorbehalten.
-4
-
 § 5
 Öffentlich-rechtliche Stiftungen
 1
@@ -77,7 +93,7 @@ dieses Gesetzes gelten unter Vorbehalt von Absatz 2 sinngemäss auch für
 die öffentlich-rechtlichen Stiftungen des kantonalen und kommunalen
 Rechts.
 2
-Zur Änderung des Zweckes (Art. 86 Abs. 1 ZGB), zur Änderung der Orga nisation (Art. 85 ZGB) oder zur Aufhebung einer öffentlich-rechtlichen Stiftung des kantonalen und kommunalen Rechts (Art. 88 Abs. 1 Ziff. 1 ZGB)
+Zur Änderung des Zweckes (Art. 86 Abs. 1 ZGB), zur Änderung der Organisation (Art. 85 ZGB) oder zur Aufhebung einer öffentlich-rechtlichen Stiftung des kantonalen und kommunalen Rechts (Art. 88 Abs. 1 Ziff. 1 ZGB)
 ist jene Behörde zuständig, welche die Stiftung errichtet hat. Ist der Zweck
 einer solchen Stiftung widerrechtlich oder unsittlich geworden (Art. 88
 Abs. 1 Ziff. 2 ZGB), so hebt der Regierungsrat die Stiftung auf.
@@ -105,7 +121,11 @@ Zusammensetzung der Aufsichtskommission
 Die Aufsichtskommission setzt sich zusammen aus:
 a)
 drei verwaltungsunabhängigen Mitgliedern;
+2
+
+212.151
 b)
+
 der Geschäftsleitung der BVG- und Stiftungsaufsicht (von Amtes wegen mit beratender Stimme).
 2
 Die Wahl erfolgt auf eine verfassungsmässige Amtsdauer.
@@ -125,12 +145,8 @@ e)
 genehmigt die Jahresrechnung und den Jahresbericht;
 f)
 behandelt Aufsichtsbeschwerden gegen die BVG- und Stiftungsaufsicht;
-g)
-wählt die Revisionsstelle.
-
-2
-
-212.151
+g)* wählt die Revisionsstelle;
+h)* erlässt eine Gebührenordnung.
 § 10
 Entschädigung
 1
@@ -168,6 +184,14 @@ Er kann Vollzugsbestimmungen erlassen.
 Er wählt den Präsidenten oder die Präsidentin und die weiteren Mitglieder der Aufsichtskommission.
 4
 Die von der Aufsichtskommission beschlossenen Erlasse sind dem Regierungsrat zur Genehmigung zu unterbreiten.
+
+1)
+
+BGS 126.511.31.
+
+3
+
+212.151
 § 15
 Kantonsrat
 1
@@ -185,14 +209,6 @@ Rechtsschutz
 1
 Soweit das Bundesrecht keine anderen Rechtsmittel vorschreibt, kann gegen Verfügungen der BVG- und Stiftungsaufsicht und Entscheide des Regierungsrates beim Verwaltungsgericht des Kantons Solothurn Beschwerde
 geführt werden.
-
-1)
-
-BGS 126.511.31.
-
-3
-
-212.151
 § 18
 Strafbestimmung
 1
@@ -207,13 +223,10 @@ Das Gesetz tritt am 1. Januar 2012 in Kraft.
 2
 § 4 unterliegt der Genehmigung des Bundes.
 3
-Das Gesetz tritt am 1. Januar 2014 ausser Kraft. Der Regierungsrat kann,
-sofern es die Verhandlungen zu einer Regionalisierung der BVG- und Stiftungsaufsicht erfordern, die Ausserkraftsetzung um maximal ein Jahr aufschieben.
+Das Gesetzt tritt am 1. Januar 2016 ausser Kraft. Der Regierungsrat kann,
+sofern es die Verhandlungen zu einer Regionalisierung der BVG- und Stiftungsaufsicht erfordern, die Ausserkraftsetzung um maximal ein Jahr aufschieben.1)*
 4
-Die Aufsichtskommission erlässt bis spätestens zum 1. Januar 2014 eine
-Gebührenordnung, die im Grundsatz für die BVG- und Stiftungsaufsicht
-kostendeckende Gebühren vorsieht. Bis zum Erlass dieser Gebührenordnung erhebt die BVG- und Stiftungsaufsicht Gebühren gemäss der am 31.
-Dezember 2011 geltenden Gebührenregelung.
+…*
 5
 Bis zum Ausserkrafttreten dieses Gesetzes ist das Gesetz über die Haftung
 des Staates, der Gemeinden, der öffentlich-rechtlichen Körperschaften und
@@ -227,4 +240,87 @@ Vom Bund genehmigt am 25. Januar 2012.
 Inkrafttreten am 1. Januar 2012.
 Publiziert im Amtsblatt vom 2. März 2012.
 
+1)
+
 4
+
+Mit RRB Nr. 2015/1213 vom 11. August 2015 wurde die Ausserkraftsetzung um
+ein Jahr aufgeschoben.
+
+212.151
+* Änderungstabelle - Nach Beschluss
+Beschluss
+12.11.2014
+12.11.2014
+12.11.2014
+12.11.2014
+12.11.2014
+
+Inkrafttreten
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+
+Element
+§ 2bis
+§ 9 Abs. 1, g)
+§ 9 Abs. 1, h)
+§ 19 Abs. 3
+§ 19 Abs. 4
+
+Änderung
+eingefügt
+geändert
+eingefügt
+geändert
+aufgehoben
+
+GS Fundstelle
+GS 2014, 66
+GS 2014, 66
+GS 2014, 66
+GS 2014, 66
+GS 2014, 66
+
+5
+
+212.151
+* Änderungstabelle - Nach Artikel
+Element
+§ 2bis
+§ 9 Abs. 1, g)
+§ 9 Abs. 1, h)
+§ 19 Abs. 3
+§ 19 Abs. 4
+
+6
+
+Beschluss
+12.11.2014
+12.11.2014
+12.11.2014
+12.11.2014
+12.11.2014
+
+Inkrafttreten
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+
+Änderung
+eingefügt
+geändert
+eingefügt
+geändert
+aufgehoben
+
+GS Fundstelle
+GS 2014, 66
+GS 2014, 66
+GS 2014, 66
+GS 2014, 66
+GS 2014, 66
