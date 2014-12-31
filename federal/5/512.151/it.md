@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/679"
 title: "Ordinanza del DDPS del 28 novembre 2003 concernente l'istruzione premilitare (OISP-DDPS)"
 short: "OISP-DDPS"
 lang: "it"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/679/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-679-20140101-it-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/679/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-679-20150101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,10 +16,10 @@ concernente l’istruzione premilitare
 512.151
 
 (OISP-DDPS)
-del 28 novembre 2003 (Stato 1° gennaio 2014)
+del 28 novembre 2003 (Stato 1° gennaio 2015)
 
 Il Dipartimento federale della difesa, della protezione della popolazione e
-dello sport,
+dello sport (DDPS),
 visti gli articoli 2 e 7 dell’ordinanza del 26 novembre 20031 concernente l’istruzione
 premilitare,
 ordina:
@@ -274,7 +274,7 @@ Non pubblicata nella RU.
 
 Istruzione premilitare. O del DDPS
 
-Allegato
+Allegato7
 (art. 6 cpv. 1)
 
 Indennità
@@ -351,15 +351,22 @@ Indennità di trasporto per i funzionari e i partecipanti
 
 1 I funzionari interessati e i partecipanti ai corsi d’istruzione premilitare e ai corsi per
 
-l’istruzione dei monitori dell’istruzione premilitare ricevono una tessera di legittimazione per il ritiro di un biglietto di seconda classe a metà prezzo per il viaggio di
-andata e ritorno dal luogo di domicilio al luogo in cui si tiene il corso.
-2 Gli ufficiali e i sottufficiali superiori che viaggiano in uniforme ricevono un’inden-
+l’istruzione dei monitori dell’istruzione premilitare ricevono un buono per il ritiro di
+7
 
-nità pari alla metà della spesa comprovata per il biglietto di prima classe.
+Aggiornato dal n. III 2 dell’O del DDPS del 1° dic. 2014, in vigore dal 1° gen. 2015
+(RU 2014 4495).
+
 5
 
 512.151
 
-6
-
 Istruzione
+
+un biglietto di seconda classe a metà prezzo per il viaggio di andata e ritorno dal
+luogo di domicilio al luogo in cui si tiene il corso.
+2 Gli ufficiali e i sottufficiali superiori che viaggiano in uniforme ricevono un’inden-
+
+nità pari alla metà della spesa comprovata per il biglietto di prima classe.
+
+6

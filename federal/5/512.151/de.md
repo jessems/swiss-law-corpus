@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/679"
 title: "Verordnung des VBS vom 28. November 2003 über die vordienstliche Ausbildung (VAusb-VBS)"
 short: "VAusb-VBS"
 lang: "de"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/679/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-679-20140101-de-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/679/20150101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-679-20150101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,9 +16,10 @@ Verordnung des VBS
 512.151
 
 (VAusb-VBS)
-vom 28. November 2003 (Stand am 1. Januar 2014)
+vom 28. November 2003 (Stand am 1. Januar 2015)
 
-Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport,
+Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport
+(VBS),
 gestützt auf die Artikel 2 und 7 der Verordnung vom 26. November 20031
 über die vordienstliche Ausbildung,
 verordnet:
@@ -261,11 +262,10 @@ Diese Verordnung tritt am 1. Januar 2004 in Kraft.
 
 In der AS nicht veröffentlicht.
 
-512.151
-
 Vordienstliche Ausbildung. V des VBS
 
-Anhang
+512.151
+Anhang7
 (Art. 6 Abs. 1)
 
 Entschädigungen und Vergütungen
@@ -341,19 +341,24 @@ Ziff. 3
 Transportkostenvergütungen an Funktionärinnen und Funktionäre
 sowie Teilnehmerinnen und Teilnehmer
 
-1 Die Funktionärinnen und Funktionäre sowie Teilnehmerinnen und Teilnehmer an
+1 Die Funktionärinnen und Funktionäre sowie die Teilnehmerinnen und Teilnehmer
 
-Ausbildungs- und Ausbildungsleiterkursen erhalten eine Ausweiskarte zum Bezug
-eines Billetts 2. Klasse zum halben Preis für die Reise vom Wohnort an den Kursort
-und zurück.
-2 Offiziere und höhere Unteroffiziere, die in Uniform reisen, erhalten eine Ver-
+an Ausbildungs- und Ausbildungsleiterkursen erhalten einen Gutschein zum Bezug
 
-gütung in der Höhe der halben nachgewiesenen Billettkosten 1. Klasse.
+7
+
+Bereinigt gemäss Ziff. III 2 der V des VBS vom 1. Dez. 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 4495).
 
 5
 
 512.151
 
-6
-
 Ausbildung
+
+eines Halbtax-Bahnbilletts zweiter Klasse für die Reise vom Wohnort an den Kursort und zurück.
+2 Offiziere und höhere Unteroffiziere, die in Uniform reisen, erhalten eine Ver-
+
+gütung in der Höhe der halben nachgewiesenen Billettkosten 1. Klasse.
+
+6
