@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "181.1"
 title: "Loi d'organisation judiciaire"
 lang: "fr"
-version: "2014-05-01"
-source: "https://www.lexfind.ch/tolv/46501/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/46503/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8719"
 format: "pdf"
 ---
@@ -327,8 +327,10 @@ Gouvernement et du Conseil de surveillance de la magistrature;
 5
 
 181.1
-b) statuer sur les requêtes tendant à la révocation des fonctionnaires de
-l’Etat et des communes.
+b)17) statuer sur les recours formés contre les décisions de licenciement du
+personnel de l'Etat;
+c)18) statuer sur les requêtes tendant à la révocation des fonctionnaires des
+communes.
 c) Formation des
 sections
 1. En général
@@ -357,7 +359,7 @@ juges, des procureurs et des greffiers.
 2
 
 Le programme général de formation du personnel de l’Etat est également
-ouvert aux juges, aux procureurs et aux fonctionnaires de la justice.
+ouvert aux juges, aux procureurs et aux employés de l'ordre judiciaire.17)
 Formation des
 stagiaires
 
@@ -532,11 +534,11 @@ une période déterminée.
 Activités
 accessoires
 
-Art. 49
-Le Gouvernement peut, sur préavis de l’autorité judiciaire
-concernée, autoriser les fonctionnaires et les employés de l’ordre judiciaire
-à exercer une activité accessoire rétribuée, dans la mesure où cette activité
-ne porte pas préjudice à leurs devoirs de service.
+Art. 4917) Le Gouvernement peut, sur préavis de l’autorité judiciaire
+concernée, autoriser les employés de l’ordre judiciaire à exercer une activité
+accessoire, dans la mesure où cette activité n'est pas incompatible avec
+l'exercice de leur fonction et ne porte pas préjudice à l'image du service
+public.
 
 Greffiers du
 Tribunal cantonal
@@ -554,6 +556,11 @@ greffier extraordinaire ayant la formation professionnelle voulue.
 Le Département de la Justice doit donner son accord lorsque
 l’engagement d’un greffier extraordinaire est prévu à plein temps pour une
 période supérieure à trois mois.
+
+9
+
+181.1
+
 Greffiers du
 Tribunal de
 première
@@ -564,9 +571,6 @@ Art. 51
 Le Tribunal de première instance dispose des greffiers
 nécessaires à l’exécution de ses tâches.
 
-9
-
-181.1
 2
 
 …9)
@@ -625,12 +629,12 @@ promesse solennelle devant le président du tribunal concerné.
 
 Les employés du Ministère public font la promesse solennelle devant le
 procureur général.
-Art. 589)
 
 10
 
 181.1
 
+Art. 589)
 Traitements et
 indemnités
 
@@ -675,6 +679,10 @@ d’organisation du Parlement5).
 
 L’indépendance des juges est réservée.
 
+11
+
+181.1
+
 SECTION 2 : Compétences du Tribunal cantonal
 Surveillance des
 autorités
@@ -684,10 +692,6 @@ inférieures
 Art. 648) 1 Le Tribunal de première instance, le Ministère public et le
 Tribunal des mineurs sont placés sous la surveillance du Tribunal cantonal
 auquel ils font rapport sur leur activité chaque année.
-
-11
-
-181.1
 2
 
 Le Tribunal cantonal peut édicter, sous forme de circulaires, des
@@ -731,6 +735,10 @@ le procureur général.8)
 Les membres suppléants du Conseil de surveillance sont issus des
 mêmes organes que les titulaires.8)
 
+12
+
+181.1
+
 4
 
 La présidence du Conseil de surveillance est exercée par le président du
@@ -741,10 +749,6 @@ première instance.
 Une procédure disciplinaire pendante à la fin de l'année civile est traitée
 jusqu'à son terme par le Conseil de surveillance dans la composition qui
 était la sienne lors de l'introduction de la procédure.
-
-12
-
-181.1
 6
 
 Le Conseil de surveillance édicte son règlement interne, en précisant en
@@ -788,6 +792,11 @@ est réintégré dans ses droits. Il recouvre notamment le traitement dont il a
 
 D'autres mesures provisionnelles peuvent être prises afin de conserver un
 état de fait ou de droit ou pour sauvegarder des intérêts menacés.
+
+13
+
+181.1
+
 Instruction
 
 Art. 69b10) 1 Une fois ouverte, la procédure disciplinaire débute par une
@@ -797,11 +806,6 @@ Conseil de surveillance peut désigner un enquêteur parmi ses membres ou,
 si les circonstances du cas le commandent, charger une personne
 extérieure de conduire l'instruction ou de procéder à des actes d'enquête
 déterminés.
-
-13
-
-181.1
-
 2
 
 Le juge ou le procureur impliqué dans l'enquête doit collaborer à
@@ -850,21 +854,18 @@ incriminés.
 Le délai est interrompu par tout acte d'instruction du Conseil de
 surveillance ou de l'enquêteur.
 
+14
+
+181.1
 3
 
 La poursuite disciplinaire se prescrit en tout cas par dix ans à compter de
 la commission des faits incriminés.
-
 4
 
 Si la violation des devoirs de la charge constitue un acte punissable
 pénalement, la prescription plus longue prévue par le droit pénal s'applique
 à la poursuite disciplinaire.
-
-14
-
-181.1
-
 Huis clos et
 secret de
 fonction
@@ -875,13 +876,8 @@ décision ont lieu à huis clos.8)
 
 Les membres du Conseil de surveillance sont soumis au secret de
 fonction.
-Employés
-
-Art. 718) La responsabilité disciplinaire des greffiers et des employés de
-l’administration judiciaire est régie par la législation sur le personnel de
-l'Etat.
+Art. 7119)
 CHAPITRE IX : Dispositions transitoires et finales
-
 Compétences du
 Gouvernement
 
@@ -913,16 +909,15 @@ Article 6, chiffre 1, lettre b
 …12)
 Article 7
 …12)
-Loi du 26 octobre 1978 sur le statut des magistrats, fonctionnaires et
-employés de la République et Canton du Jura4)
-Article premier, alinéa 2, lettre b
-12)
-
-…
 
 15
 
 181.1
+
+Loi du 26 octobre 1978 sur le statut des magistrats, fonctionnaires et
+employés de la République et Canton du Jura4)
+Article premier, alinéa 2, lettre b
+…12)
 Loi du 30 juin 1983 instituant le Conseil de prud'hommes13)
 Article 16a, alinéa 1
 …12)
@@ -945,6 +940,11 @@ Article 31, alinéa 3
 …12)
 Article 75, alinéa 2
 …12)
+
+16
+
+181.1
+
 Modification des
 appellations
 
@@ -958,10 +958,6 @@ terminologie. En particulier, sont remplacés le ou les termes de :
 "tribunal civil" par ceux de "juge civil";
 "juge d’instruction cantonal" par ceux de "juge d’instruction";
 "avocat général des mineurs" par ceux de "substitut du procureur";
-
-16
-
-181.1
 "Autorité cantonale de surveillance en matière de poursuites et faillites" par
 ceux de "Cour des poursuites et faillites";
 "Chambre de révocation" par ceux de "Chambre administrative".
@@ -991,6 +987,10 @@ RÉPUBLIQUE ET CANTON DU JURA
 La présidente : Elisabeth Baume-Schneider
 Le vice-chancelier : Jean-Claude Montavon
 
+17
+
+181.1
+
 Annexe
 Modification d’actes législatifs
 Loi sur les droits politiques (RSJU 161.1)
@@ -999,9 +999,6 @@ Loi sur le statut des magistrats, fonctionnaires et employés de la
 République et Canton du Jura (RSJU 173.11)
 Les modifications ont été insérées dans les actes législatifs concernés.
 
-17
-
-181.1
 1)
 
 RSJU 101
@@ -1039,6 +1036,18 @@ RSJU 182.35
 Texte inséré dans ledit code
 16)
 RSJU 190.11
+17)
+Nouvelle teneur selon le ch. X de la loi du 1er octobre 2014 portant modification des
+actes législatifs liés au changement de statut des magistrats, fonctionnaires, employés
+de l’Etat et des enseignants, en vigueur depuis le 1er janvier 2015
+18)
+Introduite par le ch. X de la loi du 1er octobre 2014 portant modification des actes
+législatifs liés au changement de statut des magistrats, fonctionnaires, employés de
+l’Etat et des enseignants, en vigueur depuis le 1er janvier 2015
+19)
+Abrogé par le ch. X de la loi du 1er octobre 2014 portant modification des actes législatifs
+liés au changement de statut des magistrats, fonctionnaires, employés de l’Etat et des
+enseignants, en vigueur depuis le 1er janvier 2015
 2)
 
 18
