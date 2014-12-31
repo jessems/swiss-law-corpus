@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "211.1"
 title: "Loi d'introduction du Code civil suisse"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/48066/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/48070/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9049"
 format: "pdf"
 ---
@@ -1118,17 +1118,7 @@ le Code de procédure administrative est applicable10).
 
 211.1
 
-3. Statut du
-personnel
-
-Art. 10122) La loi sur le statut des magistrats, fonctionnaires et employés de
-la République et Canton du Jura27) est applicable aux fonctionnaires du
-registre foncier, notamment en ce qui concerne la récusation, la responsabilité
-de l'Etat pour la tenue du registre foncier, le droit de recours contre le
-fonctionnaire fautif, de même que la responsabilité disciplinaire, dans les
-limites fixées par les articles 955 et suivants du Code civil suisse. L'autorité de
-surveillance prononce les sanctions disciplinaires.
-
+Art. 10175)
 IV. Inscription au
 registre foncier
 1. Immeubles du
@@ -1180,15 +1170,16 @@ Ne sont pas publiées :
 a) les acquisitions faites par voie de succession;
 b) les acquisitions d'immeubles situés dans la zone à bâtir, lorsque leur
 contenance est inférieure à un are;
-
-19
-
-211.1
 c) les acquisitions d'immeubles situés hors de la zone à bâtir, lorsque leur
 contenance est inférieure à cinq ares;
 d) les acquisitions qui font l'objet d'un acte authentique simplifié28);
 e) les augmentations de parts de copropriété et de parts de propriété par
 étages de moins de dix pour cent.
+
+19
+
+211.1
+
 CHAPITRE VI : Des obligations
 A. Enchères
 I. Vente aux
@@ -1202,15 +1193,15 @@ juge administratif si de justes motifs l'exigent.
 
 Les ventes aux enchères ont lieu par le ministère d'un notaire du Canton qui
 en dressera procès-verbal; la criée est faite par :
-a) un agent de poursuites du district ou, à défaut, d'un autre district, s'il s'agit
-d'immeubles;
-b) un agent de poursuites ou une personne qualifiée proposée par le
-vendeur, s'il s'agit de meubles.29)
+a) un employé de l'office de poursuites et des faillites, s'il s'agit d'immeubles;
+b) un employé de l'office de poursuites et des faillites ou une personne
+qualifiée proposée par le vendeur, s'il s'agit de meubles.29)76)
 3
 
 Les ventes d'objets mobiliers dont la valeur totale n'excède pas 30 000
 francs peuvent être publiées suivant l'usage local; il suffit qu'elles aient lieu
-avec le concours d'un agent de poursuites ou d'un fonctionnaire communal.29)
+avec le concours d'un employé de l'office de poursuites et des faillites ou d'un
+employé communal.29)76)
 II. Autres ventes
 aux enchères
 
@@ -1240,10 +1231,6 @@ Art. 10830) Ne peuvent faire l'objet d'une action en justice les créances
 résultant de la consommation de boissons alcooliques sur incitation, ou de
 leur vente à des personnes en état d'ébriété.
 
-20
-
-211.1
-
 C. …
 
 Art. 10923)
@@ -1251,6 +1238,10 @@ Art. 10923)
 D. …
 
 Art. 11059)
+
+20
+
+211.1
 
 E. Registre du
 commerce
@@ -1655,6 +1646,14 @@ Nouvelle teneur selon le ch. I de la loi du 23 mai 2012, en vigueur depuis le 1e
 Introduit par le ch. I de la loi du 23 mai 2012, en vigueur depuis le 1er janvier 2013
 74)
 Abrogé(s) par le ch. I de la loi du 23 mai 2012, en vigueur depuis le 1er janvier 2013
+75)
+Abrogé par le ch. XIV de la loi du 1er octobre 2014 portant modification des actes législatifs
+liés au changement de statut des magistrats, fonctionnaires, employés de l’Etat et des
+enseignants, en vigueur depuis le 1er janvier 2015
+76)
+Nouvelle teneur selon le ch. XIV de la loi du 1er octobre 2014 portant modification des
+actes législatifs liés au changement de statut des magistrats, fonctionnaires, employés de
+l’Etat et des enseignants, en vigueur depuis le 1er janvier 2015
 
 26
 
@@ -1784,7 +1783,7 @@ II. Arrondissement..............................................................
 III. Organisation
 1. Dispositions d'exécution .......................................................................................... 99
 2. Recours ................................................................................................................. 100
-3. Statut du personnel................................................................................................ 101
+(article 101 abrogé)
 IV. Inscription au registre foncier
 1. Immeubles du domaine public ............................................................................... 102
 2. Réquisition des inscriptions par les notaires .......................................................... 103
