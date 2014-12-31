@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "422.231"
 title: "Verordnung über die Berufsfachschule Gesundheit und Soziales Brugg und die Höhere Fachschule Gesundheit und Soziales Aarau"
 lang: "de"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/4849/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/4850/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1331"
 format: "pdf"
 ---
@@ -14,7 +14,8 @@ format: "pdf"
 Verordnung
 über die Berufsfachschule Gesundheit und Soziales Brugg
 und die Höhere Fachschule Gesundheit und Soziales Aarau
-Vom 7. November 2007 (Stand 1. August 2012)
+(V BFGS und HFGS)
+Vom 7. November 2007 (Stand 1. Januar 2015)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 16 Abs. 4, 29 Abs. 3, 30 Abs. 3 und 46 Abs. 2 des Gesetzes über
@@ -31,17 +32,13 @@ Der Kanton führt die kantonale Berufsfachschule Gesundheit und Soziales (BFGS)
 Brugg und die Höhere Fachschule Gesundheit und Soziales (HFGS) Aarau.
 § 2
 Zusammensetzung der Schulleitung
+1
 Die beiden Schulen stehen je unter der Leitung einer Rektorin beziehungsweise
 eines Rektors sowie einer Stellvertreterin beziehungsweise eines Stellvertreters.
-
-1
-
 § 3
 Aufgaben und Kompetenzen der Schulleitung
-Die Aufgaben und Kompetenzen der Schulleitung ergeben sich aus dem Berufsauftrag der Schulleitung und den bei der Anstellung auszuhandelnden Pflichtenheften.
-
 1
-
+Die Aufgaben und Kompetenzen der Schulleitung ergeben sich aus dem Berufsauftrag der Schulleitung und den bei der Anstellung auszuhandelnden Pflichtenheften.
 1)
 2)
 
@@ -55,10 +52,11 @@ AGS 2007 S. 432
 
 422.231
 § 3a * Ressourcensteuerung
-1
 Für pädagogische und organisatorische Leistungen, die von den Schulen erbracht
 werden, stehen jeder Schule pro Lernender oder Lernendem Ressourcen im Umfang
 von insgesamt 2,7 Lehrpersonenlektionen pro Woche zur Verfügung.
+1
+
 § 4
 Zusammensetzung der Schulkommission
 1
@@ -69,6 +67,7 @@ Organisation der Arbeitswelt, Politik, Pädagogik und Jurisprudenz an. Die Rekto
 beziehungsweise der Rektor nimmt von Amts wegen an den Sitzungen der Schulkommission teil.
 § 5
 Organisation der Schulkommission
+1
 Die Amtszeit der Mitglieder der Schulkommission ist auf drei Amtsdauern beschränkt.
 2
 Die Präsidentin beziehungsweise der Präsident beruft die Schulkommission ein,
@@ -79,8 +78,6 @@ Die Schulkommission ist beschlussfähig, wenn die Mehrheit der Mitglieder anwese
 den Stichentscheid.
 4
 Beschlüsse können auch auf dem Zirkulationsweg gefasst werden.
-1
-
 § 6
 Aufgaben und Kompetenzen der Schulkommission
 Die Schulkommission kann als Ombudsstelle Beanstandungen von Lehrpersonen,
@@ -106,15 +103,14 @@ Sie kann insbesondere eine externe Evaluation anordnen.
 422.231
 § 8
 Qualitätsmanagement
-1
 Die Höhere Fachschule Gesundheit und Soziales Aarau verfügt über ein Qualitätsleitbild und ein Qualitätskonzept. Dieses enthält die Vorgehensweise bezüglich der
 Selbst- und Fremdevaluation.
+1
 
 2. Berufsfachschule Gesundheit und Soziales Brugg
 2.1. Angebot
 § 9
 Berufliche Grundbildungen und Weiterbildungen
-1
 Die Berufsfachschule Gesundheit und Soziales Brugg bietet folgende berufliche
 Grundbildungen an:
 a) * Fachfrau beziehungsweise Fachmann Gesundheit,
@@ -126,6 +122,12 @@ d) * Assistentin beziehungsweise Assistent Gesundheit und Soziales.
 Zusätzlich wird im Rahmen der beruflichen Grundbildungen der Allgemeinbildende Unterricht für Erwachsene angeboten.
 3
 Die Schulleitung entscheidet über die Durchführung von berufsorientierter Weiterbildung.
+1
+
+§ 9a * Berufsmaturität
+1
+Die Berufsfachschule Gesundheit und Soziales Brugg bietet den Berufsmaturitätslehrgang der Ausrichtung Gesundheit und Soziales sowohl lehrbegleitend (BM I) als
+auch für gelernte Berufsleute (BM II) an.
 
 2.2. … *
 2.2.1. … *
@@ -144,7 +146,9 @@ Die Schulleitung entscheidet über die Durchführung von berufsorientierter Weit
 § 13 *
 
 …
+3
 
+422.231
 § 14 *
 
 …
@@ -153,9 +157,6 @@ Die Schulleitung entscheidet über die Durchführung von berufsorientierter Weit
 
 …
 
-3
-
-422.231
 2.2.2. … *
 § 16 *
 
@@ -198,6 +199,9 @@ Die Schulleitung entscheidet über die Durchführung von berufsorientierter Weit
 
 …
 
+4
+
+422.231
 3. Höhere Fachschule Gesundheit und Soziales Aarau
 3.1. Allgemeines
 § 26
@@ -210,15 +214,10 @@ HF,
 b) * diplomierte Fachfrau Operationstechnik HF beziehungsweise diplomierter
 Fachmann Operationstechnik HF,
 c) * diplomierte Sozialpädagogin HF beziehungsweise diplomierter Sozialpädagoge HF.
-4
-
-422.231
 2
-
 Die Schulleitung entscheidet über die Durchführung berufsorientierter Weiterbildung.
 § 27
 Ausbildungsverhältnis
-1
 Die Studierenden werden nach erfolgreich absolvierter Zulassung entweder vom
 Kanton oder von einem Betrieb angestellt und von der jeweiligen Arbeitgeberin
 beziehungsweise vom jeweiligen Arbeitgeber entlöhnt. Die Anstellungsbedingungen
@@ -231,8 +230,11 @@ Lehrvertrag gemäss Art. 344 ff. des Obligationenrechts vom 30. März 1911 1) si
 3
 Die Hauptverantwortung für das Erreichen der Ausbildungsziele der Studierenden
 liegt bei der Höheren Fachschule Gesundheit und Soziales Aarau.
+1
+
 § 28
 Praktikumsvertrag
+1
 Die Höhere Fachschule Gesundheit und Soziales Aarau schliesst mit jedem Betrieb, der Studierende ausbildet, einen Vertrag. Dieser Vertrag regelt insbesondere,
 a)
 wie die Ausbildung der Studierenden während des Praktikums ausgestaltet
@@ -245,32 +247,26 @@ d)
 wie der Lernbereich Training und Transfer, der integraler Bestandteil der
 Lernbereiche Schule und berufliche Praxis ist, inhaltlich ausgestaltet werden
 soll.
+1)
 
-1
+SR 220
 
+5
+
+422.231
 § 29
 Schulgeld
-Studierende, die ihren Wohnsitz im Sinne des Regionalen Schulabkommens Gesundheitsberufe 2) ausserhalb des Kantons Aargau haben und für die kein anderer
+Studierende, die ihren Wohnsitz im Sinne des Regionalen Schulabkommens Gesundheitsberufe 1) ausserhalb des Kantons Aargau haben und für die kein anderer
 Kanton beziehungsweise Staat auf Grund einer Vereinbarung zu Lastenausgleichszahlungen verpflichtet ist, entrichten ein Schulgeld gemäss dem jeweils geltenden
 Tarif des vorerwähnten Regionalen Schulabkommens.
 1
 
 § 30
 Mitsprache der Studierenden und der Lehrpersonen
+1
 Das Organisationsstatut regelt die Mitsprache der Studierenden und der Lehrpersonen.
 2
 Zur Wahrnehmung der Mitsprache können sich die Studierenden organisieren.
-1
-
-1)
-2)
-
-SR 220
-Regionales Schulabkommen über die Finanzierung der Aus- und Weiterbildung für Gesundheitsberufe vom 12. Dezember 2002, SAR 420.550
-
-5
-
-422.231
 § 31
 Urlaubsgesuche
 1
@@ -288,6 +284,7 @@ drei- beziehungsweise vierjährigen Bildungsgang um maximal ein Ausbildungsjahr
 kürzen.
 § 33
 Zulassungsverfahren
+1
 Die Zulassung zum Bildungsgang erfolgt über eine Eignungsabklärung. Diese
 kann nach erfolgreichem in der Schweiz anerkanntem Abschluss der Sekundarstufe
 II absolviert werden.
@@ -301,15 +298,21 @@ c)
 Teilnahme an einem Eignungsgespräch.
 3
 Die einzelnen Elemente der Eignungsabklärung können einmal wiederholt werden.
+1)
+
+6
+
+Regionales Schulabkommen über die Finanzierung der Aus- und Weiterbildung für Gesundheitsberufe vom 12. Dezember 2002, SAR 420.550
+
+422.231
 4
+
 Die absolvierte Eignungsabklärung ist zwei Jahre lang gültig.
-1
 
 § 34
 Zulassungsentscheid
-Über die Zulassung zum Bildungsgang entscheidet die Schulleitung.
-
 1
+Über die Zulassung zum Bildungsgang entscheidet die Schulleitung.
 
 3.2.2. Promotion und Abschliessendes Qualifikationsverfahren
 § 35
@@ -320,35 +323,36 @@ Promotionsentscheid abgeschlossen. Die Promotion berechtigt zur Fortsetzung des
 Bildungsgangs beziehungsweise bestätigt dessen erfolgreichen Abschluss. *
 2
 Über die Erteilung der Promotion entscheidet die Schulleitung.
-
-6
-
-422.231
 § 36
 Beurteilung der Leistungen
-1
 Die Beurteilung der Leistungen beruht auf den zu erreichenden beruflichen Kompetenzen gemäss Rahmenlehrplan. Die Kriterien werden den Studierenden vorgängig bekannt gegeben.
 2
 Die Beurteilung der Leistungen erfolgt in Noten von A–F. Die Noten A–E werden
 für genügende Leistungen vergeben, die Note F für ungenügende. *
-§ 37 * Qualifikation im Lernbereich berufliche Praxis
 1
+
+§ 37 * Qualifikation im Lernbereich berufliche Praxis
 Die Qualifikation im Lernbereich berufliche Praxis erfolgt über eine Beurteilung
 der Kompetenzen gemäss Kompetenzkatalog. Die Beurteilung wird von den zuständigen Berufsbildnerinnen oder Berufsbildnern am Ende des Praktikums beziehungsweise Ausbildungsjahrs in Form eines schriftlichen Berichts sowie mit Noten
 gemäss § 36 Abs. 2 vorgenommen.
+1
+
 § 38 * Promotionsbedingungen
+1
 Bedingungen für die Promotion sind der Besuch aller Module des jeweiligen Semesters beziehungsweise der jeweiligen Phase, genügende Qualifikationen in den
 Lernbereichen Schule und berufliche Praxis sowie das Einreichen eines Dossiers zur
 Dokumentation von Lernprozessen, Erkenntnissen und Fähigkeiten.
-1
-
 § 39 * Wiederholungsmöglichkeiten
-1
 Werden die Promotionsbedingungen nicht erfüllt, muss das Semester, die Phase
 oder das Ausbildungsjahr wiederholt werden.
 2
 Während des Bildungsgangs kann nur einmal ein Semester, eine Phase oder ein
 Ausbildungsjahr wiederholt werden.
+1
+
+7
+
+422.231
 § 40
 Ausschluss aus der Schule
 Werden die Promotionsbedingungen auch nach der Wiederholung des Semesters,
@@ -360,6 +364,7 @@ Der Entscheid hinsichtlich des Ausschlusses wird durch die Schulleitung gefällt
 1
 
 § 41 * Bestehen des abschliessenden Qualifikationsverfahrens und Diplom
+1
 Die Höhere Fachschule Gesundheit und Soziales Aarau stellt nach erfolgreichem
 Absolvieren des abschliessenden Qualifikationsverfahrens folgende eidgenössische
 Diplome aus:
@@ -369,26 +374,18 @@ b)
 Fachfrau/Fachmann Operationstechnik HF,
 c)
 Sozialpädagogin/Sozialpädagoge HF.
-1
-
-7
-
-422.231
 2
-
 Die Schulleitung entscheidet über das Bestehen des abschliessenden Qualifikationsverfahrens, das aus einer Diplomarbeit, der Praktikumsqualifikation und einer
 mündlichen Prüfung besteht. Es müssen alle drei Teile bestanden werden.
 § 41a * Wiederholung des abschliessenden Qualifikationsverfahrens
 Eine ungenügende Diplomarbeit kann einmal verbessert werden. Eine ungenügende Praktikumsqualifikation oder eine mündliche Prüfung kann einmal wiederholt
 werden. Die Wiederholung der Praktikumsqualifikation ist frühestens sechs Monate
 nach der ersten Durchführung zulässig. Eine zweite Verbesserung oder Wiederholung ist nicht gestattet.
-
 1
 
 § 42 * Bestätigung
-Zusätzlich zum Diplom erhalten die Studierenden eine von der Schulleitung ausgestellte Bestätigung, welche Aufschluss über den absolvierten Bildungsgang gibt.
-
 1
+Zusätzlich zum Diplom erhalten die Studierenden eine von der Schulleitung ausgestellte Bestätigung, welche Aufschluss über den absolvierten Bildungsgang gibt.
 
 3.3. … *
 3.3.1. … *
@@ -404,6 +401,9 @@ Zusätzlich zum Diplom erhalten die Studierenden eine von der Schulleitung ausge
 
 …
 
+8
+
+422.231
 § 46 *
 
 …
@@ -425,9 +425,6 @@ Zusätzlich zum Diplom erhalten die Studierenden eine von der Schulleitung ausge
 
 …
 
-8
-
-422.231
 § 51 *
 
 …
@@ -457,6 +454,14 @@ Soweit diese Verordnung keine besonderen Bestimmungen enthält, ist die Verordnu
 
 …
 
+1)
+
+SAR 422.211
+
+9
+
+422.231
+
 § 58
 Publikation und Inkrafttreten
 1
@@ -471,11 +476,7 @@ HASLER
 Staatsschreiber
 DR. GRÜNENFELDER
 
-1)
-
-SAR 422.211
-
-9
+10
 
 422.231
 
@@ -538,8 +539,7 @@ Beschluss
 09.05.2012
 09.05.2012
 09.05.2012
-
-10
+04.06.2014
 
 Inkrafttreten
 01.09.2009
@@ -599,6 +599,7 @@ Inkrafttreten
 01.08.2012
 01.08.2012
 01.08.2012
+01.01.2015
 
 Element
 § 3a
@@ -658,6 +659,7 @@ Titel 2.2.3.
 § 25
 § 56
 § 57
+§ 9a
 
 Änderung
 eingefügt
@@ -717,6 +719,7 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+eingefügt
 
 AGS Fundstelle
 AGS 2009 S. 165
@@ -776,6 +779,9 @@ AGS 2012/3-16
 AGS 2012/3-16
 AGS 2012/3-16
 AGS 2012/3-16
+AGS 2014/4-3
+
+11
 
 422.231
 
@@ -785,6 +791,7 @@ Element
 § 9 Abs. 1, lit. a)
 § 9 Abs. 1, lit. c)
 § 9 Abs. 1, lit. d)
+§ 9a
 Titel 2.2.
 Titel 2.2.1.
 § 10
@@ -839,11 +846,14 @@ Titel 3.3.2.
 § 56 Abs. 3
 § 57
 
+12
+
 Beschluss
 03.06.2009
 09.05.2012
 09.05.2012
 09.05.2012
+04.06.2014
 09.05.2012
 09.05.2012
 09.05.2012
@@ -903,6 +913,7 @@ Inkrafttreten
 01.08.2012
 01.08.2012
 01.08.2012
+01.01.2015
 01.08.2012
 01.08.2012
 01.08.2012
@@ -961,6 +972,7 @@ Inkrafttreten
 eingefügt
 geändert
 aufgehoben
+eingefügt
 eingefügt
 aufgehoben
 aufgehoben
@@ -1021,6 +1033,7 @@ AGS 2009 S. 165
 AGS 2012/3-16
 AGS 2012/3-16
 AGS 2012/3-16
+AGS 2014/4-3
 AGS 2012/3-16
 AGS 2012/3-16
 AGS 2012/3-16
@@ -1074,5 +1087,3 @@ AGS 2012/3-16
 AGS 2009 S. 165
 AGS 2009 S. 165
 AGS 2012/3-16
-
-11
