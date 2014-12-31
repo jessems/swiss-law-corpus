@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.550"
 title: "Loi sur la Caisse de pensions pour la fonction publique du canton de Neuchâtel"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/63837/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/63838/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12196"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur la Caisse de pensions pour la fonction publique du
 canton de Neuchâtel (LCPFPub)1)
 
 Etat au
-1er janvier 2014
+1er janvier 2015
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu les préavis du Conseil d’administration de la Caisse de pensions de l’Etat
 de Neuchâtel, ainsi que des Comités de la Caisse de pensions du personnel
@@ -168,7 +168,7 @@ Dans des cas exceptionnels et motivés, la convention peut exclure certaines
 personnes ou catégories de personnes de l'assurance.
 Garantie
 
-Art. 9 1L'Etat et les communes garantissent les prestations dues à leur
+Art. 99) 1L'Etat et les communes garantissent les prestations dues à leur
 personnel en vertu de la présente loi. Leur garantie respective est répartie en
 proportion des engagements relatifs aux assurés actifs et pensionnés de
 chaque employeur émetteur de la garantie.
@@ -182,7 +182,7 @@ c) les sociétés ou institutions subventionnées ou liées économiquement ou
 financièrement à la fonction publique du canton de Neuchâtel.
 3
 
-Le Conseil d'Etat statue sur l'octroi de la garantie de l'Etat.
+Abrogé.
 
 4
 
@@ -205,7 +205,7 @@ partie du
 personnel d'un
 employeur affilié
 
-Art. 109) 1Les employeurs au sens de l'article 6, alinéa 2, peuvent décider en
+Art. 1010) 1Les employeurs au sens de l'article 6, alinéa 2, peuvent décider en
 tout temps, d'entente avec leur personnel, ou, si elle existe, avec la
 représentation de celui-ci, de ne plus affilier leur personnel à la Caisse.
 2
@@ -229,9 +229,12 @@ capitalisation intégrale pour le cas où ils devaient en ressortir dans un dél
 cinq ans.
 
 9)
+10)
 
 er
 
+Teneur selon L du 24 juin 2014 (RSN 601; FO 2014 N° 28) avec effet au 1 janvier 2015
+er
 Teneur selon L du 26 juin 2013 (FO 2013 N° 27) avec effet au 1 janvier 2014
 
 3
@@ -241,7 +244,7 @@ Affiliation
 Catégories
 d'assurés
 
-Art. 1110) 1Sont obligatoirement assurés, dès le 1er janvier qui suit le 17e
+Art. 1111) 1Sont obligatoirement assurés, dès le 1er janvier qui suit le 17e
 anniversaire, tous les membres du personnel des employeurs au sens de
 l'article 6 qui reçoivent un traitement annuel supérieur au montant fixé à l’article
 2, alinéa 1, LPP. Jusqu'au 31 décembre suivant le 19e anniversaire, ou
@@ -256,7 +259,7 @@ les conditions prévues par le règlement d'assurance de la Caisse.
 
 Les catégories de personnes citées à l’article 1j de l'ordonnance sur la
 prévoyance professionnelle vieillesse, survivants et invalidité (OPP 2), du 18
-avril 198411), ne sont pas assurées.
+avril 198412), ne sont pas assurées.
 4
 
 Le règlement d'assurance peut prévoir des dispositions particulières
@@ -267,13 +270,13 @@ particulières.
 
 Un seuil d'entrée inférieur à celui de la LPP peut être fixé par convention avec
 les employeurs au sens de l'article 6.
-Art. 12 et Art. 1312)
+Art. 12 et Art. 1313)
 
 CHAPITRE 4
 Organisation
 Organes
 
-Art. 1413) Les organes de la Caisse sont:
+Art. 1414) Les organes de la Caisse sont:
 a) le Conseil d'administration;
 b) le bureau du Conseil d'administration;
 c) les commissions du Conseil d'administration;
@@ -283,7 +286,7 @@ e) abrogée.
 Section 1: Conseil d'administration
 Compétences
 
-Art. 1514)
+Art. 1515)
 
 1
 
@@ -302,22 +305,22 @@ Il remplit les tâches suivantes, qui sont intransmissibles et inaliénables:
 
 a) définir le système de financement;
 
-10)
+11)
 
 er
 
 Teneur selon L du 26 juin 2013 (FO 2013 N° 27) avec effet au 1 janvier 2014
 RS 831.441.1
-12)
-er
-Abrogés par L du 26 juin 2013 (FO 2013 N° 27) avec effet au 1 janvier 2014
 13)
 er
-Teneur selon L du 26 juin 2013 (FO 2013 N° 27) avec effet au 1 janvier 2014
+Abrogés par L du 26 juin 2013 (FO 2013 N° 27) avec effet au 1 janvier 2014
 14)
 er
 Teneur selon L du 26 juin 2013 (FO 2013 N° 27) avec effet au 1 janvier 2014
-11)
+15)
+er
+Teneur selon L du 26 juin 2013 (FO 2013 N° 27) avec effet au 1 janvier 2014
+12)
 
 4
 
@@ -359,7 +362,7 @@ Il fixe une indemnité appropriée destinée à ses membres pour la
 participation à des séances et des cours de formation.
 Composition
 
-Art. 1615) 1Le Conseil d'administration se compose paritairement de
+Art. 1616) 1Le Conseil d'administration se compose paritairement de
 30 membres au maximum, désignés au début de chaque législature cantonale.
 2
 
@@ -374,7 +377,7 @@ Neuchâtel désignent leur représentant respectif.
 Les représentants des assurés sont désignés par les syndicats et
 associations professionnelles, proportionnellement à leurs effectifs d'assurés
 actifs. Les syndicats et associations professionnelles veillent à assurer une
-15)
+16)
 
 er
 
@@ -389,19 +392,19 @@ l'article 51 LPP.
 Si un membre renonce à son mandat avant la fin de ce dernier, il est
 immédiatement remplacé par un successeur qui termine le mandat de son
 prédécesseur.
-Art. 17 à Art. 2116)
+Art. 17 à Art. 2117)
 
 Section 2: Bureau du Conseil d'administration
-Art. 22 à Art. 2317)
+Art. 22 à Art. 2318)
 
 Section 3: Commissions du Conseil d'administration
-Art. 24 à Art. 2818)
+Art. 24 à Art. 2819)
 
 Section 4: Direction
-Art. 29 et Art. 3019)
+Art. 29 et Art. 3020)
 
 Section 5: Organe
-professionnelle20)
+professionnelle21)
 Tâches
 
 de
@@ -416,7 +419,7 @@ en
 
 prévoyance
 
-Art. 3121) 1L'organe de révision vérifie chaque année la gestion, la
+Art. 3122) 1L'organe de révision vérifie chaque année la gestion, la
 comptabilité et le placement de la fortune en vertu des dispositions de la LPP.
 2
 
@@ -429,30 +432,27 @@ CHAPITRE 5
 Prestations de la Caisse
 Principe
 
-Art. 3222) La Caisse verse dans le cadre de la prévoyance professionnelle
+Art. 3223) La Caisse verse dans le cadre de la prévoyance professionnelle
 des prestations dans les cas de prévoyance (retraite, décès et invalidité) et de
 libre passage (sortie, versement anticipé).
 
 Prestations
 
-Art. 32a23) La Caisse fixe dans le règlement d'assurance les dispositions
+Art. 32a24) La Caisse fixe dans le règlement d'assurance les dispositions
 (générales et particulières) s'appliquant aux prestations dans le cadre du
 financement fixé par la présente loi.
 
-Age ordinaire de la Art. 32b24)
+Age ordinaire de la Art. 32b25)
 e
 retraite
 
 L'âge ordinaire de la retraite est fixé au premier jour du mois qui
 suit le 64 anniversaire.
-16)
+17)
 
 er
 
 Abrogés par L du 26 juin 2013 (FO 2013 N° 27) avec effet au 1 janvier 2014
-er
-Abrogés par L du 26 juin 2013 (FO 2013 N° 27) avec effet au 1 janvier 2014
-18)
 er
 Abrogés par L du 26 juin 2013 (FO 2013 N° 27) avec effet au 1 janvier 2014
 19)
@@ -460,7 +460,7 @@ er
 Abrogés par L du 26 juin 2013 (FO 2013 N° 27) avec effet au 1 janvier 2014
 20)
 er
-Teneur selon L du 26 juin 2013 (FO 2013 N° 27) avec effet au 1 janvier 2014
+Abrogés par L du 26 juin 2013 (FO 2013 N° 27) avec effet au 1 janvier 2014
 21)
 er
 Teneur selon L du 26 juin 2013 (FO 2013 N° 27) avec effet au 1 janvier 2014
@@ -469,15 +469,18 @@ er
 Teneur selon L du 26 juin 2013 (FO 2013 N° 27) avec effet au 1 janvier 2014
 23)
 er
+Teneur selon L du 26 juin 2013 (FO 2013 N° 27) avec effet au 1 janvier 2014
+24)
+er
 Introduit par L du 26 juin 2013 (FO 2013 N° 27) avec effet au 1 janvier 2014
-17)
+18)
 
 6
 
 152.550
 Renchérissement
 
-Art. 32c25) Des allocations de renchérissement sont accordées aux
+Art. 32c26) Des allocations de renchérissement sont accordées aux
 pensionnés sur décision annuelle du Conseil d'administration en fonction
 notamment des objectifs et du chemin de recapitalisation et au maximum à
 50% de l'évolution de l'indice suisse des prix à la consommation.
@@ -485,7 +488,7 @@ notamment des objectifs et du chemin de recapitalisation et au maximum à
 Prestations de
 retraite
 
-Art. 3326) 1Le droit de rente de retraite ordinaire naît le mois qui suit le 64e
+Art. 3327) 1Le droit de rente de retraite ordinaire naît le mois qui suit le 64 e
 anniversaire de l'assuré.
 2
 
@@ -504,7 +507,7 @@ demander d'être mis au bénéficie d'une rente de retraite partielle.
 L'assuré actif peut, sous certaines conditions, demander le paiement d'un
 capital-retraite équivalant au maximum à 25% de sa prestation de libre
 passage.
-Art. 34 à Art. 4427)
+Art. 34 à Art. 4428)
 
 CHAPITRE 6
 Financement de la Caisse
@@ -528,7 +531,7 @@ Elles servent à couvrir l'ensemble des charges, notamment les frais de
 gestion.
 Bases de calculs
 
-Art. 45a28) 1Le montant des cotisations des assurés et des employeurs est
+Art. 45a29) 1Le montant des cotisations des assurés et des employeurs est
 déterminé sur la base du traitement cotisant. Celui-ci est égal au traitement de
 base tel qu'il est défini par la réglementation de la Caisse, diminué d'un
 montant de coordination.
@@ -537,23 +540,23 @@ montant de coordination.
 Le montant de coordination correspond à 7/12e du montant de la rente
 annuelle AVS maximale.
 
-24)
+25)
 
 er
 
 Introduit par L du 26 juin 2013 (FO 2013 N° 27) avec effet au 1 janvier 2014
+er
+Introduit par L du 26 juin 2013 (FO 2013 N° 27) avec effet au 1 janvier 2014
+27)
+er
+Teneur selon L du 26 juin 2013 (FO 2013 N° 27) avec effet au 1 janvier 2014
+28)
+er
+Abrogés par L du 26 juin 2013 (FO 2013 N° 27) avec effet au 1 janvier 2014
+29)
 er
 Introduit par L du 26 juin 2013 (FO 2013 N° 27) avec effet au 1 janvier 2014
 26)
-er
-Teneur selon L du 26 juin 2013 (FO 2013 N° 27) avec effet au 1 janvier 2014
-27)
-er
-Abrogés par L du 26 juin 2013 (FO 2013 N° 27) avec effet au 1 janvier 2014
-28)
-er
-Introduit par L du 26 juin 2013 (FO 2013 N° 27) avec effet au 1 janvier 2014
-25)
 
 7
 
@@ -561,7 +564,7 @@ Cotisations
 ordinaires pour le
 plan de base
 
-Art. 4629) 1Les cotisations ordinaires dues à la Caisse sont fixées à 24,5% du
+Art. 4630) 1Les cotisations ordinaires dues à la Caisse sont fixées à 24,5% du
 traitement cotisant et réparties globalement à raison de 60% à charge de
 l'employeur et de 40% à charge des assurés.
 2
@@ -573,11 +576,11 @@ en assurance-risques sont fixées à 2%, dont 1% à charge des employeurs.
 Le Conseil d'administration fixe dans le règlement d'assurance de la Caisse
 l'échelonnement selon l'âge des cotisations des assurés et les règles relatives
 à la perception des cotisations.
-Art. 4730)
+Art. 4731)
 Rappel de
 cotisations
 
-Art. 4831) 1Un rappel de cotisations est dû à la Caisse lors de toute
+Art. 4832) 1Un rappel de cotisations est dû à la Caisse lors de toute
 augmentation du traitement après le 1er janvier qui suit le 19e anniversaire.
 2
 
@@ -593,7 +596,7 @@ CHAPITRE 7
 Gestion financière
 Système financier
 
-Art. 4932) 1Le système financier de la Caisse est un système de capitalisation
+Art. 4933) 1Le système financier de la Caisse est un système de capitalisation
 partielle, avec l'approbation de l'Autorité de surveillance, et répondant aux
 exigences des articles 72a, 72b et 72e LPP.
 2
@@ -629,20 +632,20 @@ concernant ce calcul.
 En cas de découvert au sens de l'article 44 OPP 2, le Conseil d'administration
 doit, en collaboration avec l'expert en matière de prévoyance professionnelle,
 prévoir immédiatement les mesures adéquates pour résorber le découvert. Il
-29)
+30)
 
 er
 
 Teneur selon L du 26 juin 2013 (FO 2013 N° 27) avec effet au 1 janvier 2014
 er
 Abrogé par L du 26 juin 2013 (FO 2013 N° 27) avec effet au 1 janvier 2014
-31)
-er
-Teneur selon L du 26 juin 2013 (FO 2013 N° 27) avec effet au 1 janvier 2014
 32)
 er
 Teneur selon L du 26 juin 2013 (FO 2013 N° 27) avec effet au 1 janvier 2014
-30)
+33)
+er
+Teneur selon L du 26 juin 2013 (FO 2013 N° 27) avec effet au 1 janvier 2014
+31)
 
 8
 
@@ -659,7 +662,7 @@ Equilibre financier
 et respect du plan
 de financement
 
-Art. 49a33) 1La Caisse fait vérifier périodiquement par l'expert en matière de
+Art. 49a34) 1La Caisse fait vérifier périodiquement par l'expert en matière de
 prévoyance professionnelle au sens de l'article 72d LPP que son équilibre
 financier est garanti à long terme dans le système de la capitalisation partielle
 et que le plan de financement visé à l'article 72a, alinéa 1, LPP et à l'article 49
@@ -673,7 +676,7 @@ de la présente loi.
 Administration de
 la fortune
 
-Art. 5034) La fortune de la Caisse est administrée conformément aux
+Art. 5035) La fortune de la Caisse est administrée conformément aux
 dispositions de la LPP de manière à garantir la sécurité des placements, un
 rendement raisonnable, une répartition appropriée des risques, la couverture
 des besoins prévisibles de liquidités tout en veillant à préserver l'équilibre des
@@ -704,28 +707,28 @@ intentionnellement ou par négligence.
 
 Voie de droit
 
-Art. 5435) 1Le Tribunal cantonal connaît en instance unique des contestations
+Art. 5436) 1Le Tribunal cantonal connaît en instance unique des contestations
 relevant de la prévoyance.
 2
 
 La procédure est régie par la loi sur la procédure et la juridiction
-administratives (LPJA), du 27 juin 197936).
+administratives (LPJA), du 27 juin 197937).
 
-33)
+34)
 
 er
 
 Introduit par L du 26 juin 2013 (FO 2013 N° 27) avec effet au 1 janvier 2014
 er
 Teneur selon L du 26 juin 2013 (FO 2013 N° 27) avec effet au 1 janvier 2014
-35)
+36)
 er
 Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011 et L du 26
 er
 juin 2013 (FO 2013 N° 27) avec effet au 1 janvier 2014
-36)
+37)
 RSN 152.130
-34)
+35)
 
 9
 
@@ -733,7 +736,7 @@ CHAPITRE 9
 Dispositions transitoires
 Garantie
 
-Art. 5537) 1A l'entrée en vigueur de la présente loi, et pour une période de
+Art. 5538) 1A l'entrée en vigueur de la présente loi, et pour une période de
 deux ans au maximum, l'Etat garantit les prestations dues en vertu de la
 présente loi aux employé-e-s de tous les employeurs affiliés à la Caisse de
 pensions de l'Etat au 31 décembre 2009.
@@ -748,7 +751,7 @@ publique, les employeurs concernés devront quitter la Caisse et s'acquitter
 envers elle de la différence entre le montant légal dû par celle-ci au titre des
 prestations de sorties des assurés et le montant correspondant au degré de
 couverture.
-Art. 56 à Art. 6338)
+Art. 56 à Art. 6339)
 
 CHAPITRE 10
 Dispositions finales
@@ -761,7 +764,7 @@ l'annexe.
 
 Entrée en vigueur
 
-Art. 6539) La présente loi entre en vigueur le 1er janvier 2010, sous réserve
+Art. 6540) La présente loi entre en vigueur le 1er janvier 2010, sous réserve
 des dispositions des chapitres premier relatif à la constitution de la Caisse et 4
 relatif à son organisation.
 2
@@ -785,26 +788,26 @@ Le Conseil d'Etat pourvoit, s'il y a lieu, à sa promulgation et à son exécuti
 
 Loi promulguée par le Conseil d'Etat le 8 décembre 2008.
 
-Disposition transitoire à la modification du 4 novembre 200840)
+Disposition transitoire à la modification du 4 novembre 200841)
 L’entrée en vigueur des dispositions des chapitres premier relatif à la
 constitution de la Caisse et 4 relatif à son organisation est fixée avec effet au
 1er janvier 2009.
 
-37)
+38)
 
 Teneur selon L du 4 novembre 2008 (FO 2008 N° 52)
 er
 Abrogés par L du 26 juin 2013 (FO 2013 N° 27) avec effet au 1 janvier 2014
-39)
-Teneur selon L du 4 novembre 2008 (FO 2008 N° 52)
 40)
+Teneur selon L du 4 novembre 2008 (FO 2008 N° 52)
+41)
 FO 2008 N°52
-38)
+39)
 
 10
 
 152.550
-Dispositions transitoires à la modification du 26 juin 201341)
+Dispositions transitoires à la modification du 26 juin 201342)
 Article premier A l'entrée en vigueur de la présente modification et pour une
 période de trois ans au maximum, l'Etat garantit les prestations dues en vertu
 de la présente loi:
@@ -861,7 +864,7 @@ apports.
 La Caisse notifie aux employeurs au plus tard le 30 novembre 2013 le
 montant de l’acompte dû au 1er janvier 2014. Le montant de l’acompte est
 calculé sur l’effectif et les capitaux de prévoyance au 1er janvier 2013. Les
-41)
+42)
 
 FO 2013 N°27
 
@@ -876,7 +879,7 @@ date. Aucun intérêt ne sera compté du 1er janvier 2014 au 31 juillet 2014.
 
 Les montants notifiés, conformément aux alinéas 1 et 2, valent
 reconnaissance de dette, au sens de l'article 82 de la loi fédérale sur la
-poursuite pour dettes et la faillite (LP), du 11 avril 188942). Ils peuvent faire
+poursuite pour dettes et la faillite (LP), du 11 avril 188943). Ils peuvent faire
 l'objet d'un prêt de la Caisse à l'employeur, rémunéré au taux technique. Les
 modalités de remboursement sont définies par contrat entre les parties.
 7
@@ -887,10 +890,10 @@ Art. 4 La part de l'Etat au montant des opérations relatives au versement
 selon l'article 4, alinéa 4, ainsi que la réserve de fluctuation et la provision
 telles qu'elles résultent des alinéas 1 et 2 de l'article 3 des dispositions
 transitoires ne sont pas prises en compte pour la détermination des limites de
-l'endettement défini par la loi sur les finances, du 21 octobre 198043).
+l'endettement défini par la loi sur les finances, du 21 octobre 198044).
 
-42)
 43)
+44)
 
 12
 
@@ -902,10 +905,10 @@ Annexe
 (art. 64)
 I.
 La loi concernant la Caisse de pensions de l'Etat de Neuchâtel, du 19 mars
-199044), est abrogée.
+199045), est abrogée.
 II.
 La loi concernant les mesures de prévoyance en faveur des magistrats de
-l'ordre judiciaire, du 20 mars 199045), est modifiée comme suit:
+l'ordre judiciaire, du 20 mars 199046), est modifiée comme suit:
 Art. 8
 Renvoi
 
@@ -913,8 +916,8 @@ Les dispositions de la loi instituant une Caisse de pensions unique pour
 la fonction publique du canton de Neuchâtel (LCPFPub), du 24 juin 2008,
 sont applicables pour le surplus.
 
-44)
 45)
+46)
 
 RLN XV 193
 RSN 162.612
