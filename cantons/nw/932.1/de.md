@@ -3,14 +3,14 @@ jurisdiction: "NW"
 number: "932.1"
 title: "Einführungsgesetz zum Bundesgesetz betreffend die Lotterien und die gewerbsmässigen Wetten"
 lang: "de"
-version: "2006-09-01"
-source: "https://www.lexfind.ch/tolv/62976/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/62980/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11975"
 format: "pdf"
 ---
 
-932.1 Einführungsgesetz zum Bundesgesetz betreffend die Lotterien und die
-gewerbsmässigen Wetten (Lotteriegesetz)
+932.1 Einführungsgesetz zum Bundesgesetz betreffend die Lotterien und die gewerbsmässigen
+Wetten (Kantonales Lotteriegesetz, kLG 11 )
 vom 7. Juni 2006 1
 Der Landrat von Nidwalden,
 gestützt auf Art. 60 der Kantonsverfassung, in Ausführung des Bundesgesetzes vom 8. Juni 1923 betreffend die
@@ -36,9 +36,9 @@ Zuständigkeit, Bewilligungsbehörden
 1 Das Amt vollzieht alle dem Kanton zufallenden Aufgaben, soweit diese nicht einer anderen Instanz übertragen sind.
 2 Das Amt ist insbesondere zuständig für:
 
-1.
+1. 11
 
-die Bewilligung von Verlosungen bei Unterhaltungsanlässen gemäss Art. 5-12;
+die Bewilligung von Tombolas gemäss Art. 4–11;
 
 2.
 
@@ -63,18 +63,18 @@ Massnahmen.
 
 II.
 
-VERLOSUNGEN BEI UNTERHALTUNGSANLÄSSEN
+TOMBOLAS 11
 
 Art. 4
 
-Tombola, Lotto
+Grundsatz 11
 
 1 Bei Unterhaltungsanlässen können Verlosungen veranstaltet werden, deren Gewinne nicht in Geldbeträgen bestehen
 und bei denen die Ausgabe der Lose, die Losziehung und die Ausrichtung der Gewinne in unmittelbarem
-Zusammenhang mit dem Unterhaltungsanlass erfolgen (Tombola).
-2 Lottospiele und lottospielähnliche Veranstaltungen wie Glücksrad und dergleichen können als selbstständige
+Zusammenhang mit dem Unterhaltungsanlass erfolgen (Tombola); Lottomatch, Glücksrad und dergleichen gelten unter
+diesen Voraussetzungen als Tombolas.
+2 Tombolas können als selbständige Unterhaltungsanlässe durchgeführt werden.
 
-Unterhaltungsanlässe gemäss dem Gesetz über das Geldspiel in öffentlichen Lokalen (Spielgesetz) 5 bewilligt werden.
 Art. 5
 
 Zugelassene Veranstalterinnen und Veranstalter
@@ -85,12 +85,15 @@ Körperschaften oder Anstalten mit Sitz im Kanton gestattet.
 nicht in Erscheinung treten, sowie Erwerbsunternehmungen sind von der Durchführung von Tombolas ausgeschlossen.
 3 Die Durchführung und die Bewilligung für Tombolas sind nicht übertragbar.
 
+4 Der gleichen Veranstalterin oder dem gleichen Veranstalter dürfen in einer Gemeinde je Jahr zwei Bewilligungen für
+
+die Durchführung einer Tombola erteilt werden. 11
 Art. 6
 
 Verkauf der Lose
 
 1 Der Preis des einzelnen Loses darf Fr. 5.– nicht übersteigen.
-2 Die Lose dürfen nur am Unterhaltungsanlass verkauft werden. Ein Vorverkauf ist während vier Wochen gestattet.
+2 Die Lose dürfen nur in unmittelbarem Zusammenhang mit dem Unterhaltungsanlass verkauft werden. 11
 
 Art. 7
 
@@ -102,16 +105,18 @@ Dienstleistungen zugelassen.
 
 Art. 8
 
-Bewilligungspflicht
+Bewilligungspflicht 11
 
-1 Die Durchführung von Tombolas ist bewilligungspflichtig.
-2 Tombolas mit einer Plansumme bis Fr. 10'000.– sind bewilligungsfrei.
+1 Tombolas ab einer Plansumme von Fr. 10'000.– sind bewilligungspflichtig.
+2 Bewilligungen können mit Auflagen und Bedingungen versehen werden.
 
 Art. 9
 
-Gesuch
+Gesuch 11
 
-1 Das Gesuch um Bewilligung einer Tombola hat zu enthalten:
+1 Das Gesuch um Bewilligung ist mindestens 20 Tage vor der geplanten Tombola auf amtlichem Formular
+einzureichen.
+2 Es hat zu enthalten:
 
 1.
 
@@ -132,12 +137,12 @@ den Ort, den Zeitpunkt und die Bezeichnung des Anlasses, an dem die Tombola durc
 
 5.
 
-die Art, den Ort und Zeitpunkt der Durchführung der Ziehung;
+die Art, den Ort und den Zeitpunkt der Durchführung der Ziehung; und
 
 6.
 
 den Ort und den Zeitpunkt der Ausgabe der Gewinne.
-2 Das Gesuch ist auf Verlangen der Bewilligungsbehörde mit weiteren Unterlagen zu ergänzen.
+3 Das Gesuch ist auf Verlangen der Bewilligungsbehörde mit weiteren Unterlagen zu ergänzen.
 
 Art. 10
 
@@ -159,7 +164,7 @@ Art. 12
 
 Bewilligung
 
-Lotterien zu gemeinnützigen und wohltätigen Zwecken gemäss Art. 5-16 LG 2 werden im Rahmen der IKV 3 und der
+Lotterien zu gemeinnützigen und wohltätigen Zwecken gemäss Art. 5–16 LG 2 werden im Rahmen der IKV 3 und der
 IKVLW 4 bewilligt.
 Art. 13
 
@@ -188,9 +193,10 @@ Denkmalpflegefonds (Art. 41 Denkmalschutzgesetz 7 );
 3.
 
 Sportfonds (Art. 10 Sportgesetz 8 ).
-2 Die für die Verteilung der Mittel aus den Fonds zuständige Instanz sowie die Kriterien für die Unterstützung von
 
+2 Die für die Verteilung der Mittel aus den Fonds zuständige Instanz sowie die Kriterien für die Unterstützung von
 Massnahmen und Projekten richten sich nach den betreffenden Gesetzen.
+
 Art. 15
 
 Weitere gemeinnützige und wohltätige Zwecke
@@ -245,6 +251,7 @@ Art. 19
 Gebühren
 
 1 Die Erhebung amtlicher Kosten für das Bewilligungsverfahren und die Beaufsichtigung richtet sich nach der
+
 Gebührengesetzgebung 9 .
 2 Für Tombolas und Lotterien, deren Erträge gemeinnützigen oder wohltätigen Zwecken dienen, kann die Gebühr
 teilweise oder ganz erlassen werden.
@@ -263,6 +270,7 @@ Art. 21
 Strafbestimmung
 
 1 Widerhandlungen gegen Bestimmungen dieses Gesetzes und der sich darauf stützenden Erlasse, Massnahmen und
+
 Verfügungen werden mit Busse bestraft.
 2 Vorbehalten bleiben die Strafbestimmungen des Bundesrechts 2 .
 
@@ -279,7 +287,7 @@ Art. 23
 
 Änderung bisherigen Rechts
 
-Das Gesetz vom 2. Juli 1997 über das Geldspiel in öffentlichen Lokalen (Spielgesetz) 5 wird wie folgt geändert: ...
+Das Gesetz vom 2. Juli 1997 über das Geldspiel in öffentlichen Lokalen (Spielgesetz) 5 wird wie folgt geändert: …
 Art. 24
 
 Aufhebung bisherigen Rechts
@@ -334,3 +342,7 @@ NG 265.5
 10
 
 A 1929, 47
+
+11
+
+Fassung gemäss Landratsbeschluss vom 21. Mai 2014, A 2014, 960; 1489; in Kraft seit 1. Januar 2015
