@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "923.101"
 title: "Verordnung über die Fischerei"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/73963/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/73965/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14638"
 format: "pdf"
 ---
@@ -154,7 +154,7 @@ d) denen die Fischereiausübung nicht wegen unkorrekt ausgefüllter oder verspä
 
 Schaffhauser Rechtsbuch 1997
 
-1/2011
+1/2015
 
 3
 
@@ -171,12 +171,14 @@ Die Fischereibewilligung ist Personen zu entziehen, denen die Fischereiausübung
 § 11
 Fischereiprüfung
 
-Das Departement des Innern (Fischereiaufsicht) führt in der Regel einmal pro Jahr eine Fischereiprüfung durch. Die Prüfung erfolgt im Anschluss an eine von der kantonalen Fischereiaufsicht
-durchgeführte Veranstaltung zur Prüfungsvorbereitung.
-2
-Für die Prüfung wird eine kostendeckende Gebühr erhoben.
-3
-Das Departement des Innern erlässt ein Prüfungsreglement.
+1 Das Departement des Innern führt zweimal im Jahr eine Fischereiprüfung sowie Kurse für die erforderliche Fischereiausbildung
+durch, unter Berücksichtigung der Vorgaben des Netzwerkes Anglerausbildung.
+2 Grundvoraussetzung für die Teilnahme an der Fischereiprüfung
+bildet das erfolgreiche Absolvieren des Kurses für die Fischereiausbildung.
+3 Das Departement des Innern erlässt ein Prüfungsreglement.
+4 Das Departement des Innern kann die Durchführung der Kurse
+für die Fischereiausbildung sowie der Fischereiprüfung, die Ausarbeitung des Prüfungsreglements sowie die diesbezüglichen Aufgaben und Befugnisse im Rahmen einer Leistungsvereinbarung
+qualifizierten Anbietern übertragen.
 
 2.
 
@@ -186,9 +188,7 @@ Verpachtung
 
 4
 
-bis 10)
-
-1
+bis 14)
 
 Pachtfischerei
 
@@ -202,64 +202,67 @@ ein.
 die meistbietende Person oder, sofern es im Interesse der fischereilichen Bewirtschaftung liegt, aus freier Hand. Es ist berechtigt,
 bestimmte Reviere zeitweise oder dauernd von der Verpachtung
 auszunehmen.
-2 Die Verpachtungen sind spätestens Mitte Dezember durchzuführen. Sie sind mindestens 14 Tage vorher im Amtsblatt zu veröffentlichen.
-3 Bei vorzeitigem Erlöschen (§ 15) oder bei Auflösung des Pachtvertrages (§ 16) kann das Departement des Innern das Revier für
+2
+Die Verpachtungen sind spätestens Mitte Dezember durchzuführen. Sie sind mindestens 14 Tage vorher im Amtsblatt zu veröffentlichen.
+3
+Bei vorzeitigem Erlöschen (§ 15) oder bei Auflösung des Pachtvertrages (§ 16) kann das Departement des Innern das Revier für
 die restliche Vertragsdauer ohne öffentliche Ausschreibung sofort
-neu verpachten, wenn die ordentliche Bewirtschaftung des Reviers
-dies erfordert.
-4
-Das Departement des Innern kann die Vergabe der Pacht von der
-Leistung einer Kaution abhängig machen.
-
 Schaffhauser Rechtsbuch 1997
 
 Kantonale Fischereiverordnung
 
 923.101
 
+neu verpachten, wenn die ordentliche Bewirtschaftung des Reviers
+dies erfordert.
+4
+Das Departement des Innern kann die Vergabe der Pacht von der
+Leistung einer Kaution abhängig machen.
 § 14
 1 Die Pachtdauer beträgt 6 Jahre. Sie beginnt am 1. Januar und
 Pachtvertrag
 endigt am 31. Dezember. In besonderen Fällen kann eine kürzere a) Dauer; Inhalt
 Pachtdauer vereinbart werden.
-2
-Im Pachtvertrag können über die eidgenössischen und kantonalen Fischereivorschriften hinausgehende Einschränkungen der Fischerei vereinbart werden. Übertretungen solcher Vereinbarungen
+2 Im Pachtvertrag können über die eidgenössischen und kantonalen Fischereivorschriften hinausgehende Einschränkungen der Fischerei vereinbart werden. Übertretungen solcher Vereinbarungen
 werden nach den §§ 48-50 bestraft.
 § 15
 1 Die Pacht erlischt durch Vertragsablauf, Tod, Konkurs oder b) Erlöschen
 der Pacht
 fruchtlose Auspfändung der Pächterin oder des Pächters sowie im
 Falle der Pacht durch eine Fischereivereinigung mit deren Auflösung.
-2 Das Departement des Innern kann der Familie einer verstorbenen
+2
+Das Departement des Innern kann der Familie einer verstorbenen
 Pächterin oder eines verstorbenen Pächters die Fortdauer der
 Pacht bis zum Vertragsablauf einräumen.
-3 Bei vorzeitigem Vertragsende wird der Pachtzins für das begonnene Pachtjahr nicht zurückerstattet. In Härtefällen kann das Departement des Innern die Rückzahlung bewilligen.
+3
+Bei vorzeitigem Vertragsende wird der Pachtzins für das begonnene Pachtjahr nicht zurückerstattet. In Härtefällen kann das Departement des Innern die Rückzahlung bewilligen.
 § 16
 1 Bei schwerwiegender Beeinträchtigung der Pacht, die vorausc) Änderung
 sichtlich längere Zeit andauert, kann das Departement des Innern und
 auf Verlangen der Pächterin oder des Pächters den Pachtvertrag Auflösung
 den veränderten Verhältnissen anpassen.
-2
-Aus wichtigen Gründen, welche die Vertragserfüllung für sie unzumutbar machen, können die Parteien das Pachtverhältnis mit einer Frist von drei Monaten auf einen beliebigen Zeitpunkt kündigen. Fällt das Vertragsende in die zweite Jahreshälfte, so wird der
+2 Aus wichtigen Gründen, welche die Vertragserfüllung für sie unzumutbar machen, können die Parteien das Pachtverhältnis mit einer Frist von drei Monaten auf einen beliebigen Zeitpunkt kündigen. Fällt das Vertragsende in die zweite Jahreshälfte, so wird der
 Pachtzins für das begonnene Pachtjahr nicht zurückerstattet.
 § 17
-1 Die Verpachtung der Reviere erfolgt ohne Garantie für den Fisch- Ausschluss der
-bestand. Schäden durch Einwirkungen Dritter (z. B. Gewässerver- Staatshaftung
-unreinigungen, Baggerungen, Materialablagerungen, Kraftwerkbauten, Badebetrieb) oder infolge höherer Gewalt (wie Hochwasser, Eisbildung, Rutschung, Trockenheit, Fischkrankheiten) begründen keine Haftung des Staates.
-2 Allfällige Entschädigungsforderungen sind beim Verursacher geltend zu machen.
+1 Die Verpachtung der Reviere erfolgt ohne Garantie für den Ausschluss der
+Fischbestand. Schäden durch Einwirkungen Dritter (z. B. Gewäs- Staatshaftung
+serverunreinigungen, Baggerungen, Materialablagerungen, Kraftwerkbauten, Badebetrieb) oder infolge höherer Gewalt (wie HochSchaffhauser Rechtsbuch 1997
 
-Schaffhauser Rechtsbuch 1997
-
-1/2003
+1/2015
 
 5
 
 923.101
 
+Kantonale Fischereiverordnung
+
+wasser, Eisbildung, Rutschung, Trockenheit, Fischkrankheiten)
+begründen keine Haftung des Staates.
+2
+Allfällige Entschädigungsforderungen sind beim Verursacher geltend zu machen.
+
 Entrichtung des
 Pachtzinses
-
-Kantonale Fischereiverordnung
 
 § 18
 Der Pachtzins ist jährlich im voraus zu bezahlen.
@@ -281,80 +284,86 @@ Netzfischerei
 Die Unterpacht ist verboten. Einzelpersonen und Fischereivereinigungen können nicht mehr als zwei Reviere gleichzeitig pachten.
 Dagegen können Teile eines Reviers im Einverständnis mit der Fischereiaufsicht zur Bewirtschaftung an Dritte abgetreten werden.
 § 20
-Die Pächterinnen und Pächter können nach Massgabe der Pachtverträge Fischereikarten an einzelne Drittpersonen oder Vereinigungen abgeben. Sie können dabei zusätzliche Vorschriften über
-die Ausübung der Fischerei in ihrem Revier erlassen.
+Die Pächterinnen und Pächter können nach Massgabe der
+Pachtverträge Fischereikarten an einzelne Drittpersonen oder Vereinigungen abgeben. Sie können dabei zusätzliche Vorschriften
+über die Ausübung der Fischerei in ihrem Revier erlassen.
 2 Die Fischereikarten lauten auf den Namen (Namenskarten) oder
 die Inhaberin bzw. den Inhaber der Karte (Inhaberkarten). Die
 Pächterinnen und Pächter können die Fischereikarten beim Sekretariat des Departementes des Innern kostenlos beziehen oder eigene Karten abgeben, die vorgängig von der kantonalen Fischereiaufsicht genehmigt werden müssen. Sie haben die Namen der
 Fischereiberechtigten, die mit einer Namenskarte fischen, dem
 Sekretariat des Departementes des Innern zu melden.
-3 Fischereikarten können auch an Jugendliche zwischen 10 und 16
+3
+Fischereikarten können auch an Jugendliche zwischen 10 und 16
 Jahren abgegeben werden, sofern sie über die erforderlichen
 Kenntnisse verfügen.
-4
-Der von der Pächterin oder dem Pächter erzielte Erlös aus der
+4 Der von der Pächterin oder dem Pächter erzielte Erlös aus der
 Vergabe der Fischereikarten darf die Höhe des Pachtzinses zuzüglich des Wertes der einzusetzenden Fische (§ 43) nicht übersteigen. Bei dieser Berechnung wird die eigene Karte der Pächterin
 oder des Pächters mit dem durchschnittlichen Preis der ausgegebenen Karten bewertet.
 1
 
 § 21
-1
-Einzelpächterinnen und Einzelpächter der Rheinreviere können
+1 Einzelpächterinnen und Einzelpächter der Rheinreviere können
 die Netzfischerei durch Stellvertreterinnen und Stellvertreter ausüben lassen, sofern diese die Vorraussetzungen von § 11 erfüllen.
-Ihre Namen sind der kantonalen Fischereiaufsicht bekanntzugeben.
-2 Überdies können weitere Personen zur Mithilfe beigezogen werden.
-3 Für die Einhaltung der Fischereivorschriften durch die Hilfspersonen ist die Pächterin oder der Pächter mitverantwortlich.
 
 Schaffhauser Rechtsbuch 1997
 
 Kantonale Fischereiverordnung
 
-3.
-
 923.101
+
+Ihre Namen sind der kantonalen Fischereiaufsicht bekanntzugeben.
+2
+Überdies können weitere Personen zur Mithilfe beigezogen werden.
+3 Für die Einhaltung der Fischereivorschriften durch die Hilfspersonen ist die Pächterin oder der Pächter mitverantwortlich.
+
+3.
 
 Patentfischerei
 
 § 22
-1
-Das Sekretariat des Departementes des Innern bezeichnet - un- Erteilung des
+1 Das Sekretariat des Departementes des Innern bezeichnet - unErteilung des
 abhängig von bestehenden Pachtverträgen - bestimmte Uferstre- Patentes
 cken für die Ausübung der Patentfischerei und gibt Angelpatente
 ab.
 2 Mit Ausnahme von Wochenkarten können Angelpatente nur an
 Personen mit Wohnsitz in der Schweiz oder in Büsingen abgegeben werden.
 3 Die Angelpatente lauten auf den Namen und sind nicht übertragbar.
-4 Jugendlichen zwischen 10 und 16 Jahren kann das Angelpatent
-erteilt werden, wenn sie einen vom Departement des Innern anerkannten Fischereikurs absolviert haben.
+4
+Jugendlichen zwischen 10 und 16 Jahren kann das Anglerpatent
+erteilt werden, wenn sie eine vom Departement des Innern aner14)
+kannte Prüfung vorweisen können.
 § 23
-1 Das Angelpatent ist nur auf der im Patent umschriebenen Strecke
-Örtlicher
+Das Angelpatent ist nur auf der im Patent umschriebenen Strecke Örtlicher
 Geltungsgültig.
 bereich
 2 Die Patentfischerei darf nur vom Ufer aus betrieben werden.
-3
-Das Waten ist lediglich in der Zeit vom 1. Mai bis 31. Oktober erlaubt.
+3 Das Waten ist lediglich in der Zeit vom 1. Mai bis 31. Oktober erlaubt.
+1
+
 § 24
-1 Die Patenttaxen betragen für die Zeit vom 1. Mai bis 30. Septem- Patenttaxen
+1
+Die Patenttaxen betragen für die Zeit vom 1. Mai bis 30. Septem- Patenttaxen
 ber:
 a) für Personen mit Wohnsitz im Kanton Schaffhausen oder in
 Büsingen
 Fr. 80.-b) für Personen mit Wohnsitz in andern Kantonen
 Fr. 100.-c) für Jugendliche zwischen 10 und 16 Jahren
-Fr. 20.-2 Ist das Patent bis zum 31. Dezember gültig, so erhöhen sich die
+Fr. 20.-2
+Ist das Patent bis zum 31. Dezember gültig, so erhöhen sich die
 Ansätze gemäss Abs. 1 um Fr. 50.--, für Jugendliche um Fr. 15.--.
-3 Es werden Wochenkarten zum Preis von Fr. 40.-- abgegeben.
-Sie können auch auf Personen mit Wohnsitz im Ausland ausgestellt werden.
-
 Schaffhauser Rechtsbuch 1997
 
-1/2003
+1/2015
 
 7
 
 923.101
 
 Kantonale Fischereiverordnung
+
+3
+Es werden Wochenkarten zum Preis von Fr. 40.-- abgegeben.
+Sie können auch auf Personen mit Wohnsitz im Ausland ausgestellt werden.
 
 4.
 
@@ -377,8 +386,6 @@ a) Pachtfischerei
 
 b) Patentfischerei
 
-Boote
-
 8
 
 Private Fischereirechte
@@ -400,15 +407,12 @@ a) 1. April bis 30. September
 04.00-23.00 Uhr
 b) 1. Oktober bis 31. März
 06.00-19.00 Uhr
-2
-Die Netzfischerei sowie das Fischen mit Reusen und Setzschnüren ist das ganze Jahr von 04.00 bis 24.00 Uhr gestattet. In der übrigen Zeit können diese Fanggeräte belassen werden, soweit zu ihrem Betrieb keine menschliche Arbeit erforderlich ist.
+2 Die Netzfischerei sowie das Fischen mit Reusen und Setzschnüren ist das ganze Jahr von 04.00 bis 24.00 Uhr gestattet. In der übrigen Zeit können diese Fanggeräte belassen werden, soweit zu ihrem Betrieb keine menschliche Arbeit erforderlich ist.
 § 28
 Die Patentfischerei ist während folgenden Zeiten gestattet:
 a) 1. Mai bis 30. September
 täglich von 04.00-23.00 Uhr
 b) 1. Oktober bis 31. Dezember jeweils am Samstag und Sonntag von 06.00-19.00 Uhr
-§ 29
-1 Den Patentanglern ist bei der Ausübung der Fischerei die Verwendung von Booten nicht gestattet.
 
 Schaffhauser Rechtsbuch 1997
 
@@ -416,26 +420,29 @@ Kantonale Fischereiverordnung
 
 923.101
 
+§ 29
+1 Den Patentanglern ist bei der Ausübung der Fischerei die Ver- Boote
+wendung von Booten nicht gestattet.
 2
 Fischereikarteninhaberinnen und -inhaber dürfen Ruder- und Motorboote verwenden; die Benützung von Paddelbooten, Gummibooten und dergleichen ist untersagt.
-
 § 30
 1 Die Pachtfischerei darf nur mit folgenden Geräten ausgeübt wer- Erlaubte
 den: Angelgeräte, Zuggarn, Spiegelgarn, Spreitgarn, Wurfgarn, Fangmethoden
 a) PachtStellnetz, Scherhamen, Reuse, Deckbere und Feumer.
 fischerei
-2 Für die Öffnungen von Garnen, Stellnetzen und Reusen (mit Ausnahme von Aalreusen) sind folgende Mindestgrössen vorgeschrieben:
+2 Für die Öffnungen von Garnen, Stellnetzen und Reusen (mit
+Ausnahme von Aalreusen) sind folgende Mindestgrössen vorgeschrieben:
 a) für den Fang von Forellen in Bächen:
 3,0 cm
 b) für die übrigen Anwendungen:
 3,4 cm
-3 Die Masse werden im nassen Zustand gemessen und gelten sowohl für die Höhe als auch für die Breite der Öffnungen, beziehungsweise bei Drahtreusen für den Abstand zwischen zwei parallelen Drähten.
+3
+Die Masse werden im nassen Zustand gemessen und gelten sowohl für die Höhe als auch für die Breite der Öffnungen, beziehungsweise bei Drahtreusen für den Abstand zwischen zwei parallelen Drähten.
 4
 Die Verwendung von lebenden Köderfischen, von Angeln mit Widerhaken sowie von nicht korrodierenden Angeln (z.B. des sog.
 9)
 Goldangels) ist verboten.
-5
-Während der Forellenschonzeit ist die Spinnfischerei und die
+5 Während der Forellenschonzeit ist die Spinnfischerei und die
 Verwendung anderer beweglicher, künstlicher Köder sowie natürlicher und künstlicher Köderfische nur erlaubt, wenn damit Hechte
 gefangen werden sollen.
 6 Wer zur Verwendung von toten Köderfischen berechtigt ist, kann
@@ -445,27 +452,29 @@ sind die Bestimmungen über die Schonmasse (§ 36) zu beachten.
 § 31
 1 Die Patentfischerei ist nur mit einer Angelrute und einem einfa- b) Patentfischerei
 chen Angel gestattet.
-2 Die Fischerin oder der Fischer darf sich nicht von seiner ausgelegten Angelrute entfernen.
+2
+Die Fischerin oder der Fischer darf sich nicht von seiner ausgelegten Angelrute entfernen.
 3 Die Spinnfischerei und die Verwendung anderer beweglicher,
 künstlicher Köder sowie natürlicher und künstlicher Köderfische ist
 den Patentanglerinnen und Patentanglern untersagt.
-4
-Alle Methoden der Angelfischerei, bei denen der Köder selbständig den Unebenheiten des Bodens folgt, sind verboten.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2011
+1/2015
 
 9
 
 923.101
 
+Kantonale Fischereiverordnung
+
+4
+Alle Methoden der Angelfischerei, bei denen der Köder selbständig den Unebenheiten des Bodens folgt, sind verboten.
+
 Verbotene
 Fangmethode
 
 Ausnahmeregelungen
-
-Kantonale Fischereiverordnung
 
 § 32
 Es ist verboten, mit Angelgeräten Fische absichtlich an einer anderen Körperstelle als am Maul zu fangen.
@@ -510,14 +519,10 @@ e) Zander
 31. Mai
 2
 Während ihrer Schonzeit gefangene Fische sind sofort und mit aller Sorgfalt vom Fanggerät zu lösen und ins Wasser zurückzusetzen.
-3
-Wer Fische während ihrer Schonzeit feilbietet, verkauft, versendet oder in Wirtschaften verabreicht, hat auf Verlangen der kantonalen Fischereiaufsicht oder der zuständigen Organe des Interkan12)
+3 Wer Fische während ihrer Schonzeit feilbietet, verkauft, versendet oder in Wirtschaften verabreicht, hat auf Verlangen der kantonalen Fischereiaufsicht oder der zuständigen Organe des Interkan12)
 tonalen Labors (Lebensmittelkontrolle)
 nachzuweisen, dass sie
 ausserhalb der Schonzeit gefangen wurden oder aus Laichfischfängen, aus einem Fischproduktionsbetrieb, aus dem Ausland oder
-aus einem Kanton stammen, dessen Bestimmungen den Fang
-gestattet haben.
-
 10
 
 Schaffhauser Rechtsbuch 1997
@@ -526,8 +531,11 @@ Kantonale Fischereiverordnung
 
 923.101
 
+aus einem Kanton stammen, dessen Bestimmungen den Fang
+gestattet haben.
 § 36
-1 Die Mindestmasse für den Fang werden wie folgt festgelegt:
+1
+Die Mindestmasse für den Fang werden wie folgt festgelegt:
 Fangmindestmasse
 a) Forellen (einschliesslich Regenbogenforellen):
 in Bächen
@@ -552,8 +560,11 @@ i) Aale
 50 cm
 2 Fische werden von der Kopfspitze bis zu den Spitzen der natürlich ausgebreiteten Schwanzflosse gemessen.
 3 Gefangene Fische, die das Mindestmass nicht erreichen, sind sofort mit aller Sorgfalt vom Fanggerät zu lösen und ins Wasser zurückzuversetzen.
-4 Fische, die das Mindestmass nicht erreichen, dürfen weder gekauft noch feilgeboten, verkauft, versandt oder in Wirtschaften verabreicht werden.
-5 Diese Mindestmasse gelten nicht für Fische, die aus einem Fischproduktionsbetrieb, aus dem Ausland oder aus einem Kanton
+4
+Fische, die das Mindestmass nicht erreichen, dürfen weder gekauft noch feilgeboten, verkauft, versandt oder in Wirtschaften verabreicht werden.
+5
+Diese Mindestmasse gelten nicht für Fische, die aus einem
+Fischproduktionsbetrieb, aus dem Ausland oder aus einem Kanton
 stammen, dessen Bestimmungen über die Mindestmasse den
 Fang gestattet haben. Auf Verlangen der kantonalen Fischereiaufsicht oder der zuständigen Organe der Lebensmittelkontrolle ist
 der entsprechende Nachweis zu erbringen.
@@ -569,16 +580,20 @@ Das Sekretariat des Departementes des Innern kann einzelnen
 Fischereipächterinnen und -pächtern sowie Personen, die in einem
 privaten Fischereirevier fischen, den Fang von Krebsen erlauben,
 wenn ein Bewirtschaftungsplan (§ 43) vorliegt, mit dem die Erhaltung oder Verbesserung des Krebsbestandes erreicht werden soll.
-3 Bei Krebsen, die im Anhang I der kantonalen Naturschutzverord7)
-nung aufgeführt sind, ist die Zustimmung des Naturschutzamtes
-erforderlich.
 Schaffhauser Rechtsbuch 1997
 
-1/2003
+1/2015
 
 11
 
 923.101
+
+Kantonale Fischereiverordnung
+
+3
+Bei Krebsen, die im Anhang I der kantonalen Naturschutzverord7)
+nung aufgeführt sind, ist die Zustimmung des Naturschutzamtes
+erforderlich.
 
 Zusätzliche
 Schutzmassnahmen
@@ -596,8 +611,6 @@ a) Laichfischfang
 
 12
 
-Kantonale Fischereiverordnung
-
 § 39
 Das Sekretariat des Departementes des Innern kann zur Erhaltung
 und Förderung ausgewogener Fisch- und Krebsbestände befristete
@@ -608,19 +621,17 @@ bestimmte Fangmethoden erlauben oder verbieten.
 Die Fischereiberechtigten sind verpflichtet, drohende oder bereits
 eingetretene Schädigungen der Bestände von Fischen oder anderen Wassertieren der kantonalen Fischereiaufsicht oder der Kantonspolizei zu melden.
 § 41
+1
 Die Fischereiberechtigten sind verpflichtet, eine Fangstatistik
 nach den Weisungen des Sekretariates des Departementes des
 Innern zu führen.
-2
-Fischereiberechtigte mit einer Fischereikarte haben die Statistik
+2 Fischereiberechtigte mit einer Fischereikarte haben die Statistik
 der Pächterin oder dem Pächter abzugeben. Die Fischereipächterinnen und -pächter, die Patentinhaberinnen und -inhaber sowie
 Personen, die in einem privaten Fischereirevier fischen, haben die
 Fangstatistik dem Sekretariat des Departementes des Innern einzureichen.
 3 Das Sekretariat des Departementes des Innern kann Fischereiberechtigten, welche die Fangstatistik verspätet abgegeben oder
 nicht korrekt ausgefüllt haben, die Ausübung der Fischerei für eine
 Dauer von bis zu zwei Jahren verbieten.
-1
-
 § 42
 Die Pächterinnen und Pächter sind verpflichtet, nach Möglichkeit
 den Laichfischfang auf Äschen und Forellen, nötigenfalls auch auf
@@ -628,11 +639,6 @@ andere Fische, zu betreiben. Sie haben das Brutmaterial der kantonalen Fischerei
 2 Der Laichfischfang ist nur so weit gestattet, als er der Gewinnung
 des erforderlichen Brutmaterials dient. Das Sekretariat des Departementes des Innern kann nach Anhörung der Pächterinnen und
 Pächter Vorschriften über die Fangmethoden und die Rückversetzung der Fische erlassen.
-3
-Die kantonale Fischereiaufsicht setzt nach Anhören der Pächterinnen und Pächtern die Probezüge sowie Anfang und Ende der
-Laichfangzeit fest. Sie nimmt die Laichgewinnung selbst vor oder
-9)
-überträgt sie einer von ihr ausgebildeten Person.
 1
 
 Schaffhauser Rechtsbuch 1997
@@ -641,13 +647,19 @@ Kantonale Fischereiverordnung
 
 923.101
 
+3
+
+Die kantonale Fischereiaufsicht setzt nach Anhören der Pächterinnen und Pächtern die Probezüge sowie Anfang und Ende der
+Laichfangzeit fest. Sie nimmt die Laichgewinnung selbst vor oder
+9)
+überträgt sie einer von ihr ausgebildeten Person.
+
 § 43
 1 Die Pächterinnen und Pächter sind verpflichtet, einen der Grösse
 b) Hegepflicht,
 Bewirtschafund Beschaffenheit des Reviers sowie dem Umfang ihres Fischetungspläne
 reirechtes entsprechenden Fischbestand zu hegen.
-2
-Zu diesem Zweck legt die Pächterin oder der Pächter zusammen
+2 Zu diesem Zweck legt die Pächterin oder der Pächter zusammen
 mit der kantonalen Fischereiaufsicht in den ersten zwei Monaten
 einer Pachtperiode einen Bewirtschaftungsplan fest. Dieser ist Bestandteil des Pachtvertrages.
 3 Der Bewirtschaftungsplan hat sich am Zweckartikel des Bundes1)
@@ -663,11 +675,11 @@ im Kantonsgefangene Fische, die sie nicht zum Eigenverbrauch verwenden,
 gebiet
 im Kantonsgebiet in den Handel zu bringen.
 § 45
-1 Die Inhaberinnen und Inhaber privater Fischereirechte sind zum Pflichten
+1
+Die Inhaberinnen und Inhaber privater Fischereirechte sind zum Pflichten
 bei privaten
 Laichfischfang (§ 42) verpflichtet.
-Fischerei2
-Sie haben zusammen mit der kantonalen Fischereiaufsicht Be- rechten
+Fischerei2 Sie haben zusammen mit der kantonalen Fischereiaufsicht Be- rechten
 wirtschaftungspläne im Sinne von § 43 aufzustellen.
 
 V.
@@ -681,14 +693,9 @@ Wiederherstelhalten.
 lung von Le2 Die Verbesserung der Lebensbedingungen der Wassertiere und
 bensräumen
 die lokale Wiederherstellung zerstörter Lebensräume sind nach
-Möglichkeit zu fördern.
-3 Das Naturschutzamt kann den Gemeinden oder dem Regierungsrat vorschlagen, Schutzverfügungen im Sinne von Art. 6, 6a und 7
-5)
-des Natur- und Heimatschutzgesetzes zu erlassen. Dem Sekre-
-
 Schaffhauser Rechtsbuch 1997
 
-1/2003
+1/2015
 
 13
 
@@ -696,21 +703,24 @@ Schaffhauser Rechtsbuch 1997
 
 Kantonale Fischereiverordnung
 
-tariat des Departementes des Innern steht das Anhörungs- und
+Möglichkeit zu fördern.
+Das Naturschutzamt kann den Gemeinden oder dem Regierungsrat vorschlagen, Schutzverfügungen im Sinne von Art. 6, 6a und 7
+5)
+des Natur- und Heimatschutzgesetzes zu erlassen. Dem Sekretariat des Departementes des Innern steht das Anhörungs- und
 Antragsrecht zu.
+3
 
 Naturschutz;
 Uferbegehungsrecht
 
 § 47
-Die Ausübung der Fischerei kann durch die Bestimmungen über
+1 Die Ausübung der Fischerei kann durch die Bestimmungen über
 Schutzzonen und Schutzobjekte im Sinne des Natur- und Heimatschutzgesetzes eingeschränkt werden.
 2 Die Fischereiberechtigten dürfen die Ufer begehen, soweit dies
 für die Ausübung der Fischerei notwendig ist. Sie haben dabei die
 Vorschriften von Schutzzonen und Schutzobjekten zu beachten.
 3 Die Fischereiberechtigten haben den Besitzerinnen und Besitzern
 der Ufergrundstücke Schäden zu ersetzen, die sie verursachen.
-1
 
 VI.
 
@@ -745,7 +755,6 @@ ordnung sinngemäss angewendet.
 Beschlagnahmt werden:
 a) widerrechtlich verwendete Fanggeräte;
 b) widerrechtlich gefangene Fische und andere Tiere.
-
 Schaffhauser Rechtsbuch 1997
 
 Kantonale Fischereiverordnung
@@ -775,6 +784,7 @@ Fussnoten:
 11)
 12)
 13)
+14)
 
 SR 923.0.
 SHR 451.100.
@@ -795,17 +805,11 @@ Berichtigung infolge eines sinnstörenden Versehens (Amtsblatt
 Fassung gemäss RRB vom 11. Mai 2010, in Kraft getreten am 1. Juli 2010 (Amtsblatt 2010, S. 726).
 Fassung gemäss RRB vom 21. Dezember 2010, in Kraft getreten
 am 1. Januar 2011 (Amtsblatt 2010, S. 1881).
+Fassung gemäss RRB vom 16. Dezember 2014, in Kraft getreten
+am 1. Januar 2015 (Amtsblatt 2014, S. 1874).
 
 Schaffhauser Rechtsbuch 1997
 
-1/2011
+1/2015
 
 15
-
-923.101
-
-16
-
-Kantonale Fischereiverordnung
-
-Schaffhauser Rechtsbuch 1997
