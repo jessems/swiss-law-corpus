@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "740.350"
 title: "Kantonale Jagdhundeverordnung"
 lang: "it"
-version: "2010-04-01"
-source: "https://www.lexfind.ch/tolv/42604/it"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/42608/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8017"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 740.350
 
 Ordinanza cantonale sui cani da caccia
-del 20 gennaio 2004 (stato 1 aprile 2010)
+del 20 gennaio 2004 (stato 1 gennaio 2015)
 
 emanata dal Governo il 20 gennaio 2004
 in base all'art. 14 cpv. 2 della legge cantonale sulla caccia del 4 giugno 1989 1)
@@ -29,6 +29,27 @@ stambecco o speciale se il conduttore del cane ha superato con il cane l'esame d
 questione un'autorizzazione per l'impiego di un cane da traccia secondo l'articolo 6
 della presente ordinanza. Durante l'esercizio della caccia il conduttore del cane deve
 tenere il cane al guinzaglio e non può fungere da battitore.
+Art. 1a *
+Addestramento ed esame dei cani da caccia
+1
+Gli impianti per l'addestramento e l'esame dei cani da caccia con l'impiego di animali selvatici vivi devono essere autorizzati dall'Ufficio. Questa autorizzazione non
+esonera il richiedente dalla richiesta di ulteriori autorizzazioni necessarie.
+2
+Qualsiasi manifestazione nella quale i cani da caccia sono addestrati o esaminati
+con l'impiego di animali selvatici vivi deve essere notificata all'Ufficio 30 giorni pri ma dello svolgimento. L'Ufficio provvede alla sorveglianza della manifestazione.
+Esso può limitare il numero degli impianti e delle manifestazioni.
+3
+Lo svolgimento di esami di prestazione sul campo è consentito soltanto con l'autorizzazione dell'Ufficio.
+
+1)
+
+CSC 740.100
+
+* Tabelle con le modifiche in fondo all'atto normativo
+
+1
+
+740.350
 Art. 2
 Esame di ubbidienza
 1
@@ -45,28 +66,17 @@ all'Ufficio.
 2
 La formazione e gli esami devono conformarsi ai regolamenti riconosciuti
 dall'Ufficio.
-
-1)
-
-CSC 740.100
-
-* Tabelle con le modifiche in fondo all'atto normativo
-
-1
-
-740.350
 3
-
 Se esistono dubbi fondati riguardo all'idoneità di cani da caccia, l'Ufficio può ordinare in ogni momento gli esami necessari e in caso di necessità vietare l'impiego dei
 relativi cani da caccia.
-Art. 4
-Esami di prestazione
-1
-Lo svolgimento di esami di prestazione sul campo è consentito soltanto con l'autorizzazione dell'Ufficio.
+Art. 4 *
+
+…
+
 Art. 5 *
 Posteggio all'interno della zona di caccia
 1
-L'Ufficio può rilasciare ai conduttori di cani da traccia un'autorizzazione a posteggiare all'interno della zona di caccia durante la caccia alta. Le relative domande vanno presentate all'Ufficio insieme alla domanda per l'impiego di cani da traccia per la
+L'Ufficio può rilasciare ai conduttori di cani da traccia un'autorizzazione a posteggiare all'interno della zona di caccia durante la caccia alta. Le relative domande van no presentate all'Ufficio insieme alla domanda per l'impiego di cani da traccia per la
 ricerca.
 2
 Per garantire un regolare esercizio della caccia, le autorizzazioni di posteggio nella
@@ -91,23 +101,23 @@ se quale cacciatore nel Cantone ha diritto ad acquistare la patente di caccia,
 b)
 conduce un cane la cui capacità di seguire le tracce di sangue è stata provata
 nel Cantone,
+2
+
+740.350
 c)
-si mette a disposizione di terzi per ricerche,
 d)
-ha stipulato un'assicurazione di responsabilità civile valida per la caccia,
 e)
-ha concluso con successo la formazione secondo il regolamento del CGCT e
 f)
+
+si mette a disposizione di terzi per ricerche,
+ha stipulato un'assicurazione di responsabilità civile valida per la caccia,
+ha concluso con successo la formazione secondo il regolamento del CGCT e
 nell'anno in corso ha seguito prima dell'inizio della caccia almeno due giornate d'esercizio del CGCT.
 2
 Se il conduttore del cane non acquista la patente di caccia, per la ricerca l'Ufficio
 può consentirgli l'uso della propria arma iscritta nel libretto per la caccia.
 3
 In casi dubbi l'Ufficio emana su domanda dell'interessato una decisione sull'esistenza dei presupposti per l'autorizzazione (decisione d'accertamento).
-
-2
-
-740.350
 Art. 8
 3. Revoca
 1
@@ -139,6 +149,10 @@ Indennità
 1
 Il Cantone può versare un'indennità al CGCT per la formazione dei conduttori di
 cani da traccia e per lo svolgimento degli esami dei cani da traccia.
+
+3
+
+740.350
 Art. 12
 
 Ricerche
@@ -156,9 +170,6 @@ Art. 13
 Il conduttore del cane da traccia deve iscrivere ogni intervento nel verbale di ricer ca e consegnare lo stesso al guardiano della selvaggina o guardacaccia competente
 entro la data fissata nelle prescrizioni per l'esercizio della caccia.
 
-3
-
-740.350
 3. Cani da caccia per la caccia bassa e la caccia alla selvaggina
 acquatica
 Art. 14
@@ -187,6 +198,10 @@ Art. 16
 1
 Il titolare di una patente per la caccia bassa non può esercitare la caccia bassa o alla
 selvaggina acquatica contemporaneamente con più di due cani da caccia.
+
+4
+
+740.350
 Art. 17
 Esami per la caccia alla selvaggina acquatica
 1
@@ -201,11 +216,8 @@ In caso di superamento dell'esame il conduttore del cane riceve dall'Ufficio un 
 4. Protezione giuridica
 Art. 18 *
 
-4
-
 …
 
-740.350
 5. Disposizioni finali
 Art. 19
 Abrogazione del diritto previgente
@@ -234,6 +246,8 @@ Decisione
 16.03.2010
 16.03.2010
 16.03.2010
+18.11.2014
+18.11.2014
 
 6
 
@@ -246,6 +260,8 @@ Entrata in vigore
 01.04.2010
 01.04.2010
 01.04.2010
+01.01.2015
+01.01.2015
 
 Elemento
 atto normativo
@@ -256,6 +272,8 @@ Art. 1 cpv. 1
 Art. 5
 Art. 10 cpv. 2
 Art. 10 cpv. 3
+Art. 1a
+Art. 4
 
 Cambiamento
 prima versione
@@ -266,9 +284,12 @@ modifica
 revisione totale
 modifica
 modifica
+introduzione
+abrogazione
 
 Rimando AGS
--
+2014-030
+2014-030
 
 740.350
 
@@ -276,6 +297,8 @@ Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
 Art. 1 cpv. 1
+Art. 1a
+Art. 4
 Art. 5
 Art. 10 cpv. 2
 Art. 10 cpv. 3
@@ -286,6 +309,8 @@ Art. 18
 Decisione
 20.01.2004
 16.03.2010
+18.11.2014
+18.11.2014
 16.03.2010
 16.03.2010
 16.03.2010
@@ -296,6 +321,8 @@ Decisione
 Entrata in vigore
 15.02.2004
 01.04.2010
+01.01.2015
+01.01.2015
 01.04.2010
 01.04.2010
 01.04.2010
@@ -306,6 +333,8 @@ Entrata in vigore
 Cambiamento
 prima versione
 modifica
+introduzione
+abrogazione
 revisione totale
 modifica
 modifica
@@ -314,6 +343,8 @@ introduzione
 abrogazione
 
 Rimando AGS
+2014-030
+2014-030
 -
 
 7

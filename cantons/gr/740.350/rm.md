@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "740.350"
 title: "Kantonale Jagdhundeverordnung"
 lang: "rm"
-version: "2010-04-01"
-source: "https://www.lexfind.ch/tolv/42604/rm"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/42608/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8017"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 740.350
 
 Ordinaziun davart il diever da chauns da chatscha
-dals 20-01-2004 (versiun dals 01-04-2010)
+dals 20-01-2004 (versiun dals 01-01-2015)
 
 sa basond sin l'art. 14 al. 2 da la lescha chantunala da chatscha dals 4 da zercladur
 19891)
@@ -31,6 +31,30 @@ cun il chaun l'examen d'obedientscha e sche l'uffizi da chatscha e pestga (UCP) 
 dà la permissiun da duvrar in chaun da sang tenor l'artitgel 6 da questa ordinaziun
 durant l'onn respectiv. Giond a chatscha sto la manadra u il manader dal chaun
 tegnair il chaun a la tschinta e na dastga betg chatschar la selvaschina.
+Art. 1a *
+Scolaziun ed examen da chauns da chatscha
+1
+Stabiliments per scolar e per examinar chauns da chatscha vi d'animals selvadis
+vivs basegnan ina permissiun da l'uffizi. Questa permissiun na deliberescha il petent
+betg da dumandar ulteriuras permissiuns necessarias.
+2
+Mintga occurrenza, a la quala chauns da chatscha vegnan scolads u examinads vi
+da l'animal selvadi viv, sto vegnir annunziada a l'uffizi 30 dis avant sia realisaziun.
+L'uffizi procura per la surveglianza da l'occurrenza. El po limitar il dumber dals
+stabiliments e da las occurrenzas.
+3
+Examens da prestaziun or sin il champ dastgan vegnir realisads mo cun ina
+permissiun da l'uffizi.
+
+1)
+
+DG 740.100
+
+* tabellas da las modificaziuns a la fin dal relasch
+
+1
+
+740.350
 Art. 2
 Examen d'obedientscha
 1
@@ -47,25 +71,14 @@ grischun da chauns da sang è chaussa da l'uffizi.
 2
 La scolaziun ed ils examens ston vegnir fatgs a norma dals reglaments
 renconuschids da l'uffizi.
-1)
-
-DG 740.100
-
-* tabellas da las modificaziuns a la fin dal relasch
-
-1
-
-740.350
 3
-
 Sch'i dat dubis motivads davart la qualificaziun da chauns da chatscha, po l'uffizi
 ordinar da tut temp ils examens necessaris e scumandar en cas da basegn il diever
 dals chauns da chatscha correspundents.
-Art. 4
-Examens da prestaziun
-1
-Igl è permess da realisar examens da prestaziun or sin il champ mo cun ina
-permissiun da l'uffizi.
+Art. 4 *
+
+…
+
 Art. 5 *
 Parcar vehichels a motor en il territori da chatscha
 1
@@ -97,11 +110,15 @@ chatscha tar il chantun u è autorisà da retrair la patenta da chatscha sco
 chatschadra u chatschader en il chantun;
 b)
 ha in chaun ch'ha reussì l'examen per chauns da sang en il chantun;
+2
+
+740.350
 c)
-sa metta a disposiziun per far la tschertga posteriura per terzas persunas;
 d)
-ha fatg in'assicuranza da responsabladad ch'è valaivla per la chatscha;
 e)
+
+sa metta a disposiziun per far la tschertga posteriura per terzas persunas;
+ha fatg in'assicuranza da responsabladad ch'è valaivla per la chatscha;
 ha terminà cun success ina scolaziun tenor il reglament dal club grischun da
 chauns da sang; e
 f)
@@ -111,12 +128,7 @@ almain 2 dis d'exercizi dal club grischun da chauns da sang.
 Sche la manadra u il manader dal chaun na retira betg ina patenta da chatscha, la u
 al po l'uffizi permetter da purtar – per la tschertga posteriura – sia arma ch'è inscritta
 en il cudeschet per las patentas da chatscha.
-
-2
-
-740.350
 3
-
 En cas da dubi relascha l'uffizi sin dumonda da la persuna pertutgada ina
 disposiziun davart l'existenza da las premissas per la permissiun (disposiziun da
 constataziun).
@@ -159,6 +171,9 @@ Indemnisaziun
 Il chantun po pajar ina indemnisaziun al CGCS per la scolaziun da las manadras e
 dals manaders dals chauns da sang e per la realisaziun dals examens dals chauns da
 sang.
+3
+
+740.350
 Art. 12
 
 Tschertga posteriura
@@ -167,12 +182,7 @@ Tschertga posteriura
 La manadra u il manader dal chaun da sang dirigia l'acziun. Ella u el sco er las
 chatschadras ed ils chatschaders participads a la tschertga posteriura dastgan duvrar
 vehichels a motor sco er apparats da func e natels per la tschertga posteriura.
-
-3
-
-740.350
 2
-
 A la tschertga posteriura dastga vegnir sajettà mo l'animal blessà. La tschertga
 posteriura en asils da selvaschina dastga avair lieu mo en accumpagnament u cun il
 consentiment preliminar d'ina u d'in guardiaselvaschina ubain d'ina survegliadra u
@@ -211,6 +221,10 @@ l'examen en il chantun.
 En cas da dubi relascha l'uffizi – sin dumonda da la persuna pertutgada – ina
 disposiziun davart l'existenza da las premissas per la permissiun (disposiziun da
 constataziun).
+
+4
+
+740.350
 Art. 16
 3. restricziuns
 1
@@ -222,11 +236,7 @@ Examens per la chatscha d'utschels d'aua
 1
 Ils examens per la chatscha d'utschels d'aua vegnan realisads da l'uffizi. Quest
 uffizi è autorisà da fixar las pretensiuns correspundentas per l'examen.
-4
-
-740.350
 2
-
 A l'examen vegnan admessas – sco manadras u manaders da chauns – mo persunas
 che han il dretg dad ir a chatscha en il chantun Grischun. *
 3
@@ -267,6 +277,8 @@ Conclus
 16-03-2010
 16-03-2010
 16-03-2010
+18-11-2014
+18-11-2014
 
 6
 
@@ -279,6 +291,8 @@ Entrada en vigur
 01-04-2010
 01-04-2010
 01-04-2010
+01-01-2015
+01-01-2015
 
 Element
 relasch
@@ -289,6 +303,8 @@ Art. 1 al. 1
 Art. 5
 Art. 10 al. 2
 Art. 10 al. 3
+Art. 1a
+Art. 4
 
 Modificaziun
 emprima versiun
@@ -299,9 +315,12 @@ midada
 revisiun totala
 midada
 midada
+integraziun
+aboliziun
 
 Publicaziun en la CUL
--
+2014-030
+2014-030
 
 740.350
 
@@ -309,6 +328,8 @@ Tabella da las modificaziuns - tenor element
 Element
 relasch
 Art. 1 al. 1
+Art. 1a
+Art. 4
 Art. 5
 Art. 10 al. 2
 Art. 10 al. 3
@@ -319,6 +340,8 @@ Art. 18
 Conclus
 20-01-2004
 16-03-2010
+18-11-2014
+18-11-2014
 16-03-2010
 16-03-2010
 16-03-2010
@@ -329,6 +352,8 @@ Conclus
 Entrada en vigur
 15-02-2004
 01-04-2010
+01-01-2015
+01-01-2015
 01-04-2010
 01-04-2010
 01-04-2010
@@ -339,6 +364,8 @@ Entrada en vigur
 Modificaziun
 emprima versiun
 midada
+integraziun
+aboliziun
 revisiun totala
 midada
 midada
@@ -347,6 +374,8 @@ integraziun
 aboliziun
 
 Publicaziun en la CUL
+2014-030
+2014-030
 -
 
 7
