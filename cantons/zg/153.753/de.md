@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.753"
 title: "Verfügung über die Delegation von Entscheid- und Unterzeichnungsbefugnissen in der Sicherheitsdirektion"
 lang: "de"
-version: "2014-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/153.753/versions/1278/show_as_json"
+version: "2015-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/153.753/versions/1370/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21152"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verfügung über die Delegation von Entscheid- und Unterzeichnungsbefugnissen in der Sicherheitsdirektion
 
-Vom 12. Dezember 2007 (Stand 1. Januar 2014)
+Vom 12. Dezember 2007 (Stand 1. Januar 2015)
 
 Die Sicherheitsdirektion des Kantons Zug,
 
@@ -75,17 +75,17 @@ verfügt:
 
 <sup>1</sup> Abgesehen von der bereits erfolgten Delegation von Entscheid- und Unterzeichnungsbefugnissen im Bereich des Straf- und Massnahmenvollzugs[^8] entscheidet die Polizei über Gesuche
 
-- a) zur Durchführung motor- und radsportlicher Veranstaltungen (§ 10 Abs. 1 der Verordnung über den Strassenverkehr und die Strassensignalisation vom 22. Februar 1977[^9]);
-- b) zur Benützung von Kantonsstrassen für Umzüge (§ 10 Abs. 3 der Verordnung über den Strassenverkehr und die Strassensignalisation vom 22. Februar 1977);
-- c) von Strassenreklamen im Bereich von National- und Kantonsstrassen ausserorts (§ 13 Abs. 1 Ziff. 1 der Verordnung über den Strassenverkehr und die Strassensignalisation vom 22. Februar 1977);
-- d) zur Bewilligung von Versuchsfahrten und nautischen Veranstaltungen (§ 3 Abs. 3 Bst. c des Einführungsgesetzes zum Bundesgesetz über die Binnenschifffahrt vom 29. September 1988[^10]);
-- e) zur Bewilligung des gewerbsmässigen oder in Vereinen bzw. vereinsähnlichen Körperschaften organisierten Ausübens des Wakeboardens und anderer vergleichbarer Wassersportarten (§ 6 Abs. 2 der Verordnung über das Wakeboarden auf dem Zuger- und dem Ägerisee vom 29. Juni 2004[^11]); die Polizei führt auch das Bewilligungsverfahren durch (§ 6 Abs. 1 der Verordnung über das Wakeboarden auf dem Zuger- und dem Ägerisee vom 29. Juni 2004).
+- a) \* …
+- b) \* …
+- c) \* …
+- d) zur Bewilligung von Versuchsfahrten und nautischen Veranstaltungen (§ 3 Abs. 3 Bst. c des Einführungsgesetzes zum Bundesgesetz über die Binnenschifffahrt vom 29. September 1988[^9]);
+- e) zur Bewilligung des gewerbsmässigen oder in Vereinen bzw. vereinsähnlichen Körperschaften organisierten Ausübens des Wakeboardens und anderer vergleichbarer Wassersportarten (§ 6 Abs. 2 der Verordnung über das Wakeboarden auf dem Zuger- und dem Ägerisee vom 29. Juni 2004[^10]); die Polizei führt auch das Bewilligungsverfahren durch (§ 6 Abs. 1 der Verordnung über das Wakeboarden auf dem Zuger- und dem Ägerisee vom 29. Juni 2004).
 
 <sup>2</sup> Die Delegation der Entscheid- und Unterzeichnungsbefugnis umfasst jeweils auch die entsprechende Delegation zum Bewilligungsentzug.
 
-<sup>3</sup> Die Polizei nimmt zudem Stellung zu Gesuchen um Erteilung der Bewilligung von nicht temporären Strassenreklamen im Bereich von Kantonsstrassen innerorts in jenen Fällen, in denen die Gemeinde über kein vom Regierungsrat genehmigtes Reklamereglement verfügt (§ 13 Abs. 2 der Verordnung über den Strassenverkehr und die Strassensignalisation vom 22. Februar 1977[^12]).
+<sup>3</sup> Die Polizei nimmt zudem gegenüber der kantonalen Koordinationsstelle Stellung zu dauernden Strassenreklamen im Bereich von Kantonsstrassen (§ 13 Abs. 2 der Verordnung über den Strassenverkehr und die Strassensignalisation vom 22. Februar 1977[^11]). \*
 
-<sup>4</sup> Die Polizei entscheidet über die Freigabe gefrorener Seeflächen zum Betreten (§ 3 Abs. 3 Bst. g des Einführungsgesetzes zum Bundesgesetz über die Binnenschifffahrt vom 29. September 1988[^13]).
+<sup>4</sup> Die Polizei entscheidet über die Freigabe gefrorener Seeflächen zum Betreten (§ 3 Abs. 3 Bst. g des Einführungsgesetzes zum Bundesgesetz über die Binnenschifffahrt vom 29. September 1988[^12]).
 
 <sup>5</sup> Die Polizei trifft im Zusammenhang mit dem Betrieb des Durchgangsplatzes für Fahrende in Oberwil bei Cham die erforderlichen administrativen Vorkehrungen, um \*
 
@@ -97,10 +97,10 @@ verfügt:
 
 <sup>1</sup> Das Strassenverkehrsamt entscheidet über
 
-- a) Gesuche um vorzeitige Erteilung des Führerausweises für Motorfahrräder an Jugendliche vor Erreichen des 14. Altersjahres (§ 12 der Verordnung über den Strassenverkehr und die Strassensignalisation vom 22. Februar 1977[^14]);
-- b) SVG-Administrativmassnahmen (§§ 15 ff. der Verordnung über den Strassenverkehr und die Strassensignalisation vom 22. Februar 1977);
-- c) Gesuche von Invaliden um Erlass der Motorfahrzeugsteuer (§ 5 Abs. 2 des Gesetzes über die Steuern im Strassenverkehr vom 30. Oktober 1986[^15]);
-- d) den Entzug des Schiffsführerausweises (§ 3 Abs. 3 Bst. b des Einführungsgesetzes zum Bundesgesetz über die Binnenschifffahrt vom 29. September 1988[^16]).
+- a) \* …
+- b) \* …
+- c) Gesuche von Invaliden um Erlass der Motorfahrzeugsteuer (§ 5 Abs. 2 des Gesetzes über die Steuern im Strassenverkehr vom 30. Oktober 1986[^13]);
+- d) den Entzug des Schiffsführerausweises (§ 3 Abs. 3 Bst. b des Einführungsgesetzes zum Bundesgesetz über die Binnenschifffahrt vom 29. September 1988[^14]).
 
 ###### § 9 Inkrafttreten
 
@@ -115,6 +115,12 @@ GS 29, 585
 | 12.12.2007 | 01.01.2008 | Erlass | Erstfassung | GS 29, 585 |
 | 27.05.2010 | 01.06.2010 | § 7 Abs. 5 | eingefügt | GS 30, 483 |
 | 13.11.2013 | 01.01.2014 | § 5a | eingefügt | GS 2013/075 |
+| 04.09.2014 | 01.01.2015 | § 7 Abs. 1, a) | aufgehoben | GS 2014/052 |
+| 04.09.2014 | 01.01.2015 | § 7 Abs. 1, b) | aufgehoben | GS 2014/052 |
+| 04.09.2014 | 01.01.2015 | § 7 Abs. 1, c) | aufgehoben | GS 2014/052 |
+| 04.09.2014 | 01.01.2015 | § 7 Abs. 3 | geändert | GS 2014/052 |
+| 04.09.2014 | 01.01.2015 | § 8 Abs. 1, a) | aufgehoben | GS 2014/052 |
+| 04.09.2014 | 01.01.2015 | § 8 Abs. 1, b) | aufgehoben | GS 2014/052 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -122,7 +128,13 @@ GS 29, 585
 |---|---|---|---|---|
 | Erlass | 12.12.2007 | 01.01.2008 | Erstfassung | GS 29, 585 |
 | § 5a | 13.11.2013 | 01.01.2014 | eingefügt | GS 2013/075 |
+| § 7 Abs. 1, a) | 04.09.2014 | 01.01.2015 | aufgehoben | GS 2014/052 |
+| § 7 Abs. 1, b) | 04.09.2014 | 01.01.2015 | aufgehoben | GS 2014/052 |
+| § 7 Abs. 1, c) | 04.09.2014 | 01.01.2015 | aufgehoben | GS 2014/052 |
+| § 7 Abs. 3 | 04.09.2014 | 01.01.2015 | geändert | GS 2014/052 |
 | § 7 Abs. 5 | 27.05.2010 | 01.06.2010 | eingefügt | GS 30, 483 |
+| § 8 Abs. 1, a) | 04.09.2014 | 01.01.2015 | aufgehoben | GS 2014/052 |
+| § 8 Abs. 1, b) | 04.09.2014 | 01.01.2015 | aufgehoben | GS 2014/052 |
 
 [^1]: BGS 153.1
 [^2]: BGS 153.3
@@ -132,11 +144,9 @@ GS 29, 585
 [^6]: BGS 942.41
 [^7]: BGS 942.48
 [^8]: BGS 153.751
-[^9]: BGS 751.21
-[^10]: BGS 753.1
-[^11]: BGS 753.6
-[^12]: BGS 751.21
-[^13]: BGS 753.1
-[^14]: BGS 751.21
-[^15]: BGS 751.22
-[^16]: BGS 753.1
+[^9]: BGS 753.1
+[^10]: BGS 753.6
+[^11]: BGS 751.21
+[^12]: BGS 753.1
+[^13]: BGS 751.22
+[^14]: BGS 753.1
