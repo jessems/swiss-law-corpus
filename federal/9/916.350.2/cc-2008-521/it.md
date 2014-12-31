@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/521"
 title: "Ordinanza del 25 giugno 2008 concernente i supplementi e la registrazione dei dati nel settore lattiero (Ordinanza sul sostegno del prezzo del latte, OSL)"
 short: "OSL"
 lang: "it"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/521/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-521-20140101-it-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/521/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-521-20150101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza
 concernente i supplementi e la registrazione dei dati
 nel settore lattiero
 (Ordinanza sul sostegno del prezzo del latte, OSL)
-del 25 giugno 2008 (Stato 1° gennaio 2014)
+del 25 giugno 2008 (Stato 1° gennaio 2015)
 
 Il Consiglio federale svizzero,
 visti gli articoli 28 capoverso 2, 38 capoverso 2, 39 capoverso 2, 43 capoverso 1 e
@@ -168,40 +168,8 @@ a registrare separatamente i supplementi nel conteggio concernente l’acquisto 
 
 Sezione 3:
 Registrazione, notifica e conservazione dei dati concernenti il latte
-Art. 7
-
-Notifica dei dati relativi al contratto
-
-Il valorizzatore che acquista il latte dai produttori quale primo acquirente deve
-notificare al servizio d’amministrazione:
-
-6
-7
-8
-
-a.
-
-entro il 10 luglio, le quantità concordate con i produttori o le loro organizzazioni per il periodo dal 1° maggio al 30 aprile dell’anno successivo o per
-l’anno civile e la durata dei contratti conclusi concernenti l’acquisto di latte;
-
-b.
-
-entro il 10° giorno del mese successivo all’inizio del contratto, le modifiche
-concordate nel corso del periodo e i nuovi contratti concernenti l’acquisto di
-latte.
-
-Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 3993).
-Introdotto dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3993).
-Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
-(RU 2013 3993).
-
-3
-
-916.350.2
+Art. 79
 Art. 8
-
-Produzione agricola
 
 Registrazione e notifica dei dati relativi alla produzione
 
@@ -209,10 +177,31 @@ Registrazione e notifica dei dati relativi alla produzione
 
 valorizzatore deve registrare giornalmente le quantità di latte fornitegli dai
 produttori, facendo la distinzione tra quanto è fornito dall’azienda e quanto è fornito
-dall’azienda d’estivazione.9
+dall’azienda d’estivazione.10
+
+6
+7
+8
+9
+10
+
+Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 3993).
+Introdotto dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3993).
+Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
+(RU 2013 3993).
+Abrogato dal n. I dell’O del 29 ott. 2014, con effetto dal 1° gen. 2015 (RU 2014 4049).
+Nuovo testo giusta il n. I dell’O del 19 gen. 2011, in vigore dal 1° gen. 2011
+(RU 2011 497).
+
+3
+
+916.350.2
+
+Produzione agricola
 
 2 Deve notificare al servizio d’amministrazione entro il 10° giorno del mese successivo la quantità mensile fornita da ogni produttore, separatamente per ogni azienda e
-azienda d’estivazione.10
+azienda d’estivazione.11
 3 I dati relativi alla produzione forniti dalle aziende d’estivazione devono essere
 
 notificati al servizio d’amministrazione al termine del periodo di estivazione, ma al
@@ -254,7 +243,7 @@ la quantità di prodotti fabbricati.
 3 Il valorizzatore deve notificare mensilmente al servizio d’amministrazione entro il
 
 10° giorno del mese successivo in quale modo ha valorizzato le materie prime. La
-notifica deve essere conforme alla struttura prescritta dal servizio d’amministrazione.11
+notifica deve essere conforme alla struttura prescritta dal servizio d’amministrazione.12
 4 I dati relativi alla valorizzazione forniti dalle aziende d’estivazione devono essere
 
 notificati al servizio d’amministrazione al termine del periodo di estivazione, ma al
@@ -268,14 +257,19 @@ Registrazione e notifica della commercializzazione diretta
 latte che impiega per la commercializzazione diretta e notificare al servizio
 d’amministrazione entro il 10° giorno del mese successivo la quantità mensile e la
 relativa valorizzazione.
-9
-10
+2 Può notificare la quantità di latte e la relativa valorizzazione semestralmente, entro
+
+il 10 luglio ed entro il 10 gennaio, se ha commercializzato meno di 600 kg di latte al
+mese.13
+
 11
+12
+13
 
 4
 
-Nuovo testo giusta il n. I dell’O del 19 gen. 2011, in vigore dal 1° gen. 2011
-(RU 2011 497).
+Nuovo testo giusta il n. I dell’O del 27 ott. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5883).
 Nuovo testo giusta il n. I dell’O del 27 ott. 2010, in vigore dal 1° gen. 2011
 (RU 2010 5883).
 Nuovo testo giusta il n. I dell’O del 27 ott. 2010, in vigore dal 1° gen. 2011
@@ -285,15 +279,11 @@ O sul sostegno del prezzo del latte
 
 916.350.2
 
-2 Può notificare la quantità di latte e la relativa valorizzazione semestralmente, entro
-
-il 10 luglio ed entro il 10 gennaio, se ha commercializzato meno di 600 kg di latte al
-mese.12
 3 Le aziende di estivazione che praticano la commercializzazione diretta devono
 notificare i dati relativi alla valorizzazione menzionati all’articolo 9 e il latte venduto
-direttamente come latte intero.13
+direttamente come latte intero.14
 
-Art. 1114
+Art. 1115
 
 Conservazione dei dati
 
@@ -303,7 +293,7 @@ all’ispezione.
 Sezione 4: Servizio d’amministrazione
 Art. 12
 
-Compiti del servizio d’amministrazione15
+Compiti del servizio d’amministrazione16
 
 1 L’UFAG designa un servizio esterno (servizio d’amministrazione) incaricato della
 
@@ -333,26 +323,30 @@ e.
 
 rilevazione di ulteriori dati concernenti la produzione e la valorizzazione;
 
-f.
+f.17
 
-messa a disposizione dell’UFAG dei dati concernenti il contratto, la produzione e la valorizzazione;
+messa a disposizione dell’UFAG dei dati concernenti la produzione e la
+valorizzazione;
 
-g.16 adozione delle misure amministrative di cui all’articolo 169 capoverso 1 lettere a oppure h LAgr nei casi in cui le persone sottoposte all’obbligo di notifica secondo gli articoli 7–10 non notificano i dati nonostante diffida.
+g.18 adozione delle misure amministrative di cui all’articolo 169 capoverso 1
+lettera a oppure h LAgr nei casi in cui le persone sottoposte all’obbligo di
+notifica secondo gli articoli 8-10 non notificano i dati nonostante diffida.
 3 Il servizio d’amministrazione sottostà alla sorveglianza dell’UFAG.
 
-12
-13
 14
 15
 16
+17
+18
 
-Nuovo testo giusta il n. I dell’O del 27 ott. 2010, in vigore dal 1° gen. 2011
-(RU 2010 5883).
 Introdotto dal n. I dell’O del 6 mag. 2009, in vigore dal 1° lug. 2009 (RU 2009 2603).
 Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014
 (RU 2013 3993).
 Introdotta dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3993).
-Introdotta dal n. I dell’O del 6 mag. 2009, in vigore dal 1° lug. 2009 (RU 2009 2603).
+Nuovo testo giusta il n. I dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015
+(RU 2014 4049).
+Introdotta dal n. I dell’O del 6 mag. 2009 (RU 2009 2603). Nuovo testo giusta il n. I
+dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 4049).
 
 5
 
@@ -371,7 +365,7 @@ richieste devono essere disciplinate in tale accordo.
 
 2 L’accordo di prestazione è assegnato ai sensi della legge federale del 16 dicembre
 
-199417 sugli acquisti pubblici.
+199419 sugli acquisti pubblici.
 
 Sezione 5: Disposizioni finali
 Art. 14
@@ -383,8 +377,8 @@ Esecuzione
 non se sia stato incaricato.
 2 L’UFAG esegue ispezioni a campione, apre un’inchiesta se vi è sospetto di infra-
 
-zione e adotta le misure amministrative del caso.18
-3 ...19
+zione e adotta le misure amministrative del caso.20
+3 ...21
 
 Art. 15
 
@@ -393,12 +387,12 @@ Diritto previgente: abrogazione
 Le seguenti ordinanze sono abrogate:
 1.
 
-ordinanza del 7 dicembre 199820 concernente i supplementi e gli aiuti nel
+ordinanza del 7 dicembre 199822 concernente i supplementi e gli aiuti nel
 settore lattiero;
 
 2.
 
-ordinanza del DFE del 7 dicembre 199821 concernente l’importo degli aiuti
+ordinanza del DFE del 7 dicembre 199823 concernente l’importo degli aiuti
 per i latticini e le prescrizioni relative all’importazione di latte intero in polvere.
 
 Art. 16
@@ -408,11 +402,11 @@ Entrata in vigore
 1 Fatto salvo il capoverso 2, la presente ordinanza entra in vigore il 1° gennaio 2009.
 2 Gli articoli 7, 8 e 10 entrano in vigore il 1° maggio 2009.
 
-17
-18
 19
 20
 21
+22
+23
 
 6
 
@@ -429,7 +423,7 @@ Introdotto dal n. I dell’O del 25 mag. 2011 (RU 2011 2411). Abrogato dal n. I 
 
 O sul sostegno del prezzo del latte
 
-Allegato22
+Allegato24
 (art. 1 cpv. 4 e 2 cpv. 2)
 
 Coefficienti di conversione per i supplementi a favore del latte
@@ -474,7 +468,7 @@ Coefficiente
 1.003
 1.000
 
-22
+24
 
 Aggiornato dal n. II dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3993).
 
