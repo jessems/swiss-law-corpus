@@ -4,8 +4,8 @@ sr: "632.319"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/2695_2695_2695"
 title: "Ordonnance du 27 juin 1995 sur les droits de douane applicables aux marchandises dans le trafic avec les États partenaires de libre-échange (excepté les États membres de l'UE et de l'AELE) (Ordonnance sur le libre-échange 2)"
 lang: "fr"
-version: "2014-08-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2695_2695_2695/20140829/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-2695_2695_2695-20140829-fr-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2695_2695_2695/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-2695_2695_2695-20150101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur les droits de douane applicables aux marchandises
 dans le trafic avec les Etats partenaires de libre-échange
 (excepté les Etats membres de l’UE et de l’AELE)
 (Ordonnance sur le libre-échange 2)1
-du 27 juin 1995 (Etat le 29 août 2014)
+du 27 juin 1995 (Etat le 1er janvier 2015)
 
 Le Conseil fédéral suisse,
 vu l’art. 3 de la loi fédérale du 25 juin 1982 sur les mesures économiques
@@ -41,7 +41,7 @@ la République de Corée (KR), des Etats membres de l’Union douanière
 d’Afrique australe (SACU)8, d’Egypte (EG), du Canada (CA), du Japon
 (JP), des Etats membres du Conseil de coopération des Etats arabes du Golfe
 (GCC)9, de Colombie (CO), d’Albanie (AL), de Serbie (RS), du Pérou (PE),
-d’Ukraine (UA), du Monténégro (ME), de Hongkong, Chine (HK), de BosRO 1995 2695
+RO 1995 2695
 1
 Nouvelle teneur selon l’art. 8 de l’O du 18 juin 2008 sur le libre-échange 1, en vigueur
 depuis le 1er août 2008 (RO 2008 3519).
@@ -60,8 +60,9 @@ Nouvelle teneur selon le ch. I de l’O du 11 juin 2010, en vigueur depuis le 1e
 1er nov. 2010 pour l’Albanie (RO 2010 4609) et depuis le 1er juil. 2014 pour les Etats
 membres du CCG (RO 2014 1463).
 7
-Nouvelle teneur selon le ch. I de l’O du 20 août 2014, en vigueur depuis le 29 août 2014
-(RO 2014 2639).
+Nouvelle teneur selon le ch. I de l’O du 20 août 2014, en vigueur depuis le 29 août 2014,
+sauf pour la Bosnie et Herzégovine, en vigueur depuis le 1er janv. 2015
+(RO 2014 2639 4499).
 8
 Afrique du Sud, Botswana, Lesotho, Namibie, Swaziland
 9
@@ -73,7 +74,7 @@ Arabie saoudite, Bahreïn, Emirats arabes unis, Koweït, Oman, Qatar
 
 Tarifs douaniers
 
-nie et Herzégovine (BA), de Chine (CN), ainsi que des Etats de l’Amérique
+d’Ukraine (UA), du Monténégro (ME), de Hongkong, Chine (HK), de Bosnie et Herzégovine (BA), de Chine (CN), ainsi que des Etats de l’Amérique
 centrale (CAS; conclu avec le Costa Rica [CR] et le Panama [PA]), les taux
 des droits de douane figurant dans cette annexe sont applicables;
 b.10 pour les marchandises mentionnées à l’annexe 3 provenant de Colombie
@@ -113,7 +114,6 @@ sens de la législation agricole.15
 
 gent tarifaire ne sont attribuées que si une part de contingent tarifaire a été attribuée
 au préalable en vertu de l’OIAgr et des organisations de marché au sens de la législation agricole.
-
 10
 11
 12
@@ -279,7 +279,9 @@ d’un échange de lettres
 1.
 
 Accord du 10 décembre 1991 entre les pays de l’AELE et la Turquie31 (art. 3
-à 6), et arrangement du 10 décembre 1991 sous forme d’un échange de lettres entre la Confédération suisse et la Turquie relatif au commerce des produits agricoles32,
+à 6), et arrangement du 10 décembre 1991 sous forme d’un échange de
+lettres entre la Confédération suisse et la Turquie relatif au commerce des
+produits agricoles32,
 
 2.
 
@@ -318,8 +320,8 @@ de Macédoine40 (art. 3 à 7), et arrangement du 19 juin 2000 sous forme d’un
 
 Nouvelle teneur selon le ch. II de l’O du 10 juin 2011 (RO 2011 2455). Mise à jour selon
 le ch. II al. 1 des l’O du 15 août 2012 (RO 2012 4247), du 14 sept. 2012 (RO 2012 4909),
-du 14 juin 2013 (RO 2013 1877), du 6 juin 2014 (RO 2014 1465) et du 20 août 2014, en
-vigueur depuis le 29 août 2014 (RO 2014 2639).
+du 14 juin 2013 (RO 2013 1877), du 20 août 2014 (RO 2014 2639) et du 6 juin 2014, en
+vigueur depuis le 1er janv. 2015 (RO 2014 1465 4499).
 RS 0.632.317.631
 RS 0.632.317.631.1
 RS 0.632.314.491
@@ -520,8 +522,8 @@ RS 0.632.313.211.1
 RS 0.632.312.32
 RS 0.632.312.321
 RS 0.946.294.632
-RS 0.632.312.741
-RS 0.632.312.741.1
+RS 0.632.311.491
+RS 0.632.311.491.1
 RS 0.632.312.631
 RS 0.632.312.631.1
 RS 0.632.311.231
@@ -585,7 +587,7 @@ RS 0.632.314.161.1
 RS 0.632.311.911; FF 2014 1295
 RS 0.632.311.911.1; FF 2014 1323
 RS 0.946.292.492
-RS 632.312.851; RO 2014 2535
+RS 632.312.851
 
 632.319
 
@@ -639,12 +641,9 @@ exempt
 31.50
 
 92 10
-
 83
 
 9
-
-exempt
 
 exempt
 
@@ -673,9 +672,9 @@ KR, SACU, CO
 CL, KR, SACU, CO, PE, CR
 CN
 10.— CL, CO, PE, CR
-KR, SACU
 
-Nouvelle teneur selon le ch. II al. 2 de l’O du 20 août 2014, en vigueur depuis le 29 août 2014 (RO 2014 2639).
+Nouvelle teneur selon le ch. II al. 2 de l’O du 20 août 2014, en vigueur depuis le 29 août 2014, sauf pour la Bosnie et Herzégovine, en vigueur depuis le
+1er janv. 2015 (RO 2014 2639 4499).
 
 632.319
 
@@ -686,6 +685,7 @@ No du tarif
 Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
 applicable
 
+exempt
 92 20
 
 30.—
@@ -740,14 +740,11 @@ exempt
 
 exempt
 
-32 00
-
-exempt
-
 10
 
 Taux normal moins
 
+KR, SACU
 2.— CN
 CL, KR, SACU, CO, PE, CR
 CN
@@ -778,8 +775,6 @@ TR, IL, MX, SG, CL, KR, LB, SACU, JP, GCC, CO, RS, AL, PE,
 HK, ME, BA, CAS, CN
 TR, IL, MX, SG, CL, KR, SACU, JP, GCC, CO, RS, AL, PE, HK,
 ME, BA, CAS, CN
-TR, IL, MX, SG, CL, KR, LB, SACU, JP, GCC, CO, RS, AL, PE,
-HK, ME, BA, CAS, CN
 
 Contingents tarifaires; dispositions particulières
 
@@ -791,6 +786,10 @@ No du tarif
 
 Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
 applicable
+
+32 00
+
+exempt
 
 33 00/39 10
 39 90
@@ -825,7 +824,6 @@ exempt
 20 11
 20 91
 30 11
-30 91
 
 11
 
@@ -834,6 +832,8 @@ exempt
 
 Taux normal moins
 
+TR, IL, MX, SG, CL, KR, LB, SACU, JP, GCC, CO, RS, AL, PE,
+HK, ME, BA, CAS, CN
 CN
 TR, IL, MX, SG, CL, KR, LB, SACU, JP, GCC, CO, RS, AL, PE,
 HK, ME, BA, CAS, CN
@@ -863,8 +863,6 @@ CN
 56.— SACU
 9.— CL, KR, JP, CO, PE
 38.— SACU
-9.— CL, KR, JP, CO, UA, PE
-56.— SACU
 
 Contingents tarifaires; dispositions particulières
 
@@ -877,6 +875,7 @@ No du tarif
 Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
 applicable
 
+30 91
 0203. 11 10
 11 91
 12 10
@@ -896,8 +895,6 @@ applicable
 22 10
 
 23 10
-
-30 10
 
 12
 
@@ -927,10 +924,11 @@ exempt
 20.—
 15.—
 18.—
-20.—
 
 Taux normal moins
 
+9.— CL, KR, JP, CO, UA, PE
+56.— SACU
 CL, KR, SACU, CO, PE, CR, CN
 CL, KR, SACU, CO, PE, CR
 CN
@@ -961,8 +959,6 @@ CN
 CL, KR, JP, CO, PE, CR
 SACU
 CN
-10.— MK
-CL, KR, LB, JP, CO, UA, PE, CR
 
 Contingents tarifaires; dispositions particulières
 
@@ -974,6 +970,8 @@ No du tarif
 
 Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
 applicable
+
+30 10
 
 41 10
 
@@ -989,6 +987,9 @@ applicable
 
 10 91
 
+13
+
+20.—
 15.—
 18.—
 20.—
@@ -1010,12 +1011,10 @@ exempt
 150.—
 exempt
 
-exempt
-
-13
-
 Taux normal moins
 
+10.— MK
+CL, KR, LB, JP, CO, UA, PE, CR
 SACU
 CN
 10.— MK
@@ -1045,8 +1044,6 @@ PA
 CN
 9.— CL, KR, CO, PE, CR
 30.— SACU
-6.— PA
-CN
 
 Contingents tarifaires; dispositions particulières
 
@@ -1073,6 +1070,7 @@ applicable
 80 10
 90 10
 
+exempt
 70.—
 50.—
 100.—
@@ -1100,12 +1098,12 @@ exempt
 exempt
 exempt
 
-0207. 11 10
-
 14
 
 Taux normal moins
 
+6.— PA
+CN
 CL, KR, CO, PE, CR
 SACU
 PA
@@ -1137,8 +1135,6 @@ CN
 10.— CL, KR, SACU, JP, CO, PE, CR
 3.— PA
 CN
-6.— JO, CL, KR, LB, EG, CO, UA, PE, BA, CN
-15.— SACU
 
 Contingents tarifaires; dispositions particulières
 
@@ -1151,6 +1147,7 @@ No du tarif
 Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
 applicable
 
+0207. 11 10
 12 10
 
 13 21
@@ -1169,13 +1166,12 @@ applicable
 
 15
 
-9.50
-8.—
-
 Contingents tarifaires; dispositions particulières
 
 Taux normal moins
 
+6.— JO, CL, KR, LB, EG, CO, UA, PE, BA, CN
+15.— SACU
 15.— JO, CL, KR, LB, SACU, CO, PE, BA, CR
 10.— EG
 22.— UA
@@ -1206,8 +1202,6 @@ Taux normal moins
 22.— UA
 6.— CN
 22.50 TR, CL
-KR, SACU, JP, CO, PE, CR
-UA
 
 foies
 foies
@@ -1224,6 +1218,8 @@ No du tarif
 Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
 applicable
 
+9.50
+8.—
 44 11
 44 91
 45 10
@@ -1238,28 +1234,26 @@ exempt
 54 11
 54 91
 55 10
-
-9.50
-8.—
-
-exempt
-
 55 91
 60 11
 60 21
 60 41
 60 51
 60 91
-0208. 10 00
 
 16
 
-11.—
+9.50
+8.—
+
+exempt
 
 Contingents tarifaires; dispositions particulières
 
 Taux normal moins
 
+KR, SACU, JP, CO, PE, CR
+UA
 3.20 CN
 3. — CN
 3. — CN
@@ -1291,8 +1285,6 @@ TR
 3.— CN
 15.— TR
 15.— KR, JP, CN
-30.— CL, SACU, CO, PE, CR
-KR, SACU, JP, CO, PE
 
 foies
 
@@ -1309,6 +1301,7 @@ No du tarif
 Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
 applicable
 
+0208. 10 00
 30 00
 40 00
 50 00
@@ -1324,10 +1317,9 @@ applicable
 19 10
 19 91
 
-20 10
-
 17
 
+11.—
 20.80
 exempt
 exempt
@@ -1355,12 +1347,13 @@ exempt
 150.—
 180.—
 135.—
-238.—
 
 Contingents tarifaires; dispositions particulières
 
 Taux normal moins
 
+30.— CL, SACU, CO, PE, CR
+KR, SACU, JP, CO, PE
 CN
 KR, SACU, JP, GCC, CO, PE, CN
 MA, PS, MK, MX, JO, SG, CL, TN, KR, LB, CA, GCC, CO, RS,
@@ -1390,7 +1383,6 @@ RS, AL
 CL, KR, SACU, CO, PE, BA
 CR
 CN
-RS, AL, BA
 
 de baleines
 
@@ -1411,9 +1403,16 @@ No du tarif
 Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
 applicable
 
+20 10
+
+238.—
 exempt
 
+RS, AL, BA
 SACU
+
+91 00
+92 00
 
 225.—
 exempt
@@ -1442,9 +1441,6 @@ SACU
 0402. 21 11
 
 exempt
-
-91 00
-92 00
 
 29 11
 91 10
@@ -1494,7 +1490,6 @@ LB, UA, PE, HK, ME, BA, CAS
 CN
 KR, SACU, EG, SG, TR, CA, PS, CL, GCC, CO, RS, AL, MK,
 LB, UA, PE, HK, ME, BA, CAS
-10.— CN
 
 contingent tarifaire annuel de 20 t
 (nos du tarif 0210.2010 et ex9990)
@@ -1554,7 +1549,6 @@ exempt
 279.—
 exempt
 392.—
-exempt
 
 20 19
 20 91
@@ -1568,6 +1562,7 @@ exempt
 
 Taux normal moins
 
+10.— CN
 KR, SACU, EG, SG, TR, CA, PS, CL, GCC, CO, RS, AL, MK,
 LB, UA, PE, HK, ME, BA, CAS
 10.— CN
@@ -1598,7 +1593,6 @@ CO, PE
 SACU
 CO, RS, PE
 SACU
-CO, PE, BA
 
 Contingents tarifaires; dispositions particulières
 
@@ -1624,6 +1618,7 @@ applicable
 90 60
 90 91/90 99
 
+exempt
 299.—
 exempt
 exempt
@@ -1646,6 +1641,7 @@ exempt
 25.50
 exempt
 
+CO, PE, BA
 SACU
 CO, PE, BA
 CO, PE, BA
@@ -1676,24 +1672,20 @@ exempt
 
 20
 
-Contingents tarifaires; dispositions particulières
-
-Taux normal moins
-
 47.—
 45.—
 exempt
+
+Contingents tarifaires; dispositions particulières
+
+Taux normal moins
 
 CO, RS, PE, BA
 3.— MK, MX
 JO, CL, KR, LB, SACU, CO, UA, PE, CR
 CN
 MX
-
-47.—
-
 3.— MK, MX
-JO, CL, KR, LB, SACU, CO, UA, PE, CR
 
 destinés à la consommation directe: contingent tarifaire
 annuel de 200 t (nos du tarif 0406.9091 et 9099)
@@ -1713,8 +1705,6 @@ No du tarif
 Taux préférentiel Pays bénéficiaires (code ISO 2 ou sigle)
 applicable
 
-45.—
-exempt
 21 10
 
 29 10
@@ -1728,6 +1718,11 @@ exempt
 
 21
 
+47.—
+45.—
+exempt
+
+JO, CL, KR, LB, SACU, CO, UA, PE, CR
 CN
 MX
 
@@ -1776,7 +1771,6 @@ CN
 CL, SACU, CO, PE, CR, CN
 KR, UA
 5.— TR, IL
-12.— MK
 
 œufs indemnes de pathogènes, pour la fabrication de
 produits pharmaceutiques, la recherche et l’utilisation
@@ -1864,6 +1858,7 @@ Contingents tarifaires; dispositions particulières
 
 Taux normal moins
 
+12.— MK
 PS
 en récipients de céramique n’excédant pas 1 kg
 PS
@@ -11166,8 +11161,8 @@ contingent tarifaire annuel selon le no du tarif
 tarifaires de l’annexe 2 de l’ordonnance du 16 mars
 2007 sur les préférences tarifaires (RS 632.911)
 contingent tarifaire annuel selon le no du tarif
-1701.9999 figurant dans la liste des préférences tarifaires de l’annexe 2 de l’ordonnance du 16 mars 2007 sur
-les préférences tarifaires (RS 632.911)
+1701.9999 figurant dans la liste des préférences tarifaires de l’annexe 2 de l’ordonnance du 16 mars 2007
+sur les préférences tarifaires (RS 632.911)
 
 piments du genre Capsicum ou du genre Pimenta,
 champignons, câpres et olives
