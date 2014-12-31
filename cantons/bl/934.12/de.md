@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "934.12"
 title: "Vereinbarung über Dienstleistungen der Sanität Basel auf dem Gebiet des Kantons Basel-Landschaft"
 lang: "de"
-version: "2014-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/934.12/versions/1013/show_as_json"
+version: "2015-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/934.12/versions/1043/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3298"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Vereinbarung über Dienstleistungen der Sanität Basel auf dem Gebiet des Kanton
 
 (Vereinbarung Sanitätsdienst)
 
-Vom 19.02.2007 (Stand 01.01.2014)
+Vom 19.02.2007 (Stand 01.01.2015)
 
 Die Volkswirtschafts- und Gesundheitsdirektion des Kantons Basel-Landschaft und das Sicherheitsdepartement des Kantons Basel-Stadt,
 
@@ -75,7 +75,7 @@ vereinbaren, was folgt:[^2]
 
 <sup>3</sup> Die Abgeltung wird im Rahmen der jeweils geltenden BL/BS-Standards für den Leistungseinkauf zwischen Basel-Landschaft und Basel-Stadt festgelegt. \*
 
-<sup>4</sup> Die Vertragspartner sind übereingekommen, dass der Kanton Basel-Landschaft folgende pauschale Abgeltungsbeiträge an den Kanton Basel-Stadt leistet: für das Jahr 2014 200'000 Fr. Der jährliche Beitrag ist per 30. Juni des betreffenden Jahres fällig. \*
+<sup>4</sup> Die Vertragspartner sind übereingekommen, dass der Kanton Basel-Landschaft folgende pauschale Abgeltungsbeiträge an den Kanton Basel-Stadt leistet: für das Jahr 2015 200'000 Fr. Der jährliche Beitrag ist per 30. Juni des betreffenden Jahres fällig. \*
 
 <sup>5</sup> Einigen sich die Vertragsparteien für die folgenden Jahre nicht vorgängig auf die Beiträge im Rahmen der BL/BS-Standards gemäss Absatz 3, leistet der Kanton Basel-Landschaft eine Akonto-Zahlung in der Höhe von 100'000 Fr. pro Semester. Nach der gegenseitigen Einigung der Vertragspartner über die Abgeltung wird eine Ausgleichszahlung zu Gunsten oder zu Lasten des Kantons Basel-Landschaft geleistet. \*
 
@@ -99,6 +99,11 @@ vereinbaren, was folgt:[^2]
 
 GS 36.0250
 
+# Anhänge
+
+- [Anhang 1: Vertrag Käch-VGD 2015](https://bl.clex.ch/api/annex_document_dictionaries/631)
+- [Anhang 2: Vertrag Paramedic-VGD 2015](https://bl.clex.ch/api/annex_document_dictionaries/632)
+
 # Änderungstabelle - Nach Beschlussdatum
 
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
@@ -113,6 +118,9 @@ GS 36.0250
 | 18.12.2008 | 01.01.2009 | § 9 | totalrevidiert | GS 36.881 |
 | 21.06.2011 | 01.01.2011 | § 5b | aufgehoben | GS 37.579 |
 | 08.11.2013 | 01.01.2014 | § 6 Abs. 4 | geändert | GS 38.298 |
+| 25.11.2014 | 01.01.2015 | § 6 Abs. 4 | geändert | GS 2014.109 |
+| 25.11.2014 | 01.01.2015 | Anhang 1 | eingefügt | GS 2014.109 |
+| 25.11.2014 | 01.01.2015 | Anhang 2 | eingefügt | GS 2014.109 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -125,9 +133,12 @@ GS 36.0250
 | § 6 Abs. 2 | 18.12.2008 | 01.01.2009 | aufgehoben | GS 36.881 |
 | § 6 Abs. 3 | 18.12.2008 | 01.01.2009 | geändert | GS 36.881 |
 | § 6 Abs. 4 | 08.11.2013 | 01.01.2014 | geändert | GS 38.298 |
+| § 6 Abs. 4 | 25.11.2014 | 01.01.2015 | geändert | GS 2014.109 |
 | § 6 Abs. 5 | 18.12.2008 | 01.01.2009 | eingefügt | GS 36.881 |
 | § 8 | 18.12.2008 | 01.01.2009 | totalrevidiert | GS 36.881 |
 | § 9 | 18.12.2008 | 01.01.2009 | totalrevidiert | GS 36.881 |
+| Anhang 1 | 25.11.2014 | 01.01.2015 | eingefügt | GS 2014.109 |
+| Anhang 2 | 25.11.2014 | 01.01.2015 | eingefügt | GS 2014.109 |
 
 [^1]: GS 33.1122
 [^2]: Beschlossen am 6./19. Februar 2007.
