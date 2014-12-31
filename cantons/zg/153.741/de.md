@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.741"
 title: "Verfügung über die Delegation von Zuständigkeiten der Baudirektion in den nachfolgend definierten Bereichen: Natur- und Heimatschutz an das Amt für Raumplanung; Baurecht an das Amt für Raumplanung bzw. an alle Ämter der Baudirektion; Wasserrecht, Gewässerschutz, Kehrichtbeseitigung an das Amt für Raumplanung; Schutz des ökologischen Gleichgewichts an das Amt für Umweltschutz"
 lang: "de"
-version: "2013-02-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/153.741/versions/1140/show_as_json"
+version: "2015-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/153.741/versions/1394/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20099"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verfügung über die Delegation von Zuständigkeiten der Baudirektion in den nachfolgend definierten Bereichen: Natur- und Heimatschutz an das Amt für Raumplanung; Baurecht an das Amt für Raumplanung bzw. an alle Ämter der Baudirektion; Wasserrecht, Gewässerschutz, Kehrichtbeseitigung an das Amt für Raumplanung; Schutz des ökologischen Gleichgewichts an das Amt für Umweltschutz
 
-Vom 12. Mai 2003 (Stand 1. Februar 2013)
+Vom 12. Mai 2003 (Stand 1. Januar 2015)
 
 Die Baudirektion des Kantons Zug,
 
@@ -43,8 +43,10 @@ verfügt:
 
 <sup>1</sup> Die Befugnisse der Baudirektion im Submissionsrecht werden wie folgt delegiert: \*
 
-- a) \* Das Amt, das die Vergabe vorbereitet, bestimmt die Verfahrensart (§ 41 Abs. 1 Bst. c der Submissionsverordnung vom 20. September 2005, SubV[^6]). Im Rahmen der Zeichnungsberechtigung können die Abteilungen und Mitarbeitenden die Verfahrensart selber bestimmen.
-- b) \* Die Zuschlagskompetenzen der Ämter, Abteilungen und Mitarbeitenden ergeben sich aus der Zeichnungsberechtigung.
+- a) \* Das Amt, das die Vergabe vorbereitet, bestimmt die Verfahrensart (§ 41 Abs. 1 Bst. c der Submissionsverordnung vom 20. September 2005, SubV[^6]). Im Rahmen der Anweisungsberechtigung können die Abteilungen und Mitarbeitenden die Verfahrensart selber bestimmen.
+- b) \* Die Zuschlagskompetenzen der Ämter, Abteilungen und Mitarbeitenden ergeben sich aus der Anweisungsberechtigung.
+
+<sup>2</sup> Die Befugnis der Baudirektion zur Kreditfreigabe und zur Verabschiedung der Schlussabrechnung wird im Rahmen der Anweisungsberechtigung an die Amtsleitung bzw. die stellvertretende Amtsleitung delegiert, welche das Projekt führt. \*
 
 ###### Ziff. 4
 
@@ -54,10 +56,16 @@ verfügt:
 
 <sup>1</sup> Folgende der Baudirektion (§ 3 Abs. 1 Ziff. 4 OG; § 3 Abs. 1 des Gesetzes über die Gewässer vom 25. November 1999, GewG)[^8] zustehenden Befugnisse werden dem Amt für Raumplanung übertragen: \*
 
-- a) \* Ausnahmen zur Eindeckung und Eindolung von Fliessgewässern gemäss § 38 Abs. 2 Bundesgesetz über den Schutz der Gewässer (Gewässerschutzgesetz, GSchG) vom 29. Januar 1991[^9].
+- a) \* Ausnahmen zur Eindeckung und Eindolung von Fliessgewässern gemäss Art. 38 Abs. 2 Bundesgesetz über den Schutz der Gewässer (Gewässerschutzgesetz, GSchG) vom 24. Januar 1991[^9].
 - b) \* …
 
 ###### Ziff. 6 \* …
+
+###### Ziff. 6a \*
+
+<sup>1</sup> Folgende der Baudirektion (§ 3 Abs. 1 Ziff. 4 OG; § 2 Abs. 1 Einführungsgesetz zum Bundesgesetz über den Umweltschutz vom 29. Januar 1998, EG USG)[^10] zustehenden Befugnisse werden dem Amt für Umweltschutz übertragen:
+
+- a) Bewilligung zur Veräusserung oder Teilung eines im Kataster der belasteten Standorte (KbS) eingetragenen Grundstücks gemäss Art. 32d<sup>bis</sup> Abs. 3 Bundesgesetz über den Umweltschutz vom 7. Oktober 1983 (USG)[^11].
 
 ###### Ziff. 7
 
@@ -91,6 +99,11 @@ GS 27, 751
 | 12.03.2012 | 01.04.2012 | Ziff. 6 Abs. 1 | geändert | GS 31, 423 |
 | 12.03.2012 | 01.04.2012 | Ziff. 6 Abs. 1, c) | geändert | GS 31, 423 |
 | 16.01.2013 | 01.02.2013 | Ziff. 6 | aufgehoben | GS 2013/005 |
+| 17.12.2014 | 01.01.2015 | Ziff. 3 Abs. 1, a) | geändert | GS 2014/071 |
+| 17.12.2014 | 01.01.2015 | Ziff. 3 Abs. 1, b) | geändert | GS 2014/071 |
+| 17.12.2014 | 01.01.2015 | Ziff. 3 Abs. 2 | eingefügt | GS 2014/071 |
+| 17.12.2014 | 01.01.2015 | Ziff. 5 Abs. 1, a) | geändert | GS 2014/071 |
+| 17.12.2014 | 01.01.2015 | Ziff. 6a | eingefügt | GS 2014/071 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -106,14 +119,19 @@ GS 27, 751
 | Ziff. 2 Abs. 1, e) | 12.03.2012 | 01.04.2012 | eingefügt | GS 31, 423 |
 | Ziff. 3 Abs. 1 | 12.03.2012 | 01.04.2012 | geändert | GS 31, 423 |
 | Ziff. 3 Abs. 1, a) | 12.03.2012 | 01.04.2012 | eingefügt | GS 31, 423 |
+| Ziff. 3 Abs. 1, a) | 17.12.2014 | 01.01.2015 | geändert | GS 2014/071 |
 | Ziff. 3 Abs. 1, b) | 12.03.2012 | 01.04.2012 | eingefügt | GS 31, 423 |
+| Ziff. 3 Abs. 1, b) | 17.12.2014 | 01.01.2015 | geändert | GS 2014/071 |
+| Ziff. 3 Abs. 2 | 17.12.2014 | 01.01.2015 | eingefügt | GS 2014/071 |
 | Ziff. 4 Abs. 1 | 12.03.2012 | 01.04.2012 | geändert | GS 31, 423 |
 | Ziff. 5 Abs. 1 | 12.03.2012 | 01.04.2012 | geändert | GS 31, 423 |
 | Ziff. 5 Abs. 1, a) | 12.03.2012 | 01.04.2012 | geändert | GS 31, 423 |
+| Ziff. 5 Abs. 1, a) | 17.12.2014 | 01.01.2015 | geändert | GS 2014/071 |
 | Ziff. 5 Abs. 1, b) | 12.03.2012 | 01.04.2012 | aufgehoben | GS 31, 423 |
 | Ziff. 6 | 16.01.2013 | 01.02.2013 | aufgehoben | GS 2013/005 |
 | Ziff. 6 Abs. 1 | 12.03.2012 | 01.04.2012 | geändert | GS 31, 423 |
 | Ziff. 6 Abs. 1, c) | 12.03.2012 | 01.04.2012 | geändert | GS 31, 423 |
+| Ziff. 6a | 17.12.2014 | 01.01.2015 | eingefügt | GS 2014/071 |
 
 [^1]: BGS 153.1
 [^2]: BGS 721.11
@@ -124,3 +142,5 @@ GS 27, 751
 [^7]: BGS 751.141
 [^8]: BGS 731.1
 [^9]: SR 814.20
+[^10]: BGS 811.1
+[^11]: SR 814.01
