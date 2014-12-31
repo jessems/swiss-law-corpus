@@ -3,141 +3,79 @@ jurisdiction: "JU"
 number: "857.1"
 title: "Décret sur la répartition des dépenses de l’action sociale"
 lang: "fr"
-version: "2007-03-01"
-source: "https://www.lexfind.ch/tolv/46564/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/221379/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8733"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-857.1
+Décret sur la répartition des dépenses de l’action sociale
 
-Décret
-sur la répartition des dépenses de l’action sociale
 du 21 novembre 2001
 
 Le Parlement de la République et Canton du Jura,
-vu les articles 68 à 71 de la loi du 15 décembre 2000 sur l’action sociale1),
+
+vu les articles 68 à 71 de la loi du 15 décembre 2000 sur l’action sociale[^1],
+
 arrête :
 
-SECTION 1 : Dispositions générales
-Principes
+# SECTION 1 : Dispositions générales
 
-Article premier5) 1 Sous réserve de l’alinéa 2, la totalité des dépenses de
-l’action sociale, après déduction des recettes, est répartie à raison de 6/10 à
-la charge de l’Etat et de 4/10 à la charges des communes.
-2
+###### Article premier[^2][^3] Principes
 
-Les dépenses du service dentaire scolaire admises à la répartition des
-dépenses sont réparties à raison de la moitié à la charge de l’Etat et de la
-moitié à la charge des communes.
-3
+Les dépenses de l’action sociale, y compris celles du service dentaire scolaire, sont réparties entre l’Etat et les communes selon les dispositions de la loi concernant la péréquation financière[^4].
 
-La part incombant à l’ensemble des communes est répartie entre ces
-dernières selon les modalités ci-après.
-Répartition entre
-les communes
+###### Art. 2[^5] Répartition entre les communes
 
-Art. 22) 1 La répartition entre les communes s’effectue par année civile selon
-les dispositions de la loi concernant la péréquation financière3).
-2
+<sup>1</sup> La répartition entre les communes s’effectue par année civile selon les dispositions de la loi concernant la péréquation financière[^4].
 
-Dépenses des
-communes
+<sup>2</sup> La répartition s'effectue en fonction de la population de chaque commune.
 
-La répartition s'effectue en fonction de la population de chaque commune.
+###### Art. 3 Dépenses des communes
 
-Art. 3 Le Gouvernement arrête, par voie d’ordonnance, les conditions
-d’admission à la répartition des charges des dépenses des communes. Il peut
-exclure de la répartition les dépenses des communes en faveur des
-institutions subventionnées par l’Etat.
+Le Gouvernement arrête, par voie d’ordonnance, les conditions d’admission à la répartition des charges des dépenses des communes. Il peut exclure de la répartition les dépenses des communes en faveur des institutions subventionnées par l’Etat.
 
-1
+###### Art. 4[^6] Dépenses de l’Etat
 
-857.1
+L’Etat porte à la répartition des dépenses de l’action sociale les frais de rémunération de son personnel directement affecté au traitement des demandes d’aide sociale individuelles, des contrats d’insertion, des demandes d’aide aux victimes d’infraction, ainsi que de son personnel chargé de mesures d'assistance de probation, de la lutte contre l’alcoolisme et les autres dépendances, des procédures d’adoption et de la surveillance des enfants placés.
 
-Dépenses de
-l’Etat
+# SECTION 2 : Procédure de répartition
 
-Art. 44) L’Etat porte à la répartition des dépenses de l’action sociale les frais
-de rémunération de son personnel directement affecté au traitement des
-demandes d’aide sociale individuelles, des contrats d’insertion, des
-demandes d’aide aux victimes d’infraction, ainsi que de son personnel chargé
-de mesures d'assistance de probation, de la lutte contre l’alcoolisme et les
-autres dépendances, des procédures d’adoption et de la surveillance des
-enfants placés.
-SECTION 2 : Procédure de répartition
+###### Art. 5 Décomptes annuels des communes
 
-Décomptes
-annuels des
-communes
+<sup>1</sup> Les communes établissent chaque année le décompte de leurs dépenses en matière d’action sociale portées à la répartition des charges, conformément aux indications du Service de l’action sociale.
 
-Art. 5 1 Les communes établissent chaque année le décompte de leurs
-dépenses en matière d’action sociale portées à la répartition des charges,
-conformément aux indications du Service de l’action sociale.
-2
+<sup>2</sup> Le Service de l’action sociale procède aux apurements nécessaires.
 
-Montant à
-répartir et
-quotes-parts
+###### Art. 6 Montant à répartir et quotes-parts
 
-Art. 6 1 Sur la base des décomptes communaux apurés et des comptes de
-l’Etat approuvés par le Parlement, le Département de la Santé et des Affaires
-sociales (dénommé ci-après : "Département") arrête le montant total des
-dépenses à répartir et fixe la quote-part de l’Etat et de chaque commune.
-2
+<sup>1</sup> Sur la base des décomptes communaux apurés et des comptes de l’Etat approuvés par le Parlement, le Département de la Santé et des Affaires sociales (dénommé ci-après : "Département") arrête le montant total des dépenses à répartir et fixe la quote-part de l’Etat et de chaque commune.
 
-Acomptes
+<sup>2</sup> La décision du Département est accompagnée du décompte final.
 
-Le Service de l’action sociale procède aux apurements nécessaires.
+###### Art. 7 Acomptes
 
-La décision du Département est accompagnée du décompte final.
+<sup>1</sup> Le Service de l’action sociale fixe les montants et les échéances des acomptes dus par les communes. Il tient compte des prestations directement versées par ces dernières.
 
-Art. 7 1 le Service de l’action sociale fixe les montants et les échéances des
-acomptes dus par les communes. Il tient compte des prestations directement
-versées par ces dernières.
-2
+<sup>2</sup> Les communes qui sont en retard dans le versement des acomptes ou dans le règlement du décompte final sont tenues de verser un intérêt moratoire dont le taux est fixé par le Gouvernement au début de chaque année.
 
-Les communes qui sont en retard dans le versement des acomptes ou dans
-le règlement du décompte final sont tenues de verser un intérêt moratoire
-dont le taux est fixé par le Gouvernement au début de chaque année.
+# SECTION 3 : Dispositions finales
 
-SECTION 3 : Dispositions finales
-Clause
-abrogatoire
+###### Art. 8 Clause abrogatoire
 
-Art. 8 Le décret du 6 décembre 1978 sur la répartition des charges pour les
-œuvres sociales est abrogé.
+Le décret du 6 décembre 1978 sur la répartition des charges pour les œuvres sociales est abrogé.
 
-2
+###### Art. 9 Entrée en vigueur
 
-857.1
+Le présent décret entre en vigueur le 1er janvier 2002.
 
-Entrée en
-vigueur
-
-Art. 9 Le présent décret entre en vigueur le 1er janvier 2002.
 Delémont, le 21 novembre 2001
 
-AU NOM DU PARLEMENT DE LA
-REPUBLIQUE ET CANTON DU JURA
-Le président : Marcel Hubleur
-Le vice-chancelier : Jean-Claude Montavon
+AU NOM DU PARLEMENT DE LA REPUBLIQUE ET CANTON DU JURA Le président : Marcel Hubleur Le vice-chancelier : Jean-Claude Montavon
 
-1)
-2)
-
-3)
-4)
-
-5)
-
-RSJU 850.1
-Nouvelle teneur selon l'article 43, alinéa 14, de la loi du 20 octobre 2004 concernant la
-péréquation financière (RSJU 651), en vigueur depuis le 1er janvier 2005
-RSJU 651
-Nouvelle teneur selon le ch. XXV de la loi du 22 novembre 2006 modifiant les actes
-législatifs liés à la réforme du Code pénal suisse, en vigueur depuis le 1er janvier 2007
-Nouvelle teneur selon le ch. l du décret du 13 décembre 2006, en vigueur depuis le
-1er mars 2007
-
-3
+[^1]: RSJU 850.1
+[^2]: Nouvelle teneur selon le ch. l du décret du 13 décembre 2006, en vigueur depuis le 1er mars 2007
+[^3]: Nouvelle teneur selon le ch. I du décret du 1er octobre 2014, en vigueur depuis le 1er janvier 2015
+[^4]: RSJU 651
+[^5]: Nouvelle teneur selon l'article 43, alinéa 14, de la loi du 20 octobre 2004 concernant la péréquation financière (RSJU 651), en vigueur depuis le 1er janvier 2005
+[^6]: Nouvelle teneur selon le ch. XXV de la loi du 22 novembre 2006 modifiant les actes législatifs liés à la réforme du Code pénal suisse, en vigueur depuis le 1er janvier 2007
