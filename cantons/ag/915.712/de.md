@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "915.712"
 title: "Verordnung über den Weinbau"
 lang: "de"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/5153/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/5156/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1391"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über den Weinbau (Weinbauverordnung)
-Vom 25. Juni 2008 (Stand 1. August 2012)
+Vom 25. Juni 2008 (Stand 1. Januar 2015)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 34 Abs. 3 und 38 Abs. 1 des Landwirtschaftsgesetzes des Kantons
@@ -63,8 +63,8 @@ d)
 Verfügungen betreffend die Deklassierung von Traubenposten (Art. 30 Abs. 2
 der Weinverordnung),
 e)
-Organisation, Durchführung und Überwachung der Weinlesekontrolle (Art.
-28–30 der Weinverordnung),
+Organisation, Durchführung und Überwachung der Weinlesekontrolle
+(Art. 28–30 der Weinverordnung),
 f)
 Zusammenarbeit mit dem kantonalen Weinbauverband (Art. 180 LwG),
 g) * Spezifische Dienstleistungen und Wissenstransfers zur Förderung des Weinbaus (§ 4 Abs. 1 LwG AG).
@@ -110,41 +110,32 @@ kann die Gebühr bis Fr. 1'000.– erhöht werden. *
 § 5
 Systematische Weinlesekontrolle
 1
-Der Kanton führt gestützt auf Art. 28 Abs. 3 der Weinverordnung eine systematische Weinlesekontrolle durch.
+Der Kanton überwacht die Weinlesekontrolle gemäss Art. 28 Abs. 2 der Weinverordnung. *
 2
 Die Weinlesekontrolle dient als Grundlage für die Ernteerhebung, für die Kontrolle
 der Mengenbegrenzung sowie für die Qualitätsbezahlung der Traubenposten.
 § 6
-Kontrollpersonen
 1
-Die Kontrollpersonen werden durch das DFR angestellt. Sie haben die erforderlichen Ausbildungs- und Repetitionskurse zu bestehen. *
+…*
 2
 …*
-§ 7
-Aufgaben, Durchführung der Weinlesekontrolle
+
+Kontrollpersonen
+
+§ 6a * Überwachung
 1
-Bei der Weinlesekontrolle werden das abgelieferte Traubengut nach Gewicht und
-nach Rebsorten, der natürliche Zuckergehalt sowie die Einteilung der Traubenposten
-für AOC-, Land- und Tafelweine erfasst.
+Das DFR überwacht die Weinlesekontrolle mittels Stichproben.
 2
-Alle verkauften oder selbst gekelterten Traubenposten sind durch die mit der
-Kontrolle der Weinlese beauftragten Personen auf den entsprechenden Formularen
-(Kontrollattest/Traubenpass) einzutragen.
-3
-Es steht den Produzentinnen und Produzenten beziehungsweise der Käuferschaft
-frei, bei der Bestimmung der Öchsle- beziehungsweise der Brixgrade anwesend zu
-sein. Eine Einsprache gegen die Richtigkeit der Qualitätskontrolle kann nur unmittelbar nach deren Vornahme erhoben werden. In diesem Fall macht die Kontrollperson sofort eine zweite Probe mit Bestimmung der Öchsle- beziehungsweise Brixgrade. Massgebend für die Eintragung in den Wägungsattest ist das Resultat der zweiten Probe.
-4
-Die Wägungsatteste sind amtliche, für die Mengenbegrenzung und die Qualitätsbezahlung massgebende Dokumente. Sie sind ohne genaue Angaben über die Traubensorten und die Ursprungsbezeichnungen sowie ohne die Unterschrift der Kontrollperson ungültig.
-5
-Die Kontrollperson hat die Kontrollatteste laufend dem DFR einzureichen. Die Atteste werden während mindestens fünf Jahren aufbewahrt. *
+Es erhebt die Einkellerungsmeldungen gemäss Art. 29 Abs. 6 und erstattet dem
+Bund den Weinlesebericht gemäss Art. 30 Abs. 4 der Weinverordnung.
+§ 7*
+
+…
+
 § 8*
 
 …
 
-3
-
-915.712
 4. Mindestzuckergehalt und Mengenbegrenzung
 § 9
 Mindestzuckergehalte
@@ -175,6 +166,17 @@ Dornfelder, Dun17,1°
 kelfelder, Da Capo
 
 70°
+
+3
+
+915.712
+Weinart
+
+Traubensorte
+
+°Brix
+
+°Öchsle
 
 AOC-Weine
 
@@ -221,9 +223,6 @@ Ausnahmen
 1
 In Ausnahmejahren kann das DFR auf Antrag der Weinbranche Brix- beziehungsweise Öchslegrade sowie Höchsterträge senken beziehungsweise erhöhen. In keinem
 Fall dürfen jedoch die vom Bund festgelegten Brixgrade unter- und/oder die Höchsterträge überschritten werden. *
-4
-
-915.712
 § 12
 Deklassierung
 1
@@ -237,6 +236,10 @@ Zweck und Definition
 1
 Der geografische Ursprung sowie die Bezeichnungen «Kontrollierte Ursprungsbezeichnung» beziehungsweise «Appellation d'Origine Contrôlée» (AOC) dürfen nur
 verwendet werden, wenn die Voraussetzungen gemäss den §§ 14–18 erfüllt sind.
+
+4
+
+915.712
 § 14
 Einheitliches Produktionsgebiet
 1
@@ -262,14 +265,6 @@ dieser Verordnung nicht strengere Bestimmungen aufgestellt wurden. *
 7
 Die AOC-Kommission entscheidet auf Antrag der Gesuchstellenden über die Zulassung von regionalen Bezeichnungen, von Gemeinde- oder Ortschaftsnamen sowie
 von Lagebezeichnungen und publiziert die Neuzulassungen. *
-
-1)
-
-SR 817.022.110
-
-5
-
-915.712
 § 15
 Rebsorten
 1
@@ -288,6 +283,16 @@ b)
 Drahtbau im Direktzug,
 c)
 Drahtbau in Querterrassenlagen.
+
+1)
+2)
+
+SR 817.022.110
+SR 916.151.7
+
+5
+
+915.712
 § 17 *
 
 …
@@ -319,13 +324,6 @@ Kosten
 1
 Die Kosten für die analytische und die sensorische Prüfung sowie die administrativen Aufwendungen gehen zu Lasten der Produzentinnen und Produzenten.
 
-2)
-
-6
-
-SR 916.151.7
-
-915.712
 6. Schlussbestimmungen
 § 20
 Rechtsschutz gegen Entscheide der AOC-Kommission *
@@ -345,7 +343,9 @@ Beschriftungen der bisherigen AOC-Bestimmungen dürfen bis und mit der Ernte
 Publikation und Inkrafttreten
 1
 Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. September 2008 in Kraft.
+6
 
+915.712
 Aarau, 25. Juni 2008
 
 Regierungsrat Aargau
@@ -417,6 +417,10 @@ Inkrafttreten
 23.05.2012
 23.05.2012
 23.05.2012
+17.12.2014
+17.12.2014
+17.12.2014
+17.12.2014
 
 01.08.2012
 01.08.2012
@@ -436,6 +440,10 @@ Inkrafttreten
 01.08.2012
 01.08.2012
 01.08.2012
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
 
 8
 
@@ -477,6 +485,10 @@ Ingress
 § 20 Abs. 1
 § 20a
 Anhang 2
+§ 5 Abs. 1
+§ 6 Abs. 1
+§ 6a
+§7
 
 Änderung
 geändert
@@ -536,6 +548,10 @@ Titel geändert
 aufgehoben
 eingefügt
 aufgehoben
+geändert
+aufgehoben
+eingefügt
+aufgehoben
 
 AGS 2012/4-10
 AGS 2012/4-10
@@ -555,6 +571,10 @@ AGS 2012/4-10
 AGS 2012/4-10
 AGS 2012/4-10
 AGS 2012/4-10
+AGS 2014/6-22
+AGS 2014/6-22
+AGS 2014/6-22
+AGS 2014/6-22
 
 915.712
 
@@ -571,8 +591,12 @@ Ingress
 § 4 Abs. 1
 § 4 Abs. 2, lit. d)
 § 4 Abs. 3
+§ 5 Abs. 1
+§ 6 Abs. 1
 § 6 Abs. 1
 § 6 Abs. 2
+§ 6a
+§7
 § 7 Abs. 5
 §8
 § 9 Abs. 1, Tabelle,
@@ -610,8 +634,12 @@ Beschluss
 23.05.2012
 23.05.2012
 23.05.2012
+17.12.2014
 23.05.2012
+17.12.2014
 23.05.2012
+17.12.2014
+17.12.2014
 23.05.2012
 23.05.2012
 23.05.2012
@@ -628,8 +656,12 @@ Inkrafttreten
 01.08.2012
 01.08.2012
 01.08.2012
+01.01.2015
 01.08.2012
+01.01.2015
 01.08.2012
+01.01.2015
+01.01.2015
 01.08.2012
 01.08.2012
 01.08.2012
@@ -647,6 +679,10 @@ geändert
 geändert
 geändert
 geändert
+geändert
+aufgehoben
+aufgehoben
+eingefügt
 aufgehoben
 geändert
 aufgehoben
@@ -664,8 +700,12 @@ AGS 2012/4-10
 AGS 2012/4-10
 AGS 2012/4-10
 AGS 2012/4-10
+AGS 2014/6-22
 AGS 2012/4-10
+AGS 2014/6-22
 AGS 2012/4-10
+AGS 2014/6-22
+AGS 2014/6-22
 AGS 2012/4-10
 AGS 2012/4-10
 AGS 2012/4-10
