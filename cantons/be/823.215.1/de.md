@@ -3,176 +3,358 @@ jurisdiction: "BE"
 number: "823.215.1"
 title: "Verordnung über die Kontrolle der Feuerungsanlagen mit Heizöl «Extra leicht» und Gas"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/104343/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/104353/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20031"
 format: "pdf"
 ---
 
+1
+
 823.215.1
-14. April 2004
 
 Verordnung
-über die Kontrolle der Feuerungsanlagen mit Heizöl «Extra leicht»
-und Gas (VKF)
+über die Kontrolle der Feuerungsanlagen mit Heizöl «Extra leicht» und
+Gas (VKF)
+vom 14.04.2004 (Stand 01.01.2015)
+
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 7 Buchstabe d des Gesetzes vom 16. November 1989 zur Reinhaltung der Luft
-(Lufthygienegesetz) [BSG 823.1] sowie Artikel 17 und 33 Absatz 1 des Energiegesetzes vom 14. Mai 1981
-(EnG) [Aufgehoben durch Kantonales Energiegesetz vom 15. 5. 2011, BSG 741.1],
+gestützt auf Artikel 7 Buchstabe d des Gesetzes vom 16. November 1989 zur
+Reinhaltung der Luft (Lufthygienegesetz) 1) sowie Artikel 17 und 33 Absatz 1 des
+Energiegesetzes vom 14. Mai 1981 (EnG)2),
 auf Antrag der Volkswirtschaftsdirektion,
 beschliesst:
-1. Allgemeine Bestimmungen
+
+1 Allgemeine Bestimmungen
 Art. 1
 Geltungsbereich
-Diese Verordnung regelt den Vollzug der Luftreinhaltung bei Feuerungsanlagen (Anlagen) mit einer
-Feuerungswärmeleistung (FWL) bis zu einem Megawatt, die mit Heizöl «Extra leicht» oder Gas betrieben
-werden.
-Art. 2
+1
+Diese Verordnung regelt den Vollzug der Luftreinhaltung bei Feuerungsanlagen (Anlagen) mit einer Feuerungswärmeleistung (FWL) bis zu einem Megawatt, die mit Heizöl «Extra leicht» oder Gas betrieben werden.
+Art. 2 *
 Emissionsbegrenzung
-Anlagen dürfen die Werte für Emissionen und Abgasverluste gemäss der eidgenössischen LuftreinhalteVerordnung vom 16. Dezember 1985 (LRV) [SR 814.318.142.1] nicht überschreiten. [Fassung vom 27. 10.
-2010]
-
+1
+Anlagen dürfen die Werte für Emissionen und Abgasverluste gemäss der eidgenössischen Luftreinhalte-Verordnung vom 16. Dezember 1985 (LRV) 3) nicht
+überschreiten.
 Art. 3
 Zutritt zu den Anlagen
-Den für die Feuerungskontrolle zuständigen Personen ist Zutritt zu den Anlagen und Unterstützung zu
-gewähren.
+1
+Den für die Feuerungskontrolle zuständigen Personen ist Zutritt zu den Anlagen und Unterstützung zu gewähren.
 Art. 4
 Kontrollheft
-1 Für jede Anlage ist ein Kontrollheft zu führen, in das sämtliche Reinigungs- und Revisionsarbeiten,
+1
+Für jede Anlage ist ein Kontrollheft zu führen, in das sämtliche Reinigungsund Revisionsarbeiten, Messergebnisse und Kontrollen eingetragen werden.
+2
 
-Messergebnisse und Kontrollen eingetragen werden.
-2 Das Kontrollheft ist in der Nähe der Anlage aufzubewahren.
+1)
 
-Art. 5
+Das Kontrollheft ist in der Nähe der Anlage aufzubewahren.
+
+BSG 823.1
+Aufgehoben durch Kantonales Energiegesetz vom 15. 5. 2011, BSG 741.1
+3)
+SR 814.318.142.1
+* Änderungstabellen am Schluss des Erlasses
+04-28
+2)
+
+823.215.1
+
+2
+
+Art. 5 *
 Messgeräte
-Für die Messungen sind Messgeräte zu verwenden, die vom Bundesamt für Metrologie und
-Akkreditierung (metas) zugelassen sind. [Fassung vom 27. 10. 2010]
-Art. 6 [Fassung vom 25. 6. 2008]
-Mindesthöhe von Kaminen
-Soweit die LRV die Mindesthöhe von Kaminen nicht festlegt, sind die Empfehlungen des Bundes
-(Empfehlungen über die Mindesthöhe von Kaminen über Dach vom 15. Dezember 1989, Stand 2001)
-verbindlich.
-2. Vollzug der Feuerungskontrolle
+1
+Für die Messungen sind Messgeräte zu verwenden, die vom Bundesamt für
+Metrologie und Akkreditierung (metas) zugelassen sind.
+Art. 6 *
+
+…
+
+2 Vollzug der Feuerungskontrolle
 Art. 7
 Aufgaben der Gemeinden
+1
+Die Gemeinden vollziehen die Feuerungskontrolle nach den Richtlinien des
+beco.
+2
 
-1 Die Gemeinden vollziehen die Feuerungskontrolle nach den Richtlinien des beco.
-2 Sie übermitteln deren Ergebnisse dem beco und melden ihm besondere Vorfälle.
-
+Sie übermitteln deren Ergebnisse dem beco und melden ihm besondere Vorfälle.
 Art. 8
 Aufgaben des beco
-1 Das beco unterstützt die Gemeinden bei der Verarbeitung und Auswertung der Messergebnisse und in
+1
+Das beco unterstützt die Gemeinden bei der Verarbeitung und Auswertung
+der Messergebnisse und in allgemeinen Vollzugsfragen.
+2
 
-allgemeinen Vollzugsfragen.
-2 Es liefert den Gemeinden die Formulare für die Durchführung der Kontrollen und die jährliche
+Es liefert den Gemeinden die Formulare für die Durchführung der Kontrollen
+und die jährliche Auswertung der Kontrollergebnisse.
+3
 
-Auswertung der Kontrollergebnisse.
-3 ... [Aufgehoben am 27. 10. 2010]
-4 Es erhebt für seine Leistungen Gebühren gemäss der Verordnung vom 22. Februar 1995 über die
+…*
 
-Gebühren der Kantonsverwaltung (Gebührenverordnung, GebV [BSG 154.21]).
+4
+
+Es erhebt für seine Leistungen Gebühren gemäss der Verordnung vom 22.
+Februar 1995 über die Gebühren der Kantonsverwaltung (Gebührenverordnung, GebV1)).
 Art. 9
 Kontrolle
-1 Emissionen und Abgasverluste werden gemäss LRV kontrolliert.
-2 Die Kontrolle erfolgt gemäss den Empfehlungen des Bundes und während der ordentlichen Betriebszeit
+1
+Emissionen und Abgasverluste werden gemäss LRV kontrolliert.
+2
 
-der Anlage.
-3 Sie ist rechtzeitig anzukünden.
+Messungen sind aufgrund der Messempfehlungen des Bundesamtes für Umwelt (BAFU) durchzuführen (Emissions-Messempfehlungen für stationäre Anlagen, Version 2013). Sie erfolgen während der ordentlichen Betriebszeit der Anlage. *
+3
+
+Sie ist rechtzeitig anzukünden.
 
 Art. 10
 Kontrollrhythmus
-1 Die Anlagen werden in der Regel alle zwei Jahre kontrolliert.
-2 Die Kontrollen finden alle vier Jahre statt, wenn die Anlage anlässlich der periodischen Kontrolle die
+1
+Die Anlagen werden in der Regel alle zwei Jahre kontrolliert.
 
-lufthygienischen und energetischen Grenzwerte deutlich unterschreitet und ein gutes Langzeitverhalten
-aufweist.
-3 Das beco erlässt Richtlinien über die Voraussetzungen für grössere Kontrollabstände.
+1)
 
+BSG 154.21
+
+3
+
+823.215.1
+
+2
+
+Die Kontrollen finden alle vier Jahre statt, wenn die Anlage anlässlich der periodischen Kontrolle die lufthygienischen und energetischen Grenzwerte deutlich
+unterschreitet und ein gutes Langzeitverhalten aufweist.
+3
+
+Das beco erlässt Richtlinien über die Voraussetzungen für grössere Kontrollabstände.
 Art. 11
 Einregulierung
-1 Die Gemeinde beanstandet Anlagen, die den Anforderungen der LRV nicht genügen, durch Verfügung.
-2 Die beanstandete Anlage muss innerhalb von 30 Tagen einreguliert werden.
-3 Die beauftrage Firma führt eine Nachmessung durch und stellt die Ergebnisse der Gemeinde zu.
-4 Werden die Messergebnisse nicht innerhalb von 30 Tagen zugestellt, führt die Gemeinde die
+1
+Die Gemeinde beanstandet Anlagen, die den Anforderungen der LRV nicht
+genügen, durch Verfügung.
+2
 
-Nachkontrolle durch.
+Die beanstandete Anlage muss innerhalb von 30 Tagen einreguliert werden.
+
+3
+
+Die beauftrage Firma führt eine Nachmessung durch und stellt die Ergebnisse
+der Gemeinde zu.
+4
+
+Werden die Messergebnisse nicht innerhalb von 30 Tagen zugestellt, führt die
+Gemeinde die Nachkontrolle durch.
 Art. 12
 Sanierung
-1 Lässt sich eine Anlage nicht einregulieren, setzt die Gemeinde eine Frist zur Sanierung gemäss LRV.
-2 Die Anlage ist auch während einer laufenden Sanierungsfrist periodisch zu kontrollieren.
-3 Werden gegenüber der letzten Kontrolle höhere oder tiefere Emissionen festgestellt, ist die
+1
+Lässt sich eine Anlage nicht einregulieren, setzt die Gemeinde eine Frist zur
+Sanierung gemäss LRV.
+2
 
-Sanierungsfrist entsprechend anzupassen.
+Die Anlage ist auch während einer laufenden Sanierungsfrist periodisch zu
+kontrollieren.
+3
+
+Werden gegenüber der letzten Kontrolle höhere oder tiefere Emissionen festgestellt, ist die Sanierungsfrist entsprechend anzupassen.
 Art. 13
 Neue Anlagen
-1 Nach der Inbetriebnahme einer neuen Anlage ist der Inbetriebnahmerapport unverzüglich der Gemeinde
+1
+Nach der Inbetriebnahme einer neuen Anlage ist der Inbetriebnahmerapport
+unverzüglich der Gemeinde zuzustellen.
+2
 
-zuzustellen.
-2 Er gilt als Abnahmekontrolle, sofern daraus ersichtlich ist, dass die lufthygienischen und energetischen
+Er gilt als Abnahmekontrolle, sofern daraus ersichtlich ist, dass die lufthygienischen und energetischen Vorschriften eingehalten sind.
+3
 
-Vorschriften eingehalten sind.
-3 Wird er nicht eingereicht oder ist die Einhaltung der Vorschriften nicht nachgewiesen, führt die
-
-Gemeinde eine Abnahmekontrolle durch.
-
+Wird er nicht eingereicht oder ist die Einhaltung der Vorschriften nicht nachgewiesen, führt die Gemeinde eine Abnahmekontrolle durch.
 Art. 14
 Gebühren der Gemeinde
-1 Für die Kontrollen und Nachkontrollen der Anlagen sowie für den Verwaltungsaufwand der
+1
+Für die Kontrollen und Nachkontrollen der Anlagen sowie für den Verwaltungsaufwand der Feuerungskontrolle kann die Gemeinde angemessene Gebühren verlangen.
+2
 
-Feuerungskontrolle kann die Gemeinde angemessene Gebühren verlangen.
-2 Der Gebührentarif für die Feuerungskontrolle ist dem beco mitzuteilen.
+Der Gebührentarif für die Feuerungskontrolle ist dem beco mitzuteilen.
 
-3. Kontrollperson der Gemeinde
+823.215.1
+
+4
+
+3 Kontrollperson der Gemeinde
 Art. 15
 Anforderungen
-1 Die Gemeinde bestimmt eine oder mehrere für die Durchführung der Feuerungskontrolle zuständige
+1
+Die Gemeinde bestimmt eine oder mehrere für die Durchführung der
+Feuerungskontrolle zuständige Personen.
+2
 
-Personen.
-2 Die zuständige Person muss den eidgenössischen Fachausweis für die Feuerungskontrolle besitzen.
-3 Sie darf keine Anpassungen, Einregulierungen oder andere Instandstellungsarbeiten vornehmen.
+Die zuständige Person muss den eidgenössischen Fachausweis für die
+Feuerungskontrolle besitzen.
+3
 
+Sie darf keine Anpassungen, Einregulierungen oder andere Instandstellungsarbeiten vornehmen.
 Art. 16
 Ausweis
-1 Die von der Gemeinde bestimmte Person ist dem beco schriftlich zu melden.
-2 Das beco stellt ihr einen Ausweis als Feuerungskontrolleurin oder Feuerungskontrolleur aus.
-3 Es kann Personen provisorisch zulassen, die den Fachausweis nach Artikel 15 Absatz 2 noch nicht
+1
+Die von der Gemeinde bestimmte Person ist dem beco schriftlich zu melden.
+2
 
-erlangt haben.
-4 Erfüllt die zuständige Person ihre Pflichten nicht oder nur mangelhaft, so kann das beco nach deren
+Das beco stellt ihr einen Ausweis als Feuerungskontrolleurin oder Feuerungskontrolleur aus.
+3
 
-Anhörung den Ausweis nach Absatz 2 entziehen.
-4. Personal der Installations- und der Servicefirmen
+Es kann Personen provisorisch zulassen, die den Fachausweis nach Artikel
+15 Absatz 2 noch nicht erlangt haben.
+4
+
+Erfüllt die zuständige Person ihre Pflichten nicht oder nur mangelhaft, so kann
+das beco nach deren Anhörung den Ausweis nach Absatz 2 entziehen.
+
+4 Personal der Installations- und der Servicefirmen
 Art. 17
-1 Abnahme- und Nachmessungen durch Installations- und Servicefirmen gelten nur dann als nach den
+1
+Abnahme- und Nachmessungen durch Installations- und Servicefirmen gelten
+nur dann als nach den Vorschriften dieser Verordnung ausgeführt, wenn das
+dafür eingesetzte Personal die vom Bundesamt für Umwelt (BAFU) vorgesehenen Ausbildungsmodule erfolgreich abgeschlossen hat. *
+2
 
-Vorschriften dieser Verordnung ausgeführt, wenn das dafür eingesetzte Personal die vom Bundesamt für
-Umwelt (BAFU) [Fassung vom 27. 10. 2010] vorgesehenen Ausbildungsmodule erfolgreich abgeschlossen
-hat.
-2 Die für Messungen im Sinne von Absatz 1 eingesetzten Personen sind dem beco schriftlich zu melden.
-3 Das beco führt eine Liste dieser Personen.
-4 Erfüllt eine Person ihre Aufgaben nicht oder nur mangelhaft, so kann das beco sie von Messungen im
+Die für Messungen im Sinne von Absatz 1 eingesetzten Personen sind dem
+beco schriftlich zu melden.
+3
+4
 
-Sinne von Absatz 1 ausschliessen; die Person sowie die Firma sind vor dem Entscheid anzuhören.
-5. Schlussbestimmungen
+Das beco führt eine Liste dieser Personen.
+
+Erfüllt eine Person ihre Aufgaben nicht oder nur mangelhaft, so kann das
+beco sie von Messungen im Sinne von Absatz 1 ausschliessen; die Person sowie die Firma sind vor dem Entscheid anzuhören.
+
+5
+
+823.215.1
+
+5 Schlussbestimmungen
 Art. 18
 Aufhebung eines Erlasses
-Die Verordnung vom 23. Mai 1990 über die Kontrolle der Feuerungsanlagen mit Heizöl «Extra leicht» und
-Gas mit einer Feuerungswärmeleistung bis zu einem Megawatt (VKF) (BSG 823.215.1) wird aufgehoben.
+1
+Die Verordnung vom 23. Mai 1990 über die Kontrolle der Feuerungsanlagen
+mit Heizöl «Extra leicht» und Gas mit einer Feuerungswärmeleistung bis zu einem Megawatt (VKF) (BSG 823.215.1) wird aufgehoben.
 Art. 19
 Inkrafttreten
+1
 Diese Verordnung tritt am 1. Juli 2004 in Kraft.
+
 Bern, 14. Juli 2004
+
 Im Namen des Regierungsrates
 Der Präsident: Gasche
 Der Staatsschreiber: Nuspliger
-Vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation genehmigt am 13.
-Juli 2004
-Anhang
 
-14.7.2004 V
-BAG 04–28, in Kraft am 1. 7. 2004
-Änderungen
-25.6.2008 V
-zur Reinhaltung der Luft, BAG 08–80 (Art. 17), in Kraft am 1. 9. 2008
-27.10.2010 V
-BAG 10–98, in Kraft am 1. 1. 2011
+Vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation genehmigt am 13. Juli 2004.
+
+823.215.1
+
+6
+
+Änderungstabelle - nach Beschluss
+Beschluss
+14.04.2004
+25.06.2008
+27.10.2010
+27.10.2010
+27.10.2010
+27.10.2010
+18.06.2014
+18.06.2014
+
+Inkrafttreten
+01.07.2004
+01.09.2008
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2015
+01.01.2015
+
+Element
+Erlass
+Art. 6
+Art. 2
+Art. 5
+Art. 8 Abs. 3
+Art. 17 Abs. 1
+Art. 6
+Art. 9 Abs. 2
+
+Änderung
+Erstfassung
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+
+BAG-Fundstelle
+04-28
+08-80
+10-98
+10-98
+10-98
+10-98
+14-65
+14-65
+
+7
+
+823.215.1
+
+Änderungstabelle - nach Artikel
+Element
+Erlass
+Art. 2
+Art. 5
+Art. 6
+Art. 6
+Art. 8 Abs. 3
+Art. 9 Abs. 2
+Art. 17 Abs. 1
+
+Beschluss
+14.04.2004
+27.10.2010
+27.10.2010
+25.06.2008
+18.06.2014
+27.10.2010
+18.06.2014
+27.10.2010
+
+Inkrafttreten
+01.07.2004
+01.01.2011
+01.01.2011
+01.09.2008
+01.01.2015
+01.01.2011
+01.01.2015
+01.01.2011
+
+Änderung
+Erstfassung
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+
+BAG-Fundstelle
+04-28
+10-98
+10-98
+08-80
+14-65
+10-98
+14-65
+10-98
