@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "671.71"
 title: "Verordnung zum Gesetz über die Abgeltung ökologischer Leistungen"
 lang: "de"
-version: "2008-04-01"
-source: "https://www.lexfind.ch/tolv/70553/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/70554/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13974"
 format: "pdf"
 ---
@@ -15,511 +15,665 @@ Gesetzessammlung des Kantons St.Gallen
 
 Verordnung
 zum Gesetz über die Abgeltung ökologischer Leistungen
-vom 25. Februar 1992 (Stand 18. März 2008)
+vom 9. Dezember 2014 (Stand 1. Januar 2015)
 
-Landammann und Regierungsrat des Kantons St.Gallen
-erlassen
+Die Regierung des Kantons St.Gallen
+erlässt
 in Ausführung des Gesetzes über die Abgeltung ökologischer Leistungen vom
 22. September 19911
 als Verordnung:2
-Art. 1*
 
-Zuständige Stelle des Kantons
+I. Allgemeine Bestimmungen
+Art. 1
+
+(1.)
+
+Zuständigkeit
 
 Das Amt für Natur, Jagd und Fischerei ist zuständige Stelle des Kantons, soweit
-diese Verordnung nichts anderes bestimmt.
+dieser Erlass nichts anderes bestimmt.
 1
 
-Das Landwirtschaftsamt:
-a) wickelt den Zahlungsverkehr mit dem Bundesamt für Landwirtschaft ab;
-b) beantragt Bundesbeiträge nach der eidgenössischen Landwirtschaftsgesetzgebung.
-2
+Art. 2
 
-Art. 2*
+Bewirtschaftungsvertrag
 
-Abstufung der Beiträge
-a) Grundbeitrag
-
-Der Grundbeitrag beträgt für Bewirtschaftung und Pflege von:
-a) mit sehr wenig Mist gedüngten Wiesen und Magerweiden: Fr. 5.– je a
-b) Mager- und Streuewiesen sowie Wiesen- und Ackerrandstreifen: Fr. 7.– je a
-c) Hecken, Feldgehölzen und Uferbestockungen: Fr. 17.– je a
-d) Waldsäumen:
-1. nach Norden orientiert: Fr. 12.– je a
-2. nach Osten oder Westen orientiert: Fr. 17.– je a
-3. nach Süden orientiert: Fr. 23.– je a
+Die Gewährung von Beiträgen nach diesem Erlass setzt den Abschluss eines Bewirtschaftungsvertrags voraus.
 1
-
-Für Bewirtschaftung und Pflege anderer Objekte wird der Grundbeitrag bis zum
-gesetzlichen Höchstbeitrag nach den ungedeckten Kosten festgelegt.
-2
 
 1
 2
 
 sGS 671.7.
-nGS 27–41; nGS 31–104. Im Amtsblatt veröffentlicht am 2. März 1992, ABl 1992, 532; in
-Vollzug ab 2. März 1992.
+Im Amtsblatt veröffentlicht am 26. Januar 2015, ABl 2015, 160 ff.; in Vollzug ab 1. Januar
+2015.
 
-nGS 27–41
+nGS 2015-042
 
 671.71
-Art. 3*
 
-b) Zuschlag für erhöhten Bewirtschaftungsaufwand
+II. Extensiv genutzte Wiesen und Weiden, Streueflächen, Hecken, Feldund Ufergehölze, Hochstamm-Feldobstbäume sowie Rebflächen mit
+natürlicher Artenvielfalt
+(2.)
+Art. 3
 
-Der Zuschlag für erhöhten Bewirtschaftungsaufwand beträgt für Bewirtschaftung
-und Pflege von:
-a) Weiden- und Wiesenflächen, wenn:
-1. sie von Hand gemäht werden müssen: Fr. 10.– je a
-2. das Erntegut nicht unmittelbar mit dem Ladewagen aufgenommen werden kann: Fr. 5.– je a
-3. die gewichtete Entfernung mehr als 4 Kilometer beträgt: bis Fr. 5.– je a
-4. der früheste Schnitt erst wenigstens 14 Tage nach dem zulässigen Zeitpunkt3 erfolgen darf: Fr. 5.– je a4
-5. der Schnitt gestaffelt erfolgen muss: Fr. 5.– je a5
-6. Messerbalken verwendet werden müssen: Fr. 5.– je a6
-7. andere Umstände Bewirtschaftung und Pflege erschwerden: nach den ungedeckten Kosten bis zum gesetzlichen Höchstbetrag
-b) Hecken, Feldgehölzen, Uferbestockungen und Waldsäumen, wenn:
-1. der Anteil an Dornengewächs mehr als 30 Prozent beträgt: Fr. 5.– je a
-2. das Gelände unwegsam ist: Fr. 5.– je a
-3. andere Umstände Bewirtschaftung und Pflege erschweren: nach den ungedeckten Kosten bis zum gesetzlichen Höchstbetrag
+Grundsatz
+
+Beiträge für Objekte nach Art. 2 Bst. a bis f des Gesetzes über die Abgeltung ökologischer Leistungen vom 22. September 19913 richten sich nach der eidgenössischen Direktzahlungsverordnung vom 23. Oktober 20134, soweit dieser Erlass
+nichts anderes bestimmt.
 1
 
-Die gewichtete Entfernung nach Abs. 1 lit. a Ziff. 3 dieser Bestimmung wird nach
-der Anleitung für die Schätzung des landwirtschaftlichen Ertragswerts für Sömmerungsbetriebe berechnet. Als Hauptbezugsort gilt der nächste Betrieb, der die Fläche sinnvoll nutzen könnte.
+Innerhalb des Perimeters von Schutzverordnungen werden Beiträge für Objekte
+aller Qualitätsstufen nach der eidgenössischen Direktzahlungsverordnung vom
+23. Oktober 20135 gewährt.
 2
 
-Mehrere Zuschläge dürfen gesamthaft den gesetzlichen Höchstbetrag nicht übersteigen.
+Ausserhalb des Perimeters von Schutzverordnungen werden Beiträge nur für Objekte gewährt, die mindestens die Qualitätsstufe II nach der eidgenössischen Direktzahlungsverordnung vom 23. Oktober 20136 erreichen. Für Objekte, die besondere ökologische Werte aufweisen, ohne die Qualitätsstufe II zu erreichen, kann
+die zuständige Stelle des Kantons ausnahmsweise Beiträge der Qualitätsstufe II
+gewähren.
 3
 
-Art. 3bis*
+Art. 4
 
-bbis) Zuschlag für Qualität der ökologischen Leistungen
+Sömmerungsgebiet
 
-Der Zuschlag für Qualität der ökologischen Leistungen wird nach Anhang 1 dieser Verordnung bemessen.
+Im Sömmerungsgebiet werden für extensiv genutzte Wiesen und Weiden sowie
+Streueflächen Beiträge nach Anhang 1 dieses Erlasses gewährt.
 1
 
-Anhang 2 dieser Verordnung bezeichnet die Mindestanforderungen an die biologische Qualität, Anhang 3 dieser Verordnung die Mindestanforderungen für die
-Vernetzung.
-2
+Art. 5
+
+Hecken, Feld- und Ufergehölze in beweideten Steillagen
+
+Bei Hecken, Feld- und Ufergehölzen in beweideten Steillagen kann durch Bewirtschaftungsvertrag auf das Auszäunen des Grünflächenstreifens verzichtet werden. 7
+1
 
 3
 4
 5
 6
-
-2
-
-Art. 45 ff. der eidg Direktzahlungsverordnung, SR 910.13.
-Gilt als zusätzliche ökologische Leistung gegenüber der eidg Direktzahlungsverordnung, SR
-910.13
-Gilt als zusätzliche ökologische Leistung gegenüber der eidg Direktzahlungsverordnung, SR
-910.13, und wird demzufolge nicht mit deren Beiträgen verrechnet (Art. 19 der eidg Naturund Heimatschutzverordnung, SR 451.1).
-Gilt als zusätzliche ökologische Leistung gegenüber der eidg Direktzahlungsverordnung, SR
-910.13, und wird demzufolge nicht mit deren Beiträgen verrechnet (Art. 19 der eidg Naturund Heimatschutzverordnung, SR 451.1).
-
-671.71
-Art. 4
-
-c) Entschädigung für Ertragsausfall
-
-Die Entschädigung für Ertragsausfall beträgt bei neuer Nutzung ohne Futteroder Streueertrag und bei bisheriger Nutzung als:
-a) Ackerland: Fr. 30.– bis 45.– je a
-b) Dauerwiese:
-1. mit 5 bis 6 Nutzungen: Fr. 25.– bis 35.– je a
-2. mit 3 bis 4 Nutzungen: Fr. 15.– bis 25.– je a
-3. mit 2 bis 3 Nutzungen: Fr. 10.– bis 18.– je a
-c) Weideland: Fr. 2.– bis 15.– je a
-1
-
-Verbleibt bei neuer Nutzung ein Futter- oder Streueertrag, so wird die Entschädigung um den Ertrag herabgesetzt.
-2
-
-Wird auf extensive Nutzung umgestellt, so wird die Entschädigung in den ersten
-drei Jahren um den Futterertrag herabgesetzt.
-3
-
-Art. 5
-
-Ausschluss von Beiträgen
-
-Keine Beiträge werden geleistet für:
-a) Massnahmen, die in Erfüllung der Unterhaltspflicht nach Art. 11 des Wasserbaugesetzes7 erbracht werden;
-b) nicht gedüngte und nicht gepflügte Ackerrandstreifen, soweit deren Abstand
-vom Rand öffentlicher Strassen weniger als 1 Meter beträgt.
-1
-
-Art. 6*
-
-Bewirtschaftungsvertrag
-a) Inhalt
-
-Der Bewirtschaftungsvertrag enthält wenigstens:
-a) Bezeichnung der Vertragspartner;
-b) genaue, soweit erforderlich planliche Bezeichnung der Flächen oder Objekte
-mit Ortsangabe und Parzellennummer;
-c) typologische Umschreibung der Flächen oder Objekte mit genauer Massangabe;
-d) Nutzungsbeschränkungen und Bewirtschaftungsvorschriften, bei Wiesland
-unter Angabe des frühestzulässigen Schnittzeitpunktes;
-e) Beitragshöhe, unterteilt nach Grundbeitrag, Zuschlag für erhöhten Bewirtschaftungsaufwand, Zuschlag für Qualität der ökologischen Leistungen und
-Entschädigung für Ertragsausfall;
-f) Zeitpunkt der Auszahlung;
-g) Beitragsempfänger, wenn die Beiträge nicht ausschliesslich dem Bewirtschafter ausbezahlt werden;8
-1
-
 7
-8
 
-sGS 734.11.
-Art. 8GAöL, sGS 671.7.
+2
 
-3
+sGS 671.7.
+Art. 55 ff. sowie Anhänge 4 und 7 der eidgV über die Direktzahlungen an die Landwirtschaft
+vom 23. Oktober 2013, SR 910.13.
+SR 910.13.
+SR 910.13.
+Art. 58 Abs. 8 der eidgV über die Direktzahlungen an die Landwirtschaft vom 23. Oktober
+2013, SR 910.13.
 
 671.71
-h) Folgen der Nichterfüllung;
-i) Vertragsdauer.
+
+III. Waldrand und Pufferstreifen
+Art. 6
+
+(3.)
+
+Waldrand
+a) Grundsatz
+
+Beiträge werden für das Anlegen und Erhalten von ökologisch wertvollen
+Waldrändern gewährt.
+1
+
+2
+
+Sie werden nach Anhang 2 dieses Erlasses nach Exposition abgestuft.
+
 Art. 7
 
-b) Genehmigung
+b) Zusätzliche Voraussetzungen
 
-Bewirtschaftungsverträge für Flächen und Objekte von nationaler Bedeutung bedürfen der Genehmigung.
+Beitragsberechtigte Waldränder weisen in der Regel folgende Masse auf:
+a) eine Länge von wenigstens 200 Metern;
+b) eine Breite von 20 Metern und
+c) einen Krautsaum von 5 Metern.
 1
 
+Dem Bewirtschaftungsvertrag ist ein Waldrandkonzept beizulegen. Das Waldrandkonzept enthält insbesondere:
+a) einen Plan mit Waldgrenze und Vertragsfläche;
+b) den Ist-/Soll-Zustand;
+c) die geplanten Pflege- und Aufwertungsmassnahmen.
 2
 
-Die Genehmigung ist unentgeltlich.
+Art. 8
 
-Art. 8*
+Pufferstreifen
 
-Verzeichnis der beitragsberechtigten Flächen
-
-Die politische Gemeinde führt ein Verzeichnis und einen Übersichtsplan im
-Massstab 1:10 000 der beitragsberechtigten Flächen.
+Beiträge werden für Pufferstreifen gewährt, die Moore und andere schutzwürdige
+Lebensräume8 vor Belastungen durch umgebende Nutzungen schützen.
 1
 
+Sie werden nach den Anhängen 3 und 5 dieses Erlasses nach verbleibender Nutzung sowie nach Tal- und Berggebiet abgestuft.
 2
 
-Verzeichnis und Übersichtsplan sind öffentlich.
+IV. Weitere ökologische Leistungen
+Art. 9
 
-Verzeichnis und Übersichtsplan geben Auskunft über Lage, Objekttyp und Bewirtschafter der Flächen.
+(4.)
+
+Arten
+
+Beiträge für weitere ökologische Leistungen9 werden gewährt für:
+a) die nicht mechanisierte Bewirtschaftung;
+b) den späteren Schnitt;
+c) den gestaffelten Schnitt;
+d) die spezifische Artenförderung;
+e) die Rückführung von Biotopen;
+1
+
+8
+9
+
+Art. 18 des BG über den Natur- und Heimatschutz vom 1. Juli 1966, SR 451.
+Art. 17 Bst. b i.V.m. Art. 2 Bst. i des Gesetzes über die Abgeltung ökologischer Leistungen,
+sGS 671.7.
+
 3
 
-Art. 9*
+671.71
+f)
 
-Abrechnungsliste
+das Neuanlegen von ökologischen Ausgleichsflächen.
 
-Die politische Gemeinde reicht dem Amt für Natur, Jagd und Fischerei bis 1. September die Abrechnungsliste ein.
-1
-
-Die Abrechnungsliste enthält:
-a) Namen der Beitragsempfänger mit Bestätigung der Berechtigung auf Direktzahlungen;
-b) Lage der Flächen (Parzellennummer und landwirtschaftliche Zone);
-c) Objekttypen einschliesslich Angabe über deren Berechtigung nach der eidgenössischen Öko-Qualitätsverordnung;9
-d) Fläche und Bedeutung der Objekte;
-e) Beitragsansätze;
-f) Abgeltungsbeträge.
+Neben den Beiträgen nach Abs. 1 dieser Bestimmung können für ausserordentliche ökologische Leistungen zugunsten schutzwürdiger Lebensräume 10 ausnahmsweise Beiträge gewährt werden. Die Leistungen sind im Bewirtschaftungsvertrag
+genau anzugeben.
 2
 
+Im Einzelnen richten sich die Beiträge für die weiteren ökologischen Leistungen
+nach den Anhängen 4 und 5 dieses Erlasses.
+3
+
 Art. 10
-
-Rechtsschutz
-
-Der Rechtsschutz richtet sich, vorbehältlich des Einspracheverfahrens 10, nach
-dem Gesetz über die Verwaltungsrechtspflege.11
 1
 
-9
+Nicht mechanisierte Bewirtschaftung
+
+Beiträge werden für die Handarbeit auf nicht befahrbaren Flächen gewährt.
+
+Art. 11
+
+Späterer Schnitt
+
+Der spätere Schnitt erfolgt frühestens 14 Tage nach dem in der eidgenössischen
+Direktzahlungsverordnung vom 13. Oktober 201311 zugelassenen Zeitpunkt.
+1
+
+Art. 12
+
+Gestaffelter Schnitt
+
+Der gestaffelte Schnitt besteht aus zwei Schnitten im Abstand von wenigstens 14
+Tagen.
+1
+
+2
+
+Jeder Schnitt erfolgt auf wenigstens einem Drittel der Grundfläche.
+
+Art. 13
+
+Spezifische Artenförderung
+
+Beiträge werden zur Förderung geschützter 12 oder gefährdeter13 Pflanzen- und
+Tierarten gewährt.
+1
+
+Die Beiträge setzen ein Artenförderkonzept voraus. Das Artenförderkonzept
+enthält insbesondere:
+a) die geförderten Arten;
+b) die Fördermassnahmen.
+2
+
+Die Fördermassnahmen müssen am vorgesehenen Standort geeignet und zweckmässig sein.
+3
+
 10
 11
+12
+13
 
 4
 
-SR 910.14.
-Art. 15GAöL, sGS 671.7.
-sGS 951.1.
+Art. 18 des BG über den Natur- und Heimatschutz vom 1. Juli 1966, SR 451.
+Art. 55 ff. und Anhang 4 der eidgV über die Direktzahlungen an die Landwirtschaft vom
+23. Oktober 2013, SR 910.13.
+Art. 7 des BG über die Jagd und den Schutz wildlebender Säugetiere und Vögel vom 20. Juni
+1986, SR 922.0; Art. 20 sowie Anhänge 2 und 3 der eidgV über den Natur- und Heimatschutz
+vom 16. Januar 1991, SR 451.1.
+Gemäss vom Bundesamt für Umwelt erlassenen oder anerkannten Roten Listen; Art. 5 und
+Anhang 1 der eidgV zum BG über die Fischerei vom 24. November 1993, SR 923.01.
 
 671.71
-Art. 11
+Art. 14
 
-Vollzugsbeginn
+Rückführung von Biotopen
 
-Diese Verordnung wird mit der Veröffentlichung im Amtsblatt des Kantons
-St.Gallen12 angewendet.
+Rückführungsflächen sind intensivierte Riedwiesen oder Trockenstandorte, die
+durch Ausmagerung in den ursprünglichen Zustand überführt werden.
 1
 
-12
+Beiträge für Rückführungsflächen werden gewährt, wenn der Bestand der Rückführungsflächen mit planerischen Mitteln oder durch Dienstbarkeiten langfristig
+gesichert ist.
+2
 
-2. März 1992.
+Die Beiträge setzen ein Rückführungskonzept voraus. Das Rückführungskonzept
+enthält insbesondere:
+a) den Ist-/Soll-Zustand der Rückführungsfläche;
+b) die geplanten Rückführungsmassnahmen;
+c) die Grundlage der langfristigen Sicherung nach Absatz 2 dieser Bestimmung.
+3
+
+Art. 15
+
+Neuanlegen von ökologischen Ausgleichsflächen
+
+Beiträge werden für neu angelegte ökologische Ausgleichsflächen auf bisher landwirtschaftlich intensiv genutzten Flächen gewährt, wenn damit zusätzliche Aufwertungsmassnahmen verbunden sind.
+1
+
+Als zusätzliche Aufwertungsmassnahmen gelten insbesondere das Einsäen von
+artenreichen Saatmischungen sowie das Anlegen von Weihern und Hecken.
+2
+
+Die Beiträge setzen ein Aufwertungskonzept voraus. Das Aufwertungskonzept
+enthält insbesondere:
+a) den Ist-/Soll-Zustand der neuen ökologischen Ausgleichsfläche;
+b) die geplanten Aufwertungsmassnahmen.
+3
+
+V. Bewirtschaftungsvorschriften
+Art. 16
+1
+
+(5.)
+
+Schnitt
+
+Das Schnittgut ist abzuführen.
+
+Bei jedem Schnitt sind rotierend fünf bis zehn Prozent der Fläche als Rückzugsstreifen stehen zu lassen.
+2
+
+Art. 17
+
+Schnittzeitpunkt
+
+Wiesenflächen dürfen im Talgebiet frühestens am 1. Juli, im Berggebiet frühestens am 15. Juli geschnitten werden. Streueflächen dürfen frühestens am 1. September geschnitten werden.
+1
 
 5
+
+671.71
+Art. 18
+1
+
+Beweidung und Viehtrieb
+
+Beweidung und Viehtrieb sind nur auf Weideflächen erlaubt.
+
+Der Bewirtschaftungsvertrag kann eine schonend durchgeführte Herbstweide auf
+Wiesenflächen zulassen. Die Beweidung durch Schafe ist nicht erlaubt.
+2
+
+Art. 19
+
+Verbote
+
+Auf Flächen, für die Beiträge nach diesem Erlass gewährt werden, ist es untersagt:
+a) Dünger auszubringen;
+b) Pflanzenbehandlungsmittel einzusetzen;
+c) Landschaden zu verursachen;
+d) Bodenveränderungen und Veränderungen des Wasserhaushalts vorzunehmen,
+wenn diese nicht dem Schutzzweck dienen.
+1
+
+Bei Wiesen- und Streueflächen gilt das Düngeverbot zusätzlich auf einem fünf
+Meter breiten Streifen der angrenzenden Fläche.
+2
+
+Art. 20
+
+Andere Bewirtschaftungsvorschriften
+
+Schutzverordnung oder Bewirtschaftungsvertrag können zusätzliche oder von
+den Bewirtschaftungsvorschriften nach diesem Erlass abweichende Bewirtschaftungsvorschriften enthalten.
+1
+
+VI. Besondere Bestimmungen und Verfahren
+Art. 21
+
+(6.)
+
+Ausschluss von Beiträgen
+
+Keine Beiträge werden gewährt für Massnahmen, die in Erfüllung der Unterhaltspflicht nach Art. 11 des Wasserbaugesetzes vom 17. Mai 200914 erbracht werden.
+1
+
+Art. 22
+
+Beitragsgesuche
+
+Beitragsgesuche sind der politischen Gemeinde bis 30. April des Jahres einzureichen, für das erstmals Beiträge beansprucht werden. 15
+1
+
+Art. 23
+
+Bewirtschaftungsvertrag
+
+Der Bewirtschaftungsvertrag enthält:
+a) die Bezeichnung der Vertragspartner;
+1
+
+14
+15
+
+6
+
+sGS sGS 734.1.
+Art. 17 Bst. bbis des Gesetzes über die Abgeltung ökologischer Leistungen vom 22. September
+1991, sGS 671.7.
+
+671.71
+b) die Objekttypen mit Angabe von Qualitätsstufe und nationaler, regionaler
+oder lokaler Bedeutung;
+c) den genauen Plan der beitragsberechtigten Flächen mit Massangabe, Parzellennummer und Zone;
+d) die notwendigen Konzepte;
+e) den Schnittzeitpunkt und die weiteren Bewirtschaftungsvorschriften;
+f) den Verweis auf die zur Beitragsberechnung anwendbaren Bestimmungen mit
+den im ersten Jahr zu erwartenden Beiträgen;
+g) die Beitragsempfängerin oder den Beitragsempfänger, wenn die Beiträge nicht
+ausschliesslich der Bewirtschafterin oder dem Bewirtschafter ausbezahlt werden;
+h) den Zeitpunkt der Auszahlung;
+i) die Folgen der Nichterfüllung;
+j) die Vertragsdauer.
+Art. 24
+
+Abrechnungsliste der Gemeinde
+
+Die Abrechnungsliste enthält:
+a) die Namen der Beitragsempfängerinnen und Beitragsempfänger mit dem Hinweis, ob diese jeweils zu Direktzahlungen berechtigt sind;
+b) die Objekttypen mit Angabe von Qualitätsstufe und nationaler, regionaler
+oder lokaler Bedeutung;
+c) das Flächenmass der Objekte;
+d) die Lage der Flächen (Parzellennummer und Zone);
+e) das Jahr, in dem die Bewirtschaftungsverträge abgeschlossen wurden;
+f) die aktuellen Beitragssätze und Beiträge.
+1
+
+2
+
+Änderungen gegenüber dem Vorjahr sind zu erläutern.
+
+Art. 25
+
+Genehmigung
+
+Die politische Gemeinde reicht genehmigungspflichtige Bewirtschaftungsverträge
+innerhalb von 14 Tagen ab Unterzeichnung der zuständigen Stelle des Kantons ein.
+1
+
+Nicht genehmigungspflichtige Bewirtschaftungsverträge reicht sie der zuständigen Stelle des Kantons zusammen mit der Abrechnungsliste bis 31. August ein.
+2
+
+Art. 26
+
+Verzeichnis der beitragsberechtigten Flächen
+
+Die politische Gemeinde führt ein Verzeichnis und einen Übersichtsplan der beitragsberechtigten Flächen.
+1
+
+Verzeichnis und Übersichtsplan sind öffentlich. Sie geben Auskunft über die genaue Lage, den Objekttyp einschliesslich der Qualitätsstufe und die Bewirtschafterin oder den Bewirtschafter der Flächen.
+2
+
+7
 
 671.71
 
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
-Art. 1
-Art. 2
-Art. 3
-Art. 3bis
-Art. 6
-Art. 8
-Art. 9
 
 Änderungstyp
 Grunderlass
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 
 nGS-Fundstelle
-27–41
-42–101
-37–45
-37–45
-43–104
-37–45
-37–45
-42–101
+2015-042
 
-Erlassdatum
-25.02.1992
-30.10.2007
-09.04.2002
-09.04.2002
-18.03.2008
-09.04.2002
-09.04.2002
-30.10.2007
-
-Vollzugsbeginn
-02.03.1992
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-
-Änderungstyp
-Grunderlass
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-
-nGS-Fundstelle
-27–41
-37–45
-37–45
-37–45
-37–45
-42–101
-42–101
-43–104
+Erlassdatum Vollzugsbeginn
+09.12.2014
+01.01.2015
 
 * Änderungstabelle - Nach Erlassdatum
-Erlassdatum
-25.02.1992
-09.04.2002
-09.04.2002
-09.04.2002
-09.04.2002
-30.10.2007
-30.10.2007
-18.03.2008
+Erlassdatum Vollzugsbeginn
+09.12.2014
+01.01.2015
 
-6
-
-Vollzugsbeginn
-02.03.1992
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
+8
 
 Bestimmung
 Erlass
-Art. 2
-Art. 3
-Art. 6
-Art. 8
-Art. 1
-Art. 9
-Art. 3bis
+
+Änderungstyp
+Grunderlass
+
+nGS-Fundstelle
+2015-042
 
 671.71
-Anhang 11
-Zuschlag
-(Art. 3bis der Verordnung zum Gesetz über die Abgeltung ökologischer Leistungen
-[GAöL])
+Anhang 1
+Beiträge im Sömmerungsgebiet
+(in Franken je Hektare Bodenfläche je Jahr)
+Objekttyp
 
-Extensiv genutzte
-Wiesen, wenig
-intensiv genutzte
-Wiesen und
-Streueflächen
-Extensiv genutzte
-Weiden und Waldweiden (Wytweiden
-und Selven)
+Qualitätsstufe I
 
-Für die biologische Qualität
-(Fr. je ha und Jahr bzw. je
-Baum und Jahr)
-Tal–Bergzone II Bergzonen III–IV
+Qualitätsstufe II
+zusätzlich
 
-Für die Vernetzung
-(Fr. je ha und Jahr bzw. je
-Baum und Jahr)
-Tal–Bergzone II Bergzonen III–IV
+Qualitätsstufe III
+zusätzlich
+(ab 2016)
 
-1000.–
+Extensiv genutzte Wiese
+Extensiv genutzte Weide
+Streuefläche
 
-700.–
+300
+300
+700
 
-1000.–
+1000
+400
+1500
 
-500.–
+200
+200
+200
 
-500.–
+671.71
+Anhang 2
+Beiträge für ökologisch wertvolle Waldränder
+(in Franken je Hektare Bodenfläche je Jahr)
+Exposition
 
-300.–
+Grundbeitrag
+je Hektare
+Bodenfläche
 
-500.–
+Zuschlag bei
+Dornengewächsanteil grösser
+30 Prozent je Hektare
+zusätzlich
 
-300.–
+Zuschlag bei
+unwegsamem
+Gelände je Hektare
+zusätzlich
 
-2000.–
+Nord
+West
+Ost
+Süd
 
-1000.–
+1200
+1700
+1700
+2300
 
-500.–
+bis 500
+bis 500
+bis 500
+bis 500
 
-1000.–
+bis 500
+bis 500
+bis 500
+bis 500
 
-1000.–
+671.71
+Anhang 3
+Beiträge für Pufferstreifen
+1. Arten
+Die Beiträge werden nach folgenden Nutzungsarten der Pufferstreifen unterschieden:
+a) Pufferstreifen mit Schnittzeitpunkt
+b) Pufferstreifen mit Sommer- oder Dauerweide
+2. Pufferstreifen mit Schnittzeitpunkt
+Für Pufferstreifen mit Schnittzeitpunkt werden gleich hohe Beiträge wie für extensiv genutzte Wiesen gewährt. Bereits als extensive Wiese mit Direktzahlungen nach
+der Bundesgesetzgebung über die Landwirtschaft abgegoltene Pufferstreifen werden
+nicht nochmals entschädigt.1
+Erreichen die Beiträge für Pufferstreifen mit Schnittzeitpunkt nach diesem Erlass
+oder nach der eidgenössischen Direktzahlungsverordnung vom 23. Oktober 20132
+zusammen mit den verbleibenden Erträgen nicht die bisherigen Erträge, wird zusätzlich die Differenz zu den bisherigen Erträgen entschädigt. Für die Erträge werden
+die pauschalen Ansätze in Anhang 5 zugrunde gelegt.
+3. Pufferstreifen mit Sommer- oder Dauerweide
+Die Beweidung darf nicht durch Schafe erfolgen. Auf Pufferstreifen mit Sommerweide ist zusätzlich wenigstens ein Schnitt je Jahr durchzuführen.
+Jahresbeitrag
+in Franken je Hektare Bodenfläche
 
-500.–
+Talgebiet
+Tal- und Hügelzone
+Berggebiet
+Bergzone I bis IV und
+Sömmerungsgebiet
 
-30.–
+Sommerweide
 
-5.–
+Dauerweide
 
-5.–
+1500
 
-5.–
+800
 
-5.–
+1100
 
-1000.–
+400
 
-500.–
+Höhere Beiträge können gewährt werden, wenn die Empfängerin oder der Empfänger einen Ertragsausfall nachweist, der den anwendbaren Pauschalbeitrag übersteigt.
 
-Der Betrag wird zu je höchstens
-50 Prozent für die Flora- und
-die Strukturqualität ausgerichtet.
+1	Art. 3 Abs. 1 Bst. a des Gesetzes über die Abgeltung ökologischer Leistungen vom 22. September 1991, sGS 671.7.
+2
+SR 910.13.
 
-Hecken, Feldund Ufergehölze
-2000.–
-Rebflächen
-mit natürlicher
-Artenvielfalt
-1000.–
-HochstammFeldobstbäume
-30.–
-Einheimische
-standortgerechte
-Einzelbäume
-und Alleen
-Weitere ökologische
-Ausgleichsflächen
-auf landwirtschaftlicher Nutzfläche
+671.71
+Anhang 4
+Beiträge für weitere ökologische Leistungen
+1. Zuschlag für erhöhten Bewirtschaftungsaufwand
+Jahreszuschlag
+in Franken je Hektare Bodenfläche
 
+Nicht mechanisierte Bewirtschaftung
+Späterer Schnitt
+Gestaffelter Schnitt
+Spezifische Artenförderung
+Ausserordentliche ökologische Leistungen
+
+bis 300
+500
+500
+bis 1000
+bis 1000
+
+Die Zuschläge für erhöhten Bewirtschaftungsaufwand werden zusammengezählt,
+betragen jährlich aber höchstens 1000 Franken je Hektare Bodenfläche.
+2. Rückführung von Biotopen und Neuanlegen von ökologischen Ausgleichsflächen
+Für Rückführungsflächen und neu angelegte ökologische Ausgleichsflächen werden
+gleich hohe Beiträge wie für extensiv genutzte Wiesen gewährt. Bereits als extensive
+Wiese mit Direktzahlungen nach der Bundesgesetzgebung über die Landwirtschaft
+abgegoltene Flächen werden nicht nochmals entschädigt.1
+Erreichen die Beiträge für Rückführungsflächen und neu angelegte ökologische
+Ausgleichsflächen nach diesem Erlass oder nach der eidgenössischen Direktzahlungsverordnung vom 23. Oktober 20132 zusammen mit den verbleibenden Erträgen
+nicht die bisherigen Erträge, wird zusätzlich die Differenz zu den bisherigen Erträgen entschädigt. Für die Erträge werden die pauschalen Ansätze in Anhang 5 zugrunde gelegt.
+Rückführungsflächen werden längstens bis zum Abschluss der Rückführung entschädigt. Neu angelegte ökologische Ausgleichsflächen werden längstens bis zum
+Ende der Laufzeit eines erstmalig abgeschlossenen Bewirtschaftungsvertrags entschädigt. Danach werden die ordentlichen Beiträge gewährt.
+
+1	Art. 3 Abs. 1 Bst. a des Gesetzes über die Abgeltung ökologischer Leistungen vom 22. September 1991, sGS 671.7.
+2
+SR 910.13.
+
+671.71
+Anhang 5
+Ertragsausfall
+Pufferstreifen mit Schnittzeitpunkt, Rückführungsflächen und neu angelegte ökologische Ausgleichsflächen werden im Bewirtschaftungsvertrag in Ertrags- bzw. Qualitätskategorien eingeteilt. Für die einzelnen Kategorien werden zur Berechnung
+bisheriger und verbleibender Erträge die folgenden pauschalen Ansätze zugrunde
+gelegt:
+1. Nutzung als Ackerfläche
+Erträge
+
+Ansatz
+in Franken je Hektare Bodenfläche
+
+regelmässig hoch
+überdurchschnittlich
+durchschnittlich
+unterdurchschnittlich
+
+4500
+4000
+3500
+3000
+
+2. Nutzung als Grünland
+Qualität
+
+Anzahl Nutzungen pro Jahr
+Ansätze in Franken je Hektare Bodenfläche
 1
 
-Geändert durch II. Nachtrag vom 18. März 2008, nGS 43–104
-
-671.71
-Anhang 21
-Biologische Qualität
-(Art. 3bis der Verordnung zum Gesetz über die Abgeltung ökologischer Leistungen
-[GAöL])
-1. Grundsatz
-Für die Mindestanforderungen an Qualität, Qualitätsbeurteilung und Bewirtschaftung
-sind der Anhang 1 der eidgenössischen Öko-Qualitätsverordnung2 und die Weisungen
-des Bundesamtes für Landwirtschaft nach Art. 20 der eidgenössischen Öko-Qualitätsverordnung mit den nachfolgenden Abweichungen massgebend.
-2. Mindestanforderungen an die Qualität
-2.1 Extensiv genutzte Wiesen, wenig intensiv genutzte Wiesen und Streueflächen
-a)	Für die Beurteilung der Vegetation sind die Listen der Indikator-Pflanzenarten
-der Technischen Ausführungsbestimmungen zum Anhang 1 der eidgenössischen
-Öko-Qualitätsverordnung des Bundesamtes für Landwirtschaft mit den unter
-Bst. b dieser Ziffer genannten Abweichungen anzuwenden. Für die Talzone bis
-Bergzone I gilt die Liste C, für Bergzone II bis IV gilt die Liste B.
-b)	Die Liste C wird mit «Zypressenblättrige Wolfsmilch» ergänzt. Für «Korbblütler,
-gelb, mehrköpfig» gilt die Einschränkung «ohne Gänsedistel, Alpengreiskraut
-und den separat genannten Arnika und Habermark».
-c)	Mager- und Streuewiesen nach Art. 2 Bst. b der Verordnung zum GAöL, die bei
-Vollzugsbeginn des Nachtrags zur Verordnung zum GAöL vom 9. April 20023
-­bestanden haben, gelten als den Mindestanforderungen entsprechend. Gesuch und
-Eintrittsbeurteilung entfallen. Die Folgekontrolle wird im Rahmen der GAöLKontrollen durchgeführt.
-2.2 Hochstamm-Feldobstbäume
-2.2.1 Tal- und Bergzone
-Als Zurechnungsflächen gelten zusätzlich die GAöL-Vertragsflächen.
-2.2.2 Talzone
-Zusätzliche Voraussetzungen für die Auszahlung von Qualitätszuschlägen sind:
-a) Der Obstgarten enthält wenigstens 20 Hochstamm-Feldobstbäume.
-b) Ein Drittel der Bäume weist einen Kronendurchmesser von mehr als 3 m auf.
-3. Bewirtschaftungsvorschriften
-3.1 Wiesen
-Wenig intensiv genutzte Wiesen dürfen nicht gegüllt werden.
-3.2 Hecken, Feld- und Ufergehölze
-Je Eingriff darf höchstens ein Drittel eines Objekts abschnittweise (Abschnitte
-höchstens 20 m lang) auf den Stock gesetzt werden.
-3.3 Hochstamm-Feldobstbäume
-Besonders gefährliche Schadorganismen (z. B. Feuerbrand und Sharka) sind nach
-den Vorgaben des Landwirtschaftsamtes zu bekämpfen.
-1
 2
-3
 
-Geändert durch II. Nachtrag vom 18. März 2008, nGS 43–104
-SR 910.14.
-nGS 37– 45.
+3– 4
 
-671.71
-Anhang 31
-Vernetzung
-(Art. 3bis der Verordnung zum Gesetz über die Abgeltung ökologischer Leistungen
-[GAöL])
-1. Voraussetzungen für die Auszahlung von Vernetzungsbeiträgen
-Voraussetzungen für die Auszahlung von Vernetzungsbeiträgen sind:
-a)	ein vom kantonalen Amt für Natur, Jagd und Fischerei genehmigtes Vernetzungsprojekt;
-b) eine Bewirtschaftungsvereinbarung.
-2. Voraussetzungen für die Genehmigung des Vernetzungsprojekts
-Das kantonale Amt für Natur, Jagd und Fischerei genehmigt ein Vernetzungsprojekt, wenn dieses die Mindestanforderungen nach Anhang 2 der eidgenössischen
-Öko-Qualitätsverordnung2 erfüllt und der Perimeter des Projekts wenigstens 50 ha
-landwirtschaftliche Nutzfläche umfasst.
-Flächen sind insbesondere in Gebieten mit lückigem Lebensraumverbund anzulegen.3
-3. Kontrolle
-Die Projektleitung überprüft die Umsetzung der Ziele und informiert das kantonale Amt für Natur, Jagd und Fischerei in einem schriftlichen Bericht über den
-Stand der Arbeiten im dritten und sechsten Jahr der Vertragsperiode.
-Spätestens nach der ersten 6-jährigen Verpflichtungsperiode prüft das kantonale
-Amt für Natur, Jagd und Fischerei, ob die Teilnahme entsprechend dem Umsetzungskonzept zugenommen hat, sodass die Erreichung des Sollzustands realistisch
-bleibt. Das kantonale Amt für Natur, Jagd und Fischerei entscheidet aufgrund des
-Ergebnisses dieser Überprüfung über Weiterführung oder Abbruch des Projekts.
+5–6
 
-1	Eingefügt durch II. Nachtrag vom 18. März 2008, nGS 43–104.
-2
-Anhang 2 der eidgenössischen Öko-Qualitätsverordnung vom 4. April 2001, SR 910.14.
-3
-Siehe Richtplan Koordinationsblatt V 32.
+Wiese
+– gut
+– mittel
+– mässig
+
+900
+700
+200
+
+1800
+1400
+1000
+
+2500
+2000
+1500
+
+3500
+3000
+2500
+
+Weide
+
+200
+
+700
+
+1100
+
+1500
