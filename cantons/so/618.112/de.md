@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "618.112"
 title: "Vollzugsverordnung zum Gesetz über die Gebäudeversicherung, Brandverhütung, Feuerwehr und Elementarschadenhilfe"
 lang: "de"
-version: "2008-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/618.112/versions/3944/show_as_json"
+version: "2015-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/618.112/versions/4390/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15473"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Vollzugsverordnung zum Gesetz über die Gebäudeversicherung, Brandverhütung, F
 
 (Verordnung zum Gebäudeversicherungsgesetz)
 
-Vom 13.01.1987 (Stand 01.01.2008)
+Vom 13.01.1987 (Stand 01.01.2015)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -387,11 +387,14 @@ beschliesst:
 <sup>1</sup> Sind die Brandverhütungsvorschriften eingehalten, erteilt die Gebäudeversicherung die Bewilligung für folgende Bauten:
 
 - a) Industrie- und Gewerbebauten, Lagerhäuser und -räume;
-- b)\* Bauten und Räume, in denen sich zeitweise viele Menschen aufhalten, wie Mehrzweck-, Sport- und Ausstellungshallen, Säle, Theater, Kinos, Kirchen, Schulen, Dancings, Verpflegungsbetriebe und Restaurants, Verwaltungsgebäude, Verkaufsgeschäfte mit über 1'200 m² Verkaufsfläche, Verkaufsgeschäfte mit weniger als 1'200 m² Verkaufsfläche, sofern die gemäss den Brandschutzvorschriften ermittelte Anzahl Personen 100 übersteigt;
-- c) Krankenhäuser, Heime und Anstalten, Beherbergungsbetriebe;
+- b)\* Bauten mit Räumen, in denen sich zeitweise mehr als 300 Personen aufhalten können, insbesondere Mehrzweck-, Sport- und Ausstellungshallen, Säle, Theater, Kinos, Restaurants und ähnliche Versammlungsstätten sowie Verkaufsgeschäfte;
+- c)\* Beherbergungsbetriebe:
+  -  insbesondere Krankenhäuser, Alters- und Pflegeheime, in denen dauernd oder vorübergehend 20 oder mehr Personen aufgenommen werden, die auf fremde Hilfe angewiesen sind;
+  -  insbesondere Hotels, Pensionen und Ferienheime, in denen dauernd oder vorübergehend 20 oder mehr Personen aufgenommen werden, die nicht auf fremde Hilfe angewiesen sind;
+  -  insbesondere abgelegene, nicht vollständig erschlossene Beherbergungsbetriebe, in denen dauernd oder vorübergehend 20 oder mehr berggängige Personen aufgenommen werden;
 - d) landwirtschaftliche Gebäude mit Wohnteil und Gebäude, die den baurechtlich vorgeschriebenen Gebäudeabstand dazu unterschreiten;
-- e) Bauten mit 4 und mehr Geschossen oder Bauten mit 3 Geschossen zuzüglich Dachausbau, sowie Bauten mit mehr als einem Dachgeschoss;
-- f)\* Parkhäuser und Einstellräume über 150 m².
+- e)\* Gebäude mittlerer Höhe (mehr als 11 m Gesamthöhe) und Hochhäuser (mehr als 30 m Gesamthöhe);
+- f)\* Parkings mit einer Grundfläche von mehr als 600 m².
 
 <sup>2</sup> Das kantonale Arbeitsinspektorat, das Bau- und Justizdepartement, das Amt für Umwelt sowie die zuständigen Gemeindebehörden stellen der Gebäudeversicherung Baugesuche betreffend Bauten gemäss Absatz 1 zu. Die Bewilligung der Gebäudeversicherung ist eine Voraussetzung der Baubewilligung.\*
 
@@ -473,7 +476,7 @@ beschliesst:
 - e) Aktivierungsgefahr (Zündquellen);
 - f) Brandbekämpfungsmöglichkeit.
 
-<sup>2</sup> Die Brandgefährdung und die Brandsicherheit können mit dem Verfahren der Brandrisikobewertung[^8] beurteilt werden.
+<sup>2</sup> …\*
 
 ###### § 49 Prüfnachweis G § 61
 
@@ -485,61 +488,40 @@ beschliesst:
 
 ###### § 50\* Brandschutzvorschriften der Vereinigung kantonaler Feuerversicherungen G § 61
 
-<sup>1</sup> In Vollzug des Beschlusses des Interkantonalen Organs technische Handelshemmnisse vom 10. Juni 2004 betreffend Brandschutzvorschriften gelten folgende Normen und Richtlinien der Vereinigung kantonaler Feuerversicherungen[^9]:[^10]
+<sup>1</sup> Es gelten die vom Interkantonalen Organ Technische Handelshemmnisse am 18. September 2014 beschlossenen Normen und Richtlinien der Vereinigung kantonaler Feuerversicherungen[^8].\*
 
-- a)\* Brandschutznorm (2003)
-- b) Brandschutzrichtlinie "Brandverhütung, Sicherheit in Betrieben und auf Baustellen" (2003)
-- c) Brandschutzrichtlinie "Baustoffe und Bauteile – Klassierung" (2003)
-- d) Brandschutzrichtlinie "Verwendung brennbarer Baustoffe" (2003)
-- e) Brandschutzrichtlinie "Tragwerke" (2003)
-- f) Brandschutzrichtlinie "Schutzabstände, Brandabschnitte" (2003)
-- g) Brandschutzrichtlinie "Flucht- und Rettungswege" (2003)
-- h) Brandschutzrichtlinie "Kennzeichnung von Fluchtwegen, Sicherheits-beleuchtung, Sicherheitsstromversorgung" (2003)
-- i) Brandschutzrichtlinie "Löscheinrichtungen" (2003)
-- j) Brandschutzrichtlinie "Sprinkleranlagen" (2003)
-- k) Brandschutzrichtlinie "Brandmeldeanlagen" (2003)
-- l) Brandschutzrichtlinie "Gasmeldeanlagen" (2003)
-- m) Brandschutzrichtlinie "Rauch- und Wärmeabzugsanlagen" (2003)
-- n)\* Brandschutzrichtlinie „Blitzschutzanlagen“ (2003)1)
-- o) Brandschutzrichtlinie "Aufzugsanlagen" (2003)
-- p) Brandschutzrichtlinie "Wärmetechnische Anlagen" (2003)
-- q) Brandschutzrichtlinie "Lufttechnische Anlagen" (2003)
-- r) Brandschutzrichtlinie "Gefährliche Stoffe" (2003)
-- s) Brandschutzrichtlinie "Brennbare Flüssigkeiten" (2003)
-- t)\* Verzeichnis „Weitere Bestimmungen“ (aktuelle Auflage)
+- a)\* …
+- b)\* …
+- c)\* …
+- d)\* …
+- e)\* …
+- f)\* …
+- g)\* …
+- h)\* …
+- i)\* …
+- j)\* …
+- k)\* …
+- l)\* …
+- m)\* …
+- n)\* …
+- o)\* …
+- p)\* …
+- q)\* …
+- r)\* …
+- s)\* …
+- t)\* …
 
-<sup>2</sup> Folgende Normen und Richtlinien der Vereinigung Kantonaler Feuerversicherungen werden verbindlich erklärt:
+<sup>2</sup> …\*
 
-- a) Spezielle Brandschutz-Richtlinien: Brandschutzrichtlinie "Baustoffe und Bauteile Teil B: Prüfbestimmungen" (1988 mit Nachträgen 1990, 1994 und 1995).
-- b) Jeweils aktuelles Schweizerisches Brandschutzregister.
+###### § 51\* …
 
-###### § 51\* Vorschriften des Schweizerischen Vereins des Gas- und Wasserfaches G § 61
-
-<sup>1</sup> Folgende Leitsätze und Richtlinien des Schweizerischen Vereins des Gas- und Wasserfaches werden verbindlich erklärt:
-
-- a) jeweils aktuelle Zulassungsliste der Zertifizierungsstelle Gas;
-- b) Richtlinien für den Bau, Betrieb und Unterhalt von Erdgas-Kleintankstellen (G8d, Ausgabe Juli 1995);
-- c) Richtlinien für den Bau, Betrieb und Unterhalt von Erdgas-Grosstankstellen (G9d, Ausgabe Juli 1995);
-- d) Richtlinien für Planung, Projektierung sowie Bau, Betrieb und Unterhalt von Trinkwasserversorgungssystemen ausserhalb von Gebäuden (W4, Ausgabe 2004);
-- e) Richtlinien für Projektierung, Bau und Betrieb von Wasserbehältern (W6, Ausgabe 2004).
-
-###### § 51<sup>bis</sup>\* Zusätzlich geltende Erlasse weiterer Fachinstanzen G § 61
-
-<sup>1</sup> Die folgenden weiteren Erlasse verschiedener Fachinstanzen werden für verbindlich erklärt:
-
-- a) LIGNUM
-  -  Brandschutz im Holzbau, Dokumentation 83;
-  -  Bauten in Holz - Brandschutz-Anforderungen;
-  -  Bauteile in Holz - Feuerwiderstandsdauer 30 und 60 Minuten;
-  -  Bauen mit Holz - Qualitätssicherung und Brandschutz.
-- b) FERMACELL
-  -  Brandmauern bei Reiheneinfamilienhäusern 1 HG 100.
+###### § 51<sup>bis</sup>\* …
 
 ## 5.5. Elektrische Einrichtungen und Blitzschutz
 
 ###### § 52\* 1. Elektrische Einrichtungen: Vorbehalt des Bundesrechtes G § 62
 
-<sup>1</sup> Für die elektrischen Einrichtungen finden neben den Brandschutzvorschriften der Vereinigung kantonaler Feuerversicherungen (VKF) insbesondere das Bundesgesetz betreffend die elektrischen Schwach- und Starkstromanlagen vom 24. Juni 1902[^11] , die Vollzugsverordnungen des Bundes und die durch die zuständigen Behörden genehmigten Vorschriften des Schweizerischen Elektrotechnischen Vereins (SEV) Anwendung.
+<sup>1</sup> Für die elektrischen Einrichtungen finden neben den Brandschutzvorschriften der Vereinigung kantonaler Feuerversicherungen (VKF) insbesondere das Bundesgesetz betreffend die elektrischen Schwach- und Starkstromanlagen vom 24. Juni 1902[^9] , die Vollzugsverordnungen des Bundes und die durch die zuständigen Behörden genehmigten Vorschriften des Schweizerischen Elektrotechnischen Vereins (SEV) Anwendung.
 
 ###### § 53\* …
 
@@ -651,7 +633,7 @@ beschliesst:
 
 <sup>1</sup> Zur Abnahme der Patentprüfung wählt die Verwaltungskommission eine Kommission bestehend aus einem Brandschutzexperten der Gebäudeversicherung und zwei weiteren Mitgliedern.\*
 
-<sup>2</sup> Die Entschädigung der Kommissionsmitglieder richtet sich nach der Verordnung über die Sitzungsgelder und die Sitzungspauschalen vom 23. September 2002[^12].\*
+<sup>2</sup> Die Entschädigung der Kommissionsmitglieder richtet sich nach der Verordnung über die Sitzungsgelder und die Sitzungspauschalen vom 23. September 2002[^10].\*
 
 ###### § 76 Aufsicht G § 59
 
@@ -837,7 +819,7 @@ beschliesst:
 
 ###### § 106\* Feuerwehrreglement G § 92
 
-<sup>1</sup> Die Gemeinden und Betriebe, die eine eigene Feuerwehr unterhalten oder hiezu vom Regierungsrat verpflichtet werden, haben ein Feuerwehrreglement aufzustellen, das vom Volkswirtschaftsdepartement[^13] zu genehmigen ist.
+<sup>1</sup> Die Gemeinden und Betriebe, die eine eigene Feuerwehr unterhalten oder hiezu vom Regierungsrat verpflichtet werden, haben ein Feuerwehrreglement aufzustellen, das vom Volkswirtschaftsdepartement[^11] zu genehmigen ist.
 
 <sup>2</sup> Die Dienstleistung in Betriebsfeuerwehren ohne ein vom Volkswirtschaftsdepartement genehmigtes Reglement gibt keinen Anspruch auf die Befreiung von der Dienstpflicht nach § 72 Absatz 3 des Gesetzes.
 
@@ -922,7 +904,7 @@ beschliesst:
 
 ###### § 117 Schadenermittlung G § 88
 
-<sup>1</sup> Die Elementarschäden und die Vergütungen aus dem Elementarschadenfonds sind nach den Richtlinien über die Beitragsvoraussetzungen und das Verfahren bei Schadenfällen des Schweizerischen Fonds für Hilfe bei nicht versicherbaren Elementarschäden (Ausgabe 1999[^14] zu ermitteln, soweit das Gebäudeversicherungsgesetz und dieses Reglement nicht Ausnahmen vorsehen.
+<sup>1</sup> Die Elementarschäden und die Vergütungen aus dem Elementarschadenfonds sind nach den Richtlinien über die Beitragsvoraussetzungen und das Verfahren bei Schadenfällen des Schweizerischen Fonds für Hilfe bei nicht versicherbaren Elementarschäden (Ausgabe 1999[^12] zu ermitteln, soweit das Gebäudeversicherungsgesetz und dieses Reglement nicht Ausnahmen vorsehen.
 
 ###### § 118 Verfahren G § 87
 
@@ -986,10 +968,10 @@ beschliesst:
 
 <sup>1</sup> Mit Inkrafttreten dieser Verordnung werden aufgehoben:
 
-- a) die Vollzugsverordnung zum Gesetz über die Gebäudeversicherung, Brandverhütung, Feuerwehr und Elementarschadenhilfe vom 27. Oktober 1972[^15] und die seitherigen Änderungen;
-- b) der Regierungsratsbeschluss vom 28. November 1930 über die Erhöhung der Löschbeiträge[^16].
+- a) die Vollzugsverordnung zum Gesetz über die Gebäudeversicherung, Brandverhütung, Feuerwehr und Elementarschadenhilfe vom 27. Oktober 1972[^13] und die seitherigen Änderungen;
+- b) der Regierungsratsbeschluss vom 28. November 1930 über die Erhöhung der Löschbeiträge[^14].
 
-<sup>2</sup> Der Titel des Anhangs der Vollzugsverordnung betreffend die Abgrenzung von Gebäude und Mobiliar[^17] lautet neu: Anhang zur Vollzugsverordnung vom 13. Januar 1987 zum Gesetz über die Gebäudeversicherung, Brandverhütung, Feuerwehr und Elementarschadenhilfe.
+<sup>2</sup> Der Titel des Anhangs der Vollzugsverordnung betreffend die Abgrenzung von Gebäude und Mobiliar[^15] lautet neu: Anhang zur Vollzugsverordnung vom 13. Januar 1987 zum Gesetz über die Gebäudeversicherung, Brandverhütung, Feuerwehr und Elementarschadenhilfe.
 
 ###### § 129 Inkrafttreten
 
@@ -1129,6 +1111,38 @@ GS 90, 761
 | 25.09.2007 | 01.01.2008 | § 116 | totalrevidiert | - |
 | 25.09.2007 | 01.01.2008 | § 120 Abs. 1 | geändert | - |
 | 25.09.2007 | 01.01.2008 | § 121 | totalrevidiert | - |
+| 24.02.2015 | 01.01.2015 | § 40 Abs. 1, b) | geändert | GS 2015, 8 |
+| 24.02.2015 | 01.01.2015 | § 40 Abs. 1, c) | geändert | GS 2015, 8 |
+| 24.02.2015 | 01.01.2015 | § 40 Abs. 1, c), 1. | eingefügt | GS 2015, 8 |
+| 24.02.2015 | 01.01.2015 | § 40 Abs. 1, c), 2. | eingefügt | GS 2015, 8 |
+| 24.02.2015 | 01.01.2015 | § 40 Abs. 1, c), 3. | eingefügt | GS 2015, 8 |
+| 24.02.2015 | 01.01.2015 | § 40 Abs. 1, e) | geändert | GS 2015, 8 |
+| 24.02.2015 | 01.01.2015 | § 40 Abs. 1, f) | geändert | GS 2015, 8 |
+| 24.02.2015 | 01.01.2015 | § 48 Abs. 2 | aufgehoben | GS 2015, 8 |
+| 24.02.2015 | 01.01.2015 | § 50 Abs. 1 | geändert | GS 2015, 8 |
+| 24.02.2015 | 01.01.2015 | § 50 Abs. 1, a) | aufgehoben | GS 2015, 8 |
+| 24.02.2015 | 01.01.2015 | § 50 Abs. 1, b) | aufgehoben | GS 2015, 8 |
+| 24.02.2015 | 01.01.2015 | § 50 Abs. 1, c) | aufgehoben | GS 2015, 8 |
+| 24.02.2015 | 01.01.2015 | § 50 Abs. 1, d) | aufgehoben | GS 2015, 8 |
+| 24.02.2015 | 01.01.2015 | § 50 Abs. 1, e) | aufgehoben | GS 2015, 8 |
+| 24.02.2015 | 01.01.2015 | § 50 Abs. 1, f) | aufgehoben | GS 2015, 8 |
+| 24.02.2015 | 01.01.2015 | § 50 Abs. 1, g) | aufgehoben | GS 2015, 8 |
+| 24.02.2015 | 01.01.2015 | § 50 Abs. 1, h) | aufgehoben | GS 2015, 8 |
+| 24.02.2015 | 01.01.2015 | § 50 Abs. 1, i) | aufgehoben | GS 2015, 8 |
+| 24.02.2015 | 01.01.2015 | § 50 Abs. 1, j) | aufgehoben | GS 2015, 8 |
+| 24.02.2015 | 01.01.2015 | § 50 Abs. 1, k) | aufgehoben | GS 2015, 8 |
+| 24.02.2015 | 01.01.2015 | § 50 Abs. 1, l) | aufgehoben | GS 2015, 8 |
+| 24.02.2015 | 01.01.2015 | § 50 Abs. 1, m) | aufgehoben | GS 2015, 8 |
+| 24.02.2015 | 01.01.2015 | § 50 Abs. 1, n) | aufgehoben | GS 2015, 8 |
+| 24.02.2015 | 01.01.2015 | § 50 Abs. 1, o) | aufgehoben | GS 2015, 8 |
+| 24.02.2015 | 01.01.2015 | § 50 Abs. 1, p) | aufgehoben | GS 2015, 8 |
+| 24.02.2015 | 01.01.2015 | § 50 Abs. 1, q) | aufgehoben | GS 2015, 8 |
+| 24.02.2015 | 01.01.2015 | § 50 Abs. 1, r) | aufgehoben | GS 2015, 8 |
+| 24.02.2015 | 01.01.2015 | § 50 Abs. 1, s) | aufgehoben | GS 2015, 8 |
+| 24.02.2015 | 01.01.2015 | § 50 Abs. 1, t) | aufgehoben | GS 2015, 8 |
+| 24.02.2015 | 01.01.2015 | § 50 Abs. 2 | aufgehoben | GS 2015, 8 |
+| 24.02.2015 | 01.01.2015 | § 51 | aufgehoben | GS 2015, 8 |
+| 24.02.2015 | 01.01.2015 | § 51<sup>bis</sup> | aufgehoben | GS 2015, 8 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -1173,7 +1187,14 @@ GS 90, 761
 | § 39 Abs. 1, b) | 25.09.2007 | 01.01.2008 | geändert | - |
 | § 39 Abs. 1, c) | 25.09.2007 | 01.01.2008 | geändert | - |
 | § 40 Abs. 1, b) | 25.09.2007 | 01.01.2008 | geändert | - |
+| § 40 Abs. 1, b) | 24.02.2015 | 01.01.2015 | geändert | GS 2015, 8 |
+| § 40 Abs. 1, c) | 24.02.2015 | 01.01.2015 | geändert | GS 2015, 8 |
+| § 40 Abs. 1, c), 1. | 24.02.2015 | 01.01.2015 | eingefügt | GS 2015, 8 |
+| § 40 Abs. 1, c), 2. | 24.02.2015 | 01.01.2015 | eingefügt | GS 2015, 8 |
+| § 40 Abs. 1, c), 3. | 24.02.2015 | 01.01.2015 | eingefügt | GS 2015, 8 |
+| § 40 Abs. 1, e) | 24.02.2015 | 01.01.2015 | geändert | GS 2015, 8 |
 | § 40 Abs. 1, f) | 25.09.2007 | 01.01.2008 | geändert | - |
+| § 40 Abs. 1, f) | 24.02.2015 | 01.01.2015 | geändert | GS 2015, 8 |
 | § 40 Abs. 2 | 25.09.2007 | 01.01.2008 | geändert | - |
 | § 41 | 01.04.2003 | 01.07.2003 | totalrevidiert | - |
 | § 41 Abs. 3 | 25.09.2007 | 01.01.2008 | geändert | - |
@@ -1181,13 +1202,38 @@ GS 90, 761
 | § 42 | 25.09.2007 | 01.01.2008 | totalrevidiert | - |
 | § 46 Abs. 3, f) | 25.09.2007 | 01.01.2008 | geändert | - |
 | § 46 Abs. 3, q) | 25.09.2007 | 01.01.2008 | eingefügt | - |
+| § 48 Abs. 2 | 24.02.2015 | 01.01.2015 | aufgehoben | GS 2015, 8 |
 | § 49 Abs. 1 | 25.09.2007 | 01.01.2008 | geändert | - |
 | § 50 | 30.11.2004 | 01.04.2005 | totalrevidiert | - |
+| § 50 Abs. 1 | 24.02.2015 | 01.01.2015 | geändert | GS 2015, 8 |
 | § 50 Abs. 1, a) | 25.09.2007 | 01.01.2008 | geändert | - |
+| § 50 Abs. 1, a) | 24.02.2015 | 01.01.2015 | aufgehoben | GS 2015, 8 |
+| § 50 Abs. 1, b) | 24.02.2015 | 01.01.2015 | aufgehoben | GS 2015, 8 |
+| § 50 Abs. 1, c) | 24.02.2015 | 01.01.2015 | aufgehoben | GS 2015, 8 |
+| § 50 Abs. 1, d) | 24.02.2015 | 01.01.2015 | aufgehoben | GS 2015, 8 |
+| § 50 Abs. 1, e) | 24.02.2015 | 01.01.2015 | aufgehoben | GS 2015, 8 |
+| § 50 Abs. 1, f) | 24.02.2015 | 01.01.2015 | aufgehoben | GS 2015, 8 |
+| § 50 Abs. 1, g) | 24.02.2015 | 01.01.2015 | aufgehoben | GS 2015, 8 |
+| § 50 Abs. 1, h) | 24.02.2015 | 01.01.2015 | aufgehoben | GS 2015, 8 |
+| § 50 Abs. 1, i) | 24.02.2015 | 01.01.2015 | aufgehoben | GS 2015, 8 |
+| § 50 Abs. 1, j) | 24.02.2015 | 01.01.2015 | aufgehoben | GS 2015, 8 |
+| § 50 Abs. 1, k) | 24.02.2015 | 01.01.2015 | aufgehoben | GS 2015, 8 |
+| § 50 Abs. 1, l) | 24.02.2015 | 01.01.2015 | aufgehoben | GS 2015, 8 |
+| § 50 Abs. 1, m) | 24.02.2015 | 01.01.2015 | aufgehoben | GS 2015, 8 |
 | § 50 Abs. 1, n) | 25.09.2007 | 01.01.2008 | geändert | - |
+| § 50 Abs. 1, n) | 24.02.2015 | 01.01.2015 | aufgehoben | GS 2015, 8 |
+| § 50 Abs. 1, o) | 24.02.2015 | 01.01.2015 | aufgehoben | GS 2015, 8 |
+| § 50 Abs. 1, p) | 24.02.2015 | 01.01.2015 | aufgehoben | GS 2015, 8 |
+| § 50 Abs. 1, q) | 24.02.2015 | 01.01.2015 | aufgehoben | GS 2015, 8 |
+| § 50 Abs. 1, r) | 24.02.2015 | 01.01.2015 | aufgehoben | GS 2015, 8 |
+| § 50 Abs. 1, s) | 24.02.2015 | 01.01.2015 | aufgehoben | GS 2015, 8 |
 | § 50 Abs. 1, t) | 25.09.2007 | 01.01.2008 | eingefügt | - |
+| § 50 Abs. 1, t) | 24.02.2015 | 01.01.2015 | aufgehoben | GS 2015, 8 |
+| § 50 Abs. 2 | 24.02.2015 | 01.01.2015 | aufgehoben | GS 2015, 8 |
 | § 51 | 25.09.2007 | 01.01.2008 | totalrevidiert | - |
+| § 51 | 24.02.2015 | 01.01.2015 | aufgehoben | GS 2015, 8 |
 | § 51<sup>bis</sup> | 25.09.2007 | 01.01.2008 | totalrevidiert | - |
+| § 51<sup>bis</sup> | 24.02.2015 | 01.01.2015 | aufgehoben | GS 2015, 8 |
 | § 52 | 25.09.2007 | 01.01.2008 | totalrevidiert | - |
 | § 53 | 25.09.2007 | 01.01.2008 | aufgehoben | - |
 | § 54 | 25.09.2007 | 01.01.2008 | totalrevidiert | - |
@@ -1270,13 +1316,11 @@ GS 90, 761
 [^5]: Anstellungsbedingungen für Raumpfleger(innen), RRB vom 24. September 1985.
 [^6]: Im ganzen Erlass neue Bezeichnung vom 11. Dezember 2000.
 [^7]: SR 961.01.
-[^8]: Siehe Reglement der Verwaltungskommission über die Einzelrisikobewertung vom 11. Dezember 1986; BGS 618.182.
-[^9]: Zu beziehen bei der Vereinigung Kantonaler Feuerversicherungen, Bundesgasse 20, 3011 Bern.
-[^10]: Die Aufzählung wurde gemäss RRB 2010/980 vom 1. Juni 2010 angepasst.
-[^11]: SR 734.0.
-[^12]: BGS 126.511.31.
-[^13]: Im ganzen Erlass neue Schreibweise ab 1. August 2000.
-[^14]: Zu beziehen beim Schweizerischen Elementarschädenfonds, Mühlemattstrasse 55, 3000 Bern 14.
-[^15]: GS 85,1005.
-[^16]: GS 71, 480.
-[^17]: GS 85,1033.
+[^8]: Zu beziehen bei der Vereinigung Kantonaler Feuerversicherungen, Bundesgasse 20, 3011 Bern.
+[^9]: SR 734.0.
+[^10]: BGS 126.511.31.
+[^11]: Im ganzen Erlass neue Schreibweise ab 1. August 2000.
+[^12]: Zu beziehen beim Schweizerischen Elementarschädenfonds, Mühlemattstrasse 55, 3000 Bern 14.
+[^13]: GS 85,1005.
+[^14]: GS 71, 480.
+[^15]: GS 85,1033.
