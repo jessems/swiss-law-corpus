@@ -5,16 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/318"
 title: "Verordnung vom 13. April 2005 über den internationalen Kulturgütertransfer (Kulturgütertransferverordnung, KGTV)"
 short: "KGTV"
 lang: "de"
-version: "2014-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/318/20140701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-318-20140701-de-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/318/20150101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-318-20150101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-444.11
 Verordnung
 über den internationalen Kulturgütertransfer
+
+444.11
+
 (Kulturgütertransferverordnung, KGTV)
-vom 13. April 2005 (Stand am 1. Juli 2014)
+vom 13. April 2005 (Stand am 1. Januar 2015)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 31 des Kulturgütertransfergesetzes (KGTG) vom 20. Juni 20031,
@@ -48,6 +50,7 @@ und dem Sammlungszentrum Affoltern am Albis,
 2. Schweizerische Nationalbibliothek mit dem Schweizerischen Literaturarchiv, der Graphischen Sammlung und dem Centre Dürrenmatt in
 Neuenburg,
 3. Museum der Sammlung Oskar Reinhart «Am Römerholz» in Winterthur,
+4. Museo Vela in Ligornetto,
 AS 2005 1883
 1
 SR 444.1
@@ -61,7 +64,6 @@ Bundes, in Kraft seit 1. Juli 2014 (AS 2014 1451).
 
 Kulturgütertransfer
 
-4.
 5.
 6.
 7.
@@ -71,7 +73,6 @@ Kulturgütertransfer
 
 2
 
-Museo Vela in Ligornetto,
 Museum für Musikautomaten in Seewen,
 Eidgenössische Technische Hochschule in Zürich und ihre Sammlungen,
 Kunst- und Kulturgütersammlung der Gottfried-Keller-Stiftung,
@@ -107,11 +108,12 @@ einliefernde Person: Person, die eine andere, im Kunsthandel und im Auktionswese
 i.
 
 ausserordentliche Ereignisse:
-1. bewaffnete Konflikte nach Artikel 3 des Bundesgesetzes vom 6. Oktober 19663 über den Schutz der Kulturgüter bei bewaffneten Konflikten,
+1.3 bewaffnete Konflikte,
 2. Naturkatastrophen,
 3. andere ausserordentliche Ereignisse, die das kulturelle Erbe eines Staates gefährden.
 
-SR 520.3
+Fassung gemäss Anhang Ziff. II 1 der V vom 29. Okt. 2014 über den Schutz der Kulturgüter bei bewaffneten Konflikten, bei Katastrophen und in Notlagen, in Kraft seit
+1. Jan. 2015 (AS 2014 3555).
 
 Kulturgütertransferverordnung
 
@@ -381,9 +383,7 @@ durch den Bund in geeigneter und angemessener Weise bekannt macht;
 
 d.
 
-Kulturgüter, die mit Hilfe von Finanzhilfen nach den Artikeln 12 und 13
-erhalten, restauriert oder wiedererlangt wurden, nicht veräussert werden
-dürfen.
+Kulturgüter, die mit Hilfe von Finanzhilfen nach den Artikeln 12 und 13 erhalten, restauriert oder wiedererlangt wurden, nicht veräussert werden dürfen.
 
 Art. 15
 
@@ -452,8 +452,7 @@ bei juristischen Personen und Personengesellschaften: Firma und Domiziladresse.
 
 2 Die Angaben sind anhand eines beweiskräftigen Dokuments zu überprüfen, sofern
 
-Anhaltspunkte dafür bestehen, dass die Richtigkeit der Angaben oder das bei
-vorausgegangenen Transaktionen aufgebaute Vertrauensverhältnis in Frage gestellt
+Anhaltspunkte dafür bestehen, dass die Richtigkeit der Angaben oder das bei vorausgegangenen Transaktionen aufgebaute Vertrauensverhältnis in Frage gestellt
 werden muss.
 3 Auf
 
@@ -644,6 +643,12 @@ rischen Landesmuseum oder einer anderen geeigneten Institution aufbewahrt. Das
 BAK entscheidet über den Aufbewahrungsort.
 4 Eingezogene Vermögenswerte sind vom BAK einzusetzen für:
 
+11
+12
+13
+
+10
+
 a.
 
 die Gewährung von Finanzhilfen nach Artikel 14 KGTG;
@@ -652,19 +657,6 @@ b.
 
 die Kosten der treuhänderischen Aufbewahrung und der Überführung von
 Kulturgütern.
-
-10. Abschnitt: Schlussbestimmungen
-Art. 28
-
-Änderung bisherigen Rechts
-
-Die Organisationsverordnung für das Eidgenössische Departement des Innern vom
-28. Juni 200014 wird wie folgt geändert:
-11
-12
-13
-
-10
 
 Fassung gemäss Anhang 4 Ziff. 7 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
 1. Mai 2007 (AS 2007 1469).
@@ -677,6 +669,13 @@ Kulturgütertransferverordnung
 
 444.11
 
+10. Abschnitt: Schlussbestimmungen
+Art. 28
+
+Änderung bisherigen Rechts
+
+Die Organisationsverordnung für das Eidgenössische Departement des Innern vom
+28. Juni 200014 wird wie folgt geändert:
 …15
 Art. 29
 

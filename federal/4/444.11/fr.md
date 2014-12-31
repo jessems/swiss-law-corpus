@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/318"
 title: "Ordonnance du 13 avril 2005 sur le transfert international des biens culturels (Ordonnance sur le transfert des biens culturels, OTBC)"
 short: "OTBC"
 lang: "fr"
-version: "2014-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/318/20140701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-318-20140701-fr-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/318/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-318-20150101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le transfert international des biens culturels
 444.11
 
 (Ordonnance sur le transfert des biens culturels, OTBC)
-du 13 avril 2005 (Etat le 1er juillet 2014)
+du 13 avril 2005 (Etat le 1er janvier 2015)
 
 Le Conseil fédéral suisse,
 vu l’art. 31 de la loi du 20 juin 2003 sur le transfert des biens culturels (LTBC)1,
@@ -56,6 +56,7 @@ Neuchâtel,
 4. le Museo Vela à Ligornetto,
 5. le Musée des automates à musique à Seewen,
 6. l’Ecole polytechnique fédérale de Zurich et ses collections,
+7. la collection d’art et de biens culturels de la Fondation Gottfried Keller,
 RO 2005 1883
 1
 RS 444.1
@@ -69,10 +70,8 @@ culturels, en vigueur depuis le 1er juil. 2014 (RO 2014 1451).
 
 Transfert des biens culturels
 
-7.
 8.
 
-la collection d’art et de biens culturels de la Fondation Gottfried Keller,
 la collection d’art de la Confédération;
 
 d.
@@ -85,7 +84,8 @@ e.
 commerçants d’art et personnes pratiquant la vente aux enchères:
 1. personnes physiques domiciliées en Suisse et sociétés ayant leur siège
 en Suisse qui sont tenues de s’inscrire au registre du commerce et qui
-acquièrent des biens culturels dans le but de les revendre pour leur propre compte ou qui en font le commerce pour le compte de tiers,
+acquièrent des biens culturels dans le but de les revendre pour leur
+propre compte ou qui en font le commerce pour le compte de tiers,
 2. personnes physiques domiciliées à l’étranger et sociétés ayant leur siège
 à l’étranger qui effectuent plus de dix transactions de biens culturels
 pour un chiffre d’affaires de plus de 100 000 francs durant l’année
@@ -111,8 +111,7 @@ vente aux enchères de transférer un bien culturel;
 i.
 
 événements extraordinaires:
-1. conflits armés au sens de l’art. 3 de la loi fédérale du 6 octobre 1966 sur
-la protection des biens culturels en cas de conflit armé3,
+1.3 conflits armés,
 2. catastrophes naturelles,
 3. autres événements extraordinaires mettant en péril le patrimoine culturel d’un Etat.
 
@@ -132,7 +131,9 @@ avec les cantons.
 
 2
 
-RS 520.3
+Nouvelle teneur selon le ch. II 1 de l’annexe à l’O du 29 oct. 2014 sur la protection des
+biens culturels en cas de conflit armé, de catastrophe ou de situation d’urgence, en
+vigueur depuis le 1er janv. 2015 (RO 2014 3555).
 
 O sur le transfert des biens culturels
 
@@ -263,12 +264,12 @@ peuvent aussi être fournies en anglais.
 demande. Il fait ressortir sans équivoque que le bien culturel retournera dans l’Etat
 partie d’où il vient au terme de l’exposition pour laquelle il a été prêté, qu’il s’agisse
 d’une exposition en Suisse ou d’une exposition itinérante dans plusieurs pays.
-5 Si les informations fournies sont lacunaires ou si l’extrait du contrat de prêt man-
+5 Si
 
-que, le service spécialisé accorde un délai de 10 jours à l’institution bénéficiaire
+les informations fournies sont lacunaires ou si l’extrait du contrat de prêt
+manque, le service spécialisé accorde un délai de 10 jours à l’institution bénéficiaire
 pour compléter le dossier. Il assortit ce délai de la menace de rejeter la demande sans
-la publier (art. 11, al. 2, LTBC) si les informations manquantes ou l’extrait du
-contrat de prêt ne sont pas fournis dans le délai imparti.
+la publier (art. 11, al. 2, LTBC) si les informations manquantes ou l’extrait du contrat de prêt ne sont pas fournis dans le délai imparti.
 
 Section 5
 Aides financières pour la préservation du patrimoine culturel
@@ -594,10 +595,9 @@ Autorisations
 1 Quiconque entend exporter hors de Suisse un bien culturel inscrit dans l’inventaire
 
 fédéral visé à l’art. 3, al. 1, LTBC doit obtenir l’autorisation du service spécialisé.
-2 Quiconque entend exporter hors de Suisse un bien culturel inscrit dans un inventai-
+2 Quiconque entend exporter hors de Suisse un bien culturel inscrit dans un inven-
 
-re cantonal au sens de l’art. 4, al. 1, LTBC doit obtenir une autorisation des autorités
-cantonales compétentes, pour autant qu’une telle autorisation soit exigée par la
+taire cantonal au sens de l’art. 4, al. 1, LTBC doit obtenir une autorisation des autorités cantonales compétentes, pour autant qu’une telle autorisation soit exigée par la
 législation du canton concerné.
 3 Quiconque importe en Suisse ou fait transiter par la Suisse des biens culturels
 
@@ -696,8 +696,7 @@ Art. 28
 
 Modification du droit en vigueur
 
-L’ordonnance du 28 juin 2000 sur l’organisation du Département fédéral de l’intérieur13 est modifiée comme suit:
-…14
+…13
 Art. 29
 
 Entrée en vigueur
@@ -705,9 +704,7 @@ Entrée en vigueur
 La présente ordonnance entre en vigueur le 1er juin 2005.
 
 13
-14
 
 10
 
-RS 172.212.1.
 La mod. peut être consultée au RO 2005 1883.
