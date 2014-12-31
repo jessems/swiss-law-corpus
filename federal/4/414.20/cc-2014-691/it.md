@@ -1,0 +1,1451 @@
+---
+jurisdiction: "CH"
+sr: "414.20"
+eli: "https://fedlex.data.admin.ch/eli/cc/2014/691"
+title: "Legge federale del 30 settembre 2011 sulla promozione e sul coordinamento del settore universitario svizzero (LPSU)"
+short: "LPSU"
+lang: "it"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/691/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-691-20150101-it-pdf-a.pdf"
+format: "pdf"
+---
+
+Legge federale
+sulla promozione e sul coordinamento
+del settore universitario svizzero
+
+414.20
+
+(LPSU)
+del 30 settembre 2011 (Stato 1° gennaio 2015)
+
+L’Assemblea federale della Confederazione Svizzera,
+visti gli articoli 63a, 64 capoverso 2, 66 capoverso 1 e 95 capoverso 1
+della Costituzione federale1;
+visto il messaggio del Consiglio federale del 29 maggio 20092,
+decreta:
+
+Capitolo 1: Disposizioni generali
+Art. 1
+
+Scopo e oggetto
+
+1 La Confederazione provvede, in collaborazione con i Cantoni, al coordinamento,
+
+alla qualità e alla competitività del settore universitario svizzero.
+2 A tal fine, la presente legge crea le basi per:
+
+a.
+
+il coordinamento della politica universitaria a livello nazionale, segnatamente attraverso l’istituzione di organi comuni;
+
+b.
+
+la garanzia della qualità e l’accreditamento;
+
+c.
+
+il finanziamento delle scuole universitarie e di altri istituti accademici;
+
+d.
+
+la ripartizione dei compiti nei settori con costi particolarmente onerosi;
+
+e.
+
+la concessione dei sussidi federali.
+
+Art. 2
+
+Campo d’applicazione
+
+1 La presente legge si applica alle scuole universitarie e agli altri istituti accademici
+
+federali e cantonali.
+2 Sono considerate scuole universitarie ai sensi della presente legge:
+
+a.
+
+le università cantonali e i politecnici federali (PF);
+
+b.
+
+le scuole universitarie professionali e le alte scuole pedagogiche.
+
+3 La presente legge si applica ai PF e agli altri istituti accademici federali, fatte salve
+
+le disposizioni sui sussidi di base e sui sussidi per gli investimenti edili e le spese
+locative.
+RU 2014 4103
+1
+RS 101
+2
+FF 2009 3925
+
+1
+
+414.20
+
+Scuola universitaria
+
+4 L’accreditamento
+
+di università, scuole universitarie professionali, alte scuole
+pedagogiche private e altri istituti accademici privati è retto dalle disposizioni dei
+capitoli 5 e 9 della presente legge. La partecipazione di queste scuole universitarie
+alla Conferenza svizzera dei rettori delle scuole universitarie è retta dall’articolo 19
+capoverso 2.
+Art. 3
+
+Obiettivi
+
+Nell’ambito della cooperazione nel settore universitario, la Confederazione persegue
+in particolare gli obiettivi seguenti:
+a.
+
+creare condizioni quadro favorevoli a un insegnamento e a una ricerca di
+elevata qualità;
+
+b.
+
+creare uno spazio universitario comprendente scuole universitarie dello
+stesso livello, ma di tipo diverso;
+
+c.
+
+promuovere lo sviluppo dei profili delle scuole universitarie e la concorrenza, in particolare nel campo della ricerca;
+
+d.
+
+elaborare una politica universitaria nazionale coerente e in armonia con la
+politica federale di promozione della ricerca e dell’innovazione;
+
+e.
+
+garantire la permeabilità e la mobilità tra le scuole universitarie;
+
+f.
+
+unificare le strutture, i livelli di studio e i passaggi da un livello all’altro,
+nonché garantire il riconoscimento reciproco dei diplomi;
+
+g.
+
+finanziare le scuole universitarie secondo principi unitari e orientati alle prestazioni;
+
+h.
+
+provvedere al coordinamento della politica universitaria a livello nazionale e
+alla ripartizione dei compiti nei settori con costi particolarmente onerosi;
+
+i.
+
+prevenire le distorsioni della concorrenza tra gli istituti accademici e gli operatori della formazione professionale superiore per quanto riguarda i servizi
+e le offerte di formazione continua.
+
+Art. 4
+
+Compiti e competenze della Confederazione nel settore universitario
+
+1 La Confederazione dirige il coordinamento delle attività comuni della Confedera-
+
+zione e dei Cantoni nel settore universitario.
+2 Essa accorda sussidi conformemente alla presente legge.
+3 Dirige e finanzia i PF conformemente alla legge federale del 4 ottobre 19913 sui
+politecnici federali e gli altri istituti accademici federali conformemente alle rispettive basi legali.
+4 Mediante
+
+ordinanza dell’Assemblea federale e previa approvazione degli enti
+responsabili, la Confederazione può rilevare in tutto o in parte istituti accademici che
+rivestono un’importanza considerevole per la sua attività. Essa sente dapprima il
+Consiglio delle scuole universitarie.
+
+3
+
+2
+
+RS 414.110
+
+Promozione e sul coordinamento del settore universitario svizzero. LF
+
+414.20
+
+5 La Confederazione accorda, in virtù di leggi speciali, sussidi al Fondo nazionale
+
+svizzero, alla Commissione per la tecnologia e l’innovazione, nonché a programmi
+di formazione e di ricerca nazionali e internazionali.
+Art. 5
+
+Principi da osservare nell’adempimento dei compiti
+
+1 La
+
+Confederazione rispetta l’autonomia accordata alle scuole universitarie dai
+rispettivi enti responsabili, nonché i principi della libertà e dell’unità dell’insegnamento e della ricerca.
+
+2 Nell’adempimento dei suoi compiti, la Confederazione tiene conto delle particola-
+
+rità delle università, delle scuole universitarie professionali, delle alte scuole pedagogiche e di altri istituti accademici.
+
+Capitolo 2: Convenzione sulla cooperazione
+Art. 6
+1 Per adempiere i loro compiti, la Confederazione e i Cantoni concludono, confor-
+
+memente alla presente legge e all’Accordo intercantonale sulla cooperazione nel
+settore universitario (Concordato sulle scuole universitarie), una Convenzione sulla
+cooperazione.
+2 La
+
+Convenzione sulla cooperazione istituisce gli organi comuni previsti dalla
+presente legge.
+
+3 Essa può delegare agli organi comuni le competenze previste dalla presente legge.
+4 Se la presente legge non dispone altrimenti, la Convenzione disciplina:
+
+a.
+
+la concretizzazione e l’attuazione degli obiettivi comuni;
+
+b.
+
+le competenze, l’organizzazione e la procedura degli organi comuni.
+
+5 Se la Convenzione è in contraddizione con una disposizione della presente legge,
+
+quest’ultima prevale.
+6 Il Consiglio federale conclude la Convenzione per la Confederazione.
+
+Capitolo 3: Organi comuni
+Sezione 1: Disposizioni generali
+Art. 7
+
+Organi
+
+Gli organi comuni sono:
+a.
+
+la Conferenza svizzera delle scuole universitarie, che si riunisce in veste di
+Assemblea plenaria o di Consiglio delle scuole universitarie;
+
+b.
+
+la Conferenza svizzera dei rettori delle scuole universitarie;
+
+c.
+
+il Consiglio svizzero di accreditamento.
+3
+
+414.20
+
+Scuola universitaria
+
+Art. 8
+
+Diritto applicabile
+
+1 Al
+
+personale degli organi comuni e all’Agenzia svizzera di accreditamento si
+applicano il diritto in materia di personale federale e la normativa federale in materia
+di responsabilità. Se l’adempimento dei compiti lo esige, il Consiglio delle scuole
+universitarie può prevedere, in virtù della Convenzione sulla cooperazione, deroghe
+al diritto in materia di personale federale.
+
+2 Gli organi comuni e l’Agenzia svizzera di accreditamento sottostanno alla legisla-
+
+zione federale in materia di protezione dei dati e di acquisti pubblici.
+Art. 9
+
+Assunzione dei costi
+
+1 La Confederazione assume i costi per la gestione degli affari della Conferenza
+
+svizzera delle scuole universitarie secondo l’articolo 14.
+2 Gli altri costi della Conferenza delle scuole universitarie sono assunti per metà
+
+dalla Confederazione e per metà dai Cantoni.
+3 L’Assemblea plenaria disciplina, in virtù della Convenzione sulla cooperazione,
+
+l’assunzione dei costi degli altri organi comuni e dell’Agenzia svizzera di accreditamento.
+
+Sezione 2: Conferenza svizzera delle scuole universitarie
+Art. 10
+
+Statuto e funzione
+
+1 La Conferenza svizzera delle scuole universitarie è l’organo supremo in materia di
+
+politica universitaria. Provvede al coordinamento sul piano nazionale delle attività
+della Confederazione e dei Cantoni nel settore universitario.
+2 Essa si riunisce in veste di Assemblea plenaria o in veste di Consiglio delle scuole
+universitarie.
+3 Dispone di un proprio preventivo e tiene una contabilità propria.
+4 Il suo regolamento di organizzazione è emanato dal Consiglio delle scuole univer-
+
+sitarie.
+Art. 11
+
+Assemblea plenaria
+
+1 In veste di Assemblea plenaria, la Conferenza svizzera delle scuole universitarie è
+
+composta:
+a.
+
+del consigliere federale competente designato dal Consiglio federale;
+
+b.
+
+di un membro del Governo di ciascun Cantone.
+
+2 Nei limiti della presente legge, l’Assemblea plenaria tratta affari che riguardano i
+
+diritti e gli obblighi della Confederazione e di tutti i Cantoni. La Convenzione sulla
+cooperazione può attribuirle le seguenti competenze:
+
+4
+
+Promozione e sul coordinamento del settore universitario svizzero. LF
+
+414.20
+
+a.
+
+definire le condizioni quadro finanziarie per il coordinamento a livello
+nazionale della politica universitaria di Confederazione e Cantoni, fatte salve
+le loro competenze in materia finanziaria;
+
+b.
+
+definire i costi di riferimento e le categorie di sussidio;
+
+c.
+
+formulare raccomandazioni sull’assegnazione di borse di studio e prestiti da
+parte dei Cantoni;
+
+d.
+
+altre competenze che risultano dalla presente legge.
+
+Art. 12
+
+Consiglio delle scuole universitarie
+
+1 In veste di Consiglio delle scuole universitarie, la Conferenza svizzera delle scuole
+
+universitarie è composta:
+a.
+
+del consigliere federale competente designato dal Consiglio federale;
+
+b.
+
+di quattordici membri dei Governi dei Cantoni responsabili delle università,
+delle scuole universitarie professionali e delle alte scuole pedagogiche.
+
+2 Ogni Cantone ha diritto a un solo seggio in seno al Consiglio delle scuole universi-
+
+tarie. Le modalità di rappresentanza dei Cantoni responsabili nel Consiglio delle
+scuole universitarie sono rette dal Concordato sulle scuole universitarie.
+3 Nei limiti della presente legge, il Consiglio delle scuole universitarie tratta affari
+
+che riguardano i compiti degli enti responsabili delle scuole universitarie. La Convenzione sulla cooperazione può attribuirgli le seguenti competenze:
+a.
+
+emanare prescrizioni:
+1. sui livelli di studio e i passaggi da un livello all’altro, sulla denominazione uniforme dei titoli di studio, nonché sulla permeabilità e mobilità
+tra le scuole universitarie e all’interno di esse,
+2. sulla garanzia della qualità e sull’accreditamento su proposta del Consiglio svizzero di accreditamento,
+3. sul riconoscimento dei diplomi e sulle procedure di riconoscimento di
+prestazioni di formazione,
+4. sulla formazione continua, in forma di prescrizioni quadro unitarie;
+
+b.
+
+definire le caratteristiche dei diversi tipi di scuola universitaria;
+
+c.
+
+formulare raccomandazioni sui diritti di partecipazione dei membri delle
+scuole universitarie, in particolare degli studenti, nonché sulla riscossione di
+tasse universitarie;
+
+d.
+
+formulare raccomandazioni in materia di denominazioni secondo l’articolo 29;
+
+e.
+
+adottare il coordinamento della politica universitaria a livello nazionale e la
+ripartizione dei compiti nei settori con costi particolarmente onerosi;
+
+f.
+
+decidere in merito alla concessione di sussidi federali vincolati a progetti;
+
+g.
+
+coordinare le restrizioni eventualmente necessarie per l’accesso a determinati cicli di studio;
+5
+
+414.20
+
+Scuola universitaria
+
+h.
+
+esercitare l’alta vigilanza sugli organi che elegge;
+
+i.
+
+ulteriori competenze che risultano dalla presente legge.
+
+Art. 13
+
+Partecipazione con voto consultivo
+
+Partecipano con voto consultivo alle sedute della Conferenza svizzera delle scuole
+universitarie:
+a.
+
+il segretario di Stato per la formazione, la ricerca e l’innovazione4;
+
+b.5 …
+c.
+
+il segretario generale della Conferenza svizzera dei direttori della pubblica
+educazione (CDPE);
+
+d.
+
+il presidente e il vicepresidente della Conferenza svizzera dei rettori delle
+scuole universitarie;
+
+e.
+
+il presidente del Consiglio dei PF;
+
+f.
+
+il presidente del Consiglio della ricerca del Fondo nazionale svizzero;
+
+g.
+
+il presidente della Commissione per la tecnologia e l’innovazione;
+
+h.6 il presidente del Consiglio svizzero della scienza e dell’innovazione;
+i.
+
+un rappresentante degli studenti, un rappresentante del corpo intermedio e un
+rappresentante del corpo insegnante delle scuole universitarie svizzere;
+
+j.
+
+i presidenti dei comitati permanenti, se non sono membri della Conferenza
+delle scuole universitarie; due membri delle organizzazioni dei lavoratori e
+due membri delle organizzazioni dei datori di lavoro rappresentano il comitato permanente di cui all’articolo 15 capoverso 1 lettera b;
+
+k.
+
+altre organizzazioni e persone, su invito, se gli argomenti trattati ne rendono
+necessaria la presenza.
+
+Art. 14
+
+Presidenza e gestione
+
+1 La presidenza della Conferenza svizzera delle scuole universitarie è composta del
+
+presidente e di due vicepresidenti.
+2 Il presidente è il consigliere federale competente designato dal Consiglio federale.
+
+Egli dirige la Conferenza. Il Consiglio federale definisce la supplenza.
+3 I vicepresidenti sono rappresentanti dei Cantoni responsabili delle scuole universi-
+
+tarie. Partecipano alla direzione della Conferenza delle scuole universitarie.
+4 Il Consiglio federale incarica un Dipartimento di gestire gli affari della Conferenza
+
+delle scuole universitarie.
+4
+5
+6
+
+6
+
+La designazione è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004
+sulle pubblicazioni ufficiali (RS 170.512.1).
+Priva d’oggetto.
+Nuovo testo giusta l’art. 57 cpv. 3 della LF del 14 dic. 2012 sulla promozione della
+ricerca e dell’innovazione (RU 2013 4425; FF 2011 7811).
+
+Promozione e sul coordinamento del settore universitario svizzero. LF
+
+414.20
+
+5 In sede di preparazione di decisioni importanti, la presidenza invita le cerchie
+
+interessate a esprimere il loro parere.
+Art. 15
+
+Comitati
+
+1 Per la preparazione delle decisioni il Consiglio delle scuole universitarie istituisce:
+
+a.
+
+un comitato permanente per le questioni riguardanti la medicina universitaria;
+
+b.
+
+un comitato permanente in cui siedono rappresentanti delle organizzazioni
+del mondo del lavoro;
+
+c.
+
+altri comitati permanenti o non permanenti, a seconda delle esigenze.
+
+2 Possono far parte dei comitati anche persone che non sono membri della Conferen-
+
+za svizzera delle scuole universitarie.
+3 Il
+
+comitato permanente in cui siedono rappresentanti delle organizzazioni del
+mondo del lavoro si pronuncia sugli affari trattati dalla Conferenza delle scuole
+universitarie secondo gli articoli 11 capoverso 2 e 12 capoverso 3.
+
+4 Il
+
+comitato permanente in cui siedono rappresentanti delle organizzazioni del
+mondo del lavoro e il comitato permanente per le questioni riguardanti la medicina
+universitaria possono, di loro iniziativa o su mandato della Conferenza delle scuole
+universitarie, pronunciarsi sull’evoluzione della politica delle scuole universitarie a
+livello nazionale e formulare proposte.
+
+5 La presidenza della Conferenza delle scuole universitarie cura le relazioni con il
+
+comitato permanente in cui siedono rappresentanti delle organizzazioni del mondo
+del lavoro e con il comitato permanente per le questioni riguardanti la medicina
+universitaria. Incontra periodicamente i membri dei comitati.
+Art. 16
+
+Procedura decisionale nell’Assemblea plenaria
+
+1 Ogni membro dell’Assemblea plenaria dispone di un voto.
+2 Per le decisioni dell’Assemblea plenaria occorrono:
+
+a.
+
+la maggioranza qualificata dei due terzi dei voti espressi dai membri presenti; e
+
+b.
+
+il voto della Confederazione.
+
+3 In deroga al capoverso 2, per le elezioni, le decisioni procedurali e i pareri la
+
+Convenzione sulla cooperazione può prevedere che le decisioni siano prese alla
+maggioranza semplice dei membri presenti.
+Art. 17
+
+Procedura decisionale nel Consiglio delle scuole universitarie
+
+1 Ogni membro del Consiglio delle scuole universitarie dispone di un voto. Inoltre, i
+
+rappresentanti dei Cantoni hanno un determinato numero di punti in funzione del
+loro numero di studenti. L’attribuzione dei punti è disciplinata nel Concordato sulle
+scuole universitarie.
+
+7
+
+414.20
+
+Scuola universitaria
+
+2 Per le decisioni del Consiglio delle scuole universitarie occorrono:
+
+a.
+
+la maggioranza qualificata dei due terzi dei voti espressi dai membri presenti;
+
+b.
+
+il voto della Confederazione; e
+
+c.
+
+la maggioranza semplice dei punti.
+
+3 In deroga al capoverso 2, per le decisioni procedurali e i pareri la Convenzione
+
+sulla cooperazione può prevedere che le decisioni siano prese alla maggioranza
+semplice dei membri presenti.
+Art. 18
+
+Coinvolgimento dell’Assemblea federale
+
+Il Consiglio federale informa le commissioni parlamentari competenti in materia di
+formazione e ricerca sugli sviluppi importanti in atto nella politica universitaria
+svizzera e sulla ripartizione dei compiti nei settori con costi particolarmente onerosi.
+
+Sezione 3: Conferenza svizzera dei rettori delle scuole universitarie
+Art. 19
+
+Composizione e organizzazione
+
+1 La Conferenza svizzera dei rettori delle scuole universitarie è composta dei rettori
+
+e dei presidenti delle scuole universitarie svizzere.
+2 Essa si costituisce da sé. Si dota di un regolamento di organizzazione. Tale rego-
+
+lamento disciplina anche la partecipazione dei rettori e dei presidenti delle scuole
+universitarie private accreditate secondo la presente legge. Il regolamento di organizzazione deve essere approvato dal Consiglio delle scuole universitarie.
+3 Essa dispone di un proprio preventivo e tiene una contabilità propria.
+
+Art. 20
+
+Compiti e competenze
+
+La Conferenza svizzera dei rettori delle scuole universitarie ha i compiti e le competenze che la Convenzione sulla cooperazione le conferisce.
+
+Sezione 4:
+Consiglio svizzero di accreditamento e Agenzia svizzera
+di accreditamento e garanzia della qualità
+Art. 21
+
+Consiglio svizzero di accreditamento
+
+1 Il Consiglio svizzero di accreditamento è composto di 15–20 membri indipendenti;
+
+essi rappresentano in particolare le scuole universitarie, il mondo del lavoro, gli
+studenti, il corpo intermedio e il corpo insegnante. I settori dell’insegnamento e della
+ricerca delle scuole universitarie e i due sessi devono essere adeguatamente rappre-
+
+8
+
+Promozione e sul coordinamento del settore universitario svizzero. LF
+
+414.20
+
+sentati. Una minoranza di almeno cinque membri deve svolgere le proprie attività
+principalmente all’estero.
+2 In virtù della Convenzione sulla cooperazione, il Consiglio delle scuole universita-
+
+rie elegge i membri del Consiglio svizzero di accreditamento per un periodo di
+quattro anni. È ammessa un’unica rielezione.
+3 Il Consiglio svizzero di accreditamento decide, in virtù della Convenzione sulla
+
+cooperazione, in merito agli accreditamenti secondo la presente legge.
+4 Esso non sottostà a istruzioni.
+5 Il Consiglio svizzero di accreditamento si organizza da sé. Si dota di un regolamento di organizzazione che necessita dell’approvazione del Consiglio delle scuole
+universitarie.
+6 Il Consiglio svizzero di accreditamento dispone di preventivi distinti per sé e per
+
+l’Agenzia svizzera di accreditamento e tiene contabilità proprie separate.
+7 Il Consiglio svizzero di accreditamento può riconoscere altre agenzie di accredita-
+
+mento, in Svizzera o all’estero.
+8 Su proposta del direttore dell’Agenzia svizzera di accreditamento, il Consiglio
+
+svizzero di accreditamento emana un regolamento di organizzazione per l’Agenzia
+svizzera di accreditamento; tale regolamento necessita dell’approvazione del Consiglio delle scuole universitarie.
+Art. 22
+
+Agenzia svizzera di accreditamento
+
+1 L’Agenzia svizzera di accreditamento e garanzia della qualità (Agenzia svizzera di
+
+accreditamento) è un ente giuridicamente non autonomo.
+2 Essa è subordinata al Consiglio svizzero di accreditamento.
+
+Capitolo 4:
+Ammissione alle scuole universitarie e struttura degli studi nelle scuole
+universitarie professionali
+Art. 23
+
+Ammissione alle università cantonali e ai PF
+
+1 Per l’ammissione al primo livello di studio, le università cantonali e i PF richie-
+
+dono una maturità liceale.
+2 Possono prevedere l’ammissione al primo livello di studio sulla base di una forma-
+
+zione precedente giudicata equivalente. Al fine di garantire la qualità, il Consiglio
+delle scuole universitarie emana, in virtù della Convenzione sulla cooperazione,
+direttive sull’equivalenza.
+Art. 24
+
+Ammissione alle alte scuole pedagogiche
+
+1 Per l’ammissione al primo livello di studio, le alte scuole pedagogiche richiedono
+
+una maturità liceale.
+9
+
+414.20
+
+Scuola universitaria
+
+2 Per l’ammissione al primo livello di studio, per la formazione degli insegnanti per
+
+il livello prescolastico ed elementare, le alte scuole pedagogiche richiedono una
+maturità liceale o una maturità specializzata in pedagogia oppure, a determinate
+condizioni, una maturità professionale; il Consiglio delle scuole universitarie fissa le
+condizioni.
+3 Le alte scuole pedagogiche possono prevedere l’ammissione al primo livello di
+
+studio sulla base di una formazione precedente giudicata equivalente. Al fine di
+garantire la qualità, il Consiglio delle scuole universitarie emana, in virtù della
+Convenzione sulla cooperazione, direttive sull’equivalenza.
+Art. 25
+
+Ammissione alle scuole universitarie professionali
+
+1 Per l’ammissione al primo livello di studio, le scuole universitarie professionali
+
+richiedono:
+a.
+
+una maturità professionale congiunta a una formazione professionale di base
+in una professione connessa con il settore di studio;
+
+b.
+
+una maturità liceale e un’esperienza lavorativa di almeno un anno che abbia
+permesso di acquisire conoscenze professionali pratiche e teoriche in una
+professione connessa con il settore di studio scelto; oppure
+
+c.
+
+una maturità specializzata in un programma di studio connesso con il settore
+di studio scelto.
+
+2 Conformemente alla Convenzione sulla cooperazione, il Consiglio delle scuole
+
+universitarie specifica le condizioni d’ammissione per i singoli settori di studio. Può
+anche prevedere condizioni d’ammissione supplementari.
+Art. 26
+
+Struttura degli studi nelle scuole universitarie professionali
+
+1 Le scuole universitarie professionali impartiscono un insegnamento con orienta-
+
+mento pratico, basato sulla ricerca e lo sviluppo applicati, e preparano all’esercizio
+di attività professionali che richiedono l’applicazione di conoscenze e metodi scientifici nonché, a seconda del settore di studio, di capacità creative e artistiche.
+2 Di regola, al primo livello di studio esse preparano gli studenti al conseguimento di
+
+un diploma che attesti le loro qualifiche professionali.
+
+Capitolo 5: Garanzia della qualità e accreditamento
+Art. 27
+
+Garanzia e sviluppo della qualità
+
+Le scuole universitarie e gli altri istituti accademici esaminano periodicamente la
+qualità del loro insegnamento, della loro ricerca e dei loro servizi e provvedono
+affinché la qualità sia garantita e sviluppata a lungo termine.
+Art. 28
+
+Accreditamento istituzionale e accreditamento di programmi
+
+1 Possono essere accreditati:
+
+10
+
+Promozione e sul coordinamento del settore universitario svizzero. LF
+
+414.20
+
+a.
+
+le scuole universitarie e gli altri istituti accademici (accreditamento istituzionale);
+
+b.
+
+i programmi di studio delle scuole universitarie e degli altri istituti accademici (accreditamento di programmi).
+
+2 L’accreditamento istituzionale è condizione per:
+
+a.
+
+il diritto alla denominazione;
+
+b.
+
+la concessione di sussidi federali;
+
+c.
+
+l’accreditamento di programmi.
+
+3 L’accreditamento di programmi è facoltativo.
+
+Art. 29
+
+Diritto alla denominazione
+
+1 Con l’accreditamento istituzionale, le scuole universitarie e gli altri istituti acca-
+
+demici acquisiscono il diritto di denominarsi «università», «scuola universitaria
+professionale» o «alta scuola pedagogica» o di usare una denominazione derivata
+come in particolare «istituto universitario» o «istituto universitario professionale».
+2 Il diritto alla denominazione vale anche per le denominazioni corrispondenti nelle
+
+lingue diverse da quelle nazionali.
+Art. 30
+
+Condizioni per l’accreditamento istituzionale
+
+1 L’accreditamento istituzionale è concesso se sono soddisfatte le seguenti condi-
+
+zioni:
+a.
+
+la scuola universitaria o l’istituto accademico dispone di un sistema di garanzia della qualità che assicura:
+1. l’elevata qualità dell’insegnamento, della ricerca e dei servizi, nonché
+una corrispondente qualifica del personale,
+2. l’osservanza delle condizioni d’ammissione di cui agli articoli 23, 24 o
+25 e, a seconda dei casi, dei principi concernenti la struttura degli studi
+nelle scuole universitarie professionali di cui all’articolo 26,
+3. un’organizzazione e una direzione efficienti,
+4. adeguati diritti di partecipazione ai loro membri,
+5. la promozione delle pari opportunità e dell’effettiva uguaglianza tra
+donna e uomo nell’adempimento dei suoi compiti,
+6. l’adempimento dei compiti in sintonia con lo sviluppo sostenibile sotto
+il profilo economico, sociale ed ecologico,
+7. la possibilità di verificare se l’istituto adempie il suo mandato;
+
+b.
+
+le università, i PF e le scuole universitarie professionali offrono un insegnamento, una ricerca e servizi in più discipline o settori di studio;
+
+c.
+
+le scuole universitarie e gli altri istituti accademici, come pure gli enti che ne
+sono responsabili, presentano le garanzie per un esercizio duraturo.
+
+11
+
+414.20
+
+Scuola universitaria
+
+2 Il Consiglio delle scuole universitarie stabilisce le condizioni in direttive di accre-
+
+ditamento. A tal fine tiene conto delle particolarità e dell’autonomia delle università,
+dei PF, delle scuole universitarie professionali, delle alte scuole pedagogiche e degli
+altri istituti accademici.
+Art. 31
+
+Condizioni per l’accreditamento di programmi
+
+L’accreditamento di programmi è concesso se sono adempiute le seguenti condizioni:
+a.
+
+la scuola universitaria o l’istituto accademico garantisce un insegnamento di
+elevata qualità;
+
+b.
+
+la scuola universitaria o l’istituto accademico, nonché gli enti che ne sono
+responsabili, garantiscono che il programma di studi può essere portato a
+termine.
+
+Art. 32
+
+Procedura di accreditamento
+
+In virtù della Convenzione sulla cooperazione, l’Agenzia svizzera di accreditamento
+e le altre agenzie di accreditamento riconosciute dal Consiglio svizzero di accreditamento svolgono la procedura di accreditamento secondo la presente legge. Tale
+procedura deve soddisfare gli standard internazionali.
+Art. 33
+
+Decisione
+
+Il Consiglio svizzero di accreditamento decide in merito all’accreditamento istituzionale e all’accreditamento di programmi in base alla proposta dell’Agenzia svizzera di accreditamento o di un’altra agenzia svizzera o estera da esso riconosciuta.
+Art. 34
+
+Durata dell’accreditamento
+
+Il Consiglio delle scuole universitarie determina la durata dell’accreditamento.
+Art. 35
+
+Emolumenti
+
+1 Il Consiglio svizzero di accreditamento e l’Agenzia svizzera di accreditamento
+
+riscuotono emolumenti destinati in linea di principio a coprire i costi occasionati
+dalle loro decisioni e prestazioni.
+2 Il Consiglio di accreditamento emana il regolamento in materia di emolumenti;
+
+quest’ultimo necessita dell’approvazione del Consiglio delle scuole universitarie.
+
+12
+
+Promozione e sul coordinamento del settore universitario svizzero. LF
+
+414.20
+
+Capitolo 6:7
+Art. 36 a 40
+
+Capitolo 7:8
+Art. 41 a 44
+
+Capitolo 8: Sussidi federali
+Sezione 1: Diritto ai sussidi
+Art. 45
+
+Condizioni
+
+1 La Confederazione può riconoscere come aventi diritto ai sussidi le scuole univer-
+
+sitarie che:
+a.
+
+hanno ottenuto un accreditamento istituzionale;
+
+b.
+
+offrono servizi pubblici d’insegnamento; e
+
+c.
+
+rappresentano un complemento, un’estensione o un’alternativa ragionevole a
+istituzioni esistenti.
+
+2 La Confederazione può riconoscere come aventi diritto ai sussidi gli altri istituti
+
+accademici se:
+a.
+
+hanno ottenuto un accreditamento istituzionale;
+
+b.
+
+offrono servizi pubblici d’insegnamento;
+
+c.
+
+la loro integrazione in una scuola universitaria esistente non è opportuna; e
+
+d.
+
+svolgono compiti che rientrano nell’interesse della politica universitaria e si
+integrano nel coordinamento della politica universitaria a livello nazionale
+deciso dal Consiglio delle scuole universitarie.
+
+3 Sono considerati pubblici i servizi di formazione:
+
+a.
+
+che rispondono a un interesse generale;
+
+b.
+
+che risultano da un mandato pubblico fondato su una base giuridica; e
+
+c.
+
+i cui curricola o diplomi sono definiti nell’ambito della politica pubblica in
+materia di formazione.
+
+Art. 46
+
+Decisione
+
+1 Il Consiglio federale decide in merito al diritto ai sussidi delle scuole universitarie
+
+e degli altri istituti accademici.
+7
+8
+
+In vigore dal 1° gen. 2017 vedi art. 81 cpv. 3 (RU 2014 4103).
+In vigore dal 1° gen. 2017 vedi art. 81 cpv. 3 (RU 2014 4103).
+
+13
+
+414.20
+
+Scuola universitaria
+
+2 Esso sente dapprima l’Assemblea plenaria.
+
+Sezione 2 a 5:9
+Art. 47 a 61
+
+Capitolo 9:
+Protezione delle denominazioni e dei titoli, sanzioni e rimedi giuridici
+Art. 62
+
+Protezione delle denominazioni e dei titoli
+
+1 Soltanto gli istituti accreditati conformemente alla presente legge hanno diritto di
+
+impiegare le denominazioni «università», «scuola universitaria professionale», «alta
+scuola pedagogica» e le denominazioni che ne derivano (quali «istituto universitario» o «istituto universitario professionale»), in una lingua nazionale o in un’altra
+lingua.
+2 I titoli conferiti ai diplomati delle università, dei PF, delle scuole universitarie
+
+professionali, delle alte scuole pedagogiche e degli altri istituti accademici che
+sottostanno alla presente legge sono protetti in virtù delle disposizioni applicabili.
+Art. 63
+
+Disposizioni penali
+
+1 Se un istituto non accreditato conformemente alla presente legge impiega la deno-
+
+minazione «università», «scuola universitaria professionale», «alta scuola pedagogica» o una denominazione che ne deriva, sia in una lingua nazionale sia in un’altra
+lingua, i suoi responsabili sono puniti:
+a.
+
+con una multa fino a 200 000 franchi se hanno agito intenzionalmente;
+
+b.
+
+con una multa fino a 100 000 franchi se hanno agito per negligenza.
+
+2 Il perseguimento penale spetta al Cantone nel quale ha sede l’istituto.
+
+Art. 64
+
+Provvedimenti amministrativi
+
+1 Il
+
+Consiglio svizzero di accreditamento adotta i provvedimenti amministrativi
+necessari se le condizioni dell’accreditamento non sono più soddisfatte o se eventuali oneri non sono stati adempiuti entro il termine impartito.
+
+2 Si applicano in particolare i seguenti provvedimenti amministrativi:
+
+9
+
+14
+
+a.
+
+la diffida;
+
+b.
+
+l’imposizione di oneri;
+
+c.
+
+la revoca dell’accreditamento.
+
+In vigore dal 1° gen. 2017 vedi art. 81 cpv. 3 (RU 2014 4103).
+
+Promozione e sul coordinamento del settore universitario svizzero. LF
+
+414.20
+
+3 I provvedimenti amministrativi presi dalle autorità federali competenti in materia
+
+di sussidi sono retti dalla legge del 5 ottobre 199010 sui sussidi, quelli adottati dai
+Cantoni dal Concordato sulle scuole universitarie.
+Art. 65
+
+Rimedi giuridici
+
+1 Le decisioni emanate in virtù della presente legge, delle sue disposizioni di esecu-
+
+zione o della Convenzione sulla cooperazione possono essere impugnate mediante
+ricorso al Tribunale amministrativo federale.
+2 Le decisioni del Consiglio federale in merito al diritto ai sussidi e del Consiglio di
+
+accreditamento in merito all’accreditamento non sono impugnabili.
+3 Per il rimanente si applicano le disposizioni generali sull’amministrazione della
+
+giustizia federale.
+
+Capitolo 10:
+Competenza del Consiglio federale di concludere accordi internazionali
+Art. 66
+1 Il Consiglio federale è abilitato a concludere accordi internazionali nel settore delle
+
+scuole universitarie in materia di:
+a.
+
+cooperazione internazionale, in particolare per quanto concerne la struttura
+degli studi e il riconoscimento delle prestazioni di studio, dei diplomi e delle
+equivalenze nel settore universitario;
+
+b.
+
+promozione della mobilità internazionale;
+
+c.
+
+partecipazione a programmi e progetti internazionali di promozione.
+
+2 Negli accordi di cui al capoverso 1, il Consiglio federale può anche convenire:
+
+a.
+
+il controllo finanziario e gli audit;
+
+b.
+
+i controlli di sicurezza relativi alle persone;
+
+c.
+
+la salvaguardia e l’attribuzione della proprietà intellettuale che è generata o è
+necessaria nell’ambito della cooperazione scientifica;
+
+d.
+
+la partecipazione della Confederazione a persone giuridiche di diritto pubblico o privato;
+
+e.
+
+l’adesione a organizzazioni internazionali.
+
+3 In virtù della Convenzione sulla cooperazione, il Consiglio delle scuole universita-
+
+rie e la Conferenza svizzera dei rettori delle scuole universitarie partecipano alla
+preparazione di tali accordi. La Convenzione sulla cooperazione disciplina la procedura di partecipazione.
+
+10
+
+RS 616.1
+
+15
+
+414.20
+
+Scuola universitaria
+
+Capitolo 11: Disposizioni finali
+Sezione 1: Esecuzione
+Art. 67
+
+Disposizioni d’esecuzione
+
+Il Consiglio federale emana le disposizioni d’esecuzione nella misura in cui l’esecuzione della presente legge rientra nella sua competenza.
+Art. 68
+
+Conferimento dell’obbligatorietà generale ai Concordati sulle scuole
+universitarie
+
+Il conferimento dell’obbligatorietà generale agli accordi intercantonali nel settore
+delle scuole universitarie è retto dall’articolo 14 della legge federale del 3 ottobre
+200311 concernente la perequazione finanziaria e la compensazione degli oneri.
+Art. 69
+
+Valutazione
+
+1 Il Consiglio federale sottopone ogni quattro anni all’Assemblea federale un rap-
+
+porto concernente:
+a.
+
+l’efficacia dei fondi pubblici impiegati;
+
+b.
+
+le ripercussioni del sistema di finanziamento sulle finanze di Confederazione
+e Cantoni, sulle loro scuole universitarie, sulle loro discipline e sugli altri
+istituti accademici previsti dalla presente legge;
+
+c.
+
+la competitività delle scuole universitarie;
+
+d.
+
+la spendibilità occupazionale dei diplomati e l’attività da loro svolta al termine degli studi.
+
+2 Il Consiglio federale sente dapprima il Consiglio delle scuole universitarie.
+
+Art. 70
+
+Determinazione dell’equivalenza di diplomi esteri
+
+1 Su richiesta, l’Ufficio federale competente definisce con decisione formale l’equi-
+
+valenza dei diplomi esteri con i diplomi delle scuole universitarie professionali
+svizzere nell’ottica di un loro impiego sul mercato del lavoro.
+2 Esso può delegare a terzi il compito di definire tale equivalenza; i terzi possono
+riscuotere emolumenti per le loro prestazioni.
+
+Sezione 2: Abrogazione e modifica del diritto vigente
+Art. 71
+L’abrogazione e la modifica del diritto vigente sono disciplinate nell’allegato.
+
+11
+
+16
+
+RS 613.2
+
+Promozione e sul coordinamento del settore universitario svizzero. LF
+
+414.20
+
+Sezione 3: Disposizioni transitorie
+Art. 72
+
+Adeguamento delle aliquote di sussidio
+
+1 Se il volume annuo dei sussidi di base medi della Confederazione determinati per
+
+la prima volta conformemente alla presente legge differisce in modo rilevante dal
+volume medio dei sussidi di base e d’esercizio annui erogati dalla Confederazione
+per le università cantonali e le scuole universitarie professionali nell’arco di quattro
+anni secondo il diritto anteriore, il Consiglio federale presenta contemporaneamente
+alla proposta del primo limite di spesa calcolato in base alla presente legge una
+proposta di adeguamento delle aliquote di sussidio secondo l’articolo 50.
+2 Il Consiglio federale definisce il periodo di sussidio quadriennale e i criteri per
+
+determinare se vi è differimento rilevante secondo il capoverso 1.
+3 Esso sente dapprima l’Assemblea plenaria.
+
+Art. 73
+
+Ammissione alle scuole universitarie professionali
+
+1 Fino alla determinazione delle condizioni di ammissione da parte del Consiglio
+
+delle scuole universitarie, l’ammissione alle scuole universitarie professionali è retta
+dalle disposizioni dei capoversi 2–4.
+2 L’ammissione senza esami in una scuola universitaria professionale a livello di
+
+bachelor nei campi della tecnica e della tecnologia dell’informazione, dell’architettura, dell’edilizia e della progettazione, della chimica e delle scienze della vita,
+dell’agricoltura e dell’economia forestale, dell’economia e dei servizi nonché del
+design presuppone:
+a.
+
+una maturità professionale congiunta a una formazione di base in una professione connessa con il programma di studio;
+
+b.
+
+una maturità federale o riconosciuta dalla Confederazione e di norma
+un’esperienza lavorativa di almeno un anno che abbia permesso di acquisire
+conoscenze professionali pratiche e teoriche in una professione connessa con
+il programma di studio.
+
+3 Per l’ammissione a livello di bachelor in una scuola universitaria professionale nei
+
+campi della sanità, del lavoro sociale, della musica, del teatro e delle altre arti, della
+psicologia applicata, nonché della linguistica applicata fanno stato le seguenti decisioni determinanti al 31 agosto 200412:
+
+12
+
+a.
+
+decisione dell’Assemblea generale della Conferenza nazionale dei direttori
+cantonali della sanità per la formazione nel settore sanitario nell’ambito
+delle scuole universitarie professionali;
+
+b.
+
+decisione dell’Assemblea generale della Conferenza dei direttori cantonali
+dell’istruzione pubblica per la formazione in lavoro sociale nell’ambito delle
+scuole universitarie professionali;
+
+Non pubblicate nella RU. Il testo di queste Dec. può essere richiesto alla Segreteria di
+Stato per la formazione, la ricerca e l’innovazione (SEFRI), Einsteinstrasse 2,
+3003 Berna e consultato all’indirizzo www.sbfi.admin.ch.
+
+17
+
+414.20
+c.
+
+Scuola universitaria
+
+decisioni dell’Assemblea generale della Conferenza dei direttori cantonali
+dell’istruzione pubblica per le scuole universitarie di musica, di teatro, di arti
+visive e applicate nonché per la formazione in psicologia applicata e la formazione in linguistica applicata nell’ambito delle scuole universitarie professionali.
+
+4 Il Dipartimento competente definisce:
+
+a.
+
+le ulteriori condizioni di ammissione che possono essere previste;
+
+b.
+
+le condizioni di ammissione per diplomati di altri cicli di studio;
+
+c.
+
+gli obiettivi di apprendimento dell’esperienza lavorativa di un anno nei singoli settori di studio.
+
+Art. 74
+
+Sussidi di coesione
+
+1 Nei primi anni successivi all’entrata in vigore della presente legge, in media il 6
+
+per cento dei fondi disponibili per i sussidi di base può essere impiegato per sostenere le scuole universitarie i cui sussidi di base diminuiscono di più del 5 per cento a
+causa del cambiamento nel metodo di calcolo del finanziamento.
+2 L’erogazione di sussidi di coesione avviene in modo decrescente e deve cessare
+
+entro otto anni dall’entrata in vigore della presente legge.
+Art. 75
+
+Diritto ai sussidi e accreditamento
+
+1 Le scuole universitarie e gli altri istituti accademici devono ottenere un accredita-
+
+mento istituzionale al più tardi otto anni dopo l’entrata in vigore della presente
+legge.
+2 Il diritto ai sussidi secondo la legge dell’8 ottobre 199913 sull’aiuto alle università e
+
+secondo la legge del 6 ottobre 199514 sulle scuole universitarie professionali permane fino alla decisione del Consiglio svizzero di accreditamento sull’accreditamento
+istituzionale, ma al più tardi per otto anni dall’entrata in vigore della presente legge.
+Le alte scuole pedagogiche, i PF e gli altri istituti accademici federali hanno diritto a
+sussidi vincolati a progetti fino alla decisione del Consiglio svizzero di accreditamento sull’accreditamento istituzionale, ma al massimo per otto anni dall’entrata in
+vigore della presente legge.
+3 L’accreditamento istituzionale delle scuole universitarie e degli altri istituti acca-
+
+demici ottenuto dopo il 1° gennaio 2011 secondo il diritto anteriore vale per otto
+anni dall’entrata in vigore della presente legge.
+Art. 76
+
+Diritto alla denominazione e sanzioni
+
+Per le scuole universitarie e gli altri istituti accademici che non hanno ottenuto
+l’accreditamento istituzionale secondo la presente legge o che sono considerate
+accreditate ai sensi dell’articolo 75 capoverso 3, la protezione della denominazione e
+13
+14
+
+18
+
+RU 2000 948, 2003 187 all. n. II 3, 2004 2013, 2007 5779 n. II 5, 2008 307 3437 n. II 18,
+2012 3655 n. I 10
+RU 1996 2588, 2002 953, 2005 4635, 2006 2197 all. n. 37, 2012 3655 n. I 11
+
+Promozione e sul coordinamento del settore universitario svizzero. LF
+
+414.20
+
+le corrispondenti sanzioni penali e amministrative sono rette dal diritto anteriore fino
+a otto anni dall’entrata in vigore della presente legge.
+Art. 77
+
+Domande pendenti
+
+1 Le domande pendenti al momento dell’entrata in vigore della presente legge sono
+
+trattate secondo il nuovo diritto.
+2 Il Consiglio federale può prevedere eccezioni in casi motivati.
+
+Art. 78
+
+Protezione dei titoli acquisiti nelle scuole universitarie professionali
+
+1I
+
+titoli riconosciuti dalla Confederazione e conferiti conformemente al diritto
+anteriore in virtù dei diplomi delle scuole universitarie professionali, dei bachelor,
+dei master o dei master di perfezionamento, rimangono protetti.
+
+2 Il Consiglio federale disciplina la procedura di trasformazione delle scuole specia-
+
+lizzate superiori riconosciute in scuole universitarie professionali e definisce i titoli
+conferiti secondo il diritto anteriore. Esso provvede a organizzare le necessarie
+conversioni dei titoli conferiti secondo il diritto anteriore.
+Art. 79
+
+Disciplinamenti provvisori dei Cantoni nel settore delle scuole
+universitarie professionali
+
+Nei cinque anni successivi all’entrata in vigore della presente legge, i Governi
+cantonali possono, se indispensabile, adeguare mediante ordinanza le loro legislazioni in materia di scuole universitarie professionali.
+Art. 80
+
+Mantenimento in vigore di disposizioni della legge sull’aiuto
+alle università e della legge federale sulle scuole universitarie
+professionali
+
+In caso di entrata in vigore secondo l’articolo 81 capoverso 3, il Consiglio federale
+può prevedere che le disposizioni delle leggi seguenti restano applicabili per cinque
+anni al massimo:
+a.
+
+le disposizioni sui sussidi federali (art. 13‒21) e l’articolo 23 della legge
+dell’8 ottobre 199915 sull’aiuto alle università;
+
+b.
+
+le disposizioni sui sussidi federali (art. 18‒21) e l’articolo 23 della legge
+federale del 6 ottobre 199516 sulle scuole universitarie professionali.
+
+Sezione 4: Referendum ed entrata in vigore
+Art. 81
+1 La presente legge sottostà a referendum facoltativo.
+15
+16
+
+RU 2000 948, 2003 187, 2007 5779, 2012 3655
+RU 1996 2588, 2005 4635
+
+19
+
+414.20
+
+Scuola universitaria
+
+2 Il Consiglio federale ne determina l’entrata in vigore.
+3 Le
+
+disposizioni relative al coordinamento della politica universitaria a livello
+nazionale e alla ripartizione dei compiti (cap. 6, art. 36–40), al finanziamento
+(cap. 7, art. 41–44) e ai sussidi federali (cap. 8, art. 45–61) entrano in vigore entro
+cinque anni dall’entrata in vigore delle altre disposizioni.
+
+Data dell’entrata in vigore:
+art. 1–35, 45, 46 e 62–81: 1° gennaio 201517
+art. 36–44 e 47–61: 1° gennaio 201718
+
+17
+18
+
+20
+
+DFC del 12 nov. 2014.
+DCF del 12 nov. 2014.
+
+Promozione e sul coordinamento del settore universitario svizzero. LF
+
+414.20
+Allegato
+(art. 71)
+
+Abrogazione e modifica del diritto vigente
+I
+Le leggi federali qui appresso sono abrogate:
+1.
+
+legge dell’8 ottobre 199919 sull’aiuto alle università;
+
+2.
+
+legge federale del 6 ottobre 199520 sulle scuole universitarie professionali.
+
+II
+Le leggi federali qui appresso sono modificate come segue:
+...21
+
+19
+20
+21
+
+[RU 2000 948, 2003 187 all. n. II 3, 2004 2013, 2007 5779 n. II 5, 2008 307 3437 n. II
+18, 2012 3655 n. I 10]
+[RU 1996 2588, 2002 953, 2005 4635, 2006 2197 all. n. 37, 2012 3655 n. I 11]
+Le mod. possono essere consultate alla RU 2014 4103.
+
+21
+
+414.20
+
+22
+
+Scuola universitaria
