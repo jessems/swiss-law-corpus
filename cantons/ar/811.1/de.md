@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "811.1"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/811.1/versions/788/show_as_json"
+version: "2015-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/811.1/versions/865/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2536"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesundheitsgesetz
 
-vom 25.11.2007 (Stand 01.01.2013)
+vom 25.11.2007 (Stand 01.01.2015)
 
 Die Stimmberechtigten von Appenzell Ausserrhoden,
 
@@ -45,7 +45,7 @@ beschliessen:
 
 <sup>2</sup> Sie tragen bei der Erfüllung ihrer Aufgaben der Gesundheit der Bevölkerung Rechnung und unterstützen die Schaffung von Lebensbedingungen, die der Gesundheit zuträglich sind.
 
-<sup>3</sup> Sie finanzieren die spitalexterne Kranken- und Gesundheitspflege leistungsbezogen gemeinsam.[^4]
+<sup>3</sup> … \*
 
 ###### Art. 4 Aufgaben des Kantons
 
@@ -61,7 +61,7 @@ beschliessen:
 - g) beaufsichtigt die Institutionen des Gesundheitswesens;
 - h) \* …
 - h<sup>bis</sup>) \* plant und regelt nach den Vorgaben des Bundes die Leistungen der Spitäler und ähnlicher Institutionen stationärer medizinischer und pflegerischer Versorgung.
-- i) leistet im Bereich der spitalexternen Kranken- und Gesundheitspflege maximal einen Drittel an die anerkannten ungedeckten Kosten, fördert die Aus-, Fort- und Weiterbildung und unterstützt kantonale Dachorganisationen. Das Nähere regelt die Verordnung;
+- i) \* fördert im Bereich der spitalexternen Kranken- und Gesundheitspflege die Aus-, Fort- und Weiterbildung und unterstützt kantonale Dachorganisationen. Das Nähere regelt die Verordnung;
 - j) überwacht das Heilmittelwesen;
 - k) nimmt die gesundheitspolizeilichen Aufgaben wahr;
 - l) koordiniert und beaufsichtigt den schulärztlichen und schulzahnärztlichen Dienst.
@@ -104,7 +104,7 @@ beschliessen:
 <sup>1</sup> Der Regierungsrat:
 
 - a) Übt die Aufsicht über das Gesundheitswesen aus;
-- b) erlässt im Rahmen seiner verfassungsmässigen Zuständigkeiten Verordnungen und schliesst Vereinbarungen ab;[^5]
+- b) erlässt im Rahmen seiner verfassungsmässigen Zuständigkeiten Verordnungen und schliesst Vereinbarungen ab;[^4]
 - c) \* befindet über die Gesundheitsplanung und den Gesundheitsbericht;
 - c<sup>bis</sup>) \* bestimmt über die Spital- und die Pflegeheimplanung sowie über die Spitalliste und die Pflegeheimliste;
 - d) \* erteilt Leistungsaufträge an Spitäler und ähnliche Institutionen des Gesundheitswesens und regelt deren Finanzierung;
@@ -112,7 +112,7 @@ beschliessen:
 - f) \* …
 - g) bezeichnet Amtsärztinnen oder Amtsärzte;
 - h) kann im Rahmen der Aufgaben des Kantons Organisations- und Qualitätsvorschriften erlassen oder entsprechende Verbandsrichtlinien verbindlich erklären.
-- i) \* legt nach Massgabe des Bundesgesetzes über die Krankenversicherung[^6] den für die Kantonseinwohnerinnen und -einwohner geltenden kantonalen Anteil zur Abgeltung der stationären Leistungen fest.
+- i) \* legt nach Massgabe des Bundesgesetzes über die Krankenversicherung[^5] den für die Kantonseinwohnerinnen und -einwohner geltenden kantonalen Anteil zur Abgeltung der stationären Leistungen fest.
 
 ###### Art. 8 Departement Gesundheit
 
@@ -126,7 +126,7 @@ beschliessen:
 - d) \* die Aufsicht über die Spitäler und ähnliche Institutionen;
 - e) die Aufsicht und Beratung im Bereich der Alters- und Pflegeheime und der spitalexternen Kranken- und Gesundheitspflege;
 - e<sup>bis</sup>) \* die Aufsicht über die Gesundheitsfachpersonen und die übrigen Institutionen des Gesundheitswesens;
-- f) die Bezeichnung der Praxen und Spitäler, die zu Schwangerschaftsabbrüchen im Sinn des Schweizerischen Strafgesetzbuches[^7] berechtigt sind.
+- f) die Bezeichnung der Praxen und Spitäler, die zu Schwangerschaftsabbrüchen im Sinn des Schweizerischen Strafgesetzbuches[^6] berechtigt sind.
 
 <sup>3</sup> Im Bereich der stationären Versorgung durch Spitäler und ähnliche Institutionen des Gesundheitswesens obliegt dem Departement zudem: \*
 
@@ -135,7 +135,7 @@ beschliessen:
 - c) \* regelmässig zu überprüfen, wie die Spitäler und ähnlichen Institutionen des Gesundheitswesens die vereinbarten Leistungen erbringen, und darüber dem Regierungsrat Bericht zu erstatten;
 - d) \* die Sicherheit und Wirksamkeit der stationären medizinischen Versorgung und Pflege zu überprüfen;
 - e) \* die Einhaltung der Regeln über das Controlling bei den Leistungserbringern zu überwachen;
-- f) \* die Festlegung des für ausserkantonale Behandlungen nach Art. 41 Abs. 1<sup>bis</sup> des Bundesgesetzes über die Krankenversicherung[^8] geltenden Referenztarifs.
+- f) \* die Festlegung des für ausserkantonale Behandlungen nach Art. 41 Abs. 1<sup>bis</sup> des Bundesgesetzes über die Krankenversicherung[^7] geltenden Referenztarifs.
 
 <sup>4</sup> Mittels Leistungsvereinbarungen kann das Departement Gesundheit Vollzugsaufgaben an öffentliche oder private Leistungserbringer übertragen. Näheres dazu regelt die Verordnung. \*
 
@@ -269,7 +269,7 @@ beschliessen:
 
 <sup>4</sup> Musste in einer Notfallsituation eine genügende Information unterbleiben, wird sie so bald als möglich nachgeholt.
 
-<sup>5</sup> Im Übrigen gilt für die Bearbeitung von Daten von Patientinnen und Patienten durch öffentliche Institutionen des Gesundheitswesens das Datenschutzgesetz[^9]. Für die Datenbearbeitung durch private Institutionen des Gesundheitswesens und private Gesundheitsfachpersonen gilt das Bundesgesetz über den Datenschutz[^10]. \*
+<sup>5</sup> Im Übrigen gilt für die Bearbeitung von Daten von Patientinnen und Patienten durch öffentliche Institutionen des Gesundheitswesens das Datenschutzgesetz[^8]. Für die Datenbearbeitung durch private Institutionen des Gesundheitswesens und private Gesundheitsfachpersonen gilt das Bundesgesetz über den Datenschutz[^9]. \*
 
 ###### Art. 24 Einwilligung a) Urteilsfähige Personen
 
@@ -336,13 +336,13 @@ beschliessen:
 
 <sup>3</sup> Im Interesse der öffentlichen Gesundheit kann das Departement Gesundheit auch gegen den Willen der verstorbenen Person und deren Angehörigen eine Obduktion anordnen.
 
-<sup>4</sup> Die Bestimmungen der Schweizerischen Strafprozessordnung[^11] bleiben vorbehalten.
+<sup>4</sup> Die Bestimmungen der Schweizerischen Strafprozessordnung[^10] bleiben vorbehalten.
 
 ###### Art. 32 Entnahme von Organen, Geweben oder Zellen
 
-<sup>1</sup> Die Entnahme von Organen, Geweben und Zellen zu Transplantationszwecken richtet sich nach dem eidgenössischen Transplantationsgesetz[^12].
+<sup>1</sup> Die Entnahme von Organen, Geweben und Zellen zu Transplantationszwecken richtet sich nach dem eidgenössischen Transplantationsgesetz[^11].
 
-<sup>2</sup> Bei urteilsunfähigen oder minderjährigen Personen ist vor der Entnahme die Zustimmung der Ethikkommission einzuholen[^13]. \*
+<sup>2</sup> Bei urteilsunfähigen oder minderjährigen Personen ist vor der Entnahme die Zustimmung der Ethikkommission einzuholen[^12]. \*
 
 ###### Art. 33 Forschung
 
@@ -427,7 +427,7 @@ beschliessen:
 
 <sup>2</sup> Die Gesundheitsfachperson kann durch die Patientin oder den Patienten oder durch das Departement Gesundheit von ihrer Schweigepflicht entbunden werden.
 
-<sup>3</sup> Vorbehalten bleiben die gesetzlichen Bestimmungen über die Auskunftspflicht gegenüber Behörden oder die Pflicht zur Aussage vor Gericht sowie das Berufsgeheimnis in der medizinischen Forschung nach Art. 321<sup>bis</sup> Abs. 2 des Schweizerischen Strafgesetzbuches[^14].
+<sup>3</sup> Vorbehalten bleiben die gesetzlichen Bestimmungen über die Auskunftspflicht gegenüber Behörden oder die Pflicht zur Aussage vor Gericht sowie das Berufsgeheimnis in der medizinischen Forschung nach Art. 321<sup>bis</sup> Abs. 2 des Schweizerischen Strafgesetzbuches[^13].
 
 ###### Art. 42 Notfall-, Präsenz- und Bereitschaftsdienst
 
@@ -496,7 +496,7 @@ beschliessen:
 
 <sup>3</sup> Jede Änderung der Voraussetzungen, unter denen die Bewilligung erteilt wurde, ist dem Departement Gesundheit unverzüglich zu melden.
 
-<sup>4</sup> Bezüglich Werbung unterliegen die Institutionen des Gesundheitswesens den nämlichen Bestimmungen wie die Berufe des Gesundheitswesens.[^15]
+<sup>4</sup> Bezüglich Werbung unterliegen die Institutionen des Gesundheitswesens den nämlichen Bestimmungen wie die Berufe des Gesundheitswesens.[^14]
 
 <sup>5</sup> Mit der Bewilligung kann die Auflage verbunden werden, dass sich die Institution im Rahmen ihrer Möglichkeiten an beruflichen Aus-, Fort- und Weiterbildungen beteiligt.
 
@@ -626,7 +626,7 @@ beschliessen:
 
 ###### Art. 52j \* Finanzielles a) Finanzierung
 
-<sup>1</sup> Für die Finanzierung von Leistungen der Spitäler und Pflegeheime, welche auf der kantonalen Spital- und Pflegeheimliste stehen, gelten die Bestimmungen des Bundesgesetzes über die Krankenversicherung[^16] sowie weiterer Sozialversicherungsgesetze des Bundes.
+<sup>1</sup> Für die Finanzierung von Leistungen der Spitäler und Pflegeheime, welche auf der kantonalen Spital- und Pflegeheimliste stehen, gelten die Bestimmungen des Bundesgesetzes über die Krankenversicherung[^15] sowie weiterer Sozialversicherungsgesetze des Bundes.
 
 <sup>2</sup> Vorbehalten bleiben besondere Vereinbarungen zwischen dem Kanton und den Leistungserbringern, soweit sie das Bundesrecht vorsieht oder zulässt.
 
@@ -651,13 +651,13 @@ beschliessen:
 
 ###### Art. 53 Grundsatz
 
-<sup>1</sup> Der Umgang mit Heilmitteln (Arzneimittel und Medizinprodukte), namentlich die Herstellung und das Inverkehrbringen, richtet sich nach dem eidgenössischen Heilmittelgesetz[^17].
+<sup>1</sup> Der Umgang mit Heilmitteln (Arzneimittel und Medizinprodukte), namentlich die Herstellung und das Inverkehrbringen, richtet sich nach dem eidgenössischen Heilmittelgesetz[^16].
 
 ###### Art. 54 Bewilligungen
 
-<sup>1</sup> Der Regierungsrat regelt die Voraussetzungen und das Verfahren für die Erteilung der Betriebsbewilligungen (Art. 30 und Art. 34 Abs. 4 HMG[^18]).
+<sup>1</sup> Der Regierungsrat regelt die Voraussetzungen und das Verfahren für die Erteilung der Betriebsbewilligungen (Art. 30 und Art. 34 Abs. 4 HMG[^17]).
 
-<sup>2</sup> Das Departement Gesundheit erteilt die im Heilmittelgesetz[^19] vorgesehenen kantonalen Bewilligungen, insbesondere für:
+<sup>2</sup> Das Departement Gesundheit erteilt die im Heilmittelgesetz[^18] vorgesehenen kantonalen Bewilligungen, insbesondere für:
 
 - a) Die Herstellung von Arzneimitteln im Sinn von Art. 5 Abs. 2 lit. a HMG;
 - b) die Anwendung von verschreibungspflichtigen Arzneimitteln durch entsprechend ausgebildete Fachpersonen (Art. 24 Abs. 3 i.V.m. Art. 25 Abs. 1 lit. c HMG);
@@ -671,17 +671,17 @@ beschliessen:
 
 ###### Art. 55 Marktüberwachung und Inspektion
 
-<sup>1</sup> Die Überwachung des Marktes und die Durchführung von Inspektionen im Sinn von Art. 58 und Art. 60 HMG[^20] sind Sache des Departements Gesundheit.
+<sup>1</sup> Die Überwachung des Marktes und die Durchführung von Inspektionen im Sinn von Art. 58 und Art. 60 HMG[^19] sind Sache des Departements Gesundheit.
 
 <sup>2</sup> Dieses erstattet die Meldungen gemäss Art. 58 Abs. 5 HMG und trifft die in seinen Zuständigkeitsbereich fallenden Verwaltungsmassnahmen.
 
 ###### Art. 56 Gebühren
 
-<sup>1</sup> Für Bewilligungen, Kontrollen, Verfügungen und Dienstleistungen werden Gebühren nach Massgabe des Gesetzes über die Gebühren in Verwaltungssachen[^21] erhoben.
+<sup>1</sup> Für Bewilligungen, Kontrollen, Verfügungen und Dienstleistungen werden Gebühren nach Massgabe des Gesetzes über die Gebühren in Verwaltungssachen[^20] erhoben.
 
 ###### Art. 57 Verwaltungsmassnahmen
 
-<sup>1</sup> Das Departement Gesundheit trifft die zum Vollzug erforderlichen Verwaltungsmassnahmen nach Art. 66 Abs. 3 HMG[^22].
+<sup>1</sup> Das Departement Gesundheit trifft die zum Vollzug erforderlichen Verwaltungsmassnahmen nach Art. 66 Abs. 3 HMG[^21].
 
 ###### Art. 58 Selbstdispensation
 
@@ -693,23 +693,23 @@ beschliessen:
 
 <sup>1</sup> Der Regierungsrat erlässt die erforderlichen Vorschriften zum Vollzug der gesundheitspolizeilichen Bestimmungen des Bundes, insbesondere in folgenden Bereichen:
 
-- a) Übertragbare Krankheiten;[^23]
-- b) Betäubungsmittel;[^24]
-- c) Lebensmittel und Gebrauchsgegenstände;[^25]
-- d) Tierseuchen;[^26]
-- e) Heilmittel[^27].
+- a) Übertragbare Krankheiten;[^22]
+- b) Betäubungsmittel;[^23]
+- c) Lebensmittel und Gebrauchsgegenstände;[^24]
+- d) Tierseuchen;[^25]
+- e) Heilmittel[^26].
 
 ###### Art. 60 Katastrophen und andere besondere Vorkommnisse
 
-<sup>1</sup> Bei Katastrophen und anderen besonderen Vorkommnissen trifft der Regierungsrat alle Massnahmen, die zur Sicherstellung der medizinischen Versorgung der Bevölkerung erforderlich sind.[^28]
+<sup>1</sup> Bei Katastrophen und anderen besonderen Vorkommnissen trifft der Regierungsrat alle Massnahmen, die zur Sicherstellung der medizinischen Versorgung der Bevölkerung erforderlich sind.[^27]
 
-<sup>2</sup> Das Bevölkerungsschutzgesetz[^29] und das Zivilschutzgesetz[^30] finden sinngemäss Anwendung.
+<sup>2</sup> Das Bevölkerungsschutzgesetz[^28] und das Zivilschutzgesetz[^29] finden sinngemäss Anwendung.
 
 <sup>3</sup> Der Regierungsrat kann insbesondere:
 
 - a) Die Angehörigen aller Berufe und alle Institutionen des Gesundheitswesens zum Einsatz verpflichten;
 - b) die freie Wahl der Gesundheitsfachpersonen und der Institutionen des Gesundheitswesens aufheben;
-- c) Impfungen obligatorisch erklären.[^31]
+- c) Impfungen obligatorisch erklären.[^30]
 
 # (13.) XIII. Rettungswesen
 
@@ -763,7 +763,7 @@ beschliessen:
 
 <sup>1</sup> Entscheide der Gesundheitsbehörden gegenüber Gesundheitsfachpersonen, Institutionen des Gesundheitswesens oder betroffenen Dritten unterliegen dem Rekurs an das Departement, oder, wenn dieses entscheidet, an den Regierungsrat.
 
-<sup>2</sup> Streitigkeiten aus Leistungsaufträgen sind mittels verwaltungsgerichtlicher Klage nach Art. 57 des Gesetzes über die Verwaltungsrechtspflege[^32] vor Obergericht zu bringen.
+<sup>2</sup> Streitigkeiten aus Leistungsaufträgen sind mittels verwaltungsgerichtlicher Klage nach Art. 57 des Gesetzes über die Verwaltungsrechtspflege[^31] vor Obergericht zu bringen.
 
 <sup>3</sup> Bewilligungen der Ethikkommission nach Art. 33 unterliegen dem Rekurs an das Departement Gesundheit.
 
@@ -789,22 +789,22 @@ beschliessen:
 
 <sup>1</sup> Mit Inkrafttreten dieses Gesetzes werden aufgehoben:
 
-- a) Gesetz vom 24. April 1965 über das Gesundheitswesen[^33];
-- b) Verordnung vom 8. Dezember 1986 zum Gesundheitsgesetz[^34];
-- c) Prüfungsreglement für kantonal approbierte Zahnärzte vom 8. Juni 1993[^35];
-- d) Verordnung vom 9. September 1996 über die Heimaufsicht (Heimverordnung)[^36];
-- e) Gesetz vom 12. März 2000 über die öffentliche Krankenpflege[^37];
-- f) Verordnung vom 6. Dezember 1993 über die Rechtsstellung der Patienten und Patientinnen der kantonalen Spitäler[^38];
-- g) Verordnung vom 14. Juni 2004 über die Unterstützung der spitalexternen Kranken- und Gesundheitspflege (Spitex-Verordnung)[^39];
-- h) Verordnung vom 6. Dezember 1965 über den Verkehr mit Heilmitteln[^40];
-- i) Art. 7 des Einführungsgesetzes vom 30. April 1989 zum Bundesgesetz über die Betäubungsmittel[^41];
-- j) Art. 5 der Verordnung vom 19. Juni 1995 über das Bestattungswesen[^42].
+- a) Gesetz vom 24. April 1965 über das Gesundheitswesen[^32];
+- b) Verordnung vom 8. Dezember 1986 zum Gesundheitsgesetz[^33];
+- c) Prüfungsreglement für kantonal approbierte Zahnärzte vom 8. Juni 1993[^34];
+- d) Verordnung vom 9. September 1996 über die Heimaufsicht (Heimverordnung)[^35];
+- e) Gesetz vom 12. März 2000 über die öffentliche Krankenpflege[^36];
+- f) Verordnung vom 6. Dezember 1993 über die Rechtsstellung der Patienten und Patientinnen der kantonalen Spitäler[^37];
+- g) Verordnung vom 14. Juni 2004 über die Unterstützung der spitalexternen Kranken- und Gesundheitspflege (Spitex-Verordnung)[^38];
+- h) Verordnung vom 6. Dezember 1965 über den Verkehr mit Heilmitteln[^39];
+- i) Art. 7 des Einführungsgesetzes vom 30. April 1989 zum Bundesgesetz über die Betäubungsmittel[^40];
+- j) Art. 5 der Verordnung vom 19. Juni 1995 über das Bestattungswesen[^41].
 
 ###### Art. 70 Referendum und Inkrafttreten
 
-<sup>1</sup> Dieses Gesetz untersteht dem obligatorischen Referendum[^43].
+<sup>1</sup> Dieses Gesetz untersteht dem obligatorischen Referendum[^42].
 
-<sup>2</sup> Der Regierungsrat bestimmt das Inkrafttreten[^44].
+<sup>2</sup> Der Regierungsrat bestimmt das Inkrafttreten[^43].
 
 Lf. Nr. / Abl. 1037
 
@@ -894,6 +894,8 @@ Lf. Nr. / Abl. 1037
 | 20.02.2012 | 01.01.2013 | Art. 29 | aufgehoben | 1206 / 2012, S. 246 |
 | 20.02.2012 | 01.01.2013 | Art. 30 | aufgehoben | 1206 / 2012, S. 246 |
 | 20.02.2012 | 01.01.2013 | Art. 32 Abs. 2 | geändert | 1206 / 2012, S. 246 |
+| 16.06.2014 | 01.01.2015 | Art. 3 Abs. 3 | aufgehoben | 1266 / 2014, S. 688 |
+| 16.06.2014 | 01.01.2015 | Art. 4 Abs. 1, i) | geändert | 1266 / 2014, S. 688 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -901,9 +903,11 @@ Lf. Nr. / Abl. 1037
 |---|---|---|---|---|
 | Erlass | 25.11.2007 | 01.01.2008 | Erstfassung | 1037 |
 | Art. 1 Abs. 2<sup>bis</sup> | 19.09.2011 | 01.01.2012 | eingefügt | 1198 / 2011, S. 1091 |
+| Art. 3 Abs. 3 | 16.06.2014 | 01.01.2015 | aufgehoben | 1266 / 2014, S. 688 |
 | Art. 4 Abs. 1, a<sup>bis</sup>) | 19.09.2011 | 01.01.2012 | eingefügt | 1198 / 2011, S. 1091 |
 | Art. 4 Abs. 1, h) | 19.09.2011 | 01.01.2012 | aufgehoben | 1199 / 2011, S. 1104 |
 | Art. 4 Abs. 1, h<sup>bis</sup>) | 19.09.2011 | 01.01.2012 | eingefügt | 1198 / 2011, S. 1091 |
+| Art. 4 Abs. 1, i) | 16.06.2014 | 01.01.2015 | geändert | 1266 / 2014, S. 688 |
 | Art. 6 Abs. 1, b) | 19.09.2011 | 01.01.2012 | aufgehoben | 1199 / 2011, S. 1104 |
 | Art. 6 Abs. 1, c) | 19.09.2011 | 01.01.2012 | aufgehoben | 1199 / 2011, S. 1104 |
 | Art. 6 Abs. 1, d) | 19.09.2011 | 01.01.2012 | eingefügt | 1198 / 2011, S. 1091 |
@@ -985,44 +989,43 @@ Lf. Nr. / Abl. 1037
 [^1]: KV (bGS 111.1)
 [^2]: Art. 39 BG über die Krankenversicherung (KVG; SR 832.10)
 [^3]: Vgl. Art. 48 KV
-[^4]: Art. 48 Abs. 4 KV
-[^5]: Vgl. Art. 87 Abs. 3 und 2 KV
-[^6]: KVG (SR 832.10)
-[^7]: Art. 119 StGB (SR 311.0)
-[^8]: KVG (SR 832.10)
-[^9]: bGS 146.1
-[^10]: DGS (SR 235.1)
-[^11]: Strafprozessordnung (StPO; SR 312.0)
-[^12]: SR 810.21
-[^13]: Art. 13 Abs. 2 lit. i Transplantationsgesetz (SR 810.21)
-[^14]: StGB (SR 311.0)
-[^15]: Vgl. Art. 46 Abs. 2
-[^16]: KVG (SR 832.10)
-[^17]: HMG (SR 812.21)
-[^18]: SR 812.21)
-[^19]: HMG (SR 812.21)
-[^20]: SR 812.21
-[^21]: bGS 233.2)
-[^22]: SR 812.21
-[^23]: Vgl. Epidemiengesetz (EpG; SR 818.101)
-[^24]: Vgl. Betäubungsmittelgesetz (BetmG; SR 812.121)
-[^25]: Vgl. Lebensmittelgesetz (LMG; SR 817.0)
-[^26]: Vgl. Tierseuchengesetz (TSG; SR 916.40)
-[^27]: Vgl. Heilmittelgesetz (HMG; SR 812.21)
-[^28]: Art. 90 KV
-[^29]: bGS 511.1
-[^30]: bGS 511.2
-[^31]: Art. 23 Epidemiengesetz (EpG; SR 818.101)
-[^32]: VRPG (bGS 143.1)
-[^33]: bGS 811.1 (lf. Nr. 222)
-[^34]: bGS 811.11 (lf. Nr. 237)
-[^35]: bGS 811.11.2 (lf. Nr. 449)
-[^36]: bGS 811.113 (lf. Nr. 606)
-[^37]: bGS 812.11 (lf. Nr. 727)
-[^38]: bGS 812.112 (lf. Nr. 470)
-[^39]: bGS 812.113 (lf. Nr. 471)
-[^40]: bGS 813.12 aGS III/434
-[^41]: bGS 813.21
-[^42]: bGS 816.31
-[^43]: Von den Stimmberechtigten am 25. November 2007 angenommen.
-[^44]: 1. Januar 2008.
+[^4]: Vgl. Art. 87 Abs. 3 und 2 KV
+[^5]: KVG (SR 832.10)
+[^6]: Art. 119 StGB (SR 311.0)
+[^7]: KVG (SR 832.10)
+[^8]: bGS 146.1
+[^9]: DGS (SR 235.1)
+[^10]: Strafprozessordnung (StPO; SR 312.0)
+[^11]: SR 810.21
+[^12]: Art. 13 Abs. 2 lit. i Transplantationsgesetz (SR 810.21)
+[^13]: StGB (SR 311.0)
+[^14]: Vgl. Art. 46 Abs. 2
+[^15]: KVG (SR 832.10)
+[^16]: HMG (SR 812.21)
+[^17]: SR 812.21)
+[^18]: HMG (SR 812.21)
+[^19]: SR 812.21
+[^20]: bGS 233.2)
+[^21]: SR 812.21
+[^22]: Vgl. Epidemiengesetz (EpG; SR 818.101)
+[^23]: Vgl. Betäubungsmittelgesetz (BetmG; SR 812.121)
+[^24]: Vgl. Lebensmittelgesetz (LMG; SR 817.0)
+[^25]: Vgl. Tierseuchengesetz (TSG; SR 916.40)
+[^26]: Vgl. Heilmittelgesetz (HMG; SR 812.21)
+[^27]: Art. 90 KV
+[^28]: bGS 511.1
+[^29]: bGS 511.2
+[^30]: Art. 23 Epidemiengesetz (EpG; SR 818.101)
+[^31]: VRPG (bGS 143.1)
+[^32]: bGS 811.1 (lf. Nr. 222)
+[^33]: bGS 811.11 (lf. Nr. 237)
+[^34]: bGS 811.11.2 (lf. Nr. 449)
+[^35]: bGS 811.113 (lf. Nr. 606)
+[^36]: bGS 812.11 (lf. Nr. 727)
+[^37]: bGS 812.112 (lf. Nr. 470)
+[^38]: bGS 812.113 (lf. Nr. 471)
+[^39]: bGS 813.12 aGS III/434
+[^40]: bGS 813.21
+[^41]: bGS 816.31
+[^42]: Von den Stimmberechtigten am 25. November 2007 angenommen.
+[^43]: 1. Januar 2008.
