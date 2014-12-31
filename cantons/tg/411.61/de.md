@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "411.61"
 title: "Gesetz über Beitragsleistungen an die Schulgemeinden"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/411.61/versions/652/show_as_json"
+version: "2015-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/411.61/versions/1096/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18219"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über Beitragsleistungen an die Schulgemeinden
 
 (Beitragsgesetz)
 
-vom 03.03.2010 (Stand 01.01.2011)
+vom 03.03.2010 (Stand 01.01.2015)
 
 # 1. Beitragssystem
 
@@ -55,8 +55,8 @@ vom 03.03.2010 (Stand 01.01.2011)
 
 <sup>1</sup> Zur Deckung der Kosten der sonderpädagogischen Massnahmen wird ein Zuschlag zur Besoldungspauschale gewährt. Dieser beträgt im Durchschnitt bei:
 
-- 1. Volksschulgemeinden: 24 %;
-- 2. Primarschulgemeinden: 30 %;
+- 1. \* Volksschulgemeinden: 23 %;
+- 2. \* Primarschulgemeinden: 28 %;
 - 3. Sekundarschulgemeinden: 15 %.
 
 <sup>2</sup> Der Zuschlag wird jährlich je nach Anteil ausländischer Schülerinnen und Schüler einer Schulgemeinde aus fremdsprachigen Ländern um maximal einen Drittel nach oben oder unten angepasst. Der Regierungsrat legt den Prozentsatz fest.
@@ -178,6 +178,8 @@ ABl. 10/2010
 | Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
 |---|---|---|---|---|
 | Erlass | 03.03.2010 | 01.01.2011 | Erstfassung | ABl. 10/2010 |
+| § 6 Abs. 1, 1. | 12.03.2014 | 01.01.2015 | geändert | 12/2014 |
+| § 6 Abs. 1, 2. | 12.03.2014 | 01.01.2015 | geändert | 12/2014 |
 
 [^1]: 131.2
 [^2]: 411.11
