@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "365"
 title: "Gesetz über Ausbildungsbeiträge"
 lang: "de"
-version: "2014-08-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/365/versions/1103/show_as_json"
+version: "2015-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/365/versions/1118/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2651"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz<br>über Ausbildungsbeiträge
 
-Vom 05.12.1994 (Stand 01.08.2014)
+Vom 05.12.1994 (Stand 01.01.2015)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -109,7 +109,7 @@ folgende Beträge nicht übersteigen: \*
 - b. in Weiterbildung, in Zweitausbildung oder in Umschulung aus wirtschaftlichen, gesundheitlichen oder anderen achtenswerten Gründen nach erster, anerkannter Berufsausbildung und mindestens zweijähriger finanzieller Unabhängigkeit durch eigene Erwerbstätigkeit oder bei gleichwertiger Familientätigkeit: 120'000 Fr.
 - c. bei gesuchstellenden Personen, die verheiratet sind, sich in eingetragener Partnerschaft befinden oder in einer gefestigten Lebensgemeinschaft leben: 150'000 Fr.
 
-<sup>3</sup> Bei geschiedenen, gerichtlich getrennten oder ledigen Eltern kommt der Grundbetrag desjenigen Teils in Betracht, der die elterliche Gewalt innehat oder innehatte, vermehrt um die für den Bewerber oder die Bewerberin vereinbarten Kindesalimente. Bestand nie eine Regelung der elterlichen Gewalt, so bilden die anrechenbaren Einkommen beider Elternteile den Grundbetrag, wobei Mehrkosten in die Berechnung einbezogen werden.
+<sup>3</sup> Bei geschiedenen, gerichtlich getrennten oder ledigen Eltern kommt der Grundbetrag desjenigen Teils in Betracht, der die elterliche Sorge innehat oder innehatte, vermehrt um die für den Bewerber oder die Bewerberin vereinbarten Kindesalimente. Bestand nie eine Regelung der elterlichen Sorge, so bilden die anrechenbaren Einkommen beider Elternteile den Grundbetrag, wobei Mehrkosten in die Berechnung einbezogen werden. \*
 
 <sup>4</sup> Für jedes Kind der Familie, das zu einem Steuerabzug berechtigt, wird der Grundbetrag um 5'000 Fr. vermindert. \*
 
@@ -249,7 +249,7 @@ GS 32.99
 
 # Anhänge
 
-- [Anhang 1: Vademekum](https://bl.clex.ch/api/annex_document_dictionaries/764)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/792)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -271,6 +271,8 @@ GS 32.99
 | 31.10.2013 | 01.08.2014 | § 9 Abs. 1 | geändert | GS 2014.072 |
 | 31.10.2013 | 01.08.2014 | § 9 Abs. 2 | geändert | GS 2014.072 |
 | 31.10.2013 | 01.08.2014 | § 9 Abs. 4 | geändert | GS 2014.072 |
+| 13.02.2014 | 01.01.2015 | § 9 Abs. 3 | geändert | GS 2014.067 |
+| 13.02.2014 | 01.01.2015 | Anhang 1 | Name und Inhalt geändert | GS 2014.067 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -287,11 +289,13 @@ GS 32.99
 | § 8 Abs. 1<sup>bis</sup> | 28.02.2013 | 01.08.2014 | eingefügt | GS 2014.071 |
 | § 9 Abs. 1 | 31.10.2013 | 01.08.2014 | geändert | GS 2014.072 |
 | § 9 Abs. 2 | 31.10.2013 | 01.08.2014 | geändert | GS 2014.072 |
+| § 9 Abs. 3 | 13.02.2014 | 01.01.2015 | geändert | GS 2014.067 |
 | § 9 Abs. 4 | 31.10.2013 | 01.08.2014 | geändert | GS 2014.072 |
 | § 9 Abs. 5 | 17.11.2009 | 01.01.2010 | geändert | GS 36.1252 |
 | § 10 | 17.11.2009 | 01.01.2010 | totalrevidiert | GS 36.1252 |
 | § 10 Abs. 7 | 28.02.2013 | 01.08.2014 | geändert | GS 2014.071 |
 | § 15 | 28.02.2013 | 01.08.2014 | totalrevidiert | GS 2014.071 |
+| Anhang 1 | 13.02.2014 | 01.01.2015 | Name und Inhalt geändert | GS 2014.067 |
 
 [^1]: SGS 100, GS 29.276
 [^2]: In der Volksabstimmung vom 12. März 1995 angenommen.
