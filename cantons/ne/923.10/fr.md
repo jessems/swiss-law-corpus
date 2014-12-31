@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "923.10"
 title: "Loi sur la faune aquatique"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/55598/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/55599/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10475"
 format: "pdf"
 ---
@@ -18,7 +18,8 @@ Loi
 sur la faune aquatique (LFAq)
 
 Etat au
-1er janvier 2013
+er
+1 janvier 2015
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la pêche, du 21 juin 19911);
@@ -67,9 +68,11 @@ relatives aux interventions techniques, sont seules applicables.
 L'exercice de la pêche et la protection de la faune aquatique sont en outre
 régis par:
 a) le concordat intercantonal sur la pêche, du 24 avril 19682);
-b) le concordat sur la pêche dans le lac de Neuchâtel, du 21 mars 1980 3);
+b) le concordat sur la pêche dans le lac de Neuchâtel, du 21 mars 19803);
 
-FO 1996 No 66
+o
+
+FO 1996 N 66
 1)
 RS 923.0
 2)
@@ -545,13 +548,15 @@ présenter sur réquisition d'un agent chargé de la police de la pêche, d'un a
 pêcheur ou du propriétaire ou ayant droit du bien-fonds sur lequel ils pêchent
 ou passent.
 
-Carnet de contrôle Art. 33
+Carnet de contrôle
+
+Art. 33
+officiel.
 
 1
 
 Nul ne peut pêcher sans être porteur de son carnet de contrôle
 
-officiel.
 2
 
 Chaque pêcheur est tenu:
@@ -682,8 +687,8 @@ a) en général
 permanents;
 
 b) les gardes-faune auxiliaires;
-c) les agents de la police neuchâteloise et les employés chargés de tâches de
-police communale;
+c) les agents de la police neuchâteloise et les agents de sécurité publique
+communaux;
 d) les gardes-frontière fédéraux, dans la mesure prévue par la législation
 fédérale.
 b) sur le lac de
@@ -692,7 +697,7 @@ Neuchâtel
 Art. 4215) Le chef de l’unité administrative responsable de la faune, les
 gardes-faune permanents et les agents de la police neuchâteloise ont en outre
 qualité d'agents chargés de la surveillance de la pêche dans le lac, au sens de
-l'article 41 du concordat sur la pêche dans le lac de Neuchâtel 16).
+l'article 41 du concordat sur la pêche dans le lac de Neuchâtel16).
 
 Tâches, droits et
 obligations des
@@ -735,8 +740,12 @@ Abrogé.
 
 14)
 
-Teneur selon L du 20 février 2007 (RSN 561.1) avec effet au 1er septembre 2007 et L du
-7 novembre 2007 (FO 2007 N° 86)
+er
+
+Teneur selon L du 20 février 2007 (RSN 561.1) avec effet au 1 septembre 2007, L du
+7 novembre 2007 (FO 2007 N° 86) et L du 4 novembre 2014 (RSN 561.1; FO 2014 N° 47)
+er
+avec effet au 1 janvier 2015
 15)
 er
 Teneur selon L du 20 février 2007 (RSN 561.1) avec effet au 1 septembre 2007 et L du
@@ -750,7 +759,8 @@ Teneur selon L du 31 octobre 2006 (FO 2006 N° 85) et L du 2 novembre 2010 (FO 2
 er
 45) avec effet au 1 janvier 2011
 19)
-Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 er janvier 2011
+er
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
 
 9
 
@@ -812,7 +822,7 @@ l'exécution de la présente loi.
 Il fixe la date de son entrée en vigueur.
 
 Loi promulguée par le Conseil d'Etat le 23 octobre 1996.
-L'entrée en vigueur est fixée au 1 er janvier 1998.
+L'entrée en vigueur est fixée au 1er janvier 1998.
 
 20)
 
