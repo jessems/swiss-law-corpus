@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "521.11"
 title: "Vollzugsverordnung zum Gesetz über die Steuern des Kantons und der Gemeinden"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/181030/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/181032/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32117"
 format: "pdf"
 ---
@@ -119,9 +119,11 @@ Gewährung abgestuft werden.
 5 Gesuche sind beim kantonalen Steueramt einzureichen.
 
 B.
-§ 7
 
 Einkommenssteuer
+
+§ 7
+
 Bewertung der Naturaleinkünfte von Unselbstständigerwerbenden
 
 1 Die Naturaleinkünfte von Arbeitnehmerinnen und Arbeitnehmern werden zum Marktwert bemessen. Sie werden in
@@ -511,8 +513,7 @@ Fälligkeit der Ausschüttung massgebend.
 2 Wird bei einem Verkauf von Beteiligungsrechten der Bezug des Beteiligungsertrages vorbehalten, wird in Bezug auf
 den prozentualen Umfang der Beteiligung auf die Verhältnisse im Zeitpunkt des Verkaufs der Beteiligungsrechte
 abgestellt.
-3 Für die Verkehrswertermittlung einer Beteiligung wird auf die Verhältnisse an jenem Bilanzstichtag abgestellt, welcher
-der Ausschüttung zugrunde liegt.
+3 … 32
 
 C.
 § 38
@@ -583,8 +584,8 @@ Bergwerke;
 5.
 
 nutzbar gemachte Wasserkräfte und Naturvorteile, die nicht mit einem Grundstück geschätzt werden können.
-
 2 Verfügt eine Eigentümerin oder ein Eigentümer über mehrere Grundstücke, die wirtschaftlich eine Einheit bilden, so
+
 können die Grundstücke für die Schatzung vereinigt werden, wenn keine getrennte Bewertung möglich ist.
 3 Die mit dem Grundstück verbundenen Rechte und Lasten sind bei der Bewertung zu berücksichtigen, soweit sie für
 den Wert eines Grundstückes von Bedeutung sind.
@@ -609,7 +610,6 @@ angewendet werden.
 b) landwirtschaftliche Grundstücke
 
 1 Die Bewertung der landwirtschaftlichen Grundstücke erfolgt grundsätzlich nach den Regeln der jeweils geltenden
-
 Fassung der Anleitung für die Schätzung des landwirtschaftlichen Ertragswertes 8 . 24
 2 Landwirtschaftliche Grundstücke, die in untergeordneter Weise nichtlandwirtschaftlich genutzt werden, sind
 anteilsmässig gemäss Art. 50 und 51 des Steuergesetzes nach der Nutzungsart zu bewerten.
@@ -633,8 +633,7 @@ Reduzierter Steuersatz für Beteiligungen
 
 1 Für die Beurteilung der Voraussetzungen gemäss Art. 54 Abs. 2 des Steuergesetzes wird auf die Verhältnisse am
 Vermögensstichtag gemäss Art. 63 Abs. 1 des Steuergesetzes abgestellt.
-2 In Bezug auf die Beteiligungsquote, die Anzahl Titel und die Verkehrswertermittlung sind diejenigen Werte
-verbindlich, welche für die Vermögensbesteuerung gelten.
+2 … 32
 
 D.
 § 46
@@ -658,8 +657,8 @@ weniger als 12 Monate umfasst.
 2 Das Ergebnis des Geschäftsabschlusses wird in seinem tatsächlichen Umfang für die Bemessung des für die
 Steuerperiode massgeblichen Einkommens herangezogen.
 3 Bei ganzjähriger Steuerpflicht ist für die Satzbestimmung das Ergebnis des Geschäftsabschlusses ohne Umrechnung
-
 heranzuziehen. Bei unterjähriger Steuerpflicht und unterjährigem Geschäftsjahr werden die ordentlichen Gewinne für die
+
 Satzbestimmung auf 12 Monate umgerechnet; die Umrechnung erfolgt unter Berücksichtigung der Dauer der
 Steuerpflicht. Übersteigt jedoch die Dauer des unterjährigen Geschäftsjahres jene der unterjährigen Steuerpflicht,
 können die ordentlichen Gewinne für die Satzbestimmung nur auf Grund der Dauer des Geschäftsjahres auf 12 Monate
@@ -742,8 +741,8 @@ ordentlichen Besteuerung nicht zur Verrechnung gebracht werden.
 Abschreibungen, Wertberichtigungen, Rückstellungen und Ersatzbeschaffungen
 
 In Bezug auf Abschreibungen, Wertberichtigungen, Rückstellungen und Ersatzbeschaffungen finden die Paragrafen 23–
-
 25 und 27 sinngemäss Anwendung.
+
 § 56
 
 Verluste
@@ -806,13 +805,13 @@ Schweiz einen Wohnsitz begründet.
 Steuertarife
 1. Arten
 
-1 Für den Steuerabzug an der Quelle gelten die Tarifcodes gemäss Art. 1 Abs. 1 der Verordnung über die
-Quellensteuer bei der direkten Bundessteuer (Quellensteuerverordnung) 30 sinngemäss. 29
-2 Die Steuersätze innerhalb der Tarifcodes werden im Anhang festgesetzt. 29
-3 Der Steuersatz von Personen mit dem Tarifcode D beträgt pauschal 10 Prozent, einschliesslich des Anteils an der
+5 Für den Steuerabzug an der Quelle gelten die Tarifcodes gemäss Art. 1 Abs. 1 der Verordnung über die
 
+Quellensteuer bei der direkten Bundessteuer (Quellensteuerverordnung) 30 sinngemäss. 29
+6 Die Steuersätze innerhalb der Tarifcodes werden im Anhang festgesetzt. 29
+1 Der Steuersatz von Personen mit dem Tarifcode D beträgt pauschal 10 Prozent, einschliesslich des Anteils an der
 direkten Bundessteuer. 29
-4 Für die Anwendung eines Tarifs sind die Verhältnisse im Zeitpunkt der Auszahlung, Überweisung, Gutschrift oder
+2 Für die Anwendung eines Tarifs sind die Verhältnisse im Zeitpunkt der Auszahlung, Überweisung, Gutschrift oder
 Verrechnung der steuerbaren Leistung massgebend.
 
 § 60
@@ -820,6 +819,7 @@ Verrechnung der steuerbaren Leistung massgebend.
 2. berücksichtigte Auslagen und Abzüge
 
 Die in den Steuertarifen berücksichtigten Abzüge für Berufsauslagen und Sozialabzüge werden im Anhang festgelegt.
+
 § 61
 
 Ergänzende ordentliche Veranlagung
@@ -876,8 +876,9 @@ Abrechnungsperiode
 
 Bezugsprovision
 
-1 Die Bezugsprovision beträgt 4 Prozent. Sie kann von der Schuldnerin oder vom Schuldner der steuerbaren Leistung
-bei der Einzahlung direkt abgezogen werden.
+1 Die Bezugsprovision beträgt 3 Prozent. Sie kann von der Schuldnerin oder vom Schuldner der steuerbaren Leistung
+
+bei der Einzahlung direkt abgezogen werden. 32
 2 Das Kantonale Steueramt kann die Bezugsprovision kürzen oder streichen, wenn die Schuldnerin oder der Schuldner
 
 der steuerbaren Leistung die Verfahrenspflichten verletzt. 29
@@ -912,6 +913,7 @@ wurde.
 2. Verzicht auf Steuerabzug
 
 Weist ein Abkommen des Bundes zur Vermeidung einer Doppelbesteuerung das Besteuerungsrecht an einer Rente aus
+
 einer Einrichtung der beruflichen Vorsorge oder einer anerkannten Form der gebundenen Selbstvorsorge dem
 Wohnsitzstaat zu, wird kein Steuerabzug an der Quelle vorgenommen, sofern die Schuldnerin oder der Schuldner der
 steuerbaren Leistung nachweist, dass sie sich den ausländischen Wohnsitz der steuerpflichtigen Person schriftlich
@@ -919,17 +921,16 @@ bestätigen liess.
 D.
 
 Vereinfachtes Abrechnungsverfahren gemäss Art. 42a des Steuergesetzes 20
+Anwendbares Recht 20
 
 § 67a
-
-Anwendbares Recht 20
 
 1 Sofern sich aus Art. 42a des Steuergesetzes sowie aus Abs. 2 nichts anderes ergibt, gelten die Bestimmungen des
 Steuergesetzes und der Steuerverordnung über die Quellensteuer sinngemäss auch im Verfahren der vereinfachten
 Abrechnung.
 2 Im Übrigen richtet sich das Verfahren sinngemäss nach Art. 17b–d der Verordnung über die Quellensteuer bei der
-direkten Bundessteuer (Quellensteuerverordnung) 21 .
 
+direkten Bundessteuer (Quellensteuerverordnung) 21 .
 IV.
 § 68
 
@@ -948,9 +949,7 @@ Voraussetzungen für eine Schenkung erfüllt sind.
 
 Ersatzbeschaffung
 
-1 Wird nur ein Teil des Erlöses für die Ersatzbeschaffung verwendet, erfolgt der Steueraufschub anteilsmässig.
-Gleiches gilt, soweit das veräusserte Objekt oder das Ersatzobjekt die Voraussetzungen für eine steueraufschiebende
-Ersatzbeschaffung nur teilweise erfüllen.
+1 … 32
 2 Der aufgeschobene Gewinn oder Gewinnanteil wird bei der Veräusserung des Ersatzobjektes von dessen
 Anlagekosten in Abzug gebracht.
 
@@ -986,8 +985,8 @@ erfolgt die Besteuerung zum höchstmöglichen Steuersatz.
 3 Bei späteren Anpassungen des Stiftungszweckes, welche eine Änderung des Destinatärkreises zur Folge haben, die
 bei der Errichtung der Stiftung zu einem höheren Steuersatz geführt hätte, wird eine entsprechende Nachsteuer
 erhoben.
-
 4 Die Schenkungssteuer beziehungsweise Erbschaftssteuer wird auf den Tag des Eigentumsübergangs bemessen.
+
 5 Die spätere Zuwendung von Stiftungsmitteln an die Destinatärinnen und Destinatäre ist steuerfrei.
 
 § 72a
@@ -1090,13 +1089,10 @@ Feststellung des Steuerdomizils
 
 Der Erlass von Verfügungen zur Feststellung des Steuerdomizils obliegt denjenigen Personen oder Instanzen, die für die
 allfällige Steuerveranlagung zuständig sind.
-
 C.
-
-Veranlagung der Einkommens- und Vermögenssteuern beziehungsweise der Gewinn- und Kapitalsteuern
-
 § 78
 
+Veranlagung der Einkommens- und Vermögenssteuern beziehungsweise der Gewinn- und Kapitalsteuern
 Steuererklärung bei unbeschränkter Steuerpflicht
 
 Steuerpflichtige Personen mit unbeschränkter Steuerpflicht im Kanton haben in ihrer Steuererklärung neben den
@@ -1123,7 +1119,7 @@ insbesondere im Rahmen eines gezielten Prüfungsplanes, wie periodische Prüfung
 Buchprüfungen, sowie bei Steuerhinterziehung.
 § 79b
 
-Veranlagungsvorschlag und –entscheid 16
+Veranlagungsvorschlag und -entscheid 16
 
 Bei Abweichungen von der Steuererklärung erstellt die zuständige Veranlagungsinstanz eine spezifizierte Aufstellung
 über das steuerbare Einkommen und das steuerbare Vermögen oder über den steuerbaren Gewinn und das steuerbare
@@ -1238,10 +1234,11 @@ Steuerpflichtige Personen, die am Ende der Steuerperiode beziehungsweise am Ende
 wohnen und Ergänzungsleistungen zur AHV/IV beziehen oder die dauernd wirtschaftliche Sozialhilfe beziehen und ein
 Reinvermögen von weniger als Fr. 37'500.– (Alleinstehende) beziehungsweise Fr. 60'000.– (Verheiratete) besitzen,
 haben Anspruch auf vollständigen Erlass der laufenden Steuern. Das steuerbare Einkommen wird mit Null veranlagt.
+Archivierung von Steuerakten 25
+
 F.
 § 87
 
-Archivierung von Steuerakten 25
 § 86b
 
 Aufbewahrungspflicht 25
@@ -1249,8 +1246,8 @@ Aufbewahrungspflicht 25
 1 Steuerakten sind mindestens während 15 Jahren nach Ablauf der Steuerperiode aufzubewahren. Davon
 ausgenommen sind Güterschatzungsakten, welche dauernd aufzubewahren sind.
 2 Die Vernichtung von nicht archivwürdigen Steuerakten nach Ablauf der Aufbewahrungsfrist erfolgt gemäss dem
-Gesetz über die Aktenführung und die Archivierung (Archivierungsgesetz) 26 .
 
+Gesetz über die Aktenführung und die Archivierung (Archivierungsgesetz) 26 .
 VII.
 § 88
 
@@ -1483,3 +1480,7 @@ SR 642.118.2
 31
 
 SR 642.115.325.1
+
+32
+
+Fassung gemäss Regierungsratsbeschluss vom 2. Dezember 2014, A 2014, 2230; in Kraft seit 1. Januar 2015
