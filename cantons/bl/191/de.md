@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "191"
 title: "Kirchengesetz"
 lang: "de"
-version: "2013-05-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/191/versions/1100/show_as_json"
+version: "2015-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/191/versions/2415/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2936"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Kirchengesetz \*
 
-Vom 03.04.1950 (Stand 01.05.2013)
+Vom 03.04.1950 (Stand 01.01.2015)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -25,7 +25,7 @@ beschliesst:[^2]
 
 ###### § 1 \*
 
-<sup>1</sup> Die Evangelisch-reformierte, die Römisch-katholische und die Christkatholische Kirche sind als Landeskirchen anerkannt.
+<sup>1</sup> Die evangelisch-reformierte, die römisch-katholische und die christkatholische Kirche sind als Landeskirchen anerkannt.
 
 <sup>2</sup> Die Landeskirchen und ihre Kirchgemeinden sind öffentlich-rechtliche Körperschaften mit eigener Rechtspersönlichkeit.
 
@@ -33,7 +33,7 @@ beschliesst:[^2]
 
 ###### § 1a \*
 
-<sup>1</sup> Privatrechtliche Religionsgemeinschaften können die kantonale Anerkennung erlangen, wenn sie
+<sup>1</sup> Privatrechtliche Religionsgemeinschaften können die kantonale Anerkennung erlangen, wenn sie:
 
 - a. ein christliches oder jüdisches Glaubensbekenntnis vertreten;
 - b. in der Schweiz während mehr als 20 Jahren im Einklang mit der Rechtsordnung gewirkt haben;
@@ -66,7 +66,7 @@ beschliesst:[^2]
 
 ###### § 2
 
-<sup>1</sup> Jede Landeskirche stellt ihre Verfassung und ihre Ordnung selbständig auf und bezeichnet die Organe, die sie nach innen und aussen vertreten. Die Verfassungen und ihre Abänderungen bedürfen der Genehmigung des Regierungsrates. Diese ist zu erteilen, wenn sie nichts enthalten, was der Bundesverfassung, der kantonalen Staatsverfassung oder der kantonalen Gesetzgebung zuwiderläuft. Der Genehmigungspflicht unterstehen nicht die inneren Angelegenheiten der Kirchen, wie die Lehre, die Verkündigung, der Kultus und die Seelsorge.
+<sup>1</sup> Jede Landeskirche stellt ihre Verfassung und ihre Ordnung selbständig auf und bezeichnet die Organe, die sie nach innen und aussen vertreten. Die Verfassungen und ihre Abänderungen bedürfen der Genehmigung des Regierungsrates. Diese ist zu erteilen, wenn sie nichts enthalten, was der Bundesverfassung, der Verfassung des Kantons Basel-Landschaft oder der kantonalen Gesetzgebung zuwiderläuft. Der Genehmigungspflicht unterstehen nicht die inneren Angelegenheiten der Kirchen, wie die Lehre, die Verkündigung, der Kultus und die Seelsorge. \*
 
 ###### § 3
 
@@ -94,7 +94,7 @@ beschliesst:[^2]
 
 <sup>1</sup> Die römisch-katholische Bevölkerung des Kantons gehört dem Bistum Basel an. Das Verhältnis zwischen Kanton und Bistum richtet sich nach den Vereinbarungen der Diözesankantone mit der päpstlichen Kurie.
 
-<sup>2</sup> Der Regierungsrat und die Synode der Römisch-katholischen Landeskirche wählen je 1 Vertreter in die Diözesankonferenz.
+<sup>2</sup> Der Regierungsrat und die Synode der römisch-katholischen Landeskirche wählen je 1 Vertreter in die Diözesankonferenz.
 
 # 3 Finanzen \*
 
@@ -102,8 +102,8 @@ beschliesst:[^2]
 
 <sup>1</sup> Die finanziellen Bedürfnisse der Landeskirchen und ihrer Kirchgemeinden werden insbesondere gedeckt durch:
 
-- a. Kirchensteuern der natürlichen Personen,
-- b. Kirchensteuern der juristischen Personen,
+- a. Kirchensteuern der natürlichen Personen;
+- b. Kirchensteuern der juristischen Personen;
 - c. Beiträge des Kantons.
 
 ###### § 8a \*
@@ -132,7 +132,7 @@ beschliesst:[^2]
 
 <sup>1</sup> Der Kanton leistet an die Landeskirchen ordentliche Beiträge.
 
-<sup>2</sup> Sie bestehen für jede Landeskirche aus einem jährlichen Grundbeitrag von 100'000 Fr. und einem jährlichen Beitrag von 35 Fr. für jedes Kirchenglied.
+<sup>2</sup> Sie bestehen für jede Landeskirche aus einem jährlichen Grundbeitrag von CHF 100'000 und einem jährlichen Beitrag von CHF 35 für jedes Kirchenglied.
 
 <sup>3</sup> Massgebend sind die Zahlen der kantonalen Bevölkerungsstatistik per Ende September des der Auszahlung vorangehenden Jahres.
 
@@ -150,9 +150,9 @@ beschliesst:[^2]
 
 <sup>1</sup> Die Kirchen verwalten ihr Vermögen selbständig unter der Oberaufsicht des Regierungsrates. Das Kirchenvermögen darf zu keinen anderen Zwecken als denjenigen, die die betreffende Kirche verfolgt, verwendet werden.
 
-<sup>2</sup> Unter dem Namen «Stiftung Kirchengut» (kurz: Stiftung) bildet das «Kirchen- und Schulgut» zu Gunsten der Evangelisch-reformierten Landeskirche eine öffentlich-rechtliche Stiftung mit eigener Rechtspersönlichkeit sowie mit Sitz in Liestal. \*
+<sup>2</sup> Unter dem Namen «Stiftung Kirchengut» (kurz: Stiftung) bildet das «Kirchen- und Schulgut» zugunsten der evangelisch-reformierten Landeskirche eine öffentlich-rechtliche Stiftung mit eigener Rechtspersönlichkeit sowie mit Sitz in Liestal. \*
 
-<sup>3</sup> Die Stiftung hat zum Zweck, \*
+<sup>3</sup> Die Stiftung hat zum Zweck: \*
 
 - a. ihre Kirchen, Pfarrhäuser und Nebengebäude mit den zugehörigen Arealen (kurz: Gebäude und Areale) dauernd und in gutem Zustand zu erhalten und sie den Evangelisch-reformierten Kirchgemeinden am Ort (kurz: Kirchgemeinden) gegen Entgelt zur Verfügung zu stellen;
 - b. ihre übrigen Vermögensbestandteile nach kaufmännischen Grundsätzen zu bewirtschaften.
@@ -161,18 +161,18 @@ beschliesst:[^2]
 
 - a. die Stiftungsorganisation und die Stiftungsaufsicht;
 - b. Übernahme, Nutzung und Unterhalt der Gebäude und Areale durch die Kirchgemeinden sowie das Entgelt;
-- c. die Voraussetzungen für den Verkauf der Pfarrhäuser an die Kirchgemeinden sowie die Kommission für die endgültige Festlegung des Kaufpreises,
+- c. die Voraussetzungen für den Verkauf der Pfarrhäuser an die Kirchgemeinden sowie die Kommission für die endgültige Festlegung des Kaufpreises;
 - d. die Nutzung des Stiftungseigentums durch die Einwohnergemeinden für den Friedhof.
 
 ###### § 10 \* …
 
 ###### § 11 \*
 
-<sup>1</sup> Jede Konfession sorgt für den Unterhalt der ihr dienenden Gebäude. Vorbehalten bleiben die Leistungen von Kanton und Gemeinden gemäss den Absätzen 2–4.
+<sup>1</sup> Jede Konfession sorgt für den Unterhalt der ihr dienenden Gebäude. Vorbehalten bleiben die Leistungen von Kanton und Gemeinden gemäss den Absätzen 2 bis 4.
 
 <sup>2</sup> Die Einwohnergemeinden leisten angemessene Beiträge an den Unterhalt von kirchlichen Gebäuden, Orgeln, Glocken, Kirchenuhren und dergleichen für die Benützung zu weltlichem Gebrauch. Kommt keine Verständigung über diese Beiträge zustanden, so entscheidet der Regierungsrat.
 
-<sup>3</sup> Die Einwohnergemeinden können darüber hinaus für kirchliche Gebäude, Orgeln, Glocken, Kirchenuhren und dergleichen Investitions- und Unterhaltsbeiträge leisten und mit den Kirchgemeinden entsprechende Verträge abschliessen. Vorbehalten bleiben Artikel 4 und 49 Absatz 6 der Bundesverfassung.
+<sup>3</sup> Die Einwohnergemeinden können darüber hinaus für kirchliche Gebäude, Orgeln, Glocken, Kirchenuhren und dergleichen Investitions- und Unterhaltsbeiträge leisten und mit den Kirchgemeinden entsprechende Verträge abschliessen. Vorbehalten bleiben Art. 4 und 49 Absatz 6 der Bundesverfassung.
 
 <sup>4</sup> Der Kanton kann an den Unterhalt kirchlicher Denkmäler von geschichtlicher Bedeutung Beiträge leisten.
 
@@ -180,23 +180,23 @@ beschliesst:[^2]
 
 ###### § 13
 
-<sup>1</sup> In bezug auf die Erteilung des Religionsunterrichtes an den öffentlichen Schulen und die Benützung von Schulräumlichkeiten zu diesem Zwecke ist die geltende Schulgesetzgebung massgebend.
+<sup>1</sup> In Bezug auf die Erteilung des Religionsunterrichtes an den öffentlichen Schulen und die Benützung von Schulräumlichkeiten zu diesem Zwecke ist die geltende Schulgesetzgebung massgebend.
 
 ###### § 14 \*
 
-<sup>1</sup> Die Aufsichtskommission der Gymnasien bestimmt die Religionslehrerinnen und Religionslehrer nach Anhören der betreffenden Landeskirche.
+<sup>1</sup> Die Aufsichtskommission der Gymnasien bestimmt die Religionslehrer und Religionslehrerinnen nach Anhören der betreffenden Landeskirche.
 
 # 4 Übergangsbestimmungen \*
 
 ###### § 15
 
-<sup>1</sup> Der Landrat bestimmt im Falle der Annahme des Gesetzes durch das Volk den Tag des Inkrafttretens.[^5]
+<sup>1</sup> Der Landrat bestimmt im Falle der Annahme des Gesetzes durch das Volk den Tag des In-Kraft-Tretens.[^5]
 
 <sup>2</sup> ... \*
 
 ###### § 16 \*
 
-<sup>1</sup> Zur Äufnung innerkirchlicher Ausgleichsfonds leistet der Kanton während 3 Jahre seit Inkrafttreten dieser Gesetzesänderung auch ausserordentliche Beiträge. Sie betragen 1/10 der ordentlichen Beiträge.
+<sup>1</sup> Zur Äufnung innerkirchlicher Ausgleichsfonds leistet der Kanton während 3 Jahre seit In-Kraft-Treten dieser Gesetzesänderung auch ausserordentliche Beiträge. Sie betragen 1/10 der ordentlichen Beiträge.
 
 ###### § 17 \*
 
@@ -214,7 +214,7 @@ GS 20.131
 
 # Anhänge
 
-- [Anhang 1: Vademekum](https://bl.clex.ch/api/annex_document_dictionaries/756)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/5488)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -251,6 +251,8 @@ GS 20.131
 | 02.11.2006 | 01.01.2007 | § 8a Abs. 3 | geändert | GS 36.6 |
 | 07.02.2013 | 01.05.2013 | § 8b Abs. 4 | eingefügt | GS 38.112 |
 | 07.02.2013 | 01.05.2013 | § 19 | eingefügt | GS 38.112 |
+| 13.02.2014 | 01.01.2015 | § 2 Abs. 1 | geändert | GS 2014.067 |
+| 13.02.2014 | 01.01.2015 | Anhang 1 | Name und Inhalt geändert | GS 2014.067 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -264,6 +266,7 @@ GS 20.131
 | § 1b | 09.03.1989 | 01.01.1991 | totalrevidiert | GS 30.77 |
 | § 1c | 09.03.1989 | 01.01.1991 | totalrevidiert | GS 30.77 |
 | § 1d | 09.03.1989 | 01.01.1991 | totalrevidiert | GS 30.77 |
+| § 2 Abs. 1 | 13.02.2014 | 01.01.2015 | geändert | GS 2014.067 |
 | § 7 | 09.03.1989 | 01.01.1991 | totalrevidiert | GS 30.77 |
 | Titel 3 | 09.03.1989 | 01.01.1991 | geändert | GS 30.77 |
 | § 8 | 09.03.1989 | 01.01.1991 | totalrevidiert | GS 30.77 |
@@ -287,9 +290,10 @@ GS 20.131
 | § 17 | 09.03.1989 | 01.01.1991 | totalrevidiert | GS 30.77 |
 | § 18 | 09.03.1989 | 01.01.1991 | totalrevidiert | GS 30.77 |
 | § 19 | 07.02.2013 | 01.05.2013 | eingefügt | GS 38.112 |
+| Anhang 1 | 13.02.2014 | 01.01.2015 | Name und Inhalt geändert | GS 2014.067 |
 
-[^1]: SGS 100, GS 29.276
+[^1]: SGS 100
 [^2]: In der Volksabstimmung vom 25. Juni 1950 angenommen.
-[^3]: SGS 191.11, GS 20.228
-[^4]: SGS 191.12, GS 21.229
+[^3]: SGS 191.11
+[^4]: SGS 191.12
 [^5]: In Kraft seit 1. Januar 1951.
