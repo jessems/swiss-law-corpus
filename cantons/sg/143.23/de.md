@@ -1,10 +1,10 @@
 ---
 jurisdiction: "SG"
 number: "143.23"
-title: "Verordnung über die Bemessung des Lohns des Staatspersonals im Jahr 2014"
+title: "Verordnung über die Bemessung des Lohns des Staatspersonals im Jahr 2015"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/78133/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/78135/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15676"
 format: "pdf"
 ---
@@ -14,8 +14,8 @@ Gesetzessammlung des Kantons St.Gallen
 143.23
 
 Verordnung
-über die Bemessung des Lohns des Staatspersonals im Jahr 2014
-vom 3. Dezember 2013 (Stand 1. Januar 2014)
+über die Bemessung des Lohns des Staatspersonals im Jahr 2015
+vom 2. Dezember 2014 (Stand 1. Januar 2015)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -25,36 +25,30 @@ Art. 1
 
 Lohn
 
-Der Lohn des Staatspersonals bemisst sich im Jahr 2014 nach den Ansätzen nach
-dem Anhang zu diesem Erlass3.
+Der Lohn des Staatspersonals bemisst sich im Jahr 2015 nach den Ansätzen nach
+dem Anhang zu diesem Erlass.
 1
 
 Art. 2
 
-Aufhebung bisherigen Rechts
-
-Die Verordnung über die Bemessung des Lohns des Staatspersonals im Jahr 2013
-vom 4. Dezember 20124 wird aufgehoben.
-1
+3
 
 Art. 3
-1
+
+4
 
 1
 2
 3
 4
 
-Vollzugsbeginn
-
-Dieser Erlass wird ab 1. Januar 2014 angewendet.
-
 sGS 143.1.
-In Vollzug ab 1. Januar 2014.
-Ausgeglichener Indexstand 102,4 Punkte (Basis Dezember 2010 = 100 Indexpunkte).
-nGS 47–111 (sGS 143.23).
+Im Amtsblatt veröffentlicht am 22. Dezember 2014, ABl 2014, 3542 f.; in Vollzug ab 1.Januar
+2015.
+Die Aufhebung bisherigen Rechts wird nicht aufgeführt.
+Der Vollzugsbeginn wird nicht aufgeführt.
 
-nGS 2014-003
+nGS 2015-005
 
 143.23
 
@@ -66,16 +60,16 @@ Erlass
 Grunderlass
 
 nGS-Fundstelle
-2014-003
+2015-005
 
 Erlassdatum Vollzugsbeginn
-03.12.2013
-01.01.2014
+02.12.2014
+01.01.2015
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum Vollzugsbeginn
-03.12.2013
-01.01.2014
+02.12.2014
+01.01.2015
 
 2
 
@@ -86,15 +80,15 @@ Erlass
 Grunderlass
 
 nGS-Fundstelle
-2014-003
+2015-005
 
 143.23
 Anhang
-
-Lohntabelle für das Jahr 2014 1
-
-nach Art. 35 Bst. a des Personalgesetzes 2 sowie in Anwendung des Regierungsbeschlusses über die Lohnansätze für das Staatspersonal im Jahr 2014 vom 3. Dezember 2013
+Lohntabelle für das Jahr 2015 (gegenüber 2014 unverändert) nach Art. 35 Bst. a des
+Personalgesetzes1 sowie in Anwendung des Regierungsbeschlusses über die Lohn­
+ansätze für das Staatspersonal im Jahr 2015 vom 2. Dezember 2014.
 Ansätze der Lohnklassen
+
 Klasse
 
 1
@@ -173,6 +167,10 @@ Klasse
 ........
 ........
 
+1
+
+sGS 143.1.
+
 Grundlohn
 (ohne 13. Monatslohn)
 Fr.
@@ -214,9 +212,6 @@ Fr.
 200 232.—
 210 127.20
 220 034.40
-
-1 Gegenüber 2013 unverändert.
-2 sGS 143.1.
 
 bis
 bis
