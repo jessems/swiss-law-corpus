@@ -1,121 +1,211 @@
 ---
 jurisdiction: "ZH"
 number: "414.412.1"
-title: "Reglement zur Eignungsabklärung an der Pädagogischen Hochschule Zürich"
+title: "Weisung zum Aufnahme- und Immatrikulationsverfahren an der Pädagogischen Hochschule Zürich"
 lang: "de"
-version: "2008-06-01"
-source: "https://zh.odat.ch/cc/414.412.1-061.html"
+version: "2015-01-01"
+source: "https://zh.odat.ch/cc/414.412.1-087.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22085"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Reglement zur Eignungsabklärung an der Pädagogischen Hochschule Zürich
+Weisung zum Aufnahme- und Immatrikulationsverfahren an der Pädagogischen Hochschule Zürich
 
-(vom 15. April 2005)[^1]
+(vom 28. Mai 2014)[^1][^2]
 
-Die Schulleitung beschliesst:
+Die Hochschulleitung,
 
-# I. Allgemeines zur Eignungsabklärung
+gestützt auf §§ 2 Abs. 2 und 16 Abs. 1 der Verordnung zum Fachhochschulgesetz vom 8. April 2009[^3],
 
-###### § 1 Eignungsabklärung
+beschliesst:
 
-<sup>1</sup> Bei jeder angehenden Lehrerin bzw. bei jedem angehenden Lehrer werden folgende Berufsvoraussetzungen überprüft:
+# A. Allgemeine Bestimmungen
 
-- Kontakt- und Kommunikationsfähigkeit,
-- Befähigung zu strukturiert-ordnendem Denken und Darlegen,
-- Befähigung zu flexiblem, phantasievollem und kreativem Darbieten und Verhalten,
-- Befähigung zur Reflexion des eigenen Handelns,
-- Belastbarkeit.
+###### § 1 Zweck
 
-<sup>2</sup> Die Berufsvoraussetzungen werden insbesondere im Rahmen der berufspraktischen Ausbildung während des Basisstudiums überprüft.
+Diese Weisung regelt Aufnahme- und Immatrikulationsverfahren für die Regelstudiengänge. Für die übrigen Studiengänge kann die Hochschulleitung abweichende Regelungen treffen.
 
-###### § 2 Regelablauf
+###### § 2 Gaststudierende
 
-<sup>1</sup> Alle Studierenden werden im Basisstudium von Mentorinnen und Mentoren begleitet. Diese überprüfen während des ersten Studienjahrs im Kontakt mit den Studierenden die berufliche und personale Eignung (vgl. § 5, Schritte 1–6).[^2]
+<sup>1</sup> An einer anderen Hochschule immatrikulierte Studierende können für bestimmte Veranstaltungen als Gaststudierende zugelassen werden, ohne die ordentlichen Zulassungsvoraussetzungen zu erfüllen. Die Bestimmungen zum Immatrikulationsverfahren finden sinngemäss Anwendung.
 
-<sup>2</sup> Die Eignungsabklärung bleibt in der Verantwortung der Mentorin oder des Mentors, solange die Eignung durch positive Beurteilungen bestätigt werden kann. In diesem Fall wird die Mentorin oder der Mentor am Ende des Basisstudiums den Entscheid «Eignung» treffen (vgl. § 7), und die Studentin oder der Student kann ins Diplomstudium übertreten.
+<sup>2</sup> Gaststudierende sind nicht berechtigt, Zwischen- und Diplomprüfungen abzulegen.
 
-###### § 3 Erweiterte Eignungsabklärung
+###### § 3 Hörerinnen und Hörer
 
-<sup>1</sup> Treten Zweifel auf in Bezug auf die Eignung, so zieht die Mentorin oder der Mentor das Ressort Eignungsabklärung bei. Dieses führt zusammen mit weiteren beurteilenden Personen die erweiterte Eignungsabklärung durch. Der Beizug weiterer Personen dient dazu, ein möglichst umfassendes Bild zu gewinnen.[^2]
+<sup>1</sup> Personen nach vollendetem 17. Altersjahr können als Hörerinnen und Hörer ohne Immatrikulation für höchstens sechs Module pro Semester zugelassen werden, sofern sie die Zulassungsvoraussetzungen für das betreffende Modul erfüllen. Die Bestimmungen zum Immatrikulationsverfahren finden sinngemäss Anwendung.
 
-<sup>2</sup> Die erweiterte Eignungsabklärung wird in der Regel am Ende des Basisstudiums abgeschlossen, in Zweifelsfällen kann sie verlängert werden.
+<sup>2</sup> Hörerinnen und Hörer sind nicht berechtigt, Zwischen- und Diplomprüfungen abzulegen.
 
-# II. Verfahren der Eignungsabklärung
+<sup>3</sup> Von Hörerinnen und Hörern erbrachte Studienleistungen werden für eine ordentliche Zulassung nicht als Vorleistung angerechnet.
 
-###### § 4[^3]
+# B. Aufnahmeverfahren
 
-###### § 5[^2] Im – 1. Semester
+###### § 4 Zulassung
 
-Regelablauf im Basisstudium (1./2. Semester)
+<sup>1</sup> Bewerberinnen und Bewerber ohne genügenden Vorbildungsausweis legen eine Aufnahmeprüfung ab.
 
-- 1. Schritt: Darlegen der Berufsmotivation Die Studierenden verfassen einen kurzen Bericht, in dem sie ihre Motivation und ihre persönliche Sicht auf den Beruf darlegen. Sie erläutern, was sie gemäss ihrer eigenen Einschätzung für die Ausbildung zum Lehrberuf befähigt und wo sie Entwicklungsbereiche erkennen. Dieser Bericht dient den Mentorinnen und Mentoren und den Studierenden als Grundlage für ein Berufsmotivationsgespräch und das später folgende Standortgespräch (vgl. Schritt 4).
-- 2. Schritt: Berufspraktische Ausbildung im 1. Semester Die Mentorinnen und Mentoren beobachten und beurteilen im Rahmen ihres Begleitauftrages die Berufseignung der Studierenden gemäss § 1. Einschätzungen der beteiligten Praxislehrpersonen werden mit einbezogen. Die so gewonnenen Einschätzungen zur Berufseignung werden den Studierenden durch die Mentorin oder durch den Mentor persönlich mitgeteilt.
+<sup>2</sup> Die Vorbereitung kann im Rahmen von freiwilligen Vorkursen der PHZH stattfinden.
 
-*Im Zwischensemester*
+###### § 5 Anmeldung
 
-- 3. Schritt: Praktikum 1 Im Praktikum 1 besucht die Mentorin oder der Mentor die Studentin oder den Studenten im Unterricht und schätzt deren oder dessen Eignung ein. Die begleitende Praxislehrperson verfasst einen Bericht. Es findet ein Austausch statt zwischen Studentin oder Student, Praxislehrperson und Mentorin oder Mentor, bei dem Erfahrungen und Beobachtungen des Praktikums 1 besprochen werden.
-- 4. Schritt: Standortgespräch Bis spätestens zwei Wochen nach Praktikumsende führt die Mentorin oder der Mentor mit der Studentin oder dem Studenten eine Standortbestimmung durch. Grundlagen für das Gespräch bilden:
-- Selbsteinschätzung der Studierenden anhand des Motivationsberichts, der berufspraktischen Ausbildung im 1. Semester und des Praktikums 1 (Schritte 1–3)
-- Fremdeinschätzung der Studierenden durch die Mentorin oder den Mentor (Schritte 1–3)
-- Fremdeinschätzungen der Studierenden durch Praxislehrpersonen im Praktikum 1 (Schritt 3) Die zentralen Ergebnisse dieses Gesprächs werden von der Mentorin oder dem Mentor anhand des Formulars «Standortgespräch» festgehalten und unterzeichnet. Ergebnisse und (Ziel-)Vereinbarungen werden als konkrete Aussagen verfasst. Es werden jene Bereiche genannt, in denen die Studentin oder der Student Entwicklungsschritte machen muss.
+<sup>1</sup> Für die Vorkurse und die Aufnahmeprüfung können sich Personen anmelden, die über einen der folgenden Vorbildungsausweise verfügen:
 
-*Im 2. Semester*
+- a. eidgenössisch anerkannte Berufsmaturität,
+- b. anerkannte Fachmaturität,
+- c. anerkannter Abschluss einer Fachmittelschule oder Diplommittelschule,
+- d. Abschluss einer mindestens dreijährigen anerkannten beruflichen Grundbildung und dreijährige Berufserfahrung,
+- e. anerkannter Abschluss einer mindestens dreijährigen Handelsmittelschule (nur für Kindergarten- und Primarstufe).
 
-- 5. Schritt: Berufspraktische Ausbildung im 2. Semester Analog der berufspraktischen Ausbildung im 1. Semester (Schritt 2).
-- 6. Schritt Eignungsgespräch Am Ende des zweiten Semesters führt die Mentorin oder der Mentor mit der Studentin oder dem Studenten das Eignungsgespräch, bei dem die zuvor getroffenen Vereinbarungen überprüft werden und eine beurteilende und bilanzierende Gesamtsicht auf die bisher absolvierte Ausbildung gewonnen wird. Grundlagen dieses Gesprächs sind:
-- Motivationsbericht (Schritt 1)
-- Protokoll Standortgespräch (Schritt 4)
-- Selbsteinschätzung Studentin oder Student (Einschätzungsbogen)
-- Fremdeinschätzungen durch die Mentorin oder den Mentor (Schritte 2, 3, 5, Einschätzungsbogen)
-- Fremdeinschätzungen durch die begleitende Praxislehrperson (Schritt 3, Bericht) Die wesentlichen Ergebnisse dieses Gespräches werden von der Mentorin oder dem Mentor im «Protokoll Eignungsgespräch» festgehalten und von beiden Seiten unterzeichnet.
+<sup>2</sup> Die Bewerberinnen und Bewerber haben zum Zeitpunkt der Anmeldung für die Vorkurse zu belegen, dass sie sich in einer Ausbildung gemäss Absatz 1 befinden oder diese abgeschlossen haben. Bei Eintritt in die Vorkurse oder Anmeldung zur Aufnahmeprüfung müssen die Abschlussausweise vorliegen.
 
-###### § 6[^2] Ablauf bei der erweiterten Eignungsabklärung
+###### § 6 Prüfungsanforderungen
 
-<sup>1</sup> Die Ressortleitung Eignungsabklärung kann während des Basisstudiums nach Absprache mit der Mentorin oder dem Mentor jederzeit eine erweiterte Eignungsabklärung aufnehmen.
+<sup>1</sup> Mit der Aufnahmeprüfung für den Studiengang Sekundarstufe I wird der Nachweis der Gleichwertigkeit mit der gymnasialen Maturität erbracht.
 
-<sup>2</sup> Die Überprüfung der beruflichen Kompetenzen obliegt der Kommission Eignungsabklärung (Mentor oder Mentorin, Gutachter oder Gutachterin, eine Person des Ressorts Eignungsabklärung), die von der Ressortleitung eingesetzt wird. Die Abklärungen erfolgen zum Beispiel in Gesprächen, Praktikumsbesuchen usw.
+<sup>2</sup> Mit der Aufnahmeprüfung für die Studiengänge Primarstufe und Kindergarten-Unterstufe wird der Nachweis der Gleichwertigkeit mit der Fachmaturität Pädagogik erbracht.
 
-<sup>3</sup> Das Ressort Eignungsabklärung ist befugt, weitere Informationen einzuholen (z. B. bei Dozierenden). In begründeten Fällen kann das Ressort Eignungsabklärung die Schulärztin oder den Schularzt beiziehen oder eine Begutachtung durch eine Fachperson anordnen.
+<sup>3</sup> Mit der Aufnahmeprüfung für den Studiengang Kindergarten wird der Nachweis der Gleichwertigkeit mit dem Abschluss einer Fachmittelschule erbracht.
 
-<sup>4</sup> Die erweiterte Eignungsabklärung wird in der Regel spätestens Ende des 2. Zwischensemesters abgeschlossen. Liegen ausreichende Gründe vor, dass die erweiterte Eignung zu diesem Zeitpunkt noch nicht abgeschlossen werden kann, informiert die Ressortleitung Eignungsabklärung die zuständige Departementsleitung und legt mit dieser gemeinsam fest, in welcher Zeitspanne die erweiterte Eignungsabklärung abgeschlossen werden soll.
+<sup>4</sup> Die Aufnahmekommission legt die Prüfungsanforderungen der einzelnen Fächer für die verschiedenen Prüfungsniveaus fest.
 
-# III. Entscheid
+###### § 7 Prüfungsfächer
 
-###### § 7[^2] Regelablauf
+<sup>1</sup> Im Rahmen der Aufnahmeprüfung für den Studiengang Sekundarstufe I und für die Studiengänge Primarstufe und Kindergarten-Unterstufe werden die Kandidatinnen und Kandidaten in folgenden Fächern geprüft:
 
-Bestehen am Vorliegen der Berufsvoraussetzungen keine Zweifel, so trifft die Mentorin oder der Mentor in eigener Zuständigkeit den Entscheid «Eignung» und begründet die Beurteilung mit Unterlagen und Befunden, die in den Schritten 1–5 erhoben wurden. Die Mentorin oder der Mentor teilt der Studentin oder dem Studenten den Entscheid schriftlich mit. Die Unterlagen (Motivationsbericht der Studierenden, Protokolle der Standortbestimmung und des Eignungsgesprächs, Bericht der Praxislehrperson, Einschätzungsbögen) gelangen an das zuständige Departement.
+- a. Deutsch,
+- b. Mathematik,
+- c. Naturwissenschaften (Biologie, Chemie und Physik),
+- d. Fremdsprache (Französisch oder Englisch),
+- e. Geistes- und Sozialwissenschaften (Geschichte und Geografie),
+- f. Musik oder Gestalten oder Sport.
 
-###### § 8[^2] Erweiterte Eignungsabklärung
+<sup>2</sup> Für Kandidatinnen und Kandidaten mit einer Berufsmaturität oder einer Fachmaturität für ein anderes Berufsfeld als Pädagogik setzt die Aufnahmekommission gestützt auf das Profil der Berufs- oder Fachmaturität fest, in welchen Fächern eine Prüfung abzulegen ist.
 
-<sup>1</sup> Die Kommission Eignungsabklärung trägt nach den erfolgten Abklärungen (vgl. § 6) die Befunde zusammen, gewichtet sie und stellt der Prorektorin oder dem Prorektor Ausbildung Antrag auf Zulassung zum Diplomstudium oder Wegweisung vom Studium. Im Fall einer Wegweisung stellt die Prorektorin oder der Prorektor Ausbildung Antrag an die Hochschulleitung.
+<sup>3</sup> Kandidatinnen und Kandidaten für den Studiengang Kindergarten werden in folgenden Fächern geprüft:
 
-<sup>2</sup> Die Studentin oder der Student erhält schriftlichen Bescheid: Eignung: Definitive Zulassung ins Diplomstudium. Nichteignung: Wegweisung vom Studium.
+- a. Deutsch,
+- b. Mathematik,
+- c. Naturwissenschaften (Biologie),
+- d. Fremdsprache (Französisch oder Englisch),
+- e. Musik sowie Rhythmik und Bewegung,
+- f. Gestalten.
 
-###### § 9[^2] Rechtliches Gehör
+<sup>4</sup> Für Kandidatinnen und Kandidaten, die bei der Anmeldung über ein Zertifikat auf Niveau B2 gemäss Europäischem Sprachenportfolio (DELF B2, First Certificate of Cambridge) verfügen, entfällt die Prüfung der Fremdsprache.
 
-Die Prorektorin oder der Prorektor Ausbildung gewährt den Studierenden rechtliches Gehör, bevor sie oder er der Hochschulleitung Antrag auf Wegweisung vom Studium stellt.
+<sup>5</sup> Die Aufnahmekommission kann im Einzelfall Vorleistungen anerkennen und Prüfungen erlassen.
 
-# IV. Wiederaufnahme der Eignungsabklärung
+###### § 8 Prüfungsformen
 
-###### § 10[^2] Wiederaufnahme der Eignungsabklärung
+<sup>1</sup> In den Fächern Deutsch, Mathematik und Fremdsprache besteht die Prüfung mindestens aus einer schriftlichen Prüfung.
 
-<sup>1</sup> Treten zu einem späteren Zeitpunkt Zweifel am Vorliegen der Berufsvoraussetzungen auf, entscheidet die zuständige Departementsleitung über die Wiederaufnahme der Eignungsabklärung. In diesem Fall überprüft das Ressort Eignungsabklärung während einer bestimmten Zeitspanne, die mit der Departementsleitung festgelegt wird, die Eignung erneut und stellt anschliessend einen Antrag an die Prorektorin oder den Prorektor Ausbildung.
+<sup>2</sup> In den übrigen Fächern findet eine schriftliche oder mündliche Prüfung statt.
 
-<sup>2</sup> Im Übrigen kommen sinngemäss §§ 6, 8 und 9 zur Anwendung.
+<sup>3</sup> Die Aufnahmekommission legt Prüfungsformen und Prüfungsdauer fest.
 
-# V. Rechtspflege und Schlussbestimmungen
+###### § 9 Bewertung
 
-###### § 11 Rekurs
+<sup>1</sup> Die Leistungen in den Prüfungsfächern werden mit ganzen und halben Noten von 6 bis 1 bewertet. 6 bis 4 sind genügende, 3,5 bis 1 ungenügende Noten. Es gelten die allgemeinen Rundungsregeln.
 
-Rekurse sind nach Massgabe des Verwaltungsrechtspflegegesetzes[^4] innert 30 Tagen an die Rekurskommission der Zürcher Hochschulen (Walcheplatz 2, 8090 Zürich) zu richten.
+<sup>2</sup> Die Noten der Prüfungsfächer setzen sich aus dem Mittel der Noten der einzelnen Teilfächer zusammen.
 
-###### § 12 Inkrafttreten
+<sup>3</sup> Bei schriftlicher und mündlicher Prüfung wird je eine Note gesetzt. Als Prüfungsnote gilt das gerundete Mittel der beiden Teilnoten.
 
-Dieses Reglement tritt auf den 1. Juni 2005 in Kraft und ersetzt das bisherige Reglement über die Eignungsabklärung und die Prüfungen an der Pädagogischen Hochschule vom 16. September 2002 sowie die Weisung zur Eignungsabklärung vom 16. September 2002.
+###### § 10 Bestehen
 
-[^1]: OS 60, 308. Vom Schulrat der Pädagogischen Hochschule genehmigt am 12. Mai 2005.
-[^2]: Fassung gemäss B vom 5. Mai 2008 (OS 63, 313). In Kraft seit 1. Juni 2008.
-[^3]: Aufgehoben durch B vom 5. Mai 2008 (OS 63, 313). In Kraft seit 1. Juni 2008.
-[^4]: LS 175.2.
+<sup>1</sup> Die Prüfung ist bestanden, wenn das ungerundete Mittel der Noten der Prüfungsfächer mindestens 4 und die Summe der Notenabweichungen von 4 nach unten nicht mehr als einen Punkt beträgt.
+
+<sup>2</sup> Die Aufnahmekommission erwahrt die Prüfungsnoten und entscheidet über das Bestehen der Aufnahmeprüfung.
+
+###### § 11 Nichterscheinen und Prüfungsabbruch
+
+<sup>1</sup> Die Prüfung im entsprechenden Fach gilt als nicht bestanden, wenn die Kandidatin oder der Kandidat ohne rechtzeitige Angabe unverschuldeter Verhinderungsgründe einem Prüfungstermin fernbleibt oder die Prüfung abbricht. Gründe, die sich auf eine bereits abgelegte Prüfung beziehen, können nicht geltend gemacht werden.
+
+<sup>2</sup> Im Falle von Krankheit oder Unfall ist ein ärztliches Zeugnis einzureichen.
+
+<sup>3</sup> Die Aufnahmekommission entscheidet über die Anerkennung des Verhinderungsgrunds.
+
+###### § 12 Unerlaubte Mittel
+
+Werden unerlaubte Mittel verwendet, gilt die gesamte Aufnahmeprüfung als nicht bestanden. Ein allenfalls ausgestellter Ausweis wird als ungültig erklärt, eine allfällige Immatrikulation rückgängig gemacht.
+
+###### § 13 Wiederholung
+
+<sup>1</sup> Die Aufnahmeprüfung kann einmal wiederholt werden. Die Wiederholung beschränkt sich auf die nicht bestandenen Fächer und hat innerhalb eines Jahres zu erfolgen. Die Frist kann durch die Ressortleitung Aufnahmeverfahren aus wichtigen Gründen um höchstens ein Jahr erstreckt werden. Im Übrigen finden die §§ 9ff. Anwendung.
+
+<sup>2</sup> Wer die Wiederholungsprüfung nicht besteht, wird definitiv nicht zum Studium zugelassen.
+
+###### § 14 Gültigkeitsdauer
+
+Die Zulassung zum Studium ist während zwei Jahren nach der Erwahrung der Prüfungsnoten möglich. Die Frist kann durch die Ressortleitung Aufnahmeverfahren aus wichtigen Gründen erstreckt werden.
+
+# C. Immatrikulationsverfahren
+
+###### § 15 Anmeldung
+
+<sup>1</sup> Das Immatrikulationsverfahren wird mit der schriftlichen Anmeldung eröffnet. Das Prorektorat Ausbildung legt die Termine sowie weitere Einzelheiten fest und veröffentlicht diese auf der Homepage.
+
+<sup>2</sup> Eine verspätete Anmeldung kann nur unter Nachweis wichtiger Gründe erfolgen. Im Falle von Krankheit und Unfall ist ein ärztliches Zeugnis einzureichen.
+
+<sup>3</sup> Die gleichzeitige Anmeldung in zwei verschiedene Studiengänge ist nicht gestattet.
+
+###### § 16 Unterlagen
+
+<sup>1</sup> Für die Anmeldung haben die Bewerberinnen und Bewerber der Kanzlei neben dem Anmeldeformular folgende Unterlagen einzureichen:
+
+- a. den vollständigen Nachweis des bisherigen Bildungsweges mit entsprechenden Ausweisen,
+- b. den Zulassungsausweis (im Original oder in einer amtlich beglaubigten Abschrift),
+- c. ein Passfoto,
+- d. den Nachweis über die Bezahlung der Anmeldegebühr,
+- e. einen aktuellen Strafregisterauszug oder eine gleichwertige Urkunde,
+- f. ein Arztzeugnis,
+- g. eine persönliche Standortbestimmung in Bezug auf berufsrelevante Kompetenzen und die Berufsmotivation,
+- h. weitere im Einzelfall verlangte Unterlagen.
+
+<sup>2</sup> Bewerberinnen und Bewerber, die zuvor an einer anderen Hochschule studierten, haben die Bescheinigung der Exmatrikulation einzureichen und zu bestätigen, dass sie nicht wegen fehlender Eignung oder endgültigen Nichtbestehens von Modulen, Prüfungen oder Praktika ausgeschlossen wurden.
+
+<sup>3</sup> Für die Anmeldung zu Studiengängen mit besonderen Zulassungsvoraussetzungen richten sich die einzureichenden Unterlagen nach den Bestimmungen für das jeweilige Angebot.
+
+<sup>4</sup> Für Unterlagen, die nicht in deutscher, französischer, italienischer oder englischer Sprache abgefasst sind, ist eine amtlich beglaubigte Übersetzung in einer der genannten Sprachen beizulegen.
+
+###### § 17 Immatrikulation
+
+<sup>1</sup> Die Bewerberinnen und Bewerber werden mit der Immatrikulation zum Studium zugelassen und erlangen die Berechtigung, Leistungen in Anspruch zu nehmen. Die Immatrikulation erfolgt, wenn die Zulassungsvoraussetzungen erfüllt sind, der Nachweis ausreichender Deutschkenntnisse erbracht und die Semestergebühr bezahlt ist.
+
+<sup>2</sup> Die Studierenden sind verpflichtet, die Immatrikulation semesterweise zu bestätigen und die Semestergebühr zu bezahlen, solange sie Leistungen beziehen.
+
+<sup>3</sup> Die gleichzeitige Immatrikulation an mehr als einer Hochschule ist in der Regel nicht gestattet. Die Prorektorin oder der Prorektor Ausbildung kann in begründeten Fällen Ausnahmen gewähren.
+
+###### § 18 Nachweis der Immatrikulation
+
+<sup>1</sup> Immatrikulierte Studierende, die Leistungen in Anspruch nehmen, müssen sich mittels Legitimationskarte (CampusCard) ausweisen.
+
+<sup>2</sup> Wer seine Berechtigung nicht nachweisen kann, wird vom Leistungsbezug ausgeschlossen.
+
+###### § 19 Änderung persönlicher Daten
+
+<sup>1</sup> Die Studierenden sind verpflichtet, Änderungen von Namen, Zivilstand, Bürgerrecht und Bürgerort der Kanzlei unter Vorlage der Legitimationskarte und der entsprechenden amtlichen Dokumente persönlich zu melden.
+
+<sup>2</sup> Adressänderungen sind innert zehn Tagen bekannt zu geben. Postzustellungen an die bisherige Adresse gelten als rechtmässig erfolgt, wenn die Adressänderung nicht fristgerecht angezeigt wurde.
+
+###### § 20 Studienunterbruch und Mobilitätsstudium
+
+<sup>1</sup> Studierenden, die aus wichtigen Gründen wie Krankheit, Schwangerschaft, Militär- oder Zivildienst das Studium unterbrechen müssen, kann während maximal zwei Semestern Urlaub gewährt werden. Während des Studienunterbruchs bleiben die betreffenden Studierenden immatrikuliert; sie haben keine Semestergebühren zu entrichten. Über Urlaubsgesuche entscheidet die Abteilungsleitung. Gesuche sind schriftlich und unter Nachweis des Urlaubsgrundes so früh als möglich einzureichen.
+
+<sup>2</sup> Während eines Mobilitätsstudiums an einer anderen Hochschule im In- oder Ausland von maximal zwei Semestern bleiben die betreffenden Studierenden immatrikuliert; sie haben die Semestergebühren weiterhin zu entrichten.
+
+###### § 21 Streichung der Immatrikulation
+
+<sup>1</sup> Durch Streichung der Immatrikulation erlischt die Berechtigung, Leistungen in Anspruch zu nehmen. Eine Streichung aufgrund Abs. 2 lit. a und c bewirkt den definitiven Ausschluss von sämtlichen Aus- und Weiterbildungsangeboten.
+
+<sup>2</sup> Die Streichung der Immatrikulation erfolgt nach einer schriftlichen Austrittserklärung des oder der Studierenden oder einem rechtskräftigen Abweisungsentscheid:
+
+- a. der Rektorin oder des Rektors bei schwerwiegenden oder wiederholten Verstössen gegen die Disziplinarordnung,
+- b. der Prorektoratsleitung Ausbildung wegen definitiven Ausschlusses infolge ungenügender Leistungen und ungenügender Eignungsbeurteilung während des Studiums,
+- c. der Prorektorin oder des Prorektors Ausbildung wegen Nichtbezahlens der Semestergebühr trotz Mahnung,
+- d. der Prorektoratsleitung Ausbildung wegen Studienverzichts trotz Immatrikulation.
+
+[^1]: OS 69, 379; Begründung siehe ABl 2014-07-25.
+[^2]: Inkrafttreten: 1. Januar 2015.
+[^3]: LS 414.101.
