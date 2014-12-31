@@ -3,175 +3,82 @@ jurisdiction: "BL"
 number: "213"
 title: "Gesetz über die Einführung des Bundesgesetzes über den Erwerb von Grundstücken durch Personen im Ausland"
 lang: "de"
-version: "1988-07-01"
-source: "https://www.lexfind.ch/tolv/10694/de"
+version: "2015-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/213/versions/1115/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2866"
-format: "pdf"
+format: "lexwork"
 ---
 
 213
 
-1
+Gesetz<br>über die Einführung des Bundesgesetzes über den Erwerb von Grundstücken durch Personen im Ausland
 
-Gesetz
-über die Einführung des Bundesgesetzes über den
-Erwerb von Grundstücken durch Personen im Ausland
 (EG BewG)
-Vom 17. Dezember 1987 (Stand 1. Juli 1988)
+
+Vom 17.12.1987 (Stand 01.01.2015)
 
 Der Landrat des Kantons Basel-Landschaft,
-gestützt auf Artikel 36 Absatz 1 des Bundesgesetzes vom 16. Dezember 19831)
-über den Erwerb von Grundstücken durch Personen im Ausland (BewG) sowie
-auf § 63 Absatz 1 der Verfassung des Kantons Basel-Landschaft vom 17. Mai
-19842),
-beschliesst:3)
-§ 1
-Zweck
-1
-Dieses Gesetz regelt den Vollzug des Bundesgesetzes vom 16. Dezember
-19834) über den Erwerb von Grundstücken durch Personen im Ausland
-(BewG).
-§ 2
-Zuständige Behörden
-1
-Bewilligungsbehörde ist die Bau- und Landwirtschaftsdirektion, beschwerdeberechtigte Behörde die Justiz-, Polizei- und Militärdirektion, Beschwerdeinstanz der Regierungsrat (Artikel 15 Absatz 1 BewG).
-2
-Die Grundbuchämter melden die statistischen Angaben der Justiz-, Polizeiund Militärdirektion, welche sie dem Bundesamt für Justiz weiterleitet (Artikel 24 Absatz 3 BewG).
-§ 3
 
-5)
+gestützt auf Artikel 36 Absatz 1 des Bundesgesetzes vom 16. Dezember 1983[^1] über den Erwerb von Grundstücken durch Personen im Ausland (BewG) sowie auf § 63 Absatz 1 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^2],
 
-§ 4
-Entscheidgebühren und Ausführungsbestimmungen
-1
-Der Regierungsrat bestimmt die Gebühren für die Behandlung eines Gesuches um Bewilligung des Grundstückerwerbs.
-2
-Der Regierungsrat kann weitere Ausführungsbestimmungen erlassen.
-1)
-2)
-3)
-4)
-5)
+beschliesst:[^3]
 
-SR 211.412.41
-SGS 100, GS 29.276
-In der Volksabstimmung vom 12. Juni 1988 angenommen.
-In der Volksabstimmung vom 12. Juni 1988 angenommen.
-Mit der am 1. Oktober 1997 in Kraft getretenen Teilrevision des 'Lex Friedrich' (SR 211.412.41) hinfällig geworden.
+###### § 1 Zweck
 
-* Änderungstabellen am Schluss des Erlasses
+<sup>1</sup> Dieses Gesetz regelt den Vollzug des Bundesgesetzes vom 16. Dezember 1983[^4] über den Erwerb von Grundstücken durch Personen im Ausland (BewG).
+
+###### § 2 Zuständige Behörden
+
+<sup>1</sup> Bewilligungsbehörde ist die Bau- und Umweltschutzdirektion, beschwerdeberechtigte Behörde die Sicherheitsdirektion, Beschwerdeinstanz der Regierungsrat (Artikel 15 Absatz 1 BewG[^5]). \*
+
+<sup>2</sup> Das Grundbuchamt meldet die statistischen Angaben der Sicherheitsdirektion, die sie dem Bundesamt für Justiz weiterleitet (Artikel 24 Absatz 3 BewG). \*
+
+###### § 3 [^6]
+
+###### § 4 Entscheidgebühren und Ausführungsbestimmungen
+
+<sup>1</sup> Der Regierungsrat bestimmt die Gebühren für die Behandlung eines Gesuches um Bewilligung des Grundstückerwerbs.
+
+<sup>2</sup> Der Regierungsrat kann weitere Ausführungsbestimmungen erlassen.
+
+###### § 5 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Die Verordnung vom 21. März 1985[^7] über den Erwerb von Grundstücken durch Personen im Ausland wird aufgehoben.
+
+###### § 6 Inkrafttreten
+
+<sup>1</sup> Der Regierungsrat beschliesst das Inkrafttreten[^8] dieses Gesetzes. Es bedarf der Genehmigung durch den Bundesrats[^9].
 
 GS 29.627
 
-2
+# Anhänge
 
-213
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/786)
 
-§ 5
-Aufhebung bisherigen Rechts
-1
-Die Verordnung vom 21. März 1985 1) über den Erwerb von Grundstücken
-durch Personen im Ausland wird aufgehoben.
-§ 6
-Inkrafttreten
-1
-Der Regierungsrat beschliesst das Inkrafttreten 2) dieses Gesetzes. Es bedarf
-der Genehmigung durch den Bundesrats 3).
+# Änderungstabelle - Nach Beschlussdatum
 
-1) GS 29.46
-2) Durch RRB vom 21. Juni 1988 auf den 1. Juli 1988 in Kraft gesetzt.
-3) Vom Bundesrat am 8. September 1988 genehmigt.
+| Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| 17.12.1987 | 01.07.1988 | Erlass | Erstfassung | GS 29.627 |
+| 13.02.2014 | 01.01.2015 | § 2 Abs. 1 | geändert | GS 2014.067 |
+| 13.02.2014 | 01.01.2015 | § 2 Abs. 2 | geändert | GS 2014.067 |
+| 13.02.2014 | 01.01.2015 | Anhang 1 | Name und Inhalt geändert | GS 2014.067 |
 
-* Änderungstabellen am Schluss des Erlasses
+# Änderungstabelle - Nach Paragraf
 
-GS 29.627
+| Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| Erlass | 17.12.1987 | 01.07.1988 | Erstfassung | GS 29.627 |
+| § 2 Abs. 1 | 13.02.2014 | 01.01.2015 | geändert | GS 2014.067 |
+| § 2 Abs. 2 | 13.02.2014 | 01.01.2015 | geändert | GS 2014.067 |
+| Anhang 1 | 13.02.2014 | 01.01.2015 | Name und Inhalt geändert | GS 2014.067 |
 
-213
-
-3
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-
-Inkraft seit
-
-Element
-
-Wirkung
-
-Publiziert mit
-
-17.12.1987
-
-01.07.1988
-
-Erlass
-
-Erstfassung
-
-GS 29.627
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 29.627
-
-213
-
-4
-
-Änderungstabelle - Nach Artikel
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
-
-Erlass
-
-17.12.1987
-
-01.07.1988
-
-Erstfassung
-
-GS 29.627
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 29.627
-
-Erlasstitel
-
-Gesetz über die Einführung des Bundesgesetzes über den
-Erwerb von Grundstücken durch Personen im Ausland (EG
-BewG)
-
-SGS-Nr.
-
-213
-
-GS-Nr.
-
-29.627
-
-Erlassdatum 17. Dezember 1987 (LRV 1987-077)
-In Kraft seit
-
-1. Juli 1988
-
-> Übersicht Systematische Gesetzessammlung des Kantons BL
-Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung),
-woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden
-sind. > Mehr
-Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
-Datum
-
-GS-Nr.
-
-In Kraft seit
-
-Bemerkungen
+[^1]: SR 211.412.41
+[^2]: SGS 100, GS 29.276
+[^3]: In der Volksabstimmung vom 12. Juni 1988 angenommen.
+[^4]: In der Volksabstimmung vom 12. Juni 1988 angenommen.
+[^5]: SR 211.412.41
+[^6]: Mit der am 1. Oktober 1997 in Kraft getretenen Teilrevision des 'Lex Friedrich' (SR 211.412.41) hinfällig geworden.
+[^7]: GS 29.46
+[^8]: Durch RRB vom 21. Juni 1988 auf den 1. Juli 1988 in Kraft gesetzt.
+[^9]: Vom Bundesrat am 8. September 1988 genehmigt.
