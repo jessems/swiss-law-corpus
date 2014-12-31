@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "944.2"
 title: "Gesetz über die Beherbergungsabgabe"
 lang: "de"
-version: "1999-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/944.2/versions/329/show_as_json"
+version: "2015-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/944.2/versions/1339/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21065"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Gesetz<br>über die Beherbergungsabgabe
 
-Vom 26. November 1998 (Stand 1. Januar 1999)
+Vom 26. November 1998 (Stand 1. Januar 2015)
 
 Der Kantonsrat des Kantons Zug,
 
-gestützt auf § 41 Bst. b der Kantonsverfassung[^1],
+gestützt auf § 41 Abs. 1 Bst. b der Kantonsverfassung[^1], \*
 
 beschliesst:
 
@@ -25,13 +25,15 @@ beschliesst:
 
 ###### § 1 Grundsatz
 
-<sup>1</sup> Die Gemeinden sind ermächtigt, eine Beherbergungsabgabe zu erheben. Sie können den Vollzug an eine lokale Tourismusorganisation (Verkehrsverein) übertragen.
+<sup>1</sup> Die Gemeinden erheben eine Beherbergungsabgabe. \*
+
+<sup>2</sup> Sie können den Vollzug an die kantonale oder an eine lokale Tourismusorganisation übertragen. \*
 
 ###### § 2 Abgabepflicht
 
 <sup>1</sup> Abgabepflichtig sind Gäste, die in Hotels, Motels, Gasthöfen, Pensionen, Jugendherbergen, Massenlagern, auf Zelt- und Campingplätzen sowie in Ferienwohnungen und -zimmern oder in anderer Weise gegen Entgelt beherbergt werden.
 
-<sup>2</sup> Die Abgabe wird von den Gästen durch Vermittlung der Inhaberinnen/Inhaber oder Betriebsleiterinnen/Betriebsleiter der in diesem Gesetz aufgelisteten Betriebe oder Einrichtungen, die gegen Entgelt Personen beherbergen, erhoben und abgeliefert.
+<sup>2</sup> Die Abgabe wird von den Gästen durch Vermittlung der Inhaberinnen/Inhaber oder Betriebsleiterinnen/Betriebsleiter der in diesem Gesetz aufgelisteten Betriebe oder Einrichtungen, die regelmässig und gegen Entgelt Personen beherbergen, erhoben und abgeliefert. \*
 
 ###### § 3 Befreiung von der Abgabepflicht
 
@@ -61,11 +63,11 @@ beschliesst:
 
 ###### § 6 Höhe der Beherbergungsabgabe
 
-<sup>1</sup> Die Beherbergungsabgabe je Gast und Nacht darf pro erwachsenen Gast höchstens Fr. 2.– betragen.
+<sup>1</sup> Die Beherbergungsabgabe je Gast und Nacht (Logiernacht) muss pro erwachsenen Gast mindestens Fr. 0.90 bzw. darf höchstens Fr. 2.– betragen. \*
 
 ###### § 7 Verwendung des Ertrags
 
-<sup>1</sup> Der Ertrag aus der Beherbergungsabgabe wird der lokalen Tourismusorganisation gutgeschrieben.
+<sup>1</sup> Mindestens Fr. 0.45 pro Logiernacht wird der kantonalen Tourismusorganisation, der Rest der Beherbergungsabgabe der lokalen Tourismusorganisation gutgeschrieben. \*
 
 <sup>2</sup> Er kann von den lokalen Tourismusorganisationen für Massnahmen und Einrichtungen, die überwiegend im Interesse der Abgabepflichtigen liegen, zur Finanzierung von Marktabklärungen und Marktbearbeitungen sowie zur Mitfinanzierung von Dienstleistungen und Angeboten der kantonalen Tourismusorganisation verwendet werden.
 
@@ -92,12 +94,24 @@ GS 26, 269
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 26.11.1998 | 01.01.1999 | Erlass | Erstfassung | GS 26, 269 |
+| 10.04.2014 | 01.01.2015 | Ingress | geändert | GS 2014/029 |
+| 10.04.2014 | 01.01.2015 | § 1 Abs. 1 | geändert | GS 2014/029 |
+| 10.04.2014 | 01.01.2015 | § 1 Abs. 2 | eingefügt | GS 2014/029 |
+| 10.04.2014 | 01.01.2015 | § 2 Abs. 2 | geändert | GS 2014/029 |
+| 10.04.2014 | 01.01.2015 | § 6 Abs. 1 | geändert | GS 2014/029 |
+| 10.04.2014 | 01.01.2015 | § 7 Abs. 1 | geändert | GS 2014/029 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 26.11.1998 | 01.01.1999 | Erstfassung | GS 26, 269 |
+| Ingress | 10.04.2014 | 01.01.2015 | geändert | GS 2014/029 |
+| § 1 Abs. 1 | 10.04.2014 | 01.01.2015 | geändert | GS 2014/029 |
+| § 1 Abs. 2 | 10.04.2014 | 01.01.2015 | eingefügt | GS 2014/029 |
+| § 2 Abs. 2 | 10.04.2014 | 01.01.2015 | geändert | GS 2014/029 |
+| § 6 Abs. 1 | 10.04.2014 | 01.01.2015 | geändert | GS 2014/029 |
+| § 7 Abs. 1 | 10.04.2014 | 01.01.2015 | geändert | GS 2014/029 |
 
 [^1]: BGS 111.1
 [^2]: BGS 162.1
