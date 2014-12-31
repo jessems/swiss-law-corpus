@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "172.213"
 title: "Grundstückgewinnsteuerverordnung"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/82661/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/82664/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16758"
 format: "pdf-layout"
 ---
@@ -29,9 +29,7 @@ Diese Verordnung enthält die Ausführungsbestimmungen für die Veranlagung und 
 
 Soweit diese Verordnung keine Regelung enthält, finden die übrigen Ausführungsbestimmungen zum Steuergesetz sinngemäss Anwendung.
 
-###### § 3 3. Sprachliche Gleichstellung
-
-Personenbezeichnungen beziehen sich in gleicher Weise auf Angehörige beider Geschlechter.
+###### § 3[^3]
 
 # II. Materielle Ausführungsbestimmungen
 
@@ -45,17 +43,17 @@ Personenbezeichnungen beziehen sich in gleicher Weise auf Angehörige beider Ges
 
 Bei Eigentumswechsel eines Grundstücks im Rahmen einer Erbteilung auf einzelne oder mehrere Erben erfolgt ungeachtet allfälliger Ausgleichszahlungen immer ein vollständiger Besteuerungsaufschub.
 
-###### § 6[^3] 3. Erbvorbezug, Schenkung und Vermächtnis
+###### § 6[^4] 3. Erbvorbezug, Schenkung und Vermächtnis
 
 <sup>1</sup> Bei Veräusserungen mit teilweisem Erbvorbezug, gemischter Schenkung oder teilentgeltlichem Vermächtnis wird die Besteuerung aufgeschoben, sofern der Veräusserungserlös 75 % des Verkehrswerts des Grundstücks nicht übersteigt und der Steueraufschub von den Parteien gemeinsam beantragt wird.
 
 <sup>2</sup> Entspricht der Veräusserungserlös mehr als 75 Prozent des Verkehrswerts, wird der ganze Grundstückgewinn besteuert.
 
-<sup>3</sup> Soweit auf Grundstücke das Bundesgesetz über das bäuerliche Bodenrecht[^4] Anwendung findet, entspricht der Verkehrswert dem erzielbaren Erlös.
+<sup>3</sup> Soweit auf Grundstücke das Bundesgesetz über das bäuerliche Bodenrecht[^5] Anwendung findet, entspricht der Verkehrswert dem erzielbaren Erlös.
 
 <sup>4</sup> Bei nichtlandwirtschaftlichen Grundstücken ist grundsätzlich der steuerliche Verkehrswert gemäss rechtskräftiger Schätzungsverfügung massgebend, angepasst um die seit dem Wertbasisstichtag gemäss dem steuerlich massgebenden Baukostenindex geänderte Teuerung. In begründeten Fällen kann die Veranlagungsbehörde vom ermittelten Wert abweichen.
 
-###### § 7[^5]
+###### § 7[^6]
 
 ###### § 8 5. Ersatzbeschaffungen – a) Frist zur Ersatzbeschaffung
 
@@ -63,7 +61,7 @@ Bei Eigentumswechsel eines Grundstücks im Rahmen einer Erbteilung auf einzelne 
 
 <sup>2</sup> Ersatzbeschaffungen nach Ablauf von vier Jahren für Wohneigentum bewirken nur dann einen nachträglichen Aufschub, wenn sie aus wichtigen Gründen innert Frist nicht möglich waren. Gleiches gilt sinngemäss bei Vorausbeschaffungen.
 
-###### § 9[^6] b) Berechnung und Besteuerung des Aufschubs
+###### § 9[^7] b) Berechnung und Besteuerung des Aufschubs
 
 <sup>1</sup> Bei Ersatzbeschaffungen im Sinne der §§ 108 und 109 StG wird die Besteuerung um jenen Anteil am Veräusserungsgewinn aufgeschoben, um welchen die massgebenden Anlagekosten des Ersatzgrundstücks bzw. der Ersatzbeteiligung jene des veräusserten Grundstücks bzw. der veräusserten Beteiligung übersteigen.
 
@@ -145,15 +143,15 @@ Im Zwangsverwertungsverfahren wirken die Betreibungs- und Konkursbehörden zum Z
 
 <sup>2</sup> Der Regierungsrat regelt die Entschädigung.
 
-###### § 18[^7] 4. Besteuerungsaufschub – a) Ersatzbeschaffung (neu) – aa) (neu) Geltendmachung bei vorgängiger Ersatzbeschaffung
+###### § 18[^8] 4. Besteuerungsaufschub – a) Ersatzbeschaffung (neu) – aa) (neu) Geltendmachung bei vorgängiger Ersatzbeschaffung
 
 Bei vorgängiger Ersatzbeschaffung ist der Besteuerungsaufschub für einen später erzielten Veräusserungsgewinn spätestens bis zum Ablauf der Frist, innert welcher Einsprache gegen die Veranlagung dieses Veräusserungsgewinns erhoben werden kann, geltend zu machen.
 
-###### § 18a[^8] bb) Verfügung bei nachträglicher Ersatzbeschaffung
+###### § 18a[^9] bb) Verfügung bei nachträglicher Ersatzbeschaffung
 
 Erfolgt eine Ersatzbeschaffung mehr als 30 Tage nach der Veräusserung, so verfügt die Veranlagungsbehörde den Gewinn zunächst ohne Berücksichtigung der Ersatzbeschaffung und nimmt anschliessend eine Anpassung im Sinne von § 173 StG vor.
 
-###### § 19[^9] b) Umstrukturierung
+###### § 19[^10] b) Umstrukturierung
 
 <sup>1</sup> Fallen die bei einer Umstrukturierung im Sinne von § 107 Bst. d StG für einen fortdauernden Besteuerungsaufschub notwendigen Voraussetzungen vorzeitig dahin, ist der Gewinn auf den Zeitpunkt der Veräusserung, für die ein Aufschub gewährt wurde, nachzubesteuern. Die gemäss §§ 20 Abs. 2 StG oder 67 Abs. 2 StG veräusserte Beteiligung an einer Immobiliengesellschaft muss ihrerseits nicht massgebend im Sinne von § 4 sein.
 
@@ -165,25 +163,25 @@ Erfolgt eine Ersatzbeschaffung mehr als 30 Tage nach der Veräusserung, so verf�
 
 Die kantonale Finanzverwaltung bezieht alle Forderungen, die durch diese Verordnung geregelt sind.
 
-###### § 21 b) Fälligkeit und Zahlungsfrist
+###### § 21[^11] b) Fälligkeit und Zahlungsfrist
 
-<sup>1</sup> Die Grundstückgewinnsteuern und Nachsteuern werden mit der Veräusserung fällig und sind innert 30 Tagen seit Rechnungsstellung zu bezahlen.
+<sup>1</sup> Die Grundstückgewinnsteuern und Nachsteuern werden 30 Tage nach der Veräusserung fällig und sind innert 30 Tagen seit Rechnungsstellung zu bezahlen.
 
 <sup>2</sup> Der Bezug der Nachsteuern wird für die Dauer eines Einsprache- oder gerichtlichen Verfahrens aufgeschoben.
 
 <sup>3</sup> Die Pflicht zur Steuersicherung nach § 197 Abs. 1 StG bleibt vorbehalten.
 
-###### § 22 c) Zinsen – aa) Vergütungszinsen
+###### § 22[^12] c) Zinsen – aa) Vergütungszinsen
 
-<sup>1</sup> Steuerbeträge, die auf Grund einer Mitteilung über den voraussichtlichen Steuerbetrag oder einer Rechnung zu viel bezahlt wurden, sind von Amtes wegen zu Gunsten der Steuerpflichtigen zu verzinsen.
+<sup>1</sup> Steuerbeträge, die aufgrund einer Mitteilung über den voraussichtlichen Steuerbetrag oder einer Rechnung bezahlt wurden, sind von Amtes wegen bis zum Eintritt der Fälligkeit vollumfänglich, danach in dem den definitiven Steuerbetrag überschiessenden Umfang zu Gunsten der Steuerpflichtigen zu verzinsen.
 
-<sup>2</sup> Der Vergütungszins ist vom Tage der Steuerzahlung (Eingangsvaluta) bis zur Rückzahlung zu berechnen. Für Zahlungen vor Eintritt der Fälligkeit wird kein Zins vergütet.
+<sup>2</sup> Der Vergütungszins ist vom Tage der Steuerzahlung (Eingangsvaluta) bis zum Eintritt der Fälligkeit bzw. bis zur Rückzahlung zu berechnen.
 
 <sup>3</sup> Vorbehalten bleibt § 173 Abs. 2 StG.
 
-###### § 23 bb) Verzugszinsen
+###### § 23[^13] bb) Verzugszinsen
 
-<sup>1</sup> Auf Steuern und Nachsteuern wird ab 31. Tag nach Eintritt der Fälligkeit ein Verzugszins erhoben.
+<sup>1</sup> Auf Steuern und Nachsteuern wird ab Eintritt der Fälligkeit ein Verzugszins erhoben.
 
 <sup>2</sup> Die Verzugszinsen werden mit dem Forderungsbetrag oder nach dessen Eingang in Rechnung gestellt.
 
@@ -199,7 +197,7 @@ Steuerguthaben werden, soweit keine Verrechnung möglich ist, rückerstattet.
 
 ###### § 26 6. Steuersicherung – a) Sicherungsarten
 
-<sup>1</sup> Steuerhinterlagen im Sinne von § 197 Abs. 1 StG müssen in bar oder mit Check einer in der Schweiz domizilierten Bank geleistet werden, wobei der Bankcheck spätestens fünf Tage vor Ablauf der Vorlegungsfrist gemäss Art. 1116 Abs. 1 des Schweizerischen Obligationenrechts[^10] der Einreichungsstelle übergeben werden und zu Gunsten des zuständigen Notariats und Grundbuchamtes oder der Finanzverwaltung des Kantons Schwyz ausgestellt sein muss.
+<sup>1</sup> Steuerhinterlagen im Sinne von § 197 Abs. 1 StG müssen in bar oder mit Check einer in der Schweiz domizilierten Bank geleistet werden, wobei der Bankcheck spätestens fünf Tage vor Ablauf der Vorlegungsfrist gemäss Art. 1116 Abs. 1 des Schweizerischen Obligationenrechts[^14] der Einreichungsstelle übergeben werden und zu Gunsten des zuständigen Notariats und Grundbuchamtes oder der Finanzverwaltung des Kantons Schwyz ausgestellt sein muss.
 
 <sup>2</sup> Steuersicherstellungen durch Bankgarantien oder Bankbürgschaften im Sinne von § 197 Abs. 1 StG müssen zu Gunsten der Finanzverwaltung des Kantons Schwyz ausgestellt sein und dürfen gegenüber den Bestimmungen des Schweizerischen Obligationenrechts keine zu Ungunsten des Gläubigers abweichende Formulierungen enthalten.
 
@@ -217,7 +215,7 @@ Steuerguthaben werden, soweit keine Verrechnung möglich ist, rückerstattet.
 
 <sup>2</sup> Bankgarantien und Bankbürgschaften sind unverzüglich der kantonalen Steuerverwaltung weiterzuleiten, welche diese nach Eröffnung der Veranlagungsverfügung an die kantonale Finanzverwaltung übermittelt.
 
-###### § 29[^11] d) Geltendmachung
+###### § 29[^15] d) Geltendmachung
 
 <sup>1</sup> Steuerhinterlagen durch Bankchecks sind unverzüglich nach Erhalt einzulösen.
 
@@ -225,15 +223,15 @@ Steuerguthaben werden, soweit keine Verrechnung möglich ist, rückerstattet.
 
 ###### § 30 1. In-Kraft-Treten und Aufhebung bisherigen Rechts
 
-Diese Verordnung tritt rückwirkend auf den 1. Januar 2001 in Kraft. Sie ersetzt die Verordnung betreffend die Erhebung der Grundstückgewinnsteuer vom 4. November 1997.[^12]
+Diese Verordnung tritt rückwirkend auf den 1. Januar 2001 in Kraft. Sie ersetzt die Verordnung betreffend die Erhebung der Grundstückgewinnsteuer vom 4. November 1997.[^16]
 
 ###### § 31 2. Übergangsbestimmung
 
-<sup>1</sup> Die Verordnung betreffend die Erhebung der Grundstückgewinnsteuer vom 4. November 1997[^13] bleibt anwendbar für Veräusserungen, die vor dem 1. Januar 2001 ins Grundbuch eingetragen wurden. Für Veräusserungen ohne Grundbucheintrag ist das Datum des Übergangs der Verfügungsgewalt oder der Beteiligungsrechte massgebend.
+<sup>1</sup> Die Verordnung betreffend die Erhebung der Grundstückgewinnsteuer vom 4. November 1997[^17] bleibt anwendbar für Veräusserungen, die vor dem 1. Januar 2001 ins Grundbuch eingetragen wurden. Für Veräusserungen ohne Grundbucheintrag ist das Datum des Übergangs der Verfügungsgewalt oder der Beteiligungsrechte massgebend.
 
 <sup>2</sup> Vorbehalten bleiben die §§ 247 bis 249 Abs. 1 StG sowie spezialgesetzliche Regelungen über die Verteilung der Erträge der Grundstückgewinnsteuer.
 
-###### § 31a[^14] 2a. Teilrevision 2006
+###### § 31a[^18] 2a. Teilrevision 2006
 
 Umstrukturierungen und Ersatzbeschaffungen, welche nach dem 28. Februar 2006 vorgenommen werden, richten sich nach neuem Recht. Im Übrigen finden die geänderten Bestimmungen auf Veräusserungen Anwendung, bei welchen der Grundbucheintrag bzw. der Übergang der Verfügungsgewalt oder der Beteiligungsrechte nach dem 31. Dezember 2006 stattfindet.
 
@@ -241,17 +239,21 @@ Umstrukturierungen und Ersatzbeschaffungen, welche nach dem 28. Februar 2006 vor
 
 Diese Verordnung wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 20-97 mit Änderung vom 19. Dezember 2006 (GS 21-109) und vom 10. Dezember 2013 (GS 23-96b).
+[^1]: GS 20-97 mit Änderung vom 19. Dezember 2006 (GS 21-109), vom 10. Dezember 2013 (GS 23-96b) und vom 21. Oktober 2014 (RRB Anpassung von Ausführungsbestimmungen zum Steuergesetz, GS 24-19b).
 [^2]: SRSZ 172.200.
-[^3]: Abs. 1 und 4 in der Fassung vom 19. Dezember 2006.
-[^4]: SR 211.412.11.
-[^5]: Aufgehoben am 19. Dezember 2006.
-[^6]: Abs. 1, 2 und 3 (neu) in der Fassung vom 19. Dezember 2006.
-[^7]: Überschrift in der Fassung vom 19. Dezember 2006.
-[^8]: Neu eingefügt am 19. Dezember 2006.
-[^9]: Überschrift und Abs. 1 in der Fassung vom 19. Dezember 2006.
-[^10]: SR 220.
-[^11]: Abs. 2 in der Fassung vom 10. Dezember 2013.
-[^12]: Abl 1997 1683; Änderungen vom 19. Dezember 2006 am 1. März 2006 (§§ 9, 18a und 19) und am 1. Januar 2007 (restliche Bestimmungen; Abl 2006 2299) und vom 10. Dezember 2013 am 1. Januar 2014 (Abl 2013 2981) in Kraft getreten.
-[^13]: Abl 1997 1683.
-[^14]: Neu eingefügt am 19. Dezember 2006.
+[^3]: Aufgehoben am 21. Oktober 2014.
+[^4]: Abs. 1 und 4 in der Fassung vom 19. Dezember 2006.
+[^5]: SR 211.412.11.
+[^6]: Aufgehoben am 19. Dezember 2006.
+[^7]: Abs. 1, 2 und 3 (neu) in der Fassung vom 19. Dezember 2006.
+[^8]: Überschrift in der Fassung vom 19. Dezember 2006.
+[^9]: Neu eingefügt am 19. Dezember 2006.
+[^10]: Überschrift und Abs. 1 in der Fassung vom 19. Dezember 2006.
+[^11]: Abs. 1 in der Fassung vom 21. Oktober 2014.
+[^12]: Abs. 1 und Abs. 2 in der Fassung vom 21. Oktober 2014.
+[^13]: Abs. 1 in der Fassung vom 21. Oktober 2014.
+[^14]: SR 220.
+[^15]: Abs. 2 in der Fassung vom 10. Dezember 2013.
+[^16]: Abl 1997 1683; Änderungen vom 19. Dezember 2006 am 1. März 2006 (§§ 9, 18a und 19) und am 1. Januar 2007 (restliche Bestimmungen; Abl 2006 2299), vom 10. Dezember 2013 am 1. Januar 2014 (Abl 2013 2981) und vom 21. Oktober 2014 am 1. Januar 2015 (Abl 2014 2452) in Kraft getreten.
+[^17]: Abl 1997 1683.
+[^18]: Neu eingefügt am 19. Dezember 2006.
