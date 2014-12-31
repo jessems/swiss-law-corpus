@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "731.0.11"
 title: "Verordnung betreffend die Feuerpolizei und den Schutz gegen Elementarschäden"
 lang: "de"
-version: "2011-07-01"
-source: "https://www.lexfind.ch/tolv/28941/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/28945/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6115"
 format: "pdf"
 ---
@@ -394,21 +394,25 @@ a) 10 m, wenn die Aussenwände der benachbarten Gebäude brennbar sind;
 b) 7,5 m, wenn eine der Aussenwände brennbar und die andere
 nichtbrennbar ist;
 c) 5 m, wenn beide Aussenwände nichtbrennbar sind.
-3 Bei Einfamilienhäusern gelten jedoch die folgenden Sicherheitsabstände:
-a) 7 m, wenn beide benachbarten Aussenwände eine brennbare äusserste
-Schicht aufweisen;
-b) 6 m, wenn eine Aussenwand eine brennbare, die andere eine nicht
-brennbare äusserste Schicht aufweist;
-c) 4 m, wenn beide Aussenwände eine nicht brennbare äusserste Schicht
-aufweisen.
-
+3
+Die Brandschutzabstände dürfen reduziert werden zwischen
+Einfamilienhäusern, zwischen Bauten geringer Höhe (bis 11 m
+Gesamthöhe) oder zwischen Bauten mittlerer Höhe (bis 30 m Gesamthöhe),
+wenn die Aussenwände – mit Ausnahme von öffenbaren Fenstern und
+Türen – einen Feuerwiderstand von mindestens 30 Minuten aufweisen. Es
+gelten folgende Brandschutzabstände:
+a) 6 m, wenn beide Aussenwände eine brennbare äusserste Schicht
+aufweisen;
+b) 5 m, wenn eine Aussenwand eine brennbare äusserste Schicht aufweist;
 8
 
 Feuerpolizei – V
 
-Art. 22
-
 731.0.11
+
+c) 4 m, wenn beide Aussenwände eine nicht brennbare äusserste Schicht
+aufweisen.
+Art. 22
 
 b) Zur Grundstücksgrenze
 
@@ -419,9 +423,9 @@ Abstand einzuhalten:
 a) 5 m, wenn die betreffende Aussenwand brennbar ist;
 b) 2,5 m, wenn die betreffende Aussenwand nichtbrennbar ist.
 1bis Für Einfamilienhäuser gilt jedoch der folgende Abstand zur
-Grundstückgrenze:
-a) 3,5 m, wenn die betreffende Aussenwand brennbar ist;
-b) 2,0 m, wenn die betreffende Aussenwand nicht brennbar ist.
+Grundstücksgrenze:
+a) 3 m, wenn die betreffende Aussenwand brennbar ist;
+b) 2 m, wenn die betreffende Aussenwand nicht brennbar ist.
 2 Nachbarn können von den gesetzlichen Abständen zur Grundstücksgrenze
 durch schriftliche Vereinbarung abweichen, sofern die Abstände zwischen
 den Gebäuden eingehalten werden.
@@ -455,15 +459,17 @@ es eine Evaluation der Erdbebensicherheit.
 3 Bei neuen Bauten und Anlagen hat die befähigte Person im
 Übereinstimmungsnachweis zu bestätigen, dass das Werk die
 Tragwerksnormen der SIA einhält.
-4 Die Gebäudeversicherung legt in den Richtlinien den Inhalt der zu
-liefernden Dokumente fest.
 9
 
 Feuerpolizei – V
 
-Art. 24
-
 731.0.11
+
+4
+
+Die Gebäudeversicherung legt in den Richtlinien den Inhalt der zu
+liefernden Dokumente fest.
+Art. 24
 
 Brennbare Bedachungen
 
@@ -514,15 +520,16 @@ für ortsfeste Gasheizungen ist nach dem in der Raumplanungs- und
 Baugesetzgebung vorgesehenen Verfahren eine Bewilligung einzuholen.
 2 Das Bewilligungsgesuch ist auf einem speziellen amtlichen Formular
 einzureichen. Es ist mit den nötigen Plänen in vier Exemplaren der
-Gemeindebehörde zuzustellen, die es an die anderen begutachtenden
-Organe weiterleitet.
-3 Die Akten müssen enthalten:
+
 10
 
 Feuerpolizei – V
 
 731.0.11
 
+Gemeindebehörde zuzustellen, die es an die anderen begutachtenden
+Organe weiterleitet.
+3 Die Akten müssen enthalten:
 a) das amtliche Formular, vollständig ausgefüllt und vom Eigentümer oder
 seinem Vertreter sowie vom Ersteller der Heizungsanlage
 unterzeichnet;
@@ -571,20 +578,19 @@ a) Allgemeines
 Beitragsgewährung sind in der Spezialgesetzgebung geregelt.
 2 Für Blitzschutzanlagen und deren Installation besteht nur dann ein
 Anspruch auf die von der Spezialgesetzgebung vorgesehenen Beiträge,
-wenn sie von einem von der Gebäudeversicherung autorisierten Installateur
-ausgeführt werden.
-3 Alle neuen Installationen sind der Gebäudeversicherung zu melden, die
-auch die Kontrolle organisiert und bei allfälligen Mängeln die
-erforderlichen Massnahmen ergreift.
+
 11
 
 Feuerpolizei – V
 
 731.0.11
 
-4
-
-Alle durch Blitzschlag getroffenen Blitzschutzanlagen sind der
+wenn sie von einem von der Gebäudeversicherung autorisierten Installateur
+ausgeführt werden.
+3 Alle neuen Installationen sind der Gebäudeversicherung zu melden, die
+auch die Kontrolle organisiert und bei allfälligen Mängeln die
+erforderlichen Massnahmen ergreift.
+4 Alle durch Blitzschlag getroffenen Blitzschutzanlagen sind der
 Gebäudeversicherung vom Eigentümer innert zehn Tagen zu melden.
 Art. 29
 
@@ -627,27 +633,21 @@ stichprobenweise neue sowie umgebaute, erneuerte und ersetzte
 Installationen auf ihre Konformität mit den kantonalen Vorschriften.
 2 Nicht unter die kantonale Kontrolle fallen:
 a) Schiffshebewerke;
-b) Automobilheber für Reparatur- und Wartungsarbeiten;
-c) Materialförderanlagen und sonstige Vorrichtungen zur Beschickung
-von Maschinen, Behältern und dergleichen.
-
 12
 
 Feuerpolizei – V
 
 731.0.11
 
-3
-
-Unter kantonalen Vorschriften sind die Vorschriften im Bereich der
+b) Automobilheber für Reparatur- und Wartungsarbeiten;
+c) Materialförderanlagen und sonstige Vorrichtungen zur Beschickung
+von Maschinen, Behältern und dergleichen.
+3 Unter kantonalen Vorschriften sind die Vorschriften im Bereich der
 Feuerpolizei und jene zur Regelung der Installation von Geräten zu
 verstehen.
 Art. 31
-
 c) Bewilligungsverfahren
-
 1 Vor Beginn der Arbeiten hat der Installateur dem kantonalen Inspektorat
-
 für elektrische Installationen folgende Unterlagen einzureichen:
 a) die technischen Angaben des Geräts;
 b) die Liste der Vorschriften, Normen oder Spezifikationen, die für das
@@ -686,9 +686,6 @@ nicht mehr entspricht. Er kann alle durch die Umstände gebotenen
 Umbauten oder Reparaturen verlangen.
 2 Bei einem Unfall müssen der Oberamtmann und das kantonale Inspektorat
 für elektrische Installationen so rasch wie möglich benachrichtigt werden.
-3 Das kantonale Inspektorat für elektrische Installationen meldet der
-zuständigen Bundesstelle die bei der kantonalen Kontrolle festgestellten
-Mängel.
 
 13
 
@@ -696,6 +693,11 @@ Feuerpolizei – V
 
 731.0.11
 
+3
+
+Das kantonale Inspektorat für elektrische Installationen meldet der
+zuständigen Bundesstelle die bei der kantonalen Kontrolle festgestellten
+Mängel.
 Art. 33-68ter
 ...
 IV.-IX. KAPITEL (Art. 69 bis 416)
@@ -703,22 +705,15 @@ IV.-IX. KAPITEL (Art. 69 bis 416)
 
 X. KAPITEL
 Elektrische Installationen
-Art. 417
-
-Anwendbares Recht
-
+Art. 417 Anwendbares Recht
 Sämtliche elektrischen Installationen müssen nach den geltenden
 Vorschriften des Bundes, einschliesslich der vom Bund anerkannten
 technischen Vorschriften, und den Werkvorschriften des Stromlieferanten
 erstellt, unterhalten und kontrolliert werden.
 Art. 418-428
 ...
-Art. 429
-
-Vorbeugende Kontrollen
-
+Art. 429 Vorbeugende Kontrollen
 1 Das Inspektorat für elektrische Installationen kann von Amtes wegen oder
-
 auf Antrag jederzeit allein oder in Zusammenarbeit mit dem
 Stromlieferanten Kontrollen zur Vorbeugung von Brandgefahren
 vornehmen. Die Einzelheiten dieser Zusammenarbeit werden in einer
@@ -737,9 +732,6 @@ ihm festgestellten Mängel an.
 2 Bei unmittelbarer Brand-, Explosions- oder Stromschlaggefahr kann es
 von sich aus alle den Umständen entsprechenden dringlichen Massnahmen
 ergreifen und insbesondere die Stromversorgung unterbrechen.
-3 Das Inspektorat für elektrische Installationen erstattet dem Oberamtmann
-Anzeige gegen die Eigentümer, die sich weigern, die gebührend
-festgestellten Mängel zu beheben.
 
 14
 
@@ -747,6 +739,10 @@ Feuerpolizei – V
 
 731.0.11
 
+3 Das Inspektorat für elektrische Installationen erstattet dem Oberamtmann
+
+Anzeige gegen die Eigentümer, die sich weigern, die gebührend
+festgestellten Mängel zu beheben.
 Art. 431-433
 ...
 XI. KAPITEL
@@ -771,12 +767,8 @@ eine Konzession nachsuchen, wird anhand der Prüfungsergebnisse eine
 Rangliste der Anwärter erstellt.
 Art. 435
 …
-Art. 436
-
-b) Fehlen von Konzessionsanwärtern
-
+Art. 436 b) Fehlen von Konzessionsanwärtern
 1 Haben sich keine Anwärter gemeldet, so entscheidet die Sicherheits- und
-
 Justizdirektion auf Stellungnahme der Gebäudeversicherung über die
 vorläufige Übertragung des gesamten oder eines Teils des
 Kaminfegerkreises auf einen oder mehrere Kaminfegermeister, die im
@@ -784,19 +776,19 @@ Besitz einer Konzession sind. Sie berücksichtigt dabei die geografische und
 wirtschaftliche Lage der Betroffenen.
 2 In diesem Fall muss innert eines Jahres eine neue öffentliche
 Ausschreibung stattfinden.
-Art. 436a Berufshaftpflichtversicherung
-Die Versicherungssumme der Berufshaftpflichtversicherung
-mindestens 3 Millionen Franken betragen.
-
-muss
 
 15
 
 Feuerpolizei – V
 
+731.0.11
+
+Art. 436a Berufshaftpflichtversicherung
+Die Versicherungssumme der Berufshaftpflichtversicherung
+mindestens 3 Millionen Franken betragen.
 Art. 437
 
-731.0.11
+muss
 
 Unstimmigkeiten mit dem Kunden
 
@@ -841,9 +833,6 @@ nötig gereinigt werden
 c) Anlagen mit gasförmigen Brennstoffen
 1. Die Anlagen mit atmosphärischem Brenner müssen
 kontrolliert und wenn nötig gereinigt werden
-2. Die Anlagen mit Gebläsebrenner müssen
-kontrolliert und wenn nötig gereinigt werden
-d) Anlagen mit verschiedenen Brennstoffen
 
 Häufigkeit
 
@@ -856,14 +845,16 @@ Häufigkeit
 1 mal
 
 1 mal
-1 mal
-
 16
 
 Feuerpolizei – V
 
 731.0.11
 
+2. Die Anlagen mit Gebläsebrenner müssen
+kontrolliert und wenn nötig gereinigt werden
+1 mal
+d) Anlagen mit verschiedenen Brennstoffen
 Die hiervor vorgesehene Häufigkeit für die Reinigung ist für Anlagen
 mit verschiedenen Brennstoffen sinngemäss anzuwenden. Wenn die
 Fristen aufgrund der Anlage verschieden sind, ist die Aufteilung der
@@ -902,20 +893,20 @@ Im Falle von Unstimmigkeiten entscheidet die Direktion der
 Gebäudeversicherung.
 2 Die Gebäudeversicherung kann auch öftere Reinigungen anordnen, wenn
 dies nötig ist.
+
+17
+
+Feuerpolizei – V
+
 Art. 442
+
+731.0.11
 
 Kaminreinigung in grösseren Zeitabständen
 
 Die Gebäudeversicherung kann für Installationen, die nicht regelmässig
 benützt werden, nach Rücksprache mit dem Kaminfeger Reinigungen in
 grösseren Zeitabständen bewilligen.
-
-17
-
-Feuerpolizei – V
-
-731.0.11
-
 Art. 442a Kontrolle der Rauchkanäle vor der Inbetriebnahme
 1
 Alle Rauchkanäle müssen vor ihrer Inbetriebnahme vom
@@ -923,13 +914,8 @@ Kaminfegermeister kontrolliert werden.
 2 Die der lokalen Feuerkommission übertragenen Kontrollaufgaben für die
 im Bau befindlichen Gebäude bleiben vorbehalten.
 
-Art. 443
-
-Werkzeug
-
-1
-
-Der Kaminfegermeister hat seinen Angestellten das vollständige
+Art. 443 Werkzeug
+1 Der Kaminfegermeister hat seinen Angestellten das vollständige
 Werkzeug zur Verfügung zu stellen; dasselbe hat sich stets in
 einwandfreiem Zustand zu befinden; das Werkzeug ist der Bedeutung des
 Unternehmens anzupassen.
@@ -937,16 +923,12 @@ Unternehmens anzupassen.
 Schweizerischen Kaminfegermeister-Verbandes entsprechen muss,
 jederzeit kontrollieren.
 Art. 444
-…
 
 Mängel
 
-Art. 445
-
-Kaminausbrennungen
-
+…
+Art. 445 Kaminausbrennungen
 1 Ohne Bewilligung der Gebäudeversicherung, die auch die Bedingungen
-
 festlegt, dürfen keine Kamine ausgebrannt werden. Der Kaminfeger, der
 dieser Verpflichtung nicht nachkommt, kann für eventuelle Schäden haftbar
 gemacht werden. Nach Erhalt der Bewilligung hat der Kaminfeger die
@@ -961,36 +943,32 @@ grosser Trockenheit sind Kaminausbrennungen verboten.
 3 Kaminausbrennungen können durch andere von der Gebäudeversicherung
 anerkannte Mittel ersetzt werden.
 Art. 446
-…
 
 Fahrlässigkeit des Kaminfegers
 
+…
+18
+
+Feuerpolizei – V
+
 Art. 447
+
+731.0.11
 
 Feuerschau
 
 Die Ortsfeuerkommission kann sich anlässlich der reglementarischen
 Gebäudekontrollen vom Kreiskaminfeger begleiten lassen; dieser wird von
 der Gemeindekasse entsprechend entschädigt.
-18
-
-Feuerpolizei – V
-
 Art. 448
-
-731.0.11
 
 Untersuchungen
 
 Das Oberamt und die Gebäudeversicherung können den Kreiskaminfeger
 zu Kontrollen von Kamin- und Feuerungsinstallationen sowie zu
 Untersuchungen bei Kaminbränden oder bei Brandfällen beiziehen.
-Art. 449
-
-Rechnungstellung
-
+Art. 449 Rechnungstellung
 1 Die Rechnungen für Kaminfegerarbeiten müssen detailliert ausgefertigt
-
 werden.
 2 Hierfür sind die vom Kaminfeger-Verband des Kantons Freiburg gemäss
 den Weisungen der Gebäudeversicherung vorbereiteten und zur Verfügung
@@ -1006,10 +984,10 @@ Einsprachen
 
 …
 Art. 451
-…
 
 Tarif
 
+…
 XII. KAPITEL
 Brandbekämpfungsdienst
 Art. 452 Organisation
@@ -1020,12 +998,6 @@ Brandbekämpfungsdienst zu organisieren, auszubilden und zu unterhalten.
 der Gemeinde einzugreifen, insbesondere bei Überschwemmungen und
 anderen Katastrophen.
 3…
-Art. 453
-
-Alarm
-a) Kantonale Zentrale
-1 Die Einsatz- und Alarmzentrale der Kantonspolizei empfängt die Alarme
-und mobilisiert die Angehörigen der Feuerwehr.
 
 19
 
@@ -1033,8 +1005,13 @@ Feuerpolizei – V
 
 731.0.11
 
-2 Die Aufgaben der Einsatz- und Alarmzentrale und ihre Vergütung werden
+Art. 453
 
+Alarm
+a) Kantonale Zentrale
+1 Die Einsatz- und Alarmzentrale der Kantonspolizei empfängt die Alarme
+und mobilisiert die Angehörigen der Feuerwehr.
+2 Die Aufgaben der Einsatz- und Alarmzentrale und ihre Vergütung werden
 in einer Vereinbarung zwischen der Gebäudeversicherung und der
 Kantonspolizei festgelegt.
 Art. 454
@@ -1054,12 +1031,8 @@ Telekommunikationsmittel verfügen, über das er von der Einsatz- und
 Alarmzentrale mobilisiert werden kann.
 2 Der Kommandant oder der von ihm bezeichnete Offizier muss jederzeit
 erreichbar sein.
-Art. 455
-
-Organisation des Feuerwehrkorps
-
+Art. 455 Organisation des Feuerwehrkorps
 1 Das Feuerwehrkorps setzt sich zusammen:
-
 a) aus einem Kommandanten;
 b) aus einem Vizekommandanten;
 c) aus der nach Bedarf erforderlichen Anzahl Offiziere, Unteroffiziere und
@@ -1076,22 +1049,23 @@ umfassen.
 3 Die Gebäudeversicherung bestimmt das Nähere in Richtlinien, die im
 Rahmen der Empfehlungen der Feuerwehr Koordination Schweiz erlassen
 werden.
-
 Art. 455b Doppelte Einteilung
 1 Neben seiner Einteilung in das Feuerwehrkorps seiner Wohngemeinde
+
 kann der Feuerwehrangehörige als Freiwilliger in dasjenige seines
 Arbeitsorts eingeteilt werden.
-2 Diese zweite Einteilung bedarf der Zustimmung des Gemeinderats der
-Wohngemeinde.
-3 Die betreffenden Feuerwehrkommandanten regeln die Einzelheiten im
-Rahmen von Richtlinien der Gebäudeversicherung.
 20
+
+731.0.11
 
 Feuerpolizei – V
 
-Art. 456
+2 Diese zweite Einteilung bedarf der Zustimmung des Gemeinderats der
 
-731.0.11
+Wohngemeinde.
+3 Die betreffenden Feuerwehrkommandanten regeln die Einzelheiten im
+Rahmen von Richtlinien der Gebäudeversicherung.
+Art. 456
 
 Kaderbeförderungsbedingungen
 
@@ -1119,7 +1093,10 @@ Art. 457
 Ausnahme
 
 …
-Art. 458 Ernennung des Kommandanten
+Art. 458
+
+Ernennung des Kommandanten
+
 Der Kommandant wird vom Gemeinderat ernannt. Diese Ernennung kann
 nur im Einvernehmen mit dem Oberamtmann und der Gebäudeversicherung
 erfolgen. Der Kommandant wird vom Oberamtmann vereidigt.
@@ -1142,25 +1119,28 @@ in
 seiner
 Gemeinde.
 Er
-hat
-einen
 Brandbekämpfungsplan zu erstellen.
 2 Jeder Brandfall ist unverzüglich dem Oberamt zu melden.
-3 Für Hilfegesuche ausserhalb der Gemeinde finden die von der
-Gebäudeversicherung aufgestellten Alarmvorschriften Anwendung. Diese
-Vorschriften sind bei den vorgesehenen Telephon-Apparaten anzuschlagen.
-4 Erheischt ein Brandfall den Einsatz der benachbarten Orte, so wird das
-Kommando des ganzen Einsatzes vom Kommandanten des Ortes, in dem
-sich der Brandfall befindet, geführt.
+
+hat
+
+einen
+
 21
 
 Feuerpolizei – V
 
 731.0.11
 
-5
+3
 
-Er kann einen andern Kommandanten eines anwesenden Korps zur
+Für Hilfegesuche ausserhalb der Gemeinde finden die von der
+Gebäudeversicherung aufgestellten Alarmvorschriften Anwendung. Diese
+Vorschriften sind bei den vorgesehenen Telephon-Apparaten anzuschlagen.
+4 Erheischt ein Brandfall den Einsatz der benachbarten Orte, so wird das
+Kommando des ganzen Einsatzes vom Kommandanten des Ortes, in dem
+sich der Brandfall befindet, geführt.
+5 Er kann einen andern Kommandanten eines anwesenden Korps zur
 Führung des Einsatzes beiziehen.
 6 Verträge und Abmachungen zwischen Gemeinden für die erste Hilfe
 bleiben vorbehalten.
@@ -1170,8 +1150,12 @@ die Hilfskasse des Schweizerischen Feuerwehrvereins.
 befohlenen Dienstes ereigneten, dem Präsidenten der erwähnten Kasse,
 bzw. der Gebäudeversicherung, wenn es sich um Zivilpersonen handelt,
 welche freiwillig oder nach Aufgebot Hilfe leisteten.
-Art. 461 Polizeidienst
+Art. 461
+
+Polizeidienst
+
 1 Der Polizeidienst trifft die ersten Massnahmen zur Regelung des Verkehrs
+
 bis zum Eintreffen der Gemeinde- oder Kantonspolizei.
 2 Er besorgt den Ordnungsdienst auf dem Brandplatz und verwehrt allen
 fremden Personen den Zutritt.
@@ -1197,13 +1181,6 @@ Bezirkskommissionen,
 die
 der
 Gebäudeversicherung administrativ zugewiesen sind, unterstützt.
-Art. 462b c) Kantonale Kommission
-1
-Die kantonale Ausbildungskommission berät das kantonale
-Feuerwehrinspektorat im Bereich der Ausbildung und nimmt Stellung zu
-Projekten, die mit der Ausbildung zusammenhängen. Sie beteiligt sich
-durch ihre Fachkommission an der Erarbeitung und Umsetzung von
-Konzepten, Weisungen und Programmen im Bereich der Ausbildung.
 
 22
 
@@ -1211,17 +1188,18 @@ Feuerpolizei – V
 
 731.0.11
 
+Art. 462b c) Kantonale Kommission
+1
+Die kantonale Ausbildungskommission berät das kantonale
+Feuerwehrinspektorat im Bereich der Ausbildung und nimmt Stellung zu
+Projekten, die mit der Ausbildung zusammenhängen. Sie beteiligt sich
+durch ihre Fachkommission an der Erarbeitung und Umsetzung von
+Konzepten, Weisungen und Programmen im Bereich der Ausbildung.
 2 Der Kommission gehören an:
-
-a)
-b)
-c)
-d)
-
-der kantonale Feuerwehrinspektor als Präsident;
-der stellvertretende kantonale Feuerwehrinspektor als Vizepräsident;
-die Präsidenten der Bezirkskommissionen;
-zwei Kommandanten von Feuerwehrkorps, die von den
+a) der kantonale Feuerwehrinspektor als Präsident;
+b) der stellvertretende kantonale Feuerwehrinspektor als Vizepräsident;
+c) die Präsidenten der Bezirkskommissionen;
+d) zwei Kommandanten von Feuerwehrkorps, die von den
 Feuerwehrkommandanten bezeichnet werden;
 e) zwei
 Kommandanten
@@ -1238,6 +1216,7 @@ der stellvertretende kantonale Feuerwehrinspektor als Präsident und vier
 Ausbildungsspezialisten, die von der Kommission bezeichnet werden.
 4 Die Amtsdauer der Mitglieder der Kommission und der Fachkommission
 beträgt vier Jahre.
+
 Art. 462c d) Bezirkskommissionen
 1 In jedem Bezirk besteht eine Ausbildungskommission, die bei der
 Umsetzung der Aufgaben des kantonalen Feuerwehrinspektorates mitwirkt.
@@ -1250,26 +1229,28 @@ nach Anhören des Oberamtmannes vom kantonalen Feuerwehrinspektor
 bezeichnet wird.
 3 Die Bezirkskommission erstattet dem Feuerwehrinspektorat Bericht. Sie
 unterrichtet den Oberamtmann über ihre Tätigkeit und ihre Feststellungen.
+
 Art. 463
 
 Obligatorische Übungen
 
 1 In jedem Korps werden jährlich mindestens drei Übungen organisiert.
+
+23
+
+Feuerpolizei – V
+
+731.0.11
+
 2 Zudem werden besondere Übungen für die Kader, die Atemgeräteträger
+
 und die Spezialisten organisiert.
 3 Zu diesen vom Kommandanten angeordneten Übungen kommt eine
 jährliche Einsatzübung ohne Vorankündigung, die von der
 Bezirkskommission angeordnet wird. Auf die Anordnung einer solchen
 Übung kann verzichtet werden, wenn ein Korps im Verlauf des Jahres
 bereits für einen Schadenfall zum Einsatz gekommen ist.
-
-23
-
-Feuerpolizei – V
-
 Art. 464
-
-731.0.11
 
 Obligatorische Kurse und Übungen
 
@@ -1284,59 +1265,55 @@ Feuerwehrkorps von privaten Unternehmen
 teilzunehmen.
 2 Die Feuerwehrkorps von privaten Unternehmen sind verpflichtet, jährlich
 mindestens eine Übung mit der Ortsfeuerwehr durchzuführen.
-Art. 466
-
-Gemeindeverbände
-
+Art. 466 Gemeindeverbände
 Die Gemeinden, welche einen gemeinsamen Brandbekämpfungsdienst
 organisieren, haben eine Vereinbarung gemäss Artikel 108 des Gesetzes
 über die Gemeinden zu treffen. Sie erstellen im übrigen ein Reglement, das
 dem Oberamtmann zur Genehmigung zu unterbreiten ist; dieser holt die
 Stellungnahme der Gebäudeversicherung ein.
-Art. 467
-
-Stützpunkte
-
+Art. 467 Stützpunkte
 Organisation, Ausrüstung, Ausbildung, Einsatz und Kostenverteilung der
 Stützpunkte sind in einem speziellen Reglement festgelegt.
-Art. 468
-
-Ausrüstung der Feuerwehrmänner
-
+Art. 468 Ausrüstung der Feuerwehrmänner
 1 Jeder Angehörige der Feuerwehr wird mit einem Schutzanzug ausgerüstet,
-
 der seine Sicherheit und einen ausreichenden Komfort gewährleistet.
 2 Die Gebäudeversicherung legt in Richtlinien die entsprechenden
 Anforderungen fest.
+Art. 469
 
-Art. 469 Material
+Material
+
 1 Jedes Korps muss mit Fahrzeugen, Geräten und Material ausgerüstet sein,
+
 die von der Gebäudeversicherung als genügend erachtet werden.
 2 Die Feuerbekämpfungsmittel einer Gemeinde sollen deren Grösse und
 den vorhandenen Brandrisiken entsprechen.
-3 Das gesamte Korpsmaterial ist regelmässig zu kontrollieren und instand
-zu halten; der hiefür verantwortliche Feuerwehrmann ist vom
-Kommandanten zu bezeichnen.
-4 Ein nachgeführtes Materialverzeichnis ist im Lokal anzuschlagen.
-Art. 470 Räume
-1 Räume und Schuppen dürfen nur zum Einstellen des Feuerwehrmaterials
-verwendet werden.
+
 24
 
 Feuerpolizei – V
 
 731.0.11
 
-2
+3 Das gesamte Korpsmaterial ist regelmässig zu kontrollieren und instand
 
-Standort und Ausbau der Räume müssen den Vorschriften der
+zu halten; der hiefür verantwortliche Feuerwehrmann ist
+Kommandanten zu bezeichnen.
+4 Ein nachgeführtes Materialverzeichnis ist im Lokal anzuschlagen.
+Art. 470
+
+vom
+
+Räume
+
+1 Räume und Schuppen dürfen nur zum Einstellen des Feuerwehrmaterials
+
+verwendet werden.
+2 Standort und Ausbau der Räume müssen den Vorschriften der
 Gebäudeversicherung entsprechen.
-Art. 471
 
-Wasserreserven
-
+Art. 471 Wasserreserven
 1 In jeder Gemeinde sind genügend Wasserreserven und Wasserbezugsorte
-
 bereitzustellen, welche der Grösse der Gemeinde und den Brandrisiken
 entsprechen.
 2 Der Gemeinderat ist hiefür und für das richtige Funktionieren der
@@ -1364,6 +1341,13 @@ davon Kenntnis und übermittelt ihn, gegebenenfalls mit seinen Weisungen,
 der Gemeindebehörde; die Gebäudeversicherung erhält eine Kopie.
 5 Die Gebäudeversicherung bestimmt die Häufigkeit der Inspektionen und
 kann sie eingehender regeln.
+
+25
+
+Feuerpolizei – V
+
+731.0.11
+
 Art. 472b Richtlinien der Gebäudeversicherung
 1 Die Gebäudeversicherung kann die Anwendung von Normen, Richtlinien
 und Empfehlungen der Feuerwehr Koordination Schweiz über operative
@@ -1371,12 +1355,6 @@ und technische Fragen vorschreiben.
 2 Sie kann in den vom Gesetz oder von der Verordnung vorgesehenen
 Fällen Richtlinien erlassen.
 3 Sie hört vorgängig die Gemeinden und die Oberamtmänner an.
-
-25
-
-Feuerpolizei – V
-
-731.0.11
 
 XIII. KAPITEL
 Schluss- und Übergangsbestimmungen
@@ -1403,15 +1381,6 @@ Betrieb von Ölfeuerungsanlagen und die Lagerung zugehöriger
 Heizöle;
 – Verordnung vom 29. Dezember 1959 betreffend den Schutz gegen
 Brand- und Elementarschäden bei Hochhäusern;
-– Beschluss vom 30. Dezember 1960 zur Änderung und Ergänzung der
-Verordnung vom 29. Dezember 1959 betreffend den Schutz gegen
-Brand- und Elementarschäden bei Hochhäusern;
-– Verordnung vom 3. November 1936 betreffend die Installation von
-Gasapparaten;
-– Verordnung vom 12. April 1929 betreffend die Kontrolle über die
-elektrischen Hausinstallationen;
-– Beschluss vom 3. September 1938 zur Änderung der Verordnung vom
-8. August 1936 betreffend Blitzableiteranlagen;
 
 26
 
@@ -1420,6 +1389,11 @@ elektrischen Hausinstallationen;
 Feuerpolizei – V
 
 –
+
+–
+–
+–
+–
 –
 –
 –
@@ -1427,6 +1401,15 @@ Feuerpolizei – V
 
 –
 
+Beschluss vom 30. Dezember 1960 zur Änderung und Ergänzung der
+Verordnung vom 29. Dezember 1959 betreffend den Schutz gegen
+Brand- und Elementarschäden bei Hochhäusern;
+Verordnung vom 3. November 1936 betreffend die Installation von
+Gasapparaten;
+Verordnung vom 12. April 1929 betreffend die Kontrolle über die
+elektrischen Hausinstallationen;
+Beschluss vom 3. September 1938 zur Änderung der Verordnung vom
+8. August 1936 betreffend Blitzableiteranlagen;
 Verordnung vom 12. April 1938 betreffend Personen- und
 Warenaufzüge;
 Beschluss vom 30. Juni 1953 bezüglich der Kantonalen Dienststelle für
@@ -1462,49 +1445,36 @@ Vereinigung
 Kantonaler
 Feuerversicherungen, einschliesslich der Normen, auf die sie Bezug
 nehmen
-1. Brandschutznorm
-(einschliesslich
-der
-entsprechenden
-Erläuterungen), Ausgabe 2003
-2. Brandschutzrichtlinien
-(einschliesslich
-der
-entsprechenden
-Erläuterungen):
-2.1. Brandverhütung – Sicherheit in Betrieben und auf Baustellen,
-Ausgabe 2003
-2.2. Baustoffe und Bauteile (Klassierung), Ausgabe 2003
-2.3. Verwendung brennbarer Baustoffe, Ausgabe 2003
-2.4. Tragwerke, Ausgabe 2003
+1. Brandschutznorm, Ausgabe 2015:
 27
 
 Feuerpolizei – V
 
 731.0.11
 
-2.5.
-2.6.
-2.7.
-
-Schutzabstände – Brandabschnitte, Ausgabe 2003
-Flucht- und Rettungswege, Ausgabe 2003
-Kennzeichnung von Fluchtwegen, Sicherheitsbeleuchtung,
-Sicherheitsstromversorgung, Ausgabe 2003
-2.8. Löscheinrichtungen, Ausgabe 2003
-2.9. Sprinkleranlagen, Ausgabe 2003
-2.10. Brandmeldeanlagen, Ausgabe 2003
-2.11. Gasmeldeanlagen, Ausgabe 2003
-2.12. Rauch- und Wärmeabzugsanlagen, Ausgabe 2003
-2.13. Blitzschutzanlagen, Ausgabe 2003
-2.14. Aufzugsanlagen, Ausgabe 2003
-2.15. Wärmetechnische Anlagen, Ausgabe 2003
-2.16. Lufttechnische Anlagen, Ausgabe 2003
-2.17. Gefährliche Stoffe, Ausgabe 2003
-2.18. Brennbare Flüssigkeiten, Ausgabe 2003
-2.19. Zulassungs- und Zertifizierungsverfahren
-2.20. Verzeichnis «Begriffe», Ausgabe 2003
-2.21. Verzeichnis «Weitere Bestimmungen», Ausgabe 2003
+01–15 Norm
+2. Brandschutzrichtlinien, Ausgabe 2015 (einschliesslich der
+entsprechenden Erläuterungen):
+10–15 Begriffe und Definitionen
+11–15 Qualitätssicherung im Brandschutz
+12–15 Brandverhütung und organisatorischer Brandschutz
+13–15 Baustoffe und Bauteile
+14–15 Verwendung von Baustoffen
+15–15 Brandschutzabstände, Tragwerke, Brandabschnitte
+16–15 Flucht- und Rettungswege
+17–15 Kennzeichnung von Fluchtwegen, Sicherheitsbeleuchtung,
+Sicherheitsstromversorgung
+18–15 Löscheinrichtungen
+19–15 Sprinkleranlagen
+20–15 Brandmeldeanlagen
+21–15 Rauch- und Wärmeabzugsanlagen
+22–15 Blitzschutzsysteme
+23–15 Beförderungsanlagen
+24–15 Wärmetechnische Anlagen
+25–15 Lufttechnische Anlagen
+26–15 Gefährliche Stoffe
+27–15 Nachweisverfahren im Brandschutz
+28–15 Anerkennungsverfahren
 B. Technische Normen, Richtlinien und Leitsätze anderer
 Institutionen (nicht abschliessend)
 1. Schweizer Norm des Schweizerischen Ingenieur- und ArchitektenVereins, Aufzüge für die Förderung von Personen und Gütern. SIA
@@ -1513,11 +1483,6 @@ Institutionen (nicht abschliessend)
 elektrohydraulischem Antrieb. SIA 370/11, Ausgabe 1990.
 3. Wegleitung für die Anwendung der Norm SIA 370/10 (1979)
 «Aufzüge»: SIA 370/101, Ausgabe 1985.
-4. Schweizer Norm des Schweizerischen Ingenieur- und ArchitektenVereins, Kleingüteraufzüge mit elektromechanischem Antrieb. SIA
-370/20, Ausgabe 1990.
-5. Sicherheitsregeln für die Konstruktion und den Einbau von Aufzügen –
-Teil 3: Elektrisch und hydraulisch betriebene Kleingüteraufzüge: NF
-EN 81-3, Ausgabe März 2001.
 
 28
 
@@ -1525,6 +1490,11 @@ Feuerpolizei – V
 
 731.0.11
 
+4. Schweizer Norm des Schweizerischen Ingenieur- und ArchitektenVereins, Kleingüteraufzüge mit elektromechanischem Antrieb. SIA
+370/20, Ausgabe 1990.
+5. Sicherheitsregeln für die Konstruktion und den Einbau von Aufzügen –
+Teil 3: Elektrisch und hydraulisch betriebene Kleingüteraufzüge: NF
+EN 81-3, Ausgabe März 2001.
 6. Aufzüge für die Förderung von Gütern mit manuellem Beladen und
 Entladen (Verbot des Mitfahrens): SIA V 370/23, Ausgabe 1994.
 7. Schweizer Norm des Schweizerischen Ingenieur- und ArchitektenVereins, Fahrtreppen und Fahrsteige. SIA 370/12, Ausgabe 1987.
@@ -1571,13 +1541,14 @@ von
 Gasheizungsinstallationen, Ausgabe 1989.
 18. Normen des Schweizerischen Ingenieur- und Architektenvereins,
 Tragwerke: SIA 260 bis 267, Ausgabe 2003.
-Diese Texte können bei den Sekretariaten der betreffenden Institutionen
-bezogen oder eingesehen werden.
 
 29
 
 Feuerpolizei – V
 
 731.0.11
+
+Diese Texte können bei den Sekretariaten der betreffenden Institutionen
+bezogen oder eingesehen werden.
 
 30
