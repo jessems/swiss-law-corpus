@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "461.110"
 title: "Regolamento della legge sullo sport e l’attività fisica"
 lang: "it"
-version: "2014-05-01"
-source: "https://www.lexfind.ch/tolv/131365/it"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/131367/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23369"
 format: "pdf"
 ---
@@ -67,9 +67,10 @@ Capitolo quinto
 Gioventù e sport
 Organizzazione e competenze
 
-1L’Ufficio Gioventù e Sport organizza il programma Gioventù e Sport in Ticino e ad
+1L’Ufficio dello sport organizza il programma Gioventù e Sport in Ticino e ad esso sono
 Art. 7
-esso sono attribuiti i compiti di applicazione della legislazione federale in materia.
+1
+attribuiti i compiti di applicazione della legislazione federale in materia.
 2All’Ufficio sono assegnate le necessarie risorse umane e le infrastrutture logistiche e didattiche
 per la realizzazione del programma di formazione e aggiornamento dei quadri e di promozione
 sportiva per i giovani.
@@ -107,7 +108,8 @@ Autorità competente per l’autorizzazione
 1Le autorizzazioni previste dalla legge federale concernente l’attività di guida alpina e
 Art. 10
 l’offerta di altre attività a rischio del 17 dicembre 2010 e dalle relative disposizioni esecutive sono
-rilasciate, sospese e/o revocate dall’Ufficio Gioventù e Sport.
+2
+rilasciate, sospese e/o revocate dall’Ufficio dello sport.
 2Le tasse sono quelle massime previste dalle norme federali.
 3I controlli sulle attività sottoposte ad autorizzazione sono di competenza della Polizia cantonale.
 Limitazione di accesso alle zone a valle
@@ -118,16 +120,24 @@ fiumi a valle degli impianti idroelettrici tra le 22.00 e le 09.00.
 2Il proprietario dell’impianto idroelettrico può emanare un divieto di effettuare attività lungo l’alveo
 del fiume a valle dell’impianto quando sono previsti spurghi. Il divieto deve essere emanato per il
 tempo in cui vi è pericolo.
-3L’avviso di divieto di cui al cpv. 2 è preliminarmente comunicato all’Ufficio Gioventù e Sport, deve
+3L’avviso di divieto di cui al cpv. 2 è preliminarmente comunicato all’Ufficio dello sport, deve
 essere preceduto da adeguate pubblicazioni tramite i media e accompagnato da adeguate
+3
 affissioni in loco.
 Capitolo ottavo
 Disposizioni finali
+1
+
+Cpv. modificato dal R 14.10.2014; in vigore dal 1.1.2015 - BU 2014, 473.
+Cpv. modificato dal R 14.10.2014; in vigore dal 1.1.2015 - BU 2014, 473.
+3
+Cpv. modificato dal R 14.10.2014; in vigore dal 1.1.2015 - BU 2014, 473.
+2
+
 Abrogazione
 Art. 12
 Il regolamento sulle limitazioni di accesso alle zone a valle di impianti idroelettrici per
 motivi di sicurezza del 7 settembre 2011 è abrogato.
-
 Entrata in vigore
 Art. 13
 Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti
