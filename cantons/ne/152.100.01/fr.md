@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.100.01"
 title: "Règlement d'organisation du Département de la justice, de la sécurité et de la culture"
 lang: "fr"
-version: "2013-11-13"
-source: "https://www.lexfind.ch/tolv/56309/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/56315/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10597"
 format: "pdf"
 ---
@@ -17,6 +17,10 @@ novembre
 Règlement
 d'organisation du Département de la justice, de la sécurité
 et de la culture (RO-DJSC)
+
+Etat au
+er
+1 janvier 2015
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale
@@ -42,7 +46,7 @@ Il assume également les relations avec les autorités judiciaires.
 
 Organisation
 
-Art. 2
+Art. 23)
 
 1
 
@@ -54,7 +58,7 @@ Il comprend les services suivants:
 
 a) le service de la justice;
 b) le service pénitentiaire;
-c) le service de probation;
+c) abrogée;
 d) le service des institutions pour adultes et mineurs;
 e) le service des poursuites et faillites;
 f) la police neuchâteloise;
@@ -69,8 +73,6 @@ Il est chargé des relations avec les entités suivantes:
 
 a) Etablissement cantonal de prévention et d'assurance des dommages dus à
 l'incendie et aux éléments naturels (ECAP);
-b) Caisse de pensions de la fonction publique du canton de Neuchâtel
-(Prévoyance.ne).
 o
 
 FO 2013 N 46
@@ -78,10 +80,15 @@ FO 2013 N 46
 RSN 152.100
 2)
 RSN 152.100.0
+3)
+er
+Teneur selon A du 26 novembre 2014 (FO 2014 N° 48) avec effet au 1 janvier 2015
 
 1
 
 152.100.01
+b) Caisse de pensions de la fonction publique du canton de Neuchâtel
+(Prévoyance.ne).
 Rencontre des
 services
 
@@ -141,49 +148,33 @@ Il appuie les autorités judiciaires dans la communication des décisions en
 matière de:
 a) casier judiciaire;
 b) effacement des profils d'ADN.
-
 2
 
 152.100.01
 Service
 pénitentiaire
 
-Art. 7
+Art. 74)
 
 1
 
 Le service pénitentiaire a pour tâches:
 
-a) de mettre en œuvre la politique pénitentiaire cantonale en collaboration
-avec les autorités judiciaires et administratives compétentes fédérales,
-concordataires et cantonales, et les services concernés de l'administration
-cantonale;
-b) d'assurer l'exécution de la détention avant jugement (détention préventive)
-des personnes prévenues adultes prononcées par les magistrats
-neuchâtelois, ainsi que sur délégation des autorités concordataires, nonconcordataires ou fédérales;
-c) d'assurer l'application et l'exécution des peines et mesures privatives de
-liberté des personnes adultes à l'exception des mesures selon l'article 60
-CPS, prononcées par les autorités judiciaires neuchâteloises, ainsi que sur
-délégation des autorités concordataires, non-concordataires ou fédérales;
-d) d'administrer les établissements de détention cantonaux.
+a) de mettre en œuvre la politique pénitentiaire cantonale et d'administrer les
+établissements de détention cantonaux;
+b) d'être, dans le domaine de l'exécution des peines et mesures, l'"autorité
+compétente" ou l'"autorité d'exécution" selon le droit fédéral, sauf disposition
+contraire du droit fédéral ou cantonal;
+c) d'assurer l'exécution de la détention provisoire, de la détention pour des
+motifs de sûreté et des peines et des mesures privatives de liberté
+prononcées à l'encontre des personnes adultes;
+d) d'accomplir les tâches prévues par le code pénal suisse dans le cadre de la
+probation et de l'assistance sociale.
 2
 
 Il assume le secrétariat de la commission de dangerosité.
 
-Service de
-probation
-
-Art. 8 Le service de probation exerce, en matière de probation, toutes les
-tâches prévues par le droit fédéral et le droit cantonal, en particulier:
-a) il garantit l'exécution de l'assistance de probation et le contrôle des règles
-de conduite ordonnées par une autorité judiciaire ou administrative;
-b) il assure, par une assistance continue, l'encadrement psychosocial des
-personnes inscrites dans un processus pénal, prévenues, détenues,
-libérées sous mandat dans le but de favoriser leur intégration sociale;
-c) il veille à prévenir la commission de nouvelles infractions par les personnes
-prises en charge;
-d) il assure l'exécution des mesures ambulatoires prévues par l'article 63 CP.
-
+Art. 85)
 Service des
 institutions pour
 adultes et mineurs
@@ -221,12 +212,9 @@ les conséquences administratives, civiles ou pénales en découlant.
 
 Il exerce pour le compte de l'autorité compétente la surveillance pratique de
 l'office des poursuites et de l'office des faillites.
-3
-
-152.100.01
 4
 
-Son organisation fait l'objet d'un arrêté spécial3).
+Son organisation fait l'objet d'un arrêté spécial6).
 
 Police
 neuchâteloise
@@ -235,8 +223,25 @@ Art. 11 1La police neuchâteloise est placée sous l'autorité du chef du
 département.
 2
 
-Elle est régie par la loi sur la police neuchâteloise (LPol), du 20 février 20074),
+Elle est régie par la loi sur la police neuchâteloise (LPol), du 20 février 20077),
 et ses dispositions d'application.
+
+4)
+5)
+6)
+7)
+
+er
+
+Teneur selon A du 26 novembre 2014 (FO 2014 N° 48) avec effet au 1 janvier 2015
+er
+Abrogé par A du 26 novembre 2014 (FO 2014 N° 48) avec effet au 1 janvier 2015
+RSN 261.10
+RSN 561.1
+
+3
+
+152.100.01
 Service de la
 sécurité civile et
 militaire
@@ -247,10 +252,10 @@ la population
 Art. 12 1Le service de la sécurité civile et militaire est l'organe d'exécution
 cantonal chargé des tâches découlant de:
 a) la loi fédérale sur la protection de la population et sur la protection civile, du
-4 octobre 20025), et de ses dispositions d'application fédérales et
+4 octobre 20028), et de ses dispositions d'application fédérales et
 cantonales;
 b) la loi sur la prévention et la défense contre les incendies et les éléments
-naturels, ainsi que les secours (LPDIENS), du 27 juin 20126), et de ses
+naturels, ainsi que les secours (LPDIENS), du 27 juin 20129), et de ses
 dispositions d'application, sur délégation du Conseil d'Etat qui exerce la
 haute surveillance.
 2
@@ -278,9 +283,9 @@ Art. 13
 Le service est l'organe d'exécution cantonal des tâches découlant de:
 
 a) la loi fédérale sur l'armée et l'administration militaire (LAAM), du 3 février
-19957);
+199510);
 b) la loi fédérale sur la taxe d'exemption de l'obligation de servir (LTEO), du 12
-juin 19598), et de ses dispositions d'application fédérales et cantonales.
+juin 195911), et de ses dispositions d'application fédérales et cantonales.
 2
 
 Il exécute les tâches militaires administratives et logistiques déléguées au
@@ -300,23 +305,6 @@ en vigueur.
 
 Il gère le Musée militaire et les toiles peintes de Colombier.
 
-3)
-4)
-5)
-6)
-7)
-8)
-
-4
-
-RSN 261.10
-RSN 561.1
-RS 520.1
-RSN 861.10
-RS 510.10
-RS 661
-
-152.100.01
 Service de la
 culture
 
@@ -335,6 +323,20 @@ c) la médiation auprès du public.
 
 Il administre le fonds pour l'encouragement des activités culturelles et
 artistiques et le fonds d'encouragement de la culture cinématographique.
+
+8)
+
+RS 520.1
+RSN 861.10
+10)
+RS 510.10
+11)
+RS 661
+9)
+
+4
+
+152.100.01
 Service des sports
 
 Art. 16 Le service des sports a pour champ d’activité:
@@ -394,12 +396,10 @@ législation neuchâteloise.
 5
 
 Il gère la bibliothèque juridique de l'Etat.
-5
 
-152.100.01
 6
 
-Son organisation fait l'objet d'un arrêté)9.
+Son organisation fait l'objet d'un arrêté12).
 
 Section 4: Dispositions finales
 Dispositions
@@ -408,6 +408,13 @@ particulières
 Art. 19 Le département peut arrêter des dispositions particulières concernant
 les tâches et l'organisation interne des services.
 
+12)
+
+RSN 152.107.10
+
+5
+
+152.100.01
 Entrée en vigueur
 et publication
 
@@ -417,12 +424,8 @@ Art. 20
 
 2Il sera publié
 
-dans la Feuille officielle et inséré au Recueil de la législation
-
 neuchâteloise.
-
-9)
 
 6
 
-RSN 152.107.10
+dans la Feuille officielle et inséré au Recueil de la législation
