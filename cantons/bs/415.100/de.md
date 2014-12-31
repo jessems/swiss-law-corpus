@@ -1,173 +1,211 @@
 ---
 jurisdiction: "BS"
 number: "415.100"
-title: "Gesetz betreffend kantonale Jugendhilfe"
+title: "Gesetz betreffend Förder- und Hilfeleistungen für Kinder und Jugendliche"
 lang: "de"
-version: "1998-06-26"
-source: "https://www.lexfind.ch/tolv/13555/de"
+version: "2015-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/415.100/versions/3254/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3282"
-format: "pdf"
+format: "lexwork"
 ---
 
-Jugendhilfe: G
-
 415.100
 
-Gesetz betreffend kantonale Jugendhilfe
-Vom 17. Oktober 1984
-Der Grosse Rat des Kantons Basel-Stadt erlässt, auf den Antrag seiner Kommission, folgendes Gesetz:
+Gesetz betreffend Förder- und Hilfeleistungen für Kinder und Jugendliche
 
-i. grundsätzliche bestimmungen
-Zweck
-§ 1. Die kantonale Jugendhilfe dient der Förderung von Jugendlichen bei der Entfaltung ihrer Persönlichkeit, soweit diese Aufgabe
-nicht vom Inhaber der elterlichen Gewalt und von der Schule wahrzunehmen ist.
-Definitionen
-§ 2. Die kantonale Jugendhilfe umfasst die Organe der staatlichen Jugendhilfe und die Träger der nichtstaatlichen Jugendhilfe.
-2
-Als Jugendliche im Sinne dieses Gesetzes gelten alle unmündigen
-Personen.
-3
-Erziehungsträger im Sinne dieses Gesetzes sind die Inhaber der elterlichen Sorge1) und die Schule.
-Nichtstaatliche Jugendhilfe
-§ 3. Im Rahmen dieses Gesetzes wird die Tätigkeit der nichtstaatlichen Träger als wichtiger Bereich der Jugendhilfe unterstützt und die
-Zusammenarbeit der staatlichen und nichtstaatlichen Stellen gefördert.
-Weiterführen der Hilfeleistung nach Erreichen der Mündigkeit
-§ 4. Jugendlichen, denen aufgrund dieses Gesetzes im Zeitpunkt des
-Erreichens der Mündigkeit Hilfe gewährt wird, kann diese bis zur Vollendung des 25. Altersjahres weiterhin gewährt werden, sofern ein Abbruch der Hilfeleistung nicht verantwortet werden kann.
+(Kinder- und Jugendgesetz, KJG)
 
-1)
+Vom 10. Dezember 2014 (Stand 1. Januar 2015)
 
-§ 2 Abs. 3: Begriff «elterliche Gewalt» ersetzt durch «elterliche Sorge» anlässlich der Änderung des ZGB vom 26. 6. 1998 (neues Scheidungsrecht).
+Der Grosse Rat des Kantons Basel-Stadt,
 
-1
-1. 10. 2005 71
+gestützt auf das Übereinkommen über die Rechte des Kindes vom 20. November 1989[^1] sowie auf § 11 Abs. 1 lit. f und § 17 der Verfassung des Kantons Basel-Stadt vom 23. März 2005[^2], nach Einsichtnahme in den Ratschlag des Regierungsrates Nr. 14.0743.01 vom 24. Juni 2014 sowie in den Bericht der Bildungs- und Kulturkommission Nr. 14.0743.02 vom 20. Oktober 2014,
 
-415.100
+beschliesst:
 
-Jugendhilfe / Schulfürsorge
+# I. Allgemeine Bestimmungen
 
-Gewährleistung der Rechte der Erziehungsträger
-§ 5. Die gesetzlichen Rechte und Pflichten der Erziehungsträger werden durch dieses Gesetz nicht berührt.
-2
-Die vom Inhaber der elterlichen Gewalt zu bestimmende Grundrichtung der Erziehung eines Jugendlichen ist für die Organe der staatlichen Jugendhilfe massgeblich, soweit dadurch die Förderung eines Jugendlichen bei der Entfaltung seiner Persönlichkeit nicht beeinträchtigt wird.
-Zusammenarbeit mit den Erziehungsträgern und Jugendlichen
-§ 6. Die Organe der staatlichen Jugendhilfe arbeiten bei der Erfüllung ihrer Aufgaben mit den Erziehungsträgern zusammen und beziehen die urteilsfähigen Jugendlichen in altersgerechter Weise ein.
-Formen kantonaler Jugendhilfe
-§ 7. Die kantonale Jugendhilfe erfüllt ihre Aufgaben durch die Jugendpflege sowie durch Hilfe für Jugendliche in besonderen Lebenslagen.
+###### § 1 Zweck und Gegenstand
 
-ii. jugendpflege
-Prophylaxe
-§ 8. Die kantonale Jugendhilfe fördert Bestrebungen, die geeignet
-sind, Jugendliche vor Schäden zu schützen.
-Schutz der Jugendlichen
-§ 9. Die Organe der staatlichen Jugendhilfe sind gehalten, bei den zuständigen Behörden Vorkehrungen anzuregen, die zum Schutz der Jugendlichen erforderlich sind.
-Lehrlings- und Arbeitsschutz
-§ 10. Die Organe der staatlichen Jugendhilfe haben bei der Lösung
-von Problemen des Lehrlings- und des Jugendarbeitsschutzes mitzuwirken.
-Planung
-§ 11. Die Organe der staatlichen Jugendhilfe sind bei der Planung
-staatlicher Vorhaben, durch welche die Lebens- und Umweltbedingungen der Jugendlichen betroffen werden, von Anfang an beizuziehen.
+<sup>1</sup> Dieses Gesetz bezweckt die Förderung und den Schutz von Kindern, Jugendlichen und jungen Erwachsenen mit Wohnsitz oder Aufenthalt im Kanton Basel-Stadt durch
 
-2
+- a) die Sicherstellung von Leistungen,
+- b) die Finanzierung dieser Leistungen und
+- c) die Regelung der Organisation und Zuständigkeiten.
 
-Jugendhilfe: G
+<sup>2</sup> Vorbehalten bleiben die bundesrechtlichen und kantonalen Bestimmungen zum zivilrechtlichen Kindesschutz.
 
-415.100
+###### § 2 Begriffe
 
-Freizeiteinrichtungen
-§ 12. Die kantonale Jugendhilfe fördert Freizeiteinrichtungen für Jugendliche.
-Kultureller Bereich
-§ 13. Die kantonale Jugendhilfe fördert Einrichtungen und Aktivitäten, welche der Bildung der Jugendlichen dienen.
-Bildung in Erziehungsfragen
-§ 14. Die kantonale Jugendhilfe fördert die Bildung der Erwachsenen in Erziehungsfragen.
-2
-Sie leistet Erziehungshilfe durch Unterstützung und Beratung der
-Erziehungsträger.
-Information
-§ 15. Die Organe der staatlichen Jugendhilfe informieren die Öffentlichkeit über ihre Ziele und Möglichkeiten.
+<sup>1</sup> Im Sinne dieses Gesetzes
 
-iii. hilfe für jugendliche in besonderen lebenslagen
-Voraussetzungen
-§ 16. Hilfe in besonderen Lebenslagen erhalten diejenigen Jugendlichen, deren Persönlichkeitsentfaltung gefährdet oder beeinträchtigt ist
-und von den Erziehungsträgern nicht rechtzeitig gewährleistet werden
-kann.
-Grundlagen
-§ 17. Hilfe in besonderen Lebenslagen wird gewährt durch:
-a) Hilfe beruhend auf dem Grundsatz der Freiwilligkeit;
-b) Hilfe beruhend auf behördlichen Verfügungen.
-Offizialmaxime
-§ 18. Die Hilfe für Jugendliche in besonderen Lebenslagen erfolgt
-durch die Organe der staatlichen Jugendhilfe von Amtes wegen.
+- a) wird «Kinder- und Jugendhilfe» verstanden als Handlungsbereich, welcher zusätzlich zu privaten Leistungen in Familien und zur Schule die sozialen Bedingungen des Aufwachsens von Kindern und Jugendlichen gestaltet,
+- b) sind «Kinder und Jugendliche» Personen bis zum vollendeten 18. Lebensjahr und
+- c) «junge Erwachsene» Personen bis zum vollendeten 25. Lebensjahr.
 
-3
-1. 10. 2005 71
+# II. Grundsätze
 
-415.100
+###### § 3 Kindeswohl
 
-Jugendhilfe / Schulfürsorge
+<sup>1</sup> Bei allem staatlichen Handeln, das Kinder und Jugendliche betrifft, ist deren Wohl vorrangig zu berücksichtigen.
 
-Hilfsformen
-§ 19. Die Hilfe für Jugendliche in besonderen Lebenslagen wird insbesondere geleistet durch:
-a) Individualfürsorge;
-b) Erziehungsberatung;
-c) psychologische Beratung und Betreuung;
-d) medizinische Beratung;
-e) pädagogisch-therapeutische Massnahmen;
-f) Pflegekinderhilfe;
-g) Erziehung und Schulung in Heimen oder Tagesheimen;
-h) Betreuung und Schulung von Behinderten;
-i) Betreuung und Massnahmen für Suchtgefährdete;
-k) Betreuung und Massnahmen für Arbeitslose.
+###### § 4 Förderung
 
-iv. unterstützung der nichtstaatlichen jugendhilfe
-Voraussetzungen
-§ 20. Die Träger der nichtstaatlichen Jugendhilfe können vom Kanton unterstützt werden, wenn sie sich der Jugendpflege oder der Hilfe
-für Jugendliche in besonderen Lebenslagen widmen und für eine sachgerechte sowie wirtschaftliche Verwendung der zur Verfügung gestellten Mittel Gewähr bieten.
-Mittel
-§ 21. Die Unterstützung wird gewährt mittels:
-a) einmaliger oder laufender Beiträge;
-b) fachlicher Beratung durch die Organe der staatlichen Jugendhilfe.
-Auflagen
-§ 22. Die Gewährung von Beiträgen kann mit Auflagen verbunden
-werden.
+<sup>1</sup> Kanton und Gemeinden schaffen Rahmenbedingungen, die zu einer Entwicklung von Kindern und Jugendlichen als eigenständige, sozial verantwortliche Personen und zu deren sozialer, kultureller und politischer Integration beitragen.
 
-v. organe
-Kommission für Jugendfragen
-§ 23. Der Regierungsrat ernennt eine Kommission für Jugendfragen.
-Sie berät die zuständigen Departemente insbesondere in Fragen der
-Organisation und Planung der kantonalen Jugendhilfe.
-3
-Die Kommission für Jugendfragen besteht aus einem Präsidenten
-und zehn weiteren Mitgliedern. Diese vertreten paritätisch die staatlichen und nichtstaatlichen Institutionen.
-2
+<sup>2</sup> Sie unterstützen insbesondere die Schaffung und Erhaltung von kinder-, jugend- und familienfreundlichen Lebensbedingungen sowie die Prävention von besonderen Risiken.
 
-Organisation
-§ 24. Der Regierungsrat regelt die Organisation der kantonalen Jugendhilfe auf dem Verordnungswege.
+<sup>3</sup> Sie bieten Hilfen zur Erziehung.
 
-4
+###### § 5 Schutz
 
-Jugendhilfe: G
+<sup>1</sup> Kanton und Gemeinden schützen Kinder und Jugendliche inner- und ausserhalb ihrer Familie vor Gefährdungen.
 
-415.100
+<sup>2</sup> Die zuständigen Behörden treffen Vorkehrungen insbesondere zum Schutz vor Gewalt, Ausbeutung und Vernachlässigung.
 
-vi. schluss- und übergangsbestimmungen
-Aufhebung bisherigen Rechts
-§ 25. Durch dieses Gesetz werden aufgehoben:
-1. Grossratsbeschluss betreffend die Fürsorge für unbeaufsichtigte
-und verwahrloste Schulkinder vom 4. März 1889.
-2. § 147 des Schulgesetzes vom 4. April 19292).
-Vollzug
-§ 26. Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Ausführungsbestimmungen.
-Inkrafttreten
-§ 27. Dieses Gesetz ist zu publizieren und unterliegt dem Referendum.
-2
-Der Regierungsrat bestimmt nach Eintritt der Rechtskraft den Zeitpunkt, auf den dieses Gesetz oder Teile davon wirksam werden.3)
+###### § 6 Chancengleichheit
 
-2)
-3)
+<sup>1</sup> Kanton und Gemeinden sorgen für die Chancengleichheit aller Kinder und Jugendlichen.
 
-SG 410.100.
-Wirksam seit 1. 1. 1985.
+###### § 7 Mitwirkung
 
-5
-1. 10. 2005 71
+<sup>1</sup> Kanton und Gemeinden informieren Kinder, Jugendliche und junge Erwachsene sowie ihre Eltern und Erziehungsberechtigten über die sie besonders betreffenden Angelegenheiten.
+
+<sup>2</sup> Sie beziehen Kinder, Jugendliche und junge Erwachsene sowie ihre Eltern und Erziehungsberechtigten auf geeignete Weise in ihre Meinungs- und Willensbildung ein.
+
+###### § 8 Subsidiarität
+
+<sup>1</sup> Kanton und Gemeinden sorgen für ein angemessenes Angebot von Leistungen zur Förderung und zum Schutz von Kindern, Jugendlichen und jungen Erwachsenen, soweit entsprechende Leistungen nicht von den Familien oder privaten Leistungserbringern erbracht werden können.
+
+# III. Leistungen der Kinder- und Jugendhilfe
+
+###### § 9 Allgemeine Förderung, Information und Beratung
+
+<sup>1</sup> Kanton und Gemeinden sorgen im Rahmen ihrer Zuständigkeit für ein angemessenes Angebot von folgenden Leistungen:
+
+- 1. Allgemeine Förderung von Kindern, Jugendlichen, jungen Erwachsenen und Familien:
+  -  Familienergänzende Kinderbetreuung;
+  -  offene Kinder- und Jugendarbeit;
+  -  kulturelle Aktivitäten von Kindern und Jugendlichen sowie jungen Erwachsenen;
+  -  Elternbildung.
+- 2. Information und Beratung zur Bewältigung besonderer Herausforderungen und schwieriger Lebenslagen:
+  -  Information und Beratung für Kinder und Jugendliche sowie junge Erwachsene;
+  -  Information und Beratung für Eltern und Erziehungsberechtigte sowie Personen, die den Kindern und Jugendlichen nahe stehen;
+  -  soziale Arbeit an Schulen;
+  -  Leistungen zur Integration von Jugendlichen und jungen Erwachsenen in die Arbeitswelt.
+
+<sup>2</sup> Die Leistungen können beschränkt werden. Das zuständige Departement beziehungsweise die zuständige Stelle der Gemeinden bestimmen die Einzelheiten der Leistungen, insbesondere den Umfang und den Zugang.
+
+###### § 10 Ergänzende Hilfen zur Erziehung, Abklärungen und Gutachten
+
+<sup>1</sup> Der Kanton gewährleistet ein ausreichendes Angebot von Hilfen zur Erziehung. Er sorgt für Abklärungen und Gutachten.
+
+- 1. Ergänzende Hilfen zur Erziehung:
+  -  Pädagogische und therapeutische Leistungen für Kinder und Jugendliche sowie junge Erwachsene;
+  -  aufsuchende Familienarbeit;
+  -  Unterbringung und Betreuung in Pflegefamilien und Institutionen;
+  -  Entlastungsangebote für Eltern in Erziehungsverhältnissen mit besonderen Belastungen und Anforderungen.
+- 2. Abklärungen und Gutachten:
+  -  Abklärungen des Hilfebedarfs;
+  -  Gutachten zuhanden von Behörden und Gerichten.
+
+<sup>2</sup> Ergänzende Hilfen zur Erziehung müssen von einer zuständigen und anerkannten Fachstelle zugewiesen oder bewilligt werden. Das zuständige Departement bestimmt die Einzelheiten der Leistungen, den Umfang und den Zugang.
+
+<sup>3</sup> Abklärungen und Gutachten bedürfen einer behördlichen oder gerichtlichen Anordnung.
+
+###### § 11 Leistungen bis zum vollendeten 25. Altersjahr
+
+<sup>1</sup> Jugendlichen, denen aufgrund dieses Gesetzes im Zeitpunkt des Erreichens der Mündigkeit Hilfe gewährt wird, kann diese weiterhin gewährt werden, solange dies erforderlich ist, jedoch längstens bis zur Vollendung des 25. Altersjahres.
+
+###### § 12 Anrecht auf Beratung ohne Information der Eltern
+
+<sup>1</sup> Kinder und Jugendliche können im Einzelfall beraten werden, ohne dass die Eltern darüber informiert werden, sofern sonst die Beratung oder der Beratungszweck beeinträchtigt würden.
+
+###### § 13 Weitere Bestimmungen zu den Leistungen
+
+<sup>1</sup> Das zuständige Departement beziehungsweise die zuständige Stelle der Gemeinden informieren auf die Zielgruppe abgestimmt über die Leistungen im Sinne dieses Gesetzes.
+
+<sup>2</sup> Sie können die Erfüllung von Leistungen im Sinne dieses Gesetzes Dritten übertragen.
+
+<sup>3</sup> Sie bestimmen die Einzelheiten.
+
+# IV. Aufgabenteilung und Finanzierung
+
+###### § 14 Aufgabenteilung zwischen Kanton und Gemeinden
+
+<sup>1</sup> Die Aufgabenteilung zwischen Kanton und Gemeinden sowie die Finanzierung der Leistungen richten sich nach den spezialgesetzlichen Regelungen oder werden zwischen dem zuständigen Departement und den Gemeinden vertraglich geregelt.
+
+<sup>2</sup> Aufgaben der Einwohnergemeinde der Stadt Basel werden durch die kantonalen Organe und Behörden besorgt.
+
+###### § 15 Finanzierung der Leistungen durch Beiträge der Leistungsbezüger
+
+<sup>1</sup> Für Leistungen der Kinder- und Jugendhilfe können von den Leistungsbezügern Kostenbeiträge erhoben werden. Die Kostenbeiträge richten sich in der Regel nach den Einkommens- und Vermögensverhältnissen. Die massgebliche wirtschaftliche Haushaltseinheit und die Berechnung des massgeblichen Einkommens richten sich nach dem Gesetz über die Harmonisierung und Koordination von bedarfsabhängigen Sozialleistungen (Harmonisierungsgesetz Sozialleistungen, SoHaG) vom 25. Juni 2008.
+
+<sup>2</sup> Das zuständige Departement beziehungsweise die zuständige Stelle der Gemeinden bestimmen die Einzelheiten.
+
+# V. Organisation und Zusammenarbeit
+
+###### § 16 Zusammenarbeit
+
+<sup>1</sup> Das zuständige Departement beziehungsweise die zuständige Stelle der Gemeinden stellen die Leistungen in Zusammenarbeit mit den anderen Departementen, den Stellen der Gemeinden und den Leistungserbringern sicher. Sie nutzen die Möglichkeit einer regionalen Zusammenarbeit.
+
+###### § 17 Kinder- und Jugendkommission
+
+<sup>1</sup> Der Regierungsrat wählt eine Fachkommission zum Zweck der Beratung und der Förderung der Zusammenarbeit. Die Kinder- und Jugendkommission setzt sich zusammen aus Vertreterinnen und Vertretern der Gemeinden, der Leistungserbringer sowie der zuständigen kantonalen Fachstellen.
+
+###### § 18 Vollzug
+
+<sup>1</sup> Das zuständige Departement beziehungsweise die zuständige Stelle der Gemeinden vollziehen die Aufgaben des vorliegenden Gesetzes, sofern sie nicht ausdrücklich einer anderen Behörde zugeordnet sind.
+
+<sup>2</sup> Der Regierungsrat erlässt die notwendigen Ausführungsbestimmungen.
+
+# VI. Planung und Datenbearbeitung
+
+###### § 19 Planung
+
+<sup>1</sup> Das zuständige Departement beziehungsweise die zuständige Stelle der Gemeinden planen und entwickeln die Leistungen im Sinne dieses Gesetzes und stellen eine bedarfsgerechte Weiterentwicklung des Angebots sicher.
+
+<sup>2</sup> Sie beziehen die Leistungserbringer und weitere betroffene Kreise ein.
+
+<sup>3</sup> Der Regierungsrat berichtet periodisch über die Entwicklung der Angebote und Leistungen.
+
+###### § 20 Datenbearbeitung
+
+<sup>1</sup> Das zuständige Departement beziehungsweise die zuständige Stelle der Gemeinden sowie die weiteren in der Kinder- und Jugendhilfe tätigen öffentlichen Stellen können zum Zweck der Planung, der Information, der Wirksamkeitsprüfung und der Kontrolle Personendaten bearbeiten.
+
+<sup>2</sup> Sie können Personendaten privaten Leistungserbringern zur Bearbeitung weiterleiten, die diese zur Erfüllung der öffentlich finanzierten Leistungen im Sinne dieses Gesetzes benötigen.
+
+###### § 21 Schweigepflicht
+
+<sup>1</sup> Personen, die Leistungen im Sinne dieses Gesetzes erbringen, sind zur Verschwiegenheit über alle ihnen aus dieser Tätigkeit bekannt gewordenen Tatsachen verpflichtet.
+
+<sup>2</sup> Sie dürfen vertrauliche Informationen nur in Erfüllung einer ausdrücklichen gesetzlichen Pflicht oder mit Zustimmung der betreffenden Personen austauschen.
+
+<sup>3</sup> Die Schweigepflicht besteht nicht gegenüber Fachpersonen und Institutionen im Rahmen der fachlich erforderlichen Zusammenarbeit. Vorbehalten bleiben spezialgesetzliche Bestimmungen zum Berufsgeheimnis.
+
+# VII. Schlussbestimmungen
+
+###### § 22 Aufhebung des bisherigen Rechts
+
+<sup>1</sup> Das Gesetz betreffend kantonale Jugendhilfe vom 17. Oktober 1984 wird aufgehoben.
+
+Schlussbestimmung
+
+Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum. Es wird nach Eintritt der Rechtskraft am 1. Januar 2015 wirksam.
+
+KB 13.12.2014
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 10.12.2014 | 01.01.2015 | Erlass | Erstfassung | KB 13.12.2014 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 10.12.2014 | 01.01.2015 | Erstfassung | KB 13.12.2014 |
+
+[^1]: SR 0.107.
+[^2]: SG 111.100.
