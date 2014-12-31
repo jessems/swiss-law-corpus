@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "726.100"
 title: "Legge sui percorsi pedonali ed i sentieri escursionistici"
 lang: "it"
-version: "2014-02-01"
-source: "https://www.lexfind.ch/tolv/112501/it"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/112504/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20848"
 format: "pdf"
 ---
@@ -28,12 +28,14 @@ Generalità
 Scopo e campo d’applicazione
 1La presente legge disciplina la pianificazione, la costruzione, la sistemazione, la
 Art. 1
-manutenzione e la segnalazione di reti comunicanti di percorsi pedonali e di sentieri escursionistici.
+manutenzione e la segnalazione di reti comunicanti di percorsi pedonali e di sentieri
+escursionistici.
 2Essa si applica alle reti indicate nei piani approvati conformemente agli articoli 5 e 7.
 Attribuzioni generali
 1La rete dei sentieri escursionistici è pianificata e costruita dal Cantone; sistemata,
 Art. 2
-mantenuta e segnalata dagli Enti turistici locali.
+2
+mantenuta e segnalata dalle Organizzazioni turistiche regionali.
 2In generale le reti dei percorsi pedonali competono ai Comuni.
 Coordinamento
 Art. 3
@@ -44,34 +46,41 @@ Compiti del Dipartimento
 1Il Dipartimento definisce, per i percorsi pedonali e per i sentieri escursionistici, gli
 Art. 4
 indirizzi generali e le direttive particolari d’esecuzione, sorveglia e coordina le attività ed i
-programmi dei Comuni e degli Enti turistici locali, fornisce consulenza e cura la formazione degli
-addetti.
+programmi dei Comuni e delle Organizzazioni turistiche regionali, fornisce consulenza e cura la
+3
+formazione degli addetti.
 2Nello svolgimento dei suoi compiti collabora con le organizzazioni private specializzate, cui può
 delegare determinate mansioni.
 3Il Consiglio di Stato può istituire una Commissione tecnica per i sentieri escursionistici.
 CAPITOLO II
 Percorsi pedonali
 Pianificazione
-1I Comuni designano nei loro piani regolatori i percorsi pedonali, esistenti o previsti, che
+1I Comuni designano nei loro piani regolatori i percorsi pedonali, esistenti o previsti,
 Art. 5
-costituiscono la viabilità pedonale comunale.
+che costituiscono la viabilità pedonale comunale.
 2Vi sono segnatamente fissati i percorsi pedonali che collegano i quartieri residenziali, i luoghi di
 lavoro, le scuole materne e le scuole, le fermate dei trasporti pubblici, gli edifici pubblici, i luoghi
 d’acquisto, le zone di ricreazione e di svago, le frazioni, i monti, gli alpeggi; per quanto possibile,
 sono inclusi tratti di percorsi storici.
 3I piani dei percorsi pedonali sono approvati secondo la procedura prevista per i piani regolatori
 comunali.
-4La facoltà di presentare ricorso è estesa anche alle organizzazioni specializzate riconosciute dalla
-Confederazione.
+4La facoltà di presentare ricorso è estesa anche alle organizzazioni specializzate riconosciute
+dalla Confederazione.
 Attuazione e finanziamento
+
+1
+
+RS 704
+Cpv. modificato dalla L 25.6.2014; in vigore dal 1.1.2015 - BU 2014, 439.
+3
+Cpv. modificato dalla L 25.6.2014; in vigore dal 1.1.2015 - BU 2014, 439.
+2
+
 1La costruzione, la sistemazione, la manutenzione e la segnalazione dei percorsi
 Art. 6
 pedonali previsti dai piani regolatori sono a carico dei Comuni.
 2I Comuni possono concordare con i Patriziati o con altre corporazioni pubbliche o private il
 trasferimento di compiti e oneri.
-1
-
-RS 704
 
 CAPITOLO III
 Sentieri escursionistici
@@ -87,12 +96,13 @@ trasporti pubblici; per quanto possibile, sono inclusi tratti di percorsi storic
 b) allestimento
 1Il piano cantonale della rete dei sentieri escursionistici è allestito dal Dipartimento, in
 Art. 8
-collaborazione con gli Enti turistici locali e le organizzazioni specializzate designate dal Consiglio di
-Stato.
-2Sono consultati i Comuni, i Patriziati, le Regioni, l’Ente ticinese per il turismo ed i Servizi federali e
-cantonali interessati.
+collaborazione con le Organizzazioni turistiche regionali e le organizzazioni specializzate
+4
+designate dal Consiglio di Stato.
+2Sono consultati i Comuni, i Patriziati, le Regioni, l’Ente ticinese per il turismo ed i Servizi federali
+e cantonali interessati.
 c) pubblicazione e approvazione
-2
+5
 1Il piano è pubblicato a cura del Dipartimento presso le Cancellerie dei Comuni
 Art. 9
 interessati, per un periodo di 30 giorni; durante questo periodo gli interessati possono presentare
@@ -101,80 +111,82 @@ osservazioni o proposte al Consiglio di Stato, il quale approva il piano.
 quotidiani del Cantone.
 3Contro le decisioni del Consiglio di Stato è dato ricorso al Tribunale cantonale amministrativo
 entro il termine di trenta giorni.
-3
+6
 
 d) revisione e modifica
-4
+7
 1Il piano è rivisto periodicamente secondo la procedura prevista per la sua
 Art. 10
 approvazione.
-2Il piano è modificato localmente secondo la procedura prevista all’art. 9. La modifica è allestita dal
-Dipartimento.
+2Il piano è modificato localmente secondo la procedura prevista all’art. 9. La modifica è allestita
+dal Dipartimento.
 Costruzione
 a) progetto e piano di finanziamento
 1Per ogni sentiero escursionistico da costruire il Dipartimento elabora il progetto, il
 Art. 11
 preventivo dei costi e un piano di finanziamento.
-2I Comuni, gli Enti turistici locali, i Patriziati ed altri Enti pubblici o privati interessati partecipano al
-finanziamento dell’opera nella misura massima del 30% dei costi totali.
+2I Comuni, le Organizzazioni turistiche regionali, i Patriziati ed altri enti pubblici o privati interessati
+8
+partecipano al finanziamento dell’opera nella misura massima del 30% dei costi totali.
 3Le singole partecipazioni sono determinate in funzione delle interessenze, dell’importanza
 dell’opera, della spesa, della capacità finanziaria e di ogni altra possibilità di finanziamento.
 b) ricorsi
-5
+9
 Art. 12
 Contro il piano di finanziamento tutti gli interessati alla spesa possono interporre ricorso
 al Consiglio di Stato.
 Art. 13
 
-6
+4
+
+10
 
 …
 
-Sistemazione, manutenzione
-e segnalazione
+Cpv. modificato dalla L 25.6.2014; in vigore dal 1.1.2015 - BU 2014, 439.
+Art. modificato dalla L 15.12.2011; in vigore dal 7.2.2012 - BU 2012, 74; precedente modifica: BU
+2009, 34.
+6
+Nota marginale modificata dalla L 15.12.2011; in vigore dal 7.2.2012 - BU 2012, 74.
+7
+Art. modificato dalla L 15.12.2011; in vigore dal 7.2.2012 - BU 2012, 74.
+8
+Cpv. modificato dalla L 25.6.2014; in vigore dal 1.1.2015 - BU 2014, 439.
+9
+Art. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 34.
+10
+Art. abrogato dal DL 4.11.2013; in vigore dal 1.2.2014 - BU 2014, 15.
+5
+
+Sistemazione, manutenzione e segnalazione
+11
 1I costi di sistemazione, manutenzione e segnalazione dei sentieri escursionistici sono
 Art. 14
-assunti dagli Enti turistici locali.
-
-2
-
-Art. modificato dalla L 15.12.2011; in vigore dal 7.2.2012 - BU 2012, 74; precedente modifica: BU 2009,
-34.
-3
-Nota marginale modificata dalla L 15.12.2011; in vigore dal 7.2.2012 - BU 2012, 74.
-4
-Art. modificato dalla L 15.12.2011; in vigore dal 7.2.2012 - BU 2012, 74.
-5
-Art. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 34.
-6
-Art. abrogato dal DL 4.11.2013; in vigore dal 1.2.2014 - BU 2014, 15.
-
+assunti dalle Organizzazioni turistiche regionali.
 2Il Cantone vi contribuisce annualmente con un importo globale che il Gran Consiglio decide in
-
 sede di preventivo.
-3Il Dipartimento assegna i contributi ai singoli Enti turistici locali in base all’estensione della loro
-rete ed al tipo dei sentieri escursionistici.
+3Il Dipartimento assegna i contributi alle singole Organizzazioni turistiche regionali in base
+all’estensione della loro rete ed al tipo dei sentieri escursionistici.
 Criteri di segnalazione
 1Su tutta la rete cantonale dei sentieri escursionistici la segnalazione è conforme alle
 Art. 15
 direttive federali e cantonali.
-2Il Dipartimento può ordinare la rimozione di segnaletica non conforme.7
+2Il Dipartimento può ordinare la rimozione di segnaletica non conforme.12
 Compiti delegabili
-8
+13
 Art. 16
-Gli Enti turistici locali possono delegare in tutto o in parte i compiti di sistemazione e di
-manutenzione dei sentieri escursionistici ad altri Enti locali, a Gruppi di gestione dei sentieri formati
-da Enti turistici locali oppure ad altri enti pubblici o privati.
+Le Organizzazioni turistiche regionali possono delegare in tutto o in parte i compiti di
+sistemazione e di manutenzione dei sentieri escursionistici ad altri enti locali, a Gruppi di gestione
+dei sentieri formati da Organizzazioni turistiche regionali oppure ad altri enti pubblici o privati.
 Gruppi di gestione dei sentieri
-9
-Art. 16a I Gruppi di gestione dei sentieri sono enti di diritto pubblico, creati da più Enti turistici
-locali, il cui compito consiste nella sistemazione, manutenzione e segnalazione dei sentieri
-escursionistici.
-Il Consiglio di Stato disciplina mediante regolamento modalità di costituzione, di funzionamento e di
-finanziamento dei Gruppi di gestione dei sentieri.
+14
+Art. 16a 1I Gruppi di gestione dei sentieri sono enti di diritto pubblico, creati dalle Organizzazioni
+turistiche regionali, il cui compito consiste nella sistemazione, manutenzione e segnalazione dei
+sentieri escursionistici.
+2Il Consiglio di Stato disciplina mediante regolamento modalità di costituzione, di funzionamento e
+di finanziamento dei Gruppi di gestione dei sentieri.
 CAPITOLO IV
-Conservazione delle reti di percorsi pedonali
-e di sentieri escursionistici
+Conservazione delle reti di percorsi pedonali e di sentieri escursionistici
 Percorribilità
 1I percorsi pedonali ed i sentieri escursionistici indicati nei piani sono liberamente
 Art. 17
@@ -201,57 +213,62 @@ adempiute le condizioni previste dalla legislazione federale (art. 7 LPS).
 2Prima di procedere alla sostituzione deve essere ottenuta la modifica del piano, se la funzione o il
 tracciato del percorso pedonale o del sentiero escursionistico viene alterato in modo apprezzabile.
 Rimedi di diritto
-10
-Art. 20a 1Contro le decisioni del Municipio o del Dipartimento è dato ricorso al Consiglio di Stato,
-le cui decisioni sono impugnabili davanti al Tribunale cantonale amministrativo.
-2Restano riservate le procedure rette da leggi speciali.
-CAPITOLO V
-7
+15
+Art. 20a 1Contro le decisioni del Municipio o del Dipartimento è dato ricorso al Consiglio di
+Stato, le cui decisioni sono impugnabili davanti al Tribunale cantonale amministrativo.
+11
 
+Art. modificato dalla L 25.6.2014; in vigore dal 1.1.2015 - BU 2014, 439.
 Cpv. introdotto dalla L 15.12.2011; in vigore dal 7.2.2012 - BU 2012, 74.
-Art. modificato dal DL 22.3.2007; in vigore dal 15.5.2007 - BU 2007, 277.
-9
-Art. introdotto dal DL 22.3.2007; in vigore dal 15.5.2007 - BU 2007, 277.
-10
-Art. introdotto dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 34.
-8
+13
+Art. modificato dalla L 25.6.2014; in vigore dal 1.1.2015 - BU 2014, 439; precedente modifica: BU
+2007, 277.
+14
+Art. modificato dalla L 25.6.2014; in vigore dal 1.1.2015 - BU 2014, 439; precedente modifica: BU
+2007, 277.
+12
 
+2Restano riservate le procedure rette da leggi speciali.
+
+CAPITOLO V
 Norme finali
 Modificazione di leggi
 Art. 21
 I. La legge sulle strade del 23 marzo 1983 è così modificata:
-11
+16
 Art. 4
-12
+17
 Art. 9 cpv. 1 lett. h)
 II. La Legge sul turismo del 19 novembre 1970 è così modificata:
-13
+18
 Art. 6 cpv. 1 lett. a)
-14
+19
 Art. 37 cpv. 4 (nuovo) e 5
 Art. 42 cpv. 3 lett. a)
 a) abrogata
-15
+20
 Art. 53 cpv. 1 lett. f)
 Entrata in vigore
 Art. 22
 Decorsi i termini per l’esercizio del diritto di referendum, la presente legge è pubblicata
 nel Bollettino ufficiale delle leggi e degli atti esecutivi. Il Consiglio di Stato ne fissa la data
-16
+21
 dell’entrata in vigore.
 
 Pubblicata nel BU 1994, 95.
 
-11
-
-Le modifiche sono inserite nella L menzionata.
-Le modifiche sono inserite nella L menzionata.
-13
-Le modifiche sono inserite nella L menzionata.
-14
-Le modifiche sono inserite nella L menzionata.
 15
+
+Art. introdotto dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 34.
 Le modifiche sono inserite nella L menzionata.
-16
+17
+Le modifiche sono inserite nella L menzionata.
+18
+Le modifiche sono inserite nella L menzionata.
+19
+Le modifiche sono inserite nella L menzionata.
+20
+Le modifiche sono inserite nella L menzionata.
+21
 Entrata in vigore: 1° aprile 1994 - BU 1994, 95.
-12
+16
