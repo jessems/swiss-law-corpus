@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "831.2"
 title: "Sozialverordnung"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/81015/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/81016/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16394"
 format: "pdf"
 ---
 
 831.2
 Sozialverordnung (SV)
-Vom 29. Oktober 2007 (Stand 1. Januar 2013)
+Vom 29. Oktober 2007 (Stand 1. Januar 2015)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf § 173 des Sozialgesetzes (SG) vom 31. Januar 2007 1)
@@ -38,23 +38,21 @@ Das Platzangebot wird in der Bedarfsplanung festgelegt. Für die Bedarfsplanung 
 2
 Wesentliche Änderungen sind dem Departement zu melden.
 
-1.3. Organisation
-1.3.1. Sozialregionen und Sozialdienst
-§ 4
-Sozialregionen, § 27 SG
-1
-Die Organisation der Sozialregionen richtet sich nach der Gemeindegesetzgebung2).
 1)
-2)
 
 BGS 831.1.
-BGS 131.1.
 
 GS 102, 237
 
 1
 
 831.2
+1.3. Organisation
+1.3.1. Sozialregionen und Sozialdienst
+§ 4
+Sozialregionen, § 27 SG
+1
+Die Organisation der Sozialregionen richtet sich nach der Gemeindegesetzgebung1).
 § 5
 
 Sozialdienst, § 28 SG
@@ -73,13 +71,19 @@ fachlich kompetente Mitarbeitende eingesetzt werden.
 § 6*
 2. Fachmitarbeitende
 1
-Als Fachmitarbeitende gelten Personen, welche in einem Sozialdienst
-a)
-Klienten beraten oder betreuen;
-b)
-das Controlling und die Finanzen führen.
+Als Fachmitarbeitende eines Sozialdienstes gelten Personen,*
+a)*
+die über einen Abschluss in sozialer Arbeit (FH oder HF) verfügen
+oder eine Ausbildung in sozialer Arbeit berufsbegleitend absolvieren;
+b)*
+die über einen tertiären Abschluss (mindestens Stufe Bachelor) verfügen und eine Weiterbildung mit Bezug zum Kindes- und Erwachsenenschutz und/oder zu der Sozialhilfe (mindestens Stufe CAS)
+besuchen oder abgeschlossen haben;
+c)*
+die über keinen tertiären Abschluss verfügen, aber während drei
+Jahren ununterbrochen auf einem Sozialdienst tätig waren und eine
+Weiterbildung gemäss Buchstabe b besuchen oder abgeschlossen haben.
 2
-Fachmitarbeitende verfügen in ihrem Tätigkeitsbereich über eine anerkannte höhere Ausbildung oder absolvieren eine entsprechende Ausbildung berufsbegleitend.
+…*
 1.3.2. Ausgleichskasse und IV-Stelle
 § 7
 
@@ -96,6 +100,13 @@ vorsitzende Person.
 4
 Der Verwaltungsrat wird von der vorsitzenden Person schriftlich und mit
 den nötigen Unterlagen versehen mindestens zehn Tage im Voraus einberufen.
+1)
+
+2
+
+BGS 131.1.
+
+831.2
 § 8
 2. Aufgaben
 1
@@ -111,19 +122,11 @@ und trifft gegebenenfalls die nötigen Massnahmen.
 Die Entschädigung der Verwaltungsratsmitglieder richtet sich nach der
 Verordnung über die Sitzungsgelder und die Sitzungspauschalen vom
 23. September 20021).
-
-1)
-
-2
-
-BGS 126.511.31.
-
-831.2
 § 10
 4. Aufsicht, § 31 SG
 1
-Die Aufsicht des Verwaltungsrats betrifft die Art und Weise der Geschäftsführung und der Organisation (Verwaltungsorganisation, Personalfragen, Infrastruktur), soweit sich nicht der Bund die Aufsicht vorbehalten
-hat.
+Die Aufsicht des Verwaltungsrats betrifft die Art und Weise der Geschäftsführung und der Organisation (Verwaltungsorganisation, Personalfragen,
+Infrastruktur), soweit sich nicht der Bund die Aufsicht vorbehalten hat.
 2
 Er errichtet dafür ein Controllingsystem, genehmigt Rechnungen und
 Voranschläge, nimmt Kenntnis von Revisionsberichten, trifft gegebenenfalls die nötigen Massnahmen und behält sich eigene Abklärungen vor.
@@ -156,6 +159,14 @@ erstatten Bericht zuhanden der Bundesbehörden;
 e)
 schliessen Vereinbarungen mit Stellen anderer Kantone über den
 gemeinsamen Vollzug einzelner Aufgaben unter Vorbehalt der Zustimmung des Regierungsrates.
+
+1)
+
+BGS 126.511.31.
+
+3
+
+831.2
 § 13
 Personal
 1
@@ -176,16 +187,7 @@ nehmen Eingaben entgegen und leiten sie an die zuständigen Stellen weiter;
 c)
 leiten unaufgefordert Veränderungen namentlich aus Meldungen
 der Einwohnerkontrolle oder aus Steuerakten an die AKSO weiter;
-
-1)
-
-BGS 126.1.
-
-3
-
-831.2
 d)
-
 wirken bei der Erfassung aller Beitragspflichtigen und bei der Beitragserhebung mit;
 e)
 nehmen Anmeldungen zum Bezug von Sozialversicherungsleistungen entgegen, prüfen sie auf Vollständigkeit und leiten sie an die
@@ -199,7 +201,7 @@ Werden bei der Führung einer Zweigstelle Mängel bekannt, schreitet die
 AKSO ein. Werden die Mängel nicht behoben, benachrichtigt die AKSO
 den Gemeinderat, der dafür sorgt, dass die Mängel behoben werden.
 5
-Bei grober Pflichtverletzung beantragt der Geschäftsleiter oder die Geschäftsleiterin der AKSO dem Gemeinderat, Massnahmen nach dem Verantwortlichkeitsgesetz vom 26. Juni 19661) zu prüfen.
+Bei grober Pflichtverletzung beantragt der Geschäftsleiter oder die Geschäftsleiterin der AKSO dem Gemeinderat, Massnahmen nach dem Verantwortlichkeitsgesetz vom 26. Juni 19662) zu prüfen.
 1.3.3. Familienausgleichskassen
 § 15
 
@@ -216,7 +218,17 @@ für die Erfüllung ihrer Verpflichtungen.
 1
 Für diejenigen Familienausgleichskassen, die von einer AHV-Ausgleichskasse geführt werden, sind die Bestimmungen der §§ 15, 16, 17 und 18
 nicht anwendbar.
+1)
+2)
+
+4
+
+BGS 126.1.
+BGS 124.21.
+
+831.2
 2
+
 Falls eine von einer AHV-Ausgleichskasse geführte Familienausgleichskasse ihre Tätigkeit im Kanton Solothurn einstellt, hat sie den Regierungsrat
 darüber in Kenntnis zu setzen.
 § 16
@@ -233,16 +245,8 @@ nur auf ein Jahresende erfolgen. Er ist dem Regierungsrat bis zum 30. September 
 Als Berufsverbände gelten Organisationen, deren Aufgabe in erster Linie
 in der Wahrung beruflicher und wirtschaftlicher Interessen ihrer Mitglieder
 besteht.
-1)
-
-4
-
-BGS 124.21.
-
-831.2
-Als schweizerische Verbände gelten Berufs- und Wirtschaftsverbände, deren Tätigkeit sich auf mindestens 3 Kantone erstreckt.
 2
-
+Als schweizerische Verbände gelten Berufs- und Wirtschaftsverbände, deren Tätigkeit sich auf mindestens 3 Kantone erstreckt.
 § 18
 4. Kassenvermögen
 1
@@ -274,7 +278,12 @@ zur Erfüllung ihrer Verpflichtungen notwendigen Mittel zinsfrei vorzuschiessen.
 Die Verwaltungskosten der kantonalen Familienausgleichskasse werden
 aus den Beiträgen gedeckt. Sie vergütet der Ausgleichskasse des Kantons
 Solothurn den Aufwand für die Durchführung der Regelung der Familienzulagen.
+
+5
+
+831.2
 2
+
 Der Kanton trägt die der kantonalen Familienausgleichskasse aus der
 Durchführung des Lastenausgleichs betreffend Finanzierung der Familienzulagen an nichterwerbstätige Personen erwachsenden Kosten, soweit sie
 aus den entsprechenden Lastenausgleichszahlungen nicht gedeckt werden
@@ -291,13 +300,8 @@ Kassenzugehörigkeit, § 40 SG
 1. Anschlusspflicht
 1
 Private Familienausgleichskassen dürfen nur Mitglieder ihrer Gründerverbände aufnehmen.
-
-5
-
-831.2
-Sie sind verpflichtet, Arbeitgebenden und Selbständigerwerbenden, welche diese Voraussetzung erfüllen, den Beitritt zu gewähren.*
 2
-
+Sie sind verpflichtet, Arbeitgebenden und Selbständigerwerbenden, welche diese Voraussetzung erfüllen, den Beitritt zu gewähren.*
 § 24
 2. Anschluss
 1
@@ -319,7 +323,8 @@ und der kantonalen Familienausgleichskasse innert Monatsfrist.
 § 27
 Kassenrevisionen und Arbeitgeberkontrollen, § 41 SG
 1
-Die Familienausgleichskassen veranlassen, dass die angeschlossenen Arbeitgebenden in angemessenen Zeitabständen kontrolliert werden.
+Die Familienausgleichskassen veranlassen, dass die angeschlossenen
+Arbeitgebenden in angemessenen Zeitabständen kontrolliert werden.
 2
 Dabei ist zu prüfen, ob
 a)
@@ -332,7 +337,11 @@ Familienzulagen eingehalten worden sind.
 Berichterstattung, § 42 SG
 1
 Der Bericht der Revisionsstelle hat die anerkannten Prüfpunkte zu umfassen.
+6
+
+831.2
 2
+
 Sie prüft dabei auch die Daten, welche zur Durchführung der Lastenausgleichsregelungen betreffend Familienzulagen an Arbeitnehmende einerseits und nichterwerbstätige Personen andererseits der kantonalen Familienausgleichskasse zu melden sind, und hält das Prüfungsergebnis im Bericht fest.*
 1.3.4. Fachstelle Arbeitslosenversicherung
 § 29
@@ -343,10 +352,6 @@ Das Amt für Wirtschaft und Arbeit vollzieht die Bundesbestimmungen
 2
 Das Amt für Wirtschaft und Arbeit ist kantonale Amtsstelle im Sinne der
 Arbeitslosenversicherungsgesetzgebung.
-
-6
-
-831.2
 § 30
 Öffentliche Arbeitslosenkasse, § 43 SG
 1
@@ -362,7 +367,8 @@ stellt ein bedarfsbezogenes und ausreichendes Angebot an arbeitsmarktlichen Mass
 b)
 entscheidet über die Zumutbarkeit einer arbeitsmarktlichen Massnahme und deren Zuweisung sowie die Erteilung der entsprechenden Weisungen;
 c)
-entscheidet über und nimmt Stellung zu Beitragsgesuchen für kollektive Bildungs- und Beschäftigungsmassnahmen zuhanden der
+entscheidet über und nimmt Stellung zu Beitragsgesuchen für
+kollektive Bildungs- und Beschäftigungsmassnahmen zuhanden der
 Ausgleichsstelle;
 d)
 führt eine periodische Berichterstattung an die Ausgleichsstelle über
@@ -380,7 +386,16 @@ Gemeindearbeitsamt, § 44 SG
 Die Gemeindearbeitsämter nehmen nach Art. 17 Abs. 2 AVIG von den in
 der Gemeinde wohnhaften Versicherten die Anmeldung zur Arbeitsvermittlung entgegen und orientieren sie über ihre wesentlichsten Rechte
 und Pflichten gegenüber der Arbeitslosenversicherung. Sie weisen die Versicherten innerhalb von 5 Arbeitstagen an das zuständige RAV weiter.
+
+1)
+
+SR 837.0.
+
+7
+
+831.2
 2
+
 Gemeindestellen, die Aufgaben der Arbeitslosenversicherung erfüllen,
 unterstehen in diesem Bereich der Aufsicht und den Weisungen des Amtes
 für Wirtschaft und Arbeit. Dieses stellt den Gemeinden die zur Erfüllung
@@ -402,15 +417,7 @@ klären die Anspruchsberechtigung arbeitsloser Personen ab, soweit
 der Kantonalen Amtsstelle diese Aufgabe durch das AVIG übertragen ist;
 c)
 entscheiden über die Zumutbarkeit einer Arbeit und deren Zuweisung sowie die Erteilung der entsprechenden Weisungen;
-1)
-
-SR 837.0.
-
-7
-
-831.2
 d)
-
 entscheiden über die Zumutbarkeit einer arbeitsmarktlichen Massnahme und deren Zuweisung sowie die Erteilung der entsprechenden Weisungen;
 e)
 entscheiden über die vorübergehende Befreiung von der Vermittlungsfähigkeit;
@@ -445,6 +452,9 @@ b)
 Fachkommission Jugend;
 c)
 Fachkommission Alter;
+8
+
+831.2
 d)
 Fachkommission Integration;
 e)
@@ -462,10 +472,6 @@ Einwohnergemeinden
 Taxgenehmigung, § 52 SG
 1
 Basis für die Festlegung der Taxen in streitigen Fällen, bildet die individuelle Einstufung der Pflege und Betreuungsbedürftigkeit einer Person.
-
-8
-
-831.2
 § 38* Pauschalabgeltung, § 55 Abs. 4 SG
 1
 Die Aufwändungen der Sozialregionen für die Besoldung und Weiterbildung, einschliesslich der Besoldungsanteile leitender Mitarbeitenden, Praktikanten und Praktikantinnen, Overhead- und Infrastrukturkosten werden
@@ -474,12 +480,13 @@ mit Pauschalbeträgen je anerkanntes Dossier in den Lastenausgleich einbezogen.
 Pro anerkanntes Dossier kann eine Pauschalabgeltung von 1'500 Franken
 pro Jahr in den Lastenausgleich eingegeben werden. Der Regierungsrat
 kann die Pauschalabgeltung nach Anhören der Einwohnergemeinden im
-Rahmen von +/-20% den geänderten Verhältnissen anpassen. Als anerkanntes Dossier gilt:
+Rahmen von +/-20% den geänderten Verhältnissen anpassen. Als anerkanntes Dossier gilt:*
 a)
 im Sozialhilferecht, jedes beim Kanton angemeldetes Dossier, welches im jeweiligen Stichjahr mit Unterstützungsleistungen bebucht
 wurde;
 b)* im Kindes- und Erwachsenenschutz, jede Beistandschaft und Vormundschaft, die für eine Kindes- und Erwachsenenschutzbehörde
 des Kantons Solothurn geführt wird, unabhängig davon, ob von einer Amts- oder Privatperson geführt.
+Davon abzuziehen sind Dossiers, die von professionellen Dritten im Auftrag der Sozialregionen geführt werden.
 3
 Für die Aufwändungen der Anlaufstelle (Intake) haben sich die Einwohnergemeinden mit zwei Franken pro Einwohner oder Einwohnerin zu beteiligen.
 4
@@ -490,12 +497,17 @@ b)
 die Fachmitarbeitenden die erforderliche Qualifikation nicht aufweisen.
 § 39* Festlegung der Stellen, § 55 Abs. 4 SG
 1
-Für 100 anerkannte Dossiers pro Jahr sind 125 Stellenprozente beitragsberechtigt. Sie teilen sich auf in einen Anteil von 100% Fachmitarbeit und
-25% Administrativarbeit.
+Für 100 anerkannte Dossiers pro Jahr sind 125 Stellenprozente beitragsberechtigt. Sie teilen sich auf in einen Anteil von 75% Fachmitarbeit und
+50% Administrativarbeit.*
 2
 Für die Aufwändungen der Anlaufstelle (Intake) ist von 0.5 Stellen pro
 12'000 Einwohnern und Einwohnerinnen auszugehen.
+
+9
+
+831.2
 3
+
 Die Trägerschaften der Sozialregionen reichen dem Departement für das
 Folgejahr bis spätestens Ende September den Stellenplan auf der Basis der
 Dossierzahlen per Stichtag 31. Dezember des Vorjahres ein. Der Stellenplan
@@ -510,12 +522,9 @@ Sozialpreis, § 58 und 59 SG
 1
 Der Regierungsrat kann jährlich einen Sozialpreis für herausragende Leistungen im Sozialbereich verleihen.
 2
-Er regelt das Verfahren und bestimmt die Preissumme aus den Mitteln
-des Lotteriefonds.
+Er regelt das Verfahren und bestimmt die Preissumme aus den Mitteln des
+Lotteriefonds.
 
-9
-
-831.2
 3. Sozialversicherungen nach Bundesrecht
 3.1. Sozialversicherungen nach Bundesrecht
 § 41
@@ -543,12 +552,27 @@ b)
 überwacht die Einhaltung der Versicherungspflicht;
 c)
 meldet die Arbeitgeber, deren Arbeitnehmer noch von keiner Versicherung erfasst sind, an die Ersatzkasse und an die SUVA.
+
+1)
+2)
+3)
+4)
+
+10
+
+SR 831.40.
+BGS 212.152.
+SR 832.20.
+SR 832.202.
+
+831.2
 2
+
 Die Aufwendungen der Ausgleichskasse sind vom Kanton zu entschädigen, wobei ihr für die Überwachung der Einhaltung der Versicherungspflicht pro Fall eine Pauschale von 9 Franken vergütet wird.
 § 44
 3. Amt für Wirtschaft und Arbeit, Art. 86 Abs. 2 UVG
 1
-Das Amt für Wirtschaft und Arbeit vollzieht die Vorschriften über die Verhütung von Berufsunfällen und Berufskrankheiten im Rahmen der bundesrätlichen Verordnung über die Verhütung von Unfällen und Berufskrankheiten vom 19. Dezember 19835) .
+Das Amt für Wirtschaft und Arbeit vollzieht die Vorschriften über die Verhütung von Berufsunfällen und Berufskrankheiten im Rahmen der bundesrätlichen Verordnung über die Verhütung von Unfällen und Berufskrankheiten vom 19. Dezember 19831) .
 2
 Es verhindert die Benützung von gefährlichen Räumen oder Einrichtungen und verfügt die Beschlagnahme von Stoffen und Gegenständen nötigenfalls unter Beizug anderer kantonaler Amtsstellen.
 § 45
@@ -558,24 +582,8 @@ Alle Behörden und Amtsstellen des Kantons und der Gemeinden erteilen
 den Versicherern auf Antrag unentgeltlich die zur Ermittlung des Unfalltatbestandes erforderlichen Auskünfte im Rahmen ihrer Zuständigkeit.
 2
 Die Auskunftsstellen melden schwere Berufsunfälle dem Amt für Wirtschaft und Arbeit.
-1)
-2)
-3)
-4)
-5)
-
-10
-
-SR 831.40.
-BGS 212.152.
-SR 832.20.
-SR 832.202.
-SR 832.30.
 
 3.2. Familienzulagen nach kantonalem Recht*
-
-831.2
-
 3.2.1. Familienzulagen unter Ausschluss der Landwirtschaft*
 § 46
 Anmeldung*
@@ -609,6 +617,13 @@ ein zulasten eines Dritten gehender Lohnersatz.
 
 …
 
+1)
+
+SR 832.30.
+
+11
+
+831.2
 § 53*
 
 …
@@ -645,15 +660,11 @@ Auszahlung an Arbeitnehmende*
 Die Familienzulagen werden jeweils auf Monatsende fällig.*
 2
 Werden sie gleichzeitig mit dem Lohn ausgerichtet, so sind sie ziffernmässig gesondert aufzuführen.
-11
-
-831.2
+3
 Werden die Zulagen nicht zusammen mit dem Lohn ausgerichtet, so sind
 sie den Berechtigten spesenfrei zuzustellen.
 4
 Kommen Arbeitgebende ihren Pflichten nicht nach, so haben die Familienausgleichskassen die Zulagen selbst auszurichten.
-3
-
 § 59bis* Prozentsatz der Beiträge der nichterwerbstätigen Personen, § 72
 Absatz 2 SG
 1
@@ -672,8 +683,17 @@ Die fälligen Familienzulagen können verrechnet werden mit Forderungen
 aufgrund des Sozialgesetzes und des FamZG1) sowie Forderungen nach Artikel 20 Absatz 2 AHVG2). Allfällige Guthaben sind in der Regel auszuzahlen.
 § 60*
 
+1)
+2)
+
+12
+
 …
 
+SR 836.2.
+SR 831.10.
+
+831.2
 § 60bis* Lastenausgleich für Familienzulagen an Arbeitnehmende, §§ 73 –
 75 SG
 1
@@ -690,27 +710,16 @@ des Lastenausgleichs entsprechend Rechnung. Der Zuschlag wird auf die
 ausgleichszahlungspflichtigen Familienausgleichskassen anteilsmässig im
 Verhältnis ihrer Ausgleichszahlung zum Total aller Ausgleichszahlungen
 aufgeteilt und ist von diesen zu begleichen.
-
-1)
-2)
-
-12
-
-SR 836.2.
-SR 831.10.
-
-831.2
+3
 Familienausgleichskassen, welche die Lastenausgleichszahlung nicht innert 30 Tagen ab Rechnungsstellung leisten, haben Verzugszinsen ab dem
 Tag, der dem Zeitpunkt des Ablaufs der Zahlungsfrist folgt, zu entrichten.
 Wenn die Angaben nach Absatz 1 nicht bis zum genannten Termin eingereicht werden, sind Verzugszinsen ab dem 1. August zu entrichten. Ergänzend gelten sinngemäss die Bestimmungen des Bundesgesetzes über den
-Allgemeinen Teil des Sozialversicherungsrechts (ATSG) 3) und des AHVG.
+Allgemeinen Teil des Sozialversicherungsrechts (ATSG) 1) und des AHVG.
 4
 Die Ausgleichszahlungen nach § 75 Absatz 2 SG werden grundsätzlich bis
 zum 31. August ausgerichtet. Wenn die zur Berechnung erforderlichen Angaben der Familienausgleichskassen nicht fristgerecht gemeldet werden,
 werden die Ausgleichszahlungen innert 30 Tagen seit dem Vorliegen der
 vollständigen Angaben ausgeführt.
-3
-
 § 60ter* Lastenausgleich für Familienzulagen an nichterwerbstätige Personen, § 76 SG
 1
 Alle Familienausgleichskassen, welche die Familienzulagenregelung des
@@ -723,7 +732,16 @@ die Summe der nichterwerbstätigen Personen in Rechnung gestellten Beiträge nac
 Zur Summe der von jeder einzelnen Familienausgleichskasse ausgerichteten Familienzulagen werden Verwaltungskostenpauschalen in Höhe von 3
 % der Summe des Totals der nichterwerbstätigen Personen in Rechnung
 gestellten Beiträge nach § 72 Absatz 2 SG und des Totals der an nichterwerbstätige Personen im gesetzlichen Umfang ausgerichteten Familienzulagen hinzugerechnet.
+
+1)
+
+SR 830.1.
+
+13
+
+831.2
 3
+
 Soweit bezogen auf eine einzelne Familienausgleichskasse die Beitragseinnahmen abzüglich der Summe der ausgerichteten Familienzulagen im
 gesetzlichen Umfang zuzüglich der Verwaltungskostenpauschalen nach
 Absatz 2 hiervor einen positiven Differenzbetrag ergeben, ist dieser als
@@ -740,14 +758,6 @@ sinngemäss die Bestimmungen des ATSG und des AHVG.
 6
 Die kantonale Familienausgleichskasse vergütet den anspruchsberechtigten Familienausgleichskassen die Fehlbeträge nach § 76 Absatz 3 Sozialgesetz innert 30 Tagen nach der Rechnungsstellung gemäss den Absätzen 3
 und 5 hiervor.
-
-3)
-
-SR 830.1.
-
-13
-
-831.2
 § 60quater* Statistik, Datenerhebung nach Artikel 20 FamZV
 1
 Der Kanton Solothurn beauftragt die kantonale Familienausgleichskasse
@@ -763,13 +773,23 @@ Landwirten und Landwirtinnen werden die Zulagen entsprechend dem
 Bundesgesetz über die Familienzulagen in der Landwirtschaft 1) vierteljährlich ausgerichtet.
 
 3.3. Ergänzungsleistungen
+3.3.1. Ergänzungsleistungen zur Alters-, Hinterlassenen- und
+Invalidenversicherung*
 § 62
 Begrenzung der Heimtaxen, Art. 10 ELG und § 82 SG
 1
-Das Maximum der abziehbaren Tagestaxen nach Artikel 10 Absatz 2
-Buchstabe a ELG2) richtet sich nach der vom Departement für jedes Heim
-gesondert festgesetzten Heimtaxe.
+Das Maximum der abziehbaren Tagestaxen nach Artikel 10 Absatz 2 Buchstabe a ELG2) richtet sich nach der vom Departement für jedes Heim gesondert festgesetzten Heimtaxe.
+1)
+2)
+
+14
+
+SR 836.1.
+SR 831.30.
+
+831.2
 2
+
 Bei Aufenthalt in einem ausserkantonalen Heim ist die für das EL-Durchführungsorgan des betreffenden Kantons geltende Tagestaxe massgebend.
 § 63* Persönliche Auslagen, Art. 10 ELG und § 82 SG
 1
@@ -788,33 +808,87 @@ gehören insbesondere Kosten für Pflichtleistungen, die im Rahmen obligatorisch
 2
 Kosten für Leistungen ausserhalb des Geltungsbereichs obligatorischer
 Sozialversicherungen werden vergütet, wenn die medizinische Notwendigkeit, Wirtschaftlichkeit und Zweckmässigkeit erwiesen sind.
-
-1)
-2)
-
-14
-
-SR 836.1.
-SR 831.30.
-
-831.2
+3
 Die in Artikel 14 Absatz 3 ELG erwähnten Beträge gelten als Höchstbeträge im Sinne dieser Sozialverordnung.
 4
 Das Departement regelt die Einzelheiten von Krankheits- und Behinderungskosten als Bestandteil der Ergänzungsleistungen in einem separaten
 Reglement.*
-3
-
 § 66
 Informationsauftrag, Art. 21 ELG
 1
 Die Ausgleichskasse des Kantons Solothurn informiert die möglichen anspruchsberechtigten Personen in angemessener Weise.
+3.3.2. Ergänzungsleistungen für Familien1)*
+§ 66bis* Bruttoeinkommen, § 85bis SG
+1
+Das Bruttoeinkommen umfasst die Bruttoerwerbseinkommen aus selbstständiger und unselbstständiger Tätigkeit.
+2
+Nicht darunter fallen:
+a)
+Erwerbsersatzeinkommen jeglicher Art, welches nach Beendigung
+eines Arbeitsverhältnisses oder einer selbstständigen Erwerbstätigkeit ausgerichtet wird.
+b)
+familienrechtliche Unterhaltsbeiträge.
+3
+Hat das Bruttoeinkommen in den sechs Monaten vor Einreichen einer Anmeldung selbstverschuldet abgenommen, wird auf das höhere Bruttoeinkommen abgestellt.
+
+1)
+
+Die Bestimmungen des Kapitels 3.3.2 gelten bis 31. Dezember 2017.
+
+15
+
+831.2
+§ 66ter* Berechnung, § 85quater und § 85quinquies SG
+1
+Der Anspruch besteht von jenem Monat an, in welchem die Anspruchsvoraussetzungen nach § 85bis des Gesetzes1) erfüllt sind, frühestens jedoch
+vom Beginn des Monats an, in dem die Anmeldung eingereicht worden ist.
+Anpassungen gemäss Absatz 4 und 5 wirken frühestens vom Beginn des
+Monats an, in dem die Meldung eingereicht wurde.
+2
+Wurde die Meldepflicht verletzt, erfolgt die Anpassung auf denjenigen
+Zeitpunkt, in dem der meldepflichtige Umstand eingetreten ist.
+3
+Zur Berechnung des Anspruches darf auf die kantonale Durchschnittsprämie für die obligatorische Grundversicherung abgestellt werden. Besteht
+ein Leistungsanspruch, wird nur die effektive Prämie der Grundversicherung, maximal jedoch die kantonale Durchschnittsprämie ausbezahlt. Ergibt die Berechnung einen Ausgabenüberschuss, wird eine Ergänzungsleistung für Familien ausgerichtet, die mindestens der Höhe der Prämienverbilligung entspricht, auf die ein Anspruch besteht.
+4
+Innerhalb einer Rahmenfrist von zwei Jahren ist der Leistungsanspruch in
+jedem Falle zu überprüfen. Dies erfolgt unter Vorbehalt von Absatz 5
+Buchstabe d auf der Basis der wirtschaftlichen Verhältnisse per 31.12. des
+Vorjahres.
+5
+Anpassungen ausserhalb einer regulären Überprüfung gemäss Absatz 4
+werden vorgenommen, wenn
+a)
+eine Anspruchsvoraussetzung nach § 85bis des Gesetzes2) wegfällt;
+b)
+sich die Personengemeinschaft, welche der Berechnung zugrunde
+gelegt wurde, verändert;
+c)
+die gesetzlichen Berechnungsgrössen verändert wurden;
+d)
+eine voraussichtlich längere Zeit dauernde Verminderung oder Erhöhung der anrechenbaren Ausgaben und anrechenbaren Einnahmen
+oder des anrechenbaren Vermögens eintritt; massgebend sind die
+neuen, auf ein Jahr umgerechneten dauernden Ausgaben und Einnahmen oder das bei Eintritt der Veränderung anrechenbare Vermögen; macht die Änderung weniger als 500 Franken pro Monat aus,
+so wird auf eine Anpassung verzichtet.
+6
+Es besteht kein Anspruch auf Vergütung von Krankheits- und Behinderungskosten.
 
 3.4. Prämienverbilligung
 § 67
 Selbständig besteuerte Personen in Ausbildung, 87 SG
 1
-Die Ein- oder Zweieltern-Familie bildet eine Berechnungs- und Auszahlungseinheit, wobei jedes Kind, für das bei der Steuerveranlagung ein Sozialabzug für Kinder in Ausbildung geltend gemacht und gewährt wurde,
+Die Ein- oder Zweieltern-Familie bildet eine Berechnungs- und Auszahlungseinheit, wobei jedes Kind, für das bei der Steuerveranlagung ein Sozi alabzug für Kinder in Ausbildung geltend gemacht und gewährt wurde,
 für die Berechnung der Prämienverbilligung als Kind der Familie zugerechnet wird, auch wenn es bereits selbständig besteuert wird, längstens jedoch bis zum 31. Dezember des Jahres in dem die Ausbildung endet.
+
+1)
+2)
+
+16
+
+BGS 831.1.
+BGS 831.1.
+
+831.2
 § 68
 Anrechenbare Prämien, § 88 SG
 1
@@ -845,10 +919,6 @@ g)
 Anrechnung von 20% - 50% des satzbestimmenden Vermögens. Das
 Departement legt den Anteil nach Massgabe der verfügbaren Mittel
 fest.
-
-15
-
-831.2
 § 70
 Berechnung des Anspruchs, § 89 SG
 1
@@ -870,7 +940,12 @@ Sonderfälle, § 90 SG
 1
 Die Prämienverbilligung für Personen, die an der Quelle besteuert werden, asylsuchende und vorläufig aufgenommene Personen kann abweichend von dieser Verordnung geregelt werden. Das Departement erlässt
 dazu die nötigen Bestimmungen.
+
+17
+
+831.2
 2
+
 Personen, die Ergänzungsleistungen zur AHV/IV beziehen, haben Anspruch auf Prämienverbilligung in der Höhe der vom Eidgenössischen Departement des Innern festgelegten Durchschnittsprämie für die obligatorische Krankenpflegeversicherung. Die Prämienverbilligung ist in den Ergänzungsleistungen mit enthalten.
 3
 Personen die wirtschaftliche Hilfe nach Sozialhilferecht beziehen, haben
@@ -881,16 +956,11 @@ obligatorische Krankenversicherung. Personen, die neu Sozialhilfeleistungen bezi
 Personen, die durch besondere Verhältnisse wie Naturereignisse, Todesfall, Unglück, Krankheit, Arbeitslosigkeit, Sozialhilfebedürftigkeit, geschäftliche Rückschläge und dergleichen in ihrer Zahlungsfähigkeit stark
 beeinträchtigt sind, können bei der Ausgleichskasse beantragen, dass ihnen eine Prämienverbilligung anstatt nach den massgebenden Steuerwerten nach der wirtschaftlichen Leistungsfähigkeit im Anspruchsjahr ausbezahlt wird. Die Bestimmungen über den betreibungsrechtlichen Notbedarf
 sind sinngemäss anwendbar.
-
-16
-
-831.2
 § 72
 Fehlende Steuererklärung, § 90 SG
 1
 Falls im Anspruchsjahr keine letzte rechtskräftige Steuerveranlagung oder
-Zwischenveranlagung vorliegt, wird keine Prämienverbilligung ausgerichtet. Sobald eine rechtskräftige Steuerveranlagung oder Zwischenveranlagung vorliegt, kann der Anspruch innert 30 Tagen rückwirkend geltend
-gemacht werden. Wird die Frist nicht eingehalten, ist der Anspruch verwirkt.
+Zwischenveranlagung vorliegt, wird keine Prämienverbilligung ausgerichtet. Sobald eine rechtskräftige Steuerveranlagung oder Zwischenveranlagung vorliegt, kann der Anspruch innert 30 Tagen rückwirkend geltend gemacht werden. Wird die Frist nicht eingehalten, ist der Anspruch verwirkt.
 § 73
 Auszahlung, § 91 SG
 1
@@ -910,7 +980,12 @@ Personen oder Berechnungseinheiten, welche aufgrund der massgebenden Steuerwerte
 stellt die Ausgleichskasse, nach Auswertung der Steuererklärung durch die
 Steuerverwaltung, ohne Gesuch ein Antragsformular zu. Vorbehalten
 bleibt § 71.
+
+18
+
+831.2
 2
+
 Versicherte, die kein Antragsformular erhalten haben und Anspruch auf
 Prämienverbilligung erheben wollen, können bei der Ausgleichskasse bis
 spätestens am 31. Juli des Anspruchsjahres ein entsprechendes Gesuch stellen. Bei Fristversäumnis verwirkt der Anspruch auf Prämienverbilligung.
@@ -927,7 +1002,8 @@ Steuerverwaltung Einsicht nehmen zu dürfen.
 § 76
 Departement des Innern
 1
-Das Departement des Innern kann ergänzende Bestimmungen zum Vollzug der Prämienverbilligung erlassen.
+Das Departement des Innern kann ergänzende Bestimmungen zum
+Vollzug der Prämienverbilligung erlassen.
 2
 Das Amt für soziale Sicherheit namens des Departementes des Innern
 a)
@@ -935,15 +1011,10 @@ behandelt grundsätzliche Fragen zur Prämienverbilligung (parlamentarische Anfr
 b)
 budgetiert die Prämienverbilligung (Kredit Prämienverbilligung) mit
 den Verwaltungskosten (Kredit Verwaltungskosten Prämienverbilligung) und verwaltet das Ausgleichskonto;
-17
-
-831.2
 c)
-d)
-
 stellt Antrag auf Bundesbeiträge und rechnet die Prämienverbilligung nach den Vorschriften des Bundes ab;
+d)
 koordiniert die Tätigkeit der Vollzugsorgane und berät diese.
-
 § 77
 Steueramt
 1
@@ -965,6 +1036,9 @@ Bevorschussungs- und Inkassostelle, § 99 SG
 1
 Kantonale Bevorschussungs- und Inkassostelle namens des Departementes des Innern ist das Oberamt.
 
+19
+
+831.2
 4. Unterstützung in Lebens- und Problemlagen
 4.1. Familie, Kinder, Jugend und Alter
 § 80
@@ -987,9 +1061,6 @@ dem Vorsteher oder der Vorsteherin des Oberamtes als Präsident
 oder Präsidentin;
 b)
 einer Vertretung der Vermieter;
-18
-
-831.2
 c)
 einer Vertretung der Mieter.
 2
@@ -1019,6 +1090,14 @@ können eine Vertretung beiziehen.
 Über das Verfahren wird ein summarisches Protokoll geführt.
 4
 Fällt die Schlichtungsstelle einen Entscheid, so muss sie ihn kurz begründen.
+
+1)
+
+20
+
+SR 220.
+
+831.2
 § 85
 Unentgeltlichkeit, § 126 SG
 1
@@ -1037,22 +1116,13 @@ Gegen einen Entscheid der Schlichtungsstelle kann der Amtsgerichtspräsident ode
 Mitteilung der Urteile, § 126 SG
 1
 Die Gerichtspräsidenten/-innen und das Obergericht stellen ein Doppel ihrer Urteile über angefochtene Mietzinse und andere Forderungen der Vermieterschaft dem Eidgenössischen Volkswirtschaftsdepartement zu (Art. 23
-Abs. 2 VMWG)2) .
+Abs. 2 VMWG)1) .
 § 88
 Zuständigkeiten; Formulare, § 126 SG
 1
 Hinterlegungsstelle für künftig fällige Mietzinse (Art. 259 g OR) ist das
 Oberamt.
-
-1)
-2)
-
-SR 220.
-SR 221.213.11.
-
-19
-
-831.2
+2
 Das Departement des Innern
 a)
 genehmigt die Formulare für Mietzinserhöhungen (Art. 269 d OR)
@@ -1065,7 +1135,6 @@ VMWG).
 3
 Wenn die Vermieterschaft den Mietzins auf Grund der vereinbarten Staffelung erhöht, gilt als rechtsgenügendes Formular für die Mitteilung die
 Kopie der Mietzinsvereinbarung (Art. 19 Abs. 2 VMWG).
-2
 
 4.3. Private Arbeitsvermittlung und Personalverleih
 § 89
@@ -1076,8 +1145,18 @@ für Wirtschaft und Arbeit einzureichen.
 2
 Zuständig für die Erteilung einer Betriebsbewilligung ist das Amt für
 Wirtschaft und Arbeit.
+
+1)
+
+SR 221.213.11.
+
+21
+
+831.2
 3
-Die private Arbeitsvermittlung und der Personalverleih stehen unter Aufsicht des Amtes für Wirtschaft und Arbeit. Das Amt für Wirtschaft und Arbeit ist insbesondere berechtigt:
+
+Die private Arbeitsvermittlung und der Personalverleih stehen unter Aufsicht des Amtes für Wirtschaft und Arbeit. Das Amt für Wirtschaft und
+Arbeit ist insbesondere berechtigt:
 a)
 Sanktionen im Rahmen der bundesrechtlichen Vorschriften zu treffen;
 b)
@@ -1105,15 +1184,12 @@ notwendigen Soforthilfe.
 2
 Das Departement übernimmt die Kosten von längerfristiger Hilfe nur
 nach vorgängiger Kostengutsprache.
-20
-
-831.2
+3
 Ist das Opfer mit dem Täter oder der Täterin verheiratet, verwandt, lebt
 es mit ihm oder ihr in einer dauernden Lebensgemeinschaft oder ist die
 Partnerschaft eingetragen, so wird bei der Bemessung des massgebenden
 Einkommens in der Regel dessen oder deren Einkommen und Vermögen
 nicht berücksichtigt.
-3
 
 4.5. Menschen mit einer Behinderung*
 § 91bis* Beiträge an Beförderungs- und Transportdienste
@@ -1127,35 +1203,61 @@ An die Kosten von Fahrten für Menschen mit Behinderungen mit zivilrechtlichem W
 einen maximalen Beitrag von 500 Franken pro Monat. Das Departement
 regelt die Einzelheiten.
 
+22
+
 5. Sozialhilfe
+
+831.2
+
 § 92
 Amt für soziale Sicherheit
 1
-Das Amt für soziale Sicherheit nimmt alle Aufgaben namens des Departementes wahr, beaufsichtigt die Sozialkommission in fachlicher und finanzieller Hinsicht, nimmt die Prüfhandlungen vor und erstellt alle für den Voll zug notwendigen Merkblätter und Formulare.
+Das Amt für soziale Sicherheit nimmt alle Aufgaben namens des Departementes wahr, beaufsichtigt die Sozialkommission in fachlicher und finanzieller Hinsicht, nimmt die Prüfhandlungen vor und erstellt alle für den
+Vollzug notwendigen Merkblätter und Formulare.
 2
 Das Amt für soziale Sicherheit reicht die Forderungen aufgrund des von
 der Amtschreiberei angezeigten Inventars über den Vermögensnachlass
 ein.
 § 93
-Ausnahmen von den SKOS-Richtlinien, § 152 SG
+Abweichungen von den SKOS-Richtlinien, § 152 SG*
 1
 Von den von der Schweizerischen Konferenz für Sozialhilfe erlassenen
-Richtlinien (SKOS-Richtlinien) ausgenommen sind:
-a)
-Gemeindearbeitsplätze: Für die Gemeindearbeitsplätze gelangen die
-Integrationszulagen von 100 bis 300 Franken zur Anwendung.
-b)
-Beschäftigungsplätze im Rahmen besonderer Projekte: Für die Beschäftigungsplätze beträgt der maximale Ansatz der Integrationszulage 400 Franken.
-c)
-Einkommensfreibetrag: Für den Einkommensfreibetrag gilt eine eingeschränkte Bandbreite für ein volles Pensum von 400 bis 600 Franken pro Monat.
-d)
-Kumulation: Die Obergrenze der kumulierten Einkommensfreibeträge und Integrationszulagen beträgt 900 Franken pro Haushalt und
-Monat.
+Richtlinien (SKOS-Richtlinien) gelten folgende Abweichungen:*
+a)*
+Sanktionen: Der Grundbedarf kann bei Pflichtverletzungen bis zu
+30% gekürzt werden. Bei wiederholten, schweren Pflichtverletzungen kann auf Nothilfe herabgesetzt werden.
+b)* Wohnkosten: Diese werden maximal bis zur ortsüblichen Höhe vergütet. Kosten für Mietkautionen werden nicht übernommen. Missbräuchlich hohe Mietkosten dürfen von Beginn der Unterstützung
+an auf die ortsüblichen Höhe herabgesetzt werden.
+c)*
+Mit Ausnahme von schmerzstillenden Massnahmen dürfen die
+Kosten für Zahnbehandlungen erst nach einer Bezugsdauer von
+mehr als sechs Monaten und nur zum sozialversicherungsrechtlichen
+Taxpunktwert übernommen werden. Generell kann ein Selbstbehalt
+von maximal 10% pro Person und abschliessender Behandlung erhoben werden. Kostet eine Zahnbehandlung mehr als 1'000 Franken,
+ist die Meinung eines Vertrauenszahnarztes einzuholen.
+d)* Die Ausgaben für eine Hausrat- und Haftpflichtversicherung werden
+aus den Mitteln des Grundbedarfs gedeckt.
+e)*
+Die Entschädigung für auswärtige Verpflegung beträgt maximal 6
+Franken pro Tag.
+f)*
+Umzug: Kosten für professionelle Umzugsunternehmungen werden
+nur in begründeten Ausnahmefällen übernommen.
+g)* Integrationszulagen (IZU, MIZ): Eine Integrationszulage von maximal
+200 Franken kann nur für die Teilnahme an einem qualifizierenden
+Integrationsprogramm ausgerichtet werden. Andere Integrationszulagen sind ausgeschlossen.
+h)* Einkommensfreibetrag: Für ein volles Pensum sind 400 Franken pro
+Monat anzurechnen. Lehrlingslohn und Entschädigung für ein Praktikum berechtigen nicht zu einem Einkommensfreibetrag.
+i)*
+Kumulation: Die Obergrenze der kumulierten Einkommensfreibeträge und Integrationszulagen beträgt 600 Franken pro Haushalt.
+j)*
+Vermögensfreibetrag: Der Vermögensfreibetrag beträgt 2'000 Franken für Einzelpersonen, 4'000 für Ehepaare und 1'000 Franken für
+jedes minderjährige Kind, maximal jedoch 5'000 pro Familie.
 
-21
+23
 
 831.2
-e)
+k)*
 
 Eigentum, Besitz und Benutzung eines Autos: Wer ein Auto nicht
 aus gesundheitlichen oder beruflichen Gründen zu Eigentum hat,
@@ -1163,10 +1265,37 @@ besitzt oder benutzt, dem werden die Sozialhilfeleistungen um den
 Wert der Aufwendungen (Vermögenswert und Betriebskosten) gekürzt. Wird ein Auto von verwandten oder bekannten Personen zur
 Verfügung gestellt, wird der Wert dieser Naturalleistung als Einnahme berechnet. Um den anrechenbaren Wert zu berechnen, gelten in
 beiden Fällen allgemein anerkannte Taxschemen.
+l)*
+Auslagen für Urlaub und Erholungsaufenthalte werden nicht über
+Sozialhilfe finanziert.
+m)* Die Richtlinien zur Berechnung von Elternbeiträgen werden nicht
+angewendet.
+n)*
+Die Pauschale für bedürftige Personen in stationären Einrichtungen
+beträgt 300 Franken.
+1bis
+Junge Erwachsene erhalten nur im Ausnahmefall Unterstützungsleistungen, die ein eigenständiges Wohnen ausserhalb des Elternhauses ermöglichen. Ist das eigenständige Wohnen gerechtfertigt, gelten zusätzlich die
+nachfolgenden Ausnahmen von den SKOS-Richtlinien:*
+a)
+Grundbedarf für den Lebensunterhalt (GBL): Die Ansätze gelten mit
+einer Kürzung von 20%.
+b)
+Wohnkosten: Diese werden grundsätzlich nur bis zur Hälfte der ortsüblichen Höhe vergütet. Dieser Kostenrahmen kann ausnahmsweise
+überschritten werden, wenn nachweislich kein Wohnraum innerhalb
+dieses Preissegments verfügbar ist.
+c)
+Integrationszulage: Wird eine Berufsausbildung absolviert, kann
+eine Integrationszulage von maximal 100 Franken ausgerichtet werden.
+Für junge Erwachsene, welche mit eigenen Kindern zusammenleben, gelten die genannten Einschränkungen nicht.
+1ter
+Teuerungsausgleiche auf den Grundbedarf für den Lebensunterhalt
+werden nicht automatisch übernommen. Diese sind durch den Regierungsrat nach Anhörung der Einwohnergemeinden zu beschliessen.*
 2
 Für asylsuchende und vorläufig aufgenommene Personen wird der tarifliche Teil der SKOS-Richtlinien nicht angewendet.
 3
-Personen, die mit rechtskräftigem Nichteintretens- oder Abweisungsentscheid weggewiesen werden, erhalten keine Leistungen nach den SKOSRichtlinien. Sie sind nur im Rahmen der Nothilfe zu unterstützen. Vorbehalten bleiben Härtefälle. Der Regierungsrat erlässt Richtlinien.
+Personen, die mit rechtskräftigem Nichteintretens- oder Abweisungsentscheid weggewiesen werden und solche die Mehrfachgesuche gestellt haben, erhalten keine Leistungen nach den SKOS-Richtlinien. Sie sind nur im
+Rahmen der Nothilfe zu unterstützen. Vorbehalten bleiben Härtefälle. Der
+Regierungsrat erlässt Richtlinien. Diese gelten auch für die reguläre Sozialhilfe im Falle von Sanktionen gemäss Ansatz 1 Buchstabe a).*
 § 94
 Darlehen
 1
@@ -1177,7 +1306,11 @@ Lebensunterhaltes ein Darlehen gewähren.
 Mitteilung und Abrechnung mit den Sozialregionen
 1
 Die Sozialregionen müssen dem Amt für soziale Sicherheit die Ausrichtung wirtschaftlicher Hilfe innert 30 Tagen seit der Beschlussfassung mitteilen. Bei verspäteter Mitteilung besteht kein Anspruch auf Kostenbeteiligung oder Vergütung der Unterstützungskosten.
+24
+
+831.2
 2
+
 Die Sozialregionen stellen dem Amt für soziale Sicherheit innert 30 Tagen
 nach Ablauf des Semesters ihre Semesterabrechnungen zu.
 3
@@ -1199,33 +1332,30 @@ a)
 die Verordnung über die Ehe- und Familienberatung vom 24. September 19911);
 b)
 die Vollzugsverordnung zum Gesetz über Vorschüsse für den Unterhalt von Kindern vom 16. November 19992);
-1)
-2)
-
-22
-
-GS 92, 223 (BGS 212.217).
-GS 94, 960 (BGS 212.222.1).
-
-831.2
 c)
+die Verordnung über die Verwendung des Alkoholzehntels vom
+27. Juni 19393);
 d)
+die Pflegekinderverordnung vom 2. Juni 1987 4);
 e)
+die Verordnung über die vorläufige Einführung des neuen Obligationenrechts über die Miete und die nicht landwirtschaftliche Pacht
+vom 29. Mai 19905);
 f)
+die Verordnung über das Bestattungswesen vom 13. Juni 1969 6);
 g)
+die Verordnung zum Einführungsgesetz zu den Bundesgesetzen
+über die Alters- und Hinterlassenenversicherung und über die Invalidenversicherung (VV AHV/IV-SO) vom 10. Juni 1997 7);
 h)
+die Verordnung über das Schiedsgericht in der Invalidenversicherung
+vom 29. September 19878);
 i)
+die Verordnung zum Gesetz über Ergänzungsleistungen zur Alters-,
+Hinterlassenen- und Invalidenversicherung vom 7. Januar 1966 9);
 j)
+die Verordnung über die Prämienverbilligung in der Krankenversicherung vom 1. September 199710);
 k)
-l)
-m)
-
-n)
-o)
-p)
-q)
-r)
-
+die Verordnung zum Bundesgesetz über die Unfallversicherung vom
+6. Dezember 198311);
 1)
 2)
 3)
@@ -1237,40 +1367,9 @@ r)
 9)
 10)
 11)
-12)
-13)
-14)
-15)
-16)
 
-die Verordnung über die Verwendung des Alkoholzehntels vom
-27. Juni 19391);
-die Pflegekinderverordnung vom 2. Juni 1987 2);
-die Verordnung über die vorläufige Einführung des neuen Obligationenrechts über die Miete und die nicht landwirtschaftliche Pacht
-vom 29. Mai 19903);
-die Verordnung über das Bestattungswesen vom 13. Juni 1969 4);
-die Verordnung zum Einführungsgesetz zu den Bundesgesetzen
-über die Alters- und Hinterlassenenversicherung und über die Invalidenversicherung (VV AHV/IV-SO) vom 10. Juni 1997 5);
-die Verordnung über das Schiedsgericht in der Invalidenversicherung
-vom 29. September 19876);
-die Verordnung zum Gesetz über Ergänzungsleistungen zur Alters-,
-Hinterlassenen- und Invalidenversicherung vom 7. Januar 1966 7);
-die Verordnung über die Prämienverbilligung in der Krankenversicherung vom 1. September 19978);
-die Verordnung zum Bundesgesetz über die Unfallversicherung vom
-6. Dezember 19839);
-die Vollzugsverordnung zum Kinderzulagengesetz vom 12. Juni
-197910);
-die Vollzugsverordnung zum Einführungsgesetz zum Bundesgesetz
-über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung sowie zum Bundesgesetz über die Arbeitsvermittlung und den Personalverleih (EG AVIG/AVG) vom 14. Dezember
-200411);
-die Vollzugsverordnung zum Gesetz über die öffentliche Sozialhilfe
-vom 23. Oktober 199512);
-die Vollzugsverordnung zum Gesetz über die Staats- und Gemeindebeiträge an den Bau und Betrieb von Jugendheimen, Eingliederungszentren und Geschützten Werkstätten vom 5. Juli 1971 13);
-die Verordnung über die Jugendförderung vom 24. März 1992 14);
-die Verordnung über die Organisation der kantonalen Behindertendienste vom 13. Januar 199715);
-die Vollzugsverordnung zum Alters- und Pflegeheimgesetz vom
-23. September 200216).
-
+GS 92, 223 (BGS 212.217).
+GS 94, 960 (BGS 212.222.1).
 GS 74, 545 (BGS 212.233.12).
 GS 90, 875 (BGS 121.239).
 GS 91, 657 (BGS 212.575).
@@ -1280,17 +1379,32 @@ GS 90, 988 (BGS 831.25).
 GS 83, 265 (BGS 831.32).
 GS 94, 222 (BGS 832.213).
 GS 89, 387 (BGS 832.32).
-GS 88, 130 (BGS 833.12).
-GS 99, 235 (BGS 834.13).
-GS 93, 808 (BGS 835.222).
-GS 85, 626 (BGS 837.12).
-GS 92, 436 (BGS 837.23).
-GS 94, 8 (BGS 837.41).
-GS 97, 244 (BGS 838.12).
 
-23
+25
 
 831.2
+l)
+
+die Vollzugsverordnung zum Kinderzulagengesetz vom 12. Juni
+19791);
+die Vollzugsverordnung zum Einführungsgesetz zum Bundesgesetz
+über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung sowie zum Bundesgesetz über die Arbeitsvermittlung und den Personalverleih (EG AVIG/AVG) vom 14. Dezember
+20042);
+die Vollzugsverordnung zum Gesetz über die öffentliche Sozialhilfe
+vom 23. Oktober 19953);
+die Vollzugsverordnung zum Gesetz über die Staats- und Gemeindebeiträge an den Bau und Betrieb von Jugendheimen, Eingliederungszentren und Geschützten Werkstätten vom 5. Juli 1971 4);
+die Verordnung über die Jugendförderung vom 24. März 1992 5);
+die Verordnung über die Organisation der kantonalen Behindertendienste vom 13. Januar 19976);
+die Vollzugsverordnung zum Alters- und Pflegeheimgesetz vom
+23. September 20027).
+
+m)
+
+n)
+o)
+p)
+q)
+r)
 § 98
 
 Übergangsbestimmungen
@@ -1303,12 +1417,7 @@ Sozialgesetzes anerkannt sind, behalten ihre Anerkennung bei.
 Die im Zeitpunkt des Inkrafttretens des Sozialgesetzes vom 31. Januar
 2007 bestehenden Anerkennungsbeschlüsse bleiben vorbehältlich der Bestimmungen des Sozialgesetzes und der Sozialverordnung weiterhin in
 Kraft. Die zuständige Behörde kann diese erneut vollständig überprüfen.
-§ 99bis* 2bis. Fachmitarbeitende ohne vorausgesetzte Qualifikationen
-1
-Bis zum 31. Dezember 2013 können Personen ohne die vorausgesetzten
-Qualifikationen als Fachmitarbeitende eingestellt werden, wenn sie während mindestens dreier Jahre in einer Einwohnergemeinde beruflich in der
-sozialen Arbeit, in der Sozialhilfe oder im Kindes- und Erwachsenenschutz
-erwerbstätig waren.*
+§ 99bis* …
 § 100* …
 § 101 Inkrafttreten
 1
@@ -1316,6 +1425,26 @@ Diese Verordnung tritt nach Genehmigung der einschlägigen Bestimmungen durch de
 Einspruchsrecht des Kantonsrates.
 2
 Die §§ 38 und 39 treten auf den 1. Januar 2009 in Kraft.
+
+1)
+2)
+3)
+4)
+5)
+6)
+7)
+
+26
+
+GS 88, 130 (BGS 833.12).
+GS 99, 235 (BGS 834.13).
+GS 93, 808 (BGS 835.222).
+GS 85, 626 (BGS 837.12).
+GS 92, 436 (BGS 837.23).
+GS 94, 8 (BGS 837.41).
+GS 97, 244 (BGS 838.12).
+
+831.2
 Die Einspruchsfrist ist am 10. Januar 2008 unbenutzt abgelaufen.
 Vom Eidg. Departement des Innern und vom Eidg. Volkswirtschaftsdepartement am 29. November 2007 genehmigt.
 Publiziert im Amtsblatt vom 18. Dezember 2007.
@@ -1323,7 +1452,7 @@ Bundesgenehmigung der Änderungen vom:
 - 31. März 2009 am 26. November 2009;
 - 7. Dezember 2009 am 1. April 2010.
 
-24
+27
 
 831.2
 * Änderungstabelle - Nach Beschluss
@@ -1447,7 +1576,6 @@ Titel 3.2.1.
 07.12.2009
 05.01.2010
 05.01.2010
-31.10.2011
 
 01.01.2009
 01.01.2009
@@ -1464,7 +1592,6 @@ Titel 3.2.1.
 01.01.2010
 01.04.2010
 01.04.2010
-01.01.2012
 
 § 59 Abs. 1
 § 59bis
@@ -1481,7 +1608,8 @@ Titel 3.2.2.
 § 100
 Titel 4.5.
 § 91bis
-§ 70 Abs. 1
+
+28
 
 Änderung
 totalrevidiert
@@ -1533,15 +1661,13 @@ eingefügt
 aufgehoben
 eingefügt
 eingefügt
-geändert
 
 GS Fundstelle
-GS 2011, 54
-
-25
+-
 
 831.2
 Beschluss
+31.10.2011
 31.10.2011
 03.09.2012
 03.09.2012
@@ -1552,6 +1678,7 @@ Beschluss
 
 Inkrafttreten
 01.01.2012
+01.01.2012
 01.01.2013
 01.01.2013
 01.01.2013
@@ -1560,6 +1687,7 @@ Inkrafttreten
 01.01.2013
 
 Element
+§ 70 Abs. 1
 § 70 Abs. 2
 § 38 Abs. 2, b)
 § 99bis Abs. 1
@@ -1569,14 +1697,109 @@ Element
 § 59ter
 
 11.12.2012
+25.08.2014
+25.08.2014
+25.08.2014
+25.08.2014
+25.08.2014
+25.08.2014
+25.08.2014
+25.08.2014
+16.09.2014
 
 01.01.2013
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
 
 § 59ter Abs. 2
+§ 6 Abs. 1
+§ 6 Abs. 1, a)
+§ 6 Abs. 1, b)
+§ 6 Abs. 1, c)
+§ 6 Abs. 2
+§ 38 Abs. 2
+§ 39 Abs. 1
+§ 99bis
+§ 93
 
-26
+16.09.2014
+16.09.2014
+16.09.2014
+16.09.2014
+16.09.2014
+16.09.2014
+16.09.2014
+16.09.2014
+16.09.2014
+16.09.2014
+16.09.2014
+16.09.2014
+16.09.2014
+16.09.2014
+16.09.2014
+16.09.2014
+16.09.2014
+16.09.2014
+23.09.2014
+23.09.2014
+23.09.2014
+23.09.2014
+
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+
+§ 93 Abs. 1
+§ 93 Abs. 1, a)
+§ 93 Abs. 1, b)
+§ 93 Abs. 1, c)
+§ 93 Abs. 1, d)
+§ 93 Abs. 1, e)
+§ 93 Abs. 1, f)
+§ 93 Abs. 1, g)
+§ 93 Abs. 1, h)
+§ 93 Abs. 1, i)
+§ 93 Abs. 1, j)
+§ 93 Abs. 1, k)
+§ 93 Abs. 1, l)
+§ 93 Abs. 1, m)
+§ 93 Abs. 1, n)
+§ 93 Abs. 1bis
+§ 93 Abs. 1ter
+§ 93 Abs. 3
+Titel 3.3.1.
+Titel 3.3.2.
+§ 66bis
+§ 66ter
 
 Änderung
+geändert
 geändert
 geändert
 geändert
@@ -1586,8 +1809,41 @@ geändert
 Sachüberschrift
 geändert
 geändert
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+geändert
+geändert
+aufgehoben
+Sachüberschrift
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 GS Fundstelle
+GS 2011, 54
 GS 2011, 54
 GS 2012, 55
 GS 2012, 55
@@ -1596,21 +1852,69 @@ GS 2012, 81
 GS 2012, 81
 GS 2012, 81
 GS 2012, 81
+GS 2014, 32
+GS 2014, 32
+GS 2014, 32
+GS 2014, 32
+GS 2014, 32
+GS 2014, 32
+GS 2014, 32
+GS 2014, 32
+GS 2014, 41
+GS 2014, 41
+GS 2014, 41
+GS 2014, 41
+GS 2014, 41
+GS 2014, 41
+GS 2014, 41
+GS 2014, 41
+GS 2014, 41
+GS 2014, 41
+GS 2014, 41
+GS 2014, 41
+GS 2014, 41
+GS 2014, 41
+GS 2014, 41
+GS 2014, 41
+GS 2014, 41
+GS 2014, 41
+GS 2014, 41
+GS 2014, 43
+GS 2014, 43
+GS 2014, 43
+GS 2014, 43
+
+29
 
 831.2
 * Änderungstabelle - Nach Artikel
 Element
 §6
+§ 6 Abs. 1
+§ 6 Abs. 1, a)
+§ 6 Abs. 1, b)
+§ 6 Abs. 1, c)
+§ 6 Abs. 2
 § 15bis
 § 19
 
 Beschluss
 17.06.2008
+25.08.2014
+25.08.2014
+25.08.2014
+25.08.2014
+25.08.2014
 25.11.2008
 25.11.2008
 
 Inkrafttreten
 01.01.2009
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
 01.01.2009
 01.01.2009
 
@@ -1623,8 +1927,10 @@ Inkrafttreten
 § 23 Abs. 2
 § 28 Abs. 2
 § 38
+§ 38 Abs. 2
 § 38 Abs. 2, b)
 § 39
+§ 39 Abs. 1
 Titel 3.2.
 Titel 3.2.1.
 § 46
@@ -1638,8 +1944,10 @@ Titel 3.2.1.
 11.12.2012
 25.11.2008
 17.06.2008
+25.08.2014
 03.09.2012
 17.06.2008
+25.08.2014
 25.11.2008
 25.11.2008
 25.11.2008
@@ -1653,8 +1961,10 @@ Titel 3.2.1.
 01.01.2013
 01.01.2009
 01.01.2009
+01.01.2015
 01.01.2013
 01.01.2009
+01.01.2015
 01.01.2009
 01.01.2009
 01.01.2009
@@ -1728,145 +2038,279 @@ Titel 3.2.1.
 01.01.2009
 01.01.2013
 
+30
+
+Änderung
+totalrevidiert
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+eingefügt
+Sachüberschrift
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+totalrevidiert
+geändert
+eingefügt
+totalrevidiert
+geändert
+geändert
+totalrevidiert
+geändert
+geändert
+geändert
+Sachüberschrift
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+Sachüberschrift
+geändert
+aufgehoben
+Sachüberschrift
+geändert
+geändert
+eingefügt
+eingefügt
+Sachüberschrift
+geändert
+
+GS Fundstelle
+GS 2014, 32
+GS 2014, 32
+GS 2014, 32
+GS 2014, 32
+GS 2014, 32
+GS 2012, 81
+GS 2012, 81
+GS 2014, 32
+GS 2012, 55
+GS 2014, 32
+GS 2012, 81
+GS 2012, 81
+
+831.2
+Element
 § 59ter Abs. 2
 § 60
 § 60bis
 § 60ter
 § 60quater
 Titel 3.2.2.
+Titel 3.3.1.
 § 63
 § 64
+§ 65 Abs. 4
+Titel 3.3.2.
+§ 66bis
+§ 66ter
+§ 70 Abs. 1
+§ 70 Abs. 2
+Titel 4.5.
+§ 91bis
+§ 93
 
+Beschluss
 11.12.2012
 25.11.2008
 25.11.2008
 25.11.2008
 25.11.2008
 25.11.2008
+23.09.2014
 31.03.2009
 07.12.2009
+07.12.2009
+23.09.2014
+23.09.2014
+23.09.2014
+31.10.2011
+31.10.2011
+05.01.2010
+05.01.2010
+16.09.2014
 
+Inkrafttreten
 01.01.2013
 01.01.2009
 01.01.2009
 01.01.2009
 01.01.2009
 01.01.2009
+01.01.2015
 01.01.2010
 01.01.2010
+01.01.2010
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2012
+01.01.2012
+01.04.2010
+01.04.2010
+01.01.2015
 
-Änderung
-totalrevidiert
-eingefügt
-Sachüberschrift
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-totalrevidiert
-geändert
-eingefügt
-totalrevidiert
-geändert
-totalrevidiert
-geändert
-geändert
-Sachüberschrift
-geändert
-geändert
-eingefügt
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-Sachüberschrift
-geändert
-aufgehoben
-Sachüberschrift
-geändert
-geändert
-eingefügt
-eingefügt
-Sachüberschrift
-geändert
-geändert
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-geändert
-totalrevidiert
-totalrevidiert
-
-GS Fundstelle
-GS 2012, 81
-GS 2012, 81
-GS 2012, 55
-GS 2012, 81
-GS 2012, 81
-GS 2012, 81
--
-
-27
-
-831.2
-Element
-§ 65 Abs. 4
-§ 70 Abs. 1
-§ 70 Abs. 2
-Titel 4.5.
-§ 91bis
+§ 93 Abs. 1
+§ 93 Abs. 1, a)
+§ 93 Abs. 1, b)
+§ 93 Abs. 1, c)
+§ 93 Abs. 1, d)
+§ 93 Abs. 1, e)
+§ 93 Abs. 1, f)
+§ 93 Abs. 1, g)
+§ 93 Abs. 1, h)
+§ 93 Abs. 1, i)
+§ 93 Abs. 1, j)
+§ 93 Abs. 1, k)
+§ 93 Abs. 1, l)
+§ 93 Abs. 1, m)
+§ 93 Abs. 1, n)
+§ 93 Abs. 1bis
+§ 93 Abs. 1ter
+§ 93 Abs. 3
 § 99
+§ 99bis
 § 99bis
 § 99bis Abs. 1
 § 100
 
-28
-
-Beschluss
-07.12.2009
-31.10.2011
-31.10.2011
-05.01.2010
-05.01.2010
+16.09.2014
+16.09.2014
+16.09.2014
+16.09.2014
+16.09.2014
+16.09.2014
+16.09.2014
+16.09.2014
+16.09.2014
+16.09.2014
+16.09.2014
+16.09.2014
+16.09.2014
+16.09.2014
+16.09.2014
+16.09.2014
+16.09.2014
+16.09.2014
 25.11.2008
 17.06.2008
+25.08.2014
 03.09.2012
 07.12.2009
 
-Inkrafttreten
-01.01.2010
-01.01.2012
-01.01.2012
-01.04.2010
-01.04.2010
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
 01.01.2009
 01.01.2009
+01.01.2015
 01.01.2013
 01.01.2010
 
 Änderung
+geändert
+aufgehoben
+eingefügt
+eingefügt
 eingefügt
 geändert
-geändert
-eingefügt
 eingefügt
 totalrevidiert
+totalrevidiert
 eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+Sachüberschrift
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+totalrevidiert
+eingefügt
+aufgehoben
 geändert
 aufgehoben
 
 GS Fundstelle
+GS 2012, 81
+GS 2014, 43
+GS 2014, 43
+GS 2014, 43
+GS 2014, 43
 GS 2011, 54
 GS 2011, 54
+GS 2014, 41
+GS 2014, 41
+GS 2014, 41
+GS 2014, 41
+GS 2014, 41
+GS 2014, 41
+GS 2014, 41
+GS 2014, 41
+GS 2014, 41
+GS 2014, 41
+GS 2014, 41
+GS 2014, 41
+GS 2014, 41
+GS 2014, 41
+GS 2014, 41
+GS 2014, 41
+GS 2014, 41
+GS 2014, 41
+GS 2014, 41
+GS 2014, 32
 GS 2012, 55
 -
+
+31
