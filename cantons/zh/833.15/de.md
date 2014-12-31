@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "833.15"
 title: "Gebührenreglement BVS"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/133937/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/133941/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23919"
 format: "pdf"
 ---
@@ -22,21 +22,39 @@ beschliesst:
 § 1. Dieses Reglement bestimmt die Gebühren, welche die BVG- Gegenstand
 und Stiftungsaufsicht des Kantons Zürich (BVS) für ihre Tätigkeiten
 erhebt.
-§ 2. 1 Die jährliche Aufsichtsgebühr für Vorsorgeeinrichtungen Jährliche
-und Einrichtungen, die nach ihrem Zweck der beruflichen Vorsorge Aufsichtsgebühr
-dienen (§ 2 Abs. 1 und 3 BVSG3), wird aufgrund des Bruttovermögens a. Vorsorgeeinschliesslich Rückkaufswerten aus Versicherungsverträgen mittels einrichtungen
-der im Anhang aufgeführten Formel festgelegt.
+§ 2. 1 Die jährliche Aufsichtsgebühr für Vorsorgeeinrichtungen und Jährliche
+Einrichtungen, die nach ihrem Zweck der beruflichen Vorsorge dienen Aufsichtsgebühr
+(§ 2 Abs. 1 und 3 BVSG), wird aufgrund des Bruttovermögens ein- a. Vorsorgeschliesslich Rückkaufswerten aus Versicherungsverträgen mittels der einrichtungen
+im Allgemeinen
+im Anhang 1 aufgeführten Formel festgelegt.7
 2 Die jährliche Aufsichtsgebühr beträgt mindestens Fr. 600.
 3 Die maximale Gebühr von Fr. 15 600 wird ab einem Bruttovermögen einschliesslich Rückkaufswerten aus Versicherungsverträgen von
 500 Mio. Franken erhoben.
-§ 3. 1 Die jährliche Aufsichtsgebühr für beaufsichtigte Stiftungen b. Klassische
-gemäss § 2 Abs. 2 BVSG3 bemisst sich nach der Höhe des Bruttovermö- Stiftungen
+§ 2 a.6 1 Die jährliche Aufsichtsgebühr für Vorsorgeeinrichtungen b. Sammel- und
+(§ 2 Abs. 1 und 3 BVSG), denen mehrere, wirtschaftlich oder finanziell Gemeinschaftsnicht eng verbundene Arbeitgeber angeschlossen sind (Sammel- und einrichtungen
+Gemeinschaftseinrichtungen), wird aufgrund des Bruttovermögens einschliesslich Rückkaufswerten aus Versicherungsverträgen mittels der
+im Anhang 2 aufgeführten Formel festgelegt.
+2 Als Sammel- und Gemeinschaftseinrichtungen gelten auch Verbandsvorsorgeeinrichtungen.
+3 Die jährliche Aufsichtsgebühr beträgt mindestens Fr. 600.
+4 Die maximale Gebühr von Fr. 60 600 wird ab einem Bruttovermögen einschliesslich Rückkaufswerte aus Versicherungsverträgen von
+11,25 Mrd. Franken erhoben.
+§ 3. 1 Die jährliche Aufsichtsgebühr für beaufsichtigte Stiftungen c.7 Klassische
+gemäss § 2 Abs. 2 BVSG bemisst sich nach der Höhe des Bruttovermö- Stiftungen
 gens. Sie beträgt zwei Drittel der nach § 2 berechneten Gebühr.
 2 Bei Stiftungen, die vom Kanton Staatsbeiträge erhalten, werden
 die Gebühren gemäss Abs. 1 halbiert.
-§ 4. 1 Die Gebühr für Prüfungen, Verfügungen und weitere Dienst- Weitere
-leistungen wird innerhalb des folgenden Gebührenrahmens nach Auf- Gebühren
-wand festgesetzt:
+
+1. 1. 15 - 87
+
+1
+
+833.15
+Weitere
+Gebühren
+
+Gebührenreglement BVS (GebR-BVS)
+
+§ 4. 1 Die Gebühr für Prüfungen, Verfügungen und weitere Dienstleistungen wird innerhalb des folgenden Gebührenrahmens nach Aufwand festgesetzt:
 Gebühr in Fr.
 
 a.
@@ -46,36 +64,25 @@ d.
 e.
 f.
 g.
-
-Aufsichtsübernahme
-Entlassung aus der Aufsicht
-Eintrag ins Register für die berufliche Vorsorge
-Änderung oder Löschung eines Registereintrags
-Genehmigung Schlussbericht
-Genehmigung Aufhebung
-Genehmigung Fusion
-
-1. 1. 13 - 79
-
-1 000– 5 000
-500– 2 500
-250– 2 500
-250– 2 500
-250– 2 500
-1 000–20 000
-1 000–30 000
-
-1
-
-833.15
-
-Gebührenreglement BVS (GebR-BVS)
-
 h.
 i.
 j.
 k.
 
+Aufsichtsübernahme
+1 000– 5 000
+Entlassung aus der Aufsicht
+500– 2 500
+Eintrag ins Register für die berufliche Vorsorge
+250– 2 500
+Änderung oder Löschung eines Registereintrags
+250– 2 500
+Genehmigung Schlussbericht
+250– 2 500
+Genehmigung Aufhebung
+1 000–20 000
+Genehmigung Fusion
+1 000–30 000
 Genehmigung Urkundenänderung
 500–10 000
 Prüfung von Reglementen und deren Änderungen
@@ -106,15 +113,24 @@ Anpassung
 
 § 7. Die Gebührensätze dieses Reglements werden spätestens
 dann angepasst, wenn sich zeigen sollte, dass damit die Untergrenze des
-erforderlichen Eigenkapitals gemäss § 20 BVSG3 nicht in angemessener Frist erreicht werden kann oder wenn sich die Überschreitung der
+erforderlichen Eigenkapitals gemäss § 20 BVSG nicht in angemessener Frist erreicht werden kann oder wenn sich die Überschreitung der
 Obergrenze abzeichnet.
 
-Übergangsrecht
+2
 
-§ 8. 1 Die jährliche Aufsichtsgebühr für die Jahresrechnungen mit
+Gebührenreglement BVS (GebR-BVS)
+
+833.15
+
+§ 8. 1 Die jährliche Aufsichtsgebühr für die Jahresrechnungen mit Übergangsrecht
 Abschluss per 31. Dezember 2012 und später richtet sich nach §§ 2 und 3.
 2 Die Gebühren für Prüfungen, Verfügungen und weitere Dienstleistungen, die nach dem 31. Dezember 2012 erbracht werden, richten
 sich nach § 4.
+
+Übergangsbestimmung zur Änderung vom 7. Oktober 2014
+(OS 69, 581)
+Die jährliche Aufsichtsgebühr für die Jahresrechnungen mit Abschluss per 31. Dezember 2014 und später richtet sich nach §§ 2, 2 a
+und 3.
 
 1
 
@@ -124,27 +140,48 @@ am 24. Oktober 2012.
 3 LS 833.1.
 4 SR 831.40.
 5 SR 831.435.1.
+6 Eingefügt durch B vom 7. Oktober 2014 (OS 69, 581; ABl 2014-11-07). In
+Kraft seit 1. Januar 2015.
+7 Fassung gemäss B vom 7. Oktober 2014 (OS 69, 581; ABl 2014-11-07). In Kraft
+seit 1. Januar 2015.
+1. 1. 15 - 87
 
-2
-
-Gebührenreglement BVS (GebR-BVS)
+3
 
 833.15
 
-Anhang
+Gebührenreglement BVS (GebR-BVS)
+
+Anhang 17
 Jährliche Aufsichtsgebühr (§ 2)
 Die jährliche Aufsichtsgebühr G für Vorsorgeeinrichtungen gemäss
 § 2 Abs. 1 berechnet sich nach folgender Formel:
 
-(1 - e-0.008 · v)
-G = 600 + 15 000 · ௅௅௅௅௅௅௅௅௅௅
-(1 - e-4)
+‫ ܩ‬ൌ ͸ͲͲ ൅ ͳͷͲͲͲ ‫כ‬
+
+ሺͳ െ ݁ ି଴Ǥ଴଴଼‫כ‬ఔ ሻ
+ሺͳ െ ݁ ିସ ሻ
+
 Legende:
 G = jährliche Aufsichtsgebühr in Franken
 e = Eulersche Zahl (2.7182…)
 v = Bruttovermögen in Mio. Franken (einschliesslich Rückkaufswerte
 aus Versicherungsverträgen)
 
-1. 1. 13 - 79
+Anhang 26
+Jährliche Aufsichtsgebühr (§ 2 a)
+Die jährliche Aufsichtsgebühr G für Sammel- und Gemeinschaftseinrichtungen gemäss § 2 a Abs. 1 berechnet sich nach folgender Formel:
 
-3
+‫ ܩ‬ൌ ͸ͲͲ ൅ ͳͷͲͲͲ ‫כ‬
+
+ሺͳ െ ݁ ି଴Ǥ଴଴଼‫כ‬ఔ ሻ
+൅ Ͷߥ
+ሺͳ െ ݁ ିସ ሻ
+
+Legende:
+G = jährliche Aufsichtsgebühr in Franken, maximal Fr. 60 600
+e = Eulersche Zahl (2.7182…)
+v = Bruttovermögen in Mio. Franken (einschliesslich Rückkaufswerte
+aus Versicherungsverträgen)
+
+4
