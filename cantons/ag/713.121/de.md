@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "713.121"
 title: "Bauverordnung"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/5847/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/5849/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1539"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 713.121
 
 Bauverordnung (BauV)
-Vom 25. Mai 2011 (Stand 1. Januar 2013)
+Vom 25. Mai 2011 (Stand 1. Januar 2015)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 17 Abs. 4, 50 Abs. 4, 50a, 51, 52 Abs. 3, 53 Abs. 2, 56 Abs. 5,
@@ -169,9 +169,10 @@ einer «Baulinie für Einfriedungen» zu kennzeichnen.
 
 § 7
 Niveaulinien
-1
 Niveaulinien bezeichnen die Höhenlagen der Strassenachsen. Das Niveau von
 Strassenrändern kann durch Hilfsniveaulinien festgelegt werden.
+1
+
 § 8
 Gestaltungsplan (§ 21 BauG)
 1
@@ -328,8 +329,8 @@ Grenzabstand von 2 m, welcher mit schriftlicher Zustimmung der betroffenen Nachb
 Unterniveau- und unterirdische Bauten (Ziff. 2.4 und 2.5 Anhänge IVHB)
 sowie Parkierungs- und Verkehrsflächen
 1
-Unterniveaubauten dürfen mit Ausnahme der notwendigen Erschliessung das massgebende Terrain und bei Abgrabungen das tiefer gelegte Terrain um höchstens 80
-cm überragen (Mass f).
+Unterniveaubauten dürfen mit Ausnahme der notwendigen Erschliessung das massgebende Terrain und bei Abgrabungen das tiefer gelegte Terrain um höchstens
+80 cm überragen (Mass f).
 2
 Wenn die Gemeinde nichts anderes festlegt, müssen Unterniveau- und unterirdische Bauten sowie Parkierungs- und Verkehrsflächen einen Grenzabstand von wenigstens 50 cm einhalten. Er kann mit schriftlicher Zustimmung der betroffenen
 Nachbarn reduziert oder aufgehoben werden.
@@ -338,20 +339,35 @@ Nachbarn reduziert oder aufgehoben werden.
 Vorspringende Gebäudeteile (Ziff. 3.4 Anhänge IVHB; § 51 BauG)
 Vorspringende Gebäudeteile ragen höchstens 1,50 m, bei Klein- und Anbauten
 höchstens 60 cm über die Fassadenflucht (Mass a) und dürfen – mit Ausnahme von
-Dachvorsprüngen und Vordächern – nicht breiter sein als ein Drittel des zugehörigen
-Fassadenabschnitts (Mass b).
+Dachvorsprüngen und Vordächern – pro Gebäudeeinheit gesamthaft nicht breiter
+sein als ein Drittel des zugehörigen Fassadenabschnitts (Mass b). *
 2
-Die vorspringenden Gebäudeteile werden nicht in die Abstandsberechnung miteinbezogen.
+Sie dürfen den Grenz- und den Waldabstand unterschreiten und entsprechende
+Baulinien überschreiten. *
+3
+In den Abstandsraum von Strassen dürfen ragen: *
+a)
+Dachvorsprünge, wenn sie wenigstens 4,50 m über dem Strassenniveau liegen,
+b)
+andere vorspringende Gebäudeteile, wenn sie die Voraussetzungen für eine
+erleichterte Ausnahmebewilligung gemäss § 67a BauG erfüllen.
+4
+Abweichende Bestimmungen in Sondernutzungsplänen und Strassenbauprojekten
+bleiben vorbehalten. *
 1
 
 § 22
 Geschosshöhe (§ 49 BauG)
+1
 Die Geschosshöhe ist die Höhe von Oberkante bis Oberkante der fertigen Böden.
+
+7
+
+713.121
 2
+
 Wenn die Gemeinde die Geschosszahl festlegt, aber kein Mass für die Gesamthöhe
 oder Fassadenhöhe vorgibt, darf die Höhe der Vollgeschosse und des Attikageschosses im Durchschnitt höchstens 3,20 m betragen.
-1
-
 § 23
 Untergeschosse (Ziff. 6.2 Anhänge IVHB)
 1
@@ -359,11 +375,9 @@ Untergeschosse dürfen im Mittel nicht mehr als 80 cm (Mass b) über die Fassade
 2
 Soweit die Gemeinde nichts anderes festlegt, dürfen Untergeschosse auf höchstens
 einem Drittel der Fassadenlänge abgegraben werden.
-7
-
-713.121
 § 24
 Dachgeschosse (Ziff. 6.3 Anhänge IVHB)
+1
 Wenn die Gemeinde nichts anderes festlegt, darf
 a)
 die Kniestockhöhe (Mass b) nicht mehr als 1,20 m betragen,
@@ -372,13 +386,17 @@ die grosse Kniestockhöhe (Mass d) nicht mehr als 3,50 m betragen. Legt die
 Gemeinde kein Mass für die Gesamthöhe oder die giebelseitige Fassadenhöhe
 fest, darf die Gesamthöhe eines asymmetrischen Dachs die Gesamthöhe eines
 symmetrischen Dachs nicht überragen,
-c)
-die Dachfläche nur auf einem Geschoss und höchstens auf einem Drittel der
-Fassadenlänge durchbrochen werden. Auf weiteren Dachgeschossebenen sind
-zur Belüftung vereinzelte Dachflächenfenster zulässig, die eine Einbaugrösse
-von höchstens 0,5 m2 haben,
+c) * …
 d)
 die Dachneigung nicht steiler sein als 45°.
+1bis
+Dachdurchbrüche sind nur auf einem Geschoss zulässig und dürfen pro Gebäudeeinheit nicht breiter sein als zwei Drittel der Fassadenlänge. Ist das Gebäude geschützt oder liegt es in einer Zone mit erhöhten Anforderungen an das Orts- und
+Landschaftsbild, namentlich einer Dorf-, Altstadt-, Kern- oder Weilerzone, sind
+Dachdurchbrüche nur auf einem Drittel der Fassadenlänge erlaubt. Weitergehende
+Einschränkungen des kommunalen Rechts bleiben vorbehalten. 1) *
+1ter
+Auf weiteren Dachgeschossebenen sind vereinzelte Dachflächenfenster mit einer
+Einbaugrösse bis 0,75 m² zulässig. *
 2
 Als Dachdurchbrüche gelten Dachaufbauten, die der Vergrösserung der Nutzfläche
 dienen, sowie Dacheinschnitte, Dachflächenfenster und spezielle Giebelkonstruktionen. Bei dreieckigen Dachaufbauten wird die Breite auf einem Drittel der Höhe
@@ -386,16 +404,24 @@ gemessen.
 3
 Mansarden- und Tonnendächer dürfen nur erstellt werden, wenn die Gemeinden
 sie ausdrücklich zulassen.
-1
-
 § 25
 Attikageschosse (Ziff. 6.4 Anhänge IVHB)
 1
 Die Grundfläche eines Attikageschosses darf höchstens 60 % der Fläche eines
-Vollgeschosses betragen. Das Attikageschoss muss so platziert werden, dass es auf
-einer Längs- oder Breitseite mindestens um das Mass seiner Höhe gegenüber dem
-darunterliegenden Geschoss zurückversetzt ist. Soweit die Nachbargrundstücke
-nicht übermässig beeinträchtigt werden, ist im Übrigen die Anordnung der Grundfläche frei.
+Vollgeschosses betragen. Balkone zählen nicht zur Vollgeschossfläche. *
+
+1)
+
+8
+
+Siehe dazu § 63 Abs. 3
+
+713.121
+1bis
+
+Das Attikageschoss muss so platziert werden, dass es auf einer Längs- oder
+Breitseite mindestens um das Mass seiner Höhe gegenüber dem darunterliegenden
+Geschoss zurückversetzt ist. Soweit die Nachbargrundstücke nicht übermässig beeinträchtigt werden, ist im Übrigen die Anordnung der Grundfläche frei. *
 2
 Dachvorsprünge bis 60 cm sind ohne Anrechnung an die Grundfläche zulässig.
 § 26
@@ -415,12 +441,9 @@ Wenn die Gemeinde nichts anderes festlegt, kann der Gebäudeabstand zwischen
 Gebäuden auf dem gleichen Grundstück reduziert oder aufgehoben werden, wenn
 die architektonischen, gesundheits- und feuerpolizeilichen Anforderungen gewahrt
 bleiben.
-
-8
-
-713.121
 § 28
 Einfriedungen, Stützmauern und Böschungen (§ 47 BauG)
+1
 Wenn die Gemeinde nichts anderes festlegt, dürfen Einfriedungen baulicher Art
 und Stützmauern
 a)
@@ -438,11 +461,12 @@ Böschungen sind standfest zu errichten. Bei Neigungsverhältnissen von mehr als
 Strassen-, Wald- und Gewässerabstände sowie andere, namentlich durch Baulinien
 und Sichtzonen besonders geregelte Abstände gehen den Grenzabstandsvorschriften
 vor.
-1
 
+9
+
+713.121
 § 29
 Abstand zum Kulturland
-1
 Wenn die Gemeinde nichts anderes festlegt, muss gegenüber der Bauzonengrenze
 ein Abstand eingehalten werden, der
 a)
@@ -451,6 +475,8 @@ b)
 für Stütz- und Einfriedungsmauern 60 cm beträgt. Für Stützmauern, die grösser sind als 2,40 m, erhöht sich der Abstand um die Mehrhöhe.
 2
 Grenzabstandsvorschriften, die einen grösseren Abstand verlangen, bleiben anwendbar.
+1
+
 § 30
 Baulinien (Ziff. 7.3 Anhänge IVHB)
 Die Gemeinden können besondere Baulinien festlegen wie namentlich Pflichtbaulinien, die verpflichten, neue Gebäude und Gebäudeteile an die Baulinie zu stellen.
@@ -461,9 +487,6 @@ Baumassenziffer (Ziff. 8.3 Anhänge IVHB)
 1
 Bei der Berechnung der Baumassenziffer werden die Volumen offener Gebäudeteile, die weniger als zur Hälfte durch Abschlüsse umgrenzt sind, nicht angerechnet.
 
-9
-
-713.121
 4. Ausnützungsziffer
 § 32
 Ausnützungsziffer (§§ 50 und 169 Abs. 8 BauG)
@@ -484,7 +507,12 @@ technische Räume für Heizung, Wasser, Elektroversorgung, Maschinenräume für 
 3.
 angemessene Einstellräume für Motorfahrzeuge, Velos, Kinderwagen
 und dergleichen,
+
+10
+
+713.121
 4.
+
 Korridore, Treppen und Aufzüge, die überwiegend nicht anrechenbare
 Räume erschliessen,
 5.
@@ -512,9 +540,6 @@ Grund-, Grob- und Feinerschliessung.
 5
 Bei Arealüberbauungen und parzellenübergreifenden Überbauungen ist die Ausnützungsziffer gesamthaft, ohne Aufteilung des Baugrundstücks in Einzelparzellen,
 einzuhalten.
-10
-
-713.121
 § 33
 Wärmedämmung
 1
@@ -527,6 +552,10 @@ Wenn die Gemeinde nichts anderes festlegt, kann der Gemeinderat die Übertragung
 das Orts-, Quartier- und Landschaftsbild nicht übermässig beeinträchtigt wird. Die
 Übertragung über eine Zonengrenze ist nur innerhalb von Sondernutzungsplänen
 und Arealüberbauungen zulässig.
+
+11
+
+713.121
 § 35
 Nutzungsbonus (§ 50 BauG)
 1
@@ -546,31 +575,39 @@ Nutzungsziffer zulassen, wird kein zusätzlicher Nutzungsbonus gewährt.
 
 5. Energetische Sanierung
 § 36
-Energetische Sanierung von Bauten und Anlagen (§ 51 BauG)
-Bei bestehenden Bauten und Anlagen sind durch Wärmedämm-Massnahmen bedingte Abweichungen von Vorschriften, welche Abstände, Nutzungsziffern oder
-Gebäudeabmessungen betreffen, zulässig.
+
+Energetische Sanierung von Bauten und Anlagen (§ 51 Abs. 2 BauG,
+Art. 9 Abs. 3 lit. e EnG 2)) *
+1
+Bei bestehenden Bauten und Anlagen ist eine für die Wärmedämmung oder zur
+besseren Nutzung einheimischer erneuerbarer Energien erforderliche Abweichung
+von den Vorschriften betreffend Gebäudemasse, Abstände und Baulinien um höchstens 20 cm zulässig. Ebenfalls ist eine dadurch entstehende Überschreitung der Nutzungsziffern erlaubt. *
 2
 Unterschreiten die Bauten und Anlagen den Strassenabstand, ist für eine zusätzliche Abstandsunterschreitung gegenüber Kantonsstrassen die Zustimmung des Departements, gegenüber Gemeindestrassen und Privatstrassen im Gemeingebrauch die
 Zustimmung des Gemeinderats erforderlich.
-1
 
-1)
-
-Die Reglemente sind veröffentlicht unter: www.minergie.ch > Dokumente & Tools >
-MINERGIE® bzw. MINERGIE-P®. Sie sind einsehbar beim Departement Bau, Verkehr
-und Umwelt.
-
-11
-
-713.121
 6. Hindernisfreies Bauen
 § 37
 Anforderungen (§ 53 BauG)
 1
 Öffentlich zugängliche Bauten und Anlagen, Gebäude mit mehr als
 50 Arbeitsplätzen und Mehrfamilienhäuser sind nach Massgabe der Norm SIA 500
-«Hindernisfreie Bauten», Ausgabe 2009, des Schweizerischen Ingenieur- und Architektenvereins (SIA) 1) hindernisfrei zu erstellen.
+«Hindernisfreie Bauten», Ausgabe 2009, des Schweizerischen Ingenieur- und Architektenvereins (SIA) 3) hindernisfrei zu erstellen. *
+1)
+
+2)
+3)
+
+12
+
+Die Reglemente sind veröffentlicht unter: www.minergie.ch > Dokumente & Tools > MINERGIE® bzw. MINERGIE-P®. Sie sind einsehbar beim Departement Bau, Verkehr und
+Umwelt.
+Energiegesetz (EnG) vom 26. Juni 1998 (SR 730.0)
+Die SIA-Normen können bezogen werden bei www.webnorm.ch.
+
+713.121
 2
+
 Ist bei einem Mehrfamilienhaus mit weniger als neun Wohneinheiten mindestens
 ein Vollgeschoss stufenlos zugänglich, kann die Erschliessung der übrigen Geschosse nur über Treppen erfolgen, wenn im Sinne der Anpassbarkeit gemäss der Norm
 SIA 500 die Voraussetzung erfüllt ist, dass bei Bedarf eine nachträgliche hindernisfreie Erschliessung aller Geschosse möglich ist.
@@ -603,17 +640,7 @@ c)
 gute Einordnung in das Orts-, Quartier- und Landschaftsbild,
 d)
 sorgfältige und rationelle Erschliessung und gemeinsame Autoabstellanlagen,
-
-1)
-
-12
-
-Die SIA-Normen können bezogen werden bei www.webnorm.ch und sind einsehbar beim
-Departement Bau, Verkehr und Umwelt.
-
-713.121
 e)
-
 energieeffiziente Gebäude, welche
 1.
 den MINERGIE®-Standard erreichen oder
@@ -627,7 +654,16 @@ g)
 gemeinsame Entsorgungseinrichtungen.
 3
 Der Gemeinderat kann verlangen, dass die Abstellplätze in unterirdischen Sammelgaragen zusammengefasst werden.
+
+1)
+
+SAR 773.211
+
+13
+
+713.121
 4
+
 Wenn die Gemeinde nichts anderes festlegt, dürfen Arealüberbauungen in folgenden Punkten von der Regelbauweise abweichen:
 a)
 Bauweise, Gebäudelänge, Gestaltung der Bauten (Gebäude- und Dachform),
@@ -637,6 +673,7 @@ c)
 Erhöhung der Ausnützungsziffer um 15 %.
 5
 Die Gemeinden können ein zusätzliches Geschoss zulassen.
+
 § 40
 Fachbericht
 1
@@ -649,7 +686,7 @@ die Arealüberbauung eine gesamthaft bessere Lösung als die Regelbauweise ermö
 Beschaffenheit von Strassen und Grundstückzufahrten (§§ 92, 113 BauG)
 Für die Beurteilung der Beschaffenheit öffentlicher Strassen gelten als Richtlinien
 die Normen des Schweizerischen Verbands der Strassen- und Verkehrsfachleute
-(VSS) 2)
+(VSS) 1) *
 a)
 SN 640 040b «Projektierung, Grundlagen; Strassentypen» vom April 1992,
 b)
@@ -661,19 +698,7 @@ vom April 1992,
 d)
 SN 640 044 «Projektierung, Grundlagen; Strassentyp: Sammelstrassen» vom
 April 1992,
-1
-
-1)
-2)
-
-SAR 773.211
-Die VSS-Normen können bezogen werden bei www.vss.ch und sind einsehbar beim Departement Bau, Verkehr und Umwelt.
-
-13
-
-713.121
 e)
-
 SN 640 045 «Projektierung, Grundlagen; Strassentyp: Erschliessungsstrassen»
 vom April 1992,
 f)
@@ -691,11 +716,20 @@ SN 640 271a «Kontrolle der Befahrbarkeit» vom August 1990.
 2
 Für die Gestaltung von Grundstückzufahrten gilt als Richtlinie die VSS-Norm SN
 640 050 «Grundstückzufahrten» vom Mai 1993.
+1
+
+1)
+
+14
+
+Die VSS-Normen können bezogen werden bei www.vss.ch.
+
+713.121
 § 42
 Sichtzonen (§ 110 BauG)
 1
 Für die Beurteilung der Sichtzonen gilt als Richtlinie das «Merkblatt Sicht an Knoten und Ausfahrten» des Departements Bau, Verkehr und Umwelt vom 1. März
-2011. 1)
+2011. 1) *
 2
 In den Sichtzonen muss eine freie Sicht in einer Höhe von 80 cm bis 3 m gewährleistet sein. Einzelne, die Sicht nicht hemmende Bäume, Stangen und Masten sind
 innerhalb der Sichtzonen zugelassen.
@@ -709,7 +743,7 @@ Parkfelderzahl (§ 56 BauG)
 1
 Für die Berechnung der Parkfelderzahl von Personenwagen gilt die VSS-Norm SN
 640 281 «Parkieren; Angebot an Parkfeldern für Personenwagen» vom 1. Februar
-2006. 2) Das vereinfachte Verfahren gemäss der Norm findet Anwendung für
+2006. 2) Das vereinfachte Verfahren gemäss der Norm findet Anwendung für *
 a)
 Wohnnutzungen,
 b)
@@ -722,37 +756,38 @@ In allen anderen Fällen ermittelt die Bauherrschaft die Anzahl Parkfelder sowie
 dadurch erzeugten Fahrten nach dem detaillierten Verfahren gemäss der Norm oder
 nach vergleichbaren Berechnungsgrundlagen, wie zum Beispiel nachweislichen
 Erfahrungswerten.
-
-1)
-2)
-
-14
-
-Das Merkblatt ist veröffentlicht unter www.ag.ch/verkehr > Daten und Fakten > Downloads.
-Die VSS-Norm kann bezogen werden bei www.vss.ch und ist einsehbar beim Departement
-Bau, Verkehr und Umwelt.
-
-713.121
 3
-
 Bei Standortfestsetzungen in Richt- und Nutzungsplänen wird für die Berechnung
 der erforderlichen Parkfelderzahl in einer ersten Annäherung vom Standort-Typ D
 der Norm ausgegangen, wenn nicht aufgrund der zentralen Lage, der Erschliessung
 mit öffentlichem Verkehr und der Nutzung offensichtlich ein anderer Standort-Typ
 vorliegt.
 4
-Für leichte Zweiräder gilt die VSS-Norm SN 640 065 «Leichter Zweiradverkehr;
-Abstellanlagen, Bedarfsermittlung» vom Oktober 1996 als Richtlinie. 1)
+Für Velos und Mofas gilt als Richtlinie die VSS-Norm SN 640 065 «Parkieren;
+Bedarfsermittlung und Standortwahl von Veloparkierungsanlagen» vom August
+2011. 2) *
 § 44
 Gestaltung
 1
-Für die technische Gestaltung der Parkfelder und Verkehrsflächen gilt als Richtlinie die VSS-Norm SN 640 291a «Parkieren; Anordnung und Geometrie der Parkierungsanlagen» vom 1. Februar 2006. 1)
+Für die technische Gestaltung der Parkfelder und Verkehrsflächen gilt als Richtlinie die VSS-Norm SN 640 291a «Parkieren; Anordnung und Geometrie der Parkierungsanlagen» vom 1. Februar 2006. 2) *
+1)
+2)
+
+Das Merkblatt ist veröffentlicht unter www.ag.ch/verkehr > Strasseninfrastruktur > Strassennetz > Sicht an Knoten und Ausfahrten.
+Die VSS-Norm kann bezogen werden bei www.vss.ch.
+
+15
+
+713.121
 2
-Für Abstellplätze für leichte Zweiräder gilt als Richtlinie die VSS-Norm SN 640
-066 «Leichter Zweiradverkehr; Abstellanlagen, Geometrie und Ausstattung» vom
-April 1996. 1)
+
+Für Parkierungsanlagen von Velos und Mofas gilt als Richtlinie die VSS-Norm SN
+640 066 «Parkieren; Projektierung von Veloparkierungsanlagen» vom August
+2011. 1) *
+
 § 45
 Grössere Parkierungsanlagen (§ 56 BauG)
+1
 Als grössere Parkierungsanlagen gelten Anlagen, deren Gesamtfläche (Parkfelder
 samt Verkehrsflächen) grösser als 2'000 m2 ist. Die Bodenfläche, die sie beanspruchen, darf bei einer Parkierungsanlage mit einer Gesamtfläche
 a)
@@ -763,8 +798,6 @@ aber 7'500 m².
 2
 Die Vorschrift gilt nicht für bestehende Parkierungsanlagen, die gesamthaft um
 höchstens 500 m2 ebenerdig erweitert werden.
-1
-
 § 46
 Baureife (§ 32 BauG)
 Die Bauherrschaft hat für Bauvorhaben, die ein motorisiertes Verkehrsaufkommen
@@ -780,16 +813,9 @@ Mobilitätsverhaltens beruht.
 Massnahmen zur Begrenzung des Verkehrsaufkommens des Bauprojekts sind verbindlich zu regeln.
 1
 
-1)
-
-Die VSS-Norm kann bezogen werden bei www.vss.ch und ist einsehbar beim Departement
-Bau, Verkehr und Umwelt.
-
-15
-
-713.121
 § 47
 Bewilligungspflichtige Benutzung öffentlicher Strassen (§ 103 BauG)
+1
 Eine über den Gemeingebrauch hinausgehende bewilligungspflichtige Benutzung
 einer öffentlichen Strasse liegt namentlich vor bei
 a)
@@ -804,11 +830,18 @@ nicht mehr gemeinverträglich sind.
 2
 Die Bewilligungsbehörde kann eine den Strassenkörper möglichst schonende Ausführung der Bauten und Anlagen nach dem neusten Stand der Technik verlangen.
 Dasselbe gilt für andere Arten der Benutzung.
+1)
+
+16
+
+Die VSS-Norm kann bezogen werden bei www.vss.ch.
+
+713.121
 3
+
 Erfolgt die Beurteilung ausserhalb eines Baubewilligungsverfahrens, sind Gesuche
 für bewilligungspflichtige Nutzungen von Kantonsstrassen bei der Kreisingenieurin
 oder dem Kreisingenieur einzureichen.
-1
 
 9. Strassenunterhalt
 § 48
@@ -825,10 +858,6 @@ exponierten Stellen erforderlich ist.
 2
 Der Kanton kann den ihm obliegenden Winterdienst gegen Entschädigung den
 Gemeinden mit ihrer Zustimmung ganz oder teilweise übertragen.
-
-16
-
-713.121
 
 10. Befreiung von der Baubewilligungspflicht und vereinfachtes
 Verfahren
@@ -855,7 +884,13 @@ Schaltkästen, Hydranten und dergleichen,
 g)
 Satellitenempfangsanlagen für Radio und Fernsehen mit einer Fläche bis zu
 0,5 m2,
+1
+
+17
+
+713.121
 h)
+
 einfache Feuerstellen für maximal 10 Personen ohne fest mit dem Boden verbundene Einrichtungen,
 i)
 Terrainveränderungen bis zu 80 cm Höhe oder Tiefe und bis zu 100 m2 Fläche,
@@ -873,13 +908,8 @@ c)
 Anlagen der Garten- und Aussenraumgestaltung wie Fusswege, Treppen,
 Brunnen, Feuerstellen und Gartencheminées, Pflanzentröge, künstlerische
 Plastiken sowie Teiche mit einer Fläche bis rund 10 m2,
-1
-
-17
-
-713.121
-Kleinstbauten mit einer Grundfläche bis 5 m2 und einer Gesamthöhe bis
-2,50 m, wie z.B. Gerätehäuschen und Fahrradunterstände,
+d) * Kleinstbauten mit einer Grundfläche bis 5 m² und einer Gesamthöhe bis
+2,50 m, wenn allfällige Immissionen nur minim sind, wie zum Beispiel Gerätehäuschen und Fahrradunterstände,
 e)
 bis zu einer Dauer von zwei Monaten
 1.
@@ -899,14 +929,6 @@ werden,
 c)
 anderen Plakaten während maximal sechs Wochen vor dem Beginn der Veranstaltung aufgestellt und müssen spätestens sieben Tage danach entfernt
 werden.
-4
-Die Errichtung von baubewilligungsfreien Bauten und Anlagen entbindet nicht von
-der Einhaltung aller übrigen Vorschriften. Ist eine Ausnahmebewilligung erforderlich, ist ein Baubewilligungsverfahren durchzuführen; davon ausgenommen sind
-temporäre Strassenreklamen gemäss Absatz 3, die gemäss der Richtlinie aufgestellt
-werden.
-5
-Eine Nutzung, die erhebliche Auswirkungen auf die Umwelt hat, ist baubewilligungspflichtig, auch wenn die Nutzung selbst nur kurz dauert.
-d)
 
 1)
 
@@ -915,9 +937,31 @@ d)
 Die Richtlinie ist veröffentlicht unter www.ag.ch/baubewilligungen.
 
 713.121
+4
 
+Die Errichtung von baubewilligungsfreien Bauten und Anlagen entbindet nicht von
+der Einhaltung aller übrigen Vorschriften. Ist eine Ausnahmebewilligung erforderlich, ist ein Baubewilligungsverfahren durchzuführen; davon ausgenommen sind
+temporäre Strassenreklamen gemäss Absatz 3, die gemäss der Richtlinie aufgestellt
+werden.
+5
+Eine Nutzung, die erhebliche Auswirkungen auf die Umwelt hat, ist baubewilligungspflichtig, auch wenn die Nutzung selbst nur kurz dauert.
+§ 49a * Solaranlagen (Art. 18a RPG 1) und 32a RPV 2))
+1
+Solaranlagen auf Gebäuden in Industrie-, Arbeits- und Gewerbezonen sind baubewilligungsfrei, auch wenn sie die Dachfläche im rechten Winkel um mehr als 20 cm
+überragen.
+2
+Solaranlagen auf Gebäuden unter Substanzschutz oder in Zonen mit erhöhten Anforderungen an das Orts- und Landschaftsbild, namentlich Weilerzonen mit Ortsbild
+von nationaler Bedeutung, Dorf-, Altstadt- oder Kernzonen, bedürfen einer Baubewilligung.
+3
+Baubewilligungsfreie Solaranlagen sind dem Gemeinderat mit einem kantonalen
+Formular 3) zu melden. Der Meldung sind ein Ansichtsplan des Gebäudes mit der
+geplanten Anlage und ein Schnitt mit Massangaben beizulegen.
+4
+Baubewilligungsfreie Solaranlagen dürfen ausgeführt werden, wenn die Behörde
+innert 30 Tagen nach Eingang der Meldung keine Einwände erhebt.
 § 50
 Vereinfachtes Baubewilligungsverfahren (§ 61 BauG)
+1
 Im vereinfachten Baubewilligungsverfahren werden namentlich beurteilt
 a)
 Klein- und Anbauten innerhalb Bauzonen,
@@ -925,12 +969,21 @@ b)
 Aussenwärmedämmung zur Verbesserung der Energieeffizienz bestehender
 Bauten und Anlagen. Liegen sie ausserhalb Bauzonen oder in der Umgebung
 eines geschützten Baudenkmals, ist eine kantonale Zustimmung nötig,
-c)
-Solaranlagen bis 200 m2 Fläche pro Fassade oder Dachseite und die dazugehörigen Installationen, wenn sie an bestehenden Gebäuden angebracht werden, die ausserhalb Landschaftsschutzzonen und geschützter Dorf- und Altstadtkerne liegen, sich nicht in der Umgebung eines Denkmals befinden und
-auch selber nicht unter kommunalen oder kantonalen Schutz gestellt sind oder
-gestellt werden sollen. Ausserhalb Bauzonen ist eine kantonale Zustimmung
-nötig.
-1
+c) * …
+
+1)
+2)
+3)
+
+Bundesgesetz über die Raumplanung (Raumplanungsgesetz, RPG) vom 22. Juni 1979
+(SR 700)
+Raumplanungsverordnung (RPV) vom 28. Juni 2000 (SR 700.1)
+Im Internet unter: www.ag.ch/energie > Bauen & Energie > Vollzugshilfen und Formulare
+> Formular zur Erfassung von Solaranlagen
+
+19
+
+713.121
 
 11. Baugesuch, Baubewilligung und Baukontrolle
 § 51
@@ -955,16 +1008,7 @@ Abteilung für Baubewilligungen weitere Unterlagen wie einen Grundrissplan auf d
 Grundlage eines beglaubigten Auszugs der amtlichen Vermessung, Detailpläne,
 Lärmnachweis, Fotomontagen, Modelle, Berechnungen und Schattendiagramme
 verlangen.
-
-1)
-
-SAR 301.215
-
-19
-
-713.121
 4
-
 Ein Gesuch für Materialabbau muss die Pläne für Abbau, Rekultivierung, Renaturierung und Etappierung enthalten. Das Gesuchsformular für den Materialabbau
 bezeichnet die weiteren für die Beurteilung nach der Umwelt- und Gewässerschutzgesetzgebung erforderlichen Angaben und Nachweise, insbesondere
 a)
@@ -982,16 +1026,23 @@ Geringfügige Abweichungen von den bewilligten Plänen können vom Gemeinderat, 
 bewilligt werden. Die Abweichungen sind in den Plänen zu vermerken.
 2
 Für grössere Änderungen gilt das vereinfachte oder das ordentliche Verfahren.
+
+1)
+
+20
+
+SAR 301.215
+
+713.121
 § 53
 Bauprofile (§ 60 BauG)
+1
 Die Bauprofile publikationspflichtiger Bauvorhaben müssen Höhen, Umrisse,
 Dachneigung, Erdgeschosskote und Terrainveränderungen erkennen lassen. In ausserordentlichen Fällen kann der Gemeinderat für die Profilierung abweichende Anordnungen erlassen oder Erleichterungen gestatten.
 2
 Vor der öffentlichen Auflage lässt der Gemeinderat die Bauprofile überprüfen.
 3
 Die Profile dürfen vor der rechtskräftigen Erledigung des Baugesuchs nur mit Zustimmung des Gemeinderats oder der zuständigen Beschwerdeinstanz beseitigt werden. Nach rechtskräftigem Abschluss des Baubewilligungsverfahrens sind die Profile zu beseitigen.
-1
-
 § 54
 Publikation (§ 60 BauG)
 1
@@ -1003,12 +1054,7 @@ Der Gemeinderat teilt den Eigentümerinnen und Eigentümern, die nicht in der
 Gemeinde wohnen oder ihren Sitz haben, deren Grundstücke aber direkt an das
 Baugrundstück angrenzen, die öffentliche Auflage vorgängig schriftlich mit, wenn
 dies ohne Verzögerung und Erschwerung des Verfahrens möglich ist.
-
-20
-
-713.121
 3
-
 Die Publikation und die schriftliche Mitteilung haben zu enthalten
 a)
 Name und Adresse der Bauherrschaft,
@@ -1031,6 +1077,10 @@ entscheidet neu.
 5
 Ist für das Baugesuch eine kantonale Zustimmung nötig, stellt es die Gemeinde
 zusammen mit einer vorläufigen Stellungnahme über die Einhaltung der Bauvorschriften dem Kanton zu.
+
+21
+
+713.121
 § 55
 
 Kantonale und eidgenössische Bewilligungen und Zustimmungen
@@ -1057,11 +1107,7 @@ Gemeinderat oder die Abteilung für Baubewilligungen zu einer möglichst gemeins
 Geltungsdauer von Vorentscheid und Baubewilligung (§ 65 BauG)
 1
 Der Vorentscheid verliert seine Gültigkeit, wenn nicht innert zwei Jahren seit seiner Rechtskraft das definitive Baugesuch eingereicht wird.
-21
-
-713.121
 2
-
 Die Baubewilligung verliert ihre Gültigkeit, wenn nicht innert zwei Jahren seit
 Rechtskraft mit den Bauarbeiten begonnen wird.
 3
@@ -1082,7 +1128,12 @@ die Fertigstellung der Feuerungsanlagen und die Beendigung des Rohbaus,
 d)
 die Beendigung der Bauten und Anlagen vor ihrer Benutzung. Die Bauherrschaft und die für das Projekt verantwortliche Person bestätigen schriftlich,
 dass gemäss bewilligtem Energienachweis gebaut wurde.
+
+22
+
+713.121
 2
+
 Der Gemeinderat prüft die Bauten und Anlagen auf Übereinstimmung mit der
 Baubewilligung. Über vorgenommene Kontrollen ist ein Protokoll zu erstellen. Den
 Behörden und ihren Kontrollorganen ist jederzeit Zutritt zur Baustelle gestattet.
@@ -1108,11 +1159,7 @@ innert 30 Tagen seit Zustellung beim Departement Bau, Verkehr und Umwelt Beschwe
 2
 Beruht der Entscheid des Gemeinderats auf einem Teilentscheid eines Departements und richtet sich ein Beschwerdeantrag gegen diesen Teilentscheid, ist der
 Regierungsrat zuständig.
-22
-
-713.121
 3
-
 Der Beschwerdeentscheid ist beim Verwaltungsgericht anfechtbar. Wer sich am
 Beschwerdeverfahren nicht mit eigenen Anträgen beteiligt hat, kann den Beschwerdeentscheid nicht anfechten.
 
@@ -1122,9 +1169,12 @@ Inkrafttreten
 Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. September 2011 in Kraft.
 1
 
+23
+
+713.121
+
 § 63
 Übergangsrecht
-1
 Nach bisherigem Recht werden beurteilt
 a)
 Baugesuche, die im Zeitpunkt des Inkrafttretens dieser Verordnung hängig
@@ -1137,14 +1187,14 @@ Verordnung zur Vorprüfung eingereicht hat.
 Kommunale Nutzungspläne, die der Kanton vor dem 1. Januar 2010 vorgeprüft hat
 und bis Ende Februar 2010 publiziert worden sind, werden nach dem Recht zum
 Zeitpunkt der Vorprüfung beurteilt.
-
-23
-
-713.121
+3
+§ 24 Abs. 1bis (Dachdurchbrüche) ist anwendbar, wenn die Gemeinde nach Inkrafttreten dieser Bestimmung eine Revision des Allgemeinen Nutzungsplans zur Vorprüfung eingereicht hat, die Revision rechtsgültig geworden ist und die Gemeinde
+die Baubegriffe der IVHB übernommen hat. Bis dies erfolgt ist, gilt § 16 Abs. 1
+ABauV gemäss Anhang 3. *
+1
 
 § 64
 Altrechtliche Nutzungspläne
-1
 Die Gemeinden passen ihre allgemeinen Nutzungspläne bis spätestens zehn Jahre
 nach Inkraftsetzung dieser Verordnung an die neuen Baubegriffe und Messweisen
 der IVHB an. Solange eine Anpassung nicht erfolgt ist, gelten anstelle der Bestimmungen im Titel 3 (Baubegriffe und Messweisen) die Bestimmungen der Allgemeinen Verordnung zum Baugesetz (ABauV) vom 23. Februar 1994, wie sie im Anhang
@@ -1158,6 +1208,7 @@ b)
 Die Firsthöhe entspricht neu der Gesamthöhe. Liegt der untere Messpunkt der
 Gesamthöhe höher als der tiefste Punk der talseitigen Fassadenlinie, verkürzt
 sich die zulässige Gesamthöhe um diese Höhendifferenz.
+1
 
 Aarau, 25. Mai 2011
 
@@ -1176,26 +1227,141 @@ Beschluss
 04.07.2012
 21.11.2012
 21.11.2012
+29.10.2014
+29.10.2014
+29.10.2014
+29.10.2014
+29.10.2014
+29.10.2014
+29.10.2014
+29.10.2014
+29.10.2014
+29.10.2014
+29.10.2014
+29.10.2014
+29.10.2014
+29.10.2014
+29.10.2014
+29.10.2014
+29.10.2014
+29.10.2014
+29.10.2014
+29.10.2014
+29.10.2014
+29.10.2014
+29.10.2014
 
 Inkrafttreten
 01.09.2012
 01.01.2013
 01.01.2013
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
 
 Element
 § 39 Abs. 2, lit. e), 2.
 § 51 Abs. 1
 § 51 Abs. 1, lit. c)
+§ 21 Abs. 1
+§ 21 Abs. 2
+§ 21 Abs. 3
+§ 21 Abs. 4
+§ 24 Abs. 1, lit. c)
+§ 24 Abs. 1bis
+§ 24 Abs. 1ter
+§ 25 Abs. 1
+§ 25 Abs. 1bis
+§ 36
+§ 36 Abs. 1
+§ 37 Abs. 1
+§ 41 Abs. 1
+§ 42 Abs. 1
+§ 43 Abs. 1
+§ 43 Abs. 4
+§ 44 Abs. 1
+§ 44 Abs. 2
+§ 49 Abs. 2, lit. d)
+§ 49a
+§ 50 Abs. 1, lit. c)
+§ 63 Abs. 3
+Anhang 03
 
 Änderung
 geändert
 geändert
 eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+eingefügt
+Inhalt geändert
 
 AGS Fundstelle
 AGS 2012/5-13
 AGS 2012/7-36
 AGS 2012/7-36
+AGS 2014/6-10
+AGS 2014/6-10
+AGS 2014/6-10
+AGS 2014/6-10
+AGS 2014/6-10
+AGS 2014/6-10
+AGS 2014/6-10
+AGS 2014/6-10
+AGS 2014/6-10
+AGS 2014/6-10
+AGS 2014/6-10
+AGS 2014/6-10
+AGS 2014/6-10
+AGS 2014/6-10
+AGS 2014/6-10
+AGS 2014/6-10
+AGS 2014/6-10
+AGS 2014/6-10
+AGS 2014/6-10
+AGS 2014/6-10
+AGS 2014/6-10
+AGS 2014/6-10
+AGS 2014/6-10
 
 25
 
@@ -1203,31 +1369,146 @@ AGS 2012/7-36
 
 Änderungstabelle - Nach Paragraph
 Element
+§ 21 Abs. 1
+§ 21 Abs. 2
+§ 21 Abs. 3
+§ 21 Abs. 4
+§ 24 Abs. 1, lit. c)
+§ 24 Abs. 1bis
+§ 24 Abs. 1ter
+§ 25 Abs. 1
+§ 25 Abs. 1bis
+§ 36
+§ 36 Abs. 1
+§ 37 Abs. 1
 § 39 Abs. 2, lit. e), 2.
+§ 41 Abs. 1
+§ 42 Abs. 1
+§ 43 Abs. 1
+§ 43 Abs. 4
+§ 44 Abs. 1
+§ 44 Abs. 2
+§ 49 Abs. 2, lit. d)
+§ 49a
+§ 50 Abs. 1, lit. c)
 § 51 Abs. 1
 § 51 Abs. 1, lit. c)
+§ 63 Abs. 3
+Anhang 03
 
 26
 
 Beschluss
+29.10.2014
+29.10.2014
+29.10.2014
+29.10.2014
+29.10.2014
+29.10.2014
+29.10.2014
+29.10.2014
+29.10.2014
+29.10.2014
+29.10.2014
+29.10.2014
 04.07.2012
+29.10.2014
+29.10.2014
+29.10.2014
+29.10.2014
+29.10.2014
+29.10.2014
+29.10.2014
+29.10.2014
+29.10.2014
 21.11.2012
 21.11.2012
+29.10.2014
+29.10.2014
 
 Inkrafttreten
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
 01.09.2012
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
 01.01.2013
 01.01.2013
+01.01.2015
+01.01.2015
 
 Änderung
 geändert
 geändert
 eingefügt
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+geändert
+eingefügt
+eingefügt
+Inhalt geändert
 
 AGS Fundstelle
+AGS 2014/6-10
+AGS 2014/6-10
+AGS 2014/6-10
+AGS 2014/6-10
+AGS 2014/6-10
+AGS 2014/6-10
+AGS 2014/6-10
+AGS 2014/6-10
+AGS 2014/6-10
+AGS 2014/6-10
+AGS 2014/6-10
+AGS 2014/6-10
 AGS 2012/5-13
+AGS 2014/6-10
+AGS 2014/6-10
+AGS 2014/6-10
+AGS 2014/6-10
+AGS 2014/6-10
+AGS 2014/6-10
+AGS 2014/6-10
+AGS 2014/6-10
+AGS 2014/6-10
 AGS 2012/7-36
 AGS 2012/7-36
+AGS 2014/6-10
+AGS 2014/6-10
 
 Anhang 1
 
@@ -1669,17 +1950,15 @@ Figur 8.4 Anrechenbare Gebäudefläche
 
 17
 
-Anhang 3
-
 713.121
+Anhang 3 1) (Stand 1. Januar 2015)
 
-Anhang 3 1) (Stand 1. September 2011)
 (zu § 64 Abs. 1)
+
 In Gemeinden, die ihre allgemeinen Nutzungspläne noch nicht an die neuen
 Baubegriffe und Messweisen der IVHB angepasst haben, gelten anstelle der
-Bestimmungen im Titel 3 (Baubegriffe und Messweisen, §§ 16–31) die
-nachfolgenden Bestimmungen der Allgemeinen Verordnung zum Baugesetz
-(ABauV) vom 23. Februar 1994 2 weiterhin.
+Bestimmungen im Titel 3 (Baubegriffe und Messweisen, §§ 16–31) die nachfolgenden Bestimmungen der Allgemeinen Verordnung zum Baugesetz (ABauV)
+vom 23. Februar 1994 2 weiterhin.
 § 1b ABauV
 Baulinien
 1
@@ -1712,8 +1991,7 @@ Die Gemeinden können abweichende Regelungen zu den §§ 10–20 ABauV
 einführen, soweit diese sie dazu ermächtigen.
 § 10 ABauV
 Baumassenziffer, Grünflächenziffer (§ 50 BauG)
-Die Baumassenziffer (BZ) ist die Verhältniszahl zwischen dem oberirdischen
-Bauvolumen und der anrechenbaren Grundstücksfläche:
+Die Baumassenziffer (BZ) ist die Verhältniszahl zwischen dem oberirdischen Bauvolumen und der anrechenbaren Grundstücksfläche:
 
 1
 
@@ -1729,9 +2007,6 @@ SAR 713.111
 1
 
 713.121
-
-Anhang 3
-
 2
 
 Die Grünflächenziffer (GZ) ist die Verhältniszahl zwischen der anrechenbaren
@@ -1750,6 +2025,7 @@ das Gebäude umfasst. Anbauten und vorspringende Gebäudeteile werden dabei nich
 berücksichtigt.
 § 12 ABauV
 Gebäudehöhe, Firsthöhe (§ 49 BauG)
+1
 Die Gebäudehöhe wird vom anschliessenden gewachsenen Terrain bis zum Schnitt
 der Fassade mit der Dachoberfläche, bei Flachdächern bis zum obersten Punkt der
 Brüstung, gemessen.
@@ -1760,8 +2036,6 @@ Punkt der Dachoberfläche gemessen.
 Am Hang werden Gebäudehöhe, Firsthöhe und Geschosszahl talseitig gemessen.
 Bei gestaffelten und terrassierten Bauten werden sie für jeden Gebäudeteil einzeln
 gemessen.
-1
-
 § 12a ABauV
 Hang
 1
@@ -1778,39 +2052,32 @@ das Bauvorhaben verändert worden ist.
 
 § 14 ABauV
 Vollgeschoss (§ 49 BauG)
-1
 Untergeschoss, Dach- und Attikageschoss gelten nicht als Vollgeschoss.
 2
-Die Geschosshöhe wird von Oberkant zu Oberkant der fertigen Konstruktion
-gemessen.
+Die Geschosshöhe wird von Oberkant zu Oberkant der fertigen Konstruktion gemessen.
+1
 
 2
 
-Anhang 3
-
 713.121
-
 3
 
-Soweit die Gemeinden nichts anderes festlegen, beträgt die Höhe der
-Vollgeschosse im Durchschnitt höchstens 3 m.
-
+Soweit die Gemeinden nichts anderes festlegen, beträgt die Höhe der Vollgeschosse im Durchschnitt höchstens 3 m.
 § 15 ABauV
 Untergeschoss (§ 49 BauG)
+1
 Als Untergeschoss gelten Geschosse, die das gewachsene Terrain um höchstens
 80 cm in der Ebene oder 1,20 m am Hang überschreiten. Soweit die Gemeinden
 nichts anderes festlegen, dürfen Abgrabungen höchstens einen Drittel der
 Fassadenlänge betragen.
-
-1
-
 § 16 ABauV
 Dachgeschoss (§ 49 BauG))
+1
 Als Dachgeschoss gelten Flächen unter zulässigen Schrägdächern, sofern die
-Dachfläche nur auf einem Geschoss und höchstens auf einem Drittel der
-Fassadenlänge durchbrochen wird. Dachflächenfenster mit einer Einbaugrösse bis
-0,5 m2, die vereinzelt auf anderen Dachgeschossebenen platziert sind, beeinflussen
-die Beurteilung der Geschossigkeit nicht.
+Dachfläche nur auf einem Geschoss und pro Gebäudeeinheit höchstens auf einem
+Drittel der Fassadenlänge durchbrochen wird. Dachflächenfenster mit einer
+Einbaugrösse bis 0,75 m2, die vereinzelt auf anderen Dachgeschossebenen platziert
+sind, beeinflussen die Beurteilung der Geschossigkeit nicht.
 1bis
 Als zulässige Schrägdächer gelten, soweit die Gemeinden nichts anderes
 festlegen, Dächer mit einer Dachneigung bis 45° und einer Kniestockhöhe bis
@@ -1822,8 +2089,6 @@ Breite auf einem Drittel der Höhe gemessen.
 3
 Die Kniestockhöhe wird ab Oberkant des fertigen Dachgeschossbodens bis zum
 Schnittpunkt der Fassade mit der Dachoberfläche gemessen.
-1
-
 § 16a ABauV
 Attikageschoss (§ 49 BauG)
 1
@@ -1840,7 +2105,6 @@ Anordnung der Grundfläche frei und beeinflusst die Berechnung der Gebäudehöhe
 nicht.
 § 17 ABauV
 Grenzabstand (§ 47 BauG)
-1
 Der Grenzabstand von Gebäuden ist die kürzeste Entfernung zwischen Fassade
 und Parzellengrenze. Bei anderen Bauten gilt diese Regel sinngemäss.
 2
@@ -1848,12 +2112,11 @@ Legt die Gemeinde einen grossen Grenzabstand fest, so ist dieser senkrecht vor d
 massgeblichen Fassade von bewohnten Bauten einzuhalten. Die für den grossen
 Grenzabstand massgebliche Fassade wird nach den örtlichen Verhältnissen (Lärm,
 Besonnung, Nutzung der Räume, Einpassung usw.) bestimmt.
+1
+
 3
 
 713.121
-
-Anhang 3
-
 § 18 ABauV
 Klein- und Anbauten (§ 47 BauG)
 Als Klein- und Anbauten gelten unbewohnte Gebäude und Gebäudeteile (Garagen,
@@ -1873,55 +2136,45 @@ bleiben.
 
 § 18a ABauV
 Tiefbauten
+1
 Tiefbauten sind Bauten und Anlagen, die das gewachsene Terrain um höchstens
 80 cm überragen, insbesondere Strassen, Parkfelder, Pisten und Gleise.
 2
 Soweit die Gemeinden nichts anderes festlegen, müssen Tiefbauten einen
 Grenzabstand von wenigstens 50 cm aufweisen. Er kann mit schriftlicher
 Zustimmung der betroffenen Nachbarn reduziert oder aufgehoben werden.
-1
-
 § 19 ABauV
 Einfriedungen, Stützmauern, Böschungen (§ 47 BauG)
+1
 Soweit die Gemeinden nichts anderes festlegen, dürfen Einfriedungen und
 Stützmauern
 a)
 nicht höher sein als 1,80 m ab niedriger gelegenem Terrain, und
 b)
-an die Parzellengrenze, im gegenseitigen Einverständnis auf die
-Parzellengrenze, gesetzt werden. Gegenüber Parzellen in der
-Landwirtschaftszone beträgt der Mindestabstand 60 cm.
+an die Parzellengrenze, im gegenseitigen Einverständnis auf die Parzellengrenze, gesetzt werden. Gegenüber Parzellen in der Landwirtschaftszone
+beträgt der Mindestabstand 60 cm.
 2
 Wo es die Geländeverhältnisse erfordern, sind höhere Stützmauern zulässig. Sie
 müssen um das Mehrmass ihrer Höhe von der Grenze zurückversetzt werden.
-Gegenüber Parzellen in der Landwirtschaftszone vergrössert sich der
-Mindestabstand in dem Umfang, als die Mauer höher ist als 2,40 m.
+Gegenüber Parzellen in der Landwirtschaftszone vergrössert sich der Mindestabstand in dem Umfang, als die Mauer höher ist als 2,40 m.
 3
 Böschungen sind standfest zu errichten. Bei Neigungsverhältnissen von mehr als
-2:3 (Höhe:Breite) müssen der Böschungsfuss beziehungsweise die
-Böschungsoberkante einen Grenzabstand von 60 cm aufweisen.
-1
-
+2:3 (Höhe:Breite) müssen der Böschungsfuss beziehungsweise die Böschungsoberkante einen Grenzabstand von 60 cm aufweisen.
 § 20 ABauV
 Gebäudeabstand (§ 47 BauG)
+1
 Der Gebäudeabstand ist die kürzeste Entfernung zwischen zwei Fassaden.
 2
 Fehlen besondere Vorschriften, ist der Gebäudeabstand gleich der Summe der
 vorgeschriebenen Grenzabstände.
 
-1
-
 4
 
-Anhang 3
-
 713.121
-
 3
 
 Soweit die Gemeinden nichts anderes festlegen, kann der Gebäudeabstand
-zwischen Gebäuden auf dem gleichen Grundstück reduziert oder aufgehoben
-werden, wenn die architektonischen, gesundheits- und feuerpolizeilichen
-Anforderungen gewahrt bleiben.
+zwischen Gebäuden auf dem gleichen Grundstück reduziert oder aufgehoben werden, wenn die architektonischen, gesundheits- und feuerpolizeilichen Anforderungen
+gewahrt bleiben.
 
 5
