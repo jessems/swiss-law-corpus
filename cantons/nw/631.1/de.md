@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "631.1"
 title: "Gesetz über die Rechte am Wasser"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/65090/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/65093/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12588"
 format: "pdf"
 ---
@@ -110,9 +110,9 @@ Art. 8
 
 bestrittene Privatrechte an Gewässern;
 
-2.
+2. 23
 
-Einsprachen privatrechtlicher Natur im Verleihungsverfahren;
+Vorbringen privatrechtlicher Natur im Verleihungsverfahren;
 
 3.
 
@@ -219,15 +219,15 @@ oder Private haben im Einvernehmen mit den für Wasserbau und Gewässerschutz zu
 
 Art. 14
 
-2. Einspracheverfahren
+2. Einwendungsverfahren 23
 
 1 Wasserbauprojekte sind in den Gemeinden öffentlich aufzulegen; die durch die geplanten Wasserbauarbeiten
 bedingten Veränderungen im Gelände sind durch Aussteckungen kenntlich zu machen.
-2 Binnen einer Auflagefrist von 30 Tagen kann gegen Wasserbauprojekte für die Engelbergeraa beim Kanton und
-gegen solche für die übrigen öffentlichen Gewässer bei der Gemeinde Einsprache erhoben werden.
-3 Einspracheberechtigt sind Personen des öffentlichen und privaten Rechts, die durch das Wasserbauprojekt in ihren
+2 Während der Auflagefrist von 30 Tagen kann gegen Wasserbauprojekte für die Engelbergeraa beim Kanton und
+gegen solche für die übrigen öffentlichen Gewässer bei der Gemeinde Einwendung erhoben werden.
+3 Einwendungsberechtigt sind Personen des öffentlichen und privaten Rechts, die durch das Wasserbauprojekt in ihren
 Rechten oder rechtlich geschützten Interessen mittelbar oder unmittelbar beeinträchtigt werden.
-4 Über die Einsprachen entscheidet der Regierungsrat beziehungsweise der Gemeinderat.
+4 Über die Einwendungen entscheidet der Regierungsrat beziehungsweise der Gemeinderat.
 
 Art. 15
 
@@ -235,13 +235,13 @@ Art. 15
 
 1 Die Vorschriften von Art. 14 gelten sinngemäss auch für die Abänderung oder Ergänzung von Wasserbauprojekten.
 2 Auf die nochmalige öffentliche Auflage und die Veröffentlichung kann verzichtet werden, wenn den Betroffenen
-Gelegenheit gegeben wird, in die neuen Pläne Einsicht zu nehmen und Einsprachen zu erheben.
+Gelegenheit gegeben wird, in die neuen Pläne Einsicht zu nehmen und Einwendung zu erheben. 23
 
 Art. 16
 
 4. Baubeschluss
 
-Nach Abschluss des Einspracheverfahrens beschliesst:
+Nach Abschluss des Einwendungsverfahrens beschliesst: 23
 1.
 
 der Landrat auf Antrag des Regierungsrates über die durch den Kanton auszuführenden Wasserbauprojekte;
@@ -285,9 +285,9 @@ Unterhaltspflicht 10
 1 Die Unterhaltspflicht für das Bett (Sohle und Leitwerke) der Engelbergeraa obliegt dem Kanton.
 2 Die Gemeinden haben die Ufer und das Bett jener Bäche zu unterhalten, die mit Hilfe des Bundes und des Kantons
 ganz oder zum Teil korrektioniert worden sind.
+
 3 Die übrigen öffentlichen Gewässer sind durch die Eigentümer und Inhaber von Baurechten der anstossenden
 Grundstücke zu unterhalten.
-
 4 Geschiebeablagerungen von Bächen bei ihren Einmündungen in den Vierwaldstättersee sowie Verschlammungen
 und Verkrautungen im Bereich der Bacheinmündungen sind vom Kanton auf seine Kosten zu entfernen, soweit sie sich
 auf Seegebiet befinden und den ungehinderten Wasserablauf der Bäche beeinträchtigen.
@@ -478,14 +478,12 @@ sind der zuständigen Direktion vorzulegen.
 
 Art. 31
 
-Veröffentlichung des Verleihungsgesuches 11
+Veröffentlichung des Verleihungsgesuches 23
 
-1 Das Verleihungsgesuch ist durch die zuständige Direktion zusammen mit den Beilagen in den betroffenen
-Gemeinden während 20 Tagen öffentlich aufzulegen.
-
-2 Die Auflage ist durch die zuständige Direktion im Amtsblatt zu veröffentlichen mit der Aufforderung, allfällige
-Einsprachen wegen Verletzung öffentlicher oder privater Interessen binnen der Auflagefrist bei der zuständigen Direktion
-einzureichen.
+1 Das Verleihungsgesuch ist durch die Direktion zusammen mit den Beilagen in den betroffenen Gemeinden während
+20 Tagen öffentlich aufzulegen.
+1 Die Auflage ist durch die Direktion im Amtsblatt zu veröffentlichen mit der Aufforderung, allfällige Einwendungen
+wegen Verletzung öffentlicher oder privater Interessen binnen der Auflagefrist bei der Direktion einzureichen.
 
 Art. 32
 
@@ -504,12 +502,12 @@ Vorzugsrecht des Kantons
 Dem Kanton steht das Vorzugsrecht auf die Nutzung der öffentlichen Gewässer zu.
 Art. 34
 
-Einsprachen
+Einwendungen 23
 
-1 Personen des öffentlichen und privaten Rechts können gegen eine Verleihung wegen Verletzung öffentlicher oder
-privater Interessen Einsprache erheben.
-2 Die zuständige Direktion teilt dem Bewerber die Einsprachen mit und gibt ihm Gelegenheit, sich binnen einer
-festgesetzten Frist zu äussern.
+2 Personen des öffentlichen und privaten Rechts können gegen das Verleihungsgesuch wegen Verletzung öffentlicher
+oder privater Interessen Einwendung erheben.
+1 Die Direktion teilt dem Bewerber die Einwendungen mit und gibt ihm Gelegenheit, sich binnen einer festgesetzten
+Frist zu äussern.
 
 Art. 35
 
@@ -526,8 +524,9 @@ Art. 36
 öffentlicher Interessen nicht zu befürchten, kann die Verleihung erteilt werden.
 2 Liegen für eine Verleihung mehrere Gesuche vor, ist jener Bewerber vorzuziehen, dessen Unternehmen für das
 Gemeinwohl die grössten Vorteile verspricht.
-3 Wird die Verleihung erteilt, bevor alle privatrechtlichen Einsprachen behoben sind, bleibt deren Erledigung
-vorbehalten.
+3 Wird die Verleihung erteilt, bevor alle privatrechtlichen Vorbringen behoben sind, bleibt deren Erledigung vorbehalten.
+
+23
 
 Art. 37
 
@@ -538,13 +537,15 @@ angewiesen, und sind bei getrennten Anlagen erhebliche gegenseitige Beeinträcht
 Nutzung des Gewässers oder andere wesentliche Nachteile vorauszusehen, kann der Regierungsrat eine gemeinsame
 Nutzung verfügen.
 2 Art. 32 bis 37 des Bundesgesetzes über die Nutzbarmachung der Wasserkräfte 5 sind auf die nicht der
-
 Kraftgewinnung dienenden verleihungsbedürftigen Gewässernutzungen sinngemäss anwendbar.
+
 Art. 38
 
-4. Bedingungen und Entscheid über öffentlichrechtliche Einsprachen
+4. 23 Bedingungen und Entscheid über öffentlich-rechtliche Einwendungen
 
-1 Der Regierungsrat setzt die Verleihungsbedingungen fest und entscheidet über die öffentlichrechtlichen Einsprachen.
+1 Der Regierungsrat setzt die Verleihungsbedingungen fest und entscheidet über die öffentlich-rechtlichen
+
+Einwendungen. 23
 2 Er hat Vorschriften zur Wahrung öffentlicher Interessen in die Verleihung aufzunehmen, insbesondere über künftige
 Korrektionen und andere bauliche Massnahmen, zwangsweise gemeinsame Nutzung, Reinigung des Wassers sowie
 Schutz des Grundwassers und des Landschaftsbildes.
@@ -560,7 +561,6 @@ Art. 39
 
 1 Die Verleihungsdauer beträgt, von der Eröffnung des Betriebes an gerechnet, für Wasserkraftnutzungen und
 Pumpspeicherwerke höchstens 80 Jahre, für andere Nutzungsarten höchstens 20 Jahre.
-
 2 Der Regierungsrat kann eine Verleihung auf Gesuch hin erneuern, wenn vom Heimfall nicht Gebrauch gemacht wird
 und keine Gründe des öffentlichen Wohls entgegenstehen; das Gesuch für die Erneuerung ist für Wasserkraftanlagen
 mindestens drei Jahre, für die übrigen Nutzungsarten mindestens ein Jahr vor Ablauf der Verleihungsdauer
@@ -616,21 +616,20 @@ Bewilligung von Wassernutzungsrechten
 
 Art. 44
 
-Veröffentlichung der Bewilligungsgesuche 11
+Veröffentlichung der Bewilligungsgesuche 23
 
-1 Bewilligungsgesuche sind durch die zuständige Direktion mit den zugehörigen Beilagen in den betroffenen
-Gemeinden während 20 Tagen öffentlich aufzulegen.
-2 Die Auflage ist durch die zuständige Direktion im Amtsblatt zu veröffentlichen mit der Aufforderung, allfällige
-Einsprachen wegen Verletzung öffentlicher oder privater Interessen binnen der Auflagefrist bei der zuständigen Direktion
-einzureichen.
+1 Bewilligungsgesuche sind durch die Direktion mit den zugehörigen Beilagen in den betroffenen Gemeinden während
+20 Tagen öffentlich aufzulegen.
+2 Die Auflage ist durch die Direktion im Amtsblatt zu veröffentlichen mit der Aufforderung, allfällige Einwendungen
+wegen Verletzung öffentlicher oder privater Interessen binnen der Auflagefrist bei der Direktion einzureichen.
 
 Art. 45
 
-Einsprachen
+Einwendungsverfahren 23
 
-1 Einspracheberechtigt sind Personen des öffentlichen und privaten Rechts, die in ihren Rechten oder rechtlich
+1 Einwendungsberechtigt sind Personen des öffentlichen und privaten Rechts, die in ihren Rechten oder rechtlich
 geschützten Interessen mittelbar oder unmittelbar beeinträchtigt werden.
-2 Über die Einsprachen entscheidet der Regierungsrat, soweit nicht der Richter über bestrittene Privatrechte zu
+2 Über die Einwendungen entscheidet der Regierungsrat, soweit nicht der Richter über bestrittene Privatrechte zu
 befinden hat.
 
 Art. 46
@@ -638,7 +637,6 @@ Art. 46
 Bewilligung
 
 Aus Gründen des öffentlichen Wohls kann die Bewilligung verweigert, befristet oder an sichernde Bedingungen und
-
 Auflagen geknüpft oder jederzeit entschädigungslos widerrufen werden.
 4.
 
@@ -646,13 +644,13 @@ Bau und Betrieb von Wassernutzungsanlagen
 
 Art. 47
 
-Auflage der Baupläne 11
+Auflage der Baupläne 23
 
-1 Nach erfolgter Erteilung der Verleihung sind der zuständigen Direktion die Baupläne für die Anlagen zur Nutzung der
-Wasserkraft einzureichen; das Baubewilligungsverfahren gemäss dem Baugesetz 7 bleibt vorbehalten.
-2 Die Baupläne sind durch die zuständige Direktion während 20 Tagen in den betroffenen Gemeinden öffentlich
-aufzulegen; die Auflage ist im Amtsblatt zu veröffentlichen mit dem Hinweis, dass während der Auflage bei der
-zuständigen Direktion Einsprachen eingereicht werden können.
+1 Nach erfolgter Erteilung der Verleihung sind der Direktion die Baupläne für die Anlagen zur Nutzung der Wasserkraft
+einzureichen; das Baubewilligungsverfahren gemäss der Planungs- und Baugesetzgesetzgebung 7 bleibt vorbehalten.
+2 Die Baupläne sind durch die Direktion während 20 Tagen in den betroffenen Gemeinden öffentlich aufzulegen; die
+Auflage ist im Amtsblatt zu veröffentlichen mit dem Hinweis, dass während der Auflage bei der Direktion Einwendungen
+eingereicht werden können.
 
 Art. 48
 
@@ -708,8 +706,8 @@ einer Gefährdung kann der Regierungsrat Sicherungsmassnahmen anordnen.
 2 Wird den Anordnungen des Regierungsrates nicht oder ungenügend Folge geleistet, kann er nach fruchtloser
 Mahnung und Fristansetzung die erforderlichen Arbeiten auf Kosten des Nutzungsberechtigten ausführen lassen.
 3 Der Nutzungsberechtigte haftet im übrigen für den aus Bau, Bestand und Betrieb der Nutzungsanlage entstehenden
-Schaden nach den zivilrechtlichen Vorschriften; der Kanton kann hiefür von keiner Seite in Anspruch genommen werden.
 
+Schaden nach den zivilrechtlichen Vorschriften; der Kanton kann hiefür von keiner Seite in Anspruch genommen werden.
 Art. 53
 
 Anpassungspflicht
@@ -802,7 +800,6 @@ Bereinigung der Wasserrechte
 
 1 Der Landrat erlässt die nähern Vorschriften über die Führung des Wasserrechts- und Grundwasserverzeichnisses
 sowie über die Bereinigung der Wasserrechte.
-
 2 Er hat für die Feststellung der bestehenden Rechte und Anlagen das Aufgebotsverfahren vorzusehen, mit der
 Wirkung, dass nicht angemeldete und nicht nachgewiesene Rechte untergehen; Wassernutzungsanlagen, für die schon
 bisher eine Wasserwerksteuer entrichtet wurde, gelten im Rahmen der besteuerten Leistung als angemeldet und
@@ -881,7 +878,6 @@ Art. 67
 1 Der Inhaber der Wasserversorgung kann einem Bauherrn, der ausserhalb des engern Baugebietes baut, die
 Anschlussstelle, die Leitungsführung sowie die Beschaffenheit und den Querschnitt der Wasserzuleitung vorschreiben
 und dabei die Möglichkeit weiterer Anschlüsse berücksichtigen.
-
 2 Er kann die Wasserzuleitung auch selber erstellen und vom Grundeigentümer oder Inhaber eines Baurechtes nach
 seinem Ermessen einen Beitrag bis zu den gesamten Kosten erheben; zwischen dem Inhaber der Wasserversorgung
 und dem Bauherrn ist die Vornahme weiterer Anschlüsse an solche Wasserzuleitungen vertraglich zu regeln.
@@ -908,7 +904,7 @@ Für die öffentlichen Wasserversorgungen haben die Gemeinden ein Reglement zu e
 
 Schiffahrt
 
-Art. 71 –73 … 14
+Art. 71–73 … 14
 V.
 
 FINANZIELLE BESTIMMUNGEN
@@ -970,7 +966,6 @@ b) übrige öffentliche Gewässer
 
 1 Die Kosten des gemäss Art. 19 Abs. 1 durch die Gemeinden zu besorgenden Unterhalts der öffentlichen Gewässer
 sind durch den Regierungsrat auf die Gemeinden zu verteilen, die daraus Nutzen ziehen.
-
 2 … 10
 
 Art. 78
@@ -1012,8 +1007,8 @@ Art. 82
 
 1 Die öffentlichen Wasserversorgungsunternehmen sind von der Wasserzinspflicht befreit.
 2 Die Wasserzinsen für die Nutzung der Wasserkraft durch das Elektrizitätswerk Nidwalden werden gemäss Art. 5 des
-
 Elektrizitätswerkgesetzes 22 geregelt.
+
 Art. 83
 
 Gebühren für Materialbezüge
@@ -1052,6 +1047,7 @@ Art. 87
 
 Die Gemeinden regeln im Rahmen der Gesetzgebung die Zuständigkeiten zur Erfüllung der ihnen zugewiesenen
 Aufgaben und das dabei anwendbare Verfahren.
+
 Art. 88
 
 Übertretungen
@@ -1080,6 +1076,7 @@ Art. 91
 Gesetzliches Pfandrecht
 
 1 Für sämtliche Forderungen aus den Verleihungen besitzt der Kanton ein gesetzliches Grundpfandrecht im Sinne von
+
 Art. 152 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch 9 .
 2 Die Forderungen werden, sofern in der Verleihungsurkunde kein besonderer Zeitpunkt bestimmt ist, mit der
 Rechnungsstellung fällig.
@@ -1136,6 +1133,7 @@ Art. 96
 
 Die Kosten der bis zum 31. Dezember 1967 durchgeführten Wasserbauarbeiten an der Engelbergeraa und den
 Einmündungen von Steinibach und Buoholzbach sind nach den Vorschriften der bisherigen Gesetzgebung zu tragen; auf
+
 den genannten Zeitpunkt ist eine Kostenabrechnung zu erstellen.
 Art. 97
 
@@ -1299,3 +1297,7 @@ Fassung gemäss Landratsbeschluss vom 27. März 2013, A 2013, 501, 1060; in Kraf
 22
 
 NG 642.1
+
+23
+
+Fassung gemäss Landratsbeschluss vom 21. Mai 2014, A 2014, 874, 2227, 2228; in Kraft seit 1. Januar 2015
