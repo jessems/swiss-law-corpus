@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "620.1"
 title: "Gesetz über die Walliser Kantonalbank"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/94470/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/94472/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18741"
 format: "pdf"
 ---
@@ -58,15 +58,23 @@ Abrogé.
 
 Art. 5
 Garantie de l'Etat
+1
 L'Etat garantit les engagements de la banque.
-Art. 6 2
+2
+La banque rémunère cette garantie en versant annuellement à l'Etat un
+montant correspondant au 0,7 pour cent de ses fonds propres nécessaires au
+sens de la législation fédérale sur les banques, déterminés sur la base des
+comptes de la banque de l'année précédente.4
+
+620.1
+-22
+
+Art. 6
 Autres dispositions applicables
 Outre la présente loi, la banque est régie par les dispositions de la loi fédérale
 sur les banques et les caisses d'épargne, et de la loi fédérale sur les bourses et
 le commerce des valeurs mobilières, qui lui sont applicables, par ses statuts,
-
-620.1
--2par le règlement d'organisation et de gestion ainsi que par le code des
+par le règlement d'organisation et de gestion ainsi que par le code des
 obligations à titre supplétif.
 
 Chapitre 2: Financement
@@ -115,16 +123,16 @@ b) abrogé;
 c) elle approuve le rapport annuel et les comptes annuels, après avoir pris
 connaissance du rapport du réviseur selon le CO;
 d) elle donne décharge au conseil d'administration;
-e) elle détermine l'emploi du bénéfice net et fixe, en particulier, le dividende
+2
+
+620.1
+-3e) elle détermine l'emploi du bénéfice net et fixe, en particulier, le dividende
 distribué;
 f) elle décide les émissions de titres comportant des droits sur le bénéfice ou
 le produit de liquidation;
 g) elle élit les membres du conseil d'administration et désigne, sur proposition
 du Conseil d'Etat, son président et son vice-président;
-2
-
-620.1
--3h) elle nomme le réviseur selon le CO;
+h) elle nomme le réviseur selon le CO;
 i) elle décide sur les propositions du conseil d'administration et des
 actionnaires.
 3
@@ -182,20 +190,21 @@ Art. 16
 Qualités exigées
 Les personnes chargées d'administrer et de gérer la banque doivent jouir d'une
 bonne réputation et présenter toutes garanties d'une activité irréprochable.
-Art. 17 2
-1
+
+620.1
+-4Art. 17
+
+2
 
 Réviseur selon le CO
+
+1
 
 La banque est contrôlée par un réviseur indépendant nommé par l'assemblée
 générale dont la mission est celle prévue par le Code des obligations.
 2
 Le réviseur bancaire peut être chargé de cette fonction.
-
-620.1
--4Art. 18
-
-2
+Art. 18 2
 
 Réviseur interne (inspectorat)
 
@@ -249,10 +258,9 @@ Eu égard à la garantie de l'Etat, le réviseur bancaire établit chaque année
 l'attention du Conseil d'Etat un rapport spécifique portant sur la présentation
 de la situation des fonds propres de la banque, les méthodes de détermination
 et d'appréciation des risques, et la vérification des provisions et des
-amortissements, ainsi que la possibilité de distribuer des dividendes.
 
 620.1
--5-
+-5amortissements, ainsi que la possibilité de distribuer des dividendes.
 
 Chapitre 5: Comptes annuels
 Art. 23 2
@@ -391,6 +399,13 @@ a.: abrogé; n.: nouveau; n.t: nouvelle teneur
 Modification du 14 juin 2013
 BO No 27/2013, BO
 No 49/2013
+4
+Modification du 12 mars 2014 (Décret
+BO No 15/2014; BO
+concernant la première phase de l'examen des
+No 41/2014
+tâches et des structures de l'Etat du 12 mars
+2014 (ETS 1), chiff. 7)
 
 Powered by TCPDF (www.tcpdf.org)
 
@@ -400,3 +415,4 @@ vigueur
 1.1.1997
 1.9.2001
 01.01.14
+01.01.2015
