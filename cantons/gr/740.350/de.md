@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "740.350"
 title: "Kantonale Jagdhundeverordnung"
 lang: "de"
-version: "2010-04-01"
-source: "https://www.lexfind.ch/tolv/42604/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/42608/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8017"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 740.350
 
 Kantonale Jagdhundeverordnung (JHV)
-Vom 20. Januar 2004 (Stand 1. April 2010)
+Vom 20. Januar 2004 (Stand 1. Januar 2015)
 
 Gestützt auf Art. 14 Abs. 2 des kantonalen Jagdgesetzes vom 4. Juni 19891)
 von der Regierung erlassen am 20. Januar 2004
@@ -27,6 +27,27 @@ Die Mitnahme von Schweisshunden auf der Hoch-, Steinwild- oder Sonderjagd ist
 gestattet, sofern der Hundeführer mit dem Hund die Gehorsamsprüfung bestanden
 hat und das Amt für Jagd und Fischerei (Amt) ihm für das betreffende Jahr eine Bewilligung für das Verwenden eines Schweisshundes gemäss Artikel 6 dieser Verordnung erteilt hat. Bei der Ausübung der Jagd hat der Hundeführer den Hund an die
 Leine zu nehmen und darf sich nicht als Treiber betätigen.
+Art. 1a *
+Ausbildung und Prüfung von Jagdhunden
+1
+Anlagen zur Ausbildung und Prüfung von Jagdhunden am lebenden Wildtier bedürfen einer Bewilligung des Amtes. Diese entbindet den Gesuchsteller nicht vom
+Einholen weiterer erforderlicher Bewilligungen.
+2
+Jede Veranstaltung, bei der Jagdhunde am lebenden Wildtier ausgebildet oder ge prüft werden, ist dem Amt 30 Tage vor der Durchführung zu melden. Das Amt sorgt
+für die Überwachung der Veranstaltung. Es kann die Zahl der Anlagen und Veranstaltungen begrenzen.
+3
+Die Durchführung von Leistungsprüfungen im Feld ist nur mit Bewilligung des
+Amtes gestattet.
+
+1)
+
+BR 740.000
+
+* Änderungstabellen am Schluss des Erlasses
+
+1
+
+740.350
 Art. 2
 Gehorsamsprüfung
 1
@@ -40,25 +61,13 @@ Aufsicht
 Die Aufsicht über die Ausbildung und die vom BSC durchgeführten Prüfungen obliegt dem Amt.
 2
 Die Ausbildung und die Prüfungen haben nach Massgabe der vom Amt anerkannten Reglemente zu erfolgen.
-
-1)
-
-BR 740.000
-
-* Änderungstabellen am Schluss des Erlasses
-
-1
-
-740.350
 3
-
 Bestehen begründete Zweifel an der Eignung von Jagdhunden, kann das Amt jederzeit die nötigen Prüfungen anordnen und falls nötig die Verwendung entsprechender
 Jagdhunde verbieten.
-Art. 4
-Leistungsprüfungen
-1
-Die Durchführung von Leistungsprüfungen im Feld ist nur mit Bewilligung des
-Amtes gestattet.
+Art. 4 *
+
+…
+
 Art. 5 *
 Parkieren von Motorfahrzeugen im Jagdgebiet
 1
@@ -89,11 +98,15 @@ b)
 einen im Kanton auf Schweiss geprüften Hund führt;
 c)
 sich für Nachsuchen Dritter zur Verfügung stellt;
+2
+
+740.350
 d)
-eine für die Jagd gültige Haftpflichtversicherung abgeschlossen hat;
 e)
-die Ausbildung gemäss Reglement des BSC erfolgreich bestanden hat und
 f)
+
+eine für die Jagd gültige Haftpflichtversicherung abgeschlossen hat;
+die Ausbildung gemäss Reglement des BSC erfolgreich bestanden hat und
 im laufenden Jahr vor Hochjagdbeginn mindestens zwei Übungstage des BSC
 besucht hat.
 2
@@ -102,10 +115,6 @@ Benützung seiner im Jagdpatentbüchlein eingetragenen Waffe gestatten.
 3
 In Zweifelsfällen erlässt das Amt auf Gesuch des Betroffenen eine Verfügung über
 das Vorliegen der Bewilligungsvoraussetzungen (Feststellungsverfügung).
-
-2
-
-740.350
 Art. 8
 3. Entzug
 1
@@ -144,18 +153,21 @@ Nachsuchen
 1. Organisation des Einsatzes
 1
 Der Schweisshundeführer leitet den Einsatz. Dieser und die an der Nachsuche beteiligten Jäger dürfen Motorfahrzeuge sowie Funk- und Natelgeräte für die Nachsuche verwenden.
+
+3
+
+740.350
 2
+
 Auf der Nachsuche darf nur das angeschweisste Tier erlegt werden. Die Nachsuche
 in Wildschutzgebieten darf nur in Begleitung oder mit vorgängiger Zustimmung eines Wildhüters oder Jagdaufsehers erfolgen.
 Art. 13
 2. Nachsucheprotokoll
 1
 Der Schweisshundeführer hat jeden Einsatz im Nachsucheprotokoll festzuhalten.
-Dieses ist bis zu dem in den Jagdbetriebsvorschriften festgelegten Datum dem zuständigen Wildhüter oder Jagdaufseher abzugeben.
+Dieses ist bis zu dem in den Jagdbetriebsvorschriften festgelegten Datum dem
+zuständigen Wildhüter oder Jagdaufseher abzugeben.
 
-3
-
-740.350
 3. Jagdhunde für die Nieder- und Wasserwildjagd
 Art. 14
 
@@ -192,14 +204,14 @@ Zur Prüfung werden nur im Kanton Graubünden jagdberechtigte Personen als Hunde
 3
 Wird die Prüfung bestanden, erhält der Hundeführer vom Amt einen entsprechenden Ausweis. Dieser ist unbefristet gültig. *
 
+4
+
+740.350
 4. Rechtsschutz
 Art. 18 *
 
-4
-
 …
 
-740.350
 5. Schlussbestimmungen
 Art. 19
 Aufhebung bisherigen Rechts
@@ -229,6 +241,8 @@ Beschluss
 16.03.2010
 16.03.2010
 16.03.2010
+18.11.2014
+18.11.2014
 
 6
 
@@ -241,6 +255,8 @@ Inkrafttreten
 01.04.2010
 01.04.2010
 01.04.2010
+01.01.2015
+01.01.2015
 
 Element
 Erlass
@@ -251,6 +267,8 @@ Art. 1 Abs. 1
 Art. 5
 Art. 10 Abs. 2
 Art. 10 Abs. 3
+Art. 1a
+Art. 4
 
 Änderung
 Erstfassung
@@ -261,9 +279,12 @@ geändert
 totalrevidiert
 geändert
 geändert
+eingefügt
+aufgehoben
 
 AGS Fundstelle
--
+2014-030
+2014-030
 
 740.350
 
@@ -271,6 +292,8 @@ AGS Fundstelle
 Element
 Erlass
 Art. 1 Abs. 1
+Art. 1a
+Art. 4
 Art. 5
 Art. 10 Abs. 2
 Art. 10 Abs. 3
@@ -281,6 +304,8 @@ Art. 18
 Beschluss
 20.01.2004
 16.03.2010
+18.11.2014
+18.11.2014
 16.03.2010
 16.03.2010
 16.03.2010
@@ -291,6 +316,8 @@ Beschluss
 Inkrafttreten
 15.02.2004
 01.04.2010
+01.01.2015
+01.01.2015
 01.04.2010
 01.04.2010
 01.04.2010
@@ -301,6 +328,8 @@ Inkrafttreten
 Änderung
 Erstfassung
 geändert
+eingefügt
+aufgehoben
 totalrevidiert
 geändert
 geändert
@@ -309,6 +338,8 @@ eingefügt
 aufgehoben
 
 AGS Fundstelle
+2014-030
+2014-030
 -
 
 7
