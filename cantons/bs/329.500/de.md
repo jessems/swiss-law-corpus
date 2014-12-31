@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "329.500"
 title: "Pflegeheim-Rahmenvertrag für die Jahre 2012 bis 2016"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/15848/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/15850/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3698"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Pflegeheim-Rahmenvertrag
 329.500
 
 Pflegeheim-Rahmenvertrag für die Jahre 2012 bis 2016 1) 2)
-Vom 15. Dezember 2011 (Stand 1. Januar 2013)
+Vom 15. Dezember 2011 (Stand 1. Januar 2015)
 Der Kanton Basel-Stadt, vertreten durch das Gesundheitsdepartement (nachfolgend Fachdepartement genannt) und der Verband der
 gemeinnützigen Basler Alters- und Pflegeheime (nachfolgend VAP
 genannt),
@@ -248,8 +248,9 @@ Fachliche Aufsicht
 g)
 Beratung und Vermittlung bei Konflikten zwischen Bewohnerinnen und Bewohnern, Angehörigen und Vertragsheimen.
 2
-Die Beratungs- und Vermittlungsleistungen zugunsten von Einwohnerinnen und Einwohnern von Riehen und Bettingen werden nicht
-vom Kanton Basel-Stadt, sondern von den Gemeinden erbracht.
+Die Beratungs- und Vermittlungsleistungen zugunsten von
+Einwohnerinnen und Einwohnern von Riehen und Bettingen werden
+nicht vom Kanton Basel-Stadt, sondern von den Gemeinden erbracht.
 1
 
 Ziffer 4.4
@@ -465,7 +466,7 @@ Austrittstag gelten nicht als vorübergehende Abwesenheit.
 
 11)
 
-Ziffer 5.3: Änderung siehe Nachtrag 1.
+Ziffer 5.3: Änderungen siehe Nachträge 1 + 2.
 
 7
 
@@ -722,16 +723,20 @@ Personelles
 
 Ziffer 8.1
 
-Personaldotation
+Personaldotation 12)
 
 1
 
 a)
 
-12
+12)
 
 Pflege und Betreuung: 0,13 Stelle pro Pflegeplatz, plus 0,369
 Stellen pro RUG-Punkt
+
+Ziffer 8.1: Änderung siehe Nachtrag 2.
+
+12
 
 Pflegeheim-Rahmenvertrag
 
@@ -1220,6 +1225,62 @@ Gesundheitsdepartement des Kantons Basel-Stadt
 Der Vorsteher: Dr. Carlo Conti
 Der Leiter Gesundheitsversorgung: Dr. Peter Indra
 Basel, 19. November 2012
+Verband der gemeinnützigen Basler Alters- und Pflegeheime
+Der Präsident: Richard Widmer
+Die Geschäftsführerin: Claudia Roche
+
+2
+
+Pflegeheim-Rahmenvertrag für die Jahre 2012-2016
+
+Nachtrag 2
+
+329.500
+
+Nachtrag 2 zum Pflegeheim-Rahmenvertrag für die Jahre 2012
+bis 20161)
+Vom 19. / 17. März 2015
+Das Gesundheitsdepartement des Kantons Basel-Stadt und der Verband der
+gemeinnützigen Basler Alters- und Pflegeheime (VAP) beschliessen:
+
+I.
+Ziffer 5.3 Tagestaxen (Änderung)
+Per 1. Januar 2015 wird der Taxanteil Liegenschaftskosten für die Vertragsheime auf CHF 35 festgesetzt. Die Erträge aus dem Taxanteil Liegenschaftskosten dürfen ausschliesslich für Liegenschaftszwecke verwendet
+werden.
+Per 1. Januar 2015 wird der Einheitswert des Taxanteiles für Hotellerie und
+Betreuung auf CHF 145.10 festgesetzt.
+Per 1. Januar 2015 wird der Einheitswert des Taxanteils Pflege auf der
+Basis des CH-Index 2012 BS auf Fr 120.25 festgesetzt.
+
+Ziffer 8.1 Personaldotation (Änderung)
+Pflege und Betreuung:
+0.130 Stellen pro Pflegeplatz, plus
+0.453 Stellen pro RUG-Punkt
+Alltagsgestaltung und Aktivierung:
+0.038 Stellen pro Pflegeplatz
+
+II.
+Dieser Nachtrag Nr. 2 wird in drei Originalen ausgefertigt und unterzeichnet. Beide Vertragsparteien erhalten je ein Original, ein Original ist für die
+Staatskanzlei bestimmt.
+Dieser Nachtrag ist zu publizieren; er wird am 1. Januar 2015 wirksam.2)
+
+Basel, 19. März 2015
+Gesundheitsdepartement des Kantons Basel-Stadt
+Der Vorsteher: Dr. Lukas Engelberger
+1)
+
+Unterzeichnungsermächtigung vom Regierungsrat des Kantons Basel-Stadt erteilt
+am 3. 3. 2015.
+2)
+Publiziert am 13. 6. 2015.
+1
+
+329.500 Nachtrag 2
+
+Spitalexterne Kranken- und Betagtenpflege
+
+Der Leiter Gesundheitsversorgung: Dr. Peter Indra
+Basel, 17. März 2015
 Verband der gemeinnützigen Basler Alters- und Pflegeheime
 Der Präsident: Richard Widmer
 Die Geschäftsführerin: Claudia Roche
