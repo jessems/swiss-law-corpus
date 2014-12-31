@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "641.420"
 title: "Ausführungsbestimmungen über die Steuerveranlagung"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/69318/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/69320/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13561"
 format: "pdf"
 ---
@@ -12,31 +12,32 @@ format: "pdf"
 641.420
 Ausführungsbestimmungen
 über die Steuerveranlagung *
-vom 20. November 2012 (Stand 1. Januar 2014)
+vom 20. November 2012 (Stand 1. Januar 2015)
 Der Regierungsrat des Kantons Obwalden,
 gestützt auf Artikel 165 Absatz 2 des Steuergesetzes (StG) vom 30. Oktober 19941) und Artikel 37 der Vollziehungsverordnung zum Steuergesetz
 (VV zum StG) vom 18. November 19942),
 beschliesst:
-1. Steuerperiode 2013 *
-1.1. Steuererklärung 2013 *
+1. Steuerperiode 2014 *
+1.1. Steuererklärung 2014 *
 Art. 1
 
 Formulare
 
 1
 
-Das Steuererklärungsformular ist so ausgestaltet, dass die Veranlagungsbehörden die Angaben für die Veranlagung der Kantons- und Gemeindesteuern und der direkten Bundessteuer daraus entnehmen können.
+Das Steuererklärungsformular ist so ausgestaltet, dass die Veranlagungsbehörden die Angaben für die Veranlagung der Kantons- und
+Gemeindesteuern und der direkten Bundessteuer daraus entnehmen können.
 2
 
-Für die Steuerperiode 2013, die im System der einjährigen Gegenwartsbemessung veranlagt wird, wird die Steuererklärung 2013 einverlangt. *
+Für die Steuerperiode 2014, die im System der einjährigen Gegenwartsbemessung veranlagt wird, wird die Steuererklärung 2014 einverlangt. *
 Art. 2
 1
 
 Zustellung
 
 Die kantonale Steuerverwaltung hat den steuerpflichtigen natürlichen
-Personen bis Ende Februar 2014 die Formulare für die Steuererklärung
-2013 zuzustellen. Wer diese bis dahin nicht erhält, ist verpflichtet, die Unterlagen für die Selbstdeklaration bei der kantonalen Steuerverwaltung zu
+Personen bis Ende Februar 2015 die Formulare für die Steuererklärung
+2014 zuzustellen. Wer diese bis dahin nicht erhält, ist verpflichtet, die Unterlagen für die Selbstdeklaration bei der kantonalen Steuerverwaltung zu
 verlangen. *
 
 1)
@@ -55,7 +56,7 @@ Einreichung
 1
 
 Die steuerpflichtigen natürlichen Personen haben die Steuererklärung
-2013 innert 60 Tagen nach deren Empfang vollständig und wahrheitsgetreu ausgefüllt, unterzeichnet und mit den erforderlichen Beilagen
+2014 innert 60 Tagen nach deren Empfang vollständig und wahrheitsgetreu ausgefüllt, unterzeichnet und mit den erforderlichen Beilagen
 versehen der kantonalen Steuerverwaltung einzureichen. Gesuche um
 Fristerstreckung nach Art. 47 Abs. 2 VV zum StG sind bei der kantonalen
 Steuerverwaltung einzureichen. *
@@ -70,12 +71,12 @@ Wegleitung und Auskünfte
 1
 
 Die kantonale Steuerverwaltung erlässt im Einvernehmen mit dem Finanzdepartement die Wegleitung über das Ausfüllen der Steuererklärung
-2013. *
+2014. *
 2
 
 Auskünfte erteilt die kantonale Steuerverwaltung.
 
-2. Steuerperiode 2014 *
+2. Steuerperiode 2015 *
 2.1. Hauptveranlagung
 Art. 5
 
@@ -83,9 +84,9 @@ Steuerperiode
 
 1
 
-Im Jahr 2014 erfolgt für die steuerpflichtigen natürlichen und juristischen
+Im Jahr 2015 erfolgt für die steuerpflichtigen natürlichen und juristischen
 Personen eine Neuveranlagung für die Kantons- und Gemeindesteuer
-2014 und für die direkte Bundessteuer 2014. *
+2015 und für die direkte Bundessteuer 2015. *
 2.2. Berechnungsgrundlagen
 Art. 6
 1
@@ -93,7 +94,7 @@ Art. 6
 Einkommen
 a. Allgemeines
 
-Für die Berechnung des steuerbaren Einkommens der natürlichen Personen sind die Einkünfte des Jahres 2014 massgebend. Zum steuerbaren
+Für die Berechnung des steuerbaren Einkommens der natürlichen Personen sind die Einkünfte des Jahres 2015 massgebend. Zum steuerbaren
 Einkommen gehören sämtliche in Geld oder geldwerten (Naturaleinkünfte) bestehenden, wiederkehrenden oder einmaligen Einkünfte aus
 Erwerbstätigkeit, Vermögensertrag oder anderen Einnahmequellen. *
 
@@ -114,7 +115,7 @@ Art. 8
 
 Vermögen
 
-Für das Vermögen ist der Stand am 31. Dezember 2014 massgebend. *
+Für das Vermögen ist der Stand am 31. Dezember 2015 massgebend. *
 
 2.3. Fälligkeit, Verzugszins sowie Ausgleichszins
 Art. 9
@@ -126,8 +127,8 @@ Fälligkeit und Verfalltag
 Die Fälligkeit der periodisch veranlagten Kantons- und Gemeindesteuern wird auf den 31. Oktober des Steuerjahres festgesetzt. Vorbehalten bleiben die Fälligkeiten für die übrigen Steuern und Bussen.
 2
 
-Als Verfalltag für die Berechnung der Ausgleichszinsen im Sinne von
-Art. 247 Abs. 2 Bst. b StG gilt der 30. November.
+Als Verfalltag für die Berechnung der Ausgleichszinsen im Sinne von Art.
+247 Abs. 2 Bst. b StG gilt der 30. November.
 Art. 10
 
 Verzugszins
@@ -136,7 +137,7 @@ Verzugszins
 
 Für Guthaben der Bezugsbehörden wird für Schlussrechnungen gemäss
 Art. 248 StG und Art. 37 Bst. b VV zum StG nach Ablauf der Zahlungsfrist
-im Kalenderjahr 2014 ein Verzugszins von fünf Prozent in Rechnung gestellt. *
+im Kalenderjahr 2015 ein Verzugszins von fünf Prozent in Rechnung gestellt. *
 Art. 11
 
 Ausgleichszins
@@ -157,8 +158,8 @@ Natürliche Personen
 1
 
 Natürliche Personen beantragen die Rückerstattung der Verrechnungssteuer mit den Formularen, die ihnen durch die kantonale Steuerverwaltung zugestellt werden. Wer kein Formular erhält, kann dies bei der
-kantonalen Steuerverwaltung beziehen. Wird der Antrag auf Rückerstattung mit der kantonalen Steuererklärung 2013 eingereicht, so wird er mit
-den zu entrichtenden Kantons- und Gemeindesteuern 2014 verrechnet.
+kantonalen Steuerverwaltung beziehen. Wird der Antrag auf Rückerstattung mit der kantonalen Steuererklärung 2014 eingereicht, so wird er mit
+den zu entrichtenden Kantons- und Gemeindesteuern 2015 verrechnet.
 Verbleibt nach Verrechnung mit diesen Steuern ein Überschuss, so wird
 er mit Bussen, Nachsteuern, Ausgleichs- und Verzugszinsen, ausstehenden Kantons- und Gemeindesteuern oder ausstehenden direkten Bundessteuern verrechnet. *
 Art. 13
@@ -177,15 +178,26 @@ Geltungsdauer *
 1
 
 Diese Ausführungsbestimmungen gelten für die Steuerveranlagung für
-die Perioden 2013 und 2014. *
+die Perioden 2014 und 2015. *
 
+Sarnen, 4. November 2014
+
+4
+
+Im Namen des Regierungsrats
+Landammann: Hans Wallimann
+Landschreiber: Dr. Stefan Hossli
+
+641.420
 Informationen zum Erlass
 Ursprüngliche Fundstelle: OGS 2012, 67
 geändert durch:
 - Nachtrag vom 15. Oktober 2013, in Kraft seit 1. Januar 2014 (OGS
 2013, 46)
+- Nachtrag vom 4. November 2014, in Kraft seit 1. Januar 2015 (OGS
+2014, 48)
 
-4
+5
 
 641.420
 
@@ -217,6 +229,19 @@ Fundstelle
 15.10.2013
 15.10.2013
 15.10.2013
+04.11.2014
+04.11.2014
+04.11.2014
+04.11.2014
+04.11.2014
+04.11.2014
+04.11.2014
+04.11.2014
+04.11.2014
+04.11.2014
+04.11.2014
+04.11.2014
+04.11.2014
 
 01.01.2013
 01.01.2014
@@ -235,6 +260,19 @@ Fundstelle
 01.01.2014
 01.01.2014
 01.01.2014
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
 
 Erlass
 Erlasstitel
@@ -252,6 +290,19 @@ Art. 10 Abs. 1
 Art. 12 Abs. 1
 Titel 3.
 Art. 14
+Art. 14 Abs. 1
+Titel 1.
+Titel 1.1.
+Art. 1 Abs. 2
+Art. 2 Abs. 1
+Art. 3 Abs. 1
+Art. 4 Abs. 1
+Titel 2.
+Art. 5 Abs. 1
+Art. 6 Abs. 1
+Art. 8 Abs. 1
+Art. 10 Abs. 1
+Art. 12 Abs. 1
 Art. 14 Abs. 1
 
 Erstfassung
@@ -271,6 +322,19 @@ geändert
 geändert
 Titel geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 OGS 2012, 67
 OGS 2013, 46
@@ -289,8 +353,21 @@ OGS 2013, 46
 OGS 2013, 46
 OGS 2013, 46
 OGS 2013, 46
+OGS 2014, 48
+OGS 2014, 48
+OGS 2014, 48
+OGS 2014, 48
+OGS 2014, 48
+OGS 2014, 48
+OGS 2014, 48
+OGS 2014, 48
+OGS 2014, 48
+OGS 2014, 48
+OGS 2014, 48
+OGS 2014, 48
+OGS 2014, 48
 
-5
+6
 
 641.420
 
@@ -308,56 +385,95 @@ Fundstelle
 Erlass
 Erlasstitel
 Titel 1.
+Titel 1.
+Titel 1.1.
 Titel 1.1.
 Art. 1 Abs. 2
+Art. 1 Abs. 2
+Art. 2 Abs. 1
 Art. 2 Abs. 1
 Art. 3 Abs. 1
+Art. 3 Abs. 1
+Art. 4 Abs. 1
 Art. 4 Abs. 1
 Titel 2.
+Titel 2.
+Art. 5 Abs. 1
 Art. 5 Abs. 1
 Art. 6 Abs. 1
+Art. 6 Abs. 1
+Art. 8 Abs. 1
 Art. 8 Abs. 1
 Art. 10 Abs. 1
+Art. 10 Abs. 1
+Art. 12 Abs. 1
 Art. 12 Abs. 1
 Titel 3.
 Art. 14
+Art. 14 Abs. 1
 Art. 14 Abs. 1
 
 20.11.2012
 15.10.2013
 15.10.2013
+04.11.2014
+15.10.2013
+04.11.2014
+15.10.2013
+04.11.2014
+15.10.2013
+04.11.2014
+15.10.2013
+04.11.2014
+15.10.2013
+04.11.2014
+15.10.2013
+04.11.2014
+15.10.2013
+04.11.2014
+15.10.2013
+04.11.2014
+15.10.2013
+04.11.2014
+15.10.2013
+04.11.2014
+15.10.2013
+04.11.2014
 15.10.2013
 15.10.2013
 15.10.2013
-15.10.2013
-15.10.2013
-15.10.2013
-15.10.2013
-15.10.2013
-15.10.2013
-15.10.2013
-15.10.2013
-15.10.2013
-15.10.2013
-15.10.2013
+04.11.2014
 
 01.01.2013
 01.01.2014
 01.01.2014
+01.01.2015
+01.01.2014
+01.01.2015
+01.01.2014
+01.01.2015
+01.01.2014
+01.01.2015
+01.01.2014
+01.01.2015
+01.01.2014
+01.01.2015
+01.01.2014
+01.01.2015
+01.01.2014
+01.01.2015
+01.01.2014
+01.01.2015
+01.01.2014
+01.01.2015
+01.01.2014
+01.01.2015
+01.01.2014
+01.01.2015
 01.01.2014
 01.01.2014
 01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
+01.01.2015
 
 Erstfassung
 geändert
@@ -374,25 +490,51 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 Titel geändert
+geändert
 geändert
 
 OGS 2012, 67
 OGS 2013, 46
 OGS 2013, 46
+OGS 2014, 48
+OGS 2013, 46
+OGS 2014, 48
+OGS 2013, 46
+OGS 2014, 48
+OGS 2013, 46
+OGS 2014, 48
+OGS 2013, 46
+OGS 2014, 48
+OGS 2013, 46
+OGS 2014, 48
+OGS 2013, 46
+OGS 2014, 48
+OGS 2013, 46
+OGS 2014, 48
+OGS 2013, 46
+OGS 2014, 48
+OGS 2013, 46
+OGS 2014, 48
+OGS 2013, 46
+OGS 2014, 48
+OGS 2013, 46
+OGS 2014, 48
 OGS 2013, 46
 OGS 2013, 46
 OGS 2013, 46
-OGS 2013, 46
-OGS 2013, 46
-OGS 2013, 46
-OGS 2013, 46
-OGS 2013, 46
-OGS 2013, 46
-OGS 2013, 46
-OGS 2013, 46
-OGS 2013, 46
-OGS 2013, 46
-OGS 2013, 46
+OGS 2014, 48
 
-6
+7
