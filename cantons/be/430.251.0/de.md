@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "430.251.0"
 title: "Verordnung über die Anstellung der Lehrkräfte"
 lang: "de"
-version: "2014-08-01"
-source: "https://www.lexfind.ch/tolv/116749/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/116761/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21258"
 format: "pdf"
 ---
@@ -51,48 +51,29 @@ Abweichende Bestimmungen für einzelne Schulen
 
 des Kantons unterstellt, soweit nicht die besonderen Bestimmungen der Fachhochschulgesetzgebung des
 Kantons Anwendung finden.
-3 Die Anstellungsverhältnisse an folgenden vom Kanton subventionierten Berufsfachschulen und höheren
+3 Die Anstellungsverhältnisse an folgenden vom Kanton subventionierten Berufsfachschulen sind dem
 
-Fachschulen sind dem Privatrecht unterstellt, wobei die Anstellungsbedingungen in einem vom Mittelschulund Berufsbildungsamt zu genehmigenden Reglement festzuhalten sind:
+Privatrecht unterstellt, wobei die Anstellungsbedingungen in einem vom Mittelschul- und
+Berufsbildungsamt zu genehmigenden Reglement festzuhalten sind: [Absatz 3 Fassung vom 29. 10. 2014]
 a
 
-Gartenbauschule Hünibach,
+Gartenbauschule Hünibach und
 
 b
 
-Berufsfachschule für medizinische Assistenzberufe be-med AG,
-
-c
-
-Medi; Zentrum für medizinische Bildung,
-
-d
-
-Berner Bildungszentrum für Pflege,
-
-e
-
-Pflegeassistenzkurse des Schweizerischen Roten Kreuzes, Kantonalverband Bern,
-
-f
-
-Akademie für Erwachsenenbildung Schweiz,
-
-g
-
-Höhere Fachschule für Technik Mittelland (HFTM-AG). [Eingefügt am 18. 1. 2012]
+Berufsfachschule für medizinische Assistenzberufe be-med AG.
 
 Art. 2
 Zuständigkeiten der Behörden
 Soweit diese Verordnung auf Schulen angewendet wird, die nicht der Erziehungsdirektion unterstehen,
 kann die zuständige Direktion abweichende Bestimmungen über die Zuständigkeiten erlassen.
 Art. 3
-
 … [Aufgehoben am 26. 2. 2014]
 Art. 4
 Regelungen für Lehrkräfte
 Die Regelungen für Lehrkräfte gelten unter Vorbehalt abweichender Bestimmungen auch für andere
 Personen gemäss Artikel 2 Absatz 2 LAG.
+
 2. Anstellungsverhältnis
 2.1 Entstehung und Dauer des Anstellungsverhältnisses
 Art. 5 [Fassung vom 10. 1. 2013]
@@ -153,7 +134,6 @@ betragen.
 2 In Schulen der Sekundarstufe II und in höheren Fachschulen kann mit schriftlicher Zustimmung der
 
 Lehrkraft von der Bandbreite nach Absatz 1 abgewichen werden.
-
 Art. 9
 Anerkannte Diplome für eine unbefristete Anstellung ohne Auflagen [Fassung vom 26. 2. 2014]
 1 Anerkannte Diplome im Sinne von Artikel 5 Absatz 1 LAG sind gesamtschweizerisch oder vom Kanton
@@ -231,12 +211,12 @@ Auflösung der Anstellungsverhältnisse.
 Art. 13
 Prüfung
 Das Amt für Kindergarten, Volksschule und Beratung oder das Mittelschul- und Berufsbildungsamt prüft
-
 auf Meldung hin oder von Amtes wegen, ob die Voraussetzungen der Artikel 14 und 15 erfüllt sind.
 Art. 14
 Reorganisation
 Eine Reorganisation im Sinne von Artikel 10a Absatz 1 LAG liegt vor, wenn die Organisationsstruktur
 einer oder mehrerer Schulen wesentlich geändert wird.
+
 Art. 15
 Betroffene Lehrkraft
 1 Eine Lehrkraft gilt als von einer Reorganisation betroffen, wenn sie unbefristet angestellt ist und sie
@@ -290,13 +270,13 @@ betroffenen Lehrkraft hin die ganze oder teilweise Finanzierung einer Weiterbild
 
 Einzeloutplacements beauftragen.
 3 Bei Bedarf können weitere flankierende Massnahmen bewilligt werden.
-
 4 Die Erziehungsdirektion regelt das Nähere durch Verordnung.
 
 Art. 19
 … [Aufgehoben am 26. 2. 2014]
 Art. 20
 … [Aufgehoben am 26. 2. 2014]
+
 Art. 21
 Zumutbarkeit eines Stellenangebots
 1 Eine oder mehrere andere Stellen sind zumutbar, wenn sie im Sinne von Artikel 31 PG sowie Artikel 12,
@@ -317,7 +297,7 @@ Art. 23
 1 Die Suche nach einer neuen Arbeitsstelle hat Vorrang vor allen anderen Massnahmen und Ansprüchen.
 
 Die von der Auflösung des Anstellungsverhältnisses betroffene Lehrkraft bemüht sich aktiv um eine
-zumutbare Stelle, um [Fassung vom 26. 2. 2014] Arbeitslosigkeit zu vermeiden.
+zumutbare Stelle, um Arbeitslosigkeit zu vermeiden. [Fassung vom 26. 2. 2014]
 2 Die betroffenen Lehrkräfte weisen der Stellenvermittlung regelmässig schriftlich die Bewerbungen vor.
 3 Nimmt die Lehrkraft ein Stellenangebot nicht innerhalb von fünf Arbeitstagen an, so gilt es als abgelehnt.
 
@@ -341,7 +321,6 @@ Prozent des Grundgehalts.
 Art. 27 [Fassung vom 3. 3. 2010]
 Zuordnung zu Gehaltsklassen
 Die Zuordnung der Gehaltsklassen zu den Schultypen, Schulstufen oder Unterrichtsbereichen erfolgt
-
 gemäss Anhang 1.
 Art. 28
 Einstufung
@@ -350,6 +329,7 @@ Einstufung
 Schulleitungsmitglieder [Fassung vom 26. 2. 2014] der Schulen der Sekundarstufe II und der höheren
 Fachschulen in die entsprechende Gehaltsklasse sowie die Festlegung der anrechenbaren Gehalts- oder
 Vorstufen.
+
 2 Die gesamtverantwortlichen Schulleitungsmitglieder von Schulen der Sekundarstufe II, welche die
 
 Gehälter selber verarbeiten, legen die Einstufung in die entsprechende Gehaltsklasse und die
@@ -479,7 +459,6 @@ Mitwirkungspflicht nach Artikel 35a Absatz 4 [Fassung vom 26. 2. 2014] verletzt.
 Art. 34
 Nebenbeschäftigung während Krankheit, Unfall oder Geburt
 Die wegen Krankheit, Unfall oder Geburt beurlaubte Lehrkraft darf während dieser Zeit keine bezahlte
-
 anderweitige Tätigkeit ausüben. Vorbehalten bleiben ärztlich verordnete Therapiemassnahmen; allfällige
 sich daraus ergebende Entschädigungen werden mit dem Gehalt verrechnet.
 Art. 35
@@ -550,6 +529,7 @@ Entgelt erfolgt im Verhältnis zu 1/24 der Jahreslektionen. [Fassung vom 26. 2. 
 
 Form eines bezahlten Urlaubs gewährt wird. [Fassung vom 26. 2. 2014]
 Art. 38
+
 Ergänzendes Recht
 Für Familienzulagen [Fassung vom 17. 9. 2008] und für Betreuungszulagen sowie für Treueprämien gelten
 die Bestimmungen der Personalgesetzgebung.
@@ -596,7 +576,6 @@ Lehrkraft ins nächste Schuljahr übertragen werden. [Fassung vom 3. 3. 2010]
 4 Am Ende des Schuljahres darf ein Saldo von maximal minus 8 bis plus 50 Beschäftigungsgradprozente
 
 auf das nächste Schuljahr übertragen werden. Die Erziehungsdirektion kann in besonderen Fällen eine
-
 grössere Abweichung bewilligen. [Fassung vom 3. 3. 2010]
 5 Bei Beendigung der Anstellung wird der aktuelle Saldo , maximal aber minus 8 bis plus 50
 
@@ -607,6 +586,7 @@ Gehalt nicht verrechnet, wenn sie nicht durch die Lehrkräfte verursacht worden 
 
 Art. 44
 3. Versuche
+
 1 Die Erziehungsdirektion kann Abweichungen von Artikel 42 und 47 bewilligen, wenn der
 
 Beschäftigungsgrad versuchsweise durch alternative Modelle festgelegt wird.
@@ -657,7 +637,6 @@ eine Altersentlastung. Diese beträgt je vier Prozent des individuellen Beschäf
 
 Guthaben dürfen zusammen 50 Beschäftigungsgradprozente [Fassung vom 3. 3. 2010] nicht überschreiten.
 4 ... [Aufgehoben am 3. 3. 2010]
-
 5 Die Erziehungsdirektion regelt das Nähere durch Verordnung.
 
 5.4 Urlaub
@@ -673,8 +652,8 @@ Familienangehörigen, [Fassung vom 26. 2. 2014]
 
 b
 
-bis zu zwei Arbeitstagen wegen eigener Heirat, Eintragung der Partnerschaft
-gleichgeschlechtlicher Paare, Geburt eigener Kinder, Adoption oder Wohnungswechsels,
+bis zu zwei Arbeitstage wegen eigener Heirat, Eintragung der Partnerschaft
+gleichgeschlechtlicher Paare oder Wohnungswechsels, [Fassung vom 22. 10. 2014]
 
 c
 
@@ -712,12 +691,16 @@ d
 bis zu zwei Arbeitstagen zur Teilnahme an Delegiertenversammlungen von Berufsorganisationen
 oder von Verbänden des Personals der Kantonsverwaltung und von Vorsorgeeinrichtungen.
 
-4 Die Stellvertretung ist nach Möglichkeit schulintern zu regeln.
-5 Das Amt für Kindergarten, Volksschule und Beratung und das Mittelschul- und Berufsbildungsamt
+4 Ohne Anrechnung an die Höchstzahl gemäss Absatz 2 gewähren die Schulleitungen stillenden Müttern
+
+während des ersten Lebensjahrs des Kindes bezahlten Urlaub bis zu drei Arbeitstagen pro Monat für das
+Stillen oder für das Abpumpen von Milch. [Fassung vom 22. 10. 2014]
+5 Die Stellvertretung ist nach Möglichkeit schulintern zu regeln. [Entspricht dem bisherigen Absatz 4]
+6 Das Amt für Kindergarten, Volksschule und Beratung und das Mittelschul- und Berufsbildungsamt
 
 können andere bezahlte Urlaube bewilligen, wenn diese im Interesse der Schule liegen oder wenn der
 Urlaub für den Abschluss einer Ausbildung benötigt wird, die im Interesse des Kantons liegt. Sie legen
-dabei fest, wer die Stellvertretungskosten trägt. [Fassung vom 26. 2. 2014]
+dabei fest, wer die Stellvertretungskosten trägt. [Entspricht dem bisherigen Absatz 5]
 Art. 50
 Einsätze im überwiegenden Interesse der Schule
 1 Lehrkräfte der Volksschule [Fassung vom 10. 1. 2013] können im Rahmen der schulinternen
@@ -737,12 +720,12 @@ nicht Anstellungsbehörde ist, verfügt sie über Urlaubsgesuche der Lehrkräfte
 
 6. Berufsauftrag
 6.1 Unterrichten, Erziehen, Beraten, Begleiten
-
 Art. 52
 Allgemeines
 1 Die Lehrkräfte tragen während des Unterrichts und während besonderer Schulveranstaltungen die
 
 Verantwortung für die ihnen anvertrauten Schülerinnen und Schüler sowie Lernenden. Sie achten deren
+
 Persönlichkeit und leiten sie zu verantwortungsbewusstem und selbstständigem Handeln an.
 2 Die Lehrkräfte geniessen bei der Ausübung ihrer Tätigkeit Lehrfreiheit im Rahmen der rechtlichen
 
@@ -797,11 +780,11 @@ Zusammenarbeit
 Erziehungsberechtigten, den Kolleginnen und Kollegen, der Schulleitung, den Behörden, den
 Fachpersonen und Fachstellen, den Berufsbildnerinnen und Berufsbildnern sowie mit weiteren Personen
 aus dem Umfeld der Schule zusammen.
-
 2 Sie arbeiten mit den abgebenden und weiterführenden Bildungsinstitutionen sowie den kantonalen
 
 Behörden zusammen.
 6.3 Weiterbildung
+
 Art. 59
 Lehrkräfte bilden sich zur Erhaltung und Erweiterung ihrer fachlichen, pädagogischen, psychologischen,
 methodisch-didaktischen und persönlichen Kompetenzen, zur Verbesserung der Zusammenarbeit im
@@ -927,9 +910,9 @@ insgesamt höchstens sechs Arbeitstage gewährt werden.
 3 Für Weiterbildungsveranstaltungen gemäss Absatz 1, die von der Erziehungsdirektion als obligatorisch
 
 erklärt werden, muss keine Bewilligung eingeholt werden.
-
 7.2.2 Finanzierung
 Art. 71
+
 Obligatorische Weiterbildungsveranstaltungen
 1 Der Kanton trägt die gesamten Kosten für die von der Erziehungsdirektion als obligatorisch erklärten
 
@@ -997,7 +980,6 @@ Grundsatz
 1 Lehrkräften können im Laufe ihrer Lehrtätigkeit bis zu drei bezahlte Urlaube für berufsbezogene
 
 Weiterbildung gewährt werden. Diese dürfen zusammen die Dauer von sechs Monaten nicht
-
 überschreiten.
 2 Die Bildungsurlaube werden im Rahmen der verfügbaren finanziellen Mittel gewährt.
 3 Ein Bildungsurlaub wird in der Regel frühestens nach acht Jahren Lehrtätigkeit an einer der
@@ -1055,12 +1037,12 @@ Stellvertretung
 Lastenverteilung, soweit die Aufwendungen durch Lehrkräfte der Volksschule [Fassung vom 10. 1. 2013]
 verursacht werden.
 Art. 79
-
 Verpflichtung zum Schuldienst
 1 Lehrkräfte, die vor Ablauf von drei Jahren nach dem Bildungsurlaub den bernischen Schuldienst
 
 verlassen, haben für jedes nicht vollendete Schuljahr die Urlaubskosten im Umfang von einem Drittel
 zurückzuerstatten. Vorbehalten bleiben der Austritt infolge Krankheit, Unfall oder Kündigung durch die
+
 Anstellungsbehörde.
 2 Die Abteilung Personaldienstleistungen des Amtes für zentrale Dienste der Erziehungsdirektion kann
 
@@ -1143,10 +1125,10 @@ Art. 83
 4. Entschädigungen
 Die Mitglieder der Kommissionen werden nach Massgabe der Verordnung vom 2. Juli 1980 über die
 Taggelder und Reiseentschädigungen der Mitglieder staatlicher Kommissionen [BSG 152.256] entschädigt.
-
 8. Ausserschulische Tätigkeiten
 8.1 Ausübung öffentlicher Ämter
 Art. 84
+
 1 Lehrkräften, die ein öffentliches Amt im Sinne von Artikel 199 PV ausüben, bewilligt die
 
 Anstellungsbehörde auf Gesuch hin pro Kalenderjahr bezahlten Urlaub im Umfang von höchstens dem
@@ -1205,7 +1187,6 @@ Im Übrigen gelten für Nebenbeschäftigungen Artikel 53 Absatz 2 Satz 2 PG sowi
 9.1 Aufgaben und Kompetenzen
 Art. 89
 Schulleitung
-
 1 Die Schulleitung ist verantwortlich für die Leitung der Schule oder des Kindergartens. Diese umfasst
 
 insbesondere
@@ -1249,14 +1230,23 @@ b
 für die Sekundarstufe II und die höheren Fachschulen durch die besondere Gesetzgebung.
 
 Art. 91
-Leitungspools [Fassung vom 26. 2. 2014]
-1 Für die Erfüllung der Schulleitungsaufgaben in der Volksschule besteht ein Schulleitungspool in
+Schulleitungspool
+1 Für die Erfüllung der Schulleitungsaufgaben besteht ein Schulleitungspool in
 
-Beschäftigungsgradprozenten. Für die Leitung des Spezialunterrichts in der Volksschule besteht ein
-separater Pool. [Fassung vom 26. 2. 2014]
-2 Die Vorgaben zur Berechnung sowie die Grundsätze zur Nutzung und Verteilung der den Pools
+Beschäftigungsgradprozenten. Für die Leitung des Spezialunterrichts der Volksschule und des
+Kindergartens besteht ein separater Pool.
+2 Die Berechnungsgrundlagen für den Schulleitungspool und für den Pool für die Leitung des
 
-zugewiesenen Ressourcen werden in Anhang 4 festgelegt. [Fassung vom 26. 2. 2014]
+Spezialunterrichts sowie die Grundsätze zur Nutzung und Verteilung der den Pools zugewiesenen
+Ressourcen werden festgelegt
+a
+
+für die Volksschule und den Kindergarten in Anhang 4 und
+
+b
+
+für die Sekundarstufe II und die höheren Fachschulen durch die besondere Gesetzgebung.
+
 3 Die zuständige Stelle der Erziehungsdirektion legt den Schulleitungspool sowie den Pool für die Leitung
 
 des Spezialunterrichts fest.
@@ -2159,3 +2149,8 @@ die Gliederungstitel 9, 9.2, 9.2a bis 9.2c, die Artikel 90 bis 95, Anhang 4,
 c
 
 die Ziffer II. 3. (Art. 39 MiSV) und II. 4. (Art. 46 und 47 BerV).
+
+22.10.2014 V
+Personalverordnung, BAG 14–96 (II.), in Kraft am 1. 1. 2015
+29.10.2014 V
+über die Berufsbildung, die Weiterbildung und die Berufsberatung, BAG 14–104 (II.), in Kraft am 1. 1. 2015
