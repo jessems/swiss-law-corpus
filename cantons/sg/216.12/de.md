@@ -1,10 +1,10 @@
 ---
 jurisdiction: "SG"
 number: "216.12"
-title: "Verordnung über die Zulassung von Bewerberinnen und Bewerbern ohne eine gymnasiale Maturität zum Studiengang Kindergarten- und Primarstufe der Pädagogischen Hochschule des Kantons St.Gallen"
+title: "Verordnung über die Zulassung von Bewerberinnen und Bewerbern ohne eine gymnasiale Maturität zum Studium an der Pädagogischen Hochschule St.Gallen"
 lang: "de"
-version: "2009-09-01"
-source: "https://www.lexfind.ch/tolv/72561/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/184959/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14357"
 format: "pdf"
 ---
@@ -15,156 +15,129 @@ Gesetzessammlung des Kantons St.Gallen
 
 Verordnung
 über die Zulassung von Bewerberinnen und Bewerbern ohne eine
-gymnasiale Maturität zum Studiengang Kindergarten- und
-Primarstufe der Pädagogischen Hochschule des Kantons
-St.Gallen
-vom 23. Oktober 2007 (Stand 1. September 2009)
+gymnasiale Maturität zum Studium an der Pädagogischen
+Hochschule St.Gallen
+vom 11. August 2015 (Stand 1. Januar 2015)
 
 Die Regierung des Kantons St.Gallen
 erlässt
-in Anwendung von Art. 23 Abs. 2 des Gesetzes über die Pädagogische Hochschule
-des Kantons St.Gallen vom 1. April 20061
+in Ausführung von Art. 23 Abs. 2 des Gesetzes über die Pädagogische Hochschule
+St.Gallen vom 19. April 20061
 als Verordnung:2
+
+I. Zulassung zum Studiengang Kindergarten und Primarschule
 Art. 1
 
-Zulassung
-a) Grundsatz
+(1.)
 
-Inhaberinnen und Inhaber eines anerkannten Diploms einer dreijährigen Diplommittelschule, einer Fachmittelschule oder einer vom Bund anerkannten Berufsmaturität sowie Berufsleute mit abgeschlossener Ausbildung und mehrjähriger
-Berufserfahrung erbringen für die Zulassung zum Studiengang Kindergarten- und
-Primarstufe der Pädagogischen Hochschule des Kantons St.Gallen den Nachweis
-zusätzlicher Allgemeinbildung.
+Prüfungsfreie Zulassung
+
+Die Zulassung zum Studiengang Kindergarten und Primarschule setzt alternativ
+zur gymnasialen Maturität den Passerellen-Lehrgang, den Abschluss einer Fachhochschule oder die Fachmaturität Pädagogik voraus.
 1
 
-Art. 2*
+Art. 2
 
-b) Arten des Nachweises
+Zulassung mittels Ergänzungsprüfung Pädagogische Hochschule
 
-Der Nachweis zusätzlicher Allgemeinbildung wird erbracht durch:
-a) das Bestehen des dafür vorgesehenen Lehrgangs an der Interstaatlichen Maturitätsschule für Erwachsene St.Gallen/Sargans;
-b) das Bestehen einer Aufnahmeprüfung der Pädagogischen Hochschule des
-Kantons St.Gallen.
-c) die Fachmaturität Pädagogik.
+Absolventinnen und Absolventen einer Diplom-, Fach-, Wirtschafts- oder
+Berufsmittelschule sowie Berufsleute mit eidgenössischem Fähigkeitsausweis und
+mehrjähriger Berufserfahrung erbringen für die Zulassung zum Studiengang Kindergarten und Primarschule der Pädagogischen Hochschule St.Gallen den Nachweis zusätzlicher Allgemeinbildung.
 1
+
+Der Nachweis zusätzlicher Allgemeinbildung wird erbracht durch das Bestehen
+der Ergänzungsprüfung Pädagogische Hochschule an der Interstaatlichen Maturitätsschule für Erwachsene St.Gallen/Sargans (ISME).
+2
 
 1
 2
 
 sGS 216.0.
-Im Amtsblatt veröffentlicht am 5. November 2007, ABl 2007, 3134 f.; in Vollzug ab 1. September 2007.
+Im Amtsblatt veröffentlicht am 31. August 2015, ABl 2015, 2161 ff.; rückwirkend in Vollzug
+ab 1. Januar 2015.
 
-nGS 42–110
+nGS 2015-065
 
 216.12
 Art. 3
 
-Lehrgang
-a) Inhalt
+Zulassung in besonderen Fällen
 
-Der Lehrgang nach Art. 2 Bst. a dieses Erlasses vermittelt die Anforderungen an
-eine gymnasiale Maturität in den Fächern:
-a) Deutsch;
-b) Französisch;
-c) Englisch;
-d) Mathematik;
-e) Naturwissenschaften (Biologie, Chemie, Physik);
-f) Geisteswissenschaften (Geografie, Geschichte).
+Im Einzelfall kann zugelassen werden, wer eine gleichwertige Vorbildung nachweist.
 1
 
 2
 
-Er umfasst 750 Lektionen einschliesslich Selbststudium.
+Der Hochschulrat regelt die Einzelheiten im Aufnahmereglement.
 
-Der Rat der Pädagogischen Hochschule des Kantons St.Gallen regelt die Anforderungen für die einzelnen Diplomtypen.
-3
-
+II. Zulassung zum Studiengang Sekundarstufe I
 Art. 4
 
-Lehrgang
-b) Übertragung der Durchführung
+(2.)
 
-Das Erziehungsdepartement kann die Durchführung des Lehrgangs nach
-Art. 2 Bst. a dieses Erlasses der Interstaatlichen Maturitätsschule für Erwachsene
-St.Gallen/Sargans übertragen.
+Prüfungsfreie Zulassung
+
+Die Zulassung zum Studiengang Sekundarstufe I setzt alternativ zur gymnasialen
+Maturität den Passerellen-Lehrgang oder den Abschluss einer Fachhochschule
+voraus.
 1
 
 Art. 5
 
-Aufnahmeprüfung
+Zulassung in besonderen Fällen
 
-Die Anforderungen der Aufnahmeprüfung nach Art. 2 Bst. b dieses Erlasses entsprechen denjenigen des Lehrgangs nach Art. 2 Bst. a dieses Erlasses.
+Im Einzelfall kann zugelassen werden, wer eine gleichwertige Vorbildung nachweist.
 1
 
-Zur Aufnahmeprüfung zugelassen wird, wer zum Zeitpunkt der Aufnahmeprüfung das 19. Altersjahr vollendet hat.
 2
 
-Die Aufnahmeprüfung findet jährlich statt. Die weiteren Einzelheiten der Aufnahmeprüfung regelt der Rat der Pädagogischen Hochschule des Kantons
-St.Gallen.
-3
+Der Hochschulrat regelt die Einzelheiten im Aufnahmereglement.
 
+III. Schlussbestimmungen
 Art. 6
 
-Schlussbestimmungen
-a) Aufhebung bisherigen Rechts
+3
 
-Die Verordnung über die Zulassung von Inhaberinnen und Inhabern eines Diploms einer Diplommittelschule oder einer Berufsmaturität zur Pädagogischen
-Hochschule Rorschach vom 26. Februar 20023 wird aufgehoben.
-1
+Art. 7
+
+4
 
 3
+4
 
 2
 
-nGS 40–37 (sGS 216.12).
+Die Aufhebung bisherigen Rechts wird nicht aufgeführt.
+Der Vollzugsbeginn wird nicht aufgeführt.
 
-216.12
-Art. 7
-1
-
-b) Vollzugsbeginn
-
-Diese Verordnung wird ab 1. September 2007 angewendet.
-
-3
+(3.)
 
 216.12
 
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
-Art. 2
 
 Änderungstyp
 Grunderlass
-geändert
 
 nGS-Fundstelle
-42–110
-44–105
+2015-065
 
 Erlassdatum Vollzugsbeginn
-23.10.2007
-01.09.2007
-01.09.2009
-keine Angabe
+11.08.2015
+01.01.2015
 
 * Änderungstabelle - Nach Erlassdatum
-Erlassdatum Vollzugsbeginn
-23.10.2007
-01.09.2007
-01.09.2009
-keine Angabe
-
-4
-
-Bestimmung
+Erlassdatum Vollzugsbeginn Bestimmung
+11.08.2015
+01.01.2015
 Erlass
-Art. 2
 
 Änderungstyp
 Grunderlass
-geändert
 
 nGS-Fundstelle
-42–110
-44–105
+2015-065
+
+3
