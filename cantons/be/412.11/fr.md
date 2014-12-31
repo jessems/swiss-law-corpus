@@ -1,47 +1,102 @@
 ---
 jurisdiction: "BE"
 number: "412.11"
-title: "Grossratsbeschluss betreffend die Festsetzung der Pfarrstellen für die bernischen Landeskirchen"
+title: "Grossratsbeschluss über die Zahl der vom Kanton besoldeten Pfarrstellen"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/118260/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/253505/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21480"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-412.11
-28 mars 2012
+Arrêté du Grand Conseil sur le nombre de postes d'ecclésiastique rémunérés par le canton
 
-Arrêté du Grand Conseil
-concernant la fixation des postes d'ecclésiastique des Eglises
-nationales bernoises
+du 04.09.2014 (état au 01.01.2015)
+
 Le Grand Conseil du canton de Berne,
-vu l'article 19, alinéa 1 de la loi du 6 mai 1945 sur les Eglises nationales bernoises (loi sur les Eglises,
-LEgl) [RSB 410.11],
+
+vu l’article 19, alinéa 1 de la loi du 6 mai 1945 sur les Eglises nationales bernoises (loi sur les Eglises, LEgl)[^1],
+
 sur proposition du Conseil-exécutif,
+
 arrête:
 
-Art. 1
-Postes d'ecclésiastique
-Le nombre de postes d'ecclésiastique ordinaire des Eglises nationales bernoises rémunérés par le canton
-est fixé comme suit:
-1. Eglise nationale réformée évangélique
-36 050 pour cent de poste d'ecclésiastique
-2. Eglise nationale catholique romaine
-7 750 pour cent de poste d'ecclésiastique et d'ecclésiastique auxiliaire
-3. Eglise nationale catholique chrétienne
-270 pour cent de poste d'ecclésiastique
-Art. 2
-Abrogation d'un acte législatif
-L'arrêté du Grand Conseil du 28 janvier 2009 concernant la fixation des postes d'ecclésiastiques des
-Eglises nationales bernoises (RSB 412.11) est abrogé.
-Art. 3
-Entrée en vigueur
-Le présent arrêté du Grand Conseil entre en vigueur le 1er janvier 2014.
-Berne, le 28 mars 2012
-Au nom du Grand Conseil,
-le président: Giauque
-la vice-chancelière: Aeschmann
-Appendice
-28.3.2012 AGC
-ROB 12–33; en vigueur dès le 1. 1. 2014
+###### Art. 1 Postes d’ecclésiastique rémunérés 1 A partir du 1<sup>er</sup> janvier 2016
+
+<sup>1</sup> Le canton rémunère à partir du 1<sup>er</sup> janvier 2016 les postes d’ecclésiastique suivants:
+
+- 1. Eglise nationale réformée évangélique
+  - a Paroisses: 327,10 postes
+  - b Ministères spéciaux: 25,90 postes
+- 2. Eglise nationale catholique romaine
+  - a Paroisses: 69,40 postes
+  - b Ministères spéciaux: 7,60 postes
+- 3. Eglise nationale catholique chrétienne
+  - a Paroisses: 2,70 postes
+
+###### Art. 2 2 A partir du 1<sup>er</sup> janvier 2017
+
+<sup>1</sup> Le canton rémunère à partir du 1<sup>er</sup> janvier 2017 les postes d’ecclésiastique suivants:
+
+- 1. Eglise nationale réformée évangélique
+  - a Paroisses: 322,10 postes
+  - b Ministères spéciaux: 25,90 postes
+- 2. Eglise nationale catholique romaine
+  - a Paroisses: 68,40 postes
+  - b Ministères spéciaux: 7,60 postes
+- 3. Eglise nationale catholique chrétienne
+  - a Paroisses: 2,70 postes
+
+###### Art. 3 3 A partir du 1<sup>er</sup> janvier 2018
+
+<sup>1</sup> Le canton rémunère à partir du 1<sup>er</sup> janvier 2018 les postes d’ecclésiastique suivants:
+
+- 1. Eglise nationale réformée évangélique
+  - a Paroisses: 314,10 postes
+  - b Ministères spéciaux: 25,90 postes
+- 2. Eglise nationale catholique romaine
+  - a Paroisses: 67,40 postes
+  - b Ministères spéciaux: 7,60 postes
+- 3. Eglise nationale catholique chrétienne
+  - a Paroisses: 2,60 postes
+
+###### Art. 4 4 A partir du 1<sup>er</sup> janvier 2019
+
+<sup>1</sup> Le canton rémunère à partir du 1<sup>er</sup> janvier 2019 les postes d’ecclésiastique suivants:
+
+- 1. Eglise nationale réformée évangélique
+  - a Paroisses: 309,70 postes
+  - b Ministères spéciaux: 25,90 postes
+- 2. Eglise nationale catholique romaine
+  - a Paroisses: 67,40 postes
+  - b Ministères spéciaux: 7,60 postes
+- 3. Eglise nationale catholique chrétienne
+  - a Paroisses: 2,60 postes
+
+###### Art. 5 Gestion
+
+<sup>1</sup> Dans le cadre de la gestion des postes d’ecclésiastique, la répartition entre les paroisses et les ministères spéciaux peut être modifiée en accord avec l’Eglise nationale concernée.
+
+###### Art. 6 Abrogation d’un acte législatif
+
+<sup>1</sup> L’arrêté du Grand Conseil du 28 mars 2012 concernant la fixation des postes d'ecclésiastique des Eglises nationales bernoises (RSB 412.11) est abrogé.
+
+###### Art. 7 Entrée en vigueur
+
+<sup>1</sup> Le présent arrêté du Grand Conseil entre en vigueur le 1<sup>er</sup> janvier 2015.
+
+Berne, le 4 septembre 2014 Au nom du Grand Conseil, la présidente: Struchen le secrétaire général: Trees
+
+Tableau des modifications par date de décision
+
+| Décision | Entrée en vigueur | Elément | Modification | Référence ROB |
+|---|---|---|---|---|
+| 04.09.2014 | 01.01.2015 | Texte législatif | première version | 14-79 |
+
+Tableau des modifications par disposition
+
+| Elément | Décision | Entrée en vigueur | Modification | Référence ROB |
+|---|---|---|---|---|
+| Texte législatif | 04.09.2014 | 01.01.2015 | première version | 14-79 |
+
+[^1]: RSB 410.11
