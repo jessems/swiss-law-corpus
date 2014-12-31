@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "851.713"
 title: "Regierungsratsbeschluss zum Vertrag über den Taxpunktwert zu TARMED für das Kantonsspital"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/67253/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/67254/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13104"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Regierungsratsbeschluss
 zum Vertrag über den Taxpunktwert zu TARMED
 für das Kantonsspital
-vom 6. März 2007 (Stand 1. Januar 2014)
+vom 6. März 2007 (Stand 1. Januar 2015)
 Der Regierungsrat des Kantons Obwalden,
 gestützt auf Artikel 46 Absatz 4 des Bundesgesetzes über die Krankenversicherung (KVG) vom 18. März 19941),
 beschliesst:
@@ -23,13 +23,13 @@ Genehmigung des Tarifvertrags santésuisse *
 
 1
 
-Der Vertrag über den Taxpunktwert zu TARMED zwischen den Kantonsspitälern Uri, Nidwalden und Obwalden und santésuisse vom 16. Januar
-2007 wird mit Gültigkeit ab 1. Januar 2007 genehmigt. *
+Der Vertrag über den Taxpunktwert zu TARMED zwischen den
+Kantonsspitälern Uri, Nidwalden und Obwalden und santésuisse 2) vom 16.
+Januar 2007 wird mit Gültigkeit ab 1. Januar 2007 genehmigt. *
 2
 
-Der Anhang A zum Vertrag über den Taxpunktwert zu TARMED zwischen den Kantonsspitälern Uri, Nidwalden und Obwalden und santésuisse, mit einem Taxpunktwert von Fr. 0.86 für die zwischen dem 1. Januar
-2014 und dem 31. Dezember 2014 erbrachten ambulanten Leistungen
-wird genehmigt. *
+Der Anhang A zum Vertrag über den Taxpunktwert zu TARMED zwischen den Kantonsspitälern Uri, Nidwalden und Obwalden und der Tarifsuisse AG, mit einem Taxpunktwert von Fr. 0.86 für die zwischen dem 1.
+Januar 2015 und dem 31. Dezember 2015 erbrachten ambulanten Leistungen wird genehmigt. *
 Art. 1a *
 
 Genehmigung des Tarifvertrags HSK
@@ -42,12 +42,14 @@ Art. 2
 1
 
 1)
+2)
 
 Einsichtnahme
 
 Die Tarifverträge können bei der Staatskanzlei eingesehen werden. *
 
 SR 832.10
+heute: Tarifsuisse AG
 
 OGS 2007, 12
 
@@ -59,7 +61,7 @@ Aufhebung bisherigen Rechts
 1
 
 Der Regierungsratsbeschluss zum Vertrag über den Taxpunktwert zu
-TARMED für das Kantonsspital vom 31. Januar 20062) wird aufgehoben.
+TARMED für das Kantonsspital vom 31. Januar 20063) wird aufgehoben.
 Art. 4
 1
 
@@ -74,7 +76,7 @@ Rechtsmittelbelehrung
 1
 
 Gegen diesen Beschluss kann gemäss Art. 34 des Bundesgesetzes
-über das Bundesverwaltungsgericht 3) innert 30 Tagen ab Eröffnung beim
+über das Bundesverwaltungsgericht 4) innert 30 Tagen ab Eröffnung beim
 Bundesverwaltungsgericht Beschwerde erhoben werden.
 
 Informationen zum Erlass
@@ -95,10 +97,12 @@ geändert durch
 - Nachtrag vom 20. August 2013, in Kraft rückwirkend seit 1. Januar 2013
 (OGS 2013, 41),
 - Nachtrag vom 16. Dezember 2014, in Kraft rückwirkend seit 1. Januar
-2014 (OGS 2014, 62)
+2014 (OGS 2014, 62),
+- Nachtrag vom 14. April 2015, in Kraft rückwirkend seit 1. Januar 2015
+(OGS 2015, 18)
 
-2)
 3)
+4)
 
 2
 
@@ -131,6 +135,8 @@ Fundstelle
 16.12.2014
 16.12.2014
 16.12.2014
+14.04.2015
+14.04.2015
 
 01.01.2007
 01.01.2008
@@ -145,6 +151,8 @@ Fundstelle
 01.01.2014
 01.01.2014
 01.01.2014
+01.01.2015
+01.01.2015
 
 Erlass
 Art. 1 Abs. 2
@@ -159,6 +167,8 @@ Art. 1 Abs. 1
 Art. 1 Abs. 2
 Art. 1a
 Art. 2 Abs. 1
+Art. 1 Abs. 1
+Art. 1 Abs. 2
 
 Erstfassung
 geändert
@@ -172,6 +182,8 @@ Titel geändert
 geändert
 geändert
 eingefügt
+geändert
+geändert
 geändert
 
 OGS 2007, 12
@@ -187,6 +199,8 @@ OGS 2014, 62
 OGS 2014, 62
 OGS 2014, 62
 OGS 2014, 62
+OGS 2015, 18
+OGS 2015, 18
 
 3
 
@@ -206,6 +220,8 @@ Fundstelle
 Erlass
 Art. 1
 Art. 1 Abs. 1
+Art. 1 Abs. 1
+Art. 1 Abs. 2
 Art. 1 Abs. 2
 Art. 1 Abs. 2
 Art. 1 Abs. 2
@@ -220,6 +236,7 @@ Art. 2 Abs. 1
 06.03.2007
 16.12.2014
 16.12.2014
+14.04.2015
 18.12.2007
 14.10.2008
 02.03.2010
@@ -228,12 +245,14 @@ Art. 2 Abs. 1
 26.06.2012
 20.08.2013
 16.12.2014
+14.04.2015
 16.12.2014
 16.12.2014
 
 01.01.2007
 01.01.2014
 01.01.2014
+01.01.2015
 01.01.2008
 01.01.2009
 01.01.2010
@@ -242,11 +261,14 @@ Art. 2 Abs. 1
 01.01.2012
 01.01.2013
 01.01.2014
+01.01.2015
 01.01.2014
 01.01.2014
 
 Erstfassung
 Titel geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -262,6 +284,7 @@ geändert
 OGS 2007, 12
 OGS 2014, 62
 OGS 2014, 62
+OGS 2015, 18
 OGS 2007, 89
 OGS 2008, 78
 OGS 2010, 11
@@ -270,6 +293,7 @@ OGS 2012, 14
 OGS 2012, 50
 OGS 2013, 41
 OGS 2014, 62
+OGS 2015, 18
 OGS 2014, 62
 OGS 2014, 62
 
