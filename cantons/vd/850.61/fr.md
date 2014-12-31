@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "850.61"
 title: "LOI sur les mesures d'aide et d'intégration pour personnes handicapées"
 lang: "fr"
-version: "2013-05-01"
-source: "https://www.lexfind.ch/tolv/134830/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/134833/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24160"
 format: "pdf"
 ---
 
-Adopté le 10.02.2004, entrée en vigueur le 01.01.2006 - Etat au 01.05.2013 (en vigueur)
+Adopté le 10.02.2004, entrée en vigueur le 01.01.2006 - Etat au 01.01.2015 (en vigueur)
 
 LOI
 sur les mesures d'aide et d'intégration pour personnes handicapées
@@ -39,28 +39,18 @@ La loi règle les mesures d'aide et d'intégration des personnes handicapées ou
 établissement socio-éducatif ou accompagnées dans le cadre des prestations socio-éducatives ou socio-professionnelles au
 sens de l'article 7c, ainsi que leur financement et celui des fournisseurs de prestations.
 2
-
 Elle règle, en complément de la législation fédérale et cantonale existante, l'action de l'Etat en la matière.
-
 Art. 2
 Champ d'application7
 1
 La loi s'applique :
 a. aux personnes présentant un :
-–
-–
-–
-–
-–
-–
-
-handicap physique ;
-handicap psychique ;
-handicap mental ;
-handicap sensoriel ;
-polyhandicap ;
-problème de dépendance ou en grandes difficultés sociales,
-
+– handicap physique ;
+– handicap psychique ;
+– handicap mental ;
+– handicap sensoriel ;
+– polyhandicap ;
+– problème de dépendance ou en grandes difficultés sociales,
 lorsqu'elles recourent à un fournisseur de prestations décrit par la présente loi ;
 b. aux fournisseurs de prestations qui servent des prestations en leur faveur.
 2
@@ -71,31 +61,18 @@ Art. 3
 Etablissements socio-éducatifs1, 7
 1
 Les établissements socio-éducatifs sont ceux qui :
-a.
-b.
-c.
-d.
-e.
+a. proposent de l'hébergement ;
+b. proposent une activité de jour ;
+c. proposent des prestations socio-éducatives spécialisées ;
+d. proposent un hébergement dans un logement protégé ;
+e. proposent des prestations d'insertion sociales ou professionnelles.
 2
-
 Sont considérés comme établissement socio-éducatif :
-a.
-b.
-c.
-
+a. l'institution ;
+b. le centre de jour ;
+c. l'atelier.
 3
-
-proposent de l'hébergement ;
-proposent une activité de jour ;
-proposent des prestations socio-éducatives spécialisées ;
-proposent un hébergement dans un logement protégé ;
-proposent des prestations d'insertion sociales ou professionnelles.
-l'institution ;
-le centre de jour ;
-l'atelier.
-
 Les établissements socio-éducatifs sont tenus d'obtenir une autorisation d'exploiter du département.
-
 Art. 3a
 Organisme7
 1
@@ -103,10 +80,9 @@ L'organisme est une association ou fondation qui fournit à des personnes handic
 des prestations favorisant leur insertion sociale ou professionnelle, ou qui assure la défense de leurs droits.
 
 850.61
+Art. 4 1, 7
 
 L. mesures personnes handicapées
-
-Art. 4 1, 7
 
 …
 
@@ -135,7 +111,6 @@ Régime juridique 4, 6
 Le présent chapitre définit les relations entre personnes handicapées ou en grandes difficultés sociales et les
 établissements socio-éducatifs, tels que définis par l’article 3.
 2
-
 Si la personne handicapée ou en grandes difficultés est incapable de discernement et se trouve dans les établissements
 socio-éducatifs, tels que définis par l'article 3, elle est soumise aux règles du Code civil sur la protection de l'adulte et de
 l'enfant et de sa législation d'application A.
@@ -146,7 +121,6 @@ Chaque personne handicapée ou en grandes difficultés sociales a le droit, si s
 établissement socio-éducatif de son choix, pour autant que les prestations fournies correspondent de manière adéquate à ses
 besoins, et que l’équipement et la capacité d’accueil de cet établissement le permettent.
 2
-
 Après consultation du milieu institutionnel et des associations de défense des personnes en situation de handicap, le
 département peut recourir à un service ou un organisme chargé d’évaluer le besoin du placement en établissement
 socio-éducatif en fonction des problématiques de chaque bénéficiaire.
@@ -157,18 +131,15 @@ Toute personne séjournant dans un établissement socio-éducatif soumis à la p
 conseils pendant toute la durée de son séjour. Elle a le droit en particulier de requérir le soutien de ses proches et de
 maintenir le contact avec son entourage.
 2
-
 Des organismes indépendants à but non lucratif reconnus par le département offrent leur assistance et leurs conseils aux
 personnes en établissement et ce, à titre gratuit. Ils peuvent à cet effet désigner des accompagnants, ainsi qu’organiser et
 coordonner leurs activités. Les établissements tiennent à disposition des personnes handicapées ou en grandes difficultés
 sociales une liste à jour de ces accompagnants.
 3
-
 A la demande d’une personne handicapée ou en grandes difficultés sociales, une personne de confiance peut l’assister
 dans ses démarches auprès des professionnels de l’établissement socio-éducatif et des autorités qui ne peuvent refuser sa
 présence.
 4
-
 Si la personne handicapée ne dispose pas de sa capacité de discernement, sa personne de confiance ne peut exercer aucune
 forme de représentation, sous réserve de l'article 6e.
 Art. 6d
@@ -178,7 +149,6 @@ Lors de son admission dans un établissement socio-éducatif, chaque personne ha
 sociales, ou son représentant légal, doit conclure un contrat contenant notamment une information par écrit sur ses droits et
 ses devoirs, ainsi que sur les conditions de son séjour et les prestations fournies.
 2
-
 Le bénéficiaire, son représentant légal et sa personne de confiance ont le droit d’être informés de manière claire et
 appropriée sur les prestations fournies par l’établissement socio-éducatif. Les proches peuvent être informés.
 Art. 6e
@@ -186,20 +156,16 @@ Protection 4, 6
 1
 La personne handicapée ou en grandes difficultés sociales peut personnellement, par son représentant légal, sa personne
 de confiance, son accompagnant ou l’un de ses proches notamment :
-a.
-b.
-
-s’adresser en tout temps au Bureau cantonal de la médiation des patients et des résidents ;
-déposer une plainte auprès de la Commission d’examen des plaintes des résidents.
+a. s’adresser en tout temps au Bureau cantonal de la médiation des patients et des résidents ;
+b. déposer une plainte auprès de la Commission d’examen des plaintes des résidents.
+2
+Si la personne handicapée ou en grandes difficultés sociale est incapable de discernement, les règles du Code civil sur la
+protection de l'adulte et de l'enfant et de sa législation d'application sont applicables A.
 
 Formation des handicapés
 
 850.61
 
-2
-
-Si la personne handicapée ou en grandes difficultés sociale est incapable de discernement, les règles du Code civil sur la
-protection de l'adulte et de l'enfant et de sa législation d'application sont applicables A.
 Art. 6f
 Accès au dossier 4
 1
@@ -207,19 +173,17 @@ La personne handicapée ou en grandes difficultés sociales personnellement ou p
 consulter son dossier et de s’en faire expliquer la signification. Elle peut s’en faire remettre en principe gratuitement les
 pièces, en original ou en copie.
 2
-
 Ce droit ne s’étend pas aux notes rédigées par les professionnels de l’établissement exclusivement pour leur usage
 personnel, ni aux données concernant des tiers couvertes par le secret professionnel.
 3
-
 Si le professionnel concerné de l’établissement a des raisons de craindre que la consultation du dossier puisse avoir de
 graves conséquences pour la personne handicapée ou en grandes difficultés sociales, il peut demander que la consultation
 n’ait lieu qu’en sa présence ou celle d’un autre professionnel désigné par la personne handicapée ou en grandes difficultés
 sociales.
 
-MESURES DE CONTRAINTE 4
-
 SECTION II
+
+MESURES DE CONTRAINTE 4
 
 Art. 6g
 Mesures de contrainte 4, 6
@@ -228,30 +192,19 @@ Par principe, toute mesure de contrainte à l'égard d'une personne handicapée 
 en établissement socio-éducatif est interdite. Le droit pénal et civil en matière de mesures de sûreté et de placement à des
 fins d'assistance est réservé.
 2
-
 A titre exceptionnel et, dans la mesure du possible, après avoir discuté avec la personne handicapée ou en grandes
 difficultés sociale hébergées, son représentant légal ou ses proches et les avoir informés de leurs droits, le médecin
 responsable, ou après aval de celui-ci, l'éducateur travaillant dans l'institution peut, suite à la consultation de l'équipe
 socio-éducative, imposer pour une durée limitée des mesures de containte strictement nécessaires à sa prise en charge:
-–
-–
-
-si d'autres mesures moins restrictives de la liberté personnelle ont échoué ou n'existent pas ;
-si le comportement de la personne handicapée ou en grandes difficultés sociales présente un danger grave pour
-sa sécurité ou sa santé ou pour celle des autres personnes.
-
+– si d'autres mesures moins restrictives de la liberté personnelle ont échoué ou n'existent pas ;
+– si le comportement de la personne handicapée ou en grandes difficultés sociales présente un danger grave pour sa
+sécurité ou sa santé ou pour celle des autres personnes.
 3
-
 Le comité de révision doit être informé de toute mesure de contrainte prise.
-
 4
-
 Les directives du département fixent les cas où l’accord du Médecin cantonal est requis.
-
 5
-
 Le département définit les mesures de contrainte et fixe les modalités pratiques y relatives.
-
 Art. 6h
 Modalités et protection 4
 1
@@ -260,7 +213,6 @@ de la mesure de contrainte dont le maintien fait l’objet d’évaluations. Un 
 mesure utilisée ainsi que le nom de la personne responsable, la fréquence et le résultat des évaluations est inséré dans le
 dossier de la personne handicapée ou en grandes difficultés sociales.
 2
-
 La personne concernée, son représentant légal, sa personne de confiance ou ses proches peuvent s’adresser à la
 Commission d’examen des plaintes compétente pour demander l’interdiction ou la levée des mesures de contrainte.
 Art. 6i
@@ -269,81 +221,61 @@ Comité de révision 4
 Il est institué un comité de révision chargé d’analyser périodiquement l’ensemble des mesures de contrainte prises en
 établissements socio-éducatifs.
 2
-
 Le comité de révision rend au département un rapport annuel contenant des propositions et recommandations tendant à
 une prise en charge et une protection optimales des résidents. Sur cette base, le département peut prendre les mesures
 nécessaires et proportionnéespour assurer la bonne prise en charge du résident, ainsi que sa protection.
 3
-
 La composition et les règles d’organisation du comité de révision sont fixées par le règlement.
 
 SECTION III
 
-BUREAU DE LA MÉDIATION ET COMMISSION D'EXAMEN DES PLAINTES DES RÉSIDENTS 4
+BUREAU DE LA MÉDIATION ET COMMISSION D'EXAMEN DES PLAINTES8
 
 Art. 6j
-
-Le Bureau cantonal de la médiation des patients et des résidents ou usagers d’établissements
-sanitaires et d'établissements socio-éducatifs 4
+Bureau cantonal de la médiation santé–handicap (Bureau de la médiation)8
 1
-Le Bureau cantonal de la médiation des patients et des résidents ou usagers d’établissements sanitaires et d'établissements
-socio-éducatifs (ci-après : le Bureau de la médiation) est compétent pour :
-a.
-b.
-
-informer les personnes handicapées ou en grandes difficultés sociales placées en établissement socio-éducatif
+Le Bureau de la médiation est compétent pour :
+a. informer les personnes handicapées ou en grandes difficultés sociales placées en établissement socio-éducatif
 (ci-après : les personnes placées) des droits que leur consacre la LAIH ;
-participer à l’information et à la promotion des droits des personnes handicapées ou en grandes difficultés
-sociales placées consacrés par la LAIH auprès des personnes concernées ;
+b. participer à l'information et à la promotion des droits des personnes handicapées ou en grandes difficultés sociales
+placées consacrés par la LAIH auprès des personnes concernées ;
+c. traiter de toute plainte relative à une violation des droits des personnes placées consacrés par la LAIH. Le médiateur
+peut recourir à tout moyen qui lui semble raisonnablement utile à résoudre le différend qui sépare les intéressés et
+pour les concilier ;
+d. établir annuellement un rapport d'activité pour le département ; ce rapport est public.
+1bis
+Lorsque des faits graves sont allégués qui pourraient avoir un impact sur l'organisation d'un établissement, le médiateur
+peut en informer le département sans que le secret de fonction ne lui soit opposable. Pour le surplus, il est indépendant du
+département.
+2
+Les autres règles sont fixées aux articles 15a et suivants LSP, et s’appliquent par analogie.
 
 850.61
 
 L. mesures personnes handicapées
 
-c.
-
-traiter de toute plainte relative à une violation des droits des personnes placées consacrés par la LAIH. Le
-médiateur peut recourir à tout moyen qui lui semble raisonnablement utile à résoudre le différend qui sépare les
-intéressés et pour les concilier ;
-établir annuellement un rapport d’activité, qui est public.
-
-d.
-2
-
-Les autres règles sont fixées aux articles 15a et suivants LSP A, et s’appliquent par analogie.
-
 Art. 6k
-
-La Commission d’examen des plaintes des résidents ou usagers d’EMS, de divisions C d’hôpitaux
-et d'établissements socio-éducatifs (ci-après : la Commission d’examen des plaintes des résidents) 4
+La Commission d'examen des plaintes8
 1
-La Commission d’examen des plaintes des résidents est compétente pour exercer, d’office ou sur requête, les attributions
-suivantes :
-a.
-b.
-c.
-d.
-e.
-f.
-g.
-h.
-2
-
-assurer le respect des droits des personnes handicapées ou en grandes difficultés sociales placées en
-établissement socio-éducatif défini par la LAIH, consacrés par la présente loi ;
-traiter les plaintes et dénonciations relatives à leur prise en charge par les professionnels des structures
-d’accueil touchant aux violations des droits de la personne ;
-dans la mesure du possible, tenter la conciliation entre les parties ;
-demander aux professionnels des établissements sanitaires ou socio-éducatifs concernés toutes les informations
-utiles à l'exécution de sa tâche ;
-transmettre au département son préavis sur les mesures à prendre, ainsi que ses éventuelles recommandations ;
-ordonner la cessation des violations caractérisées des droits que la LAIH reconnaît aux résidents, notamment en
+La Commission d'examen des plaintes est compétente pour exercer, d'office ou sur requête, les attributions suivantes :
+a. assurer le respect des droits des personnes handicapées ou en grandes difficultés sociales placées en établissement
+socio-éducatif défini par la LAIH, consacrés par la présente loi ;
+b. traiter les plaintes et dénonciations relatives à leur prise en charge par les professionnels des établissements
+socio-éducatifs touchant aux violations des droits de la personne ;
+c. dans la mesure du possible, tenter la conciliation entre les parties ;
+d. demander aux professionnels des établissements socio-éducatifs concernés toutes les informations utiles à
+l'exécution de sa tâche ;
+e. décider des mesures à prendre en application des articles 55, alinéa 1, lettre a et 55a ;
+f. transmettre son préavis au département lorsque la mesure à prendre vise les articles 55, alinéa 1, lettre b et 57 ;
+g. ordonner la cessation des violations caractérisées des droits que la LAIH reconnaît aux résidents, notamment en
 matière de contrainte ;
-exercer en outre les tâches qui lui sont attribuées par la présente loi ;
-aviser immédiatement le département lorsque des événements graves, pouvant justifier une mesure
-provisionnelle, sont dénoncés, (art. 24 c LAIH).
-
-Les autres règles sont fixées aux articles 15a et suivants LSP A, et s’appliquent par analogie.
+h. exercer en outre les tâches qui lui sont attribuées par la présente loi ;
+i. émettre des recommandations à l'attention du département.
+1bis
+La commission transmet au département copie de toute plainte déposée ainsi que des décisions prises sur la base de
+l'alinéa 1, lettres e et g.
+2
+Les autres règles sont fixées aux articles 15a et suivants LSP, et s’appliquent par analogie.
 
 SECTION IV
 
@@ -353,92 +285,62 @@ Art. 7
 Hébergement7
 1
 L'hébergement est composé par :
-a.
-b.
-c.
-d.
+a. des prestations hôtelières ;
+b. des prestations d'accompagnement social et éducatif ;
+c. des prestations de santé et/ou de soins spécialisés ;
+d. d'autres prestations reconnues.
 2
-
-des prestations hôtelières ;
-des prestations d'accompagnement social et éducatif ;
-des prestations de santé et/ou de soins spécialisés ;
-d'autres prestations reconnues.
-
 L'hébergement peut être :
-a.
-b.
-c.
-d.
-
-de longue durée ;
-de courte durée ;
-à temps partiel ;
-un stage.
-
+a. de longue durée ;
+b. de courte durée ;
+c. à temps partiel ;
+d. un stage.
 Art. 7a
 Activité de jour7
 1
 L'activité de jour est :
-1.
-
-2.
-
-une prestation socio-éducative qui est composée par :
+1. une prestation socio-éducative qui est composée par :
 a. des prestations de formation ou d'occupation ;
 b. des prestations d'accompagnement social et éducatif ;
 c. des prestations de santé et/ou de soins spécialisés ;
 d. des autres prestations reconnues.
-une prestation socio-professionnelle qui fournit à la personne handicapée ou en grandes difficultés sociales un
+2. une prestation socio-professionnelle qui fournit à la personne handicapée ou en grandes difficultés sociales un
 emploi adapté en atelier, tel que défini à l'article 11.
-
 Art. 7b
 Prestations socio-éducatives spécialisées7
 1
 Les prestations socio-éducatives spécialisées sont des prestations d'accompagnement socio-éducatif et de supervision.
 2
-
 Elles sont délivrées par les établissements socio-éducatifs ou les organismes à des bénéficiaires résidant à domicile.
-
 Art. 7c
 Prestations d'insertion sociale et professionnelle - But et définition7
 1
 Les prestations d'insertion sociale et professionnelle sont celles qui permettent au bénéficiaire de maintenir ou de
 reconquérir une autonomie et une vie sociale et professionnelle.
 2
-
 Les mesures d'insertion sociale et professionnelle comprennent :
+a. des mesures d'aide au rétablissement ou au maintien du lien social ;
+b. des mesures d'aide à la préservation de la situation économique ;
+c. des prestations de formation ;
+d. des prestations visant une aptitude au placement ;
+e. les mesures favorisant la communication, notamment pour les personnes présentant un handicap sensoriel.
+3
+Le Conseil d'Etat peut mettre sur pied d'autres mesures propres à favoriser l'insertion sociale des bénéficiaires, adaptées à
+de nouveaux besoins. Le département peut conduire des expériences pilotes.
 
 Formation des handicapés
 
-a.
-b.
-c.
-d.
-e.
-
 850.61
 
-des mesures d'aide au rétablissement ou au maintien du lien social ;
-des mesures d'aide à la préservation de la situation économique ;
-des prestations de formation ;
-des prestations visant une aptitude au placement ;
-les mesures favorisant la communication, notamment pour les personnes présentant un handicap sensoriel.
-
-3
-
-Le Conseil d'Etat peut mettre sur pied d'autres mesures propres à favoriser l'insertion sociale des bénéficiaires, adaptées à
-de nouveaux besoins. Le département peut conduire des expériences pilotes.
 Art. 7d
 Prestations d'insertion sociale et professionnelle - Compétence et mise en oeuvre7
 1
 Le département organise et fournit les mesures d'insertion sociale répondant aux besoins des bénéficiaires et encourage
 leur mise à disposition.
 2
-
 Les mesures d'insertion sociale peuvent être délivrées par des organismes publics ou privés en principe à but non lucratif
 agréés par le département.
 3
-
 Ces prestations, qui doivent répondre à un besoin, doivent faire l'objet d'une demande préalable au département,
 accompagnée d'un dossier dûment circonstancié.
 Art. 7e
@@ -455,7 +357,6 @@ Institution 1, 7
 L'institution est celle qui assure de façon appropriée de l'hébergement à des personnes handicapées ou en grandes
 difficultés sociales.
 2
-
 Elle est soumise à l'autorisation du département chargé des affaires sociales (ci-après : le département), conformément à
 l'article 24.
 Art. 10
@@ -464,22 +365,16 @@ Centre de jour 1, 7
 Le Centre de jour est celui qui assure de façon appropriée des prestations socio-éducatives d'activité de jour à des
 personnes handicapées ou en grandes difficultés sociales.
 2
-
 Il est soumis à l'autorisation du département conformément à l'article 24.
-
 Art. 11
 Atelier7
 1
 L'atelier est celui qui offre par des prestations socio-professionelles un emploi adapté aux personnes majeures handicapées
 ou en grandes difficultés sociales ne pouvant pas trouver une place sur le marché libre du travail.
 2
-
 Il est soumis à l'autorisation du département conformément à l'article 24.
-
 3
-
 ...
-
 Art. 12
 Bénéficiaires 1
 1
@@ -487,7 +382,6 @@ Peuvent bénéficier des prestations favorisant le maintien à domicile les pers
 vivant à domicile et qui, sans une aide et un soutien adéquats, seraient dans l'obligation de vivre dans une structure
 d'accueil.
 2
-
 L'entourage de la personne handicapée, contribuant de manière active et régulière à son soutien, peut également bénéficier
 de ces prestations.
 Art. 13
@@ -496,21 +390,15 @@ Organismes favorisant le maintien à domicile 1
 Les organismes favorisant le maintien à domicile sont ceux qui offrent des prestations spécifiques et appropriées qui
 permettent d'éviter le placement des personnes handicapées et de soutenir leur entourage.
 2
-
 Les dispositions législatives sur l'organisme médico-social vaudois, sur les unités d'accueil temporaire, sur l'aménagement
 du territoire et des constructions et sur les transports publics sont réservées.
-
-850.61
-
-L. mesures personnes handicapées
-
 Art. 14
 Prestations 1
 1
 Sont notamment considérées comme prestations favorisant le maintien à domicile :
 a. l'aide et le soutien à domicile en faveur des personnes handicapées et de leur entourage;
-b. l'accompagnement socio-éducatif en appartement protégé ou à domicile dans le cadre de programmes agrées
-par le département;
+b. l'accompagnement socio-éducatif en appartement protégé ou à domicile dans le cadre de programmes agrées par le
+département;
 c. les services de relève;
 d. l'accueil temporaire;
 e. les mesures favorisant l'accessibilité aux transports adaptés pour personnes à mobilité réduite;
@@ -523,12 +411,15 @@ Coordination des mesures favorisant le maintien à domicile 1
 Le département assure la coordination entre les services compétents de l'administration cantonale, les organisations d'aide
 et de soins à domicile et les organismes favorisant le maintien à domicile des personnes handicapées et le soutien de leur
 entourage.
+
+850.61
 2
+
+L. mesures personnes handicapées
 
 Il veille en particulier à :
 a. la cohérence des objectifs et la complémentarité des prestations dans le domaine du maintien à domicile;
-b. la promotion de l'égalité de traitement, entre les usagers handicapés ou âgés, des prestations de maintien à
-domicile;
+b. la promotion de l'égalité de traitement, entre les usagers handicapés ou âgés, des prestations de maintien à domicile;
 c. l'adaptation des prestations à l'évolution des besoins.
 
 Art. 16 1, 7
@@ -558,7 +449,6 @@ En sa qualité d'employeur, l'Etat utilise tous les moyens dont il dispose pour 
 handicapées. Il prend des mesures propres à mettre en oeuvre la présente loi dans les rapports de travail à tous les échelons,
 en particulier lors de l'engagement de son personnel.
 2
-
 A cet égard, il favorise en principe l'engagement de personnes handicapées lorsqu'elles présentent des qualifications
 égales à celles des autres candidats.
 Art. 21
@@ -580,32 +470,22 @@ Coordination7
 1
 Le département coordonne et planifie l'activité des établissements socio-éducatifs.
 2
-
 Il assure la coordination entre les services et veille en particulier à :
-a. la cohérence de l'activité des différents services de l'administration cantonale dans le domaine des mesures
-d'aide et d'intégration pour personnes handicapées ou en grandes difficultés sociales;
+a. la cohérence de l'activité des différents services de l'administration cantonale dans le domaine des mesures d'aide et
+d'intégration pour personnes handicapées ou en grandes difficultés sociales;
 b. l'échange d'informations.
-
 Art. 23
 Surveillance et inspection 4
 1
 Le département assure la surveillance des fournisseurs de prestations notamment sur le plan des prestations fournies, de la
 qualité ainsi que sur le plan financier.
-
-Formation des handicapés
-
-850.61
-
 2
-
 Le département est habilité à procéder, avec ou sans préavis, à l’inspection des établissements, notamment pour contrôler
 la qualité et la sécurité des prestations fournies aux résidents ou usagers des établissements socio-éducatifs.
 3
-
 Les inspectrices disposent d’un libre accès aux locaux, aux documents liés à l’organisation de l’établissement et aux
 renseignements sur la dotation et les qualifications du personnel.
 4
-
 Elles peuvent entendre le personnel ainsi que les résidents ou usagers. Elles ont accès aux dossiers de ces derniers sous
 réserve de leur consentement lorsqu’ils ont leur capacité de discernement.
 Art. 24
@@ -613,54 +493,41 @@ Autorisation d'exploiter7
 1
 Le département délivre les autorisations d'exploiter aux établissements socio-éducatifs.
 2
-
 A cet effet, ceux-ci doivent notamment remplir les conditions suivantes :
 a. fournir les preuves d'une assise financière suffisante;
 b. satisfaire aux critères de qualité édictés par le département;
-c. respecter les dispositions légales concernant les installations et constructions adaptées aux personnes
-handicapées.
-
+c. respecter les dispositions légales concernant les installations et constructions adaptées aux personnes handicapées.
 3
-
 Le règlement Aprécise les modalités d'octroi de l'autorisation.
-
 4
-
 Le département informe les communes avant d'accorder les autorisations.
-
 Art. 24a
 Retrait de l'autorisation d'exploiter 4
 1
 Le département peut suspendre, retirer ou modifier l’autorisation d’exploiter pour des motifs d’intérêt public, en
 particulier lorsqu’une ou des conditions de sa délivrance ne sont plus remplies.
 2
-
 Le règlement Aprécise les modalités du retrait de l’autorisation d’exploiter.
+
+Formation des handicapés
+
+850.61
 
 Art. 24b
 Autorisation de diriger 4, 7
 1
 Les établissements socio-éducatifs sont dirigés par un directeur au bénéfice d'une autorisation de diriger.
 2
-
 Le département délivre une autorisation de diriger après avoir contrôlé que le candidat au poste de directeur proposé par
 l'organe de haute direction de l'établissement socio-éducatif remplit les conditions suivantes :
-a.
-b.
-c.
-d.
-e.
-
-avoir l’exercice des droits civils ;
-jouir d’une bonne réputation ;
-ne pas avoir été condamné à raison d’infractions intentionnelles contraire à la probité ou à l’honneur ;
-bénéficier d’un état de santé physique et psychique qui lui permet d’assumer les charges liées à la direction de
+a. avoir l’exercice des droits civils ;
+b. jouir d’une bonne réputation ;
+c. ne pas avoir été condamné à raison d’infractions intentionnelles contraire à la probité ou à l’honneur ;
+d. bénéficier d’un état de santé physique et psychique qui lui permet d’assumer les charges liées à la direction de
 l’établissement ;
-ne pas avoir fait, en principe, l’objet d'une faillite et n’être débiteur d’aucun acte de défaut de biens suite à
-saisie infructueuse.
-
+e. ne pas avoir fait, en principe, l’objet d'une faillite et n’être débiteur d’aucun acte de défaut de biens suite à saisie
+infructueuse.
 3
-
 Le département fixe les qualifications nécessaires et peut déterminer les exigences en matière de formation continue,
 après avoir pris l’avis des associations concernées.
 Art. 24c
@@ -669,11 +536,8 @@ Devoirs 4
 Le directeur met en place les conditions cadres permettant d’assurer la qualité des prestations, la sécurité, la santé des
 résidents et le respect de leurs droits. Il veille au respect des exigences légales.
 2
-
 Le directeur est tenu de diriger l’établissement personnellement. Le règlement Afixe les modalités de remplacement.
-
 3
-
 Il est tenu d’annoncer au département tous décès ou événements graves survenus dans le cadre de l’établissement et
 susceptibles d’engager sa responsabilité ou celle d’une personne travaillant dans l’établissement.
 Art. 24d
@@ -690,99 +554,68 @@ Règles particulières 4
 1
 L’autorisation de diriger est nominative et intransmissible, et doit désigner l’établissement socio-éducatif concerné.
 2
-
 L’autorisation de diriger peut être limitée dans le temps ou assortie de conditions. Elle ne peut être maintenue que si le
 bien-être des pensionnaires est assuré ; au besoin, elle peut être modifiée ou assortie de nouvelles conditions.
-
-850.61
-
-L. mesures personnes handicapées
-
 Art. 24f
 Retrait de l'autorisation de diriger 4
 1
 Le département peut retirer provisoirement ou définitivement l’autorisation de diriger si :
-a.
-b.
-c.
-d.
-e.
-
-une ou plusieurs conditions posées pour son octroi ne sont plus remplies ;
-le directeur n’a pas respecté les conditions et charges posées dans l’autorisation de diriger ;
-le directeur a violé de manière grave ou répétée les devoirs découlant de la présente loi ou a commis des
+a. une ou plusieurs conditions posées pour son octroi ne sont plus remplies ;
+b. le directeur n’a pas respecté les conditions et charges posées dans l’autorisation de diriger ;
+c. le directeur a violé de manière grave ou répétée les devoirs découlant de la présente loi ou a commis des
 manquements graves ou répétés dans l’organisation de l’institution, de nature à compromettre la mission ;
-le directeur a fait l’objet d’une sanction disciplinaire selon les articles 55 et suivants de la présente loi ;
-de par sa gestion de l’établissement, le directeur a causé un dommage ou crée un risque avéré pour le bien-être
-des résidents.
-
+d. le directeur a fait l’objet d’une sanction disciplinaire selon les articles 55 et suivants de la présente loi ;
+e. de par sa gestion de l’établissement, le directeur a causé un dommage ou crée un risque avéré pour le bien-être des
+résidents.
 2
-
 Les articles 55 et suivants sont réservés.
-
 3
-
 Le règlement Aprévoit la procédure d’octroi, de validité et de retrait de cette autorisation.
-
 Art. 24g
 Responsabilité médicale7
 1
 La responsabilité médicale de l'institution est assumée par un médecin autorisé à pratiquer dans le Canton de Vaud.
 2
-
 Ce médecin est engagé par le directeur de l'établissement. Sa désignation et son renvoi sont annoncés sans délai au
 département. Son remplacement doit être assuré.
 3
-
 Le médecin responsable veille à ce que :
-a.
-b.
-c.
-d.
-
-l'activité médicale soit conforme à la législation en vigueur ;
-l'accès aux soins soit garanti aux personnes handicapées ou en grandes difficultés sociales et que ces soins
-soient conformes à leurs besoins ;
-l'administration correcte des prescriptions médicales et thérapies prescrites par les médecins traitants soit
-respectée ;
-les règles d'hygiène, de prévention et de contrôle des infections soient suivies.
-
-Dans ces domaines, il collabore directement avec la direction de l'établissement, et cas échéant, avec les responsables
-du secteur de santé et du secteur socio-éducatif.
+a. l'activité médicale soit conforme à la législation en vigueur ;
+b. l'accès aux soins soit garanti aux personnes handicapées ou en grandes difficultés sociales et que ces soins soient
+conformes à leurs besoins ;
+c. l'administration correcte des prescriptions médicales et thérapies prescrites par les médecins traitants soit respectée ;
+d. les règles d'hygiène, de prévention et de contrôle des infections soient suivies.
+Dans ces domaines, il collabore directement avec la direction de l'établissement, et cas échéant, avec les
+responsables du secteur de santé et du secteur socio-éducatif.
 4
 
 Après consultation des milieux concernés, le département édicte un cahier des charges de référence.
 
+850.61
+
+L. mesures personnes handicapées
+
 5
 
 La personne handicapée ou en grandes difficultés sociales conserve le droit de choisir son médecin.
-
-6
-
 Le règlement sur les établissements sanitaires fixe les exigences en matière de formation et les conditions d'exercice de la
 fonction du médecin.
+6
+
 Art. 25
 Reconnaissance 4, 7
 1
 Le département procède à la reconnaissance des établissements socio-éducatifs et organismes qui prétendent aux
 subventions de l'Etat et/ou à l'octroi d'aides individuelles pour leurs bénéficiaires.
 2
-
 Pour être reconnus d'utilité publique, les établissements socio-éducatifs privés doivent satisfaire aux exigences suivantes :
-a.
-b.
-c.
-d.
-e.
-
-remplir les conditions de la présente loi et avoir une activité répondant à un besoin ;
-...
-être titulaire d'une autorisation d'exploiter, à l'exception de l'organisme ;
-appliquer les dispositions d’une convention collective de travail de force obligatoire existante ou à défaut les
+a. remplir les conditions de la présente loi et avoir une activité répondant à un besoin ;
+b. ...
+c. être titulaire d'une autorisation d'exploiter, à l'exception de l'organisme ;
+d. appliquer les dispositions d’une convention collective de travail de force obligatoire existante ou à défaut les
 exigences posées par le Conseil d’Etat en matière de conditions d’engagement et de travail selon l’article 25a ;
-remplir les conditions posées par l'article 5 de la loi fédérale sur les institutions destinées à promouvoir
-l'intégration des personnes invalides (LIPPI).
-
+e. remplir les conditions posées par l'article 5 de la loi fédérale sur les institutions destinées à promouvoir l'intégration
+des personnes invalides (LIPPI).
 Art. 25a
 Conditions d’engagement et de travail 4
 1
@@ -790,7 +623,6 @@ En l’absence de conventions collectives de travail de force obligatoire, le Co
 matière de conditions d’engagement et de travail pour l’ensemble du personnel travaillant dans les établissements
 socio-éducatifs reconnus.
 2
-
 Dans tous les cas, après consultation des associations faîtières, il fixe un barème de rémunération pour les fonctions
 directoriales et administratives de ces établissements, qui tient compte de leurs spécificités, en particulier de leur taille, de
 leurs missions et des responsabilités dévolues à ces fonctions.
@@ -800,11 +632,7 @@ Signalement à l'autorité de protection 6
 Le département signale à l'autorité de protection les cas où curateurs négligent leurs devoirs envers les personnes
 concernées bénéficiant de prestations prévues par la présente loi.
 
-Formation des handicapés
-
 Chapitre II
-
-850.61
 
 Surveillance
 
@@ -813,11 +641,9 @@ Modalités de surveillance 4
 1
 Le département peut visiter en tout temps les fournisseurs de prestations afin de contrôler l'application de la loi.
 2
-
 Au cas où l'une des conditions prévues aux articles 24, 24b, 24c, et 25 ne serait pas ou plus remplie, le département prend,
 d'office ou sur demande, les mesures nécessaires pour assurer le bien-être des bénéficiaires de prestations.
 3
-
 Le règlement Aprécise les modalités de la surveillance et les possibilités de représentation de l'Etat auprès des organes
 dirigeants des fournisseurs de prestations.
 Art. 28
@@ -830,7 +656,6 @@ Evaluation
 1
 Les effets de la loi sont évalués périodiquement.
 2
-
 Le Service cantonal de recherche et d'information (SCRIS) Aest chargé, en collaboration avec le département, de définir,
 rassembler, traiter et analyser les données collectées par le département.
 Art. 30
@@ -838,26 +663,21 @@ Evaluation de la qualité
 1
 Le département procède à des contrôles réguliers pour évaluer la qualité des prestations fournies.
 2
-
 Il peut en confier l'exécution à un tiers.
-
 3
-
 Il veille à la promotion et au rétablissement de la qualité des prestations et à leur adéquation.
-
 4
-
 Si nécessaire, il établit les mesures à prendre pour assurer la qualité.
-
 Art. 31
 Obligation de renseigner 1, 7
 1
 A la demande du département, les établissements socio-éducatifs et les organismes sont tenus d'informer sur leurs
 activités. A cette fin, ils doivent fournir tous renseignements et documents concernant leur mission et leur financement.
 2
-
 Ils sont également tenus de communiquer au département, sans délai, tout changement de nature à modifier les
 subventions et/ou les termes d'une éventuelle convention passée avec l'Etat.
+
+Formation des handicapés
 
 TITRE III
 
@@ -867,17 +687,17 @@ Chapitre I
 
 Généralités
 
+850.61
+
 Art. 32
 Principe7
 1
 L'Etat peut accorder des aides individuelles aux bénéficiaires de la loi, ainsi que des subventions aux investissements et à
 l'exploitation aux fournisseurs de prestations au sens de la présente loi.
 2
-
 Ces mesures sont subsidiaires aux autres prestations sociales et professionnelles (fédérales ou cantonales) et à celles des
 assurances sociales.
 3
-
 La subsidiarité de l'aide implique pour les demandeurs l'obligation d'entreprendre toutes démarches utiles auprès des
 personnes ou organismes concernés pour éviter ou limiter leur prise en charge financière.
 Art. 32a
@@ -886,7 +706,6 @@ Bénéficiaires7
 Peuvent bénéficier de l'aide individuelle les personnes majeures handicapées ou en grandes difficultés sociales, qui sont
 domiciliées dans le Canton de Vaud au moment de leur admission dans un établissement socio-éducatif.
 2
-
 Les mineurs handicapés de 17 ans révolus peuvent bénéficier des prestations financières de l'aide individuelle, s'ils sont
 placés dans des établissements socio-éducatifs destinés aux personnes majeures et que, selon toute vraisemblance, leur
 placement se prolongera au-delà de la majorité.
@@ -895,31 +714,16 @@ Etablissements socio-éducatifs7
 1
 Pour prétendre aux subventions de l'Etat et/ou à l'octroi d'aides individuelles pour leurs bénéficiaires, les établissements
 socio-éducatifs doivent remplir les conditions suivantes :
-a.
-b.
-
-être reconnus ;
-avoir des ressources insuffisantes ;
-
-850.61
-
-L. mesures personnes handicapées
-
-c.
-d.
-e.
-f.
-
-utiliser la totalité de leurs droits aux subventions de l'assurance-invalidité, s'ils y ont droit ;
-garantir une exploitation rationnelle et économique ;
-remplir les exigences du département en matière de rémunération du personnel ;
-percevoir auprès des personnes handicapées ou de leurs représentants une contribution dont le département fixe
-le montant. Les établissements proposant de l'activité de jour peuvent être dispensés de cette condition. Les
-ateliers sont dispensés de cette condition ;
-veiller à ce que soit assuré le transport des personnes handicapées à destination ou en provenance des
-établissements proposant de l'activité de jour lorsque leur besoin le nécessite.
-
-g.
+a. être reconnus ;
+b. avoir des ressources insuffisantes ;
+c. utiliser la totalité de leurs droits aux subventions de l'assurance-invalidité, s'ils y ont droit ;
+d. garantir une exploitation rationnelle et économique ;
+e. remplir les exigences du département en matière de rémunération du personnel ;
+f. percevoir auprès des personnes handicapées ou de leurs représentants une contribution dont le département fixe le
+montant. Les établissements proposant de l'activité de jour peuvent être dispensés de cette condition. Les ateliers
+sont dispensés de cette condition ;
+g. veiller à ce que soit assuré le transport des personnes handicapées à destination ou en provenance des établissements
+proposant de l'activité de jour lorsque leur besoin le nécessite.
 Art. 34 7
 
 …
@@ -935,26 +739,19 @@ Formes juridiques des établissements socio-éducatifs7
 Pour bénéficier du financement de l'Etat, les établissements socio-éducatifs doivent se constituer en association, fondation
 ou société coopérative.
 2
-
 L'Etat peut prévoir des exceptions.
-
 Art. 37
 Aide individuelle7
 1
 Pour prétendre à l'aide individuelle, les bénéficiaires au sens de l'article 32a doivent fournir tout justificatif utile à
 l'établissement de son montant.
 2
-
 L'aide individuelle est fixée en fonction de la contribution personnelle versée par le bénéficiaire à l'établissement
 socio-éducatif et de l'aide financière accordée à celui-ci.
 3
-
 L'aide individuelle octroyée est versée directement à l'établissement socio-éducatif.
-
 4
-
 Le règlement détermine les critères et les modalités d'octroi et de refus.
-
 Art. 38
 Aide individuelle pour les frais annexes au placement
 1
@@ -965,21 +762,22 @@ Contribution personnelle7
 La personne handicapée ou en grandes difficultés sociales participe aux frais de son placement par le versement d'une
 contribution personnelle.
 2
-
 La contribution personnelle est fixée par le département, compte tenu de la situation financière de l'intéressé, de la nature
 des prestations qu'il reçoit ainsi que de ses revenus et fortune.
+
+850.61
+
+L. mesures personnes handicapées
+
 3
 
 En fonction de la situation financière et familiale de l'intéressé, le département peut se substituer au paiement de la
 contribution.
 4
-
 L'intéressé, respectivement son représentant légal, est tenu de renseigner le département sur sa situation financière et de
 lui communiquer immédiatement tout changement de nature à modifier sa contribution.
 5
-
 Le règlement Aprécise les modalités de calcul.
-
 Art. 39a
 Montant des dépenses personnelles7
 1
@@ -996,12 +794,8 @@ Accord tarifaire
 Le département convient d'un tarif avec les petites institutions et les autres milieux d'accueil lorsqu'il finance le placement
 d'un bénéficiaire.
 
-Formation des handicapés
-
 Chapitre II
 SECTION I
-
-850.61
 
 Subvention, aide individuelle et contribution personnelle
 FINANCEMENT - PRINCIPES7
@@ -1012,65 +806,42 @@ Principes7
 Le département fixe, en concertation avec l'établissement socio-éducatif qui prétend à une aide financière, le montant de
 celle-ci.
 2
-
 Le département définit la forme de l'aide financière, soit :
-a.
-b.
-c.
-
-un prix journalier ;
-un tarif horaire ;
-une subvention.
-
+a. un prix journalier ;
+b. un tarif horaire ;
+c. une subvention.
 Art. 42a
 Convention de subventionnement7
 1
 Le département conclut des conventions de subventionnement avec les établissements socio-éducatifs d'une durée
 de 5 ans au maximum.
 2
-
 La convention porte notamment sur la forme et le montant de l'aide financière, les modalités d'évaluation, le volume des
 prestations attendues de l'établissement, le contrôle des prestations fournies.
 3
-
 Le règlementAprécise les modalités de conclusion des conventions.
-
 Art. 42b
 Financement des prestations d'hébergement7
 1
 Les prestations d'hébergement des établissements socio-éducatifs sont financées par le biais d'un prix journalier destiné à
 couvrir les charges nettes d'exploitation.
 2
-
 Pour calculer le prix journalier, il y a lieu de tenir compte des éléments suivants :
-a.
-b.
-c.
-d.
-e.
-f.
-
-des charges correspondant à une gestion considérée comme économique et rationnelle, tout en assurant des
+a. des charges correspondant à une gestion considérée comme économique et rationnelle, tout en assurant des
 prestations de qualité et tenant compte de la lourdeur des situations des bénéficiaires ;
-des revenus des fonds propres de l'établissement ou d'une entité créée pour gérer ces fonds et, à défaut, d'un
-revenu théorique minimum fixé, après négociation, par le département ;
-des ressources propres de l'établissement, à l'exception des dons et legs ;
-des contributions éventuelles d'autres fournisseurs de ressources (l'assurance invalidité notamment) ;
-d'un taux équitable d'occupation ;
-du coût du service de la dette pour les infrastructures.
-
+b. des revenus des fonds propres de l'établissement ou d'une entité créée pour gérer ces fonds et, à défaut, d'un revenu
+théorique minimum fixé, après négociation, par le département ;
+c. des ressources propres de l'établissement, à l'exception des dons et legs ;
+d. des contributions éventuelles d'autres fournisseurs de ressources (l'assurance invalidité notamment) ;
+e. d'un taux équitable d'occupation ;
+f. du coût du service de la dette pour les infrastructures.
 3
-
 Le département peut prendre des mesures incitatives en faveur des établissements socio-éducatifs qui développent des
 prestations d'hébergement à temps partiel ou d'alternatives au placement.
 4
-
 Le règlementAprécise les critères et les différentes modalités.
-
 5
-
 Des directives peuvent être édictées par le département.
-
 Art. 43
 Financement des prestations d'activité de jour7
 1
@@ -1078,39 +849,26 @@ Les prestations d'activité de jour délivrées par les établissements socio-é
 calculées sur la base d'un tarif horaire destiné à compenser les frais supplémentaires dus au handicap des travailleurs. Il
 couvre au minimum les frais d'encadrement et d'infrastructure et au maximum l'excédent de charges.
 2
-
 Pour calculer le tarif horaire, il y a lieu de tenir compte des éléments suivants :
-a.
-b.
-c.
-d.
-e.
-f.
-
-des produits provenant de la fabrication et des prestations de services ;
-des charges correspondant à une gestion considérée comme économique et rationnelle, tout en assurant des
+a. des produits provenant de la fabrication et des prestations de services ;
+b. des charges correspondant à une gestion considérée comme économique et rationnelle, tout en assurant des
 prestations de qualité ;
-des ressources propres de l'établissement, à l'exception des dons et legs ;
-des contributions éventuelles d'autres fournisseurs de ressources (l'assurance invalidité notamment) ;
-d'un taux équitable d'occupation ;
-du coût du service de la dette pour les infrastructures et pour l'équipement.
 
-3
-
-Le département peut participer au maximum pour un tiers des frais d'acquisition à l'équipement des établissements
-proposant de l'activité de jour.
-4
-
-Le règlementAprécise les critères et les modalités de calcul.
-
-5
-
-Des directives peuvent être édictées par le département.
+Formation des handicapés
 
 850.61
 
-L. mesures personnes handicapées
-
+c. des ressources propres de l'établissement, à l'exception des dons et legs ;
+d. des contributions éventuelles d'autres fournisseurs de ressources (l'assurance invalidité notamment) ;
+e. d'un taux équitable d'occupation ;
+f. du coût du service de la dette pour les infrastructures et pour l'équipement.
+3
+Le département peut participer au maximum pour un tiers des frais d'acquisition à l'équipement des établissements
+proposant de l'activité de jour.
+4
+Le règlementAprécise les critères et les modalités de calcul.
+5
+Des directives peuvent être édictées par le département.
 Art. 43a
 Dérogation7
 1
@@ -1121,16 +879,13 @@ Traitements des excédents de charges et de produits des établissements socio-�
 Chaque établissement socio-éducatif dispose d'un Fonds d'égalisation des résultats et d'un Fonds de réserve affecté à sa
 mission, auxquels il attribue ses excédents de produits annuels reconnus du compte d'exploitation.
 2
-
 Le Fonds d'égalisation des résultats doit servir à couvrir les excédents de charge annuels reconnus du compte
 d'exploitation. L'établissement socio-éducatif doit utiliser ses fonds propres pour compenser les excédents de charges non
 reconnus.
 3
-
 Le département peut décider d'une participation aux excédents de charges reconnus non couverts par le Fonds
 d'égalisation des résultats.
 4
-
 Le règlementAfixe les quotités et toutes les modalités relatives au Fonds d'égalisation des résultats et au Fonds de réserve
 affecté.
 Art. 43c
@@ -1139,18 +894,15 @@ Garantie de l'Etat - Principes7
 L'Etat garantit les emprunts et prêts liés aux investissements immobiliers reconnus pour des frais de construction, de
 transformation et d'aménagement des institutions.
 2
-
 Les garanties émises ne doivent pas dépasser en principe le 80% du coût de l'investissement accepté par le département.
 Les établissements participent en principe à hauteur de 20% de fonds propres au financement des investissements
 immobiliers. Les terrains mis à disposition par l'établissement pour la réalisation de l'investissement sont pris en compte
 dans le calcul des fonds propres.
 3
-
 Le Grand Conseil détermine chaque année, par voie de décret, le montant maximum des garanties que le département peut
 octroyer au nom de l'Etat pour les emprunts contractés par les établissements socio-éducatifs afin de financer leurs
 investissements, le total des engagements de l'Etat sous cette forme ne pouvant dépasser 350 millions de francs.
 4
-
 Le Conseil d'Etat décide, dans les limites fixées par le Grand Conseil, de l'octroi de la garantie de l'Etat pour les emprunts
 contractés par les établissements socio-éducatifs afin de financer leurs investissements.
 Art. 44
@@ -1160,28 +912,22 @@ L'obtention d'une garantie de l'Etat oblige l'établissement socio-éducatif bé
 recherché. Une cessation d'activité ou un changement d'affectation avant cette échéance entraîne l'annulation de la garantie
 de l'Etat.
 2
-
 L'établissement socio-éducatif doit fournir au détenteur de la garantie de l'Etat des gages afin de permettre la
 compensation et l'annulation de la garantie.
 3
-
 Le règlementAfixe les principes et modalités.
-
 Art. 44a
 Surveillance financière et collaboration7
 1
 Le département contrôle que les établissements socio-éducatifs utilisent les ressources allouées conformément à
 l'affectation prévue.
 2
-
 Chaque établissement socio-éducatif doit faire l'objet d'un contrôle annuel de ses comptes par un organe de révision agréé,
 dont le rapport est transmis au département.
 3
-
 Les établissements socio-éducatifs sont tenus de transmettre toutes les informations comptables et financières nécessaires,
 à la mise en œuvre de la présente loi et à ses dispositions d'application, ainsi qu'au contrôle de leur respect.
 4
-
 Le règlementAprescrit les modalités de surveillance financière et de transmission des informations.
 
 SECTION II
@@ -1193,28 +939,24 @@ Aide individuelle5, 7
 1
 Le département octroie l'aide individuelle, au sens de l'article 32 et suivants.
 2
-
 La loi sur l'harmonisation et la coordination de l'octroi des prestations sociales et d'aide à la formation et au logement
 cantonales vaudoises (ci-après : LHPS)Aest applicable en ce qui concerne le calcul du revenu déterminant et la composition
 de l'unité économique de référence.
+
+850.61
+
+L. mesures personnes handicapées
+
 3
 
 En dérogation à l'alinéa 2, les personnes handicapées ou en grandes difficultés sociales au bénéfice de prestations
 complémentaires AVS/AI sont exclues de la LHPS.
-
-Formation des handicapés
-
-850.61
-
 4
-
 En cas d'écart défini dans le règlement entre la situation réelle de la personne handicapée ou en grandes difficultés
 sociales et celle établie sur la base de la dernière décision de taxation ou des déclarations précédentes de la personne, le
 département tient compte de sa situation réelle pour fixer la contribution personnelle.
 5
-
 Le règlementBprécise les modalités.
-
 Art. 46 7
 
 …
@@ -1226,11 +968,8 @@ Lorsque le placement d'une personne handicapée ou en grandes difficultés socia
 extérieure au canton se justifie, la participation de l'Etat s'étend à la totalité des frais occasionnés par le placement après
 déduction de la contribution de l'intéressé, conformément à l'article 39 de la loi.
 2
-
 Le placement hors du canton doit être autorisé préalablement par le département.
-
 3
-
 Le département est compétent pour traiter toute question concernée par la présente loi et relative à une collaboration
 intercantonale.
 Art. 48
@@ -1243,13 +982,10 @@ b. en cas de restitution prévue par les lois fédérales ou des conventions int
 c. lorsqu'elle a obtenu une aide lui permettant de subvenir à ses besoins en attendant de réaliser ses biens;
 d. lorsqu'elle est entrée en possession d'une fortune.
 2
-
 Les conditions des lettres c et d ne sont applicables que dans les cas où le département s'est substitué pour le paiement de
 la contribution personnelle et/ou des frais annexes au placement.
 3
-
 Le règlement Afixe les modalités.
-
 Art. 49
 Héritiers
 1
@@ -1263,17 +999,12 @@ Le bénéficiaire qui a déposé ou qui dépose une demande de prestations d'ass
 département. Si ces prestations d'assurance sont octroyées rétroactivement, le bénéficiaire est tenu de restituer les montants
 reçus en vertu de la loi.
 2
-
 L'Etat est subrogé dans les droits du bénéficiaire à concurrence des montants versés par lui.
-
 3
-
 L'Etat est subrogé aux droits des bénéficiaires créanciers de contributions au titre de la dette alimentaire.
 
 SECTION III
-Art. 51
-
-1
+Art. 51 1
 
 FINANCEMENT D'AUTRES MESURES
 …
@@ -1282,32 +1013,20 @@ Art. 52
 Financement des prestations socio-éducatives spécialisées et des prestations d'insertion7
 1
 Le département peut apporter une aide financière :
-a.
-b.
-
-aux établissements socio-éducatifs qui proposent des prestations socio-éducatives spécialisées ou des
-prestations d'insertion ;
-aux organismes ou entreprises qui offrent des places de travail, de stages ou de réadaptation aux personnes
+a. aux établissements socio-éducatifs qui proposent des prestations socio-éducatives spécialisées ou des prestations
+d'insertion ;
+b. aux organismes ou entreprises qui offrent des places de travail, de stages ou de réadaptation aux personnes
 handicapées ou en grandes difficultés sociales.
-
 2
-
 Le département détermine l'aide financière, qui est octroyée sous la forme d'une aide individuelle ou de subvention. Elle
 est versée directement à l'établissement socio-éducatif, à l'organisme ou à l'entreprise.
 3
-
 La subvention ne peut dépasser l'excédent de charges de l'établissement socio-éducatif.
-
 4
-
 Le département peut contribuer à la rétribution financière des personnes occupées.
-
-850.61
 Art. 53 7
 
 SECTION IV
-
-L. mesures personnes handicapées
 
 …
 
@@ -1319,10 +1038,13 @@ Principes7
 Les établissements socio-éducatifs doivent obtenir une décision du département avant d'entreprendre des travaux de
 construction, transformation, réfection ou mise en conformité de leurs infrastructures.
 2
-
 La législation sur les marchés publicsAest réservée.
 
+Formation des handicapés
+
 3
+
+850.61
 
 Le département établit des Directives sur les infrastructures.
 
@@ -1332,45 +1054,36 @@ Maintenance, réfection ou mise en conformité7
 Les travaux de maintenance sont les interventions simples et régulières qui garantissent les performances requises pour
 l'utilisation des infrastructures.
 2
-
 Les travaux de réfection sont les interventions visant à remetttre tout ou partie des infrastructures dans un état comparable
 à un ouvrage neuf.
 3
-
 Les travaux de mise en conformité sont les interventions nécessaires pour l'adaptation des infrastructures aux exigences
 techniques ou légales en vigueur.
 4
-
 Les travaux de maintenance, de réfection ou de mise en conformité d'un établissement socio-éducatif font partie des
 charges constitutives de son prix journalier ou de la subvention calculée sur la base de son tarif horaire.
 5
-
 Le règlementAfixe les critères et modalités de fonctionnement, ainsi que les exceptions.
-
 Art. 53c
 Constructions et transformations7
 1
 Les travaux de construction neuve ou de transformation sont ceux qui permettent la création ou la modification d'une
 infrastructure pour répondre à de nouveaux besoins.
 2
-
 Toute construction neuve ou transformation reconnue par le département est en principe financée partiellement ou
 totalement par un investissement garanti par l'Etat et couvert par le prix journalier ou la subvention calculée sur la base du
 tarif horaire de l'établissement socio-éducatif.
 3
-
 Le règlementAfixe les critères et modalités de fonctionnement, ainsi que les exceptions.
 
 TITRE IV
 
 RÉPARTITION DES CHARGES
-
 Art. 54
 Participation des communes
 1
 La répartition des dépenses et revenus entre l'Etat et les communes, engagés en vertu de la présente loi, s'effectue selon les
 principes établis dans la loi sur l'organisation et le financement de la politique sociale A.
-
 TITRE V
 
 DISPOSITIONS DISCIPLINAIRES, PÉNALES ET VOIES DE DROIT 4
@@ -1382,44 +1095,27 @@ Le département peut prononcer, à l'encontre de celui qui a enfreint la présen
 ou a fait preuve dans l’exercice de sa profession de négligence, de résistance aux ordres de l’autorité ou d’incapacité, ou a
 commis de graves manquements dans l’organisation de l’établissement socio-éducatif en compromettant la mission de
 celui-ci :
-a.
-b.
+a. un avertissement ;
+b. la limitation, la suspension, le retrait temporaire ou définitif de l’autorisation de diriger, ainsi que l’imposition de
+conditions.
 2
-
 Sont passibles des sanctions prévues à l’alinéa 1 :
-a.
-b.
-c.
-
+a. le titulaire de l’autorisation d’exploiter ;
+b. le titulaire de l’autorisation de diriger ;
+c. le responsable des structures d’accueil non soumise à autorisation.
 3
-4
-
-un avertissement ;
-la limitation, la suspension, le retrait temporaire ou définitif de l’autorisation de diriger, ainsi que l’imposition
-de conditions.
-le titulaire de l’autorisation d’exploiter ;
-le titulaire de l’autorisation de diriger ;
-le responsable des structures d’accueil non soumise à autorisation.
-
 Ces sanctions peuvent être cumulées.
-
+4
 La poursuite se prescrit par cinq ans dès le jour où la personne a été condamnée ou a exercé son activité répréhensible, dès
 le jour du dernier acte, si cette activité s’est exercée à plusieurs reprises, dès le jour où ils ont cessé, si les agissements
 répréhensibles ont eu une certaine durée.
-
-Formation des handicapés
-
-850.61
-
 Art. 55a
 Dispositions pénales 4
 1
 Toute contravention à la présente loi, ses dispositions d'exécution ou à des décisions fondées sur celles-ci, est passible
 d'une amende de CHF 500.– à CHF 200'000.–.
 2
-
 La poursuite a lieu conformément à la loi sur les contraventions A.
-
 Art. 55b
 Fausse déclaration, contraventions 4
 1
@@ -1427,12 +1123,13 @@ Celui qui, pour se procurer ou pour procurer à un tiers des subventions ou des 
 sciemment trompé l’autorité par des déclarations inexactes, aura omis de lui fournir les informations indispensables ou aura
 gravement failli à ses obligations, sera puni d’une amende de CHF 500.– à CHF 200'000.–.
 2
-
 La violation de l’article 39, alinéa 4, est punie d’une amende jusqu’à CHF 5'000.–.
-
 3
-
 La poursuite a lieu conformément à la loi sur les contraventions A.
+
+850.61
+
+L. mesures personnes handicapées
 
 Art. 55c
 Obligation de rembourser 4
@@ -1440,11 +1137,8 @@ Obligation de rembourser 4
 Indépendamment de toute sanction, la personne qui a obtenu indûment des subventions ou aides individuelles est tenue de
 les rembourser.
 2
-
 Le département réclame, par voie de décision, le remboursement des prestations.
-
 3
-
 La décision entrée en force est assimilée à un jugement exécutoire au sens de l’article 80 de la loi fédérale sur la poursuite
 pour dettes et la faillite A.
 Art. 56
@@ -1454,7 +1148,6 @@ L’obligation de rembourser une subvention ou une aide individuelle se prescrit
 a eu connaissance du fait qu’elles ont été perçues indûment, mais au plus tard par dix ans à compter du jour où la dernière
 subvention ou aide individuelle a été versée.
 2
-
 A l’égard des héritiers du bénéficiaire, l’obligation de remboursement se prescrit par une année à compter de la dévolution
 de la succession.
 Art. 57
@@ -1463,18 +1156,12 @@ Autres mesures 4, 7
 Le département peut en tout temps prendre les mesures propres à prévenir ou faire cesser un état de fait contraire à la
 présente loi, ou menaçant la sécurité des bénéficiaires de la loi et le respect de leurs droits fondamentaux. Il peut
 notamment décider :
-a.
-b.
-c.
-
-du retrait temporaire ou définitif de la reconnaissance ou de l'autorisation d'exploiter ou de la fermeture de
+a. du retrait temporaire ou définitif de la reconnaissance ou de l'autorisation d'exploiter ou de la fermeture de
 l'établissement socio-éducatif soumis à autorisation ;
-la fermeture des établissements socio-éducatifs qui n'ont pas requis l'autorisation d'exploiter alors qu'ils y
-étaient tenus ;
-la fermeture d'un établissement socio-éducatif non soumis à reconnaissance ou autorisation.
-
+b. la fermeture des établissements socio-éducatifs qui n'ont pas requis l'autorisation d'exploiter alors qu'ils y étaient
+tenus ;
+c. la fermeture d'un établissement socio-éducatif non soumis à reconnaissance ou autorisation.
 2
-
 En cas d’urgence, le département peut retirer provisoirement le droit de diriger un établissement au directeur. L’organe
 compétent de l’établissement dispose alors d’un délai de un mois pour remplacer le responsable de l’exploitation. A défaut,
 le département désigne un responsable de l’exploitation provisoire.
@@ -1484,9 +1171,7 @@ Réclamation 3
 Toute personne requérant une aide financière ou une prestation peut former réclamation à l'encontre de la décision du
 département portant sur le montant de l'aide ou la nature de la prestation.
 2
-
 …
-
 Art. 58a
 Dénonciation7
 1
@@ -1496,13 +1181,7 @@ Art. 59
 Recours 2, 3
 1
 La loi sur la procédure administrative Aest applicable aux recours contre les décisions du département.
-
-850.61
-
-L. mesures personnes handicapées
-
 2
-
 …
 
 TITRE VI
@@ -1520,7 +1199,6 @@ Dispositions transitoires de la loi du 5 mars 20137
 Les procédures liées au financement des établissements socio-éducatifs (art. 42 et suivants) sont applicables dès l'entrée
 en vigueur de la loi, mais au plus tard le 01.01.2014.
 2
-
 Les établissements socio-éducatifs disposent d'un délai d'un an dès l'entrée en vigueur de la loi pour mettre en œuvre une
 responsabilité médicale (art. 24g).
 Art. 61
@@ -1531,7 +1209,7 @@ lettre a de la Constitution cantonale et en fixera, par voie d'arrêté, la date
 Entrée en vigueur : 01.01.2006
 
 en vigueur
-Etat au 01.05.2013
+Etat au 01.01.2015
 
 Tableau des modifications ( LAIH )
 
@@ -1558,8 +1236,6 @@ ev le 01.01.2006
 3ème débat :
 10.02.2004 pm 7517, 7518
 
-(RA/FAO 07.02.2006)
-
 ev le 01.05.2006
 
 (RA/FAO 2004 113)
@@ -1569,10 +1245,10 @@ Cote changée, anciennement 417.51
 850.61-01
 
 modif. en
-
-(RA/FAO 09.05.2006)
-
 bloc le 24.01.2006
+
+(RA/FAO 07.02.2006)
+
 EMPL :
 10.01.2006 pm 6952
 
@@ -1651,6 +1327,8 @@ Abrogation
 
 historique
 
+(RA/FAO 09.05.2006)
+
 16
 
 1e
@@ -1676,15 +1354,15 @@ historique
 850.61-02
 
 modif. en
+bloc le 12.06.2007
 
 (RA/FAO 29.06.2007)
 
 ev le 01.01.2008
 
 (RA/FAO 21.08.2007)
-
-bloc le 12.06.2007
 Actes liés
+
 Art.
 59
 
@@ -1696,6 +1374,7 @@ Alinéa(s)
 En vigueur le
 
 modif. en
+bloc le 28.10.2008
 
 Etat
 Modification
@@ -1707,9 +1386,8 @@ historique
 ev le 01.01.2009
 
 (RA/FAO 30.12.2008)
-
-bloc le 28.10.2008
 Actes liés
+
 Art.
 58
 
@@ -1749,15 +1427,15 @@ historique
 En vigueur le
 
 modif. en
+bloc le 17.03.2009
 
 (RA/FAO 03.04.2009)
 
 ev le 01.10.2009
 
 (RA/FAO 29.05.2009)
-
-bloc le 17.03.2009
 Actes liés
+
 Art.
 T1, C2, S1
 
@@ -1970,15 +1648,15 @@ historique
 850.61-05
 
 modif. en
+bloc le 09.11.2010
 
 (RA/FAO 23.11.2010)
 
 ev le 31.12.2012
 
 (RA/FAO 19.06.2012)
-
-bloc le 09.11.2010
 Actes liés
+
 Art.
 45
 
@@ -1994,6 +1672,7 @@ Etat
 Introduction
 
 modif. en
+bloc le 29.05.2012
 
 (RA/FAO 26.06.2012)
 
@@ -2002,9 +1681,8 @@ historique
 ev le 01.01.2013
 
 (RA/FAO 21.08.2012)
-
-bloc le 29.05.2012
 Actes liés
+
 Les modiﬁcations 5 et 6 entrent en vigueur au 1er janvier 2013. Cependant, en raison d'un bug informatique, des dates d'entrée en vigueur diﬀérentes
 sont mentionnées.
 Art.
@@ -2044,6 +1722,7 @@ historique
 850.61-07
 
 modif. en
+bloc le 05.03.2013
 
 (RA/FAO 19.03.2013)
 
@@ -2051,12 +1730,23 @@ ev le 01.05.2013
 
 (RA/FAO 17.05.2013)
 
-bloc le 05.03.2013
+EMPL :
+Législature 2012-2017,
+TOME 3 Conseil d'Etat. 307
+
+1er débat :
+TOME 3 Grand Conseil.498
+
+2ème débat :
+TOME 4 Grand Conseil 8
+
+3ème débat :
+TOME 4 Grand Conseil 137
+
 Actes liés
+
 Art.
 T1, C2, S4
-
-Alinéa(s)
 
 En vigueur le
 
@@ -2082,6 +1772,8 @@ T3, C2, S4
 Introduction
 
 historique
+
+Alinéa(s)
 
 1
 
@@ -2109,13 +1801,13 @@ historique
 
 3
 
-2,3
-
 Introduction
 
 historique
 
 3a
+
+2,3
 
 Introduction
 
@@ -2538,15 +2230,15 @@ t,1
 850.61-08
 
 modif. en
+bloc le 03.06.2014
 
 (RA/FAO 24.06.2014)
 
 ev le 01.01.2015
 
 (RA/FAO 04.11.2014)
-
-bloc le 03.06.2014
 Actes liés
+
 Art.
 T1, C2, S3
 
@@ -2630,15 +2322,15 @@ Art. 8
 
 lien vers article
 
-Comm. A : Règlement du 24.05.2006 d'application de la loi du 10.02.2004 sur les mesures d'aide et
-d'intégration des personnes handicapées ( RSV 850.61.1)
+Comm. A : Règlement du 17.12.2014 d'application de la loi du 10.02.2004 sur les mesures d'aide et
+d'intégration des personnes handicapées (RSV 850.61.1)
 
 Art. 8
 
 lien vers article
 
-Comm. A : Règlement du 24.05.2006 d'application de la loi du 10.02.2004 sur les mesures d'aide et
-d'intégration des personnes handicapées ( RSV 850.61.1)
+Comm. A : Règlement du 17.12.2014 d'application de la loi du 10.02.2004 sur les mesures d'aide et
+d'intégration des personnes handicapées (RSV 850.61.1)
 
 Art. 9
 
@@ -2657,89 +2349,89 @@ Art. 19 lien vers article
 Comm. A : Loi fédérale du 20.12.1946 sur l’assurance-vieillesse et survivants (RS 831.10)
 
 Art. 24 lien vers article
-Comm. A : Règlement du 24.05.2006 d'application de la loi du 10.02.2004 sur les mesures d'aide et
-d'intégration des personnes handicapées ( RSV 850.61.1)
+Comm. A : Règlement du 17.12.2014 d'application de la loi du 10.02.2004 sur les mesures d'aide et
+d'intégration des personnes handicapées (RSV 850.61.1)
 
 Art. 24a lien vers article
-Comm. A : Règlement du 24.05.2006 d'application de la loi du 10.02.2004 sur les mesures d'aide et
-d'intégration des personnes handicapées ( RSV 850.61.1)
+Comm. A : Règlement du 17.12.2014 d'application de la loi du 10.02.2004 sur les mesures d'aide et
+d'intégration des personnes handicapées (RSV 850.61.1)
 
 Art. 24c lien vers article
-Comm. A : Règlement du 24.05.2006 d'application de la loi du 10.02.2004 sur les mesures d'aide et
-d'intégration des personnes handicapées ( RSV 850.61.1)
+Comm. A : Règlement du 17.12.2014 d'application de la loi du 10.02.2004 sur les mesures d'aide et
+d'intégration des personnes handicapées (RSV 850.61.1)
 
 Art. 24f lien vers article
-Comm. A : Règlement du 24.05.2006 d'application de la loi du 10.02.2004 sur les mesures d'aide et
-d'intégration des personnes handicapées ( RSV 850.61.1)
+Comm. A : Règlement du 17.12.2014 d'application de la loi du 10.02.2004 sur les mesures d'aide et
+d'intégration des personnes handicapées (RSV 850.61.1)
 
 Art. 27 lien vers article
-Comm. A : Règlement du 24.05.2006 d'application de la loi du 10.02.2004 sur les mesures d'aide et
-d'intégration des personnes handicapées ( RSV 850.61.1)
+Comm. A : Règlement du 17.12.2014 d'application de la loi du 10.02.2004 sur les mesures d'aide et
+d'intégration des personnes handicapées (RSV 850.61.1)
 
 Art. 29 lien vers article
 Comm. A : Actuellement Statistique Vaud, entité stratégique rattachée au Département des ﬁnances et des
 relations extérieures
 
 Art. 39 lien vers article
-Comm. A : Règlement du 24.05.2006 d'application de la loi du 10.02.2004 sur les mesures d'aide et
-d'intégration des personnes handicapées ( RSV 850.61.1)
+Comm. A : Règlement du 17.12.2014 d'application de la loi du 10.02.2004 sur les mesures d'aide et
+d'intégration des personnes handicapées (RSV 850.61.1)
 
 Art. 42a lien vers article
-Comm. A : Règlement du 24.05.2006 d'application de la loi du 10.02.2004 sur les mesures d'aide et
-d'intégration des personnes handicapées ( RSV 850.61.1)
+Comm. A : Règlement du 17.12.2014 d'application de la loi du 10.02.2004 sur les mesures d'aide et
+d'intégration des personnes handicapées (RSV 850.61.1)
 
 Art. 42b lien vers article
-Comm. A : Règlement du 24.05.2006 d'application de la loi du 10.02.2004 sur les mesures d'aide et
-d'intégration des personnes handicapées ( RSV 850.61.1)
+Comm. A : Règlement du 17.12.2014 d'application de la loi du 10.02.2004 sur les mesures d'aide et
+d'intégration des personnes handicapées (RSV 850.61.1)
 
 Art. 43 lien vers article
 
-Comm. A : Règlement du 24.05.2006 d'application de la loi du 10.02.2004 sur les mesures d'aide et
-d'intégration des personnes handicapées ( RSV 850.61.1)
+Comm. A : Règlement du 17.12.2014 d'application de la loi du 10.02.2004 sur les mesures d'aide et
+d'intégration des personnes handicapées (RSV 850.61.1)
 
 Art. 43b lien vers article
-Comm. A : Règlement du 24.05.2006 d'application de la loi du 10.02.2004 sur les mesures d'aide et
-d'intégration des personnes handicapées ( RSV 850.61.1)
+Comm. A : Règlement du 17.12.2014 d'application de la loi du 10.02.2004 sur les mesures d'aide et
+d'intégration des personnes handicapées (RSV 850.61.1)
 
 Art. 44 lien vers article
-Comm. A : Règlement du 24.05.2006 d'application de la loi du 10.02.2004 sur les mesures d'aide et
-d'intégration des personnes handicapées ( RSV 850.61.1)
+Comm. A : Règlement du 17.12.2014 d'application de la loi du 10.02.2004 sur les mesures d'aide et
+d'intégration des personnes handicapées (RSV 850.61.1)
 
 Art. 44a lien vers article
-Comm. A : Règlement du 24.05.2006 d'application de la loi du 10.02.2004 sur les mesures d'aide et
-d'intégration des personnes handicapées ( RSV 850.61.1)
+Comm. A : Règlement du 17.12.2014 d'application de la loi du 10.02.2004 sur les mesures d'aide et
+d'intégration des personnes handicapées (RSV 850.61.1)
 
 Art. 45 lien vers article
 Comm. A : Loi du 09.11.2010 sur l'harmonisation et la coordination de l'octroi des prestations sociales et
 d'aide à la formation et au logement cantonales vaudoises (RSV 850.03)
-Comm. B : Règlement du 24.05.2006 d'application de la loi du 10.02.2004 sur les mesures d'aide et
-d'intégration des personnes handicapées ( RSV 850.61.1)
+Comm. B : Règlement du 17.12.2014 d'application de la loi du 10.02.2004 sur les mesures d'aide et
+d'intégration des personnes handicapées (RSV 850.61.1)
 
 Art. 45 lien vers article
 Comm. A : Loi du 09.11.2010 sur l'harmonisation et la coordination de l'octroi des prestations sociales et
 d'aide à la formation et au logement cantonales vaudoises (RSV 850.03)
-Comm. B : Règlement du 24.05.2006 d'application de la loi du 10.02.2004 sur les mesures d'aide et
-d'intégration des personnes handicapées ( RSV 850.61.1)
+Comm. B : Règlement du 17.12.2014 d'application de la loi du 10.02.2004 sur les mesures d'aide et
+d'intégration des personnes handicapées (RSV 850.61.1)
 
 Art. 48 lien vers article
-Comm. A : Règlement du 24.05.2006 d'application de la loi du 10.02.2004 sur les mesures d'aide et
-d'intégration des personnes handicapées ( RSV 850.61.1)
+Comm. A : Règlement du 17.12.2014 d'application de la loi du 10.02.2004 sur les mesures d'aide et
+d'intégration des personnes handicapées (RSV 850.61.1)
 
 Art. 48 lien vers article
-Comm. A : Règlement du 24.05.2006 d'application de la loi du 10.02.2004 sur les mesures d'aide et
-d'intégration des personnes handicapées ( RSV 850.61.1)
+Comm. A : Règlement du 17.12.2014 d'application de la loi du 10.02.2004 sur les mesures d'aide et
+d'intégration des personnes handicapées (RSV 850.61.1)
 
 Art. 53a lien vers article
 Comm. A : Loi du 24.06.1996 sur les marchés publics (RSV 726.01)
 
 Art. 53b lien vers article
-Comm. A : Règlement du 24.05.2006 d'application de la loi du 10.02.2004 sur les mesures d'aide et
-d'intégration des personnes handicapées ( RSV 850.61.1)
+Comm. A : Règlement du 17.12.2014 d'application de la loi du 10.02.2004 sur les mesures d'aide et
+d'intégration des personnes handicapées (RSV 850.61.1)
 
 Art. 53c lien vers article
 
-Comm. A : Règlement du 24.05.2006 d'application de la loi du 10.02.2004 sur les mesures d'aide et
-d'intégration des personnes handicapées ( RSV 850.61.1)
+Comm. A : Règlement du 17.12.2014 d'application de la loi du 10.02.2004 sur les mesures d'aide et
+d'intégration des personnes handicapées (RSV 850.61.1)
 
 Art. 54 lien vers article
 Comm. A : Loi du 24.11.2003 sur l'organisation et le financement de la politique sociale ( RSV 850.01)
