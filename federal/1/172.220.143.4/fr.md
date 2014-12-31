@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/139"
 title: "Règlement de prévoyance du 20 novembre 2007 pour les personnes employées et les bénéficiaires de rentes de la caisse de prévoyance de l'Institut fédéral des hautes études en formation professionnelle IFFP (RP-IFFP)"
 short: "RP-IFFP"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/139/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-139-20130101-fr-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/139/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-139-20150101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,15 +16,17 @@ pour les personnes employées et les bénéficiaires de rentes
 de la caisse de prévoyance de l’Institut fédéral
 des hautes études en formation professionnelle (IFFP)1
 (RP-IFFP)
-du 20 novembre 2007 (Etat le 1er janvier 2013)
+du 20 novembre 2007 (Etat le 1er janvier 2015)
+
+Entrée en vigueur le 1er juillet 2012
 
 1
 
 Ce R fait parti du contrat d’affiliation du 20 nov. 2007 à la Caisse de prévoyance de
-l’IFFP (FF 2008 5457, 2010 8357, 2012 1333, 2013 2631).
-Ce R et ses mod. (RO 2012 885, 2013 1011) ne sont publiés ni au RO ni au RS. Le texte
-peut être obtenu auprès de PUBLICA et sur Internet sous www.publica.ch > Caisses de
-prévoyance.
+l’IFFP (FF 2008 5457, 2010 8357, 2012 1333, 2013 2349). Ce R et ses mod.
+(RO 2012 885, 2013 1011, 2014 3455) ne sont publiés ni au RO ni au RS. Le texte peut
+être obtenu auprès de PUBLICA. Il est publié sur Internet sous www.publica.ch > Caisses
+de prévoyance.
 
 1
 
@@ -32,4 +34,4 @@ prévoyance.
 
 2
 
-Personnel de la Confédération
+Conseil fédéral et administration fédérale
