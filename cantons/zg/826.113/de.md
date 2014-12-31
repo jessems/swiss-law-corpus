@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "826.113"
 title: "Verordnung über die stationäre und ambulante Langzeitpflege"
 lang: "de"
-version: "2011-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/826.113/versions/349/show_as_json"
+version: "2015-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/826.113/versions/1393/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20259"
 format: "lexwork"
 ---
@@ -13,11 +13,13 @@ format: "lexwork"
 
 Verordnung<br>über die stationäre und ambulante Langzeitpflege
 
-Vom 1. Juni 2004 (Stand 1. Januar 2011)
+(Langzeitpflege-Verordnung, LpfV)
+
+Vom 1. Juni 2004 (Stand 1. Januar 2015)
 
 Der Regierungsrat des Kantons Zug,
 
-gestützt auf § 47 Abs. 1 Bst. d der Kantonsverfassung[^1], Art. 25a des Bundesgesetzes über die Krankenversicherung[^2], Art. 7 ff. der Krankenpflege Leistungsverordnung vom 29. September 1995[^3], §§ 1 bis 7 sowie 9 und 10 des Spitalgesetzes vom 29. Oktober 1998[^4], §§ 26 bis 30 des Gesetzes über das Gesundheitswesen im Kanton Zug vom 30. Oktober 2008[^5] und auf § 3 Abs. 1 Bst. b und Abs. 2 Einführungsgesetz zum Bundesgesetz über die Krankenversicherung vom 29. Februar 1996[^6], \*
+gestützt auf § 47 Abs. 1 Bst. d der Kantonsverfassung[^1], § 10 Abs. 4 des Spitalgesetzes vom 29. Oktober 1998[^2] sowie auf § 3 Abs. 1 Bst. b und Abs. 2 des Einführungsgesetzes zum Bundesgesetz über die Krankenversicherung vom 29. Februar 1996[^3], \*
 
 beschliesst:
 
@@ -25,25 +27,19 @@ beschliesst:
 
 ###### § 1 Pflegeversorgung
 
-<sup>1</sup> Der Kanton und die Gemeinden stellen die notwendige stationäre Pflegeversorgung in dem ihnen zugewiesenen Aufgabenbereich nach Massgabe der vom Regierungsrat erlassenen kantonalen Pflegeheimliste sicher.
+<sup>1</sup> Die Gemeinden stellen die notwendige stationäre Pflegeversorgung nach Massgabe der vom Regierungsrat erlassenen kantonalen Pflegeheimliste sicher. \*
 
 <sup>2</sup> Die Gesundheitsdirektion sorgt für die der Pflegeheimliste zugrunde liegende bedarfsgerechte Planung. Sie hört dabei namentlich die Gemeinden und die Institutionen der stationären Langzeitpflege an.
 
-<sup>3</sup> Leistungen aus der obligatorischen Krankenpflegeversicherung (KVG)[^7] können nur im Rahmen der kantonalen Bedarfsplanung (Pflegeheimliste) geltend gemacht werden.
+<sup>3</sup> Leistungen aus der obligatorischen Krankenpflegeversicherung (KVG)[^4] können nur im Rahmen der kantonalen Bedarfsplanung (Pflegeheimliste) geltend gemacht werden.
 
-###### § 2 Aufgabenteilung zwischen Kanton und Gemeinden
-
-<sup>1</sup> Die vom Kanton sicherzustellende Schwerpunktversorgung in der stationären Langzeitpflege umfasst insbesondere Leistungen mit grossem infrastrukturellem, apparativem und qualifiziertem personellem Aufwand, die Pflege und Betreuung von Betagten mit schwerer Demenz sowie die Betreuung von pflegebedürftigen jüngeren Personen mit Körperbehinderungen.
-
-<sup>2</sup> Der Regierungsrat weist den Pflegeheimen mit regionalem Leistungsprogramm die einzelnen Aufgaben gemäss Abs. 1 zu.
-
-<sup>3</sup> Die Gemeinden stellen die übrige Versorgung sicher und ergänzen dabei die Angebote gemäss Abs.1 nach Massgabe der kantonalen Bedarfsplanung. Die Gemeinden schliessen mit den für die gemeindliche Versorgung bestimmten Leistungserbringern Vereinbarungen ab. Ergänzende Angebote zeitigen keine Wirkung auf den Rechtsstatuts der Pflegeinstitution.
+###### § 2 \* …
 
 ###### § 2a \* Stationäre Akut- und Übergangspflege
 
-<sup>1</sup> Institutionen der stationären Langzeitpflege, welche Akut- und Übergangspflege im Sinne von Art. 25a Abs. 1 KVG[^8] anbieten, benötigen einen Leistungsauftrag des Regierungsrates.
+<sup>1</sup> Institutionen der stationären Langzeitpflege, welche Akut- und Übergangspflege im Sinne von Art. 25a Abs. 1 KVG[^5] anbieten, benötigen einen Leistungsauftrag der Gemeinden. \*
 
-<sup>2</sup> Der Kanton finanziert die Akut- und Übergangspflege entsprechend dem vom Regierungsrat festgelegten Kostenteiler.
+<sup>2</sup> … \*
 
 ###### § 3 Rahmentarif – Tarifvereinbarung
 
@@ -51,7 +47,7 @@ beschliesst:
 
 <sup>2</sup> Die Pauschalen decken für Kantonseinwohnerinnen und Kantonseinwohner die nach Spitalgesetz und dieser Verordnung anrechenbaren Kosten je Bewohnerin und Bewohner. Die Kosten werden bei Vertragsabschluss ermittelt.
 
-<sup>3</sup> Fehlt es an einer Einigung, setzt der Regierungsrat auf Antrag hin die einzelnen Pauschalen fest. \*
+<sup>3</sup> … \*
 
 ###### § 4 Rahmentarif – Genehmigungsverfahren
 
@@ -59,29 +55,29 @@ beschliesst:
 
 <sup>2</sup> Als Nachweis für die Kosten ist eine KVG-konforme Kostenstellenrechnung verlangt.
 
-<sup>3</sup> Die Gemeinden sorgen für eine einheitliche Taxberechnung. Solange die effektiven Kosten nicht ausgewiesen werden können, gelten die von der Lehre und Rechtsprechung entwickelten normativen Sätze. \*
+<sup>3</sup> … \*
 
-###### § 5 Rahmentarif – Kostenübernahme und Tarifschutz
+###### § 5 Rahmentarif – Tarifschutz \*
 
 <sup>1</sup> Die Institutionen der Langzeitpflege müssen sich an die vertraglich und behördlich festgelegten Tarife und Preise halten und dürfen für Leistungen nach dieser Verordnung namentlich den Bewohnerinnen und Bewohnern keine weitergehende Vergütungen berechnen (Tarifschutz). \*
 
-<sup>2</sup> Anknüpfungstatbestand für die Kostenübernahmeverpflichtung der Gemeinden bildet der zivilrechtliche Wohnsitz der pflegebedürftigen Person im Zeitpunkt des Eintritts in die Pflegeinstitution.
+<sup>2</sup> … \*
 
-###### § 6 Rahmentarif – Pflegetaxe und Beteiligung an den Pflegekosten
+###### § 6 Rahmentarif – Pflegetaxe \*
 
-<sup>1</sup> Die Pflegetaxe bemisst sich abgestuft nach dem Pflegebedarf und umfasst die Kosten für Pflichtleistungen nach Art. 7 der Krankenpflege-Leistungsverordnung (KLV)[^9], soweit diese nicht bereits durch die Tarife der Krankenversicherer im Rahmen der obligatorischen Krankenpflegeversicherung (KVG)[^10] gedeckt werden (ungedeckte Pflegekosten).
+<sup>1</sup> Die Pflegetaxe bemisst sich abgestuft nach dem Pflegebedarf und umfasst die Kosten für Pflichtleistungen nach Art. 7 der Krankenpflege-Leistungsverordnung (KLV)[^6], soweit diese nicht bereits durch die Beiträge der Krankenversicherer im Rahmen der obligatorischen Krankenpflegeversicherung (KVG)[^7] gedeckt werden (ungedeckte Pflegekosten). \*
 
-<sup>2</sup> Die Bewohnerinnen und Bewohner beteiligen sich an den Pflegekosten jeweils mit 10 Prozent des Krankenkassenbeitrages für die entsprechende Pflegebedarfsstufe (Eigenbeitrag). \*
+<sup>2</sup> … \*
 
-<sup>3</sup> Die Wohnsitzgemeinden übernehmen die ungedeckten Pflegekosten, die nach Abzug der Krankenversicherungsbeiträge, der Eigenbeiträge und allfälliger Vergütungen Dritter verbleiben. \*
+<sup>3</sup> … \*
 
 ###### § 7 Rahmentarif – Pensionstaxe
 
 <sup>1</sup> Die Pensionstaxe umfasst die Kosten für die Unterkunft mit komplettem Pflegebett, Nachttisch Kleiderschrank und sachgerechter Nasszone (inkl. Bett- und Toilettenwäsche), für die Vollpension (inkl. alkoholfreiem Getränk, verordneter Diät, Getränk am Vor- und Nachmittag), für die Besorgung der persönlichen Wäsche (ohne Spezialreinigung wie z. B. chemische Reinigung) durch das Heim, für die Zimmerreinigung, für Heizung, Wasser, Strom und Kabelnetzanschluss für Radio und Fernsehen (exkl. Konzession), für die Teilnahme an Anlässen und kulturellen Veranstaltungen, welche im Heim angeboten werden. \*
 
-<sup>2</sup> Die Wohnsitzgemeinden vergüten den Pflegeheimen mit regionalem Leistungsprogramm für ihre Einwohnerinnen und Einwohner die Kosten der Finanzierung und Abschreibung der Investitionen.
+<sup>2</sup> … \*
 
-<sup>3</sup> Die Pensionstaxen nach Abzug des gemeindlichen Investitionsbeitrages können den Bewohnerinnen und Bewohnern in Rechnung gestellt werden.
+<sup>3</sup> … \*
 
 ###### § 8 Rahmentarif – Betreuungstaxe und Kosten für Zusatzleistungen
 
@@ -95,56 +91,29 @@ beschliesst:
 
 <sup>1</sup> Die Institutionen der Langzeitpflege stellen den Schuldnern detaillierte, nach Kostenträgern und Tarifpositionen (Pflegetaxe, Pensionstaxe und Betreuungstaxe) gegliederte und verständliche Rechnungen zu. Sie machen darin alle Angaben, die benötigt werden, um die Berechnung der Vergütung überprüfen zu können.
 
-###### § 9 Betriebsbewilligung – Unterstellung
+###### § 9 \* …
 
-<sup>1</sup> Nachstehende Betriebe bedürfen für die Eröffnung und Führung einer Bewilligung der Gesundheitsdirektion:
+###### § 10 \* …
 
-- a) Pflegeheime;
-- b) Pflegeabteilungen in Altersheimen;
-- c) Altersheime mit dezentraler Pflege;
-- d) Pflegewohnungen.
-
-###### § 10 Betriebsbewilligung – Voraussetzungen
-
-<sup>1</sup> Die Bewilligung wird erteilt, wenn insbesondere folgende Voraussetzungen erfüllt sind:
-
-- a) Leitbild und Betriebskonzept;
-- b) Leitung mit qualifizierter Ausbildung;
-- c) Personal, abgestimmt bezüglich Zahl und beruflicher Qualifikation auf die Betreuungs- und Pflegebedürfnisse;
-- d) ärztliche Versorgung;
-- e) bauliche Eignung der Liegenschaft mit zweckdienlicher Umgebung;
-- f) transparente Taxgestaltung;
-- g) Datenschutz-/Datensicherheitskonzept.
-
-<sup>2</sup> Die Gesundheitsdirektion erlässt zu Abs. 1 Richtlinien. Die Bewilligung kann an Bedingungen geknüpft, befristet und mit Auflagen verbunden werden.
-
-###### § 11 Betriebsbewilligung – Provisorische Bewilligung
-
-<sup>1</sup> Die Gesundheitsdirektion kann eine mit Auflagen verknüpfte provisorische Bewilligung erteilen.
-
-<sup>2</sup> Die Bewilligung wird in eine definitive umgewandelt, wenn die mit der Bewilligung verbundenen Auflagen erfüllt sind.
+###### § 11 \* …
 
 # 2. Ambulante Langzeitpflege
 
 ###### § 12 Spitalexterne Gesundheits- und Krankenpflege
 
-<sup>1</sup> Der ambulante Bereich der Langzeitpflege umfasst die spitalexterne Gesundheits- und Krankenpflege zu Hause sowie in Tages- und Nachtstrukturen im Sinne von Art. 25a Abs. 1 KVG[^11]. \*
+<sup>1</sup> Der ambulante Bereich der Langzeitpflege umfasst die spitalexterne Gesundheits- und Krankenpflege zu Hause sowie in Tages- und Nachtstrukturen im Sinne von Art. 25a Abs. 1 KVG[^8]. \*
 
 <sup>2</sup> Die Gemeinden sind für die Sicherstellung der Versorgung zuständig; sie erteilen diesen Diensten je nach Bedarf entsprechende Leistungsaufträge.
 
 ###### § 12a \* Tarifvereinbarung
 
-<sup>1</sup> Für die Vergütung vereinbaren die Gemeinden mit den Leistungserbringern Pflegepauschalen. Sie umfassen die Kosten für Pflichtleistungen gemäss Art. 7 ff. KLV[^12] pro Stunde. Bei fehlender Einigung legt der Regierungsrat die Pauschalen fest.
+<sup>1</sup> Für die Vergütung vereinbaren die Gemeinden mit den Leistungserbringern Pflegepauschalen. Sie umfassen die Kosten für Pflichtleistungen gemäss Art. 7 ff. KLV[^9] pro Stunde. Bei fehlender Einigung legt der Regierungsrat die Pauschalen fest.
 
 <sup>2</sup> Die Pauschalen decken die vollen Kosten der darin enthaltenen Leistungen nach den Grundsätzen der Wirtschaftlichkeit und Billigkeit. Darin eingeschlossen sind die Kosten für Personalverwaltung, Weiterbildung, Statistik, Berichterstattung, Abrechnung und Rechnungstellung, EDV und Abschreibungen.
 
 <sup>3</sup> Die vertraglich oder behördlich festgelegten Pflegepauschalen gelten auch für alle im Kanton zugelassenen Leistungserbringer der ambulanten Langzeitpflege ohne Leistungsauftrag. Davon nicht betroffen sind vereinbarte gemeinwirtschaftliche Leistungen.
 
-###### § 12b \* Beteiligung an den Pflegekosten
-
-<sup>1</sup> Die Versicherten beteiligen sich an den Pflegekosten jeweils mit 10 Prozent des Krankenkassenbeitrages für die entsprechende Pflegeleistung, jedoch maximal mit 20 Prozent des höchsten Krankenversicherungsbeitrages (Eigenbeitrag). Kindern und Jugendlichen sowie Bezügerinnen und Bezügern von Pflegeleistungen in Tages- und Nachtstrukturen wird kein Eigenbeitrag auferlegt.
-
-<sup>2</sup> Die Wohnsitzgemeinden übernehmen die ungedeckten Pflegekosten, die nach Abzug der Krankenversicherungsbeiträge und der Eigenbeiträge verbleiben.
+###### § 12b \* …
 
 ###### § 12c \* Rechnung
 
@@ -176,9 +145,15 @@ beschliesst:
 
 <sup>1</sup> Die bei Inkrafttreten dieser Änderung geltenden Tarife und Tarifverträge sind innert eines Jahres an die vom Bundesrat festgelegten Beiträge an die Pflegeleistungen anzugleichen.
 
+###### § 14b \* Übergangsbestimmung zur Anpassung an die Änderung des Spitalgesetzes[^10] vom 29. September 2011
+
+<sup>1</sup> Die aufgehobene Verordnung über Investitionsbeiträge an die öffentlich subventionierten Spitäler und Pflegeheime mit regionalem Leistungsprogramm[^11] bleibt noch anwendbar auf Gesuche um Projektgenehmigung und Beitragszusicherung an bauliche Investitionen von Pflegeheimen mit regionalem Leistungsprogramm gemäss der Übergangsbestimmung von § 11a Abs. 5 Spitalgesetz[^12].
+
+<sup>2</sup> Für die Sicherung von Investitionsbeiträgen gemäss Abs. 1 und deren Rückerstattung bei Zweckentfremdung oder Veräusserung gilt die Verordnung über die Sicherung und Rückerstattung von Investitionsbeiträgen an Dritte[^13].
+
 ###### § 15 Inkrafttreten
 
-<sup>1</sup> Diese Verordnung tritt am Tag nach der Veröffentlichung im Amtsblatt in Kraft.[^13]
+<sup>1</sup> Diese Verordnung tritt am Tag nach der Veröffentlichung im Amtsblatt in Kraft.[^14]
 
 <sup>2</sup> Die Bestimmungen über den Rahmentarif (§§ 3 – 8) treten am 1. Januar 2005 in Kraft.
 
@@ -204,6 +179,26 @@ GS 28, 101
 | 29.06.2010 | 01.01.2011 | § 12c | eingefügt | GS 30, 521 |
 | 29.06.2010 | 01.01.2011 | § 12d | eingefügt | GS 30, 521 |
 | 29.06.2010 | 01.01.2011 | § 14a | eingefügt | GS 30, 521 |
+| 16.12.2014 | 01.01.2015 | Ingress | geändert | GS 2014/070 |
+| 16.12.2014 | 01.01.2015 | § 1 Abs. 1 | geändert | GS 2014/070 |
+| 16.12.2014 | 01.01.2015 | § 2 | aufgehoben | GS 2014/070 |
+| 16.12.2014 | 01.01.2015 | § 2a Abs. 1 | geändert | GS 2014/070 |
+| 16.12.2014 | 01.01.2015 | § 2a Abs. 2 | aufgehoben | GS 2014/070 |
+| 16.12.2014 | 01.01.2015 | § 3 Abs. 3 | aufgehoben | GS 2014/070 |
+| 16.12.2014 | 01.01.2015 | § 4 Abs. 3 | aufgehoben | GS 2014/070 |
+| 16.12.2014 | 01.01.2015 | § 5 | Titel geändert | GS 2014/070 |
+| 16.12.2014 | 01.01.2015 | § 5 Abs. 2 | aufgehoben | GS 2014/070 |
+| 16.12.2014 | 01.01.2015 | § 6 | Titel geändert | GS 2014/070 |
+| 16.12.2014 | 01.01.2015 | § 6 Abs. 1 | geändert | GS 2014/070 |
+| 16.12.2014 | 01.01.2015 | § 6 Abs. 2 | aufgehoben | GS 2014/070 |
+| 16.12.2014 | 01.01.2015 | § 6 Abs. 3 | aufgehoben | GS 2014/070 |
+| 16.12.2014 | 01.01.2015 | § 7 Abs. 2 | aufgehoben | GS 2014/070 |
+| 16.12.2014 | 01.01.2015 | § 7 Abs. 3 | aufgehoben | GS 2014/070 |
+| 16.12.2014 | 01.01.2015 | § 9 | aufgehoben | GS 2014/070 |
+| 16.12.2014 | 01.01.2015 | § 10 | aufgehoben | GS 2014/070 |
+| 16.12.2014 | 01.01.2015 | § 11 | aufgehoben | GS 2014/070 |
+| 16.12.2014 | 01.01.2015 | § 12b | aufgehoben | GS 2014/070 |
+| 16.12.2014 | 01.01.2015 | § 14b | eingefügt | GS 2014/070 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -211,31 +206,52 @@ GS 28, 101
 |---|---|---|---|---|
 | Erlass | 01.06.2004 | 05.06.2004 | Erstfassung | GS 28, 101 |
 | Ingress | 29.06.2010 | 01.01.2011 | geändert | GS 30, 521 |
+| Ingress | 16.12.2014 | 01.01.2015 | geändert | GS 2014/070 |
+| § 1 Abs. 1 | 16.12.2014 | 01.01.2015 | geändert | GS 2014/070 |
+| § 2 | 16.12.2014 | 01.01.2015 | aufgehoben | GS 2014/070 |
 | § 2a | 29.06.2010 | 01.01.2011 | eingefügt | GS 30, 521 |
+| § 2a Abs. 1 | 16.12.2014 | 01.01.2015 | geändert | GS 2014/070 |
+| § 2a Abs. 2 | 16.12.2014 | 01.01.2015 | aufgehoben | GS 2014/070 |
 | § 3 Abs. 3 | 29.06.2010 | 01.01.2011 | eingefügt | GS 30, 521 |
+| § 3 Abs. 3 | 16.12.2014 | 01.01.2015 | aufgehoben | GS 2014/070 |
 | § 4 Abs. 3 | 29.06.2010 | 01.01.2011 | geändert | GS 30, 521 |
+| § 4 Abs. 3 | 16.12.2014 | 01.01.2015 | aufgehoben | GS 2014/070 |
+| § 5 | 16.12.2014 | 01.01.2015 | Titel geändert | GS 2014/070 |
 | § 5 Abs. 1 | 29.06.2010 | 01.01.2011 | geändert | GS 30, 521 |
+| § 5 Abs. 2 | 16.12.2014 | 01.01.2015 | aufgehoben | GS 2014/070 |
+| § 6 | 16.12.2014 | 01.01.2015 | Titel geändert | GS 2014/070 |
+| § 6 Abs. 1 | 16.12.2014 | 01.01.2015 | geändert | GS 2014/070 |
 | § 6 Abs. 2 | 29.06.2010 | 01.01.2011 | geändert | GS 30, 521 |
+| § 6 Abs. 2 | 16.12.2014 | 01.01.2015 | aufgehoben | GS 2014/070 |
 | § 6 Abs. 3 | 29.06.2010 | 01.01.2011 | eingefügt | GS 30, 521 |
+| § 6 Abs. 3 | 16.12.2014 | 01.01.2015 | aufgehoben | GS 2014/070 |
 | § 7 Abs. 1 | 29.06.2010 | 01.01.2011 | geändert | GS 30, 521 |
+| § 7 Abs. 2 | 16.12.2014 | 01.01.2015 | aufgehoben | GS 2014/070 |
+| § 7 Abs. 3 | 16.12.2014 | 01.01.2015 | aufgehoben | GS 2014/070 |
 | § 8a | 29.06.2010 | 01.01.2011 | eingefügt | GS 30, 521 |
+| § 9 | 16.12.2014 | 01.01.2015 | aufgehoben | GS 2014/070 |
+| § 10 | 16.12.2014 | 01.01.2015 | aufgehoben | GS 2014/070 |
+| § 11 | 16.12.2014 | 01.01.2015 | aufgehoben | GS 2014/070 |
 | § 12 Abs. 1 | 29.06.2010 | 01.01.2011 | geändert | GS 30, 521 |
 | § 12a | 29.06.2010 | 01.01.2011 | eingefügt | GS 30, 521 |
 | § 12b | 29.06.2010 | 01.01.2011 | eingefügt | GS 30, 521 |
+| § 12b | 16.12.2014 | 01.01.2015 | aufgehoben | GS 2014/070 |
 | § 12c | 29.06.2010 | 01.01.2011 | eingefügt | GS 30, 521 |
 | § 12d | 29.06.2010 | 01.01.2011 | eingefügt | GS 30, 521 |
 | § 14a | 29.06.2010 | 01.01.2011 | eingefügt | GS 30, 521 |
+| § 14b | 16.12.2014 | 01.01.2015 | eingefügt | GS 2014/070 |
 
 [^1]: BGS 111.1
-[^2]: SR 832.10
-[^3]: SR 832.112.31
-[^4]: BGS 826.11
-[^5]: BGS 821.1
-[^6]: BGS 842.1
+[^2]: BGS 826.11
+[^3]: BGS 842.1
+[^4]: SR 832.10
+[^5]: SR 832.10
+[^6]: SR 832.112.31
 [^7]: SR 832.10
 [^8]: SR 832.10
 [^9]: SR 832.112.31
-[^10]: SR 832.10
-[^11]: SR 832.10
-[^12]: SR 832.112.31
-[^13]: Inkrafttreten am 5. Juni 2004
+[^10]: BGS 826.11
+[^11]: BGS 826.117
+[^12]: BGS 826.11
+[^13]: BGS 611.35
+[^14]: Inkrafttreten am 5. Juni 2004
