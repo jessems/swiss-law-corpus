@@ -3,757 +3,436 @@ jurisdiction: "LU"
 number: "894b"
 title: "Verordnung zum Gesetz über soziale Einrichtungen"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/180977/de"
+version: "2015-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/894b/versions/2735/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32113"
-format: "pdf"
+format: "lexwork"
 ---
 
-Nr. 894b
-Verordnung
-zum Gesetz über soziale Einrichtungen
-vom 11. Dezember 2007* (Stand 1. Januar 2011)
+894b
+
+Verordnung<br>zum Gesetz über soziale Einrichtungen
+
+vom 11.12.2007 (Stand 01.01.2015)
 
 Der Regierungsrat des Kantons Luzern,
-gestützt auf die §§ 4 Absatz 1a, 5 Absatz 2c und d, 9 Absatz 2, 12 Absatz 2, 13 Absatz
-3, 14, 16, 17 Absatz 1, 18 Absatz 2, 19 Absatz 2, 20 Absatz 2, 22 Absatz 2, 23 Absatz 1,
-26 Absatz 1, 30 und 35 Absatz 4 des Gesetzes über soziale Einrichtungen vom
-19. März 20071 und Artikel 10 der Interkantonalen Vereinbarung für soziale Einrichtungen (IVSE) vom 20. September 2002 / 14. September 20072, 3
-auf Antrag des Gesundheits- und Sozialdepartementes,
+
+gestützt auf die §§ 4 Absatz 1a, 5 Absatz 2c und d, 9 Absatz 2, 12 Absatz 2, 13 Absatz 3, 14, 16, 17 Absatz 1, 18 Absatz 2, 19 Absatz 2, 20 Absatz 2, 22 Absatz 2, 23 Absatz 1, 26 Absatz 1, 30 und 35 Absatz 4 des Gesetzes über soziale Einrichtungen vom 19. März 2007[^1] und Artikel 10 der Interkantonalen Vereinbarung für soziale Einrichtungen (IVSE) vom 20. September 2002 / 14. September 2007[^2],
+
+auf Antrag des Gesundheits- und Sozialdepartementes, \*
+
 beschliesst:
 
-I. Organisation und Zuständigkeiten
-§1
-
-Kommission für soziale Einrichtungen
-Das Gesundheits- und Sozialdepartement sowie der Verband Luzerner Gemeinden
-schlagen dem Regierungsrat je vier Vertreterinnen und Vertreter zur Wahl in die Kommission für soziale Einrichtungen vor.
-
-1
-
-2
-
-Die Entschädigung der Kommissionsmitglieder richtet sich nach § 5 der Verordnung
-zum Personalgesetz (Personalverordnung) vom 24. September 2002 4 und Anhang 6 der
-Besoldungsverordnung für das Staatspersonal vom 24. September 20025.
-
-* G 2007 544
-1
-SRL Nr. 894
-2
-SRL Nr. 896
-3
-Fassung des Ingresses gemäss Änderung vom 15. Dezember 2009, in Kraft seit dem 1. Januar 2010
-(G 2009 468).
-4
-SRL Nr. 52
-5
-SRL Nr. 73a. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
+# 1 Organisation und Zuständigkeiten
 
-2
+###### § 1 Kommission für soziale Einrichtungen
 
-Nr. 894b
+<sup>1</sup> Das Gesundheits- und Sozialdepartement sowie der Verband Luzerner Gemeinden schlagen dem Regierungsrat je vier Vertreterinnen und Vertreter zur Wahl in die Kommission für soziale Einrichtungen vor.
 
-§2
-
-Dienststelle Soziales und Gesellschaft
-Die Dienststelle Soziales und Gesellschaft
-a. ist Geschäftsstelle der Kommission für soziale Einrichtungen und bereitet deren Geschäfte vor,
-b. ist kantonale Verbindungsstelle gemäss Artikel 10 der Interkantonalen Vereinbarung
-für soziale Einrichtungen (IVSE) vom 20. September 20026 und der Strafgesetzgebung des Bundes,
-c. führt die Liste der anerkannten sozialen Einrichtungen gemäss Artikel 2 IVSE und
-§ 2 des Gesetzes über soziale Einrichtungen vom 19. März 2007 7 (im Folgenden
-Gesetz),
-d. erteilt Kostenübernahmegarantien für Aufenthalte betreuungsbedürftiger Personen in
-ausserkantonalen sozialen Einrichtungen, prüft und begleicht die Rechnungen und
-fordert die geschuldeten Beiträge von den jeweiligen Gemeinden und kantonalen
-Stellen ein,
-e. ist zuständige kantonale Stelle für die Erteilung von Kostenübernahmegarantien
-beim freiwilligen Eintritt und für die Abgabe von Empfehlungen bei der Einweisung
-von betreuungsbedürftigen Personen in anerkannte soziale Einrichtungen,
-f. prüft, ob die anerkannte soziale Einrichtung zu einer Aufnahme zu verpflichten ist,
-wenn keine Einigung mit der betreuungsbedürftigen Person erzielt werden kann,
-g. ist zuständige kantonale Stelle für den Erlass einer Verfügung bei Streitigkeiten über
-den Bestand von Beitragsforderungen sowie die Höhe, die Bevorschussung und die
-Zahlung von Beiträgen gemäss den §§ 28 und 31–33 des Gesetzes,
-h. ist zuständige kantonale Stelle für die Verfügung der sofortigen Schliessung einer
-anerkannten sozialen Einrichtung, wenn für die betreuten Personen eine ernsthafte
-Gefahr besteht,
-i. führt das Sekretariat der Schlichtungsstelle.
-1
+<sup>2</sup> Die Entschädigung der Kommissionsmitglieder richtet sich nach § 5 der Verordnung zum Personalgesetz (Personalverordnung) vom 24. September 2002[^3] und Anhang 6 der Besoldungsverordnung für das Staatspersonal vom 24. September 2002[^4].
 
-2
+###### § 2 Dienststelle Soziales und Gesellschaft
 
-Die Kosten der Dienststelle Soziales und Gesellschaft werden nach § 28 Absatz 1c des
-Gesetzes von Kanton und Gemeinden gemeinsam je hälftig getragen.
+<sup>1</sup> Die Dienststelle Soziales und Gesellschaft
 
-§3
+- a. ist Geschäftsstelle der Kommission für soziale Einrichtungen und bereitet deren Geschäfte vor,
+- b. ist kantonale Verbindungsstelle gemäss Artikel 10 der Interkantonalen Vereinbarung für soziale Einrichtungen (IVSE) vom 20. September 2002[^5] und der Strafgesetzgebung des Bundes,
+- c. führt die Liste der anerkannten sozialen Einrichtungen gemäss Artikel 2 IVSE und § 2 des Gesetzes über soziale Einrichtungen vom 19. März 2007[^6] (im Folgenden Gesetz),
+- d. erteilt Kostenübernahmegarantien für Aufenthalte betreuungsbedürftiger Personen in ausserkantonalen sozialen Einrichtungen, prüft und begleicht die Rechnungen und fordert die geschuldeten Beiträge von den jeweiligen Gemeinden und kantonalen Stellen ein,
+- e. ist zuständige kantonale Stelle für die Erteilung von Kostenübernahmegarantien beim freiwilligen Eintritt und für die Abgabe von Empfehlungen bei der Einweisung von betreuungsbedürftigen Personen in anerkannte soziale Einrichtungen,
+- f. prüft, ob die anerkannte soziale Einrichtung zu einer Aufnahme zu verpflichten ist, wenn keine Einigung mit der betreuungsbedürftigen Person erzielt werden kann,
+- g. ist zuständige kantonale Stelle für den Erlass einer Verfügung bei Streitigkeiten über den Bestand von Beitragsforderungen sowie die Höhe, die Bevorschussung und die Zahlung von Beiträgen gemäss den §§ 28 und 31–33 des Gesetzes,
+- h. ist zuständige kantonale Stelle für die Verfügung der sofortigen Schliessung einer anerkannten sozialen Einrichtung, wenn für die betreuten Personen eine ernsthafte Gefahr besteht,
+- i. führt das Sekretariat der Schlichtungsstelle.
 
-Dienststelle Immobilien
-Die Dienststelle Immobilien begutachtet fachtechnisch Neubau-, Ausbau-, Umbau- und
-Sanierungsprojekte, die mehr als 100 000 Franken kosten, und gibt eine Empfehlung zur
-Zweckmässigkeit und Wirtschaftlichkeit der Projekte ab.
+<sup>2</sup> Die Kosten der Dienststelle Soziales und Gesellschaft werden nach § 28 Absatz 1c des Gesetzes von Kanton und Gemeinden gemeinsam je hälftig getragen.
 
-1
+###### § 3 Dienststelle Immobilien
 
-2
+<sup>1</sup> Die Dienststelle Immobilien begutachtet fachtechnisch Neubau-, Ausbau-, Umbau- und Sanierungsprojekte, die mehr als 100 000 Franken kosten, und gibt eine Empfehlung zur Zweckmässigkeit und Wirtschaftlichkeit der Projekte ab.
 
-Sie kann verwaltungsexterne Fachleute beiziehen.
+<sup>2</sup> Sie kann verwaltungsexterne Fachleute beiziehen.
 
-3
+<sup>3</sup> Die Kosten der Begutachtung werden nach § 28 Absatz 1c des Gesetzes von Kanton und Gemeinden gemeinsam je hälftig getragen.
 
-Die Kosten der Begutachtung werden nach § 28 Absatz 1c des Gesetzes von Kanton
-und Gemeinden gemeinsam je hälftig getragen.
+# 2 Planung und Steuerung
 
-6
-7
+###### § 4 Planungsbericht
 
-SRL Nr. 896. Auf diese Vereinbarung wird im Folgenden nicht mehr hingewiesen.
-SRL Nr. 894. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+<sup>1</sup> Der Planungsbericht enthält insbesondere folgende Elemente:
 
-Nr. 894b
+- a. Bedarfsplanung in quantitativer und qualitativer Hinsicht,
+- b. Verfahren für periodische Bedarfsanalysen,
+- c. Art der Zusammenarbeit mit den anerkannten sozialen Einrichtungen,
+- d. Grundsätze der Finanzierung,
+- e. Grundsätze der beruflichen Aus- und Weiterbildung des Fachpersonals,
+- f. Art der Zusammenarbeit mit anderen Kantonen, insbesondere innerhalb der Planungsregion Zentralschweiz,
+- g. Planung für die Umsetzung.
 
-3
+<sup>2</sup> Er berücksichtigt die Planung im Sonderschulwesen sowie die Angebote des strafrechtlichen Massnahmenvollzugs für Jugendliche und Erwachsene, soweit diese von anerkannten sozialen Einrichtungen erbracht werden.
 
-II. Planung und Steuerung
-§4
+###### § 5 Kennzahlen
 
-Planungsbericht
-Der Planungsbericht enthält insbesondere folgende Elemente:
-a. Bedarfsplanung in quantitativer und qualitativer Hinsicht,
-b. Verfahren für periodische Bedarfsanalysen,
-c. Art der Zusammenarbeit mit den anerkannten sozialen Einrichtungen,
-d. Grundsätze der Finanzierung,
-e. Grundsätze der beruflichen Aus- und Weiterbildung des Fachpersonals,
-f. Art der Zusammenarbeit mit anderen Kantonen, insbesondere innerhalb der Planungsregion Zentralschweiz,
-g. Planung für die Umsetzung.
-1
+<sup>1</sup> Die anerkannten sozialen Einrichtungen weisen ihre Leistungen und deren Qualität mittels Kennzahlen, Leistungspauschalen und Aufschlüsselung des Stellenplans nach angebotenen Plätzen aus.
 
-2
+<sup>2</sup> Die von der anerkannten sozialen Einrichtung zu erhebenden Kennzahlen werden in der Leistungsvereinbarung bestimmt.
 
-Er berücksichtigt die Planung im Sonderschulwesen sowie die Angebote des strafrechtlichen Massnahmenvollzugs für Jugendliche und Erwachsene, soweit diese von anerkannten sozialen Einrichtungen erbracht werden.
+<sup>3</sup> Leistungskennzahlen können insbesondere Kalendertage, Aufenthaltstage, Werkstattstunden, anrechenbarer Gesamtaufwand, anrechenbarer Gesamtertrag, Kostgelder, Kostenbeteiligungen, Selbstbehalte der Gemeinden und Beiträge des Bundes sein.
 
-§5
+<sup>4</sup> Qualitätskennzahlen können insbesondere Stellenprozente für die Betreuung, Anteil Fachpersonal, Nachweis der Förderplanung, Anzahl durchgeführte Standortbestimmungen, Anzahl Time-out-Platzierungen, Anzahl reguläre und ausserordentliche Austritte, Kundenzufriedenheit und Personalfluktuation sein.
 
-Kennzahlen
-Die anerkannten sozialen Einrichtungen weisen ihre Leistungen und deren Qualität
-mittels Kennzahlen, Leistungspauschalen und Aufschlüsselung des Stellenplans nach
-angebotenen Plätzen aus.
-1
+<sup>5</sup> Die Dienststelle Soziales und Gesellschaft kann die Erhebung weiterer Kennzahlen im Leistungsbereich verlangen.
 
-2
+###### § 6 Leistungsaufträge
 
-Die von der anerkannten sozialen Einrichtung zu erhebenden Kennzahlen werden in
-der Leistungsvereinbarung bestimmt.
+<sup>1</sup> Der Leistungsauftrag richtet sich nach dem im Planungsbericht ausgewiesenen Bedarf.
 
-3
+<sup>2</sup> Er ist befristet auf die Dauer der Anerkennung.
 
-Leistungskennzahlen können insbesondere Kalendertage, Aufenthaltstage, Werkstattstunden, anrechenbarer Gesamtaufwand, anrechenbarer Gesamtertrag, Kostgelder, Kostenbeteiligungen, Selbstbehalte der Gemeinden und Beiträge des Bundes sein.
-4
+<sup>3</sup> Die Dienststelle Soziales und Gesellschaft bereitet die Leistungsaufträge mit den geeigneten sozialen Einrichtungen vor und stellt der Kommission für soziale Einrichtungen Antrag.
 
-Qualitätskennzahlen können insbesondere Stellenprozente für die Betreuung, Anteil
-Fachpersonal, Nachweis der Förderplanung, Anzahl durchgeführte Standortbestimmungen, Anzahl Time-out-Platzierungen, Anzahl reguläre und ausserordentliche Austritte,
-Kundenzufriedenheit und Personalfluktuation sein.
-5
+###### § 7 Leistungsvereinbarungen
 
-Die Dienststelle Soziales und Gesellschaft kann die Erhebung weiterer Kennzahlen im
-Leistungsbereich verlangen.
+<sup>1</sup> Die Dienststelle Soziales und Gesellschaft handelt auf der Grundlage der Anerkennung und des Leistungsauftrages mit den anerkannten sozialen Einrichtungen jährlich eine Leistungsvereinbarung aus und stellt dem Gesundheits- und Sozialdepartement Antrag.
 
-§6
+# 3 Anerkennung
 
-Leistungsaufträge
+###### § 8 Gesuch und Antrag
 
-1
+<sup>1</sup> Der Träger der sozialen Einrichtung hat das Gesuch um deren Anerkennung oder um eine Änderung einer bestehenden Anerkennung bei der Dienststelle Soziales und Gesellschaft einzureichen.
 
-Der Leistungsauftrag richtet sich nach dem im Planungsbericht ausgewiesenen Bedarf.
+<sup>2</sup> Er hat nachzuweisen, dass die Voraussetzungen der Anerkennung erfüllt sind.
 
-2
+<sup>3</sup> Die Dienststelle Soziales und Gesellschaft unterbreitet der Kommission für soziale Einrichtungen mit einem Antrag das Anerkennungsgesuch oder das Gesuch um Änderung einer bestehenden Anerkennung.
 
-Er ist befristet auf die Dauer der Anerkennung.
+###### § 9 Befristung
 
-3
+<sup>1</sup> Die Anerkennung ist auf vier Jahre befristet.
 
-Die Dienststelle Soziales und Gesellschaft bereitet die Leistungsaufträge mit den geeigneten sozialen Einrichtungen vor und stellt der Kommission für soziale Einrichtungen Antrag.
+###### § 10 Qualitätsentwicklung und -sicherung
 
-4
+<sup>1</sup> Die anerkannten sozialen Einrichtungen verfügen über ein prozessorientiertes Qualitätsmanagementsystem eigener Wahl, das klare Aussagen über die Qualität der Betriebsstrukturen, der Arbeitsabläufe und der Dienstleistungen ermöglicht. Es gewährleistet die Sicherung und Weiterentwicklung der Qualität in allen Hauptprozessen der im Rahmen des Gesetzes anerkannten Angebote der Einrichtung.
 
-Nr. 894b
+<sup>2</sup> Die Dienststelle Soziales und Gesellschaft führt mit den anerkannten sozialen Einrichtungen jährliche Qualitätsgespräche, die unter anderem auf den Qualitätsberichten externer Stellen basieren. Anerkannte soziale Einrichtungen, die sich nicht extern überprüfen lassen, werden von der Dienststelle Soziales und Gesellschaft geprüft. Diese kann Dritte mit der Überprüfung beauftragen.
 
-§7
-Leistungsvereinbarungen
-Die Dienststelle Soziales und Gesellschaft handelt auf der Grundlage der Anerkennung
-und des Leistungsauftrages mit den anerkannten sozialen Einrichtungen jährlich eine
-Leistungsvereinbarung aus und stellt dem Gesundheits- und Sozialdepartement Antrag.
+<sup>3</sup> Der Leistungsauftrag regelt, welches Qualitätsmanagementsystem die anerkannte soziale Einrichtung verwendet, welche Hauptprozesse überprüft werden und welche Organisation im Fall einer externen Überprüfung beigezogen wird.
 
-III. Anerkennung
-§8
+<sup>4</sup> Die Kommission für soziale Einrichtungen legt die Mindestanforderungen an die Betriebsstrukturen, das Qualitätsmanagement und den Qualitätsstandard in Weisungen fest.
 
-Gesuch und Antrag
-Der Träger der sozialen Einrichtung hat das Gesuch um deren Anerkennung oder um
-eine Änderung einer bestehenden Anerkennung bei der Dienststelle Soziales und Gesellschaft einzureichen.
-1
+###### § 11 Rückerstattung des Vermögens beim Wegfall der Anerkennung
 
-2
+<sup>1</sup> Für die Rückforderung des Vermögens beim Wegfall der Anerkennung kommt § 26 des Staatsbeitragsgesetzes vom 17. September 1996[^7] sinngemäss zur Anwendung.
 
-Er hat nachzuweisen, dass die Voraussetzungen der Anerkennung erfüllt sind.
+# 4 Buchführung
 
-3
+###### § 12 Kostenrechnung und Kontenrahmen
 
-Die Dienststelle Soziales und Gesellschaft unterbreitet der Kommission für soziale
-Einrichtungen mit einem Antrag das Anerkennungsgesuch oder das Gesuch um Änderung einer bestehenden Anerkennung.
+<sup>1</sup> Der Träger hat für jede von ihm geführte anerkannte soziale Einrichtung eine Kostenrechnung zu führen, welche die Richtlinien des Vorstandes der Vereinbarungskonferenz gemäss der IVSE einhält.
 
-§9
-Befristung
-Die Anerkennung ist auf vier Jahre befristet.
-§ 10
+<sup>2</sup> Öffentlich-rechtliche Einrichtungen, die ihre Rechnung nach staatlichem Kontenplan führen, können bei der Erstellung der Kostenrechnung von den IVSE-Richtlinien abweichen, wenn die grundlegenden Anforderungen an die Berechnung der Leistungsabgeltung erfüllt sind, wie sie in dieser Verordnung festgelegt sind.
 
-Qualitätsentwicklung und -sicherung
-Die anerkannten sozialen Einrichtungen verfügen über ein prozessorientiertes Qualitätsmanagementsystem eigener Wahl, das klare Aussagen über die Qualität der Betriebsstrukturen, der Arbeitsabläufe und der Dienstleistungen ermöglicht. Es gewährleistet die
-Sicherung und Weiterentwicklung der Qualität in allen Hauptprozessen der im Rahmen
-des Gesetzes anerkannten Angebote der Einrichtung.
-1
+###### § 13 Revisionsstelle
 
-2
-Die Dienststelle Soziales und Gesellschaft führt mit den anerkannten sozialen Einrichtungen jährliche Qualitätsgespräche, die unter anderem auf den Qualitätsberichten externer Stellen basieren. Anerkannte soziale Einrichtungen, die sich nicht extern überprüfen lassen, werden von der Dienststelle Soziales und Gesellschaft geprüft. Diese kann
-Dritte mit der Überprüfung beauftragen.
-3
+<sup>1</sup> Die Träger haben durch eine Revisionsstelle prüfen zu lassen, ob die Buchführung und die Jahresrechnung den gesetzlichen Anforderungen entsprechen.
 
-Der Leistungsauftrag regelt, welches Qualitätsmanagementsystem die anerkannte soziale Einrichtung verwendet, welche Hauptprozesse überprüft werden und welche Organisation im Fall einer externen Überprüfung beigezogen wird.
-4
+<sup>2</sup> Die Revisionsstelle kann aus einer oder mehreren Personen bestehen. Es kann eine externe Revisionsstelle oder die Finanzkontrolle beauftragt werden.
 
-Die Kommission für soziale Einrichtungen legt die Mindestanforderungen an die Betriebsstrukturen, das Qualitätsmanagement und den Qualitätsstandard in Weisungen fest.
+<sup>3</sup> Die Revisionsstelle empfiehlt Abnahme mit oder ohne Einschränkungen oder Rückweisung der Jahresrechnung.
 
-Nr. 894b
+###### § 14 Aufsicht über das Finanz- und Rechnungswesen
 
-5
+<sup>1</sup> Der Dienststelle Soziales und Gesellschaft sind jährlich bis Ende März der provisorische Jahresabschluss und bis Ende Juni die vom Träger der sozialen Einrichtung genehmigte Jahresrechnung mit dem Revisionsbericht einzureichen. Sie kann Einblick in die Kostenrechnung verlangen. \*
 
-§ 11
-Rückerstattung des Vermögens beim Wegfall der Anerkennung
-Für die Rückforderung des Vermögens beim Wegfall der Anerkennung kommt § 26 des
-Staatsbeitragsgesetzes vom 17. September 1996 8 sinngemäss zur Anwendung.
+<sup>2</sup> Die Dienststelle Soziales und Gesellschaft vergleicht die Jahresrechnung mit den Kennzahlen aus dem Leistungsauftrag und der Leistungsvereinbarung und ordnet nötigenfalls Massnahmen an.
 
-IV. Buchführung
-§ 12
+###### § 15 Aufbewahrungspflicht
 
-Kostenrechnung und Kontenrahmen
-Der Träger hat für jede von ihm geführte anerkannte soziale Einrichtung eine Kostenrechnung zu führen, welche die Richtlinien des Vorstandes der Vereinbarungskonferenz
-gemäss der IVSE einhält.
-1
+<sup>1</sup> Der Träger der anerkannten sozialen Einrichtung hat die Jahresrechnungen und die Revisionsberichte sowie die Kostenrechnungen und die übrigen Betriebsunterlagen während zehn Jahren aufzubewahren.
 
-2
+# 5 Betriebsrechnung
 
-Öffentlich-rechtliche Einrichtungen, die ihre Rechnung nach staatlichem Kontenplan
-führen, können bei der Erstellung der Kostenrechnung von den IVSE-Richtlinien abweichen, wenn die grundlegenden Anforderungen an die Berechnung der Leistungsabgeltung erfüllt sind, wie sie in dieser Verordnung festgelegt sind.
+## 5.1 Grundsatz
 
-§ 13
+###### § 16
 
-Revisionsstelle
-Die Träger haben durch eine Revisionsstelle prüfen zu lassen, ob die Buchführung und
-die Jahresrechnung den gesetzlichen Anforderungen entsprechen.
-1
+<sup>1</sup> Der Träger der anerkannten sozialen Einrichtung hat deren Betriebskosten, soweit möglich, durch Eigenleistungen, Zuwendungen Dritter und Betriebserträge zu decken.
 
-2
+## 5.2 Anrechenbarer Betriebsaufwand
 
-Die Revisionsstelle kann aus einer oder mehreren Personen bestehen. Es kann eine externe Revisionsstelle oder die Finanzkontrolle beauftragt werden.
+###### § 17 Besoldungen
 
-3
+<sup>1</sup> Besoldungen sind höchstens im Rahmen der kantonalen Besoldungsvorschriften für das Staatspersonal und für die Lehrpersonen und die Fachpersonen der schulischen Dienste anrechenbar.
 
-Die Revisionsstelle empfiehlt Abnahme mit oder ohne Einschränkungen oder Rückweisung der Jahresrechnung.
+###### § 18 Folgekosten von Investitionen
 
-§ 14
+<sup>1</sup> Folgekosten von Investitionen, wie Fremdkapitalzinsen, Abschreibungen und Unterhalt, können der Betriebsrechnung belastet werden. Investitionsbeiträge werden keine ausgerichtet.
 
-Aufsicht über das Finanz- und Rechnungswesen
-Der Dienststelle Soziales und Gesellschaft sind jährlich bis Ende März der provisorische Jahresabschluss und bis Ende Juni die vom Träger der sozialen Einrichtung genehmigte Jahresrechnung mit dem Revisionsbericht einzureichen. Sie kann Einblick in
-die Kostenrechnung verlangen. 9
-1
+<sup>2</sup> Folgekosten, welche aus Investitionen bis 250 000 Franken resultieren, sind nur anrechenbar, wenn sie Gegenstand der Leistungsvereinbarung sind. Solche aus Investitionen über 250 000 Franken sind nur anrechenbar, wenn sie von der Kommission für soziale Einrichtungen vorgängig anerkannt wurden. Massgebend ist jeweils der Gesamtbetrag der Investition.
 
-2
-Die Dienststelle Soziales und Gesellschaft vergleicht die Jahresrechnung mit den
-Kennzahlen aus dem Leistungsauftrag und der Leistungsvereinbarung und ordnet nötigenfalls Massnahmen an.
+<sup>3</sup> Der Träger der anerkannten sozialen Einrichtung hat mit dem Gesuch um Anerkennung der Investition nachzuweisen, dass für diese ein Bedürfnis besteht, das Projekt kostengünstig und wirtschaftlich ist sowie die Finanzierung gesichert ist.
 
-8
-9
+<sup>4</sup> Die Kommission für soziale Einrichtungen kann für Investitionsprojekte Kennwerte als Kostendach festlegen.
 
-SRL Nr. 601
-Fassung gemäss Änderung vom 15. Dezember 2009, in Kraft seit dem 1. Januar 2010 (G 2009 468).
+###### § 19 Abschreibungen
 
-6
+<sup>1</sup> Abschreibungen auf Immobilien, Mobilien, Fahrzeugen, Maschinen, EDV und anderem (Konten 4470–4490) sind nach betriebswirtschaftlichen Grundsätzen vorzunehmen. Sie werden linear vom Anschaffungswert berechnet. Es gelten folgende jährliche Maximalsätze:
 
-Nr. 894b
+- a. \* Immobilien
+  -  Hochbauten
+  -  Umbauten, Installationen
+- b. Mobilien
+  -  Mobiliar, Ausstattungen, Maschinen
+  -  Fahrzeuge
+  -  Informatik und Kommunikationssysteme
+  -  Investitionen in Mietliegenschaften
+  -  übrige Sachgüter
 
-§ 15
+<sup>2</sup> Für den Beginn der Abschreibungen ist die betriebliche Nutzung massgebend.
 
-Aufbewahrungspflicht
-Der Träger der anerkannten sozialen Einrichtung hat die Jahresrechnungen und die Revisionsberichte sowie die Kostenrechnungen und die übrigen Betriebsunterlagen während zehn Jahren aufzubewahren.
+<sup>3</sup> Bereits bestehende Anlagen werden vom Restbuchwert auf die restliche Nutzungsdauer abgeschrieben.
 
-V. Betriebsrechnung
-1. Grundsatz
-§ 16
-Der Träger der anerkannten sozialen Einrichtung hat deren Betriebskosten, soweit möglich, durch Eigenleistungen, Zuwendungen Dritter und Betriebserträge zu decken.
+<sup>4</sup> Die Aktivierungsgrenze wird festgelegt für
 
-2. Anrechenbarer Betriebsaufwand
-§ 17
+- a. Immobilien auf 50 000 Franken,
+- b. Mobilien auf 3000 Franken.
 
-Besoldungen
-Besoldungen sind höchstens im Rahmen der kantonalen Besoldungsvorschriften für das
-Staatspersonal und für die Lehrpersonen und die Fachpersonen der schulischen Dienste
-anrechenbar.
+###### § 20 Rückstellungen
 
-§ 18
+<sup>1</sup> Rückstellungen können gebildet werden für in der Höhe noch nicht genau bekannte Verpflichtungen aus einem Ereignis in der Vergangenheit oder für zu erwartende Abgänge ohne Gegenwert, deren Berücksichtigung zur Feststellung des ordentlichen oder ausserordentlichen Aufwandes notwendig ist.
 
-Folgekosten von Investitionen
-Folgekosten von Investitionen, wie Fremdkapitalzinsen, Abschreibungen und Unterhalt, können der Betriebsrechnung belastet werden. Investitionsbeiträge werden keine
-ausgerichtet.
+<sup>2</sup> Die Rückstellungen sind gesondert auszuweisen. Ihr Zweck muss eindeutig belegt sein. Sie dürfen nur für den definierten Zweck verwendet werden. Im Rahmen des Jahresabschlusses ist zu prüfen, ob die eingegangene Verpflichtung noch besteht. Ist dies nicht der Fall, werden die Rückstellungen aufgelöst und als ausserordentlicher Ertrag gebucht.
 
-1
+###### § 21 Nicht anrechenbarer Aufwand
 
-2
+<sup>1</sup> Nicht als anrechenbarer Aufwand gelten
 
-Folgekosten, welche aus Investitionen bis 250 000 Franken resultieren, sind nur anrechenbar, wenn sie Gegenstand der Leistungsvereinbarung sind. Solche aus Investitionen
-über 250 000 Franken sind nur anrechenbar, wenn sie von der Kommission für soziale
-Einrichtungen vorgängig anerkannt wurden. Massgebend ist jeweils der Gesamtbetrag
-der Investition.
-3
+- a. Abschreibungen auf bebautem und unbebautem Land,
+- b. individuelle Nebenkosten, wie Kleider, Taschengeld, individuelle Freizeitangebote ausserhalb des Angebotes der Einrichtung, Fahrtkosten nach Hause und bei individuellen Ferien sowie externe Therapien, soweit diese nicht zum Behandlungskonzept der sozialen Einrichtung gehören und von dieser oder der einweisenden Behörde angeordnet sind,
+- c. Kosten für individuelle ärztliche und zahnärztliche Behandlung sowie für individuelle Medikamente und Hilfsmittel,
+- d. kalkulatorische Kosten (Zinsen und/oder Abschreibungen),
+- e. Kosten für Schülertransporte.
 
-Der Träger der anerkannten sozialen Einrichtung hat mit dem Gesuch um Anerkennung
-der Investition nachzuweisen, dass für diese ein Bedürfnis besteht, das Projekt kostengünstig und wirtschaftlich ist sowie die Finanzierung gesichert ist.
-4
-Die Kommission für soziale Einrichtungen kann für Investitionsprojekte Kennwerte als
-Kostendach festlegen.
+## 5.3 Anrechenbarer Betriebsertrag
 
-Nr. 894b
+###### § 22
 
-7
+<sup>1</sup> Als anrechenbarer Ertrag gelten die betriebseigenen Erträge. Dies sind insbesondere
 
-§ 19
+- a. Kostgelder, Selbstbehalte der Gemeinden und Kostenbeteiligungen der erwachsenen Personen mit Behinderungen (Kontengruppen 60 und 61),
+- b. Erträge aus anderen Leistungen, insbesondere Ausbildungsbeiträge und Leistungen nach dem Bundesgesetz über die Krankenversicherung[^8] (Kontengruppe 62),
+- c. Erträge aus Dienstleistungen, Handel und Produktion (Kontengruppe 63),
+- d. übrige Erträge aus Leistungen an Betreute (Kontengruppe 65),
+- e. Miet- und Kapitalzinsertrag (Kontengruppe 66),
+- f. Erträge aus Nebenbetrieben (Kontengruppe 67),
+- g. Erträge aus Leistungen an Personal und Dritte (Kontengruppe 68),
+- h. Betriebsbeiträge und Spenden (Kontengruppe 69).
 
-Abschreibungen
-Abschreibungen auf Immobilien, Mobilien, Fahrzeugen, Maschinen, EDV und anderem (Konten 4470–4490) sind nach betriebswirtschaftlichen Grundsätzen vorzunehmen.
-Sie werden linear vom Anschaffungswert berechnet. Es gelten folgende jährliche Maximalsätze:
-a. Immobilien
-– Hochbauten
-4
-Prozent
-– Umbauten, Installationen
-4
-Prozent
-b. Mobilien
-– Mobiliar, Ausstattungen, Maschinen
-20 Prozent
-– Fahrzeuge
-20 Prozent
-– Informatik und Kommunikationssysteme
-33⅓ Prozent
-– Investitionen in Mietliegenschaften
-20 Prozent
-– übrige Sachgüter
-20 Prozent
-1
+<sup>2</sup> Zu erwartende Beiträge sind am Jahresende abzugrenzen. Differenzen zu den abgegrenzten Beiträgen sind im Zeitpunkt der Zahlung der laufenden Rechnung zu belasten oder gutzuschreiben.
 
-2
+<sup>3</sup> Kann das Angebot an beruflichen Eingliederungsmassnahmen in der Kostenrechnung nicht separat erfasst werden, das heisst, ist der Aufwand für diese Massnahmen in der Rechnung enthalten, so sind auch diese Erträge als betriebseigene zu berücksichtigen (Kontengruppe 61).
 
-Für den Beginn der Abschreibungen ist die betriebliche Nutzung massgebend.
+###### § 23 Spenden
 
-3
+<sup>1</sup> Der Ertrag aus Spenden ist über die Erfolgsrechnung in der Kontengruppe 69 zu verbuchen.
 
-Bereits bestehende Anlagen werden vom Restbuchwert auf die restliche Nutzungsdauer
-abgeschrieben.
+<sup>2</sup> Spenden mit einem unbestimmten Zweck sind als Ertrag in die Betriebsrechnung zu buchen. Solche mit einem bestimmten Zweck zugunsten bestimmter Aufgaben oder bestimmter betreuungsbedürftiger Personen können als Einlage in das freie Fondskapital der Kontengruppe 21 übertragen werden. Über die Verwendung von zweckgebundenem Fondskapital entscheidet das oberste Organ der Trägerschaft der sozialen Einrichtung.
 
-4
+<sup>3</sup> Die anerkannten sozialen Einrichtungen haben ein Spendenreglement zu verfassen, das von der Kommission für soziale Einrichtungen zu genehmigen ist.
 
-Die Aktivierungsgrenze wird festgelegt für
-a. Immobilien auf 50 000 Franken,
-b. Mobilien auf 3000 Franken.
+###### § 24 Rücklagen
 
-§ 20
+<sup>1</sup> Anerkannte soziale Einrichtungen mit privater Trägerschaft, die während eines Betriebsjahres Leistungen in der vereinbarten Qualität wirtschaftlicher erbracht und/oder einen Mehrertrag erzielt haben, können den resultierenden Gewinn pro Rechnungsjahr im Umfang von höchstens 5 Prozent des Gesamtaufwandes der anerkannten Kostenträger als Rücklagen buchen oder zur Deckung von Verlusten der Vorjahre verwenden. Massgebend ist der letzte revidierte Abschluss der sozialen Einrichtung.
 
-Rückstellungen
-Rückstellungen können gebildet werden für in der Höhe noch nicht genau bekannte
-Verpflichtungen aus einem Ereignis in der Vergangenheit oder für zu erwartende Abgänge ohne Gegenwert, deren Berücksichtigung zur Feststellung des ordentlichen oder
-ausserordentlichen Aufwandes notwendig ist.
-1
+<sup>2</sup> Das Rücklagenkonto darf 10 Prozent des durchschnittlichen, nach dem Gesetz finanzierten Gesamtaufwandes der letzten drei Jahre nicht übersteigen. Liegt der durchschnittliche, nach dem Gesetz finanzierte Gesamtaufwand unter 10 Millionen Franken, darf das Rücklagenkonto 20 Prozent nicht übersteigen. Beträge, welche diese Limiten übersteigen, müssen zurückerstattet werden.
 
-2
-Die Rückstellungen sind gesondert auszuweisen. Ihr Zweck muss eindeutig belegt sein.
-Sie dürfen nur für den definierten Zweck verwendet werden. Im Rahmen des Jahresabschlusses ist zu prüfen, ob die eingegangene Verpflichtung noch besteht. Ist dies nicht
-der Fall, werden die Rückstellungen aufgelöst und als ausserordentlicher Ertrag gebucht.
+<sup>3</sup> Für anerkannte soziale Einrichtungen mit Werkstätten, die mit ihrem Produktionsertrag einen wesentlichen Beitrag an die Finanzierung leisten, kann eine Sonderregelung in der Leistungsvereinbarung getroffen werden, um der Art und dem Risiko der Tätigkeit Rechnung zu tragen. Die maximalen Rücklagen dürfen 20 Prozent des durchschnittlichen, nach dem Gesetz finanzierten Gesamtaufwandes der letzten drei Jahre nicht übersteigen.
 
-§ 21
+<sup>4</sup> Die Rücklagen sind dem Zweck der anerkannten sozialen Einrichtung entsprechend zu verwenden.
 
-Nicht anrechenbarer Aufwand
-Nicht als anrechenbarer Aufwand gelten
-a. Abschreibungen auf bebautem und unbebautem Land,
-b. individuelle Nebenkosten, wie Kleider, Taschengeld, individuelle Freizeitangebote
-ausserhalb des Angebotes der Einrichtung, Fahrtkosten nach Hause und bei individuellen Ferien sowie externe Therapien, soweit diese nicht zum Behandlungskonzept der sozialen Einrichtung gehören und von dieser oder der einweisenden Behörde angeordnet sind,
+###### § 25 Verluste
 
-8
+<sup>1</sup> Verluste sind mit Rücklagen aus den Vorjahren abzutragen.
 
-Nr. 894b
+<sup>2</sup> Sie sind auf die neue Rechnung vorzutragen.
 
-c. Kosten für individuelle ärztliche und zahnärztliche Behandlung sowie für individuelle Medikamente und Hilfsmittel,
-d. kalkulatorische Kosten (Zinsen und/oder Abschreibungen),
-e. Kosten für Schülertransporte.
+# 6 Leistungspauschalen
 
-3. Anrechenbarer Betriebsertrag
-§ 22
-1
+###### § 26 Grundsätze
 
-Als anrechenbarer Ertrag gelten die betriebseigenen Erträge. Dies sind insbesondere
-a. Kostgelder, Selbstbehalte der Gemeinden und Kostenbeteiligungen der erwachsenen
-Personen mit Behinderungen (Kontengruppen 60 und 61),
-b. Erträge aus anderen Leistungen, insbesondere Ausbildungsbeiträge und Leistungen
-nach dem Bundesgesetz über die Krankenversicherung10 (Kontengruppe 62),
-c. Erträge aus Dienstleistungen, Handel und Produktion (Kontengruppe 63),
-d. übrige Erträge aus Leistungen an Betreute (Kontengruppe 65),
-e. Miet- und Kapitalzinsertrag (Kontengruppe 66),
-f. Erträge aus Nebenbetrieben (Kontengruppe 67),
-g. Erträge aus Leistungen an Personal und Dritte (Kontengruppe 68),
-h. Betriebsbeiträge und Spenden (Kontengruppe 69).
-2
+<sup>1</sup> Die Leistungspauschale wird jährlich in der Leistungsvereinbarung festgelegt.
 
-Zu erwartende Beiträge sind am Jahresende abzugrenzen. Differenzen zu den abgegrenzten Beiträgen sind im Zeitpunkt der Zahlung der laufenden Rechnung zu belasten
-oder gutzuschreiben.
-3
-Kann das Angebot an beruflichen Eingliederungsmassnahmen in der Kostenrechnung
-nicht separat erfasst werden, das heisst, ist der Aufwand für diese Massnahmen in der
-Rechnung enthalten, so sind auch diese Erträge als betriebseigene zu berücksichtigen
-(Kontengruppe 61).
+<sup>2</sup> Die Grundlage für die Festlegung der Leistungspauschale bilden der Nettoaufwand sowie die Auslastung der beiden letzten abgeschlossenen Betriebsjahre und des laufenden Budgetjahres, sofern sich die Struktur und das Angebot der anerkannten sozialen Einrichtung nicht wesentlich verändert haben. Quersubventionierungen anderer Angebote oder durch andere Angebote sind untersagt.
 
-§ 23
+<sup>3</sup> Innerhalb einer anerkannten sozialen Einrichtung sind die Leistungspauschalen bei gleicher Indikation der betreuungsbedürftigen Personen einheitlich. In allen anerkannten sozialen Einrichtungen sind bei gleicher Indikation einheitliche Leistungspauschalen anzustreben.
 
-Spenden
-Der Ertrag aus Spenden ist über die Erfolgsrechnung in der Kontengruppe 69 zu verbuchen.
+<sup>4</sup> Bei der Festlegung der Leistungspauschale für anerkannte Sonderschulinternate ist die Abgrenzung der Leistungen des Internatsbereichs von jenen des Schulbereichs zwischen der Dienststelle Soziales und Gesellschaft und der Dienststelle Volksschulbildung zu klären.
 
-1
+###### § 27 Berechnung
 
-2
-Spenden mit einem unbestimmten Zweck sind als Ertrag in die Betriebsrechnung zu
-buchen. Solche mit einem bestimmten Zweck zugunsten bestimmter Aufgaben oder bestimmter betreuungsbedürftiger Personen können als Einlage in das freie Fondskapital
-der Kontengruppe 21 übertragen werden. Über die Verwendung von zweckgebundenem
-Fondskapital entscheidet das oberste Organ der Trägerschaft der sozialen Einrichtung.
-3
+<sup>1</sup> Die Leistungspauschale entspricht dem anrechenbaren Nettoaufwand pro Verrechnungseinheit.
 
-Die anerkannten sozialen Einrichtungen haben ein Spendenreglement zu verfassen, das
-von der Kommission für soziale Einrichtungen zu genehmigen ist.
-10
+<sup>2</sup> Der Nettoaufwand pro Verrechnungseinheit berechnet sich aus dem anrechenbaren Betriebsaufwand, vermindert um den anrechenbaren Ertrag und die periodengerechten Anteile allfälliger Betriebsbeiträge des Bundes, geteilt durch das Gesamttotal der Verrechnungseinheiten pro Betriebsjahr. Verrechnungseinheiten sind insbesondere Kalendertage, Aufenthaltstage und Werkstattstunden.
 
-SR 832.10
+<sup>3</sup> Liegt die berechnete Leistungspauschale bei gleicher Indikation mehr als 10 Prozent über dem Durchschnittswert der Leistungspauschalen vergleichbarer Angebote innerhalb und ausserhalb des Kantons, kann sie auf den Durchschnittswert reduziert werden.
 
-Nr. 894b
+###### § 28 \* Rechnungsstellung
 
-9
+<sup>1</sup> Die anerkannten sozialen Einrichtungen stellen mindestens quartalsweise per 15. April, 15. Juli, 15. Oktober und 15. Januar die effektiv erbrachten Leistungen in Rechnung. Monatliche Fakturierungen sind möglich. Die maximal anrechenbare Jahresleistung entspricht einer Auslastung von 100 Prozent im Jahresdurchschnitt.
 
-§ 24
+###### § 29 \* …
 
-Rücklagen
-Anerkannte soziale Einrichtungen mit privater Trägerschaft, die während eines Betriebsjahres Leistungen in der vereinbarten Qualität wirtschaftlicher erbracht und/oder
-einen Mehrertrag erzielt haben, können den resultierenden Gewinn pro Rechnungsjahr
-im Umfang von höchstens 5 Prozent des Gesamtaufwandes der anerkannten Kostenträger als Rücklagen buchen oder zur Deckung von Verlusten der Vorjahre verwenden.
-Massgebend ist der letzte revidierte Abschluss der sozialen Einrichtung.
-1
+###### § 30 Rückerstattung bei unrechtmässigem Bezug
 
-2
+<sup>1</sup> Der Träger der anerkannten sozialen Einrichtung hat unrechtmässig bezogene Leistungspauschalen zurückzuerstatten.
 
-Das Rücklagenkonto darf 10 Prozent des durchschnittlichen, nach dem Gesetz finanzierten Gesamtaufwandes der letzten drei Jahre nicht übersteigen. Liegt der durchschnittliche, nach dem Gesetz finanzierte Gesamtaufwand unter 10 Millionen Franken,
-darf das Rücklagenkonto 20 Prozent nicht übersteigen. Beträge, welche diese Limiten
-übersteigen, müssen zurückerstattet werden.
+# 7 Kostenübernahmegarantie und Empfehlung
 
-3
+###### § 31 Freiwilliger Eintritt
 
-Für anerkannte soziale Einrichtungen mit Werkstätten, die mit ihrem Produktionsertrag
-einen wesentlichen Beitrag an die Finanzierung leisten, kann eine Sonderregelung in der
-Leistungsvereinbarung getroffen werden, um der Art und dem Risiko der Tätigkeit
-Rechnung zu tragen. Die maximalen Rücklagen dürfen 20 Prozent des durchschnittlichen, nach dem Gesetz finanzierten Gesamtaufwandes der letzten drei Jahre nicht übersteigen.
-4
-Die Rücklagen sind dem Zweck der anerkannten sozialen Einrichtung entsprechend zu
-verwenden.
+<sup>1</sup> Die anerkannte soziale Einrichtung hat das Gesuch um eine Kostenübernahmegarantie der Dienststelle Soziales und Gesellschaft mit dem offiziellen Formular einzureichen.
 
-§ 25
-1
-2
+<sup>2</sup> Mit dem Gesuch ist ein Bericht einzureichen, der über die Art der Betreuungsbedürftigkeit und die Betreuungsintensität sowie über das Ziel des Aufenthalts Aufschluss gibt. Bei erwachsenen Personen mit Behinderungen, die in anerkannten Werkstätten beschäftigt sind, kann auf einen Bericht verzichtet werden, sofern sie Leistungen der Invalidenversicherung beziehen. \*
 
-Verluste
-Verluste sind mit Rücklagen aus den Vorjahren abzutragen.
-Sie sind auf die neue Rechnung vorzutragen.
+<sup>3</sup> Für den Eintritt ohne behördliche Anordnung von Kindern und Jugendlichen in anerkannte soziale Einrichtungen im Sinn von § 2 Absatz 1a und c des Gesetzes ist zusätzlich das Einverständnis der Wohnsitzgemeinde nachzuweisen.
 
-VI. Leistungspauschalen
-§ 26
-1
+<sup>4</sup> Ist fraglich, ob die soziale Einrichtung bei der vorliegenden Indikation geeignet ist, kann die Dienststelle Soziales und Gesellschaft von dieser weitere Unterlagen einverlangen. Die betreuungsbedürftige Person oder deren gesetzliche Vertretung ist über solche Zusatzabklärungen zu informieren.
 
-Grundsätze
-Die Leistungspauschale wird jährlich in der Leistungsvereinbarung festgelegt.
+###### § 32 Einweisung
 
-2
-Die Grundlage für die Festlegung der Leistungspauschale bilden der Nettoaufwand
-sowie die Auslastung der beiden letzten abgeschlossenen Betriebsjahre und des laufenden Budgetjahres, sofern sich die Struktur und das Angebot der anerkannten sozialen
-Einrichtung nicht wesentlich verändert haben. Quersubventionierungen anderer Angebote oder durch andere Angebote sind untersagt.
+<sup>1</sup> Die für die Einweisung zuständige Behörde hat das Gesuch um Abgabe einer Empfehlung der Dienststelle Soziales und Gesellschaft mit dem offiziellen Formular einzureichen.
 
-10
+<sup>2</sup> Mit dem Gesuch ist ein Bericht einzureichen, der über den Grund und das Ziel der Einweisung, die Wahl der vorgeschlagenen sozialen Einrichtung und die bisher getroffenen Massnahmen Aufschluss gibt.
 
-Nr. 894b
+<sup>3</sup> Ist fraglich, ob die soziale Einrichtung bei der vorliegenden Indikation geeignet ist, kann die Dienststelle Soziales und Gesellschaft von der für die Einweisung zuständigen Behörde weitere Unterlagen einverlangen. Die betreuungsbedürftige Person oder deren gesetzliche Vertretung ist über solche Zusatzabklärungen zu informieren.
 
-3
+###### § 33 Meldung von Aus- und Übertritten
 
-Innerhalb einer anerkannten sozialen Einrichtung sind die Leistungspauschalen bei
-gleicher Indikation der betreuungsbedürftigen Personen einheitlich. In allen anerkannten
-sozialen Einrichtungen sind bei gleicher Indikation einheitliche Leistungspauschalen anzustreben.
-4
+<sup>1</sup> Die anerkannten sozialen Einrichtungen melden der Dienststelle Soziales und Gesellschaft innert Monatsfrist die Austritte sowie die Übertritte innerhalb derselben Einrichtung auf dem offiziellen Formular.
 
-Bei der Festlegung der Leistungspauschale für anerkannte Sonderschulinternate ist die
-Abgrenzung der Leistungen des Internatsbereichs von jenen des Schulbereichs zwischen
-der Dienststelle Soziales und Gesellschaft und der Dienststelle Volksschulbildung zu
-klären.
+###### § 33a \* Freie Plätze
 
-§ 27
+<sup>1</sup> Die anerkannten sozialen Einrichtungen melden der Dienststelle Soziales und Gesellschaft periodisch die Zahl der anerkannten Plätze, die nicht belegt sind.
 
-Berechnung
-Die Leistungspauschale entspricht dem anrechenbaren Nettoaufwand pro Verrechnungseinheit.
-1
+<sup>2</sup> Die Dienststelle Soziales und Gesellschaft kann eine Liste aller nicht belegten Plätze und eine Liste über die an einer Aufnahme interessierten betreuungsbedürftigen Personen führen. Sie kann Aufnahmen vermitteln oder anordnen.
 
-2
+# 8 Beiträge an die anerkannten sozialen Einrichtungen
 
-Der Nettoaufwand pro Verrechnungseinheit berechnet sich aus dem anrechenbaren Betriebsaufwand, vermindert um den anrechenbaren Ertrag und die periodengerechten Anteile allfälliger Betriebsbeiträge des Bundes, geteilt durch das Gesamttotal der Verrechnungseinheiten pro Betriebsjahr. Verrechnungseinheiten sind insbesondere
-Kalendertage, Aufenthaltstage und Werkstattstunden.
+###### § 34 Höhe der Beiträge
 
-3
+<sup>1</sup> Die Höhe des Kostgeldes, des Selbstbehaltes der Gemeinde und der Kostenbeteiligung der erwachsenen Personen mit Behinderungen richtet sich nach dem Beschluss über die Beitragsansätze in sozialen Einrichtungen gemäss § 2 des Gesetzes über soziale Einrichtungen (Beitragsbeschluss) vom 11. Dezember 2007[^9].
 
-Liegt die berechnete Leistungspauschale bei gleicher Indikation mehr als 10 Prozent
-über dem Durchschnittswert der Leistungspauschalen vergleichbarer Angebote innerhalb und ausserhalb des Kantons, kann sie auf den Durchschnittswert reduziert werden.
+###### § 35 Unrechtmässig bezogene Beiträge
 
-§ 2811
+<sup>1</sup> Der Träger der anerkannten sozialen Einrichtung hat unrechtmässig bezogene Kostgelder, Selbstbehalte der Gemeinden und Kostenbeteiligungen von erwachsenen Personen mit Behinderungen zurückzuerstatten.
 
-Rechnungsstellung
-Die anerkannten sozialen Einrichtungen stellen mindestens quartalsweise per 15. April,
-15. Juli, 15. Oktober und 15. Januar die effektiv erbrachten Leistungen in Rechnung.
-Monatliche Fakturierungen sind möglich. Die maximal anrechenbare Jahresleistung entspricht einer Auslastung von 100 Prozent im Jahresdurchschnitt.
+# 9 Schlichtungsstelle
 
-§ 2912
-§ 30
-Rückerstattung bei unrechtmässigem Bezug
-Der Träger der anerkannten sozialen Einrichtung hat unrechtmässig bezogene Leistungspauschalen zurückzuerstatten.
+###### § 36 Zuständigkeit
 
-11
+<sup>1</sup> Die Schlichtungsstelle kann bei Streitigkeiten aus einem Betreuungsverhältnis von betreuungsbedürftigen Personen und von anerkannten sozialen Einrichtungen angerufen werden.
 
-Fassung gemäss Änderung vom 15. Dezember 2009, in Kraft seit dem 1. Januar 2010 (G 2009 468).
-Aufgehoben durch Änderung vom 15. Dezember 2009, in Kraft seit dem 1. Januar 2010
-(G 2009 468).
-12
+###### § 37 Aufgaben
 
-Nr. 894b
+<sup>1</sup> Die Schlichtungsstelle berät sowohl betreuungsbedürftige Personen als auch anerkannte soziale Einrichtungen. Sie versucht, eine Einigung herbeizuführen.
 
-11
+###### § 38 Zusammensetzung, Wahl und Verfahrensleitung
 
-VII. Kostenübernahmegarantie und Empfehlung
-§ 31
+<sup>1</sup> Der Regierungsrat wählt den Präsidenten oder die Präsidentin und auf Vorschlag der anerkannten sozialen Einrichtungen und von Betroffenenverbänden und -organisationen sechs Mitglieder der Schlichtungsstelle. Je drei Mitglieder nehmen die Interessen betreuungsbedürftiger Personen und der sozialen Einrichtungen wahr. Die Amtsdauer beträgt vier Jahre.
 
-Freiwilliger Eintritt
-Die anerkannte soziale Einrichtung hat das Gesuch um eine Kostenübernahmegarantie
-der Dienststelle Soziales und Gesellschaft mit dem offiziellen Formular einzureichen.
-1
+<sup>2</sup> Die Schlichtungsstelle amtet in Dreierbesetzung, bestehend aus dem Präsidenten oder der Präsidentin und je einer Interessenvertretung der betreuungsbedürftigen Personen und der anerkannten sozialen Einrichtungen.
 
-2
-Mit dem Gesuch ist ein Bericht einzureichen, der über die Art der Betreuungsbedürftigkeit und die Betreuungsintensität sowie über das Ziel des Aufenthalts Aufschluss gibt.
-Bei erwachsenen Personen mit Behinderungen, die in anerkannten Werkstätten beschäftigt sind, kann auf einen Bericht verzichtet werden, sofern sie Leistungen der Invalidenversicherung beziehen. 13
-3
+<sup>3</sup> Der Präsident oder die Präsidentin leitet das Verfahren.
 
-Für den Eintritt ohne behördliche Anordnung von Kindern und Jugendlichen in anerkannte soziale Einrichtungen im Sinn von § 2 Absatz 1a und c des Gesetzes ist zusätzlich das Einverständnis der Wohnsitzgemeinde nachzuweisen.
-4
+<sup>4</sup> Die Dienststelle Soziales und Gesellschaft führt das Sekretariat der Schlichtungsstelle und nimmt mit beratender Stimme an den Verhandlungen teil.
 
-Ist fraglich, ob die soziale Einrichtung bei der vorliegenden Indikation geeignet ist,
-kann die Dienststelle Soziales und Gesellschaft von dieser weitere Unterlagen einverlangen. Die betreuungsbedürftige Person oder deren gesetzliche Vertretung ist über solche Zusatzabklärungen zu informieren.
+###### § 39 Einleitung des Verfahrens
 
-§ 32
+<sup>1</sup> Das Schlichtungsverfahren ist freiwillig.
 
-Einweisung
-Die für die Einweisung zuständige Behörde hat das Gesuch um Abgabe einer Empfehlung der Dienststelle Soziales und Gesellschaft mit dem offiziellen Formular einzureichen.
-1
+<sup>2</sup> Das Gesuch um Durchführung eines Schlichtungsverfahrens ist schriftlich und begründet beim Sekretariat der Schlichtungsstelle einzureichen. Gleichzeitig muss glaubhaft gemacht werden, dass im Gespräch zwischen der betreuungsbedürftigen Person und der anerkannten sozialen Einrichtung keine Einigung erzielt werden konnte, und bestätigt werden, dass die jeweilige Gegenpartei über die Streitigkeit informiert ist.
 
-2
+<sup>3</sup> Die Schlichtungsstelle muss vor Ablauf einer allfälligen Beschwerdefrist oder vor Einreichung einer Klage angerufen werden.
 
-Mit dem Gesuch ist ein Bericht einzureichen, der über den Grund und das Ziel der
-Einweisung, die Wahl der vorgeschlagenen sozialen Einrichtung und die bisher getroffenen Massnahmen Aufschluss gibt.
-3
+###### § 40 Verhandlung
 
-Ist fraglich, ob die soziale Einrichtung bei der vorliegenden Indikation geeignet ist,
-kann die Dienststelle Soziales und Gesellschaft von der für die Einweisung zuständigen
-Behörde weitere Unterlagen einverlangen. Die betreuungsbedürftige Person oder deren
-gesetzliche Vertretung ist über solche Zusatzabklärungen zu informieren.
+<sup>1</sup> Die Schlichtungsstelle lädt die betreuungsbedürftige Person, die anerkannte soziale Einrichtung und allenfalls weitere Betroffene zur Verhandlung vor. Die Verhandlung ist nicht öffentlich.
 
-§ 33
-Meldung von Aus- und Übertritten
-Die anerkannten sozialen Einrichtungen melden der Dienststelle Soziales und Gesellschaft innert Monatsfrist die Austritte sowie die Übertritte innerhalb derselben Einrichtung auf dem offiziellen Formular.
+<sup>2</sup> Die Vorgeladenen haben persönlich zur Verhandlung zu erscheinen, Verbeiständung ist zulässig. Die Schlichtungsstelle kann eine Vertretung zulassen, wenn wichtige Gründe vorliegen.
 
-13
+<sup>3</sup> Die Schlichtungsstelle stellt den Sachverhalt fest. Sie würdigt allenfalls eingereichte Urkunden und kann insbesondere Amtsberichte und Beweisauskünfte einholen wie auch einen Augenschein durchführen.
 
-Fassung gemäss Änderung vom 15. Dezember 2009, in Kraft seit dem 1. Januar 2010 (G 2009 468).
+<sup>4</sup> Über die Verhandlung wird ein Protokoll geführt. Das Protokoll enthält \*
 
-12
+- a. das Datum der Anrufung der Schlichtungsstelle sowie Ort und Zeit der Verhandlung,
+- b. die Zusammensetzung der Schlichtungsstelle,
+- c. die Bezeichnung der Parteien und ihrer Vertretungen sowie die Namen der erschienenen Personen,
+- d. die Begehren der Parteien,
+- e. das Ergebnis der Schlichtungsverhandlung und eine allfällige Empfehlung der Schlichtungsstelle,
+- f. die Unterschriften der Parteien und der protokollführenden Person.
 
-Nr. 894b
+###### § 41 Abschluss des Verfahrens
 
-§ 33a14
+<sup>1</sup> Kommt keine Einigung zustande, hält die Schlichtungsstelle das Nichtzustandekommen einer Einigung im Protokoll fest. Allfällige Rechtsmittelfristen beginnen mit der Zustellung des Protokolls neu zu laufen.
 
-Freie Plätze
-Die anerkannten sozialen Einrichtungen melden der Dienststelle Soziales und Gesellschaft periodisch die Zahl der anerkannten Plätze, die nicht belegt sind.
-1
+<sup>2</sup> Bleiben die Vorgeladenen, welche die Schlichtungsstelle angerufen haben, der Schlichtungsverhandlung ohne genügende Entschuldigung fern, gilt das Begehren um Durchführung des Schlichtungsverfahrens als zurückgezogen.
 
-2
+###### § 42 Kosten
 
-Die Dienststelle Soziales und Gesellschaft kann eine Liste aller nicht belegten Plätze
-und eine Liste über die an einer Aufnahme interessierten betreuungsbedürftigen Personen führen. Sie kann Aufnahmen vermitteln oder anordnen.
+<sup>1</sup> Das Verfahren vor der Schlichtungsstelle ist kostenlos. Parteikosten werden nicht vergütet.
 
-VIII. Beiträge an die anerkannten sozialen
-Einrichtungen
-§ 34
-Höhe der Beiträge
-Die Höhe des Kostgeldes, des Selbstbehaltes der Gemeinde und der Kostenbeteiligung
-der erwachsenen Personen mit Behinderungen richtet sich nach dem Beschluss über die
-Beitragsansätze in sozialen Einrichtungen gemäss § 2 des Gesetzes über soziale Einrichtungen (Beitragsbeschluss) vom 11. Dezember 200715.
-§ 35
-Unrechtmässig bezogene Beiträge
-Der Träger der anerkannten sozialen Einrichtung hat unrechtmässig bezogene Kostgelder, Selbstbehalte der Gemeinden und Kostenbeteiligungen von erwachsenen Personen
-mit Behinderungen zurückzuerstatten.
+###### § 43 Entschädigung der Schlichtungsstelle
 
-IX. Schlichtungsstelle
-§ 36
+<sup>1</sup> Die Entschädigung der Mitglieder der Schlichtungsstelle richtet sich nach Anhang 3 der Besoldungsverordnung für das Staatspersonal.
 
-Zuständigkeit
-Die Schlichtungsstelle kann bei Streitigkeiten aus einem Betreuungsverhältnis von
-betreuungsbedürftigen Personen und von anerkannten sozialen Einrichtungen angerufen
-werden.
+<sup>2</sup> Die Kosten der Schlichtungsstelle werden nach § 28 Absatz 1c des Gesetzes von Kanton und Gemeinden gemeinsam je hälftig getragen.
 
-§ 37
+# 10 Schlussbestimmungen
 
-Aufgaben
-Die Schlichtungsstelle berät sowohl betreuungsbedürftige Personen als auch anerkannte
-soziale Einrichtungen. Sie versucht, eine Einigung herbeizuführen.
+###### § 44 Aufhebung der Verordnung zum Heimfinanzierungsgesetz
 
-14
-15
+<sup>1</sup> Die Verordnung zum Heimfinanzierungsgesetz vom 19. Dezember 1989[^10] wird aufgehoben.
 
-Eingefügt durch Änderung vom 15. Dezember 2009, in Kraft seit dem 1. Januar 2010 (G 2009 468).
-G 2007 558 (SRL Nr. 894c)
+###### § 45 Inkrafttreten
 
-Nr. 894b
+<sup>1</sup> Die Verordnung tritt am 1. Januar 2008 in Kraft. Sie ist zu veröffentlichen.
 
-13
+G 2007 544
 
-§ 38
+# Änderungstabelle - nach Paragraf
 
-Zusammensetzung, Wahl und Verfahrensleitung
-Der Regierungsrat wählt den Präsidenten oder die Präsidentin und auf Vorschlag der
-anerkannten sozialen Einrichtungen und von Betroffenenverbänden und -organisationen
-sechs Mitglieder der Schlichtungsstelle. Je drei Mitglieder nehmen die Interessen
-betreuungsbedürftiger Personen und der sozialen Einrichtungen wahr. Die Amtsdauer
-beträgt vier Jahre.
-1
+| Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| Erlass | 11.12.2007 | 01.01.2008 | Erstfassung | G 2007 544 |
+| Ingress | 15.12.2009 | 01.01.2010 | geändert | G 2009 468 |
+| § 14 Abs. 1 | 15.12.2009 | 01.01.2010 | geändert | G 2009 468 |
+| § 19 Abs. 1, a. | 09.12.2014 | 01.01.2015 | geändert | G 2014 421 |
+| § 28 | 15.12.2009 | 01.01.2010 | geändert | G 2009 468 |
+| § 29 | 15.12.2009 | 01.01.2010 | aufgehoben | G 2009 468 |
+| § 31 Abs. 2 | 15.12.2009 | 01.01.2010 | geändert | G 2009 468 |
+| § 33a | 15.12.2009 | 01.01.2010 | eingefügt | G 2009 468 |
+| § 40 Abs. 4 | 14.12.2010 | 01.01.2011 | geändert | G 2010 358 |
 
-2
+# Änderungstabelle - nach Beschlussdatum
 
-Die Schlichtungsstelle amtet in Dreierbesetzung, bestehend aus dem Präsidenten oder
-der Präsidentin und je einer Interessenvertretung der betreuungsbedürftigen Personen
-und der anerkannten sozialen Einrichtungen.
-3
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 11.12.2007 | 01.01.2008 | Erlass | Erstfassung | G 2007 544 |
+| 15.12.2009 | 01.01.2010 | Ingress | geändert | G 2009 468 |
+| 15.12.2009 | 01.01.2010 | § 14 Abs. 1 | geändert | G 2009 468 |
+| 15.12.2009 | 01.01.2010 | § 28 | geändert | G 2009 468 |
+| 15.12.2009 | 01.01.2010 | § 29 | aufgehoben | G 2009 468 |
+| 15.12.2009 | 01.01.2010 | § 31 Abs. 2 | geändert | G 2009 468 |
+| 15.12.2009 | 01.01.2010 | § 33a | eingefügt | G 2009 468 |
+| 14.12.2010 | 01.01.2011 | § 40 Abs. 4 | geändert | G 2010 358 |
+| 09.12.2014 | 01.01.2015 | § 19 Abs. 1, a. | geändert | G 2014 421 |
 
-Der Präsident oder die Präsidentin leitet das Verfahren.
-
-4
-
-Die Dienststelle Soziales und Gesellschaft führt das Sekretariat der Schlichtungsstelle
-und nimmt mit beratender Stimme an den Verhandlungen teil.
-
-§ 39
-1
-
-Einleitung des Verfahrens
-Das Schlichtungsverfahren ist freiwillig.
-
-2
-
-Das Gesuch um Durchführung eines Schlichtungsverfahrens ist schriftlich und begründet beim Sekretariat der Schlichtungsstelle einzureichen. Gleichzeitig muss glaubhaft
-gemacht werden, dass im Gespräch zwischen der betreuungsbedürftigen Person und der
-anerkannten sozialen Einrichtung keine Einigung erzielt werden konnte, und bestätigt
-werden, dass die jeweilige Gegenpartei über die Streitigkeit informiert ist.
-3
-
-Die Schlichtungsstelle muss vor Ablauf einer allfälligen Beschwerdefrist oder vor Einreichung einer Klage angerufen werden.
-
-§ 40
-
-Verhandlung
-Die Schlichtungsstelle lädt die betreuungsbedürftige Person, die anerkannte soziale
-Einrichtung und allenfalls weitere Betroffene zur Verhandlung vor. Die Verhandlung ist
-nicht öffentlich.
-1
-
-2
-
-Die Vorgeladenen haben persönlich zur Verhandlung zu erscheinen, Verbeiständung
-ist zulässig. Die Schlichtungsstelle kann eine Vertretung zulassen, wenn wichtige Gründe vorliegen.
-3
-Die Schlichtungsstelle stellt den Sachverhalt fest. Sie würdigt allenfalls eingereichte
-Urkunden und kann insbesondere Amtsberichte und Beweisauskünfte einholen wie auch
-einen Augenschein durchführen.
-
-14
-
-Nr. 894b
-
-4
-Über die Verhandlung wird ein Protokoll geführt. Das Protokoll enthält
-a. das Datum der Anrufung der Schlichtungsstelle sowie Ort und Zeit der Verhandlung,
-b. die Zusammensetzung der Schlichtungsstelle,
-c. die Bezeichnung der Parteien und ihrer Vertretungen sowie die Namen der erschienenen Personen,
-d. die Begehren der Parteien,
-e. das Ergebnis der Schlichtungsverhandlung und eine allfällige Empfehlung der
-Schlichtungsstelle,
-f. die Unterschriften der Parteien und der protokollführenden Person. 16
-
-§ 41
-
-Abschluss des Verfahrens
-Kommt keine Einigung zustande, hält die Schlichtungsstelle das Nichtzustandekommen einer Einigung im Protokoll fest. Allfällige Rechtsmittelfristen beginnen mit der
-Zustellung des Protokolls neu zu laufen.
-1
-
-2
-
-Bleiben die Vorgeladenen, welche die Schlichtungsstelle angerufen haben, der Schlichtungsverhandlung ohne genügende Entschuldigung fern, gilt das Begehren um Durchführung des Schlichtungsverfahrens als zurückgezogen.
-
-§ 42
-Kosten
-Das Verfahren vor der Schlichtungsstelle ist kostenlos. Parteikosten werden nicht vergütet.
-§ 43
-
-Entschädigung der Schlichtungsstelle
-Die Entschädigung der Mitglieder der Schlichtungsstelle richtet sich nach Anhang 3
-der Besoldungsverordnung für das Staatspersonal.
-1
-
-2
-
-Die Kosten der Schlichtungsstelle werden nach § 28 Absatz 1c des Gesetzes von Kanton und Gemeinden gemeinsam je hälftig getragen.
-
-X. Schlussbestimmungen
-§ 44
-Aufhebung der Verordnung zum Heimfinanzierungsgesetz
-Die Verordnung zum Heimfinanzierungsgesetz vom 19. Dezember 1989 17 wird aufgehoben.
-
-16
-17
-
-Fassung gemäss Änderung vom 14. Dezember 2010, in Kraft seit dem 1. Januar 2011 (G 2010 358).
-G 1990 267 (SRL Nr. 894c)
-
-Nr. 894b
-
-§ 45
-Inkrafttreten
-Die Verordnung tritt am 1. Januar 2008 in Kraft. Sie ist zu veröffentlichen.
-
-Luzern, 11. Dezember 2007
-Im Namen des Regierungsrates
-Schultheiss: Yvonne Schärli-Gerig
-Staatsschreiber: Viktor Baumeler
-
-15
+[^1]: SRL Nr. 894
+[^2]: SRL Nr. 896
+[^3]: SRL Nr. 52
+[^4]: SRL Nr. 73a. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
+[^5]: SRL Nr. 896. Auf diese Vereinbarung wird im Folgenden nicht mehr hingewiesen.
+[^6]: SRL Nr. 894. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^7]: SRL Nr. 601
+[^8]: SR 832.10
+[^9]: SRL Nr. 894c
+[^10]: G 1990 267 (SRL Nr. 894c)
