@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "331.16"
 title: "Verordnung zur Quellensteuer"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/9900/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/9904/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2744"
 format: "pdf"
 ---
@@ -15,11 +15,11 @@ format: "pdf"
 
 Verordnung
 zur Quellensteuer
-Vom 6. September 1994 (Stand 1. Januar 2014)
+Vom 6. September 1994 (Stand 1. Januar 2015)
 
-Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf die §§ 68a-s
-des Gesetzes vom 7. Februar 19741) über die Staats- und Gemeindesteuern
-(Steuergesetz), beschliesst: *
+Der Regierungsrat des Kantons Basel-Landschaft,
+gestützt auf die §§ 68a-s des Gesetzes vom 7. Februar 19741) über die Staatsund Gemeindesteuern (Steuergesetz), *
+beschliesst:
 
 1 Natürliche Personen mit steuerrechtlichem Wohnsitz oder Aufenthalt
 in der Schweiz
@@ -47,7 +47,6 @@ Tarifcode E: für Personen, die im vereinfachten Abrechnungsverfahren
 6.
 Tarifcode F: für doppelverdienende Grenzgängerinnen und Grenzgänger,
 die in einer italienischen Grenzgemeinde leben und deren Ehegatte ausserhalb der Schweiz erwerbstätig ist;
-
 1) GS 25.427, SGS 331
 
 * Änderungstabellen am Schluss des Erlasses
@@ -259,7 +258,8 @@ insgesamt aber nicht mehr als 7.1%.
 2
 Die erhobene Quellensteuer wird zinslos zurückerstattet, wenn die Empfängerin oder der Empfänger der Kapitalleistung:
 a.
-innerhalb von drei Jahren seit deren Fälligkeit einen entsprechenden Antrag stellt und
+innerhalb von 3 Jahren seit deren Fälligkeit einen entsprechenden Antrag
+stellt und
 b.
 dem Antrag eine Bestätigung der zuständigen Steuerbehörde des anspruchsberechtigten Vertragsstaates beilegt, wonach diese von der Kapitalleistung Kenntnis hat.
 § 12
@@ -290,7 +290,7 @@ d.
 Bezugsprovision
 1
 Der Schuldner der steuerbaren Leistung erhält für seine Mitwirkung bei der
-Steuererhebung eine Entschädigung von 3% des abgezogenen Steuerbetrages.
+Steuererhebung eine Entschädigung von 2% des abgezogenen Steuerbetrages. *
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -600,6 +600,16 @@ totalrevidiert
 
 GS 38.341
 
+19.08.2014
+
+01.01.2015
+
+§ 14 Abs. 1
+
+geändert
+
+GS 2014.085
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 31.699
@@ -808,6 +818,16 @@ GS 36.790
 totalrevidiert
 
 GS 37.719
+
+§ 14 Abs. 1
+
+19.08.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.085
 
 § 14a
 
