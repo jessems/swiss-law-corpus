@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "637.20"
 title: "Loi concernant la répartition de la part du canton au produit de l'impôt fédéral direct"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/57473/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/57474/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10880"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ de l'impôt fédéral direct (LRIFD)
 
 Etat au
 er
-1 janvier 2014
+1 janvier 2015
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 10 mai 1995,
@@ -28,14 +28,14 @@ décrète:
 
 Article premier1) Le produit brut de la part du canton à l'impôt fédéral direct
 est réparti chaque année comme suit:
-a) 94% à l'Etat;
-b) 4% au fonds d'aide aux communes;
-c) 2% au maximum au même fonds, pour financer la péréquation verticale des
-ressources en faveur des communes dans les limites de revenus garantis
-par la loi sur la péréquation financière intercommunale, le solde éventuel
-étant attribué à l'Etat.
-Art. 22)
-Art. 33)
+a) 96% à l'Etat;
+b) 4% au fonds d'aide aux communes pour financer les aides
+d'encouragement, les aides d'investissement et de fonctionnement et la
+péréquation verticale des ressources en faveur des communes dans les
+limites de revenus garantis par la loi sur la péréquation financière
+intercommunale (LPFI), du 2 février 20002);
+c) Abrogée.
+Art. 2 et Art. 33)
 Art. 4 L'article 2, lettre a, de la loi concernant la création et l'utilisation du
 fonds de compensation destiné à venir en aide aux communes dont la situation
 financière est difficile, du 20 mars 19514), est abrogé et remplacé par la
@@ -61,15 +61,15 @@ o
 
 FO 1995 N 51
 1)
+Teneur selon L du 6 novembre 2007 (FO 2007 N° 86) et L du 2 décembre 2013 (FO 2013 N°
 er
-Teneur selon L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 janvier 2006, L
-du 6 novembre 2007 (FO 2007 N° 86) et L du 2 décembre 2013 (FO 2013 N° 51) avec effet
 er
-au 1 janvier 2014
+51) avec effet au 1 janvier 2014 et L du 2 décembre 2014 (FO 2014 N° 51) avec effet au 1
+janvier 2015
 2)
-Abrogé par L du 20 juin 2000 (FO 2000 N° 49)
+RSN 171.16
 3)
-Abrogé par L du 20 juin 2000 (FO 2000 N° 49)
+Abrogés par L du 20 juin 2000 (FO 2000 N° 49)
 4)
 RSN 172.41
 5)
