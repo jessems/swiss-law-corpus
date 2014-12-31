@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1978/2081_2081_2081"
 title: "Verordnung vom 11. Dezember 1978 über die Bekanntgabe von Preisen (Preisbekanntgabeverordnung, PBV)"
 short: "PBV"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/2081_2081_2081/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1978-2081_2081_2081-20130101-de-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/2081_2081_2081/20150101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1978-2081_2081_2081-20150101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 942.211
 
 (Preisbekanntgabeverordnung, PBV)1
-vom 11. Dezember 1978 (Stand am 1. Januar 2013)
+vom 11. Dezember 1978 (Stand am 1. Januar 2015)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 16, 16a, 17 und 20 des Bundesgesetzes
@@ -386,7 +386,8 @@ u.32 Bestattungsinstitute;
 v.33 Notariatsdienstleistungen.
 2 Überwälzte öffentliche Abgaben, Urheberrechtsvergütungen sowie weitere nicht
 
-frei wählbare Zuschläge jeglicher Art müssen im Preis enthalten sein.34
+frei wählbare Zuschläge jeglicher Art müssen im Preis enthalten sein. Kurtaxen
+dürfen separat bekannt gegeben werden.34
 3 Bei Änderung des Mehrwertsteuersatzes muss innert drei Monaten nach deren
 
 Inkrafttreten die Preisanschrift angepasst werden. Die Konsumentinnen und Konsumenten sind während dieser Frist mit einem gut sichtbaren Hinweis darüber in
@@ -428,8 +429,8 @@ Eingefügt durch Ziff. I der V vom 12. Okt. 2011, in Kraft seit 1. April 2012
 (AS 2011 4959).
 Eingefügt durch Ziff. I der V vom 12. Okt. 2011, in Kraft seit 1. April 2012
 (AS 2011 4959).
-Fassung gemäss Ziff. I der V vom 12. Okt. 2011, in Kraft seit 1. April 2012
-(AS 2011 4959).
+Fassung gemäss Ziff. II der V vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 4161).
 Eingefügt durch Ziff. I der V vom 28. April 1999, in Kraft seit 1. Nov. 1999
 (AS 1999 1637).
 Eingefügt durch Ziff. I der V vom 28. April 1999 (AS 1999 1637). Aufgehoben durch
@@ -815,8 +816,7 @@ aller Art.
 7. Kapitel: Strafbestimmungen
 Art. 2164
 Widerhandlungen gegen diese Verordnung werden nach den Bestimmungen des
-Bundesgesetzes vom 19. Dezember 1986 gegen den unlauteren Wettbewerb und des
-Bundesgesetzes vom 9. Juni 1977 über das Messwesen bestraft.
+Bundesgesetzes vom 19. Dezember 1986 gegen den unlauteren Wettbewerb bestraft.
 
 8. Kapitel: Schlussbestimmungen
 Art. 22
@@ -840,7 +840,9 @@ Wirtschaft, Bildung und Forschung66 durch das Staatssekretariat für Wirtschaft
 
 von den Kantonen Informationen und Unterlagen einverlangen und Verstösse bei
 den zuständigen kantonalen Instanzen anzeigen.
+3 Das SECO kann mit den betroffenen Branchen und interessierten Organisationen
 
+Gespräche über die Preisbekanntgabe führen.
 63
 64
 65
@@ -850,8 +852,8 @@ den zuständigen kantonalen Instanzen anzeigen.
 
 Aufgehoben durch Ziff. I der V vom 23. Aug. 1995, mit Wirkung seit 1. Nov. 1995
 (AS 1995 4186).
-Fassung gemäss Ziff. I der V vom 14. Dez. 1987, in Kraft seit 1. März 1988
-(AS 1988 241).
+Fassung gemäss Ziff. II der V vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 4161).
 Fassung gemäss Ziff. I der V vom 12. Okt. 2011, in Kraft seit 1. April 2012
 (AS 2011 4959).
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
@@ -859,12 +861,9 @@ Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 ang
 
 Preisbekanntgabeverordnung
 
-942.211
-
-3 Das SECO kann mit den betroffenen Branchen und interessierten Organisationen
-
-Gespräche über die Preisbekanntgabe führen.
 Art. 24
+
+942.211
 
 Änderung bisherigen Rechts
 
