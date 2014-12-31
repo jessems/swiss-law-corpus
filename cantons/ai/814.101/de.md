@@ -3,397 +3,267 @@ jurisdiction: "AI"
 number: "814.101"
 title: "Standeskommissionsbeschluss über Abfallbewirtschaftung und Gebührenbezug"
 lang: "de"
-version: "2013-05-01"
-source: "https://www.lexfind.ch/tolv/2167/de"
+version: "2015-01-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/814.101/versions/1568/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/769"
-format: "pdf"
+format: "lexwork"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Mai 2013
-1
-
 814.101
 
-Standeskommissionsbeschluss
-über Abfallbewirtschaftung und Gebührenbezug
+Standeskommissionsbeschluss über Abfallbewirtschaftung und Gebührenbezug \*
+
 (StKB Abfall)
-vom 7. Januar 19971
+
+vom 07.01.1997 (Stand 01.01.2015)
 
 Die Standeskommission des Kantons Appenzell I. Rh.,
-gestützt auf Art. 11 Abs. 2 des Einführungsgesetzes zum Bundesgesetz über den
-Umweltschutz (EG USG) vom 25. April 1993,2
+
+gestützt auf Art. 11 Abs. 2 des Einführungsgesetzes zum Bundesgesetz über den Umweltschutz (EG USG) vom 25. April 1993,
+
 beschliesst:
-Art. 1
-1
 
-Der innere und der äussere Landesteil bilden je ein Entsorgungsgebiet.
+###### Art. 1 Entsorgungsgebiete
 
-2
+<sup>1</sup> Der innere und der äussere Landesteil bilden je ein Entsorgungsgebiet.
 
-Die Bedingungen und die Organisation für die Beseitigung der Abfälle können pro
-Entsorgungsgebiet verschieden sein, sofern die Unterschiede vertraglich bedingt
-sind.
+<sup>2</sup> Die Bedingungen und die Organisation für die Beseitigung der Abfälle können pro Entsorgungsgebiet verschieden sein, sofern die Unterschiede vertraglich bedingt sind.
 
-Entsorgungsgebiete
+###### Art. 2 \* Zuständigkeit
 
-Art. 23
-1
+<sup>1</sup> Als zuständiges Departement gemäss Art. 1 Abs. 2 EG USG wird das Bau- und Umweltdepartement bezeichnet.
 
-Als zuständiges Departement gemäss Art. 1 Abs. 2 EG USG wird das Bau- und
-Umweltdepartement bezeichnet.
+<sup>2</sup> Das Departement erlässt Weisungen und Richtlinien.
 
-Zuständigkeit
+###### Art. 3 \* Grundsatz
 
-2
+<sup>1</sup> Das Departement sorgt für eine hygienisch einwandfreie und umweltschonende Sammlung, Verwertung und Beseitigung insbesondere der Siedlungsabfälle.
 
-Das Departement erlässt Weisungen und Richtlinien.
-Art. 34
+###### Art. 4 Umschreibung der Siedlungsabfälle
 
-Das Departement sorgt für eine hygienisch einwandfreie und umweltschonende
-Sammlung, Verwertung und Beseitigung insbesondere der Siedlungsabfälle.
+<sup>1</sup> Hauskehricht: Die im Haushalt entstehenden Abfälle, inklusive brennbares Sperrgut, mit Ausnahme der separat zu sammelnden und kompostierbaren Abfälle. Abfälle aus Gewerbe, Industrie und Dienstleistungsbetrieben, die in der Zusammensetzung und Menge dem Hauskehricht entsprechen, werden diesen gleichgestellt. \*
 
-Grundsatz
+<sup>2</sup> Kompostierbare Abfälle: Organische Abfälle, die kompostiert und verwertet werden können.
 
-Art. 45
-1
+<sup>3</sup> Separat zu sammelnde Abfälle: Abfälle aus Haushalt, Gewerbe, Industrie und Dienstleistungsbetrieben, welche ganz oder teilweise der Verwertung zugeführt werden können. Diese werden jährlich verbindlich im Gebührentarif aufgeführt.
 
-Hauskehricht:
-Die im Haushalt entstehenden Abfälle, inklusive brennbares Sperrgut, mit Ausnahme der separat zu sammelnden und kompostierbaren Abfälle. Abfälle aus Gewerbe,
-Industrie und Dienstleistungsbetrieben, die in der Zusammensetzung und Menge
-dem Hauskehricht entsprechen, werden diesen gleichgestellt.
-1 Mit Revisionen vom 18. Dezember 2001, 16. August 2004 und 14. Mai 2013.
-2 Titel abgeändert durch StKB vom 16. August 2004.
-3 Neue Artikelnummer. Abgeändert (Abs. 1) durch StKB vom 16. August 2004.
-4 Neu eingefügt durch StKB vom 16. August 2004.
-5 Abgeändert (Abs. 4) durch StKB vom 16. August 2004. Abgeändert (Abs. 1 und 4) durch StKB vom
-14. Mai 2013 (Inkrafttreten: 1. Mai 2013).
+<sup>4</sup> Sonderabfälle und andere kontrollpflichtige Abfälle: Die in der bundesrätlichen Verordnung über den Verkehr mit Abfällen vom 22. Juni 2005 (VeVa) aufgeführten Abfälle. \*
 
-Umschreibung
-der Siedlungsabfälle
+###### Art. 5 Departementsaufgaben
 
-Gesetzessammlung Appenzell I. Rh. – Mai 2013
+<sup>1</sup> Neben dem Vollzug der Umweltschutzaufgaben ist das Departement insbesondere zuständig für:
 
-814.101
+- a) \* die Organisation von Sammlungen und Abfuhren zur umweltgerechten Entsorgung von nicht brennbaren Materialien;
+- b) die Förderung der dezentralen Kompostierung durch Information und Beratung;
+- c) die Errichtung von Sammelstellen für die Abgabe der separat zu sammelnden Wertstoffe sowie die Organisation von Separatsammlungen;
+- d) \* den Betrieb der zentralen Wertstoffsammelstelle (Ökohof);
+- e) die Organisation von Grüngutentsorgungen;
+- f) den Erlass von Abfallführern, in welchen alle notwendigen Informationen zur Abfallentsorgung und die von der Standeskommission beschlossenen Gebühren aufzunehmen sind. Die Abfallführer sind allen Haushaltungen zuzustellen.
 
-2
+###### Art. 6 Mitwirkung der Bezirke
 
-2
+<sup>1</sup> Die Bezirke übernehmen auf ihre Kosten die Wartung und den Unterhalt der auf ihrem Gebiet stationierten, dezentralen Wertstoffsammelstellen. \*
 
-Kompostierbare Abfälle:
-Organische Abfälle, die kompostiert und verwertet werden können.
-3
+<sup>2</sup> Sie unterstützen das Departement in der Erfüllung seiner Aufgaben und wählen hiezu einen Umweltschutzdelegierten, welcher dem Departement beratend zur Verfügung steht.
 
-Separat zu sammelnde Abfälle:
-Abfälle aus Haushalt, Gewerbe, Industrie und Dienstleistungsbetrieben, welche
-ganz oder teilweise der Verwertung zugeführt werden können. Diese werden jährlich verbindlich im Gebührentarif aufgeführt.
-4
+###### Art. 7 Pflichten der Privatpersonen und der Betriebe
 
-Sonderabfälle und andere kontrollpflichtige Abfälle:
-Die in der bundesrätlichen Verordnung über den Verkehr mit Abfällen vom 22. Juni
-2005 (VeVa) aufgeführten Abfälle.
-Art. 51
-Departementsaufgaben
+<sup>1</sup> Hauskehricht ist im inneren Landesteil gemäss den Vorschriften des Vereins A-Region (Abfallregion St.Gallen-Rorschach-Appenzell), im äusseren Landesteil gemäss den Vorschriften des Zweckverbands Kehrichtverwertung Rheintal (KVR) bereitzustellen und zu entsorgen. Betriebe mit ausserordentlichem Kehrichtanfall können von dieser Regelung ausgenommen werden. \*
 
-Neben dem Vollzug der Umweltschutzaufgaben ist das Departement insbesondere
-zuständig für:
-– die Organisation von Sammlungen und Abfuhren zur umweltgerechten Entsorgung von nicht brennbaren Materialien;
-– die Förderung der dezentralen Kompostierung durch Information und Beratung;
-– die Errichtung von Sammelstellen für die Abgabe der separat zu sammelnden
-Wertstoffe sowie die Organisation von Separatsammlungen;
-– den Betrieb der zentralen Wertstoffsammelstelle (Ökohof);
-– die Organisation von Grüngutentsorgungen;
-– den Erlass von Abfallführern, in welchen alle notwendigen Informationen zur
-Abfallentsorgung und die von der Standeskommission beschlossenen Gebühren aufzunehmen sind. Die Abfallführer sind allen Haushaltungen zuzustellen.
-Art. 62
+<sup>2</sup> Kompostierbare Abfälle sind nach Möglichkeit selbst zu kompostieren. Bei Mehrfamilienhäusern sind Kompostierplätze in angemessener Grösse zur Verfügung zu stellen.
 
-Mitwirkung der
-Bezirke
+<sup>3</sup> Die separat zu sammelnden Abfälle und Sonderabfälle müssen den entsprechenden Spezialabfuhren mitgegeben oder zu den dafür vorgesehenen Sammelstellen gebracht werden. Sie dürfen weder mit anderen Abfällen vermischt noch mit diesen zusammen entsorgt werden. Betriebe führen grössere Mengen dieser Abfälle selbst und auf eigene Kosten der Verwertung zu. Einzelheiten werden vom Departement festgelegt.
 
-1
+<sup>4</sup> Bauabfälle sind am Entstehungsort gemäss den Weisungen des Departementes zu sortieren und anschliessend einer stoff- und umweltgerechten Entsorgung zuzuführen.
 
-Die Bezirke übernehmen auf ihre Kosten die Wartung und den Unterhalt der auf
-ihrem Gebiet stationierten, dezentralen Wertstoffsammelstellen.
-2
+###### Art. 8 Bereitstellung der Abfälle
 
-Sie unterstützen das Departement in der Erfüllung seiner Aufgaben und wählen
-hiezu einen Umweltschutzdelegierten, welcher dem Departement beratend zur Verfügung steht.
+<sup>1</sup> In den Abfallführern werden die zulässigen bzw. zu verwendenden Abfallbehältnisse sowie deren Kennzeichnung vorgeschrieben. Defekte, überfüllte und nicht zugelassene Abfallbehältnisse werden nicht entsorgt.
 
-1 Abgeändert (Lemma 1) durch StKB vom 18. Dezember 2001 (Inkrafttreten: 1. Januar 2002). Eingefügt (Lemma 4) durch StKB vom 14. Mai 2013 (Inkrafttreten: 1. Mai 2013).
-2 Abgeändert (Abs. 1) durch StKB vom 14. Mai 2013 (Inkrafttreten: 1. Mai 2013).
+<sup>2</sup> Die Abfälle sind frühestens am Vorabend des Abfuhrtages bei der bewohnten oder genutzten Liegenschaft an einer für die Durchfahrt der Kehrichtfahrzeuge geeigneten Stelle bereitzustellen. Der Fussgänger- und Fahrverkehr darf nicht behindert werden. In den Wintermonaten ist besonders auf die Schneeräumung Rücksicht zu nehmen.
 
-Gesetzessammlung Appenzell I. Rh. – Mai 2013
-3
+<sup>3</sup> Für einzelne Überbauungen oder Gebiete können Standplätze für die Abfallbehältnisse bezeichnet werden.
 
-814.101
+<sup>4</sup> Für die vorschriftsgemässe Bereitstellung der Abfälle sind bei Wohnungen die Bewohner, bei Betrieben und Anlagen deren Betreiber[^1] verantwortlich.
 
-Art. 71
-1
+###### Art. 9 Einschränkungen bei der Kehrichtabfuhr
 
-Hauskehricht ist im inneren Landesteil gemäss den Vorschriften des Vereins ARegion (Abfallregion St.Gallen-Rorschach-Appenzell), im äusseren Landesteil gemäss den Vorschriften des Zweckverbands Kehrichtverwertung Rheintal (KVR) bereitzustellen und zu entsorgen. Betriebe mit ausserordentlichem Kehrichtanfall können von dieser Regelung ausgenommen werden.
+<sup>1</sup> Abfälle, die nicht unter den Begriff Siedlungsabfälle fallen, werden von der Kehrichtabfuhr nicht entsorgt.
 
-Pflichten der
-Privatpersonen
-und der Betriebe
+<sup>2</sup> Insbesondere dürfen der Kehrichtabfuhr nicht mitgegeben werden:
 
-2
+- a) Abbruch- und Aushubmaterial, Bauschutt, Erde, Steine, Schlamm;
+- b) Flüssigkeiten aller Art, feuergefährliche Stoffe;
+- c) Fäkalien, Konfiskate, Tierkadaver, Schlacht- und Metzgereiabfälle;
+- d) Schrott, Metalle, Industrieabfälle;
+- e) Chemikalien aller Art, explosive und radioaktive Stoffe, Gifte aller Art und gesundheitsgefährdende Materialien z.B. Batterien, Leuchtstoffröhren, Putz- und Reinigungsmittel, Insektizide, Schädlingsbekämpfungsmittel, Farben, Lacke, Lösungsmittel, Laugen, Holzkonservierungsprodukte;
+- f) Autowracks, Pneus.
 
-Kompostierbare Abfälle sind nach Möglichkeit selbst zu kompostieren. Bei Mehrfamilienhäusern sind Kompostierplätze in angemessener Grösse zur Verfügung zu
-stellen.
-3
+###### Art. 10 \* Spezialabfuhren
 
-Die separat zu sammelnden Abfälle und Sonderabfälle müssen den entsprechenden Spezialabfuhren mitgegeben oder zu den dafür vorgesehenen Sammelstellen
-gebracht werden. Sie dürfen weder mit anderen Abfällen vermischt noch mit diesen
-zusammen entsorgt werden. Betriebe führen grössere Mengen dieser Abfälle selbst
-und auf eigene Kosten der Verwertung zu. Einzelheiten werden vom Departement
-festgelegt.
-4
+<sup>1</sup> Die Einzelheiten für die periodischen Spezialabfuhren werden im Gebührentarif und im Abfallführer geregelt.
 
-Bauabfälle sind am Entstehungsort gemäss den Weisungen des Departementes
-zu sortieren und anschliessend einer stoff- und umweltgerechten Entsorgung zuzuführen.
-Art. 8
-1
+###### Art. 11 Ablagerungsverbot
 
-In den Abfallführern werden die zulässigen bzw. zu verwendenden Abfallbehältnisse sowie deren Kennzeichnung vorgeschrieben. Defekte, überfüllte und nicht zugelassene Abfallbehältnisse werden nicht entsorgt.
+<sup>1</sup> Es dürfen weder feste noch flüssige Abfälle abgelagert werden.
 
-Bereitstellung
-der Abfälle
+<sup>2</sup> In Abfallbehältern an öffentlichen Strassen und in öffentlichen Anlagen dürfen nur Kleinstmengen (keine Säcke, Taschen) von Abfällen deponiert werden, die der Zusammensetzung des Hauskehrichts entsprechen. \*
 
-2
+<sup>3</sup> Die Hundekotbehälter sind ausschliesslich für die Aufnahme von Hundekot-Sammelsäcken bestimmt. Die Hundehalter sind angehalten, den Hundekot aufzunehmen und richtig zu entsorgen.
 
-Die Abfälle sind frühestens am Vorabend des Abfuhrtages bei der bewohnten oder
-genutzten Liegenschaft an einer für die Durchfahrt der Kehrichtfahrzeuge geeigneten Stelle bereitzustellen. Der Fussgänger- und Fahrverkehr darf nicht behindert
-werden. In den Wintermonaten ist besonders auf die Schneeräumung Rücksicht zu
-nehmen.
-3
+<sup>4</sup> Das Bereitstellen von für die Kehricht- oder Spezialabfuhr bestimmten Abfällen bei den Wertstoffsammelstellen ist verboten. \*
 
-Für einzelne Überbauungen oder Gebiete können Standplätze für die Abfallbehältnisse bezeichnet werden.
-4
+###### Art. 12 Gebühren, Grundsätze
 
-Für die vorschriftsgemässe Bereitstellung der Abfälle sind bei Wohnungen die Bewohner, bei Betrieben und Anlagen deren Betreiber* verantwortlich.
-Art. 9
-1
+<sup>1</sup> Es werden pro Landesteil Grundgebühren und mengenabhängige Gebühren erhoben.
 
-Abfälle, die nicht unter den Begriff Siedlungsabfälle fallen, werden von der Kehrichtabfuhr nicht entsorgt.
+<sup>2</sup> Die Grundgebühr beträgt Fr. 20.-- bis Fr. 100.-- je überbaute Liegenschaft zuzüglich Fr. 20.-- bis Fr. 100.-- je weitere Miet- oder Eigentumswohnung bzw. weiteren Gewerbe- oder Industriebetrieb. \*
 
-1 Abgeändert (Abs. 1) durch StKB vom 18. Dezember 2001 (Inkrafttreten: 1. Januar 2002) und 14. Mai
-2013 (Inkrafttreten: 1. Mai 2013).
-* Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
+<sup>3</sup> Von der Grundgebühr befreit sind Liegenschaften, die einzig überbaut sind mit Bauten und Anlagen, die nicht für Wohn- und Gewerbezwecke errichtet worden sind und weder bewohnt noch gewerblich genutzt werden und bei denen erfahrungsgemäss kein Abfall anfällt. Ebenfalls von der Grundgebühr befreit sind Liegenschaften, die einzig überbaut sind mit rein technisch genutzten Bauten (wie Trafohäuschen), mit nicht bewohnbaren, der Land- oder Forstwirtschaft dienenden Gebäulichkeiten (wie Waldhütten, Weidstadel, Streueschopfen) oder mit landwirtschaftlich genutzten Alphütten im Alpgebiet gemäss Alpgesetzgebung (Sömmerungsgebietszone). \*
 
-Einschränkungen bei der Kehrichtabfuhr
+<sup>4</sup> Campingplätze sind den Miet- oder Eigentumswohnungen gleichgestellt. \*
 
-Gesetzessammlung Appenzell I. Rh. – Mai 2013
+<sup>5</sup> Für die Bezahlung der Grundgebühr haftet der Grundeigentümer im Zeitpunkt der Rechnungsstellung, die in der Regel in der ersten Jahreshälfte erfolgt. Bei in Stockwerkeigentumsanteile aufgeteilten Liegenschaften haftet die Stockwerkeigentümergemeinschaft für die Bezahlung der gesamten Grundgebühr. \*
 
-814.101
+###### Art. 12a \* Ausnahmen
 
-4
+<sup>1</sup> Das Departement kann für grenznahe Gebiete die Abfallbewirtschaftung abweichend regeln und insbesondere mit ausserkantonalen Entsorgern Verträge abschliessen. Die Gebühren für diese Gebiete können abweichend von diesem Standeskommissionsbeschluss geregelt werden.
 
-2
+###### Art. 13 Gebühren, Festlegung
 
-Insbesondere dürfen der Kehrichtabfuhr nicht mitgegeben werden:
-– Abbruch- und Aushubmaterial, Bauschutt, Erde, Steine, Schlamm;
-– Flüssigkeiten aller Art, feuergefährliche Stoffe;
-– Fäkalien, Konfiskate, Tierkadaver, Schlacht- und Metzgereiabfälle;
-– Schrott, Metalle, Industrieabfälle;
-– Chemikalien aller Art, explosive und radioaktive Stoffe, Gifte aller Art und gesundheitsgefährdende Materialien z.B. Batterien, Leuchtstoffröhren, Putz- und
-Reinigungsmittel, Insektizide, Schädlingsbekämpfungsmittel, Farben, Lacke,
-Lösungsmittel, Laugen, Holzkonservierungsprodukte;
-– Autowracks, Pneus.
-Art. 101
-Spezialabfuhren
+<sup>1</sup> Die Gebühren richten sich nach dem Anhang. \*
 
-Die Einzelheiten für die periodischen Spezialabfuhren werden im Gebührentarif und
-im Abfallführer geregelt.
-Art. 112
+<sup>2</sup> Defizite sind auf das folgende Rechnungsjahr zu übertragen und Überschüsse zweckgebunden zu fondieren.
 
-Ablagerungsverbot
+###### Art. 14 Zahlungsfrist
 
-1
+<sup>1</sup> Gebührenrechnungen werden innert 30 Tagen zur Zahlung fällig. Diese Zahlungsfrist gilt auch dann, wenn ein Rechtsmittel eingereicht worden ist. \*
 
-Es dürfen weder feste noch flüssige Abfälle abgelagert werden.
+<sup>2</sup> … \*
 
-2
+###### Art. 15 Kontrolle
 
-In Abfallbehältern an öffentlichen Strassen und in öffentlichen Anlagen dürfen nur
-Kleinstmengen (keine Säcke, Taschen) von Abfällen deponiert werden, die der Zusammensetzung des Hauskehrichts entsprechen.
-3
+<sup>1</sup> Bereitgestellte Abfälle, die nicht den Vorschriften entsprechen oder dies vermuten lassen, können zur Feststellung der fehlbaren Personen untersucht werden.
 
-Die Hundekotbehälter sind ausschliesslich für die Aufnahme von HundekotSammelsäcken bestimmt. Die Hundehalter sind angehalten, den Hundekot aufzunehmen und richtig zu entsorgen.
-4
+<sup>2</sup> Die Fehlbaren tragen die Kontroll-, Untersuchungs- und Entsorgungskosten.
 
-Das Bereitstellen von für die Kehricht- oder Spezialabfuhr bestimmten Abfällen bei
-den Wertstoffsammelstellen ist verboten.
-Art. 123
-Gebühren,
-Grundsätze
+###### Art. 16 \* Inkrafttreten
 
-1
+<sup>1</sup> Dieser Beschluss tritt nach Annahme durch die Standeskommission rückwirkend auf den 1. Januar 1997 in Kraft.
 
-Es werden pro Landesteil Grundgebühren und mengenabhängige Gebühren erhoben.
-2
+# A1. Anhang 1: Gebührentarif (inkl. 8% MWSt.)
 
-Die Grundgebühr beträgt Fr. 20.— bis Fr. 100.— je überbaute Liegenschaft zuzüglich Fr. 20.— bis Fr. 100.— je weitere Miet- oder Eigentumswohnung bzw. weiteren
-Gewerbe- oder Industriebetrieb.
+## A1.1. Grundgebühren
 
-1 Abgeändert durch StKB vom 18. Dezember 2001 (Inkrafttreten: 1. Januar 2002) und 14. Mai 2013
-(Inkrafttreten: 1. Mai 2013).
-2 Abgeändert (Abs. 2) durch StKB vom 18. Dezember 2001 (Inkrafttreten: 1. Januar 2002). Abgeändert (Abs. 4) durch StKB vom 14. Mai 2013 (Inkrafttreten: 1. Mai 2013).
-3 Angefügt (Abs. 5) durch StKB vom 18. Dezember 2001 (Inkrafttreten: 1. Januar 2002). Abgeändert
-(Abs. 2 bis 5) durch StKB vom 14. Mai 2013 (Inkrafttreten: 1. Mai 2013).
+###### Art. A1-1 \*
 
-Gesetzessammlung Appenzell I. Rh. – Mai 2013
-5
+<sup>1</sup> Die Grundgebühr pro überbaute Liegenschaft beträgt Fr. 51.--. Pro weitere Miet- oder Eigentumswohnung und pro weiterem Gewerbe- oder Industriebetrieb wird ein Gebührenzuschlag von Fr. 33.-- erhoben.
 
-814.101
+## A1.2. Mengenabhängige Gebühren
 
-3
+###### Art. A1-2 \* Sonderabfälle und andere kontrollpflichtige Abfälle aus Haushalten
 
-Von der Grundgebühr befreit sind Liegenschaften, die einzig überbaut sind mit
-Bauten und Anlagen, die nicht für Wohn- und Gewerbezwecke errichtet worden sind
-und weder bewohnt noch gewerblich genutzt werden und bei denen erfahrungsgemäss kein Abfall anfällt. Ebenfalls von der Grundgebühr befreit sind Liegenschaften, die einzig überbaut sind mit rein technisch genutzten Bauten (wie Trafohäuschen), mit nicht bewohnbaren, der Land- oder Forstwirtschaft dienenden
-Gebäulichkeiten (wie Waldhütten, Weidstadel, Streueschopfen) oder mit landwirtschaftlich genutzten Alphütten im Alpgebiet gemäss Alpgesetzgebung (Sömmerungsgebietszone).
-4
+<sup>1</sup> Pro Jahr und Haushalt können, mit Ausnahme von Bauschutt, bis 25 kg Sonderabfälle und andere kontrollpflichtige Abfälle inklusive Gebinde gratis abgegeben werden. Fallen inklusive Gebinde mehr als 25 kg Sonderabfälle und andere kontrollpflichtige Abfälle pro Jahr und Haushalt an, ist pro zusätzliches Kilogramm eine Entsorgungsgebühr von Fr. 3.70 zu entrichten.
 
-Campingplätze sind den Miet- oder Eigentumswohnungen gleichgestellt.
+<sup>2</sup> Bauschutt bis 0.5 m³ pro Jahr und Haushalt kann gratis abgegeben werden. Darüber hinaus ist pro zusätzlichem Kubikmeter eine Entsorgungsgebühr von Fr. 100.-- zu entrichten. \*
 
-5
+###### Art. A1-3 \* Sonderabfälle und andere kontrollpflichtige Abfälle aus Gewerbe-, Industrie- und Dienstleistungsbetrieben
 
-Für die Bezahlung der Grundgebühr haftet der Grundeigentümer im Zeitpunkt der
-Rechnungsstellung, die in der Regel in der ersten Jahreshälfte erfolgt. Bei in
-Stockwerkeigentumsanteile aufgeteilten Liegenschaften haftet die Stockwerkeigentümergemeinschaft für die Bezahlung der gesamten Grundgebühr.
-Art. 12a1
-Das Departement kann für grenznahe Gebiete die Abfallbewirtschaftung abweichend regeln und insbesondere mit ausserkantonalen Entsorgern Verträge abschliessen. Die Gebühren für diese Gebiete können abweichend von diesem Standeskommissionsbeschluss geregelt werden.
+<sup>1</sup> Bei der Abgabe von Sonderabfällen und anderen kontrollpflichtigen Abfällen aus Gewerbe-, Industrie- und Dienstleistungsbetrieben ist, mit Ausnahme von Ölen, pro Kilogramm eine Entsorgungsgebühr von Fr. 3.70 zu entrichten.
 
-Ausnahmen
+<sup>2</sup> Bei der Abgabe von gebrauchten Mineralölen (Motoren- und Getriebeöle) ist pro Kilogramm eine Gebühr von Fr. 0.45 und pro 200-Liter-Fass Fr. 70.-- zu entrichten.
 
-Art. 13
-1
+<sup>3</sup> Bei der Abgabe von Altspeiseölen (Öle und Fette tierischer und pflanzlicher Herkunft) ist pro Kilogramm eine Entsorgungsgebühr von Fr. 0.35 zu entrichten.
 
-Die Gebühren werden jährlich aufgrund der budgetierten Ausgaben durch die
-Standeskommission festgelegt und im Anhang zu diesem Beschluss festgehalten.
+<sup>4</sup> Bei der Abgabe von Benzin, Diesel oder Heizölen ist pro Kilogramm eine Entsorgungsgebühr von Fr. 2.-- zu entrichten.
 
-Gebühren, Festlegung
+###### Art. A1-4 \* Hauskehricht und kompostierbare Abfälle
 
-2
+<sup>1</sup> Die Gebühren für die Entsorgung von Hauskehricht (gemischte brennbare Abfälle wie Kehricht und Sperrgut) richten sich im inneren Landesteil nach dem Gebührentarif des Vereins A-Region (Abfallregion St.Gallen-Rorschach-Appenzell), im äusseren Landesteil nach dem Gebührentarif des Zweckverbands Kehrichtverwertung Rheintal (KVR).
 
-Defizite sind auf das folgende Rechnungsjahr zu übertragen und Überschüsse
-zweckgebunden zu fondieren.
-Art. 142
-Gebührenrechnungen werden innert 30 Tagen zur Zahlung fällig. Diese Zahlungsfrist gilt auch dann, wenn ein Rechtsmittel eingereicht worden ist.
+<sup>2</sup> Kompostierbare Abfälle können im inneren Landesteil in Säcken oder zu Bündeln gebunden an den Grüngutsammeltagen zur Abholung bereitgestellt oder während den Öffnungszeiten in der zentralen Wertstoffsammelstelle abgeben werden. Es gilt:
 
-Zahlungsfrist
+- a) Säcke oder Gebinde mit einem Volumen von 35 Litern sind mit einer Gebührenmarke im Wert von Fr. 1.60 zu versehen;
+- b) Säcke oder Gebinde mit einem Volumen von 60 Litern oder Bündel mit einer Grösse von weniger als 100 cm x 50 cm x 50 cm sind mit zwei Gebührenmarken im Wert von Fr. 3.20 zu versehen;
+- c) Säcke oder Gebinde mit einem Volumen von 110 Litern sind mit drei Gebührenmarken im Wert von Fr. 4.80 zu versehen;
+- d) Bündel mit Massen von mehr als 100 cm x 50 cm x 50 cm sind mit vier Gebührenmarken im Wert von Fr. 6.40 zu versehen; sie dürfen maximal ein Gewicht von 25 Kilogramm aufweisen.
 
-Art. 15
-1
+<sup>3</sup> Im äusseren Landesteil sind kompostierbare Abfälle direkt beim Kompostplatz Rosenbergsau in Au abzugeben. Die Entsorgungsgebühren richten sich nach dem Gebührentarif des Zweckverbands Kehrichtverwertung Rheintal (KVR).
 
-Bereitgestellte Abfälle, die nicht den Vorschriften entsprechen oder dies vermuten
-lassen, können zur Feststellung der fehlbaren Personen untersucht werden.
-2
+cGS -
 
-Die Fehlbaren tragen die Kontroll-, Untersuchungs- und Entsorgungskosten.
+# Änderungstabelle – Nach Beschluss
 
-1 Eingefügt durch StKB vom 14. Mai 2013 (Inkrafttreten: 1. Mai 2013).
-2 Abgeändert (Abs. 2) durch StKB vom 18. Dezember 2001 (Inkrafttreten: 1. Januar 2002). Abgeändert (Abs. 1) und aufgehoben (Abs. 2) durch StKB vom 16. August 2004.
+| Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| 07.01.1997 | 01.01.1997 | Erlass | Erstfassung | - |
+| 18.12.2001 | 01.01.2002 | Art. 5 Abs. 1, a) | geändert | - |
+| 18.12.2001 | 01.01.2002 | Art. 7 Abs. 1 | geändert | - |
+| 18.12.2001 | 01.01.2002 | Art. 10 | geändert | - |
+| 18.12.2001 | 01.01.2002 | Art. 11 Abs. 2 | geändert | - |
+| 18.12.2001 | 01.01.2002 | Art. 12 Abs. 5 | eingefügt | - |
+| 18.12.2001 | 01.01.2002 | Art. 14 Abs. 2 | geändert | - |
+| 16.08.2004 | 16.08.2004 | Erlasstitel | geändert | - |
+| 16.08.2004 | 16.08.2004 | Art. 2 | geändert | - |
+| 16.08.2004 | 16.08.2004 | Art. 3 | eingefügt | - |
+| 16.08.2004 | 16.08.2004 | Art. 4 Abs. 4 | geändert | - |
+| 16.08.2004 | 16.08.2004 | Art. 14 Abs. 1 | geändert | - |
+| 16.08.2004 | 16.08.2004 | Art. 14 Abs. 2 | aufgehoben | - |
+| 16.08.2004 | 16.08.2004 | Art. 16 | geändert | - |
+| 14.05.2013 | 01.05.2013 | Art. 4 Abs. 1 | geändert | - |
+| 14.05.2013 | 01.05.2013 | Art. 4 Abs. 4 | geändert | - |
+| 14.05.2013 | 01.05.2013 | Art. 5 Abs. 1, d) | eingefügt | - |
+| 14.05.2013 | 01.05.2013 | Art. 6 Abs. 1 | geändert | - |
+| 14.05.2013 | 01.05.2013 | Art. 7 Abs. 1 | geändert | - |
+| 14.05.2013 | 01.05.2013 | Art. 10 | geändert | - |
+| 14.05.2013 | 01.05.2013 | Art. 11 Abs. 4 | geändert | - |
+| 14.05.2013 | 01.05.2013 | Art. 12 Abs. 2 | geändert | - |
+| 14.05.2013 | 01.05.2013 | Art. 12 Abs. 3 | geändert | - |
+| 14.05.2013 | 01.05.2013 | Art. 12 Abs. 4 | geändert | - |
+| 14.05.2013 | 01.05.2013 | Art. 12 Abs. 5 | geändert | - |
+| 14.05.2013 | 01.05.2013 | Art. 12a | eingefügt | - |
+| 14.05.2013 | 01.01.2013 | Art. A1-1 | geändert | - |
+| 14.05.2013 | 01.01.2013 | Art. A1-2 | geändert | - |
+| 14.05.2013 | 01.01.2013 | Art. A1-3 | geändert | - |
+| 14.05.2013 | 01.01.2013 | Art. A1-4 | geändert | - |
+| 22.04.2014 | 01.01.2015 | Art. 13 Abs. 1 | geändert | - |
+| 22.04.2014 | 01.01.2015 | Art. A1-2 Abs. 2 | geändert | - |
 
-Kontrolle
+# Änderungstabelle – Nach Artikel
 
-Gesetzessammlung Appenzell I. Rh. – Mai 2013
+| Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| Erlass | 07.01.1997 | 01.01.1997 | Erstfassung | - |
+| Erlasstitel | 16.08.2004 | 16.08.2004 | geändert | - |
+| Art. 2 | 16.08.2004 | 16.08.2004 | geändert | - |
+| Art. 3 | 16.08.2004 | 16.08.2004 | eingefügt | - |
+| Art. 4 Abs. 1 | 14.05.2013 | 01.05.2013 | geändert | - |
+| Art. 4 Abs. 4 | 16.08.2004 | 16.08.2004 | geändert | - |
+| Art. 4 Abs. 4 | 14.05.2013 | 01.05.2013 | geändert | - |
+| Art. 5 Abs. 1, a) | 18.12.2001 | 01.01.2002 | geändert | - |
+| Art. 5 Abs. 1, d) | 14.05.2013 | 01.05.2013 | eingefügt | - |
+| Art. 6 Abs. 1 | 14.05.2013 | 01.05.2013 | geändert | - |
+| Art. 7 Abs. 1 | 18.12.2001 | 01.01.2002 | geändert | - |
+| Art. 7 Abs. 1 | 14.05.2013 | 01.05.2013 | geändert | - |
+| Art. 10 | 18.12.2001 | 01.01.2002 | geändert | - |
+| Art. 10 | 14.05.2013 | 01.05.2013 | geändert | - |
+| Art. 11 Abs. 2 | 18.12.2001 | 01.01.2002 | geändert | - |
+| Art. 11 Abs. 4 | 14.05.2013 | 01.05.2013 | geändert | - |
+| Art. 12 Abs. 2 | 14.05.2013 | 01.05.2013 | geändert | - |
+| Art. 12 Abs. 3 | 14.05.2013 | 01.05.2013 | geändert | - |
+| Art. 12 Abs. 4 | 14.05.2013 | 01.05.2013 | geändert | - |
+| Art. 12 Abs. 5 | 18.12.2001 | 01.01.2002 | eingefügt | - |
+| Art. 12 Abs. 5 | 14.05.2013 | 01.05.2013 | geändert | - |
+| Art. 12a | 14.05.2013 | 01.05.2013 | eingefügt | - |
+| Art. 13 Abs. 1 | 22.04.2014 | 01.01.2015 | geändert | - |
+| Art. 14 Abs. 1 | 16.08.2004 | 16.08.2004 | geändert | - |
+| Art. 14 Abs. 2 | 18.12.2001 | 01.01.2002 | geändert | - |
+| Art. 14 Abs. 2 | 16.08.2004 | 16.08.2004 | aufgehoben | - |
+| Art. 16 | 16.08.2004 | 16.08.2004 | geändert | - |
+| Art. A1-1 | 14.05.2013 | 01.01.2013 | geändert | - |
+| Art. A1-2 | 14.05.2013 | 01.01.2013 | geändert | - |
+| Art. A1-2 Abs. 2 | 22.04.2014 | 01.01.2015 | geändert | - |
+| Art. A1-3 | 14.05.2013 | 01.01.2013 | geändert | - |
+| Art. A1-4 | 14.05.2013 | 01.01.2013 | geändert | - |
 
-814.101
-
-6
-
-Art. 161
-Inkrafttreten
-
-Dieser Beschluss tritt nach Annahme durch die Standeskommission rückwirkend
-auf den 1. Januar 1997 in Kraft.
-
-1 Abgeändert durch StKB vom 16. August 2004.
-
-Gesetzessammlung Appenzell I. Rh. – Mai 2013
-7
-
-814.101
-
-Anhang1
-Gebührentarif
-(inkl. 8% MWSt)
-1
-
-Grundgebühren
-
-Die Grundgebühr pro überbaute Liegenschaft beträgt Fr. 51.--. Pro weitere Mietoder Eigentumswohnung und pro weiterem Gewerbe- oder Industriebetrieb wird ein
-Gebührenzuschlag von Fr. 33.-- erhoben.
-2
-
-Mengenabhängige Gebühren
-
-21
-
-Sonderabfälle und andere kontrollpflichtige Abfälle aus Haushalten
-
-1
-
-Pro Jahr und Haushalt können, mit Ausnahme von Bauschutt, bis 25 kg Sonderabfälle und andere kontrollpflichtige Abfälle inklusive Gebinde gratis abgegeben werden. Fallen inklusive Gebinde mehr als 25 kg Sonderabfälle und andere kontrollpflichtige Abfälle pro Jahr und Haushalt an, ist pro zusätzliches Kilogramm eine
-Entsorgungsgebühr von Fr. 3.70 zu entrichten.
-2
-
-Bauschutt bis 0.5 m3 pro Jahr und Haushalt kann im inneren Landesteil gratis abgegeben werden. Fallen mehr als 0.5 m3 pro Jahr und Haushalt an, ist pro zusätzlichem Kubikmeter eine Entsorgungsgebühr von Fr. 20.-- zu entrichten.
-22
-
-Sonderabfälle und andere kontrollpflichtige Abfälle aus Gewerbe-, Industrieund Dienstleistungsbetrieben
-
-1
-
-Bei der Abgabe von Sonderabfällen und anderen kontrollpflichtigen Abfällen aus
-Gewerbe-, Industrie- und Dienstleistungsbetrieben ist, mit Ausnahme von Ölen, pro
-Kilogramm eine Entsorgungsgebühr von Fr. 3.70 zu entrichten.
-2
-
-Bei der Abgabe von gebrauchten Mineralölen (Motoren- und Getriebeöle) ist pro
-Kilogramm eine Gebühr von Fr. 0.45 und pro 200-Liter-Fass Fr. 70.-- zu entrichten.
-3
-
-Bei der Abgabe von Altspeiseölen (Öle und Fette tierischer und pflanzlicher Herkunft) ist pro Kilogramm eine Entsorgungsgebühr von Fr. 0.35 zu entrichten.
-4
-
-Bei der Abgabe von Benzin, Diesel oder Heizölen ist pro Kilogramm eine Entsorgungsgebühr von Fr. 2.-- zu entrichten.
-
-1 Neue Fassung durch StKB vom 14. Mai 2013 (Inkrafttreten: 1. Mai 2013).
-
-Gesetzessammlung Appenzell I. Rh. – Mai 2013
-
-814.101
-
-23
-
-8
-
-Hauskehricht und kompostierbare Abfälle
-
-1
-
-Die Gebühren für die Entsorgung von Hauskehricht (gemischte brennbare Abfälle
-wie Kehricht und Sperrgut) richten sich im inneren Landesteil nach dem Gebührentarif des Vereins A-Region (Abfallregion St.Gallen-Rorschach-Appenzell), im äusseren Landesteil nach dem Gebührentarif des Zweckverbands Kehrichtverwertung
-Rheintal (KVR).
-2
-
-Kompostierbare Abfälle können im inneren Landesteil in Säcken oder zu Bündeln
-gebunden an den Grüngutsammeltagen zur Abholung bereitgestellt oder während
-den Öffnungszeiten in der zentralen Wertstoffsammelstelle abgeben werden. Es
-gilt:
--
-
--
-
-3
-
-Säcke oder Gebinde mit einem Volumen von 35 Litern sind mit einer Gebührenmarke im Wert von Fr. 1.60 zu versehen;
-Säcke oder Gebinde mit einem Volumen von 60 Litern oder Bündel mit einer
-Grösse von weniger als 100 cm x 50 cm x 50 cm sind mit zwei Gebührenmarken im Wert von Fr. 3.20 zu versehen;
-Säcke oder Gebinde mit einem Volumen von 110 Litern sind mit drei Gebührenmarken im Wert von Fr. 4.80 zu versehen;
-Bündel mit Massen von mehr als 100 cm x 50 cm x 50 cm sind mit vier Gebührenmarken im Wert von Fr. 6.40 zu versehen; sie dürfen maximal ein Gewicht
-von 25 Kilogramm aufweisen.
-
-Im äusseren Landesteil sind kompostierbare Abfälle direkt beim Kompostplatz Rosenbergsau in Au abzugeben. Die Entsorgungsgebühren richten sich nach dem
-Gebührentarif des Zweckverbands Kehrichtverwertung Rheintal (KVR).
+[^1]: Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
