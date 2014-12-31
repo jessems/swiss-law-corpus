@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 1 13.09"
 title: "Règlement fixant le tarif des émoluments en matière de changement de nom"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/173731/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/173732/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31270"
 format: "pdf"
 ---
@@ -35,10 +35,7 @@ b) changement de nom d'un enfant
 
 350 F
 
-c) option de nom conformément à la loi fédérale sur le droit international privé, du 18 décembre 1987
-
-250 F
-
+c) option de nom conformément à la loi fédérale sur le droit international privé, du 18 décembre 1987 250 F
 d) autres cas
 
 600 F
@@ -46,7 +43,7 @@ d) autres cas
 Art. 3 Indigence
 Sur requête, les émoluments prévus à l’article 2 peuvent être remis, partiellement ou totalement, à une personne privée de ressources suffisantes.
 Art. 4 Perception
-1 Le service de l’état civil (6) est habilité à percevoir les émoluments dès le dépôt de la requête et à différer l’examen de celle-ci en cas de non-paiement.
+1 Le service état civil et légalisations est habilité à percevoir les émoluments dès le dépôt de la requête et à différer l’examen de celle-ci en cas de non-paiement. (7)
 2 Les émoluments restent acquis ou dus en cas de rejet ou de retrait de la requête.
 Art. 5 Clause abrogatoire
 Le règlement fixant le tarif des émoluments en matière de changement de nom et des émoluments perçus par la direction cantonale de l’état civil, du 18 décembre 1991, est abrogé.
@@ -75,6 +72,7 @@ Entrée en vigueur
 18.05.2010
 03.09.2012
 15.05.2014
+17.12.2014
 
 27.09.2001
 28.02.2006
@@ -82,6 +80,7 @@ Entrée en vigueur
 18.05.2010
 03.09.2012
 15.05.2014
+01.01.2015
 
 Modifications :
 1. a. : 2/2
@@ -90,3 +89,4 @@ Modifications :
 4. n.t. : rectification selon 7C/1, B 2 05 (1)
 5. n.t. : rectification selon 7C/1, B 2 05 (1)
 6. n.t. : rectification selon 7C/1, B 2 05 (1, 4/1)
+7. n.t. : 4/1
