@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "423.411.1"
 title: "Kantonale Kulturförderungsverordnung"
 lang: "de"
-version: "2014-12-01"
-source: "https://www.lexfind.ch/tolv/117675/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/117679/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21392"
 format: "pdf"
 ---
@@ -717,13 +717,13 @@ Merzligen, Mörigen, Müntschemier, Nidau, Oberwil bei Büren, Orpund, Pieterlen
 Radelfingen, Rapperswil (BE), Rüti bei Büren, Safnern, Scheuren, Schüpfen, Schwadernau,
 Seedorf (BE), Siselen, Studen, Sutz-Lattrigen, Täuffelen, Treiten, Tschugg, Twann-Tüscherz,
 Vinelz, Walperswil, Wengi, Worben.
-1.3 Zur Teilregion Biel/Bienne-Jura Bernois gehören folgende Gemeinden:
-Belprahon, Bévilard, Biel/Bienne, Champoz, Châtelat, Corcelles (BE), Corgémont, Cormoret,
-Cortébert, Court, Courtelary, Crémines, Eschert, Leubringen, Grandval, La Ferrière, La Heutte,
-La Neuveville, Loveresse, Malleray, Monible, Mont-Tramelan, Moutier, Nods, Orvin, Perrefitte,
-Péry, Plateau de Diesse, Pontenet, Rebévelier, Reconvilier, Renan (BE), Roches (BE), Romont
-(BE), Saicourt, Saint-Imier, Sauge, Saules (BE), Schelten, Seehof, Sonceboz-Sombeval,
-Sonvilier, Sornetan, Sorvilier, Souboz, Tavannes, Tramelan, Villeret.
+1.3 Zur Teilregion Biel/Bienne-Jura bernois gehören folgende Gemeinden:
+Belprahon, Biel/Bienne, Champoz, Corcelles (BE), Corgémont, Cormoret, Cortébert, Court,
+Courtelary, Crémines, Eschert, Leubringen, Grandval, La Ferrière, La Neuveville, Loveresse,
+Mont-Tramelan, Moutier, Nods, Orvin, Perrefitte, Péry-La Heutte, Petit-Val, Plateau de Diesse,
+Rebévelier, Reconvilier, Renan (BE), Roches (BE), Romont (BE), Saicourt, Saint-Imier, Sauge,
+Saules (BE), Schelten, Seehof, Sonceboz-Sombeval, Sonvilier, Sorvilier, Tavannes, Tramelan,
+Valbirse, Villeret. [Fassung vom 12. 11. 2014]
 1.4 Folgende Kulturinstitutionen werden in der gesamten Region Biel/ Bienne-Seeland-Jura Bernois
 unterstützt:
 a
@@ -878,3 +878,5 @@ BAG 13–103, in Kraft am 1. 1. 2014
 BAG 14–50, in Kraft am 1. 7. 2014
 17.9.2014 V
 BAG 14–83, in Kraft am 1. 12. 2014
+12.11.2014 V
+über die Regionalkonferenzen, BAG 14–111 (II.), in Kraft am 1. 1. 2015
