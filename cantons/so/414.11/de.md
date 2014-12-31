@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "414.11"
 title: "Mittelschulgesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/414.11/versions/3314/show_as_json"
+version: "2015-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/414.11/versions/4380/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16370"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Mittelschulgesetz
 
-Vom 29.06.2005 (Stand 01.01.2011)
+Vom 29.06.2005 (Stand 01.01.2015)
 
 Der Kantonsrat von Solothurn
 
@@ -33,7 +33,7 @@ beschliesst:
 
 <sup>1</sup> Die kantonalen Mittelschulen bieten gymnasiale Maturitätslehrgänge an, welche die Anerkennungsbestimmungen des Bundes und der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren sowie der schweizerischen Rahmenlehrpläne erfüllen.
 
-<sup>2</sup> Die kantonalen Mittelschulen führen progymnasiale Lehrgänge (Untergymnasien).
+<sup>2</sup> Die kantonalen Mittelschulen führen progymnasiale Lehrgänge (Sekundarschule P) nach der Volksschulgesetzgebung.\*
 
 <sup>3</sup> Der Regierungsrat kann den kantonalen Mittelschulen die Führung weiterer Bildungsgänge übertragen.
 
@@ -45,7 +45,7 @@ beschliesst:
 
 <sup>2</sup> Die gymnasialen Maturitätslehrgänge bereiten auf den Zugang zu Bildungsgängen der Tertiärstufe, insbesondere zu den universitären Hochschulen, vor.
 
-<sup>3</sup> Die progymnasialen Lehrgänge bereiten auf die gymnasialen Maturitätslehrgänge vor.
+<sup>3</sup> …\*
 
 <sup>4</sup> Zweck und Ausgestaltung weiterer Bildungsgänge gemäss § 2 Absatz 3 richten sich nach der einschlägigen Gesetzgebung.
 
@@ -61,11 +61,17 @@ beschliesst:
 
 <sup>1</sup> Die gymnasialen Maturitätslehrgänge dauern vier Jahre.
 
+<sup>1<sup>bis</sup></sup> Für Schüler und Schülerinnen mit einer besonderen musischen oder sportlichen Leistungsfähigkeit kann ein auf fünf Jahre verlängerter Maturitätslehrgang geführt werden.\*
+
 <sup>2</sup> Der Regierungsrat legt die Dauer der übrigen Ausbildungsgänge fest.
 
-###### § 6 Bildungspläne
+###### § 6 Stundentafeln und Lehrplan\*
 
-<sup>1</sup> Die Bildungspläne richten sich nach den schweizerischen Vorgaben, insbesondere dem Rahmenlehrplan für die Maturitätsschulen der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren, sowie den Vorgaben des Departementes für Bildung und Kultur.
+<sup>1</sup> Der Regierungsrat erlässt die Stundentafeln.\*
+
+<sup>2</sup> Das Departement erlässt den kantonalen Lehrplan für die gymnasialen Maturitätslehrgänge.\*
+
+<sup>3</sup> Die Stundentafeln und der Lehrplan richten sich nach den schweizerischen Vorgaben, insbesondere dem Rahmenlehrplan für die Maturitätsschulen der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren.\*
 
 ###### § 7 Schuljahr
 
@@ -135,7 +141,7 @@ beschliesst:
 
 <sup>1</sup> Anstellungsverhältnis und Besoldung der Lehrpersonen richten sich, soweit dieses Gesetz nichts anderes bestimmt, nach der Gesetzgebung über das Staatspersonal.
 
-<sup>2</sup> Das Departement legt die Voraussetzungen für die Lehrberechtigung der Lehrpersonen fest.
+<sup>2</sup> …\*
 
 ###### § 16 Information, Mitwirkung und Mitverantwortung der Lehrpersonen
 
@@ -143,7 +149,7 @@ beschliesst:
 
 <sup>2</sup> Die Lehrpersonen sind für die Abwicklung eines geordneten Unterrichts mitverantwortlich und wirken in der Schulentwicklung mit.
 
-<sup>3</sup> Der Regierungsrat bestimmt den Dienstauftrag.
+<sup>3</sup> …\*
 
 ###### § 17 Kündigung
 
@@ -163,7 +169,11 @@ beschliesst:
 
 <sup>2</sup> Für die Koordination wird eine Mittelschulkonferenz eingesetzt.
 
-<sup>3</sup> Das Departement bestimmt die Organisation der Mittelschulen.
+<sup>3</sup> Der Regierungsrat bestimmt die Organisation der Mittelschulen.\*
+
+###### § 19<sup>bis</sup>\* Maturitätskommission
+
+<sup>1</sup> Der Regierungsrat setzt eine Maturitätskommission ein und regelt deren Aufgaben und Befugnisse.
 
 # 6. Finanzen
 
@@ -196,6 +206,8 @@ beschliesst:
 <sup>3</sup> Die Schüler und Schülerinnen beziehungsweise deren Eltern haben die Kosten für die Lehrmittel zu tragen. Während der obligatorischen Schulzeit werden die Lehrmittel kostenlos zur Verfügung gestellt oder abgegeben.
 
 <sup>4</sup> An den Kosten für besondere Veranstaltungen wie Schullager, Spezialwochen, Exkursionen haben sich die Schüler und Schülerinnen beziehungsweise deren Eltern angemessen zu beteiligen.
+
+<sup>4<sup>bis</sup></sup> Für den Besuch von Freifächern kann ein Beitrag erhoben werden.\*
 
 <sup>5</sup> Der Regierungsrat bestimmt die Höhe der Gebühren und regelt die Einzelheiten.
 
@@ -283,13 +295,37 @@ GS 100, 180
 | 29.10.2008 | 01.01.2009 | § 24 | totalrevidiert | - |
 | 29.10.2008 | 01.01.2009 | § 25 | totalrevidiert | - |
 | 03.11.2010 | 01.01.2011 | § 8<sup>bis</sup> | eingefügt | GS 105 |
+| 10.12.2014 | 01.01.2015 | § 2 Abs. 2 | geändert | GS 2014, 71 |
+| 10.12.2014 | 01.01.2015 | § 3 Abs. 3 | aufgehoben | GS 2014, 71 |
+| 10.12.2014 | 01.01.2015 | § 5 Abs. 1<sup>bis</sup> | eingefügt | GS 2014, 71 |
+| 10.12.2014 | 01.01.2015 | § 6 | Sachüberschrift geändert | GS 2014, 71 |
+| 10.12.2014 | 01.01.2015 | § 6 Abs. 1 | geändert | GS 2014, 71 |
+| 10.12.2014 | 01.01.2015 | § 6 Abs. 2 | eingefügt | GS 2014, 71 |
+| 10.12.2014 | 01.01.2015 | § 6 Abs. 3 | eingefügt | GS 2014, 71 |
+| 10.12.2014 | 01.01.2015 | § 15 Abs. 2 | aufgehoben | GS 2014, 71 |
+| 10.12.2014 | 01.01.2015 | § 16 Abs. 3 | aufgehoben | GS 2014, 71 |
+| 10.12.2014 | 01.01.2015 | § 19 Abs. 3 | geändert | GS 2014, 71 |
+| 10.12.2014 | 01.01.2015 | § 19<sup>bis</sup> | eingefügt | GS 2014, 71 |
+| 10.12.2014 | 01.01.2015 | § 22 Abs. 4<sup>bis</sup> | eingefügt | GS 2014, 71 |
 
 # \* Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 29.06.2005 | 01.01.2007 | Erstfassung | GS 100, 180 |
+| § 2 Abs. 2 | 10.12.2014 | 01.01.2015 | geändert | GS 2014, 71 |
+| § 3 Abs. 3 | 10.12.2014 | 01.01.2015 | aufgehoben | GS 2014, 71 |
+| § 5 Abs. 1<sup>bis</sup> | 10.12.2014 | 01.01.2015 | eingefügt | GS 2014, 71 |
+| § 6 | 10.12.2014 | 01.01.2015 | Sachüberschrift geändert | GS 2014, 71 |
+| § 6 Abs. 1 | 10.12.2014 | 01.01.2015 | geändert | GS 2014, 71 |
+| § 6 Abs. 2 | 10.12.2014 | 01.01.2015 | eingefügt | GS 2014, 71 |
+| § 6 Abs. 3 | 10.12.2014 | 01.01.2015 | eingefügt | GS 2014, 71 |
 | § 8<sup>bis</sup> | 03.11.2010 | 01.01.2011 | eingefügt | GS 105 |
+| § 15 Abs. 2 | 10.12.2014 | 01.01.2015 | aufgehoben | GS 2014, 71 |
+| § 16 Abs. 3 | 10.12.2014 | 01.01.2015 | aufgehoben | GS 2014, 71 |
+| § 19 Abs. 3 | 10.12.2014 | 01.01.2015 | geändert | GS 2014, 71 |
+| § 19<sup>bis</sup> | 10.12.2014 | 01.01.2015 | eingefügt | GS 2014, 71 |
+| § 22 Abs. 4<sup>bis</sup> | 10.12.2014 | 01.01.2015 | eingefügt | GS 2014, 71 |
 | § 24 | 29.10.2008 | 01.01.2009 | totalrevidiert | - |
 | § 25 | 29.10.2008 | 01.01.2009 | totalrevidiert | - |
 
