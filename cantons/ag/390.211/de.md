@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "390.211"
 title: "Verordnung zum Einführungsgesetz zum Tierseuchengesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/5220/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/5223/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1405"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 zum Einführungsgesetz zum Tierseuchengesetz
 (V EG TSG)
-Vom 19. November 2008 (Stand 1. Januar 2013)
+Vom 19. November 2008 (Stand 1. Januar 2015)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 2 Abs. 2 und 3, 3 Abs. 3, 5 Abs. 4, 11 Abs. 3 und 18 des Einführungsgesetzes zum Tierseuchengesetz (EG TSG) vom 6. Mai 2008 1) und § 50
@@ -25,7 +25,6 @@ beschliesst:
 1.1. Organisation und Vollzug
 § 1
 Vollzugsorgane
-1
 Vollzugsorgane der Tierseuchenbekämpfung sind
 a)
 das Departement Gesundheit und Soziales,
@@ -40,6 +39,7 @@ e)
 die Fleischkontrolleurinnen und Fleischkontrolleure,
 f)
 die Bieneninspektorinnen und Bieneninspektoren,
+1
 
 1)
 2)
@@ -80,6 +80,7 @@ Es unterteilt das Kantonsgebiet in Bieneninspektionskreise und ernennt eine kant
 Stellvertretung.
 § 3
 Kantonstierärztin oder Kantonstierarzt
+1
 Die Kantonstierärztin oder der Kantonstierarzt leitet die Tierseuchenbekämpfung
 und überwacht in enger Zusammenarbeit mit den Behörden des Bundes und den
 Tiergesundheitsdiensten den Vollzug der eidgenössischen Tierseuchengesetzgebung.
@@ -95,7 +96,6 @@ bezeichnet in den registrierungspflichtigen Tierhaltungen nach Anhörung der
 Tierhalterin oder des Tierhalters die zuständige Kontrolltierärztin oder den zuständigen Kontrolltierarzt und führt dazu ein entsprechendes Register,
 d)
 stellt nach Massgabe des Bundesrechts die Aus- und Weiterbildung der Organe der Tierseuchenbekämpfung sicher.
-1
 
 1)
 
@@ -106,7 +106,6 @@ SR 916.401
 390.211
 § 4
 Amtliche Tierärztinnen und Tierärzte
-1
 Die amtlichen Tierärztinnen und Tierärzte nehmen unter der Aufsicht und nach den
 Weisungen der Kantonstierärztin oder des Kantonstierarztes die in Art. 302 Abs. 2
 TSV genannten Aufgaben wahr und erfüllen die ihnen von der Kantonstierärztin
@@ -114,6 +113,8 @@ oder dem Kantonstierarzt erteilten Aufträge.
 2
 Sie sind verpflichtet, an den von der Kantonstierärztin oder dem Kantonstierarzt
 bezeichneten Aus- und Fortbildungskursen teilzunehmen.
+1
+
 § 5
 Kontrolltierärztinnen und Kontrolltierärzte
 1
@@ -130,6 +131,7 @@ und koordiniert die Tätigkeit der Bieneninspektorinnen und Bieneninspektoren un
 der Aufsicht und nach den Weisungen der Kantonstierärztin oder des Kantonstierarztes.
 § 7
 Personen und Organe mit tierseuchenpolizeilichen Spezialaufgaben
+1
 Als Personen und Organe mit tierseuchenpolizeilichen Spezialaufgaben gelten
 Amtsstellen, die auf Grund ihrer Eignung oder Funktion einen Beitrag in der Tierseuchenbekämpfung leisten können.
 2
@@ -150,14 +152,11 @@ die Mitglieder des Kantonalen Führungsstabs.
 Personen und Organe mit tierseuchenpolizeilichen Spezialaufgaben sind im Rahmen ihrer Funktion und nach den Weisungen der Kantonstierärztin oder des Kantonstierarztes zur Zusammenarbeit auf dem Gebiet der Tierseuchenpolizei verpflichtet.
 4
 Die Abteilung Landwirtschaft ist zuständig für den Vollzug von Art. 7 TSV.
-1
-
 § 8
 Gemeinderäte
+1
 Die Gemeinderäte unterstützen die Vollzugsorgane der Tierseuchenbekämpfung
 bei ihrer Tätigkeit.
-
-1
 
 3
 
@@ -179,7 +178,6 @@ Milchhändlerinnen und Milchhändler.
 1.2. Entschädigungen
 § 9
 Entschädigungen
-1
 Die Entschädigungen bei Nutztierverlusten infolge von Tierseuchen gemäss § 3
 Abs. 1 lit. a EG TSG richten sich nach Anhang 1.
 2
@@ -208,12 +206,14 @@ Die Tierhalterin oder der Tierhalter hat für die Geltendmachung einer Entschäd
 die zur Beurteilung des Härtefalls erforderlichen Unterlagen und Belege vorzulegen.
 6
 Eine Entschädigung im Härtefall beträgt maximal 50 % des Schätzungswerts.
+1
+
 § 10
 Schätzung
+1
 Der Kantonale Veterinärdienst entscheidet über den Schätzungswert des Tieres.
 2
 Er bezeichnet die erforderliche Anzahl von Schätzungsexpertinnen oder Schätzungsexperten, die er bei der Schätzung beiziehen kann.
-1
 
 4
 
@@ -246,7 +246,6 @@ für Nutzkaninchen
 100 Stück
 § 12
 Massgebender Tierbestand
-1
 Die Erhebung der Tierbestandsdaten erfolgt gestützt auf die Verordnung über die
 Erhebung und Bearbeitung von landwirtschaftlichen Daten (Landwirtschaftliche
 Datenverordnung) vom 7. Dezember 1998 1) im Rahmen der alljährlichen Betriebsstrukturdatenerhebung in der Landwirtschaft. Für dadurch nicht erfasste Tierbestände führt der Kantonale Veterinärdienst eine separate Erhebung durch.
@@ -256,6 +255,7 @@ Tiere der Rinder-, Schweine-, Schaf- und Ziegengattung, für Bisons, Hirsche, La
 und Alpakas sowie für Nutzgeflügel und Nutzkaninchen richtet sich nach den entsprechenden landwirtschaftsrechtlichen Bestimmungen des Bundes.
 3
 Für Bienenvölker ist der Tierbestand am Stichtag 15. März massgebend.
+1
 
 1)
 
@@ -299,6 +299,7 @@ eine grössere Anzahl Kleintiere ab einem Gesamtgewicht von mindestens
 300 kg.
 § 15
 Kostentragung
+1
 Die Kosten der Entsorgung tierischer Nebenprodukte werden vom Kantonalen
 Veterinärdienst der Standortgemeinde der Sammelstelle beziehungsweise bei Vorliegen eines Gemeindeverbands diesem in Rechnung gestellt. Die Kosten der Entsorgung bei Direktabholungen werden im Verhältnis der Entsorgungsmengen, welche in den einzelnen Sammelstellen anfallen, ebenfalls in Rechnung gestellt. *
 2
@@ -309,10 +310,6 @@ Die Kosten des Transports für das Einsammeln der tierischen Nebenprodukte bei
 den Sammelstellen werden vom Kantonalen Veterinärdienst den Gemeinden zu
 50 % zu gleichen Teilen und zu 50 % im Verhältnis zur Einwohnerzahl in Rechnung
 gestellt.
-4
-Die Rechnungstellung gemäss Absatz 1 und 3 erfolgt halbjährlich, jene gemäss
-Absatz 2 monatlich.
-1
 
 1)
 
@@ -321,18 +318,24 @@ Absatz 2 monatlich.
 SR 916.441.22
 
 390.211
+4
+
+Die Rechnungstellung gemäss Absatz 1 und 3 erfolgt halbjährlich, jene gemäss
+Absatz 2 monatlich. Der Kantonale Veterinärdienst erhebt pro Rechnungstellung
+eine Bearbeitungsgebühr von Fr. 20.–. *
+
 3. Schlussbestimmungen
 § 16
 Meldepflicht
-1
 Strafuntersuchungsbehörden melden dem Kantonalen Veterinärdienst Urteile über
 Widerhandlungen gegen die Tierseuchengesetzgebung.
-§ 17
-Rechtsschutz
-Gegen Entscheide des Kantonalen Veterinärdienstes kann beim Departement Gesundheit und Soziales Beschwerde geführt werden. Dessen Entscheid kann beim
-Verwaltungsgericht angefochten werden.
 1
 
+§ 17
+Rechtsschutz
+1
+Gegen Entscheide des Kantonalen Veterinärdienstes kann beim Departement Gesundheit und Soziales Beschwerde geführt werden. Dessen Entscheid kann beim
+Verwaltungsgericht angefochten werden.
 § 18
 Übergangsrecht
 1
@@ -342,7 +345,6 @@ eine provisorische Regelung der Entsorgungsgebühren treffen.
 Publikation und Inkafttreten
 Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am
 1. Januar 2009 in Kraft.
-
 1
 
 Aarau, 19. November 2008
@@ -365,6 +367,8 @@ Beschluss
 29.02.2012
 29.02.2012
 29.02.2012
+29.02.2012
+17.12.2014
 
 8
 
@@ -375,6 +379,8 @@ Inkrafttreten
 01.01.2013
 01.05.2012
 01.05.2012
+01.05.2012
+01.01.2015
 
 Element
 § 5 Abs. 2
@@ -383,6 +389,8 @@ Element
 § 11 Abs. 3
 § 15 Abs. 1
 § 15 Abs. 2
+Anhang 1
+§ 15 Abs. 4
 
 Änderung
 eingefügt
@@ -390,6 +398,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
+Inhalt geändert
 geändert
 
 AGS Fundstelle
@@ -399,6 +409,8 @@ AGS 2012/2-3
 AGS 2012/2-3
 AGS 2012/2-3
 AGS 2012/2-3
+AGS 2012/2-3
+AGS 2014/6-22
 
 390.211
 
@@ -410,6 +422,8 @@ Element
 § 11 Abs. 3
 § 15 Abs. 1
 § 15 Abs. 2
+§ 15 Abs. 4
+Anhang 1
 
 Beschluss
 29.02.2012
@@ -417,6 +431,8 @@ Beschluss
 29.02.2012
 29.02.2012
 29.02.2012
+29.02.2012
+17.12.2014
 29.02.2012
 
 Inkrafttreten
@@ -426,6 +442,8 @@ Inkrafttreten
 01.01.2013
 01.05.2012
 01.05.2012
+01.01.2015
+01.05.2012
 
 Änderung
 eingefügt
@@ -434,6 +452,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
+Inhalt geändert
 
 AGS Fundstelle
 AGS 2012/2-3
@@ -441,6 +461,8 @@ AGS 2012/2-3
 AGS 2012/2-3
 AGS 2012/2-3
 AGS 2012/2-3
+AGS 2012/2-3
+AGS 2014/6-22
 AGS 2012/2-3
 
 9
