@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "614.12"
 title: "Vollzugsverordnung zum Gesetz über die Staats- und Gemeindesteuern"
 lang: "de"
-version: "2014-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/614.12/versions/4216/show_as_json"
+version: "2015-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/614.12/versions/4352/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16290"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Vollzugsverordnung zum Gesetz über die Staats- und Gemeindesteuern[^1]
 
-Vom 28.01.1986 (Stand 01.01.2014)
+Vom 28.01.1986 (Stand 01.01.2015)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -299,9 +299,11 @@ beschliesst:[^3]
 
 <sup>2</sup> Einkünfte fliessen regelmässig, wenn sie im Verlaufe der Steuerperiode wiederkehrend, in der Regel monatlich, quartals- oder semesterweise, anfallen.\*
 
-###### § 40<sup>bis</sup>\* Wechsel zwischen Quellensteuer und ordentlicher Veranlagung §§ 74 Abs. 3 und 114
+###### § 40<sup>bis</sup>\* Wechsel zwischen Quellensteuer und ordentlicher Veranlagung §§ 74 Abs. 3, 114 und 114<sup>sexies</sup>\*
 
 <sup>1</sup> Wird eine Person, die bisher an der Quelle besteuert worden ist, neu im ordentlichen Verfahren veranlagt, gilt dieser Wechsel als Beginn der Steuerpflicht. Umgekehrt gilt als Ende der Steuerpflicht, wenn sie wieder an der Quelle besteuert wird.
+
+<sup>2</sup> Absatz 1 ist nicht anwendbar auf Personen, die im Sinne von § 114<sup>sexies</sup> Absatz 1 und 2 des Gesetzes ordentlich veranlagt werden. Sie werden beim Wechsel von der Quellenbesteuerung zum ordentlichen Veranlagungsverfahren und umgekehrt für das ganze Jahr von der am Ende des Steuerjahres zuständigen Veranlagungsbehörde veranlagt.\*
 
 ## 1.3. Die direkte Staatssteuer der juristischen Personen
 
@@ -728,6 +730,8 @@ GS 90, 355
 | 26.08.2013 | 01.01.2014 | § 8 Abs. 1 | geändert | GS 2013, 33 |
 | 26.08.2013 | 01.01.2014 | § 8 Abs. 2 | geändert | GS 2013, 33 |
 | 26.08.2013 | 01.01.2014 | § 34 Abs. 1<sup>quater</sup> | eingefügt | GS 2013, 33 |
+| 11.11.2014 | 01.01.2015 | § 40<sup>bis</sup> | Sachüberschrift geändert | GS 2014, 50 |
+| 11.11.2014 | 01.01.2015 | § 40<sup>bis</sup> Abs. 2 | eingefügt | GS 2014, 50 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -803,6 +807,8 @@ GS 90, 355
 | § 40 | 22.08.2000 | 01.01.2001 | totalrevidiert | - |
 | § 40 Abs. 2 | 28.09.2010 | 01.01.2011 | geändert | - |
 | § 40<sup>bis</sup> | 22.08.2000 | 01.01.2001 | eingefügt | - |
+| § 40<sup>bis</sup> | 11.11.2014 | 01.01.2015 | Sachüberschrift geändert | GS 2014, 50 |
+| § 40<sup>bis</sup> Abs. 2 | 11.11.2014 | 01.01.2015 | eingefügt | GS 2014, 50 |
 | § 41 | 22.08.2000 | 01.01.2001 | totalrevidiert | - |
 | § 42 | 23.09.2003 | 01.01.2004 | aufgehoben | - |
 | § 43 Abs. 1 | 28.09.2010 | 01.01.2011 | geändert | - |
