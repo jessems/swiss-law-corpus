@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "154.214"
 title: "Verordnung über die Arbeitszeit"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/109404/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/109408/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20547"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Zug
 Verordnung
 über die Arbeitszeit
 (Arbeitszeitverordnung)
-Vom 4. Oktober 2011 (Stand 1. Januar 2012)
+Vom 4. Oktober 2011 (Stand 1. Januar 2015)
 
 Der Regierungsrat des Kantons Zug,
 gestützt auf § 30 Abs. 4 des Gesetzes über das Arbeitsverhältnis des Staatspersonals (Personalgesetz) vom 1. September 19941),
@@ -56,10 +56,10 @@ GS 31, 301
 154.214
 3
 
-Organisationseinheiten mit Publikumsverkehr sind montags bis freitags
-geöffnet von 8.30 Uhr bis 11.45 Uhr und von 14.00 Uhr bis 17.00 Uhr,
-montags bis 18.00 Uhr. Im Interesse des Publikums können die Direktionen,
-die Staatskanzlei und die Gerichte andere Öffnungszeiten festlegen.
+Organisationseinheiten mit Publikumsverkehr sind mindestens montags
+bis freitags geöffnet von 8.00 Uhr bis 11.45 Uhr und von 14.00 Uhr bis
+17.00 Uhr, montags bis 18.00 Uhr. Im Interesse des Publikums können die
+Direktionen, die Staatskanzlei und die Gerichte andere Öffnungszeiten festlegen. *
 
 2. Arbeitszeiten und Abwesenheiten
 § 4
@@ -427,18 +427,23 @@ GS 28, 549
 Änderungstabelle - Nach Beschluss
 Beschluss
 04.10.2011
+26.08.2014
 
 Inkrafttreten
 01.01.2012
+01.01.2015
 
 Element
 Erlass
+§ 3 Abs. 3
 
 Änderung
 Erstfassung
+geändert
 
 GS Fundstelle
 GS 31, 301
+GS 2014/047
 
 11
 
@@ -447,17 +452,22 @@ GS 31, 301
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+§ 3 Abs. 3
 
 12
 
 Beschluss
 04.10.2011
+26.08.2014
 
 Inkrafttreten
 01.01.2012
+01.01.2015
 
 Änderung
 Erstfassung
+geändert
 
 GS Fundstelle
 GS 31, 301
+GS 2014/047
