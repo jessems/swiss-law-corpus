@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "832.115"
 title: "Ordonnance concernant la réduction des primes dans l'assurance-maladie"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/48436/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/48437/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9130"
 format: "pdf"
 ---
@@ -185,16 +185,17 @@ revenu déterminant.
 b) Réduction
 totale des primes
 
-Art. 10 1 Les bénéficiaires de prestations d'aide sociale, y compris ceux
-qui pourraient obtenir de l'aide sociale s'ils ne bénéficiaient pas de la
-réduction de prime, obtiennent une réduction totale de leur prime jusqu’à
-concurrence de la prime moyenne cantonale fixée dans l’ordonnance du
-DFI5).
-2
+Art. 108) Une réduction totale de la prime est accordée aux catégories
+d'assurés suivantes :
+a) les bénéficiaires de prestations complémentaires à l'AVS/AI jusqu’à
+concurrence de la prime moyenne cantonale fixée dans l’ordonnance
+du DFI5);
+b) les bénéficiaires de prestations d'aide sociale, y compris ceux qui
+pourraient obtenir de l'aide sociale s'ils ne bénéficiaient pas de la
+réduction de prime, jusqu'à concurrence de la prime de l'assureur qui
+offre, sur l'ensemble du territoire cantonal, la prime la plus
+avantageuse.
 
-Les bénéficiaires de prestations complémentaires à l'AVS/AI obtiennent
-une réduction de leur prime correspondant à la prime moyenne cantonale
-fixée dans l’ordonnance du DFI5).
 c) Couverture
 des primes,
 participations
@@ -237,13 +238,14 @@ Les articles 10 et 18 demeurent réservés.
 
 Art. 13 Ne bénéficient pas des réductions de primes :
 a) les personnes qui se sont assurées à titre facultatif;
-b) les personnes qui ont été taxées d'office par le Service des
-contributions selon l'article 140 de la loi d'impôt6) faute d'avoir rempli
-une déclaration d'impôt.
+
 4
 
 832.115
 
+b) les personnes qui ont été taxées d'office par le Service des
+contributions selon l'article 140 de la loi d'impôt6) faute d'avoir rempli
+une déclaration d'impôt.
 Demande
 a) En général
 
@@ -293,6 +295,11 @@ contributions ou l'assuré.
 
 Les assurés imposés à la source joignent une attestation du dernier
 salaire à leur formule de demande.
+
+5
+
+832.115
+
 d) Assurés de
 moins de 25 ans
 
@@ -303,10 +310,6 @@ entretien.
 
 Dans les autres cas, la demande est introduite par leurs parents ou
 représentants légaux qui assument leur entretien.
-5
-
-832.115
-
 e) Assurés au
 bénéfice d'aides
 financières
@@ -362,15 +365,13 @@ revenu déterminant.
 
 Les parents peuvent prétendre à une réduction de primes pour les
 enfants dont ils commencent d'assumer la charge au cours de l'année.
+6
+
+832.115
 4
 
 Les assurés en provenance de l'étranger peuvent déposer une
 demande en cours d'année.
-
-6
-
-832.115
-
 5
 
 Les assurés en provenance d'un autre canton au cours de l'année
@@ -424,7 +425,6 @@ constatations dans un rapport de révision.
 Restitution
 
 Art. 26 1 Les subsides cantonaux versés à tort doivent être restitués.
-
 7
 
 832.115
@@ -485,6 +485,7 @@ Le chancelier : Sigismond Jacquod
 5)
 6)
 7)
+8)
 
 RS 832.10
 RS 831.30
@@ -493,6 +494,8 @@ RSJU 832.10
 RS 831.309.1
 RSJU 641.11
 RSJU 175.1
+Nouvelle teneur selon le ch. I de l'ordonnance du 21 octobre 2014, en vigueur depuis
+le 1er janvier 2015
 
 9
 
