@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "430.251.0"
 title: "Verordnung über die Anstellung der Lehrkräfte"
 lang: "fr"
-version: "2014-08-01"
-source: "https://www.lexfind.ch/tolv/116749/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/116761/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21258"
 format: "pdf"
 ---
@@ -52,49 +52,29 @@ Dispositions dérogatoires pour certaines écoles
 
 du canton, pour autant que les dispositions particulières de la législation sur la Haute école spécialisée bernoise ne
 soient pas applicables. [Teneur du 25. 5. 2011]
-3 Les conditions d'engagement dans les écoles professionnelles et supérieures subventionnées par le canton et
+3 Les conditions d'engagement dans les écoles professionnelles subventionnées par le canton mentionnées ci-après
 
-mentionnées ci-après sont soumises au droit privé et sont consignées dans un règlement devant être approuvé par
-l'Office de l'enseignement secondaire du 2e degré et de la formation professionnelle: [Teneur du 18. 1. 2012]
+sont soumises au droit privé et sont consignées dans un règlement devant être approuvé par l'Office de
+l'enseignement secondaire du 2e degré et de la formation professionnelle: [Teneur du 29. 10. 2014]
 a
 
-Gartenbauschule Hünibach,
+Gartenbauschule Hünibach et [Teneur du 29. 10. 2014]
 
 b
 
-Berufsfachschule für medizinische Assistenzberufe be-med AG, [Teneur du 3. 3. 2010]
-
-c
-
-Medi; Zentrum für medizinische Bildung,
-
-d
-
-Berner Bildungszentrum für Pflege,
-
-e
-
-Cours d'auxiliaire de santé de la Croix-Rouge Suisse, Association cantonale bernoise,
-
-f
-
-Akademie für Erwachsenenbildung Schweiz, [Introduite le 3. 3. 2010]
-
-g
-
-Höhere Fachschule für Technik Mittelland (HFTM-AG). [Introduite le 18. 1. 2012]
+Berufsfachschule für medizinische Assistenzberufe be-med AG. [Teneur du 29. 10. 2014]
 
 Art. 2
 Autorité compétente
 Dans la mesure où la présente ordonnance s’applique à des écoles qui ne sont pas subordonnées à la Direction de
 l’instruction publique, la Direction compétente peut édicter des dispositions divergentes en matière de compétences.
 Art. 3
-
 ... [Abrogé le 26. 2. 2014]
 Art. 4
 Dispositions relatives aux membres du corps enseignant
 Sauf en cas de dérogation, les dispositions relatives aux membres du corps enseignant s’appliquent aussi aux autres
 personnes visées à l’article 2, alinéa 2 LSE.
+
 2. Engagement
 2.1 Début et durée de l'engagement
 Art. 5 [Teneur du 10. 1. 2013]
@@ -154,7 +134,6 @@ et la valeur inférieure de cette fourchette ne peut dépasser 12,5.
 2 Dans les établissements du degré secondaire II [Teneur du 10. 1. 2013] et dans les écoles supérieures, il peut être
 
 dérogé à la fourchette visée à l'alinéa 1 avec l'accord écrit du membre du corps enseignant concerné.
-
 Art. 9
 Diplômes reconnus pour un engagement à durée indéterminée non assorti de conditions [Teneur du 26. 2. 2014]
 1 Les diplômes reconnus au sens de l'article 5, alinéa 1 LSE sont des diplômes ou des brevets d'enseignement
@@ -232,12 +211,12 @@ les circonstances de la réorganisation.
 3 L'annonce a lieu au plus tard [Teneur du 26. 2. 2014] douze mois avant la résiliation prévue des rapports de service.
 
 Art. 13
-
 Examen
 L’Office de l’enseignement préscolaire et obligatoire, du conseil et de l’orientation ou l’Office de l’enseignement
 secondaire du 2e degré et de la formation professionnelle examine, sur la base d’une annonce ou d’office, si les
 conditons visées aux articles 14 et 15 sont remplies.
 Art. 14
+
 Réorganisation
 Il y a réorganisation au sens de l’article 10a, alinéa 1 LSE lorsque la structure organisationnelle d’une ou de plusieurs
 écoles subit une modification importante.
@@ -297,6 +276,7 @@ professionnelle individuels ou de groupe.
 4 La Direction de l'instruction publique règle les détails par voie d'ordonnance.
 
 Art. 19
+
 ... [Abrogé le 26. 2. 2014]
 Art. 20
 ... [Abrogé le 26. 2. 2014]
@@ -342,12 +322,12 @@ représentant chacun 0,75 pour cent du traitement de base.
 2 Le traitement de base est précédé de 50 échelons préliminaires représentant chacun 0,75 pour cent du traitement
 
 de base.
-
 Art. 27 [Teneur du 3. 3. 2010]
 Attribution aux classes de traitement
 L'annexe 1 de la présente ordonnance règle l'attribution des classes de traitement aux catégories d'enseignants et
 enseignantes des différents types d'école, degrés scolaires et domaines d'enseignement.
 Art. 28
+
 Classement
 1 Le classement des membres des directions d'école qui assument la responsabilité généralemembres des directions
 
@@ -429,6 +409,7 @@ jeune) sont prises en compte à raison de la moitié de leur durée. [Teneur du 
 3 Une autre activité professionnelle peut, à la demande de l'enseignant ou de l'enseignante, être prise en compte sur
 
 toute sa durée si elle a une utilité directe pour l'accomplissement du mandat professionnel. [Teneur du 26. 2. 2014]
+
 4 L'expérience professionnelle acquise dans le cadre du métier ou en dehors de celui-ci ne peut être prise en compte
 
 plusieurs fois.
@@ -482,7 +463,6 @@ alinéa 4 [Teneur du 26. 2. 2014] .
 Art. 34
 Activité annexe pendant un congé de maladie, d’accident ou de maternité
 Aucune autre activité rémunérée ne peut être exercée pendant un congé octroyé pour cause de maladie, d’accident
-
 ou de maternité. Les activités prescrites par le médecin à des fins thérapeutiques sont réservées; si elles donnent lieu
 à une rétribution, cette rétribution est déduite du traitement.
 Art. 35
@@ -490,6 +470,7 @@ Certificat médical [Teneur du 26. 2. 2014]
 1 Si l'enseignant ou l'enseignante est absente pendant plus de cinq jours pour cause de maladie ou d'accident, un
 
 certificat médical indiquant la durée présumée de l'absence doit être envoyé à la direction d'école au plus tard le
+
 cinquième jour.
 2 Lorsque de courtes absences allant de un à cinq jours interviennent à plusieurs reprises, la direction d'école peut
 
@@ -552,6 +533,7 @@ au 1/24 des leçons annuelles. [Teneur du 26. 2. 2014]
 sous forme de congé payé. [Introduit le 26. 2. 2014]
 Art. 38
 Droit supplétif
+
 Les dispositions de la législation sur le personnel sont applicables aux allocations familiales [Teneur du 17. 9. 2008] ,
 aux allocations d’entretien et aux primes de fidélité.
 4.2 Indemnisation de frais de déplacement et autres indemnités
@@ -602,13 +584,13 @@ particuliers, autoriser des écarts plus importants. [Teneur du 3. 3. 2010]
 5 Lors d'une résiliation des rapports de travail, le solde, situé dans une fourchette maximale de moins 8 à plus 50 pour
 
 cent de degré d'occupation [Teneur du 26. 2. 2014] est pris en compte dans le dernier traitement. Cette prise en compte
-
 se fait sur la base du niveau du salaire atteint au moment où prend fin l'engagement. Les soldes négatifs ne sont pas
 pris en compte dans le dernier traitement lorsque le membre du corps enseignant concerné n'en est pas responsable.
 6 La Direction de l'instruction publique règle les détails par voie d'ordonnance.
 
 Art. 44
 3. Modèles à l’essai
+
 1 La Direction de l’instruction publique peut autoriser des dérogations aux articles 42 et 47 lorsque le degré
 
 d’occupation est fixé à l’essai dans des modèles alternatifs.
@@ -667,9 +649,7 @@ en tout plus de 50 pour cent [Teneur du 3. 3. 2010] de degré d'occupation.
 5.4.1 Congé payé
 Art. 49
 Congés payés de courte durée et autres congés payés
-1 La direction d'école accorde au corps enseignant des congés payés de courte durée dans les cas suivants: [Teneur
-
-du 17. 10. 2012]
+1 La direction d'école accorde d'autres congés payés de courte durée dans les cas suivants: [Teneur du 22. 10. 2014]
 
 a
 
@@ -678,8 +658,8 @@ maladie subite [Teneur du 26. 2. 2014] ou décès d'un proche parent: quatre jou
 
 b
 
-propre mariage, partenariat enregistré, naissance de son propre enfant, adoption ou déménagement: deux
-jours ouvrés au maximum, [Teneur du 17. 10. 2012]
+propre mariage, partenariat enregistré entre personnes du même sexe ou déménagement: deux jours ouvrés
+au maximum, [Teneur du 22. 10. 2014]
 
 c
 
@@ -718,12 +698,16 @@ d
 assemblée des délégués d'une organisation professionnelle, d'une association du personnel de
 l'administration cantonale ou d'une institution de prévoyance: deux jours ouvrés au maximum.
 
-4 La suppléance doit si possible être réglée au niveau interne de l'école.
-5 L'Office de l'enseignement préscolaire et obligatoire, du conseil et de l'orientation et l'Office de l'enseignement
+4 Au cours de la première année de la vie de l'enfant, la direction d'école accorde aux mères qui allaitent un congé
+
+payé de trois jours ouvrés au plus par mois pour allaiter ou tirer leur lait, ce congé payé n'étant pas imputable au
+nombre maximal fixé à l'alinéa 2. [Teneur du 22. 10. 2014]
+5 La suppléance doit si possible être réglée au niveau interne de l'école. [Ancien alinéa 4]
+6 L'Office de l'enseignement préscolaire et obligatoire, du conseil et de l'orientation et l'Office de l'enseignement
 
 secondaire du 2e degré et de la formation professionnelle peuvent octroyer d'autres congés payés si ces derniers
 présentent un intérêt pour l'école ou si la personne concernée en a besoin pour achever une formation qui présente un
-intérêt pour le canton. Ils précisent alors à qui incombent les frais de remplacement. [Teneur du 26. 2. 2014]
+intérêt pour le canton. Ils précisent alors à qui incombent les frais de remplacement. [Ancien alinéa 5]
 Art. 50
 Activités relevant des intérêts majeurs de l'école
 1 Selon les possibilités de l'école, les membres du corps enseignant de l'école obligatoire [Teneur du 10. 1. 2013]
@@ -743,12 +727,12 @@ corps enseignant.
 
 6. Mandat du corps enseignant
 6.1 Enseignement, éducation, conseil et encadrement
-
 Art. 52
 Généralités
 1 Pendant les heures d’enseignement et lors de manifestations scolaires particulières, les membres du corps
 
 enseignant assument la responsabilité des élèves ainsi que des apprenants et apprenantes qui leur sont confiés. Ils
+
 respectent leur personnalité et leur apprennent à agir de manière responsable et autonome.
 2 Dans l’exercice de leur activité, les membres du corps enseignant jouissent d’une liberté conforme aux prescriptions
 
@@ -806,6 +790,7 @@ les formateurs ainsi qu’avec d’autres personnes faisant partie de l’enviro
 qu’avec les autorités cantonales.
 6.3 Formation continue
 Art. 59
+
 Les membres du corps enseignant se perfectionnent pour cultiver et développer leurs connaissances spécialisées,
 leurs compétences pédagogiques et psychologiques, leur savoir-faire en matière de méthodologie et de didactique
 ainsi que leurs compétences humaines, améliorer le travail en équipe et contribuer au développement de l’école en
@@ -932,13 +917,13 @@ Autorisation obligatoire
 1 Les membres du corps enseignant doivent présenter une demande de congé auprès de la direction d'école pour les
 
 cours de formation continue qui sont fréquentés pendant les heures d'enseignement.
-
 2 Les congés visés à l'alinéa 1 peuvent être accordés pour un total de six jours ouvrés maximum par année au corps
 
 enseignant de l'école obligatoire [Teneur du 10. 1. 2013] .
 3 Aucune autorisation n'est requise pour les cours de formation continue visés à l'alinéa 1 qui sont déclarés
 
 obligatoires par la Direction de l'instruction publique.
+
 7.2.2 Financement
 Art. 71
 Cours de formation continue obligatoires
@@ -1004,12 +989,12 @@ raisons personnelles ou interrompt son activité d'enseignement dans une école 
 corps enseignant au cours de sa formation ou dans un délai déterminé après celle-ci.
 7.2.3 Congé de formation
 Art. 73
-
 Principe
 1 Les membres du corps enseignant peuvent demander à la Direction de l’instruction publique jusqu’à trois congés de
 
 formation payés pour de la formation continue à des fins professionnelles au cours de leur carrière d’enseignement.
 Ces congés de formation ne doivent pas dépasser six mois au total.
+
 2 Les congés de formation sont accordés dans les limites des moyens financiers disponibles.
 3 En règle générale, un congé de formation est accordé au plus tôt au bout de huit années d’enseignement dans une
 
@@ -1064,11 +1049,11 @@ Remplacement
 
 ont été causés par le corps enseignant de l'école obligatoire [Teneur du 10. 1. 2013] .
 Art. 79
-
 Obligation d’enseigner
 1 Les membres du corps enseignant qui quittent le service de l’école bernoise dans les trois ans qui suivent le congé
 
 de formation doivent rembourser un tiers des frais occasionnés par le congé pour toute année scolaire non achevée.
+
 Est réservée la démission à la suite d’une maladie ou d’un accident ou la résiliation par l’autorité d’engagement.
 2 La Section du personnel de l’Office des services centralisés de la Direction de l’instruction publique peut déduire du
 
@@ -1152,9 +1137,9 @@ Art. 83
 4. Indemnités
 Les membres des commissions sont indemnisés selon le tarif en vigueur prévu par l’ordonnance du 2 juillet 1980
 concernant les indemnités journalières et de déplacement des membres de commissions cantonales [ RSB 152.256] .
-
 8. Activités parascolaires
 8.1 Exercice de charges publiques
+
 Art. 84
 1 Sur présentation d’une demande, l’autorité d’engagement accorde un congé payé pour une durée équivalente à trois
 
@@ -1214,11 +1199,11 @@ OPers.
 9. Direction et administration d'école
 9.1 Tâches et compétences
 Art. 89
-
 Direction d'école
 1 La direction d'école est responsable de la direction de l'école ou de l'école enfantine [Teneur du 3. 3. 2010] . Elle
 
 accomplit notamment les tâches suivantes:
+
 a
 
 la conduite du personnel,
@@ -1374,11 +1359,11 @@ Art. 97
 Les prétentions patrimoniales relèvent de l’Office des services centralisés de la Direction de l’instruction publique.
 11. Dispositions transitoires et finales
 Art. 98
-
 Compétences en matière d’engagement dans les écoles supérieures de commerce rattachées aux écoles de maturité
 Les dispositions actuelles relatives aux compétences en matière d’engagement dans les écoles supérieures de
 commerce rattachées à une école de maturité restent applicables jusqu’à l’entrée en vigueur de la loi du 27 mars 2007
 sur les écoles moyennes [RSB 433.12].
+
 Art. 99
 Autorisations accordées en vertu de l’ancienne législation
 Les autorisations accordées en vertu de l’ancienne législation restent en vigueur. Si elles ont été délivrées pour une
@@ -1433,11 +1418,11 @@ Les actes législatifs suivants sont modifiés:
 (OO INS) [RSB 152.221.181]:
 2. Ordonnance du 30 janvier 1985 sur les jardins d'enfants (OJE) [Abrogée par O du 10. 1. 2013 sur l'école
 obligatoire (OEO); RSB 432.211.1]:
-
 3. Ordonnance du 4 août 1993 sur l'école obligatoire (OEO) [Abrogée, actuellement O du 10. 1. 2013 sur l'école
 obligatoire (OEO); RSB 432.211.1]:
 4. Ordonnance du 27 novembre 1996 sur les écoles de maturité (OEMa) [Abrogée par O du 7. 11. 2007 sur les
 écoles moyennes (OEM); RSB 433.121]:
+
 5. Ordonnance du 9 novembre 2005 sur la formation professionnelle, la formation continue et l'orientation
 professionnelle (OFOP) [RSB 435.111]:
 6. Ordonnance du 5 avril 2005 sur les écoles cantonales de maturité spécialisée (OEMSp) [Abrogée par O du 7.
@@ -2171,3 +2156,9 @@ les titres 9, 9.2, 9.2a à 9.2c, les articles 90 à 95, l'annexe 4;
 c
 
 les chiffres II. 3. (art. 39 OEM) ainsi que II. 4. (art. 46 et 47 OFOP).
+
+22.10.2014 O
+ROB 14–96 (II.); O sur le personnel (OPers); en vigueur dès le 1. 1. 2015
+29.10.2014 O
+ROB 14–104 (II.); O sur la formation professionnelle, la formation continue et l'orientation professionnelle (OFOP); en
+vigueur dès le 1. 1. 2015
