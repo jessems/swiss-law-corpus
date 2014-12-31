@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "750.1"
 title: "Energiegesetz"
 lang: "de"
-version: "2012-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/750.1/versions/852/show_as_json"
+version: "2015-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/750.1/versions/863/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1992"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Energiegesetz
 
 (kEnG)
 
-vom 24.09.2001 (Stand 01.01.2012)
+vom 24.09.2001 (Stand 01.01.2015)
 
 Der Kantonsrat von Appenzell Ausserrhoden,
 
@@ -269,9 +269,9 @@ Förderungsleistungen nach lit. a-c richten sich nach der eingesparten respektiv
 
 <sup>1</sup> Der Kanton errichtet einen Fonds zur Finanzierung von Massnahmen nach Art. 18 Abs. 1.
 
-<sup>2</sup> Der Fonds wird geäufnet mit einem Drittel der Erträge aus Beteiligungen an Energiegesellschaften sowie aus allgemeinen Staatsmitteln bis zu einer maximalen Höhe von 4,5 Millionen Franken.
+<sup>2</sup> Der Fonds wird im Rahmen der verfügbaren Mittel geäufnet bis zu einer maximalen Höhe von 4,5 Millionen Franken. \*
 
-<sup>3</sup> Der Kantonsrat legt den Beitrag des Kantons im Voranschlag so fest, dass der Fonds für das Voranschlagsjahr eine minimale Höhe von 1,5 Millionen Franken aufweist.
+<sup>3</sup> Der Kantonsrat legt den Beitrag des Kantons im Voranschlag fest. \*
 
 <sup>4</sup> Der Fonds ist Bestandteil der Staatsrechnung.
 
@@ -380,6 +380,8 @@ Lf. Nr. / Abl. 761
 | 21.02.2011 | 01.01.2012 | Art. 18 Abs. 2 | geändert | 1196 / 2011, S. 248 |
 | 21.02.2011 | 01.01.2012 | Art. 18a | eingefügt | 1196 / 2011, S. 248 |
 | 21.02.2011 | 01.01.2012 | Art. 23 Abs. 1 | geändert | 1196 / 2011, S. 248 |
+| 16.06.2014 | 01.01.2015 | Art. 18a Abs. 2 | geändert | 1266 / 2014, S. 688 |
+| 16.06.2014 | 01.01.2015 | Art. 18a Abs. 3 | geändert | 1266 / 2014, S. 688 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -436,6 +438,8 @@ Lf. Nr. / Abl. 761
 | Art. 18 Abs. 1, e) | 21.02.2011 | 01.01.2012 | eingefügt | 1196 / 2011, S. 248 |
 | Art. 18 Abs. 2 | 21.02.2011 | 01.01.2012 | geändert | 1196 / 2011, S. 248 |
 | Art. 18a | 21.02.2011 | 01.01.2012 | eingefügt | 1196 / 2011, S. 248 |
+| Art. 18a Abs. 2 | 16.06.2014 | 01.01.2015 | geändert | 1266 / 2014, S. 688 |
+| Art. 18a Abs. 3 | 16.06.2014 | 01.01.2015 | geändert | 1266 / 2014, S. 688 |
 | Art. 23 Abs. 1 | 21.02.2011 | 01.01.2012 | geändert | 1196 / 2011, S. 248 |
 | Art. 25 Abs. 2 | 13.09.2010 | 01.01.2011 | geändert | 1173 / 2010, S. 1124 |
 
