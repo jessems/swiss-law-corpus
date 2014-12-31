@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "601.80"
 title: "Règlement d'exécution de la loi sur les subventions"
 lang: "fr"
-version: "2014-01-21"
-source: "https://www.lexfind.ch/tolv/54843/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/54845/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10316"
 format: "pdf"
 ---
@@ -18,7 +18,8 @@ Règlement d'exécution
 de la loi sur les subventions (RELSub)
 
 Etat au
-21 janvier 2014
+er
+1 janvier 2015
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur les subventions, du 1er février 19991);
@@ -111,15 +112,20 @@ Le rapport doit être soumis pour préavis au département.
 Charges et
 conditions
 
-Art. 6 Par le biais de charges et de conditions, les subventions peuvent en
+Art. 63) 1Par le biais de charges et de conditions, les subventions peuvent en
 particulier imposer aux bénéficiaires, dans la mesure où les circonstances le
 permettent, de manière cumulative ou non:
 a) le respect des dispositions générales ou particulières relatives à la
 protection des travailleurs et à l'égalité dans le secteur concerné;
 b) le respect des obligations sociales et fiscales;
 c) une participation active dans le secteur de la formation continue ou des
-apprentis.
+apprentis;
+d) d'autres conditions en termes de gestion.
+2
 
+Pour les cautionnements s’appliquent par ailleurs les dispositions de l'article 8
+du règlement général d’exécution de la loi sur les finances de l’Etat et des
+Communes (RLFinEC), du 20 août 20144).
 Catégorie
 
 Art. 7 La catégorie de la subvention est déterminée par l'inventaire si elle ne
@@ -160,6 +166,18 @@ matière de subventions.
 
 Il soumet à cet effet à l'approbation du Conseil d'Etat une méthodologie, une
 organisation et une planification appropriées.
+
+3)
+4)
+
+2
+
+er
+
+Teneur selon R du 20 août 2014 (RSN 601.0; FO 2014 N° 35) avec effet au 1 janvier 2015
+RSN 601.0
+
+601.80
 3
 
 Les départements concernés sont chargés d'effectuer les contrôles.
@@ -174,9 +192,6 @@ Les départements concernés proposent au Conseil d'Etat les modifications
 législatives nécessaires pour adapter la législation aux principes de la loi sur
 les subventions.
 
-2
-
-601.80
 CHAPITRE 4
 Octroi des subventions
 Autorité
@@ -249,20 +264,17 @@ ratifiées par le Conseil d'Etat.
 
 Elles doivent notamment porter sur le montant et la nature de l'enveloppe
 budgétaire.
+
+3
+
+601.80
 4
 
 L'enveloppe budgétaire doit être liée à un mandat de prestations définissant
 clairement les objectifs à atteindre et prévoyant les dispositions financières à
 prendre lorsqu'elle n'est pas entièrement utilisée ou dépassée.
-Compensation des Art. 16a3) 1Avant tout versement d’une aide financière, l’autorité compétente
+Compensation des Art. 16a5) 1Avant tout versement d’une aide financière, l’autorité compétente
 aides financières informe le service financier de l’octroi de la subvention.
-3)
-
-Introduit par A du 20 décembre 2006 (FO 2006 N° 98)
-
-3
-
-601.80
 2
 
 Le service financier compense l’aide financière avec les dettes échues dues à
@@ -280,7 +292,7 @@ ne donne pas lieu à indemnisation.
 2
 
 Le traitement des données personnelles est régi par la loi cantonale sur la
-protection de la personnalité, du 14 décembre 19824).
+protection de la personnalité, du 14 décembre 19826).
 3
 
 L'autorité compétente ne peut exiger, de la part des personnes soumises à
@@ -291,9 +303,9 @@ subventions requiert ces informations.
 Organe de
 révision
 
-Art. 185) 1L'organe de révision doit répondre aux conditions prévues par la loi
+Art. 187) 1L'organe de révision doit répondre aux conditions prévues par la loi
 fédérale sur l'agrément et la surveillance des réviseurs (loi sur la surveillance
-de la révision, LSR), du 16 décembre 20056).
+de la révision, LSR), du 16 décembre 20058).
 2
 
 Il procède en principe à un contrôle ordinaire.
@@ -329,13 +341,15 @@ Le présent règlement entre en vigueur immédiatement.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-4)
 5)
-
 6)
+7)
+
+8)
 
 4
 
+Introduit par A du 20 décembre 2006 (FO 2006 N° 98)
 RSN 150.30
 Teneur selon A du 13 août 2008 (FO 2008 N° 39) et A du 21 janvier 2014 (FO 2014 N° 4)
 avec effet immédiat
