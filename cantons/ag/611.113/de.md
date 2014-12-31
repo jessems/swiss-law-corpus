@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "611.113"
 title: "Verordnung über die Verwendung der Mittel des Swisslos-Sportfonds"
 lang: "de"
-version: "2013-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/611.113/versions/1784/show_as_json"
+version: "2015-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/611.113/versions/2061/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/632"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Verwendung der Mittel des Swisslos-Sportfonds \*
 
 (Swisslos-Sportfonds-Verordnung)
 
-Vom 07.07.1993 (Stand 01.08.2013)
+Vom 07.07.1993 (Stand 01.01.2015)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -182,7 +182,7 @@ beschliesst:
 
 ###### § 23a \* Verzinsung des Fondsbestandes; Verwaltungskosten
 
-<sup>1</sup> Der einen Sockelbetrag von 10 Mio. Franken im Jahresdurchschnitt überschiessende Betrag wird gemäss § 28 Abs. 2 der Verordnung über die wirkungsorientierte Steuerung von Aufgaben und Finanzen (VAF) vom 5. Dezember 2012[^4] verzinst. Die Verwaltungskosten sind mit dem Sockelbetrag abgegolten. \*
+<sup>1</sup> Der einen Sockelbetrag von 10 Mio. Franken im Jahresdurchschnitt überschiessende Betrag wird gemäss § 28 Abs. 2 der Verordnung über die wirkungsorientierte Steuerung von Aufgaben und Finanzen (VAF) vom 5. Dezember 2012[^4] verzinst. \*
 
 # 3. Schluss- und Übergangsbestimmungen
 
@@ -249,6 +249,7 @@ Bd. 14 S. 445
 | 05.12.2012 | 01.08.2013 | Ingress | geändert | 2013/1-17 |
 | 05.12.2012 | 01.08.2013 | § 23 Abs. 1 | geändert | 2013/1-17 |
 | 05.12.2012 | 01.08.2013 | § 23a Abs. 1 | geändert | 2013/1-17 |
+| 17.12.2014 | 01.01.2015 | § 23a Abs. 1 | geändert | 2014/6-22 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -270,6 +271,7 @@ Bd. 14 S. 445
 | § 23a | 06.08.1997 | 01.01.1997 | eingefügt | 1997 S. 238 |
 | § 23a Abs. 1 | 29.06.2005 | 01.09.2005 | geändert | 2005 S. 344 |
 | § 23a Abs. 1 | 05.12.2012 | 01.08.2013 | geändert | 2013/1-17 |
+| § 23a Abs. 1 | 17.12.2014 | 01.01.2015 | geändert | 2014/6-22 |
 | § 24 Abs. 1 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 422 |
 
 [^1]: SAR 612.310
