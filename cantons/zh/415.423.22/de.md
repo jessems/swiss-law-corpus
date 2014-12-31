@@ -1,77 +1,88 @@
 ---
 jurisdiction: "ZH"
 number: "415.423.22"
-title: "Rahmenordnung für den Master of Science (MSc) in Informatik an der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich"
+title: "Rahmenverordnung für den Master of Science (MSc) in Informatik an der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich"
 lang: "de"
-version: "2012-03-01"
-source: "https://www.lexfind.ch/tolv/131294/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/131296/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23350"
 format: "pdf"
 ---
 
-Rahmenordnung für den Master of Science (MSc)
+Master of Science (MSc) in Informatik
 
 415.423.22
 
-Rahmenordnung
+Rahmenverordnung
 für den Master of Science (MSc) in Informatik
 an der Wirtschaftswissenschaftlichen Fakultät
 der Universität Zürich
-(vom 10. April 2006)1
+(vom 25. August 2014)1, 2
 Der Universitätsrat beschliesst:
 
 1. Allgemeine Bestimmungen
-§ 1. 1 Diese Rahmenordnung regelt das Masterstudium in Infor- Anwendungsmatik an der Wirtschaftswissenschaftlichen Fakultät der Universität bereich
+§ 1. 1 Diese Rahmenverordnung regelt das Masterstudium in In- Anwendungsformatik an der Wirtschaftswissenschaftlichen Fakultät der Universität bereich
 Zürich.
 2 Spezielle Regelungen aus bilateralen Vereinbarungen mit Fakultäten anderer Hochschulen betreffend Masterstudiengänge (gemeinsame Abschlüsse) bleiben vorbehalten.
 § 2. 1 Das Masterstudium vermittelt den Studierenden eine fort- Ausrichtung des
-geschrittene wissenschaftliche Bildung und die Fähigkeit zum selbst- Studiums und
-ständigen wissenschaftlichen Arbeiten. Es befähigt zum Übertritt in akademischer
-Grad
+geschrittene wissenschaftliche Bildung und die Fähigkeit zum selbst- Studiums
+ständigen wissenschaftlichen Arbeiten. Es befähigt zum Übertritt in
 wissenschaftlich orientierte Berufsfelder und zum Weiterstudium auf
 der Doktoratsstufe.
-2 Die Fakultät verleiht für ein bestandenes Masterstudium den akademischen Grad eines Master of Science in Informatik. Die Fakultät
-kann diesen Titel mit zusätzlichen Angaben zur gewählten Studienrichtung versehen.
-3 Der Studienabschluss erfolgt in einer der in der Studienordnung
-aufgeführten Studienrichtungen. Die Studienordnung regelt die Einzelheiten.
-4 Der akademische Grad «Master of Science» wird mit «MSc» abgekürzt. Er kann mit dem Zusatz «Universität Zürich» bzw. «University
-of Zurich» (abgekürzt «UZH») geführt werden.
-§ 3. Die Fakultät erlässt eine Studienordnung, in der insbesondere Studienordnung
-die Anforderungen für den Masterabschluss in den einzelnen Studienrichtungen, die Modalitäten der Prüfungen und Leistungsnachweise
-sowie die Vergabe von Kreditpunkten geregelt werden.
+2 Der Studienabschluss erfolgt in einem der in der Studienordnung
+aufgeführten Schwerpunkte. Die Studienordnung regelt die Einzelheiten.
+§ 3. 1 Die Wirtschaftswissenschaftliche Fakultät verleiht für einen Titel
+erfolgreich absolvierten Masterstudiengang folgenden Titel: «Master
+of Science UZH in Informatik». Die Verleihung des Titels erfolgt durch
+die Aushändigung der unterzeichneten Urkunde.
+2 Der Titel «Master of Science UZH» wird mit «MSc UZH» abgekürzt.
+3 Die Fakultät kann wissenschaftliche Ausrichtungen präzisieren.
+Die Präzisierung erfolgt mit dem Zusatz «in» im Titel. Die wissenschaftliche Ausrichtung soll in der Regel in deutscher Sprache benannt
+werden. Bei Programmen, die weitestgehend auf Englisch unterrichtet
+und absolviert werden, kann die wissenschaftliche Präzisierung in englischer Sprache erfolgen. Soweit eine Präzisierung vorgenommen wird,
+ist diese in der Studienordnung aufzunehmen.
 
-1. 4. 12 - 76
+1. 1. 15 - 87
 
 1
 
 415.423.22
+
+Master of Science (MSc) in Informatik
+
+Studienordnung
+
+§ 4. Die Fakultät erlässt eine Studienordnung, in der insbesondere
+die Anforderungen für den Masterabschluss in den einzelnen Schwerpunkten, die Modalitäten der Prüfungen und Leistungsnachweise sowie
+die Vergabe von ECTS Credits geregelt werden.
+
 Prüfungsdelegierte oder
 Prüfungsdelegierter
 
-Rahmenordnung für den Master of Science (MSc)
-
-§ 4. 1 Zur Behandlung von Anträgen im Zusammenhang mit der
+§ 5. 1 Zur Behandlung von Anträgen im Zusammenhang mit der
 Erbringung, Anerkennung und Anrechnung von Studienleistungen
-bestimmt der Lehrbereich eine Prüfungsdelegierte oder einen Prüfungsdelegierten.
+bestimmt die Fakultät eine Prüfungsdelegierte oder einen Prüfungsdelegierten.
 2 Die Fakultät überträgt der oder dem Prüfungsdelegierten die notwendigen Entscheidungsbefugnisse.
 
-2. Module und Kreditpunkte
-Kreditpunktesystem
+2. Module und ECTS Credits
+ECTS Credits
 
-§ 5. 1 Zur Messung aller Studienleistungen wird das European
+§ 6. 1 Zur Messung aller Studienleistungen wird das European
 Credit Transfer System (ECTS) verwendet.
-2 Das Curriculum wird so gestaltet, dass Vollzeit-Studierende 60 Kreditpunkte pro Jahr erwerben können. Ein Punkt entspricht einem Arbeitspensum von etwa 30 Stunden.
+2 Das Curriculum wird so gestaltet, dass Vollzeitstudierende 60 ECTS
+Credits pro Jahr erwerben können. Ein ECTS Credit entspricht einem
+Arbeitspensum von etwa 30 Stunden.
 
 Module
 
-§ 6. 1 Die Lerninhalte werden in inhaltlich und zeitlich kohärente
+§ 7. 1 Die Lerninhalte werden in inhaltlich und zeitlich kohärente
 Einheiten, die sogenannten Module, gegliedert.
-2 Für jedes bestandene Modul wird eine Anzahl von Kreditpunkten
+2 Für jedes bestandene Modul wird eine Anzahl von ECTS Credits
 vergeben, die dem für das Bestehen des Moduls erforderlichen mittleren Aufwand entspricht.
-3 Für das Bestehen eines Moduls muss ein expliziter Leistungsnachweis erbracht werden. Die Vergabe von Punkten auf der Basis blosser
-Anwesenheit ist ausgeschlossen.
-4 Die Punkte für ein Modul werden entweder vollständig oder gar
-nicht vergeben.
+3 Für das Bestehen eines Moduls muss ein expliziter Leistungsnachweis erbracht werden. Die Vergabe von ECTS Credits auf der
+Basis blosser Anwesenheit ist ausgeschlossen.
+4 Die ECTS Credits für ein Modul werden entweder vollständig
+oder gar nicht vergeben.
 5 Module erstrecken sich in der Regel über ein Semester.
 
 Modultypen
@@ -79,364 +90,353 @@ Modultypen
 –
 –
 –
-Information
 
-§ 7. 1 Es wird unterschieden zwischen
-Pflichtmodulen, die für alle Studierenden einer Studienrichtung
+2
+
+§ 8. 1 Es wird unterschieden zwischen
+Pflichtmodulen, die für alle Studierenden eines Schwerpunktes
 obligatorisch sind,
 Wahlpflichtmodulen, die aus einer vorgegebenen Liste auszuwählen sind,
 Wahlmodulen, die frei wählbar sind.
 2 Die Studienordnung regelt die Einzelheiten.
 
-§ 8. Für jedes Modul wird in geeigneter Form bekannt gegeben,
-welche Qualifikationen es vermittelt, unter welchen Voraussetzungen
-es absolviert werden kann, wie viele Punkte erworben werden können
-und welche Leistungen für das Bestehen erforderlich sind.
-
-2
-
-Rahmenordnung für den Master of Science (MSc)
+Master of Science (MSc) in Informatik
 
 415.423.22
 
-§ 9. 1 Abschlussqualifikationen werden erworben, indem – durch Erwerb der
-Bestehen von Modulen und unter Einhaltung der in der Studien- Abschlussordnung genannten Bedingungen – die für den betreffenden Abschluss qualifikation
-erforderliche Anzahl von Punkten erreicht wird.
-2 Im Rahmen der Bestimmungen dieser Rahmenordnung regelt die
-Studienordnung im Einzelnen, welche Module für den Masterabschluss
-in einer Studienrichtung erfolgreich absolviert werden können oder
-müssen.
-§ 10. 1 Die beim Absolvieren eines Moduls erzielten Leistungen Leistungswerden bewertet. Es wird zwischen benoteten und unbenoteten Mo- bewertung
-dulen unterschieden.
-2 Für benotete Module werden Noten von 6 bis 1 vergeben, wobei
-6 die beste und 1 die geringste Leistung bezeichnet. Viertelnoten sind
-zulässig. Noten unter 4 sind ungenügend.
-3 Ein benotetes Modul ist bestanden, wenn im zugehörigen Leistungsnachweis eine Note von 4 oder besser erzielt worden ist.
-4 Bei unbenoteten Modulen wird beim Leistungsnachweis zwischen
-«bestanden» und «nicht bestanden» unterschieden.
-§ 11. 1 Ein nicht bestandenes Modul kann beliebig oft wiederholt Wiederholung
-werden, sofern das Modul weiter im Lehrangebot ist und allfällige
-zeitliche Restriktionen gemäss § 25 sowie die Höchstgrenze für die
-Gesamtzahl der Fehlversuche gemäss § 28 eingehalten werden. Jeder
-nicht bestandene Leistungsnachweis zählt als Fehlversuch. Es besteht
-kein Anrecht auf eine unmittelbare Wiederholung nach einem nicht
-bestandenen Modul.
+§ 9. Für jedes Modul wird in geeigneter Form bekannt gegeben, Information
+welche Qualifikationen es vermittelt, unter welchen Voraussetzungen
+es absolviert werden kann, wie viele ECTS Credits erworben werden
+können und welche Leistungen für das Bestehen erforderlich sind.
+§ 10. 1 Abschlussqualifikationen werden erworben, indem – durch Erwerb der
+Bestehen von Modulen und unter Einhaltung der in der Studienord- Abschlussnung genannten Bedingungen – die für den betreffenden Abschluss qualifikation
+erforderliche Anzahl von ECTS Credits erreicht wird.
+2 Im Rahmen der Bestimmungen dieser Rahmenverordnung regelt
+die Studienordnung im Einzelnen, welche Module für den Masterabschluss in einem Schwerpunkt erfolgreich absolviert werden können
+oder müssen.
+§ 11. 1 Leistungsnachweise werden benotet oder mit «bestanden»/ Leistungs«nicht bestanden» bewertet. Welche Leistungsnachweise benotet wer- bewertung
+den, regelt die Studienordnung.
+2 Für benotete Leistungsnachweise werden Noten von 6 bis 1 vergeben, wobei 6 die höchste und 1 die geringste Note bezeichnet. Note
+4 oder höher ist genügend. Halb- und Viertelnoten sind zulässig, Halbnotenschritte werden bevorzugt.
+3 Werden Teilnoten gebildet, so sind auch diese in Halb- bzw. Viertelnoten anzugeben. Bei der Verrechnung von Teilnoten sind Halbbzw. Viertelnotenschritte einzuhalten.
+§ 12. 1 Ein nicht bestandenes Modul kann beliebig oft wiederholt Wiederholung
+werden, sofern das Modul weiter im Lehrangebot ist und allfällige zeitliche Restriktionen gemäss § 27 sowie die Höchstgrenze für die Gesamtzahl der Fehlversuche gemäss § 31 eingehalten werden. Jeder nicht
+bestandene Leistungsnachweis zählt als Fehlversuch. Es besteht kein
+Anrecht auf eine unmittelbare Wiederholung nach einem nicht bestandenen Modul.
 2 Eine nicht genügende Masterarbeit kann einmal wiederholt werden, wobei ein neues Thema gestellt wird.
 3 Wurde ein Modul bestanden, so können für das gleiche oder ein
-inhaltlich ähnliches Modul keine weiteren Punkte erworben werden.
-Ausserdem ist es nicht möglich, durch erneutes Absolvieren solcher
-Module eine bessere Benotung zu erreichen. In Zweifelsfällen entscheidet die oder der Prüfungsdelegierte über die Ähnlichkeit von Modulen, insbesondere im Zusammenhang mit § 13.
-§ 12. 1 Nach Ende jedes Semesters erhalten die Studierenden einen LeistungsLeistungsausweis («Transcript of Records») ihrer bisherigen Studien- ausweis
-leistungen. Dieser enthält eine Aufstellung über alle bisher absolvierten Module mit den dafür vergebenen Punkten und Noten. Er weist
-sowohl die bestandenen als auch die nicht bestandenen Module aus.4
+inhaltlich ähnliches Modul keine weiteren ECTS Credits erworben
+werden. Ausserdem ist es nicht möglich, durch erneutes Absolvieren
+solcher Module eine bessere Benotung zu erreichen. In Zweifelsfällen
+entscheidet die oder der Prüfungsdelegierte über die Ähnlichkeit von
+Modulen, insbesondere im Zusammenhang mit § 15.
 
-1. 4. 12 - 76
+1. 1. 15 - 87
 
 3
 
 415.423.22
 
-Rahmenordnung für den Master of Science (MSc)
+Master of Science (MSc) in Informatik
 
-2 Allfällige Unstimmigkeiten bezüglich der neu ausgewiesenen Leistungen sind dem Dekanat innerhalb von 30 Tagen schriftlich anzuzeigen. Der Entscheid des Dekanats unterliegt dem Rekurs an die Rekurskommission der Zürcher Hochschulen.
+Mitteilung der
+Studienresultate
+
+§ 13. 1 Nach Abschluss eines Semesters erhalten die Studierenden einen Leistungsausweis (Transcript of Records) über die bisher
+erbrachten Studienleistungen. Dieser enthält eine Aufstellung über
+alle bisher absolvierten Module mit den dafür vergebenen ECTS Credits und, soweit vorhanden, Noten. Er weist die bestandenen und nicht
+bestandenen Module aus. Bei Leistungen, die nicht an der UZH
+erbracht worden sind, wird zusätzlich angegeben, an welcher Universität die Leistungsüberprüfung stattgefunden hat.
+2 Der Leistungsausweis unterliegt bezüglich der neu ausgewiesenen Leistungen der Einsprache an die Prüfungsdelegierte oder den
+Prüfungsdelegierten. Die Einsprache ist innert 30 Tagen seit Erhalt
+beim Dekanat einzureichen.
+3 Der Einspracheentscheid unterliegt dem Rekurs an die Rekurskommission der Zürcher Hochschulen.
 
 Prüfungseinsicht
 
-§ 12 a.3 Zur Sicherstellung der Geheimhaltung von Prüfungsfragen können die Herausgabe der Prüfungsunterlagen und die Herstellung von Kopien oder Abschriften eingeschränkt oder verweigert sowie
-die Dauer der Einsichtnahme beschränkt werden.
+§ 14. Zur Sicherstellung der Geheimhaltung von Prüfungsfragen
+können die Herausgabe der Prüfungsunterlagen und die Herstellung
+von Kopien oder Abschriften eingeschränkt oder verweigert sowie die
+Dauer der Einsichtnahme beschränkt werden.
 
 3. Anerkennung von Leistungen
 Anerkennung
 von Leistungen
 
-§ 13. 1 Auf Antrag kann die oder der Prüfungsdelegierte Studienleistungen, die auf Master-Niveau in einem anderen Lehrbereich, an
+§ 15. 1 Auf Antrag kann die oder der Prüfungsdelegierte Studienleistungen, die auf Masterniveau in einem anderen Lehrbereich, an
 einer anderen Fakultät oder einer anderen anerkannten Hochschule
 erbracht worden sind, anerkennen.
 2 Bei der Anerkennung und Anrechnung ausserhalb des Lehrbereichs erbrachter Leistungen prüft die oder der Prüfungsdelegierte,
-ob die zur Anrechnung vorgesehenen Module den Bestimmungen dieser Rahmenordnung und der zugehörigen Studienordnung entsprechen.
+ob die zur Anrechnung vorgesehenen Module den Bestimmungen dieser Rahmenverordnung und der zugehörigen Studienordnung entsprechen.
 3 Es obliegt den Studierenden, die dafür notwendigen Unterlagen
 beizubringen.
 
 4. Erwerb von Leistungsnachweisen
 Prüfung
 
-§ 14. Als Prüfung im Sinne dieser Rahmenordnung gilt jeder
-Bestandteil eines Leistungsnachweises, der dem Erwerb von Punkten
-dient, zum Beispiel eine Klausur, eine mündliche Prüfung, ein Seminarvortrag usw.
+§ 16. Als Prüfung im Sinne dieser Rahmenverordnung gilt jeder
+Bestandteil eines Leistungsnachweises, der dem Erwerb von ECTS
+Credits dient, z. B. eine Klausur, eine mündliche Prüfung, ein Seminarvortrag usw.
 
-An- und
-Abmeldung
+4
 
-§ 15. 1 Für das Absolvieren jedes Moduls ist eine Anmeldung
-erforderlich. Modalitäten und Anmeldetermine werden in der Studienordnung geregelt und in geeigneter Form bekannt gegeben.
+Master of Science (MSc) in Informatik
+
+415.423.22
+
+§ 17. 1 Für das Absolvieren jedes Moduls ist eine Anmeldung An- und
+erforderlich. Modalitäten und Anmeldetermine werden in der Stu- Abmeldung
+dienordnung geregelt und in geeigneter Form bekannt gegeben.
 2 Die Studierenden können sich nur dann für ein Modul anmelden,
 wenn sie die Voraussetzungen erfüllen, die für das betreffende Modul
 aufgeführt sind. In begründeten Einzelfällen kann die oder der Prüfungsdelegierte Ausnahmen bewilligen.
 3 Die Abmeldung von einem Modul ohne Angabe von Gründen ist
 nur bis zu dem für das betreffende Modul aufgeführten Abmeldetermin möglich.
-
-4
-
-Rahmenordnung für den Master of Science (MSc)
-
-415.423.22
-
 4 Verspätete An- und Abmeldungen werden nicht entgegengenommen. Über Ausnahmen in Härtefällen entscheidet die oder der Prüfungsdelegierte.
-
-§ 16. 1 Ist eine Kandidatin oder ein Kandidat durch einen zwin- Prüfungsgenden Grund, der zum Zeitpunkt des Abmeldetermins nicht bestand verhinderung
+§ 18. 1 Ist eine Kandidatin oder ein Kandidat durch einen zwin- Prüfungsgenden Grund, der zum Zeitpunkt des Abmeldetermins nicht bestand verhinderung
 Prüfungsund nicht voraussehbar war, daran gehindert, an einer Prüfung teil- und
 abbruch
-zunehmen, so teilt sie oder er dies dem Lehrbereichssekretariat umgehend mit und reicht ein schriftliches Abmeldegesuch ein. Tritt ein solcher Verhinderungsgrund unmittelbar vor oder während einer Prüfung
-ein, so hat die Kandidatin oder der Kandidat den Rücktritt unverzüglich
-dem Lehrbereichssekretariat beziehungsweise bei begonnenen Prüfungen der Prüferin oder dem Prüfer (bei Klausuren der Prüfungsaufsicht)
-schriftlich mitzuteilen. Das Abmeldegesuch bzw. die schriftliche Mitteilung ist umgehend zusammen mit den entsprechenden Bestätigungen (z. B. Arztzeugnis) dem Lehrbereichssekretariat einzureichen. Die
-Einzelheiten regelt die Studienordnung.4
+zunehmen, so teilt sie oder er dies dem Dekanat umgehend mit und
+reicht ein schriftliches Abmeldegesuch ein. Tritt ein solcher Verhinderungsgrund unmittelbar vor oder während einer Prüfung ein, so hat die
+Kandidatin oder der Kandidat den Rücktritt unverzüglich dem Dekanat bzw. bei begonnenen Prüfungen der Prüferin oder dem Prüfer (bei
+Klausuren der Prüfungsaufsicht) schriftlich mitzuteilen. Das Abmeldegesuch bzw. die schriftliche Mitteilung ist umgehend zusammen mit
+den entsprechenden Bestätigungen (z. B. Arztzeugnis) dem Dekanat
+einzureichen. Die Einzelheiten regelt die Studienordnung.
 2 Ausgeschlossen ist die Geltendmachung von Gründen, die sich
 auf eine bereits abgelegte Prüfung beziehen, sofern diese Gründe für
 die Kandidatin oder den Kandidaten vor oder während der Prüfung
 erkennbar waren.
 3 Werden medizinische Gründe geltend gemacht, ist ein ärztliches
-Zeugnis vorzulegen. In Zweifelsfällen kann der Lehrbereich eine Ärztin oder einen Arzt seines Vertrauens hinzuziehen.
-§ 17. 1 Über die Genehmigung einer Abmeldung oder eines Prü- Abmeldung und
-fungsabbruches entscheidet die oder der Prüfungsdelegierte. Falls ein unentschuldigtes
-von
-Nichtbestehen der Prüfung aufgrund der vor Abbruch erzielten Prü- Fernbleiben
-einer Prüfung
+Zeugnis vorzulegen. In Zweifelsfällen kann die Fakultät eine Ärztin
+oder einen Arzt ihres Vertrauens hinzuziehen.
+§ 19. 1 Über die Genehmigung einer Abmeldung oder eines Prü- Abmeldung und
+fungsabbruches entscheidet die oder der Prüfungsdelegierte. Falls ein unentschuldigFernbleiben
+Nichtbestehen der Prüfung aufgrund der vor Abbruch erzielten Prü- tes
+von einer
 fungsleistungen feststeht, gilt die Prüfung als nicht bestanden.
-2 Bleibt eine Kandidatin oder ein Kandidat ohne genehmigte Abmeldung oder ohne zwingenden Verhinderungs- oder Abbruchsgrund
-einer Prüfung fern oder wird eine begonnene Prüfung nicht fortgesetzt, so gilt die Prüfung als nicht bestanden.
-§ 18. Wer an der Wirtschaftswissenschaftlichen Fakultät oder an Prüfungseiner anderen Hochschule in einem gleichartigen Studienfach wegen zulassung
-Nichtbestehens von Prüfungen oder wegen Nichteinhaltens von Prüfungsreglementen endgültig abgewiesen worden ist, wird zu keiner Prüfung mehr zugelassen.
-§ 19. 1 Prüfungsleistungen sind grundsätzlich in derjenigen Spra- Sprache
-che zu erbringen, in der das betreffende Modul gelehrt wird. Die Verwendung von Deutsch, Englisch, Französisch oder Italienisch an Stelle
-der vorgesehenen Sprache ist mit Zustimmung der Dozentin oder des
-Dozenten des betreffenden Moduls erlaubt.
-1. 4. 12 - 76
+Prüfung
+2 Bleibt eine Kandidatin oder ein Kandidat ohne genehmigte Abmeldung oder ohne zwingenden Verhinderungs- oder Abbruchsgrund einer
+Prüfung fern oder wird eine begonnene Prüfung nicht fortgesetzt, so
+gilt die Prüfung als nicht bestanden.
+
+1. 1. 15 - 87
 
 5
 
 415.423.22
 
-Rahmenordnung für den Master of Science (MSc)
+Master of Science (MSc) in Informatik
 
+Prüfungszulassung
+
+§ 20. Wer an der Wirtschaftswissenschaftlichen Fakultät oder an
+einer anderen Hochschule in einem gleichartigen Studienfach wegen
+Nichtbestehens von Prüfungen oder wegen Nichteinhaltens von Prüfungsreglementen endgültig abgewiesen worden ist, wird zu keiner
+Prüfung mehr zugelassen.
+
+Sprache
+
+§ 21. 1 Prüfungsleistungen sind grundsätzlich in derjenigen Sprache zu erbringen, in der das betreffende Modul gelehrt wird. Die Verwendung von Deutsch, Englisch, Französisch oder Italienisch anstelle
+der vorgesehenen Sprache ist mit Zustimmung der Dozentin oder des
+Dozenten des betreffenden Moduls erlaubt.
 2 Die Masterarbeit ist in deutscher oder englischer Sprache abzufassen. Der Lehrbereich kann die Abfassung in einer anderen Sprache
 bewilligen.
 
 Betrugshandlungen
 
-§ 20.4 1 Bei Betrugshandlungen oder Unredlichkeiten, insbesondere wenn jemand unerlaubte Hilfsmittel verwendet, während einer
+§ 22. 1 Bei Betrugshandlungen oder Unredlichkeiten, insbesondere wenn jemand unerlaubte Hilfsmittel verwendet, während einer
 Prüfung unerlaubterweise mit Dritten kommuniziert, Plagiate einreicht, die Masterarbeit nicht selbstständig verfasst hat oder die Zulassung gestützt auf unrichtige oder unvollständige Angaben erschlichen
 hat, erklärt die Fakultät den Leistungsausweis als nicht bestanden.
 2 Die Einleitung eines Disziplinarverfahrens bleibt vorbehalten.
 3 In der Regel werden die betroffenen Prüfungen für nicht bestanden und allenfalls bereits ausgestellte Leistungsausweise und Dokumente durch Beschluss des Fakultätsausschusses für ungültig erklärt.
-Abhängig von der Schwere des Falls sind leichtere oder weitergehende
+Abhängig von der Schwere des Falls sind leichtere oder weiter gehende
 Sanktionen möglich.
 4 Wurde aufgrund einer für ungültig erklärten Prüfung ein Titel
-gemäss § 2 verliehen, so ist dieser durch Fakultätsbeschluss abzuerkennen; allfällige Urkunden sind einzuziehen.
+gemäss § 3 verliehen, so ist dieser durch Fakultätsbeschluss abzuerkennen; allfällige Urkunden sind einzuziehen.
 
 5. Zulassung
 Zulassung
 
-§ 21. 1 Die Zulassung zum Masterstudium setzt grundsätzlich einen
+§ 23. 1 Die Zulassung zum Masterstudium setzt grundsätzlich einen
 Bachelorabschluss mit Informatikanteilen einer universitären Hochschule oder einen gleichwertigen Abschluss voraus.
 2 Inhaberinnen und Inhaber eines Bachelorabschlusses in Informatik der Universität Zürich sind zu den Masterstudiengängen in Informatik grundsätzlich ohne zusätzliche Bedingungen zugelassen.
 3 Entsprechende in- und ausländische universitäre Abschlüsse, die
 vom Lehrbereich generell oder im Einzelfall anerkannt worden sind,
 erlauben ebenfalls eine Zulassung ohne Bedingungen.
-4 Der Lehrbereich kann den Abschluss eines Masterstudiums vom
-Nachweis zusätzlicher Kenntnisse und Fähigkeiten abhängig machen,
-die während des Masterstudiums erworben werden müssen (Zulassung
+6
+
+Master of Science (MSc) in Informatik
+
+415.423.22
+
+4 Die Fakultät kann den Abschluss eines Masterstudiums vom Nachweis zusätzlicher Kenntnisse und Fähigkeiten abhängig machen, die
+während des Masterstudiums erworben werden müssen (Zulassung
 mit Auflagen).
 5 Von Inhaberinnen und Inhabern von Bachelordiplomen anderer
 Studienrichtungen kann vor der Zulassung der Erwerb zusätzlicher
 Kenntnisse und Fähigkeiten verlangt werden (Zulassung mit Bedingungen).
-
-6
-
-Rahmenordnung für den Master of Science (MSc)
-
-415.423.22
-
 6 Für die Zulassung zu spezialisierten Masterstudiengängen können
 für alle Bewerberinnen und Bewerber identische Bedingungen gestellt
 werden.
-7 Die Überprüfung der Abschlüsse für die Zulassung zum Masterstudium erfolgt nach Massgabe von Art. 3 der Bologna-Richtlinien2 der
+7 Die Überprüfung der Abschlüsse für die Zulassung zum Masterstudium erfolgt nach Massgabe von Art. 3 der Bologna-Richtlinien der
 Schweizerischen Universitätskonferenz.
 8 Die Studienordnung regelt die Einzelheiten.
-9 Studierende, die an einer anderen Hochschule in einem gleichartigen Studiengang vom Studium ausgeschlossen wurden, können nicht
-zugelassen werden.
+9 Studierende, die an einer anderen Hochschule in einem gleichartigen Studiengang vom Studium ausgeschlossen wurden, können
+nicht zugelassen werden.
 
 6. Studienstruktur
-§ 22. Für den Masterabschluss müssen insgesamt 120 Punkte Umfang des
-erworben werden. Bei einem Vollzeitstudium entspricht dies einer Stu- Masterstudiums
-diendauer von zwei Jahren.
-§ 23. 1 Das Masterstudium umfasst überwiegend Module aus Gebiete
-Gebieten der Informatik. Je nach gewählter Studienrichtung können
-weitere Module hinzukommen.
+§ 24. Für den Masterabschluss müssen insgesamt 120 ECTS Cre- Umfang des
+dits erworben werden. Bei einem Vollzeitstudium entspricht dies einer Masterstudiums
+Studiendauer von zwei Jahren.
+§ 25. 1 Das Masterstudium umfasst überwiegend Module aus Ge- Gebiete
+bieten der Informatik. Je nach gewähltem Schwerpunkt können weitere Module hinzukommen.
 2 Die Studienordnung regelt die Einzelheiten, insbesondere legt sie
-inhaltliche Bedingungen für den Erwerb von Punkten in bestimmten
-Gebieten und Veranstaltungsformen fest.
-§ 24. 1 Als Bestandteil des Masterstudiums ist eine Masterarbeit Masterarbeit
-im Umfang von 30 Punkten anzufertigen. Dies ist eine durch die Kandidatin oder den Kandidaten selbstständig abzufassende schriftliche
-Arbeit, welche eine Thematik aus der Informatik behandelt. Die Studienordnung regelt die Einzelheiten.
-2 Die Frist für das Verfassen der Masterarbeit beträgt sechs Monate.
-Verspätet eingereichte Masterarbeiten gelten als nicht bestanden.
+inhaltliche Bedingungen für den Erwerb von ECTS Credits in bestimmten Gebieten und Veranstaltungsformen fest.
+§ 26. 1 Als Bestandteil des Masterstudiums ist eine Masterarbeit Masterarbeit
+im Umfang von 30 ECTS Credits anzufertigen. Dies ist eine durch die
+Kandidatin oder den Kandidaten selbstständig abzufassende schriftliche Arbeit, die eine Thematik aus der Informatik behandelt. Die Studienordnung regelt die Einzelheiten.
+2 Die Frist für das Verfassen der Masterarbeit beträgt sechs Monate. Verspätet eingereichte Masterarbeiten gelten als nicht bestanden.
+
+1. 1. 15 - 87
+
+7
+
+415.423.22
+
+Master of Science (MSc) in Informatik
+
 3 Wird die Kandidatin oder der Kandidat nach Antritt der Masterarbeit ganz oder teilweise arbeitsunfähig oder verhindern andere, nicht
 in der Gewalt der Kandidatin oder des Kandidaten stehende Gründe
 eine fristgerechte Abgabe der Arbeit, so entscheidet die oder der
 Prüfungsdelegierte über eine Verlängerung der Frist oder über einen
 Abbruch der Masterarbeit. Mit Bewilligung abgebrochene Masterarbeiten gelten als nicht angetreten.
 
-1. 4. 12 - 76
-
-7
-
-415.423.22
-
-Rahmenordnung für den Master of Science (MSc)
-
 7. Studienabschluss
 Anmeldung
 zum Masterabschluss
 
-§ 25. 1 Wenn eine Kandidatin oder ein Kandidat die für den Masterabschluss erforderlichen Studienleistungen erbracht hat, meldet sie
-oder er sich im Lehrbereichssekretariat für den Masterabschluss an.
-2 Für den Masterabschluss können nur Punkte angerechnet werden, deren Erwerb nicht mehr als fünf Jahre zurückliegt. Stichtage sind
-der Tag der Anmeldung zum Masterabschluss einerseits und der letzte
-Tag des Semesters, in dem ein Punkt erworben wurde, anderseits.
+§ 27. 1 Wenn eine Kandidatin oder ein Kandidat die für den Masterabschluss erforderlichen Studienleistungen erbracht hat, meldet sie
+oder er sich im Dekanat für den Masterabschluss an.
+2 Für den Masterabschluss können nur ECTS Credits angerechnet
+werden, deren Erwerb nicht mehr als fünf Jahre zurückliegt. Stichtage
+sind der Tag der Anmeldung zum Masterabschluss einerseits und der
+letzte Tag des Semesters, in dem ein ECTS Credit erworben wurde,
+anderseits.
 3 In begründeten Fällen kann die oder der Prüfungsdelegierte die
-Anrechnung von Punkten, die zu einem früheren Zeitpunkt erworben
-worden sind, bewilligen.
+Anrechnung von ECTS Credits, die zu einem früheren Zeitpunkt erworben worden sind, bewilligen.
 
 Masterabschluss
 
-§ 26. 1 Das Masterstudium ist erfolgreich abgeschlossen, wenn
-unter Einhaltung der in der Studienordnung genannten Bedingungen
-insgesamt mindestens 120 Punkte erworben worden sind, die gemäss
-§ 25 Abs. 2 anrechenbar sind.
-2 Über die erforderliche Mindestpunktzahl hinaus können bis zu 30
-weitere Punkte für den Masterabschluss angerechnet werden, sofern
-die in dieser Rahmenordnung und der Studienordnung genannten
-Bedingungen erfüllt sind.
+§ 28. Das Masterstudium ist erfolgreich abgeschlossen, wenn unter
+Einhaltung der in der Studienordnung genannten Bedingungen insgesamt mindestens 120 ECTS Credits erworben worden sind, die gemäss
+§ 27 Abs. 2 anrechenbar sind.
 
-Benotung und
-Prädikate
+Anrechnung
+von Modulen
+an den Studienabschluss
 
-§ 27. 1 Der Notendurchschnitt ergibt sich aus dem mit der jeweiligen Punktzahl gewichteten Durchschnitt der Einzelnoten aller für
-den Masterabschluss angerechneten bestandenen benoteten Module
-des Masterstudiums. Die Berechnung des Notendurchschnitts erfolgt
-exakt, das Ergebnis wird auf zwei Nachkommastellen gerundet.
-2 Für besonders gute Abschlüsse werden aufgrund der erzielten
-Notendurchschnitte folgende Prädikate verliehen:
-– 5,5 bis 6: summa cum laude (mit Auszeichnung)
-– 5 bis unter 5,5: magna cum laude (sehr gut)
+§ 29. 1 Darüber hinaus können Studienleistungen im Umfang von
+maximal 10 ECTS Credits über die geforderten Studienleistungen
+hinaus an den Abschluss angerechnet werden. Für die Anrechnung
+werden die absolvierten Module grundsätzlich in chronologisch aufsteigender Reihenfolge berücksichtigt. Wenn nicht alle Module berücksichtigt werden können, werden bei Modulen, die im gleichen Semester absolviert wurden, die von den Studierenden bezeichneten Module
+an den Abschluss angerechnet. Einzelheiten regelt die Studienordnung.
+2 Darüber hinaus erbrachte Studienleistungen werden im Academic
+Record als «nicht an den Abschluss angerechnete Leistungen» ausgewiesen.
 
-Endgültige
-Abweisung
+Gewichtete
+Gesamtnote
 
-§ 28. 1 Wird die Masterarbeit auch im Wiederholungsfall als ungenügend bewertet oder sind in anderen Modulen, die für den Masterabschluss anrechenbar sind, insgesamt mehr als neun Fehlversuche
-gemäss § 11 unternommen worden, so hat die betreffende Kandidatin
-oder der betreffende Kandidat die geforderten Studienleistungen für
-den Masterabschluss endgültig nicht erbracht und wird vom weiteren
-Masterstudium der Informatik an der Universität Zürich ausgeschlossen.
-2 Werden Studienleistungen im Umfang von mehr als 20 Punkten
-gemäss § 13 angerechnet, so reduziert sich die Zahl der Fehlversuche
-auf sieben. Details regelt die Studienordnung.
-
+§ 30. 1 Der Abschluss wird mit einer gewichteten Gesamtnote
+bewertet. Die benoteten Module fliessen mit dem Gewicht ihrer ECTS
+Credits in die gewichtete Gesamtnote ein.
 8
 
-Rahmenordnung für den Master of Science (MSc)
+Master of Science (MSc) in Informatik
 
 415.423.22
 
-§ 29. Wenn Studienleistungen, die an einer anderen Hochschule Mindestoder in einem anderen Studiengang erbracht worden sind, für den Mas- leistungen bei
-terabschluss angerechnet werden, so gelten zusätzlich zu den allgemei- Anrechnung
-nen Bestimmungen von § 11 die folgenden Bedingungen:
-a. Mindestens 48 Punkte müssen an der Universität Zürich erworben
-werden, davon mindestens 36 in Informatik.
-b. Die Masterarbeit muss gemäss den Bestimmungen dieser Rahmenordnung sowie der Studienordnung angefertigt werden. Die Punkte
-für die Masterarbeit können nicht auf die gemäss lit. a erforderlichen Punkte angerechnet werden.
-§ 30. 1 Studienleistungen, die vor Aufnahme des Masterstudiums Leistungen vor
+2 Die Berechnung des Notendurchschnitts erfolgt exakt, das Ergebnis wird auf eine Nachkommastelle gerundet.
+3 Die Notenskala reicht von 6 bis 1, wobei 6 die höchste und 1 die
+geringste Note bezeichnet. Note 4 oder höher ist genügend.
+4 Für besonders gute Abschlüsse werden aufgrund der gewichteten
+Gesamtnote folgende Prädikate verliehen:
+a. ab 5,5 summa cum laude (hervorragend),
+b. ab 5,0 magna cum laude (gut).
+
+§ 31. 1 Wird die Masterarbeit auch im Wiederholungsfall als unge- Endgültige
+nügend bewertet oder sind in anderen Modulen, die für den Master- Abweisung
+abschluss anrechenbar sind, insgesamt mehr als neun Fehlversuche
+gemäss § 12 unternommen worden, so hat die betreffende Kandidatin
+oder der betreffende Kandidat die geforderten Studienleistungen für
+den Masterabschluss endgültig nicht erbracht und wird vom weiteren
+Masterstudium der Informatik an der Universität Zürich ausgeschlossen.
+2 Werden Studienleistungen im Umfang von mehr als 20 ECTS
+Credits gemäss § 15 angerechnet, so reduziert sich die Zahl der Fehlversuche auf sieben. Details regelt die Studienordnung.
+§ 32. Wenn Studienleistungen, die an einer anderen Hochschule Mindestoder in einem anderen Studiengang erbracht worden sind, für den leistungen bei
+Masterabschluss angerechnet werden, so gelten zusätzlich zu den all- Anrechnung
+gemeinen Bestimmungen von § 15 die folgenden Bedingungen:
+a. Mindestens 48 ECTS Credits müssen an der Universität Zürich
+erworben werden, davon mindestens 36 in Informatik.
+b. Die Masterarbeit muss gemäss den Bestimmungen dieser Rahmenverordnung sowie der Studienordnung angefertigt werden. Die
+ECTS Credits für die Masterarbeit können nicht an die gemäss
+lit. a erforderlichen ECTS Credits angerechnet werden.
+§ 33. 1 Studienleistungen, die vor Aufnahme des Masterstudiums Leistungen vor
 erbracht wurden, kann die oder der Prüfungsdelegierte für den Mas- Aufnahme des
 terabschluss anrechnen, wenn es sich um Leistungen auf dem Niveau Masterstudiums
 des Masterstudiums handelt.
-2 Für einen Bachelorabschluss angerechnete Punkte können nicht
-nochmals für das Masterstudium angerechnet werden.
+2 Für einen Bachelorabschluss angerechnete ECTS Credits können
+nicht nochmals für das Masterstudium angerechnet werden.
 
-8. Zeugnis, Urkunde und Diplomzusatz
-§ 31. Die Absolventinnen und Absolventen des Masterstudiums Dokumente
-erhalten drei Dokumente: das Zeugnis (Academic Record), die Urkunde und den Diplomzusatz (Diploma Supplement).
-§ 32. 1 Nach der Promotionssitzung des Fakultätsausschusses wird Zeugnis
-der Kandidatin oder dem Kandidaten ein Leistungsausweis als Zeugnis zugestellt. Dieses Zeugnis enthält die Ergebnisse sämtlicher gemäss
-§ 26 für den Masterabschluss angerechneten Module sowie den dabei
-erzielten Notendurchschnitt. Ferner werden mit entsprechenden Kennzeichnungen alle nicht bestandenen Module sowie alle an der Universität Zürich bestandenen, aber nicht für den Masterabschluss angerechneten Module des Masterstudiums ausgewiesen.
-2 Das Zeugnis (Academic Record) gilt als Ausweis über den
-bestandenen Masterabschluss.
-§ 33. 1 Die Ernennung zum Master of Science erfolgt durch die Ernennung
-Aushändigung der unterzeichneten Urkunde.
-2 Diese trägt das Siegel der Universität und der Fakultät sowie die
-Unterschriften der Rektorin oder des Rektors und der Dekanin oder
-des Dekans.
-3 Mit der Urkunde wird eine durch die Universität autorisierte
-englische Übersetzung der Urkunde abgegeben.
-
-1. 4. 12 - 76
+1. 1. 15 - 87
 
 9
 
 415.423.22
-Diplomzusatz
 
-Rahmenordnung für den Master of Science (MSc)
+Master of Science (MSc) in Informatik
 
-§ 34. Der Diplomzusatz (Diploma Supplement) ist eine standardisierte Erläuterung des Studienabschlusses. Er wird zusammen mit
-der Urkunde in deutscher und englischer Sprache abgegeben.
+8. Zeugnis, Diplomurkunde und Diplomzusatz
+Abschlussdokumente
+
+§ 34. Die Absolventinnen und Absolventen erhalten folgende
+Abschlussdokumente: die Diplomurkunde, das Diploma Supplement
+und den Academic Record (Abschlusszeugnis).
+
+Diplomurkunde
+
+§ 35. 1 Die Diplomurkunde trägt das Siegel der Universität und
+der Fakultät sowie die Unterschrift der Rektorin bzw. des Rektors der
+Universität Zürich sowie der Dekanin oder des Dekans der Fakultät.
+2 Die Diplomurkunde weist die gewichtete Gesamtnote und, soweit
+vorhanden, die Fachnoten sowie das erzielte Prädikat aus.
+3 Sie wird in deutscher Sprache ausgefertigt. Mit der Urkunde wird
+eine englische Übersetzung abgegeben.
+
+Diploma
+Supplement
+
+§ 36. Das Diploma Supplement ist eine standardisierte Erläuterung des Studienabschlusses. Es wird in deutscher und englischer Sprache ausgestellt.
+
+Academic
+Record
+
+§ 37. 1 Im Academic Record (Abschlusszeugnis) werden alle an
+den Abschluss angerechneten sowie die anerkannten, aber nicht an
+den Abschluss angerechneten Leistungen mit der jeweiligen Bewertung ausgewiesen; ferner werden die Note und der Titel der Masterarbeit aufgeführt. Anerkannte Studienleistungen werden im Academic
+Record als «nicht an den Abschluss angerechnete Leistungen» ausgewiesen. Bei Leistungen, die nicht an der UZH erbracht worden sind,
+wird zusätzlich angegeben, an welcher Universität die Leistungsüberprüfung stattgefunden hat.
+2 Der Academic Record wird in deutscher Sprache ausgestellt.
 
 9. Schluss- und Übergangsbestimmungen
 Sonderfälle
 
-§ 35. Fälle, die von dieser Rahmenordnung nicht oder nicht ausreichend erfasst sind, werden durch Beschluss des Lehrbereichs geregelt.
+§ 38. Fälle, die von dieser Rahmenverordnung nicht oder nicht
+ausreichend erfasst sind, werden durch Beschluss der Fakultät geregelt.
 
-Übergangsbestimmungen
-
-§ 36. 1 Studierende, welche noch nach der Prüfungs- und Promotionsordnung für das Diplomstudium und das Doktorat in Informatik
-an der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich
-vom 26. Februar 2001 (PPO 2001) studieren, können ihr Studium noch
-nach PPO 2001 abschliessen, sofern sie das Diplom bis spätestens
-30. April 2010 erwerben.
-2 Alternativ werden Studierende des Diplomstudiums nach PPO
-2001 unter den folgenden Bedingungen zum Masterstudium in Informatik zugelassen:
-a. Vorprüfung bestanden
-b. Im Hauptstudium nach PPO 2001 mindestens 60 Punkte erworben,
-davon mindestens 18 Punkte in Informatik-Kernvorlesungen
-c. Mindestens 12 Wochen Tätigkeit in der Praxis im Rahmen des
-Studienprojekts absolviert
-3 Einzelheiten werden in vom Lehrbereich zu erlassenden Übergangsbestimmungen geregelt.
-4 Wer vom Diplomstudium nach PPO 2001 ins Masterstudium
-wechselt, verliert das Recht auf den Diplomabschluss nach PPO 2001.
-5 Für die vor Beginn des Masterstudiums erbrachten Leistungen im
-Diplomstudium nach PPO 2001 wird kein Bachelorabschluss vergeben.
-6 Für das Nebenfachstudium erlässt der Lehrbereich separate Regelungen.
+1
+2
 
 10
 
-Rahmenordnung für den Master of Science (MSc)
-
-415.423.22
-
-§ 37. Die vorliegende Rahmenordnung tritt auf den 1. September Inkrafttreten
-2006 in Kraft.
-
-1
-
-OS 61, 174.
-SR 414.205.1.
-3 Eingefügt durch URB vom 12. Dezember 2011 (OS 67, 65; ABl 2011, 3901).
-In Kraft seit 1. März 2012.
-4 Fassung gemäss URB vom 12. Dezember 2011 (OS 67, 65; ABl 2011, 3901). In
-Kraft seit 1. März 2012.
-2
-
-1. 4. 12 - 76
-
-11
+OS 69, 554; Begründung siehe ABl 2014-10-31.
+Inkrafttreten: 1. Januar 2015.
