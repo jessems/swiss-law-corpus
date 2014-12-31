@@ -3,25 +3,24 @@ jurisdiction: "BL"
 number: "250.1"
 title: "Dekret zum Einführungsgesetz zur Schweizerischen Strafprozessordnung"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/16599/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/188596/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3842"
 format: "pdf"
 ---
 
-1
-
 250.1
+
+1
 
 Dekret
 zum Einführungsgesetz zur Schweizerischen
 Strafprozessordnung (Dekret EG StPO)
-Vom 15. April 2010 (Stand 1. Januar 2011)
+Vom 15. April 2010 (Stand 1. Januar 2015)
 
 Der Landrat des Kantons Basel-Landschaft,
-gestützt auf § 63 Absatz 3 der Verfassung des Kantons Basel-Landschaft vom
-17. Mai 19841) sowie § 10 Absatz 2 und § 12 des Einführungsgesetzes vom
-12. März 20092) zur Schweizerischen Strafprozessordnung,
+gestützt auf § 63 Abs. 3 der Verfassung des Kantons Basel-Landschaft vom
+17. Mai 19841) sowie § 10 Abs. 2 des Einführungsgesetzes zur Schweizerischen Strafprozessordnung vom 12. März 20092), *
 beschliesst:
 § 1
 Anzahl Staatsanwältinnen und Staatsanwälte (= Sollstellen)
@@ -34,21 +33,21 @@ b.
 c.
 32,5 Sollstellen für weitere ordentliche Staatsanwältinnen und ordentliche
 Staatsanwälte.
-§ 2
-Untersuchungsbeauftragte im Pikettdienst
-1
-Untersuchungsbeauftragte haben im Pikettdienst die Kompetenz, Zwangsmassnahmen anzuordnen beziehungsweise Haft dem Zwangsmassnahmengericht zu beantragen und die Pikettfälle vor diesem zu vertreten.
-§ 3
-Vertretung im Zwangsmassnahmengericht
-1
-Die Präsidien sowie die Vizepräsidien des Strafgerichts können das Präsidium des Zwangsmassnahmengerichts vertreten.
+§ 2*
+
+…
+
+§ 3*
+
+…
+
 § 4
 Inkrafttreten
 1
 Dieses Dekret tritt am 1. Januar 2011 in Kraft.
 
-1) SGS 100, GS 29.276
-2) SGS 250, GS 37.85
+1) SGS 100
+2) SGS 250
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -79,6 +78,46 @@ Erstfassung
 
 GS 37.0114
 
+16.01.2014
+
+01.01.2015
+
+Ingress
+
+geändert
+
+GS 2014.048
+
+16.01.2014
+
+01.01.2015
+
+§2
+
+aufgehoben
+
+GS 2014.048
+
+16.01.2014
+
+01.01.2015
+
+§3
+
+aufgehoben
+
+GS 2014.048
+
+16.01.2014
+
+01.01.2015
+
+Anhang 1
+
+Name und Inhalt geändert
+
+GS 2014.048
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.0114
@@ -107,6 +146,46 @@ Erlass
 Erstfassung
 
 GS 37.0114
+
+Ingress
+
+16.01.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.048
+
+§2
+
+16.01.2014
+
+01.01.2015
+
+aufgehoben
+
+GS 2014.048
+
+§3
+
+16.01.2014
+
+01.01.2015
+
+aufgehoben
+
+GS 2014.048
+
+Anhang 1
+
+16.01.2014
+
+01.01.2015
+
+Name und Inhalt geändert
+
+GS 2014.048
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -143,6 +222,14 @@ GS-Nr.
 In Kraft seit
 
 Bemerkungen
+
+16.01.2014
+
+2014.048
+
+01.01.2015
+
+LRV 2012/227
 
 12.03.2009
 
