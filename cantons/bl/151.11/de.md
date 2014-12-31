@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "151.11"
 title: "Verordnung über den Sozialplan"
 lang: "de"
-version: "2013-12-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/151.11/versions/1158/show_as_json"
+version: "2015-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/151.11/versions/1160/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3876"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über den Sozialplan
 
-Vom 19.06.2012 (Stand 01.12.2013)
+Vom 19.06.2012 (Stand 01.01.2015)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -33,7 +33,7 @@ beschliesst:
 - b. in 2. Priorität den Mitarbeitenden bei der externen Stellensuche Unterstützung geleistet werden; und nur,
 - c. wenn die Wiederbeschäftigung beim Kanton und die Suche auf dem externen Arbeitsmarkt nicht angezeigt sind, können eine vorzeitige Pensionierung oder andere Massnahmen erwogen werden.
 
-<sup>3</sup> Mitarbeitende, denen gemäss § 19 Absatz 3 Buchstabe b des Personalgesetzes ein zumutbarer Aufgabenbereich zugewiesen wurde, oder denen gemäss § 50a Absatz 1 des Dekrets vom 8. Juni 2000[^4] zum Personalgesetz (Personaldekret) eine Einmaleinlage in die Pensionskasse ausgerichtet wird, fallen nicht unter den Geltungsbereich.
+<sup>3</sup> Mitarbeitende, denen gemäss § 19 Absatz 3 Buchstabe b des Personalgesetzes[^4] ein zumutbarer Aufgabenbereich zugewiesen wurde, fallen nicht unter den Geltungsbereich. \*
 
 ###### § 2 Grundsätze
 
@@ -173,13 +173,13 @@ beschliesst:
 
 <sup>1</sup> Endet das Arbeitsverhältnis 6 Monate oder weniger vor dem frühestmöglichen Zeitpunkt für eine vorzeitige Pensionierung, kann das Arbeitsverhältnis bis zu diesem Zeitpunkt verlängert werden.
 
-<sup>2</sup> Der maximale Beitrag an den Auskauf der Rentenkürzung gemäss Dekrets vom 22. April 2004 über die berufliche Vorsorge durch die Basellandschaftliche Pensionskasse (BLPK Dekret) wird wie folgt in Bruttomonatslöhnen berechnet:
+<sup>2</sup> Der maximale Beitrag an die Basellandschaftliche Pensionskasse für den Auskauf der Rentenkürzung infolge erleichterter vorzeitiger Pensionierung wird wie folgt in Bruttomonatslöhnen berechnet: \*
 
 | Dienstjahre | 3. - 9. | 10. - 14. | 15. - 19. | 20. - 24. | Ab 25 |
 |---|---|---|---|---|---|
 | Beitrag | 3 | 6 | 8 | 10 | 12 |
 
-<sup>3</sup> Der Beitrag wird entsprechend reduziert, wenn er höher als der maximal mögliche Auskauf ist.
+<sup>3</sup> Der Beitrag gemäss Absatz 2 wird entsprechend reduziert, wenn er höher ist als der maximal mögliche Auskauf der Rentenkürzung gemäss Vorsorgereglement der Basellandschaftlichen Pensionskasse. Wird anstelle einer Rente Kapital bezogen, wird der maximale Auskauf auf dem verbleibenden Rententeil berechnet. \*
 
 <sup>4</sup> Als Dienstjahre zählen die zum Zeitpunkt des Kündigungstermins vollendeten Dienstjahre.
 
@@ -257,11 +257,7 @@ beschliesst:
 
 <sup>2</sup> Beteiligen sich Mitarbeitende nicht aktiv an der Umsetzung der vereinbarten Massnahmen, kann die Anstellungsbehörde dem Regierungsrat beantragen, die Massnahme vorzeitig zu beenden.
 
-###### § 25 Rückzahlungsverpflichtung
-
-<sup>1</sup> Mitarbeitende, die sich nach dem Abschluss der Vereinbarung vorzeitig pensionieren lassen und eine Einmaleinlage in die Pensionskasse gemäss § 50a Absatz 1 des Personaldekrets[^8] beanspruchen, müssen die im Rahmen der Vereinbarung bereits erbrachten geldwerten Leistungen bis maximal zur Höhe der Einmaleinlage zurückerstatten.
-
-<sup>2</sup> Die Rückerstattungspflicht bildet Teil der Vereinbarung.
+###### § 25 \* …
 
 ###### § 26 Besondere Stellen
 
@@ -323,6 +319,10 @@ GS 37.0974
 |---|---|---|---|---|
 | 19.06.2012 | 01.07.2012 | Erlass | Erstfassung | GS 37.0974 |
 | 22.10.2013 | 01.12.2013 | § 1 | totalrevidiert | GS 38.270 |
+| 10.02.2015 | 01.01.2015 | § 1 Abs. 3 | geändert | GS 2015.010 |
+| 10.02.2015 | 01.01.2015 | § 16 Abs. 2 | geändert | GS 2015.010 |
+| 10.02.2015 | 01.01.2015 | § 16 Abs. 3 | geändert | GS 2015.010 |
+| 10.02.2015 | 01.01.2015 | § 25 | aufgehoben | GS 2015.010 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -330,12 +330,15 @@ GS 37.0974
 |---|---|---|---|---|
 | Erlass | 19.06.2012 | 01.07.2012 | Erstfassung | GS 37.0974 |
 | § 1 | 22.10.2013 | 01.12.2013 | totalrevidiert | GS 38.270 |
+| § 1 Abs. 3 | 10.02.2015 | 01.01.2015 | geändert | GS 2015.010 |
+| § 16 Abs. 2 | 10.02.2015 | 01.01.2015 | geändert | GS 2015.010 |
+| § 16 Abs. 3 | 10.02.2015 | 01.01.2015 | geändert | GS 2015.010 |
+| § 25 | 10.02.2015 | 01.01.2015 | aufgehoben | GS 2015.010 |
 
 [^1]: SGS 100, GS 29.276
 [^2]: SGS 150, GS 32.1008
 [^3]: SGS 150, GS 32.1008
-[^4]: SGS 150.1, GS 33.1248
+[^4]: SGS 150, GS 32.1008
 [^5]: SGS 150.1, GS 33.1248
 [^6]: SGS 150, GS 32.1008
 [^7]: SGS 150.1, GS 33.1248
-[^8]: SGS 150.1, GS 33.1248
