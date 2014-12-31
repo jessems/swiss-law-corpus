@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "901"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2014-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/901/versions/1011/show_as_json"
+version: "2015-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/901/versions/1609/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3393"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesundheitsgesetz
 
 (GesG)
 
-Vom 21.02.2008 (Stand 01.01.2014)
+Vom 21.02.2008 (Stand 01.01.2015)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -283,7 +283,7 @@ beschliesst:[^2]
 
 <sup>1</sup> Die Berufsorganisation kann von Personen, die keinen Notfalldienst leisten, eine Ersatzabgabe erheben. Die Ersatzabgabe ist zweckgebunden für die Deckung der Kosten der Organisation und Durchführung des Notfalldienstes zu verwenden.
 
-<sup>2</sup> Die Höhe der Ersatzabgabe beträgt bis zu 6'000 Franken pro Jahr und orientiert sich an der Anzahl nicht geleisteter Dienste. Sie kann bei Personen, die aus triftigen Gründen wie Krankheit, Schwangerschaft, Betreuung von Kindern oder Erreichen des 55. Altersjahrs von der Dienstleistung ganz oder teilweise befreit worden sind, angemessen reduziert werden.
+<sup>2</sup> Die Höhe der Ersatzabgabe beträgt bis zu CHF 6'000 pro Jahr und orientiert sich an der Anzahl nicht geleisteter Dienste. Sie kann bei Personen, die aus triftigen Gründen wie Krankheit, Schwangerschaft, Betreuung von Kindern oder Erreichen des 55. Altersjahrs von der Dienstleistung ganz oder teilweise befreit worden sind, angemessen reduziert werden.
 
 ###### § 28 Amtliche Verrichtungen
 
@@ -331,7 +331,7 @@ beschliesst:[^2]
 
 <sup>2</sup> Die Bewilligung zur selbständigen komplementärmedizinischen Tätigkeit wird an Personen erteilt, die einen eidgenössisch oder gesamtschweizerisch anerkannten komplementärmedizinischen Ausbildungsabschluss nachweisen können.
 
-<sup>3</sup> Der Regierungsrat regelt die Einzelheiten. So lange in einer komplementärmedizinischen Fachrichtung kein Ausbildungsabschluss gemäss Absatz 2 besteht sowie während einer angemessenen Übergangsfrist zum Erwerb dieses Abschlusses, kann er vorsehen, dass die Bewilligung zur selbständigen komplementärmedizinischen Tätigkeit auch an Personen erteilt wird, die
+<sup>3</sup> Der Regierungsrat regelt die Einzelheiten. So lange in einer komplementärmedizinischen Fachrichtung kein Ausbildungsabschluss gemäss Absatz 2 besteht sowie während einer angemessenen Übergangsfrist zum Erwerb dieses Abschlusses, kann er vorsehen, dass die Bewilligung zur selbständigen komplementärmedizinischen Tätigkeit auch an Personen erteilt wird, die:
 
 - a. einen anderen komplementärmedizinischen Ausbildungsabschluss nachweisen können, der mindestens eine medizinische bzw. veterinärmedizinische Grundlagenprüfung sowie eine ausreichende theoretische und praktische Ausbildung in der entsprechenden komplementärmedizinischen Fachrichtung umfasst, oder
 - b. die Voraussetzungen für die Erteilung einer Bewilligung zur selbständigen Tätigkeit in einem universitären Medizinalberuf, als Pflegefachfrau oder Pflegefachmann oder als Physiotherapeutin oder Physiotherapeut erfüllen sowie eine ausreichende theoretische und praktische Ausbildung in der entsprechenden komplementärmedizinischen Fachrichtung absolviert haben.
@@ -340,7 +340,7 @@ beschliesst:[^2]
 
 <sup>1</sup> Die Bewilligung zur selbständigen Tätigkeit als Augenoptikerin oder Augenoptiker mit umfassenden Befugnissen wird Personen erteilt, welche die höhere Fachprüfung (eidg. dipl. Augenoptiker) bestanden oder ein Fachhochschulstudium (Optometristin oder Optometrist FH) absolviert haben.
 
-<sup>2</sup> Die Bewilligung zur selbständigen Tätigkeit als Augenoptikerin oder Augenoptiker mit eingeschränkten Befugnissen wird Personen erteilt, die über das eidgenössische Fähigkeitszeugnis für gelernte Augenoptiker verfügen und eine vierjährige Berufspraxis nach dem Lehrabschluss nachweisen.
+<sup>2</sup> Die Bewilligung zur selbständigen Tätigkeit als Augenoptikerin oder Augenoptiker mit eingeschränkten Befugnissen wird Personen erteilt, die über das eidgenössische Fähigkeitszeugnis für gelernte Augenoptiker verfügen und eine 4-jährige Berufspraxis nach dem Lehrabschluss nachweisen.
 
 <sup>3</sup> Der Regierungsrat regelt die Befugnisse im Einzelnen und kann Bestimmungen über die Berufsausübung erlassen.
 
@@ -369,7 +369,7 @@ beschliesst:[^2]
 
 ###### § 38 Voraussetzungen
 
-<sup>1</sup> Die Betriebsbewilligung wird erteilt, wenn die Institution
+<sup>1</sup> Die Betriebsbewilligung wird erteilt, wenn die Institution:
 
 - a. über eine Infrastruktur verfügt, welche den Anforderungen an eine sorgfältige Berufsausübung genügt;
 - b. über das für eine fachgerechte Tätigkeit erforderliche Personal verfügt;
@@ -409,7 +409,7 @@ beschliesst:[^2]
 
 <sup>1</sup> Die Patientin oder der Patient ist rechtzeitig, angemessen und verständlich aufzuklären.
 
-<sup>2</sup> Die Aufklärung umfasst insbesondere
+<sup>2</sup> Die Aufklärung umfasst insbesondere:
 
 - a. den Gesundheitszustand und die Diagnose;
 - b. die beabsichtigten vorbeugenden, diagnostischen oder therapeutischen Massnahmen sowie deren Risiken, Vor- und Nachteile und Kosten;
@@ -477,7 +477,7 @@ beschliesst:[^2]
 - a. Auskünfte an Bezugspersonen;
 - b. medizinisch notwendige Auskünfte an die zuweisenden und nachbehandelnden Ärztinnen und Ärzte sowie an andere Fachpersonen, welche die Behandlung und Betreuung unmittelbar übernehmen.
 
-<sup>3</sup> Wurden von der Patientin oder vom Patienten keine Personen bezeichnet, gelten als Bezugspersonen in erster Linie die Lebenspartnerin oder der Lebenspartner sowie in zweiter Linie die nächsten Verwandten.
+<sup>3</sup> Wurden von der Patientin oder vom Patienten keine Personen bezeichnet, gelten als Bezugspersonen in 1. Linie die Lebenspartnerin oder der Lebenspartner sowie in 2. Linie die nächsten Verwandten.
 
 <sup>4</sup> Vorbehalten bleiben gesetzliche Auskunftspflichten und -rechte sowie Auskünfte aufgrund einer Entbindung vom Berufsgeheimnis durch die Aufsichtsbehörde.
 
@@ -516,7 +516,7 @@ beschliesst:[^2]
 
 ###### § 50 Voraussetzungen
 
-<sup>1</sup> Die Bewilligung wird erteilt, wenn die Gesuchstellerin oder der Gesuchsteller
+<sup>1</sup> Die Bewilligung wird erteilt, wenn die Gesuchstellerin oder der Gesuchsteller:
 
 - a. über eine Infrastruktur verfügt, welche den Anforderungen an eine sorgfältige Berufsausübung und der Arzneimittelsicherheit gemäss Heilmittelgesetz[^4] genügt;
 - b. über das für eine fachgerechte Tätigkeit erforderliche Personal verfügt;
@@ -582,7 +582,7 @@ beschliesst:[^2]
 
 <sup>1</sup> Die kantonale Gesundheitsförderung und Prävention hat folgende Aufgaben:
 
-- a. sie unterstützt die Behörden von Kanton und Gemeinden sowie private Organisationen und Fachleute darin, im Rahmen ihrer Tätigkeiten die Gesundheit der Einwohnerinnen und Einwohner zu verbessern und Lebensbedingungen zu schaffen, die der Gesundheit zuträglich sind;
+- a. Sie unterstützt die Behörden von Kanton und Gemeinden sowie private Organisationen und Fachleute darin, im Rahmen ihrer Tätigkeiten die Gesundheit der Einwohnerinnen und Einwohner zu verbessern und Lebensbedingungen zu schaffen, die der Gesundheit zuträglich sind;
 - b. sie unterstützt die Menschen darin, für sich selbst und für andere zu sorgen und selber Entscheidungen über die eigenen Lebensumstände zu fällen;
 - c. sie fördert Massnahmen, die Kindern und Jugendlichen ein gesundes Aufwachsen ermöglichen und die Eltern in ihrer Erziehungsaufgabe begleiten.
 
@@ -657,7 +657,7 @@ beschliesst:[^2]
 
 <sup>1</sup> Die Gemeinden unterstützen die kantonalen Behörden bei der Durchführung der zur Bekämpfung von Infektionen angeordneten Massnahmen.
 
-<sup>2</sup> Sie sind zuständig für Kontrollen und Massnahmen im Zusammenhang mit wohnungshygienischen Problemen.
+<sup>2</sup> … \*
 
 # 7.4 Therapien gegen Alkohol- und Drogensucht
 
@@ -731,9 +731,12 @@ beschliesst:[^2]
 
 ###### § 80 Lokale Gesundheitspolizei
 
-<sup>1</sup> Die Gemeinden sind für die lokale Gesundheitspolizei zuständig.
+<sup>1</sup> Die Gemeinden sind zuständig für Kontrollen und Massnahmen zur Sicherstellung des Gesundheitsschutzes und der Hygiene, soweit die Gesetzgebung nicht den Kanton dafür zuständig erklärt, insbesondere: \*
 
-<sup>2</sup> Bei öffentlichen Anlässen auf ihrem Gebiet setzen sie beim Veranstalter eine ausreichende Hygiene und medizinische Versorgung durch.
+- a. \* in Liegenschaften, die Wohnzwecken dienen;
+- b. \* bei öffentlichen Veranstaltungen auf ihrem Gebiet.
+
+<sup>2</sup> … \*
 
 ###### § 81 Kommunale Pilzkontrolle
 
@@ -749,13 +752,13 @@ beschliesst:[^2]
 - b. eine nach diesem Gesetz anzeigepflichtige Tätigkeit ausübt, ohne die entsprechende Anzeige vorzunehmen;
 - c. diesem Gesetz oder den auf ihm beruhenden Erlassen in anderer Weise zuwiderhandelt.
 
-<sup>2</sup> Mit Busse bis 100'000 Franken wird bestraft, wer einen Tatbestand nach Absatz 1 erfüllt und dabei gewerbsmässig handelt oder die Gesundheit von Menschen gefährdet.
+<sup>2</sup> Mit Busse bis CHF 100'000 wird bestraft, wer einen Tatbestand nach Absatz 1 erfüllt und dabei gewerbsmässig handelt oder die Gesundheit von Menschen gefährdet.
 
 ###### § 83 Gebühren
 
 <sup>1</sup> Für die Erteilung von Bewilligungen, die Durchführung von Kontrollen, Prüfungen und Inspektionen sowie für weitere Amtshandlungen aufgrund dieses Gesetzes werden kostendeckende Gebühren erhoben.
 
-<sup>2</sup> Für die Durchführung von Prüfungen werden Gebühren bis 3'000 Franken erhoben.
+<sup>2</sup> Für die Durchführung von Prüfungen werden Gebühren bis CHF 3'000 erhoben.
 
 <sup>3</sup> Der Regierungsrat erlässt eine Gebührenverordnung.
 
@@ -796,7 +799,7 @@ GS 36.0808
 
 # Anhänge
 
-- [Anhang 1: Vademekum](https://bl.clex.ch/api/annex_document_dictionaries/566)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/2096)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -821,6 +824,12 @@ GS 36.0808
 | 25.04.2013 | 01.04.2013 | § 32 | totalrevidiert | GS 38.231 |
 | 25.04.2013 | 01.01.2014 | § 33 | totalrevidiert | GS 38.231 |
 | 25.04.2013 | 01.04.2013 | § 85a | eingefügt | GS 38.231 |
+| 16.01.2014 | 01.01.2015 | § 68 Abs. 2 | aufgehoben | GS 2014.045 |
+| 16.01.2014 | 01.01.2015 | § 80 Abs. 1 | geändert | GS 2014.045 |
+| 16.01.2014 | 01.01.2015 | § 80 Abs. 1, Bst. a. | eingefügt | GS 2014.045 |
+| 16.01.2014 | 01.01.2015 | § 80 Abs. 1, Bst. b. | eingefügt | GS 2014.045 |
+| 16.01.2014 | 01.01.2015 | § 80 Abs. 2 | aufgehoben | GS 2014.045 |
+| 16.01.2014 | 01.01.2015 | Anhang 1 | Name und Inhalt geändert | GS 2014.045 |
 | 27.03.2014 | 01.01.2014 | § 85 | totalrevidiert | GS 2014.060 |
 
 # Änderungstabelle - Nach Paragraf
@@ -845,11 +854,17 @@ GS 36.0808
 | § 43c | 17.11.2011 | 01.01.2012 | eingefügt | GS 37.876 |
 | § 46a | 17.11.2011 | 01.01.2012 | eingefügt | GS 37.876 |
 | § 62 | 08.03.2012 | 01.01.2013 | totalrevidiert | wg. GS 37.893 |
+| § 68 Abs. 2 | 16.01.2014 | 01.01.2015 | aufgehoben | GS 2014.045 |
+| § 80 Abs. 1 | 16.01.2014 | 01.01.2015 | geändert | GS 2014.045 |
+| § 80 Abs. 1, Bst. a. | 16.01.2014 | 01.01.2015 | eingefügt | GS 2014.045 |
+| § 80 Abs. 1, Bst. b. | 16.01.2014 | 01.01.2015 | eingefügt | GS 2014.045 |
+| § 80 Abs. 2 | 16.01.2014 | 01.01.2015 | aufgehoben | GS 2014.045 |
 | § 85 | 27.03.2014 | 01.01.2014 | totalrevidiert | GS 2014.060 |
 | § 85a | 25.04.2013 | 01.04.2013 | eingefügt | GS 38.231 |
+| Anhang 1 | 16.01.2014 | 01.01.2015 | Name und Inhalt geändert | GS 2014.045 |
 
 [^1]: GS 29.276, SGS 100
-[^2]: Vom Landrat mit Vierfünftelmehr beschlossen (LRV 2007/151). Referendumsfrist unbenützt abgelaufen am 24. April 2008.
+[^2]: Vom Landrat mit 4/5-Mehr beschlossen (LRV 2007/151). Referendumsfrist unbenützt abgelaufen am 24. April 2008.
 [^3]: SR 811.11
 [^4]: SR 812.21
 [^5]: SR 812.21
