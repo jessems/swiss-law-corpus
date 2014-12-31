@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1972/1073_1085_1249"
 title: "Übereinkommen vom 30. September 1957 über die internationale Beförderung gefährlicher Güter auf der Strasse (ADR)"
 short: "ADR"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/1073_1085_1249/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1972-1073_1085_1249-20130101-de-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/1073_1085_1249/20150101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1972-1073_1085_1249-20150101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,8 @@ format: "pdf"
 
 Europäisches Übereinkommen
 über die internationale Beförderung gefährlicher
-Güter auf der Strasse (ADR)
+Güter auf der Strasse
+(ADR)
 Abgeschlossen in Genf am 30. September 1957
 Von der Bundesversammlung genehmigt am 4. Dezember 19692
 Schweizerische Ratifikationsurkunde hinterlegt am 20. Juni 1972
@@ -24,12 +25,13 @@ In Kraft getreten für die Schweiz am 20. Juli 1972
 Anhänge A und B geändert am 29. Januar 1968, 26. Oktober 1970
 und 30. Dezember 1971
 
-(Stand am 1. Januar 2013)
+(Stand am 1. Januar 2015)
 
 Im Bestreben, die Sicherheit der Beförderungen im internationalen Strassenverkehr
 zu erhöhen,
 haben die Vertragsparteien
 folgendes vereinbart:
+
 Art. 1
 Im Sinne dieses Übereinkommens sind zu verstehen
 a)
@@ -47,11 +49,6 @@ c)
 
 unter «internationaler Beförderung» jede Beförderung auf dem Gebiet mindestens zweier Vertragsparteien mit den unter a) bezeichneten Fahrzeugen.
 
-Art. 2
-1. Soweit Artikel 4 Absatz 3 nichts anderes bestimmt, dürfen gefährliche Güter,
-deren Beförderung die Anlage A ausschliesst, im internationalen Verkehr nicht
-befördert werden.
-
 AS 1972 1073; BBl 1969 II 1
 1
 Gemeinsame schweizerische, bundesdeutsche und österreichische Übersetzung.
@@ -68,6 +65,10 @@ Diese Anlagen sind in der AS nicht veröffentlicht.
 
 Strassenverkehr
 
+Art. 2
+1. Soweit Artikel 4 Absatz 3 nichts anderes bestimmt, dürfen gefährliche Güter,
+deren Beförderung die Anlage A ausschliesst, im internationalen Verkehr nicht
+befördert werden.
 2. Die internationale Beförderung anderer gefährlicher Güter ist gestattet, wenn
 a)
 
@@ -100,8 +101,6 @@ Bedingungen zugelassen werden, die leichter sind als die Bedingungen der Anlagen
 dieses Übereinkommens. Die nach diesem Absatz in Betracht kommenden zweioder mehrseitigen Sonderabkommen werden dem Generalsekretär der Vereinten
 Nationen mitgeteilt, der sie den Vertragsparteien bekannt gibt, die diese Abkommen
 nicht unterzeichnet haben.
-Art. 5
-Beförderungen, für die dieses Übereinkommen gilt, bleiben den allgemeinen nationalen oder internationalen Vorschriften über den Strassenverkehr, über die Beförderung im internationalen Strassenverkehr und über den internationalen Güteraustausch unterworfen.
 
 2
 
@@ -110,6 +109,8 @@ Europäisches Übereink.
 
 0.741.621
 
+Art. 5
+Beförderungen, für die dieses Übereinkommen gilt, bleiben den allgemeinen nationalen oder internationalen Vorschriften über den Strassenverkehr, über die Beförderung im internationalen Strassenverkehr und über den internationalen Güteraustausch unterworfen.
 Art. 6
 1. Die Mitgliedstaaten der Wirtschaftskommission für Europa und die Staaten, die
 nach Absatz 8 des dieser Kommission erteilten Auftrags (der Statuten dieser Kommission) in beratender Eigenschaft zur Kommission zugelassen sind, können Vertragsparteien dieses Übereinkommens werden
@@ -143,14 +144,13 @@ Tage wirksam, wenn sie an diesem Tage bereits in Kraft sind, sonst an dem Tage, 
 dem sie nach Absatz 1 wirksam werden.
 Art. 8
 1. Jede Vertragspartei kann dieses Übereinkommen durch Mitteilung an den Generalsekretär der Vereinten Nationen kündigen.
-2. Die Kündigung wird zwölf Monate nach dem Eingang der Mitteilung beim Generalsekretär wirksam.
-
 3
 
 0.741.621
 
 Strassenverkehr
 
+2. Die Kündigung wird zwölf Monate nach dem Eingang der Mitteilung beim Generalsekretär wirksam.
 Art. 9
 1. Dieses Übereinkommen wird unwirksam, wenn nach seinem Inkrafttreten die
 Zahl der Vertragsparteien während zwölf aufeinander folgender Monate weniger als
@@ -349,8 +349,8 @@ gefährlicher Güter zur See entsprechen müssen;
 Kenntnis genommen von einer Erklärung des Vertreters Frankreichs, nach
 der die Regierung der Französischen Republik sich abweichend von Artikel
 4 Absatz 2 das Recht vorbehält, die im Gebiet einer anderen Vertragspartei
-im Verkehr befindlichen Fahrzeuge, und zwar ohne Rücksicht auf den Zeitpunkt ihrer Inbetriebnahme, zur Beförderung gefährlicher Güter auf französischem Gebiet nur zuzulassen, wenn sie den Bedingungen der Anlage B
-oder den französischen Vorschriften über die Beförderung gefährlicher Güter auf der Strasse entsprechen;
+im Verkehr befindlichen Fahrzeuge, und zwar ohne Rücksicht auf den Zeitpunkt ihrer Inbetriebnahme, zur Beförderung gefährlicher Güter auf französischem Gebiet nur zuzulassen, wenn sie den Bedingungen der Anlage B oder den französischen Vorschriften über die Beförderung gefährlicher Güter
+auf der Strasse entsprechen;
 Empfohlen, dass die Änderungsvorschläge zu diesem Übereinkommen oder
 seinen Anlagen möglichst vor der Vorlage nach Artikel 14 Absatz 1 oder Artikel 13 Absatz 2 in Tagungen von Sachverständigen der Vertragsparteien
 und nötigenfalls der anderen nach Artikel 6 Absatz 1 des Übereinkommens
@@ -376,7 +376,7 @@ sich daher nicht in der SR. Separatdrucke sind beim BBL, Verkauf Bundespublikati
 3003 Bern, erhältlich (siehe AS 1972 1081 1361, 1973 1339, 1974 843 1395, 1975 1609,
 1978 1610, 1980 222, 1982 300, 1983 441, 1985 494, 1987 1625, 1989 2486, 1993 191,
 1994 2856, 1997 422, 1999 751, 2002 455 4363, 2004 5201, 2007 69, 2008 5123,
-2011 3553 und 2012 6657).
+2011 3553, 2012 6657 und 2014 4707).
 
 9
 
@@ -431,7 +431,6 @@ Schweden
 Schweiz
 Serbien
 Slowakei*
-Slowenien
 
 26. Januar
 2005 B
@@ -500,8 +499,6 @@ Slowenien
 2001 N
 28. Mai
 1993 N
-6. Juli
-1992 N
 
 26. Februar
 2005
@@ -577,8 +574,6 @@ Slowenien
 1992
 1. Januar
 1993
-25. Juni
-1991
 
 6
 
@@ -600,6 +595,7 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Slowenien
 Spanien
 Tadschikistan
 Tschechische Republik*
@@ -610,6 +606,8 @@ Ungarn*
 Vereinigtes Königreich
 Zypern
 
+6. Juli
+1992 N
 22. November 1972 B
 28. Dezember 2011 B
 2. Juni
@@ -626,6 +624,8 @@ Zypern
 19. April
 2004 B
 
+25. Juni
+1991
 22. Dezember 1972
 28. Januar
 2012
