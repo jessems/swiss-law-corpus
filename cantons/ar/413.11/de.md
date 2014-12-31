@@ -1,192 +1,1025 @@
 ---
 jurisdiction: "AR"
 number: "413.11"
-title: "Vorläufige Verordnung über ergänzende Regelungen für die kantonalen Schulen"
+title: "Verordnung über die Mittel- und Hochschulen"
 lang: "de"
-version: "2001-08-01"
-source: "https://www.lexfind.ch/tolv/7879/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/7883/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2161"
 format: "pdf"
 ---
 
-Ausserrhodische Gesetzessammlung
+413.11
 
-759
+Verordnung
+über die Mittel- und Hochschulen
+(MHV)
+vom 9. Dezember 2014 (Stand 1. Januar 2015)
+
+Der Regierungsrat von Appenzell Ausserrhoden,
+gestützt auf Art. 89 Abs. 2 lit. e der Verfassung des Kantons Appenzell
+A.Rh.1) und das Gesetz über die Mittel- und Hochschulen vom 24. März
+20142)
+verordnet
+
+1. Abschnitt: Allgemeine Bestimmungen
+
+(1.)
+
+Art. 1
+1
+
+Die gymnasialen Bildungsgänge erfüllen die Anforderungen der Verordnung des Bundesrates über die Anerkennung von gymnasialen Maturitätsausweisen3).
+2
+
+Die Fachmittelschulbildungsgänge erfüllen die Anforderungen des Reglements über die Anerkennung der Abschlüsse von Fachmittelschulen der
+Schweizerischen Erziehungsdirektorenkonferenz (EDK)4).
+3
+
+Die Bildungsgänge der Berufsfachschule Wirtschaft richten sich nach der
+Berufsbildungsgesetzgebung5).
+
+1)
+
+KV (bGS 111.1)
+MHG (bGS 413.1)
+3)
+Verordnung über die Anerkennung von gymnasialen Maturitätsausweisen (SR
+413.11), zusammen mit dem Reglement der EDK über die Anerkennung von gymnasialen Maturitätsausweisen, (Rechtssammlung der EDK 4.2.1.1)
+4)
+EDK-Anerkennungsreglement FMS, Rechtssammlung der EDK 4.2.1.2.
+5)
+insbesondere nach der Verordnung über die eidgenössische Berufsmaturität (SR
+412.103.1)
+* vgl. Änderungstabelle am Schluss des Erlasses
+Lf. Nr. / Abl. 1277 / 2014, S. 1356
+1
+2)
 
 413.11
 
-Vorläufige Verordnung
-über ergänzende Regelungen
-für die kantonalen Schulen
-vom 17. Juli 2001
+Ausserrhodische Gesetzessammlung
 
-Der Regierungsrat des Kantons Appenzell A.Rh.,
-gestützt auf Art. 87 Abs. 4 der Verfassung des Kantons Appenzell A.Rh.vom
-30. April 19951) und das Gesetz vom 24. September 2000 über Schule und Bildung2)
-beschliesst:
-
-1. Abschnitt: Allgemeines
-Art. 1
-
-Zweck
-
-Diese Verordnung regelt, solange keine kantonsrätliche Verordnung besteht,
-die Führung und Organisation der Kantonsschule in Trogen und legt die
-Gesamtarbeitszeit der Lehrenden an den kantonalen Schulen fest.
-
-2. Abschnitt: Gesamtarbeitszeit an kantonalen Schulen
+2. Abschnitt: Zuständigkeit
 Art. 2
 
-Netto-Gesamtarbeitszeit
+(2.)
 
-Die jährliche Netto-Gesamtarbeitszeit der Lehrenden an kantonalen Schulen
-beträgt bei vollem Pensum 1940 Stunden.
+Zuständiges Departement
+
+1
+
+Soweit das übergeordnete Recht nichts anders vorsieht, leitet das zuständige Departement das Mittel- und Hochschulwesen und übt die Aufsicht aus,
+insbesondere über die Bildungseinrichtungen.
+Art. 3
+
+Zuständiges Amt
+
+1
+
+Das zuständige Amt vollzieht die Gesetzgebung über die Mittel- und Hochschulen, soweit keine andere Zuständigkeit festgelegt ist. Es stellt insbesondere das Reporting und Controlling sicher, legt die Rahmenbedingungen für
+die Sicherung und Entwicklung der Schulqualität der kantonalen Mittelschule
+fest und erhebt den Bedarf an Leistungen und Angeboten.
+Art. 4
+
+Aufgaben und Zusammensetzung der Mittelschulkommission
+
+1
+
+Es wird eine Mittelschulkommission eingesetzt. Diese steht unter dem Vorsitz der Vorsteherin oder des Vorstehers des zuständigen Departements und
+umfasst mindestens vier weitere Mitglieder. Die Wahl erfolgt durch den Regierungsrat. Er achtet auf eine ausgewogene Vertretung der Anspruchsgruppen.
+2
+
+Die Mittelschulkommission berät das zuständige Departement und das zuständige Amt in Fragen der Mittelschulen im Allgemeinen und der kantonalen Mittelschule im Besonderen. Ihr obliegen insbesondere:
+a)
+b)
+
+Stellungnahme in strategischen Fragen, insbesondere zu den Angeboten, Massnahmen und Projekten im Mittelschulbereich;
+Kenntnisnahme der Berichte der kantonalen Mittelschule sowie der privaten Bildungsinstitutionen, mit welchen eine Leistungsvereinbarung
+abgeschlossen wurde.
+
+3
+
+Die Mitglieder haben in Absprache mit der Schulleitung jederzeit das
+Recht, den Unterricht an der kantonalen Mittelschule zu besuchen.
+Art. 5
+1
+
+Sitzungen der Mittelschulkommission
+
+Je eine Vertretung des zuständigen Amtes, der Schulleitung der kantonalen
+Mittelschule und der Lehrenden nehmen an den Sitzungen mit beratender
+Stimme teil.
+
+2
+
+Ausserrhodische Gesetzessammlung
+
+413.11
+
+2
+
+Sowohl die Mitglieder als auch die Vertretungen mit beratender Stimme
+können Anträge stellen.
+3
+
+Das zuständige Amt stellt die Geschäftsführung und die Protokollierung der
+Sitzungen sicher.
+
+3. Abschnitt: Private Bildungseinrichtungen
+
+(3)
+
+Art. 6
+1
+
+Die Anerkennung von Ausbildungsgängen privater Mittelschulen setzt ein
+schriftliches Gesuch voraus. Dem Gesuch sind die für die Überprüfung der
+gesetzlichen Voraussetzung nötigen Unterlagen beizulegen.
+2
+
+Sind die gesetzlichen Voraussetzungen vorübergehend nicht mehr erfüllt,
+können Massnahmen zur Wiederherstellung angeordnet werden. Sind die
+gesetzlichen Voraussetzungen dauerhaft nicht erfüllt, wird die Anerkennung
+entzogen.
+
+3
+
+413.11
+
+Ausserrhodische Gesetzessammlung
+
+4. Abschnitt: Kantonale Mittelschule
+I. Trägerschaft und Infrastruktur
+Art. 7
+
+(4.)
+
+(4.1.)
+
+Leistungsangebot der kantonalen Mittelschule
+
+1
+
+Der Regierungsrat legt die über das gesetzlich vorgegebene Leistungsangebot1) hinausgehenden weiteren Leistungen und deren Kostendeckungsgrade im Einzelfall unter Beachtung der unentgeltlich anzubietenden Leistungen2) fest oder hebt diese auf.
+Art. 8
+
+Infrastruktur
+
+1
+
+Mängel am Mobiliar behebt die kantonale Mittelschule im Rahmen des Globalbudgets. Mängel und neue Bedürfnisse bezüglich Anlagen und Räumlichkeiten teilt die Schulleitung der für die Liegenschaften zuständigen Organisationseinheit mit.
+2
+
+Nutzen Dritte Räumlichkeiten und Einrichtungen der Schule, so schliessen
+sie mit der Schulleitung eine schriftliche Vereinbarung ab. Diese regelt mindestens die Gebühren, die Dauer der Nutzung und allfällige Auflagen.
+3
+
+Das zuständige Departement erlässt eine Hausordnung. Es kann die Kompetenz an die Schulleitung delegieren.
+II. Führung und Organisation
+Art. 9
+
+(4.2.)
+
+Abteilungen
+
+1
+
+Eine Abteilung umfasst sämtliche Lehrende und Lernende eines Bildungsganges.
+2
+
+Die Mittelschulabteilungen werden durch Prorektorinnen oder Prorektoren
+geleitet, welche durch die Rektorin oder den Rektor ernannt werden.
 
 1)
 2)
 
-bGS 111.1
-bGS 411.0
+4
 
-1
+Gymnasium mit Maturität, vgl. Art. 10 Abs. 1 MHG
+Art. 38 Abs. 1 MHG
+
+Ausserrhodische Gesetzessammlung
+
+Art. 10
 
 413.11
 
-Ergänzende Regelungen für die kantonalen Schulen
-
-759
-
-3. Abschnitt: Kantonsschule in Trogen
-A. Schulleitung
-Art. 3
-
-Organisation
+Zusammensetzung der Schulleitung und Vorsitz
 
 1
 
-Die Schulleitung besteht aus der Rektorin oder dem Rektor und den Prorektorinnen oder Prorektoren.
+Mitglieder der Schulleitung sind die Rektorin oder der Rektor und die Prorektorinnen und Prorektoren. Die Rektorin oder der Rektor kann weitere Mitglieder ernennen.
 2
-Die Schulleitung wird durch die Rektorin oder den Rektor und die grösseren Abteilungen durch Prorektorinnen oder Prorektoren geführt.
+
+Die Schulleitung umfasst höchstens sieben Mitglieder.
+
 3
-Die Rektorin oder der Rektor vertritt die Schule gegen aussen.
-Art. 4
 
-Wahlen und Entlassungen
+Die Schulleitung wird von der Rektorin oder dem Rektor präsidiert. Beschlüsse fasst sie nach dem Mehrheitsprinzip, die Rektorin oder der Rektor
+hat bei Stimmengleichheit den Stichentscheid.
+Art. 11
 
-Die Mitglieder der Schulleitung werden durch den Regierungsrat gewählt und
-entlassen.
-Art. 5
-
-Kompetenzen und Aufgaben
+Führung und Organisation
 
 1
 
-Der Schulleitung obliegt die Verantwortung für die operative Führung der
-Schule. Dazu gehören die pädagogische, die personelle, die organisatorische, die finanzielle und die administrative Führung. Sie überwacht die Leistungserbringung der Lehrenden. Im Weiteren hat sie insbesondere:
-a) den Leistungsauftrag umzusetzen;
-b) den Businessplan auszuarbeiten;
-c) das Globalbudget auszuarbeiten;
-d) dem Regierungsrat regelmässig Bericht zu erstatten;
-e) interne Gebührenordnungen zu erlassen;
-f) grundlegende Impulse bei der Ausgestaltung der Schulkultur und des
-Schulprofils zu vermitteln;
-g) Mittel zur pädagogischen Entwicklung und zur Qualitätsförderung zu
-schaffen.
-2
-Die Schulleitung wählt und entlässt die Lehrenden, das Verwaltungspersonal und das übrige Personal.
+Nebst den in der Gesetzgebung ausdrücklich erwähnten Aufgaben und
+Kompetenzen ist die Schulleitung insbesondere zuständig für:
+a)
+b)
+c)
 
-B. Lernende
-Art. 6
-Aufnahme
-Die Bewerberinnen und Bewerber haben sich in einer Prüfung über die erforderlichen Kenntnisse und Fähigkeiten auszuweisen. Die Beurteilung durch
-die vorher besuchte Schule ist zu berücksichtigen.
+den Erlass von Verfügungen betreffend Lehrende oder Lernende;
+die Entwicklung und Sicherung der Qualität;
+die Entwicklung und Erarbeitung der für die Schule notwendigen Planungen im Rahmen der strategischen Vorgaben.
+
+Art. 12
+
+Entwicklung und Sicherung der Qualität
+
+1
+
+Die kantonale Mittelschule entwickelt und sichert die Qualität ihrer Leistungen systematisch.
 2
 
-759
+Zu diesem Zweck erlässt die Schulleitung ein Konzept. Mindestens die
+Schulkonferenz, die Mittelschulkommission und das zuständige Departement sind vorgängig anzuhören.
+Art. 13
 
-Ergänzende Regelungen für die kantonalen Schulen
+Delegation von Aufgaben der Schulleitung
+
+1
+
+Aufgaben und Kompetenzen der Schulleitung können im Schulreglement
+oder mit einem Pflichtenheft an Mitarbeitende sowie an schulinterne Organisationseinheiten oder Gremien übertragen werden. Nicht übertragbar ist die
+Verfügungs- und Rechtsetzungskompetenz.
+Art. 14
+
+Schulkonferenz
+
+1
+
+Die Schulkonferenz wird von der Schulleitung mindestens einmal pro Semester einberufen. Weiter kann ein Drittel ihrer Mitglieder jederzeit die Einberufung verlangen.
+5
 
 413.11
 
-Art. 7
-Eintritt
-Der Eintritt in die Schule erfolgt mit dem Beginn des Schuljahres.
-Art. 8
+Ausserrhodische Gesetzessammlung
+
+2
+
+Die Schulleitung lädt rechtzeitig unter Bekanntgabe der Traktanden zu Sitzungen ein.
+3
+
+Lehrende und Mitglieder der Schulleitung sind grundsätzlich zur Teilnahme
+an der Schulkonferenz verpflichtet. Hinsichtlich der Dispensation gilt folgendes:
+a)
+
+b)
+
+Bei geringer Betroffenheit kann die Rektorin oder der Rektor eine Vielzahl von Konferenzmitgliedern von der Verpflichtung zur Teilnahme generell befreien.
+Im Einzelfall kann die Rektorin oder der Rektor auf Gesuch hin Konferenzmitglieder aus wichtigen Gründen für einzelne Konferenzen dispensieren.
+
+4
+
+Für die weiteren Mitarbeitenden der kantonalen Mittelschule ist die Teilnahme an der Schulkonferenz freiwillig.
+5
+
+Die Schulkonferenz kann Vereinigungen der Lernenden auf schriftliches
+Gesuch hin Einsitz mit beratender Stimme bewilligen. Dem Gesuch sind die
+Statuten der Vereinigung beizulegen. Die Zulassung kann nur aus wichtigen
+Gründen verweigert werden. Die Schulkonferenz teilt ihren Entscheid schriftlich mit.
+6
+
+Die Schulleitung kann Vereinigungen der Lernenden aus wichtigen Gründen von einzelnen Traktanden oder ganzen Sitzungen ausschliessen.
+Art. 15
+
+Angeordneter Ausfall des Unterrichts
+
+1
+
+Die Schulleitung kann anordnen, dass der Unterricht an höchstens sechs
+Halbtagen pro Jahr ausfällt, insbesondere für:
+a)
+b)
+c)
+
+Anlässe von regionaler oder nationaler Bedeutung;
+Brückenbildung;
+Weiterbildung der Lehrenden und Veranstaltungen zur Schul- und
+Qualitätsentwicklung.
+
+2
+
+Das zuständige Departement kann zudem anordnen, dass der Unterricht
+an höchstens vier Halbtagen pro Jahr ausfällt, falls Organisationen der Lehrenden Weiterbildungen durchführen.
+3
+
+Lehrende können durch die Schulleitung in Fällen nach Abs. 1 und durch
+das zuständige Departement in Fällen nach Abs. 2 zur Präsenz verpflichtet
+werden.
+
+6
+
+Ausserrhodische Gesetzessammlung
+
+413.11
+
+4
+
+Unter dem Vorbehalt von Abs. 1 und 2 finden Weiterbildungen und Veranstaltungen zur Schul- und Qualitätsentwicklung in der unterrichtsfreien Zeit
+statt. Hinsichtlich der Präsenzverpflichtung für die Lehrenden gilt Art. 31.
+Art. 16
+
+Verhinderung von Lehrenden
+
+1
+
+Bei Verhinderung von Lehrenden sind Unterrichts- bzw. Schulausfälle wenn
+immer möglich zu vermeiden.
+2
+
+Dauert eine Verhinderung kurze Zeit, so wird der Stundenplan nach Möglichkeit vorübergehend umgestellt oder die betreffenden Lernenden durch
+anwesende Lehrende beschäftigt. Bei länger dauernden Verhinderungen
+sorgt die Schulleitung in der Regel für eine Stellvertretung.
+3
+
+Die Besoldung für Einsätze und Stellvertretungen nach Abs. 2 richtet sich
+nach den Weisungen über die Entschädigung von Stellvertretungen und besonderen Aufgaben an kantonalen Schulen1).
+III. Lernende
+Art. 17
+
+(4.3.)
+
+Aufnahmeprüfung
+
+1
+
+Stoffumfang und Inhalt der Aufnahmeprüfung werden durch eine Arbeitsgruppe festgelegt, in welcher je drei Vertreterinnen und Vertreter der Sekundarschulen sowie der kantonalen Schulen Einsitz nehmen. Die Mitglieder
+werden vom zuständigen Department bestimmt und haben je eine Stimme.
+Eine Stellvertretung ist möglich.
+2
+
+Eine Vertretung des zuständigen Departements leitet die Arbeitsgruppe mit
+beratender Stimme. Weitere Fachpersonen können mit beratender Stimme
+hinzugezogen werden.
+Art. 18
+
+Aufnahme von Lernenden aus Appenzell Ausserrhoden
+
+1
+
+Massgebend für den Entscheid über die Aufnahme ist die an einer kantonalen Schule absolvierte Aufnahmeprüfung und die Beurteilung durch die
+vorher besuchte Schule. Es können weitere Nachweise über die Leistungsfähigkeit der Kandidatinnen und Kandidaten beigezogen werden, insbesondere Resultate von Vergleichstests.
+
+1)
+
+bGS 142.211.2)
+
+7
+
+413.11
+
+Ausserrhodische Gesetzessammlung
+
+2
+
+In begründeten Fällen kann die Aufnahme gestützt auf eine bestandene
+ausserkantonale Aufnahmeprüfung erfolgen. Eine solche Aufnahme ist ausgeschlossen, wenn die Kandidatin oder der Kandidat im gleichen Schuljahr
+auch eine Aufnahmeprüfung an die kantonale Mittelschule absolviert und
+nicht bestanden hat.
+3
+
+Die Rektorin oder der Rektor fällt die Aufnahmeentscheide und eröffnet diese den Inhabern der elterlichen Sorge resp. volljährigen Kandidatinnen und
+Kandidaten.
+Art. 19
+
+Aufnahme von ausserkantonalen Lernenden
+
+1
+
+Hinsichtlich der Aufnahme von Lernenden mit stipendienrechtlichem Wohnsitz ausserhalb des Kantons Appenzell Ausserrhoden gilt Art. 18 sinngemäss.
+2
+
+Vor dem Aufnahmeentscheid klärt das zuständige Amt ab, ob gestützt auf
+eine Vereinbarung eine Kostentragungspflicht besteht.
+Art. 20
+
+Vorzeitiger freiwilliger Austritt
+
+1
+
+Der vorzeitige freiwillige Austritt wird der Schulleitung schriftlich mitgeteilt.
+Falls beantragt, bestätigt diese schriftlich den Schulbesuch und gibt dabei
+mindestens die Dauer der absolvierten Ausbildung und die besuchten Klassen an.
+Art. 21
 
 Übertritt
 
 1
 
-Der Übertritt aus einer Mittelschule mit eidgenössisch anerkanntem Abschluss in die entsprechende Abteilung der Kantonsschule erfolgt beim Nachweis befriedigender Noten ohne Aufnahmeprüfung.
+Der Übertritt aus einer anderen Mittelschule erfolgt ohne Aufnahmeprüfung,
+sofern die Leistungen der Kandidatin oder des Kandidaten als genügend
+und das Verhalten durch die Lehrenden der zuletzt besuchten Schule mindestens als befriedigend beurteilt werden.
 2
-Lernende aus Schulen mit wesentlich anderem Bildungsgang können von
-der Rektorin oder dem Rektor für längstens ein Jahr als Hörerin oder Hörer
-zum Unterricht zugelassen werden.
-Art. 9
-Schulbesuch
-Die Lernenden sind verpflichtet, die obligatorischen Fächer und Schulanlässe
-sowie die gewählten Freifächer zu besuchen.
-Art. 10
 
-Freifächer
-
-1
-
-Lernende können vom Besuch eines Freifaches nur auf Ende des Semesters zurücktreten. Die Abmeldung hat schriftlich durch die Erziehungsberechtigten oder durch die mündigen Lernenden zu erfolgen.
-2
-Bei ungenügenden Leistungen im Freifach oder in obligatorischen Fächern
-sowie bei ungebührlichem Benehmen im Freifach kann der Konvent Lernende vom Besuch des Freifachs ausschliessen. Die Erziehungsberechtigten
-sind zu informieren.
-
-Art. 11
-Ausnahmen
-Über Ausnahmen von den Artikeln 6 bis 10 entscheidet die Rektorin oder der
-Rektor.
-Art. 12
-Rechte der Lernenden
-Die Lernenden können der Rektorin oder dem Rektor sowie dem Konvent Anfragen, Anregungen und Beanstandungen in Angelegenheiten der Schule einreichen.
-Art. 13
-Organisationen der Lernenden
-Die Lernenden können sich zu Verbindungen oder anderen Organisationen
-zusammenschliessen.
+In allen anderen Fällen setzt der Übertritt das Bestehen eines ausserordentlichen Aufnahmeverfahrens voraus.
 3
+
+Kandidatinnen und Kandidaten kann der Übertritt verweigert werden, wenn
+diese eine andere Schule wegen eines drohenden Ausschlusses verlassen
+haben.
+4
+
+Die Rektorin oder der Rektor fällt den Entscheid und eröffnet diesen den
+Inhabern der elterlichen Sorge resp. der Kandidatin oder dem Kandidaten.
+
+8
+
+Ausserrhodische Gesetzessammlung
+
+Art. 22
 
 413.11
 
-Ergänzende Regelungen für die kantonalen Schulen
-
-759
-
-C. Lehrende
-Art. 14
-Pflichtlektionenzahl
-Der Regierungsrat legt die Pflichtlektionenzahl im Rahmen der Verordnung
-über die Anstellungsbedingungen für die Lehrkräfte an der Kantonsschule
-fest1).
-
-D. Konvent
-Art. 15
-
-Zusammensetzung
+Leistungsbeurteilung, Zeugnis und Promotion
 
 1
 
-Die Lehrenden und die Schulleitung sowie eine Delegation der Lernenden
-bilden unter dem Vorsitz der Rektorin oder des Rektors den Konvent.
+Die Leistungen der Lernenden werden mindestens im Pflichtunterricht, in
+den belegten Freifächern und in den Abschlussprüfungen mit Noten von 6
+bis 1 bewertet. Die Noten 6 bis 4 bezeichnen genügende Leistungen, die
+Noten unter 4 ungenügende Leistungen.
 2
-Die Schulleitung legt die Grösse der Delegation der Lernenden fest.
-Art. 16
-Kompetenzen
-Der Konvent erlässt interne Weisungen zur pädagogischen Organisation der
-Schule. Er kann Vorschläge zur Änderung von Reglementen, welche übergeordnete Instanzen erlassen, und Vorschläge zur Wahl der Schulleitungsmitglieder einreichen.
 
-4. Abschnitt: Schlussbestimmung
-Art. 17
-Inkrafttreten
-Diese Verordnung tritt am 1. August 2001 in Kraft.
+Das Zeugnis beinhaltet Leistungsnoten. Diese werden auf die nächste halbe Note gerundet. Ergänzend kann eine Beurteilung des Arbeits-, Lern- und
+Sozialverhaltens angebracht werden.
+3
 
-1)
+Mit der Promotion werden Lernende in die nächsthöhere Klasse zugeteilt.
 
 4
 
-bGS 413.12
+Die Bildungsgänge werden mit Abschlussprüfungen abgeschlossen. Diese
+können in schriftlicher Form, in mündlicher Form oder kombiniert erfolgen.
+5
+
+Der erfolgreiche Ausbildungsabschluss und die Promotion setzt genügende
+Leistungen voraus. Es kann ein Durchschnitt aus mehreren Positionen berechnet werden. Eine angemessene Gewichtung ist möglich. Der Durchschnittswert wird auf die nächste halbe Note gerundet.
+6
+
+Die Rektorin oder der Rektor fällt Entscheide über die Promotion und den
+Ausbildungsabschluss und eröffnet diese.
+Art. 23
+
+Obligatorische Veranstaltungen
+
+1
+
+Die Schulleitung kann den Besuch von Veranstaltungen ausserhalb des
+Stundenplans für obligatorisch erklären.
+Art. 24
+
+Dispensation
+
+1
+
+Wichtige Gründe für eine Dispensation vom Unterricht oder von obligatorischen Veranstaltungen sind insbesondere Krankheit oder Unfall, die Förderung besonderer Fähigkeiten oder Begabungen sowie achtenswerte unentgeltliche Einsätze zu Gunsten Dritter.
+2
+
+Bei Absenzen infolge Krankheit oder Unfall kann ein ärztliches Zeugnis verlangt werden, bei Absenzen infolge anderer Gründe entsprechende Belege.
+Art. 25
+
+Besuch von Freifächern
+
+1
+
+Die An- und Abmeldung für den Besuch von Freifächern erfolgt schriftlich.
+Für minderjährige Lernende unterzeichnet ein Inhaber der elterlichen Sorge,
+volljährige Lernende unterzeichnen selber.
+
+9
+
+413.11
+
+Ausserrhodische Gesetzessammlung
+
+2
+
+Lernende können in der Regel nur auf Ende eines Semesters vom Besuch
+eines Freifaches zurücktreten. Ausnahmen bedürfen eines schriftlichen Gesuchs und einer hinreichenden sachlichen Begründung.
+3
+
+Bei ungenügenden Leistungen oder Verstössen nach Art. 36 oder
+Art. 37 kann die Schulleitung Lernende auf Antrag der Fachlehrperson vom
+Besuch des Freifachs ausschliessen.
+Art. 26
+
+Gastschülerinnen und Gastschüler
+
+1
+
+Gastschülerinnen und Gastschüler, welche die Anforderungen eines Bildungsganges erfüllen, besuchen während der Dauer ihres Aufenthalts in der
+Regel mindestens den Pflichtunterricht.
+2
+
+Ausnahmsweise können Gastschülerinnen und Gastschüler, welche die
+Anforderungen eines Bildungsganges nicht erfüllen, für einzelne Fächer
+oder einzelne Elemente eines solchen zugelassen werden.
+3
+
+Die Rektorin oder der Rektor fällt den Aufnahmeentscheid und eröffnet diesen den Inhabern der elterlichen Sorge resp. der Kandidatin oder dem Kandidaten. Auf Wunsch wird nach Beendigung des Aufenthalts eine Bestätigung über den Schulbesuch und über die erbrachten Leistungen ausgestellt.
+Art. 27
+
+Vereinigungen der Lernenden
+
+1
+
+Sofern die räumliche Auslastung dies zulässt, haben Vereinigungen der
+Lernenden das Recht auf eine angemessene und unentgeltliche Benützung
+der Schulinfrastruktur.
+2
+
+Die Rechte der Lernenden zur Mitwirkung 1) stehen sinngemäss auch den
+Vereinigungen der Lernenden zu.
+IV. Lehrende
+Art. 28
+1
+
+10
+
+Inhalt des Berufsauftrags für Lehrende
+
+Die Berufsauftragsbereiche umfassen insbesondere:
+
+a)
+
+1)
+
+(4.4)
+
+Lehren und Unterricht: Durchführung des Unterrichts; Durchführung
+von Lernkontrollen und Abschlussprüfungen.
+
+Art. 21 Abs. 1 MHG
+
+Ausserrhodische Gesetzessammlung
+
+b)
+
+c)
+
+d)
+
+413.11
+
+Vor- und Nachbereitung des Unterrichts: Planung, Vorbereitung und
+Auswertung des Unterrichts, Beratung und Beurteilung der Lernenden,
+Zusammenarbeit mit Inhabern der elterlichen Sorge minderjähriger
+Lernender, Koordination von Unterrichtseinheiten mit andern Lehrenden; Administrative und organisatorischer Aufgaben im Zusammenhang mit den zugeteilten Lernenden.
+Gemeinschaftsarbeit Schule: Zusammenarbeit mit anderen Lehrenden, Schulleitungen, Behörden und Kommissionen; Mitwirkung an der
+Gestaltung und Entwicklung der eigenen Schule.
+Fort- und Weiterbildung: Persönliche Weiterbildung; Gegenseitiger Unterrichtsbesuch mit Besprechung.
+
+Art. 29
+
+Verteilung der Netto-Gesamtarbeitszeit auf Berufsauftragsbereiche
+
+1
+
+Die Netto-Gesamtarbeitszeit1) verteilt sich wie folgt auf die Berufsauftragsbereiche:
+a)
+
+b)
+
+c)
+
+1)
+
+Für Lehrende der Sekundarstufe II an der kantonalen Mittelschule mit
+23 Wochenlektionen (alle Lehrenden ausser Sportunterricht, Bildnerisches Gestalten, Musik- und Instrumentalunterricht) zu 45 Minuten:
+1.
+Lehren und Unterricht 34.5%;
+2.
+Vor- und Nachbereitung Unterricht 45.5%;
+3.
+Gemeinschaftsarbeit Schule 15%;
+4.
+Fort- und Weiterbildung 5%.
+Für Lehrende der Sekundarstufe II mit 25 Wochenlektionen in den Bereichen Sportunterricht, Bildnerisches Gestalten und Musikunterricht
+zu 45 Minuten:
+1.
+Lehren und Unterricht 37.5%;
+2.
+Vor- und Nachbereitung Unterricht 47.5%;
+3.
+Gemeinschaftsarbeit Schule 10.0%;
+4.
+Fort- und Weiterbildung 5%.
+Für Lehrende der Sekundarstufe II mit 29 Wochenlektionen Instrumentalunterricht zu 45 Minuten:
+1.
+Lehren und Unterricht 43.5%;
+2.
+Vor- und Nachbereitung Unterricht 41.5%;
+3.
+Gemeinschaftsarbeit Schule 10.0%;
+
+vgl. Art. 60 Abs. 1 lit. b des Personalgesetzes (bGS 142.21)
+
+11
+
+413.11
+4.
+
+Ausserrhodische Gesetzessammlung
+
+Fort- und Weiterbildung 5%.
+
+2
+
+Die Schulleitung kann für einzelne Lehrende eine Arbeitszeiterfassung anordnen.
+Art. 30
+
+Verschiebungen zwischen den Aufgabenbereichen
+
+1
+
+Die Schulleitung kann für einzelne Lehrende zeitlich definierte Verschiebungen der Arbeitszeiten zwischen den einzelnen Aufgabenbereichen bewilligen oder anordnen. Dabei sind die Eignungen, die Fähigkeiten und das Alter der Lehrenden sowie die Interessen der Schule angemessen zu berücksichtigen.
+2
+
+Zusatzaufgaben können mit einer Entlastung vom normalen Pensum abgegolten werden: Stundenplaneraufgaben; Bereichsleitungsaufgaben; besondere Projekte im Auftrag der Schulleitung.
+Art. 31
+
+Präsenzverpflichtung
+
+1
+
+Die Schulleitung kann Lehrende für Arbeitsbereiche ausserhalb des Unterrichts zur Präsenz verpflichten:
+a)
+b)
+
+während den Unterrichtswochen für durchschnittlich höchstens fünf
+Stunden pro Woche;
+während der unterrichtsfreien Zeit für höchstens zehn Tage pro Jahr.
+Diese Präsenzverpflichtung ist jeweils auf Anfang des Schuljahrs mit
+den Lehrenden abzusprechen und bekannt zu geben.
+
+2
+
+Die Schulleitung kann Lehrenden mit Teilpensen die Präsenzverpflichtung
+angemessen kürzen.
+V. Zusammenarbeit mit Eltern
+Art. 32
+
+(4.5.)
+
+Minderjährige Lernende
+
+1
+
+Für die Zusammenarbeit mit Inhabern der elterlichen Sorge minderjähriger
+Lernender ist auf Seite der Schule grundsätzlich zuständig:
+a)
+b)
+c)
+
+12
+
+die Lehrperson für fachspezifische Fragen;
+die Schulleitung für diejenigen Fälle, in welchen ihr das Gesetz oder
+die Verordnung entsprechende Aufgaben zuweist;
+die Klassenlehrperson in allen anderen Fällen.
+
+Ausserrhodische Gesetzessammlung
+
+Art. 33
+
+413.11
+
+Volljährige Lernende
+
+1
+
+Volljährige Lernende nehmen die sie betreffenden Erklärungen und
+Rechtshandlungen in Bezug auf die Schule vor. Informationen und Verfügungen seitens der Schule werden ihnen direkt eröffnet.
+2
+
+Informationen seitens der Schule an Eltern volljähriger Lernender setzen
+eine entsprechende Ermächtigung der oder des Lernenden voraus. Lernende teilen die Ermächtigung der Schulleitung in der Regel schriftlich mit. Diese orientiert anschliessend mindestens die Klassenlehrperson und die weiteren Lehrpersonen der oder des betreffenden Lernenden.
+VI. Schulbetrieb
+Art. 34
+
+(4.6.)
+
+Dauer des Schuljahres, Ferien
+
+1
+
+Das zuständige Departement legt den Zeitpunkt der Unterrichtswochen
+und der unterrichtsfreien Wochen fest.
+Art. 35
+
+Anordnungen
+
+1
+
+Lernende sind verpflichtet, Anordnungen der Schulleitung, der Lehrenden
+und der weiteren Mitarbeitenden der kantonalen Mittelschule zu befolgen.
+Art. 36
+
+Verstösse
+
+1
+
+Verstösse, bei welchen Lehrende und Schulleitung ohne Verfügung Massnahmen treffen können, sind insbesondere:
+a)
+b)
+c)
+d)
+e)
+f)
+
+Missachtung von Anordnungen;
+Missachtung der Anstandspflichten;
+Störung des Unterrichts;
+Verstösse gegen die Bestimmungen über Schulbesuch und Absenzenwesen;
+Verstösse gegen das Schulreglement und die Hausordnung;
+Verstösse gegen Vereinbarungen und Bestimmungen, welche schulische oder ausserschulische Anlässe betreffen.
+
+13
+
+413.11
+Art. 37
+
+Ausserrhodische Gesetzessammlung
+
+Disziplinarmassnahmen
+
+1
+
+Schwerwiegende Verstösse, bei denen die Schulleitung Disziplinarmassnahmen verfügen kann, sind insbesondere:
+a)
+b)
+c)
+d)
+
+erhebliche Störung des Schulbetriebs;
+erhebliche Vernachlässigung von Pflichten;
+erhebliche Verletzung von Persönlichkeitsrechten anderer am Schulbetrieb beteiligter Personen;
+Begehung einer Straftat im Sinne der Strafgesetzgebung die mit der
+Zugehörigkeit zu einer Mittelschule nicht vereinbar ist.
+
+2
+
+Disziplinarmassnahmen betreffend minderjährige Lernende werden sowohl
+diesen direkt als auch den Inhabern der elterlichen Sorge eröffnet.
+
+5. Abschnitt: Zuweisung an ausserkantonale Mittelschulen
+Art. 38
+
+(5.)
+
+Anerkannte ausserkantonale Ausbildungsangebote
+
+1
+
+Das zuständige Departement legt im Rahmen des Regionalen Schulabkommens1) die Zahlungsbereitschaft für anerkannte ausserkantonale Ausbildungsangebote fest.
+2
+
+Soweit eine Zahlungsbereitschaft deklariert wurde, gilt dies als Zuweisung
+im Sinne von Art. 35 Abs. 1 lit. b MHG.
+Art. 39
+
+Unzumutbarer Schulweg
+
+1
+
+Kriterien für die Beurteilung der Zumutbarkeit des Schulwegs sind die Länge, die benötigte Zeit sowie die Art und Weise für dessen Bewältigung.
+2
+
+Eine Unzumutbarkeit liegt in der Regel vor,
+
+a)
+
+1)
+
+14
+
+wenn die Hinfahrt mit öffentlichen Verkehrsmitteln von der nächstgelegenen Haltestelle beim Wohnort zu derjenigen bei der kantonalen Mittelschule auf Beginn der Unterrichtszeit mehr als 60 Minuten dauert
+und die ausserkantonale Mittelschule entsprechend in weniger als 40
+Minuten erreicht werden kann oder
+
+Vereinbarung über die Leistung von Schulbeiträgen für Auszubildende an Schulen
+der Sekundarstufe II vom 1.3.2001 (bGS 411.7)
+
+Ausserrhodische Gesetzessammlung
+
+b)
+
+413.11
+
+wenn Lernende ihr Wohnhaus mehr als 90 Minuten vor dem Unterrichtsbeginn verlassen müssen, um die kantonale Mittelschule rechtzeitig auf Unterrichtsbeginn mit öffentlichen Verkehrsmitteln zu erreichen und die ausserkantonale Schule in weniger als 60 Minuten erreicht werden kann.
+
+3
+
+Liegt eine Unzumutbarkeit vor, so weist das zuständige Amt betroffene Lernende auf schriftliches Gesuch hin an eine ausserkantonale Mittelschule zu.
+Der Entscheid steht unter dem Vorbehalt der Zustimmung seitens der zuständigen Behörden der ausserkantonalen Schule.
+4
+
+Verschlechtern sich während einer laufenden Ausbildung die Verkehrsverbindungen, so gilt Abs. 3 sinngemäss. Voraussetzung ist, dass die verbleibende Mittelschulausbildung drei oder mehr Semester umfasst.
+5
+
+Verbessern sich die Verkehrsverbindungen während einer laufenden Ausbildung, so können betroffene Lernende die ausserkantonale Schule, an die
+sie zugewiesen wurden, bis zum Ausbildungsabschluss besuchen.
+Art. 40
+
+Optimierung der Klassenbestände
+
+1
+
+Das zuständige Amt sorgt durch entsprechende Zuweisung an ausserkantonale Mittelschulen für ausgeglichene Bestände und angemessene räumliche Auslastung im Sinne vom Art. 35 Abs. 2 MHG.
+Art. 41
+
+Umzug
+
+1
+
+Über die Zuweisung an eine ausserkantonale Schule infolge Verlegung des
+Wohnsitzes von Lernenden nach Appenzell Ausserrhoden während einer
+laufenden Ausbildung1) entscheidet das zuständige Amt.
+
+1)
+
+vgl. Art. 36 Abs. 3 MHG
+
+15
+
+413.11
+
+Ausserrhodische Gesetzessammlung
+
+6. Abschnitt: Finanzen
+
+(6.)
+
+I. Mittelschulen
+
+(6.1)
+
+Art. 42
+
+Kostenbeteiligung der Lernenden
+
+1
+
+Die Lernenden beziehungsweise die Inhabern der elterlichen Sorge tragen
+in der Regel die vollen Kosten für:
+a)
+b)
+
+besondere schulische Aktivitäten wie Schullager, Sprachaufenthalte,
+Spezialwochen oder Exkursionen und
+die persönlich benötigten Lehrmittel und Schulmaterialien.
+
+Art. 43
+
+Gebühren für Instrumentalunterricht, Freifächer und Verpflegung
+
+1
+
+Von den Lernenden beziehungsweise den Inhabern der elterlichen Sorge
+werden angemessene Gebühren erhoben für:
+a)
+b)
+c)
+
+den freiwilligen Instrumentalunterricht;
+den Besuch von Freifächern;
+die Verpflegung von Lernenden.
+
+Art. 44
+
+Schulgeld für ausserkantonale Lernende
+
+1
+
+Sofern keine Vereinbarung besteht, richtet sich das Schulgeld nach den Tarifen des Regionalen Schulabkommens2).
+2
+
+Verlegen Ausserrhoder Lernende während einer laufenden Ausbildung den
+Wohnsitz in einen anderen Kanton, so können sie den Rest der Ausbildung
+an der kantonalen Mittelschule absolvieren, sofern mindestens die Hälfte der
+Ausbildung absolviert ist. Ist kein anderes Gemeinwesen zahlungspflichtig,
+erfolgt der Schulbesuch unentgeltlich.
+Art. 45
+
+Härtefälle
+
+1
+
+Gesuche in Härtefällen nach Art. 37 Abs. 3 und 4 MHG sind schriftlich unter
+Beilage der für die Beurteilung nötigen Unterlagen einzureichen.
+
+2)
+
+16
+
+Vereinbarung über die Leistung von Schulbeiträgen für Auszubildende an Schulen
+der Sekundarstufe II vom 1.3.2001 (bGS 411.7)
+
+Ausserrhodische Gesetzessammlung
+
+Art. 46
+
+413.11
+
+Gebühren für weitere Leistungen
+
+1
+
+Soweit das übergeordnete Recht und diese Verordnung nichts anderes
+festlegen, werden für die weiteren Leistungen der kantonalen Mittelschule in
+der Regel kostendeckende Gebühren erhoben.
+Art. 47
+
+Gebührenreglement und Rechnungsstellung
+
+1
+
+Die Schulleitung erlässt ein Gebührenreglement. Dieses wird vom zuständigen Departement genehmigt.
+2
+
+Die Schulleitung kann die Kompetenz zur Rechnungsstellung an Mitarbeitende delegieren.
+II. Hochschulen
+Art. 48
+
+(6.2)
+
+Kostenbeiträge der Studierenden
+
+1
+
+Kostenbeiträge für den Besuch einer ausserkantonalen Hochschule erhebt
+das zuständige Amt.
+
+7. Abschnitt: Ausführungsbestimmungen
+Art. 49
+
+(7)
+
+Schulreglement
+
+1
+
+Das zuständige Departement erlässt ein Schulreglement, welches weitere
+Bestimmungen zur Organisation, zum Schulbetrieb sowie über die Rechte
+und Pflichten der am Schulbetrieb Beteiligten beinhaltet, insbesondere zum
+Aufnahmeverfahren, zur Leistungsbeurteilung, zur Promotion, zum Ausbildungsabschluss und zur Dispensation. Es kann die Kompetenz an die
+Schulleitung delegieren.
+2
+
+Soweit das Schulreglement Rechte und Pflichten von Lernenden festlegt,
+beziehen sich diese in erster Linie auf die Lernenden der Mittelschulabteilungen. Falls weitere Abteilungen geführt werden, gelten die Rechte und Pflichten für diese Lernenden sinngemäss, soweit keine abweichenden Regelungen bestehen.
+
+17
+
+413.11
+Art. 50
+
+Ausserrhodische Gesetzessammlung
+
+Genehmigung der Schwerpunktfächer und Erlass der Lehrpläne
+
+1
+
+Die Kompetenz zum Erlass der Schullehrpläne und zur Genehmigung der
+angebotenen Schwerpunktfächer der gymnasialen Bildungsgänge wird an
+das zuständige Departement delegiert.
+
+8. Abschnitt: Schluss- und Übergangsbestimmungen
+Art. 51
+
+(8)
+
+Bearbeitung und Bekanntgabe von Daten
+
+1
+
+Die Kündigung aufgrund einer schweren Pflichtverletzung oder einer fehlenden Eignung zum Lehrberuf ist dem zuständigen Departement zu melden.
+Art. 52
+
+Übergangsbestimmungen
+
+1
+
+Lehrende die im Jahr 2014 gemäss der Laufbahnstufe 20 besoldet wurden,
+werden unabhängig von ihrem Alter und ihrer gesamten Anzahl an Laufbahnjahren per 1.1.2015 auf der Laufbahnstufe 21 besoldet, sofern die Voraussetzungen erfüllt sind.
+2
+
+Lernende, welche vor dem Inkrafttreten dieser Verordnung an eine ausserkantonale Mittelschule zugelassen oder zugewiesen worden sind, können
+den Rest der betreffenden Ausbildung auch dann unentgeltlich an dieser
+Schule absolvieren, wenn die Kriterien für den Besuch ausserkantonaler
+Schulen nach dieser Verordnung nicht mehr erfüllt sind.
+
+18
