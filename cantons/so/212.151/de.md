@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "212.151"
 title: "Einführungsgesetz über die BVG- und Stiftungsaufsicht"
 lang: "de"
-version: "2012-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/212.151/versions/3923/show_as_json"
+version: "2015-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/212.151/versions/4537/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16447"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz über die BVG- und Stiftungsaufsicht
 
 (EG Stiftungsaufsicht)
 
-Vom 08.11.2011 (Stand 01.01.2012)
+Vom 08.11.2011 (Stand 01.01.2015)
 
 Der Kantonsrat von Solothurn
 
@@ -34,6 +34,18 @@ beschliesst:
 ###### § 2 Aufgaben
 
 <sup>1</sup> Die BVG- und Stiftungsaufsicht erfüllt die dem Kanton nach der Bundesgesetzgebung übertragenen Aufsichtsaufgaben bei Vorsorgeeinrichtungen und klassischen Stiftungen.
+
+###### § 2<sup>bis</sup>\* Gebühren
+
+<sup>1</sup> Die BVG- und Stiftungsaufsicht Solothurn erhebt folgende Gebühren:
+
+- a) jährliche Aufsichtsgebühren;
+- b) Gebühren für einzelne Prüfungen, Verfügungen und weitere Dienstleistungen;
+- c) eine Gebühr zur Deckung der jährlichen Aufsichtsabgaben sowie allfälliger Abgaben für Verfügungen und Dienstleistungen an die Oberaufsichtskommission BVG.
+
+<sup>2</sup> Die Gebühren decken grundsätzlich die gesamten Kosten der BVG- und Stiftungsaufsicht einschliesslich der Abgaben an die Oberaufsichtskommission und allfälliger Einlagen in einen Reservefonds.
+
+<sup>3</sup> Von den Sammel- und Gemeinschaftseinrichtungen wird ein pauschaler Zuschlag erhoben.
 
 ###### § 3 Ausübung
 
@@ -88,7 +100,8 @@ beschliesst:
 - d) verabschiedet den Voranschlag;
 - e) genehmigt die Jahresrechnung und den Jahresbericht;
 - f) behandelt Aufsichtsbeschwerden gegen die BVG- und Stiftungsaufsicht;
-- g) wählt die Revisionsstelle.
+- g)\* wählt die Revisionsstelle;
+- h)\* erlässt eine Gebührenordnung.
 
 ###### § 10 Entschädigung
 
@@ -144,9 +157,9 @@ beschliesst:
 
 <sup>2</sup> § 4 unterliegt der Genehmigung des Bundes.
 
-<sup>3</sup> Das Gesetz tritt am 1. Januar 2014 ausser Kraft. Der Regierungsrat kann, sofern es die Verhandlungen zu einer Regionalisierung der BVG- und Stiftungsaufsicht erfordern, die Ausserkraftsetzung um maximal ein Jahr aufschieben.
+<sup>3</sup> Das Gesetzt tritt am 1. Januar 2016 ausser Kraft. Der Regierungsrat kann, sofern es die Verhandlungen zu einer Regionalisierung der BVG- und Stiftungsaufsicht erfordern, die Ausserkraftsetzung um maximal ein Jahr aufschieben.[^5]\*
 
-<sup>4</sup> Die Aufsichtskommission erlässt bis spätestens zum 1. Januar 2014 eine Gebührenordnung, die im Grundsatz für die BVG- und Stiftungsaufsicht kostendeckende Gebühren vorsieht. Bis zum Erlass dieser Gebührenordnung erhebt die BVG- und Stiftungsaufsicht Gebühren gemäss der am 31. Dezember 2011 geltenden Gebührenregelung.
+<sup>4</sup> …\*
 
 <sup>5</sup> Bis zum Ausserkrafttreten dieses Gesetzes ist das Gesetz über die Haftung des Staates, der Gemeinden, der öffentlich-rechtlichen Körperschaften und Anstalten und die Verantwortlichkeit der Behörden, Beamten und öffentlichen Angestellten und Arbeiter (Verantwortlichkeitsgesetz) vom 26. Juni 1966 auf die BVG- und Stiftungsaufsicht anwendbar.
 
@@ -171,14 +184,25 @@ GS 2011, 23
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 08.11.2011 | 01.01.2012 | Erlass | Erstfassung | GS 2011, 23 |
+| 12.11.2014 | 01.01.2015 | § 2<sup>bis</sup> | eingefügt | GS 2014, 66 |
+| 12.11.2014 | 01.01.2015 | § 9 Abs. 1, g) | geändert | GS 2014, 66 |
+| 12.11.2014 | 01.01.2015 | § 9 Abs. 1, h) | eingefügt | GS 2014, 66 |
+| 12.11.2014 | 01.01.2015 | § 19 Abs. 3 | geändert | GS 2014, 66 |
+| 12.11.2014 | 01.01.2015 | § 19 Abs. 4 | aufgehoben | GS 2014, 66 |
 
 # \* Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 08.11.2011 | 01.01.2012 | Erstfassung | GS 2011, 23 |
+| § 2<sup>bis</sup> | 12.11.2014 | 01.01.2015 | eingefügt | GS 2014, 66 |
+| § 9 Abs. 1, g) | 12.11.2014 | 01.01.2015 | geändert | GS 2014, 66 |
+| § 9 Abs. 1, h) | 12.11.2014 | 01.01.2015 | eingefügt | GS 2014, 66 |
+| § 19 Abs. 3 | 12.11.2014 | 01.01.2015 | geändert | GS 2014, 66 |
+| § 19 Abs. 4 | 12.11.2014 | 01.01.2015 | aufgehoben | GS 2014, 66 |
 
 [^1]: SR 210.
 [^2]: SR 831.40.
 [^3]: BGS 111.1.
 [^4]: BGS 126.511.31.
+[^5]: Mit RRB Nr. 2015/1213 vom 11. August 2015 wurde die Ausserkraftsetzung um ein Jahr aufgeschoben.
