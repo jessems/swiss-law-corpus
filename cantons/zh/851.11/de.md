@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "851.11"
 title: "Verordnung zum Sozialhilfegesetz"
 lang: "de"
-version: "2013-04-01"
-source: "https://www.lexfind.ch/tolv/119677/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/119680/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21688"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ gesetzes5 unterstellten Heime sind von den Referenten jährlich mindestens einma
 2 Die Sicherheitsdirektion11 meldet dem Bezirksrat die Heime, die
 seiner Aufsicht unterstehen.
 
-1. 4. 13 - 80
+1. 1. 15 - 87
 
 1
 
@@ -132,7 +132,7 @@ ist.
 aufgrund ihrer Ausbildung oder der bisherigen Tätigkeit dafür geeig- Anforderungen
 net sein.
 
-1. 4. 13 - 80
+1. 1. 15 - 87
 
 3
 
@@ -163,7 +163,7 @@ Existenzminimum
 
 § 17. 1 Die wirtschaftliche Hilfe trägt den persönlichen und örtlichen Verhältnissen Rechnung und gewährleistet das soziale Existenzminimum des Hilfesuchenden. Sie bemisst sich nach den Richtlinien
 der Schweizerischen Konferenz für Sozialhilfe (SKOS-Richtlinien) vom
-April 2005 (4. überarbeitete Ausgabe) in der ab 1. Januar 2013 geltenden Fassung (einschliesslich der ab 1. Januar 2013 geltenden Teuerungsanpassung für den Grundbedarf für den Lebensunterhalt)*. Vorbehalten bleiben begründete Abweichungen im Einzelfall.21
+April 2005 (4. überarbeitete Ausgabe) in der ab 1. Januar 2015 geltenden Fassung*. Vorbehalten bleiben begründete Abweichungen im Einzelfall.22
 2 Soweit in Abs. 1 nichts anderes geregelt wird, gelangt die in den
 SKOS-Richtlinien vorgesehene Teuerungsanpassung nicht zur Anwendung.
 3 Die Sicherheitsdirektion11 erlässt Weisungen über die Anwendung
@@ -218,7 +218,7 @@ Weisungen
 Auflagen und Weisungen verbunden werden:
 a. Beratung und Betreuung durch eine geeignete Person oder Stelle
 im Sinne der persönlichen Hilfe,
-1. 4. 13 - 80
+1. 1. 15 - 87
 
 5
 
@@ -310,7 +310,7 @@ zuständige Behörde geltend gemacht.
 die Wohngemeinde innert 30 Tagen seit der Beschlussfassung über die
 Hilfeleistung an. In begründeten Fällen und soweit dies die Bestimmungen über den interkantonalen Kostenersatz zulassen, läuft die
 Frist längstens ein Jahr. Für später gemeldete Unterstützungsfälle besteht kein Anspruch auf Kostenersatz.9
-1. 4. 13 - 80
+1. 1. 15 - 87
 
 7
 
@@ -403,7 +403,7 @@ c. die Verordnung über Unterstützung armer Kranker und Wöchnerinnen vom 10. N
 d. die Verordnung zur Einführung des Bundesgesetzes über die Zuständigkeit für die Unterstützung Bedürftiger vom 29. November
 1978.
 
-1. 4. 13 - 80
+1. 1. 15 - 87
 
 9
 
@@ -485,8 +485,10 @@ In Kraft seit 1. Januar 2012.
 In Kraft seit 1. Januar 2013.
 21 Fassung gemäss RRB vom 4. Dezember 2012 (OS 68, 96; ABl 2012-12-14). In
 Kraft seit 1. April 2013.
+22 Fassung gemäss RRB vom 12. November 2014 (OS 69, 584; ABl 2014-11-21).
+In Kraft seit 1. Januar 2015.
 5
 
-1. 4. 13 - 80
+1. 1. 15 - 87
 
 11
