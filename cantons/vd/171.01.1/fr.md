@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "171.01.1"
 title: "RÈGLEMENT d'application de la loi du 8 mai 2007 sur le Grand Conseil"
 lang: "fr"
-version: "2012-07-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/c1d5d4a3-c74f-4452-8e36-d53467beda94/html"
+version: "2015-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/18d8b9bc-5186-4be8-a7c5-0d7e73ab7391/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21159"
 format: "portal-html"
 ---
@@ -35,7 +35,7 @@ arrête
 
 ###### Art. 3 (art. 8 de la loi)
 
-<sup>1</sup> Est notamment considérée comme importante, au sens de l'article 8 de la loi sur le Grand Conseil (ci-après : LGC)[^2] , toute entité occupant plus de dix personnes ou ayant un chiffre d'affaires annuel supérieur à 500'000 francs.
+<sup>1</sup> Est notamment considérée comme importante, au sens de l'article 8 de la loi sur le Grand Conseil (ci-après : LGC)[^1] , toute entité occupant plus de dix personnes ou ayant un chiffre d'affaires annuel supérieur à 500'000 francs.
 
 ###### Art. 4 (art. 9 de la loi)
 
@@ -61,7 +61,7 @@ arrête
 
 <sup>3</sup> Le Bureau se détermine sur la base des documents auxquels il a eu accès et des règles fixées par la loi[^1] pour rendre une décision écrite définitive et non susceptible de recours.
 
-###### Art. 8 …[^3]
+###### Art. 8 …[^2]
 
 ###### Art. 9 (art. 13 de la loi)
 
@@ -92,7 +92,7 @@ arrête
 
 ###### Art. 14 (art. 17 de la loi)
 
-<sup>1</sup> Sous réserve des dispositions particulières du décret fixant le montant des indemnités versées aux membres du Grand Conseil[^4] , les rapporteurs de majorité et de minorité des commissions reçoivent une indemnité pour la rédaction de leur rapport.
+<sup>1</sup> Sous réserve des dispositions particulières du décret fixant le montant des indemnités versées aux membres du Grand Conseil[^3] , les rapporteurs de majorité et de minorité des commissions reçoivent une indemnité pour la rédaction de leur rapport.
 
 <sup>2</sup> En règle générale, si le nombre de séances donnant lieu à la rédaction d'un rapport n'excède pas trois demi-journées, les rapporteurs ne reçoivent pas d'indemnité supplémentaire ; en revanche, si les travaux de la commission excèdent trois demi-journées, le Bureau détermine le montant d'une éventuelle indemnité supplémentaire.
 
@@ -104,7 +104,7 @@ arrête
 
 <sup>1</sup> Pour les indemnités spéciales, les cas particuliers sont réservés et laissés à la libre appréciation du Bureau.
 
-###### Art. 17 (art. 18 de la loi)[^5]
+###### Art. 17 (art. 18 de la loi)[^4]
 
 <sup>1</sup> Aucune indemnité n'est due au député dont la présence n'est pas enregistrée ou qui, présent au début de la séance, n'a pas répondu lors d'une vérification de la salle. Le Bureau tranche les cas litigieux après avoir entendu la personne concernée ; ses décisions sont définitives.
 
@@ -118,7 +118,7 @@ arrête
 
 <sup>2</sup> En cas d'absence prolongée d'un membre du Bureau, le groupe politique dont il est issu peut proposer un remplaçant pour la durée de l'absence.
 
-###### Art. 20 (art. 23 de la loi)[^6]
+###### Art. 20 (art. 23 de la loi)[^5]
 
 <sup>1</sup> Les tâches du Bureau sont les suivantes :
 
@@ -149,12 +149,12 @@ arrête
 
 ###### Art. 23 (art. 26 de la loi)
 
-<sup>1</sup> Le président du Grand Conseil, outre les obligations fixées par la loi :
+<sup>1</sup> Le président du Grand Conseil, outre les obligations fixées par la loi[^1]:
 
 - a. peut faire contrôler le nombre de députés présents par un appel nominal ;
 - b. reçoit toutes les communications officielles adressées au Grand Conseil et signe les pièces officielles.
 
-###### Art. 24 (art. 28 de la loi)[^7]
+###### Art. 24 (art. 28 de la loi)[^6]
 
 <sup>1</sup> Le Secrétariat général du Grand Conseil veille notamment à tenir à jour :
 
@@ -219,13 +219,13 @@ arrête
 
 <sup>1</sup> Pour l'établissement de son budget, des crédits supplémentaires et des comptes, le Secrétariat général du Grand Conseil peut solliciter l'appui des services compétents de l'Etat (comptabilité, service en charge du budget, service juridique, service en charge des systèmes d'information, etc.).
 
-###### Art. 32 (art. 39 de la loi)[^8]
+###### Art. 32 (art. 39 de la loi)[^7]
 
 <sup>1</sup> Toute intervention extérieure occasionnant une indemnisation est soumise à une décision préalable du Bureau, sous réserve des interventions sollicitées par une commission d'enquête parlementaire.
 
 <sup>2</sup> Après leur audition, les personnes extérieures à la commission quittent la séance.
 
-###### Art. 33 (art. 41 de la loi)[^9]
+###### Art. 33 (art. 41 de la loi)[^8]
 
 <sup>1</sup> En cas de vacance d'un siège au sein d'une commission de surveillance, d'une commission thématique, d'une commission d'enquête parlementaire, de la Commission de présentation ou de la Commission des visiteurs, le groupe politique auquel appartient le démissionnaire présente, à bref délai, la candidature d'un remplaçant au Bureau du Grand Conseil. Celui-ci statue sur la candidature lors de sa prochaine séance et, si la candidature est rejetée, en informe le candidat et son groupe, en indiquant les motifs du rejet.
 
@@ -263,7 +263,7 @@ arrête
 
 <sup>2</sup> Outre les avis qui peuvent être sollicités auprès des commissions thématiques, les mandats qui leur sont confiés sont des mandats de suivi, et non des mandats d'investigation.
 
-###### Art. 41 (art. 50 de la loi)[^10]
+###### Art. 41 (art. 50 de la loi)[^9]
 
 <sup>1</sup> Le Contrôle cantonal des finances, la Cour des comptes et le Conseil d'Etat sont informés de la suite que les commissions de surveillance entendent donner aux rapports mentionnés à l'article 50, alinéa 7 de la LGC[^1] .
 
@@ -287,7 +287,7 @@ arrête
 
 ###### Art. 45 (art. 59 de la loi)
 
-<sup>1</sup> Durant les trois premiers mois de l'année au cours de laquelle les élections des autorités cantonales ont lieu, le Grand Conseil, sur la base d'une proposition de son Bureau, arrête, par voie de décret[^11] , la liste des commissions thématiques pour la législature suivante. Les membres des commissions thématiques sont élus par le nouveau Grand Conseil, le jour de sa constitution.
+<sup>1</sup> Durant les trois premiers mois de l'année au cours de laquelle les élections des autorités cantonales ont lieu, le Grand Conseil, sur la base d'une proposition de son Bureau, arrête, par voie de décret[^10] , la liste des commissions thématiques pour la législature suivante. Les membres des commissions thématiques sont élus par le nouveau Grand Conseil, le jour de sa constitution.
 
 <sup>2</sup> Si le Grand Conseil décide de ne pas maintenir une commission thématique pour la législature suivante, le mandat de cette commission expire à la fin de la législature en cours.
 
@@ -337,7 +337,7 @@ arrête
 
 <sup>3</sup> Sur préavis de la commission d'enquête parlementaire, les conditions de consultation de ses futures archives sont fixées dans la convention liant les Archives cantonales vaudoises et le Secrétariat général du Grand Conseil. En tout état de cause, lorsqu'une demande de consultation des archives d'une commission d'enquête parlementaire est formulée, la décision consécutive à cette demande est prise par le Bureau du Grand Conseil en exercice.
 
-###### Art. 53 (art. 86 de la loi)[^12]
+###### Art. 53 (art. 86 de la loi)[^11]
 
 <sup>1</sup> Les présences des députés sont enregistrées jusqu'à 45 minutes après le début de la séance.
 
@@ -421,9 +421,9 @@ arrête
 
 <sup>1</sup> Les questions orales sont rédigées succinctement et ne comportent pas de développement. Par rédaction succincte, on entend un texte ne dépassant pas mille signes typographiques.
 
-###### Art. 70 (art. 115 de la loi)[^13]
+###### Art. 70 (art. 115 de la loi)[^12]
 
-<sup>1</sup> L'interpellation au Conseil d'Etat est motivée. Son texte est déposé auprès du président du Grand Conseil ; l'interpellation est portée à l'ordre du jour de la prochaine séance dès que le texte est en possession du président.
+<sup>1</sup> L'interpellation au Conseil d'Etat est motivée. Son texte est déposé auprès du président du Grand Conseil ; elle est portée à l'ordre du jour de la séance qui suit son dépôt. Sur demande du Conseil d'Etat, cette mise à l'ordre du jour peut être reportée une fois s'il entend répondre immédiatement.
 
 <sup>2</sup> Le texte de l'interpellation est distribué aux députés préalablement au développement éventuel de celle-ci. Le développement consiste généralement en une évocation des questions mentionnées dans l'interpellation ou en une lecture du texte.
 
@@ -479,7 +479,7 @@ arrête
 
 <sup>4</sup> Une procédure analogue, tenant compte de la durée de fonction, est suivie pour les membres de la Cour des comptes.
 
-###### Art. 80 (art. 163 de la loi)[^14]
+###### Art. 80 (art. 163 de la loi)[^13]
 
 <sup>1</sup> Les députés reçoivent, au plus tard cinq jours avant les élections judiciaires, le préavis de la commission, qui contient la liste des candidats. Le Secrétariat général du Grand Conseil tient également à leur disposition le curriculum vitae de ces candidats.
 
@@ -496,16 +496,16 @@ arrête
 <sup>1</sup> Le Grand Conseil est chargé de l'exécution du présent règlement qui entre en vigueur le 1er juillet 2007.
 
 [^1]: Loi du 08.05.2007 sur le Grand Conseil ( BLV 171.01)
-[^2]: Loi du 03.02.1998 sur le Grand Conseil (RSV 171.01)
-[^3]: Historique: Modif. 1 du 05.04.2011 (Abrogation Art. 8; entrée en vigueur au 01.07.2011)
-[^4]: Décret du 07.06.2007 fixant le montant des indmnités des membres du Grand Conseil pour la législature 2007-2012 (FAO 15.06.2007)
-[^5]: Historique: Modif. 1 du 05.04.2011 (Modification Art. 17; entrée en vigueur au 01.07.2011)
-[^6]: Historique: Modif. 1 du 05.04.2011 (Modification Art. 20; entrée en vigueur au 01.07.2011)
-[^7]: Historique: Modif. 1 du 05.04.2011 (Modification Art. 24; entrée en vigueur au 01.07.2011)
-[^8]: Historique: Modif. 1 du 05.04.2011 (Modification Al. 1; entrée en vigueur au 01.07.2011)
-[^9]: Historique: Modif. 1 du 05.04.2011 (Modification Al. 2; entrée en vigueur au 01.07.2011) / Modif. 2 du 07.02.2012 (Modification Al. 1; entrée en vigueur au 01.07.2012)
-[^10]: Historique: Modif. 1 du 05.04.2011 (Modification Art. 41; entrée en vigueur au 01.07.2011)
-[^11]: Pas encore adopté par le Grand Conseil
-[^12]: Historique: Modif. 1 du 05.04.2011 (Modification Al. 1; entrée en vigueur au 01.07.2011)
-[^13]: Historique: Modif. 3 du 18.11.2014 (Modification Al. 1; entrée en vigueur au 01.01.2015)
-[^14]: Historique: Modif. 1 du 05.04.2011 (Modification Art. 80; entrée en vigueur au 01.07.2011)
+[^2]: Historique: Modif. 1 du 05.04.2011 (Abrogation Art. 8; entrée en vigueur au 01.07.2011)
+[^3]: Décret du 07.06.2007 fixant le montant des indmnités des membres du Grand Conseil pour la législature 2007-2012 (FAO 15.06.2007)
+[^4]: Historique: Modif. 1 du 05.04.2011 (Modification Art. 17; entrée en vigueur au 01.07.2011)
+[^5]: Historique: Modif. 1 du 05.04.2011 (Modification Art. 20; entrée en vigueur au 01.07.2011)
+[^6]: Historique: Modif. 1 du 05.04.2011 (Modification Art. 24; entrée en vigueur au 01.07.2011)
+[^7]: Historique: Modif. 1 du 05.04.2011 (Modification Al. 1; entrée en vigueur au 01.07.2011)
+[^8]: Historique: Modif. 1 du 05.04.2011 (Modification Al. 2; entrée en vigueur au 01.07.2011) / Modif. 2 du 07.02.2012 (Modification Al. 1; entrée en vigueur au 01.07.2012)
+[^9]: Historique: Modif. 1 du 05.04.2011 (Modification Art. 41; entrée en vigueur au 01.07.2011)
+[^10]: Pas encore adopté par le Grand Conseil
+[^11]: Historique: Modif. 1 du 05.04.2011 (Modification Al. 1; entrée en vigueur au 01.07.2011)
+[^12]: Historique: Modif. 3 du 18.11.2014 (Modification Al. 1; entrée en vigueur au 01.01.2015)
+[^13]: Historique: Modif. 1 du 05.04.2011 (Modification Art. 80; entrée en vigueur au 01.07.2011)
+[^14]: Loi du 03.02.1998 sur le Grand Conseil (RSV 171.01)
