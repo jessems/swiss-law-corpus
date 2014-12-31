@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "212.910"
 title: "Ordnung über die Stiftungsaufsicht"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/20952/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/20954/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4793"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Stiftungsaufsicht: Ordnung
 212.910
 
 Ordnung über die Stiftungsaufsicht
-Vom 23. Januar 2012 (Stand 1. Januar 2012)
+Vom 23. Januar 2012 (Stand 1. Januar 2015)
 Der Verwaltungsrat der BSABB (BVG- und Stiftungsaufsicht beider
 Basel),
 gestützt auf § 6 lit. j und l des BVG- und Stiftungsaufsichtsvertrags
@@ -26,9 +26,7 @@ I. Geltungsbereich
 Die Ordnung regelt die Aufsicht über die privaten Stiftungen gemäss
 Art. 80ff. des Schweizerischen Zivilgesetzbuches (ZGB).
 2
-Auf kirchliche Stiftungen und Familienstiftungen findet sie keine
-Anwendung. Für Personalfürsorgestiftungen, welche im Bereich der
-beruflichen Alters-, Hinterlassenen- und Invalidenvorsorge tätig sind,
+Auf kirchliche Stiftungen und Familienstiftungen findet sie keine Anwendung. Für Personalfürsorgestiftungen, welche im Bereich der beruflichen Alters-, Hinterlassenen- und Invalidenvorsorge tätig sind,
 gilt die Ordnung über die berufliche Vorsorge vom 23. Januar 2012.
 1
 
@@ -40,8 +38,7 @@ Aufgaben der BSABB
 Zuständig für die Aufsicht ist die BVG- und Stiftungsaufsicht beider
 Basel (BSABB).
 2
-Die BSABB wacht darüber, dass die Stiftungen die gesetzlichen
-Vorschriften einhalten.
+Die BSABB wacht darüber, dass die Stiftungen die gesetzlichen Vorschriften einhalten.
 1
 
 § 3.
@@ -53,7 +50,9 @@ zuständigen Handelsregister. Voraussetzung für den Erlass der Verfügung sind 
 und urkundengemäss bestellte Stiftungsorgane.
 2
 Bei Sitzverlegungen aus anderen Kantonen erfolgt die Übernahme
-der Aufsicht nach Rechtskraft der Verfügung betreffend die Genehmigung der Sitzverlegung durch die die Aufsicht übergebende Behörde. Der zuständige Stiftungsrat reicht dem zuständigen Handelsregister die Stiftungsurkunde zur Eintragung ein.
+der Aufsicht nach Rechtskraft der Verfügung betreffend die Genehmigung der Sitzverlegung durch die die Aufsicht übergebende Behörde.
+Der zuständige Stiftungsrat reicht dem zuständigen Handelsregister
+die Stiftungsurkunde zur Eintragung ein.
 1
 
 1)
@@ -79,11 +78,12 @@ Prüfung
 Die BSABB nimmt Einsicht in die jährliche Berichterstattung der
 Stiftung. Sie prüft insbesondere
 a)
-die Organisation der Stiftung (Art. 83 Abs. 1 und 2 ZGB)
+die Organisation der Stiftung (Art. 83 ff. ZGB) 2)
 b)
 die Vermögensverwendung (Art. 84 Abs. 2 ZGB)
 c)
-die Anlage des Stiftungsvermögens nach den Grundsätzen einer sorgfältigen Kapitalanlage, insbesondere nach den Grundsätzen der Sicherheit, der Erzielung eines angemessenen Ertrages, der Risikoverteilung und der Liquidität
+die Anlage des Stiftungsvermögens nach den Grundsätzen einer sorgfältigen Kapitalanlage, insbesondere nach den
+Grundsätzen der Sicherheit, der Erzielung eines angemessenen Ertrages, der Risikoverteilung und der Liquidität
 d)
 die Übereinstimmungen von Reglementen und anderen Erlassen der Stiftung mit der Urkunde und dem Gesetz.
 2
@@ -113,8 +113,8 @@ amtliche Verwaltungen einsetzen
 f)
 eine Revisionsstelle bei einer Stiftung ernennen oder abberufen
 g)
-eine ordentliche Revision anordnen bei Stiftungen, welche der
-eingeschränkten Revision unterliegen.
+eine ordentliche Revision anordnen bei Stiftungen, welche
+der eingeschränkten Revision unterliegen.
 2
 Die BSABB kann von sich aus oder auf Anzeige Dritter jederzeit
 vom Stiftungsrat Auskunft und die Herausgabe von sachdienlichen
@@ -131,18 +131,22 @@ Stiftungsverzeichnis
 
 Die BSABB führt ein öffentlich zugängliches Verzeichnis über alle
 Stiftungen, die ihrer Aufsicht unterstehen.
-2
-Das Verzeichnis enthält Name, Sitz und Zweck der Stiftungen.
 1
 
+2)
+
 2
+
+§ 4 Abs. 1 lit. a: Verweis geändert durch VR-Beschluss vom 2. 10. 2014 (wirksam seit 1. 1. 2015).
 
 Stiftungsaufsicht: Ordnung
 
 212.910
 
+Das Verzeichnis enthält Name, Sitz und Zweck der Stiftungen.
 Mit schriftlichem Gesuch kann die Stiftung verlangen, dass sie nicht
 im Verzeichnis aufgeführt wird.
+2
 3
 
 § 7.
@@ -153,8 +157,7 @@ Im Rahmen der Prüfung von Urkunden und Reglementen kann die
 BSABB die zuständige Steuerverwaltung zur Stellungnahme einladen.
 2
 Die BSABB zeigt der zuständigen Steuerverwaltung die Errichtung
-oder Änderung einer Stiftung an und überweist ihr eine Kopie der
-Urkunde.
+oder Änderung einer Stiftung an und überweist ihr eine Kopie der Urkunde.
 3
 Stösst die BSABB im Rahmen ihrer Aufsichtstätigkeit auf Probleme
 in steuerlicher Hinsicht (z.B. Wegfall der Gemeinnützigkeit, Gefährdung der Steuerbefreiung der Stiftung), so ersucht sie die zuständige
@@ -171,8 +174,8 @@ Rechnungsablage
 
 Der Stiftungsrat reicht der BSABB jährlich innert längstens sechs
 Monaten nach Abschluss des Rechnungsjahres die Berichterstattung
-ein. Allfällige Fristerstreckungsgesuche sind rechtzeitig, schriftlich
-und mit einer kurzen Begründung versehen einzureichen.
+ein. Allfällige Fristerstreckungsgesuche sind rechtzeitig, schriftlich und
+mit einer kurzen Begründung versehen einzureichen.
 2
 Die Berichterstattung umfasst folgende Unterlagen:
 a)
@@ -191,17 +194,23 @@ allfällige weitere von der BSABB einverlangte Unterlagen,
 insbesondere den umfassenden Bericht bei Vorliegen einer
 ordentlichen Revision.
 3
-Es gelten für die Rechnungslegung die anerkannten Grundsätze der
-kaufmännischen Buchführung (Art. 957ff. OR). Betreibt die Stiftung
-für ihren Zweck ein nach kaufmännischer Art geführtes Gewerbe, so
-sind die Vorschriften des Obligationenrechts über die Rechnungslegung und die Offenlegung der Jahresrechnung für Aktiengesellschaften entsprechend anwendbar.
+Die Vorschriften des Obligationenrechts über die kaufmännische
+Buchführung und Rechnungslegung gelten sinngemäss. 3)
 4
 Die Berichterstattungsunterlagen sind im Original und rechtsgültig
 unterzeichnet einzureichen.
 5
-Die Berichterstattung erfolgt rechtzeitig, wenn alle Unterlagen am
-letzten Tag der Frist bei der BSABB eingetroffen sind.
+… 4)
 1
+
+3)
+
+4)
+
+§ 8 Abs. 3 in der Fassung des VR-Beschlusses vom 2. 10. 2014 (wirksam seit 1.
+1. 2015).
+§ 8 Abs. 5 aufgehoben durch VR-Beschluss vom 2. 10. 2014 (wirksam seit 1. 1.
+2015).
 
 3
 
@@ -213,7 +222,7 @@ Berufliche Alters-, Hinterlassenen- und Invaldienvorsorge
 Revisionsstelle
 
 Die BSABB kann die Stiftung von der Pflicht befreien, eine Revisi onsstelle zu bezeichnen, wenn die Voraussetzungen nach Art. 83b
-ZGB sowie der Verordnung über die Revisionsstellen von Stiftungen 2) erfüllt sind und einfache finanzielle Verhältnisse vorliegen. Diese Befreiung ist jederzeit widerrufbar.
+ZGB sowie der Verordnung über die Revisionsstellen von Stiftungen 5) erfüllt sind und einfache finanzielle Verhältnisse vorliegen. Diese Befreiung ist jederzeit widerrufbar.
 2
 Das Gesuch um Befreiung ist der BSABB spätestens drei Monate
 vor dem Rechnungsabschluss der Stiftung einzureichen. Die Befreiung erfolgt mit Wirkung für das nächste Rechnungsjahr.
@@ -261,17 +270,7 @@ Die Unterlagen können im Entwurf zur Vorprüfung bei der BSABB
 eingereicht werden.
 1
 
-2)
-
-4
-
-SR 211.121.3.
-
-Stiftungsaufsicht: Ordnung
-
 § 11.
-
-212.910
 
 Mitteilungspflichten
 
@@ -279,26 +278,37 @@ Vom Stiftungsrat erlassene Reglemente und deren Änderungen sind
 der BSABB umgehend zur Kenntnis zu bringen. Dies gilt auch für geänderte Stiftungsurkunden. Die Unterlagen sind der BSABB in Papierform zuzustellen. Vorbehältlich anderer Abmachung mit der
 BSABB löst die Einreichung von Unterlagen in elektronischer Form
 Gebühren zu Lasten der Stiftung aus.
-2
+1
+
+5)
+
+4
+
+SR 211.121.3.
+
+Stiftungsaufsicht: Ordnung
+
+212.910
+
 Alle Mitglieder des Stiftungsrates sowie die Revisionsstelle sind im
 zuständigen Handelsregister einzutragen.
 3
 Änderungen der Stiftungsorgane und ihrer Zusammensetzung sind,
 soweit sie im Handelsregister einzutragen sind, dem zuständigen Handelsregister zur Eintragung zu melden. Die Änderungen sind unabhängig von der Eintragungspflicht umgehend der BSABB mitzuteilen.
-1
+2
 
 IV. Gebühren
 § 12.
-Die BSABB erhebt für ihre Tätigkeit Gebühren gemäss Anhang.
-Die Höhe der Gebühren richtet sich nach dem Arbeitsaufwand und
-dem Vermögen der Stiftungen.
+Die BSABB erhebt für ihre Tätigkeit Gebühren gemäss Anhang. Die
+Höhe der Gebühren richtet sich nach dem Arbeitsaufwand und dem
+Vermögen der Stiftungen.
 1
 
 V. Schlussbestimmung
 
-Diese Ordnung ist zu publizieren; sie wird am 1. Januar 2012 wirksam. 3)
+Diese Ordnung ist zu publizieren; sie wird am 1. Januar 2012 wirksam. 6)
 
-3)
+6)
 
 Publiziert am 28. 1. 2012.
 
@@ -310,9 +320,9 @@ Anhang
 
 212.910
 
-Anhang zur Ordnung über die Stiftungsaufsicht
-Die jährliche Grundgebühr für die Ausübung der Aufsicht richtet sich
-nach dem jeweils ausgewiesenen Bruttovermögen (Bilanzsumme):
+Anhang zur Ordnung über die Stiftungsaufsicht 1)
+Die jährliche Grundgebühr für die Ausübung der Aufsicht richtet
+sich nach dem jeweils ausgewiesenen Bruttovermögen (Bilanzsumme):
 
 1
 
@@ -320,74 +330,113 @@ bis
 
 ab
 
-Bilanzsumme in CHF
+Bilanzsumme in Fr.
 
-Gebühr in CHF
+Gebühr in Fr.
 
 100'000
 
-450
+380
 
 100'001–500'000
 
-650
+550
 
 500'001–1'000'000
 
-850
+720
 
 1'000'001–5'000'000
 
-1'150
+980
 
 5'000'001–10'000'000
 
-1'650
+1'400
 
 10'000'001–20'000'000
 
-2'150
+1’820
 
 20'000'001–50'000'000
 
-2'650
+2'250
 
 50'000'001–100'000'000
 
-3'150
+2'680
 
-100'000'001–500'000'000
+100'000’001–250'000’000
 
-4'650
+3’150
 
-500'000'001
+250'000’001–500'000’000
 
-6'150
+3’650
+
+500'000’001–750'000’000
+
+4’050
+
+750'000’001–1'000'000’000
+
+4’550
+
+1'000'000’001–2'500'000’000
+
+4’900
+
+2'500'000’001–5'000'000’000
+
+5’220
+
+5’000'000'001
+
+5’220
 
 2
-Die BSABB erhebt für die nachfolgend umschriebenen Handlungen entsprechend dem jeweiligen Aufwand berechnete Gebühren. Dabei gilt der
-folgende Gebührenrahmen:
+
+Die BSABB erhebt für die nachfolgend umschriebenen Handlungen
+entsprechend dem jeweiligen Aufwand berechnete Gebühren. Dabei
+gilt der folgende Gebührenrahmen:
+Handlung
+
+Gebühr in Fr.
 
 a)
 
-Übernahme der Aufsicht (inkl. Vorprüfung
-und Genehmigung der Urkunde)
+Übernahme der Aufsicht (inkl. Vorprüfung und Genehmigung der Urkunde)
 
 500–3'000
 
 b)
 
-Vorprüfung, Prüfung und Genehmigung von
-notariell beurkundeten Urkunden und änderungen
+Vorprüfung, Prüfung und Genehmigung
+von notariell beurkundeten Urkunden
+und -änderungen
 
 500–3'000
 
 c)
 
-Vorprüfung, Prüfung und Genehmigung von
-Urkundenänderungen ohne vorgängige notarielle Beurkundung
+Vorprüfung, Prüfung und Genehmigung
+von Urkundenänderungen ohne vorgängige notarielle Beurkundung
 
 800–4'500
+
+1)
+
+Anhang in der Fassung des VR-Beschlusses vom 2. 10. 2014 (wirksam seit 1.
+1. 2015).
+1
+
+212.910 Anhang
+
+Berufliche Alters-, Hinterlassenen- und Ivalidenvorsorge
+
+Handlung
+
+Gebühr in Fr.
 
 d)
 
@@ -418,12 +467,12 @@ h)
 
 Reglementsprüfungen
 
-300–2'500
+150–2'500
 
 i)
 
-Anordnung von Massnahmen nach Art. 83d,
-bzw. 84 ZGB und § 4
+Anordnung von Massnahmen nach Art.
+83d, bzw. 84 ZGB und § 4
 
 500–7'500
 
@@ -432,12 +481,6 @@ j)
 Bearbeitung von Aufsichtsbeschwerden
 
 500–5'000
-
-1
-
-212.910 Anhang
-
-Berufliche Alters-, Hinterlassenen- und Ivalidenvorsorge
 
 k)
 
@@ -451,8 +494,7 @@ Weitere Verfügungen oder aufsichtsrechtliche Aufwendungen
 
 250–5'000
 
-m) Genehmigung von Gesuchen um Befreiung
-von der Revisionsstellenpflicht
+m) Genehmigung von Gesuchen um Befreiung von der Revisionsstellenpflicht
 
 300–1'000
 
@@ -464,13 +506,13 @@ Zweite und jede weitere Fristerstreckung
 
 o)
 
-Mahnungen von Berichterstattungsunterlagen und anderen Dokumenten: pro Mahnung
+Mahnungen von Berichterstattungsunterlagen und anderen Dokumenten: pro
+Mahnung
 50
 
 p)
 
-Kopiaturen von elektronisch eingereichten
-Prüfunterlagen (z.B. PDF-Format):
+Kopiaturen von elektronisch eingereichten Prüfunterlagen (z.B. PDF-Format):
 Grundgebühr
 zusätzliche Seite
 
@@ -500,13 +542,15 @@ Zusatzgebühr pro Adresse
 
 3
 
-Zur Zahlung der vorgeschriebenen Gebühr ist verpflichtet, wer die Amtshandlung veranlasst. Wer eine Amtshandlung veranlasst, kann zudem zur
-Leistung eines Kostenvorschusses angehalten werden. Bei Aufsichtsbeschwerden werden die Gebühren der unterliegenden Partei auferlegt.
+Zur Zahlung der vorgeschriebenen Gebühr ist verpflichtet, wer die
+Amtshandlung veranlasst. Wer eine Amtshandlung veranlasst, kann
+zudem zur Leistung eines Kostenvorschusses angehalten werden. Bei
+Aufsichtsbeschwerden werden die Gebühren der unterliegenden Partei auferlegt.
 4
-Gibt eine Stiftung Anlass zu ausserordentlicher Kontrolle oder zu ausserordentlichen Abklärungen, so können die in Abs. 2 genannten Gebühren,
-bei Gebührenrahmen die obere Gebühr, maximal verdoppelt werden.
+Gibt eine Stiftung Anlass zu ausserordentlicher Kontrolle oder zu
+ausserordentlichen Abklärungen, so können die in Abs. 2 genannten
+Gebühren, bei Gebührenrahmen die obere Gebühr, maximal verdoppelt werden.
 5
-Die Gebühr wird bei Rechnungsstellung fällig und sie ist innert 30 Tagen
-zu bezahlen.
-
+Die Gebühr wird bei Rechnungsstellung fällig und sie ist innert 30
+Tagen zu bezahlen.
 2
