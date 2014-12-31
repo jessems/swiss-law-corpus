@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "641.5"
 title: "Gesetz über die Besteuerung der Motorfahrzeuge"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/94756/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/94758/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18776"
 format: "pdf"
 ---
@@ -73,7 +73,7 @@ auf die Besteuerung nach dem vorliegenden Gesetz einen Einfluss haben
 könnten.
 2
 
-Art. 5 1
+Art. 5 1,2
 
 Steuertabelle
 
@@ -91,23 +91,23 @@ Gesamtgewicht
 
 Fr.
 
-125.--
+145.--
 
 Zuschlag je zusätzliche 100 cm3 Hubraum oder einen Fr.
 Bruchteil davon bis zu einem Hubraum von 1'300 cm3
 
-10.--
+11.50
 
 - von einem Hubraum von 1'301 cm3 bis 1'400 cm3
 
 Fr.
 
-175.--
+200.--
 
 Zuschlag je zusätzliche 100 cm3 Hubraum oder einen Fr.
 Bruchteil davon bis zu einem Hubraum von 2'900 cm3
 
-10.--
+11.50
 
 - von einem Hubraum von 2'901 cm3 bis 3'000 cm3
 
@@ -120,31 +120,33 @@ Bruchteil davon bis zu einem Hubraum von 2'900 cm3
 
 Fr.
 
-345.--
+400.--
 
 Zuschlag je zusätzliche 100 cm3 Hubraum oder einen Fr.
-10.-Bruchteil davon
+11.50
+Bruchteil davon
 Motorfahrzeuge für den Warentransport mit über 3'500
 kg Gesamtgewicht
 - bis 4'000 kg Gesamtgewicht
-Fr. 350.-Zuschlag je zusätzliche 1'000 kg Gesamtgewicht oder Fr.
-50.-einen Bruchteil davon, bis höchstens 15'000 kg
+Fr. 400.-Zuschlag je zusätzliche 1'000 kg Gesamtgewicht oder Fr.
+57.50
+einen Bruchteil davon, bis höchstens 15'000 kg
 - von 15'001 kg bis 23'000 kg
-Fr. 1'300.-- von 23'001 kg bis 32'000 kg
-Fr. 1'500.-- ab 32'001 kg
-Fr. 1'700.-Motorfahrzeuge zur Personenbeförderung mit 10 und
+Fr. 1'500.-- von 23'001 kg bis 32'000 kg
+Fr. 1'750.-- ab 32'001 kg
+Fr. 2'000.-Motorfahrzeuge zur Personenbeförderung mit 10 und
 mehr Plätzen (inklusive Fahrer)
 - pro Sitzplatz (zwei Stehplätze entsprechen einem
 Fr.
-21.-Sitzplatz)
+24.-Sitzplatz)
 Arbeitsmaschinen, Arbeitskarren
 - bis 3'500 kg Gesamtgewicht
 Fr.
-50.-- über 3'500 kg Gesamtgewicht
-Fr. 100.-Motorkarren
+60.-- über 3'500 kg Gesamtgewicht
+Fr. 115.-Motorkarren
 - bis 3'500 kg Gesamtgewicht
-Fr. 100.-- über 3'500 kg Gesamtgewicht
-Fr. 200.--
+Fr. 115.-- über 3'500 kg Gesamtgewicht
+Fr. 230.--
 
 641.5
 -31.6.
@@ -167,25 +169,25 @@ Motorein-achser
 leichte Motorräder oder Leichtmotorfahrzeuge
 Motorräder oder Kleinmotorfahrzeuge bis 125 cm3
 
-400.-500.-800.--
+460.-575.-920.--
 
 Fr.
 Fr.
 
-35.-45.--
+40.-50.--
 
 Motorräder oder Kleinmotorfahrzeuge von 126 bis
 500 cm3
 
 Fr.
 
-55.--
+65.--
 
 Motorräder oder Kleinmotorfahrzeuge über 500 cm3
 
 Fr.
 
-65.--
+75.--
 
 2.3.
 
@@ -193,7 +195,7 @@ industrielle Motoreinachser
 
 Fr.
 
-55.--
+65.--
 
 3.
 
@@ -201,7 +203,7 @@ Motorfahrräder
 
 Fr.
 
-15.--
+17.--
 
 4.
 4.1.
@@ -217,7 +219,7 @@ Fr.
 Fr.
 Fr.
 
-50.-30.-20.--
+60.-35.-25.--
 
 5.
 5.1.
@@ -267,9 +269,9 @@ Autobusse, pro Platz (zwei Stehplätze entsprechen
 Fr.
 Fr.
 
-80.-210.-320.-55.-15.-80.-210.-80.-210.-55.--
+90.-240.-370.-65.-17.-92.-240.-90.-240.-65.--
 
-30.-10.--
+35.-11.50
 
 641.5
 -46.3.
@@ -286,22 +288,22 @@ davon
 Fr.
 Die Hybridfahrzeuge werden gemäss Ziffer 1 besteuert
 
-80.-20.-140.--
+90.-23.-160.--
 
 7.
 Händlerschilder
 7.1.
 für Motorräder aller Art
 Fr.
-70.-7.2.
+80.-7.2.
 für leichte und schwere Motorfahrzeuge aller Art
-Fr. 350.-7.3.
+Fr. 400.-7.3.
 für landwirtschaftliche Motorfahrzeuge aller Art
 Fr.
-70.-7.4.
+80.-7.4.
 für Anhänger aller Art
 Fr.
-70.-2
+80.-2
 Bei jeder Erhöhung des Landesindexes der Konsumentenpreise um fünf
 Prozent kann der Staatsrat den Betrag der Steuer im selben Ausmass anheben.
 Bruchteile, die bei der letzten Anpassung nicht berücksichtigt wurden, werden
@@ -426,17 +428,30 @@ September 2004.
 Der Präsident des Grossen Rates: Patrice Clivaz
 Der Chef des Parlamentsdienstes: Claude Bumann
 Titel und Änderungen
+Gesetz über die Besteuerung der
+Motorfahrzeuge vom 16. September 2004
 1
+Änderung vom 26.10.2011
+2
+
+Änderung vom 16. Dezember 2014 (Dekret
+über die Anwendung der Bestimmungen über
+die Ausgaben- und Schuldenbremse im
+Rahmen des Budgets 2015, Ziff. 4)
 
 Powered by TCPDF (www.tcpdf.org)
 
-Änderung vom 26.10.2011
-
 Veröffentlichung
 GS/VS 2004, 127
-Abl. Nr. 15/2011
-46/2011
 
 Inkrafftreten
-1.01.2005
-1.01.2012
+01.01.2005
+
+Abl. Nr. 15/2011;
+Abl. Nr. 46/2011
+Abl. Nr. 4/2015;
+Abl. Nr. 18/2015;
+Abl. Nr. 50/2015
+
+01.01.2012
+01.01.2015
