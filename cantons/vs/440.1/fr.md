@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "440.1"
 title: "Kulturförderungsgesetz"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/97619/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/97621/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19167"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ du 15 novembre 1996
 Le Grand Conseil du canton du Valais
 vu les articles 31 et 42 de la Constitution cantonale;
 sur la proposition du Conseil d'Etat,
-ordonne: 1
+ordonne:
 Article premier
 But et objet de la loi
 1
@@ -60,9 +60,6 @@ a) attribue des aides financières et met en oeuvre tout autre moyen approprié
 de promotion;
 b) crée et gère des institutions publiques telles qu'archives, bibliothèques ou
 musées;
-1
-
-RO/VS 1997, 43
 
 440.1
 -2c) veille à ce que l'instruction et l'éducation dans les écoles à tous les niveaux
@@ -151,7 +148,7 @@ Fonds cantonal de la culture
 L'Etat crée un fonds cantonal de la culture qui est alimenté par:
 a) les legs, les dons et toutes les autres ressources qui peuvent lui être
 affectées;
-b) le produit de la fortune du fonds.
+b) Abrogé.2
 Art. 15
 Animation artistique des bâtiments
 1
@@ -368,7 +365,7 @@ f) acquérir des documents d'archives importants pour l'histoire valaisanne et
 qui sont en possession de tiers;
 g) mettre en valeur leurs fonds par des publications ou par tout autre moyen.
 Art. 31
-...2
+Abrogé.1
 
 c) Accessibilité
 
@@ -413,7 +410,7 @@ Musées cantonaux: a) Mission et organisation
 1
 Les Musées cantonaux conservent, gèrent et mettent en valeur les collections
 de biens culturels meubles appartenant ou confiés à l'Etat, notamment dans les
-2
+1
 
 Abrogé par l'art. 57 let. b de la loi sur l'information du public, la protection des données et l'archivage (LIPDA) du 9
 oct. 2008. En vigueur depuis le 1er janv. 2011 (BO No 51/2010)
@@ -450,7 +447,7 @@ Art. 38
 Exécution et entrée en vigueur
 1
 Le Conseil d'Etat est chargé de l'exécution de la loi et édictera à cet effet les
-dispositions nécessaires; il fixe la date de son entrée en vigueur.3
+dispositions nécessaires; il fixe la date de son entrée en vigueur.
 2
 La présente loi est soumise au référendum facultatif.
 Ainsi adopté en deuxièmes débats en séance du Grand Conseil, à Sion, le 15
@@ -458,8 +455,32 @@ novembre 1996.
 Le président du Grand Conseil: Hermann Fux
 Les secrétaires: Florian Boisset, Herbert Marty
 
-3
+440.1
+-9Intitulé et modifications
+
+Publication
+
+Loi sur la promotion de la culture du 15
+RO/VS 1997, 43;
+novembre 1996
+RO/VS 1997, 336
+1
+Abrogé par l'art. 57 let. b de la loi sur
+BO No 51/2010
+l'information du public, la protection des
+données et l'archivage du 9 oct. 2008 (LIPDA).
+2
+Modification du 12 mars 2014 (Décret
+BO No 15/2014; BO
+concernant la première phase de l'examen des
+No 41/2014
+tâches et des structures de l'Etat du 12 mars
+2014 (ETS 1), chiff. 5)
 
 Powered by TCPDF (www.tcpdf.org)
 
-Entrée en vigueur le 1er juil. 1997 selon l'arrêté du 18 juin 1997 (RO/VS 1997, 336)
+Entrée en
+vigueur
+01.07.1997
+01.01.2011
+01.01.2015
