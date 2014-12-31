@@ -3,157 +3,88 @@ jurisdiction: "JU"
 number: "172.481"
 title: "Loi instituant le Conseil de la santé publique"
 lang: "fr"
-version: "2010-12-01"
-source: "https://www.lexfind.ch/tolv/46180/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/46185/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8645"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-172.481
+Loi instituant le Conseil de la santé publique
 
-Loi
-instituant le Conseil de la santé publique
 du 11 mars 1982
 
 Le Parlement de la République et Canton du Jura,
-vu l’article 31 de la Constitution cantonale1),
+
+vu l’article 31 de la Constitution cantonale[^1],
+
 arrête :
 
-Caractère et
-mission
+###### Article premier Caractère et mission
 
-Article premier 1 Le Conseil de la santé publique, organe consultatif
-au service du Gouvernement, est institué par la présente loi.
-2
+<sup>1</sup> Le Conseil de la santé publique, organe consultatif au service du Gouvernement, est institué par la présente loi.
 
-II aide le Gouvernement à définir et à réaliser la politique de la santé
-et de l’hygiène publiques.
+<sup>2</sup> II aide le Gouvernement à définir et à réaliser la politique de la santé et de l’hygiène publiques.
 
-3
+<sup>3</sup> Le Conseil de la santé publique représente les usagers et les collectivités locales auprès des autorités sanitaires cantonales.[^2]
 
-Le Conseil de la santé publique représente les usagers et les
-collectivités locales auprès des autorités sanitaires cantonales.2)
+###### Art. 2[^3] Attributions
 
-Attributions
+Le Conseil de la santé publique a les attributions suivantes :
 
-Art. 23) Le Conseil de la santé publique a les attributions suivantes :
-a) il donne son préavis sur la législation sanitaire;
-b) il participe à la détermination de la planification sanitaire ainsi
-qu’aux actions de promotion de la santé;
-c) il préavise les modifications importantes apportées à l’organisation
-sanitaire dans le Canton;
-d) il identifie les imperfections du réseau sanitaire, ainsi que les
-besoins non satisfaits, et adresse si nécessaire des propositions
-au Département de la Santé et des Affaires sociales pour y
-remédier.
-1
-Art. 3
-Le Conseil se compose de neuf à onze membres
-représentant les milieux suivants :
+- a) il donne son préavis sur la législation sanitaire;
+- b) il participe à la détermination de la planification sanitaire ainsi qu’aux actions de promotion de la santé;
+- c) il préavise les modifications importantes apportées à l’organisation sanitaire dans le Canton;
+- d) il identifie les imperfections du réseau sanitaire, ainsi que les besoins non satisfaits, et adresse si nécessaire des propositions au Département de la Santé et des Affaires sociales pour y remédier.
 
-a) les prestataires de soins;
-b) les usagers;
-c) la société civile;
-d) les assureurs;
-e) le service de santé scolaire.6)
-2
+###### Art. 3 Composition
 
-Les membres du Conseil sont nommés par le Gouvernement pour la
-législature.7)
+<sup>1</sup> Le Conseil se compose de neuf à onze membres représentant les milieux suivants :
 
-1
+- a) les prestataires de soins;
+- b) les usagers;
+- c) la société civile;
+- d) les assureurs;
+- e) le service de santé scolaire.[^4]
 
-172.481
+<sup>2</sup> Les membres du Conseil sont nommés par le Gouvernement pour la législature.[^5]
 
-3
+<sup>3</sup> A moins qu’ils en soient membres, le chef du Département de la Santé et des Affaires sociales[^6] et le chef du Service de la santé[^6] sont invités aux séances du Conseil, où ils siègent avec voix consultative.
 
-A moins qu’ils en soient membres, le chef du Département de la
-Santé et des Affaires sociales4) et le chef du Service de la santé4) sont
-invités aux séances du Conseil, où ils siègent avec voix consultative.
-4
+<sup>4</sup> Avec l’accord du chef du Département de la Santé et des Affaires sociales, le Conseil peut inviter à ses séances des employés de l'administration cantonale, des experts ou des représentants d’associations, qui siègent avec voix consultative.[^7]
 
-Avec l’accord du chef du Département de la Santé et des Affaires
-sociales4), le Conseil peut inviter à ses séances des fonctionnaires,
-des experts ou des représentants d’associations, qui siègent avec voix
-consultative.
-Organisation
+###### Art. 4 Organisation
 
-Art. 4 1 Le Conseil s’organise lui-même; il désigne son président et
-son vice-président pour la législature.7)
-2
+<sup>1</sup> Le Conseil s’organise lui-même; il désigne son président et son vice-président pour la législature.[^5]
 
-Le secrétariat en est assuré par le Service de la santé4).
+<sup>2</sup> Le secrétariat en est assuré par le Service de la santé[^6].
 
-Art. 5 1 Le Conseil se réunit au moins deux fois par an, et chaque fois
-que le Gouvernement, le chef du Département de la Santé et des
-Affaires sociales4) ou un tiers de ses membres le demandent.
-2
+###### Art. 5 Fonctionnement
 
-Les frais qu’entraîne l’activité du Conseil émargent au budget du
-Service de la santé4).
+<sup>1</sup> Le Conseil se réunit au moins deux fois par an, et chaque fois que le Gouvernement, le chef du Département de la Santé et des Affaires sociales[^6] ou un tiers de ses membres le demandent.
 
-3
+<sup>2</sup> Les frais qu’entraîne l’activité du Conseil émargent au budget du Service de la santé[^6].
 
-Pour ses travaux, le Conseil peut recourir aux services de
-l’administration cantonale.
+<sup>3</sup> Pour ses travaux, le Conseil peut recourir aux services de l’administration cantonale.
 
-Entrée en
-vigueur
+<sup>4</sup> II produit un rapport annuel.
 
-4
+<sup>5</sup> II arrête lui-même son règlement.
 
-II produit un rapport annuel.
+###### Art. 6 Entrée en vigueur
 
-5
+<sup>1</sup> La présente loi est soumise au référendum facultatif.
 
-II arrête lui-même son règlement.
-
-Art. 6 1 La présente loi est soumise au référendum facultatif.
-2
-
-Le Gouvernement en fixe l’entrée en vigueur5).
+<sup>2</sup> Le Gouvernement en fixe l’entrée en vigueur[^8].
 
 Delémont, le 11 mars 1982
 
-AU NOM DU PARLEMENT DE LA
-REPUBLIQUE ET CANTON DU JURA
-La présidente : Liliane Charmillot
-Le secrétaire : Jean-Claude Montavon
+AU NOM DU PARLEMENT DE LA REPUBLIQUE ET CANTON DU JURA La présidente : Liliane Charmillot Le secrétaire : Jean-Claude Montavon
 
-2
-
-172.481
-
-1)
-2)
-
-3)
-
-4)
-
-5)
-6)
-
-7)
-
-RSJU 101
-Introduit par l’art. 103 de la loi du 22 juin 1994 sur les hôpitaux, en vigueur depuis
-le 1er janvier 1995 (RSJU 810.11)
-Nouvelle teneur selon l’art. 103 de la loi du 22 juin 1994 sur les hôpitaux, en
-vigueur depuis le 1er janvier 1995 (RSJU 810.11)
-Nouvelle dénomination selon le décret d’organisation du Gouvernement et de
-l’administration cantonale du 25 octobre 1990, en vigueur depuis le 15 janvier
-1991 (RSJU 172.111)
-1er janvier 1983
-Nouvelle teneur selon l’art. 103 de la loi du 22 juin 1994 sur les hôpitaux, en
-vigueur depuis le 1er janvier 1995 (RSJU 810.11). Nouvelle teneur selon le ch. l
-de la loi du 25 juin 2008, en vigueur depuis le 1er octobre 2008
-Nouvelle teneur selon le ch. VII de la loi du 1er septembre 2010 modifiant les
-actes législatifs liés à la prolongation de la législature, en vigueur depuis le
-1er décembre 2010
-
-3
-
-172.481
-
-4
+[^1]: RSJU 101
+[^2]: Introduit par l’art. 103 de la loi du 22 juin 1994 sur les hôpitaux, en vigueur depuis le 1er janvier 1995 (RSJU 810.11)
+[^3]: Nouvelle teneur selon l’art. 103 de la loi du 22 juin 1994 sur les hôpitaux, en vigueur depuis le 1er janvier 1995 (RSJU 810.11)
+[^4]: Nouvelle teneur selon l’art. 103 de la loi du 22 juin 1994 sur les hôpitaux, en vigueur depuis le 1er janvier 1995 (RSJU 810.11). Nouvelle teneur selon le ch. l de la loi du 25 juin 2008, en vigueur depuis le 1er octobre 2008
+[^5]: Nouvelle teneur selon le ch. VII de la loi du 1er septembre 2010 modifiant les actes législatifs liés à la prolongation de la législature, en vigueur depuis le 1er décembre 2010
+[^6]: Nouvelle dénomination selon le décret d’organisation du Gouvernement et de l’administration cantonale du 25 octobre 1990, en vigueur depuis le 15 janvier 1991 (RSJU 172.111)
+[^7]: Nouvelle teneur selon le ch. VI de la loi du 1er octobre 2014 portant modification des actes législatifs liés au changement de statut des magistrats, fonctionnaires, employés de l’Etat et des enseignants, en vigueur depuis le 1er janvier 2015
+[^8]: 1er janvier 1983
