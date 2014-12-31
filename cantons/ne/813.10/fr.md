@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "813.10"
 title: "Loi sur l'emploi et l'assurance-chômage"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/62130/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/62132/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11742"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur l'emploi et l'assurance-chômage (LEmpl)
 
 Etat au
 er
-1 janvier 2014
+1 janvier 2015
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu les articles 5, 8, 13, 26, 27 et 34 de la Constitution de la République et
@@ -32,7 +32,7 @@ CHAPITRE PREMIER
 But
 But
 
-Article premier 1La présente loi a pour but d'assurer un service public de
+Article premier2) 1La présente loi a pour but d'assurer un service public de
 l'emploi qui contribue à:
 a) favoriser un marché de l'emploi équilibré;
 b) encourager le dialogue entre les partenaires sociaux;
@@ -47,56 +47,59 @@ entre la Suisse et les pays de l'Union européenne et de l'Association
 européenne de libre-échange (AELE);
 j) permettre le recrutement de main-d'œuvre nécessaire provenant de pays
 tiers et assurer à celle-ci des conditions de travail convenables.
+1bis
+
+Elle vise en outre à assurer la mise en œuvre de l'article 34a de la
+Constitution relatif au salaire minimum.
 2
 
 Elle doit également assurer l'application dans le canton des législations
 fédérales sur l'emploi et l'assurance-chômage suivantes:
 a) loi fédérale sur le service de l'emploi et la location de services (LSE), du 6
-octobre 19892);
+octobre 19893);
 b) loi fédérale permettant d'étendre le champ d'application de la convention
-collective de travail, du 28 septembre 19563);
-c) articles 335d à 335g et articles 359 à 360f du code des obligations (CO)4);
+collective de travail, du 28 septembre 19564);
 o
 
 FO 2004 N 42
 1)
 RSN 101
 2)
-RS 823.11
+er
+Teneur selon L du 28 mai 2014 (FO 2014 N° 24) avec effet au 1 janvier 2015
 3)
-RS 221.215.311
-4)
-RS 220
+RS 823.11
 
 1
 
 813.10
+c) articles 335d à 335g et articles 359 à 360f du code des obligations (CO)5);
 d) articles 30 à 35 de la loi fédérale sur le travail dans les fabriques, du 18 juin
-19145);
+19146);
 e) loi fédérale sur l'information et la consultation des travailleurs dans les
-entreprises (loi sur la participation), du 17 décembre 19936);
+entreprises (loi sur la participation), du 17 décembre 19937);
 f) loi fédérale sur l'assurance-chômage obligatoire et l'indemnité en cas
-d'insolvabilité (LACI), du 25 juin 19827);
+d'insolvabilité (LACI), du 25 juin 19828);
 g) loi fédérale sur la partie générale du droit des assurances sociales (LPGA),
-du 6 octobre 20008);
-h) ordonnance limitant le nombre des étrangers (OLE), du 6 octobre 19869);
+du 6 octobre 20009);
+h) ordonnance limitant le nombre des étrangers (OLE), du 6 octobre 198610);
 i) ordonnance sur l’introduction progressive de la libre circulation des
 personnes entre, d’une part, la Confédération suisse et, d’autre part, la
 Communauté européenne et ses Etats membres, ainsi qu’entre les Etats
 membres de l’Association européenne de libre-échange (OLCP), du 22 mai
-200210);
+200211);
 j) loi fédérale sur les conditions minimales de travail et de salaire applicables
 aux travailleurs détachés en Suisse et sur les mesures d'accompagnement
-(loi sur les travailleurs détachés), du 8 octobre 199911);
+(loi sur les travailleurs détachés), du 8 octobre 199912);
 k) loi fédérale sur les mesures préparatoires en vue de combattre les crises et
-de procurer du travail, du 30 septembre 195412);
+de procurer du travail, du 30 septembre 195413);
 l) ordonnance sur l'extension de la statistique du marché du travail, du 9 juillet
-197513).
+197514).
 3
 
 La loi fédérale sur le travail dans l'industrie, l'artisanat et le commerce (LTr),
-du 13 mars 196414), et la loi fédérale sur le travail à domicile (LTrD), du 20
-mars 198115), font l'objet de dispositions cantonales particulières.
+du 13 mars 196415), et la loi fédérale sur le travail à domicile (LTrD), du 20
+mars 198116), font l'objet de dispositions cantonales particulières.
 
 CHAPITRE 2
 Organisation et autorités
@@ -112,36 +115,40 @@ Département
 
 Art. 3 1Le département désigné par le Conseil d'Etat (ci-après: le
 département) met en oeuvre la politique de l'emploi du canton dans le cadre
-des dispositions du droit fédéral et du droit cantonal en matière d'emploi, de
-main-d'œuvre étrangère et d'assurance-chômage.
 
-5)
+4)
 
-RS 821.41
-RS 822.14
-7)
-RS 837.0
-8)
-RS 830.1
-9)
-RS 823.21
-10)
-RS 142.203
-11)
-RS 823.20
-12)
-RS 823.31
-13)
-RS 431.823
-14)
-RS 822.10
-15)
-RS 822.31
+RS 221.215.311
+RS 220
 6)
+RS 821.41
+7)
+RS 822.14
+8)
+RS 837.0
+9)
+RS 830.1
+10)
+RS 823.21
+11)
+RS 142.203
+12)
+RS 823.20
+13)
+RS 823.31
+14)
+RS 431.823
+15)
+RS 822.10
+16)
+RS 822.31
+5)
 
 2
 
 813.10
+des dispositions du droit fédéral et du droit cantonal en matière d'emploi, de
+main-d'œuvre étrangère et d'assurance-chômage.
 2
 
 Il en assure la coordination avec d'autres secteurs, en particulier ceux de
@@ -221,7 +228,6 @@ fixe dans un règlement l’organisation de la CCNAC.
 
 La CCNAC peut être chargée de tâches d'exécution dans le cadre des
 mesures cantonales d'intégration professionnelle.
-
 3
 
 813.10
@@ -308,7 +314,6 @@ l’emploi.
 
 Pour le surplus, le Conseil d’Etat arrête, dans le cadre fixé par la législation
 fédérale, les compétences et le fonctionnement de la commission.
-
 4
 
 813.10
@@ -406,18 +411,20 @@ de charges.
 
 Section 2: Employeurs et bailleurs de services
 Conditions de
-Art. 21 1Les employeurs appliquent des conditions de travail et de salaire
+Art. 2117) 1Les employeurs appliquent des conditions de travail et de salaire
 travail et de salaire conformes aux usages de la profession et de la région et veillent ainsi à ne pas
 
-provoquer de sous-enchère.
+provoquer de sous-enchère salariale, mais au contraire à offrir aux travailleurs
+un salaire leur garantissant des conditions de vie décentes, au sens de l'article
+32d.
 2
 
-Ils fixent les conditions de travail et de salaire de façon à exclure toute
-discrimination en raison de l'origine ou du sexe.
+Ils fixent notamment les conditions de travail et de salaire de façon à exclure
+toute discrimination en raison de l'origine ou du sexe.
 3
 
-Ils se réfèrent aux conventions collectives de travail de la branche dans
-laquelle ils exercent leurs activités.
+Ils se réfèrent pour le surplus aux conventions collectives de travail de la
+branche dans laquelle ils exercent leurs activités.
 Licenciements
 collectifs et
 importants
@@ -466,18 +473,25 @@ chapitre.
 Ils s'efforcent notamment d'offrir des places de stages au profit des
 demandeurs d'emploi qui ont été passagèrement ou durablement éloignés du
 marché de l'emploi.
+
+17)
+
+6
+
+er
+
+Teneur selon L du 28 mai 2014 (FO 2014 N° 24) avec effet au 1 janvier 2015
+
+813.10
 Contribution à la
 lutte contre le
 travail illicite
 
-6
-
 Art. 26 Les employeurs contribuent à la lutte contre le travail illicite telle que
 prévue par la section 9 du présent chapitre, notamment en donnant accès à
-
-813.10
 leurs locaux et emplacements et en fournissant les documents et les
 renseignements nécessaires aux organes compétents.
+
 Priorité à la maind'œuvre résidente
 
 Art. 27 Les employeurs respectent le principe de la priorité à la main-d'œuvre
@@ -551,7 +565,6 @@ Art. 32 1En collaboration avec les autorités de la Confédération et les
 partenaires sociaux, le service de l'emploi tient un répertoire des conventions
 collectives, des conventions d'entreprises et des contrats-types déployant leurs
 effets sur le territoire du canton de Neuchâtel.
-
 7
 
 813.10
@@ -561,6 +574,61 @@ Les signataires de tels accords en transmettent un exemplaire signé au
 service de l'emploi dès leur signature. Ils informent également ce service des
 adaptations apportées à ces accords.
 
+Section 3a: Mise en œuvre de l'article 34a de la Constitution cantonale18)
+Finalité du salaire
+minimum
+
+Art. 32a19) L'institution du salaire minimum a pour but de lutter contre la
+pauvreté et de contribuer ainsi au respect de la dignité humaine.
+
+Champ
+d'application
+a) territorial
+
+Art. 32b20) Les relations de travail des travailleurs accomplissant
+habituellement leur travail dans le canton sont soumises aux dispositions
+relatives au salaire minimum.
+
+b) exceptions:
+rapports de
+travail
+
+Art. 32c21) Le Conseil d'Etat peut édicter des dérogations pour des rapports
+de travail particuliers, tels que ceux s'inscrivant dans un contexte de formation
+ou d'intégration professionnelle.
+
+c) exceptions:
+salaires de
+minime
+importance
+
+Art. 32cbis22) Les salaires de minime importance pour lesquels la perception
+de cotisations n'est pas obligatoire en vertu de la législation en matière
+d'assurance-vieillesse et survivants ne sont pas soumis aux dispositions
+relatives au salaire minimum.
+
+Montant du salaire
+minimum
+
+Art. 32d23) 1Le salaire minimum au sens de l'article 34a de la Constitution est
+de 20 francs par heure.
+2
+
+Ce montant est adapté chaque année à l'évolution de l'indice suisse des prix à
+la consommation du mois d'août de l'année précédente, l'indice de base étant
+celui du mois d'août 2014.
+3
+
+Par salaire, il faut entendre le salaire déterminant au sens de la législation en
+matière d'assurance-vieillesse et survivants, indemnités de vacances et pour
+jours fériés non comprises.
+Exception
+
+Art. 32e24) Pour les secteurs économiques visés par l'article 2, alinéa 1,
+lettres d et e, de la loi fédérale sur le travail dans l'industrie, l'artisanat et le
+commerce (LTr), du 13 mars 1964, le Conseil d'Etat peut fixer des salaires
+minimum dérogeant à l'article 32d, alinéa 1, dans le respect de l'article 32a.
+
 Section 4: Placement public
 Placement
 a) en général
@@ -568,6 +636,34 @@ a) en général
 Art. 33 1Le service de l’emploi cherche à assurer le placement des personnes
 à la recherche d'un emploi et à pourvoir aux emplois vacants annoncés par les
 employeurs.
+
+18)
+
+er
+
+Introduit par L du 28 mai 2014 (FO 2014 N° 24) avec effet au 1 janvier 2015
+er
+Introduit par L du 28 mai 2014 (FO 2014 N° 24) avec effet au 1 janvier 2015
+20)
+er
+Introduit par L du 28 mai 2014 (FO 2014 N° 24) avec effet au 1 janvier 2015
+21)
+er
+Introduit par L du 28 mai 2014 (FO 2014 N° 24) avec effet au 1 janvier 2015
+22)
+er
+Introduit par L du 28 mai 2014 (FO 2014 N° 24) avec effet au 1 janvier 2015
+23)
+er
+Introduit par L du 28 mai 2014 (FO 2014 N° 24) avec effet au 1 janvier 2015
+24)
+er
+Introduit par L du 28 mai 2014 (FO 2014 N° 24) avec effet au 1 janvier 2015
+19)
+
+8
+
+813.10
 2
 
 A cette fin, il utilise et gère, pour le canton de Neuchâtel, le système de
@@ -627,10 +723,6 @@ sens de la LACI conformément à la présente loi et arrête leur organisation.
 Il veille à la coordination des prestations de l'assurance-chômage avec celles
 des autres assurances sociales et des secteurs de la formation, de l'orientation
 professionnelle et de l'action sociale.
-
-8
-
-813.10
 Organismes
 
 Art. 38 1Le Conseil d'Etat peut accorder une subvention aux organismes qui
@@ -640,6 +732,9 @@ en aide aux personnes sans emploi.
 
 Il peut également leur accorder le statut d'institution d'intérêt public.
 
+9
+
+813.10
 Section 6: Mesures du marché du travail
 Organisation
 
@@ -701,14 +796,14 @@ demandeurs d'emploi;
 b) le subventionnement de programmes de premier emploi, de stages en
 entreprises et de semestres de motivation à l'attention des jeunes
 demandeurs d'emploi;
-
-9
-
-813.10
 c) le subventionnement de programmes d'évaluation, de formation ou de
 stages en entreprises;
 d) le subventionnement de cours d'intégration, de perfectionnement et de
 reconversion professionnels et des prestations en faveur des participants;
+
+10
+
+813.10
 e) le subventionnement des primes de l'assurance perte de gain en cas de
 maladie pour demandeurs d'emploi;
 f) des encouragements à l'embauche de demandeurs d'emploi âgés;
@@ -741,7 +836,7 @@ mesure qui a donné des résultats positifs, avec les éventuelles adaptations
 nécessaires. A défaut d'évaluation positive, la mesure est abandonnée.
 Conditions
 
-Art. 4516) 1Le Conseil d'Etat peut faire dépendre de conditions l'octroi des
+Art. 4525) 1Le Conseil d'Etat peut faire dépendre de conditions l'octroi des
 mesures d'intégration professionnelle.
 2
 
@@ -750,7 +845,7 @@ familiale, du comportement et du niveau de ressources des requérants.
 3
 
 La loi sur l’harmonisation et la coordination des prestations sociales
-(LHaCoPS), du 23 février 200517), s’applique notamment à la procédure, à
+(LHaCoPS), du 23 février 200526), s’applique notamment à la procédure, à
 l’instruction et à l’échange d’informations.
 Registre
 
@@ -767,21 +862,21 @@ de réinsertion ou à déterminer le droit des intéressés aux prestations, les
 dossiers et les informations relatifs aux bénéficiaires des mesures d'intégration
 professionnelle peuvent être transmis aux autorités de la formation, de
 l'orientation professionnelle, des assurances sociales, de l'action sociale et à
-16)
-17)
-
-10
+d'autres institutions importantes pour l'intégration des bénéficiaires pour autant
+que:
+a) l'intéressé sollicite ou reçoit des prestations de l'organe concerné et donne
+son accord;
+25)
+26)
 
 er
 
 Teneur selon L du 5 novembre 2013 (FO 2013 N° 47) avec effet au 1 janvier 2014
 RSN 831.4
 
+11
+
 813.10
-d'autres institutions importantes pour l'intégration des bénéficiaires pour autant
-que:
-a) l'intéressé sollicite ou reçoit des prestations de l'organe concerné et donne
-son accord;
 b) les informations et documents échangés sont limités au besoin du
 traitement du cas d'espèce; et
 c) l'organe concerné accorde la réciprocité.
@@ -791,10 +886,11 @@ Dans des cas fondés et pour autant qu'aucun intérêt public ou privé ne s'y
 oppose, l'échange d'information au sens de l'alinéa 1 peut se faire sans
 l'accord de l'intéressé. Celui-ci est alors informé subséquemment de l'échange
 d'information et de son contenu.
-Autres dispositions Art. 48 Les articles 39, alinéas 2 et 3, 40 et 41 relatifs à l'organisation des
+Autres dispositions Art. 48
 applicables
-mesures du marché du travail sont applicables par analogie à l'organisation
 
+Les articles 39, alinéas 2 et 3, 40 et 41 relatifs à l'organisation des
+mesures du marché du travail sont applicables par analogie à l'organisation
 des mesures cantonales d'intégration professionnelle.
 
 Section 8: Surveillance des sociétés de placement privé et de location
@@ -841,12 +937,12 @@ dénomination impropre afin d'éluder les dispositions légales pertinentes
 f) l'emploi de travailleurs non déclarés aux autorités fiscales ou qui ne
 déclarent pas leur salaire à ces autorités.
 
-11
+12
 
 813.10
 Contrôles
 
-Art. 5118) 1Le service de l'emploi effectue les contrôles nécessaires et
+Art. 5127) 1Le service de l'emploi effectue les contrôles nécessaires et
 constate les infractions en relation avec le travail illicite.
 2
 
@@ -861,7 +957,7 @@ service de l'emploi
 chargés des
 contrôles
 
-Art. 5219) 1Dans l'exercice de leurs fonctions, les collaborateurs du service de
+Art. 5228) 1Dans l'exercice de leurs fonctions, les collaborateurs du service de
 l'emploi chargés du contrôle au sens de l'article 51 ont qualité d'agents de la
 police judiciaire.
 2
@@ -875,7 +971,7 @@ Abrogé
 Communication et
 dénonciation
 
-Art. 5320) 1Les infractions en lien avec le travail illicite constatées par d'autres
+Art. 5329) 1Les infractions en lien avec le travail illicite constatées par d'autres
 services de l'administration ou d'autres institutions compétentes sont
 communiquées au service de l'emploi lorsqu'elles peuvent révéler d'autres
 formes de travail illicite.
@@ -930,19 +1026,19 @@ commissions paritaires et celles du service de l'emploi.
 Il accorde une carte de légitimation aux personnes chargées du contrôle par
 les commissions paritaires.
 
-18)
+27)
 
 er
 
 Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
 er
 Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-20)
+29)
 er
 Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-19)
+28)
 
-12
+13
 
 813.10
 4
@@ -969,7 +1065,7 @@ est alors informée du résultat de ces contrôles.
 
 Base de données
 
-Art. 5721) 1Le service de l'emploi tient un registre des dénonciations reçues
+Art. 5730) 1Le service de l'emploi tient un registre des dénonciations reçues
 conformément à l'article 53, des contrôles effectués ainsi que des infractions et
 des personnes dénoncées au ministère public. Il y enregistre également les
 jugements prononcés par les instances judiciaires.
@@ -1018,13 +1114,13 @@ conformes aux usages de la profession et de la région.
 Il s'appuie au besoin sur les avis de la commission d'experts prévue à l'article
 14. Il peut également consulter les commissions paritaires constituées ou
 d'autres autorités compétentes en matière de marché du travail.
-21)
+30)
+
+14
 
 er
 
 Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-
-13
 
 813.10
 Procédure
@@ -1052,21 +1148,19 @@ sont prioritairement couvertes par les contributions prévues par les législati
 fédérales.
 
 Exécution de la
-Art. 6322) 1La participation financière du canton prévue par la LACI à
+Art. 6331) 1La participation financière du canton prévue par la LACI à
 LACI et des
 l'exécution, aux mesures et, cas échéant, aux indemnités de l'assurancemesures
 chômage, ainsi que les dépenses entraînées par les mesures cantonales
 cantonales
-d'intégration professionnelle sont supportées à raison de 50% par l'Etat et de
+d'intégration professionnelle sont supportées à raison de 60% par l'Etat et de
 d'intégration
 professionnelle
-50% par l'ensemble des communes.
-a) répartition entre
-2
+40% par l'ensemble des communes.
+a) répartition des
+dépenses entre 2Abrogé.
 l'Etat et les
-Dans des cas particuliers, le Conseil d'Etat peut décider d'une prise en charge
 communes
-plus importante par l'Etat.
 b) part de l'Etat
 
 Art. 64 1Pour couvrir la part des dépenses incombant à l’Etat en vertu de
@@ -1104,14 +1198,15 @@ Art. 67 Sous réserve de dispositions fédérales contraignantes, le Conseil
 d'Etat détermine le financement des commissions qu'il a nommées en
 application de la présente loi ainsi que le mode d'indemnisation de leurs
 membres.
-
-22)
-
-14
+31)
 
 er
 
-Teneur selon L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 janvier 2006
+Teneur selon L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 janvier 2006 et
+er
+L du 18 février 2014 (FO 2014 N° 11) avec effet au 1 janvier 2015
+
+15
 
 813.10
 Commissions
@@ -1172,7 +1267,7 @@ Voies de droit en
 matière
 d'assurancechômage
 
-Art. 7323) 1Sous réserve des dérogations prévues par la LACI, les décisions
+Art. 7332) 1Sous réserve des dérogations prévues par la LACI, les décisions
 en matière d'assurance-chômage rendues par le service de l'emploi, la
 CCNAC et les autres caisses de chômage peuvent faire l'objet d'une
 opposition écrite dans les 30 jours dès leur notification.
@@ -1186,24 +1281,24 @@ Les décisions contre lesquelles la voie de l'opposition n'est pas ouverte
 peuvent faire l'objet d'un recours dans les 30 jours dès leur notification auprès
 du Tribunal cantonal; il en est de même pour les décisions incidentes.
 
-23)
+32)
+
+16
 
 Teneur selon L du 7 novembre 2007 (FO 2007 N° 86), L du 28 mai 2008 (FO 2008 N° 29) et
 er
 L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
 
-15
-
 813.10
 4
 
 La LPGA et la loi sur la procédure et la juridiction administratives (LPJA), du
-27 juin 197924), s'appliquent pour le surplus.
+27 juin 197933), s'appliquent pour le surplus.
 Voies de droit
 dans les autres
 domaines
 
-Art. 7425) 1Les autres décisions du service de l'emploi et de la CCNAC, ainsi
+Art. 7434) 1Les autres décisions du service de l'emploi et de la CCNAC, ainsi
 que les décisions du service des migrations, peuvent faire l'objet d'un recours
 auprès du département, puis auprès du Tribunal cantonal.
 2
@@ -1220,7 +1315,7 @@ Dispositions pénales
 Dispositions
 pénales
 
-Art. 7526) 1Sous réserve de dispositions de la législation fédérale, celui qui, en
+Art. 7535) 1Sous réserve de dispositions de la législation fédérale, celui qui, en
 violation des dispositions de la présente loi,
 a) étant astreint à donner des renseignements ou à produire des documents,
 en fournit sciemment de faux ou d'incomplets, ou refuse d'en fournir;
@@ -1251,48 +1346,107 @@ représentant de ses obligations envers les personnes chargées du contrôle du
 marché de l'emploi ou pour faire cesser l'empêchement répond
 personnellement de cette infraction.
 
-CHAPITRE 8
-Dispositions finales
-Art. 76 à 7727)
-24)
+33)
 
 RSN 152.130
 Teneur selon L du 7 novembre 2007 (FO 2007 N° 86) et L du 2 novembre 2010 (FO 2010 N°
 er
 45) avec effet au 1 janvier 2011
-26)
+35)
 Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
-27)
-er
-Abrogés par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-25)
+34)
 
-16
+17
 
 813.10
+CHAPITRE 8
+Dispositions finales
+Dispositions
+Art. 7636) 1Les partenaires sociaux disposent d'un délai échéant le 31
+transitoires
+décembre 2014 pour modifier les conventions collectives de travail existantes
+relatives au salaire
+de manière à fixer des salaires satisfaisant aux exigences de l'article 32d.
+minimum
+a) délai de mise
+2
+A défaut d'accord dans le délai susmentionné, ou si le salaire minimum
+en œuvre
+
+convenu est inférieur à celui fixé à l'article 32d, c'est ce dernier qui s'applique à
+partir du 1er janvier 2015.
+
+b) exceptions
+
+Art. 76a37) Sur préavis favorable de la commission tripartite "salaire
+minimum", au sens de l'article 77, prise à la majorité qualifiée des trois quarts
+de ses membres, le Conseil d'Etat peut exceptionnellement prolonger, au
+maximum jusqu'au 31 décembre 2016, le délai fixé à l'article qui précède
+lorsque la situation particulière d'une catégorie de travailleurs ou d'un secteur
+économique l'exige.
+
+c) commission
+
+Art. 7738) Le Conseil d'Etat désigne une commission tripartite "salaire
+minimum" chargée d'appuyer le Conseil d'Etat dans la mise en œuvre de
+l'article 34a de la Constitution.
+
+d) surveillance
+
+Art. 77a39) Pendant une période de huit années, la commission "salaire
+minimum" observe l'application des dispositions relatives au salaire minimum.
+Elle fait parvenir annuellement un rapport au Conseil d'Etat sur le résultat de
+ses observations. Elle peut faire des propositions.
+
 Abrogation
 
 Art. 78 Sont abrogés:
-a) la loi concernant le marché du travail, le service de l'emploi, l'assurancechômage et les mesures de crise, du 30 septembre 199628);
+a) la loi concernant le marché du travail, le service de l'emploi, l'assurancechômage et les mesures de crise, du 30 septembre 199640);
 b) le décret concernant le contrôle du marché cantonal de l'emploi, du
-24 octobre 200029);
-c) la loi concernant les contrats collectifs de travail, du 17 mai 193930);
+24 octobre 200041);
+c) la loi concernant les contrats collectifs de travail, du 17 mai 193942);
 d) le décret concernant le financement des mesures de crise destinées à lutter
 contre le chômage et à apporter un soutien aux personnes physiques
-victimes du chômage, du 25 mars 199231);
+victimes du chômage, du 25 mars 199243);
 e) le décret chargeant le Conseil d'Etat d'exécuter les dispositions de la loi
 fédérale permettant d'étendre le champ d'application de la convention
-collective de travail du 28 septembre 1956, du 15 avril 196932).
+collective de travail du 28 septembre 1956, du 15 avril 196944).
 
 Référendum et
 entrée en vigueur
 
 Art. 79
+36)
 
 1
 
 La présente loi est soumise au référendum facultatif.
+er
 
+Introduit par L du 28 mai 2014 (FO 2014 N° 24) avec effet au 1 octobre 2014
+er
+Introduit par L du 28 mai 2014 (FO 2014 N° 24) avec effet au 1 janvier 2015
+38)
+er
+Introduit par L du 28 mai 2014 (FO 2014 N° 24) avec effet au 1 octobre 2014
+39)
+er
+Introduit par L du 28 mai 2014 (FO 2014 N° 24) avec effet au 1 janvier 2015
+40)
+FO 1996 N° 75
+41)
+FO 2000 N° 84
+42)
+RLN I 734
+43)
+RLN XVI 394
+44)
+RLN IV 251
+37)
+
+18
+
+813.10
 2
 
 Le Conseil d'Etat pourvoit, s'il y a lieu, à sa promulgation et à son exécution.
@@ -1304,19 +1458,7 @@ Il fixe la date de son entrée en vigueur.
 Loi promulguée par le Conseil d'Etat le 30 août 2004.
 L'entrée en vigueur est fixée avec effet au 1er septembre 2004.
 
-28)
-
-FO 1996 N° 75
-FO 2000 N° 84
-30)
-RLN I 734
-31)
-RLN XVI 394
-32)
-RLN IV 251
-29)
-
-17
+19
 
 813.10
 
@@ -1335,7 +1477,7 @@ Section 2
 
 Section 3:
 
-18
+20
 
 But
 But ......................................................................
@@ -1433,17 +1575,29 @@ Section 9
 
 Section 10
 
-CHAPITRE 5
-
 contrats-types .....................................................
 
 32
 
+Finalité du salaire minimum..................................
+Champ d’application
+a) territorial...........................................................
+b) exceptions: rapports de travail ........................
+c) exceptions: salaire de minime importance ........
+Montant du salaire minimum ...............................
+Exception ............................................................
 Placement public
 Placement
 a) en général ........................................................
 b) à l'égard des demandeurs d'emploi .................
 c) à l'égard des employeurs ................................
+
+32a
+32b
+32c
+32cbis
+32d
+32e
 
 33
 34
@@ -1508,12 +1662,6 @@ Principes .............................................................
 Ressortissants de l'Union européenne et de
 l'AELE .................................................................
 Ressortissants de pays tiers ...............................
-Procédure ...........................................................
-Financement
-Contributions fédérales .......................................
-Exécution de la LACI et des mesures cantonales
-d'intégration professionnelle
-a) répartition entre l'Etat et les communes ..........
 
 50
 51
@@ -1526,20 +1674,32 @@ a) répartition entre l'Etat et les communes ..........
 58
 59
 60
-61
-62
-
-63
-
-19
+21
 
 813.10
+
+CHAPITRE 5
 
 CHAPITRE 6
 
 CHAPITRE 7
 CHAPITRE 8
 
+22
+
+Procédure ...........................................................
+
+61
+
+Financement
+Contributions fédérales .......................................
+Exécution de la LACI et des mesures cantonales
+d'intégration professionnelle
+
+62
+
+a) répartition des dépenses entre l'Etat et les
+communes ......................................................
 b) part de l'Etat ....................................................
 c) part des communes .........................................
 Communes .........................................................
@@ -1550,6 +1710,7 @@ Frais de contrôle .................................................
 Budget de l'Etat ...................................................
 Subventions ........................................................
 
+63
 64
 65
 66
@@ -1573,15 +1734,18 @@ Dispositions pénales ...........................................
 75
 
 Dispositions finales
-Modification de lois .............................................
-Abrogé ................................................................
-Abrogé ................................................................
+Dispositions transitoires relatives au salaire
+minimum .............................................................
+a) délai de mise en œuvre ...................................
+b) exceptions ......................................................
+c) commission .....................................................
+d) surveillance .....................................................
 Abrogation ..........................................................
 Référendum et entrée en vigueur ........................
 
-20
-
 76
+76a
 77
+77a
 78
 79
