@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/713"
 title: "Milchprüfungsverordnung vom 20. Oktober 2010 (MiPV)"
 short: "MiPV"
 lang: "de"
-version: "2014-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/713/20140701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-713-20140701-de-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/713/20150101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-713-20150101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Milchprüfungsverordnung
 916.351.0
 
 (MiPV)
-vom 20. Oktober 2010 (Stand am 1. Juli 2014)
+vom 20. Oktober 2010 (Stand am 1. Januar 2015)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 15 Absatz 3 und 37 Absatz 1 des Lebensmittelgesetzes
@@ -62,7 +62,6 @@ Verantwortlichkeit
 ten) sind für die hygienische Milchproduktion verantwortlich. Sie sorgen dafür, dass
 die Vorschriften über die Hygiene nach Artikel 2 Absatz 1 eingehalten und die
 eingesetzten Mittel und Hilfsstoffe bestimmungsgemäss verwendet werden.
-
 AS 2010 5019
 1
 SR 817.0
@@ -215,7 +214,30 @@ Art. 11
 
 Prüflaboratorien
 
-1–3…10
+1 Die Produzenten- und Verwerterorganisationen bestimmen im Einvernehmen mit
+
+dem BLV die Prüflaboratorien, die die Milch prüfen.
+2 Die Prüflaboratorien müssen nach der europäischen Norm EN ISO/IEC 17025 über
+
+«Allgemeine Anforderungen an die Kompetenz von Prüf- und Kalibrierlaboratorien»10 betrieben und bewertet werden sowie:
+a.
+
+nach der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni
+199611 akkreditiert sein;
+
+b.
+
+von der Schweiz im Rahmen eines internationalen Abkommens anerkannt
+sein; oder
+
+c.
+
+nach schweizerischem Recht anderweitig ermächtigt oder anerkannt sein.
+
+3 Sie können einzelne Aufgaben an fachlich ausgewiesene Stellen übertragen. Die
+
+Produzenten- und Verwerterorganisationen bestimmen im Einvernehmen mit dem
+BLV diese Aufgaben.
 4 Das BLV erlässt Weisungen über die technischen Mindeststandards der Prüflabo-
 
 ratorien.
@@ -251,7 +273,24 @@ Es sorgt für die Koordination zwischen den Prüflaboratorien und dem Referenzla
 
 die Durchführung der Eignungsprüfungen wird das Referenzlaboratorium
 durch die Schweizerische Akkreditierungsstelle nach der Akkreditierungs- und
-Bezeichnungsverordnung vom 17. Juni 199611 akkreditiert.
+Bezeichnungsverordnung vom 17. Juni 199612 akkreditiert.
+
+10
+
+11
+12
+
+4
+
+Der Text dieser Norm kann beim Bundesamt für Veterinärwesen, 3003 Bern kostenlos
+eingesehen oder bei der Schweizerischen Normen-Vereinigung, Bürglistrasse 29, 8400
+Winterthur bezogen werden; www.snv.ch.
+SR 946.512
+SR 946.512
+
+Milchprüfungsverordnung
+
+916.351.0
 
 4. Abschnitt: Kontrolle der Tierhaltungen und der Tiere
 Art. 14
@@ -273,29 +312,17 @@ die Vorschriften über die Arzneimittel eingehalten sind.
 3 Liegt ein Verdacht vor, dass ein Tier den Gesundheits- oder Arzneimittelanforde-
 
 rungen nicht entspricht, so muss es tierärztlich untersucht werden.
-10
-11
-
-4
-
-Diese Absätze treten erst am 1. Jan. 2015 in Kraft (siehe Art. 20 Abs. 2).
-SR 946.512
-
-Milchprüfungsverordnung
-
-916.351.0
-
 4 Die Kantone können zur Kontrolle Stellen beiziehen, die nach der europäischen
 
 Norm ISO/IEC 17020 «Allgemeine Kriterien für den Betrieb verschiedener Typen
-von Stellen, die Inspektionen durchführen»12 und der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 199613 akkreditiert sind.14
+von Stellen, die Inspektionen durchführen»13 und der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 199614 akkreditiert sind.15
 5 Die Häufigkeit und die Koordination der Kontrollen richten sich nach der Verord-
 
-nung vom 23. Oktober 201315 über die Koordination der Kontrollen auf Landwirtschaftsbetrieben.16
+nung vom 23. Oktober 201316 über die Koordination der Kontrollen auf Landwirtschaftsbetrieben.17
 6 Die zuständigen kantonalen Behörden sorgen dafür, dass die Kontrolldaten im
 
 zentralen Informationssystem nach Artikel 165d des Landwirtschaftsgesetzes vom
-29. April 1998 erfasst oder dahin übermittelt werden.17
+29. April 1998 erfasst oder dahin übermittelt werden.18
 
 5. Abschnitt: Verwaltungsmassnahmen
 Art. 15
@@ -304,8 +331,31 @@ Art. 15
 Produzentin oder einen Produzenten:
 a.
 
+13
+14
+15
+16
+17
+18
+
 bei der dritten Beanstandung der Keimzahl in Kuhmilch beim gemittelten
 Monatsergebnis innert vier Untersuchungsmonaten;
+
+Der Text dieser Norm kann bezogen werden bei der Schweizerischen NormenVereinigung, Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
+SR 946.512
+Fassung gemäss Anhang 2 Ziff. 8 der Kontrollkoordinationsverordnung vom
+26. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5297).
+SR 910.15
+Fassung gemäss Anhang 3 Ziff. 4 der V vom 23. Okt. 2013 über die Koordination der
+Kontrollen auf Landwirtschaftsbetrieben, in Kraft seit 1. Jan. 2014 (AS 2013 3867).
+Eingefügt durch Anhang 3 Ziff. 4 der V vom 23. Okt. 2013 über die Koordination der
+Kontrollen auf Landwirtschaftsbetrieben, in Kraft seit 1. Jan. 2014 (AS 2013 3867).
+
+5
+
+916.351.0
+
+Landwirtschaftliche Produktion
 
 b.
 
@@ -325,39 +375,16 @@ Art. 16
 Vollzug
 
 Soweit nichts anderes festgelegt ist, vollzieht das BLV diese Verordnung.
-
-12
-13
-14
-15
-16
-17
-
-Der Text dieser Norm kann bezogen werden bei der Schweizerischen NormenVereinigung, Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
-SR 946.512
-Fassung gemäss Anhang 2 Ziff. 8 der Kontrollkoordinationsverordnung vom
-26. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5297).
-SR 910.15
-Fassung gemäss Anhang 3 Ziff. 4 der V vom 23. Okt. 2013 über die Koordination der
-Kontrollen auf Landwirtschaftsbetrieben, in Kraft seit 1. Jan. 2014 (AS 2013 3867).
-Eingefügt durch Anhang 3 Ziff. 4 der V vom 23. Okt. 2013 über die Koordination der
-Kontrollen auf Landwirtschaftsbetrieben, in Kraft seit 1. Jan. 2014 (AS 2013 3867).
-
-5
-
-916.351.0
 Art. 17
-
-Landwirtschaftliche Produktion
 
 Aufhebung bisherigen Rechts
 
-Die Milchqualitätsverordnung vom 23. November 200518 wird aufgehoben.
+Die Milchqualitätsverordnung vom 23. November 200519 wird aufgehoben.
 Art. 18
 
 Änderung bisherigen Rechts
 
-…19
+…20
 Art. 19
 
 Übergangsbestimmung
@@ -371,8 +398,8 @@ Inkrafttreten
 1 Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 1. Januar 2011 in Kraft.
 2 Artikel 11 Absätze 1–3 tritt am 1. Januar 2015 in Kraft.
 
-18
 19
+20
 
 6
 
