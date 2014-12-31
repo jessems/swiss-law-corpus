@@ -4,8 +4,8 @@ sr: "0.814.515.141"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/809"
 title: "Accord du 14 septembre 2010 entre le Conseil fédéral suisse et le Gouvernement de la Principauté de Liechtenstein concernant la collaboration dans le domaine de la radioprotection (avec annexes)"
 lang: "fr"
-version: "2010-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/809/20101201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-809-20101201-fr-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/809/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-809-20150101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,20 +20,21 @@ concernant la collaboration dans le domaine de la radioprotection
 Conclu le 14 septembre 2010
 Entrée en vigueur le 1er décembre 2010
 
-(Etat le 1er décembre 2010)
+(Etat le 1er janvier 2015)
 
 Le Conseil fédéral suisse
 et
 le Gouvernement de la Principauté de Liechtenstein
 sont convenus des dispositions suivantes:
+
 Art. 1
 
 Objet
 
-L’accord réglemente la collaboration entre la Suisse et la Principauté de Liechtenstein, d’une part, pour compléter la législation suisse sur la radioprotection applicable au Liechtenstein sur la base du traité du 29 mars 1923 entre la Suisse et la Principauté de Liechtenstein concernant la réunion de la Principauté de Liechtenstein au
-territoire douanier suisse2 (ci-après accord douanier) et, d’autre part, en considérant
-notamment l’art. 4 de cet accord ainsi que la collaboration actuelle entre la Suisse et
-le Liechtenstein concernant la radioprotection.
+L’accord réglemente la collaboration entre la Suisse et la Principauté de Liechtenstein, d’une part, pour compléter la législation suisse sur la radioprotection applicable au Liechtenstein sur la base du traité du 29 mars 1923 entre la Suisse et la
+Principauté de Liechtenstein concernant la réunion de la Principauté de Liechtenstein au territoire douanier suisse2 (ci-après accord douanier) et, d’autre part, en
+considérant notamment l’art. 4 de cet accord ainsi que la collaboration actuelle entre
+la Suisse et le Liechtenstein concernant la radioprotection.
 Art. 2
 
 Droit suisse applicable au Liechtenstein
@@ -52,7 +53,7 @@ l’annexe 2 du présent accord.
 
 RO 2010 5713
 1
-Le texte original allemand est publié, sous le même chiffre, dans l'édition allemande du
+Le texte original allemand est publié, sous le même chiffre, dans l’édition allemande du
 présent recueil.
 2
 RS 0.631.112.514
@@ -77,7 +78,9 @@ prévues concernant les prescriptions légales dans les domaines qui relèvent d
 présent accord.
 (2) Les annexes au présent accord sont complétées ou modifiées d’un mutuel accord
 entre les autorités et services mentionnés aux annexes 2 et 3.
-(3) Les annexes revues sont publiées dans le Journal officiel national, Landesgesetzblatt du Liechtenstein. Les annexes font partie intégrante du présent accord.
+(3) Les annexes revues sont publiées dans le Journal officiel national,
+Landesgesetzblatt du Liechtenstein. Les annexes font partie intégrante du présent
+accord.
 (4) Les questions en suspens concernant l’interprétation et l’application du présent
 accord seront réglées par la voie diplomatique.
 Art. 5
@@ -160,6 +163,9 @@ Acte législatif
 
 814.501
 
+Ordonnance du 22 juin 1994 sur la radioprotection
+(ORaP)
+
 1994 1947
 1995 4959
 1996 2129
@@ -179,17 +185,13 @@ Les compétences pour les art. 6, 7, 11, 12, 13, 16, 18,
 130, 131, 133, 134, 136, al. 1 à 3, 5 et 6, et art. 137 sont 2008 3153
 2008 5747
 mentionnées à l’annexe 2.
-Ordonnance du 22 juin 1994 sur la radioprotection
-(ORaP)
-
 L’art. 45 est applicable à condition que le Liechtenstein
 reconnaisse les services de dosimétrie individuelle qui
 ont leur siège dans l’EEE. Les données transmises par
 ces services doivent être déclarées au registre dosimétrique central sous une forme prescrite par l’OFSP.
 Les art. 39, al. 2, 49, al. 3, 98, al. 3 et 121, al. 2, sont
 applicables à condition que la déclaration soit bien
-transmise à la compagnie d’assurance-accidents
-concernée.
+transmise à la compagnie d’assurance-accidents concernée.
 
 4
 
@@ -483,6 +485,7 @@ qui en résultent pour la population
 –
 
 expertises, suivi de projets et activités de conseil dans le domaine de la surveillance de la radioactivité dans l’environnement
+
 RS 814.501
 
 9
@@ -532,27 +535,31 @@ de Liechtenstein afin d’évaluer en permanence l’exécution des mesures
 et des assainissements, et d’effectuer des études statistiques et scientifiques (art. 118a ORaP)
 c) L’AFU communique à l’OFSP les résultats des mesures de radon au Liechtenstein et informe régulièrement l’office de l’état des assainissements.
 
-10
-
-Collaboration dans le domaine de la radioprotection.
-Ac. avec le Liechtenstein
-
-0.814.515.141
-
 5. Collaboration entre les autorités et services lors de l’élimination des
 déchets radioactifs
 a)
 
+10
+
 L’OFSP intervient dans la surveillance et à l’élimination de déchets radioactifs dans la Principauté de Liechtenstein et soutient l’AFU pour les tâches
 suivantes:
-– élaboration des autorisations, fixation des taux des rejets et de leurs
+
+Collaboration dans le domaine de la radioprotection.
+Ac. avec le Liechtenstein
+
+–
+
+–
+b)
+
+0.814.515.141
+
+élaboration des autorisations, fixation des taux des rejets et de leurs
 concentrations, surveillance des émissions, surveillance des entreprises
 dans le contexte du rejet contrôlé de déchets radioactifs (art. 79 à 83
 ORaP)
-– expertises, suivi de projets et activités de conseil dans le domaine de
+expertises, suivi de projets et activités de conseil dans le domaine de
 l’élimination de déchets radioactifs
-
-b)
 
 Le Centre fédéral de ramassage est mis à contribution pour l’élimination des
 déchets radioactifs de la Principauté de Liechtenstein et assume les tâches
@@ -578,9 +585,7 @@ de rayonnements ionisants (art. 31 LRaP5)
 
 –
 
-fixation des conditions et charges éventuelles auxquelles l’autorisation
-concernant l’utilisation de rayonnements ionisants est liée (art. 32, al. 2,
-LRaP)
+fixation des conditions et charges éventuelles auxquelles l’autorisation concernant l’utilisation de rayonnements ionisants est liée (art. 32, al. 2, LRaP)
 
 –
 
@@ -598,14 +603,6 @@ expertise pour le retrait d’une autorisation (art. 34 LRaP)
 –
 
 contrôle d’entreprises qui disposent d’une autorisation concernant l’utilisation de rayonnements ionisants (art. 37 LRaP)
-RS 814.56
-RS 814.50
-
-11
-
-0.814.515.141
-
-Protection de l’équilibre écologique
 
 –
 
@@ -620,6 +617,15 @@ radioprotection pour la formation, la recherche et la médecine
 
 octroi d’autorisations pour les examens physiologiques à l’aide de sources
 radioactives (art. 28 ORaP)
+
+RS 814.56
+RS 814.50
+
+11
+
+0.814.515.141
+
+Protection de l’équilibre écologique
 
 –
 
@@ -637,11 +643,6 @@ La Suva intervient dans le domaine de la radioprotection pour les entreprises de
 Principauté de Liechtenstein dans lesquelles il s’agit avant tout de protéger les
 travailleurs contre les rayonnements ionisants, notamment dans l’industrie et
 l’artisanat, et soutient l’AVW pour les tâches suivantes:
-
-6
-
-12
-
 –
 
 examen des conditions d’octroi d’autorisations pour l’utilisation de rayonnements ionisants (art. 31 LRaP)
@@ -677,38 +678,45 @@ décisions selon l’art. 38 LRaP
 expertises, suivi de projets et activités de conseil dans le domaine de la
 radioprotection dans les entreprises industrielles et artisanales
 
-RS 814.501.261
-
-Collaboration dans le domaine de la radioprotection.
-Ac. avec le Liechtenstein
-
-0.814.515.141
-
 8. Collaboration entre les autorités dans le cadre de
 l’approvisionnement de la population en comprimés diode
 a)
+
+6
+7
+
+12
 
 La Pharmacie de l’armée intervient dans le domaine de l’approvisionnement
 en comprimés d’iode de la population de la Principauté de Liechtenstein et
 soutient l’AG dans les tâches suivantes:
 – acquisition de comprimés d’iode (art. 2 et 4, al. 3, de l’O sur les comprimés d’iode7)
-– intégration du Liechtenstein dans le concept de contrôle de qualité et
-dans le concept d’échange, de reprise et d’élimination des comprimés
-stockés (art. 7 et 8 de l’ordonnance sur les comprimés d’iode)
-– garantie de la mise à disposition des documents nécessaires et soutien
-de l’AG pour l’information des spécialistes et de la population au sujet
-de la prévention (art. 12 de l’ordonnance sur les comprimés d’iode)
+
+RS 814.501.261
+RS 814.52
+
+Collaboration dans le domaine de la radioprotection.
+Ac. avec le Liechtenstein
+
+–
+–
 
 b)
+
+0.814.515.141
+
+intégration du Liechtenstein dans le concept de contrôle de qualité et
+dans le concept d’échange, de reprise et d’élimination des comprimés
+stockés (art. 7 et 8 de l’ordonnance sur les comprimés d’iode)
+garantie de la mise à disposition des documents nécessaires et soutien
+de l’AG pour l’information des spécialistes et de la population au sujet
+de la prévention (art. 12 de l’ordonnance sur les comprimés d’iode)
 
 L’AG indique à la Pharmacie de l’armée les lieux d’entreposage et les réserves de comprimés stockés conformément à l’art. 5 de l’ordonnance sur les
 comprimés d’iode.
 
 9. Collaboration entre les autorités dans le domaine de la dosimétrie
 individuelle
-
-7
-
 a)
 
 L’OFSP intervient dans le domaine de la dosimétrie individuelle dans la
@@ -725,32 +733,33 @@ L’OFSP assume les tâches suivantes:
 exposées aux rayonnements dans l’exercice de leur profession dans la
 Principauté de Liechtenstein (art. 53 ORaP)
 
-RS 814.52
-
 13
 
 0.814.515.141
 
 Protection de l’équilibre écologique
 
-Annexe 4
+Annexe 48
 
 Règlement des dépenses des autorités et services suisses dans le
 cadre de l’Accord selon l’art. 5 de ce même accord
 Les prestations fournies par l’OFSP qui sont mentionnées dans l’annexe 3 sont
-rémunérées par un forfait à hauteur de 40 000 francs par année.
+rémunérées par un forfait à hauteur de 20 000 francs par année.
 La Suva est rémunérée par un forfait qui est fixé dans un accord séparé entre l’AVW
 et la Suva.
 Le Centre fédéral de ramassage (déchets à livrer) prélève les émoluments pour
 l’élimination des déchets radioactifs directement chez celui qui est à l’origine de la
-mesure selon l’OERaP8 et le principe de causalité (art. 4 LRaP9).
+mesure selon l’OERaP9 et le principe de causalité (art. 4 LRaP10).
 Les coûts occasionnés par l’approvisionnement de la population de la Principauté de
 Liechtenstein en comprimés d’iode sont rémunérés sur facture.
 
 8
 9
+10
 
 14
 
+Mise à jour selon l’échange de notes du 12 août 2014, en vigueur depuis le 1er janv. 2015
+(RO 2014 4431).
 RS 814.56
 RS 814.50

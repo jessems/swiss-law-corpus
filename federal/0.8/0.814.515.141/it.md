@@ -4,8 +4,8 @@ sr: "0.814.515.141"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/809"
 title: "Convenzione del 14 settembre 2010 tra il Consiglio federale svizzero e il Governo del Principato del Liechtenstein concernente la cooperazione nell'ambito della radioprotezione (con all.)"
 lang: "it"
-version: "2010-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/809/20101201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-809-20101201-it-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/809/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-809-20150101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,12 +20,13 @@ della radioprotezione
 Conclusa il 14 settembre 2010
 Entrata in vigore il 1° dicembre 2010
 
-(Stato 1° dicembre 2010)
+(Stato 1° gennaio 2015)
 
 Il Consiglio federale svizzero
 e
 il Governo del Principato del Liechtenstein
 hanno convenuto quanto segue:
+
 Art. 1
 
 Oggetto
@@ -382,9 +383,8 @@ Allegato 2
 
 Autorità del Principato del Liechtenstein competenti secondo
 l’articolo 3 della Convenzione
-(1) L’Amt für Gesundheit (AG), l’Amt für Lebensmittelkontrolle und Veterinärwesen (ALKVW), l’Amt für Volkswirtschaft (AVW), l’Amt für Umweltschutz (AFU)
-e l’Amt für Bevölkerungsschutz (ABS) sono competenti in materia di esecuzione e
-di sorveglianza nel Principato del Liechtenstein.
+(1) L’Amt für Gesundheit (AG), l’Amt für Lebensmittelkontrolle und Veterinärwesen (ALKVW), l’Amt für Volkswirtschaft (AVW), l’Amt für Umweltschutz
+(AFU) e l’Amt für Bevölkerungsschutz (ABS) sono competenti in materia di esecuzione e di sorveglianza nel Principato del Liechtenstein.
 (2) L’AG è competente per rilasciare le licenze e vigilare nei settori della medicina
 e della ricerca e per sorveglianza sui centri di formazione.
 (3) L’ALKVW è compente per vigilare sulle derrate alimentari.
@@ -526,8 +526,8 @@ ORaP)
 b)
 
 L’UFSP assume il seguente compito:
-– tenuta della banca dati centralizzata sul radon nel Principato del Liechtenstein per poter costantemente valutare l’esecuzione delle misurazioni e dei risanamenti e in modo da acquisire dati per scopi statistici e
-scientifici (art. 118a ORaP).
+– tenuta della banca dati centralizzata sul radon nel Principato del Liechtenstein per poter costantemente valutare l’esecuzione delle misurazioni
+e dei risanamenti e in modo da acquisire dati per scopi statistici e scientifici (art. 118a ORaP).
 
 c)
 
@@ -725,23 +725,26 @@ RS 814.52
 
 Protezione dell’equilibrio ecologico
 
-Allegato 4
+Allegato 48
 
 Indennità della Convenzione per l’onere delle autorità e
 dei servizi svizzeri secondo l’articolo 5
-Le prestazioni dell’UFSP previste nell’allegato 3 sono indennizzate in modo forfettario con 40 000 franchi annuali.
+Le prestazioni dell’UFSP previste nell’allegato 3 sono indennizzate in modo forfettario con 20 000 franchi annuali.
 La Suva è indennizzata mediante un importo forfettario stabilito in una convenzione
 separata tra l’AVW e la Suva.
-Centro di raccolta della Confederazione (scorie che devono consegnate): gli emolumenti previsti nell’OERap8 per lo smaltimento delle scorie radioattive sono percepiti
+Centro di raccolta della Confederazione (scorie che devono consegnate): gli emolumenti previsti nell’OERap9 per lo smaltimento delle scorie radioattive sono percepiti
 direttamente dal Centro di raccolta conformemente al principio di causalità (art. 4
-LRaP9).
+LRaP10).
 I costi derivanti dalla distribuzione di compresse allo iodio alla popolazione del
 Principato del Liechtenstein sono rimborsati contro presentazione della fattura.
 
 8
 9
+10
 
 14
 
+Aggionato dallo scambio di note del 12 ago. 2014, in vigore dal 1° gen. 2015
+(RU 2014 4431).
 RS 814.56
 RS 814.50
