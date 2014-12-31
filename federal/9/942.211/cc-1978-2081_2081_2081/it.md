@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1978/2081_2081_2081"
 title: "Ordinanza dell'11 dicembre 1978 sull'indicazione dei prezzi (OIP)"
 short: "OIP"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/2081_2081_2081/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1978-2081_2081_2081-20130101-it-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/2081_2081_2081/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1978-2081_2081_2081-20150101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’indicazione dei prezzi
 942.211
 
 (OIP)1
-dell’11 dicembre 1978 (Stato 1° gennaio 2013)
+dell’11 dicembre 1978 (Stato 1° gennaio 2015)
 
 Il Consiglio federale svizzero,
 visti gli articoli 16, 16a, 17 e 20 della legge federale del 19 dicembre 19862
@@ -142,7 +142,7 @@ Nuovo testo giusta il n. I dell’O del 12 ott. 2011, in vigore dal 1° apr. 201
 (RU 2011 4959).
 Introdotto dal n. I dell’O del 28 apr. 1999, in vigore dal 1° nov. 1999 (RU 1999 1637).
 
-Indicazione dei prezzi
+Indicazione dei prezzi. O
 
 942.211
 
@@ -297,7 +297,7 @@ metrologia), in vigore dal 1° gen. 2013 (RU 2012 7065).
 Nuovo testo giusta l’art. 107 dell’O del 9 mar. 2007 sui servizi di telecomunicazioni, in
 vigore dal 1° apr. 2007 (RU 2007 945).
 
-Indicazione dei prezzi
+Indicazione dei prezzi. O
 
 a.
 
@@ -386,8 +386,8 @@ u.32 agenzie di onoranze funebri;
 v. 33 prestazioni notarili.
 2 Le tasse pubbliche inglobabili nel prezzo, i compensi per i diritti d’autore e altri
 
-supplementi non facoltativi di qualsiasi tipo devono già essere inclusi nel prezzo
-indicato.34
+supplementi non facoltativi di qualsiasi tipo devono essere inclusi nel prezzo. Le
+tasse di soggiorno possono essere indicate separatamente .34
 3 In caso di modifica dell’aliquota dell’imposta sul valore aggiunto, l’indicazione del
 
 prezzo deve essere adattata entro i tre mesi successivi all’entrata in vigore di tale
@@ -436,8 +436,8 @@ Introdotta dal n. I dell’O del 21 gen. 2004 (RU 2004 827). Nuovo testo giusta 
 del 12 ott. 2011, in vigore dal 1° apr. 2012 (RU 2011 4959).
 Introdotta dal n. I dell’O del 12 ott. 2011, in vigore dal 1° apr. 2012 (RU 2011 4959).
 Introdotta dal n. I dell’O del 12 ott. 2011, in vigore dal 1° apr. 2012 (RU 2011 4959).
-Nuovo testo giusta il n. I dell’O del 12 ott. 2011, in vigore dal 1° apr. 2012
-(RU 2011 4959).
+Nuovo testo giusta il n. II dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015
+(RU 2014 4161).
 Introdotto dal n. I dell’O del 28 apr. 1999, in vigore dal 1° nov. 1999 (RU 1999 1637).
 Introdotto dal n. I dell’O del 28 apr. 1999 (RU 1999 1637). Abrogato dal n. I dell’O del
 21 gen. 2004, con effetto dal 1° giu. 2004 (RU 2004 827).
@@ -447,7 +447,7 @@ Nuovo testo giusta il n. I dell’O del 12 ott. 2011, in vigore dal 1° apr. 201
 (RU 2011 4959).
 Introdotto dal n. I dell’O del 21 gen. 2004, in vigore dal 1° giu. 2004 (RU 2004 827).
 
-Indicazione dei prezzi
+Indicazione dei prezzi. O
 
 942.211
 
@@ -598,7 +598,7 @@ Introdotto dal n. II dell’O del 4 nov. 2009 (RU 2009 5821). Nuovo testo giusta
 dell’O del 12 ott. 2011, in vigore dal 1° apr. 2012 (RU 2011 4959).
 Introdotto dal n. I dell’O del 12 ott. 2011, in vigore dal 1° apr. 2012 (RU 2011 4959).
 
-Indicazione dei prezzi
+Indicazione dei prezzi. O
 
 942.211
 
@@ -741,7 +741,7 @@ Nuovo testo giusta il n. I dell’O del 28 apr. 1999, in vigore dal 1° nov. 199
 Nuovo testo giusta il n. I dell’O del 12 ott. 2011, in vigore dal 1° apr. 2012
 (RU 2011 4959).
 
-Indicazione dei prezzi
+Indicazione dei prezzi. O
 
 942.211
 
@@ -769,8 +769,7 @@ corretta dei prezzi e di una pubblicità conforme alle prescrizioni.
 
 Capitolo 7: Disposizioni penali
 Art. 2163
-Le infrazioni alla presente ordinanza sono perseguite conformemente alle disposizioni della legge federale del 19 dicembre 1986 contro la concorrenza sleale e della
-legge federale del 9 giugno 1977 sulla metrologia.
+Le infrazioni alla presente ordinanza sono perseguite conformemente alle disposizioni della legge federale del 19 dicembre 1986 contro la concorrenza sleale.
 
 58
 59
@@ -787,8 +786,8 @@ Nuovo testo giusta il n. I dell’O del 28 apr. 1999, in vigore dal 1° nov. 199
 Nuovo testo giusta il n. I dell’O del 12 ott. 2011, in vigore dal 1° apr. 2012
 (RU 2011 4959).
 Abrogato dal n. I dell’O del 23 ago. 1995, con effetto dal 1° nov. 1995 (RU 1995 4186).
-Nuovo testo giusta il n. I dell’O del 14 dic. 1987, in vigore dal 1° mar. 1988
-(RU 1988 241).
+Nuovo testo giusta il n. II dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015
+(RU 2014 4161).
 
 11
 
