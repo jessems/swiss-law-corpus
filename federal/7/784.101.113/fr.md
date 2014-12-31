@@ -4,8 +4,8 @@ sr: "784.101.113"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/480_480_480"
 title: "Ordonnance de l'OFCOM du 9 décembre 1997 sur les services de télécommunication et les ressources d'adressage"
 lang: "fr"
-version: "2014-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20140701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20140701-fr-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20150101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,16 +16,20 @@ et les ressources d’adressage
 
 784.101.113
 
-du 9 décembre 1997 (Etat le 1er juillet 2014)
+du 9 décembre 1997 (Etat le 1er janvier 2015)
 
 L’Office fédéral de la communication (OFCOM),
 vu l’art. 28 de la loi du 30 avril 1997 sur les télécommunications1,
-vu les art. 7, al. 4, 15, al. 3, 16, al. 3, 21, al. 2, 30, al. 3, 31, al. 5, 61, al. 3, et 105,
-al. 1, de l’ordonnance du 9 mars 2007 sur les services de télécommunication2,
-vu les art. 2, al. 1, 13m, al. 2, 18, 24a, al. 1, 24b, 31a, 32 et 52, al. 1, de l’ordonnance
-du 6 octobre 1997 sur les ressources d’adressage dans le domaine des
-télécommunications3,4
+vu les art. 7, al. 4, 15, al. 3, 16, al. 3, 17, al. 5, 21, al. 2, 30, al. 3, 31, al. 5,
+96, al. 2, et 105, al. 1, de l’ordonnance du 9 mars 2007 sur les services
+de télécommunication2,
+vu les art. 2, al. 1, 13m, al. 2, 18, 20, al. 3, 24a, al. 1, 24b, 24e, al. 3, 24h, al. 1, 31a,
+et 52, al. 1, de l’ordonnance du 6 octobre 1997 sur les ressources d’adressage
+dans le domaine des télécommunications3,
+vu les art. 9, al. 3, 24, al. 3 et 4, 25, al. 1, let. a, et 60, al. 1, de l’ordonnance
+du 5 novembre 2014 sur les domaines Internet4,5
 arrête:
+
 Art. 1
 La liste des prescriptions techniques et administratives relatives aux services de télécommunication figure à l’annexe 1.
 Art. 2
@@ -42,8 +46,10 @@ RS 784.101.1
 3
 RS 784.104
 4
-Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 9 mars 2007, en vigueur depuis le
-1er avril 2007 (RO 2007 989).
+RS 784.104.2
+5
+Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 14 nov. 2014, en vigueur depuis le
+1er janv. 2015 (RO 2014 4353).
 
 1
 
@@ -51,30 +57,31 @@ Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 9 mars 2007, en vigueur 
 
 Télécommunications
 
-Annexe 1
+Annexe 16
 (art. 1)
 
 Prescriptions techniques et administratives relatives aux services
-de télécommunication5
+de télécommunication7
 
-5
+6
+7
 
 2
 
 1.
 
 Prescriptions techniques et administratives concernant les annuaires des
-clients du service téléphonique public (5e édition)
+clients du service téléphonique public (6e édition)
 
 2.
 
 Prescriptions techniques et administratives concernant la qualité du service
-universel (6e édition)
+universel (7e édition)
 
 3.
 
 Prescriptions techniques et administratives concernant l’acheminement et la
-localisation des appels d’urgence (12e édition)
+localisation des appels d’urgence (13e édition)
 
 4.
 
@@ -100,6 +107,8 @@ ligne appelante (2e édition)
 
 Prescriptions techniques et administratives concernant l’annonce des perturbations des réseaux (1re édition)
 
+Mise à jour selon le ch. II de l’O de l’OFCOM du 14 nov. 2014, en vigueur depuis le
+1er janv. 2015 (RO 2014 4353).
 Le texte de ces prescriptions n’est publié ni au RO ni au RS (voir RO 2001 3130, 2002
 2673 4226, 2003 3246 4769, 2005 673 2327 5033, 2007 989, 2009 715 5831, 2012 369,
 2013 1095, 2014 535). Il peut être obtenu auprès de l’Office fédéral de la communication,
@@ -110,57 +119,59 @@ Télécommunication.
 Services de télécommunication et ressources d’adressage. O de l’OFCOM
 
 784.101.113
-Annexe 2
+Annexe 28
 (art. 2)
 
 Plans nationaux de numérotation et prescriptions techniques
-et administratives relatives aux ressources d’adressage6
+et administratives relatives aux ressources d’adressage9
 1.
 
 …
 
 2.
 
-Plan de numérotation E.164 (6e édition)7
+Plan de numérotation E.164 (6e édition)10
 
 3.
 
-Plan de numérotation télex F.69 (2e édition)8
+Plan de numérotation télex F.69 (2e édition)11
 
 4.
 
-Plan de numérotation X.1219
+Plan de numérotation X.12112
 
 5. et 6 ...
 7.
 
-Prescriptions techniques et administratives concernant la gestion des paramètres de communication (6e édition)
+Prescriptions techniques et administratives concernant la gestion des paramètres de communication (7e édition)
 
 8.
 
 Prescriptions techniques et administratives concernant la répartition des
-numéros E.164 (14e édition)
+numéros E.164 (15e édition)
 
 9.
 
 ...
 
-10. Prescriptions techniques et administratives concernant l’attribution individuelle de numéros (7e édition)
+10. Prescriptions techniques et administratives concernant l’attribution individuelle de numéros (8e édition)
 11. ...
 12. Prescriptions techniques et administratives concernant les numéros courts
-des services de renseignements sur les annuaires (6e édition)
+des services de renseignements sur les annuaires (7e édition)
 13. Prescriptions techniques et administratives concernant l’attribution et la gestion des noms de domaine de deuxième niveau qui dépendent du domaine
-«.ch» (6e édition)
-14. Prescriptions techniques et administratives concernant la répartition du plan
-de numérotation télex F.69 (2e édition)
-15. Prescriptions techniques et administratives concernant l’utilisation de ressources d’adressage sans attribution formelle (2e édition)
+«.ch» (7e édition)
+14. …
+15. Prescriptions techniques et administratives concernant l’utilisation de ressources d’adressage sans attribution formelle (3e édition)
 
-6
-
-7
 8
 9
 
+10
+11
+12
+
+Mise à jour selon le ch. II de l’O de l’OFCOM du 14 nov. 2014, en vigueur depuis le
+1er janv. 2015 (RO 2014 4353).
 Le texte de ces plans et de ces prescriptions n’est publié ni au RO ni au RS (voir RO 1999
 600 2470 3589, 2000 1056 2066 2229 3009, 2001 1024 2145 3130, 2002 2673, 2003 276
 368 3246, 2004 1031, 2005 673 4625 5033, 2006 4907, 2007 989 et 2013 1095). Il peut
