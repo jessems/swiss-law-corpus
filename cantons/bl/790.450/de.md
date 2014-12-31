@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "790.450"
 title: "Verordnung über das Naturschutzgebiet «Häxenblätz-Brangboden», Bretzwil"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/17329/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/222183/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3992"
 format: "pdf"
 ---
@@ -16,19 +16,23 @@ format: "pdf"
 Verordnung
 über das Naturschutzgebiet «Häxenblätz-Brangboden»,
 Bretzwil
-Vom 15. Januar 2002 (Stand 1. Januar 2007)
-
-Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 12 des Gesetzes vom 20. November 1991 1) betreffend den Natur- und Landschaftsschutz,
+Vom 15. Januar 2002 (Stand 1. Januar 2015)
+Der Regierungsrat des Kantons Basel-Landschaft,
+gestützt auf § 12 des Gesetzes vom 20. November 1991 1) betreffend den Natur- und Landschaftsschutz, *
 beschliesst:
 § 1
 Schutzgebiet
 1
-Das Gebiet «Häxenblätz-Brangboden», Bretzwil, bestehend aus einer Teilfläche von Parzelle Nr. 1651, Gemeinde Bretzwil, wird als Objekt von regionaler
-Bedeutung in das Inventar der geschützten Naturobjekte des Kantons Basel-Landschaft aufgenommen.
+Das Naturschutzgebiet «Häxenblätz-Brangboden», Gemeinde Bretzwil, durch
+Regierungsratsbeschluss als Objekt von regionaler Bedeutung in das Inventar
+der geschützten Naturobjekte des Kantons Basel-Landschaft aufgenommen,
+besteht aus einer Teilfläche der Parzelle Nr. 1651 des Grundbuchs Bretzwil. *
 2
-Der Perimeter des Naturschutzgebietes ist in einem Plan eingetragen, welcher bei der kantonalen Naturschutzfachstelle eingesehen werden kann.
+Der Perimeter des Naturschutzgebiets ist in einem Plan eingetragen, welcher
+auf dem Geoportal des Kantons Basel-Landschaft eingesehen werden kann.
+Die Gesamtfläche des Naturschutzgebiets beträgt 6,63 ha. *
 3
-Die Gesamtfläche des Naturschutzgebietes beträgt 6,62 ha.
+…*
 § 2
 Schutzziele
 1
@@ -51,8 +55,7 @@ Förderung von naturnahen, stufig aufgebauten Waldrändern;
 g.
 Erhaltung und Förderung der seltenen und der geschützten Tier- und
 Pflanzenarten.
-
-1) GS 31.59, SGS 790
+1) SGS 790, GS 31.59
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -103,15 +106,14 @@ gewährleistet.
 § 4
 Bewilligungen
 1
-Veranstaltungen unterliegen einer generellen Bewilligungspflicht. Bewilligungen können unter Beachtung der Schutzziele erteilt werden und soweit dadurch
-keine Beeinträchtigung des Naturschutzgebietes entsteht. Das Bewilligungsverfahren richtet sich nach den kantonalen waldrechtlichen Bestimmungen.
+Veranstaltungen unterliegen einer generellen Bewilligungspflicht. Bewilligungen können unter Beachtung der Schutzziele erteilt werden und soweit dadurch keine Beeinträchtigung des Naturschutzgebietes entsteht. Das Bewilligungsverfahren richtet sich nach den kantonalen waldrechtlichen Bestimmungen.
 § 5
 Aufsicht, Pflege und Unterhalt
 1
 Die kantonale Naturschutzfachstelle sorgt in enger Zusammenarbeit mit dem
 Forstamt beider Basel und der Grundeigentümerin für die Betreuung des Naturschutzgebietes gemäss §§ 17, 27 und 28 des Gesetzes vom 20.November
-19911) über den Natur- und Landschaftsschutz.
-1) GS 31.59, SGS 790
+19912) über den Natur- und Landschaftsschutz.
+2) GS 31.59, SGS 790
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -120,8 +122,6 @@ GS 34.0408
 3
 
 790.450
-
-2
 
 In gegenseitigem Einverständnis können Pflege und Aufsicht auch geeigneten Dritten übertragen werden. Im Waldareal erfolgt die Aufsicht durch den
 Forstdienst.
@@ -135,13 +135,15 @@ anzupassen. Gleichzeitig ist die finanzielle Abgeltung allfälliger Mindererträ
 neu zu ermitteln und für die nächste Periode zu entrichten.
 5
 Die Pflegearbeiten dürfen nur bei trockenem Wetter und bei trockenen Bodenverhältnissen ausgeführt werden. Um Gewässerverunreinigungen zu vermeiden, sind durch die Bewirtschafter jeweils die erforderlichen Vorsichtsmassnahmen zu treffen.
+2
+
 § 6
 Haftung
 1
 Die Bewirtschafter oder Auftragnehmer tragen die Verantwortung für eine
 sachgerechte, sorgfältige Pflege der Naturobjekte sowie für die Einhaltung erforderlicher Schutzvorkehrungen.
 2
-Der jeweilige Bewirtschafter oder Auftragnehmer ist haftbar bei durch ihn ver ursachten Schädigungen der Naturobjekte oder bei Gewässerverunreinigungen.
+Der jeweilige Bewirtschafter oder Auftragnehmer ist haftbar bei durch ihn verursachten Schädigungen der Naturobjekte oder bei Gewässerverunreinigungen.
 § 7
 Waldareal
 1
@@ -170,20 +172,22 @@ GS 34.0408
 § 9
 Veränderungen im Schutzgebiet
 1
-Veränderungen im Schutzgebiet, Änderungen der Nutzung sowie das Ansiedeln von Pflanzen und Tieren dürfen nur mit dem Einverständnis und unter Aufsicht der kantonalen Naturschutzfachstelle vorgenommen werden.
+Veränderungen im Schutzgebiet, Änderungen der Nutzung sowie das Ansiedeln von Pflanzen und Tieren dürfen nur mit dem Einverständnis und unter
+Aufsicht der kantonalen Naturschutzfachstelle vorgenommen werden.
 § 10
 Übertretungen
 1
 Widerhandlungen gegen die Schutzvorschriften werden mit Busse bestraft. *
 2
-Bei Missachtung der Schutzvorschriften kann je nach Zuständigkeit das Forstamt oder die kantonale Naturschutzfachstelle die Herstellung des rechtmässigen Zustandes innert angemessener Frist verfügen. Wird eine solche Anordnung nicht befolgt, so ist die zuständige Fachstelle befugt, die notwendigen
+Bei Missachtung der Schutzvorschriften kann je nach Zuständigkeit das
+Forstamt oder die kantonale Naturschutzfachstelle die Herstellung des rechtmässigen Zustandes innert angemessener Frist verfügen. Wird eine solche Anordnung nicht befolgt, so ist die zuständige Fachstelle befugt, die notwendigen
 Massnahmen auf Kosten der Fehlbaren durchführen zu lassen.
 § 11
 Inkrafttreten
 1
-Diese Verordnung tritt nach Rechtskraft des begleitenden Regierungsratsbeschlusses in Kraft1).
+Diese Verordnung tritt nach Rechtskraft des begleitenden Regierungsratsbeschlusses in Kraft3).
 
-1) In Kraft seit 30. Januar 2002
+3) In Kraft seit 30. Januar 2002
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -193,8 +197,8 @@ GS 34.0408
 
 5
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -224,6 +228,46 @@ geändert
 
 GS 35.1119
 
+16.12.2014
+
+01.01.2015
+
+Ingress
+
+geändert
+
+GS 2014.128
+
+16.12.2014
+
+01.01.2015
+
+§ 1 Abs. 1
+
+geändert
+
+GS 2014.128
+
+16.12.2014
+
+01.01.2015
+
+§ 1 Abs. 2
+
+geändert
+
+GS 2014.128
+
+16.12.2014
+
+01.01.2015
+
+§ 1 Abs. 3
+
+aufgehoben
+
+GS 2014.128
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0408
@@ -235,7 +279,7 @@ GS 34.0408
 Änderungstabelle - Nach Artikel
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -252,6 +296,46 @@ Erlass
 Erstfassung
 
 GS 34.0408
+
+Ingress
+
+16.12.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.128
+
+§ 1 Abs. 1
+
+16.12.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.128
+
+§ 1 Abs. 2
+
+16.12.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.128
+
+§ 1 Abs. 3
+
+16.12.2014
+
+01.01.2015
+
+aufgehoben
+
+GS 2014.128
 
 § 10 Abs. 1
 
