@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "710.200"
 title: "Finanzhaushaltsverordnung für die Gemeinden"
 lang: "de"
-version: "2012-12-01"
-source: "https://www.lexfind.ch/tolv/52400/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/52411/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9860"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 710.200
 
 Finanzhaushaltsverordnung für die Gemeinden
-Vom 25. September 2012 (Stand 1. Dezember 2012)
+Vom 25. September 2012 (Stand 1. Januar 2015)
 
 Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung1)
 von der Regierung erlassen am 25. September 2012
@@ -126,7 +126,8 @@ die Einzelvorhaben zu führen.
 Art. 8
 Zuständigkeiten bei Mehrausgaben
 1
-In Ergänzung zum kantonalen Finanzhaushaltsgesetz kann die Gemeinde die Zuständigkeiten für die Bewilligung von Mehrausgaben gegenüber bewilligten Verpflichtungs- und Budgetkrediten in einem Gesetz regeln.
+In Ergänzung zum kantonalen Finanzhaushaltsgesetz kann die Gemeinde die
+Zuständigkeiten für die Bewilligung von Mehrausgaben gegenüber bewilligten Verpflichtungs- und Budgetkrediten in einem Gesetz regeln.
 2
 Die Gemeinde ist von der Einholung eines Zusatz- oder Nachtragskredites befreit,
 wenn sich eine Aufgabenerfüllung als unerlässlich und dringlich erweist.
@@ -557,38 +558,18 @@ Bruttoverschuldungsanteil;
 g)
 Investitionsanteil.
 2
-Für die Berechnung dieser Finanzkennzahlen gelten folgende Definitionen:
-a)
-Selbstfinanzierungsgrad: Der Selbstfinanzierungsgrad ist die Selbstfinanzierung in Prozenten der Nettoinvestition;
-b)
-Zinsbelastungsanteil: Der Zinsbelastungsanteil ist die Differenz zwischen Zinsaufwand und Zinsertrag in Prozenten des laufenden Ertrags (betrieblicher Ertrag ohne durchlaufende Beiträge, Finanzertrag, Entnahmen aus Fonds und
-Spezialfinanzierungen, ausserordentlicher Ertrag sowie interne Verrechnungen);
+Für die Berechnung dieser Finanzkennzahlen gelten die schweizweit für die
+Gemeinden harmonisierten Definitionen. *
+a) * …
+b) * …
+c) * …
+d) * …
+e) * …
+f) * …
 10
 
 710.200
-c)
-d)
-
-e)
-
-f)
-
-g)
-
-Nettoschuld in Franken je Einwohner: Die Nettoschuld ist das Fremdkapital
-abzüglich das Finanzvermögen, geteilt durch die Anzahl Einwohner gemäss
-STATPOP;
-Selbstfinanzierungsanteil: Der Selbstfinanzierungsanteil ist die Selbstfinanzierung in Prozenten des laufenden Ertrags (betrieblicher Ertrag ohne durchlaufende Beiträge, Finanzertrag, Entnahmen aus Fonds und Spezialfinanzierungen, ausserordentlicher Ertrag sowie interne Verrechnungen);
-Kapitaldienstanteil: Der Kapitaldienstanteil ist der Nettozinsaufwand und die
-ordentlichen Abschreibungen in Prozenten des laufenden Ertrags (betrieblicher Ertrag ohne durchlaufende Beiträge, Finanzertrag, Entnahmen aus Fonds
-und Spezialfinanzierungen, ausserordentlicher Ertrag sowie interne Verrechnungen);
-Bruttoverschuldungsanteil: Der Bruttoverschuldungsanteil entspricht den
-Bruttoschulden in Prozenten des Laufenden Ertrags (Betrieblicher Ertrag ohne
-durchlaufende Beiträge, Finanzertrag, Entnahmen aus Fonds und Spezialfinanzierungen, ausserordentlicher Ertrag sowie interne Verrechnungen);
-Investitionsanteil: Der Investitionsanteil entspricht den Bruttoinvestitionen
-(ohne ausserordentliche Investitionen und durchlaufende Beiträge) in Prozenten des konsolidierten Gesamtaufwands (laufender Aufwand ohne Abschreibungen auf dem Verwaltungsvermögen, ohne durchlaufende Beiträge, ohne
-Einlagen in Fonds und Spezialfinanzierungen, ohne ausserordentlichen Aufwand, ohne interne Verrechnungen; zuzüglich der Bruttoinvestitionen ohne
-ausserordentliche Investitionen und ohne durchlaufende Beiträge).
+g) * …
 
 7. Schlussbestimmungen
 Art. 31
@@ -596,8 +577,7 @@ Neubewertung Finanzvermögen
 1
 Das Finanzvermögen ist beim Übergang zu HRM2 gemäss Artikel 20 neu zu bewerten.
 2
-Der Neubewertungsgewinn oder -verlust ist in der Eröffnungsbilanz der "Neubewertungsreserve Finanzvermögen" zuzuweisen. Am Ende des ersten Rechnungsjahres wird der Saldo der Neubewertungsreserve auf das Konto "Übriges Eigenkapital"
-umgebucht und somit aufgelöst.
+Der Neubewertungsgewinn oder -verlust ist in der Eröffnungsbilanz der "Neubewertungsreserve Finanzvermögen" zuzuweisen. Am Ende des ersten Rechnungsjahres wird der Saldo der Neubewertungsreserve auf das Konto "Bilanzüberschuss/Bilanzfehlbetrag" umgebucht und somit aufgelöst. *
 Art. 32
 Neubewertung Verwaltungsvermögen
 1
@@ -609,14 +589,10 @@ solche, deren Restnutzungsdauer wesentlich über die Übergangsphase von zwölf
 Jahre hinausreicht, können gesondert behandelt werden. Sie sind diesfalls neu zu bewerten und gemäss der Anlagekategorie über die Restnutzungsdauer linear
 abzuschreiben. Eine allfällige Sonderbehandlung des Verwaltungsvermögens ist im
 Anhang aufzuführen.
-11
-
-710.200
 3
-
 Der Neubewertungsgewinn ist in der Eröffnungsbilanz der "Aufwertungsreserve
 aus der Umstellung auf HRM2" zuzuweisen und der Saldo am Ende des ersten
-Jahres auf das Konto "Übriges Eigenkapital" umzubuchen.
+Jahres auf das Konto "Bilanzüberschuss/Bilanzfehlbetrag" umzubuchen. *
 Art. 33
 Neubewertung von Rückstellungen und Rechnungsabgrenzungen
 1
@@ -624,7 +600,20 @@ Die Rückstellungen und Rechnungsabgrenzungen sind beim Übergang zu HRM2
 neu zu bewerten.
 2
 Der Neubewertungsgewinn oder –verlust ist in der Eröffnungsbilanz der "Aufwertungsreserve aus der Umstellung auf HRM2" zuzuweisen und der Saldo am Ende
-des ersten Jahres auf das Konto "Übriges Eigenkapital" umzubuchen.
+des ersten Jahres auf das Konto "Bilanzüberschuss/Bilanzfehlbetrag" umzubuchen. *
+Art. 33a *
+Bericht über die Anpassung der Bilanz
+1
+Die Veränderungen in der Bilanz beim Übergang zu HRM2 sind in einem Bericht
+festzuhalten und zu kommentieren. Das Amt für Gemeinden stellt eine Vorlage zur
+Verfügung.
+2
+Der Bericht wird der Gemeindeversammlung oder dem Parlament vorgängig der
+ersten Rechnungsablage nach HRM2 zur Kenntnis gebracht.
+
+11
+
+710.200
 Art. 34
 Inkrafttreten
 1
@@ -637,18 +626,77 @@ Diese Verordnung tritt am 1. Dezember 2012 in Kraft.
 Änderungstabelle - Nach Beschluss
 Beschluss
 25.09.2012
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
 
 Inkrafttreten
 01.12.2012
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
 
 Element
 Erlass
+Art. 30 Abs. 2
+Art. 30 Abs. 2, a)
+Art. 30 Abs. 2, b)
+Art. 30 Abs. 2, c)
+Art. 30 Abs. 2, d)
+Art. 30 Abs. 2, e)
+Art. 30 Abs. 2, f)
+Art. 30 Abs. 2, g)
+Art. 31 Abs. 2
+Art. 32 Abs. 3
+Art. 33 Abs. 2
+Art. 33a
 
 Änderung
 Erstfassung
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
 
 AGS Fundstelle
--
+2014-038
+2014-038
+2014-038
+2014-038
+2014-038
+2014-038
+2014-038
+2014-038
+2014-038
+2014-038
+2014-038
+2014-038
 
 13
 
@@ -657,20 +705,79 @@ AGS Fundstelle
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 30 Abs. 2
+Art. 30 Abs. 2, a)
+Art. 30 Abs. 2, b)
+Art. 30 Abs. 2, c)
+Art. 30 Abs. 2, d)
+Art. 30 Abs. 2, e)
+Art. 30 Abs. 2, f)
+Art. 30 Abs. 2, g)
+Art. 31 Abs. 2
+Art. 32 Abs. 3
+Art. 33 Abs. 2
+Art. 33a
 
 14
 
 Beschluss
 25.09.2012
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
 
 Inkrafttreten
 01.12.2012
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
 
 Änderung
 Erstfassung
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
 
 AGS Fundstelle
--
+2014-038
+2014-038
+2014-038
+2014-038
+2014-038
+2014-038
+2014-038
+2014-038
+2014-038
+2014-038
+2014-038
+2014-038
 
 710.200-A1
 
