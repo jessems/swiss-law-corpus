@@ -1,196 +1,565 @@
 ---
 jurisdiction: "BE"
 number: "213.221"
-title: "Verordnung über Inkassohilfe und Bevorschussung von Unterhaltsbeiträgen für Kinder"
+title: "Verordnung über Inkassohilfe und Bevorschussung von Unterhaltsbeiträgen"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/121772/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/121782/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21996"
 format: "pdf"
 ---
 
+1
+
 213.221
-10 septembre 1980
 
 Ordonnance
 sur l'aide au recouvrement et les avances de contributions d'entretien
-pour enfants
+(OARCE)
+du 29.10.2014 (état au 01.01.2015)
+
 Le Conseil-exécutif du canton de Berne,
-en application des articles 290 et 293, 2e alinéa, du Code civil suisse [RS 210] ainsi qu'en vertu de l'article
-14 de la loi du 6 février 1980 sur l'aide au recouvrement et les avances de contribution d'entretien pour
-enfants [RSB 213.22],
-sur proposition de la Direction de la justice,
+vu les articles 4, alinéa 1, lettre c et 14, alinéa 1 de la loi du 6 février 1980 sur
+l'aide au recouvrement et les avances de contributions d'entretien 1),
+sur proposition de la Direction de la justice, des affaires communales et des
+affaires ecclésiastiques,
 arrête:
-I. Aide au recouvrement
+
+1 Aide au recouvrement
 Art. 1
-Droit aux contributions d'entretien
-a De l'enfant
-1 La demande d'aide au recouvrement des contributions d'entretien dues à un enfant mineur ou à un
+Droit de l'enfant aux contributions d'entretien
+1
+La demande d'aide au recouvrement des contributions d'entretien dues à un
+enfant mineur ou à un enfant majeur en cours de formation doit être déposée
+par écrit accompagnée d'une justification auprès de l'autorité communale
+compétente du domicile de l'ayant droit. Les demandes présentées oralement
+doivent être enregistrées par écrit et signées.
+2
 
-enfant majeur en cours de formation doit être déposée par écrit auprès de l'autorité communale
-compétente du domicile de l'ayant droit; les demandes présentées oralement doivent être enregistrées par
-écrit et signées. [Teneur du 24. 10. 2012]
-2 ... [Abrogé le 24. 10. 2012]
-3 La demande doit être accompagnée de tous les documents prouvant le droit de l'enfant aux
+a
+b
+c
 
-contributions d'entretien, d'une procuration pour le recouvrement ainsi que du décompte des contributions
-d'entretien échues.
-Art. 2
-b Du père ou de la mère ayant la garde de l'enfant ou de la personne divorcée [Teneur du 24. 10. 2012]
-1 Le père ou la mère qui a la garde de l'enfant peut, en même temps qu'il dépose une demande d'aide au
-
-recouvrement pour les contributions d'entretien dues à son enfant, demander une aide au recouvrement
-pour les contributions d'entretien qui lui sont dues personnellement. Cette aide peut lui être accordée si
-l'exécution concerne le même débiteur.
-2 La demande du père ou de la mère qui a la garde de l'enfant doit être accompagnée de tous les
-
-documents prouvant son droit aux contributions d'entretien, d'une procuration pour le recouvrement et du
+La demande doit être accompagnée des documents suivants:
+titre d'entretien exécutoire (original ou copie authentifiée, le cas échéant
+avec une déclaration de force exécutoire),
+procuration pour le recouvrement et mandat ad litem,
 décompte des contributions d'entretien échues.
-3 En cas de nécessité, le père ou la mère qui a la garde de l'enfant devra présenter sa déclaration
 
-d'impôts.
-4 Les alinéas 2 et 3 s'appliquent également aux demandes d'aide au recouvrement des contributions
+Art. 2
 
-d'entretien dues après le divorce au sens de l'article 131, alinéa 1 CCS. [Introduit le 24. 10. 2012]
+Droit aux contributions d'entretien de la personne divorcée et du
+parent marié ayant la garde de l'enfant
+1
+La personne divorcée doit accompagner sa demande de recouvrement des
+documents suivants:
+a
+b
+c
+1)
+
+titre d'entretien exécutoire (original ou copie authentifiée, le cas échéant
+avec une déclaration de force exécutoire),
+procuration pour le recouvrement et mandat ad litem,
+décompte des contributions d'entretien échues,
+
+RSB 213.22
+* Tableaux des modifications à la fin du document
+14-102
+
+213.221
+
+2
+
+d
+
+extrait du registre des impôts.
+Le parent marié ayant la garde de l'enfant peut, en même temps qu'il dépose
+une demande d'aide au recouvrement pour les contributions d'entretien dues à
+son enfant, demander une aide au recouvrement pour les contributions
+d'entretien qui lui sont dues personnellement, à condition de déposer les
+documents énumérés à l'alinéa 1. Cette aide peut lui être accordée si
+l'exécution concerne le même débiteur.
+2
+
 Art. 3
 Délégation de l'aide au recouvrement
-1 Le conseil communal peut déléguer l'aide au recouvrement à un service social régional, à une autre
+1
+Le conseil communal peut déléguer l'aide au recouvrement à un service
+social régional, à une autre autorité appropriée ou à un service d'utilité
+publique. Cette délégation doit faire l'objet d'une décision motivée et doit être
+approuvée par l'Office des mineurs (OM).
+2
 
-autorité appropriée ou à un service d'utilité publique. Cette délégation doit faire l'objet d'une décision
-motivée; elle ne prend effet qu'une fois entérinée par l'Office des mineurs (OM). [Teneur du 24. 10. 2012]
-2 La délégation n'est possible que si l'exécution en bonne et due forme des tâches administratives est
+La délégation n'est possible que si l'exécution en bonne et due forme des
+tâches administratives est garantie. Le service mandaté doit fournir l'aide au
+recouvrement gratuitement, sous réserve de l'article 1a, alinéa 4 de la loi sur
+l'aide au recouvrement et les avances de contributions d'entretien, et être situé
+dans la région de domicile du requérant ou de la requérante.
 
-garantie. Le service mandaté doit fournir l'aide au recouvrement gratuitement, sous réserve de l'article 1a,
-alinéa 4 de la loi, et être situé dans la région de domicile du requérant. [Teneur du 24. 10. 2012]
-3 La commune de domicile de l'ayant droit rembourse chaque trimestre les frais de recouvrement
-
-engagés par le service social régional ou l'institution d'utilité publique, pour autant que le paiement n'ait pu
-être obtenu du débiteur.
-4 Les communes peuvent conclure avec le service mandaté un accord financier relatif à la prise en charge
-
-de l'aide au recouvrement et lui avancer les fonds nécessaires pour couvrir les frais courants. Un tel
-accord n'est valable que s'il est entériné par l'OM. [Teneur du 24. 10. 2012]
-Art. 4 [Teneur du 24. 10. 2012]
-Réserve
-L'aide au recouvrement est accordée par le service social lorsque l'ayant droit bénéficie d'un soutien au
-sens de la législation sur l'aide sociale ou qu'il remplit les conditions pour l'obtention d'un tel soutien, mais
-qu'une décision à ce sujet n'a pas encore été rendue.
-II. Avances de contributions d'entretien
-Art. 5 [Teneur du 24. 10. 2012]
+2 Avances de contributions d'entretien
+Art. 4
 Principe
-La demande d'avance des contributions d'entretien dues à un enfant peut être déposée en même temps
-que la demande d'aide au recouvrement. Elle doit être accompagnée des documents cités à l'article 1,
-alinéa 2, notamment des conventions ou décisions judiciaires fixant le montant des contributions
-d'entretien ainsi que d'une déclaration de cession de la créance et d'une déclaration par laquelle l'ayant
-droit accepte que les avances fournies soient compensées par le versement des contributions d'entretien.
+1
+La demande écrite d'avance des contributions d'entretien dues à un enfant
+doit faire l'objet d'une justification et être accompagnée des documents
+suivants:
+a
+b
+c
+d
+e
+f
+g
+
+titre d'entretien exécutoire (original ou copie authentifiée, le cas échéant
+avec une déclaration de force exécutoire),
+décompte des contributions d'entretien échues,
+déclaration de cession,
+accord concernant la compensation au sens de l'article 11, alinéa 2,
+phrase 1 de la loi,
+dernière taxation fiscale complète entrée en force,
+extraits de compte bancaire et attestations de fortune actuels en cas de
+diminution importante de la fortune au sens de l'article 11,
+décomptes de salaire ou justificatifs de revenu portant sur les six derniers
+mois en cas de diminution du revenu au sens de l'article 14.
+
+3
+
+213.221
+
+Art. 5
+Délégation de l'avance des contributions d'entretien
+1
+La délégation de l'avance des contributions d'entretien à un service social
+régional, à une autre autorité appropriée ou à un service d'utilité publique est
+soumise aux conditions et aux exigences formelles énoncées à l'article 3.
+2
+
+En cas de délégation, la commune conserve la responsabilité de l'avance des
+contributions d'entretien et a un droit de regard sur la comptabilité du service
+mandaté ainsi qu'un droit de regard complet sur les dossiers.
+3
+
+Le service mandaté est tenu de rédiger un rapport annuel ainsi que de
+conserver les dossiers en bonne et due forme.
 Art. 6
-... [Abrogé le 24. 10. 2012]
+Procédure
+1
+L'autorité communale compétente examine la demande et doit, si nécessaire,
+procéder à une enquête complémentaire. Elle n'est pas tenue de suivre la
+proposition du service qui a préparé le dossier.
+2
+
+Elle est habilitée à demander un extrait du registre des impôts à l'autorité
+fiscale communale. Le contrôle des habitants et le contrôle des étrangers sont
+tenus de communiquer les informations nécessaires concernant la situation
+familiale du requérant ou de la requérante.
+3
+
+Le droit d'être entendu du débiteur ou de la débitrice de la prestation
+d'entretien est régi par l'article 7, alinéa 2, phrase 1 de la loi sur l'aide au
+recouvrement et les avances de contributions d'entretien. Il doit lui être indiqué
+que le droit aux contributions d'entretien passe à la collectivité publique (art.
+289, al. 2 du Code civil suisse [CCS]1)).
+4
+
+Le versement des avances intervient dès le prononcé de la décision, avec
+effet rétroactif à la date du dépôt de la demande.
 Art. 7
-... [Abrogé le 24. 10. 2012]
-Art. 8 [Teneur du 24. 10. 2012]
-Compétence
-1 La commune de domicile de l'enfant ayant droit désigne l'autorité ou le service dont relèvent la fixation
+Examen du droit en deux étapes
+1
+L'autorité communale compétente procède à l'examen du droit aux
+contributions d'entretien en deux étapes, dont la première porte sur la fortune
+et la seconde sur le revenu.
+2
 
-et le versement du montant des avances.
-2 La délégation de l'avance des contributions à un service social régional, à une autre autorité appropriée
+Si la fortune dépasse la limite prévue aux articles 9 ou 10, il n'existe aucun
+droit aux avances de contributions d'entretien, et le revenu n'est pas examiné.
+Art. 8
+Taille du ménage
+1
+La limite applicable à la fortune et au revenu est déterminée en fonction de la
+taille du ménage du requérant ou de la requérante.
+1)
 
-ou à un service d'utilité publique est soumise aux conditions et aux exigences formelles énoncées à
-l'article 3.
-3 Dans l'exercice de ses responsabilités, la commune a un droit de regard sur la comptabilité du service
+RS 210
 
-mandaté ainsi qu'un droit de regard étendu sur les dossiers. Le service mandaté est tenu de rédiger un
-rapport annuel ainsi que de conserver les dossiers en bonne et due forme.
-Art. 9 [Teneur du 24. 10. 2012]
-Proposition [Teneur du 24. 10. 2012]
-Une proposition de versement d'avances dûment motivée et accompagnée des indications et documents
-nécessaires doit être présentée à l'autorité de protection de l'enfant et de l'adulte.
+213.221
+
+4
+
+2
+
+Sont réputés membres du ménage l'enfant requérant, le parent avec lequel il
+vit et le conjoint ou la conjointe de ce dernier ainsi que les autres enfants
+mineurs ou majeurs.
+Art. 9
+Limite applicable à la fortune lorsque les enfants sont mineurs
+1
+Il n'existe aucun droit aux avances de contributions d'entretien lorsque la
+fortune d'un ménage de deux personnes est supérieure à 30`000 francs. La
+limite est augmentée de 10`000 francs pour chaque personne supplémentaire
+réputée membre du ménage au sens de l'article 8, alinéa 2.
+2
+
+La fortune du nouveau conjoint ou de la nouvelle conjointe est ajoutée à celle
+de l'enfant et du parent.
+3
+
+La fortune imposable définie par la dernière taxation fiscale entrée en force
+est déterminante.
+4
+
+S'il n'existe aucun droit aux avances parce que la fortune dépasse la limite
+fixée, l'examen du revenu au sens des articles 12 et 13 n'est pas effectué.
 Art. 10
-Examen
-1 L'autorité communale compétente [Teneur du 24. 10. 2012] examine la proposition qui lui est soumise
+Limite applicable à la fortune lorsque les enfants sont majeurs
+1
+Les enfants majeurs vivant dans le ménage de l'un de leurs parents n'ont pas
+droit à des avances de contributions d'entretien lorsque la fortune imposable du
+ménage que forment ces deux personnes est supérieure à 30`000 francs. La
+limite est augmentée de 10`000 francs pour chaque personne supplémentaire
+réputée membre du ménage au sens de l'article 8, alinéa 2.
+2
 
-ainsi que les pièces à l'appui; elle doit, si nécessaire, procéder à une enquête complémentaire. Elle n'est
-pas tenue de suivre la proposition du service qui a préparé le dossier.
-2 Le débiteur des contributions d'entretien doit, si possible, être entendu et rendu attentif à l'obligation de
+La fortune imposable du nouveau conjoint ou de la nouvelle conjointe est
+ajoutée à celle de l'enfant et du parent.
+3
 
-rembourser les avances.
-3 L'autorité communale compétente [Teneur du 24. 10. 2012] doit prendre sa décision rapidement.
-4 Le versement d'avances ne peut être effectué qu'une fois cette décision prise, avec effet rétroactif à la
+Si l'enfant majeur ne vit plus dans le ménage de l'un de ses parents, seule sa
+fortune est déterminante. La limite est fixée dans ce cas à 20`000 francs.
+4
 
-date du dépôt de la demande.
-Art. 11 [Teneur du 24. 10. 2012]
-Changement de la situation
-Si la situation change, l'octroi d'avances doit faire l'objet d'un nouvel examen. Il faut notamment établir si
-l'ayant droit réunit toujours les conditions requises. L'autorité communale compétente doit en outre
+La fortune imposable définie par la dernière taxation fiscale entrée en force
+est déterminante.
+Art. 11
+Diminution importante de la fortune
+1
+Si la fortune définie par la dernière taxation fiscale entrée en force est
+supérieure à la limite au sens des articles 9 ou 10 mais que le requérant ou la
+requérante est à même de prouver que sa fortune a diminué d'au moins 20
+pour cent depuis, le droit aux avances est examiné de manière plus
+approfondie.
 
-procéder d'office, chaque année, à un examen de tous les cas de versement d'avances.
-Art. 12 [Teneur du 24. 10. 2012]
-Contributions d'entretien fixées par voie conventionnelle
-1 Les contributions d'entretien pour un enfant mineur fixées par voie conventionnelle ne peuvent servir à
+5
 
-fonder le versement d'avances que si elles ont été approuvées par l'autorité de protection de l'enfant et de
-l'adulte conformément à l'article 287, alinéa 1 CCS.
-2 Les conventions d'entretien passées entre un enfant majeur et ses parents ne peuvent servir à fonder le
+213.221
 
-versement d'avances que dans la mesure où elles ne sont pas abusives.
-3 L'obligation d'entretien fixée par une convention relative à la suspension de la vie commune ne peut
+2
 
-servir à fonder le versement d'avances qui si elle a été approuvée judiciairement.
+Il n'existe aucun droit à des avances, et l'examen du revenu au sens des
+articles 12 et 13 n'est pas effectué, si la fortune est supérieure à la limite fixée
+aux articles 9 ou 10 au moment du dépôt de la demande.
+3
+
+La fortune actuelle est calculée comme suit: la différence entre la fortune
+effective au moment du dépôt de la demande et la fortune nette selon la
+dernière taxation fiscale est déduite du dernier montant de la fortune
+imposable.
+Art. 12
+Limite applicable au revenu lorsque les enfants sont mineurs
+1
+Il n'existe aucun droit à des avances lorsque le revenu imposable du parent
+dans le ménage duquel vit l'enfant est supérieur au triple du forfait pour
+l'entretien prévu par les concepts et normes de calcul de l'aide sociale de la
+Conférence suisse des institutions d'action sociale (normes CSIAS).
+2
+
+La version des normes CSIAS à laquelle l'ordonnance du 24 octobre 2001 sur
+l'aide sociale (OASoc)1) confère force obligatoire est applicable dans le canton
+de Berne.
+3
+
+Le revenu imposable du nouveau conjoint ou de la nouvelle conjointe du
+parent dans le ménage duquel vit l'enfant est pris en compte lors du calcul du
+revenu imposable.
+4
+
+L'article 8 est applicable à l'évaluation de la taille du ménage.
+
+5
+
+Le revenu imposable défini par la dernière taxation fiscale entrée en force est
+déterminant.
 Art. 13
-Montant des avances
-a Contributions fixées par voie conventionnelle
-1 Les avances versées pour les contributions d'entretien fixées par voie judiciaire ou conventionnelle ne
+Limite applicable au revenu lorsque les enfants sont majeurs
+1
+Les enfants majeurs n'ont pas droit à des avances lorsque leur revenu
+mensuel imposable est supérieur au triple du forfait pour l'entretien au sens de
+l'article 12, alinéa 1.
+2
 
-peuvent dépasser le montant maximum de la rente d'orphelin simple selon la loi fédérale sur l'assurance
-vieillesse et survivants [RS 831.10].
-2 Le droit aux avances de contributions d'entretien s'éteint lorsque les parents sont déliés de leur
+Le revenu du parent dans le ménage duquel vit l'enfant est ajouté au revenu
+de ce dernier. Le même principe s'applique au revenu du nouveau conjoint ou
+de la nouvelle conjointe du parent.
+3
 
-obligation d'entretien au sens de l'article 276, 3e alinéa, CCS [RS 210].
+L'article 8 est applicable à l'évaluation de la taille du ménage.
+
+4
+
+Lorsque l'enfant majeur ne vit plus dans le ménage de l'un de ses parents,
+seul son revenu est pris en compte.
+5
+
+1)
+
+Au surplus, l'article 12, alinéas 2 et 5 est applicable.
+RSB 860.111
+
+213.221
+
+6
+
 Art. 14
-... [Abrogé le 24. 10. 2012]
+Diminution du revenu
+1
+Le requérant ou la requérante a droit à des avances à condition que le revenu
+qu'il ou elle perçoit au moment du dépôt de la demande soit inférieur à la limite
+fixée, même si le revenu imposable défini par la dernière taxation fiscale entrée
+en force est supérieur à la limite fixée aux articles 12 ou 13.
+2
+
+Le droit aux avances est examiné uniquement si le requérant ou la
+requérante prouve que son revenu actuel est inférieur d'au moins 20 pour cent
+à celui défini dans la dernière taxation fiscale entrée en force.
+3
+
+Le revenu perçu au moment du dépôt de la demande au sens de l'alinéa 1 est
+calculé comme suit: la différence en pourcent entre le revenu net défini par la
+dernière taxation fiscale entrée en force et le revenu moyen net perçu au cours
+des six derniers mois et extrapolé sur une année est déduite du revenu
+imposable défini par la dernière taxation fiscale entrée en force.
 Art. 15
-Allocations familiales [Teneur du 17. 9. 2008]
-Les allocations familiales [Teneur du 17. 9. 2008] ne peuvent faire l'objet d'avances.
+Lien avec l'aide au recouvrement
+1
+S'il ressort de l'examen de la demande qu'il n'existe aucun droit à des
+avances en raison du montant de la fortune ou du revenu, le requérant ou la
+requérante est informée de l'existence de l'aide au recouvrement.
 Art. 16
-Remboursement
-1 L'autorité communale compétente demande au débiteur des contributions d'entretien le remboursement
+Lien avec l'aide sociale
+1
+Si l'enfant ou le parent ayant droit remplit les conditions pour bénéficier des
+prestations de l'aide sociale lors de l'examen de sa demande, des avances lui
+sont versées dans la mesure où de tels montants rendent un soutien complet
+ou complémentaire de la part de l'aide sociale superflu.
+2
 
-des avances.
-2 Le service compétent selon l'article 3, 1er alinéa, et l'article 8, 1er alinéa, de l'ordonnance demande au
-
-débiteur des contributions d'entretien dues et verse à la commune les montants qu'il aura obtenus, après
-déduction des frais de recouvrement, en compensation des avances versées pendant la période
-correspondante. En cas de solde positif, la différence est versée à l'ayant droit.
+Le service social compétent doit confirmer à l'autorité communale compétente
+l'existence du droit à l'aide matérielle.
 Art. 17
-Répartition des charges
-Les communes établissent, à l'intention de la Direction de la santé publique et de la prévoyance sociale
-[Teneur du 10. 11. 1993] et selon ses directives, le décompte de leurs frais en matière d'aide au
+Durée de validité de la décision
+1
+La décision par laquelle des avances sont octroyées est valable pendant
+douze mois au plus. L'autorité communale compétente indique à la personne
+bénéficiaire trois mois avant l'expiration de la décision qu'elle peut déposer une
+nouvelle demande.
+2
 
-recouvrement et d'avances de contributions d'entretien pour que soit fixé le montant des charges à
-répartir.
+L'autorité communale compétente examine sur demande si le droit aux
+avances existe toujours et rend une nouvelle décision. Le requérant ou la
+requérante doit produire les documents énumérés à l'article 4, lettres e à g.
+
+7
+
+213.221
+
+3
+
+Le versement des avances est suspendu ou adapté au cours de la période de
+validité pour des raisons relevant du droit civil ou en présence de l'une des
+situations énumérées à l'article 4, alinéas 1 ou 2 de la loi sur l'aide au
+recouvrement et les avances de contributions d'entretien. Le requérant ou la
+requérante est tenue de communiquer tout changement.
 Art. 18
-Office cantonal des mineurs
-L'Office cantonal des mineurs conseille et informe les communes, les services sociaux régionaux et les
-institutions d'utilité publique sur toutes les questions relatives à l'aide au recouvrement et aux avances des
-contributions d'entretien. Il peut édicter des directives.
-III. Dispositions finales
-Art. 19
-Entrée en vigueur
-La présente ordonnance entre en vigueur le 1er janvier 1981.
+Contributions d'entretien fixées par voie conventionnelle
+1
+Les contributions d'entretien pour un enfant mineur fixées par voie
+conventionnelle ne peuvent servir à fonder le versement d'avances que si elles
+ont été approuvées par l'autorité de protection de l'enfant et de l'adulte
+conformément à l'article 287, alinéa 1 CCS.
+2
 
-Berne, 10 septembre 1980
+Les conventions d'entretien passées entre un enfant majeur et ses parents ne
+peuvent servir à fonder le versement d'avances que dans la mesure où elles
+n'ont pas été conclues dans une intention d'abus.
+3
+
+L'obligation d'entretien fixée par une convention relative à la suspension de la
+vie commune ne peut servir à fonder le versement d'avances qui si elle a été
+approuvée judiciairement.
+Art. 19
+Montant des avances
+1
+Les avances versées pour les contributions d'entretien fixées par voie
+judiciaire ou conventionnelle ne peuvent dépasser le montant maximum de la
+rente d'orphelin simple selon la loi fédérale du 20 décembre 1946 sur
+l'assurance vieillesse et survivants (LAVS)1).
+2
+
+Le droit aux avances s'éteint dans la mesure où le revenu de la personne
+bénéficiaire et le montant de l'avance cumulés dépassent la limite fixée à
+l'article 12, alinéa 1 ou à l'article 13, alinéa 1. Dans un tel cas, le montant de
+l'avance doit être réduit de manière à ce que le revenu de la personne
+bénéficiaire ne dépasse pas la limite fixée (avance partielle).
+3
+
+Si un parent perçoit des avances pour plusieurs enfants, les montants de ces
+dernières sont cumulés lors du calcul du montant de l'avance partielle au sens
+de l'alinéa 2.
+Art. 20
+Allocations familiales
+1
+Les allocations familiales ne font pas l'objet d'avances.
+
+1)
+
+RS 831.10
+
+213.221
+
+8
+
+Art. 21
+Recouvrement
+1
+L'autorité communale compétente exige du débiteur ou de la débitrice des
+contributions d'entretien le remboursement des avances.
+2
+
+Le service compétent au sens de l'article 3, alinéa 1 ou de l'article 5, alinéa 1
+engage contre le débiteur ou la débitrice des contributions d'entretien une
+procédure de recouvrement portant sur le total de celles-ci, et verse à la
+commune les montants qu'il aura obtenus, après déduction des frais de
+recouvrement, en compensation des avances versées pendant la période
+correspondante. En cas de solde positif, la différence est créditée à l'ayant
+droit.
+Art. 22
+Répartition des charges
+1
+Les communes établissent, à l'intention de la Direction de la santé publique et
+de la prévoyance sociale et selon ses directives, le décompte de leurs frais en
+matière d'aide au recouvrement et d'avances de contributions d'entretien en
+vue de la répartition des charges.
+
+3 Conseil et procédure
+Art. 23
+Office des mineurs
+1
+L'Office des mineurs conseille les communes, les services sociaux régionaux
+et les institutions d'utilité publique sur toutes les questions relatives à l'aide au
+recouvrement et aux avances de contributions d'entretien. Il peut édicter des
+directives.
+Art. 24
+LPJA
+1
+La loi du 23 mai 1989 sur la procédure et la juridiction administratives (LPJA) 1)
+est applicable dans la mesure où la loi sur l'aide au recouvrement et les
+avances de contributions d'entretien et la présente ordonnance n'en disposent
+pas autrement.
+
+4 Dispositions transitoires et dispositions finales
+Art. 25
+Droit transitoire
+1
+Les décisions octroyant des avances rendues avant l'entrée en vigueur de la
+présente ordonnance restent valables jusqu'au 30 juin 2016.
+
+1)
+
+RSB 155.21
+
+9
+
+213.221
+
+2
+
+L'ancien droit s'applique aux demandes d'avance qui étaient en traitement
+auprès de l'autorité communale compétente au moment de l'entrée en vigueur
+de la présente ordonnance. Les décisions rendues sont valables jusqu'au 30
+juin 2016.
+3
+
+De nouvelles décisions sont rendues avec effet au 1 er juillet 2016 pour
+remplacer toutes les décisions octroyant des avances au sens des alinéas 1 et
+2 valables jusqu'au 30 juin 2016. L'autorité communale compétente en informe
+les personnes bénéficiaires au cours du dernier trimestre de 2015 et exige le
+dépôt des documents énumérés à l'article 4 au 31 mars 2016 au plus tard.
+4
+
+L'ancien droit s'applique aux demandes d'avance déposées auprès de
+l'autorité communale compétente entre l'entrée en vigueur de la présente
+ordonnance et le 30 juin 2016. Les décisions rendues sont valables jusqu'au 30
+juin 2016 et remplacées par de nouvelles décisions au 1 er juillet 2016. Les
+documents énumérés à l'article 4, lettres e à g doivent être joints à la demande
+d'avance dans le cas où celle-ci est réitérée au 1er juillet 2016.
+5
+
+Les demandes d'avance déposées après le 1 er juillet 2016 auprès de l'autorité
+communale compétente sont évaluées selon le nouveau droit.
+Art. 26
+Abrogation d'un acte législatif
+1
+L'ordonnance du 10 septembre 1980 sur l'aide au recouvrement et les
+avances de contributions d'entretien pour enfants (RSB 213.221) est abrogée.
+Art. 27
+Entrée en vigueur
+1
+La présente ordonnance entre en vigueur le 1er janvier 2015.
+
+Berne, le 29 octobre 2014
+
 Au nom du Conseil-exécutif,
-le président: Favre
-le chancelier: Josi
-Appendice
-10.9.1980 O
-BL 1980/214; en vigueur dès le 1. 1. 1981
-Modifications
-10.11.1993 O
-BL 1993/725; en vigueur dès le 1. 1. 1994
-17.9.2008 O
-ROB 08–107 (art. 20); O cantonale sur les allocations familiales (OCAFam); en vigueur dès le 1. 1. 2009
-16.9.2009 Oi
-ROB 09–108 (art. 35); O portant introduction de la loi fédérale sur les prestations complémentaires à l'AVS
-et à l'AI (Oi LPC); en vigueur dès le 1. 1. 2010
-24.10.2012 O
-ROB 12–97 (art. 15); O sur la protection de l'enfant et de l'adulte (OPEA); en vigueur dès le 1. 1. 2013
+la présidente: Egger-Jenzer
+le chancelier: Auer
+
+213.221
+
+10
+
+Tableau des modifications par date de décision
+Décision
+29.10.2014
+
+Entrée en
+vigueur
+01.01.2015
+
+Elément
+
+Modification
+
+Référence ROB
+
+Texte législatif
+
+première version
+
+14-102
+
+11
+
+213.221
+
+Tableau des modifications par disposition
+Elément
+
+Décision
+
+Texte législatif
+
+29.10.2014
+
+Entrée en
+vigueur
+01.01.2015
+
+Modification
+
+Référence ROB
+
+première version
+
+14-102
