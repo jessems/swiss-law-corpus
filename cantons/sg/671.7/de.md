@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "671.7"
 title: "Gesetz über die Abgeltung ökologischer Leistungen"
 lang: "de"
-version: "2002-10-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/671.7/versions/92/show_as_json"
+version: "2015-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/671.7/versions/1852/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14401"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Abgeltung ökologischer Leistungen
 
 (GAöL)
 
-vom 22.09.1991 (Stand 21.06.2002)
+vom 22.09.1991 (Stand 01.01.2015)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -23,36 +23,38 @@ hat von der Botschaft des Regierungsrates vom 18. Dezember 1990[^1] Kenntnis gen
 
 erlässt
 
-in Anwendung von Art. 18a ff. des Bundesgesetzes über den Natur- und Heimatschutz vom 1. Juli 1966[^2], Art. 40 ff. der eidgenössischen Verordnung über die Direktzahlungen an die Landwirtschaft vom 7. Dezember 1998[^3] und der eidgenössischen Verordnung über die regionale Förderung der Qualität und der Vernetzung von ökologischen Ausgleichsflächen in der Landwirtschaft vom 4. April 2001[^4]\*
+in Anwendung von Art. 18a ff. des Bundesgesetzes über den Natur- und Heimatschutz vom 1. Juli 1966[^2],Art. 73 des Bundesgesetzes über die Landwirtschaft vom 29. April 1998[^3] und Art. 55 ff. der eidgenössischen Verordnung über die Direktzahlungen an die Landwirtschaft vom 23. Oktober 2013[^4]\*
 
 als Gesetz:[^5]
 
 ###### Art. 1 Allgemeine Bestimmungen a) Grundsatz
 
-<sup>1</sup> Staat und politische Gemeinde unterstützen Massnahmen zum Schutz und Unterhalt von Biotopen sowie zum ökologischen Ausgleich durch Beiträge.
+<sup>1</sup> Kanton und politische Gemeinde unterstützen im Rahmen der bewilligten Kredite Massnahmen zum Schutz und Unterhalt von Biotopen sowie zum ökologischen Ausgleich durch Beiträge.\*
 
 ###### Art. 2 b) ökologischer Ausgleich
 
 <sup>1</sup> Dem ökologischen Ausgleich dienen insbesondere:
 
-- a) Hecken;
-- b) Feldgehölze;
-- c) Waldsäume;
-- d) Uferbestockungen;
-- e) Kleingewässer;
-- f) extensiv genutztes Wies- und Streueland;
-- g) nicht gepflügte und nicht gedüngte Ackerrandstreifen.
+- a)\* extensiv genutzte Wiesen;[^6]
+- b)\* extensiv genutzte Weiden;[^7]
+- c)\* Streueflächen;[^8]
+- d)\* Hecken, Feld- und Ufergehölze;[^9]
+- e)\* Hochstamm-Feldobstbäume;[^10]
+- f)\* Rebflächen mit natürlicher Artenvielfalt;[^11]
+- g)\* Waldränder;
+- h)\* Pufferstreifen;
+- i)\* weitere ökologische Leistungen.
 
 ###### Art. 3 Beiträge a) Gegenstand
 
 <sup>1</sup> Beiträge werden geleistet zur Abgeltung von:
 
-- a) Bewirtschaftung und Pflege von Biotopen sowie von Flächen zum ökologischen Ausgleich;
-- b) Ertragsausfällen, die durch die Einschränkung der bisherigen Nutzung entstehen, wenn diese zulässig war.
+- a)\* Bewirtschaftung und Pflege von Biotopen sowie von Flächen zum ökologischen Ausgleich, für die keine Direktzahlungen nach der Bundesgesetzgebung über die Landwirtschaft[^12] ausgerichtet werden;
+- b)\* weiteren ökologischen Leistungen.
 
-<sup>2</sup> Beiträge setzen Bundesbeiträge voraus. Der Regierungsrat kann durch Verordnung Ausnahmen festlegen.
+<sup>2</sup> Beiträge setzen Bundesbeiträge voraus. Die Regierung kann durch Verordnung Ausnahmen festlegen.\*
 
-<sup>3</sup> Die Vorschriften des Bundes[^6] werden sachgemäss angewendet.
+<sup>3</sup> Die Vorschriften über Kürzung und Verweigerung von Direktzahlungen nach der Bundesgesetzgebung über die Landwirtschaft[^13] werden sachgemäss angewendet.\*
 
 ###### Art. 4 b) Voraussetzungen
 
@@ -61,66 +63,53 @@ als Gesetz:[^5]
 - a) Schutzverordnung beschränkt ist;
 - b) Bewirtschaftungsvertrag geregelt ist.
 
-<sup>2</sup> Der Bewirtschaftungsvertrag wird in der Regel auf wenigstens sechs Jahre abgeschlossen.
+<sup>2</sup> Der Bewirtschaftungsvertrag wird in der Regel auf acht Jahre abgeschlossen.\*
 
-###### Art. 5\* c) Höhe 1. allgemein
+###### Art. 5\* c) Zusammensetzung\*
 
-<sup>1</sup> Der jährliche Beitrag je Are setzt sich zusammen aus:
+<sup>1</sup> Der jährliche Beitrag je Hektare setzt sich zusammen aus:\*
 
-- a) Grundbeitrag für Bewirtschaftung und Pflege;
-- b) Zuschlag für erhöhten Bewirtschaftungsaufwand;
-- b<sup>bis</sup>) Zuschlag für Qualität der ökologischen Leistungen;
-- c) Entschädigung für Ertragsausfall.
+- a)\* Beitrag für Bewirtschaftung und Pflege nach Qualitätsstufen;
+- b)\* Beitrag für weitere ökologische Leistungen nach erhöhtem Bewirtschaftungsaufwand oder Ertragsausfall;
+- b<sup>bis</sup>)\* …
+- c)\* …
 
-###### Art. 6 2. Ansatz\*
+###### Art. 6\* …\*
 
-<sup>1</sup> Der Grundbeitrag für Bewirtschaftung und Pflege beträgt höchstens:
+###### Art. 7\* …
 
-- a) Fr. 6.– für Objekte wie Streueflächen, Trockenstandorte, extensiv genutztes Wies- und Streueland sowie nicht gepflügte und nicht gedüngte Ackerrandstreifen;
-- b) Fr. 30.– für Objekte wie Hecken, Feldgehölze, Waldsäume und Uferbestockungen.
+###### Art. 8 d) Empfängerin oder Empfänger\*
 
-<sup>2</sup> Der Zuschlag für erhöhten Bewirtschaftungsaufwand beträgt höchstens Fr. 14.–.
+<sup>1</sup> Beiträge werden der Bewirtschafterin oder dem Bewirtschafter ausbezahlt.\*
 
-<sup>3</sup> Der Zuschlag für Qualität der ökologischen Leistungen überschreitet die anrechenbaren Abgeltungen des Bundes nicht.
+<sup>2</sup> Bewirtschafterin oder Bewirtschafter ist, wer das Land auf eigene Rechnung und Gefahr bearbeitet.\*
 
-<sup>4</sup> Die Entschädigung für Ertragsausfall beträgt höchstens Fr. 45.–.
-
-###### Art. 7 3. Anrechnung
-
-<sup>1</sup> Beiträge nach der eidgenössischen Landwirtschaftsgesetzgebung werden angerechnet, soweit sie dem gleichen Zweck dienen.
-
-###### Art. 8 d) Empfänger
-
-<sup>1</sup> Beiträge werden dem Bewirtschafter ausbezahlt.
-
-<sup>2</sup> Bewirtschafter ist, wer das Land auf eigene Rechnung und Gefahr bearbeitet.
-
-<sup>3</sup> Beiträge können ganz oder teilweise dem Grundeigentümer ausbezahlt werden, wenn die wirtschaftlichen Folgen der Schutzmassnahmen diesen unmittelbar treffen.
+<sup>3</sup> Beiträge können ganz oder teilweise der Grundeigentümerin oder dem Grundeigentümer ausbezahlt werden, wenn die wirtschaftlichen Folgen der Schutzmassnahmen diese oder diesen unmittelbar treffen.\*
 
 ###### Art. 9 e) Rückforderung 1. allgemein
 
 <sup>1</sup> Zu Unrecht bezogene Beiträge werden zurückgefordert.
 
-<sup>2</sup> Rückerstattete Beiträge fallen Bund, Staat und politischer Gemeinde anteilsmässig zu.
+<sup>2</sup> Rückerstattete Beiträge fallen Bund, Kanton und politischer Gemeinde anteilsmässig zu.\*
 
 ###### Art. 10 2. Verjährung
 
 <sup>1</sup> Der Anspruch auf Rückerstattung verjährt mit Ablauf eines Jahres, nachdem die zuständige Gemeindebehörde von ihm Kenntnis erhalten hat, in jedem Fall zehn Jahre nach Ablauf der Entstehung des Anspruchs. Wird der Anspruch aus einer strafbaren Handlung hergeleitet, für die das Strafrecht eine längere Verjährungsfrist vorsieht, so gilt diese.
 
-<sup>2</sup> Die Verjährung wird durch eine Einforderungshandlung unterbrochen. Sie ruht, solange der Schuldner in der Schweiz nicht betrieben werden kann.
+<sup>2</sup> Die Verjährung wird durch eine Einforderungshandlung unterbrochen. Sie ruht, solange die Schuldnerin oder der Schuldner in der Schweiz nicht betrieben werden kann.\*
 
 ###### Art. 11 Kostenverteilung
 
 <sup>1</sup> Die nach Abzug der Bundesbeiträge verbleibenden Kosten tragen:
 
-- a) bei Objekten von nationaler Bedeutung der Staat;
-- b) bei Objekten von regionaler und lokaler Bedeutung Staat und politische Gemeinde je zur Hälfte.
+- a)\* bei Objekten von nationaler und regionaler Bedeutung der Kanton;
+- b)\* bei Objekten von lokaler Bedeutung die politische Gemeinde.
 
 ###### Art. 12 Verfahren a) Beitragsgesuch
 
 <sup>1</sup> Wer Beiträge beansprucht, reicht der politischen Gemeinde ein Beitragsgesuch ein.
 
-<sup>2</sup> Das Gesuch ist bis Ende April des Jahres einzureichen, für das erstmals Beiträge beansprucht werden.
+<sup>2</sup> …\*
 
 <sup>3</sup> Vorbehalten bleibt der Abschluss eines Bewirtschaftungsvertrags.
 
@@ -128,36 +117,42 @@ als Gesetz:[^5]
 
 <sup>1</sup> Die politische Gemeinde:
 
-- a) führt Erhebungen und Kontrollen durch;
+- a)\* führt Erhebungen durch;
 - b) schliesst Bewirtschaftungsverträge ab;
-- c) erstellt Auszahlungslisten;
-- d) fordert Beiträge zurück;
-- e) zahlt Beiträge aus;
+- c)\* erstellt Abrechnungslisten;
+- d)\* …
+- e)\* …
 - f) trifft die zum Vollzug erforderlichen Verfügungen.
 
-###### Art. 14 c) Staat
+###### Art. 14 c) Kanton\*
 
-<sup>1</sup> Die zuständige Stelle des Staates:\*
+<sup>1</sup> Die zuständige Stelle des Kantons:\*
 
-- a) genehmigt Bewirtschaftungsverträge, soweit eine Verordnung des Regierungsrates dies vorsieht;
-- b) genehmigt Auszahlungslisten;
+- a)\* genehmigt Bewirtschaftungsverträge für Objekte von nationaler und regionaler Bedeutung;
+- b)\* genehmigt Abrechnungslisten;
 - c) beantragt Bundesbeiträge.
+- d)\* zahlt Beiträge aus;
+- e)\* fordert Beiträge zurück;
+- f)\* führt Kontrollen durch. Sie kann zur Durchführung private Organisationen beiziehen.
+
+<sup>2</sup> Die politische Gemeinde meldet der zuständigen Stelle des Kantons vor der Auszahlung die Gründe für die Kürzung oder die Verweigerung von Beiträgen.\*
 
 ###### Art. 15 d) Rechtsschutz
 
 <sup>1</sup> Gegen Beitragsverfügungen kann innert vierzehn Tagen Einsprache bei der politischen Gemeinde erhoben werden.
 
-<sup>2</sup> Im übrigen regelt der Regierungsrat den Rechtsschutz durch Verordnung.
+<sup>2</sup> Im Übrigen richtet sich der Rechtsschutz nach dem Gesetz über die Verwaltungsrechtspflege vom 16. Mai 1965[^14].\*
 
-###### Art. 16 [^7]
+###### Art. 16 [^15]
 
 ###### Art. 17 Schlussbestimmungen a) Verordnung
 
-<sup>1</sup> Der Regierungsrat kann durch Verordnung:
+<sup>1</sup> Die Regierung regelt durch Verordnung insbesondere:\*
 
-- a) Vorschriften über die Abstufung der Beiträge nach Bewirtschaftungsaufwand, Ertragsausfall und Nutzungsart erlassen;
-- b) die Ansätze nach Art. 6 dieses Gesetzes anpassen, wenn sich der Landesindex der Konsumentenpreise gegenüber dem Stand im Dezember 1991 oder der letzten Anpassung der Ansätze um wenigstens 10 Prozent verändert hat;
-- c) ergänzende Vorschriften erlassen, wenn eine Änderung des Bundesrechts dies erfordert.
+- a)\* weitere ökologische Leistungen nach Art. 2 Bst. i dieses Erlasses;
+- b)\* Beiträge nach Art. 5 dieses Erlasses;
+- b<sup>bis</sup>)\* Frist für die Einreichung von Beitragsgesuchen;
+- c)\* ergänzende Vorschriften, wenn eine Änderung des Bundesrechts dies erfordert.
 
 ###### Art. 18 b) Vollzugsbeginn
 
@@ -165,7 +160,7 @@ als Gesetz:[^5]
 
 ###### Art. 19 c) Finanzreferendum
 
-<sup>1</sup> Dieses Gesetz untersteht nach Art. 6 des Gesetzes über Referendum und Initiative[^8] dem obligatorischen Finanzreferendum.
+<sup>1</sup> Dieses Gesetz untersteht nach Art. 6 des Gesetzes über Referendum und Initiative[^16] dem obligatorischen Finanzreferendum.
 
 nGS 26–141
 
@@ -175,9 +170,60 @@ nGS 26–141
 |---|---|---|---|---|
 | Erlass | Grunderlass | 26–141 | 22.09.1991 | 01.01.1992 |
 | Ingress | geändert | 37–91 | 21.06.2002 | *keine Angabe* |
+| Ingress | geändert | 2015-040 | 27.01.2015 | 01.01.2015 |
+| Art. 1, Abs. 1 | geändert | 2015-040 | 27.01.2015 | 01.01.2015 |
+| Art. 2, Abs. 1, a) | geändert | 2015-040 | 27.01.2015 | 01.01.2015 |
+| Art. 2, Abs. 1, b) | geändert | 2015-040 | 27.01.2015 | 01.01.2015 |
+| Art. 2, Abs. 1, c) | geändert | 2015-040 | 27.01.2015 | 01.01.2015 |
+| Art. 2, Abs. 1, d) | geändert | 2015-040 | 27.01.2015 | 01.01.2015 |
+| Art. 2, Abs. 1, e) | geändert | 2015-040 | 27.01.2015 | 01.01.2015 |
+| Art. 2, Abs. 1, f) | geändert | 2015-040 | 27.01.2015 | 01.01.2015 |
+| Art. 2, Abs. 1, g) | geändert | 2015-040 | 27.01.2015 | 01.01.2015 |
+| Art. 2, Abs. 1, h) | eingefügt | 2015-040 | 27.01.2015 | 01.01.2015 |
+| Art. 2, Abs. 1, i) | eingefügt | 2015-040 | 27.01.2015 | 01.01.2015 |
+| Art. 3, Abs. 1, a) | geändert | 2015-040 | 27.01.2015 | 01.01.2015 |
+| Art. 3, Abs. 1, b) | geändert | 2015-040 | 27.01.2015 | 01.01.2015 |
+| Art. 3, Abs. 2 | geändert | 2015-040 | 27.01.2015 | 01.01.2015 |
+| Art. 3, Abs. 3 | geändert | 2015-040 | 27.01.2015 | 01.01.2015 |
+| Art. 4, Abs. 2 | geändert | 2015-040 | 27.01.2015 | 01.01.2015 |
 | Art. 5 | geändert | 37–91 | 21.06.2002 | *keine Angabe* |
+| Art. 5 | Artikeltitel geändert | 2015-040 | 27.01.2015 | 01.01.2015 |
+| Art. 5, Abs. 1 | geändert | 2015-040 | 27.01.2015 | 01.01.2015 |
+| Art. 5, Abs. 1, a) | geändert | 2015-040 | 27.01.2015 | 01.01.2015 |
+| Art. 5, Abs. 1, b) | geändert | 2015-040 | 27.01.2015 | 01.01.2015 |
+| Art. 5, Abs. 1, b<sup>bis</sup>) | aufgehoben | 2015-040 | 27.01.2015 | 01.01.2015 |
+| Art. 5, Abs. 1, c) | aufgehoben | 2015-040 | 27.01.2015 | 01.01.2015 |
 | Art. 6 | Artikeltitel geändert | 37–91 | 21.06.2002 | *keine Angabe* |
+| Art. 6 | aufgehoben | 2015-040 | 27.01.2015 | 01.01.2015 |
+| Art. 7 | aufgehoben | 2015-040 | 27.01.2015 | 01.01.2015 |
+| Art. 8 | Artikeltitel geändert | 2015-040 | 27.01.2015 | 01.01.2015 |
+| Art. 8, Abs. 1 | geändert | 2015-040 | 27.01.2015 | 01.01.2015 |
+| Art. 8, Abs. 2 | geändert | 2015-040 | 27.01.2015 | 01.01.2015 |
+| Art. 8, Abs. 3 | geändert | 2015-040 | 27.01.2015 | 01.01.2015 |
+| Art. 9, Abs. 2 | geändert | 2015-040 | 27.01.2015 | 01.01.2015 |
+| Art. 10, Abs. 2 | geändert | 2015-040 | 27.01.2015 | 01.01.2015 |
+| Art. 11, Abs. 1, a) | geändert | 2015-040 | 27.01.2015 | 01.01.2015 |
+| Art. 11, Abs. 1, b) | geändert | 2015-040 | 27.01.2015 | 01.01.2015 |
+| Art. 12, Abs. 2 | aufgehoben | 2015-040 | 27.01.2015 | 01.01.2015 |
+| Art. 13, Abs. 1, a) | geändert | 2015-040 | 27.01.2015 | 01.01.2015 |
+| Art. 13, Abs. 1, c) | geändert | 2015-040 | 27.01.2015 | 01.01.2015 |
+| Art. 13, Abs. 1, d) | aufgehoben | 2015-040 | 27.01.2015 | 01.01.2015 |
+| Art. 13, Abs. 1, e) | aufgehoben | 2015-040 | 27.01.2015 | 01.01.2015 |
+| Art. 14 | Artikeltitel geändert | 2015-040 | 27.01.2015 | 01.01.2015 |
 | Art. 14, Abs. 1 | geändert | 31–27 | 09.11.1995 | *keine Angabe* |
+| Art. 14, Abs. 1 | geändert | 2015-040 | 27.01.2015 | 01.01.2015 |
+| Art. 14, Abs. 1, a) | geändert | 2015-040 | 27.01.2015 | 01.01.2015 |
+| Art. 14, Abs. 1, b) | geändert | 2015-040 | 27.01.2015 | 01.01.2015 |
+| Art. 14, Abs. 1, d) | eingefügt | 2015-040 | 27.01.2015 | 01.01.2015 |
+| Art. 14, Abs. 1, e) | eingefügt | 2015-040 | 27.01.2015 | 01.01.2015 |
+| Art. 14, Abs. 1, f) | eingefügt | 2015-040 | 27.01.2015 | 01.01.2015 |
+| Art. 14, Abs. 2 | eingefügt | 2015-040 | 27.01.2015 | 01.01.2015 |
+| Art. 15, Abs. 2 | geändert | 2015-040 | 27.01.2015 | 01.01.2015 |
+| Art. 17, Abs. 1 | geändert | 2015-040 | 27.01.2015 | 01.01.2015 |
+| Art. 17, Abs. 1, a) | geändert | 2015-040 | 27.01.2015 | 01.01.2015 |
+| Art. 17, Abs. 1, b) | geändert | 2015-040 | 27.01.2015 | 01.01.2015 |
+| Art. 17, Abs. 1, b<sup>bis</sup>) | eingefügt | 2015-040 | 27.01.2015 | 01.01.2015 |
+| Art. 17, Abs. 1, c) | geändert | 2015-040 | 27.01.2015 | 01.01.2015 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
@@ -188,12 +234,71 @@ nGS 26–141
 | 21.06.2002 | *keine Angabe* | Ingress | geändert | 37–91 |
 | 21.06.2002 | *keine Angabe* | Art. 5 | geändert | 37–91 |
 | 21.06.2002 | *keine Angabe* | Art. 6 | Artikeltitel geändert | 37–91 |
+| 27.01.2015 | 01.01.2015 | Ingress | geändert | 2015-040 |
+| 27.01.2015 | 01.01.2015 | Art. 1, Abs. 1 | geändert | 2015-040 |
+| 27.01.2015 | 01.01.2015 | Art. 2, Abs. 1, a) | geändert | 2015-040 |
+| 27.01.2015 | 01.01.2015 | Art. 2, Abs. 1, b) | geändert | 2015-040 |
+| 27.01.2015 | 01.01.2015 | Art. 2, Abs. 1, c) | geändert | 2015-040 |
+| 27.01.2015 | 01.01.2015 | Art. 2, Abs. 1, d) | geändert | 2015-040 |
+| 27.01.2015 | 01.01.2015 | Art. 2, Abs. 1, e) | geändert | 2015-040 |
+| 27.01.2015 | 01.01.2015 | Art. 2, Abs. 1, f) | geändert | 2015-040 |
+| 27.01.2015 | 01.01.2015 | Art. 2, Abs. 1, g) | geändert | 2015-040 |
+| 27.01.2015 | 01.01.2015 | Art. 2, Abs. 1, h) | eingefügt | 2015-040 |
+| 27.01.2015 | 01.01.2015 | Art. 2, Abs. 1, i) | eingefügt | 2015-040 |
+| 27.01.2015 | 01.01.2015 | Art. 3, Abs. 1, a) | geändert | 2015-040 |
+| 27.01.2015 | 01.01.2015 | Art. 3, Abs. 1, b) | geändert | 2015-040 |
+| 27.01.2015 | 01.01.2015 | Art. 3, Abs. 2 | geändert | 2015-040 |
+| 27.01.2015 | 01.01.2015 | Art. 3, Abs. 3 | geändert | 2015-040 |
+| 27.01.2015 | 01.01.2015 | Art. 4, Abs. 2 | geändert | 2015-040 |
+| 27.01.2015 | 01.01.2015 | Art. 5 | Artikeltitel geändert | 2015-040 |
+| 27.01.2015 | 01.01.2015 | Art. 5, Abs. 1 | geändert | 2015-040 |
+| 27.01.2015 | 01.01.2015 | Art. 5, Abs. 1, a) | geändert | 2015-040 |
+| 27.01.2015 | 01.01.2015 | Art. 5, Abs. 1, b) | geändert | 2015-040 |
+| 27.01.2015 | 01.01.2015 | Art. 5, Abs. 1, b<sup>bis</sup>) | aufgehoben | 2015-040 |
+| 27.01.2015 | 01.01.2015 | Art. 5, Abs. 1, c) | aufgehoben | 2015-040 |
+| 27.01.2015 | 01.01.2015 | Art. 6 | aufgehoben | 2015-040 |
+| 27.01.2015 | 01.01.2015 | Art. 7 | aufgehoben | 2015-040 |
+| 27.01.2015 | 01.01.2015 | Art. 8 | Artikeltitel geändert | 2015-040 |
+| 27.01.2015 | 01.01.2015 | Art. 8, Abs. 1 | geändert | 2015-040 |
+| 27.01.2015 | 01.01.2015 | Art. 8, Abs. 2 | geändert | 2015-040 |
+| 27.01.2015 | 01.01.2015 | Art. 8, Abs. 3 | geändert | 2015-040 |
+| 27.01.2015 | 01.01.2015 | Art. 9, Abs. 2 | geändert | 2015-040 |
+| 27.01.2015 | 01.01.2015 | Art. 10, Abs. 2 | geändert | 2015-040 |
+| 27.01.2015 | 01.01.2015 | Art. 11, Abs. 1, a) | geändert | 2015-040 |
+| 27.01.2015 | 01.01.2015 | Art. 11, Abs. 1, b) | geändert | 2015-040 |
+| 27.01.2015 | 01.01.2015 | Art. 12, Abs. 2 | aufgehoben | 2015-040 |
+| 27.01.2015 | 01.01.2015 | Art. 13, Abs. 1, a) | geändert | 2015-040 |
+| 27.01.2015 | 01.01.2015 | Art. 13, Abs. 1, c) | geändert | 2015-040 |
+| 27.01.2015 | 01.01.2015 | Art. 13, Abs. 1, d) | aufgehoben | 2015-040 |
+| 27.01.2015 | 01.01.2015 | Art. 13, Abs. 1, e) | aufgehoben | 2015-040 |
+| 27.01.2015 | 01.01.2015 | Art. 14 | Artikeltitel geändert | 2015-040 |
+| 27.01.2015 | 01.01.2015 | Art. 14, Abs. 1 | geändert | 2015-040 |
+| 27.01.2015 | 01.01.2015 | Art. 14, Abs. 1, a) | geändert | 2015-040 |
+| 27.01.2015 | 01.01.2015 | Art. 14, Abs. 1, b) | geändert | 2015-040 |
+| 27.01.2015 | 01.01.2015 | Art. 14, Abs. 1, d) | eingefügt | 2015-040 |
+| 27.01.2015 | 01.01.2015 | Art. 14, Abs. 1, e) | eingefügt | 2015-040 |
+| 27.01.2015 | 01.01.2015 | Art. 14, Abs. 1, f) | eingefügt | 2015-040 |
+| 27.01.2015 | 01.01.2015 | Art. 14, Abs. 2 | eingefügt | 2015-040 |
+| 27.01.2015 | 01.01.2015 | Art. 15, Abs. 2 | geändert | 2015-040 |
+| 27.01.2015 | 01.01.2015 | Art. 17, Abs. 1 | geändert | 2015-040 |
+| 27.01.2015 | 01.01.2015 | Art. 17, Abs. 1, a) | geändert | 2015-040 |
+| 27.01.2015 | 01.01.2015 | Art. 17, Abs. 1, b) | geändert | 2015-040 |
+| 27.01.2015 | 01.01.2015 | Art. 17, Abs. 1, b<sup>bis</sup>) | eingefügt | 2015-040 |
+| 27.01.2015 | 01.01.2015 | Art. 17, Abs. 1, c) | geändert | 2015-040 |
 
 [^1]: ABl 1991, 149.
 [^2]: SR 451.
-[^3]: SR 910.13.
-[^4]: SR 910.14.
+[^3]: SR 910.1.
+[^4]: SR 910.13.
 [^5]: Abgekürzt GAöL. Vom Grossen Rat erlassen am 8. Mai 1991; in der Volksabstimmung angenommen worden und rechtsgültig geworden am 22. September 1991; in Vollzug ab 1. Januar 1992.
-[^6]: Art. 18c des BG über den Natur- und Heimatschutz vom 1. Juli 1966, SR 451; Art. 22 ff. der eidgV über Bewirtschaftungsbeiträge an die Landwirtschaft für erschwerte Produktionsbedingungen und ökologische Leistungen, SR 910.21 (aufgehoben).
-[^7]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^8]: sGS 125.1.
+[^6]: Art. 55 Abs. 1 Bst. a der eidgV über die Direktzahlungen an die Landwirtschaft vom 23. Oktober 2013, SR 910.13.
+[^7]: Art. 55 Abs. 1 Bst. c der eidgV über die Direktzahlungen an die Landwirtschaft vom 23. Oktober 2013, SR 910.13.
+[^8]: Art. 55 Abs. 1 Bst. e der eidgV über die Direktzahlungen an die Landwirtschaft vom 23. Oktober 2013, SR 910.13.
+[^9]: Art. 55 Abs. 1 Bst. f der eidgV über die Direktzahlungen an die Landwirtschaft vom 23. Oktober 2013, SR 910.13.
+[^10]: Art. 55 Abs. 1 Bst. l der eidgV über die Direktzahlungen an die Landwirtschaft vom 23. Oktober 2013, SR 910.13.
+[^11]: Art. 55 Abs. 1 Bst. n der eidgV über die Direktzahlungen an die Landwirtschaft vom 23. Oktober 2013, SR 910.13.
+[^12]: SR 91.
+[^13]: SR 91, insbesondere Art. 170 des Bundesgesetzes über die Landwirtschaft vom 29. April 1998, SR 910.1, und Art. 103 ff. der eidgenössischen Verordnung über die Direktzahlungen an die Landwirtschaft vom 23. Oktober 2013, SR 910.13.
+[^14]: sGS 951.1.
+[^15]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^16]: sGS 125.1.
