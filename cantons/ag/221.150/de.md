@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "221.150"
 title: "Dekret über die Verfahrenskosten"
 lang: "de"
-version: "2013-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/221.150/versions/1603/show_as_json"
+version: "2015-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/221.150/versions/2052/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1142"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Dekret<br>über die Verfahrenskosten
 
 (Verfahrenskostendekret, VKD)
 
-Vom 24.11.1987 (Stand 01.01.2013)
+Vom 24.11.1987 (Stand 01.01.2015)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -150,9 +150,11 @@ beschliesst:
 
 ### 2.1.2. Strafsachen
 
-###### § 15 \* 1. Strafbefehlsverfahren
+###### § 15 \* 1. Strafbefehlsverfahren und Anklagen \*
 
-<sup>1</sup> Die Gebühr für das Strafbefehlsverfahren einschliesslich des Vorverfahrens beträgt Fr. 39.– bis Fr. 1'560.–.
+<sup>1</sup> Die Gebühr für das Strafbefehlsverfahren einschliesslich des Vorverfahrens beträgt inklusive der Kanzleiaufwendungen Fr. 200.– bis Fr. 10'000.–. \*
+
+<sup>1<sup>bis</sup></sup> Die Gebühr für Anklagen einschliesslich des Vorverfahrens und inklusive der Kanzleiaufwendungen beträgt Fr. 300.– bis Fr. 15'000.–. \*
 
 <sup>2</sup> Für die Tatbestandsaufnahme durch die Kantonspolizei bei Strassenverkehrsunfällen werden dabei pauschal berechnet:
 
@@ -164,7 +166,7 @@ beschliesst:
   -  in der Nacht (Einsatzbeginn ab 20.00 Uhr): Fr. 520.–
 - c) für den Beizug der Unfallgruppe zusätzlich Fr. 520.–
 
-<sup>3</sup> Im Jugendstrafverfahren beträgt die Gebühr Fr. 26.– bis Fr. 104.–.
+<sup>3</sup> Im Jugendstrafverfahren beträgt die Gebühr inklusive der Kanzleiaufwendungen Fr. 30.– bis Fr. 150.–. \*
 
 ###### § 16 \* 2. Verfahren vor Zwangsmassnahmengericht \*
 
@@ -172,7 +174,7 @@ beschliesst:
 
 ###### § 17 \* 3. Verfahren vor Bezirksgericht \*
 
-<sup>1</sup> Die Gerichtsgebühr für das Strafverfahren vor dem Einzelgericht oder vor dem Bezirksgericht einschliesslich des Vorverfahrens beträgt Fr. 150.– bis Fr. 6'500.–. \*
+<sup>1</sup> Die Gerichtsgebühr für das Strafverfahren vor dem Einzelgericht oder vor dem Bezirksgericht beträgt Fr. 150.– bis Fr. 6'500.–. \*
 
 <sup>2</sup> Für die Tatbestandsaufnahme durch die Kantonspolizei bei Strassenverkehrsunfällen werden dabei pauschal berechnet:
 
@@ -184,7 +186,7 @@ beschliesst:
   -  in der Nacht (Einsatzbeginn ab 20.00 Uhr): Fr. 520.–
 - c) für den Beizug der Unfallgruppe zusätzlich Fr. 520.–
 
-<sup>3</sup> Im Jugendstrafverfahren vor dem Jugendgericht beträgt die Gebühr Fr. 39.– bis Fr. 390.–.
+<sup>3</sup> Im Jugendstrafverfahren beträgt die Gebühr Fr. 40.– bis Fr. 400.–. \*
 
 ###### § 18 \* 4. Verfahren vor Obergericht
 
@@ -276,11 +278,13 @@ beschliesst:
 
 ###### § 31 …
 
-# 4. Kosten der eingestellten Strafuntersuchung
+# 4. Kosten bei Einstellungs- und Nichtanhandnahmeverfügungen \*
 
 ###### § 32 \* Gebühr für das Vorverfahren
 
-<sup>1</sup> Hat der Beschuldigte oder der Anzeiger die Kosten einer eingestellten Strafuntersuchung zu tragen, kann der Staatsanwalt bzw. der Jugendanwalt für die Durchführung des Verfahrens eine Gebühr von Fr. 26.– bis Fr. 390.– bzw. eine solche von Fr. 13.– bis Fr. 65.– verlangen und für die Einstellungsverfügung eine Kanzleigebühr gemäss § 25 erheben.
+<sup>1</sup> Kostenpflichtigen Beschuldigten, Privatklägern oder antragstellenden Personen kann die Staatsanwaltschaft mit dem Erlass einer Einstellungs- oder Nichtanhandnahmeverfügung eine Gebühr von Fr. 200.– bis Fr. 10'000.– inklusive der Kanzleiaufwendungen auferlegen. \*
+
+<sup>2</sup> Im Jugendstrafverfahren beträgt die Gebühr inklusive der Kanzleiaufwendungen Fr. 30.– bis Fr. 150.–. \*
 
 # 5. Schlussbestimmungen
 
@@ -369,6 +373,15 @@ Bd. 12 S. 473
 | 06.12.2011 | 01.01.2013 | § 22 Abs. 1, lit. e) | geändert | 2012/6-04 |
 | 06.12.2011 | 01.01.2013 | § 22 Abs. 2 | geändert | 2012/6-04 |
 | 06.12.2011 | 01.01.2013 | § 24 Abs. 1 | geändert | 2012/6-04 |
+| 25.11.2014 | 01.01.2015 | § 15 | Titel geändert | 2014/6-20 |
+| 25.11.2014 | 01.01.2015 | § 15 Abs. 1 | geändert | 2014/6-20 |
+| 25.11.2014 | 01.01.2015 | § 15 Abs. 1<sup>bis</sup> | eingefügt | 2014/6-20 |
+| 25.11.2014 | 01.01.2015 | § 15 Abs. 3 | geändert | 2014/6-20 |
+| 25.11.2014 | 01.01.2015 | § 17 Abs. 1 | geändert | 2014/6-20 |
+| 25.11.2014 | 01.01.2015 | § 17 Abs. 3 | geändert | 2014/6-20 |
+| 25.11.2014 | 01.01.2015 | Titel 4. | geändert | 2014/6-20 |
+| 25.11.2014 | 01.01.2015 | § 32 Abs. 1 | geändert | 2014/6-20 |
+| 25.11.2014 | 01.01.2015 | § 32 Abs. 2 | eingefügt | 2014/6-20 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -398,6 +411,10 @@ Bd. 12 S. 473
 | § 14 Abs. 2, lit. d) | 06.12.2011 | 01.01.2013 | eingefügt | 2012/6-04 |
 | § 14 Abs. 3 | 06.12.2011 | 01.01.2013 | eingefügt | 2012/6-04 |
 | § 15 | 20.11.2002 | 01.01.2003 | totalrevidiert | 2002 S. 442 |
+| § 15 | 25.11.2014 | 01.01.2015 | Titel geändert | 2014/6-20 |
+| § 15 Abs. 1 | 25.11.2014 | 01.01.2015 | geändert | 2014/6-20 |
+| § 15 Abs. 1<sup>bis</sup> | 25.11.2014 | 01.01.2015 | eingefügt | 2014/6-20 |
+| § 15 Abs. 3 | 25.11.2014 | 01.01.2015 | geändert | 2014/6-20 |
 | § 16 | 20.11.2002 | 01.01.2003 | totalrevidiert | 2002 S. 442 |
 | § 16 | 16.03.2010 | 01.01.2011 | Titel geändert | 2010/5-08 |
 | § 16 Abs. 1 | 16.03.2010 | 01.01.2011 | geändert | 2010/5-08 |
@@ -405,6 +422,8 @@ Bd. 12 S. 473
 | § 17 | 16.03.2010 | 01.01.2011 | Titel geändert | 2010/5-08 |
 | § 17 | 06.12.2011 | 01.01.2013 | Titel geändert | 2012/6-04 |
 | § 17 Abs. 1 | 16.03.2010 | 01.01.2011 | geändert | 2010/5-08 |
+| § 17 Abs. 1 | 25.11.2014 | 01.01.2015 | geändert | 2014/6-20 |
+| § 17 Abs. 3 | 25.11.2014 | 01.01.2015 | geändert | 2014/6-20 |
 | § 18 | 20.11.2002 | 01.01.2003 | totalrevidiert | 2002 S. 442 |
 | § 18 Abs. 2 | 16.03.2010 | 01.01.2011 | aufgehoben | 2010/5-08 |
 | § 19 | 20.11.2002 | 01.01.2003 | totalrevidiert | 2002 S. 442 |
@@ -422,7 +441,10 @@ Bd. 12 S. 473
 | § 24 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-04 |
 | § 29 Abs. 1, lit. a) | 20.11.2002 | 01.01.2003 | geändert | 2002 S. 442 |
 | § 29 Abs. 1, lit. b) | 20.11.2002 | 01.01.2003 | geändert | 2002 S. 442 |
+| Titel 4. | 25.11.2014 | 01.01.2015 | geändert | 2014/6-20 |
 | § 32 | 20.11.2002 | 01.01.2003 | totalrevidiert | 2002 S. 442 |
+| § 32 Abs. 1 | 25.11.2014 | 01.01.2015 | geändert | 2014/6-20 |
+| § 32 Abs. 2 | 25.11.2014 | 01.01.2015 | eingefügt | 2014/6-20 |
 
 [^1]: SR 272
 [^2]: SR 312.0
