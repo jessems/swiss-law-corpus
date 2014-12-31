@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "351.0"
 title: "Loi sur l’exécution des peines privatives de liberté et des mesures pour les personnes adultes"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/63304/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/63305/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12064"
 format: "pdf"
 ---
@@ -15,15 +15,16 @@ janvier
 2010
 
 Loi
-sur l’exécution des peines privatives de liberté
-et des mesures pour les personnes adultes (LPMPA)
+sur l’exécution des peines privatives de liberté et des
+mesures pour les personnes adultes (LPMPA)
 
 Etat au
-1er janvier 2013
+er
+1 janvier 2015
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu le code pénal (CP), du 21 décembre 19371);
-vu le code de procédure pénale suisse (CPP), du 5 octobre 2007 2);
+vu le code de procédure pénale suisse (CPP), du 5 octobre 20072);
 sur la proposition du Conseil d'Etat, du 31 août 2009,
 décrète:
 
@@ -1613,21 +1614,15 @@ condamné aux frais d’exécution au sens de l’article 380 CP.
 
 Les frais d’exécution sont compensables avec la rémunération de la personne
 détenue.
-Prise en charge
-par la commune
 
 20
 
-Art. 99 Sous réserve de dispositions contraires d’un concordat, le paiement
-des frais d’internement, de traitement ou d’hospitalisation des irresponsables
-
 351.0
-ou des délinquants à responsabilité restreinte, d’exécution de mesures de
-sûreté, des mesures curatives ou éducatives prononcées contre les enfants et
-des adolescents, incombe à la commune chargée de l’assistance, lorsque ni
-eux-mêmes, ni le conjoint ou le partenaire enregistré au sens de la loi fédérale
-sur le partenariat, ni les autres personnes débitrices de la dette alimentaire, ne
-sont en mesure de les supporter, en tout ou en partie.
+Modalités de
+paiement
+
+Art. 996) Le Conseil d'Etat arrête les modalités de paiement des frais liés à
+l'exécution des peines et des mesures.
 
 CHAPITRE 12
 Procédure
@@ -1699,6 +1694,12 @@ Le recours disciplinaire n’a pas d’effet suspensif.
 
 Au surplus, la LPJA est applicable.
 
+6)
+
+er
+
+Teneur selon L du 18 février 2014 (FO 2014 N° 11) avec effet au 1 janvier 2015
+
 21
 
 351.0
@@ -1715,13 +1716,13 @@ CHAPITRE 13
 Disposition finale
 Abrogation du droit Art. 106 La loi sur l’exécution des peines privatives de liberté et des mesures
 en vigueur
-pour les personnes adultes (LPMA)6), du 3 octobre 2007, est abrogée.
+pour les personnes adultes (LPMA)7), du 3 octobre 2007, est abrogée.
 
-Entrée en vigueur: 1er janvier 20117).
+Entrée en vigueur: 1er janvier 20118).
 Loi promulguée par le Conseil d'Etat le 21 mai 2010.
 
-6)
 7)
+8)
 
 22
 
