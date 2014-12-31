@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 2 05"
 title: "Loi sur les eaux"
 lang: "fr"
-version: "2014-02-15"
-source: "https://www.lexfind.ch/tolv/178005/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/178006/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31663"
 format: "pdf"
 ---
@@ -142,7 +142,7 @@ surfaces inconstructibles annexée à la présente loi (s'il existe un projet de
 modifications ultérieures sont établies selon la procédure prévue par la loi générale sur les zones de développement, du 29 juin 1957.
 2 Au cas où l'espace minimal défini pour un cours d'eau est supérieur aux distances mentionnées à l'alinéa précédent, un plan de zone à protéger ou un plan de site fixant notamment
 la surface inconstructible d'un cours d'eau peut être établi selon la procédure prévue par la loi d'application de la loi fédérale sur l'aménagement du territoire, du 4 juin 1987.
-3 Dans le cadre de projets de constructions, le département de l’aménagement, du logement et de l’énergie (35) peut accorder des dérogations, pour autant que celles-ci ne portent
+3 Dans le cadre de projets de constructions, le département de l’aménagement, du logement et de l’énergie (36) peut accorder des dérogations, pour autant que celles-ci ne portent
 atteinte aux fonctions écologiques du cours d'eau et de ses rives ou à la sécurité de personnes et des biens pour :
 a) des constructions ou installations d'intérêt général dont l'emplacement est imposé par leur destination;
 b) des constructions ou installations en relation avec le cours d'eau;
@@ -150,7 +150,7 @@ c) la construction de piscines au bord du lac, pour autant que celles-ci ne dép
 4 Ces dérogations doivent être approuvées par le département (33) et faire l'objet d'une consultation de la commune et de la commission des monuments, de la nature et des sites (33).
 5 Ces dérogations peuvent être assorties de charges ou conditions.
 6 Les constructions et installations existantes dûment autorisées, qui peuvent être utilisées conformément à leur destination mais qui ne sont pas conformes à l'affectation de la zone,
-bénéficient en principe de la garantie de la situation acquise. Le département de l’aménagement, du logement et de l’énergie (35) peut autoriser la rénovation de telles constructions et
+bénéficient en principe de la garantie de la situation acquise. Le département de l’aménagement, du logement et de l’énergie (36) peut autoriser la rénovation de telles constructions et
 installations, leur transformation partielle, leur agrandissement mesuré ou leur reconstruction.
 7 Les surfaces inconstructibles prévues par les plans d'affectation du sol visés aux alinéas 1 et 2 entrent dans le calcul de l'indice d'utilisation du sol pour autant qu'elles se superposent
 à des zones à bâtir adoptées conformément aux buts, principes et procédures prévues par la loi fédérale sur l'aménagement du territoire, du 22 juin 1979, ou à des secteurs déjà
@@ -292,7 +292,7 @@ L’extraction de matériaux du lit des cours d’eau au moyen d’installations
 fonctions des cours d'eau et à la sécurité des biens et des personnes.
 
 Titre IV(21) Renaturation des cours d’eau et des rives
-§ 1 Programme(21)
+Chapitre I(35) Programme
 Art. 43(21) But
 1 Le but de la renaturation est de protéger et de reconstituer les cours d’eau et leur paysage en favorisant la biodiversité de ces éléments dans la perspective du développement
 durable.
@@ -319,23 +319,23 @@ Art. 45(21) Déclaration d’utilité publique
 1 L’aliénation d’emprises et de droits nécessaires à l’exécution des travaux de renaturation approuvés par le Grand Conseil peut être déclarée d’utilité publique au sens de l’article 3,
 alinéa 1, lettre a, de la loi sur l’expropriation pour cause d’utilité publique, du 10 juin 1933 (32). En conséquence, toute acquisition ou toute fixation d’indemnité qui n’a pas lieu de gré à
 gré est soumise aux dispositions relatives à l’expropriation pour cause d’utilité publique.
-2 Les propriétaires des terrains bordant les cours d’eau doivent permettre l’accès aux rives aux services de l’Etat chargés de l’application des articles 109 et 110 et aux personnes
-affectées aux interventions décidées par ces services.
+2 Les propriétaires des terrains bordant les cours d’eau doivent permettre l’accès aux rives aux services de l’Etat chargés de l’application des articles 43 et 44 et aux personnes
+affectées aux interventions décidées par ces services.(35)
 
-§ 2 Financement (fonds cantonal de renaturation) (21)
+Chapitre II(35) Financement (fonds cantonal de renaturation)
 Art. 46(34) Principe
-1 Le programme de renaturation tel que prévu à l'article 109 est à la charge de l'Etat. Il est financé en application des procédures budgétaires ordinaires prévues par la loi sur la
-gestion administrative et financière de l'Etat, du 4 octobre 2013, selon une priorité définie par le Conseil d'Etat, et par le fonds cantonal de renaturation.
+1 Le programme de renaturation tel que prévu à l’article 43 est à la charge de l’Etat. Il est financé par le budget des grands travaux (loi sur la gestion administrative et financière de
+l’Etat de Genève, du 7 octobre 1993), selon une priorité définie par le Conseil d’Etat, et par un financement spécial dénommé fonds cantonal de renaturation. (35)
 2 Le montant annuel alloué à cette fin est d’au moins 10 millions de francs.
 Art. 47(21) Fonds cantonal de renaturation
 Le fonds cantonal contribue au financement du programme de renaturation; notamment il assure les coûts des avant-projets des travaux d’utilité publique, des travaux d’entretien, ainsi
 que celui de l’assistance à maîtrise d’œuvre, au moyen :
 a) des attributions budgétaires annuelles de l'Etat; (34)
 b) des subventions fédérales allouées sur la base de conventions-programmes; (26)
-c) des redevances perçues en vertu de l’article 32, alinéa 5, de la présente loi;
+c) des redevances perçues en vertu de l’article 33, alinéa 4, de la présente loi; (35)
 d) des contributions éventuelles issues d’action de partenariat avec des communes et autres collectivités publiques;
-e) des contributions éventuelles issues d’action de partenariat avec le privé, des dons et des legs.
 
+e) des contributions éventuelles issues d’action de partenariat avec le privé, des dons et des legs.
 Art. 48(34)
 [Art. 49, 50, 51, 52] (21)
 
@@ -394,17 +394,17 @@ Conseil d’Etat.
 l'exploitant, la planification opérationnelle, la réalisation, l’adaptation, l’exploitation et l’entretien du réseau primaire.(25)
 Art. 58(19) Réseau secondaire
 1 Le réseau secondaire comprend toutes les autres installations publiques des systèmes d’assainissement déclarées d’intérêt local.
-2 Le réseau secondaire est propriété des communes qui sont chargées de sa planification, de sa réalisation, de son adaptation, de son exploitation et de son entretien, sous la
-surveillance du département(33).
+2 Le réseau secondaire est propriété des communes qui le louent au fonds intercommunal d’assainissement défini au chapitre IV du titre V, ce dernier étant chargé de sa gestion, sous
+la surveillance de l’Etat.(35)
 3 Les collecteurs du réseau secondaire se trouvant sous les voies publiques cantonales sont, en règle générale, exécutés sous la coordination du département (33), en accord avec la
 commune intéressée.
 Art. 59(19) Cadastration des installations
 1 Les communes réalisent et tiennent à jour le cadastre des installations d’évacuation et de traitement des eaux situées sur leur territoire.
 2 Le cadastre comprend au minimum les installations cantonales, communales et collectives privées d’intérêt local.
 3 Le département (33) édicte les directives pour la réalisation du cadastre.
-Art. 60(19) Délégation de la gestion du réseau secondaire
-1 Les communes peuvent déléguer, par contrat, à l’exploitant du réseau primaire, tout ou partie des tâches de planification, de réalisation, d’exploitation et d’entretien de leur réseau
-secondaire. (20)
+Art. 60(19) Gestion du réseau secondaire (35)
+1 Le fonds intercommunal d’assainissement peut déléguer à l’exploitant du réseau primaire, par contrat, tout ou partie des tâches de planification, de réalisation et d’entretien du réseau
+secondaire, pour autant que la commune concernée donne son accord. (35)
 2 Les conditions de reprise des installations du réseau secondaire sont fixées de cas en cas et approuvées par le Conseil d’Etat; elles tiennent compte, entre autres, de la valeur
 actuelle des réseaux et des équipements, du degré de réalisation des installations publiques, ainsi que de l’état du réseau et des coûts d’exploitation et de réhabilitation prévisibles.
 Art. 61(19) Intervention du Conseil d’Etat
@@ -414,19 +414,58 @@ Art. 62(19) Déclaration d’utilité publique
 1 L’aliénation des droits et immeubles nécessaires à l’établissement des réseaux d’assainissement et des installations de traitement des eaux prévus aux plans régionaux et généraux
 d’évacuation des eaux, approuvés par le Conseil d’Etat, est déclarée d’utilité publique, au sens de l’article 3, alinéa 1, lettre b, de la loi sur l’expropriation pour cause d’utilité publique, du
 10 juin 1933.
-2 En conséquence, toute acquisition de terrains, constitution de servitude ou fixation d’indemnité qui n’a pas lieu de gré à gré est soumise aux dispositions relatives à l’expropriation
 
+2 En conséquence, toute acquisition de terrains, constitution de servitude ou fixation d’indemnité qui n’a pas lieu de gré à gré est soumise aux dispositions relatives à l’expropriation
 pour cause d’utilité publique.
 Art. 63(19) Entretien des réseaux d’assainissement sur terrains privés
 Les propriétaires sont tenus de tolérer les travaux d’entretien et de réparation pour les réseaux publics d’assainissement sis sur leurs terrains. Demeure réservée la réparation des
 dommages causés par ces travaux.
 
+Chapitre IIA(35) Réseau primaire
+Art. 63A(35) But
+1 L’exploitation du réseau primaire a pour but l’évacuation et le traitement des eaux polluées ainsi que la valorisation dudit traitement, des installations et du savoir-faire du personnel
+affecté à ces tâches.
+2 L’exploitation du réseau primaire remplit des tâches relevant d’un service public et exécutées dans le respect :
+a) de l’article 160D de la constitution de la République et canton de Genève, du 24 mai 1847; (25)
+b) de la loi d’application de la loi fédérale sur la protection de l’environnement, du 2 octobre 1997;
+c) de la législation applicable en matière de protection de l’eau;
+d) d’une gestion intégrée de l’environnement, conformément aux plans régionaux et généraux d’évacuation des eaux.
+3 L’évacuation et le traitement des eaux provenant de l’extérieur du canton ou exportées hors du canton sont soumis à l’approbation du Conseil d’Etat qui en fixe les conditions.
+Art. 63B(35) Autorisation d’exploiter
+1 L’Etat fixe les conditions d’exploitation du réseau primaire, plus particulièrement :
+a) les objectifs de rejets du réseau primaire;
+b) les objectifs d’entretien du réseau primaire;
+c) les objectifs de valorisation de l’énergie;
+d) les modalités d’exploitation du réseau primaire;
+e) les objectifs en matière de gestion et de comptabilité environnementales;
+f) la publicité des informations relatives à la gestion et à l’exploitation du réseau primaire.
+2 Les conditions d’exploitation peuvent être modifiées lorsque les données de base se sont sensiblement modifiées, lorsque des besoins nouveaux apparaissent ou lorsque les
+dispositions légales sont modifiées.
+3 En cas de gestion défaillante du réseau primaire, le Conseil d’Etat peut prendre en tout temps, moyennant une mise en demeure préalable, les mesures adaptées en lieu et place de
+l’exploitant.
+Art. 63C(35) Exploitation
+1 L’autorisation d’exploiter est délivrée aux Services industriels, qui exploitent le réseau primaire sous leur responsabilité et dans le cadre de leur organisation. Ils ne peuvent pas
+déléguer à des tiers les tâches qui leur sont confiées sous réserve des autorisations délivrées à des tiers. Les compétences communales en matière de réseau secondaire sont
+réservées.
+2 Le personnel affecté à l’exploitation et à l’entretien du réseau primaire ainsi que le chef d’exploitation forment une entité dans l’organisation des Services industriels.
+3 Les Services industriels tiennent une comptabilité séparée des frais d’exploitation et d’investissement du réseau primaire comportant notamment les recettes, les coûts afférents aux
+différentes prestations et les amortissements. Cette comptabilité séparée est intégrée aux comptes généraux des Services industriels.
+4 Les Services industriels soumettent chaque année au Conseil d’Etat un rapport d’exploitation du réseau primaire comprenant un bilan environnemental, lequel est inclus dans le
+rapport de gestion des Services industriels. Les comptes annuels d’exploitation du réseau primaire ainsi que le rapport d’exploitation sont communiqués pour information à la
+commission interne du personnel instituée à l’alinéa 6 ci-après.
+5 L’exploitation du réseau primaire et son bon fonctionnement sont soumis au contrôle du département (33).
+6 Il est institué une commission interne du personnel affecté au réseau primaire ayant notamment pour tâche d’examiner les questions relevant de son exploitation, qui comprend 7
+représentants du personnel concerné élus tous les 4 ans au scrutin proportionnel. Si elle procède à l’examen d’une installation du réseau primaire, elle en avise préalablement le chef
+d’exploitation. La commission se réunit en fonction des besoins ou sur demande des représentants du personnel, mais au moins 10 fois par an. Elle adresse au chef d’exploitation, le
+cas échéant à d’autres autorités, tout rapport qu’elle estime utile sur le fonctionnement du réseau primaire. La commission rencontre régulièrement le chef d’exploitation. Elle nomme
+son président et adopte son règlement interne.
+
 Chapitre III(19) Installations privées et obligations des particuliers
-Art. 64(19) Eaux pluviales
+Art. 64(19) Gestion des eaux pluviales (35)
 1 Le département (33) peut imposer aux particuliers des mesures contraignantes de gestion des eaux pluviales à la parcelle (infiltration, rétention, etc.) lorsque les circonstances
 l’exigent. Les zones concernées et la nature des mesures figurent au plan général d’évacuation des eaux.
-2 Le financement des installations de gestion des eaux à la parcelle est à la charge des propriétaires. Toutefois, le Conseil d’Etat peut encourager, par des abattements de la taxe
-d’écoulement, la réalisation d’installations de gestion des eaux à la parcelle respectueuses du cycle de l’eau et valorisant les eaux pluviales.
+2 Le financement des installations de gestion des eaux à la parcelle est à la charge des propriétaires. Toutefois, afin d’encourager la réalisation d’installations de gestion des eaux à la
+parcelle respectueuses du cycle de l’eau et valorisant les eaux pluviales, des abattements de la taxe de raccordement sont possibles conformément à l’article 92.(35)
 3 Le département (33) fixe les conditions techniques et délivre les autorisations pour l’infiltration des eaux dans le sol et les mesures de gestion des eaux à la parcelle.
 Art. 65(19) Obligation de raccordement
 1 Les propriétaires sont tenus de raccorder les canalisations d’eaux à évacuer de leur immeuble au réseau public d’assainissement.
@@ -456,6 +495,7 @@ Art. 70(19) Mise hors service
 Au fur et à mesure de la construction d’installations publiques d’évacuation et de traitement des eaux, les propriétaires peuvent être tenus de mettre leurs installations privées hors
 service.
 Art. 71(19) Installations individuelles d’assainissement
+
 1 Le département (33) fixe, par voie réglementaire, les conditions que doivent respecter les installations individuelles d’assainissement.
 2 Le département (33) peut fixer des conditions particulières.
 Art. 72(19) Installations collectives privées d’assainissement
@@ -474,9 +514,8 @@ Art. 75(19) Installations agricoles
 1 Le département (33) fixe, par voie réglementaire, les conditions générales que doivent respecter les installations des exploitations agricoles telles que silos, étables et fosses à purin.
 2 Le département (33) peut fixer des conditions particulières.
 3 Les conditions fixées par le département (33) ne peuvent aller sans compensation au-delà de ce que prévoit la loi fédérale.
-Art. 76(19) Installations de stockage d’hydrocarbures
-1 Le département (33) édicte, par voie réglementaire, les prescriptions techniques générales et prend les mesures nécessaires pour qu’aucune pollution des eaux ne puisse résulter de
-la présence de réservoirs, d’entrepôts et de conduites d’hydrocarbures.
+Art. 76 Installations d’entreposage de liquides pouvant polluer les eaux (35)
+1 L’Etat veille au respect de prescriptions techniques générales en matière d’installations d’entreposage de liquides pouvant polluer les eaux. (35)
 2 Le département (33) peut fixer des conditions particulières.
 Art. 77(19) Entretien et contrôle des installations
 1 Les installations privées doivent être maintenues par leurs propriétaires en parfait état d’entretien et de fonctionnement.
@@ -486,109 +525,185 @@ Les propriétaires des installations privées sont responsables vis-à-vis des p
 l’inobservation des prescriptions légales et réglementaires.
 [Art. 79, 80, 81, 82, 83] (19)
 
-Chapitre IV(19) Financement
-§ 1 Financement (Fonds cantonal d’assainissement des eaux) (15)
+Chapitre IV(35) Financement de l’assainissement
+Section 1(35) Généralités
+Art. 84(35) Principes
+1 La réalisation, l’extension, la transformation, l’entretien et l’exploitation du réseau primaire, tel que défini à l’article 57, sont à la charge des Services industriels de Genève. Le
+financement est assuré par la taxe annuelle d’épuration.
+2 La réalisation, l’extension, la transformation, l’entretien et l’exploitation du réseau secondaire, tel que défini à l’article 58, sont à la charge des communes. Le financement est assuré
+par la taxe unique de raccordement et la taxe annuelle d’utilisation versées au fonds intercommunal d’assainissement.
+Art. 85(35) Catégories de taxes
+1 Les propriétaires d’immeubles sont tenus de participer au financement du réseau primaire par le paiement d’une taxe annuelle d’épuration.
+2 Les propriétaires d’immeubles sont tenus de participer au financement du réseau secondaire par le paiement :
+a) d’une taxe unique de raccordement;
+b) d’une taxe annuelle d’utilisation du réseau.
+3 Toute personne qui déverse des eaux polluées dans le réseau public d’assainissement est soumise à la taxe d’épuration et à la taxe d’utilisation du réseau même si son immeuble
+n’est pas raccordé au réseau de distribution d’eau potable.
+4 Les voiries publiques sont soumises à la taxe de raccordement ainsi qu’à la taxe annuelle d’utilisation.
+5 Les montants des taxes sont fixés de façon à respecter les principes de causalité, d’équivalence et de couverture des coûts. Ils font l’objet d’une adaptation tous les 5 ans en fonction
+notamment de l’évolution des coûts à couvrir, de l’indice des prix de la construction, du taux d’inflation, du taux d’intérêt et de la consommation d’eau potable. Tous les montants des
+taxes s’entendent hors TVA qui est facturée en sus.
+6 L’adaptation du montant des taxes figurant de façon détaillée dans le règlement d’application doit être approuvée par le Conseil d’Etat.
+Art. 85A(35) Abattements
+1 Les entreprises artisanales ou industrielles, pour autant que la taxe d’épuration ne puisse pas être majorée au sens de l’article 88, alinéa 3, peuvent demander un abattement des
+taxes annuelles (taxe d’épuration et taxe d’utilisation du réseau secondaire) si celles-ci constituent une charge financière disproportionnée dans le coût du produit fini ou dans la plusvalue apportée au produit.
+2 Les demandes d’abattement sont adressées au département qui statue.
 
-Art. 84(25) Principe
-1 L'établissement, la transformation, l'entretien et l'exploitation du réseau primaire tels que définis à l'article 57, sont à la charge des Services industriels. Le financement est assuré par
-des taxes annuelles d'épuration, perçues auprès des propriétaires d'immeubles.
-2 L'établissement, la transformation, l'entretien et l'extension du réseau secondaire tels que définis à l'article 58, sont financés par les communes qui, à ce titre, bénéficient de la
-contribution que constitue le produit des taxes d'écoulement. Les communes peuvent également recevoir une subvention de l'Etat selon le taux fixé par le Conseil d'Etat en fonction de
-la capacité financière des communes.
-[Art. 85, 86, 87] (25)
-Art. 88(15) Financement du réseau secondaire des communes
-Les communes assurent le financement de l’établissement, la transformation, l’entretien, l’extension et l’exploitation de leur réseau secondaire au moyen :
-a) des crédits budgétaires ou extraordinaires votés par leur conseil municipal;
-b) des taxes d’écoulement;
-c) de la participation d’autres communes évacuant leurs eaux dans le réseau concerné;
-d) des subventions éventuelles de l'Etat; (25)
-e) des subventions éventuelles de la Confédération.
+Section 2(35) Financement du réseau primaire
+Art. 86(35) Taxe annuelle d’épuration
+1 La taxe annuelle d’épuration des eaux est calculée de manière à couvrir notamment :
+a) les coûts de fonctionnement afférents à la réalisation, l’extension, la transformation, l’entretien et l’exploitation du réseau primaire;
+b) les intérêts;
+c) les amortissements;
+d) la constitution de fonds propres visant à ramener et à contenir la dette structurelle du réseau primaire à moins de 80% de la valeur de ses actifs;
+e) les redevances et taxes liées aux activités du réseau primaire;
+f) les frais de l’Etat pour la planification et le suivi des travaux de l’ensemble des systèmes d’assainissement publics et privés.
+2 Elle est fixée en fonction de la consommation d’eau potable fournie au m 3 par les services et entreprises de distribution d’eau.
+Art. 87(35) Perception de la taxe d’épuration
+1 La taxe annuelle d’épuration est exigible pour toute construction nouvelle ou existante dès qu’elle est raccordée au réseau public d’évacuation des eaux.
+2 Elle est perçue, en même temps que leurs propres factures, par les services et entreprises de distribution d’eau.
+Art. 88(35) Calcul de la taxe d’épuration
+1 La taxe annuelle d’épuration est calculée par tranches de consommation d’eau, dont le montant de base de la première tranche est fixe. Les montants maximums figurent dans le
+tableau suivant :
+Consommation d’eau potable Taxe annuelle Prix au m3 supplémentaire
+[F/an]
+[m3 /an]
+[F/m3 ]
 
-§ 2 Contributions des particuliers (15)
-Art. 89(15) Taxes à la charge des particuliers
-Les propriétaires d’immeubles sont tenus de participer au financement des installations d’évacuation et d’épuration des eaux usées par le paiement :
-a) d’une taxe annuelle d’épuration;
-b) d’une taxe d’écoulement.
-Art. 90(15) Taxe annuelle d’épuration
-1 La taxe annuelle d’épuration est proportionnelle à la consommation de l’eau fournie par les services et entreprises de distribution d’eau; elle est calculée en fonction des charges
-d’exploitation et d’investissement du réseau primaire et varie entre 0,38 F et 2 F par m3 de la consommation d’eau fournie par les services de distribution d’eau. Le montant de la taxe
-est fixé par le règlement d’application. Pour les entreprises artisanales et industrielles, la taxe est fixée en fonction de la quantité, de la nature et du degré de pollution des eaux
-résiduaires. Si, pour ces entreprises, la taxe annuelle d’épuration constitue une charge financière disproportionnée, un abattement peut être accordé sur demande dûment motivée
-adressée au département (33).
-2 La taxe annuelle d’épuration est perçue chaque année, en même temps que leurs propres factures, par les services et entreprises de distribution d’eau. Le règlement d’application fixe
-les modalités de cette perception.
-Art. 91(15) Taxe d’écoulement
-1 La taxe d’écoulement est exigible pour toute nouvelle construction ou pour toute construction existante lors de son raccordement à l’égout public. Elle est calculée en fonction de
-l’affectation des bâtiments ou de la nature de leurs activités.
-2 Pour les bâtiments affectés à l’habitation, la taxe varie entre 12 F et 50 F le m 2 de plancher, selon l’importance de la surface brute d’habitation.
-3 Pour les autres bâtiments sans eaux résiduaires industrielles et selon la nature de ceux-ci, elle varie entre 10 F et 150 F le m 2 de plancher ou entre 280 F et 600 F par lit ou encore
-entre 40 F et 300 F par personne ou équivalent/habitant.
-4 Pour les eaux résiduaires industrielles, la taxe d’écoulement est calculée en fonction des débits à raison de :
-a) 14 000 à 20 000 F par m3 /h pour les débits de 0 à 5 m 3 /h;
-b) 10 000 à 16 000 F par m3 /h pour les débits de 5,1 à 50 m 3 /h;
-c) 6 000 à 10 000 F par m 3 /h pour les débits de plus de 50 m 3 /h.
-5 Pour les élevages industriels équipés d’une station de prétraitement des eaux usées, la taxe varie entre 300 F et 600 F par unité de gros bétail. Le nombre d’unités de gros bétail est
-déterminé conformément aux dispositions du règlement sur les eaux résiduaires d’origine agricole, du 7 décembre 1973.
-6 Pour les constructions ne comportant pas d’eaux usées, la taxe d’écoulement est calculée conformément à l’alinéa 2, en fonction de la surface de plancher construite.
-7 En cas de changement des conditions ayant prévalu au moment du calcul de la taxe, une taxe complémentaire est perçue à l’augmentation de la surface brute d’habitation, de
-plancher, et pour les eaux résiduaires industrielles en fonction de leur quantité, laquelle est calculée conformément aux alinéas 2 à 6 ci-dessus.
-8 Le règlement d’application fixe le détail de la taxe dans le cadre des montants prévus dans le présent article.
-9 Les taxes d’écoulement sont perçues par le département (33) lors de la délivrance des autorisations de construire ou à l’occasion du raccordement d’un bâtiment existant à l’égout
-public. Elles sont créditées à un compte spécial ouvert au nom de chaque commune.
+0 à 100
 
-§ 3 Subventions fédérales (15)
-Art. 92(15) Autorité compétente
-Le Conseil d’Etat est l’autorité compétente pour présenter à la Confédération les demandes d’aide et de subventions prévues par la législation fédérale sur la protection des eaux contre
-la pollution.
+268
 
-Chapitre V(20) Réseau primaire
-Art. 93(20) But
-1 L’exploitation du réseau primaire a pour but l’évacuation et le traitement des eaux polluées ainsi que la valorisation dudit traitement, des installations et du savoir-faire du personnel
-affecté à ces tâches.
-2 L’exploitation du réseau primaire remplit des tâches relevant d’un service public et exécutées dans le respect :
-a) de l’article 160D de la constitution de la République et canton de Genève, du 24 mai 1847; (25)
-b) de la loi d’application de la loi fédérale sur la protection de l’environnement, du 2 octobre 1997;
-c) de la législation applicable en matière de protection de l’eau;
-d) d’une gestion intégrée de l’environnement, conformément aux plans régionaux et généraux d’évacuation des eaux.
-3 L’évacuation et le traitement des eaux provenant de l’extérieur du canton ou exportées hors du canton sont soumis à l’approbation du Conseil d’Etat qui en fixe les conditions.
-Art. 94(20) Autorisation d’exploiter
-1 L’Etat fixe les conditions d’exploitation du réseau primaire, plus particulièrement :
-a) les objectifs de rejets du réseau primaire;
-b) les objectifs d’entretien du réseau primaire;
-c) les objectifs de valorisation de l’énergie;
-d) les modalités d’exploitation du réseau primaire;
-e) les objectifs en matière de gestion et de comptabilité environnementales;
-f) la publicité des informations relatives à la gestion et à l’exploitation du réseau primaire.
-2 Les conditions d’exploitation peuvent être modifiées lorsque les données de base se sont sensiblement modifiées, lorsque des besoins nouveaux apparaissent ou lorsque les
-dispositions légales sont modifiées.
-3 En cas de gestion défaillante du réseau primaire, le Conseil d’Etat peut prendre en tout temps, moyennant une mise en demeure préalable, les mesures adaptées en lieu et place de
-l’exploitant.
-Art. 95(20) Exploitation
-1 L’autorisation d’exploiter est délivrée aux Services industriels, qui exploitent le réseau primaire sous leur responsabilité et dans le cadre de leur organisation. Ils ne peuvent pas
-déléguer à des tiers les tâches qui leur sont confiées sous réserve des autorisations délivrées à des tiers. Les compétences communales en matière de réseau secondaire sont
-réservées.
-2 Le personnel affecté à l’exploitation et à l’entretien du réseau primaire ainsi que le chef d’exploitation forment une entité dans l’organisation des Services industriels.
-3 Les Services industriels tiennent une comptabilité séparée des frais d’exploitation et d’investissement du réseau primaire comportant notamment les recettes, les coûts afférents aux
-différentes prestations et les amortissements. Cette comptabilité séparée est intégrée aux comptes généraux des Services industriels.
-4 Les Services industriels soumettent chaque année au Conseil d’Etat un rapport d’exploitation du réseau primaire comprenant un bilan environnemental, lequel est inclus dans le
-rapport de gestion des Services industriels. Les comptes annuels d’exploitation du réseau primaire ainsi que le rapport d’exploitation sont communiqués pour information à la
-commission interne du personnel instituée à l’alinéa 6 ci-après.
+–
 
-5 L’exploitation du réseau primaire et son bon fonctionnement sont soumis au contrôle du département (33).
-6 Il est institué une commission interne du personnel affecté au réseau primaire ayant notamment pour tâche d’examiner les questions relevant de son exploitation, qui comprend 7
-représentants du personnel concerné élus tous les 4 ans au scrutin proportionnel. Si elle procède à l’examen d’une installation du réseau primaire, elle en avise préalablement le chef
-d’exploitation. La commission se réunit en fonction des besoins ou sur demande des représentants du personnel, mais au moins 10 fois par an. Elle adresse au chef d’exploitation, le
-cas échéant à d’autres autorités, tout rapport qu’elle estime utile sur le fonctionnement du réseau primaire. La commission rencontre régulièrement le chef d’exploitation. Elle nomme
-son président et adopte son règlement interne.
-Art. 96(25)
-Art. 97(20) Tarifs
-La taxe annuelle d’épuration des eaux est fixée par l’exploitant et doit être approuvée par le Conseil d’Etat. Elle est calculée de manière à couvrir notamment :
-a) les coûts d’exploitation du réseau primaire comprenant les frais d’entretien et de renouvellement; (25)
-b) les frais financiers qui comprennent, entre autres, les intérêts et les amortissements;
-c) les frais de l’Etat pour le contrôle et la surveillance ainsi que toutes autres activités liées à l’élimination des eaux à évacuer;
-d) les redevances ainsi que les indemnités pour prestations de l’Etat fixées par le Conseil d’Etat d’entente avec l’exploitant;
-e) la part de subventions octroyées aux communes par l’Etat.
-Art. 98(25)
+100 à 500
+
+268
+
+3,35
+
+500 à 5 000
+
+1 608
+
+2,54
+
+5 000 à 20 000
+
+13 038
+
+2,17
+
+> 20 000
+
+45 558
+
+1,92
+
+2 Le règlement d’application fixe les cas d’exonération possibles en l’absence de déversement dans un réseau public d’assainissement.
+3 Pour les entreprises artisanales et industrielles, la taxe peut être majorée selon la nature et le degré de pollution des eaux à évacuer. Les modalités détaillées de cette majoration sont
+fixées par voie réglementaire.
+
+Section 3(35) Financement du réseau secondaire
+Sous-section 1(35) Taxe unique de raccordement
+Art. 89(35) Perception de la taxe de raccordement
+1 La taxe unique de raccordement est exigible pour toute nouvelle construction ou pour toute construction existante, y compris toute voirie publique, lors de son raccordement au
+réseau secondaire.
+2 La taxe unique de raccordement est perçue par l’Etat au nom et pour le compte du fonds lors de la délivrance de l’autorisation de construire ou lors du raccordement d’une
+construction existante au réseau secondaire. Dans les zones de développement industriel gérées par la Fondation pour les terrains industriels de Genève, celle-ci perçoit la taxe de
+raccordement au nom et pour le compte du fonds.
+3 En cas de changement des conditions ayant prévalu au moment du calcul initial de la taxe, une taxe complémentaire est perçue proportionnellement à l’augmentation des surfaces
+et/ou des unités de raccordement et/ou du débit maximal rejeté.
+Art. 90(35) Composantes de la taxe
+La taxe unique de raccordement est constituée des deux composantes suivantes :
+a) une composante pour l’évacuation des eaux usées, calculée en fonction de l’affectation des bâtiments ou de la nature de leurs activités;
+b) une composante pour l’évacuation des eaux pluviales, calculée en fonction de la surface imperméabilisée raccordée.
+Art. 91(35) Calcul de la composante eaux usées
+1 Pour les bâtiments affectés à l’habitation, le montant maximum de la taxe est de 25 F par m 2 de surface brute de plancher.
+2 Pour les bâtiments administratifs, le montant maximum de la taxe est de 5 F par m 2 de surface brute de plancher.
+3 Pour les autres bâtiments sans eaux usées issues d’activités industrielles, le montant maximum de la taxe est de 125 F par unité de raccordement.
+4 Pour les eaux usées issues d’activités industrielles, la taxe est fixée en fonction du débit maximal rejeté à raison d’un maximum de 10 000 F par m 3 /h.
+5 Les modalités détaillées du calcul de la taxe sont fixées par voie réglementaire.
+Art. 92(35) Calcul de la composante eaux pluviales
+1 Pour les eaux pluviales, le montant de la taxe est fixé en fonction de la surface imperméabilisée raccordée à raison d’un maximum de 50 F par m 2 .
+2 Les modalités détaillées du calcul de la taxe et les abattements possibles en cas de gestion des eaux pluviales à la parcelle, notamment pour les installations agricoles et
+industrielles, sont fixées par voie réglementaire.
+
+Sous-section 2(35) Taxe annuelle d’utilisation du réseau secondaire
+Art. 93(35) Perception de la taxe d’utilisation
+1 La taxe annuelle d’utilisation est exigible pour toute construction nouvelle ou existante, y compris toute voirie publique, dès qu’elle est raccordée au réseau public d’évacuation des
+eaux.
+2 La taxe d’utilisation du réseau est perçue par les services et entreprises de distribution d’eau au nom et pour le compte du fonds auquel elle est versée.
+3 Pour les voiries publiques, la taxe est perçue par l’Etat au nom et pour le compte du fonds.
+Art. 94(35) Calcul de la taxe d’utilisation
+1 La taxe annuelle d’utilisation, perçue auprès des propriétaires d’immeubles, est fixée en fonction de la consommation d’eau potable fournie au m 3 par les services et entreprises de
+distribution d’eau. Elle est calculée par tranches de consommation d’eau, dont le montant de base de la première tranche est fixe. Les montants maximums figurent dans le tableau
+suivant :
+Consommation d’eau potable Taxe annuelle Prix au m3 supplémentaire
+[F/an]
+[m3 /an]
+[F/m3 ]
+0 à 100
+
+128
+
+–
+
+100 à 500
+
+128
+
+1,57
+
+500 à 5 000
+
+756
+
+1,19
+
+5 000 à 20 000
+
+6 111
+
+1,02
+
+> 20 000
+
+21 411
+
+0,90
+
+2 Pour les voiries publiques, la taxe annuelle d’utilisation perçue auprès des communes et du canton, est fixée en fonction de la surface imperméable. Le montant maximum de cette
+taxe est de 0,80 F par m2 de surface imperméable.
+3 Le règlement d’application fixe les cas d’exonération possibles en l’absence de déversement dans un réseau public d’assainissement.
+
+Sous-section 3(35) Fonds intercommunal d’assainissement
+Art. 95(35) Institution et mission du fonds
+1 Sous la forme d’une fondation de droit public dotée de la personnalité juridique, il est institué un fonds intercommunal d’assainissement (ci-après : fonds) destiné à assurer le
+financement de la réalisation, l’extension, la transformation, l’entretien et l’exploitation du réseau secondaire des communes.
+2 Le réseau secondaire est propriété des communes qui le louent au fonds, ce dernier étant chargé de la réalisation des buts qui lui sont assignés à l’alinéa 1.
+Art. 96(35) Ressources du fonds
+1 Le fonds est alimenté par :
+a) les taxes uniques de raccordement;
+b) les taxes annuelles d’utilisation du réseau secondaire.
+2 Les taxes sont calculées de manière à couvrir notamment :
+a) les coûts d’entretien et d’exploitation du réseau secondaire;
+b) les amortissements des investissements afférents à la mise aux normes du réseau secondaire existant, notamment la réhabilitation, la mise en séparatif et la gestion
+centralisée des eaux pluviales des zones bâties existantes;
+
+c) les investissements afférents à la réalisation des équipements du réseau secondaire desservant les nouveaux quartiers situés en zone de développement;
+d) les intérêts;
+e) les frais de fonctionnement du fonds.
+3 A concurrence du juste prix déterminé sur la base d’un décompte financier, le montant de la location du réseau secondaire facturé par les communes au fonds doit permettre de
+couvrir les frais prévus à l’alinéa 2, lettres b, c et d, ainsi que les amortissements selon l’article 154C, alinéa 2.
+4 Dans les zones de développement industriel gérées par la Fondation pour les terrains industriels de Genève, le montant de la location du réseau secondaire facturé par l’Etat au
+fonds doit permettre de couvrir les coûts d’investissement prévus à l’alinéa 2, lettre c.
+5 Les coûts d’entretien et d’exploitation du réseau secondaire prévus à l’alinéa 2, lettre a, sont assumés directement par le fonds en tant que gestionnaire du réseau au moyen des
+ressources à sa disposition.
+Art. 97(35) Utilité publique du fonds intercommunal d’assainissement
+Le fonds est déclaré d’utilité publique et exonéré de tous impôts directs cantonaux ou communaux.
+Art. 98(35) Statuts
+L’organisation, les modalités de fonctionnement et la surveillance du fonds sont définies par les statuts annexés à la présente loi.
 [Art. 99, 100, 101, 102, 103, 104, 105, 106](19)
 [Art. 107, 108, 109, 110, 111, 112, 113, 114](21)
 
@@ -657,6 +772,7 @@ Art. 123 Procès-verbaux
 2 Les contraventions sont constatées par les agents de la force publique et tous autres agents ayant mandat de veiller à l’observation de la loi.
 
 Chapitre III Recouvrement des frais, participations et contributions
+
 Art. 124 Frais des travaux
 1 Les frais résultant de l’exécution de travaux d’office ou de travaux entrepris directement par l’autorité compétente sont mis à la charge des intéressés, par la notification d’un
 bordereau.
@@ -682,8 +798,8 @@ aux dispositions de la loi fédérale sur la poursuite pour dettes et la faillit
 Art. 129 Hypothèque légale
 1 Le paiement des amendes, des émoluments administratifs, des frais des travaux d’office ou exécutés directement par l’autorité compétente, des participations aux travaux et des
 contributions des particuliers est garanti par une hypothèque légale (art. 836 du code civil).
-2 L’hypothèque prend naissance, sans inscription, en même temps que la créance qu’elle garantit. Elle est en premier rang, en concours avec les autres hypothèques légales de droit
-public et prime tout autre gage immobilier.
+2 L’hypothèque légale prend naissance dès son inscription au registre foncier. Elle est en premier rang, en concours avec les autres hypothèques légales de droit public et prime tout
+autre gage immobilier.(35)
 3 Les intérêts, les frais de réalisation et autres légitimes accessoires de la créance sont garantis au même rang que le capital.
 4 Si les créances visées à l’alinéa 1 intéressent plusieurs immeubles, chacun d’eux n’est grevé par l’hypothèque que pour la part qui le concerne.
 5 L’hypothèque est inscrite au registre foncier à titre déclaratif sur la seule réquisition du département (33), accompagnée de la décision ou du bordereau de l’autorité compétente
@@ -725,11 +841,24 @@ application du titre IV.
 Art. 154 Autorisations et concessions
 Toutes les autorisations et concessions accordées antérieurement à la présente loi restent en vigueur.
 Art. 154A(21) Constructions en zones de danger dû aux crues
-
 Pour les constructions et installations existantes dûment autorisées, situées en zones de danger élevé ou moyen au sens de l’article 14 de la présente loi et présentant un déficit
 flagrant de protection, le département(33) prend, selon les possibilités, les mesures adaptées pour protéger les biens et les personnes contre les dangers dus aux crues.
+
 Art. 154B(21) Carte des surfaces inconstructibles
 Tant que la carte des surfaces inconstructibles prévue à l'article 15 de la présente loi n'est pas adoptée, le plan n° 27014/600 demeure en vigueur.
+Art. 154C(35) Gestion transitoire du financement du réseau secondaire
+Modification du 29 novembre 2013
+
+1 Les subventions de l’Etat dues à chaque commune selon les dispositions de l’article 84, alinéa 2, dans sa teneur au 1 er janvier 2008, sont versées aux communes dans un délai de 5
+ans après l’entrée en vigueur de la modification du 29 novembre 2013. Durant cette période, le financement de ce solde de subventions est assuré par le produit des taxes d’épuration.
+2 Le fonds intercommunal d’assainissement verse aux communes concernées le solde des amortissements des investissements afférents à la réalisation, l’extension et la
+transformation du réseau secondaire réalisés avant l’entrée en vigueur de la modification du 29 novembre 2013.
+3 Transitoirement, les investissements afférents à la mise aux normes du réseau secondaire existant au sens de l’article 96, alinéa 2, lettre b, sont financés prioritairement par le solde
+du compte des taxes d’écoulement ouvert au nom de chaque commune.
+4 L’augmentation entre la taxe d’écoulement calculée selon les dispositions de l’article 91 dans sa teneur au 1 er janvier 1994 et la taxe de raccordement, calculée en prenant en
+compte l’abattement maximum qui peut être octroyé si toutes les mesures possibles de gestion des eaux à la parcelle sont prises, est limitée à 20% par année.
+5 Dans les zones de développement industriel, les entreprises prévoyant des extensions et ayant déjà contribué à la taxe d’équipement bénéficieront d’un abattement de la taxe de
+raccordement dans un délai de 5 ans après l’entrée en vigueur de la modification du 29 novembre 2013.
 
 Chapitre II Dispositions finales
 Art. 155 Règlements
@@ -772,98 +901,97 @@ a. approuvée par le Conseil fédéral
 le 08.01.1962
 Modifications :
 1. n.t. : 8/2 phr. 1, 108/2 phr. 2
+19.04.1963 31.05.1963
 2. a. : 131-132, 133/1-2 (d. : 133/3 >> 133), 134-135, 138-142, 144-147
+06.12.1968 01.03.1969
 3. n.t. : 56/3 phr. 1, 59/2, 60 phr. 1, titre VI, 149;
+09.10.1969 22.11.1969
 a. : 150
 4. n.t. : section 2 du chap. IV du titre V, 137/1;
+29.05.1970 21.06.1971
 a. : 137/3, section 3 du chap IV du titre V, 143, 148
 5. n.t. : 78, 114; a. : 80
+11.01.1974 23.02.1974
 6. n.t. : 26
+12.12.1975 24.01.1976
 7. n.t. : 122/1 phr. 1
+04.06.1976 01.01.1977
 8. n.t. : 71/1; a. : 71/2 (d. : 71/3-4 >> 71/2-3)
+24.06.1977 06.08.1977
 9. n.t. : 49/2, 59/2, 60
+06.12.1979 19.01.1980
 10. n.t. : 122/1 phr. 1, 122/2
+21.04.1983 18.06.1983
 11. n.t. : 25
+05.06.1987 01.08.1987
 12. n.t. : 108/2
+14.04.1988 11.06.1988
 13. n. : 32A-32B;
+17.06.1988 13.08.1988
 n.t. : 3, chap. III du titre I, 5, 26/2, 30-32, 33/2, 36, 37/1, 47/2, 72, 108-109, 113/2;
 a. : 39, titre III, 52, 107/2
 14. n.t. : dénomination du département (3/2, 49/2, 59/2, 60/1)
+25.01.1990 24.03.1990
 15. n.t. : section 3 du chap. II du titre IV,
+12.03.1993 01.01.1994
 §1 de la section 3 du chap. II du titre IV, 84-88, §2 de la section 3 du chap. II du titre IV, 89-91, §3 de la section 3 du
 chap. II du titre IV, 92, section 4 du
 chap. II du titre IV, §1 de la section 4 du chap. II du titre IV, ( d. : 84-97 >> 93-106);
 a. : 107-114
 16. n.t. : dénomination du département (3/2-3, 49/2, 59/2, 60/1)
+28.04.1994 25.06.1994
 17. n. : 6/2, 22/3, ( d. : 26/5 >> 26/6) 26/5,
+25.04.1997 21.06.1997
 titre IVA (107-113)
 18. n.t. : 130, 137; a. : 133, 136
+11.06.1999 01.01.2000
 19. n. : chap. IV du titre IV;
+23.03.2001 19.05.2001
 n.t. : 3, 31/1, titre IV, chap. I du titre IV, 53-56, chap. II du titre IV, 57-63, chap. III du titre IV, 64-78, 84;
 a. : 79-83, section 4 du chap. II du titre IV, 93-106
 20. n. : chap. V du titre IV, 93-98;
+04.10.2001 01.01.2003
 n.t. : 57, 60/1
 21. n. : 1°-3°cons., section 1-2 du chap. III du titre II, titre III, 39 , chap. I A, 121A-121B, 154A-154B, 157/e;
+15.11.2002 11.01.2003
 n.t. : titre I, 1-9, titre II, chap. I du titre II, 10-15, chap. II du titre II, 16-18, chap. III du titre II, 19-25, 26, 27-38, 40-42, titre IV, § 1-2 du titre IV , (d. : 107 >> 43),
 (d. : 109-113 >> 44-48), ( d. : titre IV >> titre V), ( d. : titre V >> titre VI);
 a. : chap. I-III du titre I, titre IV A, 49-52, 107-114, 149
 22. n.t. : 44/1
+05.12.2003 31.01.2004
 23. a. : 155/b
+17.03.2006 16.05.2006
 24. n.t. : rectification selon 7C/1, B 2 05 (15)
+30.05.2006 30.05.2006
 25. n. : 34 (note);
+25.01.2007 01.01.2008
 n.t. : 34/2, 34/4, 55/1, 55/6, 57/2, 84, 88/d, 93/2a, 97/a;
 a. : 34/5, 55/3f, 85, 86, 87, 96, 98
 26. n. : 11A; n.t. : 47/b
+23.03.2007 01.01.2008
 27. n.t. : section 1 du chap. IV du titre VI, 130
+18.09.2008 01.01.2009
 28. n.t. : rectification selon 7C/1, B 2 05 (7/1, 7/2, 7/4, 8/1, 9/1, 13/1, 13/5, 15/4, 15/6, 19/1, 33/5, 38, 39/1 39/3, 40, 41, 55/1, 55/6, 56/1, 58/2, 58/3, 59/3, 64/1, 64/3, 66/1,
+18.05.2010 18.05.2010
 66/2, 67/1, 67/1a, 67/1b, 67/2, 68/1, 69/1, 71/1, 71/2, 72/2, 73, 75/1, 75/2, 75/3, 76/1, 76/2, 90/1, 91/9, 95/5, 121A/1, 126/1, 128/3, 129/5, 130, 152, 154A)
 29. a. : 137
+26.09.2010 01.01.2011
 30. n.t. : rectification selon 7C/1, B 2 05 (section 1 du chap. IV du titre VI, 130);
+01.01.2011 01.01.2011
 a. : rectification selon 7C/1, B 2 05 (section 2 du chap. IV du titre VI)
 31. a. : 128/2
+27.05.2011 27.09.2011
 32. n.t. : rectification selon 7C/1, B 2 05 (19/3, 45/1)
+15.05.2012 15.05.2012
 33. n.t. : rectification selon 7C/1, B 2 05 (7/1, 7/2, 7/4, 8/1, 9/1, 13/1, 13/5, 15/3, 15/4, 15/6, 19/1a, 33/5, 38, 39/1, 39/3, 40, 41, 55/1, 55/6, 56/1, 58/2, 58/3, 59/3, 64/1, 64/3,
+03.06.2013 03.06.2013
 66/1, 66/2, 67/1 phr. 1, 67/1a, 67/1b, 67/2, 68/1, 69/1, 71/1, 71/2, 72/2, 73, 75/1, 75/2, 75/3, 76/1, 76/2, 90/1, 91/9, 95/5, 121A/1, 126/1, 128/3, 129/5, 130, 154A)
 34. n.t. : 46, 47/a; a. : 48
-35. n.t. : rectification selon 7C/1, B 2 05 (15/3 phr. 1, 15/6)
-
-19.04.1963 31.05.1963
-06.12.1968 01.03.1969
-09.10.1969 22.11.1969
-29.05.1970 21.06.1971
-11.01.1974 23.02.1974
-12.12.1975 24.01.1976
-04.06.1976 01.01.1977
-24.06.1977 06.08.1977
-06.12.1979 19.01.1980
-21.04.1983 18.06.1983
-05.06.1987 01.08.1987
-14.04.1988 11.06.1988
-17.06.1988 13.08.1988
-
-25.01.1990 24.03.1990
-12.03.1993 01.01.1994
-
-28.04.1994 25.06.1994
-25.04.1997 21.06.1997
-11.06.1999 01.01.2000
-23.03.2001 19.05.2001
-
-04.10.2001 01.01.2003
-15.11.2002 11.01.2003
-
-05.12.2003 31.01.2004
-17.03.2006 16.05.2006
-30.05.2006 30.05.2006
-25.01.2007 01.01.2008
-
-23.03.2007 01.01.2008
-18.09.2008 01.01.2009
-18.05.2010 18.05.2010
-26.09.2010 01.01.2011
-01.01.2011 01.01.2011
-27.05.2011 27.09.2011
-15.05.2012 15.05.2012
-03.06.2013 03.06.2013
 04.10.2013 01.01.2014
+35. n. : chap. I du titre IV, chap. II du titre IV, chap. IIA du titre V, 63A, 63B, 63C, section 1 du chap. IV du titre V, 85, 85A, section 2 du chap. IV du titre V, 86, 87, section 3 du 29.11.2013 01.01.2015
+chap. IV du titre V, sous‑section 1 de la section 3 du chap. IV du titre V, sous-section 2 de la section 3 du chap. IV du titre V, sous-section 3 de la section 3 du chap. IV du titre
+V, 96, 98, 154C;
+n.t. : 45/2, 46/1, 47/c, 58/2, 60 (note), 60/1, 64 (note), 64/2, 76 (note), 76/1, chap. IV du titre V, 84, 88, 89, 90, 91, 92, 93, 94, 95, 97, 129/2;
+a. : § 1 du chap. IV du titre V, § 2 du chap. IV du titre V, § 3 du chap. IV du titre V, chap. V du titre V
+36. n.t. : rectification selon 7C/1, B 2 05 (15/3 phr. 1, 15/6)
 15.02.2014 15.02.2014
