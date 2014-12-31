@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/873"
 title: "Ordinanza del 23 ottobre 2013 concernente i contributi per singole colture nella produzione vegetale e il supplemento per i cereali (Ordinanza sui contributi per singole colture, OCSC)"
 short: "OCSC"
 lang: "it"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/873/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-873-20140101-it-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/873/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-873-20150101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ nella produzione vegetale
 910.17
 
 (Ordinanza sui contributi per singole colture, OCSC)
-del 23 ottobre 2013 (Stato 1° gennaio 2014)
+del 23 ottobre 2013 (Stato 1° gennaio 2015)
 
 Il Consiglio federale svizzero,
 visti gli articoli 54 capoverso 2, 170 capoverso 3 e 177 capoverso 1 della legge
@@ -158,7 +158,7 @@ stabilito mediante contratto scritto con gli zuccherifici un determinato quantit
 
 2
 
-RS 910.13; RU 2013 4145
+RS 910.13
 RS 910.91
 Il preventivo di lavoro può essere scaricato da
 www.agroscope.admin.ch/arbeitsvoranschlag/
@@ -174,50 +174,29 @@ le colture biologiche per un quantitativo concordato da fornire di almeno 6 tonn
 moltiplicando il risultato per il contributo ordinario.
 
 Sezione 2: Contributi
-Art. 5
+Art. 56
 
 Contributi
 
 Per ettaro e anno il contributo per singole colture ammonta a:
 franchi
 
-a.
-
-colza, girasoli, zucche per l’estrazione di olio, lino per l’estrazione
+a. colza, girasoli, zucche per l’estrazione di olio, lino per l’estrazione
 di olio, papavero e cartamo:
-
-700
-
-sementi di patate, mais, graminacee da foraggio e leguminose
-da foraggio:
-
-700
-
-c.
-
-soia:
-
-1000
-
-d.
-
-favette, piselli proteici e lupini a scopo foraggero, nonché miscugli
-ai sensi dell’articolo 4 capoverso 2:
-
-1000
-
-e.
-
-barbabietole da zucchero per la produzione di zucchero:
-– fino al 31 dicembre 2014:
-– dal 1° gennaio 2015:
-
-1600
-1400
-
-b.
-
+b. sementi di patate e mais:
+c. sementi di graminacee da foraggio e leguminose da foraggio:
+d. soia:
+e. favette, piselli proteici e lupini a scopo foraggero, nonché miscugli ai
+sensi dell’articolo 4 capoverso 2:
+f. barbabietole da zucchero per la produzione di zucchero:
 Art. 6
+
+700
+700
+1000
+1000
+1000
+1600
 
 Superfici coltivate per tradizione familiare
 
@@ -227,15 +206,21 @@ tradizione familiare le aliquote dei contributi corrispondono a quelle all’int
 Paese.
 2 Dai contributi per singole colture vengono dedotti i pagamenti diretti dell’Unione
 
-europea (UE) versati in virtù del Regolamento (CE) n. 73/20096 per le superfici
+europea (UE) versati in virtù del Regolamento (CE) n. 73/20097 per le superfici
 situate nel territorio estero della zona di confine coltivate per tradizione familiare, a
 condizione che gli stessi non siano dedotti dai pagamenti diretti conformemente
-all’articolo 54 capoverso 2 dell’ordinanza del 23 ottobre 20137 sui pagamenti diretti.
+all’articolo 54 capoverso 2 dell’ordinanza del 23 ottobre 20138 sui pagamenti diretti.
+3 Ai fini del calcolo delle deduzioni sono determinanti i pagamenti diretti dell’UE
+
+versati per l’anno precedente.
 
 6
-
 7
 
+8
+
+Nuovo testo giusta il n. I dell’O del 20 mag. 2015, in vigore dal 1° gen. 2015
+(RU 2015 1745).
 Regolamento (CE) n. 73/2009 del Consiglio, del 19 gen. 2009, che stabilisce norme
 comuni relative ai regimi di sostegno diretto agli agricoltori nell’ambito della politica
 agricola comune e istituisce taluni regimi di sostegno a favore degli agricoltori, e che
@@ -250,10 +235,6 @@ RS 910.13
 
 Promovimento dell’agricoltura in generale
 
-3 Ai fini del calcolo delle deduzioni sono determinanti i pagamenti diretti dell’UE
-
-versati per l’anno precedente.
-
 Sezione 3: Procedura
 Art. 7
 
@@ -262,7 +243,7 @@ Domande
 1 I contributi per singole colture sono versati solo su richiesta.
 2 La domanda deve essere inoltrata dal gestore di un’azienda di cui all’articolo 6
 
-OTerm8 o di una comunità aziendale di cui all’articolo 10 OTerm che gestisce
+OTerm9 o di una comunità aziendale di cui all’articolo 10 OTerm che gestisce
 l’azienda il 31 gennaio all’autorità designata dal Cantone di domicilio o, nel caso di
 persone giuridiche, all’autorità designata dal Cantone dove ha sede.
 3 La domanda deve contenere in particolare i seguenti dati:
@@ -274,7 +255,7 @@ le colture secondo l’articolo 1 per le quali sono richiesti contributi;
 b.
 
 i dati aziendali e strutturali presumibili al 1° maggio conformemente
-all’ordinanza del 23 ottobre 20139 sui sistemi d’informazione nel campo
+all’ordinanza del 23 ottobre 201310 sui sistemi d’informazione nel campo
 dell’agricoltura;
 
 c.
@@ -303,7 +284,7 @@ b.
 
 se le domande inoltrate elettronicamente possono essere munite di firma
 elettronica qualificata secondo l’articolo 2 lettera c della legge federale del
-19 dicembre 200310 sulla firma elettronica.
+19 dicembre 200311 sulla firma elettronica.
 
 Art. 8
 
@@ -312,10 +293,13 @@ Termini di domanda e scadenze
 1 La domanda per ottenere contributi per singole colture va inoltrata all’autorità
 
 designata dal Cantone di domicilio tra il 15 gennaio e il 28 febbraio.
+2 I Cantoni possono fissare un termine di domanda nell’ambito delle scadenze di cui
 
-8
+al capoverso 1.
+
 9
 10
+11
 
 4
 
@@ -325,12 +309,9 @@ RS 943.03
 
 O sui contributi per singole colture
 
-910.17
-
-2 I Cantoni possono fissare un termine di domanda nell’ambito delle scadenze di cui
-
-al capoverso 1.
 Art. 9
+
+910.17
 
 Obbligo di notifica
 
@@ -338,6 +319,9 @@ Obbligo di notifica
 
 modificati, il gestore deve darne notifica per scritto all’autorità designata dal Cantone di domicilio. La notifica deve avvenire prima di procedere ad adeguamenti
 nella gestione.
+1bis Se il gestore non può adempiere le esigenze per i contributi per singole colture
+che ha richiesto nella domanda, deve darne notifica tempestivamente al servizio
+cantonale competente.12
 2 Variazioni successive delle superfici e delle colture principali nonché i cambi di
 
 gestore vanno notificati entro il 1° maggio.
@@ -382,13 +366,17 @@ Notifica delle decisioni
 1 I Cantoni sono tenuti a trasmettere all’UFAG le decisioni relative ai contributi solo
 
 su richiesta.
-2 Notificano all’UFAG le decisioni su ricorso.
+12
+
+Introdotto dal n. I dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3963).
 
 5
 
 910.17
 
 Promovimento dell’agricoltura in generale
+
+2 Notificano all’UFAG le decisioni su ricorso.
 
 Sezione 4: Controlli
 Art. 14
@@ -401,7 +389,7 @@ e valuta, prima del raccolto, lo stato delle colture.
 2 La
 
 frequenza e il coordinamento dei controlli sono retti dall’ordinanza del
-23 ottobre 201311 sul coordinamento dei controlli.
+23 ottobre 201313 sul coordinamento dei controlli.
 
 3 I controlli sono in parte eseguiti senza preavviso.
 
@@ -441,7 +429,7 @@ vengano registrati o trasferiti nel sistema d’informazione centrale ai sensi d
 
 eseguiti sul suo territorio e sulla sua attività di vigilanza.
 
-11
+13
 
 6
 
@@ -452,103 +440,25 @@ O sui contributi per singole colture
 910.17
 
 Sezione 5: Sanzioni amministrative
-Art. 18
+Art. 1814
 
-Principio
+Riduzione e diniego dei contributi
 
-1 I Cantoni riducono o negano i contributi se il richiedente:
+1 I Cantoni riducono o negano i contributi conformemente all’allegato.
+2 Redigono ogni anno un rapporto sulle riduzioni e sui dinieghi di contributi da loro
 
-a.
+decisi. La registrazione completa nel sistema d’informazione centrale per i dati sui
+controlli conformemente all’articolo 165d LAgr è considerata un rapporto.
+Art. 1915
 
-fornisce, intenzionalmente o per negligenza, indicazioni non veritiere;
+Forza maggiore
 
-b.
+1 Se le condizioni inerenti alla prova che le esigenze ecologiche sono rispettate non
 
-intralcia i controlli;
-
-c.
-
-non annuncia tempestivamente i provvedimenti ai quali intende ricorrere;
-
-d.
-
-non osserva le prescrizioni dalla presente ordinanza o gli oneri postigli;
-
-e.
-
-non osserva le prescrizioni rilevanti per l’agricoltura previste dalla legislazione sulla protezione delle acque, sulla protezione dell’ambiente o sulla
-protezione della natura e del paesaggio.
-
-2 Le riduzioni e i dinieghi dei contributi di cui al capoverso 1 lettera e sono possibili
-solo se l’inosservanza è stata constatata mediante decisione passata in giudicato.
-3 Se le violazioni di cui al capoverso 1 sono intenzionali o ripetute i Cantoni possono
-
-negare la concessione di contributi per cinque anni al massimo.
-Art. 19
-
-Indicazioni non veritiere
-
-1 Chi, intenzionalmente o per negligenza, fornisce indicazioni non veritiere è escluso
-
-dai contributi per il provvedimento in questione.
-2 In caso di recidiva i contributi per singole colture sono negati integralmente.
-
-Art. 20
-
-Indicazioni non veritiere relative alle superfici
-
-1 Se durante il controllo si constata una superficie minore di quella notificata per
-
-l’ottenimento dei contributi, i contributi vengono ridotti nella maniera seguente:
-a.
-
-se la differenza è inferiore al 5 per cento della superficie effettiva, ma ammonta al massimo a 25 are, i contributi vengono ridotti all’ammontare dei
-contributi per singole colture per la superficie effettiva;
-
-b.
-
-se la differenza è compresa tra il 5 e il 20 per cento della superficie effettiva
-o ammonta a oltre 25 are, ma al massimo 1 ettaro, i contributi vengono
-ridotti all’ammontare dei contributi per singole colture per la superficie
-effettiva, meno l’ammontare in eccesso risultante dalla differenza;
-
-c.
-
-se la differenza è superiore al 20 per cento della superficie effettiva o
-ammonta a oltre 1 ettaro, i contributi per singole colture sono negati
-integralmente per la superficie in questione.
-
-2 Se durante il controllo si constata una superficie maggiore di quella notificata per
-
-l’ottenimento dei contributi, per la superficie in eccesso non sono versati contributi.
-3 In caso di ripetuta indicazione di un valore relativo alla superficie troppo elevato
-
-nell’arco di quattro anni, indipendentemente dall’ubicazione nell’azienda, i contributi per singole colture sono negati integralmente.
-
-7
-
-910.17
-
-Promovimento dell’agricoltura in generale
-
-Art. 21
-
-Intralcio ai controlli
-
-1 In caso di intralcio ai controlli i contributi sono ridotti del 10 per cento, ma almeno
-
-di 200 franchi e al massimo di 1000 franchi.
-2 Il rifiuto del controllo comporta l’esclusione dal contributo per il provvedimento in
-
-questione.
-Art. 22
-
-Inoltro tardivo della domanda o della notifica
-
-1 In caso di inoltro tardivo della domanda o della notifica i contributi sono ridotti del
-
-10 per cento, ma almeno di 200 franchi e al massimo di 1000 franchi.
-2 Sono esclusi i casi di forza maggiore. Sono considerati tali, in particolare:
+sono adempiute o la domanda è inoltrata tardivamente per cause di forza maggiore,
+il Cantone può rinunciare alla riduzione o al diniego dei contributi per singole
+colture.
+2 Sono considerati casi di forza maggiore, in particolare:
 
 a.
 
@@ -562,64 +472,15 @@ di contributi;
 c.
 
 una grave catastrofe naturale o una catastrofe la cui causa non è imputabile
-al gestore e che provoca ingenti danni alla superficie aziendale.
+al gestore e che provoca considerevoli danni alla superficie dell’azienda.
 
-3 Se non è più possibile effettuare un controllo adeguato entro i termini, non sono
+3 Il gestore deve comunicare per scritto all’autorità cantonale competente i casi di
 
-versati contributi.
-Art. 23
+forza maggiore, allegando le corrispondenti prove, entro dieci giorni da quando ne
+viene a conoscenza.
+4 I Cantoni disciplinano la procedura.
 
-Inosservanza delle condizioni e degli oneri
-
-Chi non adempie le condizioni e gli oneri senza darne notifica all’autorità competente designata dal Cantone è escluso per l’anno di contribuzione in corso e per
-quello successivo dai contributi per il provvedimento in questione.
-Art. 24
-
-Infrazioni alle prescrizioni della legislazione sulla protezione
-dell’ambiente, sulla protezione delle acque e sulla protezione
-della natura e del paesaggio
-
-1 In caso di infrazione alle prescrizioni rilevanti per l’agricoltura della legislazione
-
-sulla protezione dell’ambiente, sulla protezione delle acque e sulla protezione della
-natura e del paesaggio i contributi sono ridotti nella misura seguente:
-Infrazione per negligenza
-
-Dolo eventuale
-
-Infrazione intenzionale
-
-Infrazione senza riper- 5 %, min. 200 fr.,
-cussioni durevoli
-max. 500 fr.
-
-15 %, min. 200 fr.,
-max. 1500 fr.
-
-25 %, min. 200 fr.,
-max. 2500 fr.
-
-Infrazione con ripercussioni durevoli
-
-25 %, min. 200 fr.,
-max. 2500 fr.
-
-50 %, min. 200 fr.,
-max. 10 000 fr.
-
-10 %, min. 200 fr.,
-max. 1000 fr.
-
-2 In caso di recidiva nell’arco di quattro anni la riduzione viene raddoppiata. La
-
-recidiva nell’infrazione intenzionale nell’arco di quattro anni comporta l’esclusione
-dai contributi.
-
-8
-
-O sui contributi per singole colture
-
-910.17
+Art. 20 a 2416
 
 Sezione 6: Disposizioni finali
 Art. 25
@@ -631,18 +492,33 @@ Esecuzione
 incaricati della sua esecuzione.
 2 Vigila sull’esecuzione nei Cantoni
 
+14
+15
+16
+
+Nuovo testo giusta il n. I dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015
+(RU 2014 3963).
+Nuovo testo giusta il n. I dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015
+(RU 2014 3963).
+Abrogati dal n. I dell’O del 29 ott. 2014, con effetto dal 1° gen. 2015 (RU 2014 3963).
+
+7
+
+910.17
 Art. 26
+
+Promovimento dell’agricoltura in generale
 
 Abrogazione di un altro atto normativo
 
-L’ordinanza del 7 dicembre 199812 sui contributi nella campicoltura è abrogata.
+L’ordinanza del 7 dicembre 199817 sui contributi nella campicoltura è abrogata.
 Art. 27
 
 Disposizioni transitorie
 
 1 Per i termini della rilevazione dei dati e i giorni di riferimento nel 2014 si appli-
 
-cano le disposizioni dell’ordinanza del 7 dicembre 199813 sui contributi nella campicoltura.
+cano le disposizioni dell’ordinanza del 7 dicembre 199818 sui contributi nella campicoltura.
 2 Per
 
 le società di persone che nel 2013 hanno ricevuto contributi secondo
@@ -654,18 +530,304 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2014.
 
-12
-13
+17
+18
+
+8
 
 [RU 1999 393, 2001 250 2507, 2003 5345, 2006 885 4829, 2007 6175,
 2008 3809 5821, 2009 2575 n. II 2, 2010 5855 n. II 2, 2011 5297 all. 2 n. 5]
 [RU 1999 393, 2001 250 2507, 2003 5345, 2006 885 4829, 2007 6175,
 2008 3809 5821, 2009 2575 n. II 2, 2010 5855 n. II 2, 2011 5297 all. 2 n. 5]
+
+O sui contributi per singole colture
+
+910.17
+Allegato19
+(art. 18 cpv. 1)
+
+Riduzione dei contributi per singole colture
+1
+
+Considerazioni generali
+
+1.1
+
+Se sono constatate lacune, i contributi di un anno di contribuzione sono
+ridotti mediante la detrazione di importi forfettari, importi per unità, una
+percentuale del contributo in questione o una percentuale di tutti i contributi
+per singole colture. La riduzione di un contributo può essere superiore al
+diritto ai contributi e in tal caso è applicata ad altri contributi. Può tuttavia
+essere ridotto al massimo il totale di tutti i contributi per singole colture di
+un anno di contribuzione.
+
+1.2
+
+Vi è recidiva se per il medesimo punto di controllo è stata già riscontrata la
+stessa lacuna o una lacuna analoga in un controllo per il medesimo anno di
+contribuzione o in un controllo per i tre anni di contribuzione precedenti per
+lo stesso gestore.
+
+1.3
+
+Se i documenti sono incompleti, mancanti, inutilizzabili o non validi, i
+Cantoni e i servizi di controllo possono concedere ai gestori termini per
+l’inoltro successivo. Sono esclusi:
+a. il libretto dei prati/registro dei prati;
+b. il libretto dei campi/le schede delle colture
+
+1.4
+
+Se non è possibile effettuare un controllo a causa di documenti incompleti,
+mancanti, inutilizzabili o non validi, oltre alle riduzioni per i rispettivi
+documenti, sono effettuate riduzioni per i punti di controllo che non possono
+essere considerati adempiuti a causa dell’informazione mancante.
+
+1.5
+
+Il Cantone o il servizio di controllo può fatturare al gestore le spese supplementari dovute all’inoltro successivo di documenti.
+
+1.6
+
+In situazioni aziendali particolari giustificate e se il totale di tutte le riduzioni
+è superiore al 20 per cento di tutti i contributi per singole colture dell’anno
+interessato, il Cantone può aumentare o diminuire le riduzioni al massimo
+del 25 per cento. Esso comunica tali decisioni all’UFAG.
+
+1.7
+
+Se le infrazioni sono intenzionali o ripetute i Cantoni possono negare la
+concessione di contributi per cinque anni al massimo.
+
+19
+
+Introdotto dal n. II dell’O del 29 ott. 2014 (RU 2014 3963). Aggiornato dal n. II dell’O
+del 20 mag. 2015, in vigore dal 1° gen. 2015 (RU 2015 1745).
 
 9
 
 910.17
 
+Promovimento dell’agricoltura in generale
+
+2
+
+Riduzioni dei contributi
+
+2.1
+
+Le disposizioni di cui all’allegato 8 numeri 2.2.1-2.2.6 dell’ordinanza del
+23 ottobre 201320 sui pagamenti diretti (OPD) sono applicabili nei casi in cui
+le riduzioni non possono essere effettuate o possono essere effettuate solo
+parzialmente nell’ambito dei pagamenti diretti. Se i punti di cui all’allegato
+8 numero 2.2 o 2.3 OPD sono uguali o superiori a 110, nell’anno di contribuzione non sono versati contributi per singole colture.
+
+2.2
+
+Sono applicabili le disposizioni di cui all’allegato 8 numeri 2.11.1, 2.11.2 e
+2.11.4 OPD. La riduzione ammonta a 500 franchi alla prima infrazione. A
+partire dalla prima recidiva ammonta al 25 per cento del totale dei contributi
+per singole colture, tuttavia al massimo a 3000 franchi.
+
+2.3
+
+Le riduzioni di cui ai numeri 2.4-2.8 avvengono mediante la detrazione di
+importi forfettari, importi per unità, una percentuale dei contributi per singole colture in questione o una percentuale di tutti i contributi per singole
+colture. In caso di correzione delle indicazioni di cui ai numeri 2.5, 2.6 e 2.8,
+il versamento dei contributi è effettuato in base alle indicazioni corrette.
+
+2.4
+
+Inoltro della domanda
+Lacuna per il punto di controllo
+
+a. Inoltro tardivo della
+domanda; il controllo può
+essere effettuato
+regolarmente
+
+20
+
 10
 
+Riduzione o provvedimento
+
+prima constatazione
+
+100 fr.
+
+prima e seconda recidiva 200 fr.
+dalla terza recidiva
+
+100 % dei contributi per
+singole colture interessati
+
+b. Inoltro tardivo della
+domanda; il controllo non
+può essere effettuato
+regolarmente
+
+100 % dei contributi per
+singole colture interessati
+
+c. Domanda incompleta o
+lacunosa
+
+Termine per completamento o correzione
+
+RS 910.13
+
+910.17
+
+O sui contributi per singole colture
+
+2.5
+
+Indicazioni specifiche, colture, raccolto e valorizzazione
+Lacuna per il punto di controllo
+
+2.6
+
+Riduzione
+
+a. Colture con contributi per
+singole colture
+
+Le varietà e colture
+presenti non corrispondono alla dichiarazione
+
+b. Contratto per fornitura di
+zucchero
+
+Mancanza del contratto
+
+c. Superficie contrattuale
+relativa alla produzione di
+sementi
+
+Valore troppo basso
+
+Correzione tenendo conto
+dell’indicazione corretta
+e, in più, riduzione di
+500 fr.
+La coltura non è stata
+120 % dei contributi per
+raccolta o il raccolto non singole colture interessati
+è stato effettuato al
+regolare stadio di maturazione oppure non ha avuto
+luogo una valorizzazione
+regolare del raccolto
+(valorizzazione agricola,
+tecnica o industriale)
+
+100 % dei contributi per
+singole colture per barbabietole da zucchero
+Quantitativo contrattuale Correzione tenendo conto
+discrepante
+dell’indicazione corretta
+
+Valore troppo alto
+
+Correzione tenendo conto
+dell’indicazione corretta
+Correzione tenendo conto
+dell’indicazione corretta
+e, in più, riduzione pari
+all’ammontare della
+differenza di contributo
+(valore dichiarato meno
+valore esatto)
+
+Indicazioni sulle dimensioni delle superfici con contributi per singole colture
+Lacuna per il punto di controllo
+
+Riduzione
+
+Dichiarazione non corretta
+Valore troppo basso
+delle dimensioni della superficie
+Valore troppo alto
+
+Correzione tenendo conto
+dell’indicazione corretta
+Correzione tenendo conto
+dell’indicazione corretta
+e, in più, riduzione pari
+all’ammontare della
+differenza di contributo
+(valore dichiarato meno
+valore esatto)
+
+11
+
+910.17
+2.7
+
 Promovimento dell’agricoltura in generale
+
+Controllo in azienda
+Lacuna per il punto di controllo
+
+2.8
+
+a. Intralcio ai controlli; maggior dispendio a causa di
+collaborazione insufficiente
+o minacce
+
+Collaborazione insuffi- 10 % di tutti i contributi
+ciente o minacce nel
+per singole colture, min.
+settore PER o protezione 500 fr., max. 10 000 fr.
+degli animali
+10 % dei contributi per
+Altri settori per
+singole colture interessati,
+min. 200 fr., max. 2000 fr.
+contributi per singole
+colture
+
+b. Diniego del controllo
+
+Diniego nel settore PER
+o protezione degli
+animali
+Altri settori per
+contributi per singole
+colture
+
+100 % di tutti i contributi
+per singole colture
+120 % dei contributi per
+singole colture interessati
+
+Gestione nell’azienda
+Lacuna per il punto di controllo
+
+12
+
+Riduzione
+
+Riduzione
+
+a. Superficie non gestita
+dall’azienda. L’azienda non
+gestisce la superficie per
+proprio conto e a proprio
+rischio e pericolo (art. 16
+OTerm [RS 910.91])
+
+L’azienda ha messo la
+Correzione tenendo conto
+superficie a disposizione dell’indicazione corretta
+di un altro gestore (a
+e, in più, riduzione di 500
+titolo oneroso o gratuito) fr./ha di superficie interessata
+
+b. Superfici gestite in modo
+inadeguato (art. 16 OTerm)
+
+La superficie non è
+Esclusione della superfigestita, è infestata da
+cie dalla SAU, nessun
+malerbe o è abbandonata contributo su tale superficie
