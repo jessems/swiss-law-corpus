@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "411.61"
 title: "Gesetz über Beitragsleistungen an die Schulgemeinden"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/90494/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/90499/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18219"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Gesetz über Beitragsleistungen an die Schulgemeinden
 (Beitragsgesetz)
-vom 3. März 2010 (Stand 1. Januar 2011)
+vom 3. März 2010 (Stand 1. Januar 2015)
 
 1. Beitragssystem
 § 1
@@ -68,17 +68,15 @@ Beitrag angerechnet.
 Zuschlag für sonderpädagogische Massnahmen
 1 Zur Deckung der Kosten der sonderpädagogischen Massnahmen wird ein Zuschlag
 zur Besoldungspauschale gewährt. Dieser beträgt im Durchschnitt bei:
-1.
-Volksschulgemeinden: 24 %;
-2.
-Primarschulgemeinden: 30 %;
+1. * Volksschulgemeinden: 23 %;
+2. * Primarschulgemeinden: 28 %;
 3.
 Sekundarschulgemeinden: 15 %.
 2 Der Zuschlag wird jährlich je nach Anteil ausländischer Schülerinnen und Schüler
 einer Schulgemeinde aus fremdsprachigen Ländern um maximal einen Drittel nach
 oben oder unten angepasst. Der Regierungsrat legt den Prozentsatz fest.
-3 Entstehen einer Schulgemeinde auf Grund nicht beeinflussbarer Faktoren für
-sonderpädagogische Massnahmen Kosten, die über dem Zuschlag nach Absatz 1 liegen, kann das Departement auf Gesuch hin den Zuschlag befristet erhöhen.
+3 Entstehen einer Schulgemeinde auf Grund nicht beeinflussbarer Faktoren für sonderpädagogische Massnahmen Kosten, die über dem Zuschlag nach Absatz 1 liegen,
+kann das Departement auf Gesuch hin den Zuschlag befristet erhöhen.
 § 7
 Betriebspauschale
 1 Die Betriebspauschale berechnet sich pro Schülerin oder Schüler einer Schulstufe
@@ -144,7 +142,8 @@ Beitragsleistungen an die Schulgemeinden (Beitragsgesetz)
 Sonderschulung
 1 Der Kanton finanziert die Sonderschulung, unter Vorbehalt von Platzierungen aus
 sozialen Gründen oder Platzierungen durch nichtschulische Behörden. Er finanziert
-die heilpädagogische Früherziehung, spezielle Unterstützungsangebote und die Spitalschulung.
+die heilpädagogische Früherziehung, spezielle Unterstützungsangebote und die
+Spitalschulung.
 2 Werden Sonderschulungsmassnahmen in der Regelschule durchgeführt, erhält die
 Schulgemeinde mindestens die dreifache Besoldungspauschale.
 § 13
@@ -209,7 +208,7 @@ die Schulgemeinde die Beitragsberechtigung für das entsprechende Beitragsjahr v
 
 § 23
 Übergangsrecht
-1 Beiträge an den Besoldungs- und Verwaltungsaufwand werden auf Grund der Daten des Jahres, in dem das Gesetz in Kraft tritt, berechnet. Die Auszahlung nach neu em Recht erfolgt im Jahr, das dem Inkrafttreten folgt.
+1 Beiträge an den Besoldungs- und Verwaltungsaufwand werden auf Grund der Daten des Jahres, in dem das Gesetz in Kraft tritt, berechnet. Die Auszahlung nach neuem Recht erfolgt im Jahr, das dem Inkrafttreten folgt.
 2 Der Gebäudeaufwand gemäss § 7 Absatz 1 Ziffer 2 wird bis zum Beitragsjahr 2011
 ersetzt durch individuelle Ansätze je Schulgemeinde.
 
@@ -242,3 +241,35 @@ in Kraft1).
 6
 
 In Kraft gesetzt auf den 1. Januar 2011.
+
+Beitragsleistungen an die Schulgemeinden (Beitragsgesetz)
+
+411.61
+
+Änderungstabelle - Nach Paragraph
+Element
+Erlass
+§ 6 Abs. 1, 1.
+§ 6 Abs. 1, 2.
+
+Beschluss
+03.03.2010
+12.03.2014
+12.03.2014
+
+Inkrafttreten
+01.01.2011
+01.01.2015
+01.01.2015
+
+Änderung
+Erstfassung
+geändert
+geändert
+
+Amtsblatt
+ABl. 10/2010
+12/2014
+12/2014
+
+7
