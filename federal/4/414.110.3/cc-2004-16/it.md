@@ -4,8 +4,8 @@ sr: "414.110.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/16"
 title: "Ordinanza del 19 novembre 2003 sul settore dei politecnici federali (Ordinanza sul settore dei PF)"
 lang: "it"
-version: "2013-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/16/20130701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-16-20130701-it-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/16/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-16-20150101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sul settore dei politecnici federali
 414.110.3
 
 (Ordinanza sul settore dei PF)
-del 19 novembre 2003 (Stato 1° luglio 2013)
+del 19 novembre 2003 (Stato 1° gennaio 2015)
 
 Il Consiglio federale svizzero,
 visto l’articolo 39 capoverso 2 della legge del 4 ottobre 19911 sui PF,
@@ -126,7 +126,7 @@ Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 201
 (RU 2013 1797).
 RS 172.220.113
 
-Settore dei politecnici federali
+O sul settore dei politecnici federali
 
 414.110.3
 
@@ -257,7 +257,9 @@ di esercitare occupazioni accessorie a titolo gratuito deve essere
 notificata al Consiglio dei PF se tali occupazioni:
 a.
 
-potrebbero ridurre la capacità di rendimento ai sensi dell’articolo 11 capoverso 3 dell’ordinanza del 19 dicembre 2003 sulla retribuzione dei quadri;
+potrebbero ridurre la capacità di rendimento ai sensi dell’articolo 11
+capoverso 3 dell’ordinanza del 19 dicembre 2003 sulla retribuzione dei
+quadri;
 
 b.
 
@@ -289,7 +291,7 @@ RS 220
 Introdotto dal n. I dell’O del 14 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 1797).
 RS 172.220.12
 
-Settore dei politecnici federali
+O sul settore dei politecnici federali
 
 414.110.3
 
@@ -380,163 +382,14 @@ Rapporto intermedio
 1 Alla metà del periodo considerato dal mandato di prestazioni, il DEFR effettua una
 
 valutazione intermedia globale dell’adempimento del mandato in base a valutazioni
-e ai rapporti annuali. In questo quadro il DEFR commissiona una valutazione a un
-gruppo internazionale e indipendente di esperti.
+e ai rapporti di gestione del Consiglio dei PF.19 In questo quadro il DEFR commissiona una valutazione a un gruppo internazionale e indipendente di esperti.
 2 I risultati del rapporto intermedio sono presi in considerazione per la definizione
 
 del mandato di prestazioni del periodo successivo.
 
-Sezione 5: Finanze del settore dei PF
-Art. 15
-
-Preventivo e consuntivo
-(art. 35 cpv. 1 legge sui PF)
-
-1 Il Consiglio dei PF allestisce, per il settore dei PF, il preventivo annuo consolidato
-
-e il consuntivo annuo consolidato.
-2 Il preventivo e il consuntivo del settore dei PF sono sottoposti per decisione alle
-
-Camere federali in allegato al preventivo e al consuntivo della Confederazione.
-Art. 16
-
-Struttura
-(art. 35 cpv. 1 legge sui PF)
-
-1 Il consuntivo del settore dei PF si compone degli elementi seguenti:
-
-a.
-
-il bilancio;
-
-b.
-
-il conto economico;
-
-c.
-
-il conto d’investimento;
-
-d.
-
-il conto del flusso di fondi;
-
-e.
-
-l’allegato.
-
-2 Il bilancio indica tutti gli attivi (attivi circolanti, attivi fissi) e tutti i passivi (capita-
-
-le estraneo, fondi vincolati e capitale proprio). Il consuntivo deve essere pareggiato a
-medio termine.
-
-6
-
-Settore dei politecnici federali
-
-414.110.3
-
-3 Il conto economico comprende le spese e i proventi dell’esercizio contabile.
-Quest’ultimo inizia il 1° gennaio e termina il 31 dicembre.
-4 Il conto d’investimento comprende le spese che costituiscono immobilizzazioni e
-
-gli introiti derivanti dall’alienazione di immobilizzazioni.
-5 Il conto del flusso di fondi mostra il flusso medio delle attività correnti (cash flow)
-
-e per le attività d’investimento e di finanziamento.
-6 Nell’allegato sono indicati i principi per la stesura del rendiconto, gli eventuali
-
-impegni e le partecipazioni a persone giuridiche di diritto privato o pubblico.
-Art. 17
-
-Prestazioni tra istituzioni del settore dei PF e servizi
-della Confederazione
-
-Le prestazioni fornite dai servizi della Confederazione al settore dei PF e le prestazioni fornite da istituzioni del settore dei PF ad altri servizi dell’Amministrazione
-federale sono fatturate reciprocamente.
-Art. 18
-
-Mezzi di terzi
-(art. 34c legge sui PF)
-
-1 Tutti i mezzi che non rientrano tra quelli versati dalla Confederazione sono consi-
-
-derati mezzi di terzi.
-2 Nella convenzione di tesoreria tra l’Amministrazione federale delle finanze e il
-
-settore dei PF sono disciplinati gli interessi corrisposti sui mezzi di terzi.
-Art. 19
-
-Tesoreria e traffico dei pagamenti
-(art. 40 cpv. 2 n. 1 legge sui PF)
-
-1
-
-L’Amministrazione federale delle finanze e il settore dei PF stipulano una convenzione di tesoreria.
-
-2 Il settore dei PF svolge i suoi pagamenti tramite conti gestiti da istituti finanziari di
-
-diritto pubblico o privato.
-Art. 19a19
-
-Gestione dei rischi
-
-1 I PF e gli istituti di ricerca provvedono a una gestione dei rischi.
-2 Il Consiglio dei PF disciplina mediante istruzioni i principi della gestione dei
-
-rischi. Stabilisce in particolare:
-
-19
-
-a.
-
-gli obiettivi della politica di gestione dei rischi e le responsabilità nella sua
-attuazione;
-
-b.
-
-l’individuazione dei rischi;
-
-c.
-
-la valutazione dei rischi;
-
-Introdotto dal n. I dell’O del 31 gen. 2007, in vigore dal 1° feb. 2007 (RU 2007 355).
-
-7
-
-414.110.3
-
-Scuola universitaria
-
-d.
-
-l’eliminazione e il finanziamento dei rischi;
-
-e.
-
-il controllo dei rischi.
-
-3 I PF e gli istituti di ricerca assumono essi stessi i loro rischi; sono fatti salvi il
-
-capoverso 4 e disposizioni di leggi speciali.
-4 Qualora nei PF o negli istituti di ricerca sopravvenga un sinistro che compromette
-
-l’adempimento dei compiti stabiliti nella legislazione federale, il Consiglio dei PF,
-previa consultazione dell’Amministrazione federale delle finanze (AFF), propone al
-DEFR all’attenzione del Consiglio federale:
-a.
-
-un adeguamento del mandato di prestazioni (art. 33 cpv. 5 legge PF); o
-
-b.
-
-un aumento del contributo finanziario della Confederazione ed eventualmente del limite di spesa (art. 34b legge PF).
-
-5 Il Consiglio dei PF informa la Segreteria generale del DEFR e l’AFF in caso di
-
-sviluppi importanti della situazione dei rischi e delle coperture assicurative relative
-ai PF e agli istituti di ricerca.
+Sezione 5: ...
+Art. 15 a 1920
+Art. 19a21
 
 Sezione 6: Disposizioni finali
 Art. 20
@@ -551,10 +404,28 @@ Disposizioni transitorie
 1 Il 1° gennaio 2005 i beni mobili acquisiti prima del 1° gennaio 2000 saranno trasferiti
 
 gratuitamente al settore dei PF e diverranno proprietà dei PF e degli istituti di ricerca.
-2 Le disposizioni emanate in virtù dell’ordinanza del 6 dicembre 199920 sul settore
+19
+20
+21
+
+6
+
+Nuovo testo giusta l’art. 39 n. 1 dell’O del 5 dic. 2014 sulle finanze e sulla contabilità nel
+settore dei PF, in vigore dal 1° gen. 2015 (RU 2014 4579).
+Abrogati dall’art. 39 n. 1 dell’O del 5 dic. 2014 sulle finanze e sulla contabilità nel settore
+dei PF, con effetto dal 1° gen. 2015 (RU 2014 4579).
+Introdotto dal n. I dell’O del 31 gen. 2007 (RU 2007 355). Abrogato dall’art. 39 n. 1
+dell’O del 5 dic. 2014 sulle finanze e sulla contabilità nel settore dei PF, con effetto dal
+1° gen. 2015 (RU 2014 4579).
+
+O sul settore dei politecnici federali
+
+414.110.3
+
+2 Le disposizioni emanate in virtù dell’ordinanza del 6 dicembre 199922 sul settore
 
 dei PF restano in vigore fintanto che non saranno sostituite da nuove disposizioni
-emanate in virtù della modifica del 21 marzo 200321 della legge sui PF o della
+emanate in virtù della modifica del 21 marzo 200323 della legge sui PF o della
 presente ordinanza.
 3 Fino all’entrata in vigore dell’ordinanza del Consiglio dei PF sulla contabilità, si
 
@@ -566,17 +437,18 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2004.
 
-20
-21
-
-8
+22
+23
 
 [RU 2000 198]
 RU 2003 4265
 
-Settore dei politecnici federali
+7
 
 414.110.3
+
+Scuola universitaria
+
 Allegato
 (art. 20)
 
@@ -585,39 +457,41 @@ I
 Le seguenti ordinanze sono abrogate:
 1.
 
-Ordinanza del 6 dicembre 199922 sul settore dei PF,
+Ordinanza del 6 dicembre 199924 sul settore dei PF,
 
 2.
 
-Ordinanza del 13 gennaio 199323 sui PF,
+Ordinanza del 13 gennaio 199325 sui PF,
 
 3.
 
-Ordinanza del 13 gennaio 199324 sull’IFADPA,
+Ordinanza del 13 gennaio 199326 sull’IFADPA,
 
 4.
 
-Ordinanza IPS del 13 gennaio 199325,
+Ordinanza IPS del 13 gennaio 199327,
 
 5.
 
-Ordinanza del 13 gennaio 199326 sul FNP,
+Ordinanza del 13 gennaio 199328 sul FNP,
 
 6.
 
-Ordinanza del 13 gennaio 199327 sul LPMR.
+Ordinanza del 13 gennaio 199329 sul LPMR.
 
 II
 Le ordinanze qui appresso sono modificate come segue:
-…28
+…30
 
-22
-23
 24
 25
 26
 27
 28
+29
+30
+
+8
 
 [RU 2000 198, 2001 2197 all. n. II 5]
 [RU 1993 832, 1995 3852]
@@ -626,11 +500,3 @@ Le ordinanze qui appresso sono modificate come segue:
 [RU 1993 849]
 [RU 1993 853, 2002 1619]
 Le mod. possono essere consultate alla RU 2001 1789.
-
-9
-
-414.110.3
-
-10
-
-Scuola universitaria

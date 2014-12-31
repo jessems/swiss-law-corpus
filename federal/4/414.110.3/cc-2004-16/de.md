@@ -4,8 +4,8 @@ sr: "414.110.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/16"
 title: "Verordnung vom 19. November 2003 über den Bereich der Eidgenössischen Technischen Hochschulen (Verordnung ETH-Bereich)"
 lang: "de"
-version: "2013-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/16/20130701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-16-20130701-de-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/16/20150101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-16-20150101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Technischen Hochschulen
 414.110.3
 
 (Verordnung ETH-Bereich)
-vom 19. November 2003 (Stand am 1. Juli 2013)
+vom 19. November 2003 (Stand am 1. Januar 2015)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 39 Absatz 2 des ETH-Gesetzes vom 4. Oktober 19911,
@@ -53,6 +53,14 @@ d.
 als unabhängiges Beschwerdeorgan:
 die ETH-Beschwerdekommission.
 
+2. Abschnitt: ETH-Rat
+Art. 2
+
+Mitglieder des ETH-Rates
+(Art. 24 Abs. 1 und 2 ETH-Gesetz)
+
+1 Die Wahlverfügung des Bundesrats enthält den Beginn der Amtsdauer.
+
 AS 2004 305
 1
 SR 414.110
@@ -63,13 +71,6 @@ SR 414.110
 
 Hochschule
 
-2. Abschnitt: ETH-Rat
-Art. 2
-
-Mitglieder des ETH-Rates
-(Art. 24 Abs. 1 und 2 ETH-Gesetz)
-
-1 Die Wahlverfügung des Bundesrats enthält den Beginn der Amtsdauer.
 2 Die nicht vollamtlichen Mitglieder des ETH-Rates können ihre Tätigkeit bis zum
 
 Ende des Jahres ausüben, in dem sie 70 Jahre alt werden.
@@ -105,6 +106,17 @@ der eidgenössischen Räte (FinDel).6
 5 Im Übrigen finden die Vorschriften der Personalverordnung ETH-Bereich vom
 
 15. März 20017 sinngemäss Anwendung.
+Art. 4
+
+Planung, Steuerung und strategisches Controlling
+(Art. 25 Abs. 1 Bst. a und c ETH-Gesetz)
+
+1 Der ETH-Rat plant, steuert und kontrolliert auf strategischer Stufe (strategisches
+
+Controlling).
+2 Das strategische Controlling bezieht sich insbesondere auf den Leistungsauftrag
+
+und die Zielvereinbarungen.
 
 2
 3
@@ -125,21 +137,10 @@ Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013
 (AS 2013 1797).
 SR 172.220.113
 
-Verordnung ETH-Bereich
-
-Art. 4
-
 414.110.3
 
-Planung, Steuerung und strategisches Controlling
-(Art. 25 Abs. 1 Bst. a und c ETH-Gesetz)
+V ETH-Bereich
 
-1 Der ETH-Rat plant, steuert und kontrolliert auf strategischer Stufe (strategisches
-
-Controlling).
-2 Das strategische Controlling bezieht sich insbesondere auf den Leistungsauftrag
-
-und die Zielvereinbarungen.
 Art. 5
 
 Anträge
@@ -187,25 +188,6 @@ der Direktoren und Direktorinnen der Forschungsanstalten
 2 Für die Begründung und die Beendigung des Arbeitsverhältnisses der Schulpräsi-
 
 denten und Schulpräsidentinnen der ETH und der Direktoren und Direktorinnen der
-
-8
-
-9
-10
-
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
-Fassung gemäss Ziff. I der V vom 31. Jan. 2007, in Kraft seit 1. Febr. 2007
-(AS 2007 355).
-Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013
-(AS 2013 1797).
-
-3
-
-414.110.3
-
-Hochschule
-
 Forschungsanstalten gilt Artikel 14 Absätze 2 und 3 BPG11; vorbehalten bleibt
 Artikel 28 Absatz 2 des ETH-Gesetzes vom 4. Oktober 1991.
 3 Das Arbeitsverhältnis endet beim Erreichen der Altersgrenze nach Artikel 21
@@ -213,6 +195,29 @@ AHVG12. In Ausnahmefällen kann der Bundesrat das Arbeitsverhältnis im Einverst
 4 Bei unverschuldeter Auflösung des Arbeitsverhältnisses und bei Beendigung im
 
 gegenseitigen Einvernehmen kann eine Entschädigung im Umfang von höchstens
+
+8
+
+9
+10
+11
+12
+
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+Fassung gemäss Ziff. I der V vom 31. Jan. 2007, in Kraft seit 1. Febr. 2007
+(AS 2007 355).
+Fassung gemäss Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1797).
+SR 172.220.1
+SR 831.10
+
+3
+
+414.110.3
+
+Hochschule
+
 einem Jahreslohn ausgerichtet werden. Bei der Bemessung der Entschädigung sind
 insbesondere zu berücksichtigen:
 a.
@@ -254,16 +259,6 @@ und -präsidentinnen der ETH sowie die Direktoren und Direktorinnen der Forschun
 2 Die vorgesehene Ausübung unentgeltlicher Nebenbeschäftigungen ist dem ETH-
 
 Rat zu melden, wenn diese:
-
-11
-12
-13
-14
-15
-16
-
-4
-
 a.
 
 die Leistungsfähigkeit im Sinne von Artikel 11 Absatz 3 der Kaderlohnverordnung vom 19. Dezember 2003 vermindern würden;
@@ -272,18 +267,6 @@ b.
 
 zu Interessenkonflikten nach Artikel 11 Absatz 4 der Kaderlohnverordnung
 vom 19. Dezember 2003 führen könnten.
-
-SR 172.220.1
-SR 831.10
-SR 172.220.113
-SR 220
-Eingefügt durch Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013
-(AS 2013 1797).
-SR 172.220.12
-
-Verordnung ETH-Bereich
-
-414.110.3
 
 3 Zu melden ist auch die vorgesehene Ausübung von Nebenbeschäftigungen, die den
 
@@ -296,6 +279,24 @@ Zuständigkeiten gemäss Artikel 11 Absatz 2 der Kaderlohnverordnung vom
 5 Soweit gemäss Artikel 11 Absatz 5 der Kaderlohnverordnung vom 19. Dezember
 
 2003 das Einkommen aus Nebenbeschäftigungen abzuliefern ist, erfolgt die Ablieferung an diejenige ETH oder Forschungsanstalt, der die betroffene Person angehört.
+
+13
+14
+15
+16
+
+4
+
+SR 172.220.113
+SR 220
+Eingefügt durch Ziff. I der V vom 14. Juni 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1797).
+SR 172.220.12
+
+414.110.3
+
+V ETH-Bereich
+
 6 Der Bundesrat entscheidet auf Gesuch hin über den ganzen oder teilweisen Ver-
 
 zicht auf Ablieferung des Einkommens aus Nebenbeschäftigungen.
@@ -333,6 +334,18 @@ Art. 11
 2 Für die Änderung des Leistungsauftrages gelten die Bestimmungen von Artikel 10
 
 sinngemäss.
+Art. 12
+
+Zielvereinbarungen und Mittelzuteilung
+(Art. 33a ETH-Gesetz)
+
+1 Gestützt auf die Vorgaben des Leistungsauftrags und auf den Zahlungsrahmen
+
+schliesst der ETH-Rat mit den ETH und den Forschungsanstalten Zielvereinbarungen für die Dauer von vier Jahren ab. Er berücksichtigt dabei seine strategische
+Planung und die genehmigten Entwicklungspläne der ETH und der Forschungsanstalten. Kommt keine Einigkeit zustande, so entscheidet der ETH-Rat.
+2 Im Rahmen der Zielvereinbarungen erfolgt die Mittelzuteilung auf die ETH und
+
+die Forschungsanstalten auf der Basis des Zahlungsrahmens.
 
 17
 18
@@ -345,20 +358,9 @@ Aufgehoben durch Ziff. I der V vom 14. Juni 2013, mit Wirkung seit 1. Juli 2013
 5
 
 414.110.3
-Art. 12
 
 Hochschule
 
-Zielvereinbarungen und Mittelzuteilung
-(Art. 33a ETH-Gesetz)
-
-1 Gestützt auf die Vorgaben des Leistungsauftrags und auf den Zahlungsrahmen
-
-schliesst der ETH-Rat mit den ETH und den Forschungsanstalten Zielvereinbarungen für die Dauer von vier Jahren ab. Er berücksichtigt dabei seine strategische
-Planung und die genehmigten Entwicklungspläne der ETH und der Forschungsanstalten. Kommt keine Einigkeit zustande, so entscheidet der ETH-Rat.
-2 Im Rahmen der Zielvereinbarungen erfolgt die Mittelzuteilung auf die ETH und
-
-die Forschungsanstalten auf der Basis des Zahlungsrahmens.
 3 Der ETH-Rat reserviert vor der Mittelzuteilung auf die ETH und die Forschungs-
 
 anstalten die Mittel für die eigene Verwaltung, den Betrieb der ETH-Beschwerdekommission und einen Betrag für Anreiz- und Anschubfinanzierungen.
@@ -379,163 +381,18 @@ Art. 14
 Zwischenbericht
 (Art. 34a ETH-Gesetz)
 
-1 Das WBF nimmt auf der Grundlage von Evaluationen und der Jahresberichte eine
+1 Das WBF nimmt auf der Grundlage von Evaluationen und der Geschäftsberichte
 
-generelle Zwischenbeurteilung der Auftragserfüllung in der Hälfte der Leistungsperiode vor. In diesem Rahmen veranlasst das WBF eine Evaluation durch eine unabhängige, internationale Expertengruppe.
+des ETH-Rates eine generelle Zwischenbeurteilung der Auftragserfüllung in der
+Hälfte der Leistungsperiode vor.19 In diesem Rahmen veranlasst das WBF eine
+Evaluation durch eine unabhängige, internationale Expertengruppe.
 2 Der Zwischenbericht ist bei der Ausgestaltung des Leistungsauftrags für die fol-
 
 gende Periode zu berücksichtigen.
 
-5. Abschnitt: Finanzhaushalt des ETH-Bereiches
-Art. 15
-
-Voranschlag und Rechnung
-(Art. 35 Abs. 1 ETH-Gesetz)
-
-1 Der ETH-Rat erstellt für den ETH-Bereich den jährlichen konsolidierten Voran-
-
-schlag und die jährliche konsolidierte Rechnung.
-2 Voranschlag und Rechnung werden den eidgenössischen Räten als Anhang zu
-
-Voranschlag und Rechnung der Eidgenossenschaft zum Beschluss unterbreitet.
-
-6
-
-Verordnung ETH-Bereich
-
-Art. 16
-
-414.110.3
-
-Gliederung
-(Art. 35 Abs. 1 ETH-Gesetz)
-
-1 Die Rechnung des ETH-Bereiches setzt sich zusammen aus:
-
-a.
-
-der Bilanz;
-
-b.
-
-der Erfolgsrechnung;
-
-c.
-
-der Investitionsrechnung;
-
-d.
-
-der Mittelflussrechnung;
-
-e.
-
-dem Anhang.
-
-2 Die Bilanz erfasst sämtliche Aktiven (Umlaufvermögen, Anlagevermögen) und
-
-Passiven (Fremdkapital, zweckgebundenes Fondskapital sowie das Eigenkapital).
-Die Rechnung ist mittelfristig auszugleichen.
-3 Die Erfolgsrechnung enthält den Aufwand und den Ertrag einer Rechnungsperiode.
-
-Die Rechnungsperiode beginnt am 1. Januar und endet mit dem 31. Dezember.
-4 Die Investitionsrechnung enthält jene Ausgaben, die Anlagevermögen schaffen,
-
-sowie die Einnahmen aus der Veräusserung von Anlagevermögen.
-5 Die
-
-Mittelflussrechnung zeigt den Mittelfluss aus laufenden Aktivitäten (Cash
-Flow), aus Investitions- und aus Finanzierungsaktivitäten.
-
-6 Im Anhang erscheinen die Grundsätze der Rechnungslegung, die Eventualverbind-
-
-lichkeiten sowie die Beteiligungen an juristischen Personen des öffentlichen und
-privaten Rechts.
-Art. 17
-
-Dienstleistungen zwischen Institutionen des ETH-Bereichs und
-Dienststellen des Bundes
-
-Leistungen von Dienststellen des Bundes zu Gunsten des ETH-Bereiches sowie
-Leistungen von Institutionen des ETH-Bereiches zu Gunsten der übrigen Bundesverwaltung werden gegenseitig in Rechnung gestellt.
-Art. 18
-
-Drittmittel
-(Art. 34c ETH-Gesetz)
-
-1 Als Drittmittel gelten alle Mittel, die nicht vom Finanzierungsbeitrag des Bundes
-
-stammen.
-2 Die Tresorerievereinbarung zwischen der Eidgenössischen Finanzverwaltung und
-
-dem ETH-Bereich regelt die Verzinsung von Drittmitteln.
-Art. 19
-
-Tresorerie und Zahlungsverkehr
-(Art. 40 Abs. 2 Ziff. 1 ETH-Gesetz)
-
-1 Die Eidgenössische Finanzverwaltung und der ETH-Bereich schliessen eine Treso-
-
-rerievereinbarung ab.
-2 Der Zahlungsverkehr des ETH-Bereiches erfolgt über Konten bei privat- oder
-
-öffentlichrechtlichen Finanzinstituten.
-7
-
-414.110.3
-Art. 19a19
-
-Hochschule
-
-Risikomanagement
-
-1 Die ETH und die Forschungsanstalten betreiben ein Risikomanagement.
-2 Der ETH-Rat regelt die Grundzüge des Risikomanagements in Weisungen. Er legt
-
-insbesondere fest:
-a.
-
-die Ziele der Risikopolitik und die Verantwortlichkeiten bei deren Umsetzung;
-
-b.
-
-die Risikoerfassung;
-
-c.
-
-die Risikobewertung;
-
-d.
-
-die Risikobewältigung und -finanzierung;
-
-e.
-
-das Risikocontrolling.
-
-3 Die
-
-ETH und die Forschungsanstalten tragen ihre Risiken selber; vorbehalten
-bleiben Absatz 4 und spezialgesetzliche Bestimmungen.
-
-4 Tritt bei den ETH oder bei den Forschungsanstalten ein Schadenereignis ein, das
-
-die Erfüllung ihrer in der Bundesgesetzgebung verankerten Aufgaben gefährdet, so
-beantragt der ETH-Rat nach Konsultation der Eidgenössischen Finanzverwaltung
-(EFV) beim WBF zuhanden des Bundesrates:
-a.
-
-eine Anpassung des Leistungsauftrags (Art. 33 Abs. 5 ETH-Gesetz); oder
-
-b.
-
-eine Erhöhung des Finanzierungsbeitrags des Bundes und nötigenfalls des
-Zahlungsrahmens (Art. 34b ETH-Gesetz).
-
-5 Der ETH-Rat informiert das Generalsekretariat des WBF und die EFV über we-
-
-sentliche Entwicklungen der Risikosituation und der Versicherungsdeckungen bei
-den ETH und bei den Forschungsanstalten.
+5. Abschnitt: …
+Art. 15–1920
+Art. 19a21
 
 6. Abschnitt: Schlussbestimmungen
 Art. 20
@@ -543,6 +400,23 @@ Art. 20
 Aufhebung und Änderung bisherigen Rechts
 
 Die Aufhebung und die Änderung bisherigen Rechts werden im Anhang geregelt.
+
+19
+20
+21
+
+6
+
+Fassung gemäss Art. 39 Ziff. 1 der V vom 5. Dez. 2014 über das Finanz- und Rechnungswesen des ETH-Bereichs, in Kraft seit 1. Jan. 2015 (AS 2014 4579).
+Aufgehoben durch Art. 39 Ziff. 1 der V vom 5. Dez. 2014 über das Finanz- und Rechnungswesen des ETH-Bereichs, mit Wirkung seit 1. Jan. 2015 (AS 2014 4579).
+Eingefügt durch Ziff. I der V vom 31. Jan. 2007 (AS 2007 355). Aufgehoben durch
+Art. 39 Ziff. 1 der V vom 5. Dez. 2014 über das Finanz- und Rechnungswesen des
+ETH-Bereichs, mit Wirkung seit 1. Jan. 2015 (AS 2014 4579).
+
+414.110.3
+
+V ETH-Bereich
+
 Art. 21
 
 Übergangsbestimmungen
@@ -551,21 +425,9 @@ Art. 21
 
 unentgeltlich dem ETH-Bereich zugewiesen beziehungsweise ins Eigentum der
 ETH und der Forschungsanstalten überführt.
-
-19
-
-8
-
-Eingefügt durch Ziff. I der V vom 31. Jan. 2007, in Kraft seit 1. Febr. 2007
-(AS 2007 355).
-
-Verordnung ETH-Bereich
-
-414.110.3
-
 2 Bestimmungen, die gestützt auf die Verordnung ETH-Bereich vom 6. Dezember
 
-199920 erlassen worden sind, bleiben solange in Kraft, bis sie durch neue Bestimmungen ersetzt worden sind, die gestützt auf die Änderung vom 21. März 200321 des
+199922 erlassen worden sind, bleiben solange in Kraft, bis sie durch neue Bestimmungen ersetzt worden sind, die gestützt auf die Änderung vom 21. März 200323 des
 ETH-Gesetzes oder gestützt auf die vorliegende Verordnung erlassen werden.
 3 Bis zum Inkrafttreten der Verordnung des ETH-Rates zum Rechnungswesen gelten
 
@@ -576,13 +438,13 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2004 in Kraft.
 
-20
-21
+22
+23
 
 [AS 2000 198]
 AS 2003 4265
 
-9
+7
 
 414.110.3
 
@@ -596,41 +458,41 @@ I
 Folgende Verordnungen werden aufgehoben:
 1.
 
-Verordnung ETH-Bereich vom 6. Dezember 199922;
+Verordnung ETH-Bereich vom 6. Dezember 199924;
 
 2.
 
-ETH-Verordnung vom 13. Januar 199323;
+ETH-Verordnung vom 13. Januar 199325;
 
 3.
 
-EAWAG-Verordnung vom 13. Januar 199324;
+EAWAG-Verordnung vom 13. Januar 199326;
 
 4.
 
-PSI-Verordnung vom 13. Januar 199325;
+PSI-Verordnung vom 13. Januar 199327;
 
 5.
 
-WSL-Verordnung vom 13. Januar 199326;
+WSL-Verordnung vom 13. Januar 199328;
 
 6.
 
-EMPA-Verordnung vom 13. Januar 199327.
+EMPA-Verordnung vom 13. Januar 199329.
 
 II
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…28
+…30
 
-22
-23
 24
 25
 26
 27
 28
+29
+30
 
-10
+8
 
 [AS 2000 198, 2001 2197 Anhang Ziff. II 5]
 [AS 1993 832, 1995 3852]
