@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "421.010"
 title: "Verordnung zum Schulgesetz"
 lang: "rm"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/47706/rm"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/47712/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8976"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 421.010
 
 Ordinaziun tar la lescha da scola (ordinaziun da scola)
-dals 25-09-2012 (versiun dals 01-08-2013)
+dals 25-09-2012 (versiun dals 01-01-2015)
 
 sa basond sin l'art. 45 al. 1 da la constituziun chantunala 1) e sin l'art. 97 da la lescha
 davart las scolas popularas dal chantun Grischun (lescha da scola) 2)
@@ -453,7 +453,7 @@ Art. 34
 Classas da talent
 1
 L'admissiun da scolaras e da scolars en ina classa da talent è colliada cun premissas
-che vegnan fixadas dal departament.
+che vegnan fixadas da la regenza. *
 2
 Classas da talent pon vegnir manadas mo sin il stgalim secundar I.
 Art. 35
@@ -1009,37 +1009,45 @@ Questa ordinaziun entra en vigur il 1. d'avust 2013.
 Tabella da las modificaziuns - tenor conclus
 Conclus
 25-09-2012
+16-12-2014
 
 20
 
 Entrada en vigur
 01-08-2013
+01-01-2015
 
 Element
 relasch
+Art. 34 al. 1
 
 Modificaziun
 emprima versiun
+midada
 
 Publicaziun en la CUL
--
+2014-037
 
 421.010
 
 Tabella da las modificaziuns - tenor element
 Element
 relasch
+Art. 34 al. 1
 
 Conclus
 25-09-2012
+16-12-2014
 
 Entrada en vigur
 01-08-2013
+01-01-2015
 
 Modificaziun
 emprima versiun
+midada
 
 Publicaziun en la CUL
--
+2014-037
 
 21

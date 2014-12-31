@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "421.010"
 title: "Verordnung zum Schulgesetz"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/47706/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/47712/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8976"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 421.010
 
 Verordnung zum Schulgesetz (Schulverordnung)
-Vom 25. September 2012 (Stand 1. August 2013)
+Vom 25. September 2012 (Stand 1. Januar 2015)
 
 Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung1) und Art. 97 des Gesetzes für die
 Volksschulen des Kantons Graubünden (Schulgesetz) 2)
@@ -82,8 +82,7 @@ Vorverlegung und Aufschub Eintritt in Kindergarten
 Schulträgerschaften können auch Kinder in die Kindergartenstufe aufnehmen, die
 bis zum 31. Dezember des laufenden Kalenderjahres das vierte Altersjahr erfüllen.
 2
-Der Schulrat kann den Besuch des Kindergartens nach Anhören der Erziehungsberechtigten um ein Jahr aufschieben, sofern ein schulpsychologisches Gutachten bescheinigt, dass die Voraussetzungen für den Kindergarteneintritt gemäss
-Entwicklungsstand nicht erfüllt sind und eine Sonderschulung ausser Betracht fällt.
+Der Schulrat kann den Besuch des Kindergartens nach Anhören der Erziehungsberechtigten um ein Jahr aufschieben, sofern ein schulpsychologisches Gutachten bescheinigt, dass die Voraussetzungen für den Kindergarteneintritt gemäss Entwicklungsstand nicht erfüllt sind und eine Sonderschulung ausser Betracht fällt.
 Art. 8
 Vorverlegung und Aufschub Eintritt in Primarstufe
 1
@@ -219,7 +218,8 @@ a)
 b)
 16 Schülerinnen und Schüler bei einer zwei- oder dreiklassigen Abteilung.
 5
-Eine Handarbeits- und Hauswirtschaftsabteilung darf in der Regel nicht mehr zählen als:
+Eine Handarbeits- und Hauswirtschaftsabteilung darf in der Regel nicht mehr
+zählen als:
 a)
 14 Schülerinnen und Schüler bei einer einklassigen Abteilung;
 b)
@@ -303,7 +303,7 @@ Naturlehre, Geographie, Geschichte/ Staats- und Wirtschaftskunde, Hauswirtschaft
 Bildnerisches Gestalten, Handarbeit (Handarbeit textil und Werken), Singen und
 Musik, Sporterziehung, Grundlagen der Informatik.
 2
-Als Wahlpflichtfächer und Wahlfächer können bei einer Beteiligung von mindestens fünf Schülerinnen und Schülern und bei Verfügbarkeit der erforderlichen Lehrpersonen erteilt werden: Lern- und Arbeitstechnik, Chor/Orchester, weitere Fremdsprachen (Italienisch, Romanisch, Französisch), Geometrisches Zeichnen, Handarbeit (Handarbeit textil und Werken), Hauswirtschaft, Tastaturschreiben, Mathematisches Praktikum, Natur- und Heimatkundliches Praktikum, Technisches Praktikum,
+Als Wahlpflichtfächer und Wahlfächer können bei einer Beteiligung von mindestens fünf Schülerinnen und Schülern und bei Verfügbarkeit der erforderlichen Lehr personen erteilt werden: Lern- und Arbeitstechnik, Chor/Orchester, weitere Fremdsprachen (Italienisch, Romanisch, Französisch), Geometrisches Zeichnen, Handarbeit (Handarbeit textil und Werken), Hauswirtschaft, Tastaturschreiben, Mathematisches Praktikum, Natur- und Heimatkundliches Praktikum, Technisches Praktikum,
 Theater/Darstellendes Spiel/Tanz, Sporterziehung, Wirtschaftskunde.
 3
 Landessprachen, welche nicht als Pflichtfächer aufgeführt sind, müssen unabhängig von der Anzahl Teilnehmenden als Wahlfächer angeboten werden, wobei Teile
@@ -382,7 +382,7 @@ ihrem Eintritt in die 4. Klasse einer Bündner Mittelschule einen vom Departemen
 Art. 34
 Talentklassen
 1
-Die Aufnahme von Schülerinnen und Schülern in eine Talentklasse ist an Voraussetzungen geknüpft, welche vom Departement bestimmt werden.
+Die Aufnahme von Schülerinnen und Schülern in eine Talentklasse ist an Voraussetzungen geknüpft, welche von der Regierung bestimmt werden. *
 2
 Talentklassen können nur auf der Sekundarstufe I geführt werden.
 Art. 35
@@ -450,8 +450,8 @@ Bei Überforderung einer Schülerin oder eines Schülers kann der Schulrat im Ei
 Art. 42
 Überspringen einer Klasse
 1
-Auf Grund eines Berichts der Klassenlehrperson zu Leistung und Entwicklungsstand einer Schülerin oder eines Schülers kann der Schulrat das Gesuch der Erziehungsberechtigten zum Überspringen einer Klasse bewilligen. Bei Unklarheiten
-oder wenn unter den Beteiligten keine Einigung zu erzielen ist, kann der Schulpsychologische Dienst beigezogen werden.
+Auf Grund eines Berichts der Klassenlehrperson zu Leistung und Entwicklungsstand einer Schülerin oder eines Schülers kann der Schulrat das Gesuch der Erziehungsberechtigten zum Überspringen einer Klasse bewilligen. Bei Unklarheiten oder
+wenn unter den Beteiligten keine Einigung zu erzielen ist, kann der Schulpsycholo gische Dienst beigezogen werden.
 Art. 43
 Übertrittsverfahren
 1
@@ -578,8 +578,8 @@ Die Garantiesumme für Personen- und Sachschäden zusammen hat mindestens
 Art. 54
 Schulausschluss
 1
-Der Schulrat hat vor dem Entscheid eines Schulausschlusses den Erziehungsberechtigten Gelegenheit zur schriftlichen oder mündlichen Stellungnahme zu
-geben. Er kann darauf verzichten, wenn sofortiges Handeln notwendig ist.
+Der Schulrat hat vor dem Entscheid eines Schulausschlusses den Erziehungsberechtigten Gelegenheit zur schriftlichen oder mündlichen Stellungnahme zu geben.
+Er kann darauf verzichten, wenn sofortiges Handeln notwendig ist.
 
 5. Die Lehrpersonen
 5.1. ANSTELLUNG UND PFLICHTEN
@@ -607,18 +607,17 @@ Freiwillige Weiterbildungskurse finden in der schul- beziehungsweise kindergarte
 Art. 58
 Weiterbildungsurlaub
 1
-Der Weiterbildungsurlaub ist an die Bedingung geknüpft, dass die Lehrperson während ihrer bisherigen Tätigkeit auf freiwilliger Basis Weiterbildungskurse besuchte,
-die insgesamt mindestens halb so lange wie der beantragte Urlaub dauerten.
+Der Weiterbildungsurlaub ist an die Bedingung geknüpft, dass die Lehrperson
+während ihrer bisherigen Tätigkeit auf freiwilliger Basis Weiterbildungskurse besuchte, die insgesamt mindestens halb so lange wie der beantragte Urlaub dauerten.
 2
 Der Schulbetrieb darf durch den Urlaub nicht beeinträchtigt werden.
 Art. 59
 Altersentlastung
 1
-Lehrpersonen mit einem Vollpensum wird ab dem 55. Altersjahr eine Altersentlastung von zwei Unterrichtseinheiten und ab dem 60. Altersjahr von drei Unterrichtseinheiten pro Woche gewährt. Die Altersentlastung wird ab Beginn des
-Schuljahres gewährt, in dem die Lehrperson das 55. beziehungsweise 60. Altersjahr
-erfüllt.
+Lehrpersonen mit einem Vollpensum wird ab dem 55. Altersjahr eine Altersentlastung von zwei Unterrichtseinheiten und ab dem 60. Altersjahr von drei Unterrichtseinheiten pro Woche gewährt. Die Altersentlastung wird ab Beginn des Schuljahres
+gewährt, in dem die Lehrperson das 55. beziehungsweise 60. Altersjahr erfüllt.
 2
-Die Altersentlastung gilt auch für Lehrpersonen, die bei mehreren Schulträgerschaften angestellt sind.
+Die Altersentlastung gilt auch für Lehrpersonen, die bei mehreren Schulträger schaften angestellt sind.
 Art. 60
 Auflösung Arbeitsverhältnis
 1
@@ -646,7 +645,7 @@ Finanzkraftsätze
 Für die Ermittlung der Kantonsbeiträge an Gemeindeverbände wird die Finanzkraft
 der beteiligten Gemeinden proportional zur Einwohnerzahl gewichtet.
 2
-Als Grundlage für die Einwohnerzahl der Gemeinden dient die letzte ver fügbare
+Als Grundlage für die Einwohnerzahl der Gemeinden dient die letzte verfügbare
 eidgenössische Statistik des jährlichen Bevölkerungsstandes (STATPOP).
 3
 Die statistischen Grundlagen für die Ermittlung der für die Gemeindeverbände
@@ -699,7 +698,8 @@ Art. 66
 Die Ausgangssätze der Zusatzpauschalen für Kleinschulen betragen maximal für
 die Primarstufe 12 000 Franken und für die Sekundarstufe I 3000 Franken. Massgebend ist die Gesamtschülerzahl pro Standort.
 2
-Das Produkt aus der Schülerzahl multipliziert mit dem jeweiligen Ausgangssatz gemäss Absatz 1 reduziert sich linear mit der Schülerzahl auf null Franken bei 66
+Das Produkt aus der Schülerzahl multipliziert mit dem jeweiligen Ausgangssatz
+gemäss Absatz 1 reduziert sich linear mit der Schülerzahl auf null Franken bei 66
 Schülerinnen und Schülern.
 Art. 67
 Zusatzpauschale für Talschaftssekundarschulen
@@ -708,9 +708,8 @@ Anrechenbar als Zusatzpauschalen für Talschaftssekundarschulen sind ausschliess
 Art. 68
 Gemeinde- und Elternbeiträge Sonderschulung
 1
-Die Kostenbeteiligung der Schulträgerschaften beträgt 21 Franken pro Kalendertag. Die Kostenbeteiligung der Erziehungsberechtigten für die Verpflegung
-und Betreuung beträgt bei interner Sonderschulung 10 Franken und bei externer
-Sonderschulung 5 Franken pro Aufenthaltstag.
+Die Kostenbeteiligung der Schulträgerschaften beträgt 21 Franken pro Kalendertag. Die Kostenbeteiligung der Erziehungsberechtigten für die Verpflegung und
+Betreuung beträgt bei interner Sonderschulung 10 Franken und bei externer Sonderschulung 5 Franken pro Aufenthaltstag.
 Art. 69
 
 Beiträge bei obligatorischer Weiterbildung und Weiterbildungsurlaub
@@ -728,7 +727,8 @@ Die Schulträgerschaften kommen für folgende Kosten auf:
 a)
 Entlöhnung der Lehrperson und der Stellvertretung;
 b)
-Reisekosten sowie Kosten für die auswärtige Unterkunft und Verpflegung gemäss einem vom Departement festzulegenden Ansatz.
+Reisekosten sowie Kosten für die auswärtige Unterkunft und Verpflegung
+gemäss einem vom Departement festzulegenden Ansatz.
 4
 Bei der obligatorischen Weiterbildung übernimmt der Kanton zusätzlich die Kosten
 für Kursunterlagen.
@@ -849,18 +849,22 @@ Diese Verordnung tritt auf den 1. August 2013 in Kraft.
 Änderungstabelle - Nach Beschluss
 Beschluss
 25.09.2012
+16.12.2014
 
 Inkrafttreten
 01.08.2013
+01.01.2015
 
 Element
 Erlass
+Art. 34 Abs. 1
 
 Änderung
 Erstfassung
+geändert
 
 AGS Fundstelle
--
+2014-037
 
 19
 
@@ -869,17 +873,21 @@ AGS Fundstelle
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 34 Abs. 1
 
 20
 
 Beschluss
 25.09.2012
+16.12.2014
 
 Inkrafttreten
 01.08.2013
+01.01.2015
 
 Änderung
 Erstfassung
+geändert
 
 AGS Fundstelle
--
+2014-037
