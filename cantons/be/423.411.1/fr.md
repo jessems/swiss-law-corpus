@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "423.411.1"
 title: "Kantonale Kulturförderungsverordnung"
 lang: "fr"
-version: "2014-12-01"
-source: "https://www.lexfind.ch/tolv/117675/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/117679/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21392"
 format: "pdf"
 ---
@@ -745,13 +745,14 @@ Merzligen, Mörigen, Müntschemier, Nidau, Oberwil bei Büren, Orpund, Pieterlen
 Radelfingen, Rapperswil (BE), Rüti bei Büren, Safnern, Scheuren, Schüpfen, Schwadernau,
 Seedorf (BE), Siselen, Studen, Sutz- Lattrigen, Täuffelen, Treiten, Tschugg, Twann-Tüscherz,
 Vinelz, Walperswil, Wengi, Worben.
-1.3 La sous-région Biel/Bienne-Jura bernois se compose des communes suivantes:
-Belprahon, Bévilard, Biel/Bienne, Champoz, Châtelat, Corcelles (BE), Corgémont, Cormoret,
-Cortébert, Court, Courtelary, Crémines, Eschert, Evilard, Grandval, La Ferrière, La Heutte, La
-Neuveville, Loveresse, Malleray, Monible, Mont-Tramelan, Moutier, Nods, Orvin, Perrefitte, Péry,
-Plateau de Diesse, Pontenet, Rebévelier, Reconvilier, Renan (BE), Roches (BE), Romont (BE),
-Saicourt, Saint-Imier, Sauge, Saules (BE), Schelten, Seehof, Sonceboz-Sombeval, Sonvilier,
-Sornetan, Sorvilier, Souboz, Tavannes, Tramelan, Villeret.
+1.3 La sous-région de Biel/Bienne-Jura bernois se compose des communes suivantes: [Teneur du
+12. 11. 2014]
+
+Belprahon, Biel/Bienne, Champoz, Corcelles (BE), Corgémont, Cormoret, Cortébert, Court,
+Courtelary, Crémines, Eschert, Evilard, Grandval, La Ferrière, La Neuveville, Loveresse, MontTramelan, Moutier, Nods, Orvin, Perrefitte, Péry-La Heutte, Petit-Val, Plateau de Diesse,
+Rebévelier, Reconvilier, Renan (BE), Roches (BE), Romont (BE), Saicourt, Saint-Imier, Sauge,
+Saules (BE), Schelten, Seehof, Sonceboz- Sombeval, Sonvilier, Sorvilier, Tavannes, Tramelan,
+Valbirse, Villeret.
 1.4 Les institutions culturelles suivantes sont soutenues par l'ensemble des communes de la région
 Biel/Bienne-Seeland-Jura bernois:
 a
@@ -905,5 +906,8 @@ ROB 13–103; en vigueur dès le 1. 1. 2014
 Modifications
 14.5.2014 O
 ROB 14–50; en vigueur dès le 1. 7. 2014
+
 17.9.2014 O
 ROB 14–83; en vigueur dès le 1. 12. 2014
+12.11.2014 O
+ROB 14–111 (II.); O sur les conférences régionales (OCR); en vigueur dès le 1. 1. 2015
