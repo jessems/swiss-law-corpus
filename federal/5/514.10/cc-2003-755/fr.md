@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/755"
 title: "Ordonnance du 5 décembre 2003 concernant l'équipement personnel des militaires (OEPM)"
 short: "OEPM"
 lang: "fr"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/755/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-755-20110101-fr-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/755/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-755-20150101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernant l’équipement personnel des militaires
 514.10
 
 (OEPM)
-du 5 décembre 2003 (Etat le 1er janvier 2011)
+du 5 décembre 2003 (Etat le 1er janvier 2015)
 
 Le Conseil fédéral suisse,
 vu les art. 110, al. 3, 114, al. 3, et 150, al. 1, de la loi fédérale du 3 février 1995
@@ -32,8 +32,7 @@ Art. 1
 2 Les membres du Corps des gardes-frontière peuvent également se procurer leur
 
 équipement complet ou des parties de l’équipement dans les réserves de l’armée. La
-présente ordonnance ainsi que les dispositions d’exécution du DDPS leur sont applicables par analogie dans la mesure où les effets d’équipement de l’armée sont
-concernés.
+présente ordonnance ainsi que les dispositions d’exécution du DDPS leur sont applicables par analogie dans la mesure où les effets d’équipement de l’armée sont concernés.
 3 Sont réglés dans des ordonnances particulières:
 
 a.
@@ -63,8 +62,8 @@ RO 2003 5137
 1
 RS 510.10
 2
-Nouvelle teneur selon le ch. I 12 de l’O du 3 déc. 2010, en vigueur depuis le 1er janv.
-2011 (RO 2010 5971).
+Nouvelle teneur selon le ch. I 12 de l’O du 3 déc. 2010, en vigueur depuis le
+1er janv. 2011 (RO 2010 5971).
 
 1
 
@@ -139,7 +138,7 @@ Nouvelle teneur selon le ch. I de l’O du 8 nov. 2006, en vigueur depuis le 1er
 Nouvelle teneur selon le ch. I de l’O du 8 nov. 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 4791).
 
-Equipement personnel des militaires - O
+Equipement personnel des militaires. O
 
 Art. 5
 
@@ -211,11 +210,11 @@ chologues traitants ou experts peuvent, s’ils ont connaissance d’éléments 
 
 Nouvelle teneur selon le ch. I de l’O du 8 nov. 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 4791).
-Introduit par le ch. I de l'O du 27 nov. 2009, en vigueur depuis le 1er janv. 2010
+Introduit par le ch. I de l’O du 27 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 6503).
 Introduit par le ch. I 12 de l’O du 3 déc. 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 5971).
-Nouvelle teneur selon le ch. I de l'O du 27 nov. 2009, en vigueur depuis le 1er janv. 2010
+Nouvelle teneur selon le ch. I de l’O du 27 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 6503).
 
 3
@@ -282,14 +281,14 @@ peuvent conserver en toute propriété les effets d’équipement.
 
 4
 
-Nouvelle teneur selon le ch. I 12 de l’O du 3 déc. 2010, en vigueur depuis le 1er janv.
-2011 (RO 2010 5971).
-Nouvelle teneur selon le ch. I de l'O du 27 nov. 2009, en vigueur depuis le 1er janv. 2010
+Nouvelle teneur selon le ch. I 12 de l’O du 3 déc. 2010, en vigueur depuis le
+1er janv. 2011 (RO 2010 5971).
+Nouvelle teneur selon le ch. I de l’O du 27 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 6503).
 Nouvelle teneur selon le ch. I de l’O du 8 nov. 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 4791).
 
-Equipement personnel des militaires - O
+Equipement personnel des militaires. O
 
 514.10
 
@@ -353,15 +352,16 @@ tion de tir:
 18
 19
 
-Nouvelle teneur selon le ch. I de l’O du 11 mars 2005 (RO 2005 1413).
+Nouvelle teneur selon le ch. I de l’O du 11 mars 2005, en vigueur depuis le 1er avr. 2005
+(RO 2005 1413).
 Nouvelle teneur selon le ch. I de l’O du 8 nov. 2006, en vigueur depuis le 1er janv. 2010
 (RO 2006 4791).
-Nouvelle teneur selon le ch. I de l'O du 27 nov. 2009, en vigueur depuis le 1er janv. 2010
+Nouvelle teneur selon le ch. I de l’O du 27 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 6503).
 RS 514.54
 Nouvelle teneur selon le ch. I de l’O du 8 nov. 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 4791).
-Introduit par le ch. I de l’O du 8 nov. 2006 (RO 2006 4791). Abrogé par le ch. I de l'O du
+Introduit par le ch. I de l’O du 8 nov. 2006 (RO 2006 4791). Abrogé par le ch. I de l’O du
 27 nov. 2009, avec effet au 1er janv. 2010 (RO 2009 6503).
 
 5
@@ -436,19 +436,20 @@ la BLA.
 
 6
 
-Nouvelle teneur selon le ch. I de l’O du 11 mars 2005 (RO 2005 1413).
-Nouvelle teneur selon le ch. I de l'O du 27 nov. 2009, en vigueur depuis le 1er janv. 2010
+Nouvelle teneur selon le ch. I de l’O du 11 mars 2005, en vigueur depuis le 1er avr. 2005
+(RO 2005 1413).
+Nouvelle teneur selon le ch. I de l’O du 27 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 6503).
 RS 514.54
-Introduit par le ch. I de l’O du 11 mars 2005 (RO 2005 1413).
-Introduit par le ch. I de l’O du 8 nov. 2006 (RO 2006 4791). Abrogé par le ch. I de l'O du
+Introduit par le ch. I de l’O du 11 mars 2005, en vigueur depuis le 1er avr. 2005
+(RO 2005 1413).
+Introduit par le ch. I de l’O du 8 nov. 2006 (RO 2006 4791). Abrogé par le ch. I de l’O du
 27 nov. 2009, avec effet au 1er janv. 2010 (RO 2009 6503).
-Abrogé par le ch. I de l’O du 8 nov. 2006, avec effet au 1er janv. 2007
-(RO 2006 4791).
-Nouvelle teneur selon le ch. I de l'O du 27 nov. 2009, en vigueur depuis le 1er janv. 2010
+Abrogé par le ch. I de l’O du 8 nov. 2006, avec effet au 1er janv. 2007 (RO 2006 4791).
+Nouvelle teneur selon le ch. I de l’O du 27 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 6503).
 
-Equipement personnel des militaires - O
+Equipement personnel des militaires. O
 
 Chapitre 4
 
@@ -475,11 +476,7 @@ c.
 
 le dépôt de l’équipement;
 
-d.
-
-l’utilisation d’effets d’équipement dans d’autres organisations et dans
-l’instruction hors du service;
-
+d.27 …
 e.
 
 la vente d’effets d’équipement aux militaires.
@@ -488,7 +485,7 @@ Art. 17
 
 Abrogation du droit antérieur
 
-L’ordonnance du 25 octobre 1995 concernant l’équipement personnel (OEPers)27 est
+L’ordonnance du 25 octobre 1995 concernant l’équipement personnel (OEPers)28 est
 abrogée.
 Art. 18
 
@@ -497,7 +494,9 @@ Entrée en vigueur
 La présente ordonnance entre en vigueur le 1er janvier 2004.
 
 27
+28
 
+Abrogée par le ch. I de l’O du 28 nov. 2014, avec effet au 1er janv. 2015 (RO 2014 4493).
 [RO 1995 5194, 1997 2626, 2002 8]
 
 7

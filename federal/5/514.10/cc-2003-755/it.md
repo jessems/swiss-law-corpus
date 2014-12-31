@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/755"
 title: "Ordinanza del 5 dicembre 2003 sull'equipaggiamento personale dei militari (OEPM)"
 short: "OEPM"
 lang: "it"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/755/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-755-20110101-it-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/755/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-755-20150101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’equipaggiamento personale dei militari
 514.10
 
 (OEPM)
-del 5 dicembre 2003 (Stato 1° gennaio 2011)
+del 5 dicembre 2003 (Stato 1° gennaio 2015)
 
 Il Consiglio federale svizzero,
 visti gli articoli 110 capoverso 3, 114 capoverso 3 e 150 capoverso 1
@@ -137,7 +137,7 @@ Nuovo testo giusta il n. I dell’O dell’8 nov. 2006, in vigore dal 1° gen. 2
 Nuovo testo giusta il n. I dell’O dell’8 nov. 2006, in vigore dal 1° gen. 2007
 (RU 2006 4791).
 
-Equipaggiamento personale dei militari – O
+Equipaggiamento personale dei militari. O
 
 Art. 5
 
@@ -214,9 +214,9 @@ psicologi curanti o incaricati di una perizia che vengono a conoscenza di segni 
 
 Nuovo testo giusta il n. I dell’O dell’8 nov. 2006, in vigore dal 1° gen. 2007
 (RU 2006 4791).
-Introdotto dal n. I dell'O del 27 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6503).
+Introdotto dal n. I dell’O del 27 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6503).
 Introdotto dal n. I 12 dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 5971).
-Nuovo testo giusta il n. I dell'O del 27 nov. 2009, in vigore dal 1° gen. 2010
+Nuovo testo giusta il n. I dell’O del 27 nov. 2009, in vigore dal 1° gen. 2010
 (RU 2009 6503).
 
 3
@@ -279,12 +279,12 @@ cittadinanza.
 
 Nuovo testo giusta il n. I 12 dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011
 (RU 2010 5971).
-Nuovo testo giusta il n. I dell'O del 27 nov. 2009, in vigore dal 1° gen. 2010
+Nuovo testo giusta il n. I dell’O del 27 nov. 2009, in vigore dal 1° gen. 2010
 (RU 2009 6503).
 Nuovo testo giusta il n. I dell’O dell’8 nov. 2006, in vigore dal 1° gen. 2007
 (RU 2006 4791).
 
-Equipaggiamento personale dei militari – O
+Equipaggiamento personale dei militari. O
 
 514.10
 
@@ -348,16 +348,17 @@ a.
 
 hanno diritto all’equipaggiamento o a parti di esso (art. 10);
 
-Nuovo testo giusta il n. I dell’O del’11 mar. 2005 (RU 2005 1413).
+Nuovo testo giusta il n. I dell’O dell’11 mar. 2005, in vigore il 1° apr. 2005
+(RU 2005 1413).
 Nuovo testo giusta il n. I dell’O dell’8 nov. 2006, in vigore dal 1° gen. 2010
 (RU 2006 4791).
-Nuovo testo giusta il n. I dell'O del 27 nov. 2009, in vigore dal 1° gen. 2010
+Nuovo testo giusta il n. I dell’O del 27 nov. 2009, in vigore dal 1° gen. 2010
 (RU 2009 6503).
 RS 514.54
 Nuovo testo giusta il n. I dell’O dell’8 nov. 2006, in vigore dal 1° gen. 2007
 (RU 2006 4791).
 Introdotto dal n. I dell’O dell’8 nov. 2006 (RU 2006 4791). Abrogato dal n. I
-dell'O del 27 nov. 2009, con effetto dal 1° gen. 2010 (RU 2009 6503).
+dell’O del 27 nov. 2009, con effetto dal 1° gen. 2010 (RU 2009 6503).
 
 5
 
@@ -406,12 +407,6 @@ Dal momento della cessione in proprietà dell’arma personale sono applicabili 
 disposizioni della legislazione sulle armi. I militari sono informati al riguardo dalla
 BLEs.
 
-Sezione 4: Disposizioni finali
-Art. 16
-
-Esecuzione
-
-Il DDPS emana prescrizioni completive ed esecutive concernenti segnatamente:
 20
 21
 22
@@ -422,21 +417,28 @@ Il DDPS emana prescrizioni completive ed esecutive concernenti segnatamente:
 
 6
 
-Nuovo testo giusta il n. I dell’O del’11 mar. 2005 (RU 2005 1413).
-Nuovo testo giusta il n. I dell'O del 27 nov. 2009, in vigore dal 1° gen. 2010
+Nuovo testo giusta il n. I dell’O dell’11 mar. 2005, in vigore il 1° apr. 2005
+(RU 2005 1413).
+Nuovo testo giusta il n. I dell’O del 27 nov. 2009, in vigore dal 1° gen. 2010
 (RU 2009 6503).
 RS 514.54
-Introdotto dal n. I dell’O dell’11 mar. 2005 (RU 2005 1413).
+Introdotto dal n. I dell’O dell’11 mar. 2005, in vigore il 1° apr. 2005 (RU 2005 1413).
 Introdotto dal n. I dell’O dell’8 nov. 2006 (RU 2006 4791). Abrogato dal n. I
-dell'O del 27 nov. 2009, con effetto dal 1° gen. 2010 (RU 2009 6503).
+dell’O del 27 nov. 2009, con effetto dal 1° gen. 2010 (RU 2009 6503).
 Abrogato dal n. I dell’O dell’8 nov. 2006, con effetto dal 1° gen. 2007 (RU 2006 4791).
-Nuovo testo giusta il n. I dell'O del 27 nov. 2009, in vigore dal 1° gen. 2010
+Nuovo testo giusta il n. I dell’O del 27 nov. 2009, in vigore dal 1° gen. 2010
 (RU 2009 6503).
 
-Equipaggiamento personale dei militari – O
+Equipaggiamento personale dei militari. O
 
 514.10
 
+Sezione 4: Disposizioni finali
+Art. 16
+
+Esecuzione
+
+Il DDPS emana prescrizioni completive ed esecutive concernenti segnatamente:
 a.
 
 l’entità e le caratteristiche nonché la consegna e il ritiro dell’equipaggiamento personale;
@@ -449,11 +451,7 @@ c.
 
 il deposito dell’equipaggiamento;
 
-d.
-
-l’uso di oggetti d’equipaggiamento in altre organizzazioni e nell’ambito
-dell’istruzione fuori del servizio;
-
+d.27 ...
 e.
 
 la vendita di oggetti d’equipaggiamento ai militari.
@@ -462,7 +460,7 @@ Art. 17
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 25 ottobre 199527 sull’equipaggiamento personale (OEper) è abrogata.
+L’ordinanza del 25 ottobre 199528 sull’equipaggiamento personale (OEper) è abrogata.
 Art. 18
 
 Entrata in vigore
@@ -470,7 +468,9 @@ Entrata in vigore
 La presente ordinanza entra in vigore il 1º gennaio 2004.
 
 27
+28
 
+Abrogata dal n. I dell’O del 28 nov. 2014, con effetto dal 1° gen. 2015 (RU 2014 4493).
 [RU 1995 5194, 1997 2626, 2002 8]
 
 7

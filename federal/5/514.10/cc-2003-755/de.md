@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/755"
 title: "Verordnung vom 5. Dezember 2003 über die persönliche Ausrüstung der Armeeangehörigen (VPAA)"
 short: "VPAA"
 lang: "de"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/755/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-755-20110101-de-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/755/20150101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-755-20150101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die persönliche Ausrüstung der Armeeangehörigen
 (VPAA)
-vom 5. Dezember 2003 (Stand am 1. Januar 2011)
+vom 5. Dezember 2003 (Stand am 1. Januar 2015)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 110 Absatz 3, 114 Absatz 3 und 150 Absatz 1
@@ -345,7 +345,7 @@ Art. 12
 1 Die Pistole geht ohne Schiessnachweis ins Eigentum der Angehörigen der Armee
 
 über, wenn:
-a.
+
 14
 15
 16
@@ -353,8 +353,8 @@ a.
 18
 19
 
-sie Anrecht auf die Ausrüstung oder auf Teile davon haben (Art. 10);
-Fassung gemäss Ziff. I der V vom 11. März 2005 (AS 2005 1413).
+Fassung gemäss Ziff. I der V vom 11. März 2005, in Kraft seit 1. April 2005
+(AS 2005 1413).
 Fassung gemäss Ziff. I der V vom 8. Nov. 2006, in Kraft seit 1. Jan. 2010
 (AS 2006 4791).
 Fassung gemäss Ziff. I der V vom 27. Nov. 2009, in Kraft seit 1. Jan. 2010
@@ -368,8 +368,11 @@ Ziff. I der V vom 27. Nov. 2009, mit Wirkung seit 1. Jan. 2010 (AS 2009 6503).
 5
 
 514.10
+a.
 
 Ausrüstung
+
+sie Anrecht auf die Ausrüstung oder auf Teile davon haben (Art. 10);
 
 b.20 keine medizinischen Dienstuntauglichkeitsgründe vorliegen, die der Überlassung der Pistole entgegenstehen. Das VBS bezeichnet die entsprechenden
 Dienstuntauglichkeitsgründe;
@@ -393,7 +396,10 @@ a.
 
 Name und Vorname des Berechtigten;
 
-b.26 AHV-Versichertennummer;
+b.26
+
+AHV-Versichertennummer;
+
 c.
 
 Adresse;
@@ -426,11 +432,13 @@ die LBA darüber zu informieren.
 
 6
 
-Fassung gemäss Ziff. I der V vom 11. März 2005 (AS 2005 1413).
+Fassung gemäss Ziff. I der V vom 11. März 2005, in Kraft seit 1. April 2005
+(AS 2005 1413).
 Fassung gemäss Ziff. I der V vom 27. Nov. 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 6503).
 SR 514.54
-Eingefügt durch Ziff. I der V vom 11. März 2005 (AS 2005 1413).
+Eingefügt durch Ziff. I der V vom 11. März 2005, in Kraft seit 1. April 2005
+(AS 2005 1413).
 Eingefügt durch Ziff. I der V vom 8. Nov. 2006 (AS 2006 4791). Aufgehoben durch
 Ziff. I der V vom 27. Nov. 2009, mit Wirkung seit 1. Jan. 2010 (AS 2009 6503).
 Aufgehoben durch Ziff. I der V vom 8. Nov. 2006, mit Wirkung seit 1. Jan. 2007
@@ -460,10 +468,9 @@ c.
 
 die Hinterlegung der Ausrüstung;
 
-d.
+d.27
 
-die Verwendung von Ausrüstungsgegenständen in anderen Organisationen
-und bei ausserdienstlicher Ausbildung;
+…
 
 e.
 
@@ -473,7 +480,7 @@ Art. 17
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 25. Oktober 199527 über die persönliche Ausrüstung (VPAus)
+Die Verordnung vom 25. Oktober 199528 über die persönliche Ausrüstung (VPAus)
 wird aufgehoben.
 Art. 18
 
@@ -482,7 +489,10 @@ Inkrafttreten
 Diese Verordnung tritt am 1. Januar 2004 in Kraft.
 
 27
+28
 
+Aufgehoben durch Ziff. I der V vom 28. Nov. 2014, mit Wirkung seit 1. Jan. 2015
+(AS 2014 4493).
 [AS 1995 5194, 1997 2626, 2002 8]
 
 7
