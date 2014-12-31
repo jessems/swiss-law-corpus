@@ -5,827 +5,466 @@ eli: "https://fedlex.data.admin.ch/eli/cc/47/109_113_57"
 title: "Legge del 25 giugno 1930 sulle obbligazioni fondiarie (LOF)"
 short: "LOF"
 lang: "it"
-version: "2011-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/47/109_113_57/20110901/it/pdf-a/fedlex-data-admin-ch-eli-cc-47-109_113_57-20110901-it-pdf-a.pdf"
-format: "pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/47/109_113_57/20150101/it/xml/fedlex-data-admin-ch-eli-cc-47-109_113_57-20150101-it-xml-1.xml"
+format: "akn"
 ---
 
-Legge
-sulle obbligazioni fondiarie (LOF)1
-
 211.423.4
 
-del 25 giugno 1930 (Stato 1° settembre 2011)
+Legge <br>sulle obbligazioni fondiarie
+
+(LOF)**<sup>[^1]</sup>**
+
+del 25 giugno 1930 (Stato 1° gennaio 2015)
 
 L’Assemblea federale della Confederazione Svizzera,
-in virtù dell’articolo 64 capoverso 2, della Costituzione federale2;
-visto il messaggio del Consiglio federale del 14 dicembre 1925,
+
+in virtù dell’articolo 64 capoverso 2, della Costituzione federale[^2]; <br>visto il messaggio del Consiglio federale del 14 dicembre 1925,
+
 decreta:
 
-Capo I: Centrali d’emissione di obbligazioni fondiarie
-Art. 1
-I. Scopo e diritto
-d’emissione
+# Capo I: Centrali d’emissione di obbligazioni fondiarie
 
-1 Le centrali d’emissione di obbligazioni fondiarie hanno lo scopo di
+## I. Scopo e diritto d’emissione
 
-procurare ai proprietari fondiari mutui a lunga scadenza garantiti da
-pegno immobiliare, al saggio più stabile e ridotto che sia possibile.
-2 Il diritto di emettere obbligazioni fondiarie spetta a due centrali, di
+###### Art. 1
 
-cui una è costituita dalle banche cantonali e la seconda dagli altri istituti di credito. Le due centrali hanno però la facoltà di fondersi.
-Art. 2
-II. Autorizzazione
+<sup>1</sup> Le centrali d’emissione di obbligazioni fondiarie hanno lo scopo di procurare ai proprietari fondiari mutui a lunga scadenza garantiti da pegno immobiliare, al saggio più stabile e ridotto che sia possibile.
 
-1 Per
+<sup>2</sup> Il diritto di emettere obbligazioni fondiarie spetta a due centrali, di cui una è costituita dalle banche cantonali e la seconda dagli altri istituti di credito. Le due centrali hanno però la facoltà di fondersi.
 
-esercitare il diritto d’emettere obbligazioni fondiarie occorre
-l’autorizzazione del Consiglio federale.
-2 Per
+## II. Autorizzazione
 
-ottenere quest’autorizzazione, una centrale deve costituirsi in
-società anonima o in società cooperativa, essere composta di almeno
-cinque membri, possedere un capitale di fondazione del quale almeno
-cinque milioni di franchi siano già versati e far approvare il suo statuto
-dal Consiglio federale.
-Art. 33
+###### Art. 2
 
-III. Centrale
-delle banche
-cantonali
+<sup>1</sup> Per esercitare il diritto d’emettere obbligazioni fondiarie occorre l’autorizzazione del Consiglio federale.
 
-Il diritto d’essere membro della centrale delle banche cantonali spetta
-ad ogni banca cantonale quale è definita dall’articolo 3 capoverso 4
-della legge federale dell’8 novembre 19344 sulle banche e le casse di
-risparmio.
+<sup>2</sup> Per ottenere quest’autorizzazione, una centrale deve costituirsi in società anonima o in società cooperativa, essere composta di almeno cinque membri, possedere un capitale di fondazione del quale almeno cinque milioni di franchi siano già versati e far approvare il suo statuto dal Consiglio federale.
 
-CS 2 732
-1
-Nuovo tit. giusta il n. I della LF del 19 mar. 1982, in vigore dal 1° gen. 1983
-(RU 1982 1876; FF 1981 III 165).
-2
-[CS 1 3]
-3
-Nuovo testo giusta il n. I della LF del 5 ott. 1967, in vigore dal 15 feb. 1968
-(RU 1968 225; FF 1967 I 381).
-4
-RS 952.0
+## III. Centrale delle banche cantonali
 
-1
+###### Art. 3[^3]
 
-211.423.4
+Il diritto d’essere membro della centrale delle banche cantonali spetta ad ogni banca cantonale quale è definita dall’articolo 3 capoverso 4 della legge federale dell’8 novembre 1934[^4] sulle banche e le casse di risparmio.
 
-Disposizioni di complemento e d’applicazione del CC
+## IV. Centrale degli altri istituti di credito
 
-Art. 4
-IV. Centrale
-degli altri istituti
-di credito
+###### Art. 4
 
-1 Il diritto di essere membro della centrale delle altre banche spetta ad
+<sup>1</sup> Il diritto di essere membro della centrale delle altre banche spetta ad ogni istituto di credito che abbia la sua sede principale nella Svizzera ed il cui attivo, secondo l’ultimo bilancio compilato e pubblicato in conformità delle prescrizioni del Consiglio federale, si componga per oltre il sessanta per cento di rediti acquistati in operazioni di credito fondiario eseguite nella Svizzera.
 
-ogni istituto di credito che abbia la sua sede principale nella Svizzera
-ed il cui attivo, secondo l’ultimo bilancio compilato e pubblicato in
-conformità delle prescrizioni del Consiglio federale, si componga per
-oltre il sessanta per cento di rediti acquistati in operazioni di credito
-fondiario eseguite nella Svizzera.
-2 Sono
+<sup>2</sup> Sono considerati come crediti acquistati in operazioni di credito fondiario eseguite nella Svizzera: i collocamenti in titoli ipotecari costituiti su fondi situati nella Svizzera e le obbligazioni fondiarie emesse nella Svizzera; inoltre i mutui di somme fisse a scadenze fisse o disdicibili entro tre mesi almeno, la cui garanzia consista unicamente in titoli ipotecari e in obbligazioni fondiarie emessi nella Svizzera.
 
-considerati come crediti acquistati in operazioni di credito
-fondiario eseguite nella Svizzera: i collocamenti in titoli ipotecari
-costituiti su fondi situati nella Svizzera e le obbligazioni fondiarie
-emesse nella Svizzera; inoltre i mutui di somme fisse a scadenze fisse
-o disdicibili entro tre mesi almeno, la cui garanzia consista unicamente
-in titoli ipotecari e in obbligazioni fondiarie emessi nella Svizzera.
+<sup>3</sup> È in facoltà di questa centrale di ammettere come membri altri istituti di credito la cui sede principale si trovi nella Svizzera.
 
-3 È in facoltà di questa centrale di ammettere come membri altri istituti
+<sup>4</sup> I requisiti d’ammissione sono per il rimanente fissati dallo statuto della centrale.
 
-di credito la cui sede principale si trovi nella Svizzera.
-4 I requisiti d’ammissione sono per il rimanente fissati dallo statuto
+## V. Sfera d’affari
 
-della centrale.
-Art. 55
-V. Sfera d’affari
+###### Art. 5[^5]
 
 La sfera d’affari della centrale comprende:
-1.
 
-L’emissione di obbligazioni fondiarie;
+- 1. L’emissione di obbligazioni fondiarie;
+- 2. Il collocamento del prodotto di quest’emissione
+  - a. in mutui concessi secondo gli articoli 11 e 12;
+  - b. in cartelle di rendita fondiaria fino a concorrenza di un decimo, al massimo, di detto prodotto;
+- 3.[^6] Il collocamento di capitale proprio e di capitale di terzi in crediti garantiti da pegno immobiliare fino a concorrenza dei due terzi del loro valore venale e, per le cartelle di rendita fondiaria, del valore di reddito del pegno immobiliare in Svizzera, in effetti pensionabili presso la Banca nazionale svizzera e in obbligazioni di debitori svizzeri trattate su un mercato rappresentativo, in depositi a vista o a termine sia presso loro membri, sia presso altre banche svizzere, come pure in fondi, in vista dell’erezione di locali commerciali in proprio.
 
-2.
+## VI. Esenzione dall’imposta
 
-Il collocamento del prodotto di quest’emissione
-a. in mutui concessi secondo gli articoli 11 e 12;
-b. in cartelle di rendita fondiaria fino a concorrenza di un
-decimo, al massimo, di detto prodotto;
+###### Art. 6
 
-3.6 Il collocamento di capitale proprio e di capitale di terzi in crediti garantiti da pegno immobiliare fino a concorrenza dei due
-terzi del loro valore venale e, per le cartelle di rendita fondiaria, del valore di reddito del pegno immobiliare in Svizzera, in
-effetti pensionabili presso la Banca nazionale svizzera e in
-obbligazioni di debitori svizzeri trattate su un mercato rappresentativo, in depositi a vista o a termine sia presso loro membri, sia presso altre banche svizzere, come pure in fondi, in
-vista dell’erezione di locali commerciali in proprio.
+<sup>1</sup> Le centrali di obbligazioni fondiarie sono esenti dalle imposte dirette della Confederazione, dei Cantoni e dei Comuni; l’esenzione non si estende alle imposte dirette dei Cantoni e dei Comuni sulla proprietà fondiaria.
 
-5
-6
+<sup>2</sup> I mutui concessi dalle centrali secondo gli articoli 11 e 12, come pure gli interessi che essi fruttano non sono sottoposti ad alcuna tassa federale di bollo.
 
-2
+# Capo II: Emissione di obbligazioni fondiarie e concessione di mutui
 
-Nuovo testo giusta il n. I della LF del 5 ott. 1967, in vigore dal 15 feb. 1968
-(RU 1968 225; FF 1967 I 381).
-Nuovo testo giusta il n. 6 dell'all. alla LF del 22 giu. 2007 concernente l’Autorità federale
-di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207; FF 2006
-2625).
+## I. Obbligazioni fondiarie
 
-Obbligazioni fondiarie. L
+### a. Forma
 
-211.423.4
+###### Art. 7[^7]
 
-Art. 6
-VI. Esenzione
-dall’imposta
+<sup>1</sup> Le obbligazioni fondiarie possono essere emesse sotto forma di titoli di credito, certificati globali o diritti valori. Tali obbligazioni fondiarie sono nominative o al portatore.
 
-1 Le centrali di obbligazioni fondiarie sono esenti dalle imposte dirette
+<sup>2</sup> Le obbligazioni fondiarie possono essere emesse anche sotto forma di contratti di mutuo scritti.
 
-della Confederazione, dei Cantoni e dei Comuni; l’esenzione non si
-estende alle imposte dirette dei Cantoni e dei Comuni sulla proprietà
-fondiaria.
-2 I mutui concessi dalle centrali secondo gli articoli 11 e 12, come pure
+<sup>3</sup> Se si emettono obbligazioni fondiarie nominative, la centrale tiene un registro in cui vengono iscritti i proprietari e gli usufruttuari, indicandone nomi e indirizzi. Il registro non è pubblico.
 
-gli interessi che essi fruttano non sono sottoposti ad alcuna tassa
-federale di bollo.
+<sup>4</sup> L’iscrizione nel registro presuppone un certificato dell’acquisto dell’obbligazione fondiaria in proprietà o della costituzione di un usufrutto.
 
-Capo II:
-Emissione di obbligazioni fondiarie e concessione di mutui
-Art. 77
-I. Obbligazioni
-fondiarie
-a. Forma
+<sup>5</sup> Nei confronti della centrale è considerato avente diritto chi è iscritto nel registro.
 
-1 Le obbligazioni fondiarie possono essere emesse sotto forma di titoli
+### b. Contenuto
 
-di credito, certificati globali o diritti valori. Tali obbligazioni fondiarie
-sono nominative o al portatore.
-2 Le obbligazioni fondiarie possono essere emesse anche sotto forma
-
-di contratti di mutuo scritti.
-3 Se si emettono obbligazioni fondiarie nominative, la centrale tiene un
-
-registro in cui vengono iscritti i proprietari e gli usufruttuari, indicandone nomi e indirizzi. Il registro non è pubblico.
-4 L’iscrizione
-
-nel registro presuppone un certificato dell’acquisto
-dell’obbligazione fondiaria in proprietà o della costituzione di un usufrutto.
-
-5 Nei confronti della centrale è considerato avente diritto chi è iscritto
-
-nel registro.
-Art. 88
-b. Contenuto
+###### Art. 8[^8]
 
 Il Consiglio federale può emanare disposizioni concernenti il contenuto delle obbligazioni fondiarie.
-Art. 99
 
-c. Attestazione
-della copertura
-legale
+### c. Attestazione della copertura legale
 
-7
-8
-9
+###### Art. 9[^9]
 
 Prima dell’emissione delle obbligazioni fondiarie, gli organi responsabili attestano l’esistenza della copertura legale.
 
-Nuovo testo giusta il n. 2 dell'all. alla L del 3 ott. 2008 sui titoli contabili, in vigore dal
-1° gen. 2010 (RU 2009 3577; FF 2006 8533).
-Nuovo testo giusta il n. 2 dell'all. alla L del 3 ott. 2008 sui titoli contabili, in vigore dal
-1° gen. 2010 (RU 2009 3577; FF 2006 8533).
-Nuovo testo giusta il n. 2 dell'all. alla L del 3 ott. 2008 sui titoli contabili, in vigore dal
-1° gen. 2010 (RU 2009 3577; FF 2006 8533).
+### d. Ammontare dell’emissione
 
-3
+###### Art. 10[^10]
 
-211.423.4
+Le centrali devono limitare l’emissione d’obbligazioni fondiarie in modo che il totale dei loro impegni, comprese le obbligazioni fondiarie, non sia superiore a 50 volte il loro capitale proprio. Quest’ultimo concetto è definito nell’ordinanza d’esecuzione.
 
-Disposizioni di complemento e d’applicazione del CC
+## II. Mutui
 
-Art. 1010
-d. Ammontare
-dell’emissione
+### a. Requisiti
 
-Le centrali devono limitare l’emissione d’obbligazioni fondiarie in
-modo che il totale dei loro impegni, comprese le obbligazioni fondiarie, non sia superiore a 50 volte il loro capitale proprio. Quest’ultimo concetto è definito nell’ordinanza d’esecuzione.
-Art. 11
+###### Art. 11
 
-II. Mutui
-a. Requisiti
+<sup>1</sup> Le centrali concedono ai loro membri, sul prodotto della emissione, dei mutui la cui copertura è fissata in conformità dell’articolo 19.
 
-1 Le centrali concedono ai loro membri, sul prodotto della emissione,
-
-dei mutui la cui copertura è fissata in conformità dell’articolo 19.
-2 Esse possono altresì concedere ad altri istituti di credito dei mutui
+<sup>2</sup> Esse possono altresì concedere ad altri istituti di credito dei mutui garantiti in conformità dell’articolo 26.
 
-garantiti in conformità dell’articolo 26.
-Art. 12
-b. Scadenza
-e rimborso
-anticipato
-
-1 La scadenza dei mutui deve coincidere con quella delle obbligazioni
-
-fondiarie il cui prodotto ha servito a fare essi mutui.
-2 Questi ultimi possono essere rimborsati prima della loro scadenza a
-
-condizione che l’istituto debitore dia in pagamento alla centrale, per un
-ammontare uguale, delle obbligazioni fondiarie della medesima specie
-di quelle il cui prodotto aveva servito a fare detti mutui e ch’esso
-rifonda in pari tempo le spese d’emissione non ancora coperte di
-queste obbligazioni fondiarie.
-Art. 13
-III. Obbligo
-verso i debitori
-ipotecari
+### b. Scadenza <br>e rimborso anticipato
 
-I membri delle centrali e gli altri istituti di credito ai quali queste concedono mutui devono far fruire, in quanto sia possibile, i loro debitori
-ipotecari dei vantaggi risultanti dall’emissione di obbligazioni fondiarie.
+###### Art. 12
 
-Capo III:
-Copertura delle obbligazioni fondiarie e dei mutui
-Art. 1411
-I. Copertura
-delle obbligazioni fondiarie
-presso le centrali
-a. In generale
+<sup>1</sup> La scadenza dei mutui deve coincidere con quella delle obbligazioni fondiarie il cui prodotto ha servito a fare essi mutui.
 
-10
-11
+<sup>2</sup> Questi ultimi possono essere rimborsati prima della loro scadenza a condizione che l’istituto debitore dia in pagamento alla centrale, per un ammontare uguale, delle obbligazioni fondiarie della medesima specie di quelle il cui prodotto aveva servito a fare detti mutui e ch’esso rifonda in pari tempo le spese d’emissione non ancora coperte di queste obbligazioni fondiarie.
 
-4
+## III. Obbligo <br>verso i debitori ipotecari
 
-Le obbligazioni fondiarie e gl’interessi non ancora versati devono, in
-ogni tempo, essere coperti, presso le centrali, mediante mutui concessi
-in conformità agli articoli 11 e 12. La parte riservata, come all’articolo 5 numero 2 dev’essere coperta da cartelle di rendita fondiaria;
-questi titoli sono custoditi ed amministrati dalle centrali.
+###### Art. 13
 
-Nuovo testo giusta il n. I della LF del 5 ott. 1967, in vigore dal 15 feb. 1968
-(RU 1968 225; FF 1967 I 381).
-Nuovo testo giusta il n. I della LF del 5 ott. 1967, in vigore dal 15 feb. 1968
-(RU 1968 225; FF 1967 I 381).
+I membri delle centrali e gli altri istituti di credito ai quali queste concedono mutui devono far fruire, in quanto sia possibile, i loro debitori ipotecari dei vantaggi risultanti dall’emissione di obbligazioni fondiarie.
 
-Obbligazioni fondiarie. L
+# Capo III: Copertura delle obbligazioni fondiarie e dei mutui
 
-211.423.4
+## I. Copertura delle obbligazioni fondiarie presso le centrali
 
-Art. 15
-b. Aumento della
-copertura
+### a. In generale
 
-Quando la copertura frutti interessi inferiori a quelli delle obbligazioni
-fondare, essa dev’essere aumentata in proporzione.
+###### Art. 14[^11]
 
-c. Registro dei
-pegni delle
-centrali
+Le obbligazioni fondiarie e gl’interessi non ancora versati devono, in ogni tempo, essere coperti, presso le centrali, mediante mutui concessi in conformità agli articoli 11 e 12. La parte riservata, come all’articolo 5 numero 2 dev’essere coperta da cartelle di rendita fondiaria; questi titoli sono custoditi ed amministrati dalle centrali.
 
-1 Le centrali devono iscrivere nel registro dei pegni la copertura delle
+### b. Aumento della copertura
 
-Art. 16
-obbligazioni fondiarie che si trova in loro possesso.
-2 Le disposizioni a ciò necessarie sono emanate dal Consiglio federale.
+###### Art. 15
 
-Art. 17
-d. Gestione della
-copertura
+Quando la copertura frutti interessi inferiori a quelli delle obbligazioni fondare, essa dev’essere aumentata in proporzione.
 
-1 Le centrali devono conservare separatamente dagli altri loro valori la
+### c. Registro dei pegni delle <br>centrali
 
-copertura iscritta nel registro dei pegni.
-2 Esse hanno l’obbligo di far valere in loro proprio nome, nell’inte-
+###### Art. 16
 
-resse dei creditori di obbligazioni fondiarie, tutti i diritti che derivano
-da essa copertura.
-Art. 18
-e. Diritto
-di pegno delle
-obbligazioni
-fondiarie
+<sup>1</sup> Le centrali devono iscrivere nel registro dei pegni la copertura delle obbligazioni fondiarie che si trova in loro possesso.
 
-Le obbligazioni fondiarie fruiscono, tanto per il capitale quanto per
-gl’interessi non ancora versati, di un diritto di pegno sulla copertura
-iscritta nel registro dei pegni delle centrali, senza che sia necessario
-conchiudere uno speciale contratto di pegno e consegnare la copertura
-ai creditori delle obbligazioni fondiarie o ai loro rappresentanti.
-Art. 19
+<sup>2</sup> Le disposizioni a ciò necessarie sono emanate dal Consiglio federale.
 
-II. Copertura dei 1 I mutui fatti dalle centrali ai loro membri e gl’interessi non ancora
-mutui conservata
-versati devono essere in ogni tempo coperti da crediti dei membri
-dai membri
-a. In generale
-verso i loro debitori. Questi crediti devono essere garantiti da pegno
+### d. Gestione della copertura
 
-immobiliare o da pegno manuale e sono conservati e amministrati dai
-loro membri.
-2 I pegni immobiliari di questi crediti devono essere situati nella Sviz-
+###### Art. 17
 
-zera e i pegni manuali devono consistere in crediti ipotecari o in obbligazioni fondiarie svizzeri.
-Art. 20
-b. Aumento della
-copertura
+<sup>1</sup> Le centrali devono conservare separatamente dagli altri loro valori la copertura iscritta nel registro dei pegni.
 
-Quando la copertura fornita da un membro frutti interessi inferiori a
-quelli dei mutui concessi dalla centrale, essa dev’essere aumentata in
-proporzione.
+<sup>2</sup> Esse hanno l’obbligo di far valere in loro proprio nome, nell’interesse dei creditori di obbligazioni fondiarie, tutti i diritti che derivano da essa copertura.
 
-5
+### e. Diritto <br>di pegno delle obbligazioni fondiarie
 
-211.423.4
+###### Art. 18
 
-Disposizioni di complemento e d’applicazione del CC
+Le obbligazioni fondiarie fruiscono, tanto per il capitale quanto per gl’interessi non ancora versati, di un diritto di pegno sulla copertura iscritta nel registro dei pegni delle centrali, senza che sia necessario conchiudere uno speciale contratto di pegno e consegnare la copertura ai creditori delle obbligazioni fondiarie o ai loro rappresentanti.
 
-Art. 21
-c. Registro di
-pegni dei
-membri
+## II. Copertura dei mutui conservata dai membri
 
-1 I membri devono iscrivere in un registro dei pegni la copertura dei
+### a. In generale
 
-mutui che si trova in loro possesso.
-2 Le disposizioni a ciò necessarie sono emanate dal Consiglio federale.
+###### Art. 19
 
-Art. 22
-d. Gestione della
-copertura
+<sup>1</sup> I mutui fatti dalle centrali ai loro membri e gl’interessi non ancora versati devono essere in ogni tempo coperti da crediti dei membri verso i loro debitori. Questi crediti devono essere garantiti da pegno immobiliare o da pegno manuale e sono conservati e amministrati dai loro membri.
 
-1I
+<sup>2</sup> I pegni immobiliari di questi crediti devono essere situati nella Svizzera e i pegni manuali devono consistere in crediti ipotecari o in obbligazioni fondiarie svizzeri.
 
-membri devono conservare separatamente dagli altri valori la
-copertura dei mutui ricevuti iscritta nel loro registro dei pegni.
+### b. Aumento della copertura
 
-2 Essi hanno l’obbligo di far valere in loro nome, nell’interesse della
+###### Art. 20
 
-centrale, tutti i diritti derivanti da questa copertura.
-Art. 2312
-e. Diritto di
-pegno dei mutui
+Quando la copertura fornita da un membro frutti interessi inferiori a quelli dei mutui concessi dalla centrale, essa dev’essere aumentata in proporzione.
 
-I mutui fatti dalle centrali, con gli interessi non ancora versati, fruiscono di un diritto di pegno sulla copertura iscritta nel registro di pegni
-dei membri, senza che sia necessario concludere uno speciale contratto
-di pegno e consegnare la copertura alle centrali o ai loro rappresentanti
-o sia necessaria un’iscrizione nel registro fondiario.
-Art. 24
+### c. Registro di <br>pegni dei <br>membri
 
-f. Rendimento
-dei conti
+###### Art. 21
 
-1 Il membro debitore d’un mutuo deve presentare il conto di gestione
+<sup>1</sup> I membri devono iscrivere in un registro dei pegni la copertura dei mutui che si trova in loro possesso.
 
-della copertura in suo possesso annualmente a una data prestabilita e
-inoltre ogni qualvolta la centrale d’emissione lo richieda.
-2 Nessuna indennità gli è assegnata per questa gestione e per l’allesti-
+<sup>2</sup> Le disposizioni a ciò necessarie sono emanate dal Consiglio federale.
 
-mento del conto.
-Art. 25
-III. Copertura
-completiva
+### d. Gestione della copertura
 
-1 Qualora la copertura non raggiunga più l’ammontare prescritto e non
+###### Art. 22
 
-se ne possa colmare immediatamente la differenza, la copertura mancante sarà completata sia con contanti, sia con obbligazioni quotate in
-borsa della Confederazione, dei Cantoni o dei Comuni. In questo caso,
-le obbligazioni devono essere valutate al novantacinque per cento al
-più del corso del giorno.
-2 Gli articoli 14 a 23 si applicano altresì alla copertura completiva.
+<sup>1</sup> I membri devono conservare separatamente dagli altri valori la copertura dei mutui ricevuti iscritta nel loro registro dei pegni.
 
-Art. 26
-IV. Mutui a
-istituti non
-affiliati
+<sup>2</sup> Essi hanno l’obbligo di far valere in loro nome, nell’interesse della centrale, tutti i diritti derivanti da questa copertura.
 
-12
-13
+### e. Diritto di <br>pegno dei mutui
 
-6
+###### Art. 23[^12]
 
-1 Gl’istituti di credito che, senza essere membri di una centrale, deside-
+I mutui fatti dalle centrali, con gli interessi non ancora versati, fruiscono di un diritto di pegno sulla copertura iscritta nel registro di pegni dei membri, senza che sia necessario concludere uno speciale contratto di pegno e consegnare la copertura alle centrali o ai loro rappresentanti o sia necessaria un’iscrizione nel registro fondiario.
 
-rano ottenere dei mutui, devono costituire in pegno giusta gli articoli
-899 a 901 del Codice civile svizzero13, presso la centrale, dei crediti
+### f. Rendimento <br>dei conti
 
-Nuovo testo giusta il n. 1 dell'all. alla LF del 18 mar. 2011 (Garanzia dei depositi), in
-vigore dal 1° set. 2011 (RU 2011 3919; FF 2010 3513).
-RS 210
+###### Art. 24
 
-Obbligazioni fondiarie. L
+<sup>1</sup> Il membro debitore d’un mutuo deve presentare il conto di gestione della copertura in suo possesso annualmente a una data prestabilita e inoltre ogni qualvolta la centrale d’emissione lo richieda.
 
-211.423.4
+<sup>2</sup> Nessuna indennità gli è assegnata per questa gestione e per l’allestimento del conto.
 
-ipotecari o dei valori di complemento atti a formare la copertura di
-obbligazioni fondiarie e rappresentanti almeno il centocinque per cento
-dei mutui concessi.
-2 La centrale iscriverà nel registro dei pegni i valori di copertura ad
-essa consegnati.
+## III. Copertura <br>completiva
 
-Capo IV: Realizzazione del pegno
-Art. 27
-I. Specie
-dell’esecuzione
+###### Art. 25
 
-L’esecuzione contro le centrali, per crediti dei possessori di obbligazioni fondiarie, come pure l’esecuzione da parte delle centrali contro i
-membri costituiti in società anonime o in società cooperative, per
-crediti derivanti da mutui fatti da esse centrali, non possono avvenire
-che in via di fallimento. È riservata la protezione dei creditori delle
-obbligazioni fondiarie e dei mutui conformemente all’articolo 42.
-Art. 2814
+<sup>1</sup> Qualora la copertura non raggiunga più l’ammontare prescritto e non se ne possa colmare immediatamente la differenza, la copertura mancante sarà completata sia con contanti, sia con obbligazioni quotate in borsa della Confederazione, dei Cantoni o dei Comuni. In questo caso, le obbligazioni devono essere valutate al novantacinque per cento al più del corso del giorno.
 
-II. …
+<sup>2</sup> Gli articoli 14 a 23 si applicano altresì alla copertura completiva.
 
-Art. 2915
-III. Grado dei
-crediti
+## IV. Mutui a <br>istituti non <br>affiliati
 
-Indipendentemente dalla data della loro emissione, tutte le obbligazioni fondiarie di una centrale sono garantite nel medesimo grado dalla
-copertura.
-Art. 30
+###### Art. 26
 
-IV. Comunione
-di creditori
+<sup>1</sup> Gl’istituti di credito che, senza essere membri di una centrale, desiderano ottenere dei mutui, devono costituire in pegno giusta gli articoli 899 a 901 del Codice civile svizzero[^13], presso la centrale, dei crediti ipotecari o dei valori di complemento atti a formare la copertura di obbligazioni fondiarie e rappresentanti almeno il centocinque per cento dei mutui concessi.
 
-Le norme sulla comunione dei creditori nei prestiti per obbligazioni
-s’applicano ai creditori di obbligazioni fondiarie. In questo caso, tutti i
-possessori di crediti contratti con il medesimo saggio d’interesse e le
-medesime condizioni di rimborso formano una comunione di creditori.
-Art. 31
+<sup>2</sup> La centrale iscriverà nel registro dei pegni i valori di copertura ad essa consegnati.
 
-V. Realizzazione
-di pegni
-depositati da
-istituti non
-affiliati
+# Capo IV: Realizzazione del pegno
 
-14
-15
+## I. Specie dell’esecuzione
 
-Se una centrale d’emissione ha concesso un mutuo in conformità
-dell’articolo 26 può – qualora il debitore non abbia puntualmente
-adempiti i suoi obblighi e l’intimazione sia rimasta infruttuosa – realizzare col maggior vantaggio possibile i valori costituiti in pegno e
-prelevare sul ricavo della vendita la somma che gli spetta.
+###### Art. 27
 
-Abrogato dal n. 5 dell’all. della LF del 16 dic. 1994 (RU 1995 1227; FF 1991 III 1).
-Nuovo testo giusta il n. 5 dell’all. della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
-(RU 1995 1227; FF 1991 III 1).
+L’esecuzione contro le centrali, per crediti dei possessori di obbligazioni fondiarie, come pure l’esecuzione da parte delle centrali contro i membri costituiti in società anonime o in società cooperative, per crediti derivanti da mutui fatti da esse centrali, non possono avvenire che in via di fallimento. È riservata la protezione dei creditori delle obbligazioni fondiarie e dei mutui conformemente all’articolo 42.
 
-7
+## II. …
 
-211.423.4
+###### Art. 28[^14]
 
-Disposizioni di complemento e d’applicazione del CC
+## III. Grado dei <br>crediti
 
-Capo V:
-Valutazione dei pegni ipotecari e fissazione dei mutui
-Art. 32
-I. Norme sulle
-valutazioni
+###### Art. 29[^15]
 
-1 Le centrali devono emanare, in virtù delle disposizioni che seguono e
+Indipendentemente dalla data della loro emissione, tutte le obbligazioni fondiarie di una centrale sono garantite nel medesimo grado dalla copertura.
 
-tenendo conto delle stime ufficiali dei Cantoni, delle norme sul modo
-di determinare il più esattamente possibile il valore dei fondi gravati
-da un’ipoteca destinata a servire da copertura. Queste norme richiedono l’approvazione del Consiglio federale.
-2 L’Autorità federale di vigilanza sui mercati finanziari (FINMA) può
+## IV. Comunione <br>di creditori
 
-esigere una nuova stima dei fondi, quando il valore del denaro o le
-condizioni economiche si siano profondamente modificati.16
-Art. 33
-II. Base della
-valutazione
+###### Art. 30
 
-1 Per la valutazione del valore commerciale di un fondo non devono
+Le norme sulla comunione dei creditori nei prestiti per obbligazioni s’applicano ai creditori di obbligazioni fondiarie. In questo caso, tutti i possessori di crediti contratti con il medesimo saggio d’interesse e le medesime condizioni di rimborso formano una comunione di creditori.
 
-entrare in linea di conto che le sue qualità permanenti.
-2 Trattandosi di un fondo sfruttato principalmente a scopo agricolo o
+## V. Realizzazione di pegni depositati da istituti non affiliati
 
-forestale, la valutazione deve essere fatta secondo il reddito medio.
-Art. 34
-III. Limiti dei
-prestiti
-a. Massimi
+###### Art. 31
 
-Sono ammessi come copertura di obbligazioni fondiarie o di mutui,
-con riserva delle ipoteche di grado precedente a garanzia di un capitale
-e degli interessi:
-1.
+Se una centrale d’emissione ha concesso un mutuo in conformità dell’articolo 26 può – qualora il debitore non abbia puntualmente adempiti i suoi obblighi e l’intimazione sia rimasta infruttuosa – realizzare col maggior vantaggio possibile i valori costituiti in pegno e prelevare sul ricavo della vendita la somma che gli spetta.
 
-i crediti ipotecari costituiti su fondi sfruttati principalmente a
-scopo agricolo o forestale, fino al limite di cinque sesti al più
-del valore del reddito, in quanto questo sia stato valutato, senza
-però mai superare i due terzi del valore venale;
+# Capo V: Valutazione dei pegni ipotecari e fissazione dei mutui
 
-2.
+## I. Norme sulle valutazioni
 
-i crediti ipotecari costituiti su altri fondi, fino al limite di due
-terzi al più del valore venale.
+###### Art. 32
 
-Art. 35
-b. Riduzioni
+<sup>1</sup> Le centrali devono emanare, in virtù delle disposizioni che seguono e tenendo conto delle stime ufficiali dei Cantoni, delle norme sul modo di determinare il più esattamente possibile il valore dei fondi gravati da un’ipoteca destinata a servire da copertura. Queste norme richiedono l’approvazione del Consiglio federale.
 
-16
+<sup>2</sup> L’Autorità federale di vigilanza sui mercati finanziari (FINMA) può esigere una nuova stima dei fondi, quando il valore del denaro o le condizioni economiche si siano profondamente modificati.[^16]
 
-8
+## II. Base della <br>valutazione
 
-Trattandosi di terreni fabbricativi, di stabilimenti industriali e di altri
-fondi il cui reddito abbia un carattere analogo, le norme da emanare in
-virtù dell’articolo 32 stabiliranno dei limiti di prestito proporzionalmente inferiori e conterranno disposizioni protettive per il caso di
-deprezzamento del pegno.
+###### Art. 33
 
-Nuovo testo giusta il n. 6 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità federale
-di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207;
-FF 2006 2625).
+<sup>1</sup> Per la valutazione del valore commerciale di un fondo non devono entrare in linea di conto che le sue qualità permanenti.
 
-Obbligazioni fondiarie. L
+<sup>2</sup> Trattandosi di un fondo sfruttato principalmente a scopo agricolo o forestale, la valutazione deve essere fatta secondo il reddito medio.
 
-211.423.4
+## III. Limiti dei <br>prestiti
 
-Art. 36
-c. Crediti non
-atti come
-copertura
+### a. Massimi
 
-I crediti costituiti con diritti di pegno su fondi, il cui valore diminuisce
-in seguito ad uno sfruttamento normale, come le cave e miniere, non
-sono ammessi come copertura di obbligazioni fondiarie o di mutui.
+###### Art. 34
 
-Capo VI: Vigilanza e revoca dell’autorizzazione
-Art. 37
-I. Rappresentante dei debitori
-ipotecari
+Sono ammessi come copertura di obbligazioni fondiarie o di mutui, con riserva delle ipoteche di grado precedente a garanzia di un capitale e degli interessi:
 
-Il Consiglio federale ha il diritto di nominare un rappresentante dei
-debitori ipotecari come membro del consiglio d’amministrazione o
-della direzione di ciascuna centrale.
-Art. 38
+- 1. i crediti ipotecari costituiti su fondi sfruttati principalmente a scopo agricolo o forestale, fino al limite di cinque sesti al più del valore del reddito, in quanto questo sia stato valutato, senza però mai superare i due terzi del valore venale;
+- 2. i crediti ipotecari costituiti su altri fondi, fino al limite di due terzi al più del valore venale.
 
-II. Norme per
-i bilanci
+### b. Riduzioni
 
-Il Consiglio federale determina in quale forma debbano venir compilati e pubblicati i bilanci annuali e i conti dei profitti e delle perdite,
-come pure i bilanci intermedi delle centrali; determina altresì quali dati
-debbano contenere i bilanci e quali indicazioni speciali sul movimento
-d’affari debba fornire il rapporto di gestione.
-Art. 38a17
+###### Art. 35
 
-III. Verifica
-delle centrali
-d’emissione
-di obbligazioni
-fondiarie
+Trattandosi di terreni fabbricativi, di stabilimenti industriali e di altri fondi il cui reddito abbia un carattere analogo, le norme da emanare in virtù dell’articolo 32 stabiliranno dei limiti di prestito proporzionalmente inferiori e conterranno disposizioni protettive per il caso di deprezzamento del pegno.
 
-1 Le
+### c. Crediti non atti come copertura
 
-centrali d’emissione di obbligazioni fondiarie incaricano una
-società di audit abilitata di effettuare una verifica annuale. La società
-di audit verifica se le centrali:
-1.
+###### Art. 36
 
-allestiscono i loro conti conformemente alle prescrizioni
-applicabili (verifica dei conti); e
+I crediti costituiti con diritti di pegno su fondi, il cui valore diminuisce in seguito ad uno sfruttamento normale, come le cave e miniere, non sono ammessi come copertura di obbligazioni fondiarie o di mutui.
 
-2.
+# Capo VI: Vigilanza e revoca dell’autorizzazione
 
-ottemperano alle prescrizioni statutarie e regolamentari, nonché alle disposizioni dei capi II, III e V della presente legge.
+## I. Rappresentante dei debitori ipotecari
 
-2 La centrale d’emissione che dispone di una revisione interna ne deve
+###### Art. 37
 
-sottoporre i rapporti alla società di audit. Occorre evitare i doppioni in
-ambito di verifica.
-3 Il Consiglio federale emana disposizioni di esecuzione sul contenuto
+Il Consiglio federale ha il diritto di nominare un rappresentante dei debitori ipotecari come membro del consiglio d’amministrazione o della direzione di ciascuna centrale.
 
-e l’esecuzione della verifica, sulla forma del rendiconto e sulle esigenze poste alla società di audit. Essa può autorizzare la FINMA a emanare prescrizioni negli ambiti tecnici.
+## II. Norme per <br>i bilanci
 
-17
+###### Art. 38
 
-Introdotto dal n. 6 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità federale
-di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207;
-FF 2006 2625).
+Il Consiglio federale determina in quale forma debbano venir compilati e pubblicati i bilanci annuali e i conti dei profitti e delle perdite, come pure i bilanci intermedi delle centrali; determina altresì quali dati debbano contenere i bilanci e quali indicazioni speciali sul movimento d’affari debba fornire il rapporto di gestione.
 
-9
+## III. Verifica <br>delle centrali d’emissione di obbligazioni fondiarie
 
-211.423.4
+###### Art. 38a[^17]
 
-Disposizioni di complemento e d’applicazione del CC
+<sup>1</sup> Le centrali d’emissione di obbligazioni fondiarie incaricano una società di audit abilitata dall’Autorità federale di sorveglianza dei revisori conformemente all’articolo 9*a* capoverso 1 della legge del 16 dicembre 2005[^18] sui revisori di effettuare una verifica conformemente all’articolo 24 della legge del 22 giugno 2007[^19] sulla vigilanza dei mercati finanziari.
 
-Art. 38b18
-IV. Verifica
-presso i membri
+<sup>2</sup> Le centrali d’emissione di obbligazioni fondiarie devono sottoporre il loro conto annuale ed eventualmente il loro conto di gruppo alla verifica di un’impresa di revisione sotto sorveglianza statale secondo i principi della revisione ordinaria del Codice delle obbligazioni[^20].
 
-1 Le società di audit dei membri delle centrali d’emissione di obbliga-
+## IV. Verifica<br>presso i membri
 
-zioni fondiarie verificano nell’ambito della loro attività annuale il
-registro dei pegni e la copertura dei mutui.
-2 Le società di audit presentano un rapporto sulle loro verifiche alle
+###### Art. 38b[^21]
 
-centrali di emissione di obbligazioni fondiarie e alle società di audit da
-esse incaricate.
-Art. 3919
-V. Vigilanza
+<sup>1</sup> Le società di audit dei membri delle centrali d’emissione di obbligazioni fondiarie verificano nell’ambito della loro attività annuale il registro dei pegni e la copertura dei mutui.
 
-Gli articoli 33–35 e 37 della legge del 22 giugno 200720 sulla vigilanza
-dei mercati finanziari non sono applicabili.
-Art. 4021
+<sup>2</sup> Le società di audit presentano un rapporto sulle loro verifiche alle centrali di emissione di obbligazioni fondiarie e alle società di audit da esse incaricate.
 
-VI. Consegna
-dei valori
-di copertura
+## V. Vigilanza
 
-1 La FINMA può ordinare la consegna dei valori di copertura qualora
+###### Art. 39[^22]
 
-una centrale o un membro, che ne sia mutuatario, violi reiteratamente e
-gravemente le prescrizioni o comprometta seriamente la fiducia in essa
-riposta.
-2 La FINMA può affidare la gestione dei valori di copertura a un inca-
+Gli articoli 33*–*35 e 37 della legge del 22 giugno 2007[^23] sulla vigilanza dei mercati finanziari non sono applicabili.
 
-ricato dell’inchiesta, a spese della centrale o del membro, fino al ripristino della situazione conforme.
-Art. 4122
-VII. Revoca
-dell’autorizzazione23
+## VI. Consegna <br>dei valori <br>di copertura
 
-18
+###### Art. 40[^24]
 
-19
+<sup>1</sup> La FINMA può ordinare la consegna dei valori di copertura qualora una centrale o un membro, che ne sia mutuatario, violi reiteratamente e gravemente le prescrizioni o comprometta seriamente la fiducia in essa riposta.
 
-20
-21
+<sup>2</sup> La FINMA può affidare la gestione dei valori di copertura a un incaricato dell’inchiesta, a spese della centrale o del membro, fino al ripristino della situazione conforme.
 
-22
-23
+## VII. Revoca dell’autorizza-<br>zione<sup>[^25]</sup>
 
-24
+###### Art. 41[^26]
 
-10
+Se la centrale rifiuta reiteratamente di sottoporsi ai provvedimenti ordinati dall’autorità di vigilanza, la FINMA[^27] può proporre al Consiglio federale di revocarle l’autorizzazione d’emettere obbligazioni fondiarie.
 
-Se la centrale rifiuta reiteratamente di sottoporsi ai provvedimenti
-ordinati dall’autorità di vigilanza, la FINMA24 può proporre al Consiglio federale di revocarle l’autorizzazione d’emettere obbligazioni
-fondiarie.
+## VIII. Applica-<br>zione delle disposizioni sull’insolvenza bancaria
 
-Introdotto dal n. 6 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità federale
-di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207;
-FF 2006 2625).
-Nuovo testo giusta il n. 6 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità federale
-di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207;
-FF 2006 2625).
-RS 956.1
-Nuovo testo giusta il n. 6 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità federale
-di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207;
-FF 2006 2625).
-Nuovo testo giusta il n. I della LF del 19 mar. 1982, in vigore dal 1° gen. 1983
-(RU 1982 1876; FF 1981 III 165).
-Nuovo testo giusta il n. 6 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità federale
-di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207;
-FF 2006 2625).
-Nuova espr. giusta il n. 6 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità federale
-di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207;
-FF 2006 2625).
+###### Art. 42[^28]
 
-Obbligazioni fondiarie. L
+Gli articoli 25–37*g* della legge dell’8 novembre 1934[^29] sulle banche si applicano per analogia.
 
-211.423.4
+###### Art. 43[^30]
 
-Art. 4225
-VIII. Applicazione delle
-disposizioni
-sull’insolvenza
-bancaria
+# Capo VII: Responsabili e disposizioni penali
 
-Gli articoli 25–37g della legge dell’8 novembre 193426 sulle banche si
-applicano per analogia.
+## I. Responsabilità civile
 
-Art. 4327
+###### Art. 44
 
-Capo VII: Responsabili e disposizioni penali
-Art. 44
-I. Responsabilità
-civile
+Chiunque trasgredisce la presente legge o l’ordinanza d’esecuzione è responsabile del danno cagionato verso i creditori delle obbligazioni fondiarie o dei mutui.
 
-Chiunque trasgredisce la presente legge o l’ordinanza d’esecuzione è
-responsabile del danno cagionato verso i creditori delle obbligazioni
-fondiarie o dei mutui.
-Art. 4528
+## II. Fattispecie penali
 
-II. Fattispecie
-penali
-a. Contravvenzioni
+### a. Contravvenzioni
 
-1.
+###### Art. 45[^31]
 
-Chiunque, senza esserne autorizzato, emette obbligazioni designate col nome di obbligazioni fondiarie,
-chiunque emette obbligazioni fondiare o riceve mutui per i
-quali sa che la copertura è insufficiente o manca,
-è punito, in quanto non ricorrano gli estremi per una pena più
-severa in virtù del Codice penale svizzero29, con una multa
-sino a 50 000 franchi.30
+- 1. Chiunque, senza esserne autorizzato, emette obbligazioni designate col nome di obbligazioni fondiarie,
+- chiunque emette obbligazioni fondiare o riceve mutui per i quali sa che la copertura è insufficiente o manca,
+- è punito, in quanto non ricorrano gli estremi per una pena più severa in virtù del Codice penale svizzero[^32], con una multa sino a 50 000 franchi.[^33]
+- 2. Se l’autore ha agito per negligenza, la pena è della multa fino a 30000 franchi.
 
-2.
+### b. Inosservanza <br>di prescrizioni d’ordine
 
-Se l’autore ha agito per negligenza, la pena è della multa fino a
-30000 franchi.
+###### Art. 46[^34]
 
-Art. 4631
-b. Inosservanza
-di prescrizioni
-d’ordine
+<sup>1</sup> Chiunque, intenzionalmente o per negligenza,
 
-25
-26
-27
+- a. emette obbligazioni fondiarie per un importo eccedente quello ammissibile secondo l’articolo 10;
+- b. non si attiene alle norme su la tenuta del registro dei pegni, la conservazione separata della copertura o la compilazione del bilancio e del conto profitti e perdite oppure
+- c. intralcia, impedisce o rende impossibile il regolare andamento di una verificazione contabile o di un altro controllo ufficiale,
+- è punito con una multa disciplinare fino a 5000 franchi.
 
-28
-29
-30
-31
+<sup>2</sup> In caso di infrazione a tenore del capoverso 1 lettera *c*, rimane riservata l’azione penale secondo l’articolo 285 del Codice penale svizzero[^35].
 
-1 Chiunque, intenzionalmente o per negligenza,
+###### Art. 47[^36]
 
-a.
+###### Art. 48 e 49[^37]
 
-emette obbligazioni fondiarie per un importo eccedente quello
-ammissibile secondo l’articolo 10;
+# Capo VIII: Disposizioni transitorie e finali
 
-Nuovo testo giusta il n. 1 dell'all. alla LF del 18 mar. 2011 (Garanzia dei depositi), in
-vigore dal 1° set. 2011 (RU 2011 3919; FF 2010 3513).
-RS 952.0
-Abrogati dal n. 6 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità federale
-di vigilanza sui mercati finanziari, con effetto dal 1° gen. 2009 (RU 2008 5207;
-FF 2006 2625).
-Nuovo testo giusta il n. 3 dell’all. al DPA, in vigore dal 1° gen. 1975 (RU 1974 1857;
-FF 1971 I 727).
-RS 311.0
-Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nella versione della LF del
-13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669).
-Nuovo testo giusta il n. 3 dell’all. al DPA, in vigore dal 1° gen. 1975 (RU 1974 1857;
-FF 1971 I 727).
+## I. …
 
-11
+###### Art. 50[^38]
 
-211.423.4
+## II. Obbligazioni fondiarie del <br>diritto cantonale
 
-Disposizioni di complemento e d’applicazione del CC
-
-b.
-
-non si attiene alle norme su la tenuta del registro dei pegni, la
-conservazione separata della copertura o la compilazione del
-bilancio e del conto profitti e perdite oppure
-
-c.
-
-intralcia, impedisce o rende impossibile il regolare andamento
-di una verificazione contabile o di un altro controllo ufficiale,
-è punito con una multa disciplinare fino a 5000 franchi.
-
-2 In caso di infrazione a tenore del capoverso 1 lettera c, rimane riser-
-
-vata l’azione penale secondo l’articolo 285 del Codice penale svizzero32.
-Art. 4733
-Art. 48 e 4934
-
-Capo VIII: Disposizioni transitorie e finali
-Art. 5035
-I. …
-
-Art. 51
-II. Obbligazioni
-fondiarie del
-diritto cantonale
+###### Art. 51
 
 La presente legge non tocca le obbligazioni fondiarie di diritto cantonale emesse prima della sua promulgazione.
-Art. 52
 
-III. Attuazione
+## III. Attuazione
 
-1 Il Consiglio federale fissa il giorno dell’attuazione della presente
+###### Art. 52
 
-legge.
-2 Con l’attuazione della presente legge sono abrogati gli articoli 916 a
+<sup>1</sup> Il Consiglio federale fissa il giorno dell’attuazione della presente legge.
 
-918 del Codice civile svizzero36. …37
-Data dell’entrata in vigore: 1° febbraio 193138
+<sup>2</sup> Con l’attuazione della presente legge sono abrogati gli articoli 916 a 918 del Codice civile svizzero[^39]. …[^40]
 
-32
-33
+Data dell’entrata in vigore: 1° febbraio 1931[^41]
 
-34
-35
-36
-37
-38
-
-12
-
-RS 311.0
-Abrogato dal n. 6 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità federale
-di vigilanza sui mercati finanziari, con effetto dal 1° gen. 2009 (RU 2008 5207;
-FF 2006 2625).
-Abrogati dal n. 3 dell’all. al DPA (RU 1974 1857; FF 1971 I 727).
-Abrogato dal n. 5 dell’all. della LF del 16 dic. 1994 (RU 1995 1227; FF 1991 III 1).
-RS 210
-Periodo abrogato dal n. I della LF del 5 ott. 1967 (RU 1968 225; FF 1967 I 381).
-DCF del 23 gen. 1931 (RU 47 69).
+[^1]: Nuovo tit. giusta il n. I della LF del 19 mar. 1982, in vigore dal 1° gen. 1983 (RU 1982 1876; FF 1981 III 165).
+[^2]: [CS 1 3]
+[^3]: Nuovo testo giusta il n. I della LF del 5 ott. 1967, in vigore dal 15 feb. 1968 (RU 1968 225; FF 1967 I 381).
+[^4]: RS 952.0
+[^5]: Nuovo testo giusta il n. I della LF del 5 ott. 1967, in vigore dal 15 feb. 1968 (RU 1968 225; FF 1967 I 381).
+[^6]: Nuovo testo giusta il n. 6 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
+[^7]: Nuovo testo giusta il n. 2 dell’all. alla L del 3 ott. 2008 sui titoli contabili, in vigore dal 1° gen. 2010 (RU 2009 3577; FF 2006 8533).
+[^8]: Nuovo testo giusta il n. 2 dell’all. alla L del 3 ott. 2008 sui titoli contabili, in vigore dal 1° gen. 2010 (RU 2009 3577; FF 2006 8533).
+[^9]: Nuovo testo giusta il n. 2 dell’all. alla L del 3 ott. 2008 sui titoli contabili, in vigore dal 1° gen. 2010 (RU 2009 3577; FF 2006 8533).
+[^10]: Nuovo testo giusta il n. I della LF del 5 ott. 1967, in vigore dal 15 feb. 1968 (RU 1968 225; FF 1967 I 381).
+[^11]: Nuovo testo giusta il n. I della LF del 5 ott. 1967, in vigore dal 15 feb. 1968 (RU 1968 225; FF 1967 I 381).
+[^12]: Nuovo testo giusta il n. 1 dell’all. alla LF del 18 mar. 2011 (Garanzia dei depositi), in vigore dal 1° set. 2011 (RU 2011 3919; FF 2010 3513).
+[^13]: RS 210
+[^14]: Abrogato dal n. 5 dell’all. della LF del 16 dic. 1994, con effetto dal 1° gen. 1997 (RU 1995 1227; FF 1991 III 1).
+[^15]: Nuovo testo giusta il n. 5 dell’all. della LF del 16 dic. 1994, in vigore dal 1° gen. 1997 (RU 1995 1227; FF 1991 III 1).
+[^16]: Nuovo testo giusta il n. 6 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
+[^17]: Introdotto dal n. 6 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità federale di vigilanza sui mercati finanziari (RU 2008 5207; FF 2006 2625). Nuovo testo giusta il n. 3 dell’all. alla L del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015 (RU 2014 4073; FF 2013 5901).
+[^18]: RS 221.302
+[^19]: RS 956.1
+[^20]: RS 220
+[^21]: Introdotto dal n. 6 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
+[^22]: Nuovo testo giusta il n. 6 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
+[^23]: RS 956.1
+[^24]: Nuovo testo giusta il n. 6 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
+[^25]: Nuovo testo giusta il n. 6 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
+[^26]: Nuovo testo giusta il n. I della LF del 19 mar. 1982, in vigore dal 1° gen. 1983 (RU 1982 1876; FF 1981 III 165).
+[^27]: Nuova espr. giusta il n. 6 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
+[^28]: Nuovo testo giusta il n. 1 dell’all. alla LF del 18 mar. 2011 (Garanzia dei depositi), in vigore dal 1° set. 2011 (RU 2011 3919; FF 2010 3513).
+[^29]: RS 952.0
+[^30]: Abrogato dal n. 6 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità federale di vigilanza sui mercati finanziari, con effetto dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
+[^31]: Nuovo testo giusta il n. 3 dell’all. al DPA, in vigore dal 1° gen. 1975 (RU 1974 1857; FF 1971 I 727).
+[^32]: RS 311.0
+[^33]: Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nella versione della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669).
+[^34]: Nuovo testo giusta il n. 3 dell’all. al DPA, in vigore dal 1° gen. 1975 (RU 1974 1857; FF 1971 I 727).
+[^35]: RS 311.0
+[^36]: Abrogato dal n. 6 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità federale di vigilanza sui mercati finanziari, con effetto dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
+[^37]: Abrogati dal n. 3 dell’all. alla LF del 22 mar. 1974 sul diritto penale amministrativo, con effetto dal 1° gen. 1975 (RU 1974 1857; FF 1971 I 727).
+[^38]: Abrogato dal n. 5 dell’all. della LF del 16 dic. 1994, con effetto dal 1° gen. 1997 (RU 1995 1227; FF 1991 III 1).
+[^39]: RS 210
+[^40]: Per. abrogato dal n. I della LF del 5 ott. 1967, con effetto dal 15 feb. 1968 (RU 1968 225; FF 1967 I 381).
+[^41]: DCF del 23 gen. 1931 (RU 47 69).
