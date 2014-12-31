@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/685"
 title: "Ordonnance du 26 novembre 2003 sur l'organisation de l'armée (OOA)"
 short: "OOA"
 lang: "fr"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/685/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-685-20140101-fr-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/685/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-685-20150101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,9 +20,10 @@ du 26 novembre 2003 (Etat le 1er janvier 2014)
 
 Le Conseil fédéral suisse,
 vu les art. 60, al. 3, et 150, al. 1, de la loi du 3 février 1995 sur l’armée (LAAM)1,
-vu les art. 9, al. 1, et 13, al. 1, de l’ordonnance de l’Assemblée fédérale
-du 4 octobre 2002 sur l’organisation de l’armée2,3
+vu les art. 9, al. 1, et 13, al. 1, de l’ordonnance de l’Assemblée fédérale du
+4 octobre 2002 sur l’organisation de l’armée2,3
 arrête:
+
 Art. 14
 
 Objet
@@ -92,14 +93,8 @@ Militaires qui ne sont pas incorporés dans une formation
 1 Sont réputés être des militaires qui ne sont pas incorporés dans une formation,
 
 conformément à l’art. 60 LAAM:
-a.
-
-…6
-
-b.7
-
-les personnes affectées selon l’art. 6 LAAM;
-
+a.6 …
+b.7 les personnes affectées selon l’art. 6 LAAM;
 c.
 
 les Suisses en congé à l’étranger: les militaires astreints au service qui ont
@@ -258,9 +253,8 @@ Appendice17
 
 17
 
-Cet appendice et ses mod. ne sont publiés ni au RO ni au RS (voir RO 2004 5047,
-2005 5253, 2007 79 5253, 2008 6449, 2009 6499, 2010 6101, 2011 6195, 2012 6985,
-2013 4465).
+Cet app. n’est pas publiée au RO (RO 2004 5047, 2005 5253, 2007 79 5253, 2008 6449,
+2009 6499, 2010 6101, 2011 6195, 2012 6985, 2013 4465).
 
 5
 
