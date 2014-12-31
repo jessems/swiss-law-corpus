@@ -4,8 +4,8 @@ sr: "641.711"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/856"
 title: "Ordonnance du 30 novembre 2012 sur la réduction des émissions de CO<sub>2</sub> (Ordonnance sur le CO<sub>2</sub>)"
 lang: "fr"
-version: "2014-12-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/856/20141209/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-856-20141209-fr-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/856/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-856-20150101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur la réduction des émissions de CO2
 641.711
 
 (Ordonnance sur le CO2)
-du 30 novembre 2012 (Etat le 9 décembre 2014)
+du 30 novembre 2012 (Etat le 1er janvier 2015)
 
 Le Conseil fédéral suisse,
 vu la loi du 23 décembre 2011 sur le CO2 (loi sur le CO2)1,
@@ -562,9 +562,8 @@ Art. 12a14
 Attestations pour les entreprises ayant conclu une convention
 d’objectifs concernant l’évolution de leur consommation d’énergie
 
-1 Les entreprises qui ont conclu une convention d’objectifs concernant l’évolution de
-
-leur consommation d’énergie avec la Confédération et qui s’engagent, en outre, à
+1 Les entreprises qui ont conclu une convention d’objectifs concernant l’évolution
+de leur consommation d’énergie avec la Confédération et qui s’engagent, en outre, à
 11
 12
 13
@@ -585,8 +584,7 @@ Introduit par le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2
 O sur le CO2
 
 réduire leurs émissions de CO2 (convention d’objectifs avec objectif d’émission),
-sans être pour autant exemptées de la taxe sur le CO2, se voient délivrer, sur
-demande, des attestations pour des réductions d’émissions réalisées en Suisse si les
+sans être pour autant exemptées de la taxe sur le CO2, se voient délivrer, sur demande, des attestations pour des réductions d’émissions réalisées en Suisse si les
 conditions suivantes sont réunies:
 a.
 
@@ -3315,7 +3313,7 @@ Informations fournies par le canton
 
 1 Lorsqu’un canton veut obtenir une aide financière de la Confédération, il doit
 
-fournir à l’OFEN des informations concernant:88
+fournir à l’OFEN des information concernant:88
 a.
 
 l’estimation de la réduction de CO2 que les mesures devraient permettre de
@@ -3961,8 +3959,8 @@ Impôts
 
 Indemnisation des frais
 
-L’indemnisation pour les frais d’exécution s’élève à 1,7 % des recettes de la taxe sur
-le CO2 (recettes).112 En cas d’augmentation des recettes, le DETEC abaisse le pourcentage en accord avec le Département fédéral des finances.
+L’indemnisation pour les frais d’exécution s’élève à 1,9 % des recettes de la taxe sur
+le CO2 (recettes). En cas d’augmentation des recettes, le DETEC abaisse le pourcentage en accord avec le Département fédéral des finances.112
 Art. 133
 
 Contrôles et obligation de renseigner
@@ -4011,8 +4009,8 @@ d.
 l’OFEV transmet à l’AFD les données nécessaires pour le remboursement de
 la taxe sur le CO2.
 
-Nouvelle teneur selon le ch. I de l’O du DETEC du 7 nov. 2013, en vigueur depuis le
-1er janv. 2014 (RO 2013 3841).
+Nouvelle teneur selon le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er janv. 2015
+(RO 2014 3293).
 113 Nouvelle teneur selon le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014
 (RO 2014 3293).
 114 Nouvelle teneur selon le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014
