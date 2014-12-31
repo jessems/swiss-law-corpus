@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.13"
 title: "Verordnung zur Bezeichnung der Verwaltungseinheiten der Direktionen des Staatsrats und der Staatskanzlei"
 lang: "fr"
-version: "2014-07-01"
-source: "https://www.lexfind.ch/tolv/29492/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/29494/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6194"
 format: "pdf"
 ---
@@ -160,7 +160,7 @@ j) le Service de l’action sociale (SASoc) ;
 k) le Service de l’enfance et de la jeunesse (SEJ) ;
 l) …
 2 Lui sont rattachées administrativement les unités suivantes :
-a) le Réseau hospitalier fribourgeois (RHF) ;
+a) l’hôpital fribourgeois (HFR) ;
 b) le Réseau fribourgeois de soins en santé mentale (RFSM) ;
 c) l’Etablissement cantonal des assurances sociales (ECAS) ;
 d) le Bureau de l'égalité hommes-femmes et de la famille (BEF).

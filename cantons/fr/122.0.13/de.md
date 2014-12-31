@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.13"
 title: "Verordnung zur Bezeichnung der Verwaltungseinheiten der Direktionen des Staatsrats und der Staatskanzlei"
 lang: "de"
-version: "2014-07-01"
-source: "https://www.lexfind.ch/tolv/29492/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/29494/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6194"
 format: "pdf"
 ---
@@ -146,7 +146,7 @@ j) das Kantonale Sozialamt (KSA);
 k) das Jugendamt (JA);
 l) …
 2 Folgende Einheiten sind ihr administrativ zugewiesen:
-a) das Freiburger Spitalnetz (FSN);
+a) das freiburger spital (HFR);
 b) das Freiburger Netz für die Pflege im Bereich psychische Gesundheit
 (FPN);
 c) die Kantonale Sozialversicherungsanstalt (KSVA);
