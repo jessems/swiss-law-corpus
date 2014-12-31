@@ -1,10 +1,10 @@
 ---
 jurisdiction: "GR"
 number: "730.200"
-title: "Gesetz über den interkommunalen Finanzausgleich"
+title: "Gesetz über den Finanzausgleich im Kanton Graubünden"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/51415/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/51424/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9755"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 730.200
 
 Gesetz über den interkommunalen Finanzausgleich (FAG)
-Vom 26. September 1993 (Stand 1. Januar 2013)
+Vom 26. September 1993 (Stand 1. Januar 2015)
 
 Vom Volke angenommen am 26. September 19931)
 Art. 1
@@ -32,19 +32,19 @@ Gemeinden nach ihrer Finanzkraft schafft (indirekter Finanzausgleich).
 Art. 2 *
 Spezialfinanzierung Finanzausgleich
 1
-Zur Finanzierung des direkten Finanzausgleichs wird eine Spezialfinanzierung gemäss den Bestimmungen der Finanzhaushaltsgesetzgebung geführt.
+Zur Finanzierung des direkten Finanzausgleichs wird eine Spezialfinanzierung
+gemäss den Bestimmungen der Finanzhaushaltsgesetzgebung geführt.
 2
 Vorschüsse an die Spezialfinanzierung aus allgemeinen Staatsmitteln sind nur vorübergehend, höchstens bis zur Höhe des letzten Kantonsbeitrages zulässig.
 Art. 3
 Finanzierung *
 1
 Der Spezialfinanzierung werden folgende Mittel zugewiesen: *
-a)
-der Überschuss der Zuschlagssteuer;
-b)
-ein Beitrag des Kantons und der Gemeinden von je fünf bis zwölf Prozent der
-Zuschlagssteuer;
-
+a) * …
+b) * …
+c) * ein Solidaritätsanteil der Gemeinden von sechs Prozent des ihnen jährlich
+nach den gesetzlichen beziehungsweise konzessionsvertraglichen Bestimmungen zustehenden Wasserzinses und ihrer jährlichen Konzessionsgebühren für
+Pumpwerke;
 1)
 
 BR 720.000 B vom 16. November 1992, 663; GRP 1992/93, 859
@@ -54,18 +54,12 @@ BR 720.000 B vom 16. November 1992, 663; GRP 1992/93, 859
 1
 
 730.200
-c) * ein Solidaritätsanteil der Gemeinden von sechs Prozent des ihnen jährlich
-nach den gesetzlichen beziehungsweise konzessionsvertraglichen Bestimmungen zustehenden Wasserzinses und ihrer jährlichen Konzessionsgebühren für
-Pumpwerke;
-d) * die Hälfte des jährlichen Kantonssteuerertrages der Domizil- und Holdinggesellschaften sowie der Familienstiftungen;
-e)
-ein Zusatzbeitrag des Kantons.
+d) * …
+e) * …
 2
-Ein Zusatzbeitrag des Kantons kann im Bedarfsfall und wenn die Finanzierungs möglichkeit gemäss Litera b bis mindestens zehn Prozent ausgeschöpft ist, gewährt
-werden. Er darf den Kantonsbeitrag gemäss Litera b nicht übersteige. *
+…*
 3
-Der Grosse Rat legt jährlich den Prozentsatz für Beiträge gemäss Litera b und e
-fest.
+…*
 Art. 4
 Zuschlagssteuer
 1
@@ -100,6 +94,13 @@ Steuerfuss
 1
 Der Grosse Rat setzt gleichzeitig mit dem Steuerfuss für die Kantonssteuer den
 Steuerfuss für die Zuschlagssteuer fest.
+2
+Der Steuerfuss kann bis zu zehn Prozent höher oder tiefer sein als das Vorjahresmittel der Steuerfüsse der Gemeinden mit mehr als 2000 Einwohnern und einer
+gleich grossen Anzahl Gemeinden mit der grössten Zahl zuschlagssteuerpflichtiger
+juristischer Personen.
+3
+Massgebend ist der am Ende der Steuerperiode geltende Steuerfuss.
+
 1)
 
 2
@@ -107,35 +108,19 @@ Steuerfuss für die Zuschlagssteuer fest.
 BR 720.000
 
 730.200
-2
-
-Der Steuerfuss kann bis zu zehn Prozent höher oder tiefer sein als das Vorjahresmittel der Steuerfüsse der Gemeinden mit mehr als 2000 Einwohnern und einer
-gleich grossen Anzahl Gemeinden mit der grössten Zahl zuschlagssteuerpflichtiger
-juristischer Personen.
-3
-Massgebend ist der am Ende der Steuerperiode geltende Steuerfuss.
 Art. 8
 Gemeindetreffnisse
 1
 Die Zuschlagssteuer wird gemäss den Ausscheidungsregeln des interkantonalen
 Doppelbesteuerungsrechts auf die steuerberechtigten Gemeinden aufgeteilt.
 2
-Das Steuertreffnis einer Gemeinde wird aufgrund des kommunalen Steuerfusses in
-Prozenten der einfachen Kantonssteuer ermittelt.
+…*
 3
-Soweit das Gemeindetreffnis 100 Prozent der Zuschlagssteuer übersteigt, wird es
-um 50–75 Prozent gekürzt. Der Grosse Rat legt den Prozentsatz der Kürzung fest.
-Art. 9
-Anrechenbarer Gemeindesteuerfuss
-1
-Massgebend ist der am Ende der Steuerperiode geltende Gemeindesteuerfuss. Die
-Gemeinden sind verpflichtet, ihren Steuerfuss für das folgende Jahr bis zum 31. Dezember des laufenden Jahres der Kantonalen Steuerverwaltung mitzuteilen.
-2
-Erscheint der Gemeindesteuerfuss wegen Finanzierung gemeindefremder Aufgaben, ungenügender Ausschöpfung der Finanzierungsquellen, fehlender Verursacherfinanzierung oder aufgrund der Finanzlage als überhöht, kann die Regierung nach
-Anhören der Gemeinde die Anrechnung eines angemessenen tieferen Steuerfusses
-verfügen.
-3
-Der für den direkten Finanzausgleich anrechenbare Steuerfuss gilt auch für den indirekten Finanzausgleich.
+…*
+Art. 9 *
+
+…
+
 Art. 10
 Ersatzbeschaffung
 1
@@ -144,16 +129,10 @@ der Folge realisiert, hat die erste Gemeinde Anspruch auf die Zuschlagssteuer.
 2
 Die Höhe des Anspruches berechnet sich aufgrund der in die andere Gemeinde
 überführten stillen Reserven, soweit diese effektiv realisiert werden.
-Art. 11
-Überschuss Zuschlagssteuer
-1
-Der nicht den Gemeinden gutgeschriebene Teil der Zuschlagssteuer wird der Spezialfinanzierung zugewiesen. *
-2
-Übersteigen die Gemeindetreffnisse die Zuschlagssteuer, wird der erforderliche Betrag der Spezialfinanzierung entnommen. *
+Art. 11 *
 
-3
+…
 
-730.200
 Art. 12
 Zahlungsverkehr
 1
@@ -178,6 +157,13 @@ kantonalen Steuergesetzes gleichgestellt.
 4
 Der Gemeinde wird Einsicht in die Steuerakten gewährt.
 
+1)
+
+BR 720.000
+
+3
+
+730.200
 1.2. MITTELVERWENDUNG
 Art. 15 *
 Grundsatz
@@ -201,15 +187,7 @@ Steuerkraftausgleich
 Finanzschwache Gemeinden mit einer relativen Steuerkraft unter dem kantonalen
 Mittel erhalten Beiträge aus der Spezialfinanzierung, um ihre Leistungsfähigkeit
 dem Durchschnitt anzunähern. *
-1)
-
-4
-
-BR 720.000
-
-730.200
 2
-
 Der Ausgleich der relativen Steuerkraft erfolgt stufenweise mit einem Sockelbeitrag und einem Beitrag unter dem Titel Mindestausstattung. *
 3
 In einer ersten Stufe gleicht der Sockelbeitrag die fehlende relative Steuerkraft bis
@@ -223,7 +201,8 @@ Die Regierung legt die Ausgleichssätze jährlich fest. *
 6
 Im Rahmen von Gemeindezusammenschlüssen kann die Regierung den für die
 Mindestausstattung erforderlichen Steuerfuss für eine Übergangsfrist von maximal
-15 Jahren auf 90 Prozent der einfachen Kantonssteuer herabsetzen und die Einwohnerbegrenzung sowie die Beitragskürzung im Einzelfall festlegen. *
+15 Jahren auf 90 Prozent der einfachen Kantonssteuer herabsetzen und die
+Einwohnerbegrenzung sowie die Beitragskürzung im Einzelfall festlegen. *
 Art. 17
 Steuerkraft
 1
@@ -233,6 +212,10 @@ der natürlichen Personen und der Gewinn- und Kapitalsteuer der juristischen Per
 Die relative Steuerkraft entspricht der Steuerkraft je Einwohner der Gemeinde.
 3
 Das kantonale Mittel entspricht der relativen Steuerkraft aller Gemeinden.
+
+4
+
+730.200
 Art. 18
 Beiträge an öffentliche Werke
 1
@@ -251,14 +234,8 @@ Sonderbedarfsausgleich *
 1
 Die Regierung kann auf Gesuch hin an finanzschwache Gemeinden, die ihren Finanzhaushalt trotz eines allfälligen Steuerkraftausgleichs und Beiträgen an öffentliche Werke aus eigener Kraft nicht im Gleichgewicht halten können, weitere Beiträge
 ausrichten.
-
-5
-
-730.200
 2
-
 …*
-
 Art. 19a *
 Beiträge zur Förderung von Gemeindezusammenschlüssen
 1
@@ -283,6 +260,10 @@ Finanzkraftgruppen
 Die Gemeinden werden nach ihrer Finanzkraft in verschiedene Finanzkraftgruppen
 eingeteilt, die der Grosse Rat bestimmt. Die Regierung teilt alle zwei Jahre die
 Gemeinden den einzelnen Finanzkraftgruppen zu. Gegen den Entscheid der Regierung ist kein ordentliches kantonales Rechtsmittel zulässig.
+
+5
+
+730.200
 Art. 22
 Berechnungsgrundlagen
 1
@@ -300,10 +281,6 @@ c) * der Finanzbedarf, der sich ableitet aus
 aa) einem Grundbedarf;
 bb) der Schülerzahl;
 cc) der Fläche.
-
-6
-
-730.200
 Art. 23 *
 Ausnahmen
 1
@@ -325,19 +302,23 @@ Dem Finanzausgleichsfonds werden einmalig kantonale Mittel im Umfang von 220
 Millionen Franken zugewiesen. Diese Mittel dienen der Finanzierung von Gemeindezusammenschlüssen sowie von Projekten zur Neugestaltung des Finanzausgleichs.
 Der Grosse Rat gewährt den erforderlichen Kredit in eigener Kompetenz.
 Art. 27 *
+1)
+
+6
+
+BR 730.210
 
 …
 
+730.200
 Art. 28
 Inkrafttreten
 1
 Dieses Gesetz tritt am 1. Januar 1994 in Kraft. Es ersetzt das Gesetz vom 12. März
 19672).
 
-1)
 2)
 
-BR 730.210
 AGS 1967, 314 und Änderungen gemäss Sachwortregister Bündner Rechtsbuch
 
 7
@@ -381,6 +362,16 @@ Beschluss
 19.10.2011
 19.10.2011
 19.10.2011
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
 
 8
 
@@ -420,6 +411,16 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
 
 Element
 Erlass
@@ -457,6 +458,16 @@ Art. 11 Abs. 1
 Art. 11 Abs. 2
 Art. 16 Abs. 1
 Art. 19a Abs. 4
+Art. 3 Abs. 1, a)
+Art. 3 Abs. 1, b)
+Art. 3 Abs. 1, d)
+Art. 3 Abs. 1, e)
+Art. 3 Abs. 2
+Art. 3 Abs. 3
+Art. 8 Abs. 2
+Art. 8 Abs. 3
+Art. 9
+Art. 11
 
 Änderung
 Erstfassung
@@ -494,12 +505,31 @@ geändert
 geändert
 geändert
 eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 
 AGS Fundstelle
 2006, 3321
 2006, 3321
 2006, 3322
--
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
 
 730.200
 
@@ -509,14 +539,24 @@ Erlass
 Art. 2
 Art. 3
 Art. 3 Abs. 1
+Art. 3 Abs. 1, a)
+Art. 3 Abs. 1, b)
 Art. 3 Abs. 1, c)
 Art. 3 Abs. 1, d)
+Art. 3 Abs. 1, d)
+Art. 3 Abs. 1, e)
 Art. 3 Abs. 2
+Art. 3 Abs. 2
+Art. 3 Abs. 3
 Art. 4 Abs. 1
 Art. 5
 Art. 5 Abs. 1, b)
 Art. 5 Abs. 1, c)
 Art. 6
+Art. 8 Abs. 2
+Art. 8 Abs. 3
+Art. 9
+Art. 11
 Art. 11 Abs. 1
 Art. 11 Abs. 2
 Art. 14
@@ -546,14 +586,24 @@ Beschluss
 19.10.2011
 19.10.2011
 19.10.2011
+18.11.2014
+18.11.2014
 07.02.1999
+07.02.1999
+18.11.2014
+18.11.2014
+13.06.1999
+18.11.2014
+18.11.2014
+13.06.1999
 07.02.1999
 13.06.1999
 13.06.1999
 07.02.1999
-13.06.1999
-13.06.1999
-07.02.1999
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
 19.10.2011
 19.10.2011
 07.02.1999
@@ -583,14 +633,24 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
+01.01.2015
+01.01.2015
 01.01.2000
+01.01.2000
+01.01.2015
+01.01.2015
+01.01.2001
+01.01.2015
+01.01.2015
+01.01.2001
 01.01.2000
 01.01.2001
 01.01.2001
 01.01.2000
-01.01.2001
-01.01.2001
-01.01.2000
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
 01.01.2013
 01.01.2013
 01.01.2000
@@ -620,14 +680,24 @@ Erstfassung
 totalrevidiert
 Titel geändert
 geändert
+aufgehoben
+aufgehoben
 geändert
 geändert
+aufgehoben
+aufgehoben
 geändert
+aufgehoben
+aufgehoben
 geändert
 totalrevidiert
 geändert
 aufgehoben
 totalrevidiert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 geändert
 geändert
 totalrevidiert
@@ -653,6 +723,16 @@ totalrevidiert
 aufgehoben
 
 AGS Fundstelle
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
+2014-031
 2006, 3321
 2006, 3321
 2006, 3322
