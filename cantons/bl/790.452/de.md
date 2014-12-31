@@ -3,32 +3,33 @@ jurisdiction: "BL"
 number: "790.452"
 title: "Verordnung über das Naturschutzgebiet «Balsberg», Bretzwil"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/17306/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/248690/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3987"
 format: "pdf"
 ---
 
-790.452
-
 1
+
+790.452
 
 Verordnung
 über das Naturschutzgebiet «Balsberg», Bretzwil
-Vom 15. Januar 2002 (Stand 1. Januar 2007)
-
-Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 12 des Gesetzes vom 20. November 1991 1) betreffend den Natur- und Landschaftsschutz,
+Vom 15. Januar 2002 (Stand 1. Januar 2015)
+Der Regierungsrat des Kantons Basel-Landschaft,
+gestützt auf § 12 des Gesetzes vom 20. November 1991 1) betreffend den Natur- und Landschaftsschutz, *
 beschliesst:
 § 1
 Schutzgebiet
 1
-Das Gebiet «Balsberg», Bretzwil, bestehend aus einer Teilfläche von Parzelle
-Nr. 1383, Gemeinde Bretzwil, wird als Objekt von regionaler Bedeutung in das
-Inventar der geschützten Naturobjekte des Kantons Basel-Landschaft aufgenommen.
+Das Naturschutzgebiet «Balsberg», Gemeinde Bretzwil, durch Regierungsratsbeschluss als Objekt von regionaler Bedeutung in das Inventar der geschützten Naturobjekte des Kantons Basel-Landschaft aufgenommen, besteht
+aus einer Teilfläche der Parzelle Nr. 1383 des Grundbuchs Bretzwil. *
 2
-Der Perimeter des Naturschutzgebietes ist in einem Plan eingetragen, welcher bei der kantonalen Naturschutzfachstelle eingesehen werden kann.
+Der Perimeter des Naturschutzgebiets ist in einem Plan eingetragen, welcher
+auf dem Geoportal des Kantons Basel-Landschaft eingesehen werden kann.
+Die Gesamtfläche des Naturschutzgebiets beträgt 6,99 ha. *
 3
-Die Gesamtfläche des Naturschutzgebietes beträgt 6,99 ha.
+…*
 § 2
 Schutzziele
 1
@@ -42,19 +43,14 @@ c.
 Erhaltung unerschlossener und ungenutzter Waldgebiete als Lebensraum
 für störungsempfindliche sowie für Alt- und Totholz bewohnende Arten;
 d.
-Erhaltung und Förderung der offenen Grube als geologisches Objekt sowie als Lebensraum für licht- und wärmeliebende Tier- und Pflanzenarten,
-insbesondere der Reptilien;
+Erhaltung und Förderung der offenen Grube als geologisches Objekt sowie als Lebensraum für licht- und wärmeliebende Tier- und Pflanzenarten, insbesondere der Reptilien;
 e.
 Förderung von naturnahen, stufig aufgebauten Waldrändern;
 f.
 Erhaltung und Förderung der seltenen und der geschützten Tier- und
 Pflanzenarten, insbesondere der lichtliebenden Arten.
-§ 3
-Schutzmassnahmen
-1
-Massnahmen, Veränderungen, Eingriffe und Störungen, welche einem der
-Schutzziele widersprechen, sind untersagt. Es ist verboten, das Naturschutzgebiet in seinem Bestand zu gefährden sowie in seinem Wert oder seiner Wirkung zu beeinträchtigen.
-1) GS 31.59, SGS 790
+
+1) SGS 790, GS 31.59
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -64,8 +60,12 @@ GS 34.0416
 
 790.452
 
+§ 3
+Schutzmassnahmen
+1
+Massnahmen, Veränderungen, Eingriffe und Störungen, welche einem der
+Schutzziele widersprechen, sind untersagt. Es ist verboten, das Naturschutzgebiet in seinem Bestand zu gefährden sowie in seinem Wert oder seiner Wirkung zu beeinträchtigen.
 2
-
 Verboten sind insbesondere:
 a.
 Bauten, Anlagen, Einrichtungen sowie Boden- und Terrainveränderungen
@@ -99,21 +99,14 @@ gewährleistet.
 § 4
 Bewilligungen
 1
-Veranstaltungen unterliegen einer generellen Bewilligungspflicht. Bewilligungen können unter Beachtung der Schutzziele erteilt werden und soweit dadurch
-keine Beeinträchtigung des Naturschutzgebietes entsteht. Das Bewilligungsverfahren richtet sich nach den kantonalen waldrechtlichen Bestimmungen.
+Veranstaltungen unterliegen einer generellen Bewilligungspflicht. Bewilligungen können unter Beachtung der Schutzziele erteilt werden und soweit dadurch keine Beeinträchtigung des Naturschutzgebietes entsteht. Das Bewilligungsverfahren richtet sich nach den kantonalen waldrechtlichen Bestimmungen.
 § 5
 Aufsicht, Pflege und Unterhalt
 1
 Die kantonale Naturschutzfachstelle sorgt in enger Zusammenarbeit mit dem
 Forstamt beider Basel und der Grundeigentümerin für die Betreuung des Naturschutzgebietes gemäss §§ 17, 27 und 28 des Gesetzes vom 20.November
-19911) über den Natur- und Landschaftsschutz.
-2
-In gegenseitigem Einverständnis können Pflege und Aufsicht auch geeigneten Dritten übertragen werden. Im Waldareal erfolgt die Aufsicht durch den
-Forstdienst.
-3
-Das von der kantonalen Naturschutzfachstelle, dem Forstamt und der Eigentümerin gemeinsam erarbeitete Nutz- und Schutzkonzept für die Naturschutzgebiete im Wald der Gemeinde Bretzwil mit Abgeltungsberechnung bildet die
-Grundlage für Nutzung, Pflege und Unterhalt des geschützten Gebietes.
-1) GS 31.59, SGS 790
+19912) über den Natur- und Landschaftsschutz.
+2) GS 31.59, SGS 790
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -123,21 +116,27 @@ GS 34.0416
 
 790.452
 
+In gegenseitigem Einverständnis können Pflege und Aufsicht auch geeigneten Dritten übertragen werden. Im Waldareal erfolgt die Aufsicht durch den
+Forstdienst.
+3
+Das von der kantonalen Naturschutzfachstelle, dem Forstamt und der Eigentümerin gemeinsam erarbeitete Nutz- und Schutzkonzept für die Naturschutzgebiete im Wald der Gemeinde Bretzwil mit Abgeltungsberechnung bildet die
+Grundlage für Nutzung, Pflege und Unterhalt des geschützten Gebietes.
 4
-
 Das Nutz- und Schutzkonzept mit Abgeltungsberechnung ist nach 25 Jahren
 von den beiden kantonalen Fachstellen gemeinsam mit der betroffenen Grundeigentümerin zu überprüfen und bei Bedarf in gegenseitigem Einvernehmen
 anzupassen. Gleichzeitig ist die finanzielle Abgeltung allfälliger Mindererträge
 neu zu ermitteln und für die nächste Periode zu entrichten.
 5
 Die Pflegearbeiten dürfen nur bei trockenem Wetter und bei trockenen Bodenverhältnissen ausgeführt werden. Um Gewässerverunreinigungen zu vermeiden, sind durch die Bewirtschafter jeweils die erforderlichen Vorsichtsmassnahmen zu treffen.
+2
+
 § 6
 Haftung
 1
 Die Bewirtschafter oder Auftragnehmer tragen die Verantwortung für eine
 sachgerechte, sorgfältige Pflege der Naturobjekte sowie für die Einhaltung erforderlicher Schutzvorkehrungen.
 2
-Der jeweilige Bewirtschafter oder Auftragnehmer ist haftbar bei durch ihn ver ursachten Schädigungen der Naturobjekte oder bei Gewässerverunreinigungen.
+Der jeweilige Bewirtschafter oder Auftragnehmer ist haftbar bei durch ihn verursachten Schädigungen der Naturobjekte oder bei Gewässerverunreinigungen.
 § 7
 Waldareal
 1
@@ -154,14 +153,7 @@ Die Jagd bleibt im bisherigen Rahmen gewährleistet. Es gelten die einschlägige
 2
 Der Wildbestand ist so zu regulieren, dass die Waldungen mit standortgerechten Baumarten und ohne aufwändige Wildschutzmassnahmen natürlich
 verjüngt werden können.
-§ 9
-Veränderungen im Schutzgebiet
-1
-Veränderungen im Schutzgebiet, Änderungen der Nutzung sowie das Ansiedeln von Pflanzen und Tieren dürfen nur mit dem Einverständnis und unter Aufsicht der kantonalen Naturschutzfachstelle vorgenommen werden.
-§ 10
-Übertretungen
-1
-Widerhandlungen gegen die Schutzvorschriften werden mit Busse bestraft. *
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0416
@@ -170,16 +162,25 @@ GS 34.0416
 
 790.452
 
+§ 9
+Veränderungen im Schutzgebiet
+1
+Veränderungen im Schutzgebiet, Änderungen der Nutzung sowie das Ansiedeln von Pflanzen und Tieren dürfen nur mit dem Einverständnis und unter
+Aufsicht der kantonalen Naturschutzfachstelle vorgenommen werden.
+§ 10
+Übertretungen
+1
+Widerhandlungen gegen die Schutzvorschriften werden mit Busse bestraft. *
 2
-
-Bei Missachtung der Schutzvorschriften kann je nach Zuständigkeit das Forstamt oder die kantonale Naturschutzfachstelle die Herstellung des rechtmässigen Zustandes innert angemessener Frist verfügen. Wird eine solche Anordnung nicht befolgt, so ist die zuständige Fachstelle befugt, die notwendigen
+Bei Missachtung der Schutzvorschriften kann je nach Zuständigkeit das
+Forstamt oder die kantonale Naturschutzfachstelle die Herstellung des rechtmässigen Zustandes innert angemessener Frist verfügen. Wird eine solche Anordnung nicht befolgt, so ist die zuständige Fachstelle befugt, die notwendigen
 Massnahmen auf Kosten der Fehlbaren durchführen zu lassen.
 § 11
 Inkrafttreten
 1
-Diese Verordnung tritt nach Rechtskraft des begleitenden Regierungsratsbeschlusses in Kraft1).
+Diese Verordnung tritt nach Rechtskraft des begleitenden Regierungsratsbeschlusses in Kraft3).
 
-1) In Kraft seit 1. Januar 2007.
+3) In Kraft seit 1. Januar 2007.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -220,6 +221,46 @@ geändert
 
 GS 35.1119
 
+16.12.2014
+
+01.01.2015
+
+Ingress
+
+geändert
+
+GS 2014.130
+
+16.12.2014
+
+01.01.2015
+
+§ 1 Abs. 1
+
+geändert
+
+GS 2014.130
+
+16.12.2014
+
+01.01.2015
+
+§ 1 Abs. 2
+
+geändert
+
+GS 2014.130
+
+16.12.2014
+
+01.01.2015
+
+§ 1 Abs. 3
+
+aufgehoben
+
+GS 2014.130
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0416
@@ -248,6 +289,46 @@ Erlass
 Erstfassung
 
 GS 34.0416
+
+Ingress
+
+16.12.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.130
+
+§ 1 Abs. 1
+
+16.12.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.130
+
+§ 1 Abs. 2
+
+16.12.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.130
+
+§ 1 Abs. 3
+
+16.12.2014
+
+01.01.2015
+
+aufgehoben
+
+GS 2014.130
 
 § 10 Abs. 1
 
