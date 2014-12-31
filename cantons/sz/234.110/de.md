@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "234.110"
 title: "Verwaltungsrechtspflegegesetz"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/84631/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/84636/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17147"
 format: "pdf-layout"
 ---
@@ -40,7 +40,7 @@ Das Gesetz ist nicht anwendbar auf:
 
 - a) das Verwaltungsstrafverfahren, soweit nicht Verwaltungsbehörden für den Verfügungserlass zuständig sind;
 - b) die Gewährung und Verweigerung von Zahlungserleichterungen für öffentliche Abgaben, namentlich deren Stundung.
-- c) ….
+- c) …
 - d) Weisungen und Dienstbefehle an untergeordnete Behörden und Funktionäre;
 - e) Verfügungen und Entscheide, für welche das Bundesrecht oder das kantonale Recht abweichende Verfahrensvorschriften vorsieht.
 
@@ -597,7 +597,7 @@ Die §§ 9 bis 43 sind sinngemäss anwendbar, soweit der die Einsprache vorsehen
 - a) Streitigkeiten aus öffentlich-rechtlichen Verträgen;
 - b) Streitigkeiten aus Konzessionen zwischen einem Gemeinwesen und dem Konzessionär oder zwischen den Konzessionären unter sich;
 - c) Streitigkeiten über öffentlich-rechtliche Entschädigungsansprüche gegenüber Gemeinwesen, andern Körperschaften und Anstalten des öffentlichen Rechts, sofern eine Entschädigungspflicht durch Rechtssatz vorgeschrieben ist;
-- d) Streitigkeiten über Ansprüche aus einem dem öffentlichen Recht unterstellten Arbeitsverhältnis, einschliesslich Streitigkeiten über Ansprüche gegenüber der Versicherungskasse des Kantons Schwyz;
+- d) Streitigkeiten über Ansprüche aus einem dem öffentlichen Recht unterstellten Arbeitsverhältnis, einschliesslich Streitigkeiten über Ansprüche gegenüber der Pensionskasse des Kantons Schwyz;
 - e) Streitigkeiten aus dem Sozialversicherungsrecht, soweit für sie nach Bundesrecht oder kantonalem Recht der Klageweg vorgesehen ist;
 - f) öffentlich-rechtliche Streitigkeiten zwischen Gemeinwesen, Anstalten und anderen Körperschaften des öffentlichen Rechts;
 - g) andere Streitigkeiten, für welche eine besondere Vorschrift die verwaltungsgerichtliche Klage vorsieht.
@@ -804,7 +804,7 @@ Die beim Inkrafttreten der revidierten Verordnungen hängigen Verfahren werden n
 
 <sup>2</sup> Für Verfügungen und Entscheide, welche nach Inkrafttreten der revidierten Verordnung eröffnet werden, bestimmen sich die Weiterziehbarkeit und das Verfahren vor der Rechtsmittelinstanz nach neuem Recht.
 
-[^1]: Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS 16-455 mit Änderungen vom 4. Dezember 1975 (GS 16-727), vom 14. Mai 1987 (GS 17-704), vom 17. März 1988 (GS 17-773), vom 27. Januar 1993 (GS 18-339), vom 14. Dezember 1995 (GS 19-77), vom 8. Mai 1996 (GS 19-118), vom 26. Juni 1997 (GS 19-198), vom 10. Februar 1999 (GS 19-382), vom 22. März 2000 (GS 19-567), vom 29. Mai 2002 (AnwV; Abl 2002 923), vom 24. Oktober 2007 (GS 21-148), vom 18. November 2009 (Justizverordnung, GS 22-82v) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
+[^1]: Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS 16-455 mit Änderungen vom 4. Dezember 1975 (GS 16-727), vom 14. Mai 1987 (GS 17-704), vom 17. März 1988 (GS 17-773), vom 27. Januar 1993 (GS 18-339), vom 14. Dezember 1995 (GS 19-77), vom 8. Mai 1996 (GS 19-118), vom 26. Juni 1997 (GS 19-198), vom 10. Februar 1999 (GS 19-382), vom 22. März 2000 (GS 19-567), vom 29. Mai 2002 (AnwV; Abl 2002 923), vom 24. Oktober 2007 (GS 21-148), vom 18. November 2009 (Justizverordnung, GS 22-82v), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97) und vom 21. Mai 2014 (Pensionskassengesetz, GS 24-7c).
 [^2]: Abs. 1 Ingress in der Verfassung vom 17. März 1988.
 [^3]: Bst. a in der Fassung vom 14. Dezember 1995, Bst. b in der Fassung vom und Bst. c aufgehoben am 24. Oktober 2007.
 [^4]: Fassung vom 18. November 2009.
@@ -838,7 +838,7 @@ Die beim Inkrafttreten der revidierten Verordnungen hängigen Verfahren werden n
 [^32]: Fassung vom 14. Dezember 1995.
 [^33]: Neu eingefügt am 17. März 1988.
 [^34]: Fassung vom 18. November 2009.
-[^35]: Abs. 1 Bst. d in der Fassung vom 22. März 2000; Abs. 2 und 3 in der Fassung vom 18. November 2009.
+[^35]: Abs. 2 und 3 in der Fassung vom 18. November 2009; Abs. 1 Bst. d in der Fassung vom 21. Mai 2014.
 [^36]: Abs. 1 in der Fassung vom 18. November 2009 und Abs. 2 neu eingefügt am 24. Oktober 2007.
 [^37]: Abs. 4 neu eingefügt am 17. März 1988.
 [^38]: Abs. 3 in der Fassung vom 17. März 1988.
@@ -863,4 +863,4 @@ Die beim Inkrafttreten der revidierten Verordnungen hängigen Verfahren werden n
 [^57]: SRSZ 711.110; GS 19-603.
 [^58]: SRSZ 712.110; GS 19-580.
 [^59]: Fassung vom 17. Dezember 2013.
-[^60]: Am 1. Januar 1975 in Kraft getreten; Änderungen vom 14. Mai 1987 am 1. September 1988 (Abl 1988 673), vom 17. März 1988 am 1. Februar 1989 (GS 17-777), vom 14. Dezember 1995 am 1. Januar 1997 (Abl 1996 899), vom 8. Mai 1996 am 1. Juli 1996 (Abl 1996 900), vom 26. Juni 1997 am 1. Januar 1999 (Abl 1998 1774), vom 10. Februar 1999 am 1. Juli 2000 (Abl 2000 845), vom 22. März 2000 am 1. Juli 2000 (Abl 2000 819), vom 29. Mai 2002 am 1. September 2002 (GS 20-224), vom 24. Oktober 2007 am 1. Januar 2009 (Abl 2008 2697), vom 18. November 2009 am 1. Januar 2011 (Abl 2010 1508) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
+[^60]: Am 1. Januar 1975 in Kraft getreten; Änderungen vom 14. Mai 1987 am 1. September 1988 (Abl 1988 673), vom 17. März 1988 am 1. Februar 1989 (GS 17-777), vom 14. Dezember 1995 am 1. Januar 1997 (Abl 1996 899), vom 8. Mai 1996 am 1. Juli 1996 (Abl 1996 900), vom 26. Juni 1997 am 1. Januar 1999 (Abl 1998 1774), vom 10. Februar 1999 am 1. Juli 2000 (Abl 2000 845), vom 22. März 2000 am 1. Juli 2000 (Abl 2000 819), vom 29. Mai 2002 am 1. September 2002 (GS 20-224), vom 24. Oktober 2007 am 1. Januar 2009 (Abl 2008 2697), vom 18. November 2009 am 1. Januar 2011 (Abl 2010 1508), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) und vom 21. Mai 2014 am 1. Januar 2015 (Abl 2014 1906) in Kraft getreten.
