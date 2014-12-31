@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "731.0.11"
 title: "Verordnung betreffend die Feuerpolizei und den Schutz gegen Elementarschäden"
 lang: "fr"
-version: "2011-07-01"
-source: "https://www.lexfind.ch/tolv/28941/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/28945/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6115"
 format: "pdf"
 ---
@@ -359,14 +359,19 @@ combustibles;
 b) 7,5 mètres, si l’une des parois extérieures est combustible et l’autre
 incombustible;
 c) 5 mètres, si les deux parois extérieures sont incombustibles.
-3 Toutefois, les distances de sécurité entre les maisons individuelles sont les
-suivantes :
-a) 7 mètres, lorsque les deux parois extérieures qui se font face présentent
-une surface combustible ;
-b) 6 mètres, lorsque l’une des parois extérieures présente une surface
-combustible et l’autre, une surface incombustible ;
-c) 4 mètres, lorsque les deux parois extérieures présentent une surface
-incombustible.
+3 Les distances de sécurité incendie peuvent être réduites entre deux
+maisons individuelles, entre deux bâtiments de faible hauteur (jusqu’à une
+hauteur totale de 11 m) ou entre deux bâtiments de hauteur moyenne
+(jusqu’à une hauteur totale de 30 m), dont les parois extérieures, à
+l’exception des fenêtres et des portes qui s’ouvrent, présentent une
+résistance au feu d’au moins trente minutes. Ces distances de sécurité
+incendie sont les suivantes :
+a) 6 mètres lorsque les deux parois extérieures présentent une surface
+combustible ;
+b) 5 mètres lorsque l’une des parois extérieures présente une surface
+combustible ;
+c) 4 mètres lorsque les deux parois extérieures présentent une surface
+composée de matériaux incombustibles.
 Art. 22
 
 b) A la limite de la parcelle
@@ -375,10 +380,6 @@ b) A la limite de la parcelle
 
 a) 5 mètres, si la paroi concernée est combustible;
 b) 2,5 mètres, si la paroi concernée est incombustible.
-1bis Toutefois, la distance à la limite de la parcelle pour les maisons
-individuelles est la suivante :
-a) 3,5 mètres si la paroi concernée est combustible ;
-b) 2 mètres si la paroi concernée est incombustible.
 
 8
 
@@ -386,15 +387,24 @@ Police du feu – R
 
 731.0.11
 
-2 Les voisins peuvent, par convention écrite, déroger aux prescriptions de
+1bis
 
+Toutefois, la distance à la limite de la parcelle pour les maisons
+individuelles est la suivante :
+a) 3 mètres si la paroi concernée est combustible ;
+b) 2 mètres si la paroi concernée est incombustible.
+2 Les voisins peuvent, par convention écrite, déroger aux prescriptions de
 distances aux limites, pourvu que les distances entre bâtiments soient
 respectées.
 3 Les distances prescrites par la législation sur l’aménagement du territoire
 et les constructions demeurent réservées.
 Art. 23
+
 c) Exceptions pour les constructions de peu d’importance
-1 Les dispositions des articles 21 et 22 ne s’appliquent pas aux
+
+1
+
+Les dispositions des articles 21 et 22 ne s’appliquent pas aux
 constructions de peu d’importance au sens de la législation sur
 l’aménagement du territoire et les constructions telles que garages, jardins
 d’hiver, pavillons de jardin, poulaillers, petites étables, remises, serres, que
@@ -424,19 +434,22 @@ SIA.
 4 L’Etablissement précise, dans des directives, le contenu des documents à
 fournir.
 Art. 24
+
 Toitures combustibles
+
 1 Les toitures combustibles telles que toits en tavillons ou en bardeaux ne
+
 sont autorisées que sur des chalets d’alpage ou d’autres bâtiments protégés,
-pour autant que ces toitures ne mettent pas en danger, en cas d’incendie, les
-bâtiments eux-mêmes ou les bâtiments voisins.
-2 La distance entre bâtiments dont l’un au moins a un toit combustible doit
-être de 30 mètres au minimum.
 9
 
 Police du feu – R
 
 731.0.11
 
+pour autant que ces toitures ne mettent pas en danger, en cas d’incendie, les
+bâtiments eux-mêmes ou les bâtiments voisins.
+2 La distance entre bâtiments dont l’un au moins a un toit combustible doit
+être de 30 mètres au minimum.
 Art. 25
 
 Cheminées en bois
@@ -480,17 +493,16 @@ l’autorité communale qui la transmet aux autres organes de préavis.
 3 Le dossier doit contenir :
 a) la formule officielle dûment remplie et signée par le propriétaire ou son
 mandataire et par l’installateur de chauffage ;
-b) les plans (plan horizontal et coupe) des locaux contenant les
-installations et locaux voisins avec leur destination, sur lesquels
-figureront les canaux de fumée, les chaudières, les réservoirs d’huile,
-etc. ainsi que toutes les cotes et mesures ;
-
 10
 
 Police du feu – R
 
 731.0.11
 
+b) les plans (plan horizontal et coupe) des locaux contenant les
+installations et locaux voisins avec leur destination, sur lesquels
+figureront les canaux de fumée, les chaudières, les réservoirs d’huile,
+etc. ainsi que toutes les cotes et mesures ;
 c) pour les citernes placées à l’extérieur des bâtiments, un plan de
 situation établi et signé par un géomètre patenté.
 4 Pour les fourneaux et poêles avec cheminées en tout genre, les plans ne
@@ -527,7 +539,14 @@ sont effectués par un installateur autorisé par l’Etablissement.
 le contrôle et prend les mesures nécessaires en cas de défaut.
 4 Toute installation atteinte par la foudre doit être signalée à l’Etablissement
 dans les dix jours par le propriétaire.
+
+11
+
+Police du feu – R
+
 Art. 29
+
+731.0.11
 
 b) Autorisation d’installer
 
@@ -537,13 +556,6 @@ Tout maître d’état désirant être au bénéfice d’une autorisation pour
 l’installation de protection contre la foudre doit en faire la demande par
 écrit à l’Etablissement en justifiant de ses connaissances.
 2 L’autorisation est accordée à celui qui :
-
-11
-
-Police du feu – R
-
-731.0.11
-
 a) est en possession d’un certificat de capacité dans le domaine de la
 construction ou est au bénéfice d’une formation jugée équivalente ;
 b) a suivi avec succès les cours organisés par l’Etablissement et a
@@ -581,7 +593,14 @@ c) les convoyeurs et appareils de levage utilisés pour l’alimentation de
 machines, réservoirs ou installations analogues.
 3 Par prescriptions cantonales, on entend les prescriptions en matière de
 police du feu et celles qui régissent l’installation des appareils.
+
+12
+
+Police du feu – R
+
 Art. 31
+
+731.0.11
 
 c) Procédure d’autorisation
 
@@ -589,13 +608,6 @@ c) Procédure d’autorisation
 
 installations électriques :
 a) les données techniques de l’appareil ;
-
-12
-
-Police du feu – R
-
-731.0.11
-
 b) la liste des prescriptions, normes ou spécifications applicables à
 l’appareil.
 2 A la fin des travaux de pose et de remplacement de l’installation,
@@ -612,8 +624,11 @@ service dès que les déclarations de conformité prévues à l’alinéa 2 ont 
 remises à l’autorité ou, en cas de transformation et de rénovation, dès que
 l’installation est conforme aux prescriptions fédérales et cantonales.
 Art. 32
+
 d) Mesures en cas de défaut
+
 1 Le préfet peut, sur le préavis de l’Inspection cantonale des installations
+
 électriques, interdire l’usage d’une installation si celle-ci présente des
 dangers ou ne répond plus aux normes de sécurité. Il peut exiger toutes les
 transformations ou réparations commandées par les circonstances.
@@ -1074,6 +1089,7 @@ commission cantonale et des commissions de district, rattachées
 administrativement à l’Etablissement.
 Art. 462b c) Commission cantonale
 1 La Commission cantonale de l’instruction conseille l’Inspection cantonale
+
 des sapeurs-pompiers dans le domaine de l’instruction et donne son avis sur
 les projets qui s’y rapportent. Elle coopère, par sa sous-commission
 technique, à l’élaboration et à la mise en œuvre des concepts, directives et
@@ -1225,9 +1241,7 @@ Contrôles
 Le matériel, les locaux, les réserves et les prises d’eau peuvent être
 contrôlés et inspectés en tout temps par l’Etablissement.
 Art. 472a Inspection des corps de sapeurs-pompiers
-1
-
-L’inspection a pour but de vérifier l’aptitude du corps de sapeurspompiers à remplir ses missions.
+1 L’inspection a pour but de vérifier l’aptitude du corps de sapeurspompiers à remplir ses missions.
 2 Elle porte sur l’organisation et la gestion du corps, sur le niveau
 d’instruction de ses membres ainsi que sur l’état de l’équipement personnel,
 du matériel, des engins et des locaux. Elle comprend un exercice
@@ -1239,6 +1253,7 @@ communique, le cas échéant avec ses instructions, à l’autorité communale,
 avec copie à l’Etablissement.
 5 L’Etablissement détermine la périodicité des inspections et peut en
 préciser les modalités.
+
 Art. 472b Directives de l’Etablissement
 1 L’Etablissement peut prescrire l’application des normes, directives et
 recommandations qui sont édictées, dans les domaines opérationnel et
@@ -1327,45 +1342,40 @@ Annexe
 Règles techniques applicables (cf. art. 20 al. 1 du règlement)
 A. Normes et directives de l’Association des établissements cantonaux
 d’assurance-incendie, y compris les normes auxquelles elles se
-réfèrent]
-1. Norme de protection incendie (y compris les notes explicatives y
-relatives), édition 2003
-2. Directives de protection incendie (y compris les notes explicatives y
-relatives) :
-2.1. Prévention incendie – Sécurité dans les exploitations et sur
-les chantiers, édition 2003
-2.2. Matériaux et parties de construction, édition 2003
-2.3. Utilisation de matériaux de construction combustibles, édition
-2003
-2.4. Systèmes porteurs, édition 2003
-2.5. Distances de sécurité – Compartiments coupe-feu, édition
-2003
+réfèrent
+1. Norme de protection incendie, édition 2015 :
+01–15 Norme
+2. Directives de protection incendie, édition 2015 (y compris les notes
+explicatives y relatives) :
+10–15 Termes et définitions
+11–15 Assurance qualité en protection incendie
+12–15 Prévention des incendies et protection incendie
+organisationnelle
+13–15 Matériaux et éléments de construction
+14–15 Utilisation des matériaux de construction
+
 27
 
 Police du feu – R
 
 731.0.11
 
-2.6.
-2.7.
-
-Voies d’évacuation et de sauvetage, édition 2003
-Signalisation des voies d’évacuation, éclairage de sécurité,
-alimentation de sécurité, édition 2003
-2.8. Dispositifs d’extinction, édition 2003
-2.9. Installations sprinklers, édition 2003
-2.10. Installations de détection d’incendie, édition 2003
-2.11. Installations de détection de gaz, édition 2003
-2.12. Installations d’extraction de fumée et de chaleur, édition 2003
-2.13. Installations de protection contre la foudre, édition 2003
-2.14. Installations d’ascenseurs, édition 2003
-2.15. Installations thermiques, édition 2003
-2.16. Installations aérauliques, édition 2003
-2.17. Matières dangereuses, édition 2003
-2.18. Liquides inflammables, édition 2003
-2.19. Procédure d’homologation et de certification
-2.20. Répertoire « Définitions », édition 2003
-2.21. Répertoire « Autres dispositions », édition 2003
+15–15 Distances de sécurité incendie, systèmes porteurs et
+compartiments coupe-feu
+16–15 Voies d’évacuation et de sauvetage
+17–15 Signalisation des voies d’évacuation, éclairage de sécurité,
+alimentation de sécurité
+18–15 Dispositifs d’extinction
+19–15 Installations sprinklers
+20–15 Installations de détection d’incendie
+21–15 Installations d’extraction de fumée et de chaleur
+22–15 Systèmes de protection contre la foudre
+23–15 Installations de transport
+24–15 Installations thermiques
+25–15 Installations aérauliques
+26–15 Matières dangereuses
+27–15 Méthodes de preuves en protection incendie
+28–15 Procédure de reconnaissance
 B. Normes, directives et recommandations techniques d’autres
 institutions (liste non exhaustive)
 1. Norme suisse de la Société suisse des ingénieurs et des
@@ -1388,6 +1398,7 @@ ascenseurs – Partie 3 : monte-charge électriques et
 hydrauliques : NF EN 81-3, édition mars 2001.
 6. Monte-charge à chargement et déchargement manuels (transport
 de personnes interdit) : SIA V 370/23, édition 1994.
+
 28
 
 Police du feu – R
@@ -1431,9 +1442,3 @@ Ces textes peuvent être obtenus ou consultés auprès des secrétariats des
 institutions concernées.
 
 29
-
-Police du feu – R
-
-731.0.11
-
-30
