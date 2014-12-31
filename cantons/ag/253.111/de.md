@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "253.111"
 title: "Verordnung über den Vollzug von Strafen und Massnahmen"
 lang: "de"
-version: "2013-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/253.111/versions/1778/show_as_json"
+version: "2015-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/253.111/versions/2038/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/679"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über den Vollzug von Strafen und Massnahmen
 
 (Strafvollzugsverordnung, SMV)
 
-Vom 09.07.2003 (Stand 01.08.2013)
+Vom 09.07.2003 (Stand 01.01.2015)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -144,7 +144,7 @@ beschliesst:
 
 <sup>1</sup> Massnahmen gemäss Art. 59 und 60 StGB werden in der Regel in der Psychiatrischen Klinik Königsfelden vollzogen, sofern die öffentliche Sicherheit nicht gefährdet ist.
 
-<sup>2</sup> Die Vollzugsbehörde kann Verurteilte zum Vollzug von Massnahmen gemäss Art. 59 und 60 StGB auch in andere geeignete Anstalten einweisen.
+<sup>2</sup> Die Vollzugsbehörde kann Verurteilte zum Vollzug von Massnahmen gemäss Art. 59 und 60 StGB auch in andere geeignete Anstalten einweisen. \*
 
 # 4. Verfahren der Einweisung
 
@@ -758,15 +758,23 @@ beschliesst:
 
 <sup>3</sup> Die durch die Gemeinderäte ausgefällten Bussen und Kosten werden durch die Gemeindekassen eingezogen.
 
-###### § 89 \* 2. Andere Massnahmen a) Berufsverbot
+###### § 89 \* 2. Andere Massnahmen a) Tätigkeitsverbot \*
 
-<sup>1</sup> Die Staatsanwaltschaft oder die strafrichterliche Behörde meldet ein ausgesprochenes Berufsverbot (Art. 67 f. StGB) der Vollzugsbehörde mittels Zustellung des rechtskräftigen Strafbefehls oder Urteils. \*
+<sup>1</sup> Die Gerichte melden ein verhängtes Tätigkeitsverbot (Art. 67 ff. StGB) der Vollzugsbehörde mittels Zustellung des rechtskräftigen Urteils. \*
 
-<sup>2</sup> Die Vollzugsbehörde sorgt für die Überwachung der Einhaltung des Berufsverbots. Sie kann hierfür Auskünfte bei der Wohngemeinde der verurteilten Person einholen. Die verurteilte Person hat der Vollzugsbehörde den Wechsel von Wohnsitz und Arbeitsplatz unaufgefordert und ohne Verzug zu melden.
+<sup>2</sup> Die Vollzugsbehörde sorgt für die Überwachung der Einhaltung des Tätigkeitsverbots. Sie kann hierfür Auskünfte bei der Wohngemeinde der verurteilten Person einholen. \*
 
-###### § 90 \* b) Fahrverbot
+<sup>3</sup> Die verurteilte Person hat der Vollzugsbehörde den Wechsel des Wohnsitzes und des Arbeitsplatzes beziehungsweise der beruflichen Tätigkeit gemäss Art. 67a Abs. 1 StGB unaufgefordert und ohne Verzug zu melden. Dasselbe gilt für den Eintritt in Vereine oder andere Organisationen zur Ausübung ausserberuflicher Tätigkeiten gemäss Art. 67a Abs. 1 StGB sowie für Änderungen des bisherigen Tätigkeitsgebiets beziehungsweise der bisherigen Funktion in entsprechenden Organisationen. \*
 
-<sup>1</sup> Hat die Staatsanwaltschaft oder die strafrichterliche Behörde ein Fahrverbot (Art. 67b StGB) angeordnet, teilt sie den Strafbefehl oder das Urteil dem zuständigen Strassenverkehrsamt nach Rechtskraft mit. \*
+###### § 89a \* b) Kontakt- und Rayonverbot
+
+<sup>1</sup> Die Gerichte melden ein verhängtes Kontakt- und Rayonverbot (Art. 67b StGB) der Vollzugsbehörde mittels Zustellung des rechtskräftigen Urteils.
+
+<sup>2</sup> Die Vollzugsbehörde entscheidet, ob sie für die Überwachung der Einhaltung des Kontakt- und Rayonverbots technische Geräte einsetzt. Sie kann mit anderen Kantonen zusammenarbeiten und diesen die dazu erforderlichen Daten der zu überwachenden und der zu schützenden Personen übermitteln.
+
+###### § 90 \* c) Fahrverbot \*
+
+<sup>1</sup> Hat die Staatsanwaltschaft oder die strafrichterliche Behörde ein Fahrverbot (Art. 67e StGB) angeordnet, teilt sie den Strafbefehl oder das Urteil dem zuständigen Strassenverkehrsamt nach Rechtskraft mit. \*
 
 <sup>2</sup> Das Strassenverkehrsamt bestimmt das Datum, ab welchem das Fahrverbot gilt, zieht den Führerausweis ein und bewahrt ihn bis zum Ablauf der Sanktion auf. Es trägt das Fahrverbot in das Fahrberechtigungsregister ein.
 
@@ -1143,6 +1151,14 @@ Pfirter
 | 27.06.2012 | 01.01.2013 | § 6 Abs. 1 | geändert | 2012/5-09 |
 | 27.06.2012 | 01.01.2013 | § 88 Abs. 1 | geändert | 2012/5-09 |
 | 05.12.2012 | 01.08.2013 | § 15 Abs. 1 | geändert | 2013/1-17 |
+| 29.10.2014 | 01.01.2015 | § 16 Abs. 2 | geändert | 2014/6-09 |
+| 29.10.2014 | 01.01.2015 | § 89 | Titel geändert | 2014/6-09 |
+| 29.10.2014 | 01.01.2015 | § 89 Abs. 1 | geändert | 2014/6-09 |
+| 29.10.2014 | 01.01.2015 | § 89 Abs. 2 | geändert | 2014/6-09 |
+| 29.10.2014 | 01.01.2015 | § 89 Abs. 3 | eingefügt | 2014/6-09 |
+| 29.10.2014 | 01.01.2015 | § 89a | eingefügt | 2014/6-09 |
+| 29.10.2014 | 01.01.2015 | § 90 | Titel geändert | 2014/6-09 |
+| 29.10.2014 | 01.01.2015 | § 90 Abs. 1 | geändert | 2014/6-09 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -1192,6 +1208,7 @@ Pfirter
 | § 15 Abs. 1 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 15 Abs. 1 | 05.12.2012 | 01.08.2013 | geändert | 2013/1-17 |
 | § 16 | 22.11.2006 | 01.01.2007 | totalrevidiert | 2006 S. 338 |
+| § 16 Abs. 2 | 29.10.2014 | 01.01.2015 | geändert | 2014/6-09 |
 | § 17 Abs. 1 | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 339 |
 | § 17 Abs. 1 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 17 Abs. 2 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 362 |
@@ -1344,9 +1361,16 @@ Pfirter
 | § 88 Abs. 2 | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 350 |
 | § 88 Abs. 2 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 89 | 22.11.2006 | 01.01.2007 | totalrevidiert | 2006 S. 351 |
+| § 89 | 29.10.2014 | 01.01.2015 | Titel geändert | 2014/6-09 |
 | § 89 Abs. 1 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
+| § 89 Abs. 1 | 29.10.2014 | 01.01.2015 | geändert | 2014/6-09 |
+| § 89 Abs. 2 | 29.10.2014 | 01.01.2015 | geändert | 2014/6-09 |
+| § 89 Abs. 3 | 29.10.2014 | 01.01.2015 | eingefügt | 2014/6-09 |
+| § 89a | 29.10.2014 | 01.01.2015 | eingefügt | 2014/6-09 |
 | § 90 | 22.11.2006 | 01.01.2007 | totalrevidiert | 2006 S. 351 |
+| § 90 | 29.10.2014 | 01.01.2015 | Titel geändert | 2014/6-09 |
 | § 90 Abs. 1 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
+| § 90 Abs. 1 | 29.10.2014 | 01.01.2015 | geändert | 2014/6-09 |
 | § 91 | 22.11.2006 | 01.01.2007 | aufgehoben | 2006 S. 351 |
 | § 92 | 10.08.2005 | 01.09.2005 | totalrevidiert | 2005 S. 366 |
 | § 92 Abs. 1 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
