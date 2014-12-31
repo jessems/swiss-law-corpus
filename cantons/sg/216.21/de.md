@@ -1,10 +1,10 @@
 ---
 jurisdiction: "SG"
 number: "216.21"
-title: "Aufnahmereglement der Pädagogischen Hochschule des Kantons St.Gallen"
+title: "Aufnahmereglement der Pädagogischen Hochschule St.Gallen"
 lang: "de"
-version: "2007-09-01"
-source: "https://www.lexfind.ch/tolv/83237/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/83242/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16852"
 format: "pdf"
 ---
@@ -13,9 +13,8 @@ Gesetzessammlung des Kantons St.Gallen
 
 216.21
 
-Aufnahmereglement der Pädagogischen Hochschule des Kantons
-St.Gallen
-vom 16. August 2007 (Stand 1. September 2007)
+Aufnahmereglement der Pädagogischen Hochschule St.Gallen*
+vom 16. August 2007 (Stand 1. Januar 2015)
 
 Der Rat der Pädagogischen Hochschule des Kantons St.Gallen
 erlässt
@@ -29,16 +28,15 @@ Art. 1
 
 Zweck
 
-Dieses Reglement regelt das Aufnahmeverfahren an die Pädagogische Hochschule des Kantons St.Gallen (im Folgenden: PHSG).
+Dieses Reglement regelt das Aufnahmeverfahren an die Pädagogische Hochschule St.Gallen (im Folgenden: PHSG).*
 1
 
 Art. 2
-
-Termine und Fristen
-
-Das Rektorat legt die Termine für die Anmeldung zum Studium sowie für die
-Anmeldung und Durchführung der Aufnahmeprüfung fest.
 1
+
+Termine*
+
+Das Rektorat legt die Termine für die Anmeldung zum Studium fest.*
 
 Art. 3
 
@@ -69,8 +67,8 @@ Art. 4
 Unterlagen
 
 Die Anmeldung zum Studium an der PHSG ist an das Prorektorat Ausbildung zu
-richten. Es ist eine Anmeldegebühr von Fr. 200.– zu entrichten. Bei Annulation der
-Anmeldung erfolgt keine Rückerstattung der Anmeldegebühr.
+richten. Es ist eine Anmeldegebühr zu entrichten. Bei Annulation der Anmeldung
+erfolgt keine Rückerstattung der Anmeldegebühr.*
 1
 
 Die Anmeldung erfolgt mit dem ordentlichen Anmeldeformular und folgenden
@@ -130,8 +128,8 @@ zum Studium zugelassen.
 
 216.21
 Die Immatrikulation erfolgt, wenn die Zulassungsvoraussetzungen erfüllt und die
-Immatrikulationsgebühr von Fr. 300.– bezahlt ist. Bei Nichtantritt des Studiums
-erfolgt keine Rückerstattung der Immatrikulationsgebühr.
+Immatrikulationsgebühr bezahlt ist. Bei Nichtantritt des Studiums erfolgt keine
+Rückerstattung der Immatrikulationsgebühr.*
 2
 
 Art. 9
@@ -169,84 +167,105 @@ Während des Studienunterbruchs bleiben die betreffenden Studierenden während
 längstens zwei Semestern immatrikuliert.
 3
 
-IV. Zulassungsvoraussetzungen für den Studiengang Kindergarten- und
-Primarstufe
+IV. Zulassungsvoraussetzungen für den Studiengang Kindergarten und
+Primarschule*
 (4.)
 Art. 12
 
 Vorbildung
 
-Die Zulassung für den Studiengang Kindergarten- und Primarstufe setzt eine
-gymnasiale Maturität, den Passerellen-Lehrgang, den Abschluss einer Fachhochschule, eine anerkannte Berufsmaturität (DMS/FMS, WMS, WMI, BMS) mit den
-allgemeinbildenden Zusatzmodulen der Interstaatlichen Maturitätsschule für Erwachsene in St.Gallen und Sargans (ISME) oder eine anerkannte Fachmaturität für
-das Berufsfeld Pädagogik voraus.
+Die Zulassung für den Studiengang Kindergarten und Primarschule setzt eine
+gymnasiale Maturität, den Passerellen-Lehrgang, den Abschluss einer Fachhochschule oder eine anerkannte Fachmaturität Pädagogik voraus.*
 1
 
 3
 
 216.21
-Art. 13
-
-Allgemeinbildende Zusatzmodule
-
-Die Interstaatliche Maturitätsschule für Erwachsene bietet in St.Gallen und Sargans berufsbegleitend allgemeinbildende Zusatzmodule an.
-1
-
-Das Bestehen der allgemeinbildenden Zusatzmodule berechtigt zum prüfungsfreien Eintritt in die PHSG. Vergleichbare Ausbildungen anderer Kantone werden
-anerkannt.
+Absolventinnen und Absolventen einer Diplom-, Fach-, Wirtschafts- oder
+Berufsmittelschule sowie Berufsleute mit eidgenössischem Fähigkeitsausweis und
+mehrjähriger Berufserfahrung werden zum Studiengang Kindergarten und Primarschule zugelassen, wenn sie die Ergänzungsprüfung Pädagogische Hochschule
+(abgekürzt Ergänzungsprüfung PH) der Interstaatlichen Maturitätsschule für Erwachsene St.Gallen/Sargans (ISME) bestanden haben.*
 2
 
-Im Bereich der Fremdsprachen haben Studierende des Diplomtyps A (Kindergarten- und Primarstufe 1. bis 3. Klasse) das allgemeinbildende Zusatzmodul Englisch auf dem Niveau B 2 (First) zu bestehen, Studierende des Diplomtyps B (Primarstufe 1. bis 6. Klasse) das allgemeinbildende Zusatzmodul Französisch oder
-Englisch auf Niveau B 2 (DELF 1 bis 4 bzw. First).
+Personen mit ausländischer Vorbildung werden zugelassen, wenn ihr Abschluss
+äquivalent zu einer verlangten schweizerischen Vorbildung ist. Kann keine Äquivalenz zu schweizerischen Abschlüssen festgestellt werden, ist die Ergänzungsprüfung PH zu absolvieren. Zur Sicherung der Qualität legt der Prorektor oder die
+Prorektorin einen Mindestnotendurchschnitt im Zeugnis der Hochschulzulassung
+fest, der für die Zulassung zum Studium an der PHSG erreicht werden muss.*
 3
 
-Art. 14
+Personen ohne formalen Zulassungsausweis können sur dossier zugelassen werden. Voraussetzungen für eine sur dossier Aufnahme sind ein Mindestalter von 30
+Jahren, der Abschluss einer dreijährigen Ausbildung auf der Sekundarstufe II und
+eine nachgewiesene Berufstätigkeit im Umfang von 300 Stellenprozenten während
+sieben Jahren nach Abschluss der Ausbildung. 3*
+4
 
-Aufnahmeprüfung
+Im Einzelfall kann zugelassen werden, wer eine gleichwertige Vorbildung nachweist.*
+5
 
-Zur Prüfung werden Personen zugelassen, die eine Diplom-, Fach- oder eine Berufsmittelschule absolviert und zum Zeitpunkt der Aufnahmeprüfung das 19. Altersjahr vollendet haben sowie Berufsleute mit eidgenössischem Fähigkeitsausweis
-und mehrjähriger Berufserfahrung.
-1
+Im Bereich der Fremdsprachen haben Studierende den Nachweis der Sprachkompetenz auf dem Niveau B2 in Französisch oder Englisch zu erbringen.*
+6
 
-Vor der Zulassung zur Prüfung ist eine gute Sprachkompetenz auf dem Niveau B
-2 für Studierende des Diplomtyps A in Englisch, für Studierende des Diplomtyps B
-in Französisch oder Englisch nachzuweisen.
-2
+Art. 13*
 
-Geprüft werden die Fächer Deutsch, Mathematik, Natur- und Geisteswissenschaften. Anstelle von Geisteswissenschaften kann eine Prüfung in Gestalten, Musik oder Sport ausgewählt werden.
-3
+…
 
-V. Zulassungsvoraussetzungen für die Zusatzausbildung zur
-Kindergarten- und Primarlehrperson
-Art. 15
+Art. 14*
+
+…
+
+…*
 
 (5.)
 
-Für Personen mit dem Lehrdiplom für Kindergarten oder Handarbeit
-und Hauswirtschaft sowie Fächergruppen
+Art. 15*
 
-Die Zusatzausbildung steht allen Lehrpersonen für Kindergarten, Handarbeit und
-Hauswirtschaft sowie Fächergruppenlehrpersonen mit einem kantonal anerkannten Lehrdiplom offen.
-1
+…
 
-Je nach Stand der Ausbildung müssen Vorleistungen an der ISME absolviert werden.
-2
+Art. 16*
+
+…
+
+3
 
 4
 
+Vgl. Art. 5 Abs. 2 Bst. c Reglement über die Anerkennung von Hochschuldiplomen für Lehrkräfte der Vorschulstufe und der Primarstufe der Schweizerischen Konferenz der kantonalen
+Erziehungsdirektoren (EDK) vom 10. Juni 1999.
+
 216.21
-Art. 16
 
-Für Personen mit einem Bachelor/Master/Lizenziat in Sonderpädagogik, einem Abschluss in klinischer Heilpädagogik oder vergleichbaren
-heilpädagogischen Ausbildungen
+Vbis. Zulassungsvoraussetzungen für die Erweiterungsstudien*
+Art. 16bis*
 
-Die Zusatzausbildung steht Personen offen, die ein Bachelor/Master/Lizenziat in
-Sonderpädagogik, einen Abschluss in klinischer Heilpädagogik oder vergleichbare
-heilpädagogische Ausbildungen aufweisen.
+(5bis.)
+
+Grundsatz
+
+Es werden folgende Erweiterungsstudien angeboten:
+a) Stufenerweiterung;
+b) Einzelfachabschlüsse.
 1
 
-Bei einer maturaadäquaten Vorbildung sind keine weiteren Vorleistungen zu erbringen.
+Art. 16ter*
+
+Für die Stufenerweiterung
+
+Die Stufenerweiterung steht allen Lehrpersonen für Kindergarten, Unterstufe,
+Mittelstufe oder Sekundarstufe I mit einem kantonal anerkannten Lehrdiplom offen, welche in einer Nachbarstufe unterrichten wollen.
+1
+
 2
+
+Je nach Vorbildung müssen Vorleistungen an der ISME absolviert werden.
+
+Art. 16quater* Für Einzelfachabschlüsse
+Einzelfachabschlüsse stehen allen Lehrpersonen mit einem kantonal anerkannten
+Lehrdiplom offen.
+1
+
+2
+
+Je nach Vorbildung müssen Vorleistungen an der ISME absolviert werden.
 
 VI. Zulassungsvoraussetzungen für den Studiengang Sekundarstufe I (6.)
 Art. 17
@@ -257,42 +276,48 @@ Die Zulassung für den Studiengang Sekundarstufe I setzt eine gymnasiale Maturit
 voraus.
 1
 
+Personen ohne formalen Zulassungsausweis können sur dossier zugelassen werden. Voraussetzungen für eine sur dossier Aufnahme sind ein Mindestalter von 30
+Jahren, der Abschluss einer dreijährigen Ausbildung auf der Sekundarstufe II und
+eine nachgewiesene Berufstätigkeit im Umfang von 300 Stellenprozenten während
+sieben Jahren nach Abschluss der Ausbildung. 4*
+2
+
+Im Einzelfall kann zugelassen werden, wer eine gleichwertige Vorbildung nachweist.*
+3
+
+4
+
+Vgl. Art. 4 Abs. 3 Reglement über die Anerkennung von Hochschuldiplomen für Lehrkräfte
+der Sekundarstufe I der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren
+(EDK) vom 26. August 1999.
+
+5
+
+216.21
+
 VII. Zulassungsvoraussetzung zu einem Teildiplomstudium
-Art. 18
+Art. 18*
 
-(7.)
+…
 
-Für den Studiengang Kindergarten- und Primarstufe
+Art. 19*
 
-Zu einem Teildiplomstudium zur Erweiterung der Unterrichtsberechtigung in
-einzelnen Fächern auf der Kindergarten- und Primarstufe wird zugelassen, wer
-eine Lehrbefähigung der entsprechenden Stufe besitzt.
-1
-
-Art. 19
-
-Für den Studiengang Sekundarstufe I
-
-Zu einem Teildiplomstudium zur Erweiterung der Unterrichtsberechtigung in
-einzelnen Fächern auf der Oberstufe wird zugelassen, wer eine Lehrbefähigung der
-Sekundarstufe I besitzt.
-1
+…
 
 VIII. Wechsel des Studiengangs und Übertritt
 Art. 20
+
+(7.)
 
 (8.)
 
 Wechsel des Studiengangs innerhalb der PHSG
 
-Ein Wechsel des Studiengangs innerhalb der PHSG ist nach bestandener Zwischenprüfung am Ende des ersten Studienjahres möglich. Die Vorbildung muss
-dabei den Zulassungsbedingungen zum neuen Studiengang entsprechen. Erbrachte
-Leistungen des bisherigen Studiums werden im Rahmen des neuen Studiums angerechnet.
+Ein Wechsel des Studiengangs innerhalb der PHSG ist nach bestandener Zwischenprüfung und bestandener Eignungsüberprüfung am Ende des ersten Studienjahres möglich. Die Vorbildung muss dabei den Zulassungsbedingungen zum
+neuen Studiengang entsprechen. Erbrachte Leistungen des bisherigen Studiums
+werden im Rahmen des neuen Studiums angerechnet.*
 1
 
-5
-
-216.21
 Wechsel nach dem dritten Semester werden von den verantwortlichen Prorektoraten in einem Studienvertrag geregelt.
 2
 
@@ -305,8 +330,7 @@ PHSG übertreten möchten, haben mit dem Gesuch um Zulassung schriftlich zu
 bestätigen, dass
 a) kein Ausschluss von der abgehenden Institution infolge Nichteignung zum
 Beruf vorliegt;
-b) kein Ausschlussgrund infolge eines definitiven Nichtbestehens der Modul-,
-Zwischen- oder Diplomprüfungen oder der Praktika vorliegt;
+b)* kein Ausschlussgrund infolge eines definitiven Nichtbestehens von Leistungsüberprüfungen oder Praktika vorliegt;
 c) kein Ausschluss aufgrund einer strafrechtlichen Verurteilung oder eines disziplinarischen Vergehens vorliegt;
 d) die PHSG ermächtigt ist, bei der PH Auskünfte über den Studienverlauf einzuholen.
 1
@@ -318,6 +342,9 @@ diesem Fall kann ein Gesuch um Zulassung zum Weiterstudium an der PHSG früheste
 Die an der anderen PH erbrachten Leistungen (Module und ECTS-Punkte) werden im Rahmen des an der PHSG belegten Studiengangs angerechnet.
 3
 
+6
+
+216.21
 Art. 22
 
 Aufhebung der Karenzfrist
@@ -336,16 +363,11 @@ Gasthörerinnen und Gasthörer
 
 Personen, welche das 17. Lebensjahr vollendet haben und an einer Teilnahme an
 einzelnen Veranstaltungen interessiert sind, können sich ohne Immatrikulation für
-ein Semester einschreiben. Es wird eine Anmeldegebühr von Fr. 100.– erhoben.
-Die Semestergebühren betragen Fr. 100.– je Semesterwochenstunde. Es besteht
-kein Rechtsanspruch auf Einschreibung.
+ein Semester einschreiben. Es wird eine Anmeldegebühr erhoben. Es besteht kein
+Rechtsanspruch auf Einschreibung.*
 1
 
-6
-
-216.21
-Zwischen- und Diplomprüfungen können nicht abgelegt werden. Modulnachweise können auf Wunsch und gegen eine zusätzliche Gebühr von Fr. 100.– erlangt
-werden. Auf Wunsch wird eine Bestätigung für den Besuch ausgestellt.
+Zwischenprüfungen und Studienabschluss können nicht abgelegt werden. Modulnachweise können auf Wunsch und gegen eine zusätzliche Gebühr erlangt werden. Auf Wunsch wird eine Bestätigung für den Besuch ausgestellt.*
 2
 
 Erbrachte Leistungen werden bei der Prüfung der Zulassungsvoraussetzungen sowie bei einem späteren Diplom- oder Nachdiplomstudium nicht als Vorbildung
@@ -369,29 +391,350 @@ Dieses Reglement wird ab 1. September 2007 angewendet.
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
+Erlasstitel
+Art. 1, Abs. 1
+Art. 2
+Art. 2, Abs. 1
+Art. 4, Abs. 1
+Art. 8, Abs. 2
+Gliederungstitel 4.
+Art. 12, Abs. 1
+Art. 12, Abs. 2
+Art. 12, Abs. 3
+Art. 12, Abs. 4
+Art. 12, Abs. 5
+Art. 12, Abs. 6
+Art. 13
+Art. 14
+Gliederungstitel 5.
+Art. 15
+Art. 16
+Gliederungstitel 5bis.
+Art. 16bis
+Art. 16ter
+Art. 16quater
+Art. 17, Abs. 2
+Art. 17, Abs. 3
+Art. 18
+Art. 19
+Art. 20, Abs. 1
+Art. 21, Abs. 1, b)
+Art. 23, Abs. 1
+Art. 23, Abs. 2
 
 Änderungstyp
 Grunderlass
+geändert
+geändert
+Artikeltitel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
 
 nGS-Fundstelle
 44–3
+2015-078
+2015-078
+2015-078
 
-Erlassdatum Vollzugsbeginn
+Erlassdatum
 16.08.2007
+24.06.2015
+24.06.2015
+24.06.2015
+
+Vollzugsbeginn
 01.09.2007
+01.01.2015
+01.01.2015
+01.01.2015
+
+2015-078
+2015-078
+2015-078
+2015-078
+2015-078
+2015-078
+2015-078
+2015-078
+2015-078
+2015-078
+2015-078
+2015-078
+2015-078
+2015-078
+2015-078
+2015-078
+2015-078
+2015-078
+2015-078
+2015-078
+2015-078
+2015-078
+2015-078
+2015-078
+2015-078
+2015-078
+2015-078
+
+24.06.2015
+24.06.2015
+24.06.2015
+24.06.2015
+24.06.2015
+24.06.2015
+24.06.2015
+24.06.2015
+24.06.2015
+24.06.2015
+24.06.2015
+24.06.2015
+24.06.2015
+24.06.2015
+24.06.2015
+24.06.2015
+24.06.2015
+24.06.2015
+24.06.2015
+24.06.2015
+24.06.2015
+24.06.2015
+24.06.2015
+24.06.2015
+24.06.2015
+24.06.2015
+24.06.2015
+
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+
+Änderungstyp
+Grunderlass
+geändert
+geändert
+
+nGS-Fundstelle
+44–3
+2015-078
+2015-078
 
 * Änderungstabelle - Nach Erlassdatum
-Erlassdatum Vollzugsbeginn
+Erlassdatum
 16.08.2007
-01.09.2007
+24.06.2015
+24.06.2015
 
 8
 
+Vollzugsbeginn
+01.09.2007
+01.01.2015
+01.01.2015
+
 Bestimmung
 Erlass
+Erlasstitel
+Art. 1, Abs. 1
+
+216.21
+Erlassdatum Vollzugsbeginn
+24.06.2015
+01.01.2015
+
+Bestimmung
+Art. 2
+
+24.06.2015
+24.06.2015
+24.06.2015
+24.06.2015
+24.06.2015
+24.06.2015
+24.06.2015
+24.06.2015
+24.06.2015
+24.06.2015
+24.06.2015
+24.06.2015
+24.06.2015
+24.06.2015
+24.06.2015
+24.06.2015
+24.06.2015
+24.06.2015
+24.06.2015
+24.06.2015
+24.06.2015
+24.06.2015
+24.06.2015
+24.06.2015
+24.06.2015
+24.06.2015
+24.06.2015
+
+Art. 2, Abs. 1
+Art. 4, Abs. 1
+Art. 8, Abs. 2
+Gliederungstitel 4.
+Art. 12, Abs. 1
+Art. 12, Abs. 2
+Art. 12, Abs. 3
+Art. 12, Abs. 4
+Art. 12, Abs. 5
+Art. 12, Abs. 6
+Art. 13
+Art. 14
+Gliederungstitel 5.
+Art. 15
+Art. 16
+Gliederungstitel 5bis.
+Art. 16bis
+Art. 16ter
+Art. 16quater
+Art. 17, Abs. 2
+Art. 17, Abs. 3
+Art. 18
+Art. 19
+Art. 20, Abs. 1
+Art. 21, Abs. 1, b)
+Art. 23, Abs. 1
+Art. 23, Abs. 2
+
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
 
 Änderungstyp
-Grunderlass
+Artikeltitel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
 
 nGS-Fundstelle
-44–3
+2015-078
+2015-078
+2015-078
+2015-078
+2015-078
+2015-078
+2015-078
+2015-078
+2015-078
+2015-078
+2015-078
+2015-078
+2015-078
+2015-078
+2015-078
+2015-078
+2015-078
+2015-078
+2015-078
+2015-078
+2015-078
+2015-078
+2015-078
+2015-078
+2015-078
+2015-078
+2015-078
+2015-078
+
+9
