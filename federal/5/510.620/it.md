@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/389"
 title: "Ordinanza del 21 maggio 2008 sulla geoinformazione (OGI)"
 short: "OGI"
 lang: "it"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-389-20140101-it-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-389-20150101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla geoinformazione
 510.620
 
 (OGI)
-del 21 maggio 2008 (Stato 1° gennaio 2014)
+del 21 maggio 2008 (Stato 1° gennaio 2015)
 
 Il Consiglio federale svizzero,
 visti gli articoli 3 capoverso 2, 5, 6, 9 capoverso 2, 12 capoverso 2,
@@ -75,7 +75,7 @@ dal 1° gen. 2012 (RU 2011 4659).
 
 510.620
 
-Organizzazione e amministrazione
+Organizzazione e amministrazione militare
 
 e.
 
@@ -224,7 +224,7 @@ riconosciuta.
 
 510.620
 
-Organizzazione e amministrazione
+Organizzazione e amministrazione militare
 
 2 L’Ufficio federale di topografia stabilisce il linguaggio di descrizione generale per
 
@@ -375,7 +375,7 @@ RS 152.1
 
 510.620
 
-Organizzazione e amministrazione
+Organizzazione e amministrazione militare
 
 Sezione 7: Geometadati
 Art. 17
@@ -536,7 +536,7 @@ riscosso anticipatamente.
 
 510.620
 
-Organizzazione e amministrazione
+Organizzazione e amministrazione militare
 
 2 L’autorizzazione di utilizzare i dati per uso commerciale è concessa se:
 
@@ -686,7 +686,7 @@ emanare istruzioni complementari nel proprio settore specialistico.
 510.620
 Art. 35
 
-Organizzazione e amministrazione
+Organizzazione e amministrazione militare
 
 Servizi di geometadati
 
@@ -842,7 +842,7 @@ Nuovo testo giusta il n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 201
 
 510.620
 
-Organizzazione e amministrazione
+Organizzazione e amministrazione militare
 
 2 La presente sezione non si applica allo scambio tra autorità ai sensi dell’articolo 14
 
@@ -1022,7 +1022,7 @@ Introdotto dal n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2
 
 510.620
 
-Organizzazione e amministrazione
+Organizzazione e amministrazione militare
 
 2 Per la rivendita di prodotti editoriali è concesso uno sconto sulla cifra d’affari in
 
@@ -1210,7 +1210,7 @@ Introdotto dal n. I dell’O del 28 mar. 2012, in vigore dal 1° mag. 2012 (RU 2
 510.620
 b.
 
-Organizzazione e amministrazione
+Organizzazione e amministrazione militare
 
 necessitano di un onere di elaborazione straordinario, ad esempio perché
 implicanti vaste ricerche, particolari procedimenti di riproduzione o una particolare elaborazione elettronica.
@@ -1347,7 +1347,7 @@ pubblico della proprietà, in vigore dal 1° ott. 2009 (RU 2009 4723).
 510.620
 Art. 53a24
 
-Organizzazione e amministrazione
+Organizzazione e amministrazione militare
 
 Disposizioni transitorie della modifica del 18 novembre 2009
 
@@ -1491,15 +1491,17 @@ all’accesso
 Catalogo dei geodati di base del diritto federale
 
 Nuovo testo giusta il n. II dell’O del 28 mar. 2012 (RU 2012 1791 5523). Aggiornato
-dal n. II 2 dell’O del 27 giu. 2012 (RU 2012 3683 4169) e dal n. 2 dell’art. 30 dell’O
-del 23 ott. 2013 sui sistemi d’informazione nel campo dell’agricoltura, in vigore dal
-1° gen. 2014 (RU 2013 4009).
+dal n. II 2 dell’O del 27 giu. 2012 (RU 2012 3683 4169), dal n. 2 dell’art. 30 dell’O
+del 23 ott. 2013 sui sistemi d’informazione nel campo dell’agricoltura (RU 2013 4009) e
+dal n. II 2 dell’all. all’O del 29 ott. 2014 sulla protezione dei beni culturali in caso di
+conflitti armati, catastrofi e situazioni d’emergenza, in vigore dal 1° gen. 2015 (RU 2014
+3555).
 
 19
 
 510.620
 
-Organizzazione e amministrazione
+Organizzazione e amministrazione militare
 
 Cantoni
 [UFG]
@@ -1987,7 +1989,7 @@ Geodati di riferimento
 
 Denominazione
 
-Organizzazione e amministrazione
+Organizzazione e amministrazione militare
 
 swisstopo
 
@@ -2304,7 +2306,7 @@ Denominazione
 
 Geodati di riferimento
 
-Organizzazione e amministrazione
+Organizzazione e amministrazione militare
 
 A
 
@@ -2436,7 +2438,7 @@ art. 29 segg.
 RS 211.432.2
 art. 6
 RS 746.1 art. 1
-RS 520.31 art. 3
+RS 520.31 art. 2
 
 Cantoni
 [D+M]
@@ -2548,8 +2550,9 @@ ufficiale)
 Condotte sotterranee
 (misurazione ufficiale)
 
-Inventario svizzero dei
-beni culturali d’importanza nazionale (e regionale)
+Inventario della protezione dei beni culturali
+con oggetti d’importanza
+nazionale
 Inventario dell’approvvigionamento con acqua
 potabile in situazioni di
 emergenza
@@ -2702,7 +2705,7 @@ Denominazione
 Livello di autorizzazione
 all’accesso
 
-Organizzazione e amministrazione
+Organizzazione e amministrazione militare
 
 X
 
@@ -2973,7 +2976,7 @@ X
 
 510.620
 
-Organizzazione e amministrazione
+Organizzazione e amministrazione militare
 
 RS 742.101
 art. 18q
@@ -3445,7 +3448,7 @@ Geodati di riferimento
 
 Denominazione
 
-Organizzazione e amministrazione
+Organizzazione e amministrazione militare
 
 X
 
@@ -3854,7 +3857,7 @@ Denominazione
 Livello di autorizzazione
 all’accesso
 
-Organizzazione e amministrazione
+Organizzazione e amministrazione militare
 
 X
 
@@ -4138,7 +4141,7 @@ Geodati di riferimento
 
 Denominazione
 
-Organizzazione e amministrazione
+Organizzazione e amministrazione militare
 
 FNP
 [UFAM]
@@ -4426,7 +4429,7 @@ RS 451.37
 art. 1 segg.
 RS 451
 art. 23e–23h
-RS 520.31 art. 3
+RS 520.31 art. 2
 
 Cantoni
 [USTRA]
@@ -4456,13 +4459,49 @@ A
 
 188
 
+Cantoni
+[UFAM]
+
+A
+
+X
+
+189
+
+Cantoni
+[UFAM]
+
+A
+
+X
+
+190
+
+Cantoni
+[UFAM]
+
+A
+
+X
+
+191
+
+Cantoni
+[UFAM]
+
+A
+
+UFE
+
+A
+
 Inventario federale dei
 prati e pascoli secchi
 d’importanza nazionale
 Parchi d’importanza
 nazionale
-Inventario cantonale dei
-beni culturali d’importanza regionale e locale
+Inventario cantonale
+dei beni culturali d’importanza regionale e locale
 Inventario cantonale dei
 prati e pascoli secchi
 d’importanza nazionale,
@@ -4515,7 +4554,7 @@ Denominazione
 Livello di autorizzazione
 all’accesso
 
-Organizzazione e amministrazione
+Organizzazione e amministrazione militare
 
 A
 
@@ -4524,42 +4563,6 @@ A
 X
 
 186
-
-Cantoni
-[UFAM]
-
-A
-
-X
-
-189
-
-Cantoni
-[UFAM]
-
-A
-
-X
-
-190
-
-Cantoni
-[UFAM]
-
-A
-
-X
-
-191
-
-Cantoni
-[UFAM]
-
-A
-
-UFE
-
-A
 
 192
 
@@ -4628,7 +4631,7 @@ Geoinformazione. O
 
 510.620
 
-Organizzazione e amministrazione
+Organizzazione e amministrazione militare
 
 Allegato 2
 (art. 52)
