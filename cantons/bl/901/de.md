@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "901"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/14067/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/14079/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3393"
 format: "pdf"
 ---
@@ -14,10 +14,12 @@ format: "pdf"
 901
 
 Gesundheitsgesetz (GesG)
-Vom 21. Februar 2008 (Stand 1. Januar 2014)
+Vom 21. Februar 2008 (Stand 1. Januar 2015)
 
-Der Landrat des Kantons Basel-Landschaft, gestützt auf § 63 Absatz 1, § 110
-und § 111 der Kantonsverfassung vom 17. Mai 19841), beschliesst:2)
+Der Landrat des Kantons Basel-Landschaft,
+gestützt auf § 63 Absatz 1, § 110 und § 111 der Kantonsverfassung vom
+17. Mai 19841),
+beschliesst:2)
 
 1 Allgemeine Bestimmungen
 § 1
@@ -44,12 +46,9 @@ Vollzug
 1
 Der Kanton vollzieht dieses Gesetz, sofern nicht ausdrücklich die Gemeinden
 als zuständig erklärt werden.
-2
-Der Kanton arbeitet beim Vollzug dieses Gesetzes mit dem Bund, mit anderen Kantonen, mit den Gemeinden und mit dem grenznahen Ausland zusammen.
 
 1) GS 29.276, SGS 100
-2) Vom Landrat mit Vierfünftelmehr beschlossen (LRV 2007/151). Referendumsfrist unbenützt abgelaufen am 24. April
-2008.
+2) Vom Landrat mit 4/5-Mehr beschlossen (LRV 2007/151). Referendumsfrist unbenützt abgelaufen am 24. April 2008.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -58,6 +57,10 @@ GS 36.0808
 2
 
 901
+
+2
+
+Der Kanton arbeitet beim Vollzug dieses Gesetzes mit dem Bund, mit anderen Kantonen, mit den Gemeinden und mit dem grenznahen Ausland zusammen.
 
 2 Gesundheitsbehörden
 § 4
@@ -103,13 +106,6 @@ c.
 die Kommission für Drogenfragen,
 d.
 die Kommission für stationäre Drogentherapien,
-e. * ...
-f.
-die Rettungskommission,
-g.
-die Schulgesundheitskommission,
-h.
-die Kommission für Gesundheitsförderung und Prävention.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0808
@@ -118,8 +114,14 @@ GS 36.0808
 
 901
 
+e. * ...
+f.
+die Rettungskommission,
+g.
+die Schulgesundheitskommission,
+h.
+die Kommission für Gesundheitsförderung und Prävention.
 2
-
 Der Regierungsrat ordnet die Zusammensetzung und Tätigkeit der Kommissionen. Er kann ihnen in ihren Fachbereichen eigenständige Entscheidbefugnisse zuweisen.
 3
 Der Regierungsrat kann gemeinsame Kommissionen mit anderen Kantonen
@@ -146,14 +148,7 @@ Verhältnis zum Sozialversicherungsrecht
 1
 Die Bewilligung ist gesundheitspolizeilicher Natur und berechtigt nur zur Erbringung von Leistungen zu Lasten der Sozialversicherungen, wenn dies vom
 Bundesrecht vorgesehen ist.
-§ 10
-Meldepflichtige Tätigkeiten
-1
-Von der Bewilligungspflicht ausgenommen, jedoch einer Meldepflicht unterstellt sind, Personen, die
-a.
-über eine ausserkantonale oder ausländische Berufsausübungsbewilligung verfügen und eine bewilligungspflichtige Tätigkeit in Anwendung des
-bilateralen Abkommens vom 21. Juni 1999 über die Personenfreizügigkeit
-während höchstens 90 Arbeitstagen pro Kalenderjahr im Kanton Basel-Landschaft ausüben.
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0808
@@ -162,8 +157,15 @@ GS 36.0808
 
 901
 
+§ 10
+Meldepflichtige Tätigkeiten
+1
+Von der Bewilligungspflicht ausgenommen, jedoch einer Meldepflicht unterstellt sind, Personen, die
+a.
+über eine ausserkantonale oder ausländische Berufsausübungsbewilligung verfügen und eine bewilligungspflichtige Tätigkeit in Anwendung des
+bilateralen Abkommens vom 21. Juni 1999 über die Personenfreizügigkeit
+während höchstens 90 Arbeitstagen pro Kalenderjahr im Kanton Basel-Landschaft ausüben.
 b.
-
 über eine ausserkantonale Berufsausübungsbewilligung verfügen und
 eine bewilligungspflichtige Tätigkeit im Kanton Basel-Landschaft ausüben, ohne eine Geschäftsniederlassung zu eröffnen.
 2
@@ -196,13 +198,6 @@ unter der persönlichen Verantwortung und fachlichen Aufsicht der Bewilligungsin
 Der Regierungsrat erlässt Ausführungsbestimmungen. Er kann dabei die Zahl
 der unselbständig tätigen Personen, welche eine selbstständig tätige Person
 anstellen darf, begrenzen.
-§ 12
-
-Gesundheitsschutz bei nicht bewilligungspflichtigen Tätigkeiten
-1
-Die Direktion kann auch Personen und Institutionen, die nicht bewilligungspflichtige Tätigkeiten ausüben, beaufsichtigen und die zum Schutz der Gesundheit erforderlichen Massnahmen anordnen.
-2
-Der Regierungsrat kann für solche Tätigkeiten Vorschriften über die Berufsausübung erlassen, wenn dies zum Schutz der Gesundheit erforderlich ist.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0808
@@ -210,8 +205,15 @@ GS 36.0808
 901
 
 5
-3.2 Erteilung, Verfall, Entzug und Einschränkung der Bewilligung
+§ 12
 
+Gesundheitsschutz bei nicht bewilligungspflichtigen Tätigkeiten
+1
+Die Direktion kann auch Personen und Institutionen, die nicht bewilligungspflichtige Tätigkeiten ausüben, beaufsichtigen und die zum Schutz der Gesundheit erforderlichen Massnahmen anordnen.
+2
+Der Regierungsrat kann für solche Tätigkeiten Vorschriften über die Berufsausübung erlassen, wenn dies zum Schutz der Gesundheit erforderlich ist.
+
+3.2 Erteilung, Verfall, Entzug und Einschränkung der Bewilligung
 § 13
 Allgemeine Bewilligungsvoraussetzungen
 1
@@ -227,7 +229,8 @@ Zur Abklärung der Voraussetzung nach Absatz 1 lit. a darf die Direktion im
 Rahmen des Verfahrens betreffend Erteilung, Entzug oder Einschränkung einer Bewilligung eine Begutachtung anordnen. Wird die Bewilligung aufgrund eines Gutachtens nicht erteilt, entzogen, eingeschränkt oder mit Auflagen versehen, können die Kosten der Begutachtung ganz oder teilweise der betreffenden
 Person auferlegt werden.
 3
-Ab dem siebzigsten Geburtstag ist die Bewilligungsinhaberin oder der Bewilligungsinhaber verpflichtet, den Weiterbestand der Voraussetzung nach Absatz 1 lit. a alle zwei Jahre durch ein ärztliches Zeugnis zu belegen.
+Ab dem 70. Geburtstag ist die Bewilligungsinhaberin oder der Bewilligungsinhaber verpflichtet, den Weiterbestand der Voraussetzung nach Absatz 1 lit. a
+alle 2 Jahre durch ein ärztliches Zeugnis zu belegen.
 4
 Die Voraussetzung nach Absatz 1 lit. b ist insbesondere nicht gegeben, solange ein Eintrag im Zentralstrafregister aus einer Straftat besteht, die im Zusammenhang mit der Berufsausübung steht oder besonders verwerflich ist.
 § 14
@@ -240,6 +243,15 @@ b.
 den Beruf während mehr als 6 Monaten nicht oder nicht im bewilligten
 Umfang ausübt und sofern die Bewilligung nicht durch die Direktion auf
 Gesuch hin aus wichtigen Gründen sistiert wird.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0808
+
+6
+
+901
+
 § 15
 Entzug oder Einschränkung der Bewilligung
 1
@@ -254,13 +266,6 @@ c.
 Handlungen vorgenommen hat, die mit ihrer oder seiner Vertrauensstellung nicht vereinbar sind.
 2
 In weniger schweren Fällen kann die Bewilligung eingeschränkt oder mit Auflagen versehen werden.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0808
-
-6
-
-901
 
 3.3 Disziplinarmassnahmen
 § 16
@@ -290,19 +295,7 @@ Amtshilfe
 Die Gerichts- und Verwaltungsbehörden melden der Direktion unverzüglich
 Vorfälle, die für einen Entzug oder eine Einschränkung der Bewilligung oder für
 eine Disziplinarmassnahme erheblich sein können.
-2
-Im Zusammenhang mit der Erteilung, dem Entzug oder der Einschränkung
-von Bewilligungen und der Anordnung von Disziplinarmassnahme darf die Direktion Auskünfte von anderen Gerichts- und Verwaltungsbehörden einholen
-und den zuständigen Behörden des Bundes und anderer Kantone Meldungen
-erstatten und Auskünfte erteilen.
-3
-Die Kindes- und Erwachsenenschutzbehörden melden der Direktion, wenn
-Personen, die über eine Bewilligung zur Ausübung eines Berufs nach diesem
-Gesetz verfügen, im Register über Erwachsenenschutzmassnahmen eingetragen sind. *
-§ 18
-Register
-1
-Die Direktion führt ein Register derjenigen Personen, die über eine Bewilligung zur Ausübung eines Berufs nach diesem Gesetz verfügen, soweit ein solches Register nicht bereits von einer Bundesbehörde geführt wird.
+
 1) SR 811.11
 
 * Änderungstabellen am Schluss des Erlasses
@@ -315,6 +308,19 @@ GS 36.0808
 
 2
 
+Im Zusammenhang mit der Erteilung, dem Entzug oder der Einschränkung
+von Bewilligungen und der Anordnung von Disziplinarmassnahme darf die Direktion Auskünfte von anderen Gerichts- und Verwaltungsbehörden einholen
+und den zuständigen Behörden des Bundes und anderer Kantone Meldungen
+erstatten und Auskünfte erteilen.
+3
+Die Kindes- und Erwachsenenschutzbehörden melden der Direktion, wenn
+Personen, die über eine Bewilligung zur Ausübung eines Berufs nach diesem
+Gesetz verfügen, im Register über Erwachsenenschutzmassnahmen eingetragen sind. *
+§ 18
+Register
+1
+Die Direktion führt ein Register derjenigen Personen, die über eine Bewilligung zur Ausübung eines Berufs nach diesem Gesetz verfügen, soweit ein solches Register nicht bereits von einer Bundesbehörde geführt wird.
+2
 Die Bewilligungsinhaberinnen und -inhaber haben Änderungen, welche den
 Bewilligungsinhalt betreffen, unverzüglich der Direktion zu melden. Bei einer
 Verletzung der Meldepflicht kann die Direktion eine angemessene Umtriebsgebühr erheben.
@@ -340,6 +346,15 @@ Die delegierte Tätigkeit erfolgt unter der persönlichen Verantwortung und
 fachlichen Aufsicht der Bewilligungsinhaberin oder des Bewilligungsinhabers.
 Diese oder dieser muss von ihrer oder seiner Ausbildung her in der Lage sein,
 die Aufsicht auszuüben.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0808
+
+8
+
+901
+
 § 20
 Zweigpraxen
 1
@@ -356,17 +371,7 @@ bewilligte Tätigkeit hauptberuflich und persönlich auszuüben.
 Apothekerinnen und Apotheker dürfen nur eine Apotheke, Drogistinnen und
 Drogisten nur eine Drogerie führen. Sie sind verpflichtet, während der Öffnungszeiten und des Notfalldienstes anwesend zu sein, soweit nicht bei zeitlich
 begrenzter Abwesenheit eine Stellvertreterin oder ein Stellvertreter mit Bewilligung beigezogen wird.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0808
-
-8
-
-901
-
 3
-
 Die Apothekerin, der Apotheker, die Drogistin oder der Drogist muss sich,
 wenn sie oder er nicht zugleich Eigentümerin oder Eigentümer der Apotheke
 oder der Drogerie ist, die zur fachgerechten und gesetzeskonformen Führung
@@ -396,7 +401,17 @@ Meldepflicht
 Die Ärztinnen und Ärzte sowie Chiropraktorinnen und Chiropraktoren melden
 aussergewöhnliche Todesfälle und schwere Körperverletzungen unverzüglich
 der zuständigen Strafverfolgungsbehörde.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.0808
+
+9
+
+901
+
 2
+
 Von der Meldung darf im Interesse des Behandlungsauftrages abgesehen
 werden, wenn keine Gefahr für Dritte besteht. Ist das Opfer minderjährig, ist
 auf jeden Fall die zuständige Kindesschutzbehörde zu verständigen. *
@@ -410,17 +425,7 @@ Die Patientendokumentation ist während mindestens 10 Jahren ab dem letzten Eint
 3
 Bei Aufbewahrung der Patientendokumentation mittels elektronischer Datenverarbeitung müssen die Eintragungen datiert, unabänderbar gespeichert und
 jederzeit abrufbar sein.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 36.0808
-
-9
-
-901
-
 4
-
 Der Regierungsrat erlässt weitere Vorschriften über die Führung, Aufbewahrung und Vernichtung der Patientendokumentation, insbesondere für den Fall
 einer Übergabe oder Schliessung der Praxis oder des Todes der Bewilligungsinhaberin oder des Bewilligungsinhabers.
 § 25
@@ -447,16 +452,6 @@ Hilfe zu leisten.
 2
 Sie sorgen innerhalb ihrer Berufsorganisation für eine zweckmässige Organisation des ambulanten Notfalldienstes. Die Direktion regelt den Notfalldienst,
 wenn dieser nicht anderweitig sichergestellt ist.
-3
-Der Kanton kann sich im Rahmen einer Leistungsvereinbarung zwischen der
-Direktion und der zuständigen Berufsorganisation an der Organisation des Notfalldienstes beteiligen.
-4
-Personen mit Bewilligung zur selbständigen oder unselbständigen Berufsausübung sind verpflichtet, sich in der Regel persönlich am entsprechenden Notfalldienst zu beteiligen, sofern sie von ihrer Berufsorganisation nicht von der
-Dienstleistung befreit worden sind, auch wenn sie ihrer Berufsorganisation
-nicht angehören. *
-5
-Die Berufsorganisation erlässt ein Reglement über den Notfalldienst und
-reicht dieses der Direktion zur Genehmigung ein. *
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -466,16 +461,28 @@ GS 36.0808
 
 901
 
+3
+
+Der Kanton kann sich im Rahmen einer Leistungsvereinbarung zwischen der
+Direktion und der zuständigen Berufsorganisation an der Organisation des Notfalldienstes beteiligen.
+4
+Personen mit Bewilligung zur selbständigen oder unselbständigen Berufsausübung sind verpflichtet, sich in der Regel persönlich am entsprechenden Notfalldienst zu beteiligen, sofern sie von ihrer Berufsorganisation nicht von der
+Dienstleistung befreit worden sind, auch wenn sie ihrer Berufsorganisation
+nicht angehören. *
+5
+Die Berufsorganisation erlässt ein Reglement über den Notfalldienst und
+reicht dieses der Direktion zur Genehmigung ein. *
 § 27a * Ersatzabgabe
 1
 Die Berufsorganisation kann von Personen, die keinen Notfalldienst leisten,
 eine Ersatzabgabe erheben. Die Ersatzabgabe ist zweckgebunden für die Deckung der Kosten der Organisation und Durchführung des Notfalldienstes zu
 verwenden.
 2
-Die Höhe der Ersatzabgabe beträgt bis zu 6'000 Franken pro Jahr und orien tiert sich an der Anzahl nicht geleisteter Dienste. Sie kann bei Personen, die
-aus triftigen Gründen wie Krankheit, Schwangerschaft, Betreuung von Kindern
-oder Erreichen des 55. Altersjahrs von der Dienstleistung ganz oder teilweise
-befreit worden sind, angemessen reduziert werden.
+Die Höhe der Ersatzabgabe beträgt bis zu CHF 6'000 pro Jahr und orientiert
+sich an der Anzahl nicht geleisteter Dienste. Sie kann bei Personen, die aus
+triftigen Gründen wie Krankheit, Schwangerschaft, Betreuung von Kindern oder
+Erreichen des 55. Altersjahrs von der Dienstleistung ganz oder teilweise befreit
+worden sind, angemessen reduziert werden.
 § 28
 Amtliche Verrichtungen
 1
@@ -494,14 +501,6 @@ oder Arzt, Chiropraktorin oder Chiropraktor, Zahnärztin oder Zahnarzt, Tierärz
 und, wo vom Bundesrecht gefordert, einen eidgenössischen oder eidgenössisch anerkannten Weiterbildungstitel verfügen.
 2
 Der Regierungsrat kann für eine unselbständige Tätigkeit weniger hohe Anforderungen festlegen.
-§ 30
-
-Weitere Leistungserbringer in der obligatorischen Krankenpflegeversicherung
-1
-Die Bewilligung zur selbständigen Tätigkeit als, Hebamme, Physiotherapeutin
-oder Physiotherapeut, Ergotherapeutin oder Ergotherapeut, Pflegefachfrau
-oder Pflegefachmann, Logopädin und Logopäde sowie als Ernährungsberaterin oder Ernährungsberater wird an Personen erteilt, welche die Voraussetzungen erfüllen, um Leistungen zu Lasten der obligatorischen Krankenpflegeversicherung zu erbringen.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0808
@@ -510,6 +509,13 @@ GS 36.0808
 
 901
 
+§ 30
+
+Weitere Leistungserbringer in der obligatorischen Krankenpflegeversicherung
+1
+Die Bewilligung zur selbständigen Tätigkeit als, Hebamme, Physiotherapeutin
+oder Physiotherapeut, Ergotherapeutin oder Ergotherapeut, Pflegefachfrau
+oder Pflegefachmann, Logopädin und Logopäde sowie als Ernährungsberaterin oder Ernährungsberater wird an Personen erteilt, welche die Voraussetzungen erfüllen, um Leistungen zu Lasten der obligatorischen Krankenpflegeversicherung zu erbringen.
 § 31
 Drogistinnen und Drogisten
 1
@@ -549,10 +555,6 @@ Physiotherapie bei Tieren;
 i.
 andere komplementärmedizinische Methoden, die nicht ausschliesslich
 der Hebung des Wohlbefindens dienen.
-2
-Die Bewilligung zur selbständigen komplementärmedizinischen Tätigkeit wird
-an Personen erteilt, die einen eidgenössisch oder gesamtschweizerisch anerkannten komplementärmedizinischen Ausbildungsabschluss nachweisen können.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0808
@@ -561,10 +563,13 @@ GS 36.0808
 
 901
 
-3
+2
 
+Die Bewilligung zur selbständigen komplementärmedizinischen Tätigkeit wird
+an Personen erteilt, die einen eidgenössisch oder gesamtschweizerisch anerkannten komplementärmedizinischen Ausbildungsabschluss nachweisen können.
+3
 Der Regierungsrat regelt die Einzelheiten. So lange in einer komplementärmedizinischen Fachrichtung kein Ausbildungsabschluss gemäss Absatz 2 besteht sowie während einer angemessenen Übergangsfrist zum Erwerb dieses
-Abschlusses, kann er vorsehen, dass die Bewilligung zur selbständigen komplementärmedizinischen Tätigkeit auch an Personen erteilt wird, die
+Abschlusses, kann er vorsehen, dass die Bewilligung zur selbständigen komplementärmedizinischen Tätigkeit auch an Personen erteilt wird, die:
 a.
 einen anderen komplementärmedizinischen Ausbildungsabschluss nachweisen können, der mindestens eine medizinische bzw. veterinärmedizinische Grundlagenprüfung sowie eine ausreichende theoretische und
 praktische Ausbildung in der entsprechenden komplementärmedizinischen Fachrichtung umfasst, oder
@@ -580,8 +585,7 @@ Augenoptikerinnen und -optiker
 Die Bewilligung zur selbständigen Tätigkeit als Augenoptikerin oder Augenoptiker mit umfassenden Befugnissen wird Personen erteilt, welche die höhere
 Fachprüfung (eidg. dipl. Augenoptiker) bestanden oder ein Fachhochschulstudium (Optometristin oder Optometrist FH) absolviert haben.
 2
-Die Bewilligung zur selbständigen Tätigkeit als Augenoptikerin oder Augenoptiker mit eingeschränkten Befugnissen wird Personen erteilt, die über das eidgenössische Fähigkeitszeugnis für gelernte Augenoptiker verfügen und eine
-vierjährige Berufspraxis nach dem Lehrabschluss nachweisen.
+Die Bewilligung zur selbständigen Tätigkeit als Augenoptikerin oder Augenoptiker mit eingeschränkten Befugnissen wird Personen erteilt, die über das eidgenössische Fähigkeitszeugnis für gelernte Augenoptiker verfügen und eine 4jährige Berufspraxis nach dem Lehrabschluss nachweisen.
 3
 Der Regierungsrat regelt die Befugnisse im Einzelnen und kann Bestimmungen über die Berufsausübung erlassen.
 § 35
@@ -593,7 +597,6 @@ oder ein gesamtschweizerisch anerkanntes Diplom verfügen.
 2
 Der Regierungsrat kann für einzelne Berufe die fachlichen Voraussetzungen
 für die Erteilung der Bewilligung näher regeln und Bestimmungen über die Berufsausübung und Befugnisse erlassen.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0808
@@ -628,7 +631,7 @@ verfügen.
 § 38
 Voraussetzungen
 1
-Die Betriebsbewilligung wird erteilt, wenn die Institution
+Die Betriebsbewilligung wird erteilt, wenn die Institution:
 a.
 über eine Infrastruktur verfügt, welche den Anforderungen an eine sorgfältige Berufsausübung genügt;
 b.
@@ -692,7 +695,7 @@ Aufklärung
 Die Patientin oder der Patient ist rechtzeitig, angemessen und verständlich
 aufzuklären.
 2
-Die Aufklärung umfasst insbesondere
+Die Aufklärung umfasst insbesondere:
 a.
 den Gesundheitszustand und die Diagnose;
 b.
@@ -798,7 +801,7 @@ medizinisch notwendige Auskünfte an die zuweisenden und nachbehandelnden Ärzti
 Behandlung und Betreuung unmittelbar übernehmen.
 3
 Wurden von der Patientin oder vom Patienten keine Personen bezeichnet,
-gelten als Bezugspersonen in erster Linie die Lebenspartnerin oder der Lebenspartner sowie in zweiter Linie die nächsten Verwandten.
+gelten als Bezugspersonen in 1. Linie die Lebenspartnerin oder der Lebenspartner sowie in 2. Linie die nächsten Verwandten.
 4
 Vorbehalten bleiben gesetzliche Auskunftspflichten und -rechte sowie Auskünfte aufgrund einer Entbindung vom Berufsgeheimnis durch die Aufsichtsbehörde.
 
@@ -863,7 +866,7 @@ GS 36.0808
 § 50
 Voraussetzungen
 1
-Die Bewilligung wird erteilt, wenn die Gesuchstellerin oder der Gesuchsteller
+Die Bewilligung wird erteilt, wenn die Gesuchstellerin oder der Gesuchsteller:
 a.
 über eine Infrastruktur verfügt, welche den Anforderungen an eine sorgfältige Berufsausübung und der Arzneimittelsicherheit gemäss Heilmittelgesetz1) genügt;
 b.
@@ -969,7 +972,7 @@ Aufgaben des Kantons
 1
 Die kantonale Gesundheitsförderung und Prävention hat folgende Aufgaben:
 a.
-sie unterstützt die Behörden von Kanton und Gemeinden sowie private
+Sie unterstützt die Behörden von Kanton und Gemeinden sowie private
 Organisationen und Fachleute darin, im Rahmen ihrer Tätigkeiten die Gesundheit der Einwohnerinnen und Einwohner zu verbessern und Lebensbedingungen zu schaffen, die der Gesundheit zuträglich sind;
 b.
 sie unterstützt die Menschen darin, für sich selbst und für andere zu sorgen und selber Entscheidungen über die eigenen Lebensumstände zu fällen;
@@ -1091,8 +1094,7 @@ Aufgaben der Gemeinden im Infektionsschutz
 Die Gemeinden unterstützen die kantonalen Behörden bei der Durchführung
 der zur Bekämpfung von Infektionen angeordneten Massnahmen.
 2
-Sie sind zuständig für Kontrollen und Massnahmen im Zusammenhang mit
-wohnungshygienischen Problemen.
+…*
 
 7.4 Therapien gegen Alkohol- und Drogensucht
 § 69
@@ -1101,6 +1103,7 @@ Alkoholtherapien
 Der Kanton bietet ambulante Therapien für alkoholkranke Personen an. Dies
 umfasst Frühkontakte zu alkoholkranken oder -gefährdeten Personen sowie
 Beratung, Begleitung und Stützung alkoholkranker Personen und ihrer Bezugspersonen.
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0808
@@ -1218,10 +1221,12 @@ entstehenden Kosten.
 § 80
 Lokale Gesundheitspolizei
 1
-Die Gemeinden sind für die lokale Gesundheitspolizei zuständig.
+Die Gemeinden sind zuständig für Kontrollen und Massnahmen zur Sicherstellung des Gesundheitsschutzes und der Hygiene, soweit die Gesetzgebung
+nicht den Kanton dafür zuständig erklärt, insbesondere: *
+a. * in Liegenschaften, die Wohnzwecken dienen;
+b. * bei öffentlichen Veranstaltungen auf ihrem Gebiet.
 2
-Bei öffentlichen Anlässen auf ihrem Gebiet setzen sie beim Veranstalter eine
-ausreichende Hygiene und medizinische Versorgung durch.
+…*
 § 81
 Kommunale Pilzkontrolle
 1
@@ -1242,11 +1247,7 @@ c.
 diesem Gesetz oder den auf ihm beruhenden Erlassen in anderer Weise
 zuwiderhandelt.
 2
-Mit Busse bis 100'000 Franken wird bestraft, wer einen Tatbestand nach Absatz 1 erfüllt und dabei gewerbsmässig handelt oder die Gesundheit von Menschen gefährdet.
-§ 83
-Gebühren
-1
-Für die Erteilung von Bewilligungen, die Durchführung von Kontrollen, Prüfungen und Inspektionen sowie für weitere Amtshandlungen aufgrund dieses Gesetzes werden kostendeckende Gebühren erhoben.
+Mit Busse bis CHF 100'000 wird bestraft, wer einen Tatbestand nach Absatz 1 erfüllt und dabei gewerbsmässig handelt oder die Gesundheit von Menschen gefährdet.
 
 1) Bbl 2006 8341
 
@@ -1254,12 +1255,16 @@ Für die Erteilung von Bewilligungen, die Durchführung von Kontrollen, Prüfung
 
 GS 36.0808
 
+26
+
 901
 
-26
+§ 83
+Gebühren
+1
+Für die Erteilung von Bewilligungen, die Durchführung von Kontrollen, Prüfungen und Inspektionen sowie für weitere Amtshandlungen aufgrund dieses Gesetzes werden kostendeckende Gebühren erhoben.
 2
-
-Für die Durchführung von Prüfungen werden Gebühren bis 3'000 Franken erhoben.
+Für die Durchführung von Prüfungen werden Gebühren bis CHF 3'000 erhoben.
 3
 Der Regierungsrat erlässt eine Gebührenverordnung.
 § 84
@@ -1274,9 +1279,10 @@ das Interesse des Gesundheitsschutzes nicht entgegensteht.
 Übergangsbestimmung betreffend Finanzierung von Haus- und
 Heimgeburten
 1
-Die Gemeinden beteiligen sich noch während sieben Jahren ab Inkrafttreten
-dieses Gesetzes gemäss § 42 Absatz 2 des Gesundheitsgesetzes vom 10. Dezember 19731) an den durch die Krankenkassen oder andere Garanten nicht
-gedeckten Kosten von Haus- und Heimgeburten.
+Die Gemeinden beteiligen sich noch während 7 Jahren ab Inkrafttreten dieses
+Gesetzes gemäss § 42 Absatz 2 des Gesundheitsgesetzes vom 10. Dezember
+19731) an den durch die Krankenkassen oder andere Garanten nicht gedeckten
+Kosten von Haus- und Heimgeburten.
 § 85a *
 
 Übergangsbestimmung betreffend psychologische Psychotherapie zur Änderung vom 25. April 2013 des Gesundheitsgesetzes
@@ -1286,20 +1292,9 @@ vom 25. April 2013 eine psychotherapeutische Tätigkeit ohne Bewilligung gestüt
 Tätigkeit einzustellen oder dafür eine Bewilligung nach diesem Gesetz zu beantragen, sofern nicht § 32 Absatz 2 anwendbar ist. Eine Bestätigung der Direktion, wonach eine solche Tätigkeit ausgeübt werden darf, gilt nicht als
 kantonale Berufsausübungsbewilligung, die ihre Gültigkeit gemäss Art. 49 Absatz 3 des Bundesgesetzes über die Psychologieberufe nach dem Inkrafttreten
 dieses Gesetzes behält.
-§ 86
-Änderung des Spitalgesetzes
-1
-Das Spitalgesetz vom 24. Juni 19763) wird wie folgt geändert: ...4)
 
-1)
-2)
-3)
-4)
-
-GS 25.379
-GS 26.597, SGS 917
-GS 26.187, SGS 930
-GS 36.831
+1) GS 25.379
+2) GS 26.597, SGS 917
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1308,30 +1303,38 @@ GS 36.0808
 901
 
 27
+§ 86
+Änderung des Spitalgesetzes
+1
+Das Spitalgesetz vom 24. Juni 19761) wird wie folgt geändert: ...2)
 
 § 87
 Änderung des Umweltschutzgesetzes
 1
-Das Umweltschutzgesetz vom 27. Februar 19911) wird wie folgt geändert: ...2)
+Das Umweltschutzgesetz vom 27. Februar 19913) wird wie folgt geändert: ...4)
 § 88
 Aufhebung bisherigen Rechts
 1
 Aufgehoben werden:
 a.
-das Gesundheitsgesetz vom 10. Dezember 19733);
+das Gesundheitsgesetz vom 10. Dezember 19735);
 b.
-das Epidemiendekret vom 3. Juni 19834).
+das Epidemiendekret vom 3. Juni 19836).
 § 89
 Inkrafttreten
 1
-Der Regierungsrat beschliesst das Inkrafttreten dieses Gesetzes 5).
+Der Regierungsrat beschliesst das Inkrafttreten dieses Gesetzes 7).
 
 1)
 2)
 3)
 4)
 5)
+6)
+7)
 
+GS 26.187, SGS 930
+GS 36.831
 GS 30.787, SGS 780
 GS 36.832
 GS 25.379, SGS 901
@@ -1547,6 +1550,66 @@ eingefügt
 
 GS 38.231
 
+16.01.2014
+
+01.01.2015
+
+§ 68 Abs. 2
+
+aufgehoben
+
+GS 2014.045
+
+16.01.2014
+
+01.01.2015
+
+§ 80 Abs. 1
+
+geändert
+
+GS 2014.045
+
+16.01.2014
+
+01.01.2015
+
+§ 80 Abs. 1, lit. a.
+
+eingefügt
+
+GS 2014.045
+
+16.01.2014
+
+01.01.2015
+
+§ 80 Abs. 1, lit. b.
+
+eingefügt
+
+GS 2014.045
+
+16.01.2014
+
+01.01.2015
+
+§ 80 Abs. 2
+
+aufgehoben
+
+GS 2014.045
+
+16.01.2014
+
+01.01.2015
+
+Anhang 1
+
+Name und Inhalt geändert
+
+GS 2014.045
+
 27.03.2014
 
 01.01.2014
@@ -1756,6 +1819,56 @@ totalrevidiert
 
 wg. GS 37.893
 
+§ 68 Abs. 2
+
+16.01.2014
+
+01.01.2015
+
+aufgehoben
+
+GS 2014.045
+
+§ 80 Abs. 1
+
+16.01.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.045
+
+§ 80 Abs. 1, lit. a.
+
+16.01.2014
+
+01.01.2015
+
+eingefügt
+
+GS 2014.045
+
+§ 80 Abs. 1, lit. b.
+
+16.01.2014
+
+01.01.2015
+
+eingefügt
+
+GS 2014.045
+
+§ 80 Abs. 2
+
+16.01.2014
+
+01.01.2015
+
+aufgehoben
+
+GS 2014.045
+
 § 85
 
 27.03.2014
@@ -1775,6 +1888,16 @@ GS 2014.060
 eingefügt
 
 GS 38.231
+
+Anhang 1
+
+16.01.2014
+
+01.01.2015
+
+Name und Inhalt geändert
+
+GS 2014.045
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1809,6 +1932,14 @@ GS-Nr.
 In Kraft seit
 
 Bemerkungen
+
+16.01.2014
+
+2014.045
+
+01.01.2015
+
+LRV 2012-227
 
 27.03.2014
 
