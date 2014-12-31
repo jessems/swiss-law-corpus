@@ -1,134 +1,177 @@
 ---
 jurisdiction: "TI"
 number: "705.510"
-title: "Regolamento di applicazione della legge sull’esercizio della professione di impresario costruttore"
+title: "Regolamento della legge sull’esercizio della professione di impresario costruttore e di operatore specialista nel settore principale della costruzione"
 lang: "it"
-version: "2007-07-31"
-source: "https://www.lexfind.ch/tolv/109500/it"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/109506/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20554"
 format: "pdf"
 ---
 
-7.1.5.3.1
+705.510
+
 Regolamento
-di applicazione della legge sull’esercizio della professione
-di impresario costruttore
-(del 26 maggio 1998)
+della legge sull’esercizio della professione di impresario costruttore
+e di operatore specialista nel settore principale della costruzione
+(RLEPICOSC)
+(del 3 dicembre 2014)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
-vista la legge sull’esercizio della professione di impresario costruttore del 1° dicembre 1997,
+vista la legge sull’esercizio della professione di impresario costruttore e di operatore specialista nel
+settore principale della costruzione del 1. dicembre 1997 (LEPICOSC)
 decreta:
+Capitolo primo
+Organizzazione
+Commissione di vigilanza
+1La Commissione di vigilanza (in seguito commissione) è composta di cinque membri e
+Art. 1
+due supplenti.
+2Le decisioni della commissione sono prese a maggioranza dei presenti. In caso di parità è
+determinante il voto del presidente.
+3Le decisioni sono firmate dal presidente (o, in sua sostituzione, da un membro) e dal segretario.
+4I provvedimenti cautelari e le questioni che non riguardano temi di rilevante importanza possono
+essere decisi dal solo presidente oppure da un membro della commissione su delega.
+Segretariato
+1La commissione si avvale di un segretariato permanente che ha sede presso la
+Art. 2
+Società Svizzera Impresari Costruttori Sezione Ticino (SSIC-TI).
+2In particolare il segretariato:
+a) assiste i lavori della commissione;
+b) istruisce le pratiche;
+c) esegue le verifiche;
+d) tiene a giorno l’albo, provvedendo, di regola ogni sei mesi, alla pubblicazione delle nuove
+iscrizioni e delle modifiche sul Foglio ufficiale;
+e) assicura i contatti con gli altri organi di controllo;
+f) svolge i compiti ad esso attribuiti dalla commissione.
+Capitolo secondo
+Procedura
+Richiesta
+1La richiesta di iscrizione all’albo dev’essere presentata al segretariato tramite
+Art. 3
+formulario ufficiale.
+2Essa dev’essere corredata della seguente documentazione:
+a) estratto autenticato dell’iscrizione della ditta al registro di commercio;
+b) estratto del casellario giudiziale di tutte le persone fisiche iscritte nel registro di commercio in
+qualità di titolari, membri dell’organo di direzione o di amministrazione o membri autorizzati a
+rappresentare la persona giuridica;
+c) certificato di solvibilità della ditta;
+d) atti comprovanti il rispetto dei requisiti professionali e personali da parte del titolare o membro
+dirigente effettivo, e meglio
+– diplomi e titoli di studio richiesti dalla legge;
+– attestati e referenze concernenti l’attività pratica, di almeno tre anni dopo il conseguimento
+del diploma o del titolo di studio riconosciuto, in qualità di dirigente di cantiere a tempo
+pieno in un’impresa di costruzione rispettivamente presso un operatore specialista;
+– certificato di solvibilità personale.
+
 1
 
-Autorità competente
-2
-Art. 1
-L’autorizzazione all’esercizio della professione di impresario costruttore è rilasciata dalla
-commissione di vigilanza.
-3
+705.510
+3Qualora il titolare o il membro dirigente effettivo sia in possesso di diplomi esteri, alla richiesta va
 
-Sede del segretariato
-4
-Art. 2
-La sede della Commissione di vigilanza è presso la società impresari costruttori,
-Sezione Ticino.
-Art. 3
-Chi chiede di essere iscritto all’albo deve presentare istanza alla Commissione di
-vigilanza allegando la seguente documentazione:
-a) imprese nazionali
-a) imprese nazionali
-i diplomi e titoli di studio riconosciuti dalla legge;
-i certificati dettagliati concernenti l’attività pratica come dirigente di cantiere in un’impresa di
-costruzione;
-estratto iscrizione a Registro di Commercio.
-b) imprese estere
-b) Imprese estere
-la prova dell’iscrizione nel Registro professionale dello Stato di residenza, o quella attestante
-l’esercizio della professione nello Stato di residenza e l’esistenza dei requisiti professionali
-equipollenti a quelli dell’art. 5 della legge;
-la documentazione comprovante l’adempienza in ordine al pagamento, negli ultimi cinque
-anni, dei contributi sociali e di quelle delle istituzioni previste dai contratti collettivi di lavoro
-dello Stato di residenza.
-Obblighi dell’impresa
-1Ogni iscritto all’albo è tenuto a presentare alla Commissione di vigilanza, nel corso del
+inoltre allegato il riconoscimento dei diplomi o dei certificati esteri da parte della Segreteria dello
+Stato per la formazione, la ricerca e l’innovazione (SEFRI) o di altre autorità competenti.
+4Le imprese e gli operatori esteri che intendono fornire una prestazione di servizio per un periodo
+massimo di 90 giorni per anno civile, devono dapprima effettuare la dichiarazione prevista dall’art.
+2 della legge federale sull’obbligo di dichiarazione e sulla verifica delle qualifiche professionali dei
+prestatori di servizi in professioni regolamentate del 14 dicembre 2012 (LDPS) tramite l’apposito
+sistema online della SEFRI. Con il formulario ufficiale previsto dal cpv. 1 essi devono inoltre
+produrre:
+a) la prova autenticata dell’iscrizione nel registro professionale dello Stato di residenza (visura
+camerale o titoli equivalenti);
+b) la prova documentale autenticata dell’adempimento di tutti gli obblighi contributivi relativi agli
+ultimi cinque anni nei confronti delle istituzioni sociali e di quelle previste dai contratti collettivi
+di lavoro dello Stato di residenza;
+c) gli atti comprovanti il rispetto dei requisiti professionali e personali da parte del titolare o
+membro dirigente effettivo di cui al cpv. 2 lett. d).
+Titolare o membro dirigente effettivo
 Art. 4
-1° trimestre di ogni anno, la documentazione comprovante l’avvenuto pagamento dei seguenti
-contributi e tributi, relativi all’anno precedente:
+Ai fini dell’iscrizione può essere considerato titolare o membro dirigente effettivo
+soltanto colui che partecipa effettivamente alla gestione della società, vi dedica il proprio lavoro in
+modo commisurato alla sua importanza, la rappresenta e ne garantisce l’adempimento degli
+obblighi di cui all’art. 6 della legge.
+Iscrizione
+1Di regola la commissione decide sull’iscrizione all’albo in base alla documentazione
+Art. 5
+presentata.
+2In caso di dubbi, essa può tuttavia convocare il richiedente per una verifica tecnica delle
+conoscenze e delle competenze professionali quale dirigente di cantiere in un’impresa di
+costruzioni rispettivamente presso un operatore specialista.
+3Gli operatori specialisti sono abilitati ad eseguire lavori assoggettati alla legge esclusivamente nel
+ramo di attività per il quale risultano iscritti.
+Modifiche
+Art. 6
+Tutte le modifiche riguardanti i requisiti professionali o personali nonché lo statuto
+giuridico dell’impresa o dell’operatore devono essere notificati al segretariato entro un mese.
+Verifica dei requisiti
+1La commissione verifica annualmente l’ossequio dei requisiti fissati dalla legge da
+Art. 7
+parte delle imprese e degli operatori iscritti.
+2A tal fine, nel corso del 1° trimestre di ogni anno, ogni iscritto all’albo è tenuto a presentare al
+segretariato il formulario della conferma annuale compilato, firmato e con allegata la
+documentazione comprovante l’avvenuto pagamento dei seguenti contributi e tributi, relativi
+all’anno precedente:
 a) AVS/AI/IPG/AD
 b) LAINF (Suva o altra assicurazione infortuni)
-c) Cassa malati
-d) Cassa pensioni (LPP)
-e) Contributi professionali
-f) Imposte alla fonte.
-2Devono essere esibite unicamente le dichiarazioni rilasciate dagli istituti o enti preposti.
-3Le dichiarazioni inerenti Cassa malati e Cassa pensioni devono indicare anche il numero dei
+c) cassa malati
+d) cassa pensioni (LPP)
+e) contributi professionali (CPC)
+f) imposte alla fonte
+g) contributo fondazione pensionamento anticipato (PEAN)
+3Sono ammesse unicamente le dichiarazioni rilasciate dagli istituti o dagli enti preposti.
+4Le dichiarazioni inerenti Cassa malati e Cassa pensioni devono indicare anche il numero dei
 dipendenti assicurati.
-1
-
-Nota marginale modificata dal R 10.6.2005 - BU 2005, 191; in vigore dal 31.7.2007 - BU 2007 527;
-precedente sospensione: BU 2005, 212.
-2
-Art. modificato dal R 10.6.2005 - BU 2005, 191; in vigore dal 31.7.2007 - BU 2007 527; precedente
-sospensione: BU 2005, 212.
-3
-Nota marginale modificata dal R 10.6.2005 - BU 2005, 191; in vigore dal 31.7.2007 - BU 2007 527;
-precedente sospensione: BU 2005, 212.
-4
-Art. modificato dal R 10.6.2005 - BU 2005, 191; in vigore dal 31.7.2007 - BU 2007 527; precedente
-sospensione: BU 2005, 212.
-
-1
-
-Commissione di vigilanza
-1La Commissione di vigilanza è composta di cinque membri e due supplenti. Essa resta
-Art. 5
-in carica per un periodo di quattro anni. Le nomine avvengono entro il 30 giugno successivo a
-quello dell’elezione del Consiglio di Stato e con effetto a contare dal 1° luglio.
-2I supplenti non hanno diritto di voto e vengono designati, uno dalla Società Svizzera degli
-impresari costruttori, Sezione Ticino, uno dalle Associazioni dei lavoratori.
-3Le decisioni della Commissione sono prese con la maggioranza dei presenti, in caso di parità
-determinante è il voto del Presidente.
-4Le decisioni sono firmate dal presidente e dal segretario.
-Effetti dell’iscrizione
-1Tutti i lavori di cui l’importo preventivabile supera i fr. 30’000.-- devono essere eseguiti
-Art. 6
-da imprese iscritte all’albo.
-2L’esecuzione dei lavori non può essere suddivisa in lotti al fine di sottrarli all’applicazione dell’art. 4
-cpv. 1 della legge.
-3La Commissione di vigilanza decide sui lavori non soggetti alla legge.
-Data iscrizione all’albo
-Art. 7
-Per le imprese già iscritte all’entrata in vigore della legge, fa stato la data di
-pubblicazione dell’albo apparso nel Foglio Ufficiale n. 98 del 18 novembre 1997; per le altre fa
-stato la data dell’autorizzazione rilasciata dal Dipartimento.
-Tenuta a giorno e pubblicità
+5La mancata presentazione della conferma annuale costituisce un motivo di radiazione dall’albo ai
+sensi dell’art. 16 cpv. 1 lett. c) della legge.
+Assoggettamento
+1La commissione accerta il valore delle commesse e l’obbligo di assoggettamento di
 Art. 8
-La pubblicazione nel Foglio Ufficiale delle nuove iscrizioni, cancellazioni, radiazioni,
-rinunce e modifiche avviene di regola con frequenza semestrale.
-Modifiche
-Art. 9
-Tutte le modifiche devono essere notificate alla Commissione di Vigilanza nel termine di
-un mese dall’avvenuto cambiamento.
-Art. 10
-
-5
-
-…
-
-Norma finale
-1È abrogato il Regolamento d’applicazione della legge 19 aprile 1989 concernente
-Art. 11
-l’esercizio della professione di impresario costruttore del 22 novembre 1989.
-2Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti esecutivi del
-6
-Canton Ticino ed entra immediatamente in vigore.
-
-Pubblicato nel BU 1998, 159.
-
-5
-6
-
-Art. abrogato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 355.
-Entrata in vigore: 29 maggio 1998 - BU 1998, 159.
+imprese o operatori alla legge considerando come base di valutazione i prezzi del materiale e le
+tariffe approvate dalle associazioni di categoria.
 
 2
+
+705.510
+2L’esecuzione dei lavori non può in ogni caso essere suddivisa in lotti allo scopo di sottrarli
+
+all’assoggettamento.
+3In caso di esecuzione di lavori assoggettati alla legge da parte di imprese o operatori non iscritti
+nello specifico ramo di attività, la commissione interviene con le necessarie misure provvisionali e i
+provvedimenti sanzionatori di cui all’art. 16 della legge.
+Capitolo terzo
+Disposizioni varie e finali
+Tasse e emolumenti
+1Per le operazioni riguardanti l’albo e per le decisioni della commissione sono percepite
+Art. 9
+le seguenti tasse:
+a) iscrizione, fr. 1’000.–;
+b) verifiche tecniche delle conoscenze e competenze professionali, fr. 300.–;
+c) tenuta a giorno, fr. 150.– all’anno.
+2Gli emolumenti per le procedure disciplinari e le altre decisioni della commissione sono
+determinati tenendo conto dell’effettivo onere amministrativo.
+3Le tasse e gli emolumenti come pure i proventi delle sanzioni ai sensi dell’art. 16 della legge sono
+incassati dalla commissione tramite il segretariato.
+Finanziamento
+1Le indennità ai membri della commissione sono corrisposte secondo il regolamento
+Art. 10
+concernente le commissioni, i gruppi di lavoro e le rappresentanze presso enti di nomina del
+Consiglio di Stato del 6 maggio 2008.
+2Le rimanenti spese sono assunte dalla commissione.
+3Il segretariato tiene la contabilità delle entrate e delle uscite e dello stato patrimoniale della
+commissione secondo i principi della gestione finanziaria e in particolare quelli dell’equilibrio
+finanziario, della parsimonia e dell’economicità. L’ufficio del controlling e dei servizi centrali
+(UCOSC) del Dipartimento del territorio ne verifica annualmente la correttezza e segnala al
+Consiglio di Stato eventuali situazioni di non conformità.
+4Gli avanzi di esercizio sono accantonati dalla commissione e destinati alla copertura di eventuali
+futuri risultati di esercizio negativi. Gli eventuali disavanzi devono essere preventivamente discussi
+con il Dipartimento del territorio e la SSIC-TI e, dopo liberazione degli accantonamenti, sono a
+carico della SSIC-TI sino a concorrenza di fr. 40’000.– e del Cantone per la parte rimanente.
+Abrogazione ed entrata in vigore
+1Il regolamento di applicazione della legge sull’esercizio della professione di impresario
+Art. 11
+costruttore del 26 maggio 1998 è abrogato.
+2Il presente regolamento è pubblicato sul Bollettino ufficiale delle leggi e degli atti esecutivi ed
+entra in vigore il 1° gennaio 2015.
+Pubblicato nel BU 2014, 501.
+
+3
