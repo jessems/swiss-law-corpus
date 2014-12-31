@@ -4,8 +4,8 @@ sr: "812.214.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/108"
 title: "Verordnung vom 2. Dezember 2011 über die Gebühren des Schweizerischen Heilmittelinstituts (Heilmittel-Gebührenverordnung)"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/108/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-108-20130101-de-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/108/20150101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-108-20150101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,12 +13,13 @@ format: "pdf"
 Verordnung
 über die Gebühren des Schweizerischen Heilmittelinstituts
 (Heilmittel-Gebührenverordnung)
-vom 2. Dezember 2011 (Stand am 1. Januar 2013)
+vom 2. Dezember 2011 (Stand am 1. Januar 2015)
 
 Der Institutsrat des Schweizerischen Heilmittelinstituts (Institutsrat),
 gestützt auf Artikel 72 Buchstabe f des Heilmittelgesetzes vom 15. Dezember 20001
 (HMG)
 verordnet:
+
 Art. 1
 
 Verfahrensgebühren und Verkaufsabgaben
@@ -265,20 +266,591 @@ Inkrafttreten und Aufhebung
 SR 172.041.1
 [AS 2006 3681, 2007 2041, 2010 459 Anhang]
 
+812.214.5
+
 Heilmittel-Gebührenverordnung
 
-812.214.5
-Anhang 17
+Anhang 1
+(Art. 4 Abs. 1)
+
+Verfahrensgebühren für Arzneimittel und Transplantatprodukte
+A. Marktzutritt
+I. Gebühren für Zulassungen
+Franken
+
+1.
+
+Gebühren für Zulassungen
+
+1.1
+
+Zulassung von Humanarzneimitteln (ohne Komplementär- und
+Phytoarzneimittel) und Transplantatprodukten
+
+1.2
 
 7
 
-Dieser Anhang ist noch nicht in Kraft. Siehe Art. 16 Abs. 2 hiervor.
+a. Neuer Wirkstoff
+
+70 000.–
+
+b. Ähnliche biologische Arzneimittel nach Art. 12 Abs. 4 der
+Verordnung des Schweizerischen Heilmittelinstituts vom 22.
+Juni 20067 über die vereinfachte Zulassung von Arzneimitteln und die Zulassung von Arzneimitteln im Meldeverfahren (VAZV)
+
+70 000.–
+
+c. Bekannter Wirkstoff mit Innovation
+
+28 000.–
+
+d. Bekannter Wirkstoff ohne Innovation
+
+15 000.–
+
+Zulassung von Komplementär- und Phytoarzneimitteln und
+Prüfung von Basisdokumentationen
+a. Komplementär- und Phytoarzneimittel mit Indikation: neuer
+Wirkstoff
+
+6 000.–
+
+b. Komplementär- und Phytoarzneimittel mit Indikation: bekannter Wirkstoff
+
+3 000.–
+
+c. Homöopathisches, anthroposophisches oder asiatisches
+Arzneimittel ohne Indikation
+
+1 500.–
+
+d. Master-Dossier für homöopathische oder anthroposophische
+Arzneimittel
+
+1 000.–
+
+e. Firmenbasisdossier für homöopathische, anthroposophische
+oder asiatische Arzneimittel
+
+1 000.–
+
+f. Homöopathisches oder anthroposophisches Arzneimittel
+ohne Indikation unter Vorlage eines reduzierten Dossiers
+
+500.–
+
+g. Meldung für ein homöopathisches, anthroposophisches oder
+asiatisches Arzneimittel ohne Indikation, pro 20 Meldungen
+oder Teilen davon
+
+200.–
+
+SR 812.212.23
 
 5
 
 812.214.5
 
 Heilmittel
+
+Franken
+
+h. Qualitätsdokumentation für ein asiatisches Arzneimittel
+1.3
+
+1.4
+
+Zulassung von Tierarzneimitteln
+a. Neuer Wirkstoff
+
+8 000.–
+
+b. Bekannter Wirkstoff
+
+3 000.–
+
+c. Komplementär- und Phytoarzneimittel mit Indikation
+
+1 500.–
+
+d. Meldung nach Art. 39 VAZV
+
+500.–
+
+e. Meldung für ein homöopathisches oder anthroposophisches
+Arzneimittel ohne Indikation, pro 20 Meldungen oder Teilen
+davon
+
+200.–
+
+Zulassung von besonderen Arzneimittelkategorien oder von
+Arzneimitteln in besonderen Verfahren
+a. Allergenpräparat
+
+3 000.–
+
+b. Allergenanschlusspräparat
+
+1 000.–
+
+c. Eingeführtes Arzneimittel (Art. 14 Abs. 2 HMG)
+
+4 000.–
+
+d. Co-Marketing Humanarzneimittel
+
+2 500.–
+
+e. Co-Marketing Komplementär- und Phytoarzneimittel
+f. Co-Marketing Tierarzneimittel
+g. Musterpackung
+1.5
+
+500.–
+1 000.–
+
+a. Humanarzneimittel oder Transplantatprodukte
+
+15 000.–
+
+b. Tierarzneimittel
+
+2 000.–
+
+Gebühren für wesentliche Änderungen (Art. 12 der Arzneimittelverordnung vom 17. Okt. 20018; VAM)
+
+2.1
+
+Wesentliche Änderungen von Humanarzneimitteln (ohne Komplementär- und Phytoarzneimittel) und Transplantatprodukten
+
+6
+
+500.–
+
+Befristete Zulassung von Arzneimitteln gegen lebensbedrohende Krankheiten (Art. 9 Abs. 4 HMG)
+
+2.
+
+8
+
+3 000.–
+
+a. Änderung an einem gentechnisch veränderten Organismus in
+einem Arzneimittel oder von Wirkstoffen, die mit
+rekombinanten Technologien oder Verfahren hergestellt
+werden
+
+70 000.–
+
+b. Änderung des Wirkstoffes
+
+25 000.–
+
+c. Änderung der galenischen Form
+
+20 000.–
+
+d. Änderung oder Ergänzung einer Indikation
+
+20 000.–
+
+SR 812.212.21
+
+Heilmittel-Gebührenverordnung
+
+812.214.5
+
+Franken
+
+e. Änderung oder Ergänzung einer Dosierung (= Dosierungsstärke)
+
+15 000.–
+
+f. Änderung oder Ergänzung einer Dosierungsempfehlung
+
+10 000.–
+
+g. Änderung oder Ergänzung eines Applikationsweges
+
+10 000.–
+
+2.2
+
+Wesentliche Änderungen von Komplementär- und Phytoarzneimitteln mit Indikation
+
+3 000.–
+
+2.3
+
+Wesentliche Änderungen von Tierarzneimitteln
+
+2 000.–
+
+3.
+
+Gebühren für genehmigungs- und meldepflichtige Änderungen
+
+3.1
+
+Genehmigungspflichtige Änderungen mit wissenschaftlicher
+Begutachtung
+
+3.2
+
+a. Änderung Arzneimittelinformation gross (sicherheitsrelevante Änderungen und Änderungen von mehr als
+2 Rubriken)
+
+5 000.–
+
+b. Änderung Arzneimittelinformation klein (Änderungen von
+max. 2 Rubriken oder Änderungen nur an der Patienteninformation)
+
+1 500.–
+
+c. Änderung Qualität gross
+
+4 000.–
+
+d. Änderung Qualität klein
+
+1 500.–
+
+e. Verlängerung des ergänzenden Erstanmeldeschutzes von
+3 auf 5 Jahre
+
+4 000.–
+
+Genehmigungspflichtige Änderungen ohne wissenschaftliche
+Begutachtung
+a. Änderung der Angaben und Texte auf Behälter und
+Packungsmaterial (exkl. Packungsbeilage)
+b. alle übrigen Änderungen ohne wissenschaftliche Begutachtung
+
+3.3
+
+Meldepflichtige Änderungen
+
+4.
+
+Gebühren für weitere Gesuche
+
+4.1
+
+Antrag auf Durchführung des beschleunigten Zulassungsverfahrens für Humanarzneimittel und Transplantatprodukte
+
+4.2
+
+Anerkennung des Status als wichtiges Arzneimittel oder Transplantatprodukt für seltene Krankheiten
+a. Humanarzneimittel und Transplantatprodukte
+b. Tierarzneimittel
+
+4.3
+
+500.–
+1 000.–
+500.–
+
+5 000.–
+
+3 000.–
+300.–
+
+Umteilung in eine andere Abgabekategorie
+a. Humanarzneimittel
+
+8 000.–
+
+7
+
+812.214.5
+
+Heilmittel
+
+Franken
+
+b. Komplementär- oder Phytoarzneimittel
+5.
+
+Gebühren für Verlängerungen und Verzichte
+
+5.1
+
+Verlängerung der Zulassung von:
+
+5.2
+
+2 000.–
+
+a. Arzneimitteln
+
+500.–
+
+b. Komplementär- und Phytoarzneimitteln
+
+200.–
+
+c. Meldungen für homöopathische, anthroposophische oder
+asiatische Arzneimittel ohne Indikation, pro 20 Meldungen
+oder Teilen davon
+
+200.–
+
+d. Transplantatprodukten
+
+200.–
+
+e. Allergenpräparaten
+
+200.–
+
+f. Tierarzneimitteln
+
+200.–
+
+Verzicht auf die Zulassung
+
+200.–
+
+II. Gebühren für Chargenfreigaben
+Franken
+
+1.
+
+Gebühren für Prüfung der Qualitätsspezifikationen im Rahmen
+eines Chargenfreigabegesuchs
+
+2.
+
+Gebühren für Prüfung eines Plasmapools im Rahmen eines
+Chargenfreigabegesuchs
+
+2 000.–
+300.–
+
+III. Gebühren für klinische Versuche
+Franken
+
+1.
+
+2.
+
+Gebühren für Bewilligungen eines klinischen Versuchs
+a. der somatischen Gentherapie oder mit Arzneimitteln, die
+gentechnisch veränderte Mikroorganismen enthalten
+
+5 000.–
+
+b. der somatischen Gentherapie mit Transplantatprodukten, die
+gentechnisch veränderte Mikroorganismen enthalten
+
+2 000.–
+
+c. mit Arzneimitteln (Notifikation)
+
+1 000.–
+
+d. mit Transplantatprodukten (Notifikation)
+
+1 000.–
+
+Gebühren für Änderungen eines klinischen Versuchs
+a. der somatischen Gentherapie oder mit Arzneimitteln, die
+gentechnisch veränderte Mikroorganismen enthalten
+b. der somatischen Gentherapie mit Transplantatprodukten, die
+gentechnisch veränderte Mikroorganismen enthalten
+
+8
+
+1 000.–
+500.–
+
+Heilmittel-Gebührenverordnung
+
+812.214.5
+
+Franken
+
+c. mit Transplantatprodukten
+
+200.–
+
+IV. Gebühren für Betriebsbewilligungen
+Franken
+
+1.
+
+2.
+
+Gebühren für die Erteilung von Betriebsbewilligungen für
+a. die Herstellung von Arzneimitteln oder Transplantatprodukten
+
+500.–
+
+b. den Grosshandel von Arzneimitteln oder Transplantatprodukten
+
+500.–
+
+c. die Ein- oder Ausfuhr von verwendungsfertigen Arzneimitteln oder Transplantatprodukten
+
+500.–
+
+d. den Handel mit Arzneimitteln oder Transplantatprodukten
+von der Schweiz aus im Ausland
+
+500.–
+
+e. die Entnahme von Blut für Transfusionen oder zur Herstellung von Arzneimitteln nach Artikel 34 HMG
+
+500.–
+
+f. den Umgang mit kontrollierten Substanzen
+
+500.–
+
+g. die Beimischung von Tierarzneimitteln auf betriebseigenen
+Anlagen
+
+500.–
+
+Gebühren für die Änderung von Betriebsbewilligungen für
+a. die Herstellung von Arzneimitteln oder Transplantatprodukten
+
+200.–
+
+b. den Grosshandel von Arzneimitteln oder Transplantatprodukten
+
+200.–
+
+c. die Ein- oder Ausfuhr von verwendungsfertigen Arzneimitteln oder Transplantatprodukten
+
+200.–
+
+d. den Handel mit Arzneimitteln oder Transplantatprodukten
+von der Schweiz aus im Ausland
+
+200.–
+
+e. die Entnahme von Blut für Transfusionen oder zur Herstellung von Arzneimitteln nach Artikel 34 HMG
+
+200.–
+
+f. den Umgang mit kontrollierten Substanzen
+
+200.–
+
+g. die Beimischung von Tierarzneimitteln auf betriebseigenen
+Anlagen
+
+200.–
+
+3.
+
+Gebühren für Ein- oder Ausfuhren
+
+3.1
+
+Einfuhr von Arzneimitteln, Transplantatprodukten, Blut oder
+Blutprodukten
+
+3.2
+
+Ein- oder Ausfuhr von kontrollierten Substanzen
+
+100.–
+
+9
+
+812.214.5
+
+Heilmittel
+
+Franken
+
+a. generelle Ein- oder Ausfuhr
+
+200.–
+
+b. einmalige Ein- oder Ausfuhr
+
+100.–
+
+V. Gebühren für Zertifikate
+Franken
+
+1.
+
+Gebühren für Betriebsbewilligungszertifikate
+
+100.–
+
+2.
+
+Gebühren für Produktzertifikate
+
+200.–
+
+3.
+
+Gebühren für Chargenfreigabezertifikate
+
+100.–
+
+4.
+
+Gebühren für weitere Bestätigungen
+a. Beilagen zu einem Zertifikat
+
+100.–
+
+b. allgemeine Bestätigungen
+
+100.–
+
+B. Kontrollen
+I. Gebühren für Inspektionen
+Franken
+
+Gebühren für Inspektionen pro Stunde und Inspektor bzw. Inspektorin
+
+200.–
+
+II. Gebühren für Kontrollen von Zulassungsauflagen
+Franken
+
+1.
+2.
+
+Gebühren für einen Periodic Safety Update Report (PSUR)
+Gebühren für Auflagen Präklinik oder Klinik
+a. Humanarzneimittel
+
+4 000.–
+
+b. Transplantatprodukt
+
+1 000.–
+
+c. Tierarzneimittel
+3.
+
+Gebühren für Plasma oder Vaccine Antigen Master File
+
+4.
+
+Gebühren für Auflage Qualität
+
+10
+
+1 500.–
+
+750.–
+3 000.–
+500.–
+
+812.214.5
+
+Heilmittel-Gebührenverordnung
 
 Anhang 2
 (Art. 5 Abs. 1)
@@ -287,12 +859,13 @@ Gebührenzuschläge und Gebührenreduktionen
 A. Gebührenzuschläge
 1. Beschleunigtes Zulassungsverfahren für Humanarzneimittel und
 Transplantatprodukte
-Bei Gesuchen im beschleunigten Zulassungsverfahren (Art. 5 VAM8)
+Bei Gesuchen im beschleunigten Zulassungsverfahren (Art. 5 VAM9)
 erhöhen sich die Gebühren für Zulassungen und wesentliche Änderungen nach Artikel 12 VAM um:
 
 50 %
 
-2. Verfahren mit Voranmeldung für Humanarzneimittel mit neuem Wirkstoff
+2. Verfahren mit Voranmeldung für Humanarzneimittel mit neuem
+Wirkstoff
 Bei folgenden Gesuchen, die mit einer Voranmeldung eingereicht und
 mit einer um 20 % verkürzten Frist bearbeitet werden, erhöhen sich die
 Gebühren um:
@@ -312,33 +885,34 @@ Die Gebühren für Gesuche für Human- und Tierarzneimittel reduzieren
 sich nach ihrer Anerkennung als wichtige Arzneimittel für seltene
 Krankheiten (Orphan Drug, MUMS) um:
 
-8
-
-6
-
-SR 812.212.21
+9
 
 100 %
 
-Heilmittel-Gebührenverordnung
+SR 812.212.21
+
+11
 
 812.214.5
+
+Heilmittel
 
 2. Transplantatprodukte
 1.
 
-2.
-
 Bei Transplantatprodukten werden Gebühren für Zulassungen,
 für wesentliche Änderungen und für die folgenden Gesuche
 reduziert um:
+
+90 %
+
 – beschleunigtes Zulassungsverfahren
 – Anerkennung des Status als wichtiges Transplantatprodukt
 für seltene Krankheiten
 – Umteilung in eine andere Abgabekategorie
-Bei Transplantatprodukten werden Gebühren für genehmigungs- und meldepflichtige Änderungen reduziert um:
+2.
 
-90 %
+Bei Transplantatprodukten werden Gebühren für genehmigungs- und meldepflichtige Änderungen reduziert um:
 
 50 %
 
@@ -349,28 +923,24 @@ genehmigungs- und meldepflichtige Änderungen reduziert um:
 50 %
 
 4. Allergenpräparate
-1.
-2.
-
-Bei Allergenpräparaten zur In-vivo-Diagnose reduzieren sich
-die Verfahrensgebühren um:
+1. Bei Allergenpräparaten zur In-vivo-Diagnose reduzieren sich die
+Verfahrensgebühren um:
 
 90 %
 
-Bei Allergenpräparaten werden Gebühren für genehmigungsund meldepflichtige Änderungen reduziert um:
+2. Bei Allergenpräparaten werden Gebühren für genehmigungs- und
+meldepflichtige Änderungen reduziert um:
 
 50 %
 
 5. Radiopharmazeutika
-1.
-2.
-
-Bei Radiopharmazeutika werden Gebühren für Zulassungen und
+1. Bei Radiopharmazeutika werden Gebühren für Zulassungen und
 wesentliche Änderungen reduziert um:
 
 90 %
 
-Bei Radiopharmazeutika werden Gebühren für genehmigungsund meldepflichtige Änderungen reduziert um:
+2. Bei Radiopharmazeutika werden Gebühren für genehmigungs- und
+meldepflichtige Änderungen reduziert um:
 
 50 %
 
@@ -378,13 +948,13 @@ Bei Radiopharmazeutika werden Gebühren für genehmigungsund meldepflichtige Än
 Bei Arzneimitteln mit ausschliesslich pädiatrischer Indikation reduzieren sich die Gebühren für Zulassungen und für wesentliche Änderungen
 um:
 
+12
+
 90 %
 
-7
+Heilmittel-Gebührenverordnung
 
 812.214.5
-
-Heilmittel
 
 7. Tierarzneimittel
 Bei Tierarzneimitteln werden Gebühren für genehmigungs- und meldepflichtige Änderungen reduziert um:
@@ -396,24 +966,24 @@ Die Gebühren für Gesuche, die in Anwendung von Art. 13 HMG bearbeitet werden, 
 
 50 %
 
-9. Sammelgesuche (Anhänge 7 und 8 der Verordnung des Schweizerischen
-Heilmittelinstituts vom 9. Nov. 20019 über die Anforderungen an die Zulassung
-von Arzneimitteln; AMZV)
+9. Sammelgesuche (Anhänge 7 und 8 der Verordnung des
+Schweizerischen Heilmittelinstituts vom 9. Nov. 200110 über die
+Anforderungen an die Zulassung von Arzneimitteln; AMZV)
 Wird die gleiche Änderung bei mehreren Arzneimitteln gleichzeitig und
 mit identischer Dokumentation beantragt, so reduziert sich die jeweilige
 Gebühr für das zweite und jedes weitere Gesuch um:
 
-9
-
-8
-
-SR 812.212.22
+10
 
 80 %
 
+SR 812.212.22
+
+13
+
 812.214.5
 
-Heilmittel-Gebührenverordnung
+Heilmittel
 
 Anhang 3
 (Art. 4 Abs. 1)
@@ -421,39 +991,34 @@ Anhang 3
 Verfahrensgebühren für Medizinprodukte
 Franken
 
-1.
-2.
-3.
-4.
-
-5.
-
-Bezeichnung einer Konformitätsbewertungsstelle für Medizinprodukte
+1. Bezeichnung einer Konformitätsbewertungsstelle für Medizinprodukte
 
 5 000.–
 
-Änderung in der Bezeichnung einer Konformitätsbewertungsstelle für Medizinprodukte
+2. Änderung in der Bezeichnung einer Konformitätsbewertungsstelle
+für Medizinprodukte
 
 1 000.–
 
-Entgegennahme einer Meldung für einen klinischen Versuch
-mit einem Medizinprodukt
+3. Entgegennahme einer Meldung für einen klinischen Versuch mit
+einem Medizinprodukt
 
 1 000.–
 
-Prüfung eines Gesuchs um Gewährung einer Ausnahmebewilligung für das Inverkehrbringen eines nicht konformen Medizinprodukts
+4. Prüfung eines Gesuchs um Gewährung einer Ausnahmebewilligung
+für das Inverkehrbringen eines nicht konformen Medizinprodukts
 
 1 000.–
 
-Ausstellen eines Einfuhr- oder Ausfuhrzertifikats für ein Medizinprodukt
+5. Ausstellen eines Einfuhr- oder Ausfuhrzertifikats für ein Medizinprodukt
 
 300.–
 
-9
+14
 
 812.214.5
 
-Heilmittel
+Heilmittel-Gebührenverordnung
 
 Anhang 4
 (Art. 4 Abs. 2)
@@ -476,8 +1041,6 @@ Stufe
 13
 14
 15
-
-10
 
 Fabrikabgabepreis des Arzneimittels
 oder Transplantatprodukts
@@ -520,471 +1083,16 @@ ab 1000
 3.1
 5
 
-812.214.5
-
-Heilmittel-Gebührenverordnung
-
-Anhang 5
-(Art. 4 Abs. 1)
-
-Verfahrensgebühren für Arzneimittel und Transplantatprodukte
-A. Marktzutritt
-I. Gebühren für Zulassungen
-Franken
-
-1.
-
-Gebühren für Zulassungen
-
-1.1
-
-Zulassung von Humanarzneimitteln (ohne Komplementär- und
-Phytoarzneimittel) und Transplantatprodukten
-a. Neuer Wirkstoff
-b. Ähnliche biologische Arzneimittel nach Artikel 12 Absatz 4 der Verordnung des Schweizerischen Heilmittelinstituts vom 22. Juni 200610 über die vereinfachte Zulassung
-von Arzneimitteln und die Zulassung von Arzneimitteln im
-Meldeverfahren (VAZV)
-c. Bekannter Wirkstoff mit Innovation
-d. Bekannter Wirkstoff ohne Innovation
-
-1.2
-
-10
-
-Zulassung von Komplementär- und Phytoarzneimitteln und
-Prüfung von Basisdokumentationen
-a. Komplementär- und Phytoarzneimittel mit Indikation:
-neuer Wirkstoff
-b. Komplementär- und Phytoarzneimittel mit Indikation:
-bekannter Wirkstoff
-c. Homöopathisches, anthroposophisches oder asiatisches
-Arzneimittel ohne Indikation
-d. Master-Dossier für homöopathische oder anthroposophische Arzneimittel
-e. Firmenbasisdossier für homöopathische, anthroposophische oder asiatische Arzneimittel
-f. Homöopathisches oder anthroposophisches Arzneimittel
-ohne Indikation unter Vorlage eines reduzierten Dossiers
-g. Meldung für ein homöopathisches, anthroposophisches
-oder asiatisches Arzneimittel ohne Indikation, pro
-20 Meldungen oder Teilen davon
-h. Qualitätsdokumentation für ein asiatisches Arzneimittel
-
-60 000.–
-
-60 000.–
-24 000.–
-13 000.–
-
-6 000.–
-3 000.–
-1 500.–
-1 000.–
-1 000.–
-500.–
-200.–
-2 500.–
-
-SR 812.212.23
-
-11
-
-812.214.5
-
-Heilmittel
-
-Franken
-
-1.3
-
-1.4
-
-1.5
-
-Zulassung von Tierarzneimitteln
-a. Neuer Wirkstoff
-b. Bekannter Wirkstoff
-c. Komplementär- und Phytoarzneimittel mit Indikation
-d. Meldung nach Artikel 39 VAZV
-e. Meldung für ein homöopathisches oder anthroposophisches Arzneimittel ohne Indikation, pro 20 Meldungen
-oder Teilen davon
-
-3 000.–
-1 000.–
-4 000.–
-2 500.–
-500.–
-500.–
-1 000.–
-
-Befristete Zulassung von Arzneimitteln gegen lebensbedrohende Krankheiten (Art. 9 Abs. 4 HMG)
-a. Humanarzneimittel oder Transplantatprodukte
-b. Tierarzneimittel
-
-15 000.–
-2 000.–
-
-Gebühren für wesentliche Änderungen nach Art. 12 VAM 11
-
-2.1
-
-Wesentliche Änderungen von Humanarzneimitteln (ohne Komplementär- und Phytoarzneimittel) und Transplantatprodukten
-a. Änderung an einem gentechnisch veränderten Organismus
-in einem Arzneimittel oder von Wirkstoffen, die mit rekombinanten Technologien oder Verfahren hergestellt
-werden
-b. Änderung des Wirkstoffes
-c. Änderung der galenischen Form
-d. Änderung oder Ergänzung einer Indikation
-e. Änderung oder Ergänzung von Dosierung (= Dosierungsstärke)
-f. Änderung oder Ergänzung von einer Dosierungsempfehlung
-g. Änderung oder Ergänzung eines Applikationsweges
-
-12
-
-200.–
-
-Zulassung von besonderen Arzneimittelkategorien oder von
-Arzneimitteln in besonderen Verfahren
-a. Allergenpräparat
-b. Allergenanschlusspräparat
-c. Eingeführtes Arzneimittel (Art. 14 Abs. 2 HMG)
-d. Co-Marketing Humanarzneimittel
-e. Co-Marketing Komplementär- und Phytoarzneimittel
-f. Co-Marketing Tierarzneimittel
-g. Musterpackung
-
-2.
-
-11
-
-8 000.–
-3 000.–
-1 500.–
-500.–
-
-SR 812.212.21
-
-60 000.–
-21 000.–
-17 000.–
-17 000.–
-13 000.–
-8 500.–
-8 500.–
-
-Heilmittel-Gebührenverordnung
-
-812.214.5
-
-Franken
-
-2.2
-
-Wesentliche Änderungen von Komplementär- und Phytoarzneimitteln mit Indikation
-
-3 000.–
-
-2.3
-
-Wesentliche Änderungen von Tierarzneimitteln
-
-2 000.–
-
-3.
-
-Gebühren für genehmigungs- und meldepflichtige Änderungen
-
-3.1
-
-Genehmigungspflichtige Änderungen mit wissenschaftlicher
-Begutachtung
-a. Änderung Arzneimittelinformation gross (sicherheitsrelevante Änderungen und Änderungen von mehr als 2 Rubriken)
-b. Änderung Arzneimittelinformation klein (Änderungen von
-max. 2 Rubriken oder Änderungen nur an der Patienteninformation
-c. Änderung Qualität gross
-d. Änderung Qualität klein
-e. Verlängerung des ergänzenden Erstanmeldeschutzes von
-3 auf 5 Jahre
-
-3.2
-
-Genehmigungspflichtige Änderungen ohne wissenschaftliche
-Begutachtung
-a. Änderung der Angaben und Texte auf Behältern und
-Packungsmaterial (exkl. Packungsbeilage)
-b. alle übrigen Änderungen ohne wissenschaftliche Begutachtung
-
-5 000.–
-1 500.–
-4 000.–
-1 500.–
-4 000.–
-
-500.–
-1 000.–
-
-3.3
-
-Meldepflichtige Änderungen
-
-4.
-
-Gebühren für weitere Gesuche
-
-4.1
-
-Antrag auf Durchführung des beschleunigten Zulassungsverfahrens für Humanarzneimittel und Transplantatprodukte
-
-5 000.–
-
-Anerkennung des Status als wichtiges Arzneimittel oder Transplantatprodukt für seltene Krankheiten
-a. Humanarzneimittel und Transplantatprodukte
-b. Tierarzneimittel
-
-3 000.–
-300.–
-
-Umteilung in eine andere Abgabekategorie
-a. Humanarzneimittel
-b. Komplementär- oder Phytoarzneimittel
-
-8 000.–
-2 000.–
-
-4.2
-
-4.3
-
-5.
-
-Gebühren für Verlängerungen und Verzichte
-
-5.1
-
-Verlängerung der Zulassung von
-a. Arzneimitteln
-b. Komplementär- und Phytoarzneimitteln
-
-500.–
-
-500.–
-200.–
-
-13
-
-812.214.5
-
-Heilmittel
-
-Franken
-
-c.
-d.
-e.
-f.
-5.2
-
-Meldungen für homöopathische, anthroposophische oder
-asiatische Arzneimittel ohne Indikation, pro 20 Meldungen
-oder Teilen davon
-Transplantatprodukten
-Allergenpräparaten
-Tierarzneimitteln
-
-Verzicht auf die Zulassung
-
-200.–
-200.–
-200.–
-200.–
-200.–
-
-II. Gebühren für Chargenfreigaben
-Franken
-
-1.
-2.
-
-Gebühren für Prüfung der Qualitätsspezifikationen im Rahmen
-eines Chargenfreigabegesuchs
-Gebühren für Prüfung eines Plasmapools im Rahmen eines
-Chargenfreigabegesuchs
-
-2 000.–
-300.–
-
-III. Gebühren für klinische Versuche
-Franken
-
-1.
-
-Gebühren für Bewilligungen eines klinischen Versuchs
-a.
-b.
-c.
-d.
-
-2.
-
-14
-
-der somatischen Gentherapie oder mit Arzneimitteln, die
-gentechnisch veränderte Mikroorganismen enthalten
-der somatischen Gentherapie mit Transplantatprodukten,
-die gentechnisch veränderte Mikroorganismen enthalten
-mit Arzneimitteln (Notifikation)
-mit Transplantatprodukten (Notifikation)
-
-Gebühren für Änderungen eines klinischen Versuchs
-a. der somatischen Gentherapie oder mit Arzneimitteln, die
-gentechnisch veränderte Mikroorganismen enthalten
-b. der somatischen Gentherapie mit Transplantatprodukten,
-die gentechnisch veränderte Mikroorganismen enthalten
-c. mit Transplantatprodukten
-
-5 000.–
-2 000.–
-1 000.–
-1 000.–
-
-1 000.–
-500.–
-200.–
-
-Heilmittel-Gebührenverordnung
-
-812.214.5
-
-IV. Gebühren für Betriebsbewilligungen
-Franken
-
-1.
-
-2.
-
-3.
-3.1
-3.2
-
-Gebühren für die Erteilung von Betriebsbewilligungen für
-a. die Herstellung von Arzneimitteln oder Transplantatprodukten
-b. den Grosshandel von Arzneimitteln oder Transplantatprodukten
-c. die Ein- oder Ausfuhr von verwendungsfertigen Arzneimitteln oder Transplantatprodukten
-d. den Handel mit Arzneimitteln oder Transplantatprodukten
-von der Schweiz aus im Ausland
-e. die Entnahme von Blut für Transfusionen oder zur Herstellung von Arzneimitteln nach Artikel 34 HMG
-f. den Umgang mit kontrollierten Substanzen
-g. die Beimischung von Tierarzneimitteln auf betriebseigenen
-Anlagen
-Gebühren für die Änderung von Betriebsbewilligungen für
-a. die Herstellung von Arzneimitteln oder Transplantatprodukten
-b. den Grosshandel von Arzneimitteln oder Transplantatprodukten
-c. die Ein- oder Ausfuhr von verwendungsfertigen Arzneimitteln oder Transplantatprodukten
-d. den Handel mit Arzneimitteln oder Transplantatprodukten
-von der Schweiz aus im Ausland
-e. die Entnahme von Blut für Transfusionen oder zur Herstellung von Arzneimitteln nach Artikel 34 HMG
-f. den Umgang mit kontrollierten Substanzen
-g. die Beimischung von Tierarzneimitteln auf betriebseigenen
-Anlagen
-Gebühren für Ein- oder Ausfuhren
-Einfuhr von Arzneimitteln, Transplantatprodukten, Blut oder
-Blutprodukten
-Ein- oder Ausfuhr von kontrollierten Substanzen
-a. generelle Ein- oder Ausfuhr
-b. einmalige Ein- oder Ausfuhr
-
-500.–
-500.–
-500.–
-500.–
-500.–
-500.–
-500.–
-
-200.–
-200.–
-200.–
-200.–
-200.–
-200.–
-200.–
-
-100.–
-200.–
-100.–
-
 15
 
 812.214.5
 
 Heilmittel
 
-V. Gebühren für Zertifikate
-Franken
+Anhang 511
 
-1.
-
-Gebühren für Betriebsbewilligungszertifikate
-
-100.–
-
-2.
-
-Gebühren für Produktzertifikate
-
-200.–
-
-3.
-
-Gebühren für Chargenfreigabezertifikate
-
-100.–
-
-4.
-
-Gebühren für weitere Bestätigungen
-a. Beilagen zu einem Zertifikat
-b. allgemeine Bestätigungen
-
-100.–
-100.–
-
-B. Kontrollen
-I. Gebühren für Inspektionen
-Franken
-
-Gebühren für Inspektionen pro Stunde und Inspektor bzw. Inspektorin
-
-200.–
-
-II. Gebühren für Kontrollen von Zulassungsauflagen
-Franken
-
-1.
-
-Gebühren für einen Periodic Safty Update Report (PSUR)
-
-1 500.–
-
-2.
-
-Gebühren für Auflagen Präklinik oder Klinik
-a. Humanarzneimittel
-b. Transplantatprodukt
-c. Tierarzneimittel
-
-4 000.–
-1 000.–
-750.–
-
-3.
-
-Gebühren für Plasma oder Vaccine Antigen Master File
-
-3 000.–
-
-4.
-
-Gebühren für Auflage Qualität
+11
 
 16
 
-500.–
+Dieser Anhang ist nicht mehr in Kraft. Siehe Art. 16 Abs. 3 hiervor.

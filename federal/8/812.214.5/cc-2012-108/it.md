@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/108"
 title: "Ordinanza del 2 dicembre 2011 sugli emolumenti dell'Istituto svizzero per gli agenti terapeutici (Ordinanza sugli emolumenti per gli agenti terapeutici, OEAT)"
 short: "OEAT"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/108/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-108-20130101-it-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/108/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-108-20150101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza
 sugli emolumenti dell’Istituto svizzero per gli agenti
 terapeutici
 (Ordinanza sugli emolumenti per gli agenti terapeutici, OEAT)
-del 2 dicembre 2011 (Stato 1° gennaio 2013)
+del 2 dicembre 2011 (Stato 1° gennaio 2015)
 
 Il Consiglio dell’Istituto svizzero per gli agenti terapeutici (Consiglio dell’Istituto),
 visto l’articolo 72 lettera f della legge federale del 15 dicembre 20001 sugli agenti
@@ -265,9 +265,7 @@ Art. 16
 
 Entrata in vigore e abrogazione
 
-1 Fatto salvo il capoverso 2, la presente ordinanza,
-
-entra in vigore il 1° gennaio
+1 Fatto salvo il capoverso 2, la presente ordinanza, entra in vigore il 1° gennaio
 
 2013.
 2 L’allegato 1 nella versione qui annessa entra in vigore il 1° gennaio 2015.
@@ -280,14 +278,78 @@ entra in vigore il 1° gennaio
 RS 172.041.1
 [RU 2006 3681, 2007 2041, 2010 459 all.]
 
+812.214.5
+
 Emolumenti dell’Istituto svizzero per gli agenti terapeutici
 
-812.214.5
-Allegato 17
+Allegato 1
+(art. 4 cpv. 1)
+
+Emolumenti procedurali per medicamenti ed espianti
+standardizzati
+A. Immissione sul mercato
+I. Emolumenti per omologazioni
+franchi
+
+1.
+
+Emolumenti per omologazioni
+
+1.1
+
+Omologazione di medicamenti per uso umano (tranne i medicamenti complementari e fitoterapeutici) ed espianti standardizzati
+a. principio attivo nuovo
+b. medicamenti biologici simili secondo l’art. 12 cpv. 4
+dell’ordinanza dell’Istituto svizzero per gli agenti terapeutici
+del 22 giugno 20067 concernente l’omologazione semplificata
+di medicamenti e l’omologazione di medicamenti con
+procedura di notifica (OOSM)
+c. principio attivo noto con innovazione
+d. principio attivo noto senza innovazione
+
+1.2
+
+1.3
 
 7
 
-Questo all. non é ancora in vigore. Vedi art. 16 cpv. 2 qui avanti.
+Omologazione di medicamenti complementari e fitoterapeutici ed
+esame delle documentazioni di base
+a. medicamento complementare e fitoterapeutico con
+indicazione: principio attivo nuovo
+b. medicamento complementare e fitoterapeutico con
+indicazione: principio attivo noto
+c. medicamento omeopatico, antroposofico o asiatico senza
+indicazione
+d. modello di dossier per medicamenti omeopatici o
+antroposofici
+e. dossier di base dell’azienda per medicamenti omeopatici,
+antroposofici o asiatici
+f. medicamento omeopatico o antroposofico senza indicazione
+su presentazione di un dossier in forma ridotta
+g. notifica per medicamento omeopatico, antroposofico o
+asiatico senza indicazione, ogni 20 notifiche o parti di esse
+h. documentazione sulla qualità per un medicamento asiatico
+Omologazione di medicamenti veterinari
+a. principio attivo nuovo
+
+70 000.–
+
+70 000.–
+28 000.–
+15 000.–
+
+6 000.–
+3 000.–
+1 500.–
+1 000.–
+1 000.–
+500.–
+200.–
+3 000.–
+8 000.–
+
+RS 812.212.23
 
 5
 
@@ -295,20 +357,429 @@ Questo all. non é ancora in vigore. Vedi art. 16 cpv. 2 qui avanti.
 
 Sostanze terapeutiche
 
+franchi
+
+b.
+c.
+d.
+e.
+1.4
+
+1.5
+
+principio attivo noto
+medicamento omeopatico e fitoterapeutico con indicazione
+notifica secondo l’art. 39 OOSM
+notifica per un medicamento omeopatico, antroposofico o
+asiatico senza indicazione, ogni 20 notifiche o parti di esse
+
+3 000.–
+1 500.–
+500.–
+200.–
+
+Omologazione di particolari categorie di medicamenti o di medicamenti in procedura particolare
+a. preparato di allergeni
+b. preparato di allergeni affine
+c. medicamento importato (art. 14 cpv. 2 LATer)
+d. medicamento per uso umano in co-marketing
+e. medicamento complementare e fitoterapeutico in
+co-marketing
+f. medicamento veterinario in co-marketing
+g. campione
+
+500.–
+500.–
+1 000.–
+
+Omologazione temporanea di medicamenti per malattie suscettibili di avere esito letale (art. 9 cpv. 4 LATer)
+a. medicamenti per uso umano o espianti standardizzati
+b. medicamenti veterinari
+
+15 000.–
+2 000.–
+
+3 000.–
+1 000.–
+4 000.–
+2 500.–
+
+2.
+
+Emolumenti per modifiche sostanziali (art. 12 dell’O del 17 ott.
+20018 sui medicamenti; OM)
+
+2.1
+
+Modifiche sostanziali di medicamenti per uso umano (tranne
+i medicamenti complementari e fitoterapeutici) ed espianti standardizzati
+a. modifica a un organismo geneticamente modificato in un
+medicamento o di principi attivi fabbricati con procedura o
+tecnologie ricombinanti
+b. modifica del principio attivo
+c. modifica della forma galenica
+d. modifica o aggiunta di un’indicazione
+e. modifica o aggiunta della posologia (= grado della posologia)
+f. modifica o aggiunta di una posologia raccomandata
+g. modifica o aggiunta di una modalità di applicazione
+
+70 000.–
+25 000.–
+20 000.–
+20 000.–
+15 000.–
+10 000.–
+10 000.–
+
+Modifiche sostanziali di medicamenti complementari e
+fitoterapeutici con indicazione
+
+3 000.–
+
+2.3
+
+Modifiche sostanziali di medicamenti veterinari
+
+2 000.–
+
+8
+
+RS 812.212.21
+
+2.2
+
+6
+
+Emolumenti dell’Istituto svizzero per gli agenti terapeutici
+
+812.214.5
+
+franchi
+
+3.
+
+Emolumenti per modifiche soggette ad autorizzazione e
+all’obbligo di notifica
+
+3.1
+
+Modifiche soggette ad autorizzazione con perizia scientifica
+a. modifica dell’informazione sul medicamento, di grande
+portata (modifiche rilevanti per la sicurezza e modifiche di
+oltre 2 rubriche)
+b. modifica dell’informazione sul medicamento, di piccola
+portata (modifiche di 2 rubriche al massimo o modifiche
+soltanto all’informazione destinata ai pazienti)
+c. modifica relativa alla qualità, di grande portata
+d. modifica relativa alla qualità, di piccola portata
+e. proroga della protezione complementare del primo richiedente
+da 3 a 5 anni
+
+4 000.–
+
+Modifiche soggette ad autorizzazione senza perizia scientifica
+a. modifica dei dati e testi apposti su contenitori e confezioni
+(escluso il foglietto illustrativo)
+b. tutte le altre modifiche senza perizia scientifica
+
+500.–
+1 000.–
+
+3.2
+
+3.3
+
+Modifiche soggette all’obbligo di notifica
+
+5 000.–
+1 500.–
+4 000.–
+1 500.–
+
+500.–
+
+4.
+
+Emolumenti per ulteriori domande
+
+4.1
+
+Richiesta per l’esecuzione di una procedura accelerata di
+omologazione per medicamenti ed espianti standardizzati
+
+5 000.–
+
+4.2
+
+Riconoscimento dello statuto di medicamento o espianto
+standardizzato importante per malattie rare
+a. medicamenti per uso umano ed espianti standardizzati
+b. medicamenti veterinari
+
+3 000.–
+300.–
+
+Trasferimento in un’altra categoria di dispensazione
+a. medicamenti per uso umano
+b. medicamenti complementari o fitoterapeutici
+
+8 000.–
+2 000.–
+
+4.3
+
+5.
+
+Emolumenti per proroghe e rinunce
+
+5.1
+
+Proroga dell’omologazione di
+a. medicamenti
+b. medicamenti complementari e fitoterapeutici
+c. notifiche per medicamenti omeopatici, antroposofici o asiatici
+senza indicazione, ogni 20 notifiche o parti di esse
+d. espianti standardizzati
+e. preparati di allergeni
+f. medicamenti veterinari
+
+200.–
+200.–
+200.–
+200.–
+
+Rinuncia all’omologazione
+
+200.–
+
+5.2
+
+500.–
+200.–
+
+7
+
+812.214.5
+
+Sostanze terapeutiche
+
+II. Emolumenti per liberazioni di lotti
+franchi
+
+1.
+2.
+
+Emolumenti per l’esame delle specifiche sulla qualità nell’ambito
+di una domanda di liberazione di lotti
+
+2 000.–
+
+Emolumenti per l’esame di un pool di plasma nell’ambito di una
+domanda di liberazione di lotti
+
+300.–
+
+III. Emolumenti per sperimentazioni cliniche
+franchi
+
+1.
+
+2.
+
+Emolumenti per autorizzazioni di sperimentazioni cliniche
+a. di terapia genica somatica o con medicamenti che contengono
+microrganismi geneticamente modificati
+b. di terapia genica somatica con espianti standardizzati che contengono microrganismi geneticamente modificati
+c. con medicamenti (notifica)
+d. con espianti standardizzati (notifica)
+Emolumenti per modifiche di sperimentazioni cliniche
+a. di terapia genica somatica o con medicamenti che contengono
+microrganismi geneticamente modificati
+b. di terapia genica somatica con espianti standardizzati che contengono microrganismi geneticamente modificati
+c. con espianti standardizzati
+
+5 000.–
+2 000.–
+1 000.–
+1 000.–
+
+1 000.–
+500.–
+200.–
+
+IV. Emolumenti per autorizzazioni di esercizio
+franchi
+
+1.
+
+8
+
+Emolumenti per il rilascio di autorizzazioni di esercizio per
+a. la fabbricazione di medicamenti o espianti standardizzati
+500.–
+b. il commercio all’ingrosso di medicamenti o espianti standardizzati
+500.–
+c. l’importazione o l’esportazione di medicamenti o espianti
+standardizzati pronti per l’uso
+500.–
+d. il commercio di medicamenti o espianti standardizzati dalla
+Svizzera all’estero
+500.–
+e. il prelievo di sangue per trasfusioni o per la fabbricazione di
+medicamenti di cui all’articolo 34 LATer
+500.–
+f. l’impiego di sostanze controllate
+500.–
+g. l’aggiunta di medicamenti veterinari in impianti propri
+
+Emolumenti dell’Istituto svizzero per gli agenti terapeutici
+
+812.214.5
+
+franchi
+
+all’azienda
+2.
+
+Emolumenti per la modifica di autorizzazioni di esercizio per
+a. la fabbricazione di medicamenti o espianti standardizzati
+b. il commercio all’ingrosso di medicamenti o espianti standardizzati
+c. l’importazione o l’esportazione di medicamenti o espianti
+standardizzati pronti per l’uso
+d. il commercio di medicamenti o espianti standardizzati dalla
+Svizzera all’estero
+e. il prelievo di sangue per trasfusioni o per la fabbricazione di
+medicamenti di cui all’articolo 34 LATer
+f. l’impiego di sostanze controllate
+g. l’aggiunta di medicamenti veterinari in impianti propri
+all’azienda
+
+500.–
+200.–
+200.–
+200.–
+200.–
+200.–
+200.–
+200.–
+
+3.
+
+Emolumenti per l’importazione o l’esportazione
+
+3.1
+
+Importazione di medicamenti, espianti standardizzati, sangue o
+suoi derivati
+
+100.–
+
+3.2
+
+Importazione o esportazione di sostanze controllate
+a. importazione o esportazione generale
+b. importazione o esportazione unica
+
+200.–
+100.–
+
+V. Emolumenti per certificati
+franchi
+
+1.
+
+Emolumenti per certificati di autorizzazione di esercizio
+
+100.–
+
+2.
+
+Emolumenti per certificati per un prodotto
+
+200.–
+
+3.
+
+Emolumenti per certificati di liberazione di lotti
+
+100.–
+
+4.
+
+Emolumenti per ulteriori attestati
+a. allegati a un certificato
+b. attestati generali
+
+100.–
+100.–
+
+B. Controlli
+I. Emolumenti per ispezioni
+franchi
+
+Emolumenti per ispezioni (all’ora e per ispettore)
+
+200.–
+
+9
+
+812.214.5
+
+Sostanze terapeutiche
+
+II. Emolumenti per controlli di oneri di omologazione
+franchi
+
+1.
+
+Emolumenti per un Periodic Safety Update Report (PSUR)
+
+1 500.–
+
+2.
+
+Emolumenti per onere relativo alla preclinica o clinica
+a. medicamenti per uso umano
+b. espianti standardizzati
+c. medicamenti veterinari
+
+4 000.–
+1 000.–
+750.–
+
+3.
+
+Emolumenti per Plasma o Vaccine Antigen Master File
+
+3 000.–
+
+4.
+
+Emolumenti per onere relativo alla qualità
+
+10
+
+500.–
+
+812.214.5
+
+Emolumenti dell’Istituto svizzero per gli agenti terapeutici
+
 Allegato 2
 (art. 5 cpv. 1)
 
 Supplementi e riduzioni
 A. Supplementi sugli emolumenti
-1. Procedura di omologazione accelerata per medicamenti per uso umano ed
-espianti standardizzati
-Per domande in procedura di omologazione accelerata (art. 5 OM8) gli
+1. Procedura di omologazione accelerata per medicamenti per uso
+umano ed espianti standardizzati
+Per domande in procedura di omologazione accelerata (art. 5 OM9) gli
 emolumenti per omologazioni e modifiche sostanziali secondo l’art. 12
 OM sono maggiorati del:
 
 50 %
 
-2. Procedura con preannuncio per medicamenti con un principio attivo nuovo
+2. Procedura con preannuncio per medicamenti con un principio attivo
+nuovo
 Per le seguenti domande presentate con un preannuncio e un termine
 ridotto del 20 per cento gli emolumenti sono maggiorati del:
 –
@@ -332,9 +803,7 @@ malattie rare (Orphan Drug, MUMS) sono ridotti del:
 2. Espianti standardizzati
 1.
 
-8
-
-6
+9
 
 Per gli espianti standardizzati gli emolumenti per omologazioni,
 per modifiche sostanziali e per le seguenti domande sono ridotti
@@ -343,19 +812,22 @@ del:
 – riconoscimento dello statuto di espianto standardizzato
 importante per malattie rare
 – trasferimento in un’altra categoria di dispensazione
-RS 812.212.21
 
 90 %
 
-Emolumenti dell’Istituto svizzero per gli agenti terapeutici
+RS 812.212.21
+
+11
+
+812.214.5
 
 2.
+
+Sostanze terapeutiche
 
 Per gli espianti standardizzati gli emolumenti per modifiche
 soggette ad autorizzazione e all’obbligo di notifica sono ridotti
 del:
-
-812.214.5
 
 50 %
 
@@ -368,16 +840,16 @@ ridotti del:
 
 4. Preparati di allergeni
 1.
-2.
 
 Per i preparati di allergeni destinati alla diagnostica in vivo gli
 emolumenti sono ridotti del:
 
-90 %
+2.
 
-Per i preparati di allergeni gli emolumenti per modifiche
-soggette ad autorizzazione e all’obbligo di notifica sono ridotti
-del:
+Per i preparati di allergeni gli emolumenti per modifiche soggette
+ad autorizzazione e all’obbligo di notifica sono ridotti del:
+
+90 %
 
 50 %
 
@@ -407,35 +879,36 @@ autorizzazione e all’obbligo di notifica gli emolumenti sono ridotti del:
 
 50 %
 
-7
+8. Applicazione dell’articolo 13 della legge sugli agenti terapeutici
+Gli emolumenti per domande trattate in applicazione dell’art. 13 LATer
+sono ridotti del:
+
+12
+
+50 %
+
+Emolumenti dell’Istituto svizzero per gli agenti terapeutici
+
+812.214.5
+
+9. Domande collettive (all. 7 e 8 dell’O dell’Istituto svizzero per gli
+agenti terapeutici del 9 nov. 200110 concernente i requisiti per
+l’omologazione di medicamenti; OOMed)
+Se viene richiesta la stessa modifica per più medicamenti contemporaneamente e con documentazione identica, l’emolumento per la seconda
+e ogni ulteriore domanda è ridotto dell’:
+
+10
+
+80 %
+
+RS 812.212.22
+
+13
 
 812.214.5
 
 Sostanze terapeutiche
 
-8. Applicazione dell’articolo 13 della legge sugli agenti terapeutici
-Gli emolumenti per domande trattate in applicazione dell’art. 13 LATer
-sono ridotti del:
-
-50 %
-
-9. Domande collettive (all. 7 e 8 dell’O dell’Istituto svizzero per gli agenti
-terapeutici del 9 nov. 20019 concernente i requisiti per l’omologazione di
-medicamenti; OOMed)
-Se viene richiesta la stessa modifica per più medicamenti contemporaneamente e con documentazione identica, l’emolumento per la seconda
-e ogni ulteriore domanda è ridotto dell’:
-
-9
-
-8
-
-RS 812.212.22
-
-80 %
-
-Emolumenti dell’Istituto svizzero per gli agenti terapeutici
-
-812.214.5
 Allegato 3
 (art. 4 cpv. 1)
 
@@ -443,11 +916,6 @@ Emolumenti procedurali per dispositivi medici
 franchi
 
 1.
-2.
-3.
-4.
-
-5.
 
 Designazione di un servizio di valutazione della conformità per
 dispositivi medici
@@ -459,10 +927,12 @@ conformità per dispositivi medici
 
 1 000.–
 
-Ricezione di una notifica di sperimentazione clinica con
-un dispositivo medico
+Ricezione di una notifica di sperimentazione clinica con un
+dispositivo medico
 
 1 000.–
+
+4.
 
 Esame di una domanda per la concessione di un’autorizzazione
 eccezionale per l’immissione in commercio di un dispositivo
@@ -470,17 +940,21 @@ medico non conforme
 
 1 000.–
 
-Rilascio di un certificato di importazione o di esportazione per
-un dispositivo medico
+5.
+
+Rilascio di un certificato di importazione o di esportazione per un
+dispositivo medico
 
 300.–
 
-9
+2.
+3.
+
+14
+
+Emolumenti dell’Istituto svizzero per gli agenti terapeutici
 
 812.214.5
-
-Sostanze terapeutiche
-
 Allegato 4
 (art. 4 cpv. 2)
 
@@ -502,8 +976,6 @@ Livello
 13
 14
 15
-
-10
 
 Prezzo di fabbrica per la consegna di
 un medicamento o di un espianto
@@ -548,486 +1020,16 @@ a partire da 1000
 3.1
 5
 
-Emolumenti dell’Istituto svizzero per gli agenti terapeutici
-
-812.214.5
-Allegato 5
-(art. 4 cpv. 1)
-
-Emolumenti procedurali per medicamenti ed espianti
-standardizzati
-A. Immissione sul mercato
-I. Emolumenti per omologazioni
-franchi
-
-1.
-
-Emolumenti per omologazioni
-
-1.1
-
-Omologazione di medicamenti per uso umano (tranne i
-medicamenti complementari e fitoterapeutici) ed espianti
-standardizzati
-a. principio attivo nuovo
-b. medicamenti biologici simili secondo l’art. 12 cpv. 4
-dell’ordinanza dell’Istituto svizzero per gli agenti terapeutici del 22 giugno 200610 concernente l’omologazione
-semplificata di medicamenti e l’omologazione di medicamenti con procedura di notifica (OOSM)
-c. principio attivo noto con innovazione
-d. principio attivo noto senza innovazione
-
-1.2
-
-10
-
-Omologazione di medicamenti complementari e fitoterapeutici
-ed esame delle documentazioni di base
-a. medicamento complementare e fitoterapeutico con
-indicazione: principio attivo nuovo
-b. medicamento complementare e fitoterapeutico con
-indicazione: principio attivo noto
-c. medicamento omeopatico, antroposofico o asiatico senza
-indicazione
-d. modello di dossier per medicamenti omeopatici o
-antroposofici
-e. dossier di base dell’azienda per medicamenti omeopatici,
-antroposofici o asiatici
-f. medicamento omeopatico o antroposofico senza
-indicazione su presentazione di un dossier in forma ridotta
-
-60 000.–
-
-60 000.–
-24 000.–
-13 000.–
-
-6 000.–
-3 000.–
-1 500.–
-1 000.–
-1 000.–
-500.–
-
-RS 812.212.23
-
-11
-
-812.214.5
-
-Sostanze terapeutiche
-
-franchi
-
-g.
-h.
-1.3
-
-1.4
-
-1.5
-
-notifica per medicamento omeopatico, antroposofico o
-asiatico senza indicazione, ogni 20 notifiche o parti di esse
-documentazione sulla qualità per un medicamento asiatico
-
-Omologazione di medicamenti veterinari
-a. principio attivo nuovo
-b. principio attivo noto
-c. medicamento complementare e fitoterapeutico con
-indicazione
-d. notifica secondo l’articolo 39 OOSM
-e. notifica per un medicamento omeopatico, antroposofico o
-asiatico senza indicazione, ogni 20 notifiche o parti di esse
-
-1 500.–
-500.–
-200.–
-
-500.–
-500.–
-1 000.–
-
-Omologazione temporanea di medicamenti per malattie
-suscettibili di avere esito letale (art. 9 cpv. 4 LATer)
-a. medicamenti per uso umano o espianti standardizzati
-b. medicamenti veterinari
-
-15 000.–
-2 000.–
-
-Emolumenti per modifiche sostanziali (art. 12 OM11)
-
-2.1
-
-Modifiche sostanziali di medicamenti per uso umano (tranne i
-medicamenti complementari e fitoterapeutici) ed espianti
-standardizzati
-a. modifica a un organismo geneticamente modificato in un
-medicamento o di principi attivi fabbricati con procedura o
-tecnologie ricombinanti
-b. modifica del principio attivo
-c. modifica della forma galenica
-d. modifica o aggiunta di un’indicazione
-
-12
-
-8 000.–
-3 000.–
-
-Omologazione di particolari categorie di medicamenti o di
-medicamenti in procedura particolare
-a. preparato di allergeni
-b. preparato di allergeni affine
-c. medicamento importato (art. 14 cpv. 2 LATer)
-d. medicamento per uso umano in co-marketing
-e. medicamento complementare e fitoterapeutico in comarketing
-f. medicamento veterinario in co-marketing
-g. campione
-
-2.
-
-11
-
-200.–
-2 500.–
-
-RS 812.212.21
-
-3 000.–
-1 000.–
-4 000.–
-2 500.–
-
-60 000.–
-21 000.–
-17 000.–
-17 000.–
-
-Emolumenti dell’Istituto svizzero per gli agenti terapeutici
-
-812.214.5
-
-franchi
-
-e.
-f.
-g.
-2.2
-
-modifica o aggiunta della posologia (= grado della
-posologia)
-modifica o aggiunta di una posologia raccomandata
-modifica o aggiunta di una modalità di applicazione
-
-13 000.–
-8 500.–
-8 500.–
-
-Modifiche sostanziali di medicamenti complementari e
-fitoterapeutici con indicazione
-
-3 000.–
-
-2.3
-
-Modifiche sostanziali di medicamenti veterinari
-
-2 000.–
-
-3.
-
-Emolumenti per modifiche soggette ad autorizzazione e
-all’obbligo di notifica
-
-3.1
-
-Modifiche soggette ad autorizzazione con perizia scientifica
-a. modifica dell’informazione sul medicamento, di grande
-portata (modifiche rilevanti per la sicurezza e modifiche di
-oltre 2 rubriche)
-b. modifica dell’informazione sul medicamento, di piccola
-portata (modifiche di 2 rubriche al massimo o modifiche
-soltanto all’informazione destinata ai pazienti)
-c. modifica della qualità, di grande portata
-d. modifica della qualità, di piccola portata
-e. proroga della protezione complementare del primo
-richiedente da 3 a 5 anni
-
-3.2
-
-3.3
-
-Modifiche soggette ad autorizzazione senza perizia scientifica
-a. modifica dei dati e testi apposti su contenitori e confezioni
-(escluso il foglietto illustrativo)
-b. tutte le altre modifiche senza perizia scientifica
-Modifiche soggette all’obbligo di notifica
-
-5 000.–
-1 500.–
-4 000.–
-1 500.–
-4 000.–
-
-500.–
-1 000.–
-500.–
-
-4.
-
-Emolumenti per ulteriori domande
-
-4.1
-
-Richiesta per l’esecuzione di una procedura accelerata di
-omologazione per medicamenti ed espianti standardizzati
-
-5 000.–
-
-4.2
-
-Riconoscimento dello statuto di medicamento o espianto
-standardizzato importante per malattie rare
-a. medicamenti per uso umano ed espianti standardizzati
-b. medicamenti veterinari
-
-3 000.–
-300.–
-
-Trasferimento in un’altra categoria di dispensazione
-a. medicamento per uso umano
-b. medicamenti complementari o fitoterapeutici
-
-8 000.–
-2 000.–
-
-4.3
-
-13
-
-812.214.5
-
-Sostanze terapeutiche
-
-franchi
-
-5.
-
-Emolumenti per proroghe e rinunce
-
-5.1
-
-Proroga dell’omologazione di
-a. medicamenti
-b. medicamenti complementari e fitoterapeutici
-c. notifiche per medicamenti omeopatici, antroposofici o
-asiatici senza indicazione, ogni 20 notifiche o parti di esse
-d. espianti standardizzati
-e. preparati di allergeni
-f. medicamenti veterinari
-
-200.–
-200.–
-200.–
-200.–
-
-Rinuncia all’omologazione
-
-200.–
-
-5.2
-
-500.–
-200.–
-
-II. Emolumenti per liberazioni di lotti
-franchi
-
-1.
-2.
-
-Emolumenti per l’esame delle specifiche sulla qualità
-nell’ambito di una domanda di liberazione di lotti
-Emolumenti per l’esame di un pool di plasma nell’ambito di una
-domanda di liberazione di lotti
-
-2 000.–
-300.–
-
-III. Emolumenti per sperimentazioni cliniche
-franchi
-
-1.
-
-2.
-
-14
-
-Emolumenti per autorizzazioni di sperimentazioni cliniche
-a. di terapia genica somatica o con medicamenti che
-contengono microrganismi geneticamente modificati
-b. di terapia genica somatica con espianti standardizzati che
-contengono microrganismi geneticamente modificati
-c. con medicamenti (notifica)
-d. con espianti standardizzati (notifica)
-Emolumenti per modifiche di sperimentazioni cliniche
-a. di terapia genica somatica o con medicamenti che
-contengono microrganismi geneticamente modificati
-b. di terapia genica somatica con espianti standardizzati che
-contengono microrganismi geneticamente modificati
-c. con espianti standardizzati
-
-5 000.–
-2 000.–
-1 000.–
-1 000.–
-
-1 000.–
-500.–
-200.–
-
-Emolumenti dell’Istituto svizzero per gli agenti terapeutici
-
-812.214.5
-
-IV. Emolumenti per autorizzazioni di esercizio
-franchi
-
-1.
-
-2.
-
-3.
-3.1
-3.2
-
-Emolumenti per il rilascio di autorizzazioni di esercizio per
-a. la fabbricazione di medicamenti o espianti standardizzati
-b. il commercio all’ingrosso di medicamenti o espianti
-standardizzati
-c. l’importazione o l’esportazione di medicamenti o espianti
-standardizzati pronti per l’uso
-d. il commercio di medicamenti o espianti standardizzati
-dalla Svizzera all’estero
-e. il prelievo di sangue per trasfusioni o per la fabbricazione
-di medicamenti di cui all’articolo 34 LATer
-f. l’impiego di sostanze controllate
-g. l’aggiunta di medicamenti veterinari in impianti propri
-all’azienda
-Emolumenti per la modifica di autorizzazioni di esercizio per
-a. la fabbricazione di medicamenti o espianti standardizzati
-b. il commercio all’ingrosso di medicamenti o espianti
-standardizzati
-c. l’importazione o l’esportazione di medicamenti o espianti
-standardizzati pronti per l’uso
-d. il commercio di medicamenti o espianti standardizzati
-dalla Svizzera all’estero
-e. il prelievo di sangue per trasfusioni o per la fabbricazione
-di medicamenti di cui all’articolo 34 LATer
-f. l’impiego di sostanze controllate
-g. l’aggiunta di medicamenti veterinari in impianti propri
-all’azienda
-Emolumenti per l’importazione o l’esportazione
-Importazione di medicamenti, espianti standardizzati, sangue o
-suoi derivati
-Importazione o esportazione di sostanze controllate
-a. importazione o esportazione generale
-b. importazione o esportazione unica
-
-500.–
-500.–
-500.–
-500.–
-500.–
-500.–
-500.–
-
-200.–
-200.–
-200.–
-200.–
-200.–
-200.–
-200.–
-
-100.–
-200.–
-100.–
-
 15
 
 812.214.5
 
 Sostanze terapeutiche
 
-V. Emolumenti per certificati
-franchi
+Allegato 511
 
-1.
-
-Emolumenti per certificati di autorizzazione di esercizio
-
-100.–
-
-2.
-
-Emolumenti per certificati per un prodotto
-
-200.–
-
-3.
-
-Emolumenti per certificati di liberazione di lotti
-
-100.–
-
-4.
-
-Emolumenti per ulteriori attestati
-a. allegati a un certificato
-b. attestati generali
-
-100.–
-100.–
-
-B. Controlli
-I. Emolumenti per ispezioni
-franchi
-
-Emolumenti per ispezioni (all’ora e per ispettore)
-
-200.–
-
-II. Emolumenti per controlli di oneri definiti al momento dell’omologazione
-franchi
-
-1.
-
-Emolumenti per un Periodic Safety Update Report (PSUR)
-
-1 500.–
-
-2.
-
-Emolumenti per onere relativo alla preclinica o clinica
-a. medicamento per uso umano
-b. espianto standardizzato
-c. medicamento veterinario
-
-4 000.–
-1 000.–
-750.–
-
-3.
-
-Emolumenti per Plasma o Vaccine Antigen Master File
-
-3 000.–
-
-4.
-
-Emolumenti per onere relativo alla qualità
+11
 
 16
 
-500.–
+L’all. non é più in vigore (art. 16 cpv. 3).
