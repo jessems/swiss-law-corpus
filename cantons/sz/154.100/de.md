@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "154.100"
 title: "Gesetz über den Finanzausgleich"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/83357/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/83363/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16875"
 format: "pdf-layout"
 ---
@@ -86,13 +86,13 @@ Mit dem horizontalen Finanzausgleich wird die unterschiedliche relative Steuerkr
 
 <sup>3</sup> Die als untere und obere Abschöpfungsgrenzen massgeblichen Prozentsätze sowie die Berechnungsart werden vom Regierungsrat geregelt.
 
-###### § 12 4. Verteilung der Grundstückgewinnsteuer
+###### § 12[^3] 4. Verteilung der Grundstückgewinnsteuer
 
-<sup>1</sup> Die Hälfte des Ertrages der Grundstückgewinnsteuer wird vom Kanton zu einem Drittel den Bezirken und zu zwei Dritteln den Gemeinden abgetreten.
+<sup>1</sup> Ein Viertel des Ertrages der Grundstückgewinnsteuer wird vom Kanton zu einem Drittel den Bezirken und zu zwei Dritteln den Gemeinden abgetreten.
 
-<sup>2</sup> Die getrennten Bezirks- und Gemeindeanteile werden je hälftig nach der Einwohnerzahl und nach der relativen Steuerkraft auf die einzelnen Bezirke und Gemeinden verteilt.
+<sup>2</sup> Die getrennten Bezirks- und Gemeindeanteile werden nach der relativen Steuerkraft auf die einzelnen Bezirke und Gemeinden verteilt.
 
-<sup>3</sup> Der Betrag, der zur Verteilung nach der relativen Steuerkraft zur Verfügung steht, wird zusammen mit dem Steuerkraftausgleich nach §§ 10 und 11 dazu verwendet, um die tiefe relative Steuerkraft einzelner Bezirke und Gemeinden anzuheben.
+<sup>3</sup> Der Anteil der Bezirke und Gemeinden wird zusammen mit dem Steuerkraftausgleich nach §§ 10 und 11 dazu verwendet, um die tiefe relative Steuerkraft einzelner Bezirke und Gemeinden anzuheben.
 
 ###### § 13 5. Verfahren
 
@@ -150,23 +150,23 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 
 - a) Gesetz über Beiträge an Werkstätten und Wohnheime für Behinderte vom
 
-27. März 1980:[^3]
+27. März 1980:[^4]
 
 § 4 wird aufgehoben.
 
-- b) Gesetz über die Sozialhilfe vom 18. Mai 1983:[^4]
+- b) Gesetz über die Sozialhilfe vom 18. Mai 1983:[^5]
 
 § 29 Abs. 3[^3] Der Kantonsbeitrag beträgt 20 %.
 
-- c) Gesetz betreffend die Einführung des Bundesgesetzes über die Familienzulagen für landwirtschaftliche Arbeitnehmer und Bergbauern vom 8. April 1953:[^5]
+- c) Gesetz betreffend die Einführung des Bundesgesetzes über die Familienzulagen für landwirtschaftliche Arbeitnehmer und Bergbauern vom 8. April 1953:[^6]
 
 § 3 Die Beitragsleistung an den Bund für die Familienzulagen trägt der Kanton.
 
-- d) Allgemeine Landwirtschaftsverordnung vom 27. April 1977:[^6]
+- d) Allgemeine Landwirtschaftsverordnung vom 27. April 1977:[^7]
 
 § 14 Abs. 2 wird aufgehoben.
 
-- e) Kantonale Vollzugsverordnung zum Bundesgesetz über die Bekämpfung von Tierseuchen vom 28. November 1991:[^7]
+- e) Kantonale Vollzugsverordnung zum Bundesgesetz über die Bekämpfung von Tierseuchen vom 28. November 1991:[^8]
 
 § 22 Buchstaben b und c (Als zweckgebundene Einnahmen werden in die Spezialfinanzierung eingelegt:)
 
@@ -178,7 +178,7 @@ Buchstaben d-f werden zu Buchstaben c-e.
 
 - f) Verordnung über die Besoldung der Lehrkräfte an den Volksschulen vom
 
-20. November 1968:[^8]
+20. November 1968:[^9]
 
 § 9 Abs. 2 und 3[^2] Die Schulträger erhalten an die Besoldung der Lehrkräfte, die in der Volksschule Unterricht erteilen, einen Beitrag von 20 Prozent.
 
@@ -186,13 +186,13 @@ Abs. 3 wird aufgehoben.
 
 Abs. 4-6 werden zu Abs. 3-5.
 
-- g) Verordnung über Beiträge an Schulanlagen vom 26. November 1986:[^9]
+- g) Verordnung über Beiträge an Schulanlagen vom 26. November 1986:[^10]
 
 § 3 Abs. 2[^2] Gemeinden mit Anspruch auf Strukturzuschläge im Finanzausgleich erhalten einen Zuschlag von 30 Prozent zum ordentlichen Beitrag.
 
 § 13 Abs. 2 Übergangsbestimmung zur Teilrevision 2000[^2] Gemeinden, die vor dem Inkrafttreten des Gesetzes über den Finanzausgleich vom 7. Februar 2001 Leistungen nach §§ 6 oder 7 des Gesetzes über den Finanzausgleich vom 14. Mai 1986[^13] bezogen haben, erhalten einen Zuschlag von 60 Prozent zum ordentlichen Beitrag nach § 3 Abs. 1, wenn sie die neu gebaute Schulanlage vor dem 1. September 2002 bezogen und in Betrieb genommen haben und wenn sie dem zuständigen Departement die Bauabrechnung vor dem 1. August 2003 einreichen.
 
-- h) Verordnung über die Berufsbildung und Berufsberatung vom 19. Mai 1983:[^10]
+- h) Verordnung über die Berufsbildung und Berufsberatung vom 19. Mai 1983:[^11]
 
 § 11 Abs. 2[^2] Je ein Mitglied ist als Arbeitgeber- und Arbeitnehmervertreter aus einem Lehrbetrieb zu wählen.
 
@@ -204,11 +204,13 @@ Abs. 4-6 werden zu Abs. 3-5.
 
 Abs. 2 wird aufgehoben.
 
-- i) Verordnung über Stipendien und Studiendarlehen vom 12. September 1975:[^11]
+- i) Verordnung über Stipendien und Studiendarlehen vom 12. September
+
+1975:[^12]
 
 § 12 Der Kantonsrat bewilligt die Voranschlagskredite, die jährlich für Stipendien sowie Verzinsung und Erlass von Studiendarlehen zur Verfügung stehen.
 
-- k) Verordnung über die Bibliotheken vom 20. Oktober 1983:[^12]
+- k) Verordnung über die Bibliotheken vom 20. Oktober 1983:[^13]
 
 § 5 wird aufgehoben.
 
@@ -218,11 +220,11 @@ Abs. 2 wird aufgehoben.
 
 Abs. 3 wird aufgehoben.
 
-- l) Verordnung über die Schadenwehr vom 27. Januar 1994:[^13]
+- l) Verordnung über die Schadenwehr vom 27. Januar 1994:[^14]
 
 § 31 Abs. 3[^3] Für die Beiträge werden Pauschalsätze festgesetzt. Sie betragen 25 Prozent und können bis auf 50 Prozent erhöht werden, wenn ein Objekt oder eine Beschaffung einem regionalen Nutzen dient.
 
-- m) Steuergesetz vom 9. Februar 2000:[^14]
+- m) Steuergesetz vom 9. Februar 2000:[^15]
 
 § 199 Abs. 1
 
@@ -230,34 +232,36 @@ Abs. 3 wird aufgehoben.
 
 ###### § 21 2. Aufhebung bisherigen Rechts
 
-Mit Inkrafttreten dieses Gesetzes wird das Gesetz über den Finanzausgleich vom 14. Mai 1986[^15] aufgehoben.
+Mit Inkrafttreten dieses Gesetzes wird das Gesetz über den Finanzausgleich vom 14. Mai 1986[^16] aufgehoben.
 
-###### § 22 3. Übergangsbestimmung
+###### § 22[^17] 3. Übergangsbestimmung
 
-Der Regierungsrat prüft und genehmigt nach den Grundsätzen der Sparsamkeit und Wirtschaftlichkeit den Voranschlag und Steuerfuss 2002 von Gemeinden, die für das Rechnungsjahr 2001 eine Zusicherung für Leistungen des Finanzausgleichs eingeholt haben.
+Abweichend von § 13 kann der Regierungsrat in den Rechnungsjahren 2016– 2018 einen Teil des Ertrages aus der Abschöpfung des Steuerkraftüberhanges der Gemeinden nach § 11 für die Finanzierung des Normaufwandausgleichs nach § 14 verwenden.
 
-###### § 23[^16] 4. Referendum, Publikation, Inkrafttreten
+###### § 23[^18] 4. Referendum, Publikation, Inkrafttreten
 
 <sup>1</sup> Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 
 <sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Es tritt nach Annahme durch das Volk am 1. Januar 2002 in Kraft.[^17] Der Regierungsrat wird mit dem Vollzug beauftragt.
+<sup>3</sup> Es tritt nach Annahme durch das Volk am 1. Januar 2002 in Kraft.[^19] Der Regierungsrat wird mit dem Vollzug beauftragt.
 
-[^1]: GS 20-37 mit Änderungen vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
-[^2]: Angenommen in der Volksabstimmung vom 10. Juni 2001 mit 31619 Ja gegen 9651 Nein (Abl 2001 970).
-[^3]: SRSZ 362.400.
-[^4]: SRSZ 380.100.
-[^5]: SRSZ 370.200.
-[^6]: SRSZ 312.110.
-[^7]: SRSZ 312.420.
-[^8]: SRSZ 612.110.
-[^9]: SRSZ 611.310.
-[^10]: SRSZ 622.110.
-[^11]: SRSZ 661.110.
-[^12]: SRSZ 672.110.
-[^13]: SRSZ 530.110.
-[^14]: SRSZ 172.200
-[^15]: GS 17-593.
-[^16]: Überschrift, Abs. 1, 2 und 3 in der Fassung vom 17. Dezember 2013.
-[^17]: Änderungen vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
+[^1]: GS 20-37 mit Änderungen vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97), vom 21. Mai 2014 (Steuergesetz, GS 24-8b) und vom 18. November 2015 (GS 24-56).
+[^2]: Angenommen in der Volksabstimmung vom 10. Juni 2001 mit 31619 Ja gegen 9651 Nein (Abl 2001 970). Die Änderung vom 21. Mai 2014 wurde in der Volksabstimmung vom 28. September 2014 mit 26 921 Ja gegen 18 531 Nein angenommen (Abl 2014 2228).
+[^3]: Fassung vom 21. Mai 2014.
+[^4]: SRSZ 362.400.
+[^5]: SRSZ 380.100.
+[^6]: SRSZ 370.200.
+[^7]: SRSZ 312.110.
+[^8]: SRSZ 312.420.
+[^9]: SRSZ 612.110.
+[^10]: SRSZ 611.310.
+[^11]: SRSZ 622.110.
+[^12]: SRSZ 661.110.
+[^13]: SRSZ 672.110.
+[^14]: SRSZ 530.110.
+[^15]: SRSZ 172.200
+[^16]: GS 17-593.
+[^17]: Fassung vom 18. November 2015.
+[^18]: Überschrift, Abs. 1, 2 und 3 in der Fassung vom 17. Dezember 2013.
+[^19]: Änderungen vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) und vom 21. Mai 2014 am 1. Januar 2015 (Abl 2015 563) in Kraft getreten.
