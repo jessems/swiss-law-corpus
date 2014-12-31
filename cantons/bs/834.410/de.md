@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "834.410"
 title: "Verordnung über die Krankenversicherung im Kanton Basel-Stadt"
 lang: "de"
-version: "2014-07-01"
-source: "https://www.lexfind.ch/tolv/11613/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/11615/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2997"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Krankenversicherung: Verordnung
 834.410
 
 Verordnung über die Krankenversicherung im Kanton BaselStadt (KVO)
-Vom 25. November 2008 (Stand 1. Juli 2014)
+Vom 25. November 2008 (Stand 1. Januar 2015)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf das Gesetz über die Krankenversicherung im Kanton
 Basel-Stadt (GKV) vom 15. November 1989 1), auf § 8 des Spitalgesetzes vom 26. März 1981 2), auf das Gesetz über die Harmonisierung und
@@ -1199,6 +1199,9 @@ in CHF (pro Monat)
 
 Kinder
 
+Junge ErwachErwachsene
+sene
+
 23'125
 
 37'000
@@ -1217,9 +1220,11 @@ Kinder
 
 01
 
-111
+115
 
-306
+322
+
+340
 
 24'375
 
@@ -1239,11 +1244,11 @@ Kinder
 
 02
 
-105
+109
 
-287
+302
 
-306
+319
 
 25'625
 
@@ -1263,11 +1268,11 @@ Kinder
 
 03
 
-98
-
-269
+102
 
 283
+
+295
 
 26'875
 
@@ -1287,11 +1292,11 @@ Kinder
 
 04
 
-92
+95
 
-250
+263
 
-261
+272
 
 28'125
 
@@ -1311,11 +1316,11 @@ Kinder
 
 05
 
-86
+89
 
-232
+244
 
-240
+250
 
 29'375
 
@@ -1335,11 +1340,11 @@ Kinder
 
 06
 
-81
+84
 
-214a
+225a
 
-220
+229
 
 30'625
 
@@ -1359,11 +1364,11 @@ Kinder
 
 07
 
-75
+78
 
-214 a
+225 a
 
-196
+204
 
 31'875
 
@@ -1383,11 +1388,11 @@ Kinder
 
 08
 
-69
+72
 
-214 a
+225 a
 
-175
+182
 
 33'125
 
@@ -1407,11 +1412,11 @@ Kinder
 
 09
 
-64
+66
 
-214 a
+225 a
 
-155
+161
 
 34'375
 
@@ -1431,11 +1436,11 @@ Kinder
 
 10
 
-58
+60
 
-214 a
+225 a
 
-133
+138
 
 35'625
 
@@ -1455,11 +1460,11 @@ Kinder
 
 11
 
-56 a
+58 a
 
-214 a
+225 a
 
-111
+116
 
 36'875
 
@@ -1479,11 +1484,11 @@ Kinder
 
 12
 
-56 a
+58 a
 
-214 a
+225 a
 
-88
+92
 
 38'125
 
@@ -1503,11 +1508,11 @@ Kinder
 
 13
 
-56 a
+58 a
 
-214 a
+225 a
 
-67
+70
 
 39'375
 
@@ -1527,11 +1532,11 @@ Kinder
 
 14
 
-56 a
+58 a
 
-214 a
+225 a
 
-46
+48
 
 40'625
 
@@ -1551,11 +1556,11 @@ Kinder
 
 15
 
-56 a
+58 a
 
-214 a
+225 a
 
-23
+24
 
 41'875
 
@@ -1575,11 +1580,11 @@ Kinder
 
 16
 
-56 a
+58 a
 
-214 a
+225 a
 
-22
+23
 
 43'125
 
@@ -1599,11 +1604,11 @@ Kinder
 
 17
 
-56 a
+58 a
 
-214 a
+225 a
 
-21
+22
 
 44'375
 
@@ -1623,21 +1628,17 @@ Kinder
 
 18
 
-56 a
+58 a
 
-214 a
+225 a
 
-20
-
-Junge Erwachsene
-Erwachsene
-327
+21
 
 PH = Personenhaushalt
-a = Beitragshöhe entspricht der Hälfte von 90% der erwarteten Durchschnittsprämie der jeweiligen
-Personenkategorie gemäss Art. 21 Abs. 1 dieser Verordnung.
+a = Beitragshöhe entspricht der Hälfte von 90% der erwarteten Durchschnittsprämie der
+jeweiligen Personenkategorie gemäss Art. 21 Abs. 1 dieser Verordnung.
 
 1
 
-Tabelle T3 in der Fassung des RRB vom 17. 9. 2013 (wirksam seit 1. 1. 2014).
+Tabelle T3 in der Fassung des RRB vom 30. 9. 2014 (wirksam seit 1. 1. 2015).
 1
