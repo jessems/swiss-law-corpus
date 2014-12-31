@@ -3,1303 +3,836 @@ jurisdiction: "NE"
 number: "941.01"
 title: "Loi sur la police du commerce"
 lang: "fr"
-version: "2014-04-01"
-source: "https://www.lexfind.ch/tolv/62450/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/62455/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11801"
 format: "pdf"
 ---
 
 941.01
-30
-septembre
-1991
+18
+février
+2014
 
 Loi
 sur la police du commerce (LPCom)
 
 Etat au
 er
-1 avril 2014
+1 janvier 2015
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
-sur la proposition du Conseil d'Etat, du 26 août 1987, et d'une commission
-spéciale,
+vu les articles 5, alinéa 1, lettres b, e, f et h, 26 et 33 de la Constitution de la
+République et Canton de Neuchâtel (Cst. NE), du 24 septembre 20001);
+sur la proposition du Conseil d'Etat, du 12 décembre 2012,
 décrète:
 
 CHAPITRE PREMIER
 Dispositions générales
 But
 
-Article premier La présente loi a pour but de régler l'exercice du commerce
-dans le canton de Neuchâtel afin de garantir, par des mesures de police et de
-politique sociale, l'ordre et la tranquillité publics, ainsi que la paix sociale, de
-prévenir ou d'écarter certains dangers, et de protéger le public contre les
-agissements déloyaux en affaires.
+Article premier 1La présente loi a pour but de régler les activités
+commerciales afin de garantir l'ordre, la sécurité et la santé publics.
+2
 
+Elle a également pour but d'assurer l'application dans le canton des
+législations fédérales et concordats intercantonaux soumettant l'exercice
+d'activités à autorisation, pour autant que les lois spéciales n'en disposent pas
+autrement.
+3
+
+Elle a encore pour but d'assurer l'application dans le canton:
+
+a) de la législation fédérale sur la métrologie;
+b) de la législation fédérale sur le contrôle des métaux précieux;
+c) de la législation fédérale sur l'indication des prix;
+d) de la législation fédérale et de la convention intercantonale sur les loteries
+et les paris professionnels.
 Champ
 d'application
 
-Art. 2 1La loi s'applique à toute activité de caractère commercial consistant à
-vendre des marchandises au détail ou à fournir des services, à titre permanent
-ou occasionnel, principal ou accessoire.
+Art. 2 La présente loi s'applique à toutes les activités commerciales
+permanentes ou occasionnelles, fixes ou itinérantes.
 
-Réserves
+Principe
 
-Art. 3 Sont réservées:
-a) les dispositions du droit fédéral, des concordats intercantonaux et du droit
-cantonal qui règlent le commerce de certaines marchandises et l'exercice
-de certaines activités commerciales;
-b) les autres dispositions cantonales dont le champ d'application est en
-connexité avec celui de la présente loi, en particulier les prescriptions sur la
-police sanitaire, la protection de l'environnement, l'aménagement du
-territoire, les constructions, la protection des travailleurs, le dimanche et les
-jours fériés.
+Art. 3 Les dispositions de la présente loi qui concernent l'octroi, le retrait ou la
+procédure d'autorisation sont applicables par analogie aux activités soumises à
+autorisation selon le droit fédéral, pour autant que les lois spéciales n'en
+disposent pas autrement.
 
-Exercice du
-commerce
-a) identification
+Définitions
 
-Art. 4 Quiconque exerce une activité commerciale soumise à la présente loi
-doit être identifiable par une indication apparente de sa raison de commerce, à
-défaut de ses nom et prénom, ou l'indication de l'entreprise pour laquelle il
-travaille.
+Art. 4 Dans la présente loi, on entend par:
+a) "entité": personne physique ou morale;
+b) "personne responsable": personne physique à laquelle une entité confère la
+responsabilité opérationnelle d'une activité soumise à autorisation;
+c) "établissement public": terrain ou construction consacrés à l'hôtellerie, à la
+parahôtellerie, à la restauration, aux danses publiques, aux jeux publics ou
+à l'organisation de manifestations;
+o
 
-b) obligation de
-loyauté
-
-Art. 5 1Toute offre de marchandise ou de prestation de service doit être
-conforme au principe de la loyauté en affaires.
-2
-
-Les marchandises et les prestations de tout genre seront mises en vente ou
-offertes sous une forme qui exclut toute possibilité de tromperie ou d'erreur
-quant à leur nature, leur qualité ou leur quantité, ainsi que tout risque de
-confusion avec des marchandises ou des prestations analogues.
-RLN XVI 559
+FO 2014 N 11
+1)
+RSN 101
 
 1
 
 941.01
-c) publicité
-
-Art. 6 Le principe de l'identification et l'obligation de loyauté s'appliquent à la
-publicité commerciale, sous quelque forme que ce soit.
-
-d) locaux
-
-Art. 7 Les locaux doivent être adaptés à l'activité qui s'y exerce, notamment
-en ce qui concerne les conditions de travail et les besoins de la clientèle, et
-répondre aux prescriptions légales en vigueur.
+d) "manifestation publique": événement ou prestation occasionnelle ouverts au
+public avec restauration, sonorisation, danse publique ou jeu public;
+e) "hôtellerie": logement d'hôtes dans un établissement dédié;
+f) "parahôtellerie": autre type de logement d'hôtes (notamment: camping,
+chambres d'hôtes, agritourisme);
+g) "restauration": remise de denrées alimentaires à consommer sur place;
+h) "danse publique": danse organisée dans un lieu accessible au public;
+i) "jeu public": appareil de divertissement exploité dans un but lucratif, autorisé
+hors des maisons de jeu;
+j) "maison de jeu": entreprise telle que définie par la législation fédérale sur
+les maisons de jeu;
+k) "automates": appareils automatiques offrant au public des marchandises
+sans l'intervention d'un tiers;
+l) "produits du tabac": produits du tabac et produits contenant des succédanés
+de tabac destinés à être fumés, tels que définis par la législation fédérale
+sur le tabac;
+m) "boissons alcooliques", "boisson spiritueuse", "commerce de détail de
+boissons alcooliques" et "débit de boissons alcooliques": boissons ainsi que
+commerce et débit de boissons tels que définis par la législation fédérale
+sur l'alcool;
+n) "tombolas" et "lotos": loteries sans gains en espèces, telles que définies par
+la législation fédérale sur les loteries;
+o) "foires et marchés": rassemblements temporaires d'activités commerciales à
+l'occasion desquelles les articles exposés peuvent faire l'objet d'achats ou
+de prises de commandes au détail.
 
 CHAPITRE 2
-Ouverture des magasins
-Art. 8 à 271)
+Autorités et organes
+Conseil d'Etat
+
+Art. 5 1Le Conseil d'Etat arrête les dispositions d'exécution de la présente loi
+et fixe les émoluments.
+2
+
+Il désigne le service chargé de l'application de la législation en matière de
+police du commerce (ci-après: le service).
+Communes
+
+Art. 6
+
+1
+
+Les communes collaborent à l'application de la présente loi.
+
+2
+
+Elles peuvent prélever des émoluments pour les autorisations qu’elles
+délivrent.
+3
+
+Elles informent le service des infractions à la présente loi qu'elles constatent.
+
+Organes de
+contrôle
+
+Art. 7 1Dans l'exercice de leurs fonctions, les personnes chargées du contrôle
+de l'application de la présente loi ont la qualité d'agents de la police judiciaire.
+2
+
+Elles sont assermentées.
+
+3
+
+Sont organes de contrôle de la présente loi:
+
+a) le service;
+b) la police neuchâteloise;
+2
+
+941.01
+c) les communes;
+d) d'autres services en charge de tâches spéciales, désignés par le Conseil
+d'Etat.
 
 CHAPITRE 3
-Régime de l'autorisation
+Règles générales
+Identification
+
+Art. 8 L'entité qui offre des prestations commerciales doit être identifiable de
+manière visible sur les locaux commerciaux servant à recevoir la clientèle et
+les lieux de vente tels que véhicules, stands ou automates.
+
+Locaux
+
+Art. 9 Les locaux doivent être adaptés à l'activité qui s'y exerce, notamment
+en ce qui concerne la santé, l'hygiène, la sécurité et l'ordre public.
+
+CHAPITRE 4
+Régimes de l'autorisation et de l'annonce
 Activités soumises
 à autorisation
 
-Art. 282) Une autorisation de l'autorité désignée par le Conseil d'Etat est
-nécessaire:
-a) pour exercer professionnellement le commerce et le courtage en matière
-immobilière;
-b) pour exercer une activité relevant du commerce ambulant ou temporaire;
-c) pour exercer professionnellement le commerce d'occasions;
-d) pour exercer professionnellement l'activité de mandataire visant à la
-conclusion d'un mariage ou à l'établissement d'un partenariat, lorsqu'elle
-concerne des personnes venant de l'étranger ou s'y rendant;
-e) pour exploiter une agence privée de détective et d'investigations;
-f) pour exploiter une agence de placement privé de personnel et de location
-de services;
-g) abrogé;
-h) pour exercer le commerce de détail des boissons alcooliques;
-i) pour installer ou exploiter un distributeur ou un appareil automatique dans
-un établissement public, ou un autre lieu accessible au public;
-j) pour exercer toute autre activité commerciale lorsque des dispositions
-spéciales le prévoient;
-k) pour exercer professionnellement une activité de traiteur.
-
-Conditions
-personnelles
-
-Art. 29
+Art. 10
 
 1
 
-L'autorisation ne peut être délivrée qu'à une personne physique.
+Une autorisation du service est nécessaire pour:
 
+a) tenir un établissement public;
+b) tenir une manifestation publique;
+c) exploiter une piscine publique;
+d) exploiter un automate délivrant des produits du tabac;
+e) organiser une loterie, une tombola, un loto ou un jeu semblable;
+f) exercer le commerce de détail ou le débit de boissons alcooliques;
+g) exercer une activité de détective ou d'agent d'investigation privé;
+h) exercer le tatouage, le maquillage permanent et le perçage;
+i) exercer l’octroi de crédits à la consommation et le courtage en crédit;
+j) exercer toute autre activité soumise à autorisation en vertu du droit fédéral
+ou d'un concordat intercantonal, à moins qu'une autre loi ne désigne une
+autre autorité d'exécution.
 2
 
-Elle est personnelle et incessible.
-
-Durée
-
-Art. 30 1L'autorisation est en principe délivrée pour une durée de quatre ans
-commençant au début de la période administrative cantonale.
-
-1)
-2)
-
-2
-
-er
-
-Abrogés par L du 19 février 2013 (RSN 941.011; FO 2013 N° 10) avec effet au 1 avril 2014
-er
-Teneur selon L du 1 février 1993 (FO 1993 N° 12), L du 17 novembre 1999 (FO 1999 N°
-er
-92) et L du 25 juin 2003 (FO 2003 N° 49) avec effet au 1 janvier 2004
-
-941.01
-2
-
-L'autorisation délivrée au cours d'une telle période est valable jusqu'à la fin de
-celle-ci.
+Pour la vente de leur production de vin, les producteurs du canton sont
+dispensés d'autorisation.
 3
 
-Pour les activités relevant du commerce ambulant ou temporaire,
-l'autorisation est délivrée, selon les besoins, pour une durée de trente jours
-consécutifs ou pour un nombre inférieur de jours fixés à l'avance.
-Motifs de refus
+Une autorisation de la commune est nécessaire pour exercer le service de
+taxi.
+Activités soumises
+à obligation
+d'annonce
 
-Art. 31 L'autorisation n'est pas accordée aux personnes:
-a) qui n'ont pas l'exercice des droits civils;
-b) qui ne présentent pas des garanties suffisantes de probité et d'honorabilité;
-c) qui ont été condamnées pour un crime ou un délit intentionnel, tant que le
-jugement n'a pas été radié du casier judiciaire;
-d) qui ont été condamnées à plus de deux reprises, dans les cinq ans
-précédant la demande d'autorisation, pour des infractions en matière de
-police du commerce, de concurrence déloyale, de protection des travailleurs
-et de salubrité ou de sécurité publiques.
+Art. 11 Quiconque exerce l'une des activités suivantes doit s'annoncer au
+service:
+a) commerce professionnel d'occasions;
+b) achat de métaux précieux aux particuliers;
+c) exploitation d'automates délivrant des denrées alimentaires;
+d) exploitation de solarium;
+e) activités esthétiques présentant un risque pour la santé.
 
-Redevance
+Titulaire
 
-Art. 32 1L'autorisation est accordée contre paiement d'un émolument fixé par
-le Conseil d'Etat.
-2
-
-Sont réservées les dispositions spéciales concernant le commerce ambulant
-ou temporaire, le commerce des boissons alcooliques, les distributeurs et les
-appareils automatiques.
-Retrait
-
-Art. 33
+Art. 12
 
 1
 
-L'autorisation est retirée par l'autorité qui l'a accordée:
+Est titulaire de l'autorisation l'entité qui exerce l'activité.
 
-a) lorsque les conditions de son octroi ne sont plus réunies, ou qu'il survient un
-motif de refus;
-b) lorsqu'en dépit d'un avertissement formel, le titulaire manque gravement à
-ses devoirs professionnels, ou ne s'acquitte pas de la redevance à laquelle
-il est tenu.
 2
 
-Le retrait peut porter sur une partie ou sur la totalité de l'autorisation,
-définitivement ou pour un temps déterminé.
+L'entité doit désigner une personne responsable.
 
-CHAPITRE 4
-Prescriptions pour certains commerces
-Section 1: Commerce d'occasions
-Définition
+Obligations de la
+personne
+responsable
 
-Art. 34 Est réputé commerce d'occasions, au sens de la présente loi, toute
-activité consistant à faire principalement ou accessoirement, à titre
-professionnel, le commerce d'objets mobiliers, neufs ou usagés, acquis
-d'autres personnes que celles qui les fabriquent ou les vendent, à intervenir
-comme intermédiaire dans le commerce de tels objets, ou à prendre de tels
-objets en consignation pour les vendre au profit d'un tiers.
+Art. 13 La personne responsable doit:
+a) être présente régulièrement dans l'entreprise dont elle est responsable;
 
 3
 
 941.01
-Obligations du
-Art. 353) 1Le commerçant est tenu de relever l'identité et le domicile de ses
-commerçant
-fournisseurs; il doit en outre s'assurer qu'ils ont le droit de disposer des objets
-a) provenance des
-offerts.
-objets acquis
+b) être aisément atteignable par le service;
+c) désigner un suppléant si l'activité autorisée n'est pas interrompue en son
+absence;
+d) signaler au service une absence de plus d'un mois.
+Autorisation:
+1. procédure
+
+Art. 14 1Le service statue sur les demandes d'autorisation en tenant compte
+des décisions rendues par d'autres autorités en vertu d'une autre loi.
 2
 
-Il ne peut conclure avec un mineur ou une personne sous curatelle de portée
-générale, sans l'autorisation écrite du représentant légal.
+Le service demande le préavis de la commune et des autres services
+concernés:
+a) avant d'autoriser une manifestation publique;
+b) avant de fixer de limites au sens de l'article 18.
 3
 
-S'il se voit offrir un objet de provenance suspecte, il doit en différer
-l'acquisition et informer immédiatement la police neuchâteloise.
-b) conservation
-des marques
-
-Art. 36 Le commerçant est en outre tenu de ne modifier en aucune façon les
-marques de fabrique ou les numéros de fabrication sur les objets acquis.
-
-Section 2: Commerce ambulant ou temporaire
-Définitions
-
-Art. 37 1Relèvent
-autorisation:
-
-du
-
-commerce
-
-ambulant
-
-ou
-
-temporaire
-
-soumis
-
-à
-
-a) l'offre et la vente itinérantes de marchandises que le commerçant transporte
-avec lui et dont il fait la livraison immédiate (colportage);
-b) l'offre et la vente itinérantes de marchandises au moyen de véhicules
-observant un horaire régulier et servant la clientèle à des arrêts fixés à
-l'avance (camions-magasins);
-c) l'offre et la vente de marchandises exposées à titre temporaire dans un
-local ou en plein air et dont le commerçant fait la livraison immédiate
-(déballage);
-d) la recherche et l'achat d'objets mobiliers ainsi que la recherche et la prise
-de commandes de travaux pratiqués de lieu en lieu ou, à titre temporaire,
-dans un endroit déterminé (métiers itinérants);
-e) l'exploitation itinérante ou temporaire d'un cirque, d'une ménagerie, d'un
-carrousel, d'une attraction foraine ou d'une autre curiosité (activités
-foraines);
-f) l'offre de toute autre prestation onéreuse de nature étrangère à l'art ou au
-sport, lorsqu'elle revêt un caractère itinérant ou s'effectue à titre temporaire
-en un lieu déterminé.
-2
-
-Est considérée comme temporaire toute activité dont la durée ininterrompue
-ne dépasse pas trente jours.
-Exceptions
-
-Art. 38
-
-1
-
-Sont exceptés:
-
-a) le colportage et le déballage de marchandises destinées à la revente ou à
-un usage professionnel;
-b) l'offre et la vente de marchandises dans les salles de spectacles et autres
-lieux de réunion publics, dans la mesure où les marchandises mises en
-vente sont destinées à la satisfaction immédiate des besoins du public ou
-ont une relation directe avec la manifestation;
-c) le commerce ambulant ou temporaire des denrées alimentaires, des fleurs
-naturelles, du tabac et des journaux;
-d) le déballage de marchandises devant le magasin du vendeur;
-3)
-
-4
-
-er
-
-Teneur selon L du 20 février 2007 (RSN 561.1) avec effet au 1 septembre 2007 et L du 6
-er
-novembre 2012 (RSN 213.32; FO 2012 N° 46) avec effet au 1 janvier 2013
-
-941.01
-e) la participation à une exposition commerciale, à une foire ou à un marché.
-2
-
-Les dispositions de la législation fédérale sur les voyageurs de commerce,
-ainsi que celles de la législation fédérale et cantonale sur le commerce des
-denrées alimentaires, sont réservées.
-Redevance
-a) perçue par
-l'Etat
-
-Art. 39 1L'autorisation d'exercer une activité relevant du commerce ambulant
-ou temporaire est accordée contre paiement d'une redevance fixée en fonction
-du prix affiché de la marchandise mise en vente ou des services offerts.
-2
-
-Cette redevance est en principe de 10 à 100 francs par jour ou de 150 à 1500
-francs pour trente jours. Elle est toutefois:
-a) de 10 à 250 francs par jour pour les activités foraines;
-b) de 1% du prix affiché de la marchandise mise en vente, lorsque celui-ci
-dépasse 10.000 francs;
-c) de 2% du chiffre d'affaires réalisé pour les camions-magasins.
-3
-
-Le Conseil d'Etat peut prévoir différentes catégories d'autorisations selon la
-nature et la valeur des marchandises mises en vente ou des services offerts.
-b) perçue par la
-commune
-
-Art. 40 1La commune sur le territoire de laquelle s'exerce une activité
-autorisée relevant du commerce ambulant ou temporaire, à l'exception des
-camions-magasins, peut percevoir une redevance ne dépassant pas la moitié
-de celle perçue par l'Etat.
-2
-
-Les conditions de perception de cette redevance sont fixées par la commune.
-
-3
-
-Pour les camions-magasins, le tiers de la redevance perçue par l'Etat est
-réparti entre les communes sur le territoire desquelles le véhicule stationne
-pour la vente, proportionnellement au temps qu'il y passe.
-Validité territoriale
-de l'autorisation
-
-Art. 41 1L'autorisation est valable pour tout le territoire cantonal, sans
-toutefois donner accès aux foires ou aux marchés organisés dans les
-communes.
-2
-
-Celles-ci peuvent en outre assigner un emplacement pour l'exercice des
-activités foraines. Dans cette éventualité, elles sont en droit de percevoir une
-taxe d'utilisation de place en plus de la redevance ordinaire.
-3
-
-Les prescriptions concernant l'utilisation du domaine public sont réservées.
-
-Heures d'activité
-
-Art. 42 1Les activités relevant du commerce ambulant ou temporaire ne
-peuvent être exercées en dehors des heures d'ouverture des magasins.
-2
-
-Les activités foraines sont exceptées.
-
-3
-
-Les communes peuvent en outre accorder des dérogations lors des fêtes
-populaires organisées sur leur territoire.
-Relations avec le
-public
-
-Art. 43 1Le commerce ambulant ou temporaire doit être exercé de manière à
-ne pas importuner le public.
-2
-
-Il n'est permis dans les maisons, terrains clos, établissements publics, salles
-de spectacles et autres lieux de réunions publics qu'avec l'assentiment du
-propriétaire, du tenancier ou de l'exploitant.
-
-5
-
-941.01
-3
-
-Tout acte accompli en violation d'une interdiction affichée à cet effet constitue
-une infraction à la présente loi.
-Activités
-dangereuses pour
-le public
-
-Art. 44 Les activités foraines qui présentent des risques pour le public ne
-sont autorisées que si l'exploitant:
-a) a pris toutes mesures utiles pour prévenir les accidents;
-b) a souscrit une assurance responsabilité civile suffisante.
-
-Marchandises
-exclues de la
-vente
-
-Art. 45 Le Conseil d'Etat arrête la liste des marchandises dont l'offre ou la
-vente peuvent facilement donner lieu à des abus et doivent être exclues sous
-forme de colportage ou de déballage.
-
-Section 3: Foires et marchés
-Principe
-
-Art. 46 L'organisation des foires et des marchés est du ressort de la
-commune.
-
-Réglementation
-
-Art. 47 1La commune fixe le lieu, la date et la durée des foires et des
-marchés organisés sur son territoire.
-2
-
-Elle en définit les conditions d'accès et prescrit au besoin les mesures de
-police nécessaires pour y assurer l'ordre, la tranquillité et la sécurité.
-3
-
-Elle ne peut percevoir d'autre redevance qu'une taxe d'utilisation de place.
-
-Surveillance
-
-Art. 48 La commune pourvoit à la surveillance des foires et des marchés
-organisés sur son territoire.
-
-Autres dispositions Art. 49
-
-1
-
-Les marchandises dont l'offre et la vente peuvent facilement donner
-lieu à des abus, selon la liste arrêtée par le Conseil d'Etat, sont exclues des
-foires et des marchés.
-2
-
-Sont en outre réservées:
-
-a) les dispositions générales concernant l'exercice du commerce, la législation
-sur les liquidations et les opérations analogues et celle sur l'indication des
-prix, ainsi que les mesures prescrites pour la protection du public en matière
-de commerce ambulant ou temporaire;
-b) les dispositions concernant le commerce des denrées alimentaires.
-
-Section 4: Commerce des boissons alcooliques
-Définition
-
-Art. 50 Exerce le commerce des boissons alcooliques, au sens de la
-présente loi, celui qui vend de telles boissons à l'emporter, ou qui prend des
-commandes au détail et en fait la livraison.
-
-Catégories
-d'autorisations
-
-Art. 51
-
-1
-
-L'autorisation est délivrée pour le commerce de détail:
-
-a) des boissons fermentées;
-b) des boissons distillées et autres boissons alcooliques.
-
-6
-
-941.01
-2
-
-Elle n'est pas nécessaire pour les personnes qui exercent le commerce de
-détail des boissons distillées et qui sont au bénéfice d'une autorisation
-fédérale.
-Redevance
-annuelle
-
-Art. 52 1L'autorisation est accordée contre paiement d'une redevance
-annuelle correspondant:
-a) à 1% du chiffre d'affaires réalisé l'année précédente pour les boissons
-fermentées;
-b) à 2% de ce chiffre d'affaires pour les boissons distillées et autres boissons
-alcooliques.
-2
-
-Cette redevance s'élève au minimum à 100 francs par an. Elle est réduite de
-moitié si le titulaire de l'autorisation cesse son activité durant le premier
-semestre, ou si l'autorisation n'est accordée qu'au cours du second.
-3
-
-La redevance est fixée lors de l'octroi de l'autorisation pour la fin de la période
-administrative en cours. Elle est ensuite revue tous les quatre ans, lors du
-renouvellement de l'autorisation. Elle peut être revue en cours de période
-administrative, d'office ou sur requête, si ses bases de calcul se sont modifiées
-de manière importante.
-4
-
-Le tiers de la redevance perçue est versé à la commune sur le territoire de
-laquelle le titulaire de l'autorisation exerce son activité.
-Accords de
-réciprocité
-
-Art. 53 Le Conseil d'Etat peut conclure avec d'autres cantons des accords de
-réciprocité portant réduction ou suppression de la redevance annuelle pour
-l'autorisation délivrée aux personnes qui, au bénéfice d'une autorisation d'un
-autre canton, prennent, sur le territoire neuchâtelois, des commandes au détail
-de boissons alcooliques et en font la livraison.
-
-Obligations du
-vendeur
-
-Art. 54 1Les boissons alcooliques vendues à l'emporter doivent être
-consommées hors des locaux de vente.
-2
-
-Il est interdit au vendeur:
-
-a) d'offrir à déguster des boissons alcooliques, à titre onéreux, dans les locaux
-de vente;
-b) de faciliter la consommation des boissons alcooliques à proximité des
-locaux de vente;
-c) de vendre des boissons alcooliques, directement ou indirectement:
-– aux personnes qui se trouvent en état d'ébriété;
-– aux mineurs de moins de 16 ans ou, s'il s'agit de boissons distillées, aux
-mineurs de moins de 18 ans.
-Régime spécial
-
-Art. 55 Les producteurs de vin du canton peuvent vendre le produit de leur
-propre récolte sans autorisation et sans payer de redevance.
-
-7
-
-941.01
-Section 5: Distributeurs et appareils automatiques
-Définition
-
-Art. 56 Est considéré comme distributeur ou appareil automatique soumis à
-autorisation tout appareil que l'utilisateur fait fonctionner au moyen d'une pièce
-de monnaie, d'un jeton ou d'un autre titre de paiement.
-
-Appareils interdits
-
-Art. 574) Sont interdits les appareils:
-a) de jeux d'adresse offrant la chance de réaliser un gain en argent ou
-d'obtenir tout autre avantage matériel;
-b) distribuant des boissons alcooliques;
-c) distribuant des marchandises dont l'offre et la vente peuvent facilement
-donner lieu à des abus, selon la liste arrêtée par le Conseil d'Etat.
-
-Dispense de
+Le service rend sa décision au plus tard un mois après réception d'une
+demande complète d'autorisation de manifestation publique.
+2. affichage de
 l'autorisation
 
-Art. 58
+Art. 15 Le titulaire doit afficher l'autorisation à la vue du public. Le Conseil
+d'Etat règle les exceptions.
+
+3. limites de
+l'autorisation
+
+Art. 16 Pour des motifs de santé publique, d'hygiène, de sécurité ou d’ordre
+public, l'autorisation peut être limitée:
+a) à un emplacement ou à des installations;
+b) à une durée déterminée;
+c) à un domaine restreint de l’activité;
+d) par des charges ou des conditions.
+
+4. conditions
+d'octroi
+
+Art. 17 1A moins qu'une autre loi n'en dispose différemment, l'autorisation
+pour une activité relevant de la compétence du canton n'est pas accordée à
+qui:
+a) n'a pas l'exercice des droits civils;
+b) fait l'objet d'une condamnation pénale pour des faits incompatibles avec
+l'activité, à moins que cette condamnation ne figure plus sur l'extrait privé du
+casier judiciaire, ou
+c) est frappé d'une d'interdiction d'exercer cette activité.
+2
+
+Pour l'autorisation d'exploiter un établissement public est en outre exigé un
+concept d'autocontrôle au sens de la législation fédérale sur les denrées
+alimentaires.
+3
+
+Le Conseil d'Etat peut fixer des conditions d'octroi supplémentaires:
+
+a) en application d’autres législations;
+b) applicables aux locaux et installations, si l'autorisation leur est liée.
+4
+
+Les conditions d'octroi doivent être remplies par l'entité et la personne
+responsable.
+5
+
+L'autorisation de tenir une manifestation publique peut également être refusée
+si un doute fondé existe qu'elle ne se déroulera pas dans le respect de la
+présente loi.
+5. retrait
+
+Art. 18
 
 1
 
-Peuvent être installés et exploités sans autorisation:
+Le service retire l'autorisation lorsque:
 
-a) les distributeurs de timbres-poste et de billets ou autres titres de transport
-public;
-b) les distributeurs et appareils automatiques exploités dans les locaux de
-vente, pour des marchandises que le commerçant est autorisé à vendre ou
-des prestations de service directement en rapport avec son activité
-principale;
-c) les distributeurs et appareils automatiques mis gratuitement à la disposition
-du public;
-d) les distributeurs et appareils automatiques exploités exclusivement au profit
-d'institutions d'utilité publique.
-2
-
-Le Conseil d'Etat peut au besoin prévoir d'autres cas de dispense.
-
-Redevance
-a) perçue par
-l'Etat
-
-Art. 59 1Pour chaque appareil soumis à autorisation, l'Etat perçoit une
-redevance annuelle de 100 à 1.000 francs.
-2
-
-Cette redevance est fixée en fonction du rendement probable de l'appareil.
-
-3
-
-Elle est réduite de moitié si l'appareil cesse d'être exploité au cours du
-premier semestre ou s'il est installé au cours du second.
+a) la sécurité ou l'ordre publics l'exigent;
 4
 
-Lorsque l'intérêt public le justifie, le Conseil d'Etat peut exonérer de la
-redevance, totalement ou partiellement, certains types ou certaines catégories
-de distributeurs ou d'appareils automatiques.
-b) perçue par la
-commune
-
-Art. 60 1La commune sur le territoire de laquelle un appareil est installé peut
-percevoir une redevance ne dépassant pas la moitié de celle perçue par l'Etat.
-2
-
-Les conditions de perception de cette redevance sont fixées par la commune.
-
-Conditions
-d'exploitation
-
-Art. 61 Le Conseil d'Etat fixe pour le surplus les conditions d'exploitation des
-distributeurs et appareils automatiques.
-
-4)
-
-8
-
-Teneur selon L du 24 octobre 2000 (FO 2000 N° 84)
-
 941.01
-Section 6: Taxis
-Définition
-
-Art. 62 Est considérée comme un taxi toute voiture automobile légère de huit
-places au plus, qui est mise à la disposition du public avec un chauffeur pour le
-transport des personnes et qui n'observe ni itinéraire ni horaire fixes.
-
-Conditions
-d'exploitation
-
-Art. 63 1La commune sur le territoire de laquelle stationne régulièrement un
-taxi en fixe les conditions d'exploitation.
+b) les conditions d'octroi ne sont plus remplies;
+c) le titulaire a enfreint des prescriptions de droit public notamment en matière
+de législations fédérales sur le travail et la sécurité sociale ou des
+obligations fixées en vertu de la présente loi, de façon grave ou répétée
+dans l'exercice de l'activité autorisée.
 2
+
+En fonction de la nature et de la gravité des faits, le retrait peut être:
+
+a) prononcé pour une durée limitée;
+b) prononcé pour une partie seulement de l'activité autorisée;
+c) assorti d'une interdiction temporaire ou définitive à la titulaire, à la personne
+responsable ou à une personne exerçant des responsabilités au sein de
+l'entité titulaire d'exercer la même activité, directement ou par l'entremise
+d'une entité.
+3
+
+Dans les cas de peu de gravité, le service notifie un avertissement.
+
+CHAPITRE 5
+Compétences communales
+Taxis
+
+Art. 19 1Est un taxi toute voiture automobile légère de huit places au plus
+offerte au public avec un chauffeur pour le transport des personnes et qui
+n'observe ni itinéraire, ni horaire fixes.
+2
+
+La commune sur le territoire de laquelle stationne régulièrement un taxi en
+fixe les conditions d'exploitation.
+3
 
 Elle détermine notamment:
 
 a) les conditions personnelles et professionnelles auxquelles doivent répondre
 l'exploitant et les chauffeurs;
-b) la mesure dans laquelle un taxi peut stationner sur le domaine public
-communal et les conditions auxquelles ce stationnement est subordonné;
+b) les conditions de stationnement sur domaine public communal;
 c) la mesure dans laquelle un taxi est tenu de transporter un client.
+4
+
+Elle peut fixer un tarif obligatoire et émettre d'autres prescriptions de police
+portant notamment sur le comportement des chauffeurs et l'équipement des
+véhicules.
+5
+
+Elle pourvoit à l'affichage des tarifs aux lieux de stationnement.
+
+Foires et marchés
+
+Art. 20 1La réglementation des foires et des marchés est du ressort de la
+commune.
+2
+
+Le Conseil d'Etat peut, pour des motifs d'ordre public, restreindre l'offre de
+marchandises ou services dans les foires et marchés.
+
+CHAPITRE 6
+Boissons alcooliques et produits du tabac
+Pratiques
+interdites
+
+Art. 21 1En complément des dispositions fédérales limitant la remise de
+boissons alcooliques, il est interdit:
+a) de remettre des boissons alcooliques aux personnes en état d'ébriété;
+b) de vendre des boissons alcooliques dans un distributeur automatique;
+c) de vendre à l'emporter ou de livrer des boissons spiritueuses après 19h;
+5
+
+941.01
+d) hors des apéritifs de bienvenue et des dégustations, d'offrir des boissons
+alcooliques à forfait ou à des prix ne couvrant pas les coûts;
+e) d'offrir à déguster, à titre onéreux, dans des locaux de vente, des boissons
+alcooliques;
+f) de faciliter la consommation des boissons alcooliques dans ou à proximité
+des locaux de vente;
+g) d'augmenter la vente de boissons alcooliques par des jeux ou des
+concours;
+h) de consommer dans les locaux de vente des boissons alcooliques vendues
+à l'emporter.
+2
+
+Lors d'extensions générales des horaires d'ouverture, la vente de spiritueux
+dans les commerces est autorisée jusqu'à l'heure de fermeture.
+Redevance:
+1. principe
+
+Art. 222) 1Dans le but de couvrir une partie des frais liés à l'alcoolisme et aux
+autres dépendances, le commerce de détail de boissons alcooliques est
+soumis à une redevance annuelle correspondant:
+a) à 3% du chiffre d'affaires réalisé par la vente de boissons spiritueuses, mais
+au minimum 500 francs;
+b) à 2% du chiffre d'affaires réalisé par la vente des autres boissons
+alcooliques, mais au minimum 200 francs.
+2
+
+Le débit de boissons alcooliques est soumis à une redevance annuelle de 600
+francs.
 3
 
-Elle peut fixer un tarif obligatoire, émettre d'autres prescriptions de police
-portant notamment sur le comportement des chauffeurs et l'équipement des
-véhicules, percevoir des émoluments pour les autorisations qu'elle délivre et
-les décisions qu'elle prend.
+Le Conseil d'Etat peut réduire les minima et la redevance fixe si le commerce
+n'est qu'occasionnel.
+2. exemption
 
-Section 7: Opérations de crédit
-Etablissement de
-prêts sur gages
-a) principe
+Art. 23 Pour la vente de leur production de vin, les producteurs du canton
+sont exemptés de redevance.
 
-Art. 64 L'octroi, à titre professionnel, de prêts sur gages, au sens des articles
-907 et suivants du code civil suisse, ne peut être confié qu'à un établissement
-public cantonal doté de la personnalité morale.
+3. taxation
 
-b) organisation
+Art. 24 1L'assujetti est tenu de déclarer au service le chiffre d'affaires soumis
+à redevance.
+2
 
-Art. 65 1Le Conseil d'Etat décide de l'opportunité d'instituer un tel
+Si le chiffre d'affaires soumis à redevance ne peut être déterminé de manière
+certaine, le service procède à une estimation.
+Interdiction de
+vente de tabac
+
+Art. 25 La vente de produits du tabac aux mineurs est interdite.
+
+CHAPITRE 7
+Loteries, paris professionnels et jeux d'adresse
+Loteries:
+1. principe
+
+Art. 26 Sont autorisés les loteries et paris professionnels conformes au droit
+fédéral y compris les tombolas et lotos.
+
+2. conventions
+intercantonales
+
+Art. 27 1Le Conseil d'Etat est habilité à conclure avec d'autres cantons des
+conventions ayant notamment pour but:
+a) de coordonner la politique des cantons en matière d'autorisation de grandes
+loteries;
+2)
+
+6
+
+er
+
+Teneur selon L du 2 décembre 2014 (FO 2014 N° 51) avec effet au 1 janvier 2015
+
+941.01
+b) de définir comme grandes loteries celles dont la valeur d'émission dépasse
+100.000 francs;
+c) d'organiser une péréquation des bénéfices d'exploitation des grandes
+loteries entre les cantons signataires;
+d) d'exiger des grandes loteries qu'elles participent au financement d'un
+programme intercantonal de prévention et de traitement du jeu
+pathologique;
+e) de prévoir que les autorisations de grandes loteries seront accordées à une
+seule entité, à qui les cantons signataires auront confié la mission exclusive
+de les exploiter, moyennant l'obligation de remettre l'entier des bénéfices
+d'exploitation à des organes, indépendants d'elle et dûment habilités par les
+cantons signataires à les répartir entre les institutions d'utilité publique et de
+bienfaisance actives dans les territoires d'autorisation.
+2
+
+Il est également habilité à modifier et à dénoncer de telles conventions.
+
+3
+
+L'approbation du Grand Conseil est réservée.
+
+3. répartition
+
+Art. 28 1La répartition entre les institutions d'utilité publique et de
+bienfaisance de la part des bénéfices d'exploitation des grandes loteries
+attribuée au canton est assurée par une ou plusieurs commissions de
+répartition.
+2
+
+Les commissions sont composées de membres représentant les secteurs
+privé et public des domaines concernés et sont dotées de la personnalité
+juridique.
+3
+
+Le Conseil d'Etat, sur proposition du département compétent, nomme les
+membres des commissions et arrête, si nécessaire, leurs modalités de
+fonctionnement.
+4. représentation
+cantonale
+
+Art. 29 Le Conseil d'Etat désigne la représentation cantonale au sein des
+organes des grandes loteries.
+
+Jeux
+
+Art. 30 1Les appareils à sous servant aux jeux d’adresse, au sens de la Loi
+fédérale sur les jeux de hasard et les maisons de jeux, du 18 décembre 19983),
+et permettant des gains d’argent ou en nature, ne sont autorisés qu'à l'intérieur
+des maisons de jeu.
+2
+
+Les appareils dont le gain consiste uniquement en partie gratuite ne sont pas
+soumis à cette restriction.
+
+CHAPITRE 8
+Autres activités
+Commerce
+itinérant
+
+Art. 31 1Le commerce itinérant ne peut être exercé que durant les heures
+d'ouverture des magasins ou lors de manifestations sur le domaine public.
+2
+
+Le commerce itinérant est soumis aux dispositions concernant l'utilisation du
+domaine public.
+3
+
+Les propriétaires et locataires de bien-fonds peuvent y interdire l'exercice du
+commerce itinérant.
+3)
+
+RS 935.52
+
+7
+
+941.01
+Collectes
+
+Art. 32 Le Conseil d'Etat peut conférer à des organismes privés le droit
+d'attester de l'utilité publique des collectes.
+
+Prêt sur gages:
+1. compétence
+
+Art. 33 L'octroi, à titre professionnel, de prêts sur gages, au sens des articles
+907 et suivants du Code civil suisse, ne peut être confié qu'à un établissement
+public cantonal doté de la personnalité juridique.
+
+2. établissement
+
+Art. 34 1Le Conseil d'Etat décide de l'opportunité d'instituer un tel
 établissement.
 2
 
-Il en règle l'organisation, définit le statut du personnel et nomme la personne
-qui en assume la direction et la responsabilité.
+Il en règle l'organisation, définit le statut du personnel et nomme la direction.
+
 3
 
 Il fixe les conditions des prêts.
 
-c) responsabilité
+3. responsabilité
+de l'Etat
 
-Art. 66 L'Etat répond subsidiairement des engagements que l'établissement
+Art. 35 L'Etat répond subsidiairement des engagements que l'établissement
 ne pourrait honorer.
-Art. 67 à 705)
 
-Section 8: Liquidations et opérations analogues
-Art. 71 à 776)
+Détectives
 
-Section 9: Délégation de compétence au Conseil d'Etat
+Art. 36 Tout détective ou agent d'investigation privé qui reçoit pour mandat de
+rechercher les auteurs d’un crime ou d’un délit poursuivi d’office est tenu d’en
+aviser immédiatement le Ministère public.
+
+Commerce
+d'occasions et de
+métaux précieux
+
+Art. 37 1Quiconque se voit offrir un objet de provenance suspecte doit en
+différer l'acquisition et informer immédiatement la police.
+2
+
+Le Conseil d'Etat précise les informations qui doivent être recueillies lors de
+transactions importantes.
+
+CHAPITRE 9
+Mise en œuvre de législations fédérales
+Activités soumises
+à autorisation
+
+Art. 38 A moins qu'une loi spéciale n'en attribue la compétence à une autre
+autorité, le service est organe d'exécution des tâches dévolues aux cantons
+par les législations fédérales soumettant des activités commerciales à
+autorisation.
+
+Métrologie
+
+Art. 39 1Le service assume les tâches d'office de vérification, au sens de la
+législation fédérale sur la métrologie.
+2
+
+Le canton constitue un arrondissement unique de vérification.
+
 Substances
 explosibles
 
-Art. 78 1Le Conseil d'Etat prend les mesures d'application de la législation
-fédérale sur les substances explosibles.
+Art. 40 La police neuchâteloise est l'autorité compétente pour autoriser le
+commerce de matières explosibles ou d'engins pyrotechniques à des fins
+professionnelles.
 
-5)
-6)
+Armes et
+munitions
 
-er
+Art. 41 La police neuchâteloise est l'autorité compétente pour autoriser le
+commerce d'armes et de munitions.
 
-Abrogés par L du 25 juin 2003 (FO 2003 N° 49) avec effet au 1 janvier 2004
-Abrogés par L du 5 février 1996 (FO 1996 N° 13)
+Métaux précieux
+
+Art. 42 Le Conseil d'Etat peut créer des bureaux de contrôle des métaux
+précieux et des ouvrages en métaux précieux ou autoriser la création de tels
+bureaux.
+
+8
+
+941.01
+Indication des prix
+
+Art. 43
+
+1
+
+Le service pourvoit au contrôle de l'indication des prix.
+
+2
+
+Il peut mandater des tiers pour l'exercice de tâches de surveillance en matière
+d'indication des prix.
+3
+
+Les tiers mandatés n'ont pas qualité d'agent de la police judiciaire.
+
+CHAPITRE 10
+Exécution
+Collaboration entre Art. 44 Le service, les communes, la police et les autorités chargées de la
+organes
+police sanitaire et de la surveillance du travail collaborent et échangent les
+
+informations nécessaires à l'exécution de la présente loi.
+2
+
+Le service peut requérir l'intervention de la police pour:
+
+a) mettre en œuvre une décision exécutoire;
+b) faire cesser une activité exercée sans l'autorisation requise.
+Inspection et
+prélèvement
+d’échantillons
+
+Art. 45 1Dans l’accomplissement de leur tâche, les agents du service ont
+accès, pendant les heures d’exploitation usuelles, aux biens-fonds,
+exploitations, locaux et véhicules.
+2
+
+Ils peuvent:
+
+a) procéder au contrôle de l’identité des personnes qui y travaillent;
+b) requérir la production de pièces;
+c) prélever des échantillons.
+3
+
+Les dispositions du Code de procédure pénale suisse4) sont réservées.
+
+Mesures
+
+Art. 46 1En complément aux autres mesures prévues par la législation
+fédérale ou cantonale ou par la présente loi et ses dispositions d'exécution, les
+organes de contrôle prennent les mesures nécessaires à faire cesser un état
+de fait contraire au droit.
+2
+
+Ils peuvent notamment exiger:
+
+a) la mise en conformité de locaux ou d'installations;
+b) la fermeture de locaux ou l'enlèvement d'installations.
+3
+
+Le service ou la police peut procéder au séquestre d'objets et de valeurs
+conformément au Code de procédure pénale suisse.
+Mesures
+d'urgence
+
+Art. 47 Lorsqu'elle constate l'exercice d'une activité sans l'autorisation
+requise ou une infraction grave à la présente loi, la police peut procéder
+d'office à la fermeture des locaux ou à l'enlèvement d'installations et apposer
+les scellés; le service notifie une décision écrite dans les cinq jours.
+
+Responsabilité du
+titulaire
+d'autorisation
+
+Art. 48 1Le titulaire de l’autorisation et la personne responsable sont tenus de
+seconder gratuitement les organes de contrôle dans l’accomplissement de
+leurs tâches et de fournir les renseignements nécessaires.
+2
+
+Le titulaire répond administrativement des actes commis par les membres de
+son personnel ou par ses auxiliaires.
+
+4)
+
+RS 312.0
 
 9
 
 941.01
-2
-
-Il arrête les dispositions nécessaires dans les domaines qui sont restés du
-ressort cantonal et peut déléguer une partie de ses attributions aux
-communes.
-Métaux précieux
-
-Art. 79 Le Conseil d'Etat peut créer des bureaux de contrôle des métaux
-précieux et des ouvrages en métaux précieux, ou autoriser la création de tels
-bureaux.
-
-Métrologie
-
-Art. 80 1Le Conseil d'Etat pourvoit à l'application de la législation fédérale sur
-la métrologie.
-2
-
-Il crée en particulier un office cantonal de vérification en métrologie dont il
-définit les tâches et l'organisation.
-
-Section 10: Activité de traiteur
-Définition
-
-Art. 80a7) 1Exerce une activité de traiteur, au sens de la présente loi, celui
-qui, sans être titulaire de l'une des patentes prévues par la loi sur les
-établissements publics, du 1er février 1993, organise des repas en faveur de
-tiers, au domicile de ces derniers ou dans d'autres locaux, en leur fournissant
-des prestations équivalentes à celles d'un restaurateur, consistant notamment
-en la préparation, la livraison et le service de mets et de boissons.
-2
-
-L'autorisation d'exercer l'activité de traiteur indique si et dans quelle mesure
-elle confère le droit de vendre des boissons alcooliques.
-Exigences
-professionnelles
-
-Art. 80b8) Celui qui veut exercer une activité de traiteur doit être titulaire d'un
-certificat de formation professionnelle en relation avec les branches de
-l'hôtellerie, de la restauration ou du secteur alimentation, tel que CFC de
-cuisinier, boucher, boulanger, etc., ou de tout autre titre reconnu équivalent par
-le Conseil d'Etat.
-
-Redevance
-
-Art. 80c9) 1L'autorisation d'exercer une activité de traiteur est soumise à une
-redevance annuelle calculée par l'autorité compétente sur la base du chiffre
-d'affaires réalisé l'année précédente.
-2
-
-D'un montant minimum de 400 francs, elle est perçue au taux de 0,7% jusqu'à
-un montant maximum de 5000 francs, puis de 0,35% au-delà.
-3
-
-Les taux et le montant maximum prévus à l'alinéa précédent sont réduits de
-moitié si l'autorisation ne donne pas le droit de fournir ou de servir des
-boissons alcooliques.
-4
-
-Les montants minimums et maximums prévus au deuxième alinéa sont
-indexés à l'indice suisse des prix à la consommation établi par le Département
-fédéral de l'économie publique. Ils seront réadaptés par le Conseil d'Etat, le 1er
-janvier de chaque année, sur la base de cet indice au 30 novembre précédent,
-à condition que l'adaptation soit égale ou supérieure à 5% depuis le moment
-où les montants minimums et maximums ont été fixés pour la dernière fois.
-Les montants obtenus sont arrondis à la dizaine de francs supérieure pour le
-minimum et à la centaine de francs supérieure pour le maximum.
-
-7)
-8)
-9)
-
-10
-
-er
-
-Introduit par L du 1 février 1993 (FO 1993 N° 12)
-er
-Introduit par L du 1 février 1993 (FO 1993 N° 12)
-er
-Introduit par L du 1 février 1993 (FO 1993 N° 12)
-
-941.01
-CHAPITRE 5
-Exécution
-Compétence du
-Conseil d'Etat
-
-Art. 81
-loi.
-
-1
-
-Le Conseil d'Etat arrête les dispositions d'exécution de la présente
-
-2
-
-Il désigne les autorités compétentes, fixe le montant des émoluments dus
-dans les cas non prévus par la loi et définit la procédure à suivre pour l'octroi
-des autorisations.
-3
-
-Il désigne le département chargé de veiller à l'application de la présente loi et
-de ses dispositions d'exécution.
-Collaboration
-
-Art. 82 1Les autorités cantonales et communales chargées de la police du
-commerce collaborent entre elles et se concertent pour assurer une application
-cohérente de la présente loi.
-2
-
-Elles se communiquent les décisions qu'elles rendent dans ce domaine, se
-transmettent leurs informations et se donnent connaissance des infractions
-qu'elles constatent.
-Mesures
-administratives
-a) visite des lieux
-
-Art. 83 Dans la mesure nécessaire à l'exécution de la présente loi, les
-représentants de l'autorité compétente ont accès aux locaux affectés à
-l'exercice du commerce et à leurs dépendances, pendant leurs heures
-d'ouverture, et sont autorisés:
-a) à inspecter les locaux, ainsi que les objets, registres, livres comptables et
-pièces justificatives qui s'y trouvent;
-b) à prélever des échantillons;
-c) à saisir et à emporter le matériel pouvant servir de pièce à conviction.
-
-b) autres mesures
-
-Art. 8410) 1Indépendamment des autres mesures prévues par la législation
-fédérale ou cantonale, ou par la présente loi et ses dispositions d'exécution,
-l'autorité compétente prend toute mesure propre à faire cesser un état de fait
-contraire au droit.
-2
-
-Elle peut notamment ordonner la fermeture de locaux ou l'enlèvement
-d'installation.
-Séquestre
-
-Art. 8511) 1Les agents de la police judiciaire peuvent séquestrer des objets ou
-des valeurs patrimoniales, conformément aux articles 263 et suivants du code
-de procédure pénale suisse (CPP), du 5 octobre 200712).
-2
-
-Abrogé
-
-Obligations du
-commerçant
-
-Art. 86 1Le commerçant est tenu de renseigner l'autorité compétente sur son
-activité et de lui fournir au besoin les documents et pièces justificatives
-nécessaires.
-2
-
-Il répond administrativement des actes commis par les membres de son
-personnel ou par ses auxiliaires.
-10)
-
-er
-
-Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-er
-Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-12)
-RS 312.0
-11)
-
-11
-
-941.01
-Responsabilité du
-propriétaire du
-commerce
-
-Art. 87 Le propriétaire du commerce est solidairement responsable du
-paiement des redevances, émoluments et autres droits dus en vertu de la
-présente loi par le titulaire de l'autorisation ou l'exploitant du commerce.
-
 Droits éludés
 
-Art. 88 Les redevances, émoluments et autres droits éludés pour une activité
-soumise à la présente loi sont perçus après coup, sans préjudice de toute
-autre sanction administrative ou pénale.
-
-Procédure et voies Art. 8913) 1La procédure et les voies de droit sont régies par la loi sur la
-de droit
-procédure et la juridiction administratives (LPJA), du 27 juin 197914).
+Art. 49 1Les redevances, émoluments et autres droits éludés pour une
+activité soumise à la présente loi sont perçus après coup, sans préjudice de
+toute autre sanction administrative ou pénale.
 2
 
-Les décisions prises en application de la présente loi et de ses dispositions
-d'exécution peuvent faire l'objet d'un recours au département.
-3
+Il est perçu sur les montants dus un intérêt égal à celui fixé par le Conseil
+d'Etat pour les dettes fiscales.
 
-Les décisions du département peuvent faire l'objet d'un recours au Tribunal
-cantonal.
+CHAPITRE 11
+Voie de droit
+Recours
 
-CHAPITRE 6
+Art. 50 Les décisions rendues par le service en application des législations
+fédérales et cantonales peuvent faire l'objet d'un recours au département puis
+au Tribunal cantonal, conformément à loi sur la procédure et la juridiction
+administratives (LPJA), du 27 juin 19795).
+
+CHAPITRE 12
 Dispositions pénales
 Contraventions
 
-Art. 9015)
-
-1
-
-Celui qui, intentionnellement ou par négligence:
-
-a) aura remis à un tiers, pour qu'il en fasse usage, une autorisation établie à
-son nom personnel;
-b) aura utilisé une autorisation établie au nom d'un tiers;
-c) aura, plus généralement, contrevenu à la présente loi ou à ses dispositions
-d'exécution;
-sera passible de l'amende jusqu'à 40.000 francs.
+Art. 51 1A moins qu'elles ne soient réprimées par la législation fédérale ou
+par d'autres textes de droit cantonal, les infractions à la présente loi et à ses
+dispositions d'exécution sont punies de l'amende d'un montant maximum de
+40.000 francs.
 2
 
 La tentative et la complicité sont punissables.
 
-3
+Ordonnances
+pénales
 
-Abrogé
-
-4
-
-Abrogé
-
-Infraction commise Art. 91
-dans la gestion
-morale,
-d'une entreprise
-
-1
-
-Lorsqu'une infraction est commise dans la gestion d'une personne
-d'une société commerciale ou d'une entreprise individuelle, les
-dispositions pénales s'appliquent à la personne physique qui a ou aurait dû
-agir pour elle.
+Art. 52 1Lorsque les conditions sont réunies au sens du Code de procédure
+pénale suisse, le service poursuit et sanctionne les contraventions à la
+présente loi par voie d'ordonnance pénale.
 2
 
-La personne morale, la société ou le propriétaire de l'entreprise sont
-solidairement responsables de l'amende et des frais, à moins qu'ils ne
-prouvent avoir pris toutes mesures utiles pour assurer une gestion conforme
-aux prescriptions légales et réglementaires en vigueur.
+L'opposition à l'ordonnance pénale doit être adressée au service, qui la
+transmet au Ministère public avec le dossier de la cause.
 3
 
-Le jugement pénal fixe l'étendue de cette responsabilité.
-
-Responsabilité
-solidaire
-
-Art. 92 Dans la même mesure, le titulaire de l'autorisation ou l'exploitant du
-commerce répondent solidairement de l'amende et des frais auxquels ont été
-condamnés les membres de leur personnel ou leurs auxiliaires.
-
-13)
-
-er
-
-Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-RSN 152.130
-15)
-Teneur selon L du 31 octobre 2006 (FO 2006 N° 85) et L du 2 novembre 2010 (FO 2010 N°
-er
-45) avec effet au 1 janvier 2011
-14)
-
-12
-
-941.01
-Art. 9316)
+Dans les cas de peu de gravité, le service peut renoncer à la poursuite
+pénale.
 Communication
-des décisions
 
-Art. 94 1Toute décision prise par une autorité pénale du canton en vertu de la
+Art. 53 Toute décision prise par une autorité pénale du canton en vertu de la
 présente loi ou de ses dispositions d'exécution doit être communiquée:
-– au département compétent, lorsqu'elle concerne l'application du droit
-cantonal;
-– au Conseil communal intéressé, lorsqu'elle concerne l'application du droit
+a) au département, lorsqu'elle concerne l'application du droit cantonal;
+b) au Conseil communal intéressé, lorsqu'elle concerne l'application du droit
 communal.
-2
 
-Si l'administration cantonale ou le Conseil communal en font la demande, le
-dossier doit leur être soumis.
-
-CHAPITRE 7
+CHAPITRE 13
 Dispositions transitoires et finales
-Dispositions
-transitoires
-a) autorisations
+Autorisations
 délivrées
 
-Art. 95 1Les autorisations délivrées avant l'entrée en vigueur de la présente
-loi restent valables pour autant que leurs titulaires satisfassent aux nouvelles
-exigences.
+Art. 54 1Les autorisations délivrées avant l'entrée en vigueur de la présente
+loi restent valables pour autant qu'elles respectent les exigences de la
+présente loi.
 2
 
-S'ils n'y satisfont pas, ils ont une année pour s'adapter.
+Si tel n'est pas le cas, le service invite le titulaire à déposer une nouvelle
+demande dans un délai de trois mois. S’il ne s’exécute pas, l’autorisation est
+caduque.
+5)
 
-b) activités
-nouvellement
-réglementées
+10
 
-Art. 96 1Les personnes qui exercent une activité commerciale nouvellement
-soumise à autorisation doivent, si elles entendent la poursuivre, adresser à
-l'autorité compétente, dans les trois mois, une demande d'autorisation.
-2
-
-En tant que besoin, elles pourront bénéficier d'un délai pour s'adapter aux
-nouvelles exigences et conditions légales.
-c) dispositions
-d'application
-
-Art. 97 Pour autant qu'ils n'entrent pas en conflit avec la présente loi, les
-arrêtés et règlements édictés par le Conseil d'Etat dans le domaine de la police
-du commerce demeurent en vigueur jusqu'à leur remplacement par de
-nouvelles dispositions.
-Art. 98 à 10017)
-
-Abrogation du droit Art. 101
-antérieur
-
-Sont abrogés dès l'entrée en vigueur de la présente loi:
-
-a) la loi sur les prêteurs sur gage et les fripiers, du 15 février 188318);
-b) le décret concernant un article additionnel à la loi sur les prêteurs sur gage
-et les fripiers, du 2 novembre 189219);
-c) l'article 103 de la loi concernant l'introduction du code civil suisse, du 22
-mars 191020);
-d) l'article 26 de la loi pour l'exécution de la loi fédérale sur la poursuite pour
-dettes et la faillite, du 22 mars 191021);
-16)
-
-er
-
-Abrogé par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-er
-Abrogés par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-18)
-RLN I 58
-19)
-RLN I 66
-20)
-RSN 211.1
-21)
-RLN I 196; actuellement L du 12 novembre 1996 (RSN 261.1)
-17)
-
-13
+RSN 152.130
 
 941.01
-e) la loi sur l'exercice des professions ambulantes, du 13 avril 193722);
-f) l'article 62 du code pénal neuchâtelois, du 20 novembre 194023);
-g) les articles premier, alinéa 1, chiffres 3 et 4, 2, chiffre 2, 3, 4, alinéa 1,
-chiffre 4, 46, 69 à 73 de la loi sur les établissements publics, les cercles, les
-débits de boissons alcooliques et autres établissements analogues, du 2
-juillet 196224);
-h) le décret concernant les distributeurs et les appareils automatiques, du 17
-juin 196325);
-i) la loi sur la fermeture des magasins durant la semaine, du 1er octobre
-196826);
-j) la loi concernant la création d'un office de vérification en métrologie, du 19
-octobre 198227);
-k) la loi d'introduction de la loi fédérale sur les substances explosibles, du 15
-octobre 198428);
-l) la loi d'introduction de la loi fédérale contre la concurrence déloyale (LCD),
-du 4 octobre 198829).
-Référendum
-
-Art. 102 La présente loi est soumise au référendum facultatif.
-
-Promulgation
-
-Art. 103 1Le Conseil d'Etat pourvoit, s'il y a lieu, à la promulgation et à
-l'exécution de la présente loi.
-2
-
-Il fixe la date de son entrée en vigueur.
-
-Loi promulguée par le Conseil d'Etat le 11 novembre 1992,
-avec effet au 1er décembre 1992 pour les articles 8 à 27 et 101, lettre i;
-au 1er juillet 1993 pour le reste de la loi, soit les articles 1 à 7, 28 à 100, lettres
-a à h et j à l, 102, et 103.
-
-22)
-
-RLN I 667
-RSN 312.0
-24)
-er
-RLN III 146; actuellement L du 1 février 1993 (RSN 933.10)
-25)
-RLN III 313
-26)
-RLN IV 95
-27)
-RLN IX 106
-28)
-RLN X 434
-29)
-RLN XIV 26
-23)
-
-14
-
-941.01
-TABLE DES MATIERES
-
-Loi sur la police du commerce
-CHAPITRE PREMIER
-Dispositions générales
-But .................................................................................................
-Champ d'application .......................................................................
-Réserves ........................................................................................
-Exercice du commerce ...................................................................
-a) identification ..............................................................................
-b) obligation de loyauté ..................................................................
-c) publicité .....................................................................................
-d) locaux ........................................................................................
-CHAPITRE 2
-Ouverture des magasins
-Abrogés .........................................................................................
-CHAPITRE 3
-Régime de l'autorisation
-Activités soumises à autorisation ...................................................
-Conditions personnelles .................................................................
-Durée .............................................................................................
-Motifs de refus ...............................................................................
-Redevance .....................................................................................
-Retrait ............................................................................................
-CHAPITRE 4
-Prescriptions pour certains commerces
-Section 1: Commerce d'occasions
-Définition ........................................................................................
-Obligations du commerçant ............................................................
-a) provenance des objets acquis ...................................................
-b) conservation des marques .........................................................
-Section 2: Commerce ambulant ou temporaire
-Définitions ......................................................................................
-Exceptions .....................................................................................
-Redevance .....................................................................................
-a) perçue par l'Etat ........................................................................
-b) perçue par la commune .............................................................
-Validité territoriale de l'autorisation .................................................
-Heures d'activité .............................................................................
-Relations avec le public .................................................................
-Activités dangereuses pour le public ..............................................
-Marchandises exclues de la vente .................................................
-Section 3: Foires et marchés
-Principe ..........................................................................................
-Réglementation ..............................................................................
-Surveillance ...................................................................................
-Autres dispositions .........................................................................
-Section 4: Commerce des boissons alcooliques
-Définition ........................................................................................
-Catégories d'autorisations ..............................................................
-
-Article
-1
-2
 3
-4
-4
-5
-6
-7
 
-8 à 27
+Les patentes d'établissements publics délivrées selon l'ancien droit sont
+converties d'office en autorisation de tenir un établissement public valables
+jusqu'au 31 décembre 2017; elles peuvent comprendre des dérogations à la
+présente loi et à la législation sur les établissements publics; l'entité qui
+exploite l'établissement est titulaire et le détenteur de la patente selon l'ancien
+droit est désigné comme personne responsable.
+Activités
+nouvellement
+soumises à
+autorisation
 
-28
-29
-30
-31
-32
-33
+Art. 55 Les personnes qui exercent une activité nouvellement soumise à
+autorisation doivent déposer leur demande dans les trois mois qui suivent
+l’entrée en vigueur de la présente loi.
 
-34
-35
-35
-36
-37
-38
-39
-39
-40
-41
-42
-43
-44
-45
-46
-47
-48
-49
-50
-51
-15
+Abrogation
 
-941.01
-Redevance annuelle ......................................................................
-Accords de réciprocité ....................................................................
-Obligations du vendeur ..................................................................
-Régime spécial ..............................................................................
-Section 5: Distributeurs et appareils automatiques
-Définition ........................................................................................
-Appareils interdits ..........................................................................
-Dispense de l'autorisation ..............................................................
-Redevance .....................................................................................
-a) perçue par l'Etat ........................................................................
-b) perçue par la commune .............................................................
-Conditions d'exploitation ................................................................
-Section 6: Taxis
-Définition ........................................................................................
-Conditions d'exploitation ................................................................
-Section 7: Opérations de crédit
-Etablissement de prêts sur gages ..................................................
-a) principe ......................................................................................
-b) organisation ...............................................................................
-c) responsabilité ............................................................................
-Abrogés .........................................................................................
-Section 8: Liquidations et opérations analogues
-Abrogés .........................................................................................
-Section 9: Délégation de compétence au Conseil d'Etat
-Substances explosibles ..................................................................
-Métaux précieux .............................................................................
-Métrologie ......................................................................................
-Section 10: Activité de traiteur
-Définition ........................................................................................
-Exigences professionnelles ............................................................
-Redevance .....................................................................................
-CHAPITRE 5
-Exécution
-Compétence du Conseil d'Etat .......................................................
-Collaboration ..................................................................................
-Mesures administratives ................................................................
-a) visite des lieux ...........................................................................
-b) autres mesures ..........................................................................
-c) séquestre ..................................................................................
-Obligations du commerçant ............................................................
-Responsabilité du propriétaire du commerce .................................
-Droits éludés ..................................................................................
-Procédure et voies de droit ............................................................
-CHAPITRE 6
-Dispositions pénales
-Contraventions ...............................................................................
-Infraction commise dans la gestion d'une entreprise ......................
-Responsabilité solidaire .................................................................
-Abrogé ...........................................................................................
-Communication des décisions ........................................................
+Art. 56 Sont abrogées:
+a) la loi sur la police du commerce, du 30 septembre 19916);
+b) la loi sur les collectes, du 30 septembre 19917),
+c) la loi concernant l'exécution de la loi fédérale, du 8 juin 1923, sur les loteries
+et les paris professionnels (LE-LFLot), du 19 mai 19248),
+d) la loi concernant la profession de maître coiffeur, du 18 novembre 19429),
+e) l'article 50, alinéa 5, de la loi de la loi de santé (LS), du 6 février 199510).
 
-16
+Référendum,
+exécution,
+publication
 
-52
-53
-54
-55
-56
-57
-58
-59
-59
-60
-61
-62
-63
-64
-64
-65
-66
-67 à 70
-71 à 77
-78
-79
-80
-80a
-80b
-80c
+Art. 57
 
-81
-82
-83
-83
-84
-85
-86
-87
-88
-89
+1
 
-90
-91
-92
-93
-94
+La présente loi est soumise au référendum facultatif.
 
-941.01
-CHAPITRE 7
-Dispositions transitoires et finales
-Dispositions transitoires .................................................................
-a) autorisations délivrées ...............................................................
-b) activités nouvellement réglementées .........................................
-c) dispositions d'application ...........................................................
-Abrogés .........................................................................................
-Abrogation du droit antérieur ..........................................................
-Référendum ...................................................................................
-Promulgation ..................................................................................
+2
 
-95
-95
-96
-97
-98 à 100
-101
-102
-103
+Le Conseil d'Etat pourvoit, s'il y a lieu, à sa promulgation et à son exécution. Il
+fixe la date de son entrée en vigueur.
 
-17
+Loi promulguée par le Conseil d'Etat le 1er décembre 2014.
+L'entrée en vigueur est fixée avec effet au 1er janvier 2015.
+
+6)
+
+RLN XVI 559
+RLN XVI 582
+8)
+RLN I 451
+9)
+RLN I 782
+10)
+FO 1995 N° 14
+7)
+
+11
