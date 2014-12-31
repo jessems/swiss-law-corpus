@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "428.511"
 title: "Verordnung über die Einrichtungen für Menschen mit besonderen Betreuungsbedürfnissen"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/1850/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/1854/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/702"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Einrichtungen für Menschen mit besonderen
 Betreuungsbedürfnissen (Betreuungsverordnung)
-Vom 8. November 2006 (Stand 1. Januar 2014)
+Vom 8. November 2006 (Stand 1. Januar 2015)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 2 Abs. 2, 3 Abs. 3, 8 Abs. 3, 10 Abs. 2, 11 Abs. 1, 13, 17 Abs. 2,
@@ -49,7 +49,6 @@ AGS 2006 S. 193
 1.1. Einrichtungen für Kinder, Jugendliche und junge Erwachsene
 § 1
 Ambulatorien für besondere Förder- und Stützmassnahmen
-1
 Als Ambulatorien für besondere Förder- und Stützmassnahmen gemäss Schulgesetzgebung gelten
 a)
 heilpädagogische Früherziehungsdienste,
@@ -64,6 +63,8 @@ Durchführungsstellen von Sozialberatung für Eltern mit behinderten Säuglingen
 2
 Die behinderungsspezifischen Voraussetzungen für die Aufnahme in ein Ambulatorium sind in der Verordnung über die integrative Schulung von Kindern und Jugendlichen mit Behinderungen, die Sonderschulung sowie die besonderen Förderund Stützmassnahmen (Verordnung Sonderschulung) vom 8. November 2006 1)
 geregelt.
+1
+
 § 2
 Sonderschulen
 Stationäre Sonderschulen und Tagessonderschulen einschliesslich Sonderkindergärten sind Einrichtungen, die vier und mehr Kindern und Jugendlichen
@@ -154,7 +155,6 @@ Heimpflege gemäss § 55e EG ZGB.
 2.1. Einrichtungen mit Betriebsbewilligung
 § 11
 Bewilligungsvoraussetzungen
-1
 Die fachkundige Leitung im Sinne von § 5 Abs. 1 lit. a des Betreuungsgesetzes gilt
 als sichergestellt, wenn die für die Leitung der Einrichtung vorgesehenen Personen
 dazu fachlich qualifiziert sind sowie nach Persönlichkeit und Gesundheit als geeignet erscheinen. Die Bewilligungserteilung an eine natürliche Person setzt voraus,
@@ -165,12 +165,14 @@ angemessene, dem jeweiligen Zweck entsprechende Leistungserbringung gewährleist
 3
 Raumangebot, Raumanordnung, Ausstattung, Sicherheitseinrichtungen und die
 Umgebung der Einrichtung haben den besonderen Bedürfnissen der aufzunehmenden Menschen zu entsprechen.
+1
 
 2.2. Einrichtungen mit Anerkennung
 § 12
 Betriebsführung
-1
 Die Betriebsführung erfolgt nach betriebswirtschaftlichen Grundsätzen unter Beizug anerkannter Methoden.
+1
+
 4
 
 428.511
@@ -284,7 +286,6 @@ Bericht der Revisionsstelle.
 …*
 
 1)
-
 2)
 
 6
@@ -306,7 +307,6 @@ Sämtliche Einrichtungen führen eine Kostenrechnung nach den Vorgaben des Depar
 2.3. Gemeinsame Bestimmungen
 § 21
 Gesuche, Angaben und Unterlagen
-1
 Betriebsbewilligungs- und Anerkennungsgesuche sind dem Departement Bildung,
 Kultur und Sport schriftlich einzureichen und müssen folgende Angaben und Unterlagen enthalten:
 a)
@@ -334,6 +334,7 @@ Das Departement kann von der Trägerschaft und der Leitung zusätzliche Unterlag
 3
 Bei Gesuchen, die diesen Anforderungen nicht genügen, ist eine angemessene
 Nachfrist zur Verbesserung anzusetzen unter Androhung des Nichteintretens.
+1
 
 7
 
@@ -443,17 +444,16 @@ die Berichterstattung an das Departement Bildung, Kultur und Sport.
 428.511
 § 32
 Aufnahme
-1
 Die kantonalen Einrichtungen stehen in erster Linie der Kantonsbevölkerung zur
 Verfügung. Ausserhalb des Kantons wohnhafte Personen können aufgenommen
 werden, soweit die Belegung dies zulässt und eine Kostenübernahmegarantie des
 Wohnsitzkantons vorliegt.
+1
 
 4. Planung und Steuerung
 4.1. Leistungsvereinbarungen
 § 33
 Grundsatz und Form der Leistungsabgeltung
-1
 Die Leistungsabgeltung bezieht sich auf diejenigen Leistungen, welche in der Leistungsvereinbarung zwischen dem Kanton und der anerkannten Einrichtung festgehalten sind.
 2
 Die Leistungsabgeltung erfolgt in der Regel mit folgenden Pauschalen
@@ -473,6 +473,8 @@ Im Rahmenvertrag können von Absatz 2 abweichende Leistungsabgeltungen vereinbar
 als sachgerecht erscheint.
 4
 Als Grundlage für die Festsetzung der Pauschalen gemäss Absatz 2 kann das Departement Bildung, Kultur und Sport Faktoren entsprechend dem Betreuungsaufwand festlegen. *
+1
+
 § 34 * Berechnung der Leistungsabgeltung
 Die Leistungsabgeltung berechnet sich aus den für die Leistungserbringung erforderlichen Personal- und Sachkosten abzüglich der anrechenbaren Erträge sowie der
 Betriebsbeiträge des Bundes.
@@ -592,8 +594,8 @@ Rücklagenfonds *
 1
 Die Einrichtungen sind verpflichtet, Überschüsse und Fehlbeträge einem Rücklagenfonds zuzuweisen. Dieser ist in der Bilanz als zweckgebundenes Kapital auszuweisen. *
 2
-Der Rücklagenfonds darf einen Saldo von höchstens 30 % der für die Leistungsabgeltung gesamthaft berücksichtigten Kosten nicht überschreiten. Ein darüber hinaus
-gehender Betrag ist dem Departement Bildung, Kultur und Sport zu erstatten.
+Der Rücklagenfonds darf den Saldo von höchstens 20 % der für die Leistungsabgeltung gesamthaft berücksichtigten Kosten nicht überschreiten. Ein darüber hinaus
+gehender Betrag ist dem Departement Bildung, Kultur und Sport zu erstatten. *
 3
 Der Rücklagenfonds dient dem Ausgleich von Schwankungen im Betriebsergebnis. *
 4
@@ -682,31 +684,30 @@ werden.
 § 45
 Bauabrechnung
 1
-Die Bauabrechung ist spätestens 12 Monate nach Bauvollendung dem Departement
-Bildung, Kultur und Sport einzureichen. Nicht anrechenbare Kosten sowie Mehroder Minderkosten infolge Teuerung oder Änderungen des Projekts während der
-Bauausführung sind gesondert auszuweisen.
+Die Bauabrechnung ist spätestens 12 Monate nach Bauvollendung dem Departement Bildung, Kultur und Sport einzureichen. Nicht anrechenbare Kosten sowie
+Mehr- oder Minderkosten infolge Teuerung oder Änderungen des Projekts während
+der Bauausführung sind gesondert auszuweisen.
 § 46
 Bauvorhaben mit Investoren
-1
 Bei Bauvorhaben, welche die Trägerschaft mit einem Investor oder einer Investorin realisiert, muss das Raumprogramm vom Departement Bildung, Kultur und Sport
 nach Massgabe seines Richtraumprogramms genehmigt werden. Gleichzeitig mit
 der Genehmigung des Raumprogramms werden die maximal anrechenbaren Mietkosten festgelegt.
+
+1
 
 4.3. Weitere Bestimmungen
 § 47 *
 § 48 *
 
-5. Finanzierung und Kostenverteilung
-5.1. Bewilligungsvoraussetzungen für Leistungen ausserkantonaler
-Einrichtungen
-
 15
 
 428.511
 
+5. Finanzierung und Kostenverteilung
+5.1. Bewilligungsvoraussetzungen für Leistungen ausserkantonaler
+Einrichtungen
 § 49
 Sonderschulen, stationäre Kinder- und Jugendeinrichtungen
-1
 Leistungen ausserkantonaler Sonderschulen und stationärer Kinder- und Jugendeinrichtungen werden bewilligt, wenn *
 a) * ein begründetes Gesuch der zuständigen Zuweisungs- oder Unterbringungsbehörde mit einem Fachbericht des Schulpsychologischen Dienstes beziehungsweise mit einem Sozialbericht der Gemeinde vorliegt,
 b)
@@ -721,6 +722,8 @@ Leistungen werden nicht bewilligt, wenn das Preis-/Leistungsverhältnis im Vergl
 unterstellte Einrichtung mit einem wesentlich besseren Preis-/Leistungsverhältnis
 zur Verfügung steht, welche den Bedürfnissen der betreffenden Person ebenfalls in
 angemessener Weise entspricht und bezüglich Standort zumutbar ist. *
+1
+
 § 49a * Kosten für Schülertransporte
 1
 Das Departement Bildung, Kultur und Sport entscheidet über die notwendigen
@@ -728,8 +731,8 @@ Transportkosten für den Besuch ausserkantonaler Sonderschulen.
 2
 Notwendige Transportkosten meint die kostengünstigste Variante für Fahrten der
 Schülerinnen und Schüler mit öffentlichen Verkehrsmitteln vom Wohnort zur Schule und umgekehrt an Schultagen beziehungsweise am Anfang und am Ende der
-Schulwoche bei stationärer Sonderschulung. Ist der Transport mit öffentlichen Verkehrsmitteln oder mit dem Sammeltransport der Schule im Einzelfall nicht zumutbar, werden für die Verwendung eines privaten Transportmittels pro Kilometer 45
-Rappen (Personenwagen) beziehungsweise 18 Rappen (Motorrad) oder die Auslagen für Taxifahrten vergütet.
+Schulwoche bei stationärer Sonderschulung. Ist der Transport mit öffentlichen Verkehrsmitteln oder mit dem Sammeltransport der Schule im Einzelfall nicht zumutbar, werden für die Verwendung eines privaten Transportmittels pro Kilometer
+45 Rappen (Personenwagen) beziehungsweise 18 Rappen (Motorrad) oder die Auslagen für Taxifahrten vergütet.
 3
 Sofern der Schülertransport nicht durch die ausserkantonale Sonderschule durchgeführt wird und diese dem Departement die Transportkosten nicht direkt in Rechnung
 stellt, hat die gesetzliche Vertretung des Kinds oder Jugendlichen ein Gesuch um
@@ -738,10 +741,8 @@ stellt, hat die gesetzliche Vertretung des Kinds oder Jugendlichen ein Gesuch um
 16
 
 428.511
-
 § 50
 Einrichtungen für erwachsene Menschen mit Behinderungen
-1
 Leistungen ausserkantonaler Einrichtungen für erwachsene Menschen mit Behinderungen werden bewilligt, wenn *
 a) * ein begründetes Gesuch der Person mit Behinderung beziehungsweise ihrer
 gesetzlichen Vertretung und bei fürsorgerischer Unterbringung ein Antrag der
@@ -756,6 +757,8 @@ Leistungen werden nicht bewilligt, wenn das Preis-/Leistungsverhältnis im Vergl
 unterstellte Einrichtung mit einem wesentlich besseren Preis-/Leistungsverhältnis
 zur Verfügung steht, welche den Bedürfnissen der betreffenden Person ebenfalls in
 angemessener Weise entspricht und bezüglich Standort zumutbar ist. *
+1
+
 § 51
 Frauenhäuser
 1
@@ -808,19 +811,18 @@ aufhalten, hat die Gemeinde pro Übernachtung einen Beitrag von Fr. 20.– zu le
 Gilt bei einer Person in einer stationären Einrichtung ihr Aufenthaltsort als zivilrechtlicher Wohnsitz, ist die Standortgemeinde der Einrichtung von der Beitragspflicht gemäss den Absätzen 1 und 4bis befreit. *
 § 54
 Beiträge der Eltern
+1
 Die Elternbeiträge betragen für Tagessonderschulen Fr. 10.– pro Kind und Mittag,
-für stationäre Sonderschulen und für stationäre Kinder- und Jugendeinrichtungen Fr.
-25.– pro Kind und Übernachtung.
+für stationäre Sonderschulen und für stationäre Kinder- und Jugendeinrichtungen
+Fr. 25.– pro Kind und Übernachtung.
 2
 …*
-1
-
 § 55
 Beiträge bei Tagesaufenthalt in stationären Jugendeinrichtungen
 1
 Für Jugendliche und junge Erwachsene in sozialen Problemsituationen, die sich zur
-Absolvierung einer beruflichen Grundbildung tagsüber in einer stationären Jugendeinrichtung aufhalten, leisten die Wohnsitzgemeinden eine Pauschale von Fr. 600.–
-pro Person und Monat und die Eltern einen Beitrag von Fr. 10.– pro Mittag.
+Absolvierung einer beruflichen Grundbildung tagsüber in einer stationären Jugendeinrichtung aufhalten, leisten die Wohnsitzgemeinden eine Pauschale von Fr. 620.–
+pro Person und Monat und die Eltern einen Beitrag von Fr. 10.– pro Mittag. *
 
 18
 
@@ -865,7 +867,6 @@ Abgeltung der Dienstleistungen der SVA
 Die Abgeltung der von der SVA erbrachten Dienstleistungen durch den Kanton
 erfolgt mittels Leistungsvertrag zwischen der SVA und dem Departement Bildung,
 Kultur und Sport.
-
 1)
 
 SR 831.301
@@ -874,7 +875,6 @@ SR 831.301
 
 428.511
 § 59 * Beiträge der erwachsenen Menschen in familiären oder sozialen Notlagen
-1
 Für erwachsene Menschen in familiären oder sozialen Notlagen reduziert sich der
 Beitrag pro Aufenthaltstag gemäss § 30 Abs. 2 des Betreuungsgesetzes um Fr. 20.–,
 wenn die Person an diesem Tag in der Einrichtung nicht übernachtet.
@@ -882,11 +882,11 @@ wenn die Person an diesem Tag in der Einrichtung nicht übernachtet.
 Erwachsene Menschen in familiären oder sozialen Notlagen, die sich in einer stationären Einrichtung für erwachsene Menschen mit Behinderungen aufhalten und von
 der IV rückwirkend eine Rente ausgerichtet erhalten, müssen der Einrichtung nachträglich individuelle Beiträge gemäss § 29 Abs. 2 des Betreuungsgesetzes in Verbindung mit § 56 leisten. Dabei werden die in dieser Zeitspanne geleisteten Beiträge
 gemäss § 30 des Betreuungsgesetzes angerechnet.
+1
 
 6. Weitere Bestimmungen
 § 60
 Verwendung des Vermögens beim Wegfall der Anerkennung
-1
 Das Vermögen, welches die Trägerschaft einer Einrichtung dem Kanton beim
 Wegfall der Anerkennung zu erstatten hat, umfasst bei Auflösung der Trägerschaft
 den Verkaufs- und Liquidationserlös und in den übrigen Fällen den tatsächlichen
@@ -901,11 +901,13 @@ Die Erstattungspflicht gilt unabhängig davon, aus welchem Grund die Anerkennung
 3
 Der Kanton verwendet das ihm erstattete Vermögen zur Reduktion der von Kanton
 und Gemeinden zu tragenden Restkosten gemäss § 24 des Betreuungsgesetzes.
+1
+
 § 61
 Beiträge an Organisationen
 1
 Folgende Dienstleistungen von gemeinnützigen Organisationen können vom Kanton mit Beiträgen unterstützt werden: *
-a) * kantonsweite Entlastung und Sozialberatung für Menschen mit Behinderungen mit zivilrechtlichem Wohnsitz im Kanton Aargau,
+a) * kantonsweite Entlastung, Erwachsenenbildung und Sozialberatung für Menschen mit Behinderungen mit zivilrechtlichem Wohnsitz im Kanton Aargau,
 b) * das Betreiben einer Ombudsstelle für Menschen mit Behinderungen in Einrichtungen im Kanton Aargau.
 
 7. Schluss- und Übergangsbestimmungen
@@ -920,6 +922,13 @@ b) * das Betreiben einer Ombudsstelle für Menschen mit Behinderungen in Einrich
 20
 
 428.511
+§ 63a * Rücklagenfonds
+Die Senkung des Rücklagenfonds von 30 % auf 20 % hat bei Einrichtungen, die im
+Betriebsergebnis des Jahres 2014 über einen Rücklagenfonds von über 20 % der für
+die Leistungsabgeltung berücksichtigten Kosten verfügen, ab 2015 in Jahrestranchen
+bis spätestens am 31. Dezember 2017 zu erfolgen.
+1
+
 § 64
 Publikation und Inkrafttreten
 1
@@ -1303,6 +1312,10 @@ Beschluss
 07.11.2012
 30.10.2013
 30.10.2013
+22.10.2014
+22.10.2014
+17.12.2014
+17.12.2014
 
 Inkrafttreten
 01.01.2011
@@ -1346,6 +1359,10 @@ Inkrafttreten
 01.01.2013
 01.01.2014
 01.01.2014
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
 
 Element
 § 62
@@ -1389,6 +1406,10 @@ Ingress
 § 54 Abs. 2
 § 28
 § 29
+§ 55 Abs. 1
+§ 61 Abs. 1, lit. a)
+§ 39 Abs. 2
+§ 63a
 
 Änderung
 aufgehoben
@@ -1432,6 +1453,10 @@ geändert
 aufgehoben
 aufgehoben
 aufgehoben
+geändert
+geändert
+geändert
+eingefügt
 
 AGS Fundstelle
 AGS 2010/5-18
@@ -1475,6 +1500,10 @@ AGS 2012/7-30
 AGS 2012/7-30
 AGS 2013/7-19
 AGS 2013/7-19
+AGS 2014/6-8
+AGS 2014/6-8
+AGS 2014/6-22
+AGS 2014/6-22
 
 23
 
@@ -1526,6 +1555,7 @@ Ingress
 § 38 Abs. 3
 § 39
 § 39 Abs. 1
+§ 39 Abs. 2
 § 39 Abs. 3
 § 39 Abs. 3
 § 39 Abs. 4
@@ -1543,7 +1573,6 @@ Ingress
 § 41 Abs. 3
 § 42 Abs. 1
 § 42 Abs. 2
-§ 42 Abs. 3
 
 24
 
@@ -1592,6 +1621,7 @@ Beschluss
 07.11.2007
 07.11.2012
 07.11.2012
+17.12.2014
 07.11.2007
 07.11.2012
 07.11.2012
@@ -1609,7 +1639,6 @@ Beschluss
 07.11.2012
 07.11.2012
 07.11.2012
-07.11.2007
 
 Inkrafttreten
 01.01.2013
@@ -1656,6 +1685,7 @@ Inkrafttreten
 01.01.2008
 01.01.2013
 01.01.2013
+01.01.2015
 01.01.2008
 01.01.2013
 01.01.2013
@@ -1673,7 +1703,6 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
-01.01.2008
 
 Änderung
 geändert
@@ -1724,6 +1753,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 aufgehoben
 geändert
@@ -1737,7 +1767,6 @@ aufgehoben
 eingefügt
 geändert
 geändert
-eingefügt
 
 AGS Fundstelle
 AGS 2012/6-7
@@ -1784,6 +1813,7 @@ AGS 2007 S. 519
 AGS 2007 S. 519
 AGS 2012/7-30
 AGS 2012/7-30
+AGS 2014/6-22
 AGS 2007 S. 519
 AGS 2012/7-30
 AGS 2012/7-30
@@ -1801,10 +1831,10 @@ AGS 2012/7-30
 AGS 2012/7-30
 AGS 2012/7-30
 AGS 2012/7-30
-AGS 2007 S. 519
 
 428.511
 Element
+§ 42 Abs. 3
 § 42 Abs. 3
 § 43
 § 43 Abs. 1
@@ -1832,6 +1862,7 @@ Element
 § 53 Abs. 5
 § 54 Abs. 2
 § 54 Abs. 2
+§ 55 Abs. 1
 § 56
 § 56 Abs. 1
 § 56 Abs. 1, lit. a)
@@ -1843,11 +1874,14 @@ Element
 § 59
 § 61 Abs. 1
 § 61 Abs. 1, lit. a)
+§ 61 Abs. 1, lit. a)
 § 61 Abs. 1, lit. b)
 § 62
 § 63
+§ 63a
 
 Beschluss
+07.11.2007
 07.11.2012
 07.11.2007
 07.11.2012
@@ -1875,6 +1909,7 @@ Beschluss
 07.11.2007
 15.09.2010
 07.11.2012
+22.10.2014
 15.09.2010
 15.09.2010
 15.09.2010
@@ -1886,43 +1921,43 @@ Beschluss
 07.11.2007
 15.09.2010
 15.09.2010
+22.10.2014
 15.09.2010
 15.09.2010
 15.09.2010
+17.12.2014
 
 Inkrafttreten
-01.01.2013
-01.01.2008
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2008
-01.01.2008
-01.01.2013
-01.01.2008
-01.01.2011
-01.01.2013
-01.01.2008
-01.01.2013
-01.01.2008
-01.01.2008
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2011
 01.01.2008
 01.01.2013
 01.01.2008
 01.01.2013
+01.01.2013
+01.01.2013
 01.01.2008
+01.01.2008
+01.01.2013
 01.01.2008
 01.01.2011
 01.01.2013
-01.01.2011
-01.01.2011
-01.01.2011
+01.01.2008
+01.01.2013
+01.01.2008
+01.01.2008
+01.01.2013
+01.01.2013
+01.01.2013
 01.01.2011
 01.01.2008
+01.01.2013
+01.01.2008
+01.01.2013
+01.01.2008
+01.01.2008
+01.01.2011
+01.01.2013
+01.01.2015
+01.01.2011
 01.01.2011
 01.01.2011
 01.01.2011
@@ -1930,10 +1965,17 @@ Inkrafttreten
 01.01.2011
 01.01.2011
 01.01.2011
+01.01.2008
 01.01.2011
 01.01.2011
+01.01.2015
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2015
 
 Änderung
+eingefügt
 geändert
 totalrevidiert
 geändert
@@ -1961,6 +2003,7 @@ eingefügt
 geändert
 geändert
 aufgehoben
+geändert
 Titel geändert
 geändert
 eingefügt
@@ -1972,11 +2015,14 @@ geändert
 totalrevidiert
 geändert
 eingefügt
+geändert
 eingefügt
 aufgehoben
 aufgehoben
+eingefügt
 
 AGS Fundstelle
+AGS 2007 S. 519
 AGS 2012/7-30
 AGS 2007 S. 519
 AGS 2012/7-30
@@ -2004,6 +2050,7 @@ AGS 2007 S. 519
 AGS 2007 S. 519
 AGS 2010/5-18
 AGS 2012/7-30
+AGS 2014/6-8
 AGS 2010/5-18
 AGS 2010/5-18
 AGS 2010/5-18
@@ -2015,8 +2062,10 @@ AGS 2010/5-18
 AGS 2007 S. 519
 AGS 2010/5-18
 AGS 2010/5-18
+AGS 2014/6-8
 AGS 2010/5-18
 AGS 2010/5-18
 AGS 2010/5-18
+AGS 2014/6-22
 
 25
