@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "II A/3/3"
 title: "Verordnung über die Organisation des Regierungsrates und der Verwaltung"
 lang: "de"
-version: "2014-09-01"
-source: "https://www.lexfind.ch/tolv/37804/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/37805/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7458"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ II A/3/3
 Verordnung über die Organisation des Regierungsrates
 und der Verwaltung
 (Regierungs- und Verwaltungsorganisationsverordnung; RVOV)
-Vom 21. März 2006 (Stand 1. September 2014)
+Vom 21. März 2006 (Stand 1. Januar 2015)
 
 Der Regierungsrat,
 gestützt auf Artikel 99 Buchstabe b der Kantonsverfassung1) sowie Artikel 30 Absatz 2 des Gesetzes vom 2. Mai 2004 über die Organisation des
@@ -736,8 +736,7 @@ c.
 Regionalpolitik,
 d.
 Europafragen,
-e.
-Landwirtschaft einschliesslich Pflanzenschutz,
+e. * Landwirtschaft einschliesslich Pflanzenschutz und Weinbau,
 f. * ……
 g.
 wirtschaftliche Landesversorgung,
@@ -1023,9 +1022,9 @@ Abteilung Arbeitsvermittlung (RAV)
 Abteilung Landwirtschaft
 Kommission für Strukturverbesserungen und Betriebshilfe
 (administrativ zugewiesen)
-3.2. Kommission für Einsprachen im Pachtwesen (administrativ zugewiesen)
-3.3. Liegenschaftenschätzungskommission
-3.4. Kantonale Alpkommission
+3.2. * Landwirtschaftskommission (administrativ zugewiesen)
+3.3. * ……
+3.4. * ……
 4.
 Abteilung Grundbuchamt
 c.
@@ -1074,11 +1073,12 @@ Abteilung Spezialdienste
 Abteilung Regionalpolizei
 3.
 Abteilung Kriminalpolizei
-
+c.
+Hauptabteilung Militär und Zivilschutz
+0.1. Militärverwaltung und Kreiskommando
 18
 
 II A/3/3
-c.
 
 d.
 
@@ -1086,8 +1086,6 @@ e.
 
 f.
 
-Hauptabteilung Militär und Zivilschutz
-0.1. Militärverwaltung und Kreiskommando
 0.2. Zivilschutz
 1.
 Abteilung Militärbetriebe
@@ -1616,6 +1614,46 @@ geändert
 
 SBE 2014 22
 
+16.12.2014
+
+01.01.2015
+
+Art. A1-5 Abs. 1, e.
+
+geändert
+
+SBE 2014 69
+
+16.12.2014
+
+01.01.2015
+
+Art. A2-5 Abs. 1, b., 3.2.
+
+geändert
+
+SBE 2014 69
+
+16.12.2014
+
+01.01.2015
+
+Art. A2-5 Abs. 1, b., 3.3.
+
+aufgehoben
+
+SBE 2014 69
+
+16.12.2014
+
+01.01.2015
+
+Art. A2-5 Abs. 1, b., 3.4.
+
+aufgehoben
+
+SBE 2014 69
+
 21
 
 II A/3/3
@@ -1740,6 +1778,16 @@ Art. A1-3 Abs. 1, d.
 geändert
 
 SBE XII/1 8
+
+Art. A1-5 Abs. 1, e.
+
+16.12.2014
+
+01.01.2015
+
+geändert
+
+SBE 2014 69
 
 Art. A1-5 Abs. 1, f.
 
@@ -1981,16 +2029,6 @@ totalrevidiert
 
 SBE XII/1 8
 
-Art. A2-5
-
-10.01.2013
-
-01.01.2013
-
-totalrevidiert
-
-SBE 2013 01
-
 0.10.
 
 22
@@ -2005,6 +2043,46 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Art. A2-5
+
+10.01.2013
+
+01.01.2013
+
+totalrevidiert
+
+SBE 2013 01
+
+Art. A2-5 Abs. 1, b., 3.2.
+
+16.12.2014
+
+01.01.2015
+
+geändert
+
+SBE 2014 69
+
+Art. A2-5 Abs. 1, b., 3.3.
+
+16.12.2014
+
+01.01.2015
+
+aufgehoben
+
+SBE 2014 69
+
+Art. A2-5 Abs. 1, b., 3.4.
+
+16.12.2014
+
+01.01.2015
+
+aufgehoben
+
+SBE 2014 69
 
 Art. A2-5 Abs. 1, c., 0.1.
 
