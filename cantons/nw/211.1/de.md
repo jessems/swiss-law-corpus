@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "211.1"
 title: "Gesetz über die Einführung des Schweizerischen Zivilgesetzbuches"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/67331/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/67336/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13123"
 format: "pdf"
 ---
@@ -99,7 +99,7 @@ die Aufnahme eines Inventars (Art. 763 ZGB);
 
 die Abtretung von Forderungen, die in Nutzniessung stehen (Art. 775 ZGB).
 
-13. 43 die Anordnung der erforderlichen Massnahmen bei unauffindbaren Grundpfandgläubigerinnen und –gläubigern
+13. 43 die Anordnung der erforderlichen Massnahmen bei unauffindbaren Grundpfandgläubigerinnen und -gläubigern
 (Art. 823 ZGB 2 );
 14. 43 die Entgegennahme von Zahlungen der Grundpfandschuldnerin oder des Grundpfandschuldners im Sinne von
 Art. 851 Abs. 2 ZGB 2
@@ -269,15 +269,16 @@ Entgegennahme von Anzeigen über den Fund von Tieren (Art. 720a Abs. 2 ZGB);
 3.
 
 Erfüllung weiterer ihr durch die Gesetzgebung zugewiesener Aufgaben.
-Amtsnotariat 43
 
 Art. 11
 
+Amtsnotariat 43
+
 Dem kantonalen Amtsnotariat obliegt die Beaufsichtigung der Auslosung von Gülten, die zurückbezahlt werden; es hat
 die weiteren ihm durch die Gesetzgebung zugewiesenen Aufgaben zu erfüllen.
-Zentralschweizer BVG- und Stiftungsaufsicht 34
-
 Art. 12
+
+Zentralschweizer BVG- und Stiftungsaufsicht 34
 
 Die Zentralschweizer BVG- und Stiftungsaufsicht (ZBSA) 33 ist zuständig für:
 1.
@@ -288,9 +289,10 @@ die Beaufsichtigung von Stiftungen, die ihrer Bestimmung nach dem Kanton oder me
 2.
 
 die Änderung der Organisation oder des Zweckes einer Stiftung (Art. 85 und 86 ZGB).
-Justiz- und Sicherheitsdirektion 28
 
 Art. 13
+
+Justiz- und Sicherheitsdirektion 28
 
 Die Justiz- und Sicherheitsdirektion ist zuständig in folgenden Fällen:
 1.
@@ -872,7 +874,8 @@ Art. 41
 Behördliche Massnahmen
 1. im Erwachsenenschutzverfahren
 
-Im Rahmen des Erwachsenenschutzverfahrens trägt die betroffene Person die Kosten des Einschreitens der Kindesund Erwachsenenschutzbehörde und der angeordneten Massnahmen wie insbesondere für die:
+1 Im Rahmen des Erwachsenenschutzverfahrens trägt die betroffene Person die Kosten des Einschreitens der Kindesund Erwachsenenschutzbehörde und der angeordneten Massnahmen wie insbesondere für die:
+
 1.
 
 Anordnung und Aufhebung von Erwachsenenschutzmassnahmen;
@@ -888,6 +891,7 @@ Bericht- und Rechnungsabnahme;
 4.
 
 Anstaltsunterbringung.
+2 Die Kostenübernahme durch den Kanton gestützt auf das Betreuungsgesetz 49 bleibt vorbehalten. 48
 
 Art. 42
 
@@ -910,15 +914,22 @@ die angeordnete Massnahme.
 
 2 Sind die Eltern dazu nicht in der Lage, trägt das Kind die Kosten nach Ermessen der Kindes- und
 Erwachsenenschutzbehörde, soweit es sich in wirtschaftlich guten Verhältnissen befindet.
+3 Die Kostenübernahme durch den Kanton gestützt auf das Betreuungsgesetz 49 bleibt vorbehalten. 48
 
 Art. 43
 
-3. Kostentragung bei Mittellosigkeit
+3. Kostentragung bei Mittellosigkeit 48
 
-1 Verfügen die kostenpflichtigen Personen nicht über hinreichende finanzielle Mittel, trägt der Kanton die Kosten.
-2 Er kann sie auf dem zivilrechtlichen Weg bei den nach Art. 328 ZGB 2 unterstützungspflichtigen Verwandten geltend
+1 Verfügen die kostenpflichtigen Personen nicht über hinreichende finanzielle Mittel, trägt der Kanton unter Vorbehalt
+von Abs. 2 die Kosten.
+2 Bei Mittellosigkeit hat die zuständige Gemeinde gestützt auf die Bestimmungen zur wirtschaftlichen Sozialhilfe die
 
-machen.
+Eigenleistung gemäss Betreuungsgesetz 49 zu tragen. Bei stationären Massnahmen, die nicht gestützt auf das
+Betreuungsgesetz 49 finanziert werden, setzt der Regierungsrat den Kostenanteil der Gemeinde bei Mittellosigkeit in
+einer Verordnung sinngemäss nach der Regelung zur Eigenleistung fest.
+3 Das Gemeinwesen, das die Kosten zu tragen hat, kann diese auf dem zivilrechtlichen Weg bei den nach Art. 328
+ZGB 2 unterstützungspflichtigen Verwandten geltend machen.
+
 Art. 44
 
 Gerichtliches Verfahren
@@ -934,11 +945,12 @@ Art. 45
 Entschädigung von Beiständinnen und Beiständen
 
 1 Der Anspruch der Beiständinnen und Beistände auf Entschädigung aus dem Vermögen der betroffenen Person
+
 richtet sich nach Art. 404 Abs. 1 ZGB 2 .
 2 Der Regierungsrat erlässt in einer Vollziehungsverordnung die Ausführungsbestimmungen gemäss Art. 404 Abs. 3
 ZGB.
 
-Art. 46 –64 … 44
+Art. 46–64 … 44
 E.
 
 Erbrecht
@@ -954,7 +966,6 @@ Teilungsbehörde 28
 1 Die im Schweizerischen Zivilgesetzbuch vorgeschriebene amtliche Mitwirkung bei der Sicherung und Teilung einer
 Erbschaft obliegt der kommunalen Teilungsbehörde; vorbehalten bleibt die Zuständigkeit der Justiz- und
 Sicherheitsdirektion und der Abteilung für öffentliche Inventarisationen.
-
 2 Die kommunale Teilungsbehörde besteht aus einem Mitglied des Gemeinderates und der Gemeindeschreiberin oder
 dem Gemeindeschreiber; die Aufgaben der kommunalen Teilungsbehörde können durch Beschluss der
 Gemeindeversammlung einer Amtsstelle übertragen werden.
@@ -1030,12 +1041,14 @@ Art. 73
 Zuständige Behörde 28
 
 Das Begehren einer Erbin oder eines Erben, ein öffentliches Inventar zu errichten, ist bei der Justiz- und
+
 Sicherheitsdirektion einzureichen.
 Art. 74
 
 Rechnungsruf
 
 1 Bewilligt die Justiz- und Sicherheitsdirektion gestützt auf Art. 580 ZGB die Errichtung eines öffentlichen Inventars,
+
 ordnet die Abteilung für öffentliche Inventarisationen einen Rechnungsruf durch öffentliche Auskündung an. 28
 2 Der Rechnungsruf ist im Amtsblatt und nötigenfalls in weiteren Publikationsorganen zu veröffentlichen.
 
@@ -1044,7 +1057,6 @@ Art. 75
 Kosten
 
 1 Die Kosten der Durchführung des öffentlichen Inventars gehen zulasten der Erbschaft.
-
 2 Ist kein oder zu wenig Vermögen vorhanden, sind die Kosten von den Gesuchstellern solidarisch zu tragen.
 
 6.
@@ -1093,12 +1105,14 @@ Art. 81
 Schatzung von Grundstücken 24
 
 1 Können sich die Erbinnen und Erben über den Anrechnungswert eines Grundstückes nicht verständigen, wird er
-
 durch das kantonale Steueramt bestimmt. 40
 2 Das Verfahren richtet sich nach den Bestimmungen der Steuerverordnung 12 beziehungsweise des Bundesgesetzes
 
 über das bäuerliche Bodenrecht 13 . 35
-7.Rechtsschutz
+7.
+
+Rechtsschutz
+
 Art. 82
 
 Rechtsmittel
@@ -1124,6 +1138,7 @@ Art. 83
 Ortsgebrauch
 
 Nach dem Ortsgebrauch ist insbesondere Bestandteil eines Gebäudes:
+
 1.
 
 alles, was in oder an einem Gebäude niet- oder nagelfest ist, was in die Wand eingelassen ist oder einen Teil der
@@ -1176,11 +1191,12 @@ Art. 83d
 
 Verfahren 22
 
-1 Bewerber um eine Verleihung haben beim zuständigen Departement zuhanden des Regierungsrates ein
-Verleihungsgesuch einzureichen.
+1 Bewerberinnen und Bewerber um eine Verleihung haben bei der Direktion zuhanden des Regierungsrates ein
+Verleihungsgesuch einzureichen. 47
 2 Form und Inhalt des Gesuches und der Verleihungsurkunde ordnet der Landrat in einer Verordnung.
-3 Bauten und feste Einrichtungen gemäss Art. 83c bedürfen zusätzlich einer Bewilligung nach dem Baugesetz 14 .
+3 Bauten und feste Einrichtungen gemäss Art. 83c bedürfen zusätzlich einer Bewilligung nach der Planungs- und
 
+Baugesetzgebung 14 . 47
 Art. 83e
 
 Abgaben und Gebühren 22
@@ -1220,7 +1236,7 @@ Art. 85
 
 2. Abgrabungen und Aufschüttungen 26
 
-1 Bei Abgrabungen und Aufschüttungen gelten die Bestimmungen des Baugesetzes 14 .
+1 Bei Abgrabungen und Aufschüttungen gelten die Bestimmungen der Planungs- und Baugesetzgebung 14 . 47
 2 Bei der Anlage von Gruben zur Gewinnung von Steinen, Kies, Sand und anderen Materialien beträgt der
 Grenzabstand mindestens drei Meter.
 
@@ -1234,7 +1250,6 @@ Ablagerungen
 
 1 Freistehende Ablagerungen von Baumaterialien, Holz und anderen Gegenständen, die nicht mehr als 2,00 m Höhe
 erreichen, müssen mindestens 0,60 m von der Grenze entfernt sein.
-
 2 Ablagerungen, die diese Höhe übersteigen, sind um die Hälfte ihrer Mehrhöhe, höchstens aber um 3 m, von der
 Grenze zurückzusetzen.
 
@@ -1325,26 +1340,26 @@ Träger der Strassenbaulast zu entschädigen.
 Art. 94
 
 Grenzabstand
-1. allgemein
+1. Allgemein 47
 
-1 Einfriedungen, die nicht mehr als 1,50 m über das gewachsene Terrain hinausragen, dürfen an der Grenze erstellt
+1 Einfriedungen, die nicht mehr als 1,50 m über das massgebende Terrain hinausragen, dürfen an der Grenze erstellt
 werden.
 2 Einfriedungen, die von beiden Anstössern zu errichten und zu unterhalten sind, können auf der Grenze angebracht
-werden, wenn sie nicht mehr als 1,50 m über das gewachsene Terrain hinausragen.
+werden, wenn sie nicht mehr als 1,50 m über das massgebende Terrain hinausragen.
 3 Der Grenzabstand von freistehenden Mauern, Stützmauern und Einfriedungen, die mehr als 1,50 m über das
-gewachsene Terrain hinausragen, richtet sich nach den Bestimmungen des Baugesetzes 14 .
 
+massgebende Terrain hinausragen, richtet sich nach den Bestimmungen der Planungs- und Baugesetzgebung 14 .
 Art. 95
 
-2. Grünhäge
+2. Grünhäge 47
 
 1 Grünhäge dürfen an die Grenze gesetzt werden, wenn der Grundeigentümer durch das Beschneiden dafür sorgt,
-dass sie nicht mehr als 1,50 m über das gewachsene Terrain hinausragen und dass keine Zweige in das
+dass sie nicht mehr als 1,50 m über das massgebende Terrain hinausragen und dass keine Zweige in das
 Nachbargrundstück hineinragen.
 2 Grünhäge, die von beiden Anstössern auf der Grenze errichtet werden, müssen jährlich derart beschnitten werden,
-dass sie nicht mehr als 1,50 m über das gewachsene Terrain hinausragen und dass die Mittellinie nicht über die Grenze
-hinausgerückt wird.
-3 Grünhäge, die mehr als 1,50 m über das gewachsene Terrain hinausragen, müssen um die Hälfte ihrer Mehrhöhe,
+dass sie nicht mehr als 1,50 m über das massgebende Terrain hinausragen und dass die Mittellinie nicht über die
+Grenze hinausgerückt wird.
+3 Grünhäge, die mehr als 1,50 m über das massgebende Terrain hinausragen, müssen um die Hälfte ihrer Mehrhöhe,
 höchstens aber 3 m von der Grenze entfernt gehalten werden.
 
 Art. 96
@@ -1472,6 +1487,7 @@ Art. 108
 Viehfahrweg
 
 Das Recht des Viehfahrweges berechtigt, Vieh über den Weg zu treiben.
+
 Art. 109
 
 Fussweg
@@ -1539,7 +1555,7 @@ eine Dauer von zwei Jahren seit ihrer Fälligkeit;
 für die Handänderungssteuern und die Grundstückgewinnsteuern auf eine Dauer von zwei Jahren seit ihrer
 Fälligkeit;
 
-2a. 29 für geschuldete Grundbuchgebühren und –auslagen für eine Dauer von zwei Jahren seit ihrer Fälligkeit;
+2a. 29 für geschuldete Grundbuchgebühren und -auslagen für eine Dauer von zwei Jahren seit ihrer Fälligkeit;
 3.
 
 für die der Kantonalen Sachversicherung geschuldeten Prämien auf eine Dauer von zwei Jahren seit ihrer Fälligkeit;
@@ -1680,12 +1696,10 @@ Zivilstandsämter der Gemeinden ihre bisherige zivilstandsamtliche Tätigkeiten 
 3 Bis am 31. Dezember 2003 werden alle zivilstandsamtlichen Eintragungen unter den bisherigen Zivilstandskreisen
 erfasst.
 4 Die Aufsichtsbehörde erlässt in Zusammenarbeit mit den betroffenen Gemeinderäten die erforderlichen Weisungen
-
 im Zusammenhang mit der Überführung der Zivilstandsämter der Gemeinden in das kantonale Zivilstandsamt,
 insbesondere den zeitlichen Ablaufplan.
 5 Die Aufsichtsbehörde kann den bisherigen Zivilstandsbeamtinnen und Zivilstandsbeamten bewilligen, bis zum 31.
-Dezember 2005 Trauungen als ausserordentliche Zivilstandsbeamten-Stellvertreterinnen beziehungsweise –
-Stellvertreter vorzunehmen. Das Vorbereitungsverfahren erfolgt in jedem Fall durch ein Zivilstandsamt.
+Dezember 2005 Trauungen als ausserordentliche Zivilstandsbeamten-Stellvertreterinnen beziehungsweise Stellvertreter vorzunehmen. Das Vorbereitungsverfahren erfolgt in jedem Fall durch ein Zivilstandsamt.
 6 Bis zur Neuregelung der bundesrechtlichen Meldevorschriften meldet das Zivilstandsamt die Eintragung, Änderung
 und Löschung von Personenstandsdaten der Einwohnerkontrolle des Wohnsitzes oder Aufenthaltes der betroffenen
 Person und bei ausländischen Personen zusätzlich der kantonalen Fremdenpolizei.
@@ -1727,8 +1741,8 @@ Annahme durch die Landsgemeinde in Kraft.
 2 Art. 131 tritt rückwirkend auf den 1. Januar 1988 in Kraft.
 3 Dieses Gesetz ist im Amtsblatt zu veröffentlichen und in die Gesetzessammlung aufzunehmen.
 4 Alle mit ihm in Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere das Gesetz vom 30. April
-
 1911 betreffend die Einführung des schweizerischen Zivilgesetzbuches 18 ; vorbehalten bleibt Art. 130.
+
 Endnoten
 1
 
@@ -1923,3 +1937,15 @@ NG 165.1
 46
 
 NG 161.2
+
+47
+
+Fassung gemäss Landratsbeschluss vom 21. Mai 2014, A 2014, 874, 2227, 2228; in Kraft seit 1. Januar 2015
+
+48
+
+Fassung gemäss Landratsbeschluss vom 22. Oktober 2014, A 2014, 1853, A 2015, 52; in Kraft seit 1. Januar 2015
+
+49
+
+NG 761.2
