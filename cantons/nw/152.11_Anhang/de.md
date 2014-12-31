@@ -3,13 +3,13 @@ jurisdiction: "NW"
 number: "152.11_Anhang"
 title: "Vollzugsverordnung zum Gesetz über die Organisation des Regierungsrates und der Verwaltung (Anhang: Aufgaben und Gliederung der Direktionen)"
 lang: "de"
-version: "2014-07-01"
-source: "https://www.lexfind.ch/tolv/68051/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/68055/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13265"
 format: "pdf"
 ---
 
-152.11_Anhang Aufgaben und Gliederung der Direktionen 1
+152.11_Anhang Aufgaben und gliederung der Direktionen 1
 I.
 
 Staatskanzlei
@@ -128,7 +128,7 @@ Finanzverwaltung
 
 Finanz- und Rechnungswesen
 
-2. 10
+2. 11
 
 Budget, Staatsrechnung, Finanzplanung
 
@@ -232,19 +232,19 @@ d.
 
 Informatik-Leistungszentrum Obwalden/Nidwalden (ILZ)
 
-e. 10
+e. 11
 
 zb Zentralbahn AG (Verwaltungsrat)
 
-f. 10
+f. 11
 
 Swisslos
 
-g. 10
+g. 11
 
 Vertretung des Kantons in allen übrigen Beteiligungen, soweit diese nicht direkt einer Direktion zugewiesen sind
 
-h. 10
+h. 11
 
 …
 
@@ -343,6 +343,10 @@ Amt für Raumentwicklung
 
 Raumordnung, Kantonsplanung und Ortsplanung
 
+1a. 12
+
+Baukoordination
+
 2.
 
 Bauten und Anlagen ausserhalb der Bauzonen
@@ -357,9 +361,13 @@ Natur- und Landschaftsschutz
 Geoinformation
 Fusswege
 
+6. 9
+
+Projektbewilligungen gemäss Flurgenossenschaftsgesetzgebung
+
 6 Der Baudirektion sind zugewiesen:
 
-a. 10
+a. 11
 
 GIS Daten AG
 
@@ -396,7 +404,7 @@ Kommunikation und Öffentlichkeitsarbeit
 
 Controlling
 
-6. 10
+6. 11
 
 …
 
@@ -431,8 +439,6 @@ b.
 c.
 
 d.
-
-e.
 
 …
 
@@ -473,7 +479,7 @@ Migration
 
 Zuständigkeit im Bereich des EG ZGB (mit Ausnahme des Kindes- und Erwachsenenschutzes)
 
-8. 10
+8. 11
 
 …
 
@@ -542,6 +548,8 @@ Waffen
 5.
 
 Strafregister
+
+e.
 
 Amt für Militär und Bevölkerungsschutz
 1.
@@ -613,7 +621,7 @@ d.
 
 Staatsanwaltschaft
 
-e. 10
+e. 11
 
 …
 
@@ -669,13 +677,14 @@ Amt für Volksschulen und Sport
 
 Volksschulen
 
-1a.
-
-Sonderpädagogik 3
-
+1a. 3
 2.
 
+Sonderpädagogik
+
 Heilpädagogische Schule
+
+c.
 
 3.
 
@@ -684,8 +693,6 @@ Heilpädagogische Früherziehung
 4.
 
 Schulpsychologischer Dienst
-
-c.
 
 5.
 
@@ -814,17 +821,18 @@ Amt für Landwirtschaft
 
 Förderung der Landwirtschaft
 
+c.
+
+d.
+
 2.
 
 Direktzahlungen und Sömmerungsbeiträge
 
-3.
+3. 9
 
-Strukturverbesserungen (Hoch- und Tiefbau)
-
-c.
-
-d.
+Strukturverbesserungen (Hoch- und Tiefbau) sowie Flurgenossenschaften unter Vorbehalt der
+Projektbewilligungen
 
 4.
 
@@ -1080,12 +1088,12 @@ Pflegekinderaufsicht und –bewilligung
 Adoption
 
 5. 8
-
-Amtsbeistandschaft
-
 6.
 
+Amtsbeistandschaft
 Bewährungshilfe
+
+d.
 
 7.
 
@@ -1098,10 +1106,9 @@ Suchtberatung
 9.
 
 Kleinsteinrichtungen und Wohngemeinschaften für Kinder und Jugendliche, erwachsene Behinderte und
-
 Suchtmittelabhängige
+
 10.
-d.
 
 Koordination der Zusammenarbeit der mit Gewalt, Drohung und Nachstellung befassten Instanzen und
 Beratungsstellen
@@ -1187,7 +1194,7 @@ Wohnbauförderung
 
 Statistik
 
-8. 10
+8. 11
 
 Aussenbeziehungen
 
@@ -1262,7 +1269,7 @@ Konsumkredit
 
 Wirtschaftliche Landesversorgung
 
-18. 9
+18. 10
 c.
 
 Bewilligung für das Anbieten von Risikoaktivitäten
@@ -1310,7 +1317,7 @@ b.
 
 Arbeitslosenkasse Obwalden/Nidwalden
 
-c.
+c. 11
 
 Zentralschweizer BVG- und Stiftungsaufsicht (ZBSA)
 
@@ -1349,8 +1356,16 @@ Fassung gemäss Regierungsratsbeschluss vom 4. Dezember 2012, A 2012, 1851; in K
 
 9
 
-Fassung gemäss Regierungsratsbeschluss vom 25. Juni 2013, A 2013, 1122; in Kraft seit 1. Januar 2014
+Fassung gemäss Regierungsratsbeschluss vom 15. Oktober 2013, A 2013, 1720; in Kraft seit 1. November 2013
 
 10
 
+Fassung gemäss Regierungsratsbeschluss vom 25. Juni 2013, A 2013, 1122; in Kraft seit 1. Januar 2014
+
+11
+
 Fassung gemäss Regierungsratsbeschluss vom 1. Juli 2014, A 2014, 1283; in Kraft seit 1. Juli 2014
+
+12
+
+Fassung gemäss Regierungsratsbeschluss vom 25. November 2014, 2144; in Kraft seit 1. Januar 2015
