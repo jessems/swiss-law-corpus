@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "835.120"
 title: "Verordnung zum Gesetz über die Vergütung nicht versicherbarer Elementarschäden"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/52306/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/52309/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9848"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung zum Gesetz über die Vergütung nicht
 versicherbarer Elementarschäden (VVE)
-Vom 26. Oktober 2010 (Stand 1. Januar 2011)
+Vom 26. Oktober 2010 (Stand 1. Januar 2015)
 
 Gestützt auf Art. 45 der Kantonsverfassung1)
 von der Regierung erlassen am 26. Oktober 2010
@@ -32,14 +32,16 @@ Verwaltungskommission
 1
 Die Verwaltungskommission der Gebäudeversicherung Graubünden übt die Funktion der Verwaltungskommission der Kasse aus.
 Art. 3
+Geschäftsleitung *
+1
+Die Direktion der Gebäudeversicherung Graubünden wirkt als Geschäftsleitung der
+Elementarschadenkasse. Sie vertritt diese nach aussen und vollzieht die Beschlüsse
+der Verwaltungskommission. *
+Art. 3a *
 Geschäftsstelle
 1
-Als Geschäftsstelle wird die Direktion der Gebäudeversicherung Graubünden bezeichnet. Sie führt die Geschäfte der Kasse und des Nothilfefonds, vertritt diese nach
-aussen und vollzieht die Beschlüsse der übergeordneten Organe.
-Art. 4
-Schätzungsstellen
-1
-Als Schätzungsstellen amten die Kreisämter. Diese sind befugt, das Amt für Schätzungswesen beizuziehen.
+Die Führung der Geschäfte der Kasse und des Nothilfefonds obliegt der von der
+Geschäftsleitung bezeichneten Geschäftsstelle.
 
 1)
 
@@ -50,18 +52,21 @@ BR 110.100
 1
 
 835.120
+Art. 4
+Schätzungsstelle *
+1
+Zuständige Schätzungsstelle ist die Geschäftsstelle. *
 2
-
-In besonderen Fällen können im Einvernehmen mit der Geschäftsstelle andere
-Sachverständige beigezogen werden.
+Das Amt für Schätzungswesen unterstützt die Gebäudeversicherung bei mittleren
+und grossen Schadenereignissen. Es nimmt Meldungen von nicht versicherbaren
+Elementarschäden von der Gebäudeversicherung entgegen, ermittelt diese und bearbeitet die Schadenfälle. Die Entschädigung richtet sich nach den Verrechnungsansätzen für Dienstleistungen der kantonalen Verwaltung an Dritte. *
 3
-Vernachlässigt die Schätzungsstelle ihre Aufgabe, ist die Geschäftsstelle befugt, die
-Schätzung durch andere Sachverständige zu veranlassen.
+…*
 Art. 5
 Entschädigung
 1
-Die Verwaltungskommission legt die Entschädigung für die Geschäftsstelle und die
-Kreisämter fest. Die Geschäftsstelle ist für die Festlegung der Entschädigung weiterer für die Schätzung zugezogener Stellen zuständig.
+Die Geschäftsleitung ist für die Festlegung der Entschädigung weiterer für die
+Schätzung zugezogener Stellen zuständig. *
 
 3. Entschädigungen
 Art. 6
@@ -77,23 +82,22 @@ Schäden, die den Betrag von 300 Franken nicht erreichen, werden nicht entschäd
 Art. 8
 Schadenmeldung
 1
-Die Schadenmeldungen sind an das zuständige Kreisamt zu richten.
+Die Schadenmeldungen sind an die Geschäftsstelle zu richten. *
 2
-Schadenmeldungen, die bei Gemeindeinstanzen oder bei der Geschäftsstelle eingehen, sind umgehend an das zuständige Kreisamt weiterzuleiten.
+Schadenmeldungen, die bei Gemeindeinstanzen oder bei anderen Stellen eingehen,
+sind umgehend an die Geschäftsstelle weiterzuleiten. *
 Art. 9
 Schadenschätzung
 1
-Liegt ein entschädigungsberechtigter Schaden im Sinne des Gesetzes vor, haben
-die Kreisämter diesen umgehend zu ermitteln. Sie haben die Geschäftsstelle ohne
-Verzug über schwere Schadenfälle zu orientieren und ihr den Zeitpunkt der Schadenschätzung mitzuteilen.
+Liegt ein entschädigungsberechtigter Schaden im Sinne des Gesetzes vor, hat die
+Geschäftsstelle diesen umgehend zu ermitteln. *
 2
 Die geschädigte Person ist zur Schätzung einzuladen. Sie ist berechtigt, sich vertreten zu lassen und auf ihre Kosten Sachverständige einzuladen.
-Art. 10
-Zustellung des Schätzungsprotokolls
-1
-Die Kreisämter haben die Schätzungsprotokolle umgehend der Geschäftsstelle zukommen zu lassen.
+Art. 10 *
 
 2
+
+…
 
 835.120
 Art. 11
@@ -104,6 +108,8 @@ des Gesetzes ist.
 2
 Sie setzt aufgrund des Schätzungsprotokolls beziehungsweise nach Vorliegen der
 Abrechnung die Entschädigung fest.
+3
+Wertvermehrende Aufwendungen werden nicht als anrechenbarer Schaden anerkannt. *
 Art. 12
 Teil- und Vorschusszahlungen
 1
@@ -126,6 +132,9 @@ b)
 für nicht überbaute Grundstücke 1 Promille des Vermögenssteuerwertes, mindestens jedoch fünf Franken je Grundeigentümer und Standortgemeinde des
 Grundstückes.
 
+3
+
+835.120
 6. Schlussbestimmungen
 Art. 14
 Inkrafttreten
@@ -136,47 +145,175 @@ versicherbarer Elementarschäden vom 15. Juni 20101) in Kraft2).
 1)
 2)
 
+4
+
 BR 835.100
 1. Januar 2011
-
-3
 
 835.120
 
 Änderungstabelle - Nach Beschluss
 Beschluss
 26.10.2010
-
-4
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
 
 Inkrafttreten
 01.01.2011
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
 
 Element
 Erlass
+Art. 3
+Art. 3 Abs. 1
+Art. 3a
+Art. 4
+Art. 4 Abs. 1
+Art. 4 Abs. 2
+Art. 4 Abs. 3
+Art. 5 Abs. 1
+Art. 8 Abs. 1
+Art. 8 Abs. 2
+Art. 9 Abs. 1
+Art. 10
+Art. 11 Abs. 3
 
 Änderung
 Erstfassung
+Titel geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
 
 AGS Fundstelle
--
+2014-033
+2014-033
+2014-033
+2014-033
+2014-033
+2014-033
+2014-033
+2014-033
+2014-033
+2014-033
+2014-033
+2014-033
+2014-033
+
+5
 
 835.120
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 3
+Art. 3 Abs. 1
+Art. 3a
+Art. 4
+Art. 4 Abs. 1
+Art. 4 Abs. 2
+Art. 4 Abs. 3
+Art. 5 Abs. 1
+Art. 8 Abs. 1
+Art. 8 Abs. 2
+Art. 9 Abs. 1
+Art. 10
+Art. 11 Abs. 3
+
+6
 
 Beschluss
 26.10.2010
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
+25.11.2014
 
 Inkrafttreten
 01.01.2011
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
 
 Änderung
 Erstfassung
+Titel geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
 
 AGS Fundstelle
--
-
-5
+2014-033
+2014-033
+2014-033
+2014-033
+2014-033
+2014-033
+2014-033
+2014-033
+2014-033
+2014-033
+2014-033
+2014-033
+2014-033
