@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "142.211"
 title: "Besoldungsverordnung"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/8462/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/8465/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2329"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Besoldungsverordnung
 (BVO)
-vom 30. Oktober 2006 (Stand 1. Januar 2011)
+vom 30. Oktober 2006 (Stand 1. Januar 2015)
 
 Der Kantonsrat von Appenzell Ausserrhoden,
 gestützt auf Art. 74 der Verfassung des Kantons Appenzell A.Rh. vom 30.
@@ -88,8 +88,8 @@ Allgemeine Bestimmungen
 1
 
 Die Lohntabelle im Anhang 1 mit den minimalen und maximalen Werten einer Gehaltsklasse und den zugeordneten Funktionswerten ist ein integrierter
-Bestandteil der Verordnung. Die Gehaltsklassen beinhalten Jahreslöhne.
-Die Lohntabelle wird bei generellen Lohnanpassungen entsprechend nachgeführt.
+Bestandteil der Verordnung. Die Gehaltsklassen beinhalten Jahreslöhne. Die
+Lohntabelle wird bei generellen Lohnanpassungen entsprechend nachgeführt.
 2
 
 Jede Stelle wird mittels einer Funktionsbewertung einer Gehaltsklasse zugeordnet (funktionelle Lohnbestimmung). Der Lohn innerhalb der bestimmten Gehaltsklasse wird aufgrund der individuellen Lohnbestimmung festgelegt.
@@ -193,8 +193,8 @@ bis zu 5 % unterhalb des Minimums einer Gehaltsklasse festlegen.
 2
 
 Der Regierungsrat kann zur Gewinnung oder Erhaltung von besonders
-qualifizierten Angestellten in begründeten Ausnahmefällen einen bis zu
-10 % über dem Maximum einer Gehaltsklasse liegenden Lohn gewähren.
+qualifizierten Angestellten in begründeten Ausnahmefällen einen bis zu 10 %
+über dem Maximum einer Gehaltsklasse liegenden Lohn gewähren.
 3
 
 Die Lohngrenzen nach Art. 34 Abs. 4 PG dürfen nicht unter- oder überschritten werden.
@@ -252,7 +252,8 @@ Pikettdienst und ausserordentliche Arbeitszeit
 
 Pikettdienst wird als Präsenzdienst oder Bereitschaftsdienst geleistet. Präsenzdienst liegt vor, wenn Angestellte bei Abruf sofort am Arbeitsplatz zur
 Verfügung zu stehen und sich darum in unmittelbarer Nähe des Arbeitsplatzes aufzuhalten haben. Bereitschaftsdienst liegt vor, wenn sich Angestellte
-auf Abruf bereit zu halten haben, um innert einer vorgegebenen Frist am Arbeitsplatz zu erscheinen und die Arbeit aufzunehmen. Pikettdienst wird mit
+auf Abruf bereit zu halten haben, um innert einer vorgegebenen Frist am
+Arbeitsplatz zu erscheinen und die Arbeit aufzunehmen. Pikettdienst wird mit
 höchstens Fr. 4.– für jede geleistete oder angebrochene Arbeitsstunde entschädigt. Der Regierungsrat kann in besonderen Fällen zusätzlich Zeitgutschriften bis 20 Prozent gewähren. Bei Abruf der Arbeitsleistung während
 des Pikettdienstes, wird für die nun beginnende Arbeitszeit keine Pikettdienst-Entschädigung und keine Pikettdienst-Zeitgutschrift mehr gewährt. *
 2
@@ -382,9 +383,7 @@ Bei Beendigung des Arbeitsverhältnisses nach Art. 18 PG werden keine
 Leistungen pro rata temporis gewährt.
 5
 
-Lehrende an kantonalen Schulen und Fachpersonen der Logopädie und
-Psychomotoriktherapie beziehen den Ferienanteil in der unterrichtsfreien
-Zeit.
+…*
 
 7
 
@@ -464,8 +463,8 @@ c)
 d)
 
 Kategorie A: Lehrende mit akademischer und pädagogischer Ausbildung, diplomierte Lehrende an Berufsschulen und Lehrende für Bildnerisches Gestalten, Musik und Sport, die Klassenunterricht erteilen
-und eine anerkannte pädagogische Ausbildung für die Sekundarstufe
-II vorweisen können.
+und eine anerkannte pädagogische Ausbildung für die Sekundarstufe II
+vorweisen können.
 Kategorie B: Lehrende mit akademischer Ausbildung, die nicht über
 eine entsprechende pädagogische Ausbildung verfügen.
 Kategorie C: Lehrende mit Lehrbefähigung für die Sekundarstufe I,
@@ -475,7 +474,7 @@ Kategorie D: alle übrigen Lehrenden
 
 2
 
-Sie werden wie folgt in die Gehaltsklassen eingeteilt (funktionelle Lohnbestimmung):
+Sie werden wie folgt in die Gehaltsklassen eingeteilt (funktionelle Lohnbestimmung): *
 Kategorie
 
 1. – 10. Dienstjahr: Gehaltsklasse
@@ -497,13 +496,13 @@ D
 
 90 %
 
-Ab dem 11. Dienstjahr: Gehaltsklasse 14 (Minima und Maxima der Gehaltsklassen werden entsprechend gesenkt)
+Ab dem 11. Dienstjahr: Gehaltsklasse 15 (Minima und Maxima der Gehaltsklassen werden entsprechend gesenkt)
 3
 
 Die individuelle Lohnbestimmung richtet sich sinngemäss nach Art. 5. Der
 Lohn für Studienabgängerinnen und Studienabgänger einer Kategorie entspricht dem jeweiligen Minimum der Gehaltsklasse 11. Beim Wechsel in die
-Gehaltsklasse 14 ist der jeweilige Minimallohn oder ein bestehender höherer
-Lohn garantiert.
+Gehaltsklasse 15 ist der jeweilige Minimallohn oder ein bestehender höherer
+Lohn garantiert. *
 4
 
 Der Gehaltsanspruch für das 1. Semester eines Schuljahres erstreckt sich
@@ -705,22 +704,37 @@ Ausserrhodische Gesetzessammlung
 Beschluss
 30.11.2009
 06.12.2010
+24.03.2014
+24.03.2014
+24.03.2014
 
 Inkrafttreten
 01.01.2010
 01.01.2011
+01.01.2015
+01.01.2015
+01.01.2015
 
 Element
 Art. 9 Abs. 1
 Art. 15 Abs. 1, b)
+Art. 14 Abs. 5
+Art. 18 Abs. 2
+Art. 18 Abs. 3
 
 Änderung
 geändert
 aufgehoben
+aufgehoben
+geändert
+geändert
 
 Lf. Nr. / Abl.
 1136
 1178 / 2010, S. 1501
+1272 / 2014, S. 367
+1272 / 2014, S. 367
+1272 / 2014, S. 367
 
 13
 
@@ -731,28 +745,43 @@ Ausserrhodische Gesetzessammlung
 Änderungstabelle - Nach Artikel
 Element
 Art. 9 Abs. 1
+Art. 14 Abs. 5
 Art. 15 Abs. 1, b)
+Art. 18 Abs. 2
+Art. 18 Abs. 3
 
 14
 
 Beschluss
 30.11.2009
+24.03.2014
 06.12.2010
+24.03.2014
+24.03.2014
 
 Inkrafttreten
 01.01.2010
+01.01.2015
 01.01.2011
+01.01.2015
+01.01.2015
 
 Änderung
 geändert
 aufgehoben
+aufgehoben
+geändert
+geändert
 
 Lf. Nr. / Abl.
 1136
+1272 / 2014, S. 367
 1178 / 2010, S. 1501
+1272 / 2014, S. 367
+1272 / 2014, S. 367
 
-Lohntabelle 2014 – BVO Anhang 1
-(Löhne 2014; inkl. 0.4% generelle Erhöhung)
+Lohntabelle 2015 – BVO Anhang 1
+(Löhne 2015; ohne generelle Erhöhung)
 
 Jahresgehalt
 Gehaltsklasse
@@ -1177,7 +1206,7 @@ ab 748
 
 4'846
 
-Gemäss RRB-2013-610 vom 10. Dezember 2013 werden die Werte 2013 (Anhang 1 BVO) per 1. Januar 2014 generell um 0.4% erhöht.
+Gemäss RRB-2014-518 vom 18. November 2014 werden die Werte 2014 (Anhang 1 BVO) per 1. Januar 2015 generell nicht erhöht.
 Gemäss RRB-2012-245 vom 8. Mai 2012 hat der Regierungsrat beschlossen, die Anpassung des Höchstlohnes (Jahreslohn) per 1. Januar 2013 auf Fr. 254'400 und die
 Anpassung des Mindestlohnes (Jahreslohn) per 1. Januar 2013 auf Fr. 42'400 festzusetzen.
 
@@ -1391,238 +1420,220 @@ Anhang 3
 
 142.211
 
-Lohntabelle für kantonale Lehrende für das Jahr 2014
-Diese Tabelle beinhaltet die Besoldung gemäss Art. 14 Abs. 1 der Weisungen über
-die Kriterien zur individuellen Lohnbestimmung für Lehrende an kantonalen
-Schulen vom 26. Mai 2010.
+Lohntabelle für kantonale Lehrende für das Jahr 2015
+Diese Tabelle beinhaltet die Besoldung gemäss Art. 14 Abs. 1 der Weisungen über die
+Kriterien zur individuellen Lohnbestimmung für Lehrende an kantonalen Schulen vom 26. Mai
+2010 (Stand vom 9. Dezember 2014, vgl. Abl. 2014 S. 1373 f).
 Die Besoldung (Jahres-Bruttogehalt inkl. 13. Monatslohn) beträgt:
-Laufbahn-
+Laufbahnstufe
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
 
 Kategorie A
-
-stufe
+93'221
+98'560
+103'899
+110'940
+114'216
+119'678
+121'983
+124'170
+125'262
+126'120
+135'236
+137'424
+139'613
+141'802
+143'992
+150'559
+153'047
+154'143
+154'939
+156'619
+157'205
+157'792
+158'378
+158'964
+159'550
+160'137
+160'723
+161'309
+161'895
+162'482
+163'068
+163'654
+164'240
+164'827
+165'413
+165'999
+166'585
+167'172
+167'758
+168'344
 
 Kategorie B
+97.5% Kat. A
+90'891
+96'096
+101'302
+108'167
+111'361
+116'686
+118'933
+121'065
+122'131
+122'968
+131'855
+133'988
+136'123
+138'257
+140'392
+146'795
+149'221
+150'289
+151'066
+152'704
+153'275
+153'847
+154'419
+154'990
+155'561
+156'134
+156'705
+157'276
+157'848
+158'420
+158'991
+159'563
+160'134
+160'706
+161'278
+161'849
+162'420
+162'993
+163'564
+164'135
 
 Kategorie C
+95.0% Kat. A
+88'560
+93'632
+98'704
+105'393
+108'505
+113'694
+115'884
+117'961
+118'999
+119'814
+128'474
+130'553
+132'632
+134'713
+136'792
+143'031
+145'394
+146'435
+147'192
+148'789
+149'345
+149'902
+150'459
+151'016
+151'573
+152'130
+152'687
+153'244
+153'800
+154'358
+154'915
+155'471
+156'028
+156'586
+157'142
+157'699
+158'256
+158'813
+159'370
+159'927
 
 Kategorie D
-
-97.5% Kat. A
-
-95.0% Kat. A
-
 90% Kat. A
-
-1
-
-93'221
-
-90'891
-
-88'560
-
 83'899
-
-2
-
-98'560
-
-96'096
-
-93'632
-
 88'704
-
-3
-
-103'899
-
-101'302
-
-98'704
-
 93'510
-
-4
-
-110'940
-
-108'167
-
-105'393
-
 99'846
-
-5
-
-114'216
-
-111'361
-
-108'505
-
 102'795
-
-6
-
-119'678
-
-116'686
-
-113'694
-
 107'710
-
-7
-
-121'983
-
-118'933
-
-115'884
-
 109'784
-
-8
-
-124'170
-
-121'065
-
-117'961
-
 111'752
-
-9
-
-125'262
-
-122'131
-
-118'999
-
 112'736
-
-10
-
-126'120
-
-122'968
-
-119'814
-
 113'508
-
-11
-
-135'236
-
-131'855
-
-128'474
-
 121'713
-
-12
-
-137'424
-
-133'988
-
-130'553
-
 123'682
-
-13
-
-139'613
-
-136'123
-
-132'632
-
 125'653
-
-14
-
-141'802
-
-138'257
-
-134'713
-
 127'622
-
-15
-
-143'992
-
-140'392
-
-136'792
-
 129'593
-
-16
-
-150'559
-
-146'795
-
-143'031
-
 135'503
-
-17
-
-153'047
-
-149'221
-
-145'394
-
 137'742
-
-18
-
-154'143
-
-150'289
-
-146'435
-
 138'729
-
-19
-
-154'939
-
-151'066
-
-147'192
-
 139'446
-
-20
-
-156'619
-
-152'704
-
-148'789
-
 140'958
-
-max.
-
-156'619
-
-152'704
-
-148'789
-
-140'958
-
-Gemäss Beschluss des Regierungsrates vom 10. Dezember 2013 wurden die Werte 2013
-um 0.4% erhöht (Ausgleich von höheren Pensionskassenbeiträgen).
+141'485
+142'013
+142'540
+143'068
+143'595
+144'123
+144'651
+145'178
+145'706
+146'234
+146'761
+147'289
+147'816
+148'344
+148'872
+149'399
+149'927
+150'455
+150'982
+151'510
