@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "740.100"
 title: "Arrêté concernant les subventions sur l'énergie"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/59095/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/59097/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11183"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ concernant les subventions sur l'énergie
 
 Etat au
 er
-1 août 2013
+1 janvier 2015
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu les articles 7, alinéa 2, lettre g, 28 et 51 de la loi cantonale sur l'énergie
@@ -66,8 +66,8 @@ Les installations et bâtiments de l’Etat et de la Confédération ne sont pas
 subventionnés.
 2bis
 
-Les subventions liées au CECB®Plus sont accordées à tous, sauf ceux
-mentionnés à l'alinéa 2.
+Les subventions liées au CECB®Plus et à l'expertise énergétique pour
+bâtiment complexe sont accordées à tous, sauf ceux mentionnés à l'alinéa 2.
 3
 
 Les autres subventions sont réservées aux communes, aux personnes
@@ -96,11 +96,12 @@ RSN 601.80
 4)
 Teneur selon A du 22 avril 2009 (FO 2009 N° 16)
 5)
-Teneur selon A du 20 décembre 2006 (FO 2006 N° 98), A du 15 décembre 2008 (FO 2008
 er
-N° 57), A du 17 février 2010 (FO 2010 N° 7) avec effet rétroactif au 1 janvier 2010 et A du
+Teneur selon A du 17 février 2010 (FO 2010 N° 7) avec effet rétroactif au 1 janvier 2010, A
 er
-14 mai 2013 (FO 2013 N° 20) avec effet au 1 juin 2013
+du 14 mai 2013 (FO 2013 N° 20) avec effet au 1 juin 2013 et A du 29 septembre 2014 (FO
+er
+2014 N° 40) avec effet au 1 janvier 2015
 
 1
 
@@ -108,7 +109,12 @@ er
 Objets
 subventionnés
 
-Art. 36) Peuvent bénéficier de subventions:
+Art. 36)
+
+1
+
+Peuvent bénéficier de subventions:
+
 a) les installations de chauffage au bois à alimentation automatique assurant
 la base des besoins en chaleur avec réseau de chaleur à distance;
 abis)
@@ -125,10 +131,11 @@ identique à MINERGIE-P®;
 e) les bâtiments à transformer qui remplissent les critères du standard
 MINERGIE®;
 f) les pompes à chaleur en remplacement de chauffages électriques existants;
-g) les bâtiments existants faisant l’objet d’assainissements thermiques de leur
-enveloppe.
-h) l'établissement d'un Certificat énergétique cantonal des bâtiments avec
-rapport de conseils (CECB®Plus)
+g) les bâtiments existants faisant l'objet d'assainissements de l'isolation
+thermique de leur enveloppe et/ou de leurs installations techniques;
+h) l'établissement d'un certificat énergétique cantonal des bâtiments avec
+rapport de conseils (CECB®Plus) ou d'une expertise énergétique pour
+bâtiment complexe.
 2
 
 Sont considérés comme bâtiments existants, ceux dont la première estimation
@@ -156,9 +163,37 @@ service cantonal de l’énergie et de l’environnement (ci-après: le service)
 Les subventions octroyées pour les labels MINERGIE® ne peuvent pas être
 cumulées avec celles liées aux installations techniques nécessaires à
 l'obtention du label.
+5
+
+Les subventions octroyées pour les labels MINERGIE®, MINERGIE-P® et
+MINERGIE-A® ne sont pas cumulables. Le tarif de subvention retenu est celui
+donnant droit au montant le plus élevé.
+6
+
+Les projets soutenus par d'autres programmes ne sont en principe pas
+subventionnés. Toutefois, une évaluation au cas par cas sera effectuée.
+6)
+
+7)
+
+2
+
+Teneur selon A du 22 avril 2009 (FO 2009 N° 16), A du 14 mai 2013 (FO 2013 N° 20) avec
+er
+er
+effet au 1 juin 2013 et A du 29 septembre 2014 (FO 2014 N° 40) avec effet au 1 janvier
+2015
+er
+Teneur selon A du 17 février 2010 (FO 2010 N° 7) avec effet rétroactif au 1 janvier 2010, A
+er
+du 14 mai 2013 (FO 2013 N° 20) avec effet au 1 juin 2013 et A du 29 septembre 2014 (FO
+er
+2014 N° 40) avec effet au 1 janvier 2015
+
+740.100
 Tarifs
 
-Art. 5
+Art. 58)
 
 1
 
@@ -172,31 +207,15 @@ Les remplacements d'installations font l'objet de tarifs réduits.
 
 Les remplacements d'installations déjà subventionnées n'ont plus droit à de
 nouvelles subventions.
-
-6)
-
-7)
-
-2
-
-Teneur selon A du 20 décembre 2006 (FO 2006 N° 98), A du 15 décembre 2008 (FO 2008
-N° 57), A du 22 avril 2009 (FO 2009 N° 16) et A du 14 mai 2013 (FO 2013 N° 20) avec effet
-er
-au 1 juin 2013
-er
-Teneur selon A du 17 février 2010 (FO 2010 N° 7) avec effet rétroactif au 1 janvier 2010 et
-er
-A du 14 mai 2013 (FO 2013 N° 20) avec effet au 1 juin 2013
-
-740.100
 4
 
 Dans le cas de lotissements, les subventions pour bâtiments et installations
 sont réduites d'un facteur tenant compte de la répétitivité.
 5
 
-Si le calcul selon les tarifs de l'annexe 1 indique une valeur dépassant
-100.000 francs, la subvention est fixée au cas par cas.
+Si le calcul pour une mesure ou la somme de plusieurs mesures cumulées sur
+un même bâtiment selon les tarifs de l'annexe 1 dépassent une valeur totale
+de 100.000 francs, le montant octroyé est fixé de cas en cas.
 6
 
 La subvention ne sera en aucun cas supérieure à 60% du surcoût par rapport
@@ -215,7 +234,7 @@ Les dossiers incomplets ne seront pas traités.
 
 Promesse
 
-Art. 78) 1Après examen,
+Art. 79) 1Après examen,
 subventionnement.
 
 le
@@ -253,8 +272,8 @@ service peut refuser la subvention. La classe énergétique du CECB® relative �
 l'enveloppe du bâtiment est déterminante.
 Délais
 
-Art. 89) 1Aucune subvention n’est accordée pour des travaux déjà en cours ou
-achevés.
+Art. 810) 1Aucune subvention n’est accordée pour des travaux déjà en cours
+ou achevés.
 2
 
 Le service peut toutefois tolérer le début des travaux s'il n'est pas possible
@@ -269,6 +288,23 @@ prolongation n'a été accordée par le service, le droit à la subvention s'ét
 
 Sauf cas exceptionnel, la prolongation n’excédera pas une année.
 
+8)
+
+er
+
+Teneur selon A du 29 septembre 2014 (FO 2014 N° 40) avec effet au 1 janvier 2015
+Teneur selon A du 20 décembre 2006 (FO 2006 N° 98) et A du 14 mai 2013 (FO 2013 N°
+er
+20) avec effet au 1 juin 2013
+10)
+Teneur selon A du 11 février 2009 (FO 2009 N°6) et A du 17 février 2010 (FO 2010 N° 7)
+er
+avec effet rétroactif au 1 janvier 2010
+9)
+
+3
+
+740.100
 Contrôles
 
 Art. 9 1Après la fin des travaux et la mise en exploitation, un contrôle est
@@ -281,21 +317,6 @@ Dans certains cas, des contrôles intermédiaires, en cours de travaux, peuvent
 
 Toutes modifications en cours de chantier, non approuvées par le service
 avant leur réalisation, exposent le requérant à une annulation de subvention.
-
-8)
-
-9)
-
-Teneur selon A du 20 décembre 2006 (FO 2006 N° 98) et A du 14 mai 2013 (FO 2013 N°
-er
-20) avec effet au 1 juin 2013
-Teneur selon A du 11 février 2009 (FO 2009 N°6) et A du 17 février 2010 (FO 2010 N° 7)
-er
-avec effet rétroactif au 1 janvier 2010
-
-3
-
-740.100
 4
 
 Le service peut déléguer les tâches de contrôle à des mandataires.
@@ -351,7 +372,7 @@ Tant que les autorisations nécessaires n'auront pas été délivrées par les
 autorités compétentes, les versements ne seront pas effectués.
 Exécution
 
-Art. 1110) Le Département du développement territorial et de l'environnement
+Art. 1111) Le Département du développement territorial et de l'environnement
 est chargé de l'exécution du présent arrêté.
 
 Entrée en vigueur
@@ -368,49 +389,56 @@ Le présent arrêté entre en vigueur le 1er septembre 2004.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-Disposition transitoire à la modification du 20 décembre 200611)
-Les demandes de subvention déjà enregistrées par le service, avant la date
-d’entrée en vigueur du présent arrêté, sont traitées conformément à l’ancien
-droit.
+11)
 
-10)
+4
 
 La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
 attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
 er
 (FO 2013 N° 31), avec effet au 1 août 2013.
-11)
-FO 2006 N° 98
-
-4
 
 740.100
-Disposition transitoire à la modification du 28 novembre 200712)
-Les demandes de subventions déjà enregistrées par le service, avant la date
-d’entrée en vigueur du présent arrêté, sont traitées conformément à l’ancien
-droit.
-
-Disposition transitoire à la modification du 15 décembre 200813)
+Disposition transitoire à la modification du 20 décembre 200612)
 Les demandes de subvention déjà enregistrées par le service, avant la date
 d’entrée en vigueur du présent arrêté, sont traitées conformément à l’ancien
 droit.
 
-Disposition transitoire à la modification du 11 février 200914)
+Disposition transitoire à la modification du 28 novembre 200713)
+Les demandes de subventions déjà enregistrées par le service, avant la date
+d’entrée en vigueur du présent arrêté, sont traitées conformément à l’ancien
+droit.
+
+Disposition transitoire à la modification du 15 décembre 200814)
+Les demandes de subvention déjà enregistrées par le service, avant la date
+d’entrée en vigueur du présent arrêté, sont traitées conformément à l’ancien
+droit.
+
+Disposition transitoire à la modification du 11 février 200915)
 Les demandes de subvention déjà enregistrées par le service, avant le 1er
 janvier 2009, sont traitées conformément à l'ancien droit.
 
-Disposition transitoire à la modification du 14 mai 201315)
+Disposition transitoire à la modification du 14 mai 201316)
 L'obligation d'établir un CECB® pour obtenir une subvention entrera en vigueur
 trois mois après l'entrée en vigueur de la modification du 14 mai 2013.
 
+Disposition transitoire à la modification du 29 septembre 201417)
+Les demandes de subventions déjà enregistrées par le service, avant la date
+d'entrée en vigueur du présent arrêté, sont traitées conformément à l'ancien
+droit.
+
 12)
 
+FO 2006 N° 98
 FO 2007 N° 91
-FO 2008 N° 57
 14)
-FO 2009 N°6
+FO 2008 N° 57
 15)
+FO 2009 N° 6
+16)
 FO 2013 N° 20
+17)
+FO 2014 N° 40
 13)
 
 5
@@ -418,12 +446,146 @@ FO 2013 N° 20
 740.100
 ANNEXE
 PROGRAMME DE PROMOTION DU CANTON DE NEUCHÂTEL DANS LE
-DOMAINE DE L'ENERGIE, VALABLE DES JUIN 201311)
+DOMAINE DE L'ENERGIE, VALABLE DES JANVIER 201511)
 (SELON MODELE HARMONISE DES CANTONS)
 Domaine
 
-Critères d’accès
+Critères
+d’accès
 
+Exigences
+
+Complément au Voir
+Remplacement de
+Programme
+www.leprogramm fenêtre: idem Le
+Bâtiments
+ebatiments.ch
+Programme Bâtiments
+Bâtiment
+d’habitation
+(catégories I et II
+selon SIA 380/1)
+
+Tarifs des subventions aux
+propriétaires
+-
+
+Mur, sol, toit (contre
+extérieur ou enterrés à
+moins de 2 m): valeur
+2
+U ≤ 0.15 W/m K
+Paroi, sol, plafond
+(contre locaux non
+chauffés ou enterrés à
+plus de 2 m): valeur U
+2
+≤ 0.20 W/m K
+
+Gain de classe
+®
+CECB globale
+
+®
+
+Classe CECB
+globale A ou B
+
+Bâtiment
+d’habitation
+(catégories I et II
+selon SIA 380/1)
+
+Bâtiment
+d’habitation
+(catégories I et II
+selon SIA 380/1)
+
+Établissement du
+®
+CECB Plus par un
+expert agréé
+A la fin des travaux, la
+®
+classe CECB relative
+à l'enveloppe du
+bâtiment est D ou
+meilleure
+Établissement du
+®
+CECB Plus par un
+expert agréé
+A la fin des travaux, la
+®
+classe CECB relative
+à l'enveloppe du
+bâtiment est D ou
+meilleure
+
+Remplacement de fenêtre: 10
+2
+francs/m
+Mur, sol, toit (contre extérieur ou
+enterrés à moins de 2 m): 10
+2
+francs/m
+Paroi, sol, plafond (contre locaux
+non chauffés ou enterrés à plus de
+2
+2 m): 5 francs/m
+
+-
+
+Gain de 3 classes: 20 francs/m
+SRE
+
+2
+
+-
+
+Gain de 4 classes: 30 francs/m
+SRE
+
+2
+
+-
+
+Gain de 5 classes et plus: 40
+2
+francs/m SRE
+
+-
+
+Classe CECB globale B: 10
+2
+francs/m SRE
+
+-
+
+Classe CECB globale A: 25
+2
+francs/m SRE
+
+®
+
+®
+
+Au minimum 2 classes
+®
+CECB globales sont
+gagnées entre le début
+et la fin des travaux
+
+11)
+
+6
+
+Teneur selon A du 14 mai 2013 (FO 2013 N° 20) et A du 29 septembre 2014 (FO 2014 N°
+er
+40) avec effet au 1 janvier 2015
+
+740.100
 Bâtiment
 ®
 MINERGIE (y
@@ -432,49 +594,56 @@ installations)
 
 Bâtiment
 d’habitation
-(catégorie I et II
+(catégories I et II
 selon SIA 380/1)
 
-Exigences
-
-Tarifs des subventions aux
-propriétaires
-
-Construction neuve MINERGIE-P®
+Construction neuve
 avec label:
 ®
-- Villa individuelle:
 MINERGIE-P
-10.000 francs (forfait)
 ou
-- Villa jumelée ou en chaînette:
-2
+
 ®
+
+MINERGIE-P
+-
+
+Villa individuelle:
+10.000 francs (forfait)
+
+-
+
+Villa jumelée ou en chaînette:
+2
 50 francs/m SRE
-MINERGIE-A
 2
-max.
-180
-m
-par unité d’habitation
-avec l'exigence
-primaire identique
-- Habitat collectif:
-®
+max. 180 m par unité d’habitation
+
+-
+
+Habitat collectif:
 2
-à MINERGIE-P
 50 francs/m SRE
 2
 max. 130 m par logement
 2
 max. 800 m par immeuble
+
+®
+
+MINERGIE-A avec
+l'exigence primaire
+identique à
+®
+MINERGIE-P
+
 ®
 
 MINERGIE-A
 -
 
 Villa individuelle:
-15000 francs (forfait)
+15.000 francs (forfait)
 
 -
 
@@ -495,24 +664,15 @@ max. 130 m par logement
 max. 800 m par immeuble
 
 Les cas des lotissements sont réservés
-
-11)
-
-6
-
-Teneur selon A du 14 mai 2013 (FO 2013 n° 20)
-
-740.100
-Construction
-existante
+Construction existante
 modernisée avec
 label:
 MINERGIE
 
-®
-
 MINERGIE
 -
+
+®
 
 ®
 2
@@ -524,11 +684,12 @@ max. 200 m
 - Villa jumelée ou en chaînette: 40
 2
 
+ou
+
 francs/m SRE
 2
 max. 180 m par unité d’habitation
 
-ou
 ®
 
 MINERGIE-P
@@ -536,6 +697,13 @@ MINERGIE-P
 -
 
 ou
+®
+
+MINERGIE-A avec
+l'exigence primaire
+identique à
+®
+MINERGIE-P
 
 2
 
@@ -544,15 +712,6 @@ Habitat collectif: 40 francs/m SRE
 max. 130 m par logement
 2
 max. 800 m par immeuble
-
-®
-
-MINERGIE-A
-avec l'exigence
-primaire identique
-®
-à MINERGIE-P
-
 ®
 
 MINERGIE-P
@@ -617,104 +776,77 @@ Cette subvention cantonale s’additionne
 à celle du Programme national
 d’assainissement des bâtiments.
 Les cas des lotissements sont réservés
-Installation de
-capteurs
+
+7
+
+740.100
+Capteurs
 solaires
 thermiques
 
-Sur des bâtiments
-existants:
-®12)
+Essai de performance
+selon EN 12975-1/-2
+
+-
+
+Habitat individuel: 2.000 francs
+(forfait)
 
 - si CECB
 13)
 classe E ou
 meilleure
-ou
-- si MINERGIE
 
-®
-
-Essai de
-performance selon
-EN 12975-1/-2
 Garantie de
 performance
 SuisseEnergie
-La surface
-d'absorption doit
-être d’au moins 3
-2
-m
-
--
-
-Habitat
-(forfait)
-
-individuel:
-
-1.500
-
-francs
 
 -
 
 Habitat collectif (le forfait est le
 minimum)
-Capteurs tubulaires: 750 francs +
+
+ou
+
+La surface
+d'absorption doit être
 2
-150 francs/m
-Capteurs plats vitrés: 500 francs +
+d’au moins 3 m
+
+Bâtiment
+existant:
+®12)
+
+- si MINERGIE
+
+®
+
+Capteurs tubulaires: 2.000 francs +
 2
-100 francs/m
+280 francs/m
+Capteurs plats vitrés: 2.000 francs +
+2
+200 francs/m
 Capteurs plats non vitrés, sélectifs:
 2
-500 francs + 75 francs/m
+2.000 francs + 120 francs/m
 2
 
 Max. 7 m par unité d’habitation
-
-12)
-13)
-
-®
-
-®
-
-Le CECB Plus a valeur de CECB
-Classification relative à l'enveloppe du bâtiment
-
-7
-
-740.100
-Installation de
-chauffage
+Chauffage
 central
 automatique au
 bois (granulés
 et plaquettes)
 
-Dans des
-bâtiments
-existants dont le
-permis de
+Bâtiment existant
+dont le permis de
 construire est
 postérieur à
 2000:
 
 Label de qualité
 Energie-bois Suisse
-Garantie de
-performance
-SuisseEnergie
-
-®12)
-
-- si CECB
-13)
-classe F ou
-meilleure
 
 Puissance nominale jusqu’à 70 kW:
 -
@@ -723,57 +855,51 @@ Nouvelle installation: 1.000 francs +
 100 francs/kW, au minimum 3.500
 francs
 
+- si CECB
+13)
+classe F ou
+meilleure
+
 -
 
 Remplacement: 400 francs + 40
 francs/kW
 
--
-
-max. 50 W/m SRE pour bâtiment
-postérieur à 1980
-
--
-
-max. 70 W/m SRE pour bâtiment
-antérieur à 1980
-
 ou
+
+-
+
+®12)
+
 - si MINERGIE
+
+Garantie de
+performance
+SuisseEnergie
+
+Puissance nominale de 70 à 500 kW:
 
 ®
 
-2
-
-2
-
-Puissance nominale de 70 à 500 kW:
--
-
-ou
-Dans des
-bâtiments
-existants dont le
-permis de
-construire est
-antérieur à 2000
-dans tous les cas
-
-Emission de particules solides ≤50
-3
-mg/m
+Emission de particules solides selon
+normes OPAir
 Pour des installations équipées d’un
 filtre à particules, d’un électro filtre ou
 d’un laveur de gaz de fumée avec
 récupération de chaleur
+
+ou
+Bâtiment existant
+dont le permis de
+construire est
+antérieur à 2000
+dans tous les cas
+
 1) Installation ≤1000 MWh/a: 10.000
-francs + 55 francs/ MWh*a
+francs + 55 francs par MWh/a
 2) Installation >1000 MWh/a: 55.000
-francs + 10 francs/ MWh*a
-3)
-Installation
->2000
-MWh/a:
+francs + 10 francs par MWh/a
+3) Installation >2000 MWh/a:
 évaluation de cas en cas
 
 ou
@@ -787,35 +913,23 @@ particules, électro filtre ou laveur de
 gaz de fumée avec récupération de
 chaleur
 1) Installation ≤1000 MWh/a: 5.000
-francs + 50 francs/ MWh*a
+francs + 50 francs par MWh/a
 2) Installation >1000 MWh/a: 48.000
-francs + 7 francs/ MWh*a
-3)
-Installation
->2000
-MWh/a:
+francs + 7 francs par MWh/a
+3) Installation >2000 MWh/a:
 évaluation de cas en cas
 Puissance nominale supérieure à 500
 kW:
-Emission de particules solides ≤20
-3
-mg/m
+Emission de particules solides selon
+normes OPAir
 1) Installation ≤1000 MWh/a: 10.000
-francs + 55 francs/ MWh*a
+francs + 55 francs par MWh/a
 2) Installation >1000 MWh/a: 55.000
-francs + 10 francs/ MWh*a
-3)
-Installation
->2000
-MWh/a:
+francs + 10 francs par MWh/a
+3) Installation >2000 MWh/a:
 évaluation de cas en cas
-En cas de remplacement 40% des
-valeurs
 
 12)
-13)
-
-8
 
 ®
 
@@ -823,8 +937,46 @@ valeurs
 
 Le CECB Plus a valeur de CECB
 Classification relative à l'enveloppe du bâtiment
+12)
+®
+®
+Le CECB Plus a valeur de CECB
+13)
+Classification relative à l'enveloppe du bâtiment
+13)
+
+8
 
 740.100
+Les subventions sont calculées sur la
+base des puissances spécifiques
+maximales suivantes (pas valable pour
+les chaudières alimentant des réseaux
+de chaleur à distance):
+2
+
+-
+
+max. 50 W/m SRE pour bâtiment
+postérieur à 1980
+
+-
+
+max. 70 W/m SRE pour bâtiment
+antérieur à 1980
+
+2
+
+En cas de remplacement 40% des
+valeurs
+Le réseau doit être
+alimenté tout ou en
+partie par du bois ou
+des rejets thermiques
+
+Pour les propriétaires de réseaux:
+30 francs par MWh/a
+
 Réseau de
 chaleur à
 distance
@@ -833,76 +985,70 @@ Construction,
 extension ou
 densification
 
-Le réseau doit être
-alimenté tout ou en
-partie par du bois ou
-des rejets thermiques
-
-Pour les propriétaires de réseaux:
-30 francs/MWh*a
-
 Pompe à
 chaleur
 
-Remplacement
-de chauffages
-électriques dans
-des bâtiments
-existants
-
-Label de qualité
-international pour
+Bâtiment existant Label de qualité
+si remplacement international pour
+d'un chauffage
 pompes à chaleur
-
--
-
-Pompe à chaleur air-eau: 2.000
-francs (forfait)
-
--
-
-Pompe à chaleur sol/eau et eau/eau:
-1.700 francs + 70 francs/kW, au
-minimum 3.000 francs
-
+électrique
 Label de qualité des
 sondes géothermiques
 pour les entreprises de
 forage
-
-2
-
-max. 50 W/m SRE pour bâtiment
-postérieur à 1980
-
 Garantie de
 performance
 SuisseEnergie
+
 ®
 
 CECB Plus
 
-Bâtiments
-Etablissement par un
-existants
-expert agréé
-(catégories I, II,
-III et IV selon SIA
-380/1)
+Expertise
+énergétique
+pour bâtiment
+complexe
 
+Pompe à chaleur air-eau: 2.000
+francs (forfait)
+Pompe à chaleur sol/eau et eau/eau:
+1.700 francs + 70 francs/kW, au
+minimum 3.000 francs
+2
+
+max. 50 W/m SRE pour bâtiment
+postérieur à 1980
 2
 
 max. 70 W/m SRE pour bâtiment
 antérieur à 1980
+
+Bâtiment existant Etablissement par un
+(catégories I, II,
+expert agréé
+III et IV selon SIA
+380/1)
+
 -
 
 Catégorie II (habitat individuel): 700
-francs
+francs (forfait)
 
 -
 
 Catégories I (habitat collectif), III
 (administration) et IV (écoles): 1.000
-francs
+francs (forfait)
+
+Bâtiment existant Établissement selon
+pour lequel un
+cahier des charges du
+®
+CECB Plus ne
+service
+peut être établi
+
+1.000 francs (forfait)
 
 9
