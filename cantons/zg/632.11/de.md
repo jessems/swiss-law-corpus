@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "632.11"
 title: "Verordnung zum Steuergesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/632.11/versions/1055/show_as_json"
+version: "2015-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/632.11/versions/1383/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20254"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Verordnung<br>zum Steuergesetz
 
-Vom 30. Januar 2001 (Stand 1. Januar 2013)
+Vom 30. Januar 2001 (Stand 1. Januar 2015)
 
 Der Regierungsrat des Kantons Zug,
 
-gestützt auf §§ 7 Abs. 4, 14 Abs. 4, 20 Abs. 1, 45 Abs. 2, 54 Abs. 4, 156, 158 Abs. 1 und 233 des Steuergesetzes vom 25. Mai 2000[^1],
+gestützt auf §§ 7 Abs. 4, 14 Abs. 4, 20 Abs. 2, 54 Abs. 4, 156, 158 Abs. 1 und 233 des Steuergesetzes vom 25. Mai 2000[^1], \*
 
 beschliesst:
 
@@ -98,6 +98,8 @@ beschliesst:
 ###### § 9 Steuerfreie Einkünfte
 
 <sup>1</sup> Als steuerfreie Einkünfte gelten auch Renten der Militärversicherung, die vor dem 1. Januar 1994 zu laufen begannen oder fällig wurden.
+
+<sup>2</sup> Der Sold der Milizfeuerwehrleute ist bis zum Betrag von jährlich 5000 Franken steuerfrei für Dienstleistungen im Zusammenhang mit der Erfüllung der Kernaufgaben der Feuerwehr (Übungen, Pikettdienste, Kurse, Inspektionen und Ernstfalleinsätze zur Rettung, Brandbekämpfung, allgemeinen Schadenwehr, Elementarschadenbewältigung und dergleichen); ausgenommen sind Pauschalzulagen für Kader, Funktionszulagen sowie Entschädigungen für administrative Arbeiten und für Dienstleistungen, welche die Feuerwehr freiwillig erbringt. \*
 
 ###### § 10 Berufsauslagen
 
@@ -326,7 +328,7 @@ beschliesst:
 
 ###### § 36 Skonto
 
-<sup>1</sup> Natürliche Personen, die bis zum 31. Juli des laufenden Steuerjahres die ganze provisorische Jahressteuer bezahlen, erhalten einen Skonto von 2 Prozent.
+<sup>1</sup> Natürliche Personen, die bis zum 31. Juli des laufenden Steuerjahres die ganze provisorische Jahressteuer bezahlen, erhalten einen Skonto von 1 Prozent. \*
 
 <sup>2</sup> Die Finanzdirektion kann den Skonto bei wesentlich geänderten Verhältnissen auf maximal 3 Prozent erhöhen.
 
@@ -515,13 +517,18 @@ GS 27, 1
 | 02.10.2012 | 01.01.2013 | § 19<sup>bis</sup> | eingefügt | GS 31, 631 |
 | 02.10.2012 | 01.01.2013 | § 31<sup>bis</sup> | eingefügt | GS 31, 631 |
 | 02.10.2012 | 01.01.2013 | § 56 | aufgehoben | GS 31, 631 |
+| 19.08.2014 | 01.01.2015 | Ingress | geändert | GS 2014/045 |
+| 19.08.2014 | 01.01.2015 | § 9 Abs. 2 | eingefügt | GS 2014/045 |
+| 25.11.2014 | 01.01.2015 | § 36 Abs. 1 | geändert | GS 2014/061 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 30.01.2001 | 01.01.2001 | Erstfassung | GS 27, 1 |
+| Ingress | 19.08.2014 | 01.01.2015 | geändert | GS 2014/045 |
 | § 2 | 28.11.2006 | 01.01.2007 | aufgehoben | GS 28, 869 |
+| § 9 Abs. 2 | 19.08.2014 | 01.01.2015 | eingefügt | GS 2014/045 |
 | § 11 | 28.11.2006 | 01.01.2007 | aufgehoben | GS 28, 869 |
 | § 13 Abs. 3, a) | 01.12.2009 | 01.01.2010 | aufgehoben | GS 30, 341 |
 | § 14 Abs. 1 | 02.10.2007 | 01.01.2008 | geändert | GS 29, 349 |
@@ -544,6 +551,7 @@ GS 27, 1
 | § 19<sup>bis</sup> | 02.10.2012 | 01.01.2013 | eingefügt | GS 31, 631 |
 | § 26 | 28.11.2006 | 01.01.2007 | aufgehoben | GS 28, 869 |
 | § 31<sup>bis</sup> | 02.10.2012 | 01.01.2013 | eingefügt | GS 31, 631 |
+| § 36 Abs. 1 | 25.11.2014 | 01.01.2015 | geändert | GS 2014/061 |
 | § 47<sup>bis</sup> | 09.12.2008 | 01.01.2009 | eingefügt | GS 29, 1029 |
 | § 56 | 28.11.2006 | 01.01.2007 | aufgehoben | GS 28, 869 |
 | § 56 | 07.12.2010 | 01.01.2011 | wieder in Kraft | GS 30, 791 |
