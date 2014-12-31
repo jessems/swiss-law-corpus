@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/683"
 title: "Verordnung vom 26. November 2003 über die ausserdienstliche Tätigkeit in den militärischen Gesellschaften und Dachverbänden (VATV)"
 short: "VATV"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/683/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-683-20070101-de-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/683/20150101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-683-20150101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 über die ausserdienstliche Tätigkeit
 in den militärischen Gesellschaften und Dachverbänden
 (VATV)
-vom 26. November 2003 (Stand am 5. Dezember 2006)
+vom 26. November 2003 (Stand am 1. Januar 2015)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 62 Absatz 3 und 150 Absatz 1 des Militärgesetzes
@@ -50,8 +50,8 @@ d.
 den ausserdienstlichen Militärsport.
 
 3 Die freiwillige ausserdienstliche Tätigkeit erfolgt in den vom Bund anerkannten
-
 militärischen Gesellschaften und Dachverbänden sowie diesen angehörenden Vereinen und Sektionen.
+
 Art. 2
 
 Zweck
@@ -75,6 +75,10 @@ d.
 
 Förderung der eigenen körperlichen Leistungsfähigkeit.
 
+2 Im
+
+Rahmen der freiwilligen ausserdienstlichen Tätigkeit sind auch der Milizgedanke, die Kameradschaft sowie das Zusammengehörigkeitsgefühl zu fördern.
+
 AS 2003 4719
 1
 SR 510.10
@@ -83,11 +87,8 @@ SR 510.10
 
 512.30
 
-Ausbildung
+Militärische Ausbildung
 
-2 Im
-
-Rahmen der freiwilligen ausserdienstlichen Tätigkeit sind auch der Milizgedanke, die Kameradschaft sowie das Zusammengehörigkeitsgefühl zu fördern.
 Art. 3
 
 Aufsicht
@@ -155,14 +156,15 @@ ihren Vereinen oder Sektionen durchgeführte freiwillige ausserdienstliche Täti
 3 Das VBS kann auch militärische Gesellschaften anerkennen, deren Zweck den
 
 Anforderungen dieser Verordnung entspricht.
+
 2
 
 2
 
 SR 210
 
-Ausserdienstliche Tätigkeit in den militärischen Gesellschaften
-und Dachverbänden - V
+Ausserdienstliche Tätigkeit
+in den militärischen Gesellschaften und Dachverbänden. V
 
 Art. 7
 
@@ -242,12 +244,13 @@ SR 210
 
 512.30
 
-Ausbildung
+Militärische Ausbildung
 
 4. Abschnitt: Leistungen des Bundes
 Art. 10
 
-Armeematerial, Infrastruktur und Fachpersonal
+Armeematerial, bundeseigene Infrastruktur, Fachpersonal
+und Gutscheine4
 
 1 Das VBS stellt im Rahmen seiner Möglichkeiten Armeematerial, Infrastruktur und
 
@@ -260,10 +263,18 @@ b.
 
 den Organisatoren entsprechend ausgebildetes Personal zur Verfügung steht.
 
-2 Das Armeematerial, die Infrastruktur und das Fachpersonal wird kostenlos zur
+2 Das Armeematerial, die bundeseigene Infrastruktur und das Fachpersonal werden
 
-Verfügung gestellt. Bei Einsätzen zu Gunsten Dritter haben die Organisatoren
-Gebühren nach der Verordnung des VBS vom 9. Dezember 19984 über die Gebühren für Dienstleistungen zu entrichten.
+kostenlos zur Verfügung gestellt. Bei Einsätzen zugunsten Dritter haben die Organisatoren Gebühren nach der Gebührenverordnung VBS vom 8. November 20065 zu
+entrichten.6
+3 Die Funktionärinnen und Funktionäre sowie die Teilnehmerinnen und Teilnehmer
+
+an ausserdienstlichen Tätigkeiten erhalten auf Antrag einen Gutschein zum Bezug
+eines Halbtax-Bahnbilletts zweiter Klasse für die Reise vom Wohnort an den Ort der
+ausserdienstlichen Tätigkeit und zurück.7
+4 Das VBS regelt die administrativen Einzelheiten hinsichtlich der Abgabe von
+Armeematerial.8
+
 Art. 11
 
 Finanzielle Entschädigung
@@ -278,10 +289,33 @@ gerichtet. Anerkannte militärische Gesellschaften, die keinem Dachverband unter
 3 Die Entschädigungen werden nur ausgerichtet, wenn eine bewilligte freiwillige
 
 ausserdienstliche Tätigkeit in der Schweiz durchgeführt wurde.
-4 Die Entschädigungen müssen zu Gunsten der Mitglieder der Gesellschaften und
+4 Die Entschädigungen müssen zugunsten der Mitglieder der Gesellschaften und
 
 Dachverbände sowie diesen angehörenden Vereinen und Sektionen verwendet werden.
 5 Die Entschädigungen bemessen sich nach der Zahl:
+
+4
+5
+6
+7
+8
+
+4
+
+Fassung gemäss Ziff. II 1 der V vom 28. Nov. 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 4493).
+SR 172.045.103
+Fassung gemäss Ziff. II 1 der V vom 28. Nov. 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 4493).
+Eingefügt durch Ziff. II 1 der V vom 28. Nov. 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 4493).
+Eingefügt durch Ziff. II 1 der V vom 28. Nov. 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 4493).
+
+Ausserdienstliche Tätigkeit
+in den militärischen Gesellschaften und Dachverbänden. V
+
+512.30
 
 a.
 
@@ -301,19 +335,6 @@ Privatmaterial und zivile Motorfahrzeuge
 2 Für Verlust, Ersatz und Reparatur von privaten Sport- und Wettkampfausrüstungs-
 
 gegenständen sowie von weiterem Privatmaterial übernimmt der Bund keine Haftung.
-
-4
-
-4
-
-[AS 1991 91, 1997 2779 Ziff. II 27, 1998 2653, 2002 127. AS 2006 4647 Art. 8].
-Siehe heute: die Gebührenverordnung VBS vom 8. Nov. 2006 (SR 172.045.103).
-
-Ausserdienstliche Tätigkeit in den militärischen Gesellschaften
-und Dachverbänden - V
-
-512.30
-
 3 Die Verwendung von zivilen Fahrzeugen erfolgt auf Kosten und Gefahr der aner-
 
 kannten Gesellschaften und Dachverbände sowie der diesen angehörenden Vereinen
@@ -350,6 +371,11 @@ deren Mitglieder
 Artikel 6 anerkannten Gesellschaften und Dachverbänden, die sich den
 Vorschriften dieser Verordnung oder den Anordnungen der Aufsichtsbehörde nicht
 unterziehen, kann die Anerkennung durch das VBS entzogen werden.
+5
+
+512.30
+
+Militärische Ausbildung
 
 2 Die Gruppe Verteidigung kann Massnahmen gegen Gesellschaften, Dachverbände
 
@@ -377,14 +403,9 @@ Massnahmen gegen die Dachorganisation
 
 Das VBS kann der Dachorganisation nach Artikel 7 die Anerkennung entziehen,
 wenn sie die Vorschriften dieser Verordnung nicht befolgt.
-5
 
-512.30
-
-Ausbildung
-
-7. Abschnitt:5 ...
-Art. 17 und 18
+7. Abschnitt: ...
+Art. 17 und 189
 
 8. Abschnitt: Schlussbestimmungen
 Art. 19
@@ -396,7 +417,7 @@ Art. 20
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 7. Dezember 19986 über die ausserdienstliche Ausbildung in
+Die Verordnung vom 7. Dezember 199810 über die ausserdienstliche Ausbildung in
 den militärischen Gesellschaften und Dachverbänden wird aufgehoben.
 Art. 21
 
@@ -404,13 +425,12 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2004 in Kraft.
 
-5
+9
+
+10
 
 6
 
-6
-
-Aufgehoben durch Ziff. II 36 der V vom 8. Nov. 2006 über die Anpassung von
-Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, mit Wirkung seit
+Aufgehoben durch Ziff. II 36 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, mit Wirkung seit
 1. Jan. 2007 (AS 2006 4705).
 [AS 1999 1323]

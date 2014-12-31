@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/683"
 title: "Ordonnance du 26 novembre 2003 concernant l'activité hors du service des sociétés et des associations faîtières militaires (OAAFM)"
 short: "OAAFM"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/683/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-683-20070101-fr-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/683/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-683-20150101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des sociétés et des associations faîtières militaires
 512.30
 
 (OAAFM)
-du 26 novembre 2003 (Etat le 5 décembre 2006)
+du 26 novembre 2003 (Etat le 1er janvier 2015)
 
 Le Conseil fédéral suisse,
 vu les art. 62, al. 3, et 150, al. 1, de la loi fédérale du 3 février 1995 sur l’armée et
@@ -171,7 +171,7 @@ l’activité volontaire hors du service exercée dans leurs associations ou leu
 
 RS 210
 
-Activité hors du service des sociétés et des associations faîtières militaires - O
+Activité hors du service des sociétés et des associations faîtières militaires. O
 
 512.30
 
@@ -264,7 +264,8 @@ Prestations de la Confédération
 
 Art. 10
 
-Matériel de l’armée, infrastructure et spécialistes
+Matériel de l’armée, infrastructure appartenant à la Confédération,
+spécialistes et bons4
 
 1 Dans les limites de ses possibilités, le DDPS met à la disposition des organisateurs
 
@@ -277,11 +278,17 @@ b.
 
 les organisateurs disposent de personnel instruit en conséquence.
 
-2 Le matériel de l’armée, l’infrastructure et les spécialistes sont mis à disposition
+2 Le matériel de l’armée, l’infrastructure appartenant à la Confédération et les spécialistes sont mis gratuitement à la disposition des organisateurs. Lors d’engagements en faveur de tiers, les organisateurs doivent payer les taxes prévues par
+l’ordonnance du 8 novembre 2006 sur les émoluments du DDPS5.6
+3 Les fonctionnaires et les participants à une activité hors du service qui en font la
 
-gratuitement. Lors d’engagements en faveur de tiers, les organisateurs doivent payer
-des taxes selon l’ordonnance du DDPS du 9 décembre 1998 concernant les taxes et
-émoluments perçus en échange de prestations4.
+demande reçoivent un bon pour un billet de train demi-tarif en 2e classe pour se
+rendre depuis leur domicile au lieu de l’activité et en revenir.7
+4 Le
+
+DDPS règle les modalités administratives pour la remise de matériel de
+l’armée.8
+
 Art. 11
 
 Indemnités
@@ -303,11 +310,32 @@ associations faîtières ainsi que de leurs associations et sections.
 
 a.
 
+4
+5
+6
+7
+8
+
+4
+
 des membres des sociétés et des associations faîtières reconnues ainsi que de
 leurs associations et sections ayant le droit de participer, en vertu de l’art. 8,
 et
+Nouvelle teneur selon le ch. II 1 de l’O du 28 nov. 2014, en vigueur depuis le
+1er janv. 2015 (RO 2014 4493).
+RS 172.045.103
+Nouvelle teneur selon le ch. II 1 de l’O du 28 nov. 2014, en vigueur depuis le
+1er janv. 2015 (RO 2014 4493).
+Introduit par le ch. II 1 de l’O du 28 nov. 2014, en vigueur depuis le 1er janv. 2015
+(RO 2014 4493).
+Introduit par le ch. II 1 de l’O du 28 nov. 2014, en vigueur depuis le 1er janv. 2015
+(RO 2014 4493).
+
+Activité hors du service des sociétés et des associations faîtières militaires. O
 
 b.
+
+512.30
 
 des militaires participant à l’activité volontaire hors du service, compte tenu
 de l’importance relative des différents domaines d’activité.
@@ -325,15 +353,6 @@ matériel privé.
 
 associations faîtières reconnues et de leurs associations et sections.
 
-4
-
-4
-
-[RO 1999 662. RO 2006 4787 ch. I 1]. Voir actuellement l’O du 8 nov. 2006 sur les
-émoluments du DDPS (RS 172.045.103).
-
-Activité hors du service des sociétés et des associations faîtières militaires - O
-
 Section 5
 
 Assurances
@@ -341,8 +360,6 @@ Assurances
 Art. 13
 
 Assurance-accidents
-
-512.30
 
 1 Les militaires et les anciens militaires qui, en vertu de l’art. 4 participent à une
 
@@ -382,6 +399,11 @@ retenir ou supprimer des prestations de la Confédération;
 b.
 
 ne plus mettre à disposition du matériel de l’armée et de l’infrastructure;
+5
+
+512.30
+
+Instruction
 
 c.
 
@@ -399,17 +421,11 @@ Mesures contre l’organisation faîtière
 Le DDPS peut retirer la reconnaissance accordée à l’organisation faîtière en vertu de
 l’art. 7 si cette dernière ne respecte pas les prescriptions de la présente ordonnance.
 
-5
+Section 7
 
-512.30
+…
 
-Section 75
-
-Instruction
-
-...
-
-Art. 17 et 18
+Art. 17 et 189
 
 Section 8
 
@@ -425,20 +441,18 @@ Art. 20
 Abrogation du droit en vigueur
 
 L’ordonnance du 7 décembre 1998 concernant l’instruction hors du service des
-sociétés et des associations faîtières militaires6 est abrogée.
+sociétés et des associations faîtières militaires10 est abrogée.
 Art. 21
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2004.
 
-5
+9
+10
 
 6
 
-6
-
-Abrogée par le ch. II 36 de l’O du 8 nov. 2006 portant adaptation d’ordonnances du
-Conseil fédéral à la révision totale de la procédure fédérale, avec effet au 1er janv. 2007
-(RO 2006 4705).
+Abrogés par le ch. II 36 de l’O du 8 nov. 2006 portant adaptation d’O du CF à la révision
+totale de la procédure fédérale, avec effet au 1er janv. 2007 (RO 2006 4705).
 [RO 1999 1323]
