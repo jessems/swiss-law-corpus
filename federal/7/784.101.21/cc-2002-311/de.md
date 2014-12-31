@@ -4,8 +4,8 @@ sr: "784.101.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/311"
 title: "Verordnung des Bundesamtes für Kommunikation vom 14. Juni 2002 über Fernmeldeanlagen"
 lang: "de"
-version: "2014-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20140501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20140501-de-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20150101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20150101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ des Bundesamtes für Kommunikation
 
 784.101.21
 
-vom 14. Juni 2002 (Stand am 1. Mai 2014)
+vom 14. Juni 2002 (Stand am 1. Januar 2015)
 
 Das Bundesamt für Kommunikation (BAKOM),
 gestützt auf Artikel 31 Absätze 2 und 5 des Fernmeldegesetzes vom 30. April 19971
@@ -24,6 +24,7 @@ und auf die Artikel 3, 7 Absatz 4, 9 Absatz 4, 11 Absatz 3, 16a Absatz 3, 20a,
 21 Absatz 4bis und 31 Absatz 1 der Verordnung vom 14. Juni 20022
 über Fernmeldeanlagen (FAV),3
 verordnet:
+
 Art. 1
 
 Grundlegende Anforderungen und Schnittstellen
@@ -46,12 +47,7 @@ Leitungsgebundene Fernmeldeeinrichtungen mit PLC-Technologie
 Die technischen und administrativen Vorschriften zum Erstellen und zum Betreiben
 von leitungsgebundenen Fernmeldeeinrichtungen mit PLC-Technologie gemäss
 Artikel 5a FAV sind in Anhang 5 aufgeführt.
-Art. 1b6
 
-Störende Fernmeldeanlagen sowie Ortungs- und
-Überwachungssysteme zur Gewährung der öffentlichen Sicherheit
-
-Um eine Konzession für das Anbieten und Inverkehrbringen von störenden Fernmeldeanlagen sowie von Ortungs- und Überwachungssystemen, die im Interesse der
 AS 2002 2111
 1
 SR 784.10
@@ -65,16 +61,18 @@ SR 784.101.113
 5
 Eingefügt durch Ziff. I der V des BAKOM vom 6. Nov. 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 5839).
-6
-Eingefügt durch Ziff. I der V des BAKOM vom 26. Nov. 2012, in Kraft seit 1. Jan. 2013
-(AS 2012 6565).
 
 1
 
 784.101.21
+Art. 1b6
 
 Fernmeldeverkehr
 
+Störende Fernmeldeanlagen sowie Ortungs- und
+Überwachungssysteme zur Gewährung der öffentlichen Sicherheit
+
+Um eine Konzession für das Anbieten und Inverkehrbringen von störenden Fernmeldeanlagen sowie von Ortungs- und Überwachungssystemen, die im Interesse der
 öffentlichen Sicherheit eingesetzt werden, erwerben zu können, muss die Gesuchstellerin oder der Gesuchsteller über eine technische Leiterin oder einen technischen
 Leiter nach Artikel 39 Absatz 2 der Verordnung vom 9. März 20077 über Frequenzmanagement und Funkkonzessionen (FKV) verfügen. Artikel 39 Absatz 3 FKV gilt
 sinngemäss.
@@ -88,6 +86,13 @@ tion für alle Anlagen, die mit der notifizierten Anlage identisch sind, unabhä
 von der notifizierenden Person.8
 2 Die Notifikation verleiht der notifizierenden Person kein ausschliessliches Recht.9
 3 Sie enthält insbesondere folgende Informationen:
+
+6
+7
+8
+9
+
+2
 
 a.
 
@@ -135,7 +140,19 @@ k.
 
 Übertragungsprotokoll;
 
+Eingefügt durch Ziff. I der V des BAKOM vom 26. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6565).
+SR 784.102.1
+Fassung gemäss Ziff. I der V des BAKOM vom 30. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 7081).
+Fassung gemäss Ziff. I der V des BAKOM vom 30. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 7081).
+
+Fernmeldeanlagen. V des BAKOM
+
 l.
+
+784.101.21
 
 Tastverhältnis (duty cycle);
 
@@ -144,28 +161,6 @@ m. Antennentyp.10
 
 ten Vorschriften, technischen Normen oder anderen Spezifikationen verfügt, hat die
 notifizierende Person ihm diese vorübergehend unentgeltlich zur Verfügung zu stellen.
-7
-8
-9
-10
-11
-
-2
-
-SR 784.102.1
-Fassung gemäss Ziff. I der V des BAKOM vom 30. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 7081).
-Fassung gemäss Ziff. I der V des BAKOM vom 30. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 7081).
-Fassung gemäss Ziff. I der V des BAKOM vom 30. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 7081).
-Ausdruck gemäss Ziff. I der V des BAKOM vom 6. Nov. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 5839). Die Anpassung wurde im ganzen Erlass berücksichtigt.
-
-Fernmeldeanlagen. V des BAKOM
-
-784.101.21
-
 5 Die in Artikel 9 Absatz 2 FAV genannte Frist läuft ab dem Zeitpunkt, zu dem die
 
 notifizierende Person dem BAKOM alle in den Absätzen 3 und 4 aufgeführten
@@ -214,6 +209,26 @@ Fernmeldeendeinrichtungen müssen mit hinreichenden Informationen zur
 Identifizierung der Schnittstellen der Fernmeldenetze versehen sein, an die sie
 angeschlossen werden können.
 
+10
+11
+12
+13
+
+Fassung gemäss Ziff. I der V des BAKOM vom 30. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 7081).
+Ausdruck gemäss Ziff. I der V des BAKOM vom 6. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 5839). Die Anpassung wurde im ganzen Erlass berücksichtigt.
+Fassung gemäss Ziff. I der V des BAKOM vom 28. April 2008, in Kraft seit
+15. Mai 2008 (AS 2008 1907).
+Eingefügt durch Ziff. I der V des BAKOM vom 28. April 2008, in Kraft seit
+15. Mai 2008 (AS 2008 1907).
+
+3
+
+784.101.21
+
+Fernmeldeverkehr
+
 4 Die in den Absätzen 1, 2 und 3 genannten Informationen müssen deutlich sichtbar
 
 sein.
@@ -221,24 +236,7 @@ sein.
 
 Fernmeldeanlagen angeboten oder in Verkehr gebracht werden. In zweisprachigen
 Orten müssen sie in beiden Amtssprachen abgefasst sein.14
-
-12
-13
-14
-
-Fassung gemäss Ziff. I der V des BAKOM vom 28. April 2008, in Kraft seit
-15. Mai 2008 (AS 2008 1907).
-Eingefügt durch Ziff. I der V des BAKOM vom 28. April 2008, in Kraft seit
-15. Mai 2008 (AS 2008 1907).
-Fassung gemäss Ziff. I der V des BAKOM vom 30. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 7081).
-
-3
-
-784.101.21
 Art. 3a15
-
-Fernmeldeverkehr
 
 Konformitätskennzeichen
 
@@ -276,6 +274,12 @@ SAS-aaaa X
 2 In den in Absatz 1 aufgeführten Darstellungen haben die Ziffern und Buchstaben
 
 folgende Bedeutung:
+
+14
+15
+
+4
+
 a.
 
 SAS-aaaa: die durch die schweizerische Akkreditierungsstelle zugeteilte
@@ -289,6 +293,15 @@ Geräteprüfungen,
 2. IV im Falle des Verfahrens Konstruktionsunterlagen,
 3. V im Falle des Verfahrens umfassende Qualitätssicherung.
 
+Fassung gemäss Ziff. I der V des BAKOM vom 30. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 7081).
+Eingefügt durch Ziff. I der V des BAKOM vom 28. April 2008, in Kraft seit
+15. Mai 2008 (AS 2008 1907).
+
+784.101.21
+
+Fernmeldeanlagen. V des BAKOM
+
 Art. 516
 
 Identifikation der Anlagenklassen
@@ -296,21 +309,6 @@ Identifikation der Anlagenklassen
 1 Für die Identifikation der Anlagenklasse (Art. 21 Abs. 1 Bst. d FAV) wird fol-
 
 gende Darstellung benutzt:
-
-15
-16
-
-4
-
-Eingefügt durch Ziff. I der V des BAKOM vom 28. April 2008, in Kraft seit
-15. Mai 2008 (AS 2008 1907).
-Fassung gemäss Ziff. I der V des BAKOM vom 28. April 2008, in Kraft seit
-15. Mai 2008 (AS 2008 1907).
-
-784.101.21
-
-Fernmeldeanlagen. V des BAKOM
-
 Geräte-/Anlagenkategorie
 
 Identifikation
@@ -324,7 +322,7 @@ Keine
 
 2 Die Identifikation der Anlagenklasse muss das Konformitätskennzeichen begleiten
 
-und die gleiche Höhe aufweisen.17
+und die gleiche, mindestens aber eine Höhe von 5 Millimeter aufweisen.17
 Art. 6
 
 Abgabe von Fernmeldeanlagen
@@ -347,35 +345,35 @@ Händler gegen Quittung.
 sowie Adresse und Unterschrift der Person enthalten, welcher die Fernmeldeanlagen
 abgegeben wurden; gegebenenfalls ist auch die Nummer der vorgewiesenen Konzession in die Quittung einzutragen. Die Quittung muss nicht unterzeichnet werden,
 wenn die Anlagen per Post zugestellt werden.
+
+16
+17
+
+18
+19
+
+Fassung gemäss Ziff. I der V des BAKOM vom 28. April 2008, in Kraft seit
+15. Mai 2008 (AS 2008 1907).
+Eingefügt durch Ziff. I der V des BAKOM vom 7. April 2011 (AS 2011 1391).
+Fassung gemäss Ziff. I der V des BAKOM vom 24. Nov. 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 4357).
+Fassung gemäss Ziff. I der V des BAKOM vom 17. Aug. 2009, in Kraft seit 1. Sept. 2009
+(AS 2009 4229).
+SR 784.102.1
+
+5
+
+784.101.21
+
+Fernmeldeverkehr
+
 4 Wer eine der in den Absätzen 1 und 2 erwähnten Fernmeldeanlagen abgibt, muss
 
 die Quittung zwei Jahre aufbewahren.
 5 Wer Anlagen nach Artikel 6 Absatz 4 FAV abgibt, muss die Belege zur Inver-
 
 kehrbringung, insbesondere Lieferschein und Rechnung, fünf Jahre aufbewahren.20
-
-17
-
-18
-19
-20
-
-Eingefügt durch Ziff. I der V des BAKOM vom 7. April 2011 (AS 2011 1391).
-Fassung gemäss Ziff. I der V des BAKOM vom 5. Sept. 2011, in Kraft seit 1. Okt. 2011
-(AS 2011 4339).
-Fassung gemäss Ziff. I der V des BAKOM vom 17. Aug. 2009, in Kraft seit 1. Sept. 2009
-(AS 2009 4229).
-SR 784.102.1
-Eingefügt durch Ziff. I der V des BAKOM vom 19. Mai 2003 (AS 2003 1490). Fassung
-gemäss Ziff. I der V des BAKOM vom 9. März 2007, in Kraft seit 1. April 2007
-(AS 2007 1001).
-
-5
-
-784.101.21
 Art. 6a21
-
-Fernmeldeverkehr
 
 Inbetriebnahme und Betreiben von gebrauchten Fernmeldeanlagen
 
@@ -385,8 +383,8 @@ Art. 722
 
 Regelung bei Änderung der durch das BAKOM
 bezeichneten technischen Normen
-(Art. 31 Abs. 2 Bst. a FMG)
 
+(Art. 31 Abs. 2 Bst. a FMG)
 1 Bei Änderung einer bezeichneten technischen Norm bestimmt das BAKOM das
 
 Datum, ab welchem die neue Version die Vermutung der Konformität zu den grundlegenden Anforderungen vermittelt und ab welchem Datum die vorangegangene
@@ -407,7 +405,27 @@ Vermutung der Konformität zu den grundlegenden Anforderungen vermittelt, stattg
 
 FAV durchlaufen haben, ist je nach angewendeter technischer Norm Absatz 2 oder 3
 anwendbar.
+
+20
+
+21
+22
+
+6
+
+Eingefügt durch Ziff. I der V des BAKOM vom 19. Mai 2003 (AS 2003 1490). Fassung
+gemäss Ziff. I der V des BAKOM vom 9. März 2007, in Kraft seit 1. April 2007
+(AS 2007 1001).
+Eingefügt durch Ziff. I der V des BAKOM vom 9. März 2007, in Kraft seit 1. April 2007
+(AS 2007 1001).
+Fassung gemäss Ziff. I der V des BAKOM vom 7. April 2011, in Kraft seit 1. Mai 2011
+(AS 2011 1391).
+
+Fernmeldeanlagen. V des BAKOM
+
 Art. 8
+
+784.101.21
 
 Regelung bei Anwendung von zusätzlichen grundlegenden
 Anforderungen
@@ -418,22 +436,7 @@ Fernmeldeanlagen, sofern keine gegenteilige Regelung vorliegt, innerhalb eines
 Jahres seit dem Inkrafttreten der Entscheidung noch angeboten und in Verkehr
 gebracht werden, auch wenn sie die neuen grundlegenden Anforderungen nicht
 erfüllen.
-
-21
-22
-
-6
-
-Eingefügt durch Ziff. I der V des BAKOM vom 9. März 2007, in Kraft seit 1. April 2007
-(AS 2007 1001).
-Fassung gemäss Ziff. I der V des BAKOM vom 7. April 2011, in Kraft seit 1. Mai 2011
-(AS 2011 1391).
-
-Fernmeldeanlagen. V des BAKOM
-
 Art. 9
-
-784.101.21
 
 Aufhebung bisherigen Rechts
 
@@ -586,7 +589,7 @@ Betriebsfunkanlagen PMR/PAMR
 Intelligente Transportsysteme (ITS)
 Endgeräte für das weltweite Seenot- und Sicherheitsfunksystem
 Maritime Kommunikation
-Maritime Navigation
+Maritime Radionavigation
 Wettersonden
 Wetterradar
 Wind-Profiler
@@ -600,7 +603,7 @@ Satellitennavigationssysteme (RNSS)
 4
 1
 10
-14
+15
 7
 20
 11
@@ -611,7 +614,7 @@ Satellitennavigationssysteme (RNSS)
 3
 6
 6
-6
+7
 3
 4
 3
@@ -631,8 +634,9 @@ BAKOM vom 7. April 2011 (AS 2011 1391), vom 5. Sept. 2011 (AS 2011 4339),
 Ziff. I der V des BAKOM vom 14. Nov. 2011 (AS 2011 5265), vom 12. April 2012
 (AS 2012 1921), vom 13. Aug. 2012 (AS 2012 4337), Ziff. II der V des BAKOM vom
 26. Nov. 2012 (AS 2012 6565), Ziff. I der V des BAKOM vom 12. Aug. 2013
-(AS 2013 2649), vom 25. Nov. 2013 (AS 2013 4129) und vom 8. April 2014, in Kraft seit
-1. Mai 2014 (AS 2014 919).
+(AS 2013 2649), vom 25. Nov. 2013 (AS 2013 4129), vom 8. April 2014 (AS 2014 919)
+und Ziff. II der V des BAKOM vom 24. Nov. 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 4357).
 Die vorgeschriebenen Schnittstellen können beim Bundesamt für Kommunikation,
 Zukunftstrasse 44, Postfach, 2501 Biel, oder unter www.bakom.ch > Das BAKOM >
 Rechtliche Grundlagen > Vollzugspraxis > Geräte & Anlagen > Technische Schnittstellenanforderungen (RIR) bezogen werden.
@@ -679,7 +683,7 @@ Allgemeiner Kurzstreckenfunk
 Drahtlose Mikrofonanlagen
 Breitband-Datenübertragungssysteme
 Hochfrequenz-Identifikationsanlagen (RFID)
-Transport- und Verkehrstelematik
+Transport- und Verkehrstelematik (TTT)
 Drahtlose Audioanlagen
 Fernsteuern, Fernmessen und Datenübertragung mit höheren Leistungen
 Ultra-Breitband-Anwendungen (UWB)
@@ -689,22 +693,22 @@ Funkortung (zivil)
 
 9
 8
-9
-11
-9
 10
+11
+9
+11
 6
-13
-17
-11
-7
-7
-11
+14
+18
+12
+8
+8
+12
 9
 7
 8
 6
-4
+5
 
 10
 
@@ -743,6 +747,7 @@ Anhang 430
 
 Konformitätskennzeichen nach Artikel 21 Absatz 1 Buchstabe e
 FAV
+
 1
 
 Schweizerisches Konformitätskennzeichen
