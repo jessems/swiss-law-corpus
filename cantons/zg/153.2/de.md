@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.2"
 title: "Verordnung über die Ämterzuteilung"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/108354/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/108356/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20426"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Zug
 
 Verordnung
 über die Ämterzuteilung
-Vom 9. Dezember 1998 (Stand 1. August 2013)
+Vom 9. Dezember 1998 (Stand 1. Januar 2015)
 
 Der Regierungsrat des Kantons Zug,
 gestützt auf § 3 Abs. 5 des Gesetzes über die Organisation der Staatsverwaltung vom 29. Oktober 19981),
@@ -138,11 +138,9 @@ Gesundheitsdirektion
 Die Gesundheitsdirektion gliedert sich in folgende Ämter:
 1.
 Direktionssekretariat
-2.
-Medizinalamt
+2. * Amt für Gesundheit
 3. * Ambulante Psychiatrische Dienste
-4.
-Gesundheitsamt
+4. * …
 5. * …
 6. * Amt für Verbraucherschutz
 7.
@@ -212,6 +210,8 @@ Beschluss
 12.03.2013
 12.03.2013
 30.04.2013
+01.04.2014
+01.04.2014
 
 4
 
@@ -245,6 +245,8 @@ Inkrafttreten
 01.08.2013
 01.08.2013
 04.05.2013
+01.01.2015
+01.01.2015
 
 Element
 Erlass
@@ -276,6 +278,8 @@ Erlass
 § 3 Abs. 1, 3.
 § 3 Abs. 2
 § 4 Abs. 1, 13.
+§ 7 Abs. 1, 2.
+§ 7 Abs. 1, 4.
 
 Änderung
 Erstfassung
@@ -306,6 +310,8 @@ aufgehoben
 eingefügt
 geändert
 eingefügt
+aufgehoben
+geändert
 aufgehoben
 
 GS Fundstelle
@@ -338,6 +344,8 @@ GS 31, 687
 GS 2013/009
 GS 2013/009
 GS 2013/014
+GS 2014/009
+GS 2014/009
 
 153.2
 
@@ -365,7 +373,9 @@ Erlass
 § 6 Abs. 1, 8.
 § 6 Abs. 1, 9.
 § 6 Abs. 3
+§ 7 Abs. 1, 2.
 § 7 Abs. 1, 3.
+§ 7 Abs. 1, 4.
 § 7 Abs. 1, 5.
 § 7 Abs. 1, 6.
 § 7 Abs. 1, 8.
@@ -396,7 +406,9 @@ Beschluss
 26.09.2006
 26.09.2006
 26.09.2006
+01.04.2014
 08.06.2004
+01.04.2014
 08.06.2004
 11.11.2008
 11.11.2008
@@ -427,7 +439,9 @@ Inkrafttreten
 01.01.2007
 01.01.2007
 01.01.2007
+01.01.2015
 01.01.2004
+01.01.2015
 01.01.2004
 01.01.2009
 01.01.2009
@@ -459,6 +473,8 @@ geändert
 aufgehoben
 aufgehoben
 geändert
+geändert
+aufgehoben
 aufgehoben
 geändert
 aufgehoben
@@ -489,7 +505,9 @@ GS 27, 611
 GS 28, 793
 GS 28, 793
 GS 28, 793
+GS 2014/009
 GS 28, 107
+GS 2014/009
 GS 28, 107
 GS 29, 961
 GS 29, 961
