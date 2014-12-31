@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "811.101"
 title: "Règlement d'exécution de la loi d'introduction de la loi fédérale sur le travail dans l'industrie, l'artisanat et le commerce"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/59295/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/59296/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11222"
 format: "pdf"
 ---
@@ -15,12 +15,12 @@ février
 1983
 
 Règlement d'exécution
-de la loi d'introduction de la loi fédérale sur le travail
-dans l'industrie, l'artisanat et le commerce
+de la loi d'introduction de la loi fédérale sur le travail dans
+l'industrie, l'artisanat et le commerce
 
 Etat au
 er
-1 août 2013
+1 janvier 2015
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur le travail dans l'industrie, l'artisanat et le commerce, du 13
@@ -138,12 +138,14 @@ d'occupation ne peut être délivré par le Conseil communal, en vertu de la
 législation cantonale sur les constructions.
 
 IV. Installations des entreprises non industrielles
-Art. 7 1Toute demande de permis de construction formulée par une entreprise
-non industrielle qui est assujettie à la loi fédérale doit être transmise pour
-préavis au service:
-a) par le Conseil communal si ce dernier a été dispensé par le Conseil d'Etat
-de la procédure d'approbation des plans par la loi cantonale sur les
-constructions, du 12 février 19579);
+Art. 79) 1Toute demande de permis de construction formulée par une
+entreprise non industrielle qui est assujettie à la loi fédérale doit être transmise
+pour préavis au service:
+a) par l'autorité communale si cette dernière a été dispensée par le Conseil
+d'Etat de requérir le préavis des services de l'Etat au sens de l'article 31,
+alinéa 2, de la loi sur les constructions (LConstr.), du 25 mars 199610) et de
+l'article 71 de son règlement d'exécution (RELConstr.), du 16 octobre
+199611);
 b) par le Département du développement territorial et de l'environnement,
 dans les autres cas.
 2
@@ -154,7 +156,7 @@ remarques formulées par le service feront partie intégrante du permis de
 construire délivré par le Conseil communal.
 
 V. Emploi de jeunes gens âgés de moins de 15 ans
-Art. 810) 1Les entreprises soumises à la loi fédérale ne peuvent employer des
+Art. 812) 1Les entreprises soumises à la loi fédérale ne peuvent employer des
 jeunes gens ou des jeunes filles âgés de moins de quinze ans sans
 l'autorisation du service.
 2
@@ -167,40 +169,46 @@ puissance paternelle.
 S'il y a lieu, le service prend l'avis des autorités scolaires.
 
 VI. Dénonciations
-Art. 911) Toute infraction à une disposition de la législation fédérale ou
+Art. 913) Toute infraction à une disposition de la législation fédérale ou
 cantonale à une décision administrative s'y rapportant doit être signalée au
 service, qui décide la suite qu'il convient de lui donner.
 
 VII. Recours
-Art. 1012) 1Les décisions du service peuvent faire l'objet d'un recours au
+Art. 1014) 1Les décisions du service peuvent faire l'objet d'un recours au
 département.
 2
 
 Les décisions du département peuvent faire l'objet d'un recours au Tribunal
 cantonal.
-3
-
-La loi sur la procédure et la juridiction administratives est applicable sous
-réserve de l'article 56 de la loi fédérale sur le travail dans l'industrie, l'artisanat
-et le commerce13).
 9)
 
-RLN II 638; actuellement L du 25 mars 1996 (RSN 720.0)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+Teneur selon A du 12 novembre 2014 (RSN 720.1; FO 2014 N° 46) avec effet au 1
+décembre 2014
+10)
+RSN 720.0
 11)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+RSN 720.1
 12)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+13)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+14)
 er
 Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
-13)
-RS 822.11
-10)
+
+er
 
 3
 
 811.101
+3
+
+La loi sur la procédure et la juridiction administratives est applicable sous
+réserve de l'article 56 de la loi fédérale sur le travail dans l'industrie, l'artisanat
+et le commerce15).
+
 VIII. Emoluments
-Art. 1114)
+Art. 1116)
 
 1
 
@@ -215,19 +223,13 @@ c)
 d)
 e)
 
+Fr.
+
 approbation des plans de construction ou de
 transformation d'une entreprise industrielle
 (les expertises techniques, les examens
 supplémentaires sont en principe facturés en
 sus) ...............................................................
-autorisation d'exploiter une entreprise
-industrielle (si plusieurs inspections sont
-nécessaires, l'émolument peut être majoré
-en conséquence) ..........................................
-autorisation de prolonger la durée du travail
-et d'observer un horaire spécial ....................
-
-Fr.
 
 de
 
@@ -235,17 +237,25 @@ de
 
 1.200.–
 
+autorisation d'exploiter une entreprise
+industrielle (si plusieurs inspections sont
+nécessaires, l'émolument peut être majoré
+en conséquence) ..........................................
+
 de
 
 60.– à
 
 600.–
 
+autorisation d'occuper temporairement des
+travailleurs la nuit et le dimanche ..................
+
 de
 
-30.– à
+70.– à
 
-200.–
+400.–
 
 autorisation d'installer et d'exploiter des
 récipients soumis au contrôle obligatoire .......
@@ -275,15 +285,33 @@ travail occasionné à l'administration cantonale.
 
 IX. Dispositions transitoires et finales
 1. Textes restant en vigueur
-Art. 1215)
+Art. 1217)
 
 2. Texte modifié
-Art. 1316)
+Art. 1318)
 
 3. Texte abrogé
 Art. 14 Le règlement d'exécution de la loi fédérale sur le travail dans
-l'industrie, l'artisanat et le commerce, du 22 avril 196617), est abrogé.
+l'industrie, l'artisanat et le commerce, du 22 avril 196619), est abrogé.
 
+15)
+
+RS 822.11
+er
+Teneur selon A du 1 février 1999 (FO 1999 N° 10) et A du 17 décembre 2014 (FO 2014 N°
+er
+51) avec effet au 1 janvier 2015
+17)
+Abrogé par A du 24 mai 2006 (FO 2006 N° 39)
+18)
+Abrogé par A du 24 mai 2006 (FO 2006 N° 39)
+19)
+RLN III 706
+16)
+
+4
+
+811.101
 4. Exécution
 Art. 15 1Le département est chargé de l'application du présent règlement, qui
 entre en vigueur le 1er avril 1983.
@@ -291,16 +319,5 @@ entre en vigueur le 1er avril 1983.
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
-14)
 
-er
-
-Teneur selon A du 1 février 1999 (FO 1999 N° 10)
-Abrogé par A du 24 mai 2006 (FO 2006 N° 39)
-16)
-Abrogé par A du 24 mai 2006 (FO 2006 N° 39)
-17)
-RLN III 706
-15)
-
-4
+5
