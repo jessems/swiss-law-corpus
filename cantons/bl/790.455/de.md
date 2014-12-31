@@ -3,33 +3,36 @@ jurisdiction: "BL"
 number: "790.455"
 title: "Verordnung über das Naturschutzgebiet «Ämmenegg-Ulmet», Bretzwil und Lauwil"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/17504/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/248692/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4039"
 format: "pdf"
 ---
 
-790.455
-
 1
 
-Verordnung
-über das Naturschutzgebiet «Ämmenegg-Ulmet»,
-Bretzwil und Lauwil
-Vom 15. Januar 2002 (Stand 1. Januar 2007)
+790.455
 
-Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 12 des Gesetzes vom 20. November 1991 1) betreffend den Natur- und Landschaftsschutz,
+Verordnung
+über das Naturschutzgebiet «Ämmenegg-Ulmet», Bretzwil
+und Lauwil
+Vom 15. Januar 2002 (Stand 1. Januar 2015)
+Der Regierungsrat des Kantons Basel-Landschaft,
+gestützt auf § 12 des Gesetzes vom 20. November 1991 1) betreffend den Natur- und Landschaftsschutz, *
 beschliesst:
 § 1
 Schutzgebiet
 1
-Das Gebiet «Ämmenegg-Ulmet», Gemeinden Bretzwil und Lauwil, bestehend
-aus einer Teilfläche von Parzelle Nr. 1597, Gemeinde Bretzwil, sowie einer
-Teilfläche von Parzelle Nr. 388, Gemeinde Lauwil, wird als Objekt von nationaler Bedeutung in das Inventar der geschützten Naturobjekte des Kantons Basel-Landschaft aufgenommen.
+Das Naturschutzgebiet «Ämmenegg-Ulmet», Gemeinden Bretzwil und Lauwil,
+durch Regierungsratsbeschluss als Objekt von nationaler Bedeutung in das Inventar der geschützten Naturobjekte des Kantons Basel-Landschaft aufgenommen, besteht aus einer Teilfläche der Parzelle Nr. 1597 des Grundbuchs
+Bretzwil sowie der Parzelle Nr. 421 und Teilflächen der Parzellen Nr. 388, 416
+und 417 des Grundbuchs Lauwil. *
 2
-Der Perimeter des Naturschutzgebietes ist in einem Plan eingetragen, welcher bei der kantonalen Naturschutzfachstelle eingesehen werden kann.
+Der Perimeter des Naturschutzgebiets ist in einem Plan eingetragen, welcher
+auf dem Geoportal des Kantons Basel-Landschaft eingesehen werden kann.
+Die Gesamtfläche des Naturschutzgebiets beträgt 40,95 ha. *
 3
-Die Gesamtfläche des Naturschutzgebietes beträgt 42,02 ha.
+…*
 § 2
 Schutzziele
 1
@@ -47,15 +50,7 @@ Förderung von Alt- und Totholz;
 e.
 Erhaltung von unerschlossenen und ungenutzten Waldgebieten als
 Lebensraum für störungsempfindliche sowie für Alt- und Totholz bewohnende Arten;
-f.
-Förderung lichter und strukturreicher Waldbestände als Lebensräume
-licht- und wärmeliebender Tier- und Pflanzenarten, insbesondere von
-Reptilien;
-g.
-Förderung und Erhaltung ungestörter Felsstandorte mit ihren charakteristischen Lebensgemeinschaften;
-h.
-Förderung von naturnahen, stufig aufgebauten Waldrändern;
-1) GS 31.59, SGS 790
+1) SGS 790, GS 31.59
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -65,13 +60,21 @@ GS 34.0428
 
 790.455
 
-i.
+f.
 
+Förderung lichter und strukturreicher Waldbestände als Lebensräume
+licht- und wärmeliebender Tier- und Pflanzenarten, insbesondere von
+Reptilien;
+Förderung und Erhaltung ungestörter Felsstandorte mit ihren charakteristischen Lebensgemeinschaften;
+Förderung von naturnahen, stufig aufgebauten Waldrändern;
 Erhaltung und Förderung der Feldgehölze, Hecken, Einzelbäume und Büsche;
 Erhaltung und Förderung der seltenen und der geschützten Tier- und
 Pflanzenarten, insbesondere der Reptilien, Enziane, Orchideen und Arten
 der Felsstandorte.
 
+g.
+h.
+i.
 j.
 
 § 3
@@ -114,10 +117,6 @@ Schutzkonzept nicht enthalten sind.
 Vorbehalten bleiben sämtliche Eingriffe und Massnahmen gemäss Nutz- und
 Schutzkonzept. Der Unterhalt bestehender Wald- und Maschinenwege bleibt
 gewährleistet.
-4
-Die Rechte der privaten Grundeigentümer bezüglich Eigengebrauch sowie
-Nutzung und Unterhalt der Vogelberingungs-Unterkunft bleiben gewährleistet.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0428
@@ -126,17 +125,20 @@ GS 34.0428
 
 790.455
 
+Die Rechte der privaten Grundeigentümer bezüglich Eigengebrauch sowie
+Nutzung und Unterhalt der Vogelberingungs-Unterkunft bleiben gewährleistet.
+4
+
 § 4
 Bewilligungen
 1
-Veranstaltungen unterliegen einer generellen Bewilligungspflicht. Bewilligungen können unter Beachtung der Schutzziele erteilt werden und soweit dadurch
-keine Beeinträchtigung des Naturschutzgebietes entsteht. Das Bewilligungsverfahren richtet sich nach den kantonalen waldrechtlichen Bestimmungen.
+Veranstaltungen unterliegen einer generellen Bewilligungspflicht. Bewilligungen können unter Beachtung der Schutzziele erteilt werden und soweit dadurch keine Beeinträchtigung des Naturschutzgebietes entsteht. Das Bewilligungsverfahren richtet sich nach den kantonalen waldrechtlichen Bestimmungen.
 § 5
 Aufsicht, Pflege und Unterhalt
 1
 Die kantonale Naturschutzfachstelle sorgt in enger Zusammenarbeit mit dem
 Forstamt beider Basel und den Grundeigentümern für die Betreuung des Naturschutzgebietes gemäss §§ 17, 27 und 28 des Gesetzes vom 20.November
-19911) über den Natur- und Landschaftsschutz.
+19912) über den Natur- und Landschaftsschutz.
 2
 In gegenseitigem Einverständnis können Pflege und Aufsicht auch geeigneten Dritten übertragen werden. Im Waldareal erfolgt die Aufsicht durch den
 Forstdienst.
@@ -145,8 +147,8 @@ Das von der kantonalen Naturschutzfachstelle, dem Forstamt und den Eigentümern 
 Grundlage für Nutzung, Pflege und Unterhalt des geschützten Gebietes.
 4
 Das Nutz- und Schutzkonzept mit Abgeltungsberechnung ist nach 25 Jahren
-von den beiden kantonalen Fachstellen gemeinsam mit den betroffenen Grundeigentümern zu überprüfen und bei Bedarf in gegenseitigem Einvernehmen anzupassen. Gleichzeitig ist die finanzielle Abgeltung allfälliger Mindererträge neu
-zu ermitteln und für die nächste Periode zu entrichten.
+von den beiden kantonalen Fachstellen gemeinsam mit den betroffenen
+Grundeigentümern zu überprüfen und bei Bedarf in gegenseitigem Einvernehmen anzupassen. Gleichzeitig ist die finanzielle Abgeltung allfälliger Mindererträge neu zu ermitteln und für die nächste Periode zu entrichten.
 5
 Die auf die Schutzziele abgestimmte Nutzung und Pflege der naturschützerisch wertvollen Bereiche im Offenland wird mit Bewirtschaftungsvereinbarungen geregelt.
 6
@@ -156,10 +158,8 @@ Haftung
 1
 Die Bewirtschafter oder Auftragnehmer tragen die Verantwortung für eine
 sachgerechte, sorgfältige Pflege der Naturobjekte sowie für die Einhaltung erforderlicher Schutzvorkehrungen.
-2
-Der jeweilige Bewirtschafter oder Auftragnehmer ist haftbar bei durch ihn ver ursachten Schädigungen der Naturobjekte oder bei Gewässerverunreinigungen.
 
-1) GS 31.59, SGS 790
+2) GS 31.59, SGS 790
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -168,6 +168,9 @@ GS 34.0428
 4
 
 790.455
+
+Der jeweilige Bewirtschafter oder Auftragnehmer ist haftbar bei durch ihn verursachten Schädigungen der Naturobjekte oder bei Gewässerverunreinigungen.
+2
 
 § 7
 Waldareal
@@ -188,20 +191,22 @@ verjüngt werden können.
 § 9
 Veränderungen im Schutzgebiet
 1
-Veränderungen im Schutzgebiet, Änderungen der Nutzung sowie das Ansiedeln von Pflanzen und Tieren dürfen nur mit dem Einverständnis und unter Aufsicht der kantonalen Naturschutzfachstelle vorgenommen werden.
+Veränderungen im Schutzgebiet, Änderungen der Nutzung sowie das Ansiedeln von Pflanzen und Tieren dürfen nur mit dem Einverständnis und unter
+Aufsicht der kantonalen Naturschutzfachstelle vorgenommen werden.
 § 10
 Übertretungen
 1
 Widerhandlungen gegen die Schutzvorschriften werden mit Busse bestraft. *
 2
-Bei Missachtung der Schutzvorschriften kann je nach Zuständigkeit das Forstamt oder die kantonale Naturschutzfachstelle die Herstellung des rechtmässigen Zustandes innert angemessener Frist verfügen. Wird eine solche Anordnung nicht befolgt, so ist die zuständige Fachstelle befugt, die notwendigen
+Bei Missachtung der Schutzvorschriften kann je nach Zuständigkeit das
+Forstamt oder die kantonale Naturschutzfachstelle die Herstellung des rechtmässigen Zustandes innert angemessener Frist verfügen. Wird eine solche Anordnung nicht befolgt, so ist die zuständige Fachstelle befugt, die notwendigen
 Massnahmen auf Kosten der Fehlbaren durchführen zu lassen.
 § 11
 Inkrafttreten
 1
-Diese Verordnung tritt nach Rechtskraft des begleitenden Regierungsratsbeschlusses in Kraft1).
+Diese Verordnung tritt nach Rechtskraft des begleitenden Regierungsratsbeschlusses in Kraft3).
 
-1) In Kraft seit 30. Januar 2002.
+3) In Kraft seit 30. Januar 2002.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -242,6 +247,46 @@ geändert
 
 GS 35.1119
 
+16.12.2014
+
+01.01.2015
+
+Ingress
+
+geändert
+
+GS 2014.129
+
+16.12.2014
+
+01.01.2015
+
+§ 1 Abs. 1
+
+geändert
+
+GS 2014.129
+
+16.12.2014
+
+01.01.2015
+
+§ 1 Abs. 2
+
+geändert
+
+GS 2014.129
+
+16.12.2014
+
+01.01.2015
+
+§ 1 Abs. 3
+
+aufgehoben
+
+GS 2014.129
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0428
@@ -270,6 +315,46 @@ Erlass
 Erstfassung
 
 GS 34.0428
+
+Ingress
+
+16.12.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.129
+
+§ 1 Abs. 1
+
+16.12.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.129
+
+§ 1 Abs. 2
+
+16.12.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.129
+
+§ 1 Abs. 3
+
+16.12.2014
+
+01.01.2015
+
+aufgehoben
+
+GS 2014.129
 
 § 10 Abs. 1
 
