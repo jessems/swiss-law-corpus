@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VI C/2/2"
 title: "Verordnung zum Bundesgesetz über die Verrechnungssteuer"
 lang: "de"
-version: "2001-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VI%20C/2/2/versions/925/show_as_json"
+version: "2015-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VI%20C/2/2/versions/1502/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7211"
 format: "lexwork"
 ---
@@ -13,13 +13,13 @@ VI C/2/2
 
 Verordnung zum Bundesgesetz über die Verrechnungssteuer
 
-Vom 21.11.2000 (Stand 01.01.2001)
+Vom 21.11.2000 (Stand 01.01.2015)
 
 Der Regierungsrat
 
 gestützt auf Artikel 252 Absatz 1 des Steuergesetzes[^1] und Artikel 73 Absatz 1 des Bundesgesetzes vom 13. Oktober 1965 über die Verrechnungssteuer (Verrechnungssteuergesetz; VStG),
 
-beschliesst:
+verordnet:
 
 # 1. Organisation
 
@@ -27,7 +27,7 @@ beschliesst:
 
 <sup>1</sup> Die dem Kanton durch das Verrechnungssteuergesetz zugewiesenen Aufgaben werden der kantonalen Steuerverwaltung übertragen.
 
-<sup>2</sup> Die Steuerverwaltung führt eine Fachstelle Verrechnungssteuer, die sich auch mit der Prüfung der Wertschriftenverzeichnisse zu befassen hat.
+<sup>2</sup> Die Steuerverwaltung führt eine Abteilung Verrechnungssteuer, die sich auch mit der Prüfung der Wertschriftenverzeichnisse zu befassen hat. \*
 
 ###### Art. 2 Rekursbehörde
 
@@ -51,7 +51,7 @@ beschliesst:
 
 ###### Art. 5 Einreichung
 
-<sup>1</sup> Die Einreichung des Wertschriftenverzeichnisses mit der Steuererklärung bei der zuständigen Veranlagungsbehörde (kantonale Steuerverwaltung) gilt als Rückerstattungsantrag.
+<sup>1</sup> Die Einreichung des Wertschriftenverzeichnisses mit der Steuererklärung bei der kantonalen Steuerverwaltung gilt als Rückerstattungsantrag. \*
 
 <sup>2</sup> Für den Antrag auf Rückerstattung gilt die gleiche Einreichungsfrist wie für die Steuererklärung für die mit dem Fälligkeitsjahr übereinstimmende Steuerperiode.
 
@@ -61,7 +61,7 @@ beschliesst:
 
 ###### Art. 6 Prüfung und Entscheid
 
-<sup>1</sup> Die Fachstelle Verrechnungssteuer prüft die Anträge und entscheidet darüber nach Massgabe von Artikel 52 VStG.
+<sup>1</sup> Die Abteilung Verrechnungssteuer prüft die Anträge und entscheidet darüber nach Massgabe von Artikel 52 VStG. \*
 
 <sup>2</sup> Der Rückerstattungsanspruch wird in der Regel im Einschätzungsverfahren für die mit dem Fälligkeitsjahr übereinstimmende Steuerperiode festgesetzt.
 
@@ -71,21 +71,19 @@ beschliesst:
 
 <sup>1</sup> Einsprachen gegen Entscheide der Verrechnungssteuerbehörde sind innert 30 Tagen nach Eröffnung bei der kantonalen Steuerverwaltung einzureichen.
 
-<sup>2</sup> Die kantonale Steuerverwaltung überprüft die Einsprache und trifft einen Einspracheentscheid. Dieser ist dem Einsprecher bzw. der Einsprecherin unter Hinweis auf das Beschwerderecht schriftlich zu eröffnen.
-
-<sup>3</sup> Das Einspracheverfahren ist in der Regel kostenlos. Für leichtfertige und trölerische Beschwerden wird jedoch eine angemessene Entscheidgebühr erhoben (Art. 44 VStG).
+<sup>2–3</sup> … \*
 
 ###### Art. 8 Beschwerde an das Verwaltungsgericht
 
-<sup>1</sup> Beschwerden gegen Einspracheentscheide der kantonalen Steuerverwaltung sind innert 30 Tagen nach der Eröffnung beim Verwaltungsgericht einzureichen.
+<sup>1</sup> Beschwerden gegen Einspracheentscheide der Abteilung Verrechnungssteuer sind innert 30 Tagen nach der Eröffnung beim Verwaltungsgericht einzureichen. \*
 
-<sup>2</sup> Die Kosten des Verfahrens vor Verwaltungsgericht werden nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege[^2] festgesetzt.
+<sup>2</sup> … \*
 
 # 3. Vorzeitige Rückerstattung
 
 ###### Art. 9 Voraussetzungen
 
-<sup>1</sup> Die zuständige Verrechnungssteuerbehörde bewilligt auf Antrag hin die vorzeitige Rückerstattung der Verrechnungssteuer gemäss Artikel 29 Absatz 3 VStG, insbesondere
+<sup>1</sup> Die Abteilung Verrechnungssteuer bewilligt auf Antrag hin die vorzeitige Rückerstattung der Verrechnungssteuer gemäss Artikel 29 Absatz 3 VStG, insbesondere \*
 
 - 1. wenn die Steuerpflicht wegen Wegzuges ins Ausland oder infolge Todes beendigt und über die restliche Steuerschuld abgerechnet wird;
 - 2. wenn der Steuerpflichtige in Konkurs gerät;
@@ -93,7 +91,7 @@ beschliesst:
 
 ###### Art. 10 Antrag und Verfahren
 
-<sup>1</sup> Ein Antrag auf vorzeitige Rückerstattung kann schon im Jahr, in dem die verrechnungssteuerbelastete Leistung fällig wurde, jedoch in der Regel nur einmal im Jahr, bei der Fachstelle Verrechnungssteuer eingereicht werden.
+<sup>1</sup> Ein Antrag auf vorzeitige Rückerstattung kann schon im Jahr, in dem die verrechnungssteuerbelastete Leistung fällig wurde, jedoch in der Regel nur einmal im Jahr, bei der Abteilung Verrechnungssteuer eingereicht werden. \*
 
 <sup>2</sup> Der Antrag ist auf amtlichem Formular zu stellen und hat zu enthalten:
 
@@ -107,15 +105,13 @@ beschliesst:
 
 ###### Art. 11
 
-<sup>1</sup> Beanstandet die Eidgenössische Steuerverwaltung eine Rückerstattung durch den Kanton und kürzt sie vorsorglich den Anspruch des Kantons, fordert die Fachstelle Verrechnungssteuer innert sechs Monaten seit der vorläufigen Kürzung mit besonderem Entscheid die zu Unrecht zurückerstattete Verrechnungssteuer vom seinerzeitigen Antragsteller zurück.
+<sup>1</sup> Beanstandet die Eidgenössische Steuerverwaltung eine Rückerstattung durch den Kanton und kürzt sie vorsorglich den Anspruch des Kantons, fordert die Abteilung Verrechnungssteuer innert sechs Monaten seit der vorläufigen Kürzung mit besonderem Entscheid die zu Unrecht zurückerstattete Verrechnungssteuer vom seinerzeitigen Antragsteller zurück. \*
 
-<sup>2</sup> Das dem Kanton zustehende Recht zur verwaltungsrechtlichen Klage beim Bundesgericht gegen eine vorsorgliche Kürzung der Eidgenössischen Steuerverwaltung wird durch die Fachstelle Verrechnungssteuer ausgeübt.
+<sup>2</sup> Das dem Kanton zustehende Recht zur verwaltungsrechtlichen Klage beim Bundesgericht gegen eine vorsorgliche Kürzung der Eidgenössischen Steuerverwaltung wird durch die Abteilung Verrechnungssteuer ausgeübt. \*
 
 # 5. Aufsicht
 
-###### Art. 12
-
-<sup>1</sup> Die kantonale Steuerverwaltung sorgt für eine gesetzeskonforme und einheitliche Handhabung der Rückerstattungspraxis. Sie erlässt die entsprechenden Weisungen über die Prüfung der Anträge.
+###### Art. 12 \* …
 
 # 6. Aktenaufbewahrung, Registerführung
 
@@ -123,27 +119,27 @@ beschliesst:
 
 <sup>1</sup> Die Wertschriftenverzeichnisse und übrigen Akten werden zusammen mit den Steuererklärungen aufbewahrt.
 
-<sup>2</sup> Die Fachstelle Verrechnungssteuer führt über die verfügten Verrechnungen und Barrückerstattungen gemeindeweise Verzeichnisse, welche die Grundlage für die Abrechnung mit der Eidgenössischen Steuerverwaltung bilden.
+<sup>2</sup> Die Abteilung Verrechnungssteuer führt über die verfügten Verrechnungen und Barrückerstattungen gemeindeweise Verzeichnisse, welche die Grundlage für die Abrechnung mit der Eidgenössischen Steuerverwaltung bilden. \*
 
 # 7. Abrechnung mit dem Bund
 
 ###### Art. 14
 
-<sup>1</sup> Die Fachstelle Verrechnungssteuer erstellt in Verbindung mit der Staatskasse die Abrechnung im Sinne von Artikel 57 Absatz 1 VStG zu Handen der Eidgenössischen Steuerverwaltung.
+<sup>1</sup> Die Abteilung Verrechnungssteuer erstellt in Verbindung mit der Staatskasse die Abrechnung im Sinne von Artikel 57 Absatz 1 VStG zu Handen der Eidgenössischen Steuerverwaltung. \*
 
 # 8. Widerhandlungen
 
 ###### Art. 15
 
-<sup>1</sup> Die Veranlagungsbehörden sind verpflichtet, jede Widerhandlung im Rückerstattungsverfahren, von der sie in Ausübung ihrer amtlichen Tätigkeit Kenntnis erhalten, der Fachstelle Verrechnungssteuer anzuzeigen. Diese Fachstelle leitet die Anzeigen an die Eidgenössische Steuerverwaltung weiter.
+<sup>1</sup> Die Veranlagungsbehörden sind verpflichtet, jede Widerhandlung im Rückerstattungsverfahren, von der sie in Ausübung ihrer amtlichen Tätigkeit Kenntnis erhalten, der Abteilung Verrechnungssteuer anzuzeigen. Diese leitet die Anzeigen an die Eidgenössische Steuerverwaltung weiter. \*
 
-<sup>2</sup> Zur Verhängung von Bussen bis zu 500 Franken für Ordnungswidrigkeiten (Art. 67 Abs. 3 VStG) ist die Fachstelle Verrechnungssteuer zuständig.
+<sup>2</sup> Zur Verhängung von Bussen bis zu 500 Franken für Ordnungswidrigkeiten (Art. 67 Abs. 3 VStG) ist die Abteilung Verrechnungssteuer zuständig. \*
 
 # 9. Schlussbestimmung
 
 ###### Art. 16
 
-<sup>1</sup> Diese Verordnung tritt nach Genehmigung durch den Bund[^3] auf den 1. Januar 2001 in Kraft und ersetzt diejenige vom 7. August 1990.
+<sup>1</sup> Diese Verordnung tritt nach Genehmigung durch den Bund[^2] auf den 1. Januar 2001 in Kraft und ersetzt diejenige vom 7. August 1990.
 
 SBE VII/8 368
 
@@ -152,13 +148,44 @@ SBE VII/8 368
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 21.11.2000 | 01.01.2001 | Erlass | Erstfassung | SBE VII/8 368 |
+| 22.04.2014 | 01.01.2015 | Art. 1 Abs. 2 | geändert | SBE 2014 23 |
+| 22.04.2014 | 01.01.2015 | Art. 5 Abs. 1 | geändert | SBE 2014 23 |
+| 22.04.2014 | 01.01.2015 | Art. 6 Abs. 1 | geändert | SBE 2014 23 |
+| 22.04.2014 | 01.01.2015 | Art. 7 Abs. 2 | aufgehoben | SBE 2014 23 |
+| 22.04.2014 | 01.01.2015 | Art. 7 Abs. 3 | aufgehoben | SBE 2014 23 |
+| 22.04.2014 | 01.01.2015 | Art. 8 Abs. 1 | geändert | SBE 2014 23 |
+| 22.04.2014 | 01.01.2015 | Art. 8 Abs. 2 | aufgehoben | SBE 2014 23 |
+| 22.04.2014 | 01.01.2015 | Art. 9 Abs. 1 | geändert | SBE 2014 23 |
+| 22.04.2014 | 01.01.2015 | Art. 10 Abs. 1 | geändert | SBE 2014 23 |
+| 22.04.2014 | 01.01.2015 | Art. 11 Abs. 1 | geändert | SBE 2014 23 |
+| 22.04.2014 | 01.01.2015 | Art. 11 Abs. 2 | geändert | SBE 2014 23 |
+| 22.04.2014 | 01.01.2015 | Art. 12 | aufgehoben | SBE 2014 23 |
+| 22.04.2014 | 01.01.2015 | Art. 13 Abs. 2 | geändert | SBE 2014 23 |
+| 22.04.2014 | 01.01.2015 | Art. 14 Abs. 1 | geändert | SBE 2014 23 |
+| 22.04.2014 | 01.01.2015 | Art. 15 Abs. 1 | geändert | SBE 2014 23 |
+| 22.04.2014 | 01.01.2015 | Art. 15 Abs. 2 | geändert | SBE 2014 23 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 21.11.2000 | 01.01.2001 | Erstfassung | SBE VII/8 368 |
+| Art. 1 Abs. 2 | 22.04.2014 | 01.01.2015 | geändert | SBE 2014 23 |
+| Art. 5 Abs. 1 | 22.04.2014 | 01.01.2015 | geändert | SBE 2014 23 |
+| Art. 6 Abs. 1 | 22.04.2014 | 01.01.2015 | geändert | SBE 2014 23 |
+| Art. 7 Abs. 2 | 22.04.2014 | 01.01.2015 | aufgehoben | SBE 2014 23 |
+| Art. 7 Abs. 3 | 22.04.2014 | 01.01.2015 | aufgehoben | SBE 2014 23 |
+| Art. 8 Abs. 1 | 22.04.2014 | 01.01.2015 | geändert | SBE 2014 23 |
+| Art. 8 Abs. 2 | 22.04.2014 | 01.01.2015 | aufgehoben | SBE 2014 23 |
+| Art. 9 Abs. 1 | 22.04.2014 | 01.01.2015 | geändert | SBE 2014 23 |
+| Art. 10 Abs. 1 | 22.04.2014 | 01.01.2015 | geändert | SBE 2014 23 |
+| Art. 11 Abs. 1 | 22.04.2014 | 01.01.2015 | geändert | SBE 2014 23 |
+| Art. 11 Abs. 2 | 22.04.2014 | 01.01.2015 | geändert | SBE 2014 23 |
+| Art. 12 | 22.04.2014 | 01.01.2015 | aufgehoben | SBE 2014 23 |
+| Art. 13 Abs. 2 | 22.04.2014 | 01.01.2015 | geändert | SBE 2014 23 |
+| Art. 14 Abs. 1 | 22.04.2014 | 01.01.2015 | geändert | SBE 2014 23 |
+| Art. 15 Abs. 1 | 22.04.2014 | 01.01.2015 | geändert | SBE 2014 23 |
+| Art. 15 Abs. 2 | 22.04.2014 | 01.01.2015 | geändert | SBE 2014 23 |
 
 [^1]: GS VI C/1/1
-[^2]: GS III G/1
-[^3]: Genehmigt vom Eidgenössischen Finanzdepartement am 19. Dezember 2000
+[^2]: Genehmigt vom Eidgenössischen Finanzdepartement am 19. Dezember 2000
