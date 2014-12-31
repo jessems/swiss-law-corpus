@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/725"
 title: "Ordonnance du 10 novembre 2004 relative à la Convention de Rotterdam sur la procédure de consentement préalable en connaissance de cause applicable à certains produits chimiques qui font l'objet d'un commerce international (Ordonnance PIC, OPICChim)"
 short: "OPICChim"
 lang: "fr"
-version: "2012-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/725/20120801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-725-20120801-fr-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/725/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-725-20150101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ sur la procédure de consentement préalable en connaissance de cause
 applicable à certains produits chimiques qui font l’objet
 d’un commerce international
 (Ordonnance PIC, OPICChim)
-du 10 novembre 2004 (Etat le 1er août 2012)
+du 10 novembre 2004 (Etat le 1er janvier 2015)
 
 Le Conseil fédéral suisse,
 vu les art. 19, al. 2, let. a et d, et 38 de la loi du 15 décembre 2000 sur les produits
@@ -164,11 +164,11 @@ e.
 le pays d’importation;
 La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
 l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte
-de cette modification dans tout le présent texte.
+de cette mod. dans tout le texte.
+
+O PIC
 
 814.82
-
-Ordonnance PIC
 
 f.
 
@@ -332,7 +332,7 @@ RS 946.202.1
 
 814.82
 
-Ordonnance PIC
+O PIC
 
 Section 3
 
@@ -475,12 +475,12 @@ ordonnance.
 6
 
 La liste des Parties liées par la Convention PIC peut être commandée contre facture ou
-consultée gratuitement auprès de l’OFEV, 3003 Berne; elle peut également être
-consultée à l’adresse suivante: www.pic.int/les pays.
+consultée gratuitement auprès de l’OFEV, 3003 Berne; elle peut également être consultée
+à l’adresse suivante: www.pic.int/les pays.
 
 814.82
 
-Ordonnance PIC
+O PIC
 
 Art. 1710
 
@@ -535,7 +535,7 @@ Les substances et les préparations suivies du symbole # sont également soumise
 procédure PIC (annexe 2).
 Substance/préparation
 
-N°(s) CAS
+N° CAS
 correspondant(s)
 
 Catégorie
@@ -616,46 +616,45 @@ et autres
 
 Pesticide
 
+13
+
+8
+
+Nouvelle teneur selon le ch. I de l’O de l’OFEV du 1er déc. 2014, en vigueur depuis le
+1er janv. 2015 (RO 2014 4503).
+
+814.82
+
+O PIC
+
+Substance/préparation
+
+N° CAS
+correspondant(s)
+
+Catégorie
+
+Produit à usage
+industriel
+
 Amiante:
 – actinolite #
 – anthophyllite #
 – amosite #
 – crocidolite #
-13
-
-8
+– trémolite #
+– chrysotile
 
 77536-66-4
 77536-67-5
 12172-73-5
 12001-28-4
-
-Produit à usage
-industriel
-
-Nouvelle teneur selon le ch. I de l’O de l’OFEV du 4 juil. 2012, en vigueur depuis le 1er
-août 2012 (RO 2012 3855).
-
-814.82
-
-Ordonnance PIC
-
-Substance/préparation
-
-N°(s) CAS
-correspondant(s)
-
-– trémolite #
-– chrysotile
-
 77536-68-6
 12001-29-5
 
 Atrazine
 
 1912-24-9
-
-Pesticide
 
 Bensultap
 
@@ -676,8 +675,6 @@ Benzène
 
 Produit à usage
 industriel
-
-Catégorie
 
 Binapacryl #
 
@@ -719,19 +716,20 @@ Chloroforme
 Produit à usage
 industriel
 
-Chlorure de choline
+21725-46-2
 
 Pesticide
 
+Chlorure de choline
 Cyanazine
 
-21725-46-2
+Pesticide
+
+Pesticide
 
 DDD
 
 72-54-8
-
-Pesticide
 
 DDE
 
@@ -794,6 +792,16 @@ Endosulfan #
 115-29-7
 
 Pesticide
+9
+
+814.82
+
+Protection de l’équilibre écologique
+
+Substance/préparation
+
+N° CAS
+correspondant(s)
 
 Endrine
 
@@ -806,17 +814,6 @@ Oxyde d’éthylène #
 75-21-8
 
 Pesticide
-
-9
-
-814.82
-
-Substance/préparation
-
-Protection de l’équilibre écologique
-
-N°(s) CAS
-correspondant(s)
 
 Tous les chlorofluorocarbures totalement
 halogénés avec au plus 3 atomes
@@ -956,6 +953,19 @@ Monolinuron
 
 Pesticide
 
+10
+
+814.82
+
+O PIC
+
+Substance/préparation
+
+N° CAS
+correspondant(s)
+
+Catégorie
+
 Monométhyldibromodiphénylméthane
 
 99688-47-8
@@ -963,21 +973,8 @@ Monométhyldibromodiphénylméthane
 Produit à usage
 industriel
 
-10
-
-814.82
-
-Ordonnance PIC
-
-Substance/préparation
-
-N°(s) CAS
-correspondant(s)
-
 Monométhyldichlorodiphénylméthane
 Monométhyltétrachlorodiphénylméthane
-
-Catégorie
 
 Produit à usage
 industriel
@@ -998,7 +995,7 @@ Pesticide,
 produit à usage
 industriel
 
-Octabromodiphényléther
+Octabromodiphényléther #
 
 Produit à usage
 industriel
@@ -1027,7 +1024,7 @@ Parathion #
 
 Pesticide
 
-Pentabromodiphényléther
+Pentabromodiphényléther #
 
 Produit à usage
 industriel
@@ -1045,7 +1042,7 @@ Sulfonates de perfluorooctane (PFOS)
 C8F17SO2X
 (X = OH, sel métallique [O–M+],
 halogénure, amide ou autres dérivés,
-y compris les polymères)
+y compris les polymères) #
 
 1763-23-1
 2795-39-3
@@ -1066,6 +1063,19 @@ Perthane
 
 Pesticide
 
+11
+
+814.82
+
+Protection de l’équilibre écologique
+
+Substance/préparation
+
+N° CAS
+correspondant(s)
+
+Catégorie
+
 Biphényles polybromés (PBB) #
 
 36355-01-8
@@ -1077,19 +1087,6 @@ Biphényles polybromés (PBB) #
 
 Produit à usage
 industriel
-
-11
-
-814.82
-
-Protection de l’équilibre écologique
-
-Substance/préparation
-
-N°(s) CAS
-correspondant(s)
-
-Catégorie
 
 Biphényles polychlorés (PCB) #
 
@@ -1189,6 +1186,19 @@ Vamidothion
 
 Pesticide
 
+12
+
+814.82
+
+O PIC
+
+Substance/préparation
+
+N° CAS
+correspondant(s)
+
+Catégorie
+
 Zinèbe
 
 12122-67-7
@@ -1203,11 +1213,11 @@ et autres
 
 Pesticide
 
-12
+13
 
 814.82
 
-Ordonnance PIC
+Protection de l’équilibre écologique
 
 Annexe 214
 (art. 2, al. 1, let. b)
@@ -1216,7 +1226,7 @@ Substances et préparations soumises à la procédure PIC
 (Annexe identique à l’annexe III de la Convention PIC)
 Substance/préparation
 
-N°(s) CAS
+N° CAS
 correspondant(s)
 
 Catégorie
@@ -1242,6 +1252,12 @@ Pesticide
 Aldrine
 
 309-00-2
+
+Pesticide
+
+Azinphos-méthyl
+
+86-50-0
 
 Pesticide
 
@@ -1360,18 +1376,18 @@ Pesticide
 
 14
 
-Nouvelle teneur selon le ch. I de l’O de l’OFEV du 4 juil. 2012, en vigueur depuis le 1er
-août 2012 (RO 2012 3855).
+14
 
-13
+Nouvelle teneur selon le ch. I de l’O de l’OFEV du 1er déc. 2014, en vigueur depuis le
+1er janv. 2015 (RO 2014 4503).
 
 814.82
 
+O PIC
+
 Substance/préparation
 
-Protection de l’équilibre écologique
-
-N°(s) CAS
+N° CAS
 correspondant(s)
 
 Composés de mercure, y compris composés
@@ -1384,8 +1400,6 @@ Pesticide
 Monocrotophos
 
 6923-22-4
-
-Pesticide
 
 Parathion
 
@@ -1403,8 +1417,6 @@ Toxaphène
 
 8001-35-2
 
-Pesticide
-
 Tous les composés du tributylétain,
 en particulier:
 – l’oxyde de tributylétain
@@ -1414,16 +1426,12 @@ en particulier:
 – le chlorure de tributylétain
 – le linoléate de tributylétain
 – le naphténate de tributylétain
-Formulations de poudres pour poudrage
-contenant un mélange:
-– de bénomyle à une concentration égale
-ou supérieure à 7 %
-– de carbofurane à une concentration égale
-ou supérieure à 10 %
-– de thiram à une concentration égale ou
-supérieure à 15 %
 
 Pesticide
+
+Pesticide
+Pesticide
+
 56-35-9
 1983-10-4
 2155-70-6
@@ -1431,12 +1439,22 @@ Pesticide
 1461-22-9
 24124-25-2
 85409-17-2
+
+Formulations de poudres pour poudrage
+contenant un mélange:
+– de bénomyle à une concentration égale
+17804-35-2
+ou supérieure à 7 %
+– de carbofurane à une concentration égale
+1563-66-2
+ou supérieure à 10 %
+– de thiram à une concentration égale ou
+137-26-8
+supérieure à 15 %
+
 Préparation pesticide
 extrêmement
 dangereuse
-17804-35-2
-1563-66-2
-137-26-8
 
 Methamidophos
 (formulations liquides solubles de la
@@ -1444,6 +1462,10 @@ substance qui contiennent plus de 600 g
 de principe actif par litre)
 
 10265-92-6
+
+Préparation pesticide
+extrêmement
+dangereuse
 
 Phosphamidon
 (formulations liquides solubles de la
@@ -1469,19 +1491,13 @@ contenant 1,5 % ou plus de principe actif)
 
 298-00-0
 
-14
-
 Préparation pesticide
 extrêmement
 dangereuse
 
-Préparation pesticide
-extrêmement
-dangereuse
+15
 
 814.82
-
-Ordonnance PIC
 
 Substance/préparation
 
@@ -1491,8 +1507,18 @@ Amiante:
 – amosite
 – crocidolite
 – trémolite
+Octabromodiphényléther commercial, y
+compris les substances suivantes:
+– hexabromodiphényléther
+– heptabromodiphényléther
+Pentabromodiphényléther commercial, y
+compris les substances suivantes:
+– tétrabromodiphényléther
+– pentabromodiphényléther
 
-N°(s) CAS
+Protection de l’équilibre écologique
+
+N° CAS
 correspondant(s)
 
 77536-66-4
@@ -1502,6 +1528,47 @@ correspondant(s)
 77536-68-6
 
 Catégorie
+
+Produit à usage
+industriel
+
+Produit à usage
+industriel
+36483-60-0
+68928-80-3
+Produit à usage
+industriel
+40088-47-9
+32534-81-9
+
+Acide perfluorooctane sulfonique, perfluorooctane sulfonates, perfluorooctane sulfonamides et perfluorooctane sulfonyles, y compris les substances suivantes:
+1763-23-1
+– acide perfluorooctane sulfonique
+2795-39-3
+– perfluorooctane sulfonate de potassium
+29457-72-5
+– perfluorooctane sulfonate de lithium
+– perfluorooctane sulfonate d’ammonium 29081-56-9
+– perfluorooctane sulfonate de
+70225-14-8
+diéthanolammonium
+– perfluorooctane sulfonate de
+56773-42-3
+tétraéthylammonium
+– perfluorooctane sulfonate de
+251099-16-8
+didécyldiméthylammonium
+4151-50-2
+– N-éthylperfluorooctane sulfonamide
+31506-32-8
+– N-méthylperfluorooctane sulfonamide
+– N-éthyl-N-(2-hydroxyéthyl)
+1691-99-2
+perfluorooctane sulfonamide
+– N-(2-hydroxyéthyl)-N24448-09-7
+méthylperfluorooctane sulfonamide
+307-35-7
+– fluorure de perfluorooctane sulfonyle
 
 Produit à usage
 industriel
@@ -1524,6 +1591,19 @@ Biphényles polychlorés (PCB)
 
 Produit à usage
 industriel
+
+16
+
+814.82
+
+O PIC
+
+Substance/préparation
+
+N° CAS
+correspondant(s)
+
+Catégorie
 
 Terphényles polychlorés (PCT)
 
@@ -1557,19 +1637,19 @@ industriel
 
 Seuls les numéros du service des résumés analytiques de chimie des composés parents
 sont indiqués. Pour avoir une liste des autres numéros appropriés du service des résumés
-analytiques de chimie, on pourra se référer au document d’orientation des décisions
-pertinent (Decision Guidance Document, DGD)15.
+analytiques de chimie, on pourra se référer au document d’orientation de décision
+pertinent15.
 
 15
 
-Ces documents peuvent être obtenus contre facturation auprès de l’Office fédéral de
-l’environnement, 3003 Berne, ou être consultés gratuitement à l’adresse suivante:
-www.pic.int/TheConvention/Chemicals/DecisionGuidanceDocuments.
+Ces documents peuvent être obtenus contre paiement auprès de l’Office fédéral de
+l’environnement, 3003 Berne, ou être consultés gratuitement à l’adresse Internet
+www.pic.int > La convention > Produits chimiques.
 
-15
+17
 
 814.82
 
-16
+18
 
 Protection de l’équilibre écologique
