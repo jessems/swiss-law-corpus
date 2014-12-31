@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/279"
 title: "Ordonnance du Conseil des EPF du 15 mars 2001 sur le personnel du domaine des écoles polytechniques fédérales (Ordonnance sur le personnel du domaine des EPF, OPers-EPF)"
 short: "OPers-EPF"
 lang: "fr"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/279/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-279-20140101-fr-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/279/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-279-20150101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ sur le personnel du domaine des
 172.220.113
 
 (Ordonnance sur le personnel du domaine des EPF, OPers-EPF)1
-du 15 mars 2001 (Etat le 1er janvier 2014)
+du 15 mars 2001 (Etat le 1er janvier 2015)
 adoptée par le Conseil fédéral le 25 avril 2001
 
 Le Conseil des EPF,
@@ -28,9 +28,11 @@ personnel de la Confédération (ordonnance-cadre LPers)3,
 arrête:
 
 Chapitre 1
-Art. 1
 
 Dispositions générales
+
+Art. 1
+
 Objet et champ d’application
 (art. 2 LPers)
 
@@ -179,9 +181,11 @@ de la politique du personnel. Ils prennent les mesures en matière de personnel 
 d’organisation nécessaires dans leur domaine.
 
 Section 2
-Art. 5
 
 Développement des ressources humaines
+
+Art. 5
+
 Compétences
 (art. 4, al. 2, let. b, LPers)
 
@@ -240,12 +244,11 @@ l’avance.
 4 Les collaborateurs évaluent la façon dont leur supérieur dirige son unité. Les avis
 
 exprimés aideront les supérieurs à améliorer l’unité d’organisation.
-5 Si
+5 Si les rapports de travail de durée limitée se prolongent au-delà de cinq ans con-
 
-les rapports de travail de durée limitée se prolongent au-delà de cinq ans
-conformément à l’art. 17b de la loi du 4 octobre 1991 sur les EPF16, un plan de
-carrière écrit doit être établi au plus tard après quatre ans. Ce dernier sera revu après
-trois ans au plus tard.17
+formément à l’art. 17b de la loi du 4 octobre 1991 sur les EPF16, un plan de carrière
+écrit doit être établi au plus tard après quatre ans. Ce dernier sera revu après trois ans
+au plus tard.17
 Art. 8
 
 Développement des capacités de gestion
@@ -349,16 +352,14 @@ garantir que leurs collaborateurs bénéficieront à temps d’une information
 
 172.220.113
 
-Conseil fédéral et administration fédérale
-
 Section 3
+
+Conseil fédéral et administration fédérale
 
 Coordination et reporting
 
 Art. 12
-
 (art. 5 LPers)
-
 1 Le Conseil des EPF coordonne, dans le cadre des principes fondamentaux énumé-
 
 rés à l’art. 4, la politique du personnel définie par les EPF et les instituts de recherche.
@@ -394,9 +395,7 @@ Section 4
 Participation et partenariat social
 
 Art. 13
-
 (art. 33 LPers)
-
 1 Le Conseil des EPF, les deux EPF et les instituts de recherche prennent toutes les
 
 mesures nécessaires au bon fonctionnement du partenariat social.
@@ -424,15 +423,17 @@ O sur le personnel du domaine des EPF
 
 Chapitre 3
 Section 1
-Art. 14
-
-172.220.113
 
 Rapports de travail
 Naissance, modification et résiliation
-Mise au concours de postes
-(art. 7 LPers)
 
+Art. 14
+
+Mise au concours de postes
+
+172.220.113
+
+(art. 7 LPers)
 1 Les postes vacants font l’objet d’une mise au concours publique dans les moyens
 
 de communication de masse appropriés.
@@ -586,9 +587,11 @@ dernier peut être de six mois au plus.
 liation plus court si aucun intérêt majeur ne s’y oppose.
 
 Section 2
-Art. 21
 
 Restructurations
+
+Art. 21
+
 Mesures en cas de restructuration
 (art. 10, 19, 31 et 33, LPers)26
 
@@ -735,8 +738,9 @@ Salaire initial
 l’annexe 2, entre le minimum et le maximum de l’échelon fonctionnel correspondant.
 2 Le montant du salaire initial tient dûment compte de l’expérience utile et des
 conditions régnant sur le marché de l’emploi.
-3 Le Conseil des EPF peut, sur proposition de l’EPF ou de l’établissement de recherche concerné:
+3 Le Conseil des EPF peut, sur proposition de l’EPF ou de l’établissement de re-
 
+cherche concerné:
 a.
 
 ne pas assujettir certaines catégories de personnel visées à l’art. 19, al. 2, aux
@@ -809,8 +813,9 @@ le CF le 18 fév. 2009, en vigueur depuis le 1er janv. 2009 (RO 2009 809).
 
 Conseil fédéral et administration fédérale
 
-5 Le Conseil des EPF peut, sur proposition de l’EPF ou de l’établissement de recherche concerné:
+5 Le Conseil des EPF peut, sur proposition de l’EPF ou de l’établissement de re-
 
+cherche concerné:
 a.
 
 prévoir pour certains groupes fonctionnels un système de primes fondé sur
@@ -1100,7 +1105,8 @@ s’il a atteint l’âge de 50 ans;
 b.
 
 si le service médical constate, à la demande de l’autorité compétente en vertu de l’art. 2, que, pour des raisons de santé, le collaborateur est incapable
-d’exercer ou ne peut exercer que partiellement l’activité qu’il exerçait jusqu’alors ou une autre activité pouvant raisonnablement être exigée de lui;
+d’exercer ou ne peut exercer que partiellement l’activité qu’il exerçait
+jusqu’alors ou une autre activité pouvant raisonnablement être exigée de lui;
 
 c.
 
@@ -1175,15 +1181,15 @@ complétant l’allocation familiale si celle-ci est inférieure aux montants an
 suivants:
 a.
 
-4431 francs pour le premier enfant donnant droit aux allocations;
+4435 francs pour le premier enfant donnant droit aux allocations;
 
 b.
 
-2861 francs pour tout enfant supplémentaire donnant droit aux allocations;
+2864 francs pour tout enfant supplémentaire donnant droit aux allocations;
 
 c.
 
-3234 francs pour tout enfant supplémentaire donnant droit aux allocations
+3237 francs pour tout enfant supplémentaire donnant droit aux allocations
 qui a atteint l’âge de 16 ans et qui suit une formation ou présente une incapacité de gain.60
 
 2 Le montant des allocations complétant l’allocation familiale correspond à la diffé-
@@ -1198,8 +1204,9 @@ les allocations familiales perçues pour le même enfant par d’autres personne
 b.
 
 les allocations familiales, allocations pour enfants, allocations de formation
-professionnelle ou allocations pour charge d’assistance perçues pour le même enfant par le collaborateur ou par d’autres personnes auprès d’un autre
-employeur ou d’un autre service compétent.
+professionnelle ou allocations pour charge d’assistance perçues pour le
+même enfant par le collaborateur ou par d’autres personnes auprès d’un
+autre employeur ou d’un autre service compétent.
 
 3 Les collaborateurs dont le taux d’activité est inférieur à 50 % ou qui ne perçoivent
 
@@ -1226,8 +1233,8 @@ cause de maladie grave.
 
 Introduit par le ch. I de l’O du Conseil des EPF du 11 déc. 2008, approuvée par le CF le
 18 fév. 2009, en vigueur depuis le 1er janv. 2009 (RO 2009 809).
-Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 26 sept. 2013, approuvée par
-le CF le 29 janv. 2014, en vigueur depuis le 1er janv. 2014 (RO 2014 409).
+Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 18 sept. 2014, approuvée par
+le CF le 25 mars 2015, en vigueur depuis le 1er janv. 2015 (RO 2015 1035).
 RS 836.2
 Introduit par le ch. I de l’O du Conseil des EPF du 11 déc. 2008, approuvée par le CF le
 18 fév. 2009, en vigueur depuis le 1er janv. 2009 (RO 2009 809).
@@ -1264,9 +1271,7 @@ Rente transitoire
 
 conformément au RP-EPF 167, l’employeur assume une partie des coûts de financement de la rente transitoire effectivement perçue. Le montant de la participation de
 l’employeur est réglé à l’annexe 5.
-2
-
-Il n’existe aucun droit à la participation de l’employeur si la durée des rapports de
+2 Il n’existe aucun droit à la participation de l’employeur si la durée des rapports de
 travail précédant immédiatement l’âge de la retraite est inférieure à 5 ans.
 
 Section 3
@@ -1580,9 +1585,9 @@ par année civile
 
 e.
 
-pour des affaires scolaires importantes ou des
-examens médicaux concernant des enfants de moins
-de 16 ans, s’il assume l’éducation de ces derniers
+pour des affaires scolaires importantes ou des examens
+médicaux concernant des enfants de moins de 16 ans,
+s’il assume l’éducation de ces derniers
 
 jusqu’à 5 jours
 par année civile
@@ -1601,8 +1606,8 @@ l’encadrement
 jusqu’à 5 jours par
 année civile
 
-h.76 pour le recrutement, l’inspection et la remise
-de matériel militaire
+h.76 pour le recrutement, l’inspection et la remise de
+matériel militaire
 
 le temps nécessaire
 conformément à
@@ -1643,20 +1648,21 @@ le CF le 18 fév. 2009, en vigueur depuis le 1er janv. 2009 (RO 2009 809).
 
 O sur le personnel du domaine des EPF
 
-l.79 pour assister aux obsèques d’un proche ou
-d’un collègue de travail
+l.79 pour assister aux obsèques d’un proche ou d’un
+collègue de travail
 
-le temps nécessaire, ½ journée au
+le temps nécessaire,
+½ journée au
 maximum
 
-m. pour participer aux réunions ordinaires
-d’organisations syndicales
+m. pour participer aux réunions ordinaires d’organisations
+syndicales
 
 6 jours pour deux
 années civiles
 
-n.80 pour des activités au sein des associations
-du personnel
+n.80 pour des activités au sein des associations du
+personnel
 
 jusqu’à 30 jours
 après entente avec
@@ -1665,8 +1671,8 @@ sociaux
 
 o.
 
-jusqu’à 15 jours
-par année civile
+jusqu’à 15 jours par
+année civile
 
 pour l’exercice de fonctions publiques
 
@@ -1721,9 +1727,8 @@ Introduit par le ch. I de l’O du Conseil des EPF du 2 oct. 2007, approuvée pa
 
 Conseil fédéral et administration fédérale
 
-5
+5 Les cotisations dues par le collaborateur durant son congé sont déduites de son
 
-Les cotisations dues par le collaborateur durant son congé sont déduites de son
 salaire dès la reprise du travail.
 
 Chapitre 5
@@ -1752,8 +1757,7 @@ correspond au degré d’occupation convenu.
 de travail avec les collaborateurs ou les représentants du personnel.
 3 Le temps consacré aux voyages de service en Suisse est considéré comme du
 
-temps de travail. En cas de voyages de service à l’étranger, le temps de travail
-convenu est pris en compte.
+temps de travail. En cas de voyages de service à l’étranger, le temps de travail convenu est pris en compte.
 4 Le travail doit être interrompu durant au moins 30 minutes pour la pause de midi.
 
 Une pause de 15 minutes le matin et l’après-midi est comptée comme du temps de
@@ -1865,8 +1869,8 @@ Art. 56a84
 
 Conseil fédéral et administration fédérale
 
-Activités accessoires des autres membres des directions des EPF
-ou des établissements de recherche
+Activités accessoires des autres membres des directions des EPF ou
+des établissements de recherche
 
 1 L’exercice d’activités accessoires par les autres membres des directions des EPF
 
@@ -2582,7 +2586,7 @@ Conseil fédéral et administration fédérale
 Annexe 2111
 (art. 26, al. 1, 28, al. 1, et 30, al. 3)
 
-Echelle salariale 2014 du domaine des EPF
+Echelle salariale 2015 du domaine des EPF
 Salaires pour la note «a.»
 Nombre
 Echelon fonctionnel
@@ -2611,39 +2615,39 @@ d’expérience
 
 34
 
-61 032
-62 252
-63 473
-64 694
-65 914
-67 135
-72 323
-68 966
-69 881
-70 797
-71 712
-72 323
-72 933
-73 543
-74 153
-74 764
+61 398
+62 626
+63 854
+65 082
+66 310
+67 538
+68 459
+69 380
+70 301
+71 222
+72 142
+72 756
+73 370
+73 984
+74 598
+75 212
 
-66 066
-67 387
-68 708
-70 029
-71 351
-72 672
-73 663
-74 654
-75 645
-76 636
-77 627
-78 288
-78 948
-79 609
-80 270
-80 930
+66 462
+67 791
+69 120
+70 450
+71 779
+73 108
+74 105
+75 102
+76 099
+77 096
+78 093
+78 757
+79 422
+80 087
+80 751
+81 416
 
 3
 
@@ -2667,221 +2671,219 @@ d’expérience
 
 13
 
-71 550
-72 981
-74 412
-75 843
-77 274
-78 705
-79 778
-80 852
-81 925
-82 998
-84 071
-84 787
-85 502
-86 218
-86 934
-87 649
+71 980
+73 419
+74 859
+76 298
+77 738
+79 177
+80 257
+81 337
+82 417
+83 496
+84 576
+85 296
+86 016
+86 735
+87 455
+88 175
 
-77 524
-79 075
-80 625
-82 175
-83 726
-85 276
-86 439
-87 602
-88 765
-89 928
-91 091
-91 866
-92 641
-93 416
-94 192
-94 967
+77 989
+79 549
+81 109
+82 669
+84 228
+85 788
+86 958
+88 128
+89 298
+90 467
+91 637
+92 417
+93 197
+93 977
+94 757
+95 537
 
-84 036
-85 716
-87 397
-89 078
-90 759
-92 439
-93 700
-94 960
-96 221
-97 481
-98 742
-99 582
-100 423
-101 263
-102 103
-102 944
+84 540
+86 231
+87 922
+89 612
+91 303
+92 994
+94 262
+95 530
+96 798
+98 066
+99 334
+100 180
+101 025
+101 871
+102 716
+103 561
 
-91 305
-93 132
-94 958
-96 784
-98 610
-100 436
-101 806
-103 175
-104 545
-105 914
-107 284
-108 197
-109 110
-110 023
-110 936
-111 849
+91 853
+93 690
+95 527
+97 364
+99 202
+101 039
+102 416
+103 794
+105 172
+106 550
+107 928
+108 846
+109 765
+110 683
+111 602
+112 520
 
-99 614
-101 606
-103 598
-105 591
-107 583
-109 575
-111 069
-112 564
-114 058
-115 552
-117 046
-118 042
-119 038
-120 035
-121 031
-122 027
+100 211
+102 216
+104 220
+106 224
+108 228
+110 233
+111 736
+113 239
+114 742
+116 245
+117 748
+118 751
+119 753
+120 755
+121 757
+122 759
 
-109 327
-111 513
-113 700
-115 886
-118 073
-120 260
-121 899
-123 539
-125 179
-126 819
-128 459
-129 552
-130 646
-131 739
-132 832
-133 925
+109 983
+112 182
+114 382
+116 582
+118 781
+120 981
+122 631
+124 281
+125 930
+127 580
+129 230
+130 330
+131 429
+132 529
+133 629
+134 729
 
-120 915
-123 333
-125 751
-128 170
-130 588
-133 006
-134 820
-136 634
-138 447
-140 261
-142 075
-143 284
-144 493
-145 702
-146 911
-148 120
+121 640
+124 073
+126 506
+128 939
+131 371
+133 804
+135 629
+137 453
+139 278
+141 103
+142 927
+144 144
+145 360
+146 576
+147 793
+149 009
 
-135 365
-138 072
-140 779
-143 486
-146 194
-148 901
-150 931
-152 962
-154 992
-157 023
-159 053
-160 407
-161 761
-163 114
-164 468
-165 822
+136 177
+138 900
+141 624
+144 347
+147 071
+149 794
+151 837
+153 880
+155 922
+157 965
+160 008
+161 369
+162 731
+164 093
+165 455
+166 816
 
-154 044
-157 125
-160 206
-163 287
-166 368
-169 449
-171 759
-174 070
-176 381
-178 691
-181 002
-182 542
-184 083
-185 623
-187 164
-188 704
+154 968
+158 068
+161 167
+164 266
+167 366
+170 465
+172 790
+175 114
+177 439
+179 763
+182 088
+183 638
+185 187
+186 737
+188 287
+189 836
 
-178 923
-182 501
-186 080
-189 658
-193 237
-196 815
-199 499
-202 183
-204 867
-207 551
-210 234
-212 024
-213 813
-215 602
-217 391
-219 181
+179 996
+183 596
+187 196
+190 796
+194 396
+197 996
+200 696
+203 396
+206 096
+208 796
+211 496
+213 296
+215 096
+216 896
+218 696
+220 496
 
-212 918
-217 176
-221 435
-225 693
-229 951
-234 210
-237 404
-240 597
-243 791
-246 985
-250 179
-252 308
-254 437
-256 566
-258 695
-260 825
+214 196
+218 479
+222 763
+227 047
+231 331
+235 615
+238 828
+242 041
+245 254
+248 467
+251 680
+253 822
+255 964
+258 106
+260 248
+262 390
 
 14
 
 15
 
-260 505
-265 715
-270 925
-276 135
-281 345
+262 068
+267 309
+272 551
+277 792
+283 034
+288 275
 Ces
-286 556
-salaires
-290 463
-sont
-fixés
-294 371
-par le
-298 278 Conseil
-302 186 fédéral
-306 093
-308 698
-311 304
-313 909
-316 514
-319 119
+292 206 salaires
+sont fixés
+296 137 par le
+300 068 Conseil
+fédéral
+303 999
+307 930
+310 551
+313 171
+315 792
+318 413
+321 033
 
-Nouvelle teneur selon le ch. II de l’O du Conseil des EPF du 26 sept. 2013, approuvée par le CF le 29 janv. 2014, en vigueur depuis le 1er janv. 2014
-(RO 2014 409).
+Nouvelle teneur selon le ch. II de l’O du Conseil des EPF du 18 sept. 2014, approuvée par le CF le 25 mars 2015, en vigueur depuis le 1er janv. 2015
+(RO 2015 1035).
 
 O sur le personnel du domaine des EPF
 
@@ -2914,39 +2916,39 @@ d’expérience
 
 35
 
-57 051
-58 192
-59 333
-60 474
-61 615
-62 756
-63 612
-64 468
-65 324
-66 180
-67 035
-67 606
-68 176
-68 747
-69 317
-69 888
+57 394
+58 542
+59 689
+60 837
+61 985
+63 133
+63 994
+64 855
+65 716
+66 577
+67 438
+68 011
+68 585
+69 159
+69 733
+70 307
 
-61 757
-62 992
-64 227
-65 462
-66 697
-67 933
-68 859
-69 785
-70 712
-71 638
-72 564
-73 182
-73 800
-74 417
-75 035
-75 652
+62 127
+63 370
+64 613
+65 855
+67 098
+68 340
+69 272
+70 204
+71 136
+72 068
+73 000
+73 621
+74 242
+74 864
+75 485
+76 106
 
 3
 
@@ -2970,218 +2972,217 @@ d’expérience
 
 13
 
-66 884
-68 222
-69 559
-70 897
-72 235
-73 572
-74 576
-75 579
-76 582
-77 585
-78 589
-79 257
-79 926
-80 595
-81 264
-81 933
+67 285
+68 631
+69 977
+71 322
+72 668
+74 014
+75 023
+76 032
+77 042
+78 051
+79 060
+79 733
+80 406
+81 079
+81 752
+82 424
 
-72 468
-73 917
-75 367
-76 816
-78 266
-79 715
-80 802
-81 889
-82 976
-84 063
-85 150
-85 875
-86 599
-87 324
-88 049
-88 773
+72 903
+74 361
+75 819
+77 277
+78 735
+80 193
+81 287
+82 380
+83 474
+84 567
+85 661
+86 390
+87 119
+87 848
+88 577
+89 306
 
-78 555
-80 126
-81 697
-83 268
-84 840
-86 411
-87 589
-88 767
-89 946
-91 124
-92 302
-93 088
-93 873
-94 659
-95 444
-96 230
+79 026
+80 607
+82 188
+83 768
+85 349
+86 929
+88 114
+89 300
+90 485
+91 671
+92 856
+93 646
+94 437
+95 227
+96 017
+96 807
 
-85 351
-87 058
-88 765
-90 472
-92 179
-93 886
-95 166
-96 446
-97 727
-99 007
-100 287
-101 141
-101 994
-102 848
-103 701
-104 555
+85 863
+87 580
+89 297
+91 015
+92 732
+94 449
+95 737
+97 025
+98 313
+99 601
+100 889
+101 747
+102 606
+103 465
+104 323
+105 182
 
-93 117
-94 980
-96 842
-98 704
-100 567
-102 429
-103 826
-105 222
-106 619
-108 016
-109 413
-110 344
-111 275
-112 206
-113 137
-114 069
+93 676
+95 549
+97 423
+99 296
+101 170
+103 044
+104 449
+105 854
+107 259
+108 664
+110 069
+111 006
+111 943
+112 879
+113 816
+114 753
 
-102 197
-104 241
-106 285
-108 329
-110 373
-112 417
-113 949
-115 482
-117 015
-118 548
-120 081
-121 103
-122 125
-123 147
-124 169
-125 191
+102 810
+104 866
+106 922
+108 979
+111 035
+113 091
+114 633
+116 175
+117 717
+119 260
+120 802
+121 830
+122 858
+123 886
+124 914
+125 942
 
-113 029
-115 289
-117 550
-119 811
-122 071
-124 332
-126 027
-127 723
-129 418
-131 114
-132 809
-133 939
-135 070
-136 200
-137 330
-138 460
+113 707
+115 981
+118 255
+120 530
+122 804
+125 078
+126 783
+128 489
+130 195
+131 900
+133 606
+134 743
+135 880
+137 017
+138 154
+139 291
 
-126 536
-129 067
-131 598
-134 129
-136 659
-139 190
-141 088
-142 986
-144 884
-146 782
-148 680
-149 946
-151 211
-152 476
-153 742
-155 007
+127 296
+129 842
+132 387
+134 933
+137 479
+140 025
+141 935
+143 844
+145 753
+147 663
+149 572
+150 845
+152 118
+153 391
+154 664
+155 937
 
-143 998
-146 878
-149 758
-152 638
-155 518
-158 398
-160 557
-162 717
-164 877
-167 037
-169 197
-170 637
-172 077
-173 517
-174 957
-176 397
+144 862
+147 759
+150 656
+153 553
+156 451
+159 348
+161 521
+163 694
+165 867
+168 040
+170 213
+171 661
+173 110
+174 558
+176 007
+177 456
 
-167 254
-170 599
-173 944
-177 289
-180 634
-183 979
-186 488
-188 997
-191 506
-194 015
-196 523
-198 196
-199 869
-201 541
-203 214
-204 886
+168 258
+171 623
+174 988
+178 353
+181 718
+185 083
+187 607
+190 131
+192 655
+195 179
+197 703
+199 385
+201 068
+202 750
+204 433
+206 115
 
-199 032
-203 013
-206 993
-210 974
-214 955
-218 935
-221 921
-224 906
-227 892
-230 877
-233 863
-235 853
-237 843
-239 834
-241 824
-243 814
+200 226
+204 231
+208 235
+212 240
+216 244
+220 249
+223 252
+226 256
+229 259
+232 262
+235 266
+237 268
+239 270
+241 273
+243 275
+245 277
 
 14
 
 15
 
-243 516
-248 386
-253 256
-258 127
-262 997
+244 977
+249 876
+254 776
+259 675
+264 575
+269 474
 Ces
-267 867
-salaires
-271 520
-sont
-fixés
-275 173
+273 149 salaires
+sont fixés
+276 824
 par le
-278 825 Conseil
-282 478 fédéral
-286 131
-288 566
-291 001
-293 436
-295 871
-298 307
+280 498 Conseil
+fédéral
+284 173
+287 848
+290 297
+292 747
+295 197
+297 647
+300 096
 
 172.220.113
 
@@ -3214,39 +3215,39 @@ d’expérience
 
 36
 
-53 071
-54 132
-55 194
-56 255
-57 317
-58 378
-59 174
-59 970
-60 766
-61 562
-62 358
-62 889
-63 420
-63 951
-64 481
-65 012
+53 389
+54 457
+55 525
+56 593
+57 661
+58 728
+59 529
+60 330
+61 131
+61 932
+62 733
+63 266
+63 800
+64 334
+64 868
+65 402
 
-57 448
-58 597
-59 746
-60 895
-62 044
-63 193
-64 055
-64 917
-65 778
-66 640
-67 502
-68 076
-68 651
-69 225
-69 800
-70 374
+57 793
+58 949
+60 105
+61 261
+62 416
+63 572
+64 439
+65 306
+66 173
+67 040
+67 907
+68 485
+69 063
+69 641
+70 218
+70 796
 
 3
 
@@ -3270,218 +3271,216 @@ d’expérience
 
 13
 
-62 218
-63 462
-64 706
-65 951
-67 195
-68 439
-69 373
-70 306
-71 239
-72 172
-73 106
-73 728
-74 350
-74 972
-75 594
-76 217
+62 591
+63 843
+65 095
+66 346
+67 598
+68 850
+69 789
+70 728
+71 667
+72 605
+73 544
+74 170
+74 796
+75 422
+76 048
+76 674
 
-67 412
-68 760
-70 109
-71 457
-72 805
-74 153
-75 165
-76 176
-77 187
-78 198
-79 209
-79 883
-80 558
-81 232
-81 906
-82 580
+67 817
+69 173
+70 529
+71 886
+73 242
+74 598
+75 616
+76 633
+77 650
+78 667
+79 685
+80 363
+81 041
+81 719
+82 397
+83 075
 
-73 075
-74 536
-75 998
-77 459
-78 920
-80 382
-81 478
-82 574
-83 670
-84 766
-85 863
-86 593
-87 324
-88 055
-88 786
-89 516
+73 513
+74 983
+76 453
+77 924
+79 394
+80 864
+81 967
+83 070
+84 172
+85 275
+86 378
+87 113
+87 848
+88 583
+89 318
+90 053
 
-79 396
-80 984
-82 572
-84 160
-85 748
-87 336
-88 527
-89 718
-90 908
-92 099
-93 290
-94 084
-94 878
-95 672
-96 466
-97 260
+79 872
+81 470
+83 067
+84 665
+86 262
+87 860
+89 058
+90 256
+91 454
+92 652
+93 850
+94 649
+95 448
+96 246
+97 045
+97 844
 
-86 621
-88 353
-90 085
-91 818
-93 550
-95 283
-96 582
-97 881
-99 181
-100 480
-101 779
-102 645
-103 512
-104 378
-105 244
-106 110
+87 140
+88 883
+90 626
+92 369
+94 112
+95 854
+97 162
+98 469
+99 776
+101 083
+102 390
+103 261
+104 133
+105 004
+105 876
+106 747
 
-95 067
-96 968
-98 869
-100 771
-102 672
-104 573
-105 999
-107 425
-108 851
-110 278
-111 704
-112 654
-113 605
-114 556
-115 506
-116 457
+95 637
+97 550
+99 463
+101 375
+103 288
+105 201
+106 635
+108 070
+109 505
+110 939
+112 374
+113 330
+114 286
+115 243
+116 199
+117 156
 
-105 143
-107 246
-109 349
-111 452
-113 555
-115 657
-117 235
-118 812
-120 389
-121 966
-123 543
-124 595
-125 646
-126 698
-127 749
-128 800
+105 774
+107 890
+110 005
+112 120
+114 236
+116 351
+117 938
+119 525
+121 111
+122 698
+124 284
+125 342
+126 400
+127 458
+128 515
+129 573
 
-117 708
-120 062
-122 417
-124 771
-127 125
-129 479
-131 245
-133 010
-134 776
-136 542
-138 307
-139 484
-140 661
-141 838
-143 016
-144 193
+118 415
+120 783
+123 151
+125 519
+127 888
+130 256
+132 032
+133 808
+135 585
+137 361
+139 137
+140 321
+141 505
+142 690
+143 874
+145 058
 
-133 951
-136 630
-139 309
-141 988
-144 668
-147 347
-149 356
-151 365
-153 374
-155 384
-157 393
-158 732
-160 072
-161 411
-162 751
-164 090
+134 755
+137 450
+140 145
+142 840
+145 536
+148 231
+150 252
+152 273
+154 295
+156 316
+158 337
+159 685
+161 032
+162 380
+163 727
+165 075
 
-155 585
-158 697
-161 809
-164 920
-168 032
-171 144
-173 477
-175 811
-178 145
-180 479
-182 813
-184 368
-185 924
-187 480
-189 036
-190 592
+156 519
+159 649
+162 779
+165 910
+169 040
+172 171
+174 518
+176 866
+179 214
+181 562
+183 909
+185 475
+187 040
+188 605
+190 170
+191 735
 
-185 146
-188 849
-192 552
-196 255
-199 958
-203 661
-206 438
-209 215
-211 992
-214 769
-217 547
-219 398
-221 250
-223 101
-224 953
-226 804
+186 257
+189 982
+193 707
+197 432
+201 158
+204 883
+207 677
+210 470
+213 264
+216 058
+218 852
+220 715
+222 577
+224 440
+226 302
+228 165
 
 14
 
 15
 
-226 526
-231 057
-235 587
-240 118
-244 648
+227 885
+232 443
+237 001
+241 558
+246 116
+250 674
 Ces
-249 179
-salaires
-252 577
-sont
-fixés
-255 975
-par le
-259 372 Conseil
-262 770 fédéral
-266 168
-268 433
-270 699
-272 964
-275 229
-277 495
+254 092 salaires
+sont fixés
+257 510 par le
+260 929 Conseil
+fédéral
+264 347
+267 765
+270 044
+272 323
+274 602
+276 881
+279 159
 
 O sur le personnel du domaine des EPF
 
@@ -3514,39 +3513,39 @@ d’expérience
 
 37
 
-49 091
-50 072
-51 054
-52 036
-53 018
-54 000
-54 736
-55 472
-56 209
-56 945
-57 682
-58 172
-58 663
-59 154
-59 645
-60 136
+49 385
+50 373
+51 361
+52 348
+53 336
+54 324
+55 065
+55 805
+56 546
+57 287
+58 028
+58 521
+59 015
+59 509
+60 003
+60 497
 
-53 140
-54 202
-55 265
-56 328
-57 391
-58 454
-59 251
-60 048
-60 845
-61 642
-62 439
-62 971
-63 502
-64 033
-64 565
-65 096
+53 459
+54 528
+55 597
+56 666
+57 735
+58 804
+59 606
+60 408
+61 210
+62 012
+62 814
+63 348
+63 883
+64 418
+64 952
+65 487
 
 3
 
@@ -3570,218 +3569,216 @@ d’expérience
 
 13
 
-57 551
-58 702
-59 853
-61 004
-62 155
-63 306
-64 170
-65 033
-65 896
-66 759
-67 623
-68 198
-68 774
-69 349
-69 925
-70 500
+57 897
+59 054
+60 212
+61 370
+62 528
+63 686
+64 555
+65 423
+66 292
+67 160
+68 028
+68 607
+69 186
+69 765
+70 344
+70 923
 
-62 356
-63 603
-64 851
-66 098
-67 345
-68 592
-69 527
-70 463
-71 398
-72 333
-73 269
-73 892
-74 516
-75 139
-75 763
-76 386
+62 730
+63 985
+65 240
+66 494
+67 749
+69 003
+69 944
+70 885
+71 826
+72 767
+73 708
+74 336
+74 963
+75 590
+76 217
+76 845
 
-67 594
-68 946
-70 298
-71 650
-73 001
-74 353
-75 367
-76 381
-77 395
-78 409
-79 423
-80 099
-80 775
-81 451
-82 127
-82 803
+67 999
+69 359
+70 719
+72 079
+73 439
+74 799
+75 819
+76 839
+77 859
+78 879
+79 899
+80 579
+81 259
+81 939
+82 619
+83 299
 
-73 441
-74 910
-76 379
-77 848
-79 317
-80 785
-81 887
-82 989
-84 090
-85 192
-86 294
-87 028
-87 762
-88 497
-89 231
-89 966
+73 882
+75 360
+76 837
+78 315
+79 793
+81 270
+82 378
+83 487
+84 595
+85 703
+86 811
+87 550
+88 289
+89 028
+89 767
+90 505
 
-80 124
-81 727
-83 329
-84 932
-86 534
-88 137
-89 338
-90 540
-91 742
-92 944
-94 146
-94 947
-95 748
-96 550
-97 351
-98 152
+80 605
+82 217
+83 829
+85 441
+87 053
+88 665
+89 874
+91 083
+92 293
+93 502
+94 711
+95 517
+96 323
+97 129
+97 935
+98 741
 
-87 937
-89 696
-91 454
-93 213
-94 972
-96 730
-98 050
-99 369
-100 688
-102 007
-103 326
-104 205
-105 084
-105 964
-106 843
-107 723
+88 464
+90 234
+92 003
+93 772
+95 542
+97 311
+98 638
+99 965
+101 292
+102 619
+103 946
+104 830
+105 715
+106 600
+107 484
+108 369
 
-97 257
-99 203
-101 148
-103 093
-105 038
-106 983
-108 442
-109 901
-111 360
-112 819
-114 277
-115 250
-116 223
-117 195
-118 168
-119 140
+97 841
+99 798
+101 755
+103 711
+105 668
+107 625
+109 093
+110 560
+112 028
+113 496
+114 963
+115 942
+116 920
+117 898
+118 877
+119 855
 
-108 880
-111 058
-113 235
-115 413
-117 591
-119 768
-121 401
-123 035
-124 668
-126 301
-127 934
-129 023
-130 112
-131 201
-132 289
-133 378
+109 533
+111 724
+113 915
+116 105
+118 296
+120 487
+122 130
+123 773
+125 416
+127 059
+128 702
+129 797
+130 892
+131 988
+133 083
+134 178
 
-123 905
-126 383
-128 861
-131 339
-133 817
-136 296
-138 154
-140 013
-141 871
-143 730
-145 588
-146 827
-148 067
-149 306
-150 545
-151 784
+124 648
+127 141
+129 634
+132 127
+134 620
+137 113
+138 983
+140 853
+142 723
+144 592
+146 462
+147 708
+148 955
+150 201
+151 448
+152 694
 
-143 916
-146 795
-149 673
-152 551
-155 430
-158 308
-160 467
-162 625
-164 784
-166 943
-169 102
-170 541
-171 980
-173 419
-174 858
-176 297
+144 780
+147 675
+150 571
+153 467
+156 362
+159 258
+161 429
+163 601
+165 773
+167 945
+170 116
+171 564
+173 012
+174 460
+175 907
+177 355
 
-171 260
-174 685
-178 111
-181 536
-184 961
-188 386
-190 955
-193 524
-196 093
-198 662
-201 231
-202 943
-204 656
-206 368
-208 081
-209 794
+172 288
+175 733
+179 179
+182 625
+186 071
+189 516
+192 101
+194 685
+197 269
+199 854
+202 438
+204 161
+205 884
+207 607
+209 330
+211 052
 
 14
 
 15
 
-209 537
-213 727
-217 918
-222 109
-226 300
+210 794
+215 010
+219 226
+223 442
+227 657
+231 873
 Ces
-230 490
-salaires
-233 633
-sont
-fixés
-236 776
-par le
-239 919 Conseil
-243 063 fédéral
-246 206
-248 301
-250 396
-252 492
-254 587
-256 682
+235 035 salaires
+sont fixés
+238 197 par le
+241 359 Conseil
+fédéral
+244 521
+247 683
+249 791
+251 899
+254 007
+256 115
+258 223
 
 172.220.113
 
@@ -3811,43 +3808,40 @@ d’expérience
 13
 14
 15
-*
-
-38
 
 *
 *
-46 915
-47 817
-48 719
-49 621
-50 298
-50 975
-51 651
-52 328
-53 005
-53 456
-53 907
-54 358
-54 809
-55 260
+47 196
+48 104
+49 012
+49 919
+50 600
+51 281
+51 961
+52 642
+53 323
+53 777
+54 230
+54 684
+55 138
+55 592
 
-48 831
-49 808
-50 784
-51 761
-52 738
-53 714
-54 447
-55 179
-55 912
-56 644
-57 376
-57 865
-58 353
-58 841
-59 330
-59 818
+49 124
+50 107
+51 089
+52 071
+53 054
+54 036
+54 773
+55 510
+56 247
+56 984
+57 721
+58 212
+58 703
+59 194
+59 686
+60 177
 
 3
 
@@ -3871,220 +3865,220 @@ d’expérience
 
 13
 
-52 885
-53 943
-55 000
-56 058
-57 116
-58 173
-58 967
-59 760
-60 553
-61 347
-62 140
-62 669
-63 197
-63 726
-64 255
-64 784
+53 202
+54 266
+55 330
+56 394
+57 458
+58 522
+59 321
+60 119
+60 917
+61 715
+62 513
+63 045
+63 577
+64 109
+64 641
+65 173
 
-57 300
-58 446
-59 592
-60 738
-61 884
-63 030
-63 890
-64 749
-65 609
-66 468
-67 328
-67 901
-68 474
-69 047
-69 620
-70 193
+57 644
+58 797
+59 950
+61 103
+62 256
+63 409
+64 273
+65 138
+66 003
+66 867
+67 732
+68 308
+68 885
+69 461
+70 038
+70 614
 
-62 113
-63 356
-64 598
-65 840
-67 082
-68 325
-69 256
-70 188
-71 120
-72 051
-72 983
-73 604
-74 225
-74 847
-75 468
-76 089
+62 486
+63 736
+64 985
+66 235
+67 485
+68 735
+69 672
+70 609
+71 546
+72 484
+73 421
+74 046
+74 671
+75 296
+75 921
+76 545
 
-67 487
-68 836
-70 186
-71 536
-72 886
-74 235
-75 248
-76 260
-77 272
-78 285
-79 297
-79 972
-80 647
-81 321
-81 996
-82 671
+67 892
+69 249
+70 607
+71 965
+73 323
+74 681
+75 699
+76 717
+77 736
+78 754
+79 773
+80 452
+81 130
+81 809
+82 488
+83 167
 
-73 628
-75 100
-76 573
-78 045
-79 518
-80 990
-82 095
-83 199
-84 304
-85 408
-86 512
-87 249
-87 985
-88 721
-89 457
-90 194
+74 069
+75 551
+77 032
+78 513
+79 995
+81 476
+82 587
+83 698
+84 809
+85 920
+87 031
+87 772
+88 513
+89 254
+89 994
+90 735
 
-80 807
-82 423
-84 039
-85 655
-87 271
-88 887
-90 100
-91 312
-92 524
-93 736
-94 948
-95 756
-96 564
-97 372
-98 180
-98 988
+81 292
+82 917
+84 543
+86 169
+87 795
+89 421
+90 640
+91 860
+93 079
+94 298
+95 518
+96 331
+97 143
+97 956
+98 769
+99 582
 
-89 372
-91 159
-92 947
-94 734
-96 521
-98 309
-99 649
-100 990
-102 331
-103 671
-105 012
-105 905
-106 799
-107 693
-108 587
-109 480
+89 908
+91 706
+93 504
+95 302
+97 101
+98 899
+100 247
+101 596
+102 945
+104 293
+105 642
+106 541
+107 440
+108 339
+109 238
+110 137
 
-100 052
-102 053
-104 054
-106 055
-108 056
-110 057
-111 558
-113 059
-114 560
-116 060
-117 561
-118 562
-119 562
-120 563
-121 563
-122 564
+100 652
+102 665
+104 678
+106 691
+108 705
+110 718
+112 227
+113 737
+115 247
+116 757
+118 267
+119 273
+120 280
+121 286
+122 293
+123 299
 
-113 859
-116 136
-118 413
-120 690
-122 967
-125 245
-126 952
-128 660
-130 368
-132 076
-133 784
-134 923
-136 061
-137 200
-138 338
-139 477
+114 542
+116 833
+119 124
+121 414
+123 705
+125 996
+127 714
+129 432
+131 150
+132 869
+134 587
+135 732
+136 878
+138 023
+139 168
+140 314
 
-132 247
-134 892
-137 537
-140 182
-142 827
-145 472
-147 456
-149 440
-151 423
-153 407
-155 391
-156 713
-158 036
-159 358
-160 681
-162 003
+133 041
+135 702
+138 362
+141 023
+143 684
+146 345
+148 341
+150 336
+152 332
+154 327
+156 323
+157 653
+158 984
+160 314
+161 645
+162 975
 
-157 374
-160 522
-163 669
-166 817
-169 964
-173 112
-175 472
-177 833
-180 193
-182 554
-184 915
-186 488
-188 062
-189 636
-191 210
-192 783
+158 318
+161 485
+164 651
+167 818
+170 984
+174 150
+176 525
+178 900
+181 275
+183 649
+186 024
+187 607
+189 191
+190 774
+192 357
+193 940
 
-Salaires théoriques non applicables au domaine des EPF.
+* Salaires théoriques non applicables au domaine des EPF.
+
+38
 
 14
 
 15
 
-192 547
-196 398
-200 249
-204 100
-207 951
+193 702
+197 577
+201 451
+205 325
+209 199
+213 073
 Ces
-211 802
-salaires
-214 690
-sont
-fixés
-217 578
-par le
-220 467 Conseil
-223 355 fédéral
-226 243
-228 168
-230 094
-232 019
-233 945
-235 870
+215 978 salaires
+sont fixés
+218 884 par le
+221 789 Conseil
+fédéral
+224 695
+227 600
+229 537
+231 474
+233 411
+235 349
+237 286
 
 O sur le personnel du domaine des EPF
 
