@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordonnance du DFF du 4 avril 2007 sur les marchandises bénéficiant d'allégements douaniers selon leur emploi (Ordonnance sur les allégements douaniers, OADou)"
 short: "OADou"
 lang: "fr"
-version: "2014-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20141101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20141101-fr-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20150101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ d’allégements douaniers selon leur emploi
 631.012
 
 (Ordonnance sur les allégements douaniers, OADou)
-du 4 avril 2007 (Etat le 1er novembre 2014)
+du 4 avril 2007 (Etat le 1er janvier 2015)
 
 Le Département fédéral des finances (DFF),
 vu l’art. 14, al. 1, let. b, 2 et 5 de la loi du 18 mars 2005 sur les douanes (LD)1,
@@ -101,9 +101,8 @@ Exonération des droits de douane
 
 Les marchandises énumérées dans l’annexe 2 de l’ordonnance du 26 octobre 2011
 sur les importations agricoles5 sont exonérées des droits de douane si elles ont été
-taxées d’après les taux de droits de douane des lignes tarifaires assorties de la mention «pour l’alimentation des animaux» et que leur teneur énergétique établie par la
-Station fédérale de recherches en production animale est inférieure à 0,5 % des
-besoins alimentaires quotidiens d’un animal.
+taxées d’après les taux de droits de douane des lignes tarifaires assorties de la mention «pour l’alimentation des animaux» et que leur teneur énergétique établie par
+l’Agroscope6 est inférieure à 0,5 % des besoins alimentaires quotidiens d’un animal.
 Art. 5
 
 Demande de réduction des taux des droits de douane pour certains
@@ -116,6 +115,7 @@ sens de l’art. 14, al. 1, LD doit être présentée à la DGD.
 
 4
 5
+6
 
 2
 
@@ -141,6 +141,8 @@ ainsi que les quantités dont l’importation est prévue pour l’année en cou
 Nouvelle teneur selon le ch. 2 de l’annexe 7 à l’O du 26 oct. 2011 sur les importations
 agricoles, en vigueur depuis le 1er janv. 2012 (RO 2011 5325).
 RS 916.01
+La désignation de l’unité administrative a été adaptée au 1er janv. 2014 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
 
 O sur les allégements douaniers
 
@@ -294,11 +296,11 @@ Marchandises exonérées des droits de douane
 
 1 Sont exonérées des droits de douane les marchandises visées dans:
 
-a.6 l’annexe 2 de l’ordonnance du 26 octobre 2011 sur les importations agricoles7, si elles ont été taxées d’après les taux de droits de douane des lignes
+a.7 l’annexe 2 de l’ordonnance du 26 octobre 2011 sur les importations agricoles8, si elles ont été taxées d’après les taux de droits de douane des lignes
 tarifaires assorties de la mention «pour l’alimentation des animaux»;
-b.8 l’annexe 2, ch. 1, de l’ordonnance du DEFR9 du 7 décembre 1998 sur les
+b.9 l’annexe 2, ch. 1, de l’ordonnance du DEFR10 du 7 décembre 1998 sur les
 régimes douaniers préférentiels, les valeurs de rendement et les recettes
-standard10 si elles ont été taxées d’après les taux de droits de douane des
+standard11 si elles ont été taxées d’après les taux de droits de douane des
 lignes tarifaires assorties des mentions «pour l’alimentation humaine», «pour
 usages techniques» ou «pour la fabrication de denrées alimentaires».
 2 Elles sont en franchise si elles sont destinées à l’alimentation:
@@ -336,11 +338,11 @@ Demande de remboursement
 
 moins que la DGD n’ait autorisé une période de décompte différente.
 
-6
 7
 8
 9
 10
+11
 
 Nouvelle teneur selon le ch. 2 de l’annexe 7 à l’O du 26 oct. 2011 sur les importations
 agricoles, en vigueur depuis le 1er janv. 2012 (RO 2011 5325).
@@ -444,7 +446,7 @@ O sur les allégements douaniers
 3 Les documents de vente et de livraison des marchandises remises pour lesquelles
 
 un remboursement a été accordé ou sera accordé doivent être munis de la réserve
-d’emploi figurant dans l’annexe 2.11
+d’emploi figurant dans l’annexe 2.12
 Art. 18
 
 Contrôle de fabrication et statistique des ventes
@@ -509,7 +511,7 @@ Demande de remboursement
 chandise ne fasse l’objet d’un emploi différent et dans un délai de trois ans à compter de l’établissement de la décision de taxation.
 2 Le requérant doit prouver le droit au remboursement au sens de l’art. 19.
 
-11
+12
 
 Nouvelle teneur selon le ch. I de l’O du DFF du 17 juil. 2009, en vigueur depuis le
 1er juil. 2009 (RO 2009 3731).
@@ -668,13 +670,13 @@ Abrogation du droit en vigueur
 Sont abrogées:
 1.
 
-l’ordonnance du 20 septembre 1999 sur les allégements douaniers12;
+l’ordonnance du 20 septembre 1999 sur les allégements douaniers13;
 
 2.
 
 l’ordonnance du 20 mai 1996 concernant le remboursement de droits de
 douane sur les fourrages pour animaux de jardins zoologiques, de laboratoire
-et autres13.
+et autres14.
 
 Art. 29
 
@@ -682,9 +684,9 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er mai 2007.
 
-12
-
 13
+
+14
 
 10
 
@@ -698,7 +700,7 @@ La présente ordonnance entre en vigueur le 1er mai 2007.
 
 O sur les allégements douaniers
 
-Annexe 114
+Annexe 115
 (art. 3)
 
 Allégements douaniers accordés selon l’emploi
@@ -715,25 +717,16 @@ Animaux de l’espèce porcine, vivants
 pour la recherche ou
 des buts médicaux
 
-10.—
-
-Morceaux parés de la cuisse de boeuf,
-30 99 désossés, frais ou réfrigérés
-
-pour la fabrication de
-viande séchée
-
-1190.––
-
 10 90
 91 90
-0201.
 
-14
+15
 
 Taux du droit
 Fr. par 100 kg
 brut
+
+10.—
 
 Mise à jour selon le ch. I des O du DFF du 29 mai 2007 (RO 2007 2691), de la DGD du
 6 juin 2007 (RO 2007 2883), du DFF du 29 juin 2007 (RO 2007 3413), de la DGD du
@@ -776,7 +769,8 @@ du 26 sept. 2012 (RO 2012 5419), du 28 nov. 2012 (RO 2012 6799), du DFF du
 28 janv. 2014 (RO 2014 367), du 26 fév. 2014 (RO 2014 563), du 23 avril 2014
 (RO 2014 985), du 23 mai 2014 (RO 2014 1331), du 23 juin 2014 (RO 2014 2071), du
 28 juil. 2014 (RO 2014 2397), du 21 août 2014 (RO 2014 2637), du 29 sept. 2014
-(RO 2014 3125) et du 24 oct. 2014, en vigueur depuis le 1er nov. 2014 (RO 2014 3681).
+(RO 2014 3125), du 24 oct. 2014 (RO 2014 3681) et du 19 déc. 2014, en vigueur depuis
+le 1er janv. 2015 (RO 2015 21).
 
 11
 
@@ -788,8 +782,11 @@ Régime général douanier
 
 Désignation de la marchandise
 
-0202.
+0201.
 
+Morceaux parés de la cuisse de boeuf,
+30 99 désossés, frais ou réfrigérés
+0202.
 Morceaux parés de la cuisse de bœuf,
 30 99 désossés, congelés
 0206.
@@ -831,16 +828,12 @@ Lactosérum en poudre, déminéralisé
 10 00
 
 0405.
-0407.
 
 12
 
 10 19
-11 10
-19 10
 
 Beurre de chèvre
-Œufs à couver
 
 Emploi
 
@@ -848,6 +841,8 @@ Taux du droit
 Fr. par 100 kg
 brut
 
+pour la fabrication de
+viande séchée
 pour la fabrication de
 viande séchée
 pour la fabrication de
@@ -900,12 +895,10 @@ complément pour les
 jeunes animaux
 pour la fabrication de
 produits pharmaceutiques
-pour la production de
-poussins
-d’engraissement
 
 50.—
 
+1190.––
 —.10
 
 —.10
@@ -915,7 +908,6 @@ d’engraissement
 2.40
 
 20.––
-1.—
 
 631.012
 
@@ -929,15 +921,67 @@ Emploi
 
 0407.
 
-Œufs d’oiseaux, en coquilles, frais
+Œufs à couver
 
+pour la production de
+poussins
+d’engraissement
 œufs de transformation
 destinés à l’industrie
 alimentaire
 
-35.—
+0407.
+
+0407.
+
+0408.
+
+0511.
+
+0601.
+0804.
+0805.
+
+11 10
+19 10
+21 10
+29 10
+
+21 10
+29 10
+
+19 10
+
+99 19
+
+10 10
+20 20
 
 Œufs d’oiseaux, en coquilles, frais
+
+Œufs d’oiseaux, en coquilles, frais
+
+Jaunes d’œufs liquides
+
+Marchandises de ces numéros
+
+Oignons de tulipes, en repos végétatif
+Figues sèches
+
+Oranges amères, non enveloppées, en
+10 00 chargements à découvert
+0809.
+Cerises
+21 10
+21 11
+29 10
+29 11
+0809.
+Prunes
+40 12
+40 13
+40 92
+40 93
 
 œufs de transformation
 destinés à l’industrie
@@ -973,59 +1017,17 @@ confitures
 pour la fabrication de
 spiritueux
 
-1.—
-
-0407.
-
-0408.
-
-0511.
-
-0601.
-0804.
-0805.
-
-21 10
-29 10
-
-21 10
-29 10
-
-19 10
-
-99 19
-
-10 10
-20 20
-
-Jaunes d’œufs liquides
-
-Marchandises de ces numéros
-
-Oignons de tulipes, en repos végétatif
-Figues sèches
-
-Oranges amères, non enveloppées, en
-10 00 chargements à découvert
-0809.
-Cerises
-21 10
-21 11
-29 10
-29 11
-0809.
-Prunes
-40 12
-40 13
-40 92
-40 93
-
 pour la fabrication de
 spiritueux
 
 Taux du droit
 Fr. par 100 kg
 brut
+
+1.—
+35.—
+
+1.—
 
 1.—
 
@@ -1418,13 +1420,13 @@ Taux du droit
 Fr. par 100 kg
 brut
 
-8.50
+6.50
 
-8.50
+6.50
 
-8.––
+7.––
 
-8.50
+6.50
 
 20.—
 20.—
@@ -1672,7 +1674,7 @@ humaine sans résidus
 pour l’affouragement
 
 10.—
-13.20
+11.40
 
 10.—
 10.—
@@ -2989,7 +2991,7 @@ l’ordonnance du 27 juin 1995 sur les
 droits de douane applicables aux
 marchandises dans le trafic avec les
 Etats ayant conclu des accords de
-libre-échange15: Fr. 4.80.
+libre-échange16: Fr. 4.80.
 2001.
 Cornichons, en récipients excédant
 10 10 50 kg
@@ -3020,7 +3022,7 @@ Légumes à cosse, écossés, précuits ou
 Peperoncini (capsicum annuum L.),
 9911 en récipients de plus de 50 kg
 
-15
+16
 
 32
 
@@ -4526,7 +4528,7 @@ Annexe 2
 
 Texte de la réserve d’emploi (art. 8, al. 1)
 La marchandise livrée a été importée à un taux de droits de douane réduit. Elle ne
-peut être utilisée que pour [16]. Toute modification de l’emploi doit être annoncée
+peut être utilisée que pour [17]. Toute modification de l’emploi doit être annoncée
 préalablement à la Direction générale des douanes, et la différence de droits de
 douane doit être acquittée a posteriori (art. 14 et 26 LD).
 
@@ -4540,7 +4542,7 @@ rente. Toute modification de l’emploi doit être annoncée préalablement à l
 Sont réputés animaux de rente les animaux des espèces chevaline, bovine, ovine,
 caprine et porcine, ainsi que les lapins et la volaille domestique.
 
-16
+17
 
 44
 
