@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/608"
 title: "Ordinanza del DFGP del 10 settembre 2012 sulle indicazioni di quantità nella vendita di merce sfusa e sugli imballaggi preconfezionati (OIQ-DFGP)"
 short: "OIQ-DFGP"
 lang: "it"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/608/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-608-20140101-it-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/608/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-608-20150101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,13 +15,14 @@ Ordinanza del DFGP
 sulle indicazioni di quantità nella vendita di merce sfusa
 e sugli imballaggi preconfezionati
 (OIQ-DFGP)
-del 10 settembre 2012 (Stato 1° gennaio 2014)
+del 10 settembre 2012 (Stato 1° gennaio 2015)
 
 Il Dipartimento federale di giustizia e polizia (DFGP),
 visti gli articoli 3 capoverso 4, 5 capoverso 2, 8 capoverso 3, 10 capoversi 3 e 4,
 22 capoverso 3, 23, 24 capoverso 2 e l’allegato 3 numero 631 dell’ordinanza del
 5 settembre 20121 sulle indicazioni di quantità (OIQ),
 ordina:
+
 Art. 1
 
 Determinazione della quantità
@@ -35,6 +36,10 @@ nella vendita di merce sfusa pesata dal consumatore stesso (art. 5 cpv. 1
 OIQ): il peso netto più il peso di un sacchetto o di un altro imballaggio,
 sempre che quest’ultimo non superi il peso di 2 g;
 
+abis.2 nella vendita di derrate alimentari sfuse che comprendono componenti
+incommestibili i quali non possono essere rimossi prima della pesatura senza
+danneggiare il prodotto, come ad esempio clip metalliche o spiedini: il peso
+netto più il peso dei menzionati componenti;
 b.
 
 nella vendita di dolciumi sfusi quali caramelle o cioccolatini: il peso netto
@@ -55,6 +60,19 @@ d.
 nella vendita di formaggi offerti in cerchi di legno: il peso netto più il peso
 del cerchio di legno;
 
+RU 2012 5301
+1
+RS 941.204
+2
+Introdotta dal n. I dell’O del DFGP del 19 nov. 2014, in vigore dal 1° gen. 2015
+(RU 2014 4545).
+
+1
+
+941.204.1
+
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
+
 e.
 
 nella vendita di imballaggi preconfezionati di trucioli e granuli di legno: il
@@ -69,17 +87,7 @@ complessivo dell’acquavite e della pera.
 
 deroga all’articolo 3 capoverso 2 OIQ, per l’indicazione della quantità in
 volume di merce surgelata e congelata come il gelato, è determinante una temperatura inferiore a 0 °C.
-
-RU 2012 5301
-1
-RS 941.204
-
-1
-
-941.204.1
 Art. 2
-
-Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 Vendita al pezzo
 (art. 5 cpv. 2 OIQ)
@@ -97,12 +105,9 @@ conforme alle pratiche commerciali;
 c.
 
 cioccolatini e articoli di confetteria al cioccolato secondo l’articolo 47
-dell’ordinanza del DFI del 23 novembre 20052 sulle sorte di zuccheri, le derrate alimentari dolci e i prodotti di cacao fino a un peso di 50 g al pezzo;
+dell’ordinanza del DFI del 23 novembre 20053 sulle sorte di zuccheri, le derrate alimentari dolci e i prodotti di cacao fino a un peso di 50 g al pezzo;
 
-d.
-
-salsicce fino a un peso di 150 g;
-
+d.4 salsicce fino a un peso di 200 g;
 e.
 
 specialità casearie fabbricate in piccole forme quali Tomme, formaggini e
@@ -125,6 +130,12 @@ Pane
 
 Nella vendita di merce sfusa, il pane non deve essere pesato secondo l’articolo 5
 capoverso 1 OIQ se, da una a otto ore dopo la conclusione della cottura:
+
+3
+4
+
+2
+
 a.
 
 rispetta le disposizioni sulla quantità minima di cui all’articolo 4 capoverso 3 OIQ; oppure
@@ -134,7 +145,16 @@ b.
 adempie per analogia i requisiti posti al contenuto effettivo degli imballaggi
 preconfezionati ai sensi dell’articolo 19 OIQ.
 
+RS 817.022.101
+Nuovo testo giusta il n. I dell’O del DFGP del 19 nov. 2014, in vigore dal 1° gen. 2015
+(RU 2014 4545).
+
+Indicazioni di quantità nella vendita di merce sfusa
+e sugli imballaggi preconfezionati. O del DFGP
+
 Art. 4
+
+941.204.1
 
 Cibi in self service
 (art. 8 cpv. 3 OIQ)
@@ -157,16 +177,6 @@ Imballaggi preconfezionati indicati in base al numero di pezzi
 1 È possibile indicare la quantità nominale in base al numero di pezzi, in particolare
 
 per la seguente merce che non sia una derrata alimentare:
-
-2
-
-2
-
-RS 817.022.101
-
-Indicazioni di quantità nella vendita di merce sfusa
-e sugli imballaggi preconfezionati. O del DFGP
-
 a.
 
 ferramenta quale chiodi e viti;
@@ -183,8 +193,6 @@ d.
 
 imballaggi unitari contenenti accendigrill e cubetti accendifuoco;
 
-941.204.1
-
 e.
 
 ossa da masticare per cani;
@@ -200,14 +208,16 @@ prodotti cosmetici in imballaggi piccoli quali piccoli saponi e imballaggi
 unitari di shampoo e creme.
 
 2 È possibile indicare in base al numero di pezzi la quantità nominale delle seguenti
-derrate alimentari secondo l’articolo 3 della legge del 9 ottobre 19923 sulle derrate
+derrate alimentari secondo l’articolo 3 della legge del 9 ottobre 19925 sulle derrate
 alimentari:
 
-a.
-
-dolciumi quali gomme e caramelle da masticare e prodotti a base di zucchero montato, se la quantità nominale non supera i 50 g;
-
+a.6 frutta e verdura secondo l’allegato 2, se l’imballaggio preconfezionato contiene al massimo tre pezzi;
+abis.7 dolciumi quali gomme e caramelle da masticare e prodotti a base di zucchero montato, se la quantità nominale non supera i 50 g;
 b.
+
+5
+6
+7
 
 edulcoranti;
 
@@ -219,7 +229,17 @@ d.
 
 sigarette.
 
+RS 817.0
+Introdotta dal n. I dell’O del DFGP del 19 nov. 2014, in vigore dal 1° gen. 2015
+(RU 2014 4545).
+Originaria lett. a.
+
+3
+
+941.204.1
 Art. 6
+
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 Imballaggi preconfezionati di merce con peso sgocciolato
 (art. 22 cpv. 3 OIQ)
@@ -240,17 +260,7 @@ Imballaggi preconfezionati di merce con calo naturale di peso
 
 Il calo naturale di peso tra il momento determinante secondo l’articolo 24 capoverso 1 OIQ e il momento del controllo ufficiale conformemente all’articolo 35 OIQ è
 calcolato secondo l’allegato 5.
-
-3
-
-RS 817.0
-
-3
-
-941.204.1
 Art. 9
-
-Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 Controllo degli imballaggi preconfezionati contenenti la stessa
 quantità nominale
@@ -262,14 +272,14 @@ Art. 10
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 12 giugno 19984 sulle prescrizioni tecniche concernenti le indicazioni di quantità che figurano sugli imballaggi preconfezionati industriali è abrogata.
+L’ordinanza del 12 giugno 19988 sulle prescrizioni tecniche concernenti le indicazioni di quantità che figurano sugli imballaggi preconfezionati industriali è abrogata.
 Art. 11
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2013.
 
-4
+8
 
 4
 
@@ -305,18 +315,16 @@ Granuli di legno
 Il peso commerciale degli imballaggi preconfezionati di granuli di legno
 («pellet») utilizzati come combustibile corrisponde:
 – al peso a secco del contenuto effettivo compreso il supplemento corrispondente al tenore di umidità massimo 10 per cento, se sull’imballaggio
-preconfezionato è specificata la norma ÖNORM M 71355;
+preconfezionato è specificata la norma ÖNORM M 71359;
 – al peso a secco del contenuto effettivo compreso il supplemento corrispondente a un tenore di umidità massimo del 12 per cento, se
 sull’imballaggio preconfezionato non è specificata la norma.
 
-5
+9
 
 ÖNORM M 7135:2000 11 01. La norma è ottenibile presso Austrian Standards,
 www.as-search.at, in tedesco (Presslinge aus naturbelassenem Holz oder naturbelassener
-Rinde – Pellets und Briketts – Anforderungen und Prüfbestimmungen) e in inglese
-(Compressed wood or compressed bark in natural state – Pellets and briquettes –
-Requirements and test specifications) oppure può essere consultata presso l’Istituto
-federale di metrologia (METAS), 3003 Berna-Wabern.
+Rinde – Pellets und Briketts – Anforderungen und Prüfbestimmungen) e in inglese (Compressed wood or compressed bark in natural state – Pellets and briquettes –Requirements
+and test specifications) oppure può essere consultata presso l’Istituto federale di metrologia (METAS), 3003 Berna-Wabern.
 
 5
 
@@ -324,7 +332,7 @@ federale di metrologia (METAS), 3003 Berna-Wabern.
 
 Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
-Allegato 26
+Allegato 210
 (art. 2 lett. f)
 
 Vendita al pezzo di frutta e verdura
@@ -333,7 +341,7 @@ Vendita al pezzo di frutta e verdura
 Frutta e verdura ammessa in ogni caso alla vendita al pezzo
 La seguente frutta e verdura è ammessa in ogni caso alla vendita al pezzo:
 
-6
+10
 
 6
 
@@ -377,7 +385,6 @@ Verdura
 
 carciofo
 mazzo di carote
-cetriolo
 
 Nuovo testo giusta il n. I cpv. 1 dell’O del DFGP del 18 nov. 2013, in vigore dal
 1° gen. 2014 (RU 2013 4539).
@@ -387,6 +394,7 @@ e sugli imballaggi preconfezionati. O del DFGP
 
 941.204.1
 
+cetriolo
 aglio
 rapa
 peperone
@@ -425,7 +433,7 @@ pezzo anche la frutta e verdura destinata al consumo immediato.
 
 Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
-Allegato 37
+Allegato 311
 (art. 6)
 
 Imballaggi preconfezionati di merce con peso sgocciolato
@@ -436,7 +444,7 @@ Apparecchiatura
 1.1
 
 Per determinare il peso sgocciolato occorre utilizzare setacci d’analisi
-conformi alla raccomandazione dell’Organizzazione internazionale di metrologia legale (raccomandazione OIML) R 87 (edizione 2004)8 con maglie
+conformi alla raccomandazione dell’Organizzazione internazionale di metrologia legale (raccomandazione OIML) R 87 (edizione 2004)12 con maglie
 larghe 2,5 mm e un filo spesso 1,0 mm.
 
 1.2
@@ -493,8 +501,8 @@ I periodi durante i quali devono essere adempiti i requisiti previsti
 all’articolo 22 capoverso 1 OIQ sono retti dalla raccomandazione OIML 87
 allegato C (edizione 2004).
 
-7
-8
+11
+12
 
 8
 
@@ -524,7 +532,7 @@ gamberetti, molluschi e simili, 2–14 giorni dalla produzione;
 
 Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
-Allegato 49
+Allegato 413
 (art. 7)
 
 Imballaggi preconfezionati di merce surgelata
@@ -533,7 +541,7 @@ Imballaggi preconfezionati di merce surgelata
 Apparecchiatura
 Per determinare il peso netto occorre utilizzare setacci d’analisi conforme
 alla raccomandazione dell’ dell’Organizzazione internazionale di metrologia
-legale (raccomandazione OIML) R 87 (edizione 2004)10 con maglie larghe
+legale (raccomandazione OIML) R 87 (edizione 2004)14 con maglie larghe
 2,5 mm e un filo spesso 1,0 mm.
 
 2
@@ -553,8 +561,8 @@ d’analisi.
 2.1.2
 
 Il diametro del setaccio d’analisi è di:
-– 20 cm per gli imballaggi preconfezionati con una quantità nominale fino a
-1,4 kg;
+– 20 cm per gli imballaggi preconfezionati con una quantità nominale fino
+a 1,4 kg;
 – 30 cm per gli imballaggi preconfezionati con una quantità nominale
 superiore a 1,4 kg; in alternativa la merce può essere distribuita equamente su almeno due setacci delle stesse dimensioni.
 
@@ -579,16 +587,14 @@ seguito la merce è posata sul setaccio d’analisi.
 2.2.2
 
 Il diametro del setaccio d’analisi è di:
-– 20 cm per gli imballaggi preconfezionati con una quantità nominale fino a
-900 g;
+– 20 cm per gli imballaggi preconfezionati con una quantità nominale fino
+a 900 g;
 – 30 cm per gli imballaggi preconfezionati con una quantità nominale
-superiore a 900 g; in alternativa la merce può essere distribuita equamente
-su almeno due setacci delle stesse dimensioni.
+superiore a 900 g; in alternativa la merce può essere distribuita equamente su almeno due setacci delle stesse dimensioni.
 
 2.2.3
-
-9
-10
+13
+14
 
 10
 
@@ -621,11 +627,10 @@ sciolto il ghiaccio, la merce deve essere posata sul setaccio d’analisi.
 2.3.2
 
 Il diametro del setaccio d’analisi è di:
-– 20 cm per gli imballaggi preconfezionati con una quantità nominale fino a
-450 g;
+– 20 cm per gli imballaggi preconfezionati con una quantità nominale fino
+a 450 g;
 – 30 cm per gli imballaggi preconfezionati con una quantità nominale
-superiore a 450 g; in alternativa la merce può essere distribuita equamente
-su almeno due setacci delle stesse dimensioni.
+superiore a 450 g; in alternativa la merce può essere distribuita equamente su almeno due setacci delle stesse dimensioni.
 
 2.3.3
 
@@ -770,13 +775,13 @@ granoturco dolce
 
 Fagioli
 
-21
-
 65
 
 146
 
 –
+
+21
 
 Legumi quali piselli
 
@@ -798,6 +803,16 @@ Frutti a drupa
 
 100
 
+Mele
+
+4
+
+11
+
+25
+
+–
+
 941.204.1
 
 Indicazioni di quantità nella vendita di merce sfusa
@@ -809,8 +824,6 @@ Tempo trascorso dal momento determinante,
 in giorni
 1
 
-Mele
-
 3
 
 3
@@ -818,14 +831,6 @@ Mele
 7
 
 30
-
-4
-
-11
-
-25
-
-–
 
 Pomi
 
