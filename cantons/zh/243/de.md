@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "243"
 title: "Notariatsgebührenverordnung"
 lang: "de"
-version: "2013-03-01"
-source: "https://www.lexfind.ch/tolv/129637/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/129642/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23069"
 format: "pdf"
 ---
@@ -46,7 +46,7 @@ früherer Investitionsbeiträge und Darlehen des Kantons und der
 Gemeinden im Sinne von §§ 28–30 des Spitalplanungs- und -finanzierungsgesetzes vom 2. Mai 20115.
 a.
 
-1. 4. 13 - 80
+1. 1. 15 - 87
 
 1
 
@@ -140,7 +140,7 @@ von 5% geschuldet.
 § 16. Rechtskräftige Rechnungen über die Notariats- und Grund- Rechtsöffnungsbuchgebühren sowie den Auslagenersatz sind vollstreckbaren gericht- titel
 lichen Urteilen gleichgestellt (Art. 80 Abs. 2 SchKG9).
 
-1. 4. 13 - 80
+1. 1. 15 - 87
 
 3
 
@@ -166,6 +166,10 @@ ABl 2008, 1188.
 9 SR 281.1.
 10 Eingefügt durch B vom 24. September 2012 (OS 68, 65; ABl 2011, 3128). In
 Kraft seit 1. März 2013.
+11 Eingefügt durch B vom 20. Oktober 2014 (OS 69, 507; ABl 2013-12-06). In
+Kraft seit 1. Januar 2015.
+12 Fassung gemäss B vom 20. Oktober 2014 (OS 69, 507; ABl 2013-12-06). In
+Kraft seit 1. Januar 2015.
 2
 
 4
@@ -212,27 +216,22 @@ und Privatstrassen
 pro Grundstück
 1.1.2.2 Abtretung an öffentliches Strassengebiet
 pro Abtretungsobjekt
-1.2
-1.2.1
+1.1.311 Steuerbefreite Eigentumsänderung bei
+Vermögensübertragungen und Sacheinlagen
+pro Stunde
 
-2.2.3.1
-50
-2.2.3.2
-50
-
-Grundpfandrechte
-Errichtung und Erhöhung
-von der Pfandsumme oder vom Erhöhungsbetrag 1‰
-mindestens
-100
-
-1. 4. 13 - 80
+1. 1. 15 - 87
 
 2.2.1, 2.2.2,
 2.2.4, 2.2.9,
 2.5.1
 
-2.3.1
+2.2.3.1
+50
+2.2.3.2
+50
+2.2.9
+120
 
 5
 
@@ -241,13 +240,16 @@ mindestens
 Notariatsgebührenverordnung (NotGebV)
 Ansatz/Fr.
 
+1.2
+1.2.1
+
+Grundpfandrechte
+Errichtung und Erhöhung
+von der Pfandsumme oder vom Erhöhungsbetrag 1‰
+mindestens
+100
+
 1.2.2
-
-1.2.3
-
-1.2.4
-
-1.2.5
 
 Errichtung und Erhöhung von Pfandrechten
 bei gleichzeitiger Löschung oder Teillöschung
@@ -257,6 +259,13 @@ der Pfandsumme den bisherigen übersteigt
 pro neues Pfandrecht mindestens
 – wenn die neue Pfandsumme die bisherige
 nicht übersteigt, pro neues Pfandrecht
+
+1.2.3
+
+1.2.4
+
+1.2.5
+
 Pfandrechtserneuerung
 von der Pfandsumme
 mindestens
@@ -267,6 +276,8 @@ jedoch höchstens 1‰ der Pfandsumme
 
 Grundbuchgebühren
 siehe Ziff.:
+
+2.3.1
 
 2.3.2
 
@@ -305,6 +316,15 @@ pro aufgeteiltes Grundstück mindestens
 
 2.1
 
+6
+
+2.3.5.1
+
+243
+
+Notariatsgebührenverordnung (NotGebV)
+Ansatz/Fr.
+
 Einräumung und Änderung anderer
 dinglicher oder persönlicher Rechte
 1.4.1 Dienstbarkeiten und Grundlasten
@@ -314,26 +334,7 @@ dinglicher oder persönlicher Rechte
 mindestens
 – beim Fehlen einer Gegenleistung
 1.4.1.2 Änderung
-
-2.3.5.1
-
-1.4
-
-6
-
-2.1, 2.4
-
-1‰
-150
-150–1000
-150–1000
-
-243
-
-Notariatsgebührenverordnung (NotGebV)
-Ansatz/Fr.
-
-Aufhebung und Änderung privatrechtlicher
+1.4.2 Aufhebung und Änderung privatrechtlicher
 Eigentumsbeschränkungen
 1.4.2.1 Dienstbarkeiten
 – vom Wert der Gegenleistung (bei wiederkehrenden Leistungen höchstens vom
@@ -350,13 +351,20 @@ im Rahmen von
 Grundbuchgebühren
 siehe Ziff.:
 
-1.4.2
+1.4
 
 1.4.3
 
 1.5
 
 1.6
+
+2.1, 2.4
+
+1‰
+150
+150–1000
+150–1000
 
 2.4
 1‰
@@ -389,7 +397,7 @@ höchstens
 0,5‰
 2500
 
-1. 4. 13 - 80
+1. 1. 15 - 87
 
 2.5.4
 
@@ -519,10 +527,8 @@ pro Grundstück
 im Rahmen von
 100–300
 
-2.2.9
-
-Steuerbefreite Eigentumsänderung durch Fusion,
-Spaltung, Vermögensübertragung oder Sacheinlage, oder infolge entsprechender Tatbestände
+2.2.912 Steuerbefreite Eigentumsänderung durch Fusion,
+Spaltung, Vermögensübertragung oder Sacheinlage oder infolge entsprechender Tatbestände
 nach öffentlichem Recht
 pro Grundstück
 – bis fünf Grundstücke
@@ -531,18 +537,18 @@ pro Grundstück
 100
 mindestens
 500
-
 2.2.10 Eigentumsänderung durch Zusammenschluss
 oder Bildung von Gemeinden
 pro Grundstück
 höchstens
 
-1. 4. 13 - 80
+1. 1. 15 - 87
 
 Beurkundungsgebühren
 siehe Ziff.:
 
-1.1.1
+1.1.3,
+4.4.3.2
 
 50
 1000
@@ -680,7 +686,7 @@ je Dienstbarkeit mindestens
 pro Grundstück
 im Rahmen von
 
-1. 4. 13 - 80
+1. 1. 15 - 87
 
 1.2.6
 1.2.3
@@ -860,7 +866,7 @@ siehe Ziff.:
 Änderung von Anmerkungen
 die Hälfte der Gebühr für die Anmerkung
 
-1. 4. 13 - 80
+1. 1. 15 - 87
 
 13
 
@@ -954,7 +960,7 @@ pro angefangenen oder ganzen Monat
 pro Geschäft pro ganzes oder angefangenes
 Jahr insgesamt mindestens
 
-1. 4. 13 - 80
+1. 1. 15 - 87
 
 80
 
@@ -978,7 +984,7 @@ Ansatz/Fr.
 
 3.3.2
 
-3.4
+3.412
 
 3.5
 
@@ -1021,7 +1027,7 @@ erhebliche Umtriebe, wird die Hälfte des Zeitaufwands zusätzlich verrechnet.
 1%
 50
 1‰
-0,5‰
+0,5%
 20
 
 Besondere Entschädigung in Fällen, die durch
@@ -1072,6 +1078,9 @@ Partnerinnen oder Partner
 
 150–1000
 
+4.2.311 Vorsorgeauftrag (Beratung, Errichtung, Widerruf)
+pro Stunde
+180
 4.3
 4.3.1
 
@@ -1110,7 +1119,7 @@ Grundgebühr
 nach Ziff. 1.1.1
 – für übriges Vermögen zusätzlich
 
-1. 4. 13 - 80
+1. 1. 15 - 87
 
 150
 10
@@ -1225,7 +1234,7 @@ wie Eidesstattliche Erklärung, Entkräftung eines
 Schuldscheins, Verlosung, Wettbewerb usw.
 100–10 000
 
-1. 4. 13 - 80
+1. 1. 15 - 87
 
 19
 
@@ -1285,13 +1294,14 @@ pro Stunde
 Mündliche Auskunft
 die nicht unter § 3 fällt und für die nicht eine
 Gebühr nach Ziff. 4.3.1 (Testamentsentwurf)
-erhoben wird, samt den dafür nötigen Nachschlagungen
+oder Ziff. 4.2.3 (Vorsorgeauftrag) erhoben wird,
+samt den dafür nötigen Nachschlagungen
 die erste halbe Stunde ist unentgeltlich
 für jede weitere Stunde
 
 90
 
-7
+712
 
 20
 
@@ -1344,7 +1354,7 @@ im Rahmen von
 
 11
 
-1. 4. 13 - 80
+1. 1. 15 - 87
 
 21
 
