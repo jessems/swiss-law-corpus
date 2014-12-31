@@ -3,24 +3,27 @@ jurisdiction: "NW"
 number: "332.21"
 title: "Verordnung über die Landschaftsschutzzonen"
 lang: "de"
-version: "2009-07-07"
-source: "https://www.lexfind.ch/tolv/65766/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/65769/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12747"
 format: "pdf"
 ---
 
-332.21 Verordnung über die Landschaftsschutzzonen (Landschaftsschutzverordnung)
+332.21 Verordnung über die Landschaftsschutzzonen (Landschaftsschutzverordnung, LSchV 11 )
 vom 01. April 1998 1
 Der Landrat,
 gestützt auf Art. 60 der Kantonsverfassung, in Ausführung von Art. 6 des Gesetzes vom 24. April 1988 über den Naturund Heimatschutz (Heimatschutzgesetz) 2 sowie der Bundesgesetzgebung über die Moorlandschaften 3 ,
 beschliesst:
 I.
-§ 1
 
 GESCHÜTZTES GEBIET
+
+§ 1
+
 Gegenstand
 
 1 Die besonders schützenswerten Landschaften werden zu ihrer Sicherung vor unerwünschten Eingriffen im Sinne von
+
 Art. 1 Ziffer 1 des Heimatschutzgesetzes 2 unter den Schutz des Kantons gestellt.
 2 Diese Verordnung beinhaltet im weiteren die kantonalen Vollziehungsbestimmungen für die geschützte
 Moorlandschaft gemäss dem Bundesinventar der Moorlandschaften von besonderer Schönheit und von nationaler
@@ -106,9 +109,9 @@ Grundsatz
 1 Die Landschaftsschutzzone dient der Erhaltung schöner sowie naturkundlich und kulturgeschichtlich wertvoller
 Landschaften; die ordentliche landwirtschaftliche und forstwirtschaftliche Nutzung ist grundsätzlich gewährleistet.
 
-2 Die Landschaftsschutzzone kann andere Schutzgebiete gemäss Heimatschutzgesetz sowie Nutzungszonen gemäss
+2 Die Landschaftsschutzzone kann andere Schutzgebiete gemäss der Naturschutzgesetzgebung sowie
 
-dem Gesetz über die Raumplanung und das öffentliche Baurecht (Baugesetz) 5 überlagern.
+Nutzungszonen gemäss der Planungs- und Baugesetzgebung 5 überlagern. 11
 § 6
 
 Natur- und Kulturelemente
@@ -139,8 +142,8 @@ optimale Eingliederung der Anlage zu gewährleisten.
 
 Zonenfremde Bauten und Anlagen
 
-1 Bestehende zonenfremde Bauten gemäss Raumplanungsrecht dürfen nur unter Beachtung des Landschaftsschutzes
-und im Rahmen der Bestimmungen der Baugesetzgebung erweitert werden.
+1 Bestehende zonenfremde Bauten und Anlagen dürfen nur unter Beachtung des Landschaftsschutzes und im
+Rahmen der Planungs- und Baugesetzgebung 5 erweitert werden. 11
 2 Neubauten und Ersatzbauten im Sinne von Art. 24 des Bundesgesetzes über die Raumplanung (RPG) 6 dürfen nur
 
 bewilligt werden, wenn der Zweck der Bauten und Anlagen einen Standort ausserhalb der Bauzonen erfordert, keine
@@ -219,21 +222,18 @@ VOLLZUG UND VERFAHREN
 
 Vollzug
 
-Der Vollzug dieser Verordnung obliegt der zuständigen Direktion nach Anhörung der kantonalen Fachkommissionen
-und Ämtern.
+Der Vollzug dieser Verordnung obliegt der zuständigen Direktion nach Anhörung der kantonalen Fachkommissionen und
+Ämtern.
+Verfügungen und Ausnahmebewilligungen gemäss Raumplanungsrecht 11
+
 § 17
 
-Verfügungen und Ausnahmebewilligungen gemäss Raumplanungsrecht
-
-Bei einer raumplanerischen Verfügung im Sinne von Art. 209 Abs. 2 des Baugesetzes 5 sowie bei der Erteilung einer
-raumplanerischen Ausnahmebewilligung im Sinne von Art. 209 Abs. 3 des Baugesetzes 5 ist den Anforderungen des
-Landschaftsschutzes im Sinne dieser Verordnung Rechnung zu tragen.
+Bei Bauvorhaben ausserhalb der Bauzone ist den Anforderungen des Landschaftsschutzes im Sinne dieser Verordnung
+Rechnung zu tragen.
 § 18
 
-Kommunale Nutzungsplanung
+… 11
 
-Die kantonalen Landschaftsschutzzonen sind gemäss Art. 49 Abs. 3 des Baugesetzes 5 in den kommunalen
-Zonenplänen als Information zu bezeichnen.
 § 19
 
 Rechtsmittel
@@ -297,3 +297,7 @@ Fassung gemäss Regierungsratsbeschluss vom 9. Juni 2009, A 2009, 1291
 10
 
 Fassung gemäss Regierungsratsbeschluss vom 7. Juli 2009, A 2009, 1289
+
+11
+
+Fassung gemäss Regierungsratsbeschluss vom 25. November 2014, A 2014, 2144; in Kraft seit 1. Januar 2015
