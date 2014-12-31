@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "212.34"
 title: "Verordnung über den Normalarbeitsvertrag für Hauspersonal"
 lang: "de"
-version: "2013-03-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/212.34/versions/953/show_as_json"
+version: "2015-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/212.34/versions/2238/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2867"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über den Normalarbeitsvertrag für Hauspersonal
 
-Vom 15.12.1998 (Stand 01.03.2013)
+Vom 15.12.1998 (Stand 01.01.2015)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -333,7 +333,7 @@ beschliesst:
 
 ###### § 33 Streitigkeiten und Auskunftsstellen
 
-<sup>1</sup> Streitigkeiten aus dem Arbeitsverhältnis sind beim zuständigen Bezirksgericht anhängig zu machen.
+<sup>1</sup> Streitigkeiten aus dem Arbeitsverhältnis sind beim zuständigen Zivilkreisgericht anhängig zu machen. \*
 
 <sup>2</sup> Auskünfte über die Anwendung des Normalarbeitsvertrages können beim KIGA, Kantonales Amt für Industrie, Gewerbe und Arbeit, in Pratteln eingeholt werden. Ebenso können dort auch Exemplare dieses Normalarbeitsvertrages bezogen werden.
 
@@ -366,6 +366,7 @@ GS 33.0455
 | 19.12.2006 | 01.01.2007 | § 8 Abs. 1, Bst. d. | geändert | GS 35.1105 |
 | 19.12.2006 | 01.01.2007 | § 30 Abs. 1 | geändert | GS 35.1105 |
 | 15.01.2013 | 01.03.2013 | § 34 Abs. 2 | geändert | wg. GS 38.12 |
+| 28.10.2014 | 01.01.2015 | § 33 Abs. 1 | geändert | GS 2014.107 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -376,9 +377,10 @@ GS 33.0455
 | § 8 Abs. 1, Bst. d. | 19.12.2006 | 01.01.2007 | geändert | GS 35.1105 |
 | § 22 Abs. 2 | 26.02.2002 | 01.01.2002 | geändert | GS 34.439 |
 | § 30 Abs. 1 | 19.12.2006 | 01.01.2007 | geändert | GS 35.1105 |
+| § 33 Abs. 1 | 28.10.2014 | 01.01.2015 | geändert | GS 2014.107 |
 | § 34 Abs. 2 | 15.01.2013 | 01.03.2013 | geändert | wg. GS 38.12 |
 
-[^1]: GS 28.87, SGS 212
+[^1]: GS 28.87, aufgehoben per 1. April 2003 und ersetzt durch die Fassung vom 17. Oktober 2002, GS 34.0809, SGS 212
 [^2]: SR 832.20
 [^3]: SR 831.40
 [^4]: GS 25.1023, SGS 212.32
