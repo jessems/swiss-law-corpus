@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "832.40"
 title: "Ostschweizer Spitalvereinbarung"
 lang: "de"
-version: "2013-05-31"
-source: "https://www.lexfind.ch/tolv/89158/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/89159/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18016"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 832.40
 
 Ostschweizer Spitalvereinbarung
-vom 17. August 2011 (Stand 31. Mai 2013)
+vom 17. August 2011 (Stand 1. Januar 2015)
 
 von den Gesundheitsdirektorinnen und Gesundheitsdirektoren der Kantone der
 GDK–Ost (AI, AR, GL, GR, SG, SH, TG und ZH) beschlossen1)
@@ -20,8 +20,7 @@ Art. 1
 Zweck
 1 Die Vereinbarung bezweckt:
 a.
-die Spitalplanungen der Kantone der GDK-Ost (Vereinbarungskantone) zu
-koordinieren;
+die Spitalplanungen der Kantone der GDK-Ost (Vereinbarungskantone) zu koordinieren;
 b.
 die Aufnahme von Angeboten ausserkantonaler Spitäler der Vereinbarungskantone auf die Spitalliste zu regeln;
 c.
@@ -132,32 +131,32 @@ GR
 480
 576
 85
-– 105
+- 105
 1 036
 SG
 1 453
 1 424
 106
-– 614
+- 614
 2 369
 SH
 529
 227
 70
-– 393
+- 393
 433
 TG
 615
 734
 223
-– 72
+- 72
 1 500
 ZH
-– 3 397
-– 3 282
+- 3 397
+- 3 282
 406
-– 119
-– 6 391
+- 119
+- 6 391
 3
 
 .
@@ -168,9 +167,8 @@ Die Vereinbarungskantone überweisen dem Kanton Zürich die Netto-Beiträge häl
 Art. 5
 Kostengutspracheverfahren
 1 Die anteilmässige Abgeltung einer stationären Behandlung durch den Wohnkanton
-nach dem für das betreffende Spital geltenden Tarif in einem ausserkantonalen Spital, das nicht auf der Spitalliste des Wohnkantons der versicherten Person mit einem
-Leistungsauftrag für die der Behandlung entsprechende Leistungsgruppe aufgeführt
-ist, setzt eine Kostengutsprache voraus.
+nach dem für das betreffende Spital geltenden Tarif in einem ausserkantonalen
+Spital, das nicht auf der Spitalliste des Wohnkantons der versicherten Person mit einem Leistungsauftrag für die der Behandlung entsprechende Leistungsgruppe aufgeführt ist, setzt eine Kostengutsprache voraus.
 2 Die Kostengutsprache des Wohnkantons wird erteilt, wenn:
 a.
 die entsprechende medizinische Behandlung in einem auf der Spitalliste des
@@ -205,8 +203,7 @@ bei nicht medizinisch bedingten Hospitalisationen von Personen aus Nichtvereinba
 c.
 bei nicht medizinisch bedingten ausserkantonalen Hospitalisationen von Personen aus Vereinbarungskantonen von den Patienten beziehungsweise deren
 Versicherern.
-2 Bei Patienten aus Kantonen, die sich im Rahmen anderweitiger Vereinbarungen
-angemessen an den Kosten für universitäre Lehre und Forschung beteiligen, können
+2 Bei Patienten aus Kantonen, die sich im Rahmen anderweitiger Vereinbarungen angemessen an den Kosten für universitäre Lehre und Forschung beteiligen, können
 die Spitäler auf die Erhebung der Zuschläge gemäss Absatz 1 litera a verzichten.
 Art. 7
 Inkrafttreten / Dauer
@@ -220,8 +217,7 @@ Ostschweizer Spitalvereinbarung
 
 832.40
 
-Artikel 4 und 6 sind bis am 31. Dezember 2012 befristet 1). Die Vereinbarungskantone verpflichten sich, im ersten Quartal 2012 Verhandlungen über eine Anschlussregelung aufzunehmen. Die Vereinbarungskantone verpflichten sich, im ersten
-Quartal 2012 Verhandlungen über eine Anschlussregelung aufzunehmen.
+Artikel 4 und 6 sind bis am 31. Dezember 2012 befristet 1). Die Vereinbarungskantone verpflichten sich, im ersten Quartal 2012 Verhandlungen über eine Anschlussregelung aufzunehmen.
 3 Die Vereinbarung kann von jedem Vereinbarungskanton mit einer Kündigungsfrist
 von 6 Monaten jeweils auf das Jahresende gekündigt werden, jedoch frühestens auf
 den 31. Dezember 2014. Kündigt ein Kanton die Vereinbarung, so können die übrigen Vereinbarungskantone innert 60 Tagen eine Anschlusskündigung einreichen.
@@ -229,6 +225,29 @@ den 31. Dezember 2014. Kündigt ein Kanton die Vereinbarung, so können die übr
 
 1)
 
-Mit RRB vom 28. Mai 2013 wurde die Geltungsdauer der Artikel 4 und 6 bis am 31. Dezember 2014 verlängert.
+Mit RRB vom 16. Dezember 2014 wurde die Geltungsdauer der Artikel 4 und 6 bis am
+31. Dezember 2015 verlängert.
 
 5
+
+832.40
+
+Ostschweizer Spitalvereinbarung
+
+Änderungstabelle - Nach Paragraph
+Element
+Erlass
+
+6
+
+Beschluss
+17.08.2011
+
+Inkrafttreten
+13.09.2011
+
+Änderung
+Erstfassung
+
+Amtsblatt
+43/2011
