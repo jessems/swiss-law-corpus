@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "127.11"
 title: "Verordnung über das Anwaltsregister"
 lang: "de"
-version: "2013-07-01"
-source: "https://www.lexfind.ch/tolv/75372/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/75374/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15003"
 format: "pdf"
 ---
 
 127.11
 Verordnung über das Anwaltsregister
-Vom 25. September 2000 (Stand 1. Juli 2013)
+Vom 25. September 2000 (Stand 1. Januar 2015)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf §§ 9 und 19 des Gesetzes über die Rechtsanwälte und Rechtsanwältinnen (Anwaltsgesetz) vom 10. Mai 2000 1)
@@ -93,8 +93,7 @@ Veröffentlichung
 Name, Vorname, Geburtsjahr und Geschäftsadresse der im Register eingetragenen Rechtsanwälte und Rechtsanwältinnen werden im Solothurner
 Jahrbuch (Staatskalender) veröffentlicht (§ 9 Abs. 4 AnwG).
 2
-Diese Angaben können auch in elektronischen Medien veröffentlicht
-werden.*
+Diese Angaben können auch in elektronischen Medien veröffentlicht werden.*
 § 6
 Einsicht in das Anwaltsregister
 1
@@ -109,8 +108,8 @@ der EFTA*
 § 7*
 EU-EFTA-Anwaltsliste
 1
-Die Anwaltskammer verfügt über die Eintragung der Anwälte und Anwältinnen aus Mitgliedstaaten der EU oder der EFTA in die EU-EFTA-Anwaltsliste, wenn diese nach Artikel 28 Absatz 2 BGFA nachweisen, dass sie
-berechtigt sind, den Anwaltsberuf in ihrem Herkunftsstaat auszuüben.
+Die Anwaltskammer verfügt über die Eintragung der Anwälte und Anwältinnen aus Mitgliedstaaten der EU oder der EFTA in die EU-EFTAAnwaltsliste, wenn diese nach Artikel 28 Absatz 2 BGFA nachweisen, dass
+sie berechtigt sind, den Anwaltsberuf in ihrem Herkunftsstaat auszuüben.
 2
 Die EU-EFTA-Anwaltsliste ist öffentlich (Art. 28 Abs. 1 BGFA).
 § 8
@@ -164,8 +163,11 @@ Berufshaftpflichtversicherung
 Die Berufshaftpflichtversicherung (Art. 12 lit. f BGFA) muss folgende Anforderungen erfüllen:
 a)
 Versicherer ist eine der Aufsicht des Bundes unterstehende Versicherungseinrichtung;
-b)* die Versicherungssumme beträgt pro Jahr und Rechtsanwalt oder
-Rechtsanwältin oder pro Schadenereignis mindestens 1 Million Franken;
+b)* die Versicherungssumme beträgt mindestens 1 Million Franken pro
+Schadenereignis oder pro Jahr; sind mehrere Rechtsanwälte und
+Rechtsanwältinnen gemeinsam versichert (Kanzleiversicherung), beträgt die Versicherungssumme pro Jahr mindestens 1 Million Franken multipliziert mit deren Anzahl; bei Kanzleiversicherungen mit
+über 10 mitversicherten Rechtsanwälten und Rechtsanwältinnen beträgt die Versicherungssumme pro Jahr mindestens 10 Millionen
+Franken;
 c)
 ein allfällig vereinbarter Selbstbehalt für Vermögensschäden kann
 vom Versicherer dem Geschädigten gegenüber nicht geltend gemacht werden;
@@ -179,6 +181,12 @@ Versicherungsschutzes dem Sekretariat mitzuteilen.
 3
 
 127.11
+2
+
+Bei Anwaltskanzleien, die als Kapitalgesellschaften organisiert sind, muss
+der Versicherungsschutz gemäss Absatz 1 sowohl Haftpflichtansprüche gegen die Rechtsanwältin oder den Rechtsanwalt als auch solche gegen die
+Gesellschaft erfassen.*
+
 6. Schlussbestimmung
 § 11
 Inkrafttreten
@@ -205,6 +213,8 @@ Beschluss
 12.08.2003
 28.09.2010
 19.02.2013
+28.10.2014
+28.10.2014
 
 Inkrafttreten
 01.08.2002
@@ -214,6 +224,8 @@ Inkrafttreten
 01.11.2003
 01.01.2011
 01.07.2013
+01.01.2015
+01.01.2015
 
 Element
 § 1 Abs. 1, b)
@@ -223,6 +235,8 @@ Titel 3.
 § 5 Abs. 2
 § 1 Abs. 2
 § 10 Abs. 1, b)
+§ 10 Abs. 1, b)
+§ 10 Abs. 2
 
 Änderung
 geändert
@@ -232,9 +246,13 @@ geändert
 eingefügt
 geändert
 geändert
+geändert
+eingefügt
 
 GS Fundstelle
 GS 2013, 4
+GS 2014, 48
+GS 2014, 48
 
 5
 
@@ -248,6 +266,8 @@ Titel 3.
 §7
 § 8 Abs. 1
 § 10 Abs. 1, b)
+§ 10 Abs. 1, b)
+§ 10 Abs. 2
 
 6
 
@@ -259,6 +279,8 @@ Beschluss
 28.05.2002
 28.05.2002
 19.02.2013
+28.10.2014
+28.10.2014
 
 Inkrafttreten
 01.08.2002
@@ -268,6 +290,8 @@ Inkrafttreten
 01.08.2002
 01.08.2002
 01.07.2013
+01.01.2015
+01.01.2015
 
 Änderung
 geändert
@@ -277,6 +301,10 @@ geändert
 totalrevidiert
 geändert
 geändert
+geändert
+eingefügt
 
 GS Fundstelle
 GS 2013, 4
+GS 2014, 48
+GS 2014, 48
