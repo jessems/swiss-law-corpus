@@ -3,13 +3,13 @@ jurisdiction: "ZH"
 number: "414.421.1"
 title: "Diplomreglement zum Master of Advanced Studies Pädagogische Hochschule Zürich in Bildungsmanagement sowie zum Master of Advanced Studies Pädagogische Hochschule Zürich in Bildungsinnovation"
 lang: "de"
-version: "2013-04-01"
-source: "https://www.lexfind.ch/tolv/132132/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/132135/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23533"
 format: "pdf"
 ---
 
-MAS PHZH Bildungsmanagement und Bildungsinnovation
+MAS PHZH in Bildungsmanagement und in Bildungsinnovation
 
 414.421.1
 
@@ -33,7 +33,7 @@ Zürich in Bildungsinnovation» (MAS-Studiengänge) und bildet den
 Anhang zur Rahmenstudienordnung für Nachdiplomstudien der Zürcher Fachhochschule vom 22. November 2005.
 § 2. 1 Das Prorektorat Weiterbildung und Forschung erlässt für Anwendbares
 Recht
-jeden MAS-Studiengang einen Studienplan.
+die MAS-Studiengänge einen Studienplan.5
 2 Wo dieses Reglement sowie der Studienplan keine besonderen
 Regelungen treffen, kommen die Vorschriften zu den Zertifikatslehrgängen / Certificate of Advanced Studies (ZLG/CAS) der Weisung zu
 Weiterbildungsveranstaltungen der Pädagogischen Hochschule Zürich
@@ -42,14 +42,14 @@ in ihrer jeweils geltenden Fassung zur Anwendung.
 Diplomstudium immatrikuliert und gelten als Studierende in der Wei- der Studierenden
 terbildung gemäss der Verordnung zum Fachhochschulgesetz2.
 
-1. 4. 13 - 80
+1. 1. 15 - 87
 
 1
 
 414.421.1
 Urheberrechte
 
-MAS PHZH Bildungsmanagement und Bildungsinnovation
+MAS PHZH in Bildungsmanagement und in Bildungsinnovation
 
 § 4. 1 Für sämtliche Werke geistigen Eigentums (urheberrechtlich
 geschützte Werke einschliesslich Computerprogramme, Erfindungen,
@@ -82,8 +82,7 @@ Maximale
 Studiendauer
 
 § 7. 1 Die Dauer des MAS-Studiengangs ist auf maximal sieben
-Jahre beschränkt. Die Studiengangsleitung kann auf Gesuch hin eine
-Verlängerung aus triftigen und belegten Gründen zulassen.
+Jahre beschränkt. Die Abteilungs- und Zentrumsleitung kann auf Gesuch hin eine Verlängerung aus triftigen und belegten Gründen zulassen. Sie kann den Entscheid delegieren.5
 2 Für die Berechnung der maximalen Studiendauer gemäss Abs. 1
 fällt der Beginn des MAS-Studiengangs auf das Datum des Zertifikats,
 das als Abschluss des ersten anrechenbaren ZLG/CAS erworben
@@ -91,7 +90,7 @@ wurde.
 
 2
 
-MAS PHZH Bildungsmanagement und Bildungsinnovation
+MAS PHZH in Bildungsmanagement und in Bildungsinnovation
 
 414.421.1
 
@@ -115,24 +114,37 @@ Anmeldung durch die PHZH.
 § 11. Der Bezug von Leistungen der PHZH in Zusammenhang Bezug von
 Leistungen
 mit dem Diplomstudium setzt die Immatrikulation voraus.
+§ 11 a.4 1 Studierenden, die aus wichtigen Gründen wie unvorher- Studiensehbare Belastung aus gesundheitlichen Gründen oder aufgrund beruf- unterbruch
+licher oder familiärer Veränderungen das Diplomstudium unterbrechen
+müssen, kann im Rahmen der maximalen Studiendauer während längstens zwei Semestern Urlaub gewährt werden.
+2 Das Gesuch ist schriftlich und unter Nachweis des Urlaubsgrundes so früh als möglich einzureichen. Die Abteilungs- oder Zentrumsleitung entscheidet über Urlaubsgesuche. Sie kann den Entscheid delegieren.
+3 Während des Studienunterbruchs bleiben die betreffenden Studierenden immatrikuliert. Leistungen der PHZH in Zusammenhang
+mit dem Diplomstudium dürfen nicht bezogen werden.
 
-D. Diplomprüfung
-§ 12. Die Diplomprüfung besteht aus einer Masterarbeit und Inhalt
-dem Prüfungskolloquium.
-§ 13. 1 Der Beginn der Masterarbeit setzt die Immatrikulation Masterarbeit
-voraus und hat im Rahmen des ersten Diplommoduls zu erfolgen. Die
-Masterarbeit muss innerhalb von zwölf Monaten nach der Auftragserteilung eingereicht werden. Die Studiengangsleitung legt den Abgabetermin fest.
-2 Die Studiengangsleitung beauftragt eine Gutachterin oder einen
-Gutachter aus dem Kreis der Dozierenden und wissenschaftlichen
-Mitarbeitenden oder eine externe Fachperson mit der Betreuung und
-Beurteilung der Masterarbeit. Sie kann auch selbst die Gutachtertätigkeit übernehmen. Die Gutachterin oder der Gutachter muss über vertiefte Fachkenntnisse im entsprechenden Themenbereich verfügen.
-1. 4. 13 - 80
+1. 1. 15 - 87
 
 3
 
 414.421.1
 
-MAS PHZH Bildungsmanagement und Bildungsinnovation
+MAS PHZH in Bildungsmanagement und in Bildungsinnovation
+
+D. Diplomprüfung
+Inhalt
+
+§ 12. Die Diplomprüfung besteht aus einer Masterarbeit und
+dem Prüfungskolloquium.
+
+Masterarbeit
+
+§ 13. 1 Der Beginn der Masterarbeit setzt die Immatrikulation
+voraus und hat im Rahmen des ersten Diplommoduls zu erfolgen. Die
+Masterarbeit muss innerhalb von zwölf Monaten nach der Auftragserteilung eingereicht werden, vorbehältlich eines Studienunterbruchs.
+Die Studiengangsleitung legt den Abgabetermin fest.5
+2 Die Studiengangsleitung beauftragt eine Gutachterin oder einen
+Gutachter aus dem Kreis der Dozierenden und wissenschaftlichen
+Mitarbeitenden oder eine externe Fachperson mit der Betreuung und
+Beurteilung der Masterarbeit. Sie kann auch selbst die Gutachtertätigkeit übernehmen. Die Gutachterin oder der Gutachter muss über vertiefte Fachkenntnisse im entsprechenden Themenbereich verfügen.
 
 Prüfungskolloquium
 
@@ -155,6 +167,13 @@ Wiederholung
 
 § 16. 1 Eine ungenügende Masterarbeit kann innert sechs Monaten nach der Rückweisung einmal überarbeitet und wieder eingereicht
 werden.
+
+4
+
+MAS PHZH in Bildungsmanagement und in Bildungsinnovation
+
+414.421.1
+
 2 Das Prüfungskolloquium kann nach einer ungenügenden Leistung innerhalb eines Monats einmal wiederholt werden. An der Wiederholungsprüfung nimmt eine weitere Expertin oder ein weiterer
 Experte aus dem Kreis der Dozierenden oder wissenschaftlichen Mitarbeitenden des Studiengangs teil. Kommt in der Bewertung keine
 Einigung zustande, hat die Leiterin oder der Leiter der Prüfung den
@@ -164,12 +183,6 @@ Organisation und Durchführung wie beim ersten Versuch zur Anwendung.
 der Ausschluss vom Studiengang.
 4 Die Wiederholung der Masterarbeit oder des Kolloquiums ist
 gebührenpflichtig. Die Wiederholungsgebühr beträgt Fr. 750.
-
-4
-
-MAS PHZH Bildungsmanagement und Bildungsinnovation
-
-414.421.1
 
 E. Titel und Diplomurkunde
 § 17. 1 Der Titel «Master of Advanced Studies Pädagogische Titel
@@ -187,24 +200,27 @@ d. die ZLG/CAS und Diplommodule, für die sie ausgestellt ist, den
 Titel der Masterarbeit sowie die mit der Masterarbeit und im Prüfungskolloquium erzielten Noten,
 e. die Unterschrift der Rektorin oder des Rektors sowie der Prorektorin oder des Prorektors Weiterbildung und Forschung der Pädagogischen Hochschule Zürich,
 f. den Ort und das Datum der Erstellung der Urkunde,
+
+1. 1. 15 - 87
+
+5
+
+414.421.1
+
+MAS PHZH in Bildungsmanagement und in Bildungsinnovation
+
 g. den Vermerk: «Das Diplom ist schweizerisch anerkannt (Beschluss
 der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren vom 17. Juni 2008)».
-§ 19. Im Diploma Supplement wird Status und Funktion der Abtei- Diploma
-lung Weiterbildung und Nachdiplomstudien der PHZH mit folgendem Supplement
+Diploma
+Supplement
+
+§ 19. Im Diploma Supplement wird Status und Funktion der Abteilung Weiterbildung und Nachdiplomstudien der PHZH mit folgendem
 Text erklärt: «Die Abteilung Weiterbildung und Nachdiplomstudien
 gehört zum Prorektorat Weiterbildung und Forschung der Pädagogischen Hochschule Zürich (Zürcher Fachhochschule). Sie ist verantwortlich für die Konzeption und Durchführung von Weiterbildungsstudiengängen und -kursen. Diese richten sich an Lehrpersonen,
 Behörden und andere Personen, die beruflich mit der Gestaltung von
 Lehren und Lernen, Bildung sowie der Führung und Gestaltung von
 Bildungsinstitutionen befasst sind. Der Rektor oder die Rektorin der
 Pädagogischen Hochschule Zürich ist die oberste Leitung der Abteilung Weiterbildung und Nachdiplomstudien.»
-
-1. 4. 13 - 80
-
-5
-
-414.421.1
-
-MAS PHZH Bildungsmanagement und Bildungsinnovation
 
 F. Schlussbestimmung
 Inkrafttreten
@@ -226,6 +242,10 @@ Diplomreglements zum Master of Advanced Studies (MAS) Pädagogische Hochschule Z
 OS 68, 117; Begründung siehe ABl 2013-01-18.
 LS 414.101.
 3 LS 414.410.2.
+4 Eingefügt durch B vom 17. September 2014 (OS 69, 513; ABl 2014-09-26). In
+Kraft seit 1. Januar 2015.
+5 Fassung gemäss B vom 17. September 2014 (OS 69, 513; ABl 2014-09-26). In
+Kraft seit 1. Januar 2015.
 2
 
 6
