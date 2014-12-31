@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/1328_1328_1328"
 title: "Legge federale del 18 marzo 1994 sull'assicurazione malattie (LAMal)"
 short: "LAMal"
 lang: "it"
-version: "2014-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1328_1328_1328/20140301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1328_1328_1328-20140301-it-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1328_1328_1328/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1328_1328_1328-20150101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’assicurazione malattie
 832.10
 
 (LAMal)
-del 18 marzo 1994 (Stato 1° marzo 2014)
+del 18 marzo 1994 (Stato 1° gennaio 2015)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 34bis della Costituzione federale1 (Cost.);2
@@ -1311,12 +1311,10 @@ figurano nell’elenco, compilato dal Cantone e classificante le diverse categor
 
 2 I Cantoni coordinano le loro pianificazioni.85
 2bis Nel settore della medicina altamente specializzata i Cantoni approntano insieme
-
 una pianificazione per tutta la Svizzera. Se non assolvono questo compito in tempo
 utile, il Consiglio federale stabilisce quali ospedali per quali prestazioni devono
 figurare negli elenchi dei Cantoni.86
 2ter Il Consiglio federale emana criteri di pianificazione uniformi in base alla qualità
-
 e all’economicità. Sente dapprima i Cantoni, i fornitori di prestazioni e gli assicuratori.87
 3 Le condizioni di cui al capoverso 1 si applicano per analogia alle case per parto-
 
@@ -1370,7 +1368,6 @@ Art. 41
 massimo secondo la tariffa applicata nel luogo di domicilio o di lavoro
 dell’assicurato oppure nei relativi dintorni.89
 1bis In caso di cura ospedaliera l’assicurato ha la libera scelta tra gli ospedali che
-
 figurano nell’elenco del suo Cantone di domicilio o in quello del Cantone di ubicazione dell’ospedale (ospedale figurante nell’elenco). In caso di cura ospedaliera in
 un ospedale figurante nell’elenco, l’assicuratore e il Cantone di domicilio remunerano la loro quotaparte rispettiva giusta l’articolo 49a al massimo secondo la tariffa
 applicata per la cura in questione in un ospedale figurante nell’elenco del Cantone di
@@ -1787,7 +1784,7 @@ fin. di detta mod. alla fine del presente testo.
 109 Nuovo testo giusta il n. I 3 della LF del 13 giu. 2008 concernente il nuovo ordinamento
 del finanziamento delle cure, in vigore dal 1° gen. 2011 (RU 2009 3517 6847 n. I;
 FF 2005 1839).
-110 Vedi anche il cpv. 1 delle disp. fin. della modifica del 22 ott. 2008 (RS 832.102).
+110 Vedi anche il cpv. 1 delle disp. fin. della mod. del 22 ott. 2008 (RS 832.102).
 
 26
 
@@ -1818,11 +1815,12 @@ ammonta almeno al 55 per cento.
 lità vengono concordate tra l’ospedale e il Cantone. L’assicuratore e il Cantone possono convenire che il Cantone paghi la sua quotaparte all’assicuratore e che
 quest’ultimo versi entrambe le quoteparti all’ospedale. La fatturazione tra l’ospedale
 e l’assicuratore è disciplinata dall’articolo 42.
-4 Con gli ospedali o con le case per partorienti che non figurano nell’elenco ospedaliero secondo l’articolo 39, ma che adempiono le condizioni di cui agli articoli 38
+4 Con gli ospedali o con le case per partorienti che non figurano nell’elenco ospeda-
+
+liero secondo l’articolo 39, ma che adempiono le condizioni di cui agli articoli 38
 e 39 capoverso 1 lettere a–c, gli assicuratori possono concludere convenzioni sulla
 remunerazione delle prestazioni dell’assicurazione obbligatoria delle cure medicosanitarie. Detta remunerazione non può essere superiore alla quotaparte secondo il
 capoverso 2.
-
 Art. 50112
 
 Assunzione delle spese in casa di cura
@@ -3472,7 +3470,7 @@ del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669).
 Introdotta dal n. II 8 dell’all. della LF del 15 dic. 2000 sugli agenti terapeutici,
 in vigore dal 1° gen. 2002 (RU 2001 2790; FF 2999 2959).
 A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta
-la chiave di conversione dell’art. 333 cpv. 2 - 6 del Codice penale (RS 311.0), nel testo
+la chiave di conversione dell’art. 333 cpv. 2 – 6 del Codice penale (RS 311.0), nel testo
 della LF del 13. dic. 2002 (RU 2006 3459; FF 1999 1669).
 Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nella versione della LF
 del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669).
@@ -3683,6 +3681,7 @@ Rinuncia alla continuazione dell’assicurazione sociale malattie
 presente legge cessano di essere riconosciute a decorrere dalla sua entrata in vigore.
 Devono informarne per scritto i propri membri e l’Ufficio federale al più tardi sei
 mesi prima dell’entrata in vigore della presente legge.
+
 244
 245
 246
@@ -3832,14 +3831,24 @@ capoverso 1.
 può esigere dagli assicuratori i dati concernenti gli assicurati secondo il capoverso 1.
 Art. 106254
 
-Capitolo 3: Referendum ed entrata in vigore
-Art. 107
-1 La presente legge sottostà al referendum facoltativo.
-2 Il Consiglio federale ne determina l’entrata in vigore. Esso può ridurre i termini
+Correzione dei premi mediante compensazione tra gli assicurati
 
-previsti agli articoli 98 capoverso 1, 99 capoverso 1 e 100.
-Data dell’entrata in vigore: 1° gennaio 1996255
-Art. 11 a 14, 18, 61 cpv. 4, 76 cpv. 4, 97 a 104, 107 cpv. 2: 1° giugno 1995256
+1 Gli assicurati domiciliati in un Cantone nel quale, tra il 1° gennaio 1996 e il
+
+31 dicembre 2013, il rapporto tra costi e premi è stato superiore al rapporto tra costi
+e premi in Svizzera (insufficienza di premi), devono pagare un supplemento di
+premio. Il supplemento di premio è uguale per tutti gli assicurati del Cantone interessato. Gli assicuratori riscuotono il supplemento di premio.
+2 Gli assicurati domiciliati in un Cantone nel quale, tra il 1° gennaio 1996 e il
+
+31 dicembre 2013, il rapporto tra costi e premi è stato inferiore al rapporto tra costi e
+premi in Svizzera (eccedenza di premi), hanno diritto a una riduzione di premio. La
+riduzione di premio è uguale per tutti gli assicurati del Cantone interessato. Gli
+assicuratori provvedono alla riduzione dei premi.
+3 Il supplemento di premio annuo corrisponde al massimo all’importo annuo al quale
+l’assicurato ha diritto in base alla distribuzione dei proventi delle seguenti tasse
+d’incentivazione:
+
+a.
 
 251
 
@@ -3847,7 +3856,8 @@ Art. 11 a 14, 18, 61 cpv. 4, 76 cpv. 4, 97 a 104, 107 cpv. 2: 1° giugno 1995256
 253
 254
 255
-256
+
+tassa sul CO2 secondo la legge del 23 dicembre 2011255 sul CO2;
 
 Introdotto dal n. I della LF del 24 mar. 2000 (RU 2000 2305; FF 1999 687).
 Abrogato n. I 3 della LF del 13 giu. 2008 concernente il nuovo ordinamento
@@ -3857,53 +3867,73 @@ Abrogato dal n. I della LF del 21 dic. 2007 (Compensazione dei rischi), con effe
 1° gen. 2012 (RU 2009 4755; FF 2004 4903).
 Introdotto dal n. I della LF del 16 dic. 2006, in vigore dal 1° gen. 2007 (RU 2006 4823;
 FF 2002 6087).
-Abrogato dal n. II 43 della LF del 20 mar. 2008 concernente l’aggiornamento formale del
-diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
-Art. 1 dell’O del 12 apr. 1995 (RU 1995 1367).
-Art. 1 dell’O del 12 apr. 1995 (RU 1995 1367).
+Nuovo testo giusta il n. I della LF del 21 mar. 2014 (Correzione dei premi), in vigore dal
+1° gen. 2015 al 31 dic. 2017 (RU 2014 2465; FF 2012 1605).
+RS 641.71
 
 57
 
 832.10
+b.
 
 Assicurazione contro le malattie e gli infortuni
 
-Disposizioni finali della modifica del 24 marzo 2000257
-1 Contratti, accordi o diritti statutari menzionati negli articoli 7 capoverso 7, 62
-capoverso 2bis (non ancora in vigore) e 64 capoverso 8 (non ancora in vigore) decadono all’entrata in vigore della presente modifica nella misura in cui ne siano toccati.
-2 Fino all’entrata in vigore della presente modifica i Cantoni emanano le disposizioni
-d’esecuzione definitive per l’articolo 65. Se non è possibile emanare il disciplinamento definitivo relativo all’articolo 65, il governo cantonale può emanarne
-uno provvisorio.
+tassa sui composti organici volatili secondo la legge del 7 ottobre 1983256
+sulla protezione dell’ambiente.
 
-Disposizione transitoria della modifica dell’8 ottobre 2004258
-Disposizione finale della modifica del 18 marzo 2005
-(riduzione dei premi)259
-Il sistema di riduzione dei premi per i minorenni e i giovani adulti in periodo di formazione, previsto nell’articolo 65 capoverso 1bis, va attuato dai Cantoni entro un
-anno260 dall’entrata in vigore della presente modifica.
+4 La somma dei supplementi di premio che gli assicurati di un Cantone devono
 
-Disposizioni transitorie della modifica del 20 dicembre 2006
-(tariffe delle cure) 261
-1 In deroga all’articolo 25 capoverso 2 lettera a e fino all’entrata in vigore di un nuo-
+pagare corrisponde al massimo all’insufficienza di premi di cui al capoverso 1.
+5 La riduzione di premio annua alla quale gli assicurati di un Cantone hanno diritto
 
-vo disciplinamento, per l’assunzione dei costi delle prestazioni delle cure dispensate
-a domicilio, ambulatoriamente o in una casa di cura non possono essere superate le
-tariffe limite fissate dal Dipartimento conformemente all’articolo 104a. Sono fatte
-salve le tariffe e le convenzioni tariffali che il 1° gennaio 2004 superavano già le
-tariffe limite. Esse sono limitate all’importo in vigore il 1° gennaio 2004. Rimangono salvi gli adeguamenti al rincaro decisi dal Dipartimento secondo l’indice nazionale dei prezzi al consumo.
-2 Le tariffe vengono adeguate al rincaro la prima volta il 1° gennaio 2007 e in segui-
+corrisponde a una percentuale dell’eccedenza di premi di cui al capoverso 2. La
+percentuale è uguale per tutti i Cantoni interessati.
+6 La somma delle riduzioni di premio accordate complessivamente a tutti gli assicu-
 
-to ogni anno.
+rati non può superare 266 milioni di franchi.
+7 Ogni assicuratore destina i supplementi di premio riscossi alla riduzione dei premi
 
+dei suoi assicurati. Le eventuali differenze residue tra i supplementi riscossi e le
+riduzioni di premio accordate dai singoli assicuratori sono compensate annualmente
+e integralmente tra gli assicuratori.
+Art. 106a257
+
+Contributo alla correzione dei premi da parte degli assicuratori
+e della Confederazione
+
+1 Gli assicuratori e la Confederazione versano a un fondo un contributo a favore
+
+degli assicurati domiciliati nei Cantoni in cui sono stati pagati premi in eccesso.
+2 Alla fine del secondo anno dall’entrata in vigore della modifica del 21 marzo 2014
+
+della presente legge, gli assicuratori versano al fondo un importo unico pari a
+33 franchi per assicurato.
+3 Gli assicuratori finanziano il loro contributo riscuotendo un supplemento di premio
+
+unico. Possono finanziare il contributo attingendo alle riserve, qualora siano eccessive.
+4 Gli assicuratori sottopongono il supplemento di premio unico all’Ufficio federale,
+per approvazione, e ne informano gli assicurati in modo trasparente.
+5 La Confederazione versa un contributo speciale unico di 266 milioni di franchi.
+6 La Confederazione versa al fondo un terzo del contributo speciale di cui al capo-
+
+verso 5 nel mese di gennaio di ciascuno dei tre anni successivi all’entrata in vigore
+della modifica del 21 marzo 2014 della presente legge.
+Art. 106b258
+
+Distribuzione dei contributi degli assicuratori e della Confederazione
+
+1 Nel mese di febbraio di ogni anno, l’importo complessivo del fondo è distribuito
+
+agli assicuratori proporzionalmente al numero di assicurati dei Cantoni in cui sono
+stati pagati premi in eccesso secondo l’articolo 106 capoverso 2. L’importo è distribuito in modo tale che tutti gli assicurati di tutti i Cantoni ricevano la stessa percentuale dell’eccedenza di premi.
+256
 257
-258
 
-RU 2000 2305; FF 1999 687
-RU 2004 4375; FF 2004 3803. Abrogata dal n. I della LF del 20 dic. 2006 (Tariffe delle
-cure) (RU 2006 5767, 2007 385; FF 2006 6925 6933).
-259 RU 2006 5767; FF 2006 6925 6933
-260 Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl –
-RS 171.10).
-261 RU 2006 5767, 2007 385; FF 2006 6925 6933
+RS 814.01
+Introdotto dal n. I della LF del 21 mar. 2014 (Correzione dei premi), in vigore dal
+1° gen. 2015 al 31 dic. 2017 (RU 2014 2465; FF 2012 1605).
+258 Introdotto dal n. I della LF del 21 mar. 2014 (Correzione dei premi), in vigore dal
+1° gen. 2015 al 31 dic. 2017 (RU 2014 2465; FF 2012 1605).
 
 58
 
@@ -3911,8 +3941,90 @@ Assicurazione malattie. LF
 
 832.10
 
+2 Gli
+
+assicuratori distribuiscono l’importo ricevuto dal fondo agli assicurati dei
+Cantoni in cui sono stati pagati premi in eccesso secondo l’articolo 106 capoverso 2,
+segnalando espressamente il rimborso dei premi. L’importo è distribuito in modo
+tale che tutti gli assicurati dei Cantoni in cui sono stati pagati premi in eccesso
+ricevano la stessa percentuale dell’eccedenza di premi.
+
+3 Il fondo è amministrato dall’istituzione comune (art. 18). Dopo aver assolto il
+
+compito affidatole dal presente articolo, quest’ultima presenta all’Ufficio federale un
+rapporto esauriente.
+Art. 106c259
+
+Applicazione del sistema di correzione dei premi
+
+1 Il
+
+Consiglio federale disciplina i dettagli relativi all’attuazione del sistema di
+correzione dei premi, in particolare le modalità:
+a.
+
+di calcolo e di riscossione del supplemento di premio di cui all’articolo 106;
+
+b.
+
+di calcolo e di concessione della riduzione di premio di cui all’articolo 106;
+
+c.
+
+del rimborso dei premi di cui all’articolo 106b;
+
+d.
+
+della compensazione tra assicuratori di cui all’articolo 106.
+
+2 Il Consiglio federale può stabilire un importo annuo per assicurato da dedursi
+
+dall’insufficienza di premi, onde tenere conto delle componenti di casualità inerenti
+alla fissazione dei premi.
+3 Il Consiglio federale stabilisce in un’ordinanza il supplemento di premio annuo di
+
+cui all’articolo 106, la riduzione di premio annua di cui all’articolo 106 e il rimborso
+dei premi di cui all’articolo 106b.
+
+Capitolo 3: Referendum ed entrata in vigore
+Art. 107
+1 La presente legge sottostà al referendum facoltativo.
+2 Il Consiglio federale ne determina l’entrata in vigore. Esso può ridurre i termini
+
+previsti agli articoli 98 capoverso 1, 99 capoverso 1 e 100.
+Data dell’entrata in vigore: 1° gennaio 1996260
+Art. 11 a 14, 18, 61 cpv. 4, 76 cpv. 4, 97 a 104, 107 cpv. 2: 1° giugno 1995261
+
+259
+
+Introdotto dal n. I della LF del 21 mar. 2014 (Correzione dei premi), in vigore dal
+1° gen. 2015 al 31 dic. 2017 (RU 2014 2465; FF 2012 1605).
+260 Art. 1 dell’O del 12 apr. 1995 (RU 1995 1367).
+261 Art. 1 dell’O del 12 apr. 1995 (RU 1995 1367).
+
+59
+
+832.10
+
+Assicurazione contro le malattie e gli infortuni
+
+Disposizioni finali della modifica del 24 marzo 2000262
+1 Contratti, accordi o diritti statutari menzionati negli articoli 7 capoverso 7, 62
+capoverso 2bis (non ancora in vigore) e 64 capoverso 8 (non ancora in vigore) decadono all’entrata in vigore della presente modifica nella misura in cui ne siano toccati.
+2 Fino all’entrata in vigore della presente modifica i Cantoni emanano le disposizioni
+d’esecuzione definitive per l’articolo 65. Se non è possibile emanare il disciplinamento definitivo relativo all’articolo 65, il governo cantonale può emanarne
+uno provvisorio.
+
+Disposizione transitoria della modifica dell’8 ottobre 2004263
+Disposizione finale della modifica del 18 marzo 2005
+(riduzione dei premi)264
+Il sistema di riduzione dei premi per i minorenni e i giovani adulti in periodo di formazione, previsto nell’articolo 65 capoverso 1bis, va attuato dai Cantoni entro un
+anno265 dall’entrata in vigore della presente modifica.
+
+Disposizioni transitorie della modifica del 20 dicembre 2006
+(tariffe delle cure) 266
 Disposizioni transitorie relative alla modifica del 21 dicembre 2007
-(finanziamento ospedaliero)262
+(finanziamento ospedaliero)267
 1 L’introduzione
 
 degli importi forfettari che si rifanno alle prestazioni secondo
@@ -3924,9 +4036,31 @@ l’articolo 49a, inclusi i costi d’investimento, devono essere concluse al pi
 
 a.
 
+262
+263
+264
+265
+266
+267
+
+60
+
 le modalità d’introduzione;
 
+RU 2000 2305; FF 1999 687
+RU 2004 4375; FF 2004 3803. Abrogata dal n. I della LF del 20 dic. 2006 (Tariffe delle
+cure) (RU 2006 5767, 2007 385; FF 2006 6925 6933).
+RU 2006 5767; FF 2006 6925 6933
+Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl –
+RS 171.10).
+RU 2006 5767, 2007 385; FF 2006 6925 6933. In vigore fino al 31 dic. 2008.
+RU 2008 2049; FF 2004 4903
+
+Assicurazione malattie. LF
+
 b.
+
+832.10
 
 la procedura in base alla quale gli investimenti effettuati prima dell’entrata in
 vigore della presente modifica vengono presi in considerazione nel calcolo
@@ -3955,23 +4089,10 @@ ammontare a due punti percentuali al massimo.
 dell’introduzione degli importi forfettari secondo il capoverso 1.
 
 Disposizioni transitorie della modifica del 21 dicembre 2007
-(compensazione dei rischi) 263
+(compensazione dei rischi) 268
 1. Continuazione dell’attuale compensazione dei rischi
 Fino all’entrata in vigore della modifica del 21 dicembre 2007 (Compensazione dei
 rischi) si applica l’attuale compensazione dei rischi secondo l’articolo 105.
-
-262
-263
-
-RU 2008 2049; FF 2004 4903
-RU 2009 4755; FF 2004 4903
-
-59
-
-832.10
-
-Assicurazione contro le malattie e gli infortuni
-
 2. Nuova compensazione dei rischi
 1 Gli assicuratori il cui effettivo di assicurati donne, persone anziane e persone con
 
@@ -3982,6 +4103,17 @@ rischio di malattia elevato supera questa media; il contributo è destinato a co
 
 oltre tre giorni in un ospedale o in una casa di cura (art. 39) nel corso dell’anno
 precedente.
+
+268
+
+RU 2009 4755; FF 2004 4903
+
+61
+
+832.10
+
+Assicurazione contro le malattie e gli infortuni
+
 3 Il confronto è effettuato sulla base della struttura dell’effettivo degli assicurati
 
 nell’anno civile per il quale si procede alla compensazione dei rischi (anno della
@@ -4020,13 +4152,7 @@ compensazione dei rischi.
 
 vigore della modifica del 21 dicembre 2007 (Compensazione dei rischi).
 
-60
-
-Assicurazione malattie. LF
-
-832.10
-
-Disposizioni transitorie alla modifica del 13 giugno 2008264
+Disposizioni transitorie alla modifica del 13 giugno 2008269
 1 I contributi alle cure conformemente all’articolo 25a capoverso 1 sono fissati la
 prima volta in modo da corrispondere alla somma delle retribuzioni per le cure
 dispensate ambulatoriamente e in casa di cura nell’anno precedente l’entrata in
@@ -4038,8 +4164,18 @@ necessari negli anni successivi.
 modifica devono essere adattate entro tre anni agli importi fissati dal Consiglio
 federale. I governi cantonali disciplinano tale adattamento.
 
-Disposizione transitoria della modifica del 12 giugno 2009265
-Disposizioni transitorie della modifica del 19 marzo 2010266
+269
+
+62
+
+RU 2009 3517 6847 n. I; FF 2005 1839
+
+Assicurazione malattie. LF
+
+832.10
+
+Disposizione transitoria della modifica del 12 giugno 2009270
+Disposizioni transitorie della modifica del 19 marzo 2010271
 1 L’assicuratore rimunera le prestazioni all’assicurato (terzo garante), al fornitore di
 
 prestazioni (terzo pagante) o al Cantone che assume:
@@ -4066,31 +4202,33 @@ colo 65 capoverso 1 entro due anni dall’entrata in vigore della presente modif
 Fintanto che l’importo della riduzione dei premi è versato direttamente agli assicurati, il Cantone assume, invece dell’85 per cento, l’87 per cento dei crediti di cui
 all’articolo 64a capoverso 4.
 
-264
-265
-266
-
-RU 2009 3517 6847 n. I; FF 2005 1839
-RU 2009 5265; FF 2009 2867 2877. In vigore fino al 31 dic. 2011.
-RU 2011 3523; FF 2009 5757 5771
-
-61
-
-832.10
-
-Assicurazione contro le malattie e gli infortuni
-
-Disposizione transitoria della modifica del 23 dicembre 2011267
+Disposizione transitoria della modifica del 23 dicembre 2011272
 Per i fornitori di prestazioni ai sensi dell’articolo 35 capoverso 2 lettera a, il Consiglio federale stabilisce il metodo di controllo dell’economicità delle prestazioni di
 cui all’articolo 56 capoverso 6 se, entro 12 mesi dall’entrata in vigore della presente
 modifica, gli assicuratori e i fornitori di prestazioni non hanno convenuto un metodo
 mediante contratto.
 
-Disposizioni transitorie della modifica del 21 giugno 2013268
+Disposizioni transitorie della modifica del 21 giugno 2013273
 (reintroduzione temporanea dell’autorizzazione secondo il bisogno)
 1 Non è subordinata all’esistenza di un bisogno l’autorizzazione dei medici che sono
 
 stati autorizzati secondo l’articolo 36 e hanno esercitato nel proprio studio a carico
+270
+271
+272
+273
+
+RU 2009 5265; FF 2009 2867 2877. In vigore fino al 31 dic. 2011.
+RU 2011 3523; FF 2009 5757 5771
+RU 2012 4087; FF 2011 2301 2311
+RU 2013 2065; FF 2012 8289. In vigore fino al 30 giu. 2016.
+
+63
+
+832.10
+
+Assicurazione contro le malattie e gli infortuni
+
 dell’assicurazione obbligatoria delle cure medico-sanitarie prima dell’entrata in
 vigore della modifica del 21 giugno 2013.
 2 Non è subordinata all’esistenza di un bisogno l’autorizzazione dei medici che
@@ -4100,13 +4238,7 @@ ospedale di cui all’articolo 39 prima dell’entrata in vigore della modifica 
 21 giugno 2013, sempreché continuino a esercitare nello stesso istituto o nel settore
 ambulatoriale dello stesso ospedale.
 
-267
-268
-
-62
-
-RU 2012 4087; FF 2011 2301 2311
-RU 2013 2065; FF 2012 8289. In vigore fino al 30 giu. 2016.
+64
 
 Assicurazione malattie. LF
 
@@ -4114,23 +4246,24 @@ Assicurazione malattie. LF
 Allegato
 
 Abrogazione e modifica di leggi federali
-1. La legge federale del 13 giugno 1911269 sull’assicurazione contro
+
+1. La legge federale del 13 giugno 1911274 sull’assicurazione contro
 le malattie è abrogata.
 
 2. a 6.
-…270
+…275
 
-269
+274
 
 [CS 8 273; RU 1959 876, 1964 981, 1968 65, 1971 1461 n. II art. 6 n. 2,
 1977 2249 n. I 611, 1978 1836 all. n. 4, 1982 196 1676 all. n. 1 2184 art. 114,
 1990 1091, 1991 362 n. II 412, 1992 288 all. n. 37, 1995 511]
-270 Le mod. possono essere consultate alla RU 1995 1328.
+275 Le mod. possono essere consultate alla RU 1995 1328.
 
-63
+65
 
 832.10
 
-64
+66
 
 Assicurazione contro le malattie e gli infortuni

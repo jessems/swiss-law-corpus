@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/1328_1328_1328"
 title: "Loi fédérale du 18 mars 1994 sur l'assurance-maladie (LAMal)"
 short: "LAMal"
 lang: "fr"
-version: "2014-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1328_1328_1328/20140301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1328_1328_1328-20140301-fr-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1328_1328_1328/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1328_1328_1328-20150101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’assurance-maladie
 832.10
 
 (LAMal)
-du 18 mars 1994 (Etat le 1er mars 2014)
+du 18 mars 1994 (Etat le 1er janvier 2015)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 34bis de la constitution1,2
@@ -1532,8 +1532,7 @@ en vigueur depuis le 1er janv. 2009 (RO 2008 2049; FF 2004 5207).
 
 Assurance en cas de maladie et d’accidents
 
-l’hôpital atteste la part du canton et celle de l’assureur de manière séparée. Le
-Conseil fédéral règle les détails.101
+l’hôpital atteste la part du canton et celle de l’assureur de manière séparée. Le Conseil fédéral règle les détails.101
 3bis Les fournisseurs de prestations doivent faire figurer dans la facture au sens de
 l’al. 3 les diagnostics et les procédures sous forme codée, conformément aux classifications contenues dans l’édition suisse correspondante publiée par le département
 compétent. Le Conseil fédéral édicte des dispositions détaillées sur la collecte, le
@@ -2526,9 +2525,9 @@ Assurance-maladie. LF
 
 832.10
 
-7 L’assureur ne peut prélever aucune participation aux coûts des prestations suivan-
+7 L’assureur ne peut prélever aucune participation aux coûts des prestations sui-
 
-tes:
+vantes:
 a.
 
 prestations visées à l’art. 29, al. 2;
@@ -2622,9 +2621,9 @@ Art. 65147
 
 Réduction des primes par les cantons
 
-1 Les cantons accordent une réduction de primes aux assurés de condition économi-
+1 Les cantons accordent une réduction de primes aux assurés de condition écono-
 
-que modeste. Ils versent directement le montant correspondant aux assureurs
+mique modeste. Ils versent directement le montant correspondant aux assureurs
 concernés. Le Conseil fédéral peut faire bénéficier de cette réduction les personnes
 tenues de s’assurer qui n’ont pas de domicile en Suisse mais qui y séjournent de
 façon prolongée.148
@@ -3934,6 +3933,161 @@ peut requérir des assureurs des données relatives au cercle des assurés énum
 l’al. 1.
 Art. 106250
 
+Correction des primes au moyen d’une compensation
+entre les assurés
+
+1 Les assurés domiciliés dans un canton dans lequel, entre le 1er janvier 1996 et le
+
+31 décembre 2013, le rapport entre les coûts et les primes a été supérieur au rapport
+entre les coûts et les primes au niveau suisse (primes payées en insuffisance) payent
+un supplément de prime. Le supplément de prime est identique pour chaque personne assurée d’un même canton. Les assureurs prélèvent le supplément de prime.
+2 Les assurés domiciliés dans un canton dans lequel, entre le 1er janvier 1996 et le
+
+31 décembre 2013, le rapport entre les coûts et les primes a été inférieur au rapport
+entre les coûts et les primes au niveau suisse (primes payées en trop) ont droit à une
+diminution de prime. La diminution de prime est identique pour chaque personne
+assurée d’un même canton. Les assureurs octroient la diminution de prime.
+3 Le supplément de prime annuel équivaut au plus au montant annuel auquel l’assuré
+
+a droit au titre de la répartition des taxes d’incitation suivantes:
+a.
+
+247
+
+248
+249
+250
+251
+
+taxe sur le CO2 au sens de la loi du 23 décembre 2011 sur le CO2251;
+
+Introduit par le ch. I de la LF du 24 mars 2000 (RO 2000 2305; FF 1999 727). Abrogé par
+le ch. I 3 de la LF du 13 juin 2008 sur le nouveau régime de financement des soins, avec
+effet au 1er janv. 2011 (RO 2009 3517 6847 ch. I; FF 2005 1911).
+Abrogé par le ch. I de la LF du 21 déc. 2007 (Compensation des risques), avec effet au
+1er janv. 2012 (RO 2009 4755; FF 2004 5207).
+Introduit par le ch. I de la LF du 16 déc. 2005, en vigueur depuis le 1er janv. 2007
+(RO 2006 4823; FF 2002 6359).
+Nouvelle teneur selon le ch. I de la LF du 21 mars 2014 (Correction des primes), en
+vigueur du 1er janv. 2015 au 31 déc. 2017 (RO 2014 2463; FF 2012 1707).
+RS 641.71
+
+57
+
+832.10
+b.
+
+Assurance en cas de maladie et d’accidents
+
+taxe sur les composés organiques volatils au sens de la loi du 7 octobre 1983
+sur la protection de l’environnement252.
+
+4 La somme des suppléments de prime que les assurés d’un canton doivent payer
+
+s’élève au plus au montant des primes payées en insuffisance selon l’al. 1.
+5 La somme annuelle des diminutions de prime auxquelles les assurés d’un canton
+
+ont droit correspond à un pourcentage des primes payées en trop selon l’al. 2. Le
+pourcentage est le même pour tous les cantons concernés.
+6 La somme des diminutions de prime accordées à l’ensemble des assurés s’élève au
+
+plus à 266 millions de francs.
+7 Chaque assureur affecte les suppléments de prime qu’il a perçus à la diminution
+
+des primes de ses assurés. Les différences subsistant entre les suppléments perçus et
+les diminutions accordées par chaque assureur sont compensées entièrement chaque
+année entre les assureurs.
+Art. 106a253
+
+Contribution des assureurs et de la Confédération pour la correction
+des primes
+
+1 Les assureurs et la Confédération versent dans un fonds une contribution en faveur
+
+des assurés qui ont leur domicile dans un canton dans lequel des primes ont été
+payées en trop.
+2 Les assureurs versent dans le fonds un montant unique de 33 francs par assuré à la
+
+fin de la deuxième année après l’entrée en vigueur de la modification du 21 mars
+2014 de la présente loi.
+3 Les assureurs financent leur contribution par le biais d’un supplément unique
+prélevé sur les primes. Ils peuvent financer leur contribution par le biais des réserves
+si elles sont excessives.
+4 Les assureurs soumettent le supplément unique de prime à l’office pour approba-
+
+tion et en informent les assurés de manière transparente.
+5 La Confédération verse un montant spécial unique de 266 millions de francs.
+6 Elle verse dans le fonds au mois de janvier des trois premières années après
+
+l’entrée en vigueur de la modification du 21 mars 2014 de la présente loi un tiers
+chaque fois du montant spécial selon l’al. 5.
+Art. 106b254
+
+Distribution de la contribution des assureurs et de la Confédération
+
+1 Le montant total du fonds est distribué en février de chaque année aux assureurs en
+
+fonction du nombre d’assurés issus des cantons dans lesquels des primes ont été
+payées en trop selon l’art. 106, al. 2. La distribution a lieu de sorte que tous les
+
+252
+253
+
+RS 814.01
+Introduit par le ch. I de la LF du 21 mars 2014 (Correction des primes), en vigueur du
+1er janv. 2015 au 31 déc. 2017 (RO 2014 2463; FF 2012 1707).
+254 Introduit par le ch. I de la LF du 21 mars 2014 (Correction des primes), en vigueur du
+1er janv. 2015 au 31 déc. 2017 (RO 2014 2463; FF 2012 1707).
+
+58
+
+Assurance-maladie. LF
+
+832.10
+
+assurés de tous les cantons reçoivent le même pourcentage des primes payées en
+trop.
+2 Les assureurs distribuent le montant en provenance du fonds aux assurés des
+
+cantons dans lesquels des primes ont été payées en trop au sens de l’art. 106, al. 2, et
+attestent ce remboursement de primes. La distribution a lieu de sorte que tous les
+assurés des cantons dans lesquels des primes ont été payées en trop reçoivent le
+même pourcentage de celles-ci.
+3 Le fonds est géré par l’institution commune (art. 18). A l’issue de son activité au
+
+sens du présent article, elle fournit à l’office un rapport complet.
+Art. 106c255
+
+Mise en œuvre du système de correction des primes
+
+1 Le Conseil fédéral règle les détails de la mise en œuvre du système de correction
+
+de primes, notamment les modalités:
+a.
+
+de calcul et de prélèvement du supplément de prime selon l’art. 106;
+
+b.
+
+de calcul et d’octroi des diminutions de prime selon l’art. 106;
+
+c.
+
+du remboursement selon l’art. 106b; et
+
+d.
+
+de la compensation entre assureurs selon l’art. 106.
+
+2 Le Conseil fédéral peut fixer un montant par assuré et par année à déduire des
+
+primes payées en insuffisance afin de tenir compte des fluctuations dues au hasard
+inhérentes à l’activité d’assurance.
+3 L’office fixe par voie d’ordonnance le montant annuel du supplément de prime
+
+selon l’art. 106 et le montant annuel de la diminution de prime selon l’art. 106 ainsi
+que le remboursement selon l’art. 106b.
+
 Chapitre 3
 
 Référendum et entrée en vigueur
@@ -3943,36 +4097,23 @@ Art. 107
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur. Il peut raccourcir les délais
 
 prévus aux art. 98, al. 1, 99, al. 1, et 100.
-Date de l’entrée en vigueur: 1er janvier 1996251
-Art. 11 à 14, 18, 61 al. 4, 76 al. 4, 97 à 104, 107 al. 2: 1er juin 1995252
+Date de l’entrée en vigueur: 1er janvier 1996256
+Art. 11 à 14, 18, 61 al. 4, 76 al. 4, 97 à 104, 107 al. 2: 1er juin 1995257
 
-247
+255
 
-248
-249
-250
-251
-252
+Introduit par le ch. I de la LF du 21 mars 2014 (Correction des primes), en vigueur du
+1er janv. 2015 au 31 déc. 2017 (RO 2014 2463; FF 2012 1707).
+256 Art. 1 de l’O du 12 avril 1995 [RO 1995 1367]
+257 Art. 1 de l’O du 12 avril 1995 [RO 1995 1367]
 
-Introduit par le ch. I de la LF du 24 mars 2000 (RO 2000 2305; FF 1999 727). Abrogé par
-le ch. I 3 de la LF du 13 juin 2008 sur le nouveau régime de financement des soins, avec
-effet au 1er janv. 2011 (RO 2009 3517 6847 ch. I; FF 2005 1911).
-Abrogé par le ch. I de la LF du 21 déc. 2007 (Compensation des risques), avec effet au
-1er janv. 2012 (RO 2009 4755; FF 2004 5207).
-Introduit par le ch. I de la LF du 16 déc. 2005, en vigueur depuis le 1er janv. 2007
-(RO 2006 4823; FF 2002 6359).
-Abrogé par le ch. II 43 de la LF du 20 mars 2008 relative à la mise à jour formelle du
-droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
-Art. 1 de l’O du 12 avril 1995 [RO 1995 1367]
-Art. 1 de l’O du 12 avril 1995 [RO 1995 1367]
-
-57
+59
 
 832.10
 
 Assurance en cas de maladie et d’accidents
 
-Dispositions finales de la modification du 24 mars 2000253
+Dispositions finales de la modification du 24 mars 2000258
 1 Les contrats, accords ou droits statutaires mentionnés aux art. 7, al. 7, 62, al. 2bis, et
 
 64, al. 8, et touchés par la présente modification sont caducs dès l’entrée en vigueur
@@ -3981,48 +4122,20 @@ de celle-ci.
 
 vigueur de la présente modification. Lorsqu’il ne peut édicter à temps les dispositions définitives pour l’art. 65, le gouvernement cantonal peut arrêter une réglementation provisoire.
 
-Disposition transitoire du 8 octobre 2004254
+Disposition transitoire du 8 octobre 2004259
 Disposition finale de la modification du 18 mars 2005
-(Réduction des primes)255
+(Réduction des primes)260
 Les cantons mettent en place le système de réduction des primes pour les enfants et
 les jeunes adultes en formation prévu à l’art. 65, al. 1bis, dans un délai d’une année à
 compter de l’entrée en vigueur de la présente modification.
 
-Dispositions transitoires de la modification du 20 décembre 2006256
-1 En dérogation à l’art. 25, al. 2, let. a, les tarifs-cadre fixés par le département en
-vertu de l’art. 104a ne peuvent pas être dépassés jusqu’à l’entrée en vigueur de la
-nouvelle réglementation relative à la prise en charge des coûts des prestations de
-soins à domicile, sous forme ambulatoire ou dans un établissement médico-social.
-Sont réservés les tarifs et les conventions tarifaires qui ont déjà dépassé les tarifscadre au 1er janvier 2004. Ces tarifs sont limités au niveau du tarif valable au
-1er janvier 2004. Sont réservées les adaptations au renchérissement, prévues par le
-département, selon l’indice suisse des prix à la consommation.
-2 Les
-
-tarifs sont adaptés chaque année au renchérissement, la première fois le
-1er janvier 2007.
-
+Dispositions transitoires de la modification du 20 décembre 2006261
 Dispositions transitoires de la modification du 21 décembre 2007
-(Financement hospitalier)257
+(Financement hospitalier)262
 1 L’introduction des forfaits liés aux prestations au sens de l’art. 49, al. 1, ainsi que
 
 l’application des règles de financement au sens de l’art. 49a, y compris l’inclusion
 des coûts d’investissement, doivent être terminées au plus tard le 31 décembre 2011.
-253
-254
-
-RO 2000 2305 ; FF 1999 727
-RO 2004 4375; FF 2004 4019. Abrogée par le ch. I de la LF du 20 déc. 2006 (Tarif des
-soins; RO 2006 5767; FF 2006 7159 7167).
-255 RO 2005 3587; FF 2004 4089
-256 RO 2006 5767; FF 2006 7159 7167
-257 RO 2008 2049; FF 2004 5207
-
-58
-
-Assurance-maladie. LF
-
-832.10
-
 2 Le Conseil fédéral fixe:
 
 a.
@@ -4040,6 +4153,22 @@ tarif.
 à l’art. 39 dans un délai de trois ans à compter de la date d’introduction des forfaits
 visée à l’al. 1. L’appréciation de la qualité et du caractère économique se fonde sur
 des comparaisons entre hôpitaux.
+258
+259
+
+RO 2000 2305 ; FF 1999 727
+RO 2004 4375; FF 2004 4019. Abrogée par le ch. I de la LF du 20 déc. 2006 (Tarif des
+soins; RO 2006 5767; FF 2006 7159 7167).
+260 RO 2005 3587; FF 2004 4089
+261 RO 2006 5767; FF 2006 7159 7167. En vigueur jusqu’au 31 déc. 2008.
+262 RO 2008 2049; FF 2004 5207
+
+60
+
+Assurance-maladie. LF
+
+832.10
+
 4 Les cantons et les assureurs se partagent les coûts des traitements hospitaliers
 
 jusqu’à la date d’introduction des forfaits visée à l’al. 1, conformément aux règles de
@@ -4057,10 +4186,10 @@ chaque année de 2 points de pour-cent au plus, à partir du taux initial, jusqu
 d’introduction des forfaits prévue à l’al. 1.
 
 Dispositions transitoires de la modification du 21 décembre 2007
-(Compensation des risques)258
+(Compensation des risques)263
 1. Maintien du régime de compensation des risques en vigueur
 Le régime de compensation des risques prévu à l’art. 105 est appliqué jusqu’à
-l’entrée en vigueur de la modification du 21 décembre 2007259 (Compensation des
+l’entrée en vigueur de la modification du 21 décembre 2007264 (Compensation des
 risques).
 2. Nouveau régime de compensation des risques
 1 Les assureurs dont les effectifs de femmes, de personnes âgées et de personnes à
@@ -4072,19 +4201,6 @@ de maladie élevé dépassent cette moyenne; cette contribution doit compenser e
 2 Le critère déterminant le risque de maladie élevé est le séjour de plus de trois jours
 
 dans un hôpital ou un établissement médico-social (art. 39) l’année précédente.
-
-258
-259
-
-RO 2009 4755; FF 2004 5207
-Le 1er janv. 2012.
-
-59
-
-832.10
-
-Assurance en cas de maladie et d’accidents
-
 3 La structure des effectifs d’assurés dans l’année civile pour laquelle la compensa-
 
 tion des risques a lieu (année de compensation) est déterminante pour la comparaison. Les différences moyennes de risque par sexe et par âge, ainsi que les coûts
@@ -4094,6 +4210,19 @@ la base de l’avant-dernière année précédant la compensation pour le calcul
 différences moyennes de risque, et sur la base de l’année précédant la compensation
 pour le calcul des redevances et des contributions. Les personnes qui, au moment du
 séjour déterminant dans un hôpital ou un établissement médico-social, n’étaient pas
+
+263
+264
+
+RO 2009 4755; FF 2004 5207
+Le 1er janv. 2012.
+
+61
+
+832.10
+
+Assurance en cas de maladie et d’accidents
+
 assurées conformément à la présente loi ne sont pas prises en compte dans le relevé
 de ces séjours.
 4 L’institution commune procède à la compensation des risques entre assureurs pour
@@ -4125,7 +4254,7 @@ nouveau calcul de la compensation des risques.
 ter de l’entrée en vigueur de la modification du 21 décembre 2007 (Compensation
 des risques).
 
-Dispositions transitoires de la modification du 13 juin 2008260
+Dispositions transitoires de la modification du 13 juin 2008265
 1 Le montant des contributions aux soins selon l’art. 25a, al. 1, est fixé au départ de
 telle manière qu’il corresponde à l’ensemble des rémunérations pour les soins dispensés sous forme ambulatoire ou dans un établissement médico-social dans l’année
 précédant l’entrée en vigueur de la présente modification. Si cette règle ne peut pas
@@ -4135,22 +4264,27 @@ précédant l’entrée en vigueur de la présente modification. Si cette règle
 modification seront alignés dans un délai de trois ans sur les contributions aux soins
 fixées par le Conseil fédéral. Les gouvernements cantonaux règlent l’adaptation.
 
-260
+Disposition transitoire de la modification du 12 juin 2009266
+Dispositions transitoires de la modification du 19 mars 2010267
+1 L’assureur rembourse les prestations à l’assuré (tiers garant), au fournisseur de
 
-60
+prestations (tiers payant) ou au canton si le canton prend en charge les éléments
+suivants:
+
+265
+266
+267
+
+62
 
 RO 2009 3517; FF 2005 1911
+RO 2009 5265; FF 2009 2977 2987. En vigueur jusqu’au 31 déc. 2011.
+RO 2011 3523; FF 2009 5973 5987
 
 Assurance-maladie. LF
 
 832.10
 
-Disposition transitoire de la modification du 12 juin 2009261
-Dispositions transitoires de la modification du 19 mars 2010262
-1 L’assureur rembourse les prestations à l’assuré (tiers garant), au fournisseur de
-
-prestations (tiers payant) ou au canton si le canton prend en charge les éléments
-suivants:
 a.
 
 primes et participations aux coûts arriérées échues lors de l’entrée en vigueur
@@ -4176,65 +4310,48 @@ modification. Le canton prend en charge 87 % au lieu de 85 % des créances visé
 l’art. 64a, al. 4, aussi longtemps que le montant de la réduction des primes est versé
 directement à l’assuré.
 
-Disposition transitoire de la modification du 23 décembre 2011263
+Disposition transitoire de la modification du 23 décembre 2011268
 Le Conseil fédéral fixe pour les fournisseurs de prestations visés à l’art. 35, al. 2,
 let. a, la méthode visant à contrôler le caractère économique des prestations au sens
-de l’art. 56, al. 6, si les assureurs et les fournisseurs de prestations ne sont pas
-convenus d’une méthode dans un délai de 12 mois suivant l’entrée en vigueur de la
+de l’art. 56, al. 6, si les assureurs et les fournisseurs de prestations ne sont pas convenus d’une méthode dans un délai de 12 mois suivant l’entrée en vigueur de la
 présente modification.
 
 Dispositions transitoires de la modification du 21 juin 2013
-(Réintroduction temporaire de l'admission selon le besoin)264
-1 Les médecins qui ont été admis en vertu de l’art. 36 et ont pratiqué dans leur pro-
-
-pre cabinet à la charge de l’assurance obligatoire des soins avant l’entrée en vigueur
-de la modification du 21 juin 2013 ne sont pas soumis à la preuve du besoin.
-261
-262
-263
-264
-
-RO 2009 5265; FF 2009 2977 2987. En vigueur jusqu’au 31 déc. 2011.
-RO 2011 3523; FF 2009 5973 5987
-RO 2012 4087; FF 2011 2359
-RO 2013 2065; FF 2012 8709. En vigueur jusqu’au 30 juin 2016.
-
-61
-
-832.10
-
-Assurance en cas de maladie et d’accidents
-
+(Réintroduction temporaire de l’admission selon le besoin)269
+1 Les médecins qui ont été admis en vertu de l’art. 36 et ont pratiqué dans leur
+propre cabinet à la charge de l’assurance obligatoire des soins avant l’entrée en
+vigueur de la modification du 21 juin 2013 ne sont pas soumis à la preuve du besoin.
 2 Les médecins qui ont exercé au sein d’une institution au sens de l’art. 36a ou dans
 
 le domaine ambulatoire d’un hôpital au sens de l’art. 39 avant l’entrée en vigueur de
 la modification du 21 juin 2013 ne sont pas soumis à la preuve du besoin s’ils continuent d’exercer au sein de la même institution ou dans le domaine ambulatoire du
 même hôpital.
 
-62
+268
+269
 
-Assurance-maladie. LF
-
-832.10
-Annexe
-
-Abrogation et modification de lois fédérales
-1. La loi fédérale du 13 juin 1911 sur l’assurance-maladie265
-est abrogée.
-2. à 6.
-…266
-
-265
-
-[RS 8 283; RO 1959 888, 1964 961, 1968 66, 1971 1461 ch. II art. 6 ch. 2,
-1977 2249 ch. I 611, 1978 1836 annexe ch. 4, 1982 196 1676 annexe ch. 1 2184 art. 114,
-1990 1091, 1991 362 ch. II 412, 1992 288 annexe ch. 37, 1995 511]
-266 Les mod. peuvent être consultées au RO 1995 1328.
+RO 2012 4087; FF 2011 2359
+RO 2013 2065; FF 2012 8709. En vigueur jusqu’au 30 juin 2016.
 
 63
 
 832.10
 
-64
-
 Assurance en cas de maladie et d’accidents
+
+Annexe
+
+Abrogation et modification de lois fédérales
+1. La loi fédérale du 13 juin 1911 sur l’assurance-maladie270
+est abrogée.
+2. à 6.
+…271
+
+270
+
+[RS 8 283; RO 1959 888, 1964 961, 1968 66, 1971 1461 ch. II art. 6 ch. 2,
+1977 2249 ch. I 611, 1978 1836 annexe ch. 4, 1982 196 1676 annexe ch. 1 2184 art. 114,
+1990 1091, 1991 362 ch. II 412, 1992 288 annexe ch. 37, 1995 511]
+271 Les mod. peuvent être consultées au RO 1995 1328.
+
+64
