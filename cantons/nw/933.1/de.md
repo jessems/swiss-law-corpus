@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "933.1"
 title: "Gesetz über das Geldspiel in öffentlichen Lokalen"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/62942/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/62946/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11965"
 format: "pdf"
 ---
@@ -23,9 +23,9 @@ Art. 1
 Geltungsbereich
 
 Dieses Gesetz regelt:
-1.
+1. 12
 
-die Durchführung von Lottomatchs in öffentlichen Lokalen;
+…
 
 2.
 
@@ -71,32 +71,10 @@ II.
 
 LOTTOMATCH
 
-Art. 6
-
-Bewilligungspflicht
-
-1 Lottomatchs sind bewilligungspflichtig, wenn sie in öffentlichen Lokalen durchgeführt werden und jedermann
-zugänglich sind.
-2 Bewilligungen können mit Auflagen und Bedingungen verbunden werden.
-3 Der gleichen Veranstalterin oder dem gleichen Veranstalter darf in einer Gemeinde je Jahr nur eine Bewilligung für
-die Durchführung eines Lottomatchs erteilt werden.
-4 Die Durchführung und die Bewilligung von Lottomatchs sind nicht übertragbar. 9
-
-Art. 7
-
-Abgaben
-
-1 Für Lottomatchs ist eine Abgabe von fünf Prozent der Bruttoeinnahmen, mindestens jedoch von Fr. 100.–, zu
-bezahlen.
-2 Einzelheiten regelt der Regierungsrat in einer Verordnung. 6
-
-Art. 7a
-
-Lottospielähnliche Veranstaltungen 9
-
-Die Bestimmungen betreffend die Lottomatchs gelten auch für lottospielähnliche Veranstaltungen wie Glücksrad und
-dergleichen.
+Art. 6–7a
 III.
+
+… 12
 
 GELDSPIELAUTOMATEN
 
@@ -136,15 +114,15 @@ Abgaben
 
 1.
 
-bis Fr. 1.– Höchsteinsatz
+bis Fr. 1.–
 
-Fr. 1700.–
+Höchsteinsatz Fr. 1700.–
 
 2.
 
-bis Fr. 2.– Höchsteinsatz
+bis Fr. 2.–
 
-Fr. 2800.–
+Höchsteinsatz Fr. 2800.–
 
 3.–5.
 
@@ -152,7 +130,7 @@ Fr. 2800.–
 
 2 Die Abgaben sind jährlich zum voraus auf den 1. Januar zu entrichten.
 3 Für Bewilligungen, die nicht für das ganze Kalenderjahr gültig sind, wird die Abgabe anteilsmässig erhoben.
-4 Erlischt die Bewilligung vor Ablauf des Kalenderjahres, ist die Abgabe anteilsmässig rückzuerstatten. Bei einem
+4 Erlischt die Bewilligung vor Ablauf des Kalenderjahres, ist die Abgabe anteilsmässig zurückzuerstatten. Bei einem
 Bewilligungsentzug erfolgt keine Rückerstattung.
 
 Art. 13
@@ -191,7 +169,6 @@ Voraussetzungen
 1 Die Bewilligung wird Personen erteilt, die volljährig sind, nicht unter umfassender Beistandschaft stehen und gut
 
 beleumundet sind. 11
-
 2 Die verantwortliche Stellvertretung der Bewilligungsinhaberin beziehungsweise des Bewilligungsinhabers hat
 dieselben persönlichen Voraussetzungen zu erfüllen.
 3 Juristische Personen und Handelsgesellschaften haben ihren Betrieb durch eine persönlich verantwortliche
@@ -273,7 +250,7 @@ V.
 
 KURSAAL – CASINOS
 
-Art. 23 –31
+Art. 23–31
 VI.
 
 … 6
@@ -306,14 +283,14 @@ Amt
 
 Das zuständige Amt vollzieht alle dem Kanton zufallenden Aufgaben, soweit diese nicht anderen Organen übertragen
 sind.
-Regierungsrat 6
-
 Art. 35
 
-Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Bestimmungen.
-Gebühren 7
+Regierungsrat 6
 
+Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Bestimmungen.
 Art. 36
+
+Gebühren 7
 
 Die Gebühren für die Bewilligungsverfahren werden nach der Gebührengesetzgebung 8 festgesetzt.
 Art. 37
@@ -404,3 +381,7 @@ Fassung gemäss Landratsbeschluss vom 25. Oktober 2006, A 2006, 1705, A 2007, 5;
 11
 
 Fassung gemäss Landratsbeschluss vom 14. Dezember 2011, A 2011, 1743; A 2012, 558; in Kraft seit 1. Januar 2013
+
+12
+
+Fassung gemäss Landratsbeschluss vom 21. Mai 2014, A 2014, 960, 1489; in Kraft seit 1. Januar 2015
