@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "511.1"
 title: "Gesetz über den Finanzhaushalt des Kantons"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/65686/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/65690/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12720"
 format: "pdf"
 ---
@@ -367,11 +367,11 @@ die finanz- und wirtschaftspolitisch relevanten Eckdaten;
 
 2.
 
-den Planaufwand und –ertrag;
+den Planaufwand und -ertrag;
 
 3.
 
-die Planinvestitionsausgaben und –einnahmen;
+die Planinvestitionsausgaben und -einnahmen;
 
 4.
 
@@ -496,10 +496,10 @@ wenn:
 
 eine Erhöhung des Steuerfusses zur Deckung eines Bilanzfehlbetrages erforderlich ist;
 
-2.
+2. 5
 
-bei Vorliegen budgetierter Ertragsüberschüsse auf der ersten Stufe der Erfolgsrechnung unter Berücksichtigung der
-Abschreibungen gemäss Art. 57 eine Reduktion möglich ist;
+bei Vorliegen budgetierter Ertragsüberschüsse auf der ersten Stufe der Erfolgsrechnung eine Reduktion möglich
+ist; oder
 
 3.
 
@@ -566,10 +566,15 @@ Erfolgsrechnung
 Ergebnis je mit dem Aufwand- beziehungsweise dem Ertragsüberschuss aus, ferner das Gesamtergebnis, welches das
 Eigenkapital verändert.
 2 Aufwand und Ertrag gelten als ausserordentlich, wenn mit ihnen nicht gerechnet werden konnte und sie nicht zum
-operativen Bereich gehören. Als ausserordentlicher Aufwand respektive ausserordentlicher Ertrag gelten auch
-zusätzliche Abschreibungen, die Abtragung des Bilanzfehlbetrags sowie Einlagen in und Entnahmen aus Eigenkapital.
-3 Die Bildung und Auflösung von Vorfinanzierungen werden als ausserordentlicher Aufwand beziehungsweise als
-ausserordentlicher Ertrag verbucht.
+operativen Bereich gehören. Als ausserordentlicher Aufwand respektive ausserordentlicher Ertrag gelten Einlagen in das
+und Entnahmen aus dem Eigenkapital. 5
+3 Die Bildung und Auflösung von Vorfinanzierungen und finanzpolitischen Reserven werden als ausserordentlicher
+
+Aufwand beziehungsweise als ausserordentlicher Ertrag verbucht. 5
+4 Aus den finanzpolitischen Reserven sind Entnahmen nur bis zu einer Höhe von 0.1 Einheiten des Nettoertrages einer
+
+Steuereinheit je Rechnungsjahr zulässig. 5
+5 Ein Aufwandüberschuss ist aus den finanzpolitischen Reserven zu decken, sofern kein Bilanzüberschuss besteht. 5
 
 Art. 26
 
@@ -754,6 +759,7 @@ Anlagespiegel
 
 1 Der Anlagespiegel enthält die Summe der Anlagebuchwerte und die kumulierten Abschreibungen zu Beginn und am
 Ende der Periode.
+
 2 Die Bruttobuchwerte sind bezogen auf folgende Bewegungen abzustimmen:
 
 1.
@@ -795,112 +801,62 @@ abzuschreiben; die entsprechenden Beträge sind im Budget zu berücksichtigen.
 
 Art. 35
 
-Ausgaben- und Schuldenbremse
+Ausgaben- und Schuldenbremse 5
 
 1 Ergeben das vorgelegte Budget und der Finanzplan der beiden folgenden Jahre einen durchschnittlichen
 Aufwandüberschuss von mehr als 0.1 Einheiten des geschätzten durchschnittlichen Nettoertrages der Kantonssteuer,
 hat der Landrat entweder den Aufwandüberschuss derart zu reduzieren, dass der Durchschnitt unter diesem
 Grenzbetrag liegt oder an derselben Sitzung den Kantonssteuerfuss mindestens in dem Umfang zu erhöhen, dass diese
 Limite nicht überschritten wird. Die Berechnung des Aufwandüberschusses erfolgt auf der ersten Stufe der
-Erfolgsrechnung unter zusätzlicher Berücksichtigung der Abschreibungen gemäss Art. 57 sowie der Entnahmen aus
-Vorfinanzierungen und aus freiem Eigenkapital.
-2 Die Staatsverschuldung darf aufgrund des Budgets den Kantonssteuerertrag im Ausmass von 0.75 Einheiten des
-letzten Rechnungsjahres nicht übersteigen. Darlehen und Beteiligungen sowie ausserordentliche Investitionen werden
-nicht berücksichtigt. Als ausserordentliche Investitionen gelten nur Grossinvestitionen für den Spitalbereich, für die
-Infrastruktur und für die Bewältigung von Naturkatastrophen, wenn dies im Kreditbeschluss ausdrücklich bestimmt wird.
-3 Sofern zu Beginn des laufenden Jahres ein Eigenkapital von mehr als der Hälfte des Nettoertrages einer
-Steuereinheit vorhanden ist, kann der durchschnittliche Aufwandüberschuss gemäss Abs. 1 mehr als 0.10 Einheiten
-betragen. Diese Abweichung darf in der ganzen Periode von drei Jahren das verfügbare Eigenkapital, nach Abzug des
-Anteils von 50 Prozent des Nettoertrages einer Steuereinheit, nicht übersteigen.
+Erfolgsrechnung unter zusätzlicher Berücksichtigung der Entnahmen aus Vorfinanzierungen und aus finanzpolitischen
+Reserven.
+2 Die Nettoschuld II darf aufgrund des Budgets den Kantonssteuerertrag im Ausmass von 0.75 Einheiten des letzten
+Rechnungsjahres nicht übersteigen. Ausserordentliche Investitionen werden nicht berücksichtigt. Als ausserordentliche
+Investitionen gelten Investitionen für die Bewältigung von Naturkatastrophen und Grossinvestitionen für die
+Verkehrsinfrastruktur, wenn dies im Objektkreditbeschluss ausdrücklich bestimmt wird. Als Grossinvestitionen für die
+Verkehrsinfrastruktur gelten Investitionen die mehr als 0.3 Einheiten des Nettoertrages einer Steuereinheit des letzten
+Rechnungsjahres betragen.
 
 Art. 36
 
-Finanzkennzahlen
+Finanzkennzahlen 5
 
-1 Die Finanzlage wird in erster Priorität anhand folgender Finanzkennzahlen aufgezeigt:
+1 Die Finanzlage wird anhand folgender Finanzkennzahlen aufgezeigt:
 
 1.
+
+Nettoschuld I und II je Einwohnerin beziehungsweise Einwohner in Franken;
+
+2.
 
 Nettoverschuldungsquotient;
 
-2.
+3.
 
 Selbstfinanzierungsgrad;
 
-3.
+4.
 
-Zinsbelastungsanteil.
-2 Finanzkennzahlen zweiter Priorität sind:
+Zinsbelastungsanteil;
 
-1.
-
-Nettoschuld in Franken je Einwohnerin beziehungsweise Einwohner;
-
-2.
+5.
 
 Selbstfinanzierungsanteil;
 
-3.
-
-Kapitaldienstanteil;
-
-4.
+6.
 
 Bruttoverschuldungsanteil;
 
-5.
-
-Investitionsanteil.
-3 Für die Berechnung dieser Finanzkennzahlen gelten folgende Definitionen:
-
-1.
-
-Nettoverschuldungsquotient: Der Nettoverschuldungsquotient ist die Differenz zwischen Fremdkapital und
-Finanzvermögen in Prozenten des Fiskalertrags;
-
-2.
-
-Selbstfinanzierungsgrad: Der Selbstfinanzierungsgrad ist die Selbstfinanzierung in Prozenten der Nettoinvestition;
-
-3.
-
-Zinsbelastungsanteil: Der Zinsbelastungsanteil ist die Differenz zwischen Zinsaufwand und Zinsertrag in Prozenten
-des laufenden Ertrags (betrieblicher Ertrag ohne durchlaufende Beiträge, Finanzertrag, Entnahmen aus Fonds und
-Spezialfinanzierungen, ausserordentlicher Ertrag sowie interne Verrechnungen);
-
-4.
-
-Nettoschuld in Franken je Einwohnerin beziehungsweise Einwohner: Die Nettoschuld ist das Fremdkapital
-abzüglich das Finanzvermögen oder alternativ berechnet das Verwaltungsvermögen abzüglich das Eigenkapital.
-Die Kennzahl kann berechnet werden mit oder ohne Darlehen und Beteiligungen beziehungsweise
-Grundkapitalien. Sie wird durch die Anzahl Einwohnerinnen und Einwohner geteilt;
-
-5.
-
-Selbstfinanzierungsanteil: Der Selbstfinanzierungsanteil ist die Selbstfinanzierung in Prozenten des laufenden
-Ertrags (betrieblicher Ertrag ohne durchlaufende Beiträge, Finanzertrag, Entnahmen aus Fonds und
-Spezialfinanzierungen, ausserordentlicher Ertrag sowie interne Verrechnungen);
-
-6.
-
-Kapitaldienstanteil: Der Kapitaldienstanteil ist der Nettozinsaufwand und die ordentlichen Abschreibungen in
-Prozent des laufenden Ertrags (betrieblicher Ertrag ohne durchlaufende Beiträge, Finanzertrag, Entnahmen aus
-Fonds und Spezialfinanzierungen, ausserordentlicher Ertrag sowie interne Verrechnungen);
-
 7.
 
-Bruttoverschuldungsanteil: Der Bruttoverschuldungsanteil entspricht den Bruttoschulden in Prozenten des
-laufenden Ertrags (betrieblicher Ertrag ohne durchlaufende Beiträge, Finanzertrag, Entnahmen aus Fonds und
-Spezialfinanzierungen, ausserordentlicher Ertrag sowie interne Verrechnungen);
+Investitionsanteil;
 
 8.
 
-Investitionsanteil: Der Investitionsanteil entspricht den Bruttoinvestitionen (ohne ausserordentliche Investitionen und
-durchlaufende Beiträge) in Prozenten des konsolidierten Gesamtaufwands (laufender Aufwand ohne
-Abschreibungen auf dem Verwaltungsvermögen, ohne durchlaufende Beiträge, ohne Einlagen in Fonds und
-Spezialfinanzierungen, ohne ausserordentlicher Aufwand, ohne interne Verrechnungen; zuzüglich der
-Bruttoinvestitionen ohne ausserordentliche Investitionen und ohne durchlaufende Beiträge).
+Kapitaldienstanteil.
+2 Für die Berechnung dieser Finanzkennzahlen gelten die Empfehlungen des Schweizerischen
 
+Rechnungslegungsgremiums für den öffentlichen Sektor (SRS-CSPCP) 6 .
 III.
 
 KREDITRECHT
@@ -914,6 +870,7 @@ Art. 37
 Begriff
 
 1 Ein Kredit ist die Ermächtigung, für einen bestimmten Zweck bis zu einem bestimmten Betrag finanzielle
+
 Verpflichtungen einzugehen.
 2 Kredite sind vor dem Eingehen neuer Verpflichtungen einzuholen.
 3 Kredite sind in Form von Verpflichtungskrediten, Zusatzkrediten, Budgetkrediten oder Nachtragskrediten zu
@@ -935,8 +892,8 @@ Verpflichtungskredit
 einzugehen.
 3 Der Rahmenkredit gibt die Ermächtigung, für mehrere in einem Programm zusammengefasste Einzelvorhaben bis
 zum bewilligten Betrag Verpflichtungen einzugehen.
-4 Verpflichtungskredite sind notwendig für einmalige neue Ausgaben für einen bestimmten Zweck über 250’000
-Franken sowie für wiederkehrende neue Ausgaben für einen bestimmten Zweck über 50’000 Franken.
+4 Verpflichtungskredite sind notwendig für einmalige neue Ausgaben für einen bestimmten Zweck über 250'000
+Franken sowie für wiederkehrende neue Ausgaben für einen bestimmten Zweck über 50'000 Franken.
 5 Verpflichtungskredite sind dem Landrat mit einem erläuternden Bericht zu unterbreiten.
 
 Art. 39
@@ -986,10 +943,11 @@ Art. 44
 Zusatzkredit
 
 1 Der Zusatzkredit ist die Ergänzung eines nicht ausreichenden Verpflichtungskredites.
+
 2 Zeigt sich vor oder während der Ausführung eines Vorhabens, dass der bewilligte Verpflichtungskredit um über 5
 Prozent überschritten wird, muss der Regierungsrat vor dem Eingehen neuer Verpflichtungen ohne Verzug einen
 Zusatzkredit anfordern; Abs. 3 und 4 bleiben vorbehalten.
-3 Bei einer Überschreitung bis 50’000 Franken muss kein Zusatzkredit eingeholt werden. Hingegen ist bei der
+3 Bei einer Überschreitung bis 50'000 Franken muss kein Zusatzkredit eingeholt werden. Hingegen ist bei der
 Abrechnung die Kostenüberschreitung zu begründen.
 4 Für teuerungsbedingte Mehrkosten muss kein Zusatzkredit eingeholt werden, falls die Ausgabenbewilligung eine
 Preisstandsklausel enthält. Vorbehalten bleiben zudem gebundene Ausgaben. Mehrkosten aufgrund von gebundenen
@@ -1152,12 +1110,15 @@ Bilanzierung
 und ihr Wert ermittelt werden kann.
 2 Vermögenswerte im Verwaltungsvermögen werden bilanziert, wenn sie zukünftige Vermögenszuflüsse bewirken oder
 einen mehrjährigen öffentlichen Nutzen aufweisen und ihr Wert ermittelt werden kann.
+
 3 Verpflichtungen werden bilanziert, wenn ihre Erfüllung voraussichtlich zu einem Mittelabfluss führen wird und ihr Wert
 ermittelt werden kann.
 4 Rückstellungen werden gebildet für bestehende Verpflichtungen, bei denen der Zeitpunkt der Erfüllung oder die Höhe
 des künftigen Mittelabflusses mit Unsicherheiten behaftet sind.
 5 Vorfinanzierungen werden gebildet für konkret absehbare Aufgaben und für Ertragsminderungen; jede
 Vorfinanzierung ist gesondert auszuweisen.
+6 Finanzpolitische Reserven werden gebildet beziehungsweise aufgelöst, um das Budget und die Jahresrechnung zu
+beeinflussen. 5
 
 Art. 55
 
@@ -1173,8 +1134,7 @@ berichtigt.
 
 Art. 56
 
-Bewertung und Abschreibung des Verwaltungsvermögens
-1. Grundsätze
+Bewertung und Abschreibung des Verwaltungsvermögens 5
 
 1 Anlagen im Verwaltungsvermögen werden zu Anschaffungs- beziehungsweise Herstellungskosten bilanziert.
 Entstehen keine Kosten beziehungsweise wurde kein Preis bezahlt, wird der Verkehrswert als Anschaffungskosten
@@ -1208,28 +1168,11 @@ Wertminderung absehbar, wird deren bilanzierter Wert berichtigt.
 
 Art. 57
 
-2. zusätzliche Abschreibungen aufgrund vorgegebener Selbstfinanzierung
-
-1 Zur Erreichung einer finanz- und volkswirtschaftlich erforderlichen Selbstfinanzierung von 85 Prozent der gesamten
-Nettoinvestition sind neben den nutzungsorientierten Abschreibungen zusätzliche Abschreibungen vorzunehmen.
-2 Bei der Berechnung der erforderlichen Selbstfinanzierung werden Darlehen und Beteiligungen sowie
-ausserordentliche Investitionen gemäss Art. 35 Abs. 2 nicht berücksichtigt.
-3 Die zusätzlichen Abschreibungen werden in der Anlagebuchhaltung nicht der einzelnen Anlage zugeordnet, sondern
-als zusätzliche Abschreibungen auf den Sachgütern beziehungsweise auf den Investitionsbeiträgen gesondert
-ausgewiesen.
-4 Sie werden als ausserordentlicher Aufwand verbucht.
+… 5
 
 Art. 58
 
-3. zusätzliche Abschreibungen im Rahmen des Budgets und der Jahresrechnung
-
-1 Ergibt sich ein Ertragsüberschuss auf der zweiten Stufe nach Vornahme der Abschreibungen gemäss Art. 57,
-können zusätzliche Abschreibungen budgetiert beziehungsweise verbucht werden.
-2 Zusätzliche Abschreibungen sind vorab auf dem Bilanzfehlbetrag vorzunehmen.
-3 Die zusätzlichen Abschreibungen werden in der Anlagebuchhaltung nicht der einzelnen Anlage zugeordnet, sondern
-als zusätzliche Abschreibungen auf den Sachgütern beziehungsweise auf den Investitionsbeiträgen gesondert
-ausgewiesen.
-4 Sie werden als ausserordentlicher Aufwand verbucht.
+… 5
 
 C.
 
@@ -1289,7 +1232,6 @@ Ziel, Inhalt
 
 1 Die staatlichen Tätigkeiten werden durch ein zweckmässiges Controlling gesteuert. Für Verwaltungseinheiten mit
 Leistungsauftrag und Globalbudget ist das Controlling obligatorisch.
-
 2 Das Controlling umfasst in der Regel die Zielfestlegung, die Planung der Massnahmen, die Steuerung und die
 Überprüfung des staatlichen Handelns.
 
@@ -1445,6 +1387,7 @@ Art. 73
 Publikation eines finanzstatistischen Ausweises
 
 1 Der Regierungsrat publiziert mit der Jahresrechnung einen finanzstatistischen Ausweis.
+
 2 Der finanzstatistische Ausweis umfasst einen Zeitreihenvergleich.
 3 Er ist auf die Vorgaben der eidgenössischen Finanzstatistik abgestimmt und muss zwischen Gemeinwesen gleicher
 Ebene sowie zwischen Gemeinwesen verschiedener Ebenen vergleichbar sein.
@@ -1588,12 +1531,23 @@ Art. 82
 Neubewertung der Bilanz
 
 1 Mit dem Inkrafttreten dieses Gesetzes wird eine Neubewertung des Finanzvermögens, der Rückstellungen und der
-
 Rechnungsabgrenzungsposten vorgenommen.
 2 Aufwertungsgewinne werden in der Neubewertungsreserve Finanzvermögen des Eigenkapitals passiviert. Diese ist
 in der Regel zweckgebunden für den Ausgleich allfälliger zukünftiger Wertberichtigungen auf Positionen des
 Finanzvermögens.
 
+Art. 82a
+
+Finanzpolitische Reserven 5
+
+Die in der Bilanz per 31. Dezember 2014 enthaltenen kumulierten, zusätzlichen Abschreibungen im
+Verwaltungsvermögen sind als finanzpolitische Reserven in das Eigenkapital des Kantons zu übertragen.
+Art. 82b
+
+Anpassung der Ausgaben- und Schuldenbremse 5
+
+Die Aufhebung von Art. 35 Abs. 3 ist erstmals für die Festlegung des Budgets 2016 und der Finanzpläne der beiden
+folgenden Jahre wirksam.
 Art. 83
 
 Änderungen bisherigen Rechts
@@ -1601,7 +1555,7 @@ Art. 83
 
 Die Staatskanzlei wird ermächtigt, bei der Nachführung der Nidwaldner Gesetzessammlung in den jeweiligen Gesetzen,
 Verordnungen und Reglementen die folgenden Begriffe zu ersetzen:
-bisher
+Bisher
 
 neu
 
@@ -1646,3 +1600,11 @@ A 1979, 651
 4
 
 A 1964, 1028; A 1966, 1255; A 1972, 1266
+
+5
+
+Fassung gemäss Landratsbeschluss vom 11. Juni 2014, A 2014; 1110, 1578; in Kraft seit 1. Januar 2015
+
+6
+
+www.srs-cspcp.ch
