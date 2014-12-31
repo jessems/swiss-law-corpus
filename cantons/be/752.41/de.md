@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "752.41"
 title: "Wassernutzungsgesetz"
 lang: "de"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/106827/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/106831/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20276"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 752.41
 
 Wassernutzungsgesetz (WNG)
-vom 23.11.1997 (Stand 01.08.2011)
+vom 23.11.1997 (Stand 01.01.2015)
 
 Der Grosse Rat des Kantons Bern,
 gestützt auf Artikel 2, Artikel 38 und Artikel 75 des Bundesgesetzes vom 22.
@@ -514,13 +514,23 @@ als einem Megawatt ist ein jährlicher Wasserzins zu bezahlen. *
 
 Er beträgt *
 
-a
+a*
 
-bei einer mittleren Bruttoleistung von einem bis zwei Megawatt linear ansteigend 0 bis 100 Prozent des bundesrechtlichen Höchstansatzes je Kilowatt mittlere Bruttoleistung,
-b
-bei einer mittleren Bruttoleistung von mehr als zwei Megawatt 100 Prozent des bundesrechtlichen Höchstansatzes je Kilowatt mittlere Bruttoleistung.
+bei einer mittleren Bruttoleistung von einem bis zwei Megawatt linear ansteigend 0 bis 100 Prozent des bundesrechtlichen Höchstansatzes je Kilowatt mittlere Bruttoleistung für von KEV geförderten Anlagen bzw. linear
+ansteigend null bis zehn Franken weniger als der bundesrechtliche
+Höchstansatz je Kilowatt mittlere Bruttoleistung für von KEV nicht geförderten Anlagen,
+b * bei einer mittleren Bruttoleistung von mehr als zwei bis zehn Megawatt
+100 Prozent des bundesrechtlichen Höchstansatzes je Kilowatt mittlere
+Bruttoleistung für von KEV geförderten Anlagen bzw. zehn Franken weniger als der bundesrechtliche Höchstansatz je Kilowatt mittlere Bruttoleistung für von KEV nicht geförderten Anlagen,
+c * bei einer mittleren Bruttoleistung von mehr als zehn Megawatt zehn Franken weniger als der bundesrechtliche Höchstansatz je Kilowatt mittlere
+Bruttoleistung.
 3
 Für die Nutzung des Wassers zur Pumpspeicherung, die die mehrmalige Nutzung einer Gefällstrecke erlaubt, ist eine jährliche Pumpwerkabgabe zu bezahlen. Diese beträgt je Kilowatt installierte Pumpenleistung höchstens vier Franken.
+
+11
+
+752.41
+
 4
 
 Nach der Bundesgesetzgebung über die Nutzbarmachung der Wasserkräfte
@@ -529,11 +539,6 @@ Art. 36
 b Gebrauchswasser
 1
 Für ein Gebrauchswasserrecht ist ein jährlicher Wasserzins zu bezahlen. Dieser beträgt höchstens 15 Franken je konzedierten Liter pro Minute und höchstens acht Rappen je bezogenen Kubikmeter Wasser. *
-
-11
-
-752.41
-
 2
 
 Für die Nutzung des Wassers zum Wärmeeintrag beträgt der Wasserzins
@@ -569,43 +574,41 @@ den Abgaben nach Absatz 3 erhoben und von den Abgabepflichtigen geschuldet wird.
 Die Spezialfinanzierung wird mit zehn Prozent der einmaligen und jährlichen
 Abgaben gespeist, die für die Nutzung des Wassers aus Wasserkraft erhoben
 werden.2)
+
+1)
+2)
+
+Entspricht dem bisherigen Absatz 3
+Entspricht dem bisherigen Absatz 2
+
+752.41
+
+12
+
 4
 
 Die Fondsmittel sind zu verzinsen, und die Zinsen sind dem Fonds gutzuschreiben. *
 5
 
-Die Spezialfinanzierung wird durch die zuständige Stelle der Volkswirtschaftsdirektion verwaltet.3)
+Die Spezialfinanzierung wird durch die zuständige Stelle der Volkswirtschaftsdirektion verwaltet.1)
 6
 
 Sämtliche durch die Spezialfinanzierung verursachten Kosten gehen zu deren
-Lasten.4)
-1)
-2)
-3)
-4)
-
-Entspricht dem bisherigen Absatz 3
-Entspricht dem bisherigen Absatz 2
-Die Absätze 5 bis 7 entsprechen den bisherigen Absätzen 3 bis 5.
-Die Absätze 5 bis 7 entsprechen den bisherigen Absätzen 3 bis 5.
-
-752.41
+Lasten.2)
 7
 
-12
-
-Das Nähere regelt ein Dekret.1)
+Das Nähere regelt ein Dekret.3)
 
 Art. 37
 Zweckbindung der Abgaben
 1
 Die einmaligen und jährlichen Abgaben, die für die Nutzung von öffentlichem
 Wasser als Trinkwasser erhoben werden, fliessen in eine Spezialfinanzierung
-gemäss Artikel 10 des Gesetzes vom 10. November 1987 über den Finanzhaushalt des Staates Bern2).
+gemäss Artikel 10 des Gesetzes vom 10. November 1987 über den Finanzhaushalt des Staates Bern4).
 2
 
 Beiträge des Kantons an Wasserversorgungsanlagen gemäss Artikel 5 des
-Wasserversorgungsgesetzes vom 11. November 19963) werden ausschliesslich
+Wasserversorgungsgesetzes vom 11. November 19965) werden ausschliesslich
 dieser Spezialfinanzierung belastet.
 Art. 38
 Ausführungsbestimmungen
@@ -629,7 +632,28 @@ Schüttungsmessstellen von Quellen,
 Abflussmessstellen von Oberflächengewässern,
 Wasserstandspegel zur Bestimmung von Rest- und Dotierwassermengen,
 Niederschlagsmessstellen.
+
+1)
+
+Die Absätze 5 bis 7 entsprechen den bisherigen Absätzen 3 bis 5.
+Die Absätze 5 bis 7 entsprechen den bisherigen Absätzen 3 bis 5.
+Die Absätze 5 bis 7 entsprechen den bisherigen Absätzen 3 bis 5.
+Aufgehoben durch G vom 26.3.2002 über die Steuerung von Finanzen und Leistungen, BSG
+620.0
+BSG 752.32
+
+2)
+3)
+4)
+
+5)
+
+13
+
+752.41
+
 2
+
 Die zuständige Stelle der BVE arbeitet mit dem Bund und den benachbarten
 Kantonen zusammen.
 Art. 40
@@ -637,21 +661,6 @@ Nutzungs- und Schutzkonzepte
 1
 Die zuständige Stelle der BVE ermittelt die Grundlagen für die wirtschaftliche
 Nutzung und den qualitativen und quantitativen Schutz des ober- und unterirdischen Wassers.
-
-1)
-2)
-
-3)
-
-Die Absätze 5 bis 7 entsprechen den bisherigen Absätzen 3 bis 5.
-Aufgehoben durch G vom 26.3.2002 über die Steuerung von Finanzen und Leistungen, BSG
-620.0
-BSG 752.32
-
-13
-
-752.41
-
 2
 
 Wer zweckdienliche Dokumente besitzt, hat sie der zuständigen Stelle der
@@ -694,16 +703,16 @@ in anderer Weise gestützt auf dieses Gesetz erlassenen Verfügungen zuwiderhand
 2
 Handelt die Täterschaft fahrlässig, beträgt die Strafe Busse bis zu 20 000
 Franken.
-Art. 43
-
-Widerhandlungen in Organ-, Vertretungs- und Vertragsverhältnissen
-1
-Wer die Widerhandlung in der Eigenschaft als Organ einer juristischen Person, in Vertretung einer dritten Person oder in Erfüllung eines Vertragsverhältnisses begeht, ist für die Tat selbst verantwortlich.
 
 752.41
 
 14
 
+Art. 43
+
+Widerhandlungen in Organ-, Vertretungs- und Vertragsverhältnissen
+1
+Wer die Widerhandlung in der Eigenschaft als Organ einer juristischen Person, in Vertretung einer dritten Person oder in Erfüllung eines Vertragsverhältnisses begeht, ist für die Tat selbst verantwortlich.
 2
 
 Die Organe einer juristischen Person oder die Vertretenen, die es vorsätzlich
@@ -739,17 +748,16 @@ Gestützt auf dieses Gesetz erlassene Verfügungen können nach den Bestimmungen
 
 Gegen Verfügungen des Grossen Rates ist die Verwaltungsgerichtsbeschwerde zulässig.
 
+15
+
+752.41
+
 10 Übergangs- und Schlussbestimmungen
 Art. 47
 Übergangsbestimmung
 1
 Die bestehenden Konzessionen, Bewilligungen und Privatrechte werden in
 Bestand und Umfang nicht berührt.
-
-15
-
-752.41
-
 2
 
 Vorbehalten bleiben die gesetzlich vorgesehenen Anpassungs- und Sanierungspflichten.
@@ -791,13 +799,6 @@ für die bestehenden Konzessionen auch dann, wenn diese abweichende Bestimmungen
 
 Die Bestimmungen über die Zuständigkeit für unwesentliche Konzessionsänderungen nach Artikel 14 Absatz 2 und Artikel 15 Absatz 3 sind auf zum Zeit punkt des Inkrafttretens dieser Änderung hängige Konzessionsgesuche bereits
 anwendbar.
-3
-
-Für die vor dem Inkrafttreten dieser Änderung konzedierte Nutzung des
-Wassers zum Wärmeeintrag beträgt der jährliche Wasserzins bis zum Ersatz
-der bestehenden Kühlanlage oder längstens bis zur Konzessionserneuerung
-höchstens zehn Franken je konzediertes Kilowatt und höchstens 0,2 Rappen je
-Kilowattstunde eingetragene Wärmeenergie.
 1)
 2)
 
@@ -805,9 +806,19 @@ BSG 724.1
 Aufgehoben durch Kantonales Energiegesetz vom 15.5.2011, BSG 741.1
 
 752.41
-Bern, 11. November 1996
 
 16
+
+3
+
+Für die vor dem Inkrafttreten dieser Änderung konzedierte Nutzung des
+Wassers zum Wärmeeintrag beträgt der jährliche Wasserzins bis zum Ersatz
+der bestehenden Kühlanlage oder längstens bis zur Konzessionserneuerung
+höchstens zehn Franken je konzediertes Kilowatt und höchstens 0,2 Rappen je
+Kilowattstunde eingetragene Wärmeenergie.
+
+Bern, 11. November 1996
+
 Im Namen des Grossen Rates
 Der Präsident: Kaufmann
 Der Vizestaatsschreiber: Krähenbühl
@@ -848,6 +859,9 @@ Beschluss
 25.01.2011
 25.01.2011
 25.01.2011
+07.09.2016
+07.09.2016
+07.09.2016
 
 Inkrafttreten
 01.01.1998
@@ -880,6 +894,9 @@ Inkrafttreten
 01.08.2011
 01.08.2011
 01.08.2011
+01.01.2015
+01.01.2015
+01.01.2015
 
 Element
 Erlass
@@ -912,6 +929,9 @@ Art. 36 Abs. 2
 Art. 42 Abs. 1, a
 Titel T2
 Art. T2-1
+Art. 35 Abs. 2, a
+Art. 35 Abs. 2, b
+Art. 35 Abs. 2, c
 
 Änderung
 Erstfassung
@@ -943,6 +963,9 @@ geändert
 geändert
 geändert
 eingefügt
+eingefügt
+geändert
+geändert
 eingefügt
 
 BAG-Fundstelle
@@ -976,6 +999,9 @@ BAG-Fundstelle
 11-47
 11-47
 11-47
+17-015
+17-015
+17-015
 
 752.41
 
@@ -998,6 +1024,9 @@ Art. 34 Abs. 4
 Art. 35
 Art. 35 Abs. 1
 Art. 35 Abs. 2
+Art. 35 Abs. 2, a
+Art. 35 Abs. 2, b
+Art. 35 Abs. 2, c
 Art. 36 Abs. 1
 Art. 36 Abs. 1
 Art. 36 Abs. 2
@@ -1030,6 +1059,9 @@ Beschluss
 22.09.2002
 25.01.2011
 25.01.2011
+07.09.2016
+07.09.2016
+07.09.2016
 22.09.2002
 25.01.2011
 22.09.2002
@@ -1062,6 +1094,9 @@ Inkrafttreten
 01.01.2003
 01.08.2011
 01.08.2011
+01.01.2015
+01.01.2015
+01.01.2015
 01.01.2003
 01.08.2011
 01.01.2003
@@ -1096,6 +1131,9 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -1126,6 +1164,9 @@ BAG-Fundstelle
 03-37
 11-47
 11-47
+17-015
+17-015
+17-015
 03-37
 11-47
 03-37
