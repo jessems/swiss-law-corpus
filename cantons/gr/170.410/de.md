@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.410"
 title: "Personalverordnung"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/49902/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/49908/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9422"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 170.410
 
 Personalverordnung (PV)
-Vom 12. Dezember 2006 (Stand 1. Januar 2011)
+Vom 12. Dezember 2006 (Stand 1. Januar 2015)
 
 Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung1) und auf das Gesetz über das
 Arbeitsverhältnis der Mitarbeitenden des Kantons Graubünden (Personalgesetz,
@@ -33,7 +33,7 @@ Erwartungen mit Bezug auf die Leistung, das Verhalten und die zu erfüllenden Zi
 4
 Der Kanton stellt sich den sich ständig wandelnden Anforderungen. Er ist sich der
 damit zusammenhängenden hohen Ansprüche an die Mitarbeitenden bewusst. Der
-Umgang mit den Mitarbeitenden ist geprägt von Respekt und sozialer Verantwortung.
+Umgang mit den Mitarbeitenden ist geprägt von Respekt und sozialer Verantwor tung.
 5
 Auf die gezielte Förderung wird grosser Wert gelegt. Das Prinzip der Chancengleichheit ist Leitlinie für das tägliche Handeln.
 
@@ -127,7 +127,7 @@ Erreichen der Altersgrenze
 1
 Die Mitarbeitenden treten auf Ende des Monats, in dem sie die Altersgrenze erreichen, in den Ruhestand.
 2
-Lehrpersonen sowie Schul- und Kindergarteninspektorinnen und -inspektoren treten auf den 31. August des Jahres in den Ruhestand, in dem sie die Altersgrenze erreichen. Wenn sie die Altersgrenze bis zu diesem Zeitpunkt noch nicht erreicht haben, kann das Arbeitsverhältnis auf Gesuch hin bis 31. Januar des folgenden Jahres
+Lehrpersonen sowie Schul- und Kindergarteninspektorinnen und -inspektoren treten auf den 31. August des Jahres in den Ruhestand, in dem sie die Altersgrenze erreichen. Wenn sie die Altersgrenze bis zu diesem Zeitpunkt noch nicht erreicht ha ben, kann das Arbeitsverhältnis auf Gesuch hin bis 31. Januar des folgenden Jahres
 verlängert werden.
 3
 Die Anstellungsinstanz genehmigt die Versetzung in den Ruhestand und kann in
@@ -135,7 +135,8 @@ begründeten Fällen Ausnahmen von diesen Regelungen bewilligen. *
 4
 Die Anstellungsinstanz kann die vorverschobene Pensionierung gemäss Artikel 15 Absatz 2 PG1) anordnen. *
 5
-Über die vorzeitige Versetzung in den Ruhestand aus gesundheitlichen Gründen gemäss Artikel 16 PG entscheidet die Anstellungsinstanz nach Kenntnisnahme vom
+Über die vorzeitige Versetzung in den Ruhestand aus gesundheitlichen Gründen
+gemäss Artikel 16 PG entscheidet die Anstellungsinstanz nach Kenntnisnahme vom
 Entscheid der kantonalen IV-Stelle. *
 Art. 8
 Aufhebung einer Stelle
@@ -264,7 +265,7 @@ Die neue Einreihung gilt in der Regel ab Beginn des folgenden Kalenderjahres.
 Wird eine Stelle ohne Einfluss der Mitarbeiterin oder des Mitarbeiters um zwei
 oder mehr Gehaltsklassen tiefer eingereiht, wird der betragsmässige Besitzstand in
 der Regel während längstens fünf Jahren gewährleistet. Beträgt die Tiefereinreihung
-weniger als zwei Gehaltsklassen, wird der betragsmässige Besitzstand auf unbefristete Zeit gewährt.
+weniger als zwei Gehaltsklassen, wird der betragsmässige Besitzstand auf unbefris tete Zeit gewährt.
 5
 In den Fällen von Absatz 4 werden die Teuerungszulagen und Reallohnerhöhungen
 solange nicht ausgerichtet, bis der Lohn aufgrund der neuen Einreihung den garantierten Betrag erreicht.
@@ -286,9 +287,8 @@ BR 170.400
 Art. 14
 Bandbreitenmodell
 1
-Weicht die Aufgabenzuteilung von den Anforderungen gemäss Arbeitsplatzbewertung ab, kann die Dienststelle nach Anhören des PA eine Mitarbeiterin oder
-einen Mitarbeiter nach dem Bandbreitenmodell über oder unter der Funktionsklasse
-einreihen. Die Übereinreihung darf nur eine Gehaltsklasse betragen.
+Weicht die Aufgabenzuteilung von den Anforderungen gemäss Arbeitsplatzbewertung ab, kann die Dienststelle nach Anhören des PA eine Mitarbeiterin oder einen
+Mitarbeiter nach dem Bandbreitenmodell über oder unter der Funktionsklasse einreihen. Die Übereinreihung darf nur eine Gehaltsklasse betragen.
 2
 Die Einreihungsänderungen nach dem Bandbreitenmodell müssen kostenneutral
 sein. Zum Nachweis des Kostenausgleichs können Untereinreihungen, unbesetzte
@@ -305,8 +305,7 @@ Ausbildung absolviert haben, können davon ausgenommen werden.
 Art. 16
 Anfangslohn
 1
-Für die Lohnfestsetzung der neu eintretenden Mitarbeitenden werden die Ausbildung, die Berufs- und Lebenserfahrung sowie besondere Kenntnisse und Fertigkeiten in Erziehung, Betreuung und Organisation berücksichtigt. Der interne Quervergleich, die Branchenüblichkeit und die Bedingungen auf dem Arbeitsmarkt sind
-weitere Kriterien.
+Für die Lohnfestsetzung der neu eintretenden Mitarbeitenden werden die Ausbildung, die Berufs- und Lebenserfahrung sowie besondere Kenntnisse und Fertigkeiten in Erziehung, Betreuung und Organisation berücksichtigt. Der interne Quervergleich, die Branchenüblichkeit und die Bedingungen auf dem Arbeitsmarkt sind weitere Kriterien.
 2
 Die Dauer früherer Tätigkeiten nach der für die Stelle erforderlichen Ausbildung
 wird in der Regel angerechnet *
@@ -406,8 +405,8 @@ höchstens fünf Jahre entsprochen.
 Art. 23
 Familienzulagen für landwirtschaftliche Arbeitnehmende
 1
-Die Kinder- und Haushaltungszulagen werden den landwirtschaftlichen Mitarbeitenden unter Vorbehalt des Bundesrechts nach denselben Kriterien ausgerichtet,
-die für die übrigen Mitarbeitenden gemäss den Artikeln 21 und 22 gelten.
+Die Kinder- und Haushaltungszulagen werden den landwirtschaftlichen Mitarbeitenden unter Vorbehalt des Bundesrechts nach denselben Kriterien ausgerichtet, die
+für die übrigen Mitarbeitenden gemäss den Artikeln 21 und 22 gelten.
 Art. 24
 Personalfürsorgefonds
 1
@@ -533,8 +532,9 @@ durch die Dienststelle in vollem Umfang bewilligt werden.
 Die Dienststellenleitenden oder die sie Vertretenden können ausserordentliche Auslagen für die Einladung auswärtiger Gesprächspartnerinnen und -partner in bedeutenden Angelegenheiten dem Kanton verrechnen. Diese Spesenrechnungen sind zu
 belegen und gesondert einzureichen sowie vom Departement zu visieren.
 3
-Das Departement kann in besonderen Fällen nach Anhören des PA Ausnahmeregelungen verfügen. Dies gilt beispielsweise für längere dienstliche Abwesenheiten vom Arbeitsort, wenn freie Tage in eine dienstliche Abwesenheit fallen
-oder für hohe Spesen wegen Kontrolltätigkeiten.
+Das Departement kann in besonderen Fällen nach Anhören des PA Ausnahmeregelungen verfügen. Dies gilt beispielsweise für längere dienstliche Abwesenheiten
+vom Arbeitsort, wenn freie Tage in eine dienstliche Abwesenheit fallen oder für
+hohe Spesen wegen Kontrolltätigkeiten.
 Art. 33
 Kommunikation und Informatik für dienstliche Zwecke
 1
@@ -586,7 +586,8 @@ Während der Rekrutenschule und während freiwilliger Militärdienste erhalten:
 a)
 verheiratete Mitarbeitende und Mitarbeitende mit gesetzlichen oder gerichtlich festgelegten Unterstützungspflichten 80 Prozent;
 b)
-übrige Mitarbeitende 60 Prozent des vollen Lohnes einschliesslich aller Zulagen.
+übrige Mitarbeitende 60 Prozent
+des vollen Lohnes einschliesslich aller Zulagen.
 2
 Freiwillige Militärdienste kann die Dienststelle nach Anhören des PA bewilligen,
 wenn keine betrieblichen Gründe dagegen sprechen.
@@ -642,7 +643,7 @@ Wird ein Arbeitsverhältnis wegen schuldhaften Verhaltens einer Mitarbeiterin od
 eines Mitarbeiters aufgelöst, wird der Anspruch gemäss Absatz 1 auf 12 Monate reduziert.
 3
 Der Anspruch der Mitarbeitenden auf Lohnzahlung richtet sich nach den Absenzen
-in den vorausgegangenen 365 Tagen und ist monatlich zu beurteilen. Bei Mitarbeitenden mit schwankendem Arbeitsumfang ist der in den zwölf Monaten vor der
+in den vorausgegangenen 365 Tagen und ist monatlich zu beurteilen. Bei Mitarbei tenden mit schwankendem Arbeitsumfang ist der in den zwölf Monaten vor der
 Arbeitsverhinderung durchschnittlich bezogene Lohn massgebend.
 4
 Die Leistungen der Krankentaggeld-Versicherung werden dem Kanton ausgerichtet, solange dieser den Lohn bezahlt.
@@ -676,7 +677,8 @@ privaten UVG-Versicherten übersteigt. *
 Erwächst aus der Lohnzahlung während der Krankheit oder des Unfalls und aus
 allfälligen Versicherungsleistungen ein finanzieller Vorteil, ist der Lohn entsprechend zu kürzen.
 3
-Ist der Unfall auf grobes Verschulden der Mitarbeiterin oder des Mitarbeiters zurückzuführen, entscheidet das Departement auf Antrag des PA über eine Lohnkür zung.
+Ist der Unfall auf grobes Verschulden der Mitarbeiterin oder des Mitarbeiters
+zurückzuführen, entscheidet das Departement auf Antrag des PA über eine Lohnkür zung.
 Art. 43
 Urlaub während der Schwangerschaft und nach der Niederkunft
 1
@@ -711,82 +713,89 @@ Die Mitarbeiterin kann das Arbeitsverhältnis bis spätestens zehn Tage nach der
 Art. 44
 Pensionskasse, Aufteilung der Beiträge
 1
-Die Pensionskassenbeiträge werden zwischen Mitarbeitenden und Kanton wie folgt
-aufgeteilt:
+Die Pensionskassenbeiträge werden in Abhängigkeit zum Alter zwischen Mitarbeitenden und der kantonalen Verwaltung wie folgt aufgeteilt: *
 BVG-Alter
 (Mann/Frau)
 
 Gesamtbeitrag
-Prozent
+Prozent *
 
 Mitarbeitende
-Prozent
+Prozent *
 
-Kanton Prozent
+Kanton Prozent *
 
-18–24
+18–19 *
 
-2,5
-
-1,25
+2,50 *
 
 1,25
 
-25–29
+1,25
 
-13,0
+20–24 *
 
-6,50
+9,50 *
 
-6,50
+4,75 *
 
-30–34
+4,75 *
 
-15,0
+25–29 *
 
-7,50
+13,00 *
 
-7,50
+6,50 *
 
-35–39
+6,50 *
 
-17,0
+30–34 *
 
-8,50
+15,00 *
 
-8,50
+7,50 *
 
-40–44
+7,50 *
 
-19,0
+35–39 *
 
-9,00
+17,00 *
 
-10,00
+8,50 *
 
-45–49
+8,50 *
 
-21,0
+40–44 *
 
-9,50
+19,00 *
 
-11,50
+9,00 *
 
-50–54
+10,00 *
 
-23,0
+45–49 *
 
-9,75
+22,00 *
 
-13,25
+10,00 *
 
-55–65
+12,00 *
 
-25,0
+50–54 *
 
-10,00
+24,00 *
 
-15,00
+10,25 *
+
+13,75 *
+
+ab 55 *
+
+26,00
+
+10,50
+
+15,50
 
 Art. 44a *
 Sparplanausbau
@@ -802,7 +811,6 @@ Todesfallkapital
 Beim Tod einer versicherten Mitarbeiterin oder eines versicherten Mitarbeiters
 während des Arbeitsverhältnisses erhalten die gemäss Pensionskassengesetz anspruchsberechtigten hinterbliebenen Personen ein einmaliges Todesfallkapital von
 25 000 Franken. Die Prämie für diese Versicherung trägt der Kanton.
-
 14
 
 170.410
@@ -1237,7 +1245,7 @@ Art. 46
 Ferienanspruch bei Stundenlohn
 1
 Für die im Stundenlohn angestellten Mitarbeitenden wird die Ferienentschädigung
-zum Lohn dazugeschlagen und in der Lohnabrechnung in einem Betrag ausgewiesen.
+zum Lohn dazugeschlagen und in der Lohnabrechnung in einem Betrag ausgewie sen.
 2
 Die Ferienentschädigung wird in Prozenten des Bruttolohnes festgelegt und beträgt
 bei einem Ferienanspruch von:
@@ -1268,12 +1276,12 @@ Art. 48
 Ferienkürzung infolge Arbeitsabwesenheit
 1
 Betragen die Arbeitsabwesenheiten wegen Krankheit, Unfalls, militärischen Beförderungsdienstes, Rekrutenschule oder Zivildienstes in einem Kalenderjahr gesamthaft mehr als acht Wochen, werden die Ferien um einen halben Tag für jede ganze
-Woche der darüber hinaus dauernden Abwesenheit gekürzt. Bezahlte Urlaube während der Schwangerschaft und nach der Niederkunft sowie Erholungsurlaube gemäss
-Artikel 40 fallen nicht darunter.
+Woche der darüber hinaus dauernden Abwesenheit gekürzt. Bezahlte Urlaube
+während der Schwangerschaft und nach der Niederkunft sowie Erholungsurlaube
+gemäss Artikel 40 fallen nicht darunter.
 2
-Bei einem unbezahlten Urlaub sind die Ferien ab der dritten Woche der Arbeitsabwesenheit nach der gleichen Regel wie in Absatz 1 zu kürzen. Wenn der
-Kanton am unbezahlten Urlaub ein Interesse hat, kann eine Kürzung ab der neunten
-Woche erfolgen. Die Dienststelle entscheidet nach Anhören des PA.
+Bei einem unbezahlten Urlaub sind die Ferien ab der dritten Woche der Arbeitsabwesenheit nach der gleichen Regel wie in Absatz 1 zu kürzen. Wenn der Kanton am
+unbezahlten Urlaub ein Interesse hat, kann eine Kürzung ab der neunten Woche erfolgen. Die Dienststelle entscheidet nach Anhören des PA.
 1)
 
 16
@@ -1312,9 +1320,9 @@ Im Zeitpunkt des Austritts zu viel bezogene Ferien können mit dem Lohn verrechn
 Art. 51
 Dienstaltersurlaub
 1
-Der Anspruch richtet sich nach dem letzten Eintritt beim Kanton. Die Anstellungsinstanz berücksichtigt in besonderen Fällen frühere volle Dienstjahre beim
-Kanton. Die Ausbildungszeit, wie Berufslehre, Schulen des Gesundheitswesens und
-Praktika, wird nicht angerechnet.
+Der Anspruch richtet sich nach dem letzten Eintritt beim Kanton. Die Anstellungsinstanz berücksichtigt in besonderen Fällen frühere volle Dienstjahre beim Kanton.
+Die Ausbildungszeit, wie Berufslehre, Schulen des Gesundheitswesens und Praktika,
+wird nicht angerechnet.
 2
 Der Urlaub kann auf höchstens fünf Jahre aufgeteilt werden.
 3
@@ -1338,7 +1346,7 @@ Art. 53
 Ehrung von langjährigen Mitarbeitenden
 1
 Die Regierung überreicht den Mitarbeitenden mit 20, 30 und 40 Dienstjahren ein
-Geschenk als Anerkennung für die langjährige Mitarbeit. Die Mitarbeitenden werden im Rahmen einer Feier geehrt.
+Geschenk als Anerkennung für die langjährige Mitarbeit. Die Mitarbeitenden wer den im Rahmen einer Feier geehrt.
 Art. 54
 Abschiedsgeschenk
 1
@@ -1356,12 +1364,11 @@ pro Kalenderjahr bewilligen. Die Anzahl der bewilligten Tage ist einmal jährlic
 dem PA für den Lohnabzug zu melden. Längere unbezahlte Urlaube sind rechtzeitig
 vor dem Bezug dem PA mitzuteilen.
 2
-Bei unbezahlten Urlauben bis zu zehn Arbeitstagen übernehmen die Mitarbeitenden und der Kanton die Beiträge an die Pensionskasse. Bei einem Urlaub von
-mehr als zehn Arbeitstagen übernimmt die beurlaubte Person die Arbeitgeber- und
-Arbeitnehmerbeiträge.
+Bei unbezahlten Urlauben bis zu zehn Arbeitstagen übernehmen die Mitarbeitenden und der Kanton die Beiträge an die Pensionskasse. Bei einem Urlaub von mehr
+als zehn Arbeitstagen übernimmt die beurlaubte Person die Arbeitgeber- und Arbeitnehmerbeiträge.
 3
 Unbezahlte Urlaube von mehr als sechs Monaten werden für die Festlegung des
-Dienstaltersurlaubs gemäss Artikel 42 PG2) nicht mitgerechnet.
+Dienstaltersurlaubs gemäss Artikel 42 PG1) nicht mitgerechnet.
 Art. 56
 Kurzurlaube
 1
@@ -1379,11 +1386,12 @@ e)
 für Wohnungswechsel bei einem Anstellungsumfang von 50 Prozent und mehr
 einen Tag, bei einem darunter liegenden Anstellungsumfang einen halben Tag.
 2
-Für die nachstehenden Ereignisse, die unvermeidlich in die Arbeitszeit fal len, werden folgende bezahlten Urlaube gewährt:
+Die Mitarbeitenden erhalten für folgende Ereignisse bezahlten Urlaub, wenn diese
+unausweichlich mit der ordentlichen Arbeitszeit zusammen fallen und der Urlaub in
+unmittelbarem Zusammenhang mit dem Ereignis bezogen wird: *
 a)
 höchstens zwei Tage beim Hinschied von Schwiegereltern, Schwiegertöchtern, Schwiegersöhnen, Grosseltern und Enkelkindern;
-
-2)
+1)
 
 18
 
@@ -1413,15 +1421,14 @@ h)
 für die Dauer der militärischen Rekrutierung und Inspektionen;
 i)
 höchstens drei Tage pro Fall bei Krankheit eigener Kinder oder pflegebedürftiger Personen, wenn die Hilfeleistung nicht von einer anderen Person wahr genommen werden kann;
-j)
-gesamthaft einen halben Tag für die Stellensuche nach der Kündigung der
-Arbeitsstelle.
+j) * gesamthaft einen halben Tag für die Stellensuche nach der Kündigung der
+Arbeitsstelle;
+k) * die für das Stillen oder Abpumpen von Milch im ersten Lebensjahr der eigenen Kinder erforderliche Zeit, maximal jedoch die Zeit gemäss Artikel 60 Absatz 2 der eidgenössischen Verordnung 1 zum Arbeitsgesetz2).
 3
 Die Bestimmungen gemäss den Absätzen 1 und 2 gelten sinngemäss auch für Mitarbeitende in eingetragener Partnerschaft und für Mitarbeitende in faktischer
 Lebensgemeinschaft.
 4
-Die Urlaube gemäss Absatz 2 dürfen in der Regel nur in direktem Zusammenhang
-mit dem betreffenden Ereignis bezogen werden. Über begründete Ausnahmen entscheidet die Dienststelle nach Anhören des PA.
+…*
 5
 Hat die Mitarbeiterin oder der Mitarbeiter in Todesfällen die Trauerfeierlichkeiten
 vorzubereiten oder wird für die Reise zu den Trauerfeierlichkeiten eine längere Zeit
@@ -1434,24 +1441,27 @@ Schutz der Gesundheit
 1
 Der Kanton trifft geeignete Massnahmen für die gesundheitliche Vorsorge und den
 Schutz der Mitarbeitenden gegen psychische und physische Belästigung am Arbeitsplatz, insbesondere gegen sexuelle Belästigung, Mobbing und Diskriminierung.
-2
-Mit einem Rehabilitations-Management wird die Erhaltung der Arbeitsfähigkeit sowie die rasche und erfolgreiche Wiedereingliederung der erkrankten oder verunfallten Person angestrebt.
+
 1)
+2)
 
 BR 170.400
+SR 822.111
 
 19
 
 170.410
-3
+2
 
+Mit einem Rehabilitations-Management wird die Erhaltung der Arbeitsfähigkeit sowie die rasche und erfolgreiche Wiedereingliederung der erkrankten oder verunfallten Person angestrebt.
+3
 Das PA kann im Auftrag der zuständigen Instanz Massnahmen zur Erhaltung der
 Gesundheit und vertrauensärztliche Untersuchungen anordnen.
 Art. 57a *
 Kostenübernahme Rechtsbeistand
 1
 Das Departement entscheidet über die Kostenübernahme für einen Rechtsbeistand
-gemäss Artikel 47 PG1).
+gemäss Artikel 47 PG2).
 
 4. Pflichten der Mitarbeitenden
 Art. 58
@@ -1479,9 +1489,9 @@ verwaltungsrichterlichen Verfahren entscheidet das Departement und im Streitfall
 die Regierung.
 3
 Die Mitwirkung als Partei, Zeugin oder Zeuge sowie als Sachverständige oder
-Sachverständiger in einem Gerichtsverfahren bedarf der Ermächtigung des Departements, sofern eine Entbindung vom Amtsgeheimnis erforderlich ist. Die Ermächtigungspflicht gilt auch nach Beendigung des Arbeitsverhältnisses.
+Sachverständiger in einem Gerichtsverfahren bedarf der Ermächtigung des Departements, sofern eine Entbindung vom Amtsgeheimnis erforderlich ist. Die Ermächti gungspflicht gilt auch nach Beendigung des Arbeitsverhältnisses.
 
-1)
+2)
 
 20
 
@@ -1539,7 +1549,8 @@ BR 170.400
 170.410
 3
 
-Für jeden bezahlten Urlaubstag gemäss Artikel 42 Absatz 1 PG1), der für die im Interesse des Kantons liegende Aus- oder Weiterbildung eingesetzt wird, wird ein zusätzlicher bezahlter Aus- oder Weiterbildungstag gewährt, sofern dies betrieblich
+Für jeden bezahlten Urlaubstag gemäss Artikel 42 Absatz 1 PG1), der für die im Interesse des Kantons liegende Aus- oder Weiterbildung eingesetzt wird, wird ein
+zusätzlicher bezahlter Aus- oder Weiterbildungstag gewährt, sofern dies betrieblich
 möglich ist. Diese vom Kanton zusätzlich zur Verfügung gestellten Aus- oder Weiterbildungstage dürfen während der gesamten Anstellungszeit beim Kanton nicht
 mehr als 30 Tage ausmachen. Diese Bestimmungen gelten nicht für Lehrpersonen an
 kantonalen Schulen.
@@ -1551,10 +1562,9 @@ Art. 63
 1
 Die Dienststelle entscheidet über den Besuch von Aus- und Weiterbildungsveranstaltungen ihrer Mitarbeitenden.
 2
-Dauert eine zusammenhängende Aus- oder Weiterbildung während der ordentlichen Arbeitszeit über zehn Tage oder übersteigen die Aufwendungen des
-Kantons gemäss Artikel 65 Absatz 1 8000 Franken, entscheidet die Dienststelle nach
-Anhören des PA. Die Regelung über die Aus- und Weiterbildung ist in diesen Fällen
-mit der Mitarbeiterin oder mit dem Mitarbeiter schriftlich zu vereinbaren.
+Dauert eine zusammenhängende Aus- oder Weiterbildung während der ordentlichen Arbeitszeit über zehn Tage oder übersteigen die Aufwendungen des Kantons
+gemäss Artikel 65 Absatz 1 8000 Franken, entscheidet die Dienststelle nach Anhören des PA. Die Regelung über die Aus- und Weiterbildung ist in diesen Fällen mit
+der Mitarbeiterin oder mit dem Mitarbeiter schriftlich zu vereinbaren.
 Art. 64
 3. Kostenübernahme
 1
@@ -1623,17 +1633,14 @@ während dieser Zweijahresfrist gearbeiteten vollen Monat reduziert sich der zur
 3
 Die Zweijahresfrist gemäss Absatz 2 kann bei kostenaufwändiger Aus- oder Weiterbildung verlängert oder im Ausnahmefall verkürzt werden.
 4
-Der Kanton kann die bereits geleisteten und noch entstehenden Kosten zurückfordern, wenn die Mitarbeiterin oder der Mitarbeiter ohne stichhaltige Gründe
-die Aus- oder Weiterbildung nicht antritt oder abbricht oder nicht zur Prüfung antritt.
-Dasselbe gilt, wenn eine Aus- oder Weiterbildung mit einem formellen Abschluss
-nicht bestanden wird, weil die zumutbaren Anstrengungen nicht unternommen wurden.
+Der Kanton kann die bereits geleisteten und noch entstehenden Kosten zurückfordern, wenn die Mitarbeiterin oder der Mitarbeiter ohne stichhaltige Gründe die Ausoder Weiterbildung nicht antritt oder abbricht oder nicht zur Prüfung antritt. Dasselbe gilt, wenn eine Aus- oder Weiterbildung mit einem formellen Abschluss nicht be standen wird, weil die zumutbaren Anstrengungen nicht unternommen wurden.
 5
 Das Departement kann bei Vorliegen triftiger Gründe und nach Anhören des PA auf
 die Erstattung verzichten.
 Art. 66
 5. Beanspruchung der Arbeitszeit
 1
-Als Arbeitszeit gilt grundsätzlich nur die in die ordentliche Arbeitszeit fal lende
+Als Arbeitszeit gilt grundsätzlich nur die in die ordentliche Arbeitszeit fallende
 Aus- oder Weiterbildung.
 2
 Fällt die Aus- oder Weiterbildung in die Freizeit oder ist sie freiwillig und liegen
@@ -1691,6 +1698,8 @@ Beschluss
 22.06.2010
 22.06.2010
 08.03.2011
+11.11.2014
+11.11.2014
 
 Inkrafttreten
 01.01.2007
@@ -1706,6 +1715,80 @@ Inkrafttreten
 01.07.2010
 01.07.2010
 01.01.2011
+01.01.2015
+01.01.2015
+
+11.11.2014
+
+01.01.2015
+
+11.11.2014
+
+01.01.2015
+
+11.11.2014
+
+01.01.2015
+
+11.11.2014
+
+01.01.2015
+
+11.11.2014
+
+01.01.2015
+
+11.11.2014
+
+01.01.2015
+
+11.11.2014
+
+01.01.2015
+
+11.11.2014
+
+01.01.2015
+
+11.11.2014
+
+01.01.2015
+
+11.11.2014
+
+01.01.2015
+
+11.11.2014
+
+01.01.2015
+
+11.11.2014
+
+01.01.2015
+
+11.11.2014
+
+01.01.2015
+
+11.11.2014
+
+01.01.2015
+
+11.11.2014
+
+01.01.2015
+
+11.11.2014
+
+01.01.2015
+
+11.11.2014
+
+01.01.2015
+
+11.11.2014
+
+01.01.2015
 
 Element
 Erlass
@@ -1721,6 +1804,48 @@ Art. 44b
 Art. 12
 Art. 13 Abs. 6
 Art. 44a
+Art. 44 Abs. 1
+Art. 44 Abs. 1, Tabelle,
+"18–19"
+Art. 44 Abs. 1, Tabelle,
+"18–19" / "Gesamtbeitrag Prozent"
+Art. 44 Abs. 1, Tabelle,
+"Gesamtbeitrag Prozent"
+Art. 44 Abs. 1, Tabelle,
+"Mitarbeitende Prozent"
+Art. 44 Abs. 1, Tabelle,
+"Kanton Prozent"
+Art. 44 Abs. 1, Tabelle,
+"20–24"
+Art. 44 Abs. 1, Tabelle,
+"20–24" / "Gesamtbeitrag Prozent"
+Art. 44 Abs. 1, Tabelle,
+"20–24" / "Mitarbeitende
+Prozent"
+Art. 44 Abs. 1, Tabelle,
+"20–24" / "Kanton Prozent"
+Art. 44 Abs. 1, Tabelle,
+"25–29"
+Art. 44 Abs. 1, Tabelle,
+"25–29" / "Gesamtbeitrag Prozent"
+Art. 44 Abs. 1, Tabelle,
+"25–29" / "Mitarbeitende
+Prozent"
+Art. 44 Abs. 1, Tabelle,
+"25–29" / "Kanton Prozent"
+Art. 44 Abs. 1, Tabelle,
+"30–34"
+Art. 44 Abs. 1, Tabelle,
+"30–34" / "Gesamtbeitrag Prozent"
+Art. 44 Abs. 1, Tabelle,
+"30–34" / "Mitarbeitende
+Prozent"
+Art. 44 Abs. 1, Tabelle,
+"30–34" / "Kanton Prozent"
+Art. 44 Abs. 1, Tabelle,
+"35–39"
+Art. 44 Abs. 1, Tabelle,
+"35–39" / "Gesamtbeitrag Prozent"
 
 Änderung
 Erstfassung
@@ -1736,11 +1861,273 @@ eingefügt
 Titel geändert
 eingefügt
 totalrevidiert
+geändert
+umbenannt
 
 AGS Fundstelle
--
+2014-027
+2014-027
+
+geändert
+
+2014-027
+
+umbenannt
+
+2014-027
+
+umbenannt
+
+2014-027
+
+umbenannt
+
+2014-027
+
+umbenannt
+
+2014-027
+
+geändert
+
+2014-027
+
+geändert
+
+2014-027
+
+geändert
+
+2014-027
+
+umbenannt
+
+2014-027
+
+geändert
+
+2014-027
+
+geändert
+
+2014-027
+
+geändert
+
+2014-027
+
+umbenannt
+
+2014-027
+
+geändert
+
+2014-027
+
+geändert
+
+2014-027
+
+geändert
+
+2014-027
+
+umbenannt
+
+2014-027
+
+geändert
+
+2014-027
 
 25
+
+170.410
+Beschluss
+11.11.2014
+
+Inkrafttreten
+01.01.2015
+
+11.11.2014
+
+01.01.2015
+
+11.11.2014
+
+01.01.2015
+
+11.11.2014
+
+01.01.2015
+
+11.11.2014
+
+01.01.2015
+
+11.11.2014
+
+01.01.2015
+
+11.11.2014
+
+01.01.2015
+
+11.11.2014
+
+01.01.2015
+
+11.11.2014
+
+01.01.2015
+
+11.11.2014
+
+01.01.2015
+
+11.11.2014
+
+01.01.2015
+
+11.11.2014
+
+01.01.2015
+
+11.11.2014
+
+01.01.2015
+
+11.11.2014
+
+01.01.2015
+
+11.11.2014
+
+01.01.2015
+
+11.11.2014
+11.11.2014
+11.11.2014
+11.11.2014
+
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+
+26
+
+Element
+Art. 44 Abs. 1, Tabelle,
+"35–39" / "Mitarbeitende
+Prozent"
+Art. 44 Abs. 1, Tabelle,
+"35–39" / "Kanton Prozent"
+Art. 44 Abs. 1, Tabelle,
+"40–44"
+Art. 44 Abs. 1, Tabelle,
+"40–44" / "Gesamtbeitrag Prozent"
+Art. 44 Abs. 1, Tabelle,
+"40–44" / "Mitarbeitende
+Prozent"
+Art. 44 Abs. 1, Tabelle,
+"40–44" / "Kanton Prozent"
+Art. 44 Abs. 1, Tabelle,
+"45–49"
+Art. 44 Abs. 1, Tabelle,
+"45–49" / "Gesamtbeitrag Prozent"
+Art. 44 Abs. 1, Tabelle,
+"45–49" / "Mitarbeitende
+Prozent"
+Art. 44 Abs. 1, Tabelle,
+"45–49" / "Kanton Prozent"
+Art. 44 Abs. 1, Tabelle,
+"50–54"
+Art. 44 Abs. 1, Tabelle,
+"50–54" / "Gesamtbeitrag Prozent"
+Art. 44 Abs. 1, Tabelle,
+"50–54" / "Mitarbeitende
+Prozent"
+Art. 44 Abs. 1, Tabelle,
+"50–54" / "Kanton Prozent"
+Art. 44 Abs. 1, Tabelle,
+"ab 55"
+Art. 56 Abs. 2
+Art. 56 Abs. 2, j)
+Art. 56 Abs. 2, k)
+Art. 56 Abs. 4
+
+Änderung
+geändert
+
+AGS Fundstelle
+2014-027
+
+geändert
+
+2014-027
+
+umbenannt
+
+2014-027
+
+geändert
+
+2014-027
+
+geändert
+
+2014-027
+
+geändert
+
+2014-027
+
+umbenannt
+
+2014-027
+
+geändert
+
+2014-027
+
+geändert
+
+2014-027
+
+geändert
+
+2014-027
+
+umbenannt
+
+2014-027
+
+geändert
+
+2014-027
+
+geändert
+
+2014-027
+
+geändert
+
+2014-027
+
+eingefügt
+
+2014-027
+
+geändert
+geändert
+eingefügt
+aufgehoben
+
+2014-027
+2014-027
+2014-027
+2014-027
 
 170.410
 
@@ -1756,11 +2143,51 @@ Art. 13 Abs. 6
 Art. 16 Abs. 2
 Art. 18 Abs. 2
 Art. 42 Abs. 1
-Art. 44a
-Art. 44b
-Art. 57a
-
-26
+Art. 44 Abs. 1
+Art. 44 Abs. 1, Tabelle,
+"18–19"
+Art. 44 Abs. 1, Tabelle,
+"18–19" / "Gesamtbeitrag Prozent"
+Art. 44 Abs. 1, Tabelle,
+"Gesamtbeitrag Prozent"
+Art. 44 Abs. 1, Tabelle,
+"Mitarbeitende Prozent"
+Art. 44 Abs. 1, Tabelle,
+"Kanton Prozent"
+Art. 44 Abs. 1, Tabelle,
+"20–24"
+Art. 44 Abs. 1, Tabelle,
+"20–24" / "Gesamtbeitrag Prozent"
+Art. 44 Abs. 1, Tabelle,
+"20–24" / "Mitarbeitende
+Prozent"
+Art. 44 Abs. 1, Tabelle,
+"20–24" / "Kanton Prozent"
+Art. 44 Abs. 1, Tabelle,
+"25–29"
+Art. 44 Abs. 1, Tabelle,
+"25–29" / "Gesamtbeitrag Prozent"
+Art. 44 Abs. 1, Tabelle,
+"25–29" / "Mitarbeitende
+Prozent"
+Art. 44 Abs. 1, Tabelle,
+"25–29" / "Kanton Prozent"
+Art. 44 Abs. 1, Tabelle,
+"30–34"
+Art. 44 Abs. 1, Tabelle,
+"30–34" / "Gesamtbeitrag Prozent"
+Art. 44 Abs. 1, Tabelle,
+"30–34" / "Mitarbeitende
+Prozent"
+Art. 44 Abs. 1, Tabelle,
+"30–34" / "Kanton Prozent"
+Art. 44 Abs. 1, Tabelle,
+"35–39"
+Art. 44 Abs. 1, Tabelle,
+"35–39" / "Gesamtbeitrag Prozent"
+Art. 44 Abs. 1, Tabelle,
+"35–39" / "Mitarbeitende
+Prozent"
 
 Beschluss
 12.12.2006
@@ -1773,9 +2200,8 @@ Beschluss
 12.12.2006
 28.10.2008
 12.12.2006
-08.03.2011
-11.08.2009
-28.10.2008
+11.11.2014
+11.11.2014
 
 Inkrafttreten
 01.01.2007
@@ -1788,9 +2214,8 @@ Inkrafttreten
 01.01.2008
 01.01.2009
 01.01.2008
-01.01.2011
-01.09.2009
-01.01.2009
+01.01.2015
+01.01.2015
 
 Änderung
 Erstfassung
@@ -1803,9 +2228,352 @@ eingefügt
 geändert
 geändert
 geändert
-totalrevidiert
-eingefügt
-eingefügt
+geändert
+umbenannt
 
 AGS Fundstelle
+2014-027
+2014-027
+
+11.11.2014
+
+01.01.2015
+
+geändert
+
+2014-027
+
+11.11.2014
+
+01.01.2015
+
+umbenannt
+
+2014-027
+
+11.11.2014
+
+01.01.2015
+
+umbenannt
+
+2014-027
+
+11.11.2014
+
+01.01.2015
+
+umbenannt
+
+2014-027
+
+11.11.2014
+
+01.01.2015
+
+umbenannt
+
+2014-027
+
+11.11.2014
+
+01.01.2015
+
+geändert
+
+2014-027
+
+11.11.2014
+
+01.01.2015
+
+geändert
+
+2014-027
+
+11.11.2014
+
+01.01.2015
+
+geändert
+
+2014-027
+
+11.11.2014
+
+01.01.2015
+
+umbenannt
+
+2014-027
+
+11.11.2014
+
+01.01.2015
+
+geändert
+
+2014-027
+
+11.11.2014
+
+01.01.2015
+
+geändert
+
+2014-027
+
+11.11.2014
+
+01.01.2015
+
+geändert
+
+2014-027
+
+11.11.2014
+
+01.01.2015
+
+umbenannt
+
+2014-027
+
+11.11.2014
+
+01.01.2015
+
+geändert
+
+2014-027
+
+11.11.2014
+
+01.01.2015
+
+geändert
+
+2014-027
+
+11.11.2014
+
+01.01.2015
+
+geändert
+
+2014-027
+
+11.11.2014
+
+01.01.2015
+
+umbenannt
+
+2014-027
+
+11.11.2014
+
+01.01.2015
+
+geändert
+
+2014-027
+
+11.11.2014
+
+01.01.2015
+
+geändert
+
+2014-027
+
+27
+
+170.410
+Element
+Art. 44 Abs. 1, Tabelle,
+"35–39" / "Kanton Prozent"
+Art. 44 Abs. 1, Tabelle,
+"40–44"
+Art. 44 Abs. 1, Tabelle,
+"40–44" / "Gesamtbeitrag Prozent"
+Art. 44 Abs. 1, Tabelle,
+"40–44" / "Mitarbeitende
+Prozent"
+Art. 44 Abs. 1, Tabelle,
+"40–44" / "Kanton Prozent"
+Art. 44 Abs. 1, Tabelle,
+"45–49"
+Art. 44 Abs. 1, Tabelle,
+"45–49" / "Gesamtbeitrag Prozent"
+Art. 44 Abs. 1, Tabelle,
+"45–49" / "Mitarbeitende
+Prozent"
+Art. 44 Abs. 1, Tabelle,
+"45–49" / "Kanton Prozent"
+Art. 44 Abs. 1, Tabelle,
+"50–54"
+Art. 44 Abs. 1, Tabelle,
+"50–54" / "Gesamtbeitrag Prozent"
+Art. 44 Abs. 1, Tabelle,
+"50–54" / "Mitarbeitende
+Prozent"
+Art. 44 Abs. 1, Tabelle,
+"50–54" / "Kanton Prozent"
+Art. 44 Abs. 1, Tabelle,
+"ab 55"
+Art. 44a
+Art. 44b
+Art. 56 Abs. 2
+Art. 56 Abs. 2, j)
+Art. 56 Abs. 2, k)
+Art. 56 Abs. 4
+Art. 57a
+
+28
+
+Beschluss
+11.11.2014
+
+Inkrafttreten
+01.01.2015
+
+Änderung
+geändert
+
+AGS Fundstelle
+2014-027
+
+11.11.2014
+
+01.01.2015
+
+umbenannt
+
+2014-027
+
+11.11.2014
+
+01.01.2015
+
+geändert
+
+2014-027
+
+11.11.2014
+
+01.01.2015
+
+geändert
+
+2014-027
+
+11.11.2014
+
+01.01.2015
+
+geändert
+
+2014-027
+
+11.11.2014
+
+01.01.2015
+
+umbenannt
+
+2014-027
+
+11.11.2014
+
+01.01.2015
+
+geändert
+
+2014-027
+
+11.11.2014
+
+01.01.2015
+
+geändert
+
+2014-027
+
+11.11.2014
+
+01.01.2015
+
+geändert
+
+2014-027
+
+11.11.2014
+
+01.01.2015
+
+umbenannt
+
+2014-027
+
+11.11.2014
+
+01.01.2015
+
+geändert
+
+2014-027
+
+11.11.2014
+
+01.01.2015
+
+geändert
+
+2014-027
+
+11.11.2014
+
+01.01.2015
+
+geändert
+
+2014-027
+
+11.11.2014
+
+01.01.2015
+
+eingefügt
+
+2014-027
+
+08.03.2011
+11.08.2009
+11.11.2014
+11.11.2014
+11.11.2014
+11.11.2014
+28.10.2008
+
+01.01.2011
+01.09.2009
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2009
+
+totalrevidiert
+eingefügt
+geändert
+geändert
+eingefügt
+aufgehoben
+eingefügt
+
+2014-027
+2014-027
+2014-027
+2014-027
 -

@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.410"
 title: "Personalverordnung"
 lang: "it"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/49902/it"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/49908/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9422"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 170.410
 
 Ordinanza sul personale (OCPers)
-del 12 dicembre 2006 (stato 1 gennaio 2011)
+del 12 dicembre 2006 (stato 1 gennaio 2015)
 
 emanata dal Governo il 12 dicembre 2006
 visti l'art. 45 cpv. 1 della Costituzione cantonale1) e la legge sul rapporto di lavoro
@@ -728,82 +728,88 @@ parto per la fine del congedo maternità.
 Art. 44
 Cassa pensione, ripartizione dei contributi
 1
-I contributi alla Cassa pensioni vengono ripartiti tra i collaboratori e il Cantone
-come segue:
+I contributi alla Cassa pensioni vengono ripartiti come segue tra i collaboratori e
+l'Amministrazione cantonale, a seconda dell'età: *
 Età LPP
 (uomo/donna)
 
 Contributo totale
-per cento
+per cento *
 
-Collaboratore
-per cento
+Collaboratore per Cantone per cencento *
+to *
 
-Cantone per cento
+18–19 *
 
-18–24
-
-2,5
+2,50 *
 
 1,25
 
 1,25
 
-25–29
+20–24 *
 
-13,0
+9,50 *
 
-6,50
+4,75 *
 
-6,50
+4,75 *
 
-30–34
+25–29 *
 
-15,0
+13,00 *
 
-7,50
+6,50 *
 
-7,50
+6,50 *
 
-35–39
+30–34 *
 
-17,0
+15,00 *
 
-8,50
+7,50 *
 
-8,50
+7,50 *
 
-40–44
+35–39 *
 
-19,0
+17,00 *
 
-9,00
+8,50 *
 
-10,00
+8,50 *
 
-45–49
+40–44 *
 
-21,0
+19,00 *
 
-9,50
+9,00 *
 
-11,50
+10,00 *
 
-50–54
+45–49 *
 
-23,0
+22,00 *
 
-9,75
+10,00 *
 
-13,25
+12,00 *
 
-55–65
+50–54 *
 
-25,0
+24,00 *
 
-10,00
+10,25 *
 
-15,00
+13,75 *
+
+da 55 *
+
+26,00
+
+10,50
+
+15,50
 
 Art. 44a *
 Ampliamento del piano di risparmio
@@ -1392,12 +1398,11 @@ e)
 un giorno per il trasloco in caso di volume d'impiego del 50 per cento e più,
 mezza giornata in caso di volume d'impiego inferiore.
 2
-Per gli eventi elencati di seguito che si verificano inevitabilmente durante il lavoro
-vengono concessi i seguenti congedi pagati:
+I collaboratori ricevono un congedo pagato per gli eventi elencati di seguito se questi si verificano inevitabilmente durante l'orario di lavoro ordinario e se il congedo è
+in relazione diretta con l'evento: *
 a)
 due giorni al massimo in caso di decesso di suoceri, generi, nuore, nonni e abbiatici;
-b)
-un giorno al massimo in caso di decesso di affini, zii e nipoti. In caso di decesso di nonni, zii e nipoti del coniuge viene concesso il medesimo congedo;
+
 2)
 
 18
@@ -1405,8 +1410,10 @@ un giorno al massimo in caso di decesso di affini, zii e nipoti. In caso di dece
 CSC 170.400
 
 170.410
-c)
+b)
 
+un giorno al massimo in caso di decesso di affini, zii e nipoti. In caso di decesso di nonni, zii e nipoti del coniuge viene concesso il medesimo congedo;
+c)
 tre giorni al massimo per cambiamento di domicilio ordinato per motivi di servizio;
 d)
 due giorni al massimo per affari pubblici, fatti salvi l'articolo 57 LCPers1) e
@@ -1426,13 +1433,13 @@ h)
 per la durata del reclutamento e delle ispezioni militari;
 i)
 tre giorni al massimo per caso di malattia di propri figli o di persone bisogno se di cure, se l'aiuto non può essere prestato da un'altra persona;
-j)
-complessivamente una mezza giornata per la ricerca di un posto dopo la disdetta del rapporto di lavoro.
+j) * complessivamente una mezza giornata per la ricerca di un posto dopo la disdetta del rapporto di lavoro;
+k) * il tempo necessario all'allattamento o al tiraggio del latte per i propri figli nel
+primo anno di vita, al massimo tuttavia il tempo concesso dall'articolo 60 capoverso 2 dell'ordinanza federale 1 concernente la legge sul lavoro 2).
 3
 Le disposizioni dei capoversi 1 e 2 fanno per analogia stato anche per i collaboratori in unione domestica registrata e per i collaboratori in convivenza di fatto.
 4
-Di regola si può usufruire dei congedi ai sensi del capoverso 2 soltanto in relazione
-diretta con l'evento per il quale vengono concessi. Il servizio decide le eccezioni motivate dopo aver sentito l'UPO.
+…*
 5
 Se il collaboratore in caso di decesso deve preparare i funerali oppure affrontare un
 lungo viaggio, viene concesso un congedo massimo di tre giorni.
@@ -1449,10 +1456,11 @@ molestie sessuali, mobbing e discriminazione.
 Con la gestione della riabilitazione si mira al mantenimento della capacità lavorativa, nonché alla rapida e definitiva reintegrazione delle persone malate o infortunate.
 3
 Su incarico dell'autorità competente l'UPO può disporre misure volte alla salvaguardia della salute e visite da parte del medico di fiducia.
-
 1)
+2)
 
 CSC 170.400
+RS 822.111
 
 19
 
@@ -1460,7 +1468,7 @@ CSC 170.400
 Art. 57a *
 Assunzione delle spese per l'assistenza giudiziaria
 1
-Il Dipartimento decide sull'assunzione delle spese per un'assistenza giudiziaria secondo l'articolo 47 LCPers2).
+Il Dipartimento decide sull'assunzione delle spese per un'assistenza giudiziaria secondo l'articolo 47 LCPers1).
 
 4. Obblighi dei collaboratori
 Art. 58
@@ -1498,7 +1506,7 @@ Altre cariche pubbliche e attività accessorie
 La domanda di autorizzazione di cariche pubbliche e attività accessorie deve di
 principio essere inoltrata per via gerarchica al Dipartimento prima dell'assunzione
 della funzione. In caso di nomine, deve per quanto possibile essere richiesta in pre cedenza un'autorizzazione provvisoria.
-2)
+1)
 
 20
 
@@ -1699,6 +1707,8 @@ Decisione
 22.06.2010
 22.06.2010
 08.03.2011
+11.11.2014
+11.11.2014
 
 Entrata in vigore
 01.01.2007
@@ -1714,6 +1724,76 @@ Entrata in vigore
 01.07.2010
 01.07.2010
 01.01.2011
+01.01.2015
+01.01.2015
+
+11.11.2014
+
+01.01.2015
+
+11.11.2014
+
+01.01.2015
+
+11.11.2014
+
+01.01.2015
+
+11.11.2014
+
+01.01.2015
+
+11.11.2014
+
+01.01.2015
+
+11.11.2014
+
+01.01.2015
+
+11.11.2014
+
+01.01.2015
+
+11.11.2014
+
+01.01.2015
+
+11.11.2014
+
+01.01.2015
+
+11.11.2014
+
+01.01.2015
+
+11.11.2014
+
+01.01.2015
+
+11.11.2014
+
+01.01.2015
+
+11.11.2014
+
+01.01.2015
+
+11.11.2014
+
+01.01.2015
+
+11.11.2014
+
+01.01.2015
+
+11.11.2014
+
+01.01.2015
+
+11.11.2014
+
+01.01.2015
 
 Elemento
 atto normativo
@@ -1729,6 +1809,54 @@ Art. 44b
 Art. 12
 Art. 13 cpv. 6
 Art. 44a
+Art. 44 cpv. 1
+Art. 44 cpv. 1, tabella,
+"18–19"
+Art. 44 cpv. 1, tabella,
+"18–19" / "Contributo
+totale per cento"
+Art. 44 cpv. 1, tabella,
+"Contributo totale per
+cento"
+Art. 44 cpv. 1, tabella,
+"Collaboratore per cento"
+Art. 44 cpv. 1, tabella,
+"Cantone per cento"
+Art. 44 cpv. 1, tabella,
+"20–24"
+Art. 44 cpv. 1, tabella,
+"20–24" / "Contributo
+totale per cento"
+Art. 44 cpv. 1, tabella,
+"20–24" / "Collaboratore
+per cento"
+Art. 44 cpv. 1, tabella,
+"20–24" / "Cantone per
+cento"
+Art. 44 cpv. 1, tabella,
+"25–29"
+Art. 44 cpv. 1, tabella,
+"25–29" / "Contributo
+totale per cento"
+Art. 44 cpv. 1, tabella,
+"25–29" / "Collaboratore
+per cento"
+Art. 44 cpv. 1, tabella,
+"25–29" / "Cantone per
+cento"
+Art. 44 cpv. 1, tabella,
+"30–34"
+Art. 44 cpv. 1, tabella,
+"30–34" / "Contributo
+totale per cento"
+Art. 44 cpv. 1, tabella,
+"30–34" / "Collaboratore
+per cento"
+Art. 44 cpv. 1, tabella,
+"30–34" / "Cantone per
+cento"
+Art. 44 cpv. 1, tabella,
+"35–39"
 
 Cambiamento
 prima versione
@@ -1744,11 +1872,287 @@ introduzione
 modifica titolo
 introduzione
 revisione totale
+modifica
+rinominato
 
 Rimando AGS
--
+2014-027
+2014-027
+
+modifica
+
+2014-027
+
+rinominato
+
+2014-027
+
+rinominato
+
+2014-027
+
+rinominato
+
+2014-027
+
+rinominato
+
+2014-027
+
+modifica
+
+2014-027
+
+modifica
+
+2014-027
+
+modifica
+
+2014-027
+
+rinominato
+
+2014-027
+
+modifica
+
+2014-027
+
+modifica
+
+2014-027
+
+modifica
+
+2014-027
+
+rinominato
+
+2014-027
+
+modifica
+
+2014-027
+
+modifica
+
+2014-027
+
+modifica
+
+2014-027
+
+rinominato
+
+2014-027
 
 25
+
+170.410
+Decisione
+11.11.2014
+
+Entrata in vigore
+01.01.2015
+
+11.11.2014
+
+01.01.2015
+
+11.11.2014
+
+01.01.2015
+
+11.11.2014
+
+01.01.2015
+
+11.11.2014
+
+01.01.2015
+
+11.11.2014
+
+01.01.2015
+
+11.11.2014
+
+01.01.2015
+
+11.11.2014
+
+01.01.2015
+
+11.11.2014
+
+01.01.2015
+
+11.11.2014
+
+01.01.2015
+
+11.11.2014
+
+01.01.2015
+
+11.11.2014
+
+01.01.2015
+
+11.11.2014
+
+01.01.2015
+
+11.11.2014
+
+01.01.2015
+
+11.11.2014
+
+01.01.2015
+
+11.11.2014
+
+01.01.2015
+
+11.11.2014
+11.11.2014
+11.11.2014
+11.11.2014
+
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+
+26
+
+Elemento
+Art. 44 cpv. 1, tabella,
+"35–39" / "Contributo
+totale per cento"
+Art. 44 cpv. 1, tabella,
+"35–39" / "Collaboratore
+per cento"
+Art. 44 cpv. 1, tabella,
+"35–39" / "Cantone per
+cento"
+Art. 44 cpv. 1, tabella,
+"40–44"
+Art. 44 cpv. 1, tabella,
+"40–44" / "Contributo
+totale per cento"
+Art. 44 cpv. 1, tabella,
+"40–44" / "Collaboratore
+per cento"
+Art. 44 cpv. 1, tabella,
+"40–44" / "Cantone per
+cento"
+Art. 44 cpv. 1, tabella,
+"45–49"
+Art. 44 cpv. 1, tabella,
+"45–49" / "Contributo
+totale per cento"
+Art. 44 cpv. 1, tabella,
+"45–49" / "Collaboratore
+per cento"
+Art. 44 cpv. 1, tabella,
+"45–49" / "Cantone per
+cento"
+Art. 44 cpv. 1, tabella,
+"50–54"
+Art. 44 cpv. 1, tabella,
+"50–54" / "Contributo
+totale per cento"
+Art. 44 cpv. 1, tabella,
+"50–54" / "Collaboratore
+per cento"
+Art. 44 cpv. 1, tabella,
+"50–54" / "Cantone per
+cento"
+Art. 44 cpv. 1, tabella,
+"da 55"
+Art. 56 cpv. 2
+Art. 56 cpv. 2, j)
+Art. 56 cpv. 2, k)
+Art. 56 cpv. 4
+
+Cambiamento
+modifica
+
+Rimando AGS
+2014-027
+
+modifica
+
+2014-027
+
+modifica
+
+2014-027
+
+rinominato
+
+2014-027
+
+modifica
+
+2014-027
+
+modifica
+
+2014-027
+
+modifica
+
+2014-027
+
+rinominato
+
+2014-027
+
+modifica
+
+2014-027
+
+modifica
+
+2014-027
+
+modifica
+
+2014-027
+
+rinominato
+
+2014-027
+
+modifica
+
+2014-027
+
+modifica
+
+2014-027
+
+modifica
+
+2014-027
+
+introduzione
+
+2014-027
+
+modifica
+modifica
+introduzione
+abrogazione
+
+2014-027
+2014-027
+2014-027
+2014-027
 
 170.410
 
@@ -1764,11 +2168,57 @@ Art. 13 cpv. 6
 Art. 16 cpv. 2
 Art. 18 cpv. 2
 Art. 42 cpv. 1
-Art. 44a
-Art. 44b
-Art. 57a
-
-26
+Art. 44 cpv. 1
+Art. 44 cpv. 1, tabella,
+"18–19"
+Art. 44 cpv. 1, tabella,
+"18–19" / "Contributo
+totale per cento"
+Art. 44 cpv. 1, tabella,
+"Contributo totale per
+cento"
+Art. 44 cpv. 1, tabella,
+"Collaboratore per cento"
+Art. 44 cpv. 1, tabella,
+"Cantone per cento"
+Art. 44 cpv. 1, tabella,
+"20–24"
+Art. 44 cpv. 1, tabella,
+"20–24" / "Contributo
+totale per cento"
+Art. 44 cpv. 1, tabella,
+"20–24" / "Collaboratore
+per cento"
+Art. 44 cpv. 1, tabella,
+"20–24" / "Cantone per
+cento"
+Art. 44 cpv. 1, tabella,
+"25–29"
+Art. 44 cpv. 1, tabella,
+"25–29" / "Contributo
+totale per cento"
+Art. 44 cpv. 1, tabella,
+"25–29" / "Collaboratore
+per cento"
+Art. 44 cpv. 1, tabella,
+"25–29" / "Cantone per
+cento"
+Art. 44 cpv. 1, tabella,
+"30–34"
+Art. 44 cpv. 1, tabella,
+"30–34" / "Contributo
+totale per cento"
+Art. 44 cpv. 1, tabella,
+"30–34" / "Collaboratore
+per cento"
+Art. 44 cpv. 1, tabella,
+"30–34" / "Cantone per
+cento"
+Art. 44 cpv. 1, tabella,
+"35–39"
+Art. 44 cpv. 1, tabella,
+"35–39" / "Contributo
+totale per cento"
 
 Decisione
 12.12.2006
@@ -1781,9 +2231,8 @@ Decisione
 12.12.2006
 28.10.2008
 12.12.2006
-08.03.2011
-11.08.2009
-28.10.2008
+11.11.2014
+11.11.2014
 
 Entrata in vigore
 01.01.2007
@@ -1796,9 +2245,8 @@ Entrata in vigore
 01.01.2008
 01.01.2009
 01.01.2008
-01.01.2011
-01.09.2009
-01.01.2009
+01.01.2015
+01.01.2015
 
 Cambiamento
 prima versione
@@ -1811,9 +2259,362 @@ introduzione
 modifica
 modifica
 modifica
-revisione totale
-introduzione
-introduzione
+modifica
+rinominato
 
 Rimando AGS
+2014-027
+2014-027
+
+11.11.2014
+
+01.01.2015
+
+modifica
+
+2014-027
+
+11.11.2014
+
+01.01.2015
+
+rinominato
+
+2014-027
+
+11.11.2014
+
+01.01.2015
+
+rinominato
+
+2014-027
+
+11.11.2014
+
+01.01.2015
+
+rinominato
+
+2014-027
+
+11.11.2014
+
+01.01.2015
+
+rinominato
+
+2014-027
+
+11.11.2014
+
+01.01.2015
+
+modifica
+
+2014-027
+
+11.11.2014
+
+01.01.2015
+
+modifica
+
+2014-027
+
+11.11.2014
+
+01.01.2015
+
+modifica
+
+2014-027
+
+11.11.2014
+
+01.01.2015
+
+rinominato
+
+2014-027
+
+11.11.2014
+
+01.01.2015
+
+modifica
+
+2014-027
+
+11.11.2014
+
+01.01.2015
+
+modifica
+
+2014-027
+
+11.11.2014
+
+01.01.2015
+
+modifica
+
+2014-027
+
+11.11.2014
+
+01.01.2015
+
+rinominato
+
+2014-027
+
+11.11.2014
+
+01.01.2015
+
+modifica
+
+2014-027
+
+11.11.2014
+
+01.01.2015
+
+modifica
+
+2014-027
+
+11.11.2014
+
+01.01.2015
+
+modifica
+
+2014-027
+
+11.11.2014
+
+01.01.2015
+
+rinominato
+
+2014-027
+
+11.11.2014
+
+01.01.2015
+
+modifica
+
+2014-027
+
+27
+
+170.410
+Elemento
+Art. 44 cpv. 1, tabella,
+"35–39" / "Collaboratore
+per cento"
+Art. 44 cpv. 1, tabella,
+"35–39" / "Cantone per
+cento"
+Art. 44 cpv. 1, tabella,
+"40–44"
+Art. 44 cpv. 1, tabella,
+"40–44" / "Contributo
+totale per cento"
+Art. 44 cpv. 1, tabella,
+"40–44" / "Collaboratore
+per cento"
+Art. 44 cpv. 1, tabella,
+"40–44" / "Cantone per
+cento"
+Art. 44 cpv. 1, tabella,
+"45–49"
+Art. 44 cpv. 1, tabella,
+"45–49" / "Contributo
+totale per cento"
+Art. 44 cpv. 1, tabella,
+"45–49" / "Collaboratore
+per cento"
+Art. 44 cpv. 1, tabella,
+"45–49" / "Cantone per
+cento"
+Art. 44 cpv. 1, tabella,
+"50–54"
+Art. 44 cpv. 1, tabella,
+"50–54" / "Contributo
+totale per cento"
+Art. 44 cpv. 1, tabella,
+"50–54" / "Collaboratore
+per cento"
+Art. 44 cpv. 1, tabella,
+"50–54" / "Cantone per
+cento"
+Art. 44 cpv. 1, tabella,
+"da 55"
+Art. 44a
+Art. 44b
+Art. 56 cpv. 2
+Art. 56 cpv. 2, j)
+Art. 56 cpv. 2, k)
+Art. 56 cpv. 4
+Art. 57a
+
+28
+
+Decisione
+11.11.2014
+
+Entrata in vigore
+01.01.2015
+
+Cambiamento
+modifica
+
+Rimando AGS
+2014-027
+
+11.11.2014
+
+01.01.2015
+
+modifica
+
+2014-027
+
+11.11.2014
+
+01.01.2015
+
+rinominato
+
+2014-027
+
+11.11.2014
+
+01.01.2015
+
+modifica
+
+2014-027
+
+11.11.2014
+
+01.01.2015
+
+modifica
+
+2014-027
+
+11.11.2014
+
+01.01.2015
+
+modifica
+
+2014-027
+
+11.11.2014
+
+01.01.2015
+
+rinominato
+
+2014-027
+
+11.11.2014
+
+01.01.2015
+
+modifica
+
+2014-027
+
+11.11.2014
+
+01.01.2015
+
+modifica
+
+2014-027
+
+11.11.2014
+
+01.01.2015
+
+modifica
+
+2014-027
+
+11.11.2014
+
+01.01.2015
+
+rinominato
+
+2014-027
+
+11.11.2014
+
+01.01.2015
+
+modifica
+
+2014-027
+
+11.11.2014
+
+01.01.2015
+
+modifica
+
+2014-027
+
+11.11.2014
+
+01.01.2015
+
+modifica
+
+2014-027
+
+11.11.2014
+
+01.01.2015
+
+introduzione
+
+2014-027
+
+08.03.2011
+11.08.2009
+11.11.2014
+11.11.2014
+11.11.2014
+11.11.2014
+28.10.2008
+
+01.01.2011
+01.09.2009
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2009
+
+revisione totale
+introduzione
+modifica
+modifica
+introduzione
+abrogazione
+introduzione
+
+2014-027
+2014-027
+2014-027
+2014-027
 -
