@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 2 05.01"
 title: "Règlement d’application de la loi sur la navigation dans les eaux genevoises"
 lang: "fr"
-version: "2014-07-02"
-source: "https://www.lexfind.ch/tolv/170412/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/170413/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30939"
 format: "pdf"
 ---
@@ -145,7 +145,7 @@ Art. 18(2) Hivernage
 3 Les places d'hivernage sont soumises à la redevance prévue à l'article 19, lettre e.
 4 Le service a le droit de déplacer les bateaux pendant la période d'hivernage, pour des motifs d'organisation des quais ou de sécurité notamment.
 Art. 19(6) Redevances
-1 Pour l'adaptation en 2013, le niveau de l'indice s'élève à 103,8 points. (10)
+1 Pour l'adaptation en 2015, le niveau de l'indice s'élève à 103,8 points. (13)
 2 Les montants indexés (TVA non comprise) s'élèvent à :
 a) place d'amarrage sur le lac, par m 2 (longueur x largeur du bateau, selon le permis de navigation) et par an
 
@@ -329,6 +329,10 @@ Entrée en vigueur
 01.01.2014
 02.07.2014
 
+25.02.2015
+
+01.01.2015
+
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (3/2, 11/2, 12/1b, 12/1e, 12/1f, 12/2, 13/2, 13/4, 14/2, 17/1, 20/2, 25/2, 29)
 2. n. : (d. : 11/2-3 >> 11/3-4) 11/2,
@@ -346,3 +350,4 @@ n.t. : 11/4, 12/1a, 12/1b, 12/1g, 12/1h, 16 (note), 16/2, 18, 19/a
 11. n.t. : 19/2c, 19/2d
 12. n.t. : 2 (note), 2 phr. 1, 3 (note), 3/1, 31, 32/1, 34/1;
 a. : 2/b, 2/c (d. : 2/d-e >> 2/b-c)
+13. n.t. : 19/1
