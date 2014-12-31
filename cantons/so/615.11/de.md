@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "615.11"
 title: "Gebührentarif"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/77051/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/77056/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15444"
 format: "pdf"
 ---
 
 615.11
 Gebührentarif
-KRB vom 24. Oktober 1979 (Stand 1. Januar 2014)
+KRB vom 24. Oktober 1979 (Stand 1. Januar 2015)
 
 Der Kantonsrat von Solothurn
 gestützt auf § 371 des Gesetzes über die Einführung des Schweizerischen
@@ -1165,10 +1165,15 @@ Bewilligung einer Namensänderung
 500-1'000
 100-600
 
-§ 43quinquies.7) Erteilen des Kantonsbürgerrechtes
+§ 43quinquies.7) Erteilen des Kantonsbürgerrechts und Entlassung
+aus dem Kantonsbürgerrecht
+1
 Erteilen des Kantonsbürgerrechts, pro Gesuch
+2
+Entlassung aus dem Kantonsbürgerrecht, pro Gesuch
 
-200-3'000
+200-3‘000
+100-1‘000
 
 1
 
@@ -1210,7 +1215,7 @@ ________________
 § 43ter eingefügt am 23. Juni 2004.
 Titel 6bis. eingefügt am 25. Januar 2012.
 § 43quater angefügt am 12. Juli 2005.
-§ 43quinquies Fassung vom 24. September 2006 Bürgerrechtsgesetz.
+§ 43quinquies Fassung vom 4. November 2014.
 § 43sexies eingefügt am 22. September 2013.
 
 1‘000-10‘000
@@ -1411,20 +1416,20 @@ c) Kontrollen, Zertifikate, usw. 6)
 
 § 52bis.7)
 Hundehaltung nach dem Gesetz über das Halten von Hunden8)
-a) Haltebewilligung für Hunde bestimmter Rassen (§ 4)
+a) Haltebewilligung für Hunde bestimmter Rassen (§ 4)9)
 b) Anordnung von Massnahmen (§ 5)
-c) Abgabe von Kontroll- oder Ersatzzeichen (§ 11)
+c) Abgabe von Kontroll- oder Ersatzzeichen (§ 11)10)
 d) Mahngebühr pro Mahnung
 
+200-3‘000
 100-1'500
-100-1'500
-20
+40
 50
 
-§ 52ter.9) Tierarzneimittel
+§ 52ter.11) Tierarzneimittel
 a) Detailhandelsbewilligung
 b) Kontrollen in Praxen und Betrieben (mit Berichterstattung) nach Artikel 30 Absatz 1 Buchstaben a und b der
-Verordnung über die Tierarzneimittel (Tierarzneimittelverordnung, TAMV) vom 18. August 200410)
+Verordnung über die Tierarzneimittel (Tierarzneimittelverordnung, TAMV) vom 18. August 200412)
 c) Übrige Verwaltungsmassnahmen
 
 200
@@ -1460,8 +1465,12 @@ SR 817.0.
 § 52 Buchstabe c Fassung vom 22. September 2013.
 § 52bis eingefügt am 7. November 2006.
 BGS 614.71.
-§ 52ter eingefügt am 22. September 2013.
+§ 52bis Buchstabe a Fassung vom 4. November 2014.
 10
+) § 52bis Buchstabe c Fassung vom 4. November 2014.
+11
+) § 52ter eingefügt am 22. September 2013.
+12
 ) SR 812.212.27.
 2
 3
@@ -2775,53 +2784,44 @@ Franken
 
 § 108.
 Genehmigung von Vereinbarungen nach dem Volksschulgesetz vom 14. September 19691)
+§ 109.2)
+Genehmigung des Organisationsstatus von Zweckverbänden
+nach dem Volksschulgesetz vom 14. September 19693)
+§ 110.4)
+Betriebsbewilligungen von Privatschulen
+a) mit gewinnstrebendem Charakter
+b) ohne gewinnstrebenden Charakter
+§ 110bis.5)
+Wiedererteilung der Unterrichtsberechtigung
 
 50-800
 
-§ 109.
-Genehmigung des Organisationsstatuts von Zweckverbänden
-nach dem Volksschulgesetz vom 14. September 19692)
+800-1‘000
 
-100-1'000
-
-§ 110.
-Bewilligung zur Eröffnung von Privatschulen
-a) mit gewinnstrebendem Charakter
-b) ohne gewinnstrebenden Charakter
-
-300-1'000
-100-500
-
-§ 110bis.3)
-Wiedererteilung der Unterrichtsberechtigung
+1‘000-3‘000
+300-1‘000
 
 200-1'000
 
-14. …4)
-§§ 111-119. …5)
-§§ 120–134. ...6)
-15. Amtschreibereien7)
+14. …6)
+§§ 111-119. …7)
+§§ 120–134. ...8)
+15. Amtschreibereien9)
 Franken
-§ 135.8)
+§ 135.10)
 Errichtung oder Änderung einer Stiftungsurkunde
 
 300-3'000
 
 b) Familienrecht
-§ 136.9)
+§ 136.11)
 1
 Güterausscheidung in einer besonderen Urkunde
 2
 Errichtung oder Änderung eines Ehevertrages
-3
-Aufhebung eines Ehevertrages
-4
-Errichtung anderer Urkunden nach Familienrecht
 
 300-3'000
 300-3'000
-100-400
-300-3‘000
 
 ________________
 
@@ -2842,23 +2842,36 @@ ________________
 )
 9
 )
-2
-3
-
-36
 
 BGS 413.111.
-§ 107 Absatz 2 eingefügt am 24. Oktober 1990; GS 91, 788.
+§ 109 Fassung vom 3. September 2014.
+BGS 413.111.
+§ 110 Fassung vom 3. September 2014.
 § 110bis eingefügt am 27. Juni 2006.
 Titel 14. aufgehoben am 25. Januar 2012.
 §§ 111-119 aufgehoben am 25. Januar 2012.
 §§ 120-134 aufgehoben am 26. April 1989; GS 91, 329.
 Abschnitt III. mit §§ 135-154 Fassung vom 22. Januar 1986; GS 90, 334.
-§ 135 Fassung vom 10. November 2010.
-§ 136 Fassung vom 10. November 2010.
+10
+) § 135 Fassung vom 10. November 2010.
+11
+) § 136 Fassung vom 10. November 2010.
+2
+3
+
+36
 
 615.11
+3
+
+Aufhebung eines Ehevertrages
+4
+Errichtung anderer Urkunden nach Familienrecht
+
 Franken
+100-400
+300-3‘000
+
 c) Erbrecht
 § 137.
 1
@@ -2912,12 +2925,9 @@ d) Sachenrecht
 Kauf-, Tausch- und Schenkungsvertrag
 2
 Aufhebung von Mit- und Gesamteigentum, sofern keine
-Gebühr nach § 139 geschuldet ist.8)
-3
-Übertragung eines selbständigen und dauernden Rechtes
+Gebühr nach § 139 geschuldet ist.1)
 
 100-10'000
-200-10'000
 200-10'000
 
 ________________
@@ -2937,8 +2947,7 @@ ________________
 )
 )
 )
-8
-)
+
 6
 7
 
@@ -2950,31 +2959,32 @@ ________________
 § 138 Absatz 2 Fassung vom 10. November 2010.
 § 140 Fassung vom 10. November 2010.
 § 141 Festlegung der Maximalgebühr am 4. Dezember 1991; GS 92, 267.
-§ 141 Absatz 2 Fassung vom 4. Dezember 1991.
 
 37
 
 615.11
+3
+
+Übertragung eines selbständigen und dauernden Rechtes
 4
-
-Begründung von Stockwerkeigentum1)
-
+Begründung von Stockwerkeigentum2)
 § 142.
 1
-Ausübung eines Vorkaufsrechtes2)
+Ausübung eines Vorkaufsrechtes3)
 2
-Ausübung eines Kaufs- oder Rückkaufsrechtes3)
+Ausübung eines Kaufs- oder Rückkaufsrechtes4)
 3
-Begründung eines selbständigen und dauernden Rechtes4)
+Begründung eines selbständigen und dauernden Rechtes5)
 4
 Begründung einer andern Dienstbarkeit, einer Grundlast
-oder eines vormerkbaren Rechtes5)
-§ 143.6)
+oder eines vormerkbaren Rechtes6)
+§ 143.7)
 Kontrolle, Prüfung oder Errichtung eines Eintragungsausweises für Grundbuchanmeldungen
-§ 143bis.7)
+§ 143bis.8)
 Arbeiten im Zusammenhang mit Baulandumlegungen
 
 Franken
+200-10'000
 1'000-15'000
 
 100-1‘000
@@ -2986,22 +2996,20 @@ Franken
 
 1'000-35'000
 
-§ 144.8)
+§ 144.9)
 Parzellierung und Vereinigung
 
 100-10'000
 
 § 145.
-Vorvertrag9)
+Vorvertrag10)
 
 100-10'000
 
-§ 146.10)
+§ 146.11)
 In separater Urkunde begründete Errichtung oder Abänderung eines Grundpfandrechtes
 
 20-10‘000
-
-________________
 
 1
 
@@ -3021,6 +3029,7 @@ ________________
 9
 )
 
+§ 141 Absatz 2 Fassung vom 4. Dezember 1991.
 § 141 Absatz 4 Fassung vom 10. November 2010.
 § 142 Absatz 1 Fassung vom 10. November 2010.
 § 142 Absatz 2 Fassung vom 26. April 1989; GS 91, 329.
@@ -3029,8 +3038,9 @@ Festlegung der Maximalgebühr am 4. Dezember 1991.
 § 143 Fassung vom 10. November 2010.
 § 143bis eingefügt am 30. Juni 1998.
 § 144 Fassung vom 10. November 2010.
-Festlegung der Maximalgebühr am 4. Dezember 1991.
 10
+) Festlegung der Maximalgebühr am 4. Dezember 1991.
+11
 ) § 146 Fassung vom 10. November 2010.
 2
 3
@@ -3880,6 +3890,8 @@ GS 87, 36.
 - 29. August 2012 am 1. Januar 2013;
 - 12. Dezember 2012 am 1. August 2013; § 31 am 1. November 2013;
 - 22. September 2013 am 1. November 2013;
-- 27. August 2013 am 1. Januar 2014.
+- 27. August 2013 am 1. Januar 2014;
+- 3. September 2014 am 1. Januar 2015;
+- 4. November 2014 am 1. Januar 2015.
 
 52
