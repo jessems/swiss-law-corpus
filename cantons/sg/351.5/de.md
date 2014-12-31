@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "351.5"
 title: "Ergänzungsleistungsgesetz"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/351.5/versions/1593/show_as_json"
+version: "2015-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/351.5/versions/1766/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14601"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ergänzungsleistungsgesetz
 
 (ELG)
 
-vom 22.09.1991 (Stand 01.01.2014)
+vom 22.09.1991 (Stand 01.01.2015)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -39,10 +39,10 @@ als Gesetz:[^3]
 
 <sup>1</sup> An persönliche Auslagen werden als Jahrespauschale angerechnet:
 
-- a) bei Aufenthalt in einem Altersheim oder einem Invalidenwohnheim ein Drittel des für Alleinstehende geltenden Betrages für den allgemeinen Lebensbedarf nach Art. 10 Abs. 1 Bst. a Ziff. 1 des Bundesgesetzes über die Ergänzungsleistungen;[^5]
-- b) bei Aufenthalt in einem Pflegeheim oder einem Spital ein Viertel des für Alleinstehende geltenden Betrages für den allgemeinen Lebensbedarf nach Art. 10 Abs. 1 Bst. a Ziff. 1 des Bundesgesetzes über die Ergänzungsleistungen.[^6]
+- a)\* bei Aufenthalt in einem Betagtenheim oder einem Wohnheim für Menschen mit Behinderung ein Drittel des für Alleinstehende geltenden Betrages für den allgemeinen Lebensbedarf nach Art. 10 Abs. 1 Bst. a Ziff. 1 des Bundesgesetzes über die Ergänzungsleistungen vom 6. Oktober 2006[^5];
+- b)\* bei Aufenthalt in einem Pflegeheim oder einem Spital ein Viertel des für Alleinstehende geltenden Betrages für den allgemeinen Lebensbedarf nach Art. 10 Abs. 1 Bst. a Ziff. 1 des Bundesgesetzes über die Ergänzungsleistungen vom 6. Oktober 2006[^6].
 
-<sup>2</sup> Dem Altersrentner in Heim oder Spital wird der anrechenbare Vermögensverzehr auf einen Fünftel erhöht.
+<sup>2</sup> Dem Bezüger in Heim oder Spital wird der anrechenbare Vermögensverzehr auf einen Fünftel erhöht.\*
 
 ###### Art. 4\* c) Verordnung
 
@@ -194,6 +194,9 @@ nGS 34–30
 | Erlass | Grunderlass | 34–30 | 22.09.1991 | 01.01.1992 |
 | Art. 2 | aufgehoben | 43–40 | 23.09.2007 | *keine Angabe* |
 | Art. 3 | geändert | 43–40 | 23.09.2007 | *keine Angabe* |
+| Art. 3, Abs. 1, a) | geändert | 2014-069 | 05.08.2014 | 01.01.2015 |
+| Art. 3, Abs. 1, b) | geändert | 2014-069 | 05.08.2014 | 01.01.2015 |
+| Art. 3, Abs. 2 | geändert | 2014-069 | 05.08.2014 | 01.01.2015 |
 | Art. 4 | geändert | 39–114 | 26.09.2004 | *keine Angabe* |
 | Art. 4<sup>bis</sup> | geändert | 43–40 | 23.09.2007 | *keine Angabe* |
 | Art. 5 | geändert | 39–114 | 26.09.2004 | *keine Angabe* |
@@ -246,13 +249,16 @@ nGS 34–30
 | 23.09.2007 | *keine Angabe* | Art. 8 | aufgehoben | 43–40 |
 | 27.09.2009 | *keine Angabe* | Art. 16 | geändert | 44–108 |
 | 28.01.2014 | 01.01.2014 | Art. 15a | eingefügt | 2014-028 |
+| 05.08.2014 | 01.01.2015 | Art. 3, Abs. 1, a) | geändert | 2014-069 |
+| 05.08.2014 | 01.01.2015 | Art. 3, Abs. 1, b) | geändert | 2014-069 |
+| 05.08.2014 | 01.01.2015 | Art. 3, Abs. 2 | geändert | 2014-069 |
 
 [^1]: ABl 1991, 305.
 [^2]: Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung, SR 831.3.
 [^3]: Abgekürzt ELG. nGS 34–30. Vom Grossen Rat erlassen am 8. Mai 1991; in der Volksabstimmung angenommen worden und rechtsgültig geworden am 22. September 1991; vom Bundesrat genehmigt am 29. November 1991; in Vollzug ab 1. Januar 1992.
 [^4]: Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung, SR 831.3.
-[^5]: Referendumsvorlage siehe BBl 2006, 8389.
-[^6]: Referendumsvorlage siehe BBl 2006, 8389.
+[^5]: SR 831.30.
+[^6]: SR 831.30.
 [^7]: Referendumsvorlage siehe BBl 2006, 8389.
 [^8]: Referendumsvorlage siehe BBl 2006, 8389.
 [^9]: Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung, SR 831.30. Verordnung über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung, SR 831.301.
