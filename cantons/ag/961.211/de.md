@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "961.211"
 title: "Verordnung zum Einführungsgesetz zum Arbeitsrecht"
 lang: "de"
-version: "2012-09-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/961.211/versions/1532/show_as_json"
+version: "2015-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/961.211/versions/2049/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1578"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Einführungsgesetz zum Arbeitsrecht
 
 (V EG ArR)
 
-Vom 23.05.2012 (Stand 01.09.2012)
+Vom 23.05.2012 (Stand 01.01.2015)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -72,13 +72,15 @@ beschliesst:
 
 <sup>1</sup> Für die Bearbeitung von Gesuchen um Erteilung von Arbeitszeitbewilligungen werden folgende Gebühren erhoben:
 
-- a) bis 50 Arbeitsstunden
-- b) von 51 bis 100 Arbeitsstunden
-- c) von 101 bis 500 Arbeitsstunden
-- d) von 501 bis 1000 Arbeitsstunden
-- e) von 1001 bis 1500 Arbeitsstunden
-- f) von 1501 bis 2000 Arbeitsstunden
-- g) Für je weitere 500 Arbeitsstunden erhöht sich die Gebühr um Fr. 30.–, höchstens aber bis Fr. 300.–.
+- a) \* bis 50 Arbeitsstunden
+- b) \* von 51 bis 100 Arbeitsstunden
+- c) \* von 101 bis 500 Arbeitsstunden
+- d) \* …
+- e) \* …
+- f) \* …
+- g) \* für je weitere 500 Arbeitsstunden erhöht sich die Gebühr um Fr. 50.–, höchstens aber bis Fr. 500.–.
+
+<sup>1<sup>bis</sup></sup> Bei Projekten mit mehreren einbezogenen Betrieben kann die Auftraggeberin beziehungsweise der Auftraggeber eine kombinierte Arbeitszeitbewilligung für alle diese Betriebe beantragen. Die Gebühr gemäss Absatz 1 wird entsprechend dem Mehraufwand auf maximal Fr. 1'000.– erhöht. \*
 
 <sup>2</sup> Für die Bearbeitung von Gesuchen, die nicht früher als eine Woche vor Inanspruchnahme der Bewilligung eingereicht werden, wird zusätzlich zur Gebühr gemäss Absatz 1 eine Pauschale von Fr. 100.– erhoben.
 
@@ -157,12 +159,28 @@ Grünenfelder
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 23.05.2012 | 01.09.2012 | Erlass | Erstfassung | 2012/5-04 |
+| 05.11.2014 | 01.01.2015 | § 7 Abs. 1, lit. a) | geändert | 2014/6-18 |
+| 05.11.2014 | 01.01.2015 | § 7 Abs. 1, lit. b) | geändert | 2014/6-18 |
+| 05.11.2014 | 01.01.2015 | § 7 Abs. 1, lit. c) | geändert | 2014/6-18 |
+| 05.11.2014 | 01.01.2015 | § 7 Abs. 1, lit. d) | aufgehoben | 2014/6-18 |
+| 05.11.2014 | 01.01.2015 | § 7 Abs. 1, lit. e) | aufgehoben | 2014/6-18 |
+| 05.11.2014 | 01.01.2015 | § 7 Abs. 1, lit. f) | aufgehoben | 2014/6-18 |
+| 05.11.2014 | 01.01.2015 | § 7 Abs. 1, lit. g) | geändert | 2014/6-18 |
+| 05.11.2014 | 01.01.2015 | § 7 Abs. 1<sup>bis</sup> | eingefügt | 2014/6-18 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 23.05.2012 | 01.09.2012 | Erstfassung | 2012/5-04 |
+| § 7 Abs. 1, lit. a) | 05.11.2014 | 01.01.2015 | geändert | 2014/6-18 |
+| § 7 Abs. 1, lit. b) | 05.11.2014 | 01.01.2015 | geändert | 2014/6-18 |
+| § 7 Abs. 1, lit. c) | 05.11.2014 | 01.01.2015 | geändert | 2014/6-18 |
+| § 7 Abs. 1, lit. d) | 05.11.2014 | 01.01.2015 | aufgehoben | 2014/6-18 |
+| § 7 Abs. 1, lit. e) | 05.11.2014 | 01.01.2015 | aufgehoben | 2014/6-18 |
+| § 7 Abs. 1, lit. f) | 05.11.2014 | 01.01.2015 | aufgehoben | 2014/6-18 |
+| § 7 Abs. 1, lit. g) | 05.11.2014 | 01.01.2015 | geändert | 2014/6-18 |
+| § 7 Abs. 1<sup>bis</sup> | 05.11.2014 | 01.01.2015 | eingefügt | 2014/6-18 |
 
 [^1]: SAR 961.200
 [^2]: SAR 661.110
