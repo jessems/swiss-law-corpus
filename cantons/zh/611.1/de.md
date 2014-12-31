@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "611.1"
 title: "Rechnungslegungsverordnung"
 lang: "de"
-version: "2012-01-01"
-source: "https://zh.odat.ch/cc/611.1-077.html"
+version: "2015-01-01"
+source: "https://zh.odat.ch/cc/611.1-087.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23543"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -54,7 +54,8 @@ Diese Verordnung regelt die Rechnungslegung gemäss §§ 44– 57 CRG sowie die 
 
 - a. die Einschränkung des Kreises von Behörden und Organisationen, die in der konsolidierten Rechnung zu erfassen sind (§ 54 Abs. 1 CRG),
 - b. die Verbuchung von Einlagen und Entnahmen bei Fonds zur Vorfinanzierung von Investitionen,
-- c. [^4] die Bilanzierung der Vorsorgeverpflichtungen gemäss Swiss GAAP FER 16 sowie der Verzicht auf den gemäss IPSAS 25 geforderten Ausweis von anderen langfristig fälligen Leistungen an Arbeitnehmerinnen und Arbeitnehmer mit anwartschaftlichem Charakter.
+- c. [^4] die Bilanzierung der Vorsorgeverpflichtungen gemäss Swiss GAAP FER 16 sowie der Verzicht auf den gemäss IPSAS 25 geforderten Ausweis von anderen langfristig fälligen Leistungen an Arbeitnehmerinnen und Arbeitnehmer mit anwartschaftlichem Charakter,
+- d. [^5] die Bewertung von Beteiligungen des Verwaltungsvermögens zum Anschaffungswert oder, wenn tiefer liegend, zum Verkehrswert (§ 56 Abs. 2 CRG).
 
 <sup>2</sup> Der Anhang weist alle Abweichungen von IPSAS aus.
 
@@ -121,7 +122,7 @@ Kulturgüter sowie Bio- und Geotope gelten als Verwaltungsvermögen.
 
 <sup>2</sup> Rückstellungen für personalrechtliche Ansprüche werden ungeachtet ihrer Höhe gebildet.
 
-###### § 14[^5]
+###### § 14[^6]
 
 ###### § 15 Fonds
 
@@ -246,7 +247,7 @@ Die konsolidierte Rechnung wird nach den gleichen Rechnungslegungsgrundsätzen e
 
 <sup>2</sup> Eine wesentliche Beeinflussung im Sinne von § 54 Abs. 1 lit. c CRG liegt insbesondere vor, wenn der Regierungsrat oder der Kantonsrat durch Festlegung des Budgets, Abnahme der Rechnung, Wahl der obersten Organe oder durch Stimmenmehrheit die Geschicke einer Organisation massgebend mitprägen kann.
 
-<sup>3</sup> Nicht konsolidiert werden Einheiten, die durch den Kanton gemäss § 3 des Staatsbeitragsgesetzes[^6] Subventionen erhalten.
+<sup>3</sup> Nicht konsolidiert werden Einheiten, die durch den Kanton gemäss § 3 des Staatsbeitragsgesetzes[^7] Subventionen erhalten.
 
 <sup>4</sup> Der Regierungsrat legt die zu konsolidierenden Einheiten durch Beschluss fest. Diese werden im Anhang zur konsolidierten Rechnung ausgewiesen.
 
@@ -347,13 +348,13 @@ Die Finanzverwaltung ist insbesondere zuständig für die
 
 # 5. Teil: Schlussbestimmungen
 
-###### § 43[^5]
+###### § 43[^6]
 
 ###### § 44 Inkrafttreten
 
-Die Verordnung tritt nach der Genehmigung der §§ 3–5 durch den Kantonsrat[^7] zusammen mit dem Gesetz über Controlling und Rechnungslegung (CRG) in Kraft[^8].
+Die Verordnung tritt nach der Genehmigung der §§ 3–5 durch den Kantonsrat[^8] zusammen mit dem Gesetz über Controlling und Rechnungslegung (CRG) in Kraft[^9].
 
-# Anhang[^3]
+# Anhang[^3][^10]
 
 # Liste der massgeblichen Standards und Abweichungen[^1]
 
@@ -371,20 +372,26 @@ Die Verordnung tritt nach der Genehmigung der §§ 3–5 durch den Kantonsrat[^7
 - 12. IPSAS 12, Inventories (Vorräte), Stand Dezember 2006.
 - 13. IPSAS 13, Leases (Leasingverhältnisse), Stand Dezember 2006.
 - 14. IPSAS 14, Events after the Reporting Date (Ereignisse nach dem Abschlussstichtag), Stand Dezember 2006.
-- 15. IPSAS 15, Financial Instruments: Disclosure and Presentation (Finanzinstrumente: Offenlegung und Darstellung), Stand Dezember 2001.
-- 16. IPSAS 16, Investment Property (Als Finanzinvestition gehaltene Immobilien), Stand Dezember 2006.
-- 17. IPSAS 17, Property, Plant and Equipment (Sachanlagen), Stand Dezember 2006.
-- 18. IPSAS 18, Segment Reporting (Segmentberichterstattung), Stand Juni 2000.
-- 19. IPSAS 19, Provisions, Contingent Liabilities and Contingent Assets (Rückstellungen, Eventualverbindlichkeiten und Eventualforderungen), Stand Oktober 2002.
-- 20. IPSAS 20, Related Party Disclosures (Angaben über Beziehungen zu nahe stehenden Einheiten und Personen), Stand Oktober 2002.
-- 21. IPSAS 21, Impairment of Non-Cash-Generating Assets (Wertminderung nicht zahlungsmittelgenerierender Vermögenswerte), Stand Dezember 2004.
-- 22. IPSAS 23, Revenue from Non-Exchange Transactions (Taxes and Transfers) (Erträge aus Transaktionen ohne zurechenbare Gegenleistung [Steuern und Transfers]), Stand Dezember 2006.
-- 23. IPSAS 24, Presentation of Budget Information in Financial Statements (Darstellung von Budgetinformationen), Stand Dezember 2006.
-- 24. IPSAS 25, Employee Benefits (Leistungen an Arbeitnehmer), Stand Februar 2008. Allgemeine Abweichungen: Vorsorgeverpflichtungen werden nicht bilanziert, sondern im Anhang ausgewiesen. Die Bilanzierung erfolgt nach Swiss GAAP FER 16. Die Bestimmungen zum Ausweis von langfristig fälligen Leistungen an Arbeitnehmer mit anwartschaftlichem Charakter werden nicht angewendet.
-- 25. IPSAS 26, Impairment of Cash-Generating Assets (Wertminderung zahlungsmittelgenerierender Vermögenswerte), Stand Februar 2008.
-- 26. FER 16, Swiss GAAP FER 16, Vorsorgeverpflichtungen, Stand 2011.
-- 27. [^9] IPSAS 27, Agriculture (Landwirtschaft), Stand Dezember 2009.
-- 28. IPSAS 31, Intangible Assets (Immaterielle Vermögenswerte), Stand Januar 2010.
+- 15. IPSAS 16, Investment Property (Als Finanzinvestition gehaltene Immobilien), Stand Dezember 2006.
+- 16. IPSAS 17, Property, Plant and Equipment (Sachanlagen), Stand Dezember 2006.
+- 17. IPSAS 18, Segment Reporting (Segmentberichterstattung), Stand Juni 2000.
+- 18. IPSAS 19, Provisions, Contingent Liabilities and Contingent Assets (Rückstellungen, Eventualverbindlichkeiten und Eventualforderungen), Stand Oktober 2002.
+- 19. IPSAS 20, Related Party Disclosures (Angaben über Beziehungen zu nahe stehenden Einheiten und Personen), Stand Oktober 2002.
+- 20. IPSAS 21, Impairment of Non-Cash-Generating Assets (Wertminderung nicht zahlungsmittelgenerierender Vermögenswerte), Stand Dezember 2004.
+- 21. IPSAS 23, Revenue from Non-Exchange Transactions (Taxes and Transfers) (Erträge aus Transaktionen ohne zurechenbare Gegenleistung [Steuern und Transfers]), Stand Dezember 2006.
+- 22. IPSAS 24, Presentation of Budget Information in Financial Statements (Darstellung von Budgetinformationen), Stand Dezember 2006.
+- 23. IPSAS 25, Employee Benefits (Leistungen an Arbeitnehmer), Stand Februar 2008. Allgemeine Abweichungen: Vorsorgeverpflichtungen werden nicht bilanziert, sondern im Anhang ausgewiesen. Die Bilanzierung erfolgt nach Swiss GAAP FER 16. Die Bestimmungen zum Ausweis von langfristig fälligen Leistungen an Arbeitnehmer mit anwartschaftlichem Charakter werden nicht angewendet.
+- 24. IPSAS 26, Impairment of Cash-Generating Assets (Wertminderung zahlungsmittelgenerierender Vermögenswerte), Stand Februar 2008.
+- 25. FER 16, Swiss GAAP FER 16, Vorsorgeverpflichtungen, Stand 2011.
+- 26. [^11] IPSAS 27, Agriculture (Landwirtschaft), Stand Dezember 2009.
+- 27. IPSAS 31, Intangible Assets (Immaterielle Vermögenswerte), Stand Januar 2010.
+- 28. IPSAS 28, Financial Instruments: Presentation (Finanzinstrumente: Darstellung), Stand Januar 2010.
+- 29. IPSAS 29, Financial Instruments: Recognition and Measurement (Finanzinstrumente: Bilanzierung und Bewertung), Stand Januar 2010. Abweichung zu IPSAS 29, § 48: Die Bewertung von Beteiligungen des Verwaltungsvermögens erfolgt zum Anschaffungswert oder dem tieferen Verkehrswert.
+- 30. IPSAS 30, Financial Instruments: Disclosures (Finanzinstrumente: Angaben), Stand Januar 2010.
+- 31. IPSAS 32, Service Concession Arrangements: Grantor (Dienstleistungskonzessionsvereinbarungen: Konzessionsgeber), Stand Oktober 2011.
+- 32. Improvements to IPSASs (Verbesserungen der IPSAS), Stand Januar 2010.
+- 33. Improvements to IPSASs 2010 (Verbesserungen der IPSAS 2010), Stand November 2010.
+- 34. Improvements to IPSASs 2011 (Verbesserungen der IPSAS 2011), Stand Oktober 2011.
 
 ## B. Liste der nicht verwendeten Standards[^1]
 
@@ -394,9 +401,11 @@ Die Verordnung tritt nach der Genehmigung der §§ 3–5 durch den Kantonsrat[^7
 [^2]: LS 611.
 [^3]: Fassung gemäss RRB vom 16. Februar 2011 (OS 66, 845; ABl 2011, 618). In Kraft seit 1. Januar 2012.
 [^4]: Eingefügt durch RRB vom 16. Februar 2011 (OS 66, 845; ABl 2011, 618). In Kraft seit 1. Januar 2012.
-[^5]: Aufgehoben durch RRB vom 16. Februar 2011 (OS 66, 845; ABl 2011, 618). In Kraft seit 1. Januar 2012.
-[^6]: LS 132.2.
-[^7]: Vom Kantonsrat genehmigt am 10. März 2008.
-[^8]: In Kraft seit 1. April 2008 (OS 63, 134).
-[^9]: Fassung gemäss Berichtigung vom 5. Juni 2012 (OS 67, 190). In Kraft seit 1. Januar 2012.
-[^10]: Die Standards können unter www.ifac.org/public-sector oder bei der Staatskanzlei eingesehen werden.
+[^5]: Eingefügt durch RRB vom 3. September 2013 (OS 69, 291; ABl 2013-09-13). In Kraft seit 1. Januar 2015.
+[^6]: Aufgehoben durch RRB vom 16. Februar 2011 (OS 66, 845; ABl 2011, 618). In Kraft seit 1. Januar 2012.
+[^7]: LS 132.2.
+[^8]: Vom Kantonsrat genehmigt am 10. März 2008.
+[^9]: In Kraft seit 1. April 2008 (OS 63, 134).
+[^10]: Fassung gemäss RRB vom 3. September 2013 (OS 69, 291; ABl 2013-09-13). In Kraft seit 1. Januar 2015.
+[^11]: Fassung gemäss Berichtigung vom 5. Juni 2012 (OS 67, 190). In Kraft seit 1. Januar 2012.
+[^12]: Die Standards können unter www.ifac.org/public-sector oder bei der Staatskanzlei eingesehen werden.
