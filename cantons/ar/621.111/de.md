@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "621.111"
 title: "Verordnung zum Steuergesetz"
 lang: "de"
-version: "2014-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/621.111/versions/836/show_as_json"
+version: "2015-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/621.111/versions/880/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2058"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Steuergesetz
 
 (Steuerverordnung)
 
-vom 08.08.2000 (Stand 01.01.2014)
+vom 08.08.2000 (Stand 01.01.2015)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 
@@ -405,7 +405,7 @@ verordnet:
 
 ###### Art. 50 Bezugsprovision (Art. 116 StG)
 
-<sup>1</sup> Der Schuldner der steuerbaren Leistung erhält eine Bezugsprovision von 4 Prozent des abgelieferten Steuerbetrages.
+<sup>1</sup> Der Schuldner der steuerbaren Leistung erhält eine Bezugsprovision von 1 Prozent des abgelieferten Steuerbetrages. Für Kapitalleistungen und Leistungen an Organe juristischer Personen beträgt die Bezugsprovision 1 Prozent des abgelieferten Steuerbetrages, jedoch höchstens Fr. 50.- pro Kapitalleistung oder pro Leistung an Organe juristischer Personen. \*
 
 ## (1.4.) 4. Grundstückgewinnsteuer
 
@@ -691,6 +691,7 @@ Lf. Nr. / Abl. 1125
 | 17.12.2013 | 01.01.2014 | Titel 1.3.1a. | eingefügt | 1264 / 2013, S. 1436 |
 | 17.12.2013 | 01.01.2014 | Titel 1.3.2. | geändert | 1264 / 2013, S. 1436 |
 | 17.12.2013 | 01.01.2014 | Art. 49 Abs. 3 | eingefügt | 1264 / 2013, S. 1436 |
+| 11.11.2014 | 01.01.2015 | Art. 50 Abs. 1 | geändert | 1276 / 2014, S. 1228 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -753,6 +754,7 @@ Lf. Nr. / Abl. 1125
 | Titel 1.3.1a. | 17.12.2013 | 01.01.2014 | eingefügt | 1264 / 2013, S. 1436 |
 | Titel 1.3.2. | 17.12.2013 | 01.01.2014 | geändert | 1264 / 2013, S. 1436 |
 | Art. 49 Abs. 3 | 17.12.2013 | 01.01.2014 | eingefügt | 1264 / 2013, S. 1436 |
+| Art. 50 Abs. 1 | 11.11.2014 | 01.01.2015 | geändert | 1276 / 2014, S. 1228 |
 | Art. 52 Abs. 1 | 21.12.2004 | 01.01.2005 | geändert | 895 / 2004, S. 1144 |
 | Art. 52 Abs. 2 | 08.12.2009 | 01.01.2010 | geändert | 1124 / 2009, S. 1638 |
 | Art. 52 Abs. 3 | 21.12.2004 | 01.01.2005 | aufgehoben | 895 / 2004, S. 1144 |
