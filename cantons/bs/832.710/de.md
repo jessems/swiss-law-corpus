@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "832.710"
 title: "Verordnung betreffend Ergänzungsleistungen und kantonale Beihilfen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/832.710/versions/2404/show_as_json"
+version: "2015-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/832.710/versions/3208/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3239"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung betreffend Ergänzungsleistungen und kantonale Beihilfen zur Alters-,
 
 (VELG)
 
-Vom 12. Dezember 1989 (Stand 1. Januar 2013)
+Vom 12. Dezember 1989 (Stand 1. Januar 2015)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -238,7 +238,7 @@ KB 30.12.1989
 | 09.12.2008 | 01.01.2009 | § 15 Abs. 2 | eingefügt | - |
 | 09.12.2008 | 01.01.2009 | § 16 | eingefügt | - |
 | 20.12.2011 | 01.01.2012 | Titel (I.)VIII. | eingefügt | - |
-| 18.12.2012 | 01.01.2013 | § 12 | totalrevidiert | - |
+| 09.12.2014 | 01.01.2015 | § 12 | totalrevidiert | - |
 
 # Änderungstabelle - Nach Artikel
 
@@ -263,7 +263,7 @@ KB 30.12.1989
 | § 10 | 18.12.2007 | 01.01.2008 | eingefügt | - |
 | § 11 | 18.12.2007 | 01.01.2008 | aufgehoben | - |
 | Titel (I.)VIII. | 20.12.2011 | 01.01.2012 | eingefügt | - |
-| § 12 | 18.12.2012 | 01.01.2013 | totalrevidiert | - |
+| § 12 | 09.12.2014 | 01.01.2015 | totalrevidiert | - |
 | § 13 | 18.12.2007 | 01.01.2008 | aufgehoben | - |
 | § 14 Abs. 2, lit. b) | 04.05.1993 | 01.01.1993 | aufgehoben | - |
 | § 14 Abs. 2, lit. c) | 11.07.2006 | 10.12.2006 | geändert | - |
