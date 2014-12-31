@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "178.101"
 title: "Reglement betreffend das Notariatsgesetz"
 lang: "de"
-version: "2014-03-01"
-source: "https://www.lexfind.ch/tolv/95857/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/95858/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18940"
 format: "pdf"
 ---
@@ -146,9 +146,12 @@ November statt.
 Das Datum der mündlichen Prüfungen wird durch die Prüfungskommission
 festgelegt. Die Kandidaten werden mindestens eine Woche im Voraus darüber
 unterrichtet.
-Art. 8
+Art. 8 4
+
 b) Zulassung zur Prüfung und Gebühr
+
 1
+
 Das Departement entscheidet erstinstanzlich über die Zulassung eines
 Kandidaten zur Prüfung.
 2
@@ -158,18 +161,23 @@ spätestens am 1. Oktober.
 3
 Sie werden nur bewilligt, wenn mittels Überprüfung festgestellt wurde, dass
 die Bedingungen nach Einsicht in die Praktikumsbestätigungen im Sinne von
-Artikel 4 erfüllt sind und eine Gebühr von 1'200 Franken für die Organisation
+Artikel 4 erfüllt sind und eine Gebühr von 1'800 Franken für die Organisation
 der mündlichen und schriftlichen Prüfungen bezahlt ist. Bei Nichtbestehen der
 schriftlichen Prüfung wird dem Kandidaten die Hälfte der Zulassungsgebühr
-zurückerstattet.
-Art. 9
+zurückerstattet.4
+Art. 9 4
+
 Notariatsprüfungskommission - a) Zusammensetzung
+
 1
+
 Die Prüfungskommission wird vom Staatsrat für die Dauer von vier Jahren
 ernannt, die Berufsvertreter auf Vorschlag des Verbandes. Sie besteht aus
 einem Präsidenten und zehn Mitgliedern.
 2
-Beide Landessprachen sind darin vertreten.
+Beide Landessprachen sind darin vertreten. Die Kommissionsmitglieder,
+welche die Prüfungen abnehmen und korrigieren, müssen die gleiche
+Landessprache wie der Kandidat sprechen.4
 3
 Als Mitglieder dieser Kommission können nicht amten:
 a) Verwandte und Verschwägerte des Kandidaten bis einschliesslich zum
@@ -189,12 +197,12 @@ Art. 11
 c) Organisation
 1
 Die Kommission organisiert sich selbständig. Sie kann insbesondere:
-a) sich in Unterkommissionen von je drei Mitgliedern aufteilen;
-b) eines ihrer Mitglieder mit der Vorbereitung der Prüfungsthemen
-beauftragen;
 
 178.101
--4c) einen Berichterstatter zur Bewertung der schriftlichen Aufgaben ernennen.
+-4a) sich in Unterkommissionen von je drei Mitgliedern aufteilen;
+b) eines ihrer Mitglieder mit der Vorbereitung der Prüfungsthemen
+beauftragen;
+c) einen Berichterstatter zur Bewertung der schriftlichen Aufgaben ernennen.
 2
 Das Sekretariat der Kommission wird durch das Departement gewährleistet.
 Art. 12
@@ -251,12 +259,12 @@ schriftliche Prüfungsarbeit eine Note.
 3
 Für die mündliche Prüfung erhält der Kandidat vier Noten, eine Note für das
 Notariatsrecht, die Standesregeln und die Führung einer Kanzlei, eine Note für
-das öffentliche Bundes- und Kantonsrecht, eine Note für das Zivilrecht des
-Bundes und des Kantons und letztlich eine Note für das
-Schuldbetreibungs-und Konkursrecht, das internationale Privatrecht, das
 
 178.101
--5Verwaltungs- und Zivilverfahren sowie die allgemeinen Begriffe der
+-5das öffentliche Bundes- und Kantonsrecht, eine Note für das Zivilrecht des
+Bundes und des Kantons und letztlich eine Note für das
+Schuldbetreibungs-und Konkursrecht, das internationale Privatrecht, das
+Verwaltungs- und Zivilverfahren sowie die allgemeinen Begriffe der
 kaufmännischen Buchführung.
 Art. 17
 Prüfungsergebnis - a) Schriftliche Prüfung
@@ -312,13 +320,12 @@ Verwaltungsverfahren und die Verwaltungsrechtspflege geregelt.
 4
 Der Kandidat, der sich auf die Verletzung einer gesetzlichen oder
 reglementarischen Bestimmung berufen will, die sich vor oder während der
-Prüfung ereignet haben soll, hat dies bei Verwirkungsfolge sofort nach deren
-Kenntnis geltend zu machen.
 
 178.101
--6Art. 21
-Erteilung des Diploms
-Die Erteilung des Diploms berechtigt zur Erhebung einer Gebühr von 100
+-6Prüfung ereignet haben soll, hat dies bei Verwirkungsfolge sofort nach deren
+Kenntnis geltend zu machen.
+Art. 21 4 Erteilung des Diploms
+Die Erteilung des Diploms berechtigt zur Erhebung einer Gebühr von 160
 Franken.
 
 2. Kapitel:
@@ -370,16 +377,16 @@ beachten und die mir übertragenen Pflichten mit aller Würde, Genauigkeit und
 Aufrichtigkeit wahrzunehmen.»
 Diese Verlesung erwidert der Notar mit erhobener Hand mit den Worten: «Ich
 schwöre» oder «Ich verspreche».
-Art. 25
+
+178.101
+-7Art. 25
 Siegel
 1
 Jeder Notar, welcher das Statut einer Amtsperson inne hat, erhält von der
 Staatskanzlei auf seine Kosten ein Siegel, das auf allen Urschriften, die den
 Beteiligten ausgehändigt werden und auf allen Ausfertigungen von
 Urschriften, sowie auf allen Anmeldungen, die er auf Grund seines Berufes
-
-178.101
--7vornehmen muss neben seiner Unterschrift anzubringen ist.
+vornehmen muss neben seiner Unterschrift anzubringen ist.
 2
 Das Siegel trägt das Kantonswappen, den Namen und Vornamen des Notars,
 die Bezeichnung ''Notar'' und den Wohnort.
@@ -430,22 +437,22 @@ Notariatsgesetzes erfüllen.
 3
 Die Bewilligung zur Eröffnung eines Zweitsitzes gibt keinen Anspruch auf
 die Aushändigung eines zweiten Siegels. Die Bewilligung wird im Amtsblatt
-publiziert.
+
+178.101
+-8publiziert.
 4
 Die erlaubten Anzeigen im Sinne von Artikel 33 Absatz 1 Buchstabe a des
 Notariatsgesetzes sind auch für die Eröffnung eines Zweitsitzes anwendbar.
 5
 Die Adresse des Zweitsitzes kann auf dem Briefkopf des Notars aufgeführt
 werden.
-
-178.101
--8Der Inspektor des Bezirks, in welchem sich der Hauptsitz befindet, führt die
+6
+Der Inspektor des Bezirks, in welchem sich der Hauptsitz befindet, führt die
 Inspektion des Zweitsitzes durch.
 7
 Der am Zweitsitz beurkundete Akt muss in den Registern am Hauptsitz und
 gemäss den im Notariatsgesetz und vorliegenden Reglement vorgesehenen
 Modalitäten eingetragen werden.
-6
 
 4. Kapitel:
 
@@ -494,6 +501,9 @@ zu.
 3
 Die Kosten für die ausserordentliche Inspektion trägt der Notar.
 
+178.101
+-9-
+
 6. Kapitel:
 
 Beurkundung
@@ -502,9 +512,7 @@ Art. 32
 Herkunftsbezeichnung des Grundstücks
 Der Notar bestätigt in der Urkunde durch die Belegsnummer die Herkunft
 jeder Liegenschaft.
-
-178.101
--9Art. 33
+Art. 33
 Gesetzliches Grundpfandrecht
 Der Notar bestätigt in der Urkunde dass er die Parteien über das Bestehen und
 die Auswirkungen möglicher bestehender gesetzlicher Grundpfandrechte
@@ -550,6 +558,9 @@ Jede Urschrift wird paginiert und die Seitenanzahl wird angegeben.
 Dies gilt auch für die Kopie der Urkunden, die im Original ausgehändigt
 wurden.
 
+178.101
+- 10 -
+
 7. Kapitel:
 
 Verzeichnisse
@@ -559,12 +570,9 @@ Form
 1
 Die Beträge der Gebühren werden unter getrennten Rubriken für jede
 Gebührenart eingetragen.
-
-178.101
-- 10 Im Weiteren legt das Minuteninspektorat der Notare die Form der
-Verzeichnisse fest. Sie ist obligatorisch.
 2
-
+Im Weiteren legt das Minuteninspektorat der Notare die Form der
+Verzeichnisse fest. Sie ist obligatorisch.
 Art. 40
 Periodizität
 1
@@ -618,20 +626,20 @@ Archive
 1
 Bei Beendigung der Berufsausübung des Notars ist der Grundbuchführer für
 die Archivierung der Verzeichnisse, der Urschriften, der handschriftlichen
-Testamente, der anderen anvertrauten Dokumente, der Kopien der im Original
+
+178.101
+- 11 Testamente, der anderen anvertrauten Dokumente, der Kopien der im Original
 ausgehändigten Urkunden sowie allen in diesen Urkunden erwähnten Belegen
 verantwortlich.
 2
 Er beglaubigt die Kopien.
-
-178.101
-- 11 Wenn eine im Archiv hinterlegte Urschrift bei Gericht hinterlegt werden
+3
+Wenn eine im Archiv hinterlegte Urschrift bei Gericht hinterlegt werden
 muss, oder wenn ein Testator sein Testament zurückverlangt, ist gemäss
 Artikel 105 des Notariatsgesetzes vorzugehen.
 4
 Im Übrigen ist das Reglement betreffend die Archive der Staatsverwaltung
 vom 17. November 1982 vorbehalten.
-3
 
 9. Kapitel:
 
@@ -677,7 +685,9 @@ Geburtsort;
 b) das Datum der Beurkundung oder der Hinterlegung sowie die Nummer des
 Verzeichnisses;
 c) der Namen und den Wohnsitz des Notars.
-Art. 47
+
+178.101
+- 12 Art. 47
 c) Elektronisches Register
 1
 Der Vorsteher der Zentrale führt ein elektronisches Register der Testatoren
@@ -685,12 +695,9 @@ und klassiert die Anmeldungen chronologisch.
 2
 Dieses Register ist nicht öffentlich und der Vorsteher unterliegt der
 Schweigepflicht
-
-178.101
-- 12 Wird ein Testament zurückverlangt wird der Eintrag gelöscht und die
-Anmeldung vernichtet.
 3
-
+Wird ein Testament zurückverlangt wird der Eintrag gelöscht und die
+Anmeldung vernichtet.
 Art. 48
 d) Auskunftsgesuch
 Die Gemeinderichter, die Notare und alle Personen, die ein berechtigtes
@@ -739,16 +746,16 @@ a) 300 Franken für die Vorbereitung der Themen;
 b) 150 Franken pro Kandidat, für die Korrektur der schriftlichen
 Prüfungsarbeiten;
 c) 300 Franken pro Kandidat, für die mündlichen Prüfungen;
-d) 150 Franken für die Aufsicht anlässlich der schriftlichen Prüfungen.
+
+178.101
+- 13 d) 150 Franken für die Aufsicht anlässlich der schriftlichen Prüfungen.
 2
 Im Übrigen ist der Beschluss über die Kommissionsentschädigungen
 anwendbar.
 3
 Artikel 2 der Verordnung betreffend die Führung des kantonalen
 Grundbuches vom 17. April 1920 wird wie folgt geändert:
-
-178.101
-- 13 Dementsprechend wird der Kanton in sechs Grundbuchkreise eingeteilt,
+Dementsprechend wird der Kanton in sechs Grundbuchkreise eingeteilt,
 nämlich:
 1. Kreis: umfasst die Bezirke Goms, Östlich-Raron, Brig und Visp, mit
 Sitz in Brig.
@@ -781,6 +788,8 @@ Abs. 5
 a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut
 3
 Änderung vom 4. Dezember 2013
+4
+Änderung vom 18. Juni 2014
 
 Powered by TCPDF (www.tcpdf.org)
 
@@ -799,5 +808,7 @@ Abl. Nr. 24/2011
 17.6.2011
 
 Abl. Nr. 9/2014
+Abl. Nr. 26/2014
 
 01.03.14
+01.01.2015

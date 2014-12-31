@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "178.101"
 title: "Reglement betreffend das Notariatsgesetz"
 lang: "fr"
-version: "2014-03-01"
-source: "https://www.lexfind.ch/tolv/95857/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/95858/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18940"
 format: "pdf"
 ---
@@ -134,9 +134,12 @@ L'examen écrit a lieu dans les premières quinzaines de mai et de novembre.
 candidats en sont avisés au moins une semaine à l'avance.
 3
 
-Art. 8
+Art. 8 4
+
 b) inscription à l'examen et émolument
+
 1
+
 Le département décide, en première instance de l'admission d'un candidat à
 l'examen.
 2
@@ -146,17 +149,22 @@ octobre pour la session d'automne.
 3
 Elles ne sont admises que moyennant vérification que les conditions sont
 remplies sur le vu des attestations de stages au sens de l'article 4 et versement
-d'un émolument de 1'200 francs pour l'organisation des épreuves écrites et
+d'un émolument de 1800 francs pour l'organisation des épreuves écrites et
 orales; en cas d'échec à l'examen écrit, la moitié de l'émolument d'inscription
-est restituée au candidat.
-Art. 9
+est restituée au candidat.4
+Art. 9 4
+
 Commission des examens de notaire - a) composition
+
 1
+
 La commission d'examen est nommée pour une période de quatre ans par le
 Conseil d'Etat, sur proposition de l'Association pour les représentants de la
 profession. Elle comprend un président et dix membres.
 2
-Les deux langues officielles doivent être représentées.
+Les deux langues officielles doivent être représentées. Les membres de la
+commission qui font passer et qui corrigent les examens doivent parler la
+même langue officielle que le candidat.4
 3
 Ne peuvent fonctionner comme membres de la commission:
 a) les parents ou alliés du candidat jusqu'au quatrième degré inclusivement;
@@ -187,11 +195,13 @@ a) 300 francs pour la préparation des thèmes;
 b) 150 francs par candidat, pour la correction des épreuves écrites;
 c) 300 francs par candidat, pour les épreuves orales;
 d) 150 francs pour la surveillance des épreuves écrites.
-2
-Pour le surplus, l'arrêté sur les indemnités de commissions est applicable.
 
 178.101
--4Art. 13
+2
+
+-4Pour le surplus, l'arrêté sur les indemnités de commissions est applicable.
+
+Art. 13
 Déroulement de l'examen - a) principes
 1
 L'examen est subi en langue française ou allemande, au choix du candidat.
@@ -250,13 +260,12 @@ c) une fois la note 1.
 2
 Le candidat qui, sans motif légitime, se retire de l'examen, ne se présente pas
 ou abandonne l'épreuve en cours, est censé avoir échoué. La commission
-décide si le motif est légitime.
 
 178.101
--5Le candidat surpris à tricher est réputé avoir échoué. Il ne peut se représenter
-à l'examen qu'au plus tôt une année après.
+-5décide si le motif est légitime.
 3
-
+Le candidat surpris à tricher est réputé avoir échoué. Il ne peut se représenter
+à l'examen qu'au plus tôt une année après.
 Art. 19
 Notification des résultats
 1
@@ -290,9 +299,8 @@ administratives.
 Le candidat qui entend invoquer la violation d'une prescription légale ou
 réglementaire survenue avant ou pendant un examen doit, sous peine de
 déchéance, s'en prévaloir dès qu'il en a connaissance.
-Art. 21
-Délivrance du brevet
-La délivrance du brevet donne droit à la perception d'un émolument de 100
+Art. 21 4 Délivrance du brevet
+La délivrance du brevet donne droit à la perception d'un émolument de 160
 francs.
 
 Chapitre 2: De la Chambre de surveillance
@@ -313,17 +321,17 @@ valaisans nomme un ou plusieurs membre(s) extraordinaire(s).
 3
 Le président de la Chambre mène l'instruction. Dans les cas d'urgence, il peut
 prendre seul une décision qui sera confirmée ou révoquée à la prochaine
-séance plénière.
 
 178.101
--6Si les circonstances le permettent ou l'exigent, une décision peut être prise
+-6séance plénière.
+4
+Si les circonstances le permettent ou l'exigent, une décision peut être prise
 par voie de circulation sauf si un des membres exige la délibération.
 5
 Chaque membre de la Chambre de surveillance minorisé lors d'une décision
 peut exiger que son opposition soit portée comme telle au procès-verbal.
 6
 Pour le surplus, la Chambre s'organise elle-même.
-4
 
 Chapitre 3: Autorisation d'exercer
 Art. 24
@@ -371,10 +379,10 @@ Sûretés
 1
 Pour la réparation du préjudice non couvert par l'assurance responsabilité
 civile minimale, les sûretés, à concurrence de 200'000 francs au plus par
-sinistre, sont fournies par l'Association au nom de ses membres sous la forme
 
 178.101
--7d'une assurance cautionnement ou d'un cautionnement au sens des articles 492
+-7sinistre, sont fournies par l'Association au nom de ses membres sous la forme
+d'une assurance cautionnement ou d'un cautionnement au sens des articles 492
 et suivants du code des obligations. A cet effet, l'Association perçoit auprès de
 chacun de ses membres une cotisation annuelle conforme aux principes de la
 couverture des frais et de l'équivalence des prestations.
@@ -717,6 +725,8 @@ Modification du 1er juin 2011: n.T.: art. 1 al.
 a.: abrogé; n.: nouveau; n.t.: nouvelle teneur
 3
 Modification du 4 décembre 2013
+4
+Modification du 18 juin 2014
 
 Powered by TCPDF (www.tcpdf.org)
 
@@ -736,5 +746,7 @@ BO No 24/2011
 17.06.11
 
 BO No 9/2014
+BO No 26/2014
 
 01.03.14
+01.01.2015
