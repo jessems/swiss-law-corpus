@@ -5,629 +5,299 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/460"
 title: "Verordnung vom 22. Juni 2011 über die Aufsicht in der beruflichen Vorsorge (BVV 1)"
 short: "BVV 1"
 lang: "de"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/460/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-460-20140101-de-pdf-a.pdf"
-format: "pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/460/20150101/de/xml/fedlex-data-admin-ch-eli-cc-2011-460-20150101-de-xml-2.xml"
+format: "akn"
 ---
 
-Verordnung
-über die Aufsicht in der beruflichen Vorsorge
-
 831.435.1
+
+Verordnung<br>über die Aufsicht in der beruflichen Vorsorge
 
 (BVV 1)
-vom 10. und 22. Juni 2011 (Stand am 1. Januar 2014)
+
+vom 10. und 22. Juni 2011 (Stand am 1. Januar 2015)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 64c Absatz 3 und 65 Absatz 4 des Bundesgesetzes
-vom 25. Juni 19821 über die berufliche Alters-, Hinterlassenen- und
-Invalidenvorsorge (BVG),
+
+gestützt auf die Artikel 64*c* Absatz 3 und 65 Absatz 4 des Bundesgesetzes<br>vom 25. Juni 1982[^1] über die berufliche Alters-, Hinterlassenen- und <br>Invalidenvorsorge (BVG),
+
 verordnet:
 
-1. Abschnitt: Geltungsbereich
-Art. 1
-Diese Verordnung gilt für alle Vorsorgeeinrichtungen sowie Einrichtungen, die nach
-ihrem Zweck der beruflichen Vorsorge dienen.
+# 1. Abschnitt: Geltungsbereich
 
-2. Abschnitt: Aufsicht
-Art. 2
+###### Art. 1
 
-Kantonale Aufsichtsbehörden
+Diese Verordnung gilt für alle Vorsorgeeinrichtungen sowie Einrichtungen, die nach ihrem Zweck der beruflichen Vorsorge dienen.
 
-1 Kantonale
+# 2. Abschnitt: Aufsicht
 
-Aufsichtsbehörden nach Artikel 61 BVG sind öffentlich-rechtliche
-Anstalten eines oder mehrerer Kantone.
+###### Art. 2 Kantonale Aufsichtsbehörden
 
-2 Sie melden der Oberaufsichtskommission die Bildung oder Änderung einer Auf-
+<sup>1</sup> Kantonale Aufsichtsbehörden nach Artikel 61 BVG sind öffentlich-rechtliche Anstalten eines oder mehrerer Kantone.
 
-sichtsregion.
-Art. 3
+<sup>2</sup> Sie melden der Oberaufsichtskommission die Bildung oder Änderung einer Aufsichtsregion.
 
-Verzeichnis der beaufsichtigten Einrichtungen
+###### Art. 3 Verzeichnis der beaufsichtigten Einrichtungen
 
-1 Jede kantonale Aufsichtsbehörde führt ein Verzeichnis der Einrichtungen, die sie
+<sup>1</sup> Jede kantonale Aufsichtsbehörde führt ein Verzeichnis der Einrichtungen, die sie beaufsichtigt.
 
-beaufsichtigt.
-2 Das Verzeichnis enthält:
+<sup>2</sup>
 
-a.
+Das Verzeichnis enthält:
 
-das Register für die berufliche Vorsorge nach Artikel 48 BVG;
+- a. das Register für die berufliche Vorsorge nach Artikel 48 BVG;
+- b. die Liste der nicht registrierten Vorsorgeeinrichtungen sowie der Einrichtungen, die nach ihrem Zweck der beruflichen Vorsorge dienen.
 
-b.
+<sup>3</sup> Jede Eintragung im Verzeichnis muss die Bezeichnung und die Adresse der Einrichtung sowie das Datum der Aufsichtsübernahmeverfügung enthalten. Jede Eintragung in der Liste muss zudem die Angabe enthalten, ob es sich bei der Einrichtung um eine nur in der überobligatorischen Vorsorge tätige Vorsorgeeinrichtung, eine Freizügigkeitseinrichtung oder eine Einrichtung der Säule 3a handelt.
 
-die Liste der nicht registrierten Vorsorgeeinrichtungen sowie der Einrichtungen, die nach ihrem Zweck der beruflichen Vorsorge dienen.
+<sup>4</sup> Das Verzeichnis ist öffentlich und wird im Internet publiziert.
 
-3 Jede Eintragung im Verzeichnis muss die Bezeichnung und die Adresse der Ein-
+###### Art. 4 Änderung des Verzeichnisses
 
-richtung sowie das Datum der Aufsichtsübernahmeverfügung enthalten. Jede Eintragung in der Liste muss zudem die Angabe enthalten, ob es sich bei der Einrichtung
-AS 2011 3425
-1
-SR 831.40
+<sup>1</sup> Will eine registrierte Vorsorgeeinrichtung nur noch in der überobligatorischen Vorsorge tätig sein, so muss sie die Aufsichtsbehörde um Streichung aus dem Register und Eintragung in die Liste ersuchen und ihr einen Schlussbericht vorlegen. Solange dieser nicht genehmigt ist, bleibt sie im Register eingetragen.
 
-1
+<sup>2</sup> Wird eine Einrichtung liquidiert oder wechselt sie ihren Sitz in einen Kanton, in dem eine andere Aufsichtsbehörde zuständig ist, so muss sie die Aufsichtsbehörde um Streichung der Eintragung aus dem Verzeichnis ersuchen und ihr einen Schlussbericht vorlegen. Solange dieser nicht genehmigt ist, wird die Eintragung nicht gestrichen und bleibt die Einrichtung der bisherigen Aufsichtsbehörde unterstellt.
 
-831.435.1
+# 3. Abschnitt: Oberaufsicht
 
-Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
+###### Art. 5 Unabhängigkeit der Mitglieder der Oberaufsichtskommission
 
-um eine nur in der überobligatorischen Vorsorge tätige Vorsorgeeinrichtung, eine
-Freizügigkeitseinrichtung oder eine Einrichtung der Säule 3a handelt.
-4 Das Verzeichnis ist öffentlich und wird im Internet publiziert.
+<sup>1</sup>
 
-Art. 4
+Die Mitglieder der Oberaufsichtskommission müssen folgende Bedingungen hinsichtlich ihrer Unabhängigkeit erfüllen. Sie dürfen nicht:
 
-Änderung des Verzeichnisses
+- a. im Anstellungs- oder Auftragsverhältnis zum Sicherheitsfonds, zur Auffangeinrichtung oder zu einer Anlagestiftung stehen;
+- b. Mitglieder des Vorstands oder der Geschäftsleitung einer im Bereich der beruflichen Vorsorge aktiven Organisation sein, ausgenommen die zwei Vertreterinnen oder Vertreter der Sozialpartner;
+- c. Mitglieder der Geschäftsleitung oder des Verwaltungsrats einer Versicherungsgesellschaft, einer Bank oder eines anderen im Bereich der beruflichen Vorsorge tätigen Unternehmens sein;
+- d. Angestellte einer Aufsichtsbehörde, der Bundesverwaltung oder einer kantonalen Verwaltung sein;
+- e. Mitglieder einer kantonalen Regierung sein;
+- f. als Richter oder Richterin im Bereich der Sozialversicherungen tätig sein;
+- g. Mitglieder der Eidgenössischen Kommission für berufliche Vorsorge sein.
 
-1 Will
+<sup>2</sup> Sie müssen in den Ausstand treten, wenn im Einzelfall ein persönlicher oder geschäftlicher Interessenkonflikt besteht.
 
-eine registrierte Vorsorgeeinrichtung nur noch in der überobligatorischen
-Vorsorge tätig sein, so muss sie die Aufsichtsbehörde um Streichung aus dem Register und Eintragung in die Liste ersuchen und ihr einen Schlussbericht vorlegen.
-Solange dieser nicht genehmigt ist, bleibt sie im Register eingetragen.
+###### Art. 6 Kosten der Oberaufsicht
 
-2 Wird eine Einrichtung liquidiert oder wechselt sie ihren Sitz in einen Kanton, in
+<sup>1</sup>
 
-dem eine andere Aufsichtsbehörde zuständig ist, so muss sie die Aufsichtsbehörde
-um Streichung der Eintragung aus dem Verzeichnis ersuchen und ihr einen Schlussbericht vorlegen. Solange dieser nicht genehmigt ist, wird die Eintragung nicht
-gestrichen und bleibt die Einrichtung der bisherigen Aufsichtsbehörde unterstellt.
+Die Kosten der Oberaufsichtskommission und ihres Sekretariats setzen sich zusammen aus den Kosten:
 
-3. Abschnitt: Oberaufsicht
-Art. 5
+- a. der Systemaufsicht und der Oberaufsicht über die Aufsichtsbehörden;
+- b. der Aufsicht über die Anlagestiftungen, den Sicherheitsfonds und die Auffangeinrichtung;
+- c. der Leistungen des Bundesamts für Sozialversicherungen (BSV) für die Oberaufsichtskommission und das Sekretariat.
 
-Unabhängigkeit der Mitglieder der Oberaufsichtskommission
+<sup>2</sup> Die Kosten werden vollständig durch Abgaben und Gebühren gedeckt.[^2]
 
-1 Die
+<sup>3</sup> Die Oberaufsichtskommission setzt die jährlichen Aufsichtsabgaben nach Artikel 7 Absatz 1 Buchstabe b und Artikel 8 Absatz 1 auf der Basis der Kosten fest, die ihr und ihrem Sekretariat im Geschäftsjahr entstanden sind. [^3]
 
-Mitglieder der Oberaufsichtskommission müssen folgende Bedingungen
-hinsichtlich ihrer Unabhängigkeit erfüllen. Sie dürfen nicht:
-a.
+###### Art. 7[^4] Aufsichtsabgabe der Aufsichtsbehörden
 
-im Anstellungs- oder Auftragsverhältnis zum Sicherheitsfonds, zur Auffangeinrichtung oder zu einer Anlagestiftung stehen;
+<sup>1</sup>
 
-b.
+Die Aufsichtsabgabe der Aufsichtsbehörden für das Geschäftsjahr setzt sich zusammen aus:
 
-Mitglieder des Vorstands oder der Geschäftsleitung einer im Bereich der
-beruflichen Vorsorge aktiven Organisation sein, ausgenommen die zwei
-Vertreterinnen oder Vertreter der Sozialpartner;
+- a. einer Grundabgabe von 300 Franken für jede beaufsichtigte Vorsorgeeinrichtung, die dem Freizügigkeitsgesetz vom 17. Dezember 1993[^5] unterstellt ist;
+- b. einer Zusatzabgabe.
 
-c.
+<sup>2</sup> Die Zusatzabgabe deckt die Kosten der Oberaufsichtskommission und ihres Sekretariats für die Tätigkeit als Oberaufsicht, soweit diese nicht aus dem Ertrag der Grundabgabe und der Gebühren gedeckt sind. Sie beträgt höchstens 80 Rappen für jede bei der beaufsichtigten Vorsorgeeinrichtung aktiv versicherte Person und für jede von der Vorsorgeeinrichtung ausbezahlte Rente.
 
-Mitglieder der Geschäftsleitung oder des Verwaltungsrats einer Versicherungsgesellschaft, einer Bank oder eines anderen im Bereich der beruflichen
-Vorsorge tätigen Unternehmens sein;
+<sup>3</sup> Die Oberaufsichtskommission stellt die Aufsichtsabgabe den Aufsichtsbehörden neun Monate nach Abschluss des Geschäftsjahres der Oberaufsichtskommission in Rechnung.
 
-d.
+<sup>4</sup> Stichtag für die Erhebung der Zahl der Vorsorgeeinrichtungen, der aktiv Versicherten und der ausbezahlten Renten ist der 31. Dezember des dem Geschäftsjahr der Oberaufsichtskommission vorangehenden Jahres.
 
-Angestellte einer Aufsichtsbehörde, der Bundesverwaltung oder einer kantonalen Verwaltung sein;
+<sup>5</sup> Für Vorsorgeeinrichtungen in Liquidation wird die Abgabe letztmals für das Geschäftsjahr erhoben, in welches die Liquidationsverfügung fällt.
 
-e.
+###### Art. 8[^6] Aufsichtsabgabe des Sicherheitsfonds, der Auffangeinrichtung<br>und der Anlagestiftungen
 
-Mitglieder einer kantonalen Regierung sein;
+<sup>1</sup>
 
-f.
+Die Aufsichtsabgabe des Sicherheitsfonds, der Auffangeinrichtung und der Anlagestiftungen deckt die Kosten der Oberaufsichtskommission und ihres Sekretariats für die Tätigkeit als Direktaufsicht im Geschäftsjahr, soweit diese Kosten nicht durch die Gebühren der beaufsichtigten Einrichtungen und die Abgaben der Anlagestiftungen auf den Sondervermögen gedeckt sind. Sie berechnet sich nach den Vermögen der Einrichtungen aufgrund folgender Ansätze:
 
-als Richter oder Richterin im Bereich der Sozialversicherungen tätig sein;
+- a. bis 100 Millionen Franken: höchstens 0,030 Promille;
+- b. über 100 Millionen bis 1 Milliarde Franken: höchstens 0,025 Promille;
+- c. über 1 Milliarde bis 10 Milliarden Franken: höchstens 0,020 Promille;
+- d. über 10 Milliarden Franken: höchstens 0,012 Promille.
 
-g.
+<sup>2</sup> Sie beträgt jedoch höchstens 125 000 Franken pro Einrichtung. Unterhalb der Höchstansätze ist das Verhältnis zwischen den einzelnen Ansätzen beizubehalten.
 
-Mitglieder der Eidgenössischen Kommission für berufliche Vorsorge sein.
+<sup>3</sup> Bei Anlagestiftungen wird pro Sondervermögen eine Abgabe von 1000 Franken erhoben. Als Sondervermögen gilt jeweils eine Anlagegruppe.
 
-2 Sie
+<sup>4</sup> Die Oberaufsichtskommission stellt die Aufsichtsabgabe den Einrichtungen neun Monate nach Abschluss des Geschäftsjahres der Oberaufsichtskommission in Rechnung.
 
-müssen in den Ausstand treten, wenn im Einzelfall ein persönlicher oder
-geschäftlicher Interessenkonflikt besteht.
-Art. 6
+<sup>5</sup> Für die Erhebung des Vermögens und der Anzahl Sondervermögen ist der Jahresabschluss der Einrichtung im Jahr massgebend, das dem Geschäftsjahr der Oberaufsichtskommission vorangeht.
 
-1 Die
+###### Art. 9 Ordentliche Gebühren
 
-Kosten der Oberaufsicht
+<sup>1</sup> Für folgende Verfügungen und Dienstleistungen werden Gebühren erhoben, die sich innerhalb des Gebührenrahmens nach Zeitaufwand berechnen:
 
-Kosten der Oberaufsichtskommission und ihres Sekretariats setzen sich
-zusammen aus den Kosten:
+| Verfügung, Dienstleistung |  |  | Gebührenrahmen<br>in Franken |
+|---|---|---|---|
+|  | a. Aufsichtsübernahme <br>(einschliesslich Genehmigung der Urkunde) |  | 1 000– 5 000 |
+|  | b. Genehmigung von Änderungen der Urkunde |  | 500–10 000 |
+|  | c. Prüfung von Reglementen und deren Änderungen |  | 500–10 000 |
+|  | d. Prüfung von Verträgen |  | 500– 800 |
+|  | e. Aufhebung einer Anlagestiftung |  | 1 500–20 000 |
+|  | f. Fusion von Anlagestiftungen |  | 1 000–30 000 |
+|  | g. Aufsichtsmassnahmen |  | 200–50 000 |
+|  | h.[^7] Zulassung des Experten oder der Expertin für berufliche Vorsorge |  | 500–5 000 |
+|  | i.[^8] Befähigungserklärung für Personen und Institutionen nach Artikel 48*f* Absatz 5 der Verordnung vom 18. April 1984[^9] über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge |  | 500– 5 000 |
 
-2
+<sup>2</sup> Für die Berechnung nach Zeitaufwand gilt ein Ansatz von 250 Franken pro Stunde.
 
-Aufsicht in der beruflichen Vorsorge
+###### Art. 10 Ausserordentliche Gebühr
 
-831.435.1
+<sup>1</sup> Für ausserordentliche Inspektionen oder aufwendige Abklärungen wird von den Aufsichtsbehörden je nach Aufwand eine Gebühr von 2000 Franken bis 100 000 Franken erhoben.
 
-a.
+<sup>2</sup> Für ausserordentliche Revisionen, Kontrollen oder aufwendige Abklärungen wird von dem Sicherheitsfonds, der Auffangeinrichtung und den Anlagestiftungen je nach Aufwand eine Gebühr von 2000 Franken bis 100 000 Franken erhoben.
 
-der Systemaufsicht und der Oberaufsicht über die Aufsichtsbehörden;
+###### Art. 11 Allgemeine Gebührenverordnung
 
-b.
+Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^10].
 
-der Aufsicht über die Anlagestiftungen, den Sicherheitsfonds und die Auffangeinrichtung;
+# 4. Abschnitt: Bestimmungen über die Gründung von Einrichtungen<br>der beruflichen Vorsorge
 
-c.
+###### Art. 12 Vor der Gründung einzureichende Unterlagen
 
-der Leistungen des Bundesamts für Sozialversicherungen (BSV) für die
-Oberaufsichtskommission und das Sekretariat.
+<sup>1</sup> Vorsorgeeinrichtungen sowie Einrichtungen, die nach ihrem Zweck der beruflichen Vorsorge dienen, müssen der Aufsichtsbehörde die notwendigen Unterlagen und Nachweise für den Erlass der Verfügung über die Aufsichtsübernahme und die allfällige Registrierung vor dem Gründungsakt und vor der Eintragung ins Handelsregister zur Prüfung einreichen.
 
-2 Die
+<sup>2</sup>
 
-Kosten werden vollständig durch Abgaben und Gebühren gedeckt. Diese
-werden periodisch auf ihre Kostendeckung überprüft.
-Art. 7
+Sie müssen insbesondere folgende Unterlagen einreichen:
 
-Aufsichtsabgabe der Aufsichtsbehörden
+- a. Entwurf der Urkunde oder der Statuten;
+- b. Angaben über die Gründer und Gründerinnen;
+- c. Angaben über die Organe;
+- d. Entwurf der Reglemente, insbesondere des Vorsorgereglements sowie des Organisations- und Anlagereglements;
+- e. Angaben zu Art und Umfang einer allfälligen Rückdeckung beziehungsweise zur Höhe der technischen Rückstellungen;
+- f. Annahmeerklärung der Revisionsstelle und des Experten oder der Expertin für berufliche Vorsorge.
 
-1 Die jährliche Aufsichtsabgabe der Aufsichtsbehörden beträgt:
+<sup>3</sup>
 
-a.
+Für die Prüfung der Integrität und der Loyalität der Verantwortlichen müssen sie der Aufsichtsbehörde zudem folgende Unterlagen einreichen:
 
-300 Franken für jede beaufsichtigte Vorsorgeeinrichtung; und
+- a. bei natürlichen Personen: Angaben über Nationalität, Wohnsitz, qualifizierte Beteiligungen an anderen Gesellschaften und hängige Gerichts- und Verwaltungsverfahren, einen unterzeichneten Lebenslauf, Referenzen und einen Strafregisterauszug;
+- b. bei Gesellschaften: die Statuten, einen Auszug aus dem Handelsregister oder eine entsprechende Bestätigung, einen Beschrieb der Geschäftstätigkeiten, der finanziellen Situation und gegebenenfalls der Gruppenstruktur sowie Angaben über abgeschlossene und hängige Gerichts- und Verwaltungsverfahren.
 
-b.
+###### Art. 13 Prüfung durch die Aufsichtsbehörde
 
-80 Rappen für jede bei der beaufsichtigten Vorsorgeeinrichtung versicherte
-Person.
+<sup>1</sup> Die Aufsichtsbehörde prüft, ob die geplante Organisation, die Geschäftsführung, die Vermögensverwaltung sowie die Vermögensanlage den gesetzlichen und reglementarischen Bestimmungen entsprechen, insbesondere ob der organisatorische Aufbau, die Abläufe und Aufgaben klar und hinreichend geregelt sind und ob die Artikel 51*b* Absatz 2 BVG und 48*h* der Verordnung vom 18. April 1984[^11] über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge eingehalten werden.
 
-2 Sie wird den Aufsichtsbehörden neun Monate nach Abschluss des Geschäftsjahres
+<sup>2</sup> Bei der Prüfung der Vorsorgereglemente achtet sie insbesondere darauf, dass die reglementarischen Leistungen und deren Finanzierung sich auf eine Bestätigung des Experten oder der Expertin für berufliche Vorsorge stützen, woraus hervorgeht, dass das finanzielle Gleichgewicht gewährleistet ist.
 
-in Rechnung gestellt.
-Art. 8
+<sup>3</sup>
 
-Aufsichtsabgabe des Sicherheitsfonds, der Auffangeinrichtung
-und der Anlagestiftungen
+Bei der Prüfung der Integrität und Loyalität der Verantwortlichen berücksichtigt sie insbesondere:
 
-1 Die jährliche Aufsichtsabgabe für den Sicherheitsfonds, die Auffangeinrichtung
+- a. strafrechtliche Verurteilungen, deren Eintrag im Schweizerischen Strafregister nicht entfernt ist;
+- b. bestehende Verlustscheine;
+- c. hängige Gerichts- und Verwaltungsverfahren.
 
-und die Anlagestiftungen berechnet sich nach deren Vermögen aufgrund folgender
-Ansätze:
-a.
-
-bis 100 Millionen Franken: 0,030 Promille;
-
-b.
-
-über 100 Millionen bis 1 Milliarde Franken: 0,025 Promille;
-
-c.
-
-über 1 Milliarde bis 10 Milliarden Franken: 0,020 Promille;
-
-d.
-
-über 10 Milliarden Franken: 0,012 Promille.
-
-2 Sie beträgt jedoch höchstens 125 000 Franken.
-3 Bei Anlagestiftungen wird zudem pro Sondervermögen eine zusätzliche Abgabe
-
-von 1000 Franken erhoben. Als Sondervermögen gilt jeweils eine Anlagegruppe.
-4 Die Aufsichtsabgabe wird den Einrichtungen neun Monate nach Abschluss des
-
-Geschäftsjahres in Rechnung gestellt.
-Art. 9
-
-Ordentliche Gebühren
-
-1 Für folgende Verfügungen und Dienstleistungen werden Gebühren erhoben, die
-
-sich innerhalb des Gebührenrahmens nach Zeitaufwand berechnen:
-
-3
-
-831.435.1
-
-Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
-
-Verfügung, Dienstleistung
-
-Gebührenrahmen
-in Franken
-
-a.
-
-Aufsichtsübernahme
-(einschliesslich Genehmigung der Urkunde)
-
-1 000– 5 000
-
-b.
-
-Genehmigung von Änderungen der Urkunde
-
-500–10 000
-
-c.
-
-Prüfung von Reglementen und deren Änderungen
-
-500–10 000
-
-d.
-
-Prüfung von Verträgen
-
-e.
-
-Aufhebung einer Anlagestiftung
-
-1 500–20 000
-
-f.
-
-Fusion von Anlagestiftungen
-
-1 000–30 000
-
-g.
-
-Aufsichtsmassnahmen
-
-200–50 000
-
-h.
-
-Zulassung des Experten oder der Expertin für berufliche
-Vorsorge
-
-500– 1 000
-
-i.2
-
-Befähigungserklärung für Personen und Institutionen nach
-Artikel 48f Absatz 5 der Verordnung vom 18. April 19843
-über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
-
-500– 5 000
-
-500–
-
-800
-
-2 Für die Berechnung nach Zeitaufwand gilt ein Ansatz von 250 Franken pro Stunde.
-
-Art. 10
-
-Ausserordentliche Gebühr
-
-1 Für ausserordentliche Inspektionen oder aufwendige Abklärungen wird von den
-
-Aufsichtsbehörden je nach Aufwand eine Gebühr von 2000 Franken bis 100 000
-Franken erhoben.
-2 Für ausserordentliche Revisionen, Kontrollen oder aufwendige Abklärungen wird
-
-von dem Sicherheitsfonds, der Auffangeinrichtung und den Anlagestiftungen je nach
-Aufwand eine Gebühr von 2000 Franken bis 100 000 Franken erhoben.
-Art. 11
-
-Allgemeine Gebührenverordnung
-
-Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 20044.
-
-2
-3
-4
-
-4
-
-Eingefügt durch den Anhang der V vom 8. Mai 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 1349).
-SR 831.441.1
-SR 172.041.1
-
-Aufsicht in der beruflichen Vorsorge
-
-831.435.1
-
-4. Abschnitt:
-Bestimmungen über die Gründung von Einrichtungen
-der beruflichen Vorsorge
-Art. 12
-
-Vor der Gründung einzureichende Unterlagen
-
-1 Vorsorgeeinrichtungen sowie Einrichtungen, die nach ihrem Zweck der berufli-
-
-chen Vorsorge dienen, müssen der Aufsichtsbehörde die notwendigen Unterlagen
-und Nachweise für den Erlass der Verfügung über die Aufsichtsübernahme und die
-allfällige Registrierung vor dem Gründungsakt und vor der Eintragung ins Handelsregister zur Prüfung einreichen.
-2 Sie müssen insbesondere folgende Unterlagen einreichen:
-
-a.
-
-Entwurf der Urkunde oder der Statuten;
-
-b.
-
-Angaben über die Gründer und Gründerinnen;
-
-c.
-
-Angaben über die Organe;
-
-d.
-
-Entwurf der Reglemente, insbesondere des Vorsorgereglements sowie des
-Organisations- und Anlagereglements;
-
-e.
-
-Angaben zu Art und Umfang einer allfälligen Rückdeckung beziehungsweise zur Höhe der technischen Rückstellungen;
-
-f.
-
-Annahmeerklärung der Revisionsstelle und des Experten oder der Expertin
-für berufliche Vorsorge.
-
-3 Für die Prüfung der Integrität und der Loyalität der Verantwortlichen müssen sie
-
-der Aufsichtsbehörde zudem folgende Unterlagen einreichen:
-a.
-
-bei natürlichen Personen: Angaben über Nationalität, Wohnsitz, qualifizierte
-Beteiligungen an anderen Gesellschaften und hängige Gerichts- und Verwaltungsverfahren, einen unterzeichneten Lebenslauf, Referenzen und einen
-Strafregisterauszug;
-
-b.
-
-bei Gesellschaften: die Statuten, einen Auszug aus dem Handelsregister oder
-eine entsprechende Bestätigung, einen Beschrieb der Geschäftstätigkeiten,
-der finanziellen Situation und gegebenenfalls der Gruppenstruktur sowie
-Angaben über abgeschlossene und hängige Gerichts- und Verwaltungsverfahren.
-
-Art. 13
-
-Prüfung durch die Aufsichtsbehörde
-
-1 Die Aufsichtsbehörde prüft, ob die geplante Organisation, die Geschäftsführung,
-
-die Vermögensverwaltung sowie die Vermögensanlage den gesetzlichen und reglementarischen Bestimmungen entsprechen, insbesondere ob der organisatorische
-Aufbau, die Abläufe und Aufgaben klar und hinreichend geregelt sind und ob die
-Artikel 51b Absatz 2 BVG und 48h der Verordnung vom 18. April 19845 über die
-berufliche Alters-, Hinterlassenen- und Invalidenvorsorge eingehalten werden.
-
-5
-
-SR 831.441.1
-
-5
-
-831.435.1
-
-Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
-
-2 Bei der Prüfung der Vorsorgereglemente achtet sie insbesondere darauf, dass die
-
-reglementarischen Leistungen und deren Finanzierung sich auf eine Bestätigung des
-Experten oder der Expertin für berufliche Vorsorge stützen, woraus hervorgeht, dass
-das finanzielle Gleichgewicht gewährleistet ist.
-3 Bei der Prüfung der Integrität und Loyalität der Verantwortlichen berücksichtigt
-
-sie insbesondere:
-a.
-
-strafrechtliche Verurteilungen, deren Eintrag im Schweizerischen Strafregister nicht entfernt ist;
-
-b.
-
-bestehende Verlustscheine;
-
-c.
-
-hängige Gerichts- und Verwaltungsverfahren.
-
-Art. 14
-
-Berichterstattung nach der Gründung
+###### Art. 14 Berichterstattung nach der Gründung
 
 Die Aufsichtsbehörde kann der Einrichtung der beruflichen Vorsorge in der Startphase auch unterjährige Fristen zur Berichterstattung setzen.
 
-5. Abschnitt:
-Besondere Bestimmungen über die Gründung von Sammel- und
-Gemeinschaftseinrichtungen im Sinne von Art. 65 Abs. 4 BVG
-Art. 15
+# 5. Abschnitt: Besondere Bestimmungen über die Gründung von Sammel- und Gemeinschaftseinrichtungen im Sinne von Art. 65 Abs. 4 BVG
 
-Vor der Gründung zusätzlich einzureichende Unterlagen
+###### Art. 15 Vor der Gründungzusätzlich einzureichende Unterlagen
 
-Zusätzlich zu den Unterlagen nach Artikel 12 Absätze 2 und 3 müssen Sammel- und
-Gemeinschaftseinrichtungen im Sinne von Artikel 65 Absatz 4 BVG folgende
-Unterlagen einreichen:
-a.
+Zusätzlich zu den Unterlagen nach Artikel 12 Absätze 2 und 3 müssen Sammel- und Gemeinschaftseinrichtungen im Sinne von Artikel 65 Absatz 4 BVG folgende Unterlagen einreichen:
 
-Entwurf des Anschlussvertrags;
+- a. Entwurf des Anschlussvertrags;
+- b. Nachweis des Anfangsvermögens (Art. 17);
+- c. Garantieerklärung (Art. 18);
+- d. Business-Plan.
 
-b.
+###### Art. 16 Tätigkeit vor der Aufsichtsübernahme
 
-Nachweis des Anfangsvermögens (Art. 17);
+Eine Sammel- oder Gemeinschaftseinrichtung darf keine Anschlussverträge abschliessen, solange die Aufsichtsbehörde die Verfügung über die Aufsichtsübernahme nicht erlassen hat.
 
-c.
+###### Art. 17 Anfangsvermögen
 
-Garantieerklärung (Art. 18);
+Die Aufsichtsbehörde prüft, ob die Sammel- oder Gemeinschaftseinrichtung über ein genügendes Anfangsvermögen verfügt. Das Anfangsvermögen ist genügend, wenn es die in den ersten zwei Jahren zu erwartenden Verwaltungs-, Organisations- und anderen Betriebskosten deckt.
 
-d.
+###### Art. 18 Garantie, Rückdeckung
 
-Business-Plan.
+<sup>1</sup> Die Aufsichtsbehörde prüft, ob bei der Errichtung zugunsten der Sammel- oder Gemeinschaftseinrichtung eine unwiderrufliche, nicht abtretbare Garantie einer der Eidgenössischen Finanzmarktaufsicht unterstehenden Bank oder eine volle Rückdeckung einer der schweizerischen oder liechtensteinischen Aufsicht unterstehenden Versicherung vorliegt.
 
-Art. 16
+<sup>2</sup> Die Garantie muss auf mindestens 500 000 Franken lauten und mit einer Verpflichtungsdauer von fünf Jahren abgeschlossen worden sein. Die Aufsichtsbehörde kann den Mindestbetrag auf höchstens 1 Million Franken erhöhen. Für die Festlegung des Betrags sind das zu erwartende Vorsorgekapital sowie die Anzahl der Anschlussverträge und deren Mindestvertragsdauer massgebend.
 
-Tätigkeit vor der Aufsichtsübernahme
+<sup>3</sup> Die Rückdeckung muss unkündbar auf mindestens fünf Jahre festgelegt worden sein.
 
-Eine Sammel- oder Gemeinschaftseinrichtung darf keine Anschlussverträge
-abschliessen, solange die Aufsichtsbehörde die Verfügung über die Aufsichtsübernahme nicht erlassen hat.
-Art. 17
+<sup>4</sup> Die Garantie oder die Rückdeckung wird in Anspruch genommen, wenn vor Ablauf ihrer Gültigkeitsdauer ein Liquidationsverfahren über die Einrichtung eröffnet wird und eine Schädigung der Versicherten oder Dritter oder Leistungen des Sicherheitsfonds nicht ausgeschlossen sind. Die Bank oder die Versicherung leistet auf erste schriftliche Zahlungsaufforderung hin. Zur Zahlungsaufforderung ist allein die zuständige Aufsichtsbehörde ermächtigt.
 
-Anfangsvermögen
+###### Art. 19 Parität im obersten Organ
 
-Die Aufsichtsbehörde prüft, ob die Sammel- oder Gemeinschaftseinrichtung über
-ein genügendes Anfangsvermögen verfügt. Das Anfangsvermögen ist genügend,
-wenn es die in den ersten zwei Jahren zu erwartenden Verwaltungs-, Organisationsund anderen Betriebskosten deckt.
+Spätestens ein Jahr nach dem Erlass der Verfügung zur Aufsichtsübernahme ist das oberste Organ der Sammel- oder Gemeinschaftseinrichtung in paritätischen Wahlen zu besetzen.
 
-6
+###### Art. 20 Änderung der Geschäftstätigkeit
 
-Aufsicht in der beruflichen Vorsorge
+<sup>1</sup> Ergeben sich bei einer Sammel- und Gemeinschaftseinrichtung wesentliche Änderungen in ihrer Geschäftstätigkeit, so meldet das oberste Organ dies der Aufsichtsbehörde. Diese verlangt den Nachweis, dass ein solider Fortbestand gewährleistet ist.
 
-Art. 18
+<sup>2</sup> Eine wesentliche Änderung liegt insbesondere vor, wenn sich die Anzahl der Anschlüsse oder das Deckungskapital innert 12 Monaten um 25 Prozent verändert.
 
-831.435.1
+# 6. Abschnitt: Besondere Bestimmungen über die Gründung von Anlagestiftungen
 
-Garantie, Rückdeckung
-
-1 Die Aufsichtsbehörde prüft, ob bei der Errichtung zugunsten der Sammel- oder
-
-Gemeinschaftseinrichtung eine unwiderrufliche, nicht abtretbare Garantie einer der
-Eidgenössischen Finanzmarktaufsicht unterstehenden Bank oder eine volle Rückdeckung einer der schweizerischen oder liechtensteinischen Aufsicht unterstehenden
-Versicherung vorliegt.
-2 Die Garantie muss auf mindestens 500 000 Franken lauten und mit einer Ver-
-
-pflichtungsdauer von fünf Jahren abgeschlossen worden sein. Die Aufsichtsbehörde
-kann den Mindestbetrag auf höchstens 1 Million Franken erhöhen. Für die Festlegung des Betrags sind das zu erwartende Vorsorgekapital sowie die Anzahl der
-Anschlussverträge und deren Mindestvertragsdauer massgebend.
-3 Die Rückdeckung muss unkündbar auf mindestens fünf Jahre festgelegt worden
-
-sein.
-4 Die
-
-Garantie oder die Rückdeckung wird in Anspruch genommen, wenn vor
-Ablauf ihrer Gültigkeitsdauer ein Liquidationsverfahren über die Einrichtung eröffnet wird und eine Schädigung der Versicherten oder Dritter oder Leistungen des
-Sicherheitsfonds nicht ausgeschlossen sind. Die Bank oder die Versicherung leistet
-auf erste schriftliche Zahlungsaufforderung hin. Zur Zahlungsaufforderung ist allein
-die zuständige Aufsichtsbehörde ermächtigt.
-Art. 19
-
-Parität im obersten Organ
-
-Spätestens ein Jahr nach dem Erlass der Verfügung zur Aufsichtsübernahme ist das
-oberste Organ der Sammel- oder Gemeinschaftseinrichtung in paritätischen Wahlen
-zu besetzen.
-Art. 20
-
-Änderung der Geschäftstätigkeit
-
-1 Ergeben sich bei einer Sammel- und Gemeinschaftseinrichtung wesentliche Ände-
-
-rungen in ihrer Geschäftstätigkeit, so meldet das oberste Organ dies der Aufsichtsbehörde. Diese verlangt den Nachweis, dass ein solider Fortbestand gewährleistet
-ist.
-2 Eine
-
-wesentliche Änderung liegt insbesondere vor, wenn sich die Anzahl der
-Anschlüsse oder das Deckungskapital innert 12 Monaten um 25 Prozent verändert.
-
-6. Abschnitt:
-Besondere Bestimmungen über die Gründung von Anlagestiftungen
-Art. 21
-
-Vor der Gründung zusätzlich einzureichende Unterlagen
+###### Art. 21 Vor der Gründung zusätzlich einzureichende Unterlagen
 
 Zusätzlich zu den Unterlagen nach Artikel 12 Absätze 2 und 3 müssen Anlagestiftungen folgende Unterlagen einreichen:
-a.
 
-Business-Plan;
+- a. Business-Plan;
+- b. erforderliche Prospekte.
 
-b.
+###### Art. 22 Widmungsvermögen
 
-erforderliche Prospekte.
-7
+Das bei der Gründung gewidmete Vermögen der Anlagestiftung muss mindestens 100 000 Franken betragen.
 
-831.435.1
-Art. 22
+# 7. Abschnitt: Schlussbestimmungen
 
-Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
-
-Widmungsvermögen
-
-Das bei der Gründung gewidmete Vermögen der Anlagestiftung muss mindestens
-100 000 Franken betragen.
-
-7. Abschnitt: Schlussbestimmungen
-Art. 23
-
-Aufhebung bisherigen Rechts
+###### Art. 23 Aufhebung bisherigen Rechts
 
 Folgende Verordnungen werden aufgehoben:
-1.
 
-Verordnung vom 29. Juni 19836 über die Beaufsichtigung und die Registrierung der Vorsorgeeinrichtungen;
+- 1. Verordnung vom 29. Juni 1983[^12] über die Beaufsichtigung und die Registrierung der Vorsorgeeinrichtungen;
+- 2. Verordnung vom 17. Oktober 1984[^13] über die Gebühren für die Beaufsichtigung von Einrichtungen der beruflichen Vorsorge, mit Wirkung am 31. Dezember 2014.
 
-2.
+###### Art. 24 Änderung bisherigen Rechts
 
-Verordnung vom 17. Oktober 19847 über die Gebühren für die Beaufsichtigung von Einrichtungen der beruflichen Vorsorge, mit Wirkung am
-31. Dezember 2014.
+Die Handelsregisterverordnung vom 17. Oktober 2007[^14] wird wie folgt geändert:
 
-Art. 24
+…[^15]
 
-Änderung bisherigen Rechts
+###### Art. 25 Übergangsbestimmungen
 
-Die Handelsregisterverordnung vom 17. Oktober 20078 wird wie folgt geändert:
-…9
-Art. 25
+<sup>1</sup> Die kantonale Aufsichtsbehörde informiert die Oberaufsichtskommission über ihre Errichtung als öffentlich-rechtliche Anstalt mit eigener Rechtspersönlichkeit nach Artikel 61 BVG.
 
-Übergangsbestimmungen
+<sup>2</sup> Für die Gebühren zulasten der Einrichtungen unter der direkten Aufsicht des BSV gilt die Verordnung vom 17. Oktober 1984[^16] über die Gebühren für die Beaufsichtigung von Einrichtungen der beruflichen Vorsorge, solange die Aufsicht über diese Einrichtungen nicht den kantonalen Aufsichtsbehörden übergeben worden ist.
 
-1 Die kantonale Aufsichtsbehörde informiert die Oberaufsichtskommission über ihre
+<sup>3</sup> Im Jahr der Aufsichtsübergabe ist die jährliche Aufsichtsgebühr nach altem Recht *pro rata temporis* bis zum Datum der Übergabe geschuldet. Das BSV legt die Gebühr, gestützt auf den letzten ihm verfügbaren Jahresbericht der Einrichtung, in der Verfügung zur Übertragung der Aufsicht fest und stellt sie der Einrichtung in Rechnung.
 
-Errichtung als öffentlich-rechtliche Anstalt mit eigener Rechtspersönlichkeit nach
-Artikel 61 BVG.
-2 Für die Gebühren zulasten der Einrichtungen unter der direkten Aufsicht des BSV
+<sup>4</sup> Bis zum Ende des Jahres, in dem die Aufsicht an die kantonalen Aufsichtsbehörden übergeben wird, ist die Aufsichtsabgabe nach Artikel 7 durch das BSV geschuldet.
 
-gilt die Verordnung vom 17. Oktober 198410 über die Gebühren für die Beaufsichtigung von Einrichtungen der beruflichen Vorsorge, solange die Aufsicht über diese
-Einrichtungen nicht den kantonalen Aufsichtsbehörden übergeben worden ist.
-3 Im Jahr der Aufsichtsübergabe ist die jährliche Aufsichtsgebühr nach altem Recht
+<sup>5</sup> Das BSV übergibt die Aufsicht über die Vorsorgeeinrichtung bis am 31. Dezember 2014 der zuständigen kantonalen Aufsichtsbehörde; innerhalb dieser Frist legt es den Zeitpunkt der Übergabe fest. Zuständig ist die kantonale Aufsichtsbehörde am Sitz der Einrichtung im Zeitpunkt der Übergabe. Sobald die Verfügung zur Übertragung der Aufsicht rechtskräftig ist, wird sie dem Handelsregisteramt zwecks Änderung des Eintrags übermittelt.
 
-pro rata temporis bis zum Datum der Übergabe geschuldet. Das BSV legt die
-Gebühr, gestützt auf den letzten ihm verfügbaren Jahresbericht der Einrichtung, in
-der Verfügung zur Übertragung der Aufsicht fest und stellt sie der Einrichtung in
-Rechnung.
-4 Bis zum Ende des Jahres, in dem die Aufsicht an die kantonalen Aufsichtsbehör-
+###### Art. 25a[^17] Übergangsbestimmung zur Änderung vom 2. Juli 2014
 
-den übergeben wird, ist die Aufsichtsabgabe nach Artikel 7 durch das BSV geschuldet.
+Artikel 6 Absätze 2 und 3 sowie die Artikel 7 und 8 der Änderung vom 2. Juli 2014 sind erstmals für das Geschäftsjahr 2014 anwendbar.
 
-6
-7
-8
-9
-10
-
-8
-
-[AS 1983 829, 1996 146 Ziff. I 10, 1998 1662 Art. 28 1840, 2004 4279 Anhang Ziff. 3
-4653, 2006 4705 Ziff. II 94]
-[AS 1984 1224, 2004 4279 Anhang Ziff. 4 4653]
-SR 221.411
-Die Änderung kann unter AS 2011 3425 konsultiert werden.
-AS 1984 1224, 2004 4279 4653
-
-Aufsicht in der beruflichen Vorsorge
-
-831.435.1
-
-5 Das BSV übergibt die Aufsicht über die Vorsorgeeinrichtung bis am 31. Dezember
-
-2014 der zuständigen kantonalen Aufsichtsbehörde; innerhalb dieser Frist legt es
-den Zeitpunkt der Übergabe fest. Zuständig ist die kantonale Aufsichtsbehörde am
-Sitz der Einrichtung im Zeitpunkt der Übergabe. Sobald die Verfügung zur Übertragung der Aufsicht rechtskräftig ist, wird sie dem Handelsregisteramt zwecks Änderung des Eintrags übermittelt.
-Art. 26
-
-Inkrafttreten
+###### Art. 26 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2012 in Kraft.
 
-9
-
-831.435.1
-
-10
-
-Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
+[^1]: SR 831.40
+[^2]: Fassung gemäss Ziff. I der V vom 2. Juli 2014, in Kraft seit 1. Jan. 2015 (AS 2014 2317).
+[^3]: Eingefügt durch Ziff. I der V vom 2. Juli 2014, in Kraft seit 1. Jan. 2015 (AS 2014 2317).
+[^4]: Fassung gemäss Ziff. I der V vom 2. Juli 2014, in Kraft seit 1. Jan. 2015 (AS 2014 2317).
+[^5]: SR 831.42
+[^6]: Fassung gemäss Ziff. I der V vom 2. Juli 2014, in Kraft seit 1. Jan. 2015 (AS 2014 2317).
+[^7]: Fassung gemäss Ziff. I der V vom 2. Juli 2014, in Kraft seit 1. Jan. 2015 (AS 2014 2317).
+[^8]: Eingefügt durch den Anhang der V vom 8. Mai 2013, in Kraft seit 1. Jan. 2014 (AS 2013 1349).
+[^9]: SR 831.441.1
+[^10]: SR 172.041.1
+[^11]: SR 831.441.1
+[^12]: [AS 1983 829, 1996 146 Ziff. I 10, 1998 1662 Art. 28 1840, 2004 4279 Anhang Ziff. 3 4653, 2006 4705 Ziff. II 94]
+[^13]: [AS 1984 1224, 2004 4279 Anhang Ziff. 4 4653]
+[^14]: SR 221.411
+[^15]: Die Änderung kann unter AS 2011 3425 konsultiert werden.
+[^16]: AS 1984 1224, 2004 4279 4653
+[^17]: Eingefügt durch Ziff. I der V vom 2. Juli 2014, in Kraft seit 1. Jan. 2015 (AS 2014 2317).
