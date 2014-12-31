@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "405.3"
 title: "Gesetz über die Besoldung des Personals der obligatorischen Schulzeit und der allgemeinen Mittelschule und Berufsfachschule"
 lang: "de"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/94886/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/94889/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18796"
 format: "pdf"
 ---
@@ -377,8 +377,8 @@ Kindergarten- und Primarstufe
 Art. 29
 Anzahl Unterrichtslektionen
 1
-Grundsätzlich entspricht die Unterrichtszeit in Anwesenheit der Schüler 30
-wöchentlichen Unterrichtslektionen.
+Grundsätzlich entspricht die Unterrichtszeit in Anwesenheit der Schüler 33
+wöchentlichen Unterrichtslektionen.1
 2
 Lehrpersonen, deren wöchentlicher Stundenplan über jenem der Schüler liegt
 (Kindergarten, 1.-2. Primarschule), müssen Zusatztätigkeiten wahrnehmen,
@@ -603,24 +603,45 @@ Art. 48
 1
 Das vorliegende Gesetz tritt auf das Schuljahr 2012/2013 in Kraft.
 2
-Artikel 29 Absatz 1 tritt gleichzeitig mit dem Gesetz über die Primarschule in
-Kraft.
+Aufgehoben.1
 3
 Das Inkrafttreten der Artikel 32 und 34 wird spätestens auf Anfang des
 Schuljahres 2015/2016 festgelegt.
 4
 Die Besoldungstabelle für das Lehrpersonal der Sekundarstufe I muss
 spätestens Ende des Schuljahres 2013/2014 überprüft werden.
+So angenommen in zweiter Lesung im Grossen Rat in Sitten, den 14.
 
 405.3
-- 11 So angenommen in zweiter Lesung im Grossen Rat in Sitten, den 14.
-September 2011.
+- 11 September 2011.
 Der Präsident des Grossen Rates: Jean-Albert Ferrez
 Der Chef des Parlamentsdienstes: Claude Bumann
+Titel und Änderungen
+Gesetz über die Besoldung des Personals
+der obligatorischen Schulzeit und der
+allgemeinen Mittelschule und
+Berufsfachschule vom 14. September 2011
+1
+Änderung vom 16. Dezember 2014 (Dekret
+über die Anwendung der Bestimmungen über
+die Ausgaben- und Schuldenbremse im
+Rahmen des Budgets 2015, Ziff. 2)
+
+Veröffentlichung
+
+Inkrafftreten
+01.09.2012
+
+Abl. Nr. 4/2015;
+Abl. Nr. 18/2015;
+Abl. Nr. 50/2015
+
+01.01.2015
 
 405.3
 - 12 -
 
+Anhang
 Anhang:
 Stufe
 
