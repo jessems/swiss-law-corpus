@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/873"
 title: "Ordonnance du 23 octobre 2013 sur les contributions à des cultures particulières dans la production végétale et sur le supplément pour les céréales (Ordonnance sur les contributions à des cultures particulières, OCCP)"
 short: "OCCP"
 lang: "fr"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/873/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-873-20140101-fr-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/873/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-873-20150101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ dans la production végétale
 910.17
 
 (Ordonnance sur les contributions à des cultures particulières, OCCP)
-du 23 octobre 2013 (Etat le 1er janvier 2014)
+du 23 octobre 2013. (Etat le 1er janvier 2015)
 
 Le Conseil fédéral suisse,
 vu les art. 54, al. 2, 170, al. 3, et 177, al. 1, de la loi du 29 avril 1998
@@ -185,50 +185,30 @@ Section 2
 
 Contributions
 
-Art. 5
+Art. 56
 
 Contributions
 
 La contribution à des cultures particulières, par hectare et par an, s’élève à:
 Francs
 
-a.
-
-pour le colza, le tournesol, les courges à huile, le lin oléagineux,
+a. pour le colza, le tournesol, les courges à huile, le lin oléagineux,
 le pavot et le carthame des teinturiers:
-
-700
-
-pour les plants de pommes de terre et les semences de maïs,
-de graminées fourragères et de légumineuses fourragères:
-
-700
-
-c.
-
-pour le soja:
-
-1000
-
-d.
-
-pour les féveroles, les pois protéagineux et les lupins destinés
-à l’affouragement (et les mélanges visés à l’art. 4, al. 2):
-
-1000
-
-e.
-
-pour les betteraves sucrières destinées à la fabrication de sucre:
-– jusqu’au 31 décembre 2014:
-– à partir du 1er janvier 2015:
-
-1600
-1400
-
-b.
-
+b. pour les plants de pommes de terre et les semences de maïs:
+c. pour les semences de graminées fourragères et de légumineuses
+fourragères:
+d. pour le soja:
+e. pour les féveroles, les pois protéagineux et les lupins destinés à
+l’affouragement (et les mélanges visés à l’art. 4, al. 2):
+f. pour les betteraves sucrières destinées à la fabrication de sucre:
 Art. 6
+
+700
+700
+1000
+1000
+1000
+1600
 
 Surfaces exploitées par tradition
 
@@ -237,15 +217,18 @@ Surfaces exploitées par tradition
 zone limitrophe étrangère sont identiques à ceux qui sont appliqués en Suisse.
 2 Les paiements directs de l’Union européenne (UE) octroyés en vertu du règlement
 
-(CE) no 73/20096 pour des surfaces exploitées par tradition dans la zone limitrophe
+(CE) no 73/20097 pour des surfaces exploitées par tradition dans la zone limitrophe
 étrangère sont soustraits des contributions à des cultures particulières, dans la
 mesure où ils ne sont pas déduits des paiements directs conformément à l’art. 54,
-al. 2, OPD7.
+al. 2, OPD8.
 
 6
-
 7
 
+8
+
+Nouvelle teneur selon le ch. I de l’O du 20 mai 2015, en vigueur depuis le 1er janv. 2015
+(RO 2015 1745).
 R (CE) no 73/2009 du Conseil du 19 janv. 2009 établissant des règles communes pour les
 régimes de soutien direct dans le cadre de la politique agricole commune et établissant
 certains régimes de soutien en faveur des agriculteurs et modifiant les R (CE) no
@@ -276,7 +259,7 @@ Demandes
 2 La demande doit être déposée à l’autorité désignée par le canton de domicile ou
 
 dans le cas de personnes morales, à l’autorité désignée par le canton d’établissement
-par l’exploitant d’une exploitation au sens de l’art. 6 OTerm8 ou d’une communauté
+par l’exploitant d’une exploitation au sens de l’art. 6 OTerm9 ou d’une communauté
 d’exploitation au sens de l’art. 10 OTerm, qui exploite l’entreprise le 31 janvier.
 3 La demande doit comprendre notamment les indications suivantes:
 
@@ -288,7 +271,7 @@ b.
 
 les données sur l’exploitation et les structures d’exploitation prévues pour le
 1er mai, selon l’ordonnance du 23 octobre 2013 sur les systèmes
-d’information dans le domaine de l’agriculture9;
+d’information dans le domaine de l’agriculture10;
 
 c.
 
@@ -318,7 +301,7 @@ b.
 
 si les demandes qui sont déposées électroniquement peuvent être munies
 d’une signature électronique qualifiée au sens de l’art. 2, let. c, de la loi du
-19 décembre 2003 sur la signature électronique10.
+19 décembre 2003 sur la signature électronique11.
 
 Art. 8
 
@@ -329,9 +312,9 @@ Délais de dépôt des demandes et échéances
 demande de contributions à des cultures particulières doit être adressée à
 l’autorité désignée par le canton compétent entre le 15 janvier et le 28 février.
 
-8
 9
 10
+11
 
 4
 
@@ -354,6 +337,9 @@ Obligation d’annoncer
 
 après le dépôt de la demande, l’exploitant doit l’annoncer par écrit à l’autorité désignée par le canton compétent. L’annonce doit avoir lieu avant les changements
 d’exploitation.
+1bis Si l’exploitant n’est pas en mesure de remplir les exigences relatives aux contri-
+
+butions à des cultures particulières qu’il a demandées, il doit le signaler immédiatement au service cantonal compétent.12
 2 Les
 
 changements de surfaces et de cultures principales intervenus après coup
@@ -400,7 +386,17 @@ données doivent correspondre aux versements selon les al. 1 et 2.
 4 L’OFAG contrôle les listes de versement établies par le canton et lui verse le
 
 montant total.
+12
+
+Introduit par le ch. I de l’O du 29 oct. 2014, en vigueur depuis le 1er janv. 2015
+(RO 2014 3963).
+
+5
+
+910.17
 Art. 13
+
+Promotion de l’agriculture en général
 
 Notification des décisions
 
@@ -408,12 +404,6 @@ Notification des décisions
 
 sur demande uniquement.
 2 Les cantons notifient à l’OFAG leurs décisions sur recours.
-
-5
-
-910.17
-
-Promotion de l’agriculture en général
 
 Section 4
 
@@ -428,7 +418,7 @@ Principe
 tation et apprécie l’état des cultures avant la récolte.
 2 La fréquence et la coordination des contrôles sont régies par l’ordonnance du
 
-23 octobre 2013 sur la coordination des contrôles dans les exploitations agricoles11.
+23 octobre 2013 sur la coordination des contrôles dans les exploitations agricoles13.
 3 Les contrôles sont en partie effectués sans préavis.
 
 Art. 15
@@ -449,9 +439,10 @@ Procédure lorsque des irrégularités sont constatées
 inexactes, que l’état des cultures n’est pas satisfaisant ou que le mode d’exploitation
 ou d’utilisation indiqué n’est pas respecté, ou si les acquéreurs lui signalent de tels
 faits, il en informe immédiatement l’exploitant.
-2 Si l’exploitant conteste les résultats du contrôle, il peut, dans les trois jours ouvra-
+2 Si l’exploitant conteste les résultats du contrôle, il peut, dans les trois jours ou-
 
-bles qui suivent, exiger que le canton procède à un nouveau contrôle de l’exploitation ou des champs dans les 48 heures.
+vrables qui suivent, exiger que le canton procède à un nouveau contrôle de
+l’exploitation ou des champs dans les 48 heures.
 3 La
 
 récolte ne peut avoir lieu dans le champ concerné qu’après ce deuxième
@@ -468,7 +459,7 @@ l’art. 165d de la loi du 29 avril 1998 sur l’agriculture.
 
 contrôles effectués sur son territoire et sur son activité de surveillance.
 
-11
+13
 
 6
 
@@ -480,115 +471,27 @@ Section 5
 
 Sanctions administratives
 
-Art. 18
+Art. 1814
 
-Principe
-
-910.17
-
-1 Les cantons réduisent ou refusent les contributions lorsque le requérant:
-
-a.
-
-donne, intentionnellement ou par négligence, des indications fausses;
-
-b.
-
-entrave le bon déroulement des contrôles;
-
-c.
-
-omet d’annoncer à temps les mesures qu’il entend appliquer;
-
-d.
-
-ne respecte pas les conditions ou les charges de la présente ordonnance;
-
-e.
-
-ne respecte pas les dispositions de la législation sur la protection des eaux,
-de l’environnement, de la nature et du paysage pertinentes pour l’agriculture.
-
-2 La réduction et le refus des contributions ne peuvent être envisagés en vertu de
-
-l’al. 1, let. e, que si l’infraction a été constatée par la voie d’une décision ayant force
-exécutoire.
-3 Si les infractions visées à l’al. 1 sont intentionnelles ou répétées, les cantons peu-
-
-vent refuser le versement des contributions pendant cinq ans au maximum.
-Art. 19
-
-Indications erronées
-
-1 Quiconque donne, intentionnellement ou par négligence, des indications fausses est
-
-exclu des contributions liées à la mesure.
-2 Toute récidive conduit au refus de l’ensemble des contributions à des cultures
-
-particulières.
-Art. 20
-
-Indications erronées concernant les surfaces
-
-1 Si un contrôle fait apparaître une surface inférieure à celle qui avait été annoncée
-
-pour l’octroi des contributions, les contributions sont réduites comme suit:
-a.
-
-si l’écart est inférieur à 5 % de la surface effective ou de 25 ares au plus, les
-contributions sont réduites à hauteur du montant correspondant à la surface
-effective;
-
-b.
-
-si l’écart se situe entre 5 et 20 % de la surface effective, ou est supérieur à
-25 ares, mais de 1 hectare au plus, les contributions sont réduites à hauteur
-du montant correspondant à la surface effective, moins la contribution versée
-en trop sur la base de l’indication erronée;
-
-c.
-
-si l’écart est supérieur à 20 % de la surface effective ou supérieur à 1 hectare, les contributions à des cultures particulières sont intégralement refusées
-pour la surface concernée.
-
-2 Si un contrôle fait apparaître une surface supérieure à celle qui avait été annoncée
-
-pour l’octroi des contributions, aucune contribution n’est versée pour la surface
-excédentaire.
-
-7
+Réduction et refus des contributions
 
 910.17
 
-Promotion de l’agriculture en général
+1 Les cantons réduisent ou refusent les contributions conformément à l’annexe.
+2 Ils établissent un rapport annuel relatif aux décisions de réduction ou de refus de
 
-3 L’indication répétée d’une surface excédentaire dans les quatre ans, indépendam-
+contributions qu’ils ont prises. L’enregistrement complet dans le système d’information pour les données de contrôles visées à l’art. 165d LAgr tient lieu de rapport.
+Art. 1915
 
-ment de son emplacement dans l’exploitation, entraîne le refus de l’ensemble des
-contributions à des cultures particulières.
-Art. 21
+Force majeure
 
-Entraves aux contrôles
+1 Si, pour cause de force majeure, les exigences des prestations écologiques requises
 
-1 En
+ne peuvent pas être remplies ou la demande est déposée en retard, le canton peut
+renoncer à la réduction ou au refus des contributions à des cultures particulières.
+2 Sont notamment considérés comme cas de force majeure:
 
-cas d’entraves aux contrôles, les contributions sont réduites de 10 %, de
-200 francs au moins, mais de 1000 francs au plus.
-
-2 Un refus des contrôles entraîne la suppression des contributions pour la mesure
-
-concernée.
-Art. 22
-
-Dépôt de la demande ou annonce tardifs
-
-1 En cas de dépôt de la demande ou d’annonce tardifs, les contributions sont réduites
-
-de 10 %, mais de 200 francs au moins et de 1000 francs au plus.
-2 Sont exceptés les cas de force majeure. Sont notamment considérés comme cas de
-
-force majeure:
-a.
+a
 
 le décès de l’exploitant;
 
@@ -603,65 +506,13 @@ une catastrophe naturelle majeure ou un événement grave dont la cause n’est
 pas imputable à l’exploitant et qui occasionne d’importants dommages sur la
 surface de l’exploitation.
 
-3 Aucune
+3 Les cas de force majeure et les preuves afférentes doivent être communiqués, par
 
-contribution n’est versée si un contrôle adéquat n’est plus possible,
-notamment en raison d’un dépassement de délai.
-Art. 23
+écrit, à l’autorité cantonale compétente dans un délai de dix jours à partir du moment
+où ils ont été constatés.
+4 Les cantons règlent la procédure.
 
-Non-respect des conditions et des charges
-
-Quiconque ne respecte pas les conditions et les charges et ne le signale pas à
-l’autorité compétente désignée par le canton est exclu du droit aux contributions
-auxquelles donne droit la mesure, pour l’année en cours et l’année suivante.
-Art. 24
-
-Infractions aux dispositions de la législation sur la protection
-des eaux, de l’environnement, de la nature et du paysage
-
-1 En cas d’infractions aux dispositions de la législation sur la protection des eaux, de
-
-l’environnement, de la nature et du paysage, applicables à l’agriculture, les contributions sont réduites à raison des pourcentages suivants:
-Infraction par négligence
-
-Dol éventuel
-
-Infraction intentionnelle
-
-Infraction unique
-sans effets durables
-
-5 %, min. 200 fr.,
-max. 500 fr.
-
-15 %, min. 200 fr.,
-max. 1500 fr.
-
-25 %, min. 200 fr.,
-max. 2500 fr.
-
-Infraction unique
-avec effets durables
-
-10 %, min. 200 fr.,
-max. 1000 fr.
-
-25 %, min. 200 fr.,
-max. 2500 fr.
-
-50 %, min. 200 fr.,
-max. 10 000 fr.
-
-8
-
-O sur les contributions à des cultures particulières
-
-910.17
-
-2 En cas de récidive dans les quatre ans, la réduction est doublée. La récidive d’une
-
-infraction intentionnelle dans un délai de quatre ans entraîne l’exclusion du droit aux
-contributions.
+Art. 20 à 2416
 
 Section 6
 
@@ -676,11 +527,26 @@ Exécution
 pas aux cantons.
 2 Il surveille l’exécution dans les cantons.
 
+14
+15
+16
+
+Nouvelle teneur selon le ch. I de l’O du 29 oct. 2014, en vigueur depuis le 1er janv. 2015
+(RO 2014 3963).
+Nouvelle teneur selon le ch. I de l’O du 29 oct. 2014, en vigueur depuis le 1er janv. 2015
+(RO 2014 3963).
+Abrogés par le ch. I de l’O du 29 oct. 2014, avec effet au 1er janv. 2015 (RO 2014 3963).
+
+7
+
+910.17
 Art. 26
+
+Promotion de l’agriculture en général
 
 Abrogation d’un autre acte
 
-L’ordonnance du 7 décembre 1998 sur les contributions à la culture des champs12 est
+L’ordonnance du 7 décembre 1998 sur les contributions à la culture des champs17 est
 abrogée.
 Art. 27
 
@@ -688,7 +554,7 @@ Dispositions transitoires
 
 1 Les dispositions de l’ordonnance du 7 décembre 1998 sur les contributions à la
 
-culture des champs13 s’appliquent pour les délais des relevés de données et les jours
+culture des champs18 s’appliquent pour les délais des relevés de données et les jours
 de référence en 2014.
 2 En ce qui concerne les sociétés de personnes qui ont obtenu en 2013 des contribu-
 
@@ -700,18 +566,317 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2014.
 
-12
-13
+17
+18
+
+8
 
 [RO 1999 393 1698, 2001 250 2507, 2003 5345, 2006 885 4829, 2007 6175,
 2008 3809 5821, 2009 2575 ch. II 2, 2010 5855 ch. II 2, 2011 5297 annexe 2 ch. 5]
 [RO 1999 393 1698, 2001 250 2507, 2003 5345, 2006 885 4829, 2007 6175,
 2008 3809 5821, 2009 2575 ch. II 2, 2010 5855 ch. II 2, 2011 5297 annexe 2 ch. 5]
+
+910.17
+
+O sur les contributions à des cultures particulières
+
+Annexe19
+(art. 18, al. 1)
+
+Réduction des contributions à des cultures particulières
+1
+
+Généralités
+
+1.1
+
+Si des manquements sont constatés, les contributions pour une année donnée
+sont réduites au moyen de déductions de montants forfaitaires, de montants
+par unité, d’un pourcentage de la contribution concernée ou d’un pourcentage de l’ensemble des contributions à des cultures particulières. La réduction d’une contribution peut être plus élevée que le droit aux contributions;
+dans ce cas, le montant est déduit d’autres contributions. Les réductions ne
+peuvent cependant pas dépasser la totalité des contributions à des cultures
+particulières pour une année.
+
+1.2
+
+Il y a récidive lorsque le même manquement ou un manquement analogue
+portant sur le même point de contrôle a déjà été constaté lors d’un contrôle
+réalisé auprès du même exploitant pour la même année de contributions ou
+les trois années de contributions précédentes.
+
+1.3
+
+Dans le cas de documents incomplets, manquants, inutilisables ou invalides,
+les cantons et les organes de contrôle peuvent fixer des délais pour fournir
+ces documents. Cela ne concerne pas:
+a. les carnets des prés / calendriers des prairies;
+b. les carnets des champs / fiches de cultures.
+
+1.4
+
+S’il est impossible d’effectuer un contrôle en raison de documents incomplets, manquants, inutilisables ou invalides concernant un point de contrôle,
+il convient d’appliquer, en plus des réductions pour les documents concernés, des réductions pour les points de contrôle qui n’ont pas pu être évalués
+en raison du manque d’informations.
+
+1.5
+
+Le canton ou l’organe de contrôle peut facturer à l’exploitant les frais supplémentaires engendrés par la présentation tardive des documents.
+
+1.6
+
+Dans des situations spéciales justifiées, et si la somme de toutes les réductions est supérieure à 20 % de l’ensemble des contributions à des cultures
+particulières de l’année concernée, le canton peut augmenter ou diminuer les
+réductions de 25 % au maximum. Il notifie ces décisions à l’OFAG.
+
+1.7
+
+Si les infractions ont lieu de manière intentionnelle ou répétée, les cantons
+peuvent refuser le versement des contributions pendant cinq ans au maximum.
+
+19
+
+Introduite par le ch. II de l’O du 29 oct. 2014 (RO 2014 3963). Mise à jour selon le ch. II
+de l’O du 20 mai 2015, en vigueur depuis le 1er janv. 2015 (RO 2015 1745).
 
 9
 
 910.17
 
+Promotion de l’agriculture en général
+
+2
+
+Réduction des contributions
+
+2.1
+
+Les dispositions selon l’annexe 8, ch. 2.2.1 à 2.2.6 de l’ordonnance du
+23 octobre 2013 sur les paiements directs (OPD)20 s’appliquent pour autant
+que les réductions ne concernent pas ou pas complètement les paiements directs. Si le nombre de points selon l’annexe 8, ch. 2.2 ou 2.3, OPD est de
+110 ou plus, aucune contribution aux cultures particulières n’est versée.
+
+2.2
+
+Les dispositions selon l’annexe 8, ch. 2.11.1, 2.11.2 et 2.11.4, OPD
+s’appliquent. La réduction s’élève à 500 francs pour la première infraction.
+En cas de récidive, elle correspond à 25 % du total des contributions aux cultures particulières, mais au maximum à 3000 francs.
+
+2.3
+
+Les réductions selon les ch. 2.4 à 2.8 correspondent à un montant forfaitaire,
+un montant par unité, un pourcentage de la contribution aux cultures particulières concernée ou à un pourcentage du total des contributions aux cultures
+particulières. Si les indications selon les ch. 2.5, 2.6 et 2.8 sont corrigées, le
+versement des contributions est effectué selon les indications correctes.
+
+2.4
+
+Dépôt de la demande
+
+2.5
+
+Manquement relatif au point de contrôle
+
+Réduction ou mesure
+
+a. Dépôt tardif de la demande, première constatation
+le contrôle peut être effecpremier et deuxième
+tué régulièrement
+cas de récidive
+à partir du troisième
+cas de récidive
+
+100 fr.
+200 fr.
+
+b. Dépôt tardif de la demande,
+le contrôle ne peut pas être
+effectué régulièrement
+
+100 % de la contribution
+aux cultures particulières
+concernée
+
+c. Demande incomplète ou
+imparfaite
+
+Délai pour compléter ou
+rectifier
+
+Indications spécifiques, cultures, récolte et utilisation
+Manquement relatif au point de contrôle
+
+a. Cultures donnant droit à
+des contributions aux cultures particulières
+
+20
+
 10
 
+100 % de la contribution
+aux cultures particulières
+concernée
+
+RS 910.13
+
+Réduction
+
+Les variétés et cultures
+présentes ne correspondent pas avec la déclaration
+La culture n’a pas été
+récoltée ou n’a pas été
+récoltée à maturité (au
+bon moment) et n’a pas
+été transformée de manière usuelle (utilisation
+aux plans agricole,
+technique ou industriel)
+
+Correction tenant compte
+de l’indication correcte et,
+en plus, 500 fr.
+120 % de la contribution
+aux cultures particulières
+concernée
+
+910.17
+
+O sur les contributions à des cultures particulières
+
+Manquement relatif au point de contrôle
+
+Réduction
+
+b. Contrat pour la livraison de
+sucre
+
+Le contrat pour la livrai- 100 % de la contribution
+son de sucre fait défaut aux cultures particulières
+pour les betteraves
+sucrières
+Correction tenant compte
+Quantité contractuelle
+de l’indication correcte
+divergente
+
+c. Surface contractuelle de
+production de semences
+
+Indication trop basse
+Indication trop élevée
+
+2.6
+
+Indications concernant les dimensions des surfaces donnant droit à des
+contributions à des cultures particulières
+Manquement relatif au point de contrôle
+
+L’indication de la dimension
+de la surface n’est pas correcte
+
+Réduction
+
+Indication trop basse
+Indication trop élevée
+
+2.7
+
+Correction tenant compte
+de l’indication correcte
+Correction tenant compte
+de l’indication correcte et,
+en plus, réduction correspondant à la différence
+(indication déclarée moins
+indication correcte)
+
+Correction tenant compte
+de l’indication correcte
+Correction tenant compte
+de l’indication correcte et,
+en plus, réduction correspondant à la différence
+(indication déclarée moins
+indication correcte)
+
+Contrôles effectués dans l’exploitation
+Manquement relatif au point de contrôle
+
+Réduction
+
+a. les contrôles sont empêchés; Manque de coopération
+le manque de coopération
+ou menaces proférées
+ou les menaces proférées
+dans le domaine des
+entrainent un surcroît de
+PER ou de la protection
+travail
+des animaux
+Autres domaines en
+relation avec les
+contributions aux
+cultures particulières
+
+10 % du total des contributions aux cultures
+particulières, au min.
+500 fr., au max. 10 000 fr.
+
+b. entrave aux contrôles
+
+100 % de l’ensemble des
+contributions aux cultures
+particulières
+120 % de la contribution
+aux cultures particulières
+concernée
+
+Entrave dans le domaine
+des PER ou de la protection des animaux
+Autres domaines en
+relation avec les
+contributions aux
+cultures particulières
+
+10 % des contributions
+aux cultures particulières
+concernées, au min.
+200 fr., au max. 2000 fr.
+
+11
+
+910.17
+2.8
+
+12
+
 Promotion de l’agriculture en général
+
+Exploitation au sein de l’entreprise agricole
+Manquement relatif au point de contrôle
+
+Réduction
+
+a. La surface n’est pas exploi- L’exploitation agricole
+tée par l’entreprise agricole. a mis la surface à la
+Les risques et périls
+disposition d’un autre
+concernant la surface
+exploitant (gratuitement
+ne sont pas assumés par
+ou contre rémunération)
+l’exploitation agricole
+(art. 16 OTerm [RS 910.91])
+
+Correction conforme à
+l’indication correcte et, en
+plus, 500 fr./ha de la
+surface concernée
+
+b. Les surfaces ne sont pas
+exploitées à des fins
+agricoles (art. 16 OTerm)
+
+Exclusion de la surface de
+la SAU, pas de contributions pour cette surface
+
+La surface n’est pas
+exploitée, est fortement
+envahie par les mauvaises herbes ou laissée
+en friche
