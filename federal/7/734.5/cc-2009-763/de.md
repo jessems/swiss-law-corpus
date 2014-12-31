@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/763"
 title: "Verordnung vom 18. November 2009 über die elektromagnetische Verträglichkeit (VEMV)"
 short: "VEMV"
 lang: "de"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/763/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-763-20100101-de-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/763/20150101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-763-20150101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 734.5
 
 (VEMV)
-vom 18. November 2009 (Stand am 1. Januar 2010)
+vom 18. November 2009 (Stand am 1. Januar 2015)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 3 des Elektrizitätsgesetzes vom 24. Juni 19021 (EleG),
@@ -142,7 +142,7 @@ d.
 Bausätze, die von Funkamateuren zusammenzubauen sind, und handelsübliche Geräte, die von Funkamateuren zur Nutzung durch Funkamateure
 umgebaut werden;
 
-Elektromagnetische Verträglichkeit
+Elektromagnetische Verträglichkeit. V
 
 e.
 
@@ -208,8 +208,8 @@ vermutet, dass die grundlegenden Anforderungen erfüllt sind.
 SR 510.10
 SR 120
 SR 121
-Die bezeichneten Normen können beim Schweizerischen Informationszentrum
-für technische Regeln bezogen werden; abrufbar unter http://www.snv.ch.
+Die bezeichneten Normen können bei der Schweizerischen Normenvereinigung
+bezogen werden; abrufbar unter www.snv.ch.
 
 3
 
@@ -279,7 +279,7 @@ Bestimmungen dieser Verordnung erklärt werden;
 Weil es sich bei den Herstellern zur Hauptsache um juristische Personen handelt, wird
 hier nur die männliche Form verwendet.
 
-Elektromagnetische Verträglichkeit
+Elektromagnetische Verträglichkeit. V
 
 d.
 
@@ -424,7 +424,7 @@ Stelle den schweizerischen Anforderungen genügen (Art. 18 Abs. 2 THG).
 
 SR 946.512
 
-Elektromagnetische Verträglichkeit
+Elektromagnetische Verträglichkeit. V
 
 734.5
 
@@ -447,6 +447,15 @@ b.
 
 die Vorkehrungen, die bei dessen Einbau in die Anlage zu treffen sind, damit deren Konformität nicht beeinträchtigt wird.
 
+3a. Abschnitt:10 Erstellen von Geräten und ortsfesten Anlagen
+Art. 16a
+1 Bei der Inbetriebnahme eines Gerätes oder einer ortsfesten Anlage müssen die
+
+Anweisungen des Herstellers eingehalten werden.
+2 Nimmt ein Dienstleistungserbringer ein Gerät oder eine ortsfeste Anlage in Be-
+
+trieb, so muss er die anerkannten Regeln der Technik einhalten.
+
 4. Abschnitt: Ausstellung und Vorführung
 Art. 17
 1 Wer ein Gerät oder eine ortsfeste Anlage ausstellt oder vorführt, die den Vorausset-
@@ -457,6 +466,17 @@ darf, wenn sie mit dieser Verordnung in Übereinstimmung gebracht worden ist.
 
 Vermeidung elektromagnetischer Störungen getroffen worden sind.
 
+10
+
+Eingefügt durch Ziff. I der V vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 4159).
+
+7
+
+734.5
+
+Elektrische Anlagen
+
 5. Abschnitt: Inverkehrbringen gebrauchter Geräte
 Art. 18
 1 Gebrauchte Geräte dürfen nur in Verkehr gebracht werden, wenn sie die zum
@@ -465,12 +485,6 @@ Zeitpunkt ihres ersten Inverkehrbringens gültigen Anforderungen erfüllen.
 2 Gebrauchte Geräte, in denen für ihre Funktion wichtige Bauteile geändert wurden,
 
 unterliegen den gleichen Bestimmungen wie neue Geräte.
-
-7
-
-734.5
-
-Elektrische Anlagen
 
 6. Abschnitt: Kontrolle
 Art. 19
@@ -519,16 +533,20 @@ Grund zur Annahme besteht, dass eine ortsfeste Anlage den geltenden
 Vorschriften nicht entspricht, kann das BAKOM von der Besitzerin oder vom Besitzer verlangen, dass sie oder er die Konformität der Anlage mit den grundlegenden
 Anforderungen nachweist. Es kann zu diesem Zweck auch eine Überprüfung der
 Anlage verlangen.
+
+8
+
+Elektromagnetische Verträglichkeit. V
+
 Art. 21
+
+734.5
 
 Prüfungen
 
 1 Das BAKOM kann ein Gerät oder eine ortsfeste Anlage von einer Prüfstelle prüfen
 
-lassen, wenn:
-
-8
-
+lassen, wenn:11
 a.
 
 die verlangten Dokumente und Informationen nicht innerhalb der festgelegten Frist vorgelegt werden;
@@ -536,10 +554,6 @@ die verlangten Dokumente und Informationen nicht innerhalb der festgelegten Fris
 b.
 
 aus der Konformitätserklärung nicht klar ersichtlich ist, ob das Gerät die verlangten Anforderungen erfüllt;
-
-Elektromagnetische Verträglichkeit
-
-734.5
 
 c.
 
@@ -594,12 +608,83 @@ d.
 
 eine Anpassung des Gerätes oder der ortsfesten Anlage verlangen.
 
-3 Treten trotz Beachtung der anerkannten Regeln der Technik störende oder gefähr-
+3 Es kann diese Massnahmen veröffentlichen oder im Internet zugänglich machen.12
 
-liche Beeinflussungen auf, so ordnet das BAKOM die geeigneten Massnahmen an
-und entscheidet über die Verteilung der Kosten unter den Beteiligten.
-4 Es kann die getroffenen Massnahmen veröffentlichen.
+11
+12
 
+Fassung gemäss Ziff. I der V vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 4159).
+Fassung gemäss Ziff. I der V vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 4159).
+
+9
+
+734.5
+
+Elektrische Anlagen
+
+4 Es
+
+kann die Bevölkerung über die technische Nichtkonformität eines Gerätes
+informieren, insbesondere wenn es nicht möglich ist, alle für das Inverkehrbringen
+verantwortlichen Personen zu identifizieren oder wenn diese zu zahlreich sind. Zu
+diesem Zweck veröffentlicht es insbesondere folgende Informationen im Internet
+oder in anderer Form:
+a.
+
+die getroffenen Massnahmen;
+
+b.
+
+den bestimmungsgemässe Gebrauch des Gerätes;
+
+c.
+
+die Kennzeichnung und andere Informationen, die eine Identifizierung erlauben, wie Hersteller, Marke und Typ;
+
+d.
+
+Fotografien des Gerätes und dessen Verpackung;
+
+e.
+
+das Datum der Verfügung betreffend Nichtkonformität.13
+
+Art. 22a14
+
+Störungen
+
+1 Das BAKOM versucht auf Verlangen, die Ursache einer Störung zu ermitteln.
+2 Um die Herkunft einer Störung zu ermitteln, hat das BAKOM Zugang zu allen
+
+Geräten und ortsfesten Anlagen.
+3 Das BAKOM entscheidet über die zu ergreifenden Massnahmen, um die Störung
+
+zu beheben, sowie gegebenenfalls über die Verteilung der Kosten dieser Massnahmen.
+4 Die Betreiberin oder der Betreiber des gestörten Geräts oder der gestörten ortsfes-
+
+ten Anlage muss die erforderlichen Massnahmen selbst ergreifen, wenn das Gerät
+oder die Anlage:
+a.
+
+nicht dem Stand der Technik entspricht;
+
+b.
+
+nicht gemäss den Anweisungen des Herstellers und den anerkannten Regeln
+der Technik in Betrieb genommen wurde; oder
+
+c.
+
+im Widerspruch zu den Nutzungseinschränkungen (Art. 14 Abs. 1 Bst. c)
+benutzt worden ist.
+
+5 Das BAKOM erhebt eine Gebühr für die entstandenen Ermittlungskosten bei der
+
+Betreiberin oder dem Betreiber des störenden oder gestörten Geräts beziehungsweise
+der störenden oder gestörten ortsfesten Anlage, wenn die Ursache der Störung in
+einer Tatsache nach Absatz 4 liegt.
 Art. 23
 
 Gebühren
@@ -607,23 +692,29 @@ Gebühren
 1 Das BAKOM erhebt Gebühren für die Verfügungen, die es in Erfüllung seiner
 
 Kontrollaufgabe erlässt.
+
+13
+14
+
+10
+
+Fassung gemäss Ziff. I der V vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 4159).
+Eingefügt durch Ziff. I der V vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 4159).
+
+Elektromagnetische Verträglichkeit. V
+
+734.5
+
 2 Die
 
 Gebühren werden nach Artikel 2 der Fernmeldegebührenverordnung vom
-7. Dezember 200710 erhoben.
+7. Dezember 200715 erhoben.
 
 3 Bei der Festsetzung der Gebühr werden insbesondere die Kosten für den Beizug
 
 Dritter nach Artikel 21 als Auslagen gesondert berechnet.
-10
-
-SR 784.106.12
-
-9
-
-734.5
-
-Elektrische Anlagen
 
 7. Abschnitt: Schlussbestimmungen
 Art. 24
@@ -647,11 +738,16 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2010 in Kraft.
 
-10
+15
 
-Elektromagnetische Verträglichkeit
+SR 784.106.12
+
+11
 
 734.5
+
+Elektrische Anlagen
+
 Anhang 1
 (Art. 8 Abs. 1)
 
@@ -686,12 +782,11 @@ Der Hersteller trifft alle Massnahmen, die erforderlich sind, damit die Geräte
 in Übereinstimmung mit den in Ziffer 3 genannten technischen Unterlagen
 und mit den Anforderungen nach dieser Verordnung gefertigt werden.
 
-11
+12
+
+Elektromagnetische Verträglichkeit. V
 
 734.5
-
-Elektrische Anlagen
-
 Anhang 2
 (Art. 8 Abs. 2)
 
@@ -714,56 +809,15 @@ Anforderungen von ihr zu bewerten sind.
 
 Die Konformitätsbewertungsstelle prüft die technischen Unterlagen und
 bewertet, ob (in diesen Unterlagen) in angemessener Weise nachgewiesen
-wird, dass die Anforderungen, die Gegenstand der Bewertung sind, eingehalten wurden. Bestätigt sich die Übereinstimmung des Gerätes mit den
-Anforderungen, so erstellt die Konformitätsbewertungsstelle eine Erklärung
-für den Hersteller oder seinen in der Schweiz niedergelassenen Bevollmächtigten, in der die Übereinstimmung des Geräts mit den Anforderungen bestätigt wird. Diese Erklärung beschränkt sich auf diejenigen Aspekte der grundlegenden Anforderungen, die von der Konformitätsbewertungsstelle
-bewertet wurden.
+wird, dass die Anforderungen, die Gegenstand der Bewertung sind, eingehalten wurden. Bestätigt sich die Übereinstimmung des Gerätes mit den Anforderungen, so erstellt die Konformitätsbewertungsstelle eine Erklärung für
+den Hersteller oder seinen in der Schweiz niedergelassenen Bevollmächtigten, in der die Übereinstimmung des Geräts mit den Anforderungen bestätigt
+wird. Diese Erklärung beschränkt sich auf diejenigen Aspekte der grundlegenden Anforderungen, die von der Konformitätsbewertungsstelle bewertet
+wurden.
 
 4
 
 Der Hersteller fügt die Erklärung der Konformitätsbewertungsstelle, dass
 das Gerät mit den Anforderungen übereinstimmt, den technischen Unterlagen hinzu.
-
-12
-
-734.5
-
-Elektromagnetische Verträglichkeit
-
-Anhang 3
-(Art. 24)
-
-Aufhebung und Änderung bisherigen Rechts
-I
-Die Verordnung vom 9. April 199711 über die elektromagnetische Verträglichkeit
-wird aufgehoben.
-II
-Die nachstehenden Verordnungen werden wie folgt geändert:
-
-1. Organisationsverordnung vom 6. Dezember 199912
-für das Eidgenössische Departement für Umwelt, Verkehr,
-Energie und Kommunikation
-Art. 11 Abs. 3 Bst. e
-…
-
-2. Schwachstromverordnung vom 30. März 199413
-Art. 5 Abs. 5
-…
-
-3. Verordnung vom 7. Dezember 199214 über das Eidgenössische
-Starkstrominspektorat
-Art. 2 Abs. 1 Bst. k
-Aufgehoben
-
-11
-12
-13
-14
-
-[AS 1997 1008, 2000 762 Ziff. I 6 3012 Ziff. I Art. 34 Abs. 3]
-SR 172.217.1. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
-SR 734.1. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
-SR 734.24
 
 13
 
@@ -771,36 +825,21 @@ SR 734.24
 
 Elektrische Anlagen
 
-4. Verordnung vom 9. April 199715 über elektrische
-Niederspannungserzeugnisse
-Art. 1 Abs. 3
-…
-Art. 4 Abs. 1
-…
+Anhang 3
+(Art. 24)
 
-5. Niederspannungs-Installationsverordnung vom 7. November 200116
-Art. 4 Abs. 3
-…
+Aufhebung und Änderung bisherigen Rechts
+I
+Die Verordnung vom 9. April 199716 über die elektromagnetische Verträglichkeit
+wird aufgehoben.
+II
+Die nachstehenden Verordnungen werden wie folgt geändert:
+…17
 
-6. Verordnung vom 5. Dezember 199417 über elektrische Anlagen
-von Bahnen
-Art. 6 Abs. 4
-…
-
-7. Verordnung vom 14. Juni 200218 über Fernmeldeanlagen
-Art. 6 Abs. 3
-…
-Art. 13 Abs. 5 und 14 Abs. 3
-Aufgehoben
-
-15
 16
 17
-18
 
 14
 
-SR 734.26. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-SR 734.27. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
-SR 734.42. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
-SR 784.101.2. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
+[AS 1997 1008, 2000 762 Ziff. I 6 3012 Ziff. I Art. 34 Abs. 3]
+Die Änderungen können unter AS 2009 6243 konsultiert werden.
