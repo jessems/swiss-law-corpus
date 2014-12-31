@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "381.4"
 title: "Gesetz über die soziale Sicherung und Integration von Menschen mit Behinderung"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/381.4/versions/971/show_as_json"
+version: "2015-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/381.4/versions/1758/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17084"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die soziale Sicherung und Integration von Menschen mit Behinderu
 
 (BehG)
 
-vom 07.08.2012 (Stand 01.01.2013)
+vom 07.08.2012 (Stand 01.01.2015)
 
 Der Kantonsrat des Kantons St.Gallen
 
@@ -209,7 +209,7 @@ als Gesetz:[^5]
 
 <sup>2</sup> Die Pensionstaxe der Leistungsnutzenden dient der Deckung von Verwaltungskosten und Aufwendungen für Grundbetreuung, Verpflegung und Unterkunft. Die Regierung kann durch Verordnung für bestimmte Leistungen die Kostenbeteiligung der Leistungsnutzenden beschränken.
 
-<sup>3</sup> Bei Aufenthalt von Minderjährigen in anerkannten Einrichtungen übernimmt die Wohnsitzgemeinde die Pensionstaxe, soweit diese nicht durch Leistungen der Sozialversicherungen oder durch Beiträge der Unterhaltspflichtigen gedeckt sind.
+<sup>3</sup> …\*
 
 ###### Art. 21 d) Schwankungsfonds
 
@@ -347,12 +347,14 @@ nGS 47-139
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 47-139 | 07.08.2012 | 01.01.2013 |
+| Art. 20, Abs. 3 | aufgehoben | 2014-061 | 19.11.2013 | 01.01.2015 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
 | Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
 |---|---|---|---|---|
 | 07.08.2012 | 01.01.2013 | Erlass | Grunderlass | 47-139 |
+| 19.11.2013 | 01.01.2015 | Art. 20, Abs. 3 | aufgehoben | 2014-061 |
 
 [^1]: ABl 2012, 425 ff.
 [^2]: sGS 111.1.
