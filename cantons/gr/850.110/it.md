@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "850.110"
 title: "Verordnung über die amtlichen Schätzungen"
 lang: "it"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/41104/it"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/41110/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7874"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 850.110
 
 Ordinanza sulle stime ufficiali (OStim)
-del 19 dicembre 2006 (stato 1 gennaio 2012)
+del 19 dicembre 2006 (stato 1 gennaio 2015)
 
 emanata dal Governo il 19 dicembre 2006
 visto l'art. 4 della legge sulle stime ufficiali 1)
@@ -171,14 +171,18 @@ Per le stime che richiedono cognizioni specifiche possono essere chiamati a cons
 Art. 9
 Introduzione
 1
-I proprietari, l'Assicurazione fabbricati 1) e le autorità fiscali cantonali possono richiedere in ogni momento, per iscritto e a proprie spese, una nuova stima del fondo
-al competente circondario di stima.
+I proprietari, l'Assicurazione fabbricati dei Grigioni, le autorità fiscali cantonali e
+comunali possono richiedere in ogni momento, per iscritto e a proprie spese, una
+nuova stima del fondo al competente circondario di stima. *
 2
 Se i proprietari omettono di richiedere per il loro fabbricato la stima entro sei mesi
 dall'ultimazione di lavori edilizi importanti, il fondo deve essere stimato d'ufficio o
 su proposta del comune.
 3
-Sono considerati importanti i lavori di trasformazione e di rinnovo se l'importo impiegato supera il 15 percento del valore a nuovo o 300 000 franchi. *
+Sono considerati importanti i lavori di trasformazione e di rinnovo se l'importo impiegato per fabbricato: *
+a) * supera 100 000 franchi e ammonta a più del 15 per cento del valore a nuovo
+indicizzato del fabbricato;
+b) * supera 500 000 franchi.
 Art. 10
 Ispezione
 1
@@ -214,12 +218,7 @@ Valore a nuovo
 1
 Il valore a nuovo corrisponde alle spese necessarie per la costruzione nello stesso
 luogo di un fabbricato uguale per genere, dimensioni e strutturazione.
-
-1)
-
 4
-
-Ora Assicurazione fabbricati dei Grigioni
 
 850.110
 Art. 12
@@ -644,6 +643,10 @@ Decisione
 28.06.2011
 15.11.2011
 15.11.2011
+02.12.2014
+02.12.2014
+02.12.2014
+02.12.2014
 
 Entrata in vigore
 01.01.2007
@@ -657,6 +660,10 @@ Entrata in vigore
 01.08.2011
 01.01.2012
 01.01.2012
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
 
 Elemento
 atto normativo
@@ -670,6 +677,10 @@ Art. 41 cpv. 1, b)
 Art. 41 cpv. 1, d)
 Art. 7
 Art. 7 cpv. 1
+Art. 9 cpv. 1
+Art. 9 cpv. 3
+Art. 9 cpv. 3, a)
+Art. 9 cpv. 3, b)
 
 Cambiamento
 prima versione
@@ -683,9 +694,16 @@ modifica
 modifica
 modifica titolo
 modifica
+modifica
+modifica
+introduzione
+introduzione
 
 Rimando AGS
--
+2014-034
+2014-034
+2014-034
+2014-034
 
 13
 
@@ -698,7 +716,11 @@ Art. 5
 Art. 6 cpv. 4
 Art. 7
 Art. 7 cpv. 1
+Art. 9 cpv. 1
 Art. 9 cpv. 3
+Art. 9 cpv. 3
+Art. 9 cpv. 3, a)
+Art. 9 cpv. 3, b)
 Art. 40 cpv. 2
 Art. 41 cpv. 1, a)
 Art. 41 cpv. 1, b)
@@ -713,7 +735,11 @@ Decisione
 28.10.2008
 15.11.2011
 15.11.2011
+02.12.2014
 28.06.2011
+02.12.2014
+02.12.2014
+02.12.2014
 28.06.2011
 28.06.2011
 28.06.2011
@@ -726,7 +752,11 @@ Entrata in vigore
 01.01.2009
 01.01.2012
 01.01.2012
+01.01.2015
 01.08.2011
+01.01.2015
+01.01.2015
+01.01.2015
 01.08.2011
 01.08.2011
 01.08.2011
@@ -742,11 +772,19 @@ modifica
 modifica
 modifica
 modifica
+introduzione
+introduzione
+modifica
+modifica
 modifica
 modifica
 modifica
 
 Rimando AGS
+2014-034
+2014-034
+2014-034
+2014-034
 -
 
 850.110-A1
