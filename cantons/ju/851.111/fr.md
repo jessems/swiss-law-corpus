@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "851.111"
 title: "Arrêté portant adaptation des limites de revenu et de fortune ainsi que du montant maximal des avances en matière d'avance et de versement provisionnel de contributions d'entretien"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/45268/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/45270/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8436"
 format: "pdf"
 ---
@@ -32,28 +32,28 @@ arrête :
 
 Article premier 1 Les limites de revenu et de fortune pour les avances totales
 et partielles sont adaptées comme il suit :
-déduction maximale pour frais de garde
+ déduction maximale pour frais de garde
 (art. 2, lettre a, OARPA)
-limite de revenu, en général (art. 3, al. 1, OARPA)
-majorations (art. 3, al. 2, OARPA) :
+ limite de revenu, en général (art. 3, al. 1, OARPA)
+ majorations (art. 3, al. 2, OARPA) :
 a) pour les deux premiers enfants, par enfant
 b) pour les troisième et quatrième enfants, par enfant
 c) dès le cinquième enfant, par enfant
-majoration de la limite de revenu pour les couples
+ majoration de la limite de revenu pour les couples
 (art. 3, al. 3, OARPA)
-limite de revenu, pour les enfants (art. 3, al. 4, OARPA)
-franchise sur les revenus de l'enfant à charge
+ limite de revenu, pour les enfants (art. 3, al. 4, OARPA)
+ franchise sur les revenus de l'enfant à charge
 (art. 4, al. 1, OARPA)
-limite de fortune, en général (art. 5, al. 1, OARPA)
-limite de fortune, pour les enfants (art. 5, al. 1, OARPA)
+ limite de fortune, en général (art. 5, al. 1, OARPA)
+ limite de fortune, pour les enfants (art. 5, al. 1, OARPA)
 
 2 127 francs;
-3 195 francs5);
-836 francs5);
-557 francs5);
-279 francs5);
+3 203 francs5);
+840 francs5);
+560 francs5);
+280 francs5);
 744 francs;
-2 469 francs5);
+2 477 francs5);
 319 francs;
 31 898 francs;
 10 633 francs.
@@ -62,31 +62,29 @@ limite de fortune, pour les enfants (art. 5, al. 1, OARPA)
 
 851.111
 
-2
+2 Le montant maximal des avances ne peut dépasser les limites suivantes
 
-Le montant maximal des avances ne peut dépasser les limites suivantes
 (art. 8 OARPA) :
 a) pour le conjoint
 b) pour les deux premiers enfants, par enfant
 c) pour les troisième et quatrième enfants, par enfant
 d) dès le cinquième enfant, par enfant
 
-800 francs5);
-836 francs5);
-557 francs5);
-279 francs5).
+804 francs5);
+840 francs5);
+560 francs5);
+280 francs5).
 
-3
+3 La part des montants n'entrant pas en compte pour l'adaptation en fonction
 
-La part des montants n'entrant pas en compte pour l'adaptation en fonction
 de l'évolution des montants destinés à la couverture des besoins vitaux définis
 par l'article 10, alinéa 1, lettre a, de la loi fédérale du 6 octobre 2006 sur les
 prestations complémentaires à l'AVS et à l'AI3) est adaptée comme il suit6) :
+ article 3, alinéa 1, OARPA
+ article 3, alinéa 4, OARPA
+
 1 595 francs;
 797 francs.
-
-article 3, alinéa 1, OARPA
-article 3, alinéa 4, OARPA
 
 Art. 2 L'arrêté du 14 décembre 2004 portant adaptation des limites de revenu
 et du montant maximal des avances en matière d'avance et de versement
@@ -98,7 +96,6 @@ AU NOM DU GOUVERNEMENT DE LA
 REPUBLIQUE ET CANTON DU JURA
 La présidente : Elisabeth Baume-Schneider
 Le chancelier : Sigismond Jacquod
-
 1)
 2)
 3)
@@ -114,12 +111,13 @@ RS 831.30
 Nouvelle teneur du préambule selon le ch. I de l'arrêté du 16 décembre 2008, en vigueur
 depuis le 1er janvier 2009. Nouvelle teneur du préambule selon le ch. I de l'arrêté du 7
 décembre 2010, en vigueur depuis le 1er janvier 2011. Nouvelle teneur du préambule
-selon le ch. I de l'arrêté du 18 décembre 2012, en vigueur depuis le 1er janvier 2013.
+selon le ch. I de l'arrêté du 18 décembre 2012, en vigueur depuis le 1 er janvier 2013.
 Nouvelle teneur selon le ch. I de l'arrêté du 16 décembre 2008, en vigueur depuis le
 1er janvier 2009. Nouvelle teneur selon le ch. I de l'arrêté du 7 décembre 2010, en vigueur
 depuis le 1er janvier 2011. Nouvelle teneur selon le ch. I de l'arrêté du 18 décembre 2012,
-en vigueur depuis le 1er janvier 2013.
-Nouvelle teneur selon le ch. I de l'arrêté du 18 décembre 2012, en vigueur depuis le 1er
-janvier 2013
+en vigueur depuis le 1er janvier 2013. Nouvelle teneur selon le ch. 1 de l’arrêté du 9
+décembre 2014, en vigueur depuis le 1er janvier 2015.
+Nouvelle teneur selon le ch. I de l'arrêté du 18 décembre 2012, en vigueur depuis le
+1er janvier 2013
 
 2
