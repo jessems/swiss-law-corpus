@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "362.200"
 title: "Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/81559/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/81564/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16547"
 format: "pdf-layout"
 ---
@@ -67,9 +67,9 @@ Die Anspruchsberechtigung und -voraussetzungen richten sich nach Bundesrecht, so
 
 <sup>2</sup> Der Regierungsrat bestimmt die Höhe des Betrages für persönliche Auslagen für Personen, welche in einer heimähnlichen Institution leben.
 
-###### § 7 4. Vermögensverzehr
+###### § 7[^5] 4. Vermögensverzehr
 
-<sup>1</sup> Bei Altersrentnern, die in einem Heim oder Spital leben, werden zwei Fünfzehntel des den Freibetrag übersteigenden Reinvermögens als Einnahmen angerechnet (Art. 11 Abs. 2 ELG).
+<sup>1</sup> Bei Altersrentnern, die in einem Heim oder Spital leben, wird ein Fünftel des den Freibetrag übersteigenden Reinvermögens als Einnahmen angerechnet (Art. 11 Abs. 2 ELG).
 
 <sup>2</sup> Bei allen übrigen Heimbewohnern wird ein Fünfzehntel des den Freibetrag übersteigenden Reinvermögens als Einnahmen angerechnet.
 
@@ -132,7 +132,7 @@ Die Anspruchsberechtigung und -voraussetzungen richten sich nach Bundesrecht, so
 
 ###### § 15 4. Verfahren und Rechtsschutz
 
-<sup>1</sup> Für das Verfahren gelten die Bestimmungen des Bundesgesetzes und des Verwaltungsrechtspflegegesetzes.[^5]
+<sup>1</sup> Für das Verfahren gelten die Bestimmungen des Bundesgesetzes und des Verwaltungsrechtspflegegesetzes.[^6]
 
 <sup>2</sup> Das Verwaltungsgericht beurteilt Beschwerden gegen Entscheide der kantonalen Ausgleichskasse.
 
@@ -148,27 +148,28 @@ Die Durchführungsstelle informiert mögliche Berechtigte regelmässig und in an
 
 # V. Übergangs- und Schlussbestimmungen
 
-###### § 18[^6]
+###### § 18[^7]
 
 ###### § 19 2. Aufhebung bisherigen Rechts
 
-Das Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung vom 17. September 1965[^7] wird aufgehoben.
+Das Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung vom 17. September 1965[^8] wird aufgehoben.
 
-###### § 20[^8] 3. Referendum, Publikation, Inkrafttreten
+###### § 20[^9] 3. Referendum, Publikation, Inkrafttreten
 
 <sup>1</sup> Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 
 <sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Das Gesetz tritt unter Vorbehalt der Genehmigung durch den Bund[^9] am 1. Januar 2008 in Kraft.[^10] Der Regierungsrat wird mit dem Vollzug beauftragt.
+<sup>3</sup> Das Gesetz tritt unter Vorbehalt der Genehmigung durch den Bund[^10] am 1. Januar 2008 in Kraft.[^11] Der Regierungsrat wird mit dem Vollzug beauftragt.
 
-[^1]: GS 21-122 mit Änderungen vom 20. Mai 2010 (KRB Neuordnung Pflegefinanzierung, GS 22-102a) und vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung, GS 23-80ag) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
+[^1]: GS 21-122 mit Änderungen vom 20. Mai 2010 (KRB Neuordnung Pflegefinanzierung, GS 22-102a) und vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung, GS 23-80ag), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97) und vom 21. Mai 2014 (KRB Entlastungsprogramm 2014-2017, GS 24-10c).
 [^2]: Angenommen in der Volksabstimmung vom 17. Juni 2007 mit 24 327 Ja gegen 5833 Nein (Abl 2007 1086).
 [^3]: SR 831.30.
 [^4]: Abs. 2 und 3 in der Fassung vom 20. Mai 2010.
-[^5]: SRSZ 234.110.
-[^6]: Aufgehoben am 25. September 2013.
-[^7]: SRSZ 362.200; GS 15-169.
-[^8]: Überschrift, Abs. 1 und 3 in der Fassung vom 17. Dezember 2013.
-[^9]: Genehmigt vom Eidg. Departement des Innern am 21. August 2007.
-[^10]: Änderungen vom 20. Mai 2010 am 1. Januar 2011 (Abl 2010 2418), vom 25. September 2013 am 1. Januar 2014 (Abl 2013 2851) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
+[^5]: Abs. 1 in der Fassung vom 21. Mai 2014.
+[^6]: SRSZ 234.110.
+[^7]: Aufgehoben am 25. September 2013.
+[^8]: SRSZ 362.200; GS 15-169.
+[^9]: Überschrift, Abs. 1 und 3 in der Fassung vom 17. Dezember 2013.
+[^10]: Genehmigt vom Eidg. Departement des Innern am 21. August 2007.
+[^11]: Änderungen vom 20. Mai 2010 am 1. Januar 2011 (Abl 2010 2418), vom 25. September 2013 am 1. Januar 2014 (Abl 2013 2851), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) und vom 21. Mai 2014 am 1. Januar 2015 (Abl 2014 2178) in Kraft getreten.
