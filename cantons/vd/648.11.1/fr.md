@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "648.11.1"
 title: "ARRÊTÉ d'application de la loi du 27 février 1963 concernant le droit de mutation sur les transferts immobiliers et l'impôt sur les successions et donations"
 lang: "fr"
-version: "2007-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/25d932a5-ee96-49ce-b925-a36e0070dd19/html"
+version: "2015-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/648.11.1?id=d57f63f8-02ff-4e79-8bf5-25881a4bf9eb"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22317"
 format: "portal-html"
 ---
@@ -56,7 +56,7 @@ arrête
 - c. les noms, prénoms, filiation, domicile (rue, numéro) ou dernière résidence des parties, de l'auteur de la succession ou de l'absent ;
 - d. le lien de parenté des héritiers, légataires, donataires ou envoyés en possession provisoire avec celui dont ils recueillent les biens, ainsi que le domicile et la quote-part de chacun des ayants droit à ces biens.
 
-<sup>2</sup> Elle est établie sur la formule prévue par l'Administration cantonale des impôts pour le fait à désigner. Cette formule comporte au surplus toutes indications utiles à la perception du droit de mutation ou de l'impôt sur les successions et donations.
+<sup>2</sup> Elle est établie sur la formule prévue par l'Administration cantonale des impôts pour le fait à désigner. Cette formule comporte au surplus toutes indications utiles à la perception du droit de mutation ou de l'impôt sur les successions et donations. L'article 9a demeure réservé.
 
 ###### Art. 3 Cas particuliers : – a) rente, pension, jouissance
 
@@ -110,6 +110,14 @@ arrête
 
 <sup>3</sup> L'inventaire, attesté par les parties, est produit en annexe à la désignation. Le notaire attire l'attention des parties sur les sanctions prévues en cas d'indications inexactes.
 
+###### Art. 9a Désignation par voie électronique[^4]
+
+<sup>1</sup> En règle générale, les notaires établissent les désignations prévues aux articles 7 à 9 par voie électronique.
+
+###### Art. 9b Modification du Registre fiscal[^5]
+
+<sup>1</sup> Le notaire crée ou complète les profils des contribuables dans le Registre fiscal de l'ACI lorsque les parties à l'acte ne sont pas domiciliées en Suisse ou dans le canton.
+
 ### Section II Préposés aux poursuites et faillites
 
 ###### Art. 10 Principes
@@ -134,7 +142,7 @@ arrête
 
 ###### Art. 14 Bénéfice d'inventaire
 
-<sup>1</sup> Lorsqu'il s'agit d'une succession soumise à bénéfice d'inventaire, le greffier du tribunal désigne les certificats d'héritiers délivrés conformément à l'article 556 CPC[^4] .
+<sup>1</sup> Lorsqu'il s'agit d'une succession soumise à bénéfice d'inventaire, le greffier du tribunal désigne les certificats d'héritiers délivrés conformément à l'article 556 CPC .
 
 <sup>2</sup> La désignation mentionne la quote-part de chacun des ayants droit aux biens de la succession.
 
@@ -246,7 +254,7 @@ arrête
 - b. tout bénéficiaire ou attributaire d'assurance ou de rente imposable en vertu de la présente loi, ou d'autres libéralités;
 - c. le tuteur, le curateur et l'administrateur de la succession.
 
-###### Art. 29 Contenu de la déclaration[^5]
+###### Art. 29 Contenu de la déclaration[^6]
 
 <sup>1</sup> La déclaration d'inventaire successoral contient :
 
@@ -326,6 +334,8 @@ Valeur capitalisée d'une rente annuelle de 100 francs quel qu'en soit le terme 
 
 [^1]: Loi du 27.02.1963 concernant le droit de mutation sur les transferts immobiliers et l'impôt sur les successions et donations ( BLV 648.11)
 [^2]: Historique: Modif. 1 du 31.01.2007 (Modification Al. 1 ch.11; entrée en vigueur au 01.01.2007)
-[^3]: Historique: Modif. 2 du 17.12.2014 (Modification Al. 2; entrée en vigueur au 01.01.2015; Introduction Art. 9a; entrée en vigueur au 01.01.2015; Introduction Art. 9b; entrée en vigueur au 01.01.2015)
-[^4]: Abrogé et remplacé par Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
-[^5]: Historique: Modif. 1 du 31.01.2007 (Introduction Al. 2; entrée en vigueur au 01.01.2007)
+[^3]: Historique: Modif. 2 du 17.12.2014 (Modification Al. 2; entrée en vigueur au 01.01.2015)
+[^4]: Historique: Modif. 2 du 17.12.2014 (Introduction Art. 9a; entrée en vigueur au 01.01.2015)
+[^5]: Historique: Modif. 2 du 17.12.2014 (Introduction Art. 9b; entrée en vigueur au 01.01.2015)
+[^6]: Historique: Modif. 1 du 31.01.2007 (Introduction Al. 2; entrée en vigueur au 01.01.2007)
+[^7]: Abrogé et remplacé par Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
