@@ -3,13 +3,14 @@ jurisdiction: "NW"
 number: "332.13"
 title: "Verordnung über den Schutz der Moore von nationaler Bedeutung"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/65801/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/65804/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12754"
 format: "pdf"
 ---
 
-332.13 Landratsbeschluss über den Schutz der Moore von nationaler Bedeutung
+332.13 Verordnung über den Schutz der Moore von nationaler Bedeutung
+(Moorschutzverordnung, MSchV) 13
 vom 15. Dezember 1999 1
 Der Landrat von Nidwalden,
 gestützt auf Art. 61 Ziff. 14 der Kantonsverfassung, in Ausführung der Bundesgesetzgebung über den Schutz der Hochund Übergangsmoore sowie der Flachmoore von nationaler Bedeutung 2 und von Art. 6 Abs. 2 des Gesetzes über den
@@ -25,7 +26,7 @@ Zweck
 
 1 Der Beschluss bezweckt den Schutz und Unterhalt der Moore im Sinne von Art. 18a des Bundesgesetzes über den
 Natur- und Heimatschutz.
-2 Zum Schutzziel gehören insbesondere die Erhaltung der standort-heimischen Pflanzen- und Tierwelt und ihrer
+2 Zum Schutzziel gehören insbesondere die Erhaltung der standortheimischen Pflanzen- und Tierwelt und ihrer
 ökologischen Grundlagen sowie die Erhaltung der geomorphologischen Eigenart der Moore.
 
 Art. 2
@@ -37,9 +38,8 @@ Schutz des Gnappiriedes in der Gemeinde Stans 4 und die Verordnung über den Sch
 Gemeinde Stansstad 5 .
 2 Für die Grenzen der Schutzgebiete und der Pufferzonen sind die Originalpläne verbindlich, welche bei der
 zuständigen Direktion zur Einsicht aufliegen. Die im Anhang enthaltenen Übersichtspläne dienen nur der Information.
-3 Die Schutzgebiete und die Pufferzonen sind gemäss Art. 49 Abs. 3 des Baugesetzes 6 in den kommunalen
+3 … 13
 
-Zonenplänen als Information zu bezeichnen.
 II.
 
 SCHUTZBESTIMMUNGEN
@@ -218,3 +218,7 @@ Fassung gemäss Landratsbeschluss vom 22. Oktober 2008, A 2008, 2087, A 2009, 2;
 12
 
 SR 814.81
+
+13
+
+Fassung gemäss Regierungsratsbeschluss vom 25. November 2014, A 2014, 2144; in Kraft seit 1. Januar 2015
