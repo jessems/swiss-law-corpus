@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "980.11"
 title: "Verordnung über die Tierseuchenbekämpfung"
 lang: "de"
-version: "2010-02-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/980.11/versions/958/show_as_json"
+version: "2015-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/980.11/versions/976/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3263"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Tierseuchenbekämpfung
 
-Vom 02.12.1997 (Stand 01.02.2010)
+Vom 02.12.1997 (Stand 01.01.2015)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -25,7 +25,7 @@ beschliesst:
 
 ###### § 1 Aufsicht
 
-<sup>1</sup> Die Volkswirtschafts- und Sanitätsdirektion (kurz: Direktion) übt die Aufsicht über den Vollzug der Tierseuchengesetzgebung, die Entsorgung tierischer Abfälle und den Viehhandel aus.
+<sup>1</sup> Die Volkswirtschafts- und Gesundheitsdirektion (kurz: Direktion) übt die Aufsicht über den Vollzug der Tierseuchengesetzgebung, die Entsorgung tierischer Abfälle und den Viehhandel aus. \*
 
 ###### § 2 Vollzug
 
@@ -44,11 +44,11 @@ beschliesst:
 - g. Die Bieneninspektorinnen und Bieneninspektoren (Art. 308 TSV);
 - h. Die Schätzungsexpertinnen und Schätzungsexperten (Art. 75 TSV);
 - i. Die Wasenmeisterinnen und Wasenmeister (Art. 311 TSV);
-- j. Die Gemeinderäte;
-- k. Die kantonalen und kommunalen Polizeiorgane;
+- j. \* Die Gemeinden;
+- k. \* Die Polizei Basel-Landschaft;
 - l. Personen und Organe, die seuchenpolizeiliche Spezialaufgaben erfüllen können.
 
-<sup>2</sup> Die Entschädigung der Personen nach Absatz 1 Buchstabe i und j, sowie der kommunalen Polizeiorgane ist Sache der Gemeinden.
+<sup>2</sup> Die Entschädigung der Organe nach Absatz 1 Buchstaben i und j ist Sache der Gemeinden. \*
 
 # 2 Aufgaben
 
@@ -140,11 +140,11 @@ beschliesst:
 
 <sup>3</sup> Sie werden auf Antrag der Kantonstierärztin bzw. des Kantonstierarztes gewählt.
 
-###### § 15 Gemeinden und kommunale sowie kantonale Polizeiorgane
+###### § 15 Gemeinden und Polizei Basel-Landschaft \*
 
-<sup>1</sup> Die Gemeinden und die Polizeiorgane haben die seuchenpolizeilichen Organe in ihrer Tätigkeit zu unterstützen.
+<sup>1</sup> Die Gemeinden und die Polizei Basel-Landschaft haben die seuchenpolizeilichen Organe in ihrer Tätigkeit zu unterstützen. \*
 
-<sup>2</sup> Die Kantonstierärztin oder der Kantonstierarzt und die amtlichen Tierärztinnen bzw. amtlichen Tierärzte erteilen den Polizeiorganen die erforderlichen Weisungen.
+<sup>2</sup> Die Kantonstierärztin oder der Kantonstierarzt und die amtlichen Tierärztinnen bzw. amtlichen Tierärzte erteilen der Polizei Basel-Landschaft die erforderlichen Weisungen. \*
 
 ###### § 16 Personen und Organe mit seuchenpolizeilichen Spezialaufgaben
 
@@ -322,7 +322,7 @@ beschliesst:
 
 <sup>3</sup> Für die Beitragserhebung ist der Tierbestand am Zähltag massgebend.
 
-<sup>4</sup> Die Erhebung des Tierbestandes richtet sich nach der Verordnung über die Erhebung und Bearbeitung von landwirtschaftlichen Betriebsdaten[^7].
+<sup>4</sup> Die Erhebung des Tierbestands richtet sich nach der Verordnung vom 23. Oktober 2013[^7] über Informationssysteme im Bereich der Landwirtschaft. \*
 
 <sup>5</sup> Die Fragebogen sind von allen Tierhalterinnen und Tierhaltern auszufüllen, die Beiträge an die Tierseuchenkasse entrichten müssen.
 
@@ -393,17 +393,32 @@ GS 32.961
 | 11.01.2005 | 01.01.2005 | § 23 Abs. 3 | eingefügt | GS 35.445 |
 | 11.01.2005 | 01.01.2005 | § 37 Abs. 1, Bst. a. | geändert | GS 35.445 |
 | 12.01.2010 | 01.02.2010 | § 13 | totalrevidiert | GS 37.6 |
+| 28.10.2014 | 01.01.2015 | § 1 Abs. 1 | geändert | GS 2014.107 |
+| 28.10.2014 | 01.01.2015 | § 3 Abs. 1, Bst. j. | geändert | GS 2014.107 |
+| 28.10.2014 | 01.01.2015 | § 3 Abs. 1, Bst. k. | geändert | GS 2014.107 |
+| 28.10.2014 | 01.01.2015 | § 3 Abs. 2 | geändert | GS 2014.107 |
+| 28.10.2014 | 01.01.2015 | § 15 | Titel geändert | GS 2014.107 |
+| 28.10.2014 | 01.01.2015 | § 15 Abs. 1 | geändert | GS 2014.107 |
+| 28.10.2014 | 01.01.2015 | § 15 Abs. 2 | geändert | GS 2014.107 |
+| 28.10.2014 | 01.01.2015 | § 37 Abs. 4 | geändert | GS 2014.107 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 02.12.1997 | 01.01.1998 | Erstfassung | GS 32.961 |
+| § 1 Abs. 1 | 28.10.2014 | 01.01.2015 | geändert | GS 2014.107 |
 | § 3 Abs. 1, Bst. e. | 12.10.1999 | 01.01.2000 | aufgehoben | GS 33.796 |
+| § 3 Abs. 1, Bst. j. | 28.10.2014 | 01.01.2015 | geändert | GS 2014.107 |
+| § 3 Abs. 1, Bst. k. | 28.10.2014 | 01.01.2015 | geändert | GS 2014.107 |
+| § 3 Abs. 2 | 28.10.2014 | 01.01.2015 | geändert | GS 2014.107 |
 | § 6 Abs. 5, Bst. d. | 12.10.1999 | 01.01.2000 | aufgehoben | GS 33.796 |
 | § 6 Abs. 5, Bst. e. | 12.10.1999 | 01.01.2000 | aufgehoben | GS 33.796 |
 | § 10 | 12.10.1999 | 01.01.2000 | aufgehoben | GS 33.796 |
 | § 13 | 12.01.2010 | 01.02.2010 | totalrevidiert | GS 37.6 |
+| § 15 | 28.10.2014 | 01.01.2015 | Titel geändert | GS 2014.107 |
+| § 15 Abs. 1 | 28.10.2014 | 01.01.2015 | geändert | GS 2014.107 |
+| § 15 Abs. 2 | 28.10.2014 | 01.01.2015 | geändert | GS 2014.107 |
 | § 17 Abs. 2 | 12.10.1999 | 01.01.2000 | aufgehoben | GS 33.796 |
 | § 18 | 12.10.1999 | 01.01.2000 | aufgehoben | GS 33.796 |
 | § 23 Abs. 2 | 09.12.2002 | 01.01.2003 | geändert | GS 34.717 |
@@ -417,6 +432,7 @@ GS 32.961
 | § 36 Abs. 4 | 12.10.1999 | 01.01.2000 | eingefügt | GS 33.796 |
 | § 37 Abs. 1 | 12.10.1999 | 01.01.2000 | geändert | GS 33.796 |
 | § 37 Abs. 1, Bst. a. | 11.01.2005 | 01.01.2005 | geändert | GS 35.445 |
+| § 37 Abs. 4 | 28.10.2014 | 01.01.2015 | geändert | GS 2014.107 |
 | § 37 Abs. 7 | 12.10.1999 | 01.01.2000 | geändert | GS 33.796 |
 | § 38 Abs. 1 | 09.12.2002 | 01.01.2003 | geändert | GS 34.717 |
 | § 38 Abs. 1 | 09.12.2002 | 01.01.2003 | geändert | GS 34.717 |
@@ -427,7 +443,7 @@ GS 32.961
 [^4]: GS 19.63, SGS 562.2
 [^5]: SR 916.441.22
 [^6]: SR 910.91
-[^7]: SR 431.914
+[^7]: SR 919.117.71
 [^8]: GS 24.209, SGS 562.21
 [^9]: GS 32.971
 [^10]: GS 28.279, SGS 980.711
