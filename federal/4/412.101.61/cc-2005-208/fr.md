@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/208"
 title: "Ordonnance du DEFR du 11 mars 2005 concernant les conditions minimales de reconnaissance des filières de formation et des études postdiplômes des écoles supérieures (OCM ES)"
 short: "OCM ES"
 lang: "fr"
-version: "2014-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/208/20140201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-208-20140201-fr-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/208/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-208-20150101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernant les conditions minimales de reconnaissance
 des filières de formation et des études postdiplômes
 des écoles supérieures
 (OCM ES1)
-du 11 mars 2005 (Etat le 1er février 2014)
+du 11 mars 2005 (Etat le 1er janvier 2015)
 
 Le Département fédéral de l’économie, de la formation et de la recherche (DEFR)2,
 vu l’art. 29, al. 3, de la loi fédérale du 13 décembre 2002 sur la formation
@@ -39,10 +39,7 @@ a.
 
 technique;
 
-b.5
-
-hôtellerie/restauration et tourisme;
-
+b.5 hôtellerie/restauration et tourisme;
 c.
 
 économie;
@@ -60,13 +57,14 @@ f.
 social et formation des adultes;
 
 g.6 arts visuels, arts appliqués et design;
+
 RO 2005 1389
 1
 Sigle introduit par le ch. I de l’O du DEFR du 20 sept. 2010, en vigueur depuis le
 1er nov. 2010 (RO 2010 4555).
 2
 La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
-l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a
 été tenu compte de cette mod. dans tout le texte.
 3
 RS 412.10
@@ -175,8 +173,8 @@ Langue d’enseignement
 Les langues nationales et l’anglais sont les langues d’enseignement.
 
 Section 2
-Plans d’études cadres, règlement des promotions et procédures de
-qualification
+Plans d’études cadres, règlement des promotions et
+procédures de qualification
 Art. 6
 
 Ediction de plans d’études cadres
@@ -196,17 +194,15 @@ Contenu des plans d’études cadres
 
 1 Les plans d’études cadres fixent:
 
-8
-
-9
-
 a.
 
 le profil de la profession et les compétences à acquérir;
 
-b.
+b.9 …
 
-...9
+8
+
+9
 
 c.
 
@@ -221,7 +217,7 @@ e.
 les contenus de la procédure de qualification;
 
 La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
-l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a
 été tenu compte de cette mod. dans tout le texte.
 Abrogée par le ch. I de l’O du DEFR du 20 sept. 2010, avec effet au 1er nov. 2010
 (RO 2010 4555).
@@ -731,7 +727,11 @@ processus d’entreprise;
 
 p.
 
-exploitation d’une grande installation.
+exploitation d’une grande installation;
+
+q.
+
+énergie et environnement.
 
 2
 
@@ -744,22 +744,23 @@ dans une filière de formation.
 
 titulaires d’autres certificats de capacité et d’autres diplômes du degré
 secondaire II sont admis s’ils peuvent, dans le cadre d’un test d’aptitude, attester
-qu’ils possèdent les connaissances de base requises et justifier d’une expérience
-professionnelle d’une année au moins accomplie dans un champ professionnel
-correspondant avant l’admission dans la filière de formation.
 
 22
 
 10
 
-Mise à jour selon le ch. II al. 1 de l’O du DEFR du 20 sept. 2010 (RO 2010 4555) et le
-ch. II de l’O du DEFR du 12 déc. 2013, en vigueur depuis le 1er fév. 2014 (RO 2014 59).
+Mise à jour selon le ch. II al. 1 de l’O du DEFR du 20 sept. 2010 (RO 2010 4555), le
+ch. II de l’O du DEFR du 12 déc. 2013 (RO 2014 59) et le ch. I de l’O du DEFR du
+25 nov. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 4575).
 
 Conditions minimales de reconnaissance des filières de formation et
 des études postdiplômes des écoles supérieures. O du DEFR
 
 412.101.61
 
+qu’ils possèdent les connaissances de base requises et justifier d’une expérience
+professionnelle d’une année au moins accomplie dans un champ professionnel
+correspondant avant l’admission dans la filière de formation.
 3 Pour les filières de formation suivies en cours d’emploi, la procédure d’admission
 
 peut être remplacée par une période d’essai de six mois.
@@ -869,8 +870,10 @@ b. tourisme
 «gestionnaire en tourisme diplômée ES»/
 «gestionnaire en tourisme diplômé ES»
 
-c. gestion en facility management «responsable d’exploitation en facility management diplômée ES»/
-«responsable d’exploitation en facility management diplômé ES»
+c. gestion en facility management «responsable d’exploitation en facility
+management diplômée ES»/
+«responsable d’exploitation en facility
+management diplômé ES»
 
 13
 
@@ -945,19 +948,13 @@ professionnelle appropriée.
 Procédure de qualification
 
 La procédure de qualification pour les filières de formation et les études postdiplômes comprend au minimum:
+a.
 
 24
 
 14
 
-a.
-
 un travail de diplôme axé sur la pratique;
-
-b.
-
-un examen oral sous la forme d’un entretien professionnel ou d’épreuves
-écrites se rapportant au travail de diplôme.
 
 Mise à jour selon le ch. II al. 1 de l’O du DEFR du 20 sept. 2010, en vigueur depuis le
 1er nov. 2010 (RO 2010 4555).
@@ -965,9 +962,14 @@ Mise à jour selon le ch. II al. 1 de l’O du DEFR du 20 sept. 2010, en vigueur
 Conditions minimales de reconnaissance des filières de formation et
 des études postdiplômes des écoles supérieures. O du DEFR
 
+b.
+
 4
 
 412.101.61
+
+un examen oral sous la forme d’un entretien professionnel ou d’épreuves
+écrites se rapportant au travail de diplôme.
 
 Titres
 
@@ -1043,6 +1045,9 @@ Ecoles supérieures agricoles et d'économie forestière
 Orientations
 
 Sont reconnues des filières de formation et des études postdiplômes dans les orientations suivantes:
+
+2
+
 a.
 
 agrotechnique;
@@ -1054,8 +1059,6 @@ b.
 c.
 
 technique vitivinicole.
-
-2
 
 Admission
 
@@ -1297,7 +1300,11 @@ formation socioprofessionnelle;
 
 e.
 
-animation communautaire.
+animation communautaire;
+
+f.
+
+enseignement des langues dans la formation des adultes.
 
 2
 
@@ -1322,6 +1329,9 @@ Procédure de qualification
 1 Les procédures de qualification qui sanctionnent les filières de formation com-
 
 prennent au minimum:
+
+27
+
 a.
 
 un travail de diplôme ou un travail final axé sur la pratique ou sur un projet;
@@ -1334,23 +1344,22 @@ c.
 
 un entretien.
 
-2 Les procédures de qualification qui sanctionnent les études postdiplômes compren-
-
-nent un entretien et au minimum un travail de diplôme ou un travail final axé sur la
-pratique ou sur un projet.
-
-27
-
-Mise à jour selon le ch. II al. 1 de l’O du DEFR du 20 sept. 2010 (RO 2010 4555) et le
-ch. II de l’O du DEFR du 12 déc. 2013, en vigueur depuis le 1er fév. 2014 (RO 2014 59).
+Mise à jour selon le ch. II al. 1 de l’O du DEFR du 20 sept. 2010 (RO 2010 4555), le
+ch. II de l’O du DEFR du 12 déc. 2013 (RO 2014 59) et le ch. I de l’O du DEFR du
+25 nov. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 4575).
 
 19
 
 412.101.61
 
-4
-
 Formation professionnelle
+
+2 Les procédures de qualification qui sanctionnent les études postdiplômes compren-
+
+nent un entretien et au minimum un travail de diplôme ou un travail final axé sur la
+pratique ou sur un projet.
+
+4
 
 Titres
 
@@ -1374,15 +1383,18 @@ c. éducation sociale
 «éducatrice sociale diplômée ES»/
 «éducateur social diplômé ES»
 
-d. formation socioprofessionnelle
-
-«maîtresse socioprofessionnelle diplômée ES»/
+d. formation socioprofessionnelle «maîtresse socioprofessionnelle diplômée ES»/
 «maître socioprofessionnel diplômé ES»
-
 e. animation communautaire
 
 «animatrice communautaire diplômée ES»/
 «animateur communautaire diplômé ES»
+
+f. enseignement des langues
+dans la formation des adultes
+
+«enseignante de langue diplômée ES»/
+«enseignant de langue diplômé ES»
 
 20
 
@@ -1461,7 +1473,6 @@ un entretien ou une présentation.
 2 Les procédures de qualification qui sanctionnent les études postdiplômes compren-
 
 nent un entretien et au minimum un travail de diplôme ou de projet axé sur la pratique.
-
 28
 
 Mise à jour selon le ch. II al. 1 de l’O du DEFR du 20 sept. 2010, en vigueur depuis le
@@ -1496,8 +1507,7 @@ c. communication visuelle
 
 «designer diplômée ES en communication
 visuelle»/
-«designer diplômé ES en communication
-visuelle»
+«designer diplômé ES en communication visuelle»
 
 d. musique
 

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/208"
 title: "Ordinanza del DEFR dell' 11 marzo 2005 concernente le esigenze minime per il riconoscimento dei cicli di formazione e degli studi postdiploma delle scuole specializzate superiori (OERic-SSS)"
 short: "OERic-SSS"
 lang: "it"
-version: "2014-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/208/20140201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-208-20140201-it-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/208/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-208-20150101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente le esigenze minime per il riconoscimento
 dei cicli di formazione e degli studi postdiploma delle scuole
 specializzate superiori
 (OERic-SSS)1
-dell’11 marzo 2005 (Stato 1° febbraio 2014)
+dell’11 marzo 2005 (Stato 1° gennaio 2015)
 
 Il Dipartimento federale dell'economia, della formazione e della ricerca (DEFR)2,
 visto l’articolo 29 capoverso 3 della legge federale del 13 dicembre 20023 sulla
@@ -54,7 +54,6 @@ f.
 lavoro sociale e formazione degli adulti;
 
 g.6 arti, arti applicate e design;
-
 RU 2005 1389
 1
 Introdotta dal n. I dell’O della DEFR del 20 set. 2010, in vigore dal 1° nov. 2010
@@ -347,15 +346,15 @@ b.
 
 un esame attitudinale
 
-2 Il volume e il contenuto degli esami attitudinali sono disciplinati dagli operatori
-
-della formazione.
 5
 
 412.101.61
 
 Istruzione professionale
 
+2 Il volume e il contenuto degli esami attitudinali sono disciplinati dagli operatori
+
+della formazione.
 3 È fatta salva un’ammissione sulla base di qualifiche equivalenti.
 
 Art. 14
@@ -415,13 +414,6 @@ d.
 
 le strutture e il materiale didattico;
 
-e.
-
-le qualifiche del corpo insegnante;
-
-f.
-
-il programma d’insegnamento;
 Nuovo testo giusta il n. I dell’O del DEFR del 20 set. 2010, in vigore dal 1° nov. 2010
 (RU 2010 4555).
 Introdotta dal n. I dell’O del DEFR del 20 set. 2010, in vigore dal 1° nov. 2010
@@ -431,6 +423,14 @@ Esigenze minime per il riconoscimento dei cicli di formazione
 e degli studi postdiploma delle scuole specializzate superiori. O del DEFR
 
 412.101.61
+
+e.
+
+le qualifiche del corpo insegnante;
+
+f.
+
+il programma d’insegnamento;
 
 g.
 
@@ -494,14 +494,16 @@ Composizione
 
 le regioni linguistiche e i sessi devono essere rappresentati in maniera adeguata.
 4 La Commissione si autocostituisce.
-5 La SEFRI assume la segreteria della Commissione.
 
 7
 
 412.101.61
-Art. 21
 
 Istruzione professionale
+
+5 La SEFRI assume la segreteria della Commissione.
+
+Art. 21
 
 Compiti
 
@@ -528,7 +530,6 @@ Sono abrogate le seguenti ordinanze:
 18
 19
 20
-21
 
 8
 
@@ -570,10 +571,6 @@ i.
 
 ordinanza del 15 agosto 199620 concernente le esigenze minime per il riconoscimento delle scuole superiori per droghieri;
 
-j.
-
-ordinanza del 15 giugno 1994 21 concernente le esigenze minime per la
-formazione in orientamento professionale;
 [RU 2001 1167]
 [RU 1984 95, 1998 1833 art. 2 lett. g]
 [RU 1998 2283]
@@ -583,19 +580,24 @@ formazione in orientamento professionale;
 [RU 1992 1732, 1998 1833 art. 2 lett. m]
 [RU 1993 2412]
 [RU 1996 2978, 1998 1833 art. 2 lett. n]
-[RU 1994 1746]
 
 Esigenze minime per il riconoscimento dei cicli di formazione
 e degli studi postdiploma delle scuole specializzate superiori. O del DEFR
 
-k.
-
-Art. 23
-
 412.101.61
+
+j.
+
+ordinanza del 15 giugno 1994 21 concernente le esigenze minime per la
+formazione in orientamento professionale;
+
+k.
 
 ordinanza del 3 marzo 199422 concernente l’attribuzione del titolo di «enologa/enologo» a coloro che hanno assolto la specializzazione in enologia
 presso le scuole d’ingegneria STS.
+
+Art. 23
+
 Disposizioni transitorie
 
 1 Il riconoscimento dei cicli di formazione e degli studi postdiploma delle scuole
@@ -622,8 +624,10 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° aprile 2005.
 
+21
 22
 
+[RU 1994 1746]
 [RU 1994 1156]
 
 9
@@ -645,7 +649,7 @@ Specializzazioni
 Sono riconosciuti cicli di formazione e studi postdiploma nelle seguenti specializzazioni:
 a.
 
-direzione di lavori edili;
+conduzione di lavori edili;
 
 b.
 
@@ -694,7 +698,9 @@ tecnica dei sistemi;
 m. telecomunicazioni;
 n.
 
-2
+23
+
+10
 
 tessile;
 
@@ -704,7 +710,22 @@ processi aziendali;
 
 p.
 
-esercizio di grandi impianti.
+esercizio di grandi impianti;
+
+q.
+
+energia e ambiente.
+
+Aggiornato dal n. II cpv. 1 dell’O del DEFR del 20 set. 2010 (RU 2010 4555), dal
+n. II dell’O del DEFR del 12 dic. 2013 (RU 2014 59) e dal n. I dell’O del DEFR del
+25 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4575).
+
+Esigenze minime per il riconoscimento dei cicli di formazione
+e degli studi postdiploma delle scuole specializzate superiori. O del DEFR
+
+2
+
+412.101.61
 
 Ammissione
 
@@ -716,18 +737,6 @@ zione senza esame di ammissione.
 ammesso se ha superato un esame attitudinale sulle conoscenze di base richieste e se
 ha svolto un’attività pratica di almeno un anno nel rispettivo campo professionale
 prima di iniziare il ciclo di formazione.
-23
-
-10
-
-Aggiornato dal n. II cpv. 1 dell’O del DEFR del 20 set. 2010 (RU 2010 4555) e dal n. II
-dell’O del DEFR del 12 dic. 2013, in vigore dal 1° feb. 2014 (RU 2014 59).
-
-Esigenze minime per il riconoscimento dei cicli di formazione
-e degli studi postdiploma delle scuole specializzate superiori. O del DEFR
-
-412.101.61
-
 3 Per i cicli di formazione paralleli all’esercizio della professione la procedura di
 
 ammissione può essere sostituita con un periodo di prova di sei mesi.
@@ -922,19 +931,13 @@ Procedura di qualificazione
 
 Le procedure di qualificazione per i cicli di formazione e gli studi postdiploma
 consistono in:
+a.
 
 25
 
 14
 
-a.
-
 un lavoro di diploma orientato alla pratica;
-
-b.
-
-un esame orale inteso come colloquio specifico sul lavoro di diploma oppure
-esami scritti.
 
 Aggiornato dal n. II cpv. 1 dell’O del DEFR del 20 set. 2010, in vigore dal 1° nov. 2010
 (RU 2010 4555).
@@ -942,9 +945,14 @@ Aggiornato dal n. II cpv. 1 dell’O del DEFR del 20 set. 2010, in vigore dal 1�
 Esigenze minime per il riconoscimento dei cicli di formazione
 e degli studi postdiploma delle scuole specializzate superiori. O del DEFR
 
+b.
+
 4
 
 412.101.61
+
+un esame orale inteso come colloquio specifico sul lavoro di diploma oppure
+esami scritti.
 
 Titoli
 
@@ -1280,7 +1288,11 @@ conduzione di laboratorio sociopedagogico;
 
 e.
 
-animazione di comunità.
+animazione di comunità;
+
+f.
+
+insegnamento delle lingue nella formazione degli adulti.
 
 2
 
@@ -1304,6 +1316,10 @@ Procedura di qualificazione
 
 1 Le procedure di qualificazione dei cicli di formazione consistono almeno in:
 
+28
+
+20
+
 a.
 
 un lavoro di diploma o un lavoro finale orientati alla pratica o ad un
@@ -1317,24 +1333,21 @@ c.
 
 un colloquio d’esame.
 
+Aggiornato dal n. II cpv. 1 dell’O del DEFR del 20 set. 2010 (RU 2010 4555), dal
+n. II dell’O del DEFR del 12 dic. 2013 (RU 2014 59) e dal n. I dell’O del DEFR del
+25 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4575).
+
+Esigenze minime per il riconoscimento dei cicli di formazione
+e degli studi postdiploma delle scuole specializzate superiori. O del DEFR
+
+412.101.61
+
 2 Le procedure di qualificazione degli studi postdiploma consistono in un colloquio
 
 d’esame e almeno in un lavoro di diploma o un lavoro finale orientato alla pratica o ad
 un progetto.
 
-28
-
-20
-
-Aggiornato dal n. II cpv. 1 dell’O del DEFR del 20 set. 2010 (RU 2010 4555) e dal n. II
-dell’O del DEFR del 12 dic. 2013, in vigore dal 1° feb. 2014 (RU 2014 59).
-
-Esigenze minime per il riconoscimento dei cicli di formazione
-e degli studi postdiploma delle scuole specializzate superiori. O del DEFR
-
 4
-
-412.101.61
 
 Titoli
 
@@ -1370,6 +1383,12 @@ e. animazione di comunità:
 
 «animatrice comunitaria dipl. SSS»/
 «animatore comunitario dipl. SSS»
+
+f. insegnamento delle lingue
+nella formazione degli adulti:
+
+«docente di lingue dipl. SSS»/
+«docente di lingue dipl. SSS»
 
 21
 
