@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "142.211.3"
 title: "Weisungen über die Kriterien zur individuellen Lohnbestimmung für Lehrende an kantonalen Schulen"
 lang: "de"
-version: "2012-05-01"
-source: "https://www.lexfind.ch/tolv/9489/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/9491/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2650"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Weisungen
 über die Kriterien zur individuellen
 Lohnbestimmung für Lehrende an kantonalen
 Schulen
-vom 26. Mai 2010 (Stand 1. Mai 2012)
+vom 26. Mai 2010 (Stand 1. Januar 2015)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 gestützt auf Art. 18 Abs. 5 der Besoldungsverordnung vom 30. Oktober
@@ -90,7 +90,7 @@ Laufbahnqualifikation
 
 1
 
-Im Rahmen des Laufbahnqualifikationsverfahrens wird die Qualität der Erfüllung des Berufsauftrages der Lehrenden2) bewertet.
+Im Rahmen des Laufbahnqualifikationsverfahrens wird die Qualität der Erfüllung des Berufsauftrages der Lehrenden bewertet.
 2
 
 An Stelle des Mitarbeitendengesprächs wird in den folgenden Fällen eine
@@ -98,6 +98,7 @@ Laufbahnqualifikation eingeleitet:
 a)
 generell im ersten Jahr nach dem Anstellungsbeginn;
 b) * jeweils im zweiten Semester der 5., 10., 15. und 20. Laufbahnstufe;
+b1) * mindestens einmal zwischen der 21. und 40. Laufbahnstufe nach Absprache zwischen der oder dem Lehrenden und der Schulleitung;
 c)
 falls im Rahmen des Mitarbeitendengesprächs die Leistungen nicht als
 gut beurteilt werden;
@@ -107,17 +108,15 @@ Lehrenden.
 3
 
 Unter Vorbehalt von Abs. 2 lit. c) und d) liegt zwischen zwei Laufbahnqualifikationsverfahren ein zeitlicher Abstand von mindestens drei Jahren. Der
-Zeitpunkt von Laufbahnqualifikationen nach Abs. 2 lit. b) wird gegebenenfalls entsprechend angepasst. *
+Zeitpunkt von Laufbahnqualifikationen nach Abs. 2 lit. b) wird gegebenenfalls
+entsprechend angepasst. *
 
 1)
-
-2)
 
 2
 
 Art. 55 Personalgesetz (PG; bGS 142.21), Art. 21 Personalverordnung (PGV;
 bGS 142.212)
-Anhang 3 zur Personalverordnung (PGV; bGS 142.212)
 
 Ausserrhodische Gesetzessammlung
 
@@ -252,7 +251,7 @@ Ausserrhodische Gesetzessammlung
 
 Kommt keine Einigung zustande, erlässt die Schulleitung eine anfechtbare
 Verfügung.1) Hinsichtlich der aufschiebenden Wirkung, der Kosten und der
-weiteren Verfahrensbestimmungen kommen das Personalgesetz2) und das
+weiteren Verfahrensbestimmungen kommen das Personalgesetz 2) und das
 Gesetz über die Verwaltungsrechtspflege3) zur Anwendung.
 Art. 13
 
@@ -272,6 +271,22 @@ werden erst dann wieder gewährt, wenn das Laufbahnqualifikationsverfahren besta
 
 Bei wiederholter Nichtbeförderung oder bei deutlich ungenügenden Leistungen prüft die Schulleitung die Auflösung des Arbeitsverhältnisses. Vorbehalten bleiben weitere Massnahmen.4)
 
+1)
+
+Art. 70 Abs. 1 Personalgesetz (PG; bGS 142.21)
+insb. Art. 70 Abs. 4 und 5 Personalgesetz (PG; bGS 142.21)
+3)
+VRPG (bGS 143.1)
+4)
+Art. 69 Personalgesetz (PG; bGS 142.21)
+2)
+
+5
+
+142.211.3
+
+Ausserrhodische Gesetzessammlung
+
 III. Besoldung
 Art. 14
 
@@ -281,8 +296,8 @@ Laufbahnstufen und Besoldungshöhe
 
 1
 
-Der Arbeitgeber richtet den kantonalen Lehrenden der Kategorie A5) bei
-vollem Pensum jährlich die folgende Besoldung aus6):
+Der Arbeitgeber richtet den kantonalen Lehrenden der Kategorie A 1) bei
+vollem Pensum jährlich die folgende Besoldung aus2):
 Laufbahnstufe
 
 Besoldungshöhe
@@ -294,30 +309,6 @@ Besoldungshöhe
 2
 
 98 560
-
-1)
-
-Art. 70 Abs. 1 Personalgesetz (PG; bGS 142.21)
-insb. Art. 70 Abs. 4 und 5 Personalgesetz (PG; bGS 142.21)
-VRPG (bGS 143.1)
-4)
-Art. 69 Personalgesetz (PG; bGS 142.21)
-5)
-Art. 18 Abs. 2 BVO
-6)
-Stand per 1. Januar 2014 (RRB vom 10. Dezember 2013; Abl. 2013, S. 1392)
-2)
-3)
-
-5
-
-142.211.3
-
-Ausserrhodische Gesetzessammlung
-
-Laufbahnstufe
-
-Besoldungshöhe
 
 3
 
@@ -391,6 +382,102 @@ Besoldungshöhe
 
 156 619
 
+1)
+2)
+
+6
+
+Art. 18 Abs. 2 BVO
+Stand per 1. Januar 2015 (RRB vom 9. Dezember 2014; Abl. 2014, S. 1355)
+
+Ausserrhodische Gesetzessammlung
+
+Laufbahnstufe
+
+Besoldungshöhe
+
+21 *
+
+157 205
+
+22 *
+
+157 792
+
+23 *
+
+158 378
+
+24 *
+
+158 964
+
+25 *
+
+159 550
+
+26 *
+
+160 137
+
+27 *
+
+160 723
+
+28 *
+
+161 309
+
+29 *
+
+161 895
+
+30 *
+
+162 482
+
+31 *
+
+163 068
+
+32 *
+
+163 654
+
+33 *
+
+164 240
+
+34 *
+
+164 827
+
+35 *
+
+165 413
+
+36 *
+
+165 999
+
+37 *
+
+166 585
+
+38 *
+
+167 172
+
+39 *
+
+167 758
+
+40 *
+
+168 344
+
+142.211.3
+
 2
 
 Für die Lehrenden der Kategorien B, C und D1) gelten die entsprechend
@@ -398,22 +485,20 @@ tieferen Besoldungswerte.
 3
 
 Lehrende, welche in der zweiten Hälfte des Kalenderjahres in eine kantonale Schule eintreten, können erstmals zu Beginn des übernächsten Kalenderjahres auf der nächst höheren Stufe besoldet werden.
-4
-
-Sofern der Regierungsrat im Rahmen des Budgets generelle Lohnmassnahmen für die kantonalen Angestellten beschliesst2), werden die Tabellenwerte von Abs. 1 entsprechend angepasst und im Amtsblatt veröffentlicht.
 
 1)
-2)
-
-6
 
 Art. 18 Abs. 2 BVO
-Art. 35 Abs. 3 Personalgesetz (PG; bGS 142.21)
 
-Ausserrhodische Gesetzessammlung
+7
 
 142.211.3
 
+Ausserrhodische Gesetzessammlung
+
+4
+
+Sofern der Regierungsrat im Rahmen des Budgets generelle Lohnmassnahmen für die kantonalen Angestellten beschliesst1), werden die Tabellenwerte von Abs. 1 entsprechend angepasst und im Amtsblatt veröffentlicht.
 5
 
 Erbringen einzelne Lehrende aussergewöhnlich gute Leistungen, kann ihnen die Schulleitung einen zusätzlichen Anstieg in der Laufbahnstufe bewilligen.
@@ -439,7 +524,7 @@ IV. Inkrafttreten
 Art. 16
 1
 
-Abschnitt III tritt für alle am 1. August 2010 oder später eintretenden Lehrenden am 1. August 2010 in Kraft; für Lehrende mit bestehenden Arbeitsverträgen am 1. Januar 2011. Die bestehenden Löhne sind garantiert.1) Die
+Abschnitt III tritt für alle am 1. August 2010 oder später eintretenden Lehrenden am 1. August 2010 in Kraft; für Lehrende mit bestehenden Arbeitsverträgen am 1. Januar 2011. Die bestehenden Löhne sind garantiert.2) Die
 bestehenden Arbeitsverträge werden beibehalten.
 2
 
@@ -452,66 +537,430 @@ a)
 b)
 
 1)
+2)
+
+8
 
 beim Mitarbeitendengespräch 2010 sind die Leistungen nicht als gut
 beurteilt worden;
 der oder die Lehrende hat die Arbeitsstelle am 1. August 2010 oder
 später angetreten.
 
+Art. 35 Abs. 3 Personalgesetz (PG; bGS 142.21)
 Art. 24 Abs. 2 BVO
 
-7
+Ausserrhodische Gesetzessammlung
 
 142.211.3
-
-Ausserrhodische Gesetzessammlung
 
 Änderungstabelle - Nach Beschluss
 Beschluss
 20.03.2012
 20.03.2012
-
-8
+09.12.2014
+09.12.2014
 
 Inkrafttreten
 01.05.2012
 01.05.2012
+01.01.2015
+01.01.2015
+
+09.12.2014
+
+01.01.2015
+
+09.12.2014
+
+01.01.2015
+
+09.12.2014
+
+01.01.2015
+
+09.12.2014
+
+01.01.2015
+
+09.12.2014
+
+01.01.2015
+
+09.12.2014
+
+01.01.2015
+
+09.12.2014
+
+01.01.2015
+
+09.12.2014
+
+01.01.2015
+
+09.12.2014
+
+01.01.2015
+
+09.12.2014
+
+01.01.2015
+
+09.12.2014
+
+01.01.2015
+
+09.12.2014
+
+01.01.2015
+
+09.12.2014
+
+01.01.2015
+
+09.12.2014
+
+01.01.2015
+
+09.12.2014
+
+01.01.2015
+
+09.12.2014
+
+01.01.2015
+
+09.12.2014
+
+01.01.2015
+
+09.12.2014
+
+01.01.2015
+
+09.12.2014
+
+01.01.2015
 
 Element
 Art. 5 Abs. 2, b)
 Art. 5 Abs. 3
+Art. 5 Abs. 2, b1)
+Art. 14 Abs. 1, Tabelle, "21"
+Art. 14 Abs. 1, Tabelle, "22"
+Art. 14 Abs. 1, Tabelle, "23"
+Art. 14 Abs. 1, Tabelle, "24"
+Art. 14 Abs. 1, Tabelle, "25"
+Art. 14 Abs. 1, Tabelle, "26"
+Art. 14 Abs. 1, Tabelle, "27"
+Art. 14 Abs. 1, Tabelle, "28"
+Art. 14 Abs. 1, Tabelle, "29"
+Art. 14 Abs. 1, Tabelle, "30"
+Art. 14 Abs. 1, Tabelle, "31"
+Art. 14 Abs. 1, Tabelle, "32"
+Art. 14 Abs. 1, Tabelle, "33"
+Art. 14 Abs. 1, Tabelle, "34"
+Art. 14 Abs. 1, Tabelle, "35"
+Art. 14 Abs. 1, Tabelle, "36"
+Art. 14 Abs. 1, Tabelle, "37"
+Art. 14 Abs. 1, Tabelle, "38"
+Art. 14 Abs. 1, Tabelle, "39"
+Art. 14 Abs. 1, Tabelle, "40"
 
 Änderung
 geändert
+eingefügt
+eingefügt
 eingefügt
 
 Lf. Nr. / Abl.
 1218 / 2012, S. 364
 1218 / 2012, S. 364
+1277 / 2014, S. 1356
+1277 / 2014, S. 1356
 
-Ausserrhodische Gesetzessammlung
+eingefügt
+
+1277 / 2014, S. 1356
+
+eingefügt
+
+1277 / 2014, S. 1356
+
+eingefügt
+
+1277 / 2014, S. 1356
+
+eingefügt
+
+1277 / 2014, S. 1356
+
+eingefügt
+
+1277 / 2014, S. 1356
+
+eingefügt
+
+1277 / 2014, S. 1356
+
+eingefügt
+
+1277 / 2014, S. 1356
+
+eingefügt
+
+1277 / 2014, S. 1356
+
+eingefügt
+
+1277 / 2014, S. 1356
+
+eingefügt
+
+1277 / 2014, S. 1356
+
+eingefügt
+
+1277 / 2014, S. 1356
+
+eingefügt
+
+1277 / 2014, S. 1356
+
+eingefügt
+
+1277 / 2014, S. 1356
+
+eingefügt
+
+1277 / 2014, S. 1356
+
+eingefügt
+
+1277 / 2014, S. 1356
+
+eingefügt
+
+1277 / 2014, S. 1356
+
+eingefügt
+
+1277 / 2014, S. 1356
+
+eingefügt
+
+1277 / 2014, S. 1356
+
+eingefügt
+
+1277 / 2014, S. 1356
+
+9
 
 142.211.3
+
+Ausserrhodische Gesetzessammlung
 
 Änderungstabelle - Nach Artikel
 Element
 Art. 5 Abs. 2, b)
+Art. 5 Abs. 2, b1)
 Art. 5 Abs. 3
+Art. 14 Abs. 1, Tabelle, "21"
+Art. 14 Abs. 1, Tabelle, "22"
+Art. 14 Abs. 1, Tabelle, "23"
+Art. 14 Abs. 1, Tabelle, "24"
+Art. 14 Abs. 1, Tabelle, "25"
+Art. 14 Abs. 1, Tabelle, "26"
+Art. 14 Abs. 1, Tabelle, "27"
+Art. 14 Abs. 1, Tabelle, "28"
+Art. 14 Abs. 1, Tabelle, "29"
+Art. 14 Abs. 1, Tabelle, "30"
+Art. 14 Abs. 1, Tabelle, "31"
+Art. 14 Abs. 1, Tabelle, "32"
+Art. 14 Abs. 1, Tabelle, "33"
+Art. 14 Abs. 1, Tabelle, "34"
+Art. 14 Abs. 1, Tabelle, "35"
+Art. 14 Abs. 1, Tabelle, "36"
+Art. 14 Abs. 1, Tabelle, "37"
+Art. 14 Abs. 1, Tabelle, "38"
+Art. 14 Abs. 1, Tabelle, "39"
+Art. 14 Abs. 1, Tabelle, "40"
+
+10
 
 Beschluss
 20.03.2012
+09.12.2014
 20.03.2012
+09.12.2014
 
 Inkrafttreten
 01.05.2012
+01.01.2015
 01.05.2012
+01.01.2015
 
 Änderung
 geändert
 eingefügt
+eingefügt
+eingefügt
 
 Lf. Nr. / Abl.
 1218 / 2012, S. 364
+1277 / 2014, S. 1356
 1218 / 2012, S. 364
+1277 / 2014, S. 1356
 
-9
+09.12.2014
+
+01.01.2015
+
+eingefügt
+
+1277 / 2014, S. 1356
+
+09.12.2014
+
+01.01.2015
+
+eingefügt
+
+1277 / 2014, S. 1356
+
+09.12.2014
+
+01.01.2015
+
+eingefügt
+
+1277 / 2014, S. 1356
+
+09.12.2014
+
+01.01.2015
+
+eingefügt
+
+1277 / 2014, S. 1356
+
+09.12.2014
+
+01.01.2015
+
+eingefügt
+
+1277 / 2014, S. 1356
+
+09.12.2014
+
+01.01.2015
+
+eingefügt
+
+1277 / 2014, S. 1356
+
+09.12.2014
+
+01.01.2015
+
+eingefügt
+
+1277 / 2014, S. 1356
+
+09.12.2014
+
+01.01.2015
+
+eingefügt
+
+1277 / 2014, S. 1356
+
+09.12.2014
+
+01.01.2015
+
+eingefügt
+
+1277 / 2014, S. 1356
+
+09.12.2014
+
+01.01.2015
+
+eingefügt
+
+1277 / 2014, S. 1356
+
+09.12.2014
+
+01.01.2015
+
+eingefügt
+
+1277 / 2014, S. 1356
+
+09.12.2014
+
+01.01.2015
+
+eingefügt
+
+1277 / 2014, S. 1356
+
+09.12.2014
+
+01.01.2015
+
+eingefügt
+
+1277 / 2014, S. 1356
+
+09.12.2014
+
+01.01.2015
+
+eingefügt
+
+1277 / 2014, S. 1356
+
+09.12.2014
+
+01.01.2015
+
+eingefügt
+
+1277 / 2014, S. 1356
+
+09.12.2014
+
+01.01.2015
+
+eingefügt
+
+1277 / 2014, S. 1356
+
+09.12.2014
+
+01.01.2015
+
+eingefügt
+
+1277 / 2014, S. 1356
+
+09.12.2014
+
+01.01.2015
+
+eingefügt
+
+1277 / 2014, S. 1356
+
+09.12.2014
+
+01.01.2015
+
+eingefügt
+
+1277 / 2014, S. 1356
