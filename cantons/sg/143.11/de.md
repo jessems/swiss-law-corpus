@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "143.11"
 title: "Personalverordnung"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/84165/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/84176/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17040"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 143.11
 
 Personalverordnung
-vom 13. Dezember 2011 (Stand 1. Januar 2014)
+vom 13. Dezember 2011 (Stand 1. Januar 2015)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -62,7 +62,7 @@ b) für nebenamtlich tätige Personen
 Für Personen, die nach Massgabe von besonderen gesetzlichen Vorschriften
 nebenamtlich Aufgaben für den Kanton erfüllen, gelten folgende Bestimmungen
 des Personalgesetzes6 sowie die darauf bezogenen Bestimmungen dieses Erlasses:
-a1)* Art. 53 über die berufliche Vorsorge
+a1)* Art. 53 über die berufliche Vorsorge;
 a) Art. 56 über die Bearbeitung von Personendaten;
 b) Art. 61 über die mit der Aufgabenerfüllung verbundenen Pflichten der Mitarbeiterin und des Mitarbeiters sowie über die Pflicht zur Wahrung der Interessen von Arbeitgeberin oder Arbeitgeber;
 c) Art. 63 Bst. c über die Pflicht der Mitarbeiterin und des Mitarbeiters zur Meldung von Änderungen in den persönlichen Verhältnissen;
@@ -121,7 +121,8 @@ Art. 6
 
 b) Änderung
 
-Die Arbeitgeberin oder der Arbeitgeber bietet der Mitarbeiterin oder dem Mitarbeiter andere Aufgaben oder eine andere Tätigkeit an, wenn die Erfüllung von anderen Aufgaben oder die Ausübung einer anderer Tätigkeit:
+Die Arbeitgeberin oder der Arbeitgeber bietet der Mitarbeiterin oder dem Mitarbeiter andere Aufgaben oder eine andere Tätigkeit an, wenn die Erfüllung von
+anderen Aufgaben oder die Ausübung einer anderer Tätigkeit:
 a) aus organisatorischen Gründen notwendig ist;
 b) infolge eines veränderten Gesundheitszustandes der Mitarbeiterin oder des
 Mitarbeiters geboten ist und keine betrieblichen Gründe entgegenstehen.
@@ -198,9 +199,11 @@ Art. 11
 
 b) Vereinbarung
 
-Überschreitet die Beteiligung des Kantons den Betrag von Fr. 5000.–, schliessen
-die Mitarbeiterin oder der Mitarbeiter, die Arbeitgeberin oder der Arbeitgeber und
-die für die Verwendung des Fort- und Weiterbildungskredits zuständige Dienststelle eine schriftliche Vereinbarung über die Fort- und Weiterbildung ab.
+Überschreitet die Beteiligung des Kantons an einer Fort- und Weiterbildung den
+Betrag von Fr. 5000.–, schliessen die Mitarbeiterin oder der Mitarbeiter, die
+Arbeitgeberin oder der Arbeitgeber und die für die Verwendung des Fort- und
+Weiterbildungskredits zuständige Dienststelle eine schriftliche Vereinbarung über
+die Fort- und Weiterbildung ab.*
 1
 
 Die Vereinbarung regelt:
@@ -226,7 +229,7 @@ Der Wechsel des Arbeitsplatzes innerhalb der Staatsverwaltung löst keine Rücke
 4
 
 143.11
-Die Rückerstattung entfällt, wenn das bestehende Arbeitsverhältnis ohne Verschulden der Mitarbeiterin oder des Mitarbeiters endet.
+Die Rückerstattung entfällt, wenn das Arbeitsverhältnis endet und die Beendigung nicht durch die Mitarbeiterin oder den Mitarbeiter verursacht wurde.*
 3
 
 3. Unterstützung der Mitarbeiterin und des Mitarbeiters
@@ -271,6 +274,13 @@ Die Mitarbeiterin oder der Mitarbeiter verstösst gegen die Treuepflicht, wenn s
 oder er das Recht auf Meldung offensichtlich missbraucht.
 2
 
+9
+
+sGS 143.1.
+
+5
+
+143.11
 Art. 16
 
 Interne Meldestelle
@@ -280,13 +290,6 @@ Die Regierung bezeichnet eine ausserhalb der Staatsverwaltung stehende Person,
 die als interne Meldestelle handelt.
 1
 
-9
-
-sGS 143.1.
-
-5
-
-143.11
 Sie legt in einer Leistungsvereinbarung deren Rechte und Pflichten fest und regelt
 die Stellvertretung.
 2
@@ -333,8 +336,11 @@ Sie gibt den Namen der meldenden Mitarbeiterin oder des meldenden Mitarbeiters o
 
 3
 
+6
+
 Sie stellt sicher, dass keine Rückschlüsse auf die meldende Person möglich sind.
 
+143.11
 5. Case Management
 Art. 20
 
@@ -346,13 +352,10 @@ Die Arbeitgeberin oder der Arbeitgeber meldet nach vorgängiger Information
 der Mitarbeiterin oder des Mitarbeiters dem Case Management:
 a) längere Abwesenheiten;
 b) wiederholt auftretende auffällige Abwesenheiten;
-1
-
-6
-
-143.11
 c) festgestellte Anzeichen von Suchtverhalten;
 d) markanten, nicht erklärbaren Leistungsabfall.
+1
+
 Art. 21
 
 Tätigkeit
@@ -387,6 +390,10 @@ Die für die Nebenbeschäftigung aufgewendete Zeit gilt nicht als Arbeitszeit.
 Die Mitarbeiterin oder der Mitarbeiter leistet eine kostendeckende Entschädigung, wenn sie oder er die Infrastruktur des Kantons zur Ausübung der Nebenbeschäftigung benützt.
 2
 
+7
+
+143.11
+
 III. Arbeitszeit
 1. Allgemeine Bestimmungen
 Art. 24
@@ -404,9 +411,6 @@ Die tägliche Dienstzeit dauert von 06.30 bis 19.00 Uhr. Die übrige Zeit gilt a
 Nachtzeit.
 2
 
-7
-
-143.11
 Art. 25
 
 b) Ausdehnung
@@ -445,6 +449,9 @@ d)* Oberärztinnen und Oberärzte:
 2. in den Psychiatrieverbunden 46 Stunden.
 2
 
+8
+
+143.11
 2. Bandbreitenmodell
 Art. 28
 
@@ -460,9 +467,6 @@ Eine zusätzliche Wochenarbeitsstunde je Jahr berechtigt zum Bezug von fünf
 Kompensationstagen, eine Wochenarbeitsstunde weniger führt zu einer Lohneinbusse von 2,4 Prozent. Für den Bezug der Kompensationstage werden die Bestim mungen über die Ferien sachgemäss angewendet.
 2
 
-8
-
-143.11
 Art. 29
 1
 
@@ -471,15 +475,6 @@ Varianten
 Varianten des Bandbreitenmodells sind:
 
 Variante
-1
-2
-3
-4
-5
-6
-7
-8
-9
 
 Wöchentliche
 Arbeitszeit in
@@ -493,6 +488,16 @@ Stunden
 43
 43
 44
+
+1
+2
+3
+4
+5
+6
+7
+8
+9
 
 Jahreslohn in Prozent
 
@@ -534,15 +539,13 @@ Teilzeitbeschäftigte Mitarbeiterinnen und Mitarbeiter können die Varianten 4, 
 oder 9 nach Art. 29 Abs. 1 dieses Erlasses im Verhältnis zum vereinbarten Beschäftigungsgrad wählen.
 1
 
-Art. 31
+Art. 31*
 
-Arbeitgeberbeiträge an die berufliche Vorsorge
+…
 
-Bei Festlegung einer Variante mit einem Jahreslohn von weniger als 100 Prozent
-übernimmt der Kanton während längstens drei Jahren die Arbeitgeberbeiträge an
-die berufliche Vorsorge für den Unterschied zwischen dem tatsächlichen Jahreslohn und dem Jahreslohn zu 100 Prozent.
-1
+9
 
+143.11
 Art. 32
 
 Mitarbeiterinnen und Mitarbeiter mit fester Arbeitszeit
@@ -554,9 +557,6 @@ Die zusätzliche Arbeitszeit wird jährlich durch zweieinhalb Kompensationstage
 abgegolten.
 2
 
-9
-
-143.11
 3. Tägliche Arbeitszeit
 Art. 33
 
@@ -611,8 +611,13 @@ Abwesenheiten aus privaten Gründen gelten nicht als Arbeitszeit und erfolgen in
 der Regel ausserhalb der Blockzeiten.
 1
 
+10
+
+143.11
 4. Pikettdienst und Nachtarbeit
 Art. 38
+
+(3.4.)
 
 Arbeitszeit bei Pikettdienst
 
@@ -621,11 +626,6 @@ a) 20 Prozent der ausserhalb von Einsätzen geleisteten Pikettdienstzeit;
 b) die bei Einsätzen tatsächlich geleistete Arbeitszeit.
 1
 
-10
-
-(3.4.)
-
-143.11
 Als Arbeitszeit bei Pikettdienst zu Hause gilt die bei Einsätzen tatsächlich geleistete Arbeitszeit.
 2
 
@@ -672,6 +672,9 @@ Während der Gleitzeit können Arbeitsbeginn, Mittagspause und Arbeitsende frei
 gewählt werden.
 1
 
+11
+
+143.11
 Die Gleitzeit dauert:
 a) von 06.30 bis 08.30 Uhr;
 b) von 11.00 bis 14.00 Uhr;
@@ -682,9 +685,6 @@ c) von 16.00 bis 19.00 Uhr.
 
 Die oder der Vorgesetzte kann in begründeten Fällen Ausnahmen zulassen.
 
-11
-
-143.11
 Art. 42
 
 Zeitguthaben und Zeitschulden
@@ -739,13 +739,13 @@ Im Arbeitsvertrag kann Jahresarbeitszeit vereinbart und deren Verteilung währen
 Schwankungen unterliegt.
 1
 
+12
+
+143.11
 Der Lohn wird ohne Berücksichtigung der unterschiedlichen monatlichen
 Arbeitszeiten nach Massgabe des Beschäftigungsgrades in gleichbleibenden Monatslöhnen ausgerichtet.
 2
 
-12
-
-143.11
 Art. 46
 
 Bezahlte Abwesenheiten
@@ -801,6 +801,9 @@ Die Vereinbarung regelt Anspardauer sowie Art und Zeitraum der Verwendung
 des Zeitguthabens.
 2
 
+13
+
+143.11
 Art. 51
 
 Äufnung
@@ -809,13 +812,10 @@ Das Zeitguthaben kann geäufnet werden mit:
 a) Umwandlung von Treueprämien;
 b) Kompensationstagen im Rahmen des Bandbreitenmodells;
 c) angeordneter Überzeit;
-1
-
-13
-
-143.11
 d) Ferientagen, die aus betrieblichen Gründen nicht im laufenden Jahr bezogen
 werden können, wenn wenigstens vier Wochen des ordentlichen Ferienanspruchs bezogen werden.
+1
+
 Art. 52
 
 Verwendung
@@ -863,6 +863,9 @@ Anstalt eine Entschädigung festlegen.
 Überzeit der im Einzelfall zur Unterstützung des Kantonalen Führungsstabs beigezogenen Mitarbeiterinnen und Mitarbeiter wird entschädigt.
 3
 
+14
+
+143.11
 Art. 56
 
 b) durch Freizeit
@@ -872,9 +875,6 @@ oder dem Vorgesetzten mit Freizeit aus. Der Ausgleich erfolgt innerhalb eines
 Jahres.
 1
 
-14
-
-143.11
 Art. 57
 
 c) durch Entschädigung
@@ -897,13 +897,14 @@ Art. 58
 
 Grundsatz
 
-Die Mitarbeiterin oder der Mitarbeiter erfasst die Arbeitszeit in der Regel täglich.
-Die oder der Vorgesetzte kann jederzeit Einsicht nehmen.
+Die Mitarbeiterin oder der Mitarbeiter erfasst die Arbeitszeit in der Regel täglich
+und eine Abwesenheit spätestens nach der Rückkehr an den Arbeitsplatz. Die oder
+der Vorgesetzte kann jederzeit Einsicht nehmen.*
 1
 
 Das Departement, die Staatskanzlei, das Gericht und das zuständige Organ der
 selbständigen öffentlich-rechtlichen Anstalt können in Einzelfällen Ausnahmen
-von der Erfassungspflicht vorsehen.
+von der Erfassungspflicht der Arbeitszeit vorsehen.*
 2
 
 3
@@ -926,6 +927,9 @@ Auffahrt, Pfingstmontag, 1. August, 1. November, Weihnachts- und Stephanstag.
 Halbe Ruhetage sind die Nachmittage des 1. Mai sowie des 24. und des 31. Dezember.
 2
 
+15
+
+143.11
 Art. 60
 1
 
@@ -937,9 +941,6 @@ Fallen Weihnachtstag und Neujahr auf einen Dienstag, sind der 24. und der
 31. Dezember arbeitsfrei.
 2
 
-15
-
-143.11
 2. Ferien
 Art. 61
 
@@ -984,6 +985,13 @@ Ferienbezug
 
 Die Ferien werden jährlich bezogen.
 
+10
+
+16
+
+In Vollzug ab 1. Januar 2013.
+
+143.11
 Die Mitarbeiterinnen und Mitarbeiter haben Anspruch auf den Ferienbezug von
 wenigstens zwei zusammenhängenden Wochen.
 2
@@ -993,13 +1001,6 @@ Vorgesetzten angeordnete Einschränkung oder Zuteilung des Ferienbezugs aus
 betrieblichen Gründen.
 3
 
-10
-
-16
-
-In Vollzug ab 1. Januar 2013.
-
-143.11
 Art. 64
 
 Nachbezug
@@ -1021,7 +1022,8 @@ Allgemeine Gründe
 Die Arbeitgeberin oder der Arbeitgeber kann Urlaub bewilligen, wenn die Mitarbeiterin oder der Mitarbeiter die Tätigkeit aus andern Gründen als Krankheit,
 Schwangerschaft und Geburt, Unfall, Dienstleistung in Armee, Zivilschutz und
 Feuerwehr, Leistung von zivilem Ersatzdienst oder Ausübung eines öffentlichen
-Amtes aussetzt und dazu nicht die Ferien benutzen kann.
+Amtes aussetzt und dazu nicht die Ferien benutzen kann. Die Mitarbeiterin oder
+der Mitarbeiter übernimmt die Arbeitgeberbeiträge an die berufliche Vorsorge.*
 1
 
 Liegt der Urlaub im Interesse der Arbeitgeberin oder des Arbeitgebers, kann sie
@@ -1038,15 +1040,6 @@ der Partnerschaft zwei Tage;
 b) bei Hochzeit oder bei Eintragung der Partnerschaft von Kindern und Geschwistern einen Tag;
 c) nach Geburt eines Kindes fünf Tage Vaterschaftsurlaub innerhalb von vier
 Monaten;12
-d) bei plötzlicher Erkrankung eines Mitglieds des Haushalts oder eines nahen
-Angehörigen, wenn es an der notwendigen Betreuung fehlt, bis zwei Tage je
-Ereignis;
-e) beim Tod:
-1. von Ehe- oder Lebenspartnerin und Ehe- oder Lebenspartner sowie von
-eingetragener Partnerin oder eingetragenem Partner drei Tage;
-2. von Kindern und Eltern drei Tage;
-3. von Geschwistern zwei Tage;
-f) bei Wohnungswechsel einen Tag.
 1
 
 11
@@ -1058,6 +1051,16 @@ In Vollzug ab 1. Januar 2013.
 17
 
 143.11
+d) bei plötzlicher Erkrankung eines Mitglieds des Haushalts oder eines nahen
+Angehörigen, wenn es an der notwendigen Betreuung fehlt, bis zwei Tage je
+Ereignis;
+e) beim Tod:
+1. von Ehe- oder Lebenspartnerin und Ehe- oder Lebenspartner sowie von
+eingetragener Partnerin oder eingetragenem Partner drei Tage;
+2. von Kindern und Eltern drei Tage;
+3. von Geschwistern zwei Tage;
+4.* von Grosseltern, Schwiegereltern und Enkelkindern einen Tag;
+f) bei Wohnungswechsel einen Tag.
 Die Arbeitgeberin oder der Arbeitgeber kann die Dauer in Ausnahmefällen verlängern.
 2
 
@@ -1103,6 +1106,9 @@ Die Zuordnung der Funktionen zu den Lohnklassen richtet sich nach Anhang 1
 zu diesem Erlass.
 1
 
+18
+
+143.11
 Art. 70
 
 Beförderung innerhalb einer Lohnklasse
@@ -1120,9 +1126,6 @@ Die Mitarbeiterin oder der Mitarbeiter kann verlangen, dass die Verweigerung
 der Lohnerhöhung schriftlich begründet wird.
 3
 
-18
-
-143.11
 Art. 71
 
 b) Vorbehalt
@@ -1174,6 +1177,9 @@ Variabler Lohnbestandteil
 Der Jahreslohn wird herabgesetzt, wenn im Arbeitsvertrag ein variabler Lohnbestandteil vereinbart ist.
 1
 
+19
+
+143.11
 Bei einem variablen Lohnbestandteil ist eine Spannweite festzulegen, die einen
 Zuschlag und einen Abschlag zum Jahreslohn vorsieht.
 2
@@ -1193,9 +1199,6 @@ b) deren Beschäftigungsgrad grosse Schwankungen erfährt;
 c) die dauernd mit einem Beschäftigungsgrad von weniger als 25 Prozent arbeiten.
 1
 
-19
-
-143.11
 Art. 77
 
 b) Berechnung
@@ -1236,6 +1239,9 @@ Massgebend ist der Beschäftigungsgrad der letzten zwölf Arbeitsmonate vor der
 Geburt.
 2
 
+20
+
+143.11
 Art. 80
 1
 
@@ -1258,9 +1264,6 @@ c) bei Ausübung der Stellvertretung einer Mitarbeiterin oder eines Mitarbeiters
 mit übergeordneter oder leitender Funktion.
 1
 
-20
-
-143.11
 Sie entfällt, wenn aufgrund der nach Abs. 1 dieser Bestimmung gegebenen Voraussetzungen ein höherer Lohn ausgerichtet wird.
 2
 
@@ -1302,6 +1305,9 @@ Die Arbeitgeberin oder der Arbeitgeber bestimmt die Höhe der Marktzulage sowie 
 Sind die Voraussetzungen für eine Marktzulage an Mitarbeiterinnen oder Mitarbeiter einer Berufsgruppe erfüllt, beschliesst die Regierung über deren Ausrichtung und Höhe.
 2
 
+21
+
+143.11
 c) Inkonvenienzentschädigungen
 Art. 86
 
@@ -1315,9 +1321,6 @@ auf Dauer Arbeit ausserhalb der Dienstzeit, unter erschwerten Bedingungen oder
 Pikettdienst leisten.
 1
 
-21
-
-143.11
 Für Mitarbeiterinnen und Mitarbeiter der Kantonspolizei richtet sich der Bezug
 von Inkonvenienzentschädigungen nach den Bestimmungen der Polizeiverordnung vom 2. Dezember 198013.
 2
@@ -1332,10 +1335,13 @@ a) Augenscheine und Anordnungen ausserhalb der Dienstzeit;
 b) Pikettdienst zu Hause.
 1
 
-Das Verwaltungspersonal der Staatsanwaltschaft bezieht Inkonvenienzen für Aufgebote an den Arbeitsplatz ausserhalb der Dienstzeit.
+Das Verwaltungspersonal der Staatsanwaltschaft bezieht Inkonvenienzen für:*
+a)* Aufgebote an den Arbeitsplatz ausserhalb der Dienstzeit;
+b)* Pikettdienst zu Hause.
 2
 
-Die Inkonvenienzentschädigungen nach Abs. 1 Bst. a und Abs. 2 dieser Bestimmung werden in Form eines Pauschalbetrags nach Anhang 3 zu diesem Erlass ausgerichtet.
+Die Inkonvenienzentschädigungen nach Abs. 1 Bst. a und Abs. 2 Bst. a dieser Bestimmung werden in Form eines Pauschalbetrags nach Anhang 3 zu diesem Erlass
+ausgerichtet.*
 3
 
 Art. 88
@@ -1357,6 +1363,13 @@ a) Arbeit ausserhalb der Dienstzeit;
 b) Pikettdienst.
 1
 
+13
+
+22
+
+sGS 451.11.
+
+143.11
 Oberärztinnen und Oberärzte beziehen Inkonvenienzentschädigungen für Pikettdienst.*
 2
 
@@ -1367,18 +1380,8 @@ d) Mitarbeiterinnen und Mitarbeiter des Strassenunterhaltsdienstes
 Mitarbeiterinnen und Mitarbeiter des Strassenunterhaltsdienstes beziehen Inkonvenienzentschädigungen für:
 a) Arbeit zwischen 20.00 und 05.00 Uhr sowie an Samstagen und Ruhetagen;
 b) Pikettdienst;
+c) Arbeit unter erschwerten Bedingungen.
 1
-
-13
-
-22
-
-sGS 451.11.
-
-143.11
-c)
-
-Arbeit unter erschwerten Bedingungen.
 
 Die Inkonvenienzentschädigungen nach Abs. 1 Bst. a dieser Bestimmung werden
 in Form eines Lohnzuschlags nach Anhang 3 zu diesem Erlass ausgerichtet.
@@ -1391,7 +1394,7 @@ Art. 91
 
 f) übrige Mitarbeiterinnen und Mitarbeiter
 
-Die übrigen Mitarbeiterinnen und Mitarbeiter beziehen Inkonvenienzentschädigungen, wenn sie in den Lohnklassen 1 bis 22 eingestuft sind.
+Die übrigen Mitarbeiterinnen und Mitarbeiter beziehen Inkonvenienzentschädigungen, wenn sie in den Lohnklassen 1 bis 24 eingestuft sind.*
 1
 
 Art. 92
@@ -1416,13 +1419,16 @@ Der Ansatz der Inkonvenienzentschädigungen richtet sich unter Vorbehalt von
 besonderen Bestimmungen nach Anhang 3 zu diesem Erlass.
 1
 
+23
+
+143.11
 Art. 94
 
 Ausrichtung bei Abwesenheit
 a) Grundsatz14
 
 Die Ausrichtung der Inkonvenienzentschädigungen an Mitarbeiterinnen und
-Mitarbeiter nach Art. 89 bis 91 dieses Erlasses dauert fort:
+Mitarbeiter nach Art. 89 Abs. 1, Art. 90 und 91 dieses Erlasses dauert fort:*
 a) während der Ferien;
 b) bei Krankheit und Unfall;
 c) bei Dienstleistung in Armee, Zivilschutz und Feuerwehr sowie Leistung von
@@ -1436,13 +1442,6 @@ Sie entfällt insbesondere:
 Arbeitsverhältnisses.
 2
 
-14
-
-In Vollzug ab 1. Januar 2013.
-
-23
-
-143.11
 Art. 95
 
 b) Bemessung und Auszahlung15
@@ -1473,6 +1472,18 @@ oder des Mitarbeiters;
 d) der Stundenlohn aufgrund der im Vormonat geleisteten Arbeit.
 1
 
+Für die monatliche Auszahlung wird eine Lohnabrechnung erstellt. Die Arbeitgeberin oder der Arbeitgeber bestimmt Form und Zeitpunkt der monatlichen Lohnabrechnung.*
+2
+
+14
+15
+
+24
+
+In Vollzug ab 1. Januar 2013.
+In Vollzug ab 1. Januar 2013.
+
+143.11
 Art. 97
 1
 
@@ -1498,15 +1509,6 @@ von Naturalleistungen die steuerrechtlichen Bestimmungen über Bemessung der
 Naturalbezüge bei Ermittlung des steuerbaren Einkommens sachgemäss angewendet.16
 2
 
-15
-16
-
-24
-
-In Vollzug ab 1. Januar 2013.
-Vgl. insbesondere Art. 10 der Steuerverordnung, sGS 811.11.
-
-143.11
 2. Lohnfortzahlung
 Art. 99
 
@@ -1538,6 +1540,13 @@ Der Anspruch auf Lohnfortzahlung infolge Krankheit oder Unfall wird während
 des Bezugs der Mutterschaftsentschädigung unterbrochen.
 1
 
+16
+
+Vgl. insbesondere Art. 10 der Steuerverordnung, sGS 811.11.
+
+25
+
+143.11
 Art. 102
 
 Lohnfortzahlung und Kündigungsschutz
@@ -1566,18 +1575,12 @@ Art. 104
 Lohnfortzahlung infolge Krankheit
 
 Bei Eintritt der Arbeitsunfähigkeit infolge Krankheit wird die gesamte Dauer der
-krankheitsbedingten Abwesenheiten in den letzten drei Jahren ermittelt.
+krankheitsbedingten Abwesenheiten in den letzten drei Jahren ermittelt. Bei teilweiser Arbeitsunfähigkeit wird der im Arztzeugnis bescheinigte Grad der Arbeitsunfähigkeit berücksichtigt.*
 1
 
-17
-
-sGS 143.1.
-
-25
-
-143.11
 Die Lohnfortzahlung erfolgt für die Dauer, die sich aus der Differenz der nach
-Abs. 1 dieser Bestimmung ermittelten Dauer zu 24 Monaten ergibt. 18
+Abs. 1 dieser Bestimmung ermittelten Dauer zu 24 Monaten ergibt. Die Fristen
+nach Art. 47 des Personalgesetzes 18 verlängern sich bei teilweiser Arbeitsunfähigkeit nicht.*
 2
 
 Die Arbeitgeberin oder der Arbeitgeber kann die Dauer der Lohnfortzahlung mit
@@ -1592,6 +1595,15 @@ Bei wiederholter Arbeitsunfähigkeit infolge Unfalls innert fünf Jahren wegen d
 die gesamte Dauer der Arbeitsunfähigkeit zwölf Monate betragen hat. Danach beträgt die Lohnfortzahlung während weiterer zwölf Monate 80 Prozent des Lohns.
 1
 
+17
+18
+
+26
+
+sGS 143.1.
+sGS 143.1.
+
+143.11
 Art. 106
 
 Anrechenbarer Lohn
@@ -1632,15 +1644,6 @@ a) Grundsatz
 Der Kanton führt den Fonds für Berufsunfälle und den Fonds für Nichtberufsunfälle.
 1
 
-18
-19
-
-26
-
-Abs. 2 in Vollzug ab 1. Januar 2013.
-Abs. 3 in Vollzug ab 1. Januar 2013.
-
-143.11
 Die Regierung legt die Beiträge nach dem Grundsatz einer ausgeglichenen
 Fondsrechnung fest.
 2
@@ -1657,6 +1660,13 @@ a) Prämien an die Berufsunfallversicherung;
 b) anteilmässige Kosten für die Fallbewirtschaftung.
 2
 
+19
+
+Abs. 3 in Vollzug ab 1. Januar 2013.
+
+27
+
+143.11
 Art. 111
 
 c) Fonds für Nichtberufsunfälle
@@ -1700,20 +1710,23 @@ Höhe
 Die Höhe der Treueprämie bemisst sich nach dem Lohn am Ende des Dienstjahres, bei dessen Erfüllung die Prämie ausgerichtet wird. Massgebend ist der durchschnittliche Beschäftigungsgrad der letzten fünf Dienstjahre.
 1
 
-20
-
-sGS 143.1.
-
-27
-
-143.11
-Der 13. Monatslohn sowie die Inkonvenienzentschädigung und die Sozial-, Funktions- und Marktzulagen werden nicht angerechnet.
+Der 13. Monatslohn sowie die Inkonvenienzentschädigung und die Sozialzulagen, die befristeten Funktionszulagen und die Marktzulagen werden nicht angerechnet.*
 a) 21
 b) …
 c) …
 d) …
 2
 
+20
+21
+
+28
+
+sGS 143.1.
+Bei der Datenmigration im September 2013 wurden Abs. 2 und Abs. 3 irrtümlicherweise zusammengefasst. Der Fehler wurde im Zusammenhang mit dem Nachtrag (nGS2014-046)
+korrigiert. Aus technischen Gründen lässt sich die Aufzählung nicht mehr entfernen.
+
+143.11
 Die Treueprämie wird anteilmässig ausgerichtet, wenn die Mitarbeiterin oder der
 Mitarbeiter nach mehr als zehn Dienstjahren aus dem Arbeitsverhältnis mit dem
 Kanton ausscheidet wegen:
@@ -1744,7 +1757,8 @@ a) das Arbeitsverhältnis durch Kündigung seitens der Arbeitgeberin oder des
 Arbeitgebers oder in gegenseitigem Einvernehmen aufgelöst wird;
 b) höchstens ein geringes Verschulden der Mitarbeiterin oder des Mitarbeiters
 vorliegt;
-c) die Beendigung des Arbeitsverhältnisses eine Kürzung der Rente aus der beruflichen Vorsorge zur Folge hat;
+c) die Beendigung des Arbeitsverhältnisses eine Kürzung der Rente aus der
+beruflichen Vorsorge zur Folge hat;
 d) keine Leistungen nach Massgabe eines nach Art. 55 des Personalgesetzes 22 erlassenen Sozialplans ausgerichtet werden.
 1
 
@@ -1755,31 +1769,22 @@ Höhe
 Die Höhe der Abgangsentschädigung richtet sich nach:
 a) den persönlichen Verhältnissen der Mitarbeiterin oder des Mitarbeiters;
 b) den Chancen der Mitarbeiterin oder des Mitarbeiters auf dem Arbeitsmarkt;
+c) der Dauer des Arbeitsverhältnisses;
+d) dem Kündigungsgrund;
+e) der Dauer einer Freistellung von der Arbeitsleistung;
+f) der Altersvorsorge der Mitarbeiterin oder des Mitarbeiters.
 1
-
-21
-22
-
-28
-
-Bei der Datenmigration im September 2013 wurden Abs. 2 und Abs. 3 irrtümlicherweise zusammengefasst. Der Fehler wurde im Zusammenhang mit dem Nachtrag (nGS2014-046)
-korrigiert. Aus technischen Gründen lässt sich die Aufzählung nicht mehr entfernen.
-sGS 143.1.
-
-143.11
-c)
-d)
-e)
-f)
-
-der Dauer des Arbeitsverhältnisses;
-dem Kündigungsgrund;
-der Dauer einer Freistellung von der Arbeitsleistung;
-der Altersvorsorge der Mitarbeiterin oder des Mitarbeiters.
 
 Sie bemisst sich nach dem Jahreslohn einschliesslich 13. Monatslohn ohne Zulagen und variable Lohnbestandteile.
 2
 
+22
+
+sGS 143.1.
+
+29
+
+143.11
 5. Lohnnachgenuss
 Art. 118
 
@@ -1819,13 +1824,6 @@ b) Unterkunft;
 c) Dienstreisen.
 1
 
-23
-
-sGS 143.1.
-
-29
-
-143.11
 Art. 121
 
 Grundsatz
@@ -1838,6 +1836,13 @@ In begründeten Fällen können das Departement, die Staatskanzlei, das Gericht
 und das zuständige Organ der selbständigen öffentlich-rechtlichen Anstalt im Einvernehmen mit dem Personalamt pauschale Vergütungen festlegen.
 2
 
+23
+
+30
+
+sGS 143.1.
+
+143.11
 2. Verpflegung
 Art. 122
 
@@ -1882,14 +1887,6 @@ Vergütet werden die tatsächlichen Auslagen einschliesslich Morgenessen, nicht
 jedoch Privatauslagen.
 2
 
-24
-
-30
-
-In der gedruckten Fassung des Erlasses vom April 2012 (nGS 47–32) ist irrtümlicherweise
-ein Ansatz von Fr. 8.– aufgeführt.
-
-143.11
 4. Dienstreisen
 Art. 125
 
@@ -1905,6 +1902,14 @@ Die Arbeitgeberin oder der Arbeitgeber rechnet den Mitarbeiterinnen und Mitarbei
 Spesen an.
 2
 
+24
+
+In der gedruckten Fassung des Erlasses vom April 2012 (nGS 47–32) ist irrtümlicherweise
+ein Ansatz von Fr. 8.– aufgeführt.
+
+31
+
+143.11
 Art. 126
 
 Privatfahrzeuge
@@ -1946,13 +1951,6 @@ Flugzeug
 Die Benützung des Flugzeugs bedarf der vorgängigen Bewilligung der Arbeitgeberin oder des Arbeitgebers.
 1
 
-25
-
-Abs. 1 in Vollzug ab 1. Januar 2013.
-
-31
-
-143.11
 Die Mitarbeiterin oder der Mitarbeiter informiert die Vorgesetzte oder den Vorgesetzten über erhaltene Meilengutschriften, Bonuspunkte und Prämien. Deren
 Wert wird im Rahmen der Spesenvergütung angerechnet.
 2
@@ -1964,6 +1962,13 @@ Weitere Auslagen
 Weitere mit Dienstreisen zusammenhängende Auslagen werden entschädigt, soweit sie durch Belege ausgewiesen sind.
 1
 
+25
+
+32
+
+Abs. 1 in Vollzug ab 1. Januar 2013.
+
+143.11
 5. Wegentschädigung
 Art. 131
 
@@ -2002,25 +2007,23 @@ a) in der Staatskanzlei von:
 3. Leiterin oder Leiter Recht und Legistik;
 4. Leiterin oder Leiter Kommunikation;
 5. Leiterin oder Leiter Koordinationsstelle für Aussenbeziehungen;
-b) im Departement des Innern der Leiterin oder des Leiters Amtsnotariat;
-1
-
-26
-
-32
-
-sGS 143.1.
-
-143.11
-c)
-
-im Finanzdepartement der Leiterin oder des Leiters Personal- und Organisationsentwicklung;
+b)* …
+c) im Finanzdepartement der Leiterin oder des Leiters Personal- und Organisationsentwicklung;
 d) im Baudepartement der Strasseninspektorin oder des Strasseninspektors;
 e) im Gesundheitsdepartement von:
 1. Kantonsärztin oder Kantonsarzt;
 2. Kantonstierärztin oder Kantonstierarzt;
 3. Kantonschemikerin oder Kantonschemiker;
 4. Kantonsapothekerin oder Kantonsapotheker.
+1
+
+26
+
+sGS 143.1.
+
+33
+
+143.11
 Art. 133
 
 Übertragung von Aufgaben
@@ -2060,13 +2063,6 @@ handelt27 oder eine besondere Vertretung bezeichnet.
 
 Das Personalamt führt die Geschäfte der Sozialpartnerschaft.
 
-27
-
-Art. 69 Abs. 2 der Kantonsverfassung, sGS 111.1.
-
-33
-
-143.11
 b) Zusammenarbeit
 Art. 136
 
@@ -2083,6 +2079,15 @@ Departementes28 betreffen, soweit die Regierung keine andere Regelung trifft. Es
 kann das Personalamt beiziehen.
 2
 
+27
+28
+
+34
+
+Art. 69 Abs. 2 der Kantonsverfassung, sGS 111.1.
+Geschäftsreglement der Regierung und der Staatskanzlei, sGS 141.3.
+
+143.11
 Mitarbeiterinnen und Mitarbeitern wird die Teilnahme an Sitzungen der Personalverbändekonferenz und der Verhandlungsdelegation sowie, wenn die Regierung oder das Finanzdepartement einlädt, an weiteren Sitzungen im Rahmen der
 Sozialpartnerschaft als Arbeitszeit angerechnet.
 3
@@ -2119,17 +2124,6 @@ Infrastrukturbeitrag
 Die Personalverbändekonferenz erhält jährlich einen im Rahmen des Voranschlags des Kantons St.Gallen festgelegten Infrastrukturbeitrag.
 1
 
-28
-29
-30
-
-34
-
-Geschäftsreglement der Regierung und der Staatskanzlei, sGS 141.3.
-sGS 143.1.
-sGS 143.1.
-
-143.11
 3. Personalamt
 Art. 140
 
@@ -2144,6 +2138,15 @@ in Personalangelegenheiten.
 Es erfüllt die ihm durch Gesetz und Verordnung sowie von Regierung und Finanzdepartement zugewiesenen Aufgaben.
 2
 
+29
+30
+
+sGS 143.1.
+sGS 143.1.
+
+35
+
+143.11
 Art. 141
 
 Zusammenarbeit
@@ -2179,12 +2182,9 @@ Das Personalamt:
 a) unterstützt Departemente und Staatskanzlei sowie Gerichte und andere Justizbehörden in der Führungstätigkeit sowie der Personal- und Organisationsentwicklung;
 b) steuert die zentrale Fort- und Weiterbildung;
 c) stellt Konzepte, Instrumente und Angebote für die Personal- und Organisationsentwicklung bereit;
+d) koordiniert die verwaltungsinterne Berufsausbildung.
 1
 
-35
-
-143.11
-d) koordiniert die verwaltungsinterne Berufsausbildung.
 Art. 144
 
 c) Information
@@ -2193,6 +2193,9 @@ Das Personalamt informiert die Mitarbeiterinnen und Mitarbeiter der Departemente
 Personalangelegenheiten von allgemeiner Bedeutung.
 1
 
+36
+
+143.11
 Art. 145
 
 d) Vollzug des Personalrechts
@@ -2231,9 +2234,6 @@ deren Weiterentwicklung;
 g) führt das innerbetriebliche Case Management für Departemente und Staatskanzlei sowie Gerichte und andere Justizbehörden nach Art. 21 dieses Erlasses.
 1
 
-36
-
-143.11
 Art. 147
 
 Antragsrecht
@@ -2248,6 +2248,9 @@ Personaldienstleiterkonferenz
 Die von den Departementen und der Staatskanzlei sowie den Gerichten bezeichneten Leiterinnen und Leiter der für Personalangelegenheiten zuständigen Dienststellen bilden die Personaldienstleiterkonferenz.
 1
 
+37
+
+143.11
 Die Personaldienstleiterkonferenz behandelt unter Leitung und zuhanden des
 Personalamtes allgemeine Personalangelegenheiten.
 2
@@ -2288,15 +2291,6 @@ Abs. 1 dieser Bestimmung wird für Mitarbeiterinnen und Mitarbeiter von Staatska
 Im Übrigen werden die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege vom 16. Mai 196532 über den Ausstand sachgemäss angewendet.
 3
 
-31
-32
-
-sGS 941.13.
-sGS 951.1.
-
-37
-
-143.11
 2. Schlichtungsbegehren
 Art. 151
 
@@ -2311,6 +2305,15 @@ Das Schlichtungsbegehren wird der Schlichtungsstelle in Personalsachen schriftli
 
 Es bezeichnet die andere Partei und enthält Antrag sowie Begründung.
 
+31
+32
+
+38
+
+sGS 941.13.
+sGS 951.1.
+
+143.11
 Art. 152
 
 Behandlung
@@ -2365,9 +2368,6 @@ Die Aussagen der Parteien sind vertraulich.
 
 Sie werden im Verfahren der personalrechtlichen Klage nicht verwendet.
 
-38
-
-143.11
 Art. 156
 
 c) Empfehlung der Schlichtungsstelle in Personalsachen
@@ -2377,6 +2377,13 @@ Art. 79 des Personalgesetzes33 Streitgegenstand der personalrechtlichen Klage si
 eine Empfehlung zur gütlichen Verständigung abgeben.
 1
 
+33
+
+sGS 143.1.
+
+39
+
+143.11
 Das Schlichtungsverfahren ist gescheitert, wenn nicht beide Vertragsparteien der
 Empfehlung zustimmen.
 2
@@ -2423,18 +2430,16 @@ Bei Säumnis der anderen Partei stellt die Schlichtungsstelle in Personalsachen 
 Scheitern der Verständigungsverhandlung fest.
 2
 
-33
-34
-
-sGS 143.1.
-sGS 143.1.
-
-39
-
-143.11
 Bei Säumnis beider Vertragsparteien schreibt die Schlichtungsstelle in Personalsachen das Verfahren als gegenstandslos ab.
 3
 
+34
+
+40
+
+sGS 143.1.
+
+143.11
 Art. 160
 
 Ergänzendes Recht
@@ -2497,8 +2502,6 @@ mit Wirkung ab 1. Januar 2013 aufgehoben.
 40
 41
 
-40
-
 SR 272.
 Änderungen bisherigen Rechts werden nicht aufgeführt.
 Änderungen bisherigen Rechts werden nicht aufgeführt.
@@ -2506,6 +2509,8 @@ SR 272.
 Änderungen bisherigen Rechts werden nicht aufgeführt.
 nGS 43–1 (sGS 143.2).
 nGS 43–3 (sGS 143.20).
+
+41
 
 143.11
 Art. 167
@@ -2548,15 +2553,27 @@ sowie Art. 127 Abs. 1 dieses Erlasses werden ab 1. Januar 2013 angewendet.
 
 Die übrigen Bestimmungen dieses Erlasses werden ab 1. Juni 2012 angewendet.
 
+Art. 171*
+
+Übergangsbestimmung des II. Nachtrags45 vom 7. Oktober 2014
+
+Für Mitarbeiterinnen oder Mitarbeiter mit Jahrgang 1955 oder älter, für die weiterhin das Leistungsprimat gilt und die ein Bandbreitenmodell mit einem Jahreslohn von weniger als 100 Prozent gewählt haben, übernimmt der Kanton während
+längstens drei Jahren die Arbeitgeberbeiträge an die berufliche Vorsorge für den
+Unterschied zwischen dem tatsächlichen Jahreslohn und dem Jahreslohn zu 100
+Prozent.
+1
+
 42
 43
 44
+45
+
+42
 
 nGS 32–52 (sGS 143.22).
 nGS 46–3 (sGS 143.6).
 sGS 143.20.
-
-41
+nGS 2014-059.
 
 143.11
 
@@ -2566,16 +2583,37 @@ Erlass
 Art. 1, Abs. 2
 Art. 1, Abs. 3
 Art. 2, Abs. 1, a1)
+Art. 2, Abs. 1, a1)
+Art. 11, Abs. 1
+Art. 12, Abs. 3
 Art. 27, Abs. 2, c)
 Art. 27, Abs. 2, d)
+Art. 31
 Art. 57, Abs. 2, c)
 Art. 57, Abs. 2, c), 1.
 Art. 57, Abs. 2, c), 2.
+Art. 58, Abs. 1
+Art. 58, Abs. 2
+Art. 65, Abs. 1
+Art. 66, Abs. 1, e), 4.
 Art. 77, Abs. 1, c)
 Art. 77, Abs. 1, c), 1.
 Art. 77, Abs. 1, c), 2.
+Art. 87, Abs. 2
+Art. 87, Abs. 2, a)
+Art. 87, Abs. 2, b)
+Art. 87, Abs. 3
 Art. 89
 Art. 89, Abs. 2
+Art. 91, Abs. 1
+Art. 94, Abs. 1
+Art. 96, Abs. 2
+Art. 104, Abs. 1
+Art. 104, Abs. 2
+Art. 114, Abs. 2
+Art. 132, Abs. 1, b)
+Art. 171
+Anhang 3
 
 Änderungstyp
 Grunderlass
@@ -2583,29 +2621,62 @@ geändert
 geändert
 eingefügt
 geändert
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
 eingefügt
 geändert
 aufgehoben
 aufgehoben
 geändert
-aufgehoben
-aufgehoben
+eingefügt
+eingefügt
+geändert
 Artikeltitel geändert
 eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+Inhalt geändert
 
 nGS-Fundstelle
 47–32
 2014-046
 2014-046
 2014-059
+2014-059
+2014-059
+2014-059
+2014-046
+2014-046
+2014-059
 2014-046
 2014-046
 2014-046
+2014-059
+2014-059
+2014-059
+2014-059
 2014-046
 2014-046
 2014-046
-2014-046
-2014-046
+2014-059
+2014-059
+2014-059
+2014-059
 2014-046
 
 Erlassdatum
@@ -2613,14 +2684,26 @@ Erlassdatum
 28.01.2014
 28.01.2014
 07.10.2014
+07.10.2014
+07.10.2014
+07.10.2014
+28.01.2014
+28.01.2014
+07.10.2014
 28.01.2014
 28.01.2014
 28.01.2014
+07.10.2014
+07.10.2014
+07.10.2014
+07.10.2014
 28.01.2014
 28.01.2014
 28.01.2014
-28.01.2014
-28.01.2014
+07.10.2014
+07.10.2014
+07.10.2014
+07.10.2014
 28.01.2014
 
 Vollzugsbeginn
@@ -2628,52 +2711,64 @@ Vollzugsbeginn
 01.01.2014
 01.01.2014
 01.01.2014
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2014
+01.01.2014
+01.01.2015
 01.01.2014
 01.01.2014
 01.01.2014
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
 01.01.2014
 01.01.2014
 01.01.2014
-01.01.2014
-01.01.2014
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
 01.01.2014
 
 2014-046
+2014-059
+2014-059
+2014-059
+2014-059
+2014-059
+2014-059
+2014-059
+2014-059
+2014-059
 
 28.01.2014
+07.10.2014
+07.10.2014
+07.10.2014
+07.10.2014
+07.10.2014
+07.10.2014
+07.10.2014
+07.10.2014
+07.10.2014
 
 01.01.2014
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
 
-Änderungstyp
-Grunderlass
-geändert
-geändert
-geändert
-eingefügt
-geändert
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-Artikeltitel geändert
-eingefügt
-eingefügt
+43
 
-nGS-Fundstelle
-47–32
-2014-046
-2014-046
-2014-046
-2014-046
-2014-046
-2014-046
-2014-046
-2014-046
-2014-046
-2014-046
-2014-046
-
+143.11
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
 13.12.2011
@@ -2719,16 +2814,150 @@ Art. 89
 
 28.01.2014
 07.10.2014
+07.10.2014
+07.10.2014
+07.10.2014
+07.10.2014
+07.10.2014
+07.10.2014
+07.10.2014
+07.10.2014
+07.10.2014
+07.10.2014
+07.10.2014
+07.10.2014
+07.10.2014
+07.10.2014
+07.10.2014
+07.10.2014
+07.10.2014
+07.10.2014
+07.10.2014
+07.10.2014
+07.10.2014
 
 01.01.2014
 01.01.2014
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
 
 Art. 89, Abs. 2
 Art. 2, Abs. 1, a1)
+Art. 2, Abs. 1, a1)
+Art. 11, Abs. 1
+Art. 12, Abs. 3
+Art. 31
+Art. 58, Abs. 1
+Art. 58, Abs. 2
+Art. 65, Abs. 1
+Art. 66, Abs. 1, e), 4.
+Art. 87, Abs. 2
+Art. 87, Abs. 2, a)
+Art. 87, Abs. 2, b)
+Art. 87, Abs. 3
+Art. 91, Abs. 1
+Art. 94, Abs. 1
+Art. 96, Abs. 2
+Art. 104, Abs. 1
+Art. 104, Abs. 2
+Art. 114, Abs. 2
+Art. 132, Abs. 1, b)
+Art. 171
+Anhang 3
 
-42
+44
 
+Änderungstyp
+Grunderlass
+geändert
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+Artikeltitel geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+Inhalt geändert
+
+nGS-Fundstelle
+47–32
 2014-046
+2014-046
+2014-046
+2014-046
+2014-046
+2014-046
+2014-046
+2014-046
+2014-046
+2014-046
+2014-046
+2014-046
+2014-059
+2014-059
+2014-059
+2014-059
+2014-059
+2014-059
+2014-059
+2014-059
+2014-059
+2014-059
+2014-059
+2014-059
+2014-059
+2014-059
+2014-059
+2014-059
+2014-059
+2014-059
+2014-059
+2014-059
+2014-059
 2014-059
 
 143.11
@@ -3173,8 +3402,8 @@ in Prozent
 
 143.11
 Anhang 3: Inkonvenienzentschädigungen
-Pauschale Inkonvenienzentschädigung für Mitarbeiterinnen und Mitarbeiter
-von Staatsanwaltschaft und Jugendanwaltschaft (Art. 87 Abs. 1 Bst. a und Abs. 2)
+Pauschale Inkonvenienzentschädigung für Mitarbeiterinnen und Mitarbeiter von
+Staatsanwaltschaft und Jugendanwaltschaft (Art. 87 Abs. 1 Bst. a und Abs. 2 Bst. a)1
 Pauschalbetrag
 
 Je Augenschein, Anordnung oder Aufgebot
@@ -3244,3 +3473,5 @@ zu Hause
 Fr.
 
 2.40
+
+1	Fassung gemäss II. Nachtrag vom 7. Oktober 2014, nGS 2014-059.
