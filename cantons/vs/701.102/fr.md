@@ -1,235 +1,129 @@
 ---
 jurisdiction: "VS"
 number: "701.102"
-title: "Beschluss über die Raumplanungsziele"
+title: "Beschluss über die Genehmigung des kantonalen Raumentwicklungskonzepts"
 lang: "fr"
-version: "1992-10-02"
-source: "https://www.lexfind.ch/tolv/98370/fr"
+version: "2015-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/701.102/versions/2679/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19278"
-format: "pdf"
+format: "lexwork"
 ---
 
 701.102
--1-
 
-Décision
-concernant les objectifs d'aménagement du
-territoire
-du 2 octobre 1992
+Décision concernant l'adoption du concept cantonal de développement territorial
+
+du 11.09.2014 (état 01.01.2015)
+
 Le Grand Conseil du canton du Valais
-vu l'article 22quater de la Constitution fédérale;
-vu les articles 6 à 12 de la loi fédérale sur l'aménagement du territoire du 22
-juin 1979;
-vu l'article 5 de la loi du 23 janvier 1987 concernant l'application de la loi
-fédérale sur l'aménagement du territoire;
-vu la décision du Grand Conseil du 27 janvier 1988 concernant l'approbation
-du plan directeur cantonal;
-vu l'approbation du plan directeur cantonal par le Conseil fédéral le 21
-décembre 1988;
-vu les articles 30 et 44 de la Constitution cantonale;
+
+vu l'article 75 de la Constitution fédérale;
+
+vu les articles 6 à 12 de la loi fédérale sur l'aménagement du territoire du 22 juin 1979;
+
+vu les articles 31, 42 alinéa 4, 49 alinéa 2 et 54 alinéa 1 lettre a de la Constitution cantonale;
+
+vu l'article 5 de la loi d'application de la loi fédérale sur l'aménagement du territoire du 23 janvier 1987;
+
 sur la proposition du Conseil d'Etat,
+
 décide:
-Article premier
-Généralités
-Le Grand Conseil prend connaissance des études de base et des plans
-sectoriels existants qui indiquent dans les grandes lignes l'état et les options
-générales dans le domaine de l'aménagement du territoire.
-Art. 2
-But
-1
-Les objectifs d'aménagement définissent la politique générale
-d'aménagement du territoire en considérant notamment les études de base et
-les plans sectoriels.
-2
-Ils fixent le développement spatial souhaité en tenant compte de l'évolution
-démographique ainsi que des objectifs et des besoins économiques.
-Art. 3
-Objectifs d'aménagement du territoire
-1
-Pour les différents domaines sectoriels, les objectifs d'aménagement du
-territoire sont les suivants:
-A.
-Urbanisation
-A. 1. Poursuivre une politique d'aménagement du territoire, orientée vers une
-décentralisation concentrée de l'urbanisation s'appuyant sur des pôles
-régionaux, étendre l'offre en infrastructures socio-culturelles et créer
-des nouvelles activités dans les centres et sous-centres régionaux.
-A. 2. Délimiter les zones à bâtir nécessaires et adéquates en vue d'assurer le
-développement souhaité de l'habitat, de l'industrie, de l'artisanat et du
-tourisme, en prenant en considération les principes d'utilisation mesurée
-du sol.
 
-701.102
--2A. 3. Empêcher une croissance inadaptée et en particulier limiter l'extension
-des zones d'habitat, notamment le long des axes de trafic important.
-A. 4. Améliorer la mise à disposition et les possibilités d'utilisation du sol
-pour la construction, en luttant contre la thésaurisation du sol sous
-réserve du droit de propriété et en encourageant une politique foncière
-active de la part des collectivités publiques.
-A. 5. Favoriser la densification à l'intérieur des zones à bâtir ainsi que la mise
-en oeuvre adéquate des zones à bâtir par l'élaboration de plans
-d'affectation spéciaux et par une mixité appropriée des différentes
-affectations.
-A. 6. Assurer une répartition appropriée entre les zones d'habitats permanents
-et touristiques.
-A. 7. Sauvegarder les sites de valeur et les objets culturels.
-B.
-Constructions et installations d'intérêt public
-B. 1. Réduire les disparités régionales par la décentralisation des nouvelles
-constructions et installations publiques culturelles et sociales
-d'importance régionale ou cantonale, en prenant en considération leur
-accessibilité par les différents moyens de transports publics.
-B. 2. Favoriser un approvisionnement suffisant et décentralisé en biens de
-consommation et services.
-B. 3. Déterminer la charge militaire acceptable, dans les régions concernées,
-en vue d'obtenir la compensation de ses effets négatifs.
-B. 4. Harmoniser les intérêts d'utilisation civils et militaires dans le cadre de
-l'élaboration des concepts d'utilisation et d'occupation du sol au niveau
-régional.
-C.
-Transport et communication
-C. 1. Assurer les raccordements avec les grands axes de transport suisses et
-européens notamment par la construction de la ligne du
-Lötschberg-Simplon avec les tunnels de base nécessaires, y compris le
-chargement de voitures, par la réalisation rapide de la route nationale
-N9, par l'intégration des routes cantonales les plus importantes dans le
-réseau des routes principales suisses, par la modernisation de l'aéroport
-de Sion et le raccordement aux réseaux de navigation fluviale.
-C. 2. Réaliser un système de transport coordonné à l'intérieur du canton qui
-tienne compte des exigences d'une structure d'urbanisation
-décentralisée.
-C. 3. Augmenter l'attrait des transports publics et faciliter l'accès aux
-télécommunications.
-C. 4. Aménager un réseau cohérent de voies cyclables, de chemins pour
-piétons et de randonnées pédestres.
-D.
-Tourisme et loisirs
-D. 1. Assurer un rapport approprié entre les zones équipées de manière
-intensive et les espaces naturels utilisés de manière extensive.
-D. 2. Orienter le tourisme vers un développement qualitatif, renforcer le
-tourisme d'été et améliorer la part des lits hôteliers.
-D. 3. Renforcer le tourisme extensif en veillant à la sauvegarde et à la mise
-en valeur accrue des sites, des monuments historiques, des objets
-naturels, ainsi que des paysages naturels et culturels.
-D. 4. Harmoniser les infrastructures touristiques et de loisirs avec, d'une part,
-les données naturelles, l'urbanisation, l'équipement et, d'autre part, le
+###### Art. 1 Généralités
 
-701.102
--3développement souhaité.
-D. 5. Concentrer le développement touristique sur l'amélioration qualitative
-des domaines skiables existants et sur les liaisons entre domaines
-complémentaires; étendre de façon mesurée les domaines existants et
-n'équiper de nouveaux domaines skiables que dans des cas
-exceptionnels.
-E.
-Agriculture
-E. 1. Examiner le rôle et les fonctions productive et sociale particulières de
-l'agriculture valaisanne dans une perspective internationale et estimer
-les effets sur l'utilisation agricole du sol.
-E. 2. Sauvegarder les bonnes terres agricoles (vignobles, surfaces
-d'assolement, etc.) en tenant compte de la localisation et des
-potentialités spécifiques du sol.
-E. 3. Verser des contributions spéciales compensatoires pour les pertes de
-production suscitées par une limitation de l'utilisation du sol et pour des
-terrains qui, dans l'intérêt général ou pour la sauvegarde du paysage,
-doivent être utilisés par l'agriculture.
-E. 4. Empêcher l'extension des friches et réutiliser pour l'agriculture les
-surfaces déjà en friche, pour autant qu'elles répondent à un intérêt
-général.
-F.
-Nature, paysage et forêt
-F. 1. Sauvegarder les surfaces naturelles (zones humides, prairies sèches,
-cours d'eau, forêts, etc.) en prenant en considération les intérêts
-agricoles.
-F. 2. Assurer la complémentarité des biotopes des animaux et plantes et les
-préserver dans le cadre de la planification des zones d'affectation.
-F. 3. Compenser les pertes écologiques importantes par la création de zones
-de substitution.
-F. 4. Respecter la diversité et les éléments structurants du paysage naturel et
-culturel, en particulier lors de l'affectation du sol, en intégrant
-judicieusement les constructions et installations.
-F. 5. Améliorer l'état de la forêt afin qu'elle puisse remplir ses fonctions
-productives, sociales et surtout protectrices.
-F. 6. Empêcher l'extension de la forêt, afin de sauvegarder un paysage rural
-varié.
-G.
-Approvisionnement
-G. 1. Créer les conditions favorables pour assurer la production d'énergie en
-vue de satisfaire les besoins de la population et de l'économie, en
-favorisant les agents énergétiques renouvelables.
-G. 2. Promouvoir et assurer une gestion globale de l'eau qui prend en compte
-notamment les besoins de la population et de l'économie.
-G. 3. Favoriser la création d'une galerie technique souterraine
-plurifonctionnelle en plaine, afin de regrouper les infrastructures
-techniques permettant d'améliorer et de préserver la nature et le
-paysage.
-G. 4. Définir les besoins et assurer une utilisation économe des matériaux
-pierreux et terreux et localiser judicieusement les sites d'extraction en
-les combinant si possible avec des installations de recyclage de
-matériaux.
-H.
-Environnement
+<sup>1</sup> Selon l'article 5 de la loi d'application de la loi fédérale sur l'aménagement du territoire, le Grand Conseil adopte le concept cantonal de développement territorial par voie de décision, en prenant en compte les études de base, les plans sectoriels et les tendances existantes.
 
-701.102
--4H. 1. Préserver les bases naturelles de la vie, en assurant, en particulier, la
-protection des eaux, de l'air et du sol.
-H. 2. Assurer les débits minimaux dans les cours d'eau afin de préserver la
-nature et le paysage en prenant en considération l'économie et les
-besoins des régions concernées.
-H. 3. Diminuer les atteintes à l'environnement en appliquant le principe de
-causalité, en prenant en considération les besoins des régions de
-montagne et des régions périphériques.
-H. 4. Favoriser la qualité de la vie, notamment en diminuant les atteintes dues
-aux activités humaines.
-H. 5. Réduire le volume de déchets, encourager leur triage, leur récupération
-et leur recyclage et assurer leur incinération, leur stockage, ainsi que
-leur traitement dans le respect de l'environnement. Créer des décharges
-régionales pour les matériaux inertes et assainir, si nécessaire, les
-décharges existantes.
-I.
-Dangers
-I. 1. Inventorier et analyser les dangers naturels et de la civilisation qui
-menacent l'homme et ses activités, établir les cartes de danger,
-déterminer les secteurs de danger et les reporter sur les plans
-d'affectation communaux.
-I. 2. Assurer la protection des zones urbanisées et des voies de
-communication menacées par la mise en oeuvre d'ouvrages adéquats et
-limiter les activités dans les secteurs de danger.
-2
-Ces objectifs d'aménagement du territoire sont, dans le cas concret, à
-coordonner et à apprécier lors de la pesée des différents intérêts en présence.
-3
-Ils sont révisés, périodiquement, par le Grand Conseil.
-Art. 4
-Exécution
-1
-Le Conseil d'Etat est chargé d'assurer la mise en oeuvre des objectifs
-d'aménagement du territoire, lors de l'adaptation et de la modification
-continues du plan directeur cantonal en vigueur.
-2
-Le plan directeur cantonal ne doit pas contenir des dispositions de droit
-matériel.
-Art. 5
-Entrée en vigueur
-La présente décision n'est pas de portée générale; elle n'est par conséquent pas
-soumise à la votation populaire et entre immédiatement en vigueur.
-Ainsi adopté en seconds débats en séance du Grand Conseil, à Sion, le 2
-octobre 1992.
-Le président du Grand Conseil: Herbert Volken
-Les secrétaires: Jean-Dominique Cipolla, Hermann Fux
+###### Art. 2 Contenu
 
-701.102
--5Intitulé et modifications
+<sup>1</sup> Le concept cantonal de développement territorial correspond au volet stratégique de la planification directrice cantonale.
 
-Publication
+<sup>2</sup> Il comprend:
 
-Abrogé (Décision concernant l'adoption du BO No 40/2014; BO
-concept cantonal de développement
-No 47/2014
-territorial du 11 septembre 2014, art. 7)
+- a) les principes directeurs du développement territorial qui déterminent les orientations stratégiques globales pour toutes les activités du canton ayant des effets sur l'organisation du territoire;
+- b) le développement spatial souhaité du canton;
+- c) la stratégie de développement territorial qui fixe des objectifs d'aménagement du territoire afin de parvenir au développement spatial souhaité pour les domaines thématiques suivants: agriculture, forêt, paysage et nature; tourisme et loisirs; urbanisation; transports et mobilité; approvisionnement et infrastructures.
 
-Powered by TCPDF (www.tcpdf.org)
+###### Art. 3 Principes directeurs du développement territorial
 
-Entrée en
-vigueur
-01.01.2015
+<sup>1</sup> Les principes directeurs du développement territorial sont les suivants:
+
+- a) développer les espaces constituant le territoire valaisan de manière différenciée, complémentaire et solidaire;
+- b) valoriser et préserver le cadre de vie et les ressources naturelles de manière équilibrée;
+- c) renforcer la connexion et l'ouverture vers l'extérieur;
+- d) promouvoir les coopérations à l'échelle supra-communale.
+
+###### Art. 4 Développement spatial souhaité du canton
+
+<sup>1</sup> Le développement spatial souhaité du canton présente les tendances et la volonté d'aménagement du canton pour ses cinq espaces fonctionnels:
+
+- a) l'espace urbain, dont les centres et les périphéries sont complémentaires et étroitement interconnectés par les transports publics, est le moteur du développement économique du canton et se caractérise par une mixité des fonctions d'habitat, d'emploi et d'achat. Son urbanisation est dense et de qualité. Les centres urbains constituent des noeuds de transport et des centres d'approvisionnement pour l'ensemble du canton;
+- b) l'espace multifonctionnel dans la plaine du Rhône remplit les fonctions agricoles, d'habitat, d'économie, de protection contre les crues, de loisirs ainsi que de protection de la nature et du paysage. Les zones bâties sont compactes et clairement délimitées afin de laisser de grands espaces ouverts pour l'agriculture intensive et de préserver des espaces pour la nature et le délassement;
+- c) l'espace des coteaux et vallées latérales se caractérise par des villages aux centres compacts s'inscrivant dans des paysages cultivés traditionnels. Un approvisionnement suffisant en biens et services de base ainsi qu'une bonne desserte permettent le maintien des habitants et le développement de l'économie locale. Cette dernière s'appuie sur les entreprises artisanales et sur la complémentarité entre le tourisme extensif et le tourisme intensif lié notamment à l'offre des stations d'hiver;
+- d) l'espace touristique alpin, avec son paysage montagneux comme capital de base, concerne les domaines skiables de renommée internationale dont les logements ainsi que les infrastructures sportives, culturelles et de loisirs sont utilisées toute l'année par les habitants et les touristes. Les centres présentent une bonne qualité architecturale et sont bien desservis par les transports en commun à partir de la plaine;
+- e) l'espace nature et paysage, composé par des paysages montagneux uniques et des vallées préservées, habitées ou non, est protégé et mis en valeur. Il est principalement utilisé pour le tourisme doux et joue un rôle important pour l'image du canton.
+
+###### Art. 5 Stratégie de développement territorial
+
+<sup>1</sup> La stratégie de développement territorial comprend les objectifs d'aménagement du territoire pour les cinq domaines thématiques suivants:
+
+- a) agriculture, forêt, paysage et nature:
+  -  créer les conditions favorables pour une agriculture diversifiée et compétitive,
+  -  conserver des surfaces non urbanisées dans la plaine du Rhône,
+  -  maintenir la diversité des biotopes et renforcer le réseau écologique,
+  -  préserver les paysages naturels et culturels,
+  -  renforcer les fonctions protectrices, productives, biologiques et sociales de la forêt,
+  -  préserver et renaturer les eaux de surface;
+- b) tourisme et loisirs:
+  -  développer le tourisme dans une approche intégrée,
+  -  encourager la compétitivité internationale des centres touristiques alpins,
+  -  viser une qualité élevée de l'urbanisation et de l'architecture dans les centres touristiques,
+  -  renforcer des formes innovantes d'hébergement touristique,
+  -  viser une collaboration au-delà des frontières communales, régionales, cantonales et nationales dans le domaine du tourisme,
+  -  renforcer le secteur touristique dans une complémentarité extensif/intensif dans les espaces ruraux en valorisant le patrimoine naturel, paysager et culturel,
+  -  mettre en place une offre variée de types de mobilités de loisirs;
+- c) urbanisation:
+  -  maintenir les fonctions et les populations résidantes dans les villages et les communes,
+  -  renforcer les pôles de développement économique et d'innovation dans les espaces urbains,
+  -  encourager un habitat et une urbanisation de haute qualité,
+  -  agir contre l'étalement urbain, veiller à une utilisation mesurée du sol et développer l'urbanisation vers l'intérieur,
+  -  viser des densités élevées de construction dans les lieux appropriés et valoriser en même temps les espaces publics,
+  -  délimiter l'urbanisation afin de préserver des espaces pour l'agriculture et la nature,
+  -  coordonner l'urbanisation et les transports,
+  -  protéger la population, les animaux, les infrastructures, les biens culturels et l'environnement contre les dangers naturels ou techniques;
+- d) transport et mobilité:
+  -  renforcer les connexions avec les espaces métropolitains suisses et européens,
+  -  assurer une desserte en transports sûre et performante de l'ensemble des communes valaisannes vers les centres,
+  -  mettre en place une offre en transports en commun performante, économique et respectueuse de l'environnement,
+  -  soutenir la mobilité combinée,
+  -  encourager la mobilité douce, en particulier dans les espaces urbains;
+- e) approvisionnement et infrastructures:
+  -  créer des conditions favorables pour la production d'énergie indigène et renouvelable ainsi que pour la valorisation des rejets de chaleur,
+  -  réduire la consommation des ressources et des énergies,
+  -  optimiser les infrastructures d'approvisionnement et les infrastructures d'élimination des déchets,
+  -  favoriser une gestion intégrée de l'eau.
+
+###### Art. 6 Carte de synthèse
+
+<sup>1</sup> Le Conseil d'Etat élabore une carte de synthèse sur la base du concept cantonal du développement territorial.
+
+###### Art. 7 Abrogation
+
+<sup>1</sup> La décision concernant les objectifs d'aménagement du territoire du 2 octobre 1992 est abrogée.
+
+###### Art. 8 Entrée en vigueur
+
+<sup>1</sup> La présente décision n'est pas soumise à la votation populaire et le Conseil d'Etat fixe l'entrée en vigueur.
+
+RCV BO/Abl. 40/2014, 47/2014
+
+# Tableau des modifications par date de décision
+
+| Adoption | Entrée en vigueur | Elément | Modification | Source publication |
+|---|---|---|---|---|
+| 11.09.2014 | 01.01.2015 | Acte législatif | première version | BO/Abl. 40/2014, 47/2014 |
+
+# Tableau des modifications par disposition
+
+| Elément | Adoption | Entrée en vigueur | Modification | Source publication |
+|---|---|---|---|---|
+| Acte législatif | 11.09.2014 | 01.01.2015 | première version | BO/Abl. 40/2014, 47/2014 |
