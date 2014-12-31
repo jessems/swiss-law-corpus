@@ -3,13 +3,13 @@ jurisdiction: "NW"
 number: "852.1"
 title: "Gesetz über die Gewinnung mineralischer Rohstoffe"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/63420/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/63423/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12084"
 format: "pdf"
 ---
 
-852.1 Gesetz über die Gewinnung mineralischer Rohstoffe (Bergregalgesetz)
+852.1 Gesetz über die Gewinnung mineralischer Rohstoffe (Bergregalgesetz, BRG 9 )
 vom 29. April 1979 1
 Die Landsgemeinde,
 gestützt auf Art. 52 der Kantonsverfassung,
@@ -458,18 +458,18 @@ Veröffentlichung des Verleihungsgesuches
 
 1 Das Verleihungsgesuch wird mit dem Beschrieb der Anlagen und den Projektplänen in den Gemeinden, auf deren
 Gebiet die Förderanlagen zu liegen kommen, während 30 Tagen öffentlich aufgelegt.
-2 Die Auflage wird durch das zuständige Departement im Amtsblatt öffentlich bekannt gemacht, mit der Aufforderung,
-allfällige Einsprachen wegen Verletzung öffentlicher oder privater Interessen binnen der Auflagefrist beim zuständigen
-Departement einzureichen.
+2 Die Auflage wird durch die Direktion im Amtsblatt öffentlich bekannt gemacht, mit der Aufforderung, allfällige
+Einwendungen wegen Verletzung öffentlicher oder privater Interessen binnen der Auflagefrist bei der Direktion
+einzureichen. 9
 
 Art. 42
 
-Einsprachen
+Einwendungen 9
 
-1 Personen des öffentlichen und privaten Rechts können gegen eine Verleihung wegen Verletzung öffentlicher oder
-privater Interessen Einsprache erheben.
-2 Das zuständige Departement teilt dem Bewerber die Einsprachen mit und gibt ihm Gelegenheit, sich binnen einer
-festgesetzten Frist dazu zu äussern.
+1 Personen des öffentlichen und privaten Rechts können gegen das Verleihungsgesuch wegen Verletzung öffentlicher
+oder privater Interessen Einwendung erheben.
+1 Die Direktion teilt dem Bewerber die Einwendungen mit und gibt ihm Gelegenheit, sich binnen einer festgesetzten
+Frist dazu zu äussern.
 
 Art. 43
 
@@ -490,14 +490,15 @@ Auflagen enthält; kommt zwischen Regierungsrat und Gemeinderat keine Übereinst
 Landrat endgültig.
 2 Eine Ausbeutungsverleihung kann nur dem Schürfer beziehungsweise Erschliesser erteilt werden, sofern er sein
 Verleihungsgesuch vor Ablauf der Schürf- beziehungsweise Erschliessungsbewilligung einreicht.
-3 Wird die Verleihung erteilt, bevor alle privatrechtlichen Einsprachen behoben sind, bleibt deren Erledigung
-vorbehalten.
+3 Wird die Verleihung erteilt, bevor alle privatrechtlichen Vorbringen behoben sind, bleibt deren Erledigung vorbehalten.
+
+9
 
 Art. 45
 
-3. Entscheid über öffentlichrechtliche Einsprachen
+3. Entscheid über öffentlichrechtliche Einwendungen
 
-1 Der Regierungsrat entscheidet über die öffentlichrechtlichen Einsprachen.
+1 Der Regierungsrat entscheidet über die öffentlich-rechtlichen Einwendungen. 9
 2 Er hat in die Verleihung Vorschriften zur Wahrung öffentlicher Interessen aufzunehmen, insbesondere über den
 Schutz des Grundwassers und den Umweltschutz.
 3 Die Verleihung hat im Rahmen der Gesetzgebung Rückkauf und Heimfall zu regeln, wobei Bestimmungen über den
@@ -757,3 +758,7 @@ Fassung gemäss Landratsbeschluss vom 25. Oktober 2006, A 2006, 1705, A 2007, 5;
 
 Fassung gemäss Landratsbeschluss vom 14. Dezember 2011, A 2011, 1769; A 2012, 558, in Kraft seit 1. Januar 2012;
 vom Bund genehmigt am 25. Mai 2012
+
+9
+
+Fassung gemäss Landratsbeschluss vom 21. Mai 2014, A 2014, 874, 2227, 2228; in Kraft seit 1. Januar 2015
