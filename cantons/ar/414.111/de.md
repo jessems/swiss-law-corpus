@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "414.111"
 title: "Verordnung zum Einführungsgesetz zum Bundesgesetz über die Berufsbildung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/7850/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/7851/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2151"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Verordnung
 zum Einführungsgesetz zum Bundesgesetz
 über die Berufsbildung
 (kant. BBV)
-vom 11. Dezember 2007 (Stand 1. Januar 2008)
+vom 11. Dezember 2007 (Stand 1. Januar 2015)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 gestützt auf Art. 5 des Einführungsgesetzes vom 24. September 2007 zum
@@ -46,12 +46,12 @@ Departement Bildung
 Der Vollzug der Bestimmungen der Berufsbildungsgesetzgebung obliegt
 dem Amt für Mittel- und Hochschulen und Berufsbildung2).
 1)
-2)
 
 EG zum BBG (bGS 414.11)
 Nachfolgend Amt genannt.
-
-1058
+* vgl. Änderungstabelle am Schluss des Erlasses
+Lf. Nr. / Abl. 1058
+2)
 
 1
 
@@ -60,7 +60,7 @@ Art. 3
 
 Ausserrhodische Gesetzessammlung
 
-Schulreglement und Lehrpläne der Berufsfachschule
+Schulreglement der Berufsfachschule und Lehrpläne *
 
 1
 
@@ -79,7 +79,7 @@ die Disziplinarmassnahmen.
 
 2
 
-Das Departement Bildung erlässt Rahmenlehrpläne für diejenigen Ausbildungen, welche nicht bereits geregelt sind.
+Das Departement Bildung erlässt Rahmenlehrpläne für diejenigen Ausbildungen, welche nicht bereits geregelt sind und legt die Schwerpunkte innerhalb der Vorgaben des Bundes fest. *
 Art. 4
 1
 
@@ -129,6 +129,72 @@ Ausserrhodische Gesetzessammlung
 Die Mitglieder der Berufsbildungskommission haben in Absprache mit der
 Schulleitung das Recht, den Unterricht in Brückenangeboten und der beruflichen Grundbildung zu besuchen.
 
+IIa Lehrende *
+Art. 4a *
+1
+
+(2a)
+
+Inhalt des Berufsauftrags für Lehrende der Berufsfachschule
+
+Die Berufsauftragsbereiche umfassen insbesondere:
+
+a)
+b)
+
+c)
+
+d)
+
+Lehren und Unterricht: Durchführung des Unterrichts; Durchführung
+von Lernkontrollen und Abschlussprüfungen.
+Vor- und Nachbereitung des Unterrichts: Planung, Vorbereitung und
+Auswertung des Unterrichts, Beratung und Beurteilung der Lernenden,
+Zusammenarbeit mit Eltern, Koordination von Unterrichtseinheiten mit
+andern Lehrenden; Administrative und organisatorischer Aufgaben im
+Zusammenhang mit den zugeteilten Lernenden.
+Gemeinschaftsarbeit Schule: Zusammenarbeit mit anderen Lehrenden, Schulleitungen, Behörden und Kommissionen; Mitwirkung an der
+Gestaltung und Entwicklung der eigenen Schule;
+Fort- und Weiterbildung: Persönliche Weiterbildung; Gegenseitiger Unterrichtsbesuch mit Besprechung.
+
+Art. 4b *
+
+Verteilung der Netto-Gesamtarbeitszeit auf Berufsauftragsbereiche
+
+1
+
+Die Unterrichtsverpflichtung für die Lehrenden am Berufsbildungszentrum
+Herisau beträgt 25 Wochenlektionen zu 45 Minuten.
+2
+
+Die Netto-Gesamtarbeitszeit verteilt sich für sie wie folgt auf die Berufsauftragsbereiche nach Art. 4a:
+a)
+b)
+c)
+d)
+
+Lehren und Unterricht 37.5%;
+Vor- und Nachbereitung Unterricht 47.5%;
+Gemeinschaftsarbeit Schule 10%;
+Fort- und Weiterbildung 5%.
+
+3
+
+414.111
+
+Ausserrhodische Gesetzessammlung
+
+Art. 4c *
+
+Verschiebungen zwischen den Aufgabenbereichen
+
+1
+
+Die Schulleitung kann für einzelne Lehrende zeitlich definierte Verschiebungen der Arbeitszeiten zwischen den einzelnen Aufgabenbereichen bewilligen oder anordnen. Dabei sind die Eignungen, die Fähigkeiten und das Alter der Lehrenden sowie die Interessen der Schule angemessen zu berücksichtigen.
+2
+
+Zusatzaufgaben können mit einer Entlastung vom normalen Pensum abgegolten werden: Stundenplaneraufgaben; Bereichsleitungsaufgaben; besondere Projekte im Auftrag der Schulleitung.
+
 III. Bildungsangebot
 Art. 5
 
@@ -160,24 +226,26 @@ Aufnahmeverfahren
 
 Für die Durchführung des Aufnahmeverfahrens und die Erteilung einer
 Kostengutsprache ist das Amt zuständig. Es kann Dritte mit der Durchführung von Teilen des Aufnahmeverfahrens oder der Erarbeitung von Entscheidgrundlagen beauftragen.
+
+1)
+
+4
+
+Art. 7 Abs. 3 BBV (SR 412.101)
+
+Ausserrhodische Gesetzessammlung
+
+414.111
+
 2
 
 Schulabgängerinnen und -abgänger aus der Sekundarstufe I ohne Ausbildungsplatz werden in ein Brückenangebot aufgenommen, und eine entsprechende Kostengutsprache wird erteilt, wenn sie nachweisen können, dass
 sie sich in zumutbarem Rahmen um eine Lehrstelle oder um die Aufnahme
 in eine weiterführende Schule bemüht haben, und ersichtlich ist, dass sie die
 für ein ganzjähriges Brückenangebot nötige Lernbereitschaft und Motivation
-mitbringen. Die Aufnahme in ein bestimmtes Brückenangebot oder die Kostengutsprache erfolgt aufgrund der eingereichten Unterlagen und von Interviews mit den Betroffenen.
-
-1)
-
-Art. 7 Abs. 3 BBV (SR 412.101)
-
-3
-
-414.111
+mitbringen. Die Aufnahme in ein bestimmtes Brückenangebot oder die
+Kostengutsprache erfolgt aufgrund der eingereichten Unterlagen und von Interviews mit den Betroffenen.
 Art. 7
-
-Ausserrhodische Gesetzessammlung
 
 Ausschluss
 
@@ -218,22 +286,25 @@ Das Amt kann fakultative Weiterbildungskurse anbieten.
 
 Über Gesuche um vollständige oder teilweise Befreiung vom Kursbesuch
 entscheidet das Amt.
+
+5
+
+414.111
 Art. 10
-1
+
+Ausserrhodische Gesetzessammlung
 
 Individuelle Verkürzungen der Bildungsgänge und Dispensationen
+
+1
 
 Das Amt entscheidet auf schriftliches Gesuch der oder des Lernenden
 resp. der oder des Ausbildenden über individuelle Verkürzungen der Bildungsgänge sowie Dispensationen von Teilen des Qualifikationsverfahrens
 in der beruflichen Grundbildung und in der Nachholbildung.
+2
 
-4
-
-Ausserrhodische Gesetzessammlung
-
+Die Schulleitung kann Lernende vom Unterricht in einzelnen Fächern dispensieren, sofern ein Nachweis über den Erwerb der entsprechenden Kompetenzen erbracht wird. *
 Art. 11
-
-414.111
 
 Zuweisung zu Berufsfachschulen
 
@@ -249,14 +320,38 @@ Der Besuch von vollschulischen Angeboten der beruflichen Grundbildung
 setzt eine Bewilligung des Amtes voraus.
 Art. 12
 
-Berufsmaturitätsschulen
+Berufsmaturität *
 
 1
 
-Die kantonalen Berufsfachschulen können Berufsmaturitätsklassen führen.
-Die Berufsmaturitätsschule kann berufsbegleitend oder als Vollzeitschule
-absolviert werden.
+Die kantonale Berufsfachschule und die kantonale Mittelschule können Angebote der Berufsmaturität führen. Die Berufsmaturität kann berufsbegleitend oder in einer Vollzeitausbildung erworben werden. *
+2
+
+Für die Aufnahme in die kantonalen Angebote der Berufsmaturität wird eine
+einheitliche Aufnahmeprüfung durchgeführt. Das Amt kann Lernende ohne
+Aufnahmeprüfung zulassen, wenn ein mindestens gleichwertiges anderes
+Aufnahmeverfahren erfolgreich bestanden wurde. Im Übrigen gilt hinsichtlich
+des Aufnahmeverfahrens die Verordnung über die Mittel- und Hochschulen 1)
+sinngemäss. *
+3
+
+Das zuständige Amt koordiniert das Angebot mit den Nachbarkantonen und
+dem Fürstentum Liechtenstein2). *
+
+1)
+2)
+
+6
+
+bGS 413.11
+insb. Vereinbarung über die Leistung von Schulbeiträgen für Auszubildende an
+Schulen der Sekundarstufe II (bGS 411.7)
+
+Ausserrhodische Gesetzessammlung
+
 Art. 13
+
+414.111
 
 Berufsmaturitätszeugnisse
 
@@ -265,7 +360,7 @@ Berufsmaturitätszeugnisse
 Lernende, welche die Abschlussprüfung erfolgreich absolviert haben, erhalten das Berufsmaturitätszeugnis, sofern sie auch das Qualifikationsverfahren für das eidgenössische Fähigkeitszeugnis bestanden haben.
 2
 
-Absolvierende der Berufsfachsschule Wirtschaft an der Kantonsschule erhalten das Berufsmaturitätszeugnis nach bestandenem Handelsdiplom, einjährigem kaufmännischem Praktikum sowie bestandener Berufsmaturitätsprüfung.
+Absolvierende der Berufsfachschule Wirtschaft an der kantonalen Mittelschule erhalten das Berufsmaturitätszeugnis nach bestandenem Handelsdiplom, einjährigem kaufmännischem Praktikum sowie bestandener Berufsmaturitätsprüfung. *
 Art. 14
 
 Fachkundige individuelle Begleitung
@@ -282,13 +377,7 @@ Für die Begleitung sind entsprechend ausgebildete Fachpersonen einzusetzen.
 
 Die Begleitung umfasst alle Lernorte und auch das Umfeld der Lernenden,
 soweit es mit der Ausbildung zusammenhängt.
-
-5
-
-414.111
 Art. 15
-
-Ausserrhodische Gesetzessammlung
 
 Koordination der allgemeinen Weiterbildung
 
@@ -317,7 +406,12 @@ für eine kostenlose Beratung zur Verfügung.
 Bei Streitigkeiten der Lehrvertragsparteien kann das zuständige Amt auf
 Anfrage einer Partei oder mehrerer Parteien eine Vermittlung durchführen.
 Das Amt hat in diesem Verfahren keine Entscheidkompetenz.
+7
+
+414.111
 Art. 17
+
+Ausserrhodische Gesetzessammlung
 
 Aufsicht in der beruflichen Grundbildung
 
@@ -333,7 +427,6 @@ b)
 
 c)
 d)
-3
 
 Betriebsbesuche der Ausbildungsberaterinnen und -berater und der
 Fachberaterinnen und -berater;
@@ -342,17 +435,12 @@ die Anordnung von Zwischenprüfungen;
 die Auswertung von Evaluationen in der beruflichen Grundbildung und
 der Qualifikationsverfahren.
 
+3
+
 Die Anbietenden der Bildung in beruflicher Praxis sind verpflichtet, dem
 Amt die erforderlichen Auskünfte zu erteilen, Einsicht in ausbildungsrelevante Unterlagen zu gewähren und Mitarbeiterinnen und Mitarbeitern des Amtes
 auf Voranmeldung den Zutritt zu den Lernorten zu gewähren.
-
-6
-
-Ausserrhodische Gesetzessammlung
-
 Art. 18
-
-414.111
 
 Bildungsbewilligung für Lehrbetriebe
 
@@ -374,6 +462,8 @@ b)
 c)
 2
 
+8
+
 Zwischenprüfung
 
 beim ersten Lehrverhältnis in einem Betrieb;
@@ -383,7 +473,11 @@ in begründeten Fällen auf Verlangen einer Vertragspartei.
 
 Die Kosten trägt, wer die Durchführung einer Zwischenprüfung beantragt.
 
+Ausserrhodische Gesetzessammlung
+
 Art. 20
+
+414.111
 
 Verweigerung und Entzug der Bildungsbewilligung für Lehrbetriebe
 
@@ -402,13 +496,7 @@ verbleibenden Lehrbetriebe bei der Weiterführung der Bildung in der beruflichen
 Der Entzug einer Bildungsbewilligung hat die Auflösung der Lehrverträge
 mit dem betreffenden Lernort zur Folge. Das Amt unterstützt die betroffenen
 Lernenden bei der Suche nach einer Anschlusslösung.
-
-7
-
-414.111
 Art. 21
-
-Ausserrhodische Gesetzessammlung
 
 Datensammlung
 
@@ -434,10 +522,20 @@ b)
 c)
 d)
 
+1)
+
 der Wechsel der verantwortlichen Berufsbildnerin oder des verantwortlichen Berufsbildners;
 der Wechsel des Lehrberufes innerhalb des Lehrbetriebes;
 die Verlängerung oder die Verkürzung der Lehrzeit;
 die Verlängerung der Probezeit.
+
+6 Monate, Art. 15 Abs. 4 Berufsbildungsverordnung (BBV; SR 412.101)
+
+9
+
+414.111
+
+Ausserrhodische Gesetzessammlung
 
 V. Qualifikationsverfahren und Ausweise
 Art. 23
@@ -458,18 +556,7 @@ Zusammenarbeit
 
 Die Koordination der Qualifikationsverfahren wird durch das Amt wahrgenommen. Es arbeitet dabei mit den Organisationen der Arbeitswelt und den
 andern Kantonen zusammen.
-
-1)
-
-8
-
-6 Monate, Art. 15 Abs. 4 Berufsbildungsverordnung (BBV; SR 412.101)
-
-Ausserrhodische Gesetzessammlung
-
 Art. 25
-
-414.111
 
 Prüfungskommission
 
@@ -501,14 +588,19 @@ Die Chefexpertinnen und Chefexperten der im Kanton geprüften Berufe
 nehmen mit beratender Stimme an den Sitzungen der Prüfungskommission
 teil.
 Art. 26
+1
+
+10
 
 Prüfungsleitung
 
-1
-
 Die Prüfungsleitung obliegt dem Amt.
 
+Ausserrhodische Gesetzessammlung
+
 2
+
+414.111
 
 Zu den Aufgaben der Prüfungsleitung gehören insbesondere:
 
@@ -520,29 +612,25 @@ e)
 
 f)
 
-die Überwachung und der Vollzug der gesetzlichen Bestimmungen
-und der Anordnungen und Weisungen der Prüfungskommission;
+die Überwachung und der Vollzug der gesetzlichen Bestimmungen und
+der Anordnungen und Weisungen der Prüfungskommission;
 die Koordination der von anderen Kantonen zugewiesenen Qualifikationsverfahren;
 die Administration und Rechnungsführung im Zusammenhang mit
 Qualifikationsverfahren;
 der Datenaustausch mit dem Bund und anderen Kantonen im Zusammenhang mit Qualifikationsverfahren;
-die Durchführung der Verfahren zur Anerkennung und Validierung
-nicht formal erworbener Bildung in Zusammenarbeit mit andern Kantonen und den Organisationen der Arbeitswelt;
+die Durchführung der Verfahren zur Anerkennung und Validierung nicht
+formal erworbener Bildung in Zusammenarbeit mit andern Kantonen
+und den Organisationen der Arbeitswelt;
 die Koordination der Expertenschulung.
 
-9
-
-414.111
 Art. 27
-
-Ausserrhodische Gesetzessammlung
 
 Abschlussprüfung nach Art. 32 BBV
 
 1
 
-Personen ohne Lehrvertrag, welche die Abschlussprüfung nach Art. 32 Berufsbildungsverordnung1) ablegen wollen, melden sich beim zuständigen
-Amt schriftlich an.
+Personen ohne Lehrvertrag, welche die Abschlussprüfung nach Art. 32 Berufsbildungsverordnung1) ablegen wollen, melden sich beim zuständigen Amt
+schriftlich an.
 2
 
 Das zuständige Amt entscheidet über die Zulassung.
@@ -569,6 +657,18 @@ Dispensation und Verhinderung bei Qualifikationsverfahren
 1
 
 Das Amt kann Lernende auf schriftliches Gesuch hin von Qualifikationsverfahren in einzelnen Fächern dispensieren, wenn eine gleichwertige Vorbildung in diesen Fächern nachgewiesen wird.
+1)
+2)
+
+BBV (SR 412.101)
+Vgl. Art. 33 Berufsbildungsgesetz (BBG; SR 412.10)
+
+11
+
+414.111
+
+Ausserrhodische Gesetzessammlung
+
 2
 
 Verhinderungen bei Qualifikationsverfahren oder Teilen davon gelten insbesondere bei Krankheit, Unfall oder Todesfall in der Familie als begründet.
@@ -580,20 +680,7 @@ bekannt gegeben werden. In Krankheitsfällen muss ein Arztzeugnis vorgelegt werd
 4
 
 Das Amt kann bei begründeter Absenz besondere Nachprüfungen anordnen. Bei unbegründeter Absenz gilt die Prüfung als absolviert.
-
-1)
-2)
-
-10
-
-BBV (SR 412.101)
-Vgl. Art. 33 Berufsbildungsgesetz (BBG; SR 412.10)
-
-Ausserrhodische Gesetzessammlung
-
 Art. 31
-
-414.111
 
 Rechte und Pflichten bei Qualifikationsverfahren
 
@@ -621,16 +708,22 @@ gewährt.
 
 VI. Berufs-, Studien- und Laufbahnberatung
 Art. 32
+1
 
 (6.)
 
 Aufgaben der Berufs-, Studien- und Laufbahnberatung
 
-1
-
 Die Berufs-, Studien- und Laufbahnberatung informiert und berät Jugendliche, Erwachsene und am Prozess beteiligte Dritte im Zusammenhang mit
 der Wahl des Berufs, der Ausbildung, des Studiums, der Laufbahn und der
 Weiterbildung.
+
+12
+
+Ausserrhodische Gesetzessammlung
+
+414.111
+
 2
 
 Der Berufs-, Studien- und Laufbahnberatung obliegen insbesondere die folgenden Aufgaben:
@@ -643,15 +736,11 @@ e)
 
 Unterstützung der Lehrenden der Sekundarstufe I und II in der Berufsund Studienwahlvorbereitung der Lernenden;
 Unterstützung der Jugendlichen und Erwachsenen bei der Zusammenstellung von Lernleistungen und Kompetenznachweisen;
-Zusammenarbeit mit Lehrbetrieben und den Organisationen der Arbeitswelt;
+Zusammenarbeit mit Lehrbetrieben und den Organisationen der
+Arbeitswelt;
 Abstimmung des Leistungsangebots mit den Massnahmen der Arbeitsmarktbehörden sowie anderen Institutionen im Bereich der beruflichen
 Integration;
 Führung eines Berufsinformationszentrums (BIZ).
-11
-
-414.111
-
-Ausserrhodische Gesetzessammlung
 
 VII. Finanzen
 Art. 33
@@ -681,14 +770,29 @@ Lehrbetrieben
 
 Der Kanton trägt das Kursgeld der vom Amt angeordneten bzw. bewilligten
 Kurse für Berufsbildnerinnen und Berufsbildner in Lehrbetrieben2).
+
+1)
+
+Insbesondere nach der Interkantonalen Berufsfachschulvereinbarung vom 22. Juni
+2006 (Beitritt von Appenzell Ausserrhoden durch Regierungsratsbeschluss Nr. 540
+vom 4. September 2007).
+2)
+Art. 44 Berufsbildungsverordnung (BBV; SR 412.101)
+
+13
+
+414.111
 Art. 35
+
+Ausserrhodische Gesetzessammlung
 
 Betriebsbeiträge an die höhere Berufsbildung
 
 1
 
 Die Höhe der Beiträge an private Angebote zur Vorbereitung auf eidgenössische Berufsprüfungen und höhere Fachprüfungen sowie an Schulen der
-höheren Berufsbildung mit privater Trägerschaft richtet sich nach den einschlägigen interkantonalen Vereinbarungen3).
+höheren Berufsbildung mit privater Trägerschaft richtet sich nach den
+einschlägigen interkantonalen Vereinbarungen1).
 Art. 36
 
 Abrechnungspflicht
@@ -701,25 +805,7 @@ eine Abrechnung vor, nachdem die Leistung erbracht wurde.
 
 Zu viel bezogene Beiträge müssen zurückerstattet oder mit der nächsten
 Beitragsleistung verrechnet werden.
-
-1)
-
-Insbesondere nach der Interkantonalen Berufsfachschulvereinbarung vom 22. Juni
-2006 (Beitritt von Appenzell Ausserrhoden durch Regierungsratsbeschluss Nr. 540
-vom 4. September 2007).
-2)
-Art. 44 Berufsbildungsverordnung (BBV; SR 412.101)
-3)
-Insbesondere nach der Interkantonalen Fachschulvereinbarung vom 27. August
-1998 (Beitritt von Appenzell Ausserrhoden durch Kantonsratsbeschluss vom 16. November 1998).
-
-12
-
-Ausserrhodische Gesetzessammlung
-
 Art. 37
-
-414.111
 
 Kosten der Brückenangebote
 
@@ -750,14 +836,28 @@ VIII. Rechtspflege (Disziplinarmassnahmen)
 Art. 39
 1
 
-Nebst den im Berufsbildungsgesetz genannten Disziplinarmassnahmen1)
+Nebst den im Berufsbildungsgesetz genannten Disziplinarmassnahmen2)
 sind die weiteren möglichen Disziplinarmassnahmen:
 a)
+1)
+
+zusätzliche Arbeit;
+
+Insbesondere nach der Interkantonalen Fachschulvereinbarung vom 27. August
+1998 (Beitritt von Appenzell Ausserrhoden durch Kantonsratsbeschluss vom 16. November 1998).
+2)
+Art. 36 Abs. 2 EG zum BBG
+
+14
+
+Ausserrhodische Gesetzessammlung
+
 b)
 c)
 d)
 
-zusätzliche Arbeit;
+414.111
+
 Wegweisung aus einer Unterrichtsstunde durch die Lehrende resp.
 den Lehrenden;
 schriftlicher Verweis;
@@ -776,8 +876,158 @@ Art. 40
 
 Die Verordnung tritt am 1. Januar 2008 in Kraft.
 
-1)
+15
 
-Art. 36 Abs. 2 EG zum BBG
+414.111
 
-13
+Ausserrhodische Gesetzessammlung
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+09.12.2014
+09.12.2014
+09.12.2014
+09.12.2014
+09.12.2014
+09.12.2014
+09.12.2014
+09.12.2014
+09.12.2014
+09.12.2014
+09.12.2014
+09.12.2014
+
+16
+
+Inkrafttreten
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+
+Element
+Art. 3
+Art. 3 Abs. 2
+Titel 2a
+Art. 4a
+Art. 4b
+Art. 4c
+Art. 10 Abs. 2
+Art. 12
+Art. 12 Abs. 1
+Art. 12 Abs. 2
+Art. 12 Abs. 3
+Art. 13 Abs. 2
+
+Änderung
+Titel geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
+geändert
+eingefügt
+eingefügt
+geändert
+
+Lf. Nr. / Abl.
+1277 / 2014, S. 1356
+1277 / 2014, S. 1356
+1277 / 2014, S. 1356
+1277 / 2014, S. 1356
+1277 / 2014, S. 1356
+1277 / 2014, S. 1356
+1277 / 2014, S. 1356
+1277 / 2014, S. 1356
+1277 / 2014, S. 1356
+1277 / 2014, S. 1356
+1277 / 2014, S. 1356
+1277 / 2014, S. 1356
+
+Ausserrhodische Gesetzessammlung
+
+414.111
+
+Änderungstabelle - Nach Artikel
+Element
+Art. 3
+Art. 3 Abs. 2
+Titel 2a
+Art. 4a
+Art. 4b
+Art. 4c
+Art. 10 Abs. 2
+Art. 12
+Art. 12 Abs. 1
+Art. 12 Abs. 2
+Art. 12 Abs. 3
+Art. 13 Abs. 2
+
+Beschluss
+09.12.2014
+09.12.2014
+09.12.2014
+09.12.2014
+09.12.2014
+09.12.2014
+09.12.2014
+09.12.2014
+09.12.2014
+09.12.2014
+09.12.2014
+09.12.2014
+
+Inkrafttreten
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+
+Änderung
+Titel geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
+geändert
+eingefügt
+eingefügt
+geändert
+
+Lf. Nr. / Abl.
+1277 / 2014, S. 1356
+1277 / 2014, S. 1356
+1277 / 2014, S. 1356
+1277 / 2014, S. 1356
+1277 / 2014, S. 1356
+1277 / 2014, S. 1356
+1277 / 2014, S. 1356
+1277 / 2014, S. 1356
+1277 / 2014, S. 1356
+1277 / 2014, S. 1356
+1277 / 2014, S. 1356
+1277 / 2014, S. 1356
+
+17
