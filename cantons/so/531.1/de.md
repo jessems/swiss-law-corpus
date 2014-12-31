@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "531.1"
 title: "Einführungsgesetz zur eidgenössischen Bevölkerungsschutz- und Zivilschutzgesetzgebung"
 lang: "de"
-version: "2006-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/531.1/versions/3353/show_as_json"
+version: "2015-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/531.1/versions/4341/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15250"
 format: "lexwork"
 ---
@@ -13,7 +13,9 @@ format: "lexwork"
 
 Einführungsgesetz zur eidgenössischen Bevölkerungsschutz- und Zivilschutzgesetzgebung
 
-Vom 02.02.2005 (Stand 01.01.2006)
+(EG BZG)
+
+Vom 02.02.2005 (Stand 01.01.2015)
 
 Der Kantonsrat von Solothurn
 
@@ -61,7 +63,7 @@ beschliesst:
 - a) planen die Massnahmen gemäss den Vorgaben des Kantons;
 - b) treffen Massnahmen zur Begrenzung und Bewältigung von Schadenereignissen;
 - c) halten ihre Mittel für die überregionale Hilfe zur Verfügung;
-- d) gewährleisten eine angemessene Einsatzbereitschaft.
+- d)\* gewährleisten eine angemessene Einsatzbereitschaft ihrer Bevölkerungsschutzkreise.
 
 ###### § 5 Aufgaben der Partnerorganisationen
 
@@ -82,7 +84,7 @@ beschliesst:
 
 <sup>1</sup> Die Gemeinden arbeiten auf dem Gebiete des Bevölkerungsschutzes eng zusammen.
 
-<sup>2</sup> Sie bilden regionale Verbünde für den Bevölkerungsschutz (Bevölkerungsschutzkreise), die mindestens 6‘000 Einwohner umfassen.
+<sup>2</sup> Sie bilden regionale Verbünde für den Bevölkerungsschutz (Bevölkerungsschutzkreise), die mindestens 20'000 Einwohner umfassen.\*
 
 <sup>3</sup> Der Regierungsrat kann die Gemeinden verpflichten, Bevölkerungsschutzkreise zu bilden, wenn:
 
@@ -99,25 +101,25 @@ beschliesst:
 
 <sup>2</sup> Der Regierungsrat kann dazu Zusammenarbeitsverträge mit anderen Kantonen abschliessen.
 
-###### § 9 Regionale Führungsstäbe, Gemeindeführungsstäbe
+###### § 9 Regionale Führungsstäbe\*
 
 <sup>1</sup> Die Bevölkerungsschutzkreise wählen regionale Führungsstäbe.
 
-<sup>2</sup> Betreut eine Gemeinde einen Bevölkerungsschutzkreis autonom, wählt diese einen Gemeindeführungsstab.
+<sup>2</sup> …\*
 
-<sup>3</sup> Der Zuständigkeitsbereich eines regionalen Führungsstabes oder eines Gemeindeführungsstabes stimmt mit dem Zuständigkeitsbereich einer regionalen Zivilschutzorganisation überein.
+<sup>3</sup> Der Zuständigkeitsbereich eines regionalen Führungsstabes stimmt mit dem Zuständigkeitsbereich einer regionalen Zivilschutzorganisation überein.\*
 
-<sup>4</sup> Innerhalb eines Bevölkerungsschutzkreises können mehrere Feuerwehren betrieben werden. Die Aussengrenzen der Bevölkerungsschutzkreise und der darin tätigen Feuerwehren müssen übereinstimmen.
+<sup>4</sup> Innerhalb eines Bevölkerungsschutzkreises können mehrere Feuerwehren betrieben werden. Die Aussengrenzen der Bevölkerungsschutzkreise und der darin tätigen Feuerwehren sollten nach Möglichkeit übereinstimmen.\*
 
-###### § 10 Aufgaben der regionalen Führungsstäbe bzw. der Gemeindeführungsstäbe
+###### § 10 Aufgaben der regionalen Führungsstäbe\*
 
-<sup>1</sup> Die regionalen Führungsstäbe und die Gemeindeführungsstäbe koordinieren die Tätigkeiten aller kommunalen Organisationen, die für Aufgaben des Bevölkerungsschutzes eingesetzt werden. Im Falle einer Katastrophe oder Notlage sowie bei bewaffneten Konflikten koordinieren sie sämtliche Hilfemassnahmen zum Schutze der Bevölkerung.
+<sup>1</sup> Die regionalen Führungsstäbe koordinieren die Tätigkeiten aller kommunalen Organisationen, die für Aufgaben des Bevölkerungsschutzes eingesetzt werden. Im Falle einer Katastrophe oder Notlage sowie bei bewaffneten Konflikten koordinieren sie sämtliche Hilfemassnahmen zum Schutze der Bevölkerung.\*
 
 <sup>2</sup> Sie nehmen insbesondere folgende Aufgaben wahr:
 
 - a) sie erstellen eine Risiken- und Gefahrenanalyse;
 - b) sie erstellen eine Notfalldokumentation;
-- c) sie planen die Bewältigung von Katastrophen und Notlagen in Bezug auf die Risiken und Gefahren;
+- c)\* sie planen und üben die Bewältigung von Katastrophen und Notlagen in Bezug auf die Risiken und Gefahren in ihrer Region;
 - d) sie stellen die Warnung, Alarmierung und die Erteilung von Verhaltensanweisungen an die Bevölkerung sicher;
 - e) sie koordinieren die nachbarliche Hilfeleistung;
 - f) sie unterstützen die Einsatzleitung bei Katastrophen und Notlagen.
@@ -134,7 +136,7 @@ beschliesst:
 
 <sup>1</sup> Die Bevölkerungsschutzkommission nimmt folgende Aufgaben wahr:
 
-- a) sie wählt zu Beginn der Amtsperiode die Mitglieder der regionalen Führungsstäbe und der Gemeindeführungsstäbe;
+- a)\* sie wählt zu Beginn der Amtsperiode die Mitglieder des regionalen Führungsstabs;
 - b) sie verabschiedet die Budgets und die Rechnungen zuhanden der Gemeinden.
 
 <sup>2</sup> Im Einsatzfall können einzelne Mitglieder der Bevölkerungsschutzkommission zur Mitarbeit in den Führungsstäben aufgeboten werden, wenn politische Entscheide gefällt werden müssen, die ihre Wohnsitzgemeinde betreffen.
@@ -167,17 +169,21 @@ beschliesst:
 
 <sup>2</sup> Die Bevölkerungsschutzkreise sind für die Einsatzbereitschaft ihrer regionalen Führungsstäbe zuständig.
 
-<sup>3</sup> Umfasst ein Bevölkerungsschutzkreis lediglich eine Gemeinde, ist diese für die Einsatzbereitschaft ihres Gemeindeführungsstabes verantwortlich.
+<sup>3</sup> …\*
 
 ###### § 17 Ausbildung der Partnerorganisationen
 
 <sup>1</sup> Die Partnerorganisationen sind für die Ausbildung ihrer Angehörigen zuständig.
 
-<sup>2</sup> Die Partnerorganisationen stimmen nach Möglichkeit die gemeinsamen Ausbildungsbereiche sowie deren Leistungsziele aufeinander ab.
+<sup>2</sup> Die Partnerorganisationen stimmen ihre Ausbildungsbereiche sowie deren Leistungsziele aufeinander ab.\*
+
+<sup>3</sup> Die Partnerorganisationen bilden eine Ausbildungskommission. Diese koordiniert die Ausbildungsbedürfnisse und die Zusammenarbeit.\*
 
 ###### § 18 Material
 
-<sup>1</sup> Die Partnerorganisationen stimmen nach Möglichkeit ihre Materialbeschaffungen aufeinander ab.
+<sup>1</sup> Die Partnerorganisationen stimmen ihre Materialbeschaffungen aufeinander ab.\*
+
+<sup>2</sup> Die Partnerorganisationen bilden eine Materialkommission. Diese koordiniert gemeinsame oder ähnliche Materialbeschaffungen.\*
 
 ###### § 19 Finanzierung
 
@@ -197,7 +203,11 @@ beschliesst:
 
 ###### § 21 Zivilschutzorganisationen
 
-<sup>1</sup> Die Gemeinden bilden eigene oder regionale Zivilschutzorganisationen, die mindestens 6‘000 Einwohner umfassen.
+<sup>1</sup> Die Gemeinden bilden regionale Zivilschutzbataillone oder Zivilschutzkompanien, die mindestens 20‘000 Einwohner umfassen.\*
+
+<sup>1<sup>bis</sup></sup> Die Städte Grenchen, Solothurn und Olten bilden mit ihren angeschlossenen Gemeinden je ein Zivilschutzbataillon.\*
+
+<sup>1<sup>ter</sup></sup> Die anderen zusammengeschlossenen Gemeinden bilden eine oder mehrere Zivilschutzkompanien.\*
 
 <sup>2</sup> Es können auch Kantonsgrenzen übergreifende Zivilschutzorganisationen gebildet werden.
 
@@ -205,7 +215,7 @@ beschliesst:
 
 <sup>1</sup> Die Gemeinden regeln die Zusammenarbeit durch den Abschluss von öffentlich-rechtlichen Verträgen oder die Bildung von Zweckverbänden.
 
-<sup>2</sup> Wenn sich die Gemeinden nicht einigen können, bestimmt der Regierungsrat Grösse und Zusammensetzung der regionalen Zivilschutzorganisationen.
+<sup>2</sup> Wenn sich die Gemeinden nicht einigen können, bestimmt der Regierungsrat Grösse und Zusammensetzung der regionalen Zivilschutzbataillone oder Zivilschutzkompanien.\*
 
 ###### § 23 Zivilschutzkommission
 
@@ -224,7 +234,10 @@ beschliesst:
 <sup>1</sup> Der Kanton ist zuständig für:
 
 - a) die Bewilligung von Einsätzen zugunsten der Gemeinschaft;
+- a<sup>bis</sup>)\* die Bewilligung von Wiederholungskursen im grenznahen Ausland;
 - b) die vorzeitige Entlassung von Schutzdienstpflichtigen zugunsten der Partner des Bevölkerungsschutzes;
+- b<sup>bis</sup>)\* die Dienstbefreiung von Behördenmitgliedern;
+- b<sup>ter</sup>)\* die Verzeigung und Verwarnung von Schutzdienstpflichtigen;
 - c) den Ausschluss von Schutzdienstpflichtigen;
 - d) die Zuteilung der Schutzdienstpflichtigen auf die regionalen Zivilschutzorganisationen;
 - e) die Aufnahme und Zuteilung von freiwillig Schutzdienstleistenden;
@@ -232,10 +245,14 @@ beschliesst:
 - g) die Kontrollführung über die Schutzdienstpflichtigen;
 - h) die Festlegung und die Überprüfung der Leistungsziele in der Ausbildung;
 - i) die Durchführung der Grund-, Zusatz- und Kaderausbildung sowie die Weiterbildung;
+- i<sup>bis</sup>)\* die Durchführung des kantonalen Anteils der Kommandantenausbildung;
 - j) die Durchführung der Umschulungskurse;
-- k) die Bestimmung des standardisierten Materials der regionalen Zivilschutzorganisationen;
+- k)\* die Bestimmung des standardisierten Materials und des Zusatzmaterials der regionalen Zivilschutzorganisationen;
+- k<sup>bis</sup>)\* die periodische Kontrolle der Einsatzbereitschaft der regionalen Zivilschutzorganisationen;
+- k<sup>ter</sup>)\* die Genehmigung von privaten und öffentlichen Schutzraum-Projekten;
 - l) die Befreiung von der Schutzraumbaupflicht;
-- m) die Wahrnehmung aller in diesem Gesetz nicht ausdrücklich den regionalen Zivilschutzorganisationen übertragenen Aufgaben.
+- l<sup>bis</sup>)\* die Erhebung der Ersatzbeiträge sowie die Bestimmung deren Höhe und Verwendung;
+- m)\* die Wahrnehmung aller im Gesetz nicht ausdrücklich den regionalen Zivilschutzorganisationen übertragenen Aufgaben.
 
 ###### § 25 Zuständigkeit der Gemeinden
 
@@ -250,21 +267,19 @@ beschliesst:
 - g) die Errichtung einer Zivilschutzstelle als Administrativorgan;
 - h) die Sicherstellung der Einsatzbereitschaft.
 
-## 3.3. Ausbildung und Aufgebot
+## 3.3. Ausbildung, Aufgebot und baulicher Zivilschutz\*
 
-###### § 26 Dauer der Ausbildung
-
-<sup>1</sup> Der Regierungsrat legt die Dauer der Grund-, Zusatz- und Kaderausbildung entsprechend den jeweiligen Ausbildungsbedürfnissen und in Anlehnung an die Bundesvorschriften fest.
+###### § 26\* …
 
 ###### § 27 Aufgebot der Schutzdienstpflichtigen
 
 <sup>1</sup> Die Schutzdienstpflichtigen werden durch den Kanton oder die regionalen Zivilschutzorganisationen aufgeboten.
 
-<sup>2</sup> Der Regierungsrat legt die Aufgebotskompetenz für die einzelnen Dienstleistungen fest.
+<sup>2</sup> …\*
 
 ###### § 28 Aufgebot der regionalen Zivilschutzorganisationen
 
-<sup>1</sup> Der Kanton und die Gemeinden können im Falle von Katastrophen und Notlagen sowie für Nothilfeeinsätze, Instandstellungsarbeiten und Einsätze zu Gunsten der Gemeinschaft Zivilschutzorganisationen aufbieten.
+<sup>1</sup> Der Kanton und die Bevölkerungsschutzkreise können im Falle von Katastrophen und Notlagen sowie für Nothilfeeinsätze und grössere Ereignisse, Instandstellungsarbeiten und Einsätze zu Gunsten der Gemeinschaft Zivilschutzorganisationen aufbieten.\*
 
 <sup>2</sup> Auf Gesuch hin ist der Kanton befugt, Zivilschutzorganisationen zugunsten anderer Kantone und des grenznahen Auslandes aufzubieten und einzusetzen.
 
@@ -284,11 +299,11 @@ beschliesst:
 
 <sup>2</sup> Der Kanton ordnet die erforderlichen Massnahmen an.
 
-## 3.6. Strafbestimmungen und Haftung
+## 3.6. Strafbestimmungen\*
 
 ###### § 31 Strafbestimmungen
 
-<sup>1</sup> Der Regierungsrat bezeichnet die Behörden, welche für die Verfolgung und Beurteilung der nach dem Bevölkerungs- und Zivilschutzgesetz strafbaren Handlungen zuständig sind.
+<sup>1</sup> Der Regierungsrat bezeichnet die Behörden, welche für die Verzeigung und Verwarnung bei strafbaren Handlungen nach dem Bevölkerungs- und Zivilschutzgesetz zuständig sind.\*
 
 <sup>2</sup> Die zuständigen Instanzen und Behörden sind verpflichtet, sämtliche der in Artikel 68 und 69 des Bevölkerungs- und Zivilschutzgesetzes mit Strafe bedrohten Handlungen, zu melden.
 
@@ -314,7 +329,19 @@ beschliesst:
 
 ###### § 34 Umsetzung
 
-<sup>1</sup> Die Gemeinden passen ihre Organisationsstrukturen und reglementarischen Bestimmungen innert zwei Jahren nach Inkrafttreten den Bestimmungen dieses Gesetzes an.
+<sup>1</sup> Die Gemeinden passen ihre Organisationsstrukturen und reglementarischen Bestimmungen innert zwei Jahren nach Inkrafttreten der Teilrevision vom 27. August 2014 an.\*
+
+###### § 34<sup>bis</sup>\* Ausführungsbestimmungen
+
+<sup>1</sup> Der Regierungsrat regelt in der Verordnung namentlich:
+
+- a) die Dauer der Grund-, Zusatz- und Kaderausbildung entsprechend den jeweiligen Ausbildungsbedürfnissen und in Anlehnung an die Bundesvorschriften;
+- b) die Aufgebotskompetenz für die einzelnen Dienstleistungen;
+- c) die Bewilligung von Wiederholungskursen im grenznahen Ausland;
+- d) die Durchführung des kantonalen Anteils der Kommandoausbildung;
+- e) die periodische Kontrolle der Einsatzbereitschaft der regionalen Zivilschutzorganisationen;
+- f) die Bewilligung der Schutzplätze sowie die Erhebung und Verwaltung der Ersatzbeiträge für Schutzplätze;
+- g) die Höhe der Ersatzbeiträge für Schutzplätze (innerhalb des bundesrechtlichen Rahmens).
 
 ###### § 35 Inkrafttreten und Aufhebung bisheriger Erlasse
 
@@ -341,12 +368,84 @@ GS 100, 75
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 02.02.2005 | 01.01.2006 | Erlass | Erstfassung | GS 100, 75 |
+| 27.08.2014 | 01.01.2015 | § 4 Abs. 2, d) | geändert | GS 2014, 35 |
+| 27.08.2014 | 01.01.2015 | § 6 Abs. 2 | geändert | GS 2014, 35 |
+| 27.08.2014 | 01.01.2015 | § 9 | Sachüberschrift geändert | GS 2014, 35 |
+| 27.08.2014 | 01.01.2015 | § 9 Abs. 2 | aufgehoben | GS 2014, 35 |
+| 27.08.2014 | 01.01.2015 | § 9 Abs. 3 | geändert | GS 2014, 35 |
+| 27.08.2014 | 01.01.2015 | § 9 Abs. 4 | geändert | GS 2014, 35 |
+| 27.08.2014 | 01.01.2015 | § 10 | Sachüberschrift geändert | GS 2014, 35 |
+| 27.08.2014 | 01.01.2015 | § 10 Abs. 1 | geändert | GS 2014, 35 |
+| 27.08.2014 | 01.01.2015 | § 10 Abs. 2, c) | geändert | GS 2014, 35 |
+| 27.08.2014 | 01.01.2015 | § 12 Abs. 1, a) | geändert | GS 2014, 35 |
+| 27.08.2014 | 01.01.2015 | § 16 Abs. 3 | aufgehoben | GS 2014, 35 |
+| 27.08.2014 | 01.01.2015 | § 17 Abs. 2 | geändert | GS 2014, 35 |
+| 27.08.2014 | 01.01.2015 | § 17 Abs. 3 | eingefügt | GS 2014, 35 |
+| 27.08.2014 | 01.01.2015 | § 18 Abs. 1 | geändert | GS 2014, 35 |
+| 27.08.2014 | 01.01.2015 | § 18 Abs. 2 | eingefügt | GS 2014, 35 |
+| 27.08.2014 | 01.01.2015 | § 21 Abs. 1 | geändert | GS 2014, 35 |
+| 27.08.2014 | 01.01.2015 | § 21 Abs. 1<sup>bis</sup> | eingefügt | GS 2014, 35 |
+| 27.08.2014 | 01.01.2015 | § 21 Abs. 1<sup>ter</sup> | eingefügt | GS 2014, 35 |
+| 27.08.2014 | 01.01.2015 | § 22 Abs. 2 | geändert | GS 2014, 35 |
+| 27.08.2014 | 01.01.2015 | § 24 Abs. 1, a<sup>bis</sup>) | eingefügt | GS 2014, 35 |
+| 27.08.2014 | 01.01.2015 | § 24 Abs. 1, b<sup>bis</sup>) | eingefügt | GS 2014, 35 |
+| 27.08.2014 | 01.01.2015 | § 24 Abs. 1, b<sup>ter</sup>) | eingefügt | GS 2014, 35 |
+| 27.08.2014 | 01.01.2015 | § 24 Abs. 1, i<sup>bis</sup>) | eingefügt | GS 2014, 35 |
+| 27.08.2014 | 01.01.2015 | § 24 Abs. 1, k) | geändert | GS 2014, 35 |
+| 27.08.2014 | 01.01.2015 | § 24 Abs. 1, k<sup>bis</sup>) | eingefügt | GS 2014, 35 |
+| 27.08.2014 | 01.01.2015 | § 24 Abs. 1, k<sup>ter</sup>) | eingefügt | GS 2014, 35 |
+| 27.08.2014 | 01.01.2015 | § 24 Abs. 1, l<sup>bis</sup>) | eingefügt | GS 2014, 35 |
+| 27.08.2014 | 01.01.2015 | § 24 Abs. 1, m) | geändert | GS 2014, 35 |
+| 27.08.2014 | 01.01.2015 | Titel 3.3. | geändert | GS 2014, 35 |
+| 27.08.2014 | 01.01.2015 | § 26 | aufgehoben | GS 2014, 35 |
+| 27.08.2014 | 01.01.2015 | § 27 Abs. 2 | aufgehoben | GS 2014, 35 |
+| 27.08.2014 | 01.01.2015 | § 28 Abs. 1 | geändert | GS 2014, 35 |
+| 27.08.2014 | 01.01.2015 | Titel 3.6. | geändert | GS 2014, 35 |
+| 27.08.2014 | 01.01.2015 | § 31 Abs. 1 | geändert | GS 2014, 35 |
+| 27.08.2014 | 01.01.2015 | § 34 Abs. 1 | geändert | GS 2014, 35 |
+| 27.08.2014 | 01.01.2015 | § 34<sup>bis</sup> | eingefügt | GS 2014, 35 |
 
 # \* Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 02.02.2005 | 01.01.2006 | Erstfassung | GS 100, 75 |
+| § 4 Abs. 2, d) | 27.08.2014 | 01.01.2015 | geändert | GS 2014, 35 |
+| § 6 Abs. 2 | 27.08.2014 | 01.01.2015 | geändert | GS 2014, 35 |
+| § 9 | 27.08.2014 | 01.01.2015 | Sachüberschrift geändert | GS 2014, 35 |
+| § 9 Abs. 2 | 27.08.2014 | 01.01.2015 | aufgehoben | GS 2014, 35 |
+| § 9 Abs. 3 | 27.08.2014 | 01.01.2015 | geändert | GS 2014, 35 |
+| § 9 Abs. 4 | 27.08.2014 | 01.01.2015 | geändert | GS 2014, 35 |
+| § 10 | 27.08.2014 | 01.01.2015 | Sachüberschrift geändert | GS 2014, 35 |
+| § 10 Abs. 1 | 27.08.2014 | 01.01.2015 | geändert | GS 2014, 35 |
+| § 10 Abs. 2, c) | 27.08.2014 | 01.01.2015 | geändert | GS 2014, 35 |
+| § 12 Abs. 1, a) | 27.08.2014 | 01.01.2015 | geändert | GS 2014, 35 |
+| § 16 Abs. 3 | 27.08.2014 | 01.01.2015 | aufgehoben | GS 2014, 35 |
+| § 17 Abs. 2 | 27.08.2014 | 01.01.2015 | geändert | GS 2014, 35 |
+| § 17 Abs. 3 | 27.08.2014 | 01.01.2015 | eingefügt | GS 2014, 35 |
+| § 18 Abs. 1 | 27.08.2014 | 01.01.2015 | geändert | GS 2014, 35 |
+| § 18 Abs. 2 | 27.08.2014 | 01.01.2015 | eingefügt | GS 2014, 35 |
+| § 21 Abs. 1 | 27.08.2014 | 01.01.2015 | geändert | GS 2014, 35 |
+| § 21 Abs. 1<sup>bis</sup> | 27.08.2014 | 01.01.2015 | eingefügt | GS 2014, 35 |
+| § 21 Abs. 1<sup>ter</sup> | 27.08.2014 | 01.01.2015 | eingefügt | GS 2014, 35 |
+| § 22 Abs. 2 | 27.08.2014 | 01.01.2015 | geändert | GS 2014, 35 |
+| § 24 Abs. 1, a<sup>bis</sup>) | 27.08.2014 | 01.01.2015 | eingefügt | GS 2014, 35 |
+| § 24 Abs. 1, b<sup>bis</sup>) | 27.08.2014 | 01.01.2015 | eingefügt | GS 2014, 35 |
+| § 24 Abs. 1, b<sup>ter</sup>) | 27.08.2014 | 01.01.2015 | eingefügt | GS 2014, 35 |
+| § 24 Abs. 1, i<sup>bis</sup>) | 27.08.2014 | 01.01.2015 | eingefügt | GS 2014, 35 |
+| § 24 Abs. 1, k) | 27.08.2014 | 01.01.2015 | geändert | GS 2014, 35 |
+| § 24 Abs. 1, k<sup>bis</sup>) | 27.08.2014 | 01.01.2015 | eingefügt | GS 2014, 35 |
+| § 24 Abs. 1, k<sup>ter</sup>) | 27.08.2014 | 01.01.2015 | eingefügt | GS 2014, 35 |
+| § 24 Abs. 1, l<sup>bis</sup>) | 27.08.2014 | 01.01.2015 | eingefügt | GS 2014, 35 |
+| § 24 Abs. 1, m) | 27.08.2014 | 01.01.2015 | geändert | GS 2014, 35 |
+| Titel 3.3. | 27.08.2014 | 01.01.2015 | geändert | GS 2014, 35 |
+| § 26 | 27.08.2014 | 01.01.2015 | aufgehoben | GS 2014, 35 |
+| § 27 Abs. 2 | 27.08.2014 | 01.01.2015 | aufgehoben | GS 2014, 35 |
+| § 28 Abs. 1 | 27.08.2014 | 01.01.2015 | geändert | GS 2014, 35 |
+| Titel 3.6. | 27.08.2014 | 01.01.2015 | geändert | GS 2014, 35 |
+| § 31 Abs. 1 | 27.08.2014 | 01.01.2015 | geändert | GS 2014, 35 |
+| § 34 Abs. 1 | 27.08.2014 | 01.01.2015 | geändert | GS 2014, 35 |
+| § 34<sup>bis</sup> | 27.08.2014 | 01.01.2015 | eingefügt | GS 2014, 35 |
 
 [^1]: BGS 111.1.
 [^2]: SR 520.1.
