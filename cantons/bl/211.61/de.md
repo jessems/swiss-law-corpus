@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "211.61"
 title: "Verordnung über das EDV-Grundbuch"
 lang: "de"
-version: "2012-11-01"
-source: "https://www.lexfind.ch/tolv/10803/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/10808/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2879"
 format: "pdf"
 ---
@@ -15,10 +15,12 @@ format: "pdf"
 
 Verordnung
 über das EDV-Grundbuch
-Vom 7. April 1998 (Stand 1. November 2012)
+Vom 7. April 1998 (Stand 1. Januar 2015)
 
-Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 74 Absatz 2
-der Verfassung des Kantons Basel-Landschaft vom vom 17. Mai 1984 beschliesst:1)
+Der Regierungsrat des Kantons Basel-Landschaft,
+gestützt auf § 74 Absatz 2 der Verfassung des Kantons Basel-Landschaft vom
+17. Mai 1984,
+beschliesst:1)
 § 1*
 
 …
@@ -52,7 +54,6 @@ Weitere Hilfsregister
 1
 Als weitere Hilfsregister dürfen Listen erstellt werden über alle im Grundbuch
 eingetragenen Rechte, die Personen zustehen.
-
 1) Vom Bund genehmigt am 3. September 1998.
 
 * Änderungstabellen am Schluss des Erlasses
@@ -78,7 +79,7 @@ c.
 ...
 d.
 die Steuerverwaltung,
-e. * die Bezirksgerichte,
+e. * die Zivilkreisgerichte,
 f. * der Ombudsman,
 g. * die Basellandschaftlichen Notarinnen und Notare.
 2
@@ -232,9 +233,6 @@ Einsicht in raumbezogene Daten des GIS
 1
 Die Benutzerkreise gemäss §§ 6 und 6a dieser Verordnung haben zugleich
 Einsicht in die raumbezogenen Daten der Informationsdienste des Geografischen Informationssystems.
-§ 10 *
-
-Zuständigkeiten
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -244,8 +242,9 @@ GS 33.0257
 
 211.61
 
+§ 10 *
+Zuständigkeiten
 1
-
 Der Bereich Zivilrecht ist zuständig für die Meldung von wesentlichen Änderungen des Systems zur Führung des EDV-Grundbuchs an das Eidgenössische Amt für Grundbuch- und Bodenrecht.
 2
 Das Inspektorat der Bezirksschreibereien ist zuständig für den Erlass von ergänzenden Weisungen betreffend Führung des EDV-Grundbuchs.
@@ -661,6 +660,16 @@ aufgehoben
 
 GS 37.1104
 
+28.10.2014
+
+01.01.2015
+
+§ 6 Abs. 1, lit. e.
+
+geändert
+
+GS 2014.107
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.0257
@@ -759,6 +768,16 @@ mit GS 37.681
 eingefügt
 
 GS 35.667
+
+§ 6 Abs. 1, lit. e.
+
+28.10.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.107
 
 § 6 Abs. 1, lit. f.
 
@@ -1051,5 +1070,13 @@ aufgehoben
 GS 37.1104
 
 * Änderungstabellen am Schluss des Erlasses
+
+GS 33.0257
+
+8
+
+* Änderungstabellen am Schluss des Erlasses
+
+211.61
 
 GS 33.0257
