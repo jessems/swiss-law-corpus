@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "129.11"
 title: "Notariatsverordnung"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/77823/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/77825/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15638"
 format: "pdf"
 ---
 
 129.11
 Notariatsverordnung
-Vom 21. August 1959 (Stand 1. Januar 2013)
+Vom 21. August 1959 (Stand 1. Januar 2015)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf §§ 11, 33 und 371 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch (EG ZGB) vom 4. April 1954 1)
@@ -25,8 +25,8 @@ Der zur Berufsausübung ermächtigte Notar (§ 4 EG ZGB) hat die Befugnis
 zur Vornahme von Handlungen der nichtstreitigen Gerichtsbarkeit, soweit
 sie durch die Gesetzgebung nicht andern Organen übertragen wird.*
 2
-Insbesondere obliegt ihm die Verurkundung von Tatsachen und Willenserklärungen, die sich auf Rechtsverhältnisse beziehen und über die nach
-gesetzlicher Vorschrift oder nach dem Willen der Beteiligten eine öffentliche Urkunde zu errichten ist.
+Insbesondere obliegt ihm die Verurkundung von Tatsachen und Willenserklärungen, die sich auf Rechtsverhältnisse beziehen und über die nach gesetzlicher Vorschrift oder nach dem Willen der Beteiligten eine öffentliche
+Urkunde zu errichten ist.
 § 2
 II. Örtliche Zuständigkeit des Notars
 1
@@ -94,8 +94,7 @@ VII. Gesellschaftsverhältnis
 Wenn sich mehrere Notare zur gemeinsamen Führung eines Büros verständigen, so hat jeder Teilhaber das Notariat unter seiner Verantwortung
 auszuüben.
 2
-Jeder Teilhaber hat seine Aktensammlung sowie die vorgeschriebenen
-Register gesondert zu führen.
+Jeder Teilhaber hat seine Aktensammlung sowie die vorgeschriebenen Register gesondert zu führen.
 § 8*
 
 …
@@ -181,12 +180,12 @@ Für Zeugen gelten entsprechend die gleichen Ausstandsbestimmungen.
 3
 
 129.11
+3
+
 Bei freiwilligen Versteigerungen beziehen sich die Ausstandsbestimmungen nur auf das Verhältnis zwischen dem Notar und dem Versteigerer (§ 8
 EG ZGB).
 4
 Für die Beglaubigung von Unterschriften und Handzeichen sowie von Abschriften gilt § 39 dieser Verordnung.
-3
-
 § 14
 IV. Schweigepflicht
 1
@@ -237,12 +236,12 @@ Bei jedem Geschäft ist zu prüfen, ob es zur Gültigkeit der Zustimmung einer B
 4
 
 129.11
+2
+
 Die erforderliche Zustimmung ist durch den Notar einzuholen; ausnahmsweise kann diese Aufgabe den Parteien übertragen werden.
 3
 Muss eine öffentliche Urkunde oder eine Ausfertigung davon vor der Beibringung der Zustimmungserklärung herausgegeben werden, so ist ihr
 Fehlen in der Urkunde oder Ausfertigung zu erwähnen.
-2
-
 § 21
 
 VII. Buchführung
@@ -344,11 +343,11 @@ durch ihre Unterschrift zu bezeugen hat.
 6
 
 129.11
+3
+
 Der Sachverständige hat durch seine Unterschrift zu bezeugen, dass er
 den Inhalt der Urkunde der betreffenden Partei gewissenhaft zur Kenntnis
 gebracht habe und dass er von ihr verstanden worden sei.
-3
-
 § 33
 6. Mitwirkung Stummer
 1
@@ -404,9 +403,9 @@ dergleichen besteht in der Erklärung, dass sie mit dem Original übereinstimme.
 7
 
 129.11
-Der Notar darf die Beglaubigung nur vornehmen, wenn er die Originalur kunde eingesehen und verglichen hat (§ 29 EG ZGB).
 2
 
+Der Notar darf die Beglaubigung nur vornehmen, wenn er die Originalur kunde eingesehen und verglichen hat (§ 29 EG ZGB).
 § 39
 4. Ausstand
 1
@@ -455,6 +454,8 @@ vorbehalten (§ 18 EG ZGB).
 8
 
 129.11
+2
+
 Werden die Belege (Vollmachten, Zustimmungs-Erklärungen usw.) nicht
 der Originalurkunde einverleibt, so sind sie mit der Nummer der Originalurkunde zu versehen und ordnungsgemäss aufzubewahren. Sie sind in
 angemessenen Zeiträumen einbinden zu lassen (§ 18 EG ZGB).
@@ -462,8 +463,6 @@ angemessenen Zeiträumen einbinden zu lassen (§ 18 EG ZGB).
 Beglaubigungen von Unterschriften und Handzeichen sowie von Abschriften und die Beurkundungen nach §§ 37, 38 und 40 dieser Verordnung
 muss der Notar nicht in das Originalurkunden-Protokoll aufnehmen. Er
 muss sie auch nicht in ein Register eintragen.
-2
-
 § 45
 2. Verfügungen von Todes wegen
 1
@@ -528,8 +527,9 @@ Auf der Originalurkunde ist nebst dem Zeitpunkt der Ablieferung zu vermerken, f�
 V. Registrierung
 1. Allgemeines Register
 1
-Der Notar hat alle Originalurkunden, die von ihm nach dieser Verord nung geordnet aufbewahrt werden müssen, sofort nach der Errichtung in
-ein Register einzutragen.
+Der Notar hat alle Originalurkunden, die von ihm nach dieser Verordnung
+geordnet aufbewahrt werden müssen, sofort nach der Errichtung in ein
+Register einzutragen.
 2
 Das Register muss enthalten:
 a)
@@ -571,6 +571,8 @@ Die öffentlich beurkundeten Vorsorgeaufträge sind besonders zu nummerieren und
 10
 
 129.11
+2
+
 Die Kontrolle der Vorsorgeaufträge muss enthalten:
 a)
 Ordnungsnummer;
@@ -585,8 +587,6 @@ Datum der Aushändigung der Kopie an den Auftraggeber;
 f)
 Datum der Zustellung der Kopie an die Erwachsenenschutzbehörde
 oder der Aushändigung des Originals an den Auftraggeber.
-2
-
 § 52
 b) Bürgschaftsregister
 1
@@ -644,11 +644,11 @@ ZGB.
 11
 
 129.11
+3
+
 Für Bemühungen, die im Gebührentarif nicht vorgesehen sind, berechnet
 der Notar eine Entschädigung, wobei der Arbeitsaufwand, die Bedeutung
 der Urkunde und die ökonomische Lage des Klienten berücksichtigt werden können.
-3
-
 § 56*
 
 …
@@ -695,23 +695,26 @@ Deckung von Schäden aus der Berufsausübung abschliessen.
 Die Haftpflichtversicherung muss folgenden Anforderungen genügen:
 a)
 Versicherer ist eine der Aufsicht des Bundes unterstehende Versicherungseinrichtung;
-b)
-die Versicherungssumme beträgt pro Schadenereignis mindestens 1
-Million Franken;
+b)*
+die Versicherungssumme beträgt mindestens 1 Million Franken pro
+Schadenereignis oder mindestens 2 Millionen Franken pro Jahr; sind
+mehrere Notare gemeinsam versichert (Kanzleiversicherung), beträgt die Versicherungssumme pro Jahr mindestens 2 Millionen Franken multipliziert mit deren Anzahl; bei Kanzleiversicherungen mit
+über 5 mitversicherten Notaren beträgt die Versicherungssumme pro
+Jahr mindestens 10 Millionen Franken;
 c)
 ein allfällig vereinbarter Selbstbehalt für Vermögensschäden kann
 vom Versicherer dem Geschädigten gegenüber nicht geltend gemacht werden;
-d)
-der Versicherungsschutz besteht für Schäden, die während der Dauer der Berufsausübung verursacht werden, auch wenn sie erst nach
-deren Beendigung bekannt und angemeldet werden;
-e)
-der Versicherer verpflichtet sich, das Aussetzen oder Aufhören des
-Versicherungsschutzes der Staatskanzlei mitzuteilen.
 12
 
 129.11
+d)
+e)
 § 62*
 
+der Versicherungsschutz besteht für Schäden, die während der Dauer der Berufsausübung verursacht werden, auch wenn sie erst nach
+deren Beendigung bekannt und angemeldet werden;
+der Versicherer verpflichtet sich, das Aussetzen oder Aufhören des
+Versicherungsschutzes der Staatskanzlei mitzuteilen.
 …
 
 8. Aufsicht
@@ -759,15 +762,14 @@ erstrecken.
 Der Notar ist über den Zeitpunkt der Inspektion zu orientieren.
 3
 Die Inspektionskosten gehen zulasten des Staates.
+13
+
+129.11
 § 69
 4. Inspektionsbericht
 1
 Über die Inspektion ist der Staatskanzlei zuhanden des Regierungsrates
 ein vollständiger Bericht im Doppel auszuhändigen.
-
-13
-
-129.11
 § 70
 5. Geheimhaltungspflicht
 1
@@ -919,10 +921,13 @@ Element
 § 51
 
 25.09.2012
+28.10.2014
 
 01.01.2013
+01.01.2015
 
 § 51bis
+§ 61 Abs. 2, b)
 
 Änderung
 eingefügt
@@ -964,6 +969,7 @@ eingefügt
 Sachüberschrift
 geändert
 eingefügt
+geändert
 
 GS Fundstelle
 GS 2012, 3
@@ -973,6 +979,7 @@ GS 2012, 69
 GS 2012, 69
 GS 2012, 69
 GS 2012, 69
+GS 2014, 48
 
 15
 
@@ -1077,6 +1084,7 @@ keine Angabe
 § 57
 § 58
 § 61
+§ 61 Abs. 2, b)
 § 62
 § 67
 § 71
@@ -1087,6 +1095,7 @@ keine Angabe
 11.09.1966
 11.09.1966
 12.02.1991
+28.10.2014
 12.02.1991
 28.09.2010
 12.02.1991
@@ -1097,6 +1106,7 @@ keine Angabe
 01.01.1967
 01.01.1967
 01.05.1991
+01.01.2015
 01.05.1991
 01.01.2011
 01.05.1991
@@ -1140,6 +1150,7 @@ aufgehoben
 aufgehoben
 aufgehoben
 totalrevidiert
+geändert
 aufgehoben
 totalrevidiert
 totalrevidiert
@@ -1152,4 +1163,5 @@ GS 2012, 3
 GS 2012, 69
 GS 2012, 69
 GS 2012, 69
+GS 2014, 48
 -
