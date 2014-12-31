@@ -1,101 +1,80 @@
 ---
 jurisdiction: "TI"
 number: "2.5.4.4.2"
-title: "Regolamento concernente il contributo annuo forfetario per sezione di scuola dell’infanzia o di scuola elementare"
+title: "Decreto esecutivo concernente il contributo cantonale per sezione di scuola comunale per l’anno 2015"
 lang: "it"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/129222/it"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/129226/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23008"
 format: "pdf"
 ---
 
 2.5.4.4.2
-Regolamento
-concernente il contributo annuo forfetario per sezione
-di scuola dell’infanzia o di scuola elementare
-(del 6 ottobre 2009)
+Decreto esecutivo
+concernente il contributo cantonale per sezione di scuola comunale
+per l’anno 2015
+(del 26 novembre 2014)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
-richiamato l’art. 34 della Legge sugli stipendi degli impiegati dello Stato e dei docenti del 5
+richiamati gli articoli 34 e 35 della legge sugli stipendi degli impiegati dello Stato e dei docenti del 5
 novembre 1954,
 decreta:
-Entità del contributo annuo di base
-1
-1L’importo di riferimento per il calcolo del contributo annuo forfetario 2013 riconosciuto
+Contributo per sezione
+1Per l’anno 2015 l’importo di riferimento per il calcolo del contributo forfetario per le
 Art. 1
-dallo Stato per le sezioni di scuola dell’infanzia e di scuola elementare è così stabilito:
-a) Sezione di scuola dell’infanzia con refezione:
-fr.
-81’930.–;
-b) Sezione di scuola dell’infanzia senza refezione:
-fr.
-73’730.–;
-c) Sezione di scuola elementare:
-fr.
-87’380.–.
-2Il numero di sezioni è calcolato in base alle sezioni del 2012/13 (nella misura di 2/3) e del
-2013/14 (nella misura di 1/3); analogamente avviene per gli anni successivi.
-3Il contributo annuo è commisurato in base ai criteri previsti della Legge sulla perequazione
-finanziaria intercomunale e considera le attività d’insegnamento assicurate dai docenti titolari, dai
-docenti di sostegno pedagogico e dai docenti di attività creative.
-Entità dei contributi annui particolari
-2
-1Con riferimento ai disposti dell’art. 34 cpv. 3 della legge sugli stipendi degli impiegati
+sezioni di scuola dell’infanzia e di scuola elementare, che considera le attività d’insegnamento
+assicurate dai docenti titolari e dai docenti di attività creative, è così stabilito:
+a) fr. 81’040.– per sezione di scuola dell’infanzia con refezione;
+b) fr. 72’930.– per sezione di scuola dell’infanzia senza refezione;
+c) fr. 86’428.– per sezione di scuola elementare.
+2Per il numero di sezioni fanno stato quelle dell’anno scolastico 2014/2015 nella misura di 2/3 e
+dell’anno scolastico 2015/2016 nella misura di 1/3.
+3A partire dall’importo di riferimento di cui al cpv. 1, il contributo annuo è calcolato in base ai
+disposti dell’art. 11 della legge sulla perequazione finanziaria intercomunale del 25 giugno 2002.
+L’onere a carico del Comune (totale sussidiabile meno sussidi effettivi) non può in nessun caso
+superare un importo pari al 10% dell’ultima imposta cantonale, determinata per il Comune stesso.
+Contributi particolari
+1Per l’anno 2015 sono definiti i seguenti importi di riferimento per i contributi particolari:
 Art. 2
-dello Stato e dei docenti del 5 novembre 1954, lo Stato riconosce:
-a) un contributo particolare per ogni unità didattica settimanale impartita da un docente di
-educazione fisica che sostituisce il docente titolare dispensato da tale insegnamento; per il
-2013 l’importo di riferimento per il calcolo del contributo per unità didattica settimanale è
-stabilito in fr. 2’570.–;
-b) un contributo per ogni unità didattica impartita dal docente di lingua e di integrazione
-scolastica e, in casi particolari, dal docente supplente; per il 2013 l’importo di riferimento per il
-calcolo del contributo per unità didattica settimanale è stabilito in base al tariffario definito dal
-regolamento sulle supplenze dei docenti del 13 febbraio 1996, e dalle disposizioni che
-regolano l’assunzione dei docenti di lingua e di integrazione scolastica;
-c) un contributo all’indennità d’uscita in caso di scioglimento del rapporto d’impiego di un
-docente versata dal Comune o dal Consorzio secondo le disposizioni previste dalla Legge
-sugli stipendi degli impiegati e dei docenti;
-d) integralmente gli oneri di supplenza nel caso di designazione di un docente supplente per
-sopperire all’assenza del docente titolare chiamato ad assolvere temporaneamente compiti
-dipartimentali.
-2Il contributo di cui al cpv. 1 lett. a) è calcolato in base alle unità didattiche del 2012/13 (nella
-misura di 2/3) e del 2013/14 (nella misura di 1/3); analogamente avviene per gli anni successivi.
-3Il contributo di cui al cpv. 1 lett. b) è calcolato in base alle unità didattiche effettive (mesi di
-competenza relativi gli anni scolastici 2012/13 e del 2013/14); analogamente avviene per gli anni
-successivi.
-4Il contributo di cui al cpv. 1 lett. a), b) e c) è commisurato in base ai criteri previsti della Legge
-sulla perequazione finanziaria intercomunale.
-Adeguamento dei contributi annui
-3
+a) fr. 2’542.– per ogni unità didattica settimanale impartita da un docente di educazione fisica
+che sostituisce il docente titolare dispensato da tale insegnamento, impartita nell’anno
+scolastico 2015/2016 da un docente d’appoggio a carico del Comune o impartita nell’anno
+scolastico 2015/2016 da un docente di lingua e di integrazione scolastica;
+b) fr. 50.35 per ogni unità didattica impartita da un docente di lingua e di integrazione scolastica
+nell’anno scolastico 2014/2015;
+c) fr. 1’180.– per ogni settimana di supplenza alla scuola dell’infanzia ai quali si aggiungono, se
+del caso, fr. 25.– per ogni refezione, per assenze relative a congedi anzianità o a formazione
+continua obbligatoria;
+d) fr. 1’360.– per ogni settimana di supplenza alla scuola elementare, per assenze relative a
+congedi anzianità o a formazione continua obbligatoria;
+e) la totalità dell’onere di supplenza effettiva del docente titolare chiamato ad assolvere
+temporaneamente compiti dipartimentali.
+2Il contributo di cui al cpv. 1 lett. a) è calcolato, per l’educazione fisica, in base alle unità didattiche
+dell’anno scolastico 2014/2015 nella misura di 2/3 e dell’anno scolastico 2015/2016 nella misura di
+1/3.
+3I contributi di cui al cpv. 1 lett. b), c) e d) sono calcolati in base alle unità effettive (mesi di
+competenza relativi agli anni scolastici 2014/2015 e 2015/2016).
+4A partire dagli importi di riferimento di cui al cpv. 1, i contributi sono calcolati in base ai disposti
+dell’art. 11 della legge sulla perequazione finanziaria intercomunale del 25 giugno 2002.
+Competenza, calcolo e versamento dei contributi
+1I contributi a carico del Cantone sono calcolati dall’Ufficio delle scuole comunali del
 Art. 3
-Gli importi di riferimento per il calcolo dei contributi annui di cui all’art. 1 cpv. 1 e art. 2
-cpv. 1 lett. a) sono adeguati annualmente, la prima volta nel 2014, dal Dipartimento
-dell’educazione, della cultura e dello sport, agli aumenti salariali e al rincaro in base alla
-percentuale definita dal Consiglio di Stato nel preventivo annuale per i dipendenti cantonali.
-1
+Dipartimento dell’educazione, della cultura e dello sport. Essi sono versati in 3 rate (aprile, agosto,
+novembre), di regola al Comune di provenienza degli allievi. Saldi e conguagli sono calcolati e
+versati l’anno successivo.
+2Per i consorzi scolastici e per i Comuni convenzionati il calcolo dei contributi avviene applicando,
+di regola, la forza finanziaria del rispettivo Comune proporzionalmente al numero di allievi.
+3Per le scuole dell’infanzia di istituzione privata nessun contributo è versato se il Comune
+organizza in proprio o con altri Comuni la scuola dell’infanzia.
 
-Art. modificato dal R 30.1.2013; in vigore dal 1.1.2013 - BU 2013, 77.
-Art. modificato dal R 30.1.2013; in vigore dal 1.1.2013 - BU 2013, 77.
-3
-Art. modificato dal R 30.1.2013; in vigore dal 1.1.2013 - BU 2013, 77.
-2
-
-1
-
-Calcolo dei contributi annui per i Consorzi scolastici
-e per i comuni convenzionati
+Ricorsi
+1Contro le decisioni inerenti ai contributi è dato ricorso al Consiglio di Stato e contro le
 Art. 4
-Il calcolo dei contributi annui per i consorzi scolastici e per i comuni convenzionati
-avviene applicando, proporzionalmente al numero di allievi, la forza finanziaria del rispettivo
-comune; il contributo è versato al comune di provenienza degli allievi.
-Modalità di versamento dei contributi
-Art. 5
-I contributi sono versati in 3 rate, rispettivamente nei mesi di aprile, agosto e dicembre.
+decisioni del Consiglio di Stato è dato ricorso al Tribunale cantonale amministrativo.
+2È applicabile la legge sulla procedura amministrativa del 24 settembre 2013.
 Entrata in vigore
-Art. 6
-Il presente Regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti
-esecutivi ed entra in vigore il 1 gennaio 2010.
+Art. 5
+Il presente decreto esecutivo è pubblicato nel Bollettino ufficiale delle leggi e degli atti
+esecutivi, entra in vigore il 1° gennaio 2015 ed ha la durata di un anno.
 
-Pubblicato nel BU 2009, 448.
-
-2
+Pubblicato nel BU 2014, 498.
