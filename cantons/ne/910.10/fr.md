@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "910.10"
 title: "Règlement général d'exécution de la loi sur la promotion de l'agriculture"
 lang: "fr"
-version: "2013-12-18"
-source: "https://www.lexfind.ch/tolv/54055/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/54056/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10162"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ général d'exécution de la loi sur la promotion de
 l'agriculture (RELPAgr)
 
 Etat au
-18 décembre 2013
+er
+1 janvier 2015
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur la promotion de l'agriculture (LPAgr), du 28 janvier 20091);
@@ -117,102 +118,140 @@ des produits du
 terroir
 1. généralités
 
-Art. 4 1L'office des vins et des produits du terroir (ci-après: OVPT) a son
+Art. 43) 1L'office des vins et des produits du terroir (ci-après: OVPT) a son
 siège au domicile de son administration.
 2
 
 Ses organes sont:
 
-a) la commission;
-b) le bureau;
-c) le directeur.
-2. commission
+a) le Conseil d'administration;
+b) le directeur.
+2. Conseil
+d'administration
+a) composition
 
-Art. 53) 1Les membres de la commission sont désignés au début de chaque
-période administrative par le Conseil d'Etat.
+Art. 54) 1Les membres du Conseil d'administration sont désignés par le
+Conseil d'Etat.
 2
 
-La commission comprend en principe:
+Le Conseil d'administration comprend en principe:
 
-a) cinq représentants des productions viti-vinicoles;
+a) trois représentants des productions viti-vinicoles;
 b) trois représentants des autres productions;
-c) deux représentants de l'économie;
+c) trois représentants de l'économie;
 d) un représentant de la branche de la restauration;
 e) un représentant de Tourisme neuchâtelois;
-f) deux représentants du service, dont le chef de service;
-g) le chef du Département.
+f) le chef du service de l'agriculture.
 3)
+4)
 
 2
 
-Teneur selon A du 18 décembre 2013 (FO 2013 N° 51) avec effet immédiat
+er
+
+Teneur selon A du 3 juin 2015 (FO 2015 N° 22) avec effet rétroactif au 1 janvier 2015
+Teneur selon A du 18 décembre 2013 (FO 2013 N° 51) avec effet immédiat et A du 3 juin
+er
+2015 (FO 2015 N° 22) avec effet rétroactif au 1 janvier 2015
 
 910.10
 3
 
-Elle est présidée par le chef du Département.
-
+Le Conseil d'administration désigne en son sein son président et son viceprésident.
 4
-
-Le directeur, ainsi que le chimiste cantonal, participent aux séances avec voix
-consultative.
-5
-
-La commission fixe la politique de l'OVPT; elle se prononce en particulier sur
-les actions à entreprendre et l'affectation des moyens financiers.
-3. bureau
-
-Art. 64) 1Le bureau est issu de la commission; il surveille les activités de
-l'OVPT et assiste le directeur dans sa fonction. Il comprend:
-a) un représentant des productions viti-vinicoles;
-b) un représentant des autres productions;
-c) un représentant de l'économie.
-2
-
-Il est présidé par le chef de service; ses membres sont nommés par la
-commission.
-3
 
 Le directeur participe aux séances avec voix consultative.
 
-4. directeur
+b) attributions
 
-Art. 7 1Le directeur est nommé par le Conseil d'Etat sur proposition de la
-commission.
+Art. 5a5) Le Conseil d'administration fixe la politique de l'OVPT dans le cadre
+du mandat de prestations octroyé par l'Etat. Il définit la stratégie en terme de
+promotion et répond de sa gestion devant le Conseil d'Etat.
+
+c) réunions
+
+Art. 5b6) 1Le Conseil d'administration se réunit au moins deux fois par an sur
+la convocation de son président ou de son vice-président ou à la demande de
+trois de ses membres.
+2
+
+Un membre du personnel de l'OVPT tient le procès-verbal.
+
+d) décisions
+
+Art. 5c7) 1Les décisions du Conseil d'administration sont prises à la majorité
+des votants; en cas d'égalité, le président départage.
+2
+
+A la requête du président ou du vice-président, les décisions du Conseil
+d'administration peuvent aussi être prises par voie de circulation.
+e) indemnités
+
+Art. 5d8) Pour leur activité, les membres du Conseil d'administration reçoivent
+les indemnités de présence et de déplacement prévues par l'arrêté concernant
+les indemnités de présence et de déplacement des membres des commissions
+administratives, consultatives, d'examens ou d'experts, du 26 décembre
+19729).
+Art. 610)
+
+3. directeur
+
+Art. 711) 1Le directeur est nommé par le Conseil d'Etat sur proposition du
+Conseil d'administration.
 2
 
 Il engage l'OVPT par sa signature individuelle.
 
-5. fonctionnement
-
-Art. 8 1La commission se réunit au moins deux fois par an sur la convocation
-de son président agissant d'office ou à la demande de trois de ses membres.
-Le bureau se réunit chaque fois que nécessaire, mais au moins une fois par
-trimestre.
-2
-
-Les décisions sont prises à la majorité des votants; en cas d'égalité, le
-président départage.
-3
-
-Un membre du personnel tient le procès-verbal.
-
-6. budget et
+Art. 812)
+4. budget et
 comptes
 
-Art. 9 Le budget et les comptes annuels de l'OVPT sont arrêtés par la
-commission et soumis pour approbation au département.
+Art. 913) Le budget et les comptes annuels de l'OVPT sont arrêtés par le
+Conseil d'administration.
 
 Commission
 foncière agricole
 
 Art. 10 La commission foncière agricole instituée par la loi d'introduction de la
-loi fédérale sur le droit foncier rural, du 4 octobre 19935), est l'autorité
+loi fédérale sur le droit foncier rural, du 4 octobre 199314), est l'autorité
 compétente pour l'octroi de crédits d'investissements, d'aides aux exploitations
 paysannes et des autres mesures d'accompagnement social au sens de
-l'ordonnance sur les améliorations structurelles dans l'agriculture (OAS), du 7
-décembre 19986).
+5)
 
+er
+
+Introduit par A du 3 juin 2015 (FO 2015 N° 22) avec effet rétroactif au 1 janvier 2015
+er
+Introduit par A du 3 juin 2015 (FO 2015 N° 22) avec effet rétroactif au 1 janvier 2015
+7)
+er
+Introduit par A du 3 juin 2015 (FO 2015 N° 22) avec effet rétroactif au 1 janvier 2015
+8)
+er
+Introduit par A du 3 juin 2015 (FO 2015 N° 22) avec effet rétroactif au 1 janvier 2015
+9)
+RSN 152.72
+10)
+er
+Abrogé par A du 3 juin 2015 (FO 2015 N° 22) avec effet rétroactif au 1 janvier 2015
+11)
+er
+Teneur selon A du 3 juin 2015 (FO 2015 N° 22) avec effet rétroactif au 1 janvier 2015
+12)
+er
+Abrogé par A du 3 juin 2015 (FO 2015 N° 22) avec effet rétroactif au 1 janvier 2015
+13)
+er
+Teneur selon A du 3 juin 2015 (FO 2015 N° 22) avec effet rétroactif au 1 janvier 2015
+14)
+RSN 215.111
+6)
+
+3
+
+910.10
+l'ordonnance sur les améliorations structurelles dans l'agriculture (OAS), du 7
+décembre 199815).
 Commission de
 reconnaissance
 des formes
@@ -229,18 +268,6 @@ milieux intéressés. Elle est présidée par le chef du service.
 
 Elle décide de la reconnaissance des formes d'exploitation agricole ou du
 retrait de ladite reconnaissance.
-
-4)
-5)
-6)
-
-Teneur selon A du 18 décembre 2013 (FO 2013 N° 51) avec effet immédiat
-RSN 215.111
-RS 913.1
-
-3
-
-910.10
 Commission
 d'experts en
 matière de
@@ -308,9 +335,16 @@ Elle reçoit à ce titre une subvention annuelle.
 
 Elle est en outre chargée notamment:
 
+15)
+
+4
+
+RS 913.1
+
+910.10
 a) d'organiser les marchés publics destinés au placement du bétail de
 boucherie, conformément au règlement concernant la production animale,
-du 22 juin 20097);
+du 22 juin 200916);
 b) d'assurer la vulgarisation auprès des personnes travaillant dans
 l'agriculture, conformément aux articles 55 et 56 du présent règlement;
 c) d'assurer le service agricole, qui consiste à placer des jeunes en formation
@@ -318,13 +352,6 @@ c) d'assurer le service agricole, qui consiste à placer des jeunes en formation
 exploitations agricoles;
 d) d'assurer la promotion du tourisme rural.
 
-7)
-
-4
-
-RSN 916.310.0
-
-910.10
 CHAPITRE 2
 Reconnaissance des formes d'exploitation agricole
 Demande
@@ -368,6 +395,14 @@ ainsi que les modalités d'inscription.
 
 Ces délais et modalités sont publiés dans la Feuille officielle ainsi que dans
 l'organe officiel de la CNAV.
+
+16)
+
+RSN 916.310.0
+
+5
+
+910.10
 Contrôles
 1. par le préposé
 régional
@@ -401,10 +436,6 @@ et, le cas échéant, il en fixe le montant.
 
 En cas de demande abusive, ou lorsque le traitement de la demande a
 nécessité des démarches administratives particulières, du fait notamment
-
-5
-
-910.10
 d'indications inexactes ou incomplètes, le service peut percevoir un émolument
 allant jusqu'à 1.000 francs.
 Réclamation
@@ -424,6 +455,12 @@ réclamation
 
 Art. 24 Le service statue sur la réclamation en prenant une décision sujette à
 recours.
+
+Contributions pour Art. 24a17) Les contributions pour la qualité de la biodiversité de niveaux II et
+la qualité de la
+III et pour la mise en réseau sont régies par le règlement d'exécution
+biodiversité et pour
+la mise en réseau spécifique à ces contributions.
 
 Section 2: Crédits d'investissements, aides aux exploitations paysannes
 et autres mesures d'accompagnement social
@@ -446,6 +483,16 @@ Financement
 
 Art. 27 Les crédits d'investissements et l'aide aux exploitations paysannes
 sont financés par:
+
+17)
+
+6
+
+er
+
+Introduit par A du 3 juin 2015 (FO 2015 N° 22) avec effet rétroactif au 1 janvier 2015
+
+910.10
 a) le fonds d'investissement agricole;
 b) le fonds pour l'aide en faveur des exploitations paysannes.
 
@@ -477,10 +524,6 @@ vin. Ces attestations sont transmises au SCAV par l'encaveur ou le contrôleur.
 Si le résultat du contrôle est contesté par l'encaveur ou le viticulteur qui livre la
 vendange, un nouvel échantillon est immédiatement prélevé et adressé au
 SCAV pour une contre-expertise.
-
-6
-
-910.10
 4
 
 Si le résultat du contrôle entraîne un déclassement du lot, un nouvel
@@ -516,44 +559,55 @@ e) ils doivent être restitués après l'écoulement d'une année au maximum;
 f) seuls les vins AOC jugés francs, loyaux et marchands par le service
 peuvent bénéficier de la mesure.
 
+7
+
+910.10
 Aide aux
 viticulteurs
 
-Art. 34 1L'aide aux viticulteurs qui subissent de graves dommages par suite
+Art. 3418 1L'aide aux viticulteurs qui subissent de graves dommages par suite
 de gel, de glissements de terrain ou d'éboulements est décidée par le Conseil
 d'Etat.
 2
 
-Le fonds viticole ne peut intervenir que si les dégâts, les frais de remise en
-état ou le total de ces deux facteurs dépassent 50% du revenu net total obtenu
-l'année précédente par le requérant, au sens de la loi sur les contributions
-directes, du 21 mars 20008).
+Le fonds agricole et viticole ne peut intervenir que si les dégâts, les frais de
+remise en état ou le total de ces deux facteurs dépassent 50% du revenu net
+total obtenu l'année précédente par le requérant, au sens de la loi sur les
+contributions directes, du 21 mars 200019).
 3
 
-En cas de gel, le fonds viticole ne peut intervenir que si les dégâts concernent
-au moins 50% de la surface du vignoble exploité par le requérant sur territoire
-neuchâtelois.
+En cas de gel, le fonds agricole et viticole ne peut intervenir que si les dégâts
+concernent au moins 50% de la surface du vignoble exploité par le requérant
+sur territoire neuchâtelois.
 4
 
 Les demandes d'aide sont adressées au service qui, après une enquête et le
 cas échéant une expertise, les transmet accompagnées de son préavis au
 Conseil d'Etat.
 
+CHAPITRE 4BIS20
+Contributions à la qualité du paysage
+Fixation de la
+participation
+communale
+
+Art. 34a21 1La participation communale à la part cantonale des contributions à
+la qualité du paysage est fixée en fonction du domicile fiscal des agriculteurs
+bénéficiaires.
+2
+
+Le service facture le montant de la participation aux communes concernées à
+la fin de l'année civile, sur la base du décompte définitif des paiements directs.
+
 CHAPITRE 5
 Promotion et innovation
 Section 1: Promotion des produits
 Définition
 
-Art. 35 La promotion des produits consiste notamment, au travers de foires,
-d'expositions et de publications, à faire connaître les produits de l'agriculture
-neuchâteloise en vue d'en favoriser la vente.
-8)
+Art. 3522 La promotion des produits consiste notamment, au travers de foires,
+d'expositions et de publications, à faire connaître les produits de l'agriculture et
+de la viticulture neuchâteloises en vue d'en favoriser la vente.
 
-RSN 631.0
-
-7
-
-910.10
 Compétence
 
 Art. 36
@@ -577,6 +631,26 @@ les produits dérivés neuchâtelois pouvant bénéficier d'une appellation d'or
 contrôlée (AOC), d'une indication géographique protégée (IGP) ou d'une autre
 désignation, conformément au droit fédéral.
 
+18)
+
+er
+
+Teneur selon A du 3 juin 2015 (FO 2015 N° 22) avec effet rétroactif au 1 janvier 2015
+RSN 631.0
+20)
+er
+Introduit par A du 3 juin 2015 (FO 2015 N° 22) avec effet rétroactif au 1 janvier 2015
+21)
+er
+Introduit par A du 3 juin 2015 (FO 2015 N° 22) avec effet rétroactif au 1 janvier 2015
+22)
+er
+Teneur selon A du 3 juin 2015 (FO 2015 N° 22) avec effet rétroactif au 1 janvier 2015
+19)
+
+8
+
+910.10
 Structure
 cantonale
 compétente
@@ -595,26 +669,7 @@ contrôle pour les produits neuchâtelois et intercantonaux des entreprises du
 canton.
 
 Section 3: Tourisme rural
-Promotion
-
-Art. 39 Le service peut participer financièrement, par une aide à fonds
-perdus, aux mesures prises par un organisme reconnu pour l'encadrement du
-tourisme rural, le contrôle de la qualité des prestations et l'édition d'un
-catalogue d'adresses.
-
-Aide à
-l'aménagement de
-structures
-d'accueil
-
-Art. 40 1Le département peut accorder une aide sous forme de subventions à
-fonds perdus pour l'aménagement de structures d'accueil, telles que
-logements de vacances, chambres d'hôtes, dortoirs et campings à la ferme.
-2
-
-Ces subventions sont calculées conformément au règlement d'exécution de la
-loi sur les améliorations structurelles dans l'agriculture (RELASA), du 19
-janvier 20009).
+Art. 39 et 4023)
 
 Section 4: Agriculture biologique
 Aide au
@@ -646,13 +701,6 @@ de 5% durant six ans.
 
 L'Etat garantit l'emprunt du capital ainsi calculé et prend en charge les intérêts
 annuels réels pendant une période de six ans.
-9)
-
-8
-
-RSN 913.10
-
-910.10
 3. demande
 
 Art. 43 1Les demandes d'aide doivent être remises au service, avec un
@@ -686,6 +734,15 @@ Art. 46 1Les apiculteurs qui démarrent leur activité apicole et qui sont étab
 dans le canton peuvent bénéficier d’une aide initiale lorsqu’ils entretiennent au
 moins cinq ruches pendant cinq années consécutives, suivent une formation
 apicole de base reconnue par la Société romande d’apiculture et soumettent
+23)
+
+er
+
+Abrogés par A du 3 juin 2015 (FO 2015 N° 22) avec effet rétroactif au 1 janvier 2015
+
+9
+
+910.10
 leur miel au contrôle de qualité selon les exigences de la Fédération suisse du
 miel.
 2
@@ -725,10 +782,6 @@ agricole
 
 Art. 49 1Un prix à l’innovation agricole peut être attribué tous les quatre ans
 pour un montant maximal de 3.000 francs.
-
-9
-
-910.10
 2
 
 Ce prix est destiné à récompenser toute innovation, projet, initiative ou mise
@@ -767,6 +820,10 @@ agricole à titre principal dans le canton, ainsi que leur conjoint, à conditio
 L'Etat participe financièrement à cette fondation.
 
 a) qu'ils n'aient pas atteint l'âge de 65 ans;
+
+10
+
+910.10
 b) que leur revenu ne dépasse pas le montant fixé par le département;
 c) qu'ils aient conclu un contrat d'assurance perte de gain pour incapacité de
 travail en cas de maladie ou d'accident.
@@ -806,9 +863,6 @@ Elle est accordée dans les limites des crédits budgétaires.
 Lorsqu'elle concerne des viticulteurs, l'aide est régie exclusivement par
 l'article 34 du présent règlement.
 
-10
-
-910.10
 Section 2: Vulgarisation
 Vulgarisation
 
@@ -835,7 +889,7 @@ versées aux
 membres des
 commissions
 
-Art. 5710) 1Les membres des commission mentionnées dans le présent
+Art. 5724) 1Les membres des commission mentionnées dans le présent
 règlement reçoivent les indemnités de présence et de déplacement prévues
 par l'arrêté concernant les indemnités de présence et de déplacement des
 membres des commissions administratives, consultatives, d'examens ou
@@ -844,6 +898,14 @@ d'experts, du 26 décembre 1972.
 
 Lorsqu'ils sont chargés de certains actes d'enquête, ils ont droit à une
 indemnité d'instruction de 50 à 250 francs.
+
+24)
+
+Teneur selon A du 14 mai 2013 (FO 2013 N° 20) avec effet au 28 mai 2013
+
+11
+
+910.10
 3
 
 Pour les objets examinés par voie de circulation, l'indemnité est de 10 à 50
@@ -860,11 +922,12 @@ Emoluments
 
 Art. 58 Les décisions rendues en matière agricole sont soumises aux
 émoluments prévus par l'arrêté d'exécution de la loi du 10 novembre 1920
-concernant les émoluments, du 7 janvier 192111).
+concernant les émoluments, du 7 janvier 192125).
 
-Fonds viticole
+Fonds agricole et
+viticole
 
-Art. 5912) 1La contribution annuelle obligatoire perçue des propriétaires de
+Art. 5926) 1La contribution annuelle obligatoire perçue des propriétaires de
 vigne par l'intermédiaire des communes est de 295 francs par hectare de
 vigne.
 2
@@ -878,24 +941,18 @@ comme participation à leurs frais de fonctionnement se monte, pour chacune,
 au maximum au 5% de la contribution prévue à l'alinéa 1.
 4
 
-Le département définit le montant des subventions pour des projets
-particuliers, au sens de la loi.
+La contribution annuelle obligatoire, perçue par la CNAV auprès des
+exploitants (propriétaires ou fermiers) de biens-fonds agricoles, est de 2 francs
+par hectare de surface agricole utile.
 5
+
+Le département, en accord avec les milieux professionnels concernés, définit
+le montant des subventions pour des projets particuliers, au sens de la loi.
+6
 
 Les appels faits au fonds en une année ne doivent pas avoir pour effet de
 réduire son capital de plus de la moitié.
-10)
 
-Teneur selon A du 14 mai 2013 (FO 2013 N° 20) avec effet au 28 mai 2013
-RSN 152.150.10
-12)
-er
-Teneur selon A du 2 février (FO 2011 N° 5) avec effet au 1 février 2011
-11)
-
-11
-
-910.10
 CHAPITRE 8
 Dispositions transitoire et finales
 Disposition
@@ -928,7 +985,19 @@ Le présent règlement entre en vigueur le 1er juillet 2009.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-Modifications temporaires du 16 octobre 201313)
+25)
+26)
+
+12
+
+RSN 152.150.10
+er
+Teneur selon A du 2 février (FO 2011 N° 5) avec effet au 1 février 2011 et A du 3 juin 2015
+er
+(FO 2015 N° 22) avec effet rétroactif au 1 janvier 2015
+
+910.10
+Modifications temporaires du 16 octobre 201327)
 Pour le blocage-financement des vins de Neuchâtel issus de la récolte 2013, et
 en dérogation à l'article 33, lettre f, tant les vins AOC que les vins de pays
 jugés francs, loyaux et marchands par le service peuvent bénéficier de la
@@ -937,9 +1006,7 @@ Pour l'exercice 2013, il est renoncé à la perception de la contribution annuel
 obligatoire par hectare de vigne auprès des propriétaires de vignes, au sens
 de l'article 59, alinéa 1.
 
-13)
-
-12
+27)
 
 Introduit selon A du 16 octobre 2013 (FO 2013 N° 43) avec effet rétroactif au 1
 2013
@@ -948,91 +1015,93 @@ er
 
 octobre
 
+13
+
 910.10
 ANNEXE
 (art. 61)
 
 I
 Le règlement général d'exécution de la loi sur la promotion de l'agriculture, du
-17 décembre 199714), et l'arrêté concernant l'assurance de la qualité dans
-l'économie laitière, du 19 juin 199615), sont abrogés.
+17 décembre 199728), et l'arrêté concernant l'assurance de la qualité dans
+l'économie laitière, du 19 juin 199629), sont abrogés.
 
 II
 Les arrêtés ci-après sont modifiés comme suit:
 1.
 
 Règlement concernant la police sanitaire des animaux, du 31 mars
-199916)
-Art. 8, al. 4 (nouveau)17)
-Art. 13, al. 1, 5ème tiret18)
-Art. 2019)
+199930)
+Art. 8, al. 4 (nouveau)31)
+Art. 13, al. 1, 5ème tiret32)
+Art. 2033)
 Art. 52
 Abrogé
 
 2.
 
 Règlement d'exécution de la loi sur les améliorations structurelles
-dans l'agriculture (RELASA), du 19 janvier 200020)
-Art. 2, note marginale et alinéa 121)
-Art. 17, al. 1, chiffre 2, chiffre 8 (nouveau), al. 2 et 3, al. 4 (nouveau)22)
-Art. 18, al. 2 (nouveau)23)
-Art. 37, al. 1 et 324)
-Art. 38, al. 125)
-Art. 39, al. 126)
-Art. 4327)
-Art. 44, note marginale et alinéa 128)
-Art. 4829)
-Art. 52, al. 1 et 2, al. 4 (nouveau)30)
+dans l'agriculture (RELASA), du 19 janvier 200034)
+Art. 2, note marginale et alinéa 135)
+Art. 17, al. 1, chiffre 2, chiffre 8 (nouveau), al. 2 et 3, al. 4 (nouveau)36)
+Art. 18, al. 2 (nouveau)37)
+Art. 37, al. 1 et 338)
+Art. 38, al. 139)
+Art. 39, al. 140)
+Art. 4341)
+Art. 44, note marginale et alinéa 142)
+Art. 4843)
+Art. 52, al. 1 et 2, al. 4 (nouveau)44)
 
-14)
+28)
 
 o
 
 FO 1997 N 98
 FO 1996 N° 46
-16)
+30)
 RSN 916.421
-17)
+31)
 Texte inséré dans ledit R
-18)
+32)
 Texte inséré dans ledit R
-19)
+33)
 Texte inséré dans ledit R
-20)
+34)
 RSN 913.10
-21)
+35)
 Texte inséré dans ledit R
-22)
+36)
 Texte inséré dans ledit R
-23)
+37)
 Texte inséré dans ledit R
-24)
+38)
 Texte inséré dans ledit R
-25)
+39)
 Texte inséré dans ledit R
-26)
+40)
 Texte inséré dans ledit R
-27)
+41)
 Texte inséré dans ledit R
-28)
+42)
+Texte inséré dans ledit R
+43)
 Texte inséré dans ledit R
 29)
-Texte inséré dans ledit R
-15)
 
-13
+14
 
 910.10
-Art. 53, al. 1, al. 2 (nouveau)31)
-Art. 54, al. 2 à 4, al. 5 (nouveau)32)
+Art. 53, al. 1, al. 2 (nouveau)45)
+Art. 54, al. 2 à 4, al. 5 (nouveau)46)
 Art. 56
 Abrogé
-Art. 7933)
-Art. 8034)
+Art. 7947)
+Art. 8048)
 3.
 
 Règlement d'exécution de la loi cantonale sur l'aménagement du
-territoire (RELCAT), du 16 octobre 199635)
+territoire (RELCAT), du 16 octobre 199649)
 Dans les articles 2 et 73, lettre d, l’expression «service de l'économie
 agricole» est remplacée par l’expression «service de l'agriculture».
 Dans l'article 3, alinéa 2, l'expression «de l'économie agricole» est
@@ -1041,26 +1110,26 @@ remplacée par l’expression «de l'agriculture».
 4.
 
 Règlement organique de l'Ecole cantonale des métiers de la terre et
-de la nature, du 13 décembre 199536)
-Art. 10, al. 337)
+de la nature, du 13 décembre 199550)
+Art. 10, al. 351)
 
 5.
 
 Arrêté relatif à la tenue du registre des vignes pour la gestion des
-droits de production, du 17 septembre 199738)
+droits de production, du 17 septembre 199752)
 Dans les articles 1, 2, 3, et 5, l'expression «service de la viticulture» est
 remplacée par l’expression «service de l'agriculture».
 
 6.
 
-Arrêté relatif aux règles d'encépagement, du 30 avril 199739)
+Arrêté relatif aux règles d'encépagement, du 30 avril 199753)
 Dans les articles 1 et 3, l'expression «service de la viticulture» est
 remplacée par l’expression «service de l'agriculture».
 
 7.
 
 Arrêté relatif à l'inventaire annuel des stocks de vins dans les
-encavages neuchâtelois, du 17 décembre 200340)
+encavages neuchâtelois, du 17 décembre 200354)
 Dans l'article 2, alinéa 1, l’expression «service cantonal de la viticulture»
 est remplacée par l’expression «service de la consommation et des
 affaires vétérinaires».
@@ -1068,31 +1137,31 @@ Dans les articles 2, alinéa 2, et 3, alinéa 4, l'expression «Commission
 fédérale de contrôle du commerce des vins» est remplacée par
 l’expression «Contrôle suisse du commerce des vins».
 
-30)
+44)
 
 Texte inséré dans ledit R
 Texte inséré dans ledit R
-32)
+46)
 Texte inséré dans ledit R
-33)
+47)
 Texte inséré dans ledit R
-34)
+48)
 Texte inséré dans ledit R
-35)
+49)
 RSN 701.02
-36)
+50)
 RSN 915.25
-37)
+51)
 Texte inséré dans ledit R
-38)
+52)
 RSN 916.120.10
-39)
+53)
 RSN 916.120.3
-40)
+54)
 RSN 916.120.4
-31)
+45)
 
-14
+15
 
 910.10
 Dans les articles 3, alinéas 2 et 3, et 4, alinéa 1, l’expression «service de
@@ -1101,14 +1170,14 @@ consommation et des affaires vétérinaires».
 8.
 
 Arrêté sur l'organisation et le fonctionnement d'une commission
-d'experts en matière de cadastre viticole, du 21 juin 199941)
+d'experts en matière de cadastre viticole, du 21 juin 199955)
 Dans les articles 3, alinéa 1, et 4, alinéa 3, l'expression «service de la
 viticulture» est remplacée par l’expression «service de l'agriculture».
 
 9.
 
 Règlement concernant la protection des végétaux, du 17 décembre
-199742)
+199756)
 Dans l'article premier, l’expression «service de l'économie agricole» est
 remplacée par l’expression «service de l'agriculture».
 
@@ -1116,14 +1185,14 @@ remplacée par l’expression «service de l'agriculture».
 
 Arrêté concernant les mesures de lutte contre les campagnols
 terrestres devenant envahissants ou calamiteux, du 27 novembre
-200243)
+200257)
 Dans l'article 2, l’expression «service de l'économie agricole» est
 remplacée par l’expression «service de l'agriculture».
 
 11.
 
 Règlement d'exécution de la loi sur la faune sauvage (RLFS), du 27
-novembre 199644)
+novembre 199658)
 Dans l'article 23, alinéa 1, l’expression «service de l'économie agricole»
 est remplacée par l’expression «service de l'agriculture».
 
@@ -1131,21 +1200,21 @@ est remplacée par l’expression «service de l'agriculture».
 
 Barème pour le calcul de l'indemnité due par l'Etat en cas de
 dommages causés aux cultures et aux pâturages par certaines
-espèces de gibier, du 5 mai 199745)
-Art. 546)
+espèces de gibier, du 5 mai 199759)
+Art. 560)
 
-41)
+55)
 
 RSN 916.120.5
 RSN 916.201
-43)
+57)
 RSN 916.201.1
-44)
+58)
 RSN 922.101
-45)
+59)
 RSN 922.105
-46)
+60)
 Texte inséré dans ledit barème
-42)
+56)
 
-15
+16
