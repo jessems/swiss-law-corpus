@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "211.55"
 title: "Verordnung über die Gebühren für die Nachführungsarbeiten in der amtlichen Vermessung"
 lang: "de"
-version: "2011-04-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/211.55/versions/1131/show_as_json"
+version: "2015-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/211.55/versions/1132/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2892"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Verordnung<br>über die Gebühren für die Nachführungsarbeiten in der amtlichen Vermessung
 
-Vom 25.11.1997 (Stand 01.04.2011)
+Vom 25.11.1997 (Stand 01.01.2015)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
-gestützt auf § 154 des Gesetzes vom 30. Mai 1911[^1] über die Einführung des Zivilgesetzbuches (EG ZGB),
+gestützt auf § 174 des Gesetzes vom 16. November 2006[^1] über die Einführung des Zivilgesetzbuches (EG ZGB), \*
 
 beschliesst:
 
@@ -65,7 +65,13 @@ beschliesst:
 - l. Bodenpfahl oder Zeigerpfahl: 2 Fr.
 - m. übriges Material nach effektiven Preisen zuzüglich 20% für Transport und Lagerung.
 
-<sup>3</sup> Im Unterkapitel 334, Datenbewirtschaftung, des Kapitels 5.2 der Honorarordnung 33 gelten nur die Positionen 3342.1 EDV-Daten und 3344 Auskunftserteilung, Geschäftsverkehr, Zuschlag von 3% auf den Gesamtbetrag des Auftrages. Für die Abgabe der digitalen Daten und analoge Produkte gilt die Gebührenverordnung vom 12. Januar 2010[^3] für Geobasisdaten und Geodienste. \*
+<sup>3</sup> Aus dem Unterkapitel 334, Datenbewirtschaftung, des Kapitels 5.2 der Honorarordnung 33 finden Anwendung: \*
+
+- a. \* Position 3342.1, EDV-Daten;
+- b. \* Position 3344, Auskunftserteilung im Zusammenhang mit der amtlichen Vermessung:
+  -  Zuschlag von 5% auf den Gesamtbetrag des Auftrages.
+
+<sup>4</sup> Für die Abgabe der digitalen Daten und analoge Produkte gilt die Gebührenverordnung vom 12. Januar 2010[^3] für Geobasisdaten und Geodienste. \*
 
 ###### § 3 \* Gebühren für Arbeiten nach Zeitaufwand
 
@@ -111,21 +117,31 @@ GS 32.947
 | 12.01.2010 | 01.04.2010 | § 2 Abs. 3 | geändert | GS 37.4 |
 | 29.03.2011 | 01.04.2011 | § 1 Abs. 3 | geändert | GS 37.478 |
 | 29.03.2011 | 01.04.2011 | § 2 Abs. 1 | geändert | GS 37.478 |
+| 27.01.2015 | 01.01.2015 | Ingress | geändert | GS 2015.004 |
+| 27.01.2015 | 01.01.2015 | § 2 Abs. 3 | geändert | GS 2015.004 |
+| 27.01.2015 | 01.01.2015 | § 2 Abs. 3, Bst. a. | eingefügt | GS 2015.004 |
+| 27.01.2015 | 01.01.2015 | § 2 Abs. 3, Bst. b. | eingefügt | GS 2015.004 |
+| 27.01.2015 | 01.01.2015 | § 2 Abs. 4 | eingefügt | GS 2015.004 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 25.11.1997 | 01.01.1997 | Erstfassung | GS 32.947 |
+| Ingress | 27.01.2015 | 01.01.2015 | geändert | GS 2015.004 |
 | § 1 Abs. 3 | 29.03.2011 | 01.04.2011 | geändert | GS 37.478 |
 | § 2 Abs. 1 | 29.03.2011 | 01.04.2011 | geändert | GS 37.478 |
 | § 2 Abs. 2 | 24.06.2008 | 01.07.2008 | geändert | GS 36.716 |
 | § 2 Abs. 3 | 12.01.2010 | 01.04.2010 | geändert | GS 37.4 |
+| § 2 Abs. 3 | 27.01.2015 | 01.01.2015 | geändert | GS 2015.004 |
+| § 2 Abs. 3, Bst. a. | 27.01.2015 | 01.01.2015 | eingefügt | GS 2015.004 |
+| § 2 Abs. 3, Bst. b. | 27.01.2015 | 01.01.2015 | eingefügt | GS 2015.004 |
+| § 2 Abs. 4 | 27.01.2015 | 01.01.2015 | eingefügt | GS 2015.004 |
 | § 3 | 21.03.2006 | 01.01.2006 | totalrevidiert | GS 35.909 |
 | § 3 Abs. 1 | 03.02.2009 | 01.01.2009 | geändert | GS 36.941 |
 | § 4 Abs. 2 | 03.02.2009 | 01.01.2009 | geändert | GS 36.941 |
 
-[^1]: SGS 211, GS 16.104
+[^1]: SGS 211, GS 36.0153
 [^2]: Honorarordnung 33, Erweiterung Oktober 2009.
-[^3]: SGS 211.57, GS 37.1
+[^3]: SGS 211.57, GS 37.0001
 [^4]: GS 26.870, SGS 211.55
