@@ -1,327 +1,506 @@
 ---
 jurisdiction: "NE"
 number: "802.105"
-title: "Règlement concernant les transports de patients et le service mobile d'urgence et de réanimation"
+title: "Règlement sur les soins préhospitaliers et les transports de patients"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/58603/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/58604/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11080"
 format: "pdf"
 ---
 
 802.105
-15
-octobre
-1998
+16
+février
+2015
 
 Règlement
-concernant les transports de patients
-et le service mobile d'urgence et de réanimation
+sur les soins préhospitaliers et les transports de patients
 
-Etat au
-er
-1 août 2013
-
-Le Conseil d’Etat de la République et Canton de Neuchâtel,
-vu la loi de santé du 6 février 19951), notamment ses articles 117 et 118;
-vu la loi sur l'aide aux institutions de santé, du 25 mars 19962);
-vu le préavis du Conseil de santé;
-sur la proposition de la conseillère d'Etat, cheffe du Département de la justice,
-de la santé et de la sécurité,
+Le Conseil d'Etat de la République et Canton de Neuchâtel,
+vu la loi de santé (LS) du 6 février 19951), notamment ses articles 116a à 118;
+vu le préavis du Conseil de santé, du 20 janvier 2015;
+sur la proposition du conseiller d'Etat, chef du Département des finances et de
+la santé,
 arrête:
 
-CHAPITRE PREMIER
+TITRE PREMIER
 Dispositions générales
 But
 
 Article premier Le présent règlement a pour but de fixer les principes
-d'organisation du service d'ambulances et du service mobile d'urgence et de
-réanimation (ci-après: SMUR), ainsi que d'assurer la qualité de
-l'acheminement de patients nécessitant des soins et des secours d'urgence.
+d'organisation et d'engagement des services d'ambulances et des services
+mobiles d'urgence et de réanimation (ci-après: SMUR) ainsi que les critères de
+qualité des soins préhospitaliers et des transports de patients.
 
-Autorisations
+Champ
+d'application
 
-Art. 2 1Chaque service d'ambulances et chaque SMUR doit être au bénéfice
-d'une autorisation d'exploiter qui fixe les conditions à respecter.
-2
+Art. 2 Le présent règlement s'applique aux interventions primaires et
+secondaires, urgentes ou programmées.
 
-Le non-respect des conditions fixées par l'autorisation ou leur modification
-peuvent entraîner un retrait de l'autorisation.
-Permanence et
-collaboration
+Définitions
 
-Art. 3 1Chaque service d'ambulances et chaque SMUR est tenu d'assurer la
-permanence dans son secteur d'intervention.
-2
+Art. 3 Au sens du présent règlement, on entend par:
+a) intervention primaire: prise en charge préhospitalière d'un patient sur le lieu
+même de l'événement avec, cas échéant, son transport vers un lieu
+approprié de soins;
+b) intervention secondaire: transfert d'un patient d'un établissement de soins à
+un autre.
 
-Les services d'ambulances et les SMUR collaborent entre eux.
+Niveaux
+d'interventions
+primaires
 
-Cas de
-catastrophe
+Art. 4 On distingue trois niveaux de priorité pour les interventions primaires,
+déterminés lors de l'appel:
+a) P1: départ immédiat, avec signaux prioritaires, pour des cas d'urgence avec
+probabilité d'atteinte des fonctions vitales;
+b) P2: départ immédiat, pour des cas d'urgence sans probabilité d'une atteinte
+des fonctions vitales;
+c) P3: départ autorisant un délai ou programmé.
 
-Art. 4 En cas d'accident particulièrement grave, de catastrophe ou de mise
-sur pied du Service sanitaire coordonné (SSC), tous les services d'ambulances
-et les SMUR peuvent être requis par les organes compétents de l'Organisation
-catastrophe neuchâteloise (ORCAN) ou du SSC.
+Niveaux
+d'interventions
+secondaires
 
-Département
-compétent
-
-Art. 53) 1Le Département des finances et de la santé (ci-après: le
-département) est chargé de la surveillance des services soumis au présent
-règlement.
+Art. 5 On distingue trois niveaux de priorité pour les interventions
+secondaires:
+a) S1: transfert, médicalisé ou non, d'un patient avec atteinte des fonctions
+vitales (avec ou sans signaux prioritaires);
 o
 
-FO 1998 N 80
+FO 2015 N 7
 1)
 RSN 800.1
-2)
-RSN 802.10
-3)
-Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
-de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
-er
-26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
 
 1
 
 802.105
+b) S2: transfert d'un patient, sans atteinte des fonctions vitales et dont le
+départ ne pourrait pas être différé;
+c) S3: transfert programmé d'un patient, sans atteinte des fonctions vitales.
+
+TITRE II
+Surveillance,
+coordination
+préhospitaliers
+
+et
+
+gouvernance
+
+des
+
+soins
+
+Département
+a) principe
+
+Art. 6 Le département en charge de la santé (ci-après : le département)
+surveille l'organisation et l'exploitation des soins préhospitaliers et des
+transports de patients.
+
+b) compétences
+
+Art. 7 Sur proposition des organes de la gouvernance, le département:
+a) approuve la planification stratégique des moyens préhospitaliers;
+b) octroie les autorisations d'exploiter des services préhospitaliers;
+c) approuve les tarifs et les modalités de facturation;
+d) préavise les projets de conventions intercantonales avec les partenaires.
+
+Gouvernance
+
+Art. 8 La gouvernance de l'organisation des soins préhospitaliers et des
+transports de patients est constituée de deux niveaux:
+a) un niveau stratégique par la Direction des urgences préhospitalières (ciaprès: DIRUP), organe de préavis pour le département;
+b) un niveau opérationnel par la Commission des urgences préhospitalières
+(ci-après: COMUP), organe de préavis pour la DIRUP.
+
+CHAPITRE PREMIER
+Direction des urgences préhospitalières (DIRUP)
+Composition
+
+Art. 9 La DIRUP est composée:
+– d'un représentant du département;
+– des représentants des communes qui abritent un service d'ambulances;
+– d'un représentant de l'Association des communes neuchâteloises;
+– d'un représentant de la direction de l'Hôpital neuchâtelois (HNE);
+– d'un représentant du département en charge de la sécurité avec voix
+consultative.
+
+Tâches
+
+Art. 10 La DIRUP a pour tâches notamment de:
+a) proposer une planification stratégique des moyens préhospitaliers en vue
+de répondre adéquatement aux besoins quotidiens de la population ou lors
+des évènements extraordinaires;
+b) préaviser pour le département les autorisations d'exploiter des services
+préhospitaliers;
+c) déterminer le budget et la participation globale des communes au déficit des
+services préhospitaliers;
+
 2
 
-Il est compétent pour délivrer ou retirer les autorisations d'exploiter.
+802.105
+d) négocier les tarifs et les modalités de facturation par le biais de
+conventions;
+e) conclure des conventions avec les partenaires dans le cadre fixé par le
+département, notamment avec la centrale sanitaire d'alarme et
+d'engagement (ci-après: Centrale 144);
+f) proposer des adaptations de la législation en vigueur;
+g) nommer le président de la COMUP;
+h) statuer sur les propositions de la COMUP pour les objets de sa
+compétence;
+i) confier à la COMUP l'étude de dossiers particuliers.
+Organisation
+interne
+
+Art. 11
+
+1
+
+La DIRUP est présidée par le représentant du département.
+
+2
+
+La DIRUP s'organise elle-même et élabore son propre règlement de
+fonctionnement, qui prévoit notamment un bureau exécutif composé au
+minimum du président et d'un représentant des communes.
+3
+
+Elle est convoquée par le président aussi souvent que nécessaire, au
+minimum deux fois par année.
+4
+
+La DIRUP peut faire appel à des experts externes dont le financement est
+assumé par le département.
+5
+
+Le secrétariat est assuré par le service cantonal de la santé publique (SCSP).
+
+CHAPITRE II
+Commission des urgences préhospitalières (COMUP)
+Composition
+
+Art. 12 La COMUP est composée:
+– d'un médecin urgentiste de l'HNE;
+– d'un représentant de chaque service d'ambulances autorisé;
+– d'un représentant de la Centrale 144;
+– d'un représentant de la Police cantonale (Pone) avec voix consultative;
+– d'un représentant du SCSP, avec voix consultative;
+– d'un représentant de l'Etablissement cantonal d'assurance et de prévention
+(ECAP), avec voix consultative;
+– d'un représentant du service de la sécurité civile et militaire (SSCM) pour
+l'ORCCAN, avec voix consultative.
+
+Tâches
+
+Art. 13 La COMUP a pour tâches notamment de:
+a) veiller au bon fonctionnement des services qui assurent les soins
+préhospitaliers et les transports de patients, selon les directives de
+l'Interassociation de sauvetage (ci-après: IAS);
+b) proposer des directives de fonctionnement spécifiques pour assurer une
+prise en charge de qualité des interventions primaires et secondaires;
+c) approuver les protocoles d'actes médicaux délégués et veiller à leur
+application uniforme dans les services d'ambulances;
+
+3
+
+802.105
+d) fixer les objectifs et les exigences de la formation continue du personnel des
+services;
+e) définir et analyser les données relatives aux interventions primaires et
+secondaires nécessaires à la planification des moyens préhospitaliers et de
+leur financement;
+f) proposer à la DIRUP tout aménagement de l'organisation des soins
+préhospitaliers et des transports de patients;
+g) définir les exigences sanitaires à mettre en place par tout organisateur
+d'une manifestation importante et les modalités d'information, notamment à
+la Centrale 144;
+h) soumettre à la DIRUP tout objet qui ne serait pas de sa compétence.
+Désignation
+
+Art. 14 Chaque membre est désigné par l'institution qu'il représente.
+
+Rémunération
+
+Art. 15 Chaque institution assure la rémunération de son représentant.
+
+Organisation
+interne
+
+Art. 16 1Au besoin, l'organisation de la COMUP fait l'objet d'un règlement
+validé par la DIRUP.
+2
+
+Le président est un représentant des services d'ambulances autorisés ou un
+médecin urgentiste de l'HNE. Il est nommé par la DIRUP.
+3
+
+La COMUP peut constituer des sous-commissions ad hoc et y associer des
+spécialistes externes pour traiter de sujets spécifiques.
+4
+
+Elle est convoquée par son président en fonction des besoins.
+
+CHAPITRE III
+Service cantonal de la santé publique (SCSP)
+Tâches
+
+Art. 17 Le SCSP a pour tâches:
+a) d'assurer le secrétariat de la DIRUP;
+b) d'assurer la coordination entre la DIRUP et le département;
+c) d'assurer le suivi des préavis de la DIRUP;
+d) de constituer les dossiers en vue de l'établissement des décisions relatives
+aux autorisations d'exploiter des services d'ambulances et des SMUR
+transmis par la DIRUP;
+e) de coordonner la récupération des données fournies par les partenaires;
+f) d'établir les budgets et le suivi financier des objets de la compétence du
+département.
+
+4
+
+802.105
+TITRE III
+Partenaires des soins préhospitaliers
+CHAPITRE PREMIER
+Centrale sanitaire d'alarme et d'engagement (Centrale 144)
+Principes
+
+Art. 18 1La Centrale 144 traite toute intervention primaire demandée, soit par
+appel direct, soit par un autre canal.
+2
+
+La Centrale 144 organise les transports secondaires.
+
+3
+
+Elle engage les moyens appropriés en fonction du niveau de priorité qu'elle
+aura déterminé, au sens des articles 4 et 5 du présent règlement.
+4
+
+Les modalités d'engagement sont fixées par la COMUP y compris pour faire
+face à un évènement majeur, une crise ou une catastrophe, les dispositions
+cantonales en matière de protection de la population sont réservées.
+Reconnaissance
+
+Art. 19 La Centrale 144 bénéficie d'une reconnaissance de l'IAS.
+
+CHAPITRE II
+Services d'ambulances et services mobiles d'urgence et de
+réanimation (SMUR)
+Généralités
+Autorisation
+a) principe
+
+Art. 20 1Chaque service d'ambulances et chaque SMUR doit être au bénéfice
+d'une autorisation d'exploiter délivrée par le département.
+2
+
+L'autorisation est assortie de charges et de conditions et peut être limitée
+dans le temps.
+3
+
+L'autorisation est intransmissible.
+
+4Le
+
+non-respect des conditions fixées par l'autorisation ou leur modification
+peuvent entraîner un retrait de l'autorisation.
+b) contenu de
+l'autorisation
+
+Art. 21 L'autorisation fixe notamment :
+– le détenteur de l'autorisation;
+– le responsable d'exploitation;
+– le médecin responsable;
+– le nombre d'équipages à disposition de la Centrale 144;
+– le nombre de véhicules et leur équipement à disposition de la Centrale 144;
+– les modalités de fonctionnement avec la Centrale 144, définies par la
+COMUP;
+– la mise à disposition des moyens spécifiques en cas d'évènement majeur,
+de crise ou de catastrophe, en particulier la mise à disposition
+d'ambulanciers chefs des secours (ACS) et de médecins chefs des secours
+(MCS);
+– les exigences liées à la formation continue;
+– toutes autres exigences propres au service.
+
+5
+
+802.105
+c) devoir
+d'annonce
+
+Art. 22 Tout changement ayant une incidence sur l'autorisation nécessite une
+nouvelle autorisation et doit être annoncée dans un délai de 15 jours au SCSP.
 
 Tarifs
 
-Art. 6 1Les prestations des services d'ambulances et des SMUR font l'objet
-de tarifs valables sur le plan cantonal.
-2
+Art. 23 Les services appliquent les tarifs approuvés par le département.
 
-Ces tarifs sont soumis pour approbation au service de la santé publique.
+Transmission
+d'informations
 
-CHAPITRE 24)
-Secteurs
-d'intervention
+Art. 24 Les services communiquent au SCSP les informations requises par la
+COMUP.
 
-Art. 75) 1Le canton est divisé en trois secteurs régionaux d'intervention qui
-disposent, chacun, d'un service public d'ambulances et d'un SMUR.
-2
-
-Chaque commune est rattachée au secteur régional d'intervention:
-
-a) secteur 1: districts de Neuchâtel, de Boudry et du Val-de-Ruz;
-b) secteur 2: district du Val-de-Travers;
-c) secteur 3: districts de La Chaux-de-Fonds et du Locle.
-3
-
-L'autorisation d'exploiter fixe le secteur d'intervention auquel le service
-autorisé est rattaché.
-
-CHAPITRE 26)
 Ambulances
-Services publics
-d'ambulances
-
-Art. 87)
-
-Convention avec
-les communes
-
-Art. 9 1Le service public d'ambulances passe, avec chaque commune faisant
-partie de son secteur d'intervention, une convention déterminant les
-engagements réciproques de chacune des parties.
-2
-
-Les conventions sont soumises au service de la santé publique pour
-approbation.
-Délégation de
-tâches
-
-Art. 108) 1Les services publics d'ambulances peuvent déléguer des tâches à
-d'autres services publics ou privés. Les conditions de collaboration sont fixées
-dans le cadre d'un contrat de délégation.
-2
-
-Le contrat de délégation et ses éventuelles modifications doivent être soumis
-à l'approbation du département qui délivrera l'autorisation d'exploiter. Cette
-autorisation d'exploiter devient caduque lorsque le contrat de délégation est
-dénoncé par l'une ou l'autre des parties.
-3
-
-Les services publics d'ambulances déterminent en outre les collaborations
-interrégionales et l'entraide.
-Priorités
-
-Art. 11 Les services publics d'ambulances assurent en priorité les transports
-urgents à l'intérieur de leur secteur.
-
-4)
-5)
-6)
-7)
-8)
-
-2
-
-er
-
-Abrogé par A du 14 juin 2006 (FO 2006 N° 45) avec effet rétroactif au 1 juin 2006
-er
-Teneur selon A du 14 juin 2006 (FO 2006 N° 45) avec effet rétroactif au 1 juin 2006
-er
-Introduit par A du 14 juin 2006 (FO 2006 N° 45) avec effet rétroactif au 1 juin 2006
-er
-Abrogé par A du 14 juin 2006 (FO 2006 N° 45) avec effet rétroactif au 1 juin 2006
-er
-Teneur selon A du 14 juin 2006 (FO 2006 N° 45) avec effet rétroactif au 1 juin 2006
-
-802.105
 Organisation
 
-Art. 12 1Chaque service, public ou privé, doit disposer de l'infrastructure et
-des équipements lui permettant d'assurer les interventions et la maintenance
-relatives à son secteur ainsi que les tâches confiées.
+Art. 25 1Le nombre et l'emplacement des services d’ambulances sont fixés
+par le département sur proposition de la DIRUP en tenant compte notamment
+des normes IAS.
 2
 
-Il doit disposer d'un médecin responsable du service des ambulances, dont
-les tâches sont fixées par un cahier des charges édicté par le service de la
-santé publique.
-Véhicules:
+Les modalités de fonctionnement des services d'ambulances sont définies par
+la COMUP dans le cadre fixé à l'article 13 du présent règlement.
+Service
+d'ambulances
+
+Art. 26 1Chaque service d'ambulances, public ou privé, doit disposer de
+l'infrastructure et des équipements lui permettant d'assurer les interventions
+qui lui sont confiées.
+2
+
+Il doit bénéficier de la reconnaissance de l'IAS.
+
+3Il dispose d'un médecin responsable, autorisé à exercer dans le canton, dont
+
+les tâches sont fixées par un cahier des charges édicté par le SCSP.
+Véhicules
 a) équipements
 
-Art. 13 1Pour être immatriculées comme telles, les ambulances doivent
+Art. 27 1Pour être immatriculées comme telles, les ambulances doivent
 répondre aux exigences fixées par la loi sur la circulation routière.
-2
+2Elles
 
-Elles doivent être pourvues des équipements dont la liste est fixée par le
-service de la santé publique, sur la base des directives de l'Interassociation
-suisse de sauvetage (IAS).
-3
+doivent être pourvues des équipements nécessaires à remplir les
+missions des services d'ambulances, sur la base des directives de l’IAS et de
+la COMUP.
+3Leur équipement doit être maintenu en parfait état de fonctionnement et de
 
-Leur équipement doit être maintenu en parfait état de fonctionnement et de
 propreté.
 b) affectation
 
-Art. 14 Les ambulances ne peuvent être affectées à d'autres tâches que
-celles découlant d'une mission sanitaire.
+Art. 28 Les ambulances ne peuvent être affectées à d'autres tâches que
+celles découlant d'une mission de secours et d'assistance sanitaire.
 
 c) compatibilité
 
-Art. 15 Les services d'ambulances garantissent la compatibilité de leurs
+Art. 29 Les services d'ambulances garantissent la compatibilité de leurs
 équipements entre eux et avec les hôpitaux.
 
 Personnel
 
-Art. 169) 1Chaque ambulance en service compte un équipage composé au
-minimum de deux personnes au bénéfice d'une formation sanitaire reconnue
-par le département.
-2
+Art. 30 1Chaque ambulance en service compte un équipage conforme aux
+directives de l'IAS.
+2La COMUP veille à assurer, sur la base des directives de l'IAS, les exigences
 
-Le département fixe, sur préavis de la Fédération neuchâteloise des Services
-d'Urgence Santé (FNSUS), les exigences minimales de formation et les
-protocoles médicaux délégués.
-3
+minimales de formation et approuve les protocoles d'actes médicaux délégués.
+3Le
 
-Le personnel des services d'ambulances est soumis à l'obligation de
-formation continue selon les critères fixés par le département, sur préavis de la
-FNSUS.
+personnel des services d'ambulances est soumis à l'obligation de
+formation continue.
 Délégation d'actes
 médicaux
 
-Art. 17 La délégation d'actes médicaux à l'ambulancier est de la compétence
-du médecin responsable du service d'ambulances et ne peut être accordée
-qu'aux ambulanciers ayant la formation de base complétée des cours de
-mesures d'urgence avancées.
+6
 
-CHAPITRE 3
-Services mobiles d'urgence et de réanimation
-Secteurs
-d'intervention
-
-Art. 1810)
-
-1
-
-Trois SMUR sont organisés pour couvrir les besoins du canton.
-
-2
-
-Chaque SMUR est exploité par un hôpital public, selon les directives du
-département et la répartition suivante:
-
-9)
-10)
-
-er
-
-Teneur selon A du 14 juin 2006 (FO 2006 N° 45) avec effet rétroactif au 1 juin 2006
-er
-Teneur selon A du 14 juin 2006 (FO 2006 N° 45) avec effet rétroactif au 1 juin 2006
-
-3
+Art. 31 1Les actes médicaux délégués font l'objet de protocoles définis par la
+COMUP.
 
 802.105
-a) secteur 1: Hôpital Pourtalès, Neuchâtel;
-b) secteur 2: Hôpital de Couvet.
-c) secteur 3: Hôpital de La Chaux-de-Fonds;
-3
-
-Les SMUR déterminent en outre les collaborations interrégionales et
-l'entraide.
-Organisation
-
-Art. 1911) 1L'hôpital organise son SMUR et garantit le fonctionnement de ce
-service avec du personnel compétent, formé à la médecine d'urgence, et
-l'équipement nécessaire.
 2
 
-Il désigne un médecin responsable du SMUR, dont les tâches sont fixées par
-un cahier des charges édicté par le service de la santé publique.
+Seuls les ambulanciers diplômés ou ayant été dûment autorisés par le
+médecin responsable peuvent appliquer les protocoles.
 3
 
-Abrogé
+Le médecin responsable du service d'ambulance répond de l'application des
+protocoles.
+
+Services mobiles d'urgence et de réanimation (SMUR)
+Définition
+
+Art. 32 Le SMUR est un moyen de renforcement médical. Chaque véhicule
+SMUR est desservi par un équipage comprenant un médecin formé aux
+urgences préhospitalières et un infirmier ou un ambulancier.
+
+Organisation
+
+Art. 33 Les modalités de fonctionnement des SMUR sont définies par la
+COMUP, en accord avec l'HNE qui en assume l'exploitation.
+
+Véhicule
+
+Art. 34 Chaque SMUR dispose d'un véhicule réservé à cet effet et équipé de
+manière à pouvoir remplir les missions qui lui sont octroyées. La COMUP
+édicte des directives si nécessaire.
+
+TITRE IV
+Financement
+Répartition des
+charges
+financières
+
+Art. 35 1Les coûts liés aux prestations fournies par la Centrale 144 sont
+financés par le département.
+2
+
+Le déficit global d'exploitation des services d'ambulances est à la charge des
+communes. Il est réparti entre elles selon le principe de la mutualisation.
+3
+
+Les déficits d'exploitation des SMUR sont à la charge d'HNE.
 
 4
 
-Pour répondre aux besoins, le SMUR peut faire appel à la collaboration de
-médecins non-hospitaliers, qui fonctionnent comme médecins d'urgence selon
-le cahier des charges édicté par le service de la santé publique et disposent de
-la formation requise.
-Véhicule
+Les frais de fonctionnement de la DIRUP sont à la charge du département.
 
-Art. 20 Chaque SMUR dispose d'un véhicule réservé à cet effet et équipé
-selon les directives du service de la santé publique.
+5
 
-Assurances
+Les frais de fonctionnement de la COMUP, notamment le recours à des
+spécialistes externes, sont à la charge des communes.
+6
 
-Art. 21 L'hôpital exploitant un SMUR inclut dans ses assurances la
-couverture de ce service et de ses collaborateurs internes et externes.
+Les frais de formation continue du personnel des services d'ambulances
+autorisés sont à la charge des communes.
 
-CHAPITRE 4
+TITRE V
 Dispositions transitoires et finales
-Dispositions
-transitoires
+Disposition
+transitoire
 
-Art. 22 Les services d'ambulances et les SMUR ont jusqu'au 31 janvier 1999
-pour solliciter l'autorisation d'exploiter et disposent d'un délai de 2 ans pour
-être conformes aux prescriptions du présent règlement.
+Art. 36 1Les services d'ambulances qui ne répondraient pas déjà aux
+exigences du présent règlement au sens de l'article 26, alinéa 2 et 30, alinéa 1,
+bénéficient d'un délai de trois ans dès l'entrée en vigueur du présent règlement
+pour se mettre en conformité.
+2
+
+Le département fixe les exigences à respecter durant ce délai.
+
+Abrogation
+
+Art. 37 Le présent règlement abroge le règlement concernant les transports
+de patients et le service mobile d'urgence et de réanimation, du 15 octobre
+19982) et ses directives.
+
+2)
+
+FO 1998 N° 80
+
+7
+
+802.105
 
 Entrée en vigueur
+différée
 
-Art. 23
+8
 
-1
-
-Le présent règlement entrera en vigueur le 1er janvier 1999.
-
+Art. 38 1Le présent règlement entre en vigueur le 1er janvier 2015.
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
-
-11)
-
-4
-
-er
-
-Teneur selon A du 14 juin 2006 (FO 2006 N° 45) avec effet rétroactif au 1 juin 2006
