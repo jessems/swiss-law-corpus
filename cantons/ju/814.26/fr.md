@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "814.26"
 title: "Décret concernant les subventions de l'Etat en faveur de l'élimination des eaux usées et des déchets ainsi que de l'approvisionnement en eau"
 lang: "fr"
-version: "1999-07-01"
-source: "https://www.lexfind.ch/tolv/49921/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/49923/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9427"
 format: "pdf"
 ---
@@ -15,6 +15,7 @@ Décret
 concernant les subventions de l'Etat en faveur de
 l'élimination des eaux usées et des déchets ainsi
 que de l'approvisionnement en eau
+(Abrogé le 28 octobre 2015, avec effet au 1er février 2016)
 du 6 décembre 1978
 
 L'Assemblée constituante de la République et Canton du Jura,
@@ -132,9 +133,8 @@ d'installations que la commune aurait l'obligation légale d'établir.
 S'il s'agit d'installations projetées par des associations de communes, le
 montant des subventions est calculé pour chacune des communes
 séparément, à moins d'une disposition contraire de la loi.
-Accomplissemen
-t de tâches de
-l'Etat
+Accomplissement de tâches
+de l'Etat
 
 Art. 7 Pour les ouvrages et installations établis par des communes ou des
 particuliers et servant à l'accomplissement de tâches spéciales de l'Etat dans
@@ -418,13 +418,19 @@ Renouvellement
 Art. 27 En cas de renouvellement d'installations pour lesquelles il a déjà été
 versé une subvention de l'Etat, il n'est accordé de subvention nouvelle que
 dans la mesure où l'installation se trouve agrandie.
-SECTION 5 : Dispositions finales
+SECTION 5 : Dispositions transitoires et finales12)
+
+Moratoire
+
+Art. 27a13) Les requêtes de subvention déposées à partir du 1er janvier 2015
+sont suspendues jusqu’à l’entrée en vigueur de la nouvelle législation relative
+à la gestion des eaux, mais au plus tard jusqu’au 31 décembre 2016.
 
 Dispositions
-d'exécution
+d’exécution
 
 Art. 28 Le Gouvernement édicte les dispositions nécessaires en vue de
-l'exécution du présent décret.
+l’exécution du présent décret.
 
 Entrée en
 vigueur
@@ -437,35 +443,6 @@ AU NOM DE L'ASSEMBLEE CONSTITUANTE
 DE LA REPUBLIQUE ET CANTON DU JURA
 Le président : François Lachat
 Le secrétaire général : Joseph Boinay
-
-1)
-
-Voir actuellement la loi fédérale du 24 janvier 1991 sur la protection des eaux (LEaux) (RS
-814.20)
-2)
-RSJU 101
-3)
-RSJU 752.41
-4)
-RS 814.201
-5)
-Nouvelle dénomination selon le décret d'organisation du Gouvernement et de
-l'administration cantonale du 25 octobre 1990, en vigueur depuis le 15 janvier 1991 (RSJU
-172.111)
-6)
-RSJU 814.21
-7)
-RSJU 651
-8)
-Nouvelle teneur selon le ch. I du décret du 3 décembre 1981
-9)
-Abrogé par l'art. 19 du décret du 24 mars 1999 sur le financement de la gestion des
-er
-déchets, en vigueur depuis le 1 juillet 1999 (RSJU 814.015.6)
-10)
-RS 910.1
-11) er
-1 janvier 1979
 
 8
 
@@ -630,4 +607,41 @@ jusqu'à 250
 1,3
 0
 
+1)
+
+Voir actuellement la loi fédérale du 24 janvier 1991 sur la protection des eaux (LEaux) (RS
+814.20)
+2)
+RSJU 101
+3)
+RSJU 752.41
+4)
+RS 814.201
+5)
+Nouvelle dénomination selon le décret d'organisation du Gouvernement et de
+l'administration cantonale du 25 octobre 1990, en vigueur depuis le 15 janvier 1991 (RSJU
+172.111)
+6)
+RSJU 814.21
+7)
+RSJU 651
+8)
+Nouvelle teneur selon le ch. I du décret du 3 décembre 1981
+9)
+Abrogé par l'art. 19 du décret du 24 mars 1999 sur le financement de la gestion des
+déchets, en vigueur depuis le 1er juillet 1999 (RSJU 814.015.6)
+10)
+RS 910.1
+11) er
+1 janvier 1979
+12)
+Nouvelle teneur selon le ch. I du décret du 17 décembre 2014, en vigueur depuis le 1er
+janvier 2015
+13)
+Introduit par le ch. I du décret du 17 décembre 2014, en vigueur depuis le 1er janvier 2015
+
 11
+
+814.26
+
+12
