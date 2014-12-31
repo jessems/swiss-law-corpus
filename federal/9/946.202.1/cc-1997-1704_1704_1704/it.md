@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/1704_1704_1704"
 title: "Ordinanza del 25 giugno 1997 sull'esportazione, l'importazione e il transito dei beni utilizzabili a fini civili e militari e dei beni militari speciali (Ordinanza sul controllo dei beni a duplice impiego, OBDI)"
 short: "OBDI"
 lang: "it"
-version: "2014-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1704_1704_1704/20140901/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1704_1704_1704-20140901-it-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1704_1704_1704/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1704_1704_1704-20150101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ e dei beni militari speciali
 946.202.1
 
 (Ordinanza sul controllo dei beni a duplice impiego, OBDI)
-del 25 giugno 1997 (Stato 1° settembre 2014)
+del 25 giugno 1997 (Stato 1° gennaio 2015)
 
 Il Consiglio federale svizzero,
 visti gli articoli 2 capoverso 2, 11 e 22 capoverso 1 della legge del
@@ -354,7 +354,6 @@ Rifiuto del permesso generale d’esportazione
 1 Il PGO e il PGS sono rifiutati se:
 
 a.
-
 16
 17
 18
@@ -362,7 +361,6 @@ a.
 20
 
 vi è un motivo di rifiuto secondo l’articolo 6; o
-
 Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
 (RU 2002 349).
 Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
@@ -857,16 +855,15 @@ Le mod. possono essere consultate alla RU 1997 1704 e 2002 349.
 O sul controllo dei beni a duplice impiego
 
 946.202.1
-Allegati 1 – 358
-(art. 3 cpv. 1)
+Allegati 1 e 258
 
 58
 
-I testi di questi all. non sono pubblicati né nella RU né nella RS (vedi RU 2012 1773 4353 e
-2014 2507). Il testo degli all. 1–3 può essere ordinato presso la SECO,
-Controlli all’esportazione, Holzikofenweg 36, 3003 Berna, oppure consultato al sito
-www.seco.admin.ch > Temi > Politica economica esterna > Controlli delle esportazioni >
-Prodotti industriali.
+I testi di questi all. non sono pubblicati né nella RU né nella RS (vedi RU 2014 4553). Il
+testo degli all. 1 e 2 possono essere ottenuti gratuitamente presso la SECO, Controlli
+all’esportazione, Holzikofenweg 36, 3003 Berna, oppure consultati gratuitamente sul sito
+Internet della SECO: www.seco.admin.ch >Temi > Politica economica esterna > Controlli
+delle esportazioni > Prodotti industriali
 
 13
 
@@ -874,7 +871,22 @@ Prodotti industriali.
 
 Commercio con l’estero
 
-Allegato 459
+Allegato 359
+
+59
+
+14
+
+Il testo di questo all. non é pubblicati né nella RU né nella RS (vedi RU 2012 1773,
+2014 2507). Il testo dell’all. 3 può essere ordinato presso la SECO, Controlli
+all’esportazione, Holzikofenweg 36, 3003 Berna, oppure consultato gratuitamente
+sul sito Internet della SECO: www.seco.admin.ch > Temi > Politica economica esterna >
+Controlli delle esportazioni > Prodotti industriali
+
+O sul controllo dei beni a duplice impiego
+
+946.202.1
+Allegato 460
 (art. 8 e 13)
 
 Elenco degli Stati di cui agli articoli 8 e 13
@@ -908,25 +920,28 @@ Turchia
 Ucraina
 Ungheria
 
-59
-
-14
+60
 
 Nuovo testo giusta il n. I dell’O del DEFR del 1° lug. 2005, in vigore dal 1° ago. 2005
 (RU 2005 3537).
 
-O sul controllo dei beni a duplice impiego
+15
 
 946.202.1
-Allegato 560
+
+Commercio con l’estero
+
+Allegato 561
 (art. 3 cpv. 1)
 
 Beni non soggetti ai controlli delle esportazioni concordati
 a livello internazionale
 
-60
 61
 62
+63
+
+16
 
 1.
 
@@ -935,11 +950,11 @@ munizioni conformemente alla legge del 20 giugno 1997 sulle armi che non
 sono soggetti alla legislazione sul materiale bellico e neppure all’allegato 3
 della presente ordinanza. Fanno eccezione, nel commercio non professionale,
 pugnali e coltelli conformemente all’articolo 7 capoverso 2 dell’ordinanza del
-21 settembre 199861 sulle armi.
+21 settembre 199862 sulle armi.
 
 2.
 
-Esplosivi e polvere esplosiva conformemente alla legge del 25 marzo 197762
+Esplosivi e polvere esplosiva conformemente alla legge del 25 marzo 197763
 sugli esplosivi che non sono soggetti alla legislazione sul materiale bellico e
 agli allegati 2 e 3 della presente ordinanza.
 
@@ -953,55 +968,50 @@ Introdotto dal n. II cpv. 3 dell’O del 21 nov. 2001, in vigore dal 1° mar. 20
 all. 4 n. 11. RU 2008 5525 allegato n. I 1]. Vedi ora l’O del 12 lug. 2008 (RS 514.541).
 RS 941.41
 
-15
+O sul controllo dei beni a duplice impiego
 
 946.202.1
-
-Commercio con l’estero
-
-Allegato 663
+Allegato 664
 (art. 13 cpv. 4)
 
 Accordi di associazione alla normativa di Schengen
 Gli accordi di associazione alla normativa di Schengen comprendono:
 
-63
 64
 65
 66
 67
 68
-
-16
+69
 
 a.
 
-l’Accordo del 26 ottobre 200464 tra la Confederazione Svizzera, l’Unione
+l’Accordo del 26 ottobre 200465 tra la Confederazione Svizzera, l’Unione
 europea e la Comunità europea riguardante l’associazione della Svizzera
 all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen
 (AAS);
 
 b.
 
-l’Accordo del 26 ottobre 200465 sotto forma di scambio di lettere tra il Consiglio dell’Unione europea e la Confederazione Svizzera concernente i comitati che assistono la Commissione europea nell’esercizio dei suoi poteri
+l’Accordo del 26 ottobre 200466 sotto forma di scambio di lettere tra il Consiglio dell’Unione europea e la Confederazione Svizzera concernente i comitati che assistono la Commissione europea nell’esercizio dei suoi poteri
 esecutivi;
 
 c.
 
-l’Accordo del 17 dicembre 200466 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo
+l’Accordo del 17 dicembre 200467 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo
 sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda di asilo presentata
 in Svizzera, in Islanda o in Norvegia;
 
 d.
 
-l’Accordo del 28 aprile 200567 tra la Confederazione Svizzera e il Regno di
+l’Accordo del 28 aprile 200568 tra la Confederazione Svizzera e il Regno di
 Danimarca sull’attuazione, l’applicazione e lo sviluppo delle parti dell’acquis
 di Schengen basate sulle disposizioni del titolo IV del Trattato che istituisce la
 Comunità europea;
 
 e.
 
-il Protocollo del 28 febbraio 200868 tra la Confederazione Svizzera, l’Unione
+il Protocollo del 28 febbraio 200869 tra la Confederazione Svizzera, l’Unione
 europea, la Comunità europea e il Principato del Liechtenstein sull’adesione
 del Principato del Liechtenstein all’accordo tra la Confederazione Svizzera,
 l’Unione europea e la Comunità europea riguardante l’associazione della
@@ -1014,3 +1024,11 @@ RS 0.362.1
 RS 0.362.32
 RS 0.362.33
 RS 0.362.311
+
+17
+
+946.202.1
+
+18
+
+Commercio con l’estero
