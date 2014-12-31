@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/538"
 title: "Verordnung vom 27. Juni 2007 über Diplome, Ausbildung, Weiterbildung und Berufsausübung in den universitären Medizinalberufen (Medizinalberufeverordnung, MedBV)"
 short: "MedBV"
 lang: "de"
-version: "2013-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/538/20130901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-538-20130901-de-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/538/20150101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-538-20150101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ universitären Medizinalberufen
 811.112.0
 
 (Medizinalberufeverordnung, MedBV)1
-vom 27. Juni 2007 (Stand am 1. September 2013)
+vom 27. Juni 2007 (Stand am 1. Januar 2015)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 5 Absätze 2 und 3, 18 Absatz 3, 25 Absatz 2, 33 Absatz 3,
@@ -56,6 +56,10 @@ a.
 
 Praktische Ärztin oder Praktischer Arzt nach Anhang 1;
 
+b.
+
+Fachärztin oder Facharzt in einem Bereich nach Anhang 1;
+
 AS 2007 4055
 1
 Eingefügt durch Ziff. I der V vom 17. Nov. 2010, in Kraft seit 1. Jan. 2011
@@ -70,10 +74,6 @@ SR 172.010
 811.112.0
 
 Medizinalpersonen
-
-b.
-
-Fachärztin oder Facharzt in einem Bereich nach Anhang 1;
 
 c.
 
@@ -112,7 +112,7 @@ Anlage III Anhang K des Übereinkommens vom 4. Januar 19606 zur Errichtung der E
 
 2 Diplome werden von der Medizinalberufekommission, Ressort Ausbildung, Wei-
 
-terbildungstitel von der Medizinalberufekommission, Ressort Weiterbildung, anerkannt.–
+terbildungstitel von der Medizinalberufekommission, Ressort Weiterbildung, anerkannt.
 3–4 …8
 
 Art. 59
@@ -148,8 +148,7 @@ und die Nachprüfung der Berufsqualifikationen von Dienstleistungserbringerinnen
 Fassung gemäss Anhang 2 Ziff. 2 der Prüfungsverordnung MedBG vom 26. Nov. 2008,
 in Kraft seit 1. Jan. 2009 (AS 2008 6007).
 
-Diplome, Ausbildung, Weiterbildung und Berufsausübung
-in den universitären Medizinalberufen
+Medizinalberufeverordnung
 
 811.112.0
 
@@ -249,54 +248,28 @@ Periodische Prüfung der anerkannten Studiengänge in Chiropraktik
 1 Das EDI prüft, ob die internationalen Qualitätsstandards, welche der Akkreditie-
 
 rung der anerkannten Studiengänge in Chiropraktik zugrunde liegen, den Qualitätsanforderungen des MedBG entsprechen. Dazu vergleicht es die internationalen
-Qualitätsstandards mit den Standards, welche das Organ für Akkreditierung und
-Qualitätssicherung nach Artikel 7 Absatz 2 Buchstabe a des Universitätsförderungsgesetzes vom 8. Oktober 199912 gemäss den Vorgaben des MedBG erarbeitet hat.
+Qualitätsstandards mit den Standards, welche die Schweizerische Akkreditierungsagentur nach Artikel 22 des Hochschulförderungs- und -koordinationsgesetzes vom
+30. September 201112 gemäss den Vorgaben des MedBG erarbeitet hat.13
 2 Die Überprüfung findet mindestens alle sieben Jahre statt.
 
 2. Abschnitt: Ausbildung
-Art. 8
-
-Schweizerischer Akkreditierungsrat
-
-1 Der Schweizerische Akkreditierungsrat ist die von der Trägerschaft der Ausbil-
-
-dungsinstitution unabhängige Akkreditierungsinstanz für die Akkreditierung der
-Studiengänge der universitären Medizinalberufe im Sinne von Artikel 47 Absatz 1
-MedBG.
-2 Der Schweizerische Akkreditierungsrat besteht aus fünf Mitgliedern. Seine Zusam-
-
-mensetzung soll eine angemessene Vertretung von Fachleuten aus Kreisen der Lehre
-und Wissenschaft im Bereich der universitären Medizinalberufe gewährleisten.
-3 Er gibt sich ein Geschäftsreglement, das dem EDI zur Genehmigung vorzulegen
-
-ist. Darin regelt er namentlich seine Zusammensetzung, Organisation sowie das
-Verfahren seiner Beschlussfassung.
-4 Die
-
-Betriebskosten des Schweizerischen Akkreditierungsrats werden bis zum
-Inkrafttreten des Hochschulförderungs- und Koordinationsgesetzes vom Bund
-finanziert.
-
-5 Das EDI erlässt Ausführungsbestimmungen zu den Grundsätzen und dem Verfah-
-
-ren der Akkreditierung der Studiengänge sowie die Qualitätsstandards, welche die
-spezifischen Akkreditierungskriterien für jeden universitären Medizinalberuf konkretisieren.
+International anerkannte Akkreditierungsinstitution für
+Studiengänge14
+Art. 815
 Art. 9
 
-International anerkannte Akkreditierungsinstitution für Studiengänge
+…16
 
 Eine Akkreditierungsagentur gilt als international anerkannte Akkreditierungsinstitution gemäss Artikel 48 Absatz 1 MedBG, wenn sie namentlich folgende Kriterien
 erfüllt:
+
 12
+13
+14
+15
+16
 
 4
-
-SR 414.20
-
-Diplome, Ausbildung, Weiterbildung und Berufsausübung
-in den universitären Medizinalberufen
-
-811.112.0
 
 a.
 
@@ -314,12 +287,24 @@ d.
 
 Sie muss über Kenntnisse des sie betreffenden schweizerischen Medizinalberufes und des schweizerischen Hochschulsystems verfügen;
 
+SR 414.20
+Fassung gemäss Anhang Ziff. 3 der V vom 12. Nov. 2014 zum Hochschulförderungs- und
+-koordinationsgesetz, in Kraft seit 1. Jan. 2015 (AS 2014 4137).
+Fassung gemäss Anhang Ziff. 3 der V vom 12. Nov. 2014 zum Hochschulförderungs- und
+-koordinationsgesetz, in Kraft seit 1. Jan. 2015 (AS 2014 4137).
+Aufgehoben durch Anhang Ziff. 3 der V vom 12. Nov. 2014 zum Hochschulförderungsund -koordinationsgesetz, mit Wirkung seit 1. Jan. 2015 (AS 2014 4137).
+Aufgehoben durch Anhang Ziff. 3 der V vom 12. Nov. 2014 zum Hochschulförderungsund -koordinationsgesetz, mit Wirkung seit 1. Jan. 2015 (AS 2014 4137).
+
+Medizinalberufeverordnung
+
 e.
+
+811.112.0
 
 Sie muss die im nationalen und internationalen Raum gängigen und anerkannten Standards zur Überprüfung der Qualität von Akkreditierungsagenturen erfüllen, sofern diese nicht den Bestimmungen des MedBG widersprechen.
 
 3. Abschnitt: Weiterbildung
-Art. 1013
+Art. 1017
 
 Dauer
 
@@ -329,15 +314,14 @@ Art. 11
 
 Akkreditierung der Weiterbildungsgänge
 
-1 Das Akkreditierungsorgan gemäss Artikel 48 Absatz 2 MedBG ist das Organ für
+1 Das Akkreditierungsorgan gemäss Artikel 48 Absatz 2 MedBG ist die Schweizeri-
 
-Akkreditierung und Qualitätssicherung nach Artikel 7 des Universitätsförderungsgesetzes vom 8. Oktober 199914.
+sche Akkreditierungsagentur nach Artikel 22 des Hochschulförderungs- und
+-koordinationsgesetzes vom 30. September 201118.19
 2 Das Akkreditierungsgesuch muss spätestens zwei Jahre vor Ablauf der Geltungs-
 
 dauer der Akkreditierung eingereicht werden.
-3 Die Selbstevaluation muss vier Monate vor der Einreichung des Akkreditierungs-
-
-gesuchs begonnen werden. Spätestens zwei Wochen nach Beginn der Selbstevaluation ist der Akkreditierungsinstanz mitzuteilen, in welcher Sprache (Deutsch, Französisch oder Englisch) der Selbstevaluationsbericht verfasst wird.
+3 …20
 4 Sobald das Akkreditierungsgesuch vorliegt, nimmt das Akkreditierungsorgan die
 
 Fremdevaluation auf.
@@ -348,19 +332,6 @@ ditierungsorgans werden von der Akkreditierungsinstanz im Abrufverfahren publizi
 
 kel 25 Absatz 1 Buchstabe b MedBG Qualitätsstandards in einer Verordnung.
 
-13
-14
-
-Fassung gemäss Ziff. I der V vom 17. Nov. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 5419).
-SR 414.20
-
-5
-
-811.112.0
-
-Medizinalpersonen
-
 4. Abschnitt: Berufsbezeichnung und Berufsausübung
 Art. 12
 
@@ -369,8 +340,30 @@ Berufsbezeichnung
 1 Für die Bezeichnung des Arzt-, Zahnarzt-, Apotheker-, Chiropraktor- oder Tier-
 
 arztberufes sind eidgenössische Diplome entsprechend ihrem offiziellen Wortlaut
-und anerkannte ausländische Diplome gemäss Umschreibung in der entsprechenden
-EG-Richtlinie in der Fassung nach Anhang 4 zu verwenden. Anerkannte ausländische Diplome dürfen auch im Wortlaut und in der Landessprache des Ausstellungsstaates unter Beifügung des Herkunftslandes verwendet werden.
+und anerkannte ausländische Diplome gemäss Umschreibung in der Richtlinie
+
+17
+18
+19
+20
+
+Fassung gemäss Ziff. I der V vom 17. Nov. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5419).
+SR 414.20
+Fassung gemäss Anhang Ziff. 3 der V vom 12. Nov. 2014 zum Hochschulförderungs- und
+-koordinationsgesetz, in Kraft seit 1. Jan. 2015 (AS 2014 4137).
+Aufgehoben durch Ziff. I der V vom 28. Nov. 2014, mit Wirkung seit 1. Jan. 2015
+(AS 2014 4651).
+
+5
+
+811.112.0
+
+Medizinalpersonen
+
+2005/36/EG21 zu verwenden. Anerkannte ausländische Diplome dürfen auch im
+Wortlaut und in der Landessprache des Ausstellungsstaates unter Beifügung des
+Herkunftslandes verwendet werden.22
 2 Eidgenössische und anerkannte ausländische Weiterbildungstitel müssen für die
 
 folgenden Berufe nach den in den nachstehenden Anhängen aufgelisteten Bezeichnungen verwendet werden:
@@ -388,23 +381,20 @@ für den Chiropraktorenberuf: nach Anhang 3;
 
 d.
 
-für den Apothekerberuf: nach Anhang 3a.15
+für den Apothekerberuf: nach Anhang 3a.23
 
 2bis Sie dürfen auch mit einem praxisüblichen Synonym verwendet werden, soweit
 dieses nicht irreführend ist. Anerkannte ausländische Weiterbildungstitel dürfen
 auch im Wortlaut und in der Landessprache des Ausstellungsstaates unter Beifügung
-des Herkunftslandes verwendet werden.16
-3 Nicht gemäss den Richtlinien 93/16/EWG und 78/686/EWG, 85/433/EWG und
+des Herkunftslandes verwendet werden.24
+3 Nicht gemäss der Richtlinie 2005/36/EG anerkannte ausländische Diplome und
 
-78/1026/EWG anerkannte ausländische Diplome und Weiterbildungstitel dürfen
-nicht als Berufsbezeichnung verwendet werden.
-4 Personen gemäss Artikel 36 Absatz 3 MedBG dürfen ihr Diplom und ihren Wei-
-
-terbildungstitel im Wortlaut und in der Landessprache ihres Ausstellungsstaates
+Weiterbildungstitel dürfen nicht als Berufsbezeichnung verwendet werden.25
+4 Personen gemäss Artikel 36 Absatz 3 MedBG dürfen ihr Diplom und ihren Weiterbildungstitel im Wortlaut und in der Landessprache ihres Ausstellungsstaates
 unter Beifügung des Herkunftslandes sowie einer Übersetzung in eine schweizerische Landessprache verwenden.
 5 Die Kantone treffen die nötigen Massnahmen.
 
-Art. 1317
+Art. 1326
 
 Dienstleistungserbringer
 
@@ -415,22 +405,35 @@ Weiterbildungstiteln aus Nicht EU- bzw. EFTA-Staaten
 
 1 Personen gemäss Artikel 36 Absatz 3 MedBG mit einem Diplom oder Weiterbil-
 
-dungstitel aus einem Staat, mit dem die Schweiz keinen Vertrag über die gegen15
-16
-17
+dungstitel aus einem Staat, mit dem die Schweiz keinen Vertrag über die gegen-
+
+21
+
+22
+23
+24
+25
+26
 
 6
 
+Richtlinie 2005/36/EG des Europäischen Parlaments und des Rates vom 7. Sept. 2005
+über die Anerkennung von Berufsqualifikationen, in der für die Schweiz gemäss
+Anhang III Abschnitt A Ziffer 1 des Freizügigkeitsabkommens (SR 0.142.112.681)
+jeweils verbindlichen Fassung.
+Fassung gemäss Ziff. I der V vom 28. Nov. 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 4651).
 Fassung gemäss Ziff. I der V vom 17. Nov. 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 5419).
 Eingefügt durch Ziff. I der V vom 17. Nov. 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 5419).
+Fassung gemäss Ziff. I der V vom 28. Nov. 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 4651).
 Aufgehoben durch Anhang 2 Ziff. 2 der V vom 26. Juni 2013 über die Meldepflicht
 und die Nachprüfung der Berufsqualifikationen von Dienstleistungserbringerinnen und
 -erbringern in reglementierten Berufen, mit Wirkung seit 1. Sept. 2013 (AS 2013 2421).
 
-Diplome, Ausbildung, Weiterbildung und Berufsausübung
-in den universitären Medizinalberufen
+Medizinalberufeverordnung
 
 811.112.0
 
@@ -469,17 +472,17 @@ Gebührenrahmen festgelegt sind, bemisst sich die Gebühr nach Zeitaufwand. Der 
 vorschuss verlangen.
 4 Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestim-
 
-mungen der Allgemeinen Gebührenverordnung vom 8. September 200418.
+mungen der Allgemeinen Gebührenverordnung vom 8. September 200427.
 
 6. Abschnitt: Schlussbestimmungen
 Art. 16
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 17. Oktober 200119 über die Weiterbildung und die Anerkennung der Diplome und Weiterbildungstitel der medizinischen Berufe wird aufgehoben.
+Die Verordnung vom 17. Oktober 200128 über die Weiterbildung und die Anerkennung der Diplome und Weiterbildungstitel der medizinischen Berufe wird aufgehoben.
 
-18
-19
+27
+28
 
 SR 172.041.1
 [AS 2002 1189 1403, 2004 3869]
@@ -493,16 +496,16 @@ Medizinalpersonen
 
 Änderung bisherigen Rechts
 
-…20
+…29
 Art. 18
 
 Übergangsbestimmungen
 
-1–8 …21
+1–8 …30
 9 Die bestandene erste interkantonale Prüfung in Chiropraktik entspricht für die
 
 Zulassung zur Weiterbildung gemäss Artikel 19 Absatz 1 MedBG einem entsprechenden eidgenössischen Diplom.
-Art. 18a22
+Art. 18a31
 
 Übergangsbestimmungen zur Änderung vom 17. November 2010
 
@@ -531,9 +534,9 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. September 2007 in Kraft.
 
-20
-21
-22
+29
+30
+31
 
 8
 
@@ -543,20 +546,20 @@ Aufgehoben durch Ziff. I der V vom 17. Nov. 2010, mit Wirkung seit 1. Jan. 2011
 Eingefügt durch Ziff. I der V vom 17. Nov. 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 5419).
 
-Diplome, Ausbildung, Weiterbildung und Berufsausübung
-in den universitären Medizinalberufen
-
 811.112.0
 
-Anhang 123
-(Art. 2 Abs. 1 Bst. a und b und Art. 10)
+Medizinalberufeverordnung
+
+Anhang 132
+(Art. 2 Abs. 1 Bst. a und b sowie Art. 10)
 
 Weiterbildung für Ärztinnen und Ärzte
-1. Weiterbildungsbereiche nach Artikel 5
-der Richtlinie 93/16/EWG24 und Weiterbildungsdauer
+
+1. Weiterbildungsbereiche und -dauer nach Artikel 25
+der Richtlinie 2005/36/EG33
 Anästhesiologie
 
-6 Jahre
+5 Jahre
 
 Chirurgie
 
@@ -564,7 +567,7 @@ Chirurgie
 
 Gynäkologie und Geburtshilfe
 
-6 Jahre
+5 Jahre
 
 Allgemeine Innere Medizin
 
@@ -596,7 +599,7 @@ Oto-Rhino-Laryngologie
 
 Pathologie
 
-6 Jahre
+5 Jahre
 
 Pneumologie
 
@@ -642,6 +645,24 @@ Kardiologie
 
 6 Jahre
 
+32
+
+33
+
+Fassung gemäss Ziff. II Abs. 1 der V vom 17. Nov. 2010 (AS 2010 5419). Bereinigt
+gemäss Ziff. II Abs. 1 der V vom 28. Nov. 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 4651).
+Richtlinie 2005/36/EG des Europäischen Parlaments und des Rates vom 7. Sept. 2005
+über die Anerkennung von Berufsqualifikationen, in der für die Schweiz gemäss Anhang
+III Abschnitt A Ziffer 1 des Freizügigkeitsabkommens (SR 0.142.112.681) jeweils
+verbindlichen Fassung.
+
+9
+
+811.112.0
+
+Medizinalpersonen
+
 Mund-, Kiefer- und Gesichtschirurgie
 
 6 Jahre
@@ -649,19 +670,6 @@ Mund-, Kiefer- und Gesichtschirurgie
 Kinder- und Jugendpsychiatrie und -psychotherapie
 
 6 Jahre
-
-23
-24
-
-Fassung gemäss Ziff. II Abs. 1 der V vom 17. Nov. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 5419).
-Siehe Anhang 4 Bst. A.
-
-9
-
-811.112.0
-
-Medizinalpersonen
 
 Kinderchirurgie
 
@@ -673,7 +681,7 @@ Klinische Pharmakologie und Toxikologie
 
 Radiologie
 
-6 Jahre
+5 Jahre
 
 Nuklearmedizin
 
@@ -681,7 +689,7 @@ Nuklearmedizin
 
 Radio-Onkologie/Strahlentherapie
 
-6 Jahre
+5 Jahre
 
 Nephrologie
 
@@ -711,15 +719,18 @@ Infektiologie
 
 6 Jahre
 
-2. Weiterbildungsbereich und -dauer nach den Artikeln 30–41
-der Richtlinie 93/16/EWG25 («spezifische Ausbildung in der
-Allgemeinmedizin»)
+2. Weiterbildungsbereich und -dauer nach Artikel 28
+der Richtlinie 2005/36/EG
 Praktische Ärztin oder Praktischer Arzt
 
 3 Jahre
 
 3. Übrige Weiterbildungsbereiche und Weiterbildungsdauer
 Angiologie
+
+6 Jahre
+
+Handchirurgie
 
 6 Jahre
 
@@ -743,23 +754,19 @@ Rechtsmedizin
 
 5 Jahre
 
-25
-
 10
-
-Siehe Anhang 4 Bst. A.
-
-Diplome, Ausbildung, Weiterbildung und Berufsausübung
-in den universitären Medizinalberufen
 
 811.112.0
 
-Anhang 2
+Medizinalberufeverordnung
+
+Anhang 234
 (Art. 2 Abs. 1 Bst. c und Art. 10)
 
 Weiterbildung für Zahnärztinnen und Zahnärzte
-1. Weiterbildungsbereiche und -dauer nach Artikel 4
-der Richtlinie 78/686/EWG26
+
+1. Weiterbildungsbereiche und -dauer nach Artikel 35
+der Richtlinie 2005/36/EG35
 Kieferorthopädie
 
 4 Jahre
@@ -777,9 +784,12 @@ Rekonstruktive Zahnmedizin
 
 3 Jahre
 
-26
+34
+35
 
-Siehe Anhang 4 Bst. B.
+Bereinigt gemäss Ziff. II Abs. 1 der V vom 28. Nov. 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 4651).
+Siehe Fussnote zu Anhang 1 Ziff. 1.
 
 11
 
@@ -787,31 +797,35 @@ Siehe Anhang 4 Bst. B.
 
 Medizinalpersonen
 
-Anhang 3
+Anhang 336
 (Art. 2 Abs. 1 Bst. d und Art. 10)
 
 Weiterbildung für Chiropraktorinnen und Chiropraktoren
+
 Weiterbildungsbereiche und -dauer in Chiropraktik
-nach der Richtlinie 89/48/EWG27
+nach den Artikeln 10–15 der Richtlinie 2005/36/EG37
 Fachchiropraktik
 
-27
+36
+37
 
 12
 
-Siehe Anhang 4 Bst. E.
+2½ Jahre
 
-2 Jahre
-
-Diplome, Ausbildung, Weiterbildung und Berufsausübung
-in den universitären Medizinalberufen
+Fassung gemäss Ziff. II Abs. 2 der V vom 28. Nov. 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 4651).
+Siehe Fussnote zu Anhang 1 Ziff. 1.
 
 811.112.0
 
-Anhang 3a28
+Medizinalberufeverordnung
+
+Anhang 3a38
 (Art. 2 Abs. 1 Bst. e und Art. 10)
 
 Weiterbildung für Apothekerinnen und Apotheker
+
 Weiterbildungsbereiche und Weiterbildungsdauer in Pharmazie
 Offizinpharmazie
 
@@ -821,7 +835,7 @@ Spitalpharmazie
 
 3 Jahre
 
-28
+38
 
 Eingefügt durch Ziff. II Abs. 2 der V vom 17. Nov. 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 5419).
@@ -832,332 +846,84 @@ Eingefügt durch Ziff. II Abs. 2 der V vom 17. Nov. 2010, in Kraft seit 1. Jan. 
 
 Medizinalpersonen
 
-Anhang 4
-(Art. 4 und 12)
+Anhang 439
 
-Fundstellen der in den Artikeln 4 und 12c zitierten EG-Richtlinien
-A.
-Art. 4 Abs. 1 Bst. a
-
-Arztberuf
-
-Richtlinie 93/16/EWG des Rates vom 5. April 1993 zur Erleichterung der Freizügigkeit für Ärzte und zur gegenseitigen Anerkennung ihrer Diplome, Prüfungszeugnisse
-und sonstigen Befähigungsausweise (ABl. L 165 vom 7.7.1993, S. 1), geändert durch:
-–
-
-Beschluss 95/1/EG, Euratom, EGKS des Rates der Europäischen Union vom
-1. Jan. 1995 zur Anpassung der Dokumente betreffend den Beitritt neuer
-Mitgliedstaaten zur Europäischen Union (ABl. L 1 vom 1.1.1995, S. 1);
-
-–
-
-Richtlinie 98/21/ EG der Kommission vom 8. April 1998 zur Änderung der
-Richtlinie 93/16/EWG des Rates zur Erleichterung der Freizügigkeit für
-Ärzte und zur gegenseitigen Anerkennung ihrer Diplome, Prüfungszeugnisse
-und sonstigen Befähigungsausweise (ABl. L 119 vom 22.4.1998, S. 15);
-
-–
-
-Richtlinie 98/63/EG der Kommission vom 3. Sept. 1998 zur Änderung der
-Richtlinie 93/16/EWG des Rates zur Erleichterung der Freizügigkeit für
-Ärzte und zur gegenseitigen Anerkennung ihrer Diplome, Prüfungszeugnisse
-und sonstigen Befähigungsausweise (ABl. L 253 vom 15.9.1998, S. 24);
-
-–
-
-Richtlinie 1999/46/EG der Kommission vom 21. Mai 1999 zur Änderung
-der Richtlinie 93/16/EWG des Rates zur Erleichterung der Freizügigkeit für
-Ärzte und zur gegenseitigen Anerkennung ihrer Diplome, Prüfungszeugnisse
-und sonstigen Befähigungsnachweise (ABl. L 139 vom 2.6.1999, S. 25);
-
-–
-
-Richtlinie 2001/19/EG des Europäischen Parlaments und des Rates vom
-14. Mai 2001 zur Änderung der Richtlinien 89/48/EWG und 92/51/EWG des
-Rates über eine allgemeine Regelung zur Anerkennung beruflicher Befähigungsnachweise und der Richtlinien 77/452/EWG, 77/453/EWG,
-78/686/EWG, 78/687/EWG, 78/1026/EWG, 78/1027/EWG, 80/154/EWG,
-80/155/EWG, 85/384/EWG, 85/432/EWG, 85/433/EWG und 93/16/EWG
-des Rates über die Tätigkeiten der Krankenschwester und des Krankenpflegers, die für die allgemeine Pflege verantwortlich sind, des Zahnarztes, des
-Tierarztes, der Hebamme, des Architekten, des Apothekers und des Arztes
-(ABl. L 206 vom 31.7.2001, S. 1);
-
-–
-
-52002 XC 0316 (02): Mitteilung – Bekanntgabe der Facharzttitel (ABl. C 67
-16.3.2002, S. 26);
-
-–
-
-52002 XC 1128 (01): Bekanntgabe der Facharzttitel (ABl. C 293 vom
-28.11.2002, S. 2).
-
-Der Text dieser Rechtsakte kann unter eur-lex.europa.eu abgerufen oder beim BAG
-kostenlos eingesehen werden.
+39
 
 14
 
-Diplome, Ausbildung, Weiterbildung und Berufsausübung
-in den universitären Medizinalberufen
+Aufgehoben durch Ziff. II Abs. 3 der V vom 28. Nov. 2014, mit Wirkung seit
+1. Jan. 2015 (AS 2014 4651).
+
+Medizinalberufeverordnung
 
 811.112.0
-
-B.
-Art. 4 Abs. 1 Bst. b
-
-Zahnarztberuf
-
-Richtlinie 78/686/EWG des Rates vom 25. Juli 1978 für die gegenseitige Anerkennung der Diplome, Prüfungszeugnisse und sonstigen Befähigungsausweise des
-Zahnarztes und für Massnahmen zur Erleichterung der tatsächlichen Ausübung des
-Niederlassungsrechts und des Rechts auf freien Dienstleistungsverkehr (ABl. L 233
-vom 24.8.1978, S. 1), geändert durch:
-–
-
-Akte über die Bedingungen des Beitritts der Republik Griechenland und die
-Anpassung der Verträge (ABl. L 291 vom 19.11.1979, S. 91);
-
-–
-
-Akte über die Bedingungen des Beitritts des Königreichs Spanien und der
-Portugiesischen Republik und die Anpassung der Verträge (ABl. L 302 vom
-15.11.1985, S. 160);
-
-–
-
-Richtlinie 89/594/EWG des Rates vom 30. Okt. 1989 (ABl. L 341 vom
-23.11.1989, S. 19);
-
-–
-
-Richtlinie 90/658/EWG des Rates vom 4. Dez. 1990 (ABl. L 353 vom
-17.12.1990, S. 73);
-
-–
-
-Beschluss 95/1/EG, Euratom, EGKS des Rates der Europäischen Union vom
-1. Jan. 1995 zur Anpassung der Dokumente betreffend den Beitritt neuer
-Mitgliedstaaten zur Europäischen Union (ABl. L 1 vom 1.1.1995, S. 1);
-
-–
-
-Richtlinie 2001/19/EG des Europäischen Parlaments und des Rates vom
-14. Mai 2001 zur Änderung der Richtlinien 89/48/EWG und 92/51/EWG des
-Rates über eine allgemeine Regelung zur Anerkennung beruflicher Befähigungsnachweise und der Richtlinien 77/452/EWG, 77/453/EWG,
-78/686/EWG, 78/687/EWG, 78/1026/EWG, 78/1027/EWG, 80/154/EWG,
-80/155/EWG, 85/384/EWG, 85/432/EWG, 85/433/EWG und 93/16/EWG
-des Rates über die Tätigkeiten der Krankenschwester und des Krankenpflegers, die für die allgemeine Pflege verantwortlich sind, des Zahnarztes, des
-Tierarztes, der Hebamme, des Architekten, des Apothekers und des Arztes
-(ABl. L 206 vom 31.7.2001, S. 1).
-
-Der Text dieser Rechtsakte kann unter eur-lex.europa.eu abgerufen oder beim BAG
-kostenlos eingesehen werden.
-C.
-Art. 4 Abs. 1 Bst. c
-
-Apothekerberuf
-
-Richtlinie 85/432/EWG des Rates vom 16. Sept. 1985 zur Koordination der Rechtsund Verwaltungsvorschriften über bestimmte pharmazeutische Tätigkeiten (ABl. L
-253 vom 24.9.1985, S. 34) und Richtlinie 85/433/EWG des Rates vom 16. Sept.
-1985 über die gegenseitige Anerkennung der Diplome, Prüfungszeugnisse und
-sonstigen Befähigungsausweise des Apothekers und über Massnahmen zur Erleichterung der tatsächlichen Ausübung des Niederlassungsrechts für bestimmte pharmazeutische Tätigkeiten (ABl. L 253 vom 24.9.1985, S. 37), geändert durch:
-
-15
-
-811.112.0
-
-Medizinalpersonen
-
-–
-
-Richtlinie 85/584/ EWG des Rates vom 20. Dez. 1985 (ABl. L 372 vom
-31.12.1985, S. 42);
-
-–
-
-Richtlinie 90/658/EWG des Rates vom 4. Dez. 1990 (ABl. L 353 vom
-17.12.1990, S. 73);
-
-–
-
-Beschluss 95/1/EG, Euratom, EGKS des Rates der Europäischen Union vom
-1. Jan. 1995 zur Anpassung der Dokumente betreffend den Beitritt neuer
-Mitgliedstaaten zur Europäischen Union (ABl. L 1 vom 1.1.1995, S. 1);
-
-–
-
-Richtlinie 2001/19/EG des Europäischen Parlaments und des Rates vom
-14. Mai 2001 zur Änderung der Richtlinien 89/48/EWG und 92/51/EWG des
-Rates über eine allgemeine Regelung zur Anerkennung beruflicher Befähigungsnachweise und der Richtlinien 77/452/EWG, 77/453/EWG,
-78/686/EWG, 78/687/EWG, 78/1026/EWG, 78/1027/EWG, 80/154/EWG,
-80/155/EWG, 85/384/EWG, 85/432/EWG, 85/433/EWG und 93/16/EWG
-des Rates über die Tätigkeiten der Krankenschwester und des Krankenpflegers, die für die allgemeine Pflege verantwortlich sind, des Zahnarztes, des
-Tierarztes, der Hebamme, des Architekten, des Apothekers und des Arztes
-(ABl. L 206 vom 31. 7.2001, S. 1).
-
-Der Text dieser Rechtsakte kann unter eur-lex.europa.eu abgerufen oder beim BAG
-kostenlos eingesehen werden.
-D.
-Art. 4 Bst. d
-
-Tierarztberuf
-
-Richtlinie 78/1026/EWG des Rates vom 18. Dez. 1978 für die gegenseitige Anerkennung der Diplome, Prüfungszeugnisse und sonstigen Befähigungsausweise des
-Tierarztes und für Massnahmen zur Erleichterung der tatsächlichen Ausübung des
-Niederlassungsrechts und des Rechts auf freien Dienstleistungsverkehr (ABl. L 362
-vom 23.12.1978, S. 1), geändert durch:
-
-16
-
-–
-
-Akte über die Bedingungen des Beitritts der Republik Griechenland und die
-Anpassung der Verträge (ABl. L 291 vom 19.11.1979, S. 92);
-
-–
-
-Akte über die Bedingungen des Beitritts des Königreichs Spanien und der
-Portugiesischen Republik und die Anpassung der Verträge (ABl. L 302 vom
-15.11.1985, S. 160);
-
-–
-
-Richtlinie 89/594/EWG des Rates vom 30. Okt. 1989 (ABl. L 341 vom
-23. 11.1989, S. 19);
-
-–
-
-Richtlinie 90/658/EWG des Rates vom 4. Dez. 1990 (ABl. L 353 vom
-17.12.1990, S. 73);
-
-–
-
-Beschluss 95/1/EG, Euratom, EGKS des Rates der Europäischen Union vom
-1. Januar 1995 zur Anpassung der Dokumente betreffend den Beitritt neuer
-Mitgliedstaaten zur Europäischen Union (ABl. L 1 vom 1.1.1995, S. 1);
-
-Diplome, Ausbildung, Weiterbildung und Berufsausübung
-in den universitären Medizinalberufen
-
-–
-
-811.112.0
-
-Richtlinie 2001/19/EG des Europäischen Parlaments und des Rates vom
-14. Mai 2001 zur Änderung der Richtlinien 89/48/EWG und 92/51/EWG des
-Rates über eine allgemeine Regelung zur Anerkennung beruflicher Befähigungsnachweise und der Richtlinien 77/452/EWG, 77/453/EWG,
-78/686/EWG, 78/687/EWG, 78/1026/EWG, 78/1027/EWG, 80/154/EWG,
-80/155/EWG, 85/384/EWG, 85/432/EWG, 85/433/EWG und 93/16/EWG
-des Rates über die Tätigkeiten der Krankenschwester und des Krankenpflegers, die für die allgemeine Pflege verantwortlich sind, des Zahnarztes, des
-Tierarztes, der Hebamme, des Architekten, des Apothekers und des Arztes
-(ABl. L 206 vom 31.7.2001, S. 1).
-
-Der Text dieser Rechtsakte kann unter eur-lex.europa.eu abgerufen oder beim BAG
-kostenlos eingesehen werden.
-E.
-Art. 4 Bst. e
-
-Chiropraktorenberuf
-
-Richtlinie 89/48/EWG des Rates vom 21. Dez. 1988 über eine allgemeine Regelung
-zur Anerkennung der Hochschuldiplome, die eine mindestens dreijährige Berufsbildung abschliessen (ABl. L 19 vom 24.1.1989, S. 16), geändert durch:
-–
-
-Richtlinie 2001/19/EG des Europäischen Parlaments und des Rates vom
-14. Mai 2001 zur Änderung der Richtlinien 89/48/EWG und 92/51/EWG des
-Rates über eine allgemeine Regelung zur Anerkennung beruflicher Befähigungsnachweise und der Richtlinien 77/452/EWG, 77/453/EWG,
-78/686/EWG, 78/687/EWG, 78/1026/EWG, 78/1027/EWG, 80/154/EWG,
-80/155/EWG, 85/384/EWG, 85/432/EWG, 85/433/EWG und 93/16/EWG
-des Rates über die Tätigkeiten der Krankenschwester und des Krankenpflegers, die für die allgemeine Pflege verantwortlich sind, des Zahnarztes, des
-Tierarztes, der Hebamme, des Architekten, des Apothekers und des Arztes
-(ABl. L 206 vom 31.7.2001, S. 1),
-
-Der Text dieser Richtlinie kann unter eur-lex.europa.eu abgerufen oder beim BAG
-kostenlos eingesehen werden.
-
-17
-
-811.112.0
-
-Medizinalpersonen
-
-Anhang 529
+Anhang 540
 (Art. 15)
 
 Gebühren
 Es werden folgende Gebühren festgelegt:
-1.
-
+1. für das eidgenössische Diplom und den Eintrag in die DatenFranken
+bank der MEBEKO:
+a. Erteilung inklusive Ausweis
 500
+b. Duplikat
 150
+c. Faksimile
 500
+d. Diplombestätigung
 50
+e. separate Ausweiserteilung
 50
-
-für die Anerkennung ausländischer Diplome und den Eintrag
+2. für die Anerkennung ausländischer Diplome und den Eintrag
 in die Datenbank der MEBEKO:
-a. Verfahren gemäss Artikel 15 Absatz 1 MedBG inklusive
-Ausweis
-680
+a. Verfahren gemäss Artikel 15 Absatz 1 MedBG
+inklusive Ausweis
+800–1000
 b. Verfahren gemäss Artikel 15 Absatz 4 MedBG
-680–790
+800–1000
 c. Duplikat
 150
 d. Faksimile
 500
 e. separate Ausweiserteilung
 50
-
-3.
-
-für die Anerkennung ausländischer Weiterbildungstitel und
+3. für die Anerkennung ausländischer Weiterbildungstitel und
 den Eintrag in die Datenbank der MEBEKO:
 a. Verfahren gemäss Artikel 21 Absatz 1 MedBG
+800–1000
 b. Verfahren gemäss Artikel 21 Absatz 4 MedBG
+800–1000
 c. Duplikat
+150
 d. Faksimile
-
-680
-680–790
-150
 500
-
-Ausstellen von Richtlinien-Konformitätsbescheinigungen
-für eidgenössische Diplome und eidgenössische Weiterbildungstitel
-
+3a.für die Nachprüfung der Berufsqualifikation der Dienstleistungserbringer gemäss Artikel 35 Absatz 1 MedBG
+a. Erste Meldung
+800–1000
+b. Erneuerung der Meldung
 150
-
-für das Ausstellen von Gleichwertigkeitsbescheinigungen
-nach Artikel 36 Absatz 3 MedBG und den Eintrag in die
-Datenbank der MEBEKO
-
+4. Ausstellen von Richtlinien-Konformitätsbescheinigungen
+für eidgenössische Diplome und eidgenössische Weiterbildungstitel
+150
+5. für das Ausstellen von Gleichwertigkeitsbescheinigungen
+nach Artikel 36 Absatz 3 MedBG und den Eintrag in die Datenbank der MEBEKO
 680–790
-
-Verfügungen gemäss Artikel 28 in Verbindung mit
-Artikel 47 Absatz 2 MedBG
-
+6. Verfügungen gemäss Artikel 28 in Verbindung mit
 10 000–
+Artikel 47 Absatz 2 MedBG
 50 000
 
-5.
+40
 
-6.
+Fassung gemäss Anhang 2 Ziff. 2 der Prüfungsverordnung MedBG vom 26. Nov. 2008
+(AS 2008 6007). Bereinigt gemäss Ziff. II Abs. 1 der V vom 28. Nov. 2014, in Kraft seit
+1. Jan. 2015 (AS 2014 4651).
 
-18
+15
 
-Franken
+811.112.0
 
-2.
+16
 
-4.
-
-29
-
-für das eidgenössische Diplom und den Eintrag in die Datenbank der MEBEKO
-a. Erteilung inklusive Ausweis
-b. Duplikat
-c. Faksimile
-d. Diplombestätigung
-e
-separate Ausweiserteilung
-
-Fassung gemäss Anhang 2 Ziff. 2 der Prüfungsverordnung MedBG vom 26. Nov. 2008,
-in Kraft seit 1. Jan. 2009 (AS 2008 6007).
+Medizinalpersonen
