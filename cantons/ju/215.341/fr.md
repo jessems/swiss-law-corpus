@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "215.341"
 title: "Loi sur les levées topographiques et cadastrales"
 lang: "fr"
-version: "1979-01-01"
-source: "https://www.lexfind.ch/tolv/45521/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/45524/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8488"
 format: "pdf"
 ---
@@ -19,6 +19,7 @@ L'Assemblée constituante de la République et Canton du Jura,
 vu l'article 3 des dispositions finales et transitoires de la Constitution
 cantonale,
 arrête :
+
 Article premier 1 Les travaux de la carte et l'établissement du cadastre
 sont confiés au Service de l'aménagement du territoire.
 2
@@ -52,14 +53,14 @@ Le droit d'expropriation est délégué au Gouvernement.
 
 L'Etat prend à sa charge tous les frais d'établissement des points
 trigonométriques.
-Art. 3 Tout propriétaire foncier est tenu en outre, moyennant indemnité
-complète, de tolérer sur son fonds l'établissement momentané des
-signaux et des points de repère nécessaires aux levées cadastrales.
 
 1
 
 215.341
 
+Art. 3 Tout propriétaire foncier est tenu en outre, moyennant indemnité
+complète, de tolérer sur son fonds l'établissement momentané des
+signaux et des points de repère nécessaires aux levées cadastrales.
 Art. 4 Toutes les communes municipales sont dans l'obligation de
 procéder à l'abornement de leurs limites communales.
 Art. 5 1 Chaque ban communal est divisé en parcelles.
@@ -67,11 +68,10 @@ Art. 5 1 Chaque ban communal est divisé en parcelles.
 
 Les limites des parcelles seront abornées.
 
-Art. 6 Pour l'abornement des limites communales, l'Etat prend à sa
-charge les frais de ses fonctionnaires et délégués, ceux des aides
-techniques nécessaires et les frais d'acquisition des bornes servant à la
-délimitation des districts. Les autres dépenses seront supportées par les
-communes.
+Art. 63) Pour l'abornement des limites communales, l'Etat prend à sa
+charge les frais de ses employés et délégués, ceux des aides techniques
+nécessaires et les frais d'acquisition des bornes servant à la délimitation
+des districts. Les autres dépenses seront supportées par les communes.
 Art. 7 1 Tout propriétaire foncier est tenu d'aborner ses biens-fonds (art.
 669 CC).
 2
@@ -91,14 +91,22 @@ DE LA REPUBLIQUE ET CANTON DU JURA
 Le président : François Lachat
 Le secrétaire général : Joseph Boinay
 
-1)
-
-2)
-
-Loi du 18 mars 1867 sur les levées topographiques et cadastrales
-(RSB 215.341)
-er
-
-1 janvier 1979
-
 2
+
+215.341
+
+1)
+2)
+3)
+
+Loi du 18 mars 1867 sur les levées topographiques et cadastrales (RSB 215.341)
+1er janvier 1979
+Nouvelle teneur selon le ch. XVIII de la loi du 1er octobre 2014 portant modification
+des actes législatifs liés au changement de statut des magistrats, fonctionnaires,
+employés de l'Etat et des enseignants, en vigueur depuis le 1er janvier 2015
+
+3
+
+215.341
+
+4
