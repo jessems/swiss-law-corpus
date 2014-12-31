@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1979/1961_1961_1961"
 title: "Signalisationsverordnung vom 5. September 1979 (SSV)"
 short: "SSV"
 lang: "de"
-version: "2012-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1961_1961_1961/20120701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1979-1961_1961_1961-20120701-de-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1961_1961_1961/20150101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1979-1961_1961_1961-20150101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Signalisationsverordnung
 741.21
 
 (SSV)1
-vom 5. September 1979 (Stand am 1. Juli 2012)
+vom 5. September 1979 (Stand am 1. Januar 2015)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 2, 6, 32, 57, 103 Absatz 1 und 106 Absatz 1 des Strassenverkehrsgesetzes vom 19. Dezember 19582 sowie Artikel 53 des Bundesgesetzes
@@ -458,16 +458,11 @@ b.
 beim Beginn von Autostrassen nach dem Signal «Autostrasse» (4.03), wenn
 die Autostrasse auf eine Autobahn folgt;
 
-c.
-
-…27
-
+c.27 …
 d.
-
-am Ende von Einbahnstrassen, sobald eine Strecke mit Gegenverkehr folgt.
-
 Art. 14
 
+am Ende von Einbahnstrassen, sobald eine Strecke mit Gegenverkehr folgt.
 Lichtsignale, Flugzeuge, Seitenwind, Stau28
 
 1 Das Signal «Lichtsignale» (1.27) kündigt eine Lichtsignalanlage an, bei welcher
@@ -975,7 +970,9 @@ lassen muss.70
 
 5 Das Signal «Vorgeschriebene Fahrtrichtung für Fahrzeuge mit gefährlicher La-
 
-dung» (2.41.2) zeigt die Richtung an, die Fahrzeuge mit gefährlichen Gütern einschlagen müssen.71
+dung» (2.41.2) zeigt im Zusammenhang mit dem Signal «Verbot für Fahrzeuge mit
+gefährlicher Ladung» (2.10.1) die Richtung an, die Fahrzeuge einschlagen müssen,
+für die das Verbotssignal gilt.71
 Art. 25
 
 Abbiegen verboten
@@ -987,7 +984,6 @@ betreffenden Stelle verboten ist.72
 2 Die Signale werden nicht aufgestellt, wenn die einzuschlagende Fahrtrichtung mit
 
 den Signalen «Rechtsabbiegen» (2.37) oder «Linksabbiegen» (2.38) eindeutig angezeigt werden kann.
-
 68
 69
 70
@@ -999,9 +995,9 @@ Fassung gemäss Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989
 Fassung gemäss Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989
 (AS 1989 438).
 Eingefügt durch Ziff. I der V vom 25. Jan. 1989 (AS 1989 438). Fassung gemäss
-Ziff. II 2 der V vom 7. März 1994 (AS 1994 816).
-Eingefügt durch Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 4241).
+Ziff. II 2 der V vom 7. März 1994, in Kraft seit 1. April 1994 (AS 1994 816).
+Eingefügt durch Ziff. I der V vom 19. Aug. 2009 (AS 2009 4241). Fassung gemäss Ziff. I
+der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4623).
 Fassung gemäss Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989
 (AS 1989 438).
 
@@ -1657,8 +1653,8 @@ Aufgehoben durch Ziff. I der V vom 1. April 1998, mit Wirkung seit
 1. Juni 1998 (AS 1998 1440).
 Fassung gemäss Ziff. I der V vom 17. Aug. 2005, in Kraft seit 1. März 2006
 (AS 2005 4495).
-Fassung des zweiten Satzes gemäss Ziff. I der V vom 7. März 1994, in Kraft seit 1. April
-1994 (AS 1994 1103).
+Fassung des zweiten Satzes gemäss Ziff. I der V vom 7. März 1994, in Kraft seit
+1. April 1994 (AS 1994 1103).
 
 25
 
@@ -2102,8 +2098,7 @@ Anzeige der Fahrstreifen
 falls die Verminderung oder Vermehrung der Fahrstreifen an. Die Pfeile zeigen die
 Fahrstreifen und sind schwarz; der Grund der Tafel ist weiss. Bei kurzfristiger Signalisation kann das Symbol des Signals 4.77 auf weissem dreieckigem Faltsignal
 dargestellt werden.136
-2 Gilt eine Vorschrift oder die Ankündigung einer Gefahr nur für bestimmte Fahrstreifen, wird das zutreffende Signal in der Mitte des Pfeils abgebildet, der den entsprechenden Fahrstreifen darstellt («Anzeige von Fahrstreifen mit Beschränkungen»; 4.77.1). Zeigt das Signal Vorschriften an, werden sie nach Artikel 107
-Absatz 1 verfügt und veröffentlicht.
+2 Gilt eine Vorschrift oder die Ankündigung einer Gefahr nur für bestimmte Fahrstreifen, wird das zutreffende Signal in der Mitte des Pfeils abgebildet, der den entsprechenden Fahrstreifen darstellt («Anzeige von Fahrstreifen mit Beschränkungen»; 4.77.1). Zeigt das Signal Vorschriften an, werden sie nach Artikel 107 Absatz 1 verfügt und veröffentlicht.
 136
 
 32
@@ -2660,16 +2655,13 @@ Fassung gemäss Ziff. I der V vom 25. Jan. 1989, in Kraft seit 1. Mai 1989
 
 Signalisationsverordnung
 
-741.21
-
 f.
+
+741.21
 
 am Rand von Autobahnen bei Unfällen, Verkehrsstockungen, Nebel, Glatteis und ähnlichen Gefahren;
 
-g.
-
-…175.
-
+g.175 ….
 2 Gelbes Drehlicht ist unzulässig.
 3 Unzulässig sind rote Lichter für sich allein, rote Pfeile, Ampeln ohne rotes Licht
 
@@ -3620,14 +3612,11 @@ Autobahnen und Autostrassen werden durchgehend Fahrstreifen (Art. 74
 Abs. 1) markiert. Fahrstreifen werden vom Pannenstreifen oder vom Fahrbahnrand
 durch eine Randlinie (Art. 76 Abs. 1) getrennt.
 
-2 Bei
+2 Bei Anschlüssen sowie bei Zu- und Wegfahrten von Nebenanlagen werden Be-
 
-Anschlüssen sowie bei Zu- und Wegfahrten von Nebenanlagen werden
-Beschleunigungs- bzw. Verzögerungsstreifen markiert, welche von den durchgehenden Fahrstreifen namentlich durch eine Doppellinie abgegrenzt werden. Beschleunigungsstreifen sind Fahrstreifen, die das Einordnen in den durchgehenden
-Verkehr auf Autobahnen und Autostrassen erleichtern; Verzögerungsstreifen sind
-Fahrstreifen, die dem Einspuren beim Verlassen von Autobahnen und Autostrassen
-dienen.
-
+schleunigungs- bzw. Verzögerungsstreifen markiert, welche von den durchgehenden
+Fahrstreifen namentlich durch eine Doppellinie abgegrenzt werden. Beschleunigungsstreifen sind Fahrstreifen, die das Einordnen in den durchgehenden Verkehr
+auf Autobahnen und Autostrassen erleichtern; Verzögerungsstreifen sind Fahrstreifen, die dem Einspuren beim Verlassen von Autobahnen und Autostrassen dienen.
 3 Auf Einfahrten kann der Pannenstreifen durch weisse, schräg angeordnete Streifen
 
 gekennzeichnet werden.
@@ -3654,6 +3643,10 @@ das Signal «Bahnübergang ohne Schranken» (1.16) vor Bahnübergängen mit
 Blinklichtsignalen oder Andreaskreuzen;
 
 bbis. das Signal «Strassenbahn» (1.18) mit beigefügter Distanztafel vor Bahnübergängen, die nach Eisenbahnrecht mit dem Signal «Strassenbahn» signalisiert werden;
+c.
+
+«Distanzbaken» (1.17) nach Artikel 10 Absätze 1 und 3.
+
 233
 
 Eingefügt durch Ziff. I der V vom 1. April 1998, in Kraft seit 1. Juni 1998
@@ -3667,11 +3660,8 @@ Eingefügt durch Ziff. I der V vom 1. April 1998, in Kraft seit 1. Juni 1998
 55
 
 741.21
-c.
 
 Strassenverkehr
-
-«Distanzbaken» (1.17) nach Artikel 10 Absätze 1 und 3.
 
 2 Bei Bahnübergängen mit Blinklichtsignalen wird den Signalen «Schranken» und
 
@@ -3806,11 +3796,6 @@ Strassenreklamen auf Informationstafeln zur Streckenführung entlang von
 signalisierten Routen für den Langsamverkehr, wobei sie höchstens einen
 Fünftel der Tafelfläche einnehmen dürfen;
 
-b.
-
-Strassenreklamen unter der Hinweistafel «Telefon» (4.81) auf Passstrassen,
-wobei sie höchstens einen Drittel der Tafelfläche einnehmen dürfen;
-
 240
 
 Fassung gemäss Ziff. I der V vom 17. Aug. 2005, in Kraft seit 1. März 2006
@@ -3823,9 +3808,15 @@ Fassung gemäss Ziff. I der V vom 17. Aug. 2005, in Kraft seit 1. März 2006
 57
 
 741.21
-c.
 
 Strassenverkehr
+
+b.
+
+Strassenreklamen unter der Hinweistafel «Telefon» (4.81) auf Passstrassen,
+wobei sie höchstens einen Drittel der Tafelfläche einnehmen dürfen;
+
+c.
 
 Ankündigungen mit verkehrserzieherischem oder unfallverhütendem Charakter.
 
@@ -4054,10 +4045,10 @@ Massnahmen anordnen kann (Art. 107 Abs. 4; Art. 3 Abs. 6 SVG).260
 2 Die Kantone können die Signalisation den Gemeinden übertragen, müssen jedoch
 
 die Aufsicht führen.
-3 Für das Anbringen und Entfernen von Signalen und Markierungen auf National-
+3 Für das Anbringen und Entfernen von Signalen und Markierungen auf Natio-
 
-strassen, einschliesslich Anschlüssen samt Verbindungsstrecken, Nebenanlagen und
-Rastplätzen nach Artikel 2 Buchstaben c–e NSV, ist das Bundesamt zuständig.
+nalstrassen, einschliesslich Anschlüssen samt Verbindungsstrecken, Nebenanlagen
+und Rastplätzen nach Artikel 2 Buchstaben c–e NSV, ist das Bundesamt zuständig.
 Signale und Markierungen im Zusammenhang mit der Fertigstellung des beschlossenen Nationalstrassennetzes, die nicht länger als ein Jahr gelten, können von der
 Behörde nach den vom UVEK erlassenen Richtlinien aufgestellt werden. Für den
 Erlass von Verkehrsanordnungen gilt Artikel 110 Absatz 2.261
@@ -4827,11 +4818,11 @@ wenigstens 60 cm über der Ebene der
 Fahrbahn
 
 II. Vorschriftssignale
-1. Durchmesser
 120 cm
 90 cm
 60 cm
 40 cm
+1. Durchmesser
 2. Randbreite
 – Allgemein
 20 cm
@@ -4842,22 +4833,22 @@ II. Vorschriftssignale
 9 cm
 6 cm
 4 cm
-boten» (2.42), «Abbiegen nach links verboten»
-(2.43), «Wenden verboten» (2.46)
+boten» (2.42), «Abbiegen nach links verboten» (2.43), «Wenden verboten» (2.46)
 3. Breite der Balken bei den Signalen 2.13, 2.42,
 10 cm
 7,5 cm
 5 cm
 3,3 cm
 2.43, 2.46, 2.49, 2.54, 2.57, 2.60.1
+1,8 cm
 1,4 cm
 0,9 cm
 0,6 cm
-4. Breite des weissen Randes bei den Signalen 2.31– 1,8 cm
-2.41.1, 2.48, 2.54, 2.57, 2.60–2.64
+4. Breite des weissen Randes bei den Signalen
+2.31–2.41.1, 2.48, 2.54, 2.57, 2.60–2.64
 5. Lichtsignal-System für die zeitweilige Sperrung Für Masse und Ausgestaltung gelten die
-Weisungen des UVEK.
 von Fahrstreifen (2.65)
+Weisungen des UVEK.
 6. Signale 2.30.1 und 2.53.1: Höhe der Schrift
 «GENERELL» im Rand 7 cm (Normalformat)
 7. Zonensignale, insbesondere 2.59.1, 2.59.3 und
@@ -4873,7 +4864,6 @@ III. Vortrittssignale
 1. Dreieckige Signale(3.02, 3.05–3.08)
 – Seitenlänge
 – Randbreite
-
 323
 
 150 cm
@@ -4925,10 +4915,10 @@ Kleinformat
 70 cm
 50 cm
 35 cm
+4,5 cm
 3,5 cm
 2,5 cm 2 cm
-– Breite des schwarzen Randes bei den Signalen 4,5 cm
-3.03 und 3.04
+– Breite des schwarzen Randes bei den Signalen 3.03 und 3.04
 – Breite des weissen Randes beim Signal 3.10
 2 cm
 1,5 cm
@@ -5104,8 +5094,9 @@ cm. Die Länge
 richtet sich nach der
 Schrift.
 b. Wegweiser für Fahrräder, Mountainbikes und Für Masse und Ausgestaltung gelten die
-fahrzeugähnliche Geräte(4.50.1, 4.50.3–4.50.6, Weisungen des UVEK.
-4.51.1–4.51.4)
+fahrzeugähnliche Geräte(4.50.1, 4.50.3–
+Weisungen des UVEK.
+4.50.6, 4.51.1–4.51.4)
 c. …
 324
 
@@ -5121,32 +5112,13 @@ Grossformat
 
 d. Verkehrsführung (4.52)
 
-– Schrifthöhe
-
-21 cm
-
-der
-
-– bei zweistelliger Zahl
-b. Nummerntafeln für Europastrassen
-(4.56)Nummerntafeln für Autobahnen und
-Autostrassen (4.58)Nummerntafeln für
-Anschlüsse (4.59)Nummerntafel für
-Verzweigungen (4.59.1)
-C. Wegweisung auf Autobahnen und Autostrassen
-1. Allgemeines
-
-2. Besondere Fälle
-a. Ausfahrtstafel (4.63)
 – Breite
-– Höhe
-b. Verzweigungstafel (4.66)
-– Breite
-– Höhe
-c. Kilometertafel (4.72)
-d. Hektometertafel (4.73)
+–
+bei einstelliger Zahl und
+der Nummer 11
+–
 
-325
+bei zweistelliger Zahl
 
 Normalformat
 
@@ -5170,12 +5142,11 @@ f. Tafel «Abzweigende Strasse mit Gefahrenstelle oder Verkehrsbeschränkung» (
 a. Nummerntafeln für Hauptstrassen (4.57)325
 – Höhe
 29 cm
-
-– Breite
-– bei einstelliger Zahl und
-Nummer 11
+– Schrifthöhe
 
 Zwischenformat
+
+21 cm
 
 –
 –
@@ -5214,28 +5185,38 @@ Zwischenformat
 Für Masse und Ausgestaltung gelten die
 Weisungen des UVEK.
 
+b. Nummerntafeln für Europastrassen
+(4.56)Nummerntafeln für Autobahnen und
+Autostrassen (4.58)Nummerntafeln für
+Anschlüsse (4.59)Nummerntafel für
+Verzweigungen (4.59.1)
+C. Wegweisung auf Autobahnen und Autostrassen
+1. Allgemeines
 Die Grösse der Tafel richtet sich nach der
 Schrift; die Schrifthöhe beträgt auf
 Autobahnen und Autostrassen 28 cm, 35
 cm oder 42 cm.326
-200 cm
-200 cm
-
-200 cm
-200 cm
-
+2. Besondere Fälle
+a. Ausfahrtstafel (4.63)
+– Breite
+200 cm 200 cm –
 –
+– Höhe
+200 cm 200 cm –
 –
-
-–
-–
-
+b. Verzweigungstafel (4.66)
+– Breite
 250 cm 250 cm –
 –
+– Höhe
 275 cm 275 cm –
 –
+c. Kilometertafel (4.72)
 Für Masse und Ausgestaltung gelten die
+d. Hektometertafel (4.73)
 Weisungen des UVEK.
+
+325
 
 Auf Wegweisern und Vorwegweisern wird für die Strassennummer keine grössere Schrift
 gewählt als für die übrigen Angaben; die Umrandung der Nummer ist gegebenenfalls
@@ -5367,15 +5348,15 @@ nach links beginnend
 
 78
 
-Bereinigt gemäss Ziff. II der V vom 19. Okt. 1983 (AS 1983 1651), 25. Jan. 1989
-(AS 1989 438), 12. Febr. 1992 (AS 1992 514) und II 2 der V vom 7. März 1994
-(AS 1994 816), I der V vom 7. März 1994 (AS 1994 1103), Anhang 1 Ziff. II 5 der V
-vom 19. Juni 1995 über die technischen Anforderungen an Strassenfahrzeuge
+Bereinigt gemäss Ziff. II der V vom 19. Okt. 1983 (AS 1983 1651), vom 25. Jan. 1989
+(AS 1989 438), vom 12. Febr. 1992 (AS 1992 514), Ziff. II 2 der V vom 7. März 1994
+(AS 1994 816), Ziff. I der V vom 7. März 1994 (AS 1994 1103), Anhang 1 Ziff. II 5 der
+V vom 19. Juni 1995 über die technischen Anforderungen an Strassenfahrzeuge
 (SR 741.41), Ziff. II der V vom 1. April 1998 (AS 1998 1440), vom 28. Sept. 2001
 (AS 2001 2719), vom 15. Mai 2002 (AS 2002 1935), vom 20. Sept. 2002
 (AS 2002 3174), Anhang Ziff. II 1 der V vom 12. Nov. 2003 (AS 2003 4289), Ziff. II
 Abs. 1 der V vom 17. Aug. 2005 (AS 2005 4495), Ziff. II der V vom 28. März 2007
-(AS 2007 2105) und 19. Aug. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 4241).
+(AS 2007 2105) und vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 4241).
 Siehe auch die SchlB Änd. 17.8.2005 vor Anhang 1.
 
 741.21
