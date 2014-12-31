@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "331.11"
 title: "Einführungsgesetz zur Bundesgesetzgebung über die Krankenversicherung"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/331.11/versions/1163/show_as_json"
+version: "2015-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/331.11/versions/1806/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14811"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz<br>zur Bundesgesetzgebung über die Krankenversicherung
 
 (EG-KVG)
 
-vom 09.11.1995 (Stand 01.01.2012)
+vom 09.11.1995 (Stand 01.01.2015)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -168,7 +168,7 @@ als Gesetz:[^3]
 - a) durch den Kanton zu 77 Prozent;
 - b) durch die politischen Gemeinden zu 23 Prozent.
 
-<sup>4</sup> Der Anteil der politischen Gemeinden wird nach der mittleren Bevölkerung gemäss der letzten Erhebung der kantonalen Statistikstelle berechnet.
+<sup>4</sup> Der Anteil der politischen Gemeinden wird nach der Bevölkerung gemäss der letzten Erhebung der kantonalen Statistikstelle berechnet.\*
 
 ## (2.2.) 2. Prämienverbilligung
 
@@ -178,26 +178,41 @@ als Gesetz:[^3]
 
 ###### Art. 10 Voraussetzungen a) Personen
 
-<sup>1</sup> Eine Prämienverbilligung wird Personen gewährt, die:
+<sup>1</sup> Eine Prämienverbilligung wird in der Schweiz obligatorisch krankenversicherten Personen gewährt, die:\*
 
-- a) im Kanton St.Gallen ihren steuerrechtlichen Wohnsitz haben;
+- a)\* im Kanton St.Gallen am 1. Januar des Jahres, für das die Prämienverbilligung beansprucht wird, ihren zivilrechtlichen Wohnsitz haben;
 - b) ein die Prämienverbilligung auslösendes Einkommen erzielen.
 
 <sup>2</sup> Keine Prämienverbilligung wird gewährt:
 
-- 1. Quellensteuerpflichtigen, ausgenommen ausländischen Arbeitnehmern mit einer fremdenpolizeilichen Bewilligung zum Jahresaufenthalt;
+- 1.\* Quellensteuerpflichtigen, ausgenommen ausländischen Arbeitnehmern mit einer fremdenpolizeilichen Bewilligung zum Jahresaufenthalt und Grenzgängern mit zivilrechtlichem Wohnsitz in einem Mitgliedstaat der Europäischen Union, die in einem Arbeitsverhältnis im Kanton stehen;
 - 2. nicht versicherungspflichtigen Personen, die sich freiwillig der Bundesgesetzgebung unterstellen;
-- 3. in Ausbildung stehenden Personen bis zum vollendeten 25. Altersjahr, für deren Unterhalt die Eltern zur Hauptsache aufkommen.
+- 3.\* in Ausbildung stehenden Personen bis zum vollendeten 25. Altersjahr, wenn für die Person eine Ausbildungszulage nach dem Bundesgesetz über die Familienzulagen vom 24. März 2006[^12] oder nach dem Bundesgesetz über die Familienzulagen in der Landwirtschaft vom 20. Juni 1952[^13] bezogen wird. Der Anspruch dieser Personen wird gemeinsam mit dem Anspruch der Eltern berechnet.
 
-<sup>3</sup> Für Neugeborene und für Personen, die im Kanton St.Gallen Wohnsitz nehmen, bestimmt die Regierung den Beginn der Anspruchsberechtigung durch Verordnung.
+<sup>3</sup> Für folgende Personen bestimmt die Regierung den Beginn der Anspruchsberechtigung durch Verordnung:\*
+
+- a)\* Neugeborene;
+- b)\* Zuzüger aus dem Ausland und Personen mit einer Aufenthaltsberechtigung im Kanton;
+- c)\* Grenzgänger mit zivilrechtlichem Wohnsitz in einem Mitgliedstaat der Europäischen Union, die in einem Arbeitsverhältnis im Kanton stehen.
 
 ###### Art. 11 b) Einkommen
 
 <sup>1</sup> Die Regierung setzt das die Prämienverbilligung auslösende Einkommen unter teilweiser Berücksichtigung des steuerbaren Vermögens durch Verordnung fest.
 
-<sup>2</sup> Grundlage bildet in der Regel die letzte definitive Steuerveranlagung.
+<sup>2</sup> Grundlage bildet in der Regel die definitive Steuerveranlagung des vorletzten Jahres vor dem Jahr, für das die Prämienverbilligung beansprucht wird.\*
 
 <sup>3</sup> Entspricht das ermittelte Einkommen offensichtlich nicht der wirtschaftlichen Leistungsfähigkeit, wird auf diese abgestellt.
+
+###### Art. 11<sup>bis</sup>\* c) Anmeldung
+
+<sup>1</sup> Der Anspruch auf Prämienverbilligung setzt eine Anmeldung bei der Sozialversicherungsanstalt bis am 31. März des Jahres voraus, für das die Prämienverbilligung beansprucht wird.
+
+<sup>2</sup> Für folgende Personen bestimmt die Regierung die Frist zur Anmeldung der Prämienverbilligung durch Verordnung:
+
+- a) Zuzüger aus dem Ausland und Personen mit einer Aufenthaltsberechtigung im Kanton;
+- b) Grenzgänger mit zivilrechtlichem Wohnsitz in einem Mitgliedstaat der Europäischen Union, die in einem Arbeitsverhältnis im Kanton stehen.
+
+<sup>3</sup> Für Anmeldungen, die nicht fristgemäss eingereicht werden, gilt Art. 41 des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober 2000[^14] sachgemäss.
 
 ###### Art. 12 Höhe
 
@@ -207,9 +222,9 @@ als Gesetz:[^3]
 
 ###### Art. 13 Rückerstattung
 
-<sup>1</sup> Eine zu Unrecht bezogene Prämienverbilligung wird zurückerstattet.
+<sup>1</sup> Für die Rückerstattung und den Erlass der Rückerstattung einer unrechtmässig bezogenen Prämienverbilligung wird Art. 25 Abs. 1 und 2 des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober 2000[^15] sachgemäss angewendet.\*
 
-<sup>2</sup> Der Rückerstattungsanspruch verjährt nach einem Jahr, seit die zuständige Behörde vom Sachverhalt Kenntnis erhalten hat, spätestens nach Ablauf von fünf Jahren seit Ausrichtung der Prämienverbilligung.
+<sup>2</sup> …\*
 
 ###### Art. 14\* Finanzierung
 
@@ -240,13 +255,13 @@ als Gesetz:[^3]
 
 ###### Art. 16\* Einsprache
 
-<sup>1</sup> Gegen Verfügungen der Sozialversicherungsanstalt kann innert dreissig Tagen seit Eröffnung schriftlich Einsprache erhoben werden. Im Übrigen werden die Verfahrensbestimmungen der Bundesgesetzgebung über den Allgemeinen Teil des Sozialversicherungsrechts[^12] sachgemäss angewendet.
+<sup>1</sup> Gegen Verfügungen der Sozialversicherungsanstalt kann innert dreissig Tagen seit Eröffnung schriftlich Einsprache erhoben werden. Im Übrigen werden die Verfahrensbestimmungen der Bundesgesetzgebung über den Allgemeinen Teil des Sozialversicherungsrechts[^16] sachgemäss angewendet.
 
 # (2<sup>bis</sup>.) IIbis. Mammographie-Screening-Programm\*
 
 ###### Art. 16<sup>bis</sup>\* Mammographie-Screening-Programm
 
-<sup>1</sup> Der Kanton St.Gallen führt ein Mammographie- Screening-Programm nach der eidgenössischen Verordnung über die Qualitätssicherung bei Programmen zur Früherkennung von Brustkrebs durch Mammographie vom 23. Juni 1999.[^13]
+<sup>1</sup> Der Kanton St.Gallen führt ein Mammographie- Screening-Programm nach der eidgenössischen Verordnung über die Qualitätssicherung bei Programmen zur Früherkennung von Brustkrebs durch Mammographie vom 23. Juni 1999.[^17]
 
 <sup>2</sup> Die Regierung kann die Durchführung des Programms mit Leistungsvereinbarung einer privaten Organisation übertragen.
 
@@ -256,17 +271,17 @@ als Gesetz:[^3]
 
 # (3.) III. Schlussbestimmungen
 
-###### Art. 17 [^14]
+###### Art. 17 [^18]
 
-###### Art. 18 [^15]
+###### Art. 18 [^19]
 
 ###### Art. 19 Aufhebung bisherigen Rechts
 
 <sup>1</sup> Aufgehoben werden:
 
-- a) das Gesetz über die Krankenversicherung vom 16. Oktober 1966;[^16]
-- b) Art. 36<sup>ter</sup> Abs. 1 lit. d des Gesundheitsgesetzes vom 28. Juni 1979;[^17]
-- c) Art. 25<sup>bis</sup> Abs. 2 des Gesetzes über die öffentliche Fürsorge vom 18. Mai 1964.[^18]
+- a) das Gesetz über die Krankenversicherung vom 16. Oktober 1966;[^20]
+- b) Art. 36<sup>ter</sup> Abs. 1 lit. d des Gesundheitsgesetzes vom 28. Juni 1979;[^21]
+- c) Art. 25<sup>bis</sup> Abs. 2 des Gesetzes über die öffentliche Fürsorge vom 18. Mai 1964.[^22]
 
 ###### Art. 20\* Übergangsbestimmungen a) Kantonsbeiträge zur Ermässigung der Kinderprämien
 
@@ -284,7 +299,7 @@ als Gesetz:[^3]
 
 <sup>1</sup> Die Regierung bestimmt den Vollzugsbeginn dieses Gesetzes.
 
-**Übergangsbestimmung des V. Nachtrags vom 26. Juni 2012**[^19]
+**Übergangsbestimmung des V. Nachtrags vom 26. Juni 2012**[^23]
 
 II.
 
@@ -310,7 +325,20 @@ nGS 43–131
 | Gliederungstitel 2.1<sup>ter</sup>. | eingefügt | 47–90 | 26.06.2012 | *keine Angabe* |
 | Art. 8g | eingefügt | 47–90 | 26.06.2012 | 01.01.2012 |
 | Art. 8h | eingefügt | 47–90 | 26.06.2012 | 01.01.2012 |
+| Art. 8h, Abs. 4 | geändert | 2015-012 | 18.11.2014 | 01.01.2015 |
 | Art. 9 | geändert | 42–66 | 29.11.2006 | *keine Angabe* |
+| Art. 10, Abs. 1 | geändert | 2015-012 | 18.11.2014 | 01.01.2015 |
+| Art. 10, Abs. 1, a) | geändert | 2015-012 | 18.11.2014 | 01.01.2015 |
+| Art. 10, Abs. 2, 1. | geändert | 2015-012 | 18.11.2014 | 01.01.2015 |
+| Art. 10, Abs. 2, 3. | geändert | 2015-012 | 18.11.2014 | 01.01.2015 |
+| Art. 10, Abs. 3 | geändert | 2015-012 | 18.11.2014 | 01.01.2015 |
+| Art. 10, Abs. 3, a) | eingefügt | 2015-012 | 18.11.2014 | 01.01.2015 |
+| Art. 10, Abs. 3, b) | eingefügt | 2015-012 | 18.11.2014 | 01.01.2015 |
+| Art. 10, Abs. 3, c) | eingefügt | 2015-012 | 18.11.2014 | 01.01.2015 |
+| Art. 11, Abs. 2 | geändert | 2015-012 | 18.11.2014 | 01.01.2015 |
+| Art. 11<sup>bis</sup> | eingefügt | 2015-012 | 18.11.2014 | 01.01.2015 |
+| Art. 13, Abs. 1 | geändert | 2015-012 | 18.11.2014 | 01.01.2015 |
+| Art. 13, Abs. 2 | aufgehoben | 2015-012 | 18.11.2014 | 01.01.2015 |
 | Art. 14 | geändert | 43–40 | 23.09.2007 | *keine Angabe* |
 | Art. 14 | geändert | 45–49 | 20.04.2010 | *keine Angabe* |
 | Art. 14a | eingefügt | 47–90 | 26.06.2012 | 01.01.2012 |
@@ -355,6 +383,19 @@ nGS 43–131
 | 26.06.2012 | 01.01.2012 | Art. 14a | eingefügt | 47–90 |
 | 26.06.2012 | 01.01.2012 | Art. 14<sup>bis</sup> | aufgehoben | 47–90 |
 | 26.06.2012 | 01.01.2012 | Art. 15 | geändert | 47–90 |
+| 18.11.2014 | 01.01.2015 | Art. 8h, Abs. 4 | geändert | 2015-012 |
+| 18.11.2014 | 01.01.2015 | Art. 10, Abs. 1 | geändert | 2015-012 |
+| 18.11.2014 | 01.01.2015 | Art. 10, Abs. 1, a) | geändert | 2015-012 |
+| 18.11.2014 | 01.01.2015 | Art. 10, Abs. 2, 1. | geändert | 2015-012 |
+| 18.11.2014 | 01.01.2015 | Art. 10, Abs. 2, 3. | geändert | 2015-012 |
+| 18.11.2014 | 01.01.2015 | Art. 10, Abs. 3 | geändert | 2015-012 |
+| 18.11.2014 | 01.01.2015 | Art. 10, Abs. 3, a) | eingefügt | 2015-012 |
+| 18.11.2014 | 01.01.2015 | Art. 10, Abs. 3, b) | eingefügt | 2015-012 |
+| 18.11.2014 | 01.01.2015 | Art. 10, Abs. 3, c) | eingefügt | 2015-012 |
+| 18.11.2014 | 01.01.2015 | Art. 11, Abs. 2 | geändert | 2015-012 |
+| 18.11.2014 | 01.01.2015 | Art. 11<sup>bis</sup> | eingefügt | 2015-012 |
+| 18.11.2014 | 01.01.2015 | Art. 13, Abs. 1 | geändert | 2015-012 |
+| 18.11.2014 | 01.01.2015 | Art. 13, Abs. 2 | aufgehoben | 2015-012 |
 
 [^1]: ABl 1995, 1511.
 [^2]: eidgKVG und eidgenössische Vollzugserlasse dazu.
@@ -367,11 +408,15 @@ nGS 43–131
 [^9]: SR 832.10.
 [^10]: SR 832.10.
 [^11]: SR 832.102.
-[^12]: Art. 52 des BG über den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober 2000, SR 830.1; Art. 10 bis 12 der eidgV über den Allgemeinen Teil des Sozialversicherungsrechts vom 11. September 2002, SR 830.11.
-[^13]: SR 832.102.4.
-[^14]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^15]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^16]: nGS 26–130 (sGS 331.11).
-[^17]: sGS 311.1.
-[^18]: sGS 381.1.
-[^19]: nGS 47–90.
+[^12]: SR 836.2.
+[^13]: SR 836.1.
+[^14]: SR 830.1.
+[^15]: SR 830.1.
+[^16]: Art. 52 des BG über den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober 2000, SR 830.1; Art. 10 bis 12 der eidgV über den Allgemeinen Teil des Sozialversicherungsrechts vom 11. September 2002, SR 830.11.
+[^17]: SR 832.102.4.
+[^18]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^19]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^20]: nGS 26–130 (sGS 331.11).
+[^21]: sGS 311.1.
+[^22]: sGS 381.1.
+[^23]: nGS 47–90.
