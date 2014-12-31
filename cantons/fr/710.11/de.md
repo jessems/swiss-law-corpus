@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "710.11"
 title: "Ausführungsreglement zum Raumplanungs- und Baugesetz"
 lang: "de"
-version: "2014-07-01"
-source: "https://www.lexfind.ch/tolv/28092/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/28097/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5995"
 format: "pdf"
 ---
@@ -56,7 +56,9 @@ gleichzeitig mit dem Hauptentscheid eröffnet.
 Art. 2
 Koordinationsaufgaben der Amtsstellen
 1 Das Bau- und Raumplanungsamt (BRPA) stellt die Koordination in den
-Bereichen Raumplanung und Bauwesen sicher.
+Bereichen Raumplanung und Bauwesen sicher. Es achtet auf die Einhaltung
+der Ordnungsfristen, die den angehörten Amtsstellen und Organen gestützt
+auf dieses Reglement gesetzt werden.
 2 Im Rahmen der Verfahren der kantonalen Nutzungspläne, der Ortspläne,
 der Detailbebauungspläne sowie im ordentlichen Baubewilligungsverfahren
 verfasst das BRPA eine begründete Stellungnahme zuhanden der
@@ -75,11 +77,8 @@ Zuständigkeitsbereichs übereinstimmt, gegebenenfalls indem sie in
 ihrer Stellungnahme klare Bedingungen stellen, die es der
 Entscheidbehörde erlauben, die Interessenabwägung vorzunehmen.
 Art. 3
-
 Öffentliche Auflage und Vernehmlassung
-
 1 Die Planungsbehörden geben alle Unterlagen des Dossiers, die sich auf
-
 dasselbe Projekt beziehen, in eine gemeinsame öffentliche Auflage
 und/oder Vernehmlassung.
 2 Die Dauer der öffentlichen Auflage für ein Baubewilligungsgesuch
@@ -1303,9 +1302,9 @@ e) im Falle einer Zerstückelung der Parzelle der Wert der
 Geschossflächenziffer der Zone für das bestehende Gebäude sowie für
 allfällige neue Bauten angewandt wird;
 f) die weiteren Bauvorschriften eingehalten werden.
-6 Den sanierten Gebäuden, die mindestens der Klassierung C des
+6 Den sanierten Gebäuden, die mindestens der Klassierung B des
 Gebäudeenergieausweises der Kantone (GEAK) genügen, sowie den
-Neubauten, die der Klassierung B des GEAK entsprechen, wird ein Bonus
+Neubauten, die der Klassierung A des GEAK entsprechen, wird ein Bonus
 von
 10 %
 auf
@@ -1421,7 +1420,7 @@ Sinne von Artikel 10a des Umweltschutzgesetzes vom 7. Oktober 1983
 (USG) unterstehen, und wassergefährdende Anlagen;
 d) Heizungsanlagen und damit verbundene technische Anlagen unter
 Vorbehalt von Artikel 85 Abs. 1 Bst. d;
-e) Solaranlagen mit mehr als 50 m2 Fläche;
+e) …
 f) Tiefbauwerke, wie Aufschüttungen, Abgrabungen, Stützmauern, die
 höher sind als 1,20 m ab gewachsenem Boden, Lärmschutzmauern und
 –wände, Leitungen, Kanalisationen, Wasserfassungen, der Ausbau von
@@ -1467,7 +1466,11 @@ erfordern noch die Umwelt oder Gewässer beeinträchtigen;
 d) Wechsel von Heizsystemen einschliesslich der erforderlichen Arbeiten
 zur Einrichtung der neuen Anlage;
 e) Sanitäranlagen;
-f) Solaranlagen bis zu einer Höchstfläche von 50 m2;
+f) Solaranlagen, sofern sie nicht gemäss dem Bundesrecht
+bewilligungsfrei sind; insbesondere sind Solaranlagen auf Bauten, die
+sich in der Schutzzone gemäss Artikel 59 RPBG oder in einem
+Schutzperimeter gemäss Artikel 72 Abs. 1 RPBG befinden, der
+Baubewilligungspflicht unterstellt;
 g) Abgrabungen und Aufschüttungen bis zu einer maximalen Höhe von
 1,20 m ab gewachsenem Boden und deren Fläche 500 m2 nicht
 überschreitet;
@@ -1481,6 +1484,12 @@ Hütten
 für
 Kleintiere
 (Hühnerställe,
+31
+
+Raumplanungs- und Baugesetz – R
+
+710.11
+
 Kaninchenställe…), Garagen, Autounterstände oder Parkplätze,
 Gartenhäuser,
 unbeheizte
@@ -1488,21 +1497,10 @@ Wintergärten,
 Biotope,
 private
 Schwimmbäder.
-
-31
-
-Raumplanungs- und Baugesetz – R
-
-710.11
-
-2
-
-Im Zweifelsfalle holt der Gemeinderat vorher das Gutachten der
+2 Im Zweifelsfalle holt der Gemeinderat vorher das Gutachten der
 Oberamtsperson ein.
 Art. 86
-
 c) Spezialgesetzgebung
-
 Vorbehalten sind die besonderen Bestimmungen der Bundesgesetzgebung
 sowie namentlich die Bestimmungen über:
 a) die Reklamen (Gesetz vom 6. November 1986 über die Reklamen);
@@ -1527,11 +1525,8 @@ dessen
 Ausführungsreglement; Gesetz vom 30. Mai 1990 über die
 Bodenverbesserungen).
 Art. 87
-
 Befreiung von der Bewilligung (Art. 135 Abs. 3 RPBG)
-
 1 Keine Baubewilligung ist nötig für:
-
 a) Unterhalts- und Ausbesserungsarbeiten, die weder das Aussehen und
 die Struktur des Bauwerkes noch die Zweckbestimmung der Räume
 wesentlich verändern;
@@ -1546,9 +1541,6 @@ Wasseraufbereitungssystem, die nicht überdeckt und nicht beheizt sind;
 c) Garten- und Aussenraumgestaltungen oder Anlagen wie Treppen,
 Brunnen, Skulpturen;
 d) Einfriedungen;
-e) Treibhäuser und Tunnels für den Gemüse- und Gartenbau mit
-saisonalem Charakter und die am Ende der Saison wieder abgebaut
-werden;
 
 32
 
@@ -1556,16 +1548,23 @@ Raumplanungs- und Baugesetz – R
 
 710.11
 
+e) Treibhäuser und Tunnels für den Gemüse- und Gartenbau mit
+saisonalem Charakter und die am Ende der Saison wieder abgebaut
+werden;
 f) Wohnwagen und Mobilheime in den von der Ortsplanung dafür
 vorgesehenen Zonen.
 2 Das vereinfachte Verfahren ist indessen anwendbar, wenn sich die in den
 Buchstaben a bis d aufgezählten Bauten und Anlagen in einer Schutzzone
 befinden oder in Verbindung stehen zu einem geschützten Gebäude.
+3 Bewilligungsfreie Solaranlagen nach dem Bundesrecht müssen dreissig
+Tage vor Baubeginn der Gemeinde gemeldet werden. Welche Pläne und
+Unterlagen der Meldung beigelegt werden müssen, wird in den Richtlinien
+der Direktion (Art. 89 Abs. 2) festgelegt.
 2. ABSCHNITT
 Baubewilligungsverfahren (Art. 137, 140, 144, 147–149 RPBG)
 Art. 88
 Vorprüfungsgesuch (Art. 137 RPBG)
-1 Das Vorprüfungsgesuch wird bei der Gemeinde eingereicht. Der
+Das Vorprüfungsgesuch wird bei der Gemeinde eingereicht. Der
 Gemeinderat nimmt Stellung zum Gesuch und übergibt das Dossier dem
 BRPA.
 2 Das BRPA holt die Stellungnahmen der interessierten Amtsstellen und
@@ -1574,6 +1573,8 @@ Gesuchsteller oder der Gesuchstellerin, der Gemeinde und der
 Oberamtsperson bekannt.
 3 Für die Fälle nach Artikel 155 RPBG ist ein Vorprüfungsgesuch
 obligatorisch.
+1
+
 Art. 89
 
 Hinterlegung des Baugesuchs
@@ -1583,28 +1584,31 @@ Hinterlegung des Baugesuchs
 sie oder er ein Baugesuch bei der Gemeinde einreicht.
 2 Im Gesuch müssen sämtliche zur Prüfung erforderlichen Angaben und
 Dokumente gemäss den Richtlinien der Direktion enthalten sein.
-
 Art. 90
+
 Prüfung des Baugesuchs
-1 Die Gemeinde prüft das Gesuch formell und materiell; nötigenfalls
+
+1
+
+Die Gemeinde prüft das Gesuch formell und materiell; nötigenfalls
 beantragt sie die erforderlichen Ergänzungen.
 2 Falls sie einen Formmangel feststellt, schickt sie der Gesuchstellerin oder
 dem Gesuchsteller das Gesuch zur Verbesserung zurück. Auf ein zweites
 mit Formmängeln behaftetes Gesuch tritt sie nicht ein.
-3 Widerspricht ein Projekt offensichtlich dem öffentlichen Baurecht oder
-könnte es nur mit einer Abweichung bewilligt werden, die nicht beantragt
-wurde, benachrichtigt die Gemeinde die Gesuchstellerin oder den
-Gesuchsteller oder die Person, die sie oder ihn vertritt, schriftlich darüber.
-Das Verfahren wird fortgesetzt, sofern die Gesuchstellerin oder der
-Gesuchsteller oder die Person, die sie oder ihn vertritt, die
-Gemeindebehörde innert dreissig Tagen ab Eröffnung des Mangels darüber
-
 33
 
 Raumplanungs- und Baugesetz – R
 
 710.11
 
+3 Widerspricht ein Projekt offensichtlich dem öffentlichen Baurecht oder
+
+könnte es nur mit einer Abweichung bewilligt werden, die nicht beantragt
+wurde, benachrichtigt die Gemeinde die Gesuchstellerin oder den
+Gesuchsteller oder die Person, die sie oder ihn vertritt, schriftlich darüber.
+Das Verfahren wird fortgesetzt, sofern die Gesuchstellerin oder der
+Gesuchsteller oder die Person, die sie oder ihn vertritt, die
+Gemeindebehörde innert dreissig Tagen ab Eröffnung des Mangels darüber
 informiert, am Gesuch festhalten zu wollen. Ansonsten gilt das Gesuch als
 zurückgezogen.
 Art. 91
@@ -1623,8 +1627,11 @@ aufzustellen, befreien.
 4 Die Gemeinde kann das Aufstellen von Baugespannen für die Auflage
 eines Detailbebauungsplans verlangen.
 Art. 92
+
 Veröffentlichung
+
 1 Die Gemeinde veranlasst nach Annahme des vollständigen Dossiers so
+
 rasch als möglich die Veröffentlichung im Amtsblatt. Sie kann überdies die
 Anzeige mit anderen zur Verfügung stehenden Kommunikationsmitteln
 veröffentlichen.
@@ -1646,40 +1653,48 @@ allfälliger
 Umweltverträglichkeitsbericht müssen ebenfalls in der Anzeige oder im
 Falle des vereinfachten Verfahrens im eingeschriebenen Brief enthalten
 sein.
-Art. 93
-Einsprache (Art. 140 Abs. 3 RPBG)
-1 Wird eine Einsprache eingereicht, so informiert die Gemeinde die
-Gesuchstellerin oder den Gesuchsteller darüber und leitet ihr oder ihm eine
-Kopie der Einsprache zu.
-2 Im Falle einer Einsprache kann die Gemeinde oder die Oberamtsperson
-die Parteien zu einer Einigungsverhandlung einladen.
 
 34
 
 Raumplanungs- und Baugesetz – R
 
+Art. 93
+
 710.11
 
+Einsprache (Art. 140 Abs. 3 RPBG)
+
+1
+
+Wird eine Einsprache eingereicht, so informiert die Gemeinde die
+Gesuchstellerin oder den Gesuchsteller darüber und leitet ihr oder ihm eine
+Kopie der Einsprache zu.
+2 Im Falle einer Einsprache kann die Gemeinde oder die Oberamtsperson
+die Parteien zu einer Einigungsverhandlung einladen.
 Art. 94
 
-Stellungnahmen
+Stellungnahmen und Vorentscheide
 a) Im ordentlichen Verfahren
 1 Die Gemeinde begutachtet die Baubewilligungsgesuche und nimmt
 Stellung zu den allfälligen Einsprachen. Sie übergibt das Dossier dem
 BRPA innert einer Frist von 20 Tagen nach Ablauf der öffentlichen
 Auflage; besondere Umstände bleiben vorbehalten.
-2 Das BRPA holt so rasch als möglich die erforderlichen Stellungnahmen
-ein und vergewissert sich, dass die allfälligen Vorentscheide erteilt wurden.
-Nötigenfalls setzt es den zuständigen Organen Fristen. Im Übrigen gelten
-die Artikel 30 und 90 sinngemäss.
-3 Das BRPA leitet das Dossier mit seinem Gesamtgutachten der
+2 Das BRPA konsultiert die betroffenen Amtsstellen und Organe; diese
+erstellen ihre Stellungnahmen in einer Frist von dreissig Tagen nach
+Empfang des Dossiers. Wenn es aufgrund des besonderen
+Schwierigkeitsgrads oder weil das Projekt nicht den Vorschriften
+entspricht, gerechtfertigt ist, kann auf Antrag eine Verlängerung von
+fünfzehn Tagen gewährt werden.
+3 Es wird angenommen, dass die Amtsstelle oder das Organ, die oder das
+die anfängliche oder verlängerte Frist nicht einhält, auf eine Stellungnahme
+verzichtet.
+4 Das BRPA vergewissert sich gegebenenfalls, dass es die Vorentscheide
+erhalten hat. Es leitet das Dossier mit seinem Gesamtgutachten der
 Oberamtsperson zum Entscheid weiter.
+5 Im Übrigen gilt Artikel 90 Abs. 1 und 2 sinngemäss.
 Art. 95
-
 b) Im vereinfachten Verfahren
-
 1
-
 Bei Objekten, die im vereinfachten Verfahren behandelt werden, holt der
 Gemeinderat so rasch als möglich die erforderlichen Stellungnahmen der
 Amtsstellen und Organe ein, namentlich, wenn es sich um geschützte oder
@@ -1690,7 +1705,14 @@ berührt oder Gegenstand einer Schutzmassnahme bildet. Sie vergewissert
 sich, dass allfällige Vorentscheide erteilt wurden.
 2 Die speziellen Bestimmungen für die Gehölze ausserhalb des Waldareals
 (Art. 18 Abs. 1 Bst. b des Reglements vom 27. Mai 2014 über den Naturund Landschaftsschutz) bleiben vorbehalten.
+
+35
+
+Raumplanungs- und Baugesetz – R
+
 Art. 96
+
+710.11
 
 Entscheide
 
@@ -1706,14 +1728,7 @@ a) gegen das Projekt keine Einsprache erhoben wurde und es in allen
 Punkten den Gesetzen und Reglementen entspricht;
 b) das Dossier vollständig ist und keine besondere Komplexität aufweist.
 3 Die Sistierung eines Baugesuchs bleibt vorbehalten.
-
-35
-
-Raumplanungs- und Baugesetz – R
-
 Art. 97
-
-710.11
 
 Projektänderung
 
@@ -1735,11 +1750,8 @@ der Gemeinde übermittelt.
 Bewilligung der Oberamtsperson, den konsultierten Amtsstellen und, für
 Bauten ausserhalb der Bauzone, dem BRPA.
 Art. 99
-
 Vorzeitiger Baubeginn (Art. 144 RPBG)
-
 1 Ausnahmsweise kann die nach Artikel 139 RPBG zuständige Behörde auf
-
 begründetes Gesuch der Gesuchstellerin oder des Gesuchstellers hin unter
 folgenden Voraussetzungen den vorzeitigen Baubeginn bewilligen:
 a) Die gesuchstellende Person weist nach, dass ihr ein übermässiger
@@ -1748,6 +1760,12 @@ können.
 b) Die öffentliche oder beschränkte Auflage ist beendet.
 c) Gegen die Arbeiten, für die der vorzeitige Baubeginn beantragt wird,
 wurde keine Einsprache eingereicht.
+36
+
+Raumplanungs- und Baugesetz – R
+
+710.11
+
 d) Im Rahmen des ordentlichen Verfahrens wurde das Dossier dem BRPA
 übermittelt. Das BRPA und die Gemeinde werden vorgängig angehört.
 2 Falls nötig konsultiert die zuständige Behörde direkt die betroffenen
@@ -1758,20 +1776,8 @@ Einverständnis einzuholen.
 4 Die Bewilligung zum vorzeitigen Baubeginn wird auf Kosten und Gefahr
 der Gesuchstellerin oder des Gesuchsstellers erteilt, ohne den Ausgang des
 Baugesuchs zu präjudizieren. Rechte Dritter bleiben vorbehalten.
-
-36
-
-Raumplanungs- und Baugesetz – R
-
-Art. 100
-
-710.11
-
-Begriff des Baubeginns (Art. 145 RPBG)
-
-1
-
-Die Arbeiten gelten als begonnen, soweit diese konkret und ernsthaft
+Art. 100 Begriff des Baubeginns (Art. 145 RPBG)
+1 Die Arbeiten gelten als begonnen, soweit diese konkret und ernsthaft
 aufgenommen wurden und eine Tragweite aufweisen, die aufzeigt, dass die
 Eigentümerin oder der Eigentümer erhebliche Kosten für deren Beginn und
 deren Weiterführung aufgewendet hat, wie namentlich bedeutende
@@ -1794,13 +1800,24 @@ den Fällen von Artikel 3 Abs. 2.
 2 Ist für die Abweichung die Oberamtsperson zuständig, so nimmt die
 Gemeinde zur Abweichung im Rahmen ihres Gutachtens zum Baugesuch
 Stellung.
-Art. 102 b) Entscheid und Wirkung der Verweigerung der Abweichung
+Art. 102
+
+b) Entscheid und Wirkung der Verweigerung der Abweichung
+
 1 Gleichzeitig mit dem Bewilligungsentscheid fällt die zuständige Behörde
+
 einen begründeten Entscheid über das Abweichungsgesuch. Sie teilt ihn der
 Gesuchstellerin oder dem Gesuchsteller, den allfälligen Einsprechenden
 und gegebenenfalls der Gemeinde unter Angabe des Rechtsweges und der
 Beschwerdefrist mit.
+37
+
+Raumplanungs- und Baugesetz – R
+
+710.11
+
 2 Ist der Entscheid über die Verweigerung der Abweichung rechtskräftig
+
 geworden, so hat die Gesuchstellerin oder der Gesuchsteller die bereits
 aufgelegten Pläne entsprechend zu ändern. Eine neue öffentliche Auflage
 ist nicht erforderlich, wenn die Änderung nur in der Beseitigung des
@@ -1813,16 +1830,7 @@ c) Entschädigung
 
 Anträge enthalten. Er ist innert der in Artikel 101 Abs. 1 vorgesehenen
 Frist mit Brief an die Gemeindeverwaltung zu richten oder dort abzugeben.
-
-37
-
-Raumplanungs- und Baugesetz – R
-
-710.11
-
-2
-
-Der Entschädigungsanspruch wird in der Folge dem Dossier des
+2 Der Entschädigungsanspruch wird in der Folge dem Dossier des
 Baubewilligungsgesuches beigelegt.
 3 Soweit die zuständige Behörde eine Bewilligung mit einer Abweichung
 erteilt, setzt sie gleichzeitig den Anstösserinnen und Anstössern, die eine
@@ -1851,6 +1859,13 @@ von der Richterin oder vom Richter verlangen, dass erneut und summarisch
 4
 Wird eine Beschwerde gegen den Baubewilligungsentscheid
 gutgeheissen, so gelten die Absätze 2 und 3 sinngemäss.
+
+38
+
+Raumplanungs- und Baugesetz – R
+
+710.11
+
 9. KAPITEL
 Materialabbau (Art. 154 ff. RPBG)
 Art. 105 Einreichung des Bewilligungsgesuchs
@@ -1867,15 +1882,7 @@ Aufschüttungen erteilt die Direktion die Abbaubewilligung für eine oder
 mehrere Etappen für eine Dauer von fünf Jahren.
 2 Der Dossierinhalt für eine Verlängerung der Abbaubewilligung wird in
 den Richtlinien der Direktion festgelegt.
-
-38
-
-Raumplanungs- und Baugesetz – R
-
-710.11
-
 3 Bevor die Direktion über das Verlängerungsgesuch entscheidet, hört sie
-
 so weit nötig die betroffenen Amtsstellen und die Gemeinde an.
 Art. 107
 
@@ -1898,10 +1905,21 @@ Garantien, die auf erstes Verlangen hin ausbezahlt werden, ausgestaltet
 sein.
 2 Zu gegebener Zeit führen die betroffenen Amtsstellen die zur Freigabe der
 geforderten Sicherheiten nötigen Kontrollen durch.
-Art. 109 Betriebsreglement für Aufschüttungen (Art. 163 RPBG)
-1 Die Betreiberin oder der Betreiber erstellt ein Betriebsreglement für
+Art. 109
+
+Betriebsreglement für Aufschüttungen (Art. 163 RPBG)
+
+1
+
+Die Betreiberin oder der Betreiber erstellt ein Betriebsreglement für
 Aufschüttungen, das folgende Elemente enthält:
 a) die garantierten Öffnungszeiten;
+39
+
+Raumplanungs- und Baugesetz – R
+
+710.11
+
 b) die garantierten Tarife;
 c) die Schätzung des jährlich verfügbaren Aufschüttungsvolumens;
 d) die Angabe, ab welchem Zeitpunkt mit der Aufschüttung begonnen
@@ -1912,13 +1930,6 @@ Herkunft.
 2 Das Reglement wird dem Bewilligungsgesuch beigelegt.
 3 Im Falle einer Änderung des Reglements ist dieses der Direktion zur
 Validierung zuzustellen.
-
-39
-
-Raumplanungs- und Baugesetz – R
-
-710.11
-
 10. KAPITEL
 Baupolizei (Art. 165 und 166 RPBG)
 Art. 110 Arbeitsausführung
@@ -1943,7 +1954,14 @@ die Mitarbeit eines qualifizierten Dritten in Anspruch nehmen.
 gesetzliche oder reglementarische Abstand genau eingehalten oder
 unterschritten wird, muss das Schnürgerüst von einer offiziellen
 Geometerin oder einem offiziellen Geometer kontrolliert werden.
+40
+
+Raumplanungs- und Baugesetz – R
+
+710.11
+
 6 Die Vertreterinnen und Vertreter der Gemeinde- oder Kantonsbehörde
+
 sind jederzeit zum Betreten der Baustelle berechtigt; auf Verlangen muss
 die Bauherrschaft den Kontrollen beiwohnen oder sich vertreten lassen.
 7 Nach Abschluss der Bauarbeiten hat die Bauherrschaft das Gelände innert
@@ -1955,14 +1973,7 @@ verzögert wird, so muss die Gemeinde von der Eigentümerin oder vom
 Eigentümer eine Erklärung verlangen, wonach die oder der mit der
 Kontrolle des Schnürgerüstes beauftragte Geometerin oder Geometer diese
 Arbeiten ausführen wird.
-40
-
-Raumplanungs- und Baugesetz – R
-
-710.11
-
 2 Die Gemeinde wird von der Geometerin oder vom Geometer über die
-
 Beendigung der Arbeiten benachrichtigt.
 Art. 112
 
@@ -1977,19 +1988,31 @@ dem Amt für Kulturgüterschutz übergeben werden.
 Bezugsbewilligung übergeben werden.
 IV. TITEL
 Schlussbestimmungen
-Art. 113 Eintragung im REG
+Art. 113
+
+Eintragung im REG
+
 Personen, die noch nicht in den Registern A oder B des REG eingetragen
 und kraft des Raumplanungs- und Baugesetzes vom 9. Mai 1983 befähigt
 sind, Planungsdossiers oder Baubewilligungsgesuche einzureichen, haben
 sich innert einer Frist von zwei Jahren einzutragen, damit ihre Befähigung
 gemäss den Artikeln 5 und 6 anerkannt werden kann.
 Art. 114
+
 Änderung geltenden Rechts
+
 Folgende Reglemente, Beschlüsse und Verordnungen werden gemäss den
 Bestimmungen im Anhang, der integrierender Bestandteil dieses
 Reglements bildet, geändert:
 1. Ausführungsreglement vom 28. Dezember 1981 zum Gesetz über die
 Gemeinden (ARGG; SGF 140.11);
+
+41
+
+Raumplanungs- und Baugesetz – R
+
+710.11
+
 2. Ausführungsreglement vom 17. August 1993 zum Gesetz über den
 Schutz der Kulturgüter (ARKGSG) (SGF 482.11);
 3. Beschluss vom 10. April 1990 über die Erhaltung des Baukulturgutes
@@ -2009,25 +2032,13 @@ Juli
 die
 Umweltverträglichkeitsprüfungen und die massgeblichen Verfahren
 (UVPVV) (SGF 810.15);
-41
-
-Raumplanungs- und Baugesetz – R
-
-710.11
-
 8. Reglement vom 20. Januar 1998 über die Abfallbewirtschaftung (ABR)
 (SGF 810.21);
 9. Reglement vom 11. Dezember 2001 über den Wald und den Schutz vor
 Naturereignissen (WSR) (SGF 921.11).
-Art. 115
-
-Aufhebung bisherigen Recht
-
+Art. 115 Aufhebung bisherigen Recht
 Das Ausführungsreglement vom 18. Dezember 1984 zum Raumplanungsund Baugesetz vom 9. Mai 1983 (SGF 710.11) wird aufgehoben.
-Art. 116
-
-Inkrafttreten
-
+Art. 116 Inkrafttreten
 Dieses Reglement tritt am 1. Januar 2010 in Kraft.
 
 Genehmigung
