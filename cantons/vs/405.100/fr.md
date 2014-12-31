@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "405.100"
 title: "Reglement über den Gemeindeanteil an den Gehältern des Personals der obligatorischen Schulzeit und an den Betriebsausgaben der spezialisierten Institutionen"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/182065/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/182066/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32195"
 format: "pdf"
 ---
@@ -70,6 +70,11 @@ d) Institut Saint-Raphaël à Grimisuat;
 e) Institut Don Bosco - Saint-Joseph à Sion;
 f) Institut Sainte-Agnès à Sion;
 g) Institut La Castalie à Monthey.
+1bis
+Les centres pédagogiques spécialisés sont considérés comme des
+institutions d'enseignement spécialisés s'agissant de leurs charges
+d'exploitation (hors traitement du personnel enseignant de la scolarité
+obligatoire).1
 2
 Les charges d’exploitation (hors traitement du personnel de la scolarité
 obligatoire) des institutions d’enseignement spécialisé mentionnées à l’alinéa
@@ -90,16 +95,30 @@ Les charges d’exploitation (hors traitement du personnel de la scolarité
 obligatoire) des institutions d’éducation spécialisée mentionnées à l’alinéa 1
 correspondent à la part des élèves de ces institutions suivant la scolarité
 obligatoire du montant reconnu au subventionnement par le Département.
+3
+Le solde non couvert par la participation parentale lors de placement
+d'enfants auprès de familles d'accueil professionnelles dûment autorisées par
+le Service cantonal de la jeunesse est également pris en compte dans les
+charges d'exploitation des institutions d'éducation spécialisée.1
 Art. 6
 Effectif des élèves de la scolarité obligatoire
-L’effectif total des élèves de la scolarité obligatoire et des institutions
-spécialisées comprend les élèves scolarisés en Valais dans un établissement:
-a) de l’enseignement primaire, y compris ceux de l’enfantine;
-b) du cycle d’orientation, et
-c) des institutions spécialisées (institutions d’enseignement et d’éducation
-spécialisées) telles que listées dans le présent règlement et qui suivent une
-scolarité obligatoire.
-Art. 7
+1
+L'effectif total des élèves de la scolarité obligatoire et des institutions
+spécialisées comprend les élèves domiciliés en Valais et scolarisés:1
+a) dans un établissement public valaisan de l'enseignement primaire, y
+compris l'enfantine;1
+b) dans un établissement public valaisan du cycle d'orientation, et1
+c) dans des institutions spécialisées (institutions d'enseignement et
+d'éducation spécialisées) telles que listées dans le présent règlement et qui
+suivent une scolarité obligatoire.1
+2
+Les élèves relevant du domaine de l'asile ne sont pas pris en compte dans
+l'effectif des élèves; les charges s'y référant sont réparties sur l'ensemble des
+communes ainsi que sur le canton, conformément aux clés de répartition
+prévues dans le présent règlement.1
+
+405.100
+-3Art. 7
 Coût moyen par élève
 1
 Le coût moyen par élève du traitement du personnel de la scolarité
@@ -111,9 +130,6 @@ Le coût moyen par élève des charges d’exploitation des institutions
 spécialisées s’obtient en divisant les charges d’exploitation des institutions
 spécialisées définies aux articles 3, 4 et 5 par l’effectif des élèves de la
 scolarité obligatoire défini à l’article 6.
-
-405.100
--3-
 
 Section 2:
 
@@ -132,23 +148,28 @@ dans le système de base de données de gestion des écoles, sous la
 responsabilité des directions d’école, respectivement des commissions
 scolaires, des communes ou des associations de communes.
 3
-La direction d’école, respectivement la commission scolaire, la commune ou
-les associations de communes doivent mettre à jour, dans les délais impartis,
-la liste des élèves scolarisés dans leur(s) établissement(s) scolaire(s) au 31
-décembre via le système de base de données de gestion des écoles.
+La direction d'école, respectivement la commission scolaire, la commune ou
+les associations de communes doivent mettre à jour pour le 31 janvier de
+chaque année, la liste des élèves scolarisés dans leur(s) établissement(s)
+scolaire(s) au 31 décembre précédent en vérifiant l'exactitude des informations
+et notamment l'adresse de domicile des élèves via le système de base de
+données de gestion des écoles.1
 4
-Chaque commune extrait ensuite à l’aide du système de base de données de
+Chaque commune extrait ensuite à l'aide du système de base de données de
 gestion des écoles, une liste nominative des élèves domiciliés sur son
-territoire. La commune est responsable de valider dans les délais impartis le
-nombre d’élèves domiciliés sur son territoire au 31 décembre et scolarisés
-dans le canton. En cas d’erreur, la commune doit contacter la direction d’école
+territoire. La commune est responsable de valider pour le 28 février le nombre
+d'élèves domiciliés sur son territoire au 31 décembre précédent et scolarisés
+dans le canton. En cas d'erreur, la commune doit contacter la direction d'école
 concernée, respectivement la commission scolaire, la commune ou les
 associations de commune pour effectuer les modifications dans les délais
-impartis. En cas de litige, le Département décide.
+impartis. En cas de litige, le Département décide.1
 5
 Les communes sont responsables de valider les listes des élèves,
-conformément à l’alinéa 3, qui serviront de base pour la facturation par le
-canton des contributions communales.
+conformément à l'alinéa 3, qui serviront de base pour la facturation par le
+canton des contributions communales. En cas de non validation par une
+commune de la liste des élèves domiciliés sur son territoire dans les délais
+impartis, les données issues du système de base de données de gestion des
+écoles arrêtées au 28 février font foi.1
 6
 Les communes sont responsables de budgétiser et de comptabiliser leurs
 contributions par degré d’enseignement (primaire, y compris enfantine, cycle
@@ -157,7 +178,14 @@ comptable harmonisé en vigueur.
 7
 Les communes doivent payer leurs contributions dans les délais impartis,
 selon les dispositions de l’ordonnance concernant les procédures
-d'encaissement et de recouvrement du 28 juin 2006.
+
+405.100
+-4d'encaissement et de recouvrement du 28 juin 2006.
+8
+En cas d'erreur relative au domicile des élèves et imputable à une ou
+plusieurs communes, les communes sont tenues de régler dans les délais
+requis la totalité des factures au canton. Les compensations éventuelles
+doivent être effectuées entre les communes concernées.1
 Art. 9
 Contributions des communes
 1
@@ -174,9 +202,6 @@ des parts communales définies aux alinéas 1 et 2.
 Les contributions communales s’obtiennent en multipliant la part définie à
 l’alinéa 3 par le nombre d’élèves domiciliés sur leur territoire par degré
 d’enseignement.
-
-405.100
--4-
 
 Section 3:
 
@@ -203,7 +228,8 @@ L’Etat fournit aux directions d’école et aux communes l’outil et la forma
 nécessaires pour utiliser le système de base de données de gestion des écoles.
 5
 Le Département fournit chaque année aux communes les informations
-nécessaires à l'élaboration du budget.
+nécessaires à l'élaboration du budget au plus tard pour la fin du mois de
+septembre en principe.1
 Art. 11
 Contributions du canton
 1
@@ -216,9 +242,11 @@ obligatoire) s’élève à 30 pour cent.
 3
 La part totale du canton au coût moyen par élève correspond à la somme des
 parts du canton définies aux alinéas 1 et 2.
-4
-La contribution cantonale s’obtient en multipliant la part définie à l’alinéa 3
+
+405.100
+-5La contribution cantonale s’obtient en multipliant la part définie à l’alinéa 3
 par l’effectif total des élèves de la scolarité obligatoire défini à l’article 6.
+4
 
 Section 4:
 
@@ -235,5 +263,24 @@ effet rétroactif au 1er janvier 2012.
 Ainsi adopté en Conseil d'Etat à Sion, le 20 juin 2012.
 La présidente du Conseil d'Etat: Esther Waeber-Kalbermatten
 Le chancelier d'Etat: Philipp Spörri
+Intitulé et modifications
+Règlement concernant la contribution des
+communes au traitement du personnel de la
+scolarité obligatoire et aux charges
+d'exploitation des institutions spécialisées
+du 20 juin 2012
+1
+Modification du 11 février 2015
 
 Powered by TCPDF (www.tcpdf.org)
+
+Publication
+BO No 26/2012
+
+Entrée en
+vigueur
+01.01.2012
+
+BO No 8/2015
+
+01.01.2015
