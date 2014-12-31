@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "741.12"
 title: "Verordnung über Förderungsbeiträge nach dem Energiegesetz"
 lang: "de"
-version: "2012-11-01"
-source: "https://www.lexfind.ch/tolv/81376/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/81381/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16494"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Verordnung
 über Förderungsbeiträge nach dem Energiegesetz
-vom 4. September 2012 (Stand 1. November 2012)
+vom 4. September 2012 (Stand 1. Januar 2015)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -82,6 +82,11 @@ Anlagen.
 Keine Förderungsbeiträge werden für Massnahmen gewährt, die bereits mit öffentlichen Geldern des Bundes unterstützt werden. Davon ausgenommen sind Beiträge für Massnahmen ohne Bezug zur Energiepolitik.
 2
 
+Massnahmen, für die Bescheinigungen nach dem Bundesgesetz über die Reduktion der CO₂-Emissionen vom 23. Dezember 2011 3 ausgestellt werden, können mit
+Förderungsbeiträgen unterstützt werden, wenn die erzielte Verminderung der
+CO₂-Emissionen dem Kanton entsprechend dem Verhältnis zwischen Förderungsbeitrag und Höhe des Verkaufserlöses der Bescheinigungen angerechnet wird.*
+3
+
 Art. 5
 
 Beitragsgesuche
@@ -111,13 +116,17 @@ Die Beitragszusicherung erfolgt in Form einer Verfügung im Rahmen der mit
 dem Voranschlag gewährten Kredite. Sie kann mit Bedingungen und Auflagen verbunden werden.
 2
 
-Reichen die Kredite nicht für alle eingereichten Gesuche aus, ist für die Beitragszusicherung der Zeitpunkt der Übergabe des vollständigen Beitragsgesuchs an die
-Schweizerische Post massgebend.
 3
 
 2
 
+SR 641.71.
+
 741.12
+Reichen die Kredite nicht für alle eingereichten Gesuche aus, ist für die Beitragszusicherung der Zeitpunkt der Übergabe des vollständigen Beitragsgesuchs an die
+Schweizerische Post massgebend.
+3
+
 Art. 7
 
 b) Verfall
@@ -125,6 +134,9 @@ b) Verfall
 Die Beitragszusicherung verfällt, wenn die Voraussetzungen zur Auszahlung
 nicht innert zwei Jahren nach der Zusicherung erfüllt sind. Massgebend ist das Datum der Verfügung über die Beitragszusicherung.
 1
+
+Die Regierung kann im Förderungsprogramm für einzelne Massnahmen abweichende Fristen festlegen.*
+1bis
 
 Die zuständige Stelle des Kantons kann diese Frist auf begründetes Gesuch hin
 um höchstens 12 Monate verlängern.
@@ -168,6 +180,9 @@ Die zuständige Stelle des Kantons kann verlangen, dass ihr der Energieverbrauch
 der ersten drei Betriebsjahre mitgeteilt wird.
 1
 
+3
+
+741.12
 Art. 11
 
 Rückforderung
@@ -179,9 +194,6 @@ oder ihrem Zweck entfremdet wird;
 c) wesentliche mit der Beitragszusicherung verbundene Bedingungen und Auflagen nicht eingehalten werden.
 1
 
-3
-
-741.12
 Sie kann in begründeten Fällen auf die Rückforderung ganz oder teilweise verzichten.
 2
 
@@ -231,9 +243,12 @@ a) Voraussetzungen
 Massnahmen zur Erforschung und Erprobung erneuerbarer Energie sowie zur
 Entwicklung von Energiesparmassnahmen können gefördert werden, wenn sie:
 a) von Personen mit Sitz oder Wohnsitz im Kanton St.Gallen umgesetzt werden;
-b) an Bauten und Anlagen umgesetzt werden, die im Kanton St.Gallen liegen.
 1
 
+4
+
+741.12
+b) an Bauten und Anlagen umgesetzt werden, die im Kanton St.Gallen liegen.
 Art. 17
 
 b) Verfahren
@@ -245,9 +260,6 @@ Die zuständige Stelle des Kantons zahlt den Förderungsbeitrag in der Regel nac
 Einreichung und Genehmigung eines schriftlichen Schlussberichts aus.
 2
 
-4
-
-741.12
 Der Schlussbericht äussert sich zu den Ergebnissen der Massnahme und zu den
 in der Beitragszusicherung verfügten Anforderungen.
 3
@@ -297,17 +309,16 @@ Leistungsaufträge
 Die Regierung schliesst mit der Energieagentur St.Gallen GmbH Leistungsaufträge ab.
 1
 
-Die Leistungsaufträge regeln den Inhalt der übertragenen Aufgaben in den Einzelheiten sowie die Abgeltung.
-2
-
 5
 
 741.12
+Die Leistungsaufträge regeln den Inhalt der übertragenen Aufgaben in den Einzelheiten sowie die Abgeltung.
+2
 
 IV. Schlussbestimmungen
 Art. 21
 
-3
+4
 
 Art. 22
 
@@ -323,7 +334,7 @@ Art. 23
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung über Förderungsbeiträge nach dem Energiegesetz vom 12. Dezember 20004 wird aufgehoben.
+Die Verordnung über Förderungsbeiträge nach dem Energiegesetz vom 12. Dezember 20005 wird aufgehoben.
 1
 
 Art. 24
@@ -334,8 +345,8 @@ Vollzugsbeginn
 
 Dieser Erlass wird ab 1. November 2012 angewendet.
 
-3
 4
+5
 
 Änderungen bisherigen Rechts werden nicht aufgeführt.
 nGS 36–19 (sGS 741.12).
@@ -347,29 +358,53 @@ nGS 36–19 (sGS 741.12).
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
+Art. 4, Abs. 3
+Art. 7, Abs. 1bis
 
 Änderungstyp
 Grunderlass
+eingefügt
+eingefügt
 
 nGS-Fundstelle
 47–145
+2015-071
+2015-071
 
-Erlassdatum Vollzugsbeginn
+Erlassdatum
 04.09.2012
+30.06.2015
+30.06.2015
+
+Vollzugsbeginn
 01.11.2012
+01.01.2015
+01.01.2015
+
+Änderungstyp
+Grunderlass
+eingefügt
+eingefügt
+
+nGS-Fundstelle
+47–145
+2015-071
+2015-071
 
 * Änderungstabelle - Nach Erlassdatum
-Erlassdatum Vollzugsbeginn
+Erlassdatum
 04.09.2012
+30.06.2015
+30.06.2015
+
+Vollzugsbeginn
 01.11.2012
+01.01.2015
+01.01.2015
 
 Bestimmung
 Erlass
-
-Änderungstyp
-Grunderlass
-
-nGS-Fundstelle
-47–145
+Art. 4, Abs. 3
+Art. 7, Abs. 1bis
 
 7
