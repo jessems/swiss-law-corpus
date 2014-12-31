@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "172.110.1"
 title: "Organisationsverordnung der Direktion der Justiz und des Innern"
 lang: "de"
-version: "2014-08-01"
-source: "https://www.lexfind.ch/tolv/132988/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/132992/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23692"
 format: "pdf"
 ---
@@ -23,40 +23,54 @@ Regierungsrates und der kantonalen Verwaltung (VOG RR) vom
 verfügt:
 
 1. Abschnitt: Gliederung
-§ 1. 1 Die Direktion der Justiz und des Innern ist in folgende, der VerwaltungsGruppe der Bereiche, Fachämter oder Fachstellen zugeordnete Ver- einheiten
+§ 1.24 1 Die Direktion der Justiz und des Innern gliedert sich in fol- Verwaltungseinheiten
+gende Verwaltungseinheiten:
 der Direktion
-waltungseinheiten gegliedert:
-a. Bereiche:
-1. Amt für Justizvollzug (JuV),
-2. Oberstaatsanwaltschaft und Staatsanwaltschaften (Strafverfolgung Erwachsene [SVE]),
-3.15 Oberjugendanwaltschaft und Jugendanwaltschaften (Jugendstrafrechtspflege [JSP]),
+a. Generalsekretariat,
+b. Bereiche:
+1. Amt für Justizvollzug (JUV),
+2. Strafverfolgung Erwachsene (SVE), bestehend aus der Oberstaatsanwaltschaft (OSTA) und den Staatsanwaltschaften (STA),
+3. Jugendstrafrechtspflege (JSP), bestehend aus der Oberjugendanwaltschaft (OJUGA) und den Jugendanwaltschaften (JUGA),
 4. Gemeindeamt (GAZ),
-b. Fachämter:
+c. Fachämter:
 1. Handelsregisteramt (HRA),
-2.16 Statistisches Amt (STAT),
-3.16 Staatsarchiv (StAZ),
-c. Fachstellen:
+2. Statistisches Amt (STAT),
+3. Staatsarchiv (STAZH),
+d. Fachstellen:
 1. Fachstelle für Gleichstellung von Frau und Mann (FFG),
-2. Fachstelle für Integrationsfragen (FS Integration),
-3. Fachstelle Kultur (FS Kultur),
+2. Fachstelle für Integrationsfragen (FI),
+3. Fachstelle Kultur (FK),
 4. Kantonale Opferhilfestelle (KOH).
-2 Die Gliederung der Bereiche und der Fachämter richtet sich nach
-Anhang 1 dieser Verordnung.
+2 Die Gliederung des Generalsekretariats, der Bereiche und der
+Fachämter richtet sich nach Anhang 1 dieser Verordnung.
 
-1. 10. 14 - 86
+1. 4. 15 - 88
 
 1
 
 172.110.1
+
+Organisationsverordnung – Direktion der Justiz und des Innern
+
 Administrativ
 angegliederte
 Bereiche
 
-Organisationsverordnung – Direktion der Justiz und des Innern
-
-§ 2. 1 Der Direktion sind die Statthalterämter und die Bezirksratskanzleien angegliedert.16
+§ 2. 1 Der Direktion sind die Statthalterämter und die Bezirksratskanzleien angegliedert.18
 2 Für diese gilt die Verordnung direkt, wo es ausdrücklich erwähnt
 ist, und sinngemäss, soweit dies mit deren Funktion und Aufgaben vereinbar ist.
+
+Administrativ
+betreute
+Einheiten
+
+§ 2 a.23 1 Die Direktion betreut die Evangelisch-reformierte Landeskirche, die Römisch-katholische Körperschaft, die Christkatholische Kirchgemeinde, die Israelitische Cultusgemeinde Zürich und die
+Jüdische Liberale Gemeinde nach Massgabe des Kirchengesetzes6 und
+des Gesetzes über die anerkannten jüdischen Gemeinden7 sowie der
+Verordnung zu diesen Gesetzen.
+2 Sie dient Behörden, Verwaltungsstellen, Religionsgemeinschaften
+und Einzelpersonen als Anlaufstelle für Religionsfragen, soweit diese
+den Staat betreffen.
 
 2. Abschnitt: Organisation
 A. Direktionsvorsteherin oder Direktionsvorsteher
@@ -71,27 +85,25 @@ a. stellt die Umsetzung der Legislaturziele des Regierungsrates in
 der Direktion sicher,
 b. legt die Legislaturziele und die ordentliche Aufgaben- und Finanzplanung der Direktion fest,
 c. genehmigt Planungen und Anträge der Verwaltungseinheiten,
-d. weist dem Generalsekretariat und den Verwaltungseinheiten Aufgaben und Kompetenzen zu,
-e. beaufsichtigt das Generalsekretariat, die Verwaltungseinheiten
-und die administrativ angegliederten Bereiche,
+d.24 weist den Verwaltungseinheiten Aufgaben und Kompetenzen zu,
+e.24 beaufsichtigt die Verwaltungseinheiten und die administrativ angegliederten Bereiche,
 f.
 gewährleistet die Vollzugs- und Rechtspflegeaufgaben der Direktion,
-g.19 führt die ihr oder ihm direkt Unterstellten und legt die Führungsund Controllinginstrumente der Direktion fest.
-
-Unterstellungen
-
-§ 4.15 1 Der Direktionsvorsteherin oder dem Direktionsvorsteher sind direkt unterstellt:
-a. die Generalsekretärin oder der Generalsekretär,
-b. die Leiterinnen und Leiter der Verwaltungseinheiten,
-c. die Direktionsassistenz.
-2 Die Direktionsvorsteherin oder der Direktionsvorsteher kann die
-Leiterinnen und Leiter von Fachstellen stattdessen der Generalsekretärin oder dem Generalsekretär unterstellen.18
+g.21 führt die ihr oder ihm direkt Unterstellten und legt die Führungsund Controllinginstrumente der Direktion fest.
 
 2
 
 Organisationsverordnung – Direktion der Justiz und des Innern
 
 172.110.1
+
+§ 4.17 1 Der Direktionsvorsteherin oder dem Direktionsvorste- Unterstellungen
+her sind direkt unterstellt:
+a. die Generalsekretärin oder der Generalsekretär,
+b. die Leiterinnen und Leiter der Verwaltungseinheiten,
+c. die Direktionsassistenz.
+2 Die Direktionsvorsteherin oder der Direktionsvorsteher kann die
+Leiterinnen und Leiter von Fachstellen stattdessen der Generalsekretärin oder dem Generalsekretär unterstellen.20
 
 B. Generalsekretariat
 § 5. 1 Das Generalsekretariat ist allgemeine Stabsstelle und Dienst- Aufgaben
@@ -104,9 +116,8 @@ zu erfüllenden Aufgaben der Direktion und bringt dabei insbesondere die Sicht d
 c. erfüllt die Aufgaben der Direktion, soweit sie keiner Verwaltungseinheit zugewiesen werden können,
 d. vertritt die Direktion in den Koordinationsorganen der Direktionen nach §§ 68 ff. VOG RR3,
 e. leitet die direktionsinternen Koordinationsgremien in den Querschnittbereichen.
-3 Es gliedert sich in den Bereich Support, Führung und Recht (SFR),
-die Hauptabteilung Logistik, Finanzen und Controlling (LFC) und den
-Personaldienst (PD).
+3 Es gliedert sich in den Stabs- und Rechtsdienst (SRD), die Hauptabteilung Informatik (IT JI), die Abteilung Finanzen, Controlling und
+Logistik (FCL) sowie den Personaldienst (PD).24
 § 6. 1 Die Generalsekretärin oder der Generalsekretär unterstützt Generaldie Direktionsvorsteherin oder den Direktionsvorsteher im gesamten sekretärin
 Aufgabenbereich. Sie oder er vertritt die Vorsteherin oder den Vor- oder
 Generalsekretär
@@ -117,15 +128,8 @@ und Aufgaben
 a. koordiniert die Zusammenarbeit unter den Verwaltungseinheiten
 der Direktion und mit den anderen Direktionen,
 b. informiert die Mitarbeitenden der Direktion und die Verwaltungseinheiten zusammen mit der oder dem Kommunikationsbeauftragten über Belange der gesamten Direktion.
-3 Im Rahmen der Leitung des Generalsekretariats nimmt sie oder
-er insbesondere folgende Aufgaben wahr:
-a. Planung und Steuerung der Aufgaben des Generalsekretariats,
-b. Personalführung,
-c.19 Regelung der Geschäftsverwaltung des Generalsekretariats,
-d. Regelung organisatorischer Belange und Festlegung von Prozessen,
-e. Qualitätsmanagement.
 
-1. 10. 14 - 86
+1. 4. 15 - 88
 
 3
 
@@ -133,10 +137,17 @@ e. Qualitätsmanagement.
 
 Organisationsverordnung – Direktion der Justiz und des Innern
 
+3 Im Rahmen der Leitung des Generalsekretariats nimmt sie oder
+er insbesondere folgende Aufgaben wahr:
+a. Planung und Steuerung der Aufgaben des Generalsekretariats,
+b. Personalführung,
+c.21 Regelung der Geschäftsverwaltung des Generalsekretariats,
+d. Regelung organisatorischer Belange und Festlegung von Prozessen,
+e. Qualitätsmanagement.
 4 Sie oder er kann im Einvernehmen mit der Direktionsvorsteherin
 oder dem Direktionsvorsteher bestimmte Aufgaben an ihre oder seine
 Stellvertretung oder andere Mitarbeitende des Generalsekretariats
-zur selbstständigen Erledigung übertragen.19
+zur selbstständigen Erledigung übertragen.21
 
 b. Personalgeschäfte
 
@@ -148,27 +159,21 @@ direkt Unterstellten.
 Antrag oder nach Rücksprache mit der Leiterin oder dem Leiter der
 Verwaltungseinheit. Bei wichtigen Personalgeschäften von Angestellten in Schlüsselpositionen nimmt sie oder er zudem Rücksprache mit
 der Direktionsvorsteherin oder dem Direktionsvorsteher.
-3 Die Generalsekretärin oder der Generalsekretär erledigt Personalgeschäfte von Mitarbeitenden des Generalsekretariats. Ihr oder
-ihm kommen die Aufgaben und Kompetenzen zu, die das Personalrecht den Ämtern und den Direktionen überträgt.
-4 Personalgeschäfte von Mitarbeitenden der Hauptabteilung LFC
-und des Personaldienstes werden von deren Leitungen erledigt, ausgenommen wichtige Personalgeschäfte von Angestellten in Schlüsselpositionen.
+3 . . .25
+4 . . .25
 
-Bereich SFR
+Stabs- und
+Rechtsdienst
 
-§ 8.19 1 Zum Bereich Support, Führung und Recht gehören zwei
-Fachteams sowie die oder der Kommunikationsbeauftragte.
-2 Der Bereich nimmt insbesondere folgende Aufgaben wahr:
+§ 8.24 1 Der Stabs- und Rechtsdienst besteht aus der Abteilung
+Justiz und der Abteilung Inneres sowie der oder dem Kommunikationsbeauftragten.
+2 Er nimmt insbesondere folgende Aufgaben wahr:
 a. Unterstützung der Direktionsvorsteherin oder des Direktionsvorstehers bei der Führung und Aufsicht der Direktion, einschliesslich
 Vorbereitung ihrer oder seiner Geschäfte,
 b. Rechtspflege namens der Direktion (Rechtsmitteldienst),
 c. Juristische und fachliche Unterstützung der Verwaltungseinheiten,
 d. Leitung von oder Mitwirkung bei Rechtsetzungsvorhaben und
 anderen Projekten,
-e. Aufgaben des Gesetzgebungsdienstes gemäss Rechtsetzungsverordnung vom 29. November 20004,
-f. Vollzug des Gesetzes über die Information und den Datenschutz
-vom 12. Februar 2007 (IDG)2 auf Stufe Direktion,
-g. Unterstützung und Koordination der Kommunikation gegen innen
-und aussen.
 
 4
 
@@ -176,39 +181,38 @@ Organisationsverordnung – Direktion der Justiz und des Innern
 
 172.110.1
 
+e. Aufgaben des Gesetzgebungsdienstes gemäss Rechtsetzungsverordnung vom 29. November 20004,
+f. Vollzug des Gesetzes über die Information und den Datenschutz
+vom 12. Februar 2007 (IDG)2 auf Stufe Direktion,
+g. Unterstützung und Koordination der Kommunikation gegen innen
+und aussen.
 3 Die Leitung des Rechtsmitteldienstes unterzeichnet im Namen
 der Direktion Rechtsmittelentscheide sowie Eingaben an Rechtsmittelinstanzen. Prozessleitende Entscheide von untergeordneter Bedeutung unterzeichnen die Sachbearbeitenden im Namen der Direktion.
-
-§ 9. 1 Die Hauptabteilung LFC gliedert sich in den Bereich Logis- Hauptabteilung
-tik und Infrastruktur, den Bereich Rechnungswesen und die Abteilung LFC
-Informatik.
-2 Die Hauptabteilung nimmt insbesondere folgende Aufgaben
-wahr:19
-a. Durchführung und Koordination der Prozesse gemäss Gesetz über
-Controlling und Rechnungslegung vom 9. Januar 2006 (CRG)6 einschliesslich Ressourcen- und Investitionsplanung aus Sicht der
-Direktion,
-b. Abwicklung des Rechnungswesens für einzelne Verwaltungseinheiten der Direktion und fachliche Beratung im Finanzwesen,
-c. Unterstützungsleistungen für das Direktionscontrolling,
-d. Koordination der Bautätigkeiten und fachliche Beratung der Verwaltungseinheiten im Bauwesen,
-e. Durchführung und Begleitung von Submissionsverfahren,
-f. Bereitstellung und Bewirtschaftung von Büro- und Betriebsräumlichkeiten sowie weiterer Infrastruktur für die Direktion,
-g. Entwicklung der Informatikstrategie der Direktion sowie Erbringung und Vermittlung aller Informatikdienstleistungen,
-h. Erbringung von Informatikdienstleistungen für die kantonale Verwaltung im Auftrag des Kantonalen IT-Teams (KITT; § 76 VOG
-RR3),
-i. Koordination des Internen Kontrollsystems (IKS) einschliesslich
-Pflege der Datenbank.
-3 Wichtige Schritte für die Bereitstellung von Infrastrukturleistungen
+§ 8 a.23 1 Die Hauptabteilung Informatik nimmt insbesondere fol- Hauptabteilung
+Informatik
+gende Aufgaben wahr:
+a. Entwicklung der Informatikstrategie der Direktion sowie Erbringung und Vermittlung aller Informatikdienstleistungen,
+b. Erbringung von Informatikdienstleistungen für die kantonale Verwaltung gemäss den Leistungsvereinbarungen zwischen dem Kantonalen IT-Team (KITT; § 76 VOG RR3) und der Direktion.
+2 Wichtige Schritte für die Bereitstellung von Informatikleistungen
 zugunsten einer Verwaltungseinheit, insbesondere Vertragsabschlüsse,
 bedürfen der Zustimmung der Leiterin oder des Leiters dieser Verwaltungseinheit.
-§ 10. Der Personaldienst nimmt insbesondere folgende Aufgaben Personaldienst
-wahr:19
-a. Aufgaben
-a. Entwicklung und Umsetzung der Personalmanagementstrategie im Allgemeinen
-der Direktion,
-b. Festlegung einheitlicher Personalmanagementstandards,
-c. Entwicklung und Umsetzung von Personalentwicklungsmassnahmen und Weiterbildungen,
+§ 9.24 1 Die Abteilung Finanzen, Controlling und Logistik nimmt Abteilung
+Finanzen,
+insbesondere folgende Aufgaben wahr:
+Controlling
+a. Durchführung und Koordination der Prozesse gemäss Gesetz über und Logistik
+8
+Controlling und Rechnungslegung vom 9. Januar 2006 (CRG) einschliesslich Ressourcen- und Investitionsplanung aus Sicht der
+Direktion,
+b. Abwicklung des Rechnungswesens für einzelne Verwaltungseinheiten der Direktion und fachliche Beratung im Finanzwesen,
+c. Durchführung des Direktionscontrollings,
+d. Koordination des Internen Kontrollsystems (IKS) einschliesslich
+Pflege der Datenbank,
+e. Bereitstellung und Bewirtschaftung von Büro- und Betriebsräumlichkeiten sowie weiterer Infrastruktur für die Direktion,
+f. Koordination der Bautätigkeiten und fachliche Beratung der Verwaltungseinheiten im Bauwesen,
+g. fachliche Beratung der Verwaltungseinheiten im Beschaffungswesen.
 
-1. 10. 14 - 86
+1. 4. 15 - 88
 
 5
 
@@ -216,6 +220,20 @@ c. Entwicklung und Umsetzung von Personalentwicklungsmassnahmen und Weiterbildun
 
 Organisationsverordnung – Direktion der Justiz und des Innern
 
+2 Wichtige Schritte für die Bereitstellung von Infrastrukturleistungen
+zugunsten einer Verwaltungseinheit, insbesondere Vertragsabschlüsse,
+bedürfen der Zustimmung der Leiterin oder des Leiters dieser Verwaltungseinheit.
+
+Personaldienst
+a. Aufgaben
+im Allgemeinen
+
+§ 10. Der Personaldienst nimmt insbesondere folgende Aufgaben
+wahr:21
+a. Entwicklung und Umsetzung der Personalmanagementstrategie
+der Direktion,
+b. Festlegung einheitlicher Personalmanagementstandards,
+c. Entwicklung und Umsetzung von Personalentwicklungsmassnahmen und Weiterbildungen,
 d. Personalcontrolling einschliesslich Überwachung der Stellenpläne
 sowie der Lohnentwicklung,
 e. Personaladministration und Unterstützung der Verwaltungseinheiten bei den Prozessen des Personalwesens einschliesslich Abschluss
@@ -224,6 +242,7 @@ f. Betriebliches Gesundheitsmanagement,
 g. Unterstützung der Verwaltungseinheiten bei personalrechtlichen
 Konflikten und Vertretung der Direktion bei Personalrechtsstreitigkeiten,
 h. Koordination des Internen Kontrollsystems (IKS) in Personalprozessen.
+
 b. Personalrechtliche
 Entscheide
 
@@ -236,31 +255,37 @@ b. der Generalsekretärin oder des Generalsekretärs für die Angestellten des G
 2 Die Leiterin oder der Leiter des Personaldienstes entscheidet auf
 Antrag oder nach Rücksprache mit der Leiterin oder dem Leiter der
 Verwaltungseinheit. Bei wichtigen Personalgeschäften von Angestellten in Schlüsselpositionen nimmt sie oder er zudem Rücksprache mit
-der Generalsekretärin oder dem Generalsekretär.19
+der Generalsekretärin oder dem Generalsekretär.21
 
 Zusammenarbeit mit
-andern Verwaltungseinheiten
+anderen Verwaltungseinheiten
 
 § 12. 1 Die Leiterinnen und Leiter des Generalsekretariats, der
-Hauptabteilung LFC und des Personaldienstes bezeichnen die Ansprechpersonen für die Zusammenarbeit mit den Verwaltungseinheiten der Direktion und mit den andern Direktionen.
-2 Generalsekretariat und Verwaltungseinheiten informieren sich
-gegenseitig über Projekte mit Bezügen zu Querschnittaufgaben und
-beziehen einander nach Bedarf in die Projektorganisation ein.
-
-C. Verwaltungseinheiten
-Zuständigkeitsbereiche und
-Aufgaben
-
-§ 13. Die Verwaltungseinheiten
-a. bearbeiten die ihnen von der Rechtsordnung zugewiesenen Aufgabenbereiche,
-b. erledigen Aufträge der Direktionsvorsteherin oder des Direktionsvorstehers,
-
+Hauptabteilung Informatik, der Abteilung Finanzen, Controlling und
+Logistik sowie des Personaldienstes bezeichnen die Ansprechpersonen
+für die Zusammenarbeit mit den Verwaltungseinheiten der Direktion
+und mit den anderen Direktionen.24
 6
 
 Organisationsverordnung – Direktion der Justiz und des Innern
 
 172.110.1
 
+2 Generalsekretariat und Verwaltungseinheiten informieren sich
+gegenseitig über Projekte mit Bezügen zu Querschnittaufgaben und
+beziehen einander nach Bedarf in die Projektorganisation ein.
+
+§ 12 a.23 Soweit keine besonderen Bestimmungen für das Gene- Ergänzende
+ralsekretariat bestehen, sind die Vorschriften über die Verwaltungsein- Vorschriften
+heiten entsprechend anwendbar.
+
+C. Verwaltungseinheiten
+§ 13. Die Verwaltungseinheiten
+Zuständigkeitsund
+a. bearbeiten die ihnen von der Rechtsordnung zugewiesenen Auf- bereiche
+Aufgaben
+gabenbereiche,
+b. erledigen Aufträge der Direktionsvorsteherin oder des Direktionsvorstehers,
 c. wirken bei der Vorbereitung von sie betreffenden Regierungsgeschäften mit,
 d. wirken bei Gesetzgebungsvorhaben und andern Projekten mit
 oder leiten solche.
@@ -274,25 +299,15 @@ b. Festlegung der Ziele der Verwaltungseinheit,
 c. Steuerung der Aufgabenerfüllung mit den von der Rechtsordnung
 vorgesehenen und der Direktion zur Verfügung gestellten Führungsinstrumenten,
 d. Führung der ihr oder ihm direkt Unterstellten,
-e.18 Regelung der Geschäftsverwaltung der Verwaltungseinheit.
-§ 15. 1 Die Leiterin oder der Leiter einer Verwaltungseinheit
-b. Organisationsa. weist den Direktunterstellten schriftlich Aufgaben, Entscheidbefug- regelungen
-nisse und Ausgabenkompetenzen zu,
-b. regelt schriftlich ihre oder seine Stellvertretung sowie die Stellvertretung der Direktunterstellten,
-c. bezeichnet Ansprechpersonen für die Zusammenarbeit mit dem
-Generalsekretariat, andern Verwaltungseinheiten und Dritten,
-d. legt die Information und Kommunikation innerhalb der Verwaltungseinheit und nach aussen fest,
-e. trifft die nach IDG2 erforderlichen Regelungen für die Verwaltungseinheit.
-2 Die Leiterin oder der Leiter eines Bereichs oder eines Fachamts
-legt überdies schriftlich fest:
-a. Gliederung und Organisation der Verwaltungseinheit,
-b. Aufgaben der Gliederungseinheiten,
-c. Unterstellungsverhältnisse.
-3 Die Ausgabenkompetenzen sind der Hauptabteilung Logistik,
-Finanzen und Controlling zu melden. Diese leitet die Informationen an
-die Finanzkontrolle weiter.
-
-1. 10. 14 - 86
+e.20 Regelung der Geschäftsverwaltung der Verwaltungseinheit.
+§ 15.24 1 Die Leiterin oder der Leiter erlässt ein Organisations- b. Organisationsreglement für die Verwaltungseinheit und legt darin insbesondere fest: reglement
+a. die Gliederung und Organisation der Verwaltungseinheit,
+b. die Aufgaben der Gliederungseinheiten,
+c. die Unterstellungsverhältnisse,
+d. die Aufgaben, Entscheidbefugnisse und Ausgabenkompetenzen der
+Direktunterstellten,
+e. die Stellvertretung für sich selbst und die Direktunterstellten,
+1. 4. 15 - 88
 
 7
 
@@ -300,6 +315,15 @@ die Finanzkontrolle weiter.
 
 Organisationsverordnung – Direktion der Justiz und des Innern
 
+f.
+
+die Ansprechpersonen für die Zusammenarbeit mit dem Generalsekretariat, anderen Verwaltungseinheiten und Dritten,
+g. die Information und Kommunikation innerhalb der Verwaltungseinheit und nach aussen,
+h. die nach IDG erforderlichen Regelungen für die Verwaltungseinheit.
+2 Das Organisationsreglement und seine Änderungen sind den
+Mitarbeitenden der Verwaltungseinheit sowie dem Stabs- und Rechtsdienst in geeigneter Form bekannt zu machen. Der Stabs- und Rechtsdienst führt eine Ablage der Organisationsreglemente aller Verwaltungseinheiten.
+3 Die Ausgabenkompetenzen und ihre Änderungen sind der Abteilung Finanzen, Controlling und Logistik zu melden. Diese leitet die
+Informationen an die Finanzkontrolle weiter.
 c. Genehmigungs- und
 Informationspflichten
 
@@ -313,28 +337,15 @@ c. Beförderungen, die eine Überschreitung der hierfür zur Verfügung
 stehenden Lohnsumme nach sich ziehen,
 d. Festlegung ihrer oder seiner Stellvertretung.
 2 Die Leiterin oder der Leiter informiert die Direktionsvorsteherin
-oder den Direktionsvorsteher umgehend über folgende Geschäfte:19
-a. Organisationsregelungen im Sinne von § 15 Abs. 2 lit. a,
+oder den Direktionsvorsteher umgehend über folgende Geschäfte:21
+a.24 Organisationsregelungen im Sinne von § 15 Abs. 1 lit. a,
 b. Interviewanfragen und Medienkontakte sowie die Erteilung besonderer Auskünfte an andere Behörden oder Institutionen, ausgenommen Detailauskünfte, Routinefragen und Bagatellfragen,
 c. Personalgeschäfte von Mitarbeitenden in Schlüsselpositionen von
 besonderer Tragweite, insbesondere Anstellungen, Freistellungen,
-fristlose Kündigungen und weitere Kündigungen gegen den Willen
-der Mitarbeitenden,
+fristlose Kündigungen und weitere Kündigungen gegen den Willen der Mitarbeitenden,
 d. die Verwaltungseinheit betreffende Verfahren bei der Ombudsstelle,
 e. Geschäfte mit hohem Risiko, wenn ein solches neu auftritt oder
 sich verschärft.
-3 Bei finanzwirksamen Geschäften und bei Personalgeschäften
-erfolgt die Vorlage zur Genehmigung oder Information auf dem Fachdienstweg.
-
-Entscheidbefugnisse
-
-§ 17. 1 Die Verwaltungseinheiten entscheiden erstinstanzlich
-a. in eigenem Namen: in Fällen gemäss § 66 Abs. 1 VOG RR3,
-b. im Namen der Direktion: in den Aufgabenbereichen gemäss Anhang 2.
-2 Wird in Fällen nach Abs. 1 lit. b den Begehren der Betroffenen
-nicht voll entsprochen, ist diesen mit der Eröffnung des Entscheids anzuzeigen, dass sie Einsprache nach § 10 a lit. c des Verwaltungsrechtspflegegesetzes vom 24. Mai 19595 erheben können.17
-3 Wird Einsprache erhoben, entscheidet die Direktionsvorsteherin
-oder der Direktionsvorsteher.
 
 8
 
@@ -342,6 +353,17 @@ Organisationsverordnung – Direktion der Justiz und des Innern
 
 172.110.1
 
+3 Bei finanzwirksamen Geschäften und bei Personalgeschäften
+erfolgt die Vorlage zur Genehmigung oder Information auf dem Fachdienstweg.
+
+§ 17. 1 Die Verwaltungseinheiten entscheiden erstinstanzlich
+Entscheidbefugnisse
+a. in eigenem Namen: in Fällen gemäss § 66 Abs. 1 VOG RR3,
+b. im Namen der Direktion: in den Aufgabenbereichen gemäss Anhang 2.
+2 Wird in Fällen nach Abs. 1 lit. b den Begehren der Betroffenen
+nicht voll entsprochen, ist diesen mit der Eröffnung des Entscheids anzuzeigen, dass sie Einsprache nach § 10 a lit. c des Verwaltungsrechtspflegegesetzes vom 24. Mai 19595 erheben können.19
+3 Wird Einsprache erhoben, entscheidet die Direktionsvorsteherin
+oder der Direktionsvorsteher.
 § 18. In Personalangelegenheiten haben Verwaltungseinheiten die Personalgeschäfte
 Aufgaben und Kompetenzen, die das Personalrecht
 a. den Ämtern zuweist,
@@ -350,8 +372,6 @@ b. den Direktionen zuweist und dabei die Delegation an Ämter erlaubt.
 leistungen (Personalwesen, Finanzen, Logistik) anfallenden Aufgaben
 wahr, soweit sie nicht dem Generalsekretariat obliegen oder diesem
 zur Erledigung übertragen wurden. Sie arbeiten hierfür mit dem Generalsekretariat zusammen.
-
-D. Gemeinsame Bestimmungen
 § 20. 1 Alle Mitarbeitenden der Direktion informieren umgehend Information des
 ihre Vorgesetzte oder ihren Vorgesetzten über ausserordentliche Vor- Vorgesetzten
 fälle in ihrem Aufgabenbereich, wenn diese
@@ -364,18 +384,8 @@ mit ihren Vorgesetzten Rücksprache, wenn politisch sensible Entscheidungen oder
 wenn andere Verwaltungseinheiten von den Entscheidungen wesentlich betroffen sein können.
 3 Bei Bedarf informieren die Vorgesetzten ihrerseits die eigenen
 Vorgesetzten.
-§ 21. 1 Die Verwaltungseinheiten und das Generalsekretariat be- Ausgaben
-schliessen über
-a. Kompetenzen
-a. neue und gebundene Ausgaben bis zu den in Anhang 3 genannten
-Beträgen,
-b. gebundene Ausgaben im Rahmen der Ausgabenkompetenz der
-Direktion (§ 39 Finanzcontrollingverordnung8), wenn sie sich aus
-dem Vollzug einer Gesetzesbestimmung ergeben, die in Anhang 4
-aufgeführt ist,
-c. Ausgaben gemäss Spezialbestimmungen in einzelnen Sacherlassen.
 
-1. 10. 14 - 86
+1. 4. 15 - 88
 
 9
 
@@ -383,6 +393,17 @@ c. Ausgaben gemäss Spezialbestimmungen in einzelnen Sacherlassen.
 
 Organisationsverordnung – Direktion der Justiz und des Innern
 
+Ausgaben
+a. Kompetenzen
+
+§ 21. 1 Die Verwaltungseinheiten beschliessen über24
+a. neue und gebundene Ausgaben bis zu den in Anhang 3 genannten
+Beträgen,
+b. gebundene Ausgaben im Rahmen der Ausgabenkompetenz der
+Direktion (§ 39 Finanzcontrollingverordnung10), wenn sie sich aus
+dem Vollzug einer Gesetzesbestimmung ergeben, die in Anhang 4
+aufgeführt ist,
+c. Ausgaben gemäss Spezialbestimmungen in einzelnen Sacherlassen.
 2 Eine Ausgabe bedarf unabhängig ihrer Höhe der Zustimmung der
 Direktionsvorsteherin oder des Direktionsvorstehers, wenn sie
 a. einen politisch besonders sensiblen Bereich betrifft, oder
@@ -394,8 +415,9 @@ b. Budgetdeckung
 
 § 22. 1 Ausgaben dürfen nur getätigt werden, wenn diese durch
 das Budget gedeckt sind.
-2 Reicht das Budget einer Verwaltungseinheit oder des Generalsekretariats voraussichtlich nicht aus, ist der Direktionsvorsteherin
-oder dem Direktionsvorsteher frühzeitig ein Antrag für einen Nachtragskredit zu unterbreiten.
+2 Reicht das Budget einer Verwaltungseinheit voraussichtlich nicht
+aus, ist der Direktionsvorsteherin oder dem Direktionsvorsteher frühzeitig ein Antrag für einen Nachtragskredit oder für die Bewilligung
+einer Kreditüberschreitung zu unterbreiten.24
 
 c. Form
 
@@ -411,30 +433,27 @@ der Personalführung
 ziel- und qualitätsorientierte Leistungen und ein ihrer Funktion angemessenes Verhalten. Sie fördern die Selbstständigkeit der Mitarbeitenden, ihre Aus- und Weiterbildung und ihre persönliche Weiterentwicklung. Sie äussern regelmässig ihre Wahrnehmungen und Beurteilungen
 im Dialog.
 2 Sie sind den Mitarbeitenden Vorbild und schaffen Rahmenbedingungen und Freiräume, damit diese ihre Ziele erreichen und sich laufend verbessern können.
-3 Sie tragen und übergeben Verantwortung und sorgen für ein von
-Vertrauen, Wertschätzung und gegenseitigem Respekt geprägtes Arbeitsklima.
-4 Sie berücksichtigen die Vereinbarkeit von Beruf und Familie und
-streben, wo betrieblich möglich, ein ausgewogenes Geschlechterverhältnis der Mitarbeitenden an.
 
-FeedbackKultur
-
-§ 25. Vorgesetzte und Mitarbeitende engagieren sich gemeinsam
-für eine offene und konstruktive Feedback-Kultur. Sie orientieren sich
-hierfür an den in der gesamten Direktion geltenden Leitprinzipien.
 10
 
 Organisationsverordnung – Direktion der Justiz und des Innern
 
 172.110.1
 
-§ 26. 1 Direktion, Generalsekretariat und Verwaltungseinheiten Leistungssorgen für eine kundenfreundliche, wirksame und wirtschaftliche Auf- erbringung
-gabenerfüllung.
+3 Sie tragen und übergeben Verantwortung und sorgen für ein von
+Vertrauen, Wertschätzung und gegenseitigem Respekt geprägtes Arbeitsklima.
+4 Sie berücksichtigen die Vereinbarkeit von Beruf und Familie und
+streben, wo betrieblich möglich, ein ausgewogenes Geschlechterverhältnis der Mitarbeitenden an.
+
+§ 25. Vorgesetzte und Mitarbeitende engagieren sich gemeinsam Feedbackfür eine offene und konstruktive Feedback-Kultur. Sie orientieren sich Kultur
+hierfür an den in der gesamten Direktion geltenden Leitprinzipien.
+§ 26. 1 Direktion und Verwaltungseinheiten sorgen für eine kun- Leistungserbringung
+denfreundliche, wirksame und wirtschaftliche Aufgabenerfüllung.24
 2 Sie erbringen ihre Leistungen nach Massgabe der übergeordneten Zielsetzungen und berücksichtigen die Belange anderer Verwaltungseinheiten, Behörden und Arbeitspartner. Sie sind frühzeitig für
 den Informationsaustausch und erforderliche Absprachen besorgt.
-§ 27. 1 Direktion, Generalsekretariat und Verwaltungseinheiten Entscheiden
-stellen sicher, dass wichtige Entscheidungen, insbesondere solche mit
-wesentlichen rechtlichen oder finanziellen Auswirkungen, nach dem
-Mehr-Augen-Prinzip vorbereitet werden.
+§ 27. 1 Direktion und Verwaltungseinheiten stellen sicher, dass Entscheidungen
+wichtige Entscheidungen, insbesondere solche mit wesentlichen rechtlichen oder finanziellen Auswirkungen, nach dem Mehr-Augen-Prinzip
+vorbereitet werden.24
 2 Sie beziehen mitbetroffene Stellen oder Personen rechtzeitig in
 den Entscheidprozess ein.
 § 28. 1 Die Mitarbeitenden erfüllen ihre Aufgaben engagiert, ini- Mitarbeitende
@@ -444,41 +463,50 @@ ihrer Ziele ein und nutzen die ihnen gewährten Freiräume.
 
 B. Führungsinstrumente der Direktionsvorsteherin oder des
 Direktionsvorstehers
-§ 29.16 1 Die Leitungskonferenz setzt sich aus der Direktionsvor- Leitungssteherin oder dem Direktionsvorsteher und aus folgenden Mitgliedern konferenz
+§ 29.18 1 Die Leitungskonferenz setzt sich aus der Direktionsvor- Leitungssteherin oder dem Direktionsvorsteher und aus folgenden Mitgliedern konferenz
 a. Zusammenzusammen:
 setzung und
 a. dem ihr oder ihm direkt unterstellten Kader,
 Aufgaben
-b. dem der Generalsekretärin oder dem Generalsekretär direkt unterstellten Kader,
-c. der Direktionscontrollerin oder dem Direktionscontroller.
-2 Die Leitungskonferenz
-a. unterstützt und berät die Direktionsvorsteherin oder den Direktionsvorsteher in Fragen der Führung und Aufgabenerfüllung der
-Direktion,
-b.19 erarbeitet Grundlagen für die Direktionsstrategie in den Querschnittaufgaben, insbesondere für die Personalpolitik und für die
-Informatik sowie für den Einsatz von Controllinginstrumenten
-und für die Geschäftsverwaltung,
-c. pflegt den Informationsaustausch,
-d. erörtert Schwerpunktthemen aus aktuellem Anlass, die die Mehrheit der Verwaltungseinheiten betreffen.
+b. dem der Generalsekretärin oder dem Generalsekretär direkt unterstellten Kader.
+c.25
 
-1. 10. 14 - 86
+1. 4. 15 - 88
 
 11
 
 172.110.1
+2
+
+a.
+
+b.21
+
+c.
+d.
 
 Organisationsverordnung – Direktion der Justiz und des Innern
+
+Die Leitungskonferenz
+unterstützt und berät die Direktionsvorsteherin oder den Direktionsvorsteher in Fragen der Führung und Aufgabenerfüllung der
+Direktion,
+erarbeitet Grundlagen für die Direktionsstrategie in den Querschnittaufgaben, insbesondere für die Personalpolitik und für die
+Informatik sowie für den Einsatz von Controllinginstrumenten
+und für die Geschäftsverwaltung,
+pflegt den Informationsaustausch,
+erörtert Schwerpunktthemen aus aktuellem Anlass, die die Mehrheit der Verwaltungseinheiten betreffen.
 
 b. Sitzungen
 und Klausur
 
-§ 30.16 1 Die Sitzungen der Leitungskonferenz finden zwei- bis
+§ 30.18 1 Die Sitzungen der Leitungskonferenz finden zwei- bis
 dreimal pro Jahr statt.
 2 Einmal pro Jahr wird eine Klausur zu besonderen Schwerpunktthemen durchgeführt.
 3 Bei Bedarf werden Fachpersonen oder Vertretungen der Verwaltungseinheiten beigezogen.
 
 Strafjustizrapport
 
-§ 31.16 1 Zur Koordination der Planung und Steuerung der Aufgabenerfüllung im Bereich der Strafjustiz führt die Direktionsvorsteherin oder der Direktionsvorsteher drei- bis fünfmal pro Jahr einen besonderen Rapport durch, an welchem teilnehmen:
+§ 31.18 1 Zur Koordination der Planung und Steuerung der Aufgabenerfüllung im Bereich der Strafjustiz führt die Direktionsvorsteherin oder der Direktionsvorsteher drei- bis fünfmal pro Jahr einen besonderen Rapport durch, an welchem teilnehmen:
 a. die Generalsekretärin oder der Generalsekretär und deren bzw.
 dessen Stellvertretung,
 b. die Leiterinnen und Leiter des Amtes für Justizvollzug, des Bereichs Strafverfolgung Erwachsene und des Bereichs Jugendstrafrechtspflege,
@@ -491,24 +519,20 @@ b. Entwicklung und Evaluation von gemeinsamen Projekten, allenfalls unter Einbez
 c. Koordination, Festlegung und Bereinigung von Abläufen und
 Schnittstellen.
 3 Das Generalsekretariat bereitet im Einvernehmen mit den Teilnehmenden die Traktandenliste vor, besorgt die Verteilung von Unterlagen und erstellt ein Beschlussprotokoll sowie eine Pendenzenliste.
-
-Rapporte der
-Verwaltungseinheiten
-a. Zweck, Inhalt
-und Termine
-
-§ 32. 1 Zur Wahrnehmung ihrer oder seiner Führungs- und Aufsichtsfunktion führt die Direktionsvorsteherin oder der Direktionsvorsteher mit den Verwaltungseinheiten periodische Rapporte durch.
-2 In den Rapporten werden die Rahmenbedingungen für die eigenverantwortliche Aufgabenerfüllung der Verwaltungseinheiten festgelegt
-und hierfür insbesondere folgende Inhalte thematisiert:
-a. Führungs-, Planungs- und Steuerungsaufgaben sowie Auftragserteilung der Direktionsvorsteherin oder des Direktionsvorstehers,
-
 12
 
 Organisationsverordnung – Direktion der Justiz und des Innern
 
 172.110.1
 
-b.19 Projektkoordination und einheitliches Vorgehen bei Querschnittaufgaben in den Bereichen Personal, Finanzen, Ressourcenmanagement, Controlling, Bauwesen, Informationsmanagement und Kommunikation,
+§ 32. 1 Zur Wahrnehmung ihrer oder seiner Führungs- und Auf- Rapporte der
+sichtsfunktion führt die Direktionsvorsteherin oder der Direktions- Verwaltungsvorsteher mit den Verwaltungseinheiten periodische Rapporte durch. einheiten
+a. Zweck, Inhalt
+2 In den Rapporten werden die Rahmenbedingungen für die eigenund Termine
+verantwortliche Aufgabenerfüllung der Verwaltungseinheiten festgelegt
+und hierfür insbesondere folgende Inhalte thematisiert:
+a. Führungs-, Planungs- und Steuerungsaufgaben sowie Auftragserteilung der Direktionsvorsteherin oder des Direktionsvorstehers,
+b.21 Projektkoordination und einheitliches Vorgehen bei Querschnittaufgaben in den Bereichen Personal, Finanzen, Ressourcenmanagement, Controlling, Bauwesen, Informationsmanagement und Kommunikation,
 c. Berichterstattung über die Verwaltungseinheit anhand von Führungskennzahlen des Controllings (Budget, Rechnung, Jahresbericht, Personalcontrolling usw.),
 d. Orientierung über wichtige Projekte, Entwicklungen, besondere
 Vorfälle und Personalia aus der Verwaltungseinheit und ihrem
@@ -516,34 +540,39 @@ Umfeld,
 e. Zielvereinbarung und Mitarbeitendenbeurteilung mit den Leiterinnen und Leitern der Verwaltungseinheiten.
 3 Die Rapporttermine werden mit den Verwaltungseinheiten frühzeitig für das ganze Jahr vereinbart. Nach Bedarf können zusätzliche
 Sitzungen festgelegt werden.
-§ 33.16 1 An den Rapporten nehmen teil:
+§ 33.18 1 An den Rapporten nehmen teil:
 b. Teilnehmende
 a. die Direktionsvorsteherin oder der Direktionsvorsteher,
 b. die Leiterin oder der Leiter der Verwaltungseinheit,
 c. nach Bedarf:
-1. die Generalsekretärin oder der Generalsekretär und/oder deren
-bzw. dessen Stellvertretung,
-2. die Leiterin oder der Leiter des zuständigen Fachteams des Bereichs SFR,
+1. die Generalsekretärin oder der Generalsekretär und/oder deren bzw. dessen Stellvertretung,
+2.24 die Leiterin oder der Leiter der zuständigen Abteilung des
+Stabs- und Rechtsdienstes,
 3. weitere Personen.
 2 Die Sitzungen werden von der Direktionsvorsteherin oder dem
 Direktionsvorsteher und im Verhinderungsfall von der Generalsekretärin oder dem Generalsekretär geleitet.
-§ 34. 1 Die Leiterin oder der Leiter der Verwaltungseinheit ist c. Vorbereitung
-für die Erstellung einer Traktandenliste besorgt. Traktandenliste und und Protokoll
-begleitende Unterlagen werden den Teilnehmenden rechtzeitig übermittelt. Ergänzungen der Traktandenliste durch weitere Teilnehmende
-werden der Leiterin oder dem Leiter der Verwaltungseinheit rechtzeitig mitgeteilt.16
-2 Die Verwaltungseinheit erstellt ein Beschlussprotokoll und eine
-Pendenzenliste.
 
-1. 10. 14 - 86
+1. 4. 15 - 88
 
 13
 
 172.110.1
-Direktionskonferenz
 
 Organisationsverordnung – Direktion der Justiz und des Innern
 
-§ 35.16 1 Die Direktionsvorsteherin oder der Direktionsvorsteher
+c. Vorbereitung
+und Protokoll
+
+§ 34. 1 Die Leiterin oder der Leiter der Verwaltungseinheit ist
+für die Erstellung einer Traktandenliste besorgt. Traktandenliste und
+begleitende Unterlagen werden den Teilnehmenden rechtzeitig übermittelt. Ergänzungen der Traktandenliste durch weitere Teilnehmende
+werden der Leiterin oder dem Leiter der Verwaltungseinheit rechtzeitig mitgeteilt.18
+2 Die Verwaltungseinheit erstellt ein Beschlussprotokoll und eine
+Pendenzenliste.
+
+Direktionskonferenz
+
+§ 35.18 1 Die Direktionsvorsteherin oder der Direktionsvorsteher
 führt ein- bis zweimal jährlich eine Direktionskonferenz durch.
 2 An der Konferenz nehmen teil:
 a. die Teilnehmenden der Leitungskonferenz gemäss § 29 Abs. 1,
@@ -555,14 +584,14 @@ folgende Inhalte thematisiert:
 a. Querschnittthemen,
 b. direktionsübergreifende Schwerpunktthemen,
 c. Weiterbildung,
-d.18 Geschäftsverwaltung,
+d.20 Geschäftsverwaltung,
 e. Informationen durch Externe aus ausgewählten Bereichen.
 
-C. Internes Kontrollsystem18
+C. Internes Kontrollsystem20
 Internes
 Kontrollsystem
 
-§ 35 a.18 1 Die Direktion verfügt über ein Internes Kontrollsystem
+§ 35 a.20 1 Die Direktion verfügt über ein Internes Kontrollsystem
 (IKS), das die wesentlichen finanzrelevanten Risiken abdeckt.
 2 Das IKS ist ein Führungsinstrument und unterstützt:
 a. die verlässliche finanzielle Berichterstattung,
@@ -571,14 +600,7 @@ c. den Schutz des Staatsvermögens,
 d. die Sicherstellung der Effektivität und Effizienz der Abläufe,
 e. die Transparenz über Prozesse, Risiken und Kontrollen.
 3 Im Übrigen richtet sich das IKS nach den Grundsätzen der Finanzdirektion, die diese gestützt auf § 39 der Rechnungslegungsverordnung
-vom 29. August 2007 (RLV)7 festlegt.
-
-D.19 Kommunikation
-Grundsatz
-
-§ 36. Führungskräfte und Mitarbeitende kommunizieren aktiv und
-holen sich die für ihre Aufgabenerfüllung notwendigen Informationen
-(Gegenseitigkeitsprinzip).
+vom 29. August 2007 (RLV)9 festlegt.
 
 14
 
@@ -586,7 +608,11 @@ Organisationsverordnung – Direktion der Justiz und des Innern
 
 172.110.1
 
-§ 37.19 Die Direktion stellt den Mitarbeitenden der Direktion Information der
+D.21 Kommunikation
+§ 36. Führungskräfte und Mitarbeitende kommunizieren aktiv und Grundsatz
+holen sich die für ihre Aufgabenerfüllung notwendigen Informationen
+(Gegenseitigkeitsprinzip).
+§ 37.21 Die Direktion stellt den Mitarbeitenden der Direktion Information der
 Informationen von allgemeinem Interesse über das Intranet zur Verfü- Mitarbeitenden
 gung. Dort werden insbesondere folgende Dokumente aufgeschaltet:
 a. Informationen aus der Leitungs- und Direktionskonferenz,
@@ -610,71 +636,75 @@ mit Kopien.
 a. Gegenstand und Kontext,
 b. Terminen und Form,
 c. Zuständigkeiten.
+
+1. 4. 15 - 88
+
+15
+
+172.110.1
+
+Organisationsverordnung – Direktion der Justiz und des Innern
+
 4 Die Empfängerin oder der Empfänger besorgt den Einbezug von
 Vorgesetzten und weiteren Beteiligten in der Verwaltungseinheit und
 sorgt für die fristgerechte Zustellung der Erledigung.
 5 Anträge und Anfragen von Verwaltungseinheiten an die Querschnittdienste des Generalsekretariats von grundsätzlicher Bedeutung
 erfolgen immer schriftlich oder per E-Mail über die Leitung.
 
-1. 10. 14 - 86
-
-15
-
-172.110.1
 Beratungen
 des Personaldienstes
-
-Organisationsverordnung – Direktion der Justiz und des Innern
 
 § 40. 1 Der Personaldienst steht sämtlichen Mitarbeitenden für
 personalrechtliche Fragen sowie für die persönliche Beratung direkt
 zur Verfügung.
 2 Die Anfragen werden vertraulich behandelt.
+E. Elektronischer Geschäftsverkehr21
 
-E. Elektronischer Geschäftsverkehr19
 Elektronischer
 Rechtsverkehr
 a. Geltungsbereich
 
-§ 40 a.19 Die Bestimmungen dieses Abschnitts über den elektronischen Rechtsverkehr gelten für Verwaltungseinheiten, die Verfahren
+§ 40 a.21 Die Bestimmungen dieses Abschnitts über den elektronischen Rechtsverkehr gelten für Verwaltungseinheiten, die Verfahren
 durchführen, auf welche die Schweizerische Zivilprozessordnung vom
-19. Dezember 200810 oder die Schweizerische Strafprozessordnung vom
-5. Oktober 200712 Anwendung findet.
+19. Dezember 200812 oder die Schweizerische Strafprozessordnung vom
+5. Oktober 200714 Anwendung findet.
 
 b. Behördenadressen
 
 § 40 b. 1 Das Generalsekretariat legt nach Rücksprache mit der
 betreffenden Verwaltungseinheit deren Behördenadresse gemäss Art. 5
 der Verordnung über die elektronische Übermittlung im Rahmen von
-Zivil- und Strafprozessen sowie von Schuldbetreibungs- und Konkursverfahren vom 18. Juni 2010 (VeÜ-ZSSV)11 fest.19
-2 Die Hauptabteilung LFC führt ein Verzeichnis der Behördenadressen. Sie meldet die Adressen und ihre Änderungen umgehend
-der Bundeskanzlei.
+Zivil- und Strafprozessen sowie von Schuldbetreibungs- und Konkursverfahren vom 18. Juni 2010 (VeÜ-ZSSV)13 fest.21
+2 Die Hauptabteilung Informatik führt ein Verzeichnis der Behördenadressen. Sie meldet die Adressen und ihre Änderungen umgehend
+der Bundeskanzlei.24
 
 c. Signaturberechtigte
 Person
 
 § 40 c. 1 In jeder Verwaltungseinheit verfügen mindestens eine
 Person und eine Stellvertretung über eine qualifizierte elektronische
-Signatur nach Art. 7 VeÜ-ZSSV11 (signaturberechtigte Personen).19
-2 Die Verwaltungseinheiten melden die signaturberechtigten Personen der Hauptabteilung LFC. Sie führt eine Liste über diese Personen.
+Signatur nach Art. 7 VeÜ-ZSSV13 (signaturberechtigte Personen).21
+2 Die Verwaltungseinheiten melden die signaturberechtigten Personen der Hauptabteilung Informatik. Sie führt eine Liste über diese
+Personen.24
 
 Elektronischer
 Schriftverkehr
 
-§ 40 d.19 1 Die Mitarbeitenden der Direktion können Mitteilungen auf elektronischem Weg versenden und empfangen.
+§ 40 d.21 1 Die Mitarbeitenden der Direktion können Mitteilungen auf elektronischem Weg versenden und empfangen.
 2 Sie können ihre Mitteilungen mit einer qualifizierten elektronischen Signatur versehen. Diese ist der eigenhändigen Unterschrift
 gleichgestellt, wenn sie auf einem qualifizierten Zertifikat einer anerkannten Anbieterin von Zertifizierungsdiensten im Sinne des Bundesgesetzes vom 19. Dezember 2003 über die elektronische Signatur
-(ZertES)13 beruht.
-3 Die Bestimmungen über den elektronischen Rechtsverkehr bleiben vorbehalten.
-§ 40 e.20
-
+(ZertES)15 beruht.
 16
 
 Organisationsverordnung – Direktion der Justiz und des Innern
 
 172.110.1
 
-4.19 Abschnitt: Aussenkontakte und Medien15
+3 Die Bestimmungen über den elektronischen Rechtsverkehr bleiben vorbehalten.
+
+§ 40 e.22
+
+4.21 Abschnitt: Aussenkontakte und Medien17
 § 41. 1 Zu Sachverhalten von grundsätzlicher Bedeutung oder Zuständigkeiten
 grosser politischer Tragweite, insbesondere über Gesetzes- und Reorganisationsvorhaben oder andere Grossprojekte und bei besonderen
 Vorkommnissen im Zusammenhang mit der Aufgabenerfüllung der
@@ -695,20 +725,22 @@ die entsprechenden Dienste der Polizeikorps im Rahmen von Strafuntersuchung und 
 § 43. 1 Ton- und Bildaufnahmen, die den Alltag von Verwaltungs- Ton- und Bildeinheiten, die in sensiblen Aufgabenbereichen tätig sind, dokumentie- aufnahmen,
 ren und inhaltlich über Kurzinterviews hinausgehen, sind von der Lei- Dokumentationen
 terin oder dem Leiter der Verwaltungseinheit zu bewilligen.
+
+1. 4. 15 - 88
+
+17
+
+172.110.1
+
+Organisationsverordnung – Direktion der Justiz und des Innern
+
 2 Die Verwaltungseinheit legt mit der Gesuchstellerin oder dem
 Gesuchsteller ein verbindliches Aufnahmekonzept fest, das Inhalt und
 Umfang der Aufnahmen, Mitwirkung und Begleitung der Verwaltungseinheiten bei der Beitragserstellung sowie den Schutz von Persönlichkeitsrechten von Mitarbeitenden und Dritten regelt.
 3 Die Konzepte sind von der Direktionsvorsteherin oder dem Direktionsvorsteher zu genehmigen.
 
-1. 10. 14 - 86
-
-17
-
-172.110.1
 Äusseres
 Erscheinungsbild
-
-Organisationsverordnung – Direktion der Justiz und des Innern
 
 § 44. 1 Das Logo, die Bezeichnung der Verwaltungseinheit, Briefkopf und Schriftbild sind für die ganze Direktion einheitlich.
 2 Bei der Gestaltung von Internet- und Intranetauftritten sind die
@@ -718,7 +750,7 @@ der Direktion erstellt.
 4 Treten Mitarbeitende der Direktion in der Öffentlichkeit auf,
 haben Inhalt und Erscheinung ihres Auftritts der Bedeutung der Angelegenheit und der Funktion der oder des Mitarbeitenden zu entsprechen.
 
-5.19 Abschnitt: Schlussbestimmungen15
+5.21 Abschnitt: Schlussbestimmungen17
 Umsetzung
 
 § 45. Die Verwaltungseinheiten erlassen die Organisationsregelungen gemäss § 15 bis 31. Dezember 2010.
@@ -734,22 +766,11 @@ LS 170.4.
 3 LS 172.11.
 4 LS 172.16.
 5 LS 175.2.
-6 LS 611.
-7 LS 611.1.
-8 LS 611.2.
-9 SR 211.112.2.
-10 SR 272.
-11 SR 272.1.
-12 SR 312.0.
-13 SR 943.03.
-14 Eingefügt durch Vfg. vom 9. Dezember 2010 (OS 66, 6; ABl 2010, 3096). In
-Kraft seit 1. Januar 2011.
-15 Fassung gemäss Vfg. vom 9. Dezember 2010 (OS 66, 6; ABl 2010, 3096). In
-Kraft seit 1. Januar 2011.
-16 Fassung gemäss Vfg. vom 16. Januar 2012 (OS 67, 77; ABl 2012, 129). In Kraft
-seit 1. Januar 2012.
-17 Fassung gemäss Vfg. vom 21. Januar 2013 (OS 68, 125; ABl 2013-02-01). In
-Kraft seit 1. Januar 2013.
+6 LS 180.1.
+7 LS 184.1.
+8 LS 611.
+9 LS 611.1.
+10 LS 611.2.
 2
 
 18
@@ -758,15 +779,36 @@ Organisationsverordnung – Direktion der Justiz und des Innern
 
 172.110.1
 
-18
+11
 
-Eingefügt durch Vfg. vom 20. Mai 2014 (OS 69, 301; ABl 2014-06-06). In Kraft
+SR 211.112.2.
+SR 272.
+13 SR 272.1.
+14 SR 312.0.
+15 SR 943.03.
+16 Eingefügt durch Vfg. vom 9. Dezember 2010 (OS 66, 6; ABl 2010, 3096). In
+Kraft seit 1. Januar 2011.
+17 Fassung gemäss Vfg. vom 9. Dezember 2010 (OS 66, 6; ABl 2010, 3096). In
+Kraft seit 1. Januar 2011.
+18 Fassung gemäss Vfg. vom 16. Januar 2012 (OS 67, 77; ABl 2012, 129). In Kraft
+seit 1. Januar 2012.
+19 Fassung gemäss Vfg. vom 21. Januar 2013 (OS 68, 125; ABl 2013-02-01). In
+Kraft seit 1. Januar 2013.
+20 Eingefügt durch Vfg. vom 20. Mai 2014 (OS 69, 301; ABl 2014-06-06). In Kraft
 seit 1. August 2014.
-19 Fassung gemäss Vfg. vom 20. Mai 2014 (OS 69, 301; ABl 2014-06-06). In Kraft
+21 Fassung gemäss Vfg. vom 20. Mai 2014 (OS 69, 301; ABl 2014-06-06). In Kraft
 seit 1. August 2014.
-20 Aufgehoben durch Vfg. vom 20. Mai 2014 (OS 69, 301; ABl 2014-06-06). In
+22 Aufgehoben durch Vfg. vom 20. Mai 2014 (OS 69, 301; ABl 2014-06-06). In
 Kraft seit 1. August 2014.
-1. 10. 14 - 86
+23 Eingefügt durch Vfg. vom 28. Januar 2015 (OS 70, 22; ABl 2015-02-13). In
+Kraft seit 1. Januar 2015.
+24 Fassung gemäss Vfg. vom 28. Januar 2015 (OS 70, 22; ABl 2015-02-13). In
+Kraft seit 1. Januar 2015.
+25 Aufgehoben durch Vfg. vom 28. Januar 2015 (OS 70, 22; ABl 2015-02-13). In
+Kraft seit 1. Januar 2015.
+12
+
+1. 4. 15 - 88
 
 19
 
@@ -774,13 +816,31 @@ Kraft seit 1. August 2014.
 
 Organisationsverordnung – Direktion der Justiz und des Innern
 
-Anhang 1: Gliederung der Bereiche und Fachämter (§ 1)
+Anhang 1: Gliederung des Generalsekretariats, der Bereiche
+und der Fachämter (§ 1)24
 Verwaltungseinheit
+
+1.
+
+Generalsekretariat23
+
+2.24
+
+Bereiche
 
 Gliederung
 
-1. Bereiche
-1.119 Amt für Justizvollzug
+a.
+b.
+c.
+d.
+
+Stabs- und Rechtsdienst
+Informatik
+Finanzen, Controlling und Logistik
+Personaldienst
+
+2.121 Amt für Justizvollzug
 
 a.
 b.
@@ -798,7 +858,7 @@ Massnahmenzentrum Uitikon
 Untersuchungsgefängnisse Zürich
 Vollzugseinrichtungen Zürich
 
-1.2
+2.2
 
 a.
 b.
@@ -823,19 +883,7 @@ Erwachsene
 
 c.
 
-1.3
-
 20
-
-Jugendstrafrechtspflege
-
-a.15 Oberjugendanwaltschaft (OJUGA)
-b.15 Jugendanwaltschaften (JugA):
-I.15 Zürich-Stadt
-II. Winterthur
-III. Unterland
-IV. See/Oberland
-V. Limmattal/Albis
 
 Organisationsverordnung – Direktion der Justiz und des Innern
 
@@ -845,7 +893,21 @@ Verwaltungseinheit
 
 Gliederung
 
-1.4
+2.3
+
+Jugendstrafrechtspflege
+
+a.17 Oberjugendanwaltschaft (OJUGA)
+b.17 Jugendanwaltschaften (JugA):
+I.17 Zürich-Stadt
+II. Winterthur
+III. Unterland
+IV. See/Oberland
+V. Limmattal/Albis
+
+2.4
+
+Gemeindeamt
 
 a.
 b.
@@ -861,15 +923,21 @@ Gemeinderecht
 Einbürgerungen
 Zivilstandswesen
 
+3.24
+
+Fachämter
+
+3.124 Handelsregisteramt
+
 a.
 b.
 c.
 
 Finanzen und Controlling
-Kundendienst und Logistik
-Sachbearbeitungen 1–3
+Kundendienst und Services
+Sachbearbeitungen 1 und 2
 
-2.219 Statistisches Amt
+3.221 Statistisches Amt
 
 a.
 b.
@@ -885,7 +953,7 @@ Analysen und Studien
 Befragungen und Sozialhilfestatistik
 Wahlen und Abstimmungen
 
-2.316 Staatsarchiv
+3.318 Staatsarchiv
 
 a.
 b.
@@ -899,14 +967,7 @@ Individuelle Kundendienste
 Beständeerhaltung
 Editionsprojekte
 
-Gemeindeamt
-
-2. Fachämter
-2.1
-
-Handelsregisteramt
-
-1. 10. 14 - 86
+1. 4. 15 - 88
 
 21
 
@@ -927,27 +988,15 @@ a.
 
 Antragstellung an das Eidgenössische Justiz- und
 Polizeidepartement betreffend erleichterte Einbürgerung und Wiedereinbürgerung,
-b.15 Beschwerdeentscheide gemäss Art. 90 Abs. 1 der
+b.17 Beschwerdeentscheide gemäss Art. 90 Abs. 1 der
 eidgenössischen Zivilstandsverordnung vom 28. April
-20049 bei Rechtsmitteln gegen Anordnungen
+200411 bei Rechtsmitteln gegen Anordnungen
 kommunaler Zivilstandsämter,
-c.17 Geschäfte als Aufsichtsbehörde über die Kindes- und
+c.19 Geschäfte als Aufsichtsbehörde über die Kindes- und
 Erwachsenenschutzbehörden.
 
-Anhang 3: Allgemeine Ausgabenkompetenzen (§ 21 Abs. 1 lit. a)16
+Anhang 3: Allgemeine Ausgabenkompetenzen (§ 21 Abs. 1 lit. a)24
 Einheiten
-
-a. Generalsekretariat:
-– Generalsekretär/in
-– LFC
-– PD
-b. Bereiche
-c. Fachämter
-d. Fachstellen
-e. Statthalter/-in
-f. Bezirksratspräsident/-in
-
-22
 
 Kompetenzgrenzen (in Fr.)
 Einmalige
@@ -955,18 +1004,30 @@ Wiederkehrende Ausgaben
 Ausgaben
 jährlich bis
 
+a.
+b.
+c.
+d.
+e.
+f.
+
 500 000
-200 000
-100 000
 1 000 000
 300 000
 150 000
 150 000
 150 000
 
+22
+
+Generalsekretariat
+Bereiche
+Fachämter
+Fachstellen
+Statthalter/-in
+Bezirksratspräsident/-in
+
 100 000
-100 000
-20 000
 200 000
 60 000
 30 000
@@ -983,7 +1044,7 @@ Nr.
 
 Erlass
 
-LS 132.116 Finanzausgleichsgesetz
+LS 132.118 Finanzausgleichsgesetz
 – Ressourcenzuschuss
 – Demografischer
 Sonderlastenausgleich
@@ -992,7 +1053,7 @@ Sonderlastenausgleich
 – Individueller Sonderlastenausgleich
 – Zentrumslastenausgleich
 – Übergangsausgleich
-LS 16119
+LS 16121
 
 SR 312.0
 
@@ -1002,7 +1063,7 @@ LS 341
 
 SR 312.5
 
-1. 10. 14 - 86
+1. 4. 15 - 88
 
 Gesetz über die politischen Rechte
 – Druck von Wahl- und
