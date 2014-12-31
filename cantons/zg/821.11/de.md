@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "821.11"
 title: "Verordnung über das Gesundheitswesen im Kanton Zug"
 lang: "de"
-version: "2013-04-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/821.11/versions/1145/show_as_json"
+version: "2015-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/821.11/versions/1407/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19877"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über das Gesundheitswesen im Kanton Zug
 
 (Gesundheitsverordnung, GesV)
 
-Vom 30. Juni 2009 (Stand 1. April 2013)
+Vom 30. Juni 2009 (Stand 1. Januar 2015)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -66,41 +66,41 @@ beschliesst:
 
 # 2. Universitäre Medizinalberufe
 
-## 2.1. Selbständige Tätigkeit
+## 2.1. Selbstständige Tätigkeit
 
 ###### § 5 Begriff
 
-<sup>1</sup> Selbständig tätige universitäre Medizinalpersonen arbeiten fachlich eigenverantwortlich im eigenen Namen und auf eigene Rechnung.
+<sup>1</sup> Selbstständig tätige universitäre Medizinalpersonen arbeiten fachlich eigenverantwortlich im eigenen Namen und auf eigene Rechnung.
 
-<sup>2</sup> Sie können sich zu einer Personengesellschaft zusammenschliessen mit Personen, die zur entsprechenden selbständigen Tätigkeit im Kanton zugelassen sind.
+<sup>2</sup> Sie können sich zu einer Personengesellschaft zusammenschliessen mit Personen, die zur entsprechenden selbstständigen Tätigkeit im Kanton zugelassen sind.
 
 <sup>3</sup> Fachlich eigenverantwortlich in fremdem Namen und auf fremde Rechnung können sie ihren Beruf ausüben in Spitälern, Pflegeheimen oder in einem anderen im Kanton zugelassenen Betrieb im Sinne von § 26 Abs. 2 und 3 des Gesundheitsgesetzes[^9].
 
-<sup>4</sup> Gegenüber den Aufsichtsbehörden ist jede selbständig tätige Person für ihr Verhalten verantwortlich.
+<sup>4</sup> Gegenüber den Aufsichtsbehörden ist jede selbstständig tätige Person für ihr Verhalten verantwortlich.
 
 <sup>5</sup> Die Bestimmungen des Bundesgesetzes über die universitären Medizinalberufe vom 23. Juni 2006 (MedBG)[^10] über die Berufspflichten (Art. 40 MedBG) gelangen sinngemäss auch für Personen zur Anwendung, die einen universitären Medizinalberuf fachlich eigenverantwortlich in einem Betrieb im Sinne von § 26 Abs. 2 und 3 des Gesundheitsgesetzes ausüben. \*
 
-<sup>6</sup> Die Gesundheitsdirektion nimmt bei allen Inhaberinnen und Inhabern einer Berufsausübungsbewilligung nach erfolgter Bewilligungserteilung einen Registereintrag gemäss Art. 7 Abs. 2 Registerverordnung MedBG[^11] vom15. Oktober 2008 vor, unabhängig davon, ob sie in eigenem Namen und auf eigene Rechnung oder im Namen und auf Rechnung eines Dritten tätig sind. \*
+<sup>6</sup> Die Gesundheitsdirektion nimmt bei allen Inhaberinnen und Inhabern einer Berufsausübungsbewilligung nach erfolgter Bewilligungserteilung einen Registereintrag gemäss Art. 7 Abs. 2 Registerverordnung MedBG[^11] vom 15. Oktober 2008 vor, unabhängig davon, ob sie in eigenem Namen und auf eigene Rechnung oder im Namen und auf Rechnung eines Dritten tätig sind. \*
 
-<sup>7</sup> Bei Verletzung beruflicher Pflichten oder anderer gesundheitsrechtlicher Vorschriften kann die Gesundheitsdirektion die in Art. 43 MedBG vorgesehenen Disziplinarmassnahmen gegen die Inhaberin oder den Inhaber einer Berufsausübungsbewilligung anordnen \*
+<sup>7</sup> Bei Verletzung beruflicher Pflichten oder anderer gesundheitsrechtlicher Vorschriften kann die Gesundheitsdirektion die in Art. 43 MedBG vorgesehenen Disziplinarmassnahmen gegen die Inhaberin oder den Inhaber einer Berufsausübungsbewilligung anordnen. \*
 
 ###### § 6 Kurzzeitige Abwesenheiten
 
-<sup>1</sup> Bei kurzzeitiger Abwesenheit der selbständig tätigen Person bis zu zwei Wochen darf der Betrieb im Namen und auf Rechnung sowie unter der fachlichen Verantwortung der selbständig tätigen Person durch eine ihr zur Assistenzbewilligten universitären Medizinalperson aufrecht erhalten werden.
+<sup>1</sup> Bei kurzzeitiger Abwesenheit der selbstständig tätigen Person bis zu zwei Wochen darf der Betrieb im Namen und auf Rechnung sowie unter der fachlichen Verantwortung der selbstständig tätigen Person durch eine ihr zur Assistenz bewilligten universitären Medizinalperson aufrechterhalten werden.
 
-<sup>2</sup> Bei regelmässiger kurzzeitiger Abwesenheit der selbständig tätigen Person darf der Betrieb im Namen und auf Rechnung sowie unter fachlicher Verantwortung der selbständig tätigen Person durch eine ihr zur Assistenz bewilligten universitären Medizinalperson wie folgt aufrechterhalten werden:
+<sup>2</sup> Bei regelmässiger kurzzeitiger Abwesenheit der selbstständig tätigen Person darf der Betrieb im Namen und auf Rechnung sowie unter fachlicher Verantwortung der selbstständig tätigen Person durch eine ihr zur Assistenz bewilligten universitären Medizinalperson wie folgt aufrechterhalten werden:
 
-- a) bei einer Arbeitswoche der selbständig tätigen Person von vier oder fünf Tagen während eines Tages pro Woche;
+- a) bei einer Arbeitswoche der selbstständig tätigen Person von vier oder fünf Tagen während eines Tages pro Woche;
 - b) bei einer Arbeitswoche von sechs Tagen während zweier Tage pro Woche;
 - c) bei einer Arbeitswoche von sieben Tagen während dreier Tage pro Woche.
 
 ###### § 7 Längere Abwesenheiten / Todesfall
 
-<sup>1</sup> Ist eine selbständig tätige Person an der Berufsausübung verhindert oder ist sie verstorben, kann die Gesundheitsdirektion dieser Person bzw. ihren Erben bis 6 Monate eine Vertretung bewilligen. Aus wichtigen Gründen kann diese Frist verdoppelt werden.
+<sup>1</sup> Ist eine selbstständig tätige Person an der Berufsausübung verhindert oder ist sie verstorben, kann die Gesundheitsdirektion dieser Person bzw. ihren Erben bis 6 Monate eine Vertretung bewilligen. Aus wichtigen Gründen kann diese Frist verdoppelt werden.
 
 <sup>2</sup> Die Bewilligung wird erteilt, sofern die Voraussetzungen im Sinne von §§ 9 Abs. 1 und 3 und 18 Abs. 1 GesG[^12] erfüllt sind.
 
-<sup>3</sup> Eine selbständig tätige Person kann sich für Abwesenheiten ab 2 bis 14 Wochen innerhalb von zwölf Monaten durch eine ihr bereits als Assistenz bewilligte universitäre Medizinalperson vertreten lassen, sofern diese über einen Weiterbildungstitel oder über eine zweijährige praktische Weiterbildung in einer entsprechenden Praxis oder Institution verfügt.
+<sup>3</sup> Eine selbstständig tätige Person kann sich für Abwesenheiten ab 2 bis 14 Wochen innerhalb von zwölf Monaten durch eine ihr bereits als Assistenz bewilligte universitäre Medizinalperson vertreten lassen, sofern diese über einen Weiterbildungstitel oder über eine zweijährige praktische Weiterbildung in einer entsprechenden Praxis oder Institution verfügt.
 
 <sup>4</sup> Die Vertretung handelt eigenverantwortlich im Namen und auf Rechnung der Person, die sie vertritt bzw. deren Erben. Ihre Tätigkeit muss von einer Berufshaftpflichtversicherung im Sinne von § 18 GesG[^13] gedeckt sein.
 
@@ -114,21 +114,21 @@ beschliesst:
 
 <sup>1</sup> Zum Nachweis einer in physischer und psychischer Hinsicht einwandfreien Berufsausübung ist dem Gesuch um Verlängerung der Berufsausübungsbewilligung gemäss § 11 Abs. 2 GesG[^16] ein aktuelles vertrauensärztliches Zeugnis beizulegen.
 
-## 2.2. Unselbständige Tätigkeit
+## 2.2. Unselbstständige Tätigkeit
 
 ###### § 10 Begriff
 
-<sup>1</sup> Unselbständig Tätige arbeiten im Namen und auf Rechnung und unter der fachlichen Verantwortung der selbständig tätigen Person.
+<sup>1</sup> Unselbstständig Tätige arbeiten im Namen und auf Rechnung und unter der fachlichen Verantwortung der selbstständig tätigen Person.
 
-<sup>2</sup> Die Bewilligungen sind stets von der selbständig tätigen Person einzuholen und können mit Einschränkungen in fachlicher, zeitlicher und räumlicher Hinsicht sowie mit Auflagen verbunden werden.
+<sup>2</sup> Die Bewilligungen sind stets von der selbstständig tätigen Person einzuholen und können mit Einschränkungen in fachlicher, zeitlicher und räumlicher Hinsicht sowie mit Auflagen verbunden werden.
 
 ###### § 11 Assistenz
 
-<sup>1</sup> Die Gesundheitsdirektion bewilligt einer selbständig tätigen Person mit einem Vollzeitpensum universitäre Medizinalpersonen zur Assistenz im Umfang von höchstens 100 Stellenprozenten.
+<sup>1</sup> Die Gesundheitsdirektion bewilligt einer selbstständig tätigen Person mit einem Vollzeitpensum universitäre Medizinalpersonen zur Assistenz im Umfang von höchstens 100 Stellenprozenten.
 
 <sup>2</sup> Die Assistenz hat Art. 15 und 36 Abs. 1 und 3 des Bundesgesetzes über die Medizinalberufe[^17] zu erfüllen.
 
-<sup>3</sup> Angehörige anderer Berufe im Gesundheitswesen zur Assistenz bedürfen keiner Bewilligung. Sie benötigen jedoch das für die selbständige Tätigkeit erforderliche Diplom.
+<sup>3</sup> Angehörige anderer Berufe im Gesundheitswesen zur Assistenz bedürfen keiner Bewilligung. Sie benötigen jedoch das für die selbstständige Tätigkeit erforderliche Diplom.
 
 ###### § 12 Ärztliche Praxisassistenz
 
@@ -146,7 +146,7 @@ beschliesst:
 
 ###### § 14 Aufsicht
 
-<sup>1</sup> Die selbständig tätige Person beaufsichtigt die Tätigkeit ihrer Assistenzen und Praktikantinnen und Praktikanten.
+<sup>1</sup> Die selbstständig tätige Person beaufsichtigt die Tätigkeit ihrer Assistenzen und Praktikantinnen und Praktikanten.
 
 <sup>2</sup> Bei kurzzeitiger Abwesenheit gewährleistet sie ihre Erreichbarkeit.
 
@@ -156,11 +156,11 @@ beschliesst:
 
 ###### § 15 Heilmittel
 
-<sup>1</sup> Selbständig Tätige sind berechtigt, die in ihrem Beruf notwendigen Heilmittel zu beziehen und anzuwenden. Ärztinnen und Ärzte, Zahnärztinnen und Zahnärzte, Chiropraktorinnen und Chiropraktoren sowie Tierärztinnen und Tierärzte dürfen diese auch verschreiben.
+<sup>1</sup> Selbstständig Tätige sind berechtigt, die in ihrem Beruf notwendigen Heilmittel zu beziehen und anzuwenden. Ärztinnen und Ärzte, Zahnärztinnen und Zahnärzte, Chiropraktorinnen und Chiropraktoren sowie Tierärztinnen und Tierärzte dürfen diese auch verschreiben.
 
 ###### § 16 Mutationen
 
-<sup>1</sup> Selbständig Tätige melden der Gesundheitsdirektion schriftlich im Voraus:
+<sup>1</sup> Selbstständig Tätige melden der Gesundheitsdirektion schriftlich im Voraus:
 
 - a) Aufnahme, Verlegung und Aufgabe der Tätigkeit;
 - b) Ausübung der Tätigkeit an mehr als einem Standort;
@@ -169,11 +169,11 @@ beschliesst:
 
 ###### § 17 Notfalldienst
 
-<sup>1</sup> Unselbständig tätige universitäre Medizinalpersonen sind in den Notfalldienst mit einzubeziehen.
+<sup>1</sup> Unselbstständig tätige universitäre Medizinalpersonen sind in den Notfalldienst mit einzubeziehen.
 
 ###### § 18 Auskündung
 
-<sup>1</sup> Auskündungen dürfen keinen rechtswidrigen Inhalt haben, nicht aufdringlich sein und zu keinen Täuschungen Anlass geben. Die selbständig tätigen Personen sind namentlich zu nennen.
+<sup>1</sup> Auskündungen dürfen keinen rechtswidrigen Inhalt haben, nicht aufdringlich sein und zu keinen Täuschungen Anlass geben. Die selbstständig tätigen Personen sind namentlich zu nennen.
 
 <sup>2</sup> Akademische Titel sind so zu verwenden, wie sie verliehen wurden. Titel, die über akademische Qualifikation täuschen können, dürfen nur unter Nennung des Namens oder Ortes der verleihenden Hochschule oder des Herkunftsstaates verwendet werden.
 
@@ -185,7 +185,7 @@ beschliesst:
 
 # 3. Andere Berufe im Gesundheitswesen
 
-## 3.1. Selbständige Tätigkeit
+## 3.1. Selbstständige Tätigkeit
 
 ###### § 19 Bewilligungspflichtige Berufe
 
@@ -195,10 +195,10 @@ beschliesst:
 - b) Augenoptik:
   -  Eidgenössisches Fähigkeitszeugnis oder ein als gleichwertig anerkannter Ausweis, soweit sich die Tätigkeit auf Beratung, Anpassung und Verkauf von Sehhilfen nach Verordnung einer berechtigten Fachperson beschränkt;
   -  Bachelor of Science (FH) in Optometrie, sofern die Tätigkeit zusätzlich Funktionstests, Korrektionsbestimmungen oder Kontaktlinsenanpassungen umfasst.
-- c) Dentalhygienik: Eidgenössisch anerkanntes Diplom einer höheren Fachschule oder ein als gleichwertig anerkanntes Diplom.
+- c) Dentalhygiene: Eidgenössisch anerkanntes Diplom einer höheren Fachschule oder ein als gleichwertig anerkanntes Diplom.
 - d) Drogistin und Drogist: Eidgenössisch anerkanntes Diplom einer höheren Fachschule oder ein als gleichwertig anerkanntes Diplom.
 - e) Ergotherapie: Eidgenössisches Diplom als Bachelor of Science (FH) in Ergotherapie oder ein als gleichwertig anerkanntes Diplom.
-- f) Ernährungsberatung: Eidgenössisch anerkanntes Diplom als Bachelor Science (FH) in Ernährungsberatung oder ein als gleichwertig anerkanntes Diplom.
+- f) Ernährungsberatung: Eidgenössisch anerkanntes Diplom als Bachelor of Science (FH) in Ernährungsberatung oder ein als gleichwertig anerkanntes Diplom.
 - g) Geburtshilfe: Eidgenössisch anerkanntes Diplom als Bachelor of Science (FH) Hebamme bzw. Entbindungspfleger oder ein als gleichwertig anerkanntes Diplom.
 - h) Anerkannte Komplementär- und Alternativmedizin: Eidgenössisch oder kantonal anerkanntes Diplom einer höheren Fachschule oder ein als gleichwertig anerkanntes Diplom.
 - i) Leitung medizinisches Labor: Nachdiplomausbildung des Schweizerischen Verbandes der Leiter medizinisch-analytischer Laboratorien FAMH als Spezialistin oder Spezialist für labormedizinische Analytik oder eine als gleichwertig anerkannte Ausbildung.
@@ -226,9 +226,9 @@ beschliesst:
 
 ###### § 21 Vertretung
 
-<sup>1</sup> Bei Abwesenheit der selbständig tätigen Person infolge Ferien, Krankheit und dergleichen muss eine Stellvertretung durch eine Person gewährleistet sein, welche die Voraussetzungen für die Bewilligung zur selbständigen Berufsausübung erfüllt.
+<sup>1</sup> Bei Abwesenheit der selbstständig tätigen Person infolge Ferien, Krankheit und dergleichen muss eine Stellvertretung durch eine Person gewährleistet sein, welche die Voraussetzungen für die Bewilligung zur selbstständigen Berufsausübung erfüllt.
 
-<sup>2</sup> Die selbständig tätige Person hat hierzu bei der Gesundheitsdirektion eine entsprechende Bewilligung einzuholen. Die Bewilligung kann an Bedingungen und Auflagen geknüpft sowie befristet werden.
+<sup>2</sup> Die selbstständig tätige Person hat hierzu bei der Gesundheitsdirektion eine entsprechende Bewilligung einzuholen. Die Bewilligung kann an Bedingungen und Auflagen geknüpft sowie befristet werden.
 
 ###### § 22 Dienstleistungserbringerinnen und Dienstleistungserbringer
 
@@ -258,31 +258,31 @@ beschliesst:
 
 ###### § 28 Ergänzende Bestimmungen
 
-<sup>1</sup> Für die Gesuchstellung und Vertretung im Rahmen der selbständigen Tätigkeit finden die §§ 20 f. analog Anwendung. Für die Verlängerung der Berufsausübungsbewilligung im Sinne von § 11 Abs. 2 GesG[^24] gilt § 9.
+<sup>1</sup> Für die Gesuchstellung und Vertretung im Rahmen der selbstständigen Tätigkeit finden die §§ 20 f. analog Anwendung. Für die Verlängerung der Berufsausübungsbewilligung im Sinne von § 11 Abs. 2 GesG[^24] gilt § 9.
 
 <sup>2</sup> Für Dienstleistungserbringerinnen und Dienstleistungserbringer im Sinne von § 7 GesG[^25] und Gesuchstellende in Anwendung von Art. 3 Binnenmarktgesetz[^26] gelten §§ 22 f. sinngemäss.
 
-## 3.3. Unselbständige Tätigkeit
+## 3.3. Unselbstständige Tätigkeit
 
 ###### § 29 Assistenz
 
-<sup>1</sup> Assistenzen arbeiten im Namen und auf Rechnung und unter der Verantwortung der selbständig tätigen Person.
+<sup>1</sup> Assistenzen arbeiten im Namen und auf Rechnung und unter der Verantwortung der selbstständig tätigen Person.
 
 <sup>2</sup> Sie verfügen über eine entsprechend abgeschlossene Berufsausbildung.
 
-<sup>3</sup> Es dürfen ihnen nur Tätigkeiten übertragen werden, zu deren Ausführung auch die selbständig Tätigen berechtigt sind.
+<sup>3</sup> Es dürfen ihnen nur Tätigkeiten übertragen werden, zu deren Ausführung auch die selbstständig Tätigen berechtigt sind.
 
 ###### § 30 Praktikantin / Praktikant
 
-<sup>1</sup> Personen, die sich für den Beruf ausbilden lassen, dürfen als unselbständig tätige Praktikantinnen und Praktikanten beschäftigt werden.
+<sup>1</sup> Personen, die sich für den Beruf ausbilden lassen, dürfen als unselbstständig tätige Praktikantinnen und Praktikanten beschäftigt werden.
 
 <sup>2</sup> Sie dürfen nur unter ständiger Aufsicht einer Person mit abgeschlossener Berufsausbildung nach Massgabe des Ausbildungsstandes tätig sein.
 
 ###### § 31 Aufsicht
 
-<sup>1</sup> Die selbständig tätige Person hat die unter ihrer Verantwortung arbeitenden unselbständig Tätigen zu überwachen.
+<sup>1</sup> Die selbstständig tätige Person hat die unter ihrer Verantwortung arbeitenden unselbstständig Tätigen zu überwachen.
 
-<sup>2</sup> Die Gesundheitsdirektion kann die Zahl der unselbständig Tätigen beschränken, sofern dies im Interesse einer sorgfältigen Berufsausübung geboten ist.
+<sup>2</sup> Die Gesundheitsdirektion kann die Zahl der unselbstständig Tätigen beschränken, sofern dies im Interesse einer sorgfältigen Berufsausübung geboten ist.
 
 ## 3.4. Rechte und Pflichten bei der Berufsausübung
 
@@ -298,7 +298,7 @@ beschliesst:
 
 ###### § 34 Heilmittel
 
-<sup>1</sup> Es dürfen von der selbständig tätigen Person nur diejenigen nicht rezeptpflichtigen Heilmittel bezogen und angewendet werden, die üblicherweise zum Tätigkeitsbereich und zur sorgfältigen Berufsausübung im Sinne von § 16 GesG[^28] gehören.
+<sup>1</sup> Es dürfen von der selbstständig tätigen Person nur diejenigen nicht rezeptpflichtigen Heilmittel bezogen und angewendet werden, die üblicherweise zum Tätigkeitsbereich und zur sorgfältigen Berufsausübung im Sinne von § 16 GesG[^28] gehören.
 
 <sup>2</sup> Fachpersonen im Sinne von Art. 27a Abs. 2 Arzneimittelverordnung[^29] sind berechtigt, die in ihrem Beruf notwendigen rezeptpflichtigen Arzneimittel anzuwenden.
 
@@ -382,7 +382,7 @@ beschliesst:
 
 <sup>1</sup> Betriebsaufgabe sowie Änderung des Standorts, bauliche Änderungen, Änderung der Organisation, der Bezeichnung, des Leistungsangebots und Veränderungen bei den operativen Leitungsorganen bzw. den verantwortlichen Personen sind der Gesundheitsdirektion im Voraus zu melden.
 
-###### § 45 Unselbständig Tätige
+###### § 45 Unselbstständig Tätige
 
 <sup>1</sup> Für die Beschäftigung von Assistenzen sowie Praktikantinnen und Praktikanten gelten die §§ 11 und 13 f. sowie §§ 29 ff. sinngemäss.
 
@@ -415,13 +415,13 @@ beschliesst:
 
 ###### § 49 Suchtprävention und Suchtberatung
 
-<sup>1</sup> Suchtprävention und Suchtberatung werden durch das Gesundheitsamt sichergestellt. Die auf amtliche Anordnung besuchte Suchtberatung ist gebührenpflichtig (Ziff. 38 Verwaltungsgebührentarif[^38]).
+<sup>1</sup> Suchtprävention und Suchtberatung werden durch das Amt für Gesundheit sichergestellt. Die auf amtliche Anordnung besuchte Suchtberatung ist gebührenpflichtig (Ziff. 38 Verwaltungsgebührentarif[^38]). \*
 
 <sup>2</sup> Soweit der Beizug einer Fachärztin oder eines Facharztes für Psychiatrie und Psychotherapie notwendig ist, wird diese Funktion durch die Ambulanten Psychiatrischen Dienste sichergestellt. Das Aufgabengebiet umfasst namentlich psychiatrisch-psychotherapeutische Abklärungen und Behandlungen sowie psychiatrische Begutachtungen. Diese Leistungen werden nach den gültigen Medizinaltarifen in Rechnung gestellt.
 
-<sup>3</sup> Das Gesundheitsamt kann im Rahmen einer Suchtberatung bei den zuständigen Behörden fürsorgerische oder Massnahmen des Kindes- und Erwachsenenschutzrechts beantragen. \*
+<sup>3</sup> Das Amt für Gesundheit kann im Rahmen einer Suchtberatung bei den zuständigen Behörden fürsorgerische oder Massnahmen des Kindes- und Erwachsenenschutzrechts beantragen. \*
 
-<sup>4</sup> Die Suchtberaterinnen und -berater des Gesundheitsamtes unterliegen bei der Durchführung von Suchtberatungen der Dokumentationspflicht von § 36 GesG[^39].
+<sup>4</sup> Die Suchtberaterinnen und -berater des Amtes für Gesundheit unterliegen bei der Durchführung von Suchtberatungen der Dokumentationspflicht von § 36 GesG[^39]. \*
 
 ###### § 50 Nichtraucherschutz
 
@@ -557,14 +557,14 @@ beschliesst:
 <sup>1</sup> Während einer Übergangsfrist von fünf Jahren gelten als gleichwertig anerkannte Ausbildung im Sinne von § 19 Abs. 1 die bisherigen fachlichen Voraussetzungen:
 
 - a) Augenoptik: Höhere Fachprüfung, sofern die Tätigkeit zusätzlich Funktionstests, Korrektionsbestimmungen oder Kontaktlinsenanpassungen umfasst.
-- b) Dentalhygienik: Prüfungsausweis des Schweizerischen Roten Kreuzes bzw. ein vom Schweizerischen Roten Kreuz anerkannter Fachausweis mit dreijähriger Ausbildung sowie zweijährige fachlich unselbständige praktische Tätigkeit oder Prüfungsausweis der Schweizerischen Zahnärztegesellschaft SSO bzw. ein vom Schweizerischen Roten Kreuz anerkannter Fachausweis mit zweijähriger Ausbildung sowie eine fachlich unselbständige praktische Tätigkeit zuzüglich eines Nachweises von 120 Stunden fachbezogener Fort- und Weiterbildung; Eidgenössisches Diplom oder ein anderer gleichwertiger Ausweis (identisch).
+- b) Dentalhygiene: Prüfungsausweis des Schweizerischen Roten Kreuzes bzw. ein vom Schweizerischen Roten Kreuz anerkannter Fachausweis mit dreijähriger Ausbildung sowie zweijährige fachlich unselbstständige praktische Tätigkeit oder Prüfungsausweis der Schweizerischen Zahnärztegesellschaft SSO bzw. ein vom Schweizerischen Roten Kreuz anerkannter Fachausweis mit zweijähriger Ausbildung sowie eine fachlich unselbstständige praktische Tätigkeit zuzüglich eines Nachweises von 120 Stunden fachbezogener Fort- und Weiterbildung; Eidgenössisches Diplom oder ein anderer gleichwertiger Ausweis.
 - c) Ergotherapie: Vom Schweizerischen Roten Kreuz anerkannter Ausbildungsabschluss oder ein als gleichwertig anerkannter Ausweis.
 - d) Ernährungsberatung: Die Erfüllung der in Art. 50a der Verordnung über die Krankenversicherung[^47] genannten Anforderungen.
 - e) Medizinische Massage: Diplom einer vom Schweizerischen Roten Kreuz anerkannten Schule oder ein als gleichwertig anerkannter Ausweis.
 - f) Pflege: Diplom einer vom Schweizerischen Roten Kreuz anerkannten Schule oder ein anderer gleichwertiger Ausweis.
 - g) Podologie: Eidgenössisches Fähigkeitszeugnis oder ein als gleichwertig anerkannter Ausweis.
-- h) Physiotherapie: Diplom einer vom Schweizerischen Roten Kreuz anerkannten Schule mit mindestens dreijähriger Fachausbildung oder ein anderer gleichwertiger Ausweis sowie eine mindestens zweijährige praktische Berufserfahrung bei einer entsprechenden zur selbständigen Berufsausübung zugelassenen Person oder in einer physikalisch-therapeutischen Spezialausbildung einer Pflegeinstitution.
-- i) Rettungssanität: Diplom einer vom Schweizerischen Roten Kreuz anerkannten oder vom Interverband für Rettungswesen anerkannten Schule bzw. ein von diesen als gleichwertig anerkanntes Diplom sowie eine mindestes zweijährige praktische Tätigkeit bei einem Rettungsdienst oder einer Notfallstation einer Krankenanstalt.
+- h) Physiotherapie: Diplom einer vom Schweizerischen Roten Kreuz anerkannten Schule mit mindestens dreijähriger Fachausbildung oder ein anderer gleichwertiger Ausweis sowie eine mindestens zweijährige praktische Berufserfahrung bei einer entsprechenden zur selbstständigen Berufsausübung zugelassenen Person oder in einer physikalisch-therapeutischen Spezialausbildung einer Pflegeinstitution.
+- i) Rettungssanität: Diplom einer vom Schweizerischen Roten Kreuz anerkannten oder vom Interverband für Rettungswesen anerkannten Schule bzw. ein von diesen als gleichwertig anerkanntes Diplom sowie eine mindestens zweijährige praktische Tätigkeit bei einem Rettungsdienst oder einer Notfallstation einer Krankenanstalt.
 
 ## 10.2. Schlussbestimmungen
 
@@ -585,7 +585,7 @@ beschliesst:
 
 ###### § 69 Inkrafttreten
 
-<sup>1</sup> DieVerordnung tritt am Tage nach der Publikation im Amtsblatt in Kraft[^57].
+<sup>1</sup> Die Verordnung tritt am Tage nach der Publikation im Amtsblatt in Kraft[^57].
 
 GS 30, 163
 
@@ -608,6 +608,9 @@ GS 30, 163
 | 06.11.2012 | 01.04.2013 | § 26 | aufgehoben | GS 2013/010 |
 | 06.11.2012 | 01.04.2013 | § 27 | aufgehoben | GS 2013/010 |
 | 27.11.2012 | 01.01.2013 | § 49 Abs. 3 | geändert | GS 31, 687 |
+| 01.04.2014 | 01.01.2015 | § 49 Abs. 1 | geändert | GS 2014/009 |
+| 01.04.2014 | 01.01.2015 | § 49 Abs. 3 | geändert | GS 2014/009 |
+| 01.04.2014 | 01.01.2015 | § 49 Abs. 4 | geändert | GS 2014/009 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -627,7 +630,10 @@ GS 30, 163
 | § 27 | 06.11.2012 | 01.04.2013 | aufgehoben | GS 2013/010 |
 | § 42 Abs. 1, b) | 12.04.2011 | 01.05.2011 | geändert | GS 31, 111 |
 | § 42 Abs. 1, c) | 12.04.2011 | 01.05.2011 | eingefügt | GS 31, 111 |
+| § 49 Abs. 1 | 01.04.2014 | 01.01.2015 | geändert | GS 2014/009 |
 | § 49 Abs. 3 | 27.11.2012 | 01.01.2013 | geändert | GS 31, 687 |
+| § 49 Abs. 3 | 01.04.2014 | 01.01.2015 | geändert | GS 2014/009 |
+| § 49 Abs. 4 | 01.04.2014 | 01.01.2015 | geändert | GS 2014/009 |
 
 [^1]: SR 811.11
 [^2]: SR 935.81
@@ -676,7 +682,7 @@ GS 30, 163
 [^45]: BGS 824.2
 [^46]: BGS 821.1
 [^47]: SR 832.102
-[^48]: Die Änderungen sind in den entsprechenden Elsassen publiziert.
+[^48]: Die Änderungen sind in den entsprechenden Erlassen publiziert.
 [^49]: GS 22, 167 (BGS 821.11)
 [^50]: GS 22, 153 (BGS 821.12)
 [^51]: GS 22, 183 (BGS 821.13)
