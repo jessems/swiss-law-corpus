@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "740.1"
 title: "Loi sur l'énergie"
 lang: "fr"
-version: "2014-01-28"
-source: "https://www.lexfind.ch/tolv/60283/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/60286/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11405"
 format: "pdf"
 ---
@@ -18,7 +18,8 @@ Loi
 sur l'énergie (LCEn)
 
 Etat au
-28 janvier 2014
+er
+1 janvier 2015
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l'énergie (LEne), du 26 juin 19981);
@@ -1016,6 +1017,12 @@ un système de distribution de chaleur par eau par un chauffage électrique fixe
 
 Les chauffages à résistance de secours sont admis dans la mesure définie
 par le Conseil d'Etat.
+Chauffage au
+mazout
+
+Art. 47a32) L'utilisation du mazout pour le chauffage des nouveaux bâtiments
+est soumise à autorisation.
+
 Piscines chauffées Art. 48
 
 Lors de la construction, du renouvellement ou de la transformation
@@ -1056,6 +1063,21 @@ Le Conseil d'Etat prend toute mesure de sa compétence afin d'encourager la
 mise en circulation de véhicules particulièrement économes en énergie et de
 promouvoir l'utilisation des transports publics.
 
+31)
+32)
+
+12
+
+er
+
+er
+
+Teneur selon L du 1 novembre 2011 (FO 2011 N° 45) avec effet au 1 janvier 2013
+er
+er
+Introduit par L du 1 novembre 2011 (FO 2011 N° 45) avec effet au 1 janvier 2015
+
+740.1
 CHAPITRE 7
 Dispositions financières
 Subventions
@@ -1069,17 +1091,6 @@ l'énergie
 
 Art. 52 1Il est créé un fonds cantonal de l'énergie, destiné à financer les
 subventions cantonales.
-31)
-
-12
-
-er
-
-er
-
-Teneur selon L du 1 novembre 2011 (FO 2011 N° 45) avec effet au 1 janvier 2013
-
-740.1
 2
 
 Ce fonds est alimenté par les contributions globales annuelles de la
@@ -1107,9 +1118,9 @@ Art. 55 Les décisions des autorités cantonales sont soumises à émolument.
 
 Recours
 
-Art. 5632) 1Les décisions des communes et du service sont susceptibles d'un
+Art. 5633) 1Les décisions des communes et du service sont susceptibles d'un
 recours auprès du département, conformément à la loi sur la procédure et la
-juridiction administratives (LPJA), du 27 juin 197933).
+juridiction administratives (LPJA), du 27 juin 197934).
 2
 
 Les décisions du département et du Conseil d'Etat sont susceptibles d'un
@@ -1119,7 +1130,7 @@ CHAPITRE 9
 Dispositions pénales, transitoires et finales
 Contraventions
 
-Art. 5734) 1Les infractions à la présente loi et à ses dispositions d'exécution
+Art. 5735) 1Les infractions à la présente loi et à ses dispositions d'exécution
 sont punies de l'amende jusqu'à 40.000 francs.
 2
 
@@ -1140,6 +1151,22 @@ Lorsqu'une infraction est commise dans la gestion d'une personne
 d'une société commerciale ou d'une entreprise individuelle, les
 dispositions pénales s'appliquent à la personne physique qui a ou aurait dû
 agir pour elle.
+
+33)
+
+er
+
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+RSN 152.130
+35)
+Teneur selon L du 31 octobre 2006 (FO 2006 N° 85) et L du 2 novembre 2010 (FO 2010 N°
+er
+45) avec effet au 1 janvier 2011
+34)
+
+13
+
+740.1
 2
 
 La personne morale, la société ou le propriétaire de l'entreprise sont
@@ -1160,22 +1187,6 @@ département.
 
 Si le service en fait la demande, le dossier doit lui être communiqué.
 
-32)
-
-er
-
-Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-RSN 152.130
-34)
-Teneur selon L du 31 octobre 2006 (FO 2006 N° 85) et L du 2 novembre 2010 (FO 2010 N°
-er
-45) avec effet au 1 janvier 2011
-33)
-
-13
-
-740.1
-
 Dispositions
 transitoires
 
@@ -1186,7 +1197,7 @@ l'entrée en vigueur de la loi.
 Abrogation du
 droit antérieur
 
-Art. 61 La loi sur l'énergie, du 22 octobre 198035), est abrogée dès l'entrée en
+Art. 61 La loi sur l'énergie, du 22 octobre 198036), est abrogée dès l'entrée en
 vigueur de la présente loi.
 
 Promulgation
@@ -1205,7 +1216,7 @@ présente loi.
 
 Il fixe la date de son entrée en vigueur.
 
-Disposition transitoire à la modification du 1er novembre 201136)
+Disposition transitoire à la modification du 1er novembre 201137)
 L'article 32a est applicable à toutes les procédures qui portent sur la
 construction de centrales thermoélectriques à énergie fossile et qui sont en
 suspens au moment de l'entrée en vigueur de la présente disposition
@@ -1214,8 +1225,8 @@ transitoire.
 Loi promulguée par le Conseil d'Etat le 22 août 2001.
 L'entrée en vigueur est fixée avec effet au 1er janvier 2002.
 
-35)
 36)
+37)
 
 14
 
@@ -1341,6 +1352,7 @@ Installations électriques .....................................................
 Éclairage public ..............................................................................
 Éclairage publicitaire ou privé ........................................................
 Chauffage électrique ......................................................................
+Chauffage au mazout .....................................................................
 Piscines chauffées .........................................................................
 Gros consommateurs .....................................................................
 Transports ......................................................................................
@@ -1370,6 +1382,7 @@ Transports .....................................................................
 46a
 46b
 47
+47a
 48
 49
 50
