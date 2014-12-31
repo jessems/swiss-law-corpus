@@ -3,171 +3,169 @@ jurisdiction: "NE"
 number: "761.41"
 title: "Arrêté concernant la commission administrative du service cantonal des automobiles et de la navigation"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/55376/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/225831/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10424"
 format: "pdf"
 ---
 
 761.41
-31
-octobre
-1990
+10
+décembre
+2014
 
 Arrêté
-concernant la commission administrative
-du service cantonal des automobiles et de la navigation
+concernant la commission administrative du service
+cantonal des automobiles et de la navigation
 
 Etat au
-er
-1 août 2013
+1er janvier 2015
 
-Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la législation fédérale sur la circulation routière;
-vu la loi d'introduction des prescriptions fédérales sur la circulation routière du
-1er octobre 19681), et son règlement d'exécution, du 4 mars 19692);
-sur la proposition du conseiller d'Etat, chef du département des Travaux
-publics,
+Le Conseil d’Etat de la République et Canton de Neuchâtel,
+vu la loi d'introduction des prescriptions fédérales sur la circulation routière (LILCR), du 1er octobre 19681);
+vu l'arrêté d'exécution de la loi d'introduction des prescriptions fédérales sur la
+circulation routière, du 4 mars 19692);
+sur la proposition du conseiller d'Etat, chef du Département du développement
+territorial et de l'environnement,
 arrête:
 
-Article premier3) 1La commission administrative du service cantonal des
-automobiles et de la navigation est chargée de statuer sur les mesures
-administratives découlant de la législation fédérale ou cantonale sur la
-circulation routière.
+TITRE PREMIER
+Organisation
+Missions
+
+Article premier 1La commission administrative du service cantonal des
+automobiles et de la navigation (ci-après: SCAN) est chargée de statuer sur
+les mesures administratives découlant de la législation fédérale ou cantonale
+sur la circulation routière.
 2
 
 Elle est rattachée au Département du développement territorial et de
 l'environnement (ci-après: le département).
-Art. 24)
+Composition
 
-1
-
-La commission se compose de trois membres:
-
-– le chef de la section juridique du service cantonal des automobiles et de la
-navigation, qui fonctionne comme président;
-– le chef de la police de la circulation (police neuchâteloise), qui peut être
+Art. 2 La commission se compose de trois membres:
+a) le juriste du SCAN, qui fonctionne comme président et qui peut être
+remplacé par le responsable du bureau des mesures administratives du
+SCAN;
+b) le chef de la police de la circulation (police neuchâteloise), qui peut être
 remplacé par un officier nommé de la police neuchâteloise;
-– l'inspecteur de la signalisation et de la circulation routière (service des ponts
-et chaussées).
-2
+c) l'ingénieur trafic et circulation (service des ponts et chaussées), qui peut
+être remplacé par l'inspecteur de la signalisation routière du service des
+ponts et chaussées.
 
-En cas d'empêchement du chef de la section juridique du service cantonal
-des automobiles et de la navigation, la présidence est assurée par l'un des
-autres membres.
-3
+Attributions de la
+commission
 
-Abrogé
+Art. 3 La commission statue sur:
+a) le retrait du permis de conduire, l'interdiction de faire usage d'un permis de
+conduire étranger en Suisse ou de conduire un cycle ou un autre véhicule
+pour lequel aucun permis de conduire n'est exigé;
 
-RLN XV 238
-1)
-RSN 761.10
-2)
-RSN 761.100
-3)
-Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
-de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
-er
-26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
-4)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 22 février 2010 (FO 2011 N° 2)
-er
-avec effet rétroactif au 1 avril 2010
+FO 2014 No 50
+1) RSN 761.10
+2) RSN 761.100
 
 1
 
 761.41
-Art. 35) La commission statue sur:
-a) les demandes de permis d'élèves conducteur, dans les cas prévus à l'article
-14, alinéas 2 et 3, LCR;
-b) l'avertissement ou le retrait du permis d'élève conducteur, d'un permis de
-conduire à l'essai, d'un permis de conduire, l'avertissement et le retrait de
-l'autorisation d'enseigner la conduite, l'interdiction de faire usage d'un
-permis de conduire étranger en Suisse ou de conduire un cycle ou un autre
-véhicule pour lequel aucun permis de conduire n'est exigé;
-c) le délai d'attente (art. 14 al. 2bis, 16c al. 4 et 16d al. 2 LCR);
-d) la restitution du permis de conduire ou du droit de faire usage d'un permis
-de conduire étranger en Suisse;
-e) l'abrogation d'une interdiction de conduire un cycle ou un autre véhicule
-pour lequel aucun permis n'est exigé, lorsque l'interdiction est d'une durée
-indéterminée;
-f) le refus ou le retrait à titre préventif d'un permis de conduire dans les cas
-prévus à l'article 14, alinéas 2 à 4, LCR;
-g) la restitution d'un permis de conduire saisi par la police cantonale ou par la
-police communale;
-h) les autorisations d'aménager des pistes de motocross selon l'arrêté du
-Conseil d'Etat concernant les pistes et la pratique du motocross, du 28
-septembre 19796).
-Art. 47)
-Art. 5
+b) les demandes de permis d'élève conducteur lorsque les conditions de
+l'article 14, alinéas 2 et 3 de la loi fédérale sur la circulation routière (LCR),
+du 19 décembre 19583) ne sont pas remplies;
+c) le délai d'attente (art. 15e, 16c al. 4 et 16d al. 2 LCR);
+d) le refus de délivrance d'un permis d'élève conducteur.
+Attributions du
+président
 
-1
-
-En principe, la commission se réunit une fois par semaine.
-
+Art. 4 1Le président de la commission a notamment les attributions suivantes:
+a) il convoque la commission aussi souvent que les affaires l'exigent;
+b) il préside les séances de la commission;
+c) il signe les décisions;
+d) il prononce les mesures d’urgence;
+e) il instruit les affaires et fait rapport à la commission;
+f) il surveille, avec les cadres du secteur, l’activité du bureau des mesures
+administratives du SCAN.
 2
 
-Elle ne peut délibérer que si deux membres au moins sont présents.
+Il statue seul sur les demandes suivantes:
+
+a) la restitution du permis de conduire et du droit de faire usage d'un permis de
+conduire étranger en Suisse retirés pour une durée indéterminée;
+b) la levée d'une interdiction de conduire un cycle ou un autre véhicule pour
+lequel aucun permis n'est exigé, prononcée pour une durée indéterminée;
+c) la restitution d'un permis de conduire saisi par la police.
+3
+
+Il est compétent pour prononcer les mesures de retrait du permis de conduire
+prononcées en raison d'une première infraction d'ivresse ou d'excès de vitesse
+ainsi que les mesures d'avertissement. Dans ces cas, les membres de la
+commission peuvent, sur demande, consulter les dossiers.
+Séances
+
+Art. 5 1La commission peut délibérer si deux membres au moins sont
+présents.
+2
+
+En cas d'empêchement du président:
+
+a) les tâches citées à l'article 4, alinéa 1, let. a, b, c et d sont assurées par l'un
+des autres membres permanents. Les remplaçants des membres
+permanents ne peuvent pas assurer ces tâches.
+b) les tâches citées à l'article 4, alinéa 1, let. e et f sont assurées par le
+responsable du bureau des mesures administratives du SCAN;
+c) les autres tâches citées à l'article 4 sont assurées par la commission.
+Fonctionnement
 
 Art. 6 1Les cas qui relèvent de la compétence de la commission lui sont
-soumis par son président.
+soumis par son président;
 2
 
-Elle peut demander au service cantonal des automobiles et de la navigation
-de procéder ou de faire procéder à des enquêtes ou à la recherche de
-renseignements complémentaires.
+La commission peut demander au SCAN de procéder ou de faire procéder à
+des enquêtes ou à la recherche de renseignements complémentaires.
 3
 
-Le service cantonal des automobiles et de la navigation assure le secrétariat.
+Le secrétariat de la commission est assuré par le SCAN.
 
-Art. 78)
+Huis clos
 
-1
+Art. 7 La commission délibère à huis clos.
 
-La commission délibère à huis clos.
-
-2
-
-Ses décisions sont consignées dans un protocole.
-
-3
-
-Elles peuvent faire l'objet de recours au département, puis au Tribunal
-cantonal, conformément à la loi sur la procédure et la juridiction
-administratives.
-
-5)
-6)
-7)
-8)
+3)
 
 2
 
-er
-
-Teneur selon A du 22 février 2010 (FO 2011 N° 2) avec effet rétroactif au 1 avril 2010
-RSN 761.50
-Abrogé par A du 7 décembre 1998 (FO 1998 N° 95)
-er
-Teneur selon A du 2 novembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
+RS 741.01
 
 761.41
-Art. 8 L'arrêté concernant la commission administrative du service cantonal
-des automobiles, du 27 juin 19809), ainsi que toutes les autres dispositions
-contraires au présent arrêté sont abrogés.
-Art. 9
+Voies de recours
+
+Art. 8 Les décisions de la commission peuvent faire l'objet de recours au
+département, puis au Tribunal cantonal, conformément à la loi sur la procédure
+et la juridiction administratives (LPJA), du 27 juin 19794).
+
+TITRE II
+Dispositions finales
+Abrogation
+
+Art. 9 L'arrêté concernant la commission administrative du service cantonal
+des automobiles et de la navigation, du 31 octobre 19905) est abrogé.
+
+Entrée en vigueur
+
+Art. 10
 
 1
 
-Le présent arrêté entrera en vigueur le 1er janvier 1991.
+Le présent arrêté entre en vigueur le 1er janvier 2015.
 
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-9)
+4)
+5)
 
-RLN VII 696
+RSN 152.130
+RLN XV 238
 
 3
