@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "421.010"
 title: "Verordnung zum Schulgesetz"
 lang: "it"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/47706/it"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/47712/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8976"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 421.010
 
 Ordinanza relativa alla legge scolastica
-del 25 settembre 2012 (stato 1 agosto 2013)
+del 25 settembre 2012 (stato 1 gennaio 2015)
 
 emanata dal Governo il 25 settembre 2012
 visti l'art. 45 cpv. 1 della Costituzione cantonale 1) e l'art. 97 della legge per le scuole
@@ -372,7 +372,7 @@ corso.
 Art. 34
 Classi per ragazzi dotati di particolari talenti
 1
-L'ammissione di allievi a una classe per allievi dotati di particolari talenti è vincolata a condizioni stabilite dal Dipartimento.
+L'ammissione di allievi a una classe per allievi dotati di particolari talenti è vincolata a condizioni stabilite dal Governo. *
 2
 Le classi per allievi dotati di particolari talenti possono essere gestite solo nel grado
 secondario I.
@@ -862,18 +862,22 @@ La presente ordinanza entra in vigore il 1° agosto 2013.
 Tabella modifiche - Secondo decisione
 Decisione
 25.09.2012
+16.12.2014
 
 Entrata in vigore
 01.08.2013
+01.01.2015
 
 Elemento
 atto normativo
+Art. 34 cpv. 1
 
 Cambiamento
 prima versione
+modifica
 
 Rimando AGS
--
+2014-037
 
 19
 
@@ -882,17 +886,21 @@ Rimando AGS
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
+Art. 34 cpv. 1
 
 20
 
 Decisione
 25.09.2012
+16.12.2014
 
 Entrata in vigore
 01.08.2013
+01.01.2015
 
 Cambiamento
 prima versione
+modifica
 
 Rimando AGS
--
+2014-037
