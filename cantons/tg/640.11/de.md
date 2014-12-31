@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "640.11"
 title: "Verordnung des Regierungsrates zum Gesetz über die Staats- und Gemeindesteuern"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/640.11/versions/877/show_as_json"
+version: "2015-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/640.11/versions/1138/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17607"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung des Regierungsrates zum Gesetz über die Staats- und Gemeindesteuern
 
-vom 10.11.1992 (Stand 01.01.2014)
+vom 10.11.1992 (Stand 01.01.2015)
 
 # 1. Allgemeine Bestimmungen
 
@@ -149,7 +149,7 @@ vom 10.11.1992 (Stand 01.01.2014)
 
 ###### § 10a \* Vermögensverwaltungskosten
 
-<sup>1</sup> Für die Verwahrung und Verwaltung von Wertschriften (ohne Darlehen, Bankguthaben aller Art und Beteiligungen nach § 37 Absatz 3 des Gesetzes) durch Dritte können für sämtliche abzugsfähigen Kosten pauschal 2,5 Promille des Steuerwertes der durch Dritte verwalteten Wertschriften des Privatvermögens, maximal Fr. 6 000.– abgezogen werden. Der Nachweis höherer abzugsfähiger Kosten bleibt vorbehalten.
+<sup>1</sup> Für die Verwahrung und Verwaltung von Wertschriften (ohne Darlehen, Bankguthaben aller Art und Beteiligungen nach § 22 Absatz 2 des Gesetzes) durch Dritte können für sämtliche abzugsfähigen Kosten pauschal 2,5 Promille des Steuerwertes der durch Dritte verwalteten Wertschriften des Privatvermögens, maximal Fr. 6 000.– abgezogen werden. Der Nachweis höherer abzugsfähiger Kosten bleibt vorbehalten. \*
 
 ###### § 11 Anlagekosten
 
@@ -624,7 +624,7 @@ vom 10.11.1992 (Stand 01.01.2014)
 
 <sup>3</sup> Grundstückgewinnsteuerbeträge unter Fr. 50.– werden nicht erhoben.
 
-<sup>4</sup> Steuerbeträge einschliesslich Ausgleichszinsen aufgrund einer Schlussrechnung sowie Verzugszinsen werden nicht bezogen und Rückerstattungszinsen werden nicht ausbezahlt, wenn sie nicht mehr als Fr. 30.– betragen. \*
+<sup>4</sup> Steuerbeträge einschliesslich Ausgleichszinsen aufgrund einer Schlussrechnung, Verzugs- sowie Rückerstattungszinsen werden nicht bezogen beziehungsweise nicht ausbezahlt, wenn sie nicht mehr als Fr. 30.– betragen. \*
 
 ###### § 49 Weisungsrecht
 
@@ -654,11 +654,11 @@ vom 10.11.1992 (Stand 01.01.2014)
 
 ###### § 50b \* Erlassvoraussetzungen
 
-<sup>1</sup> Ein Härtefall liegt vor, wenn der ganze geschuldete Betrag in einem Missverhältnis zur finanziellen Leistungsfähigkeit der steuerpflichtigen Person steht. Bei natürlichen Personen ist ein Missverhältnis insbesondere dann gegeben, wenn die Steuerschuld trotz Einschränkung der Lebenshaltungskosten auf das Existenzminimum in absehbarer Zeit nicht vollumfänglich beglichen werden kann. Für die Bezahlung des geschuldeten Betrags ist ein Eingriff in die Vermögenssubstanz grundsätzlich zumutbar
+<sup>1</sup> Ein Härtefall liegt vor, wenn der ganze geschuldete Betrag in einem Missverhältnis zur finanziellen Leistungsfähigkeit der steuerpflichtigen Person steht. Bei natürlichen Personen ist ein Missverhältnis insbesondere dann gegeben, wenn die Steuerschuld trotz Einschränkung der Lebenshaltungskosten auf das Existenzminimum in absehbarer Zeit nicht vollumfänglich beglichen werden kann. Für die Bezahlung des geschuldeten Betrags ist ein Eingriff in die Vermögenssubstanz grundsätzlich zumutbar.
 
 <sup>2</sup> Ist die Überschuldung auf ausserordentliche Umstände (insbesondere Erwerbsunfähigkeit, Arbeitslosigkeit, hohe, nicht von Dritten gedeckte Krankheits- oder Pflegekosten) zurückzuführen, die in den persönlichen Verhältnissen begründet und nicht von der steuerpflichtigen Person verschuldet sind, liegt darin eine den Erlass rechtfertigende Ursache vor, unbesehen davon, ob allfällige, übrige Gläubiger im gleichen prozentualen Umfang auf ihre Forderungen verzichten.
 
-<sup>3</sup> Ist die Überschuldung von der steuerpflichtigen Person verschuldet, kann ein Erlass nur dann gewährt werden, wenn die übrigen Gläubiger, deren Forderungen ebenfalls der 3. Klasse gemäss Artikel 219 Absatz 4 SchKG angehören, im gleichen prozentualen Umfang auf ihre Forderungen verzichten
+<sup>3</sup> Ist die Überschuldung von der steuerpflichtigen Person verschuldet, kann ein Erlass nur dann gewährt werden, wenn die übrigen Gläubiger, deren Forderungen ebenfalls der 3. Klasse gemäss Artikel 219 Absatz 4 SchKG angehören, im gleichen prozentualen Umfang auf ihre Forderungen verzichten.
 
 ## 8.4. Steuersicherung
 
@@ -806,6 +806,7 @@ ABl. 51/1992
 | § 8 | 07.12.2004 | 01.01.2005 | geändert | ABl. 49/2004 |
 | § 9 Abs. 2, 1. | 28.11.2000 | 01.01.2001 | geändert | ABl. 48/2000 |
 | § 10a | 02.12.2008 | 01.01.2009 | eingefügt | ABl. 49/2008 |
+| § 10a Abs. 1 | 02.12.2014 | 01.01.2015 | geändert | ABl. 49/2014 |
 | § 11a | 18.08.1998 | 01.01.1999 | eingefügt | ABl. 33/1998 |
 | § 11a | 07.12.2004 | 01.01.2005 | geändert | ABl. 49/2004 |
 | § 11b | 23.10.2001 | 01.01.2002 | eingefügt | ABl. 44/2001 |
@@ -921,6 +922,7 @@ ABl. 51/1992
 | § 48 | 18.08.1998 | 01.01.1999 | geändert | ABl. 33/1998 |
 | § 48 Abs. 1 | 30.11.2010 | 01.01.2011 | geändert | ABl. 48/2010 |
 | § 48 Abs. 4 | 28.11.2000 | 01.01.2001 | eingefügt | ABl. 48/2000 |
+| § 48 Abs. 4 | 02.12.2014 | 01.01.2015 | geändert | ABl. 49/2014 |
 | § 50 Abs. 4 | 11.11.2003 | 01.01.2004 | eingefügt | ABl. 45/2003 |
 | § 50a | 23.10.2001 | 01.01.2002 | eingefügt | ABl. 44/2001 |
 | § 50a Abs. 4 | 11.11.2003 | 01.01.2004 | aufgehoben | ABl. 45/2003 |
