@@ -1,10 +1,10 @@
 ---
 jurisdiction: "VS"
 number: "725.105"
-title: "Reglement über die Gebühren und Entschädigungen, die beim Vollzug des Strassengesetzes erhoben werden"
+title: "Reglement über die Gebühren und Entschädigungen, die beim Vollzug des Strassengesetzes erhoben werden --> 725.108"
 lang: "fr"
-version: "2003-06-02"
-source: "https://www.lexfind.ch/tolv/188028/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/188066/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32534"
 format: "pdf"
 ---
@@ -51,8 +51,7 @@ b) autorisation d'intervention dans la zone d'un plan de route exécutoire (art.
 c) autorisation d'utilisation du domaine public cantonal excédant l'usage
 commun (art.139 LR);
 d) concession d'utilisation du domaine public cantonal pour des constructions
-ou des installations durables selon la zone (art.141 al. 2 LR): min. 500
-francs;
+ou des installations durables selon la zone (art. 141 al. 2 LR);1
 e) autorisation pour les véhicules sans bandages, etc. (art.156 LR);
 f) autorisation de dépôts de chantier, de bois, etc. (art.160 LR);
 g) autorisation ou concession de constructions et d'installations empruntant la
@@ -121,5 +120,21 @@ Le présent règlement sera publié au Bulletin officiel pour entrer en vigueur 
 Ainsi arrêté en Conseil d'Etat, à Sion, le 29 avril 2003.
 Le président du Conseil d'Etat: Thomas Burgener
 Le chancelier d'Etat: Henri v. Roten
+Intitulé et modifications
+Règlement sur les taxes et émoluments
+perçus en application de la loi sur les routes
+du 29 avril 2003
+1
+Modification du 16 décembre 2014
 
 Powered by TCPDF (www.tcpdf.org)
+
+Publication
+
+Entrée en
+vigueur
+02.06.2003
+
+BO No 52/2014
+
+01.01.2015
