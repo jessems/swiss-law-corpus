@@ -3,597 +3,1238 @@ jurisdiction: "BE"
 number: "860.611.1"
 title: "Direktionsverordnung über die Bemessung der Sozialhilfeleistungen für Personen des Asylbereichs"
 lang: "de"
-version: "2010-07-01"
-source: "https://www.lexfind.ch/tolv/132630/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/132646/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23626"
 format: "pdf"
 ---
 
+1
+
 860.611.1
-29. April 2010
 
 Direktionsverordnung
 über die Bemessung der Sozialhilfeleistungen für Personen des
 Asylbereichs
+vom 29.04.2010 (Stand 01.01.2015)
+
 Die Polizei- und Militärdirektion des Kantons Bern,
-gestützt auf Artikel 5 des Einführungsgesetzes vom 20. Januar 2009 zum Ausländer- und zum Asylgesetz
-(EG AuG und AsylG [BSG 122.20]) und Artikel 10 der Einführungsverordnung vom 14. Oktober 2009 zum
-Ausländer- und zum Asylgesetz (EV AuG und AsylG [BSG 122.201]),
+gestützt auf Artikel 5 des Einführungsgesetzes vom 20. Januar 2009 zum Ausländer- und zum Asylgesetz (EG AuG und AsylG 1)) und Artikel 10 der Einführungsverordnung vom 14. Oktober 2009 zum Ausländer- und zum Asylgesetz
+(EV AuG und AsylG2)),
 beschliesst:
-1. Allgemeines
+
+1 Allgemeines
 Art. 1
 Gegenstand
-Diese Direktionsverordnung regelt die Bemessung der Sozialhilfeleistungen für Personen des
-Asylbereichs.
+1
+Diese Direktionsverordnung regelt die Bemessung der Sozialhilfeleistungen
+für Personen des Asylbereichs.
 Art. 2
 Vergütbare Leistungen
-1 Als vergütbare Sozialhilfeleistungen gelten ausschliesslich Unterstützungen im Sinne des
+1
+Als vergütbare Sozialhilfeleistungen gelten ausschliesslich Unterstützungen
+im Sinne des Bundesgesetzes vom 24. Juni 1977 über die Zuständigkeit für die
+Unterstützung Bedürftiger (ZUG3)).
+2
 
-Bundesgesetzes vom 24. Juni 1977 über die Zuständigkeit für die Unterstützung Bedürftiger (ZUG [SR
-851.1]).
-2 Insbesondere wird für das Tilgen von Schulden keine Sozialhilfe geleistet.
-3 Es werden keine rückwirkenden Leistungen entrichtet.
+Insbesondere wird für das Tilgen von Schulden keine Sozialhilfe geleistet.
 
-Art. 3
-Dauer der Kostenübernahme
-Der Migrationsdienst übernimmt die Kosten der Sozialhilfe bis und mit dem Tag, an dem ein Anspruch auf
-eine ausländerrechtliche Aufenthaltsbewilligung entsteht.
-Art. 4
-Subsidiarität
-Sozialhilfeleistungen für Personen des Asylbereichs werden nur gewährt, wenn eine bedürftige Person
-ihren Lebensunterhalt nicht selbst bestreiten kann und Hilfe von dritter Seite nicht oder nicht rechtzeitig
-erhältlich ist.
-Art. 5
-Gewährung der Hilfe
-1 Sozialhilfe wird auf Gesuch hin gewährt (Sozialhilfeantrag).
-2 Die Gewährung der Sozialhilfe kann mit Auflagen und Weisungen verbunden werden, soweit dadurch
+3
 
-die Bedürftigkeit vermieden, behoben oder vermindert wird.
-Art. 6
-Pflichten
-1 Personen des Asylbereichs, die individuelle Sozialhilfe beanspruchen, haben den Partnerorganisationen
+Es werden keine rückwirkenden Leistungen entrichtet.
 
-im Asylbereich (PA) die erforderlichen Auskünfte über ihre persönlichen und wirtschaftlichen Verhältnisse
-zu geben und Änderungen der Verhältnisse unaufgefordert und unverzüglich mitzuteilen.
-2 Sie sind verpflichtet,
+Art. 3 *
+Dauer der Kostenübernahme der Asylsozialhilfe
+1
+Das Amt für Migration und Personenstand (MIP) übernimmt die Kosten der
+Sozialhilfe für bedürftige Personen des Asylbereichs ab dem Tag der Zuweisung bzw. bei neu geborenen Kindern von zugewiesenen Personen ab dem
+Tag der Geburt.
+
+1)
+
+BSG 122.20
+BSG 122.201
+3)
+SR 851.1
+* Änderungstabellen am Schluss des Erlasses
+10-40
+2)
+
+860.611.1
+2
 
 a
-
-Weisungen der PA zu befolgen,
-
 b
-
-selbst dafür zu sorgen, dass ihre Bedürftigkeit vermieden, behoben oder vermindert wird, und
-
 c
-
-eine zumutbare Arbeit anzunehmen. Zumutbar ist eine Arbeit, die dem Alter, dem
-Gesundheitszustand, den persönlichen Verhältnissen und den Fähigkeiten der bedürftigen
-Person angemessen ist.
-
-Art. 7
-Rückerstattung
-Personen, die unrechtmässig Sozialhilfeleistungen bezogen haben, sind zu deren Rückerstattung
-verpflichtet. Die Zahlung kann durch Kürzung oder Einstellung der Sozialhilfe verrechnet werden.
-Art. 8
-Datenbekanntgabe
-Die PA sind verpflichtet, dem Migrationsdienst die für die Erfüllung seiner Aufgaben notwendigen Daten
-und Informationen zur Verfügung zu stellen. Insbesondere melden sie unaufgefordert Personen, die
-mutmasslich unrechtmässig Sozialhilfeleistungen bezogen haben.
-2. Bemessung der Kosten
-2.1 Unterstützungskosten
-Art. 9
-Grundsatz
-1 Der Kanton gilt den PA die Unterstützungskosten für Personen des Asylbereichs pauschal ab.
-2 Die Höhe der Unterstützungspauschale wird in den Leistungsverträgen festgehalten.
-3 Mit der Unterstützungspauschale gelten sämtliche Lebenshaltungskosten als abgegolten, sofern keine
-
-andere Abgeltung vorgesehen ist.
-Art. 10
-Unterstützungsstufen
-Es bestehen drei Unterstützungsstufen:
-a
-
-Stufe «Normal»: Ausgangslage.
-
-b
-
-Stufe «Plus»: besondere Leistungen werden belohnt.
-
-c
-
-Stufe «Minimal»: Rückstufung aus verfahrens- oder verhaltensbedingten Gründen.
-
-2 Den zu unterstützenden Personen des Asylbereichs werden je Person und Tag die Beträge gemäss den
-
-Anhängen 1 und 2 ausbezahlt.
-3 Die Unterstützung darf nicht unter die Stufe «Minimal» fallen. Vorbehalten bleibt Artikel 6 EG AuG und
-
-AsylG.
-Art. 11
-Straf- und Massnahmenvollzug
-Während des Straf- oder Massnahmenvollzugs, der Untersuchungs-, Vorbereitungs- oder
-Ausschaffungshaft vergütet der Kanton keine Unterstützungspauschale.
-Art. 12
-Spital- und Klinikaufenthalt
-Bei einem Spital- oder Klinikaufenthalt oder einer fürsorgerischen Freiheitsentziehung wird die
-Unterstützungspauschale vom 31. Tag an nicht mehr vergütet.
-Art. 13
-Verwandtenunterbringung
-Bei einer Verwandtenunterbringung vergütet der Kanton die Unterstützungspauschale nur, sofern keine
-familienrechtliche Unterstützungspflicht besteht.
-
-2.2 Unterbringungskosten
-Art. 14
-Grundsatz
-1 Der Kanton gilt den PA die Unterbringungskosten für Personen des Asylbereichs pauschal ab.
-2 Die Höhe der Unterbringungspauschale wird in den Leistungsverträgen festgehalten.
-
-Art. 15
-Inhalt der Unterbringungspauschale
-1 Die Unterbringungspauschale setzt sich zusammen aus einer Mietpreispauschale und einer Pauschale
-
-für übrige Kosten.
-2 Die Mietpreispauschale beinhaltet
-
-a
-
-die Mietkosten sowie
-
-b
-
-einen Zuschlag für das Leerstandsrisiko.
-
-3 Die Pauschale für die übrigen Kosten beinhaltet
-
-a
-
-die mietrechtlichen Heiz- und Nebenkosten sowie die übrigen Nebenkosten,
-
-b
-
-die Aufwendungen für den ordentlichen und ausserordentlichen Gebäudeunterhalt,
-
-c
-
-die Wiederinstandstellungskosten bei Beendigung der Mietverhältnisse,
-
 d
-
-die Aufwendungen für bauliche Anpassungsarbeiten,
-
 e
-
-die Aufwendungen für die erstmalige Einrichtung der Unterkünfte sowie deren Unterhalt und
-Ersatz und
 
 f
 
-alle weiteren im Zusammenhang mit der Miete und dem Betrieb der Unterkünfte entstehenden
-Gebäude- und Einrichtungskosten.
-
-Art. 16
-Besondere Unterbringungsformen
-1 Für die Finanzierung von medizinisch oder vormundschaftlich indizierten Massnahmen im Bereich der
-
-Unterbringung (Sondermassnahmen) ist vorgängig beim Kanton eine Kostengutsprache einzuholen.
-2 Die Kostengutsprache wird nur erteilt, wenn eine dringliche medizinische oder vormundschaftliche
-
-Indikation gegeben und belegt ist.
-3 Die Kostengutsprache wird grundsätzlich nur erteilt, wenn die Platzierung in kantonal anerkannten und
-
-subventionierten Institutionen erfolgt.
-Art. 17
-Straf- und Massnahmenvollzug
-Während des Straf- oder Massnahmenvollzugs, der Untersuchungs-, Vorbereitungs- oder
-Ausschaffungshaft vergütet der Kanton keine Unterbringungspauschale.
-Art. 18
-Spital- und Klinikaufenthalt
-Bei einem Spital- oder Klinikaufenthalt oder einer fürsorgerischen Freiheitsentziehung wird die
-Unterbringungspauschale vom 31. Tag an nicht mehr vergütet.
-Art. 19
-Verwandtenunterbringung
-Bei einer Verwandtenunterbringung vergütet der Kanton die Unterbringungspauschale nicht. Begründete
-Ausnahmen sind möglich, sofern den PA nachweislich Kosten entstanden sind und keine
-familienrechtliche Unterstützungspflicht besteht.
-2.3 Gesundheitskosten
-Art. 20
-
-Krankenversicherung
-1 Die obligatorische Krankenpflegeversicherung von Personen des Asylbereichs wird durch den
-
-Migrationsdienst sichergestellt, solange diese Sozialhilfeleistungen beziehen.
-2 Für Personen, die finanziell selbständig werden oder für deren Sozialhilfe eine andere Stelle zuständig
-
-wird, gelten die üblichen Fristen für die Kündigung der Krankenversicherung gemäss Bundesgesetz vom
-18. März 1994 über die Krankenversicherung (KVG [SR 832.10]). Der Migrationsdienst bezahlt die Kosten
-höchstens bis zum Ende des betreffenden Monats.
-Art. 21
-Abgeltung besonderer medizinischer Versorgung
-Soweit nicht Versicherungseinrichtungen oder andere Kostenträger aufzukommen haben, übernimmt der
-Kanton die tatsächlichen Aufwendungen ausschliesslich für
-a
-
-medizinisch notwendige Sachleistungen,
-
-b
-
-die Sonderschulung Minderjähriger, denen infolge Invalidität der Besuch der Volksschule nicht
-möglich ist,
-
-c
-
-die Betreuung hilfloser Minderjähriger (analog Hilflosenentschädigung), sowie
-
-d
-
-notwendige zahnmedizinische Behandlungen und Honorare für Vertrauenszahnärzte.
-
-Art. 22
-Nicht vergütbare Aufwendungen
-Der Kanton übernimmt die folgenden Kosten nicht:
-a
-
-Leistungen ausserhalb des Grundleistungskatalogs der jeweiligen Sozialversicherungen,
-insbesondere nicht zugelassene Medikamente und nicht ärztlich verordnete Hilfsmittel,
-
-b
-
-Leistungen eines Leistungserbringers, der von den jeweiligen Sozialversicherungen nicht
-zugelassen ist,
-
-c
-
-Tarifdifferenzen infolge ausserkantonaler Behandlungen nach Artikel 41 Absatz 3 KVG sowie
-
-d
-
-Behandlungen, die nicht den Vorgaben des Erstversorgermodells entsprechen.
-
-Art. 23
-Zahnmedizinische Behandlungen
-1 Der Kanton übernimmt die von der obligatorischen Krankenpflegeversicherung oder anderen
-
-Versicherungseinrichtungen nicht übernommenen Kosten für notwendige zahnmedizinische
-Behandlungen.
-2 Die Kosten werden nur so weit vergütet, als sie einer einfachen, wirtschaftlichen und zweckmässigen
-
-Behandlung und Ausführung entsprechen.
-3 Übersteigen die Behandlungskosten 500 Franken pro Jahr, ist vorgängig eine Kostengutsprache des
-
-Kantons einzuholen.
-3. Abrechnung und Finanzaufsicht
-Art. 24
-Abrechnung
-Die Abrechnung zwischen Kanton und PA erfolgt quartalsweise.
-Art. 25
-Revision
-Der Kanton kann unter Beachtung der Verjährungsfristen des Staatsbeitragsgesetzes vom 16. September
-1992 (StBG [BSG 641.1]) materiell geprüfte Abrechnungen jederzeit einer Revision unterziehen.
-Art. 26
-Auskunftspflicht
-Wer Beiträge erhält, muss bei Kontrollen im Rahmen der Finanzaufsicht auf Verlangen die zur Prüfung
-
-notwendigen Akten und Rechnungsunterlagen vorlegen, die erforderlichen Auskünfte erteilen sowie Zutritt
-an Ort und Stelle gewähren.
-Art. 27
-Rückforderungen
-1 Bei Rückforderungen aus materiellen Prüfungen und Revisionen werden nach Möglichkeit
-
-einvernehmliche Lösungen angestrebt.
-2 Kommt eine einvernehmliche Lösung nicht zustande, werden die Rückforderungen nach vorgängiger
-
-Gewährung des rechtlichen Gehörs mittels Verfügung festgestellt und nach Eintritt der Rechtskraft der
-Verfügung mit laufenden bzw. künftigen Guthaben der PA verrechnet.
-Art. 28
-Inkrafttreten
-Diese Verordnung tritt am 1. Juli 2010 in Kraft.
-Bern, 29. April 2010
-Der Polizei- und Militärdirektor
-Hans-Jürg Käser
-Regierungspräsident
-Anhang 1
-Zu Artikel 10 Absatz 2
-Für Personen, die in Durchgangszentren leben, sind die Auszahlungen nach den folgenden Ansätzen zu
-leisten.
-Haushaltsgrösse
-(Personen)
-
-Normal je Haushalt
-CHF
-
-Normal je Person
-CHF
-
-Minimal je Person
-CHF
-
-1
-
-9.50
-
-9.50
-
-8.00
+g
 
 2
 
-18.00
+Die Kostenübernahme dauert bis und mit dem Tag, an dem
+die Ausreisefrist nach einem rechtskräftigen Wegweisungsentscheid abläuft,
+die Person die Schweiz definitiv verlassen hat oder unkontrolliert abgereist ist,
+die vorläufige Aufnahme erlischt oder rechtskräftig aufgehoben wird,
+längstens aber nach sieben Jahren seit der Einreise,
+eine Person als Flüchtling anerkannt wird, ihr jedoch kein Asyl gewährt
+und stattdessen eine vorläufig Aufnahme angeordnet wird,
+der vorübergehende Schutz erlischt oder rechtskräftig aufgehoben wird,
+längstens aber bis zum Zeitpunkt, in dem eine Aufenthaltsbewilligung
+nach Artikel 74 Absatz 2 des Asylgesetzes vom 26. Juni 1998 (AsylG 1)) zu
+erteilen ist,
+eine ausländerrechtliche Aufenthaltsbewilligung erteilt wird oder ein Anspruch nach Artikel 42 Absatz 1 oder Artikel 43 Absatz 1 oder 3 des Bundesgesetzes vom 16. Dezember 2005 über die Ausländerinnen und Ausländer (Ausländergesetz, AuG2)), nach Artikel 60 AsylG oder nach dem
+Abkommen vom 21. Juni 1999 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit (FZA3)) entsteht oder
+die Person verstirbt.
 
-9.00
+Art. 3a *
+Dauer der Kostenübernahme der Nothilfe
+1
+Das MIP übernimmt die Kosten der Nothilfe für bedürftige Personen des Asylbereichs ab dem Tag der Bewilligung des Nothilfeantrags bzw. bei neu geborenen Kindern von Nothilfe beziehenden Personen ab dem Tag der Geburt.
+2
 
-7.50
+a
+b
+c
+d
+
+1)
+2)
+3)
+
+Die Kostenübernahme dauert bis und mit dem Tag, an dem
+die Person die Schweiz definitiv verlassen hat oder unkontrolliert abgereist ist,
+die Person für den Vollzug der Wegweisung polizeilich angehalten wird,
+eine ausländerrechtliche Aufenthaltsbewilligung erteilt wird oder ein Anspruch nach Artikel 42 Absatz 1 oder Artikel 43 Absatz 1 oder 3 AuG oder
+nach dem FZA entsteht oder
+die Person verstirbt.
+
+SR 142.31
+SR 142.20
+SR 0.142.112.681
 
 3
 
-25.50
+860.611.1
 
-8.50
+Art. 4
+Subsidiarität
+1
+Sozialhilfeleistungen für Personen des Asylbereichs werden nur gewährt,
+wenn eine bedürftige Person ihren Lebensunterhalt nicht selbst bestreiten kann
+und Hilfe von dritter Seite nicht oder nicht rechtzeitig erhältlich ist.
+Art. 5
+Gewährung der Hilfe
+1
+Sozialhilfe wird auf Gesuch hin gewährt (Sozialhilfeantrag).
+2
 
-7.00
+Die Gewährung der Sozialhilfe kann mit Auflagen und Weisungen verbunden
+werden, soweit dadurch die Bedürftigkeit vermieden, behoben oder vermindert
+wird.
+Art. 6
+Pflichten
+1
+Personen des Asylbereichs, die individuelle Sozialhilfe beanspruchen, haben
+den Asylsozialhilfestellen die erforderlichen Auskünfte über ihre persönlichen
+und wirtschaftlichen Verhältnisse zu geben und Änderungen der Verhältnisse
+unaufgefordert und unverzüglich mitzuteilen. *
+2
+
+Sie sind verpflichtet,
+
+a*
+b
+c
+
+Weisungen der Asylsozialhilfestellen zu befolgen,
+selbst dafür zu sorgen, dass ihre Bedürftigkeit vermieden, behoben oder
+vermindert wird, und
+eine zumutbare Arbeit anzunehmen. Zumutbar ist eine Arbeit, die dem Alter, dem Gesundheitszustand, den persönlichen Verhältnissen und den
+Fähigkeiten der bedürftigen Person angemessen ist.
+
+Art. 7
+Rückerstattung
+1
+Personen, die unrechtmässig Sozialhilfeleistungen bezogen haben, sind zu
+deren Rückerstattung verpflichtet. Die Zahlung kann durch Kürzung oder Einstellung der Sozialhilfe verrechnet werden.
+Art. 8 *
+Datenbekanntgabe
+1
+Die Asylsozialhilfestellen sind verpflichtet, dem MIP die für die Erfüllung seiner
+Aufgaben notwendigen Daten und Informationen zur Verfügung zu stellen. Insbesondere melden sie unaufgefordert Personen, die mutmasslich unrechtmässig Sozialhilfeleistungen bezogen haben.
+
+860.611.1
 
 4
 
-32.00
+2 Bemessung der Kosten
+2.1 … *
+Art. 9 *
+Globalpauschale für die Asylsozialhilfe
+1
+Das MIP vergütet den von ihm beauftragten Asylsozialhilfestellen für jede Sozialhilfe beziehende Person pro Tag eine Globalpauschale. Die Höhe der Globalpauschale für Personen, die in Kollektivunterkünften wohnen (erste Phase),
+kann von der Höhe der Globalpauschale für Personen abweichen, die in Privatwohnungen wohnen (zweite Phase).
+2
 
-8.00
+Die Höhe der Globalpauschale richtet sich nach der Globalpauschale, die der
+Bund dem Kanton Bern nach Artikel 20 bis 23 der Asylverordnung 2 vom 11.
+August 1999 über Finanzierungsfragen (Asylverordnung 2, AsylV 2 1)) ausrichtet.
+3
 
-6.50
+Für die Berechnung der Globalpauschale wird die vom Bund an den Kanton
+ausgerichtete Monatsglobalpauschale auf eine Tagesglobalpauschale umgerechnet. Die Globalpauschale setzt sich zusammen aus der Summe der Anteile
+der Globalpauschale des Bundes für Mietkosten, Sozialhilfe und Betreuung.
+4
+
+Übernimmt das MIP die Mietkosten, reduziert sich die Globalpauschale nach
+Absatz 3 um den Anteil für die Mietkosten.
+5
+
+Bei der Festlegung der an die Asylsozialhilfestellen ausgerichteten Globalpauschale kann das MIP von der Höhe der vom Bund gegenüber dem Kanton ausgewiesenen Anteilen wie folgt abweichen:
+a
+
+Die Globalpauschale für Personen in der ersten Phase kann bis zu 20
+Prozent erhöht werden.
+b
+Die Globalpauschale für Personen in der zweiten Phase kann bis zu 20
+Prozent gesenkt werden. Sie kann nach Aufenthaltsgemeinde abgestuft
+werden.
+6
+Mit der Globalpauschale sind sämtliche vergütbaren Aufwendungen der Asylsozialhilfestellen bei kostengünstigen Lösungen abgegolten, sofern keine
+andere Abgeltung vorgesehen ist.
+Art. 9a *
+Globalpauschale für die Nothilfe
+1
+Das MIP vergütet den Asylsozialhilfestellen für jede Nothilfe beziehende Person pro Tag eine Globalpauschale.
+
+1)
+
+SR 142.312
 
 5
 
-38.50
+860.611.1
 
-7.70
+2
 
-6.20
+Die Globalpauschale für die Nothilfe setzt sich grundsätzlich wie die Globalpauschale nach Artikel 9 Absatz 3 und 4 zusammen, wobei für den Anteil der
+Sozialhilfekosten immer der Minimalansatz nach Anhang 1 gilt.
+Art. 9b *
+Anpassung der Globalpauschale
+1
+Das MIP gibt den Asylsozialhilfestellen die Höhe der Globalpauschalen unmittelbar nach der Publikation der jährlich anzupassenden Pauschalansätze durch
+das Bundesamt für Migration schriftlich bekannt.
+2
+
+Ändert sich die Höhe der Globalpauschalen des Bundes, gibt das MIP den
+Asylsozialhilfestellen die Höhe der Globalpauschalen nach Artikel 9 und 9a
+nach Publikation des Rechtserlasses des Bundes bekannt.
+Art. 10 *
+Verwendung der Globalpauschale
+1
+Aus dem für die Sozialhilfe ausgewiesenen Anteil der Globalpauschale des
+Bundes bezahlen die Asylsozialhilfestellen den zu unterstützenden Personen
+des Asylbereichs pro Person und Tag die Beträge gemäss Anhang 1 und 2 aus.
+2
+
+Für den nach Absatz 1 auszubezahlenden Betrag bestehen drei Stufen:
+
+a
+b
+c
+
+Stufe «Normal»: Ausgangslage;
+Stufe «Plus»: besondere Leistungen werden belohnt;
+Stufe «Minus»: Rückstufung aus verfahrens- oder verhaltensbedingten
+Gründen.
+3
+Für Personen, die nach Artikel 82 AsylG zur Nothilfe berechtigt sind, gibt es
+nur die Stufe «Minus» nach Absatz 2 Buchstabe c.
+4
+
+Der Bargeldbetrag nach Absatz 1 und 2 deckt den Personen des Asylbereichs
+die Kosten für Nahrung, Kleidung und Hygiene.
+5
+
+Aus der Differenz zwischen dem für die Sozialhilfe ausgewiesenen Anteil der
+Globalpauschale des Bundes und dem nach Absatz 1 auszubezahlenden Betrag finanzieren die Asylsozialhilfestellen situationsbedingte Leistungen für die
+Gesamtheit der ihnen zugewiesenen Personen des Asylbereichs.
+6
+
+Der nach Absatz 1 auszubezahlende Betrag darf nicht unter die Stufe «Minus
+» fallen. Vorbehalten bleibt Artikel 6 EG AuG und AsylG.
+7
+
+Den verbleibenden Teil der Globalpauschale können die Asylsozialhilfestellen
+für die Erfüllung ihrer vertraglichen Aufgaben frei verwenden.
+Art. 11 *
+Freiheitsentzug
+1
+Während eines Freiheitsentzugs wird keine Globalpauschale vergütet.
+
+860.611.1
 
 6
 
-44.40
+Art. 12 *
+Spital- und Klinikaufenthalt
+1
+Während eines Spital- oder Klinikaufenthalts wird eine Globalpauschale vergütet.
+Art. 13 *
+Unterbringung bei Dritten
+1
+Das MIP erlässt Weisungen für Personen des Asylbereichs, die ausserhalb
+der Asylstrukturen bei Dritten wohnen.
 
-7.40
+2.2 … *
+Art. 14 *
 
-5.90
+…
+
+Art. 15 *
+Mietkosten
+1
+Der für die Mietkosten ausgewiesene Anteil der Globalpauschale nach Artikel
+9 Absatz 3 setzt sich zusammen aus einem Anteil für den Mietzins und einem
+Anteil für die übrigen Kosten.
+2
+
+Der Anteil für den Mietzins beinhaltet einen Zuschlag für das Leerstandsrisiko.
+
+3
+
+Der Anteil für die übrigen Kosten beinhaltet
+
+a
+b
+c
+d
+e
+f
+
+die mietrechtlichen Heiz- und Nebenkosten sowie die übrigen Nebenkosten,
+die Aufwendungen für den ordentlichen und ausserordentlichen Gebäudeunterhalt,
+die Wiederinstandstellungskosten bei Beendigung der Mietverhältnisse,
+die Aufwendungen für bauliche Anpassungsarbeiten,
+die Aufwendungen für die erstmalige Einrichtung der Unterkünfte sowie
+deren Unterhalt und Ersatz und
+alle weiteren im Zusammenhang mit der Miete und dem Betrieb der Unterkünfte entstehenden Gebäude- und Einrichtungskosten.
+
+Art. 16 *
+Sonderunterbringung und besondere Massnahmen im Asylbereich
+1
+Ist aus medizinischen Gründen oder aus Gründen des freiwilligen Kindes- und
+Erwachsenenschutzes eine Unterbringung ausserhalb der Asylstrukturen oder
+eine besondere Massnahme innerhalb der Asylstrukturen notwendig, können
+die Asylsozialhilfestellen für die Finanzierung vorgängig eine Kostengutsprache
+beim MIP einholen.
+2
+
+Das MIP erteilt die Kostengutsprache nur, wenn eine Notwendigkeit belegt ist
+und die Sonderunterbringung Kosten von weniger als 250 Franken pro Person
+und Tag verursacht.
 
 7
 
-49.70
+860.611.1
 
-7.10
+3
 
-5.60
+In der Regel erfolgt die Sonderunterbringung in Institutionen, die einer kantonalen Bewilligungs- und Aufsichtspflicht unterstehen.
+Art. 17 *
+
+…
+
+Art. 18 *
+
+…
+
+Art. 19 *
+
+…
+
+2.3 … *
+Art. 20
+Krankenversicherung
+1
+Die obligatorische Krankenpflegeversicherung von Personen des Asylbereichs wird durch das MIP sichergestellt. *
+2
+
+Für Personen, die finanziell selbständig werden oder für deren Sozialhilfe
+eine andere Stelle zuständig wird, gelten die üblichen Fristen für die Kündigung
+der Krankenversicherung gemäss Bundesgesetz vom 18. März 1994 über die
+Krankenversicherung (KVG1)). Das MIP bezahlt die Kosten höchstens bis zum
+Ende des betreffenden Monats. *
+Art. 21
+Abgeltung besonderer medizinischer Versorgung
+1
+Soweit nicht Versicherungseinrichtungen oder andere Kostenträger aufzukommen haben, übernimmt das MIP die tatsächlichen Aufwendungen ausschliesslich für *
+a
+b
+c
+d
+
+1)
+
+medizinisch notwendige Sachleistungen,
+die Sonderschulung Minderjähriger, denen infolge Invalidität der Besuch
+der Volksschule nicht möglich ist,
+die Betreuung hilfloser Minderjähriger (analog Hilflosenentschädigung),
+sowie
+notwendige zahnmedizinische Behandlungen und Honorare für Vertrauenszahnärzte.
+
+SR 832.10
+
+860.611.1
 
 8
 
-54.40
+Art. 22
+Nicht vergütbare Aufwendungen
+1
+Das MIP übernimmt die folgenden Kosten nicht: *
+a*
 
-6.80
+b
+c
+d*
 
-5.30
+Leistungen ausserhalb des Grundleistungskatalogs der jeweiligen Sozialversicherungen, insbesondere Mittel und Gegenstände, die nicht auf der
+Mittel- und Gegenständeliste (MiGeL) im Anhang 2 der Verordnung des
+EDI vom 29. September 1995 über Leistungen in der obligatorischen
+Krankenpflegeversicherung (Krankenpflege Leistungsverordnung, KLV 1))
+aufgeführt sind, wobei das MIP zur Vermeidung von Härtefällen auf Gesuch um Kostengutsprache hin von diesem Grundsatz abweichen und die
+Kosten im Einzelfall ab dem Betrag von 500 Franken übernehmen kann;
+Leistungen eines Leistungserbringers, der von den jeweiligen Sozialversicherungen nicht zugelassen ist,
+Tarifdifferenzen infolge ausserkantonaler Behandlungen nach Artikel 41
+Absatz 3 KVG sowie
+Behandlungen, die ohne Überweisungsbeschluss einer Erstversorgerärztin oder eines -arztes erfolgt sind, wobei das MIP in einer Weisung definiert, in welchen Fällen vom Prinzip der Erstversorgerärztinnen und -ärzte
+abgewichen werden kann.
+
+Art. 23
+Zahnmedizinische Behandlungen
+1
+Das MIP übernimmt die von der obligatorischen Krankenpflegeversicherung
+oder anderen Versicherungseinrichtungen nicht übernommenen Kosten für notwendige zahnmedizinische Behandlungen. *
+2
+
+Die Kosten werden nur so weit vergütet, als sie einer einfachen, wirtschaftlichen und zweckmässigen Behandlung und Ausführung entsprechen.
+3
+
+Übersteigen die Behandlungskosten 500 Franken pro Jahr, ist vorgängig eine
+Kostengutsprache des MIP einzuholen. *
+
+3 Abrechnung und Finanzaufsicht
+Art. 24 *
+Abrechnung
+1
+Die Abrechnung zwischen MIP und Asylsozialhilfestelle erfolgt jährlich.
+
+1)
+
+SR 832.112.31
 
 9
 
-59.40
+860.611.1
 
-6.60
+Art. 25
+Revision
+1
+Das MIP kann unter Beachtung der Verjährungsfristen des Staatsbeitragsgesetzes vom 16. September 1992 (StBG 1)) materiell geprüfte Abrechnungen jederzeit einer Revision unterziehen. *
+Art. 26
+Auskunftspflicht
+1
+Wer Beiträge erhält, muss bei Kontrollen im Rahmen der Finanzaufsicht auf
+Verlangen die zur Prüfung notwendigen Akten und Rechnungsunterlagen vorlegen, die erforderlichen Auskünfte erteilen sowie Zutritt an Ort und Stelle
+gewähren.
+Art. 27
+Rückforderungen
+1
+Bei Rückforderungen aus materiellen Prüfungen und Revisionen werden nach
+Möglichkeit einvernehmliche Lösungen angestrebt.
+2
 
-5.10
+Kommt eine einvernehmliche Lösung nicht zustande, werden die Rückforderungen nach vorgängiger Gewährung des rechtlichen Gehörs mittels Verfügung
+festgestellt und nach Eintritt der Rechtskraft der Verfügung mit laufenden bzw.
+künftigen Guthaben der Asylsozialhilfestelle verrechnet. *
+Art. 28
+Inkrafttreten
+1
+Diese Verordnung tritt am 1. Juli 2010 in Kraft.
 
-10
-
-64.00
-
-6.40
-
-4.90
-
-11
-
-70.40
-
-6.40
-
-4.90
-
-12
-
-76.80
-
-6.40
-
-4.90
-
-13
-
-83.20
-
-6.40
-
-4.90
-
-An Stelle einer Plus-Unterstützung besteht die Möglichkeit, bei Alltagsarbeiten im Zentrum mitzuhelfen und
-dafür ein Taschengeld zu verdienen.
-Anhang 2
-Zu Artikel 10 Absatz 2
-Für Personen, die in Gemeinden leben und von den PA betreut werden, sind die Auszahlungen nach den
-folgenden Ansätzen zu leisten.
+A1 Anhang 1: Zu Artikel 9a Absatz 2 und Artikel 10 Absatz 1 *
+Art. A1-1 *
+1
+Für Personen, die in der ersten Phase leben, sind die Auszahlungen nach
+den folgenden Ansätzen zu leisten:
 Haushaltsgrösse
 (Personen)
 
-Normal je
+Minus je
+Person
+(CHF)
+
+Minus je
 Haushalt
-CHF
+(CHF)
 
 Normal je
 Person
-CHF
+(CHF)
 
-Plus je
+Normal je
 Haushalt
-CHF
+(CHF)
 
-Plus je Person Minimal je
-CHF
-Person
-CHF
+Plus je Per- Plus je
+son (CHF)
+Haushalt
+(CHF)
 
 1
 
-12.50
-
-12.50
-
-13.50
-
-13.50
-
-8.50
-
-2
-
-23.00
-
-11.50
-
-25.00
-
-12.50
-
-8.50
-
-3
-
-31.50
-
-10.50
-
-34.50
-
-11.50
-
-8.50
-
-4
-
-38.00
-
-9.50
-
-42.00
-
-10.50
+8.00
 
 8.00
 
-5
-
-45.00
-
-9.00
-
-50.00
-
-10.00
-
-7.50
-
-6
-
-51.00
-
-8.50
-
-57.00
+9.50
 
 9.50
 
+10.50
+
+10.50
+
+2
+
+7.50
+
+15.00
+
+9.00
+
+18.00
+
+10.00
+
+20.00
+
+3
+
 7.00
 
+21.00
+
+8.50
+
+25.50
+
+9.50
+
+28.50
+
+4
+
+6.50
+
+26.00
+
+8.00
+
+32.00
+
+9.00
+
+36.00
+
+1)
+
+BSG 641.1
+
+860.611.1
+
+10
+
+Haushaltsgrösse
+(Personen)
+
+Minus je
+Person
+(CHF)
+
+Minus je
+Haushalt
+(CHF)
+
+Normal je
+Person
+(CHF)
+
+Normal je
+Haushalt
+(CHF)
+
+Plus je Per- Plus je
+son (CHF)
+Haushalt
+(CHF)
+
+5
+
+6.00
+
+30.00
+
+7.50
+
+37.50
+
+8.50
+
+42.50
+
+6
+
+6.00
+
+36.00
+
+7.50
+
+45.00
+
+8.50
+
+51.00
+
 7
+
+5.50
+
+38.50
+
+7.00
+
+49.00
+
+8.00
+
+56.00
+
+8
+
+5.50
+
+44.00
+
+7.00
 
 56.00
 
 8.00
 
-63.00
-
-9.00
-
-6.50
-
-8
-
-60.00
-
-7.50
-
-68.00
-
-8.50
-
-6.50
+64.00
 
 9
 
-67.50
+5.00
+
+45.00
+
+6.50
+
+58.50
 
 7.50
 
-76.50
-
-8.50
-
-6.50
+67.50
 
 10
 
-75.00
+5.00
+
+50.00
+
+6.50
+
+65.00
 
 7.50
+
+75.00
+
+A2 Anhang 2: Zu Artikel 10 Absatz 1 *
+Art. A2-1 *
+1
+Für Personen, die in der zweiten Phase leben und von den Asylsozialstellen
+betreut werden, sind die Auszahlungen nach den folgenden Ansätzen zu leisten:
+Haushaltsgrösse
+(Personen)
+
+Minus je
+Person
+
+Minus je
+Haushalt
+
+Normal je
+Person
+
+Normal je
+Haushalt
+
+Plus je Per- Plus je
+son
+Haushalt
+
+1
+
+8.50
+
+8.50
+
+12.50
+
+12.50
+
+13.50
+
+13.50
+
+2
+
+8.50
+
+17.00
+
+11.50
+
+23.00
+
+12.50
+
+25.00
+
+3
+
+8.50
+
+25.50
+
+10.50
+
+31.50
+
+11.50
+
+34.50
+
+4
+
+8.00
+
+32.00
+
+9.50
+
+38.00
+
+10.50
+
+42.00
+
+5
+
+7.50
+
+37.50
+
+9.00
+
+45.00
+
+10.00
+
+50.00
+
+6
+
+7.00
+
+42.00
+
+8.50
+
+51.00
+
+9.50
+
+57.00
+
+7
+
+6.50
+
+45.50
+
+8.00
+
+56.00
+
+9.00
+
+63.00
+
+8
+
+6.50
+
+52.00
+
+7.50
+
+60.00
+
+8.50
+
+68.00
+
+9
+
+6.50
+
+58.50
+
+7.50
+
+67.50
+
+8.50
+
+76.50
+
+10
+
+6.50
+
+65.00
+
+7.50
+
+75.00
+
+8.50
 
 85.00
 
-8.50
-
-6.50
-
 11
+Bern, 29. April 2010
 
-82.50
+860.611.1
+Der Polizei- und Militärdirektor:
+Hans-Jürg Käser Regierungspräsident
 
-7.50
-
-93.50
-
-8.50
-
-6.50
+860.611.1
 
 12
 
-90.00
+Änderungstabelle - nach Beschluss
+Beschluss
+29.04.2010
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
 
-7.50
+Inkrafttreten
+01.07.2010
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
 
-102.00
+Element
+Erlass
+Art. 3
+Art. 3a
+Art. 6 Abs. 1
+Art. 6 Abs. 2, a
+Art. 8
+Titel 2.1
+Art. 9
+Art. 9a
+Art. 9b
+Art. 10
+Art. 11
+Art. 12
+Art. 13
+Titel 2.2
+Art. 14
+Art. 15
+Art. 16
+Art. 17
+Art. 18
+Art. 19
+Titel 2.3
+Art. 20 Abs. 1
+Art. 20 Abs. 2
+Art. 21 Abs. 1
+Art. 22 Abs. 1
+Art. 22 Abs. 1, a
+Art. 22 Abs. 1, d
+Art. 23 Abs. 1
+Art. 23 Abs. 3
+Art. 24
+Art. 25 Abs. 1
+Art. 27 Abs. 2
+Titel A1
+Art. A1-1
+Titel A2
+Art. A2-1
 
-8.50
+Änderung
+Erstfassung
+geändert
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
-6.50
+BAG-Fundstelle
+10-40
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
 
 13
 
-97.50
+860.611.1
 
-7.50
+Änderungstabelle - nach Artikel
+Element
+Erlass
+Art. 3
+Art. 3a
+Art. 6 Abs. 1
+Art. 6 Abs. 2, a
+Art. 8
+Titel 2.1
+Art. 9
+Art. 9a
+Art. 9b
+Art. 10
+Art. 11
+Art. 12
+Art. 13
+Titel 2.2
+Art. 14
+Art. 15
+Art. 16
+Art. 17
+Art. 18
+Art. 19
+Titel 2.3
+Art. 20 Abs. 1
+Art. 20 Abs. 2
+Art. 21 Abs. 1
+Art. 22 Abs. 1
+Art. 22 Abs. 1, a
+Art. 22 Abs. 1, d
+Art. 23 Abs. 1
+Art. 23 Abs. 3
+Art. 24
+Art. 25 Abs. 1
+Art. 27 Abs. 2
+Titel A1
+Art. A1-1
+Titel A2
+Art. A2-1
 
-110.50
+Beschluss
+29.04.2010
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
+05.12.2014
 
-8.50
+Inkrafttreten
+01.07.2010
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
 
-6.50
+Änderung
+Erstfassung
+geändert
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
-Anhang 3
-29.4.2010 V
-BAG 10–40, in Kraft am 1. 7. 2010
+BAG-Fundstelle
+10-40
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
+15-6
