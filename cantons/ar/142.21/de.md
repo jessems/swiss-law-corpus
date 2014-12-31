@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "142.21"
 title: "Personalgesetz"
 lang: "de"
-version: "2014-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/142.21/versions/830/show_as_json"
+version: "2015-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/142.21/versions/875/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2481"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Personalgesetz
 
 (PG)
 
-vom 24.10.2005 (Stand 01.01.2014)
+vom 24.10.2005 (Stand 01.01.2015)
 
 Der Kantonsrat von Appenzell Ausserrhoden,
 
@@ -442,7 +442,10 @@ beschliesst:
 
 <sup>1</sup> Angestellte erhalten nach Vollendung des 10., 20., 30. und 40. Dienstjahres als Anerkennung ein Dienstaltersgeschenk.
 
-<sup>2</sup> Es beträgt entweder 10 Arbeitstage bezahlter Ferien und 1/24 des Jahreslohnes oder 20 Arbeitstage bezahlter Ferien.
+<sup>2</sup> Es beträgt \*
+
+- a) \* für Lehrende entweder 1/12 des Jahreslohns oder 20 Arbeitstage bezahlter Ferien während der Unterrichtszeit;
+- b) \* für alle anderen Mitarbeitenden entweder 10 Arbeitstage bezahlter Ferien und 1/24 des Jahreslohns oder 20 Arbeitstage bezahlter Ferien.
 
 <sup>3</sup> Die individuelle Höhe des Dienstaltersgeschenkes bemisst sich nach dem durchschnittlichen Beschäftigungsgrad der letzten 10 Jahre.
 
@@ -766,6 +769,9 @@ Lf. Nr. / Abl. 936
 | 10.06.2013 | 01.01.2014 | Art. 38 Abs. 4 | aufgehoben | 1246 / 2013, S. 697 |
 | 10.06.2013 | 01.01.2014 | Art. 38 Abs. 5 | aufgehoben | 1246 / 2013, S. 697 |
 | 10.06.2013 | 01.01.2014 | Art. 38 Abs. 6 | aufgehoben | 1246 / 2013, S. 697 |
+| 24.03.2014 | 01.01.2015 | Art. 47 Abs. 2 | geändert | 1271 / 2014, S. 351 |
+| 24.03.2014 | 01.01.2015 | Art. 47 Abs. 2, a) | eingefügt | 1271 / 2014, S. 351 |
+| 24.03.2014 | 01.01.2015 | Art. 47 Abs. 2, b) | eingefügt | 1271 / 2014, S. 351 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -779,6 +785,9 @@ Lf. Nr. / Abl. 936
 | Art. 38 Abs. 4 | 10.06.2013 | 01.01.2014 | aufgehoben | 1246 / 2013, S. 697 |
 | Art. 38 Abs. 5 | 10.06.2013 | 01.01.2014 | aufgehoben | 1246 / 2013, S. 697 |
 | Art. 38 Abs. 6 | 10.06.2013 | 01.01.2014 | aufgehoben | 1246 / 2013, S. 697 |
+| Art. 47 Abs. 2 | 24.03.2014 | 01.01.2015 | geändert | 1271 / 2014, S. 351 |
+| Art. 47 Abs. 2, a) | 24.03.2014 | 01.01.2015 | eingefügt | 1271 / 2014, S. 351 |
+| Art. 47 Abs. 2, b) | 24.03.2014 | 01.01.2015 | eingefügt | 1271 / 2014, S. 351 |
 | Art. 48 Abs. 1, a<sup>bis</sup>) | 20.08.2007 | 01.01.2008 | eingefügt | 999 / 2007, S. 837 |
 
 [^1]: KV (bGS 111.1)
