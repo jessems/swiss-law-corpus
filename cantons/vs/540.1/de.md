@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "540.1"
 title: "Gesetz zum Schutz gegen Feuer und Naturelemente"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/94219/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/94220/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18702"
 format: "pdf"
 ---
@@ -785,8 +785,14 @@ Beiträge der Feuerversicherungsgesellschaften
 
 Die Feuerversicherungsgesellschaften beteiligen sich an den Kosten der
 Feuerpolizei und der Brandverhütungsmassnahmen durch jährliche Beiträge
-an einen kantonalen Fonds, der durch das für das Finanzwesen zuständige
-Departement verwaltet wird. Dieser Fonds muss verzinst werden.
+an
+einen
+kantonalen
+Fonds,
+der
+vom
+Finanzund
+Volkswirtschaftsdepartement verwaltet wird.7
 2
 Der
 Staatsrat
@@ -990,6 +996,13 @@ Bevölkerungsschutz und die Bewältigung von
 Nr. 52/2013
 besonderen und ausserordentlichen Lagen vom
 15. Februar 2013, Art. 45 Abs. 2)
+7
+Änderung vom 12. März 2014 (Dekret über
+Abl. Nr. 15/2014;
+die erste Phase der Prüfung der Aufgaben und
+Abl. Nr. 41/2014
+Strukturen des Staates vom 12. März 2014
+(PAS 1), Ziff. 6)
 
 Powered by TCPDF (www.tcpdf.org)
 
@@ -1002,3 +1015,5 @@ Inkrafftreten
 1.01.2012
 
 01.01.14
+
+01.01.2015

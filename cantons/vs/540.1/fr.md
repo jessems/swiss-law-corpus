@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "540.1"
 title: "Gesetz zum Schutz gegen Feuer und Naturelemente"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/94219/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/94220/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18702"
 format: "pdf"
 ---
@@ -721,8 +721,7 @@ Contributions des compagnies d'assurances contre l'incendie
 
 Les compagnies d'assurances contre l'incendie contribuent aux frais de
 protection contre le feu par le versement d'une taxe annuelle à un fonds
-cantonal géré par le département en charge des finances. Ce fonds porte
-intérêt.
+cantonal géré par le Département des finances et de l'économie.7
 2
 Le Conseil d'Etat détermine cette taxe sur la base des statistiques annuelles
 fournies par les compagnies et après les avoir entendues.
@@ -928,6 +927,11 @@ Modification (Loi sur la protection de la
 population et la gestion des situations
 particulières et extraordinaires du 15 février
 2013, art. 45 al. 2)
+7
+Modification du 12 mars 2014 (Décret
+concernant la première phase de l'examen des
+tâches et des structures de l'Etat du 12 mars
+2014 (ETS 1), chiff. 6)
 
 Powered by TCPDF (www.tcpdf.org)
 
@@ -935,3 +939,8 @@ BO No 9/2013, BO
 No 52/2013
 
 01.01.14
+
+BO No 15/2014; BO
+No41/2014
+
+01.01.2015
