@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "411.114"
 title: "Verordnung des Regierungsrates über die Rechtsstellung der Lehrpersonen an den Volksschulen"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/90315/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/90319/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18191"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung des Regierungsrates über die Rechtsstellung
 der Lehrpersonen an den Volksschulen *
-vom 25. Januar 2005 (Stand 1. Januar 2014)
+vom 25. Januar 2005 (Stand 1. Januar 2015)
 
 1. Allgemeine Bestimmungen
 § 1*
@@ -107,7 +107,8 @@ im Rahmen ihrer Pensen zur Überbrückung allfälliger Lücken zur Verfügung. D
 Wochenlektionenzahl der vom Ausfall betroffenen Klassen und der Schulbetrieb
 können angemessen angepasst werden. *
 3 Stellvertreterinnen und Stellvertreter erhalten bei einer Stellvertretungsdauer bis zu
-acht Unterrichtswochen 85 %, darüber hinaus 100 % der ordentlichen Besoldung. *
+acht Unterrichtswochen 85 %, darüber hinaus 100 % der ordentlichen Besoldung. Es
+gelten die Bestimmungen von § 46. *
 4 Der Lohnanspruch bei Verhinderung der Arbeitsleistung richtet sich nach jenem befristet angestellter Personen gegenüber dem Kanton. *
 5 Übernehmen Lehrpersonen im Teilpensum zusätzlich das Pensum einer verhinderten Lehrperson, werden sie nach den gleichen Grundsätzen entschädigt wie für das
 Grundpensum. Ergeben Grundpensum und stellvertretungsweise übernommene Lektionen mehr als ein volles Pensum, werden die über das volle Pensum hinaus gehenden Lektionen zu Ansätzen für Zusatzlektionen entschädigt. *
@@ -136,8 +137,8 @@ Schule liegt, wobei es zu befristen ist;
 5.
 bei gegenseitiger Absprache mit dem vereinbarten Termin;
 6.
-bei ordentlicher Kündigung mit dem Eintritt des gesetzlich vorge-sehenen
-oder vereinbarten Termins;
+bei ordentlicher Kündigung mit dem Eintritt des gesetzlich vorgesehenen oder
+vereinbarten Termins;
 7.
 bei fristloser Kündigung mit dem Empfang der Mitteilung;
 8. * bei Stellvertretungen mit der Rückkehr der vertretenen Lehrperson;
@@ -219,8 +220,7 @@ RRV Rechtsstellung der Lehrpersonen an Volksschulen (RSV VS)
 § 18
 Kündigung bei verbundenen Anstellungen
 1 Sind mehrere Teilzeitanstellungen vertraglich miteinander verbunden und ist vereinbart, dass die Auflösung eines Arbeitsverhältnisses als sachlicher Grund für die
-Kündigung des anderen Arbeitsverhältnisses gilt, hat die erstkündigende Partei eine
-Kündigungsfrist von vier Monaten zu beachten.
+Kündigung des anderen Arbeitsverhältnisses gilt (Jobsharing), hat die erstkündigende Partei eine Kündigungsfrist von vier Monaten zu beachten. Als verbundene Anstellungen gelten Anstellungen, bei welchen die beteiligten Lehrpersonen je ein Minimalpensum von 12 Lektionen erteilen. *
 § 19
 Folgen einer ungerechtfertigten oder diskriminierenden Kündigung
 1 Bei missbräuchlichen oder ohne sachlichen Grund ausgesprochenen Kündigungen
@@ -247,9 +247,6 @@ mehr als elf Kalendertagen während vier Wochen vorher und nachher;
 während einer ganzen oder teilweisen Verhinderung an der Arbeitsleistung
 durch Unfall oder Krankheit ohne eigenes, mindestens grobfahrlässiges Verschulden, und zwar während längstens zwei Jahren beziehungsweise bis der
 Lohnfortzahlungsanspruch bei Krankheit und Unfall erlischt;
-3.
-während der Schwangerschaft und in den 16 Wochen nach der Niederkunft;
-
 1)
 2)
 
@@ -262,8 +259,10 @@ RRV Rechtsstellung der Lehrpersonen an Volksschulen (RSV VS)
 
 411.114
 
+3.
 4.
 
+während der Schwangerschaft und in den 16 Wochen nach der Niederkunft;
 während der Teilnahme an einer von einer Bundes-, Kantons- oder Gemeindebehörde angeordneten Dienstleistung für eine Hilfsaktion.
 2 Die während einer Sperrfrist ausgesprochene Kündigung ist nichtig und entfaltet
 keine Rechtswirkung.
@@ -585,20 +584,17 @@ personalrechtlicher Bestimmungen stellen.
 § 42
 Einreihung
 1 Die Einreihung der Lehrpersonen richtet sich nach der Verordnung des Grossen
-Rates über die Besoldung der Lehrkräfte 1) und dem Anhang. Für Personen mit nicht
-aufgeführten Abschlüssen regelt das Departement die Besoldung durch Richtlinie. *
+Rates über die Besoldung der Lehrpersonen 1) und dem Anhang. Der Anhang unterscheidet nach Stufenlehrpersonen und Fachlehrpersonen. Als Stufenlehrpersonen
+gelten Personen mit einem ordentlichen, EDK-anerkannten Abschluss für die Vorschulstufe, Primarstufe oder Sekundarstufe I (Master) oder II. Als Stufenlehrpersonen gelten auch Lehrpersonen mit einem Lehrdiplom Textilarbeit/Werken oder
+Hauswirtschaft. Für Personen mit nicht aufgeführten Abschlüssen regelt das Departement die Besoldung durch Richtlinie. *
 2 Lehrpersonen mit Abschlüssen, welche zum Unterricht auf einer höheren Stufe berechtigen, werden nach der für den Einsatzbereich erforderlichen Ausbildung eingereiht. *
 3 Personen, welche auf der Sekundarstufe ohne anerkanntes Lehrdiplom unterrichten
 und für das unterrichtete Fach über einen anerkannten Ausbildungsabschluss auf
 Tertiärstufe verfügen, werden für dieses Fach in das Lohnband 4 eingereiht. *
 4 Lehrpersonen, welche auf der Sekundarstufe mit einem tieferen, stufenfremden anerkannten Lehrdiplom unterrichten und für das unterrichtete Fach über einen anerkannten Master verfügen, werden für dieses Fach in das Lohnband 5 eingereiht. *
 5 Für alle übrigen Personen ohne anerkanntes Lehrdiplom beträgt die Entschädigung
-jeweils 85 % von Lohnband 1 bei Unterricht auf Kindergartenstufe, von Lohnband 2
-bei Unterricht auf Primarschulstufe und von Lohnband 3 bei Unterricht auf Sekundarschulstufe. *
-§ 43 *
-Einstufung
-1 Die Einstufung innerhalb eines Lohnbandes bemisst sich nach der bisherigen Berufserfahrung. Bruchteile der Anrechnung werden auf die nächste ganze Lohnposition abgerundet. Nur bei Beginn einer festen Anstellung per 1. August erfolgt bereits
-auf das neue Kalenderjahr der Anstieg um eine Lohnposition.
+jeweils 85 % von Lohnband 2 bei Unterricht auf Kindergartenstufe, Basisstufe und
+Primarstufe und von Lohnband 3 bei Unterricht auf Sekundarstufe I. *
 
 1)
 
@@ -610,27 +606,48 @@ RRV Rechtsstellung der Lehrpersonen an Volksschulen (RSV VS)
 
 411.114
 
-Personen, welche auf der Kindergartenstufe, der Primarstufe oder auf der Sekundarstufe I oder II im Klassenverband unterrichten oder als Schulleiterin oder Schulleiter gewirkt haben, als Schulische Heilpädagogin oder Schulischer Heilpädagoge
-oder sonderpädagogische Fachperson tätig waren, wird pro Kalenderjahr die volle
-Anrechnung gewährt.
-3 Bei Personen mit Tätigkeiten in anderen Berufen, bei Stütz- und Förderlehrpersonen und bei Personen, welche ihre eigenen Kinder betreuen, geschieht pro Kalenderjahr die Anrechnung zur Hälfte.
-4 Personen nach Absatz 2 ohne feste Anstellung erhalten die volle Anrechnung pro
-400 erteilte Lektionen, Personen nach Absatz 3 die hälftige Anrechnung pro 600
-Arbeitsstunden.
-5 Verschiedene Berufserfahrungen nach den Absätzen 2, 3 und 4 können nicht kumu liert werden. Es gilt jeweils die höhere Anrechnung.
-2
-
+§ 43 *
+Einstufung
+1 Die Einstufung innerhalb eines Lohnbandes bemisst sich nach der bisherigen Berufserfahrung. Bruchteile der Anrechnung werden auf die nächste ganze Lohnposition abgerundet. Nur bei Beginn einer unbefristeten Anstellung per 1. August erfolgt
+bereits auf das neue Kalenderjahr der Anstieg um eine Lohnposition. *
+2 Personen, welche auf der Kindergartenstufe, der Primarstufe oder auf der Sekundarstufe I oder II im Klassenverband unterrichten oder als Schulleiterin oder Schulleiter gewirkt haben, als Schulische Heilpädagogin oder Schulischer Heilpädagoge
+oder sonderpädagogische Fachperson angestellt waren, wird bei unbefristeten Anstellungsverhältnissen pro Kalenderjahr die volle Anrechnung gewährt. Befristete
+Anstellungsverhältnisse von mindestens zwei Jahren im thurgauischen Schuldienst
+oder bei demselben ausserkantonalen Arbeitgeber werden analog eines unbefristeten
+Anstellungsverhältnisses behandelt. *
+3 Bei unbefristet angestellten Personen mit Tätigkeiten in anderen Berufen, bei
+Stütz- und Förderlehrpersonen sowie bei Personen, welche ihre eigenen Kinder
+betreuen, geschieht pro Kalenderjahr die Anrechnung zur Hälfte. Befristete Anstellungsverhältnisse von mindestens zwei Jahren im thurgauischen Schuldienst oder bei
+demselben ausserkantonalen Arbeitgeber werden analog eines unbefristeten Anstellungsverhältnisses behandelt. *
+4 Personen nach Absatz 2 mit befristeten Anstellungen erhalten die volle Anrechnung
+pro 400 erteilte Lektionen, bei Personen nach Absatz 3 die hälftige Anrechnung pro
+600 Arbeitsstunden. *
+5 Verschiedene Berufserfahrungen nach den Absätzen 2, 3 und 4 können nicht kumuliert werden, es gilt jeweils die höhere Anrechnung. Tätigkeiten während einer Erstausbildung werden nicht angerechnet. *
+§ 43a * Verfahren
+1 Einreihung und Einstufung erfolgen auf Anstellungsbeginn auf Grundlage der von
+der Schulgemeinde eingereichten Unterlagen.
+2 Bei Erwerb eines Abschlusses erfolgt eine mögliche Anpassung der Einreihung und
+Einstufung im Folgemonat der Ausstellung des Diploms.
+3 Nachträglich eingereichte Unterlagen berechtigen zu einer neuen Einreihung und
+Einstufung ab dem Folgemonat der Einreichung.
 § 44
 Bedeutung der Grundbesoldung
 1 Die Grundbesoldung deckt die Unterrichtstätigkeit im Rahmen des Pflichtpensums
 und die Aufgaben gemäss Berufsauftrag ab.
 2 Anspruch auf eine zusätzliche Entschädigung besteht nur, wo ein Auftrag erteilt
 wurde, welcher eine erhebliche Mehrbelastung mit sich bringt.
+
+15
+
+411.114
+
+RRV Rechtsstellung der Lehrpersonen an Volksschulen (RSV VS)
+
 § 45 *
-Entschädigung für Zusatzlektionen
-1 Können Zusatzlektionen in den zwei folgenden Semestern nicht kompensiert wer den, werden diese mit 85 % des individuellen Besoldungsansatzes für eine Lektion
-des Pflichtpensums entschädigt. Zusatzlektionen der Kindergartenlehrpersonen, die
-infolge Einführung der Blockzeiten anfallen, werden zu 100 % entschädigt.
+Entschädigung für vorübergehende Pensenabweichung *
+1 Lektionen infolge einer vorübergehenden Pensenabweichung sind innerhalb der
+zwei folgenden Semester zu kompensieren. Ist dies nicht möglich, sind Lektionen
+bis zum Pflichtpensum zu 100 %, darüber hinaus gehende Lektionen (Zusatzlektionen) zu 85 % zu entschädigen. *
 § 46
 Beginn und Ende des Besoldungsanspruchs
 1 Bei Antritt der Stelle zu Beginn des Herbstsemesters entsteht der Besoldungsanspruch ab 1. August, bei Antritt zu Beginn des Frühlingssemesters ab 1. Februar.
@@ -639,14 +656,7 @@ auf Ende des Herbstsemesters verlässt, am 31. Juli, wenn sie die Stelle auf End
 Frühlingssemesters verlässt. *
 3 Bei Beginn oder Ende des Arbeitsverhältnisses während des Semesters bemisst sich
 der Besoldungsanspruch nach den bis zum Beginn oder Ende tatsächlich erteilten
-beziehungsweise noch zu erteilenden Unterrichtswochen. Die Regelung gilt für unbezahlte Urlaube analog. *
-
-15
-
-411.114
-
-RRV Rechtsstellung der Lehrpersonen an Volksschulen (RSV VS)
-
+beziehungsweise noch zu erteilenden Unterrichtswochen. Die Regelung gilt für unbezahlte Urlaube sowie für Pensenwechsel während des Semesters analog. Eine Unterrichtswoche entspricht einem Vierzigstel eines Jahreslohnes. *
 § 46a * Grundlagen flexibles Besoldungssystem
 1 Die Lohnbänder werden in vier Abschnitte geteilt:
 1.
@@ -670,19 +680,6 @@ wurden nicht oder ungenügend erfüllt.
 § 46b * Anstieg auf nächste Lohnposition
 1 Nach der letzten Lohnposition des ersten, zweiten und dritten Abschnitts wird die
 nächste Lohnposition mit einer Beurteilung „gut“ erreicht. Fällt die Beurteilung „ungenügend“ aus, wird der Anstieg auf die nächste Lohnposition ausgesetzt. *
-2 Frühestens ein Jahr nach Aussetzung des Anstiegs auf die nächste Lohnposition
-wird auf Begehren der Lehrperson erneut eine Mitarbeiterbeurteilung durchgeführt.
-Bei der Beurteilung „gut“ wird im folgenden Jahr die übernächste Lohnposition er reicht. Ohne neue Mitarbeiterbeurteilung und bei der Beurteilung „ungenügend“
-bleibt der Anstieg auf die übernächste Lohnposition ausgesetzt. *
-3 In den Jahren, welche nicht die letzte Lohnposition eines Abschnitts betreffen, erfolgt der Anstieg in die nächste Lohnposition in der Regel automatisch.
-4 Nach erfolglos durchgeführten Massnahmen zur Verbesserung der Leistung und
-des Verhaltens kann auch innerhalb eines Abschnittes der Anstieg in die nächste
-Lohnposition ausgesetzt werden.
-§ 46c *
-Anhörungsverfahren
-1 Bei einer ungenügenden Beurteilung kann die Lehrperson innert zehn Tagen beim
-Departement das Gespräch mit einem Ausschuss verlangen, der sich aus je zwei Vertretern des Verbandes Bildung Thurgau und des Verbandes Thurgauer Schulgemeinden (VTGS) zusammensetzt. Der Ausschuss wird vom Departement für jedes Verfahren neu ernannt. *
-
 1)
 
 16
@@ -693,12 +690,24 @@ RRV Rechtsstellung der Lehrpersonen an Volksschulen (RSV VS)
 
 411.114
 
-Der Ausschuss prüft das eingereichte Begehren. Er kann die Lehrperson, die für die
+Frühestens ein Jahr nach Aussetzung des Anstiegs auf die nächste Lohnposition
+wird auf Begehren der Lehrperson erneut eine Mitarbeiterbeurteilung durchgeführt.
+Bei der Beurteilung „gut“ wird im folgenden Jahr die übernächste Lohnposition er reicht. Ohne neue Mitarbeiterbeurteilung und bei der Beurteilung „ungenügend“
+bleibt der Anstieg auf die übernächste Lohnposition ausgesetzt. *
+3 In den Jahren, welche nicht die letzte Lohnposition eines Abschnitts betreffen, erfolgt der Anstieg in die nächste Lohnposition in der Regel automatisch.
+4 Nach erfolglos durchgeführten Massnahmen zur Verbesserung der Leistung und
+des Verhaltens kann auch innerhalb eines Abschnittes der Anstieg in die nächste
+Lohnposition ausgesetzt werden.
+2
+
+§ 46c *
+Anhörungsverfahren
+1 Bei einer ungenügenden Beurteilung kann die Lehrperson innert zehn Tagen beim
+Departement das Gespräch mit einem Ausschuss verlangen, der sich aus je zwei Vertretern des Verbandes Bildung Thurgau und des Verbandes Thurgauer Schulgemeinden (VTGS) zusammensetzt. Der Ausschuss wird vom Departement für jedes Verfahren neu ernannt. *
+2 Der Ausschuss prüft das eingereichte Begehren. Er kann die Lehrperson, die für die
 Personalführung zuständige Person oder ausnahmsweise aussenstehende Fachpersonen anhören.
 3 Er erlässt eine schriftliche Empfehlung zu Handen der Schulbehörde, die auch der
 Lehrperson mitgeteilt wird. Die Schulbehörde entscheidet abschliessend. *
-2
-
 § 47
 Spesen
 1 Die Lehrpersonen haben Anspruch auf Ersatz der notwendigen Auslagen, die ihnen
@@ -711,6 +720,13 @@ ihnen obligatorisch erklärte externe Weiterbildung.
 2 Auf vorgängiges Gesuch kann sich die Schulgemeinde an den Kosten der im Interesse der Schule liegenden freiwilligen externen Weiterbildung beteiligen.
 3 Die Beteiligung kann Kurskosten, Prüfungsgebühren, Spesen sowie Lohnkosten
 für ausfallende Arbeitszeit einschliesslich Funktionszulagen umfassen.
+
+17
+
+411.114
+
+RRV Rechtsstellung der Lehrpersonen an Volksschulen (RSV VS)
+
 § 49
 Folgen einer Beteiligung
 1 Die Lehrperson ist verpflichtet, nach Abschluss des Schuljahres, während welchem
@@ -725,17 +741,9 @@ Rückzahlung der Beiträge
 1 Bei Nichtantritt oder Abbruch der Weiterbildung sind die aufgelaufenen Beiträge
 zurückzuzahlen.
 2 Bei Auflösung des Dienstverhältnisses vor Ablauf der Weiterbildung sind die Beiträge vollständig zurückzuzahlen, danach bei Bestehen einer Pflichtzeit anteilsmässig für die nicht geleistete Zeit. *
-
-17
-
-411.114
-
-RRV Rechtsstellung der Lehrpersonen an Volksschulen (RSV VS)
-
-Das Departement befindet über die Verteilung zwischen Kanton und Gemeinde und
+3 Das Departement befindet über die Verteilung zwischen Kanton und Gemeinde und
 kann aus wichtigen Gründen, namentlich wenn das Arbeitsverhältnis aufgrund
 betrieblicher Gründe aufgelöst wurde, den Rückzahlungsbetrag kürzen oder erlassen.
-3
 
 6. Pflichten der Lehrpersonen *
 § 51
@@ -756,21 +764,6 @@ die Erledigung der damit zusammenhängenden Administration und Planung;
 6. * Beiträge an die eigene Schule;
 7.
 eine angemessene Präsenzzeit vor und nach dem Unterricht;
-8. * für Klassenlehrpersonen die Planung und Organisation des Klassenlebens, die
-Leitung von Klassenverlegungen und die Koordination von Beurteilungen.
-3 Im Rahmen individueller Leistungsvorgaben durch die vorgesetzte Stelle kann von
-den Pflichten abgewichen werden. Die Abweichungen sind im Einzelnen schriftlich
-festzuhalten.
-§ 52
-Pflichtlektionenzahl
-1 Es gelten folgende Pflichtpensen: *
-1. * für Lehrpersonen an der Sekundarstufe I, der Sonderklasse der Sekundarstufe
-I: 29 Lektionen zu 45 Minuten;
-2. * für Lehrpersonen an der Primarstufe und der Sonderklasse Primarstufe: 30
-Lektionen zu 45 Minuten;
-3. * für Kindergartenlehrpersonen: 27 Lektionen zu 45 Minuten;
-4. * für Schulische Heilpädagogen und Heilpädagoginnen: 30 Lektionen zu 45 Minuten.
-2 Lehrpersonen mit Klassenlehrerfunktion wird eine Lektion an das Pensum angerechnet. *
 
 18
 
@@ -778,6 +771,23 @@ RRV Rechtsstellung der Lehrpersonen an Volksschulen (RSV VS)
 
 411.114
 
+8. *
+
+für Klassenlehrpersonen die Planung und Organisation des Klassenlebens, die
+Leitung von Klassenverlegungen und die Koordination von Beurteilungen.
+3 Im Rahmen individueller Leistungsvorgaben durch die vorgesetzte Stelle kann von
+den Pflichten abgewichen werden. Die Abweichungen sind im Einzelnen schriftlich
+festzuhalten.
+§ 52
+Pflichtlektionenzahl
+1 Es gelten folgende Pflichtpensen: *
+1. * für Lehrpersonen der Sekundarstufe I, der Sonderklasse der Sekundarstufe I:
+29 Lektionen zu 45 Minuten;
+2. * für Lehrpersonen des Kindergartens, der Basisstufe, der Primarstufe und der
+Sonderklasse Primarstufe: 30 Lektionen zu 45 Minuten;
+3. * …
+4. * für Schulische Heilpädagogen und Heilpädagoginnen: 30 Lektionen zu 45 Minuten.
+2 Lehrpersonen mit Klassenlehrerfunktion wird eine Lektion an das Pensum angerechnet. *
 § 53
 Festlegung Unterrichtszeiten und Pensen
 1 Die Festlegung der Unterrichtszeiten und des Beschäftigungsgrades bei Lehrpersonen mit variablem Beschäftigungsgrad erfolgen durch einfache arbeitsrechtliche
@@ -785,14 +795,19 @@ Weisung. Weisungen zur Änderung des Beschäftigungsgrades sind nur wirksam, sof
 2. Abweichungen von den im Stundenplan festgelegten Unterrichtszeiten bedürfen
 der Bewilligung. Diese kann mit Bedingungen oder Auflagen verbunden werden.
 § 54
-Zusatzlektionen
+Vorübergehende Pensenabweichung *
 1 Können die anfallenden Unterrichtslektionen nicht im Rahmen der Anstellungspensen unter die Lehrpersonen an einer Schule verteilt werden, sind zusätzliche Lehr personen anzustellen. *
 2 In Ausnahmefällen können Lehrpersonen mit einem Pensum von über 50 % verpflichtet werden, bis zu vier Lektionen pro Woche zusätzlich zu erteilen, solche mit
 einem Pensum unter 50 % bis zu zwei Lektionen. Für Lehrpersonen mit Altersentlastung gilt diese Regelung nicht. *
-3 Die Erteilung von mehr als vier Zusatzlektionen pro Woche bedarf der Genehmigung durch das Amt.
-4 Die Schulgemeinden können statt der generellen Auszahlung von Zusatzlektionen
-die Einführung von Pensenbuchhaltungen mit der Pflicht zur Kompensation von
-Plus- und Minuslektionen vorsehen.
+3 Die Erteilung von mehr als vier Lektionen über dem Pflichtpensum (Zusatzlektionen) bedarf der Genehmigung durch das Amt. *
+4 Die Schulgemeinden können statt der generellen Auszahlung von zusätzlich erteilten Lektionen die Einführung von Pensenbuchhaltungen mit der Pflicht zur Kompensation von Plus- und Minuslektionen vorsehen. *
+
+19
+
+411.114
+
+RRV Rechtsstellung der Lehrpersonen an Volksschulen (RSV VS)
+
 § 55
 Freistellung
 1 In begründeten Fällen können Lehrpersonen ohne Einfluss auf die Lohnfortzahlung
@@ -805,16 +820,7 @@ des Arbeitsverhältnisses nachträglich so festzusetzen, dass nicht zwei Arbeits
 Weiterbildung
 1 Die Lehrperson ist verpflichtet, sich entsprechend den Bedürfnissen des Unterrichts
 und den Anforderungen des Berufsauftrages weiterzubilden. *
-
-19
-
-411.114
-
-RRV Rechtsstellung der Lehrpersonen an Volksschulen (RSV VS)
-
-Die Weiterbildung findet in der unterrichtsfreien Zeit statt. Das Amt kann Ausnahmen bewilligen.
-2
-
+2 Die Weiterbildung findet in der unterrichtsfreien Zeit statt. Das Amt kann Ausnahmen bewilligen.
 § 57
 Nebenbeschäftigung, öffentliche Ämter
 1 Die Ausübung von Nebenbeschäftigungen oder die Übernahme öffentlicher Ämter
@@ -830,6 +836,13 @@ vorgesetzten Stelle erforderlich, wenn die Ausübung einen Teil der Arbeitszeit 
 oder die Arbeitsleistung im Schuldienst beeinträchtigt werden kann.
 3 Bei vollzeitlich Beschäftigten wird von einem wesentlichen Nebenerwerb ausgegangen, wenn mehr als ein Zehntel der bei der Schulgemeinde bezogenen Jahresbesoldung angestrebt oder erzielt wird.
 4 Wird Arbeitszeit beansprucht, ist in der Regel eine Kürzung des Beschäftigungsgrades vorzunehmen, ersatzweise kann Urlaub gewährt werden.
+
+20
+
+RRV Rechtsstellung der Lehrpersonen an Volksschulen (RSV VS)
+
+411.114
+
 § 58
 Treuepflicht
 1 Die Lehrperson ist zu treuer, sorgfältiger und wirtschaftlicher Arbeitsleistung verpflichtet. Dabei wahrt sie die Interessen der Schulgemeinde und unterlässt alles, was
@@ -842,13 +855,6 @@ sind. *
 2 Die Pflicht zur Verschwiegenheit bleibt auch nach Beendigung des Arbeitsverhältnisses bestehen.
 3 Die Einsichtnahme in amtliche Akten, deren Weitergabe oder die Weiterleitung geheim zu haltender Informationen ist nur gestattet, soweit es der Geschäftsgang be dingt oder ein Gesetz dazu ermächtigt und im Falle der Weitergabe als Partei, Zeuge
 oder Zeugin, gerichtliche Sachverständige oder Auskunftsperson, soweit die Anstellungsinstanz dazu ermächtigt hat.
-
-20
-
-RRV Rechtsstellung der Lehrpersonen an Volksschulen (RSV VS)
-
-411.114
-
 § 60
 Geschenkannahmeverbot
 1 Lehrpersonen ist es untersagt, für sich oder andere Personen im Zusammenhang
@@ -866,6 +872,13 @@ Urheberrecht
 Schulgemeinde das alleinige Recht auf entgeltliche Verwertung sowie ein Gebrauchsrecht für ihre Schulen zu.
 2 Das Eigentum an Werkexemplaren steht der Schulgemeinde zu, wenn sie überwiegend für die Materialkosten aufgekommen ist. Andernfalls kann sie auf ihre Kosten
 Kopien erstellen.
+
+21
+
+411.114
+
+RRV Rechtsstellung der Lehrpersonen an Volksschulen (RSV VS)
+
 § 63
 Verantwortlichkeit
 1 Die vermögens- und strafrechtliche Verantwortlichkeit richtet sich nach dem Gesetz über die Verantwortlichkeit 1).
@@ -876,25 +889,16 @@ Verantwortlichkeit
 1 Hängige Gesuche um Abgangsentschädigungen werden nach bisherigem Recht beurteilt.
 § 65 *
 Übergangsbestimmung Einreihung, Einstufung und Pflichtlektionenzahl
-1 Führt die Anwendung der §§ 42 und 43 zu einer tieferen Besoldung als nach bisher
-geltender Regelung, gelten die neuen Bestimmungen ab der Anstellung in einer neuen Schulgemeinde.
-
-1)
-
-170.3
-
-21
-
-411.114
-
-RRV Rechtsstellung der Lehrpersonen an Volksschulen (RSV VS)
-
-Einreihung und Einstufung nach den §§ 42 und 43 gelten per 1. Januar 2012, sofern die Lehrperson bis Ende März 2012 dem Amt für Volksschule die dazu notwendigen Unterlagen einreicht. Bei späterer Einreichung erfolgt die Besoldungsanpassung auf den Folgemonat der Einreichung. Die Schulgemeinden informieren ihre
-Lehrpersonen persönlich und schriftlich über diese Bestimmung.
+1 Führen die Anwendung der Verordnung des Grossen Rates über die Besoldung der
+Lehrpersonen2) sowie die Änderung dieser Verordnung zu einer tieferen Besoldung
+als im Vormonat, wird in diejenige Lohnposition des massgebenden Lohnbandes
+eingestuft, welche mindestens der bisherigen Besoldung entspricht. Der Stufenanstieg wird solange ausgesetzt, bis die ordentliche Anrechnung der Berufserfahrung
+erreicht ist. Liegt die bisherige Einstufung über dem Maximum des Lohnbandes,
+wird die bisherige Besoldung als eine separate, nicht veränderbare Lohnposition
+weitergeführt. *
+2 Die Besitzstandswahrung nach Absatz 1 gilt nur bei gleicher Tätigkeit und ununterbrochener Anstellung im thurgauischen Schuldienst. *
 3 Die Anhebung der Pflichtlektionenzahl für Lehrpersonen für Textilarbeit/Werken
-und Hauswirtschaft gemäss § 52 gilt ab 1. Januar 2015.
-2
-
+und Hauswirtschaft gemäss § 52 gilt ab 1. August 2015. *
 § 66
 Übergangsrecht
 1 Unter Vorbehalt nachstehender Bestimmungen gilt nach Inkrafttreten dieser Verordnung für alle bisherigen Arbeitsverhältnisse neues Recht.
@@ -904,21 +908,37 @@ und Hauswirtschaft gemäss § 52 gilt ab 1. Januar 2015.
 5 … *
 6 … *
 7 Bestehende Jobsharingverträge mit der Absprache der Auflösung der Arbeitsverhältnisse bei Kündigung von oder gegenüber einer Lehrperson gelten als Vereinbarungen im Sinne von § 18. *
-8 … *
+1)
+2)
+
+22
+
+170.3
+177.250
+
+RRV Rechtsstellung der Lehrpersonen an Volksschulen (RSV VS)
+
+8
+
+411.114
+
+…*
+
 § 66a * Übergang Besoldung und Mitarbeiterbeurteilung
 1 Die §§ 46a, 46b und 46c sind erstmals im Jahr 2012 wirksam.
-§ 66b * Aufhebung bisherigen Rechtes
-1 Die Verordnung des Regierungsrates über die Entschädigung der Stellvertretung an
-den Volksschulen und Kindergärten vom 30. Juni 1998 wird aufgehoben.
+§ 66b *
+
+…
+
 § 67
 Inkraftsetzung
 1 Diese Verordnung tritt auf den 1. August 2005 in Kraft.
 
-22
-
-RRV Rechtsstellung der Lehrpersonen an Volksschulen (RSV VS)
+23
 
 411.114
+
+RRV Rechtsstellung der Lehrpersonen an Volksschulen (RSV VS)
 
 Änderungstabelle - Nach Paragraph
 Element
@@ -944,6 +964,7 @@ Erlasstitel
 § 11 Abs. 2
 § 11 Abs. 3
 § 11 Abs. 3
+§ 11 Abs. 3
 § 11 Abs. 4
 § 11 Abs. 5
 § 12 Abs. 1, 8.
@@ -955,6 +976,7 @@ Erlasstitel
 § 16 Abs. 4
 § 16 Abs. 4
 § 17 Abs. 2, 5.
+§ 18 Abs. 1
 § 21 Abs. 1
 § 21 Abs. 3
 § 22 Abs. 1
@@ -963,8 +985,8 @@ Erlasstitel
 § 22 Abs. 3
 Titel 4.
 § 24 Abs. 1
-§ 24 Abs. 1
-§ 25 Abs. 1
+
+24
 
 Beschluss
 25.01.2005
@@ -989,6 +1011,7 @@ Beschluss
 17.11.2009
 16.05.2006
 01.11.2011
+16.09.2014
 01.11.2011
 01.11.2011
 17.11.2009
@@ -1000,6 +1023,7 @@ Beschluss
 28.06.2005
 01.11.2011
 01.11.2011
+16.09.2014
 17.11.2009
 16.01.2006
 17.11.2009
@@ -1008,8 +1032,6 @@ Beschluss
 17.11.2009
 17.11.2009
 27.11.2007
-17.11.2009
-17.11.2009
 
 Inkrafttreten
 01.08.2005
@@ -1034,6 +1056,7 @@ Inkrafttreten
 21.11.2009
 01.08.2006
 01.01.2012
+01.01.2015
 01.01.2012
 01.01.2012
 21.11.2009
@@ -1045,6 +1068,7 @@ Inkrafttreten
 01.07.2005
 01.01.2012
 01.01.2012
+01.01.2015
 21.11.2009
 01.01.2006
 21.11.2009
@@ -1053,8 +1077,6 @@ Inkrafttreten
 21.11.2009
 21.11.2009
 01.01.2008
-21.11.2009
-21.11.2009
 
 Änderung
 Erstfassung
@@ -1079,18 +1101,18 @@ geändert
 geändert
 aufgehoben
 eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 eingefügt
+eingefügt
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -1124,6 +1146,7 @@ ABl. 5/2005
 47/2009
 22/2006
 44/2011
+38/2014
 44/2011
 44/2011
 47/2009
@@ -1135,6 +1158,7 @@ ABl. 5/2005
 26/2005
 44/2011
 44/2011
+38/2014
 47/2009
 3/2006
 47/2009
@@ -1143,16 +1167,12 @@ ABl. 5/2005
 47/2009
 47/2009
 48/2007
-47/2009
-47/2009
-
-23
-
-411.114
 
 RRV Rechtsstellung der Lehrpersonen an Volksschulen (RSV VS)
 
 Element
+§ 24 Abs. 1
+§ 25 Abs. 1
 § 25 Abs. 2
 § 25 Abs. 3
 § 26 Abs. 1
@@ -1181,25 +1201,25 @@ Element
 § 41 Abs. 1
 § 41 Abs. 1
 § 42 Abs. 1
+§ 42 Abs. 1
 § 42 Abs. 2
 § 42 Abs. 3
 § 42 Abs. 4
 § 42 Abs. 5
+§ 42 Abs. 5
 § 43
+§ 43 Abs. 1
+§ 43 Abs. 2
+§ 43 Abs. 3
+§ 43 Abs. 4
+§ 43 Abs. 5
+§ 43a
 § 45
 § 45
-§ 46 Abs. 2
-§ 46 Abs. 3
-§ 46a
-§ 46a Abs. 2
-§ 46b
-§ 46b Abs. 1
-§ 46b Abs. 2
-§ 46c
-§ 46c Abs. 1
-§ 46c Abs. 3
 
 Beschluss
+17.11.2009
+17.11.2009
 17.11.2009
 17.11.2009
 17.11.2009
@@ -1228,27 +1248,25 @@ Beschluss
 16.05.2006
 01.11.2011
 01.11.2011
+16.09.2014
 17.11.2009
 01.11.2011
 01.11.2011
 01.11.2011
+16.09.2014
 01.11.2011
+16.09.2014
+16.09.2014
+16.09.2014
+16.09.2014
+16.09.2014
+16.09.2014
 15.12.2009
 01.11.2011
-17.11.2009
-16.05.2006
-17.11.2009
-01.11.2011
-17.11.2009
-01.11.2011
-01.11.2011
-17.11.2009
-01.11.2011
-01.11.2011
-
-24
 
 Inkrafttreten
+21.11.2009
+21.11.2009
 21.11.2009
 21.11.2009
 21.11.2009
@@ -1277,25 +1295,25 @@ Inkrafttreten
 01.08.2006
 01.01.2012
 01.01.2012
+01.01.2015
 21.11.2009
 01.01.2012
 01.01.2012
 01.01.2012
+01.01.2015
 01.01.2012
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
 01.01.2010
-01.01.2012
-21.11.2009
-01.08.2006
-21.09.2009
-01.01.2012
-21.11.2009
-01.01.2012
-01.01.2012
-21.11.2009
-01.01.2012
 01.01.2012
 
 Änderung
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -1325,24 +1343,25 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
 geändert
 eingefügt
-geändert
 eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 eingefügt
 geändert
 geändert
 
+411.114
 Amtsblatt
+47/2009
+47/2009
 47/2009
 47/2009
 47/2009
@@ -1371,27 +1390,42 @@ Amtsblatt
 22/2006
 44/2011
 44/2011
+38/2014
 47/2009
 44/2011
 44/2011
 44/2011
+38/2014
 44/2011
+38/2014
+38/2014
+38/2014
+38/2014
+38/2014
+38/2014
 51/2009
 44/2011
-47/2009
-22/2006
-47/2009
-44/2011
-47/2009
-44/2011
-44/2011
-47/2009
-44/2011
-44/2011
+
+25
+
+411.114
 
 RRV Rechtsstellung der Lehrpersonen an Volksschulen (RSV VS)
 
 Element
+§ 45
+§ 45 Abs. 1
+§ 46 Abs. 2
+§ 46 Abs. 3
+§ 46 Abs. 3
+§ 46a
+§ 46a Abs. 2
+§ 46b
+§ 46b Abs. 1
+§ 46b Abs. 2
+§ 46c
+§ 46c Abs. 1
+§ 46c Abs. 3
 § 47 Abs. 1
 § 49 Abs. 1
 § 49 Abs. 3
@@ -1402,13 +1436,19 @@ Titel 6.
 § 51 Abs. 2, 8.
 § 52 Abs. 1
 § 52 Abs. 1, 1.
+§ 52 Abs. 1, 1.
 § 52 Abs. 1, 2.
+§ 52 Abs. 1, 2.
+§ 52 Abs. 1, 3.
 § 52 Abs. 1, 3.
 § 52 Abs. 1, 4.
 § 52 Abs. 2
 § 53 Abs. 1
+§ 54
 § 54 Abs. 1
 § 54 Abs. 2
+§ 54 Abs. 3
+§ 54 Abs. 4
 § 55 Abs. 1
 § 55 Abs. 2
 § 56 Abs. 1
@@ -1418,20 +1458,21 @@ Titel 6.
 § 60 Abs. 1
 § 61 Abs. 1
 § 64
-§ 65
-§ 65
-§ 66 Abs. 3
-§ 66 Abs. 4
-§ 66 Abs. 5
-§ 66 Abs. 6
-§ 66 Abs. 7
-§ 66 Abs. 8
-§ 66a
-§ 66a
-§ 66b
-§ 66b
 
 Beschluss
+16.09.2014
+16.09.2014
+17.11.2009
+16.05.2006
+16.09.2014
+17.11.2009
+01.11.2011
+17.11.2009
+01.11.2011
+01.11.2011
+17.11.2009
+01.11.2011
+01.11.2011
 17.11.2009
 17.11.2009
 27.11.2007
@@ -1442,13 +1483,19 @@ Beschluss
 17.11.2009
 13.12.2005
 01.11.2011
+16.09.2014
 01.11.2011
+16.09.2014
 17.11.2009
+16.09.2014
 29.05.2007
 17.11.2009
 01.11.2011
+16.09.2014
 17.11.2009
 17.11.2009
+16.09.2014
+16.09.2014
 17.11.2009
 17.11.2009
 17.11.2009
@@ -1458,101 +1505,117 @@ Beschluss
 17.11.2009
 17.11.2009
 27.11.2007
-16.05.2006
-01.11.2011
-01.11.2011
-01.11.2011
-01.11.2011
-01.11.2011
-17.11.2009
-01.11.2011
-16.01.2006
-17.11.2009
-29.05.2007
-01.11.2011
+
+26
 
 Inkrafttreten
+01.01.2015
+01.01.2015
 21.11.2009
-21.11.2009
-01.01.2008
-01.01.2006
-21.11.2009
-21.11.2009
-01.01.2012
-21.11.2009
-01.01.2006
-01.01.2012
-01.01.2012
-21.11.2009
-02.06.2007
-21.11.2009
-01.01.2012
-21.11.2009
-21.11.2009
-21.11.2009
-21.11.2009
-21.11.2009
-21.11.2009
-01.01.2012
-21.11.2009
-21.11.2009
-21.11.2009
-01.01.2008
 01.08.2006
+01.01.2015
+21.09.2009
 01.01.2012
-01.01.2012
-01.01.2012
+21.11.2009
 01.01.2012
 01.01.2012
 21.11.2009
 01.01.2012
+01.01.2012
+21.11.2009
+21.11.2009
+01.01.2008
 01.01.2006
 21.11.2009
-02.06.2007
+21.11.2009
 01.01.2012
+21.11.2009
+01.01.2006
+01.01.2012
+01.01.2015
+01.01.2012
+01.01.2015
+21.11.2009
+01.01.2015
+02.06.2007
+21.11.2009
+01.01.2012
+01.01.2015
+21.11.2009
+21.11.2009
+01.01.2015
+01.01.2015
+21.11.2009
+21.11.2009
+21.11.2009
+21.11.2009
+01.01.2012
+21.11.2009
+21.11.2009
+21.11.2009
+01.01.2008
 
 Änderung
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
+Titel geändert
 geändert
 geändert
 geändert
 geändert
 eingefügt
 geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
 eingefügt
 geändert
+geändert
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 
-411.114
 Amtsblatt
+38/2014
+38/2014
+47/2009
+22/2006
+38/2014
+47/2009
+44/2011
+47/2009
+44/2011
+44/2011
+47/2009
+44/2011
+44/2011
 47/2009
 47/2009
 48/2007
@@ -1563,13 +1626,19 @@ Amtsblatt
 47/2009
 50/2005
 44/2011
+38/2014
 44/2011
+38/2014
 47/2009
+38/2014
 22/2007
 47/2009
 44/2011
+38/2014
 47/2009
 47/2009
+38/2014
+38/2014
 47/2009
 47/2009
 47/2009
@@ -1579,8 +1648,101 @@ Amtsblatt
 47/2009
 47/2009
 48/2007
+
+RRV Rechtsstellung der Lehrpersonen an Volksschulen (RSV VS)
+
+Element
+§ 65
+§ 65
+§ 65 Abs. 1
+§ 65 Abs. 2
+§ 65 Abs. 3
+§ 66 Abs. 3
+§ 66 Abs. 4
+§ 66 Abs. 5
+§ 66 Abs. 6
+§ 66 Abs. 7
+§ 66 Abs. 8
+§ 66a
+§ 66a
+§ 66b
+§ 66b
+§ 66b
+Anhang 1
+
+Beschluss
+16.05.2006
+01.11.2011
+16.09.2014
+16.09.2014
+16.09.2014
+01.11.2011
+01.11.2011
+01.11.2011
+01.11.2011
+17.11.2009
+01.11.2011
+16.01.2006
+17.11.2009
+29.05.2007
+01.11.2011
+16.09.2014
+28.05.2013
+
+Inkrafttreten
+01.08.2006
+01.01.2012
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+21.11.2009
+01.01.2012
+01.01.2006
+21.11.2009
+02.06.2007
+01.01.2012
+01.01.2015
+01.01.2014
+
+Anhang 1
+
+16.09.2014
+
+01.01.2015
+
+Änderung
+eingefügt
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+eingefügt
+geändert
+eingefügt
+geändert
+aufgehoben
+Name und Inhalt
+geändert
+Name und Inhalt
+geändert
+
+411.114
+Amtsblatt
 22/2006
 44/2011
+38/2014
+38/2014
+38/2014
 44/2011
 44/2011
 44/2011
@@ -1591,8 +1753,11 @@ Amtsblatt
 47/2009
 22/2007
 44/2011
+38/2014
+22/2013
+38/2014
 
-25
+27
 
 411.114
 Anhang1)
@@ -1601,12 +1766,16 @@ Einsatzbereich
 
 Ausbildung
 
-Lohnband
-Stufendiplom
-
 Kindergarten
 
-EDK-anerkannte Diplome für den Kindergarten
+EDK-anerkannte Diplome für die Vorschulstufe
+vom Kanton Thurgau
+anerkannter Abschluss
+für Schulische Heilpädagogik
+EDK-anerkannter Masterabschluss für Schulische Heilpädagogik
+EDK-anerkannte Diplome für die Vorschulstufe
+EDK-anerkanntes Lehrdiplom (Bachelor) für
+die Primarstufe
 EDK-anerkanntes Lehrdiplom (Bachelor) für
 die Primarstufe
 Lehrdiplom Textilarbeit/Werken
@@ -1616,23 +1785,27 @@ Lehrdiplom (Bachelor)
 Fachhochschule Magglingen
 Lehrdiplom der ETH für
 Sport
-Lehrdiplom (Master) für
-Schulmusik
-Lehrdiplom (Master) für
-Musik
-EDK-anerkannte Diplome für den Kindergarten
-EDK-anerkanntes Lehrdiplom (Bachelor) für
-die Primarstufe
 
-1
+Basisstufe
 
 Primarschule
 
-Basisstufe
+Lohnband
+Stufendiplom
 
 Lohnband
 Fachdiplom
 
+2
+
+4
+
+5
+
+2
+
+3
+
 3
 2
 
@@ -1640,31 +1813,73 @@ Fachdiplom
 
 2
 3
-3
-2
-1
 
-3
-
-1) Fassung gemäss RRB vom 28. Mai 2013, in Kraft getreten auf den 1. Januar 2014.
+1) Fassung gemäss RRB vom 16. September 2014, in Kraft gesetzt auf den 1. Januar 2015.
 
 1
 
 411.114
-Sekundarschule
 
-Schulische
-Heilpädagogik
+Einschulungsklasse
 
 Sonderklassen
+auf Primarstufe
+
+Sekundarschule
 
 2
 
+Lehrdiplom (Master) für
+Schulmusik
+Lehrdiplom (Master) für
+Musik
+vom Kanton Thurgau
+anerkannter Abschluss
+für Schulische Heilpädagogik
+EDK-anerkannter Masterabschluss für Schulische Heilpädagogik
+vom Kanton Thurgau
+anerkannter Abschluss
+für Schulische Heilpädagogik/Sonderklasse
+EDK-anerkannter Masterabschluss für Schulische Heilpädagogik
+EDK-anerkanntes Lehrdiplom (Bachelor) für
+die Primarstufe
+vom Kanton Thurgau
+anerkannter Abschluss
+für Schulische Heilpädagogik
+EDK-anerkannter Masterabschluss für Schulische Heilpädagogik
 EDK-anerkanntes Lehrdiplom (Master) für die
 Sekundarstufe I oder
 vom Kanton Thurgau
 anerkannter Abschluss
-Primarlehrdiplom
+EDK-anerkanntes Lehrdiplom (Bachelor) für
+die Primarstufe
+
+3
+2
+
+4
+
+5
+
+4
+
+5
+
+4
+
+4
+
+5
+
+6
+
+4
+
+411.114
+
+Sonderklassen
+auf Sekundarstufe
+
 Lehrdiplom Textilarbeit/
 Werken oder Hauswirtschaft
 Lehrdiplom Textilarbeit/
@@ -1680,14 +1895,15 @@ Lehrdiplom (Master) für
 Musik
 vom Kanton Thurgau
 anerkannter Abschluss
-EDK-anerkannter Master-Abschluss für Schulische Heilpädagogik
+für Schulische Heilpädagogik
+EDK-anerkannter Masterabschluss für Schulische Heilpädagogik
+vom Kanton Thurgau
+anerkannter Abschluss
+für Schulische Heilpädagogik / Sonderklasse
 EDK-anerkannter Master-Abschluss für Schulische Heilpädagogik
 EDK-anerkanntes Lehrdiplom (Bachelor) für
 die Primarstufe
 
-6
-4
-
 3
 
 4
@@ -1696,10 +1912,15 @@ die Primarstufe
 5
 5
 4
+
 5
 
 6
 
+5
+
 6
 
 4
+
+3
