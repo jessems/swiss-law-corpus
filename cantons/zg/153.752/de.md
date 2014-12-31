@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.752"
 title: "Verfügung über die Delegation der Befugnisse der Sicherheitsdirektion im Bereich des strafrechtlichen Justizvollzugs gegenüber Erwachsenen an den Vollzugs- und Bewährungsdienst (VBD)"
 lang: "de"
-version: "2012-06-01"
-source: "https://www.lexfind.ch/tolv/114809/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/114810/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21087"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Verfügung über die Delegation der Befugnisse der
 Sicherheitsdirektion im Bereich des strafrechtlichen
 Justizvollzugs gegenüber Erwachsenen an den Vollzugsund Bewährungsdienst
 (VBD)
-Vom 17. Dezember 2010 (Stand 1. Juni 2012)
+Vom 17. Dezember 2010 (Stand 1. Januar 2015)
 
 Die Sicherheitsdirektion des Kantons Zug,
 gestützt auf §§ 5 und 6 Abs. 2 des Gesetzes über die Organisation der
@@ -238,14 +238,37 @@ i.V.m. Abs. 2);
 153.752
 48.
 
-49.
-50.
-51.
+Prüfung und Entscheid betreffend Vorliegen neuer wissenschaftlicher
+Erkenntnisse, dies gestützt auf den Bericht der Eidgenössischen Fachkommission zur Beurteilung der Behandelbarkeit lebenslänglich verwahrter Straftäter (Art. 64c Abs. 1 StGB);
+49. Anbieten einer Behandlung für den Fall des Vorliegens einer Behandelbarkeit (Art. 64c Abs. 2 StGB);
+50. Antragstellung auf Änderung der Sanktion (Art. 65 StGB);
+50a *Prüfung und Antragstellung beim Gericht auf Verlängerung der befristeten Verbote um jeweils höchstens fünf Jahre (Art. 67 Abs. 6 StGB);
+50b *Durchführung der Bewährungshilfe (Art. 67 Abs. 7 StGB);
+50c *Entscheid Einsatz und Durchführung Vollzug des Verbots mit technischen Geräten (Art. 67b Abs. 3 StGB);
+50d *Durchführung der Bewährungshilfe (Art. 67b Abs. 4 StGB);
+50e *Prüfung und Antragstellung beim Gericht auf Verlängerung des Verbots um jeweils höchstens fünf Jahre (Art. 67b Abs. 5 StGB);
+50f * Berichterstattung an das Gericht oder die Vollzugsbehörde bei Missachtung des Tätigkeits-, Kontakt- oder Rayonverbotes, Entziehung der
+damit verbundenen Bewährungshilfe oder bei Nichtdurchführbarkeit
+oder Nichterforderlichkeit der Bewährungshilfe. Weiter Prüfung und
+Entscheid der Vollzugsbehörde betreffend Aufhebung oder Neuanordnung der Bewährungshilfe (Art. 67c Abs. 7 StGB);
+50g *Feststellung Entziehung von der Bewährungshilfe (Art. 67c Abs. 8
+StGB);
+50h *Prüfung und Antragstellung beim Gericht auf nachträgliche Erweiterung des Verbots oder zusätzliche Anordnung eines Verbots (Art. 67d
+Abs. 1 StGB);
+50i * Prüfung und Antragstellung beim Gericht auf nachträgliche Anordnung des Verbots (Art. 67d Abs. 2 StGB);
+51. Entscheide über einen nachträglichen Vollzugsverzicht einer Freiheitsstrafe anschliessend an eine bedingte oder endgültige Entlassung
+(Art. 75 Abs. 6 StGB);
+52. Abklärung der Gemeingefährlichkeit (Art. 75a Abs. 1 Bst. b StGB
+i.V.m. Abs. 3);
+53. Entscheide betreffend Einweisung in eine geschlossene oder offene
+Strafanstalt (Art. 76 StGB);
+54. Entscheide über die Versetzung in das Arbeits- und Wohn-Arbeitsexternat (Art. 77a StGB);
+55. Entscheide über die Zulassung zur Halbgefangenschaft (Art. 77b und
+Art. 79 Abs. 1 StGB);
 
-52.
-53.
-54.
-55.
+5
+
+153.752
 56.
 
 57.
@@ -261,19 +284,20 @@ i.V.m. Abs. 2);
 
 65.
 
-Prüfung und Entscheid betreffend Vorliegen neuer wissenschaftlicher
-Erkenntnisse, dies gestützt auf den Bericht der Eidgenössischen Fachkommission zur Beurteilung der Behandelbarkeit lebenslänglich verwahrter Straftäter (Art. 64c Abs. 1 StGB);
-Anbieten einer Behandlung für den Fall des Vorliegens einer Behandelbarkeit (Art. 64c Abs. 2 StGB);
-Antragstellung auf Änderung der Sanktion (Art. 65 StGB);
-Entscheide über einen nachträglichen Vollzugsverzicht einer Freiheitsstrafe anschliessend an eine bedingte oder endgültige Entlassung
-(Art. 75 Abs. 6 StGB);
-Abklärung der Gemeingefährlichkeit (Art. 75a Abs. 1 Bst. b StGB
-i.V.m. Abs. 3);
-Entscheide betreffend Einweisung in eine geschlossene oder offene
-Strafanstalt (Art. 76 StGB);
-Entscheide über die Versetzung in das Arbeits- und Wohn-Arbeitsexternat (Art. 77a StGB);
-Entscheide über die Zulassung zur Halbgefangenschaft (Art. 77b und
-Art. 79 Abs. 1 StGB);
+66.
+
+67.
+
+68.
+
+69.
+
+70.
+71.
+
+72.
+6
+
 Entscheide bezüglich der Anordnung von Einzelhaft im Sinne einer
 ununterbrochenen Trennung von anderen Gefangenen (Art. 78 Bst. a
 und b StGB);
@@ -291,37 +315,6 @@ und Durchführung von Weisungen während der Probezeit
 (Art. 87 Abs. 2 StGB);
 Antragstellung betreffend Verlängerung der Bewährungshilfe und/oder
 Weisungen bei Ablauf der Probezeit sowie Durchführung der Bewährungshilfe und/oder der Weisungen (Art. 87 Abs. 3 StGB);
-
-5
-
-153.752
-66.
-
-67.
-
-68.
-
-69.
-
-70.
-71.
-
-72.
-73.
-74.
-75.
-
-76.
-
-77.
-
-78.
-79.
-80.
-81.
-
-6
-
 Meldungserstattung beim zuständigen Gericht bei Begehung eines
 Verbrechens oder Vergehens während der Probezeit (Art. 89 Abs. 1
 StGB);
@@ -338,23 +331,28 @@ Entscheide bezüglich der Einweisung in offene Einrichtungen und
 Entscheide bezüglich der Bewilligung von Vollzugsöffnungen
 (Art. 90 Abs. 4bis StGB i.V.m. Art. 75a StGB);
 Entscheide über die Unterbrechung des Vollzugs (Art. 92 StGB);
-Entscheide, Leistung und Vermittlung der erforderlichen Sozial- und
-Fachhilfe (Art. 93 Abs. 1 StGB);
-Entscheide und Durchführung der Weisungen (Art. 94 StGB);
-Einholung von Berichten bei der zuständigen Behörde vor dem Entscheid der Anordnung einer Bewährungshilfe oder von Weisungen
-(Art. 95 Abs. 1 StGB);
-Berichterstattung bezüglich Notwendigkeit und Einhaltung von Weisungen oder bezüglich Durchführbarkeit der Bewährungshilfe sowie
-daran anschliessende Durchführung der Bewährungshilfe und der
-Weisungen (Art. 95 Abs. 3 StGB);
-Verlängerung der Probezeit, Aufhebung oder Neuanordnung der Bewährungshilfe sowie Änderung, Aufhebung oder Neuanordnung von
-Weisungen (Art. 95 Abs. 4 StGB);
-Durchführung der freiwilligen sozialen Betreuung bei nicht inhaftierten Erwachsenen für die Dauer des Strafverfahrens (Art. 96 StGB);
-Bearbeitung von Personendaten über Verurteilungen im Register
-(Art. 367 Abs. 1 Bst. d StGB);
-Einsichtnahme durch ein Abrufverfahren in Personendaten über Verurteilungen (Art. 367 Abs. 2 Bst. a StGB);
-Bezahlung und Rechnungstellung der Kosten im Straf- und Massnahmenvollzug sowie Entscheide bezüglich der Beteiligungen der verurteilten Personen an den Kosten (Art. 380 Abs. 1 und 2 StGB);
 
 153.752
+73.
+
+Entscheide, Leistung und Vermittlung der erforderlichen Sozial- und
+Fachhilfe (Art. 93 Abs. 1 StGB);
+74. Entscheide und Durchführung der Weisungen (Art. 94 StGB);
+75. * Einholung von Berichten vor dem Entscheid der Anordnung einer Bewährungshilfe oder von Weisungen bei der für die Bewährungshilfe,
+die Kontrolle der Weisungen oder dem Vollzug der Tätigkeits-, Kontakt- und Rayonverbote zuständigen Behörde (Art. 95 Abs. 1 StGB);
+76. Berichterstattung bezüglich Notwendigkeit und Einhaltung von Weisungen oder bezüglich Durchführbarkeit der Bewährungshilfe sowie
+daran anschliessende Durchführung der Bewährungshilfe und der
+Weisungen (Art. 95 Abs. 3 StGB);
+77. Verlängerung der Probezeit, Aufhebung oder Neuanordnung der Bewährungshilfe sowie Änderung, Aufhebung oder Neuanordnung von
+Weisungen (Art. 95 Abs. 4 StGB);
+78. Durchführung der freiwilligen sozialen Betreuung bei nicht inhaftierten Erwachsenen für die Dauer des Strafverfahrens (Art. 96 StGB);
+78a *Feststellung Entziehung von der Bewährungshilfe oder Missachtung
+der von den Vollzugsbehörden angeordneten Weisungen (Art. 295
+StGB);
+79. Bearbeitung von Personendaten über Verurteilungen im Register
+(Art. 367 Abs. 1 Bst. d StGB);
+80. Einsichtnahme durch ein Abrufverfahren in Personendaten über Verurteilungen (Art. 367 Abs. 2 Bst. a StGB);
+81. Bezahlung und Rechnungstellung der Kosten im Straf- und Massnahmenvollzug sowie Entscheide bezüglich der Beteiligungen der verurteilten Personen an den Kosten (Art. 380 Abs. 1 und 2 StGB);
 Ziff. 2
 
 b) Befugnisse gestützt auf die Verordnung zum Strafgesetzbuch
@@ -366,6 +364,17 @@ und zum Militärstrafgesetz vom 19. September 2006 (V-StGBMStG)1)
 2.
 3.
 
+1)
+
+Vollzug von Gesamtstrafen und Bezahlung der Vollzugskosten bei Gesamtstrafen (Art. 2 V-StGB-MStG);
+Anteilsmässige Rechnungstellung der Vollzugskosten an die beteiligten Kantone (Art. 3 Abs. 4 V-StGB-MStG);
+Entscheide betreffend Vollzug bzw. Aufschub der Massnahme bei Zusammentreffen von ungleichen therapeutischen Massnahmen
+(Art. 6 Abs. 2 V-StGB-MStG);
+SR 311.01
+
+7
+
+153.752
 4.
 5.
 
@@ -384,12 +393,6 @@ und zum Militärstrafgesetz vom 19. September 2006 (V-StGBMStG)1)
 
 13.
 
-1)
-
-Vollzug von Gesamtstrafen und Bezahlung der Vollzugskosten bei Gesamtstrafen (Art. 2 V-StGB-MStG);
-Anteilsmässige Rechnungstellung der Vollzugskosten an die beteiligten Kantone (Art. 3 Abs. 4 V-StGB-MStG);
-Entscheide betreffend Vollzug bzw. Aufschub der Massnahme bei Zusammentreffen von ungleichen therapeutischen Massnahmen
-(Art. 6 Abs. 2 V-StGB-MStG);
 Entscheide betreffend Vollzug der Massnahme bei aufgeschobener
 Massnahme (Art. 6 Abs. 3 V-StGB-MStG);
 Entscheide betreffend Verwahrung bzw. Aufschub der Massnahme bei
@@ -415,11 +418,6 @@ Verständigung mit anderen Kantonen betreffend Vollzug von zusammentreffenden Sa
 Bezahlung der Vollzugskosten, bzw. anteilsmässige Rechnungstellung
 der Vollzugskosten auf die beteiligten Kantone (Art. 16 V-StGBMStG);
 
-SR 311.01
-
-7
-
-153.752
 Ziff. 3
 
 c) Befugnisse gestützt auf die Schweizerische
@@ -429,11 +427,20 @@ Strafprozessordnung vom 5. Oktober 2007 (StPO)1)
 
 1.
 
+2.
+
+1)
+
+8
+
 Bestimmung der Haftanstalt, des Spitals oder der psychiatrischen Klinik im Falle der Anordnung von Sicherheitshaft (Art. 234 i.V.m.
 Art. 440 Abs. 1 StPO);
-2.
 Zustimmung zum vorzeitigen Massnahmenvollzug (Art. 236 Abs. 3
 StPO i.V.m. § 119 GOG);
+
+SR 312.0
+
+153.752
 3. * Durchführung und Überwachung von Ersatzmassnahmen, welche das
 Gericht an Stelle der Untersuchungs- oder der Sicherheitshaft anordnet (Art. 237 Abs. 2 und 3 StPO);
 4.
@@ -457,7 +464,7 @@ StPO);
 Ziff. 4
 
 d) Befugnisse gestützt auf die Verordnung über das Strafregister
-vom 29. September 2006 (VOSTRA-Verordnung)2)
+vom 29. September 2006 (VOSTRA-Verordnung)1)
 
 1
 
@@ -466,25 +473,23 @@ vom 29. September 2006 (VOSTRA-Verordnung)2)
 3.
 
 1)
-2)
-
-8
 
 Eintragungen von Vollzugsentscheiden (Art. 6 Bst. a. Ziffer 1 VOSTRA-Verordnung);
 Datenbearbeitungsrechte gemäss Anhänge 2 bzw. 3 (Art. 10 Abs. 2
 VOSTRA-Verordnung);
 Berechtigung zur Online-Eintragung (Art. 16 Bst. c VOSTRA-Verordnung);
 
-SR 312.0
 SR 331
+
+9
 
 153.752
 Ziff. 5
 
 e) Befugnisse gestützt auf das Bundesgesetz über die
 polizeilichen Informationssysteme des Bundes vom 13. Juni
-2008 (BPI)2) sowie auf die Verordnung über das automatisierte
-Polizeifahndungssystem vom 15. Oktober 2008 (RIPOLVerordnung)3)
+2008 (BPI)1) sowie auf die Verordnung über das automatisierte
+Polizeifahndungssystem vom 15. Oktober 2008 (RIPOLVerordnung)2)
 
 1
 
@@ -511,19 +516,19 @@ Berechtigung von direkten Online-Abfragungen mittels Abrufverfahren nach Ausschr
 Ziff. 6
 1
 Diese Verfügung hebt die Verfügung über die Delegation der Entscheidungsbefugnisse im Bereich des Straf- und Massnahmenvollzugs an das
-Amt für Straf- und Massnahmenvollzug vom 14. Dezember 20094) auf.
+Amt für Straf- und Massnahmenvollzug vom 14. Dezember 20093) auf.
 2
 Sie ist in die Gesetzessammlung aufzunehmen und tritt nach der Publikation im Amtsblatt am 1. Januar 2011 in Kraft.
 
+1)
 2)
 3)
-4)
+
+10
 
 SR 361
 SR 361.0
 GS 28, 955
-
-9
 
 153.752
 
@@ -531,46 +536,156 @@ GS 28, 955
 Beschluss
 17.12.2010
 25.04.2012
-
-10
+18.12.2014
+18.12.2014
+18.12.2014
+18.12.2014
+18.12.2014
+18.12.2014
+18.12.2014
+18.12.2014
+18.12.2014
+18.12.2014
+18.12.2014
 
 Inkrafttreten
 01.01.2011
 01.06.2012
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
 
 Element
 Erlass
 Ziff. 3 Abs. 1, 3.
+Ziff. 1 Abs. 1, 50a
+Ziff. 1 Abs. 1, 50b
+Ziff. 1 Abs. 1, 50c
+Ziff. 1 Abs. 1, 50d
+Ziff. 1 Abs. 1, 50e
+Ziff. 1 Abs. 1, 50f
+Ziff. 1 Abs. 1, 50g
+Ziff. 1 Abs. 1, 50h
+Ziff. 1 Abs. 1, 50i
+Ziff. 1 Abs. 1, 75.
+Ziff. 1 Abs. 1, 78a
 
 Änderung
 Erstfassung
 geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
 
 GS Fundstelle
 GS 30, 817
 GS 31, 477
+GS 2014/074
+GS 2014/074
+GS 2014/074
+GS 2014/074
+GS 2014/074
+GS 2014/074
+GS 2014/074
+GS 2014/074
+GS 2014/074
+GS 2014/074
+GS 2014/074
+
+11
 
 153.752
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Ziff. 1 Abs. 1, 50a
+Ziff. 1 Abs. 1, 50b
+Ziff. 1 Abs. 1, 50c
+Ziff. 1 Abs. 1, 50d
+Ziff. 1 Abs. 1, 50e
+Ziff. 1 Abs. 1, 50f
+Ziff. 1 Abs. 1, 50g
+Ziff. 1 Abs. 1, 50h
+Ziff. 1 Abs. 1, 50i
+Ziff. 1 Abs. 1, 75.
+Ziff. 1 Abs. 1, 78a
 Ziff. 3 Abs. 1, 3.
+
+12
 
 Beschluss
 17.12.2010
+18.12.2014
+18.12.2014
+18.12.2014
+18.12.2014
+18.12.2014
+18.12.2014
+18.12.2014
+18.12.2014
+18.12.2014
+18.12.2014
+18.12.2014
 25.04.2012
 
 Inkrafttreten
 01.01.2011
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
 01.06.2012
 
 Änderung
 Erstfassung
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
 geändert
 
 GS Fundstelle
 GS 30, 817
+GS 2014/074
+GS 2014/074
+GS 2014/074
+GS 2014/074
+GS 2014/074
+GS 2014/074
+GS 2014/074
+GS 2014/074
+GS 2014/074
+GS 2014/074
+GS 2014/074
 GS 31, 477
-
-11
