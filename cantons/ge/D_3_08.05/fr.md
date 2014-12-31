@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 08.05"
 title: "Règlement relatif à la compensation des effets de la progression à froid"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/179637/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/179638/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31842"
 format: "pdf"
 ---
@@ -24,8 +24,8 @@ vu les articles 67 et 72, alinéas 4 et 5, de la loi sur l'imposition des person
 arrête :
 
 Chapitre I Adaptation au renchérissement
-Art. 1 (1) Indice de renchérissement
-L'indice de renchérissement est, pour la période fiscale 2014 (année t), de 103,8.
+Art. 1 (2) Indice de renchérissement
+L'indice de renchérissement est, pour la période fiscale 2015 (année t), de 103,9.
 Art. 2 Adaptation des montants légaux et des barèmes
 1 Le coefficient d'indexation équivaut au quotient de l'indice pour l'année t par l'indice pour l'année de référence fixé à l'article 72, alinéa 4, LIPP.
 2 Les montants adaptés, de même que les tranches indexées des barèmes, sont arrondis au franc le plus proche.
@@ -182,7 +182,7 @@ leur(s) enfant(s) mineur(s) considéré(s) comme charge(s) de famille;
 b) 41 420 F pour chaque charge de famille, la fortune personnelle de l’apprenti ou de l’étudiant majeur étant cependant soustraite de cette somme de 41 420 F.
 2 Le montant maximum de la déduction prévue à l'article 58, alinéa 2, LIPP s'élève à 503 887 F.
 
-Chapitre III(1) Barèmes indexés pour l'année fiscale 2014
+Chapitre III(2) Barèmes indexés pour l'année fiscale 2015
 Art. 9 Taux de l'impôt sur le revenu (art. 41 LIPP)
 Le barème de l'article 41, alinéa 1, LIPP est adapté comme suit :
 Revenu déterminant Taux de la tranche
@@ -194,95 +194,95 @@ F
 
 0 à
 
-17 646
+17 663
 
 0,00
 
-17 647 à
+17 664 à
 
-21 260
+21 281
 
 8,00
 
-21 261 à
+21 282 à
 
-23 387
+23 409
 
 9,00
 
-23 388 à
+23 410 à
 
-25 512
+25 537
 
 10,00
 
-25 513 à
+25 538 à
 
-27 639
+27 665
 
 11,00
 
-27 640 à
+27 666 à
 
-32 954
+32 985
 
 12,00
 
-32 955 à
+32 986 à
 
-37 206
+37 241
 
 13,00
 
-37 207 à
+37 242 à
 
-41 458
+41 498
 
 14,00
 
-41 459 à
+41 499 à
 
-45 710
+45 754
 
 14,50
 
-45 711 à
+45 755 à
 
-73 349
+73 420
 
 15,00
 
-73 350 à 120 123
+73 421 à 120 238
 
 15,50
 
-120 124 à 161 580
+120 239 à 161 736
 
 16,00
 
-161 581 à 182 841
+161 737 à 183 017
 
 16,50
 
-182 842 à 261 505
+183 018 à 261 757
 
 17,00
 
-261 506 à 278 514
+261 758 à 278 782
 
 17,50
 
-278 515 à 392 258
+278 783 à 392 636
 
 18,00
 
-392 259 à 614 430
+392 637 à 615 022
 
 18,50
 
-Plus de 614 430
+Plus de 615 022
 
-19,00(1)
+19,00(2)
 
 Art. 10 Taux de l'impôt sur la fortune (art. 59 LIPP)
 1 Le barème de l'article 59, alinéa 1, LIPP est adapté comme suit :
@@ -300,91 +300,91 @@ F
 
 1 à
 
-112 030
+112 138
 
 1,75
 
-196,05
+196,25
 
-196,05
+196,25
 
-112 031 à
+112 139 à
 
-224 060
+224 276
 
 2,25
 
-252,05
+252,30
 
-448,10
+448,55
 
-224 061 à
+224 277 à
 
-336 090
+336 414
 
 2,75
 
-308,10
+308,40
 
-756,20
+756,95
 
-336 091 à
+336 415 à
 
-448 119
+448 551
 
 3,00
 
-336,10
+336,40
 
-1 092,30
+1 093,35
 
-448 120 à
+448 552 à
 
-672 180
+672 828
 
 3,25
 
-728,20
+728,90
 
-1 820,50
+1 822,25
 
-672 181 à
+672 829 à
 
-896 240
+897 103
 
 3,50
 
-784,20
+784,95
 
-2 604,70
+2 607,20
 
-896 241 à 1 120 300
+897 104 à 1 121 379
 
 3,75
 
-840,25
+841,05
 
-3 444,95
+3 448,25
 
-1 120 301 à 1 344 359
+1 121 380 à 1 345 654
 
 4,00
 
-896,25
+897,10
 
-4 341,20
+4 345,35
 
-1 344 360 à 1 680 449
+1 345 655 à 1 682 068
 
 4,25
 
-1 428,40
+1 429,75
 
-5 769,60
+5 775,10
 
-plus de 1 680 449
+plus de 1 682 068
 
-4,50(1)
+4,50(2)
 
 2 Le barème de l'article 59, alinéa 2, LIPP est adapté comme suit :
 Tranches
@@ -403,7 +403,7 @@ F
 
 1 à
 
-112 030
+112 138
 
 0,00
 
@@ -413,9 +413,9 @@ F
 
 0,0000
 
-112 031 à
+112 139 à
 
-224 060
+224 276
 
 12,60
 
@@ -425,9 +425,9 @@ F
 
 0,0562
 
-224 061 à
+224 277 à
 
-336 090
+336 414
 
 15,40
 
@@ -435,79 +435,79 @@ F
 
 0,1375
 
-0,0833
+0,0832
 
-336 091 à
+336 415 à
 
-448 119
+448 551
 
-33,60
+33,65
 
-61,60
+61,65
 
 0,3000
 
-0,1375
+0,1374
 
-448 120 à
+448 552 à
 
-672 180
+672 828
 
-72,80
+72,90
 
-134,40
+134,55
 
 0,3250
 
-0,1999
+0,2000
 
-672 181 à
+672 829 à
 
-896 240
+897 103
 
-117,65
+117,75
 
-252,05
+252,30
 
 0,5250
 
 0,2812
 
-896 241 à 1 120 300
+897 104 à 1 121 379
 
-126,05
+126,15
 
-378,10
+378,45
 
 0,5625
 
 0,3375
 
-1 120 301 à 1 344 359
+1 121 380 à 1 345 654
 
-179,25
+179,40
 
-557,35
+557,85
 
 0,8000
 
 0,4146
 
-1 344 360 à 1 680 449
+1 345 655 à 1 682 068
 
-285,70
+285,95
 
-843,05
+843,80
 
 0,8500
 
-0,5017
+0,5016
 
-1 680 450 à 3 360 899
+1 682 069 à 3 364 137
 
-1 890,50
+1 892,35
 
-2 733,55
+2 736,15
 
 1,1250
 
@@ -515,9 +515,9 @@ F
 
 1,3500
 
-tendant vers 1,3500 (1)
+tendant vers 1,3500 (2)
 
-plus de 3 360 899
+plus de 3 364 137
 
 Chapitre IV Dispositions finales et transitoires
 Art. 11 Clause abrogatoire
@@ -542,8 +542,11 @@ Entrée en vigueur
 01.01.2013
 
 30.10.2013
+15.10.2014
 
 01.01.2014
+01.01.2015
 
 Modifications :
 1. n.t. : 1, chap. III, 9 (tableau), 10/1 (tableau), 10/2 (tableau)
+2. n.t. : 1, chap. III, 9 (tableau), 10/1 (tableau), 10/2 (tableau)
