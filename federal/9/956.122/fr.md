@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/749"
 title: "Ordonnance du 15 octobre 2008 réglant la perception d'émoluments et de taxes par l'Autorité fédérale de surveillance des marchés financiers (Ordonnance sur les émoluments et les taxes de la FINMA, Oém-FINMA)"
 short: "Oém-FINMA"
 lang: "fr"
-version: "2013-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/749/20130301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-749-20130301-fr-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/749/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-749-20150101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ réglant la perception d’émoluments et de taxes par
 l’Autorité fédérale de surveillance des marchés financiers
 (Ordonnance sur les émoluments et les taxes de la FINMA,
 Oém-FINMA)
-du 15 octobre 2008 (Etat le 1er mars 2013)
+du 15 octobre 2008 (Etat le 1er janvier 2015)
 
 Le Conseil fédéral suisse,
 vu les art. 15 et 55 de la loi du 22 juin 2007 sur la surveillance des marchés
@@ -65,6 +65,7 @@ Répartition des coûts
 de surveillance suivants:
 a.3 domaine des grandes banques et des sociétés qui font partie du même groupe
 financier (art. 15, al. 2, let. a, LFINMA);
+
 RO 2008 5343
 1
 RS 956.1
@@ -106,10 +107,7 @@ f.
 domaine des intermédiaires financiers directement soumis (art. 15, al. 2,
 let. d, LFINMA);
 
-g.
-
-domaine des sociétés d’audit (art. 15, al. 2, let. e, LFINMA).
-
+g.6 …
 2 Elle répartit les coûts structurels entre les domaines de surveillance proportionnel-
 
 lement aux coûts qui leur sont directement imputés.
@@ -151,9 +149,9 @@ sollicite une prestation de la FINMA.
 
 pour les prestations de la FINMA dans le domaine de l’entraide administrative et
 judiciaire.
-
 4
 5
+6
 
 2
 
@@ -161,8 +159,10 @@ Introduite par le ch. I de l’O du 17 nov. 2010, en vigueur depuis le 1er janv.
 (RO 2010 5597).
 Introduite par le ch. I de l’O du 17 nov. 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 5597).
+Abrogée par le ch. 5 de l’annexe à l’O du 5 nov. 2014 sur les audits des marchés
+financiers, avec effet au 1er janv. 2015 (RO 2014 4295).
 
-Ordonnance sur les émoluments et les taxes de la FINMA
+O sur les émoluments et les taxes de la FINMA
 
 Art. 6
 
@@ -171,7 +171,7 @@ Art. 6
 Ordonnance générale sur les émoluments
 
 Les dispositions de l’ordonnance générale du 8 septembre 2004 sur les émoluments
-(OGEmol)6 sont applicables dans la mesure où la présente ordonnance ne contient
+(OGEmol)7 sont applicables dans la mesure où la présente ordonnance ne contient
 pas de réglementation spéciale.
 Art. 7
 
@@ -180,7 +180,7 @@ Débours
 1 Sont également considérés comme coûts les débours résultant des publications
 
 prescrites par la loi ou ordonnées par la FINMA.
-2 Les reproductions sont soumises aux tarifs fixés dans l’annexe.7
+2 Les reproductions sont soumises aux tarifs fixés dans l’annexe.8
 
 Art. 8
 
@@ -217,11 +217,11 @@ Facturation et décision d’émolument pour les procédures
 de surveillance
 
 Lorsqu’une procédure de surveillance s’achève sans décision, la facturation et la
-décision d’émolument sont régies par l’art. 11 de l’OGEmol8.
+décision d’émolument sont régies par l’art. 11 de l’OGEmol9.
 
-6
 7
 8
+9
 
 RS 172.041.1
 Introduit par le ch. I de l’O du 21 nov. 2012, en vigueur depuis le 1er janv. 2013
@@ -252,7 +252,7 @@ FINMA.
 2 La taxe de surveillance est perçue par domaine de surveillance.
 3 Elle est calculée selon les charges encourues par la FINMA sur l’ensemble de
 
-l’année précédant l’année de taxation et les réserves à constituer. 9
+l’année précédant l’année de taxation et les réserves à constituer. 10
 Art. 12
 
 Taxe de base et taxe complémentaire
@@ -260,10 +260,10 @@ Taxe de base et taxe complémentaire
 1 La taxe de surveillance comprend, dans tous les domaines de surveillance, une taxe
 
 de base fixe et une taxe complémentaire variable, à l’exception des intermédiaires
-d’assurance non liés.10
+d’assurance non liés.11
 2 La taxe complémentaire couvre les coûts qui ne sont pas couverts par les recettes
 de la taxe de base.
-3 …11
+3 …12
 
 Art. 13
 
@@ -276,7 +276,7 @@ reconnaissance et prend fin lors de son retrait ou de la libération de la surve
 
 l’assujettissement ne débute pas ou ne prend pas fin en même temps que
 l’exercice comptable, la taxe est versée au pro rata du temps.
-Art. 1412
+Art. 1413
 
 Perception de la taxe
 
@@ -290,10 +290,10 @@ nuels.
 
 correspondant est reporté à compte nouveau par domaine de surveillance.
 
-9
 10
 11
 12
+13
 
 4
 
@@ -305,7 +305,7 @@ Abrogé par le ch. I de l’O du 25 mars 2009, avec effet au 1er janv. 2009 (RO 
 Nouvelle teneur selon le ch. I de l’O du 17 nov. 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 5597).
 
-Ordonnance sur les émoluments et les taxes de la FINMA
+O sur les émoluments et les taxes de la FINMA
 
 Art. 15
 
@@ -321,9 +321,9 @@ tible de recours.
 
 le sursis et la prescription se fondent sur les dispositions de
 
-l’OGEmol13.
+l’OGEmol14.
 
-Section 214
+Section 215
 Grandes banques, autres banques et négociants en valeurs mobilières et
 bourses
 Art. 16
@@ -332,9 +332,10 @@ Taxe de base
 
 1 La taxe de base annuelle s’élève à:
 
-13
 14
 15
+16
+17
 
 a.
 
@@ -349,7 +350,9 @@ b.
 dans le domaine des autres banques et négociants en valeurs mobilières:
 1. 15 000 francs par banque et par centrale d’émission de lettres de gage,
 2. 10 000 francs par négociant en valeurs mobilières,
-3. 150 000 francs à titre forfaitaire pour l’ensemble du groupe Raiffeisen;
+3.16 150 000 francs à titre forfaitaire pour plus de dix banques et négociants
+en valeurs mobilières constitués en groupe conformément à l’art. 17,
+let. a, de l’ordonnance du 30 avril 2014 sur les banques (OB)17.
 
 c.
 
@@ -360,14 +363,13 @@ dans le domaine des bourses :
 50 millions de francs,
 3. 25 000 francs par bourse dont le total du bilan est inférieur à 25 millions de francs,
 4. 10 000 francs par organisation analogue à une bourse,
-5.15 300 000 francs par institution exploitant un système de trafic de paiements ou de règlement des valeurs mobilières dont le total du bilan
-s’élève au moins à 50 millions de francs,
 
 RS 172.041.1
 Nouvelle teneur selon le ch. I de l’O du 17 nov. 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 5597).
-Nouvelle teneur selon le ch. I de l’O du 21 nov. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6915).
+Nouvelle teneur selon le ch. 5 de l’annexe à l’O du 5 nov. 2014 sur les audits des marchés
+financiers, en vigueur depuis le 1er janv. 2015 (RO 2014 4295).
+RS 952.02
 
 5
 
@@ -375,7 +377,9 @@ Nouvelle teneur selon le ch. I de l’O du 21 nov. 2012, en vigueur depuis le 1e
 
 Surveillance des marchés financiers
 
-6.16 100 000 francs par institution exploitant un système de trafic de paiements ou de règlement des valeurs mobilières dont le total du bilan est
+5.18 300 000 francs par institution exploitant un système de trafic de paiements ou de règlement des valeurs mobilières dont le total du bilan
+s’élève au moins à 50 millions de francs,
+6.19 100 000 francs par institution exploitant un système de trafic de paiements ou de règlement des valeurs mobilières dont le total du bilan est
 inférieur à 50 millions de francs.
 2 Les centrales d’émission de lettres de gage et les institutions exploitant un système
 
@@ -415,8 +419,25 @@ l’année qui précède l’année de taxation.
 
 valeurs mobilières est fixée en fonction des résultats de l’année qui précède l’année
 de taxation, qui doivent être communiqués à la bourse conformément à l’ordonnance
-de la FINMA du 25 octobre 2008 sur les bourses (OBVM-CFB)17.
+de la FINMA du 25 octobre 2008 sur les bourses (OBVM-CFB)20.
+
+18
+19
+20
+
+6
+
+Nouvelle teneur selon le ch. I de l’O du 21 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6915).
+Introduit par le ch. I de l’O du 21 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6915).
+RS 954.193
+
+O sur les émoluments et les taxes de la FINMA
+
 Art. 19
+
+956.122
 
 Assujettis étrangers
 
@@ -425,17 +446,6 @@ une bourse et institutions exploitant un système de trafic des paiements ou rè
 des valeurs mobilières étrangers ne sont astreints au paiement de la taxe de base et
 de la taxe complémentaire que s’ils exploitent une succursale en Suisse.
 
-16
-17
-
-6
-
-Introduit par le ch. I de l’O du 21 nov. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6915).
-RS 954.193
-
-Ordonnance sur les émoluments et les taxes de la FINMA
-
 Section 3
 
 Placements collectifs de capitaux
@@ -443,8 +453,6 @@ Placements collectifs de capitaux
 Art. 20
 
 Taxe de base
-
-956.122
 
 1 La taxe de base annuelle s’élève à:
 
@@ -495,26 +503,24 @@ soumis à la surveillance de la FINMA:
 s’élève au moins à 50 millions de francs,
 2. 10 000 francs par gestionnaire de placements dont le produit brut se
 situe entre 5 et 50 millions de francs,
-3. 5000 francs par gestionnaire de placements dont le produit brut est inférieur à 5 millions de francs;
-
-h.
-
-5000 francs pour les banques dépositaires de placements collectifs suisses.18
-
-2 La taxe de base concernant les placements collectifs suisses est payée par:
-
-a.
-18
-
-la direction de fonds pour les fonds de placement qu’elle gère;
-Nouvelle teneur selon le ch. I de l’O du 21 nov. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6915).
 
 7
 
 956.122
+3.
+h.
 
 Surveillance des marchés financiers
+
+5000 francs par gestionnaire de placements dont le produit brut est inférieur à 5 millions de francs;
+
+5000 francs pour les banques dépositaires de placements collectifs suisses.21
+
+2 La taxe de base concernant les placements collectifs suisses est payée par:
+
+a.
+
+la direction de fonds pour les fonds de placement qu’elle gère;
 
 b.
 
@@ -531,11 +537,11 @@ la SICAF.
 3 La taxe de base concernant les placements collectifs étrangers est payée par le
 
 représentant (art. 123, al. 1, de la loi du 23 juin 2006 sur les placements collectifs,
-LPCC19). Lorsque plusieurs représentants sont désignés pour un placement collectif
+LPCC22). Lorsque plusieurs représentants sont désignés pour un placement collectif
 étranger, ceux-ci en répondent solidairement.
 4 Le produit brut comprend la totalité des rémunérations telles que les honoraires et
 
-les commissions.20
+les commissions.23
 Art. 21
 
 Taxe complémentaire
@@ -550,7 +556,7 @@ b.
 
 par les directions de fonds, les gestionnaires de placements collectifs, les
 SICAV autogérées et les banques dépositaires de placements collectifs
-suisses.21
+suisses.24
 
 2 La taxe complémentaire pour les placements collectifs suisses est payée par:
 
@@ -570,24 +576,23 @@ d.
 
 la SICAF.
 
-Art. 2222
+Art. 2225
 
 Taxe complémentaire applicable aux placements collectifs suisses
 
 1 Pour le calcul de la taxe complémentaire applicable aux placements collectifs
 
 suisses, est déterminante la fortune gérée (fortune nette) telle qu’elle est communiquée à la BNS avec état le 31 décembre de l’année qui précède l’année de taxation.
-2 La taxe complémentaire s’élève à 50 000 francs au maximum. Cette limite vaut
-
-pour chaque compartiment des fonds ombrelle.
-
-19
-20
 21
 22
+23
+24
+25
 
 8
 
+Nouvelle teneur selon le ch. I de l’O du 21 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6915).
 RS 951.31
 Introduit par le ch. I de l’O du 21 nov. 2012, en vigueur depuis le 1er janv. 2013
 (RO 2012 6915).
@@ -596,11 +601,14 @@ Nouvelle teneur selon le ch. I de l’O du 21 nov. 2012, en vigueur depuis le 1e
 Nouvelle teneur selon le ch. I de l’O du 21 nov. 2012, en vigueur depuis le 1er janv. 2013
 (RO 2012 6915).
 
-Ordonnance sur les émoluments et les taxes de la FINMA
-
-Art. 2323
+O sur les émoluments et les taxes de la FINMA
 
 956.122
+
+2 La taxe complémentaire s’élève à 50 000 francs au maximum. Cette limite vaut
+
+pour chaque compartiment des fonds ombrelle.
+Art. 2326
 
 Taxe complémentaire applicable aux directions de fonds,
 aux gestionnaires de placements collectifs, aux SICAV autogérées
@@ -636,7 +644,7 @@ a.
 b.
 
 1500 francs par caisse-maladie soumise à la surveillance de la FINMA selon
-la loi du 17 décembre 2004 sur la surveillance des assurances (LSA)24;
+la loi du 17 décembre 2004 sur la surveillance des assurances (LSA)27;
 
 c.
 
@@ -654,17 +662,11 @@ comptes annuels approuvés de l’assujetti.
 3 La taxe de base des groupes d’assurance et des conglomérats d’assurance est payée
 
 par l’entreprise qui est désignée comme interlocutrice selon l’art. 191, al. 3, de
-l’ordonnance du 9 novembre 2005 sur la surveillance (OS)25.
-Art. 25
+l’ordonnance du 9 novembre 2005 sur la surveillance (OS)28.
 
-Taxe complémentaire
-
-1 Le montant financé par la taxe complémentaire est couvert à raison de quatre
-
-cinquièmes par les entreprises d’assurance et les caisses-maladie soumises à la
-23
-24
-25
+26
+27
+28
 
 Nouvelle teneur selon le ch. I de l’O du 21 nov. 2012, en vigueur depuis le 1er janv. 2013
 (RO 2012 6915).
@@ -674,27 +676,34 @@ RS 961.011
 9
 
 956.122
+Art. 25
 
 Surveillance des marchés financiers
 
-surveillance de la FINMA conformément à la LSA26, et d’un cinquième par les
-groupes d’assurance et les conglomérats d’assurance. 27
+Taxe complémentaire
+
+1 Le montant financé par la taxe complémentaire est couvert à raison de quatre
+
+cinquièmes par les entreprises d’assurance et les caisses-maladie soumises à la
+surveillance de la FINMA conformément à la LSA29, et d’un cinquième par les
+groupes d’assurance et les conglomérats d’assurance. 30
 1bis Les entreprises d’assurance et les caisses-maladie paient une taxe complémentaire lorsque leurs primes encaissées dépassent le plafond fixé par la FINMA selon
-l’art. 24, al. 2. 28
+l’art. 24, al. 2. 31
 2 Les taxes complémentaires à payer par une entreprise d’assurance ou par une
 
 caisse-maladie sont calculées en fonction du montant des primes encaissées par cette
-entreprise par rapport au total des primes encaissées. Le calcul est basé sur les comptes annuels approuvés de l’année qui précède l’année de taxation.
+entreprise par rapport au total des primes encaissées. Le calcul est basé sur les
+comptes annuels approuvés de l’année qui précède l’année de taxation.
 3 Le montant déterminant des primes encaissées est constitué par:
 
-a.29 pour les entreprises d’assurance qui exercent leur activité en matière d’assurance directe:
+a.32 pour les entreprises d’assurance qui exercent leur activité en matière d’assurance directe:
 1. les primes provenant de l’assurance directe exercée en Suisse, sous
 déduction des opérations cédées,
 2. les primes provenant de l’assurance directe que l’entreprise excerce à
 l’étranger à partir de la Suisse (libre prestation de services), sous déduction des opérations cédées, et
 3. les primes provenant de l’assurance directe à l’étranger exercée par
 l’intermédiaire d’une succursale à l’étranger, sous déduction des opérations cédées;
-b.30 pour les entreprises d’assurance suisses qui exercent leur activité en matière
+b.33 pour les entreprises d’assurance suisses qui exercent leur activité en matière
 de réassurance: un cinquième des primes provenant de la réassurance, sous
 déduction des rétrocessions;
 c.
@@ -708,16 +717,12 @@ d’assurance est calculée en fonction de sa part aux primes brutes encaissées
 d’assurance soumis à la surveillance suisse des assurances. Les comptes annuels
 consolidés de l’année qui précède l’année de taxation et publiés constituent la base
 de calcul.
-5 Est assujettie à la taxe complémentaire des groupes d’assurance et des conglomé-
 
-rats d’assurance l’entreprise qui est désignée comme interlocutrice selon l’art. 191,
-al. 3, de l’OS31.
-26
-27
-28
 29
 30
 31
+32
+33
 
 10
 
@@ -730,18 +735,22 @@ Nouvelle teneur selon le ch. I de l’O du 21 nov. 2012, en vigueur depuis le 1e
 (RO 2012 6915).
 Nouvelle teneur selon le ch. I de l’O du 21 nov. 2012, en vigueur depuis le 1er janv. 2013
 (RO 2012 6915).
-RS 961.011
 
-Ordonnance sur les émoluments et les taxes de la FINMA
-
-Art. 26
+O sur les émoluments et les taxes de la FINMA
 
 956.122
+
+5 Est assujettie à la taxe complémentaire des groupes d’assurance et des conglomé-
+
+rats d’assurance l’entreprise qui est désignée comme interlocutrice selon l’art. 191,
+al. 3, de l’OS34.
+Art. 26
 
 Coûts des intermédiaires liés à une entreprise d’assurance
 
 Les coûts encourus au titre des intermédiaires liés à une entreprise d’assurance selon
-l’art. 43, al. 2, LSA32 sont pris en charge par les entreprises d’assurance et les caisses-maladie.
+l’art. 43, al. 2, LSA35 sont pris en charge par les entreprises d’assurance et les
+caisses-maladie.
 
 Section 5
 
@@ -750,11 +759,11 @@ Intermédiaires non liés à une entreprise d’assurance
 Art. 27
 1 Les intermédiaires non liés à une entreprise d’assurance paient une taxe de base
 
-annuelle par inscription au registre. 33
+annuelle par inscription au registre. 36
 1bis La taxe de base est calculée de manière à ce que son total couvre l’ensemble des
 
 coûts du domaine de surveillance des intermédiaires non liés à une entreprise
-d’assurance. Elle est répartie à parts égales sur toutes les inscriptions au registre.34
+d’assurance. Elle est répartie à parts égales sur toutes les inscriptions au registre.37
 2 Sont déterminantes les inscriptions au registre au 31 décembre de l’année qui
 
 précède l’année de taxation.
@@ -763,7 +772,7 @@ Section 6
 
 Organismes d’autorégulation
 
-Art. 2835
+Art. 2838
 
 Taxe de base
 
@@ -781,17 +790,13 @@ nombre d’intermédiaires financiers affiliés à l’organisme d’autorégula
 calculée en fonction de sa part à la somme des produits bruts de tous les organismes
 d’autorégulation et de sa part au nombre de tous les intermédiaires financiers qui
 sont affiliés à un organisme d’autorégulation.
-Art. 30
-
-Nombre d’intermédiaires financiers affiliés
-
-Le nombre d’intermédiaires financiers affiliés à un organisme d’autorégulation est
-déterminé au 31 décembre de l’année qui précède l’année de taxation.
-32
-33
 34
 35
+36
+37
+38
 
+RS 961.011
 RS 961.01
 Nouvelle teneur selon le ch. I de l’O du 17 nov. 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 5597).
@@ -803,15 +808,21 @@ Nouvelle teneur selon le ch. I de l’O du 25 mars 2009, en vigueur depuis le 1e
 11
 
 956.122
-Art. 31
+Art. 30
 
 Surveillance des marchés financiers
+
+Nombre d’intermédiaires financiers affiliés
+
+Le nombre d’intermédiaires financiers affiliés à un organisme d’autorégulation est
+déterminé au 31 décembre de l’année qui précède l’année de taxation.
+Art. 31
 
 Produit brut
 
 1 Le produit brut comprend le chiffre d’affaires résultant des ventes et des presta-
 
-tions de services selon l’art. 663 du code des obligations (CO)36, déduction faite des
+tions de services selon l’art. 663 du code des obligations (CO)39, déduction faite des
 revenus provenant:
 a.
 
@@ -820,7 +831,7 @@ des cours de formation proposés par l’organisme d’autorégulation;
 b.
 
 des révisions selon la loi du 10 octobre 1997 sur le blanchiment d’argent
-(LBA)37;
+(LBA)40;
 
 c.
 
@@ -829,9 +840,9 @@ des amendes et des peines conventionnelles.
 2 Est déterminant le résultat des comptes annuels de l’année qui précède l’année de
 
 taxation.
-3 S’agissant des organismes d’autorégulation intégrés dans les structures commercia-
+3 S’agissant des organismes d’autorégulation intégrés dans les structures commer-
 
-les d’une association professionnelle ou d’une entreprise et qui ne tiennent pas de
+ciales d’une association professionnelle ou d’une entreprise et qui ne tiennent pas de
 comptabilité indépendante, on tient compte des dépenses brutes en lieu et place du
 produit brut pour le calcul de la taxe de surveillance.
 
@@ -856,15 +867,13 @@ par la taxe complémentaire sur le produit brut et d’un quart par la taxe comp
 est calculée sur la base de sa part à la somme des produits bruts de tous les intermédiaires directement soumis ainsi que de sa part au nombre total des relations
 d’affaires durables de tous les intermédiaires financiers directement soumis.
 2bis Le nombre des relations d’affaires durables est déterminé le 31 décembre de
-l’année qui précède l’année de taxation. 38
+l’année qui précède l’année de taxation. 41
 3 La taxe complémentaire d’un intermédiaire financier directement soumis s’élève
 
-au maximum à 20 000 francs.39
-
-36
-37
-38
+au maximum à 20 000 francs.42
 39
+40
+41
 
 12
 
@@ -872,17 +881,15 @@ RS 220
 RS 955.0
 Introduit par le ch. I de l’O du 25 mars 2009, en vigueur depuis le 1er janv. 2009
 (RO 2009 1559).
-Nouvelle teneur selon le ch. I de l’O du 21 nov. 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6915).
 
-Ordonnance sur les émoluments et les taxes de la FINMA
+O sur les émoluments et les taxes de la FINMA
 
 956.122
 
 Art. 34 Produit brut
 1 Le produit brut comprend le chiffre d’affaires résultant des ventes et des presta-
 
-tions de services selon l’art. 663 CO40 réalisé par des activités soumises à la surveillance de la LBA41. Est déterminant le produit brut sans réductions sur ventes.
+tions de services selon l’art. 663 CO43 réalisé par des activités soumises à la surveillance de la LBA44. Est déterminant le produit brut sans réductions sur ventes.
 2 S’agissant des entreprises commerciales, est déterminant le bénéfice brut. Il com-
 
 prend le produit de la vente après déduction des prix d’acquisition, sans autres
@@ -893,75 +900,9 @@ taxation.
 
 Section 8
 
-Sociétés d’audit
+…
 
-Art. 3542
-
-Taxe de base
-
-1 La taxe de base annuelle pour les sociétés d’audit s’élève à:
-
-a.
-
-3000 francs pour les sociétés qui effectuent des audits dans le domaine des
-banques et des bourses selon l’art. 3, al. 1, let. a;
-
-b.
-
-3000 francs pour les sociétés qui effectuent des audits dans le domaine des
-placements collectifs selon l’art. 3, al. 1, let. b;
-
-c.
-
-3000 francs pour les sociétés qui effectuent des audits dans le domaine des
-assurances selon l’art. 3, al. 1, let. c.
-
-2 Les sociétés d’audit qui sont agréées pour des audits dans plusieurs domaines de
-
-surveillance selon l’art. 3, al. 1 paient la taxe de base pour chaque domaine.
-Art. 36
-
-Taxe complémentaire
-
-1 Les sociétés d’audit paient la taxe complémentaire en fonction des honoraires de
-
-révision perçus par rapport à la somme des honoraires de révision de toutes les
-sociétés d’audit. Les honoraires de révision des sociétés d’audit dont le chiffre
-d’affaires d’honoraires ne dépasse pas 5 millions de francs ne sont pas pris en compte dans le calcul de la somme totale des honoraires de révision. 43
-2 Pour le calcul de la taxe complémentaire, les honoraires de révision réalisés dans
-
-les domaines de surveillance selon l’art. 3, al. 1, let. a à c, selon les comptes annuels
-approuvés de l’année qui précède l’année de taxation sont déterminants. 44
-
-40
-41
-42
-43
-44
-
-RS 220
-RS 955.0
-Nouvelle teneur selon le ch. I de l’O du 25 mars 2009, en vigueur depuis le 1er janv. 2009
-(RO 2009 1559).
-Nouvelle teneur selon le ch. I de l’O du 25 mars 2009, en vigueur depuis le 1er janv. 2009
-(RO 2009 1559).
-Nouvelle teneur selon le ch. I de l’O du 25 mars 2009, en vigueur depuis le 1er janv. 2009
-(RO 2009 1559).
-
-13
-
-956.122
-
-Surveillance des marchés financiers
-
-3 Les sociétés d’audit annoncent à la FINMA, dans un délai de neuf mois après leurs
-
-derniers comptes approuvés, les honoraires de révision qu’elles ont perçus dans les
-domaines de surveillance cités à l’art. 3.
-4 Les
-
-sociétés d’audit dont le chiffre d’affaires d’honoraires ne dépasse pas
-5 millions de francs ne paient pas de taxe complémentaire.
+Art. 35 et 3645
 
 Chapitre 4
 
@@ -983,41 +924,66 @@ Abrogation et modification du droit en vigueur
 a.
 
 l’ordonnance du 2 décembre 1996 réglant la perception de taxes et
-d’émoluments par la Commission fédérale des banques45;
+d’émoluments par la Commission fédérale des banques46;
 
 b.
 
 l’ordonnance du 26 octobre 2005 sur la taxe de surveillance et les émoluments de l’Autorité de contrôle en matière de lutte contre le blanchiment
-d’argent46.
+d’argent47.
 
-2 …47
+2 …48
+42
+43
+44
+45
+46
+47
+48
 
+Nouvelle teneur selon le ch. I de l’O du 21 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6915).
+RS 220
+RS 955.0
+Abrogés par le ch. 5 de l’annexe à l’O du 5 nov. 2014 sur les audits des marchés
+financiers, avec effet au 1er janv. 2015 (RO 2014 4295).
+[RO 1997 38, 2003 3701, 2006 4307 annexe 7 ch. 3 5343]
+[RO 2005 5047]
+La mod. peut être consultée au RO 2008 5343.
+
+13
+
+956.122
 Art. 39
+
+Surveillance des marchés financiers
 
 Disposition transitoire
 
 Le droit en vigueur s’applique pour la perception des émoluments dans les procédures en cours au moment de l’entrée en vigueur de la présente ordonnance.
+Art. 39a49
+
+Disposition transitoire de la modification du 5 novembre 2014
+
+Le droit en vigueur s’applique jusqu’au 31 décembre 2015 pour la perception de
+taxes complémentaires auprès des sociétés d’audit.
 Art. 40
 
 Entrée en vigueur
 
 La présente modification entre en vigueur le 1er janvier 2009.
 
-45
-46
-47
+49
 
 14
 
-[RO 1997 38, 2003 3701, 2006 4307 annexe 7 ch. 3 5343]
-[RO 2005 5047]
-La modification peut être consultée au RO 2008 5343.
+Introduit par le ch. 5 de l’annexe à l’O du 5 nov. 2014 sur les audits des marchés
+financiers, en vigueur depuis le 1er janv. 2015 (RO 2014 4295).
 
 956.122
 
-Ordonnance sur les émoluments et les taxes de la FINMA
+O sur les émoluments et les taxes de la FINMA
 
-Annexe48
+Annexe50
 (art. 7, al. 2, et 8, al. 1)
 
 Tarifs-cadres et débours
@@ -1032,8 +998,8 @@ Domaine des banques et des bourses
 Décision concernant l’octroi d’une autorisation en tant
 que banque, négociant, bourse ou organisation analogue
 à une bourse (art. 2 et 3 de la loi du 8 nov. 1934 sur
-les banques, LB49; art. 3 et 10 de la loi du 24 mars 1995
-sur les bourses, LBVM50)
+les banques, LB51; art. 3 et 10 de la loi du 24 mars 1995
+sur les bourses, LBVM52)
 
 5 000–50 000
 
@@ -1047,7 +1013,7 @@ art. 10, al. 6, LBVM)
 
 Décision sur la reconnaissance d’une agence de notation
 (art. 6, al. 1, de l’O du 1er juin 2012 sur les fonds propres,
-OFR51)
+OFR53)
 
 5 000–30 000
 
@@ -1060,11 +1026,7 @@ qu’agence de notation (art. 6, al. 3, OFR)
 
 1.5
 
-Décision sur le choix de la société d’audit et le changement de société d’audit pour une banque, un négociant,
-une bourse ou une organisation analogue à une bourse
-(art. 25, al. 2, LFINMA)
-
-3 000–30 000
+…
 
 1.6
 
@@ -1076,12 +1038,16 @@ LBVM)
 
 500–10 000
 
+1.7
+
 Décision en relation avec des demandes de décision
 préalable, de dérogation ou d’assouplissement
 concernant la publicité de participations, selon les art. 20
 et 21 LBVM
 
 3 000–30 000
+
+1.8
 
 Procédure en relation avec la cessation volontaire
 de l’activité de l’entreprise (art. 37 LFINMA)
@@ -1090,19 +1056,16 @@ de l’activité de l’entreprise (art. 37 LFINMA)
 
 1.2
 
-1.7
-
-1.8
-
-48
-
-49
 50
+
 51
+52
+53
 
 Nouvelle teneur selon le ch. II de l’O du 21 nov. 2012 (RO 2012 6915). Mise à jour selon
-le ch. 1 de l’annexe à l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013
-(RO 2013 607)
+le ch. 1 de l’annexe à l’O du 13 fév. 2013 (RO 2013 607) et le ch. 5 de l’annexe à l’O du
+5 nov. 2014 sur les audits des marchés financiers, en vigueur depuis le 1er janv. 2015
+(RO 2014 4295).
 RS 952.0
 RS 954.1
 RS 952.03
@@ -1124,7 +1087,7 @@ Domaine des placements collectifs de capitaux
 Décision concernant l’octroi d’une autorisation en tant
 que direction de fonds, SICAV, société en commandite de
 placements collectifs, SICAF, gestionnaire de placements
-collectifs, ou banque dépositaire (art. 13 LPCC52)
+collectifs, ou banque dépositaire (art. 13 LPCC54)
 
 4 000–40 000
 
@@ -1194,13 +1157,13 @@ chargés des estimations pour les fonds immobiliers
 
 1 000– 5 000
 
-52
+54
 
 16
 
 RS 951.31
 
-Ordonnance sur les émoluments et les taxes de la FINMA
+O sur les émoluments et les taxes de la FINMA
 
 956.122
 
@@ -1208,9 +1171,7 @@ francs
 
 2.10
 
-Décision sur le choix de la société d’audit et le changement de société d’audit (art. 25, al. 2, LFINMA)
-
-3 000–30 000
+…
 
 2.11
 
@@ -1226,7 +1187,7 @@ Domaine des entreprises d’assurance
 3.1
 
 Décision concernant l’octroi de l’autorisation d’exercer
-l’activité d’assurance (art. 3, al. 1, et art. 4 LSA53)
+l’activité d’assurance (art. 3, al. 1, et art. 4 LSA55)
 
 5 000–50 000
 
@@ -1238,8 +1199,6 @@ art. 4 LSA)
 
 2 000–10 000
 
-3.3
-
 Décision concernant l’approbation des tarifs et conditions
 générales (art. 4, al. 2, let. r, LSA)
 
@@ -1249,8 +1208,8 @@ générales (art. 4, al. 2, let. r, LSA)
 
 Décision concernant l’approbation des valeurs de règlement dans l’assurance-vie en dehors de la prévoyance
 professionnelle, par valeur de règlement (art. 91, al. 2,
-de la loi du 2 avril 1908 sur le contrat d’assurance, LCA54
-et art. 127 OS55)
+de la loi du 2 avril 1908 sur le contrat d’assurance, LCA56
+et art. 127 OS57)
 
 500– 5 000
 
@@ -1260,8 +1219,6 @@ Décision concernant l’approbation des valeurs de règlement dans le cadre de 
 (art. 91, al. 2, LCA et art. 127 OS)
 
 1 000–12 000
-
-3.6
 
 Décision concernant les participations et les transferts
 ainsi que les modifications du plan d’exploitation en
@@ -1280,11 +1237,12 @@ OS)
 
 500–12 500
 
+3.8
+
 Décisions en relation avec la fortune liée et les prescriptions de placement (art. 70 à 95 OS)
 
 500–12 500
 
-3.8
 3.9
 
 Contrôles sur place et inspections sollicitées par
@@ -1303,9 +1261,13 @@ Mesures conservatoires (art. 51 ss LSA)
 Décisions en relation avec la cessation volontaire
 de l’activité de l’entreprise (art. 60 LSA)
 
-53
-54
+3.3
+
+3.6
+
 55
+56
+57
 
 500–10 000
 
@@ -1328,8 +1290,7 @@ Attestations de solvabilité et autres attestations
 
 3.13
 
-Mandats de contrôle à des organes de révision et à
-des tiers (art. 29, al. 3, et 46, al. 2, LSA)
+…
 
 3.14
 
@@ -1346,19 +1307,22 @@ Inscription dans le registre, par personne physique
 
 300– 3 000
 
-4.2
-
 Inscription dans le registre, par personne morale
 (art. 43, al. 1, LSA)
 
 300– 3 000
+
+4.2
+
+300– 1 000
+1 000–10 000
 
 4.3
 
 Intervention en cas d’activité d’intermédiaire prohibée
 (art. 41 et 51, al. 2, let. g, LSA; ac. du 19 déc. 1996 sur
 l’assurance directe et l’intermédiation en assurance entre
-la Confédération suisse et la Principauté de Liechtenstein56)
+la Confédération suisse et la Principauté de Liechtenstein58)
 
 500–10 000
 
@@ -1375,11 +1339,15 @@ Domaine des organismes d’autorégulation
 5.1
 
 Procédure de reconnaissance (art. 18, al. 1, let. a, et
-art. 24 ss LBA57)
+art. 24 ss LBA59)
+
+9 000–20 000
 
 5.2
 
 Mutations (art. 24, al. 1, let. a et c, et art. 24 s. LBA)
+
+200–10 000
 
 5.3
 
@@ -1390,12 +1358,6 @@ Révisions (art. 18, al. 1, let. b, et al. 2, LBA)
 Procédure en relation avec la cessation volontaire
 de l’activité de l’entreprise (art. 37 LFINMA)
 
-300– 1 000
-500– 5 000
-1 000–10 000
-
-9 000–20 000
-200–10 000
 3 000–30 000
 500– 5 000
 
@@ -1425,56 +1387,7 @@ de l’activité de l’entreprise (art. 37 LFINMA)
 
 7
 
-Domaine des sociétés d’audit
-
-7.1
-
-Agrément d’une société d’audit (art. 26, al. 1, LFINMA)
-
-56
-57
-
-18
-
-RS 0.961.514
-RS 955.0
-
-10 000–50 000
-
-Ordonnance sur les émoluments et les taxes de la FINMA
-
-956.122
-
-francs
-
-7.2
-
-Agrément d’une société d’audit pour l’audit des gestionnaires de placements collectifs ainsi que des représentants
-de placements collectifs étrangers (art. 26, al. 1,
-LFINMA)
-
-2 000–20 000
-
-7.3
-
-Agrément d’une société d’audit pour le contrôle selon
-l’art. 19b LBA
-
-1 000– 5 000
-
-7.4
-
-Agrément des auditeurs responsables (art. 26, al. 2,
-LFINMA)
-
-1 000–10 000
-
-7.5
-
-Agrément des auditeurs responsables pour l’audit des
-gestionnaires de placements collectifs et des représentants
-de placements collectifs étrangers (art. 26, al. 2,
-LFINMA)
+…
 
 8
 
@@ -1485,6 +1398,22 @@ Emoluments généraux
 Décision sur une demande selon l’art. 42 ou 43 LFINMA
 ou selon l’art. 38 LBVM
 
+58
+59
+
+18
+
+RS 0.961.514
+RS 955.0
+
+3 000–15 000
+
+O sur les émoluments et les taxes de la FINMA
+
+956.122
+
+francs
+
 9
 
 Débours
@@ -1492,10 +1421,6 @@ Débours
 9.1
 
 Les coûts pour la reproduction de documents (photocopie) s’élèvent à 20 centimes par page
-
-500– 5 000
-
-3 000–15 000
 
 19
 
