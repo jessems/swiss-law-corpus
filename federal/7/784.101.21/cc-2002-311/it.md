@@ -4,8 +4,8 @@ sr: "784.101.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/311"
 title: "Ordinanza dell'Ufficio federale delle comunicazioni del 14 giugno 2002 sugli impianti di telecomunicazione"
 lang: "it"
-version: "2014-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20140501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20140501-it-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20150101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sugli impianti di telecomunicazione
 
 784.101.21
 
-del 14 giugno 2002 (Stato 1° maggio 2014)
+del 14 giugno 2002 (Stato 1° gennaio 2015)
 
 L’Ufficio federale delle comunicazioni (UFCOM),
 visto l’articolo 31 capoversi 2 e 5 della legge del 30 aprile 19971
@@ -24,6 +24,7 @@ visti gli articoli 3, 7 capoverso 4, 9 capoverso 4, 11 capoverso 3, 16a capovers
 20a, 21 capoverso 4bis e 31 capoverso 1 dell’ordinanza del 14 giugno 20022 sugli
 impianti di telecomunicazione (OIT),3
 ordina:
+
 Art. 1
 
 Esigenze fondamentali e interfacce
@@ -42,14 +43,7 @@ sulla tecnologia CPL
 Le prescrizioni tecniche e amministrative concernenti l’installazione e l’esercizio di
 impianti terminali di telecomunicazione collegati per filo basati sulla tecnologia
 CPL conformemente all’articolo 5a OIT sono elencate nell’allegato 5.
-Art. 1b6
 
-Impianti di telecomunicazione che provocano interferenze
-nonché sistemi di localizzazione e di sorveglianza impiegati
-per garantire la sicurezza pubblica
-
-Per ottenere un’autorizzazione a offrire e a immettere in commercio impianti di
-telecomunicazione che provocano interferenze nonché sistemi di localizzazione e di
 RU 2002 2111
 1
 RS 784.10
@@ -63,16 +57,20 @@ RS 784.101.113
 5
 Introdotto dal n. I dell’O dell’UFCOM del 6 nov. 2009, in vigore dal 1° gen. 2010
 (RU 2009 5839).
-6
-Introdotto dal n. I dell’O dell’UFCOM del 26 nov. 2012, in vigore dal 1° gen. 2013
-(RU 2012 6565).
 
 1
 
 784.101.21
+Art. 1b6
 
 Telecomunicazioni
 
+Impianti di telecomunicazione che provocano interferenze
+nonché sistemi di localizzazione e di sorveglianza impiegati
+per garantire la sicurezza pubblica
+
+Per ottenere un’autorizzazione a offrire e a immettere in commercio impianti di
+telecomunicazione che provocano interferenze nonché sistemi di localizzazione e di
 sorveglianza impiegati per garantire la sicurezza pubblica, il richiedente deve
 disporre di un dirigente tecnico ai sensi dell’articolo 39 capoverso 2 dell’ordinanza
 del 9 marzo 20077 sulla gestione delle frequenze e sulle concessioni di radiocomunicazione (OGC). L’articolo 39 capoverso 3 OGC si applica per analogia.
@@ -137,21 +135,17 @@ l.
 il rapporto ciclico di emissione (duty cycle);
 
 m. il tipo d’antenna.10
-4 Se l’Ufficio federale delle comunicazioni (UFCOM)11 non dispone delle prescri-
 
-zioni, delle norme tecniche o delle altre specificazioni applicate, l’autore della
-notifica è tenuto a fornirgliele temporaneamente e gratuitamente.
-5 Il termine di cui all’articolo 9 capoverso 2 OIT decorre dal momento in cui l’autore
-della notifica ha fornito tutte le informazioni di cui ai capoversi 3 e 4.
-
+6
 7
 8
 9
 10
-11
 
 2
 
+Introdotto dal n. I dell’O dell’UFCOM del 26 nov. 2012, in vigore dal 1° gen. 2013
+(RU 2012 6565).
 RS 784.102.1
 Nuovo testo giusta il n. I dell’O dell’UFCOM del 30 nov. 2007, in vigore dal
 1° gen. 2008 (RU 2007 7081).
@@ -159,13 +153,15 @@ Nuovo testo giusta il n. I dell’O dell’UFCOM del 30 nov. 2007, in vigore dal
 1° gen. 2008 (RU 2007 7081).
 Nuovo testo giusta il n. I dell’O dell’UFCOM del 30 nov. 2007, in vigore dal
 1° gen. 2008 (RU 2007 7081).
-Nuova espr. giusta il n. I dell’O dell’UFCOM del 6 nov. 2009, in vigore dal 1° gen. 2010
-(RU 2009 5839). Di detta mod. è tenuto conto in tutto il presente testo.
 
 Impianti di telecomunicazione. O dell’UFCOM
 
 784.101.21
 
+4 Se l’Ufficio federale delle comunicazioni (UFCOM)11 non dispone delle prescrizioni, delle norme tecniche o delle altre specificazioni applicate, l’autore della
+notifica è tenuto a fornirgliele temporaneamente e gratuitamente.
+5 Il termine di cui all’articolo 9 capoverso 2 OIT decorre dal momento in cui l’autore
+della notifica ha fornito tutte le informazioni di cui ai capoversi 3 e 4.
 6 La notifica deve essere redatta in una delle lingue ufficiali della Svizzera o in
 
 inglese.
@@ -211,33 +207,32 @@ sono destinati ad essere collegati.
 
 l’impianto di telecomunicazione è offerto o messo in commercio. Nei luoghi bilingui
 devono essere redatte in entrambe le lingue ufficiali.14
-Art. 3a15
-
-Contrassegno di conformità
-
-È ammesso come contrassegno di conformità ai sensi dell’articolo 21 capoverso 1
-lettera e OIT:
-
+11
 12
 13
 14
-15
 
+Nuova espr. giusta il n. I dell’O dell’UFCOM del 6 nov. 2009, in vigore dal 1° gen. 2010
+(RU 2009 5839). Di detta mod. è tenuto conto in tutto il presente testo.
 Nuovo testo giusta il n. I dell’O dell’UFCOM del 28 apr. 2008, in vigore dal
 15 mag. 2008 (RU 2008 1907).
 Introdotto dal n. I dell’O dell’UFCOM del 28 apr. 2008, in vigore dal 15 mag. 2008
 (RU 2008 1907).
 Nuovo testo giusta il n. I dell’O dell’UFCOM del 30 nov. 2007, in vigore dal
 1° gen. 2008 (RU 2007 7081).
-Introdotto dal n. I dell’O dell’UFCOM del 28 apr. 2008, in vigore dal 15 mag. 2008
-(RU 2008 1907).
 
 3
 
 784.101.21
-a.
+Art. 3a15
 
 Telecomunicazioni
+
+Contrassegno di conformità
+
+È ammesso come contrassegno di conformità ai sensi dell’articolo 21 capoverso 1
+lettera e OIT:
+a.
 
 il contrassegno di conformità svizzero così come definito all’allegato 4
 numero 1; oppure
@@ -283,6 +278,24 @@ Art. 517
 Identificatori di categoria
 
 1 L’identificatore di categoria (art. 21 cpv. 1 lett. d OIT) è indicato come segue:
+
+15
+16
+17
+
+4
+
+Introdotto dal n. I dell’O dell’UFCOM del 28 apr. 2008, in vigore dal 15 mag. 2008
+(RU 2008 1907).
+Nuovo testo giusta il n. I dell’O dell’UFCOM del 17 ago. 2009, in vigore dal 1° set. 2010
+(RU 2009 4229).
+Nuovo testo giusta il n. I dell’O dell’UFCOM del 28 apr. 2008, in vigore dal
+15 mag. 2008 (RU 2008 1907).
+
+784.101.21
+
+Impianti di telecomunicazione. O dell’UFCOM
+
 Categoria
 
 Identificatore
@@ -291,25 +304,11 @@ Impianti di radiocomunicazione il cui esercizio è
 vietato, sottostà a restrizioni, concessione o autorizzazione:
 Altri impianti:
 
-16
-17
-
-4
-
 Nessuno
-
-Nuovo testo giusta il n. I dell’O dell’UFCOM del 17 ago. 2009, in vigore dal 1° set. 2010
-(RU 2009 4229).
-Nuovo testo giusta il n. I dell’O dell’UFCOM del 28 apr. 2008, in vigore dal
-15 mag. 2008 (RU 2008 1907).
-
-Impianti di telecomunicazione. O dell’UFCOM
-
-784.101.21
 
 2 L’identificatore di categoria deve accompagnare il contrassegno di conformità e
 
-avere la stessa altezza.18
+avere la stessa altezza di quest’ultimo, pari ad almeno 5 mm.18
 Art. 6
 
 Consegna di impianti di telecomunicazione
@@ -338,37 +337,35 @@ e 2 deve conservare la ricevuta per due anni.
 5 Chiunque cede impianti di cui all’articolo 6 capoverso 4 OIT deve conservare per
 
 cinque anni le pezze giustificative dell’immissione in commercio, in particolare bolletta di consegna e fattura.21
-Art. 6a22
-
-Messa in servizio ed esercizio di impianti di telecomunicazione usati
-
-Gli impianti di telecomunicazione usati, per i quali sono state modificate sostanzialmente le norme tecniche applicabili (art. 20a OIT) e le prescrizioni sulla loro
-messa in servizio ed esercizio, sono elencati nell’allegato 3.
 
 18
+
 19
 20
 21
 
-22
-
-Introdotto dal n. I dell’O dell’UFCOM del 7 apr. 2011, in vigore dal 1° mag. 2011
-(RU 2011 1391).
+Introdotto dal n. I dell’O dell’UFCOM del 7 apr. 2011 (RU 2011 1391). Nuovo testo
+giusta il n. I dell’O dell’UFCOM del 24 nov. 2014, in vigore dal 1° gen. 2015
+(RU 2014 4357).
 Nuovo testo giusta il n. I dell’O dell’UFCOM del 17 ago. 2009, in vigore dal 1° set. 2010
 (RU 2009 4229).
 RS 784.102.1
 Introdotto dal n. I dell’O dell’UFCOM del 15 dic. 2003 (RU 2003 5193). Nuovo
 testo giusta il n. I dell’O dell’UFCOM del 9 mar. 2007, in vigore dal 1° apr. 2007
 (RU 2007 1001).
-Introdotto dal n. I dell’O dell’UFCOM del 9 mar. 2007, in vigore dal 1° apr. 2007
-(RU 2007 1001).
 
 5
 
 784.101.21
-Art. 723
+Art. 6a22
 
 Telecomunicazioni
+
+Messa in servizio ed esercizio di impianti di telecomunicazione usati
+
+Gli impianti di telecomunicazione usati, per i quali sono state modificate sostanzialmente le norme tecniche applicabili (art. 20a OIT) e le prescrizioni sulla loro
+messa in servizio ed esercizio, sono elencati nell’allegato 3.
+Art. 723
 
 Disposizioni applicabili nel caso di modifica delle norme tecniche
 definite dall’UFCOM
@@ -405,26 +402,27 @@ Se l’UFCOM decide che le esigenze fondamentali supplementari di cui all’arti
 capoverso 4 OIT sono applicabili, gli impianti di telecomunicazione in questione
 possono, salvo disposizioni contrarie, essere ancora offerti e immessi in commercio
 senza soddisfare le nuove esigenze fondamentali per un periodo di un anno a decorrere dall’entrata in vigore della decisione.
+
+22
+23
+
+6
+
+Introdotto dal n. I dell’O dell’UFCOM del 9 mar. 2007, in vigore dal 1° apr. 2007
+(RU 2007 1001).
+Nuovo testo giusta il n. I dell’O dell’UFCOM del 7 apr. 2011, in vigore dal 1° mag. 2011
+(RU 2011 1391).
+
+Impianti di telecomunicazione. O dell’UFCOM
+
 Art. 9
+
+784.101.21
 
 Diritto previgente: abrogazione
 
 L’ordinanza dell’Ufficio federale delle comunicazioni del 9 dicembre 199724 sugli
 impianti di telecomunicazione è abrogata.
-
-23
-24
-
-6
-
-Nuovo testo giusta il n. I dell’O dell’UFCOM del 7 apr. 2011, in vigore dal 1° mag. 2011
-(RU 2011 1391).
-[RU 1998 485, 2000 1077 3017, 2001 968 2881]
-
-Impianti di telecomunicazione. O dell’UFCOM
-
-784.101.21
-
 Art. 9a25
 Art 10
 
@@ -432,8 +430,10 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 2002.
 
+24
 25
 
+[RU 1998 485, 2000 1077 3017, 2001 968 2881]
 Introdotto dal n. I dell’O dell’UFCOM del 28 apr. 2008 (RU 2008 1907). Abrogato dal
 n. I dell’O dell’UFCOM del 26 nov. 2012, con effetto dal 1° gen. 20132 (RU 2012 6565).
 
@@ -555,7 +555,6 @@ RIR0705
 RIR0806
 RIR0808
 RIR0809
-RIR1001
 
 Prescrizioni tecniche d’interfacce: documento di base
 5
@@ -563,49 +562,47 @@ Comunicazione aeronautica
 5
 Navigazione aeronautica
 4
-Sorveglianza aeronautica
 4
-1
+Sorveglianza aeronautica
 Sistemi d’emergenza aeronautica
+1
 Emittenti di radiodiffusione terrestre
 10
 Impianti ausiliari di radiodiffusione (SAP/SAB e ENG/OB)
-14
-7
+15
 Ponti radio punto a multipunto
+7
 Ponti radio punto a punto
 20
-Telefonia digitale cellulare
 11
+Telefonia digitale cellulare
 Telefoni senza filo
 5
 Impianti di radiocomunicazione del servizio di emergenza
 6
-Impianti di ricerca di persona (pager)
 5
-13
+Impianti di ricerca di persona (pager)
 Impianti di radiocomunicazione PMR/PAMR
+13
 Sistemi intelligenti di trasporto (ITS)
 3
 Stazioni terminali per il sistema mondiale di soccorso e sicurezza in mare 6
 Comunicazione marittima
 6
 Radionavigazione marittima
-6
-Sonde meteorologiche
+7
 3
-4
+Sonde meteorologiche
 Radar meteorologici
+4
 Wind-Profiler
 3
-Stazioni terrestri fisse di comunicazioni via satellite (FSS)
 9
-11
+Stazioni terrestri fisse di comunicazioni via satellite (FSS)
 Stazioni terrestri mobili di comunicazioni via satellite (MSS)
+11
 Sistemi di navigazione satellitare (RNSS)
 1
-Sistemi d’allarme
-9
 
 28
 
@@ -621,12 +618,11 @@ dell’O dell’UFCOM del 7 apr. 2011 (RU 2011 1391), del 5 set. 2011 (RU 2011 4
 dai n. I delle O dell’UFCOM del 14 nov. 2011 (RU 2011 5265), del 12 apr. 2012 (RU
 2012 1921), del 13 ago. 2012 (RU 2012 4337), dal n. II dell’O dell’UFCOM del 26 nov.
 2012 (RU 2012 6565), dai n. I delle O dell’UFCOM del 12 ago. 2013 (RU 2013 2649),
-del 25 nov. 2013 (RU 2013 4129) e dell’8 apr. 2014, in vigore dal 1° mag. 2014 (RU
-2014 919).
-Le prescrizioni relative alle interfacce sono ottenibili presso l’Ufficio federale delle
-comunicazioni, rue de l’Avenir 44, casella postale, 2501 Bienne oppure sul sito Internet
-www.ufcom.ch > L’UFCOM > Basi legali > Prassi d’esecuzione > Apparecchi e
-impianti > Prescrizioni tecniche delle interfacce (RIR).
+del 25 nov. 2013 (RU 2013 4129), dell’8 apr. 2014 (RU 2014 919) e dal n. II dell’O
+dell’UFCOM del 24 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4357).
+Le prescrizioni relative alle interfacce sono ottenibili presso l’UFCOM, rue de l’Avenir
+44, casella postale, 2501 Bienne oppure sul sito Internet: www.ufcom.ch > L’UFCOM >
+Basi legali > Prassi d’esecuzione > Apparecchi e impianti > Prescrizioni tecniche delle interfacce (RIR)
 
 9
 
@@ -640,6 +636,7 @@ Titolo del documento
 
 Edizione
 
+RIR1001
 RIR1002
 RIR1003
 RIR1004
@@ -658,6 +655,7 @@ RIR1101
 RIR1102
 RIR1108
 
+Sistemi d’allarme
 Applicazioni ferroviarie
 Ricerca, seguito ed acquisizione di dati
 Radiodeterminazione
@@ -665,10 +663,10 @@ Applicazioni induttive
 Applicazioni senza filo nel settore sanitario
 Telecomandi di modelli ridotti
 Applicazioni non specifiche a corta portata
-Microfoni senzo filo
+Microfoni senza filo
 Sistemi di trasmissione dati a banda larga
-Identificazione per frequenze radio (RFID)
-Telematica dei trasporti e del traffico
+Identificazione tramite radiofrequenza (RFID)
+Telematica dei trasporti e del traffico (TTT)
 Applicazioni audio senza filo
 Telecomando, trasmissione di dati e telemetria a potenza elevata
 Applicazioni a banda ultra larga (UWB)
@@ -676,23 +674,24 @@ Impianti per radioamatori
 Impianti di radiocomunicazione CB
 Radiolocalizzazione (civile)
 
+9
 8
-9
-11
-9
 10
+11
+9
+11
 6
-13
-17
-11
-7
-7
-11
+14
+18
+12
+8
+8
+12
 9
 7
 8
 6
-4
+5
 
 10
 
@@ -758,7 +757,7 @@ reciproco riconoscimento della loro conformità. L’illustrazione è puramente 
 Introdotto dal n. II cpv. 2 dell’O dell’UFCOM del 28 apr. 2008, in vigore dal 15 mag.
 2008 (RU 2008 1907).
 GU L 91 del 7.4.1999, pag. 27. Il testo di questa direttiva è ottenibile presso l’UFCOM,
-rue de l’Avenir, casella postale, 2501 Bienne.
+rue de l’Avenir 44, casella postale, 2501 Bienne.
 
 Impianti di telecomunicazione. O dell’UFCOM
 
@@ -785,9 +784,9 @@ che si estendono a diversi edifici non contigui.
 Introdotto dal n. II dell’O dell’UFCOM del 6 nov. 2009, in vigore dal 1° gen. 2010
 (RU 2009 5839).
 Queste prescrizioni tecniche e amministrative sono ottenibili presso l’UFCOM, rue de
-l’Avenir 44, casella postale, 2501 Bienne oppure sul sito Internet «www.ufcom.ch» alla
+l’Avenir 44, casella postale, 2501 Bienne, oppure sul sito Internet «www.ufcom.ch» alla
 rubrica «L’UFCOM» , quindi «Basi legali», «Prassi d’esecuzione», «Apparecchi e
-impianti», «Prescrizioni tecniche e amministrative».
+impianti», «Prescrizioni tecniche e amministrative»
 
 13
 
