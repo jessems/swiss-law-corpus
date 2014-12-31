@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "815.1"
 title: "Verordnung zum Bundesgesetz über die direkte Bundessteuer"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/81699/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/81701/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16572"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Verordnung
 zum Bundesgesetz über die direkte Bundessteuer
-vom 8. November 1994 (Stand 1. Januar 2013)
+vom 8. November 1994 (Stand 1. Januar 2015)
 
 Landammann und Regierungsrat des Kantons St.Gallen
 erlassen
@@ -102,11 +102,6 @@ Verfahren und den Bezug sachgemäss angewendet.
 
 II. Besteuerung der natürlichen Personen
 Art. 5*
-1
-
-Zeitliche Bemessung
-
-Die Einkommenssteuern werden nach Art. 41 und 208 bis 220a DBG bemessen.
 
 8
 9
@@ -118,6 +113,8 @@ Die Einkommenssteuern werden nach Art. 41 und 208 bis 220a DBG bemessen.
 2
 
 (2.)
+
+…
 
 Art. 85 Abs. 2 des BG über die direkte Bundessteuer vom 14. Dezember 1990, SR 642.11.
 Art. 92 Abs. 5 des BG über die direkte Bundessteuer vom 14. Dezember 1990, SR 642.11.
@@ -210,11 +207,7 @@ Steuern und Steuerbussen werden in einem Betrag15 bezogen.
 
 Art. 11*
 
-Entschädigung der politischen Gemeinde
-
-Die politische Gemeinde erhält für die Mitwirkung je alleinstehenden Steuerpflichtigen und je gemeinsam steuerpflichtige Ehegatten eine Provision von Fr.
-10.– je Jahr, für das wenigstens eine Steuerrechnung zuzustellen ist.
-1
+…
 
 Art. 12
 
@@ -257,6 +250,11 @@ Aufhebung bisherigen Rechts
 Die Verordnung über die Erhebung der eidgenössischen Wehrsteuer vom 6. Oktober 194521 wird aufgehoben.
 1
 
+Art. 16
+1
+
+Diese Verordnung wird ab 1. Januar 1995 angewendet.
+
 15
 16
 17
@@ -267,6 +265,8 @@ Die Verordnung über die Erhebung der eidgenössischen Wehrsteuer vom 6. Oktober
 
 4
 
+Vollzugsbeginn
+
 Art. 161 Abs. 1 des BG über die direkte Bundessteuer vom 14. Dezember 1990, SR 642.11.
 Art. 159 Abs. 1 des BG über die direkte Bundessteuer vom 14. Dezember 1990, SR 642.11.
 Art. 171 des BG über die direkte Bundessteuer vom 14. Dezember 1990, SR 642.11.
@@ -274,16 +274,6 @@ Art. 49 des BG über die direkte Bundessteuer vom 14. Dezember 1990, SR 642.11.
 Art. 172 des BG über die direkte Bundessteuer vom 14. Dezember 1990, SR 642.11.
 BG über die direkte Bundessteuer vom 14. Dezember 1990, SR 642.11
 nGS 11–107 (sGS 815.1).
-
-815.1
-Art. 16
-1
-
-Vollzugsbeginn
-
-Diese Verordnung wird ab 1. Januar 1995 angewendet.
-
-5
 
 815.1
 
@@ -296,12 +286,14 @@ Art. 3, Abs. 1, b)
 Art. 3, Abs. 1, c)
 Art. 5
 Art. 5
+Art. 5
 Art. 5bis
 Art. 6, Abs. 2
 Art. 7
 Art. 9
 Art. 9, Abs. 2
 Art. 9, Abs. 3
+Art. 11
 Art. 11
 Art. 12, Abs. 1
 Art. 13, Abs. 1
@@ -316,6 +308,7 @@ geändert
 geändert
 geändert
 geändert
+aufgehoben
 eingefügt
 geändert
 geändert
@@ -323,6 +316,7 @@ geändert
 geändert
 geändert
 geändert
+aufgehoben
 geändert
 geändert
 geändert
@@ -336,6 +330,7 @@ nGS-Fundstelle
 33–117
 36–24
 48–43
+2015-044
 44–50
 33–117
 44–50
@@ -343,6 +338,7 @@ nGS-Fundstelle
 33–117
 33–117
 37–15
+2015-044
 33–117
 33–117
 33–117
@@ -356,6 +352,7 @@ Erlassdatum
 20.10.1998
 12.12.2000
 04.12.2012
+16.12.2014
 20.01.2009
 20.10.1998
 20.01.2009
@@ -363,6 +360,7 @@ Erlassdatum
 20.10.1998
 20.10.1998
 04.12.2001
+16.12.2014
 20.10.1998
 20.10.1998
 20.10.1998
@@ -376,6 +374,7 @@ keine Angabe
 keine Angabe
 keine Angabe
 01.01.2013
+01.01.2015
 01.01.2009
 keine Angabe
 keine Angabe
@@ -383,6 +382,7 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+01.01.2015
 keine Angabe
 keine Angabe
 keine Angabe
@@ -403,8 +403,6 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
-geändert
 
 nGS-Fundstelle
 39–93
@@ -420,8 +418,6 @@ nGS-Fundstelle
 36–24
 37–15
 39–92
-44–50
-44–50
 44–50
 
 * Änderungstabelle - Nach Erlassdatum
@@ -440,10 +436,6 @@ Erlassdatum
 04.12.2001
 10.08.2004
 20.01.2009
-20.01.2009
-20.01.2009
-
-6
 
 Vollzugsbeginn
 01.01.1995
@@ -459,8 +451,6 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
-keine Angabe
-01.01.2009
 keine Angabe
 
 Bestimmung
@@ -478,26 +468,48 @@ Art. 5
 Art. 11
 Art. 1
 Art. 2
-Art. 5bis
-Art. 7
+
+5
 
 815.1
-Erlassdatum Vollzugsbeginn
+Erlassdatum
+20.01.2009
+20.01.2009
 04.12.2012
-01.01.2013
 04.12.2012
+16.12.2014
+16.12.2014
+
+6
+
+Vollzugsbeginn
+01.01.2009
+keine Angabe
 01.01.2013
+01.01.2013
+01.01.2015
+01.01.2015
 
 Bestimmung
+Art. 5bis
+Art. 7
 Art. 5
 Art. 9
+Art. 5
+Art. 11
 
 Änderungstyp
+eingefügt
 geändert
 geändert
+geändert
+aufgehoben
+aufgehoben
 
 nGS-Fundstelle
+44–50
+44–50
 48–43
 48–43
-
-7
+2015-044
+2015-044
