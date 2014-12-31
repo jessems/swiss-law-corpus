@@ -3,15 +3,13 @@ jurisdiction: "SZ"
 number: "612.110"
 title: "Personal- und Besoldungsgesetz für die Lehrpersonen an der Volksschule"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/84837/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/84840/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17196"
 format: "pdf-layout"
 ---
 
-# Personal- und Besoldungsgesetz für die Lehrpersonen an der Volksschule (PGL)
-
-1
+# Personal- und Besoldungsgesetz für die Lehrpersonen an der Volksschule (PGL)[^1]
 
 (Vom 27. Juni 2002)
 
@@ -143,7 +141,7 @@ Es gilt keine Probezeit.
 
 ###### § 17[^5] b) Überbrückungsrente
 
-<sup>1</sup> Lehrpersonen, die sich vorzeitig pensionieren lassen oder die vorzeitig in den Ruhestand versetzt werden, haben frühestens ab Vollendung des 63. Altersjahres Anspruch auf eine monatliche Überbrückungsrente, wenn sie nach Massgabe des Gesetzes über die Pensionskasse des Kantons Schwyz[^6] eine ganze Altersrente erhalten. Der Anspruch erlischt mit Erreichen des ordentlichen AHV-Rentenalters.
+<sup>1</sup> Lehrpersonen, die sich vorzeitig pensionieren lassen oder die vorzeitig in den Ruhestand versetzt werden, haben frühestens ab Vollendung des 63. Altersjahres Anspruch auf eine monatliche Überbrückungsrente, wenn sie nach Massgabe des Vorsorgereglementes der Pensionskasse des Kantons Schwyz ganze Altersleistungen erhalten. Der Anspruch erlischt mit Erreichen des ordentlichen AHV-Rentenalters.
 
 <sup>2</sup> Die Höhe der Überbrückungsrente entspricht grundsätzlich der maximalen AHV-Altersrente, multipliziert mit dem durchschnittlichen Beschäftigungsgrad beim Schulträger während der letzten zehn Jahre vor der Pensionierung. Besteht ein Anspruch auf eine Viertelrente, eine halbe Rente oder eine Dreiviertelrente der Eidg. Invalidenversicherung, entspricht die Höhe der Überbrückungsrente drei Vierteln, der Hälfte bzw. einem Viertel davon. Besteht ein Anspruch auf eine ganze Rente der Eidg. Invalidenversicherung, entfällt der Anspruch auf eine Überbrückungsrente.
 
@@ -153,7 +151,7 @@ Es gilt keine Probezeit.
 
 <sup>2</sup> Ist eine Kündigung missbräuchlich nach den Bestimmungen des Obligationenrechts, ist eine Kündigung ohne sachlich zureichenden Grund nach § 13 oder in Missachtung der Verfahrensvorschriften nach § 12 ausgesprochen worden oder ist eine fristlose Entlassung ohne wichtigen Grund nach § 15 erfolgt, entstehen finanzielle Ansprüche nach § 19, sofern die betroffene Lehrperson nicht wiedereingestellt wird. Hingegen kann in diesen Fällen kein Anspruch auf die Fortführung des Arbeitsverhältnisses abgeleitet werden.
 
-###### § 19[^7] Abfindung und Entschädigung
+###### § 19[^6] Abfindung und Entschädigung
 
 <sup>1</sup> Wird ein Arbeitsverhältnis auf Veranlassung der Anstellungsbehörde im gegenseitigen Einvernehmen beendigt, wird eine Lehrperson vorzeitig in den Ruhestand versetzt oder kann einer Lehrperson bei einer Verminderung der Lehrerstellen keine andere zumutbare Stelle angeboten oder bei einem benachbarten Schulträger vermittelt werden, erhält die betroffene Lehrperson eine Abfindung.
 
@@ -201,13 +199,13 @@ Lehrpersonen haben Anspruch auf Besoldung und werden gegen die wirtschaftlichen 
 
 <sup>2</sup> Die Angaben haben sich auf die Art und Dauer des Arbeitsverhältnisses zu beschränken, wenn es die Lehrperson verlangt.
 
-###### § 26[^8] Weiterbildung – a) Grundsatz
+###### § 26[^7] Weiterbildung – a) Grundsatz
 
 <sup>1</sup> Die Lehrperson hat Anspruch auf Weiterbildung und ist verpflichtet, regelmässig an Weiterbildungskursen teilzunehmen und obligatorische Kurse zu besuchen.
 
 <sup>2</sup> Obligatorische Weiterbildung kann vom Erziehungsrat, vom Schulrat oder vom Inspektorat angeordnet werden.
 
-###### § 26a[^9] b) Begriffe
+###### § 26a[^8] b) Begriffe
 
 <sup>1</sup> Die Weiterbildung dient der Erweiterung der Kenntnisse und Fähigkeiten der Schulleitungen, Lehrpersonen und Schuleinheiten. Sie trägt zur Optimierung der Unterrichts- und Schulqualität bei.
 
@@ -215,7 +213,7 @@ Lehrpersonen haben Anspruch auf Besoldung und werden gegen die wirtschaftlichen 
 
 <sup>3</sup> Der Schulträger kann Lehrkräften unter besonderen Voraussetzungen eine Intensivweiterbildung gewähren.
 
-###### § 26b[^10] c) Finanzierung
+###### § 26b[^9] c) Finanzierung
 
 <sup>1</sup> An die Kurskosten der Lehrerweiterbildung und der Intensivweiterbildung leistet der Kanton Beiträge.
 
@@ -223,7 +221,7 @@ Lehrpersonen haben Anspruch auf Besoldung und werden gegen die wirtschaftlichen 
 
 <sup>3</sup> Der Regierungsrat regelt die Einzelheiten durch Verordnung.
 
-###### § 26c[^11] d) Auftragsurlaub
+###### § 26c[^10] d) Auftragsurlaub
 
 <sup>1</sup> Die Anstellungsbehörden können Lehrkräfte zur Ausführung bestimmter Aufträge vom Unterricht beurlauben.
 
@@ -288,7 +286,7 @@ Der Regierungsrat regelt den Umfang der persönlichen Arbeitsleistung der Lehrpe
 
 # IV. Besoldung
 
-###### § 35[^12] Jahreslohn
+###### § 35[^11] Jahreslohn
 
 <sup>1</sup> Der Jahreslohn der vollbeschäftigten Lehrpersonen beträgt:
 
@@ -308,7 +306,7 @@ Funktion festzulegenden Richtpositionen.
 
 <sup>3</sup> Die Lohnansätze gemäss Absatz 1 entsprechen dem Landesindex der Konsumentenpreise von 160.6 Punkten (Basisindex Dezember 1982 = 100).
 
-###### § 36[^13] Lohnanstieg
+###### § 36[^12] Lohnanstieg
 
 <sup>1</sup> Der Lohnanstieg vom Minimum zum Maximum erfolgt insgesamt in 18 Lohnstufen von je 3 Prozent, und zwar jährlich bis und mit 15. Dienstjahr und anschliessend periodisch im 18., 21., 24. und 27. Dienstjahr.
 
@@ -324,7 +322,7 @@ Funktion festzulegenden Richtpositionen.
 
 <sup>2</sup> Ab dem zweiten Dienstjahr entspricht ein Dienstjahr einem Kalenderjahr.
 
-###### § 38[^14] Einreihung
+###### § 38[^13] Einreihung
 
 <sup>1</sup> Die Anstellungsbehörde reiht die Lehrpersonen in die Lohnstufen ein.
 
@@ -348,7 +346,7 @@ Das Jahresgehalt wird in zwölf Teilbeträgen ausbezahlt. Vor jedem Monatsende w
 
 <sup>2</sup> Ist der entsprechende Voranschlagskredit bewilligt, kann der Schulrat jenen Lehrpersonen, die sich durch aussergewöhnlich gute Leistungen auszeichnen, eine Spontanhonorierung ausrichten.
 
-###### § 42[^15] Treueprämie
+###### § 42[^14] Treueprämie
 
 <sup>1</sup> Wenn eine Lehrperson ihr zehntes Anstellungsjahr beim gleichen Schulträger erfüllt, wird ihr im Erfüllungsmonat eine Treueprämie von 3 Prozent des Jahreslohnes nach § 35 ausgerichtet. Nach je fünf weiteren erfüllten Anstellungsjahren wird ihr eine jeweils um 1 Prozent höhere Treueprämie ausgerichtet.
 
@@ -378,11 +376,11 @@ In den Vollzugserlassen wird die Lohnfortzahlung während militärischen und äh
 
 Die Schulträger kommen für den Besoldungsaufwand ihrer Lehrpersonen und Stellvertretungen, für die Versicherungsbeiträge der Arbeitgeber sowie für die Überbrückungsrente bei vorzeitiger Pensionierung auf.
 
-###### § 47[^16] Kantonsbeiträge
+###### § 47[^15] Kantonsbeiträge
 
 Die Beitragsleistung nach dem Volksschulgesetz setzt voraus, dass die Schulträger dieses Gesetz einhalten und die Anstellungsverträge mit den Lehrpersonen und Stellvertretungen sofort nach Abschluss dem zuständigen Departement einreichen. Der Regierungsrat kürzt oder verweigert die Beitragsleistungen, wenn die Beitragsvoraussetzungen nicht eingehalten werden.
 
-###### § 48[^17]
+###### § 48[^16]
 
 # VI. Rechtsschutz
 
@@ -410,11 +408,11 @@ Forderungen aus dem Arbeitsverhältnis zwischen den Schulträgern und den Lehrpe
 
 ###### § 52 Aufhebung bisherigen Rechts
 
-Mit Inkrafttreten dieses Erlasses wird die Verordnung über die Besoldung der Lehrkräfte an den Volksschulen vom 20. November 1968[^18] aufgehoben.
+Mit Inkrafttreten dieses Erlasses wird die Verordnung über die Besoldung der Lehrkräfte an den Volksschulen vom 20. November 1968[^17] aufgehoben.
 
 ###### § 53 Änderung bisherigen Rechts
 
-- a) Die Verordnung vom 25. Januar 1973 über die Volksschulen[^19] wird wie folgt geändert:
+- a) Die Verordnung vom 25. Januar 1973 über die Volksschulen[^18] wird wie folgt geändert:
 
 | § 39 | 1. Arbeitsverhältnis |
 |---|---|
@@ -476,7 +474,7 @@ Abs. 4 - 5 werden aufgehoben.
 
 <sup>2</sup> Er weist nach Anhören der Lehrerschaft den Lehrern ihre Klassen oder Abteilungen zu. Ihm obliegen ferner alle weiteren Aufgaben, die nicht einem andern Organ des Schulträgers zugewiesen sind.
 
-- b) Das Gesetz vom 29. Oktober 1969 über die Organisation der Gemeinden und Bezirke[^20] wird wie folgt geändert:
+- b) Das Gesetz vom 29. Oktober 1969 über die Organisation der Gemeinden und Bezirke[^19] wird wie folgt geändert:
 
 § 60
 
@@ -486,7 +484,7 @@ Abs. 4 - 5 werden aufgehoben.
 
 <sup>3</sup> Die Anstellungsvoraussetzungen, das Arbeitsverhältnis und die Besoldung der Lehrer richten sich nach den kantonalen Vorschriften.
 
-###### § 54[^21] Referendum, Publikation
+###### § 54[^20] Referendum, Publikation
 
 <sup>1</sup> Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 
@@ -496,27 +494,26 @@ Abs. 4 - 5 werden aufgehoben.
 
 ###### § 55 Inkrafttreten
 
-Diese Verordnung tritt am 1. Januar 2003[^22] in Kraft.
+Diese Verordnung tritt am 1. Januar 2003[^21] in Kraft.
 
-[^1]: Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS 20-306 mit Änderungen vom 19. Mai 2004 (PensionskassenV, GS 20-567), vom 24. Juni 2004 (GS 20-575), vom 19. Oktober 2005 (V über die Volksschule, GS 21-38b), vom 28. März 2012 (GS 23-29) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
+[^1]: Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS 20-306 mit Änderungen vom 19. Mai 2004 (PensionskassenV, GS 20-567), vom 24. Juni 2004 (GS 20-575), vom 19. Oktober 2005 (V über die Volksschule, GS 21-38b), vom 28. März 2012 (GS 23-29), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97) und vom 21. Mai 2014 (Pensionskassengesetz, GS 24-7b).
 [^2]: Bst. b in der Fassung vom 28. März 2012.
 [^3]: Abs. 3 in der Fassung vom 28. März 2012.
 [^4]: Abs. 1 in der Fassung vom 19. Mai 2004.
-[^5]: Fassung vom 19. Mai 2004.
-[^6]: SRSZ 145.210.
-[^7]: Abs. 2 und 3 in der Fassung vom 28. März 2012.
-[^8]: Überschrift in der Fassung vom 19. Oktober 2005.
+[^5]: Abs. 2 in der Fassung vom 19. Mai 2004; Abs. 1 in der Fassung vom 21. Mai 2014.
+[^6]: Abs. 2 und 3 in der Fassung vom 28. März 2012.
+[^7]: Überschrift in der Fassung vom 19. Oktober 2005.
+[^8]: Neu eingefügt am 19. Oktober 2005.
 [^9]: Neu eingefügt am 19. Oktober 2005.
 [^10]: Neu eingefügt am 19. Oktober 2005.
-[^11]: Neu eingefügt am 19. Oktober 2005.
-[^12]: Abs. 1, 2 und 3 in der Fassung vom 28. März 2012.
-[^13]: Abs. 4 neu eingefügt am 28. März 2012.
-[^14]: Abs. 4 neu eingefügt am 24. Juni 2004.
-[^15]: Abs. 2 in der Fassung vom 28. März 2012.
-[^16]: Fassung vom 19. Oktober 2005.
-[^17]: Aufgehoben am 19. Oktober 2005.
-[^18]: GS 15-559.
-[^19]: SRSZ 611.210.
-[^20]: SRSZ 152.100.
-[^21]: Überschrift, Abs. 1 und 2 in der Fassung vom 17. Dezember 2013.
-[^22]: Abl 2002 2118; Änderungen vom 19. Mai 2004 und vom 24. Juni 2004 am 1. Januar 2005 (Abl 2004 1418, 1530), vom 19. Oktober 2005 am 1. August 2006 (Abl 2006 1058), vom 28. März 2012 am 1. August 2013 (Abl 2012 1538) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
+[^11]: Abs. 1, 2 und 3 in der Fassung vom 28. März 2012.
+[^12]: Abs. 4 neu eingefügt am 28. März 2012.
+[^13]: Abs. 4 neu eingefügt am 24. Juni 2004.
+[^14]: Abs. 2 in der Fassung vom 28. März 2012.
+[^15]: Fassung vom 19. Oktober 2005.
+[^16]: Aufgehoben am 19. Oktober 2005.
+[^17]: GS 15-559.
+[^18]: SRSZ 611.210.
+[^19]: SRSZ 152.100.
+[^20]: Überschrift, Abs. 1 und 2 in der Fassung vom 17. Dezember 2013.
+[^21]: Abl 2002 2118; Änderungen vom 19. Mai 2004 und vom 24. Juni 2004 am 1. Januar 2005 (Abl 2004 1418, 1530), vom 19. Oktober 2005 am 1. August 2006 (Abl 2006 1058), vom 28. März 2012 am 1. August 2013 (Abl 2012 1538), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) und vom 21. Mai 2014 am 1. Januar 2015 (Abl 2014 1906) in Kraft getreten.
