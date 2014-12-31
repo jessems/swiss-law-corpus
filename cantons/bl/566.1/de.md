@@ -1,19 +1,19 @@
 ---
 jurisdiction: "BL"
 number: "566.1"
-title: "Verordnung über explosionsgefährliche Stoffe"
+title: "Dekret über explosionsgefährliche Stoffe"
 lang: "de"
-version: "1982-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/566.1/versions/1060/show_as_json"
+version: "2015-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/566.1/versions/1066/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2145"
 format: "lexwork"
 ---
 
 566.1
 
-Verordnung<br>über explosionsgefährliche Stoffe
+Dekret<br>über explosionsgefährliche Stoffe \*
 
-Vom 19.11.1981 (Stand 01.01.1982)
+Vom 19.11.1981 (Stand 01.01.2015)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -21,32 +21,32 @@ gestützt auf § 18 Ziffer 4 der Staatsverfassung,
 
 beschliesst zum Vollzug des Bundesgesetzes vom 25. März 1977[^1] über explosionsgefährliche Stoffe (Sprengstoffgesetz) und der Verordnung vom 26. März 1980[^2] über explosionsgefährliche Stoffe (Sprengstoffverordnung):
 
-###### § 1 Zuständigkeit im allgemeinen
+###### § 1 Zuständigkeit im Allgemeinen \*
 
-<sup>1</sup> Die Polizeidirektion ist zuständig für die Ausführung der Bundeserlasse über explosionsgefährliche Stoffe, soweit diese Verordnung nichts anderes bestimmt.
+<sup>1</sup> Die Sicherheitsdirektion ist zuständig für die Ausführung der Bundeserlasse über explosionsgefährliche Stoffe, soweit diese Verordnung nichts anderes bestimmt. \*
 
-###### § 2 Zuständigkeit der Polizeidirektion
+###### § 2 Zuständigkeit der Sicherheitsdirektion \*
 
-<sup>1</sup> Die Polizeidirektion ist insbesondere zuständig für:
+<sup>1</sup> Die Sicherheitsdirektion ist insbesondere zuständig für: \*
 
 - a. die Erteilung und den Widerruf von Erwerbsscheinen zum Kauf von Sprengmitteln und pyrotechnischen Gegenständen (Artikel 12 des Sprengstoffgesetzes, Artikel 20 und 21 der Sprengstoffverordnung),
 - b. die Ausstellung der Bescheinigungen (Artikel 29 Absatz 2 der Sprengstoffverordnung) an Bewerber für Sprengausweise,
 - c. den Entzug von Sprengausweisen (Artikel 30 Absatz 3 der Sprengstoffverordnung).
 
-###### § 3 Zuständigkeit der Direktion des Innern[^3]
+###### § 3 Zuständigkeit der Volkswirtschafts- und Gesundheitsdirektion \*
 
-<sup>1</sup> Die Direktion des Innern[^4] ist insbesondere zuständig für:
+<sup>1</sup> Die Volkswirtschafts- und Gesundheitsdirektion ist insbesondere zuständig für: \*
 
 - a. Die Erteilung und den Entzug von Bewilligungen zum Handel mit Sprengmitteln, pyrotechnischen Gegenständen und Schiesspulver (Artikel 10 des Sprengstoffgesetzes, Artikel 13, 17 und 18 der Sprengstoffverordnung);
 - b. die Überwachung der Herstellung und des Handels von und mit Sprengmitteln, pyrotechnischen Gegenständen und Schiesspulver (Artikel 28, 29 und 32 des Sprengstoffgesetzes, Artikel 32 und 34 der Sprengstoffverordnung);
 - c. die Überwachung der Schutz- und Sicherheitsvorschriften (Artikel 17–22 des Sprengstoffgesetzes);
 - d. die Kontrolle der Massnahmen zum Schutze der Arbeitnehmer (Artikel 23 und 34 des Sprengstoffgesetzes).
 
-<sup>2</sup> Die Direktion des Innern[^5] kann den Detailhandel mit pyrotechnischen Gegenständen zu Vergnügungszwecken zeitlich auf bestimmte Anlässe beschränken, an weitere Bedingungen knüpfen oder den Verkauf bestimmter Feuerwerkskörper verbieten.
+<sup>2</sup> Die Volkswirtschafts- und Gesundheitsdirektion kann den Detailhandel mit pyrotechnischen Gegenständen zu Vergnügungszwecken zeitlich auf bestimmte Anlässe beschränken, an weitere Bedingungen knüpfen oder den Verkauf bestimmter Feuerwerkskörper verbieten. \*
 
-###### § 4 Zuständigkeit der Baudirektion
+###### § 4 Zuständigkeit der Bau- und Umweltschutzdirektion \*
 
-<sup>1</sup> Die Baudirektion überwacht die Einhaltung der baulichen Vorschriften.
+<sup>1</sup> Die Bau- und Umweltschutzdirektion überwacht die Einhaltung der baulichen Vorschriften. \*
 
 ###### § 5 Zuständigkeit des Regierungsrates
 
@@ -54,9 +54,9 @@ beschliesst zum Vollzug des Bundesgesetzes vom 25. März 1977[^1] über explosio
 
 ###### § 6 Verfahrensvorschriften
 
-<sup>1</sup> Wer mit Sprengmitteln, pyrotechnischen Gegenständen oder Schiesspulver handeln will, hat ein schriftliches Gesuch an die Direktion des Innern[^6] zu richten.
+<sup>1</sup> Wer mit Sprengmitteln, pyrotechnischen Gegenständen oder Schiesspulver handeln will, hat ein schriftliches Gesuch an die Volkswirtschafts- und Gesundheitsdirektion zu richten. \*
 
-<sup>2</sup> Personen mit Wohnsitz im Kanton Basel-Landschaft haben Erwerbsscheine für Sprengmittel oder pyrotechnische Gegenständen für technische und industrielle sowie land- und forstwirtschaftliche Zwecke (Artikel 20 Absatz 4 der Sprengstoffverordnung) bei der Kantonspolizei ihres Wohnortes zu beantragen. Sie haben sich darüber auszuweisen, dass sie Gewähr für deren gesetzeskonforme und fachgemässe Verwendung bieten.
+<sup>2</sup> Personen mit Wohnsitz im Kanton Basel-Landschaft haben Erwerbsscheine für Sprengmittel oder pyrotechnische Gegenständen für technische und industrielle sowie land- und forstwirtschaftliche Zwecke (Artikel 20 Absatz 4 der Sprengstoffverordnung) bei der Polizei Basel-Landschaft zu beantragen. Sie haben sich darüber auszuweisen, dass sie Gewähr für deren gesetzeskonforme und fachgemässe Verwendung bieten. \*
 
 <sup>3</sup> Über Beschwerden gegen die Verweigerung und den Entzug von Bewilligungen (§ 2 Buchstabe a) sowie gegen den Widerruf von Erwerbsscheinen (§ 3 Absatz 1 Buchstabe a) entscheidet der Regierungsrat. Im übrigen gilt Artikel 36 des Sprengstoffgesetzes.
 
@@ -79,35 +79,57 @@ beschliesst zum Vollzug des Bundesgesetzes vom 25. März 1977[^1] über explosio
 
 ###### § 9 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Die §§ 302–309 des Reglementes vom 3. Januar 1963[^7] über die Handhabung der Feuerpolizei werden aufgehoben.
+<sup>1</sup> Die §§ 302–309 des Reglementes vom 3. Januar 1963[^3] über die Handhabung der Feuerpolizei werden aufgehoben.
 
 ###### § 10 Inkrafttreten
 
-<sup>1</sup> Diese Verordnung tritt am 1. Januar 1982 in Kraft. Sie bedarf der Genehmigung durch den Bundesrat[^8].
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 1982 in Kraft. Sie bedarf der Genehmigung durch den Bundesrat[^4].
 
 GS 27.811
 
 # Anhänge
 
-- [Anhang 1: Vademekum](https://bl.clex.ch/api/annex_document_dictionaries/681)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/695)
 
 # Änderungstabelle - Nach Beschlussdatum
 
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 19.11.1981 | 01.01.1982 | Erlass | Erstfassung | GS 27.811 |
+| 16.01.2014 | 01.01.2015 | Erlasstitel | geändert | GS 2014.048 |
+| 16.01.2014 | 01.01.2015 | § 1 | Titel geändert | GS 2014.048 |
+| 16.01.2014 | 01.01.2015 | § 1 Abs. 1 | geändert | GS 2014.048 |
+| 16.01.2014 | 01.01.2015 | § 2 | Titel geändert | GS 2014.048 |
+| 16.01.2014 | 01.01.2015 | § 2 Abs. 1 | geändert | GS 2014.048 |
+| 16.01.2014 | 01.01.2015 | § 3 | Titel geändert | GS 2014.048 |
+| 16.01.2014 | 01.01.2015 | § 3 Abs. 1 | geändert | GS 2014.048 |
+| 16.01.2014 | 01.01.2015 | § 3 Abs. 2 | geändert | GS 2014.048 |
+| 16.01.2014 | 01.01.2015 | § 4 | Titel geändert | GS 2014.048 |
+| 16.01.2014 | 01.01.2015 | § 4 Abs. 1 | geändert | GS 2014.048 |
+| 16.01.2014 | 01.01.2015 | § 6 Abs. 1 | geändert | GS 2014.048 |
+| 16.01.2014 | 01.01.2015 | § 6 Abs. 2 | geändert | GS 2014.048 |
+| 16.01.2014 | 01.01.2015 | Anhang 1 | Name und Inhalt geändert | GS 2014.048 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 19.11.1981 | 01.01.1982 | Erstfassung | GS 27.811 |
+| Erlasstitel | 16.01.2014 | 01.01.2015 | geändert | GS 2014.048 |
+| § 1 | 16.01.2014 | 01.01.2015 | Titel geändert | GS 2014.048 |
+| § 1 Abs. 1 | 16.01.2014 | 01.01.2015 | geändert | GS 2014.048 |
+| § 2 | 16.01.2014 | 01.01.2015 | Titel geändert | GS 2014.048 |
+| § 2 Abs. 1 | 16.01.2014 | 01.01.2015 | geändert | GS 2014.048 |
+| § 3 | 16.01.2014 | 01.01.2015 | Titel geändert | GS 2014.048 |
+| § 3 Abs. 1 | 16.01.2014 | 01.01.2015 | geändert | GS 2014.048 |
+| § 3 Abs. 2 | 16.01.2014 | 01.01.2015 | geändert | GS 2014.048 |
+| § 4 | 16.01.2014 | 01.01.2015 | Titel geändert | GS 2014.048 |
+| § 4 Abs. 1 | 16.01.2014 | 01.01.2015 | geändert | GS 2014.048 |
+| § 6 Abs. 1 | 16.01.2014 | 01.01.2015 | geändert | GS 2014.048 |
+| § 6 Abs. 2 | 16.01.2014 | 01.01.2015 | geändert | GS 2014.048 |
+| Anhang 1 | 16.01.2014 | 01.01.2015 | Name und Inhalt geändert | GS 2014.048 |
 
 [^1]: SR 941.41
 [^2]: SR 941.411
-[^3]: Heute: Gesundheitsdirektion.
-[^4]: Heute: Gesundheitsdirektion.
-[^5]: Heute: Gesundheitsdirektion.
-[^6]: Heute: Gesundheitsdirektion.
-[^7]: GS 22.294
-[^8]: Am 16. März 1982 genehmigt, ausgenommen § 7.
+[^3]: GS 22.294
+[^4]: Am 16. März 1982 genehmigt, ausgenommen § 7.
