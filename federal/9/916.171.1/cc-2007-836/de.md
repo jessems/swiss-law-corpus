@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/836"
 title: "Verordnung des WBF vom 16. November 2007 über das Inverkehrbringen von Düngern (Düngerbuch-Verordnung WBF, DüBV)"
 short: "DüBV"
 lang: "de"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/836/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-836-20140101-de-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/836/20150101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-836-20150101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des WBF
 916.171.1
 
 (Düngerbuch-Verordnung WBF, DüBV)
-vom 16. November 2007 (Stand am 1. Januar 2014)
+vom 16. November 2007 (Stand am 1. Januar 2015)
 
 Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)1,
 gestützt auf die Artikel 4 Absatz 1, 7 Absatz 3, 14 Absatz 3, 19 Absatz 2,
@@ -28,7 +28,8 @@ Art. 1
 
 Düngerliste
 
-Die nach Artikel 7 der Dünger-Verordnung vom 10. Januar 2001 zum Inverkehrbringen zugelassenen Düngertypen mit den entsprechenden Typenbezeichnungen und den typenspezifischen Anforderungen sind in Anhang 1 aufgeführt.
+Die nach Artikel 7 der Dünger-Verordnung vom 10. Januar 2001 zum Inverkehrbringen zugelassenen Düngertypen mit den entsprechenden Typenbezeichnungen
+und den typenspezifischen Anforderungen sind in Anhang 1 aufgeführt.
 Art. 2
 
 Ausnahmen von der Anmeldepflicht
@@ -553,12 +554,16 @@ ist die Angabe
 beizufügen:
 
 a. weniger als
-2 % wasserlöslichem P2O5I
+2 % wasserlöslichem
+P2O5I
 b. 2 % und mehr
 wasserlöslichem P2O5II
 Rohphosphat
-oder teilaufgeschlossenem
+«mit Rohphosphat» oder
+oder teilaufge«mit teilaufgeschlossenem
+schlossenem
 Rohphosphat
+Rohphosphat»
 
 6
 
@@ -587,27 +592,24 @@ der Löslichkeit
 
 2
 
-1, 3
-«mit Rohphosphat» oder
-«mit teilaufgeschlossenem
-Rohphosphat»
-
-1
-3
-4
-
-2,5
-5
-2
-
-Nicht enthalten
-sein dürfen:
-
 Thomasphosphat,
 Glühphosphat,
 Aluminiumcalciumphosphat,
 teilaufgeschlossenes Rohphosphat,
 Rohphosphat
+
+1, 3
+1
+3
+4
+
+Nicht enthalten
+sein dürfen:
+
+2,5
+5
+2
+
 Thomasphosphat,
 Glühphosphat,
 Aluminiumcalciumphosphat
@@ -770,7 +772,7 @@ a.
 
 Liegt ein Spurennährstoff ganz oder teilweise in organisch gebundener Form
 vor, ist sein Gehalt im Dünger unmittelbar hinter der Erwähnung des wasserlöslichen Gehaltes in Gewichtsprozenten anzugeben und zwar in Form «…
-als Chelat von …» oder «… als Komplex von …». Bei der Angabe des Che-
+als Chelat von …» oder «… als Komplex von …». Bei der Angabe des
 
 Aufgehoben durch Ziff. I der V des WBF vom 23. Okt. 2013, mit Wirkung seit
 1. Jan. 2014 (AS 2013 4267).
@@ -781,8 +783,8 @@ Düngerbuch-Verordnung WBF
 
 916.171.1
 
-lat- oder Komplexbildners sind nur die Bezeichnungen nach Anhang 1 Teil 4
-möglich.
+Chelat- oder Komplexbildners sind nur die Bezeichnungen nach Anhang 1
+Teil 4 möglich.
 b.
 
 Liegt ein Spurennährstoff in Chelatform vor, so ist der für eine gute Stabilität der Chelatfraktion erforderliche pH-Bereich anzugeben. Dies gilt nicht
@@ -796,8 +798,10 @@ d.
 
 Die Anwendungszeit (Vegetationsstand; Wiederholungen; Anwendungstechnik) und der Mengenaufwand je Flächeneinheit ist anzugeben. Die Dünger sind mit dem Hinweis zu kennzeichnen: «Nur bei tatsächlichem Bedarf
 verwenden. Empfohlene Aufwandmenge insbesondere im Hinblick auf den
-Bodenschutz nicht überschreiten.» Dies gilt nicht für mineralische Mehrnährstoffdünger sowie organische und organisch-mineralische Dünger, die
-insgesamt weniger als 2 Prozent eines oder mehrerer Spurennährstoffe enthalten.
+Bodenschutz nicht überschreiten.» Dies gilt nicht für mineralische
+Mehrnährstoffdünger sowie organische und organisch-mineralische Dünger,
+die insgesamt weniger als 2 Prozent eines oder mehrerer Spurennährstoffe
+enthalten.
 
 8 Bei Zusätzen von Düngern, Kompostierungsmitteln, Kulturen von Mikroorganis-
 
@@ -988,10 +992,10 @@ Fassung gemäss Ziff. I der V des WBF vom 23. Okt. 2013, in Kraft seit 1. Jan. 2
 Landwirtschaftliche Produktion
 
 Anhang 119
-(Art. 1, 2 Abs. 1, 3, 10 Abs. 5, 11 Abs. 7 Bst. a, 12 Abs. 1 Bst. c und d)
-Teil
+(Art. 1, 2 Abs. 1, Art. 3, 10 Abs. 5, 11 Abs. 7 Bst. a, 12 Abs. 1 Bst. c und d)
 
 Düngerliste
+Teil 1
 Allgemeine Bestimmung
 Die mit einem Stern (*) versehenen Düngertypen dürfen als EG-Düngemittel bezeichnet werden.
 
@@ -1057,8 +1061,8 @@ Stickstoffdünger
 
 12
 
-Bereinigt gemäss Ziff. I der V des WBF vom 12. Nov. 2008 (AS 2008 5847) und Ziff. II der V des WBF vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 4267).
+Bereinigt gemäss Ziff. I der V des WBF vom 12. Nov. 2008 (AS 2008 5847), Ziff. II der V des WBF vom 23. Okt. 2013 (AS 2013 4267) und Ziff. I der V des
+WBF vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3701).
 
 916.171.1
 
@@ -1142,8 +1146,7 @@ Nitratstickstoff
 
 Gesamtstickstoff
 
-121 Nitrathaltiger
-Kalkstickstoff
+121 Nitrathaltiger Kalkstickstoff
 *
 
 18 % N
@@ -1163,8 +1166,8 @@ Stickstoff bewertet als
 Nitratstickstoff
 Stickstoff bewertet als
 Nitratstickstoff
-Stickstoff bewertet als Gesamtstickstoff; mindestens 75 %
-des angegebenen Stickstoffs als
+Stickstoff bewertet als Gesamtstickstoff; mindestens 75 % des
+angegebenen Stickstoffs als
 Cyanamid gebunden
 Stickstoff bewertet als Gesamtstickstoff; mindestens 75 % des
 angegebenen Nicht-Nitratstickstoffs als Cyanamid
@@ -1355,9 +1358,9 @@ höchstens 3 Gewichtsprozent ein Sieb von 0,5 mm Maschenweite passieren.
 e. Chlor: Der Chlorgehalt des Düngers darf höchsten 0,02 Gewichtsprozent betragen.
 f. Schwermetalle: Der Dünger darf keinerlei absichtlich beigefügte Schwermetalle enthalten.
 g. Der Kupfergehalt darf 10 mg/kg nicht übersteigen.
-Stickstoff bewertet als GeAmmoniumsulfat,
+Stickstoff bewertet als GesamtAmmoniumsulfat,
 Gesamtstickstoff,
-samtstickstoff; Höchstgehalt an
+stickstoff; Höchstgehalt an
 auch maximal 15 %
 Ammoniumstickstoff,
 Nitratstickstoff
@@ -1542,8 +1545,8 @@ Salze ausgedrückt als Natrium
 Stickstoff bewertet als Gesamtstickstoff, ausgedrückt als
 Carbamidstickstoff; Höchstgehalt an Biuret 1,2 %
 Stickstoff bewertet als Gesamtstickstoff, Mindestgehalt an
-Ammoniumstickstoff Höchstgehalt an Biuret: Schwefel bewertet
-als S (5 %) oder SO3
+Ammoniumstickstoff Höchstgehalt an Biuret: Schwefel
+bewertet als S (5 %) oder SO3
 Stickstoff bewertet als Gesamtstickstoff, Mindestgehalt an
 Ammoniumstickstoff 4 % N;
 Höchstgehalt an Biuret 0,9 %;
@@ -1801,7 +1804,9 @@ Crotonylidendiharnstoff
 
 Gesamtstickstoff,
 Ammoniumstickstoff,
-Nitratstickstoff, Carbamidstickstoff, Crotonylidendiharnstoffstickstoff
+Nitratstickstoff,
+Carbamidstickstoff,
+Crotonylidendiharnstoffstickstoff
 
 Stickstoff bewertet als Gesamtstickstoff; mindestens 60 % des
 angegebenen Gesamtstickstoffs
@@ -1902,7 +1907,9 @@ Formaldehydharnstoff
 
 Gesamtstickstoff,
 Ammoniumstickstoff,
-Nitratstickstoff, Carbamidstickstoff, Formaldehydharnstoffstickstoff
+Nitratstickstoff,
+Carbamidstickstoff,
+Formaldehydharnstoffstickstoff
 
 Stickstoff bewertet als Gesamtstickstoff, davon mindestens ⅓
 als Formaldehydharnstoff;
@@ -1922,7 +1929,9 @@ mit Formaldehydharnstoff
 
 Gesamtstickstoff,
 Ammoniumstickstoff,
-Nitratstickstoff, Carbamidstickstoff, Formaldehydharnstoffstickstoff
+Nitratstickstoff,
+Carbamidstickstoff,
+Formaldehydharnstoffstickstoff
 
 Stickstoff bewertet als Gesamtstickstoff, davon mindestens ⅓
 als Formaldehydharnstoff;
@@ -1941,7 +1950,9 @@ auch Nitrat
 
 Gesamtstickstoff,
 Ammoniumstickstoff,
-Nitratstickstoff, Carbamidstickstoff, Formaldehydharnstoffstickstoff
+Nitratstickstoff,
+Carbamidstickstoff,
+Formaldehydharnstoffstickstoff
 
 Stickstoff bewertet als Gesamtstickstoff, davon mindestens ⅓
 als Formaldehydharnstoff;
@@ -2124,12 +2135,6 @@ Carbamid, Nitrat
 
 15 % N
 
-auf chemischem Wege
-oder durch Lösen in
-Wasser gewonnenes,
-unter Atmosphärendruck beständiges
-Erzeugnis
-
 185 AmmoniumnitratHarnstoff-Lösung
 *
 
@@ -2146,10 +2151,9 @@ Carbamidstickstoff,
 Ammoniumstickstoff,
 Nitratstickstoff
 
-Stickstoff bewertet als
-Gesamtstickstoff oder als
-Carbamid- und Nitratstickstoff,
-mindestens 80 % des angegebenen Gesamtstickstoffs als Nitratstickstoff
+Stickstoff bewertet als Gesamtstickstoff oder als Carbamid- und
+Nitratstickstoff, mindestens 80 %
+des angegebenen Gesamtstickstoffs als Nitratstickstoff
 Stickstoff bewertet als Gesamtstickstoff oder als Carbamid-,
 Ammonium- oder Nitratstickstoff; Höchstgehalt an Biuret:
 Gehalt an Carbamidstickstoff
@@ -2166,16 +2170,41 @@ Calcium, bewertet als Ca,
 hingewiesen sein, wenn er
 mindestens 10 % beträgt
 
+186 Kalium-Nitrat-Lösung
+
+9%N
+4 % K2O
+
+22
+
+Nitratstickstoff, wasserlösliches Kaliumoxid
+
 Stickstoff bewertet als Gesamtstickstoff; Carbamidstickstoff
 ungefähr die Hälfte des
 angegebenen Gesamtstickstoffs
 Höchstgehalt an Biuret 0,5 %
+Stickstoff bewertet als
+Nitratstickstoff; Kalium bewertet
+als wasserlösliches K2O
 
+auf chemischem Wege
+oder durch Lösen in
+Wasser gewonnenes,
+unter Atmosphärendruck beständiges
+Erzeugnis
 Carbamid, Ammoniumnitrat; auf chemischem Wege oder
 durch Lösen in Wasser
 gewonnenes Erzeugnis
+durch Mischen von
+Kaliumnitrat und
+Salpetersäure gewonnenes Erzeugnis
 
-22
+Der Dünger darf nur in
+geschlossenen Behältern in
+Verkehr gebracht werden
+und muss mit einem Hinweis
+auf den Anwendungsbereich
+gekennzeichnet sein.
 
 916.171.1
 
@@ -2217,27 +2246,22 @@ Besondere Bestimmungen
 
 7
 
-Der Dünger darf nur in
-geschlossenen Behältern in
-Verkehr gebracht werden
-und muss mit einem Hinweis
-auf den Anwendungsbereich
-gekennzeichnet sein.
+Stickstoff bewertet als Nitratstickstoff;
+Magnesium bewertet als wasserlösliches Magnesiumoxid;
+Mindest-pH: 4
+Stickstoff bewertet als Ammoniumstickstoff
 
-186 Kalium-Nitrat-Lösung
+Magnesiumnitrat auf
+chemischem Wege
+oder durch Lösen in
+Wasser gewonnenes
+Erzeugnis
+ammoniakhaltiges
+Wasser
 
-9%N
-4 % K2O
+Stickstoff bewertet als Ammoniumstickstoff
 
-Nitratstickstoff, wasserlösliches Kaliumoxid
-
-Stickstoff bewertet als
-Nitratstickstoff; Kalium bewertet
-als wasserlösliches K2O
-
-durch Mischen von
-Kaliumnitrat und
-Salpetersäure gewonnenes Erzeugnis
+Ammoniak
 
 187 Magnesium-NitratLösung
 *
@@ -2254,32 +2278,13 @@ Gesamtmagnesiumoxid
 
 Ammoniumstickstoff
 
-Stickstoff bewertet als Nitratstickstoff;
-Magnesium bewertet als wasserlösliches Magnesiumoxid;
-Mindest-pH: 4
-Stickstoff bewertet als Ammoniumstickstoff
-
-Magnesiumnitrat auf
-chemischem Wege
-oder durch Lösen in
-Wasser gewonnenes
-Erzeugnis
-ammoniakhaltiges
-Wasser
-
 189 Ammoniakgas
 
 80 % N
 
 Ammoniumstickstoff
 
-Stickstoff bewertet als Ammoniumstickstoff
-
-Ammoniak
-
 2.
-
-23
 
 Der Dünger ist mit einem
 Hinweis zu kennzeichnen,
@@ -2292,6 +2297,20 @@ dass er nicht zur Oberflächendüngung geeignet ist.
 Phosphatdünger
 Allgemeine Bestimmung
 Sofern in Spalte 5 ein Siebdurchgang angegeben ist, müssen die Granulate eines granulierten Düngers unter Feuchtigkeitseinfluss zerfallen.
+210 Thomasphosphat
+12 % P2O5
+in 2 %iger ZitronenPhosphat bewertet als mineralCalciumsilicophos*
+säure lösliches Phosphat säurelösliches P2O5, mindestens phate; Bearbeiten
+75 % des angegebenen Gehalts
+phosphathaltiger
+an P2O5 in 2 %iger ZitronenSchlacke aus der
+säure löslich oder 10 % P2O5
+Stahlgewinnung
+bewertet als in 2 %iger Zitronensäure löslich Siebdurchgang:
+9 6 % bei 0,63 mm,
+75 % bei 0,16 mm
+
+23
 
 916.171.1
 
@@ -2333,18 +2352,6 @@ Besondere Bestimmungen
 
 7
 
-210 Thomasphosphat
-*
-
-12 % P2O5
-
-in 2 %iger Zitronensäure lösliches Phosphat
-
-Calciumsilicophosphate; Bearbeiten
-phosphathaltiger
-Schlacke aus der
-Stahlgewinnung
-
 220 Einfaches Superphosphat
 *
 
@@ -2352,6 +2359,11 @@ Stahlgewinnung
 
 neutral-ammoncitratlösliches Phosphat,
 wasserlösliches Phosphat
+
+Monocalciumphosphat
+und Calciumsulfat;
+Aufschliessen gemahlenen Rohphosphats
+mit Schwefelsäure
 
 221 Konzentriertes
 Superphosphat
@@ -2372,12 +2384,15 @@ neutral-ammoncitratlösliches Phosphat,
 wasserlösliches
 Phosphat
 
-Phosphat bewertet als mineralsäurelösliches P2O5, mindestens
-75 % des angegebenen Gehalts
-an P2O5 in 2 %iger Zitronensäure löslich oder 10 % P2O5
-bewertet als in 2 %iger Zitronensäure löslich Siebdurchgang:
-9 6 % bei 0,63 mm,
-75 % bei 0,16 mm
+230 Teilaufgeschlossenes
+Rohphosphat
+*
+
+20 % P2O5
+
+mineralsäurelösliches
+Phosphat, wasserlösliches Phosphat
+
 Phosphat bewertet als neutralammoncitratlösliches P2O5,
 mindestens 93 % des angegebenen Gehalts an P2O5 wasserlöslich
 Einwaage: 1 g
@@ -2387,19 +2402,23 @@ Einwaage: 1 g
 Phosphat bewertet als neutralammoncitratlösliches P2O5,
 mindestens 85 % des angegebenen Gehalts an P2O5 wasserlöslich
 Einwaage: 3 g
+Phosphat bewertet als mineralsäurelösliches P2O5, 40 % des
+angegebenen Gehalts an P2O5
+wasserlöslich;
+Siebdurchgang:
+98 % bei 0,63 mm,
+90 % bei 0,16 mm
 
 24
 
-Monocalciumphosphat
-und Calciumsulfat;
-Aufschliessen gemahlenen Rohphosphats
-mit Schwefelsäure
 Monocalciumphosphatund Calciumsulfat;
 Aufschliessen gemahlenen Rohphosphats
 mit Schwefelsäure und
 Phosphorsäure
 Monocalciumphosphat;
 gemahlenes Rohphosphats mit Phosphorsäure aufgeschlossen
+Mono-, Tricalciumphosphat, Calciumsulfat; Teilaufschliessen
+gemahlenen Rohphosphats mit Schwefelund Phosphorsäure
 
 916.171.1
 
@@ -2440,18 +2459,6 @@ Besondere Bestimmungen
 6
 
 7
-
-230 Teilaufgeschlossenes
-Rohphosphat
-*
-
-20 % P2O5
-
-mineralsäurelösliches
-Phosphat, wasserlösliches Phosphat
-
-Mono-, Tricalciumphosphat, Calciumsulfat; Teilaufschliessen
-gemahlenen Rohphosphats mit Schwefelund Phosphorsäure
 
 231 Teilaufgeschlossenes
 Rohphosphat mit
@@ -2481,12 +2488,25 @@ Magnesium
 alkalisch ammoncitratlösliches Phosphat,
 Gesamtmagnesiumoxid
 
-Phosphat bewertet als mineralsäurelösliches P2O5, 40 % des
-angegebenen Gehalts an P2O5
-wasserlöslich;
-Siebdurchgang:
-98 % bei 0,63 mm,
-90 % bei 0,16 mm
+Mono-, Tricalciumphosphat, Calciumsulfat,
+Magnesiumsulfat; Teillöslichkeit gemahlenen
+Rohphosphats mit
+Schwefel- und Phosphorsäure, Zugeben von
+Magnesiumsulfat oder oxid
+Dicalciumphosphatdihydrat; Fällen mineralischer Phosphate oder
+aus Knochen gelöster
+Phosphorsäure
+Dicalciumphosphat,
+Der Gehalt an wasserlösliMagnesiumphosphat,
+chem Magnesiumoxid darf
+Magnesiumcarbonat
+angegeben sein.
+
+250 Glühphosphat
+*
+
+25 % P2O5
+
 Phosphat bewertet als mineralsäurelösliches P2O5, mindestens
 40 % des angegebenen Gehalts
 an P2O5 wasserlöslich;
@@ -2505,23 +2525,24 @@ Gesamtmagnesiumoxid;
 Siebdurchgang:
 98 % bei 0,63 mm,
 90 % bei 0,16 mm
+Phosphat bewertet als alkalisch
+ammoncitratlösliches P2O5;
+Siebdurchgang:
+96 % bei 0,63 mm,
+75 % bei 0,16 mm
 
 25
 
 6 % MgO
 
-Mono-, Tricalciumphosphat, Calciumsulfat, Magnesiumsulfat;
-Teillöslichkeit gemahlenen Rohphosphats mit
-Schwefel- und Phosphorsäure, Zugeben von
-Magnesiumsulfat oder oxid
-Dicalciumphosphatdihydrat; Fällen mineralischer Phosphate oder
-aus Knochen gelöster
-Phosphorsäure
-Dicalciumphosphat,
-Der Gehalt an wasserlösliMagnesiumphosphat,
-chem Magnesiumoxid darf
-Magnesiumcarbonat
-angegeben sein.
+alkalisch ammoncitratlösliches Phosphat
+
+Alkalicalciumphosphat;
+Calciumsilikat; thermisches Aufschliessen
+unter Einwirkung von
+Alkaliverbindungen
+und Kieselsäure auf
+Rohphosphat
 
 916.171.1
 
@@ -2563,19 +2584,6 @@ Besondere Bestimmungen
 
 7
 
-250 Glühphosphat
-*
-
-25 % P2O5
-
-alkalisch ammoncitratlösliches Phosphat
-
-Phosphat bewertet als alkalisch
-ammoncitratlösliches P2O5;
-Siebdurchgang:
-96 % bei 0,63 mm,
-75 % bei 0,16 mm
-
 251 Rohphosphat mit
 wasserlöslichem Anteil
 
@@ -2595,6 +2603,12 @@ mineralsäurelösliches
 Phosphat, alkalisch
 ammoncitratlösliches
 Phosphat
+
+Mono-, Tricalciumphosphat, Calciumsulfat
+Teilaufschliessen
+gemahlenen Rohphosphats mit Schwefelsäure
+Aluminium-, Calciumphosphat; thermisches Aufschliessen
+von Rohphosphat
 
 270 Rohphosphat, gemahlen
 
@@ -2619,19 +2633,9 @@ Siebdurchgang:
 Phosphat bewertet als mineralsäurelösliches P2O5; mindestens
 40 % des angegebenen Gehalts
 an P2O5 in 2 %iger Ameisensäure löslich;
-
-Alkalicalciumphosphat;
-Calciumsilikat; thermisches Aufschliessen
-unter Einwirkung von
-Alkaliverbindungen
-und Kieselsäure auf
-Rohphosphat
-Mono-, Tricalciumphosphat, Calciumsulfat
-Teilaufschliessen
-gemahlenen Rohphosphats mit Schwefelsäure
-Aluminium-, Calciumphosphat; thermisches
-Aufschliessen von
-Rohphosphat
+Siebdurchgang:
+98 % bei 0,315 mm,
+90 % bei 0,16 mm
 
 26
 
@@ -2683,15 +2687,8 @@ Besondere Bestimmungen
 
 7
 
-Tricalciumphosphat,
-Calciumcarbonat,
-Vermahlen weicherdigen Rohphosphats
-
-Der Siebdurchgang bei
-0,063 mm muss angegeben
-sein.
-
-271 Weicherdiges Rohphosphat
+271 Weicherdiges
+Rohphosphat
 *
 
 25 % P2O5
@@ -2701,7 +2698,17 @@ Phosphat, in 2 %iger
 Ameisensäure lösliches
 Phosphat
 
-272 Weicherdiges Rohphosphat mit Magnesium
+Tricalciumphosphat,
+Calciumcarbonat,
+Vermahlen weicherdigen Rohphosphats
+
+Der Siebdurchgang bei
+0,063 mm muss angegeben
+sein.
+
+272 Weicherdiges
+Rohphosphat mit
+Magnesium
 
 16 % P2O5
 
@@ -2711,24 +2718,6 @@ Ameisensäure lösliches
 Phosphat;
 Gesamtmagnesiumoxid
 
-6 % MgO
-
-280 Rohphosphat mit
-kohlensaurem Kalk
-
-27
-
-14 % P2O5
-
-mineralsäurelösliches
-Phosphat, in 2 %iger
-Ameisensäure lösliches
-Phosphat;
-40 % CaCO3 Calciumcarbonat
-
-Siebdurchgang:
-98 % bei 0,315 mm,
-90 % bei 0,16 mm
 Phosphat bewertet als mineralsäurelösliches P2O5, mindestens
 55 % des angegebenen Gehalts
 an P2O5 in 2 %iger Ameisensäure löslich;
@@ -2746,6 +2735,21 @@ Phosphat bewertet als mineralsäurelösliches P2O5, mindestens
 40 % des angegebenen Gehalts
 an P2O5 in 2 %iger Ameisensäure löslich;
 Kalk bewertet als CaCO3
+
+6 % MgO
+
+280 Rohphosphat mit
+kohlensaurem Kalk
+
+27
+
+14 % P2O5
+
+mineralsäurelösliches
+Phosphat, in 2 %iger
+Ameisensäure lösliches
+Phosphat;
+40 % CaCO3 Calciumcarbonat
 
 Tricalciumphosphat,
 Calciumcarbonat,
@@ -2858,8 +2862,8 @@ Siebdurchgang:
 90 % bei 0,16 mm
 mit
 b) kohlensaurem Kalk
-aus Meeresalgen mit
-Siebdurchgang:
+aus Meeresalgen
+mit Siebdurchgang:
 97 % bei 2,0 mm
 70 % bei 0,8 mm
 Tricalciumphosphat,
@@ -3075,14 +3079,6 @@ Höchstgehalt an Chlor: 3 % Cl
 Magnesium in Form wasserlöslicher Salze ausgedrückt als
 Magnesiumoxid; Kali bewertet
 als wasserlösliches K2O Höchstgehalt an Chlor: 3 % Cl
-Kali bewertet als wasserlösliches
-K2O;
-Schwefel bewertet als S (6 %)
-oder SO3
-
-durch Mischen von
-Kaliumsulfat und
-Schwefelsäure gewonnenes Erzeugnis
 
 333 Kaliumsulfat-Lösung
 
@@ -3104,12 +3100,21 @@ wasserlösliches
 Kaliumoxid;
 wasserlösliches Schwefelsäureanhydrid
 
+Kali bewertet als wasserlösliches
+K2O;
+Schwefel bewertet als S (6 %)
+oder SO3
+
 Kaliumsulfat,
 Magnesiumsulfat
 
-Magnesiumsulfatmonohydrat, Kaliumsulfat; Aufbereiten von
-Kieserit unter Zugabe
-von Kaliumsulfat
+Magnesiumsulfatmonohydrat, Kaliumsulfat; Aufbereiten
+von Kieserit unter
+Zugabe von Kaliumsulfat
+durch Mischen von
+Kaliumsulfat und
+Schwefelsäure gewonnenes Erzeugnis
+
 Der Dünger darf nur in
 geschlossenen Behältern in
 Verkehr gebracht werden
@@ -3684,7 +3689,6 @@ CaO mindestens 2 % beträgt.
 Landwirtschaftliche Produktion
 
 Teil 2
-
 Allgemeine Bestimmung
 Die mit einem Stern (*) versehenen Düngertypen dürfen als EG-Düngemittel bezeichnet werden
 
@@ -4912,7 +4916,6 @@ und durch Suspendieren in Wasser gewonnenes Erzeugnis
 Landwirtschaftliche Produktion
 
 Teil 3
-
 Anmeldpflichtige Dünger
 Organische und organisch-mineralische Dünger
 Anforderungen an die einzelnen Düngertypen
@@ -5194,7 +5197,7 @@ Gesamtstickstoff
 2 % P2O5
 Gesamtphosphat
 2 % K2O
-wasserlösliches Kaliuminsgesamt 6 % oxid
+wasserlösliches Kaliinsgesamt 6 % umoxid
 942 Organischer
 Mehrnährstoffdünger
 
@@ -5547,12 +5550,11 @@ hinzuweisen (z.B. Peruguano).
 
 Auf die Tierart und Herkunft ist hinzuweisen.
 
-Landwirtschaftliche Produktion
-
 916.171.1
 
-Teil 4
+Landwirtschaftliche Produktion
 
+Teil 4
 Allgemeine Bestimmung
 Die mit einem Stern (*) versehenen Düngertypen dürfen als EG-Düngemittel bezeichnet werden
 
@@ -5561,26 +5563,58 @@ Als Spurennährstoffe in Komplexform gelten Verbindungen, bei denen das Metall i
 vorliegt:
 1. Chelatbildner:
 Säuren oder Natrium-, Kalium- oder Ammoniumsalze von:
+EDTA
+HEEDTA
+DTPA
+EDDHA [o,o]
+EDDHA [o,p]
+EDDCHA
+EDDHMA [o,o]
+EDDHMA [o,p]
 EDDHSA
 
+Ethylendiamintetraessigsäure
+2-Hydroxyethylendiamintriessigsäure
+Diethylentriaminpentaessigsäure
+Ethylendiamin-N,N’-di[(ortho-hydroxyphenyl)essigsäure]
+Ethylendiamin-N-[(ortho -hydroxyphenyl)essigsäure]-N’-[(para-hydroxyphenyl)essigsäure]
+Ethylendiamin-N,N’-di[(5-carboxy-2-hydroxyphenyl)essigsäure]
+Ethylendiamin-N,N’-di[(ortho-hydroxy-methylphenyl)essigsäure]
+Ethylendiamin-N-[(ortho-hydroxy-methylphenyl)essigsäure]-N’-[(para-hydroxy-methylphenyl)essigsäure]
 Ethylendiamin-di-(2-hydroxy-5-sulfophenyl)essigsäure und dessen Kondensationserzeugnisse
 
 IDHA
 HBED
-TMHBED1
-NTA1
 
 Iminodibernsteinsäure
-N,N'-Bis(2-hydroxybenzyl)ethylenediamin-N,N'-diessigsäure
-Trimethylendiamin-N, N-bis-(O-hydroxybenzyl)-N, N-diessigsäure
-Nitrilotriessigsäure
+N,N’-Bis(2-hydroxybenzyl)ethylenediamin-N,N’-diessigsäure
 
-1
+54
 
+C10H16O8N2
+C10H18O7N2
+C14H23O10N3
+C18H20O6N2
+C18H20O6N2
+C20H20O10N2
+C20H24O6N2
+C20H24O6N2
 C18H20O12S2 + n*
 (C12H14O8N2S)
 C8H11O8N
 C20H24N2O6
+
+916.171.1
+
+Düngerbuch-Verordnung WBF
+
+TMHBED1
+NTA1
+1
+
+Trimethylendiamin-N, N-bis-(O-hydroxybenzyl)-N, N-diessigsäure
+Nitrilotriessigsäure
+
 C21H26O6N2
 C6H9O6N
 
@@ -5591,26 +5625,25 @@ Nachfolgend aufgeführte Komplexbildner sind nur für Anwendungen der düngenden
 stellen Zinklignosulfonat, Eisenlignosulfonat, Kupferlignosulfonat und Manganlignosulfonat dar, die direkt in den Boden eingebracht werden
 können.
 Säuren oder Natrium-, Kalium- oder Ammoniumsalze von:
-
-54
-
-916.171.1
-
-Düngerbuch-Verordnung WBF
-
 LS
 HEDPA2
 Zitronensäure2
 2
 
-–
-C2H8O7P2
-C6H8O7
+55
 
 Lignosulfonsäure
 Organophosphonsäure (1-Hydroxy-ethylidendiphosphonsäure)
 
 nicht bei EG-Düngemitteln
+
+–
+C2H8O7P2
+C6H8O7
+
+916.171.1
+
+Landwirtschaftliche Produktion
 
 Anforderungen an die einzelnen Düngertypen
 Dünger mit Spurnährstoffen
@@ -5682,22 +5715,40 @@ ergänzt durch die
 0,01% Cu
 Eisen
 Angaben «mit» sowie
-0,5%
-Fe
+0,5% Fe
 Mangan
 durch den Namen der
-0,1%
-Mn
+0,1% Mn
 Spurennährstoffe oder
 0,001% Mo, oderMolybdän
 0,01% Zn
 Zink
+durch ihr chemisches
+b. Gartenbau oder
+Symbol in der ReihenBlattdüngung
+folge von Spalte 3
+0,01% B
+*
+0,002% Co
+0,002% Cu
+0,02% Fe
+0,01% Mn
+0,001% Mo, oder
+0,002% Zn
 
-55
+56
+
+a. bei nicht völlig wasserlöslichen
+Nährstoffen der Gesamtgehalt
+und, wenn mindestens die Hälfte des Gesamtgehaltes wasserlöslich ist, der wasser-lösliche
+Gehalt;
+b. bei völlig wasserlöslichen
+Nährstoffen der wasserlösliche
+Gehalt.
 
 916.171.1
 
-Landwirtschaftliche Produktion
+Düngerbuch-Verordnung WBF
 
 Dünger mit Spurnährstoffen
 
@@ -5734,19 +5785,7 @@ Besondere Bestimmungen
 
 7
 
-durch ihr chemisches
-Symbol in der Reihenfolge von Spalte 3
-*
-
-b. Gartenbau oder
-Blattdüngung
-0,01% B
-0,002% Co
-0,002% Cu
-0,02% Fe
-0,01% Mn
-0,001% Mo, oder
-0,002% Zn
+2.
 
 Organische und organisch-mineralische Dünger
 Zugabe von Spurennährstoffen zu Dünger der im Teil 3 aufgeführten Typen
@@ -5769,27 +5808,34 @@ Namen der Spurennährstoffe oder ihrer
 chemischen Symbole in
 der Reihenfolge der
 Spalte 2
+Spurennährstoffe bewertet
+1012 Typenbezeichnung für 0,01 % B
+0,01 % Fe
+als Gesamtgehalt
+Torfmischdünger,
+0,003 % Cu
+ergänzt durch die
+Angabe «mit Spurennährstoff» oder ergänzt
+durch die Angabe
+«mit» sowie durch den
+Namen der Spurennährstoffe oder ihrer
+chemischen Symbole in
+der Reihenfolge der
+Spalte 2
 
-a. bei nicht völlig wasserlöslichen
-Nährstoffen der Gesamtgehalt
-und, wenn mindestens die Hälfte
-des Gesamtgehaltes wasserlöslich ist, der wasser-lösliche
-Gehalt;
-b. bei völlig wasserlöslichen
-Nährstoffen der wasserlösliche
-Gehalt.
-
-2.
-
-56
+57
 
 wie in den entsprechenden Artikeln:
 Zugeben von
 Spurennährstoffen
 
+wie im entsprechenden Artikel:
+Zugeben von
+Spurennährstoffen
+
 916.171.1
 
-Düngerbuch-Verordnung WBF
+Landwirtschaftliche Produktion
 
 Dünger mit Spurnährstoffen
 
@@ -5826,13 +5872,6 @@ Besondere Bestimmungen
 
 7
 
-Spurennährstoffe bewertet
-als Gesamtgehalt
-
-wie im entsprechenden Artikel:
-Zugeben von
-Spurennährstoffen
-
 Bor bewertet als Gesamtgehalt; Siebdurchgang:
 98 % bei 0,063 mm
 Bor bewertet als wasserlösliches B
@@ -5845,18 +5884,6 @@ Borsäure mit
 Aminoethanol
 Natriumborat
 
-1012 Typenbezeichnung für 0,01 % B
-Torfmischdünger,
-0,01 % Fe
-ergänzt durch die
-0,003 % Cu
-Angabe «mit Spurennährstoff» oder ergänzt
-durch die Angabe
-«mit» sowie durch den
-Namen der Spurennährstoffe oder ihrer
-chemischen Symbole in
-der Reihenfolge der
-Spalte 2
 Spurennährstoffdünger
 1.
 Bordünger
@@ -5878,6 +5905,8 @@ wasserlösliches Bor
 *
 1050 Borsäure
 *
+1060 Bordünger-Lösung
+*
 
 10 % B
 
@@ -5887,17 +5916,39 @@ wasserlösliches Bor
 
 wasserlösliches Bor
 
-57
+2%B
 
+wasserlösliches Bor
+
+1070 Bordünger-Suspension
+*
+
+2%B
+
+Gesamtbor
+wasserlösliches Bor,
+falls vorhanden
+
+58
+
+Bor bewertet als wasserlösliches B
 Bor bewertet als wasserlösliches B
 Bor bewertet als wasserlösliches B
 
 Umsetzen von
 Boraten mit Säuren
+Lösen von
+Borethanolamin,
+Natriumborat oder
+Borsäure in
+Wasser
+Bor bewertet als Gesamtbor Suspendieren von
+Borsäure, Natriumborat, Calciumborat
+und/oder Borethanolamin in Wasser
 
 916.171.1
 
-Landwirtschaftliche Produktion
+Düngerbuch-Verordnung WBF
 
 Dünger mit Spurnährstoffen
 
@@ -5934,23 +5985,9 @@ Besondere Bestimmungen
 
 7
 
-Bor bewertet als wasserlösliches B
-
-1060 Bordünger-Lösung
-*
-
-2%B
-
-wasserlösliches Bor
-
-1070 Bordünger-Suspension
-*
-
-2%B
-
-Gesamtbor
-wasserlösliches Bor,
-falls vorhanden
+Kobalt bewertet als wasserlösliches Co; mindestens
+80 % des angegebenen
+Gehaltes in Chelatform
 
 2.
 Kobaltdünger
@@ -5972,19 +6009,21 @@ Kobalt
 Gesamtkobalt in
 Komplexform
 
-58
+1120 Kobaltsalz
+*
+1130 Kobaltdünger-Lösung
+*
 
-Lösen von
-Borethanolamin,
-Natriumborat oder
-Borsäure in
-Wasser
-Bor bewertet als Gesamtbor Suspendieren von
-Borsäure, Natriumborat, Calciumborat
-und/oder Borethanolamin in Wasser
-Kobalt bewertet als wasserlösliches Co; mindestens
-80 % des angegebenen
-Gehaltes in Chelatform
+19 % Co
+
+wasserlösliches
+Kobalt
+wasserlösliches
+Kobalt
+
+59
+
+2 % Co
 
 Wasserlösliches
 Erzeugnis, das
@@ -6002,10 +6041,20 @@ Gehaltes in Komplexform
 Verbindung mit
 einem zugelassenen Komplexbildner erhaltenes
 Kobalt enthält
+Kobalt bewertet als wasser- Kobaltsalz
+Das Anion des Salzes ist anzugeben.
+lösliches Co
+Kobalt bewertet als wasser- Lösen von Kobalt- Das Anion des Salzes ist anzugelösliches Co; Werden ein
+salz, Kobaltchelat ben.
+Kobaltsalz und ein Kobalt- oder Kobaltkomplex in Wasser
+komplex gemischt, muss
+der Anteil in Komplexform
+mindestens 40 % des
+wasserlöslichen Co betragen.
 
 916.171.1
 
-Düngerbuch-Verordnung WBF
+Landwirtschaftliche Produktion
 
 Dünger mit Spurnährstoffen
 
@@ -6042,33 +6091,10 @@ Besondere Bestimmungen
 
 7
 
-19 % Co
-
-wasserlösliches
-Kobalt
-wasserlösliches
-Kobalt
-
-Kobalt bewertet als wasserlösliches Co
-Kobalt bewertet als wasserlösliches Co; Werden ein
-Kobaltsalz und ein Kobaltkomplex gemischt, muss
-der Anteil in Komplexform
-mindestens 40 % des
-wasserlöslichen Co betragen.
-
-Kobaltsalz
-
 Kupfer bewertet als
 Gesamtgehalt;
 Siebdurchgang:
 98 % bei 0,063 mm
-
-1120 Kobaltsalz
-*
-1130 Kobaltdünger-Lösung
-*
-
-2 % Co
 
 3.
 Kupferdünger
@@ -6087,18 +6113,23 @@ Kupfer
 wasserlösliches
 Kupfer
 
-59
+1225 Kupferkomplex
+*
 
-Das Anion des Salzes ist anzugeben.
-Lösen von Kobalt- Das Anion des Salzes ist ansalz, Kobaltchelat zugeben.
-oder Kobaltkomplex in Wasser
+5 % Cu
+
+wasserlösliches
+Kupfer
+Gesamtkupfer in
+Komplexform
+
+60
 
 Mischen von
 Kupfersalz,
 Kupferoxid,
 Kupferhydroxid
-oder einem
-Kupferchelat, auch
+oder einem Kupferchelat, auch
 Zugeben von
 unbedenklichem
 Trägerstoff
@@ -6109,6 +6140,17 @@ Erzeugnis, das
 durch chemische
 Gehaltes an Cu in ChelatVerbindung mit
 form
+einem oder mehreren Chelatbildnern
+erhaltenes Kupfer
+enthält
+Kupfer bewertet als wasser- Wasserlösliches
+lösliches Cu; der KomErzeugnis, das
+plexanteil muss mindestens durch chemische
+80 % des wasserlöslichen
+Verbindung mit
+Kupfers betragen
+einem zugelassenen Komplexbildner erhaltenes
+Kupfer enthält
 
 Der Gehalt an wasserlöslichem
 Kupfer darf angegeben sein, wenn
@@ -6119,7 +6161,7 @@ muss angegeben sein.
 
 916.171.1
 
-Landwirtschaftliche Produktion
+Düngerbuch-Verordnung WBF
 
 Dünger mit Spurnährstoffen
 
@@ -6156,27 +6198,10 @@ Besondere Bestimmungen
 
 7
 
-1225 Kupferkomplex
-*
-
-5 % Cu
-
-wasserlösliches
-Kupfer
-Gesamtkupfer in
-Komplexform
-
-1230 Kupfersalz
-*
-1240 Kupferhydroxid
-*
-
 20 % Cu
-45 % Cu
 
-wasserlösliches
-Kupfer
-Kupfer
+Das Anion des Salzes ist
+anzugeben.
 
 1250 Kupferoxid
 *
@@ -6192,79 +6217,6 @@ Kupfer
 
 Kupfer
 
-60
-
-einem oder mehreren Chelatbildnern
-erhaltenes Kupfer
-enthält
-Kupfer bewertet als wasser- Wasserlösliches
-lösliches Cu; der Komplex- Erzeugnis, das
-anteil muss mindestens
-durch chemische
-80 % des wasserlöslichen
-Verbindung mit
-Kupfers betragen
-einem zugelassenen Komplexbildner erhaltenes
-Kupfer enthält
-Das Anion des Salzes ist
-Kupfer bewertet als wasser- Kupfersalz
-anzugeben.
-lösliches Cu
-Kupfer bewertet als
-Kupferhydroxid
-Gesamtkupfer;
-Siebdurchgang:
-98 % bei 0,063 mm
-Kupfer bewertet als
-Kupferoxid
-Gesamtkupfer;
-Siebdurchgang:
-98 % bei 0,063 mm
-Kupfer bewertet als
-Kupferoxichlorid
-Gesamtkupfer;
-Siebdurchgang:
-98 % bei 0,063 mm
-
-916.171.1
-
-Düngerbuch-Verordnung WBF
-
-Dünger mit Spurnährstoffen
-
-Anhang 1, Teil 4
-
-Nr.
-
-Typenbezeichnung
-
-Mindestgehalte (in
-Gewichtsprozenten)
-
-Typenbestimmende
-Bestandteile, Nährstoffformen und -löslichkeiten
-
-Bewertung; weitere Erfordernisse
-
-Zusammensetzung;
-Art der Herstellung
-
-Besondere Bestimmungen
-
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
 1252 KupferdüngerSuspension
 *
 
@@ -6275,25 +6227,42 @@ wasserlösliches
 Kupfer, falls
 vorhanden
 
+Kupfer bewertet als wasserlösliches Cu
+Kupfer bewertet als
+Gesamtkupfer;
+Siebdurchgang:
+98 % bei 0,063 mm
+Kupfer bewertet als
+Gesamtkupfer;
+Siebdurchgang:
+98 % bei 0,063 mm
+Kupfer bewertet als
+Gesamtkupfer;
+Siebdurchgang:
+98 % bei 0,063 mm
 Kupfer bewertet als
 Gesamtgehalt
 
-Das Anion des Salzes ist anzugeben.
+Kupfersalz
 
-1260 Kupferdünger-Lösung
-*
-
-2 % Cu
+45 % Cu
 
 wasserlösliches
 Kupfer
+Kupfer
 
-Kupfer bewertet als
-wasserlösliches Cu;
-werden ein Kupfersalz und
-ein Kupferkomplex
-gemischt, muss der Anteil
-in Komplexform mindestens 40 % des wasserlöslichen Cu betragen.
+1230 Kupfersalz
+*
+1240 Kupferhydroxid
+*
+
+61
+
+Kupferhydroxid
+
+Kupferoxid
+
+Kupferoxichlorid
 
 Suspendieren
 von Kupfersalz,
@@ -6301,23 +6270,6 @@ Kupferoxid,
 Kupferhydroxid,
 Kupferchelat
 und/oder Kupferoxychlorid
-Lösen von Kupfersalz und/oder
-einem Kupferchelat oder Kupferkomplex in Wasser
-
-4.
-Eisendünger
-1310 Eisenchelat
-*
-
-5 % Fe
-
-wasserlösliches Eisen Eisen bewertet als wasserlösliches Fe; mindestens
-80 % des angegebenen
-Gehaltes an Fe in Chelatform
-
-61
-
-Eisenchelat
 
 Das Anion des Salzes ist anzugeben.
 
@@ -6360,55 +6312,57 @@ Besondere Bestimmungen
 
 7
 
+Kupfer bewertet als
+wasserlösliches Cu;
+werden ein Kupfersalz und
+ein Kupferkomplex
+gemischt, muss der Anteil
+in Komplexform mindestens 40 % des wasserlöslichen Cu betragen.
+
+Lösen von Kupfer- Das Anion des Salzes ist anzusalz und/oder
+geben.
+einem Kupferchelat oder Kupferkomplex in
+Wasser
+
+1260 Kupferdünger-Lösung
+*
+
+2 % Cu
+
+wasserlösliches
+Kupfer
+
+4.
+Eisendünger
+1310 Eisenchelat
+*
+
+5 % Fe
+
 1315 Eisenkomplex
 *
 
 5 % Fe
 
+wasserlösliches Eisen Eisen bewertet als wasserlösliches Fe; mindestens
+80 % des angegebenen
+Gehaltes an Fe in Chelatform
 wasserlösliches Eisen Eisen bewertet als wasserGesamteisen in
-lösliches Fe; der KomplexKomplexform
-anteil muss mindestens
+lösliches Fe; der Komplexanteil muss mindestens
+Komplexform
 80 % des wasserlöslichen
 Eisens betragen
 
 1320 Eisensalz
 *
-1330 Eisendünger-Lösung
-*
 
 12 % Fe
 
-1340 EisendüngerSuspension
-
-5 % Fe
-
-wasserlösliches Eisen Eisen bewertet als wasserlösliches Fe
-wasserlösliches Eisen Eisen bewertet als wasserlösliches Fe;
-werden ein Eisensalz und
-ein Eisenkomplex
-gemischt, muss der Anteil
-in Komplexform mindestens 40 % des wasserlöslichen Fe betragen.
-Eisen
-Eisen bewertet als Gesamtgehalt, mindestens 2 % Fe
-wasserlöslich
-
-5.
-Mangandünger
-1410 Manganchelat
-*
-
-5 % Mn
-
 62
 
-2 % Fe
+wasserlösliches Eisen Eisen bewertet als wasserlösliches Fe
 
-wasserlösliches
-Mangan
-
-Mangan bewertet als
-wasserlösliches Mn; mindestens 80 % des angegebenen Gehaltes an Mn in
-Chelatform
+Eisenchelat
 
 Wasserlösliches
 Erzeugnis, das
@@ -6417,20 +6371,7 @@ Verbindung mit
 einem zugelassenen Komplexbildner erhaltenes
 Eisen enthält
 Eisen (II)-Salz
-Lösen von Eisensalz und/oder
-einem Eisenchelat
-oder Eisenkomplex
-in Wasser
 
-Umsetzen von
-Eisensalzen mit
-Phosphorsäure
-Wasserlösliches
-Erzeugnis, das
-durch chemische
-Verbindung mit
-
-Das Anion des Salzes ist anzugeben.
 Das Anion des Salzes ist anzugeben.
 
 916.171.1
@@ -6471,6 +6412,107 @@ Besondere Bestimmungen
 6
 
 7
+
+1330 Eisendünger-Lösung
+*
+
+2 % Fe
+
+1340 EisendüngerSuspension
+
+5 % Fe
+
+5.
+Mangandünger
+1410 Manganchelat
+*
+
+5 % Mn
+
+wasserlösliches Eisen Eisen bewertet als wasserlösliches Fe;
+werden ein Eisensalz und
+ein Eisenkomplex
+gemischt, muss der Anteil
+in Komplexform mindestens 40 % des wasserlöslichen Fe betragen.
+Eisen
+Eisen bewertet als Gesamtgehalt, mindestens 2 % Fe
+wasserlöslich
+
+Lösen von Eisen- Das Anion des Salzes ist anzusalz und/oder
+geben.
+einem Eisenchelat
+oder Eisenkomplex
+in Wasser
+
+wasserlösliches
+Mangan
+
+Wasserlösliches
+Erzeugnis, das
+durch chemische
+Verbindung mit
+
+Mangan bewertet als
+wasserlösliches Mn; mindestens 80 % des angegebenen Gehaltes an Mn in
+Chelatform
+
+Umsetzen von
+Eisensalzen mit
+Phosphorsäure
+
+einem oder mehrerer Chelatbildner
+erhaltenes Mangan? enthält
+
+63
+
+916.171.1
+
+Landwirtschaftliche Produktion
+
+Dünger mit Spurnährstoffen
+
+Anhang 1, Teil 4
+
+Nr.
+
+Typenbezeichnung
+
+Mindestgehalte (in
+Gewichtsprozenten)
+
+Typenbestimmende
+Bestandteile, Nährstoffformen und -löslichkeiten
+
+Bewertung; weitere Erfordernisse
+
+Zusammensetzung;
+Art der Herstellung
+
+Besondere Bestimmungen
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+Wasserlösliches
+Erzeugnis, das
+durch chemische
+Verbindung mit
+einem zugelassenen Komplexbildner erhaltenes
+Mangan enthält
+Mischen von
+Mangansalz und
+Manganoxid
 
 1415 Mangankomplex
 *
@@ -6514,68 +6556,6 @@ wasserlösliches Mangan
 Mangan bewertet als
 Gesamtgehalt; Siebdurchgang:
 80 % bei 0,063 mm
-
-63
-
-40 % Mn
-
-einem oder mehrerer Chelatbildner
-erhaltenes Mangan? enthält
-Wasserlösliches
-Erzeugnis, das
-durch chemische
-Verbindung mit
-einem zugelassenen Komplexbildner erhaltenes
-Mangan enthält
-Mischen von
-Der Gehalt an wasserlöslichem
-Mangansalz und
-Mangan darf angegeben sein, wenn
-Manganoxid
-er mindestens ein Viertel des
-Gesamtgehaltes ausmacht.
-Das Anion des Salzes ist anzugeben
-Manganoxid
-
-916.171.1
-
-Landwirtschaftliche Produktion
-
-Dünger mit Spurnährstoffen
-
-Anhang 1, Teil 4
-
-Nr.
-
-Typenbezeichnung
-
-Mindestgehalte (in
-Gewichtsprozenten)
-
-Typenbestimmende
-Bestandteile, Nährstoffformen und -löslichkeiten
-
-Bewertung; weitere Erfordernisse
-
-Zusammensetzung;
-Art der Herstellung
-
-Besondere Bestimmungen
-
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
 Mangan bewertet als
 wasserlösliches Mn;
 wird ein Mangansalz mit
@@ -6583,86 +6563,32 @@ einem Mangankomplex
 gemischt, muss der Komplexanteil mindestens 40 %
 des wasserlöslichen Mn
 betragen
-Mangan bewertet als
-Gesamtgehalt
-
-Lösen von ManDas Anion des Salzes ist anzugansalz und/oder
-geben.
-Manganchelat oder
-Mangankomplex
-in Wasser
 
 1450 Mangandünger-Lösung
 *
+
+64
+
+40 % Mn
 
 2 % Mn
 
 wasserlösliches
 Mangan
 
-1460 MangandüngerSuspension
-*
+Der Gehalt an wasserlöslichem
+Mangan darf angegeben sein, wenn
+er mindestens ein Viertel des
+Gesamtgehaltes ausmacht.
+Das Anion des Salzes ist anzugeben
 
-17 % Mn
+Manganoxid
 
-Mangan
-wasserlösliches
-Mangan,
-falls vorhanden
-
-35 % Mo
-
-wasserlösliches
-Molybdän
-
-Molybdän bewertet als
-wasserlösliches Mo
-
-35 % Mo
-
-wasserlösliches
-Molybdän
-wasserlösliches
-Molybdän
-wasserlösliches
-Molybdän
-
-Molybdän bewertet als
-wasserlösliches Mo
-Molybdän bewertet als
-wasserlösliches Mo
-Molybdän bewertet als
-wasserlösliches Mo
-
-6.
-Molybdändünger
-1510 Molybdändünger
-*
-1520 Natriummolybdat
-*
-1530 Ammoniummolybdat
-*
-1540 MolybdändüngerLösung
-*
-
-64
-
-50 % Mo
-3 % Mo
-
-Suspendieren von
-Mangansalz,
-Manganchelat
-und/oder Manganoxid in Wasser
-Mischen von
-Natrium- und
-Ammoniummolybdat
-Natriummolybdat
-Ammoniummolybdat
-Lösen von Natrium- oder Ammoniummolybdat in
-Wasser
-
-Das Anion des Salzes ist anzugeben.
+Lösen von ManDas Anion des Salzes ist anzugansalz und/oder
+geben.
+Manganchelat oder
+Mangankomplex
+in Wasser
 
 916.171.1
 
@@ -6703,29 +6629,117 @@ Besondere Bestimmungen
 
 7
 
-Wasserlösliches
-Erzeugnis, das
-durch chemische
-Verbindung mit
-einem/mehreren
-zugelassenen
-Chelatbildner/n
-erhaltenes Zink
-enthält
-Wasserlösliches
-Erzeugnis, das
-durch chemische
-Verbindung mit
-einem zugelassenen Komplexbildner erhaltenes Zink
-enthält
-Zinksalz
+17 % Mn
+
+Mangan
+wasserlösliches
+Mangan,
+falls vorhanden
+
+Mangan bewertet als
+Gesamtgehalt
+
+Suspendieren von
+Mangansalz,
+Manganchelat
+und/oder Manganoxid in Wasser
+
 Das Anion des Salzes ist anzugeben.
-Auf chemischem
-Der Gehalt an wasserlöslichem
-Weg gewonnenes Zink darf angegeben sein, wenn er
-Erzeugnis, das als mindestens ein Viertel des GesamtHauptbestandteil
-gehaltes ausmacht.
-Zinkoxid enthält
+
+35 % Mo
+
+wasserlösliches
+Molybdän
+
+Molybdän bewertet als
+wasserlösliches Mo
+
+35 % Mo
+
+wasserlösliches
+Molybdän
+wasserlösliches
+Molybdän
+wasserlösliches
+Molybdän
+
+Molybdän bewertet als
+wasserlösliches Mo
+Molybdän bewertet als
+wasserlösliches Mo
+Molybdän bewertet als
+wasserlösliches Mo
+
+Mischen von
+Natrium- und
+Ammoniummolybdat
+Natriummolybdat
+
+1460 MangandüngerSuspension
+*
+
+6.
+Molybdändünger
+1510 Molybdändünger
+*
+1520 Natriummolybdat
+*
+1530 Ammoniummolybdat
+*
+1540 MolybdändüngerLösung
+*
+
+65
+
+50 % Mo
+3 % Mo
+
+Ammoniummolybdat
+Lösen von Natrium- oder Ammoniummolybdat in
+Wasser
+
+916.171.1
+
+Landwirtschaftliche Produktion
+
+Dünger mit Spurnährstoffen
+
+Anhang 1, Teil 4
+
+Nr.
+
+Typenbezeichnung
+
+Mindestgehalte (in
+Gewichtsprozenten)
+
+Typenbestimmende
+Bestandteile, Nährstoffformen und -löslichkeiten
+
+Bewertung; weitere Erfordernisse
+
+Zusammensetzung;
+Art der Herstellung
+
+Besondere Bestimmungen
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+Zink bewertet als wasserlösliches Zn; mindestens
+80 % des angegebenen
+Gehalts an Zn in Chelatform
 
 7.
 Zinkdünger
@@ -6736,10 +6750,6 @@ Zinkdünger
 
 wasserlösliches Zink
 
-Zink bewertet als wasserlösliches Zn; mindestens
-80 % des angegebenen
-Gehalts an Zn in Chelatform
-
 1615 Zinkkomplex
 *
 
@@ -6748,10 +6758,6 @@ Gehalts an Zn in Chelatform
 wasserlösliches Zink
 Gesamtzink in
 Komplexform
-
-Zink bewertet als wasserlösliches Zn; der Komplexanteil muss mindestens
-80 % des wasserlöslichen
-Zn betragen
 
 1620 Zinksalz
 *
@@ -6766,16 +6772,41 @@ wasserlösliches Zink
 
 Gesamtzink
 
-Zink bewertet als
-Gesamtgehalt
-Zink bewertet als
-Gesamtgehalt
+66
 
-65
+Wasserlösliches
+Erzeugnis, das
+durch chemische
+Verbindung mit
+einem/mehreren
+zugelassenen
+Chelatbildner/n
+erhaltenes Zink
+enthält
+Wasserlösliches
+Zink bewertet als wasserErzeugnis, das
+lösliches Zn; der Komplexanteil muss mindestens durch chemische
+80 % des wasserlöslichen
+Verbindung mit
+Zn betragen
+einem zugelassenen Komplexbildner erhaltenes Zink
+enthält
+Zinksalz
+Das Anion des Salzes ist anzugeZink bewertet als
+ben.
+Gesamtgehalt
+Zink bewertet als
+Auf chemischem
+Der Gehalt an wasserlöslichem
+Gesamtgehalt
+Weg gewonnenes Zink darf angegeben sein, wenn er
+Erzeugnis, das als mindestens ein Viertel des GesamtHauptbestandteil
+gehaltes ausmacht.
+Zinkoxid enthält
 
 916.171.1
 
-Landwirtschaftliche Produktion
+Düngerbuch-Verordnung WBF
 
 Dünger mit Spurnährstoffen
 
@@ -6841,7 +6872,7 @@ Das Anion des Salzes ist anzugeben.
 1655 Zinkdünger-Suspension 20 % Zn
 *
 
-66
+67
 
 Zink bewertet als wasserlösliches Zn;
 wird ein Zinksalz mit einem
@@ -6858,14 +6889,16 @@ Zinkchelat oder
 Zinkkomplex in
 Wasser
 
-Suspendieren von Das Anion des Salzes ist anzuZinksalz, Zinkche- geben.
-lat und/oder
+Suspendieren von
+Zinksalz, Zinkchelat und/oder
 Zinkoxid in
 Wasser
 
+Das Anion des Salzes ist anzugeben.
+
 916.171.1
 
-Düngerbuch-Verordnung WBF
+Landwirtschaftliche Produktion
 
 Dünger mit Spurnährstoffen
 
@@ -6918,24 +6951,23 @@ vorliegende Gehaltsanteile, sowie
 die Chelat- oder Komplexbildner
 sind anzugeben; bei der Angabe der
 Gehalte sind anzugeben:
-a) bei nicht völlig wasserlöslichen Nährstoffen der Gesamtgehalt und, wenn mindestens die
-Hälfte des Gesamtgehaltes wasserlöslich ist, der wasserlösliche
-Gehalt;
+a) bei nicht völlig wasserlöslichen Nährstoffen der Gesamtgehalt und, wenn mindestens
+die Hälfte des Gesamtgehaltes
+wasserlöslich ist, der wasserlösliche Gehalt;
 b) bei völlig wasserlöslichen
 Nährstoffen nur der wasserlösliche Gehalt.
 
 8.
 Spurennährstoff-Mischdünger
-1660 SpurennährstoffSpurennährstoffe
-Mischdünger (Spuren- a) nur in mineralinährstoffmischdüngerscher Form
+Spurennährstoffe
+1660 SpurennährstoffMischdünger (Spuren- a) nur in mineralischer Form
+nährstoffmischdünger0,2 % B
 Lösung), ergänzt durch
-0,2 % B
-die Angaben «mit»
 0,02 % Co
-sowie durch den
+die Angaben «mit»
 0,5 % Cu
-Namen der Spuren2%
-Fe
+sowie durch den
+Namen der Spuren2 % Fe
 nährstoffe oder ihr
 0,5 % Mn
 chemisches Symbol in
@@ -6955,7 +6987,7 @@ Komplexform
 insgesamt mindestens: in fester Form
 5 %, in Lösung 2 %
 
-67
+68
 
 Bor
 Kobalt
@@ -6967,10 +6999,9 @@ Zink
 
 916.171.1
 
-Landwirtschaftliche Produktion
+Düngerbuch-Verordnung WBF
 
 Teil 5
-
 Kalk, nicht anmeldepflichtige mineralische und anmeldepflichtige organische sowie organisch-mineralische
 Bodenverbesserungsmittel
 Mineralische und organische Bodenverbesserungsmittel
@@ -7036,11 +7067,11 @@ Natürlicher Kalk
 1710 Kalkstein – Standardqualität
 *
 
-68
+69
 
 916.171.1
 
-Düngerbuch-Verordnung WBF
+Landwirtschaftliche Produktion
 
 Bodenverbesserungsmittel
 
@@ -7152,7 +7183,7 @@ Kalkstein – feine
 Qualität
 *
 
-69
+70
 
 3 % MgO
 
@@ -7166,7 +7197,7 @@ Magnesiumoxid
 
 916.171.1
 
-Landwirtschaftliche Produktion
+Düngerbuch-Verordnung WBF
 
 Bodenverbesserungsmittel
 
@@ -7242,7 +7273,7 @@ feine Qualität
 Gesamtkalzium
 Magnesiumoxid
 
-70
+71
 
 97 % bei 2 mm
 80 % bei 1 mm
@@ -7272,7 +7303,7 @@ Nasssiebung:
 
 916.171.1
 
-Düngerbuch-Verordnung WBF
+Landwirtschaftliche Produktion
 
 Bodenverbesserungsmittel
 
@@ -7372,7 +7403,7 @@ Reaktivität der Fraktion 1–
 2 mm (durch Siebung: erhalten) mindestens 40 % in
 Zitronensäure;
 
-71
+72
 
 Gesamtmagnesium, Reaktivität
 und Bestimmungsmethode und
@@ -7386,7 +7417,7 @@ können angegeben werden
 
 916.171.1
 
-Landwirtschaftliche Produktion
+Düngerbuch-Verordnung WBF
 
 Bodenverbesserungsmittel
 
@@ -7450,7 +7481,7 @@ Gesamtkalzium
 
 Gesamtkalzium
 
-72
+73
 
 Feinheit bestimmt durch
 Siebung::
@@ -7481,7 +7512,7 @@ Nasssiebung:
 
 916.171.1
 
-Düngerbuch-Verordnung WBF
+Landwirtschaftliche Produktion
 
 Bodenverbesserungsmittel
 
@@ -7529,15 +7560,15 @@ oder Kreide natürlicher Lagerstätten
 
 2.
 Kalziumoxide (gebrannter Kalk) und Kalziumhydroxide (gelöschter Kalk) natürlichen Ursprungs
+Neutralisierende Wirkung
 1721 Gebrannter Kalk –
 Gesamtkalzium
-Neutralisierende Wirkung
 Wesentlicher
-Standardqualität
 mindestens: 75
-Bestandteil Kalzium*
-Kalzium bewertete als Ca;
-oxid;
+Standardqualität
+Bestandteil KalziKalzium bewertete als Ca;
+*
+umoxid;
 Feinheit bestimmt durch
 Brennen von KalkSiebung:
 stein natürlicher
@@ -7552,9 +7583,9 @@ Wesentlicher
 1722 Gebrannter Kalk –
 Gesamtkalzium
 mindestens: 85
-Bestandteil Kalziumfeine Qualität
+Bestandteil Kalzifeine Qualität
 Kalzium bewertete als Ca;
-oxid;
+umoxid;
 *
 Feinheit bestimmt durch
 Brennen von KalkSiebung:
@@ -7562,7 +7593,7 @@ stein natürlicher
 Fein:
 Lagerstätten
 
-73
+74
 
 Gesamtmagnesium und Bodeninkubationsergebnisse können
 angegeben werden
@@ -7572,7 +7603,7 @@ angegeben werden
 
 916.171.1
 
-Landwirtschaftliche Produktion
+Düngerbuch-Verordnung WBF
 
 Bodenverbesserungsmittel
 
@@ -7622,27 +7653,27 @@ Lagerstätten
 Gesamtmagnesium und Bodeninkubationsergebnisse können
 angegeben werden
 
+4
+
 1723 Gebrannter magnesiumhaltiger Kalk –
 Standardqualität
 *
+
+7 % MgO
+
+Gesamtkalzium
+Magnesiumoxid
 
 1724 Gebrannter magnesiumhaltiger Kalk –
 feine Qualität
 *
 
-74
-
-4
-
 7 % MgO
 
 Gesamtkalzium
 Magnesiumoxid
 
-7 % MgO
-
-Gesamtkalzium
-Magnesiumoxid
+75
 
 97 % bei 4 mm
 Körnig:
@@ -7675,7 +7706,7 @@ Körnig:
 
 916.171.1
 
-Düngerbuch-Verordnung WBF
+Landwirtschaftliche Produktion
 
 Bodenverbesserungsmittel
 
@@ -7766,11 +7797,11 @@ Brennen von Dolomitkalkstein natürlicher Lagerstätten
 Gesamtmagnesium und Bodeninkubationsergebnisse können
 angegeben werden
 
-75
+76
 
 916.171.1
 
-Landwirtschaftliche Produktion
+Düngerbuch-Verordnung WBF
 
 Bodenverbesserungsmittel
 
@@ -7851,7 +7882,7 @@ Kalk)
 1729 Hydratkalk aus Dolomitkalkstein
 *
 
-76
+77
 
 5 % MgO
 
@@ -7880,7 +7911,7 @@ angegeben werden
 
 916.171.1
 
-Düngerbuch-Verordnung WBF
+Landwirtschaftliche Produktion
 
 Bodenverbesserungsmittel
 
@@ -7936,8 +7967,26 @@ Gesamtmagnesiumoxid ist anzugeben, falls ≥ 3 %.
 Bodeninkubationsergebnisse
 können angegeben werden
 
+3.
+Kalk aus industriellen Fertigungsprozessen
+1731 Kalk aus der ZuckerGesamtkalzium
+fabrikation
+*
+
 Neutralisierende Wirkung
 mindestens: 20
+
+Gesamtmagnesium, Reaktivität
+und Bestimmungsmethode und
+Bodeninkubationsergebnisse
+können angegeben werden
+
+1732 Kalksuspension aus der
+Zuckerfabrikation
+*
+
+Neutralisierende Wirkung
+mindestens: 15
 
 Feinkörniges Kalziumkarbonat;Produkt
 aus der Zuckerfabrikation, ausschliesslich aus gebranntem
@@ -7948,30 +7997,12 @@ aus der Zuckerfabrikation, ausschliesslich aus ge-branntem
 Kalkstein natürlicher
 Lagerstätten
 
-Gesamtmagnesium, Reaktivität
-und Bestimmungsmethode und
-Bodeninkubationsergebnisse
-können angegeben werden
-
 1730 Hydratkalksuspension
 *
 
-3.
-Kalk aus industriellen Fertigungsprozessen
-1731 Kalk aus der ZuckerGesamtkalzium
-fabrikation
-*
-
-1732 Kalksuspension aus der
-Zuckerfabrikation
-*
-
-77
+78
 
 Gesamtkalzium
-
-Neutralisierende Wirkung
-mindestens: 15
 
 Gesamtmagnesium, Reaktivität
 und Bestimmungsmethode und
@@ -7980,7 +8011,7 @@ können angegeben werden
 
 916.171.1
 
-Landwirtschaftliche Produktion
+Düngerbuch-Verordnung WBF
 
 Bodenverbesserungsmittel
 
@@ -8069,70 +8100,10 @@ Mischungen, die DüngemitFolgende Mischunteltypen mit einem K2Ogen sind verboten
 Mindestgehalt enthalten.
 Kali bewertet als wasserlösliches K2O
 
-78
+79
 
 Gesamtmagnesiumoxid ist anzugeben, falls MgO ≥ 3 %, die
 übrigen Elemente gemäss Angaben der einzelnen Düngemitteltypen.
-
-916.171.1
-
-Düngerbuch-Verordnung WBF
-
-Bodenverbesserungsmittel
-
-Anhang 1, Teil 5
-
-Nr.
-
-Typenbezeichnung
-
-Mindestgehalte Typenbestimmende
-(in Gewichtspro- Bestandteile, Nährstoffzenten)
-formen und -löslichkeiten
-
-Bewertung;
-weitere Erfordernisse
-
-Zusammensetzung;
-Art der Herstellung
-
-Besondere Bestimmungen
-
-1
-
-2
-
-3
-
-5
-
-6
-
-7
-
-4
-
-– Ammoniumsulfat
-oder Harnstoff mit
-Bodenverbessrungsmitteln, die
-Oxide oder Hydroxide enthalten;
-– Mischen und anschliessendes Verdichten oder Granulieren von einfachen, konzentrierten oder TripleSuperphosphaten
-mit einem anderen,
-in Teil 5 dieses
-Anhangs beschriebenen Bodenverbesserungsmittel
-6.
-Andere Kalzium-/Magnesium-Bodenverbesserungsmittel
-1760 Gesteinsmehl (Steinmehl, Urgesteinsmehl,
-Quarzmehl, Basaltmehl, Tonerdemehl)
-1770 Perlit
-
-79
-
-Brechen und Aufbereiten von Steinen
-Brechen und Aussieben vulkanischen
-Ausgangsmaterials
-(Rhyolite), Erhitzen
-bei Unterdruck
 
 916.171.1
 
@@ -8172,14 +8143,80 @@ Besondere Bestimmungen
 
 4
 
-1771 Vermiculit
+– Ammoniumsulfat
+oder Harnstoff mit
+Bodenverbessrungsmitteln, die
+Oxide oder Hydroxide enthalten;
+– Mischen und anschliessendes
+Verdichten oder
+Granulieren von
+einfachen, konzentrierten oder
+TripleSuperphosphaten
+mit einem anderen, in Teil 5
+dieses Anhangs
+beschriebenen
+Bodenverbesserungsmittel
+6.
+Andere Kalzium-/Magnesium-Bodenverbesserungsmittel
+1760 Gesteinsmehl (Steinmehl, Urgesteinsmehl,
+Quarzmehl, Basaltmehl, Tonerdemehl)
 
+80
+
+Brechen und Aufbereiten von Steinen
+
+916.171.1
+
+Düngerbuch-Verordnung WBF
+
+Bodenverbesserungsmittel
+
+Anhang 1, Teil 5
+
+Nr.
+
+Typenbezeichnung
+
+Mindestgehalte Typenbestimmende
+(in Gewichtspro- Bestandteile, Nährstoffzenten)
+formen und -löslichkeiten
+
+Bewertung;
+weitere Erfordernisse
+
+Zusammensetzung;
+Art der Herstellung
+
+Besondere Bestimmungen
+
+1
+
+2
+
+3
+
+5
+
+6
+
+7
+
+4
+
+1770 Perlit
+
+Brechen und Aussieben vulkanischen
+Ausgangsmaterials
+(Rhyolite), Erhitzen
+bei Unterdruck
 Aufblähen des Tonminerals Vermiculit
 bei Temperaturen von
 rund 1100 Grad
 Celcius
 Aufblähen von Tonmineralien bei rund
 1150 Grad Celcius
+
+1771 Vermiculit
 
 1772 Leca
 7.
@@ -8190,24 +8227,14 @@ organische Substanz
 1811 Torfmull
 1820 Organisches Bodenverbesserungsmittel
 
+81
+
 70 % OS
 10 % OS
 
 organische Substanz
 organische Substanz
 
-8.
-Organisch-mineralische Bodenverbesserungsmittel
-1910 Organisch-minera10 % OS
-organische Substanz
-lisches Bodenverbesserungsmittel
-
-80
-
-Höchstens 3 % von einem
-oder mehrerer der folgenden
-Stoffe: Stickstoff, Phosphat,
-Kali oder Schwefel.
 Höchstens 3 % von einem
 oder mehrerer der folgenden
 Stoffe: Stickstoff, Phosphat,
@@ -8220,23 +8247,110 @@ Trocknen von Torf
 Aufbereiten tierischer, mikrobieller
 oder pflanzlicher
 Stoffe
+
+Aschegehalt höchstens 10 Prozent.
+
+916.171.1
+
+Landwirtschaftliche Produktion
+
+Bodenverbesserungsmittel
+
+Anhang 1, Teil 5
+
+Nr.
+
+Typenbezeichnung
+
+Mindestgehalte Typenbestimmende
+(in Gewichtspro- Bestandteile, Nährstoffzenten)
+formen und -löslichkeiten
+
+Bewertung;
+weitere Erfordernisse
+
+Zusammensetzung;
+Art der Herstellung
+
+Besondere Bestimmungen
+
+1
+
+2
+
+3
+
+5
+
+6
+
+7
+
+Höchstens 3 % von einem
+oder mehrerer der folgenden
+Stoffe: Stickstoff, Phosphat,
+Kali oder Schwefel.
+
 Aufbereiten tierischer, mikrobieller
 oder pflanzlicher
 Stoffe und mischen
 mit mineralischen
 Komponenten
 
-Aschegehalt höchstens 10 Prozent.
+4
+
+8.
+Organisch-mineralische Bodenverbesserungsmittel
+1910 Organisch-minera10 % OS
+organische Substanz
+lisches Bodenverbesserungsmittel
+
+Teil 6
+Anmeldepflichtige Dünger
+Hof- und Recyclingdünger sowie weitere Erzeugnisse
+Anforderungen an die einzelnen Düngertypen
+Hof- und Recyclingdünger
+
+Anhang 1, Teil 6
+
+Nr.
+
+Typenbezeichnung
+
+Mindestgehalte
+
+Typenbestimmende
+Bestandteile, Nährstoffformen und -löslichkeiten
+
+Bewertung;
+weitere Erfordernisse
+
+Zusammensetzung;
+Art der Herstellung
+
+Besondere einzuhaltende
+Bestimmungen
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+82
 
 916.171.1
 
 Düngerbuch-Verordnung WBF
 
-Teil 6
-
-Anmeldepflichtige Dünger
-Hof- und Recyclingdünger sowie weitere Erzeugnisse
-Anforderungen an die einzelnen Düngertypen
 Hof- und Recyclingdünger
 
 Anhang 1, Teil 6
@@ -8288,7 +8402,10 @@ hinzuweisen. Die Aufbereitungsart ist anzugeben.
 2020 Aufgehoben
 2030 Kompost
 
-81
+2040 Gärgut, fest oder
+flüssig
+
+83
 
 40 % OS
 
@@ -8302,6 +8419,14 @@ Gesamtphosphat
 Gesamtkalium
 organische Substanz
 Trockensubstanzgehalt
+Gesamtstickstoff
+Gesamtphosphat
+Gesamtkali
+Calcium
+Magnesium
+organische Substanz
+Trockensubstanz
+elektrische Leitfähigkeit
 Gesamtstickstoff
 Gesamtphosphat
 Gesamtkali
@@ -8356,25 +8481,14 @@ Bestimmungen
 
 7
 
-2040 Gärgut, fest oder
-flüssig
-
 2060 Aufgehoben
 2070 Zusatz zu Hofdünger
 
 2080 Mischung der Erzeugnisse 2010, 2011 und
 2030–2070
 
-82
+84
 
-Gesamtstickstoff
-Gesamtphosphat
-Gesamtkali
-Calcium
-Magnesium
-organische Substanz
-Trockensubstanz
-elektrische Leitfähigkeit
 Mineralien, kohlenZusatz zu Gülle und Mist
 stoffhaltiges Material
 pflanzlichen, tierischen
@@ -8463,7 +8577,7 @@ Ammoniumnitrat-Harnstoff-Lösung
 0,5
 0,6
 0,6
-83
+85
 
 916.171.1
 
@@ -8562,7 +8676,7 @@ Dreinährstoffdünger
 
 2.2
 
-84
+86
 
 916.171.1
 
@@ -8639,7 +8753,7 @@ P2O5
 K2O
 0,2
 b. Abweichungen vom angegebenen Gehalt insgesamt höchstens 0,5
-85
+87
 
 916.171.1
 
@@ -8653,6 +8767,6 @@ Anhang 3
 
 20
 
-86
+88
 
 Die Änderung kann unter AS 2007 6311 konsultiert werden.
