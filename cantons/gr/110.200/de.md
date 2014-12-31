@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "110.200"
 title: "Gesetz über Einteilung des Kantons Graubünden in Bezirke und Kreise"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/50613/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/50617/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9558"
 format: "pdf"
 ---
@@ -21,6 +21,44 @@ bünden in folgende Bezirke und Kreise eingeteilt:
 I.
 1.
 2.
+
+Bezirk Albula umfassend:
+Kreis Alvaschein mit den Gemeinden Alvaschein 3), Mon 4), Mutten,
+Stierva 5), Tiefencastel 6) und Vaz/Obervaz;
+Kreis Belfort mit den Gemeinden Alvaneu 7), Brienz/Brinzauls 8),
+Lantsch/Lenz, Schmitten und Surava 9);
+
+1) B vom 23. Februar 1999, 57; GRP 1999/2000, 179 (1. Lesung), 417 (2. Lesung)
+2) In der neuen KV Art. 68; BR 110.100
+3) Alvaneu, Alvaschein, Brienz/Brinzauls, Mon, Stierva, Surava und Tiefencastel
+
+zur Gemeinde Albula/Alvra vereinigt; GRB vom 20. Oktober 2014; am 1.
+Januar 2015 in Kraft getreten.
+4) Alvaneu, Alvaschein, Brienz/Brinzauls, Mon, Stierva, Surava und Tiefencastel
+zur Gemeinde Albula/Alvra vereinigt; GRB vom 20. Oktober 2014; am 1.
+Januar 2015 in Kraft getreten.
+5) Alvaneu, Alvaschein, Brienz/Brinzauls, Mon, Stierva, Surava und Tiefencastel
+zur Gemeinde Albula/Alvra vereinigt; GRB vom 20. Oktober 2014; am 1.
+Januar 2015 in Kraft getreten.
+6) Alvaneu, Alvaschein, Brienz/Brinzauls, Mon, Stierva, Surava und Tiefencastel
+zur Gemeinde Albula/Alvra vereinigt; GRB vom 20. Oktober 2014; am 1.
+Januar 2015 in Kraft getreten.
+7) Alvaneu, Alvaschein, Brienz/Brinzauls, Mon, Stierva, Surava und Tiefencastel
+zur Gemeinde Albula/Alvra vereinigt; GRB vom 20. Oktober 2014; am 1.
+Januar 2015 in Kraft getreten.
+8) Alvaneu, Alvaschein, Brienz/Brinzauls, Mon, Stierva, Surava und Tiefencastel
+zur Gemeinde Albula/Alvra vereinigt; GRB vom 20. Oktober 2014; am 1.
+Januar 2015 in Kraft getreten.
+9) Alvaneu, Alvaschein, Brienz/Brinzauls, Mon, Stierva, Surava und Tiefencastel
+zur Gemeinde Albula/Alvra vereinigt; GRB vom 20. Oktober 2014; am 1.
+Januar 2015 in Kraft getreten.
+01.01.2015
+
+1
+
+110.200
+
+Gesetz über Einteilung des Kantons Graubünden in Bezirke und Kreise
 3.
 4.
 
@@ -32,12 +70,7 @@ III.
 1.
 2.
 
-Bezirk Albula umfassend:
-Kreis Alvaschein mit den Gemeinden Alvaschein, Mon, Mutten,
-Stierva, Tiefencastel und Vaz/Obervaz;
-Kreis Belfort mit den Gemeinden Alvaneu, Brienz/Brinzauls,
-Lantsch/Lenz, Schmitten und Surava;
-Kreis Bergün mit den Gemeinden Bergün/Bravuogn, Filisur und Wiesen 3);
+Kreis Bergün mit den Gemeinden Bergün/Bravuogn, Filisur und Wiesen 1);
 Kreis Surses mit den Gemeinden Bivio, Cunter, Marmorera, Mulegns, Riom-Parsonz, Salouf, Savognin, Sur und Tinizong-Rona.
 
 Bezirk Bernina umfassend:
@@ -46,65 +79,78 @@ Kreis Poschiavo mit der Gemeinde Poschiavo.
 
 Bezirk Hinterrhein umfassend:
 Kreis Avers mit der Gemeinde Avers;
-Kreis Domleschg mit den Gemeinden Almens, Feldis/Veulden 4), Fürstenau, Paspels, Pratval, Rodels, Rothenbrunnen, Scharans, Scheid 5),
+Kreis Domleschg mit den Gemeinden Almens 2), Feldis/Veulden 3),
+Fürstenau, Paspels 4), Pratval 5), Rodels 6), Rothenbrunnen, Scharans,
+Scharans, Scheid 7),
+Sils i.D., Trans 8) und Tumegl/Tomils 9) 10);
 
-1) B vom 23. Februar 1999, 57; GRP 1999/2000, 179 (1. Lesung), 417 (2. Lesung)
-2) In der neuen KV Art. 68; BR 110.100
-3) Davos und Wiesen zur Gemeinde Davos vereinigt; GRB vom 28. August 2008;
+1) Davos und Wiesen zur Gemeinde Davos vereinigt; GRB vom 28. August 2008;
 
 B vom 27. Mai 2008, 67; GRP 2008/2009, 69; am 1. Januar 2009 in Kraft getreten.
-4) Feldis/Veulden, Scheid, Trans und Tumegl/Tomils zur Gemeinde Tomils vereinigt; GRB vom 28. August 2008; B vom 27. Mai 2008, 49; GRP 2008/2009, 76;
+2)
+Almens, Paspels, Pratval, Rodels und Tomils zur Gemeinde Domleschg
+vereinigt; GRB vom 20. Oktober 2014; am 1. Januar 2015 in Kraft getreten.
+3) Feldis/Veulden, Scheid, Trans und Tumegl/Tomils zur Gemeinde Tomils vereinigt; GRB vom 28. August 2008; B vom 27. Mai 2008, 49; GRP 2008/2009, 76;
 am 1. Januar 2009 in Kraft getreten.
-5) Feldis/Veulden, Scheid, Trans und Tumegl/Tomils zur Gemeinde Tomils vereinigt; GRB vom 28. August 2008; B vom 27. Mai 2008, 49; GRP 2008/2009, 76;
+4) Almens, Paspels, Pratval, Rodels und Tomils zur Gemeinde Domleschg
+vereinigt; GRB vom 20. Oktober 2014; am 1. Januar 2015 in Kraft getreten.
+5) Almens, Paspels, Pratval, Rodels und Tomils zur Gemeinde Domleschg
+vereinigt; GRB vom 20. Oktober 2014; am 1. Januar 2015 in Kraft getreten.
+6) Almens, Paspels, Pratval, Rodels und Tomils zur Gemeinde Domleschg
+vereinigt; GRB vom 20. Oktober 2014; am 1. Januar 2015 in Kraft getreten.
+7) Feldis/Veulden, Scheid, Trans und Tumegl/Tomils zur Gemeinde Tomils vereinigt; GRB vom 28. August 2008; B vom 27. Mai 2008, 49; GRP 2008/2009, 76;
 am 1. Januar 2009 in Kraft getreten.
-01.01.2014
+8) Feldis/Veulden, Scheid, Trans und Tumegl/Tomils zur Gemeinde Tomils vereinigt; GRB vom 28. August 2008; B vom 27. Mai 2008, 49; GRP 2008/2009, 76;
+am 1. Januar 2009 in Kraft getreten.
+9) Feldis/Veulden, Scheid, Trans und Tumegl/Tomils zur Gemeinde Tomils vereinigt; GRB vom 28. August 2008; B vom 27. Mai 2008, 49; GRP 2008/2009, 76;
+am 1. Januar 2009 in Kraft getreten.
+10) Almens, Paspels, Pratval, Rodels und Tomils zur Gemeinde Domleschg
+vereinigt; GRB vom 20. Oktober 2014; am 1. Januar 2015 in Kraft getreten.
 
-1
+2
 
-110.200
+01.01.2015
 
 Gesetz über Einteilung des Kantons Graubünden in Bezirke und Kreise
 
 3.
 4.
 
-Sils i.D., Trans 1) und Tumegl/Tomils 2);
-Kreis Rheinwald mit den Gemeinden Hinterrhein, Medels i.Rh. 3),
-Nufenen, Splügen 4) und Sufers;
-Kreis Schams mit den Gemeinden Andeer 5), Ausserferrera 6), CastiWergenstein, Clugin 7), Donath 8), Innerferrera 9), Lohn, Mathon, PatPatzen-Fardün 10), Pignia 11), Rongellen und Zillis-Reischen;
+110.200
 
-1) Feldis/Veulden, Scheid, Trans und Tumegl/Tomils zur Gemeinde Tomils verei-
+Kreis Rheinwald mit den Gemeinden Hinterrhein, Medels i.Rh. 1),
+Nufenen, Splügen 2) und Sufers;
+Kreis Schams mit den Gemeinden Andeer 3), Ausserferrera 4), CastiWergenstein, Clugin 5), Donath 6), Innerferrera 7), Lohn, Mathon, PatPatzen-Fardün 8), Pignia 9), Rongellen und Zillis-Reischen;
 
-nigt; GRB vom 28. August 2008; B vom 27. Mai 2008, 49; GRP 2008/2009, 76;
-am 1. Januar 2009 in Kraft getreten.
-2) Feldis/Veulden, Scheid, Trans und Tumegl/Tomils zur Gemeinde Tomils vereinigt; GRB vom 28. August 2008; B vom 27. Mai 2008, 49; GRP 2008/2009, 76;
-am 1. Januar 2009 in Kraft getreten.
-3) Medels i.Rh. und Splügen zur Gemeinde Splügen vereinigt; GRB vom 7.
+1) Medels
+
+i.Rh. und Splügen zur Gemeinde Splügen vereinigt; GRB vom 7.
 Dezember 2005, B vom 6. September 2005, 977, GRP 2005/2006, 815
-4) Medels i.Rh. und Splügen zur Gemeinde Splügen vereinigt; GRB vom 7.
+2) Medels i.Rh. und Splügen zur Gemeinde Splügen vereinigt; GRB vom 7.
 Dezember 2005, B vom 6. September 2005, 977, GRP 2005/2006, 815
+3) Andeer, Clugin und Pignia zur Gemeinde Andeer vereinigt; GRB vom 9.
+Dezember 2008; B vom 19. August 2008, 533; GRP 2008/2009, 424; am 1. Januar 2009 in Kraft getreten.
+4) Ausserferrera und Innerferrera zur Gemeinde Ferrera vereinigt; GRB vom 3.
+Dezember 2007; B vom 14. August 2007, 418; GRP 2007/2008, 349; am 1. Januar 2008 in Kraft getreten.
 5) Andeer, Clugin und Pignia zur Gemeinde Andeer vereinigt; GRB vom 9.
 Dezember 2008; B vom 19. August 2008, 533; GRP 2008/2009, 424; am 1. Januar 2009 in Kraft getreten.
-6) Ausserferrera und Innerferrera zur Gemeinde Ferrera vereinigt; GRB vom 3.
+6) Donath und Patzen-Fardün zur Gemeinde Donat vereinigt; GRB vom
+26. November 2002; B vom 17. September 2002, 177; GRP 2002/2003, 700;
+die Ortsnamen wurden wie folgt geändert: Patzen in Pazen und Fardün in
+Farden.
+7) Ausserferrera und Innerferrera zur Gemeinde Ferrera vereinigt; GRB vom 3.
 Dezember 2007; B vom 14. August 2007, 418; GRP 2007/2008, 349; am 1. Januar 2008 in Kraft getreten.
-7) Andeer, Clugin und Pignia zur Gemeinde Andeer vereinigt; GRB vom 9.
-Dezember 2008; B vom 19. August 2008, 533; GRP 2008/2009, 424; am 1. Januar 2009 in Kraft getreten.
 8) Donath und Patzen-Fardün zur Gemeinde Donat vereinigt; GRB vom
 26. November 2002; B vom 17. September 2002, 177; GRP 2002/2003, 700;
 die Ortsnamen wurden wie folgt geändert: Patzen in Pazen und Fardün in
 Farden.
-9) Ausserferrera und Innerferrera zur Gemeinde Ferrera vereinigt; GRB vom 3.
-Dezember 2007; B vom 14. August 2007, 418; GRP 2007/2008, 349; am 1. Januar 2008 in Kraft getreten.
-10) Donath und Patzen-Fardün zur Gemeinde Donat vereinigt; GRB vom
-26. November 2002; B vom 17. September 2002, 177; GRP 2002/2003, 700;
-die Ortsnamen wurden wie folgt geändert: Patzen in Pazen und Fardün in
-Farden.
-11) Andeer, Clugin und Pignia zur Gemeinde Andeer vereinigt; GRB vom 9.
+9) Andeer, Clugin und Pignia zur Gemeinde Andeer vereinigt; GRB vom 9.
 Dezember 2008; B vom 19. August 2008, 533; GRP 2008/2009, 424; am 1. Januar 2009 in Kraft getreten.
+01.01.2015
 
-2
+3
 
-01.01.2014
+110.200
 
 Gesetz über Einteilung des Kantons Graubünden in Bezirke und Kreise
 
@@ -117,10 +163,6 @@ IV.
 V.
 1.
 2.
-3.
-4.
-
-110.200
 
 Kreis Thusis mit den Gemeinden Cazis 1), Flerden, Masein,
 Portein 2), Präz 3), Sarn 4), Tartar 5), Thusis, Tschappina und Urmein.
@@ -133,11 +175,7 @@ Kreis Trins mit den Gemeinden Felsberg, Flims, Tamins und Trin.
 Bezirk Inn umfassend:
 Kreis Ramosch mit den Gemeinden Ramosch 6), Samnaun und
 Tschlin 7);
-Kreis Suot Tasna mit den Gemeinden Ftan, Scuol und Sent;
-Kreis Sur Tasna mit den Gemeinden Ardez, Guarda, Lavin, Susch,
-Tarasp und Zernez;
-8)Kreis Val Müstair mit den Gemeinden Fuldera, Lü, Müstair, Sta.
-Maria V.M., Tschierv und Valchava.
+Kreis Suot Tasna mit den Gemeinden Ftan 8), Scuol 9) und Sent 10);
 
 1) Cazis, Portein, Präz, Sarn und Tartar zur Gemeinde Cazis vereinigt; GRB vom
 
@@ -161,27 +199,77 @@ Kraft getreten.
 7) Ramosch und Tschlin zur Gemeinde Valsot vereinigt; GRB vom 17. April 2012;
 B vom 20. Dezember 2011, 1355; GRP 2011/2012, 1101; am 1. Januar 2013 in
 Kraft getreten.
-8) Fuldera, Lü, Müstair, Sta. Maria V.M., Tschierv und Valchava zur Gemeinde Val
-Müstair vereinigt; GRB vom 28. August 2008; B vom 3. Juni 2008, 167; GRP
-2008/2009, 78; am 1. Januar 2009 in Kraft getreten.
-01.01.2014
+8) Ardez, Ftan, Guarda, Scuol, Sent und Tarasp zur Gemeinde Scuol vereinigt;
+GRB vom 10. Dezember 2014; am 1. Januar 2015 in Kraft getreten.
+9) Ardez, Ftan, Guarda, Scuol, Sent und Tarasp zur Gemeinde Scuol vereinigt;
+GRB vom 10. Dezember 2014; am 1. Januar 2015 in Kraft getreten.
+10) Ardez, Ftan, Guarda, Scuol, Sent und Tarasp zur Gemeinde Scuol vereinigt;
+GRB vom 10. Dezember 2014; am 1. Januar 2015 in Kraft getreten.
 
-3
+4
 
-110.200
+01.01.2015
 
 Gesetz über Einteilung des Kantons Graubünden in Bezirke und Kreise
+Kreis Sur Tasna mit den Gemeinden Ardez 1), Guarda 2), Lavin 3),
+Susch 4), Tarasp 5) und Zernez 6);
+7)Kreis Val Müstair mit den Gemeinden Fuldera, Lü, Müstair, Sta.
+Maria V.M., Tschierv und Valchava.
+
+3.
+4.
 
 VI.
 1.
 2.
 
+110.200
+
 Bezirk Landquart umfassend:
 
-Kreis Fünf Dörfer mit den Gemeinden Haldenstein, Igis 1),
-Mastrils 2), Says 3), Trimmis 4), Untervaz und Zizers;
+Kreis Fünf Dörfer mit den Gemeinden Haldenstein, Igis 8),
+Mastrils 9), Says 10), Trimmis 11), Untervaz und Zizers;
 Kreis Maienfeld mit den Gemeinden Fläsch, Jenins, Maienfeld und
 Malans.
+
+1) Ardez, Ftan, Guarda, Scuol, Sent und Tarasp zur Gemeinde Scuol vereinigt;
+
+GRB vom 10. Dezember 2014; am 1. Januar 2015 in Kraft getreten.
+2) Ardez, Ftan, Guarda, Scuol, Sent und Tarasp zur Gemeinde Scuol vereinigt;
+
+GRB vom 10. Dezember 2014; am 1. Januar 2015 in Kraft getreten.
+Susch und Zernez zur Gemeinde Zernez vereinigt; GRB vom 10.
+Dezember 2014; am 1. Januar 2015 in Kraft getreten.
+4) Lavin, Susch und Zernez zur Gemeinde Zernez vereinigt; GRB vom 10.
+Dezember 2014; am 1. Januar 2015 in Kraft getreten.
+5) Ardez, Ftan, Guarda, Scuol, Sent und Tarasp zur Gemeinde Scuol vereinigt;
+GRB vom 10. Dezember 2014; am 1. Januar 2015 in Kraft getreten.
+6) Lavin, Susch und Zernez zur Gemeinde Zernez vereinigt; GRB vom 10.
+Dezember 2014; am 1. Januar 2015 in Kraft getreten.
+7) Fuldera, Lü, Müstair, Sta. Maria V.M., Tschierv und Valchava zur Gemeinde Val
+Müstair vereinigt; GRB vom 28. August 2008; B vom 3. Juni 2008, 167; GRP
+2008/2009, 78; am 1. Januar 2009 in Kraft getreten.
+8) Igis und Mastrils zur Gemeinde Landquart vereinigt; GRB vom 7. Dezember
+2011; B vom 9. August 2011, 913; GRP 2011/2012, 461; am 1. Januar 2012 in
+Kraft getreten.
+9) Igis und Mastrils zur Gemeinde Landquart vereinigt; GRB vom 7. Dezember
+2011; B vom 9. August 2011, 913; GRP 2011/2012, 461; am 1. Januar 2012 in
+Kraft getreten.
+10) Says und Trimmis zur Gemeinde Trimmis vereinigt; GRB vom 3. Dezember
+2007; B vom 14. August 2007, 383; GRP 2007/2008, 344; am 1. Januar 2008 in
+Kraft getreten.
+11) Says und Trimmis zur Gemeinde Trimmis vereinigt; GRB vom 3. Dezember
+2007; B vom 14. August 2007, 383; GRP 2007/2008, 344; am 1. Januar 2008 in
+Kraft getreten.
+3) Lavin,
+
+01.01.2015
+
+5
+
+110.200
+
+Gesetz über Einteilung des Kantons Graubünden in Bezirke und Kreise
 
 VII.
 1.
@@ -189,62 +277,57 @@ VII.
 
 Bezirk Maloja umfassend:
 
-Kreis Bergell mit den Gemeinden Bondo 5), Castasegna 6), Soglio 7),
-Soglio 7), Stampa 8) und Vicosoprano 9);
+Kreis Bergell mit den Gemeinden Bondo 1), Castasegna 2), Soglio 3),
+Soglio 3), Stampa 4) und Vicosoprano 5);
 Kreis Oberengadin mit den Gemeinden Bever, Celerina/Schlarigna,
 Madulain, Pontresina, La Punt-Chamues-ch, Samedan, St. Moritz, Schanf, Sils i.E./Segl, Silvaplana und Zuoz.
 
 VIII. Bezirk Moesa umfassend:
 1.
 2.
+3.
 
-Kreis Calanca mit den Gemeinden Arvigo, Braggio, Buseno, Ca-staneda, Cauco, Rossa, Sta. Maria i.C. und Selma;
+Kreis Calanca mit den Gemeinden Arvigo 6), Braggio 7), Buseno, CaCa-staneda, Cauco 8), Rossa, Sta. Maria i.C. und Selma 9);
 Kreis Misox mit den Gemeinden Lostallo, Mesocco und Soazza;
+Kreis Roveredo mit den Gemeinden Cama, Grono, Leggia,
+Roveredo, San Vittore und Verdabbio.
 
-1) Igis und Mastrils zur Gemeinde Landquart vereinigt; GRB vom 7. Dezember
+1) Bondo, Castasegna, Soglio, Stampa und Vicosoprano zur Gemeinde Bregaglia
 
-2011; B vom 9. August 2011, 913; GRP 2011/2012, 461; am 1. Januar 2012 in
-Kraft getreten.
-2) Igis und Mastrils zur Gemeinde Landquart vereinigt; GRB vom 7. Dezember
-2011; B vom 9. August 2011, 913; GRP 2011/2012, 461; am 1. Januar 2012 in
-Kraft getreten.
-3) Says und Trimmis zur Gemeinde Trimmis vereinigt; GRB vom 3. Dezember
-2007; B vom 14. August 2007, 383; GRP 2007/2008, 344; am 1. Januar 2008 in
-Kraft getreten.
-4) Says und Trimmis zur Gemeinde Trimmis vereinigt; GRB vom 3. Dezember
-2007; B vom 14. August 2007, 383; GRP 2007/2008, 344; am 1. Januar 2008 in
-Kraft getreten.
+vereinigt; GRB vom 11. Februar 2009; B vom 4. November 2009, 895; GRP
+2008/2009, 619; am 1. Januar 2010 in Kraft getreten.
+2) Bondo, Castasegna, Soglio, Stampa und Vicosoprano zur Gemeinde Bregaglia
+vereinigt; GRB vom 11. Februar 2009; B vom 4. November 2009, 895; GRP
+2008/2009, 619; am 1. Januar 2010 in Kraft getreten.
+3) Bondo, Castasegna, Soglio, Stampa und Vicosoprano zur Gemeinde Bregaglia
+vereinigt; GRB vom 11. Februar 2009; B vom 4. November 2009, 895; GRP
+2008/2009, 619; am 1. Januar 2010 in Kraft getreten.
+4) Bondo, Castasegna, Soglio, Stampa und Vicosoprano zur Gemeinde Bregaglia
+vereinigt; GRB vom 11. Februar 2009; B vom 4. November 2009, 895; GRP
+2008/2009, 619; am 1. Januar 2010 in Kraft getreten.
 5) Bondo, Castasegna, Soglio, Stampa und Vicosoprano zur Gemeinde Bregaglia
 vereinigt; GRB vom 11. Februar 2009; B vom 4. November 2009, 895; GRP
 2008/2009, 619; am 1. Januar 2010 in Kraft getreten.
-6) Bondo, Castasegna, Soglio, Stampa und Vicosoprano zur Gemeinde Bregaglia
-vereinigt; GRB vom 11. Februar 2009; B vom 4. November 2009, 895; GRP
-2008/2009, 619; am 1. Januar 2010 in Kraft getreten.
-7) Bondo, Castasegna, Soglio, Stampa und Vicosoprano zur Gemeinde Bregaglia
-vereinigt; GRB vom 11. Februar 2009; B vom 4. November 2009, 895; GRP
-2008/2009, 619; am 1. Januar 2010 in Kraft getreten.
-8) Bondo, Castasegna, Soglio, Stampa und Vicosoprano zur Gemeinde Bregaglia
-vereinigt; GRB vom 11. Februar 2009; B vom 4. November 2009, 895; GRP
-2008/2009, 619; am 1. Januar 2010 in Kraft getreten.
-9) Bondo, Castasegna, Soglio, Stampa und Vicosoprano zur Gemeinde Bregaglia
-vereinigt; GRB vom 11. Februar 2009; B vom 4. November 2009, 895; GRP
-2008/2009, 619; am 1. Januar 2010 in Kraft getreten.
+6) Arvigo, Braggio, Cauco und Selma zur Gemeinde Calanca vereinigt; GRB vom
+10. Dezember 2014; am 1. Januar 2015 in Kraft getreten.
+7) Arvigo, Braggio, Cauco und Selma zur Gemeinde Calanca vereinigt; GRB vom
+10. Dezember 2014; am 1. Januar 2015 in Kraft getreten.
+8) Arvigo, Braggio, Cauco und Selma zur Gemeinde Calanca vereinigt; GRB vom
+10. Dezember 2014; am 1. Januar 2015 in Kraft getreten.
+9) Arvigo, Braggio, Cauco und Selma zur Gemeinde Calanca vereinigt; GRB vom
+10. Dezember 2014; am 1. Januar 2015 in Kraft getreten.
 
-4
+6
 
-01.01.2014
+01.01.2015
 
 Gesetz über Einteilung des Kantons Graubünden in Bezirke und Kreise
-3.
 
 IX.
 1.
 2.
 
 110.200
-
-Kreis Roveredo mit den Gemeinden Cama, Grono, Leggia,
-Roveredo, San Vittore und Verdabbio.
 
 Bezirk Plessur umfassend:
 Kreis Chur mit der Gemeinde Chur;
@@ -263,9 +346,9 @@ am 1. Januar 2009 in Kraft getreten.
 5) Praden und Tschiertschen zur Gemeinde Tschiertschen-Praden vereinigt; GRB
 vom 9. Dezember 2008; B vom 9. September 2008, 681; GRP 2008/2009, 430;
 am 1. Januar 2009 in Kraft getreten.
-01.01.2014
+01.01.2015
 
-5
+7
 
 110.200
 
@@ -305,8 +388,7 @@ zur Gemeinde Arosa vereinigt; GRB vom 5. Dezember 2012; B vom 28. August
 4) Arosa, Calfreisen, Castiel, Langwies, Lüen, Molinis, Peist und St. Peter-Pagig
 zur Gemeinde Arosa vereinigt; GRB vom 5. Dezember 2012; B vom 28. August
 2012, 639; GRP 2012/2013, 504; am 1. Januar 2013 in Kraft getreten.
-5)
-Arosa, Calfreisen, Castiel, Langwies, Lüen, Molinis, Peist und St. Peter-Pagig
+5) Arosa, Calfreisen, Castiel, Langwies, Lüen, Molinis, Peist und St. Peter-Pagig
 zur Gemeinde Arosa vereinigt; GRB vom 5. Dezember 2012; B vom 28. August
 2012, 639; GRP 2012/2013, 504; am 1. Januar 2013 in Kraft getreten.
 6) Arosa, Calfreisen, Castiel, Langwies, Lüen, Molinis, Peist und St. Peter-Pagig
@@ -326,9 +408,9 @@ GRB vom 1. September 2006; B vom 30. Mai 2006, 331; GRP 2006/2007, 272
 12) St. Antönien und St. Antönien-Ascharina zur Gemeinde St. Antönien vereinigt;
 GRB vom 1. September 2006; B vom 30. Mai 2006, 331; GRP 2006/2007, 272
 
-6
+8
 
-01.01.2014
+01.01.2015
 
 Gesetz über Einteilung des Kantons Graubünden in Bezirke und Kreise
 
@@ -365,9 +447,9 @@ getreten
 6) Schlans und Trun zur Gemeinde Trun vereinigt; GRB vom 7. Dezember 2011;
 B vom 9. August 2011, 931; GRP 2011/2012, 462; am 1. Januar 2012 in Kraft
 getreten
-01.01.2014
+01.01.2015
 
-7
+9
 
 110.200
 
@@ -426,9 +508,9 @@ Januar 2013 in Kraft getreten.
 vom 23. Oktober 2012; B vom 3. Juli 2012, 613; GRP 2012/2013, 249; am 1.
 Januar 2013 in Kraft getreten.
 
-8
+10
 
-01.01.2014
+01.01.2015
 
 Gesetz über Einteilung des Kantons Graubünden in Bezirke und Kreise
 
@@ -437,9 +519,9 @@ Gesetz über Einteilung des Kantons Graubünden in Bezirke und Kreise
 110.200
 
 Kreis Lumnezia/Lugnez mit den Gemeinden Camuns 1), Cumbel 2),
-Duvin 3), Degen 4), Lumbrein 5), Morissen 6), St. Martin, Surcasti 7),
-Surcasti 7), Surcuolm 8), Tersnaus 9), Uors-Peiden 10), Vals,
-Vignogn 11), Vella 12) und Vrin 13);
+Duvin 3), Degen 4), Lumbrein 5), Morissen 6), St. Martin 7), Surcasti 8),
+Surcasti 8), Surcuolm 9), Tersnaus 10), Uors-Peiden 11), Vals 12),
+Vignogn 13), Vella 14) und Vrin 15);
 
 1) Camuns, Surcasti, Tersnaus und Uors-Peiden zur Gemeinde Suraua vereinigt;
 
@@ -461,27 +543,32 @@ August 2012, 667; GRP 2012/2013, 505; am 1. Januar 2013 in Kraft getreten.
 6) Cumbel, Degen, Lumbrein, Morissen, Suraua, Vignogn, Vella und Vrin zur
 Gemeinde Lumnezia vereinigt; GRB vom 5. Dezember 2012; B vom 28.
 August 2012, 667; GRP 2012/2013, 505; am 1. Januar 2013 in Kraft getreten.
-7) Camuns, Surcasti, Tersnaus und Uors-Peiden zur Gemeinde Suraua vereinigt;
+7)
+St. Martin und Vals zur Gemeinde Vals vereinigt; GRB vom 20. Oktober 2014;
+am 1. Januar 2015 in Kraft getreten.
+8) Camuns, Surcasti, Tersnaus und Uors-Peiden zur Gemeinde Suraua vereinigt;
 siehe FN zu Camuns
-8) Flond und Surcuolm zur Gemeinde Mundaun vereinigt; GRB vom 9. Dezember
+9) Flond und Surcuolm zur Gemeinde Mundaun vereinigt; GRB vom 9. Dezember
 2008; B vom 19. August 2008, 547; GRP 2008/2009, 426; am 1. Januar 2009 in
 Kraft getreten.
-9) Camuns, Surcasti, Tersnaus und Uors-Peiden zur Gemeinde Suraua vereinigt;
-siehe FN zu Camuns
 10) Camuns, Surcasti, Tersnaus und Uors-Peiden zur Gemeinde Suraua vereinigt;
 siehe FN zu Camuns
-11) Cumbel, Degen, Lumbrein, Morissen, Suraua, Vignogn, Vella und Vrin zur
-Gemeinde Lumnezia vereinigt; GRB vom 5. Dezember 2012; B vom 28.
-August 2012, 667; GRP 2012/2013, 505; am 1. Januar 2013 in Kraft getreten.
-12) Cumbel, Degen, Lumbrein, Morissen, Suraua, Vignogn, Vella und Vrin zur
-Gemeinde Lumnezia vereinigt; GRB vom 5. Dezember 2012; B vom 28.
-August 2012, 667; GRP 2012/2013, 505; am 1. Januar 2013 in Kraft getreten.
+11) Camuns, Surcasti, Tersnaus und Uors-Peiden zur Gemeinde Suraua vereinigt;
+siehe FN zu Camuns
+12) St. Martin und Vals zur Gemeinde Vals vereinigt; GRB vom 20. Oktober 2014;
+am 1. Januar 2015 in Kraft getreten.
 13) Cumbel, Degen, Lumbrein, Morissen, Suraua, Vignogn, Vella und Vrin zur
 Gemeinde Lumnezia vereinigt; GRB vom 5. Dezember 2012; B vom 28.
 August 2012, 667; GRP 2012/2013, 505; am 1. Januar 2013 in Kraft getreten.
-01.01.2014
+14) Cumbel, Degen, Lumbrein, Morissen, Suraua, Vignogn, Vella und Vrin zur
+Gemeinde Lumnezia vereinigt; GRB vom 5. Dezember 2012; B vom 28.
+August 2012, 667; GRP 2012/2013, 505; am 1. Januar 2013 in Kraft getreten.
+15) Cumbel, Degen, Lumbrein, Morissen, Suraua, Vignogn, Vella und Vrin zur
+Gemeinde Lumnezia vereinigt; GRB vom 5. Dezember 2012; B vom 28.
+August 2012, 667; GRP 2012/2013, 505; am 1. Januar 2013 in Kraft getreten.
+01.01.2015
 
-9
+11
 
 110.200
 
@@ -540,9 +627,9 @@ vom 23. Oktober 2012; B vom 3. Juli 2012, 613; GRP 2012/2013, 249; am 1.
 Januar 2013 in Kraft getreten.
 6) BR 175.050
 
-10
+12
 
-01.01.2014
+01.01.2015
 
 Gesetz über Einteilung des Kantons Graubünden in Bezirke und Kreise
 
@@ -555,6 +642,6 @@ vom 1. April 1851 1) aufgehoben.
 
 1) aRB 17 und Änderungen gemäss Sachwortregister BR
 
-01.01.2014
+01.01.2015
 
-11
+13
