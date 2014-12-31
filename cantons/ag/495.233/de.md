@@ -3,372 +3,328 @@ jurisdiction: "AG"
 number: "495.233"
 title: "Museum Aargau Benutzungs- und Gebührenreglement Schloss Wildegg"
 lang: "de"
-version: "2013-07-01"
-source: "https://www.lexfind.ch/tolv/6155/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/6157/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1626"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-495.233
 Museum Aargau
+
 Schloss Wildegg
+
 CH-5103 Wildegg
+
 Tel. +41 (0)62 887 12 30
+
 Fax +41 (0)62 887 12 39
 
 Museum Aargau
-Benutzungs- und Gebührenreglement Schloss Wildegg
-gestützt auf § 17 Abs. 3 des Kulturgesetzes (KG) vom 31. März 2009 1)
 
-1.
+Benutzungs- und Gebührenreglement Schloss Wildegg 1
 
-Allgemeines
+gestützt auf § 17 Abs. 3 des Kulturgesetzes (KG) vom 31. März 2009 2
 
-Das Schloss Wildegg ist ein Denkmal von nationaler Bedeutung. Seine geschichtliche Bausubstanz
-darf durch die Nutzung in keiner Weise beeinträchtigt werden.
-Das Schloss Wildegg wird primär museal genutzt. Das Museum Aargau entscheidet über die Art der
-Benutzung und den Betrieb.
-Das Museum Aargau ist für die ganze Schlossanlage zuständig. Diese besteht aus:
-– sämtlichen Gebäuden (Schloss und Nebengebäude)
-– Nutz- und Lustgarten
-– Rosengarten
-– Lindenterrasse
-– Schlosshof
+# 1. Allgemeines
 
-2.
+Das Schloss Wildegg ist ein Denkmal von nationaler Bedeutung. Seine geschichtliche Bausubstanz darf durch die Nutzung in keiner Weise beeinträchtigt werden.
 
-Museum
+Das Schloss Wildegg wird primär museal genutzt. Das Museum Aargau entscheidet über die Art der Benutzung und den Betrieb.
 
-2.1. Öffnungszeiten
-Museum und Schloss Wildegg sind in der Regel vom 1. April bis 31. Oktober von 10.00 bis 17.00 Uhr
-täglich ausser am Montag dem Publikum zugänglich.
+Das Museum Aargau ist für die ganze Schlossanlage zuständig. Diese besteht aus
+
+- – sämtlichen Gebäuden (Schloss und Nebengebäude),
+- – Nutz- und Lustgarten,
+- – Rosengarten,
+- – Lindenterrasse,
+- – Schlosshof.
+
+# 2. Museum
+
+- 2.1. Öffnungszeiten
+
+Museum und Schloss Wildegg sind in der Regel vom 1. April bis 31. Oktober von 10.00 bis 17.00 Uhr täglich ausser Montag dem Publikum zugänglich.
+
 An allgemeinen Feiertagen ist das Museum geöffnet.
+
 Befristete Abweichungen und Schliesstage an Feiertagen etc. werden von der Museumsdirektion festgelegt und öffentlich bekannt gemacht.
 
-2.2. Eintritt
-Für den Besuch von Schloss, Museum und Gärten wird eine Eintrittsgebühr erhoben (siehe Ziffer
-4.2.).
-An ausgewählten Tagen (internationaler Museumstag, Spezialveranstaltungen etc.) können reduzierte
-oder erhöhte Eintrittsgebühren erhoben werden.
+- 2.2. Eintritt
 
-2.3. Geschichtsvermittlung
-Es werden Führungen und museumspädagogische Aktivitäten angeboten (siehe Ziffer 4.3.).
+Für den Besuch von Schloss, Museum und Gärten wird eine Eintrittsgebühr erhoben (siehe Ziffer 4.2.).
 
-1)
+An ausgewählten Tagen (Internationaler Museumstag, Spezialveranstaltungen etc.) können keine, reduzierte oder erhöhte Eintrittsgebühren erhoben werden.
 
-SAR 495.200
+- 2.3. Geschichtsvermittlung
 
-1
+Es werden Führungen und Geschichtsvermittlungsprogramme angeboten (siehe Ziffer 4.3.).
 
-495.233
+- 2.4. Sonderöffnungen
 
-2.4. Sonderöffnungen
-Für Gruppen können Führungen ausserhalb der Öffnungszeiten durchgeführt werden (siehe Ziffer
-4.4.).
+Besuche und Führungen ausserhalb der Öffnungszeiten sind auf Anfrage möglich (siehe Ziffer 4.4.).
+
 Anfragen sind schriftlich einzureichen. Das Museum Aargau entscheidet abschliessend über Sonderöffnungen.
 
-2.5. Aufsicht
+- 2.5. Aufsichten
+
 Den Anweisungen des Aufsichtspersonals ist strikte Folge zu leisten. Wer die Anweisungen nicht befolgt, kann aus Schloss, Museum und Gärten weggewiesen werden.
 
-2.6. Verbote
-Das Rauchen ist in sämtlichen Räumen des Schlosses und seinen Nebengebäuden strikte untersagt.
-Hunde sind im gesamten Schloss- und Gartenareal nicht toleriert. Blindenhunde im Einsatz dürfen ins
-Areal und ins Museum.
+- 2.6. Verbote
 
-3.
+Das Rauchen ist in sämtlichen Räumen des Schlosses und Nebengebäuden strikte untersagt.
 
-Veranstaltungen
+Tiere dürfen nicht ins Schloss mitgenommen werden. Assistenzhunde im Einsatz sind zugelassen.
 
-3.1. Allgemeine Bestimmungen
+# 3. Veranstaltungen
+
+- 3.1. Allgemeine Bestimmungen
+
 Als Veranstalter von öffentlichen kulturellen Anlässen tritt das Museum Aargau auf. Es kann die Veranstaltung Dritten übertragen.
-Die Schlossscheune auf drei Etagen, der Schlosshof und die Lindenterrasse können von Dritten für
-Veranstaltungen und Anlässe gemietet werden (siehe Ziffer 3.2.). Auf Gesuch hin können auch andere Anlageteile genutzt werden.
-Die Veranstaltungen und Anlässe haben auf den primären Charakter von Schloss und Museum sowie
-auf die besondere Ambiance Rücksicht zu nehmen.
-Gesuche sind beim Museum Aargau schriftlich einzureichen. Das Museum Aargau entscheidet abschliessend über die Bewilligung von Veranstaltungen und Anlässen und die Vermietung der Lokalitäten. Das Benutzungs- und Gebührenreglement ist integrierender Bestandteil der Verträge mit Dritten.
 
-3.2. Nutzungsbestimmungen
-Museumsbetrieb
+Die Schlossscheune auf drei Etagen, der Schlosshof und die Lindenterrasse können von Dritten für Veranstaltungen und Anlässe gemietet werden (siehe Ziffer 3.2. und 4.5). Auf Gesuch hin können auch andere Anlageteile genutzt werden.
+
+Die Veranstaltungen und Anlässe haben auf den primären Charakter von Schloss und Museum sowie auf die besondere Ambiance Rücksicht zu nehmen.
+
+Gesuche sind beim Museum Aargau schriftlich einzureichen. Das Museum Aargau entscheidet abschliessend über die Bewilligung von Veranstaltungen, Anlässen und die Vermietung der Lokalitäten. Das Benutzungs- und Gebührenreglement ist integrierender Bestandteil der Verträge mit Dritten. Die Nutzungsbedingungen sind immer einzuhalten.
+
+- 3.2. Nutzungsbestimmungen
+
+### 3.2.1. Museumsbetrieb und Räumlichkeiten
 
 Veranstalter und deren Gäste haben in jedem Fall auf den ordentlichen Museumsbetrieb Rücksicht zu nehmen.
 
+Die untenstehenden Räumlichkeiten stehen für folgende Anlässe zur Verfügung:
+
 Schlosshof
 
-Möglich sind:
-- Apéro mit Buffet bis ca. 300 Personen stehend
-- kulturelle Veranstaltungen
+Apéro mit Buffet bis 300 Personen
+
+Schlechtwettervariante ganze Scheune (3 Räume)
+
+Kulturelle Veranstaltungen
 
 Lindenterrasse
 
-Möglich sind:
-Apéro mit Buffet bis ca. 300 Personen stehend
-- Essen mit Buffet bis ca. 200 Personen sitzend (25 Sitzgarnituren)
-- Trauung bis ca. 120 Personen ("Altar" und 24 Bänke mit Houssen)
-- kulturelle Veranstaltungen
+Essen / Apéro mit Buffet bis 200 / 300 Personen
 
-Schlossscheune (Parterre/Heuboden)
-Möglich sind:
-- Apéro mit Buffet bis ca. 300 Personen stehend
-- Essen mit Buffet bis ca. 200 Personen sitzend (20 Sitzgarnituren plus 2
-Langtische mit Hockern)
-- kulturelle Veranstaltungen
+Trauungen bis 120 Personen (Altar und 24 Bänke mit Hussen)
 
-2
+Schlechtwettervariante ganze Scheune (3 Räume)
 
-495.233
+Kulturelle Veranstaltungen
+
+Schlossscheune (Parterre / Heuboden)
+
+Essen / Apéro mit Buffet bis 200 / 300 Personen
+
+20 Sitzgarnituren (Bänke) und 2 Langtische mit Hocker
+
+Kulturelle Veranstaltungen
+
 Schlossscheune (Dachstock)
-Möglich sind:
-Apéro mit Buffet bis ca. 80 Personen stehend
-- Essen mit Buffet bis max. 40 Personen (5 Sitzgarnituren)
-- Trauung bis ca. 120 Personen ("Altar" und 24 Bänke mit Houssen)
-- kulturelle Veranstaltungen
+
+Essen / Apéro mit Buffet bis 40 / 80 Personen
+
+Trauungen bis 120 Personen (Altar und 24 Bänke mit Hussen)
+
+Kulturelle Veranstaltungen
+
 Erlachhaus (Dachstock)
-Möglich sind:
-- Seminarien, Vorträge, Weiterbildungsveranstaltungen bis max. 20 Personen
-Apéro mit Buffet bis ca. 20 Personen
-- Essen (klein) bis max. 20 Personen
+
+Seminare, Vorträge, Weiterbildungsveranstaltungen bis 20 Personen
+
+Essen / Apéro mit Buffet bis 20 Personen
+
 Terrasse (neben Scheune)
-Möglich sind:
-- Apéro mit Buffet bis ca. 20 Personen
-- Essen (klein) bis max. 20 Personen
-Schlossbistro
-(mit Loggia)
 
-Möglich sind:
-- Apéro mit Buffet bis ca. 30 Personen
-- Getränke/Snacks in Selbstbedienung bis ca. 30 Personen
+Essen / Apéro mit Buffet bis 20 Personen
 
-Verpflegung
+Schlossbistro (Loggia)
 
-Für die Verpflegung der Gäste hat der Veranstalter einen der Vertragscaterer
-des Museum Aargau oder bei kleineren Gruppen und einfachen Apéros das
-Schlossbistro zu berücksichtigen. Es ist nicht gestattet, Getränke und Esswaren selber mitzubringen.
+Essen und Apéro bis 30 Personen
 
-Personal
+Angebot aus dem Schlossbistro beziehbar gemäss Absprache
 
-Bei allen Veranstaltungen und Anlässen ist für die ganze Dauer inklusive Vorbereitung von der Betriebsleitung autorisiertes Aufsichts- oder Servicepersonal anwesend, welches nach Tarif zu entschädigen ist (siehe Ziffer 4.). Den
-Weisungen des Personals ist strikte Folge zu leisten.
+### 3.2.2. Verpflegung und Picknick
 
-Lärmemissionen
+Für die Verpflegung der Gäste hat der Veranstalter einen der Vertragscaterer des Museum Aargau oder bei kleineren Gruppen und einfachen Apéros, das Schlossbistro (bis 30 Personen) zu berücksichtigen. Es ist nicht gestattet, Getränke und Esswaren selber mitzubringen.
 
-Bei privaten Veranstaltungen und Anlässen sind lärmende Produktionen und
-elektronisch verstärkte Musik im Freien nicht gestattet, ausser bei kulturellen
-Veranstaltungen und Trauungen. In der Schlossscheune und in der Cafeteria
-sind Aktivitäten auf Zimmerlautstärke zu beschränken.
+Privatpersonen und Schulklassen ist picknicken an den vorgesehenen Stellen erlaubt. Der Kundendienst und das Kassenpersonal erteilen Auskunft über die dafür verfügbaren Orte.
 
-Dekorationen
+### 3.2.3. Personal
 
-Das Anbringen von Dekorationen an Wänden, Pfeilern und Decken ist nicht
-gestattet.
+Bei allen Veranstaltungen und Anlässen ist für die ganze Dauer inklusive Vorbereitung von der Betriebsleitung autorisiertes Aufsichts- oder Servicepersonal anwesend, welches nach Tarif zu entschädigen ist (siehe Ziffer 4.5.3.). Den Weisungen des Personals ist strikte Folge zu leisten.
 
-Brandgefahr
+### 3.2.4. Dekorationen
 
-Offenes Feuer und das Abbrennen von Feuerwerk ist auf dem gesamten
-Schlossareal untersagt. Eine Ausnahmebewilligung zum Grillieren im
-Schlosshof (Catering) erteilt die Betriebsleitung. Selbständiges Grillieren und
-Picknicken ist nur beim dafür eingerichteten Picknickplatz Richtung Wald erlaubt.
+Das Anbringen von Dekorationen an Wänden, Pfeilern und Decken ist nicht gestattet.
 
-Parkplätze
+### 3.2.5. Brandgefahr
 
-Fahrzeuge sind ausschliesslich auf dem öffentlichen Parkplatz beim Gutsbetrieb und dessen Zufahrtsstrasse (Ostseite) abzustellen. Der Schlossvorplatz darf nur zum Aus- und Einsteigenlassen von gehbehinderten Personen
-sowie zum Ein- und Ausladen von Waren befahren werden.
+Offenes Feuer und das Abbrennen von Feuerwerk ist auf dem gesamten Schlossareal untersagt. Eine Ausnahmebewilligung zum Grillieren im Schlosshof (Catering) erteilt die Betriebsleitung. Selbständiges Grillieren ist nur beim dafür eingerichteten Picknickplatz Richtung Wald erlaubt.
 
-Haftung
+### 3.2.6. Lärmemissionen
 
-Der Kanton lehnt bei Unfällen und bei Beschädigungen jede Haftung ab. Für
-Schäden an Gebäude und Mobiliar haftet gegenüber dem Kanton der Veranstalter bzw. der Mieter. Der Abschluss einer Haftpflicht- und Veranstaltungsversicherung wird empfohlen.
+Bei privaten Veranstaltungen und Anlässen sind lärmende Produktionen und elektronisch verstärkte Musik im Freien nicht gestattet, ausser bei kulturellen Veranstaltungen und Trauungen. In der Schlossscheune und im Schlossbistro sind Aktivitäten auf Zimmerlautstärke zu beschränken.
 
-3
+### 3.2.7. Parkplätze
 
-495.233
+Fahrzeuge sind ausschliesslich auf dem öffentlichen Parkplatz beim Gutsbetrieb und dessen Zufahrtsstrasse (Ostseite) abzustellen. Der Schlossvorplatz darf nur zum Aus- und Einsteigenlassen von gehbehinderten Personen sowie zum Ein- und Ausladen von Waren befahren werden.
 
-4. Eintrittspreise und Gebühren (in Franken)
-4.1. Allgemeines
-Ist für eine Leistung nachfolgend keine Gebühr festgelegt, wird sie einer vergleichbaren Position zugeordnet oder sie wird nach Aufwand berechnet.
-Bei personellen Leistungen wird im Minimum eine Stunde verrechnet. Angebrochene Stunden werden
-voll verrechnet.
+### 3.2.8. Sicherheit und Hygiene
 
-4.2. Eintritte
-Museum (Museum, Garten, Hof)
-pro Person
-Erwachsene
-Berufslernende und Studierende (bis 26 Jahre)
-Kinder (6–16 Jahre)
-Familienticket (2 Erw. + max. 5 Kinder)
-Familienticket (1 Erw. + max. 5 Kinder)
+Die Sicherheitskonzepte des Betriebs gelten als Minimalstandard. Erweiterte Regelungen sind mit dem Museum Aargau abzusprechen. Die gesetzlichen Vorgaben sind immer einzuhalten.
 
-14.00
-10.00
-8.00
+### 3.2.9. Film- oder Fotoaufnahmen
 
-Kollektiv*
-pro Person
-10.00
-8.00
-4.00
+Für Aufnahmen, die veröffentlicht werden, bedarf es einer Bewilligung des Museum Aargau. Der Zweck und die weitere Verwendung der Aufnahmen sind dem Museum Aargau frühzeitig schriftlich bekannt zu geben. Das Museum Aargau entscheidet abschliessend über die Bewilligung der Aufnahmen. Allfällige Kosten werden in Absprache mit dem Museum berechnet.
 
-pro Familie
+### 3.2.10. Haftung
 
-35.00
-25.00
+Der Kanton lehnt bei Unfällen und Beschädigungen jede Haftung ab. Für Schäden an Gebäude und Mobiliar haftet gegenüber dem Kanton der Veranstalter beziehungsweise der Mieter. Der Abschluss einer Haftpflicht- und Veranstaltungsversicherung wird dringend empfohlen.
 
-* Kollektivpreise für Gruppen ab 10 Personen
-Nutz- und Lustgarten, Schlosshof und Lindenterrasse
-Erwachsene
-Berufslernende und Studierende (bis 26 Jahre)
-Kinder (6–16 Jahre)
+# 4. Eintritte und Gebühren (in Franken)
 
-pro Person
-7.00
-7.00
-2.00
+- 4.1. Allgemeine Bestimmungen
 
-Gartensaisonpass für Nutz- und Lustgarten, Schlosshof und Lindenterrasse
-Erwachsene
-Kinder (6–16 Jahre)
+Ist für eine Leistung nachfolgend keine Gebühr festgelegt, wird sie einer vergleichbaren Position zugeordnet oder nach Aufwand berechnet.
 
-pro Person
-30.00
-9.00
+Bei personellen Leistungen wird im Minimum eine halbe Stunde verrechnet. Es wird auf die halbe Stunde aufgerundet abgerechnet.
 
-Unberechtigte Eintritte ins Museum werden nachbelastet.
+- 4.2. Eintritte
 
-Kombieintritt Schlösserpass Museum Aargau: Schloss Lenzburg, Schloss Hallwyl, Schloss Wildegg
+Für Gruppen ab zehn zahlenden Personen gilt der Kollektiveintritt. Museumspässe (SMP/MPM)\*\* sind anrechenbar. Unentgeltliche Eintritte und Kinder unter sechs Jahren sind nicht anrechenbar.
 
-Erwachsene
-Berufslernende und Studierende (bis 26 Jahre)
-Kinder (6–16 Jahre)
-Familienticket A (2 Erw. + max. 5 Kinder)
-Familienticket B (1 Erw. + max. 5 Kinder)
+\*\*SMP = Schweizerischer Museumspass (Raiffeisen etc.) MPM = Museumpass Musée
 
-4
+Menschen mit Behinderung bezahlen jeweils den Kollektiveintritt, eine betreuende Begleitperson ist unentgeltlich.
 
-32.00
-24.00
-17.00
-75.00
-56.00
+Der Zugang zum Schlossbistro ist unentgeltlich.
 
-495.233
+### 4.2.1. Einzeleintritte
 
-4.3. Führungen und Workshops
-Führung (Gruppe max. 25 Personen)
-Dauer ca. 1 Std.
-Dauer ca. 1.5 Std.
-plus Museumseintritt pro Person (Kollektivpreis ab 10 Personen)
+Museumseintritt (Museum, Lindenterrasse, Nutz- und Lustgarten)
 
-130.00
-150.00
+|  | pro Person | pro Familie |
+|---|---|---|
+| Erwachsene | 14.00 |  |
+| Berufslernende und Studierende (bis 26 Jahre) | 10.00 |  |
+| Kinder (6–16 Jahre) | 8.00 |  |
+| Familienticket A (2 Erw. + maximal 5 Kinder) |  | 35.00 |
+| Familienticket B (1 Erw. + maximal 5 Kinder) |  | 25.00 |
 
-Einführung in die Schlossgeschichte im Schlosshof (Dauer ca. 20 Minuten)
-plus Museums- oder Garteneintritt pro Person (Kollektivpreis ab 10 Personen)
-Führung Schulklassen
-Dauer ca. 1 Std.
-Dauer ca. 1.5 Std.
-plus Museumseintritt pro Person (Kollektivpreis ab 10 Personen)
-2 Begleitpersonen
-Workshops der Geschichtsvermittlung
+Garteneintritt (Lindenterrasse, Nutz- und Lustgarten)
 
-70.00
+|  | pro Person |
+|---|---|
+| Erwachsene | 7.50 |
+| Berufslernende und Studierende (bis 26 Jahre) | 7.00 |
+| Kinder (6–16 Jahre) | 2.50 |
 
-130.00
-150.00
-unentgeltlich
-nach Aufwand
+Gartensaisonpass (Lindenterrasse, Nutz- und Lustgarten)
 
-Bei Verspätung besteht kein Anspruch auf die volle Dauer der Führung / des Workshops.
-Bei Fernbleiben wird die Gebühr (ohne Eintritte) in Rechnung gestellt.
-4.4. Sonderöffnungen
-Sonderöffnung von Schloss und/oder Nebengebäuden
-(Gebühr pro Stunde, inkl. 2 Aufsichtspersonen)
-plus Museumseintritt pro Person (Kollektivpreis ab 10 Personen)
-Sonderöffnung von Schloss und/oder Nebengebäuden für Gruppen
-mit mehr als 50 Personen
-Sonderöffnung von Garten/Hof (Gebühr pro Stunde)
-plus Garten-/Hofeintritt pro Person
-(Aufsichtspersonal nach Aufwand)
+|  | pro Person |
+|---|---|
+| Erwachsene | 30.00 |
+| Kinder (6–16 Jahre) | 9.00 |
 
-140.00
+Kombieintritt Schlösserpass Museum Aargau (Museumseintritt Schloss Lenzburg, Schloss Hallwyl, Schloss Wildegg)
 
-Aufsichtspersonal
-nach Aufwand
-50.00
+|  | pro Person | pro Familie |
+|---|---|---|
+| Erwachsene | 34.00 |  |
+| Berufslernende und Studierende (bis 26 Jahre) | 24.00 |  |
+| Kinder (6–16 Jahre) | 19.00 |  |
+| Familienticket A (2 Erw. + maximal 5 Kinder) |  | 79.00 |
+| Familienticket B (1 Erw. + maximal 5 Kinder) |  | 59.00 |
 
-Bei Fernbleiben wird die Sonderöffnungsgebühr und der allfällige Aufwand für zusätzliches Aufsichtspersonal in Rechnung gestellt.
+### 4.2.2. Kollektiveintritte
 
-4.5. Apéros/Essen
-Bei schönem Wetter im Schlosshof, auf der Lindenterrasse, auf der Loggia des Schlossbistros oder
-bei schlechtem Wetter in der Schlossscheune (Parterre, Dachstock), im Erlachhaus (Dachstock), im
-Schlossbistro. Plätze/Räume werden durch die Betriebsleitung in Absprache mit dem Gast zugewiesen und reserviert.
-Pauschalpreis (Öffnungszeiten)
+Museumseintritt Kollektiv (Museum, Lindenterrasse, Nutz- und Lustgarten)
 
-bis 20 Personen
-bis 30 Personen
-bis 60 Personen
-bis 90 Personen
-bis 120 Personen
-bis 180 Personen
-bis 300 Personen
+|  | pro Person |
+|---|---|
+| Erwachsene | 10.00 |
+| Berufslernende und Studierende (bis 26 Jahre) | 8.00 |
+| Kinder (6–16 Jahre) | 4.00 |
 
-300.00
-400.00
-650.00
-900.00
-1'100.00
-1'400.00
-2'200.00
+Garteneintritt Kollektiv (Lindenterrasse, Nutz- und Lustgarten)
 
-Bei Essen im Areal plus Fr. 200.00. Spezielles wird extra verrechnet.
+|  | pro Person |
+|---|---|
+| Erwachsene | 6.50 |
+| Berufslernende und Studierende (bis 26 Jahre) | 6.00 |
+| Kinder (6–16 Jahre) | 2.00 |
 
-5
+- 4.3. Führungen und Workshops
 
-495.233
+Führungen für Gruppen mit maximal 25 Personen. Bei allen Führungen und Workshops wird zuzüglich der Eintritt (siehe Ziffer 4.2.) erhoben. Bei Schulklassen sind zwei Begleitpersonen unentgeltlich, weitere Personen werden verrechnet.
 
-4.6. Trauungen
-Kirchliche Trauung auf der Lindenterrasse oder bei Regen im Dachstock
-der Scheune. Ziviltrauung im Museum (Eingangshalle, Esszimmer, Salon).
-(Reservation direkt beim Zivilstandsamt in Lenzburg)
-Gebühren: kirchliche Trauung, inkl. Stellen von Festbänken mit Houssen und
-"Altar" gemäss Stellplan (Platz-Pauschale für Apéro wird separat verrechnet)
+Die Gebühren für Führungen richten sich nach Länge des Angebots.
 
-300.00
+| Führungen | 80.00 – 170.00 |
+|---|---|
 
-Gebühren: Zivil-Trauung (Platz-Pauschale für Apéro wird separat verrechnet)
-Gebühren: Zivil-Trauung (ohne Apéro im Schlossareal – max. 1 Std.)
+Die Gebühren für Spezialführungen und Workshops richten sich nach Länge des Angebots, benötigter Infrastruktur, anfallenden Materialkosten sowie personellem Aufwand.
 
-200.00
-250.00
+| Spezialführungen und Workshops | 130.00 pro Mitarbeiterin/Mitarbeiter und Stunde (minimal 130.00) zuzüglich Sachkosten |
+|---|---|
 
-4.7. Annullierung
-Bei der Annullierung von Führungen und Vermittlungsangeboten von weniger als 15 Tagen vor dem
-reservierten Termin ist eine Annullierungsgebühr von Fr. 100.00 zu entrichten. Bei Absage oder Fernbleiben bei Führungen und Vermittlungsangeboten am Tag des Angebots werden die vollen Kosten in
-Rechnung gestellt. Bei Verspätung am Tag des Angebots besteht kein Anspruch auf die volle Dauer
-des Angebots.
-Bei der Annullierung von Sonderöffnungen, Veranstaltungen und Anlässen wird wie folgt Rechnung
-gestellt:
-– 60 bis 15 Tage vor dem reservierten Termin: Annullierungsgebühr von Fr. 100.00
-– weniger als 15 Tagen vor dem Termin: Hälfte der Gebühren (ohne Eintritte) und der vereinbarten
-Leistungen (Personal, Verpflegung etc.).
-– Bei Absage oder Fernbleiben am Tag des Angebots werden die vollen Kosten in Rechnung gestellt.
+- 4.4. Sonderöffnungen
 
-5.
+| Sonderöffnung des Museums (ohne Schlossbistro) | 120.00 pro Stunde (inklusive einer Aufsicht) zusätzliche Aufsichten 50.00 pro Aufsicht und Stunde Anzahl Aufsichten nach Aufwand |
+|---|---|
+| Sonderöffnung von Lindenterrasse, Nutz- und Lustgarten | 50.00 pro Aufsicht und Stunde Anzahl Aufsichten nach Aufwand |
 
-Schlussbestimmung
+Die Gebühren verstehen sich zuzüglich des jeweiligen Eintritts pro Person beziehungsweise Kollektiveintritt ab zehn Personen.
+
+- 4.5. Vermietungs- und Anlassgebühren
+
+Vermietungen und Anlässe sind in den unter Ziffer 3.2.1. aufgeführten Bereichen möglich. Die Zuteilung der Räume / Plätze erfolgt durch das Museum Aargau.
+
+### 4.5.1. Mieten
+
+In der Miete enthalten sind die Bereitstellung von Mobiliar und Bestuhlung, das Abräumen, die Reinigung sowie der Museumseintritt. Ausserordentliche Aufwände werden nach Aufwand in Rechnung gestellt. Es gilt der Stundenansatz für Anlässe.
+
+Vermietungen für Gruppen bis 300 Personen 400.00 – 2'900.00 Gebühr nach Personenanzahl, Aufwand und Dauer
+
+### 4.5.2. Anlässe und Apéros im Schlossbistro
+
+Angebot nach Vereinbarung mit dem Schlossbistro. Bei Anlässen und Apéros werden die Mitarbeiterkosten nach Aufwand in Rechnung gestellt. Ausserordentliche Aufwände werden in Rechnung gestellt.
+
+### 4.5.3. Stundenansätze Anlässe
+
+Mitarbeiterin/Mitarbeiter pro Stunde 50.00
+
+### 4.5.4. Trauungen
+
+Zivile und kirchliche Trauungen nach Aufwand und Ort 300.00 – 350.00 (inkl. Museumseintritt; Platz-Pauschale für Apéro wird separat verrechnet)
+
+- 4.6. Annullierungen
+
+Bei Annullierungen von Führungen und Vermittlungsangeboten wird wie folgt Rechnung gestellt:
+
+- - weniger als 15 Tage vor dem reservierten Termin: Annullierungsgebühr von Fr. 100.00, beziehungsweise volle Gebühr bei Angeboten unter Fr. 100.00,
+- - bei Absage oder Fernbleiben am Tag des Angebots: Angebotsgebühr ohne Eintritte. Bei Verspätung am Tag des Angebots besteht kein Anspruch auf die volle Dauer des Angebots.
+
+Bei Annullierungen von Sonderöffnungen, Vermietungen, Veranstaltungen und Anlässen wird wie folgt Rechnung gestellt:
+
+- - 60 bis 15 Tage vor dem reservierten Termin: Annullierungsgebühr von Fr. 100.00,
+- - weniger als 15 Tage vor dem reservierten Termin: 50% der Gesamtkosten inklusive vereinbarter Leistungen (Personal, Verpflegung),
+- - bei Absage oder Fernbleiben am reservierten Termin werden die Gesamtkosten inklusive vereinbarter Leistungen (Personal, Verpflegung) in Rechnung gestellt.
+
+# 5. Schlussbestimmung
 
 Bei vertraglichen Streitigkeiten gilt der Gerichtsstand Lenzburg.
 
-6.
+# 6. Inkrafttreten
 
-Inkrafttreten
+Das Reglement tritt auf den 1. Januar 2015 in Kraft.
 
-Das Reglement tritt auf den 1. Juli 2013 in Kraft.
+Wildegg, 17. Oktober 2014 Museum Aargau
 
-Lenzburg, 25. März 2013
+Jörn Wagenbach
 
-Museum Aargau
+Ziffer 4 vom Regierungsrat am 5. November 2014 genehmigt.
 
-Thomas Pauli-Gabi
-
-Ziffer 4 vom Regierungsrat am 3. April 2013 genehmigt.
-
-6
+[^1]: Stand 1. Januar 2015; AGS 2014/6-2 / 2014/6-22 2 SAR 495.200
