@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "441.221"
 title: "Ordonnance concernant les bibliothèques et la promotion de la lecture publique"
 lang: "fr"
-version: "2012-07-01"
-source: "https://www.lexfind.ch/tolv/46776/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/46783/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8794"
 format: "pdf"
 ---
@@ -501,16 +501,13 @@ b) appui de l'Etat
 au Bibliobus
 
 Art. 32 1 L'Etat participe annuellement aux frais de fonctionnement du
-Bibliobus de l'Université populaire jurassienne à raison de 60 % des coûts
-occasionnés par les prestations du Bibliobus sur le territoire de la République
-et Canton du Jura.
+Bibliobus de l'Université populaire jurassienne sous la forme d'une
+subvention. Les modalités de celle-ci sont réglées par la loi sur les
+subventions23).21)
 1bis
 
-Le taux de 60 % est valable jusqu'à concurrence de 2 100 heures
-annuelles de stationnement sur le territoire de la République et Canton du
-Jura. Ce taux s'abaisse de 0,5 % par tranche de 50 heures de stationnement
-supplémentaire. Le taux ainsi réduit s'applique aux coûts afférents à la totalité
-des heures annuelles de stationnement.19)
+…22)
+
 2
 
 Cet appui n'est garanti que dans la mesure où les conditions suivantes sont
@@ -530,12 +527,13 @@ Art. 34 1 Le Service de la formation des niveaux secondaire II et tertiaire gèr
 les subventions dues au Bibliobus. Il peut verser des avances allant jusqu'à
 80 % de la subvention en cours d'exercice, le solde étant versé après le
 bouclement des comptes.9)18)
-9
-
-441.221
 2
 
 Celui-ci requiert le préavis du délégué aux affaires culturelles.
+
+9
+
+441.221
 
 SECTION 4 : Procédure de subventionnement
 Subvention
@@ -643,6 +641,14 @@ Introduit par le ch. l de l'ordonnance du 19 février 2008
 20)
 Nouvelle teneur selon le ch. XI de l'ordonnance du 29 mai 2012 modifiant les actes
 législatifs liés à la prolongation de la législature, en vigueur depuis le 1er juillet 2012
+21)
+Nouvelle teneur selon le ch. I de l'ordonnance du 2 décembre 2014, en vigueur depuis le
+1er janvier 2015
+22)
+Abrogé par le ch. I de l'ordonnance du 2 décembre 2014, en vigueur depuis le 1er janvier
+2015
+23)
+RSJU 621
 
 11
 
