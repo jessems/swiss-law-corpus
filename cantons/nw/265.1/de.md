@@ -3,15 +3,15 @@ jurisdiction: "NW"
 number: "265.1"
 title: "Verordnung über das Verwaltungsverfahren und die Verwaltungsrechtspflege"
 lang: "de"
-version: "2014-11-01"
-source: "https://www.lexfind.ch/tolv/66952/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/66956/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13016"
 format: "pdf"
 ---
 
 265.1 Verordnung über das Verwaltungsverfahren und die Verwaltungsrechtspflege
 (Verwaltungsrechtspflegeverordnung, VRPV 23 )
-vom 8. Februar 1985 1
+vom 08. Februar 1985 1
 Der Landrat,
 gestützt auf Art. 60 der Kantonsverfassung, in Ausführung von Art. 66 des Gesetzes vom 28. April 1968 über die
 Organisation und das Verfahren der Gerichte (Gerichtsgesetz) 2 , Art. 78 des Gesetzes vom 30. April 1967 über die
@@ -460,21 +460,12 @@ behördliche Fristen laufen vom Empfang der Mitteilung an, sofern die Behörde n
 
 § 33a
 
-Stillstand der Fristen 20
+Stillstand der Fristen 24
 
-1 In Einspracheverfahren vor den Verwaltungsbehörden stehen gesetzliche oder von der Behörde nach Tagen
-bestimmte Fristen still:
-
-1.
-
-vom siebten Tag vor Ostern bis und mit dem siebten Tag nach Ostern;
-
-2.
-
-vom 18. Dezember bis und mit dem 2. Januar.
-
-2 In Rechtsmittelverfahren vor den Verwaltungsbehörden sowie in Verwaltungsgerichtsverfahren stehen diese Fristen
-still:
+1 In Einwendungsverfahren vor den Verwaltungsbehörden stehen gesetzliche oder von der Behörde nach Tagen
+bestimmte Fristen vom 18. Dezember bis und mit dem 2. Januar still.
+2 In Einsprache- und Rechtsmittelverfahren vor den Verwaltungsbehörden sowie in Verwaltungsgerichtsverfahren
+stehen diese Fristen still:
 
 1.
 
@@ -625,9 +616,10 @@ als Beweismittel dienende Urkunden, Protokolle und Gutachten;
 4.
 
 Ausfertigungen eröffneter Entscheide.
-2 Für die Gewährung der Akteneinsicht wird keine Gebühr erhoben, soweit es sich nicht um eine abgeschlossene
 
+2 Für die Gewährung der Akteneinsicht wird keine Gebühr erhoben, soweit es sich nicht um eine abgeschlossene
 Sache handelt. 19
+
 § 45
 
 Ausnahmen
@@ -669,6 +661,7 @@ eröffneten Entscheiden.
 Massgeblichkeit geheimer Akten
 
 Wird einer Partei die Einsichtnahme in ein Aktenstück verweigert, darf auf dieses zum Nachteil der Partei nur abgestellt
+
 werden, wenn ihr die Behörde von seinem für die Sache wesentlichen Inhalt mündlich oder schriftlich Kenntnis und ihr
 ausserdem Gelegenheit gegeben hat, sich zu äussern und Gegenbeweismittel zu beantragen.
 § 47
@@ -777,11 +770,11 @@ der Gesamtregierungsrat, ein Ausschuss oder der Landammann im Rechtsmittelverfah
 
 das Verwaltungsgericht, ein Ausschuss oder der Vorsitzende;
 
+die andern verwaltungsrechtlichen Instanzen, ein Ausschuss oder der Vorsitzende. 17
+
 3.
 
-die andern verwaltungsrechtlichen Instanzen, ein Ausschuss oder der Vorsitzende. 17
 2 Der Regierungsrat kann Personen, die mit einer amtlichen Untersuchung beauftragt sind, zur Zeugeneinvernahme
-
 ermächtigen. 17
 3 … 20
 
@@ -959,6 +952,29 @@ V.
 
 BESONDERE VERFAHREN VOR DEN VERWALTUNGSBEHÖRDEN
 
+§ 60a
+
+Einwendung 24
+1. Begriff, Zulässigkeit
+
+1 Mit der Einwendung wird die Verwaltungsbehörde verpflichtet, öffentlich aufzulegende Gesuche, Pläne, Projekte und
+dergleichen gestützt auf die Vorbringen der einwendenden Personen zu überprüfen und in einem erstinstanzlichen
+Entscheid zu behandeln.
+2 Mit der Einwendung kann die Verletzung öffentlich-rechtlicher Bestimmungen geltend gemacht werden. Die
+Verwaltungsbehörde verweist die einwendenden Personen mit ihren privatrechtlichen Vorbringen an den Zivilrichter.
+3 Die Zulässigkeit der Einwendung richtet sich nach der Gesetzgebung.
+
+§ 60b
+
+2. Ergänzende Bestimmungen 24
+
+1 Das Einwendungsverfahren richtet sich unter dem Vorbehalt abweichender Regelungen in der Spezialgesetzgebung
+sinngemäss nach § 70, 73–75 und 79.
+2 Die Einwendung ist der Gesuchstellerin oder dem Gesuchsteller nach Ablauf der Auflagefrist zur Stellungnahme
+
+zuzustellen.
+3 Die Verwaltungsbehörde versucht in der Regel eine gütliche Einigung herbeizuführen.
+
 § 60c
 
 Entscheide über Realakte 23
@@ -985,7 +1001,6 @@ Einsprache
 1. Begriff
 
 Die Einsprache im Sinne dieser Verordnung verpflichtet die Verwaltungsbehörde, ihren angefochtenen Entscheid
-
 gestützt auf die Vorbringen der Partei zu überprüfen und nochmals einen Entscheid in derselben Angelegenheit zu
 erlassen; die Prüfungsbefugnis der Verwaltungsbehörde ist nicht beschränkt.
 § 62
@@ -1007,8 +1022,8 @@ bringt sie ihm diese Absicht zur Kenntnis und räumt ihm Gelegenheit zur Vernehm
 
 4. Ergänzende Bestimmungen
 
-1 Das Einspracheverfahren richtet sich unter dem Vorbehalt ausdrücklicher Regelung sinngemäss nach § 70–77 sowie
-§ 79.
+1 Das Einspracheverfahren richtet sich unter dem Vorbehalt ausdrücklicher Regelung sinngemäss nach §§ 70–77
+sowie § 79.
 2 Auf Antrag des Einsprechers hat die Behörde eine Einspracheverhandlung durchzuführen.
 
 § 65
@@ -1045,6 +1060,7 @@ Erläuterung
 
 1 Die Behörde erläutert oder ergänzt auf Begehren einer Partei ihren Rechtsspruch, wenn dieser unvollständig oder
 unklar ist, Widersprüche enthält oder mit der Begründung nicht übereinstimmt.
+
 2 Wird ein Entscheid erläutert oder ergänzt, beginnt eine allfällige Rechtsmittelfrist neu zu laufen.
 
 § 68
@@ -1147,6 +1163,7 @@ Rechtsmittelschrift
 
 1 Die Rechtsmittelschrift ist in genügender Anzahl für die Rechtsmittelinstanz und alle Gegenparteien, mindestens
 jedoch im Doppel einzureichen.
+
 2 Die Behörde lässt fehlende Ausfertigungen auf Kosten der Partei erstellen.
 
 § 74
@@ -1183,7 +1200,6 @@ Vertretungsvollmacht sind beizulegen.17
 3. Mängel
 
 Leidet die Rechtsschrift an einem Mangel oder ist sie unleserlich, ungebührlich, unverständlich, weitschweifig oder in
-
 einer fremden Sprache abgefasst, wird sie zur Verbesserung oder zur Übersetzung unter Ansetzung einer
 angemessenen Frist zurückgewiesen mit der Androhung, dass auf die Sache nicht eingetreten und diese auf Kosten der
 betreffenden Partei vom Protokoll abgeschrieben wird.
@@ -1195,7 +1211,7 @@ Vernehmlassungen
 und der Vorinstanz einzuholen.
 2 Die Vernehmlassung ist binnen 30 Tagen, bei der Anfechtung von Zwischenentscheiden oder
 Vollstreckungsentscheiden binnen 14 Tagen seit der Zustellung einzureichen; diese Fristen können in besonders
-dringenden Fällen verkürzt oder gemäss § 36 auf höchstens 60 beziehungsweise 30 Tage verlängert werden; § 73–75
+dringenden Fällen verkürzt oder gemäss § 36 auf höchstens 60 beziehungsweise 30 Tage verlängert werden; §§ 73–75
 sind sinngemäss anwendbar.
 3 Die Vernehmlassungen sind den Parteien zur Kenntnisnahme zuzustellen.
 
@@ -1264,7 +1280,6 @@ bestimmt wird.
 Rechtsverweigerung oder Rechtsverzögerung
 
 1 Eine Partei kann jederzeit gegen eine Behörde wegen Rechtsverweigerung oder Rechtsverzögerung Beschwerde
-
 führen.
 2 Heisst die angerufene Instanz die Beschwerde gut, weist sie die zuständige Behörde an, binnen angemessener Frist
 einen Entscheid zu erlassen.
@@ -1324,15 +1339,15 @@ Beschwerdegründe
 
 Mit der Verwaltungsgerichtsbeschwerde können nur Rechtsverletzungen geltend gemacht werden; Überschreitung oder
 Missbrauch des Ermessens gelten als Rechtsverletzung.
-§ 91
-
 Neue Tatsachen und Anträge 17
+
+§ 91
 
 Im Beschwerdeverfahren vor dem Verwaltungsgericht können keine neuen Tatsachen geltend gemacht oder neue
 Anträge gestellt werden.
-§ 92
-
 Massgebende Verhältnisse 17
+
+§ 92
 
 Soweit sich aus der Natur der Streitsache nichts anderes ergibt, sind für die Beurteilung der
 Verwaltungsgerichtsbeschwerde die tatsächlichen Verhältnisse im Zeitpunkt des angefochtenen Entscheides
@@ -1420,6 +1435,7 @@ Datum und Unterschrift des Klägers oder seines Vertreters.
 Rechtsantwort
 
 Die Rechtsantwort hat zu enthalten:
+
 1.
 
 Rechtsbegehren;
@@ -1452,7 +1468,6 @@ Widerklage 20
 rechtlichem Zusammenhang stehen.
 2 Die Widerklage ist wie die Klage abzufassen und mit der Antwort einzureichen.
 3 Hinsichtlich der Widerklage tritt die Klägerschaft in die Stellung der beklagten Partei, und es gelten für sie die für die
-
 Rechtsantwort aufgestellten Bestimmungen.
 4 Klage und Widerklage sollen in einem einzigen Verfahren erledigt werden; das Gericht kann jedoch von Amtes
 wegen oder auf Verlangen einer Partei die Widerklage in jedem Stadium des Prozesses in ein besonderes Verfahren
@@ -1517,6 +1532,7 @@ werden können.
 Zuständige Instanz
 
 Über Revisionsbegehren entscheidet die Instanz, welche den angefochtenen Entscheid getroffen hat.
+
 § 108
 
 Revisionsgesuch
@@ -1602,20 +1618,19 @@ Parteientschädigung.
 Weitere Bestimmungen 20
 
 1 Die Erhebung der amtlichen Kosten im erstinstanzlichen Verwaltungsverfahren richtet sich nach der
-Gebührengesetzgebung 8 .
+Gebührengesetzgebung 8 . Die Kostentragung im Einwendungsverfahren richtet sich sinngemäss nach § 122. 24
 2 Im verwaltungsinternen Rechtsmittelverfahren richtet sich die Erhebung der amtlichen Kosten unter Vorbehalt der
 Kostentragung nach der Gebührengesetzgebung. Die Festlegung der Parteientschädigung richtet sich nach der
 Gesetzgebung über die Prozesskosten 9 .
 3 Die Festlegung der amtlichen Kosten sowie der Parteientschädigung im Verfahren vor dem Verwaltungsgericht
-richtet sich nach der Gesetzgebung über die Prozesskosten.
 
+richtet sich nach der Gesetzgebung über die Prozesskosten.
 § 117
 
 Sicherstellung der Kosten 20
 1. Kostenvorschuss
 
 1 Im erstinstanzlichen Verwaltungsverfahren und im verwaltungsinternen Beschwerdeverfahren ist ein
-
 Kostenvorschuss gemäss Art. 17 des Gebührengesetzes 8 zu leisten.
 2 Im Verwaltungsgerichts- und dem Verfassungsgerichtsverfahren hat die beschwerdeführende oder klagende Partei
 einen angemessenen Kostenvorschuss für die amtlichen Kosten zu leisten. Die Gegenpartei kann zur Leistung eines
@@ -1683,13 +1698,15 @@ eingetreten wurde oder wenn sie das Rechtsmittel zurückgezogen hat.
 
 § 123
 
-Parteientschädigung 20
+Parteientschädigung 24
 
 1 Im erstinstanzlichen Verwaltungsverfahren wird unter Vorbehalt abweichender Bestimmungen keine
-Parteientschädigung zugesprochen.
-2 Im Beschwerdeverfahren ist der ganz oder teilweise obsiegenden Partei eine angemessene Entschädigung zu
+Parteientschädigung zugesprochen. Im Einwendungsverfahren ist der ganz oder teilweise obsiegenden Partei eine
+angemessene Entschädigung bis höchstens Fr. 3'000.– zu Lasten der unterliegenden Partei zuzuerkennen.
+2 Im Rechtsmittelverfahren ist der ganz oder teilweise obsiegenden Partei eine angemessene Entschädigung zu
 Lasten der unterliegenden Partei zuzuerkennen.
-3 Stehen sich im Beschwerdeverfahren Privatparteien gegenüber, hat in der Regel die unterliegende Privatpartei die
+
+3 Stehen sich im Rechtsmittelverfahren Privatparteien gegenüber, hat in der Regel die unterliegende Privatpartei die
 Parteientschädigung zu tragen. Das Gemeinwesen hat einen angemessenen Teil der Parteientschädigung zu tragen,
 wenn ihm grobe Verfahrensfehler oder offenbare Rechtsverletzungen zur Last fallen.
 4 Den am Verfahren beteiligten Gemeinwesen wird in der Regel keine Parteientschädigung zugesprochen.
@@ -1798,14 +1815,15 @@ der Lage ist.
 2 Der Anspruch des Kantons verjährt zehn Jahre nach Abschluss des Verfahrens.
 
 VIII.
-§ 125
 
 VOLLSTRECKUNG
+
+§ 125
+
 Vollstreckbarkeit
 
 1 Entscheide sind vollstreckbar, sobald kein ordentliches Rechtsmittel mehr zulässig ist oder wenn dem Rechtsmittel
 keine aufschiebende Wirkung zukommt.
-
 2 Die Behörde kann, namentlich wenn Gefahr im Verzug ist, die Vollstreckbarkeit schon vor Eintritt der Rechtskraft
 anordnen.
 
@@ -1829,7 +1847,7 @@ vollstreckbaren Urteilen gemäss Art. 80 dieses Bundesgesetzes gleichgestellt, s
 
 2. Handlung, Dulden, Unterlassen
 
-Ist der Entscheid auf Vornahme einer Handlung, auf Dulden oder Unterlassen gerichtet, können folgende
+Ist der Entscheid auf Vornahme einer Handlung, auf Dulden oder Unter-lassen gerichtet, können folgende
 Vollstreckungsmassnahmen getroffen werden:
 1.
 
@@ -1867,6 +1885,7 @@ Entscheid festzusetzen.
 3. polizeiliche Hilfe
 
 1 Die zuständige Behörde kann bei der Polizeidirektion die erforderliche polizeiliche Hilfe anfordern.
+
 2 Die Polizeidirektion prüft, ob der Entscheid richtig eröffnet wurde und vollstreckbar ist.
 
 § 132
@@ -1909,7 +1928,7 @@ Verwaltungsbeschwerde beziehungsweise die Verwaltungsgerichtsbeschwerde sinngem�
 Änderung bestehender Verordnungen
 1. Regierungsratsverordnung
 
-1 § 6 Abs.2, § 25, § 27 sowie § 94–112 der Verordnung vom 21. April 1978 über die Organisation und die
+1 § 6 Abs.2, § 25, § 27 sowie §§ 94–112 der Verordnung vom 21. April 1978 über die Organisation und die
 
 Geschäftsführung des Regierungsrates und der Kantonsverwaltung (Regierungsratsverordnung) 12 werden
 aufgehoben.
@@ -2052,3 +2071,7 @@ heute Art. 38 des Gerichtsgesetzes vom 9. Juni 2010
 23
 
 Fassung gemäss Landratsbeschluss vom 11. Juni 2014, A 2014, 1085, 1578; in Kraft seit 1. November 2014
+
+24
+
+Fassung gemäss Landratsbeschluss vom 21. Mai 2014, A 2014, 874, 2227, 2228; in Kraft seit 1. Januar 2015
