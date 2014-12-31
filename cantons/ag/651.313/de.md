@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "651.313"
 title: "Verordnung über Vergütungs-, Ausgleichs- und Verzugszinsen"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/6389/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/6390/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1701"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über Vergütungs-, Ausgleichs- und Verzugszinsen
 (Zinsverordnung)
-Vom 6. November 2013 (Stand 1. Januar 2014)
+Vom 6. November 2013 (Stand 1. Januar 2015)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 223a Abs. 4 und 224a Abs. 4 des Steuergesetzes (StG) vom
@@ -28,7 +28,8 @@ Die Verzinsung der Steuerforderungen, Bussen und Guthaben der Steuerpflichtigen
 erfolgt nach Massgabe der in den einzelnen Kalenderjahren geltenden Zinssätze.
 § 2
 1
-Soweit für die Vorauszahlung von Gewinn- und Kapitalsteuern früherer Steuerjahre noch ein Skonto vergütet wird, ist dieser gleich hoch wie der Ausgleichszins.
+Soweit für die Vorauszahlung von Gewinn- und Kapitalsteuern früherer Steuerjahre
+noch ein Skonto vergütet wird, ist dieser gleich hoch wie der Ausgleichszins.
 § 3
 1
 Der Verzugszinssatz zu Beginn eines Betreibungsverfahrens gilt bis zu dessen Abschluss.
@@ -60,9 +61,50 @@ GRÜNENFELDER
 2
 
 651.313
-Anhang 1 (Stand 1. Januar 2014)
 
-1
+Änderungstabelle - Nach Beschluss
+Beschluss
+05.11.2014
+
+Inkrafttreten
+01.01.2015
+
+Element
+Anhang 1
+
+Änderung
+Inhalt geändert
+
+AGS Fundstelle
+AGS 2014/6-15
+
+3
+
+651.313
+
+Änderungstabelle - Nach Paragraph
+Element
+Anhang 1
+
+4
+
+Beschluss
+05.11.2014
+
+Inkrafttreten
+01.01.2015
+
+Änderung
+Inhalt geändert
+
+AGS Fundstelle
+AGS 2014/6-15
+
+SAR 651.313
+
+Anhang 1) (Stand 1. Januar 2015)
+
+1)
 
 Kalenderjahr
 
@@ -74,12 +116,20 @@ Verzugszins
 
 2014
 
-0.5 %
+0,5 %
 
-0.5 %
+0,5 %
 
 5%
 
-Anhang zur Verordnung über Vergütungs-, Ausgleichs- und Verzugszinsen (Zinsverordnung) vom 6. November 2013 (SAR 651.313) (AGS 2013/7-26)
+2015
+
+0,5 %
+
+0,5 %
+
+5,5 %
+
+Anhang zur Verordnung über Vergütungs-, Ausgleichs- und Verzugszinsen (Zinsverordnung) vom 6. November 2013 (SAR 651.313)
 
 1
