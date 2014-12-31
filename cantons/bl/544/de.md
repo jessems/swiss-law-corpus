@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "544"
 title: "Gesetz über Spielautomaten, Spiellokale und Spielbanken"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/7983/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/192138/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2188"
 format: "pdf"
 ---
@@ -15,8 +15,7 @@ format: "pdf"
 
 Gesetz
 über Spielautomaten, Spiellokale und Spielbanken
-Vom 18. Mai 2000 (Stand 1. Januar 2007)
-
+Vom 18. Mai 2000 (Stand 1. Januar 2015)
 Der Landrat des Kantons Basel-Landschaft beschliesst: 1)
 § 1
 Geltungsbereich
@@ -29,7 +28,7 @@ Begriff
 1
 Spielautomaten im Sinne dieses Gesetzes sind Geräte und Apparate, deren
 entgeltlicher Betrieb einer auf Ungewissheit gerichteten Tätigkeit gleichkommt
-und bei denen der Spielausgang vom Zufall oder von der Geschicklichkeit abhängt.
+und bei denen der Spielausgang vom Zufall oder von der Geschicklichkeit ab hängt.
 2
 Der Regierungsrat legt fest, welche Spielautomaten diesem Gesetz nicht unterstehen.
 3
@@ -60,8 +59,8 @@ GS 33.1366
 
 2
 
-Die Bewilligung wird für Spielautomaten in Spiellokalen nach § 6 Absatz 1 und
-für Spielautomaten in Gastwirtschaften nach § 6 Absatz 2 durch die Justiz-, Polizei- und Militärdirektion erteilt.
+Die Bewilligung wird für Spielautomaten in Spiellokalen nach § 6 Absatz 1
+und für Spielautomaten in Gastwirtschaften nach § 6 Absatz 2 durch die Sicherheitsdirektion erteilt. *
 3
 Die Bewilligung wird für die Dauer eines Kalenderjahres ausgestellt. Sie lautet
 auf einen bestimmten Apparat in einer bestimmten Lokalität und kann mit Auflagen verbunden werden.
@@ -69,16 +68,14 @@ auf einen bestimmten Apparat in einer bestimmten Lokalität und kann mit Auflage
 
 Funktionstüchtigkeit und Betriebssicherheit; Entzug der Bewilligung; Beschlagnahme von Spielautomaten
 1
-Die Justiz-, Polizei- und Militärdirektion ist befugt, die Spielautomaten jederzeit auf ihre Funktionstüchtigkeit und Betriebssicherheit zu überprüfen.
+Die Sicherheitsdirektion ist befugt, die Spielautomaten jederzeit auf ihre Funktionstüchtigkeit und Betriebssicherheit zu überprüfen. *
 2
 Fehlt die Funktionstüchtigkeit oder Betriebssicherheit des Spielautomaten
-oder ist eine Auflage der Bewilligung nicht erfüllt, so kann die Justiz-, Polizeiund Militärdirektion die Bewilligung vorübergehend oder dauernd entziehen.
+oder ist eine Auflage der Bewilligung nicht erfüllt, so kann die Sicherheitsdirektion die Bewilligung vorübergehend oder dauernd entziehen. *
 3
 Unzulässige, unbefugterweise aufgestellte oder nicht bewilligungsgemäss
-betriebene Spielautomaten können von der Justiz-, Polizei- und Militärdirektion
-mit den Spielgeldern beschlagnahmt werden. Wenn Gewähr für eine korrekte
-weitere Verwendung erbracht wird, werden die Spielautomaten, gegebenenfalls unter Auflagen, der berechtigten Person zurückgegeben; andernfalls kann
-die Justiz-, Polizei- und Militärdirektion sie verwerten, vernichten oder unbrauchbar machen lassen. Die Verwendung allfälliger beschlagnahmter Spielgelder oder des Verwertungserlöses regelt der Strafentscheid.
+betriebene Spielautomaten können von der Sicherheitsdirektion mit den Spielgeldern beschlagnahmt werden. Wenn Gewähr für eine korrekte, weitere Verwendung erbracht wird, werden die Spielautomaten, gegebenenfalls unter Auflagen, der berechtigten Person zurückgegeben; andernfalls kann die Sicherheitsdirektion sie verwerten, vernichten oder unbrauchbar machen lassen. Die
+Verwendung allfälliger, beschlagnahmter Spielgelder oder des Verwertungserlöses regelt der Strafentscheid. *
 4
 Die Bestimmungen von § 12 Absätze 2 - 4 gelten sinngemäss.
 
@@ -166,7 +163,7 @@ Zuständigkeit
 Für die Abgabe der notwendigen kantonalen Stellungnahmen gemäss dem
 Spielbankengesetz1) ist der Regierungsrat zuständig.
 2
-Die Zuständigkeit für die Abgabe der notwendigen kommunalen Stellungnahmen gemäss dem Spielbankengesetz2) richtet sich nach dem Gemeindegesetz3).
+Die Zuständigkeit für die Abgabe der notwendigen kommunalen Stellungnahmen gemäss dem Spielbankengesetz 2) richtet sich nach dem Gemeindegesetz3).
 3
 Für Gastwirtschaftsbetriebe, welche in Spielbanken betrieben werden, kann
 der Regierungsrat abweichende Öffnungszeiten festlegen.
@@ -233,7 +230,7 @@ vorsätzlich oder fahrlässig zuwiderhandelt, wird mit Busse bestraft.
 § 18
 Aufhebung bisherigen Rechts
 1
-Das Gesetz vom 30. Mai 19741) über Spielautomaten und Spiellokale wird
+Das Gesetz vom 30. Mai 1974 1) über Spielautomaten und Spiellokale wird
 aufgehoben.
 § 19
 Inkrafttreten
@@ -282,6 +279,56 @@ totalrevidiert
 
 GS 35.1087
 
+13.02.2014
+
+01.01.2015
+
+§ 4 Abs. 2
+
+geändert
+
+GS 2014.067
+
+13.02.2014
+
+01.01.2015
+
+§ 5 Abs. 1
+
+geändert
+
+GS 2014.067
+
+13.02.2014
+
+01.01.2015
+
+§ 5 Abs. 2
+
+geändert
+
+GS 2014.067
+
+13.02.2014
+
+01.01.2015
+
+§ 5 Abs. 3
+
+geändert
+
+GS 2014.067
+
+13.02.2014
+
+01.01.2015
+
+Anhang 1
+
+Name und Inhalt geändert
+
+GS 2014.067
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1366
@@ -311,6 +358,46 @@ Erstfassung
 
 GS 33.1366
 
+§ 4 Abs. 2
+
+13.02.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.067
+
+§ 5 Abs. 1
+
+13.02.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.067
+
+§ 5 Abs. 2
+
+13.02.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.067
+
+§ 5 Abs. 3
+
+13.02.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.067
+
 § 17
 
 21.04.2005
@@ -320,6 +407,16 @@ GS 33.1366
 totalrevidiert
 
 GS 35.1087
+
+Anhang 1
+
+13.02.2014
+
+01.01.2015
+
+Name und Inhalt geändert
+
+GS 2014.067
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -337,28 +434,40 @@ GS-Nr.
 
 33.1366
 
-Erlassdatum 18. Mai 2000 (Traktandum 8; LRV 2000-017)
-In Kraft seit
+Erlassdatum
 
-1. Januar 2001
+18.05.2000 (2000/017, Totalrevision)
+
+Dauer
+
+01.01.2001–31.12.2020
 
 > Übersicht Systematische Gesetzessammlung des Kantons BL
-Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung),
-woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden
-sind. > Mehr
+Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst
+weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an
+den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
 Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
 Datum
 
 GS-Nr.
 
-In Kraft seit
+In Kraft seit Bemerkungen
 
-Bemerkungen
+10.09.2020
+
+2020.100
+
+01.01.2021 Aufhebung mit 2020/52, Erlass EG BGS
+
+13.02.2014
+
+2014.067
+
+01.01.2015 2013/198, Einführung Gewerbeparkkarte
 
 21.04.2005
 
 35.1087
 
-01.01.2007
-
-LRV 2004-236
+01.01.2007 2004/236, Rev. EG StGB / Erlass
+Übertretungsstrafgesetz
