@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "131.1"
 title: "Gemeindegesetz"
 lang: "de"
-version: "2010-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/131.1/versions/4299/show_as_json"
+version: "2015-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/131.1/versions/4358/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15770"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gemeindegesetz
 
 (GG)
 
-Vom 16.02.1992 (Stand 01.01.2010)
+Vom 16.02.1992 (Stand 01.01.2015)
 
 Der Kantonsrat von Solothurn
 
@@ -1469,11 +1469,11 @@ beschliesst:
 
 ###### § 190<sup>bis</sup>\* I<sup>bis</sup> Staatsbeitrag
 
-<sup>1</sup> An Gemeindezusammenschlüsse unter Einwohnergemeinden werden vom Kanton Beiträge von 100 Franken pro Einwohner und Einwohnerin, jedoch mindestens 50'000 Franken und höchstens 500'000 Franken ausgerichtet.
+<sup>1</sup> An Gemeindezusammenschlüsse unter Einwohnergemeinden können vom Kanton Beiträge von 100 Franken pro Einwohner und Einwohnerin, jedoch mindestens 50'000 Franken und höchstens 500'000 Franken ausgerichtet werden.\*
 
 <sup>2</sup> Auf dem gleichen Gemeindegebiet ist die Ausrichtung des Beitrags nur einmalig möglich.
 
-<sup>3</sup> Strukturell schwache Einwohnergemeinden, im Sinne der Gesetzgebung über den direkten Finanzausgleich[^7], erhalten bei Gemeindezusammenschlüssen mit Einwohnergemeinden einen zusätzlichen Förderbeitrag. Der Förderbeitrag setzt sich aus zusätzlichen 100 Franken pro Einwohner multipliziert mit dem Betrag des negativen Strukturstärkeindexes zusammen.\*
+<sup>3</sup> Sofern im konkreten Fall Beiträge nach Absatz 1 ausgerichtet werden, kann an strukturell schwache Einwohnergemeinden im Sinne der Gesetzgebung über den direkten Finanzausgleich[^7] bei Gemeindezusammenschlüssen mit Einwohnergemeinden ein zusätzlicher Förderbeitrag ausgerichtet werden. Der Förderbeitrag setzt sich aus zusätzlichen 100 Franken pro Einwohner multipliziert mit dem Betrag des negativen Strukturstärkeindexes zusammen.\*
 
 ###### § 191 II. Abtrennung von Gemeindegebiet und Bildung neuer Gemeinden 1. Allgemeines
 
@@ -1788,6 +1788,8 @@ GS 92, 325
 | 29.10.2008 | 01.01.2009 | § 209 Abs. 3 | eingefügt | - |
 | 09.03.2010 | 01.01.2010 | § 190<sup>bis</sup> Abs. 3 | eingefügt | - |
 | 09.03.2010 | 01.01.2010 | § 212<sup>bis</sup> | eingefügt | - |
+| 05.11.2014 | 01.01.2015 | § 190<sup>bis</sup> Abs. 1 | geändert | GS 2014, 62 |
+| 05.11.2014 | 01.01.2015 | § 190<sup>bis</sup> Abs. 3 | geändert | GS 2014, 62 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -1858,7 +1860,9 @@ GS 92, 325
 | § 183 Abs. 2 | 26.01.2005 | 01.06.2005 | eingefügt | - |
 | § 185 | 26.01.2005 | 01.06.2005 | totalrevidiert | - |
 | § 190<sup>bis</sup> | 26.01.2005 | 01.06.2005 | eingefügt | - |
+| § 190<sup>bis</sup> Abs. 1 | 05.11.2014 | 01.01.2015 | geändert | GS 2014, 62 |
 | § 190<sup>bis</sup> Abs. 3 | 09.03.2010 | 01.01.2010 | eingefügt | - |
+| § 190<sup>bis</sup> Abs. 3 | 05.11.2014 | 01.01.2015 | geändert | GS 2014, 62 |
 | § 193 | 26.01.2005 | 01.06.2005 | totalrevidiert | - |
 | § 194 Abs. 1 | 26.01.2005 | 01.06.2005 | geändert | - |
 | § 197 | 26.01.2005 | 01.06.2005 | totalrevidiert | - |
