@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "544.11"
 title: "Verordnung über Spielautomaten"
 lang: "de"
-version: "2004-04-01"
-source: "https://www.lexfind.ch/tolv/7972/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/7978/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2187"
 format: "pdf"
 ---
@@ -15,10 +15,11 @@ format: "pdf"
 
 Verordnung
 über Spielautomaten *
-Vom 14. Dezember 1976 (Stand 1. April 2004)
+Vom 14. Dezember 1976 (Stand 1. Januar 2015)
 
-Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 74 Absatz 2
-der Kantonsverfassung1), beschliesst: *
+Der Regierungsrat des Kantons Basel-Landschaft,
+gestützt auf § 74 Absatz 2 der Kantonsverfassung1), *
+beschliesst:
 
 1 Spielautomaten
 § 1
@@ -34,7 +35,7 @@ Die Bewilligungsgebühr beträgt im Jahr pro Spielautomat 240 Fr. *
 Wird die Bewilligung für weniger als ein Jahr gelöst oder vor Ablauf zurückgegeben, so reduziert sich die Gebühr um die entsprechende Anzahl Monate.
 § 3
 1
-Die Kantonspolizei überprüft die aufgestellten Spielautomaten jährlich mindestens einmal. *
+Die Polizei Basel-Landschaft überprüft die aufgestellten Spielautomaten jährlich mindestens einmal. *
 
 2 ... *
 § 4*
@@ -45,6 +46,15 @@ Die Kantonspolizei überprüft die aufgestellten Spielautomaten jährlich mindes
 
 …
 
+1) GS 29.276, SGS 100
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 26.246
+
+544.11
+
+2
 § 6*
 
 …
@@ -53,20 +63,10 @@ Die Kantonspolizei überprüft die aufgestellten Spielautomaten jährlich mindes
 
 …
 
-1) GS 29.276, SGS 100
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 26.246
-
-2
-
-544.11
-
 3 Schlussbestimmungen
 § 8
 1
-Diese Verordnung tritt am 1. Januar 1977 in Kraft
+Diese Verordnung tritt am 1. Januar 1977 in Kraft.
 2
 Auf diesen Zeitpunkt wird das Reglement vom 4. März 1975 1) über Spielautomaten und Spiellokale aufgehoben.
 
@@ -211,6 +211,16 @@ aufgehoben
 
 GS 35.55
 
+28.10.2014
+
+01.01.2015
+
+§ 3 Abs. 1
+
+geändert
+
+GS 2014.107
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 26.246
@@ -299,6 +309,16 @@ GS 35.55
 aufgehoben
 
 GS 35.55
+
+§ 3 Abs. 1
+
+28.10.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.107
 
 Titel 2
 
