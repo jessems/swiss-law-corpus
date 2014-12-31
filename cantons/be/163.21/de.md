@@ -3,510 +3,1046 @@ jurisdiction: "BE"
 number: "163.21"
 title: "Geschäftsreglement des Regionalgerichts Berner Jura-Seeland"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/123618/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/202074/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22237"
 format: "pdf"
 ---
 
+1
+
 163.21
-30. August 2010
 
-Geschäftsreglement
-des Regionalgerichts Berner Jura-Seeland
-(GeschR RG BJS)
+Geschäftsreglement des Regionalgerichts Berner Jura-Seeland (GeschR
+RG BJS)
+vom 30.08.2010 (Stand 01.01.2015)
+
 Das Regionalgericht Berner Jura-Seeland,
-in Ausführung von Artikel 12 i. V. m. Artikel 15 des Gesetzes vom 11. Juni 2009 über die Organisation der
-Gerichtsbehörden und der Staatsanwaltschaft (GSOG) [BSG 161.1],
+in Ausführung von Artikel 12 i. V. m. Artikel 15 des Gesetzes vom 11. Juni 2009
+über die Organisation der Gerichtsbehörden und der Staatsanwaltschaft
+(GSOG)1),
 beschliesst:
-1. Struktur und Leitung
+
+1 Struktur und Leitung *
 Art. 1
-1 Das Regionalgericht ist in der Rechtsprechung unabhängig und nur dem Recht verpflichtet.
-2 Es verwaltet sich im Rahmen der gesetzlichen Vorschriften und unter Vorbehalt der Aufgaben und
+Stellung *
+1
+Das Regionalgericht ist in der Rechtsprechung unabhängig und nur dem
+Recht verpflichtet.
+2
 
-Befugnisse der Justizleitung und des Obergerichts selbst. Dabei berücksichtigen die Organe der
-Gerichtsleitung die Grundsätze der Führungs-, Leistungs- und Kostenorientierung gemäss Artikel 3 Absatz
-2, 4 und 5 des Gesetzes vom 26. März 2002 über die Steuerung von Finanzen und Leistungen (FLG)
-[BSG 620.0].
-3 Wo nötig, sprechen sich die Organe der Gerichtsleitung mit jenen der anderen in der Region Berner
+Es verwaltet sich im Rahmen der gesetzlichen Vorschriften und unter Vorbehalt der Aufgaben und Befugnisse der Justizleitung und des Obergerichts
+selbst. *
+3
 
-Jura-Seeland ansässigen Zivil- und Strafgerichtsbehörden sowie mit dem Obergericht ab.
-4 Das Regionalgericht bekennt sich gegen innen und aussen zum Grundsatz der Transparenz und zum
+Wo nötig, sprechen sich die Organe der Gerichtsleitung mit jenen der anderen
+in der Region Berner Jura-Seeland ansässigen Zivil- und Strafgerichtsbehörden sowie mit dem Obergericht ab.
+4–5
 
-Recht auf Information, unter Beachtung des Amtsgeheimnisses und des Datenschutzes.
-5 Bei der Kommunikation und bei der Verteilung der Aufgaben innerhalb des Regionalgerichts werden die
+…*
 
-sprachlichen Kriterien soweit als möglich berücksichtigt.
-2. Gerichtsleitung
+Art. 1a *
+Grundsätze der Selbstverwaltung
+1
+Die Organe der Gerichtsleitung berücksichtigen die Grundsätze der Führungs-, Leistungs- und Kostenorientierung gemäss Artikel 3 Absatz 2, 4 und 5
+des Gesetzes vom 26. März 2002 über die Steuerung von Finanzen und Leistungen (FLG)2).
+2
+
+Das Regionalgericht bekennt sich gegen innen und aussen zum Grundsatz
+der Transparenz und zum Recht auf Information, unter Beachtung des Amtsgeheimnisses und des Datenschutzes.
+
+1)
+
+BSG 161.1
+BSG 620.0
+* Änderungstabellen am Schluss des Erlasses
+11-79
+2)
+
+163.21
+
+2
+
+3
+
+Bei der Kommunikation und bei der Verteilung der Aufgaben innerhalb des
+Regionalgerichts werden die sprachlichen Kriterien soweit als möglich berücksichtigt.
+Art. 1b *
+Organisation
+1
+Das Regionalgericht Berner Jura-Seeland hat seinen Sitz in Biel.
+2
+
+Das Regionalgericht gliedert sich in eine zivilrechtliche und eine strafrechtliche Abteilung, die sich gemäss den nachfolgenden Bestimmungen selbstständig organisieren.
+3
+
+Das Regionalgericht verfügt über eine Aussenstelle im Berner Jura mit Sitz in
+Moutier. Diese befasst sich mit allen Geschäften, bei denen der Gerichtsstand
+im Berner Jura liegt (Art. 81 Abs. 1 GSOG).
+4
+
+Die Aussenstelle Berner Jura ist in der Geschäftsleitung des Regionalgerichts
+durch eine Gerichtspräsidentin oder einen Gerichtspräsidenten vertreten (Art. 4
+Abs. 2 Bst. c).
+
+2 Gerichtsleitung
 2.1 Richterkonferenz
 Art. 2
 Zusammensetzung
-1 Alle dem Regionalgericht durch das Obergericht zugeteilten ordentlich gewählten
+1
+Alle dem Regionalgericht durch das Obergericht zugeteilten ordentlich
+gewählten Gerichtspräsidentinnen und Gerichtspräsidenten bilden die Richterkonferenz.
+2
 
-Gerichtspräsidentinnen und Gerichtspräsidenten bilden die Richterkonferenz.
-2 Das Stimmrecht ist vom Beschäftigungsgrad unabhängig.
-3 Die ausserordentlichen Gerichtspräsidentinnen und Gerichtspräsidenten können mit beratender Stimme
+Das Stimmrecht ist vom Beschäftigungsgrad unabhängig.
 
-an der Richterkonferenz teilnehmen. Sie sind stimmberechtigt, wenn die Einsatzdauer sechs Monate
-übersteigt.
+3
+
+Die ausserordentlichen Gerichtspräsidentinnen und Gerichtspräsidenten können mit beratender Stimme an der Richterkonferenz teilnehmen. Sie sind
+stimmberechtigt, wenn die Einsatzdauer sechs Monate übersteigt.
+4
+
+Die leitende Gerichtsschreiberin oder der leitende Gerichtsschreiber nimmt
+mit beratender Stimme an den Sitzungen teil. *
 Art. 3
 Vorsitz
-1 Die oder der Vorsitzende der Geschäftsleitung übernimmt den Vorsitz der Richterkonferenz (Art. 82 Abs.
+1
+Die oder der Vorsitzende der Geschäftsleitung übernimmt den Vorsitz der
+Richterkonferenz (Art. 82 Abs. 2 Bst. a GSOG).
+2
 
-2 Bst. a GSOG).
-2 Die Stellvertreterinnen und Stellvertreter der oder des Vorsitzenden der Geschäftsleitung vertreten diese
+Die Stellvertreterin oder der Stellvertreter der oder des Vorsitzenden der Geschäftsleitung vertritt diese oder diesen auch in der Richterkonferenz (Art. 82
+Abs. 2 Bst. b GSOG). *
 
-oder diesen auch in der Richterkonferenz (Art. 82 Abs. 2 Bst. b GSOG).
+3
+
+163.21
+
 Art. 4
 Aufgaben
-1 Die Richterkonferenz schlägt dem Obergericht eine Gerichtspräsidentin oder einen Gerichtspräsidenten
+1
+Die Richterkonferenz schlägt dem Obergericht eine Gerichtspräsidentin oder
+einen Gerichtspräsidenten als Vorsitzende oder Vorsitzenden der Geschäftsleitung für die Dauer von drei Jahren zur Wahl vor (Art. 82 Abs. 4 GSOG).
+2
 
-als Vorsitzende oder Vorsitzenden der Geschäftsleitung für die Dauer von drei Jahren zur Wahl vor (Art.
-82 Abs. 4 GSOG).
+Sie bezeichnet (Art. 82 Abs. 5 GSOG) *
 
-2 Sie bezeichnet zwei Stellvertreterinnen oder Stellvertreter der oder des Vorsitzenden der
+a
 
-Geschäftsleitung, davon eine Stellvertreterin oder einen Stellvertreter als Vertretung der Aussenstelle
-Berner Jura, die leitende Gerichtsschreiberin oder den leitenden Gerichtsschreiber sowie die
-Ressourcenverantwortliche oder den Ressourcenverantwortlichen (Art. 82 Abs. 5 GSOG).
-3 Sie wählt auf Antrag der Geschäftsleitung weitere Mitglieder zu deren Ergänzung (Art. 7 Abs. 2; Art. 82
+die Leiterin oder den Leiter der Strafabteilung für die Dauer von drei
+Jahren,
+b
+die Leiterin oder den Leiter der Zivilabteilung für die Dauer von drei
+Jahren,
+c
+die Vertreterin oder den Vertreter der Aussenstelle Berner Jura und deren
+oder dessen Stellvertreterin oder Stellvertreter für die Dauer von drei
+Jahren,
+d
+die Stellvertreterin oder den Stellvertreter der oder des Vorsitzenden der
+Geschäftsleitung für die Dauer von drei Jahren; diese oder dieser hat zugleich Leiterin oder Leiter einer Abteilung oder Vertreterin oder Vertreter
+der Aussenstelle Berner Jura zu sein,
+e
+die leitende Gerichtsschreiberin oder den leitenden Gerichtsschreiber für
+die Dauer von drei Jahren.
+3
+Sie entscheidet auf Antrag der Geschäftsleitung über die Anstellung der oder
+des Ressourcenverantwortlichen (Art. 82 Abs. 5 GSOG). *
+4
 
-Abs. 3 GSOG).
-4 Sie weist die Richterinnen und Richter dem Hauptsitz in Biel und der Aussenstelle Berner Jura sowie
+Sie wählt auf Antrag der Geschäftsleitung weitere Mitglieder zu deren Ergänzung (Art. 7 Abs. 2; Art. 82 Abs. 3 GSOG).
+5
 
-den verschiedenen Abteilungen zu.
-5 Sie legt für die Vorsitzende oder den Vorsitzenden der Geschäftsleitung und ihre oder seine
+Sie weist die Richterinnen und Richter dem Hauptsitz in Biel und der Aussenstelle Berner Jura sowie der Zivilabteilung und der Strafabteilung zu. *
+6
 
-Stellvertreterinnen und Stellvertreter die Entlastung von den Aufgaben in der Rechtsprechung fest.
-6 Sie legt für die leitende Gerichtsschreiberin oder den leitenden Gerichtsschreiber die Entlastung von den
+Sie legt für die Vorsitzende oder den Vorsitzenden der Geschäftsleitung, für
+deren oder dessen Stellvertreterin oder Stellvertreter, für die Abteilungsleiterinnen und Abteilungsleiter und für die Vertreterin oder den Vertreter der Aussenstelle Berner Jura die Entlastung von den Aufgaben in der Rechtsprechung
+fest. *
+7
 
-ordentlichen Aufgaben fest.
+Sie legt für die leitende Gerichtsschreiberin oder den leitenden Gerichtsschreiber die Entlastung von den ordentlichen Aufgaben fest.
+8
+
+Sie ist für den Erlass und die Änderung dieses Reglements zuständig, unter
+Vorbehalt der Genehmigung durch das Obergericht. *
+
+163.21
+
+4
+
 Art. 5
 Einberufung
-1 Die Richterkonferenz wird von der oder dem Vorsitzenden der Geschäftsleitung einberufen, sobald ein
+1
+Die Richterkonferenz wird von der oder dem Vorsitzenden der Geschäftsleitung einberufen, sobald ein Geschäft zur Beurteilung ansteht. *
+2
 
-Geschäft zur Beurteilung ansteht. Die leitende Gerichtsschreiberin oder der leitende Gerichtsschreiber
-nimmt mit beratender Stimme an den Sitzungen teil und führt das Protokoll.
-2 Ein Viertel der stimmberechtigten Mitglieder können die Einberufung der Konferenz verlangen. Sie sind
+Ein Viertel der stimmberechtigten Mitglieder können die Einberufung der Konferenz verlangen. Sie sind berechtigt, die Traktandierung eines Geschäfts zu
+verlangen.
+3
 
-berechtigt, die Traktandierung eines Geschäfts zu verlangen.
-3 Die Mitglieder der Konferenz erhalten schriftlich oder per E-Mail eine Einladung zu den Sitzungen.
-4 In der Regel muss die Einladung mit Traktandenliste zehn Tage vor dem Sitzungsdatum zugestellt
+Die Mitglieder der Konferenz erhalten schriftlich oder per E-Mail eine Einladung zu den Sitzungen.
+4
 
-werden. Allfällige Unterlagen sind der Einladung beizulegen oder zur Einsichtnahme aufzulegen.
+In der Regel muss die Einladung mit Traktandenliste zehn Tage vor dem Sitzungsdatum zugestellt werden. Allfällige Unterlagen sind der Einladung beizulegen oder zur Einsichtnahme aufzulegen.
 Art. 6
 Beschlüsse
-1 Die Richterkonferenz beschliesst mit der absoluten Mehrheit der abgegebenen Stimmen. Damit ein
+1
+Die Richterkonferenz beschliesst mit der absoluten Mehrheit der abgegebenen Stimmen. Damit ein Beschluss gültig zustande kommt, muss mehr als die
+Hälfte aller Mitglieder an der Sitzung teilnehmen.
+2
 
-Beschluss gültig zustande kommt, muss mehr als die Hälfte aller Mitglieder an der Sitzung teilnehmen.
-2 Bei Stimmengleichheit hat die oder der Vorsitzende den Stichentscheid; bei Wahlen entscheidet das
+Bei Stimmengleichheit hat die oder der Vorsitzende den Stichentscheid; bei
+Wahlen entscheidet das Los.
+3
 
-Los.
-3 Zirkulationsbeschlüsse sind zulässig.
+Zirkulationsbeschlüsse sind zulässig.
 
 2.2 Geschäftsleitung
 Art. 7
 Zusammensetzung
-1 Die Geschäftsleitung besteht aus
-
+1
+Die Geschäftsleitung besteht aus
 a
-
 der oder dem Vorsitzenden,
-
-b
-
-den beiden Stellvertreterinnen oder Stellvertretern der oder des Vorsitzenden,
-
-c
-
-der leitenden Gerichtsschreiberin oder dem leitenden Gerichtsschreiber,
-
+b * den Leiterinnen oder Leitern der Zivilabteilung und der Strafabteilung,
+c * der Vertreterin oder dem Vertreter der Aussenstelle Berner Jura,
 d
-
+der leitenden Gerichtsschreiberin oder dem leitenden Gerichtsschreiber,
+e
 der oder dem Ressourcenverantwortlichen.
+2
+Die oder der Vorsitzende der regionalen Schlichtungsbehörde Berner JuraSeeland nimmt mit beratender Stimme an den Sitzungen der Geschäftsleitung
+teil, soweit Traktanden behandelt werden, die diese Behörde betreffen. Sie
+oder er kann die Einberufung einer Sitzung und die Traktandierung von Geschäften verlangen.
 
-2 Die oder der Vorsitzende der regionalen Schlichtungsbehörde Berner Jura-Seeland nimmt mit
+5
 
-beratender Stimme an den Sitzungen der Geschäftsleitung teil, soweit Traktanden behandelt werden, die
-diese Behörde betreffen. Sie oder er kann die Einberufung einer Sitzung und die Traktandierung von
-Geschäften verlangen.
+163.21
+
 Art. 8
 Aufgaben
-1 Die Geschäftsleitung ist verantwortlich für die Gerichtsverwaltung und zuständig für alle
-
-Angelegenheiten, die nicht einem anderen Organ zugewiesen sind, insbesondere
+1
+Die Geschäftsleitung ist verantwortlich für die Gerichtsverwaltung und zuständig für alle Angelegenheiten, die nicht einem anderen Organ zugewiesen sind,
+insbesondere
 a
 
 die Erarbeitung der jährlichen Ressourcenvereinbarung mit dem Obergericht,
-
 b
-
-die Bewirtschaftung der dem Regionalgericht zur Verfügung stehenden Ressourcen,
-
+die Bewirtschaftung der dem Regionalgericht zur Verfügung stehenden
+Ressourcen,
 c
-
-die Ernennung einer oder eines stellvertretenden Ressourcenverantwortlichen sowie einer
-stellvertretenden leitenden Gerichtsschreiberin oder eines stellvertretenden leitenden
-Gerichtsschreibers,
-
-d
-
-das Personalwesen des Regionalgerichts, insbesondere die Anstellung des Personals, dessen
-Zuteilung auf die Abteilungen und die Aushilfe in anderen Abteilungen,
-
+die Ernennung einer oder eines stellvertretenden Ressourcenverantwortlichen sowie einer stellvertretenden leitenden Gerichtsschreiberin oder eines stellvertretenden leitenden Gerichtsschreibers,
+d * das Personalwesen des Regionalgerichts, insbesondere die Anstellung
+des Personals, dessen Zuteilung auf die Abteilungen und die Aussenstelle
+Berner Jura sowie die Aushilfe in anderen Abteilungen und in der Aussenstelle Berner Jura,
 e
-
 die Aufsicht über den Sekretariatsbetrieb,
-
 f
-
-den Entscheid über die Aushilfe von Richterinnen und Richtern in anderen Abteilungen und
-Behörden,
-
+den Entscheid über die Aushilfe von Richterinnen und Richtern in anderen
+Abteilungen und Behörden,
 g
-
 den Einsatz von Aushilfen aus anderen Behörden,
-
 h
-
-die Regelung der Stellvertretung unter den Gerichtspräsidentinnen und Gerichtspräsidenten des
-Regionalgerichts,
-
+die Regelung der Stellvertretung unter den Gerichtspräsidentinnen und
+Gerichtspräsidenten des Regionalgerichts,
 i
-
-die Festlegung der Grundsätze betreffend Registratur, Dossierführung und Archivierung,
-
+die Festlegung der Grundsätze betreffend Registratur, Dossierführung und
+Archivierung,
 k
-
 die Gewährleistung einer den Bedürfnissen angepassten Weiterbildung,
-
 l
+die Ausarbeitung und Verabschiedung des Sicherheitskonzepts und der
+Hausordnung.
+2
+Sie kann Kommissionen einsetzen.
+3
 
-die Ausarbeitung und Verabschiedung des Sicherheitskonzepts und der Hausordnung.
-
-2 Sie kann Kommissionen einsetzen.
-3 Sie kann die Erledigung von Geschäften und Aufgaben der leitenden Gerichtsschreiberin oder dem
-
-leitenden Gerichtsschreiber, der oder dem Ressourcenverantwortlichen, den Richterinnen und Richtern
-oder den von ihr eingesetzten Kommissionen übertragen. Trotz der Übertragung liegt die Verantwortung
-weiterhin bei der Geschäftsleitung.
+Sie kann die Erledigung von Geschäften und Aufgaben der leitenden Gerichtsschreiberin oder dem leitenden Gerichtsschreiber, der oder dem Ressourcenverantwortlichen, den Richterinnen und Richtern oder den von ihr eingesetzten Kommissionen übertragen. Trotz der Übertragung liegt die Verantwortung weiterhin bei der Geschäftsleitung.
 Art. 9
 Einberufung
-1 Die oder der Vorsitzende der Geschäftsleitung beruft die Sitzungen der Geschäftsleitung ein und leitet
+1
+Die oder der Vorsitzende der Geschäftsleitung beruft die Sitzungen der Geschäftsleitung ein und leitet diese.
+2
 
-diese.
-2 Jedes Mitglied kann bei der oder dem Vorsitzenden der Geschäftsleitung die Einberufung einer Sitzung
+Jedes Mitglied kann bei der oder dem Vorsitzenden der Geschäftsleitung die
+Einberufung einer Sitzung oder die Traktandierung eines Geschäfts verlangen.
 
-oder die Traktandierung eines Geschäfts verlangen.
-3 Die Mitglieder der Geschäftsleitung werden mindestens fünf Tage im Voraus schriftlich oder per E-Mail
+163.21
 
-unter Angabe der Traktanden zur Sitzung eingeladen. Allfällige Unterlagen werden der Einladung
-beigelegt oder zur Einsichtnahme aufgelegt.
-4 Bei Bedarf können gerichtsinterne oder -externe Personen eingeladen werden, mit beratender Stimme
+6
 
-an den Sitzungen teilzunehmen.
+3
+
+Die Mitglieder der Geschäftsleitung werden mindestens fünf Tage im Voraus
+schriftlich oder per E-Mail unter Angabe der Traktanden zur Sitzung eingeladen. Allfällige Unterlagen werden der Einladung beigelegt oder zur Einsichtnahme aufgelegt.
+4
+
+Bei Bedarf können gerichtsinterne oder -externe Personen eingeladen werden, mit beratender Stimme an den Sitzungen teilzunehmen.
 Art. 10
 Beschlüsse
-1 Die Geschäftsleitung beschliesst mit der absoluten Mehrheit der abgegebenen Stimmen. Damit ein
+1
+Die Geschäftsleitung beschliesst mit der absoluten Mehrheit der abgegebenen Stimmen. Damit ein Beschluss gültig zustande kommt, muss mehr als die
+Hälfte aller Mitglieder an der Sitzung teilnehmen.
+2
 
-Beschluss gültig zustande kommt, muss mehr als die Hälfte aller Mitglieder an der Sitzung teilnehmen.
-2 Bei Stimmengleichheit hat die oder der Vorsitzende den Stichentscheid; bei Wahlen entscheidet das
+Bei Stimmengleichheit hat die oder der Vorsitzende den Stichentscheid; bei
+Wahlen entscheidet das Los.
+3
 
-Los.
-3 Zirkulationsbeschlüsse sind zulässig.
+Zirkulationsbeschlüsse sind zulässig.
 
 2.3 Vorsitz der Geschäftsleitung
 Art. 11
 Aufgaben
-1 Die oder der Vorsitzende der Geschäftsleitung sorgt für den ordnungsgemässen Geschäftsgang des
-
-Regionalgerichts. Ihr oder ihm obliegen insbesondere die folgenden Aufgaben:
+1
+Die oder der Vorsitzende der Geschäftsleitung sorgt für den ordnungsgemässen Geschäftsgang des Regionalgerichts. Ihr oder ihm obliegen insbesondere
+die folgenden Aufgaben:
 a
 
-Einberufung und Leitung der Sitzungen der Geschäftsleitung und der Richterkonferenz,
-
+Einberufung und Leitung der Sitzungen der Geschäftsleitung und der
+Richterkonferenz,
 b
-
-Vertretung der in der Region Berner Jura-Seeland ansässigen Zivil- und Strafgerichtsbehörden in
-der Erweiterten Geschäftsleitung,
-
+Vertretung der in der Region Berner Jura-Seeland ansässigen Zivil- und
+Strafgerichtsbehörden in der Erweiterten Geschäftsleitung,
 c
-
 Vertretung des Regionalgerichts gegen aussen,
+d * Führen der Jahresgespräche mit den Abteilungsleiterinnen und Abteilungsleitern sowie mit der Vertreterin oder dem Vertreter der Aussenstelle
+Berner Jura,
+e * Führen von Jahresgesprächen mit anderen Richterinnen und Richtern im
+Bedarfsfall und in Absprache mit den Abteilungsleiterinnen und Abteilungsleitern oder mit der Vertreterin oder dem Vertreter der Aussenstelle
+Berner Jura,
+f
+Führung der leitenden Gerichtsschreiberin oder des leitenden Gerichtsschreibers sowie der oder des Ressourcenverantwortlichen.
+2
+Sie oder er sorgt für einen guten Informationsfluss.
 
-d
+7
 
-Führen der Jahresgespräche mit ihren oder seinen Stellvertreterinnen und Stellvertretern sowie
-insbesondere mit den Richterinnen und Richtern der eigenen Abteilung,
+163.21
 
-e
-
-Führung der leitenden Gerichtsschreiberin oder des leitenden Gerichtsschreibers sowie der oder
-des Ressourcenverantwortlichen.
-
-2 Sie oder er sorgt für einen guten Informationsfluss.
-
-Art. 12
+Art. 12 *
 Stellvertreterinnen und Stellvertreter
-1 Die Stellvertreterinnen und Stellvertreter vertreten und unterstützen die Vorsitzende oder den
+1
+Die Stellvertreterin oder der Stellvertreter vertritt und unterstützt die Vorsitzende oder den Vorsitzenden der Geschäftsleitung bei der Aufgabenerfüllung.
 
-Vorsitzenden der Geschäftsleitung bei der Aufgabenerfüllung. Sie führen einen Teil der Jahresgespräche,
-insbesondere mit den Richterinnen und Richtern der eigenen Abteilung oder Aussenstelle.
-2 Sie werden entsprechend dem Umfang ihrer Führungsaufgaben von den Aufgaben in der
-
-Rechtsprechung entlastet.
 2.4 Leitende Gerichtsschreiberin oder leitender Gerichtsschreiber
 Art. 13
 Aufgaben
-1 Die leitende Gerichtsschreiberin oder der leitende Gerichtsschreiber und ihre oder seine Stellvertretung
+1
+Die leitende Gerichtsschreiberin oder der leitende Gerichtsschreiber und ihre
+oder seine Stellvertretung unterstützen die Vorsitzende oder den Vorsitzenden
+der Geschäftsleitung sowie die Abteilungsleiterinnen und -leiter und führen in
+den Sitzungen der Geschäftsleitung, der Richterkonferenz und der Abteilungskonferenz das Protokoll.
+2
 
-unterstützen die Vorsitzende oder den Vorsitzenden der Geschäftsleitung sowie die Abteilungsleiterinnen
-und -leiter und führen in den Sitzungen der Geschäftsleitung, der Richterkonferenz und der
-Abteilungskonferenz das Protokoll.
-2 Sie oder er koordiniert und delegiert die zusätzlichen Aufgaben der Gerichtsschreiberinnen und
-
-Gerichtsschreiber und der Gerichtssekretärinnen und Gerichtssekretäre, insbesondere die Presse-,
-Praktikanten-, Lernenden- und Bibliotheksbetreuung.
+Sie oder er koordiniert und delegiert die zusätzlichen Aufgaben der Gerichtsschreiberinnen und Gerichtsschreiber und der Gerichtssekretärinnen und Gerichtssekretäre, insbesondere die Presse-, Praktikanten-, Lernenden- und
+Bibliotheksbetreuung.
 Art. 14
 Stellvertreterin oder Stellvertreter
-Die Stellvertreterin oder der Stellvertreter der leitenden Gerichtsschreiberin oder des leitenden
-Gerichtsschreibers gehört nach Möglichkeit einer anderen Abteilung oder der anderen Sprachgruppe an.
+1
+Die Stellvertreterin oder der Stellvertreter der leitenden Gerichtsschreiberin
+oder des leitenden Gerichtsschreibers gehört nach Möglichkeit einer anderen
+Abteilung oder der anderen Sprachgruppe an.
+
 2.5 Ressourcenverantwortliche oder Ressourcenverantwortlicher
 Art. 15
-1 Die oder der Ressourcenverantwortliche leitet und betreut zusammen mit weiteren Mitarbeiterinnen und
+1
+Die oder der Ressourcenverantwortliche leitet und betreut zusammen mit weiteren Mitarbeiterinnen und Mitarbeitern das Finanzwesen, den Personalbereich
+und den Infrastrukturbereich. *
+2
 
-Mitarbeitern das Finanzwesen, den Personalbereich und den Infrastrukturbereich.
-2 Sie oder er ist zuständig für
+Sie oder er ist zuständig für
 
 a
+b
+c
+d
+e
+f
+g
+h*
+i*
+k*
 
 die Personalplanung und den -rekrutierungsprozess,
-
-b
-
 die Personalintegration und -entwicklung,
-
-c
-
 die Personaladministration und das Austrittsmonitoring,
-
-d
-
 die Lernenden,
-
-e
-
 das Rechnungs- und Kreditwesen,
-
-f
-
 die Bürogeräte und das Mobiliar,
-
-g
-
 das Bauwesen,
+die Loge,
+die Hausdienste,
+den Telefondienst,
 
-h
+163.21
+l
+
+8
 
 weitere ihr oder ihm übertragene besondere Aufgaben.
 
 2.6 Unterschrift und Protokolle
 Art. 16
 Unterschrift
-1 Bei Geschäften, die in die Zuständigkeit des Gesamtgerichts oder der Geschäftsleitung fallen, zeichnen
+1
+Bei Geschäften, die in die Zuständigkeit des Gesamtgerichts oder der Geschäftsleitung fallen, zeichnen die oder der Vorsitzende der Geschäftsleitung
+und die leitende Gerichtsschreiberin oder der leitende Gerichtsschreiber
+gemeinsam.
+2
 
-die oder der Vorsitzende der Geschäftsleitung und die leitende Gerichtsschreiberin oder der leitende
-Gerichtsschreiber gemeinsam.
+Im Übrigen richtet sich die Zeichnungsberechtigung nach den zugewiesenen
+Aufgaben. Eine Delegation ist möglich.
+3
 
-2 Im Übrigen richtet sich die Zeichnungsberechtigung nach den zugewiesenen Aufgaben. Eine Delegation
-
-ist möglich.
-3 Weitere anwendbare Bestimmungen bleiben vorbehalten.
+Weitere anwendbare Bestimmungen bleiben vorbehalten.
 
 Art. 17
 Protokolle
+1
 In den Sitzungen der Richterkonferenz und der Geschäftsleitung wird Protokoll geführt.
+
 2.7 Finanzkompetenzen
 Art. 18
-1 Über Ausgaben bis zum Betrag von 10 000 Franken entscheidet die oder der Vorsitzende der
+1
+Über Ausgaben bis zum Betrag von 10 000 Franken entscheidet die oder der
+Vorsitzende der Geschäftsleitung in eigener Kompetenz. *
+2
 
-Geschäftsleitung in eigener Kompetenz.
-2 Über Ausgaben bis zum Betrag von 4000 Franken entscheidet die leitende Gerichtsschreiberin oder der
+Über Ausgaben bis zum Betrag von 4000 Franken entscheidet die leitende
+Gerichtsschreiberin oder der leitende Gerichtsschreiber oder die oder der Ressourcenverantwortliche in eigener Kompetenz.
 
-leitende Gerichtsschreiber oder die oder der Ressourcenverantwortliche in eigener Kompetenz.
 2.8 Information
 Art. 19
 Grundsätze
-1 Die Organe der Gerichtsleitung informieren die Richterinnen und Richter sowie das übrige Personal in
+1
+Die Organe der Gerichtsleitung informieren die Richterinnen und Richter sowie das übrige Personal in geeigneter Form über ihre Tätigkeit.
+2
 
-geeigneter Form über ihre Tätigkeit.
-2 Die Sitzungsprotokolle der Richterkonferenz und der Geschäftsleitung werden den ordentlich gewählten
+Die Sitzungsprotokolle der Richterkonferenz und der Geschäftsleitung werden
+den ordentlich gewählten Richterinnen und Richter zur Kenntnis gebracht. Zur
+Wahrung des Schutzes der Persönlichkeit oder aus zwingenden dienstlichen
+Gründen kann in Einzelfällen von dieser Regel abgewichen werden.
+3
 
-Richterinnen und Richter zur Kenntnis gebracht. Zur Wahrung des Schutzes der Persönlichkeit oder aus
-zwingenden dienstlichen Gründen kann in Einzelfällen von dieser Regel abgewichen werden.
-3 Dem Personal können Protokollauszüge abgegeben werden.
+Dem Personal können Protokollauszüge abgegeben werden.
+
+9
+
+163.21
 
 Art. 20
 Akteneinsicht
-1 Die Mitglieder der Geschäftsleitung haben Zugang zu den Akten der Richterkonferenz und der
+1
+Die Mitglieder der Geschäftsleitung haben Zugang zu den Akten der Richterkonferenz und der Geschäftsleitung.
+2
 
-Geschäftsleitung.
-2 Die übrigen ordentlichen Richterinnen und Richter haben Zugang zu den Akten der Richterkonferenz.
+Die übrigen ordentlichen Richterinnen und Richter haben Zugang zu den Akten der Richterkonferenz. Sie haben insoweit Zugang zu den anderen Akten,
+als sie persönlich betroffen sind oder dies für die Erfüllung ihrer Aufgaben notwendig ist.
 
-Sie haben insoweit Zugang zu den anderen Akten, als sie persönlich betroffen sind oder dies für die
-Erfüllung ihrer Aufgaben notwendig ist.
-3. Abteilungen
+3 Zivilabteilung und Strafabteilung *
 Art. 21
 Organisation
-1 Das Regionalgericht gliedert sich in eine zivilrechtliche und eine strafrechtliche Abteilung. Die
+1
+Die Abteilungen beurteilen die ihnen zugewiesenen Verfahren und erfüllen
+weitere Aufgaben. *
+2
 
-Abteilungen beurteilen die ihnen zugewiesenen Verfahren und erfüllen weitere Aufgaben.
-2 Die Zivilabteilung entscheidet in arbeitsrechtlichen Streitigkeiten im Sinne von Artikel 9 des
+Die Zivilabteilung entscheidet in arbeitsrechtlichen Streitigkeiten im Sinne von
+Artikel 9 des Einführungsgesetzes vom 11. Juni 2009 zur Zivilprozessordnung,
+zur Strafprozessordnung und zur Jugendstrafprozessordnung (EG ZSJ) 1).
+3
 
-Einführungsgesetzes vom 11. Juni 2009 zur Zivilprozessordnung, zur Strafprozessordnung und zur
-Jugendstrafprozessordnung (EG ZSJ) [BSG 271.1].
-3 Das regionale Zwangsmassnahmengericht Berner Jura-Seeland ist Teil der Zivilabteilung.
-4 Jeder Abteilung steht eine Abteilungsleiterin oder ein Abteilungsleiter vor.
-5 Die Abteilungsleiterin oder der Abteilungsleiter bezeichnet eine Stellvertreterin oder einen Stellvertreter.
+Das regionale Zwangsmassnahmengericht Berner Jura-Seeland ist Teil der
+Zivilabteilung.
+4
+
+Jeder Abteilung steht eine Abteilungsleiterin oder ein Abteilungsleiter vor, die
+oder der aus der betreffenden Abteilung kommt. *
+5
+
+…*
 
 Art. 22
 Abteilungsleiterinnen und Abteilungsleiter
-1 Die Abteilungsleiterin oder der Abteilungsleiter führt die Verwaltungsgeschäfte der Abteilung, soweit
+1
+Die Abteilungsleiterin oder der Abteilungsleiter führt die Verwaltungsgeschäfte
+der Abteilung, soweit diese nicht in die Zuständigkeit der Geschäftsleitung oder
+der Abteilungskonferenz fallen. Sie oder er setzt die Beschlüsse der Geschäftsleitung, der Richterkonferenz und der Abteilungskonferenz in der Abteilung um.
+2
 
-diese nicht in die Zuständigkeit der Geschäftsleitung oder der Abteilungskonferenz fallen. Sie oder er setzt
-die Beschlüsse der Geschäftsleitung, der Richterkonferenz und der Abteilungskonferenz in der Abteilung
-um.
+Bei Bedarf beruft die Abteilungsleiterin oder der Abteilungsleiter die Abteilungskonferenz ein und leitet diese.
+3
 
-2 Bei Bedarf beruft die Abteilungsleiterin oder der Abteilungsleiter die Abteilungskonferenz ein und leitet
+Sie oder er sorgt für eine ausgeglichene Verteilung der Arbeitsbelastung innerhalb der Abteilung.
+4
 
-diese.
-3 Sie oder er sorgt für eine ausgeglichene Verteilung der Arbeitsbelastung innerhalb der Abteilung.
+Sie oder er führt die Jahresgespräche mit den Richterinnen und Richtern, die
+in ihrer oder seiner Abteilung am Sitz des Regionalgerichts beschäftigt sind. *
+5
+
+Die Vertreterin oder der Vertreter der Aussenstelle Berner Jura führt die
+Jahresgespräche mit den Richterinnen und Richtern der Aussenstelle. *
+1)
+
+BSG 271.1
+
+163.21
+
+10
 
 Art. 23
 Abteilungskonferenzen
-1 Die Gerichtspräsidentinnen und Gerichtspräsidenten einer Abteilung bilden die Abteilungskonferenz. Die
+1
+Die Gerichtspräsidentinnen und Gerichtspräsidenten einer Abteilung bilden
+die Abteilungskonferenz. *
+2
 
-leitende Gerichtsschreiberin oder der leitende Gerichtsschreiber und die Kanzleileitung nehmen mit
-beratender Stimme an den Sitzungen teil.
-2 Die Abteilungskonferenz ist zuständig für
+Die Richterinnen und Richter der Aussenstelle Berner Jura nehmen an den
+Sitzungen der Zivilabteilung und der Strafabteilung teil. *
+3
+
+Die leitende Gerichtsschreiberin oder der leitende Gerichtsschreiber und die
+Kanzleileitung nehmen mit beratender Stimme an den Sitzungen teil. *
+4
+
+Die Abteilungskonferenz ist zuständig für *
 
 a
-
-die Regelung der Geschäftszuteilung,
-
 b
-
-die Regelung der Stellvertretung in der Abteilung,
-
 c
 
-den Entscheid über die Entlastung der Abteilungsleiterin oder des Abteilungsleiters von Aufgaben
-in der Rechtsprechung.
+die Regelung der Geschäftszuteilung;
+die Regelung der Stellvertretung in der Abteilung;
+die Bezeichnung der Stellvertreterin oder des Stellvertreters der Abteilungsleiterin oder des Abteilungsleiters auf deren oder dessen Vorschlag.
+5
+Die Abteilungskonferenz kann der Richterkonferenz Kandidatinnen und Kandidaten für die Wahl der Abteilungsleiterin oder des Abteilungsleiters vorschlagen.
+6
 
-3 Die Abteilungskonferenz kann der Richterkonferenz Kandidatinnen und Kandidaten für die Wahl der
+Die Abteilungskonferenz fasst ihre Beschlüsse mit der absoluten Mehrheit der
+abgegebenen Stimmen. Damit ein Beschluss gültig zustande kommt, muss
+mehr als die Hälfte aller Mitglieder an der Sitzung teilnehmen. Bei Stimmengleichheit hat die Abteilungsleiterin oder der Abteilungsleiter den Stichentscheid.
 
-Abteilungsleiterin oder des Abteilungsleiters vorschlagen.
-4 Die Abteilungskonferenz fasst ihre Beschlüsse mit der absoluten Mehrheit der abgegebenen Stimmen.
-
-Damit ein Beschluss gültig zustande kommt, muss mehr als die Hälfte aller Mitglieder an der Sitzung
-teilnehmen. Bei Stimmengleichheit hat die Abteilungsleiterin oder der Abteilungsleiter den Stichentscheid.
-4. Richterinnen und Richter
+4 Richterinnen und Richter
 Art. 24
 Richterinnen und Richter
+1
 Am Regionalgericht Berner Jura-Seeland sind tätig:
 a
-
-die ordentlich gewählten Gerichtspräsidentinnen und Gerichtspräsidenten,
-
 b
-
-die vom Obergericht gewählten ausserordentlichen Gerichtspräsidentinnen und
-Gerichtspräsidenten,
-
 c
-
-die Laienrichterinnen und Laienrichter in Strafsachen,
-
 d
 
-die paritätischen Vertreterinnen und Vertreter für arbeitsrechtliche Streitigkeiten
-(Fachrichterinnen und Fachrichter).
+die ordentlich gewählten Gerichtspräsidentinnen und Gerichtspräsidenten,
+die vom Obergericht gewählten ausserordentlichen Gerichtspräsidentinnen und Gerichtspräsidenten,
+die Laienrichterinnen und Laienrichter in Strafsachen,
+die paritätischen Vertreterinnen und Vertreter für arbeitsrechtliche Streitigkeiten (Fachrichterinnen und Fachrichter).
 
 Art. 25
 Aufgaben
-1 Die Richterinnen und Richter sorgen für eine qualitativ hochwertige und effiziente Rechtsprechung.
-2 Sie erfüllen weitere, ihnen übertragene Aufgaben, insbesondere im Bereich der Gerichtsverwaltung.
+1
+Die Richterinnen und Richter sorgen für eine qualitativ hochwertige und effiziente Rechtsprechung.
+2
+
+Sie erfüllen weitere, ihnen übertragene Aufgaben, insbesondere im Bereich
+der Gerichtsverwaltung.
+
+11
+
+163.21
 
 Art. 26
 Beschäftigungsgrad
-Der Beschäftigungsgrad der Richterinnen und Richter wird bei ihrer Wahl durch den Grossen Rat
-festgelegt. Die Geschäftsleitung des Obergerichts entscheidet über Änderungen des Beschäftigungsgrads
-im Verlauf der Amtszeit. Es besteht kein Anspruch auf eine Änderung des Beschäftigungsgrads.
+1
+Der Beschäftigungsgrad der Richterinnen und Richter wird bei ihrer Wahl
+durch den Grossen Rat festgelegt. Die Geschäftsleitung des Obergerichts entscheidet über Änderungen des Beschäftigungsgrads im Verlauf der Amtszeit.
+Es besteht kein Anspruch auf eine Änderung des Beschäftigungsgrads.
 Art. 27
 Nebenbeschäftigungen und öffentliche Ämter
-1 Gesuche um Bewilligung von Nebenbeschäftigungen oder öffentlichen Ämtern sind der Geschäftsleitung
+1
+Gesuche um Bewilligung von Nebenbeschäftigungen oder öffentlichen Ämtern sind der Geschäftsleitung einzureichen. Diese leitet sie mit ihren Bemerkungen und einem allfälligen Antrag an die Geschäftsleitung des Obergerichts
+weiter.
+2
 
-einzureichen. Diese leitet sie mit ihren Bemerkungen und einem allfälligen Antrag an die Geschäftsleitung
-des Obergerichts weiter.
-2 Das Gesuch muss alle notwendigen Angaben zur Nebenbeschäftigung oder zum öffentlichen Amt
+Das Gesuch muss alle notwendigen Angaben zur Nebenbeschäftigung oder
+zum öffentlichen Amt enthalten (Formular), insbesondere zur Zeit, die wahrscheinlich dafür aufgewendet werden muss.
 
-enthalten (Formular), insbesondere zur Zeit, die wahrscheinlich dafür aufgewendet werden muss.
-5. Gerichtsbetrieb
-
+5 Gerichtsbetrieb
 Art. 28
 Sicherheit und Datenschutz
-1 Die Geschäftsleitung ist befugt, Anordnungen zum Schutz von Personen und Sachwerten zu erteilen,
+1
+Die Geschäftsleitung ist befugt, Anordnungen zum Schutz von Personen und
+Sachwerten zu erteilen, insbesondere generelle Eingangskontrollen zum Gebäude und zu den Gerichtssälen anzuordnen, Personen- und Gepäckkontrollen
+zu veranlassen sowie Personen aus dem Gebäude zu weisen.
+2
 
-insbesondere generelle Eingangskontrollen zum Gebäude und zu den Gerichtssälen anzuordnen,
-Personen- und Gepäckkontrollen zu veranlassen sowie Personen aus dem Gebäude zu weisen.
-2 Im Einzelfall können Sicherheitsmassnahmen auch durch die Verfahrensleitung angeordnet werden,
+Im Einzelfall können Sicherheitsmassnahmen auch durch die Verfahrensleitung angeordnet werden, nach Möglichkeit nach Rücksprache mit der Geschäftsleitung.
+3
 
-nach Möglichkeit nach Rücksprache mit der Geschäftsleitung.
-3 Die Geschäftsleitung sorgt für die Umsetzung der Datenschutzgesetzgebung, soweit diese anwendbar
+Die Geschäftsleitung sorgt für die Umsetzung der Datenschutzgesetzgebung,
+soweit diese anwendbar ist. Sie ist befugt, zur Sicherung der elektronischen
+Daten Zugangsbeschränkungen und Weisungen zu erlassen.
+4
 
-ist. Sie ist befugt, zur Sicherung der elektronischen Daten Zugangsbeschränkungen und Weisungen zu
-erlassen.
-4 Im Übrigen gelten die Regelungen über die Aktenherausgabe und -einsicht.
+Im Übrigen gelten die Regelungen über die Aktenherausgabe und -einsicht.
 
 Art. 29
 Amtsgeheimnis
-1 Alle Mitarbeiterinnen und Mitarbeiter sind bezüglich Tatsachen, von denen sie in Ausübung ihrer
+1
+Alle Mitarbeiterinnen und Mitarbeiter sind bezüglich Tatsachen, von denen sie
+in Ausübung ihrer dienstlichen Tätigkeit am Regionalgericht Kenntnis erhalten
+haben, zur Verschwiegenheit verpflichtet.
+2
 
-dienstlichen Tätigkeit am Regionalgericht Kenntnis erhalten haben, zur Verschwiegenheit verpflichtet.
-2 Das Amtsgeheimnis gilt auch für Sachverständige, Dolmetscherinnen und Dolmetscher sowie weitere
+Das Amtsgeheimnis gilt auch für Sachverständige, Dolmetscherinnen und
+Dolmetscher sowie weitere Mitwirkende. Diese sind durch die Verfahrensleitung auf die Schweigepflicht und auf die strafrechtlichen Folgen bei einer Verletzung aufmerksam zu machen.
 
-Mitwirkende. Diese sind durch die Verfahrensleitung auf die Schweigepflicht und auf die strafrechtlichen
-Folgen bei einer Verletzung aufmerksam zu machen.
-3 Die Geschäftsleitung des Obergerichts entscheidet über die Entbindung vom Amtsgeheimnis für das
+163.21
 
-Zeugnis vor Gericht.
+12
+
+3
+
+Die Geschäftsleitung des Obergerichts entscheidet über die Entbindung vom
+Amtsgeheimnis für das Zeugnis vor Gericht.
 Art. 30
 Kleidung
-Zu den öffentlichen Verhandlungen erscheinen die Richterinnen und Richter, die Gerichtsschreiberinnen
-und Gerichtsschreiber sowie die Vertreterinnen und Vertreter der Parteien in schicklicher Kleidung.
-6. Konfliktregelung
+1
+Zu den öffentlichen Verhandlungen erscheinen die Richterinnen und Richter,
+die Gerichtsschreiberinnen und Gerichtsschreiber sowie die Vertreterinnen und
+Vertreter der Parteien in schicklicher Kleidung.
+
+6 Konfliktregelung
 Art. 31
-1 Konflikte zwischen Richterinnen und Richtern werden nach Möglichkeit gerichtsintern beigelegt.
-2 Die Beteiligten sind gehalten, zunächst das Gespräch unter sich und danach innerhalb der betroffenen
+1
+Konflikte zwischen Richterinnen und Richtern werden nach Möglichkeit gerichtsintern beigelegt.
+2
 
-Abteilung zu suchen.
-3 Kann keine Einigung erzielt werden, wird die Angelegenheit der oder dem Vorsitzenden der
+Die Beteiligten sind gehalten, zunächst das Gespräch unter sich und danach
+innerhalb der betroffenen Abteilung zu suchen.
+3
 
-Geschäftsleitung vorgelegt. Diese oder dieser trifft geeignete Massnahmen. Sie oder er kann das
-Obergericht einbeziehen.
-4 Handelt es sich um eine Angelegenheit, die im Rahmen der Aufsicht von Bedeutung sein kann,
+Kann keine Einigung erzielt werden, wird die Angelegenheit der oder dem
+Vorsitzenden der Geschäftsleitung vorgelegt. Diese oder dieser trifft geeignete
+Massnahmen. Sie oder er kann das Obergericht einbeziehen.
+4
 
-informiert die Geschäftsleitung das Obergericht.
-7. Schlussbestimmungen
+Handelt es sich um eine Angelegenheit, die im Rahmen der Aufsicht von Bedeutung sein kann, informiert die Geschäftsleitung das Obergericht.
+
+7 Schlussbestimmungen
 Art. 32
-1 Dieses Reglement tritt am 1. Januar 2011 in Kraft.
-2 Es wird in die Bernische Amtliche Gesetzessammlung aufgenommen.
+1
+Dieses Reglement tritt am 1. Januar 2011 in Kraft.
+2
+
+Es wird in die Bernische Amtliche Gesetzessammlung aufgenommen.
 
 Biel, 30. August 2010
-Im Namen des Regionalgerichts Berner Jura-Seeland
+
+Im Namen des Regionalgerichts Berner
+Jura-Seeland
 Der Vorsitzende der Geschäftsleitung: Möckli
 Die leitende Gerichtsschreiberin: Kipfer
+
 Von der Geschäftsleitung des Obergerichts genehmigt am 18. November 2010.
-Anhang
-30.8.2010 R
-BAG 11–79, in Kraft am 1. 1. 2011
+
+13
+
+163.21
+
+Änderungstabelle - nach Beschluss
+Beschluss
+30.08.2010
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+
+Inkrafttreten
+01.01.2011
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+
+Element
+Erlass
+Titel 1
+Art. 1
+Art. 1 Abs. 2
+Art. 1 Abs. 4
+Art. 1 Abs. 5
+Art. 1a
+Art. 1b
+Art. 2 Abs. 4
+Art. 3 Abs. 2
+Art. 4 Abs. 2
+Art. 4 Abs. 3
+Art. 4 Abs. 5
+Art. 4 Abs. 6
+Art. 4 Abs. 8
+Art. 5 Abs. 1
+Art. 7 Abs. 1, b
+Art. 7 Abs. 1, c
+Art. 8 Abs. 1, d
+Art. 11 Abs. 1, d
+Art. 11 Abs. 1, e
+Art. 12
+Art. 15 Abs. 1
+Art. 15 Abs. 2, h
+Art. 15 Abs. 2, i
+Art. 15 Abs. 2, k
+Art. 18 Abs. 1
+Titel 3
+Art. 21 Abs. 1
+Art. 21 Abs. 4
+Art. 21 Abs. 5
+Art. 22 Abs. 4
+Art. 22 Abs. 5
+Art. 23 Abs. 1
+Art. 23 Abs. 2
+Art. 23 Abs. 3
+Art. 23 Abs. 4
+
+Änderung
+Erstfassung
+geändert
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+
+BAG-Fundstelle
+11-79
+15-1
+15-1
+15-1
+15-1
+15-1
+15-1
+15-1
+15-1
+15-1
+15-1
+15-1
+15-1
+15-1
+15-1
+15-1
+15-1
+15-1
+15-1
+15-1
+15-1
+15-1
+15-1
+15-1
+15-1
+15-1
+15-1
+15-1
+15-1
+15-1
+15-1
+15-1
+15-1
+15-1
+15-1
+15-1
+15-1
+
+163.21
+
+14
+
+Änderungstabelle - nach Artikel
+Element
+Erlass
+Titel 1
+Art. 1
+Art. 1 Abs. 2
+Art. 1 Abs. 4
+Art. 1 Abs. 5
+Art. 1a
+Art. 1b
+Art. 2 Abs. 4
+Art. 3 Abs. 2
+Art. 4 Abs. 2
+Art. 4 Abs. 3
+Art. 4 Abs. 5
+Art. 4 Abs. 6
+Art. 4 Abs. 8
+Art. 5 Abs. 1
+Art. 7 Abs. 1, b
+Art. 7 Abs. 1, c
+Art. 8 Abs. 1, d
+Art. 11 Abs. 1, d
+Art. 11 Abs. 1, e
+Art. 12
+Art. 15 Abs. 1
+Art. 15 Abs. 2, h
+Art. 15 Abs. 2, i
+Art. 15 Abs. 2, k
+Art. 18 Abs. 1
+Titel 3
+Art. 21 Abs. 1
+Art. 21 Abs. 4
+Art. 21 Abs. 5
+Art. 22 Abs. 4
+Art. 22 Abs. 5
+Art. 23 Abs. 1
+Art. 23 Abs. 2
+Art. 23 Abs. 3
+Art. 23 Abs. 4
+
+Beschluss
+30.08.2010
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+05.11.2014
+
+Inkrafttreten
+01.01.2011
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+
+Änderung
+Erstfassung
+geändert
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+
+BAG-Fundstelle
+11-79
+15-1
+15-1
+15-1
+15-1
+15-1
+15-1
+15-1
+15-1
+15-1
+15-1
+15-1
+15-1
+15-1
+15-1
+15-1
+15-1
+15-1
+15-1
+15-1
+15-1
+15-1
+15-1
+15-1
+15-1
+15-1
+15-1
+15-1
+15-1
+15-1
+15-1
+15-1
+15-1
+15-1
+15-1
+15-1
+15-1
