@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "RiE 640.100"
 title: "Steuerordnung der Gemeinde Riehen"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/21097/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/21099/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4815"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ RiE 640.100
 Steuerordnung
 
 Steuerordnung der Gemeinde Riehen 1)
-Vom 26. März 2003 (Stand 1. Januar 2014)
+Vom 26. März 2003 (Stand 1. Januar 2015)
 Der Einwohnerrat Riehen,
 beschliesst auf Antrag des Gemeinderats und gestützt auf § 2 Abs. 1
 und 2 des Gesetzes über die direkten Steuern (Steuergesetz) vom 12.
@@ -36,15 +36,16 @@ Riehen.
 
 Steuerarten
 
-Die Einwohnergemeinde Riehen erhebt eine Steuer auf dem Einkommen, dem Vermögen und auf den Grundstückgewinnen der natürlichen Personen.
+Die Einwohnergemeinde Riehen erhebt eine Steuer auf dem Einkommen, dem Vermögen und auf den Grundstückgewinnen der
+natürlichen Personen.
 1
 
 § 3.
 
 Anwendung kantonalen Rechts
 
-Das Steuergesetz und die darauf erlassenen Verordnungen sind sinngemäss anwendbar, soweit diese Ordnung und die darauf erlassenen
-Reglemente nichts anderes vorschreiben.
+Das Steuergesetz und die darauf erlassenen Verordnungen sind
+sinngemäss anwendbar, soweit diese Ordnung und die darauf erlassenen Reglemente nichts anderes vorschreiben.
 2
 Wo das Steuergesetz Kompetenzen an den Regierungsrat delegiert,
 ist im Rahmen der Riehener Steuerhoheit der Gemeinderat zuständig,
@@ -353,7 +354,8 @@ Stundung und Erlass
 Er kann diese Aufgaben an das für den Politikbereich Finanzen und
 Steuern zuständige Mitglied des Gemeinderats oder an die Gemeindeverwaltung delegieren.
 3
-Im Übrigen gelten die §§ 200 und 201 des Steuergesetzes sinngemäss.
+Im Übrigen gelten die §§ 200 und 201 des Steuergesetzes
+sinngemäss.
 1
 
 § 26.
@@ -387,7 +389,8 @@ Das Strafmass richtet sich nach den im kantonalen Verfahren angewandten Kriterie
 
 Verfahren und Bezug
 
-Für das Verfahren kommen die §§ 216–222 des Steuergesetzes sinngemäss zur Anwendung.
+Für das Verfahren kommen die §§ 216–222 des Steuergesetzes
+sinngemäss zur Anwendung.
 2
 Ein für die Kantonssteuer eingeleitetes Steuerstrafverfahren gilt
 auch für die kommunalen Steuern als eingeleitet. 21)
@@ -477,34 +480,41 @@ RiE 640.100
 
 Anhang
 
-1. Übergangsbestimmung aus Abschn. II des ERB vom 28. 11.
-2007 (wirksam seit 1. 1. 2008),
+1. Übergangsbestimmung aus Abschn. II des ERB vom 28. 11. 2007
+(wirksam seit 1. 1. 2008),
 betr. §§ 2, Titel I., 7, 8, 9 Abs. 1 und 3, 10, 11 Abs. 2, 12, 18 Abs. 2,
 19, 24, 25 Abs. 1, 27 Abs. 1 und 29 Abs. 2
-Diese Änderungen und Ergänzungen finden erstmals Anwendung
-auf die periodischen Steuern der Steuerperiode 2008 und für die
-Grundstückgewinnsteuer auf die Steuertatbestände, die sich im Jahre
-2008 verwirklicht haben.
+Diese Änderungen und Ergänzungen finden erstmals Anwendung auf die
+periodischen Steuern der Steuerperiode 2008 und für die Grundstückgewinnsteuer auf die Steuertatbestände, die sich im Jahre 2008 verwirklicht
+haben.
 2
-Für die Steuerperiode 2008 legt der Gemeinderat einen provisorischen Steuerfuss für die periodischen Steuern fest.
+Für die Steuerperiode 2008 legt der Gemeinderat einen provisorischen
+Steuerfuss für die periodischen Steuern fest.
 1
 
-2. Übergangsbestimmung aus Abschn. II des ERB vom 27. 08.
-2008 (wirksam seit 3. 11. 2008),
-Den definitiven Steuerfuss für die periodischen Steuern der Steuerperiode 2008 legt der Einwohnerrat vor Ablauf der Steuerperiode fest.
+2. Übergangsbestimmung aus Abschn. II des ERB vom 27. 08. 2008
+(wirksam seit 3. 11. 2008),
+Den definitiven Steuerfuss für die periodischen Steuern der Steuerperiode
+2008 legt der Einwohnerrat vor Ablauf der Steuerperiode fest.
 
 3. Fussnote zu § 9 Abs. 2, Steuerfuss
-§ 9 Abs. 2: Der Steuerfuss der Einkommenssteuer wurde wie folgt
-festgelegt:
-– für das Fälligkeits- und Veranlagungsjahr 2013 (= Steuerperiode
-2012) für die Einkommenssteuer auf 37% und für die Vermögenssteuer auf 43% der vollen Kantonssteuer (ERB vom 21. 12. 2011,
-KtBl 2011 II 2059);
-– für das Fälligkeits- und Veranlagungsjahr 2014 (= Steuerperiode
-2013) für die Einkommenssteuer auf 37% und für die Vermögenssteuer auf 43% der vollen Kantonssteuer (ERB vom 19. 12. 2012,
-KtBl 2012 II 2320);
-– für das Fälligkeits- und Veranlagungsjahr 2015 (= Steuerperiode
-2014) für die Einkommenssteuer auf 37% und für die Vermögenssteuer auf 43% der vollen Kantonssteuer (ERB vom 18. 12. 2013,
-KtBl 2013 II 2162).
+§ 9 Abs. 2: Der Steuerfuss der Einkommenssteuer wurde wie folgt festgelegt:
+– für das Fälligkeits- und Veranlagungsjahr 2013 (= Steuerperiode 2012)
+für die Einkommenssteuer auf 37% und für die Vermögenssteuer auf
+43% der vollen Kantonssteuer (ERB vom 21. 12. 2011, KtBl 2011 II
+2059);
+– für das Fälligkeits- und Veranlagungsjahr 2014 (= Steuerperiode 2013)
+für die Einkommenssteuer auf 37% und für die Vermögenssteuer auf
+43% der vollen Kantonssteuer (ERB vom 19. 12. 2012, KtBl 2012 II
+2320);
+– für das Fälligkeits- und Veranlagungsjahr 2015 (= Steuerperiode 2014)
+für die Einkommenssteuer auf 37% und für die Vermögenssteuer auf
+43% der vollen Kantonssteuer (ERB vom 18. 12. 2013, KtBl 2013 II
+2162);
+– für das Fälligkeits- und Veranlagungsjahr 2016 (= Steuerperiode 2015)
+für die Einkommenssteuer auf 37% und für die Vermögenssteuer auf
+43% der vollen Kantonssteuer (ERB vom 17. 12. 2014, KtBl 2014 II
+2254).
 
 1
 
@@ -513,13 +523,12 @@ RiE 640.100 Anhang
 Riehen: Einwohnergemeinde
 
 4. Fussnote zu § 23, Vergütungs- und Belastungszinssatz
-§ 23: Der Vergütungs- und Verzugszinssatz ist wie folgt festgelegt
-worden:
-– für 2012 auf 2 % für Vergütungszins, auf 4 % Verzugszins (GB vom
-22. 11. 2011, KtBl 2011 II 1889);
-– für 2013 auf 1,5 % für Vergütungszins, auf 4 % Belastungszins (GB
-vom 4. 12. 2012, KtBl 2012 II 2217);
-– für 2014 auf 1.5 % Vergütungszins, auf 4 % Belastungszins (GB
-vom 10. 12. 2013, KtBl 2013 II 2113).
+§ 23: Der Vergütungs- und Verzugszinssatz ist wie folgt festgelegt worden:
+– für 2013 auf 1,5 % für Vergütungszins, auf 4 % Belastungszins (GB vom
+4. 12. 2012, KtBl 2012 II 2217);
+– für 2014 auf 1,5 % Vergütungszins, auf 4 % Belastungszins (GB vom 10.
+12. 2013, KtBl 2013 II 2113);
+– für 2015 auf 1,5 % Vergütungszins, auf 4,0 % Belastungszins (GB vom
+16. 12. 2014, KtBl 2014 II 2276).
 
 2
