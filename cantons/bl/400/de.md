@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "400"
 title: "Raumplanungs- und Baugesetz"
 lang: "de"
-version: "2013-10-01"
-source: "https://www.lexfind.ch/tolv/9122/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/9130/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2515"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 400
 
 Raumplanungs- und Baugesetz (RBG)
-Vom 8. Januar 1998 (Stand 1. Oktober 2013)
+Vom 8. Januar 1998 (Stand 1. Januar 2015)
 
 Der Landrat des Kantons Basel-Landschaft,
 gestützt auf § 63 Absatz 1, § 116 und § 119 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 19841),
@@ -367,14 +367,15 @@ einzelne Teile des Gemeindegebietes können Teilzonenpläne und Teilzonenregleme
 Die Zonenpläne unterteilen das Gemeindegebiet in verschiedene Nutzungszonen und ordnen diesen die Lärmempfindlichkeitsstufen zu.
 3
 Die Zonenreglemente bestimmen Art und Mass der Nutzung, insbesondere
-die Bauweise, die Gebäudemasse (Gebäudelänge, Gebäudetiefe, Gebäudehöhe oder Geschosszahl), die maximal zulässige bauliche Nutzung sowie die
-Dachformen und ihre Ausgestaltung. Die maximal zulässige bauliche Nutzung
-wird mit der Bebauungs- und Nutzungsziffer, der Bebauungsziffer allein, der
-Nutzungsziffer allein, der Ausnützungsziffer nach ORL 1) oder einem anderen
-System bestimmt.
-
-1) Richtlinie des Instituts für Orts-, Regional- und Landesplanung der ETH Zürich.
-
+die Bauweise, die Gebäudemasse (Gebäudelänge, Gebäudetiefe, Gebäudehöhe oder Geschosszahl), die maximal zulässige, bauliche Nutzung sowie die
+Dachformen und ihre Ausgestaltung. Die maximal zulässige, bauliche Nutzung
+wird mit der Überbauungs-, Grünflächen- und / oder der Ausnützungsziffer bestimmt. *
+4
+Die Zonenreglemente können im Interesse eines harmonischen Strassen-,
+Orts- und Landschaftsbildes Vorschriften über die Gestaltung, die Baumaterialien und Farbgebung der Bauten und Anlagen sowie über die Bepflanzung, den
+ökologischen Ausgleich und den Biotopverbund enthalten.
+5
+Die Zonenvorschriften sind für jedermann verbindlich.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.0289
@@ -383,13 +384,6 @@ GS 33.0289
 
 400
 
-4
-
-Die Zonenreglemente können im Interesse eines harmonischen Strassen-,
-Orts- und Landschaftsbildes Vorschriften über die Gestaltung, die Baumaterialien und Farbgebung der Bauten und Anlagen sowie über die Bepflanzung, den
-ökologischen Ausgleich und den Biotopverbund enthalten.
-5
-Die Zonenvorschriften sind für jedermann verbindlich.
 § 19
 Nutzungszonen
 1
@@ -443,6 +437,14 @@ Wohnzonen und Wohn- und Geschäftszonen
 1
 Wohnzonen umfassen Gebiete, die in erster Linie der Wohnnutzung vorbehalten sind. Zugelassen sind nicht störende Betriebe, deren Bauweise der Zone
 angepasst ist.
+2
+Wohn- und Geschäftszonen umfassen Gebiete, die der Wohnnutzung und
+wenig störenden Betrieben vorbehalten sind.
+3
+Die Gemeinden können im Rahmen der Nutzungsplanung innerhalb der
+Wohn- und Geschäftszonen Gebiete bezeichnen, in denen mässig störende
+Betriebe zugelassen sind. Die Zonenvorschriften bestimmen Umfang und Art
+der Betriebe.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.0289
@@ -451,15 +453,6 @@ GS 33.0289
 
 400
 
-2
-
-Wohn- und Geschäftszonen umfassen Gebiete, die der Wohnnutzung und
-wenig störenden Betrieben vorbehalten sind.
-3
-Die Gemeinden können im Rahmen der Nutzungsplanung innerhalb der
-Wohn- und Geschäftszonen Gebiete bezeichnen, in denen mässig störende
-Betriebe zugelassen sind. Die Zonenvorschriften bestimmen Umfang und Art
-der Betriebe.
 § 22
 Kernzonen und Zentrumszonen
 1
@@ -499,17 +492,7 @@ Inhaber staatlicher Konzessionen;
 d.
 Personen des privaten Rechts, die öffentliche Aufgaben erfüllen, benötigt
 werden.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0289
-
-10
-
-400
-
 2
-
 Zusätzlich sind in beschränktem Umfange andere Nutzungen zulässig, sofern
 sie mit der Erfüllung der öffentlichen Aufgaben verträglich sind.
 § 25
@@ -519,6 +502,14 @@ Zonen mit Quartierplanpflicht umfassen Gebiete, in denen nur aufgrund eines
 Quartierplans gebaut werden darf.
 2
 Für Zonen mit Quartierplanpflicht können die Zonenvorschriften Bestimmungen über die quartierplanmässige Nutzung und Gestaltung enthalten.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0289
+
+10
+
+400
+
 § 26
 Zonen für Sport- und Freizeitanlagen
 1
@@ -564,18 +555,9 @@ Landschaftsschonzonen;
 d.
 Schutzzonen für die Erhaltung und Renaturierung von Fliessgewässern
 und ihrer Uferbereiche (Uferschutzzonen);
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0289
-
-11
-
-400
-
 e.
-f.
-
 Grundwasser- und Quellschutzzonen;
+f.
 Schutzzonen, die sich für Versickerung von unverschmutztem Abwasser
 eignen (Versickerungszonen);
 g.
@@ -590,6 +572,15 @@ Kulturdenkmälern
 3
 Schützenswerte Einzelobjekte werden in den Zonenvorschriften bezeichnet
 und umschrieben.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0289
+
+11
+
+400
+
 § 30
 Gefahrenzonen
 1
@@ -619,19 +610,7 @@ der Verständigung zu erledigen. Über die unerledigten Einsprachen entscheidet 
 19881) kostenlos. *
 4
 Die Gemeinden reichen mit dem Antrag zur Genehmigung der Zonenvorschriften den nach Bundesrecht vorgeschriebenen Bericht ein.
-
-1) GS 29.677, SGS 175
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0289
-
-12
-
-400
-
 5
-
 Die Zonenvorschriften bedürfen der Genehmigung des Regierungsrates, der
 sie auf ihre Rechtmässigkeit und – sofern kantonale Anliegen betroffen sind –
 auf ihre Zweckmässigkeit prüft. Der Gemeinderat kann im Einvernehmen mit
@@ -643,7 +622,19 @@ Behandlungsdauer
 Die Gemeinden führen innert 3 Monaten nach Ablauf der Einsprachefrist das
 Verständigungsverfahren durch. Wenn keine Verständigung erfolgt, beantragen sie innert dieser Frist dem Regierungsrat die Abweisung der Einsprachen
 und die Genehmigung der Zonenvorschriften.
+
+1) GS 29.677, SGS 175
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0289
+
+12
+
+400
+
 2
+
 Der Regierungsrat entscheidet innert 3 Monaten ab Eingang des Antrages
 der Gemeinden über die unerledigten Einsprachen und genehmigt, soweit
 rechtliche Hindernisse nicht entgegenstehen, die Zonenvorschriften.
@@ -676,17 +667,7 @@ c.
 Verkehrsberuhigungszonen.
 3
 Das Verfahren richtet sich nach den Vorschriften über den Erlass des kommunalen Richtplans. Die kommunalen Strassennetzpläne bedürfen der Genehmigung des Regierungsrates.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0289
-
-13
-
-400
-
 4
-
 Nach der Genehmigung des kommunalen Strassennetzplans kann die Erteilung der Baubewilligung im Bereich der geplanten Strassen bis zum Erlass der
 Bau- und Strassenlinienpläne verweigert werden, längstens jedoch während 6
 Monaten, gerechnet seit Einreichung des Baugesuches. Vorbehalten bleiben
@@ -700,7 +681,16 @@ Bau- und Strassenlinienpläne
 Bau- und Strassenlinienpläne konkretisieren die im kommunalen Strassennetzplan vorgesehenen Verkehrsflächen, legen die Feinerschliessung für neue
 Überbauungen fest und bestimmen im weiteren den Abstand, den die Bauten
 von den Verkehrsflächen einzuhalten haben.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0289
+
+13
+
+400
+
 2
+
 Das Verfahren richtet sich nach den Bestimmungen über den Erlass der Zonenvorschriften.
 3
 Bau- und Strassenlinienpläne, die sich auf einen kommunalen Strassennetzplan abstützen, werden vom Gemeinderat erlassen.
@@ -725,17 +715,7 @@ Inhalt
 1
 Quartierpläne legen für neu zu überbauende oder überbaute Quartiere die
 Vorschriften für die Nutzung und Überbauung bzw. für die Erneuerung und Erhaltung fest.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0289
-
-14
-
-400
-
 2
-
 Der Quartierplan kann insbesondere enthalten:
 a.
 Vorschriften über Lage, Grösse, Gestaltung und Nutzung der Bauten und
@@ -749,6 +729,15 @@ d.
 eine Baulandumlegung, die Erteilung von Enteignungsrechten sowie Vorschriften über die Einräumung von Dienstbarkeiten, Kaufrechten und ähnlichen privatrechtlichen Verhältnissen;
 e.
 Massnahmen zugunsten des sozialen Wohnungsbaus und der Wohneigentumsförderung.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0289
+
+14
+
+400
+
 § 39
 Form
 1
@@ -779,14 +768,6 @@ Der Gemeinderat erlässt den Quartierplan, sofern die Zonenvorschriften Bestimmu
 2
 Für das Verfahren gelten im übrigen die Bestimmungen über das ordentliche
 Quartierplanverfahren.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0289
-
-15
-
-400
-
 § 43
 Eigentumsverhältnisse
 1
@@ -798,7 +779,17 @@ b.
 Kommt ein Quartierplanvertrag nicht zustande, werden die Eigentumsverhältnisse sowie weitere Rechte und Pflichten nach den Bestimmungen
 über die Durchführung der Baulandumlegung festgelegt, sofern dem
 Quartierplan eine Mehrheit von Grundeigentümerinnen und Grundeigentümern zustimmt, die zusammen über mindestens 2/3 der Quartierplanfläche verfügt.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0289
+
+15
+
+400
+
 2
+
 Für Quartierpläne ausserhalb von Zonen mit Quartierplanpflicht gilt:
 a.
 Wird der Quartierplan von den Grundeigentümerinnen bzw. den Grundeigentümern veranlasst, sind die Eigentumsverhältnisse sowie weitere
@@ -830,14 +821,6 @@ Einsprachen gegen die Neuzuteilung können während der Auflage des Quartierplan
 3
 Die Planungskosten werden, sofern nichts anderes vereinbart wird, nach
 Abzug allfälliger Beiträge der öffentlichen Hand, auf die beteiligten Grundeigentümerinnen und Grundeigentümer verteilt. Dabei ist das für Baulandumlegungen geltende Verfahren sinngemäss anzuwenden.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0289
-
-16
-
-400
-
 § 46
 Genehmigung
 1
@@ -849,7 +832,16 @@ einem Baulandumlegungsverfahren hinreichend sichergestellt sind.
 Änderung und Aufhebung des Quartierplans
 1
 Änderungen des Quartierplans können nur im Verfahren durchgeführt werden, das für den Erlass massgeblich gewesen ist.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0289
+
+16
+
+400
+
 2
+
 Bei Änderungen, welche das Gesamtkonzept nicht berühren, ist eine Anpassung des Quartierplanvertrages nicht erforderlich.
 3
 Wird mit der Überbauung nach Quartierplan nicht innert 5 Jahren seit der Genehmigung durch den Regierungsrat begonnen oder ist sie nur zu einem kleinen Teil verwirklicht, ist der Quartierplan zu überprüfen und nötigenfalls anzupassen. Gegebenenfalls ist die Genehmigung des Quartierplanes auf Antrag
@@ -873,19 +865,11 @@ Das Verfahren richtet sich nach den Bestimmungen über den Erlass der Zonenvorsc
 Ausnahmeüberbauung nach einheitlichem Plan
 1
 Die Zonenvorschriften können vorsehen, dass der Gemeinderat bei Überbauungen nach einheitlichem Plan im Baubewilligungsverfahren Ausnahmen, unter
-anderem von den Bebauungs- und Nutzungsziffern, der Gebäudelänge und der
-Gebäudehöhe im Sinne der verdichteten Bauweise gestatten kann, sofern eine
-hohe Wohnqualität und gute Einfügung in die landschaftliche und bauliche Umgebung gewährleistet sind.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0289
-
-17
-
-400
-
+anderem von den Nutzungsmassen nach § 18 RBG, der Gebäudelänge und
+der Gebäudehöhe im Sinne der verdichteten Bauweise gestatten kann, sofern
+eine hohe Wohnqualität und gute Einfügung in die landschaftliche und bauliche
+Umgebung gewährleistet sind. *
 2
-
 Die Zonenvorschriften regeln die Mindestfläche für eine solche Überbauung
 und legen die maximal zulässigen Abweichungen von den für dieses Gebiet
 geltenden Zonenvorschriften fest.
@@ -897,7 +881,16 @@ sind zulässig *
 a.
 in den Wohn-, Wohn- und Geschäfts-, Kern- und Zentrumszonen bis zu
 einer Nettoladenfläche von 1'000 m²;
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0289
+
+400
+
+17
 b.
+
 in den Gewerbe- und Industriezonen bis zu einer Nettoladenfläche von
 500 m².
 2
@@ -919,16 +912,7 @@ Mobilfunkanbietern funktioniert.
 2
 Die Mobilfunkbetreiber sind frühzeitig in solche Nutzungsplanungsverfahren
 einzubeziehen.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0289
-
-400
-
-18
 1.4 Vorsorgliche Massnahmen zur Sicherung der Raumplanung
-
 § 53
 Planungszonen
 1
@@ -944,7 +928,16 @@ a.
 Die Bau- und Umweltschutzdirektion erlässt Planungszonen, soweit sie
 der Sicherung und Durchführung der kantonalen Richt- und Nutzungsplanung dienen. Der Gemeinderat erlässt Planungszonen zur Sicherung und
 Durchführung der kommunalen Richt- und Nutzungsplanung.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0289
+
+18
+
+400
+
 b.
+
 Der Erlass der Planungszonen ist öffentlich bekanntzumachen und den
 betroffenen Grundeigentümerinnen und Grundeigentümern sowie den Inhaberinnen und Inhabern von Baurechten schriftlich mitzuteilen.
 c.
@@ -973,15 +966,6 @@ Die Bausperre kann durch eine Planungszone abgelöst werden. Die Bausperre und d
 Jahre dauern.
 4
 Sofern nach Ablauf der Bausperre keine Planungszone erlassen wird, behandelt die Baubewilligungsbehörde das Baugesuch weiter.
-1) Vom Bund genehmigt am 22. Juni 1998.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0289
-
-19
-
-400
 
 2 Baulandumlegung und Grenzmutationen
 2.1 Grundsätze der Baulandumlegung
@@ -998,12 +982,24 @@ a.
 zur Realisierung der rechtskräftigen Nutzungsplanung;
 b.
 als Begleitmassnahme zur Nutzungsplanung, etwa bei der Nutzungskonzentration im Teilzonen- oder Quartierplanverfahren;
+1) Vom Bund genehmigt am 22. Juni 1998.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0289
+
+19
+
+400
+
 c.
-zur Erschliessung von Land für Wohn-, Gewerbe- und Industriebauten;
 d.
-zur Erneuerung von bereits bestehenden Quartieren;
 e.
+
+zur Erschliessung von Land für Wohn-, Gewerbe- und Industriebauten;
+zur Erneuerung von bereits bestehenden Quartieren;
 zur Ausscheidung von Land für Werke und Anlagen, die zur Erfüllung öffentlicher Aufgaben erstellt werden sollen.
+
 § 56
 Umlegungsgebiet
 1
@@ -1028,15 +1024,6 @@ er es selbst als zweckmässig erachtet.
 2
 Der Beschluss, eine Baulandumlegung einzuleiten, kann nur zusammen mit
 dem Umlegungsperimeter angefochten werden.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0289
-
-20
-
-400
-
 § 59
 Umlegungsperimeter
 1
@@ -1051,7 +1038,18 @@ Die betroffenen Grundeigentümerinnen und Grundeigentümer werden mit eingeschri
 Grundeigentümerinnen und Grundeigentümer, deren Grundstücke innerhalb
 des Umlegungsperimeters oder daran angrenzend liegen, können innerhalb
 der Auflagefrist beim Regierungsrat schriftlich und begründet Beschwerde erheben. Das Verfahren ist unter Vorbehalt von § 20 Absatz 2 des Verwaltungsverfahrensgesetzes vom 13. Juni 19881) kostenlos. Sobald über die Beschwerde rechtskräftig entschieden ist, gilt die Baulandumlegung als beschlossen. *
+1) GS 29.677, SGS 175
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0289
+
+20
+
+400
+
 4
+
 Bleibt der Umlegungsperimeter unangefochten, erklärt der Gemeinderat die
 Baulandumlegung als beschlossen.
 § 60
@@ -1059,7 +1057,7 @@ Teilnahmepflicht und Anmerkung im Grundbuch
 1
 Durch den Beschluss der Baulandumlegung werden die Grundeigentümerinnen und Grundeigentümer, deren Grundstücke innerhalb des Umlegungsperimeters liegen, zur Teilnahme an der Umlegung verpflichtet.
 2
-Der Einbezug der Grundstücke in den Umlegungsperimeter wird im Grundbuch angemerkt.2)
+Der Einbezug der Grundstücke in den Umlegungsperimeter wird im Grundbuch angemerkt.1)
 § 61
 Baulandumlegungsgenossenschaft
 1
@@ -1072,18 +1070,6 @@ eine Vollzugskommission als ausführendes Organ sowie eine Schätzungskommission
 4
 Den beiden Kommissionen dürfen nicht die gleichen Mitglieder angehören.
 Die an der Baulandumlegung beteiligten Grundeigentümerinnen und Grundeigentümer dürfen nicht in die Schätzungskommission gewählt werden.
-
-1) GS 29.677, SGS 175
-2) Vom Bund genehmigt am 22. Juni 1998.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0289
-
-21
-
-400
-
 § 62
 Massnahmen zur Sicherung der Baulandumlegung
 1
@@ -1101,7 +1087,19 @@ Neuzuteilung
 1
 Neu zugeteilt werden die eingebrachten Flächen nach Abzug der benötigten
 Flächen für den Gemeinbedarf wie Verkehrsanlagen, Spielplätze, Freizeitanlagen und weitere, den gemeinsamen Bedürfnissen des Umlegungsgebietes dienenden Anlagen (Verteilungsfläche).
+
+1) Vom Bund genehmigt am 22. Juni 1998.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0289
+
+21
+
+400
+
 2
+
 Wer an der Baulandumlegung beteiligt ist, erhält aus der Verteilungsfläche
 seinen Anspruch, der nach Lage und Wert dem eingebrachten Land annähernd
 entspricht (Realersatzprinzip).
@@ -1132,14 +1130,6 @@ Erwächst ihnen ein besonderer Nachteil, werden sie entschädigt.
 Grundeigentümerinnen und Grundeigentümer, deren Anteil an der Verteilungsfläche nicht ausreicht, um ein Grundstück zu bilden, welches sich zur zonen- oder quartierplanmässigen Überbauung eignet, haben keinen Anspruch
 auf Neuzuteilung von Land. Sie erhalten stattdessen volle Entschädigung in
 Geld.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0289
-
-22
-
-400
-
 § 65
 Flächen für den Gemeinbedarf
 1
@@ -1156,6 +1146,14 @@ Für die Bewertung der an der Baulandumlegung beteiligten Grundstücke ist
 der Verkehrswert massgebend.
 2
 Massgebender Zeitpunkt für die Bestimmung des Verkehrswertes ist die Auflage des Neuzuteilungsplanes.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0289
+
+22
+
+400
+
 § 67
 Bereinigung der Rechte und Lasten
 1
@@ -1177,17 +1175,7 @@ Ist der Umlegungsperimeter rechtskräftig, erstellt die Vollzugskommission aufgr
 2
 Nach Vorprüfung durch den Kanton und die Gemeinde ist der Neuzuteilungsplan mit den bereinigten Rechten und Lasten während 30 Tagen öffentlich aufzulegen. Die Auflage wird im Amtsblatt und auf andere geeignete Weise bekannt gemacht. Die betroffenen Grundeigentümerinnen und Grundeigentümer
 werden mit eingeschriebenem Brief auf die Auflage hingewiesen.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0289
-
-23
-
-400
-
 3
-
 Mit der Auflage des Neuzuteilungsplanes werden ebenfalls die Entscheide
 der Schätzungskommission aufgelegt, welche für die Neuzuteilung massgebend sind.
 4
@@ -1207,6 +1195,16 @@ Auf Antrag der Vollzugskommission kann der Regierungsrat eine Teilgenehmigung au
 3
 Der genehmigte Neuzuteilungsplan bildet den Rechtsgrundausweis für die
 Eintragung des neuen Besitzstandes in das Grundbuch.
+1) GS 29.677, SGS 175
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0289
+
+23
+
+400
+
 § 71
 Ausgleichszahlungen und Umlegungskosten (Kostenverteiler)
 1
@@ -1225,17 +1223,6 @@ Für die Umlegungskosten und für die Ausgleichszahlungen besteht ohne Eintrag i
 Die Betroffenen können innert der Auflagefrist bei der Schätzungskommission
 schriftlich und begründet Einsprache erheben. Die eingegangenen Einsprachen erledigt die Schätzungskommission soweit als möglich auf dem Wege der
 Verständigung. Über unerledigte Einsprachen entscheidet das Enteignungsgericht.
-
-1) GS 29.677, SGS 175
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0289
-
-24
-
-400
-
 2.4 Vereinfachtes Verfahren
 § 72
 Grenzregulierung
@@ -1250,6 +1237,17 @@ kann beim Gemeinderat die Mitwirkung der Eigentümerinnen bzw. der Eigentümer d
 3
 Der Gemeinderat beschliesst nach Anhörung der betroffenen dinglich Berechtigten ohne Auflageverfahren über die Einleitung einer Grenzregulierung, über
 den neuen Grenzverlauf und über allfällige Ausgleichszahlungen. Dieser Beschluss kann beim Regierungsrat angefochten werden.
+
+1) SR 843, Art. 7-11 WEG
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0289
+
+24
+
+400
+
 2.5 Baulandumlegung nach privatrechtlicher Vereinbarung
 § 73
 Anforderungen und Verfahren
@@ -1272,19 +1270,7 @@ Begriff und Voraussetzungen
 Mit der Grenzmutation werden:
 a.
 die Grenzen zwischen Grundstücken durch Vereinbarung neu festgelegt,
-
-1) SR 843, Art. 7-11 WEG
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0289
-
-25
-
-400
-
 b.
-
 Grundstücke einer Grundeigentümerin oder eines Grundeigentümers vereinigt oder
 c.
 ein Grundstück einer Grundeigentümerin oder eines Grundeigentümers in
@@ -1296,6 +1282,16 @@ Nutzungsplanung und den Bauvorschriften widerspricht.
 Der Regierungsrat regelt in der Verordnung, in welchen Fällen Grenzmutationen der Bewilligung einer kantonalen Behörde bedürfen.
 4
 Auflagen, die mit der Mutationsbewilligung verbunden werden, sind auf Anmeldung der Bewilligungsbehörde hin im Grundbuch anzumerken. 1)
+
+1) Vom Bund genehmigt am 22. Juni 1998.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0289
+
+25
+
+400
 
 3 Enteignung und Eigentumsbeschränkungen
 3.1 Allgemeine Bestimmungen
@@ -1321,17 +1317,6 @@ Strassennetzpläne) wird dem planenden Gemeinwesen auch das Enteignungsrecht fü
 2
 Das planende Gemeinwesen kann in der Nutzungsplanung das Enteignungsrecht an Dritte übertragen, welche in Wahrnehmung einer öffentlichen Aufgabe
 ein Werk realisieren.
-
-1) Vom Bund genehmigt am 22. Juni 1998.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0289
-
-26
-
-400
-
 3.3 Eigentumsbeschränkungen
 § 78
 Entschädigung und Rückgriff
@@ -1345,6 +1330,15 @@ nur durch schriftliche Abrede der Parteien erstreckt werden.
 3
 Das entschädigungspflichtige Gemeinwesen kann auf andere Träger einer öffentlichen Aufgabe Rückgriff nehmen, für deren Werke die Planung erlassen
 wurde.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0289
+
+26
+
+400
+
 § 79
 Anmerkung im Grundbuch
 1
@@ -1368,17 +1362,6 @@ Verzicht auf die Eigentumsbeschränkung
 1
 Innert 6 Monaten, nachdem der Entscheid über die Entschädigung in Rechtskraft erwachsen ist, kann das betroffene Gemeinwesen anstelle der Bezahlung
 der Entschädigung die Eigentumsbeschränkung aufheben.
-
-1) Vom Bund genehmigt am 22. Juni 1998.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0289
-
-27
-
-400
-
 § 82
 Rückerstattung
 1
@@ -1395,7 +1378,18 @@ hat, beim Enteignungsgericht innert 6 Monaten seit der Aufhebung oder Milderung 
 Baureife
 1
 Bauten und Anlagen dürfen nur auf baureifen Grundstücken erstellt werden.
+1) Vom Bund genehmigt am 22. Juni 1998.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0289
+
+27
+
+400
+
 2
+
 Baureif ist ein Grundstück, wenn es nach Lage, Form und Beschaffenheit für
 die Überbauung geeignet und erschlossen ist.
 3
@@ -1425,15 +1419,6 @@ Rückerstattung verzichten oder
 b.
 im Vertrag festgelegt wird, dass eine Rückerstattung erst erfolgt, falls die
 Gemeinde die Kredite später bewilligt.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0289
-
-28
-
-400
-
 § 85
 Selbsterschliessung
 1
@@ -1451,6 +1436,14 @@ Pflichten durch das Gemeinwesen, Anschlussmöglichkeiten und Mitfinanzierung der
 Art und Mass der Nutzung
 1
 Die Zonenvorschriften bestimmen Art und Mass der Nutzung.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0289
+
+400
+
+28
+
 § 87
 Immissionsschutz
 1
@@ -1474,29 +1467,22 @@ die grundstückseigene und die erworbene bzw. übertragene Ausnützung gibt.
 § 89
 Nutzungsumlagerung
 1
-Sofern eine Bebauungs- und Nutzungsziffer vorgesehen ist, können die
-Gemeinden eine Nutzungsumlagerung gestatten, wobei von der Bebauungsziffer abgewichen werden kann.
+Sofern eine Überbauungsziffer in Kombination mit einer Ausnützungsziffer
+nach § 18 RBG vorgesehen ist, können die Gemeinden eine Nutzungsumlagerung gestatten, wobei von der Überbauungsziffer abgewichen werden kann. *
 2
 Die Gemeinden regeln in den Zonenvorschriften die Voraussetzungen für die
 Nutzungsumlagerung.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0289
-
-400
-
-29
 4.3 Abstände und Baulinien
 4.3.1 Abstandsvorschriften zwischen Nachbargrundstücken
-
 § 90
 Grenzabstände
 1
-Der Grenzabstand ist die kürzeste Entfernung zwischen Fassadenaussenfläche und Grundstücksgrenze.
+Der Grenzabstand ist die Entfernung zwischen der projizierten Fassadenlinie
+und der Parzellengrenze. Fassadenüberragende Gebäudeteile nach § 53 RBV
+gelten als für die Ermittlung der projizierten Fassadenlinie unbedeutend vorspringende Gebäudeteile. *
 2
-Fassaden mit oder ohne Öffnung müssen entsprechend ihrer Länge (FL) und
-Geschosszahl (GZ) folgende Grenzabstände gegenüber Nachbargrundstücken
-einhalten:
+Fassadenabschnitte mit oder ohne Öffnung müssen entsprechend ihrer Länge (Fassadenlänge FL) und Geschosszahl (GZ) folgende Grenzabstände in
+Metern gegenüber Nachbargrundstücken einhalten: *
 FL bis 6 m
 FL über 6 m–12 m
 FL über 12 m–24 m
@@ -1513,6 +1499,8 @@ GZ 2
 3,0
 4,0
 5,0
+
+* Änderungstabellen am Schluss des Erlasses
 
 GZ 3
 3,0
@@ -1532,6 +1520,12 @@ GZ 5
 8,5
 11,0
 
+GS 33.0289
+
+29
+
+400
+
 3
 
 Für weitergehende Längen- und Geschosszahlen von Gebäuden wird der
@@ -1541,8 +1535,7 @@ Der Regierungsrat regelt in der Verordnung die Einzelheiten über die Berechnung
 § 91
 Gebäudeabstand
 1
-Der Gebäudeabstand ist gleich der Summe der beiden vorgeschriebenen
-Grenzabstände.
+Der Gebäudeabstand ist die Entfernung zwischen den projizierten Fassadenlinien zweier Gebäude. *
 2
 Bei Bauten auf demselben Grundstück ist er in gleicher Weise einzuhalten,
 wie wenn eine Grenze zwischen ihnen läge, sofern es sich nicht um einge schossige, unbewohnbare Nebenbauten wie Garagen, Schöpfe und Kleinbauten handelt.
@@ -1560,17 +1553,7 @@ die Höhe von 2,5 m überschreiten, gelten die Abstandsvorschriften zwischen
 Nachbargundstücken.
 4
 Die Höhe der Stützmauern und Einfriedigungen wird vom tiefer liegenden Terrain gemessen.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0289
-
-30
-
-400
-
 5
-
 Für Grünhecken gelten die Vorschriften des Einführungsgesetzes zum
 Schweizerischen Zivilgesetzbuch.
 § 93
@@ -1583,7 +1566,16 @@ werden.
 2
 Stützmauern, steile Böschungen und sonstige bauliche Anlagen, bei denen
 eine Absturzgefahr besteht, sind mit den notwendigen Abschrankungen zu versehen. Diese unterliegen nicht den Abstandsvorschriften.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0289
+
+400
+
+30
 4.3.2 Abstandsvereinbarungen
+
 § 94
 Näher- und Grenzbaurecht
 1
@@ -1608,14 +1600,6 @@ bereits an der Grenze ein Gebäude steht (gesetzliches Grenzbaurecht).
 5
 In allen anderen Fällen bestimmt sich der Umfang des Grenzbaurechtes nach
 der der Bestellung des Grenzbaurechtes zugrundeliegenden Vereinbarung.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0289
-
-400
-
-31
 4.3.3 Vorschriften über Abstände zu Verkehrswegen, Wäldern,
 Gewässern und Friedhöfen
 § 95
@@ -1634,23 +1618,37 @@ gewidmet sind und später von der Gemeinde übernommen werden sollen: 4 m von de
 c.
 an Schienenwegen: 10 m von der äussersten Geleiseachse; ausgenommen sind Bauten, die mit dem Bahnbetrieb zusammenhängen oder die
 durch die Schiene erschlossen werden;
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0289
+
+31
+
+400
+
 d.
+
 an öffentlichen Gewässern: der ordentliche Grenzabstand, jedoch mindestens 6 m. Wo keine Parzellengrenze besteht, wird der Abstand von
 der Oberkante der Uferböschung aus gemessen; ausgenommen sind
 Bauten im Bereich von Hafenanlagen. Der Regierungsrat regelt in der
 Verordnung den Abstand von eingedolten öffentlichen Gewässern;
-e.
 an Waldrändern: 20 m;
-f.
 an Fusswegen und Privatstrassen, die von der Gemeinde nicht übernommen werden: die gegenüber Nachbargrundstücken einzuhaltenden
 Grenzabstände;
-g.
 an Friedhöfen: 20 m.
+
+e.
+f.
+
+g.
+
 4.3.4 Bau- und Strassenlinien
 § 96
 Baulinien
 1
-Baulinien bilden die Grenze, über die hinaus nicht gebaut werden darf.
+Baulinien begrenzen die Bebauung und dienen insbesondere der Sicherung
+bestehender und geplanter Anlagen und Flächen sowie der baulichen Gestaltung. *
 2
 Baulinien gehen den Vorschriften über den Abstand der Bauten von Verkehrswegen, Wäldern, Gewässern und Friedhöfen vor.
 § 97
@@ -1663,14 +1661,6 @@ b.
 entlang von Schienenwegen;
 c.
 entlang von Leitungen von regionaler Bedeutung;
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0289
-
-32
-
-400
-
 d.
 entlang von Gewässern;
 e.
@@ -1693,7 +1683,16 @@ Bauten und Anlagen, die dem Lärmschutz dienen.
 4
 Provisorische Baulinien können durch bestehende Bauten gezogen werden
 mit der Wirkung, dass im Falle der vollständigen Zerstörung nicht mehr vor die se Linie gebaut werden darf.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0289
+
+32
+
+400
+
 5
+
 Werden Baulinien entlang von Waldrändern festgelegt, ist auf die örtlichen
 Waldverhältnisse Rücksicht zu nehmen, und es ist ein Mindestabstand von 10
 m zur Waldgrenze einzuhalten. Bei Gebieten, die weitgehend mit rechtmässig
@@ -1716,17 +1715,7 @@ Verkehrsflächen unterliegen den Abstandsvorschriften zwischen Nachbargrundstüc
 Massgebend ist die Strassenlinie oder, wo keine festgelegt ist, die Grundstücksgrenze.
 3
 Wo Strassenlinien festgelegt sind, dürfen Stützmauern, Einfriedigungen, Abgrabungen und Aufschüttungen nicht vor dieser Linie errichtet werden.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0289
-
-33
-
-400
-
 4
-
 Stützmauern, Einfriedigungen, Abgrabungen und Aufschüttungen für den öffentlichen Strassen- und Wasserbau unterliegen nicht den Abstandsvorschriften dieses Gesetzes. Dies gilt auch für Stützmauern, Aufschüttungen und Anlagen Privater, die nachweisbar dem Lärmschutz (Lärmschutzwände) dienen.
 Der Regierungsrat regelt in der Verordnung die Voraussetzungen, die in diesem Falle lärmschutzmässig erfüllt sein müssen.
 § 100
@@ -1744,6 +1733,14 @@ die Baulinien hinausragen dürfen;
 d.
 wie und unter welchen Voraussetzungen das Gebiet zwischen den
 Strassenlinien genutzt werden darf.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0289
+
+33
+
+400
+
 4.4 Anforderungen an Bauten und Anlagen
 § 101
 Sicherheit, Schutz der Gesundheit und Umweltschutz
@@ -1764,17 +1761,7 @@ Ausfahrten und Ausgänge auf Strassen und Plätze dürfen nicht zu einer Behinde
 3
 Die Baubewilligungsbehörde kann auf Kosten der Bauherrschaft Untersuchungen über die Baugrundverhältnisse verlangen, wenn die Stabilität des
 Baugrundes in Frage gestellt ist.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0289
-
-34
-
-400
-
 4
-
 Bewilligungen für den Bau oder für wesentliche Änderungen von Grossüberbauungen oder von Läden für Güter des täglichen Bedarfs mit mehr als 500 m²
 Nettoverkaufsfläche werden nur erteilt, wenn:
 a.
@@ -1797,10 +1784,21 @@ die Minimalmasse von Räumen, Gängen und Treppen, Belichtungs- und
 Belüftungseinrichtungen;
 b.
 den Brandschutz;
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0289
+
+34
+
+400
+
 c.
+
 die Erstellung von Baugerüsten und die Schutzmassnahmen bei der Bauausführung;
-d.
 die Benützung öffentlichen Areals beim Bauvorgang.
+
+d.
+
 § 104
 Orts- und Landschaftsbild
 1
@@ -1814,15 +1812,6 @@ b.
 für das Wohnumfeld wertvolle Innenhöfe,
 c.
 für das Siedlungsbild wichtige Baumbestände.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0289
-
-35
-
-400
-
 § 104a * Mobilfunkanlagen
 1
 Mobilfunkanlagen dürfen nur auf Dächern errichtet werden, wenn sie die kommunalen Bestimmungen über Dachaufbauten einhalten, nicht innerhalb des
@@ -1845,6 +1834,16 @@ Bewilligungspflichtig sind ferner Solaranlagen, die auf einem Kultur- oder Natur
 Solche Solaranlagen dürfen derartige Denkmäler nicht wesentlich beeinträchtigen.
 4
 Im Widerspruch zum Bundesrecht und zur vorliegenden Bestimmung stehende kommunale Zonenvorschriften gelten als aufgehoben.
+1) SR 700
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0289
+
+35
+
+400
+
 § 105
 Reklamen
 1
@@ -1858,17 +1857,6 @@ Die Gemeinden können im Rahmen des Bundesrechts und des kantonalen
 Rechts eigene Reklamevorschriften erlassen. Soweit die Gemeinden keine Reklamevorschriften erlassen, gelten die Bestimmungen der Verordnung.
 4
 Bewilligungsbehörde ist der Gemeinderat.
-
-1) SR 700
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0289
-
-36
-
-400
-
 4.5 Ausstattung der Bauten und Anlagen
 § 106
 Abstellplätze
@@ -1900,7 +1888,17 @@ Die Gemeinde erlässt ein Ersatzabgabereglement.
 3
 Die Baubewilligungsbehörde bestimmt in der Baubewilligung den Normalbedarf, eine allfällige Reduktion sowie die entsprechende Ersatzabgabe nach
 Massgabe des Ersatzabgabereglementes.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0289
+
+36
+
+400
+
 4
+
 Die Ersatzabgabe wird mit der Rechtskraft der Baubewilligung fällig. Ihr Ertrag
 ist zweckgebunden zu verwenden für die Erschliessung, den Bau, den Unterhalt sowie den Betrieb von öffentlichen Parkplätzen oder von privaten Parkplätzen, die der Öffentlichkeit zur Verfügung stehen. Die Ersatzabgabe kann innert
 5 Jahren zurückgefordert werden, wenn die notwendigen Abstellplätze nachträglich erstellt werden.
@@ -1911,17 +1909,7 @@ Behindertengerechte Bauweise
 1
 Bauten und Anlagen mit Publikumsverkehr und öffentlichem Zugang sind so
 zu gestalten, dass ihre Benützung auch Behinderten möglich ist.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0289
-
-37
-
-400
-
 2
-
 In Mehrfamilienhäusern mit mehr als 6 Wohnungen sind die Wohnungen im
 Erdgeschoss, bei solchen mit Erschliessung durch Lift zum Teil auch in den
 Obergeschossen, so zu erstellen, dass eine Anpassung an die Bedürfnisse Behinderter möglich ist. Die Zugänge zu den Wohnungen und Nebenräumen sowie Aussenanlagen sind hindernisfrei (rollstuhlgängig) zu gestalten. In schwierigen topographischen Verhältnissen können Ausnahmen gestattet werden.
@@ -1942,6 +1930,15 @@ Bestehende zonenfremde Bauten und Anlagen
 Bestehende, rechtmässig erstellte, aber zonenfremd gewordene Bauten und
 Anlagen, namentlich für Dienstleistungen, Industrie und Gewerbe, dürfen erhalten, angemessen erweitert, umgebaut oder in ihrem Zweck teilweise geändert
 werden, wenn ihre Einwirkungen auf die Nachbarschaft gleich bleiben oder reduziert werden.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0289
+
+37
+
+400
+
 § 110
 Bestehende bauvorschriftswidrige Bauten und Anlagen
 1
@@ -1955,17 +1952,7 @@ Härtefall
 Die Baubewilligungsbehörde kann in Abwägung der öffentlichen und privaten
 Interessen Ausnahmen gestatten, wenn die Anwendung der allgemeinen Bauvorschriften bei der Veränderung bestehender oder beim Wiederaufbau zerstörter Bauten und Anlagen für die Bauherrschaft mit erheblichen Nachteilen
 verbunden ist.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0289
-
-38
-
-400
-
 2
-
 Vorbehalten bleiben die Ausnahmeregelungen im Rahmen der kantonalen
 und kommunalen Nutzungsplanung.
 § 112
@@ -2000,15 +1987,22 @@ d.
 um architektonisch und städtebaulich wertvolle Ortsteile zu erhalten;
 e.
 für Bauten innerhalb von Industrie- und Gewerbezonen, unter Berücksichtigung feuerpolizeilicher Gesichtspunkte;
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0289
+
+38
+
+400
+
 f.
+
 wenn auf der Nachbarparzelle bei Inkrafttreten dieses Gesetzes bereits
 ein Gebäude mit geringerem Abstand, als dieses Gesetz vorschreibt,
 steht;
 g.
 bei nachträglichen, energietechnisch bedingten Aussendämmungen;
-h.
-für unterirdische Einstellhallen und Garagen, welche das gewachsene
-Terrain geringfügig überragen.
+h. * für unterirdische Einstellhallen und Garagen, die das massgebende Terrain geringfügig überragen.
 2
 Die Baubewilligungsbehörde kann Ausnahmen von den Abstandsvorschriften
 für Stützmauern, Einfriedigungen, Abgrabungen und Aufschüttungen gestatten:
@@ -2016,16 +2010,7 @@ a.
 im Bereich öffentlicher Verkehrsflächen mit Zustimmung des Eigentümers;
 b.
 innerhalb von Industrie- und Gewerbezonen;
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0289
-
-400
-
-39
 c.
-
 im Interesse des Lärmschutzes, wenn Parzellen an gewerblich oder industriell genutzte Grundstücke anstossen.
 3
 Die Baubewilligungsbehörde kann für Garagen Ausnahmen vom Abstand zur
@@ -2053,7 +2038,17 @@ erlischt der Revers.1)
 Ausnahmebewilligungen für die Errichtung und Zweckänderung von Bauten
 und Anlagen ausserhalb der Bauzonen richten sich nach den Vorschriften des
 Bundesrechtes.
+1) Vom Bund genehmigt am 22. Juni 1998.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0289
+
+400
+
+39
 2
+
 Ausnahmen gemäss Artikel 24 d des Bundesgesetzes über die Raumplanung
 werden zugelassen.
 § 116 *
@@ -2066,19 +2061,7 @@ Zuständigkeit
 Ausnahmebewilligungen werden unter Vorbehalt der Zuständigkeitsregelung
 in der kantonalen Waldgesetzgebung von der Bau- und Umweltschutzdirektion
 erteilt.
-
-1) Vom Bund genehmigt am 22. Juni 1998.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0289
-
-40
-
-400
-
 2
-
 Baubewilligungen für zonenfremde Bauten und Anlagen ausserhalb der Bauzone dürfen erst erteilt werden, wenn die rechtskräftige Ausnahmebewilligung
 vorliegt.
 
@@ -2105,6 +2088,15 @@ Das Baubewilligungsverfahren bildet das Leitverfahren. Zuständig für die Koord
 3
 Erweist sich ein anderes Verfahren als Leitverfahren, hat die dafür zuständige
 Behörde die Verfahrenskoordination zu übernehmen.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0289
+
+40
+
+400
+
 6.2 Baubewilligung
 § 120
 Bewilligungserfordernis
@@ -2122,14 +2114,6 @@ Stützmauern, Abgrabungen und Aufschüttungen sowie bauliche Anlagen,
 die dem Lärmschutz dienen;
 e.
 Einfriedigungen, sofern die Gemeinden sie unter die Baubewilligungspflicht stellen;
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0289
-
-41
-
-400
-
 f.
 die Errichtung von Campingplätzen und das Aufstellen von Wohnwagen;
 g.
@@ -2157,7 +2141,17 @@ einen Vorentscheid ersucht werden. Der Regierungsrat regelt in der Verordnung di
 1
 Die Mobilfunkbetreiber informieren die Gemeinden und den Kanton jährlich
 über den aktuellen Stand der Netzplanung.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0289
+
+41
+
+400
+
 2
+
 Vor der Einreichung eines Baugesuches für eine Mobilfunkanlage ist der Mobilfunkbetreiber verpflichtet, bei der Standortgemeinde ein Vorabklärungsgesuch betreffend den Standort einzureichen. Die Gemeinde kann vom Mobilfunkbetreiber einen Vorschlag für einen Alternativstandort verlangen. Sie prüft
 den vorgesehenen Standort und bespricht mit dem Mobilfunkbetreiber von ihm
 vorgeschlagene Alternativstandorte. Die Gemeinde kann das Lufthygieneamt
@@ -2170,17 +2164,8 @@ Abweichen von den Plänen
 1
 Von den genehmigten Plänen darf nur mit Zustimmung der Baubewilligungsbehörde und nach Anhörung der Gemeinde und der betroffenen Nachbarschaft
 abgewichen werden.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0289
-
-400
-
-42
 2
-
 Bei erheblichen Abweichungen ist eine neue Baubewilligung erforderlich.
-
 § 123
 Haftung
 1
@@ -2210,6 +2195,14 @@ nicht fristgemäss ergänzt oder verbessert werden, tritt sie nicht ein.
 4
 Gesuche, die offensichtlich gegen zwingende öffentlichrechtliche Vorschriften
 verstossen, werden ohne Publikation und Auflage abgewiesen.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0289
+
+42
+
+400
+
 § 125
 Anwendbares Recht
 1
@@ -2227,17 +2220,7 @@ Gleichzeitig wird das Gesuch in der betreffenden Gemeinde während 10 Tagen
 2
 Gesuche, denen ein Umweltverträglichkeitsbericht beiliegt, werden während
 30 Tagen aufgelegt.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0289
-
-43
-
-400
-
 3
-
 Auf Gesuche für Bauvorhaben, die ausserhalb der Bauzonen liegen oder zusätzlich einer Rodungsbewilligung bedürfen, wird in der Publikation besonders
 hingewiesen.
 4
@@ -2266,7 +2249,17 @@ a.
 sie nicht innert Frist erhoben oder
 b.
 nicht innert Frist begründet wurden.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0289
+
+43
+
+400
+
 6
+
 Liegen privatrechtliche Einsprachen vor, tritt die Baubewilligungsbehörde darauf nicht ein und weist die Einsprecherin oder den Einsprecher an das Zivilgericht, welches den Baubeginn bis zur rechtskräftigen Erledigung der Klage untersagen kann.
 § 128
 Behandlungsdauer
@@ -2276,17 +2269,7 @@ Die Baubewilligungsbehörde sorgt für eine schnelle Abwicklung des Baubewilligu
 Dem Gesuchsteller oder der Gesuchstellerin werden eingegangene Einsprachen unverzüglich zur Kenntnis gebracht und spätestens 30 Tage nach Ablauf
 der Einsprachebegründungsfrist der Stand des Baubewilligungsverfahrens
 schriftlich mitgeteilt.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0289
-
-44
-
-400
-
 3
-
 Die Baubewilligungsbehörde lädt den Gesuchsteller oder die Gesuchstellerin
 ein, innert Frist Stellung zu nehmen. Sofern keine Stellungnahme innert Frist
 eingeht, kann die Baubewilligungsbehörde aufgrund der Aktenlage entscheiden.
@@ -2318,7 +2301,16 @@ Beginn der Bauarbeiten
 1
 Mit den Abbruch- oder Bauarbeiten darf erst begonnen werden, wenn die
 rechtskräftige Baubewilligung oder eine Teilbaubewilligung vorliegt.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0289
+
+44
+
+400
+
 2
+
 Ist ein Baugesuch eingereicht, so kann der Beginn der Bauarbeiten für die
 Baugrube und für einzelne Bauteile auf schriftlichen Antrag schon vor Erteilung
 der Baubewilligung gestattet werden, wenn nach dem Stand der Prüfung des
@@ -2326,15 +2318,6 @@ Baugesuchs gegen die Teilausführung keine Bedenken bestehen (Teilbaubewilligung
 3
 In der Baubewilligung können für die bereits genehmigten Teile des Bauvorhabens, auch wenn sie in Ausführung stehen oder bereits ausgeführt wurden,
 zusätzliche Anforderungen gestellt werden.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0289
-
-45
-
-400
-
 § 131
 Widerruf
 1
@@ -2362,6 +2345,15 @@ Baubewilligungsbehörde um ein Jahr verlängert werden.
 Wird der Bau nicht innert nützlicher Frist beendet, setzt die Baubewilligungsbehörde unter Androhung des Erlöschens der Baubewilligung eine Fertigstellungsfrist an.
 4
 Verstreicht die angesetzte Frist ungenutzt, erklärt die Baubewilligungsbehörde die Baubewilligung für erloschen und verfügt gleichzeitig über die Beseitigung schon erstellter Bauteile.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0289
+
+45
+
+400
+
 6.4 Beschwerdeverfahren
 § 133
 Beschwerderecht
@@ -2378,17 +2370,7 @@ Bei Bauvorhaben mit Umweltverträglichkeitsprüfung beträgt die Beschwerdefrist
 5
 Sofern Bundesrecht nichts anderes vorsieht, ist nur beschwerdeberechtigt,
 wer bereits im Einspracheverfahren mitgewirkt hat.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0289
-
-46
-
-400
-
 6
-
 Wird die Baubewilligung von der Gemeinde erteilt, ist die Bau- und Umweltschutzdirektion beschwerdeberechtigt.
 § 134
 Baurekurskommission
@@ -2414,7 +2396,17 @@ Gebühren
 1
 Für die Bewilligung von Bauten und Anlagen sowie für Zweckänderungen
 wird eine Gebühr bis 100'000 Fr. erhoben. Der Regierungsrat erlässt eine Gebührenordnung.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0289
+
+46
+
+400
+
 2
+
 Die Gebühr richtet sich nach Art und Umfang des Bauobjektes und den Prüfungskosten. Sie wird auch für Vorabklärungen erhoben. In besonders aufwendigen Verfahren oder bei Verfahren, welche eine Umweltverträglichkeitsprüfung erfordern, kann die Gebühr angemessen erhöht werden.
 3
 Die Baubewilligungsgebühr fällt zu 2 Dritteln an den Kanton und zu einem
@@ -2426,15 +2418,6 @@ der Gemeinde auf einen Viertel der Gebühr. Ist die Gemeinde für die Erteilung
 der Baubewilligung zuständig, erhält sie die Hälfte der Gebühr.
 5
 Die Bewilligungsgebühr wird auch für Bauvorhaben des Kantons, der Einwohner- und der Bürgergemeinden, der staatlich anerkannten Kirchen und ihren Gemeinden sowie des Kirchen- und Schulgutes erhoben.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0289
-
-47
-
-400
-
 § 136
 Strafen
 1
@@ -2460,6 +2443,15 @@ die Bau- und Umweltschutzdirektion bei Bauten und Anlagen ausserhalb
 der Bauzonen;
 b.
 die Baubewilligungsbehörde in allen anderen Fällen.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0289
+
+47
+
+400
+
 § 138
 Beseitigung und Ersatzvornahme
 1
@@ -2479,16 +2471,8 @@ Unterhaltspflichtigen an.
 Für die entstehenden Kosten steht dem Kanton bzw. der Gemeinde ohne Eintragung im Grundbuch ein gesetzliches Pfandrecht an der Liegenschaft zu, das
 allen anderen Pfandrechten vorgeht.
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0289
-
-400
-
-48
 7 Übergangs- und Schlussbestimmungen
 7.1 Übergangsbestimmungen
-
 § 139
 Übergangsbestimmungen
 1
@@ -2498,6 +2482,28 @@ für Gemeinden auf deren Gesuch hin erstrecken.
 2
 Die bei Inkrafttreten dieses Gesetzes hängigen Baugesuche werden nach
 dem neuen Recht, die hängigen Beschwerden nach dem alten Recht beurteilt.
+§ 139a * Übergangsbestimmungen der Änderung vom 22. Mai 2014 in
+Bezug auf die Umsetzung der Interkantonalen Vereinbarung
+über die Harmonisierung der Baubegriffe (IVHB)
+1
+Die Gemeinden müssen ihre Vorschriften innerhalb von 15 Jahren seit Inkrafttreten der mit der Übernahme der IVHB verbundenen Änderungen anpassen.
+2
+Der Regierungsrat kann diese Frist für Gemeinden auf deren Gesuch hin erstrecken.
+3
+Der Regierungsrat legt die notwendigen Anpassungen in der Verordnung vom
+27. Oktober 19981) zum Raumplanungs- und Baugesetz fest. Für diejenigen
+Gemeinden, die ihre Zonenvorschriften noch nicht an die IVHB angepasst haben, gilt weiterhin das bisherige Recht.
+
+1) GS 33.340, SGS 400.11
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0289
+
+48
+
+400
+
 7.2 Änderung bisherigen Rechts
 § 140
 Änderung des Verwaltungsverfahrensgesetzes
@@ -2521,23 +2527,29 @@ Das Gesetz vom 30. Mai 1911 6) über die Einführung des Zivilgesetzbuches
 (EG ZGB) wird wie folgt geändert: ...7)
 § 144
 
-1)
-2)
-3)
-4)
-5)
-6)
-7)
-
 Änderung des Gesetzes über das Gastgewerbe und den Kleinund Mittelhandel mit alkoholhaltigen Getränken (Wirtschaftsgesetz)
+1
+Das Gesetz vom 26. Februar 19598) über das Gastgewerbe und den Kleinund Mittelhandel mit alkoholhaltigen Getränken (Wirtschaftsgesetz) wird wie
+folgt geändert: ...9)
+§ 145
 
-GS 29.677, SGS 175
-GS 33.331
-GS 31.847, SGS 271
-GS 33.331
-GS 33.333
-GS 16.104, SGS 211
-GS 33.333
+Änderung des Gesetzes über den Wasserbau und die Nutzung
+der Gewässer
+1
+Das Gesetz vom 2. September 1974 10) über den Wasserbau und die Nutzung
+der Gewässer wird wie folgt geändert: ...11)
+
+1) GS 29.677, SGS 175
+2) GS 33.331
+3) GS 31.847, SGS 271
+4) GS 33.331
+5) GS 33.333
+6) GS 16.104, SGS 211
+7) GS 33.333
+8) GS 21.425, SGS 540
+9) GS 33.334
+10) GS 25.653, SGS 445
+11) GS 33.335
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -2547,106 +2559,85 @@ GS 33.0289
 
 49
 
-Das Gesetz vom 26. Februar 19591) über das Gastgewerbe und den Kleinund Mittelhandel mit alkoholhaltigen Getränken (Wirtschaftsgesetz) wird wie
-folgt geändert: ...2)
-1
-
-§ 145
-
-Änderung des Gesetzes über den Wasserbau und die Nutzung
-der Gewässer
-1
-Das Gesetz vom 2. September 1974 3) über den Wasserbau und die Nutzung
-der Gewässer wird wie folgt geändert: ...4)
 § 146
 Änderung des Umweltschutzgesetzes Basel-Landschaft
 1
-Das Umweltschutzgesetz Basel-Landschaft vom 27. Februar 1991 5) wird wie
-folgt geändert: ...6)
+Das Umweltschutzgesetz Basel-Landschaft vom 27. Februar 1991 1) wird wie
+folgt geändert: ...2)
 § 147
 
 Änderung des Gesetzes über die Erbschafts- und Schenkungssteuer
 1
-Das Gesetz vom 7. Januar 19807) über die Erbschafts- und Schenkungssteuer wird wie folgt geändert: ...8)
+Das Gesetz vom 7. Januar 19803) über die Erbschafts- und Schenkungssteuer wird wie folgt geändert: ...4)
 § 148
 
 Änderung des Gesetzes betreffend die Zivilprozessordnung
 (ZPO)
 1
-Das Gesetz vom 21. September 19619) betreffend die Zivilprozessordnung
-(ZPO) wird wie folgt geändert: ...10)
+Das Gesetz vom 21. September 19615) betreffend die Zivilprozessordnung
+(ZPO) wird wie folgt geändert: ...6)
 § 149
 
 Änderung des Gesetzes über die Organisation und die Verwaltung der Gemeinden (Gemeindegesetz)
 1
-Das Gesetz vom 28. Mai 1970 11) über die Organisation und die Verwaltung
-der Gemeinden (Gemeindegesetz) wird wie folgt geändert: ... 12)
+Das Gesetz vom 28. Mai 19707) über die Organisation und die Verwaltung der
+Gemeinden (Gemeindegesetz) wird wie folgt geändert: ...8)
 § 150
 Änderung des Strassengesetzes
 1
-Das Strassengesetz vom 24. März 198613) wird wie folgt geändert: ...14)
-
-1) GS 21.425, SGS 540
-2) GS 33.334
-3) GS 25.653, SGS 445
-4) GS 33.335
-5) GS 30.787, SGS 780
-6) GS 33.335
-7) GS 27.476, SGS 334
-8) GS 33.335
-9) GS 22.34, SGS 221
-10) GS 33.336
-11) GS 24.293, SGS 180
-12) GS 33.336
-13) GS 29.252, SGS 430
-14) GS 33.336
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0289
-
-400
-
-50
+Das Strassengesetz vom 24. März 19869) wird wie folgt geändert: ...10)
 § 151
 Änderung des Rheinhafengesetzes
 1
-Das Rheinhafengesetz vom 30. März 19921) wird wie folgt geändert: ...2)
+Das Rheinhafengesetz vom 30. März 199211) wird wie folgt geändert: ...12)
 7.3 Aufhebung bisherigen Rechts
-
 § 152
 Aufhebung bisherigen Rechts
 1
 Durch dieses Gesetz werden insbesondere aufgehoben:
 a.
-das Baugesetz vom 15. Juni 19673);
+das Baugesetz vom 15. Juni 196713);
 b.
-das Dekret vom 27. Januar 19694) zum Baugesetz vom 15. Juni 1967;
+das Dekret vom 27. Januar 196914) zum Baugesetz vom 15. Juni 1967;
+1) GS 30.787, SGS 780
+2) GS 33.335
+3) GS 27.476, SGS 334
+4) GS 33.335
+5) GS 22.34, SGS 221
+6) GS 33.336
+7) GS 24.293, SGS 180
+8) GS 33.336
+9) GS 29.252, SGS 430
+10) GS 33.336
+11) GS 31.323, SGS 421
+12) GS 33.338
+13) GS 23.607, SGS 400
+14) GS 24.22, SGS 400.1
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0289
+
+50
+
+400
+
 c.
-der Landratsbeschluss vom 13. März 1975 5) über das Verfahren bei
+
+der Landratsbeschluss vom 13. März 1975 1) über das Verfahren bei
 Schaffung neuer Verkaufsflächen;
+die Verordnung vom 24. Mai 19882) über das Bauen ausserhalb der Bauzonen.
+
 d.
-die Verordnung vom 24. Mai 19886) über das Bauen ausserhalb der Bauzonen.
+
 § 153
 Inkrafttreten
 1
-Der Regierungsrat bestimmt das Inkrafttreten dieses Gesetzes 7).
+Der Regierungsrat bestimmt das Inkrafttreten dieses Gesetzes 3).
 
-1)
-2)
-3)
-4)
-5)
-6)
-7)
-
-GS 31.323, SGS 421
-GS 33.338
-GS 23.607, SGS 400
-GS 24.22, SGS 400.1
-GS 25.791, SGS 403
-GS 29.612, SGS 400.12
-Vom Regierungsrat am 27. Oktober 1998 auf den 1. Januar 1999 in Kraft gesetzt.
+1) GS 25.791, SGS 403
+2) GS 29.612, SGS 400.12
+3) Vom Regierungsrat am 27. Oktober 1998 auf den 1. Januar 1999 in Kraft gesetzt.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -2967,6 +2958,86 @@ geändert
 
 GS 38.257
 
+22.05.2014
+
+01.01.2015
+
+§ 18 Abs. 3
+
+geändert
+
+GS 2014.105
+
+22.05.2014
+
+01.01.2015
+
+§ 50 Abs. 1
+
+geändert
+
+GS 2014.105
+
+22.05.2014
+
+01.01.2015
+
+§ 89 Abs. 1
+
+geändert
+
+GS 2014.105
+
+22.05.2014
+
+01.01.2015
+
+§ 90 Abs. 1
+
+geändert
+
+GS 2014.105
+
+22.05.2014
+
+01.01.2015
+
+§ 90 Abs. 2
+
+geändert
+
+GS 2014.105
+
+22.05.2014
+
+01.01.2015
+
+§ 91 Abs. 1
+
+geändert
+
+GS 2014.105
+
+22.05.2014
+
+01.01.2015
+
+§ 96 Abs. 1
+
+geändert
+
+GS 2014.105
+
+22.05.2014
+
+01.01.2015
+
+§ 113 Abs. 1, lit. h.
+
+geändert
+
+GS 2014.105
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.0289
@@ -2974,6 +3045,53 @@ GS 33.0289
 400
 
 52
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+22.05.2014
+
+01.01.2015
+
+§ 139a
+
+eingefügt
+
+GS 2014.105
+
+22.05.2014
+
+01.01.2015
+
+Anhang 1
+
+Name und Inhalt geändert
+
+GS 2014.105
+
+22.05.2014
+
+01.01.2015
+
+Anhang 2
+
+eingefügt
+
+GS 2014.105
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0289
+
+400
+
+53
 
 Änderungstabelle - Nach Artikel
 Element
@@ -3056,6 +3174,16 @@ geändert
 
 GS 35.302
 
+§ 18 Abs. 3
+
+22.05.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.105
+
 § 31 Abs. 2, lit. a.
 
 16.10.2008
@@ -3075,6 +3203,16 @@ GS 36.889
 geändert
 
 GS 35.302
+
+§ 50 Abs. 1
+
+22.05.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.105
 
 § 51 Abs. 1
 
@@ -3126,6 +3264,56 @@ geändert
 
 GS 35.302
 
+§ 89 Abs. 1
+
+22.05.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.105
+
+§ 90 Abs. 1
+
+22.05.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.105
+
+§ 90 Abs. 2
+
+22.05.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.105
+
+§ 91 Abs. 1
+
+22.05.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.105
+
+§ 96 Abs. 1
+
+22.05.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.105
+
 § 97 Abs. 5
 
 05.02.2004
@@ -3155,6 +3343,16 @@ GS 37.37
 eingefügt
 
 GS 38.256
+
+§ 113 Abs. 1, lit. h.
+
+22.05.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.105
 
 § 113 Abs. 4
 
@@ -3290,6 +3488,53 @@ GS 36.889
 
 GS 33.0289
 
+400
+
+54
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+§ 139a
+
+22.05.2014
+
+01.01.2015
+
+eingefügt
+
+GS 2014.105
+
+Anhang 1
+
+22.05.2014
+
+01.01.2015
+
+Name und Inhalt geändert
+
+GS 2014.105
+
+Anhang 2
+
+22.05.2014
+
+01.01.2015
+
+eingefügt
+
+GS 2014.105
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0289
+
 Erlasstitel
 
 Raumplanungs- und Baugesetz (RBG)
@@ -3319,6 +3564,14 @@ GS-Nr.
 In Kraft seit
 
 Bemerkungen
+
+22.05.2014
+
+2014.105
+
+01.01.2015
+
+Landratsgeschäft 2013/139
 
 27.06.2013
 
@@ -3405,3 +3658,43 @@ Landratsgeschäft 2003/182
 01.04.2002
 
 Landratsgeschäft 2000/090
+
+IVHB - Anhang 12: Skizzen
+
+Seite 10
+
+A
+
+G
+
+Baulinie tritt an Stelle
+der Abstandsvorschrift
+A
+
+Grenzabstand
+
+G
+
+Gebudeabstand
+mindestens einzuhaltender Grenzabstand
+Baulinie
+Fassadenlinie
+Parzellengrenze
+
+Zu §§ 90, 91 und 96 RBG IVHB: Abstnde und Abstandsbereiche
+
+Av
+Av
+
+Av
+Av
+
+Abstandsvorschrift
+bebaubarer Bereich
+Baulinie
+Parzellengrenze
+
+Baulinie tritt an Stelle
+der Abstandsvorschrift
+
+Zu §§ 90, 91 und 96 RBG IVHB: bebaubarer Bereich
