@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "196"
 title: "Verfassung der Römisch-katholischen Landeskirche des Kantons Basel-Landschaft"
 lang: "de"
-version: "2013-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/196/versions/3977/show_as_json"
+version: "2015-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/196/versions/3982/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2918"
 format: "lexwork"
 ---
@@ -13,9 +13,13 @@ format: "lexwork"
 
 Verfassung<br>der Römisch-katholischen Landeskirche des Kantons Basel-Landschaft
 
-Vom 10.02.1976 (Stand 01.01.2013)
+Vom 10.02.1976 (Stand 01.01.2015)
 
-Die römisch-katholischen Einwohnerinnen und Einwohner des Kantons Basel-Landschaft geben sich, im Vertrauen auf Gott, in der Absicht, im Kanton Voraussetzungen für eine lebendige Kirche zum Wohl der Menschen zu schaffen, in Mitverantwortung für die Bedürfnisse der Kirche im Bistum und in der Schweiz sowie für die Weltkirche, im Bewusstsein, dass die Umsetzung der Menschenrechte auch im kirchlichen Bereich zukunftsweisend ist, im Willen, die je eigenen kirchlichen und staatskirchenrechtlichen Zuständigkeiten zu beachten und mit den kirchlichen Organen einvernehmlich zusammenzuarbeiten, im Rahmen des kirchlichen und des staatlichen Rechts, folgende Verfassung: \*
+Die römisch-katholischen Einwohnerinnen und Einwohner des Kantons Basel-Landschaft geben sich,
+
+im Vertrauen auf Gott, in der Absicht, im Kanton Voraussetzungen für eine lebendige Kirche zum Wohl der Menschen zu schaffen, in Mitverantwortung für die Bedürfnisse der Kirche im Bistum und in der Schweiz sowie für die Weltkirche, im Bewusstsein, dass die Umsetzung der Menschenrechte auch im kirchlichen Bereich zukunftsweisend ist, im Willen, die je eigenen kirchlichen und staatskirchenrechtlichen Zuständigkeiten zu beachten und mit den kirchlichen Organen einvernehmlich zusammenzuarbeiten, im Rahmen des kirchlichen und des staatlichen Rechts, \*
+
+folgende Verfassung:
 
 # 1 Allgemeines
 
@@ -25,7 +29,7 @@ Die römisch-katholischen Einwohnerinnen und Einwohner des Kantons Basel-Landsch
 
 <sup>1</sup> Die Römisch-katholische Landeskirche des Kantons Basel-Landschaft ist die staatskirchenrechtliche Organisation der römisch-katholischen Einwohnerinnen und Einwohner sowie der römisch-katholischen Kirchgemeinden des Kantons Basel-Landschaft. \*
 
-<sup>2</sup> Sie ist als anerkannte Landeskirche eine öffentlich-rechtliche Körperschaft mit eigener Rechtspersönlichkeit (Kantonsverfassung § 136 Absatz 2) und hat ihren Sitz in Arlesheim. \*
+<sup>2</sup> Sie ist als anerkannte Landeskirche eine öffentlich-rechtliche Körperschaft mit eigener Rechtspersönlichkeit (Kantonsverfassung § 136 Abs. 2[^1]) und hat ihren Sitz in Arlesheim. \*
 
 <sup>3</sup> ... \*
 
@@ -37,13 +41,13 @@ Die römisch-katholischen Einwohnerinnen und Einwohner des Kantons Basel-Landsch
 
 ###### § 3 \* Die Kirchgemeinden
 
-<sup>1</sup> Die Kirchgemeinden sind öffentlich-rechtliche Körperschaften mit eigener Rechtspersönlichkeit (Kantonsverfassung § 139 Absatz 2). Sie ordnen ihre Angelegenheiten im Rahmen dieser Verfassung und der landeskirchlichen Verordnung selbständig.
+<sup>1</sup> Die Kirchgemeinden sind öffentlich-rechtliche Körperschaften mit eigener Rechtspersönlichkeit (Kantonsverfassung § 139 Abs. 2[^2]). Sie ordnen ihre Angelegenheiten im Rahmen dieser Verfassung und der landeskirchlichen Verordnung selbständig.
 
 ###### § 4 Zugehörigkeit
 
-<sup>1</sup> Der Landeskirche gehören alle römisch-katholischen Einwohnerinnen und Einwohner des Kantons Basel-Landschaft an, sofern sie nicht durch schriftliche Erklärung beim Präsidium der Kirchgemeinde die Nichtzugehörigkeit oder den Austritt aus der Landeskirche erklärt haben (Kirchengesetz § 3). \*
+<sup>1</sup> Der Landeskirche gehören alle römisch-katholischen Einwohnerinnen und Einwohner des Kantons Basel-Landschaft an, sofern sie nicht durch schriftliche Erklärung beim Präsidium der Kirchgemeinde die Nichtzugehörigkeit oder den Austritt aus der Landeskirche erklärt haben (Kirchengesetz § 3[^3]). \*
 
-<sup>2</sup> Die Angehörigen der Landeskirche gehören zum Bistum Basel[^1]. \*
+<sup>2</sup> Die Angehörigen der Landeskirche gehören zum Bistum Basel.[^4] \*
 
 <sup>3</sup> Einer Kirchgemeinde gehören alle römisch-katholischen Einwohnerinnen und Einwohner im Gebiet der Einwohnergemeinden an, welche die Kirchgemeinde umfasst. \*
 
@@ -51,7 +55,7 @@ Die römisch-katholischen Einwohnerinnen und Einwohner des Kantons Basel-Landsch
 
 <sup>1</sup> Das Stimm- und Wahlrecht besitzen alle Angehörigen der Landeskirche, die das 16. Altersjahr vollendet haben und nicht wegen dauernder Urteilsunfähigkeit unter umfassender Beistandschaft stehen oder durch eine vorsorgebeauftragte Person vertreten werden.
 
-<sup>2</sup> Die Abstimmungen und Wahlen erfolgen in der Landeskirche und in den Kirchgemeinden sinngemäss nach den Bestimmungen der kantonalen Gesetzgebung über die politischen Rechte[^2], sofern diese Verfassung und landeskirchliche Verordnungen nicht etwas anderes bestimmen.
+<sup>2</sup> Die Abstimmungen und Wahlen erfolgen in der Landeskirche und in den Kirchgemeinden sinngemäss nach den Bestimmungen der kantonalen Gesetzgebung über die politischen Rechte[^5], sofern diese Verfassung und landeskirchliche Verordnungen nicht etwas anderes bestimmen.
 
 ## 1.2 Organisatorisches
 
@@ -69,32 +73,32 @@ Die römisch-katholischen Einwohnerinnen und Einwohner des Kantons Basel-Landsch
 
 <sup>3</sup> Dem Landeskirchenrat und der Rekurskommission können nicht angehören:
 
-- a. Personen, die mit der Landeskirche in einem Anstellungs oder Besoldungsvertragsverhältnis stehen,
-- b. der juristische Sekretär oder die juristische Sekretärin der Rekurskommission,
-- c. gewählte Mitglieder eines Kirchgemeinderates,
-- d. Mitglieder von gemeinsamen Kommissionen mehrerer Kirchgemeinden mit eigenen Entscheidungsbefugnissen,
-- e. Mitglieder der Organe von Zweckverbänden mit eigenen Entscheidungsbefugnissen,
+- a. Personen, die mit der Landeskirche in einem Anstellungs- oder Besoldungsvertragsverhältnis stehen;
+- b. der juristische Sekretär oder die juristische Sekretärin der Rekurskommission;
+- c. gewählte Mitglieder eines Kirchgemeinderats;
+- d. Mitglieder von gemeinsamen Kommissionen mehrerer Kirchgemeinden mit eigenen Entscheidungsbefugnissen;
+- e. Mitglieder der Organe von Zweckverbänden mit eigenen Entscheidungsbefugnissen;
 - f. Mitglieder des Kontrollorgans einer Kirchgemeinde oder eines Zweckverbands.
 
-<sup>4</sup> Die Ausschlussgründe gemäss Absatz 3 Buchstaben a und c-f gelten auch für den juristischen Sekretär oder die juristische Sekretärin der Rekurskommission.
+<sup>4</sup> Die Ausschlussgründe gemäss Abs. 3 Bst. a und c–f gelten auch für den juristischen Sekretär oder die juristische Sekretärin der Rekurskommission.
 
 ###### § 7 Amtsdauer
 
 <sup>1</sup> Die Behörden der Landeskirche und der Kirchgemeinden werden auf 4 Jahre gewählt. \*
 
-<sup>2</sup> Während der Amtsperiode frei werdende Sitze und Stellen werden gemäss den Bestimmungen der kantonalen Gesetzgebung über die politischen Rechte[^3] für den Rest der Amtsperiode besetzt, sofern nicht besondere landeskirchliche Vorschriften bestehen. \*
+<sup>2</sup> Während der Amtsperiode frei werdende Sitze und Stellen werden gemäss den Bestimmungen der kantonalen Gesetzgebung über die politischen Rechte[^6] für den Rest der Amtsperiode besetzt, sofern nicht besondere landeskirchliche Vorschriften bestehen. \*
 
 ###### § 8 \* Verantwortlichkeit
 
-<sup>1</sup> Die Mitglieder der Behörden, die Angestellten und die Seelsorgenden sind für ihre Amtsführung verantwortlich. Die Bestimmungen der kantonalen Gesetzgebung über die Haftung des Kantons und der Gemeinden[^4] gelten sinngemäss.
+<sup>1</sup> Die Mitglieder der Behörden, die Angestellten und die Seelsorgenden sind für ihre Amtsführung verantwortlich. Die Bestimmungen der kantonalen Gesetzgebung über die Haftung des Kantons und der Gemeinden[^7] gelten sinngemäss.
 
 ###### § 9 \* Amtsgelübde
 
-<sup>1</sup> Vor Antritt ihres Amtes geloben die Behördenmitglieder der Landeskirche vor der Synode, die Kirchgemeindepräsidentinnen und Kirchgemeindepräsidenten vor dem Landeskirchenrat, die Verfassung und die Erlasse der Landeskirche zu beachten und die Pflichten ihres Amtes gewissenhaft zu erfüllen.
+<sup>1</sup> Vor Antritt ihres Amts geloben die Behördenmitglieder der Landeskirche vor der Synode, die Kirchgemeindepräsidentinnen und Kirchgemeindepräsidenten vor dem Landeskirchenrat, die Verfassung und die Erlasse der Landeskirche zu beachten und die Pflichten ihres Amts gewissenhaft zu erfüllen.
 
 ###### § 10 \* Angestellte
 
-<sup>1</sup> Angestellte der Landeskirche, der Kirchgemeinden und eines Zweckverbandes gemäss § 45b sind die aufgrund eines Arbeitsvertrages für die Landeskirche, für die Kirchgemeinden und für die Zweckverbände tätigen Personen.
+<sup>1</sup> Angestellte der Landeskirche, der Kirchgemeinden und eines Zweckverbandes gemäss § 45b sind die aufgrund eines Arbeitsvertrags für die Landeskirche, für die Kirchgemeinden und für die Zweckverbände tätigen Personen.
 
 ###### § 11 Publikationsorgane
 
@@ -113,18 +117,20 @@ Die römisch-katholischen Einwohnerinnen und Einwohner des Kantons Basel-Landsch
 <sup>1</sup> Der Landeskirche obliegen insbesondere folgende Aufgaben:
 
 - a. Sie vertritt die konfessionellen Anliegen der römisch-katholischen Bevölkerung gegenüber staatlichen und kirchlichen Behörden.
+- a.<sup>bis</sup> \* In gegenseitigem Respekt und unter Wahrung der je eigenen Zuständigkeitskompetenzen pflegt sie den Dialog mit den zuständigen, kirchlichen Organen und unterbreitet ihnen dabei auch Anliegen der römisch-katholischen Bevölkerung
+- a.<sup>ter</sup> \* In diesem Rahmen unterbreitet sie das Anliegen – auch bei der Weiterentwicklung des kirchlichen Rechts –, dass Veränderungen insbesondere in Bezug auf die gleichberechtigte Zulassung zum Priesteramt, unabhängig von Zivilstand und Geschlecht, ermöglicht werden.
 - b. Sie unterstützt in ihrem Gebiet die kirchlichen Organe bei der Erfüllung seelsorglicher Aufgaben und fördert damit verbundene soziale und karitative Werke.
 - c. \* Sie leistet Beiträge an das Bistum Basel zur Erfüllung seiner Aufgaben.
 - d. Sie arbeitet mit landeskirchlichen Organisationen anderer Kantone zusammen.
-- d <sup>bis</sup>. Sie ist Mitglied der gesamtschweizerischen Vereinigung der landeskirchlichen Organisationen römischkatholischer Konfession[^5].
+- d <sup>bis</sup>. Sie ist Mitglied der gesamtschweizerischen Vereinigung der landeskirchlichen Organisationen römischkatholischer Konfession[^8].
 - e. Sie fördert die ökumenischen Bestrebungen.
-- f. Sie kann gemäss ihren finanziellen Möglichkeiten seelsorgliche, soziale und karitative Werke auch ausserhalb ihres Gebietes unterstützen, soweit dadurch die Erfüllung eigentlicher landeskirchlicher Aufgaben nicht beeinträchtigt wird.
+- f. Sie kann gemäss ihren finanziellen Möglichkeiten seelsorgliche, soziale und karitative Werke auch ausserhalb ihres Gebiets unterstützen, soweit dadurch die Erfüllung eigentlicher landeskirchlicher Aufgaben nicht beeinträchtigt wird.
 
 ###### § 14 \* Finanzen
 
-<sup>1</sup> Zur Erfüllung ihrer Aufgaben stehen der Landeskirche die Beiträge des Kantons und ihr Anteil an den Steuern der juristischen Personen zur Verfügung[^6].
+<sup>1</sup> Zur Erfüllung ihrer Aufgaben stehen der Landeskirche die Beiträge des Kantons und ihr Anteil an den Steuern der juristischen Personen zur Verfügung.[^9]
 
-<sup>2</sup> Die Erhebung einer Kirchensteuer von den natürlichen Personen steht ausschliesslich den Kirchgemeinden zu[^7].
+<sup>2</sup> Die Erhebung einer Kirchensteuer von den natürlichen Personen steht ausschliesslich den Kirchgemeinden zu.[^10]
 
 ## 2.2 Organisation
 
@@ -134,11 +140,11 @@ Die römisch-katholischen Einwohnerinnen und Einwohner des Kantons Basel-Landsch
 
 <sup>1</sup> Oberstes Organ der Landeskirche ist die Gesamtheit der Stimmberechtigten. Sie entscheiden durch Abstimmung an der Urne.
 
-<sup>2</sup> Die zu selbständigen Entscheiden befugten Behörden sind \*
+<sup>2</sup> Die zu selbständigen Entscheiden befugten Behörden sind: \*
 
-- a. die Synode,
-- b. der Landeskirchenrat,
-- c. die durch Verordnung eingesetzten Spezialbehörden,
+- a. die Synode;
+- b. der Landeskirchenrat;
+- c. die durch Verordnung eingesetzten Spezialbehörden;
 - d. die Rekurskommission.
 
 <sup>3</sup> Kontrollorgan der Landeskirche ist die Prüfungskommission.
@@ -155,10 +161,10 @@ Die römisch-katholischen Einwohnerinnen und Einwohner des Kantons Basel-Landsch
 
 <sup>2</sup> Sie besteht aus 94 Abgeordneten, und zwar aus: \*
 
-- a. \* 7 Abgeordneten, die von der Pastoralkonferenz aus ihrer Mitte gewählt werden.
-- b. 87 Abgeordnete, die von der Kirchgemeindeversammlung gewählt werden, wobei jede Kirchgemeinde mindestens eine abgeordnete Person stellt.
-- c. \* Bei Kirchgemeinden mit mehr als einer Vertretung muss mindestens eine abgeordnete Person als gewähltes Mitglied dem Kirchgemeinderat angehören.
-- d. \* Die durch die Kirchgemeinden gewählten Personen dürfen nicht pastorale Funktionen ausüben.
+- a. \* 7 Abgeordneten, die von der Pastoralkonferenz aus ihrer Mitte gewählt werden;
+- b. 87 Abgeordneten, die von der Kirchgemeindeversammlung gewählt werden, wobei jede Kirchgemeinde mindestens 1 abgeordnete Person stellt;
+- c. \* bei Kirchgemeinden mit mehr als 1 Vertretung muss mindestens 1 abgeordnete Person als gewähltes Mitglied dem Kirchgemeinderat angehören;
+- d. \* die durch die Kirchgemeinden gewählten Personen dürfen nicht pastorale Funktionen ausüben.
 
 ###### § 17 Wahl
 
@@ -166,7 +172,7 @@ Die römisch-katholischen Einwohnerinnen und Einwohner des Kantons Basel-Landsch
 
 <sup>2</sup> Massgebend für die Verteilung der Abgeordneten auf die Kirchgemeinden ist die Zahl der römisch-katholischen Personen gemäss der kantonalen Bevölkerungsstatistik (Fortschreibung). \*
 
-<sup>3</sup> Die Zahl der Abgeordneten einer Kirchgemeinde wird wie folgt errechnet: Die Zahl der römisch-katholischen Personen im Kanton wird durch die Zahl der Abgeordneten gemäss § 16 Buchstabe b geteilt. Die Zahl der römisch-katholischen Personen in der Kirchgemeinde geteilt durch diesen Quotienten ergibt die Zahl der Abgeordneten der Kirchgemeinde. \*
+<sup>3</sup> Die Zahl der Abgeordneten einer Kirchgemeinde wird wie folgt errechnet: Die Zahl der römisch-katholischen Personen im Kanton wird durch die Zahl der Abgeordneten gemäss § 16 Abs. 2 Bst. b geteilt. Die Zahl der römisch-katholischen Personen in der Kirchgemeinde geteilt durch diesen Quotienten ergibt die Zahl der Abgeordneten der Kirchgemeinde. \*
 
 <sup>4</sup> Wenn auf diese Weise die volle Zahl der Abgeordneten nicht erreicht wird, fallen die restlichen Mandate jenen Kirchgemeinden zu, welche bei der letzten Teilung den grössten Rest aufweisen.
 
@@ -178,44 +184,44 @@ Die römisch-katholischen Einwohnerinnen und Einwohner des Kantons Basel-Landsch
 
 <sup>1</sup> Die Synode tritt im März nach Beginn der neuen Amtsperiode zu ihrer konstituierenden Sitzung zusammen. Sie wird durch den Landeskirchenrat einberufen.
 
-<sup>2</sup> Das Präsidium des bisherigen Landeskirchenrates hat den Vorsitz, bis die Konstituierung vollzogen ist. \*
+<sup>2</sup> Das Präsidium des bisherigen Landeskirchenrats hat den Vorsitz, bis die Konstituierung vollzogen ist. \*
 
 <sup>3</sup> Nach Erwahrung der Wahlen bestimmt die Synode aus ihrer Mitte für ihre Amtsperiode ein Büro. Die Geschäftsordnung regelt die Zusammensetzung, die Befugnisse und Obliegenheiten. \*
 
 ###### § 19 Sitzungen
 
-<sup>1</sup> Die Synode tagt ordentlicherweise jährlich zweimal, ausserordentlicherweise auf Begehren des Landeskirchenrates oder auf schriftliches Verlangen von 15 Abgeordneten unter Angabe der zu behandelnden Geschäfte.
+<sup>1</sup> Die Synode tagt ordentlicherweise jährlich 2-mal, ausserordentlicherweise auf Begehren des Landeskirchenrats oder auf schriftliches Verlangen von 15 Abgeordneten unter Angabe der zu behandelnden Geschäfte.
 
-<sup>2</sup> Sie ist beschlussfähig, wenn mindestens die Hälfte der Abgeordneten anwesend ist
+<sup>2</sup> Sie ist beschlussfähig, wenn mindestens die Hälfte der Abgeordneten anwesend ist.
 
 <sup>3</sup> Die Verhandlungen der Synode sind öffentlich, sofern nichts anderes beschlossen wird.
 
 <sup>4</sup> An der Sitzung der Synode nehmen teil: \*
 
-- a. die Mitglieder des Landeskirchenrates mit beratender Stimme und Antragsrecht,
-- b. der Verwalter oder die Verwalterin mit beratender Stimme,
-- c. eine vom Bischof bezeichnete Vertretung[^8] mit beratender Stimme.
+- a. die Mitglieder des Landeskirchenrats mit beratender Stimme und Antragsrecht;
+- b. der Verwalter oder die Verwalterin mit beratender Stimme;
+- c. eine vom Bischof bezeichnete Vertretung[^11] mit beratender Stimme.
 
 ###### § 20 \* Rechte und Pflichten
 
 <sup>1</sup> Die Synode hat folgende Rechte und Pflichten:
 
-- a. Erwahrung der Wahlen in die Synode sowie der landeskirchlichen Abstimmungen,
-- b. Erlass der Geschäftsordnung,
-- c. Erlass der Verordnungen und Beschlüsse unter Vorbehalt des fakultativen Referendums,
-- d. \* Oberaufsicht über die übrigen Behörden und über die Verwaltung,
-- e. Beschluss über den jährlichen Voranschlag der Landeskirche, der Stiftungen und der Fonds,
-- f. \* Genehmigung der jährlichen Rechnungen und Jahresberichte,
-- g. Verkauf und Verpfändung von Eigentum der Landeskirche,
-- h. Aufnahme und Erneuerung von Anleihen,
-- i. \* Beschluss über neue einmalige oder wiederkehrende Ausgaben; Ausgaben, die dem fakultativen Referendum unterstehen, beschliesst die Synode separat, ibis endgültiger Beschluss über die Beiträge an das Bistum Basel zur Erfüllung seiner Aufgaben,
-- k. \* Wahl des Landeskirchenrates, der Spezialbehörden, der Prüfungskommission, der Rekurskommission und beratender Kommissionen,
-- l. \* Festsetzung der Vergütungen an den Landeskirchenrat im jährlichen Voranschlag,
-- m. \* Wahl einer Person als Vertretung in die Diözesankonferenz,
-- n. \* Beschluss über die Revision der Verfassung,
+- a. Erwahrung der Wahlen in die Synode sowie der landeskirchlichen Abstimmungen;
+- b. Erlass der Geschäftsordnung;
+- c. Erlass der Verordnungen und Beschlüsse unter Vorbehalt des fakultativen Referendums;
+- d. \* Oberaufsicht über die übrigen Behörden und über die Verwaltung;
+- e. Beschluss über den jährlichen Voranschlag der Landeskirche, der Stiftungen und der Fonds;
+- f. \* Genehmigung der jährlichen Rechnungen und Jahresberichte;
+- g. Verkauf und Verpfändung von Eigentum der Landeskirche;
+- h. Aufnahme und Erneuerung von Anleihen;
+- i. \* Beschluss über neue einmalige oder wiederkehrende Ausgaben; Ausgaben, die dem fakultativen Referendum unterstehen, beschliesst die Synode separat; ibis endgültiger Beschluss über die Beiträge an das Bistum Basel zur Erfüllung seiner Aufgaben;
+- k. \* Wahl des Landeskirchenrats, der Spezialbehörden, der Prüfungskommission, der Rekurskommission und beratender Kommissionen;
+- l. \* Festsetzung der Vergütungen an den Landeskirchenrat im jährlichen Voranschlag;
+- m. \* Wahl einer Person als Vertretung in die Diözesankonferenz;
+- n. \* Beschluss über die Revision der Verfassung;
 - o. \* Genehmigung von Verträgen mit dem Bistum, mit Kantonen und anderen landeskirchlichen Organisationen.
 
-<sup>1 <sup>bis</sup></sup> Die Synode regelt \*
+<sup>1 <sup>bis</sup></sup> Die Synode regelt: \*
 
 - a. die Besoldung der Seelsorgenden durch die Landeskirche und die Kirchgemeinden, insbesondere auch die Ferien, die Leistungen bei Militärdienst, Krankheit und Unfall sowie das der sozialen Vorsorge dienende Versicherungswesen;
 - b. die Arbeitsverhältnisse und die Besoldung der Angestellten der Landeskirche.
@@ -226,7 +232,7 @@ Die römisch-katholischen Einwohnerinnen und Einwohner des Kantons Basel-Landsch
 
 ###### § 21 Fakultatives Referendum
 
-<sup>1</sup> Die allgemeinverbindlichen Verordnungen sowie die Beschlüsse der Synode, welche eine neue einmalige Ausgabe von mehr als 200'000 Fr. oder eine neue wiederkehrende Einzelausgabe von mehr als 20'000 Fr. zur Folge haben, unterstehen dem fakultativen Referendum. \*
+<sup>1</sup> Die allgemeinverbindlichen Verordnungen sowie die Beschlüsse der Synode, welche eine neue einmalige Ausgabe von mehr als CHF 200'000.– oder eine neue wiederkehrende Einzelausgabe von mehr als CHF 20'000.– zur Folge haben, unterstehen dem fakultativen Referendum. \*
 
 <sup>2</sup> Die landeskirchliche Abstimmung ist innert 8 Wochen seit der Veröffentlichung der Verordnung bzw. des Beschlusses von mindestens 500 Stimmberechtigten unterschriftlich beim Landeskirchenrat zu verlangen. \*
 
@@ -238,14 +244,14 @@ Die römisch-katholischen Einwohnerinnen und Einwohner des Kantons Basel-Landsch
 
 <sup>1</sup> Der Landeskirchenrat ist das oberste Vollzugs und Verwaltungsorgan der Landeskirche. Er vertritt sie nach aussen. \*
 
-<sup>2</sup> Er besteht aus 7 Mitgliedern \*
+<sup>2</sup> Er besteht aus 7 Mitgliedern: \*
 
-- a. 4 Personen, die nicht der Pastoralkonferenz angehören,
-- b. 3 Mitgliedern der Pastoralkonferenz..
+- a. 4 Personen, die nicht der Pastoralkonferenz angehören;
+- b. 3 Mitgliedern der Pastoralkonferenz.
 
 <sup>3</sup> Die Person, welche das Präsidium übernimmt, darf weder der Pastoralkonferenz angehören noch sonst im kirchlichen Dienst stehen. \*
 
-<sup>4</sup> Der Landeskirchenrat wird durch die Synode an ihrer konstituierenden Sitzung gewählt, wobei die Regionen nach Möglichkeit zu berücksichtigen sind. Wählbar sind die Stimmberechtigten der Landeskirche. Die Wahl des Präsidiums erfolgt in gesonderter Abstimmung aus der Mitte der gewählten Mitglieder des Landeskirchenrates. Im Übrigen konstituiert sich der Landeskirchenrat selbst. \*
+<sup>4</sup> Der Landeskirchenrat wird durch die Synode an ihrer konstituierenden Sitzung gewählt, wobei die Regionen nach Möglichkeit zu berücksichtigen sind. Wählbar sind die Stimmberechtigten der Landeskirche. Die Wahl des Präsidiums erfolgt in gesonderter Abstimmung aus der Mitte der gewählten Mitglieder des Landeskirchenrats. Im Übrigen konstituiert sich der Landeskirchenrat selbst. \*
 
 <sup>5</sup> Er ist beschlussfähig, wenn mindestens 4 Mitglieder anwesend sind. Die vorsitzende Person kann mitstimmen. Bei Stimmengleichheit gibt sie den Stichentscheid. \*
 
@@ -257,8 +263,8 @@ Die römisch-katholischen Einwohnerinnen und Einwohner des Kantons Basel-Landsch
 
 <sup>2</sup> An den Sitzungen des Landeskirchenrates nehmen teil: \*
 
-- a. der Verwalter oder die Verwalterin mit beratender Stimme und Antragsrecht,
-- b. regelmässig eine vom Bischof bezeichnete Vertretung[^9] mit beratender Stimme.
+- a. der Verwalter oder die Verwalterin mit beratender Stimme und Antragsrecht;
+- b. regelmässig eine vom Bischof bezeichnete Vertretung[^12] mit beratender Stimme.
 
 ###### § 24 \* Rechte und Pflichten
 
@@ -267,16 +273,16 @@ Die römisch-katholischen Einwohnerinnen und Einwohner des Kantons Basel-Landsch
 - a. Verwaltung des landeskirchlichen Vermögens und Sorge für die satzungsgemässe Verwendung der Fonds und Stiftungen;
 - b. Vorbereitung der Geschäfte (Berichte und Anträge) der Synode, namentlich der Voranschläge und Rechnungen, der Verordnungen und Beschlüsse;
 - c. Vollzug der Beschlüsse der Synode und Erlass von Ausführungsbestimmungen;
-- d. Beschluss über neue einmalige Ausgaben bis 50'000 Fr.; ausserhalb des Voranschlags können solche Ausgaben bis zu einem jährlichen Gesamtbetrag von 100'000 Fr. beschlossen werden;
-- e. Aufsicht über die Verwaltung und regelmässige Überprüfung ihrer Tätigkeit,
+- d. Beschluss über neue einmalige Ausgaben bis CHF 50'000.–; ausserhalb des Voranschlags können solche Ausgaben bis zu einem jährlichen Gesamtbetrag von CHF 100'000–. beschlossen werden;
+- e. Aufsicht über die Verwaltung und regelmässige Überprüfung ihrer Tätigkeit;
 - f. Wahl der landeskirchlichen Organe, soweit sie nicht durch Verfassung der Synode vorbehalten ist;
-- g. Abschluss der Besoldungsverträge mit den Seelsorgenden sowie der Arbeitsverträgen mit dem Verwalter oder der Verwalterin und anderen Angestellten der Landeskirche im Rahmen der Bestimmungen gemäss § 20 Absatz 1<sup>bis</sup>;
+- g. Abschluss der Besoldungsverträge mit den Seelsorgenden sowie der Arbeitsverträgen mit dem Verwalter oder der Verwalterin und anderen Angestellten der Landeskirche im Rahmen der Bestimmungen gemäss § 20 Abs. 1<sup>bis</sup>;
 - h. Festsetzung der Besoldung des Verwalters oder der Verwalterin, der Seelsorgenden und der anderen Mitarbeitenden im Dienste der Landeskirche im Rahmen der Verordnung;
 - i. Festsetzung der Vergütungen an die Spezialbehörden und Kommissionen;
 - k. \* ...
 - l. Genehmigung der Voranschläge, Rechnungen, Anleihen, Veräusserung und Verpfändung von Vermögen der Kirchgemeinden;
 - m. Genehmigung der Kirchgemeindeordnung und der Reglemente der Kirchgemeinden;
-- [[m<sup>bis</sup>.]] Genehmigung der Statuten von Zweckverbänden sowie von Verträgen über die Zusammenarbeit von Kirchgemeinden in bischöflich errichteten überpfarreilichen Seelsorgeräumen[^10];
+- [[m<sup>bis</sup>.]] Genehmigung der Statuten von Zweckverbänden sowie von Verträgen über die Zusammenarbeit von Kirchgemeinden in bischöflich errichteten überpfarreilichen Seelsorgeräumen[^13];
 - n. Anordnung der periodischen Wahlen der Landeskirche und der Kirchgemeinden;
 - o. Bestätigung der Wahl des Kirchgemeindepräsidiums, der Kirchgemeinderäte und der Pfarrer bzw. des Gemeindeleiters oder der Gemeindeleiterin;
 - p. Beschluss über die Wahlfähigkeit der Personen, die eine Pfarrei leiten, in Verbindung mit den kirchlichen Behörden;
@@ -287,17 +293,17 @@ Die römisch-katholischen Einwohnerinnen und Einwohner des Kantons Basel-Landsch
 
 <sup>1</sup> Der Landeskirchenrat übt die Aufsicht über die Kirchgemeinden aus.
 
-<sup>2</sup> Die Kirchgemeinden reichen die genehmigungs bzw. bestätigungsbedürftigen Akten unaufgefordert beim Landeskirchenrat ein.
+<sup>2</sup> Die Kirchgemeinden reichen die genehmigungs- bzw. bestätigungsbedürftigen Akten unaufgefordert beim Landeskirchenrat ein.
 
 <sup>3</sup> Die Organe der Kirchgemeinden gewähren dem Landeskirchenrat auf dessen begründetes Ersuchen hin Einsicht in die Akten und erteilen ihm die erforderlichen Auskünfte.
 
 <sup>4</sup> Der Landeskirchenrat kann seine Aufsicht durch folgende Massnahmen ausüben:
 
 - a. Erteilung verbindlicher Weisungen;
-- b. Nichtgenehmigung beziehungsweise Aufhebung von Beschlüssen und Verfügungen;
+- b. Nichtgenehmigung bzw. Aufhebung von Beschlüssen und Verfügungen;
 - c. Nichtbestätigung von Wahlen;
 - d. Kürzung oder Verweigerung des Finanzausgleichs;
-- e. Beschränkung oder Entzug der Selbstverwaltung sinngemäss nach den entsprechenden Bestimmungen der kantonalen Gemeindegesetzgebung[^11].
+- e. Beschränkung oder Entzug der Selbstverwaltung sinngemäss nach den entsprechenden Bestimmungen der kantonalen Gemeindegesetzgebung.[^14]
 
 ### 2.2.4 Spezialbehörden
 
@@ -311,7 +317,7 @@ Die römisch-katholischen Einwohnerinnen und Einwohner des Kantons Basel-Landsch
 
 ###### § 26 Funktion, Wahl
 
-<sup>1</sup> Die Prüfungskommission \*
+<sup>1</sup> Die Prüfungskommission: \*
 
 - a. prüft die Voranschläge und Rechnungen der Landeskirche;
 - b. prüft die Amtsberichte der landeskirchlichen Behörde;
@@ -390,7 +396,7 @@ Die römisch-katholischen Einwohnerinnen und Einwohner des Kantons Basel-Landsch
 - 32. Waldenburgertal mit Sitz in Oberdorf (umfassend die Einwohnergemeinden Arboldswil, Bennwil, Bretzwil, Hölstein, Lampenberg, Langenbruck, Lauwil, Liedertswil, Niederdorf, Oberdorf, Reigoldswil, Titterten und Waldenburg)
 - 33. Zwingen
 
-<sup>2</sup> Die Kirchgemeinden können nur durch Verfassungsänderung verändert werden (Kirchengesetz § 6 Absatz 2). Voraussetzung sind zustimmende Urnenentscheide der römisch-katholischen Einwohnerinnen und Einwohner der betroffenen Einwohner- und Kirchgemeinden.
+<sup>2</sup> Die Kirchgemeinden können nur durch Verfassungsänderung verändert werden (Kirchengesetz § 6 Abs. 2[^15]). Voraussetzung sind zustimmende Urnenentscheide der römisch-katholischen Einwohnerinnen und Einwohner der betroffenen Einwohner- und Kirchgemeinden.
 
 ###### § 29 Zweck
 
@@ -402,24 +408,24 @@ Die römisch-katholischen Einwohnerinnen und Einwohner des Kantons Basel-Landsch
 
 - a. Sie unterstützen die kirchlichen Organe in ihrer Tätigkeit und sorgen für die materiellen Grundlagen der örtlichen Seelsorge und der damit verbundenen sozialen Werke.
 - b. Sie arbeiten mit andern Kirchgemeinden zusammen und fördern die ökumenischen Bestrebungen.
-- c. Sie können im Rahmen des Voranschlages gemäss ihren finanziellen Möglichkeiten seelsorgerliche, soziale und karitative Werke ausserhalb ihres Gebietes unterstützen, soweit dadurch die Erfüllung ihrer eigentlichen Aufgaben nicht beeinträchtigt wird. Diese Beiträge dürfen jährlich 5% des Kirchensteuerertrages des Vorjahres nicht übersteigen.
-- d. Über maximal weitere 5% kann anlässlich der Genehmigung der Rechnung entschieden werden, sofern ein Mehrertrag und keine mittel- und langfristigen Schulden ausgewiesen werden.
+- c. Sie können im Rahmen des Voranschlags gemäss ihren finanziellen Möglichkeiten seelsorgerliche, soziale und karitative Werke ausserhalb ihres Gebiets unterstützen, soweit dadurch die Erfüllung ihrer eigentlichen Aufgaben nicht beeinträchtigt wird. Diese Beiträge dürfen jährlich 5 % des Kirchensteuerertrags des Vorjahres nicht übersteigen.
+- d. Über maximal weitere 5 % kann anlässlich der Genehmigung der Rechnung entschieden werden, sofern ein Mehrertrag und keine mittel- und langfristigen Schulden ausgewiesen werden.
 - e. Weitergehende Zuweisungen sind für den Finanzausgleich zwischen den Kirchgemeinden möglich.
-- f. Die Beschlüsse gemäss den Buchstaben d und e bedürfen der 2/3-Mehrheit der an der Kirchgemeindeversammlung anwesenden Stimmberechtigten.
+- f. Die Beschlüsse gemäss den Bst. d und e bedürfen der 2/3-Mehrheit der an der Kirchgemeindeversammlung anwesenden Stimmberechtigten.
 
 ###### § 31 \* Finanzen, Steuerrecht
 
 <sup>1</sup> Die finanziellen Bedürfnisse der Kirchgemeinden werden insbesondere gedeckt durch die Kirchensteuern der natürlichen Personen und durch die Finanzausgleichsbeiträge der Landeskirche.
 
-<sup>2</sup> Die Kirchgemeinden erheben von ihren Angehörigen eine Einkommens- und Vermögenssteuer in Prozenten der Staatssteuer (Kirchengesetz § 8 Buchstabe a und § 8a). Der Grundstückgewinn wird nicht besteuert.
+<sup>2</sup> Die Kirchgemeinden erheben von ihren Angehörigen eine Einkommens- und Vermögenssteuer in Prozenten der Staatssteuer (Kirchengesetz § 8 Bst. a und § 8a[^16]). Der Grundstückgewinn wird nicht besteuert.
 
 <sup>3</sup> Weitere Einzelheiten sowie den Finanzausgleich zwischen den Kirchgemeinden regelt eine landeskirchliche Verordnung.
 
 ###### § 32 \* Steuerverfahren
 
-<sup>1</sup> Die Kirchgemeindeversammlung legt den Steuerfuss anlässlich der Beratung des Voranschlages jährlich fest.
+<sup>1</sup> Die Kirchgemeindeversammlung legt den Steuerfuss anlässlich der Beratung des Voranschlags jährlich fest.
 
-<sup>2</sup> In Familien gemischter Konfessionszugehörigkeit wird die Kirchensteuer anteilmässig erhoben (Kirchengesetz § 8a Absatz 3).
+<sup>2</sup> In Familien gemischter Konfessionszugehörigkeit wird die Kirchensteuer anteilmässig erhoben (Kirchengesetz § 8a Abs. 3[^17]).
 
 <sup>3</sup> Wer aus der Landeskirche austritt, hat die Steuer bis und mit Vorjahr zu entrichten.
 
@@ -443,7 +449,7 @@ Die römisch-katholischen Einwohnerinnen und Einwohner des Kantons Basel-Landsch
 
 ###### § 35 Anwendbarkeit kantonalen Rechts
 
-<sup>1</sup> Soweit Verfassung und Verordnungen der Landeskirche nichts anderes bestimmen, gelten für die Organe der Kirchgemeinden sinngemäss die Bestimmungen des kantonalen Gemeindegesetzes[^12].
+<sup>1</sup> Soweit Verfassung und Verordnungen der Landeskirche nichts anderes bestimmen, gelten für die Organe der Kirchgemeinden sinngemäss die Bestimmungen des kantonalen Gemeindegesetzes.[^18]
 
 ###### § 36 \* Wahl, Amtsperiode
 
@@ -455,7 +461,7 @@ Die römisch-katholischen Einwohnerinnen und Einwohner des Kantons Basel-Landsch
 
 ###### § 37 \* Besoldung und Vergütungen
 
-<sup>1</sup> Die Kirchgemeindeversammlung entscheidet über die Schaffung von Stellen, den Besoldungsrahmen und die Vergütungen an die Organe. Vorbehalten bleiben die Vorschriften gemäss § 20 Absatz 1<sup>bis</sup> Buchstabe a und Absatz 1<sup>ter</sup>.
+<sup>1</sup> Die Kirchgemeindeversammlung entscheidet über die Schaffung von Stellen, den Besoldungsrahmen und die Vergütungen an die Organe. Vorbehalten bleiben die Vorschriften gemäss § 20 Abs. 1<sup>bis</sup> Bst. a und Abs. 1<sup>ter</sup>.
 
 ### 3.2.2 Die einzelnen Organe
 
@@ -469,17 +475,17 @@ Die römisch-katholischen Einwohnerinnen und Einwohner des Kantons Basel-Landsch
 
 ###### § 39 Fakultatives Referendum
 
-<sup>1</sup> Ein Beschluss der Kirchgemeindeversammlung wird der Urnenabstimmung unterstellt, wenn dies 1/10 der Stimmberechtigten innert 30 Tagen unterschriftlich verlangt. Bei mehr als 3000 Stimmberechtigten genügen 300 Unterschriften. Voranschlag, Steuersatz, Rechnungen und Wahlen sind dem Referendum nicht unterstellt.
+<sup>1</sup> Ein Beschluss der Kirchgemeindeversammlung wird der Urnenabstimmung unterstellt, wenn dies 1/10 der Stimmberechtigten innert 30 Tagen unterschriftlich verlangt. Bei mehr als 3'000 Stimmberechtigten genügen 300 Unterschriften. Voranschlag, Steuersatz, Rechnungen und Wahlen sind dem Referendum nicht unterstellt.
 
 ###### § 40 \* Der Kirchgemeinderat
 
-<sup>1</sup> Der Kirchgemeinderat besteht aus 5 - 7 Mitgliedern. In Kirchgemeinden mit mehreren Pfarreien kann die Mitgliederzahl erhöht werden. \*
+<sup>1</sup> Der Kirchgemeinderat besteht aus 5–7 Mitgliedern. In Kirchgemeinden mit mehreren Pfarreien kann die Mitgliederzahl erhöht werden. \*
 
-<sup>1<sup>bis</sup></sup> Der Pfarrer, der Gemeindeleiter oder die Gemeindeleiterin gehört dem Kirchgemeinderat von Amtes wegen an, wenn er oder sie in der Kirchgemeinde Wohnsitz hat. \*
+<sup>1<sup>bis</sup></sup> Der Pfarrer, der Gemeindeleiter oder die Gemeindeleiterin gehört dem Kirchgemeinderat von Amts wegen an, wenn er oder sie in der Kirchgemeinde Wohnsitz hat. \*
 
-<sup>1<sup>ter</sup></sup> Wenn der Pfarrer, der Gemeindeleiter oder die Gemeindeleiterin ausserhalb der Kirchgemeinde Wohnsitz hat, nimmt er oder sie an den Sitzungen des Kirchgemeinderates mit beratender Stimme und Antragsrecht teil. Er oder sie kann eine ständige Stellvertretung mit dieser Aufgabe betrauen. \*
+<sup>1<sup>ter</sup></sup> Wenn der Pfarrer, der Gemeindeleiter oder die Gemeindeleiterin ausserhalb der Kirchgemeinde Wohnsitz hat, nimmt er oder sie an den Sitzungen des Kirchgemeinderats mit beratender Stimme und Antragsrecht teil. Er oder sie kann eine ständige Stellvertretung mit dieser Aufgabe betrauen. \*
 
-<sup>2</sup> Der Kirchgemeinderat hält in der Regel jeden Monat eine Sitzung ab. Er ist auch einzuberufen, wenn es die Mehrheit der Mitglieder verlangt. \*
+<sup>2</sup> Der Kirchgemeinderat hält in der Regel jeden Monat 1 Sitzung ab. Er ist auch einzuberufen, wenn es die Mehrheit der Mitglieder verlangt. \*
 
 <sup>3</sup> Er ist beschlussfähig, wenn die Mehrheit der Mitglieder anwesend ist.
 
@@ -487,17 +493,17 @@ Die römisch-katholischen Einwohnerinnen und Einwohner des Kantons Basel-Landsch
 
 ###### § 41 \* Die Kirchgemeindepräsidentin/der Kirchgemeindepräsident
 
-<sup>1</sup> Die Kirchgemeindepräsidentin/der Kirchgemeindepräsident ist die Vorsteherin/ der Vorsteher der Kirchgemeinde und vorsitzende Person des Kirchgemeinderates. Sie oder er darf weder der Pastoralkonferenz angehören noch sonst im kirchlichen Dienst stehen. Sie oder er wird aus der Mitte der gewählten Mitglieder des Kirchgemeinderates durch die Kirchgemeindeversammlung gewählt.
+<sup>1</sup> Die Kirchgemeindepräsidentin/der Kirchgemeindepräsident ist die Vorsteherin/der Vorsteher der Kirchgemeinde und vorsitzende Person des Kirchgemeinderats. Sie oder er darf weder der Pastoralkonferenz angehören noch sonst im kirchlichen Dienst stehen. Sie oder er wird aus der Mitte der gewählten Mitglieder des Kirchgemeinderats durch die Kirchgemeindeversammlung gewählt.
 
 ###### § 42 \* Die Aktuarin/der Aktuar und die Kassierin/der Kassier
 
 <sup>1</sup> Jede Kirchgemeinde bezeichnet eine Aktuarin oder einen Aktuar und eine Kassierin oder einen Kassier. Die beiden Aufgaben können zusammengelegt werden. Näheres regelt die Kirchgemeindeordnung.
 
-<sup>2</sup> Durch Beschluss der Kirchgemeindeversammlung können diese Aufgaben je einem Mitglied des Kirchgemeinderates übertragen werden.
+<sup>2</sup> Durch Beschluss der Kirchgemeindeversammlung können diese Aufgaben je 1 Mitglied des Kirchgemeinderats übertragen werden.
 
 ###### § 43 \* Die Prüfungskommission
 
-<sup>1</sup> Kontrollorgan der Kirchgemeinde ist die aus 3-5 Mitgliedern bestehende Prüfungskommission, welche von der Kirchgemeindeversammlung gewählt wird.
+<sup>1</sup> Kontrollorgan der Kirchgemeinde ist die aus 3–5 Mitgliedern bestehende Prüfungskommission, welche von der Kirchgemeindeversammlung gewählt wird.
 
 <sup>2</sup> Obliegenheiten und Befugnisse der Prüfungskommission entsprechen jenen der Rechnungsprüfungs- und jenen der Geschäftsprüfungskommission der Einwohnergemeinde.
 
@@ -505,7 +511,7 @@ Die römisch-katholischen Einwohnerinnen und Einwohner des Kantons Basel-Landsch
 
 <sup>1</sup> Jede Kirchgemeinde bestellt aus den Stimmberechtigten mindestens 1 Wahlbüro von 3–5 Mitgliedern. Das Wahlbüro konstituiert sich selbst.
 
-<sup>2</sup> Das Wahlbüro hat die Abstimmungen und Wahlen der Landeskirche und der Kirchgemeinde nach dem Urnenverfahren gemäss den Anordnungen des Landeskirchenrates bzw. des Kirchgemeinderates durchzuführen. Für die Ausmittlung und Protokollierung der Ergebnisse gelten sinngemäss die Bestimmungen der kantonalen Gesetzgebung über die politischen Rechte[^13]. \*
+<sup>2</sup> Das Wahlbüro hat die Abstimmungen und Wahlen der Landeskirche und der Kirchgemeinde nach dem Urnenverfahren gemäss den Anordnungen des Landeskirchenrats bzw. des Kirchgemeinderats durchzuführen. Für die Ausmittlung und Protokollierung der Ergebnisse gelten sinngemäss die Bestimmungen der kantonalen Gesetzgebung über die politischen Rechte[^19]. \*
 
 <sup>3</sup> Die Aufgaben des Wahlbüros können von den Kirchgemeinden dem Wahlbüro der Einwohnergemeinde abgetreten werden.
 
@@ -513,7 +519,7 @@ Die römisch-katholischen Einwohnerinnen und Einwohner des Kantons Basel-Landsch
 
 ###### § 45 \* Formen der Zusammenarbeit
 
-<sup>1</sup> Die Kirchgemeinden können zur gemeinsamen Erfüllung bestimmter Aufgaben
+<sup>1</sup> Die Kirchgemeinden können zur gemeinsamen Erfüllung bestimmter Aufgaben:
 
 - a. mit anderen Kirchgemeinden Verträge abschliessen;
 - b. mit anderen Kirchgemeinden gemeinsame Kommissionen einsetzen;
@@ -531,10 +537,10 @@ Die römisch-katholischen Einwohnerinnen und Einwohner des Kantons Basel-Landsch
 
 <sup>1</sup> Zweckverbände haben eigene Rechtspersönlichkeit.
 
-<sup>2</sup> Die Statuten des Zweckverbandes und ihre Änderungen bedürfen
+<sup>2</sup> Die Statuten des Zweckverbands und ihre Änderungen bedürfen:
 
 - a. der Genehmigung der Kirchgemeindeversammlungen aller beteiligten Kirchgemeinden; das fakultative Referendum bleibt vorbehalten;
-- b. der Genehmigung des Landeskirchenrates.
+- b. der Genehmigung des Landeskirchenrats.
 
 <sup>3</sup> Kirchgemeinden dürfen Zweckverbänden von ausserkantonalen Kirchgemeinden beitreten.
 
@@ -560,11 +566,11 @@ Die römisch-katholischen Einwohnerinnen und Einwohner des Kantons Basel-Landsch
 
 ###### § 47 \* Rechtsstellung der Seelsorgenden
 
-<sup>1</sup> Die Seelsorgenden stehen zur Landeskirche beziehungsweise zur Kirchgemeinde in einem Besoldungsvertragsverhältnis.
+<sup>1</sup> Die Seelsorgenden stehen zur Landeskirche bzw. zur Kirchgemeinde in einem Besoldungsvertragsverhältnis.
 
 <sup>2</sup> Für die Tätigkeit im kirchlichen Bereich unterstehen sie den zuständigen kirchlichen Vorgesetzten.
 
-<sup>3</sup> Nach Entzug der kirchlichen Sendung leitet der Landeskirchenrat bzw. der Kirchgemeinderat das Verfahren auf Auflösung des Besoldungsvertrages ein. Die Synode regelt das Verfahren.
+<sup>3</sup> Nach Entzug der kirchlichen Sendung leitet der Landeskirchenrat bzw. der Kirchgemeinderat das Verfahren auf Auflösung des Besoldungsvertrags ein. Die Synode regelt das Verfahren.
 
 ###### § 48 \* …
 
@@ -572,19 +578,19 @@ Die römisch-katholischen Einwohnerinnen und Einwohner des Kantons Basel-Landsch
 
 ###### § 49 \* Wählbarkeit, Wahlart
 
-<sup>1</sup> Als Pfarrer ist wählbar, wer ein eidgenössisch oder kantonal anerkanntes Maturitätszeugnis sowie die kirchliche Sendung besitzt. In Ausnahmefällen kann der Landeskirchenrat auf die Erfüllung einzelner Ausbildungsvoraussetzungen verzichten (Kirchengesetz § 5[^14]). \*
+<sup>1</sup> Als Pfarrer ist wählbar, wer ein eidgenössisch oder kantonal anerkanntes Maturitätszeugnis sowie die kirchliche Sendung besitzt. In Ausnahmefällen kann der Landeskirchenrat auf die Erfüllung einzelner Ausbildungsvoraussetzungen verzichten (Kirchengesetz § 5[^20]). \*
 
-<sup>2</sup> Der Pfarrer, bzw. der Gemeindeleiter oder die Gemeindeleiterin, wird nach Vereinbarung mit dem Diözesanbischof auf Vorschlag des Kirchgemeinderates durch die Stimmberechtigten der Kirchgemeinde im Urnenverfahren auf 5 Jahre gewählt. \*
+<sup>2</sup> Der Pfarrer bzw. der Gemeindeleiter oder die Gemeindeleiterin wird nach Vereinbarung mit dem Diözesanbischof auf Vorschlag des Kirchgemeinderats durch die Stimmberechtigten der Kirchgemeinde im Urnenverfahren auf 5 Jahre gewählt. \*
 
-<sup>3</sup> Falls nur eine Person zur Wahl vorgeschlagen wird, kann die Kirchgemeindeversammlung in geheimer Abstimmung die Wahl durchführen. \*
+<sup>3</sup> Falls nur 1 Person zur Wahl vorgeschlagen wird, kann die Kirchgemeindeversammlung in geheimer Abstimmung die Wahl durchführen. \*
 
 ###### § 50 \* Bestätigungswahl
 
-<sup>1</sup> Je nach Ablauf von 5 Jahren soll über Beibehaltung oder Nichtbeibehaltung des Pfarrers, resp. des Gemeindeleiters oder der Gemeindeleiterin, an der Urne abgestimmt werden, sofern wenigstens 1/20, mindestens aber 25 Stimmberechtigte eine solche Abstimmung spätestens 3 Monate vor Ablauf der Amtsdauer des Pfarrers, resp. des Gemeindeleiters oder der Gemeindeleiterin, schriftlich verlangen (Kirchengesetz § 4)
+<sup>1</sup> Je nach Ablauf von 5 Jahren soll über Beibehaltung oder Nichtbeibehaltung des Pfarrers resp. des Gemeindeleiters oder der Gemeindeleiterin an der Urne abgestimmt werden, sofern wenigstens 1/20, mindestens aber 25 Stimmberechtigte eine solche Abstimmung spätestens 3 Monate vor Ablauf der Amtsdauer des Pfarrers resp. des Gemeindeleiters oder der Gemeindeleiterin schriftlich verlangen (Kirchengesetz § 4[^21])
 
 ###### § 51 \* Rücktritt
 
-<sup>1</sup> Der Pfarrer, bzw. der Gemeindeleiter oder die Gemeindeleiterin, hat den Rücktritt der Wahlbehörde schriftlich zu erklären. Vorbehalten bleiben die Rechte des Diözesanbischofs.
+<sup>1</sup> Der Pfarrer bzw. der Gemeindeleiter oder die Gemeindeleiterin hat den Rücktritt der Wahlbehörde schriftlich zu erklären. Vorbehalten bleiben die Rechte des Diözesanbischofs.
 
 ## 4.3 \*
 
@@ -615,28 +621,28 @@ Die römisch-katholischen Einwohnerinnen und Einwohner des Kantons Basel-Landsch
 - a. ist, wer durch den angefochtenen Beschluss berührt ist und ein schutzwürdiges Interesse an dessen Änderung oder Aufhebung hat;
 - b. sind ausserdem alle Stimmberechtigte bei Beschlüssen der Kirchgemeindeversammlung.
 
-<sup>3</sup> Alle Stimmberechtigten können innert 3 Tagen seit der Entdeckung des Beschwerdegrundes, spätestens aber am dritten Tage nach der ordnungsgemässen Veröffentlichung des Ergebnisses unter Vorbehalt von § 54a Absatz 1 beim Landeskirchenrat Beschwerde erheben: \*
+<sup>3</sup> Alle Stimmberechtigten können innert 3 Tagen seit der Entdeckung des Beschwerdegrunds, spätestens aber am 3. Tage nach der ordnungsgemässen Veröffentlichung des Ergebnisses unter Vorbehalt von § 54a Abs. 1 beim Landeskirchenrat Beschwerde erheben wegen: \*
 
-- a. wegen der Verletzung des Stimmrechts,
-- b. wegen Unregelmässigkeiten bei der Vorbereitung und Durchführung von Abstimmungen und Wahlen.
+- a. der Verletzung des Stimmrechts;
+- b. Unregelmässigkeiten bei der Vorbereitung und Durchführung von Abstimmungen und Wahlen.
 
-<sup>4</sup> Für das Beschwerdeverfahren werden keine Kosten erhoben. Im Übrigen richtet sich dieses Verfahren sinngemäss nach den Bestimmungen der kantonalen Gesetzgebung über das Verwaltungsverfahren 10 beziehungsweise über die politischen Rechte[^15]. \*
+<sup>4</sup> Für das Beschwerdeverfahren werden keine Kosten erhoben. Im Übrigen richtet sich dieses Verfahren sinngemäss nach den Bestimmungen der kantonalen Gesetzgebung über das Verwaltungsverfahrenbzw. über die politischen Rechte.[^22] \*
 
 <sup>5</sup> Der Landeskirchenrat kann eine Beschwerde als Sprungbeschwerde an die Rekurskommission weiterleiten. \*
 
 ###### § 54a \* Beschwerde an die Rekurskommission
 
-<sup>1</sup> Bei der Rekurskommission kann Beschwerde erhoben werden:
+<sup>1</sup> Bei der Rekurskommission kann Beschwerde erhoben werden gegen:
 
-- a. Gegen Verfügungen und Entscheide des Landeskirchenrates wegen Verletzung von Bundesrecht, kantonalem oder landeskirchlichem Recht,
-- b. gegen Handlungen und Unterlassungen des Landeskirchenrates wegen Verletzung des Stimmrechts und wegen Unregelmässigkeiten bei der Vorbereitung und Durchführung von Abstimmungen.
+- a. Verfügungen und Entscheide des Landeskirchenrats wegen Verletzung von Bundesrecht, kantonalem oder landeskirchlichem Recht;
+- b. Handlungen und Unterlassungen des Landeskirchenrats wegen Verletzung des Stimmrechts und wegen Unregelmässigkeiten bei der Vorbereitung und Durchführung von Abstimmungen.
 
 <sup>2</sup> Die Beschwerde ist einzureichen:
 
-- a. bei Beschwerden wegen Verletzung des Stimmrechts oder wegen Unregelmässigkeiten bei der Vorbereitung und Durchführung von Abstimmungen und Wahlen: innert 3 Tagen seit Entdeckung des Beschwerdegrundes beziehungsweise seit der Eröffnung der Verfügung, spätestens jedoch am dritten Tag nach der ordnungsgemässen Veröffentlichung der Ergebnisse;
-- b. in allen übrigen Fällen: innert 10 Tagen seit Zustellung oder Veröffentlichung des angefochtenen Aktes.
+- a. bei Beschwerden wegen Verletzung des Stimmrechts oder wegen Unregelmässigkeiten bei der Vorbereitung und Durchführung von Abstimmungen und Wahlen: innert 3 Tagen seit Entdeckung des Beschwerdegrunds bzw. seit der Eröffnung der Verfügung, spätestens jedoch am 3. Tag nach der ordnungsgemässen Veröffentlichung der Ergebnisse;
+- b. in allen übrigen Fällen: innert 10 Tagen seit Zustellung oder Veröffentlichung des angefochtenen Akts.
 
-<sup>3</sup> Das Beschwerdeverfahren richtet sich sinngemäss nach den Bestimmungen der kantonalen Gesetzgebung über das Verwaltungsverfahren[^16] beziehungsweise über die politischen Rechte[^17].
+<sup>3</sup> Das Beschwerdeverfahren richtet sich sinngemäss nach den Bestimmungen der kantonalen Gesetzgebung über das Verwaltungsverfahren bzw. über die politischen Rechte.[^23]
 
 ###### § 55 \* Weiterzug
 
@@ -650,7 +656,7 @@ Die römisch-katholischen Einwohnerinnen und Einwohner des Kantons Basel-Landsch
 
 <sup>1</sup> Die Revision dieser Verfassung kann von der Synode durch die Mehrheit der Abgeordneten beschlossen werden.
 
-<sup>2</sup> Die Revision kann ferner von mindestens 1000 Stimmberechtigten unterschriftlich verlangt werden. Die Synode entscheidet mit einfachem Mehr, ob sie diesem Begehren entsprechen will oder nicht.
+<sup>2</sup> Die Revision kann ferner von mindestens 1'000 Stimmberechtigten unterschriftlich verlangt werden. Die Synode entscheidet mit einfachem Mehr, ob sie diesem Begehren entsprechen will oder nicht.
 
 <sup>3</sup> Lehnt die Synode das Begehren der Stimmberechtigten ab, so ist durch landeskirchliche Abstimmung zu entscheiden, ob die verlangte Revision vorzunehmen ist oder nicht.
 
@@ -662,7 +668,7 @@ Die römisch-katholischen Einwohnerinnen und Einwohner des Kantons Basel-Landsch
 
 <sup>2</sup> Ist die Totalrevision beschlossen, so setzt die Synode eine Kommission ein, welche einen Entwurf auszuarbeiten hat. Der Landeskirchenrat delegiert in diese Kommission 2 seiner Mitglieder.
 
-<sup>3</sup> Die Kommission unterbreitet ihren Entwurf mit Bericht und Antrag sowie der schriftlichen Stellungnahme des Landeskirchenrates der Synode zum Beschluss.
+<sup>3</sup> Die Kommission unterbreitet ihren Entwurf mit Bericht und Antrag sowie der schriftlichen Stellungnahme des Landeskirchenrats der Synode zum Beschluss.
 
 <sup>4</sup> Jede Verfassungsrevision unterliegt der landeskirchlichen Urnenabstimmung.
 
@@ -670,7 +676,7 @@ Die römisch-katholischen Einwohnerinnen und Einwohner des Kantons Basel-Landsch
 
 ###### § 58 Inkrafttreten
 
-<sup>1</sup> Diese Verfassung wird von der Synode in Kraft gesetzt, wenn die Mehrheit der Stimmenden ihr zugestimmt hat[^18]. Sie bedarf der Genehmigung[^19] des Regierungsrates (Kirchengesetz § 2).
+<sup>1</sup> Diese Verfassung wird von der Synode in Kraft gesetzt, wenn die Mehrheit der Stimmenden ihr zugestimmt hat.[^24] Sie bedarf der Genehmigung des Regierungsrats (Kirchengesetz § 2[^25]).[^26]
 
 <sup>2</sup> Bis zum Erlass der durch die Verfassung bedingten neuen Verordnungen und Reglemente sind die bisherigen Vorschriften sinngemäss anzuwenden.
 
@@ -682,7 +688,7 @@ Die römisch-katholischen Einwohnerinnen und Einwohner des Kantons Basel-Landsch
 
 <sup>1</sup> Mit dem Inkrafttreten dieser Verfassung werden die Verfassung der Römisch-katholischen Landeskirche des Kantons Basel-Landschaft vom 10. Oktober 1952 und alle mit der neuen Verfassung in Widerspruch stehenden Bestimmungen landeskirchlicher Erlasse aufgehoben.
 
-<sup>2</sup> Mit dem Inkrafttreten der Änderungen vom 8. September 1993 sind alle Steuerreglemente der Kirchgemeinden aufgehoben[^20]. \*
+<sup>2</sup> Mit dem Inkrafttreten der Änderungen vom 8. September 1993[^27] sind alle Steuerreglemente der Kirchgemeinden aufgehoben. \*
 
 GS –
 
@@ -808,6 +814,8 @@ GS –
 | 01.12.2011 | 01.01.2013 | § 54 Abs. 4 | geändert | GS 38.47 |
 | 01.12.2011 | 01.01.2013 | § 54 Abs. 5 | eingefügt | GS 38.47 |
 | 01.12.2011 | 01.01.2013 | § 54a | eingefügt | GS 38.47 |
+| 25.06.2014 | 01.01.2015 | § 13 Abs. 1, Bst. a.<sup>bis</sup> | eingefügt | GS 2014.124 |
+| 25.06.2014 | 01.01.2015 | § 13 Abs. 1, Bst. a.<sup>ter</sup> | eingefügt | GS 2014.124 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -832,6 +840,8 @@ GS –
 | § 8 | 01.12.2011 | 01.01.2013 | totalrevidiert | GS 38.47 |
 | § 9 | 15.06.2004 | 01.01.2005 | totalrevidiert | GS 35.257 |
 | § 10 | 01.12.2011 | 01.01.2013 | totalrevidiert | GS 38.47 |
+| § 13 Abs. 1, Bst. a.<sup>bis</sup> | 25.06.2014 | 01.01.2015 | eingefügt | GS 2014.124 |
+| § 13 Abs. 1, Bst. a.<sup>ter</sup> | 25.06.2014 | 01.01.2015 | eingefügt | GS 2014.124 |
 | § 13 Abs. 1, Bst. c. | 01.12.2011 | 01.01.2013 | geändert | GS 38.47 |
 | § 14 | 08.09.1993 | 04.01.1994 | totalrevidiert | GS 31.541 |
 | § 15 | 08.09.1993 | 04.01.1994 | totalrevidiert | GS 31.541 |
@@ -932,23 +942,30 @@ GS –
 | § 58<sup>ter</sup> | 15.06.2004 | 01.01.2005 | aufgehoben | GS 35.257 |
 | § 59 Abs. 2 | 08.09.1993 | 04.01.1994 | eingefügt | GS 31.541 |
 
-[^1]: "Beitritts-Erklärung zu dem neu organisirten Bisthum Basel" vom 6. Oktober 1829 (SGS 195.5) und "Übereinkunft wegen der Wiederherstellung und neuen Umschreibung des Bisthums Basel" vom 26. März 1828 (SGS 195.2), Zusatzvereinbarung vom 2. Mai 1978 zwischen dem Schweizerischen Bundesrat und dem Heiligen Stuhl über die Organisation des Bistums Basel sowie § 142 der Kantonsverfassung vom 17. Mai 1984 (GS 29.276, SGS 100) und § 7 Absatz 1 des Kirchengesetzes vom 3. April 1950 (GS 20.131, SGS 191).
-[^2]: GS 27.820, SGS 120
-[^3]: GS 27.820, SGS 120
-[^4]: GS 36.732, SGS 105
-[^5]: Römisch-katholische Zentralkonferenz (RKZ)
-[^6]: Siehe Kantonsverfassung § 140 (GS 29.276, SGS 100), Kirchengesetz §§ 8, 8b, 8c, 8d (SGS 191).
-[^7]: Siehe Kantonsverfassung § 140 (GS 29.276, SGS 100), Kirchengesetz § 8a (SGS 191).
-[^8]: Eine Vertretung aus der Bistumsregionalleitung St. Urs.
-[^9]: Eine Vertretung aus der Bistumsregionalleitung St. Urs.
-[^10]: Pastoralräume
-[^11]: GS 24.293, SGS 180
-[^12]: GS 24.293, SGS 180
-[^13]: GS 27.820, SGS 120
-[^14]: GS 20.131, SGS 191
-[^15]: GS 27.820, SGS 120
-[^16]: GS 29.677, SGS 175
-[^17]: GS 27.820, SGS 120
-[^18]: In der Abstimmung vom 13. Juni 1976 angenommen und von der Synode am 28. Juni 1976 auf den 1. Juli 1976 in Kraft gesetzt.
-[^19]: Mit RRB 2681 vom 10. September 1976 genehmigt.
-[^20]: In der Abstimmung vom 28. November 1993 angenommen; vom RR am 4. Januar 1994 genehmigt. In Kraft seit 4. Januar 1994.
+[^1]: SGS 100
+[^2]: SGS 100
+[^3]: SGS 191
+[^4]: «Beitritts-Erklärung zu dem neu organisirten Bisthum Basel» vom 6. Oktober 1829 (SGS 195.5) und «Übereinkunft wegen der Wiederherstellung und neuen Umschreibung des Bisthums Basel» vom 26. März 1828 (SGS 195.2), Zusatzvereinbarung zwischen dem Schweizerischen Bundesrat und dem Heiligen Stuhl über die Organisation des Bistums Basel vom 2. Mai 1978 sowie § 142 der Kantonsverfassung vom 17. Mai 1984 (SGS 100) und § 7 Abs. 1 des Kirchengesetzes vom 3. April 1950 (SGS 191).
+[^5]: SGS 120
+[^6]: SGS 120
+[^7]: SGS 105
+[^8]: Römisch-katholische Zentralkonferenz (RKZ)
+[^9]: Siehe Kantonsverfassung § 140 (SGS 100), Kirchengesetz §§ 8, 8b, 8c, 8d (SGS 191).
+[^10]: Siehe Kantonsverfassung § 140 (SGS 100), Kirchengesetz § 8a (SGS 191).
+[^11]: Eine Vertretung aus der Bistumsregionalleitung St. Urs.
+[^12]: Eine Vertretung aus der Bistumsregionalleitung St. Urs.
+[^13]: Pastoralräume
+[^14]: SGS 180
+[^15]: SGS 191
+[^16]: SGS 191
+[^17]: SGS 191
+[^18]: SGS 180
+[^19]: SGS 120
+[^20]: SGS 191
+[^21]: SGS 191
+[^22]: SGS 175 bzw. SGS 120
+[^23]: SGS 175 bzw. SGS 120
+[^24]: In der Abstimmung vom 13. Juni 1976 angenommen und von der Synode am 28. Juni 1976 auf den 1. Juli 1976 in Kraft gesetzt.
+[^25]: SGS 191
+[^26]: Mit RRB 2681 vom 10. September 1976 genehmigt.
+[^27]: In der Abstimmung vom 28. November 1993 angenommen; vom RR am 4. Januar 1994 genehmigt. In Kraft seit 4. Januar 1994.
