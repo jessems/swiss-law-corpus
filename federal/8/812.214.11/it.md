@@ -4,8 +4,8 @@ sr: "812.214.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/443"
 title: "Ordinanza dell'Istituto svizzero per gli agenti terapeutici del 9 novembre 2001 concernente l'emanazione della farmacopea e il riconoscimento di altre farmacopee"
 lang: "it"
-version: "2014-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20140701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20140701-it-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20150101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ e il riconoscimento di altre farmacopee1
 
 812.214.11
 
-del 9 novembre 2001 (Stato 1° luglio 2014)
+del 9 novembre 2001 (Stato 1° gennaio 2015)
 
 Il Consiglio dell’Istituto svizzero per gli agenti terapeutici (Consiglio dell’Istituto),
 visto l’articolo 52 capoverso 1 della legge del 15 dicembre 20002 sugli agenti
@@ -26,6 +26,7 @@ di medicamenti (OAM);
 visto l’articolo 6 dell’ordinanza del 28 settembre 20014 concernente
 l’organizzazione dell’Istituto svizzero degli agenti terapeutici,5
 ordina:
+
 Art. 16
 
 Farmacopea
@@ -34,7 +35,8 @@ Per farmacopea si intendono:
 a.
 
 Pharmacopoea Europaea, 8a edizione7 (Ph. Eur. 8), del novembre 2012, il
-supplemento 8.1 alla Pharmacopoea Europaea del marzo 2013 e il supplemento 8.2 alla Pharmacopoea Europaea del giugno 2013;
+supplemento 8.1 alla Pharmacopoea Europaea del marzo 2013, il supplemento 8.2 alla Pharmacopoea Europaea del giugno 2013 e il supplemento
+8.3 alla Pharmacopoea Europaea del novembre 2013;
 
 b.
 
@@ -55,8 +57,8 @@ RS 812.216
 Nuovo testo giusta il n. I dell’all. 7 all’O del 22 giu. 2006 sui medicamenti complementari
 e fitoterapeutici, in vigore dal 1° ott. 2006 (RU 2006 3641).
 6
-Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 9 mag. 2014, in vigore dal
-1° lug. 2014 (RU 2014 1359).
+Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 12 set. 2014, in vigore dal
+1° gen. 2015 (RU 2014 3173).
 7
 La versione originale della Pharmacopoea Europaea è edita dal Consiglio d’Europa.
 L’edizione originale francese può essere ottenuta presso l’UFCL, Vendita di pubblicazioni federali, 3003 Berna, www.bundespublikationen.ch, alle condizioni previste
