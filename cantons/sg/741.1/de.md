@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "741.1"
 title: "Energiegesetz"
 lang: "de"
-version: "2012-11-01"
-source: "https://www.lexfind.ch/tolv/72689/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/72697/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14389"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 741.1
 
 Energiegesetz
-vom 26. Mai 2000 (Stand 1. November 2012)
+vom 26. Mai 2000 (Stand 1. Januar 2015)
 
 Der Grosse Rat des Kantons St.Gallen
 hat von der Botschaft der Regierung vom 19. Oktober 19991 Kenntnis genommen
@@ -30,26 +30,25 @@ Art. 1*
 Zweck
 a) Grundsatz
 
-1
-
 Dieses Gesetz bezweckt die Umsetzung einer nachhaltigen Energiepolitik durch:
 a) Förderung einer ausreichenden, wirtschaftlichen, umweltschonenden und sicheren Energieversorung;
 b) Sparen von Energie;
 c) eine rationelle und umweltschonende Verwendung von Energie;
 d) Verminderung der Abhängigkeit von einzelnen Energieträgern;
 e) Regelung des Vollzugs der eidgenössischen Energiegesetzgebung.
+1
+
 Art. 1a*
 
 b) Förderung erneuerbarer Energie
 
-1
-
 Erneuerbare Energie, wie Wasserkraft, Sonnenenergie, Geothermie, Umgebungswärme, Windenergie, Energie aus Biomasse und aus Abfällen aus Biomasse, wird
 besonders gefördert.
-2
+1
 
 Der Kanton trifft Massnahmen, damit der Endverbrauch an Energie aus Biomasse, Biogas, Sonne, Wind und Geothermie im Jahr 2020 im Kanton St.Gallen
 wenigstens 1200 GWh beträgt.
+2
 
 1
 2
@@ -76,11 +75,11 @@ a) Kanton
 
 Die Regierung erstellt ein kantonales Energiekonzept.
 
-2
-
 Sie legt fest:
 a) die angestrebte Entwicklung von Energieversorgung und Energienutzung;
 b) die notwendigen Massnahmen.
+2
+
 3
 
 Sie berichtet dem Kantonsrat regelmässig über den Erfolg der Massnahmen.
@@ -89,17 +88,17 @@ Art. 2b*
 
 b) Gemeinden
 
-1
-
 Die politische Gemeinde mit wenigstens 7000 Einwohnerinnen und Einwohnern
 erstellt ein angemessenes Energiekonzept. Sie kann diese Aufgabe regional erfüllen.
-2
+1
 
 Sie hält insbesondere fest:
 a) den gegenwärtigen und künftigen Wärmebedarf;
 b) die vorhandenen und erschliessbaren Wärmequellen;
 c) die angestrebte Wärmeversorgung;
 d) die notwendigen Massnahmen.
+2
+
 3
 
 Sie berücksichtigt das kantonale Energiekonzept.
@@ -108,17 +107,17 @@ Art. 2c*
 
 c) Auskunftspflicht
 
-1
-
 Energieversorgungsunternehmen erteilen Kanton und politischer Gemeinde die
 für den Vollzug dieses Gesetzes erforderlichen Auskünfte.
-Art. 3*
 1
+
+Art. 3*
 
 Erhebungen
 
 Kanton und politische Gemeinde können zu Planungszwecken und im Rahmen
 von Förderungsprogrammen Erhebungen über den Energieverbrauch durchführen.
+1
 
 2
 
@@ -134,30 +133,30 @@ Art. 4*
 Anforderungen
 a) Grundsatz
 
+Neubauten und Umbauten erfüllen die Anforderungen an eine sparsame und rationelle Energieverwendung.
 1
 
-Neubauten und Umbauten erfüllen die Anforderungen an eine sparsame und rationelle Energieverwendung.
+Die Regierung regelt die Anforderungen und deren Nachweis durch Verordnung.
+Sie berücksichtigt den Stand der Technik und die Wirtschaftlichkeit. Sie kann insbesondere Energiekennzahlen vorschreiben sowie Normen, Empfehlungen und
+Richtlinien privater Vereinigungen verbindlich erklären.
 2
-
-Die Regierung regelt die Anforderungen und deren Nachweis durch Verordnung. Sie berücksichtigt den Stand der Technik und die Wirtschaftlichkeit. Sie
-kann insbesondere Energiekennzahlen vorschreiben sowie Normen, Empfehlungen und Richtlinien privater Vereinigungen verbindlich erklären.
-3
 
 Kein Nachweis ist erforderlich bei Umbauten und Umnutzungen, wenn die voraussichtlichen Baukosten höchstens Fr. 200 000.– und gleichzeitig höchstens
 30 Prozent des aktuellen Gebäudezeitwerts betragen.
-4
+3
 
 In Sondernutzungsplänen können für Neubauten weitergehende energetische
 Anforderungen verbindlich erklärt werden.
+4
+
 Art. 5
 
 b) nicht erneuerbare Energien
 
+Neubauten werden so ausgerüstet, dass höchstens 80 Prozent des zulässigen Energiebedarfs für Heizung und Warmwasser mit nicht erneuerbaren Energien gedeckt
+sind.
 1
 
-Neubauten werden so ausgerüstet, dass höchstens 80 Prozent des zulässigen
-Energiebedarfs für Heizung und Warmwasser mit nicht erneuerbaren Energien
-gedeckt sind.
 2
 
 Die Regierung regelt die Ausnahmen durch Verordnung.
@@ -174,11 +173,11 @@ Art. 7
 
 b) als Umbaute
 
-1
-
 Ersatz und Änderung energetisch wichtiger Bauteile, wie Aussenwände, Dächer,
 Fenster und haustechnische Anlagen, sowie energetisch relevante Umnutzungen
 gelten als Umbauten.
+1
+
 2
 
 Die Regierung regelt die Ausnahmen durch Verordnung.
@@ -191,47 +190,47 @@ Art. 8*
 Wärmekostenabrechnung
 a) Einrichtungen
 
-1
-
-Einrichtungen für die Erfassung des individuellen Wärmeverbrauchs für Heizung und Warmwasser werden erstellt:
+Einrichtungen für die Erfassung des individuellen Wärmeverbrauchs für Heizung
+und Warmwasser werden erstellt:
 a) ab sieben Nutzeinheiten in neuen Einzelbauten und Gebäudegruppen mit
 zentraler Wärmeversorgung;
 b) ab neun Nutzeinheiten in bestehenden Einzelbauten bei der Gesamterneuerung des Heizungs- und Warmwassersystems.
+1
+
+Wird von wenigstens einer Baute einer bestehenden Gebäudegruppe die Gebäudehülle zu mehr als drei Vierteln erneuert, wird der Heizwärmeverbrauch für jedes
+Gebäude gesondert ermittelt und abgerechnet.
 2
 
-Wird von wenigstens einer Baute einer bestehenden Gebäudegruppe die Gebäudehülle zu mehr als drei Vierteln erneuert, wird der Heizwärmeverbrauch für jedes Gebäude gesondert ermittelt und abgerechnet.
+Die Regierung regelt die Ausnahmen von der Pflicht zur Erstellung der Einrichtungen durch Verordnung.
 3
 
-Die Regierung regelt die Ausnahmen von der Pflicht zur Erstellung der Einrichtungen durch Verordnung.
 Art. 9
 
 b) Pflicht zur Abrechnung
 
-1
-
 In Bauten und Gebäudegruppen mit Ausrüstungspflicht werden die Kosten für
 den Wärmeverbrauch zu wenigstens 60 Prozent nach dem gemessenen Verbrauch
 der einzelnen Nutzeinheit abgerechnet.
+1
+
 Art. 9a*
 
 Ferienhäuser
 
-1
-
 In nur zeitweise bewohnten Neubauten werden Einrichtungen zur Regelung der
 Raumlufttemperatur über Fernmeldedienste erstellt.
-2
+1
 
 In bestehenden Bauten werden die Einrichtungen erstellt:
 a) bei Mehrfamilienhäusern, wenn das Heizverteilsystem erneuert wird;
 b) bei Einfamilienhäusern, wenn die Anlage zur Wärmeerzeugung ersetzt wird.
+2
+
+Die Einrichtung erlaubt es, die Raumlufttemperatur für jede Wohneinheit auf wenigstens zwei Stufen einzustellen.
 3
 
-Die Einrichtung erlaubt es, die Raumlufttemperatur für jede Wohneinheit auf
-wenigstens zwei Stufen einzustellen.
 2. Anlagen
 Art. 10*
-1
 
 (2.2.)
 
@@ -244,13 +243,14 @@ b) thermischen Elektrizitätserzeugungsanlagen;
 c) ortsfesten elektrischen Widerstandsheizungen;
 d) Heizungen im Freien;
 e) beheizten Freiluftbädern mit wenigstens 8 m³ Inhalt.
+1
 
 4
 
 741.1
+Die Regierung regelt die Ausnahmen durch Verordnung, insbesondere für Anlagen mit einer geringen Leistung oder Betriebsdauer.
 2
 
-Die Regierung regelt die Ausnahmen durch Verordnung, insbesondere für Anlagen mit einer geringen Leistung oder Betriebsdauer.
 Art. 11*
 
 …
@@ -259,50 +259,50 @@ Art. 12
 
 Thermische Elektrizitätserzeugungsanlagen
 
-1
-
 Die zuständige Stelle des Kantons bewilligt:
-a) mit fossilen Brennstoffen betriebene Elektrizitätserzeugungsanlagen, wenn
-der Energiebedarf nicht mittels erneuerbarer Energien sinnvoll gedeckt werden kann und die Wärme fachgerecht und vollständig genutzt wird;
+a) mit fossilen Brennstoffen betriebene Elektrizitätserzeugungsanlagen, wenn der
+Energiebedarf nicht mittels erneuerbarer Energien sinnvoll gedeckt werden
+kann und die Wärme fachgerecht und vollständig genutzt wird;
 b) mit erneuerbaren Brennstoffen betriebene Elektrizitätserzeugungsanlagen,
 wenn die Wärme fachgerecht und weitgehend genutzt wird.
+1
+
 Art. 12a*
 
 Ortsfeste elektrische Widerstandsheizungen
 
-1
-
 Ortsfeste elektrische Widerstandsheizungen werden bewilligt, wenn besondere
 Verhältnisse es erfordern.
-2
+1
 
 Die Regierung regelt die Voraussetzungen durch Verordnung, insbesondere für
 elektrische Widerstandsheizungen ohne Wasserverteilsystem und Notheizungen.
+2
+
 Art. 12b*
 
 Heizungen im Freien
 
-1
-
 Heizungen im Freien werden bewilligt, wenn sie ausschliesslich mit erneuerbarer
 Energie oder nicht anders nutzbarer Abwärme betrieben werden.
-2
+1
 
 Mit nicht erneuerbarer Energie betriebene Heizungen im Freien werden bewilligt, wenn:
 a) die Sicherheit von Personen und Sachen oder der Schutz technischer Einrichtungen es erfordert;
 b) bauliche und betriebliche Massnahmen nicht ausführbar oder unverhältnismässig sind;
 c) sie mit einer temperatur- und feuchteabhängigen Regelung ausgerüstet sind.
+2
+
 Art. 12c*
 
 Beheizte Freiluftbäder
 
-1
-
 Beheizte Freiluftbäder werden bewilligt, wenn sie ausschliesslich mit erneuerbarer Energie oder nicht anders nutzbarer Abwärme betrieben werden.
-2
+1
 
 Die Beheizung mit elektrischer Wärmepumpe ist zulässig, wenn eine Abdeckung
 der Wasserfläche gegen Wärmeverluste vorhanden ist.
+2
 
 5
 
@@ -314,10 +314,9 @@ Art. 13
 
 Betrieb und Unterhalt
 
-1
-
 Bauten und Anlagen sind so zu betreiben und zu unterhalten, dass eine sparsame
 und rationelle Energieverwendung dauerhaft gewährleistet ist.
+1
 
 III. Förderung
 Art. 14*
@@ -326,10 +325,10 @@ Art. 14*
 
 Weitergehende Massnahmen
 
-1
-
 Kanton und politische Gemeinden treffen im eigenen Bereich weitergehende
 Massnahmen.
+1
+
 2
 
 Die Regierung kann Weisungen erlassen.
@@ -338,31 +337,38 @@ Art. 15*
 
 Beteiligungen und Mitgliedschaften
 
+Der Kanton kann sich an der Finanzierung von juristischen Personen und Organisationen, die sich für eine sparsame und rationelle Energieverwendung einsetzen, beteiligen und deren Mitglied werden.
 1
 
-Der Kanton kann sich an der Finanzierung von juristischen Personen und Organisationen, die sich für eine sparsame und rationelle Energieverwendung einsetzen, beteiligen und deren Mitglied werden.
 Art. 16*
 
 Beiträge
 a) Ausrichtung
 
-1
-
 Der Kanton kann Beiträge leisten an:
 a) Erforschung und Erprobung erneuerbarer Energie;
 b) Entwicklung von Energiesparmassnahmen.
-2
+1
 
-Er kann im Rahmen von Förderungsprogrammen sowie der verfügbaren Sonderkredite und der Globalbeiträge des Bundes Beiträge leisten an Massnahmen zu:
+Der Kanton leistet im Rahmen von Förderungsprogrammen Beiträge von insgesamt 5,4 Mio. Franken je Jahr an Massnahmen zu:*
 1. sparsamer und rationeller Energienutzung, insbesondere zur Steigerung der
 Energieeffizienz;
 2. Nutzung erneuerbarer Energie;
 3. Abwärmenutzung;
-4. Aus- und Weiterbildung, Information, Beratung und Marketing im Energiebereich.
-3
+4.* Aus- und Weiterbildung, Information, Beratung, Marketing und Vernetzung
+im Energiebereich.
+2
+
+Globalbeiträge des Bundes ergänzen die kantonalen Mittel und werden im Rahmen der Förderungsprogramme nach Abs. 2 dieser Bestimmung ausgerichtet.*
+2bis
+
+Der Kantonsrat legt ein für mehrere Jahre geltendes Beitragsvolumen fest, das
+im Durchschnitt wenigstens 5,4 Mio. Franken je Jahr beträgt.*
+2ter
 
 Die Regierung regelt die Voraussetzungen für Ausrichtung und Rückforderung
 von Beiträgen durch Verordnung.
+3
 
 6
 
@@ -371,19 +377,18 @@ Art. 16a*
 
 b) Finanzhilfen für energetische Gebäudesanierung
 
-1
-
 Beiträge im Rahmen der Finanzhilfen des Bundes für die energetische Gebäudesanierung nach Art. 10 Abs. 1bis Bst. a des Bundesgesetzes über die Reduktion der
 CO2-Emissionen vom 8. Oktober 19993 werden nach Massgabe der zwischen
 Bund und Kanton festgelegten Programmvereinbarung ausgerichtet.
+1
+
 Art. 17*
 
 b) zuständige Stelle des Kantons
 
-1
-
 Die zuständige Stelle des Kantons vollzieht die Vorschriften über Beiträge. Vorbehalten bleiben die Übertragung von Aufgaben und der Zuständigkeit zum Erlass
 von Verfügungen an öffentlich-rechtliche Körperschaften, Anstalten oder Private.
+1
 
 IV. Besondere Bestimmungen
 Art. 18
@@ -391,27 +396,26 @@ Art. 18
 (4.)
 
 Grossverbraucher
-a) Begriff
-
-1
+a) Begrif
 
 Als Grossverbraucher gilt, wer einen jährlichen Wärmeverbrauch von mehr als
 fünf Gigawattstunden oder einen jährlichen Elektrizitätsverbrauch von mehr als
-0,5 Gigawattstunden aufweist oder diese Werte durch einen Zusammenschluss
-mit anderen Verbrauchern erreicht.
+0,5 Gigawattstunden aufweist oder diese Werte durch einen Zusammenschluss mit
+anderen Verbrauchern erreicht.
+1
+
 Art. 19*
 
 b) Verpflichtung
 
-1
-
 Die zuständige Stelle des Kantons kann Grossverbraucher verpflichten, ihren
 Energieverbrauch zu analysieren und zumutbare Massnahmen zur Verbrauchsoptimierung zu treffen.
+1
+
+Die Vorschrift wird nicht angewendet auf Grossverbraucher, die sich verpflichten,
+Verbrauchsziele einzuhalten, welche die Regierung für die Entwicklung des Energieverbrauchs vorgibt. In diesen Fällen kann die Regierung von der Pflicht zur Einhaltung weiterer Vorschriften nach diesem Gesetz entbinden.
 2
 
-Die Vorschrift wird nicht angewendet auf Grossverbraucher, die sich verpflichten, Verbrauchsziele einzuhalten, welche die Regierung für die Entwicklung des
-Energieverbrauchs vorgibt. In diesen Fällen kann die Regierung von der Pflicht
-zur Einhaltung weiterer Vorschriften nach diesem Gesetz entbinden.
 Art. 20*
 1
 
@@ -419,10 +423,9 @@ c) Vereinbarungen
 
 Die zuständige Stelle des Kantons schliesst Vereinbarungen ab.
 
-2
-
 Sie kann Vereinbarungen aufheben, wenn die Verbrauchsziele nicht eingehalten
 werden.
+2
 
 3
 
@@ -435,35 +438,36 @@ Art. 21
 
 Anschluss an Energieanlagen
 
-1
-
 Die politische Gemeinde kann in Überbauungs- und Gestaltungsplänen für umgrenzte Gebiete den Anschluss von Bauten und Anlagen an Energieanlagen vorschreiben, wenn diese einer rationellen und umweltschonenden Energieproduktion gerecht werden.
-2
+1
 
 Sie kann für bestehende Bauten und Anlagen den Anschluss vorschreiben, wenn
 erhebliche Umbauten, insbesondere von Heizungsanlagen, vorgenommen werden.
-3
+2
 
 Sie ordnet Voraussetzungen und Kostenverteilung des Anschlusses durch Reglement oder im Überbauungs- oder Gestaltungsplan, soweit die Beteiligten sich
-nicht durch privatrechtliche Vereinbarung einigen. Diese bedarf der Genehmigung des Rates.
+nicht durch privatrechtliche Vereinbarung einigen. Diese bedarf der Genehmigung
+des Rates.
+3
+
 Art. 22
 
 Gemeinsame Energieanlagen
 
-1
-
 Die politische Gemeinde kann bei der Neuüberbauung umgrenzter Gebiete im
 Überbauungs- oder Gestaltungsplan die Errichtung gemeinsamer Energieanlagen
 vorschreiben, wenn diese einer rationellen und umweltschonenden Energieproduktion gerecht werden.
+1
+
 Art. 22a*
 
 Energetische Verwertung biogener Abfälle
 
-1
-
 Die politische Gemeinde führt gesondert gesammelte Grünabfälle entsprechend
 ihrer Eignung einer energetischen oder stofflichen Verwertung zu, soweit dies
 technisch möglich und wirtschaftlich zumutbar ist.
+1
+
 Art. 23*
 
 …
@@ -472,19 +476,18 @@ Art. 23a*
 
 Gebäudeenergieausweis
 
-1
-
 Die Regierung schafft durch Verordnung die Grundlagen für die Einführung eines freiwilligen Gebäudeenergieausweises.
+1
 
 V. Vollzug
 Art. 24
-1
 
 (5.)
 
 Verfügungen
 
 Die Gemeindebehörde erlässt Verfügungen nach diesem Gesetz, soweit keine besonderen Vorschriften gelten.
+1
 
 8
 
@@ -493,21 +496,21 @@ Art. 25*
 
 Ausnahmebewilligungen
 
-1
-
 Zuständige Stelle des Kantons und Gemeindebehörde bewilligen im Rahmen ihrer Zuständigkeit Ausnahmen, wenn:
 a) die Anwendung der Vorschriften zu einer offensichtlichen Härte oder zu einem unverhältnismässigen Aufwand führt;
 b) die Erhaltung schutzwürdiger Bauten oder zwingende bauphysikalische
 Gründe es erfordern.
+1
+
 Art. 26*
 
 Vollzug durch Dritte
 a) Grundsatz
 
-1
-
 Kanton und politische Gemeinde können zum Vollzug der eidgenössischen und
 kantonalen Energiegesetzgebung öffentlich-rechtliche Körperschaften und Anstalten sowie Private beiziehen oder diesen Aufgaben übertragen.
+1
+
 2
 
 Die Regierung kann durch Verordnung Anforderungen an Dritte festlegen.
@@ -520,34 +523,32 @@ Art. 26a*
 
 b) Aufsicht
 
-1
-
 Die zuständige Stelle des Kantons, in der politischen Gemeinde der Rat oder die
 von ihm bezeichnete Verwaltungsstelle, beaufsichtigt die Erfüllung der übertragenen Aufgaben.
+1
+
 Art. 26b*
 
 Übertragung der Zuständigkeit zum Erlass von Verfügungen
 a) Kanton
 
+Die Regierung kann einem Dritten die Zuständigkeit zum Erlass von Verfügungen über die Ausrichtung von Kantonsbeiträgen im Rahmen der Förderungsprogramme von Bund und Kanton übertragen.
 1
 
-Die Regierung kann einem Dritten die Zuständigkeit zum Erlass von Verfügungen über die Ausrichtung von Kantonsbeiträgen im Rahmen der Förderungsprogramme von Bund und Kanton übertragen.
+Die Verfügungen können mit Rekurs beim zuständigen Departement angefochten werden.
 2
 
-Die Verfügungen können mit Rekurs beim zuständigen Departement angefochten werden.
 Art. 26c*
 
 b) Gemeinde
 
+Der Rat der politischen Gemeinde kann dem nach Art. 26b Abs. 1 dieses Erlasses
+bezeichneten Dritten die Zuständigkeit zum Erlass von Verfügungen über die Ausrichtung von Gemeindebeiträgen im Rahmen des Förderungsprogramms der
+Gemeinde übertragen.
 1
 
-Der Rat der politischen Gemeinde kann dem nach Art. 26b Abs. 1 dieses Erlasses
-bezeichneten Dritten die Zuständigkeit zum Erlass von Verfügungen über die
-Ausrichtung von Gemeindebeiträgen im Rahmen des Förderungsprogramms der
-Gemeinde übertragen.
-2
-
 Die Verfügungen können mit Rekurs beim Rat der politischen Gemeinde angefochten werden, soweit nicht das Reglement das zuständige Departement als Rekursinstanz bezeichnet.
+2
 
 9
 
@@ -556,21 +557,21 @@ Art. 27*
 
 Private Kontrolle
 
-1
-
 Die zuständige Stelle des Kantons kann Private zur Kontrolle der Einhaltung der
 Anforderungen an Neubauten und Umbauten ermächtigen.
-2
+1
 
 Die Inhaber der Ermächtigung entrichten eine einmalige Zulassungsgebühr und
 jährlich wiederkehrende Gebühren.
-3
+2
 
 Die Regierung regelt durch Verordnung:
 a) Voraussetzungen für Erteilung und Entzug der Kontrollbefugnis;
 b) Aufsicht;
 c) Publikation der Ermächtigung;
 d) Gebührenansätze.
+3
+
 4
 
 Die politischen Gemeinden werden vor Erlass der Vorschriften angehört.
@@ -583,10 +584,9 @@ Art. 29
 
 Interkantonale Vereinbarungen
 
-1
-
 Die Regierung kann mit anderen Kantonen die gemeinsame Erfüllung oder die
 Übertragung von Vollzugsaufgaben vereinbaren.
+1
 
 VI. Schlussbestimmungen
 Art. 30*
@@ -595,12 +595,12 @@ Art. 30*
 
 Strafbestimmungen
 
-1
-
 Mit Busse bis Fr. 20 000.– wird bestraft, wer:
 a) Bauten und Anlagen ohne die erforderliche Bewilligung erstellt, ändert oder
 ersetzt;
 b) gegen eine Bewilligung verstösst.
+1
+
 Art. 31
 1
 
@@ -643,6 +643,10 @@ Art. 12c
 Art. 14
 Art. 15
 Art. 16
+Art. 16, Abs. 2
+Art. 16, Abs. 2, 4.
+Art. 16, Abs. 2bis
+Art. 16, Abs. 2ter
 Art. 16a
 Art. 17
 Art. 19
@@ -678,6 +682,10 @@ eingefügt
 geändert
 geändert
 geändert
+geändert
+geändert
+eingefügt
+eingefügt
 eingefügt
 geändert
 geändert
@@ -713,6 +721,10 @@ nGS-Fundstelle
 43–34
 43–34
 47–144
+2014-073
+2014-073
+2014-073
+2014-073
 47–144
 47–144
 43–34
@@ -748,6 +760,10 @@ Erlassdatum
 20.11.2007
 20.11.2007
 24.04.2012
+18.05.2014
+18.05.2014
+18.05.2014
+18.05.2014
 24.04.2012
 24.04.2012
 20.11.2007
@@ -783,6 +799,10 @@ keine Angabe
 keine Angabe
 keine Angabe
 01.11.2012
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
 01.11.2012
 01.11.2012
 keine Angabe
@@ -837,6 +857,10 @@ Erlassdatum
 24.04.2012
 24.04.2012
 24.04.2012
+18.05.2014
+18.05.2014
+18.05.2014
+18.05.2014
 
 12
 
@@ -874,6 +898,10 @@ keine Angabe
 01.11.2012
 01.11.2012
 01.11.2012
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
 
 Bestimmung
 Erlass
@@ -909,6 +937,10 @@ Art. 26
 Art. 26a
 Art. 26b
 Art. 26c
+Art. 16, Abs. 2
+Art. 16, Abs. 2, 4.
+Art. 16, Abs. 2bis
+Art. 16, Abs. 2ter
 
 Änderungstyp
 Grunderlass
@@ -942,6 +974,10 @@ eingefügt
 geändert
 geändert
 eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
 eingefügt
 eingefügt
 
@@ -979,3 +1015,7 @@ nGS-Fundstelle
 47–144
 47–144
 47–144
+2014-073
+2014-073
+2014-073
+2014-073
