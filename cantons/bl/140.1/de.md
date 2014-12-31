@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "140.1"
 title: "Dekret zum Verwaltungsorganisationsgesetz"
 lang: "de"
-version: "2013-07-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/140.1/versions/1055/show_as_json"
+version: "2015-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/140.1/versions/1072/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3199"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Dekret<br>zum Verwaltungsorganisationsgesetz \*
 
-Vom 06.06.1983 (Stand 01.07.2013)
+Vom 06.06.1983 (Stand 01.01.2015)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -56,11 +56,12 @@ beschliesst:
 
 <sup>1</sup> Die Sicherheitsdirektion umfasst folgende Bereiche:
 
-- a. Generalsekretariat
-- b. Polizei
-- c. Sicherheit 1
-- d. Sicherheit 2
-- e. Zivilrecht
+- a. \* Generalsekretariat,
+- b. \* Polizei,
+- c. \* Sicherheit 1,
+- d. \* Sicherheit 2,
+- e. \* Staatsanwaltschaft,
+- f. \* Zivilrecht.
 
 <sup>2</sup> Die Bau- und Umweltschutzdirektion umfasst folgende Bereiche: \*
 
@@ -189,7 +190,7 @@ GS 28.448
 
 # Anhänge
 
-- [Anhang 1: Vademekum](https://bl.clex.ch/api/annex_document_dictionaries/657)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/661)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -209,6 +210,13 @@ GS 28.448
 | 17.11.2011 | 01.01.2012 | § 4 | totalrevidiert | GS 37.879 |
 | 18.10.2012 | 01.07.2013 | § 3a Abs. 2 | geändert | GS 38.338 |
 | 21.03.2013 | 01.04.2013 | § 4 Abs. 1, Bst. 3. | aufgehoben | GS 38.96 |
+| 16.01.2014 | 01.01.2015 | § 3a Abs. 1, Bst. a. | geändert | GS 2014.048 |
+| 16.01.2014 | 01.01.2015 | § 3a Abs. 1, Bst. b. | geändert | GS 2014.048 |
+| 16.01.2014 | 01.01.2015 | § 3a Abs. 1, Bst. c. | geändert | GS 2014.048 |
+| 16.01.2014 | 01.01.2015 | § 3a Abs. 1, Bst. d. | geändert | GS 2014.048 |
+| 16.01.2014 | 01.01.2015 | § 3a Abs. 1, Bst. e. | geändert | GS 2014.048 |
+| 16.01.2014 | 01.01.2015 | § 3a Abs. 1, Bst. f. | eingefügt | GS 2014.048 |
+| 16.01.2014 | 01.01.2015 | Anhang 1 | Name und Inhalt geändert | GS 2014.048 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -222,12 +230,19 @@ GS 28.448
 | § 3 Abs. 1, Bst. d. | 10.01.2008 | 01.07.2008 | geändert | GS 36.662 |
 | § 3 Abs. 1, Bst. e. | 05.06.2003 | 01.08.2003 | geändert | GS 34.1079 |
 | § 3a | 12.03.2009 | 01.09.2010 | eingefügt | GS 37.208 |
+| § 3a Abs. 1, Bst. a. | 16.01.2014 | 01.01.2015 | geändert | GS 2014.048 |
+| § 3a Abs. 1, Bst. b. | 16.01.2014 | 01.01.2015 | geändert | GS 2014.048 |
+| § 3a Abs. 1, Bst. c. | 16.01.2014 | 01.01.2015 | geändert | GS 2014.048 |
+| § 3a Abs. 1, Bst. d. | 16.01.2014 | 01.01.2015 | geändert | GS 2014.048 |
+| § 3a Abs. 1, Bst. e. | 16.01.2014 | 01.01.2015 | geändert | GS 2014.048 |
+| § 3a Abs. 1, Bst. f. | 16.01.2014 | 01.01.2015 | eingefügt | GS 2014.048 |
 | § 3a Abs. 2 | 18.10.2012 | 01.07.2013 | geändert | GS 38.338 |
 | § 4 | 17.11.2011 | 01.01.2012 | totalrevidiert | GS 37.879 |
 | § 4 Abs. 1, Bst. 3. | 21.03.2013 | 01.04.2013 | aufgehoben | GS 38.96 |
 | § 4 Abs. 2 | 20.09.2001 | 01.01.2002 | geändert | GS 34.257 |
 | § 12a | 09.09.1985 | 01.10.1985 | eingefügt | GS 29.87 |
 | § 12b | 17.12.1996 | 31.12.1996 | eingefügt | GS 32.721 |
+| Anhang 1 | 16.01.2014 | 01.01.2015 | Name und Inhalt geändert | GS 2014.048 |
 
 [^1]: SGS 140, GS 28.436
 [^2]: GS 18.17, aufgehoben (GS 28.502).
