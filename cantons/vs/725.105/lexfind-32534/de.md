@@ -1,10 +1,10 @@
 ---
 jurisdiction: "VS"
 number: "725.105"
-title: "Reglement über die Gebühren und Entschädigungen, die beim Vollzug des Strassengesetzes erhoben werden"
+title: "Reglement über die Gebühren und Entschädigungen, die beim Vollzug des Strassengesetzes erhoben werden --> 725.108"
 lang: "de"
-version: "2003-06-02"
-source: "https://www.lexfind.ch/tolv/188028/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/188066/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32534"
 format: "pdf"
 ---
@@ -51,8 +51,8 @@ Strassenplans (Art. 50 Abs. 2 und 3 StrG): mindestens 200 Franken;
 c) Bewilligungen für die Benutzung des öffentlichen Eigentums des Kantons,
 das den Gemeingebrauch übersteigt (Art. 139 StrG);
 d) Konzessionen für die Inanspruchnahme des öffentlichen Eigentums des
-Kantons zur Erstellung von dauerhaften Bauten und Anlagen, (Art. 141
-Abs. 2 StrG) je nach Zone: mindestens 500 Franken;
+Kantons zur Erstellung von dauerhaften Bauten und Anlagen (Art. 141
+Abs. 2 StrG), je nach Zone;1
 e) Bewilligungen für Fahrzeuge ohne Bereifung, usw. (Art. 156 StrG);
 f) Bewilligungen von Ablagen von Baustellen und Holz, usw. (Art. 160
 StrG);
@@ -133,5 +133,21 @@ in Kraft.
 So beschlossen im Staatsrat zu Sitten, den 29. April 2003.
 Der Präsident des Staatsrates: Thomas Burgener
 Der Staatskanzler: Henri v. Roten
+Titel und Änderungen
+Reglement über die Gebühren und
+Entschädigungen, die beim Vollzug des
+Strassengesetzes erhoben werden vom 29.
+April 2003
+1
+Änderung vom 16. Dezember 2014
 
 Powered by TCPDF (www.tcpdf.org)
+
+Veröffentlichung
+
+Inkrafftreten
+02.06.2003
+
+Abl. Nr. 52/2014
+
+01.01.2015
