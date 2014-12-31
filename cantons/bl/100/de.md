@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "100"
 title: "Verfassung des Kantons Basel-Landschaft"
 lang: "de"
-version: "2014-04-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/100/versions/241/show_as_json"
+version: "2015-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/100/versions/1036/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3696"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verfassung<br>des Kantons Basel-Landschaft
 
-Vom 17.05.1984 (Stand 01.04.2014)
+Vom 17.05.1984 (Stand 01.01.2015)
 
 Das Baselbieter Volk, eingedenk seiner Verantwortung vor Gott für Mensch, Gemeinschaft und Umwelt, im Willen, Freiheit und Recht im Rahmen seiner demokratischen Tradition und Ordnung zu schützen, gewiss, dass die Stärke des Volkes sich misst am Wohle der Schwachen, in der Absicht, die Entfaltung des Menschen als Individuum und als Glied der Gemeinschaft zu erleichtern, entschlossen, den Kanton als souveränen Stand in der Eidgenossenschaft zu festigen und ihn in seiner Vielfalt zu erhalten, gibt sich folgende Verfassung:[^1]
 
@@ -1065,6 +1065,8 @@ medizinischen Lehre und ordnet die Ausübung der Heilberufe.
 
 <sup>2</sup> Er übt die Hoheit über Gewässer und Kantonsstrassen aus.
 
+<sup>3</sup> Der Kanton kann im Gesetz Parkierungserleichterungen für gewerblich genutzte Fahrzeuge vorsehen, die für alle Gemeinde- und Kantonsstrassen gelten; er regelt die Gebührenerhebung. \*
+
 ###### § 119 Bau- und Vermessungswesen
 
 <sup>1</sup> Der Kanton ordnet das Bauwesen sowie das Vermessungs- und Katasterwesen.
@@ -1373,7 +1375,7 @@ GS 29.276
 
 # Anhänge
 
-- [Anhang 1: Vademekum](https://bl.clex.ch/api/annex_document_dictionaries/40)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/621)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -1441,6 +1443,8 @@ GS 29.276
 | 09.02.2014 | 01.03.2014 | § 106a Abs. 2 | geändert | GS 2014.023 |
 | 09.02.2014 | 01.03.2014 | § 106a Abs. 4 | geändert | GS 2014.023 |
 | 09.02.2014 | 01.03.2014 | § 106a Abs. 5 | eingefügt | GS 2014.023 |
+| 13.02.2014 | 01.01.2015 | § 118 Abs. 3 | eingefügt | GS 2014.059 |
+| 13.02.2014 | 01.01.2015 | Anhang 1 | Name und Inhalt geändert | GS 2014.059 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -1499,6 +1503,7 @@ GS 29.276
 | § 106a Abs. 2 | 09.02.2014 | 01.03.2014 | geändert | GS 2014.023 |
 | § 106a Abs. 4 | 09.02.2014 | 01.03.2014 | geändert | GS 2014.023 |
 | § 106a Abs. 5 | 09.02.2014 | 01.03.2014 | eingefügt | GS 2014.023 |
+| § 118 Abs. 3 | 13.02.2014 | 01.01.2015 | eingefügt | GS 2014.059 |
 | § 121 Abs. 4 | 05.06.2005 | 06.06.2005 | eingefügt | GS 35.892 |
 | § 124 | 11.06.1998 | 01.01.1999 | totalrevidiert | GS 33.498 |
 | § 127a | 30.03.1992 | 01.08.1993 | eingefügt | GS 31.322 |
@@ -1508,6 +1513,7 @@ GS 29.276
 | § 155 | 19.10.1989 | 01.01.1994 | eingefügt | GS 31.488 |
 | § 156 | 12.03.2009 | 01.01.2011 | eingefügt | GS 37.112 |
 | § 157 | 12.03.2009 | 01.01.2011 | eingefügt | GS 37.112 |
+| Anhang 1 | 13.02.2014 | 01.01.2015 | Name und Inhalt geändert | GS 2014.059 |
 
 [^1]: In der Volksabstimmung vom 4. November 1984 angenommen; mit Bundesbeschluss vom 11. Juni 1986 gewährleistet, § 115 Absatz 2 Satz 2 jedoch unter Vorbehalt von Artikel 24<sup>quinquies</sup> der Bundesverfassung und der darauf beruhenden Bundesgesetzgebung (BBI 1986 II 681); in Kraft seit 1. Januar 1987.
 [^2]: Satz 2 unter dem Vorbehalt von Art. 24<sup>quinquies</sup> der BV und der darauf beruhenden BG gewährleistet (BBI 1986 II 681).
