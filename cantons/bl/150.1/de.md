@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "150.1"
 title: "Dekret zum Personalgesetz"
 lang: "de"
-version: "2014-04-01"
-source: "https://www.lexfind.ch/tolv/12076/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/12081/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3057"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Dekret
 zum Personalgesetz (Personaldekret)
-Vom 8. Juni 2000 (Stand 1. April 2014)
+Vom 8. Juni 2000 (Stand 1. Januar 2015)
 
 Der Landrat des Kantons Basel-Landschaft,
 gestützt auf § 67 Absatz 1 Buchstabe d der Verfassung des Kantons Basel-Landschaft vom 17. Mai 19841) sowie auf § 30, § 32 Absatz 1, § 39 Absatz 1, § 57 Absatz 4, § 59 Absatz 4, § 65 des Gesetzes vom 25. September
@@ -40,9 +40,9 @@ Kantons zu respektieren.
 3
 Einzelheiten regelt der Landrat.
 § 3
-Mitarbeiterinnen und Mitarbeiter der Polizei
+Mitarbeiterinnen und Mitarbeiter der Polizei Basel-Landschaft *
 1
-Für die Mitarbeiterinnen und Mitarbeiter der Polizei bestimmt deren Anstellungsbehörde den Inhalt und das Verfahren der Anlobung.
+Für die Mitarbeiterinnen und Mitarbeiter der Polizei Basel-Landschaft bestimmt deren Anstellungsbehörde den Inhalt und das Verfahren der Anlobung. *
 
 1) GS 29.276, SGS 100
 2) GS 32.1008, SGS 150
@@ -881,10 +881,9 @@ Der Landrat beschliesst jährlich per 1. Januar über den Ausgleich der Teuerung
 
 GS 33.1248
 
-18
-
 150.1
 
+18
 2
 
 Der Regierungsrat stellt dem Landrat nach Verhandlung mit der Arbeitsgemeinschaft der Personalverbände Antrag über die Höhe des Teuerungsausgleichs. Orientierungsgrösse für die Verhandlungen des Regierungsrats mit
@@ -902,23 +901,30 @@ Bei den Vergütungen für die Inhaberinnen und Inhaber kantonaler Nebenämter fi
 Berufliche Vorsorge für die Mitarbeiterinnen und Mitarbeiter
 1
 Die Sicherung der Mitarbeiterinnen und Mitarbeiter gegen die wirtschaftlichen
-Folgen von Alter, Invalidität und Tod wird im Dekret vom 22. April 20041) über
-die berufliche Vorsorge durch die Basellandschaftliche Pensionskasse geregelt.
+Folgen von Alter, Invalidität und Tod wird im Dekret vom 16. Mai 2013 1) über
+die berufliche Vorsorge durch die Basellandschaftliche Pensionskasse (Pensionskassendekret) und im entsprechenden Vorsorgereglement der Basellandschaftlichen Pensionskasse geregelt. *
 § 50a *
 
 Spezielle Beiträge des Kantons an Sozialversicherungseinrichtungen
+
 1
-Kündigt eine Mitarbeiterin oder ein Mitarbeiter des Kantons das Arbeitsverhältnis im Hinblick auf eine vorzeitige Pensionierung auf einen Zeitpunkt nach
-Vollendung des 60. Altersjahres, so leistet der Kanton an den Wegkauf gemäss § 35 Absatz 4 des Dekrets über die berufliche Vorsorge durch die Basellandschaftliche Pensionskasse (BLPK Dekret) einen Beitrag. *
-2
-Diese Wegkaufsleistung des Kantons erfolgt unabhängig von einer Wegkaufsleistung der Mitarbeiterin oder des Mitarbeiters.
+
+…*
+…*
 3
-Der Beitrag des Kantons beläuft sich auf die Hälfte der notwendigen Einmaleinlage, maximal aber auf 25'000 Franken pro Jahr Differenz zwischen der vorzeitigen und der ordentlichen Pensionierung gemäss § 33 Absatz 1 des BLPK
-Dekrets; bei angebrochenen Jahren reduziert sich der Beitrag anteilsmässig. *
+…*
 4
 Im Falle einer Kündigung des Arbeitsverhältnisses durch die Anstellungsbehörde aufgrund § 19 Absatz 3 Buchstabe b Personalgesetz gegenüber Mitarbeitenden, die im Zeitpunkt der Kündigung das 60. Altersjahr vollendet haben,
 können auf dem Verordnungsweg weitere Kapitalabfindungen festgelegt werden. *
-1) GS 35.93, SGS 834.2
+2
+
+§ 51
+Berufliche Vorsorge für die Mitglieder des Regierungsrates
+1
+Die Sicherung der Mitglieder des Regierungsrates gegen die wirtschaftlichen
+Folgen von Nichtwiederwahl, Alter, Invalidität und Tod wird in einem besonderen Dekret geregelt
+
+1) SGS 834.1, GS 38.0281
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -928,11 +934,6 @@ GS 33.1248
 
 150.1
 
-§ 51
-Berufliche Vorsorge für die Mitglieder des Regierungsrates
-1
-Die Sicherung der Mitglieder des Regierungsrates gegen die wirtschaftlichen
-Folgen von Nichtwiederwahl, Alter, Invalidität und Tod wird in einem besonderen Dekret geregelt
 § 52
 
 Abgangsentschädigung für auf Amtsperiode gewählte Mitarbeiterinnen und Mitarbeiter
@@ -970,6 +971,9 @@ Rückerstattung zu Unrecht bezogener Leistungen
 1
 Zu Unrecht erhaltene Leistungen sind dem Arbeitgeber innert angemessener
 Frist zurückzuerstatten.
+2
+In Härtefällen kann der Regierungsrat die Rückerstattung reduzieren oder erlassen.
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1248
@@ -977,11 +981,9 @@ GS 33.1248
 150.1
 
 20
-2
-
-In Härtefällen kann der Regierungsrat die Rückerstattung reduzieren oder erlassen.
 2.12 Geltendmachung vermögensrechtlicher Ansprüche aus dem
 Arbeitsverhältnis
+
 § 56
 Verwirkung
 1
@@ -1016,6 +1018,9 @@ Zeugenaussage nachzukommen. Die Vorschriften der Strafprozessordnung
 gelten analog.
 3
 Die Behörden und Amtsstellen leisten dem Untersuchungsorgan Rechtshilfe.
+4
+Die Untersuchung hat sich auch auf unverjährte Verstösse zu erstrecken, die
+nicht Gegenstand des Einleitungsbeschlusses waren.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1025,10 +1030,6 @@ GS 33.1248
 
 150.1
 
-4
-
-Die Untersuchung hat sich auch auf unverjährte Verstösse zu erstrecken, die
-nicht Gegenstand des Einleitungsbeschlusses waren.
 § 59
 Verteidigung und Verfahren
 1
@@ -1063,6 +1064,8 @@ Die Aussagen der bzw. des Beschuldigten, der Zeuginnen bzw. Zeugen, Auskunftsper
 2
 Die betroffene Mitarbeiterin bzw. der betroffene Mitarbeiter und ihre Vertreterin bzw. sein Vertreter haben jederzeit das Recht, in die Untersuchungsakten
 Einsicht zu nehmen. Soweit sie nicht ohnehin dem Amtsgeheimnis unterstehen, kann ihnen verboten werden, bestimmte Aktenstellen Drittpersonen bekanntzugeben.
+3
+Vor dem Abschluss der Untersuchung ist der Mitarbeiterin bzw. dem Mitarbeiter und ihrer Vertreterin bzw. ihrem Vertreter Gelegenheit zu ergänzender Antragsstellung einzuräumen.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1071,9 +1074,7 @@ GS 33.1248
 150.1
 
 22
-3
 
-Vor dem Abschluss der Untersuchung ist der Mitarbeiterin bzw. dem Mitarbeiter und ihrer Vertreterin bzw. ihrem Vertreter Gelegenheit zu ergänzender Antragsstellung einzuräumen.
 § 64
 Verhältnis der Verantwortlichkeiten zueinander
 1
@@ -1114,6 +1115,7 @@ Betriebskommissionen
 Die Mitglieder der Betriebskommissionen werden in geheimer Wahl für 4 Jahre bestimmt. Wählbar sind alle Mitarbeiterinnen und Mitarbeiter eines Organisationsbereiches.
 2
 Der Regierungsrat regelt das Verfahren.
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1248
@@ -2038,6 +2040,73 @@ GS 37.885
 
 16.05.2013
 
+01.01.2015
+
+§ 50 Abs. 1
+
+geändert
+
+GS 38.0281
+
+16.05.2013
+
+01.01.2015
+
+§ 50a Abs. 1
+
+aufgehoben
+
+GS 38.0281
+
+16.05.2013
+
+01.01.2015
+
+§ 50a Abs. 2
+
+aufgehoben
+
+GS 38.0281
+
+16.05.2013
+
+01.01.2015
+
+§ 50a Abs. 3
+
+aufgehoben
+
+GS 38.0281
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1248
+
+150.1
+
+28
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+16.05.2013
+
+01.01.2015
+
+Anhang 3
+
+Inhalt geändert
+
+GS 38.0281
+
+16.05.2013
+
 01.07.2013
 
 § 12 Abs. 3
@@ -2075,23 +2144,6 @@ GS 38.315
 geändert
 
 GS 38.315
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1248
-
-150.1
-
-28
-Beschluss
-
-Inkraft seit
-
-Element
-
-Wirkung
-
-Publiziert mit
 
 28.11.2013
 
@@ -2183,6 +2235,56 @@ eingefügt
 
 GS 38.315
 
+16.01.2014
+
+01.01.2015
+
+§3
+
+Titel geändert
+
+GS 2014.048
+
+16.01.2014
+
+01.01.2015
+
+§ 3 Abs. 1
+
+geändert
+
+GS 2014.048
+
+16.01.2014
+
+01.01.2015
+
+Anhang 3
+
+Name und Inhalt geändert
+
+GS 2014.048
+
+10.12.2014
+
+01.01.2015
+
+Anhang 2
+
+Name und Inhalt geändert
+
+GS 2014.127
+
+10.12.2014
+
+01.01.2015
+
+Anhang 3
+
+Inhalt geändert
+
+GS 2014.127
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1248
@@ -2221,6 +2323,26 @@ Ingress
 geändert
 
 GS 34.1085
+
+§3
+
+16.01.2014
+
+01.01.2015
+
+Titel geändert
+
+GS 2014.048
+
+§ 3 Abs. 1
+
+16.01.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.048
 
 § 4 Abs. 1
 
@@ -2562,6 +2684,23 @@ aufgehoben
 
 GS 37.391
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1248
+
+150.1
+
+30
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 27
 
 22.03.2007
@@ -2581,23 +2720,6 @@ GS 36.68
 aufgehoben
 
 GS 36.68
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1248
-
-150.1
-
-30
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 29
 
@@ -2949,6 +3071,16 @@ totalrevidiert
 
 GS 37.710
 
+§ 50 Abs. 1
+
+16.05.2013
+
+01.01.2015
+
+geändert
+
+GS 38.0281
+
 § 50a
 
 17.11.2011
@@ -2969,6 +3101,43 @@ geändert
 
 GS 37.888
 
+§ 50a Abs. 1
+
+16.05.2013
+
+01.01.2015
+
+aufgehoben
+
+GS 38.0281
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1248
+
+150.1
+
+31
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+§ 50a Abs. 2
+
+16.05.2013
+
+01.01.2015
+
+aufgehoben
+
+GS 38.0281
+
 § 50a Abs. 3
 
 09.02.2012
@@ -2978,6 +3147,16 @@ GS 37.888
 geändert
 
 GS 37.888
+
+§ 50a Abs. 3
+
+16.05.2013
+
+01.01.2015
+
+aufgehoben
+
+GS 38.0281
 
 § 50a Abs. 4
 
@@ -3008,23 +3187,6 @@ GS 37.710
 geändert
 
 GS 37.97
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1248
-
-150.1
-
-31
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 66
 
@@ -3115,6 +3277,46 @@ GS 35.168
 aufgehoben
 
 GS 37.710
+
+Anhang 2
+
+10.12.2014
+
+01.01.2015
+
+Name und Inhalt geändert
+
+GS 2014.127
+
+Anhang 3
+
+16.05.2013
+
+01.01.2015
+
+Inhalt geändert
+
+GS 38.0281
+
+Anhang 3
+
+16.01.2014
+
+01.01.2015
+
+Name und Inhalt geändert
+
+GS 2014.048
+
+Anhang 3
+
+10.12.2014
+
+01.01.2015
+
+Inhalt geändert
+
+GS 2014.127
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -3797,7 +3999,7 @@ Finanz- und Kirchendirektion
 Kanton Basel-Landschaft
 Personalamt
 
-Lohntabelle 2014
+Lohntabelle 2015
 Anhang II zum Personaldekret (SGS 150.1)
 
 Inhalt
@@ -3832,6 +4034,7 @@ Gewährter Teuerungsausgleich
 2012
 2013
 2014
+2015
 
 100.0
 103.3
@@ -3849,6 +4052,7 @@ Gewährter Teuerungsausgleich
 112.3
 112.6
 114.1
+117.1
 117.1
 117.1
 117.1
@@ -3873,6 +4077,7 @@ Gewährter Teuerungsausgleich
 0.3%
 1.3%
 2.6%
+0.0%
 0.0%
 0.0%
 0.0%
@@ -3911,9 +4116,9 @@ Stunden pro Woche
 
 Personalamt Kanton Basel-Landschaft
 
-Januar 2014
+Januar 2015
 
-Lohntabelle 2014
+Lohntabelle 2015
 (Anhang II zum Personaldekret)
 
 Lohnklasse 1
@@ -4330,9 +4535,9 @@ Personalamt Kanton Basel-Landschaft
 
 27
 
-Januar 2014
+Januar 2015
 
-Lohntabelle 2014
+Lohntabelle 2015
 (Anhang II zum Personaldekret)
 
 Lohnklasse 3
@@ -4749,9 +4954,9 @@ Personalamt Kanton Basel-Landschaft
 
 27
 
-Januar 2014
+Januar 2015
 
-Lohntabelle 2014
+Lohntabelle 2015
 (Anhang II zum Personaldekret)
 
 Lohnklasse 5
@@ -5168,9 +5373,9 @@ Personalamt Kanton Basel-Landschaft
 
 27
 
-Januar 2014
+Januar 2015
 
-Lohntabelle 2014
+Lohntabelle 2015
 (Anhang II zum Personaldekret)
 
 Lohnklasse 7
@@ -5587,9 +5792,9 @@ Personalamt Kanton Basel-Landschaft
 
 27
 
-Januar 2014
+Januar 2015
 
-Lohntabelle 2014
+Lohntabelle 2015
 (Anhang II zum Personaldekret)
 
 Lohnklasse 9
@@ -6006,9 +6211,9 @@ Personalamt Kanton Basel-Landschaft
 
 27
 
-Januar 2014
+Januar 2015
 
-Lohntabelle 2014
+Lohntabelle 2015
 (Anhang II zum Personaldekret)
 
 Lohnklasse 11
@@ -6425,9 +6630,9 @@ Personalamt Kanton Basel-Landschaft
 
 27
 
-Januar 2014
+Januar 2015
 
-Lohntabelle 2014
+Lohntabelle 2015
 (Anhang II zum Personaldekret)
 
 Lohnklasse 13
@@ -6844,9 +7049,9 @@ Personalamt Kanton Basel-Landschaft
 
 27
 
-Januar 2014
+Januar 2015
 
-Lohntabelle 2014
+Lohntabelle 2015
 (Anhang II zum Personaldekret)
 
 Lohnklasse 15
@@ -7263,9 +7468,9 @@ Personalamt Kanton Basel-Landschaft
 
 27
 
-Januar 2014
+Januar 2015
 
-Lohntabelle 2014
+Lohntabelle 2015
 (Anhang II zum Personaldekret)
 
 Lohnklasse 17
@@ -7682,9 +7887,9 @@ Personalamt Kanton Basel-Landschaft
 
 27
 
-Januar 2014
+Januar 2015
 
-Lohntabelle 2014
+Lohntabelle 2015
 (Anhang II zum Personaldekret)
 
 Lohnklasse 19
@@ -8101,9 +8306,9 @@ Personalamt Kanton Basel-Landschaft
 
 27
 
-Januar 2014
+Januar 2015
 
-Lohntabelle 2014
+Lohntabelle 2015
 (Anhang II zum Personaldekret)
 
 Lohnklasse 21
@@ -8520,9 +8725,9 @@ Personalamt Kanton Basel-Landschaft
 
 27
 
-Januar 2014
+Januar 2015
 
-Lohntabelle 2014
+Lohntabelle 2015
 (Anhang II zum Personaldekret)
 
 Lohnklasse 23
@@ -8939,9 +9144,9 @@ Personalamt Kanton Basel-Landschaft
 
 27
 
-Januar 2014
+Januar 2015
 
-Lohntabelle 2014
+Lohntabelle 2015
 (Anhang II zum Personaldekret)
 
 Lohnklasse 25
@@ -9358,9 +9563,9 @@ Personalamt Kanton Basel-Landschaft
 
 27
 
-Januar 2014
+Januar 2015
 
-Lohntabelle 2014
+Lohntabelle 2015
 (Anhang II zum Personaldekret)
 
 Lohnklasse 27
@@ -9777,13 +9982,13 @@ Personalamt Kanton Basel-Landschaft
 
 27
 
-Januar 2014
+Januar 2015
 
 Finanz- und Kirchendirektion
 Kanton Basel-Landschaft
 Personalamt
 
-Familien- und Erziehungszulagen 2014
+Familien- und Erziehungszulagen 2015
 in Fr.
 Erziehungszulage bei einer Vollzeitbeschäftigung, monatlich*
 a. bis
@@ -9842,7 +10047,7 @@ Die monatliche Ausbildungszulage beträgt pro Kind
 
 Familien- und Erziehungszulagen
 
-Januar 2014
+Januar 2015
 
 Finanz- und Kirchendirektion
 Kanton Basel-Landschaft
@@ -9955,7 +10160,7 @@ Vergütung von Mandaten an unselbständig Erwerbende (SGS 153.18) festgelegt.
 
 Ausnahmen
 
-Januar 2014
+Januar 2015
 
 Erlasstitel
 
@@ -9987,11 +10192,35 @@ In Kraft seit
 
 Bemerkungen
 
+10.12.2014
+
+2014.127
+
+01.01.2015
+
+LRV 2014/390
+
+16.01.2014
+
+2014.048
+
+01.01.2015
+
+LRV 2012/227
+
 28.11.2013
 
 38.315
 
 01.01.2014
+
+16.05.2013
+
+38.0281
+
+01.01.2015
+
+LRV 2012/176
 
 16.05.2013
 
@@ -10109,6 +10338,7 @@ Traktandum 6; LRV 2009-220
 
 01.07.2009
 
+2
 05.06.2008
 
 36.672
@@ -10127,7 +10357,6 @@ Traktandum 6; LRV 2009-220
 
 01.04.2007
 
-2
 08.03.2007
 
 36.32
