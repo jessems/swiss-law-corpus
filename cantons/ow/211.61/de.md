@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "211.61"
 title: "Verordnung betreffend die Einführung des Kindes- und Erwachsenenschutzrechts"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/70299/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/70301/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13883"
 format: "pdf"
 ---
@@ -13,10 +13,9 @@ format: "pdf"
 Verordnung
 betreffend die Einführung des Kindes- und
 Erwachsenenschutzrechts
-vom 3. Mai 2012 (Stand 1. Januar 2013)
+vom 3. Mai 2012 (Stand 1. Januar 2015)
 Der Kantonsrat des Kantons Obwalden,
-in Ausführung des Schweizerischen Zivilgesetzbuches (ZGB) vom 10.
-Dezember 1907 (Erwachsenenschutz, Personenrecht und Kindesrecht) 1),
+in Ausführung des Schweizerischen Zivilgesetzbuches (ZGB) vom 10. Dezember 1907 (Erwachsenenschutz, Personenrecht und Kindesrecht) 1),
 gestützt auf Artikel 62, 63 und 67 des Gesetzes betreffend die Einführung
 des Schweizerischen Zivilgesetzbuches vom 30. April 1911 2),
 beschliesst:
@@ -40,14 +39,15 @@ Zusammensetzung, Wahl und Vereinbarung
 
 1
 
-Die Kindes- und Erwachsenenschutzbehörde besteht aus drei
+Die Kindes- und Erwachsenenschutzbehörde besteht aus drei bis fünf
 Mitgliedern, die über eine Ausbildung namentlich in den Fachbereichen
-Recht, Sozialarbeit, Pädagogik, Psychologie oder Medizin verfügen.
-Weiter gehören zur Behörde zwei bis fünf Ersatzmitglieder, welche die
-Stellvertretung sicherstellen.
-
-1
+Recht, Sozialarbeit, Pädagogik, Psychologie oder Medizin verfügen. Weiter gehören zur Behörde zwei bis fünf Ersatzmitglieder, welche die Stellvertretung sicherstellen. *
 2
+
+Der Regierungsrat wählt die Amtsstellenleitung, die übrigen Mitglieder
+sowie die Ersatzmitglieder. Die Mitglieder dürfen nicht den unterstützenden Diensten angehören oder als Beiständin oder Beistand tätig sein.
+1)
+2)
 
 SR 210; Änderung vom 19. Dezember 2008 (AS 2011 725)
 GDB 210.1
@@ -55,12 +55,6 @@ GDB 210.1
 OGS 2012, 30
 
 211.61
-2
-
-Der Regierungsrat wählt die Amtsstellenleitung, die übrigen Mitglieder
-sowie die Ersatzmitglieder. Die Mitglieder dürfen nicht den
-unterstützenden Diensten angehören oder als Beiständin oder Beistand
-tätig sein.
 3
 
 Der Regierungsrat kann durch Vereinbarungen mit anderen Kantonen
@@ -76,18 +70,10 @@ Regel mit drei Mitgliedern. Stimmenthaltungen sind unzulässig.
 2
 
 Die Amtsstellenleitung oder deren Stellvertretung kann bei Dringlichkeit
-superprovisorische Massnahmen nach Art. 445 Abs. 2 ZGB3) anordnen.
+superprovisorische Massnahmen nach Art. 445 Abs. 2 ZGB 3) anordnen.
 3
 
-Der Regierungsrat bezeichnet in Ausführungsbestimmungen jene
-Geschäfte,
-über
-die
-ein
-Mitglied
-der
-Kindesund
-Erwachsenenschutzbehörde allein entscheidet.
+Der Regierungsrat bezeichnet in Ausführungsbestimmungen jene Geschäfte, über die ein Mitglied der Kindes- und Erwachsenenschutzbehörde allein entscheidet.
 Art. 4
 
 Aufgaben, Zuständigkeit und Sitz
@@ -115,25 +101,12 @@ oder der umfassenden Beistandschaft ihren Wohnsitz verlegt.
 
 Bei Übertragung einer Massnahme von und zu einer anderen Kindesund Erwachsenenschutzbehörde gilt Absatz 3 sinngemäss.
 Art. 5
-1
 
 Unterstützende Dienste
 
-Die
-Kindesund
-Erwachsenenschutzbehörde
-verfügt
-unterstützende Dienste. Diese sind Teil der kantonalen Amtsstelle.
+1
 
-3
-
-2
-
-SR 210
-
-über
-
-211.61
+Die Kindes- und Erwachsenenschutzbehörde verfügt über unterstützende Dienste. Diese sind Teil der kantonalen Amtsstelle.
 2
 
 Die unterstützenden Dienste haben die Aufgaben zu erfüllen, die ihnen
@@ -144,6 +117,13 @@ erforderlichen Abklärungen und besorgen das Sekretariat.
 
 Im Rahmen ihrer Aufgaben sind sie befugt, im Namen der Kindes- und
 Erwachsenenschutzbehörde zu handeln.
+3)
+
+2
+
+SR 210
+
+211.61
 4
 
 Die Kindes- und Erwachsenenschutzbehörde kann weitere Behörden
@@ -155,32 +135,14 @@ Geschäftsordnung
 
 1
 
-Die
-Kindesund
-Geschäftsordnung.
-
-Erwachsenenschutzbehörde
-
+Die Kindes- und Erwachsenenschutzbehörde erlässt eine Geschäftsordnung.
 2
 
-erlässt
-
-Sie regelt insbesondere die Verteilung der Geschäfte,
-Verfahrensleitung,
-die
-Protokollierung,
-den
-Pikettdienst,
-Stellvertretung sowie die Tätigkeit der unterstützenden Dienste.
-
-eine
-die
-die
-
+Sie regelt insbesondere die Verteilung der Geschäfte, die Verfahrensleitung, die Protokollierung, den Pikettdienst, die Stellvertretung sowie die
+Tätigkeit der unterstützenden Dienste.
 3
 
-Die Geschäftsordnung ist von dem für die Aufsicht zuständigen
-Departement zu genehmigen.
+Die Geschäftsordnung ist von dem für die Aufsicht zuständigen Departement zu genehmigen.
 1.2. Mandatsführung
 Art. 7
 
@@ -188,24 +150,15 @@ Zuständigkeit, Organisation und Kosten
 
 1
 
-Zuständig für ein Mandat ist jeweils die Einwohnergemeinde am
-Wohnsitz der betroffenen Person, soweit die Kindes- und
-Erwachsenenschutzbehörde nichts anderes bestimmt.
+Zuständig für ein Mandat ist jeweils die Einwohnergemeinde am Wohnsitz der betroffenen Person, soweit die Kindes- und Erwachsenenschutzbehörde nichts anderes bestimmt.
 2
 
-Die Einwohnergemeinden sorgen für eine ausreichende Anzahl an
-berufsmässigen und privaten Beiständinnen und Beiständen, welche die
-erforderliche Eignung mitbringen. Sie führen zuhanden der Kindes- und
-Erwachsenenschutzbehörde ein Verzeichnis.
+Die Einwohnergemeinden sorgen für eine ausreichende Anzahl an berufsmässigen und privaten Beiständinnen und Beiständen, welche die erforderliche Eignung mitbringen. Sie führen zuhanden der Kindes- und Erwachsenenschutzbehörde ein Verzeichnis.
 3
 
 Können die Entschädigung und der Spesenersatz der Beiständin oder
 des Beistands nicht aus dem Vermögen der betroffenen Person bezahlt
 werden, gilt Art. 24 dieser Verordnung.
-
-3
-
-211.61
 Art. 8
 
 Beiständin oder Beistand
@@ -213,33 +166,26 @@ a. Allgemein
 
 1
 
-Als Beiständin oder Beistand kann jede natürliche Person ernannt
-werden, welche über die für die vorgesehenen Aufgaben notwendigen
-persönlichen und fachlichen Voraussetzungen verfügt.
+Als Beiständin oder Beistand kann jede natürliche Person ernannt werden, welche über die für die vorgesehenen Aufgaben notwendigen persönlichen und fachlichen Voraussetzungen verfügt.
 2
 
 Die Aufgaben der Beiständin oder des Beistands richten sich nach dem
-Bundesrecht
-und
-den
-Anordnungen
-der
-Kindesund
-Erwachsenenschutzbehörde.
+Bundesrecht und den Anordnungen der Kindes- und Erwachsenenschutzbehörde.
+
+3
+
+211.61
 Art. 9
 
 b. Berufsbeistandschaft
 
 1
 
-Die Einwohnergemeinden führen zum Zwecke der Übernahme von
-Kindes- und Erwachsenenschutzaufgaben Berufsbeistandschaften.
+Die Einwohnergemeinden führen zum Zwecke der Übernahme von Kindes- und Erwachsenenschutzaufgaben Berufsbeistandschaften.
 2
 
-Die Berufsbeiständinnen oder Berufsbeistände übernehmen die
-Aufgaben, insbesondere die Betreuungs- und Verwaltungsmandate,
-welche die Kindes- und Erwachsenenschutzbehörde nicht einer
-Privatperson zuweist.
+Die Berufsbeiständinnen oder Berufsbeistände übernehmen die Aufgaben, insbesondere die Betreuungs- und Verwaltungsmandate, welche die
+Kindes- und Erwachsenenschutzbehörde nicht einer Privatperson zuweist.
 Art. 10
 
 Aufsicht
@@ -247,40 +193,19 @@ Aufsicht
 1
 
 Die Beiständinnen und Beistände unterstehen der fachlichen Aufsicht
-der Kindes- und Erwachsenenschutzbehörde. Diese kann ihnen
-Weisungen erteilen und Massnahmen ergreifen.
+der Kindes- und Erwachsenenschutzbehörde. Diese kann ihnen Weisungen erteilen und Massnahmen ergreifen.
 2
 
 Die Kindes- und Erwachsenenschutzbehörde kann insbesondere die
-Aufgabe den Beiständinnen oder Beiständen einer anderen
-Berufsbeistandschaft
-übertragen,
-wenn
-die
-zuständige
-Einwohnergemeinde:
+Aufgabe den Beiständinnen oder Beiständen einer anderen Berufsbeistandschaft übertragen, wenn die zuständige Einwohnergemeinde:
 a.
 nicht über eine ausreichende Anzahl an Berufsbeiständinnen und
 Berufsbeiständen verfügt;
 b.
-nicht über Berufsbeiständinnen und Berufsbeistände mit der
-erforderlichen Eignung verfügt.
+nicht über Berufsbeiständinnen und Berufsbeistände mit der erforderlichen Eignung verfügt.
 3
 
-Die Kosten der Übertragung
-Einwohnergemeinde.
-
-4
-
-gehen
-
-zulasten
-
-der
-
-zuständigen
-
-211.61
+Die Kosten der Übertragung gehen zulasten der zuständigen Einwohnergemeinde.
 2. Fürsorgerische Unterbringung
 2.1. Ambulante Massnahmen
 Art. 11
@@ -289,18 +214,18 @@ Zweck
 
 1
 
-Die Kindes- und Erwachsenenschutzbehörde kann ambulante
-Massnahmen anordnen, um einer fürsorgerischen Unterbringung
-entgegenzuwirken.
+Die Kindes- und Erwachsenenschutzbehörde kann ambulante Massnahmen anordnen, um einer fürsorgerischen Unterbringung entgegenzuwirken.
 Art. 12
+1
 
 Zulässigkeit und Inhalt
 
-1
+Zulässig sind Massnahmen, die geeignet erscheinen, eine fürsorgerische Unterbringung zu verhindern oder zu beenden oder einen Rückfall
+zu verhindern.
 
-Zulässig sind Massnahmen, die geeignet erscheinen, eine
-fürsorgerische Unterbringung zu verhindern oder zu beenden oder einen
-Rückfall zu verhindern.
+4
+
+211.61
 2
 
 Ambulante Massnahmen können insbesondere zum Inhalt haben:
@@ -317,10 +242,8 @@ sich ärztlich untersuchen und behandeln zu lassen.
 3
 
 Ambulante Massnahmen sind zu befristen. Sie sind aufzuheben, wenn
-sie ihren Zweck erfüllt haben. Spätestens zwei Jahre nach ihrer
-Anordnung oder bei einer fürsorgerischen Unterbringung fallen sie dahin,
-sofern die Kindes- und Erwachsenenschutzbehörde nicht eine andere
-Anordnung trifft.
+sie ihren Zweck erfüllt haben. Spätestens zwei Jahre nach ihrer Anordnung oder bei einer fürsorgerischen Unterbringung fallen sie dahin, sofern
+die Kindes- und Erwachsenenschutzbehörde nicht eine andere Anordnung trifft.
 Art. 13
 
 Überprüfung
@@ -328,17 +251,12 @@ Art. 13
 1
 
 Die Kindes- und Erwachsenenschutzbehörde kann die Beiständin oder
-den Beistand oder Dritte ermächtigen, durch geeignete Vorkehren die
-Einhaltung der Anweisungen zu überprüfen.
+den Beistand oder Dritte ermächtigen, durch geeignete Vorkehren die Einhaltung der Anweisungen zu überprüfen.
 2
 
 Sie kann die Beiständin oder den Beistand oder Dritte ermächtigen, zu
 diesem Zweck die Wohnung der betroffenen Person zu betreten, soweit
 möglich in deren Anwesenheit.
-
-5
-
-211.61
 2.2. Ärztliche Unterbringung
 Art. 14
 
@@ -347,30 +265,20 @@ Anordnung und Entlassung
 1
 
 Wenn Gefahr im Verzug liegt, kann die fürsorgerische Unterbringung
-auch durch die im Kanton zur selbstständigen Berufsausübung
-zugelassenen Ärztinnen oder Ärzte sowie durch die Chefärztinnen und
-Chefärzte, die leitenden Ärztinnen und Ärzte und die Oberärztinnen und
-Oberärzte des Kantonsspitals Obwalden angeordnet werden, längstens
-jedoch für sechs Wochen.
+auch durch die im Kanton zur selbstständigen Berufsausübung zugelassenen Ärztinnen oder Ärzte sowie durch die Chefärztinnen und Chefärzte,
+die leitenden Ärztinnen und Ärzte und die Oberärztinnen und Oberärzte
+des Kantonsspitals Obwalden angeordnet werden, längstens jedoch für
+sechs Wochen.
 2
 
-Die anordnende Ärztin oder der anordnende
-Unterbringungsentscheid
-unverzüglich
-der
-Erwachsenenschutzbehörde zu.
-
-Arzt stellt
-Kindes-
-
-den
-und
-
+Die anordnende Ärztin oder der anordnende Arzt stellt den Unterbringungsentscheid unverzüglich der Kindes- und Erwachsenenschutzbehörde zu.
 3
 
-Die Einrichtung meldet der Kindes- und Erwachsenenschutzbehörde
-unverzüglich die Entlassung. Sie organisiert mit der Entlassung eine
-geeignete Nachbetreuung.
+Die Einrichtung meldet der Kindes- und Erwachsenenschutzbehörde unverzüglich die Entlassung. Sie organisiert mit der Entlassung eine geeignete Nachbetreuung.
+
+5
+
+211.61
 Art. 15
 
 Weiterführung der Unterbringung
@@ -378,16 +286,7 @@ Weiterführung der Unterbringung
 1
 
 Hält die Einrichtung eine Unterbringung, die länger als sechs Wochen
-dauert,
-für
-notwendig,
-stellt
-sie
-bei
-der
-Kindesund
-Erwachsenenschutzbehörde einen Antrag auf Weiterführung der
-Massnahme.
+dauert, für notwendig, stellt sie bei der Kindes- und Erwachsenenschutzbehörde einen Antrag auf Weiterführung der Massnahme.
 2
 
 Der Antrag ist spätestens zehn Tage vor Ablauf der sechswöchigen Frist
@@ -398,22 +297,17 @@ Zurückbehaltung freiwillig Eingetretener
 
 1
 
-Die Bestimmungen in Art. 14 bis 19 dieser Verordnung über die
-Meldepflichten, die Weiterführung der Unterbringung sowie die
-Nachbetreuung gelten sinngemäss auch für Fälle der Zurückbehaltung
-freiwillig Eingetretener durch die Einrichtung.
+Die Bestimmungen in Art. 14 bis 19 dieser Verordnung über die Meldepflichten, die Weiterführung der Unterbringung sowie die Nachbetreuung
+gelten sinngemäss auch für Fälle der Zurückbehaltung freiwillig Eingetretener durch die Einrichtung.
 2.3. Nachbetreuung
 Art. 17
-1
 
 Zweck
 
+1
+
 Eine geeignete Nachbetreuung kann angeordnet werden, um einer
 Rückfallgefahr zu begegnen.
-
-6
-
-211.61
 2
 
 Gegenstand der Nachbetreuung können auch ambulante Massnahmen
@@ -424,24 +318,23 @@ Anordnung
 
 1
 
-Ist die Kindes- und Erwachsenenschutzbehörde für die Entlassung
-zuständig, so holt sie die Meinung der behandelnden Ärztin oder des
-behandelnden Arztes ein und ordnet eine geeignete Nachbetreuung an.
+Ist die Kindes- und Erwachsenenschutzbehörde für die Entlassung zuständig, so holt sie die Meinung der behandelnden Ärztin oder des behandelnden Arztes ein und ordnet eine geeignete Nachbetreuung an.
 2
 
 Ist die Einrichtung für die Entlassung zuständig, vereinbart sie mit der
 austretenden Person eine geeignete Nachbetreuung. Kommt keine solche
-Vereinbarung zustande, so beantragt sie vor der Entlassung bei der
-Kindes- und Erwachsenenschutzbehörde eine geeignete Nachbetreuung.
+Vereinbarung zustande, so beantragt sie vor der Entlassung bei der Kindes- und Erwachsenenschutzbehörde eine geeignete Nachbetreuung.
 Art. 19
+1
 
 Überprüfung
 
-1
-
 Für die Begleitung während der Nachbetreuung sowie die Überprüfung
-der Einhaltung der Anweisungen gilt Art. 13 dieser Verordnung
-sinngemäss.
+der Einhaltung der Anweisungen gilt Art. 13 dieser Verordnung sinngemäss.
+
+6
+
+211.61
 3. Weitere Bestimmungen
 3.1. Verfahren
 Art. 20
@@ -451,38 +344,27 @@ Anwendbares Recht
 1
 
 Unter Vorbehalt besonderer Bestimmungen des kantonalen Rechts und
-des Bundesrechts sind auf das Verfahren die Bestimmungen des
-Verwaltungs- und Verwaltungsgerichtsverfahrens 4) anwendbar.
+des Bundesrechts sind auf das Verfahren die Bestimmungen des Verwaltungs- und Verwaltungsgerichtsverfahrens 4) anwendbar.
 Art. 21
 
 Öffentlichkeit
 
 1
 
-Die Verfahren im Kindes- und Erwachsenenschutzrecht sind nicht
-öffentlich.
-
-4
-
-GDB 133.21 und 134.14
-7
-
-211.61
+Die Verfahren im Kindes- und Erwachsenenschutzrecht sind nicht öffentlich.
 Art. 22
 
 Melde- und Mitteilungspflichten
 
 1
 
-Neben Personen in amtlicher Tätigkeit sind die Mitarbeitenden von
-privaten Institutionen in den Bereichen Bildung, Betreuung und Pflege
-sowie die Ärztinnen, Ärzte und Geistlichen, die in Ausübung ihres Berufes
-von der Hilfsbedürftigkeit Kenntnis erhalten, zur Meldung verpflichtet.
+Neben Personen in amtlicher Tätigkeit sind die Mitarbeitenden von privaten Institutionen in den Bereichen Bildung, Betreuung und Pflege sowie
+die Ärztinnen, Ärzte und Geistlichen, die in Ausübung ihres Berufes von
+der Hilfsbedürftigkeit Kenntnis erhalten, zur Meldung verpflichtet.
 2
 
 Die Einrichtung, welche die fürsorgerische Unterbringung durchführt, teilt
-der Kindes- und Erwachsenenschutzbehörde alle getroffenen
-Verfügungen sowie massgebenden Informationen mit.
+der Kindes- und Erwachsenenschutzbehörde alle getroffenen Verfügungen sowie massgebenden Informationen mit.
 3
 
 Das zuständige Gericht teilt die Endentscheide in der Sache dem für die
@@ -494,24 +376,25 @@ Abgeltung der Behördenorganisation
 
 1
 
-Die Abgeltung der kantonalen Behördenorganisation (Fachbehörde,
-unterstützende
-Dienste,
-Bewährungshilfe)
-durch
-die
-Einwohnergemeinden beträgt für die Jahre 2012 und 2013 0,065, ab dem
-Jahre 2014 0,045 Steuereinheiten.
+Die Abgeltung der kantonalen Behördenorganisation (Fachbehörde, unterstützende Dienste, Bewährungshilfe) durch die Einwohnergemeinden
+beträgt für die Jahre 2015 bis 2016 0,065 und für das Jahr 2017
+0,055 Steuereinheiten. *
 2
 
 Die Basis für die Berechnung der abzugeltenden Steuereinheiten ist der
 Durchschnitt der Steuererträge der Einkommens- und Vermögenssteuern
-der natürlichen Personen aus den Jahren 2010, 2011 und 2012.
+der natürlichen Personen der drei vorausgehenden Jahre. *
+4)
+
+GDB 133.21 und 134.14
+7
+
+211.61
 3
 
-Die Abgeltung wird mit den Steuerablieferungen des Kantons an die
-Gemeinden verrechnet. Der Regierungsrat kann das Nähere in
-Ausführungsbestimmungen regeln.
+Die Abgeltung kann mit den Steuerablieferungen des Kantons an die
+Gemeinden verrechnet werden. Der Regierungsrat kann das Nähere in
+Ausführungsbestimmungen regeln. *
 Art. 24
 
 Kosten der Massnahmen
@@ -527,30 +410,14 @@ Dritten und Gemeinwesen bleibt vorbehalten. Die Rückerstattungspflicht
 richtet sich nach dem Sozialhilfegesetz5).
 3
 
-Der Regierungsrat kann das Nähere in Ausführungsbestimmungen
-regeln.
-
-5
-
-8
-
-GDB 870.1
-
-211.61
+Der Regierungsrat kann das Nähere in Ausführungsbestimmungen regeln.
 Art. 25
 
 Entschädigung und Spesenersatz
 
 1
 
-Der
-Regierungsrat
-regelt
-in
-Ausführungsbestimmungen
-die
-Entschädigung und den Spesenersatz für die Beiständin oder den
-Beistand.
+Der Regierungsrat regelt in Ausführungsbestimmungen die Entschädigung und den Spesenersatz für die Beiständin oder den Beistand.
 3.3. Weitere Zuständigkeiten
 Art. 26
 
@@ -558,74 +425,39 @@ Gutachten
 
 1
 
-Die psychiatrische Abteilung des Kantonsspitals bezeichnet auf
-Aufforderung des zuständigen Gerichts hin eine sachverständige Person,
-welche das Gutachten im Sinne von Art. 450e Abs. 3 ZGB erstellt.
+Die psychiatrische Abteilung des Kantonsspitals bezeichnet auf Aufforderung des zuständigen Gerichts hin eine sachverständige Person, welche das Gutachten im Sinne von Art. 450e Abs. 3 ZGB erstellt.
 2
 
 Der Regierungsrat kann mit Dritten, insbesondere mit Organisationen
-und
-Kantonen,
-Vereinbarungen
-abschliessen,
-um
-die
-Gutachterressourcen sicherzustellen.
+und Kantonen, Vereinbarungen abschliessen, um die Gutachterressourcen sicherzustellen.
 3
 
-Das Obergericht kann die Entschädigung der Gutachterinnen und
-Gutachter in einem Reglement regeln.
+Das Obergericht kann die Entschädigung der Gutachterinnen und Gutachter in einem Reglement regeln.
 Art. 27
+1
 
 Aufsicht über Wohn- und Pflegeeinrichtungen
 
-1
+Wohn- und Pflegeeinrichtungen, in denen minderjährige oder urteilsunfähige Personen betreut werden, unterstehen der Aufsicht des Regierungsrats, soweit nicht durch bundesrechtliche oder kantonalrechtliche Vorschriften bereits eine genügende Aufsicht gewährleistet ist.
+5)
 
-Wohn- und Pflegeeinrichtungen, in denen minderjährige oder
-urteilsunfähige Personen betreut werden, unterstehen der Aufsicht des
-Regierungsrats,
-soweit
-nicht
-durch
-bundesrechtliche
-oder
-kantonalrechtliche Vorschriften bereits eine genügende Aufsicht
-gewährleistet ist.
+8
+
+GDB 870.1
+
+211.61
 Art. 28
 
 Internationale Abkommen
 
 1
 
-Die Kindes- und Erwachsenenschutzbehörde ist Zentrale Behörde
-gemäss Art. 2 Abs. 1 des Bundesgesetzes über internationale
-Kindesentführung und die Haager Übereinkommen zum Schutz von
-Kindern und Erwachsenen (BG-KKE)6) sowie Vollstreckungsbehörde
-gemäss Art. 12 Abs. 1 BG-KKE.
-
-6
-
-SR 211.222.32
-9
-
-211.61
+Die Kindes- und Erwachsenenschutzbehörde ist Zentrale Behörde gemäss Art. 2 Abs. 1 des Bundesgesetzes über internationale Kindesentführung und die Haager Übereinkommen zum Schutz von Kindern und Erwachsenen (BG-KKE)6) sowie Vollstreckungsbehörde gemäss Art. 12 Abs.
+1 BG-KKE.
 2
 
-Sie ist ferner die zuständige Behörde im Bereich des Schutzes des
-persönlichen
-Verkehrs
-gemäss
-Art.
-21
-des
-Haager
-Kindesentführungsübereinkommens7),
-Art.
-35
-des
-Haager
-Kindesschutzübereinkommens8) sowie Art. 11 des Europäischen
-Sorgerechtsübereinkommens9).
+Sie ist ferner die zuständige Behörde im Bereich des Schutzes des persönlichen Verkehrs gemäss Art. 21 des Haager Kindesentführungsübereinkommens7), Art. 35 des Haager Kindesschutzübereinkommens 8) sowie
+Art. 11 des Europäischen Sorgerechtsübereinkommens 9).
 4. Schluss- und Übergangsbestimmung
 Art. 29
 
@@ -633,8 +465,7 @@ Vollzug
 
 1
 
-Der Regierungsrat erlässt die für den Vollzug dieser Verordnung
-notwendigen Ausführungsbestimmungen.
+Der Regierungsrat erlässt die für den Vollzug dieser Verordnung notwendigen Ausführungsbestimmungen.
 Art. 30
 
 Wahrnehmung der Aufsicht
@@ -650,45 +481,31 @@ Evaluation
 1
 
 Der Regierungsrat überprüft nach mindestens drei, aber höchstens fünf
-Jahren
-nach
-Inkrafttreten
-der
-Kindesund
-Erwachsenenschutzgesetzgebung deren Wirksamkeit und Ergebnisse.
+Jahren nach Inkrafttreten der Kindes- und Erwachsenenschutzgesetzgebung deren Wirksamkeit und Ergebnisse.
 Art. 32
 
 Übergangsbestimmungen
 
 1
 
-Mit dem Inkrafttreten des Kindes- und Erwachsenenschutzrechts
-übernimmt die kantonale Kindes- und Erwachsenenschutzbehörde alle
-Aufgaben
-und
-Verfahren
-der
-bisherigen
-kommunalen
-Vormundschaftsbehörden.
-2
+Mit dem Inkrafttreten des Kindes- und Erwachsenenschutzrechts übernimmt die kantonale Kindes- und Erwachsenenschutzbehörde alle Aufgaben und Verfahren der bisherigen kommunalen Vormundschaftsbehörden.
 
-Muss die Kindes- und Erwachsenenschutzbehörde bereits schon vor
-Inkrafttreten tätig werden, kann der Regierungsrat für die Erstellung der
-Organisation und Übertragung der Mandate die betreffenden Bereiche
-des neuen Rechts vorzeitig für anwendbar erklären.
+6)
+7)
+8)
+9)
 
-7
-8
-9
-
-10
-
+SR 211.222.32
 SR 0.211.230.02
 SR 0.211.231.011
 SR 0.211.230.01
+9
 
 211.61
+2
+
+Muss die Kindes- und Erwachsenenschutzbehörde bereits schon vor Inkrafttreten tätig werden, kann der Regierungsrat für die Erstellung der Organisation und Übertragung der Mandate die betreffenden Bereiche des
+neuen Rechts vorzeitig für anwendbar erklären.
 Art. 33
 
 Inkrafttreten
@@ -702,16 +519,20 @@ Informationen zum Erlass
 Ursprüngliche Fundstelle: OGS 2012, 30 und 44
 Botschaft und Vorlage des Regierungsrats vom 17. Januar 2012
 Sitzung des Kantonsrats vom 15. März 2012 und 3. Mai 2012 (22.12.01)
+geändert durch:
+- Nachtrag vom 4. Dezember 2014, in Kraft seit 1. Januar 2015 (OGS
+2014, 57; Botschaft und Vorlage des Regierungsrats vom 14. Oktober
+2014, Sitzung des Kantonsrats vom 4. Dezember 2014 [23.14.03])
+
+10)
+
+11)
 
 10
 
-11
-
-Art. 1, 2 Abs. 1 und 2, Art. 4 Abs. 2, Art. 5, 6, 29 und 32 Abs. 2 wurden vom
-Regierungsrat auf den 1. August 2012 in Kraft gesetzt, die übrigen Bestimmungen
-auf den 1. Januar 2013 (OGS 2012, 44)
+Art. 1, 2 Abs. 1 und 2, Art. 4 Abs. 2, Art. 5, 6, 29 und 32 Abs. 2 wurden vom Regie rungsrat auf den 1. August 2012 in Kraft gesetzt, die übrigen Bestimmungen auf
+den 1. Januar 2013 (OGS 2012, 44)
 Art. 52 Abs. 4 Schlusstitel ZGB
-11
 
 211.61
 
@@ -727,16 +548,36 @@ Element
 Fundstelle
 
 03.05.2012
+04.12.2014
+04.12.2014
+04.12.2014
+04.12.2014
 
 01.01.2013
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
 
 Erlass
+Art. 2 Abs. 1
+Art. 23 Abs. 1
+Art. 23 Abs. 2
+Art. 23 Abs. 3
 
 Erstfassung
+geändert
+geändert
+geändert
+geändert
 
 OGS 2012, 30
+OGS 2014, 57
+OGS 2014, 57
+OGS 2014, 57
+OGS 2014, 57
 
-12
+11
 
 211.61
 
@@ -752,13 +593,33 @@ Inkrafttreten
 Fundstelle
 
 Erlass
+Art. 2 Abs. 1
+Art. 23 Abs. 1
+Art. 23 Abs. 2
+Art. 23 Abs. 3
 
 03.05.2012
+04.12.2014
+04.12.2014
+04.12.2014
+04.12.2014
 
 01.01.2013
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
 
 Erstfassung
+geändert
+geändert
+geändert
+geändert
 
 OGS 2012, 30
+OGS 2014, 57
+OGS 2014, 57
+OGS 2014, 57
+OGS 2014, 57
 
-13
+12
