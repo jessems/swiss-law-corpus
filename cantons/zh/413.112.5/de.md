@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.112.5"
 title: "Reglement über die Ausrichtung von Entschädigungen für die Mitwirkung bei Aufnahme- und Abschlussprüfungen an kantonalen Mittelschulen und kantonalen und beitragsberechtigten Berufsmaturitätsschulen"
 lang: "de"
-version: "2008-03-01"
-source: "https://zh.odat.ch/cc/413.112.5-060.html"
+version: "2015-01-01"
+source: "https://zh.odat.ch/cc/413.112.5-091.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23163"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -28,7 +28,7 @@ Die Vergütung von allfälligen Spesen richtet sich nach §§ 64 ff. der Vollzug
 
 <sup>1</sup> Die Entschädigung für die Mitwirkung beträgt Fr. 40 pro Stunde (60 Minuten).
 
-<sup>2</sup> Für die Erstellung der Aufgaben der Zentralen Aufnahmeprüfung wird den Mitgliedern der Fachkommissionen eine Entschädigung von Fr. 70 pro Stunde ausgerichtet.[^3]
+<sup>2</sup> Für die Erstellung zentraler schriftlicher Aufnahme- oder Abschlussprüfungen wird eine Entschädigung von Fr. 70 pro Stunde ausgerichtet.[^3]
 
 ###### § 4 Materielle Prüfung
 
@@ -44,4 +44,4 @@ Die Vergütung von allfälligen Spesen richtet sich nach §§ 64 ff. der Vollzug
 
 [^1]: OS 60, 269.
 [^2]: LS 177.111.
-[^3]: Eingefügt durch B vom 11. Februar 2008 (OS 63, 63). In Kraft seit 1. März 2008.
+[^3]: Fassung gemäss B vom 20. Oktober 2015 (OS 71, 2; ABl 2015-11-13). In Kraft seit 1. Januar 2015.
