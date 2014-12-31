@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "211.61"
 title: "Verordnung betreffend die Einführung des Kindes- und Erwachsenenschutzrechts"
 lang: "de"
-version: "2013-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/211.61/versions/98/show_as_json"
+version: "2015-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/211.61/versions/901/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13883"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>betreffend die Einführung des Kindes- und Erwachsenenschutzrechts
 
-vom 03.05.2012 (Stand 01.01.2013)
+vom 03.05.2012 (Stand 01.01.2015)
 
 Der Kantonsrat des Kantons Obwalden,
 
@@ -35,7 +35,7 @@ beschliesst:
 
 ###### Art. 2 Zusammensetzung, Wahl und Vereinbarung
 
-<sup>1</sup> Die Kindes- und Erwachsenenschutzbehörde besteht aus drei Mitgliedern, die über eine Ausbildung namentlich in den Fachbereichen Recht, Sozialarbeit, Pädagogik, Psychologie oder Medizin verfügen. Weiter gehören zur Behörde zwei bis fünf Ersatzmitglieder, welche die Stellvertretung sicherstellen.
+<sup>1</sup> Die Kindes- und Erwachsenenschutzbehörde besteht aus drei bis fünf Mitgliedern, die über eine Ausbildung namentlich in den Fachbereichen Recht, Sozialarbeit, Pädagogik, Psychologie oder Medizin verfügen. Weiter gehören zur Behörde zwei bis fünf Ersatzmitglieder, welche die Stellvertretung sicherstellen. \*
 
 <sup>2</sup> Der Regierungsrat wählt die Amtsstellenleitung, die übrigen Mitglieder sowie die Ersatzmitglieder. Die Mitglieder dürfen nicht den unterstützenden Diensten angehören oder als Beiständin oder Beistand tätig sein.
 
@@ -202,11 +202,11 @@ beschliesst:
 
 ###### Art. 23 Abgeltung der Behördenorganisation
 
-<sup>1</sup> Die Abgeltung der kantonalen Behördenorganisation (Fachbehörde, unterstützende Dienste, Bewährungshilfe) durch die Einwohnergemeinden beträgt für die Jahre 2012 und 2013 0,065, ab dem Jahre 2014 0,045 Steuereinheiten.
+<sup>1</sup> Die Abgeltung der kantonalen Behördenorganisation (Fachbehörde, unterstützende Dienste, Bewährungshilfe) durch die Einwohnergemeinden beträgt für die Jahre 2015 bis 2016 0,065 und für das Jahr 2017 0,055 Steuereinheiten. \*
 
-<sup>2</sup> Die Basis für die Berechnung der abzugeltenden Steuereinheiten ist der Durchschnitt der Steuererträge der Einkommens- und Vermögenssteuern der natürlichen Personen aus den Jahren 2010, 2011 und 2012.
+<sup>2</sup> Die Basis für die Berechnung der abzugeltenden Steuereinheiten ist der Durchschnitt der Steuererträge der Einkommens- und Vermögenssteuern der natürlichen Personen der drei vorausgehenden Jahre. \*
 
-<sup>3</sup> Die Abgeltung wird mit den Steuerablieferungen des Kantons an die Gemeinden verrechnet. Der Regierungsrat kann das Nähere in Ausführungsbestimmungen regeln.
+<sup>3</sup> Die Abgeltung kann mit den Steuerablieferungen des Kantons an die Gemeinden verrechnet werden. Der Regierungsrat kann das Nähere in Ausführungsbestimmungen regeln. \*
 
 ###### Art. 24 Kosten der Massnahmen
 
@@ -272,6 +272,10 @@ Botschaft und Vorlage des Regierungsrats vom 17. Januar 2012
 
 Sitzung des Kantonsrats vom 15. März 2012 und 3. Mai 2012 (22.12.01)
 
+geändert durch:
+
+- Nachtrag vom 4. Dezember 2014, in Kraft seit 1. Januar 2015 (OGS 2014, 57; Botschaft und Vorlage des Regierungsrats vom 14. Oktober 2014, Sitzung des Kantonsrats vom 4. Dezember 2014 [23.14.03])
+
 OGS 2012, 30
 
 # Änderungstabelle - Nach Beschluss
@@ -279,12 +283,20 @@ OGS 2012, 30
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 03.05.2012 | 01.01.2013 | Erlass | Erstfassung | OGS 2012, 30 |
+| 04.12.2014 | 01.01.2015 | Art. 2 Abs. 1 | geändert | OGS 2014, 57 |
+| 04.12.2014 | 01.01.2015 | Art. 23 Abs. 1 | geändert | OGS 2014, 57 |
+| 04.12.2014 | 01.01.2015 | Art. 23 Abs. 2 | geändert | OGS 2014, 57 |
+| 04.12.2014 | 01.01.2015 | Art. 23 Abs. 3 | geändert | OGS 2014, 57 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 03.05.2012 | 01.01.2013 | Erstfassung | OGS 2012, 30 |
+| Art. 2 Abs. 1 | 04.12.2014 | 01.01.2015 | geändert | OGS 2014, 57 |
+| Art. 23 Abs. 1 | 04.12.2014 | 01.01.2015 | geändert | OGS 2014, 57 |
+| Art. 23 Abs. 2 | 04.12.2014 | 01.01.2015 | geändert | OGS 2014, 57 |
+| Art. 23 Abs. 3 | 04.12.2014 | 01.01.2015 | geändert | OGS 2014, 57 |
 
 [^1]: SR 210; Änderung vom 19. Dezember 2008 (AS 2011 725)
 [^2]: GDB 210.1
