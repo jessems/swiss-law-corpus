@@ -1,108 +1,86 @@
 ---
 jurisdiction: "TG"
 number: "432.311"
-title: "Verordnung des Regierungsrates über die Museen des Kantons Thurgau"
+title: "Verordnung über die kantonalen Museen"
 lang: "de"
-version: "1999-01-01"
-source: "https://www.lexfind.ch/tolv/91853/de"
+version: "2015-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/432.311/versions/2383/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18417"
-format: "pdf"
+format: "lexwork"
 ---
 
 432.311
 
-Verordnung des Regierungsrates über die Museen des
-Kantons Thurgau (Museumsverordnung)
-vom 15. Dezember 1998 (Stand 1. Januar 1999)
+Verordnung über die kantonalen Museen
 
-§ 1
-Auftrag
-1 Die Museen haben den Auftrag, der Öffentlichkeit bewegliche Güter zur Naturund Kulturgeschichte zu erhalten.
-§ 2
-Aufgaben
-1 Die Museen sammeln bewegliche Natur- und Kulturgüter und Werke der bildenden
-Kunst, insbesondere solche, die mit dem Thurgau in Verbindung gesetzt werden können; der Bestand wird wissenschaftlich bearbeitet.
-2 In ständigen und wechselnden Ausstellungen werden ausgewählte Teile der Sammlungen und fremdes Ausstellungsgut gezeigt, um so das Interesse an Wissenschaft
-und Kunst zu fördern.
-3 Die Museen unterstützen die Lokalmuseen und helfen bei der Erhaltung der nicht
-in ihre Sammlungen integrierten Natur- und Kulturgüter mit.
-§ 3
-Zugang
-1 Das Departement für Erziehung und Kultur regelt den Zugang zu den Ausstellungen und Sammlungen in Benützungsordnungen.
-§ 4
-Naturmuseum
-1 Das Naturmuseum sammelt und bewahrt Objekte der Natur. Es umfasst folgende
-Sachgebiete: Mineralogie, Geologie, Paläontologie, Botanik, Zoologie, Anthropologie.
-§ 5
-Museum für Archäologie
-1 Das Museum für Archäologie orientiert insbesondere über jene Abschnitte und Bereiche der menschlichen Geschichte, deren Erforschung archäologischer und naturwissenschaftlicher Methoden bedarf.
-§ 6
-Historisches Museum
-1 Das Historische Museum sammelt und bewahrt Werke der Kunst und Kultur aus
-der durch Schriftquellen erschlossenen Vergangenheit des Kantons.
+(Museumsverordnung)
 
-* Änderungstabelle am Schluss des Erlasses
+vom 26.08.2014 (Stand 01.01.2015)
 
-1
+# 1. Auftrag
 
-432.311
+###### § 1 Gemeinsamer Auftrag
 
-RRV Museumsverordnung
+<sup>1</sup> Die Museen sammeln und bewahren repräsentative Objekte als Belege der Natur- und Kulturgeschichte, erforschen ihre Herkunft und Hintergründe mit zeitgemässen Methoden der Wissenschaft und machen sie der Wissenschaft und der Bevölkerung zugänglich.
 
-Zum Historischen Museum gehören:
-1.
-Schloss Frauenfeld;
-2.
-Ittinger Museum;
-3.
-Sammlung zur Bauern- und Dorfkultur;
-4.
-Militaria-Sammlung.
-2
+<sup>2</sup> Sie vermitteln die gewonnenen Erkenntnisse in geeigneter Form. Dazu gehören unter anderem thematische Ausstellungen, Tagungen, Publikationen und zielgruppengerechte museumspädagogische Angebote.
 
-§ 7
-Kunstmuseum
-1 Das Kunstmuseum sammelt und bewahrt Werke der bildenden Kunst. Schwergewichte bilden die Thurgauer Kunst des 19. und 20. Jahrhunderts, die Kunst von Aussenseitern sowie Werke, die in der Kartause Ittingen zur besonderen Wirkung gelan gen.
-§ 8
-Napoleonmuseum
-1 Das Napoleonmuseum bewahrt das durch die Schenkung der Kaiserin Eugénie entstandene Museum und seine Sammlung und unterhält es als Erinnerungsstätte an die
-Königin Hortense, Napoleon III., die Donatorin und den Kaiserlichen Prinzen.
-§ 9
-Leitung
-1 Den einzelnen Museen steht ein Konservator oder eine Konservatorin vor.
-§ 10
-Privatsammlung
-1 Den Museumsmitarbeitern, die am Aufbau einer Sammlung beteiligt sind, ist es nur
-gestattet, sich am Naturalien-, Antiquitäten- und Kunsthandel zu beteiligen, wenn
-dadurch die Interessen der Museen nicht beeinträchtigt werden.
-§ 11
-Aufhebung bisherigen Rechtes
-1 Die Verordnung des Regierungsrates über die Museen des Kantons Thurgau vom
-15. Mai 1984 wird aufgehoben.
-§ 12
-Inkrafttreten
-1 Diese Verordnung tritt am 1. Januar 1999 in Kraft.
+<sup>3</sup> Sie beraten und unterstützen die regionalen und lokalen Museen bei der Erhaltung der nicht in ihren Sammlungen integrierten Natur- und Kulturgüter von kantonaler Bedeutung.
 
-2
+###### § 2 Ausstellungen
 
-432.311
+<sup>1</sup> In permanenten und wechselnden thematischen Ausstellungen werden ausgewählte Teile der Sammlungen sowie geliehenes Ausstellungsgut öffentlich gezeigt.
 
-RRV Museumsverordnung
+###### § 3 Historisches Museum
 
-Änderungstabelle - Nach Paragraph
-Element
-Erlass
+<sup>1</sup> Das Historische Museum sammelt und bewahrt geschichtlich repräsentative Erzeugnisse aus der Vergangenheit mit Bezug zur Geschichte und Entwicklung des Thurgaus.
 
-Beschluss
-15.12.1998
+###### § 4 Naturmuseum
 
-Inkrafttreten
-01.01.1999
+<sup>1</sup> Das Naturmuseum sammelt und bewahrt Objekte der Natur- und der Kulturgeschichte der Naturwissenschaften, namentlich in den Sachgebieten Zoologie, Botanik, Geologie und Geschichte der Naturwissenschaften.
 
-Änderung
-Erstfassung
+###### § 5 Napoleonmuseum
 
-Amtsblatt
-ABl. 51/1998
+<sup>1</sup> Das Napoleonmuseum bewahrt, präsentiert und erforscht die napoleonische Geschichte des deutschsprachigen Raumes sowie zeitlich übergreifend die Geschichte des Arenenbergs. Es kümmert sich um dessen touristische Vermarktung.
 
-3
+###### § 6 Ittinger Museum
+
+<sup>1</sup> Das Ittinger Museum vermittelt die Geschichte der Kartause Ittingen, des Kartäuserordens sowie Themenbereiche, die damit in einen Bezug gesetzt werden können.
+
+###### § 7 Kunstmuseum
+
+<sup>1</sup> Das Kunstmuseum sammelt und bewahrt Werke der bildenden Kunst, insbesondere der Kunst vom 19. Jahrhundert bis zur Gegenwart mit Bezug zum Thurgau, der Kunst von Aussenseitern und Aussenseiterinnen sowie von Werken nationaler und internationaler Kunstschaffender, die einen besonderen Bezug zur Kartause Ittingen aufweisen.
+
+###### § 8 Museum für Archäologie
+
+<sup>1</sup> Das Museum für Archäologie präsentiert die Bestände der archäologischen Sammlung des Kantons und vermittelt Erkenntnisse jener Bereiche der Kulturgeschichte, deren Erforschung archäologischer und naturwissenschaftlicher Methoden bedarf.
+
+# 2. Organisation
+
+###### § 9 Gliederung
+
+<sup>1</sup> Das Historische Museum, das Naturmuseum, das Napoleonmuseum und das Kunstmuseum sind Betriebe des Kulturamtes.
+
+<sup>2</sup> Das Ittinger Museum ist eine Abteilung des Kunstmuseums.
+
+<sup>3</sup> Das Museum für Archäologie ist Teil der Abteilung Ausstellungen des Amtes für Archäologie.
+
+###### § 10 Amtsleitung
+
+<sup>1</sup> Der Chef oder die Chefin des Kulturamtes ist für die strategischen, organisatorischen und übergeordneten Belange zuständig.
+
+<sup>2</sup> Die Amtsleitung legt die Eintrittsgebühren fest und erlässt Sammlungskonzepte für die Museen. Die Sammlungskonzepte sind vom Departement zu genehmigen.
+
+###### § 11 Museumsleitung
+
+<sup>1</sup> Jedes Museum, mit Ausnahme des Museums für Archäologie, wird von einem Museumsdirektor oder einer Museumsdirektorin geleitet.
+
+<sup>2</sup> In die Kompetenz der Museumsleitung fallen die Regelung der Nutzung der Räume durch Dritte sowie der Ankauf und die Ausleihe von Sammlungsbeständen.
+
+35/2014
+
+# Änderungstabelle - Nach Paragraph
+
+| Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
+|---|---|---|---|---|
+| Erlass | 26.08.2014 | 01.01.2015 | Erstfassung | 35/2014 |
