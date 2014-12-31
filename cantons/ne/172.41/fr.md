@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "172.41"
 title: "Loi sur le fonds d'aide aux communes"
 lang: "fr"
-version: "2011-03-15"
-source: "https://www.lexfind.ch/tolv/54282/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/54284/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10204"
 format: "pdf"
 ---
@@ -18,7 +18,8 @@ Loi
 sur le fonds d'aide aux communes (LFAC)
 
 Etat au
-15 mars 2011
+er
+1 janvier 2015
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 4 avril 2001,
@@ -54,7 +55,7 @@ Alimentation du
 fonds
 
 Art. 22) Le fonds est alimenté:
-a) par les attributions déterminées à l'article premier, lettres b et c, de la loi
+a) par les attributions déterminées à l'article premier, lettres b, de la loi
 concernant la répartition de la part du canton au produit de l'impôt fédéral
 direct, du 26 juin 19953);
 b) par toute autre ressource affectée par le Grand Conseil dans ce but.
@@ -79,20 +80,20 @@ annuels
 
 Art. 44) Le Conseil d'Etat fixe par voie réglementaire la limite des
 engagements annuels du fonds.
+o
+
+FO 2010 N
 1)
-
-2)
-3)
-4)
-
 er
-
 Teneur selon L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 janvier 2006 et
 L du 25 janvier 2011 (FO 2011 N° 5) avec effet au 15 mars 2011
+2)
 er
-Teneur selon L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 janvier 2006
+Teneur selon L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 janvier 2006 et
+er
+L du 2 décembre 2014 (FO 2014 N° 51) avec effet au 1 janvier 2015
+3)
 RSN 637.20
-Teneur selon L du 3 décembre 2002 (FO 2002 N° 96)
 
 1
 
@@ -176,13 +177,13 @@ Les aides d'encouragement sont accordées sous la forme de subsides.
 
 Le Conseil d'Etat peut fixer des plafonds d'aide en fonction de la taille des
 communes intéressées.
-
+4)
 5)
 
 2
 
+Teneur selon L du 3 décembre 2002 (FO 2002 N° 96)
 er
-
 Teneur selon L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 janvier 2006
 
 172.41
