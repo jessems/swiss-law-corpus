@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "952.560"
 title: "Verordnung über die Parkraumbewirtschaftung"
 lang: "de"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/14723/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/14725/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3510"
 format: "pdf"
 ---
@@ -15,12 +15,11 @@ Parkraumbewirtschaftung: Verordnung
 
 Verordnung über die Parkraumbewirtschaftung
 (Parkraumbewirtschaftungsverordnung, PRBV)
-Vom 12. Juni 2012 (Stand 1. August 2012)
+Vom 19. August 2014 (Stand 1. Januar 2015)
 Der Regierungsrat des Kantons Basel-Stadt,
-gestützt auf § 2 Abs. 2 und § 14 des Gesetzes über die Inanspruchnahme der Allmend durch die Verwaltung und durch Private vom 24.
-März 1927 1), § 19 des Umweltschutzgesetzes Basel-Stadt vom 13.
-März 1991 2) und auf das Gesetz über die Verwaltungsgebühren vom
-9. März 1972 3),
+gestützt auf § 10 des Gesetzes über die Nutzung des öffentlichen
+Raumes (NöRG) vom 16. Oktober 2013 1), § 19 des Umweltschutzgesetzes Basel-Stadt vom 13. März 1991 2) und auf das Gesetz über die
+Verwaltungsgebühren vom 9. März 1972 3),
 beschliesst:
 
 A. Allgemeines
@@ -29,9 +28,9 @@ A. Allgemeines
 Zweck und Geltungsbereich
 
 Diese Verordnung regelt die Nutzung und Bewirtschaftung des
-Parkraumes auf öffentlichen Verkehrsflächen (Strassenallmend) in
-der Stadt Basel sowie auf den Kantonsstrassen in den Gemeinden
-Riehen und Bettingen.
+Parkraumes auf öffentlichen Verkehrsflächen (Strassenallmend) in der
+Stadt Basel sowie Parkierungserleichterungen für gewerblich genutzte
+Fahrzeuge auf dem ganzen Kantonsgebiet.
 2
 Der öffentliche Parkraum ist so zu bewirtschaften, dass die Parkiermöglichkeiten, insbesondere für Anwohnerinnen und Anwohner sowie für andere berechtigte Personen, verbessert und der Suchverkehr
 zum Schutz vor Strassenverkehrslärm und Luftverschmutzung reduziert wird.
@@ -39,17 +38,17 @@ zum Schutz vor Strassenverkehrslärm und Luftverschmutzung reduziert wird.
 Die Bestimmungen über die staatlichen Parkhäuser bleiben vorbehalten.
 1
 
-§ 2
+§ 2.
 
 Parkplätze und Parkfelder
 
 Vorbehältlich anderer Signalisationen und unter Berücksichtigung
-der bundesrechtlichen Vorschriften ist das Parkieren von leichten
-Motorwagen auf öffentlichen Verkehrsflächen grundsätzlich gebühren- und bewilligungspflichtig und kann zeitlich beschränkt werden.
+der bundesrechtlichen Vorschriften ist das Parkieren von Motorwagen
+auf öffentlichen Verkehrsflächen grundsätzlich gebühren- und bewilligungspflichtig und kann zeitlich beschränkt werden.
 2
-Das Parkieren von Motorrädern ist an den hierfür speziell signalisierten Örtlichkeiten gebührenpflichtig.
+Das Parkieren von Motorrädern ist an den hierfür speziell signalisierten Örtlichkeiten gebühren- und bewilligungspflichtig.
 3
-Parkierungsflächen können mittels Parkkarten, Parkscheiben, Parkuhren, Ticketsystemen oder anderen Kontrollmitteln bewirtschaftet
+Parkierungsflächen können mittels Parkkarten, Parkscheiben, Parkuhren, Ticketsystemen oder anderer Kontrollmittel bewirtschaftet
 werden.
 1
 
@@ -72,52 +71,55 @@ I. Allgemeine Bestimmungen
 Parkkarten berechtigen zum Überschreiten der mit Parkscheibe erlaubten Parkzeit in der Blauen Zone sowie zum Parkieren an den
 hierfür speziell signalisierten Örtlichkeiten.
 2
-Sie werden ausschliesslich für leichte Motorwagen erteilt.
+Für das Parkieren von Motorrädern gelten hinsichtlich Parkierberechtigung und Gebührenbefreiung besondere Vorschriften gemäss
+dieser Verordnung.
 3
+Für das Parkieren gewerblich genutzter Fahrzeuge gelten hinsichtlich
+Parkierberechtigung und Gebührenbefreiung besondere Vorschriften
+gemäss dieser Verordnung.
+4
 Parkkarten geben keinen Anspruch auf einen Parkplatz; sie befreien
 nicht von der Bezahlung von Parkgebühren auf gebührenpflichtigen
 Parkfeldern, sofern nichts anderes signalisiert ist.
-4
-Parkkarten können in physischer Form oder in Form einer elektronischen Berechtigung erteilt werden.
 5
-Physisch erteilte Parkkarten sind gut sichtbar hinter der Frontscheibe anzubringen.
+Parkkarten können in physischer Form oder in Form einer elektronischen Berechtigung erteilt werden.
 6
+Physisch erteilte Parkkarten sind gut sichtbar anzubringen:
+a)
+bei Motorwagen hinter der Frontscheibe;
+b)
+bei Motorrädern im Frontbereich.
+7
 Die Anzahl der Parkkarten kann generell oder für eine bestimmte
 Zone beschränkt werden.
 1
 
 II. Kategorien und Bezugsberechtigungen
 § 4.
+1
 
 Kategorien
 
 Es bestehen folgende Kategorien von Parkkarten:
 a)
-Anwohnerparkkarte (APK)
+Anwohnerinnen- und Anwohnerparkkarte für leichte Motorwagen;
 b)
-Pendlerparkkarte (PPK)
+Anwohnerinnen- und Anwohnerparkkarte für Motorräder;
 c)
-Besucherparkkarte (BPK)
-2
-Anwohner- und Pendlerparkkarten werden für bestimmte Parkkarten-Zonen (in der Regel Postleitzahlkreise) erteilt. Mit Besucherparkkarten ist das Parkieren in allen Blauen Zonen erlaubt.
-1
+Pendlerinnen- und Pendlerparkkarte;
+d)
+Besucherinnen- und Besucherparkkarte;
+e)
+Gewerbeparkkarte.
 
 § 5.
+
+Anwohnerinnen- und Anwohnerparkkarten für leichte
+Motorwagen
+
+Anwohnerinnen- und Anwohnerparkkarten für leichte Motorwagen
+werden für bestimmte Parkkarten-Zonen (in der Regel Postleitzahlkreise) erteilt.
 1
-
-Anwohnerparkkarten (APK)
-
-Zum Bezug von Anwohnerparkkarten sind berechtigt:
-a)
-schriftenpolizeilich in Basel-Stadt gemeldete Anwohnerinnen
-und Anwohner für jeden auf ihren Namen und ihre Adresse
-in der entsprechenden Parkkarten-Zone eingelösten leichten
-Motorwagen, sofern das Fahrzeug in dieser Zone Standort
-hat;
-b)
-ansässige Geschäftsbetriebe für jeden auf ihren Namen und
-ihre Adresse in der entsprechenden Parkkarten-Zone eingelösten leichten Motorwagen, sofern das Fahrzeug in dieser
-Zone Standort hat;
 
 2
 
@@ -125,53 +127,55 @@ Parkraumbewirtschaftung: Verordnung
 
 952.560
 
+Zum Bezug von Anwohnerinnen- und Anwohnerparkkarten für
+leichte Motorwagen sind berechtigt:
+a)
+schriftenpolizeilich in Basel-Stadt gemeldete Anwohnerinnen
+und Anwohner für jeden auf ihren Namen und ihre Adresse
+in der entsprechenden Parkkarten-Zone eingelösten leichten
+Motorwagen, sofern das Fahrzeug in dieser Zone seinen
+Standort hat;
+b)
+ansässige Geschäftsbetriebe für jeden auf ihren Namen und
+ihre Adresse in der entsprechenden Parkkarten-Zone eingelösten leichten Motorwagen, sofern das Fahrzeug in dieser
+Zone seinen Standort hat;
 c)
-
-andere von Parkzeitbeschränkungen in einer Parkkarten-Zone gleichermassen betroffene Personen für ein Fahrzeug,
-welches in dieser Zone Standort hat. Als gleichermassen
-Betroffene gelten Personen, welche auf Grund übergeordneter Gesetzgebung nicht verpflichtet sind, ihre Fahrzeuge im
-Kanton Basel-Stadt zu immatrikulieren (z.B. Wochenaufenthalterinnen und- aufenthalter).
-2
+andere von Parkzeitbeschränkungen in einer Parkkarten-Zone gleichermassen betroffene Personen für einen leichten Motorwagen, welcher in dieser Zone seinen Standort hat.
+Als gleichermassen Betroffene gelten Personen, welche auf
+Grund übergeordneter Gesetzgebung nicht verpflichtet sind,
+ihre Fahrzeuge im Kanton Basel-Stadt zu immatrikulieren
+(z.B. Wochenaufenthalterinnen und -aufenthalter).
+3
 Für Fahrzeuge, welche von mehreren Personen mit verschiedenen
 Wohn- und/oder Geschäftssitzen benutzt werden, wird lediglich eine
-Anwohnerparkkarte erteilt. Als bezugsberechtigt gilt die oder der im
-Fahrzeugausweis eingetragene Halterin oder Halter.
-3
-Anwohnerparkkarten können für folgende Parkkarten-Zonen bezogen werden:
-a)
-für die Zone, in welcher das Fahrzeug Standort hat;
-b)
-für eine angrenzende Zone, sofern diese auf derselben
-Rheinseite liegt.
+Anwohnerinnen- oder Anwohnerparkkarte für leichte Motorwagen
+erteilt. Als bezugsberechtigt gilt die oder der im Fahrzeugausweis eingetragene Halterin oder Halter.
 4
-Eine Anwohnerparkkarte kann höchstens für zwei Parkkarten-Zonen erteilt werden. Die Innenstadt-Zone Nr. 4051 kann nicht als angrenzende Parkkarten-Zone erworben werden.
+Anwohnerinnen- und Anwohnerparkkarten für leichte Motorwagen
+können für folgende Parkkarten-Zonen bezogen werden:
+a)
+für die Zone, in welcher das Fahrzeug seinen Standort hat;
+b)
+für eine angrenzende Zone, sofern diese auf derselben Rheinseite liegt.
+5
+Eine Anwohnerinnen- oder Anwohnerparkkarte für leichte Motorwagen kann höchstens für zwei Parkkarten-Zonen erteilt werden. Die
+Innenstadt-Zone Nr. 4051 kann nicht als angrenzende Parkkarten-Zone erworben werden.
+6
+Für Inhaberinnen und Inhaber einer Gewerbeparkkarte kann ausnahmsweise eine Anwohnerinnen- oder Anwohnerparkkarte für
+einen schweren Motorwagen bewilligt werden, falls die Dimension des
+Fahrzeugs ein Parkieren im städtischen Raum zulässt.
+2
+
 § 6.
 
-Pendlerkarten (PPK)
+Anwohnerinnen- und Anwohnerparkkarten für Motorräder
 
-Ansässige Geschäftsbetriebe können Pendlerparkkarten für ihre Arbeitnehmerinnen und Arbeitnehmer beziehen, sofern deren Arbeitsweg (Tür-zu-Tür) mit öffentlichen Verkehrsmitteln mehr als 60 Minuten beträgt.
+Anwohnerinnen- und Anwohnerparkkarten für Motorräder werden
+im Gebiet der Gebührenpflicht für Motorräder erteilt. Das Gebiet ist
+unterteilt in die beiden Parkkarten-Zonen "Grossbasel" und "Kleinbasel". Das Gebiet ist im Plan des Bau- und Verkehrsdepartements,
+Amt für Mobilität, Nr. 2012-01c vom 25. Juli 2013 dargestellt.
 2
-Für die Bestimmung des Arbeitsweges ist die bestmögliche Verbindung für die Hin- und Rückreise massgebend. Die Bezugsberechtigung wird nach der längeren Reisezeit beurteilt.
-3
-Die Anzahl der Pendlerparkkarten wird auf 20% der Arbeitnehmerinnen und Arbeitnehmer eines Geschäftsbetriebes begrenzt; pro Geschäftsbetrieb können mindestens eine bis maximal 50 Pendlerparkkarten bezogen werden.
-4
-Die Pendlerparkkarten können bezogen werden für:
-a)
-jeden auf eine Arbeitnehmerin oder einen Arbeitnehmer eingelösten leichten Motorwagen;
-b)
-jeden leichten Motorwagen des Geschäftsbetriebes (Firmenfahrzeug), sofern der Fahrzeugstandort gemäss Fahrzeugausweis beim Wohnsitz der Arbeitnehmerin oder des Arbeitnehmers liegt.
-5
-Pendlerparkkarten können entweder für die Parkkarten-Zone, in
-welcher der Geschäftsbetrieb Standort hat, oder für eine angrenzende
-Parkkarten-Zone bezogen werden, sofern diese auf derselben Rheinseite liegt. Die Innenstadt-Zone Nr. 4051 kann nicht als angrenzende
-Parkkarten-Zone erworben werden.
-1
-
-§ 7.
-
-Besucherparkkarten (BPK)
-
-Der Bezug von Besucherparkkarten ist für jedermann voraussetzungslos möglich.
+Im Gebiet der Gebührenpflicht für Motorräder berechtigt die Anwohnerinnen- und Anwohnerparkkarte für Motorräder zum Überschreiten der maximalen Parkdauer auf gebührenpflichtigen Parkflächen für Motorräder.
 1
 
 3
@@ -180,27 +184,145 @@ Der Bezug von Besucherparkkarten ist für jedermann voraussetzungslos möglich.
 
 Strassenverkehr
 
-III. Bezugsverfahren
-§ 8.
-Für den Vertrieb und die Bewirtschaftung der Parkkarten ist die
-Kantonspolizei, Abteilung Verkehr, zuständig. Sie kann andere Verkaufsstellen für den Vertrieb legitimieren oder elektronische Bezugssysteme betreiben.
+Zum Bezug von Anwohnerinnen- und Anwohnerparkkarten für
+Motorräder sind berechtigt:
+a)
+schriftenpolizeilich in Basel-Stadt gemeldete Anwohnerinnen
+und Anwohner für jedes auf ihren Namen und ihre Adresse in
+der entsprechenden Parkkarten-Zone eingelöste Motorrad,
+sofern das Fahrzeug in dieser Zone seinen Standort hat;
+b)
+ansässige Geschäftsbetriebe für jedes auf ihren Namen und
+ihre Adresse in der entsprechenden Parkkarten-Zone eingelöste Motorrad, sofern das Fahrzeug in dieser Zone seinen
+Standort hat;
+c)
+andere von der monetären Parkraumbewirtschaftung für
+Motorräder einer Parkkarten-Zone gleichermassen betroffene Personen für ein Motorrad, welches in dieser Zone seinen
+Standort hat. Als gleichermassen Betroffene gelten Personen,
+welche auf Grund übergeordneter Gesetzgebung nicht verpflichtet sind, ihre Fahrzeuge im Kanton Basel-Stadt zu immatrikulieren (z.B. Wochenaufenthalterinnen und -aufenthalter).
+4
+Für Fahrzeuge, welche von mehreren Personen mit verschiedenen
+Wohnsitzen benutzt werden, wird lediglich eine Anwohnerinnen- oder
+Anwohnerparkkarte für Motorräder erteilt. Als bezugsberechtigt gilt
+die oder der im Fahrzeugausweis eingetragene Halterin oder Halter.
+5
+Eine Anwohnerinnen- oder Anwohnerparkkarte für Motorräder
+kann nur für diejenige Zone erteilt werden, wo das Fahrzeug seinen
+Standort hat.
+3
+
+§ 7.
+
+Pendlerinnen- und Pendlerkarten
+
+Pendlerinnen- und Pendlerparkkarten werden für bestimmte Parkkarten-Zonen (in der Regel Postleitzahlkreise) erteilt.
 2
-Es ist Sache der gesuchstellenden Person, die Bezugsberechtigung
-nach den Vorgaben der Behörde mit geeigneten Mitteln nachzuweisen. Sie hat dabei vollständige und wahre Angaben zu machen.
+Ansässige Geschäftsbetriebe können Pendlerinnen- oder Pendlerparkkarten für ihre Arbeitnehmerinnen und Arbeitnehmer beziehen,
+sofern deren Arbeitsweg (Tür-zu-Tür) mit öffentlichen Verkehrsmitteln mehr als 60 Minuten beträgt.
+3
+Für die Bestimmung des Arbeitsweges ist die bestmögliche Verbindung für die Hin- und Rückreise massgebend. Die Bezugsberechtigung wird nach der längeren Reisezeit beurteilt.
+4
+Die Anzahl der Pendlerinnen- und Pendlerparkkarten wird auf 20%
+der Arbeitnehmerinnen und Arbeitnehmer eines Geschäftsbetriebes
+begrenzt; pro Geschäftsbetrieb können mindestens eine bis maximal
+50 Pendlerinnen- oder Pendlerparkkarten bezogen werden.
+5
+Die Pendlerinnen- und Pendlerparkkarten können bezogen werden
+für:
+a)
+jeden auf eine Arbeitnehmerin oder einen Arbeitnehmer eingelösten leichten Motorwagen;
+b)
+jeden leichten Motorwagen des Geschäftsbetriebes (Firmenfahrzeug), sofern der Fahrzeugstandort gemäss Fahrzeugausweis beim Wohnsitz der Arbeitnehmerin oder des Arbeitnehmers liegt.
 1
 
-IV. Gültigkeit
+4
+
+Parkraumbewirtschaftung: Verordnung
+
+952.560
+
+Pendlerinnen- und Pendlerparkkarten können entweder für die
+Parkkarten-Zone, in welcher der Geschäftsbetrieb Standort hat, oder
+für eine angrenzende Parkkarten-Zone bezogen werden, sofern diese
+auf derselben Rheinseite liegt. Die Innenstadt-Zone Nr. 4051 kann
+nicht als angrenzende Parkkarten-Zone erworben werden.
+6
+
+§ 8.
+
+Besucherinnen- und Besucherparkkarten
+
+Mit Besucherinnen- und Besucherparkkarten ist das Parkieren von
+Motorwagen in allen blauen Zonen erlaubt.
+2
+Der Bezug von Besucherinnen- und Besucherparkkarten ist für jede
+Person voraussetzungslos möglich.
+1
+
 § 9.
 
-APK und PPK
+Gewerbeparkkarten
 
-Die Anwohner- und die Pendlerparkkarten gelten grundsätzlich für
-ein Jahr; sie können auch monatsweise bezogen werden.
+Für die Dauer der externen Arbeitsverrichtung ist das Parkieren mit
+Gewerbeparkkarten wie folgt erlaubt:
+a)
+in allen blauen Zonen;
+b)
+auf gebührenfreien signalisierten oder markierten Parkflächen, welche ein Parkieren von zwei Stunden und länger zulassen;
+c)
+auf Parkflächen für das Parkieren gegen Gebühr, welche ein
+Parkieren von zwei Stunden und länger zulassen;
+d)
+in Parkverbotszonen, in denen das Parkieren nicht aufgrund
+bundesrechtlicher Vorschriften verboten ist, für maximal vier
+Stunden. Der Beginn der Parkzeit ist mit der Parkscheibe anzuzeigen.
 2
-Das Datum für den Beginn der Gültigkeit ist frei wählbar.
+Zum Bezug von Gewerbeparkkarten sind Handwerks- und Gewerbebetriebe, Servicemontagebetriebe sowie Cateringbetriebe berechtigt, sofern für die Ausübung der Tätigkeiten an wechselnden
+Standorten umfangreiches oder schweres Werkzeug, Ersatzteile oder
+Arbeitsmaterial oder eine im Fahrzeug montierte Werkstatteinrichtung benötigt werden, sodass das Parkieren des Transportfahrzeugs
+ausserhalb der Gehdistanz nicht zumutbar ist.
+3
+Bei gewerbetypischen Fahrzeugen kann die ausstellende Behörde
+auf eine Fahrzeugprüfung verzichten.
+4
+Die Gewerbeparkkarte gilt nur für das eingetragene Fahrzeug.
+5
+Das Fahrzeug muss während der Nutzung der Gewerbeparkkarte gut
+sichtbar mit dem Namen des Betriebs beschriftet sein.
 1
 
+III. Bezugsverfahren
 § 10.
+Für den Vertrieb und die Bewirtschaftung der Parkkarten ist die
+Kantonspolizei, Abteilung Verkehr, zuständig. Sie kann andere Verkaufsstellen für den Vertrieb legitimieren oder elektronische Bezugssysteme betreiben.
+1
+
+5
+
+952.560
+
+Strassenverkehr
+
+Es ist Sache der gesuchstellenden Person, die Bezugsberechtigung
+nach den Vorgaben der Behörde mit geeigneten Mitteln nachzuweisen. Sie hat dabei vollständige und wahre Angaben zu machen.
+2
+
+IV. Gültigkeit
+§ 11.
+
+Anwohnerinnen- und Anwohnerparkkarten, Pendlerinnen- und Pendlerparkkarten sowie Gewerbeparkkarten
+
+Die Anwohnerinnen- und Anwohnerparkkarten, die Pendlerinnen- und Pendlerparkkarten sowie die Gewerbeparkkarten für
+Motorwagen gelten grundsätzlich für ein Jahr; sie können auch monatsweise bezogen werden.
+2
+Das Datum für den Beginn der Gültigkeit von Parkkarten für
+Motorwagen ist frei wählbar.
+3
+Anwohnerinnen- und Anwohnerparkkarten für Motorräder gelten
+für ein Kalenderjahr.
+1
+
+§ 12.
 
 Änderung und Wegfall der Bezugsvoraussetzungen
 
@@ -211,7 +333,7 @@ neue, für den gleichen Zeitraum geltende umgetauscht werden, sofern
 die Bezugsvoraussetzungen gegeben sind.
 1
 
-§ 11.
+§ 13.
 
 Erlöschen und Entzug der Parkkarte
 
@@ -220,9 +342,9 @@ Erteilung nicht oder nicht mehr bestehen, wenn die Parkkarte missbräuchlich ver
 14-tägigen Frist gemeldet wurde.
 1
 
-§ 12.
+§ 14.
 
-Besucherparkkarte (BPK)
+Besucherinnen- und Besucherparkkarten
 
 Es gibt Tages- und Halbtages-Parkkarten.
 2
@@ -232,99 +354,129 @@ Die Halbtages-Parkkarte kann als Vormittags-Parkkarte (gültig bis
 13.00 Uhr) oder als Nachmittags-Parkkarte (gültig ab 12.00 Uhr) bezogen werden.
 1
 
-4
+6
 
 Parkraumbewirtschaftung: Verordnung
 
 952.560
 
 V. Gebühren für Parkkarten
-§ 13.
-Für die Erteilung von Parkkarten werden folgende Gebühren erhoben: 4)
-a)
-für die Anwohnerparkkarte (Preis pro Parkkarten-Zone)
-CHF 140 pro Jahr
-aa)
-CHF 30 für den ersten Monat
-ab)
-CHF 10 für jedne Folgemonat
-b)
-für die Pendlerparkkarte
-CHF 740 pro Jahr
-ba)
-CHF 80 für den ersten Monat
-bb)
-CHF 60 für jeden Folgemonat
-c)
-für die Besucherparkkarte
-CHF 10 pro Tag
-ca)
-CHF 6 pro Halbtag
-2
-Für das Umtauschen und Ändern einer Anwohner- oder Pendlerparkkarte sowie für das Erstellen eines Duplikates wird eine Bearbeitungsgebühr von CHF 20 erhoben.
-3
-Wird eine Anwohner- oder Pendlerparkkarte vor Ablauf der Gültigkeit zurückgegeben, so wird die Gebühr für ganze, nicht beanspruchte
-Monate, abzüglich einer Bearbeitungsgebühr von CHF 20, zurückerstattet.
-1
-
-VI. Rechtsmittel
-§ 14.
-Gegen Entscheide der Kantonspolizei kann an das Justiz- und Sicherheitsdepartement rekurriert werden. Im Übrigen gelten die Bestimmungen von § 41 ff. des Gesetzes betreffend die Organisation des
-Regierungsrates und der Verwaltung des Kantons Basel-Stadt vom
-22. April 1976.
-1
-
-C. Parkieren gegen Gebühr
 § 15.
-
-Leichte Motorwagen
-
-Für das Parkieren gegen Gebühr während der ersten 30 Minuten
-werden Kontrollgebühren erhoben. Im Zentrum von Gross- und
-Kleinbasel (Gebiet A) betragen diese CHF 1, für die übrigen Gebiete
-CHF 0.50.
-2
-Für das längerdauernde Parkieren werden Parkgebühren in drei Tarifstufen erhoben:
+Für Parkkarten werden folgende Gebühren erhoben:
 a)
-Gebiet A: hoher Parkierdruck
-CHF 3 / h
+Für die Anwohnerinnen- und Anwohnerparkkarte für leichte
+Motorwagen (Preis pro Parkkarten-Zone)
+1.
+Fr. 140
+pro Jahr
+2.
+Fr. 30
+für den ersten Monat
+3.
+Fr. 10
+für jeden Folgemonat
 b)
-Gebiet B: mittlerer Parkierdruck
-CHF 2 / h
+Für die Anwohnerinnen- und Anwohnerparkkarte für Motorräder
+1.
+Fr. 50
+pro Kalenderjahr
 c)
-Gebiet C: niedriger Parkierdruck
-CHF 1 / h
+Für die Pendlerinnen- und Pendlerparkkarte
+1.
+Fr. 740
+pro Jahr
+2.
+Fr. 80
+für den ersten Monat
+3.
+Fr. 60
+für jeden Folgemonat
+d)
+Für die Besucherinnen- und Besucherparkkarte
+1.
+Fr. 10
+pro Tag
+2.
+Fr. 6
+pro Halbtag
+e)
+Für die Gewerbeparkkarte
+1.
+Fr. 200
+pro Jahr
+2.
+Fr. 35
+für den ersten Monat
+3.
+Fr. 15
+für jeden Folgemonat
+2
+Für das Ändern einer Parkkarte sowie für das Erstellen eines Duplikates wird eine Bearbeitungsgebühr von Fr. 20 erhoben.
+3
+Wird eine Parkkarte vor Ablauf der Gültigkeit zurückgegeben, so
+wird die Gebühr für ganze, nicht beanspruchte Monate, abzüglich einer Bearbeitungsgebühr von Fr. 20, zurückerstattet. Bei Anwohnerinnen- und Anwohnerparkkarten für Motorräder ist eine Rückzahlung
+der Gebühr ausgeschlossen.
 1
 
-4)
+VI. Gewerbeparkkarten im Paket
+§ 16.
+Im Rahmen seiner Zuständigkeit kann der Regierungsrat Vereinbarungen mit anderen Gebietskörperschaften über den Bezug von
+Gewerbeparkkarten im Paket abschliessen.
+1
 
-Softwarebedingte, redaktionelle Einfügung von Gliederungsbuchstaben oder
--ziffern.
+VII. Rechtsmittel
+§ 17.
+Gegen Entscheide der Kantonspolizei kann an das Justiz- und Sicherheitsdepartement rekurriert werden. Im Übrigen gelten die Bestimmungen von § 41 ff. des Gesetzes betreffend die Organisation des
+Regierungsrates und der Verwaltung des Kantons Basel-Stadt vom 22.
+April 1976.
+1
 
-5
+7
 
 952.560
 
 Strassenverkehr
 
-Die Gebiete ergeben sich aus dem Plan des Bau- und Verkehrsdepartements, Amt für Mobilität, Nr. 2012–01a vom 19. April 2012. 5)
-3
+C. Parkieren gegen Gebühr
+§ 18.
 
-§ 16.
+Motorwagen
+
+Für das Parkieren gegen Gebühr während der ersten 30 Minuten
+werden Kontrollgebühren erhoben. Im Zentrum von Gross- und
+Kleinbasel (Gebiet A) betragen diese Fr. 1, für die übrigen Gebiete
+Fr. 0.50.
+2
+Für das längerdauernde Parkieren werden Parkgebühren in drei Tarifstufen erhoben:
+a)
+Gebiet A: hoher Preisdruck
+Fr. 3 / h
+b)
+Gebiet B: mittlerer Preisdruck
+Fr. 2 / h
+c)
+Gebiet C: niedriger Preisdruck
+Fr. 1 / h
+3
+Der Kanton orientiert sich bei den Parkgebühren für gebührenpflichtige Parkplätze an Kantonsstrassen in den Landgemeinden an den Gebührentarifen der Gemeinden.
+4
+Die Gebiete sind im Plan des Bau- und Verkehrsdepartements, Amt
+für Mobilität, Nr. 2012–01c vom 25.07.2013 dargestellt. 4)
+1
+
+§ 19.
 
 Motorräder
 
 Für das Parkieren gegen Gebühr während der ersten 30 Minuten
-werden Kontrollgebühren von CHF 0.50 erhoben, für jede weitere
-Stunde ist eine Gebühr von CHF 0.50 zu bezahlen.
+werden Kontrollgebühren von Fr. 0.50 erhoben, für jede weitere Stunde ist eine Gebühr von Fr. 0.50 zu bezahlen.
 2
-Gebührenpflichtige Parkplätze werden in Gebieten mit hohem Parkierdruck durch Motorräder erstellt. Die Gebiete ergeben sich aus
-dem Plan des Bau- und Verkehrsdepartements, Amt für Mobilität,
-BVD, Nr. 2012–01a vom 19. April 2012. 6)
+Gebührenpflichtige Parkplätze werden im Gebiet mit hohem Parkierdruck durch Motorräder erstellt. Das Gebiet ist im Plan des Bauund Verkehrsdepartements, Amt für Mobilität, BVD, Nr. 2012–01c
+vom 25.07.2013 dargestellt. 5)
 1
 
 D. Strafbestimmung
-§ 17.
+§ 20.
 
 Strafbestimmung
 
@@ -336,28 +488,34 @@ Anwendung finden.
 1
 
 E. Übergangs- und Schlussbestimmungen
-§ 18.
+§ 21.
 
 Übergangsbestimmung
 
-Parkkarten mit Beginn der Geltungsdauer vor dem 1. Mai 2013 behalten ihre Gültigkeit bis zu ihrem regulären Ablauf.
-2
-Bis zur tatsächlichen Umsetzung der neuen Verkehrsanordnungen
-(z.B. Signalisationen, Markierungen, Parkuhren) werden die Gebühren für das gebührenpflichtige Parkieren auch nach Inkrafttreten dieser Verordnung gemäss den bisherigen Vorschriften erhoben.
+Nach bisherigem Recht ausgestellte Parkkarten behalten ihre Gültigkeit bis zu ihrem Ablauf.
 1
 
-Schlussbestimmung
-Diese Verordnung ist zu publizieren. Sie wird am 1. August 2012
-wirksam. Auf den gleichen Zeitpunkt werden die Verordnung über
-das unbeschränkte Parkieren in Blauen Zonen (Parkkartenverordnung) vom 8. April 1986 sowie § 24 Ziff. 1 bis 4 der Verordnung über
-den Strassenverkehr (Strassenverkehrsverordnung, StVO) vom 17.
-Mai 2011 7) aufgehoben.
-§ 15 Abs. 3: Der Gebietsplan wird auf der Internetseite des Amts für Mobilität, BVD, publiziert.
-§ 16 Abs. 2: Der Gebietsplan wird auf der Internetseite des Amts für Mobilität, BVD, publiziert.
-7)
-SG 952.200.
+4)
+
 5)
 
-6)
+8
 
-6
+§ 18 Abs. 4: Der Gebietsplan wird auf der Internetseite des Amts für Mobilität, BVD, publiziert.
+§ 19 Abs. 2: Der Gebietsplan wird auf der Internetseite des Amts für Mobilität, BVD, publiziert.
+
+Parkraumbewirtschaftung: Verordnung
+
+952.560
+
+Bis zur tatsächlichen Umsetzung der neuen Verkehrsanordnungen
+(z.B. Signalisationen, Markierungen, Parkuhren) werden die Gebühren für das gebührenpflichtige Parkieren auch nach Inkrafttreten dieser Verordnung gemäss den bisherigen Vorschriften erhoben.
+2
+
+Schlussbestimmung
+Diese Verordnung ist zu publizieren. Sie wird am 1. Januar 2015 wirksam. Auf den gleichen Zeitpunkt wird die Verordnung über die
+Parkraumbewirtschaftung
+(Parkraumbewirtschaftsungsverordnung,
+PRBV) vom 12. Juni 2012 aufgehoben.
+
+9
