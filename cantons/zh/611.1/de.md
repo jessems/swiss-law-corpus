@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "611.1"
 title: "Rechnungslegungsverordnung"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/132184/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/132187/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23543"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ das Handbuch für Rechnungslegung (Handbuch). Das Handbuch ist
 verbindlich.
 5 Der Regierungsrat legt den Anhang zur RLV abschliessend fest.
 
-1. 7. 12 - 77
+1. 1. 15 - 87
 
 1
 
@@ -63,7 +63,11 @@ CRG),
 b. die Verbuchung von Einlagen und Entnahmen bei Fonds zur Vorfinanzierung von Investitionen,
 c.6 die Bilanzierung der Vorsorgeverpflichtungen gemäss Swiss GAAP
 FER 16 sowie der Verzicht auf den gemäss IPSAS 25 geforderten
-Ausweis von anderen langfristig fälligen Leistungen an Arbeitnehmerinnen und Arbeitnehmer mit anwartschaftlichem Charakter.
+Ausweis von anderen langfristig fälligen Leistungen an Arbeitnehmerinnen und Arbeitnehmer mit anwartschaftlichem Charakter,
+10
+d. die Bewertung von Beteiligungen des Verwaltungsvermögens zum
+Anschaffungswert oder, wenn tiefer liegend, zum Verkehrswert
+(§ 56 Abs. 2 CRG).
 2 Der Anhang weist alle Abweichungen von IPSAS aus.
 
 Weiterentwicklung des Regelwerks
@@ -125,7 +129,7 @@ Bio- und
 vermögen.
 Geotope
 
-1. 7. 12 - 77
+1. 1. 15 - 87
 
 3
 
@@ -212,7 +216,7 @@ a. nicht geldwirksamer Erfolgsbuchungen,
 b. Veränderungen der nicht im Fonds enthaltenen Positionen des
 Umlaufvermögens und des kurzfristigen Fremdkapitals.
 
-1. 7. 12 - 77
+1. 1. 15 - 87
 
 5
 
@@ -224,8 +228,8 @@ Rechnungslegungsverordnung (RLV)
 § 22. 1 Der die Investitionstätigkeit betreffende Teil der Geldflussrechnung enthält die Investitionsrechnung, die Korrekturen ihrer nicht
 geldwirksamen Transaktionen sowie Zu- und Abgänge der im Anlagevermögen bilanzierten Positionen des Finanzvermögens.
 2 Die Investitionsrechnung enthält die Investitionsausgaben und -einnahmen.
-D. Anhang
 
+D. Anhang
 Inhalt
 
 § 23.7 1 Zusätzliche Angaben für die Beurteilung der Vermögens-,
@@ -311,7 +315,7 @@ des Anhanges der konsolidierten Rechnung.
 § 31 a.6 Die Vorsorgeverpflichtungen nach IPSAS 25 werden im VorsorgeAnhang der konsolidierten Rechnung ausgewiesen und mindestens verpflichtungen
 alle vier Jahre neu berechnet.
 
-1. 7. 12 - 77
+1. 1. 15 - 87
 
 7
 
@@ -398,7 +402,7 @@ Erstellung der Jahresrechnung und der konsolidierten Rechnung richtig und vollst
 5. Teil: Schlussbestimmungen
 § 43.8
 
-1. 7. 12 - 77
+1. 1. 15 - 87
 
 9
 
@@ -426,6 +430,10 @@ Kraft seit 1. Januar 2012.
 In Kraft seit 1. Januar 2012.
 9 Fassung gemäss Berichtigung vom 5. Juni 2012 (OS 67, 190). In Kraft seit
 1. Januar 2012.
+10 Eingefügt durch RRB vom 3. September 2013 (OS 69, 291; ABl 2013-09-13).
+In Kraft seit 1. Januar 2015.
+11 Fassung gemäss RRB vom 3. September 2013 (OS 69, 291; ABl 2013-09-13).
+In Kraft seit 1. Januar 2015.
 2
 
 10
@@ -434,7 +442,7 @@ Rechnungslegungsverordnung (RLV)
 
 611.1
 
-Anhang7
+Anhang7, 11
 Liste der massgeblichen Standards und Abweichungen1
 1.
 
@@ -456,6 +464,7 @@ Liste der massgeblichen Standards und Abweichungen1
 12.
 13.
 14.
+15.
 
 IPSAS 1, Presentation of Financial Statements (Darstellung des
 Abschlusses), Stand Dezember 2006.
@@ -488,8 +497,10 @@ IPSAS 12, Inventories (Vorräte), Stand Dezember 2006.
 IPSAS 13, Leases (Leasingverhältnisse), Stand Dezember 2006.
 IPSAS 14, Events after the Reporting Date (Ereignisse nach dem
 Abschlussstichtag), Stand Dezember 2006.
+IPSAS 16, Investment Property (Als Finanzinvestition gehaltene
+Immobilien), Stand Dezember 2006.
 
-1. 7. 12 - 77
+1. 1. 15 - 87
 
 11
 
@@ -497,40 +508,54 @@ Abschlussstichtag), Stand Dezember 2006.
 
 Rechnungslegungsverordnung (RLV)
 
-15. IPSAS 15, Financial Instruments: Disclosure and Presentation
-(Finanzinstrumente: Offenlegung und Darstellung), Stand Dezember 2001.
-16. IPSAS 16, Investment Property (Als Finanzinvestition gehaltene
-Immobilien), Stand Dezember 2006.
-17. IPSAS 17, Property, Plant and Equipment (Sachanlagen), Stand
+16. IPSAS 17, Property, Plant and Equipment (Sachanlagen), Stand
 Dezember 2006.
-18. IPSAS 18, Segment Reporting (Segmentberichterstattung), Stand
+17. IPSAS 18, Segment Reporting (Segmentberichterstattung), Stand
 Juni 2000.
-19. IPSAS 19, Provisions, Contingent Liabilities and Contingent Assets (Rückstellungen, Eventualverbindlichkeiten und Eventualforderungen), Stand Oktober 2002.
-20. IPSAS 20, Related Party Disclosures (Angaben über Beziehungen zu nahe stehenden Einheiten und Personen), Stand Oktober
+18. IPSAS 19, Provisions, Contingent Liabilities and Contingent Assets (Rückstellungen, Eventualverbindlichkeiten und Eventualforderungen), Stand Oktober 2002.
+19. IPSAS 20, Related Party Disclosures (Angaben über Beziehungen zu nahe stehenden Einheiten und Personen), Stand Oktober
 2002.
-21. IPSAS 21, Impairment of Non-Cash-Generating Assets (Wertminderung nicht zahlungsmittelgenerierender Vermögenswerte),
+20. IPSAS 21, Impairment of Non-Cash-Generating Assets (Wertminderung nicht zahlungsmittelgenerierender Vermögenswerte),
 Stand Dezember 2004.
-22. IPSAS 23, Revenue from Non-Exchange Transactions (Taxes and
+21. IPSAS 23, Revenue from Non-Exchange Transactions (Taxes and
 Transfers) (Erträge aus Transaktionen ohne zurechenbare Gegenleistung [Steuern und Transfers]), Stand Dezember 2006.
-23. IPSAS 24, Presentation of Budget Information in Financial Statements (Darstellung von Budgetinformationen), Stand Dezember
+22. IPSAS 24, Presentation of Budget Information in Financial Statements (Darstellung von Budgetinformationen), Stand Dezember
 2006.
-24. IPSAS 25, Employee Benefits (Leistungen an Arbeitnehmer),
+23. IPSAS 25, Employee Benefits (Leistungen an Arbeitnehmer),
 Stand Februar 2008.
 Allgemeine Abweichungen: Vorsorgeverpflichtungen werden nicht
 bilanziert, sondern im Anhang ausgewiesen. Die Bilanzierung erfolgt nach Swiss GAAP FER 16. Die Bestimmungen zum Ausweis
 von langfristig fälligen Leistungen an Arbeitnehmer mit anwartschaftlichem Charakter werden nicht angewendet.
-25. IPSAS 26, Impairment of Cash-Generating Assets (Wertminderung zahlungsmittelgenerierender Vermögenswerte), Stand Februar 2008.
-26. FER 16, Swiss GAAP FER 16, Vorsorgeverpflichtungen, Stand
+24. IPSAS 26, Impairment of Cash-Generating Assets (Wertminderung zahlungsmittelgenerierender Vermögenswerte), Stand Februar 2008.
+25. FER 16, Swiss GAAP FER 16, Vorsorgeverpflichtungen, Stand
 2011.
-27.9 IPSAS 27, Agriculture (Landwirtschaft), Stand Dezember 2009.
-28. IPSAS 31, Intangible Assets (Immaterielle Vermögenswerte),
+26.9 IPSAS 27, Agriculture (Landwirtschaft), Stand Dezember 2009.
+27. IPSAS 31, Intangible Assets (Immaterielle Vermögenswerte),
 Stand Januar 2010.
+28. IPSAS 28, Financial Instruments: Presentation (Finanzinstrumente:
+Darstellung), Stand Januar 2010.
 
 12
 
 Rechnungslegungsverordnung (RLV)
 
 611.1
+
+29. IPSAS 29, Financial Instruments: Recognition and Measurement
+(Finanzinstrumente: Bilanzierung und Bewertung), Stand Januar
+2010.
+Abweichung zu IPSAS 29, § 48: Die Bewertung von Beteiligungen des Verwaltungsvermögens erfolgt zum Anschaffungswert
+oder dem tieferen Verkehrswert.
+30. IPSAS 30, Financial Instruments: Disclosures (Finanzinstrumente:
+Angaben), Stand Januar 2010.
+31. IPSAS 32, Service Concession Arrangements: Grantor (Dienstleistungskonzessionsvereinbarungen: Konzessionsgeber), Stand
+Oktober 2011.
+32. Improvements to IPSASs (Verbesserungen der IPSAS), Stand
+Januar 2010.
+33. Improvements to IPSASs 2010 (Verbesserungen der IPSAS 2010),
+Stand November 2010.
+34. Improvements to IPSASs 2011 (Verbesserungen der IPSAS 2011),
+Stand Oktober 2011.
 
 B. Liste der nicht verwendeten Standards1
 1.
@@ -542,6 +567,6 @@ des Sektors Staat), Stand Dezember 2006, kommt nicht zur Anwendung.
 
 Die Standards können unter www.ifac.org/public-sector oder bei der Staatskanzlei eingesehen werden.
 
-1. 7. 12 - 77
+1. 1. 15 - 87
 
 13
