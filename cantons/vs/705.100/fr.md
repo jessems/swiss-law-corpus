@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "705.100"
 title: "Bauverordnung"
 lang: "fr"
-version: "2004-06-01"
-source: "https://www.lexfind.ch/tolv/97141/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/97143/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19110"
 format: "pdf"
 ---
@@ -67,9 +67,12 @@ Le glossaire précise les définitions de base et les modes de calcul.
 Le Conseil d'Etat le tient à jour et le complète si nécessaire.
 2
 
-Art. 5
+Art. 5 2
+
 Indice d'utilisation
+
 1
+
 L'indice d'utilisation (u) est le rapport entre la surface brute de plancher utile
 (surface brute totale déterminante des planchers) et la surface constructible du
 terrain (surface de la parcelle prise en considération).
@@ -80,7 +83,11 @@ La surface brute de plancher utile se compose de la somme de toutes les
 surfaces d'étages au-dessus et au-dessous du sol, y compris les surfaces des
 murs et des parois dans leurs sections horizontales, qui servent directement à
 l'habitation ou à l'exercice d'une activité professionnelle ou qui sont utilisables
-à cet effet.
+à cet effet. Pour les bâtiments de l'hôtellerie, les espaces qui ne sont pas dédiés
+aux activités premières de l'hôtellerie (notamment les espaces consacrés au
+sport, à la santé et au bien-être ainsi que les salles de congrès et les espaces
+culturels) n'entrent pas en considération dans le calcul de la surface brute de
+plancher utile.2
 3
 La surface constructible du terrain est égale à la surface des biens-fonds ou
 des parties de biens-fonds sis en zone à bâtir qui ont fait l'objet de la demande
@@ -112,14 +119,16 @@ transfert n'est possible que sur des fonds contigus situés dans la même zone.
 2
 La servitude doit être inscrite au Registre foncier en faveur de la commune
 avant le début des travaux.
-Art. 8 1
+
+705.100
+-31
+
+Art. 8
 Registre - Liste
 La commune tient, par les soins du teneur du cadastre ou par un préposé
 désigné par le conseil municipal:
 1. Un registre contenant:
-
-705.100
--3a) la liste des surfaces utilisées en zone à bâtir;
+a) la liste des surfaces utilisées en zone à bâtir;
 b) la liste des transferts d'indice dans la zone à bâtir.
 Ce registre est régulièrement mis à jour et complété au besoin par un plan de
 situation. Il est public et peut être consulté par tout intéressé.
@@ -169,16 +178,17 @@ Elaboration - Enquête publique
 
 Les communes peuvent établir les inventaires prévus à l'article 18 de la loi
 sur les constructions en collaboration avec les services cantonaux spécialisés.
-2
-Les inventaires et les prescriptions y relatives sont mis à l'enquête publique
+
+705.100
+-4Les inventaires et les prescriptions y relatives sont mis à l'enquête publique
 pendant 30 jours. La publication a lieu par insertion au Bulletin officiel et
 dans la commune de situation selon l'usage local.
 3
 Les oppositions dûment motivées doivent être adressées par écrit au conseil
 municipal dans les 30 jours dès la publication au Bulletin officiel. La qualité
+pour faire opposition est déterminée à l'article 40 LC.
+2
 
-705.100
--4pour faire opposition est déterminée à l'article 40 LC.
 Art. 13
 Effet du dépôt public des inventaires
 Dès la mise à l'enquête des inventaires jusqu'à l'entrée en vigueur de la
@@ -235,14 +245,12 @@ constructions qui consulte les organes cantonaux concernés.
 2
 Dans les secteurs de fouilles archéologiques, tout projet de construction
 entraînant des modifications du sol ou rendant impossible des fouilles
-ultérieures doit être soumis pour préavis au service chargé des recherches
+
+705.100
+-5ultérieures doit être soumis pour préavis au service chargé des recherches
 archéologiques.
 
 Chapitre 3: La procédure d'autorisation de construire
-
-705.100
--5-
-
 Première partie:
 Art. 19
 1
@@ -294,14 +302,14 @@ construction, fer, dépôts de caisses, etc.;
 k) les installations sportives et de fabrication de neige artificielle, les
 aménagements de camping, de caravaning, de motorhomes ainsi que
 les piscines;
-l) les installations de protection contre les dangers naturels;
+
+705.100
+-6l) les installations de protection contre les dangers naturels;
 m) l'enlèvement de la couche végétale pour l'aménagement ou la
 correction des pistes de ski, à l'exception du nivellement ponctuel
 d'endroits dangereux sur une surface maximale de 500 m2 à l'extérieur
 des périmètres protégés;
-
-705.100
--6n) les installations de publicité;
+n) les installations de publicité;
 o) les haies vives et les plantations en bordure de routes selon la loi sur
 les routes.
 2
@@ -348,13 +356,13 @@ hauteur ou une autre hauteur légalement prescrite;
 c) les constructions mobilières telles que halles de fête, chapiteaux de
 cirque, tribunes et le dépôt de matériaux pour une durée de 3 mois au
 plus;
-d) les automates ainsi que les petits conteneurs tels que les conteneurs
+
+705.100
+-7d) les automates ainsi que les petits conteneurs tels que les conteneurs
 pour le compostage et autres dont le volume ne dépasse pas 3 m3.
 4. Les installations agricoles amovibles telles que les serres et autres
 installations analogues lorsque la durée ne dépasse pas 6 mois.
-
-705.100
--7Art. 21
+Art. 21
 Modification
 1
 Est soumise à autorisation de construire toute modification importante
@@ -409,13 +417,12 @@ ordonnance les constructions et installations dont l'autorisation fait l'objet
 d'une procédure particulière selon la législation spéciale, pour autant qu'une
 enquête publique des plans et la possibilité de former opposition soient
 prévues.
-2
-Rentrent notamment dans cette catégorie:
-a) les routes, chemins, places et leurs installations annexes pour autant qu'une
-procédure ait été faite;
 
 705.100
--8b) les conduites d'alimentation en eau et en énergie ainsi que les conduites
+-8Rentrent notamment dans cette catégorie:
+a) les routes, chemins, places et leurs installations annexes pour autant qu'une
+procédure ait été faite;
+b) les conduites d'alimentation en eau et en énergie ainsi que les conduites
 industrielles et leurs annexes (réservoirs, stations de pompage, postes de
 décompression, bassins de rétention, etc.);
 c) les mesures en faveur de l'amélioration des structures agricoles;
@@ -429,6 +436,8 @@ concession fédérale;
 g) les constructions et installations soumises à la procédure prévue par la
 législation sur les chemins pour piétons et les chemins de randonnée
 pédestre.
+2
+
 Art. 24 1
 
 Droit à l'autorisation
@@ -468,16 +477,19 @@ l'intermédiaire du secrétariat cantonal des constructions.
 3
 Elle collabore avec les services cantonaux spécialisés et les commissions
 désignées ou reconnues par le Conseil d'Etat.
-Art. 26 1
+
+705.100
+-9Art. 26
+
 1
 
 Composition - Organisation
 
+1
+
 La commission cantonale des constructions est composée de sept membres,
 dont:
-
-705.100
--9- quatre représentants des services cantonaux chargés de l'aménagement du
+- quatre représentants des services cantonaux chargés de l'aménagement du
 territoire, des bâtiments, de la protection du paysage et des questions
 juridiques du département chargé des constructions;
 - trois membres choisis dans les trois régions constitutionnelles du canton et
@@ -502,10 +514,9 @@ est rattachée administrativement au département chargé des constructions.
 2
 Le Conseil d'Etat fixe la rémunération de ses membres.
 Art. 28 1
+1
 
 Secrétariat cantonal des constructions - tâches
-
-1
 
 Le secrétariat cantonal des constructions a notamment les tâches suivantes:
 a) il requiert, sur la base d'un pré examen des demandes d'autorisation de
@@ -530,17 +541,20 @@ Le secrétariat cantonal des constructions transmet périodiquement à l'Office
 cantonal de la statistique une copie des demandes d'autorisation de construire
 ainsi que des décisions (autorisations et refus) prises par les administrations
 communales et la commission cantonale des constructions.
-Art. 29 1
+
+705.100
+- 10 Art. 29
+
 1
 
 Commission d'architecture
 
+1
+
 La commission d'architecture est un organe consultatif. Elle élabore des
 préavis en matière d'architecture à la demande des communes, de la
 commission cantonale des constructions, des services cantonaux et du Conseil
-
-705.100
-- 10 d'Etat. Elle transmet ses préavis dans les 30 jours dès réception d'un dossier
+d'Etat. Elle transmet ses préavis dans les 30 jours dès réception d'un dossier
 suffisant.
 2
 Elle est composée de sept membres et de trois suppléants choisis par le
@@ -595,19 +609,17 @@ La procédure relative à la pose de capteurs d'énergie solaire sur des
 constructions et installations existantes à l'intérieur de la zone à bâtir est
 simplifiée en application de l'article 21 alinéa 4 de la loi sur l'énergie.
 Art. 32 1
-1
 
 Contenu
 
-La demande doit contenir les indications suivantes:
+705.100
+- 11 La demande doit contenir les indications suivantes:
 a) les noms et adresses du propriétaire ou des propriétaires du fonds, du
 requérant ou de son mandataire ainsi que de l'auteur du projet;
 b) l'emplacement exact de la parcelle, sa surface constructible, ses
 coordonnées, et l'affectation de la zone;
 c) l'affectation précise de la construction projetée;
-
-705.100
-- 11 d) les dimensions principales des constructions et installations, le mode de
+d) les dimensions principales des constructions et installations, le mode de
 construction, les matériaux, le genre et la couleur des façades et de la
 toiture, le mode d'alimentation énergétique;
 e) pour les constructions ouvertes au public, les mesures prises pour en
@@ -636,6 +648,8 @@ limites d'immissions (OPB).
 La demande doit le cas échéant contenir l'indication que le projet touche un
 objet particulièrement digne de protection compris dans un inventaire (art. 18
 LC) ou dans le plan d'affectation de zones.
+1
+
 Art. 33
 Plan de situation - Forme
 1
@@ -654,14 +668,14 @@ fédérale, si le plan de situation est exact.
 Art. 34
 Contenu
 Le plan de situation doit comporter notamment les indications suivantes:
-a) les limites et les numéros de la parcelle à bâtir et des parcelles voisines, le
+
+705.100
+- 12 a) les limites et les numéros de la parcelle à bâtir et des parcelles voisines, le
 nom de leurs propriétaires, les constructions et installations réalisées sur
 ces parcelles, les coordonnées, la surface de la parcelle et l'indice
 d'utilisation du sol;
 b) la zone dans laquelle se trouve la parcelle à bâtir;
-
-705.100
-- 12 c) l'échelle du plan, l'indication du nord ainsi que le nom des rues et les
+c) l'échelle du plan, l'indication du nord ainsi que le nom des rues et les
 noms locaux;
 d) les alignements contenus dans les plans en force;
 e) les voies publiques avec leur désignation, les accès existants ou projetés et
@@ -709,15 +723,14 @@ l'article 20.
 Lors de transformations, les parties de constructions existantes doivent être
 teintées en gris, les démolitions en jaune et les parties projetées en rouge. Un
 dossier photographique doit être joint.
-3
-Lors de constructions contiguës, l'amorce des bâtiments voisins doit être
-indiquée sur une longueur suffisante en plan et en façades, ainsi qu'un dossier
-photographique joint.
 
 705.100
-- 13 Art. 36
+- 13 Lors de constructions contiguës, l'amorce des bâtiments voisins doit être
+indiquée sur une longueur suffisante en plan et en façades, ainsi qu'un dossier
+photographique joint.
+3
 
-1
+Art. 36 1
 
 Documents spéciaux
 
@@ -771,17 +784,17 @@ l'installation projetée. Les gabarits doivent, notamment aux angles du
 bâtiment, indiquer la hauteur des façades (intersection de la façade avec la
 ligne de toiture et incli-naison de cette ligne); pour les toits plats, indication de
 la hauteur de l'acrotère.
-2
-En l'absence d'opposition et sous réserve de décision contraire de l'autorité
-compétente, les gabarits doivent être enlevés à l'expiration du délai d'enquête
-publique.
 
 705.100
-- 14 Lorsqu'au moment de l'enquête publique d'un projet, les gabarits ne sont pas
+- 14 En l'absence d'opposition et sous réserve de décision contraire de l'autorité
+compétente, les gabarits doivent être enlevés à l'expiration du délai d'enquête
+publique.
+3
+Lorsqu'au moment de l'enquête publique d'un projet, les gabarits ne sont pas
 posés de manière réglementaire, ou diffèrent de manière essentielle des plans
 de construction, le défaut doit être corrigé et une nouvelle publication
 indiquant un nouveau délai d'opposition doit avoir lieu.
-3
+2
 
 Quatrième partie: Examen préliminaire
 Art. 39 1
@@ -832,13 +845,13 @@ Après avoir examiné la conformité du projet aux dispositions du droit des
 constructions dont l'application lui incombe, la commune peut transmettre la
 demande en cinq exemplaires au secrétariat cantonal des constructions afin
 qu'il consulte les organes cantonaux concernés pour préavis.
-2
-Les demandes concernant des projets situés dans des périmètres définis de
-dangers naturels doivent être transmises au secrétariat cantonal des
-constructions qui consultera les organes spécialisés.
 
 705.100
-- 15 Les préavis motivés des organes cantonaux qui répondent à l'application
+- 15 Les demandes concernant des projets situés dans des périmètres définis de
+dangers naturels doivent être transmises au secrétariat cantonal des
+constructions qui consultera les organes spécialisés.
+3
+Les préavis motivés des organes cantonaux qui répondent à l'application
 impérative d'une législation spéciale doivent préciser les dispositions légales
 sur lesquelles ils se fondent.
 4
@@ -847,7 +860,7 @@ au conseil municipal, dans les 30 jours au plus tard dès réception des dossier
 complets, le résultat des prises de position des organes cantonaux. Si pour des
 raisons impératives, ce délai doit être prolongé, les parties doivent être
 informées par écrit de cet ajournement et de ses motifs.
-3
+2
 
 Art. 43 1 Autorisations spéciales
 Les autres autorisations nécessaires, notamment en vertu de la législation sur
@@ -894,12 +907,12 @@ i) les frais de décision et les émoluments.
 4
 L'indication des voies de recours comprend:
 a) le délai, la forme et l'instance de recours en matière de construction;
-b) la mention que le bénéficiaire ne peut faire usage de l'autorisation de
-construire en cas d'octroi de l'effet suspensif:
-1. avant la fin de la procédure de recours;
 
 705.100
-- 16 2. avant que l'autorité compétente ait autorisé le début anticipé des
+- 16 b) la mention que le bénéficiaire ne peut faire usage de l'autorisation de
+construire en cas d'octroi de l'effet suspensif:
+1. avant la fin de la procédure de recours;
+2. avant que l'autorité compétente ait autorisé le début anticipé des
 travaux aux risques et périls du requérant (art. 55).
 c) en cas de démolition totale ou partielle, la mention selon laquelle le
 bénéficiaire ne peut faire usage de l'autorisation avant qu'elle ne soit en
@@ -952,15 +965,16 @@ Le préavis est transmis par la commune à la CCC dans les 30 jours dès la mise
 dès le dépôt d'un dossier complet auprès du secrétariat cantonal des
 constructions.
 
+705.100
+- 17 -
+
 C. Décision préalable
 Art. 50 1
 1
 
 L'examen de questions importantes relatives à la construction et à
 l'affectation peut faire l'objet d'une demande de décision préalable adressée à
-
-705.100
-- 17 l'autorité compétente en matière d'autorisation de construire.
+l'autorité compétente en matière d'autorisation de construire.
 2
 Tous les documents nécessaires à une évaluation des questions posées
 relatives à un projet déterminé ou à une partie de celui-ci sont joints à la
@@ -1013,15 +1027,15 @@ L'autorisation de construire est valable pour le requérant et pour le
 propriétaire du fonds. Lorsque l'octroi d'une autorisation dépend de l'existence
 de conditions particulières ou d'autorisations spéciales, les bénéficiaires ne
 peuvent se prévaloir de l'autorisation que s'ils remplissent également ces
-conditions et sont en possession des autorisations spéciales nécessaires.
+
+705.100
+- 18 conditions et sont en possession des autorisations spéciales nécessaires.
 3
 La preuve de l'existence de conditions particulières est requise notamment:
 a) pour les constructions et installations situées dans la zone agricole et dans
 la zone de mayens, la zone de maintien de l'habitat rural et la zone de
 hameaux;
-
-705.100
-- 18 b) pour les constructions et installations selon les articles 24ss LAT et l'article
+b) pour les constructions et installations selon les articles 24ss LAT et l'article
 31 de la loi sur les constructions.
 4
 L'autorité compétente décide si ces conditions particulières sont remplies par
@@ -1076,11 +1090,11 @@ b) en cas d'opposition:
 1. dix jours après la notification de l'autorisation de construire pour autant
 que l'effet suspensif n'ait pas été ordonné d'office ou qu'aucune requête
 tendant à l'octroi de l'effet suspensif n'ait été déposée;
-2. en cas d'octroi de l'effet suspensif, après la levée définitive de l'effet
-suspensif ordonné d'office ou sur requête.
 
 705.100
-- 19 Art. 55
+- 19 2. en cas d'octroi de l'effet suspensif, après la levée définitive de l'effet
+suspensif ordonné d'office ou sur requête.
+Art. 55
 Début anticipé des travaux
 1
 S'il n'y a pas d'opposition et si aucun intérêt public n'est touché, l'autorité
@@ -1140,11 +1154,11 @@ ou de la liquidation de la procédure de recours par voie de transaction.
 La modification d'un projet peut être autorisée avant ou pendant l'exécution
 des travaux après avoir entendu les intéressés et sans nouvelle mise à l'enquête
 publique. Dans ce cas, une autorisation de construire complémentaire est
-nécessaire. L'octroi de l'autorisation de construire complémentaire est
-subordonnée à la condition que les caractéristiques du projet autorisé
 
 705.100
-- 20 demeurent inchangées et qu'aucun intérêt important des voisins ne soit touché.
+- 20 nécessaire. L'octroi de l'autorisation de construire complémentaire est
+subordonnée à la condition que les caractéristiques du projet autorisé
+demeurent inchangées et qu'aucun intérêt important des voisins ne soit touché.
 
 Chapitre 4: Police des constructions
 Art. 58 1
@@ -1320,6 +1334,8 @@ modification du 7 avril 2004: n.: art. 52bis,
 58bis; n.t.: art. 8, 12, 14, 19, 20, 22 à 24, 26,
 28, 29, 31, 32, 35, 36, 39, 40, 42, 43, 45, 46,
 48, 50 à 53, 57 à 59, 61 à 64
+2
+Modification du 20 août 2014
 a.: abrogé; n.: nouveau; n.t.: nouvelle teneur
 
 Publication
@@ -1330,6 +1346,10 @@ Entrée en
 vigueur
 1.1.1997
 1.7.2004
+
+BO No 51/2014
+
+01.01.2015
 
 705.100
 - 24 -
