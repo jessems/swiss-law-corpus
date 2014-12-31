@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "641.11"
 title: "Loi d'impôt"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/47985/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/47986/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9034"
 format: "pdf"
 ---
@@ -6067,17 +6067,18 @@ imposées selon ces nouveaux tarifs.
 Adaptation des
 taux
 
-Art. 217i38)70) 1 Les taux unitaires de l'impôt sur le revenu (art. 35, al. 1 et 2)
-sont réduits, chaque année de 2014 à 2020, de 1 % multiplié par 100/95ème.
+Art. 217i38)70)78) 1 Les taux unitaires de l'impôt sur le revenu (art. 35, al. 1 et 2)
+sont réduits, en 2014 et chaque année de 2016 à 2021, de 1 % multiplié par
+100/95ème.
 2
 
-Le taux unitaire de l'impôt sur le bénéfice (art. 77, al. 1) est réduit, chaque
-année de 2014 à 2020, de 1 % multiplié par 100/90ème.
+Le taux unitaire de l'impôt sur le bénéfice (art. 77, al. 1) est réduit, en 2014
+et chaque année de 2016 à 2021, de 1 % multiplié par 100/90ème.
 3
 
 Les taux de l'impôt à la source perçu sur les recettes brutes dans les cas
 prévus à l'article 122, alinéa 1, lettres b à fbis (art. 123, al. 2 et 3) sont réduits,
-chaque année de 2014 à 2020, de 1 % multiplié par 100/90ème.
+en 2014 et chaque année de 2016 à 2021, de 1 % multiplié par 100/90ème.
 Rappel d'impôt
 simplifié pour
 les héritiers
@@ -6330,6 +6331,9 @@ Nouvelle teneur selon le ch. I de la loi du 27 novembre 2013, en vigueur depuis 
 1er janvier 2014
 77)
 Introduite par le ch. I de la loi du 27 novembre 2013, en vigueur depuis le 1er janvier 2014
+78)
+Nouvelle teneur selon le ch. I de la loi du 17 décembre 2014, en vigueur depuis le
+1er janvier 2015
 
 104
 
