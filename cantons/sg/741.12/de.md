@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "741.12"
 title: "Verordnung über Förderungsbeiträge nach dem Energiegesetz"
 lang: "de"
-version: "2012-11-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/741.12/versions/1431/show_as_json"
+version: "2015-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/741.12/versions/1940/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16494"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über Förderungsbeiträge nach dem Energiegesetz
 
 (EnFöV)
 
-vom 04.09.2012 (Stand 01.11.2012)
+vom 04.09.2012 (Stand 01.01.2015)
 
 Die Regierung des Kantons St.Gallen
 
@@ -55,6 +55,8 @@ als Verordnung:[^2]
 
 <sup>2</sup> Keine Förderungsbeiträge werden für Massnahmen gewährt, die bereits mit öffentlichen Geldern des Bundes unterstützt werden. Davon ausgenommen sind Beiträge für Massnahmen ohne Bezug zur Energiepolitik.
 
+<sup>3</sup> Massnahmen, für die Bescheinigungen nach dem Bundesgesetz über die Reduktion der CO₂-Emissionen vom 23. Dezember 2011[^3] ausgestellt werden, können mit Förderungsbeiträgen unterstützt werden, wenn die erzielte Verminderung der CO₂-Emissionen dem Kanton entsprechend dem Verhältnis zwischen Förderungsbeitrag und Höhe des Verkaufserlöses der Bescheinigungen angerechnet wird.\*
+
 ###### Art. 5 Beitragsgesuche
 
 <sup>1</sup> Wer um Förderungsbeiträge ersucht, reicht der zuständigen Stelle des Kantons die notwendigen Unterlagen ein.
@@ -74,6 +76,8 @@ als Verordnung:[^2]
 ###### Art. 7 b) Verfall
 
 <sup>1</sup> Die Beitragszusicherung verfällt, wenn die Voraussetzungen zur Auszahlung nicht innert zwei Jahren nach der Zusicherung erfüllt sind. Massgebend ist das Datum der Verfügung über die Beitragszusicherung.
+
+<sup>1<sup>bis</sup></sup> Die Regierung kann im Förderungsprogramm für einzelne Massnahmen abweichende Fristen festlegen.\*
 
 <sup>2</sup> Die zuständige Stelle des Kantons kann diese Frist auf begründetes Gesuch hin um höchstens 12 Monate verlängern.
 
@@ -177,7 +181,7 @@ als Verordnung:[^2]
 
 # (4.) IV. Schlussbestimmungen
 
-###### Art. 21 [^3]
+###### Art. 21 [^4]
 
 ###### Art. 22 Übergangsbestimmung
 
@@ -185,7 +189,7 @@ als Verordnung:[^2]
 
 ###### Art. 23 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Die Verordnung über Förderungsbeiträge nach dem Energiegesetz vom 12. Dezember 2000[^4] wird aufgehoben.
+<sup>1</sup> Die Verordnung über Förderungsbeiträge nach dem Energiegesetz vom 12. Dezember 2000[^5] wird aufgehoben.
 
 ###### Art. 24 Vollzugsbeginn
 
@@ -198,14 +202,19 @@ nGS 47–145
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 47–145 | 04.09.2012 | 01.11.2012 |
+| Art. 4, Abs. 3 | eingefügt | 2015-071 | 30.06.2015 | 01.01.2015 |
+| Art. 7, Abs. 1<sup>bis</sup> | eingefügt | 2015-071 | 30.06.2015 | 01.01.2015 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
 | Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
 |---|---|---|---|---|
 | 04.09.2012 | 01.11.2012 | Erlass | Grunderlass | 47–145 |
+| 30.06.2015 | 01.01.2015 | Art. 4, Abs. 3 | eingefügt | 2015-071 |
+| 30.06.2015 | 01.01.2015 | Art. 7, Abs. 1<sup>bis</sup> | eingefügt | 2015-071 |
 
 [^1]: sGS 741.1.
 [^2]: Abgekürzt EnFöV. Im Amtsblatt veröffentlicht am 17. September 2012, ABl 2012, 2976 ff.; in Vollzug ab 1. November 2012.
-[^3]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^4]: nGS 36–19 (sGS 741.12).
+[^3]: SR 641.71.
+[^4]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^5]: nGS 36–19 (sGS 741.12).
