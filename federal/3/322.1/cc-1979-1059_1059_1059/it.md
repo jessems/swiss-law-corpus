@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1979/1059_1059_1059"
 title: "Procedura penale militare del 23 marzo 1979 (PPM)"
 short: "PPM"
 lang: "it"
-version: "2013-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1059_1059_1059/20130501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1979-1059_1059_1059-20130501-it-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1059_1059_1059/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1979-1059_1059_1059-20150101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Procedura penale militare
 322.1
 
 (PPM)
-del 23 marzo 1979 (Stato 1° maggio 2013)
+del 23 marzo 1979 (Stato 1° gennaio 2015)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 20 della Costituzione federale1;2
@@ -49,7 +49,6 @@ e, di regola, avere almeno il grado di primotenente.
 4 Il Consiglio federale fissa il grado e la funzione degli ufficiali della giustizia mili-
 
 tare.
-5 Esso assegna alla giustizia militare il numero necessario di ufficiali.
 
 RU 1979 1059
 1
@@ -72,9 +71,11 @@ della parte generale del CPM e altri adeguamenti), in vigore dal 1° mar. 2009
 
 Giustizia penale militare
 
-Art. 35
+5 Esso assegna alla giustizia militare il numero necessario di ufficiali.
 
 Incorporazione di sottufficiali e soldati
+
+Art. 35
 
 I sottufficiali, …6 e i soldati possono essere assegnati alla giustizia militare in qualità
 di segretari dei tribunali militari purché adempiano inoltre le condizioni dell’articolo 2 capoversi 1 o 2.
@@ -133,9 +134,7 @@ Numero dei tribunali; lingue
 
 1 Il Consiglio federale fissa il numero dei tribunali militari e delle loro sezioni.
 2 Esso ne regola la competenza. È riservato l’articolo 31.
-3 All’atto della costituzione dei tribunali, dev’essere tenuto conto delle lingue parlate
 
-nei corpi di truppa e nelle formazioni sottoposti alla loro giurisdizione.8
 5
 6
 7
@@ -151,9 +150,12 @@ Nuova denominazione giusta il n. III della LF del 3 ott. 2003, in vigore dal 1°
 
 Procedura penale militare
 
-Art. 7
-
 322.1
+
+3 All’atto della costituzione dei tribunali, dev’essere tenuto conto delle lingue parlate
+
+nei corpi di truppa e nelle formazioni sottoposti alla loro giurisdizione.8
+Art. 7
 
 Nomina dei giudici
 
@@ -198,9 +200,6 @@ Nomina dei giudici; requisiti
 1 Il presidente, i giudici e i giudici supplenti sono nominati dal Consiglio federale per
 
 un quadriennio.
-2 I giudici e i giudici supplenti sono scelti fra i militari o i membri del Corpo delle
-
-guardie di confine. Essi devono di regola aver concluso gli studi in giurisprudenza
 
 8
 
@@ -224,6 +223,9 @@ FF 2007 7545).
 
 Giustizia penale militare
 
+2 I giudici e i giudici supplenti sono scelti fra i militari o i membri del Corpo delle
+
+guardie di confine. Essi devono di regola aver concluso gli studi in giurisprudenza
 con l’ottenimento di una licenza o di un diploma di master conferiti da una scuola
 universitaria svizzera oppure essere titolari di una patente cantonale di avvocato.11
 3 I giudici e giudici supplenti scelti fra i militari conservano inoltre la loro posizione
@@ -263,7 +265,6 @@ guardie di confine. Essi devono aver concluso gli studi in giurisprudenza con
 l’ottenimento di una licenza o di un diploma di master conferiti da una scuola universitaria svizzera oppure essere titolari di una patente cantonale di avvocato. Gli
 ufficiali della giustizia militare possono essere parimenti nominati giudici o giudici
 supplenti.15
-
 11
 
 12
@@ -1641,7 +1642,6 @@ Condizioni ed esecuzione
 confronti dell’imputato. Spazi o veicoli di terzi possono essere sorvegliati soltanto se
 sulla base di determinati fatti si debba presumere che l’imputato si trovi in tali spazi
 o utilizzi tali veicoli.
-2 L’impiego di apparecchi tecnici di sorveglianza non può essere disposto per:
 
 51
 52
@@ -1667,6 +1667,8 @@ del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
 Procedura penale militare
 
 322.1
+
+2 L’impiego di apparecchi tecnici di sorveglianza non può essere disposto per:
 
 a.
 
@@ -3269,9 +3271,9 @@ Giustizia penale militare
 
 c.112 se l’imputato è d’ignota dimora o non ha indicato alcun recapito in Svizzera;
 d.113 se devono essere decise pretese civili contestate;
-e.114 se entra in linea di conto una degradazione (art. 35 CPM), un’esclusione
-dall’esercito (art. 48 e 49 CPM) o una misura secondo gli articoli 47 o 50
-CPM.
+e.114 se entra in linea di conto una degradazione (art. 35 CPM), unʼesclusione
+dallʼesercito (art. 48 e 49 CPM) o una misura secondo gli articoli 47, 50
+o 50b CPM.
 Art. 120
 
 Forma e contenuto
@@ -3324,13 +3326,8 @@ Notificazione
 Il decreto d’accusa è notificato per scritto alla persona punita, alla parte lesa e
 all’uditore in capo. Se non può essere notificato alla persona punita, si dà luogo alla
 procedura ordinaria.
-Art. 122
 
-Opposizione
-
-1 Entro dieci giorni dalla notificazione, la persona punita e l’uditore in capo possono
-
-opporsi per scritto al decreto d’accusa presso l’uditore. La parte lesa può fare opposi112
+112
 
 Nuovo testo giusta il n. II della LF del 3 ott. 2008 (Modifiche in seguito alla revisione
 della parte generale del CPM e altri adeguamenti), in vigore dal 1° mar. 2009
@@ -3338,8 +3335,9 @@ della parte generale del CPM e altri adeguamenti), in vigore dal 1° mar. 2009
 113 Introdotta dal n. 4 dell’all. alla LF del 4 ott. 1991 concernente l’aiuto alle vittime di reati,
 in vigore dal 1° gen. 1993 (RU 1992 2465; FF 1990 II 709).
 114 Introdotta dal n. II della LF del 3 ott. 2008 (Modifiche in seguito alla revisione della parte
-generale del CPM e altri adeguamenti), in vigore dal 1° mar. 2009 (RU 2009 701;
-FF 2007 7545).
+generale del CPM e altri adeguamenti) (RU 2009 701; FF 2007 7545). Nuovo testo giusta
+il n. 3 dell’all. alla LF del 13 dic. 2013 sullʼinterdizione di esercitare unʼattività e sul divieto di avere contatti e di accedere ad aree determinate, in vigore dal 1° gen. 2015 (RU
+2014 2055; FF 2012 7765).
 115 Introdotta dal n. II della LF del 3 ott. 2008 (Modifiche in seguito alla revisione della parte
 generale del CPM e altri adeguamenti), in vigore dal 1° mar. 2009 (RU 2009 701;
 FF 2007 7545).
@@ -3348,9 +3346,15 @@ FF 2007 7545).
 
 Procedura penale militare
 
+Art. 122
+
 322.1
 
-zione se il decreto d’accusa riguarda le sue pretese civili oppure può influenzare il
+Opposizione
+
+1 Entro dieci giorni dalla notificazione, la persona punita e l’uditore in capo possono
+
+opporsi per scritto al decreto d’accusa presso l’uditore. La parte lesa può fare opposizione se il decreto d’accusa riguarda le sue pretese civili oppure può influenzare il
 giudizio in merito a quest’ultime.116
 2 Se l’opposizione è fatta in tempo utile, si dà luogo alla procedura ordinaria. Il
 
@@ -3399,10 +3403,6 @@ Art. 127
 Difesa
 
 1 Nel dibattimento, l’accusato dev’essere assistito da un difensore.
-2 Se l’accusato non ha ancora scelto un difensore, né gliene è stato designato uno
-
-d’ufficio durante l’istruzione preparatoria, il presidente del tribunale militare gli
-assegna un termine per designarlo.
 
 116
 
@@ -3415,6 +3415,10 @@ reati, in vigore dal 1° gen. 1993 (RU 1992 2465; FF 1990 II 709).
 
 Giustizia penale militare
 
+2 Se l’accusato non ha ancora scelto un difensore, né gliene è stato designato uno
+
+d’ufficio durante l’istruzione preparatoria, il presidente del tribunale militare gli
+assegna un termine per designarlo.
 3 Se il termine è trascorso senza che l’accusato abbia fatto la sua scelta oppure se il
 
 difensore designato non è in grado di prestare il suo ufficio, il presidente nomina un
