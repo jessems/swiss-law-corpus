@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "145.31"
 title: "Justizgesetz"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/9508/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/9509/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2654"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 145.31
 
 Justizgesetz
-vom 13. September 2010 (Stand 1. Januar 2014)
+vom 13. September 2010 (Stand 1. Januar 2015)
 
 Der Kantonsrat von Appenzell Ausserrhoden,
 gestützt auf die Schweizerische Zivilprozessordnung vom 19. Dezember
@@ -141,9 +141,9 @@ die Präsidenten oder die Präsidentinnen und deren Stellvertreter oder
 Stellvertreterinnen der kantonalen Schlichtungsstellen für Verfahren
 bei Miete und nichtlandwirtschaftlicher Pacht sowie bei Diskriminierung
 im Erwerbsleben;
-je drei Vertreter oder Vertreterinnen der Mieter und Vermieter, resp.
-der Pächter und Verpächter als Mitglieder der Schlichtungsstelle für
-Miete und nichtlandwirtschaftliche Pacht;
+je drei Vertreter oder Vertreterinnen der Mieter und Vermieter, resp. der
+Pächter und Verpächter als Mitglieder der Schlichtungsstelle für Miete
+und nichtlandwirtschaftliche Pacht;
 je drei Vertreter oder Vertreterinnen der Arbeitnehmer und Arbeitgeber
 der Schlichtungsstelle bei Diskriminierung im Erwerbsleben.
 
@@ -273,7 +273,8 @@ die jährliche Erstattung des Rechenschaftsberichts und der Jahresstatistik an d
 die Ausübung der Funktion des Arbeitgebers im Sinne von
 Art. 9 Abs. 2 des Personalgesetzes1),
 die Zuweisung der Geschäfte an die Abteilungen und die Einzelrichter
-und Einzelrichterinnen zur Sicherstellung einer ausgeglichenen Arbeitslast,
+und Einzelrichterinnen zur Sicherstellung einer ausgeglichenen
+Arbeitslast,
 die Leitung der Gesamtgerichtssitzungen,
 die Aus-, Fort- und Weiterbildung,
 die Vertretung des Kantonsgerichtes nach aussen,
@@ -405,7 +406,7 @@ c)
 
 übt die Funktion des Zwangsmassnahmengerichtes in Erwachsenenund Jugendstrafsachen aus;
 beurteilt Übertretungen sowie Verbrechen und Vergehen, mit Ausnahme derer, für welche die Staatsanwaltschaft eine Freiheitsstrafe von
-mehr als einem Jahr1), eine Verwahrung nach Art. 64 StGB2), eine Behandlung nach Art. 59 Abs. 3 StGB oder, bei gleichzeitig zu widerrufenden bedingten Sanktionen, einen Freiheitsentzug von mehr als einem Jahr beantragt;
+mehr als einem Jahr2), eine Verwahrung nach Art. 64 StGB3), eine Behandlung nach Art. 59 Abs. 3 StGB oder, bei gleichzeitig zu widerrufenden bedingten Sanktionen, einen Freiheitsentzug von mehr als einem Jahr beantragt;
 leitet die Aussonderung von Informationen im Sinne von
 Art. 271 Abs. 1 StPO.
 
@@ -422,8 +423,8 @@ a) Bestand, Konstituierung
 Das Obergericht besteht aus dem Präsidenten oder der Präsidentin, dem
 Vizepräsidenten oder der Vizepräsidentin und mindestens acht weiteren Mitgliedern. Der Kantonsrat kann die Zahl der Vizepräsidenten oder Vizepräsidentinnen und der weiteren Mitglieder erhöhen.
 
-1)
 2)
+3)
 
 vgl. Art. 19 Abs. 2 lit. b StPO
 SR 311.0
@@ -444,8 +445,8 @@ c)
 d)
 e)
 
-die Abteilungen, bestehend aus Präsident oder Präsidentin resp. Vizepräsident oder Vizepräsidentin als Vorsitzendem oder Vorsitzender
-und vier weiteren Richtern und Richterinnen;
+die Abteilungen, bestehend aus Präsident oder Präsidentin resp. Vizepräsident oder Vizepräsidentin als Vorsitzendem oder Vorsitzender und
+vier weiteren Richtern und Richterinnen;
 die Stellvertreter oder Stellvertreterinnen der Vorsitzenden der einzelnen Abteilungen;
 die Ersatzmitglieder der einzelnen Abteilungen;
 die Einzelrichter und Einzelrichterinnen und deren Stellvertreter und
@@ -530,7 +531,8 @@ kantonale Instanz zuständig ist;1)
 ist unter Vorbehalt der Befugnisse des Einzelrichters oder der Einzelrichterin Berufungs- und Beschwerdeinstanz in der Zivilrechtspflege;2)
 ist Beschwerde- und Revisionsinstanz in der Schiedsgerichtsbarkeit;3)
 behandelt als Aufsichtsbehörde Beschwerden gemäss SchKG4) und
-gemäss dem Bundesgesetz über die Schuldbetreibung gegen Gemeinden und andere Körperschaften des kantonalen öffentlichen
+gemäss dem Bundesgesetz über die Schuldbetreibung gegen
+Gemeinden und andere Körperschaften des kantonalen öffentlichen
 Rechts5).
 
 Art. 25
@@ -647,7 +649,7 @@ b) * über Beschwerden gegen die Anordnung einer fürsorgerischen Unterbringung,
 psychischen Störung ohne Zustimmung sowie gegen Massnahmen zur
 Einschränkung der Bewegungsfreiheit (Art. 439 ZGB);
 c)
-über Zwangsmassnahmen im Ausländerrecht;1)
+über Zwangsmassnahmen im Ausländerrecht;3)
 d)
 über Beschwerden im öffentlichen Beschaffungswesen.
 III. Gemeinsame Bestimmungen
@@ -673,10 +675,10 @@ b) Ordnungsstrafen
 1
 
 Wer als Verfahrensbeteiligter oder Verfahrensbeteiligte oder Dritter oder
-Dritte in einem Verfahren gesetzliche Vorschriften, Anordnungen des Gerichtes oder den gebotenen Anstand schuldhaft verletzt oder mutwillig den
-Geschäftsgang stört, kann vom Gericht mit Verweis oder mit Ordnungsbusse bis zu Fr. 2 000.-- und bei Wiederholung bis zu Fr. 5 000.-- bestraft werden.
+Dritte in einem Verfahren gesetzliche Vorschriften, Anordnungen des Gerichtes oder den gebotenen Anstand schuldhaft verletzt oder mutwillig den Geschäftsgang stört, kann vom Gericht mit Verweis oder mit Ordnungsbusse
+bis zu Fr. 2 000.-- und bei Wiederholung bis zu Fr. 5 000.-- bestraft werden.
 
-1)
+3)
 
 vgl. Art. 3 V zur Bundesgesetzgebung über Ausländerinnen und Ausländer (bGS
 122.21)
@@ -773,11 +775,11 @@ Art. 37
 
 Aufgaben
 
-Die Staatsanwaltschaft ist für die Strafverfolgung verantwortlich. 1)
+Die Staatsanwaltschaft ist für die Strafverfolgung verantwortlich. 2)
 
 2
 
-Im Strafverfahren gegen Jugendliche ist die Jugendanwaltschaft Untersuchungs- Anklage- und Vollzugsbehörde.2)
+Im Strafverfahren gegen Jugendliche ist die Jugendanwaltschaft Untersuchungs- Anklage- und Vollzugsbehörde.3)
 3
 
 Jugendanwälte und Jugendanwältinnen können auch Verfahren gegen Erwachsene führen.
@@ -799,8 +801,8 @@ leitenden Staatsanwaltes oder der leitenden Staatsanwältin.
 Angestellt werden kann, wer über eine abgeschlossene juristische Ausbildung an einer schweizerischen Universität (Lizentiat, Master) oder über eine
 gleichwertige Ausbildung sowie über das Anwaltspatent verfügt.
 
-1)
 2)
+3)
 
 Art. 16 StPO
 Art. 6 Abs. 2 lit. b, Art. 33 Abs. 2 lit. b, Art. 42 Abs. 1 JStPO
@@ -1275,7 +1277,7 @@ Prozesskosten
 1
 
 Für die Verfahrenskosten gilt die Verordnung über die Rechtskosten und
-Entschädigungen in der Zivil- und Strafrechtspflege 1). Vorbehalten bleibt in
+Entschädigungen in der Zivil- und Strafrechtspflege1). Vorbehalten bleibt in
 der Verwaltungsrechtspflege vor Obergericht die Anwendung des Gesetzes
 über die Gebühren in Verwaltungssachen2).
 Art. 65
@@ -1341,7 +1343,7 @@ Vorbehalt anderer Regelung nationale und internationale Rechtshilfe in Zivilsach
 2
 
 Die Rechtshilfe zwischen der Schweiz und ausländischen Staaten richtet
-sich nach Art. 11 des Bundesgesetzes über das Internationale Privatrecht1).
+sich nach Art. 11 des Bundesgesetzes über das Internationale Privatrecht2).
 Art. 68
 
 Kantonalrechtliche Zedel
@@ -1349,13 +1351,13 @@ Kantonalrechtliche Zedel
 1
 
 Die Kraftloserklärung von altrechtlichen kantonalen Zedeln erfolgt nach den
-Bestimmungen über die Kraftloserklärung von Schuldbrief und Gült.2)
+Bestimmungen über die Kraftloserklärung von Schuldbrief und Gült.3)
 2
 
 Ist der Gläubiger oder die Gläubigerin eines solchen Titels seit mindestens
 zehn Jahren unbekannt und sind während dieser Zeit keine Zinsen gefordert
 worden, so richtet sich die Auskündigung nach den Bestimmungen über die
-Verschollenerklärung.3)
+Verschollenerklärung.4)
 Art. 69
 
 Zwangsmassnahmen im Vollstreckungsverfahren
@@ -1365,9 +1367,9 @@ Zwangsmassnahmen im Vollstreckungsverfahren
 Im Vollstreckungsverfahren kann für Zwangsmassnahmen die Hilfe der
 Kantonspolizei in Anspruch genommen werden.
 
-1)
 2)
 3)
+4)
 
 22
 
@@ -1405,7 +1407,8 @@ Mitteilung an andere Behörden
 
 1
 
-Die Strafbehörden können andere Behörden von Bund, Kantonen oder Gemeinden über Strafverfahren informieren, soweit diese zur Erfüllung einer
+Die Strafbehörden können andere Behörden von Bund, Kantonen oder
+Gemeinden über Strafverfahren informieren, soweit diese zur Erfüllung einer
 gesetzlichen Aufgabe auf die Information angewiesen sind und das Interesse an der Information gegenüber den Persönlichkeitsrechten der Parteien
 überwiegt.1) Unter denselben Voraussetzungen können sie diesen Behörden
 rechtskräftige Strafentscheide zustellen.
@@ -1451,14 +1454,15 @@ Ausserprozessualer Personenschutz
 
 Das zuständige Departement trifft für Personen im Sinne von Art. 149 Abs.
 1 StPO, die nach Abschluss des Verfahrens noch gefährdet erscheinen, die
-geeigneten Schutzmassnahmen.1)
+geeigneten Schutzmassnahmen.2)
 Art. 75
 
 Belohnung
 
 1
 
-Das zuständige Departement kann auf Antrag der Staatsanwaltschaft Privatpersonen für die erfolgreiche Mitwirkung bei der Aufklärung von Straftaten Belohnungen ausrichten.2)
+Das zuständige Departement kann auf Antrag der Staatsanwaltschaft Privatpersonen für die erfolgreiche Mitwirkung bei der Aufklärung von Straftaten
+Belohnungen ausrichten.3)
 2
 
 Soll die Belohnung mehr als Fr. 10 000.-- betragen, ist die Zustimmung des
@@ -1469,15 +1473,14 @@ Vorläufige Festnahmen wegen Übertretungen
 
 1
 
-Soll eine im Sinne von Art. 217 Abs. 3 StPO vorläufig festgenommene Person länger als drei Stunden festgehalten werden, ist dies vom Kommandopikett anzuordnen.3)
+Soll eine im Sinne von Art. 217 Abs. 3 StPO vorläufig festgenommene Person länger als drei Stunden festgehalten werden, ist dies vom Kommandopikett anzuordnen.4)
 Art. 77
 
 Vollzug der Untersuchungs- und Sicherheitshaft
 
 1
 
-Rechte und Pflichten der Untersuchungs- und Sicherheitshäftlinge, ihre Beschwerdemöglichkeiten, die Disziplinarmassnahmen sowie die Aufsicht über
-die Haftanstalt4) richten sich nach der Verordnung über das kantonale Gefängnis sowie die übrigen Haftzellen5).
+Der Regierungsrat erlässt Ausführungsbestimmungen zum Vollzug der Untersuchungs- und Sicherheitshaft. *
 Art. 78
 
 Feststellung der Fahrunfähigkeit
@@ -1485,29 +1488,25 @@ Feststellung der Fahrunfähigkeit
 1
 
 Die Polizei ist zuständig für die Durchführung von Vortests und Atem-Alkoholproben sowie die Anordnung von Blut- und Urinuntersuchungen.
-
-1)
-
-Art. 156 StPO
-Art. 211 Abs. 2 StPO
-3)
-Art. 219 Abs. 5 StPO
-4)
-Art. 235 Abs. 5 StPO
-5)
-bGS 325.1
-2)
-
-24
-
-Ausserrhodische Gesetzessammlung
-
-145.31
-
 2
 
 Verweigert die betroffene Person die Durchführung des Vortests, der AtemAlkoholprobe, die Blut- oder Urinuntersuchung oder die ärztliche Untersuchung, entscheidet die Staatsanwaltschaft über die zwangsweise Durchsetzung.
+
+2)
+3)
+4)
+
+24
+
+Art. 156 StPO
+Art. 211 Abs. 2 StPO
+Art. 219 Abs. 5 StPO
+
+Ausserrhodische Gesetzessammlung
+
 Art. 79
+
+145.31
 
 Strafanzeigen
 
@@ -1544,19 +1543,7 @@ Bundesrechtliche Ordnungsbussen
 
 In den durch die Gesetzgebung des Bundes vorgesehenen Fällen2) ist die
 Kantonspolizei befugt, selber eine Busse zu verhängen und einzuziehen.
-
-1)
-2)
-
-Art. 363 Abs. 3 StPO
-Ordnungsbussengesetz (OBG; SR 741.03)
-
-25
-
-145.31
 Art. 83
-
-Ausserrhodische Gesetzessammlung
 
 Kantonalrechtliche Ordnungsbussen
 
@@ -1570,7 +1557,21 @@ höhere Busse in Betracht kommt oder wenn der Fall rechtlich oder tatsächlich n
 
 Zur Bussenerhebung sind die Polizeibeamten des Kantons und die vom
 zuständigen Departement ermächtigten Personen befugt.
+1)
+
+Art. 363 Abs. 3 StPO
+Ordnungsbussengesetz (OBG; SR 741.03)
+3)
+Bussenkatalog für die Bussenerhebung auf der Stelle durch die Kantonspolizei (bGS
+323.1)
+2)
+
+25
+
+145.31
 Art. 84
+
+Ausserrhodische Gesetzessammlung
 
 Anzeigeerstattung
 
@@ -1604,118 +1605,34 @@ Für Amtshandlungen gegen Kinder und Jugendliche sind Angehörige der
 Kantonspolizei einzusetzen, die für diesen Dienst ausgebildet und geeignet
 sind.
 
-3)
+…*
+
+(5.)
+
+Art. 87 *
+
+…
+
+Art. 88 *
+
+…
+
+Art. 89 *
+
+…
+
+Art. 90 *
+
+…
 
 26
 
-Bussenkatalog für die Bussenerhebung auf der Stelle durch die Kantonspolizei (bGS
-323.1)
-
 Ausserrhodische Gesetzessammlung
-
-5. Kapitel: Straf- und Massnahmenvollzug
-Art. 87
-
-145.31
-(5.)
-
-Vollzug
-
-1
-
-Der Regierungsrat sorgt dafür, dass geeignete Einrichtungen für den Strafund Massnahmenvollzug zur Verfügung stehen.1) Er ist befugt, mit andern
-Kantonen Vereinbarungen über die Benutzung oder über die gemeinsame
-Errichtung von Vollzugseinrichtungen zu treffen.2)
-2
-
-Im Übrigen richtet sich der Straf- und Massnahmenvollzug nach dem Konkordat der ostschweizerischen Kantone über den Vollzug von Strafen und
-Massnahmen3), nach der Verordnung über den Vollzug von Strafen und
-Massnahmen4), nach der Verordnung für den Vollzug gemeinnütziger Arbeit 5)
-und nach der Verordnung über den Vollzug der Halbgefangenschaft6).
-Art. 88
-
-Zuständigkeit
-
-1
-
-Der Vollzug von Strafen und Massnahmen an erwachsenen Personen 7)
-steht unter der Aufsicht des zuständigen Departementes.
-2
-
-Es bezeichnet die für den Straf- und Massnahmenvollzug zuständige Amtsstelle.
-Art. 89
-
-Sicherheitshaft
-a) Vor nachträglichen Entscheiden des Gerichts
-
-1
-
-Die Vollzugsbehörde kann eine Person vor oder mit der Einleitung eines
-Verfahrens auf Erlass eines nachträglichen richterlichen Entscheides gemäss Art. 363 ff. StPO in Sicherheitshaft setzen, wenn eine hinreichende
-Wahrscheinlichkeit besteht, dass es zur Rückversetzung in den Straf- oder
-Massnahmenvollzug oder zur Anordnung des Vollzugs einer freiheitsentziehenden Massnahme oder der Freiheitsstrafe kommt und
-a)
-
-die Öffentlichkeit erheblich gefährdet ist,
-
-1)
-
-Vgl. V des Kantonsrates über die kantonale Strafanstalt Gmünden (bGS 342.1)
-Vgl. insbesondere Konkordat der ostschweizerischen Kantone über den Vollzug von
-Strafen und Massnahmen (bGS 341.2)
-3)
-bGS 341.2
-4)
-bGS 341.3
-5)
-bGS 341.4
-6)
-bGS 341.5
-7)
-Art. 439 Abs. 1 StPO
-2)
-
-27
-
-145.31
-b)
-c)
-
-Ausserrhodische Gesetzessammlung
-
-die Erfüllung des Massnahmenzwecks nicht anders gewährleistet werden kann oder
-Fluchtgefahr vorliegt.
-
-2
-
-Soll eine Person in Haft bleiben, beantragt die Vollzugsbehörde spätestens
-innert fünf Tagen nach der Festnahme beim Zwangsmassnahmengericht die
-Anordnung von Sicherheitshaft. Für das Verfahren sind Art. 222 und
-229 ff. StPO sinngemäss anwendbar.
-3
-
-Erfährt die Vollzugsbehörde nach der Einleitung eines Verfahrens auf Erlass eines nachträglichen richterlichen Entscheides von Haftgründen gemäss Abs. 1, beantragt sie der Verfahrensleitung die Anordnung von Sicherheitshaft.
-4
-
-Die Sicherheitshaft wird nach den Regeln des Vollzugs von Freiheitsstrafen
-durchgeführt.
-Art. 90
-
-b) Nach Antritt einer Massnahme
-
-1
-
-Die Vollzugsbehörde kann eine Person in Sicherheitshaft setzen, wenn die
-freiheitsentziehende Massnahme vorübergehend undurchführbar ist und
-dies zu einer erheblichen Gefährdung der Öffentlichkeit oder des Massnahmenzwecks führt.
-2
-
-Die Sicherheitshaft wird nach den Regeln des Vollzugs von Freiheitsstrafen
-durchgeführt.
 
 6. Kapitel: Begnadigung
 Art. 91
 
+145.31
 (6.)
 
 Begnadigungsgesuch und dessen Behandlung
@@ -1733,14 +1650,9 @@ Vernehmlassungen durch. Es überweist hierauf das Gesuch mit seinem Antrag der J
 Das zuständige Departement kann den Strafvollzug bis zum Entscheid des
 Kantonsrates aufschieben oder unterbrechen.
 
-28
-
-Ausserrhodische Gesetzessammlung
-
 7. Kapitel: Justizverwaltung
 Art. 92
 
-145.31
 (7.)
 
 Voranschlag
@@ -1773,6 +1685,13 @@ Ausführungsbestimmungen
 Das Obergericht kann in einem Reglement Ausführungsbestimmungen in
 Bezug auf seine Organisation sowie die Organisation des Kantonsgerichtes
 und der Schlichtungsbehörden erlassen.
+
+27
+
+145.31
+
+Ausserrhodische Gesetzessammlung
+
 2
 
 Dem Obergericht steht ein Weisungsrecht zu. In hängige Verfahren darf jedoch nicht eingegriffen werden.
@@ -1794,13 +1713,7 @@ Der Regierungsrat sorgt durch das zuständige Departement für die Errichtung ei
 
 Der Regierungsrat kann zu diesem Zwecke Vereinbarungen mit andern
 Kantonen oder mit öffentlichen und privaten Institutionen treffen.
-
-29
-
-145.31
 Art. 96
-
-Ausserrhodische Gesetzessammlung
 
 Entschädigung und Genugtuung
 a) Zuständige Behörde
@@ -1834,7 +1747,18 @@ der Straftat schriftlich beim zuständigen Departement einzureichen.
 
 Soweit dieses Gesetz nichts anderes bestimmt, richtet sich das Verfahren
 nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege1).
+
+1)
+
+28
+
+VRPG (bGS 143.1)
+
+Ausserrhodische Gesetzessammlung
+
 Art. 98
+
+145.31
 
 c) Rechtsmittel
 
@@ -1847,34 +1771,20 @@ das Obergericht weitergezogen werden.
 Art. 99
 1
 
+(9.)
+
+Aufhebung bisherigen Rechts
+
 Die nachstehenden Erlasse werden aufgehoben:
 
 a)
 b)
 
-1)
-2)
-3)
-
-30
-
-Aufhebung bisherigen Rechts
-
 Zivilprozessordnung für den Kanton Appenzell A.Rh. vom 27. April
-19802);
-Gesetz über den Strafprozess vom 30. April 19783).
-
-VRPG (bGS 143.1)
-bGS 231.1
-bGS 321.1
-
-(9.)
-
-Ausserrhodische Gesetzessammlung
+19801);
+Gesetz über den Strafprozess vom 30. April 19782).
 
 Art. 100
-
-145.31
 
 Änderung bisherigen Rechts
 
@@ -1883,7 +1793,7 @@ Art. 100
 In der Ausserrhodischen Gesetzessammlung wird folgende begriffliche Änderung vorgenommen: Obergericht ersetzt Verwaltungsgericht.
 2
 
-Die nachstehenden Erlasse werden wie folgt geändert:1)
+Die nachstehenden Erlasse werden wie folgt geändert:3)
 
 1.
 2.
@@ -1892,6 +1802,39 @@ Die nachstehenden Erlasse werden wie folgt geändert:1)
 5.
 6.
 
+Gesetz vom 24. April 1988 über die politischen Rechte4);
+Gesetz vom 9. September 2002 über die Verwaltungsrechtspflege5);
+Gesetz vom 11. April 2005 über die Ausübung des Anwaltsberufs6);
+Gemeindegesetz vom 7. Juni 19987);
+Gesetz vom 27. April 1969 über die Einführung des Schweizerischen
+Zivilgesetzbuches8);
+Gesetz vom 26. April 1987 über die Einführung des Bundesgesetzes
+vom 16. Dezember 1983 über den Erwerb von Grundstücken durch
+Personen im Ausland9);
+
+1)
+
+bGS 231.1
+bGS 321.1
+3)
+Die Änderungen wurden in den betreffenden Erlassen eingefügt.
+4)
+bGS 131.12
+5)
+VRPG (bGS 143.1)
+6)
+Anwaltsgesetz (bGS 145.52)
+7)
+bGS 151.11
+8)
+EG zum ZGB (bGS 211.1)
+9)
+EG zum BewG (bGS 213.121)
+2)
+
+29
+
+145.31
 7.
 8.
 9.
@@ -1899,58 +1842,6 @@ Die nachstehenden Erlasse werden wie folgt geändert:1)
 11.
 12.
 13.
-
-Gesetz vom 24. April 1988 über die politischen Rechte2);
-Gesetz vom 9. September 2002 über die Verwaltungsrechtspflege3);
-Gesetz vom 11. April 2005 über die Ausübung des Anwaltsberufs4);
-Gemeindegesetz vom 7. Juni 19985);
-Gesetz vom 27. April 1969 über die Einführung des Schweizerischen
-Zivilgesetzbuches6);
-Gesetz vom 26. April 1987 über die Einführung des Bundesgesetzes
-vom 16. Dezember 1983 über den Erwerb von Grundstücken durch
-Personen im Ausland7);
-Gesetz vom 27. April 1997 über die Einführung des Bundesgesetzes
-vom 11. April 1889 über Schuldbetreibung und Konkurs8);
-Gesetz vom 25. April 1982 über das kantonale Strafrecht9);
-Polizeigesetz vom 13. Mai 200210);
-Finanzhaushaltsgesetz vom 30. April 199511);
-Steuergesetz vom 21. Mai 200012);
-Gesetz vom 24. September 2000 über das öffentliche Beschaffungswesen13);
-Gesetz vom 12. Mai 2003 über die Raumplanung und das Baurecht14);
-
-1)
-
-Die Änderungen wurden in den betreffenden Erlassen eingefügt.
-bGS 131.12
-3)
-VRPG (bGS 143.1)
-4)
-Anwaltsgesetz (bGS 145.52)
-5)
-bGS 151.11
-6)
-EG zum ZGB (bGS 211.1)
-7)
-EG zum BewG (bGS 213.121)
-8)
-EG zum SchKG (bGS 241.1)
-9)
-bGS 311
-10)
-bGS 521.1
-11)
-bGS 612.0
-12)
-bGS 621.11
-13)
-bGS 712.1
-14)
-Baugesetz (bGS 721.1)
-2)
-
-31
-
-145.31
 14.
 15.
 16.
@@ -1960,13 +1851,21 @@ Baugesetz (bGS 721.1)
 
 Ausserrhodische Gesetzessammlung
 
+Gesetz vom 27. April 1997 über die Einführung des Bundesgesetzes
+vom 11. April 1889 über Schuldbetreibung und Konkurs1);
+Gesetz vom 25. April 1982 über das kantonale Strafrecht2);
+Polizeigesetz vom 13. Mai 20023);
+Finanzhaushaltsgesetz vom 30. April 19954);
+Steuergesetz vom 21. Mai 20005);
+Gesetz vom 24. September 2000 über das öffentliche Beschaffungswesen6);
+Gesetz vom 12. Mai 2003 über die Raumplanung und das Baurecht7);
 Gesetz vom 25. September 2006 über den Wasserbau und die
-Gewässernutzung15);
-Energiegesetz vom 24. September 20012);
-Gesundheitsgesetz vom 25. November 20073);
-Gesetz vom 14. September 2009 über die Einführung des Bundesgesetzes über die Krankenversicherung4);
-Gesetz vom 24. September 2007 über die öffentliche Sozialhilfe5);
-Gesetz über den Feuerschutz vom 30. April 19956).
+Gewässernutzung8);
+Energiegesetz vom 24. September 20019);
+Gesundheitsgesetz vom 25. November 200710);
+Gesetz vom 14. September 2009 über die Einführung des Bundesgesetzes über die Krankenversicherung11);
+Gesetz vom 24. September 2007 über die öffentliche Sozialhilfe12);
+Gesetz über den Feuerschutz vom 30. April 199513).
 
 Art. 101
 
@@ -1974,33 +1873,47 @@ Referendum und Inkrafttreten
 
 1
 
-Das Gesetz untersteht dem fakultativen Referendum.7);
+Das Gesetz untersteht dem fakultativen Referendum.14);
 
 2
 
-Der Regierungsrat bestimmt das Inkrafttreten.8)
+Der Regierungsrat bestimmt das Inkrafttreten.15)
 
-15)
+1)
 
-Wasserbaugesetz (WbauG; bGS 741.1)
-bGS 750.1
+EG zum SchKG (bGS 241.1)
+bGS 311
 3)
-bGS 811.1
+bGS 521.1
 4)
-EG zum KVG (bGS 833.14)
+bGS 612.0
 5)
-Sozialhilfegesetz (SHG; bGS 851.1)
+bGS 621.11
 6)
-Feuerschutzgesetz (bGS 861.0)
+bGS 712.1
 7)
+Baugesetz (bGS 721.1)
+8)
+Wasserbaugesetz (WbauG; bGS 741.1)
+9)
+bGS 750.1
+10)
+bGS 811.1
+11)
+EG zum KVG (bGS 833.14)
+12)
+Sozialhilfegesetz (SHG; bGS 851.1)
+13)
+Feuerschutzgesetz (bGS 861.0)
+14)
 Die Referendumsfrist ist am 16. November 2010 unbenützt abgelaufen (RRB vom
 26. November 2010; Abl. 2010, S. 1419)
-8)
+15)
 1. Januar 2011; Art. 23 und Art. 45 Abs. 3 am 1. Juni 2011 (RRB vom 23. November
 2010; Abl. 2010, S. 1419)
 2)
 
-32
+30
 
 Ausserrhodische Gesetzessammlung
 
@@ -2029,15 +1942,39 @@ eingefügt
 
 20.02.2012
 04.06.2012
+22.09.2014
+22.09.2014
+22.09.2014
+22.09.2014
+22.09.2014
+22.09.2014
 
 01.01.2013
 01.01.2014
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
 
 Art. 29 Abs. 1, b)
 Art. 93 Abs. 1
+Art. 77 Abs. 1
+Titel 5.
+Art. 87
+Art. 88
+Art. 89
+Art. 90
 
 geändert
 geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 
 Lf. Nr. / Abl.
 1173 / 2010, S. 1124,
@@ -2046,8 +1983,14 @@ Lf. Nr. / Abl.
 1419
 1206 / 2012, S. 246
 1224 / 2012, S. 704
+1267 / 2014, S. 1003
+1267 / 2014, S. 1003
+1267 / 2014, S. 1003
+1267 / 2014, S. 1003
+1267 / 2014, S. 1003
+1267 / 2014, S. 1003
 
-33
+31
 
 145.31
 
@@ -2078,15 +2021,39 @@ Art. 45 Abs. 3
 geändert
 eingefügt
 
+Art. 77 Abs. 1
+Titel 5.
+Art. 87
+Art. 88
+Art. 89
+Art. 90
 Art. 93 Abs. 1
 
+22.09.2014
+22.09.2014
+22.09.2014
+22.09.2014
+22.09.2014
+22.09.2014
 04.06.2012
 
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
 01.01.2014
 
 geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
 
-34
+32
 
 Lf. Nr. / Abl.
 1173 / 2010, S. 1124,
@@ -2094,4 +2061,10 @@ Lf. Nr. / Abl.
 1206 / 2012, S. 246
 1173 / 2010, S. 1124,
 1419
+1267 / 2014, S. 1003
+1267 / 2014, S. 1003
+1267 / 2014, S. 1003
+1267 / 2014, S. 1003
+1267 / 2014, S. 1003
+1267 / 2014, S. 1003
 1224 / 2012, S. 704
