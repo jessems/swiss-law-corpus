@@ -5,27 +5,29 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/490"
 title: "Ordonnance du 27 octobre 1999 sur les émoluments en matière d'état civil (OEEC)"
 short: "OEEC"
 lang: "fr"
-version: "2014-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/490/20140701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-490-20140701-fr-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/490/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-490-20150101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-172.042.110
 Ordonnance
 sur les émoluments en matière d’état civil
+
+172.042.110
+
 (OEEC)
-du 27 octobre 1999 (Etat le 1er juillet 2014)
+du 27 octobre 1999 (Etat le 1er janvier 2015)
 
 Le Conseil fédéral suisse,
 vu l’art. 48, al. 4 du code civil (CC)1,2
 arrête:
+
 Art. 13
 
 Principes et champ d’application
 
-1
+1 La présente ordonnance règle les émoluments perçus pour les opérations d’état
 
-La présente ordonnance règle les émoluments perçus pour les opérations d’état
 civil par les autorités suivantes:
 a.
 
@@ -238,7 +240,7 @@ Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er
 Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 3037).
 RS 211.112.2
-Introduite par le ch. I de l’O du 28 avril 2004 (RO 2004 2903). Nouvelle teneur selon le
+Introduite par le ch. I de l’O du 28 avr. 2004 (RO 2004 2903). Nouvelle teneur selon le
 ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 3037).
 
 3
@@ -335,7 +337,8 @@ lorsque la prestation sert l’intérêt public ou un but d’utilité publique;
 
 c.
 
-pour les simples renseignements, les travaux de peu d’importance et les lettres de médiation.
+pour les simples renseignements, les travaux de peu d’importance et les
+lettres de médiation.
 
 2 Les débours qui résultent d’une prestation ou d’une activité d’intérêt public sont
 
@@ -481,10 +484,10 @@ données du titulaire et celles de ses parents
 
 Etablissement d’une copie ou d’une photocopie, y compris le
 certificat de conformité à l’original (art. 47, al. 2, let. b, OEC)
-
 Nouvelle teneur selon le ch. II de l’O du 4 juin 2010 (RO 2010 3037). Mise à jour selon le
 ch. II de l’O du 7 nov. 2012 (RO 2012 6451) et le ch. I de l’O du 14 mai 2014, en vigueur
-depuis le 1er juil. 2014 (RO 2014 1325).
+depuis le 1er juil. 2014, sauf le ch. II 5.3 2e partie du 1er par, en vigueur depuis le
+1er janv. 2015 (RO 2014 1325).
 RS 211.112.2
 
 7
@@ -631,8 +634,8 @@ Consentement du représentant légal (art. 11, al. 4, OEC)
 
 5.3
 
-Déclaration concernant l’autorité parentale conjointe
-(art. 11b OEC)
+Déclaration concernant l’autorité parentale conjointe ainsi que la
+convention sur le décompte des bonifications pour tâches éducatives (art. 11b OEC)
 
 30
 
@@ -654,12 +657,13 @@ l’état civil coopérant (art. 75h, al. 1, OEC)
 
 75
 
+8.
+
 Déclaration des données d’état civil non litigieuses (art. 41 CC et
 17, al. 1, OEC), par demi-heure
 
 75
 
-8.
 III.
 
 Mariage et partenariat enregistré
@@ -688,7 +692,6 @@ avec une demande d’exécution en la forme écrite
 150
 125
 100
-
 9
 
 172.042.110
@@ -826,6 +829,8 @@ Examen de dossiers où le nom est ou pourrait être régi par le droit
 
 75
 
+15.
+
 Examen de documents étrangers s’il en résulte un surcroît de
 travail de plus d’un quart d’heure, par demi-heure et par dossier
 
@@ -844,13 +849,9 @@ dans une langue officielle suisse (art. 3, al. 4, OEC)
 
 20
 
-18.
-
 Recours à un interprète, y compris les instructions et la conclusion du mandat
 
 20
-
-19.
 
 Audition d’une personne ou d’un couple pour clarifier les faits
 indiquant que la personne concernée ne veut manifestement pas
@@ -862,10 +863,12 @@ rejetée en raison de l’abus de droit constaté, par demi-heure
 
 20.
 
-Transmission d’une copie par télécopie ou par courrier électronique, en plus de l’émolument et des débours pour l’établissement
-et la remise du document
+Transmission d’une copie par télécopie ou par courrier électronique, en plus de l’émolument et des débours pour
+l’établissement et la remise du document
 
 20
+
+21.
 
 Etablissement d’une copie ou d’une photocopie d’un document
 sur demande
@@ -875,25 +878,26 @@ sur demande
 2
 30
 
-15.
-
-21.
+18.
+19.
 
 22.
 
-Etablissement d’une copie d’une pièce d’identité à des fins administratives (par ex. passeport, carte d’identité ou permis pour
-étrangers)
-
 23.
 
+Etablissement d’une copie d’une pièce d’identité à des fins administratives (par ex. passeport, carte d’identité ou permis pour
+étrangers)
 Mandat pour cause d’inaptitude (art. 23a OEC):
 – Inscription de la constitution d’un mandat pour cause d’inaptitude et inscription du lieu de dépôt
 – Modification de l’inscription
+– Radiation de l’inscription
 
 gratuit
 75
 75
 75
+75
+
 11
 
 172.042.110
@@ -902,7 +906,6 @@ Conseil fédéral et administration fédérale
 
 Fr.
 
-– Radiation de l’inscription
 VI.
 
 Prestations effectuées sur la base d’une délégation de compétence de l’autorité cantonale de surveillance de l’état civil
@@ -911,8 +914,6 @@ la base d’une délégation de compétence de l’autorité cantonale
 de surveillance de l’état civil sont régis par l’annexe 2.
 
 12
-
-75
 
 172.042.110
 
