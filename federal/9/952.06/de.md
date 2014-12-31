@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/883"
 title: "Verordnung vom 30. November 2012 über die Liquidität der Banken und Wertpapierhäuser (Liquiditätsverordnung, LiqV)"
 short: "LiqV"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/883/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-883-20130101-de-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/883/20150101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-883-20150101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 952.06
 
 (Liquiditätsverordnung, LiqV)
-vom 30. November 2012 (Stand am 1. Januar 2013)
+vom 30. November 2012 (Stand am 1. Januar 2015)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 4 Absatz 2, 10 Absatz 4 Buchstabe a und 56
@@ -42,7 +42,8 @@ Grundsätze
 verpflichtungen auch in Stresssituationen nachkommen kann.
 2 Sie hält eine ausreichend bemessene, nachhaltige Liquiditätsreserve gegen kurz-
 
-fristig eintretende Verschlechterungen der Liquidität.
+fristig eintretende Verschlechterungen der Liquidität und sorgt für eine angemessene
+mittel- bis langfristige Refinanzierung.2
 
 2. Kapitel: Berichterstattung
 Art. 3
@@ -51,16 +52,17 @@ Datenerhebungen
 
 1 Die FINMA kann von den Banken verlangen, über die Liquidität nach den Vorga-
 
-ben des Basler Ausschusses für Bankenaufsicht2 Bericht zu erstatten.
-2 Sie ist namentlich befugt, Daten zur Berechnung der kurzfristigen Liquiditätsquote
+ben des Basler Ausschusses für Bankenaufsicht3 Bericht zu erstatten.
+2 Sie ist namentlich befugt, Daten zur Berechnung der Quote für strukturelle Liqui-
 
-(Liquidity Coverage Ratio, LCR), der strukturellen Liquiditätsquote (Net Stable
-Funding Ratio, NSFR) und weiterer Beobachtungskennzahlen auf Stufe Finanzgruppe und Einzelinstitut zu erheben.
-
+dität (Net Stable Funding Ratio, NSFR) und bei Bedarf zu weiteren Beobachtungskennzahlen auf Stufe Finanzgruppe und Einzelinstitut zu erheben.4
 AS 2012 7251
 1
 SR 952.0
 2
+Fassung gemäss Ziff. I der V vom 25. Juni 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 2321).
+3
 Basler Ausschuss für Bankenaufsicht – Basel III: International framework for liquidity
 risk measurement, standards and monitoring, Dezember 2010, abrufbar unter
 www.bis.org/bcbs/basel3.htm
@@ -68,14 +70,14 @@ www.bis.org/bcbs/basel3.htm
 1
 
 952.06
-Art. 4
+Art. 45
 
 Banken und Sparkassen
 
 Aufgaben der Prüfgesellschaft
 
-Die Prüfgesellschaft hat die Richtigkeit der Berichterstattung zur kurzfristigen
-Liquiditätsquote, der strukturellen Liquiditätsquote und weiterer Beobachtungskennzahlen gemäss den technischen Ausführungsbestimmungen der FINMA zu bestätigen.
+Die Prüfgesellschaft hat die Richtigkeit der Berichterstattung zur NSFR und zu
+weiteren Beobachtungskennzahlen gemäss den technischen Ausführungsbestimmungen der FINMA zu bestätigen.
 
 3. Kapitel: Liquiditätsanforderungen
 1. Abschnitt: Qualitative Anforderungen
@@ -108,22 +110,35 @@ Risikomess- und Steuerungssysteme
 1 Die Banken richten angemessene Prozesse zur Identifizierung, Beurteilung, Steue-
 
 rung und Überwachung von Liquiditätsrisiken ein. Insbesondere müssen sie für
-unterschiedlich lange Zeiträume eine Liquiditätsübersicht erstellen mit einer Gegenüberstellung der voraussichtlichen Zahlungsmittelzuflüsse und -abflüsse aus Bilanzund Ausserbilanzpositionen.
+unterschiedlich lange Zeiträume eine Liquiditätsübersicht erstellen mit einer Gegenüberstellung der voraussichtlichen Mittelzuflüsse und -abflüsse aus Bilanz- und
+Ausserbilanzpositionen.6
 2 Sie identifizieren, steuern und überwachen die Liquiditätsrisiken sowie die Finan-
 
 zierungsbedürfnisse der Finanzgruppe und der für das Liquiditätsrisiko wesentlichen
-Rechtseinheiten, Geschäftsfelder und Währungen. Dabei berücksichtigen sie rechtliche, regulatorische oder operationelle Beschränkungen für die Übertragbarkeit von
-Liquidität.
-3 Sie identifizieren, steuern und überwachen die untertägigen Liquiditätsrisiken. Die
+Rechtseinheiten, Geschäftsfelder und Währungen. Dabei berücksichtigen sie recht-
 
-eingegangenen Liquiditätsrisiken dürfen die Zahlungs- und Abwicklungsverpflichtungen und -systeme nicht beeinträchtigen.
+4
+5
+6
 
 2
+
+Fassung gemäss Ziff. I der V vom 25. Juni 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 2321).
+Fassung gemäss Ziff. I der V vom 25. Juni 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 2321).
+Fassung gemäss Ziff. I der V vom 25. Juni 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 2321).
 
 Liquiditätsverordnung
 
 952.06
 
+liche, regulatorische oder operative Beschränkungen für die Übertragbarkeit von
+Liquidität.7
+3 Sie identifizieren, steuern und überwachen die untertägigen Liquiditätsrisiken. Die
+
+eingegangenen Liquiditätsrisiken dürfen die Zahlungs- und Abwicklungsverpflichtungen und -systeme nicht beeinträchtigen.
 4 Sie überwachen die Vermögenswerte, die der Liquiditätsgenerierung dienen, und
 
 unterscheiden dabei zwischen belasteten und lastenfreien Vermögenswerten. Sie
@@ -161,14 +176,29 @@ unterschiedliche Schweregrade für Stressereignisse, inklusive des Szenarios
 eines Verlusts der unbesicherten Finanzierung wie auch der Einschränkung
 der besicherten Finanzierung.
 
-3 Die Annahmen zu den Szenarien wie insbesondere diejenigen über Zahlungsmit-
+3 Die
 
-telzuflüsse und -abflüsse und den Liquiditätswert der Vermögenswerte im Falle
-eines Stressereignisses sind regelmässig sowie nach Eintritt eines Stressereignisses
-zu überprüfen.
+Annahmen zu den Szenarien, insbesondere diejenigen über Mittelzuflüsse
+und -abflüsse und den Liquiditätswert der Vermögenswerte im Falle eines Stressereignisses, sind regelmässig sowie nach Eintritt eines Stressereignisses zu überprüfen.8
+
 4 In der Auswertung der Stresstests sind die Auswirkungen auf die Erfolgsrechnung
 
 zu analysieren.
+
+7
+8
+
+Fassung gemäss Ziff. I der V vom 25. Juni 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 2321).
+Fassung gemäss Ziff. I der V vom 25. Juni 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 2321).
+
+3
+
+952.06
+
+Banken und Sparkassen
+
 Art. 10
 
 Notfallkonzept
@@ -181,13 +211,6 @@ Weisungen fest.
 2 Bei der Ausarbeitung des Notfallkonzepts sind insbesondere die Stressszenarien
 
 nach Artikel 9 Absatz 1 und die Ergebnisse der Stresstests zu berücksichtigen.
-
-3
-
-952.06
-
-Banken und Sparkassen
-
 Art. 11
 
 Aufgaben der Prüfgesellschaft
@@ -195,160 +218,130 @@ Aufgaben der Prüfgesellschaft
 Die Prüfgesellschaft hat die Erfüllung der qualitativen Anforderungen gemäss den
 technischen Ausführungsbestimmungen der FINMA zu den Artikeln 5–10 zu bestätigen.
 
-2. Abschnitt: Quantitative Anforderungen («Gesamtliquidität»)
+2. Abschnitt:9 Quantitative Anforderungen
 Art. 12
 
-Liquide Aktiven
+Quote für kurzfristige Liquidität
 
-1 Als Liquidität im Sinne von Artikel 4 BankG gelten folgende liquide Aktiven zum
+1 Mit der Quote für kurzfristige Liquidität (Liquidity Coverage Ratio, LCR) soll
 
-Buchwert:
-a.
+sichergestellt werden, dass Banken genügend qualitativ hochwertige, liquide Aktiva
+(High Quality Liquid Assets, HQLA) halten, um den Nettomittelabfluss jederzeit
+decken zu können, der in einem durch Ab- und Zuflussannahmen definierten
+Stressszenario mit einem Zeithorizont von 30 Kalendertagen (30-Tage-Horizont) zu
+erwarten ist. Die Annahmen der Mittelabflüsse und der Abflussraten richten sich
+nach Anhang 2, diejenigen der Mittelzuflüsse und der Zuflussraten nach Anhang 3.
+2 Die
 
-flüssige Mittel;
-
-b.
-
-Werte, welche die Schweizerische Nationalbank (SNB) für geldpolitische
-Repogeschäfte zulässt;
-
-c.
-
-Schuldverschreibungen inländischer Schuldner, die an einem repräsentativen
-Markt gehandelt werden, mit Ausnahme von eigenen Schuldverschreibungen der Bank sowie solcher von Gesellschaften, die mit der Bank eine wirtschaftliche Einheit bilden;
-
-d.
-
-Werte, die im Land einer ausländischen Zweigniederlassung bei der Zentralbank diskont-, lombard- oder repofähig sind;
-
-e.
-
-Schuldverschreibungen ausländischer Staaten und übriger öffentlich-rechtlicher Körperschaften, wenn sie an einem repräsentativen Markt gehandelt
-werden;
-
-f.
-
-Schuldverschreibungen und Akzepte erstklassiger ausländischer Banken
-sowie andere gleichwertige Papiere, die innerhalb von sechs Monaten fällig
-werden;
-
-g.
-
-Edelmetalle (Gold, Silber, Platin, Palladium) und die innerhalb eines Monats
-fälligen Edelmetallguthaben, soweit ihnen nicht je entsprechende Verpflichtungen gegenüberstehen;
-
-h.
-
-Kontokorrent-Debitoren und die innerhalb eines Monats fälligen festen Vorschüsse, die durch Werte nach den Buchstaben b und c gedeckt sind;
-
-i.
-
-ein Überschuss der zu verrechnenden liquiden Aktiven (Art. 13) über die zu
-verrechnenden kurzfristigen Verbindlichkeiten (Art. 15).
-
-2 Liquide
-
-Aktiven, die Forderungen gegenüber einem ausländischen Schuldner
-darstellen, können nur angerechnet werden, wenn entweder die Zahlung in Schweizerfranken oder der Transfer der in der fremden Währung zu leistenden Zahlung in
-die Schweiz gesichert ist.
-
-3 Verpfändete liquide Aktiven müssen abgezogen werden, soweit sie einschliesslich
-
-der Deckungsmarge für bestehende Verpflichtungen haften.
-
-4
-
-Liquiditätsverordnung
-
+Erfüllung der LCR befreit die Banken nicht von der Pflicht, ausreichend
+bemessene Liquiditätsreserven nach Artikel 2 Absatz 2 zu halten und dabei die
+Ergebnisse der Stresstests nach Artikel 9 Absatz 1 zu berücksichtigen.
 Art. 13
 
-952.06
+Berechnung
 
-Zu verrechnende liquide Aktiven
-
-Zu verrechnen sind folgende liquide Aktiven, wenn sie innerhalb eines Monats fällig
-werden:
+Die LCR entspricht dem Quotienten aus:
 a.
 
-Bankendebitoren auf Sicht oder auf Zeit;
+dem Bestand an HQLA (im Zähler);
 
 b.
 
-Schuldverschreibungen, sofern nicht unter Artikel 12 angerechnet;
-
-c.
-
-nicht gesicherte Forderungen mit festen Laufzeiten bis zu einem Jahr gegenüber erstklassigen Schuldnern, die Obligationen, Notes oder Geldmarktpapiere ausstehend haben (Geldmarktbuchforderungen);
-
-d.
-
-unter den sonstigen Aktiven bilanzierte Guthaben.
+dem Wert des Nettomittelabflusses, der gemäss Stressszenario im 30-TageHorizont zu erwarten ist (im Nenner).
 
 Art. 14
 
-Zu unterlegende kurzfristige Verbindlichkeiten
+Erfüllung der Anforderungen an die LCR
 
-Zu unterlegen sind folgende kurzfristige Verbindlichkeiten:
+1 Die Bank erfüllt die Anforderungen an die LCR, wenn der Quotient nach Arti-
+
+kel 13 mindestens 1 ist.
+2 Die LCR ist auf Stufe Finanzgruppe und auf Stufe Einzelinstitut gesondert zu
+
+erfüllen für:
+9
+
+4
+
+Fassung gemäss Ziff. I der V vom 25. Juni 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 2321).
+
+Liquiditätsverordnung
+
+952.06
+
 a.
 
-ein Überschuss der zu verrechnenden kurzfristigen Verbindlichkeiten
-(Art. 15) über die zu verrechnenden liquiden Aktiven (Art. 13);
+die Gesamtheit der Positionen nach den Artikeln 15a, 15b und 16 in sämtlichen Währungen, gegebenenfalls umgerechnet in Schweizerfranken; und
 
 b.
 
-50 Prozent der Kreditoren auf Sicht sowie anderer Konten oder Hefte ohne
-Rückzugsbeschränkung;
+die Gesamtheit der Positionen nach den Artikeln 15a, 15b und 16 in Schweizerfranken unter Berücksichtigung von Artikel 17.
 
-c.
+3 Die FINMA regelt:
 
-15 Prozent der Einlagen auf Spar-, Depositen- und Einlageheften und
--konten sowie auf ähnlichen Konten mit Rückzugsbeschränkung (ohne
-gebundene Vorsorgegelder).
+a.
 
+inwieweit Holdinggesellschaften mit einer Bank als Tochtergesellschaft von
+der Erfüllung der LCR befreit werden können, wenn die Erfüllung der LCR
+der Holdinggesellschaft aus aufsichtsrechtlicher Sicht nicht angezeigt ist;
+
+b.
+
+inwieweit bei Finanzgruppen mit Holdingstruktur die Obergesellschaft als
+Einzelinstitut von der Erfüllung der LCR befreit werden kann.
+
+4 Sie kann im Einzelfall:
+
+a.
+
+von der aufsichtsrechtlichen Konsolidierungspflicht gemäss Artikel 7 der
+Eigenmittelverordnung vom 1. Juni 201210 abweichende Regelungen erlassen, um zusätzliche, aus Liquiditätsrisikoperspektive massgebliche Beteiligungen erfassen zu können;
+
+b.
+
+höhere Anforderungen an die LCR einer Bank stellen, wenn dies wegen
+deren Geschäftsaktivitäten, den eingegangenen Liquiditätsrisiken, der
+Geschäftsstrategie, der Qualität des Liquiditätsrisikomanagements oder des
+Entwicklungsstands der verwendeten Techniken notwendig ist.
+
+5 Refinanziert sich ein Einzelinstitut zu einem bedeutenden Teil über Niederlassun-
+
+gen im Ausland, so kann die FINMA von ihm zusätzlich verlangen, die LCR zu
+berechnen, ohne die erwarteten Zuflüsse aus diesen Niederlassungen in die Berechnung einzubeziehen. Basierend auf ihrer Risikoeinschätzung kann sie in diesem Fall
+weitere Anforderungen an die Erfüllung der LCR festlegen.
+6 Sie kann auf Antrag der Bank ausländische Zweigniederlassungen in der Schweiz,
+
+deren Muttergesellschaft im Ausland einer Aufsicht und rechtlichen Anforderungen
+untersteht, die mit denen der Schweiz vergleichbar sind, von der Erfüllung der LCR
+befreien, wenn vergleichbare Angaben zur LCR auf konsolidierter Basis veröffentlicht werden.
 Art. 15
 
-Zu verrechnende kurzfristige Verbindlichkeiten
+HQLA: Begriff und Zusammensetzung
 
-1 Zu verrechnen sind folgende kurzfristige Verbindlichkeiten, wenn sie innerhalb
+1 Als HQLA gelten Aktiva:
 
-eines Monats fällig werden:
 a.
 
-Bankenkreditoren auf Sicht oder auf Zeit;
+über die die Bank zur Beschaffung von Liquidität einfach, zu jedem Zeitpunkt innert der nächsten 30 Kalendertage und ohne wesentliche Werteinbusse verfügen kann; und
 
 b.
 
-Kreditoren auf Zeit;
+welche die weiteren Anforderungen nach Artikel 15d erfüllen.
 
-c.
+2 HQLA können sein:
 
-gebundene Vorsorgegelder;
+10
 
-d.
+a.
 
-Obligationen, Kassenobligationen und Kassenscheine;
+Aktiva mit höchster Liquidität nach Artikel 15a (Kategorie 1);
 
-e.
+b.
 
-Edelmetallverpflichtungen, soweit ihnen nicht je entsprechende Guthaben
-oder Bestände gegenüberstehen;
+Aktiva mit hoher Liquidität nach Artikel 15b (Kategorien 2a und 2b).
 
-f.
-
-unter den sonstigen Passiven bilanzierte Verbindlichkeiten.
-
-2 Die gegen Verpfändung liquider Aktiven eingegangenen kurzfristigen Verbind-
-
-lichkeiten (Art. 12 Abs. 3) dürfen vorweg abgezogen werden und fallen nicht in die
-Verrechnung.
-Art. 16
-
-Unterlegungssatz, Meldepflicht und Konsolidierung
-
-1 Die liquiden Aktiven (Art. 12) müssen ständig mindestens 33 Prozent der kurzfris-
-
-tigen Verbindlichkeiten (Art. 14) betragen. Für die Berechnung sind vorgängig
-liquide Aktiven nach Artikel 13 und kurzfristige Verbindlichkeiten nach Artikel 15
+SR 952.03
 
 5
 
@@ -356,77 +349,533 @@ liquide Aktiven nach Artikel 13 und kurzfristige Verbindlichkeiten nach Artikel 
 
 Banken und Sparkassen
 
-zu verrechnen. Der Saldo ergibt den Überschuss gemäss Artikel 12 Absatz 1 Buchstabe i oder gemäss Artikel 14 Buchstabe a.
-2 Die Bank hat die Prüfgesellschaft zu unterrichten, wenn ihre auf Sicht lautenden
+Art. 15a
 
-und innerhalb eines Monats fälligen Verpflichtungen gegenüber einer Kundin,
-einem Kunden oder einer Bank 10 Prozent der gesamten unverrechneten, auf Sicht
-lautenden und innerhalb eines Monats fälligen Verbindlichkeiten übersteigen. Einlagen nach Artikel 14 Buchstabe c sind dabei nur zum dort vorgesehenen Prozentsatz
-einzubeziehen. Verpflichtungen gegenüber rechtlich selbstständigen Gesellschaften
-und Personen, die über das Beteiligungskapital zu mehr als 50 Prozent miteinander
-verflochten sind, werden als Einheit behandelt.
-3 Die Banken haben für eine angemessene Liquidität auf Stufe der Finanzgruppe und
+HQLA: Aktiva der Kategorie 1
 
-des Finanzkonglomerates entsprechend den Artikeln 6–12 der Eigenmittelverordnung vom 29. September 20063 zu sorgen.
+1 Aktiva der Kategorie 1 umfassen folgende Vermögenswerte:
+
+a.
+
+Münzen und Banknoten;
+
+b.
+
+Zentralbankenguthaben einschliesslich Mindestreserven, soweit die Regelung der betreffenden Zentralbank ihren Abzug im Liquiditätsstress erlaubt;
+
+c.
+
+marktgängige Wertschriften, die Forderungen sind gegenüber:
+1. einer Zentralregierung,
+2. einer Zentralbank,
+3. einer untergeordneten Gebietskörperschaft mit Haushaltsautonomie und
+dem Recht, Steuern zu erheben, oder einer sonstigen öffentlichrechtlichen Körperschaft,
+4. der Bank für Internationalen Zahlungsausgleich,
+5. dem Internationalen Währungsfonds,
+6. der Europäischen Zentralbank,
+7. der Europäischen Union,
+8. multilateralen Entwicklungsbanken;
+
+cbis. marktgängige Wertschriften, die von den Institutionen nach Buchstabe c
+garantiert werden;
+d.
+
+marktgängige Wertschriften, die Forderungen gegenüber einer Zentralregierung oder einer Zentralbank in Landeswährung darstellen, die von der
+betreffenden Zentralregierung oder der Zentralbank in dem Land, in dem das
+Liquiditätsrisiko anfällt, oder im Herkunftsland der Bank begeben werden,
+wenn die Zentralregierung ein Risikogewicht von mehr als 0 Prozent nach
+Absatz 53 des Standardansatzes unter Basel II11 aufweist; sowie
+
+e.
+
+marktgängige Wertschriften, die Forderungen gegenüber der Eidgenossenschaft oder der Schweizerischen Nationalbank (SNB) in Fremdwährung darstellen, bis zur Höhe des stressbedingten Nettomittelabflusses in der betreffenden Fremdwährung, in der das Liquiditätsrisiko eingegangen wird; dies
+gilt auch dann, wenn das Risikogewicht der Schweiz mehr als 0 Prozent
+nach Absatz 53 des Standardansatzes unter Basel II beträgt.
+
+2 Die marktgängigen Wertschriften nach Absatz 1 Buchstaben c und cbis können nur
+
+der Kategorie 1 zugerechnet werden, wenn sie die folgenden Voraussetzungen
+erfüllen:
+
+11
+
+6
+
+a.
+
+Sie weisen ein Risikogewicht von 0 Prozent nach Absatz 53 des Standardansatzes unter Basel II auf.
+
+b.
+
+Bei garantierten Forderungen ist entweder die Garantie einer Zentralregierung oder einer untergeordneten Gebietskörperschaft ausdrücklich, unwider-
+
+Basler Ausschuss für Bankenaufsicht – Basel II: International Convergence of Capital
+Measurement and Capital Standards A Revised Framework Comprehensive Version; abrufbar unter: www.bis.org > Monetary & financial stability > Basel Committee on Banking Supervision > Basel III > Related Information Basel II – June 2006 (comprehensive
+version)
+
+Liquiditätsverordnung
+
+952.06
+
+ruflich und unbedingt oder eine solidarische Haftung mehrerer Gebietskörperschaften gegeben.
+c.
+
+Es handelt sich nicht um eine Verbindlichkeit eines Finanzinstituts nach
+Anhang 1 oder einer mit einem Finanzinstitut verbundenen Gesellschaft.
+Ausgenommen hiervon sind Anleihen von Finanzinstituten, die von einer
+Zentralregierung oder von einer Regierung einer untergeordneten Gebietskörperschaft eingerichtet wurden, um in staatlichem Auftrag auf nichtwettbewerblicher, nicht-gewinnorientierter Basis Förderdarlehen zu vergeben.
+
+3 Aktiva der Kategorie 1 werden zum aktuellen Marktwert bewertet.
+
+Art. 15b
+
+HQLA: Aktiva der Kategorie 2
+
+1 Aktiva der Kategorie 2a umfassen folgende Vermögenswerte:
+
+a.
+
+marktgängige Wertschriften, die Forderungen sind gegenüber:
+1. einer Zentralregierung,
+2. einer Zentralbank,
+3. einer untergeordneten Gebietskörperschaft oder einer sonstigen öffentlich-rechtlichen Körperschaft,
+4. der Europäischen Finanzstabilisierungsfazilität,
+5. dem Europäischen Stabilitätsmechanismus,
+6. multilateralen Entwicklungsbanken;
+
+abis marktgängige Wertschriften, die von den Institutionen nach Buchstabe a
+garantiert werden;
+b.
+
+marktgängige Unternehmensanleihen einschliesslich Geldmarktpapiere,
+wenn diese von Gesellschaften emittiert wurden, die weder allein noch verbunden mit anderen als Finanzinstitut nach Anhang 1 gelten; und
+
+c.
+
+marktgängige, spezialgesetzliche gedeckte Schuldverschreibungen, die nicht
+von der Bank selbst oder einem mit ihr verbundenen anderen Finanzinstitut
+nach Anhang 1 emittiert wurden. Pfandbriefanleihen begeben durch die
+Pfandbriefzentralen nach dem Pfandbriefgesetz vom 25. Juni 193012 können
+angerechnet werden.
+
+2 Die marktgängigen Wertschriften nach Absatz 1 Buchstaben a und abis können nur
+
+der Kategorie 2a zugerechnet werden, wenn sie die folgenden Voraussetzungen
+erfüllen:
+
+12
+
+a.
+
+Sie weisen ein Risikogewicht von höchstens 20 Prozent gemäss Absatz 53
+des Standardansatzes unter Basel II auf.
+
+b.
+
+Es handelt sich nicht um eine Verbindlichkeit eines Finanzinstituts nach
+Anhang 1 oder einer mit einem Finanzinstitut verbundenen Gesellschaft.
+Ausgenommen hiervon sind Anleihen von Finanzinstituten, die von einer
+Zentralregierung oder von einer Regierung einer untergeordneten Gebiets-
+
+SR 211.423.4
+
+7
+
+952.06
+
+Banken und Sparkassen
+
+körperschaft eingerichtet wurden, um in staatlichem Auftrag auf nicht-wettbewerblicher, nicht-gewinnorientierter Basis Förderdarlehen zu vergeben.
+3 Die Unternehmensanleihen nach Absatz 1 Buchstabe b und die gedeckten Schuld-
+
+verschreibungen nach Absatz 1 Buchstabe c können der Kategorie 2a zugerechnet
+werden, wenn sie:
+a.
+
+mindestens über ein langfristiges Rating der Ratingklassen 1 oder 2 gemäss
+Anhang 2 der Eigenmittelverordnung vom 1. Juni 201213 verfügen oder
+wenn sie, soweit kein solches Rating vorliegt, über ein gleichwertiges kurzfristiges Rating einer von der FINMA anerkannten Rating-Agentur verfügen;
+
+b.
+
+über kein Rating nach Buchstabe a verfügen, aber institutsintern mit einer
+Ausfallwahrscheinlichkeit bewertet werden, die einem Rating der Ratingklassen 1 oder 2 gemäss Anhang 2 der Eigenmittelverordnung gleichkommt.
+
+4 Aktiva der Kategorie 2a werden zum aktuellen Marktwert mit einem Wertabschlag
+
+von 15 Prozent bewertet.
+5 Die
+
+FINMA kann weitere Aktiva der Kategorie 2 (Aktiva der Kategorie 2b)
+bezeichnen, sofern diese:
+a.
+
+sich nachweislich selbst unter angespannten Marktbedingungen an den
+Repo- oder Kassamärkten als eine verlässliche Liquiditätsquelle erwiesen
+haben; und
+
+b.
+
+nicht von einem Finanzinstitut nach Anhang 1 oder einer mit einem Finanzinstitut verbundenen Gesellschaft emittiert worden sind.
+
+6 Aktiva der Kategorie 2b werden zum aktuellen Marktwert bewertet und erfahren
+
+einen Wertabschlag von mindestens 50 Prozent.
+Art. 15c
+
+HQLA: Anrechenbarkeit
+
+1 Für die Berechnung der LCR können die Aktiva wie folgt an den Gesamtbestand
+
+der HQLA angerechnet werden:
+a.
+
+Aktiva der Kategorie 1: unbegrenzt;
+
+b.
+
+Aktiva der Kategorie 2b allein: bis zu einer Obergrenze von 15 Prozent;
+
+c.
+
+Aktiva der Kategorie 2a und 2b zusammen: bis zu einer Obergrenze von
+40 Prozent.
+
+2 Vor der Berechnung der Obergrenzen nach Absatz 1 Buchstaben b und c:
+
+13
+
+8
+
+a.
+
+sind die Wertabschläge von 15 und 50 Prozent nach Artikel 15b Absätze 4
+und 6 abzuziehen;
+
+b.
+
+sind die Geschäfte nach Artikel 15e glattzustellen; und
+
+c.
+
+sind besicherte Finanzierungsgeschäfte abzuwickeln, die:
+1. den Austausch von HQLA beinhalten,
+SR 952.03
+
+Liquiditätsverordnung
+
+2.
+3.
+
+952.06
+
+nicht durch Artikel 15e erfasst werden, und
+eine Laufzeit von höchstens 30 Kalendertagen haben.
+
+3 Die Obergrenzen sind auf Stufe Finanzgruppe und auf Stufe Einzelinstitut einzu-
+
+halten.
+4 Die FINMA legt die Vorgaben zur Berechnung der Obergrenzen fest.
+5 Aktiva der Kategorien 1 und 2, die im Ausland emittierte Wertschriften, Anleihen
+
+oder Schuldverschreibungen darstellen, dürfen nur an den Bestand der HQLA angerechnet werden, wenn:
+a.
+
+sie von der jeweiligen ausländischen Aufsichtsbehörde als HQLA anerkannt
+sind; oder
+
+b.
+
+auf Schweizerfranken denominiert und von der SNB als repofähig anerkannt
+sind.
+
+6 Massgeblich für die Erfüllung der LCR sind, unabhängig von ihrer Restlaufzeit,
+
+die HQLA, die gemäss Stressszenario am ersten Tag des 30-Tage-Horizonts gehalten werden. Nicht berücksichtigt werden HQLA, die nach Artikel 15e glattzustellen
+sind.
+7 Ab dem Zeitpunkt, ab dem Aktiva nicht mehr als HQLA gelten, dürfen sie noch
+
+während 30 Kalendertagen als HQLA angerechnet werden.
+Art. 15d
+
+HQLA: Weitere Anforderungen
+
+Die FINMA regelt:
+a.
+
+welche Eigenschaften der HQLA ausschlaggebend dafür sind, damit auch
+gemäss Stressszenario in einem 30-Tage-Horizont zuverlässig Liquidität
+beschafft werden kann;
+
+b.
+
+die operativen Anforderungen, denen die Bewirtschaftung der HQLA genügen muss, damit auch gemäss Stressszenario in einem 30-Tage-Horizont
+zuverlässig Liquidität beschafft werden kann;
+
+c.
+
+die Vorgaben für eine angemessene Diversifizierung der HQLA der Kategorie 2.
+
+Art. 15e
+
+HQLA: Glattstellung
+
+1 Besicherte Finanzierungsgeschäfte werden glattgestellt, wenn sie den Austausch
+
+von HQLA beinhalten und innert 30 Kalendertagen fällig werden.
+2 Als
+
+besicherte Finanzierungsgeschäfte gelten Sicherheitenswaps, Repos sowie
+gedeckte Wertpapierfinanzierungen.
+
+3 Liquiditätsabschöpfende Geschäfte der SNB werden unabhängig von der Art der
+
+Besicherung glattgestellt, falls sie innert 30 Kalendertagen fällig werden. Liquiditätszuführende Geschäfte der SNB werden nur glattgestellt, wenn sie durch HQLA
+besichert sind und innert 30 Kalendertagen fällig werden.
+
+9
+
+952.06
+
+Banken und Sparkassen
+
+4 Nicht
+
+glattgestellt wird der Austausch von Aktiva der Kategorie 2b sowie
+besicherte Finanzierungsgeschäfte, wenn die erhaltenen Aktiva zur Deckung von
+Short-Positionen verwendet werden, die länger als 30 Kalendertage bestehen. Eine
+Short-Position umfasst sowohl die ungedeckte Ausleihe als auch den ungedeckten
+Verkauf von Aktiva.
+
+5 Für Geschäfte mit der SNB, die eine vertragliche Kündigungsmöglichkeit enthal-
+
+ten, ist die Kündigungsfrist zur Bestimmung der Restlaufzeit massgebend.
+Art. 16
+
+Nettomittelabfluss
+
+1 Der
+
+Nettomittelabfluss berechnet sich aus den gesamten Mittelabflüssen, die
+gemäss Stressszenario im 30-Tage-Horizont zu erwarten sind, abzüglich der gesamten Mittelzuflüsse, die im gleichen Zeitraum zu erwarten sind.
+
+2 Bei der Berechnung dürfen die zu erwartenden Mittelzuflüsse nur bis zu einer
+
+Gesamthöhe von 75 Prozent der zu erwartenden Mittelabflüsse berücksichtigt werden.
+3 Die Mittelabflüsse berechnen sich, indem die Bilanz- und die Ausserbilanzpositio-
+
+nen entsprechend ihrer Abflusskategorie mit den massgeblichen Abflussraten nach
+Anhang 2 gewichtet werden.
+4 Kann eine Position mehreren Abflusskategorien zugeordnet werden, so ist die-
+
+jenige mit der höchsten Abflussrate massgebend.
+5 Die Mittelzuflüsse berechnen sich, indem die Bilanzpositionen entsprechend ihrer
+
+Zuflusskategorie mit den massgeblichen Zuflussraten nach Anhang 3 gewichtet
+werden.
+6 Kann eine Position mehreren Zuflusskategorien zugeordnet werden, so ist die-
+
+jenige mit der tiefsten Zuflussrate massgeblich.
+7 Für Positionen, die nach Artikel 15e glattzustellen sind, werden keine Mittelzu-
+
+oder -abflüsse berücksichtigt.
+8 Bilanz und Ausserbilanzpositionen dürfen nicht doppelt erfasst werden. Nament-
+
+lich dürfen Aktiva, die Teil des Bestandes an HQLA sind, nicht gleichzeitig als
+Mittelzuflüsse angerechnet werden.
+9 Die FINMA kann in Abweichung von Anhang 2:
+
+a.
+
+niedrigere Abflussraten festlegen für stabile Einlagen im Ausland, die einem
+besonders sicheren Einlagensicherungssystem unterstellt sind;
+
+b.
+
+einen internen Modellansatz anerkennen für die Berechnung des erhöhten
+Liquiditätsbedarfs aufgrund von Marktwertveränderungen bei Derivatgeschäften und anderen Finanztransaktionen.
+
 Art. 17
 
-Liquiditätsausweis
+Erfüllung der LCR in Schweizerfranken
 
-Die Banken haben vierteljährlich einen Liquiditätsausweis zu erstellen. Die FINMA
-legt ein entsprechendes Formular fest.
+1 Die FINMA regelt, unter welchen Bedingungen und in welchem Umfang Banken
+
+für die Erfüllung der LCR nach Artikel 14 Absatz 2 Buchstabe b HQLA in Fremdwährungen anrechnen dürfen.
+10
+
+Liquiditätsverordnung
+
+952.06
+
+2 Für Banken, die aus operativen Gründen keine HQLA in Fremdwährungen halten,
+
+legt sie fest, unter welchen Voraussetzungen und wie weit die Aktiva der Kategorie 2a über die Obergrenze von 40 Prozent (Art. 15c Abs. 1 Bst. c) hinaus angerechnet werden dürfen.
+Art. 17a
+
+LCR in wesentlichen Fremdwährungen
+
+1 Die LCR ist für alle Positionen in jeder wesentlichen Fremdwährung zu ermitteln
+
+und zu überwachen.
+2 Die Obergrenzen von 15 und 40 Prozent nach Artikel 15c Absatz 1 Buchstaben b
+
+und c sind für die Berechnung der LCR in jeder wesentlichen Fremdwährung zu
+berücksichtigen. Die Obergrenze von 75 Prozent für die Mittelzuflüsse nach Artikel 16 Absatz 2 ist nicht zu berücksichtigen.
+3 Die FINMA regelt:
+
+a.
+
+die Konsolidierungsebene, für welche die Ermittlungs- und Überwachungspflicht gilt;
+
+b.
+
+ab welchem Anteil der Verbindlichkeiten in einer Fremdwährung, gemessen
+an den Gesamtverbindlichkeiten einer Bank, eine Fremdwährung als wesentlich gilt.
+
+4 Die
+
+FINMA kann in begründeten Einzelfällen Untergrenzen für die LCR in
+wesentlichen Fremdwährungen festlegen, wenn eine Bank übermässige Fremdwährungsrisiken eingeht.
+
+5 Sie kann zudem Anforderungen an die Erfüllung der LCR in wesentlichen Fremd-
+
+währungen festlegen, falls dies zur Umsetzung anerkannter internationaler Standards
+notwendig ist.
+6 HQLA in Fremdwährungen, welche gemäss Artikel 17 zur Deckung des Nettomit-
+
+telabflusses in Schweizerfranken angerechnet werden, dürfen nicht zur Deckung des
+Nettomittelabflusses in der betreffenden Fremdwährung angerechnet werden.
+Art. 17b
+
+Unterschreiten der LCR
+
+1 Kommt es wegen ausserordentlicher Umstände zu einer drastischen Liquiditäts-
+
+verknappung, so darf der geforderte Erfüllungsgrad vorübergehend unterschritten
+werden.
+2 Die Banken erstatten der FINMA unverzüglich Meldung, wenn der geforderte
+
+Erfüllungsgrad unterschritten wird oder sich eine Unterschreitung abzeichnet.
+3 Sie legen der FINMA umgehend einen Plan vor, aus dem hervorgeht, durch welche
+
+Massnahmen und in welcher Frist der geforderte Erfüllungsgrad wieder erreicht
+werden soll.
+4 Stellt der Plan nicht sicher, dass der geforderte Erfüllungsgrad innert angemessener
+
+Frist wieder erreicht wird, so kann die FINMA geeignete Massnahmen ergreifen.
+5 Die FINMA kann für Banken, die den geforderten Erfüllungsgrad unterschreiten,
+
+untermonatige Meldungen zur LCR mit einer zeitnahen Einreichungsfrist festlegen
+11
+
+952.06
+
+Banken und Sparkassen
+
+und zusätzliche Meldungen zur Liquiditätssituation definieren, die der Dauer und
+dem Ausmass der LCR-Unterschreitung angemessen sind.
+Art. 17c
+
+Liquiditätsnachweis
+
+1 Die FINMA bestimmt Form und Inhalt der Formulare für den Nachweis der Erfül-
+
+lung der LCR.
+2 Die Banken stützen sich für die Bewertung der im Liquiditätsnachweis aufge-
+
+führten Positionen auf den gemäss den Rechnungslegungsvorschriften erstellten
+Abschluss.
+3 Nicht
+
+systemrelevante Banken reichen den Liquiditätsnachweis monatlich bis
+spätestens zum 20. Kalendertag des Folgemonats bei der SNB ein.
+
+4 Systemrelevante Banken reichen den Liquiditätsnachweis monatlich bis spätestens
+
+zum 15. Kalendertag des Folgemonats bei der SNB ein.
+5 Stichtag ist der letzte Kalendertag des Monats.
+6 Die FINMA kann auf Antrag einer Bank in begründeten Fällen eine von Absatz 3
+
+abweichende, geringere Meldefrequenz festsetzen.
+7 Sie setzt gesonderte Meldepflichten für Banken fest, die:
+
+a.
+
+Positionen in wesentlichen Fremdwährungen nach Artikel 17a Absatz 1 halten;
+
+b.
+
+sich nach Artikel 14 Absatz 5 zu einem bedeutenden Teil über Niederlassungen im Ausland refinanzieren.
+
+8 Die FINMA kann im Liquiditätsnachweis zusätzliche Meldungen zu liquiditäts-
+
+wirksamen Aktiva verlangen, die nicht HQLA sind.
+Art. 17d
+
+Gruppeninterne Mittelab- und -zuflüsse
+
+Die FINMA kann für Mittelab- und -zuflüsse zwischen einer Muttergesellschaft und
+den Tochtergesellschaften derselben Finanzgruppe Ab- und Zuflussraten festlegen,
+die von denjenigen nach den Anhängen 2 und 3 abweichen.
+Art. 17e
+
+Offenlegung
+
+1 Die Banken informieren die Öffentlichkeit regelmässig in angemessener Weise
+
+über ihre LCR.
+2 und 3 …14
+4 Die FINMA regelt die Einzelheiten der Offenlegung. Sie bestimmt insbesondere,
+
+welche LCR-relevanten Informationen zusätzlich zur LCR offenzulegen sind.
+
+14
+
+12
+
+In Kraft ab 1. Jan. 2017.
+
+Liquiditätsverordnung
+
+Art. 17f
+
+952.06
+
+Prüfgesellschaften
+
+Die Prüfgesellschaft hat die Richtigkeit der gemeldeten Daten des Liquiditätsnachweises und die Einhaltung der LCR gemäss den Vorgaben zum Prüfwesen zu bestätigen.
 
 3. Abschnitt: Quantitative Anforderung für privilegierte Einlagen
-Art. 18
-
-Zusatzliquidität
-
-1 Banken,
-
-die privilegierte Einlagen nach Artikel 37a BankG besitzen, müssen
-neben der Liquidität nach Artikel 16 im Umfang ihrer Sicherstellungspflicht nach
-Artikel 37h Absatz 3 BankG zusätzliche liquide Aktiven nach Artikel 12 halten.
-
-2 Diese Banken melden der FINMA im Rahmen des allgemeinen Meldewesens die
+Art. 1815
+1 Die Banken melden der FINMA im Rahmen des allgemeinen Meldewesens die
 
 Summe:
 a.
 
-der per Abschluss des Geschäftsjahres in den Bilanzpositionen nach Artikel 25 Absatz 1 Ziffern 2.3–2.5 der Bankenverordnung vom 17. Mai 19724
+der per Abschluss des Geschäftsjahres in den Bilanzpositionen nach Anhang 1 Ziffern 2.3 und 2.7 der Bankenverordnung vom 30. April 201416
 ausgewiesenen Einlagen;
 
 b.
 
-der Einlagen nach Buchstabe a, die nach Artikel 37a BankG und Artikel 25
-der Bankeninsolvenzverordnung-FINMA vom 30. August 20125 privilegiert
+der Einlagen nach Buchstabe a, die nach Artikel 37a BankG privilegiert
 sind;
 
 c.
 
 der Einlagen nach Buchstabe b, die nach Artikel 37h BankG gesichert sind.
 
-3 Die FINMA berechnet gestützt auf die nach Absatz 2 Buchstabe c gemeldeten
+2 Die FINMA berechnet gestützt auf die nach Absatz 1 Buchstabe c gemeldeten
 
-Angaben die erforderliche Zusatzliquidität und teilt diese den einzelnen Banken mit.
-4 Die Zusatzliquidität ist jeweils ab 1. Juli anteilsmässig sicherzustellen.
+Angaben die Anteile am Maximalbetrag der Einlagensicherung nach Artikel 37h
+Absatz 3 Buchstabe b BankG und teilt diese den einzelnen Banken mit.
+3 Bei der Berechnung der LCR berücksichtigen die Banken ihre jeweiligen Anteile
 
-3
-4
-5
-
-6
-
-SR 952.03
-SR 952.02
-SR 952.05
-
-Liquiditätsverordnung
-
-952.06
-
-5 Die
+am Maximalbetrag als «nicht beanspruchte, fest zugesagte Kredit- oder Liquiditätsfazilität gegenüber der schweizerischen Einlagensicherung» nach Anhang 2 Ziffer 8.1.5.
+4 Die
 
 FINMA kann ausnahmsweise verlangen, dass einzelne Banken den nach
-Absatz 2 Buchstabe c zu meldenden Betrag in geeigneter Weise offenlegen, wenn
+Absatz 1 Buchstabe c zu meldenden Betrag in geeigneter Weise offenlegen, wenn
 dies zum Schutz der nicht privilegierten Gläubigerinnen und Gläubiger als notwendig erscheint.
 
 4. Kapitel: Besondere Bestimmungen für systemrelevante Banken
@@ -437,10 +886,24 @@ Zweck
 
 1 Systemrelevante Banken müssen in der Lage sein, ihre Zahlungsverpflichtungen
 
-auch in aussergewöhnlichen Belastungssituationen zu erfüllen
-2 Sie haben neben den für alle Banken geltenden Anforderungen, ausgenommen die
+auch in aussergewöhnlichen Belastungssituationen zu erfüllen.
 
-Artikel 12–17 dieser Verordnung (Gesamtliquidität), besondere quantitative Liquiditätsanforderungen nach diesem Kapitel zu erfüllen.
+15
+16
+
+Fassung gemäss Ziff. I der V vom 25. Juni 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 2321).
+SR 952.02
+
+13
+
+952.06
+
+Banken und Sparkassen
+
+2 Sie haben neben den für alle Banken geltenden Anforderungen die besonderen
+
+quantitativen Liquiditätsanforderungen nach diesem Kapitel zu erfüllen.17
 Art. 20
 
 Konsolidierungskreis
@@ -482,12 +945,7 @@ Einlagen in grossem Umfang zurückgezogen werden.
 
 3 Die FINMA konkretisiert das Stressszenario.
 
-7
-
-952.06
 Art. 23
-
-Banken und Sparkassen
 
 Liquiditätslücke
 
@@ -511,7 +969,18 @@ Limiten.
 2 Im 30-Tage-Horizont darf die Bank zur Deckung der Liquiditätsabflüsse zusätzlich
 
 zu den in Absatz 1 erwähnten drei Positionen die ausserordentliche Liquiditätsfazilität der SNB bis zu dem noch verfügbaren Betrag berücksichtigen, für den Vorbereitungen getroffen wurden.
+17
+
+14
+
+Fassung gemäss Ziff. I der V vom 25. Juni 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 2321).
+
+Liquiditätsverordnung
+
 Art. 24
+
+952.06
 
 Liquiditätszu- und Liquiditätsabflüsse
 
@@ -540,8 +1009,6 @@ Regulatorischer Liquiditätspuffer
 frei verfügbaren und unter dem Stressszenario unverzüglich veräusserbaren Vermögenswerten. Der Liquiditätspuffer besteht aus einem primären und aus einem sekundären Teil.
 2 Der primäre Teil setzt sich zusammen aus:
 
-8
-
 a.
 
 Schuldpapieren von Staaten oder Zentralbanken und Schuldpapieren der
@@ -555,10 +1022,6 @@ Pfandbriefanleihen, begeben durch die Pfandbriefzentrale der schweizerischen Kan
 c.
 
 Giroguthaben bei Zentralbanken und Bargeld.
-
-Liquiditätsverordnung
-
-952.06
 
 3 Im sekundären Teil können folgende marktgängigen Vermögenswerte angerechnet
 
@@ -588,6 +1051,12 @@ forderungsbesicherte Wertpapiere.
 
 FINMA kann die Anrechnung von Vermögenswerten zum primären und
 sekundären Teil des Liquiditätspuffers erweitern oder beschränken.
+
+15
+
+952.06
+
+Banken und Sparkassen
 
 5 Sie legt für die Vermögenswerte des primären und sekundären Teils des Liquidi-
 
@@ -627,19 +1096,16 @@ Ungenügendes Liquiditätsrisikomanagement
 Werden die Vorgaben nach den Artikeln 5–10 von den Banken nicht umgesetzt, so
 ordnet die FINMA an, dass die Liquiditätsabflüsse von Bilanz- und Ausserbilanzpositionen der systemrelevanten Bank um einen Zuschlag erhöht werden, der dem
 fehlenden Grad der Umsetzung entspricht, höchstens aber 10 Prozent dieser Abflüsse ausmacht.
-
-9
-
-952.06
 Art. 28
-
-Banken und Sparkassen
 
 Berichterstattungspflichten
 
 1 Systemrelevante Banken weisen ihre Liquiditätssituation nach den Artikeln 23–25
 
 monatlich aus. Sie reichen der FINMA und der SNB jeweils bis zum letzten Kalendertag des Folgemonats Angaben ein zur:
+
+16
+
 a.
 
 Liquiditätssituation unter dem vorgegebenen Stressszenario auf Stufe
@@ -652,6 +1118,10 @@ Liquiditätssituation unter dem vorgegebenen Stressszenario auf Stufe Einzelinst
 c.
 
 Liquiditätssituation unter dem vorgegebenen Stressszenario auf Stufe Einzelinstitut ohne Niederlassungen im Ausland;
+
+Liquiditätsverordnung
+
+952.06
 
 d.
 
@@ -692,20 +1162,62 @@ Art. 31
 den vom Basler Ausschuss vorgesehenen Beobachtungsperioden kann die
 FINMA von allen Banken eine darauf abgestimmte Berichterstattung verlangen.
 
-2 Die Beobachtungsperioden enden gemäss den Vorgaben des Basler Ausschusses,
+2 Die Beobachtungsperiode endet gemäss den Vorgaben des Basler Ausschusses18,
+spätestens aber mit Einführung der NSFR.19
 
-spätestens aber mit Einführung der LCR und der NSFR.
-10
+Art. 31a20
 
-Liquiditätsverordnung
+Übergangsbestimmungen zur Änderung vom 25. Juni 2014
 
-Art. 32
+1 Die nicht systemrelevanten Banken erfüllen die LCR nach Artikel 14 Absätze 1
+
+und 2 für das Jahr:
+18
+
+19
+20
+
+Basler Ausschuss für Bankenaufsicht - Basel III: The Liquidity Coverage Ratio and
+liquidity risk monitoring tools; abrufbar unter: www.bis.org > Monetary & financial
+stability > Basel Committee on Banking Supervision > Basel III > Basel III: Liquidity
+(January 2013)
+Fassung gemäss Ziff. I der V vom 25. Juni 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 2321).
+Eingefügt durch Ziff. I der V vom 25. Juni 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 2321).
+
+17
 
 952.06
 
+Banken und Sparkassen
+
+a.
+
+2015 zu mindestens 60 Prozent;
+
+b.
+
+2016 zu mindestens 70 Prozent;
+
+c.
+
+2017 zu mindestens 80 Prozent;
+
+d.
+
+2018 zu mindestens 90 Prozent.
+
+2 Die nicht systemrelevanten Banken reichen den Liquiditätsnachweis nach Arti-
+
+kel 17c im Jahr 2015 erstmals am 2. März und für die übrigen Monate des Jahres
+2015 spätestens am 30. Kalendertag des Folgemonats bei der SNB ein.
+
+Art. 32
+
 Änderung bisherigen Rechts
 
-…6
+…21
 Art. 33
 
 Inkrafttreten
@@ -720,14 +1232,675 @@ am 1. Januar 2014 in Kraft.
 
 gung durch die Bundesversammlung folgenden Monats in Kraft.
 
-6
+21
+
+18
 
 Die Änderung kann unter AS 2012 7251 konsultiert werden.
 
-11
+952.06
+
+Liquiditätsverordnung
+
+Anhang 122
+(Art. 15a Abs. 2 Bst. c und 15b Abs. 2 Bst. b)
+
+Finanzinstitut
+A. Als Finanzinstitut gelten Unternehmen, die eine oder mehrere der untenstehenden Dienstleistungen in folgenden Bereichen erbringen:
+
+22
+
+1.
+
+Versicherungsdienstleistungen und versicherungsbezogene Dienstleistungen
+1.1 Direktversicherung (einschliesslich Mitversicherung)
+1.1.1 Lebensversicherung
+1.1.2 Nichtlebensversicherung
+1.2 Rückversicherung und Retrozession
+
+2.
+
+Bank- und sonstige Finanzdienstleistungen
+2.1 Annahme von Einlagen und sonstigen rückzahlbaren Geldern von
+Kundinnen und Kunden
+2.2 Gewährung von Krediten aller Art, einschliesslich Konsumkredite,
+Hypothekarkredite, Factoring und Finanzierungen von Handelsgeschäften
+2.3 Finanzierungsleasing
+2.4 sämtliche Zahlungs- und Überweisungsdienstleistungen, einschliesslich
+Kreditkarten, Charge Cards, Debitkarten, Reiseschecks und Bankschecks
+2.5 Bürgschaften und Kreditzusagen
+2.6 Handel auf eigene oder auf Kundenrechnung an Börsen, auf OTCMärkten oder in anderer Form mit
+2.6.1 Geldmarkttiteln (einschliesslich Schecks, Wechseln, Einlagenzertifikaten)
+2.6.2 Fremdwährungen
+2.6.3 derivativen Instrumenten einschliesslich Futures und Optionen
+2.6.4 Wechselkurs- und Zinsinstrumenten einschliesslich Swaps und
+Forward Rate Agreements
+2.6.5 übertragbaren Wertpapieren
+2.6.6 sonstigen handelbaren Instrumenten und Finanzanlagen, einschliesslich Edelmetalle
+2.7 Beteiligung an der Emission von Wertpapieren aller Art und Erbringung von Dienstleistungen im Zusammenhang mit solchen Emissionen;
+2.8 Tätigkeiten als Finanzmakler
+2.9 Wertpapieraufbewahrung und -verwaltung; oder
+2.10 Private Equity und ähnliche Vehikel mit dem Ziel des Erwerbs von
+Beteiligungen.
+
+Eingefügt durch Ziff. II der V vom 25. Juni 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 2321).
+
+19
 
 952.06
 
-12
+Banken und Sparkassen
+
+B. Als Finanzinstitut gelten auch Holdingstrukturen, in denen Anbieter von Dienstleistungen nach Buchstabe A konsolidiert werden.
+C. Nicht als Finanzinstitut gelten Finanzierungstöchter von Nicht-Finanzinstituten,
+die über keine Bankenbewilligung verfügen und die eine oder mehrere der oben
+genannten Tätigkeiten ausschliesslich für Konzerngesellschaften erbringen.
+
+20
+
+952.06
+
+Liquiditätsverordnung
+
+Anhang 223
+(Art. 16 Abs. 3)
+
+Mittelabflüsse und Abflussraten
+Abflusskategorien
+
+1.
+
+Einlagen von Privatkundinnen und Privatkunden
+
+1.1 Einlagen von Privatkundinnen und Privatkunden umfassen alle Sicht- und Termineinlagen mit einer Restlaufzeit oder Kündigungsfrist von bis zu 30 Kalendertagen.
+Termineinlagen mit einer Restlaufzeit von mehr als
+30 Kalendertagen sind nicht zu berücksichtigen
+1.1.1 Stabile Einlagen
+1.1.2 Weniger stabile Einlagen
+1.2 Einlagen von Privatkundinnen und Privatkunden grösser
+als 1.5 Mio. Schweizerfranken. Diese umfassen alle
+Sicht- und Termineinlagen mit einer Restlaufzeit oder
+Kündigungsfrist von bis zu 30 Kalendertagen
+2.
+
+Abflussrate
+(in Prozent)
+
+5
+10
+20
+
+Unbesicherte, von Geschäfts- oder Grosskunden
+bereitgestellte Finanzmittel
+
+2.1 Sicht- und Termineinlagen von Kleinunternehmen mit
+einer Restlaufzeit oder Kündigungsfrist von bis zu
+30 Kalendertagen
+2.1.1 Stabile Einlagen
+2.1.2 Weniger stabile Einlagen
+2.2 Operative Einlagen im Zusammenhang mit Clearing-,
+Depot-, und Cash-Management-Dienstleistungen
+2.2.1 Operative Einlagen aller Gegenparteien, die vollständig durch die Einlagensicherung gedeckt sind
+2.2.2 Operative Einlagen aller Gegenparteien, die nicht
+vollständig durch die Einlagensicherung gedeckt
+sind
+2.3 Anrechenbare Einlagen beim Zentralinstitut von Mitgliedern eines Finanzverbundes
+
+5
+10
+
+5
+25
+
+25
+
+2.4 Einlagen von Nicht-Finanzinstituten, Zentralregierungen,
+Zentralbanken, untergeordneten Gebietskörperschaften
+und sonstigen öffentlich-rechtlichen Körperschaften und
+multilateralen Entwicklungsbanken, wenn:
+23
+
+Eingefügt durch Ziff. II der V vom 25. Juni 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 2321).
+
+21
+
+952.06
+
+Abflusskategorien
 
 Banken und Sparkassen
+
+Abflussrate
+(in Prozent)
+
+2.4.1 die gesamten Einlagen vollständig durch die Einlagensicherung gedeckt sind
+2.4.2 die gesamten Einlagen nicht vollständig durch die
+Einlagensicherung gedeckt sind
+2.4.3 diese von Freizügigkeits-, Bank-, oder Anlagestiftungen angelegt werden, welche Einlagen aus
+Freizügigkeitskonten und Einlagen aus der gebundenen Selbstvorsorge bündeln
+
+20
+
+2.5 Sicht- und Termineinlagen von Finanzinstituten gemäss
+Anhang 1 einschliesslich von mit ihnen verbundener Gesellschaften, von allen anderen juristischen Personen und
+Geschäftskunden wie Pensionskassen mit einer Restlaufzeit oder Kündigungsfrist von bis zu 30 Kalendertagen
+
+100
+
+2.6 Unbesicherte Schuldverschreibungen
+
+100
+
+2.7 Zusätzliche notwendige Einlagen in Zentralbankreserven
+
+100
+
+3.
+
+40
+
+Besicherte Transaktionen und Sicherheitenswaps, die
+innert 30 Kalendertagen fällig werden, und bei denen
+die Sicherheiten nicht zur Deckung von ShortPositionen verwendet werden
+
+3.1 Besicherte Finanzierungsgeschäfte mit der SNB, die
+durch Aktiva der Kategorie 2b oder Wertpapiere, die
+nicht HQLA sind («Nicht-HQLA»), besichert sind, und
+Sicherheitenswaps, die den Austausch von Aktiva der
+gleichen Kategorie beinhalten und nicht glattgestellt werden
+3.2 Besicherte Finanzierungsgeschäfte, die durch Aktiva der
+Kategorie 2b oder Nicht-HQLA besichert sind und deren
+Gegenpartei:
+– die eigene Zentralregierung oder multilaterale Entwicklungsbanken sind; oder
+– inländische untergeordnete Gebietskörperschaften
+oder sonstige öffentlich-rechtliche Körperschaften mit
+einem Risikogewicht von höchstens 20 Prozent sind
+3.3 Sicherheitenswaps, die den Austausch von Aktiva der
+Kategorie 2b gegen Aktiva der Kategorie 2a beinhalten
+
+22
+
+40
+
+0
+
+25
+
+35
+
+952.06
+
+Liquiditätsverordnung
+
+Abflusskategorien
+
+Abflussrate
+(in Prozent)
+
+3.4 Besicherte Finanzierungsgeschäfte, die durch Aktiva der
+Kategorie 2b besichert sind und die nicht mit der eigenen
+Zentralregierung, multilateralen Entwicklungsbanken
+oder inländischen, öffentlich-rechtlichen Körperschaften
+mit einem Risikogewicht von höchstens 20 Prozent als
+Gegenpartei abgeschlossen wurden
+
+50
+
+3.5 Sicherheitenswaps, die den Austausch von Aktiva der
+Kategorie 2b gegen Aktiva der Kategorie 1 respektive
+Nicht-HQLA gegen Aktiva der Kategorie 2b beinhalten
+
+50
+
+3.6 Sicherheitenswaps, die den Austausch von Nicht-HQLA
+gegen Aktiva der Kategorie 2a beinhalten
+
+85
+
+3.7 Alle übrigen besicherten Finanzierungsgeschäfte, die
+durch Nicht-HQLA besichert sind und Sicherheitenswaps, die den Austausch von Nicht-HQLA gegen Aktiva
+der Kategorie 1 beinhalten
+
+100
+
+4.
+
+Sicherheitenswaps, wenn die Sicherheiten zur
+Deckung von Short-Positionen verwendet werden
+
+4.1 Sicherheitenswaps, die den Austausch von Aktiva der
+gleichen Kategorie beinhalten
+
+0
+
+4.2 Sicherheitenswaps, die den Austausch von Aktiva der
+Kategorie 2a gegen Aktiva der Kategorie 1 beinhalten
+
+15
+
+4.3 Sicherheitenswaps, die den Austausch von Aktiva der
+Kategorie 2b gegen Aktiva der Kategorie 2a beinhalten
+
+35
+
+4.4 Sicherheitenswaps, die den Austausch von Aktiva der
+Kategorie 2b gegen Aktiva der Kategorie 1 oder NichtHQLA gegen Aktiva der Kategorie 2b beinhalten
+
+50
+
+4.5 Sicherheitenswaps, die den Austausch von Nicht-HQLA
+gegen Aktiva der Kategorie 2a beinhalten
+
+85
+
+4.6 Sicherheitenswaps, die den Austausch von Nicht-HQLA
+gegen Aktiva der Kategorie 1 beinhalten
+
+100
+
+5.
+
+Derivatgeschäfte und andere Transaktionen
+
+5.1 Nettomittelabfluss aus Derivatgeschäften
+
+100
+
+5.2 Erhöhter Liquiditätsbedarf im Zusammenhang mit
+Rating-Schwellenwerten in Finanzierungs- und Derivatgeschäften und anderen Transaktionen
+
+100
+
+23
+
+952.06
+
+Banken und Sparkassen
+
+Abflusskategorien
+
+Abflussrate
+(in Prozent)
+
+5.3 Erhöhter Liquiditätsbedarf aufgrund überschüssiger
+Sicherheiten, die von einer Bank im Zusammenhang mit
+Derivatgeschäften und anderen Transaktionen gehalten
+werden und die von der Gegenpartei vertraglich jederzeit
+zurückgerufen werden können
+
+100
+
+5.4 Erhöhter Liquiditätsbedarf im Zusammenhang mit Sicherheiten für Derivatgeschäfte und anderen Transaktionen, die von der meldepflichtigen Bank vertraglich geschuldet sind
+
+100
+
+5.5 Erhöhter Liquiditätsbedarf im Zusammenhang mit Derivatgeschäften und anderen Transaktionen, die eine Substitution der Sicherheiten durch die Gegenpartei mit Aktiva erlauben, die Nicht-HQLA sind
+
+100
+
+5.6 Erhöhter Liquiditätsbedarf aufgrund von Marktwertveränderungen bei Derivatgeschäften und anderen Transaktionen
+
+100 Prozent des
+grössten Nettomittelabflusses von
+Sicherheiten
+innert 30 Kalendertagen der
+letzten 24 Monate
+oder 100 Prozent
+nach internem
+Modellansatz
+
+5.7 Erhöhter Liquiditätsbedarf aufgrund von Bewertungsänderungen auf für Derivatgeschäfte und andere Transaktionen gestellte Sicherheiten, welche nicht Aktiva der Kategorie 1 sind
+
+20
+
+6.
+
+Verlust von Finanzierungsmöglichkeiten bei forderungsunterlegten Wertpapieren (Asset-Backed Securities, ABS), gedeckten Schuldverschreibungen und
+sonstigen strukturierten Finanzierungsinstrumenten
+(dies gilt für alle innert 30 Kalendertagen fällig werdenden Beträge und zurückgegebenen Vermögenswerte)
+
+100
+
+7.
+
+Verlust von Finanzierungsmöglichkeiten aus forderungsbesicherten Geldmarktpapieren (Asset Backed
+Commercial Papers, ABCP), Zweckgesellschaften
+(Conduits), Wertpapierfinanzierungsvehikeln
+(Securities Investment Vehicles) und anderen ähnlichen Finanzierungsfazilitäten
+
+7.1 Innert 30 Kalendertagen fällig werdende Beträge
+24
+
+100
+
+952.06
+
+Liquiditätsverordnung
+
+Abflusskategorien
+
+Abflussrate
+(in Prozent)
+
+7.2 Andere mögliche Verluste der Finanzierungsmöglichkeit
+
+100
+
+7.3 Eingebettete Optionen in Finanzierungsvereinbarungen,
+die die Rückgabe von Forderungen oder eine potenzielle
+Liquiditätsunterstützung innert 30 Tagen vorsehen
+
+100
+
+8.
+
+Kredit- und Liquiditätsfazilitäten
+
+8.1 Nicht beanspruchte, fest zugesagte Kredit- und Liquiditätsfazilitäten:
+8.1.1 gegenüber Privatkundinnen und Privatkunden und
+Kleinunternehmen
+8.1.2 gegenüber Nicht-Finanzinstituten, Zentralregierungen, Zentralbanken, untergeordneten Gebietskörperschaften und sonstigen öffentlich-rechtlichen
+Körperschaften und multilateralen Entwicklungsbanken
+8.1.2.1 Kreditfazilitäten
+8.1.2.2 Liquiditätsfazilitäten
+8.1.3 gegenüber Banken, die der Aufsicht der FINMA
+oder einer ausländischen LCR-Regulierung unterstehen
+8.1.4 gegenüber allen übrigen Finanzinstituten nach
+Anhang 1 (einschliesslich ausländischer Banken,
+wenn diese keiner ausländischen LCR-Regulierung
+unterstehen, Wertpapierhäuser, Versicherungen,
+Treuhandfirmen sowie Begünstigte)
+8.1.4.1 Kreditfazilitäten
+8.1.4.2 Liquiditätsfazilitäten
+8.1.5 gegenüber der schweizerischen Einlagensicherung
+8.1.6 gegenüber allen anderen juristischen Personen und
+Geschäftskunden einschliesslich mit Finanzinstituten verbundener Gesellschaften
+8.2 Verbindlichkeiten aus unbedingt widerrufbaren, nicht
+beanspruchten und nicht fest zugesagten Kredit- und Liquiditätsfazilitäten
+9.
+
+5
+
+10
+30
+40
+
+40
+100
+50
+100
+
+0
+
+Sonstige Eventualverpflichtungen zur Mittelbereitstellung wie Garantien, Akkreditive, widerrufbare
+Kredit- und Liquiditätsfazilitäten
+
+9.1 Handelsfinanzierung (vergangenheitsbezogener Ansatz)
+
+100 Prozent des
+durchschnittlichen
+Nettomittelabflusses über das ge25
+
+952.06
+
+Abflusskategorien
+
+Banken und Sparkassen
+
+Abflussrate
+(in Prozent)
+
+samte Portfolio
+innert 30 Kalendertagen der
+letzten 24 Monate
+oder 5 Prozent des
+ausstehenden
+Volumens
+9.2 Garantien und Akkreditive, die nicht mit Handelsfinanzierungen zusammenhängen (vergangenheitsbezogener
+Ansatz)
+
+9.3 Nicht vertragliche Verpflichtungen wie:
+9.3.1 Potenzielle Liquiditätsziehungen aus Joint Ventures oder Minderheitsbeteiligungen an Unternehmen
+9.3.2 Potenzielles Ersuchen um Rückkauf von Schuldtiteln der Bank selbst
+9.3.3 Potenzielles Ersuchen um Rückkauf von Schuldtiteln von mit der Bank verbundenen Zweckgesellschaften, Wertpapierfinanzierungsvehikeln und
+von ähnlichen Finanzierungsfazilitäten, welche
+aufgrund ihrer Strukturierung ein Liquiditätsrisiko
+auf die Bank transferieren
+9.3.4 Strukturierte Produkte mit besonderen Liquiditätsanforderungen oder mit der Zusage der Bank, für
+gute Marktgängigkeit zu sorgen. Ausgeschlossen
+sind Produkte, die kein Funding der Bank generieren und liquiditätsneutral reduziert werden können
+9.3.5 Verwaltete Geldmarktfonds, die mit dem Ziel
+bewirtschaftet werden, einen stabilen Wert beizubehalten, wie Constant-Net-Asset-ValueGeldmarktfonds
+9.3.6 Andere nicht vertragliche Verpflichtungen
+
+26
+
+100 Prozent des
+durchschnittlichen
+Nettomittelabflusses über das
+gesamte Portfolio
+innert 30 Kalendertagen der
+letzten 24 Monate
+oder 5 Prozent des
+ausstehenden
+Volumens
+0
+0
+20 Prozent des
+Betrages der nach
+30 Kalendertagen
+an Refinanzierung
+fällig wird
+5 Prozent des
+Emissionsvolumens
+5 Prozent des
+Emissionsvolumens
+0
+
+952.06
+
+Liquiditätsverordnung
+
+Abflusskategorien
+
+Abflussrate
+(in Prozent)
+
+10. Potenzielles Ersuchen um Rückkauf von emittierten
+Schuldtiteln der Bank selbst mit (Rest-)Laufzeiten
+von mehr als 30 Tagen über verbundene Wertpapierhändler oder Market Maker
+
+0
+
+11. Short-Positionen von Kundinnen und Kunden,
+gedeckt durch Sicherheiten anderer Kundinnen und
+Kunden, die nicht HQLA sind
+
+50
+
+12. Short-Positionen der Bank gedeckt durch besicherte
+Finanzierungsgeschäfte
+
+0
+
+13. Sonstige vertragliche Mittelabflüsse innert 30 Tagen
+(wie Abflüsse zur Deckung von ungedeckten Wertpapierfinanzierungen, ungedeckten Short-Positionen,
+Dividenden oder vertraglichen Zinszahlungen)
+
+100
+
+14. Vertragliche Verpflichtungen, Kreditausleihungen zu
+erneuern («Rollover»), wenn diese vertraglichen
+Verpflichtungen nicht bereits in anderen Abflusskategorien erfasst sind:
+14.1 gegenüber Privatkundinnen und Privatkunden, Kleinunternehmen, Nichtfinanzunternehmen und anderen juristischen Personen einschliesslich mit Finanzinstituten
+verbundener Gesellschaften
+
+100 Prozent, wenn
+die Differenz
+zwischen den
+Abflüssen nach
+14.1 und der
+Hälfte der Zuflüsse gemäss Anhang 3, Ziffer 5.1
+und 5.2. positiv
+ist.
+0 Prozent, wenn
+die Differenz
+zwischen den
+Abflüssen nach
+14.1 und der
+Hälfte der Zuflüsse gemäss Anhang 3, Ziffer 5.1
+und 5.2. negativ
+ist.
+
+14.2 gegenüber Finanzinstituten
+
+100
+27
+
+952.06
+
+Abflusskategorien
+
+15. Gruppeninterne Mittelabflüsse
+(nur für Einzelinstitut)
+
+28
+
+Banken und Sparkassen
+
+Abflussrate
+(in Prozent)
+
+100
+
+952.06
+
+Liquiditätsverordnung
+
+Anhang 324
+(Art. 16 Abs. 5)
+
+Mittelzuflüsse und Zuflussraten
+Zuflusskategorien
+
+1.
+
+Zuflussrate
+(in Prozent)
+
+Innert 30 Kalendertagen fällig werdende besicherte
+Finanzierungsgeschäfte, die durch Sicherheiten nach den
+Ziffern 1.11.6 gedeckt sind, und Sicherheitenswaps, wenn
+deren Sicherheiten nicht zur Deckung von Short-Positionen
+verwendet werden
+
+1.1 Sicherheitenswaps, die den Austausch von Aktiva der gleichen
+Kategorie beinhalten und nicht glattgestellt werden
+
+0
+
+1.2 Sicherheitenswaps, die den Austausch von Aktiva der Kategorie 2a gegen Aktiva der Kategorie 2b beinhalten
+
+35
+
+1.3 Besicherte Finanzierungsgeschäfte, die durch Aktiva der Kategorie 2b besichert sind, und Sicherheitenswaps, die den Austausch
+von Aktiva der Kategorie 1 gegen Aktiva der Kategorie 2b oder
+den Austausch von Aktiva der Kategorie 2b gegen Nicht-HQLA
+beinhalten
+
+50
+
+1.4 Durch Sicherheiten, die Nicht-HQLA sind, gedeckte Margenkredite
+
+50
+
+1.5 Sicherheitenswaps, die den Austausch von Aktiva der Kategorie 2a gegen Nicht-HQLA beinhalten
+
+85
+
+1.6 Alle übrigen besicherten Finanzierungsgeschäfte, die durch NichtHQLA besichert sind, und Sicherheitenswaps, die den Austausch
+von Kategorie 1 Aktiva gegen Nicht-HQLA beinhalten
+
+100
+
+2.
+
+Innert 30 Kalendertagen fällig werdende, besicherte Finanzierungsgeschäfte, Margenkredite und Sicherheitenswaps, wenn
+die Sicherheiten zur Deckung von Short Positionen verwendet
+werden
+
+0
+
+3.
+
+Der berichtenden Bank gewährte Kredit- und Liquiditätsfazilitäten
+
+0
+
+4.
+
+Operative Einlagen bei anderen Finanzinstituten (einschliesslich Einlagen beim Zentralinstitut eines Finanzverbundes)
+
+0
+
+24
+
+Eingefügt durch Ziff. II der V vom 25. Juni 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 2321).
+
+29
+
+952.06
+
+Banken und Sparkassen
+
+Zuflusskategorien
+
+5.
+
+Zuflussrate
+(in Prozent)
+
+Sonstige Zuflüsse nach Gegenpartei
+
+5.1 Forderungen gegenüber Privatkundinnen und Privatkunden und
+Kleinunternehmen
+
+50
+
+5.2 Forderungen gegenüber Nicht-Finanzinstituten und allen anderen
+juristischen Personen aus anderen Geschäften als den in den obigen Zuflusskategorien aufgeführten
+
+50
+
+5.3 Forderungen gegenüber Finanzinstituten und Zentralbanken aus
+anderen Geschäften als den in den obigen Zuflusskategorien aufgeführten
+
+100
+
+6.
+
+Sonstige vertragliche Mittelzuflüsse
+
+6.1 Nettomittelzufluss aus Derivatgeschäften
+6.2 Vertragliche Zuflüsse aus innert 30 Kalendertagen fällig werdenden Wertpapieren, die nicht HQLA sind und die an keiner anderen
+Stelle bereits berücksichtigt wurden
+
+100
+100
+
+6.3 Vertraglich vereinbarte, unwiderrufliche und nicht bereits an
+anderer Stelle berücksichtigte Mittelzuflüsse innert der nächsten
+30 Tage
+
+100
+
+7.
+
+100
+
+30
+
+Gruppeninterne Mittelzuflüsse (nur für Einzelinstitut)
