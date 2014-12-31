@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1952/1021_1046_1050"
 title: "Loi fédérale du 25 septembre 1952 sur les allocations pour perte de gain (Loi sur les allocations pour perte de gain, LAPG)"
 short: "LAPG"
 lang: "fr"
-version: "2012-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/1021_1046_1050/20121001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1952-1021_1046_1050-20121001-fr-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/1021_1046_1050/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1952-1021_1046_1050-20150101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ en cas de service et de maternité
 834.1
 
 (Loi sur les allocations pour perte de gain, LAPG)1
-du 25 septembre 1952 (Etat le 1er octobre 2012)
+du 25 septembre 1952 (Etat le 1er janvier 2015)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 59, al. 42, 61, al. 43, 116, al. 3 et 4, 1224 et 1235 de la Constitution6,7
@@ -133,9 +133,9 @@ en vigueur depuis le 1er oct. 2012 (RO 2012 3953; FF 2009 7401).
 Abrogés par le ch. 1 de la LF du 3 oct. 2003, avec effet au 1er juil. 2005 (RO 2005 1429;
 FF 2002 6998, 2003 1032 2595).
 
-834.1
+L sur les allocations pour perte de gain
 
-Loi fédérale
+834.1
 
 II. Les diverses sortes d’allocations
 Art. 422
@@ -181,7 +181,8 @@ Allocation d’exploitation
 
 salariée un revenu supérieur à celui de leur activité indépendante, les personnes qui
 font du service et qui dirigent une entreprise en qualité de propriétaires, de fermiers
-ou d’usufruitiers, ou qui participent activement à la direction d’une entreprise comme associés d’une société en nom collectif, associés indéfiniment responsables
+ou d’usufruitiers, ou qui participent activement à la direction d’une entreprise
+comme associés d’une société en nom collectif, associés indéfiniment responsables
 22
 23
 24
@@ -265,11 +266,11 @@ Nouvelle teneur selon le ch. 1 de la LF du 3 oct. 2003, en vigueur depuis le 1er
 Nouvelle teneur selon le ch. 1 de la LF du 3 oct. 2003, en vigueur depuis le 1er juil. 2005
 (RO 2005 1429; FF 2002 6998, 2003 1032 2595).
 
-834.1
-
-Loi fédérale
+L sur les allocations pour perte de gain
 
 Art. 1131
+
+834.1
 
 Calcul de l’allocation
 
@@ -348,10 +349,11 @@ c.
 
 70 %, pour les personnes qui ont plus d’un enfant.
 
-2 Pour les personnes en service long et qui accomplissent une formation pour attein-
+2 Pour les personnes en service long et qui accomplissent une formation pour at-
 
-dre un grade supérieur, l’allocation journalière totale pendant cette formation et les
-jours de service restants ne peut être inférieure aux taux suivants du montant maximal prévu à l’art. 16a:
+teindre un grade supérieur, l’allocation journalière totale pendant cette formation et
+les jours de service restants ne peut être inférieure aux taux suivants du montant
+maximal prévu à l’art. 16a:
 a.
 
 37 %, si elles n’ont pas d’enfant;
@@ -409,15 +411,15 @@ une modification d’au moins 12 %.
 
 Introduit par le ch. I de la LF du 3 oct. 1975, en vigueur depuis le 1er janv. 1976
 (RO 1976 57; FF 1975 I 1209).
-Nouveau montant selon art. 7 al. 1 de l’O 11 du 24 sept. 2010 sur les adaptations à
-l’évolution des salaires et des prix dans le régime de l’AVS, de l’AI et des APG, en
-vigueur depuis le 1er janv. 2011 (RO 2010 4577).
+Montant selon art. 7 al. 1 de l’O 15 du 15 oct. 2014 sur les adaptations à l’évolution des
+salaires et des prix dans le régime de l’AVS, de l’AI et des APG, en vigueur depuis le
+1er janv. 2015 (RO 2014 3335).
 Nouvelle teneur selon le ch. 1 de la LF du 3 oct. 2003, en vigueur depuis le 1er juil. 2005
 (RO 2005 1429; FF 2002 6998, 2003 1032 2595).
 
-834.1
+L sur les allocations pour perte de gain
 
-Loi fédérale
+834.1
 
 IIIa.41 L’allocation de maternité
 Art. 16b
@@ -576,18 +578,18 @@ d’adoption et prélever, pour le financement de ces prestations, des cotisatio
 
 8
 
-Nouveau montant selon art. 7 al. 2 de l’O 11 du 24 sept. 2010 sur les adaptations à
-l’évolution des salaires et des prix dans le régime de l’AVS, de l’AI et des APG, en
-vigueur depuis le 1er janv. 2011 (RO 2010 4577).
+Montant selon art. 7 al. 2 de l’O 15 du 15 oct. 2014 sur les adaptations à l’évolution des
+salaires et des prix dans le régime de l’AVS, de l’AI et des APG, en vigueur depuis le
+1er janv. 2015 (RO 2014 3335).
 RS 831.20
 RS 832.10
 RS 832.20
 RS 833.1
 RS 837.0
 
-834.1
+L sur les allocations pour perte de gain
 
-Loi fédérale
+834.1
 
 IV. Dispositions diverses
 Art. 17
@@ -610,7 +612,7 @@ l’employeur qui paie à l’ayant droit un salaire pendant la période du droi
 
 procédure. Il peut édicter des prescriptions sur le règlement des litiges relatifs à la
 compétence territoriale et déroger à l’art. 35 LPGA52.53
-Art 18
+Art. 18
 
 Fixation de l’allocation
 
@@ -707,9 +709,9 @@ Art. 2062
 
 Prescription et compensation
 
-1 En dérogation à l’art. 24 LPGA63, le droit aux allocations non versées aux person-
+1 En dérogation à l’art. 24 LPGA63, le droit aux allocations non versées aux per-
 
-nes qui font du service s’éteint cinq ans après la fin du service donnant droit aux
+sonnes qui font du service s’éteint cinq ans après la fin du service donnant droit aux
 allocations, et le paiement des allocations de maternité non versées cinq ans après la
 fin de la période visée à l’art. 16d.
 2 Les créances découlant de la présente loi, de la LAVS64 et de la loi fédérale du
@@ -739,9 +741,7 @@ RS 830.1
 RS 831.10
 RS 836.1
 
-834.1
-
-Loi fédérale
+L sur les allocations pour perte de gain
 
 Chapitre 2
 
@@ -750,6 +750,8 @@ L’organisation
 Art. 21
 
 Organes et dispositions applicables
+
+834.1
 
 1 L’application de la présente loi incombe aux organes de l’assurance-vieillesse et
 
@@ -888,12 +890,10 @@ FF 1991 II 181 888, 1994 V 897, 1999 4168).
 RS 830.1
 RS 831.10
 Nouvelle teneur selon le ch. 113 de l’annexe à la loi du 17 juin 2005 sur le TAF, en
-vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
+vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
 RS 831.10
 
-834.1
-
-Loi fédérale
+L sur les allocations pour perte de gain
 
 Chapitre 4
 
@@ -902,6 +902,8 @@ Le financement
 Art. 2687
 
 Principe
+
+834.1
 
 Les prestations prévues par la présente loi sont couvertes par:
 a.
@@ -928,15 +930,14 @@ l’art. 2 LAVS.91
 sations. Le Conseil fédéral en établit le montant en tenant compte de l’art. 28. La
 cotisation perçue sur le revenu d’une activité lucrative ne peut dépasser 0,5 %. Les
 assurés n’exerçant aucune activité lucrative paient une cotisation en fonction de leur
-condition sociale. La cotisation minimale ne peut être supérieure à 23 francs par an.
-La cotisation maximale correspond à 50 fois la cotisation minimale. Les cotisations
-de ces assurés et les cotisations calculées selon le barème dégressif sont échelonnées
-de la même manière que les cotisations dues à l’assurance-vieillesse et survivants.
-En l’occurrence, il y a lieu de maintenir le rapport entre le taux en pour cent mentionné ci-dessus et le taux de cotisation non réduit fixé à l’art. 8, al. 1, LAVS.
-L’art. 9bis LAVS est applicable par analogie.92
+condition sociale. La cotisation minimale ne peut être supérieure à 23 francs par
+an92. La cotisation maximale correspond à 50 fois la cotisation minimale. Les cotisations de ces assurés et les cotisations calculées selon le barème dégressif sont échelonnées de la même manière que les cotisations dues à l’assurance-vieillesse et
+survivants. En l’occurrence, il y a lieu de maintenir le rapport entre le taux en pour
+cent mentionné ci-dessus et le taux de cotisation non réduit fixé à l’art. 8, al. 1,
+LAVS. L’art. 9bis LAVS est applicable par analogie.93
 3 Les cotisations sont perçues sous la forme d’un supplément aux cotisations de l’as-
 
-surance-vieillesse et survivants. Les art. 11 et 14 à 16 LAVS, y compris les dérogations à la LPGA93, sont applicables par analogie.94 95
+surance-vieillesse et survivants. Les art. 11 et 14 à 16 LAVS, y compris les dérogations à la LPGA94, sont applicables par analogie.95 96
 
 87
 88
@@ -944,10 +945,12 @@ surance-vieillesse et survivants. Les art. 11 et 14 à 16 LAVS, y compris les d�
 90
 91
 92
+
 93
 94
-
 95
+
+96
 
 Nouvelle teneur selon le ch. I de la LF du 6 mars 1959 en vigueur depuis le 1er janv. 1960
 (RO 1959 589; FF 1958 II 1349).
@@ -957,6 +960,9 @@ Nouvelle teneur selon le ch. I de la LF du 6 mars 1959 en vigueur depuis le 1er 
 RS 831.10
 Nouvelle teneur selon le ch. 6 de l’annexe à la LF du 17 juin 2011 (Amélioration de la
 mise en oeuvre), en vigueur depuis le 1er janv. 2012 (RO 2011 4745; FF 2011 519).
+La cotisation minimale des assurés n’exerçant aucune activité lucrative, prévue à l’art. 27,
+al. 2, LAPG, est inchangée et s’élève à 23 francs par an (voir RO 2014 3335, art. 9, en
+vigueur du 1er janv. 2015 au 31 déc. 2015).
 Nouvelle teneur selon le ch. 6 de l’annexe à la LF du 17 juin 2011 (Amélioration de la
 mise en oeuvre), en vigueur depuis le 1er janv. 2012 (RO 2011 4745; FF 2011 519).
 RS 830.1
@@ -969,7 +975,7 @@ depuis le 1er janv. 1969 (RO 1969 120; FF 1968 I 627).
 13
 
 834.1
-Art. 2896
+Art. 2897
 
 Allocations pour perte de gain
 
@@ -987,33 +993,33 @@ faire l’objet d’une comptabilité et d’un bilan séparés.
 inférieurs à 50 % des dépenses annuelles.
 4 Le fonds est administré par les mêmes organes que le Fonds de compensation de
 
-l’assurance-vieillesse et survivants. L’art. 110 LAVS97 est applicable par analogie.
+l’assurance-vieillesse et survivants. L’art. 110 LAVS98 est applicable par analogie.
 
-Chapitre 598 Relation avec le droit européen
-Art. 28a99
+Chapitre 599 Relation avec le droit européen
+Art. 28a100
 1 Sont
 
 également applicables aux personnes visées à l’art. 2 du Règlement
-no 1408/71100 en ce qui concerne les prestations prévues à l’art. 4 dudit règlement
+no 1408/71101 en ce qui concerne les prestations prévues à l’art. 4 dudit règlement
 tant qu’elles sont comprises dans le champ d’application matériel de la présente loi:
-a.101 l’Accord du 21 juin 1999 entre, d’une part, la Confédération suisse et,
+a.102 l’Accord du 21 juin 1999 entre, d’une part, la Confédération suisse et,
 d’autre part, la Communauté européenne et ses Etats membres sur la libre
-circulation des personnes (accord sur la libre circulation des personnes)102
-dans la version des protocoles du 26 octobre 2004103 et du 27 mai 2008104
+circulation des personnes (accord sur la libre circulation des personnes)103
+dans la version des protocoles du 26 octobre 2004104 et du 27 mai 2008105
 relatifs à l’extension de l’accord sur la libre circulation des personnes
 
-96
 97
 98
 99
-
 100
 
 101
 
 102
+
 103
 104
+105
 
 14
 
@@ -1038,12 +1044,13 @@ RS 0.142.112.681
 RO 2006 995
 RS 0.142.112.681.1
 
+L sur les allocations pour perte de gain
+
 834.1
 
-Loi fédérale
-
-aux nouveaux Etats membres de la CE, son annexe II et les règlementsnos 1408/71 et 574/72105 dans leur version adaptée;
-b.106 la Convention du 4 janvier 1960 instituant l’Association européenne de libre-échange107 dans la version de l’Accord du 21 juin 2001 amendant la
+aux nouveaux Etats membres de la CE, son annexe II et les règlementsnos 1408/71 et 574/72106 dans leur version adaptée;
+b.107 la Convention du 4 janvier 1960 instituant l’Association européenne de
+libre-échange108 dans la version de l’Accord du 21 juin 2001 amendant la
 Convention, son annexe K, l’appendice 2 de l’annexe K et les règlements
 nos 1408/71 et 574/72 dans leur version adaptée.
 2 Lorsque les expressions «Etats membres de la Communauté européenne» et «Etats
@@ -1051,41 +1058,41 @@ nos 1408/71 et 574/72 dans leur version adaptée.
 de la Communauté européenne» figurent dans la présente loi, elles désignent les
 Etats auxquels s’applique l’accord cité à l’al. 1, let. a.
 
-Chapitre 6108
-Art. 29109
+Chapitre 6109
+Art. 29110
 
 Dispositions finales et transitoires
 Dispositions applicables
 
-Les dispositions de la LAVS110 concernant le traitement de données personnelles,
+Les dispositions de la LAVS111 concernant le traitement de données personnelles,
 l’effet suspensif et la prise en charge des frais et taxes postales sont applicables par
 analogie.
-Art. 29a111
+Art. 29a112
 
 Communication de données
 
 1 Dans la mesure où aucun intérêt privé prépondérant ne s’y oppose, des données
 
 peuvent être communiquées dans des cas d’espèce et sur demande écrite et motivée,
-en dérogation à l’art. 33 LPGA112, aux autorités chargées d’appliquer la loi fédérale
-du 12 juin 1959 sur l’exemption de l’obligation de servir113, conformément à
+en dérogation à l’art. 33 LPGA113, aux autorités chargées d’appliquer la loi fédérale
+du 12 juin 1959 sur l’exemption de l’obligation de servir114, conformément à
 l’art. 24 de ladite loi.
-2 Au surplus, l’art. 50a LAVS114, y compris ses dérogations à la LPGA, est applica-
+2 Au surplus, l’art. 50a LAVS115, y compris ses dérogations à la LPGA, est applica-
 
 ble par analogie.
 
-105
-
 106
+
 107
 108
 109
 110
 111
-
 112
+
 113
 114
+115
 
 R (CEE) no 574/72 du Conseil du 21 mars 1972 fixant les modalités d’application du
 R (CEE) 1408/71 relatif à l’application des régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non salariés et aux membres de leur famille qui se déplacent à
@@ -1110,9 +1117,9 @@ RS 831.10
 
 Allocations pour perte de gain
 
-Art. 30115
-Art. 31116
-Art. 32117
+Art. 30116
+Art. 31117
+Art. 32118
 Art. 33
 
 Adaptation des décrets cantonaux et des règlements des caisses
@@ -1124,11 +1131,11 @@ Art. 34
 Entrée en vigueur et exécution
 
 1 La présente loi entre en vigueur le 1er janvier 1953.
-2 …118
+2 …119
 3 Le Conseil fédéral est chargé de l’exécution de la présente loi; il édictera les dispositions nécessaires.
 
-Dispositions finales de la modification du 20 mars 1981119
-Dispositions finales de la modification du 3 octobre 2003120
+Dispositions finales de la modification du 20 mars 1981120
+Dispositions finales de la modification du 3 octobre 2003121
 1. Allocations aux personnes faisant du service
 1 Les nouvelles dispositions s’appliquent à tous les services accomplis après l’entrée
 
@@ -1139,13 +1146,13 @@ termine qu’après l’entrée en vigueur de la présente modification, seuls l
 taux des allocations sont applicables. La période décomptée par le comptable est
 déterminante.
 
-115
 116
 117
 118
 119
-
 120
+
+121
 
 16
 
@@ -1162,7 +1169,7 @@ RO 1982 1676 annexe ch. 3; FF 1976 III 143. Abrogées par le ch. II 45 de la LF 
 1er août 2008 (RO 2008 3437; FF 2007 5789).
 RO 2005 1429; FF 2002 6998, 2003 1032 2595
 
-Loi fédérale
+L sur les allocations pour perte de gain
 
 834.1
 

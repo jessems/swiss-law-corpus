@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1952/1021_1046_1050"
 title: "Legge federale del 25 settembre 1952 sulle indennità di perdita di guadagno (Legge sulle indennità di perdita di guadagno, LIPG)"
 short: "LIPG"
 lang: "it"
-version: "2012-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/1021_1046_1050/20121001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1952-1021_1046_1050-20121001-it-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/1021_1046_1050/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1952-1021_1046_1050-20150101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,11 +18,11 @@ per chi presta servizio e in caso di maternità
 
 (Legge sulle indennità di perdita di guadagno)
 (LIPG)1
-del 25 settembre 1952 (Stato 1° ottobre 2012)
+del 25 settembre 1952 (Stato 1° gennaio 2015)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 59 capoverso 42, 61 capoverso 43, 116 capoversi 3 e 4, 1224 e 1235
-della Costituzione federale6 (Cost.); 7
+della Costituzione federale6 (Cost.);7
 visto il messaggio del Consiglio federale del 23 ottobre 1951,
 decreta:
 
@@ -130,9 +130,9 @@ vigore dal 1° ott. 2012 (RU 2012 3953; FF 2009 7113).
 Abrogati dal n. I della LF del 3 ott. 2003, con effetto dal 1° lug. 2005 (RU 2005 1429;
 FF 2002 6713, 2003 1014 2529).
 
-834.1
+L sulle indennità di perdita di guadagno
 
-LF
+834.1
 
 II. Specie delle indennità
 Art. 421
@@ -263,11 +263,11 @@ FF 2002 6713, 2003 1014 2529).
 Nuovo testo giusta il n. I della LF del 3 ott. 2003, in vigore dal 1° lug. 2005 (RU 2005 1429;
 FF 2002 6713, 2003 1014 2529).
 
-834.1
-
-LF
+L sulle indennità di perdita di guadagno
 
 Art. 1130
+
+834.1
 
 Calcolo dell’indennità
 
@@ -396,7 +396,7 @@ Art. 16a37
 
 Indennità totale massima
 
-1 L’indennità totale massima ammonta a 24538 franchi al giorno.39
+1 L’indennità totale massima ammonta a 245 franchi38 al giorno.39
 2 Ad intervalli di almeno due anni, il Consiglio federale può adeguare l’indennità
 totale massima all’evoluzione dei salari per l’inizio dell’anno, se il livello salariale
 determinante per l’ultimo adeguamento si è nel frattempo modificato di almeno il
@@ -410,14 +410,14 @@ determinante per l’ultimo adeguamento si è nel frattempo modificato di almeno
 
 Introdotto dal n. I della LF del 3 ott. 1975, in vigore dal 1° gen. 1976 (RU 1976 57;
 FF 1975 I 1195).
-Indennità giusta l’art. 7 cpv. 1 dell’O 11 del 24 set. 2010 sugli adeguamenti all’evoluzione
-dei prezzi e dei salari nell’AVS/AI/IPG, in vigore dal 1° gen. 2011 (RU 2010 4577).
+Indennità giusta l’art. 7 cpv. 1 dell’O 15 del 15 ott. 2014 sugli adeguamenti all’evoluzione
+dei prezzi e dei salari nell’AVS/AI/IPG, in vigore dal 1° gen. 2015 (RU 2014 3335).
 Nuovo testo giusta il n. I della LF del 3 ott. 2003, in vigore dal 1° lug. 2005 (RU 2005 1429;
 FF 2002 6713, 2003 1014 2529).
 
-834.1
+L sulle indennità di perdita di guadagno
 
-LF
+834.1
 
 IIIa.40 Indennità in caso di maternità
 Art. 16b
@@ -501,7 +501,7 @@ Art. 16f
 
 Importo massimo
 
-1 L’indennità di maternità ammonta al massimo a 19644 franchi al giorno. L’artico-
+1 L’indennità di maternità ammonta al massimo a 196 franchi44 al giorno. L’artico-
 
 lo 16a capoverso 2 è applicabile per analogia.
 2 L’indennità di maternità è ridotta nella misura in cui supera l’importo massimo
@@ -574,17 +574,17 @@ più elevata o di durata maggiore nonché un’indennità di adozione e prelevar
 
 8
 
-Indennità giusta l’art. 7 cpv. 2 dell’O 11 del 24 set. 2010 sugli adeguamenti all’evoluzione
-dei prezzi e dei salari nell’AVS/AI/IPG, in vigore dal 1° gen. 2011 (RU 2010 4577).
+Indennità giusta l’art. 7 cpv. 2 dell’O 15 del 15 ott. 2014 sugli adeguamenti all’evoluzione
+dei prezzi e dei salari nell’AVS/AI/IPG, in vigore dal 1° gen. 2015 (RU 2014 3335).
 RS 831.20
 RS 832.10
 RS 832.20
 RS 833.1
 RS 837.0
 
-834.1
+L sulle indennità di perdita di guadagno
 
-LF
+834.1
 
 IV. Disposizioni varie
 Art. 17
@@ -744,9 +744,9 @@ RS 830.1
 RS 831.10
 RS 836.1
 
-834.1
+L sulle indennità di perdita di guadagno
 
-LF
+834.1
 
 Capo secondo: Organizzazione
 Art. 21
@@ -842,12 +842,12 @@ Particolarità concernenti il contenzioso
 
 cantonali di compensazione sono giudicati dal tribunale delle assicurazioni del luogo
 della cassa di compensazione.
-2 In deroga all’articolo 58 capoverso 2 LPGA , i ricorsi di persone all’estero sono
+2 In deroga all’articolo 58 capoverso 2 LPGA, i ricorsi di persone all’estero sono
+
 giudicati dal Tribunale amministrativo federale. Il Consiglio federale può prevedere
 che tale competenza sia attribuita al tribunale delle assicurazioni del Cantone in cui ha
 domicilio o sede il datore di lavoro dell’assicurato. L’articolo 85bis capoversi 2 e 3
 LAVS83 è applicabile per analogia.84
-
 Art. 25
 
 Disposizioni penali
@@ -890,12 +890,12 @@ delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 
 RS 830.1
 RS 831.10
 Nuovo testo giusta il n. 113 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
 RS 831.10
 
-834.1
+L sulle indennità di perdita di guadagno
 
-LF
+834.1
 
 Capo quarto: Finanziamento
 Art. 2686
@@ -927,13 +927,14 @@ sull’AVS. Il Consiglio federale stabilisce l’ammontare dei contributi tenend
 dell’articolo 28. Il contributo sul reddito di un’attività lucrativa non può tuttavia
 eccedere lo 0,5 per cento. Gli assicurati che non esercitano un’attività lucrativa
 pagano un contributo secondo le loro condizioni sociali. Il contributo minimo non può
-eccedere 23 franchi all’anno. Il contributo massimo corrisponde a 50 volte il contributo minimo. I contributi di questi assicurati e i contributi calcolati secondo la tavola
-scalare sono graduati nello stesso modo dei contributi dell’assicurazione per la
+eccedere 23 franchi all’anno 91 . Il contributo massimo corrisponde a 50 volte il
+contributo minimo. I contributi di questi assicurati e i contributi calcolati secondo la
+tavola scalare sono graduati nello stesso modo dei contributi dell’assicurazione per la
 vecchiaia e per i superstiti. In tale ambito è mantenuto il rapporto tra la percentuale
 summenzionata e il tasso non ridotto di contribuzione giusta l’articolo 8 capoverso 1
-della legge sull’AVS. L’articolo 9bis della legge sull’AVS è applicabile per analogia.91
-3 I contributi sono prelevati quali supplementi a quelli dell’assicurazione per la vecchiaia e per i superstiti. Gli articoli 11 e 14–16 della legge sull’AVS92 sono applicabili
-per analogia, comprese le deroghe alla LPGA93 che vi figurano.94
+della legge sull’AVS. L’articolo 9bis della legge sull’AVS è applicabile per analogia.92
+3 I contributi sono prelevati quali supplementi a quelli dell’assicurazione per la vecchiaia e per i superstiti. Gli articoli 11 e 14–16 della legge sull’AVS93 sono applicabili
+per analogia, comprese le deroghe alla LPGA94 che vi figurano.95
 
 86
 87
@@ -944,6 +945,7 @@ per analogia, comprese le deroghe alla LPGA93 che vi figurano.94
 92
 93
 94
+95
 
 Nuovo testo giusta il n. I della LF del 6 mar. 1959, in vigore dal 1° gen. 1960 (RU 1959 565;
 FF 1958 975).
@@ -953,6 +955,8 @@ FF 1958 975).
 RS 831.10
 Nuovo testo giusta il n. 6 dell’all. alla LF del 17 giu. 2011 (Miglioramento dell’esecuzione),
 in vigore dal 1° gen. 2012 (RU 2011 4745; FF 2011 497).
+Fino al 31 dic. 2015 il contributo minimo delle persone senza attività lucrativa rimane
+fissato a 23 franchi (RU 2014 3335).
 Nuovo testo giusta il n. 6 dell’all. alla LF del 17 giu. 2011 (Miglioramento dell’esecuzione),
 in vigore dal 1° gen. 2012 (RU 2011 4745; FF 2011 497).
 RS 831.10
@@ -965,7 +969,7 @@ parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2
 13
 
 834.1
-Art. 2895
+Art. 2896
 
 Indennità per perdita di guadagno
 
@@ -984,58 +988,44 @@ scendere sotto un importo pari al 50 per cento delle uscite di un anno.
 4 Il Fondo di compensazione dell’ordinamento delle indennità per perdita di guadagno
 
 è amministrato dagli stessi organi che amministrano il Fondo di compensazione
-dell’assicurazione per la vecchiaia e per i superstiti. L’articolo 110 LAVS96 si applica
+dell’assicurazione per la vecchiaia e per i superstiti. L’articolo 110 LAVS97 si applica
 per analogia.
 
-Capo quinto:97 Rapporto con il diritto europeo
-Art. 28a98
-1 Per le persone designate nell’articolo 2 del regolamento n. 1408/7199 e in relazione
+Capo quinto:98 Rapporto con il diritto europeo
+Art. 28a99
+1 Per le persone designate nell’articolo 2 del regolamento n. 1408/71100 e in relazione
 
 con le prestazioni previste nell’articolo 4 di questo regolamento, purché siano comprese nel campo d’applicazione della presente legge, sono applicabili anche:
-a.100 l’Accordo del 21 giugno 1999101 tra la Confederazione Svizzera, da una parte,
-e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone, nella versione dei Protocolli del 26 ottobre 2004102 e
-del 27 maggio 2008 103 relativi all’estensione dell’Accordo ai nuovi Stati
 
-95
 96
-97
-98
-
-99
-
-100
-
-101
-102
-103
-
-14
 
 Nuovo testo giusta il n. 2 dell’all. alla LF del 13 giu. 2010 sul risanamento
 dell’assicurazione invalidità, in vigore dal 1° gen. 2011 (RU 2010 3835; FF 2005 3989).
+97
 RS 831.10
+98
 Introdotto dal il n. I della LF del 3 ott. 2003, in vigore dal 1° lug. 2005 (RU 2005 1429;
 FF 2002 6713, 2003 1014 2529).
+99
 Nuovo testo giusta l’art. 2 n. 13 del DF del 17 dic. 2004 (estensione dell’Acc. sulla libera
 circolazione delle persone ai nuovi Stati membri della CE e misure collaterali), in vigore
 dal 1° apr. 2006 (RU 2006 979; FF 2004 5203 5863).
-R (CEE) n. 1408/71 del Consiglio, del 14 giu. 1971, relativo all’applicazione dei regimi di
+100 R (CEE) n. 1408/71 del Consiglio, del 14 giu. 1971, relativo all’applicazione dei regimi di
 sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari che si
 spostano all’interno della Comunità; nella versione in vigore dell’Acc. sulla libera circolazione delle persone (RS 0.831.109.268.1), risp. dell’Acc. AELS riveduto.
-Nuovo testo giusta l’art. 3 n. 8 del DF del 13 giu. 2008 (rinnovo dell’Acc. sulla libera
-circolazione delle persone ed estensione alla Bulgaria e alla Romania), in vigore dal
-1° giu. 2009 (RU 2009 2411; FF 2008 1823).
-RS 0.142.112.681
-RU 2006 995
-RS 0.142.112.681.1
+
+14
+
+L sulle indennità di perdita di guadagno
 
 834.1
 
-LF
-
+a.101 l’Accordo del 21 giugno 1999102 tra la Confederazione Svizzera, da una parte,
+e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone, nella versione dei Protocolli del 26 ottobre 2004103 e
+del 27 maggio 2008 104 relativi all’estensione dell’Accordo ai nuovi Stati
 membri della Comunità europea, il suo allegato II e i regolamenti n. 1408/71 e
-n. 574/72104 nella loro versione aggiornata;
-b.105 la Convenzione del 4 gennaio 1960106 istitutiva dell’Associazione europea di
+n. 574/72105 nella loro versione aggiornata;
+b.106 la Convenzione del 4 gennaio 1960107 istitutiva dell’Associazione europea di
 libero scambio nella versione dell’Accordo del 21 giugno 2001 che emenda la
 Convenzione, il suo allegato K, l’appendice 2 dell’allegato K e i regolamenti
 n. 1408/71 e n. 574/72 nella loro versione aggiornata.
@@ -1043,40 +1033,45 @@ n. 1408/71 e n. 574/72 nella loro versione aggiornata.
 
 membri della Comunità europea», questa espressione è riferita agli Stati cui è applicabile l’Accordo di cui al capoverso 1 lettera a.
 
-Capo sesto: Disposizioni finali e transitorie107
-Art. 29108
+Capo sesto: Disposizioni finali e transitorie108
+Art. 29109
 
 Disposizioni applicabili
 
-Le disposizioni della legge sull’AVS109 concernenti il trattamento di dati personali,
+Le disposizioni della legge sull’AVS110 concernenti il trattamento di dati personali,
 l’effetto sospensivo, l’assunzione delle spese e le tasse postali sono applicabili per
 analogia.
-Art. 29a110
+Art. 29a111
 
 Comunicazione di dati
 
 1 Purché nessun interesse privato preponderante vi si opponga, in singoli casi e su
 
 richiesta scritta e motivata, i dati possono essere comunicati, in deroga all’articolo 33
-LPGA111, alle autorità incaricate di applicare la legge federale del 12 giugno 1959112
-sulla tassa d’esenzione dall’obbligo militare, conformemente all’articolo 24 di tale
-legge.
-2 Per il resto è applicabile per analogia l’articolo 50a della legge sull’AVS113, incluse
-le deroghe alla LPGA.
+LPGA112, alle autorità incaricate di applicare la legge federale del 12 giugno 1959113
+101
 
+102
+103
 104
-
 105
+
 106
 107
 108
 109
 110
-
 111
+
 112
 113
 
+Nuovo testo giusta l’art. 3 n. 8 del DF del 13 giu. 2008 (rinnovo dell’Acc. sulla libera
+circolazione delle persone ed estensione alla Bulgaria e alla Romania), in vigore dal
+1° giu. 2009 (RU 2009 2411; FF 2008 1823).
+RS 0.142.112.681
+RU 2006 995
+RS 0.142.112.681.1
 R (CEE) n. 574/72 del Consiglio, del 21 mar. 1972, che stabilisce le modalità di applicazione del regolamento (CEE) n. 1408/71 relativo all’applicazione dei regimi di sicurezza
 sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari che si spostano
 all’interno della Comunità; nella versione in vigore dell’Acc. sulla libera circolazione delle
@@ -1092,7 +1087,6 @@ testo giusta il n. I dell’O dell’AF del 21 giu. 2002, in vigore dal 1° gen.
 (RU 2002 3453; FF 2002 715).
 RS 830.1
 RS 661
-RS 831.10
 
 15
 
@@ -1100,9 +1094,14 @@ RS 831.10
 
 Indennità per perdita di guadagno
 
-Art. 30114
-Art. 31115
-Art. 32116
+sulla tassa d’esenzione dall’obbligo militare, conformemente all’articolo 24 di tale
+legge.
+2 Per il resto è applicabile per analogia l’articolo 50a della legge sull’AVS114, incluse
+le deroghe alla LPGA.
+
+Art. 30115
+Art. 31116
+Art. 32117
 Art. 33
 
 Adattamento dei decreti cantonali e dei regolamenti delle casse
@@ -1114,34 +1113,29 @@ Art. 34
 Entrata in vigore ed esecuzione
 
 1 La presente legge entra in vigore il 1° gennaio 1953.
-2 …117
+2 …118
 3 Il Consiglio federale è incaricato di eseguire la presente legge ed emana le dispo-
 
 sizioni necessarie.
 
-Disposizione finale della modifica del 20 marzo 1981118
-Disposizioni finali della modifica del 3 ottobre 2003119
+Disposizione finale della modifica del 20 marzo 1981119
+Disposizioni finali della modifica del 3 ottobre 2003120
 1. Indennità per chi presta servizio
 1 Le nuove disposizioni si applicano a tutti i servizi prestati dopo l’entrata in vigore
 della presente modifica.
-2 Se il servizio attestato sul questionario inizia prima dell’entrata in vigore della
-presente modifica e termina successivamente, si applicano esclusivamente le nuove
-aliquote delle indennità. È determinante il periodo di servizio attestato dal contabile.
 
-2. Indennità in caso di maternità
-
-Le nuove disposizioni si applicano anche nei casi in cui il parto avviene durante i 98
-giorni precedenti l’entrata in vigore della presente modifica. In questi casi tuttavia le
 114
 115
 116
 117
 118
-
 119
+
+120
 
 16
 
+RS 831.10
 Abrogato dal n. I della LF del 18 dic. 1968, con effetto dal 1° gen. 1969 (RU 1969 319; FF
 1968 II 109).
 Abrogato dal n. II 45 della LF del 20 mar. 2008 concernente l’aggiornamento formale del
@@ -1155,10 +1149,18 @@ concernente l’aggiornamento formale del diritto federale, con effetto dal 1° 
 (RU 2008 3437; FF 2007 5575).
 RU 2005 1429; FF 2002 6998, 2003 1032 2595
 
-LF
+L sulle indennità di perdita di guadagno
 
 834.1
 
+2 Se il servizio attestato sul questionario inizia prima dell’entrata in vigore della
+presente modifica e termina successivamente, si applicano esclusivamente le nuove
+aliquote delle indennità. È determinante il periodo di servizio attestato dal contabile.
+
+2. Indennità in caso di maternità
+
+Le nuove disposizioni si applicano anche nei casi in cui il parto avviene durante i 98
+giorni precedenti l’entrata in vigore della presente modifica. In questi casi tuttavia le
 indennità sono pagate soltanto a partire dall’entrata in vigore e soltanto per il periodo
 restante del diritto all’indennità secondo l’articolo 16d.
 3. Contratti d’assicurazione
