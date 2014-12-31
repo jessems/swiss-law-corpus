@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "544.11"
 title: "Verordnung über Spielautomaten"
 lang: "de"
-version: "2004-04-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/544.11/versions/959/show_as_json"
+version: "2015-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/544.11/versions/971/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2187"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über Spielautomaten \*
 
-Vom 14.12.1976 (Stand 01.04.2004)
+Vom 14.12.1976 (Stand 01.01.2015)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -37,7 +37,7 @@ beschliesst:
 
 ###### § 3
 
-<sup>1</sup> Die Kantonspolizei überprüft die aufgestellten Spielautomaten jährlich mindestens einmal. \*
+<sup>1</sup> Die Polizei Basel-Landschaft überprüft die aufgestellten Spielautomaten jährlich mindestens einmal. \*
 
 # 2 ... \*
 
@@ -75,6 +75,7 @@ GS 26.246
 | 23.03.2004 | 01.04.2004 | § 5 | aufgehoben | GS 35.55 |
 | 23.03.2004 | 01.04.2004 | § 6 | aufgehoben | GS 35.55 |
 | 23.03.2004 | 01.04.2004 | § 7 | aufgehoben | GS 35.55 |
+| 28.10.2014 | 01.01.2015 | § 3 Abs. 1 | geändert | GS 2014.107 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -87,6 +88,7 @@ GS 26.246
 | § 2 Abs. 1 | 23.03.2004 | 01.04.2004 | geändert | GS 35.55 |
 | § 3 Abs. 1 | 23.03.2004 | 01.04.2004 | aufgehoben | GS 35.55 |
 | § 3 Abs. 1 | 23.03.2004 | 01.04.2004 | aufgehoben | GS 35.55 |
+| § 3 Abs. 1 | 28.10.2014 | 01.01.2015 | geändert | GS 2014.107 |
 | Titel 2 | 23.03.2004 | 01.04.2004 | aufgehoben | GS 35.55 |
 | § 4 | 23.03.2004 | 01.04.2004 | aufgehoben | GS 35.55 |
 | § 5 | 23.03.2004 | 01.04.2004 | aufgehoben | GS 35.55 |
