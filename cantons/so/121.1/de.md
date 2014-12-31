@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "121.1"
 title: "Kantonsratsgesetz"
 lang: "de"
-version: "2013-05-07"
-source: "https://www.lexfind.ch/tolv/75594/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/75595/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15058"
 format: "pdf"
 ---
 
 121.1
 Kantonsratsgesetz
-Vom 24. September 1989 (Stand 7. Mai 2013)
+Vom 24. September 1989 (Stand 1. Januar 2015)
 
 Der Kantonsrat von Solothurn
 gestützt auf Artikel 69 der Kantonsverfassung vom 8. Juni 1986 nach
@@ -61,11 +61,11 @@ GS 91, 464
 1
 
 121.1
+2
+
 Die Mitglieder des Regierungsrates haben beratende Stimme und können
 zu einer in Beratung stehenden Sache Anträge stellen. Der Staatsschreiber
 hat für Geschäfte, welche die Staatskanzlei betreffen, die gleichen Befugnisse.
-2
-
 § 6bis* Obergerichtspräsident
 1
 Der Obergerichtspräsident vertritt im Kantonsrat den Voranschlag, die
@@ -114,13 +114,13 @@ Er sorgt dafür, dass Geschäfte, die dem Regierungsrat oder einer Kommission ü
 2
 
 121.1
-§ 9
-
 2. Ratsleitung1)
 Zusammensetzung
 1
 Die Ratsleitung besteht aus dem Präsidenten, zwei Vizepräsidenten und
 den Fraktionspräsidenten.
+§ 9
+
 § 10
 Aufgaben
 1
@@ -314,7 +314,8 @@ d)
 die Mitwirkung in ständigen Kommissionen und andern Organen
 des Kantons und des Bundes;
 e)*
-die Tätigkeit als Gemeindepräsident, Gemeindeverwalter oder Gemeindeschreiber.
+die Tätigkeit als Gemeindepräsident, Gemeindeverwalter oder
+Gemeindeschreiber.
 2
 Änderungen sind zu Beginn jedes Kalenderjahres anzugeben.
 § 26
@@ -330,9 +331,9 @@ Tritt Unvereinbarkeit des Kantonsratsmandats ein und will die betroffene
 Person am Kantonsratsmandat festhalten, hat sie eine Kopie der Kündigung der anderen Tätigkeit auf den nächstmöglichen ordentlichen Termin
 einzureichen, die bis spätestens einen Tag vor ihrer Vereidigung eingetroffen sein muss.
 2
-Bestreitet die betroffene Person die Unvereinbarkeit und stellt die zuständige Behörde das Vorliegen einer solchen fest, hat die betroffene Person innert vier Tagen eine Kündigung der anderen Tätigkeit auf den
-nächstmöglichen ordentlichen Termin einzureichen, wenn sie am Kantonsratsmandat festhalten will. Das Kantonsratsmandat darf bis zum Entscheid
-der zuständigen Behörde über den Bestand der Unvereinbarkeit nicht ausgeübt werden.
+Bestreitet die betroffene Person die Unvereinbarkeit und stellt die zuständige Behörde das Vorliegen einer solchen fest, hat die betroffene Person
+innert vier Tagen eine Kündigung der anderen Tätigkeit auf den nächstmöglichen ordentlichen Termin einzureichen, wenn sie am Kantonsratsmandat festhalten will. Das Kantonsratsmandat darf bis zum Entscheid der
+zuständigen Behörde über den Bestand der Unvereinbarkeit nicht ausgeübt werden.
 3
 Liegt das Kündigungsschreiben nicht fristgerecht vor, wird Verzicht auf
 das Kantonsratsmandat angenommen und das Verfahren zur Bestimmung
@@ -363,13 +364,16 @@ Kantonsratspräsident, die Kommissionspräsidenten und die Fraktionspräsidenten
 Bezeichnung im ganzen Erlass vom 3. September 2003 WoV-Kommission.
 
 121.1
+2
+
 Ratsmitgliedern, die besondere Aufgaben erfüllen, kann die Ratsleitung
 eine Sonderentschädigung ausrichten.*
 3
-Ratsmitglieder, welchen wegen des Kantonsratsmandates regelmässige finanzielle Einbussen oder Aufwendungen erwachsen, erhalten eine angemessene Entschädigung. Die Ratsleitung entscheidet endgültig über entsprechende Anträge.*
+Ratsmitglieder, welchen wegen des Kantonsratsmandates regelmässige
+Aufwendungen erwachsen, erhalten eine angemessene Entschädigung.
+Die Ratsleitung entscheidet endgültig über entsprechende Anträge.*
 4
 Das Geschäftsreglement regelt die Einzelheiten.
-2
 
 5. Informationsrechte
 § 29
@@ -416,17 +420,16 @@ die Kommissionen:
 a)
 vom Regierungsrat oder vom zuständigen Departementsvorsteher
 zu einem Beratungsgegenstand Berichte und Unterlagen verlangen;
-
+b)
+im Einverständnis mit dem zuständigen Departementsvorsteher
+Sachbearbeiter der Verwaltung zum Geschäft befragen;
 7
 
 121.1
-b)
-
-im Einverständnis mit dem zuständigen Departementsvorsteher
-Sachbearbeiter der Verwaltung zum Geschäft befragen;
 c)
-Besichtigungen vornehmen;
 d)*
+
+Besichtigungen vornehmen;
 im Einvernehmen mit der Ratsleitung aussenstehende Sachverständige beiziehen;
 e)*
 in alle Regierungsratsbeschlüsse Einsicht nehmen, die ihren Sachbereich betreffen.
@@ -472,15 +475,15 @@ Mit einem Auftrag wird der Regierungsrat aufgefordert, einen Gegenstand zu prüf
 der Ausübung seiner Befugnisse zu unterstützen. In ratseigenen Angelegenheiten richtet sich der Auftrag an die Ratsleitung.
 2
 Im Auftrag können Erfüllungsfristen gesetzt werden. Wird keine Frist gesetzt, ist der Auftrag innerhalb eines Jahres seit Erheblicherklärung zu erfüllen. Aufträge, welche den Voranschlag betreffen, sind mit der Botschaft
-zum nächsten Voranschlag zu erfüllen, wenn sie vor Ende März überwiesen worden sind.
+zum nächsten Voranschlag zu erfüllen, wenn sie vor Ende März überwiesen
+worden sind.
+3
+Bei Massnahmen, die in seinem eigenen Zuständigkeitsbereich liegen,
+kann der Regierungsrat in begründeten Fällen vom Auftrag abweichen.
 
 8
 
 121.1
-Bei Massnahmen, die in seinem eigenen Zuständigkeitsbereich liegen,
-kann der Regierungsrat in begründeten Fällen vom Auftrag abweichen.
-3
-
 § 36*
 
 …
@@ -527,16 +530,17 @@ Die Initiative ist als ausgearbeiteter Entwurf einzureichen.
 § 38quater* Detaillierung des Globalbudgets
 1
 Wird ein Auftrag, der mit dem Voranschlag eines bestimmten Jahres zu
-erfüllen ist, auch mit der Botschaft für das darauffolgende Jahr nicht er füllt, so kann der Kantonsrat für einzelne Produkte eine Saldovorgabe beschliessen und Leistungsaufträge erteilen.
+erfüllen ist, auch mit der Botschaft für das darauffolgende Jahr nicht erfüllt, so kann der Kantonsrat für einzelne Produkte eine Saldovorgabe beschliessen und Leistungsaufträge erteilen.
 2
-Die erhöhte Detaillierung gilt nur für die Geltungsdauer des betreffenden Voranschlages.
-9
-
-121.1
+Die erhöhte Detaillierung gilt nur für die Geltungsdauer des betreffenden
+Voranschlages.
 § 39*
 
 …
 
+9
+
+121.1
 § 40
 2. Sachvorlagen, Gesetzesentwürfe*
 1
@@ -587,14 +591,14 @@ die Folgekosten für die Gemeinden.
 § 43* 3. Volksauftrag
 1
 Ist ein Volksauftrag zustande gekommen, prüft die Ratsleitung, ob er
-einen zulässigen Inhalt hat. Erachtet die Ratsleitung den Volksauftrag
-nicht als offensichtlich unzulässig, überweist sie ihn in der Regel dem Regierungsrat zur Stellungnahme. Offensichtlich unzulässige Volksaufträge
-unterbreitet die Ratsleitung direkt dem Kantonsrat mit dem Antrag, sie
-ungültig zu erklären.
+einen zulässigen Inhalt hat. Erachtet die Ratsleitung den Volksauftrag nicht
+als offensichtlich unzulässig, überweist sie ihn in der Regel dem Regierungsrat zur Stellungnahme. Offensichtlich unzulässige Volksaufträge unterbreitet die Ratsleitung direkt dem Kantonsrat mit dem Antrag, sie ungültig zu erklären.
 
 10
 
 121.1
+2
+
 Jeder Volksauftrag wird den Ratsmitgliedern samt der Begründung und
 gegebenenfalls der Stellungnahme des Regierungsrates schriftlich unterbreitet. Eine mündliche Begründung des Volksauftrages findet nicht statt.
 Die Stellungnahme des Regierungsrates wird auch dem Erstunterzeichner
@@ -608,8 +612,6 @@ den Volksauftrag jederzeit zurückziehen.
 Der Wortlaut eines Volksauftrages kann auf Antrag des Regierungsrates
 oder der Mehrheit einer Kommission geändert werden, wenn die Zielsetzung gewahrt bleibt. Im Übrigen sind die Bestimmungen über den Auftrag
 sinngemäss anwendbar.
-2
-
 § 44
 4. Verordnungsveto
 1
@@ -759,6 +761,8 @@ Die Aufsichtskommissionen können zur Erfüllung ihrer Aufgaben Inspektionen dur
 13
 
 121.1
+2
+
 Stellt eine Aufsichtskommission Mängel in der Geschäftsführung fest oder
 will sie Empfehlungen abgeben, bietet sie vor Abschluss ihrer Beratungen
 dem Departementsvorsteher Gelegenheit zur Stellungnahme.
@@ -769,8 +773,6 @@ und ihre Empfehlungen verwirklicht worden sind.
 Die Aufsichtskommission kann Teile einer Inspektion an Sachverständige
 übertragen. Soweit zur Erfüllung des Auftrags erforderlich, kann die Aufsichtskommission den Sachverständigen jene Informationsrechte gewähren, die der Kommission selber zustehen. Die Berichte der Sachverständigen sind dem Regierungsrat und, soweit deren Aufgabenkreis betroffen
 ist, der Finanzkontrolle zuzustellen.*
-2
-
 § 51
 Gegenseitige Orientierung
 1
@@ -863,12 +865,12 @@ Er kann sich in einem Bericht zuhanden des Kantonsrates zu den Ergebnissen der U
 15
 
 121.1
+4
+
 Er bezeichnet ein Mitglied aus seiner Mitte als Vertreter gegenüber der
 Untersuchungskommission. Dieses kann seinerseits für die Teilnahme an
 Befragungen und für die Akteneinsicht eine geeignete Verbindungsperson
 beauftragen.
-4
-
 § 54ter* 6. Disziplinaruntersuchungen
 1
 Der Kantonsrat kann auf Antrag seiner Ratsleitung beschliessen, ein Disziplinarverfahren zu eröffnen.
@@ -1171,6 +1173,7 @@ Element
 12.12.2012
 12.12.2012
 12.12.2012
+03.09.2014
 
 07.05.2013
 07.05.2013
@@ -1186,6 +1189,7 @@ Element
 07.05.2013
 07.05.2013
 07.05.2013
+01.01.2015
 
 § 34 Abs. 1
 § 34 Abs. 2
@@ -1201,6 +1205,7 @@ Titel 6ter
 § 45sexies
 § 45septies
 § 45octies
+§ 28 Abs. 3
 
 18
 
@@ -1227,6 +1232,7 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
 
 GS Fundstelle
 GS 2012, 83
@@ -1250,6 +1256,7 @@ GS 2012, 83
 GS 2012, 83
 GS 2012, 83
 GS 2012, 83
+GS 2014, 40
 
 121.1
 * Änderungstabelle - Nach Artikel
@@ -1275,6 +1282,7 @@ Element
 § 27
 § 28 Abs. 1
 § 28 Abs. 2
+§ 28 Abs. 3
 § 28 Abs. 3
 § 29 Abs. 1, d)
 § 29 Abs. 1, e)
@@ -1310,6 +1318,7 @@ Beschluss
 04.12.2007
 19.06.2002
 19.06.2002
+03.09.2014
 12.12.2012
 12.12.2012
 12.12.2012
@@ -1344,6 +1353,7 @@ Inkrafttreten
 01.01.2008
 03.05.2005
 03.05.2005
+01.01.2015
 07.05.2013
 07.05.2013
 07.05.2013
@@ -1397,17 +1407,14 @@ Inkrafttreten
 § 40bis
 § 43
 § 44 Abs. 2
-§ 44 Abs. 3
 
 29.10.2008
 03.09.2003
 12.12.2012
-19.06.2002
 
 01.01.2009
 01.01.2005
 07.05.2013
-03.05.2005
 
 Änderung
 aufgehoben
@@ -1433,6 +1440,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 geändert
 eingefügt
@@ -1458,7 +1466,6 @@ Sachüberschrift
 geändert
 eingefügt
 totalrevidiert
-geändert
 geändert
 
 GS Fundstelle
@@ -1470,6 +1477,7 @@ GS 2012, 83
 GS 2012, 6
 GS 2012, 83
 GS 2012, 83
+GS 2014, 40
 GS 2012, 83
 GS 2012, 83
 GS 2012, 83
@@ -1484,12 +1492,12 @@ GS 2012, 83
 GS 2012, 83
 GS 2012, 83
 GS 2012, 83
--
 
 19
 
 121.1
 Element
+§ 44 Abs. 3
 § 45bis
 Titel 6bis
 § 45ter
@@ -1516,6 +1524,7 @@ Titel 6ter
 20
 
 Beschluss
+19.06.2002
 03.09.2003
 12.12.2012
 12.12.2012
@@ -1540,6 +1549,7 @@ Beschluss
 20.02.2001
 
 Inkrafttreten
+03.05.2005
 01.01.2005
 07.05.2013
 07.05.2013
@@ -1564,6 +1574,7 @@ Inkrafttreten
 15.06.2001
 
 Änderung
+geändert
 eingefügt
 eingefügt
 eingefügt
