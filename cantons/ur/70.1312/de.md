@@ -1,328 +1,287 @@
 ---
 jurisdiction: "UR"
 number: "70.1312"
-title: "VERORDNUNG über die Urner Kantonalbank"
+title: "Verordnung über die Urner Kantonalbank"
 lang: "de"
-version: "2003-09-01"
-source: "https://www.lexfind.ch/tolv/88318/de"
+version: "2015-01-01"
+source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/70.1312/versions/838/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17887"
-format: "pdf"
+format: "lexwork"
 ---
 
 70.1312
-VERORDNUNG
-über die Urner Kantonalbank
-(vom 25. September 20021; Stand am 1. Januar 2007)
+
+Verordnung<br>über die Urner Kantonalbank
+
+(UKBV)
+
+Vom 25.09.2002 (Stand 01.01.2015)
 
 Der Landrat des Kantons Uri,
-gestützt auf Artikel 33 des Gesetzes über die Urner Kantonalbank2 und auf
-Artikel 90 Absatz 2 der Kantonsverfassung3,
+
+gestützt auf Artikel 33 des Gesetzes über die Urner Kantonalbank (RB 70.1311) und auf Artikel 90 Absatz 2 der Kantonsverfassung (RB 1.1101),
+
 beschliesst:
-1. Abschnitt:
-
-Allgemeine Bestimmungen
-
-Artikel 1
-
-Gegenstand
 
-Diese Verordnung führt das Gesetz über die Urner Kantonalbank4, nachstehend «Bank» genannt, näher aus.
-Artikel 2
+# 1 Allgemeine Bestimmungen
 
-Geschäftstätigkeit der Bank
+###### Artikel 1 Gegenstand
 
-Im Rahmen ihres Zweckes betreibt die Bank namentlich folgende banküblichen Geschäfte. Sie:
-a) nimmt Gelder in allen banküblichen Formen einschliesslich Sparanlagen
-entgegen;
-b) leiht Gelder aus, insbesondere gewährt sie Kredite aller Art mit und ohne
-Deckung;
-c) erteilt Bürgschaften und Garantien;
-d) kauft und verkauft in- und ausländische Wertpapiere, andere Effekten,
-Devisen, Edelmetalle und ausländische Banknoten auf eigene Rechnung
-sowie auf Rechnung Dritter;
-e) platziert Aktien, Obligationen und andere Wertpapiere in- und ausländischer Emittenten;
-f) betreibt Anlageberatung, Vermögensverwaltung und Treuhandgeschäfte;
-g) verwahrt und verwaltet Wertpapiere und Wertgegenstände;
-h) vermietet Tresorfächer;
-___________
-1
+<sup>1</sup> Diese Verordnung führt das Gesetz über die Urner Kantonalbank, nachstehend «Bank» genannt, näher aus.
 
-AB vom 18. Oktober 2002.
-RB 70.1311
-3
-RB 1.1101
-4
-RB 70.1311
-2
+###### Artikel 1a \* Geschäftsgebiet
 
-1
+<sup>1</sup> Der Bank ist es untersagt, im Ausland eigene Vertriebsgesellschaften zu gründen.
 
-70.1312
-i) wickelt den Zahlungsverkehr ab, vermittelt Akkreditive und erledigt Inkassogeschäfte aller Art;
-k) wickelt Geschäfte ab für eigene Rechnung, die im Zusammenhang mit
-der Haupttätigkeit stehen wie Geldanlagen und Geldaufnahmen;
-l) betreibt andere bankübliche Geschäfte.
-2. Abschnitt:
+###### Artikel 2 Geschäftstätigkeit der Bank
 
-Organisation und Aufgaben
+<sup>1</sup> Im Rahmen ihres Zweckes betreibt die Bank namentlich folgende banküblichen Geschäfte. Sie:
 
-Artikel 3
+- a) nimmt Gelder in allen banküblichen Formen einschliesslich Sparanlagen entgegen
+- b) leiht Gelder aus, insbesondere gewährt sie Kredite aller Art mit und ohne Deckung
+- c) erteilt Bürgschaften und Garantien
+- d) kauft und verkauft in- und ausländische Wertpapiere, andere Effekten, Devisen, Edelmetalle und ausländische Banknoten auf eigene Rechnung sowie auf Rechnung Dritter
+- e) platziert Aktien, Obligationen und andere Wertpapiere in- und ausländischer Emittenten
+- f) betreibt Anlageberatung, Vermögensverwaltung und Treuhandgeschäfte
+- g) verwahrt und verwaltet Wertpapiere und Wertgegenstände
+- h) vermietet Tresorfächer
+- i) wickelt den Zahlungsverkehr ab, vermittelt Akkreditive und erledigt Inkassogeschäfte aller Art
+- k) wickelt Geschäfte ab für eigene Rechnung, die im Zusammenhang mit der Haupttätigkeit stehen wie Geldanlagen und Geldaufnahmen
+- l) betreibt andere bankübliche Geschäfte
 
-Bankrat
-a) Aufgaben
+###### Artikel 2a \* Abgeltung der Staatsgarantie
 
-1 Im Rahmen des Gesetzes hat der Bankrat insbesondere:
+<sup>1</sup> Die Bank leistet dem Kanton für die Staatsgarantie eine jährliche Abgeltung.
 
-a) die Grundsätze zum Risikomanagement festzulegen;
-b) das Jahresbudget zu genehmigen;
-c) die Jahresrechnung und den Geschäftsbericht zuhanden des Landrates
-zu verabschieden;
-d) den Geschäftsgang der Bank und die Kontrolle darüber regelmässig zu
-verfolgen;
-e) das Geschäftsreglement für die Bank zu erlassen;
-f) das Reglement über die Entschädigung der Bankratsmitglieder zu erlassen und gegenüber der landrätlichen Kantonalbankkommission offen zu
-legen;
-g) weitere Aufgaben und Befugnisse wahrzunehmen, die ihm das Gesetz
-überträgt.
-2 Der Bankrat entscheidet:
-a) über die Errichtung und Aufhebung von Geschäftsstellen;
-b) über die Ausgabe von Partizipationsscheinen und die Höhe des Partizipationskapitals; Einzelheiten zu Nennwert, Ausgabekurs und Dividende
-regelt der Bankrat in einem Reglement, welches dem Landrat zur Genehmigung vorzulegen ist.
-Artikel 4
+<sup>2</sup> Diese beträgt jährlich 0.5 Prozent der gemäss den bankengesetzlichen Vorschriften erforderlichen Eigenmittel.
 
-b) Sitzungsrhythmus
+###### Artikel 2b \* Ausgabe von Partizipationsscheinen
 
-Der Bankrat versammelt sich, so oft die Geschäfte es erfordern, mindestens
-jedoch alle drei Monate einmal. Er versammelt sich zudem, wenn ein Mitglied oder die Geschäftsleitung es verlangt.
-Artikel 5
+<sup>1</sup> Bei der Ausgabe oder der Erhöhung des Partizipationskapitals ist ein Aufpreis zu leisten. Dieser wird nach anerkannten Grundsätzen der Unternehmensbewertung berechnet.
 
-c) Beschlussfähigkeit
+<sup>2</sup> Einzelheiten regelt der Bankrat in einem Reglement.
 
-Der Bankrat ist beschlussfähig, wenn mindestens vier Mitglieder anwesend
-sind.
+# 2 Organisation und Aufgaben
 
-2
+###### Artikel 3 Bankrat: Aufgaben
 
-70.1312
-Artikel 6
+<sup>1</sup> Im Rahmen des Gesetzes hat der Bankrat insbesondere:
 
-d) Beschlussfassung
+- a) die Grundsätze zum Risikomanagement festzulegen
+- b) das Jahresbudget zu genehmigen
+- c) \* die Jahresrechnung, den Geschäftsbericht und die Gewinnverwendung zuhanden des Landrats zu verabschieden
+- d) den Geschäftsgang der Bank und die Kontrolle darüber regelmässig zu verfolgen
+- e) das Geschäftsreglement für die Bank zu erlassen
+- f) \* das Reglement über die Entschädigung der Bankratsmitglieder zu erlassen und vom Regierungsrat genehmigen zu lassen
+- g) weitere Aufgaben und Befugnisse wahrzunehmen, die ihm das Gesetz überträgt
 
-1 Für Beschlüsse des Bankrates ist die Mehrheit der Stimmen der anwesen-
+<sup>2</sup> Der Bankrat entscheidet:
 
-den Mitglieder erforderlich.
+- a) über die Errichtung und Aufhebung von Geschäftsstellen
+- b) \* mit Zustimmung des Regierungsrats über die Ausgabe von Partizipationsscheinen und die Höhe des Partizipationskapitals
 
-2 Der oder die Vorsitzende stimmt mit.
-3 Herrscht Stimmengleichheit bei einem Sachgeschäft, zählt die Stimme des
+###### Artikel 3a \* Bankrat: Zusammensetzung
 
-oder der Vorsitzenden doppelt. Herrscht Stimmengleichheit bei Wahlen, entscheidet das Los.
-4 Beschlüsse können schriftlich auf dem Zirkularweg getroffen werden,
-wenn die Mehrheit der Mitglieder dem zustimmt und kein Mitglied Beratung
-und Beschlussfassung in einer Sitzung verlangt. Zirkularbeschlüsse sind nur
-gültig, wenn sie einstimmig gefällt werden.
-Artikel 7
+<sup>1</sup> Der Bankrat soll so zusammengesetzt sein, dass die Mitglieder durch die Vielfalt ihrer Fähigkeiten und Kompetenzen zum nachhaltigen Erfolg der Bank beitragen können.
 
-e) Protokoll
+<sup>2</sup> Im Bankrat sollen insbesondere ausgewiesene Fachkenntnisse in den Bereichen Unternehmensführung, Risikomanagement, Finanzdienstleistung, Finanz- und Rechnungswesen und Recht vertreten sein.
 
-Alle Verhandlungen und Beschlüsse des Bankrates sind zu protokollieren.
-Artikel 8
+###### Artikel 3b \* Bankrat: Wahl
 
-Bankratsausschuss
-a) Aufgaben
+<sup>1</sup> Der Landrat wählt auf Antrag des Regierungsrats den Bankrat jeweils in der Mitte der Legislatur. Vorbehalten sind Ersatzwahlen.
 
-1 Der Bankratsausschuss erfüllt die Aufgaben, die ihm das Gesetz über die
+###### Artikel 4 Bankrat: Sitzungsrhythmus
 
-Urner Kantonalbank5 überträgt.
-2 Der Bankratsausschuss ist das vorbereitende und vollziehende Organ des
-Bankrates. Er sorgt dafür, dass der Bankrat seine Entscheidungen gestützt
-auf ausreichende Unterlagen und Sachkenntnis treffen kann.
-Artikel 9
+<sup>1</sup> Der Bankrat versammelt sich, so oft die Geschäfte es erfordern, mindestens jedoch alle drei Monate einmal. Er versammelt sich zudem, wenn ein Mitglied oder die Geschäftsleitung es verlangt.
 
-b) Sitzungsrhythmus
+###### Artikel 5 Bankrat: Beschlussfähigkeit
 
-Der Bankratsausschuss versammelt sich, so oft die Geschäfte es erfordern,
-mindestens jedoch einmal im Monat. Er versammelt sich zudem, wenn ein
-Mitglied oder die Geschäftsleitung es verlangt.
-Artikel 10
+<sup>1</sup> Der Bankrat ist beschlussfähig, wenn mindestens vier Mitglieder anwesend sind.
 
-c) Beschlussfähigkeit
+###### Artikel 6 Bankrat: Beschlussfassung
 
-Der Bankratsausschuss ist beschlussfähig, wenn mindestens zwei Mitglieder anwesend sind.
-Artikel 11
+<sup>1</sup> Für Beschlüsse des Bankrates ist die Mehrheit der Stimmen der anwesenden Mitglieder erforderlich.
 
-d) Beschlussfassung
+<sup>2</sup> Der oder die Vorsitzende stimmt mit.
 
-1 Für Beschlüsse des Bankratsausschusses ist die Mehrheit der Stimmen
+<sup>3</sup> Herrscht Stimmengleichheit bei einem Sachgeschäft, zählt die Stimme des oder der Vorsitzenden doppelt. Herrscht Stimmengleichheit bei Wahlen, entscheidet das Los.
 
-der anwesenden Mitglieder erforderlich.
+<sup>4</sup> Beschlüsse können schriftlich auf dem Zirkularweg getroffen werden, wenn die Mehrheit der Mitglieder dem zustimmt und kein Mitglied Beratung und Beschlussfassung in einer Sitzung verlangt. Zirkularbeschlüsse sind nur gültig, wenn sie einstimmig gefällt werden.
 
-2 Der oder die Vorsitzende stimmt mit.
-3 Beschlüsse
+###### Artikel 7 Bankrat: Protokoll
 
-können schriftlich auf dem Zirkularweg getroffen werden,
-wenn die Mehrheit der Mitglieder dem zustimmt und kein Mitglied Beratung
-___________
+<sup>1</sup> Alle Verhandlungen und Beschlüsse des Bankrates sind zu protokollieren.
 
-5
+###### Artikel 8 \* Bildung von Ausschüssen
 
-RB 70.1311
+<sup>1</sup> Der Bankrat kann aus seiner Mitte Ausschüsse bilden.
 
-3
+<sup>2</sup> Zusammensetzung, Organisation und Aufgaben eines Ausschusses bestimmt der Bankrat in einem Reglement.
 
-70.1312
-und Beschlussfassung in einer Sitzung verlangt. Zirkularbeschlüsse sind nur
-gültig, wenn sie einstimmig gefällt werden.
-Artikel 12
+###### Artikel 9–12 \* …
 
-e) Protokoll
+###### Artikel 13 Bankratspräsidium
 
-Alle Verhandlungen und Beschlüsse des Bankratsausschusses sind zu protokollieren.
-Artikel 13
+<sup>1</sup> Das Bankratspräsidium leitet die Tätigkeit des Bankrats. Ist es verhindert, übernimmt das Vizepräsidium dessen Aufgaben. \*
 
-Bankratspräsidium
+<sup>2</sup> Es wacht darüber, dass der Bankrat seine Aufgaben rechtzeitig erkennt, sachgerecht in Angriff nimmt, aufeinander abstimmt und innert nützlicher Frist erledigen kann.
 
-1 Das Bankratspräsidium leitet die Tätigkeit des Bankrates und des Bank-
+<sup>3</sup> Das Bankratspräsidium lässt sich regelmässig durch die Geschäftsleitung über die Bankgeschäfte und deren Entwicklung orientieren.
 
-ratsausschusses. Ist es verhindert, übernimmt das Vizepräsidium dessen
-Aufgaben.
-2 Es wacht darüber, dass der Bankrat seine Aufgaben rechtzeitig erkennt,
-sachgerecht in Angriff nimmt, aufeinander abstimmt und innert nützlicher
-Frist erledigen kann.
-3 Das Bankratspräsidium lässt sich regelmässig durch die Geschäftsleitung
-über die Bankgeschäfte und deren Entwicklung orientieren.
-4 In dringenden Fällen ist das Bankratspräsidium ermächtigt, statt des Bankrates bzw. des Bankratsausschusses zu entscheiden. Es orientiert den
-Bankrat über derartige Entscheidungen möglichst rasch.
-Artikel 14
+<sup>4</sup> In dringenden Fällen ist das Bankratspräsidium ermächtigt, statt des Bankrats zu entscheiden. Es orientiert den Bankrat über derartige Entscheidungen möglichst rasch. \*
 
-Geschäftsleitung
-a) Zusammensetzung
+###### Artikel 14 Geschäftsleitung: Zusammensetzung
 
-Der Bankrat bestimmt die Zusammensetzung und Organisation der Geschäftsleitung in einem Geschäftsreglement.
-Artikel 15
+<sup>1</sup> Der Bankrat bestimmt die Zusammensetzung und Organisation der Geschäftsleitung in einem Geschäftsreglement.
 
-b) Aufgaben
+###### Artikel 15 Geschäftsleitung: Aufgaben
 
-Die Geschäftsleitung führt die Geschäfte der Bank und vollzieht die Beschlüsse des Bankrates und des Bankratsausschusses. Im Rahmen ihrer
-Zuständigkeit hat sie insbesondere:
-a) den Geschäftsbetrieb zu organisieren und die Aufgaben zuzuteilen;
-b) die vom Bankrat und vom Bankratsausschuss zu behandelnden Geschäfte vorzubereiten und darüber Antrag zu stellen;
-c) Vorschläge zur allgemeinen Geschäftspolitik und zu den Unternehmenszielen sowie entsprechende Massnahmen dazu zu erarbeiten und dem
-Bankrat zu unterbreiten;
-d) den Bankrat und den Bankratsausschuss regelmässig über den Geschäftsgang zu orientieren;
-e) dem Bankratsausschuss Monatsbilanzen und Budgetvergleiche vorzulegen;
-f) Zinssätze und Tarife gegenüber der Kundschaft festzulegen;
-g) Personalfragen zu behandeln;
-4
+<sup>1</sup> Die Geschäftsleitung führt die Geschäfte der Bank und vollzieht die Beschlüsse des Bankrats. Im Rahmen ihrer Zuständigkeit hat sie insbesondere: \*
 
-70.1312
-h) die Bankgeschäfte im Rahmen der vom Bankrat festgelegten Geschäftspolitik abzuwickeln und dazu die notwendigen Geschäftsbedingungen
-und Weisungen zu erlassen;
-i) in sämtlichen operativen Geschäftsvorgängen zu entscheiden;
-k) weitere Aufgaben zu erfüllen, die ihr das Gesetz und das Geschäftsreglement übertragen.
-Artikel 16
+- a) den Geschäftsbetrieb zu organisieren und die Aufgaben zuzuteilen
+- b) \* die vom Bankrat zu behandelnden Geschäfte vorzubereiten und darüber Antrag zu stellen
+- c) Vorschläge zur allgemeinen Geschäftspolitik und zu den Unternehmenszielen sowie entsprechende Massnahmen dazu zu erarbeiten und dem Bankrat zu unterbreiten
+- d) \* den Bankrat regelmässig über den Geschäftsgang zu orientieren
+- e) \* dem Bankrat Monatsbilanzen und Budgetvergleiche vorzulegen
+- f) Zinssätze und Tarife gegenüber der Kundschaft festzulegen
+- g) Personalfragen zu behandeln
+- h) die Bankgeschäfte im Rahmen der vom Bankrat festgelegten Geschäftspolitik abzuwickeln und dazu die notwendigen Geschäftsbedingungen und Weisungen zu erlassen
+- i) in sämtlichen operativen Geschäftsvorgängen zu entscheiden
+- k) weitere Aufgaben zu erfüllen, die ihr das Gesetz und das Geschäftsreglement übertragen
 
-Interne Revision
+###### Artikel 16 Interne Revision
 
-1 Die interne Revision hat insbesondere die Aufgabe, die Geschäftsführung
+<sup>1</sup> Die interne Revision hat insbesondere die Aufgabe, die Geschäftsführung zu prüfen und darüber zu wachen, dass die gesetzlichen Bestimmungen sowie die von den Organisationseinheiten erlassenen Reglemente, internen Weisungen und Anordnungen eingehalten werden.
 
-zu prüfen und darüber zu wachen, dass die gesetzlichen Bestimmungen sowie die von den Organisationseinheiten erlassenen Reglemente, internen
-Weisungen und Anordnungen eingehalten werden.
-2 Sie führt ihre Aufgaben gemäss den geltenden Berufsnormen und einem
-vom Bankrat erlassenen Reglement unabhängig von der Geschäftsleitung
-aus. Sie verfügt über ein umfassendes Prüfungsrecht für alle Geschäfte der
-Bank und koordiniert ihre Aufgaben mit jenen der externen Revisionsstelle
-nach den Bestimmungen des eidgenössischen Bankengesetzes6.
-Artikel 17
+<sup>2</sup> Sie führt ihre Aufgaben gemäss den geltenden Berufsnormen und einem vom Bankrat erlassenen Reglement unabhängig von der Geschäftsleitung aus. Sie verfügt über ein umfassendes Prüfungsrecht für alle Geschäfte der Bank und koordiniert ihre Aufgaben mit jenen der bankengesetzlichen Prüfgesellschaft nach den Bestimmungen des eidgenössischen Bundesgesetzes über die Banken und Sparkassen (SR 952.0). \*
 
-Geschäftsreglement
+###### Artikel 17 Geschäftsreglement
 
-Der Bankrat erlässt ein Geschäftsreglement, das die Organisation der Bank
-und die Abwicklung der Geschäfte näher regelt.
-3. Abschnitt:
+<sup>1</sup> Der Bankrat erlässt ein Geschäftsreglement, das die Organisation der Bank und die Abwicklung der Geschäfte näher regelt.
 
-Jahresabschluss
+# 3 Jahresabschluss
 
-Artikel 18
+###### Artikel 18 Rechnungsabschluss
 
-Rechnungsabschluss
+<sup>1</sup> Das Geschäftsjahr der Bank ist das Kalenderjahr.
 
-Das Geschäftsjahr der Bank ist das Kalenderjahr.
-Artikel 19
+###### Artikel 19 Geschäftsbericht
 
-Geschäftsbericht
+<sup>1</sup> Im jährlichen Geschäftsbericht berichtet die Bank über die Geschäftsentwicklung im vergangenen Geschäftsjahr und über den Ausblick in die Zukunft.
 
-1 Im jährlichen Geschäftsbericht berichtet die Bank über die Geschäftsent-
+<sup>2</sup> Zudem enthält der Geschäftsbericht Angaben über die Eigenkapitalrendite (Jahresgewinn in Prozenten der durchschnittlichen Eigenmittel, einschliesslich Veränderung der Reserve für allgemeine Bankrisiken).
 
-wicklung im vergangenen Geschäftsjahr und über den Ausblick in die Zukunft.
-2 Zudem enthält der Geschäftsbericht Angaben über die Eigenkapitalrendite
-(Jahresgewinn in Prozenten der durchschnittlichen Eigenmittel, einschliesslich Veränderung der Reserve für allgemeine Bankrisiken).
-3 Im Weiteren enthält der Geschäftsbericht die Honorare der einzelnen
-Bankratsmitglieder.
+<sup>3</sup> Im Weiteren enthält der Geschäftsbericht die Honorare der einzelnen Bankratsmitglieder.
 
-___________
-6
+###### Artikel 19a \* Gewinnverwendung
 
-SR 952.0
+<sup>1</sup> Die Höhe der jährlichen Gewinnausschüttung berücksichtigt eine den Risiken und den Wachstumsbedürfnissen der Bank angemessene Eigenmitteldeckung. Sie steht im Einklang mit den Regeln des eidgenössischen Bankenrechts und der darauf gestützten Richtlinien der Eidgenössischen Finanzmarktaufsicht (FINMA).
 
-5
+<sup>2</sup> Der Regierungsrat legt in der Eigentümerstrategie Leitplanken für die Gewinnausschüttungspolitik fest.
 
-70.1312
-4. Abschnitt:
+###### Artikel 19b \* Genehmigung
 
-Weitere Bestimmungen
+<sup>1</sup> Der Bankrat erstellt den Jahresabschluss, den Geschäftsbericht und den Antrag für die Gewinnverwendung und reicht diese dem Regierungsrat ein.
 
-Artikel 20
+<sup>2</sup> Der Regierungsrat übermittelt die Dokumente dem Landrat und stellt Antrag auf Genehmigung oder Nichtgenehmigung.
 
-Vertretung gegenüber Dritten und Unterschriftsberechtigung
+# 4 Weitere Bestimmungen
 
-1 Die Bank wird durch die Mitglieder des Bankrats, die Mitglieder der Ge-
+###### Artikel 20 Vertretung gegenüber Dritten und Unterschriftsberechtigung
 
-schäftsleitung und die weiteren Zeichnungsberechtigten vertreten.
+<sup>1</sup> Die Bank wird durch die Mitglieder des Bankrats, die Mitglieder der Geschäftsleitung und die weiteren Zeichnungsberechtigten vertreten.
 
-2 Der Bankrat erlässt ein Reglement zur Unterschriftsberechtigung.
+<sup>2</sup> Der Bankrat erlässt ein Reglement zur Unterschriftsberechtigung.
 
-Artikel 21
+###### Artikel 21 Personal
 
-Personal
+<sup>1</sup> Der Bankrat legt die Anstellungsbedingungen des Personals fest. Im Rahmen dieser Anstellungsbedingungen kann er den Abschluss einzelner Anstellungsverhältnisse an die Geschäftsleitung delegieren.
 
-Der Bankrat legt die Anstellungsbedingungen des Personals fest. Im Rahmen dieser Anstellungsbedingungen kann er den Abschluss einzelner Anstellungsverhältnisse an die Geschäftsleitung delegieren.
-5. Abschnitt:
+###### Artikel 21a \* Eigentümerstrategie des Regierungsrats
 
-Schlussbestimmungen
+<sup>1</sup> Der Regierungsrat erstellt unter Einbezug des Bankrats eine Eigentümerstrategie für die Urner Kantonalbank.
 
-Artikel 22
+<sup>2</sup> Er unterbreitet dem Landrat die Eigentümerstrategie zur Genehmigung.
 
-Änderung bisherigen Rechts
+<sup>3</sup> In der Eigentümerstrategie konkretisiert der Regierungsrat die Eigentümerziele des Kantons für die Urner Kantonalbank.
 
-...
+<sup>4</sup> Der Bankrat sorgt für die Umsetzung der Eigentümerstrategie, erstattet dem Regierungsrat Bericht über deren Einhaltung und stellt ihm die zur Überprüfung notwendigen Informationen zur Verfügung.
 
-7
+<sup>5</sup> Die Eigentümerstrategie wird periodisch überprüft und falls notwendig angepasst.
 
-Artikel 23
+# 5 Schlussbestimmungen
 
-Aufhebung bisherigen Rechts
+###### Artikel 22 Änderung bisherigen Rechts[^1]
 
-Die Vollziehungsverordnung vom 11. April 1973 zum Gesetz über die Urner
-Kantonalbank8 wird aufgehoben.
-Artikel 24
+###### Artikel 23 Aufhebung bisherigen Rechts
 
-Inkrafttreten
+<sup>1</sup> Die Vollziehungsverordnung vom 11. April 1973 zum Gesetz über die Urner Kantonalbank wird aufgehoben.
 
-1 Diese Verordnung unterliegt dem fakultativen Referendum.
-2 Der Regierungsrat bestimmt, wann sie in Kraft tritt9.
+###### Artikel 24 Inkrafttreten
 
-Im Namen des Landrates
-Der Präsident: Felix Muheim
-Der Kanzleidirektor: Dr. Peter Huber
+<sup>1</sup> Diese Verordnung unterliegt dem fakultativen Referendum.
 
-___________
-7
+<sup>2</sup> Der Regierungsrat bestimmt, wann sie in Kraft tritt[^2].
 
-Die Änderungen wurden in den betreffenden Erlass eingefügt.
-RB 70.1312
-9
-Vom Regierungsrat in Kraft gesetzt auf den 1. September 2003 (AB vom 5. September
-2003).
-8
+AB 18.10.2002
 
-6
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| 25.09.2002 | 01.09.2003 | Erlass | Erstfassung | AB 18.10.2002 |
+| 18.06.2014 | 01.01.2015 | Artikel 1a | eingefügt | AB 27.06.2014 |
+| 18.06.2014 | 01.01.2015 | Artikel 2a | eingefügt | AB 27.06.2014 |
+| 18.06.2014 | 01.01.2015 | Artikel 2b | eingefügt | AB 27.06.2014 |
+| 18.06.2014 | 01.01.2015 | Artikel 3 Abs. 1, c) | geändert | AB 27.06.2014 |
+| 18.06.2014 | 01.01.2015 | Artikel 3 Abs. 1, f) | geändert | AB 27.06.2014 |
+| 18.06.2014 | 01.01.2015 | Artikel 3 Abs. 2, b) | geändert | AB 27.06.2014 |
+| 18.06.2014 | 01.01.2015 | Artikel 3a | eingefügt | AB 27.06.2014 |
+| 18.06.2014 | 01.01.2015 | Artikel 3b | eingefügt | AB 27.06.2014 |
+| 18.06.2014 | 01.01.2015 | Artikel 8 | totalrevidiert | AB 27.06.2014 |
+| 18.06.2014 | 01.01.2015 | Artikel 9 | aufgehoben | AB 27.06.2014 |
+| 18.06.2014 | 01.01.2015 | Artikel 10 | aufgehoben | AB 27.06.2014 |
+| 18.06.2014 | 01.01.2015 | Artikel 11 | aufgehoben | AB 27.06.2014 |
+| 18.06.2014 | 01.01.2015 | Artikel 12 | aufgehoben | AB 27.06.2014 |
+| 18.06.2014 | 01.01.2015 | Artikel 13 Abs. 1 | geändert | AB 27.06.2014 |
+| 18.06.2014 | 01.01.2015 | Artikel 13 Abs. 4 | geändert | AB 27.06.2014 |
+| 18.06.2014 | 01.01.2015 | Artikel 15 Abs. 1 | geändert | AB 27.06.2014 |
+| 18.06.2014 | 01.01.2015 | Artikel 15 Abs. 1, b) | geändert | AB 27.06.2014 |
+| 18.06.2014 | 01.01.2015 | Artikel 15 Abs. 1, d) | geändert | AB 27.06.2014 |
+| 18.06.2014 | 01.01.2015 | Artikel 15 Abs. 1, e) | geändert | AB 27.06.2014 |
+| 18.06.2014 | 01.01.2015 | Artikel 16 Abs. 2 | geändert | AB 27.06.2014 |
+| 18.06.2014 | 01.01.2015 | Artikel 19a | eingefügt | AB 27.06.2014 |
+| 18.06.2014 | 01.01.2015 | Artikel 19b | eingefügt | AB 27.06.2014 |
+| 18.06.2014 | 01.01.2015 | Artikel 21a | eingefügt | AB 27.06.2014 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 25.09.2002 | 01.09.2003 | Erstfassung | AB 18.10.2002 |
+| Artikel 1a | 18.06.2014 | 01.01.2015 | eingefügt | AB 27.06.2014 |
+| Artikel 2a | 18.06.2014 | 01.01.2015 | eingefügt | AB 27.06.2014 |
+| Artikel 2b | 18.06.2014 | 01.01.2015 | eingefügt | AB 27.06.2014 |
+| Artikel 3 Abs. 1, c) | 18.06.2014 | 01.01.2015 | geändert | AB 27.06.2014 |
+| Artikel 3 Abs. 1, f) | 18.06.2014 | 01.01.2015 | geändert | AB 27.06.2014 |
+| Artikel 3 Abs. 2, b) | 18.06.2014 | 01.01.2015 | geändert | AB 27.06.2014 |
+| Artikel 3a | 18.06.2014 | 01.01.2015 | eingefügt | AB 27.06.2014 |
+| Artikel 3b | 18.06.2014 | 01.01.2015 | eingefügt | AB 27.06.2014 |
+| Artikel 8 | 18.06.2014 | 01.01.2015 | totalrevidiert | AB 27.06.2014 |
+| Artikel 9 | 18.06.2014 | 01.01.2015 | aufgehoben | AB 27.06.2014 |
+| Artikel 10 | 18.06.2014 | 01.01.2015 | aufgehoben | AB 27.06.2014 |
+| Artikel 11 | 18.06.2014 | 01.01.2015 | aufgehoben | AB 27.06.2014 |
+| Artikel 12 | 18.06.2014 | 01.01.2015 | aufgehoben | AB 27.06.2014 |
+| Artikel 13 Abs. 1 | 18.06.2014 | 01.01.2015 | geändert | AB 27.06.2014 |
+| Artikel 13 Abs. 4 | 18.06.2014 | 01.01.2015 | geändert | AB 27.06.2014 |
+| Artikel 15 Abs. 1 | 18.06.2014 | 01.01.2015 | geändert | AB 27.06.2014 |
+| Artikel 15 Abs. 1, b) | 18.06.2014 | 01.01.2015 | geändert | AB 27.06.2014 |
+| Artikel 15 Abs. 1, d) | 18.06.2014 | 01.01.2015 | geändert | AB 27.06.2014 |
+| Artikel 15 Abs. 1, e) | 18.06.2014 | 01.01.2015 | geändert | AB 27.06.2014 |
+| Artikel 16 Abs. 2 | 18.06.2014 | 01.01.2015 | geändert | AB 27.06.2014 |
+| Artikel 19a | 18.06.2014 | 01.01.2015 | eingefügt | AB 27.06.2014 |
+| Artikel 19b | 18.06.2014 | 01.01.2015 | eingefügt | AB 27.06.2014 |
+| Artikel 21a | 18.06.2014 | 01.01.2015 | eingefügt | AB 27.06.2014 |
+
+[^1]: Die Änderungen wurden in den betreffenden Erlass eingefügt.
+[^2]: Vom Regierungsrat in Kraft gesetzt auf den 1. September 2003 (AB vom 5. September 2003).
