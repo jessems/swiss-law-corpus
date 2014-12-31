@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/63/837_843_843"
 title: "Bundesgesetz vom 20. Dezember 1946 über die Alters- und Hinterlassenenversicherung (AHVG)"
 short: "AHVG"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/837_843_843/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-63-837_843_843-20130101-de-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/837_843_843/20150101/de/pdf-a/fedlex-data-admin-ch-eli-cc-63-837_843_843-20150101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Hinterlassenenversicherung
 831.10
 
 (AHVG)1
-vom 20. Dezember 1946 (Stand am 1. Januar 2013)
+vom 20. Dezember 1946 (Stand am 1. Januar 2015)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 34quater der Bundesverfassung2,3
@@ -130,9 +130,9 @@ Fassung gemäss Ziff. I des BG vom 7. Okt. 1994 (10. AHV-Revision), in Kraft sei
 Fassung gemäss Ziff. I des BG vom 17. Juni 2011 (Verbesserung der Durchführung), in
 Kraft seit 1. Jan. 2012 (AS 2011 4745; BBl 2011 543).
 
-831.10
+Alters- und Hinterlassenenversicherung. BG
 
-AHVG
+831.10
 
 a.
 
@@ -240,7 +240,6 @@ a.30 die erwerbstätigen Kinder bis zum 31. Dezember des Jahres, in welchem sie
 das 17. Altersjahr zurückgelegt haben;
 b. und c. …31
 d.32 mitarbeitende Familienglieder, die keinen Barlohn beziehen, bis zum 31. Dezember des Jahres, in welchem sie das 20. Altersjahr vollendet haben.
-
 25
 26
 27
@@ -252,27 +251,28 @@ d.32 mitarbeitende Familienglieder, die keinen Barlohn beziehen, bis zum 31. Dez
 
 4
 
-Betrag gemäss Art. 2 der V 13 vom 21. Sept. 2012 über Anpassungen an die Lohn- und
-Preisentwicklung bei der AHV/IV/EO, in Kraft seit 1. Jan. 2013 (AS 2012 6333).
+Betrag gemäss Art. 2 der V 15 vom 15. Okt. 2014 über Anpassungen an die Lohn- und
+Preisentwicklung bei der AHV/IV/EO, in Kraft seit 1. Jan. 2015 (AS 2014 3335).
 Fassung gemäss Ziff. I des BG vom 17. Juni 2011 (Verbesserung der Durchführung), in
 Kraft seit 1. Jan. 2012 (AS 2011 4745; BBl 2011 543).
-Betrag gemäss Art. 2 der V 13 vom 21. Sept. 2012 über Anpassungen an die Lohn- und
-Preisentwicklung bei der AHV/IV/EO, in Kraft seit 1. Jan. 2013 (AS 2012 6333).
+Betrag gemäss Art. 2 der V 15 vom 15. Okt. 2014 über Anpassungen an die Lohn- und
+Preisentwicklung bei der AHV/IV/EO, in Kraft seit 1. Jan. 2015 (AS 2014 3335).
 Fassung gemäss Ziff. I des BG vom 17. Juni 2011 (Verbesserung der Durchführung), in
 Kraft seit 1. Jan. 2012 (AS 2011 4745; BBl 2011 543).
 Fassung gemäss Ziff. I des BG vom 7. Okt. 1994 (10. AHV-Revision), in Kraft seit
 1. Jan. 1997 (AS 1996 2466; BBl 1990 II 1).
-Fassung gemäss Ziff. I des BG vom 21. Dez. 1956 (AS 1957 262; BBl 1956 I 1429).
+Fassung gemäss Ziff. I des BG vom 21. Dez. 1956, in Kraft seit 1. Jan. 1957
+(AS 1957 262; BBl 1956 I 1429).
 Aufgehoben durch Ziff. I des BG vom 7. Okt. 1994 (10. AHV-Revision), mit Wirkung
 seit 1. Jan. 1997 (AS 1996 2466; BBl 1990 II 1).
 Fassung gemäss Ziff. I des BG vom 24. Juni 1977 (9. AHV-Revision), in Kraft seit
 1. Jan. 1979 (AS 1978 391; BBl 1976 III 1).
 
-831.10
-
-AHVG
+Alters- und Hinterlassenenversicherung. BG
 
 e.
+
+831.10
 
 …33
 
@@ -399,7 +399,7 @@ Beiträge von Einkommen aus selbstständiger Erwerbstätigkeit
 
 Einkommen aus selbstständiger Erwerbstätigkeit wird ein Beitrag von
 7,8 Prozent erhoben. Das Einkommen wird für die Berechnung des Beitrages auf die
-nächsten 100 Franken abgerundet. Beträgt es weniger als 56 200 Franken, aber
+nächsten 100 Franken abgerundet. Beträgt es weniger als 56 400 Franken, aber
 
 39
 40
@@ -428,9 +428,9 @@ Kraft seit 1. Jan. 2012 (AS 2011 4745; BBl 2011 543).
 Fassung gemäss Ziff. I des BG vom 17. Juni 2011 (Verbesserung der Durchführung), in
 Kraft seit 1. Jan. 2012 (AS 2011 4745; BBl 2011 543).
 
-831.10
+Alters- und Hinterlassenenversicherung. BG
 
-AHVG
+831.10
 
 mindestens 9400 Franken im Jahr,46 so vermindert sich der Beitragssatz nach einer
 vom Bundesrat aufzustellenden sinkenden Skala bis auf 4,2 Prozent.
@@ -478,10 +478,10 @@ eigene Kapital werden von den kantonalen Steuerbehörden ermittelt und den Ausgl
 
 51
 
-Beträge gemäss Art. 1 der V 13 vom 21. Sept. 2012 über Anpassungen an die Lohn- und
-Preisentwicklung bei der AHV/IV/EO, in Kraft seit 1. Jan. 2013 (AS 2012 6333).
-Beträge gemäss Art. 2 der V 13 vom 21. Sept. 2012 über Anpassungen an die Lohn- und
-Preisentwicklung bei der AHV/IV/EO, in Kraft seit 1. Jan. 2013 (AS 2012 6333).
+Beträge gemäss Art. 1 der V 15 vom 15. Okt. 2014 über Anpassungen an die Lohn- und
+Preisentwicklung bei der AHV/IV/EO, in Kraft seit 1. Jan. 2015 (AS 2014 3335).
+Beträge gemäss Art. 2 der V 15 vom 15. Okt. 2014 über Anpassungen an die Lohn- und
+Preisentwicklung bei der AHV/IV/EO, in Kraft seit 1. Jan. 2015 (AS 2014 3335).
 Fassung gemäss Ziff. I des BG vom 17. Juni 2011 (Verbesserung der Durchführung), in
 Kraft seit 1. Jan. 2012 (AS 2011 4745; BBl 2011 543).
 Fassung gemäss Ziff. I des BG vom 7. Okt. 1994 (10. AHV-Revision), in Kraft seit
@@ -517,7 +517,7 @@ Art. 1056
 
 Mindestbeitrag beträgt 392 Franken, der Höchstbeitrag entspricht dem 50-fachen
 Mindestbeitrag. Erwerbstätige, die im Kalenderjahr, gegebenenfalls mit Einschluss
-des Arbeitgeberbeitrages, weniger als 392 Franken,57 entrichten, gelten als Nichterwerbstätige. Der Bundesrat kann den Grenzbetrag nach den sozialen Verhältnissen
+des Arbeitgeberbeitrages, weniger als 392 Franken57 entrichten, gelten als Nichterwerbstätige. Der Bundesrat kann den Grenzbetrag nach den sozialen Verhältnissen
 des Versicherten erhöhen, wenn dieser nicht dauernd voll erwerbstätig ist.58
 2 Den Mindestbeitrag bezahlen:
 
@@ -529,8 +529,8 @@ des Versicherten erhöhen, wenn dieser nicht dauernd voll erwerbstätig ist.58
 
 56
 57
-
 58
+59
 
 8
 
@@ -543,6 +543,9 @@ b.
 Nichterwerbstätige, die ein Mindesteinkommen oder andere Leistungen der
 öffentlichen Sozialhilfe erhalten;
 
+c.
+
+Nichterwerbstätige, die von Drittpersonen finanziell unterstützt werden.59
 SR 831.20
 SR 834.1
 Fassung gemäss Ziff. I des BG vom 17. Juni 2011 (Verbesserung der Durchführung), in
@@ -553,19 +556,16 @@ BBl 1976 III 1). Fassung gemäss Ziff. I des BG vom 17. Juni 2011 (Verbesserung 
 Durchführung), in Kraft seit 1. Jan. 2012 (AS 2011 4745; BBl 2011 543).
 Fassung gemäss Ziff. I des BG vom 24. Juni 1977 (9. AHV-Revision), in Kraft seit
 1. Jan. 1979 (AS 1978 391; BBl 1976 III 1).
-Beträge gemäss Art. 2 Abs. 2 der V 13 vom 21. Sept. 2012 über Anpassungen an die
-Lohn- und Preisentwicklung bei der AHV/IV/EO, in Kraft seit 1. Jan. 2013 (AS 2012
-6333).
+Betrag gemäss Art. 2 der V 15 vom 15. Okt. 2014 über Anpassungen an die Lohn- und
+Preisentwicklung bei der AHV/IV/EO, in Kraft seit 1. Jan. 2015 (AS 2014 3335).
+Fassung gemäss Ziff. I des BG vom 17. Juni 2011 (Verbesserung der Durchführung), in
+Kraft seit 1. Jan. 2012 (AS 2011 4745; BBl 2011 543).
 Fassung gemäss Ziff. I des BG vom 17. Juni 2011 (Verbesserung der Durchführung), in
 Kraft seit 1. Jan. 2012 (AS 2011 4745; BBl 2011 543).
 
+Alters- und Hinterlassenenversicherung. BG
+
 831.10
-
-AHVG
-
-c.
-
-Nichterwerbstätige, die von Drittpersonen finanziell unterstützt werden.59
 
 2bis Der Bundesrat kann den Mindestbeitrag für weitere Nichterwerbstätige vorsehen,
 denen höhere Beiträge nicht zuzumuten sind.60
@@ -603,14 +603,16 @@ gemäss Artikel 5 Absatz 2 ausrichtet.
 2 Beitragspflichtig sind alle Arbeitgeber, die in der Schweiz eine Betriebsstätte haben
 
 oder in ihrem Haushalt obligatorisch versicherte Personen beschäftigen.63
-59
+3 Vorbehalten
+
+bleiben zwischenstaatliche Vereinbarungen und völkerrechtliche
+Übung hinsichtlich:
+
 60
 61
 62
 63
 
-Fassung gemäss Ziff. I des BG vom 17. Juni 2011 (Verbesserung der Durchführung), in
-Kraft seit 1. Jan. 2012 (AS 2011 4745; BBl 2011 543).
 Eingefügt durch Ziff. I des BG vom 17. Juni 2011 (Verbesserung der Durchführung), in
 Kraft seit 1. Jan. 2012 (AS 2011 4745; BBl 2011 543).
 Eingefügt durch Ziff. I des BG vom 7. Okt. 1994 (10. AHV-Revision), in Kraft seit
@@ -626,10 +628,6 @@ Fassung gemäss Ziff. I des BG vom 7. Okt. 1994 (10. AHV-Revision), in Kraft sei
 
 Alters- und Hinterlassenen- und Invalidenversicherung
 
-3 Vorbehalten
-
-bleiben zwischenstaatliche Vereinbarungen und völkerrechtliche
-Übung hinsichtlich:
 a.
 
 der Unterstellung unter die Beitragspflicht von Arbeitgebern ohne Betriebsstätte in der Schweiz;
@@ -660,14 +658,6 @@ die Bemessungs- und Beitragsperioden.66
 2bis Die Beiträge von Asylsuchenden, vorläufig Aufgenommenen und Schutzbedürftigen ohne Aufenthaltsbewilligung, die keine Erwerbstätigkeit ausüben, sind erst
 dann festzusetzen und unter Vorbehalt von Artikel 16 Absatz 1 zu entrichten, wenn:
 
-64
-65
-66
-67
-68
-
-10
-
 a.
 
 diese Personen als Flüchtlinge anerkannt wurden;
@@ -681,6 +671,21 @@ c.
 auf Grund des Alters, des Todes oder der Invalidität dieser Personen ein
 Leistungsanspruch im Sinne dieses Gesetzes oder des IVG67 entsteht.68
 
+3 In der Regel werden die von den Arbeitgebern zu entrichtenden Beiträge im form-
+
+losen Verfahren nach Artikel 51 ATSG69 eingefordert. Dies gilt in Abweichung von
+Artikel 49 Absatz 1 ATSG auch für erhebliche Beiträge.70
+4 Der Bundesrat erlässt Vorschriften über:
+64
+65
+66
+67
+68
+69
+70
+
+10
+
 Fassung gemäss Ziff. I des BG vom 17. Juni 2011 (Verbesserung der Durchführung), in
 Kraft seit 1. Jan. 2012 (AS 2011 4745; BBl 2011 543).
 Fassung gemäss Ziff. I des BG vom 24. Juni 1977 (9. AHV-Revision), in Kraft seit
@@ -690,16 +695,12 @@ Fassung gemäss Ziff. I des BG vom 30. Sept. 1953, in Kraft seit 1. Jan. 1954
 SR 831.20
 Eingefügt durch Ziff. I des BG vom 16. Dez. 2005, in Kraft seit 1. Jan. 2007
 (AS 2006 4817; BBl 2002 6845).
+SR 830.1
+Fassung gemäss Anhang Ziff. 7 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des
+Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185 910,
+1994 V 921, 1999 4523).
 
-831.10
-
-AHVG
-
-3 In der Regel werden die von den Arbeitgebern zu entrichtenden Beiträge im form-
-
-losen Verfahren nach Artikel 51 ATSG69 eingefordert. Dies gilt in Abweichung von
-Artikel 49 Absatz 1 ATSG auch für erhebliche Beiträge.70
-4 Der Bundesrat erlässt Vorschriften über:
+Alters- und Hinterlassenenversicherung. BG
 
 a.
 
@@ -709,11 +710,13 @@ b.
 
 das Mahn- und Veranlagungsverfahren;
 
+831.10
+
 c.71 die Nachzahlung zu wenig bezahlter Beiträge;
 d.72 den Erlass der Nachzahlung, auch in Abweichung von Artikel 24 ATSG;
-e.
-
 …73.74
+
+e.
 
 5 Der Bundesrat kann bestimmen, dass auf einem jährlichen massgebenden Lohn bis
 
@@ -733,8 +736,13 @@ Zuschläge
 
 kasse abzurechnen, so erhebt diese einen Zuschlag von 50 Prozent auf den geschuldeten Beiträgen. Im Wiederholungsfall erhöht die Ausgleichskasse den Zuschlag bis
 auf höchstens 100 Prozent der geschuldeten Beiträge. Der Zuschlag darf dem Arbeitnehmer nicht vom Lohn abgezogen werden.
-69
-70
+2 Die Erhebung von Zuschlägen setzt voraus, dass der Arbeitgeber wegen eines Ver-
+
+gehens oder einer Übertretung im Sinne der Artikel 87 und 88 verurteilt worden ist.
+3 Die
+
+Zuschläge werden von der Ausgleichskasse dem AHV-Ausgleichsfonds78
+überwiesen. Der Bundesrat legt den Anteil fest, den die Ausgleichskassen zur Deckung ihres Aufwandes behalten dürfen.
 
 71
 
@@ -746,11 +754,8 @@ auf höchstens 100 Prozent der geschuldeten Beiträge. Der Zuschlag darf dem Arb
 75
 76
 77
+78
 
-SR 830.1
-Fassung gemäss Anhang Ziff. 7 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des
-Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185 910,
-1994 V 921, 1999 4523).
 Fassung gemäss Anhang Ziff. 7 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des
 Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185 910,
 1994 V 921, 1999 4523).
@@ -768,21 +773,16 @@ Eingefügt durch Ziff. I des BG vom 17. Juni 2011 (Verbesserung der Durchführun
 Kraft seit 1. Jan. 2012 (AS 2011 4745; BBl 2011 543).
 Eingefügt durch Anhang Ziff. 6 des BG vom 17. Juni 2005 gegen die Schwarzarbeit,
 in Kraft seit 1. Jan. 2008 (AS 2007 359; BBl 2002 3605).
+Ausdruck gemäss Ziff. I des BG vom 17. Juni 2011 (Verbesserung der Durchführung), in
+Kraft seit 1. Jan. 2012 (AS 2011 4745; BBl 2011 543). Diese Änd. wurde im ganzen Text
+berücksichtigt.
 
 11
 
 831.10
+Art. 15
 
 Alters- und Hinterlassenen- und Invalidenversicherung
-
-2 Die Erhebung von Zuschlägen setzt voraus, dass der Arbeitgeber wegen eines Ver-
-
-gehens oder einer Übertretung im Sinne der Artikel 87 und 88 verurteilt worden ist.
-3 Die
-
-Zuschläge werden von der Ausgleichskasse dem AHV-Ausgleichsfonds78
-überwiesen. Der Bundesrat legt den Anteil fest, den die Ausgleichskassen zur Deckung ihres Aufwandes behalten dürfen.
-Art. 15
 
 Vollstreckung von Beitragsforderungen
 
@@ -813,8 +813,14 @@ Frist mit dessen Abschluss. Artikel 149a Absatz 1 des Bundesgesetzes vom 11. Apr
 188984 über Schuldbetreibung und Konkurs ist nicht anwendbar.85 Bei Entstehung
 des Rentenanspruches nicht erloschene Beitragsforderungen können in jedem Fall
 gemäss Artikel 20 Absatz 386 noch verrechnet werden.
-78
+3 Der Anspruch auf Rückerstattung zuviel bezahlter Beiträge erlischt mit Ablauf
 
+eines Jahres, nachdem der Beitragspflichtige von seinen zu hohen Leistungen
+Kenntnis erhalten hat, spätestens aber fünf Jahre nach Ablauf des Kalenderjahres, in
+dem die Beiträge bezahlt wurden. Für Beiträge nach den Artikeln 6 Absatz 1, 8
+Absatz 1 und 10 Absatz 1 endet die Frist in Abweichung von Artikel 25 Absatz 3
+ATSG in jedem Fall erst ein Jahr nach Ablauf des Kalenderjahres, in welchem die
+massgebende Steuerveranlagung rechtskräftig wurde. Sind Arbeitgeber- und Arbeitnehmerbeiträge von Leistungen bezahlt worden, die der direkten Bundessteuer vom
 79
 80
 81
@@ -826,9 +832,6 @@ gemäss Artikel 20 Absatz 386 noch verrechnet werden.
 
 12
 
-Ausdruck gemäss Ziff. I des BG vom 17. Juni 2011 (Verbesserung der Durchführung), in
-Kraft seit 1. Jan. 2012 (AS 2011 4745; BBl 2011 543). Diese Änd. wurde im ganzen Text
-berücksichtigt.
 SR 281.1
 Fassung gemäss Ziff. I des BG vom 30. Sept. 1953, in Kraft seit 1. Jan. 1954
 (AS 1954 211; BBl 1953 II 81).
@@ -842,18 +845,10 @@ Durchführung), in Kraft seit 1. Jan. 2012 (AS 2011 4745; BBl 2011 543).
 Dem Art. 20 Abs. 3 in der Fassung vom 30. Sept. 1953 entspricht heute Art. 20 Abs. 2
 in der Fassung vom 7. Okt. 1994.
 
+Alters- und Hinterlassenenversicherung. BG
+
 831.10
 
-AHVG
-
-3 Der Anspruch auf Rückerstattung zuviel bezahlter Beiträge erlischt mit Ablauf
-
-eines Jahres, nachdem der Beitragspflichtige von seinen zu hohen Leistungen
-Kenntnis erhalten hat, spätestens aber fünf Jahre nach Ablauf des Kalenderjahres, in
-dem die Beiträge bezahlt wurden. Für Beiträge nach den Artikeln 6 Absatz 1, 8
-Absatz 1 und 10 Absatz 1 endet die Frist in Abweichung von Artikel 25 Absatz 3
-ATSG in jedem Fall erst ein Jahr nach Ablauf des Kalenderjahres, in welchem die
-massgebende Steuerveranlagung rechtskräftig wurde. Sind Arbeitgeber- und Arbeitnehmerbeiträge von Leistungen bezahlt worden, die der direkten Bundessteuer vom
 Reingewinn juristischer Personen unterliegen, so erlischt der Anspruch auf Rückerstattung in Abweichung von Artikel 25 Absatz 3 ATSG ein Jahr nach Ablauf des
 Kalenderjahres, in welchem die Steuerveranlagung rechtskräftig wurde.87
 Art. 1788
@@ -874,6 +869,11 @@ berechtigt, solange sie ihren Wohnsitz und gewöhnlichen Aufenthalt (Art. 13
 ATSG92) in der Schweiz haben.93 Dieses Erfordernis ist von jeder Person, für die
 eine Rente ausgerichtet wird, einzeln zu erfüllen.94 Vorbehalten bleiben die besonderen bundesrechtlichen Vorschriften über die Rechtsstellung der Flüchtlinge und der
 Staatenlosen sowie abweichende zwischenstaatliche Vereinbarungen, insbesondere
+mit Staaten, deren Gesetzgebung den Schweizer Bürgern und ihren Hinterlassenen
+Vorteile bietet, die denjenigen dieses Gesetzes ungefähr gleichwertig sind.95 96
+2bis Bei Personen, die mehrere sich ablösende Staatsangehörigkeiten besessen haben,
+ist für die Rentenberechtigung die Staatsangehörigkeit während des Rentenbezugs
+massgebend.97
 
 87
 88
@@ -885,6 +885,9 @@ Staatenlosen sowie abweichende zwischenstaatliche Vereinbarungen, insbesondere
 93
 
 94
+95
+96
+97
 
 Fassung gemäss Ziff. I des BG vom 17. Juni 2011 (Verbesserung der Durchführung), in
 Kraft seit 1. Jan. 2012 (AS 2011 4745; BBl 2011 543).
@@ -903,18 +906,17 @@ Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II
 1994 V 921, 1999 4523).
 Satz eingefügt durch Ziff. I des BG vom 7. Okt. 1994 (10. AHV-Revision), in Kraft seit
 1. Jan. 1997 (AS 1996 2466; BBl 1990 II 1).
+Fassung gemäss Ziff. I des BG vom 30. Juni 1972, in Kraft seit 1. Jan. 1973
+(AS 1972 2483; BBl 1971 II 1057).
+Siehe auch die SchlB Änd. 7. Okt. 1994 am Ende dieses Textes.
+Eingefügt durch Ziff. I des BG vom 17. Juni 2011 (Verbesserung der Durchführung), in
+Kraft seit 1. Jan. 2012 (AS 2011 4745; BBl 2011 543).
 
 13
 
 831.10
 
 Alters- und Hinterlassenen- und Invalidenversicherung
-
-mit Staaten, deren Gesetzgebung den Schweizer Bürgern und ihren Hinterlassenen
-Vorteile bietet, die denjenigen dieses Gesetzes ungefähr gleichwertig sind.95 96
-2bis Bei Personen, die mehrere sich ablösende Staatsangehörigkeiten besessen haben,
-ist für die Rentenberechtigung die Staatsangehörigkeit während des Rentenbezugs
-massgebend.97
 
 3 Den Ausländern, die ihren Wohnsitz im Ausland haben und mit deren Heimatstaat
 
@@ -931,52 +933,9 @@ Zwangsvollstreckung und Verrechnung bei Renten102
 
 a.
 
-95
-96
-97
-98
-99
-100
-101
-102
-
-103
-
-104
-105
-106
-
-14
-
 die Forderungen aufgrund dieses Gesetzes, des IVG104, des Bundesgesetzes
 vom 25. September 1952105 über die Erwerbsersatzordnung für Dienstleistende in Armee und Zivilschutz und des Bundesgesetzes vom 20. Juni
 1952106 über die Familienzulagen in der Landwirtschaft;
-
-Fassung gemäss Ziff. I des BG vom 30. Juni 1972, in Kraft seit 1. Jan. 1973
-(AS 1972 2483; BBl 1971 II 1057).
-Siehe auch die SchlB Änd. 7. Okt. 1994 am Ende dieses Textes.
-Eingefügt durch Ziff. I des BG vom 17. Juni 2011 (Verbesserung der Durchführung), in
-Kraft seit 1. Jan. 2012 (AS 2011 4745; BBl 2011 543).
-Fassung gemäss Ziff. I des BG vom 7. Okt. 1994 (10. AHV-Revision), in Kraft seit
-1. Jan. 1997 (AS 1996 2466; BBl 1990 II 1).
-Siehe auch die SchlB Änd. 7. Okt. 1994 am Ende dieses Textes.
-Aufgehoben durch Ziff. I des BG vom 19. Dez. 1963, mit Wirkung seit 1. Jan. 1964
-(AS 1964 285; BBl 1963 II 517).
-Fassung gemäss Ziff. I des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1964
-(AS 1964 285; BBl 1963 II 517).
-Fassung gemäss Anhang Ziff. 7 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des
-Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185 910,
-1994 V 921, 1999 4523).
-Fassung gemäss Anhang Ziff. 7 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des
-Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185 910,
-1994 V 921, 1999 4523).
-SR 831.20
-SR 834.1. Heute: BG über den Erwerbsersatz für Dienstleistende und bei Mutterschaft.
-SR 836.1
-
-831.10
-
-AHVG
 
 b.
 
@@ -994,6 +953,46 @@ Art. 21108
 Altersrente109
 
 1 Anspruch auf eine Altersrente haben:
+98
+99
+100
+101
+102
+
+103
+
+104
+105
+106
+107
+108
+109
+
+14
+
+Fassung gemäss Ziff. I des BG vom 7. Okt. 1994 (10. AHV-Revision), in Kraft seit
+1. Jan. 1997 (AS 1996 2466; BBl 1990 II 1).
+Siehe auch die SchlB Änd. 7. Okt. 1994 am Ende dieses Textes.
+Aufgehoben durch Ziff. I des BG vom 19. Dez. 1963, mit Wirkung seit 1. Jan. 1964
+(AS 1964 285; BBl 1963 II 517).
+Fassung gemäss Ziff. I des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1964
+(AS 1964 285; BBl 1963 II 517).
+Fassung gemäss Anhang Ziff. 7 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des
+Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185 910,
+1994 V 921, 1999 4523).
+Fassung gemäss Anhang Ziff. 7 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des
+Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185 910,
+1994 V 921, 1999 4523).
+SR 831.20
+SR 834.1. Heute: BG über den Erwerbsersatz für Dienstleistende und bei Mutterschaft.
+SR 836.1
+Fassung gemäss Ziff. I des BG vom 7. Okt. 1994 (10. AHV-Revision), in Kraft seit
+1. Jan. 1997 (AS 1996 2466; BBl 1990 II 1).
+Fassung gemäss Ziff. I des BG vom 7. Okt. 1994 (10. AHV-Revision), in Kraft seit
+1. Jan. 1997 (AS 1996 2466; BBl 1990 II 1).
+Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG – SR 171.10)
+
+Alters- und Hinterlassenenversicherung. BG
 
 a.
 
@@ -1002,6 +1001,8 @@ Männer, welche das 65. Altersjahr vollendet haben;
 b.
 
 Frauen, welche das 64. Altersjahr vollendet haben.
+
+831.10
 
 2 Der Anspruch auf die Altersrente entsteht am ersten Tag des Monats, welcher der
 
@@ -1019,16 +1020,6 @@ für die ihr zugesprochenen Kinder überwiegend aufkommt und selbst keine Invali
 2 In Abweichung von Artikel 20 ATSG113 ist die Zusatzrente dem nicht renten-
 
 berechtigten Ehegatten auszuzahlen:
-
-107
-108
-109
-110
-111
-
-112
-113
-
 a.
 
 auf sein Verlangen, wenn der rentenberechtigte Ehegatte seiner Unterhaltspflicht gegenüber der Familie nicht nachkommt;
@@ -1037,25 +1028,7 @@ b.
 
 auf sein Verlangen, wenn die Ehegatten getrennt leben;
 
-Fassung gemäss Ziff. I des BG vom 7. Okt. 1994 (10. AHV-Revision), in Kraft seit
-1. Jan. 1997 (AS 1996 2466; BBl 1990 II 1).
-Fassung gemäss Ziff. I des BG vom 7. Okt. 1994 (10. AHV-Revision), in Kraft seit
-1. Jan. 1997 (AS 1996 2466; BBl 1990 II 1).
-Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG – SR 171.10)
-Aufgehoben durch Ziff. I des BG vom 7. Okt. 1994 (10. AHV-Revision), mit Wirkung
-seit 1. Jan. 1997 (AS 1996 2466; BBl 1990 II 1).
-Eingefügt durch Ziff. I des BG vom 19. Dez. 1963 (AS 1964 285; BBl 1963 II 517).
-Fassung gemäss Ziff. I des BG vom 7. Okt. 1994 (10. AHV-Revision), in Kraft seit
-1. Jan. 1997 (AS 1996 2466; BBl 1990 II 1).
-Siehe auch die SchlB Änd. 7. Okt. 1994 am Ende dieses Textes.
-SR 830.1
-
-15
-
-831.10
 c.
-
-Alters- und Hinterlassenen- und Invalidenversicherung
 
 von Amtes wegen, wenn die Ehegatten geschieden sind.114
 
@@ -1070,7 +1043,41 @@ Kinderrente
 
 ihres Todes eine Waisenrente beanspruchen könnte, Anspruch auf eine Kinderrente.
 Für Pflegekinder, die erst nach der Entstehung des Anspruchs auf eine Altersrente
-oder auf eine ihr vorausgehende Rente der Invalidenversicherung in Pflege genommen werden, besteht kein Anspruch auf Kinderrente, es sei denn, es handle sich um
+oder auf eine ihr vorausgehende Rente der Invalidenversicherung in Pflege genom110
+111
+
+112
+113
+114
+
+115
+
+116
+
+Aufgehoben durch Ziff. I des BG vom 7. Okt. 1994 (10. AHV-Revision), mit Wirkung
+seit 1. Jan. 1997 (AS 1996 2466; BBl 1990 II 1).
+Eingefügt durch Ziff. I des BG vom 19. Dez. 1963 (AS 1964 285; BBl 1963 II 517).
+Fassung gemäss Ziff. I des BG vom 7. Okt. 1994 (10. AHV-Revision), in Kraft seit
+1. Jan. 1997 (AS 1996 2466; BBl 1990 II 1).
+Siehe auch die SchlB Änd. 7. Okt. 1994 am Ende dieses Textes.
+SR 830.1
+Fassung gemäss Anhang Ziff. 7 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des
+Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185 910,
+1994 V 921, 1999 4523).
+Eingefügt durch Anhang Ziff. 7 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des
+Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185 910,
+1994 V 921, 1999 4523).
+Eingefügt durch Ziff. I des BG vom 30. Juni 1972 (AS 1972 2483; BBl 1971 II 1057).
+Fassung gemäss Ziff. I des BG vom 7. Okt. 1994 (10. AHV-Revision), in Kraft seit
+1. Jan. 1997 (AS 1996 2466; BBl 1990 II 1).
+
+15
+
+831.10
+
+Alters- und Hinterlassenen- und Invalidenversicherung
+
+men werden, besteht kein Anspruch auf Kinderrente, es sei denn, es handle sich um
 Kinder des andern Ehegatten.
 2 Die Kinderrente wird wie die Rente ausbezahlt, zu der sie gehört. Vorbehalten blei-
 
@@ -1091,45 +1098,10 @@ sie im Zeitpunkt der Verwitwung Kinder haben.
 
 a.
 
-114
-
-115
-
-116
-
-117
-118
-
-119
-120
-
-16
-
 Kinder des verstorbenen Ehegatten, die im Zeitpunkt der Verwitwung mit
 der Witwe oder dem Witwer im gemeinsamen Haushalt leben und von ihr
 oder ihm als Pflegekinder im Sinne von Artikel 25 Absatz 3 aufgenommen
 werden;
-
-Fassung gemäss Anhang Ziff. 7 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des
-Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185 910,
-1994 V 921, 1999 4523).
-Eingefügt durch Anhang Ziff. 7 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des
-Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185 910,
-1994 V 921, 1999 4523).
-Eingefügt durch Ziff. I des BG vom 30. Juni 1972 (AS 1972 2483; BBl 1971 II 1057).
-Fassung gemäss Ziff. I des BG vom 7. Okt. 1994 (10. AHV-Revision), in Kraft seit
-1. Jan. 1997 (AS 1996 2466; BBl 1990 II 1).
-SR 830.1
-Fassung des zweiten und dritten Satzes gemäss Anhang Ziff. 7 des BG vom 6. Okt. 2000
-über den Allgemeinen Teil des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003
-(AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
-Fassung gemäss Ziff. I des BG vom 7. Okt. 1994 (10. AHV-Revision), in Kraft seit
-1. Jan. 1997 (AS 1996 2466; BBl 1990 II 1).
-Siehe auch die SchlB Änd. 7. Okt. 1994 am Ende dieses Textes.
-
-831.10
-
-AHVG
 
 b.
 
@@ -1154,7 +1126,25 @@ mit dem Tode der Witwe oder des Witwers.
 5 Der Anspruch lebt auf, wenn die neue Ehe geschieden oder ungültig erklärt wird.
 
 Der Bundesrat regelt die Einzelheiten.
+
+117
+118
+
+SR 830.1
+Fassung des zweiten und dritten Satzes gemäss Anhang Ziff. 7 des BG vom 6. Okt. 2000
+über den Allgemeinen Teil des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003
+(AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
+119 Fassung gemäss Ziff. I des BG vom 7. Okt. 1994 (10. AHV-Revision), in Kraft seit
+1. Jan. 1997 (AS 1996 2466; BBl 1990 II 1).
+120 Siehe auch die SchlB Änd. 7. Okt. 1994 am Ende dieses Textes.
+
+16
+
+Alters- und Hinterlassenenversicherung. BG
+
 Art. 24121
+
+831.10
 
 Besondere Bestimmungen
 
@@ -1191,19 +1181,7 @@ Person ihr 45. Altersjahr zurückgelegt hat.
 2 Ist nicht mindestens eine der Voraussetzungen von Absatz 1 erfüllt, so besteht ein
 
 Anspruch auf eine Witwen- oder Witwerrente nur, wenn und solange die geschiedene Person Kinder unter 18 Jahren hat.
-
-121
-122
-
-Siehe auch die SchlB Änd. 7. Okt. 1994 am Ende dieses Textes.
-Siehe auch die SchlB Änd. 7. Okt. 1994 am Ende dieses Textes.
-
-17
-
-831.10
 Art. 24b
-
-Alters- und Hinterlassenen- und Invalidenversicherung
 
 Zusammentreffen von Witwen- oder Witwerrenten mit Alters- oder
 Invalidenrenten
@@ -1220,6 +1198,24 @@ Waisenrente
 
 rente. Sind Vater und Mutter gestorben, so haben sie Anspruch auf zwei Waisenrenten.
 2 Findelkinder haben Anspruch auf eine Waisenrente.
+
+121
+122
+123
+124
+
+Siehe auch die SchlB Änd. 7. Okt. 1994 am Ende dieses Textes.
+Siehe auch die SchlB Änd. 7. Okt. 1994 am Ende dieses Textes.
+SR 831.20
+Fassung gemäss Ziff. I des BG vom 7. Okt. 1994 (10. AHV-Revision), in Kraft seit
+1. Jan. 1997 (AS 1996 2466; BBl 1990 II 1).
+
+17
+
+831.10
+
+Alters- und Hinterlassenen- und Invalidenversicherung
+
 3 Der Bundesrat regelt den Anspruch der Pflegekinder auf Waisenrente.
 4 Der Anspruch auf die Waisenrente entsteht am ersten Tag des dem Tode des Vaters
 
@@ -1239,25 +1235,6 @@ Witwen- oder Witwerrente oder für eine Rente gemäss dem IVG127, so wird nur di
 höhere Rente ausbezahlt. Sind beide Elternteile gestorben, so wird für den Vergleich
 auf die Summe der beiden Waisenrenten abgestellt.
 
-123
-124
-
-SR 831.20
-Fassung gemäss Ziff. I des BG vom 7. Okt. 1994 (10. AHV-Revision), in Kraft seit
-1. Jan. 1997 (AS 1996 2466; BBl 1990 II 1).
-125 Aufgehoben durch Ziff. I des BG vom 7. Okt. 1994 (10. AHV-Revision), mit Wirkung
-seit 1. Jan. 1997 (AS 1996 2466; BBl 1990 II 1).
-126 Eingefügt durch Art. 82 des BG vom 19. Juni 1959 über die Invalidenversicherung
-(AS 1959 827; BBl 1958 II 1137). Fassung gemäss Ziff. I des BG vom 7. Okt. 1994
-(10. AHV-Revision), in Kraft seit 1. Jan. 1997 (AS 1996 2466; BBl 1990 II 1).
-127 SR 831.20
-
-18
-
-831.10
-
-AHVG
-
 B. Die ordentlichen Renten
 Art. 29
 
@@ -1268,6 +1245,15 @@ Bezügerkreis. Voll- und Teilrenten
 berechtigten Personen, denen für mindestens ein volles Jahr Einkommen, Erziehungs- oder Betreuungsgutschriften angerechnet werden können, oder ihre Hinterlassenen.128
 2 Die ordentlichen Renten werden ausgerichtet als:
 
+125
+126
+
+127
+128
+129
+
+18
+
 a.
 
 Vollrenten für Versicherte mit vollständiger Beitragsdauer;
@@ -1275,6 +1261,21 @@ Vollrenten für Versicherte mit vollständiger Beitragsdauer;
 b.
 
 Teilrenten für Versicherte mit unvollständiger Beitragsdauer.129
+
+Aufgehoben durch Ziff. I des BG vom 7. Okt. 1994 (10. AHV-Revision), mit Wirkung
+seit 1. Jan. 1997 (AS 1996 2466; BBl 1990 II 1).
+Eingefügt durch Art. 82 des BG vom 19. Juni 1959 über die Invalidenversicherung
+(AS 1959 827; BBl 1958 II 1137). Fassung gemäss Ziff. I des BG vom 7. Okt. 1994
+(10. AHV-Revision), in Kraft seit 1. Jan. 1997 (AS 1996 2466; BBl 1990 II 1).
+SR 831.20
+Fassung gemäss Ziff. I des BG vom 7. Okt. 1994 (10. AHV-Revision), in Kraft seit
+1. Jan. 1997 (AS 1996 2466; BBl 1990 II 1).
+Fassung gemäss Ziff. I des BG vom 7. Okt. 1994 (10. AHV-Revision), in Kraft seit
+1. Jan. 1997 (AS 1996 2466; BBl 1990 II 1).
+
+Alters- und Hinterlassenenversicherung. BG
+
+831.10
 
 I. Grundlagen der Berechnung der ordentlichen Renten
 Art. 29bis 130
@@ -1299,12 +1300,6 @@ Vollständige Beitragsdauer
 weist wie ihr Jahrgang.
 2 Als Beitragsjahre gelten Zeiten:
 
-128
-129
-130
-131
-132
-
 a.
 
 in welchen eine Person Beiträge geleistet hat;
@@ -1316,22 +1311,6 @@ in welchen der Ehegatte gemäss Artikel 3 Absatz 3 mindestens den doppelten Mind
 c.
 
 für die Erziehungs- oder Betreuungsgutschriften angerechnet werden können.
-Fassung gemäss Ziff. I des BG vom 7. Okt. 1994 (10. AHV-Revision), in Kraft seit
-1. Jan. 1997 (AS 1996 2466; BBl 1990 II 1).
-Fassung gemäss Ziff. I des BG vom 7. Okt. 1994 (10. AHV-Revision), in Kraft seit
-1. Jan. 1997 (AS 1996 2466; BBl 1990 II 1).
-Eingefügt durch Ziff. I des BG vom 7. Okt. 1994 (10. AHV-Revision), in Kraft seit
-1. Jan. 1997 (AS 1996 2466; BBl 1990 II 1).
-Siehe auch die SchlB Änd. 7. Okt. 1994 am Ende dieses Textes.
-Ursprünglich Art. 29bis. Eingefügt durch Ziff. I des BG vom 21. Dez. 1956
-(AS 1957 262; BBl 1956 I 1429). Fassung gemäss Ziff. I des BG vom 7. Okt. 1994
-(10. AHV-Revision), in Kraft seit 1. Jan. 1997 (AS 1996 2466; BBl 1990 II 1).
-
-19
-
-831.10
-
-Alters- und Hinterlassenen- und Invalidenversicherung
 
 Art. 29quater 133
 
@@ -1351,6 +1330,23 @@ den Erziehungsgutschriften;
 c.
 
 den Betreuungsgutschriften.
+
+130
+
+Eingefügt durch Ziff. I des BG vom 7. Okt. 1994 (10. AHV-Revision), in Kraft seit
+1. Jan. 1997 (AS 1996 2466; BBl 1990 II 1).
+131 Siehe auch die SchlB Änd. 7. Okt. 1994 am Ende dieses Textes.
+132 Ursprünglich Art. 29bis. Eingefügt durch Ziff. I des BG vom 21. Dez. 1956
+(AS 1957 262; BBl 1956 I 1429). Fassung gemäss Ziff. I des BG vom 7. Okt. 1994
+(10. AHV-Revision), in Kraft seit 1. Jan. 1997 (AS 1996 2466; BBl 1990 II 1).
+133 Eingefügt durch Ziff. I des BG vom 7. Okt. 1994 (10. AHV-Revision), in Kraft seit
+1. Jan. 1997 (AS 1996 2466; BBl 1990 II 1).
+
+19
+
+831.10
+
+Alters- und Hinterlassenen- und Invalidenversicherung
 
 Art. 29quinquies 134 2. Erwerbseinkommen sowie Beiträge nichterwerbstätiger
 Personen
@@ -1388,29 +1384,6 @@ b.136 aus Zeiten, in denen beide Ehegatten in der schweizerischen Alters- und Hi
 5 Absatz 4 ist nicht anwendbar für das Kalenderjahr, in dem die Ehe geschlossen
 
 oder aufgelöst wird.137
-
-133
-134
-135
-136
-137
-
-20
-
-Eingefügt durch Ziff. I des BG vom 7. Okt. 1994 (10. AHV-Revision), in Kraft seit
-1. Jan. 1997 (AS 1996 2466; BBl 1990 II 1).
-Eingefügt durch Ziff. I des BG vom 7. Okt. 1994 (10. AHV-Revision), in Kraft seit
-1. Jan. 1997 (AS 1996 2466; BBl 1990 II 1).
-Siehe auch die SchlB Änd. 7. Okt. 1994 am Ende dieses Textes.
-Fassung gemäss Ziff. I des BG vom 17. Juni 2011 (Verbesserung der Durchführung), in
-Kraft seit 1. Jan. 2012 (AS 2011 4745; BBl 2011 543).
-Fassung gemäss Ziff. I des BG vom 17. Juni 2011 (Verbesserung der Durchführung), in
-Kraft seit 1. Jan. 2012 (AS 2011 4745; BBl 2011 543).
-
-831.10
-
-AHVG
-
 6 Der
 
 Bundesrat regelt das Verfahren. Er bestimmt insbesondere, welche Ausgleichskasse die Einkommensteilung vorzunehmen hat.138
@@ -1423,6 +1396,31 @@ Art. 29sexies 139
 
 welchen ihnen die elterliche Sorge für eines oder mehrere Kinder zusteht, die das
 16. Altersjahr noch nicht erreicht haben. Dabei werden Eltern, die gemeinsam Inhaber der elterlichen Sorge sind, jedoch nicht zwei Gutschriften kumulativ gewährt.
+134
+135
+136
+137
+138
+139
+
+20
+
+Eingefügt durch Ziff. I des BG vom 7. Okt. 1994 (10. AHV-Revision), in Kraft seit
+1. Jan. 1997 (AS 1996 2466; BBl 1990 II 1).
+Siehe auch die SchlB Änd. 7. Okt. 1994 am Ende dieses Textes.
+Fassung gemäss Ziff. I des BG vom 17. Juni 2011 (Verbesserung der Durchführung), in
+Kraft seit 1. Jan. 2012 (AS 2011 4745; BBl 2011 543).
+Fassung gemäss Ziff. I des BG vom 17. Juni 2011 (Verbesserung der Durchführung), in
+Kraft seit 1. Jan. 2012 (AS 2011 4745; BBl 2011 543).
+Eingefügt durch Ziff. I des BG vom 17. Juni 2011 (Verbesserung der Durchführung), in
+Kraft seit 1. Jan. 2012 (AS 2011 4745; BBl 2011 543).
+Eingefügt durch Ziff. I des BG vom 7. Okt. 1994 (10. AHV-Revision), in Kraft seit
+1. Jan. 1997 (AS 1996 2466; BBl 1990 II 1).
+
+Alters- und Hinterlassenenversicherung. BG
+
+831.10
+
 Der Bundesrat regelt die Einzelheiten, insbesondere die Anrechnung der Erziehungsgutschrift, wenn:140
 a.141 Eltern Kinder unter ihrer Obhut haben, ohne dass ihnen die elterliche Sorge
 zusteht;
@@ -1454,33 +1452,7 @@ Art. 29septies 143
 
 mit einem anerkannten Anspruch auf eine Hilflosenentschädigung der AHV, der IV,
 der obligatorischen Unfallversicherung oder der Militärversicherung für mindestens
-mittlere Hilflosigkeit betreuen, haben Anspruch auf Anrechnung einer Betreuungsgutschrift, wenn sie die betreuten Personen für die Betreuung leicht erreichen kön138
-139
-140
-141
-142
-143
-
-Eingefügt durch Ziff. I des BG vom 17. Juni 2011 (Verbesserung der Durchführung), in
-Kraft seit 1. Jan. 2012 (AS 2011 4745; BBl 2011 543).
-Eingefügt durch Ziff. I des BG vom 7. Okt. 1994 (10. AHV-Revision), in Kraft seit
-1. Jan. 1997 (AS 1996 2466; BBl 1990 II 1).
-Fassung gemäss Anhang Ziff. 5 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000
-(AS 1999 1118 1144; BBl 1996 I 1).
-Fassung gemäss Anhang Ziff. 5 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000
-(AS 1999 1118 1144; BBl 1996 I 1).
-Eingefügt durch Anhang Ziff. 5 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000
-(AS 1999 1118 1144; BBl 1996 I 1).
-Eingefügt durch Ziff. I des BG vom 7. Okt. 1994 (10. AHV-Revision), in Kraft seit
-1. Jan. 1997 (AS 1996 2466; BBl 1990 II 1).
-
-21
-
-831.10
-
-Alters- und Hinterlassenen- und Invalidenversicherung
-
-nen.144 Sie müssen diesen Anspruch jährlich schriftlich anmelden. Verwandten sind
+mittlere Hilflosigkeit betreuen, haben Anspruch auf Anrechnung einer Betreuungsgutschrift, wenn sie die betreuten Personen für die Betreuung leicht erreichen können.144 Sie müssen diesen Anspruch jährlich schriftlich anmelden. Verwandten sind
 Ehegatten, Schwiegereltern und Stiefkinder gleichgestellt.
 2 Für Zeiten, in welchen gleichzeitig ein Anspruch auf eine Erziehungsgutschrift
 
@@ -1489,6 +1461,33 @@ besteht, kann keine Betreuungsgutschrift angerechnet werden.
 
 Bundesrat kann das Erfordernis der leichten Erreichbarkeit nach Absatz 1
 näher umschreiben.145 Er regelt das Verfahren sowie die Anrechnung der Betreuungsgutschrift für die Fälle, in denen:
+
+140
+141
+142
+143
+144
+145
+
+Fassung gemäss Anhang Ziff. 5 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000
+(AS 1999 1118 1144; BBl 1996 I 1).
+Fassung gemäss Anhang Ziff. 5 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000
+(AS 1999 1118 1144; BBl 1996 I 1).
+Eingefügt durch Anhang Ziff. 5 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000
+(AS 1999 1118 1144; BBl 1996 I 1).
+Eingefügt durch Ziff. I des BG vom 7. Okt. 1994 (10. AHV-Revision), in Kraft seit
+1. Jan. 1997 (AS 1996 2466; BBl 1990 II 1).
+Fassung gemäss Ziff. I des BG vom 17. Juni 2011 (Verbesserung der Durchführung), in
+Kraft seit 1. Jan. 2012 (AS 2011 4745; BBl 2011 543).
+Fassung gemäss Ziff. I des BG vom 17. Juni 2011 (Verbesserung der Durchführung), in
+Kraft seit 1. Jan. 2012 (AS 2011 4745; BBl 2011 543).
+
+21
+
+831.10
+
+Alters- und Hinterlassenen- und Invalidenversicherung
+
 a.
 
 mehrere Personen die Voraussetzungen der Anrechnung einer Betreuungsgutschrift erfüllen;
@@ -1525,22 +1524,6 @@ Artikel 33ter aufgewertet. Der Bundesrat lässt die Aufwertungsfaktoren jährlic
 2 Die Summe der aufgewerteten Erwerbseinkommen sowie die Erziehungs- oder
 
 Betreuungsgutschriften werden durch die Anzahl der Beitragsjahre geteilt.
-
-144
-
-Fassung gemäss Ziff. I des BG vom 17. Juni 2011 (Verbesserung der Durchführung), in
-Kraft seit 1. Jan. 2012 (AS 2011 4745; BBl 2011 543).
-145 Fassung gemäss Ziff. I des BG vom 17. Juni 2011 (Verbesserung der Durchführung), in
-Kraft seit 1. Jan. 2012 (AS 2011 4745; BBl 2011 543).
-146 Fassung gemäss Ziff. I des BG vom 7. Okt. 1994 (10. AHV-Revision), in Kraft seit
-1. Jan. 1997 (AS 1996 2466; BBl 1990 II 1).
-
-22
-
-831.10
-
-AHVG
-
 Art. 30bis 147
 
 Berechnungsvorschriften148
@@ -1548,7 +1531,36 @@ Berechnungsvorschriften148
 Der Bundesrat erlässt Vorschriften zur Berechnung der Renten.149 Dabei kann er die
 anrechenbaren Einkommen und die Renten auf- oder abrunden.150 Er kann Vorschriften erlassen über die Anrechnung der Bruchteile von Jahren und der entsprechenden Einkommen und vorsehen, dass Beitragsjahre und Erwerbseinkommen für
 die Zeit, in der eine Invalidenrente bezogen wurde, nicht angerechnet werden.151
+
+146
+147
+
+148
+149
+150
+151
+
+22
+
+Fassung gemäss Ziff. I des BG vom 7. Okt. 1994 (10. AHV-Revision), in Kraft seit
+1. Jan. 1997 (AS 1996 2466; BBl 1990 II 1).
+Eingefügt durch Ziff. I des BG vom 4. Okt. 1968 (AS 1969 111; BBl 1968 I 602). Fassung
+gemäss Ziff. I des BG vom 24. Juni 1977 (9. AHV-Revision), in Kraft seit
+1. Jan. 1979 (AS 1978 391; BBl 1976 III 1).
+Fassung gemäss Ziff. I des BG vom 17. Juni 2011 (Verbesserung der Durchführung), in
+Kraft seit 1. Jan. 2012 (AS 2011 4745; BBl 2011 543).
+Fassung gemäss Ziff. I des BG vom 17. Juni 2011 (Verbesserung der Durchführung), in
+Kraft seit 1. Jan. 2012 (AS 2011 4745; BBl 2011 543).
+Fassung des Satzes gemäss Ziff. I des BG vom 7. Okt. 1994 (10. AHV-Revision), in Kraft
+seit 1. Jan. 1997 (AS 1996 2466; BBl 1990 II 1).
+Fassung des Satzes gemäss Ziff. I des BG vom 7. Okt. 1994 (10. AHV-Revision), in Kraft
+seit 1. Jan. 1997 (AS 1996 2466; BBl 1990 II 1).
+
+Alters- und Hinterlassenenversicherung. BG
+
 Art. 30ter 152
+
+831.10
 
 Individuelle Konten
 
@@ -1579,29 +1591,21 @@ die weniger als der Mindestbeitrag entrichtet wurde.154
 
 pflichtiger Arbeitgeber und der Nichterwerbstätigen werden immer unter dem Jahr
 eingetragen, für das die Beiträge festgesetzt werden.155
+Art. 31156 157 Neufestsetzung der Rente
+Muss eine Altersrente neu festgesetzt werden, weil der Ehegatte rentenberechtigt
+oder die Ehe aufgelöst wird, so bleiben die im Zeitpunkt der erstmaligen Rentenberechnung geltenden Berechnungsvorschriften massgebend. Die aufgrund dieser
+Bestimmungen neu festgesetzte Rente ist in der Folge auf den neuesten Stand zu
+bringen.
+Art. 32158
 
-147
-
-148
-149
-150
-151
 152
 153
 154
 155
+156
+157
+158
 
-Eingefügt durch Ziff. I des BG vom 4. Okt. 1968 (AS 1969 111; BBl 1968 I 602). Fassung
-gemäss Ziff. I des BG vom 24. Juni 1977 (9. AHV-Revision), in Kraft seit
-1. Jan. 1979 (AS 1978 391; BBl 1976 III 1).
-Fassung gemäss Ziff. I des BG vom 17. Juni 2011 (Verbesserung der Durchführung), in
-Kraft seit 1. Jan. 2012 (AS 2011 4745; BBl 2011 543).
-Fassung gemäss Ziff. I des BG vom 17. Juni 2011 (Verbesserung der Durchführung), in
-Kraft seit 1. Jan. 2012 (AS 2011 4745; BBl 2011 543).
-Fassung des Satzes gemäss Ziff. I des BG vom 7. Okt. 1994 (10. AHV-Revision), in Kraft
-seit 1. Jan. 1997 (AS 1996 2466; BBl 1990 II 1).
-Fassung des Satzes gemäss Ziff. I des BG vom 7. Okt. 1994 (10. AHV-Revision), in Kraft
-seit 1. Jan. 1997 (AS 1996 2466; BBl 1990 II 1).
 Eingefügt durch Ziff. I des BG vom 4. Okt. 1968, in Kraft seit 1. Jan. 1969
 (AS 1969 111; BBl 1968 I 602).
 Eingefügt durch Anhang Ziff. 13 des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
@@ -1610,6 +1614,11 @@ Eingefügt durch Ziff. I des BG vom 17. Juni 2011 (Verbesserung der Durchführun
 Kraft seit 1. Jan. 2012 (AS 2011 4745; BBl 2011 543).
 Eingefügt durch Ziff. I des BG vom 17. Juni 2011 (Verbesserung der Durchführung), in
 Kraft seit 1. Jan. 2012 (AS 2011 4745; BBl 2011 543).
+Fassung gemäss Ziff. I des BG vom 7. Okt. 1994 (10. AHV-Revision), in Kraft seit
+1. Jan. 1997 (AS 1996 2466; BBl 1990 II 1).
+Siehe auch die SchlB Änd. 7. Okt. 1994 am Ende dieses Textes.
+Aufgehoben durch Ziff. I des BG vom 7. Okt. 1994 (10. AHV-Revision), mit Wirkung
+seit 1. Jan. 1997 (AS 1996 2466; BBl 1990 II 1).
 
 23
 
@@ -1617,12 +1626,6 @@ Kraft seit 1. Jan. 2012 (AS 2011 4745; BBl 2011 543).
 
 Alters- und Hinterlassenen- und Invalidenversicherung
 
-Art. 31156 157 Neufestsetzung der Rente
-Muss eine Altersrente neu festgesetzt werden, weil der Ehegatte rentenberechtigt
-oder die Ehe aufgelöst wird, so bleiben die im Zeitpunkt der erstmaligen Rentenberechnung geltenden Berechnungsvorschriften massgebend. Die aufgrund dieser
-Bestimmungen neu festgesetzte Rente ist in der Folge auf den neuesten Stand zu
-bringen.
-Art. 32158
 Art. 33159 160 Hinterlassenenrente
 1 Für die Berechnung der Witwen-, Witwer- und Waisenrente sind die Beitragsdauer
 
@@ -1647,39 +1650,6 @@ Rente gemäss dem IVG163 treten, ist auf die für die Berechnung der Invalidenre
 massgebende Grundlage abzustellen, falls dies für den Berechtigten vorteilhafter ist.
 1bis Bei verheirateten Personen ist die Rentenberechnung gemäss Absatz 1 anzupassen, wenn die Voraussetzungen für die Teilung und die gegenseitige Anrechnung der
 Einkommen erfüllt sind.164
-
-156
-157
-158
-159
-160
-161
-162
-163
-164
-
-24
-
-Fassung gemäss Ziff. I des BG vom 7. Okt. 1994 (10. AHV-Revision), in Kraft seit
-1. Jan. 1997 (AS 1996 2466; BBl 1990 II 1).
-Siehe auch die SchlB Änd. 7. Okt. 1994 am Ende dieses Textes.
-Aufgehoben durch Ziff. I des BG vom 7. Okt. 1994 (10. AHV-Revision), mit Wirkung
-seit 1. Jan. 1997 (AS 1996 2466; BBl 1990 II 1).
-Fassung gemäss Ziff. I des BG vom 7. Okt. 1994 (10. AHV-Revision), in Kraft seit
-1. Jan. 1997 (AS 1996 2466; BBl 1990 II 1).
-Siehe auch die SchlB Änd. 7. Okt. 1994 am Ende dieses Textes.
-Eingefügt durch Art. 82 des BG vom 19. Juni 1959 über die Invalidenversicherung, in
-Kraft seit 1. Jan. 1960 (AS 1959 827; BBl 1958 II 1137).
-Fassung gemäss Ziff. I des BG vom 7. Okt. 1994 (10. AHV-Revision), in Kraft seit
-1. Jan. 1997 (AS 1996 2466; BBl 1990 II 1).
-SR 831.20
-Eingefügt durch Ziff. I des BG vom 7. Okt. 1994 (10. AHV-Revision), in Kraft seit
-1. Jan. 1997 (AS 1996 2466; BBl 1990 II 1).
-
-831.10
-
-AHVG
-
 2 Ist die Invalidenrente gemäss Artikel 37 Absatz 2 des IVG bemessen worden, so
 
 gilt diese Bestimmung sinngemäss auch für die Alters- oder Hinterlassenenrente, die
@@ -1691,6 +1661,36 @@ bemessenen ausserordentlichen Invalidenrenten ordentliche Alters- oder Hinterlas
 4 Für die Berechnung der Altersrente einer Person, deren Ehegatte eine Invaliden-
 
 rente bezieht oder bezogen hat, wird das im Zeitpunkt der Entstehung der Invalidenrente massgebende durchschnittliche Jahreseinkommen des invaliden Ehegatten
+159
+160
+161
+162
+163
+164
+165
+166
+
+24
+
+Fassung gemäss Ziff. I des BG vom 7. Okt. 1994 (10. AHV-Revision), in Kraft seit
+1. Jan. 1997 (AS 1996 2466; BBl 1990 II 1).
+Siehe auch die SchlB Änd. 7. Okt. 1994 am Ende dieses Textes.
+Eingefügt durch Art. 82 des BG vom 19. Juni 1959 über die Invalidenversicherung, in
+Kraft seit 1. Jan. 1960 (AS 1959 827; BBl 1958 II 1137).
+Fassung gemäss Ziff. I des BG vom 7. Okt. 1994 (10. AHV-Revision), in Kraft seit
+1. Jan. 1997 (AS 1996 2466; BBl 1990 II 1).
+SR 831.20
+Eingefügt durch Ziff. I des BG vom 7. Okt. 1994 (10. AHV-Revision), in Kraft seit
+1. Jan. 1997 (AS 1996 2466; BBl 1990 II 1).
+Eingefügt durch Ziff. I des BG vom 30. Juni 1972, in Kraft seit 1. Jan. 1973
+(AS 1972 2483; BBl 1971 II 1057).
+Eingefügt durch Ziff. I des BG vom 30. Juni 1972, in Kraft seit 1. Jan. 1973
+(AS 1972 2483; BBl 1971 II 1057).
+
+Alters- und Hinterlassenenversicherung. BG
+
+831.10
+
 während der Dauer des Bezuges der Invalidenrente wie ein Erwerbseinkommen im
 Sinne von Artikel 29quinquies berücksichtigt. Beträgt der Invaliditätsgrad weniger als
 60 Prozent, so wird nur ein entsprechend herabgesetzter Teil des durchschnittlichen
@@ -1717,33 +1717,6 @@ Konsumentenpreise innerhalb eines Jahres um mehr als 4 Prozent angestiegen ist.1
 
 abrunden und das Verfahren der Rentenanpassung regeln.
 
-165
-166
-167
-168
-169
-170
-171
-
-Eingefügt durch Ziff. I des BG vom 30. Juni 1972, in Kraft seit 1. Jan. 1973
-(AS 1972 2483; BBl 1971 II 1057).
-Eingefügt durch Ziff. I des BG vom 30. Juni 1972, in Kraft seit 1. Jan. 1973
-(AS 1972 2483; BBl 1971 II 1057).
-Fassung gemäss Anhang Ziff. 3 des BG vom 21. März 2003 (4. IV-Revision), in Kraft seit
-1. Jan. 2004 (AS 2003 3837; BBl 2001 3205).
-Eingefügt durch Ziff. I des BG vom 7. Okt. 1994 (10. AHV-Revision), in Kraft seit
-1. Jan. 1997 (AS 1996 2466; BBl 1990 II 1).
-Eingefügt durch Ziff. I des BG vom 24. Juni 1977 (9. AHV-Revision), in Kraft seit
-1. Jan. 1979 (AS 1978 391; BBl 1976 III 1).
-Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997.
-Fassung gemäss Ziff. I des BG vom 13. Dez. 1991 (AS 1992 1286; BBl 1991 I 217).
-
-25
-
-831.10
-
-Alters- und Hinterlassenen- und Invalidenversicherung
-
 II. Die Vollrenten
 Art. 34172
 
@@ -1765,11 +1738,34 @@ einem Bruchteil des massgebenden durchschnittlichen Jahreseinkommens
 
 a.
 
+167
+168
+169
+170
+171
+172
+
 Ist das massgebende durchschnittliche Jahreseinkommen kleiner oder gleich
 dem 36fachen Mindestbetrag der Altersrente, so beträgt der feste Rententeil
+Fassung gemäss Anhang Ziff. 3 des BG vom 21. März 2003 (4. IV-Revision), in Kraft seit
+1. Jan. 2004 (AS 2003 3837; BBl 2001 3205).
+Eingefügt durch Ziff. I des BG vom 7. Okt. 1994 (10. AHV-Revision), in Kraft seit
+1. Jan. 1997 (AS 1996 2466; BBl 1990 II 1).
+Eingefügt durch Ziff. I des BG vom 24. Juni 1977 (9. AHV-Revision), in Kraft seit
+1. Jan. 1979 (AS 1978 391; BBl 1976 III 1).
+Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997.
+Fassung gemäss Ziff. I des BG vom 13. Dez. 1991 (AS 1992 1286; BBl 1991 I 217).
+Fassung gemäss Ziff. I des BG vom 7. Okt. 1994 (10. AHV-Revision), in Kraft seit
+1. Jan. 1997 (AS 1996 2466; BBl 1990 II 1).
+
+25
+
+831.10
+
+Alters- und Hinterlassenen- und Invalidenversicherung
+
 74/100 des Mindestbetrages der Altersrente und der variable Rententeil
 13/600 des massgebenden durchschnittlichen Jahreseinkommens.
-
 b.
 
 Ist das massgebende durchschnittliche Jahreseinkommen grösser als das
@@ -1782,8 +1778,9 @@ Ist das massgebende durchschnittliche Jahreseinkommen grösser als das
 
 einkommen höchstens zwölfmal grösser ist, und der Höchstbetrag, wenn das massgebende durchschnittliche Jahreseinkommen wenigstens zweiundsiebzigmal grösser
 ist als der Mindestbetrag.
-5 Der Mindestbetrag der vollen Altersrente von 1170 Franken173 entspricht dem Rentenindex von 100 Punkten.
+5 Der Mindestbetrag der vollen Altersrente von 1175 Franken entspricht dem Ren-
 
+tenindex von 213,6 Punkten.173
 Art. 35174
 
 2. Summe der beiden Renten für Ehepaare
@@ -1803,26 +1800,10 @@ Rente der Invalidenversicherung hat.
 2 Die Kürzung entfällt bei Ehepaaren, deren gemeinsamer Haushalt richterlich auf-
 
 gehoben wurde.
-
-172
-
-Fassung gemäss Ziff. I des BG vom 7. Okt. 1994 (10. AHV-Revision), in Kraft seit
-1. Jan. 1997 (AS 1996 2466; BBl 1990 II 1).
-173 Betrag gemäss Art. 3 der V 13 vom 21. Sept. 2012 über Anpassungen an die Lohn- und
-Preisentwicklung bei der AHV/IV/EO, in Kraft seit 1. Jan. 2013 (AS 2012 6333).
-174 Fassung gemäss Ziff. I des BG vom 7. Okt. 1994 (10. AHV-Revision), in Kraft seit
-1. Jan. 1997 (AS 1996 2466; BBl 1990 II 1).
-
-26
-
-831.10
-
-AHVG
-
 3 Die beiden Renten sind im Verhältnis ihrer Anteile an der Summe der ungekürzten
+
 Renten zu kürzen. Der Bundesrat regelt die Einzelheiten, insbesondere die Kürzung
 der beiden Renten bei Versicherten mit unvollständiger Beitragsdauer.
-
 Art. 35bis 175 176
 
 3. Zuschlag für verwitwete Bezügerinnen und Bezüger von
@@ -1830,7 +1811,25 @@ Altersrenten
 
 Verwitwete Bezügerinnen und Bezüger von Altersrenten haben Anspruch auf einen
 Zuschlag von 20 Prozent zu ihrer Rente. Rente und Zuschlag dürfen den Höchstbetrag der Altersrente nicht übersteigen.
+
+173
+
+Betrag und Rentenindex gemäss Art. 3 und 4 der V 15 vom 15. Okt. 2014 über Anpassungen an die Lohn- und Preisentwicklung bei der AHV/IV/EO, in Kraft seit 1. Jan. 2015
+(AS 2014 3335).
+174 Fassung gemäss Ziff. I des BG vom 7. Okt. 1994 (10. AHV-Revision), in Kraft seit
+1. Jan. 1997 (AS 1996 2466; BBl 1990 II 1).
+175 Eingefügt durch Ziff. I des BG vom 19. Dez. 1963 (AS 1964 285; BBl 1963 II 517).
+Fassung gemäss Ziff. I des BG vom 7. Okt. 1994 (10. AHV-Revision), in Kraft seit
+1. Jan. 1997 (AS 1996 2466; BBl 1990 II 1).
+176 Siehe auch die SchlB Änd. 7. Okt. 1994 am Ende dieses Textes.
+
+26
+
+Alters- und Hinterlassenenversicherung. BG
+
 Art. 35ter 177
+
+831.10
 
 4. Kinderrente
 
@@ -1859,37 +1858,30 @@ ist Artikel 35 sinngemäss anwendbar.
 3 Findelkinder erhalten eine Waisenrente in Höhe von 60 Prozent der maximalen
 
 Altersrente.
-
-175
-
-176
-177
-178
-179
-
-Eingefügt durch Ziff. I des BG vom 19. Dez. 1963 (AS 1964 285; BBl 1963 II 517).
-Fassung gemäss Ziff. I des BG vom 7. Okt. 1994 (10. AHV-Revision), in Kraft seit
-1. Jan. 1997 (AS 1996 2466; BBl 1990 II 1).
-Siehe auch die SchlB Änd. 7. Okt. 1994 am Ende dieses Textes.
-Eingefügt durch Ziff. I des BG vom 7. Okt. 1994 (10. AHV-Revision), in Kraft seit
-1. Jan. 1997 (AS 1996 2466; BBl 1990 II 1).
-Fassung gemäss Ziff. I des BG vom 7. Okt. 1994 (10. AHV-Revision), in Kraft seit
-1. Jan. 1997 (AS 1996 2466; BBl 1990 II 1).
-Fassung gemäss Ziff. I des BG vom 7. Okt. 1994 (10. AHV-Revision), in Kraft seit
-1. Jan. 1997 (AS 1996 2466; BBl 1990 II 1).
-
-27
-
-831.10
 Art. 37bis 180
-
-Alters- und Hinterlassenen- und Invalidenversicherung
 
 7. Zusammentreffen von Waisen- und Kinderrenten
 
 Sind für das gleiche Kind sowohl die Voraussetzungen für eine Waisenrente als auch
 für eine Kinderrente erfüllt, so beträgt die Summe der beiden Renten höchstens
 60 Prozent der maximalen Altersrente. Für die Durchführung der Kürzung ist Artikel 35 sinngemäss anwendbar.
+
+177
+
+Eingefügt durch Ziff. I des BG vom 7. Okt. 1994 (10. AHV-Revision), in Kraft seit
+1. Jan. 1997 (AS 1996 2466; BBl 1990 II 1).
+178 Fassung gemäss Ziff. I des BG vom 7. Okt. 1994 (10. AHV-Revision), in Kraft seit
+1. Jan. 1997 (AS 1996 2466; BBl 1990 II 1).
+179 Fassung gemäss Ziff. I des BG vom 7. Okt. 1994 (10. AHV-Revision), in Kraft seit
+1. Jan. 1997 (AS 1996 2466; BBl 1990 II 1).
+180 Eingefügt durch Ziff. I des BG vom 7. Okt. 1994 (10. AHV-Revision), in Kraft seit
+1. Jan. 1997 (AS 1996 2466; BBl 1990 II 1).
+
+27
+
+831.10
+
+Alters- und Hinterlassenen- und Invalidenversicherung
 
 III. Die Teilrenten
 Art. 38181
@@ -1917,7 +1909,10 @@ innerhalb dieser Frist die Rente von einem bestimmten Monat an abrufen.186
 
 wird um den versicherungstechnischen Gegenwert der nicht bezogenen Leistung
 erhöht.187
-180
+3 Der Bundesrat setzt die Erhöhungsfaktoren für Männer und Frauen einheitlich fest
+
+und ordnet das Verfahren. Er kann einzelne Rentenarten vom Aufschub ausschliessen.
+
 181
 182
 183
@@ -1931,8 +1926,6 @@ erhöht.187
 
 28
 
-Eingefügt durch Ziff. I des BG vom 7. Okt. 1994 (10. AHV-Revision), in Kraft seit
-1. Jan. 1997 (AS 1996 2466; BBl 1990 II 1).
 Fassung gemäss Ziff. I des BG vom 19. Juni 1959, in Kraft seit 1. Jan. 1960
 (AS 1959 854; BBl 1958 II 1137).
 Fassung gemäss Ziff. I des BG vom 30. Juni 1972, in Kraft seit 1. Jan. 1973
@@ -1951,14 +1944,11 @@ Fassung gemäss Ziff. I des BG vom 7. Okt. 1994 (10. AHV-Revision), in Kraft sei
 Fassung gemäss Ziff. I des BG vom 7. Okt. 1994 (10. AHV-Revision), in Kraft seit
 1. Jan. 1997 (AS 1996 2466; BBl 1990 II 1).
 
-831.10
+Alters- und Hinterlassenenversicherung. BG
 
-AHVG
-
-3 Der Bundesrat setzt die Erhöhungsfaktoren für Männer und Frauen einheitlich fest
-
-und ordnet das Verfahren. Er kann einzelne Rentenarten vom Aufschub ausschliessen.
 Art. 40188
+
+831.10
 
 Möglichkeit und Wirkung des Vorbezuges
 
@@ -2041,10 +2031,8 @@ Höhe der ausserordentlichen Renten
 
 ordentlichen Vollrenten. Vorbehalten bleibt Absatz 3.199
 2 …200
-3 In Abweichung von Artikel 69 Absätze 2 und 3 ATSG201 werden die ausserordent-
-
-lichen Kinder- und Waisenrenten gekürzt, soweit sie zusammen mit den Renten des
-Vaters und der Mutter einen vom Bundesrat festzusetzenden Höchstbetrag übersteigen.202
+3 In Abweichung von Artikel 69 Absätze 2 und 3 ATSG201 werden die ausserordentlichen Kinder- und Waisenrenten gekürzt, soweit sie zusammen mit den Renten
+des Vaters und der Mutter einen vom Bundesrat festzusetzenden Höchstbetrag übersteigen.202
 
 195
 196
@@ -2076,9 +2064,9 @@ Fassung gemäss Anhang Ziff. 7 des BG vom 6. Okt. 2000 über den Allgemeinen Tei
 Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185 910,
 1994 V 921, 1999 4523).
 
-831.10
+Alters- und Hinterlassenenversicherung. BG
 
-AHVG
+831.10
 
 D. Die Hilflosenentschädigung, der Assistenzbeitrag
 und die Hilfsmittel203
@@ -2208,9 +2196,9 @@ Fassung gemäss Anhang Ziff. 3 des BG vom 21. März 2003 (4. IV-Revision), in Kr
 1. Jan. 2004 (AS 2003 3837; BBl 2001 3205).
 SR 831.20
 
-831.10
+Alters- und Hinterlassenenversicherung. BG
 
-AHVG
+831.10
 
 E.224 Verschiedene Bestimmungen
 Art. 43quinquies 225 Überwachung des finanziellen Gleichgewichtes
@@ -2339,11 +2327,11 @@ Eingefügt durch Ziff. I des BG vom 23. Juni 2000, in Kraft seit 1. Jan. 2001
 Fassung gemäss Ziff. I des BG vom 23. Juni 2006 (Neue AHV-Versichertennummer),
 in Kraft seit 1. Dez. 2007 (AS 2007 5259; BBl 2006 501).
 
-831.10
-
-AHVG
+Alters- und Hinterlassenenversicherung. BG
 
 d.
+
+831.10
 
 ein Rückgriffsrecht gegenüber einem haftpflichtigen Dritten geltend zu machen;
 
@@ -2397,9 +2385,9 @@ Eingefügt durch Ziff. I des BG vom 23. Juni 2006 (Neue AHV-Versichertennummer),
 in Kraft seit 1. Dez. 2007 (AS 2007 5259; BBl 2006 501).
 Eingefügt durch Ziff. I des BG vom 23. Juni 2000 (AS 2000 2749; BBl 2000 255).
 Aufgehoben durch Ziff. I der V der BVers vom 21. Juni 2002, mit Wirkung seit 1. Jan.
-2013 (AS 2002 3453; BBl 2002 803).
+2003 (AS 2002 3453; BBl 2002 803).
 Aufgehoben durch Ziff. I der V der BVers vom 21. Juni 2002, mit Wirkung seit 1. Jan.
-2013 (AS 2002 3453; BBl 2002 803).
+2003 (AS 2002 3453; BBl 2002 803).
 Eingefügt durch Ziff. I des BG vom 23. Juni 2000, in Kraft seit 1. Jan. 2001
 (AS 2000 2749; BBl 2000 255).
 SR 830.1
@@ -2435,8 +2423,7 @@ der inneren Sicherheit (BWIS) erfüllt sind;
 e.
 
 im Einzelfall und auf schriftlich begründetes Gesuch hin:
-1. Sozialhilfebehörden, wenn die Daten für die Festsetzung, Änderung
-oder Rückforderung von Leistungen beziehungsweise für die Verhinderung ungerechtfertigter Bezüge erforderlich sind,
+1. Sozialhilfebehörden, wenn die Daten für die Festsetzung, Änderung oder Rückforderung von Leistungen beziehungsweise für die Verhinderung ungerechtfertigter Bezüge erforderlich sind,
 2. Zivilgerichten, wenn die Daten für die Beurteilung eines familien- oder
 erbrechtlichen Streitfalles erforderlich sind,
 3. Strafgerichten und Strafuntersuchungsbehörden, wenn die Daten für die
@@ -2481,9 +2468,9 @@ Aufgehoben durch Ziff. I der V der BVers vom 21. Juni 2002 (AS 2002 3453; BBl 20
 803). Fassung gemäss Anhang Ziff. 6 des BG vom 17. Juni 2005 gegen die Schwarzarbeit,
 in Kraft seit 1. Jan. 2008 (AS 2007 359; BBl 2002 3605).
 
-831.10
+Alters- und Hinterlassenenversicherung. BG
 
-AHVG
+831.10
 
 3 Daten, die von allgemeinem Interesse sind und sich auf die Anwendung dieses
 
@@ -2641,9 +2628,9 @@ in Kraft seit 1. Dez. 2007 (AS 2007 5259; BBl 2006 501).
 
 38
 
-831.10
+Alters- und Hinterlassenenversicherung. BG
 
-AHVG
+831.10
 
 3 Andere
 
@@ -2787,9 +2774,9 @@ Kraft seit 1. Jan. 2012 (AS 2011 4745; BBl 2011 543).
 Fassung gemäss Ziff. I des BG vom 17. Juni 2011 (Verbesserung der Durchführung), in
 Kraft seit 1. Jan. 2012 (AS 2011 4745; BBl 2011 543).
 
-831.10
+Alters- und Hinterlassenenversicherung. BG
 
-AHVG
+831.10
 
 5 In Abweichung von Artikel 58 Absatz 1 ATSG275 ist für die Beschwerde das Versicherungsgericht des Kantons zuständig, in welchem der Arbeitgeber seinen Wohnsitz hat.
 6 Die Haftung nach Artikel 78 ATSG ist ausgeschlossen.
@@ -2918,9 +2905,9 @@ Fassung gemäss Anhang Ziff. 7 des BG vom 6. Okt. 2000 über den Allgemeinen Tei
 Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II 185 910,
 1994 V 921, 1999 4523).
 
-831.10
+Alters- und Hinterlassenenversicherung. BG
 
-AHVG
+831.10
 
 steigen. Weicht die tatsächliche Beitragssumme um mehr als 10 Prozent von der
 Schätzung ab, so ist die Sicherheit entsprechend anzupassen.287
@@ -3063,9 +3050,9 @@ wegen Nichterreichens der Mindestbeitragssumme nur aufgelöst, wenn sie Beiträg
 von weniger als 1 Million Franken im Jahr einnehmen. Für die seit dem 1. Januar
 44
 
-831.10
+Alters- und Hinterlassenenversicherung. BG
 
-AHVG
+831.10
 
 1973 bis zum Inkrafttreten dieser Bestimmung errichteten Ausgleichskassen gilt ein
 Grenzbetrag von 10 Millionen Franken.290
@@ -3212,9 +3199,9 @@ Ausdruck gemäss Ziff. II Bst. a des BG vom 4. Okt. 1968, in Kraft seit 1. Jan. 
 Fassung gemäss Ziff. I des BG vom 19. Dez. 1963 (AS 1964 285; BBl 1963 II 517).
 SR 830.1
 
-831.10
+Alters- und Hinterlassenenversicherung. BG
 
-AHVG
+831.10
 
 ATSG und Artikel 70 dieses Gesetzes für von diesen beauftragten Dritten ausgeführte Kassenaufgaben bleibt bei den Gründerverbänden oder den Kantonen.301
 Art. 64
@@ -3334,11 +3321,11 @@ BBl 1991 II 185 910, 1994 V 921, 1999 4523).
 
 48
 
-831.10
-
-AHVG
+Alters- und Hinterlassenenversicherung. BG
 
 Art. 68
+
+831.10
 
 Kassenrevisionen und Arbeitgeberkontrollen
 
@@ -3444,9 +3431,9 @@ Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371; BBl 1991 II
 
 50
 
-831.10
+Alters- und Hinterlassenenversicherung. BG
 
-AHVG
+831.10
 
 D. Die Zentrale Ausgleichsstelle
 Art. 71
@@ -3571,9 +3558,9 @@ Wort gestrichen durch Anhang Ziff. 5 des BG vom 25. Juni 1982 über die beruflic
 Alters-, Hinterlassenen- und Invalidenvorsorge, mit Wirkung seit 1. Jan. 1985
 (AS 1983 797 827; BBl 1976 I 149).
 
-831.10
+Alters- und Hinterlassenenversicherung. BG
 
-AHVG
+831.10
 
 2 Der Kommission obliegt ausser den in diesem Gesetz ausdrücklich genannten Auf-
 
@@ -3690,9 +3677,9 @@ SR 830.1
 Eingefügt durch Anhang Ziff. 3 des BG vom 6. Okt. 2006 (5. IV-Revision), in Kraft seit
 1. Jan. 2008 (AS 2007 5129; BBl 2005 4459).
 
-831.10
+Alters- und Hinterlassenenversicherung. BG
 
-AHVG
+831.10
 
 wer die Versichertennummer systematisch verwendet, ohne hiefür berechtigt zu
 sein,343
@@ -3810,11 +3797,11 @@ Aufgehoben durch Anhang Ziff. 7 des BG vom 6. Okt. 2000 über den Allgemeinen Te
 des Sozialversicherungsrechts, mit Wirkung seit 1. Jan. 2003 (AS 2002 3371;
 BBl 1991 II 185 910, 1994 V 921, 1999 4523).
 
-831.10
-
-AHVG
+Alters- und Hinterlassenenversicherung. BG
 
 Art. 95356
+
+831.10
 
 Kostenübernahme und Posttaxen
 
@@ -3945,9 +3932,9 @@ BBl 1988 II 1333).
 Aufgehoben durch Ziff. I 1 des BG vom 5. Okt. 1984, mit Wirkung seit 1. Jan. 1986
 (AS 1985 2002; BBl 1981 III 737).
 
-831.10
+Alters- und Hinterlassenenversicherung. BG
 
-AHVG
+831.10
 
 Art. 101bis 374 Beiträge zur Förderung der Altershilfe
 1 Die
@@ -4085,9 +4072,9 @@ Kraft seit 1. Jan. 2008 (AS 2007 5953; BBl 2007 645).
 Fassung gemäss Ziff. I 1 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1986
 (AS 1985 2002; BBl 1981 III 737).
 
-831.10
+Alters- und Hinterlassenenversicherung. BG
 
-AHVG
+831.10
 
 Art. 105 und 106389
 
@@ -4103,9 +4090,9 @@ rung (AHV-Ausgleichsfonds) wird ein selbstständiger Fonds gebildet, dem alle Ei
 Teil, dritter Abschnitt, sowie die Ausgaben auf Grund des Regresses nach den Artikeln 72–75 ATSG390 und die Zuschüsse gemäss Artikel 69 Absatz 2 dieses Gesetzes
 belastet werden.391
 2 Der Bund leistet seinen Beitrag monatlich an den AHV-Ausgleichsfonds.392
-3 Der AHV-Ausgleichsfonds darf in der Regel nicht unter den Betrag einer Jah-
+3 Der AHV-Ausgleichsfonds darf in der Regel nicht unter den Betrag einer Jahres-
 
-resausgabe sinken.393
+ausgabe sinken.393
 Art. 108
 
 Anlage und Rechnungsführung
@@ -4205,7 +4192,7 @@ Aufgehoben durch Ziff. I des BG vom 19. Dez. 1963, mit Wirkung seit 1. Jan. 1964
 Aufgehoben durch Art. 46 Bst. a des BG vom 21. März 1969 über die Tabakbesteuerung,
 mit Wirkung seit 1. Jan. 1970 (AS 1969 645; BBl 1968 II 345).
 
-AHVG
+Alters- und Hinterlassenenversicherung. BG
 
 831.10
 
@@ -4263,7 +4250,7 @@ Verordnung (EWG) Nr. 574/72 des Rates vom 21. März 1972 über die Durchführung
 Verordnung (EWG) Nr. 1408/71 zur Anwendung der Systeme der sozialen Sicherheit auf
 Arbeitnehmer und Selbstständige sowie deren Familienangehörige, die innerhalb der
 Gemeinschaft zu- und abwandern; in der jeweils gültigen Fassung des Freizügigkeitsabkommens (SR 0.831.109.268.11) bzw. des revidierten EFTA-Übereinkommens.
-Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG – SR 171.10).
+Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG – 171.10).
 SR 0.632.31
 
 63
@@ -4286,8 +4273,8 @@ Verordnungen.
 Art. 155413
 
 Schlussbestimmungen der Änderung vom 28. Juni 1974414
-Schlussbestimmungen der Änderung vom 24. Juni 1977415
-(9. AHV-Revision)
+Schlussbestimmungen der Änderung vom 24. Juni 1977
+(9. AHV-Revision)415
 a. Erste Anpassung der Renten durch den Bundesrat416
 1 Die erste Rentenanpassung erfolgt, nachdem der Landesindex der Konsumenten-
 
@@ -4303,6 +4290,7 @@ Bis dahin setzt der Bundesrat den Aufwertungsfaktor nach Artikel 30 Absatz 4 jä
 
 Artikel 42 Absatz 1 AHVG und Artikel 2 Absatz 1 des Bundesgesetzes vom
 19. März 1965418 über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und
+
 412
 413
 
@@ -4331,7 +4319,7 @@ vollständige Inkraftsetzung der 9. AHV-Revision – AS 1979 1365).
 1986 699, 1996 2466 Anhang Ziff. 4, 1997 2952, 2000 2687, 2002 685 Ziff. I 5 701
 Ziff. I 6 3371 Anhang Ziff. 9 3453, 2003 3837 Anhang Ziff. 4, 2006 979 Art. 2 Ziff. 8,
 
-AHVG
+Alters- und Hinterlassenenversicherung. BG
 
 831.10
 
@@ -4346,7 +4334,7 @@ entstehenden Renten. Für die in diesem Zeitpunkt laufenden Renten gelten die bi
 g. … 423
 
 Schlussbestimmungen der Änderung vom 20. März 1981424
-Schlussbestimmung gemäss Änderung vom 7. Oktober 1983425
+Schlussbestimmung der Änderung vom 7. Oktober 1983425
 Schlussbestimmungen der Änderung vom 7. Oktober 1994
 (10. AHV-Revision)426
 a. Unterstellung unter die Versicherungspflicht
@@ -4459,11 +4447,11 @@ Jedem Ehegatten wird die Hälfte des bisherigen für die Ehepaarrente massgebend
 Aufgehoben durch Ziff. II 39 des BG vom 20. März 2008 zur formellen Bereinigung des
 Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
 
-831.10
-
-AHVG
+Alters- und Hinterlassenenversicherung. BG
 
 c.
+
+831.10
 
 Jedem Ehegatten wird eine Übergangsgutschrift gemäss Absatz 3 angerechnet.
 
@@ -4580,11 +4568,11 @@ verjährt ist.
 
 [AS 1992 1982, 1995 510 872 3517 Ziff. I 5]
 
-AHVG
+Alters- und Hinterlassenenversicherung. BG
 
 831.10
 
-Schlussbestimmungen zur Änderung vom 19. März 1999429
+Schlussbestimmungen der Änderung vom 19. März 1999429
 1 Der Bundesbeschluss vom 4. Oktober 1985430 über den Beitrag des Bundes und der
 Kantone an die Finanzierung der Alters- und Hinterlassenenversicherung wird aufgehoben.
 2 …431
@@ -4646,8 +4634,8 @@ Alters- und Hinterlassenen- und Invalidenversicherung
 tenstein oder Norwegen werden auch nach dem Inkrafttreten der Änderung vom
 14. Dezember 2001 im bisherigen Betrag ausgerichtet, solange die einkommensmässigen Voraussetzungen dafür erfüllt sind.
 
-Schlussbestimmung zur Änderung vom 19. Dezember 2003438
-Schlussbestimmungen zur Änderung vom 17. Dezember 2004439
+Schlussbestimmung der Änderung vom 19. Dezember 2003438
+Schlussbestimmungen der Änderung vom 17. Dezember 2004439
 1 Personen, die in der Tschechischen Republik, in Estland, Zypern, Lettland, Litauen,
 
 Ungarn, Malta, Polen, Slowenien oder in der Slowakischen Republik leben und bei
@@ -4662,7 +4650,7 @@ Rentenalter weiterführen.
 schen Republik, in Estland, Zypern, Lettland, Litauen, Ungarn, Malta, Polen, Slowenien und in der Slowakischen Republik werden auch nach Inkrafttreten des Protokolls vom 26. Oktober 2004 über die Ausdehnung des Freizügigkeitsabkommens auf
 die neuen EG-Mitgliedstaaten im bisherigen Betrag ausgerichtet, solange die Empfänger die einkommensmässigen Voraussetzungen dafür erfüllen.
 
-Schlussbestimmungen zur Änderung vom 23. Juni 2006441
+Schlussbestimmungen der Änderung vom 23. Juni 2006441
 1 Allen Personen, denen im Zeitpunkt des Inkrafttretens dieser Änderung Versicher-
 
 tennummern nach bisherigem Recht zugeteilt sind, wird eine neue Versichertennummer zugeteilt.
@@ -4683,11 +4671,11 @@ BBl 2007 6121).
 
 70
 
-AHVG
+Alters- und Hinterlassenenversicherung. BG
 
 831.10
 
-Übergangsbestimmung zur Änderung vom 6. Oktober 2006442
+Übergangsbestimmung der Änderung vom 6. Oktober 2006442
 1 Bis zum Inkrafttreten einer kantonalen Finanzierungsregelung für die Hilfe und
 
 Pflege zu Hause setzen die Kantone den Subventionsbetrag an gemeinnützige private
@@ -4698,7 +4686,7 @@ und Kantonen (NFA) fest. Sie bezahlen zudem pro Aufenthaltstag im Tagesheim
 dreissig Franken und pro ausgelieferte Mahlzeit einen Franken.
 2 …444
 
-Übergangsbestimmungen zur Änderung vom 13. Juni 2008445
+Übergangsbestimmungen der Änderung vom 13. Juni 2008445
 1 Personen, die in Bulgarien oder Rumänien leben und bei Inkrafttreten des Pro-
 
 tokolls vom 27. Mai 2008446 über die Ausdehnung des Freizügigkeitsabkommens
@@ -4714,7 +4702,7 @@ Rumänien werden auch nach Inkrafttreten des Protokolls vom 27. Mai 2008 über d
 Ausdehnung des Freizügigkeitsabkommens auf die neuen EG-Mitgliedstaaten Bulgarien und Rumänien im bisherigen Betrag ausgerichtet, solange die Empfänger die
 einkommensmässigen Voraussetzungen dafür erfüllen.
 
-Übergangsbestimmung zur Änderung vom 17. Juni 2011447
+Übergangsbestimmung der Änderung vom 17. Juni 2011447
 Aufrechnung steuerrechtlich zulässiger Abzüge
 Artikel 9 Absatz 4 gilt für alle Einkommen aus selbstständiger Erwerbstätigkeit, die
 nach dem Inkrafttreten dieser Änderung von den Steuerbehörden gemeldet werden.

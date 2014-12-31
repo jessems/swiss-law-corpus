@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/63/837_843_843"
 title: "Legge federale del 20 dicembre 1946 sull'assicurazione per la vecchiaia e per i superstiti (LAVS)"
 short: "LAVS"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/837_843_843/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-63-837_843_843-20130101-it-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/837_843_843/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-63-837_843_843-20150101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ su l’assicurazione per la vecchiaia e per i superstiti
 831.10
 
 (LAVS)1
-del 20 dicembre 1946 (Stato 1° gennaio 2013)
+del 20 dicembre 1946 (Stato 1° gennaio 2015)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 34quater della Costituzione federale2 (Cost.);3
@@ -46,7 +46,7 @@ in vigore dal 1° gen. 1979 (RU 1978 391; FF 1976 III 1).
 Nuovo testo giusta il n. 3 dell’all. LF del 21 mar. 2003 (4a revisione dell’AI), in vigore
 dal 1° gen. 2004 (RU 2003 3837; FF 2001 2851).
 4
-FF 1946 349 661. Il messaggio del 24 set. 1946 non è pubblicato in italiano.
+FF 1946 349 661. Il M del 24 set. 1946 non è pubblicato in italiano.
 5
 Introdotto dal n. 7 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto delle
 assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766,
@@ -128,9 +128,9 @@ Nuovo testo giusta il n. I della LF del 7 ott. 1994 (10a revisione dell’AVS), 
 Nuovo testo giusta il n. I della LF del 17 giu. 2011 (Miglioramento dell’esecuzione),
 in vigore dal 1° gen. 2012 (RU 2011 4745; FF 2011 497).
 
-831.10
+Assicurazione per la vecchiaia e per i superstiti. LF
 
-LAVS
+831.10
 
 3 Possono continuare ad essere assicurati:
 
@@ -244,7 +244,7 @@ sino alla fine del mese in cui le donne compiono i 64 anni, gli uomini i 65 anni
 
 a.30 gli adolescenti che esercitano un’attività lucrativa, fino al 31 dicembre
 dell’anno in cui compiono i 17 anni;
-b. e c. …31
+b. e c.31 …
 
 24
 
@@ -259,35 +259,33 @@ b. e c. …31
 
 4
 
-Nuovo contributo giusta l’art. 2 dell’O 13 del 21 sett. 2012 sugli adeguamenti
-all’evoluzione dei prezzi e dei salari nell’AVS/AI/IPG, in vigore dal 1° gen. 2013
-(RU 2012 6333).
+Nuovo contributo giusta l’art. 2 dell’O 15 del 15 ott. 2014 sugli adeguamenti
+all’evoluzione dei prezzi e dei salari nell’AVS/AI/IPG, in vigore dal 1° gen. 2015
+(RU 2014 3335).
 Nuovo testo giusta il n. I della LF del 17 giu. 2011 (Miglioramento dell’esecuzione), in
 vigore dal 1° gen. 2012 (RU 2011 4745; FF 2011 497).
-Nuovo contributo giusta l’art. 2 dell’O 13 del 21 sett. 2012 sugli adeguamenti
-all’evoluzione dei prezzi e dei salari nell’AVS/AI/IPG, in vigore dal 1° gen. 2013
-(RU 2012 6333).
+Nuovo contributo giusta l’art. 2 dell’O 15 del 15 ott. 2014 sugli adeguamenti
+all’evoluzione dei prezzi e dei salari nell’AVS/AI/IPG, in vigore dal 1° gen. 2015
+(RU 2014 3335).
 Nuovo testo giusta il n. I della LF del 17 giu. 2011 (Miglioramento dell’esecuzione), in
 vigore dal 1° gen. 2012 (RU 2011 4745; FF 2011 497).
 Il termine «contributo» è stato sostituito al termine «quota» dal n. II cpv. 1 della LF del
 19 giu. 1959, a contare dal 1° gen. 1960 (RU 1959 872; FF 1958 975).
 Nuovo testo giusta il n. I della LF del 7 ott. 1994 (10a revisione dell’AVS), in vigore dal
 1° gen. 1997 (RU 1996 2466 FF 1990 II 1).
-Nuovo testo giusta il n. I della LF del 21 dic. 1956 (RU 1957 275).
+Nuovo testo giusta il n. I della LF del 21 dic. 1956, in vigore dal 1° gen. 1957
+(RU 1957 275).
 Abrogate dal n. I della LF del 7 ott. 1994 (10a revisione dell’AVS), con effetto dal 1° gen.
 1997 (RU 1996 2466; FF 1990 II 1).
 
-831.10
+Assicurazione per la vecchiaia e per i superstiti. LF
 
-LAVS
+831.10
 
 d.32 i membri della famiglia del capo azienda che lavorano con lui, fino al
 31 dicembre dell’anno in cui compiono i 20 anni, se non ricevono un salario
 in contanti;
-e.
-
-…33
-
+e.33 …
 3 Si ritiene che paghino contributi propri, qualora il coniuge versi contributi pari
 
 almeno al doppio del contributo minimo:
@@ -427,11 +425,11 @@ vigore dal 1° gen. 2012 (RU 2011 4745; FF 2011 497).
 Introdotto dal n. I della LF del 7 ott. 1994 (10a revisione dell’AVS), in vigore dal
 1° gen. 1997 (RU 1996 2466; FF 1990 II 1).
 
-831.10
-
-LAVS
+Assicurazione per la vecchiaia e per i superstiti. LF
 
 Art. 746
+
+831.10
 
 3. Salari complessivi
 
@@ -446,7 +444,7 @@ Contributi sul reddito di un’attività lucrativa indipendente
 
 reddito di un’attività lucrativa indipendente è prelevato un contributo del
 7,8 per cento. Per il calcolo del contributo il reddito è arrotondato al multiplo di
-100 franchi immediatamente inferiore. Se il reddito è inferiore a 56 200 franchi, ma
+100 franchi immediatamente inferiore. Se il reddito è inferiore a 56 400 franchi, ma
 è almeno di 9400 franchi l’anno,48 il tasso del contributo è ridotto fino al 4,2 per
 cento secondo una tavola scalare stabilita dal Consiglio federale.
 2 Se il reddito annuo di un’attività lucrativa indipendente è uguale o inferiore a
@@ -469,7 +467,6 @@ dal reddito lordo:
 46
 47
 48
-
 49
 
 50
@@ -497,11 +494,11 @@ Nuovo testo giusta il n. I della LF del 17 giu. 2011 (Miglioramento dell’esecu
 vigore dal 1° gen. 2012 (RU 2011 4745; FF 2011 497).
 Nuovo testo giusta il n. I della LF del 17 giu. 2011 (Miglioramento dell’esecuzione), in
 vigore dal 1° gen. 2012 (RU 2011 4745; FF 2011 497).
-Nuovo reddito e nuovo contributo giusta l’art. 1 dell’O 13 del 21 sett. 2012 sugli adeguamenti all’evoluzione dei prezzi e dei salari nell’AVS/AI/IPG, in vigore dal 1° gen. 2013
-(RU 2012 6333).
-Nuovi contributi giusta l’art. 2 dell’O 13 del 21 sett. 2012 sugli adeguamenti
-all’evoluzione dei prezzi e dei salari nell’AVS/AI/IPG, in vigore dal 1° gen. 2013
-(RU 2012 6333).
+Nuovo reddito giusta l’art. 1 dell’O 15 del 15 ott. 2014 sugli adeguamenti all’evoluzione
+dei prezzi e dei salari nell’AVS/AI/IPG, in vigore dal 1° gen. 2015 (RU 2014 3335).
+Nuovo reddito e contributo giusta l’art. 2 dell’O 15 del 15 ott. 2014 sugli adeguamenti
+all’evoluzione dei prezzi e dei salari nell’AVS/AI/IPG, in vigore dal 1° gen. 2015
+(RU 2014 3335).
 Nuovo testo giusta il n. I della LF del 17 giu. 2011 (Miglioramento dell’esecuzione), in
 vigore dal 1° gen. 2012 (RU 2011 4745; FF 2011 497).
 
@@ -536,11 +533,7 @@ Il Consiglio federale può adeguare all’indice delle rendite secondo l’artic
 limiti della tavola scalare di cui all’articolo 8 e il contributo minimo di cui agli
 articoli 2, 8 e 10.
 
-III. Contributi degli assicurati che non esercitano un’attività lucrativa
-Art. 1058
-1 Gli assicurati che non esercitano un’attività lucrativa pagano un contributo secondo
-
-le loro condizioni sociali. Il contributo minimo è di 392 franchi; il contributo mas51
+51
 52
 
 53
@@ -549,8 +542,6 @@ le loro condizioni sociali. Il contributo minimo è di 392 franchi; il contribut
 56
 
 57
-
-58
 
 8
 
@@ -569,16 +560,19 @@ mod. alla fine del presente testo.
 Introdotto dal n. I della LF del 24 giu. 1977 (9a revisione dell’AVS) (RU 1978 391;
 FF 1976 III 1). Nuovo testo giusta il n. I della LF del 17 giu. 2011 (Miglioramento
 dell’esecuzione), in vigore dal 1° gen. 2012 (RU 2011 4745; FF 2011 497).
-Nuovo testo giusta il n. I della LF del 24 giu. 1977 (9a revisione dell’AVS), in vigore dal
-1° gen. 1979 (RU 1978 391; FF 1976 III 1).
+
+Assicurazione per la vecchiaia e per i superstiti. LF
 
 831.10
 
-LAVS
+III. Contributi degli assicurati che non esercitano un’attività lucrativa
+Art. 1058
+1 Gli assicurati che non esercitano un’attività lucrativa pagano un contributo secondo
 
-simo corrisponde a 50 volte il contributo minimo. Gli assicurati che esercitano
+le loro condizioni sociali. Il contributo minimo è di 392 franchi59; il contributo
+massimo corrisponde a 50 volte il contributo minimo. Gli assicurati che esercitano
 un’attività lucrativa e che, durante un anno civile, pagano contributi inferiori a 392
-franchi,59 incluso il contributo di un eventuale datore di lavoro, sono considerati
+franchi, incluso il contributo di un eventuale datore di lavoro, sono considerati
 persone senza attività lucrativa. Il Consiglio federale può aumentare l’importo limite
 in funzione delle condizioni sociali dell’assicurato per le persone che non esercitano
 durevolmente un’attività lucrativa a tempo pieno.60
@@ -599,7 +593,6 @@ c.
 le persone senza attività lucrativa assistite finanziariamente da terzi.61
 
 2bis Il Consiglio federale può prevedere che altri assicurati senza attività lucrativa
-
 paghino il contributo minimo, se non si può ragionevolmente esigere ch’essi paghino contributi più elevati.62
 3 Il Consiglio federale emana prescrizioni particolareggiate sulla cerchia delle perso-
 
@@ -613,20 +606,17 @@ compensazione competente gli studenti potenzialmente obbligati a versare contrib
 a titolo di persone non esercitanti un’attività lucrativa. Se vi acconsente, la scuola
 può essere incaricata di prelevare i contributi.63
 
-IV. Riduzione e condono dei contributi
-Art. 1164
-1 I contributi secondo gli articoli 6, 8 capoverso 1 o 10 capoverso 1, il cui pagamento
-
-non potrebbe essere ragionevolmente richiesto alle persone assicurate obbligatoriamente, possono essere adeguatamente ridotti, a richiesta motivata, per un
+58
 59
 
 60
 61
 62
 63
-64
 
-Nuovi contributi giusta l’art. 2 dell’O 13 del 21 sett. 2012 sugli adeguamenti
+Nuovo testo giusta il n. I della LF del 24 giu. 1977 (9a revisione dell’AVS), in vigore dal
+1° gen. 1979 (RU 1978 391; FF 1976 III 1).
+Nuovo contributo giusta l’art. 2 dell’O 13 del 21 sett. 2012 sugli adeguamenti
 all’evoluzione dei prezzi e dei salari nell’AVS/AI/IPG, in vigore dal 1° gen. 2013
 (RU 2012 6333).
 Nuovo testo giusta il n. I della LF del 17 giu. 2011 (Miglioramento dell’esecuzione), in
@@ -637,8 +627,6 @@ Introdotto dal n. I della LF del 17 giu. 2011 (Miglioramento dell’esecuzione),
 dal 1° gen. 2012 (RU 2011 4745; FF 2011 497).
 Introdotto dal n. I della LF del 7 ott. 1994 (10a revisione dell’AVS), in vigore dal
 1° gen. 1997 (RU 1996 2466; FF 1990 II 1).
-Nuovo testo giusta il n. I della LF del 24 giu. 1977 (9a revisione dell’AVS), in vigore dal
-1° gen. 1979 (RU 1978 391; FF 1976 III 1).
 
 9
 
@@ -646,6 +634,11 @@ Nuovo testo giusta il n. I della LF del 24 giu. 1977 (9a revisione dell’AVS), 
 
 Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
+IV. Riduzione e condono dei contributi
+Art. 1164
+1 I contributi secondo gli articoli 6, 8 capoverso 1 o 10 capoverso 1, il cui pagamento
+
+non potrebbe essere ragionevolmente richiesto alle persone assicurate obbligatoriamente, possono essere adeguatamente ridotti, a richiesta motivata, per un
 periodo di tempo determinato o indeterminato; essi non possono però essere resi
 inferiori al contributo minimo.
 2 Il contributo minimo il cui pagamento costituirebbe un onere troppo grave per le
@@ -687,6 +680,26 @@ Ammontare del contributo dei datori di lavoro
 Il contributo dei datori di lavoro è fissato al 4,2 per cento della somma dei salari
 determinanti, pagati a persone tenute al versamento dei contributi.
 
+64
+65
+66
+67
+
+10
+
+Nuovo testo giusta il n. I della LF del 24 giu. 1977 (9a revisione dell’AVS), in vigore dal
+1° gen. 1979 (RU 1978 391; FF 1976 III 1).
+Nuovo testo giusta il n. I della LF del 7 ott. 1994 (10a revisione dell’AVS), in vigore dal
+1° gen. 1997 (RU 1996 2466; FF 1990 II 1).
+Nuovo testo giusta il n. I della LF del 17 giu. 2011 (Miglioramento dell’esecuzione), in
+vigore dal 1° gen. 2012 (RU 2011 4745; FF 2011 497).
+Nuovo testo giusta il n. I della LF del 24 giu. 1977 (9a revisione dell’AVS), in vigore dal
+1° gen. 1979 (RU 1978 391; FF 1976 III 1).
+
+Assicurazione per la vecchiaia e per i superstiti. LF
+
+831.10
+
 C. Riscossione dei contributi
 Art. 14
 
@@ -696,24 +709,6 @@ Termini e procedura di riscossione
 
 da ogni paga, e devono essere versati periodicamente dal datore di lavoro insieme al
 suo contributo.
-
-65
-66
-67
-
-10
-
-Nuovo testo giusta il n. I della LF del 7 ott. 1994 (10a revisione dell’AVS), in vigore dal
-1° gen. 1997 (RU 1996 2466; FF 1990 II 1).
-Nuovo testo giusta il n. I della LF del 17 giu. 2011 (Miglioramento dell’esecuzione), in
-vigore dal 1° gen. 2012 (RU 2011 4745; FF 2011 497).
-Nuovo testo giusta il n. I della LF del 24 giu. 1977 (9a revisione dell’AVS), in vigore dal
-1° gen. 1979 (RU 1978 391; FF 1976 III 1).
-
-831.10
-
-LAVS
-
 2 I contributi del reddito proveniente da un’attività lucrativa indipendente, i contri-
 
 buti degli assicurati che non esercitano un’attività lucrativa e quelli degli assicurati i
@@ -751,12 +746,6 @@ la procedura di diffida e di tassazione d’ufficio;
 
 c.73 il pagamento di contributi arretrati;
 d.74 il condono del pagamento di contributi arretrati, anche in deroga all’articolo 24 LPGA;
-e.
-
-…75. 76
-
-5 Il Consiglio federale può stabilire che non si debbano versare contributi su un
-salario determinante annuo che non superi l’importo della rendita mensile massima
 
 68
 69
@@ -767,10 +756,6 @@ salario determinante annuo che non superi l’importo della rendita mensile mass
 73
 
 74
-
-75
-
-76
 
 Nuovo testo giusta il n. I della LF del 30 set. 1953, in vigore dal 1° gen. 1954
 (RU 1954 102; FF 1953 449).
@@ -787,11 +772,6 @@ delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 
 Nuovo testo giusta il n. 7 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
 delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178
 766, 1994 V 897, 1999 3896).
-Abrogato dal n. 7 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto delle
-assicurazioni sociali, con effetto dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766,
-1994 V 897, 1999 3896).
-Nuovo testo giusta il n. I della LF del 24 giu. 1977 (9a revisione dell’AVS), in vigore
-dal 1° gen. 1979 (RU 1978 391; FF 1976 III 1).
 
 11
 
@@ -799,6 +779,9 @@ dal 1° gen. 1979 (RU 1978 391; FF 1976 III 1).
 
 Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
+e.75 … . 76
+5 Il Consiglio federale può stabilire che non si debbano versare contributi su un
+salario determinante annuo che non superi l’importo della rendita mensile massima
 di vecchiaia; può escludere questa possibilità per determinate attività. Il lavoratore
 può tuttavia chiedere in ogni caso che il datore di lavoro versi i contributi.77
 6 Il Consiglio federale può inoltre stabilire che sul reddito annuo di un’attività lucra-
@@ -833,25 +816,22 @@ con rendite scadute.
 contro un debitore soggetto alla procedura di fallimento (art. 43 LF dell’11 apr. 1889
 sulla esecuzione e sul fallimento81).
 
-Art. 1682
+75
 
-Prescrizione
-
-1 I contributi il cui importo non è stato fissato mediante decisione formale entro un
-
-termine di cinque anni dalla fine dell’anno civile per il quale sono dovuti non possono più essere né pretesi né pagati. In deroga all’articolo 24 capoverso 1 LPGA83,
-per i contributi secondo gli articoli 6 capoverso 1, 8 capoverso 1 e 10 capoverso 1 il
-termine di prescrizione scade soltanto un anno dopo la fine dell’anno civile in cui la
+76
 77
 78
 79
 80
 81
-82
-83
 
 12
 
+Abrogata dal n. 7 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto delle
+assicurazioni sociali, con effetto dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766,
+1994 V 897, 1999 3896).
+Nuovo testo giusta il n. I della LF del 24 giu. 1977 (9a revisione dell’AVS), in vigore
+dal 1° gen. 1979 (RU 1978 391; FF 1976 III 1).
 Introdotto dal n. 6 dell’all. alla L del 17 giu. 2005 contro il lavoro nero, in vigore dal
 1° gen. 2008 (RU 2007 359; FF 2002 3243).
 Introdotto dal n. I della LF del 17 giu. 2011 (Miglioramento dell’esecuzione), in vigore
@@ -861,14 +841,20 @@ Introdotto dal n. 6 dell’all. alla L del 17 giu. 2005 contro il lavoro nero, i
 Nuovo termine giusta il n. I della LF del 17 giu. 2011 (Miglioramento dell’esecuzione),
 in vigore dal 1° gen. 2012 (RU 2011 4745; FF 2011 497).
 RS 281.1
-Nuovo testo giusta il n. I della LF del 30 set. 1953, in vigore dal 1° gen. 1954
-(RU 1954 102; FF 1953 449).
-RS 830.1
 
-LAVS
+Assicurazione per la vecchiaia e per i superstiti. LF
+
+Art. 1682
 
 831.10
 
+Prescrizione
+
+1 I contributi il cui importo non è stato fissato mediante decisione formale entro un
+
+termine di cinque anni dalla fine dell’anno civile per il quale sono dovuti non possono più essere né pretesi né pagati. In deroga all’articolo 24 capoverso 1 LPGA83,
+per i contributi secondo gli articoli 6 capoverso 1, 8 capoverso 1 e 10 capoverso 1 il
+termine di prescrizione scade soltanto un anno dopo la fine dell’anno civile in cui la
 tassazione fiscale determinante è passata in giudicato.84 Se il diritto di esigere il
 pagamento di contributi arretrati nasce da un atto punibile per il quale la legge
 penale prevede un termine di prescrizione più lungo, quest’ultimo è determinante.
@@ -891,8 +877,9 @@ fiscale determinante è passata in giudicato. Se sono stati pagati contributi pa
 su prestazioni sottoposte all’imposta federale diretta sull’utile netto delle persone
 giuridiche, il diritto alla restituzione si estingue, in deroga all’articolo 25 capoverso 3 LPGA, un anno dopo la fine dell’anno civile in cui la tassazione fiscale è
 passata in giudicato.90
-Art. 1791
 
+82
+83
 84
 85
 86
@@ -900,8 +887,10 @@ Art. 1791
 88
 89
 90
-91
 
+Nuovo testo giusta il n. I della LF del 30 set. 1953, in vigore dal 1° gen. 1954
+(RU 1954 102; FF 1953 449).
+RS 830.1
 Nuovo testo del primo e secondo per. giusta il n. I della LF del 17 giu. 2011 (Miglioramento dell’esecuzione), in vigore dal 1° gen. 2012 (RU 2011 4745; FF 2011 497).
 Nuovo testo giusta il n. I della LF del 7 ott. 1994 (10a revisione dell’AVS), in vigore dal
 1° gen. 1997 (RU 1996 2466; FF 1990 II 1).
@@ -913,14 +902,14 @@ All’art. 20 cpv. 3, nel testo del 30 set. 1953 (RU 1954 102), corrisponde ora 
 2, nel testo del 7 ott. 1994.
 Nuovo testo giusta il n. I della LF del 17 giu. 2011 (Miglioramento dell’esecuzione), in
 vigore dal 1° gen. 2012 (RU 2011 4745; FF 2011 497).
-Abrogato dal n. I della LF del 4 ott. 1968, con effetto dal 1° gen. 1969 (RU 1969 120;
-FF 1968 I 671).
 
 13
 
 831.10
 
 Assicurazione per la vecchiaia, i superstiti e l’invalidità
+
+Art. 1791
 
 Capo terzo: Rendite
 A. Diritto alla rendita
@@ -948,6 +937,7 @@ della rendita.97
 10 o 13 da stranieri, originari di Stati con i quali non è stata conclusa una convenzione internazionale, possono essere rimborsati agli stessi o ai loro superstiti. Il
 Consiglio federale disciplina i dettagli e in particolare l’entità del rimborso.98
 
+91
 92
 93
 
@@ -960,6 +950,8 @@ Consiglio federale disciplina i dettagli e in particolare l’entità del rimbor
 
 14
 
+Abrogato dal n. I della LF del 4 ott. 1968, con effetto dal 1° gen. 1969 (RU 1969 120;
+FF 1968 I 671).
 Nuovo testo giusta il n. I della LF del 7 ott. 1994 (10a revisione dell’AVS), in vigore dal
 1° gen. 1997 (RU 1996 2466; FF 1990 II 1).
 Per. abrogato dal n. 7 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto delle
@@ -976,9 +968,9 @@ dal 1° gen. 2012 (RU 2011 4745; FF 2011 497).
 Vedi anche le disp. fin della mod. del 7 ott. 1994 (10a revisione dell’AVS) alla fine del
 presente testo.
 
-831.10
+Assicurazione per la vecchiaia e per i superstiti. LF
 
-LAVS
+831.10
 
 Art. 1999
 Art. 20100
@@ -1135,9 +1127,9 @@ giusta il n. I della LF del 7 ott. 1994 (10a revisione dell’AVS), in vigore da
 (RU 1996 2466; FF 1990 II 1).
 RS 830.1
 
-831.10
+Assicurazione per la vecchiaia e per i superstiti. LF
 
-LAVS
+831.10
 
 mento per casi speciali, in deroga all’articolo 20 LPGA, segnatamente per figli di
 genitori separati o divorziati.116
@@ -1272,9 +1264,9 @@ dal 1° gen. 1997 (RU 1996 2466; FF 1990 II 1).
 
 18
 
-831.10
+Assicurazione per la vecchiaia e per i superstiti. LF
 
-LAVS
+831.10
 
 Art. 26 a 28123
 Art. 28bis 124
@@ -1422,11 +1414,11 @@ dal 1° gen. 1997 (RU 1996 2466; FF 1990 II 1).
 
 20
 
-831.10
-
-LAVS
+Assicurazione per la vecchiaia e per i superstiti. LF
 
 c.
+
+831.10
 
 il matrimonio è sciolto mediante divorzio.133
 
@@ -1564,11 +1556,11 @@ vigore dal 1° gen. 2012 (RU 2011 4745; FF 2011 497).
 
 22
 
-831.10
-
-LAVS
+Assicurazione per la vecchiaia e per i superstiti. LF
 
 Art. 30143
+
+831.10
 
 5. Determinazione del reddito annuo medio
 
@@ -1693,13 +1685,13 @@ Nuovo testo giusta il n. I della LF del 7 ott. 1994 (10a revisione dell’AVS), 
 dal 1° gen. 1997 (RU 1996 2466; FF 1990 II 1).
 Vedi anche le disp. fin della mod. del 7 ott. 1994 (10a revisione dell’AVS) alla fine del
 presente testo.
-Rettificato dalla Commissione di redazione dell’AF (art. 33 LRC – RU 1974 1051).
+Rettificato dalla Commissione di redazione dell’AF [art. 33 LRC – RU 1974 1051].
 
-831.10
-
-LAVS
+Assicurazione per la vecchiaia e per i superstiti. LF
 
 Art. 33bis 159
+
+831.10
 
 Commutazione di una rendita d’invalidità160
 
@@ -1835,17 +1827,17 @@ dal 1° gen. 1997 (RU 1996 2466; FF 1990 II 1).
 
 26
 
-831.10
+Assicurazione per la vecchiaia e per i superstiti. LF
 
-LAVS
+831.10
 
 4 L’importo minimo è pagato fino a un reddito annuo medio determinante uguale a
 
 dodici volte il suo ammontare e l’importo massimo a partire da un reddito annuo
 medio determinante uguale o superiore a settantadue volte l’importo minimo.
-5 L’importo minimo della rendita completa di vecchiaia di 1170 franchi172 corris-
+5 L’importo minimo della rendita completa di vecchiaia di 1175 franchi corrisponde
 
-ponde a un indice delle rendite di 100 punti.
+a un indice delle rendite di 213,6 punti.172
 Art. 35173
 
 2. Somma delle due rendite per coniugi
@@ -1889,8 +1881,9 @@ determinare le modalità di riduzione.
 
 172
 
-Nuovo importo giusta l’art. 3 dell’O 13 del 21 sett. 2012 sugli adeguamenti all’evoluzione
-dei prezzi e dei salari nell’AVS/AI/IPG, in vigore dal 1° gen. 2013 (RU 2012 6333).
+Nuovo importo e livello dell’indice giusta l’art. 3 e 4 dell’O 15 del 15 ott. 2014 sugli
+adeguamenti all’evoluzione dei prezzi e dei salari nell’AVS/AI/IPG, in vigore dal
+1° gen. 2015 (RU 2014 3335).
 173 Nuovo testo giusta il n. I della LF del 7 ott. 1994 (10a revisione dell’AVS), in vigore
 dal 1° gen. 1997 (RU 1996 2466; FF 1990 II 1).
 174 Introdotto dal n. I della LF del 19 dic. 1963 (RU 1964 277; FF 1963 1209). Nuovo testo
@@ -1968,9 +1961,9 @@ Nuovo testo giusta il n. I della LF del 24 giu. 1977 (9a revisione dell’AVS), 
 Nuovo testo giusta il n. I della LF del 30 giu. 1972, in vigore dal 1° gen. 1973
 (RU 1972 2314; FF 1971 II 729).
 
-831.10
+Assicurazione per la vecchiaia e per i superstiti. LF
 
-LAVS
+831.10
 
 3 Il Consiglio federale emana disposizioni particolari sulla graduazione delle rendite.
 
@@ -2108,11 +2101,11 @@ Nuovo testo del per. giusta il n. 7 dell’all. alla LF del 6 ott. 2000 sulla pa
 diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II
 178 766, 1994 V 897, 1999 3896).
 
-831.10
-
-LAVS
+Assicurazione per la vecchiaia e per i superstiti. LF
 
 Art. 43
+
+831.10
 
 Importo delle rendite straordinarie
 
@@ -2253,12 +2246,14 @@ Introdotto dal n. 4 dell’all. alla LF del 18 mar. 2011 (6a revisione AI, primo
 misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
 RS 831.20
 
+Assicurazione per la vecchiaia e per i superstiti. LF
+
 831.10
 
-LAVS
-
 Art. 43quater 218 Mezzi ausiliari
-1 Il Consiglio federale stabilisce a quali condizioni i beneficiari di rendite di vecchiaia o di prestazioni complementari con domicilio e dimora abituale in Svizzera
+1 Il Consiglio federale stabilisce a quali condizioni i beneficiari di rendite di vec-
+
+chiaia o di prestazioni complementari con domicilio e dimora abituale in Svizzera
 (art. 13 LPGA219) che abbisognano di apparecchi costosi per spostarsi, per stabilire
 contatti con il proprio ambiente o per attendere autonomamente alla propria persona,
 hanno diritto a mezzi ausiliari.220
@@ -2379,9 +2374,9 @@ FF 1976 III 1). Abrogati dal n. 7 dell’all. alla LF del 6 ott. 2000 sulla part
 diritto delle assicurazioni sociali, con effetto dal 1° gen. 2003 (RU 2002 3371; FF 1991 II
 178 766, 1994 V 897, 1999 3896).
 
-831.10
+Assicurazione per la vecchiaia e per i superstiti. LF
 
-LAVS
+831.10
 
 Capo quarto: Organizzazione
 A. In generale
@@ -2532,9 +2527,9 @@ Introdotta dal n. 8 dell’all. alla LF del 23 dic. 2011, in vigore dal 16 lug. 
 (RU 2012 3745; FF 2007 4613, 2010 6923).
 RS 120
 
-831.10
+Assicurazione per la vecchiaia e per i superstiti. LF
 
-LAVS
+831.10
 
 3.
 
@@ -2692,9 +2687,9 @@ RS 830.1
 Introdotto dal n. I della LF del 23 giu. 2006 (Nuovo numero d’assicurato dell’AVS),
 in vigore dal 1° dic. 2007 (RU 2007 5259; FF 2006 471).
 
-831.10
+Assicurazione per la vecchiaia e per i superstiti. LF
 
-LAVS
+831.10
 
 prevede una legge federale e se sono definiti lo scopo dell’utilizzazione e gli aventi
 diritto.
@@ -2839,11 +2834,11 @@ presente testo.
 Nuovo testo giusta il n. I della LF del 30 giu. 1972, in vigore dal 1° gen. 1973
 (RU 1972 2314; FF 1971 II 729).
 
-831.10
-
-LAVS
+Assicurazione per la vecchiaia e per i superstiti. LF
 
 Art. 52271
+
+831.10
 
 Responsabilità
 
@@ -2951,9 +2946,9 @@ dal 1° gen. 1997 (RU 1996 2466; FF 1990 II 1).
 
 42
 
-831.10
+Assicurazione per la vecchiaia e per i superstiti. LF
 
-LAVS
+831.10
 
 3 A giudicare le controversie sorte nello stabilire il regolamento della cassa è compe-
 
@@ -3104,9 +3099,9 @@ delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 
 
 44
 
-831.10
+Assicurazione per la vecchiaia e per i superstiti. LF
 
-LAVS
+831.10
 
 2 Il comitato direttivo si compone di rappresentanti delle associazioni fondatrici e,
 
@@ -3243,9 +3238,9 @@ Nuovo testo del per. giusta il n. I dell’O dell’AF del 21 giu. 2002, in vigo
 Nuovo testo giusta il n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001
 (RU 2000 2677; FF 1999 4303).
 
-831.10
+Assicurazione per la vecchiaia e per i superstiti. LF
 
-LAVS
+831.10
 
 IV. Disposizioni comuni
 Art. 63
@@ -3268,7 +3263,7 @@ grandi invalidi;
 d.
 
 l’allestimento del conto dei contributi riscossi, delle rendite e degli assegni
-per grandi invalidi297 pagati con i propri affiliati (datori di lavoro persone
+per grandi invalidi297 pagati con i propri affiliati (datori di lavoro, persone
 che esercitano un’attività lucrativa indipendente e persone che non esercitano un’attività lucrativa) da una parte, e con l’Ufficio centrale di compensazione, dall’altra parte;
 
 e.
@@ -3385,9 +3380,9 @@ FF 2002 715).
 Nuovo testo giusta il n. I della LF del 17 giu. 2011 (Miglioramento dell’esecuzione), in
 vigore dal 1° gen. 2012 (RU 2011 4745; FF 2011 497).
 
-831.10
+Assicurazione per la vecchiaia e per i superstiti. LF
 
-LAVS
+831.10
 
 lavoro non tenuti al pagamento dei contributi, devono, se non sono già affiliati,
 annunciarsi alla cassa cantonale di compensazione.306
@@ -3507,9 +3502,9 @@ misure atte ad impedire che le aliquote dei contributi per le spese dell’ammin
 Nuovo testo giusta il n. I della LF del 17 giu. 2011 (Miglioramento dell’esecuzione), in
 vigore dal 1° gen. 2012 (RU 2011 4745; FF 2011 497).
 
-831.10
+Assicurazione per la vecchiaia e per i superstiti. LF
 
-LAVS
+831.10
 
 2 Per le loro spese di amministrazione, alle casse potranno essere concessi dei sussi-
 
@@ -3631,11 +3626,11 @@ FF 2000 205).
 
 52
 
-831.10
-
-LAVS
+Assicurazione per la vecchiaia e per i superstiti. LF
 
 Art. 71a321
+
+831.10
 
 Responsabilità
 
@@ -3748,9 +3743,9 @@ delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 
 766, 1994 V 897, 1999 3896).
 RS 830.1
 
-831.10
+Assicurazione per la vecchiaia e per i superstiti. LF
 
-LAVS
+831.10
 
 Art. 85332
 Art. 85bis 333
@@ -3876,9 +3871,9 @@ d’assicurato dell’AVS), in vigore dal 1° dic. 2007 (RU 2007 5259; FF 2006 4
 Nuovo testo della comminatoria giusta il n. I della LF del 23 giu. 2006 (Nuovo numero
 d’assicurato dell’AVS), in vigore dal 1° dic. 2007 (RU 2007 5259; FF 2006 471).
 
-831.10
+Assicurazione per la vecchiaia e per i superstiti. LF
 
-LAVS
+831.10
 
 2 Il capoverso 1 si applica anche alle infrazioni commesse nell’azienda di una corpo-
 
@@ -4009,9 +4004,9 @@ dal 1° gen. 2012 (RU 2011 4745; FF 2011 497).
 Nuovo testo giusta il n. I della LF del 17 giu. 2011 (Miglioramento dell’esecuzione), in
 vigore dal 1° gen. 2012 (RU 2011 4745; FF 2011 497).
 
-831.10
+Assicurazione per la vecchiaia e per i superstiti. LF
 
-LAVS
+831.10
 
 3 Le spese derivanti all’Ufficio centrale di compensazione dall’applicazione della
 legge federale del 20 giugno 1952361 sugli assegni familiari nell’agricoltura e le
@@ -4144,9 +4139,9 @@ Introdotto dal n. I della LF del 21 giu. 2002 (RU 2002 3475; FF 2002 715). Abrog
 n. 107 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto
 dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
 
-831.10
+Assicurazione per la vecchiaia e per i superstiti. LF
 
-LAVS
+831.10
 
 Parte seconda: Finanziamento
 Capo primo: Mezzi finanziari
@@ -4293,9 +4288,9 @@ FF 1971 II 729).
 Nuovo testo giusta il n. I della LF del 6 ott. 2000, in vigore dal 1° feb. 2001
 (RU 2001 292; FF 2000 3447).
 
-831.10
+Assicurazione per la vecchiaia e per i superstiti. LF
 
-LAVS
+831.10
 
 composto di 11 membri. Gli assicurati, le associazioni economiche svizzere e la
 Confederazione devono essere adeguatamente rappresentati.392 Il Consiglio di
@@ -4414,9 +4409,9 @@ circolazione delle persone (RS 0.831.109.268.11), risp. dell’Accordo AELS rive
 Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl – RS 171.10).
 RS 0.632.31
 
-831.10
+Assicurazione per la vecchiaia e per i superstiti. LF
 
-LAVS
+831.10
 
 2 Laddove le disposizioni della presente legge fanno uso dell’espressione «Stati
 
@@ -4474,14 +4469,14 @@ Assicurazione per la vecchiaia, i superstiti e l’invalidità
 spondentemente i limiti di reddito stabiliti negli articoli 42 capoverso 1 della LAVS
 e 2 capoverso 1 della legge federale del 19 marzo 1965 sulle prestazioni complementari all’assicurazione per la vecchiaia, i superstiti e l’invalidità (LPC), nonché la
 tavola scalare giusta gli articoli 6 e 8 della LAVS.
-b. a d. …414
+b. a d.414 …
 e. Applicazione del regresso nei confronti di terzi responsabili415
 Gli articoli 72–75 LPGA416 si applicano ai casi in cui l’evento che motiva il risarcimento si è verificato dopo l’entrata in vigore delle presenti disposizioni.
 f. Applicazione del nuovo articolo 30 capoversi 2 e 2bis della LAVS
 L’articolo 30 capoversi 2 e 2bis della LAVS s’applica alle rendite sorte dopo la sua
 entrata in vigore. Alle rendite in corso a tale momento s’applicano le disposizioni
 previgenti, anche in caso di cambiamento del genere di rendita.
-g. …417
+g.417 …
 
 Disposizioni finali della modifica del 20 marzo 1981418
 Disposizione finale della modifica del 7 ottobre 1983419
@@ -4521,9 +4516,9 @@ l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (R
 FF 2007 5575).
 RU 1996 2466 II n. 1; FF 1990 II 1
 
-831.10
+Assicurazione per la vecchiaia e per i superstiti. LF
 
-LAVS
+831.10
 
 l’applicazione del nuovo diritto. In caso di cambiamento di datore di lavoro, si
 applica il nuovo diritto.
@@ -4532,7 +4527,7 @@ applica il nuovo diritto.
 periodo inferiore a tre anni possono chiedere, d’intesa con il datore di lavoro,
 l’adesione all’assicurazione entro il termine di un anno a partire dell’entrata in
 vigore della presente modificazione.
-b. …421
+b.421 …
 c. Introduzione di un nuovo sistema di rendite
 1 Le nuove disposizioni si applicano a tutte le rendite che insorgono dopo il 31 di-
 
@@ -4663,7 +4658,7 @@ b.
 
 quattro anni dopo l’entrata in vigore, al compimento dei 63 anni per gli uomini e dei 62 anni per le donne.
 
-LAVS
+Assicurazione per la vecchiaia e per i superstiti. LF
 
 831.10
 
@@ -4744,8 +4739,9 @@ vigore della legge federale relativa alle disposizioni concernenti la libera cir
 (AELS) che risiedono in Islanda, nel Liechtenstein o in Norvegia possono rimanere
 assoggettate a detta assicurazione durante sei anni consecutivi al massimo a decorrere dall’entrata in vigore della modifica del 14 dicembre 2001431. Chi ha già compiuto 50 anni al momento dell’entrata in vigore di detta modifica può rimanere
 assicurato fino all’età legale di pensionamento.
+2 Le prestazioni assistenziali attualmente versate ai cittadini svizzeri che vivono in
 
-423
+Islanda, nel Liechtenstein o in Norvegia continueranno ad esserlo anche dopo l’en423
 424
 425
 426
@@ -4768,13 +4764,11 @@ RU 2002 685; FF 2001 4435
 RS 0.632.31
 In vigore dal 1° giu. 2002.
 
-LAVS
+Assicurazione per la vecchiaia e per i superstiti. LF
 
 831.10
 
-2 Le prestazioni assistenziali attualmente versate ai cittadini svizzeri che vivono in
-
-Islanda, nel Liechtenstein o in Norvegia continueranno ad esserlo anche dopo l’entrata in vigore della modifica del 14 dicembre 2001, a concorrenza dell’importo che
+trata in vigore della modifica del 14 dicembre 2001, a concorrenza dell’importo che
 ricevevano fino a quel momento, fintanto che adempieranno le condizioni in materia
 di redditi.
 
@@ -4805,6 +4799,7 @@ sente modifica può essere assegnato un numero d’assicurato secondo il diritto
 3 I servizi e le istituzioni che non adempiono le condizioni per poter utilizzare sistematicamente il numero d’assicurato secondo il nuovo diritto possono continuare a
 utilizzare il numero d’assicurato secondo il diritto anteriore per un periodo di cinque
 anni.
+
 432
 
 RU 2004 1633. Abrogate dal n. II 39 della LF del 20 mar. 2008 concernente
@@ -4868,7 +4863,7 @@ finanziaria e ripartizione dei compiti tra Confederazione e Cantoni, con effetto
 
 72
 
-LAVS
+Assicurazione per la vecchiaia e per i superstiti. LF
 
 831.10
 Allegato
