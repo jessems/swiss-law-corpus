@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "980.11"
 title: "Verordnung über die Tierseuchenbekämpfung"
 lang: "de"
-version: "2010-02-01"
-source: "https://www.lexfind.ch/tolv/13489/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/227293/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3263"
 format: "pdf"
 ---
@@ -15,17 +15,17 @@ format: "pdf"
 
 Verordnung
 über die Tierseuchenbekämpfung
-Vom 2. Dezember 1997 (Stand 1. Februar 2010)
-
-Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 74 Absatz 2
-der Verfassung des Kantons Basel-Landschaft vom 17. Mai 19841), beschliesst:
+Vom 2. Dezember 1997 (Stand 1. Januar 2015)
+Der Regierungsrat des Kantons Basel-Landschaft,
+gestützt auf § 74 Absatz 2 der Verfassung des Kantons Basel-Landschaft vom
+17. Mai 19841),
+beschliesst:
 
 1 Organisation
 § 1
 Aufsicht
 1
-Die Volkswirtschafts- und Sanitätsdirektion (kurz: Direktion) übt die Aufsicht
-über den Vollzug der Tierseuchengesetzgebung, die Entsorgung tierischer Abfälle und den Viehhandel aus.
+Die Volkswirtschafts- und Gesundheitsdirektion (kurz: Direktion) übt die Aufsicht über den Vollzug der Tierseuchengesetzgebung, die Entsorgung tierischer Abfälle und den Viehhandel aus. *
 § 2
 Vollzug
 1
@@ -35,25 +35,19 @@ Organe der Tierseuchenpolizei
 1
 Organe der Tierseuchenpolizei sind:
 a.
-Die Kantonstierärztin oder der Kantonstierarzt (Art. 300 der eidgenössischen Tierseuchenverordnung vom 27. Juni 19952), kurz: TSV);
+Die Kantonstierärztin oder der Kantonstierarzt (Art. 300 der eidgenössischen Tierseuchenverordnung vom 27. Juni 1995 2), kurz: TSV);
 b.
 Die amtlichen Tierärztinnen oder amtlichen Tierärzte (Art. 302 TSV);
 c.
 Die Kontrolltierärztinnen und Kontrolltierärzte (Art. 304 TSV);
 d.
 Die nichtamtlichen Tierärztinnen und Tierärzte (Art. 11 des eidgenössischen Tierseuchengesetzes vom 1. Juli 19663), kurz: TSG);
-*
-e.
-...
+e. * ...
 f.
 Die kantonale Bieneninspektorin oder der kantonale Bieneninspektor
 (Art. 308 TSV);
 g.
 Die Bieneninspektorinnen und Bieneninspektoren (Art. 308 TSV);
-h.
-Die Schätzungsexpertinnen und Schätzungsexperten (Art. 75 TSV);
-i.
-Die Wasenmeisterinnen und Wasenmeister (Art. 311 TSV);
 1) GS 29.276, SGS 100
 2) SR 916.401
 3) SR 916.40
@@ -66,17 +60,21 @@ GS 32.961
 
 980.11
 
-j.
-k.
+h.
+i.
+j. *
+k. *
 l.
 
-Die Gemeinderäte;
-Die kantonalen und kommunalen Polizeiorgane;
+Die Schätzungsexpertinnen und Schätzungsexperten (Art. 75 TSV);
+Die Wasenmeisterinnen und Wasenmeister (Art. 311 TSV);
+Die Gemeinden;
+Die Polizei Basel-Landschaft;
 Personen und Organe, die seuchenpolizeiliche Spezialaufgaben erfüllen
 können.
 2
-Die Entschädigung der Personen nach Absatz 1 Buchstabe i und j, sowie der
-kommunalen Polizeiorgane ist Sache der Gemeinden.
+Die Entschädigung der Organe nach Absatz 1 Buchstaben i und j ist Sache
+der Gemeinden. *
 
 2 Aufgaben
 § 4
@@ -98,7 +96,8 @@ Tierseuchen und -krankheiten und erfüllen die in den nachfolgenden Bestimmungen
 § 6
 Kantonstierärztin bzw. Kantonstierarzt
 1
-Die Kantonstierärztin oder der Kantonstierarzt leitet den kantonalen Veterinärdienst und die Bekämpfung der Tierseuchen nach Massgabe von Art. 301 TSV.
+Die Kantonstierärztin oder der Kantonstierarzt leitet den kantonalen Veterinärdienst und die Bekämpfung der Tierseuchen nach Massgabe von Art. 301
+TSV.
 2
 Sie oder er trifft alle Vorkehren und Anordnungen gegenüber den Organen
 der Tierseuchenpolizei, den Tierbesitzern, den Gemeinden und Dritten im Rahmen der Tierseuchenpolizei.
@@ -110,31 +109,32 @@ Nur sie oder er kann Sperrverfügungen erlassen und aufheben.
 Der Kantonstierärztin bzw. dem Kantonstierarzt obliegen insbesondere:
 a.
 die Bezeichnung der Kontrolltierärztinnen und Kontrolltierärzte;
-b.
-die Regelung der Stellvertretung der amtlichen Tierärztinnen oder amtlichen Tierärzte untereinander;
-c.
-die Regelung der Stellvertretung der Bieneninspektorinnen bzw. Bieneninspektoren untereinander;
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.961
 
+3
+
 980.11
 
-3
-d. *
-e. *
-f.
-g.
+b.
 
-h.
-i.
-
+die Regelung der Stellvertretung der amtlichen Tierärztinnen oder amtlichen Tierärzte untereinander;
+die Regelung der Stellvertretung der Bieneninspektorinnen bzw. Bieneninspektoren untereinander;
 ...
 ...
 die Aufsicht über den Viehhandel, die Klauenpflege, sowie über die Wasenmeisterinnen und Wasenmeister;
 die Aufsicht über die Entsorgung von tierischen Abfällen und die Verwertung von Produkten und Abfällen tierischer Herkunft, sowie die Verwertung von Speiseabfällen zu Futterzwecken;
 die Mitwirkung bei Tiergesundheitsdiensten;
 die Abgabe von Heil- und Desinfektionsmitteln.
+
+c.
+d. *
+e. *
+f.
+g.
+h.
+i.
 
 § 7
 Amtliche Tierärztinnen und amtliche Tierärzte
@@ -213,12 +213,11 @@ die aufgrund der beruflichen Ausbildung oder Tätigkeit die notwendigen Kenntnis
 Sie werden auf Antrag der Kantonstierärztin bzw. des Kantonstierarztes
 gewählt.
 § 15
-Gemeinden und kommunale sowie kantonale Polizeiorgane
+Gemeinden und Polizei Basel-Landschaft *
 1
-Die Gemeinden und die Polizeiorgane haben die seuchenpolizeilichen Organe in ihrer Tätigkeit zu unterstützen.
+Die Gemeinden und die Polizei Basel-Landschaft haben die seuchenpolizeilichen Organe in ihrer Tätigkeit zu unterstützen. *
 2
-Die Kantonstierärztin oder der Kantonstierarzt und die amtlichen Tierärztinnen
-bzw. amtlichen Tierärzte erteilen den Polizeiorganen die erforderlichen Weisungen.
+Die Kantonstierärztin oder der Kantonstierarzt und die amtlichen Tierärztinnen bzw. amtlichen Tierärzte erteilen der Polizei Basel-Landschaft die erforderlichen Weisungen. *
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -231,7 +230,7 @@ GS 32.961
 
 Personen und Organe mit seuchenpolizeilichen Spezialaufgaben
 1
-Zu den Organen der Tierseuchenpolizei gehören auch jene Personen und Organe, die Kraft besonderer Voraussetzung Spezialaufgaben für die Tierseuchenpolizei erfüllen können.
+Zu den Organen der Tierseuchenpolizei gehören auch jene Personen und Or gane, die Kraft besonderer Voraussetzung Spezialaufgaben für die Tierseuchenpolizei erfüllen können.
 2
 Sie stehen im Rahmen der Erfüllung von tierseuchenpolizeilichen Spezialaufgaben unter der Aufsicht der Kantonstierärztin bzw. des Kantonstierarztes und
 handeln nach dessen Weisungen in amtlicher Funktion.
@@ -293,9 +292,8 @@ GS 32.961
 Viehmärkte, Viehausstellungen und andere Veranstaltungen
 mit Tieren
 1
-Viehmärkte und Viehausstellungen sowie Veranstaltungen mit anderen Tieren
-wie Hunden, Katzen, Kaninchen, Geflügel und Psittaciden dürfen nur mit einer
-Bewilligung der Kantonstierärztin bzw. des Kantonstierarztes durchgeführt werden.
+Viehmärkte und Viehausstellungen sowie Veranstaltungen mit anderen Tieren wie Hunden, Katzen, Kaninchen, Geflügel und Psittaciden dürfen nur mit
+einer Bewilligung der Kantonstierärztin bzw. des Kantonstierarztes durchgeführt werden.
 2
 Bei Seuchengefahr kann die Bewilligung jederzeit wieder entzogen werden.
 3
@@ -312,7 +310,7 @@ und erteilt die Bewilligungen für Wanderschafherden.
 Viehhandel
 1
 Für den Viehhandel gelten die Bestimmungen des Viehhandelskonkordates
-vom 13. September 19431).
+vom 13. September 19434).
 2
 Die Kantonstierärztin bzw. der Kantonstierarzt vollzieht die Bestimmungen.
 3
@@ -324,18 +322,18 @@ vor der jährlichen Patenterneuerung gemäss Weisung des kantonalen Veterinärdi
 § 23
 Tierkörperbeseitigung
 1
-Alle tierischen Abfälle im Sinne der Verordnung über die Entsorgung tierischer Abfälle (VETA)2), die nicht durch den Inhaber selbst entsorgt werden
+Alle tierischen Abfälle im Sinne der Verordnung über die Entsorgung tierischer Abfälle (VETA)5), die nicht durch den Inhaber selbst entsorgt werden
 müssen, sind in eine Tierkörpersammelstelle zu bringen.
 2
 Ausgenommen davon sind tote Tiere, die aufgrund ihrer Grösse nicht in die
 Tierkörpersammelstelle gebracht werden können und direkt ab Ort entsorgt
 werden. *
 3
-Direkt ab Hof werden entsorgt landwirtschaftliche Nutztiere mit einem Gewicht
-von mehr als 50 kg und Kälber. *
-
-1) GS 19.63, SGS 562.2
-2) SR 916.441.22
+Direkt ab Hof werden entsorgt landwirtschaftliche Nutztiere mit einem
+Gewicht von mehr als 50 kg und Kälber. *
+§ 24 *
+4) GS 19.63, SGS 562.2
+5) SR 916.441.22
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -345,7 +343,6 @@ GS 32.961
 
 980.11
 
-§ 24 *
 § 25
 Schlacht- und Verarbeitungsbetriebe
 1
@@ -392,7 +389,8 @@ Künstliche Besamung und Embryotransfer
 1
 Die Bewilligungen zur Durchführung der künstlichen Besamungen gemäss
 Art. 51 TSV erteilt die Kantonstierärztin bzw. der Kantonstierarzt.
-
+2
+Tätigkeiten im Zusammenhang mit Embryotransfer dürfen nur von Tierärztinnen bzw. Tierärzten mit einer Bewilligung zur Berufsausübung auf Kantonsgebiet oder unter deren Aufsicht vorgenommen werden.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.961
@@ -401,19 +399,15 @@ GS 32.961
 
 980.11
 
-2
-
-Tätigkeiten im Zusammenhang mit Embryotransfer dürfen nur von Tierärztinnen bzw. Tierärzten mit einer Bewilligung zur Berufsausübung auf Kantonsgebiet oder unter deren Aufsicht vorgenommen werden.
-
 4 Bekämpfungsmassnahmen
 § 30
 Desinfektion
 1
 Im Seuchenfall bestimmt der Veterinärdienst die Desinfektionsmittel.
 2
-Bei hochansteckenden Seuchen kann die Kantonstierärztin bzw. der Kantonstierarzt spezialisierte Unternehmen mit der Reinigung und Desinfektion eines
-verseuchten Betriebes beauftragen und die Tierhalterin bzw. den Tierhalter an
-den Kosten angemessen beteiligen.
+Bei hochansteckenden Seuchen kann die Kantonstierärztin bzw. der
+Kantonstierarzt spezialisierte Unternehmen mit der Reinigung und Desinfektion
+eines verseuchten Betriebes beauftragen und die Tierhalterin bzw. den Tierhalter an den Kosten angemessen beteiligen.
 § 31
 Einzelne Krankheiten
 1
@@ -434,7 +428,8 @@ Schätzungsverfahren
 Die Durchführung der amtlichen Schätzung erfolgt auf Anordnung der
 Kantonstierärztin bzw. des Kantonstierarztes.
 2
-Die amtliche Schätzung erfolgt durch mindestens zwei Schätzungsexpertinnen bzw. Schätzungsexperten in Anwesenheit der Tierbesitzerin oder des Tierbesitzers oder einer bevollmächtigten Vertretung.
+Die amtliche Schätzung erfolgt durch mindestens 2 Schätzungsexpertinnen
+bzw. Schätzungsexperten in Anwesenheit der Tierbesitzerin oder des Tierbesitzers oder einer bevollmächtigten Vertretung.
 3
 Das Ergebnis der Schätzung von noch lebenden Tieren ist sogleich schriftlich
 bekanntzugeben und das Protokoll bei Annahme der Schätzung durch die Tierbesitzerin bzw. den Tierbesitzer zu unterzeichnen.
@@ -443,6 +438,7 @@ Bei Bienenschäden stellen die Bieneninspektorinnen und Bieneninspektoren
 der Kantonstierärztin oder dem Kantonstierarzt Antrag auf Entschädigung.
 5
 Das Schätzungsverfahren ist kostenlos.
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.961
@@ -507,12 +503,12 @@ je Bienenvolk 50 Rp.
 2
 Für die Berechnung der Grossvieheinheiten gelten die Bestimmungen der
 Verordnung über landwirtschaftliche Begriffe und die Anerkennung von
-Betriebsformen1).
+Betriebsformen6).
 3
 Für die Beitragserhebung ist der Tierbestand am Zähltag massgebend.
 4
-Die Erhebung des Tierbestandes richtet sich nach der Verordnung über die
-Erhebung und Bearbeitung von landwirtschaftlichen Betriebsdaten 2).
+Die Erhebung des Tierbestands richtet sich nach der Verordnung vom
+23. Oktober 20137) über Informationssysteme im Bereich der Landwirtschaft. *
 5
 Die Fragebogen sind von allen Tierhalterinnen und Tierhaltern auszufüllen,
 die Beiträge an die Tierseuchenkasse entrichten müssen.
@@ -541,59 +537,50 @@ Die urteilende Behörde hat Strafurteile, Strafbefehle und Einstellungsverfügun
 sie in Rechtskraft erwachsen sind, umgehend der Kantonstierärztin bzw. dem
 Kantonstierarzt zuzustellen.
 
-1) SR 910.91
-2) SR 431.914
+6) SR 910.91
+7) SR 919.117.71
 
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.961
 
+11
+
 980.11
 
-11
 7 Schlussbestimmungen
-
 § 41
 Änderung bisherigen Rechts
 1
-Der Regierungsratsbeschluss vom 9. Dezember 1969 1) zur Interkantonalen
-Übereinkunft über den Viehhandel (Viehhandelskonkordat) wird wie folgt geändert: ...2)
+Der Regierungsratsbeschluss vom 9. Dezember 1969 8) zur Interkantonalen
+Übereinkunft über den Viehhandel (Viehhandelskonkordat) wird wie folgt geändert: ...9)
 § 43
 Aufhebung bisherigen Rechts
 1
 Es werden aufgehoben:
 a.
-Das Reglement vom 5. Januar 1983 3) über die Bekämpfung der Rinderkrankheit IBR/IPV;
+Das Reglement vom 5. Januar 1983 10) über die Bekämpfung der Rinderkrankheit IBR/IPV;
 b.
-Das Reglement vom 23. Dezember 19914) über zusätzliche Massnahmen
-zum Schutz gegen die ansteckende Pferdemetritis;
+Das Reglement vom 23. Dezember 1991 11) über zusätzliche Massnahmen zum Schutz gegen die ansteckende Pferdemetritis;
 c.
-Die Verordnung vom 1. Februar 19715) über die Tierseuchenbekämpfung;
+Die Verordnung vom 1. Februar 1971 12) über die Tierseuchenbekämpfung;
 d.
-Der Regierungsratsbeschluss vom 5. Juli 1966 6) betreffend die Verwendung von Abfallfutter für Schweine und den Impfschutz gegen Tierseuchen.
+Der Regierungsratsbeschluss vom 5. Juli 1966 13) betreffend die Verwendung von Abfallfutter für Schweine und den Impfschutz gegen Tierseuchen.
 § 44
 Inkrafttreten
 1
 Diese Verordnung tritt mit Ausnahme von Abschnitt E auf den 1. Januar 1998
 in Kraft.
 2
-Abschnitt E wird vom Regierungsrat zu einem späteren Zeitpunkt in Kraft gesetzt7).
+Abschnitt E wird vom Regierungsrat zu einem späteren Zeitpunkt in Kraft gesetzt14).
 
-1)
-2)
-3)
-4)
-5)
-6)
-7)
-
-GS 24.209, SGS 562.21
-GS 32.971
-GS 28.279, SGS 980.711
-GS 31.6, SGS 980.712
-GS 24.431, SGS 981.1
-GS 23.318, SGS 981.11
-Vom Regierungsrat am 16. Juni 1998 auf den 1. Juli 1998 in Kraft gesetzt.
+8) GS 24.209, SGS 562.21
+9) GS 32.971
+10) GS 28.279, SGS 980.711
+11) GS 31.6, SGS 980.712
+12) GS 24.431, SGS 981.1
+13) GS 23.318, SGS 981.11
+14) Vom Regierungsrat am 16. Juni 1998 auf den 1. Juli 1998 in Kraft gesetzt.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -834,6 +821,86 @@ totalrevidiert
 
 GS 37.6
 
+28.10.2014
+
+01.01.2015
+
+§ 1 Abs. 1
+
+geändert
+
+GS 2014.107
+
+28.10.2014
+
+01.01.2015
+
+§ 3 Abs. 1, lit. j.
+
+geändert
+
+GS 2014.107
+
+28.10.2014
+
+01.01.2015
+
+§ 3 Abs. 1, lit. k.
+
+geändert
+
+GS 2014.107
+
+28.10.2014
+
+01.01.2015
+
+§ 3 Abs. 2
+
+geändert
+
+GS 2014.107
+
+28.10.2014
+
+01.01.2015
+
+§ 15
+
+Titel geändert
+
+GS 2014.107
+
+28.10.2014
+
+01.01.2015
+
+§ 15 Abs. 1
+
+geändert
+
+GS 2014.107
+
+28.10.2014
+
+01.01.2015
+
+§ 15 Abs. 2
+
+geändert
+
+GS 2014.107
+
+28.10.2014
+
+01.01.2015
+
+§ 37 Abs. 4
+
+geändert
+
+GS 2014.107
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.961
@@ -863,6 +930,16 @@ Erstfassung
 
 GS 32.961
 
+§ 1 Abs. 1
+
+28.10.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.107
+
 § 3 Abs. 1, lit. e.
 
 12.10.1999
@@ -872,6 +949,36 @@ GS 32.961
 aufgehoben
 
 GS 33.796
+
+§ 3 Abs. 1, lit. j.
+
+28.10.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.107
+
+§ 3 Abs. 1, lit. k.
+
+28.10.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.107
+
+§ 3 Abs. 2
+
+28.10.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.107
 
 § 6 Abs. 5, lit. d.
 
@@ -912,6 +1019,36 @@ GS 33.796
 totalrevidiert
 
 GS 37.6
+
+§ 15
+
+28.10.2014
+
+01.01.2015
+
+Titel geändert
+
+GS 2014.107
+
+§ 15 Abs. 1
+
+28.10.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.107
+
+§ 15 Abs. 2
+
+28.10.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.107
 
 § 17 Abs. 2
 
@@ -1042,6 +1179,16 @@ GS 33.796
 geändert
 
 GS 35.445
+
+§ 37 Abs. 4
+
+28.10.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.107
 
 § 37 Abs. 7
 
