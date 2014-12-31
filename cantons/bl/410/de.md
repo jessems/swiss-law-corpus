@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "410"
 title: "Gesetz über die Enteignung"
 lang: "de"
-version: "2014-04-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/410/versions/1105/show_as_json"
+version: "2015-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/410/versions/1875/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2485"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Gesetz<br>über die Enteignung
 
-Vom 19.06.1950 (Stand 01.04.2014)
+Vom 19.06.1950 (Stand 01.01.2015)
 
 Der Landrat des Kantons Basel-Landschaft,
 
-in Ausführung von § 9 der Staatsverfassung, in Erwägung, dass die geltenden gesetzlichen Bestimmungen über das Enteignungswesen lückenhaft und revisionsbedürftig sind, dass es aus Gründen der Zweckmässigkeit geboten erscheint, bei der Neugestaltung des Enteignungsrechtes die Bestimmungen des Bundesrechtes über die Enteignung soweit als möglich in die kantonale Gesetzgebung zu übernehmen,
+in Ausführung von § 9 der Staatsverfassung, in Erwägung, dass die geltenden gesetzlichen Bestimmungen über das Enteignungswesen lückenhaft und revisionsbedürftig sind, dass es aus Gründen der Zweckmässigkeit geboten erscheint, bei der Neugestaltung des Enteignungsrechtes die Bestimmungen des Bundesrechtes über die Enteignung so weit als möglich in die kantonale Gesetzgebung zu übernehmen,
 
 beschliesst als Gesetz:
 
@@ -25,7 +25,7 @@ beschliesst als Gesetz:
 
 ###### § 1
 
-<sup>1</sup> Dieses Gesetz findet auf alle Enteignungen Anwendung, die auf dem Gebiete des Kantons vorgenommen werden mit Ausnahme der Enteignungen, die nach Bundesrecht durchzuführen sind.
+<sup>1</sup> Dieses Gesetz findet auf alle Enteignungen Anwendung, die auf dem Gebiete des Kantons vorgenommen werden, mit Ausnahme der Enteignungen, die nach Bundesrecht durchzuführen sind.
 
 # 2 Materielles Enteignungsrecht
 
@@ -33,7 +33,7 @@ beschliesst als Gesetz:
 
 ###### § 2 1. Enteignungsfälle
 
-<sup>1</sup> Das Enteignungsrecht (Expropriationsrecht) kann geltend gemacht werden für Werke, die im Interesse des Kantons, oder eines grossen Teiles desselben, oder einzelner Gemeinden liegen. Es kann auch für andere Zwecke, die im öffentlichen Interesse liegen, verlangt werden, sofern diese durch ein besonderes Gesetz oder durch eine auf einem solchen beruhende Verordnung anerkannt sind (Art. 1 Bundesgesetz).
+<sup>1</sup> Das Enteignungsrecht (Expropriationsrecht) kann geltend gemacht werden für Werke, die im Interesse des Kantons oder eines grossen Teiles desselben oder einzelner Gemeinden liegen. Es kann auch für andere Zwecke, die im öffentlichen Interesse liegen, verlangt werden, sofern diese durch ein besonderes Gesetz oder durch eine auf einem solchen beruhende Verordnung anerkannt sind (Art. 1 Bundesgesetz[^1]).
 
 ###### § 3 2. Gegenstände der Enteignung - Art. 5 Absatz 1 und Art. 7 Absatz 1 Bundesgesetz
 
@@ -56,13 +56,13 @@ beschliesst als Gesetz:
 
 ###### § 6 b. Bezüglich der Enteignungsgegenstände
 
-<sup>1</sup> Wo die Einräumung eines beschränkten dinglichen Rechtes zu Gunsten des Enteigners (Expropriant) genügt, darf dem zu Enteignenden (Enteigneter, Expropriat) gegen seinen Willen das Eigentum nicht entzogen werden.
+<sup>1</sup> Wo die Einräumung eines beschränkten dinglichen Rechtes zugunsten des Enteigners (Expropriant) genügt, darf dem zu Enteignenden (Enteigneter, Expropriat) gegen seinen Willen das Eigentum nicht entzogen werden.
 
 ###### § 7 c. Insbesondere Bestandteile und Zugehör - Art. 11 Bundesgesetz
 
 <sup>1</sup> Bestandteile und Zugehör eines enteigneten Grundstückes, die ohne unverhältnismässige Kosten abgetrennt werden können, sind von der Enteignung auszunehmen: auf Verlangen des Enteigneten, wenn sie für das Unternehmen des Enteigners nicht notwendig sind, auf Verlangen des Enteigners, wenn sie vom Enteigneten auch ohne die Hauptsache nutzbringend verwendet werden können.
 
-<sup>2</sup> Den Pfandgläubigern, deren Rechte durch die Trennung gefährdet werden, stehen die Sicherungsbefugnisse der Art. 808 und 809 des Zivilgesetzbuches zu, auch wenn keine verschuldete Wertverminderung vorliegt.
+<sup>2</sup> Den Pfandgläubigern, deren Rechte durch die Trennung gefährdet werden, stehen die Sicherungsbefugnisse der Art. 808 und 809 des Zivilgesetzbuches[^2] zu, auch wenn keine verschuldete Wertverminderung vorliegt.
 
 ###### § 8 d. Zeitliche Beschränkungen
 
@@ -74,7 +74,7 @@ beschliesst als Gesetz:
 
 ###### § 9 e. Öffentlich-rechtliche und nachbarrechtliche Beschränkungen - Art. 7 Absätze 2 und 3 Bundesgesetz
 
-<sup>1</sup> usw.) durch die Ausführung oder den Betrieb des Unternehmens des Enteigners in Mitleidenschaft gezogen, so hat der Enteigner alle Vorkehren zu treffen, um deren Fortbenützung sicherzustellen, soweit dies durch das öffentliche Interesse gefordert wird.
+<sup>1</sup> Werden bestehende öffentliche Einrichtungen (wie Wege, Brücken, Leitungen usw.) durch die Ausführung oder den Betrieb des Unternehmens des Enteigners in Mitleidenschaft gezogen, so hat der Enteigner alle Vorkehren zu treffen, um deren Fortbenützung sicherzustellen, soweit dies durch das öffentliche Interesse gefordert wird.
 
 <sup>2</sup> Ebenso ist der Enteigner verpflichtet, die geeigneten Vorrichtungen zu erstellen, um die Öffentlichkeit und die benachbarten Grundstücke gegen Gefahren und Nachteile sicherzustellen, die mit der Erstellung und dem Betriebe seines Unternehmens notwendig verbunden und nicht nach Nachbarrecht zu dulden sind.
 
@@ -88,7 +88,7 @@ beschliesst als Gesetz:
 
 ###### § 12 h. Schonung der Natur - Art. 9 Bundesgesetz
 
-<sup>1</sup> Naturschönheiten sind soweit als möglich zu erhalten.
+<sup>1</sup> Naturschönheiten sind so weit als möglich zu erhalten.
 
 <sup>2</sup> Die Werke sind so auszuführen, dass sie das landschaftliche Bild möglichst wenig stören.
 
@@ -274,7 +274,7 @@ beschliesst als Gesetz:
 
 <sup>1</sup> Der Landrat beschliesst über die Enteignung auf Antrag des Regierungsrates frühestens 20 Tage, nachdem der letztere das Enteignungsbegehren im Amtsblatte öffentlich bekanntgegeben hat.
 
-<sup>2</sup> Gesuche, in denen Dritte um Bewilligung der Enteignung nachkommen, sind bei der kantonalen Baudirektion einzureichen.
+<sup>2</sup> Gesuche, in denen Dritte um Bewilligung der Enteignung nachkommen, sind bei der kantonalen Bau- und Umweltschutzdirektion einzureichen. \*
 
 <sup>3</sup> Aus den Gesuchen müssen der Zweck des geplanten Werkes und der ungefähre Umfang der eventuell notwendigen Enteignungen ersichtlich sein. Es ist ihnen ein genereller Projektplan beizulegen.
 
@@ -286,11 +286,11 @@ beschliesst als Gesetz:
 
 <sup>2</sup> Zu einer solchen Gemeindeversammlung ist spätestens 10 Tage vorher in ordentlicher Form zu bieten.
 
-<sup>3</sup> Der Beschluss der Einwohnergemeindeversammlung bedarf zu seiner Gültigkeit der Genehmigung des Regierungsrates. Er kann ausserdem von jedem Stimmberechtigten der Gemeinde innert 10 Tagen durch Einsprache beim Regierungsrat angefochten werden. Der Regierungsrat entscheidet über die Einsprachen endgültig[^1].
+<sup>3</sup> Der Beschluss der Einwohnergemeindeversammlung bedarf zu seiner Gültigkeit der Genehmigung des Regierungsrates. Er kann ausserdem von jedem Stimmberechtigten der Gemeinde innert 10 Tagen durch Einsprache beim Regierungsrat angefochten werden. Der Regierungsrat entscheidet über die Einsprachen endgültig[^3].
 
 ###### § 39 2. Plangenehmigungsverfahren – a. Unterlagen
 
-<sup>1</sup> Nach der Gewährung des Enteignungsrechtes hat der Enteigner der Baudirektion, sofern das nicht schon früher geschehen ist, in dreifacher Ausfertigung die folgenden Unterlagen einzureichen:
+<sup>1</sup> Nach der Gewährung des Enteignungsrechtes hat der Enteigner der Bau- und Umweltschutzdirektion, sofern das nicht schon früher geschehen ist, in dreifacher Ausfertigung die folgenden Unterlagen einzureichen: \*
 
 - 1. einen genauen Werkplan im Massstabe von wenigstens 1:500, in welchem die Grundbuchparzellen genau eingezeichnet sind;
 - 2. eine allgemeine Grunderwerbstabelle, aus welcher alle Eingriffe bei jedem einzelnen der von der Enteignung betroffenen Grundstücke ersichtlich sind;
@@ -300,9 +300,9 @@ beschliesst als Gesetz:
 
 ###### § 40 b. Planauflage und Einsprachen
 
-<sup>1</sup> Sobald die in § 39 vorgeschriebenen Unterlagen vorliegen und das Enteignungsrecht gewährt ist, übermittelt die Baudirektion je ein Exemplar des Planes und der Grunderwerbstabelle sowie die für die Enteigneten bestimmten Auszüge denjenigen Einwohnergemeinden, auf deren Gebiet die Enteignungen vorgenommen werden sollen. \*
+<sup>1</sup> Sobald die in § 39 vorgeschriebenen Unterlagen vorliegen und das Enteignungsrecht gewährt ist, übermittelt die Bau- und Umweltschutzdirektion je 1 Exemplar des Planes und der Grunderwerbstabelle sowie die für die Enteigneten bestimmten Auszüge denjenigen Einwohnergemeinden, auf deren Gebiet die Enteignungen vorgenommen werden sollen. \*
 
-<sup>2</sup> Wenn jedoch für die Baudirektion aus diesen Unterlagen schon in diesem Zeitpunkte ersichtlich ist, dass anderweitige öffentliche Interessen eine Änderung des Planes notwendig machen, ist sie gehalten, zuerst die notwendige Änderung durch den Enteigner zu veranlassen.
+<sup>2</sup> Sollte für die Bau- und Umweltschutzdirektion aus diesen Unterlagen schon in diesem Zeitpunkt ersichtlich sein, dass anderweitige öffentliche Interessen eine Änderung des Planes notwendig machen, ist sie gehalten, zuerst die notwendige Änderung durch den Enteigner zu veranlassen. \*
 
 <sup>3</sup> Die Gemeinderäte haben die Pläne nach Erhalt unverzüglich während 20 Tagen öffentlich aufzulegen, die Planauflage öffentlich bekannt zu geben und überdies gleichzeitig alle aus den öffentlichen Büchern ersichtlichen oder ihnen sonst bekannten betroffenen Berechtigten, unter Vorbehalt von § 53, von der Planauflage durch eingeschriebenen Brief in Kenntnis zu setzen. Gleichzeitig ist diesen der in Absatz 1 genannten Auszug aus der Grunderwerbstabelle im Doppel zuzustellen und darauf hinzuweisen, dass sie bis spätestens 10 Tage nach Beendigung der Planauflage beim Gemeinderat schriftlich Einsprache gegen ihre Inanspruchnahme erheben können.
 
@@ -312,15 +312,15 @@ beschliesst als Gesetz:
 
 ###### § 41 c. Abgekürztes Verfahren
 
-<sup>1</sup> Die Baudirektion kann, sofern die von der Enteignung Betroffenen genau bestimmt werden können, und wenn es ihr tunlich erscheint, vor allem bei verhältnismässig kleiner Zahl der Enteigneten, bei nachträglichen Planänderungen und bei der Erneuerung befristeter Rechte, an Stelle der Planauflage das abgekürzte Plangenehmigungsverfahren anordnen.
+<sup>1</sup> Die Bau- und Umweltschutzdirektion kann, sofern die von der Enteignung Betroffenen genau bestimmt werden können, und wenn es ihr tunlich erscheint, vor allem bei verhältnismässig kleiner Zahl der Enteigneten, bei nachträglichen Planänderungen und bei der Erneuerung befristeter Rechte anstelle der Planauflage das abgekürzte Plangenehmigungsverfahren anordnen. \*
 
-<sup>2</sup> Bei diesem Verfahren wird die persönliche Anzeige an den Enteigneten ergänzt durch eine Kopie des ihn betreffenden Ausschnittes des Werkplanes. Sie wird durch die kantonale Baudirektion direkt zugestellt. Die zehntägige Frist für die Einreichung von Einsprachen und für die Anmeldung der Entschädigungsforderungen und Angebote beginnt mit dem Erhalt der Anzeige. Diese Erklärungen sind bei der Baudirektion einzureichen.
+<sup>2</sup> Bei diesem Verfahren wird die persönliche Anzeige an den Enteigneten ergänzt durch eine Kopie des ihn betreffenden Ausschnittes des Werkplanes. Sie wird durch die kantonale Bau- und Umweltschutzdirektion direkt zugestellt. Die 10-tägige Frist für die Einreichung von Einsprachen und für die Anmeldung der Entschädigungsforderungen und Angebote beginnt mit dem Erhalt der Anzeige. Diese Erklärungen sind bei der Bau- und Umweltschutzdirektion einzureichen. \*
 
 <sup>3</sup> Dem zuständigen Gemeinderat ist auch in diesem Verfahren durch Zusendung je eines Exemplares des Planes und der allgemeinen Grunderwerbstabelle vom Enteignungsverfahren Kenntnis zu geben.
 
 ###### § 42 d. Plangenehmigung
 
-<sup>1</sup> Der Gemeinderat übermittelt die eingegangenen Einsprachen und die Forderungsanmeldungen und Entschädigungsangebote der kantonalen Baudirektion, unter Rücksendung aller Akten, ausser des Werkplanes, welcher bis nach Beendigung des Werkes beim Gemeinderat verbleibt.
+<sup>1</sup> Der Gemeinderat übermittelt die eingegangenen Einsprachen und die Forderungsanmeldungen und Entschädigungsangebote der kantonalen Bau- und Umweltschutzdirektion, unter Rücksendung aller Akten, ausser des Werkplans, der bis nach Beendigung des Werkes beim Gemeinderat verbleibt. \*
 
 <sup>2</sup> Wenn keine Einsprachen eingegangen sind und öffentliche Interessen keine Abänderung des Planes notwendig machen, genehmigt der Regierungsrat den Werkplan. Gegen diesen Entscheid kann innert 10 Tagen beim Kantonsgericht (Abteilung Verfassungs- und Verwaltungsrecht) Beschwerde erhoben werden. \*
 
@@ -330,7 +330,7 @@ beschliesst als Gesetz:
 
 <sup>1</sup> Bei Projekten, welche durch eine Einwohnergemeinde durchgeführt werden sollen, ist in entsprechender Weise nach Anordnung des Gemeinderates entweder das Planauflageverfahren oder das abgekürzte Verfahren durchzuführen.
 
-<sup>2</sup> Die Plangenehmigung erfolgt durch den Gemeinderat. Innert 10 Tagen nach der Mitteilung des Entscheides an einen Einsprecher kann beim Regierungsrate gegen den Entscheid des Gemeinderates Einsprache erhoben werden; der Regierungsrat entscheidet darüber endgültig[^2].
+<sup>2</sup> Die Plangenehmigung erfolgt durch den Gemeinderat. Innert 10 Tagen nach der Mitteilung des Entscheides an einen Einsprecher kann beim Regierungsrate gegen den Entscheid des Gemeinderates Einsprache erhoben werden; der Regierungsrat entscheidet darüber endgültig[^4].
 
 <sup>3</sup> Die Kenntnisgabe an den Präsidenten des Enteignungsgerichts entsprechend § 42 Absatz 3 liegt dem Gemeinderat ob. \*
 
@@ -362,7 +362,7 @@ beschliesst als Gesetz:
 
 <sup>2</sup> Ausserdem entscheidet das Enteignungsgericht bei Meinungsverschiedenheiten zwischen Enteigner und Enteignetem über die Nebenfolgen der Enteignung, wie zweckmässige Ausführungen von Anlagen auf enteigneten oder angrenzenden Grundstücken. Der Entscheid des Enteignungsgerichts hierüber ist endgültig.
 
-<sup>3</sup> Sieht dieses Gesetz keine Spezialregelung vor, gelten für das Verfahren die Bestimmungen der Verwaltungsprozessordnung (VPO)[^3]. \*
+<sup>3</sup> Sieht dieses Gesetz keine Spezialregelung vor, gelten für das Verfahren die Bestimmungen der Verwaltungsprozessordnung (VPO)[^5]. \*
 
 ###### § 48 \* 2. Enteignungsgericht – a. Organisation
 
@@ -473,7 +473,7 @@ beschliesst als Gesetz:
 
 <sup>1</sup> Das Gericht lässt sich von den Parteien die nötigen Aufschlüsse über den Wert der abzutretenden Rechte geben. \*
 
-<sup>2</sup> Es hat sich darüber durch Auszüge aus den öffentlichen Büchern oder durch Einsichtnahme in dieselben, durch Augenschein und durch andere geeignete Nachforschungen auch selbst Gewissheit zu verschaffen. Es kann Sachverständige und Zeugen einvernehmen; es gelten dafür sinngemäss die Bestimmungen der Schweizerischen Zivilprozessordnung[^4]. \*
+<sup>2</sup> Es hat sich darüber durch Auszüge aus den öffentlichen Büchern oder durch Einsichtnahme in dieselben, durch Augenschein und durch andere geeignete Nachforschungen auch selbst Gewissheit zu verschaffen. Es kann Sachverständige und Zeugen einvernehmen; es gelten dafür sinngemäss die Bestimmungen der Schweizerischen Zivilprozessordnung[^6]. \*
 
 ###### § 65 d. Zuständigkeit für Vorfragen - Art. 69 Bundesgesetz
 
@@ -513,7 +513,7 @@ beschliesst als Gesetz:
 
 ###### § 70 cc. Endgültige Entscheide («Schlussbegehung»)
 
-<sup>1</sup> Die nach § 69 gefällten Entscheide des Enteignungsgerichts und die entsprechenden Entscheide des Kantonsgerichts unterliegen dem Vorbehalt der nochmaligen Überprüfung nach Beendigung des Werks . Soweit nicht Änderungen im Ausmasse der Enteignung oder Umstände, welche im Zeitpunkte des Entscheides noch nicht gegeben oder nicht vorauszusehen waren oder deren Wirkungen noch nicht abgeschätzt werden konnten, Änderungen oder Ergänzungen der gemäss den §§ 69 und 73 getroffenen Entscheide notwendig machen, können sie nicht mehr abgeändert werden. \*
+<sup>1</sup> Die nach § 69 gefällten Entscheide des Enteignungsgerichts und die entsprechenden Entscheide des Kantonsgerichts unterliegen dem Vorbehalt der nochmaligen Überprüfung nach Beendigung des Werks. Soweit nicht Änderungen im Ausmasse der Enteignung oder Umstände, welche im Zeitpunkte des Entscheides noch nicht gegeben oder nicht vorauszusehen waren oder deren Wirkungen noch nicht abgeschätzt werden konnten, Änderungen oder Ergänzungen der gemäss den §§ 69 und 73 getroffenen Entscheide notwendig machen, können sie nicht mehr abgeändert werden. \*
 
 <sup>2</sup> Für das Verfahren gelten die Vorschriften der §§ 62 ff.
 
@@ -535,7 +535,7 @@ beschliesst als Gesetz:
 
 ###### § 74 \* b. Formalien
 
-<sup>1</sup> Der Weiterzug hat innert 10 Tagen seit der Zustellung des Entscheides schriftlich beim Kantonsgericht (Abteilung Verfassungs- und Verwaltungsrecht) zu erfolgen. Im übrigen gelten die Bestimmungen der Verwaltungsprozessordnung (VPO)[^5].
+<sup>1</sup> Der Weiterzug hat innert 10 Tagen seit der Zustellung des Entscheides schriftlich beim Kantonsgericht (Abteilung Verfassungs- und Verwaltungsrecht) zu erfolgen. Im Übrigen gelten die Bestimmungen der Verwaltungsprozessordnung (VPO)[^7].
 
 <sup>2</sup> Das Kantonsgericht entscheidet ebenfalls über Beschwerden wegen Verweigerung oder Verzögerung der Rechtshilfe.
 
@@ -571,11 +571,11 @@ beschliesst als Gesetz:
 
 <sup>1</sup> Der Enteigner, der Enteignete oder der mit einem Vorteilsbeitrag Belastete kann jede versäumte Handlung nachholen, wenn er nachweist, dass er sie wegen eines unabwendbaren und unverschuldeten Hindernisses unterlassen hat, und wenn er innert 10 Tagen nach Wegfall des Hindernisses bei derjenigen Instanz, gegenüber welcher die Handlung hätte erfolgen sollen, schriftlich und mit einer Begründung Wiedereinsetzung in den vorigen Stand verlangt hat.
 
-<sup>2</sup> Im Plangenehmigungsverfahren ist eine Wiedereinsetzung in den vorigen Stand zu Gunsten eines Enteigneten dann nicht mehr zulässig, wenn das Werk bereits soweit vorgeschritten ist, dass eine Abänderung der Pläne nicht ohne unverhältnismässige Kosten möglich wäre.
+<sup>2</sup> Im Plangenehmigungsverfahren ist eine Wiedereinsetzung in den vorigen Stand zugunsten eines Enteigneten dann nicht mehr zulässig, wenn das Werk bereits so weit vorgeschritten ist, dass eine Abänderung der Pläne nicht ohne unverhältnismässige Kosten möglich wäre.
 
 <sup>3</sup> Für die nachträgliche Anmeldung von Entschädigungsforderungen insbesondere gilt § 54.
 
-<sup>4</sup> Über die Zulassung des Gesuches entscheidet im Plangenehmigungsverfahren der Regierungsrat, unter Vorbehalt des Weiterziehungsrechtes gemäss [[§ 42 Absatz 2c. Im Verfahren auf Festsetzung der Entschädigung entscheidet diejenige Behörde, bei welcher das Gesuch einzureichen ist; sofern das Kantonsgericht nicht selbst urteilende Instanz ist, kann der Entscheid durch Beschwerde an das Kantonsgericht (Abteilung Verfassungs- und Verwaltungsrecht) weitergezogen werden. \*
+<sup>4</sup> Über die Zulassung des Gesuches entscheidet im Plangenehmigungsverfahren der Regierungsrat, unter Vorbehalt des Weiterziehungsrechtes gemäss § 42 Absatz 2. Im Verfahren auf Festsetzung der Entschädigung entscheidet diejenige Behörde, bei welcher das Gesuch einzureichen ist; sofern das Kantonsgericht nicht selbst urteilende Instanz ist, kann der Entscheid durch Beschwerde an das Kantonsgericht (Abteilung Verfassungs- und Verwaltungsrecht) weitergezogen werden. \*
 
 ## 3.3 Vollzug der Enteignung
 
@@ -613,7 +613,7 @@ beschliesst als Gesetz:
 
 <sup>1</sup> Bei der Auszahlung der Entschädigungen hat der Grundbuchverwalter dafür zu sorgen, dass kein Berechtigter in seinen schützenswerten Interessen verletzt wird; er ist dabei an allfällige in den Entscheiden des Enteignungsgerichtes oder des Verwaltungsgerichtes enthaltene Anordnungen gebunden. \*
 
-<sup>2</sup> Können sich die in Betracht kommenden Berechtigten über die Verteilung nicht einigen, so trifft der Grundbuchverwalter die ihm als angemessen erscheinenden Massnahmen. Er ist befugt, einem Ansprecher Frist zur Klage beim örtlich zuständigen Zivilkreisgericht, unter Umgehung der friedensrichterlichen Instanz, zu setzen mit der Androhung, dass bei Nichteinhalten der Klagefrist die Verteilung in der von ihm vorgesehenen Weise erfolgen werde. Er kann bei der Verteilung, soweit ihm das tunlich erscheint, entsprechend den Bestimmungen der Art. 95 ff. des eidgenössischen Enteignungsgesetzes vom 20. Juni 1930[^6] vorgehen. \*
+<sup>2</sup> Können sich die in Betracht kommenden Berechtigten über die Verteilung nicht einigen, so trifft der Grundbuchverwalter die ihm als angemessen erscheinenden Massnahmen. Er ist befugt, einem Ansprecher Frist zur Klage beim örtlich zuständigen Zivilkreisgericht, unter Umgehung der friedensrichterlichen Instanz, zu setzen mit der Androhung, dass bei Nichteinhalten der Klagefrist die Verteilung in der von ihm vorgesehenen Weise erfolgen werde. Er kann bei der Verteilung, soweit ihm das tunlich erscheint, entsprechend den Bestimmungen der Art. 95 ff. des eidgenössischen Enteignungsgesetzes vom 20. Juni 1930[^8] vorgehen. \*
 
 ###### § 88 b. Insbesondere Pfandgläubiger
 
@@ -643,7 +643,7 @@ beschliesst als Gesetz:
 
 <sup>1</sup> Kanton und Gemeinden machen die Erschliessungsabgaben frühestens geltend:
 
-- a. die Vorteilsbeiträge nach Fertigstellung des Erschliessungswerks,
+- a. die Vorteilsbeiträge nach Fertigstellung des Erschliessungswerks;
 - b. die Anschlussgebühren beim Anschluss an das Erschliessungswerk.
 
 <sup>2</sup> Bei denjenigen Grundeigentümerinnen und Grundeigentümern oder Baurechtsnehmerinnen und Baurechtsnehmern, gegen die im Zusammenhang mit dem Erschliessungswerk ein Enteignungsverfahren durchgeführt wird, ist die Geltendmachung eines angemessenen Teiles oder gegebenenfalls der ganzen Enteignungsentschädigung auf Antrag des Enteigners bis zur Festsetzung des Vorteilsbeitrages aufzuschieben.
@@ -678,14 +678,14 @@ beschliesst als Gesetz:
 
 ###### § 96a \* Beschwerde und Klage
 
-<sup>1</sup> Beim Steuer- und Enteignungsgericht, Abteilung Enteignungsgericht, können die Betroffenen Beschwerde erheben
+<sup>1</sup> Beim Steuer- und Enteignungsgericht, Abteilung Enteignungsgericht, können die Betroffenen Beschwerde erheben:
 
-- a. gegen Verfügungen innert 10 Tagen nach Erhalt,
+- a. gegen Verfügungen innert 10 Tagen nach Erhalt;
 - b. gegen aufgelegte Kostenverteilpläne während der Auflagefrist.
 
 <sup>2</sup> Das Steuer- und Enteignungsgericht beurteilt auf Klage hin Streitigkeiten aus öffentlich-rechtlichen Verträgen im Zusammenhang mit Erschliessungsabgaben.
 
-<sup>3</sup> Für das Verfahren gelten sinngemäss die Bestimmungen der Verwaltungsprozessordnung (VPO)[^7].
+<sup>3</sup> Für das Verfahren gelten sinngemäss die Bestimmungen der Verwaltungsprozessordnung (VPO)[^9].
 
 <sup>4</sup> Gegen Entscheide des Steuer- und Enteignungsgerichts können die Betroffenen sowie bei kommunalen Erschliessungswerken die Gemeinden innert 10 Tagen Beschwerde beim Kantonsgericht erheben.
 
@@ -699,7 +699,7 @@ beschliesst als Gesetz:
 
 <sup>2</sup> Derartige Ansprüche sind innert einer Frist von 6 Monaten, von der endgültigen Inanspruchnahme an gerechnet, klageweise geltend zu machen. Diese Frist kann durch schriftliche Abrede der Parteien erstreckt werden.
 
-<sup>3</sup> Für das Verfahren gelten sinngemäss die Bestimmungen der Verwaltungsprozessordnung (VPO)[^8]. Vorbehalten bleibt Absatz 4. \*
+<sup>3</sup> Für das Verfahren gelten sinngemäss die Bestimmungen der Verwaltungsprozessordnung (VPO)[^10]. Vorbehalten bleibt Absatz 4. \*
 
 <sup>4</sup> Wird ein Entschädigungsanspruch zugesprochen, ist für die Verfahrenskosten und die Parteientschädigung § 71 anwendbar. \*
 
@@ -713,7 +713,7 @@ beschliesst als Gesetz:
 
 ###### § 98a \* Spruchkompetenz
 
-<sup>1</sup> Die präsidierende Person der Abteilung Enteignungsgericht behandelt Streitigkeiten, deren Streitwert 8'000 Franken nicht übersteigt.
+<sup>1</sup> Die präsidierende Person der Abteilung Enteignungsgericht behandelt Streitigkeiten, deren Streitwert CHF 8'000 nicht übersteigt.
 
 <sup>2</sup> Die Fünferkammer behandelt Streitigkeiten mit höherem Streitwert.
 
@@ -723,7 +723,7 @@ beschliesst als Gesetz:
 
 ###### § 99 \* Berechnung der Fristen
 
-<sup>1</sup> Für die Berechnung der Fristen dieses Gesetzes gilt das Gerichtsorganisationsgesetz (GOG)[^9].
+<sup>1</sup> Für die Berechnung der Fristen dieses Gesetzes gilt das Gerichtsorganisationsgesetz (GOG)[^11].
 
 ###### § 100 Zeitliche Geltung
 
@@ -741,13 +741,13 @@ beschliesst als Gesetz:
 
 ###### § 103 Inkrafttreten
 
-<sup>1</sup> Dieses Gesetz unterliegt der Volksabstimmung. Im Falle seiner Annahme durch das Volk setzt der Landrat den Tag seines Inkrafttretens fest.[^10]
+<sup>1</sup> Dieses Gesetz unterliegt der Volksabstimmung. Im Falle seiner Annahme durch das Volk setzt der Landrat den Tag seines Inkrafttretens fest.[^12]
 
 GS 20.169
 
 # Anhänge
 
-- [Anhang 1: Vademekum](https://bl.clex.ch/api/annex_document_dictionaries/768)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/3023)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -858,6 +858,14 @@ GS 20.169
 | 23.09.2010 | 01.01.2011 | § 64 Abs. 2 | geändert | GS 37.264 |
 | 22.03.2012 | 01.04.2014 | § 65 Abs. 1 | geändert | wg GS 38.37 |
 | 22.03.2012 | 01.04.2014 | § 87 Abs. 2 | geändert | wg. GS 38.37 |
+| 13.02.2014 | 01.01.2015 | § 37 Abs. 2 | geändert | GS 2014.067 |
+| 13.02.2014 | 01.01.2015 | § 39 Abs. 1 | geändert | GS 2014.067 |
+| 13.02.2014 | 01.01.2015 | § 40 Abs. 1 | geändert | GS 2014.067 |
+| 13.02.2014 | 01.01.2015 | § 40 Abs. 2 | geändert | GS 2014.067 |
+| 13.02.2014 | 01.01.2015 | § 41 Abs. 1 | geändert | GS 2014.067 |
+| 13.02.2014 | 01.01.2015 | § 41 Abs. 2 | geändert | GS 2014.067 |
+| 13.02.2014 | 01.01.2015 | § 42 Abs. 1 | geändert | GS 2014.067 |
+| 13.02.2014 | 01.01.2015 | Anhang 1 | Name und Inhalt geändert | GS 2014.067 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -875,8 +883,15 @@ GS 20.169
 | § 28 Abs. 5 | 08.05.1967 | 01.01.1968 | geändert | GS 23.505 |
 | § 35 Abs. 1 | 08.05.1967 | 01.01.1968 | geändert | GS 23.505 |
 | § 35 Abs. 1 | 08.05.1967 | 01.01.1968 | geändert | GS 23.505 |
+| § 37 Abs. 2 | 13.02.2014 | 01.01.2015 | geändert | GS 2014.067 |
 | § 38 | 08.05.1967 | 01.01.1968 | totalrevidiert | GS 23.505 |
+| § 39 Abs. 1 | 13.02.2014 | 01.01.2015 | geändert | GS 2014.067 |
 | § 40 Abs. 1 | 08.05.1967 | 01.01.1968 | geändert | GS 23.505 |
+| § 40 Abs. 1 | 13.02.2014 | 01.01.2015 | geändert | GS 2014.067 |
+| § 40 Abs. 2 | 13.02.2014 | 01.01.2015 | geändert | GS 2014.067 |
+| § 41 Abs. 1 | 13.02.2014 | 01.01.2015 | geändert | GS 2014.067 |
+| § 41 Abs. 2 | 13.02.2014 | 01.01.2015 | geändert | GS 2014.067 |
+| § 42 Abs. 1 | 13.02.2014 | 01.01.2015 | geändert | GS 2014.067 |
 | § 42 Abs. 2 | 22.02.2001 | 01.04.2002 | geändert | GS 34.208 |
 | § 42 Abs. 3 | 08.05.1967 | 01.01.1968 | geändert | GS 23.505 |
 | § 43 Abs. 3 | 08.05.1967 | 01.01.1968 | geändert | GS 23.505 |
@@ -968,14 +983,17 @@ GS 20.169
 | Titel 6 | 22.03.2007 | 01.07.2007 | eingefügt | GS 36.131 |
 | § 98a | 22.03.2007 | 01.07.2007 | eingefügt | GS 36.131 |
 | § 99 | 12.03.2009 | 01.01.2011 | totalrevidiert | GS 37.107 |
+| Anhang 1 | 13.02.2014 | 01.01.2015 | Name und Inhalt geändert | GS 2014.067 |
 
-[^1]: Bei Bestimmungen, die Endgültigkeit von Entscheidungen des Regierungsrates vorsehen, namentlich wenn sie älter sind als das Gesetz über die Rechtspflege in Verwaltungs- und Sozialversicherungssachen vom 22. Juni 1959 /25. September 1972, befindet das Verwaltungsgericht in Würdigung aller Umstände, ob sie durch die Generalklausel des genannten Gesetzes überholt sind.
-[^2]: Bei Bestimmungen, die Endgültigkeit von Entscheidungen des Regierungsrates vorsehen, namentlich wenn sie älter sind als das Gesetz über die Rechtspfiege in Verwaltungs- und Sozialversicherungssachen vom 22. Juni 1959/25. September 1972, befindet das Verwaltungsgericht in Würdigung aller Umstände, ob sie durch die Generalklausel des genannten Gesetzes überholt sind.
-[^3]: SGS 271, GS 31.847
-[^4]: SR 272
-[^5]: SGS 271, GS 31.847
-[^6]: SR 711
-[^7]: SGS 271, GS 31.847
-[^8]: SGS 271, GS 31.847
-[^9]: SGS 170, GS 34.161
-[^10]: In Kraft seit 1. Januar 1951.
+[^1]: SR 711
+[^2]: SR 210
+[^3]: Bei Bestimmungen, die Endgültigkeit von Entscheidungen des Regierungsrates vorsehen, namentlich wenn sie älter sind als das Gesetz über die Rechtspflege in Verwaltungs- und Sozialversicherungssachen vom 22. Juni 1959 /25. September 1972, befindet das Verwaltungsgericht in Würdigung aller Umstände, ob sie durch die Generalklausel des genannten Gesetzes überholt sind.
+[^4]: Bei Bestimmungen, die Endgültigkeit von Entscheidungen des Regierungsrates vorsehen, namentlich wenn sie älter sind als das Gesetz über die Rechtspfiege in Verwaltungs- und Sozialversicherungssachen vom 22. Juni 1959/25. September 1972, befindet das Verwaltungsgericht in Würdigung aller Umstände, ob sie durch die Generalklausel des genannten Gesetzes überholt sind.
+[^5]: GS 31.847, SGS 271
+[^6]: SR 272
+[^7]: GS 31.847, SGS 271
+[^8]: SR 711
+[^9]: GS 31.847, SGS 271
+[^10]: GS 31.847, SGS 271
+[^11]: GS 34.161, SGS 170
+[^12]: In Kraft seit 1. Januar 1951.
