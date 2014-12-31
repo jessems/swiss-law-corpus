@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "842.1.13"
 title: "Verordnung über die Verbilligung der Krankenkassenprämien"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/23903/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/23908/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5390"
 format: "pdf"
 ---
@@ -15,6 +15,7 @@ du 8 novembre 2011
 
 concernant la réduction des primes d’assurance-maladie
 (ORP)
+
 Le Conseil d’Etat du canton de Fribourg
 Vu la loi du 24 novembre 1995 d’application de la loi fédérale sur
 l’assurance-maladie (LALAMal) ;
@@ -22,17 +23,12 @@ Sur la proposition de la Direction de la santé et des affaires sociales,
 
 Arrête :
 Art. 1
-
 Objet et but
-
 La présente ordonnance a pour but l’exécution des dispositions de la
 LALAMal en matière de réduction des primes d’assurance-maladie.
 Art. 2
-
 Dépôt de la demande (art. 11 LALAMal)
-
 1 La demande de réduction des primes doit être présentée au plus tard le 31
-
 août de l’année en cours à la Caisse cantonale de compensation AVS (ciaprès : la Caisse AVS). Celle-ci n’entre pas en matière sur les demandes
 présentées après cette échéance.
 2 La demande peut exceptionnellement être présentée ultérieurement si le
@@ -41,17 +37,13 @@ a) devient bénéficiaire de l’aide sociale matérielle ;
 b) arrivant de l’étranger, s’établit dans le canton ;
 c) voit ses prestations complémentaires supprimées.
 Art. 3
-
 Ayants droit (art. 12 LALAMal)
-
 1 Ont droit à la réduction des primes les assuré-e-s ou les familles qui ont
-
 un revenu déterminant annuel inférieur à :
-
-a) 38 500 francs pour les personnes seules sans enfant ;
+a) 36 000 francs pour les personnes seules sans enfant ;
 b) 45 900 francs pour les personnes seules avec un ou plusieurs enfants à
 charge ;
-c) 55 400 francs pour les couples mariés et les partenaires enregistrés.
+c) 53 900 francs pour les couples mariés et les partenaires enregistrés.
 1
 
 Assurance-maladie, réduction des primes – O
@@ -60,18 +52,17 @@ Assurance-maladie, réduction des primes – O
 
 2 A ces montants s’ajoutent 11 500 francs par enfant à charge.
 3 Les conjoints ou enfants assurés et domiciliés à l’étranger ne sont pas pris
+en considération pour la fixation de la limite du revenu.
 
-en considération pour la fixation du revenu déterminant.
 Art. 4
 
 Exceptions (art. 13 LALAMal)
 
-1
+1 N’ont pas droit à la réduction des primes :
 
-N’ont pas droit à la réduction des primes :
-a) les assuré-e-s ou les familles dont le revenu brut ou les actifs bruts
-(code 3.910) excèdent 150 000 francs de revenu ou 1 million de francs
-de fortune ;
+a) les assuré-e-s ou les familles dont le revenu avant déductions générales
+et sociales ou les actifs avant déductions des dettes (code 3.910)
+excèdent 150 000 francs de revenu ou 1 million de francs de fortune ;
 b) les personnes faisant l’objet d’une taxation fiscale d’office.
 2
 Pour les personnes faisant l’objet d’une taxation fiscale d’office, une
@@ -82,52 +73,36 @@ Art. 5
 
 Calcul du revenu déterminant (art. 14 LALAMal)
 
-1 Le revenu déterminant est donné par le revenu annuel net du dernier avis
+1 Le revenu déterminant est donné par le revenu annuel net de l’avis de
 
-de taxation (code 4.910) disponible au 1er janvier de l’année en cours,
-auquel sont ajoutés :
+taxation du canton de Fribourg (code 4.910) de la période fiscale qui
+précède de deux ans l’année pour laquelle le droit à la réduction des primes
+est examiné (année x – 2 ans), auquel sont ajoutés :
 a) pour les personnes salariées ou rentières :
-–
-–
-–
-–
-
-les primes et cotisations d’assurance (codes 4.110 à 4.140),
-les intérêts passifs privés pour la part qui excède 30 000 francs
+– les primes et cotisations d’assurance (codes 4.110 à 4.140),
+– les intérêts passifs privés pour la part qui excède 30 000 francs
 (code 4.210),
-les frais d’entretien d’immeubles privés pour la part qui excède
+– les frais d’entretien d’immeubles privés pour la part qui excède
 15 000 francs (code 4.310),
-le vingtième (5 %) de la fortune imposable (code 7.910) ;
-
+– le vingtième (5 %) de la fortune imposable (code 7.910) ;
 b) pour les personnes ayant une activité indépendante :
-–
-
-les primes de caisse-maladie et accidents (code 4.110),
-
-–
-–
-
-les autres primes et cotisations (code 4.120),
-le rachat d’années d’assurance (2e pilier, caisse de pension) pour la
+– les primes de caisse-maladie et accidents (code 4.110),
+– les autres primes et cotisations (code 4.120),
+– le rachat d’années d’assurance (2e pilier, caisse de pension) pour la
 part qui excède 15 000 francs (code 4.140),
-les intérêts passifs privés pour la part qui excède 30 000 francs
+– les intérêts passifs privés pour la part qui excède 30 000 francs
 (code 4.210),
-les frais d’entretien d’immeubles privés pour la part qui excède
+– les frais d’entretien d’immeubles privés pour la part qui excède
 15 000 francs (code 4.310),
-
-–
-–
-–
-
-le vingtième (5 %) de la fortune imposable (code 7.910).
-
+– le vingtième (5 %) de la fortune imposable (code 7.910).
 2
 
 Assurance-maladie, réduction des primes – O
 
 842.1.13
 
-Pour les personnes imposées à la source, le revenu déterminant
+Sont réservées les dispositions prévues à l’article 5 al. 3 et 7.
+2 Pour les personnes imposées à la source, le revenu déterminant
 correspond à 80 % du revenu brut soumis à l’impôt, augmenté du vingtième
 de la fortune imposable selon les données fiscales disponibles au 1er janvier
 de l’année en cours.
@@ -152,33 +127,32 @@ la personne intéressée, statuer sur la base de l’avis de taxation de la
 nouvelle période fiscale lorsque la situation financière de l’année qui
 précède l’examen du droit s’écarte d’au moins 30 % du revenu déterminant
 au sens de l’alinéa 1.
-2
-
 Art. 6
 
 Etendue de la réduction (art. 15 LALAMal)
 
 1 Les taux de la réduction des primes sont fixés comme il suit :
 
-a) 22 % de la prime moyenne régionale pour les assuré-e-s ou les familles
+a) 16 % de la prime moyenne régionale pour les assuré-e-s ou les familles
 qui ont un revenu déterminant de moins de 15 % inférieur à la limite
 légale applicable ;
-b) 39 % de la prime moyenne régionale pour les assuré-e-s ou les familles
+b) 33 % de la prime moyenne régionale pour les assuré-e-s ou les familles
 qui ont un revenu déterminant entre 15 et 29,99 % inférieur à la limite
 légale applicable ;
-c) 62 % de la prime moyenne régionale pour les assuré-e-s ou les familles
+c) 56 % de la prime moyenne régionale pour les assuré-e-s ou les familles
 qui ont un revenu déterminant entre 30 et 59,99 % inférieur à la limite
 légale applicable ;
-d) 72 % de la prime moyenne régionale pour les assuré-e-s ou les familles
-qui ont un revenu déterminant de 60 % ou plus inférieur à la limite
-légale applicable ;
+
 3
 
 Assurance-maladie, réduction des primes – O
 
 842.1.13
 
-e) …
+d) 68 % de la prime moyenne régionale pour les assuré-e-s ou les familles
+qui ont un revenu déterminant de 60 % ou plus inférieur à la limite
+légale applicable ;
+e) ...
 2 Pour les enfants et les jeunes adultes en formation jusqu’à 25 ans, le taux
 de la réduction s’élève au minimum à 50 % de la prime moyenne régionale.
 3 Le montant de la prime moyenne pris en compte équivaut à 95 % de celui
@@ -198,12 +172,15 @@ Début et fin du droit (art. 17 LALAMal)
 
 Le droit à la réduction naît le premier jour du mois au cours duquel les
 conditions d’octroi sont remplies pour la première fois, mais au plus tôt le
-premier jour du mois du dépôt de la demande auprès de la Caisse AVS. Il
-s’éteint le dernier jour du mois au cours duquel les conditions d’octroi
-cessent d’exister.
+premier jour du mois du dépôt de la demande auprès de la Caisse AVS ; la
+date du dépôt de la demande est la date de réception par la Caisse AVS. Le
+droit s’éteint le dernier jour du mois au cours duquel les conditions d’octroi
+cessent d’exister, mais au plus tard le 31 décembre.
 Art. 8
 
 Restitution (art. 20 LALAMal)
+
+1
 
 Les montants indûment versés à l’assureur, parce que notamment la
 personne assurée est décédée, est partie à l’étranger, a fait plus de soixante
@@ -215,24 +192,23 @@ doit être restituée à la Caisse AVS.
 3 La Caisse AVS est compétente pour fixer les modalités de remboursement
 et demander à l’assureur les données personnelles des assuré-e-s
 conformément au droit fédéral.
-1
-
 Art. 9
 
 Abrogations
 
 Sont abrogés :
-a) l’arrêté du 17 février 1997 relatif au contrôle de l’assurance-maladie et
-au paiement des primes (RSF 842.1.11) ;
-b) l’ordonnance du 5 juillet 2006 fixant les modalités de remboursement
-aux communes des primes arriérées dans l’assurance-maladie (RSF
-842.1.112) ;
+
 4
 
 Assurance-maladie, réduction des primes – O
 
 842.1.13
 
+a) l’arrêté du 17 février 1997 relatif au contrôle de l’assurance-maladie et
+au paiement des primes (RSF 842.1.11) ;
+b) l’ordonnance du 5 juillet 2006 fixant les modalités de remboursement
+aux communes des primes arriérées dans l’assurance-maladie (RSF
+842.1.112) ;
 c) la convention du 4 novembre 1983 d’application de la loi du 11 mai
 1982 sur l’assurance-maladie (RSF 842.1.12) ;
 d) l’avenant I du 18 octobre 1985 à la convention sur l’assurance-maladie
