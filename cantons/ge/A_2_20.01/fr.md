@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 20.01"
 title: "Règlement sur les commissions officielles"
 lang: "fr"
-version: "2014-03-26"
-source: "https://www.lexfind.ch/tolv/179764/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/179765/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31856"
 format: "pdf"
 ---
@@ -132,7 +132,7 @@ i) la commission consultative de la diversité biologique;
 j) la commission consultative instituée par l’article 37 de la loi sur la faune;
 k) la commission de la pêche;
 l) la commission technique des arbres;
-m) la commission consultative en vertu de la loi visant à encourager l'implantation, la sauvegarde et l'entretien de surfaces de compensation écologique;
+m) (26)
 n) la commission foncière agricole;
 o) la commission d'affermage agricole;
 p) la commission d'attribution du fonds de promotion agricole;
@@ -372,6 +372,7 @@ Entrée en vigueur
 26.02.2014
 05.03.2014
 19.03.2014
+14.01.2015
 
 29.08.2012
 01.01.2013
@@ -386,6 +387,7 @@ Entrée en vigueur
 05.03.2014
 12.03.2014
 26.03.2014
+01.01.2015
 
 Modifications :
 1. n. : 7/k
@@ -417,3 +419,4 @@ a. : 6/a, 6/b, 6/c, 6/d, 6/j
 23. n. : 12A; n.t. : 1, 2, 3, 4, 5, 6, 7, 8
 24. n.t. : 1/d
 25. n. : (d. : 24/9 >> 24/10) 24/9
+26. a. : 6/m
