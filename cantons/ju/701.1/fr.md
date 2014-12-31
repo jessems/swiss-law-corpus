@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "701.1"
 title: "Loi sur les constructions et l'aménagement du territoire"
 lang: "fr"
-version: "2012-06-01"
-source: "https://www.lexfind.ch/tolv/49898/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/49901/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9424"
 format: "pdf"
 ---
@@ -1585,7 +1585,7 @@ adjacents; un procès-verbal de la séance est adressé aux intéressés.
 
 Durant l’examen préalable, les propriétaires fonciers et les propriétaires
 des terrains adjacents peuvent être consultés par la commune, en
-présence d’un fonctionnaire du Service de l’aménagement du territoire.
+présence d’un employé du Service de l’aménagement du territoire.37)
 7. Obligations de
 la commune
 
@@ -2869,6 +2869,10 @@ Introduit par le ch. l de la loi du 28 septembre 2011, en vigueur depuis le 1er 
 Nouvelle teneur selon le ch. IX de la loi du 29 février 2012 portant adaptation du droit
 cantonal à la modification du Code civil suisse du 11 décembre 2009, en vigueur
 depuis le 1er juin 2012
+37)
+Nouvelle teneur selon le ch. XXX de la loi du 1er octobre 2014 portant modification
+des actes législatifs liés au changement de statut des magistrats, fonctionnaires,
+employés de l'Etat et des enseignants, en vigueur depuis le 1er janvier 2015
 13)
 
 50
