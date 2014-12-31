@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "702.12"
 title: "Verordnung über die Zuständigkeiten zum Vollzug der Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/16004/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/253019/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3732"
 format: "pdf"
 ---
@@ -16,10 +16,11 @@ format: "pdf"
 Verordnung
 über die Zuständigkeiten zum Vollzug der Massnahmen
 gegen Gewalt anlässlich von Sportveranstaltungen
-Vom 19. Dezember 2006 (Stand 1. Januar 2010)
-
-Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 74 Abs. 2 der
-Verfassung des Kantons Basel-Landschaft vom 17. Mai 19841), beschliesst:
+Vom 19. Dezember 2006 (Stand 1. Januar 2015)
+Der Regierungsrat des Kantons Basel-Landschaft,
+gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
+17. Mai 19841),
+beschliesst:
 § 1
 Rayonverbot (Art. 4 und 5 Konkordat2)) *
 1
@@ -32,23 +33,18 @@ Rayons gemeinsam mit der zuständigen Behörde des anderen Kantons.
 3
 Die Polizei Basel-Landschaft ordnet die Rayonverbote an.
 § 2*
-
-Ausreisebeschränkung (Art. 24c Abs. 5 BWIS{{fn|SR 120, Art.
-21e VWIS{{fn|SR 120.2)
+Ausreisebeschränkung (Art. 24c Abs. 5 BWIS3), Art. 21e VWIS4))
 1
 Die Polizei Basel-Landschaft kann beim Bundesamt für Polizei (fedpol) beantragen, Ausreisebeschränkungen zu verfügen.
 § 3
-Meldeauflage (Art. 6 und 7 Konkordat3)) *
+Meldeauflage (Art. 6 und 7 Konkordat5)) *
 1
 Die Polizei Basel-Landschaft ordnet die Meldeauflagen gegenüber Personen
 mit Wohnsitz im Kanton Basel-Landschaft an.
 § 4
-Polizeigewahrsam (Art. 8 und 9 Konkordat4)) *
+Polizeigewahrsam (Art. 8 und 9 Konkordat6)) *
 1
 Die Polizei Basel-Landschaft ordnet den Polizeigewahrsam an.
-2
-Für die richterliche Überprüfung der Rechtmässigkeit des Polizeigewahrsams
-auf Antrag der betroffenen Person (Artikel 8 Ziffer 5 Konkordat 5)) gilt das Polizeigesetz6). *
 
 1)
 2)
@@ -59,56 +55,53 @@ auf Antrag der betroffenen Person (Artikel 8 Ziffer 5 Konkordat 5)) gilt das Pol
 
 GS 29.276, SGS 100
 GS 36.1299, SGS 702.14
+SR 120
+SR 120.2
 GS 36.1299, SGS 702.14
 GS 36.1299, SGS 702.14
-GS 36.1299, SGS 702.14
-GS 32.778, SGS 700
 
 * Änderungstabellen am Schluss des Erlasses
 
 GS 35.1129
 
-2
-
 702.12
 
-3
+2
 
-Bei der Anordnung des Polizeigewahrsams weist die Polizei Basel-Landschaft
-die betroffene Person insbesondere darauf hin, dass sie:
+Für die richterliche Überprüfung der Rechtmässigkeit des Polizeigewahrsams
+auf Antrag der betroffenen Person (Artikel 8 Ziffer 5 Konkordat 7)) gilt das Polizeigesetz8). *
+3
+Bei der Anordnung des Polizeigewahrsams weist die Polizei Basel-Landschaft die betroffene Person insbesondere darauf hin, dass sie:
 a.
 im Falle ihres Nichterscheinens zum festgelegten Zeitpunkt bei der bezeichneten Polizeistelle zwangsweise polizeilich zugeführt werden kann;
-b. * auf ihren Antrag die Rechtmässigkeit des Polizeigewahrsams durch die
+*
+b.
+auf ihren Antrag die Rechtmässigkeit des Polizeigewahrsams durch die
 Instanz gemäss Polizeigesetz richterlich überprüfen lassen kann.
-§ 5
+2
 
-Strafdrohung für den Widerhandlungsfall (Art. 24h Abs. 2
-BWIS)
-1
-Die Polizei Basel-Landschaft weist in sämtlichen vorgenannten Anordnungen
-für den Fall, dass der amtlichen Verfügung nicht Folge geleistet wird, auf die
-Strafdrohung von Art. 292 des Schweizerischen Strafgesetzbuchs hin.
+§ 5*
+
+…
+
 § 6
 
-Meldungen an die Bundesbehörden (Art. 24h Abs. 3 BWIS,
-Art. 21d Abs. 1 VWIS)
+Meldungen an die Bundesbehörden (Artikel 13 Absatz 3 Konkordat9)) *
 1
 Die Polizei Basel-Landschaft erstattet dem Bundesamt für Polizei (Dienst für
 Analyse und Prävention) die bundesrechtlich vorgeschriebenen Meldungen.
 § 6a *
 
-Datenschutz Informationssystem HOOGAN (Artikel 24a
-BWIS 1), Artikel 21h ff. VWIS 2))
-1
-Kontrollorgan für die Einhaltung des Datenschutzes betreffend das elektronische Informationssystem über gewalttätige Personen gemäss Artikel 24a
-BWIS sowie Artikel 21h ff. VWIS ist die Aufsichtsstelle Datenschutz.
+…
+
 § 7
 Inkrafttreten
 1
 Diese Verordnung tritt am 1. Januar 2007 in Kraft.
 
-1) SR 120
-2) SR 120.2
+7) GS 36.1299, SGS 702.14
+8) GS 32.778, SGS 700
+9) GS 36.1299, SGS 702.14
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -118,8 +111,8 @@ GS 35.1129
 
 3
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -203,11 +196,41 @@ GS 36.1281
 
 01.01.2010
 
-§ 4 Abs. 3, lit. b.
+§ 4 Abs. 3, Bst. b.
 
 geändert
 
 GS 36.1281
+
+28.10.2014
+
+01.01.2015
+
+§5
+
+aufgehoben
+
+GS 2014.107
+
+28.10.2014
+
+01.01.2015
+
+§6
+
+Titel geändert
+
+GS 2014.107
+
+28.10.2014
+
+01.01.2015
+
+§ 6a
+
+aufgehoben
+
+GS 2014.107
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -217,10 +240,10 @@ GS 35.1129
 
 4
 
-Änderungstabelle - Nach Artikel
+Änderungstabelle - Nach Paragraf
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -288,7 +311,7 @@ geändert
 
 GS 36.1281
 
-§ 4 Abs. 3, lit. b.
+§ 4 Abs. 3, Bst. b.
 
 08.12.2009
 
@@ -297,6 +320,26 @@ GS 36.1281
 geändert
 
 GS 36.1281
+
+§5
+
+28.10.2014
+
+01.01.2015
+
+aufgehoben
+
+GS 2014.107
+
+§6
+
+28.10.2014
+
+01.01.2015
+
+Titel geändert
+
+GS 2014.107
 
 § 6a
 
@@ -307,6 +350,16 @@ GS 36.1281
 eingefügt
 
 GS 36.777
+
+§ 6a
+
+28.10.2014
+
+01.01.2015
+
+aufgehoben
+
+GS 2014.107
 
 * Änderungstabellen am Schluss des Erlasses
 
