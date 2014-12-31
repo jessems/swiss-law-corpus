@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "140.25"
 title: "Verordnung über die Genehmigung der Gemeindereglemente"
 lang: "de"
-version: "2007-09-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/140.25/versions/946/show_as_json"
+version: "2015-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/140.25/versions/1906/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3191"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Genehmigung der Gemeindereglemente
 
-Vom 09.03.1999 (Stand 01.09.2007)
+Vom 09.03.1999 (Stand 01.01.2015)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -49,7 +49,7 @@ beschliesst:
 
 ###### § 3
 
-<sup>1</sup> Die Volkswirtschafts- und Sanitätsdirektion ist Genehmigungsbehörde der kommunalen:
+<sup>1</sup> Die Volkswirtschafts- und Gesundheitsdirektion ist Genehmigungsbehörde der kommunalen: \*
 
 - a. \* Reglemente für Innovationsförderungen,
 - b. Revierverbandsverträge,
@@ -82,7 +82,7 @@ beschliesst:
 
 ###### § 5
 
-<sup>1</sup> Die Justiz-, Polizei- und Militärdirektion ist Genehmigungsbehörde der kommunalen:
+<sup>1</sup> Die Sicherheitsdirektion ist Genehmigungsbehörde der kommunalen: \*
 
 - a. Polizeireglemente,
 - b. \* ...
@@ -144,6 +144,8 @@ GS 33.0634
 | 05.09.2006 | 01.10.2006 | § 5 Abs. 1, Bst. f. | aufgehoben | GS 35.985 |
 | 05.09.2006 | 01.10.2006 | § 6 | Titel geändert | GS 35.985 |
 | 19.06.2007 | 01.09.2007 | § 5 Abs. 1, Bst. i. | eingefügt | GS 36.135 |
+| 28.10.2014 | 01.01.2015 | § 3 Abs. 1 | geändert | GS 2014.107 |
+| 28.10.2014 | 01.01.2015 | § 5 Abs. 1 | geändert | GS 2014.107 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -153,9 +155,11 @@ GS 33.0634
 | § 2 Abs. 1, Bst. d. | 25.09.2001 | 01.01.2002 | aufgehoben | GS 34.271 |
 | § 2 Abs. 1, Bst. i. | 13.02.2001 | 01.03.2001 | geändert | GS 34.43 |
 | § 2 Abs. 1, Bst. l. | 25.09.2001 | 01.01.2002 | eingefügt | GS 34.271 |
+| § 3 Abs. 1 | 28.10.2014 | 01.01.2015 | geändert | GS 2014.107 |
 | § 3 Abs. 1, Bst. a. | 08.02.2000 | 01.03.2000 | geändert | GS 33.1120 |
 | § 3 Abs. 1, Bst. o. | 23.09.2003 | 15.10.2003 | geändert | GS 34.1226 |
 | § 3 Abs. 1, Bst. p. | 05.09.2006 | 01.10.2006 | eingefügt | GS 35.985 |
+| § 5 Abs. 1 | 28.10.2014 | 01.01.2015 | geändert | GS 2014.107 |
 | § 5 Abs. 1, Bst. b. | 23.09.2003 | 15.10.2003 | aufgehoben | GS 34.1226 |
 | § 5 Abs. 1, Bst. f. | 05.09.2006 | 01.10.2006 | aufgehoben | GS 35.985 |
 | § 5 Abs. 1, Bst. i. | 19.06.2007 | 01.09.2007 | eingefügt | GS 36.135 |
