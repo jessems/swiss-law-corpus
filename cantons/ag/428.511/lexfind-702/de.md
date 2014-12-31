@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "428.511"
 title: "Verordnung über die Einrichtungen für Menschen mit besonderen Betreuungsbedürfnissen"
 lang: "de"
-version: "2014-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/428.511/versions/1914/show_as_json"
+version: "2015-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/428.511/versions/2060/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/702"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Einrichtungen für Menschen mit besonderen Betreuungsbed
 
 (Betreuungsverordnung)
 
-Vom 08.11.2006 (Stand 01.01.2014)
+Vom 08.11.2006 (Stand 01.01.2015)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -365,7 +365,7 @@ beschliesst:
 
 <sup>1</sup> Die Einrichtungen sind verpflichtet, Überschüsse und Fehlbeträge einem Rücklagenfonds zuzuweisen. Dieser ist in der Bilanz als zweckgebundenes Kapital auszuweisen. \*
 
-<sup>2</sup> Der Rücklagenfonds darf einen Saldo von höchstens 30 % der für die Leistungsabgeltung gesamthaft berücksichtigten Kosten nicht überschreiten. Ein darüber hinaus gehender Betrag ist dem Departement Bildung, Kultur und Sport zu erstatten.
+<sup>2</sup> Der Rücklagenfonds darf den Saldo von höchstens 20 % der für die Leistungsabgeltung gesamthaft berücksichtigten Kosten nicht überschreiten. Ein darüber hinaus gehender Betrag ist dem Departement Bildung, Kultur und Sport zu erstatten. \*
 
 <sup>3</sup> Der Rücklagenfonds dient dem Ausgleich von Schwankungen im Betriebsergebnis. \*
 
@@ -424,7 +424,7 @@ beschliesst:
 
 ###### § 45 Bauabrechnung
 
-<sup>1</sup> Die Bauabrechung ist spätestens 12 Monate nach Bauvollendung dem Departement Bildung, Kultur und Sport einzureichen. Nicht anrechenbare Kosten sowie Mehr- oder Minderkosten infolge Teuerung oder Änderungen des Projekts während der Bauausführung sind gesondert auszuweisen.
+<sup>1</sup> Die Bauabrechnung ist spätestens 12 Monate nach Bauvollendung dem Departement Bildung, Kultur und Sport einzureichen. Nicht anrechenbare Kosten sowie Mehr- oder Minderkosten infolge Teuerung oder Änderungen des Projekts während der Bauausführung sind gesondert auszuweisen.
 
 ###### § 46 Bauvorhaben mit Investoren
 
@@ -510,7 +510,7 @@ beschliesst:
 
 ###### § 55 Beiträge bei Tagesaufenthalt in stationären Jugendeinrichtungen
 
-<sup>1</sup> Für Jugendliche und junge Erwachsene in sozialen Problemsituationen, die sich zur Absolvierung einer beruflichen Grundbildung tagsüber in einer stationären Jugendeinrichtung aufhalten, leisten die Wohnsitzgemeinden eine Pauschale von Fr. 600.– pro Person und Monat und die Eltern einen Beitrag von Fr. 10.– pro Mittag.
+<sup>1</sup> Für Jugendliche und junge Erwachsene in sozialen Problemsituationen, die sich zur Absolvierung einer beruflichen Grundbildung tagsüber in einer stationären Jugendeinrichtung aufhalten, leisten die Wohnsitzgemeinden eine Pauschale von Fr. 620.– pro Person und Monat und die Eltern einen Beitrag von Fr. 10.– pro Mittag. \*
 
 ###### § 56 Beiträge der erwachsenen Menschen mit Behinderungen; Maximum und Berechnung \*
 
@@ -560,7 +560,7 @@ beschliesst:
 
 <sup>1</sup> Folgende Dienstleistungen von gemeinnützigen Organisationen können vom Kanton mit Beiträgen unterstützt werden: \*
 
-- a) \* kantonsweite Entlastung und Sozialberatung für Menschen mit Behinderungen mit zivilrechtlichem Wohnsitz im Kanton Aargau,
+- a) \* kantonsweite Entlastung, Erwachsenenbildung und Sozialberatung für Menschen mit Behinderungen mit zivilrechtlichem Wohnsitz im Kanton Aargau,
 - b) \* das Betreiben einer Ombudsstelle für Menschen mit Behinderungen in Einrichtungen im Kanton Aargau.
 
 # 7. Schluss- und Übergangsbestimmungen
@@ -568,6 +568,10 @@ beschliesst:
 ###### § 62 \* …
 
 ###### § 63 \* …
+
+###### § 63a \* Rücklagenfonds
+
+<sup>1</sup> Die Senkung des Rücklagenfonds von 30 % auf 20 % hat bei Einrichtungen, die im Betriebsergebnis des Jahres 2014 über einen Rücklagenfonds von über 20 % der für die Leistungsabgeltung berücksichtigten Kosten verfügen, ab 2015 in Jahrestranchen bis spätestens am 31. Dezember 2017 zu erfolgen.
 
 ###### § 64 Publikation und Inkrafttreten
 
@@ -695,6 +699,10 @@ Dr. Grünenfelder
 | 07.11.2012 | 01.01.2013 | § 54 Abs. 2 | aufgehoben | 2012/7-30 |
 | 30.10.2013 | 01.01.2014 | § 28 | aufgehoben | 2013/7-19 |
 | 30.10.2013 | 01.01.2014 | § 29 | aufgehoben | 2013/7-19 |
+| 22.10.2014 | 01.01.2015 | § 55 Abs. 1 | geändert | 2014/6-08 |
+| 22.10.2014 | 01.01.2015 | § 61 Abs. 1, lit. a) | geändert | 2014/6-08 |
+| 17.12.2014 | 01.01.2015 | § 39 Abs. 2 | geändert | 2014/6-22 |
+| 17.12.2014 | 01.01.2015 | § 63a | eingefügt | 2014/6-22 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -745,6 +753,7 @@ Dr. Grünenfelder
 | § 38 Abs. 3 | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 519 |
 | § 39 | 07.11.2012 | 01.01.2013 | Titel geändert | 2012/7-30 |
 | § 39 Abs. 1 | 07.11.2012 | 01.01.2013 | geändert | 2012/7-30 |
+| § 39 Abs. 2 | 17.12.2014 | 01.01.2015 | geändert | 2014/6-22 |
 | § 39 Abs. 3 | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 519 |
 | § 39 Abs. 3 | 07.11.2012 | 01.01.2013 | geändert | 2012/7-30 |
 | § 39 Abs. 4 | 07.11.2012 | 01.01.2013 | geändert | 2012/7-30 |
@@ -790,6 +799,7 @@ Dr. Grünenfelder
 | § 53 Abs. 5 | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 519 |
 | § 54 Abs. 2 | 15.09.2010 | 01.01.2011 | geändert | 2010/5-18 |
 | § 54 Abs. 2 | 07.11.2012 | 01.01.2013 | aufgehoben | 2012/7-30 |
+| § 55 Abs. 1 | 22.10.2014 | 01.01.2015 | geändert | 2014/6-08 |
 | § 56 | 15.09.2010 | 01.01.2011 | Titel geändert | 2010/5-18 |
 | § 56 Abs. 1 | 15.09.2010 | 01.01.2011 | geändert | 2010/5-18 |
 | § 56 Abs. 1, lit. a) | 15.09.2010 | 01.01.2011 | eingefügt | 2010/5-18 |
@@ -801,9 +811,11 @@ Dr. Grünenfelder
 | § 59 | 07.11.2007 | 01.01.2008 | totalrevidiert | 2007 S. 519 |
 | § 61 Abs. 1 | 15.09.2010 | 01.01.2011 | geändert | 2010/5-18 |
 | § 61 Abs. 1, lit. a) | 15.09.2010 | 01.01.2011 | eingefügt | 2010/5-18 |
+| § 61 Abs. 1, lit. a) | 22.10.2014 | 01.01.2015 | geändert | 2014/6-08 |
 | § 61 Abs. 1, lit. b) | 15.09.2010 | 01.01.2011 | eingefügt | 2010/5-18 |
 | § 62 | 15.09.2010 | 01.01.2011 | aufgehoben | 2010/5-18 |
 | § 63 | 15.09.2010 | 01.01.2011 | aufgehoben | 2010/5-18 |
+| § 63a | 17.12.2014 | 01.01.2015 | eingefügt | 2014/6-22 |
 
 [^1]: SAR 428.500
 [^2]: SAR 210.100
