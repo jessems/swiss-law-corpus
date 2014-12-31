@@ -3,526 +3,1227 @@ jurisdiction: "VD"
 number: "850.61.1"
 title: "RÈGLEMENT d'application de la loi du 10 février 2004 sur les mesures d'aide et d'intégration des personnes handicapées"
 lang: "fr"
-version: "2006-06-01"
-source: "https://www.lexfind.ch/tolv/134855/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/183683/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24161"
 format: "pdf"
 ---
 
-Adopté le 24.05.2006, entrée en vigueur le 01.06.2006 - Etat au 01.01.2015 (en vigueur)
+Entrée en vigueur dès le 01.01.2015 (Actuelle)
+Document généré le : 22.02.2020
 
 RÈGLEMENT
 850.61.1
-d'application de la loi du 10 février 2004 sur les mesures d'aide et d'intégration des
-personnes handicapées
+d'application de la loi du 10 février 2004 sur les mesures d'aide
+et d'intégration des personnes handicapées
 (RLAIH)
-du 24 mai 2006
-
+du 17 décembre 2014
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
-
-vu la loi du 10 février 2004 sur les mesures d'aide et d'intégration des personnes handicapées (LAIH) A
+vu la loi du 10 février 2004 sur les mesures d'aide et d'intégration des personnes handicapées
+(LAIH)[A]
 vu le préavis du Département de la santé et de l'action sociale
+
 arrête
+[A] Loi du 10.02.2004 sur les mesures d'aide et d'intégration pour personnes handicapées (
+
+BLV 850.61)
 
 Chapitre I
+Art. 1
 
 Dispositions générales
-
-Art. 1
 Champ d'application
-1
-Le présent règlement fixe dans le détail les modalités d'application de la loi sur les mesures d'aide et d'intégration pour
-personnes handicapées (ci-après : la loi) A, en précisant notamment la nature, les conditions et le financement des
-prestations prévues par cette loi, ainsi que leur surveillance par le Département en charge des affaires sociales (ci-après : le
-département).
-2
-Les dispositions légales de droit fédéral en la matière sont réservées.
 
-Chapitre II
-SECTION I
+1 Le présent règlement fixe les modalités d'application de la loi sur les mesures d'aide et d'intégration
 
-Prestations et fournisseurs de prestations
-STRUCTURES D'ACCUEIL
+pour personnes handicapées (ci-après : la loi), en précisant notamment la nature, les conditions et le
+financement des prestations prévues par cette loi, ainsi que leur surveillance par le département en
+charge des affaires sociales (ci-après : le département).
+2 Les dispositions légales de droit fédéral en la matière sont réservées.
 
 Art. 2
-Bénéficiaires (LAIH, art. 8, al. 2)
+
+Autorités compétentes
+
+1 Le département, par l'intermédiaire du service en charge de la prévoyance et de l'aide sociales (ci-
+
+après : le service), est chargé de l'exécution du présent règlement.
+
+2 Le service est l'office de liaison du Canton de Vaud au sens de l'article 10 de la Convention
+
+intercantonale relative aux institutions sociales[B] .
+
+3 Le service en charge de la prévoyance et de l'aide sociale et le service en charge des assurances
+
+sociales et de l'hébergement veillent à coordonner leurs subventions en faveur de l'intégration sociale
+des personnes en situation de handicap, dans le respect des programmes dont ils sont responsables et
+qu'ils veillent à promouvoir.
+[B] Aux termes de l'article 10 de la convention intercantonale relative aux institutions sociales :
+
+"chaque canton contractant désigne un office de liaison"
+
 1
-Les mineurs handicapés de 17 ans révolus peuvent bénéficier des prestations financières de l'Etat, s'ils sont placés dans
-des structures d'adultes et que, selon toute vraisemblance, leur placement se prolongera au-delà de la majorité.
-2
-Les personnes handicapées ou en grandes difficultés sociales qui atteignent l'âge de la retraite alors qu'elles sont hébergées
-dans une structure d'accueil au sens des articles 7 ss de la loi A, peuvent continuer à bénéficier des prestations financières de
-l'Etat.
-3
-Les personnes handicapées ou en grandes difficultés sociales qui ont déjà atteint l'âge AVS peuvent, exceptionnellement
-et sur accord préalable du département, être hébergées dans une structure d'accueil au sens des articles 7 ss de la loi et
-bénéficier des prestations financières de l'Etat, s'il est avéré qu'il n'existe pas de structures pour personnes âgées fournissant
-des prestations identiques.
+
 Art. 3
-Appartements protégés et accueil temporaire (LAIH, art. 14)
-1
-L'appartement protégé est un logement indépendant destiné à des personnes dont le niveau d'autonomie le permet. Il est
-placé sous la responsabilité d'une institution spécialisée ou d'une petite institution qui assume l'encadrement socio-éducatif
-approprié du bénéficiaire.
-2
-L'accueil temporaire est un hébergement de durée limitée, assumé par une institution spécialisée ou par une petite
-institution, assorti d'un encadrement socio-éducatif approprié.
 
-SECTION II
+Terminologie
 
-INSERTION SOCIALE ET PROFESSIONNELLE
+1 Toute désignation de personne, de statut ou de fonction dans le présent règlement vise
+
+indifféremment une femme ou un homme.
+
+Chapitre II
+
+Prestations et fournisseurs de prestations
+
+Section I
+
+Etablissements socio-éducatif
 
 Art. 4
-Mesures d'insertion
-1
-Sont notamment considérées comme mesures d'insertion :
-a. les mesures d'insertion en entreprise telles qu'énoncées à l'article 6 du présent règlement;
-b. les mesures de réadaptation;
-c. les mesures de reclassement professionnel;
-d. les mesures d'insertion sociale telles que :
-– le conseil aux personnes handicapées ou en grandes difficultés sociales;
-– le financement d'une alternative au placement résidentiel;
-– le financement d'actions de socialisation.
 
-850.61.1
+Logement protégé (art. 7e LAIH)
 
-R. d'applic. LAIH
+1 Le logement protégé est un appartement indépendant destiné à des personnes handicapées ou en
+
+grandes difficultés sociales dont le niveau d'autonomie permet d'en bénéficier.
+
+2 Il est placé sous la responsabilité d'un établissement socio-éducatif ou d'un organisme reconnu par le
+
+département qui assume l'encadrement socio-éducatif approprié du bénéficiaire.
+
+3 Le bail d'un logement protégé est établi au nom d'un bénéficiaire, d'un établissement socio-éducatif
+
+ou d'un organisme reconnu par le département.
 
 Art. 5
-Ateliers protégés (LAIH, art. 17)
-1
-Les ateliers protégés sont destinés aux personnes majeures, handicapées ou en grandes difficultés sociales, qui n'ont pas
-atteint l'âge de la retraite et qui peuvent tirer bénéfice des activités offertes.
-2
-Les personnes handicapées ou en grandes difficultés sociales qui atteignent l'âge de la retraite alors qu'elles sont en atelier
-protégé peuvent continuer à bénéficier des prestations financières de l'Etat.
-3
-Les personnes handicapées ou en grandes difficultés sociales qui ont déjà atteint l'âge de la retraite peuvent, sur accord
-préalable du département, bénéficier des prestations de l'Etat, s'il est avéré que cette mesure est nécessaire et qu'il n'existe
-pas de structures offrant des prestations identiques aux personnes âgées. Le département est informé annuellement du
-nombre de bénéficiaires.
-4
-Une évaluation du bien-fondé de la mesure peut être requise par le département à l'atelier concerné.
+
+Atelier (art. 11 LAIH)
+
+1 Les ateliers accueillent des personnes majeures, handicapées ou en grandes difficultés sociales en
+
+principe avant l'âge de la retraite et qui peuvent tirer bénéfice des activités offertes.
+
+2 Les personnes handicapées ou en grande difficultés sociales qui souhaitent travailler soit dans un
+
+atelier à vocation productive, soit dans un atelier à vocation socialisante signent un contrat portant sur
+leurs droits et leurs devoirs, et notamment sur la nature de la prestation fournie, la rétribution, les
+horaires, les vacances.
+
+Section II
 Art. 6
-Mesures d'insertion en entreprise (LAIH, art. 19)
-1
-Le département peut proposer des mesures d'insertion en entreprise aux personnes handicapées.
+
+Prestation
+Les prestations d'hébergement
+
+a) Composition
+
+1 La prestation d'accompagnement social et éducatif est celle qui assiste le bénéficiaire dans tous les
+
+actes de la vie quotidienne, dans la gestion de ses relations sociales, des tâches administratives et
+dans l'organisation de ses loisirs. Elle comprend également :
+a.
+
+l'élaboration, la mise en œuvre et le suivi d'un projet individuel personnalisé, prenant en compte les
+besoins, les ressources et les aspirations du bénéficiaire ;
+
+b.
+
+les prestations socio-thérapeutiques, individuelles ou de groupes.
+
+2 La prestation de santé ou de soins spécialisés est celle qui relève de la prise en charge sanitaire du
+
+bénéficiaire, en fonction de ses besoins et, le cas échéant, en application des prescriptions médicales
+dont il fait l'objet. Elle comprend également les interventions de prévention.
+3 Les établissements socio-éducatifs peuvent s'appuyer sur l'offre de prestations sociales et médicales
+
+externe, afin de maintenir et favoriser les liens avec les réseaux d'accompagnement externes.
+
 2
-Sont notamment considérées comme mesures d'insertion en entreprise :
-– la prise en charge financière de la formation;
-– le soutien et l'accompagnement lors de la recherche d'emploi et de la réalisation du placement;
-– les mesures d'accompagnement en entreprise et de maintien en emploi;
-– les indemnités accordées aux entreprises;
-– l'octroi d'indemnités si la personne perçoit, en raison de son handicap, un salaire inférieur au revenu d'insertion et
-que les prestations d'assurance sociale ne permettent pas d'atteindre ce montant minimum. La demande
-d'indemnisation doit être présentée préalablement chaque année au département.
-3
-Le département peut déléguer la délivrance de ces prestations à un organisme en milieu ouvert, un atelier protégé ou une
-institution.
+
+4 D'autres prestations peuvent être reconnues par le département.
+
 Art. 7
-Procédure
-1
-La demande de mesures d'insertion est déposée auprès du département par :
-– la personne handicapée ou son représentant légal;
-– l'atelier protégé;
-– l'organisme en charge du dossier;
-– l'entreprise.
-2
-La demande argumentée doit notamment préciser :
-– la nature de la mesure;
-– les moyens qu'elle implique (modalités et ressources);
-– le coût;
-– la durée.
-3
-Le département coordonne son action avec le Département de l'économie, Service de l'emploi.
+
+b) Durée (art. 7 LAIH)
+
+1 L'hébergement de longue durée est celui qui est prévu pour une durée de plus de 30 jours.
+2 Un hébergement de courte durée est celui qui en principe est prévu pour une période déterminée ne
+
+dépassant pas 30 jours consécutifs.
+
+3 Un hébergement à temps partiel est celui qui permet d'accueillir de manière durable, à un
+
+rythme régulier, un bénéficiaire à concurrence de trois nuits par semaine au maximum.
+
+4 Un stage est en principe un accueil de trois semaines au maximum qui permet à un bénéficiaire
+
+d'expérimenter un nouveau cadre de vie ou d'occupation en vue d'un éventuel placement ou transfert
+dans un autre établissement. Les conditions de réalisation de ces stages font l'objet d'une directive.
+
 Art. 8
-Bénéficiaires
-1
-Peuvent notamment bénéficier des mesures d'insertion en entreprise :
-a. les personnes au bénéfice d'une rente de l'assurance invalidité;
-b. les personnes handicapées nécessitant un complément de formation au terme d'un reclassement professionnel assuré
-par l'assurance invalidité ou celles nécessitant une deuxième formation non assurée par l'assurance invalidité;
-c. les personnes handicapées pouvant être intégrées professionnellement moyennant un service de suite spécialisé ou
-un parrainage assuré par un collègue non handicapé;
-d. les personnes présentant un taux d'invalidité trop faible pour ouvrir un droit à une rente ou celles ne remplissant pas
-les conditions de l'assurance invalidité.
+
+Les prestations socio-éducatives spécialisées (art. 7b LAIH)
+
+1 On entend par prestations socio-éducatives spécialisées l'accompagnement social et éducatif, ainsi
+
+que la supervision, dispensés en dehors du cadre de la structure résidentielle de l'établissement socioéducatif.
+2 Elles peuvent continuer à être dispensées lors de l'hospitalisation d'un bénéficiaire pour une période
+
+de 60 jours au maximum et moyennant accord préalable du département.
+
+Section III
+Art. 9
+
+Insertion sociale et professionnelle
+Prestations d'insertion sociale et professionnelle (art. 7c LAIH)
+
+1 Les prestations d'insertion sociale et professionnelle sont destinées à des personnes en grandes
+
+difficultés sociales ou handicapées qui bénéficient d'une prise en charge résidentielle ou ambulatoire
+délivrée par un établissement socio-éducatif ou par un organisme reconnu par le département.
+
+Art. 10
+
+Mesures d'insertion en entreprise (art. 19 LAIH)
+
+1 Le département peut proposer des mesures d'insertion en entreprise aux personnes handicapées ou
+
+en grandes difficultés sociales.
+
+2 Sont notamment considérées comme mesures d'insertion en entreprise :
+
+a.
+
+les mesures d'accompagnement en entreprise visant le maintien en emploi ;
+
+b.
+
+le soutien et l'accompagnement lors de la recherche d'emploi et de l'accès à un poste de travail
+
+c.
+
+les indemnités accordées aux entreprises ;
+
+d.
+
+les indemnités accordées à la personne concernée, si elle perçoit, en raison de son handicap ou de
+sa problématique, un salaire inférieur au revenu d'insertion et que les prestations d'assurance sociale
+ne permettent pas d'atteindre ce montant minimum. La demande d'indemnisation doit être présentée
+préalablement chaque année au département.
+
+3 Le département peut déléguer la délivrance de ces prestations à un organisme, un atelier, un centre
+
+de jour ou une institution.
+
+3
+
+Art. 11
+
+Procédure
+
+1 La demande de mesures d'insertion est déposée auprès du département par :
+
+a.
+
+la personne handicapée ou son représentant légal ;
+
+b.
+
+l'établissement socio-éducatif ;
+
+c.
+
+l'organisme en charge du dossier ;
+
+d.
+
+l'entreprise.
+
+2 La demande argumentée doit notamment préciser :
+
+a.
+
+les objectifs de la mesure ;
+
+b.
+
+la nature de la mesure ;
+
+c.
+
+les moyens qu'elle implique (modalités et ressources) ;
+
+d.
+
+le coût ;
+
+e.
+
+la durée.
+
+3 Le département coordonne son action avec le département en charge de l'économie.
 
 Chapitre III
 
 Compétences du département
 
-Art. 9
-Autorisation d'exploiter (LAIH, art. 24)
-1
-La demande d'autorisation d'exploiter une institution spécialisée, une petite institution ou un atelier protégé doit être
-présentée par écrit au département.
-2
-L'autorisation d'exploiter est octroyée au conseil de fondation ou au comité de l'association et à la direction. Elle est
-délivrée pour une durée de 5 ans.
-3
-La première autorisation est délivrée à titre provisoire pour une durée de trois ans.
-4
-Les directives du département précisent les pièces justificatives à fournir.
+Section I
 
-Formation des handicapés
+Autorisation d'exploiter
 
-850.61.1
-
-Art. 10
-Conditions d'octroi générales
-1
-La demande d'autorisation doit notamment contenir :
-a. le but
-b. la ou les catégorie(s) de bénéficiaires et leur description;
-c. la capacité d'accueil;
-d. les prestations fournies;
-e. les conditions financières;
-f. l'organisation de la structure;
-g. les informations sur la constitution juridique;
-h. la dotation et les qualifications de la direction et du personnel.
-Art. 11
-Conditions financières
-1
-Le fournisseur de prestations doit démontrer sa viabilité financière, cas échéant grâce à l'octroi de subventions.
-2
-Lors de la 1ère demande d'autorisation, l'institution doit établir un budget prévisionnel sur trois ans.
 Art. 12
-Critères de qualité
-1
-Le département fixe des critères de qualité qui portent notamment sur :
-a. l'accompagnement quotidien des bénéficiaires;
-b. la dotation et la qualification du personnel;
-c. l'organisation de l'institution;
-d. la qualité de la vie sociale et culturelle;
-e. le respect de l'identité de la personne;
-f. l'accès aux soins médicaux, dentaires et pharmaceutiques;
-g. le service hôtelier.
-2
-Ces critères doivent être respectés par le fournisseur de prestations et par son personnel, le cas échéant dans le délai
-imparti par le département.
+
+Autorisation d'exploiter
+
+a) Principe (art. 24 LAIH)
+
+1 Une demande écrite d'autorisation d'exploiter un établissement socio-éducatif est présentée au
+
+département par l'organe dirigeant de l'établissement concerné.
+
+2 La demande doit comporter les justificatifs prévus par les directives du service relatives aux
+
+établissements socio-éducatifs vaudois subventionnés.
+
 Art. 13
-Renouvellement de l'autorisation
-1
-Le renouvellement de l'autorisation d'exploiter doit faire l'objet d'une demande présentée par la structure dans un délai de
-6 mois précédant l'échéance de l'autorisation en vigueur.
-2
-Le département précise les informations qui doivent lui être fournies pour le renouvellement de l'autorisation.
-3
-Tout changement de direction, toute modification de la capacité d'accueil, toute modification du but et tout projet de
-transformation ou d'aménagement nouveau, doit faire l'objet d'une demande préalable auprès du département.
+
+b) Première demande
+
+1 La demande précise :
+
+a.
+
+le but ;
+
+b.
+
+la ou les catégorie(s) de bénéficiaires et leur description ;
+
+c.
+
+la capacité d'accueil ;
+
+d.
+
+les prestations fournies ;
+
+e.
+
+les conditions financières ;
+
+f.
+
+l'organisation de la structure ;
+
+4
+
+g.
+
+les informations sur la constitution juridique ;
+
+h.
+
+la dotation et les qualifications de la direction et du personnel ;
+
+i.
+
+les infrastructures destinées à l'accueil des bénéficiaires (locaux, surfaces, équipement).
+
+2 Des informations complémentaires peuvent être demandées par le département.
+
 Art. 14
-Séparation des pouvoirs
-1
-Les fonctions de membre d'un organe de haute direction des fournisseurs de prestations constitués en fondation ou
-association, par exemple du conseil de fondation ou du comité d'association, et de membre de la direction de la structure ne
-sont pas compatibles.
+
+Conditions financières
+
+1 L'établissement socio-éducatif doit démontrer sa viabilité financière, cas échéant grâce à l'octroi de
+
+subventions.
+
+2 Lors de la première demande d'autorisation, l'établissement socio-éducatif établit un budget
+
+prévisionnel sur trois ans.
+
 Art. 15
-Reconnaissance (LAIH, art. 25)
-1
-Avant de reconnaître une structure, le département :
-a. procède à une estimation des prestations à fournir par le fournisseur de prestations et du nombre de bénéficiaires
-potentiels;
-b. s'assure qu'il ne fait pas double emploi avec d'autres institutions, organismes en milieu ouvert ou ateliers protégés
-déjà existants, tout en préservant la diversité des prises en charge;
-c. s'assure qu'il peut s'intégrer, le cas échéant, dans la planification cantonale des besoins.
+
+Critères de qualité
+
+1 Le département fixe des critères de qualité qui doivent être respectés par l'établissement socio-
+
+éducatif et par son personnel, le cas échéant dans le délai imparti par le département.
+2 Ces critères portent notamment sur :
+
+a.
+
+l'organisation et la gestion de l'établissement ;
+
+b.
+
+les lignes directrices et le concept d'accompagnement ;
+
+c.
+
+la dotation, la qualification et la formation continue du personnel ;
+
+d.
+
+l'offre de prestations sociales, médicales, thérapeutiques et hôtelières ;
+
+e.
+
+le respect des droits, de l'identité et de la dignité des bénéficiaires ;
+
+f.
+
+la formalisation et l'actualisation de projets d'accompagnement individuels ;
+
+g.
+
+la conformité des infrastructures aux directives du département.
+
+Art. 16
+
+Délivrance
+
+1 L'autorisation d'exploiter est octroyée à l'organe dirigeant de l'établissement socio-éducatif.
+2 La première autorisation d'exploiter délivrée a une durée de validité de trois ans. Si les conditions
+
+prévues par l'article 17 sont remplies, cette autorisation est ensuite renouvelée par périodes de cinq
+ans.
+
+Art. 17
+
+Renouvellement de l'autorisation
+
+1 Le renouvellement de l'autorisation d'exploiter fait l'objet d'une demande présentée par l'organe
+
+dirigeant de l'établissement concerné dans un délai de six mois précédant l'échéance de l'autorisation
+en vigueur.
+2 Le département précise les informations qui doivent lui être fournies pour le renouvellement de
+
+l'autorisation.
+
+5
+
+3 Toute modification de la capacité d'accueil, toute modification du but et tout projet de transformation
+
+ou d'aménagement nouveau fait l'objet d'une annonce auprès du département.
+
+Art. 18
+
+Suspension, retrait et modification de l'autorisation d'exploiter (art. 24a LAIH)
+
+1 Le département notifie une décision de suspension, modification ou retrait provisoire, lorsqu'une
+
+condition de délivrance de l'autorisation n'est plus remplie. Dans ce cas, il impartit un délai afin que
+l'établissement socio-éducatif remédie à la situation.
+2 Au terme du délai imparti, si l'établissement socio-éducatif n'a pas démontré qu'il remplit à nouveau
+
+toutes les conditions posées par la loi, le département notifie une décision de retrait de l'autorisation.
+
+Art. 19
+
+Incompatibilités
+
+1 Les fonctions de membre d'un organe de haute direction des fournisseurs de prestations constituées
+
+en fondation ou association, par exemple du conseil de fondation ou du comité d'association, et de
+membre de la direction de la structure, sont interdites.
+
+Section II
+Art. 20
+
+Reconnaissance
+Procédure (art. 25 LAIH)
+
+1 Une demande écrite est présentée au département par l'organe dirigeant de l'établissement concerné.
+2 La demande comporte les justificatifs prévus par les directives du service.
+
+Section III
+Art. 21
+
+Autorisation de diriger un établissement socio-éducatif
+Procédure (art. 24b LAIH)
+
+1 L'autorisation de diriger est accordée à une personne physique, qui remplit les conditions cumulatives
+
+posées à l'article 24b LAIH[A] .
+
+2 La demande écrite est adressée au département avec les documents ci-après :
+
+a.
+
+curriculum vitae ;
+
+b.
+
+copie de diplômes ou certificats ;
+
+c.
+
+attestation d'inexistence de curatelle délivrée par l'autorité tutélaire ;
+
+d.
+
+extrait du casier judiciaire fédéral ;
+
+e.
+
+certificat médical de moins de 3 mois ;
+
+f.
+
+attestation de l'Office des poursuites du lieu de domicile de moins de 3 mois.
+
+3 La personne concernée par la demande d'autorisation de diriger est tenue de transmettre tout
+
+renseignement ou justificatif nécessaire au traitement de la demande d'autorisation.
+
+[A] Loi du 10.02.2004 sur les mesures d'aide et d'intégration pour personnes handicapées (
+
+BLV 850.61)
+
+6
+
+Art. 22
+
+Durée (art. 24e al. 1 LAIH)
+
+1 L'autorisation de diriger est délivrée en principe pour une durée indéterminée.
+2 Le département peut en tout temps vérifier que les conditions d'octroi sont remplies.
+
+Art. 23
+
+Décision (art. 24e al. 2 LAIH)
+
+1 Lorsque le requérant répond aux exigences posées par l'article 24b LAIH[A] , une autorisation de diriger
+
+un établissement socio-éducatif lui est délivrée.
+
+2 Lorsque toutes les exigences ne sont pas remplies, l'autorisation de diriger est assortie de conditions.
+
+Elle peut être limitée dans le temps.
+
+3 Lorsqu'un retrait partiel ou total de l'autorisation de diriger est envisagé, le service transmet le dossier
+
+et son préavis au département. L'intéressé doit pouvoir être entendu.
+4 L'article 24f LAIH est réservé.
+
+[A] Loi du 10.02.2004 sur les mesures d'aide et d'intégration pour personnes handicapées (
+
+BLV 850.61)
+
+Art. 24
+
+Changement de directeur
+
+1 Tout changement de directeur fait l'objet d'une annonce sans délai au département par l'organe
+
+dirigeant de l'établissement socio-éducatif.
+
+Art. 25
+
+Obligation de renseigner
+
+1 La direction des établissements socio-éducatifs est tenue d'informer le département dans les
+
+meilleurs délais lorsqu'un événement grave survient dans le cadre de la prise en charge des
+bénéficiaires.
+
+2 Dans ces circonstances, le personnel doit en informer la direction et peut, cas échéant, informer le
+
+département.
 
 Chapitre IV
+Art. 26
 
 Surveillance
 
-Art. 16
-Surveillance des prestations
-1
-Le département, par le Service de prévoyance et d'aide sociales (ci-après : le SPAS), surveille les fournisseurs de
-prestations et s'assure de la qualité des prestations délivrées aux bénéficiaires.
-2
-Le département peut être représenté au sein du comité de direction, à sa demande ou à celle de la direction de la structure.
-3
-Il peut confier des tâches de surveillance à des organismes ou personnes externes et qualifiés à cet égard.
+Surveillance des fournisseurs de prestations (art. 23 al. 1 LAIH)
 
-850.61.1
+1 Le département surveille les fournisseurs de prestations et s'assure de la qualité des prestations
 
-R. d'applic. LAIH
+délivrées aux bénéficiaires.
 
-Art. 17
+2 Il peut confier des tâches de surveillance à des organismes ou personnes externes et qualifiés à cet
+
+égard.
+
+Art. 27
+
 Objet de la surveillance
-1
-La surveillance du fournisseur de prestations porte notamment sur :
-– l'organisation de la structure et de sa direction;
-– l'effectif, la qualification et les compétences de la direction et du personnel;
-– les conditions d'admission et de sortie du bénéficiaire, la documentation du suivi, les modes de communication
-interne et de collaboration entre fournisseur de prestations et bénéficiaire, ainsi que l'évaluation de sa satisfaction;
-– le cadre de vie, les équipements et les installations assurant la sécurité du bénéficiaire, son autonomie et un confort
-suffisant et répondant aux besoins spécifiques qui résultent de son âge ou de son état de santé psychique et physique;
-les concepts socio-éducatifs et les programmes d'intervention individualisés;
-– le respect des droits du bénéficiaire et la prévention de toute forme de maltraitance (mauvais traitements);
-– le respect de l'application des directives du département en matière de mesures de contrainte en institution
-spécialisée;
-– la politique de prévention sanitaire, l'accès aux soins médicaux et l'alimentation;
-– la politique relative aux contacts sociaux, les rapports avec les proches et le représentant légal, le respect de la vie
-affective et spirituelle et les possibilités de travail.
-Art. 18
-Surveillance financière
-1
-Le département contrôle et vérifie l'application des directives relatives aux institutions vaudoises subventionnées,
-notamment au niveau de la comptabilité, de la présentation des comptes et du budget et de l'utilisation des subventions
-conforme à leur but.
-Art. 19
-Modalités de la surveillance (LAIH, art. 27)
-1
-Les contrôles du SPAS sont réguliers. Chaque structure d'accueil est visitée au moins une fois par an.
-2
-Le SPAS est habilité à procéder sans préavis à l'inspection des structures d'accueil, notamment lorsque l'efficacité du
-contrôle en dépend.
-3
-Il dispose d'un libre accès aux locaux, aux documents liés à l'organisation de la structure d'accueil, aux renseignements sur
-les qualifications du personnel et aux dossiers des bénéficiaires, sous réserve des dispositions fédérales et cantonales sur la
-protection des données. Il peut entendre le personnel ainsi que les bénéficiaires.
-4
-Si la présence de la direction est requise lors de l'inspection, le SPAS l'en informe au préalable.
-5
-Le SPAS assure le suivi des inspections et prévoit à cet effet des interventions planifiées. En cas de besoin, il émet des
-recommandations, détermine des objectifs d'amélioration et exige des mesures correctrices, en impartissant des délais.
-6
-Des dysfonctionnements graves ou répétés sont signalés au chef du département, qui prend les mesures nécessaires.
+
+1 La surveillance du fournisseur de prestations porte notamment sur :
+
+a.
+
+l'organisation de la structure et de sa direction ;
+
 7
-Le département précise par voie de directives, les modalités de surveillance et les exigences de qualité.
-Art. 20
-Obligation de renseigner (LAIH, art. 31)
-1
-La direction et le personnel des fournisseurs de prestations sont tenus d'informer le SPAS dans les meilleurs délais
-lorsqu'un événement grave survient dans le cadre de la prise en charge des bénéficiaires.
-Art. 21
-Autres mesures (LAIH, art.56)
-1
-Le département est habilité à prendre toutes les mesures administratives nécessaires pour assurer un fonctionnement de la
-structure conforme aux exigences légales et réglementaires.
-2
-Le département peut retirer aux responsables en cause, temporairement ou définitivement, l'autorisation d'exploiter leur
-établissement.
+
+b.
+
+l'effectif, la qualification et les compétences de la direction et du personnel ;
+
+c.
+
+les conditions d'admission et de sortie du bénéficiaire, la documentation du suivi, les modes de
+communication interne et de collaboration entre fournisseur de prestations et bénéficiaire, ainsi que
+l'évaluation de sa satisfaction ;
+
+d.
+
+le cadre de vie, les équipements et les installations assurant la sécurité du bénéficiaire, son
+autonomie et un confort suffisant et répondant aux besoins spécifiques qui résultent de son âge ou
+de son état de santé psychique et physique ;
+
+e.
+
+les concepts socio-éducatifs et les programmes d'intervention individualisés ;
+
+f.
+
+le respect des droits du bénéficiaire et la prévention de toute forme de maltraitance (mauvais
+traitements) ;
+
+g.
+
+le respect de l'application des directives du département en matière de mesures de contrainte en
+institution spécialisée ;
+
+h.
+
+la politique de prévention sanitaire, l'accès aux soins médicaux et l'alimentation ;
+
+i.
+
+la politique relative aux contacts sociaux, les rapports avec les proches et le représentant légal, le
+respect de la vie affective et spirituelle et les possibilités de travail ;
+
+j.
+
+les règlements internes des établissements socio-éducatifs qui précisent les modalités des
+prélèvements sur le montant des dépenses personnelles, sur la rémunération d'une activité ou sur le
+salaire d'une personne handicapée ou en grandes difficultés sociales.
+
+Art. 28
+
+Modalités de la surveillance financière
+
+1 Le département contrôle et vérifie l'application des directives, notamment au niveau de la
+
+comptabilité, de la présentation des comptes et du budget et de la répartition des charges et produits
+sur les centres de charge, de l'affectation des résultats et de l'utilisation des subventions directes ou
+indirectes conformes à leur but.
+2 Le département peut demander aux établissements socio-éducatifs de conclure ou renouveler chaque
+
+année des mandats de révision complémentaires, comprenant les objets de contrôle qu'il aura
+déterminés préalablement.
+3 On entend par objet de contrôle notamment :
+
+a.
+
+le contrôle du respect des directives financières du département ;
+
+b.
+
+la bonne concordance entre le reporting de l'établissement et ses états financiers ;
+
+c.
+
+le système de contrôle interne de l'établissement ;
+
+d.
+
+l'affectation des dons et réserves.
+
+Art. 29
+
+Modalités de la surveillance de la qualité et de la sécurité
+
+1 Les contrôles du département sont réguliers. Chaque établissement socio-éducatif est visité en
+
+principe une fois par an.
+
+2 Le département est habilité à procéder sans préavis à l'inspection des établissements, notamment
+
+lorsque l'efficacité du contrôle en dépend.
+
+8
+
+3 Si la présence de la direction est requise lors de l'inspection, le service l'en informe au préalable.
+
+Art. 30
+
+Suivi
+
+1 Le service assure le suivi des inspections et prévoit à cet effet des interventions planifiées. En cas de
+
+besoin, il émet des recommandations, détermine des objectifs d'amélioration et exige des mesures
+correctrices, en impartissant des délais.
+2 Des dysfonctionnements graves ou répétés sont signalés au chef du département, qui prend les
+
+mesures nécessaires.
+
+3 Le département précise par voie de directives, les modalités de surveillance et les exigences de
+
+qualité.
+
+Art. 31
+
+Autres mesures
+
+1 Le département est habilité à prendre toutes les mesures administratives nécessaires pour assurer un
+
+fonctionnement de la structure conforme aux exigences légales et réglementaires.
+
+2 Le département peut retirer aux responsables en cause, temporairement ou définitivement,
+
+l'autorisation d'exploiter ou de diriger leur établissement.
+
+3 Dans les cas ci-dessus, le département rend une décision après avoir pris l'avis du service. Les
+
+personnes concernées de l'organe dirigeant ou le directeur doivent être entendus.
 
 Chapitre V
 
 Mesures financières
 
-Art. 22
-Aide individuelle (LAIH, art. 32)
-1
-Les bénéficiaires peuvent déposer auprès du département une demande d'aide individuelle qui doit comprendre un tableau
-des dépenses et des ressources (fortune et revenu).
-2
-Dans sa demande de subside, le bénéficiaire autorise le département à vérifier l'exactitude des données fournies. La
+Section I
+
+Aide individuelle
+
+Art. 32
+
+Aide individuelle - modalités
+
+1 La personne souhaitant être accueillie en établissement socio-éducatif dépose auprès du
+
+département une demande d'aide individuelle, dans laquelle elle détaillera l'ensemble de ses dépenses
+et ressources (revenu et fortune).
+2 La personne concernée autorise le département à vérifier l'exactitude des données fournies. La
+
 confidentialité des données est garantie.
-3
-Le montant de l'aide et les conditions et modalités d'octroi sont fixés dans les directives.
-Art. 23
 
-Octroi de la subvention pour les institutions spécialisées, les ateliers protégés et les organismes en
-milieu ouvert (LAIH, art. 33 et 53)
-1
-L'Etat peut octroyer une subvention à l'institution spécialisée, l'organisme en milieu ouvert et l'atelier protégé si, malgré
-une gestion adéquate et le respect des directives en vigueur, l'exercice comptable est déficitaire.
-2
-La demande de subvention est adressée au département et doit être accompagnée des comptes annuels et du bilan ainsi
-que de documents annexes tels que fiches de salaire du personnel et nombre de personnes handicapées accueillies.
-3
-La demande doit être présentée chaque année.
+3 Le montant de l'aide et les conditions et modalités d'octroi sont fixés dans les directives du service.
 
-Formation des handicapés
+Art. 33
 
-850.61.1
+Contribution personnelle (art. 39 LAIH)
 
-4
+a) Calcul
 
-La subvention cantonale est subsidiaire à la subvention de l'assurance invalidité et à toute autre forme de financement, à
-l'exception des dons.
-5
-Le montant de l'aide et les conditions et modalités d'octroi sont fixés dans les directives.
-Art. 24
-Contribution personnelle (LAIH, art. 39)
-1
-La contribution personnelle, est calculée en tenant compte des éléments suivants, sous déduction d'un montant fixé par le
-département pour les dépenses personnelles de l'intéressé :
-a. un pourcentage du salaire selon le barème établi par le département;
-b. rente assurance invalidité/vieillesse;
-c. totalité des prestations complémentaires;
-d. allocation d'impotence au prorata des journées de présence;
-e. autres rentes;
-f. forfait éventuel des caisses maladie;
-g. montant correspondant à celui déduit par les prestations complémentaires en raison de la fortune mobilière;
-h. totalité des autres ressources.
-2
-Les directives précisent les modalités de calcul en cas de fortune immobilière.
-3
-La contribution personnelle s'élève au maximum au montant du prix de revient journalier.
-4
-Le montant pour frais personnels et besoins inhérents à la personne est déterminé par les directives émises par le
-département.
-Art. 25
-Calcul du prix journalier (LAIH, art. 40)
-1
-Pour le calcul du prix de revient journalier sont pris en considération :
-a. un excédent des charges reconnues qui se détermine sur la base d'un budget d'exploitation présenté conformément
-aux directives et précédant l'année considérée;
-b. d'un rendement de la fortune. Si celui-ci est manifestement faible le département applique le taux hypothécaire
-moyen;
-c. des ressources propres de l'institution qui comprennent notamment les remboursements du personnel (alimentation,
-loyer, etc.) et les recettes diverses (à l'exception des legs, dons et collectes);
-d. d'autres contributions dont notamment les subventions fédérales, les allocations d'impotence, les contributions des
-caisses maladie;
-e. un taux d'occupation calculé sur la base des capacités de la structure, de sa spécificité et de sa clientèle.
-Art. 26
-Accord tarifaire (LAIH, art. 41)
-1
-Le département se détermine sur le tarif des placements des petites institutions et autres milieux d'accueil lorsqu'il
-participe au financement.
-2
-Sont notamment pris en compte les frais hôteliers, le temps consacré à la personne, les prestations fournies et la spécificité
-de la structure d'accueil, selon les directives du département.
+1 La contribution personnelle est calculée :
+
+a.
+
+en tenant compte du revenu déterminant unifié (RDU) au sens de la loi du 9 novembre 2010 sur
+l'harmonisation et la coordination de l'octroi des prestations sociales et d'aide à la formation (ciaprès : LHPS)[C] et de son règlement d'application du 30 mai 2012 (ci-après : RLHPS)[D] pour toutes
+les personnes qui ne sont pas au bénéfice de prestations complémentaires AVS/AI ;
+
+b.
+
+en tenant compte des éléments suivants, sous déduction d'un montant fixé par le département pour
+les dépenses personnelles de la personne au bénéfice de prestations complémentaires :
+
+9
+
+1.
+
+un pourcentage du salaire selon le barème établi par le département ;
+
+2.
+
+rente assurance invalidité/vieillesse ;
+
+3.
+
+totalité des prestations complémentaires ;
+
+4.
+
+allocation d'impotence au prorata des journées de présence ;
+
+5.
+
+autres rentes ;
+
+6.
+
+forfait éventuel des caisses maladie ;
+
+7.
+
+montant correspondant à celui déduit par les prestations complémentaires en raison de la
+fortune mobilière ;
+
+8.
+
+totalité des autres ressources.
+
+2 Les directives du service précisent les modalités de calcul en cas de fortune immobilière.
+3 La contribution personnelle s'élève au maximum au montant du prix de revient journalier.
+4 Le montant pour frais personnels et besoins inhérents à la personne est déterminé par les directives
+
+du service.
+
+[C] Loi du 09.11.2010 sur l'harmonisation et la coordination de l'octroi des prestations sociales et
+
+d'aide à la formation et au logement cantonales vaudoises (BLV 850.03)
+
+[D] Règlement du 30.05.2012 d’application de la loi du 9 novembre 2010 sur l’harmonisation et la
+
+coordination de l’octroi des prestations sociales et d’aide à la formation et au logement
+cantonales vaudoises (BLV 850.03.1)
+
+Art. 34
+
+b) Revenu déterminant unifié (RDU)
+
+1 Les décisions d'aide individuelle sont prises pour l'année en cours sur la base de la situation
+
+personnelle et financière au sens des principes de la LHPS[C] et des articles 5 et 6 du RLHPS[D] .
+2 Elles sont révisées chaque année.
+3 En présence d'une situation financière réelle s'écartant de 3 % de la dernière décision de taxation
+
+définitive disponible ou des déclarations précédentes du requérant, le département se fonde sur cette
+situation et calcule le revenu déterminant sur la base des pièces justificatives, conformément au
+RLHPS.
+[C] Loi du 09.11.2010 sur l'harmonisation et la coordination de l'octroi des prestations sociales et
+
+d'aide à la formation et au logement cantonales vaudoises (BLV 850.03)
+
+[D] Règlement du 30.05.2012 d’application de la loi du 9 novembre 2010 sur l’harmonisation et la
+
+coordination de l’octroi des prestations sociales et d’aide à la formation et au logement
+cantonales vaudoises (BLV 850.03.1)
+
+Art. 35
+
+Placement hors canton
+
+1 Le placement hors canton est notamment justifié lorsque les structures cantonales ne permettent
+
+pas de répondre aux besoins du bénéficiaire ou s'avèrent moins adaptées ou lorsque le placement est
+approprié au vue des liens étroits que celui-ci entretient hors canton.
+10
+
+2 Une demande doit être présentée au département, qui se détermine avant toute admission, en tenant
+
+compte de l'indication posée par le dispositif cantonal d'indication, selon l'article 37 RLAIH.
+
+Section II
+Art. 36
+
+Financement particulier
+Aide à l'insertion sociale et professionnelle (art. 52 LAIH)
+
+1 Le département peut apporter une aide financière aux établissements socio-éducatifs qui répondent
+
+aux critères des articles 24 ss de la loi[A] , ou aux organismes.
+
+2 Il peut notamment financer les mesures d'accompagnement et d'encadrement de la personne insérée
+
+ainsi que les mesures de sensibilisation de l'entreprise.
+
+3 L'aide financière est fournie à l'établissement socio-éducatif ou à l'organisme qui effectue le cas
+
+échéant le versement en mains de l'entreprise et de la personne handicapée.
+
+4 Le montant de l'aide et les conditions et modalités d'octroi sont fixés dans les directives du service.
+
+[A] Loi du 10.02.2004 sur les mesures d'aide et d'intégration pour personnes handicapées (
+
+BLV 850.61)
+
+Art. 37
+
+Dispositifs cantonaux d'indication et de suivi (DCIS) (art. 6b al. 2 LAIH)
+
+1 Pour accéder aux places d'hébergement dans un établissement socio-éducatif cantonal ou hors
+
+canton, la personne handicapée ou en grandes difficultés sociales domiciliée dans le Canton de Vaud
+bénéficie d'une indication émise par le dispositif d'indication et de suivi compétent.
+2 Une ou des réévaluations périodiques par le dispositif d'indication et de suivi compétent peuvent avoir
+
+lieu afin de valider la prolongation du séjour dans l'établissement socio-éducatif.
+
+3 Les directives du service fixent les règles de procédure et les modalités des dispositifs cantonaux
+
+d'indication et de suivi, ainsi que les procédures d'urgence.
+
+4 Afin de garantir le principe instauré à l'article 2 de la loi fédérale sur les institutions destinées à
+
+promouvoir l'intégration des personnes invalides (LIPPI)[E] , le département peut soumettre à accord
+préalable l'accès à une prestation d'hébergement dans un établissement socio-éducatif vaudois d'une
+personne non domiciliée sur son territoire.
+[E] Loi fédérale du 06.10.2006 sur les institutions destinées à promouvoir l'integration des
+
+personnes invalides (RS 831.26)
+
+Art. 38
+
+DCIS - Informations
+
+1 Les établissements transmettent régulièrement aux dispositifs cantonaux d'indication et de suivi
+
+compétents les places d'hébergement vacantes.
+
+11
 
 Chapitre VI
+Art. 39
 
-Subvention et aide individuelle
+Financement des établissements socio-éducatifs et des
+organismes
 
-Art. 27
-Subvention à l'investissement
-1
-Les projets d'achat, de construction, d'agrandissement, de rénovation, d'adaptation, de transformation et d'équipement
-doivent être soumis au département et établis selon ses directives en la matière.
-Art. 28
-Avances
-1
-Le département peut accorder des avances. Ces avances sont remboursables. Elles peuvent être compensées par le
-montant de l'aide ou de la subvention finalement accordée.
-Art. 29
-Placement hors canton (LAIH, art. 47)
-1
-Le placement hors canton est notamment justifié lorsque les structures cantonales ne permettent pas de répondre aux
-besoins du bénéficiaire ou s'avèrent moins adaptées ou lorsque le placement est approprié au vue des liens étroits que
-celui-ci entretient hors canton.
-Art. 30
-Obligation de remboursement (LAIH, art. 48)
-1
-Les modalités de remboursement de l'aide individuelle sont fixées par le biais d'une déclaration d'engagement de la
-personne débitrice, et tiennent compte de sa situation particulière.
-2
-Les modalités portent notamment sur la périodicité et le montant remboursé.
+Financement des établissements socio-éducatifs - Convention de
+subventionnement (art. 42a LAIH)
 
-850.61.1
+1 Pour conclure une convention de subventionnement, l'établissement socio-éducatif adresse une
+
+demande au département, accompagnée des comptes annuels et du bilan, ainsi que des documents
+annexes nécessaires justifiant le bien-fondé de la subvention.
+2 Seul l'organe dirigeant de l'établissement socio-éducatif est habilité à conclure une convention de
+
+subventionnement.
+
+3 Toute convention contient obligatoirement un avenant financier annuel contenant :
+
+a.
+
+le volume de prestations attendues ;
+
+b.
+
+le calcul et le prix des unités d'œuvre ;
+
+c.
+
+l'organigramme de l'établissement ;
+
+d.
+
+la date d'entrée en vigueur et la durée.
+
+4 La convention de subventionnement permet le financement des prestations d'hébergement ainsi que
+
+d'activité de jour en centre de jour et en ateliers à vocation socialisante ou productive.
+
+Art. 40
+
+Financement des prestations d'hébergement (art. 42b LAIH)
+
+1 Pour calculer le prix journalier d'hébergement, sont pris en considération :
+
+a.
+
+les charges reconnues déterminées sur la base des comptes de l'année écoulée, du budget de
+l'année en cours et du budget provisionnel de l'année suivante conformément aux directives du
+département ;
+
+b.
+
+le rendement de la fortune. Si celui-ci est manifestement faible, le département négocie avec
+l'établissement socio-éducatif le montant de la fortune susceptible d'apporter un rendement, ainsi
+que son revenu correspondant au minimum au taux hypothécaire de référence ;
+
+c.
+
+des ressources propres de l'établissement socio-éducatif qui comprennent notamment les
+remboursements du personnel (alimentation, loyer, etc.) et les recettes diverses (à l'exception des
+legs, dons et collectes) ;
+
+d.
+
+d'autres contributions dont notamment les subventions fédérales si elles existent, et les
+contributions des caisses maladie ;
+
+e.
+
+du taux d'occupation fixé sur la base des capacités de la structure, de sa spécificité et de sa clientèle
+et négocié annuellement dans le cadre de l'avenant à la convention de subventionnement.
+
+2 Le prix de journée d'hébergement, basé sur la journée civile, est payé notamment :
+
+a.
+
+par l'aide individuelle à l'hébergement octroyée au bénéficiaire selon l'article 37 LAIH[A] ;
+
+b.
+
+par la contribution personnelle du bénéficiaire déterminée selon l'article 39 LAIH ;
+
+12
+
+c.
+
+par l'allocation pour impotence du bénéficiaire.
+
+3 Les directives du département précisent les autres modalités.
+
+[A] Loi du 10.02.2004 sur les mesures d'aide et d'intégration pour personnes handicapées (
+
+BLV 850.61)
+
+Art. 41
+
+Financement des prestations d'activité de jour – Centre de jour
+
+1 Les prestations d'activité de jour en centre de jour sont inclues dans le financement du prix journalier
+
+d'hébergement.
+
+2 Sur demande du département, les établissements socio-éducatifs établissent une comptabilité
+
+analytique afin de permettre d'identifier de manière distincte le prix de revient de l'activité de jour.
+3 Pour les établissements socio-éducatifs n'offrant pas de prestations d'hébergement mais uniquement
+
+des prestations d'activité de jour en centre de jour, le financement se basera sur son prix de revient
+identifié analytiquement.
+4 Les directives du département fixent le montant de l'aide, les conditions et les modalités d'octroi.
+
+Art. 42
+
+Financement des prestations d'activité de jour – Ateliers à vocation socialisante
+et ateliers à vocation productive
+
+1 Le département peut octroyer des subventions aux ateliers offrant des prestations d'activité de jour à
+
+des personnes handicapées ou en grandes difficultés sociales au bénéfice de contrat afin de
+compenser les coûts supplémentaires résultant du handicap du travailleur, si malgré une gestion
+adéquate et le respect des directives en vigueur, l'exercice comptable est déficitaire.
+
+2 Les prestations d'activité de jour des travailleurs peuvent être délivrées dans deux types d'ateliers :
+
+a.
+
+b.
+
+les ateliers à vocation productive qui répondent en principe aux trois critères suivants :
+1.
+
+le chiffre d'affaires doit être obtenu en principe par des ventes à des tiers ;
+
+2.
+
+le chiffre d'affaires doit couvrir au minimum les dépenses de matières premières et le salaire
+des travailleurs handicapés ou en grandes difficultés sociales ;
+
+3.
+
+les travailleurs handicapés doivent obligatoirement bénéficier de contrat ;
+
+les ateliers à vocation socialisante qui répondent en principe aux trois critères énumérés sous
+chiffre 2, lettre a ci-dessus et qui présentent un caractère de productivité moins important.
+
+3 La subvention est subsidiaire à toute autre forme de financement, à l'exception des dons.
+4 Les directives du département précisent les autres modalités.
+
+Art. 43
+
+Accord tarifaire
+
+1 Le tarif des placements des petites institutions et autres milieux d'accueil est fixé par le
+
+département lorsqu'il participe au financement.
+
+13
+
+2 Sont notamment pris en compte les frais hôteliers, le temps consacré à la personne, les prestations
+
+fournies et la spécificité de la structure d'accueil, selon les directives du département.
+
+Art. 44
+
+Traitement des excédents de charges et de produits des établissements socioéducatifs – Excédents de produits (art. 43b LAIH)[F]
+
+1 Les excédents de produits reconnus par le département dépassant 3 % du total des charges nettes
+
+reconnues de l'exercice sous revue (sans déduction des pensions) sont restitués au département.
+
+2 Les excédents de produits reconnus par le département et qui sont inférieurs ou égaux à 3 % du total
+
+des charges nettes reconnues de l'exercice sous revue (sans déduction des pensions) sont versés sur
+un fonds d'égalisation des résultats pour autant que celui-ci ne dépasse pas 3 % du total des charges
+nettes (sans déduction des pensions).
+3 Pour les ateliers à vocation productive, le département peut fixer un taux différent qui tienne compte
+
+de son chiffre d'affaires.
+
+4 Dans le cas où il reste un montant disponible après le versement au fonds d'égalisation des résultats
+
+(cf alinéa 2), celui-ci est versé sur un fonds de réserve affecté, pour autant que celui-ci ne dépasse
+pas 3 % du total des charges nettes (sans déduction des pensions).
+
+5 Un éventuel solde disponible après les versements effectués selon les alinéas 2 et 4 sera restitué au
+
+département.
+
+L'application de cet article est suspendue du 1er juillet 2016 au 31 décembre 2018 (Voir arrêté
+du 06.07.2016 dérogeant, pour les années 2016 à 2018, à l'allocation aux fonds de réserve prévue à
+l'article 44 du RLAIH, RL 850.61.1).
+[F] Voir arrêté du 06.07.2016 dérogeant, pour les années 2016 à 2018, à l'allocation aux fonds de
+
+réserve prévue à l'article 44 du Règlement du 17.12.2015 d'application de la loi du 10.02.2004 sur
+les mesures d'aide et d'integration des personnes handicapées (RL 850.61.1)
+
+Art. 45
+
+Traitement des excédents de charges et de produits des établissements socioéducatifs - Surveillance (art. 43b et 44a LAIH)
+
+1 Le département s'assure de la bonne affectation des versements et prélèvements sur le Fonds
+
+d'égalisation des résultats et sur les Fonds de réserve affectés.
+
+2 Seuls les excédents de charges reconnus par le département sont absorbés par le Fonds d'égalisation
+
+des résultats. Si celui-ci est insuffisant, le département procède à un examen afin de déterminer
+l'origine de l'écart :
+a.
+
+si le déficit est lié à des causes endogènes, comme notamment une erreur de gestion ou le non
+respect des directives, il est supporté par les fonds propres de l'établissement ;
+
+b.
+
+si le déficit est consécutif à des causes exogènes, l'établissement socio-éducatif peut utiliser les
+disponibilités du Fonds de réserve affecté. A défaut, le département peut cas échéant couvrir tout ou
+partie du déficit.
+
+3 Le Fonds de réserve affecté est destiné à financer exclusivement des prestations liées à la mission de
+
+l'établissement socio-éducatif.
+
+4 Les directives du département précisent les autres modalités.
+
+14
+
+Art. 46
+
+Garantie de l'Etat (art. 43c et 44 LAIH)
+
+1 Le département peut octroyer sa garantie aux investissements des établissements socio-éducatifs en
+
+appliquant le principe de subsidiarité.
+
+2 Les établissements socio-éducatifs sollicitent la garantie de l'Etat pour couvrir leurs investissements
+
+lorsque le service de la dette est financé par une convention de subventionnement conclue avec le
+département.
+3 Une demande de garantie est présentée par écrit au département par l'organe dirigeant de
+
+l'établissement socio-éducatif.
+
+Art. 47
+
+Organismes - Octroi de la subvention (art. 42a LAIH)
+
+1 L'Etat peut octroyer une subvention à l'établissement socio-éducatif, l'organisme et l'atelier si, malgré
+
+une gestion adéquate et le respect des directives en vigueur, l'exercice comptable est déficitaire.
+
+2 La demande de subvention est adressée au département et est accompagnée des comptes annuels
+
+et du bilan ainsi que de documents annexes tels que fiches de salaire du personnel et nombre de
+personnes handicapées accueillies.
+3 La demande est présentée chaque année.
+
+4 La subvention cantonale est subsidiaire à la subvention de l'assurance invalidité et à toute autre
+
+forme de financement, à l'exception des dons.
+
+5 Le montant de l'aide et les conditions et modalités d'octroi sont fixés dans les directives du
+
+département.
+
+Art. 48
+
+Avances - Principe
+
+1 Le département peut accorder des avances, qui sont remboursables.
+2 Elles peuvent être compensées par le montant de la subvention finalement accordée.
+
 Chapitre VII
+Art. 49
 
-R. d'applic. LAIH
+Infrastructures
 
-Financement d'autres mesures
+Maintenance (art. 53b LAIH)
 
-Art. 31
-Aide à l'insertion sociale et professionnelle (LAIH, art. 52)
-1
-Le département peut apporter une aide financière à la structure d'accueil, l'atelier protégé et l'organisme en milieu ouvert
-qui répondent aux critères des articles 24 ss de la loi A.
-2
-Il peut notamment financer les mesures d'accompagnement et d'encadrement de la personne insérée ainsi que les mesures
-de sensibilisation de l'entreprise.
-3
-L'aide financière est fournie à la structure d'accueil, l'atelier protégé et l'organisme en milieu ouvert qui effectue le cas
-échéant le versement en mains de l'entreprise et de la personne handicapée.
-4
-Le montant de l'aide et les conditions et modalités d'octroi son fixés dans les directives.
-Art. 32
-Rétribution de la personne
-1
-Le département peut contribuer à la rétribution de la personne en atelier protégé, en organisme en milieu ouvert ou en
-entreprise.
+1 Le coût des travaux de maintenance fait partie des charges reconnues du budget d'exploitation décrit
+
+à l'article 41, alinéa 1, lettre a.
+
+Art. 50
+
+Réfection et mise en conformité (art. 53b LAIH)
+
+1 Tous travaux de réfection et mise en conformité fait l'objet d'une demande préalable au département
+
+qui respecte les modalités et conditions prévues dans les directives sur les infrastructures.
+
+2 Le département détermine le montant et les modalités du financement cantonal des travaux qu'il
+
+reconnaît.
+
+15
+
+3 Le département peut reconnaître les travaux débutés par l'établissement socio-éducatif avant que le
+
+département ne rende une décision, pour autant qu'ils respectent les conditions posées dans les
+directives sur les infrastructures.
+
+Art. 51
+
+Constructions et transformations (art. 53c LAIH)
+
+1 Tous travaux de construction et transformation fait l'objet d'une demande préalable au département
+
+qui respecte les modalités et conditions prévues dans les directives sur les infrastructures.
+
+2 Le département détermine le montant et les modalités du financement cantonal des travaux qu'il
+
+reconnaît.
+
+Art. 52
+
+Directives et exceptions
+
+1 Le département établit des directives et recommandations pour l'architecture et l'équipement des
+
+établissements socio-éducatifs, de manière à assurer la sécurité, un confort suffisant et le respect de
+l'autonomie des bénéficiaires de prestations.
+2 Des exceptions peuvent être admises par le département, notamment pour tenir compte des
+
+situations existantes ou des besoins particuliers des bénéficiaires.
 
 Chapitre VIII
+Art. 53
 
 Dispositions finales et sanctions
 
-Art. 33
-Sanctions (LAIH, art. 56)
-1
-Le département ordonne la fermeture des autres milieux d'accueil lorsque ceux-ci ne donnent pas suite aux injonctions ou
-si, après vérification par le département, il apparaît que le problème n'est pas résolu.
-Art. 34
+Sanctions (art. 57 LAIH)
+
+1 Le département ordonne la fermeture des établissements socio-éducatifs lorsque ceux-ci ne donnent
+
+pas suite aux injonctions ou si, après vérification par le département, il apparaît que le problème n'est
+pas résolu.
+
+Art. 54
+
 Abrogation
-1
-Le règlement du 13 mars 1992 d'application de la loi du 26 novembre 1990 sur le financement des institutions et
-organismes pour personnes handicapées adultes est abrogé.
-Art. 35
+
+1 Le règlement du 24 mai 2006 d'application de la loi du 10 février 2004 sur les mesures d'aide et
+
+d'intégration des personnes handicapées est abrogé.
+
+Art. 55
+
 Entrée en vigueur
-1
-Le département est chargé de l'exécution du présent règlement qui entre en vigueur le 1er juin 2006.
 
-Tableau des modifications ( RLAIH )
+1 Le Département de la santé et de l'action sociale est chargé de l'exécution du présent règlement qui
 
-850.61.1
+entre en vigueur le 1er janvier 2015.
 
-en vigueur
-Etat au 01.01.2015
-
-Règlement d'application de la loi du 10 février 2004 sur les mesures
-d'aide et d'intégration des personnes handicapées (RLAIH)
-du 24.05.2006
-
-(RA/FAO 13.06.2006)
-
-ev le 01.06.2006
-
-(RA/FAO 13.06.2006)
-
-Cote changée, anciennement 417.51.1. Abrogé et remplacé par règlement du 17.12.2014 d'application de la loi du 10.02.2004 sur les mesures d'aide
-et d'integration des personnes handicapées (RSV 850.61.1)
-
-850.61.1-99
-Art.
-
-acte
-abrogé le 17.12.2014
-Alinéa(s)
-
-(RA/FAO 30.12.2014)
-
-En vigueur le
-
-ev le 01.01.2015
-
-Etat
-
-(RA/FAO 30.12.2014)
-
-850.61.1
-
-Tableau des commentaires (RLAIH)
-
-en vigueur
-
-lien vers acte en vigueur
-
-Règlement d'application de la loi du 10 février 2004 sur les mesures d'aide et
-d'intégration des personnes handicapées (RLAIH)
-du 24.05.2006
-
-Préambule
-Comm. A : Loi du 10.02.2004 sur les mesures d'aide et d'intégration pour personnes handicapées (
-RSV 850.61)
-
-Art. 1
-
-lien vers article
-
-Comm. A : Loi du 10.02.2004 sur les mesures d'aide et d'intégration pour personnes handicapées (
-RSV 850.61)
-
-Art. 2
-
-lien vers article
-
-Comm. A : Loi du 10.02.2004 sur les mesures d'aide et d'intégration pour personnes handicapées (
-RSV 850.61)
-
-Art. 31
-
-lien vers article
-
-Comm. A : Loi du 10.02.2004 sur les mesures d'aide et d'intégration pour personnes handicapées (
-RSV 850.61)
+16
