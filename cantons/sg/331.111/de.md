@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "331.111"
 title: "Verordnung zum Einführungsgesetz zur Bundesgesetzgebung über die Krankenversicherung"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/331.111/versions/1530/show_as_json"
+version: "2015-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/331.111/versions/1845/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14324"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zum Einführungsgesetz zur Bundesgesetzgebung über die Krankenversicherung
 
-vom 12.12.1995 (Stand 01.01.2014)
+vom 12.12.1995 (Stand 01.01.2015)
 
 Landammann und Regierung des Kantons St.Gallen
 
@@ -88,11 +88,11 @@ als Verordnung:[^2]
 
 ###### Art. 9\* Anspruchsberechtigung a) Personen mit Wohnsitz oder Aufenthaltsberechtigung im Kanton\*
 
-<sup>1</sup> Massgebend für die Anspruchsberechtigung auf Prämienverbilligung für Personen mit zivilrechtlichem Wohnsitz oder einer fremdenpolizeilichen Bewilligung zum Jahresaufenthalt (Ausweis B) im Kanton sind die persönlichen und familiären Verhältnisse einer Person am 1. Januar des Jahres, für das die Prämienverbilligung beansprucht wird.
+<sup>1</sup> Massgebend für die Anspruchsberechtigung auf Prämienverbilligung für Personen mit zivilrechtlichem Wohnsitz oder einer fremdenpolizeilichen Bewilligung zum Jahresaufenthalt (Ausweis B) im Kanton sowie für erwerbstätige vorläufig aufgenommene Ausländer (Ausweis F), erwerbstätige Asylsuchende (Ausweis N) und Kurzaufenthalter (Ausweis L) mit einer ununterbrochenen Aufenthaltsdauer von wenigstens 365 Tagen sind die persönlichen und familiären Verhältnisse einer Person am 1. Januar des Jahres, für das die Prämienverbilligung beansprucht wird.\*
 
 <sup>2</sup> …\*
 
-<sup>3</sup> Massgebend für die Anspruchsberechtigung auf Prämienverbilligung für Zuzüger aus dem Ausland sowie erwerbstätige vorläufig aufgenommene Ausländer (Ausweis F), erwerbstätige Asylsuchende (Ausweis N) und Kurzaufenthalter (Ausweis L) mit einer ununterbrochenen Aufenthaltsdauer von wenigstens 365 Tagen sind die persönlichen und familiären Verhältnisse zum Zeitpunkt der Antragstellung.\*
+<sup>3</sup> Massgebend für die Anspruchsberechtigung auf Prämienverbilligung für Personen, die nach dem 1. Januar aus dem Ausland in den Kanton ziehen, sind die persönlichen und familiären Verhältnisse zum Zeitpunkt der Antragstellung.\*
 
 <sup>4</sup> …\*
 
@@ -107,6 +107,8 @@ als Verordnung:[^2]
 ###### Art. 10\* Beginn der Anspruchsberechtigung\*
 
 <sup>1</sup> Für Personen nach Art. 9 Abs. 3 und Art. 9 a Abs. 2 dieses Erlasses beginnt der Anspruch auf Prämienverbilligung mit Beginn des Monats der Antragstellung.\*
+
+<sup>2</sup> Für Personen nach Art. 9 Abs. 1 und Art. 9a Abs. 1 dieses Erlasses beginnt der Anspruch auf Prämienverbilligung am 1. Januar des Jahres, für das die Prämienverbilligung beansprucht wird.\*
 
 ###### Art. 10<sup>bis</sup>\* …
 
@@ -158,7 +160,7 @@ als Verordnung:[^2]
 
 <sup>1</sup> Wurde in den zwei Jahren vor dem Bezugsjahr eine Ausbildung abgeschlossen, gilt das voraussichtliche Bruttoeinkommen des Bezugsjahres zuzüglich 20 Prozent des steuerbaren Vermögens als massgebendes Einkommen. Das Bruttoeinkommen wird zu 75 Prozent angerechnet. Vorbehalten bleibt Art. 12 Abs. 3 dieses Erlasses.\*
 
-<sup>2</sup> Wird eine Ausbildung aufgenommen und die Erwerbstätigkeit reduziert oder aufgegeben, gilt für zwei Jahre das voraussichtliche Bruttoeinkommen des Bezugsjahres zuzüglich 20 Prozent des steuerbaren Vermögens als massgebendes Einkommen. Das Bruttoeinkommen wird zu 75Prozent angerechnet. Vorbehalten bleibt Art. 12 Abs. 3 dieses Erlasses.\*
+<sup>2</sup> Wurde in den zwei Jahren vor dem Bezugsjahr eine Ausbildung aufgenommen und die Erwerbstätigkeit reduziert oder aufgegeben, gilt das voraussichtliche Bruttoeinkommen des Bezugsjahres zuzüglich 20 Prozent des steuerbaren Vermögens als massgebendes Einkommen. Das Bruttoeinkommen wird zu 75 Prozent angerechnet. Vorbehalten bleibt Art. 12 Abs. 3 dieses Erlasses.\*
 
 ###### Art. 12<sup>bis</sup>\* 2. quellenbesteuerte Personen mit einer fremdenpolizeilichen Bewilligung zum Jahresaufenthalt im Kanton
 
@@ -195,6 +197,8 @@ als Verordnung:[^2]
 <sup>1</sup> Für jedes in der Schweiz wohnhafte Kind, für das eine Familienzulage nach dem Bundesgesetz über die Familienzulagen vom 24. März 2006[^20] oder nach dem Bundesgesetz über Familienzulagen in der Landwirtschaft vom 20. Juni 1952[^21] bezogen wird, vermindert sich das massgebende Einkommen um Fr. 7000.–.\*
 
 <sup>2</sup> …\*
+
+<sup>2<sup>bis</sup></sup> Kinder von unverheirateten Eltern, die einen gemeinsamen Haushalt führen, sind auf dem Anmeldeformular jenes Elternteils aufzuführen, der die Familienzulagen bezieht.\*
 
 <sup>3</sup> …\*
 
@@ -240,23 +244,23 @@ als Verordnung:[^2]
 
 <sup>3</sup> …\*
 
-###### Art. 22\* Berechtigungsschein
+###### Art. 22\* Anmeldeformular\*
 
-<sup>1</sup> Die Sozialversicherungsanstalt stellt der voraussichtlich anspruchsberechtigten Person, die am 1. Januar des Jahres der Prämienverbilligung ihren zivilrechtlichen Wohnsitz oder eine fremdenpolizeiliche Bewilligung zum Jahresaufenthalt (Ausweis B) im Kanton hat, bis 31. Januar den Berechtigungsschein zu.\*
+<sup>1</sup> Die Sozialversicherungsanstalt stellt der voraussichtlich anspruchsberechtigten Person, die am 1. Januar des Jahres der Prämienverbilligung ihren zivilrechtlichen Wohnsitz oder eine fremdenpolizeiliche Bewilligung zum Jahresaufenthalt (Ausweis B) im Kanton hat, bis 31. Januar ein vorausgefülltes Anmeldeformular zu.\*
 
-<sup>2</sup> Versicherungspflichtige Grenzgänger mit zivilrechtlichem Wohnsitz in einem Mitgliedstaat der Europäischen Union, erwerbstätige vorläufig aufgenommene Ausländer (Ausweis F), erwerbstätige Asylsuchende (Ausweis N), Kurzaufenthalter (Ausweis L) mit einer ununterbrochenen Aufenthaltsdauer ab einem Jahr und Personen, die nach Art. 177 des Steuergesetzes vom 9. April 1998[^26] nach Ermessen veranlagt werden sowie Personen mit Einkommen und Vermögen Null erhalten den Berechtigungsschein auf Antrag.\*
+<sup>2</sup> Kein Anmeldeformular erhalten versicherungspflichtige Grenzgänger mit zivilrechtlichem Wohnsitz in einem Mitgliedstaat der Europäischen Union, erwerbstätige vorläufig aufgenommene Ausländer (Ausweis F), erwerbstätige Asylsuchende (Ausweis N), Kurzaufenthalter (Ausweis L) mit einer ununterbrochenen Aufenthaltsdauer von wenigstens 365 Tagen und Personen, die nach Art. 177 des Steuergesetzes vom 9. April 1998[^26] nach Ermessen veranlagt werden sowie Personen mit Einkommen und Vermögen Null.\*
 
-<sup>3</sup> Der Berechtigungsschein ist für das Jahr der Prämienverbilligung gültig.
+<sup>3</sup> Personen, die kein vorausgefülltes Anmeldeformular erhalten haben, können ein Anmeldeformular bei der Sozialversicherungsanstalt beziehen.\*
 
-<sup>4</sup> Personen, die keinen Berechtigungsschein erhalten haben, können einen solchen bei der Sozialversicherungsanstalt beantragen.\*
+<sup>4</sup> Das Anmeldeformular ist für das Jahr der Prämienverbilligung gültig.\*
 
 ###### Art. 23\* Geltendmachung der Prämienverbilligung
 
-<sup>1</sup> Personen nach Art. 22 Abs. 1 dieser Verordnung reichen den Berechtigungsschein mit Angabe des Versicherers bis 31. März des Jahres der Prämienverbilligung der Sozialversicherungsanstalt ein. Aus wichtigen Gründen kann diese Frist bis 31. Dezember verlängert werden.\*
+<sup>1</sup> Personen nach Art. 9 Abs. 1 und Art. 9a Abs. 1 dieses Erlasses reichen das Anmeldeformular mit Angabe des Versicherers bis 31. März des Jahres der Prämienverbilligung ein.\*
 
-<sup>2</sup> Grenzgänger reichen den Berechtigungsschein mit Angabe des Versicherers innerhalb von vier Monaten nach Eintritt der Versicherungspflicht der Sozialversicherungsanstalt ein.\*
+<sup>2</sup> Personen nach Art. 9 Abs. 3 und Art. 9a Abs. 2 dieses Erlasses reichen das Anmeldeformular mit Angabe des Versicherers bis 31. Dezember des Jahres der Prämienverbilligung ein.\*
 
-<sup>3</sup> Die am 1. Januar voraussichtlich anspruchsberechtigten Personen nach Art. 22 Abs. 2 dieser Verordnung reichen den Berechtigungsschein mit Angabe des Versicherers bis 31. März des Jahres der Prämienverbilligung der Sozialversicherungsanstalt ein. Aus wichtigen Gründen kann diese Frist bis 31. Dezember verlängert werden.\*
+<sup>3</sup> …\*
 
 ###### Art. 24\* …
 
@@ -296,11 +300,11 @@ als Verordnung:[^2]
 
 ###### Art. 31\* Rückerstattung und Erlass\*
 
-<sup>1</sup> Eine zu Unrecht ausgerichtete Prämienverbilligung wird zurückerstattet. Die Rückerstattung wird vom Versicherer beim Versicherten geltend gemacht. Die Geltendmachung von Rückerstattungsforderungen durch die Sozialversicherungsanstalt bleibt vorbehalten.\*
+<sup>1</sup> Die Rückerstattung einer zu Unrecht bezogenen Prämienverbilligung wird vom Versicherer beim Versicherten geltend gemacht. Die Geltendmachung von Rückerstattungsforderungen durch die Sozialversicherungsanstalt bleibt vorbehalten.\*
 
 <sup>2</sup> Die Rückerstattung kann mit Prämienverbilligungsansprüchen verrechnet werden.
 
-<sup>3</sup> Der Erlass der Rückerstattung einer unrechtmässig ausgerichteten Prämienverbilligung richtet sich nach den entsprechenden Bestimmungen des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober 2000[^27]. Der Kanton erlässt den Versicherern keine Rückerstattungsforderungen.\*
+<sup>3</sup> Der Kanton erlässt den Versicherern keine Rückerstattungsforderungen.\*
 
 ###### Art. 32\* Abrechnung der Prämienverbilligung
 
@@ -308,14 +312,14 @@ als Verordnung:[^2]
 
 ###### Art. 32<sup>bis</sup>\* Meldungen der Sozialversicherungsanstalt an die Versicherer
 
-<sup>1</sup> Die Sozialversicherungsanstalt meldet den Versicherern die Daten nach Art. 106 b Abs. 2 der Verordnung über die Krankenversicherung vom 27. Juni 1995[^28] ab dem Zeitpunkt, an dem der Anspruch auf Prämienverbilligung verfügt wurde, laufend.
+<sup>1</sup> Die Sozialversicherungsanstalt meldet den Versicherern die Daten nach Art. 106 b Abs. 2 der Verordnung über die Krankenversicherung vom 27. Juni 1995[^27] ab dem Zeitpunkt, an dem der Anspruch auf Prämienverbilligung verfügt wurde, laufend.
 
 ###### Art. 32<sup>ter</sup>\* Meldungen der Versicherer an die Sozialversicherungsanstalt
 
 <sup>1</sup> Die Versicherer melden der Sozialversicherungsanstalt:
 
 - a) ob sie die Meldungen nach Art. 32bis dieses Erlasses den versicherten Personen zuordnen können innert 10 Tagen;
-- b) wesentliche Änderungen im Verhältnis zu den versicherten Personen nach Art. 106 c Abs. 2 der Verordnung über die Krankenversicherung vom 27. Juni 1995[^29] innert 10 Tagen;
+- b) wesentliche Änderungen im Verhältnis zu den versicherten Personen nach Art. 106 c Abs. 2 der Verordnung über die Krankenversicherung vom 27. Juni 1995[^28] innert 10 Tagen;
 - c) den gesamten Versichertenbestand im Kanton bis 15. Dezember jeden Jahres.
 
 ###### Art. 33 Kontrolle
@@ -328,7 +332,7 @@ als Verordnung:[^2]
 
 ###### Art. 35\* Verwaltungskostenbeitrag b) Geltendmachung
 
-<sup>1</sup> Die Sozialversicherungsanstalt rechnet den Verwaltungskostenbeitrag nach Art. 3 Abs. 3 des Einführungsgesetzes zur Bundesgesetzgebung über die Krankenversicherung vom 12. Dezember 1995[^30] bis 31. Januar des Jahres nach der Auszahlung der Prämienverbilligung mit dem Gesundheitsdepartement ab.
+<sup>1</sup> Die Sozialversicherungsanstalt rechnet den Verwaltungskostenbeitrag nach Art. 3 Abs. 3 des Einführungsgesetzes zur Bundesgesetzgebung über die Krankenversicherung vom 12. Dezember 1995[^29] bis 31. Januar des Jahres nach der Auszahlung der Prämienverbilligung mit dem Gesundheitsdepartement ab.
 
 ###### Art. 36\* c) Auszahlung
 
@@ -357,6 +361,10 @@ als Verordnung:[^2]
 <sup>2</sup> Der Kanton erhält für die durch den Kanton vergüteten Ersatzleistungen die Hälfte des Betreibungserlöses nach Abzug der Betreibungskosten.
 
 <sup>3</sup> Die politische Gemeinde verrechnet den Anteil des Kantons mit ihrer Forderung nach Art. 24<sup>bis</sup> dieser Verordnung.
+
+###### Art. 38<sup>quater</sup>\* Vergütung der ausstehenden Forderungen
+
+<sup>1</sup> Der Anteil der politischen Gemeinden an der Forderung nach Art. 8h Abs. 3 Bst. b des Einführungsgesetzes zur Bundesgesetzgebung über die Krankenversicherung vom 9. November 1995[^30] wird nach der neuesten definitiven Statistik der ständigen Wohnbevölkerung per 31. Dezember berechnet.
 
 # (3.) III. Schlussbestimmungen
 
@@ -434,13 +442,16 @@ nGS 31–8
 | Art. 6 | geändert | 37–8 | 04.12.2001 | *keine Angabe* |
 | Art. 9 | geändert | 39–80 | 15.06.2004 | *keine Angabe* |
 | Art. 9 | Artikeltitel geändert | 2014-014 | 02.07.2013 | 01.01.2014 |
+| Art. 9, Abs. 1 | geändert | 2015-033 | 16.12.2014 | 01.01.2015 |
 | Art. 9, Abs. 2 | aufgehoben | 2014-014 | 02.07.2013 | 01.01.2014 |
 | Art. 9, Abs. 3 | geändert | 2014-014 | 02.07.2013 | 01.01.2014 |
+| Art. 9, Abs. 3 | geändert | 2015-033 | 16.12.2014 | 01.01.2015 |
 | Art. 9, Abs. 4 | aufgehoben | 2014-014 | 02.07.2013 | 01.01.2014 |
 | Art. 9a | eingefügt | 2014-014 | 02.07.2013 | 01.01.2014 |
 | Art. 10 | geändert | 39–15 | 09.12.2003 | *keine Angabe* |
 | Art. 10 | Artikeltitel geändert | 2014-014 | 02.07.2013 | 01.01.2014 |
 | Art. 10, Abs. 1 | geändert | 2014-014 | 02.07.2013 | 01.01.2014 |
+| Art. 10, Abs. 2 | eingefügt | 2015-033 | 16.12.2014 | 01.01.2015 |
 | Art. 10<sup>bis</sup> | eingefügt | 42–11 | 12.12.2006 | *keine Angabe* |
 | Art. 10<sup>bis</sup> | aufgehoben | 2014-014 | 02.07.2013 | 01.01.2014 |
 | Art. 11 | geändert | 43–10 | 11.12.2007 | *keine Angabe* |
@@ -460,6 +471,7 @@ nGS 31–8
 | Art. 12c | eingefügt | 2014-014 | 02.07.2013 | 01.01.2014 |
 | Art. 12c, Abs. 1 | geändert | 2014-027 | 10.12.2013 | 01.01.2014 |
 | Art. 12c, Abs. 2 | geändert | 2014-027 | 10.12.2013 | 01.01.2014 |
+| Art. 12c, Abs. 2 | geändert | 2015-033 | 16.12.2014 | 01.01.2015 |
 | Art. 12<sup>bis</sup> | geändert | 40-9 | 06.12.2004 | *keine Angabe* |
 | Art. 12<sup>bis</sup>, Abs. 2 | geändert | 2014-014 | 02.07.2013 | 01.01.2014 |
 | Art. 12<sup>ter</sup> | eingefügt | 37-8 | 04.12.2001 | *keine Angabe* |
@@ -472,6 +484,7 @@ nGS 31–8
 | Art. 14, Abs. 1 | geändert | 2014-015 | 01.10.2013 | 01.01.2014 |
 | Art. 14, Abs. 1 | geändert | 2014-027 | 10.12.2013 | 01.01.2014 |
 | Art. 14, Abs. 2 | aufgehoben | 2014-014 | 02.07.2013 | 01.01.2014 |
+| Art. 14, Abs. 2<sup>bis</sup> | eingefügt | 2015-033 | 16.12.2014 | 01.01.2015 |
 | Art. 14, Abs. 3 | aufgehoben | 2014-014 | 02.07.2013 | 01.01.2014 |
 | Art. 14, Abs. 4 | geändert | 2014-014 | 02.07.2013 | 01.01.2014 |
 | Art. 14, Abs. 4 | geändert | 2014-015 | 01.10.2013 | 01.01.2014 |
@@ -490,13 +503,21 @@ nGS 31–8
 | Art. 21, Abs. 2 | aufgehoben | 2014-014 | 02.07.2013 | 01.01.2014 |
 | Art. 21, Abs. 3 | aufgehoben | 2014-014 | 02.07.2013 | 01.01.2014 |
 | Art. 22 | geändert | 41-9 | 13.12.2005 | *keine Angabe* |
+| Art. 22 | Artikeltitel geändert | 2015-033 | 16.12.2014 | 01.01.2015 |
 | Art. 22, Abs. 1 | geändert | 2014-014 | 02.07.2013 | 01.01.2014 |
+| Art. 22, Abs. 1 | geändert | 2015-033 | 16.12.2014 | 01.01.2015 |
 | Art. 22, Abs. 2 | geändert | 2014-014 | 02.07.2013 | 01.01.2014 |
+| Art. 22, Abs. 2 | geändert | 2015-033 | 16.12.2014 | 01.01.2015 |
+| Art. 22, Abs. 3 | geändert | 2015-033 | 16.12.2014 | 01.01.2015 |
 | Art. 22, Abs. 4 | geändert | 2014-014 | 02.07.2013 | 01.01.2014 |
+| Art. 22, Abs. 4 | geändert | 2015-033 | 16.12.2014 | 01.01.2015 |
 | Art. 23 | geändert | 39–80 | 15.06.2004 | *keine Angabe* |
 | Art. 23, Abs. 1 | geändert | 2014-014 | 02.07.2013 | 01.01.2014 |
+| Art. 23, Abs. 1 | geändert | 2015-033 | 16.12.2014 | 01.01.2015 |
 | Art. 23, Abs. 2 | geändert | 2014-014 | 02.07.2013 | 01.01.2014 |
+| Art. 23, Abs. 2 | geändert | 2015-033 | 16.12.2014 | 01.01.2015 |
 | Art. 23, Abs. 3 | geändert | 2014-014 | 02.07.2013 | 01.01.2014 |
+| Art. 23, Abs. 3 | aufgehoben | 2015-033 | 16.12.2014 | 01.01.2015 |
 | Art. 24 | aufgehoben | 37-8 | 04.12.2001 | *keine Angabe* |
 | Art. 24<sup>bis</sup> | geändert | 47-9 | 13.12.2011 | *keine Angabe* |
 | Art. 25, Abs. 1 | geändert | 2014-014 | 02.07.2013 | 01.01.2014 |
@@ -514,7 +535,9 @@ nGS 31–8
 | Art. 31 | geändert | 43-10 | 11.12.2007 | *keine Angabe* |
 | Art. 31 | Artikeltitel geändert | 2014-014 | 02.07.2013 | 01.01.2014 |
 | Art. 31, Abs. 1 | geändert | 2014-014 | 02.07.2013 | 01.01.2014 |
+| Art. 31, Abs. 1 | geändert | 2015-033 | 16.12.2014 | 01.01.2015 |
 | Art. 31, Abs. 3 | geändert | 2014-014 | 02.07.2013 | 01.01.2014 |
+| Art. 31, Abs. 3 | geändert | 2015-033 | 16.12.2014 | 01.01.2015 |
 | Art. 32 | geändert | 37–8 | 04.12.2001 | *keine Angabe* |
 | Art. 32, Abs. 1 | geändert | 2014-014 | 02.07.2013 | 01.01.2014 |
 | Art. 32<sup>bis</sup> | eingefügt | 2014-014 | 02.07.2013 | 01.01.2014 |
@@ -526,6 +549,7 @@ nGS 31–8
 | Art. 37, Abs. 1 | geändert | 2014-014 | 02.07.2013 | 01.01.2014 |
 | Art. 38<sup>bis</sup> | aufgehoben | 47-9 | 13.12.2011 | *keine Angabe* |
 | Art. 38<sup>ter</sup> | geändert | 47-9 | 13.12.2011 | *keine Angabe* |
+| Art. 38<sup>quater</sup> | eingefügt | 2015-033 | 16.12.2014 | 01.01.2015 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
@@ -634,6 +658,22 @@ nGS 31–8
 | 10.12.2013 | 01.01.2014 | Art. 12c, Abs. 2 | geändert | 2014-027 |
 | 10.12.2013 | 01.01.2014 | Art. 14, Abs. 1 | geändert | 2014-027 |
 | 10.12.2013 | 01.01.2014 | Art. 14, Abs. 4 | geändert | 2014-027 |
+| 16.12.2014 | 01.01.2015 | Art. 9, Abs. 1 | geändert | 2015-033 |
+| 16.12.2014 | 01.01.2015 | Art. 9, Abs. 3 | geändert | 2015-033 |
+| 16.12.2014 | 01.01.2015 | Art. 10, Abs. 2 | eingefügt | 2015-033 |
+| 16.12.2014 | 01.01.2015 | Art. 12c, Abs. 2 | geändert | 2015-033 |
+| 16.12.2014 | 01.01.2015 | Art. 14, Abs. 2<sup>bis</sup> | eingefügt | 2015-033 |
+| 16.12.2014 | 01.01.2015 | Art. 22 | Artikeltitel geändert | 2015-033 |
+| 16.12.2014 | 01.01.2015 | Art. 22, Abs. 1 | geändert | 2015-033 |
+| 16.12.2014 | 01.01.2015 | Art. 22, Abs. 2 | geändert | 2015-033 |
+| 16.12.2014 | 01.01.2015 | Art. 22, Abs. 3 | geändert | 2015-033 |
+| 16.12.2014 | 01.01.2015 | Art. 22, Abs. 4 | geändert | 2015-033 |
+| 16.12.2014 | 01.01.2015 | Art. 23, Abs. 1 | geändert | 2015-033 |
+| 16.12.2014 | 01.01.2015 | Art. 23, Abs. 2 | geändert | 2015-033 |
+| 16.12.2014 | 01.01.2015 | Art. 23, Abs. 3 | aufgehoben | 2015-033 |
+| 16.12.2014 | 01.01.2015 | Art. 31, Abs. 1 | geändert | 2015-033 |
+| 16.12.2014 | 01.01.2015 | Art. 31, Abs. 3 | geändert | 2015-033 |
+| 16.12.2014 | 01.01.2015 | Art. 38<sup>quater</sup> | eingefügt | 2015-033 |
 
 [^1]: sGS 331.11.
 [^2]: nGS 31–8; nGS 34–28; nGS 37–28; nGS 40–43; nGS 42–68. Im Amtsblatt veröffentlicht am 27. Dezember 1995, ABl 1995, 3083; in Vollzug ab 1. Januar 1996.
@@ -662,9 +702,9 @@ nGS 31–8
 [^25]: SR 832.10.
 [^26]: sGS 811.1.
 [^27]: SR 830.1.
-[^28]: SR 830.1.
-[^29]: SR 832.102.
-[^30]: sGS 331.111.
+[^28]: SR 832.102.
+[^29]: sGS 331.111.
+[^30]: sGS 331.11.
 [^31]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^32]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^33]: nGS 27–12 (sGS 331.111).
