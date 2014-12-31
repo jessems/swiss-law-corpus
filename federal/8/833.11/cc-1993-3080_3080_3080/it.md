@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080"
 title: "Ordinanza del 10 novembre 1993 sull'assicurazione militare (OAM)"
 short: "OAM"
 lang: "it"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3080_3080_3080-20140101-it-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3080_3080_3080-20150101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’assicurazione militare
 833.11
 
 (OAM)
-del 10 novembre 1993 (Stato 1° gennaio 2014)
+del 10 novembre 1993 (Stato 1° gennaio 2015)
 
 Il Consiglio federale svizzero,
 visto l’articolo 81 della legge federale del 6 ottobre 20001 sulla parte generale
@@ -166,9 +166,9 @@ RS 510.10
 Nuovo testo giusta l’art. 9 n. 2 dell’O del 26 nov. 2003 concernente l’istruzione
 premilitare, in vigore dal 1° gen. 2004 (RU 2003 4599).
 
-833.11
+Assicurazione militare. O
 
-Ordinanza
+833.11
 
 d.
 
@@ -350,9 +350,9 @@ Introdotto dal n. 8 dell’appendice 3 all’O dell’11 set. 1996 sul servizio 
 RS 824.0
 RS 824.01
 
-833.11
+Assicurazione militare. O
 
-Ordinanza
+833.11
 
 2 L’assicurazione
 
@@ -489,9 +489,9 @@ Nuovo testo giusta il n. I dell’O del 27 apr. 2005, in vigore dal 1° lug. 200
 Nuovo testo giusta il n. 8 dell’appendice 3 all’O dell’11 set. 1996 sul servizio civile, in
 vigore dal 1° ott. 1996 (RU 1996 2685).
 
-833.11
+Assicurazione militare. O
 
-Ordinanza
+833.11
 
 4 Finché un militare o una persona che presta servizio di protezione civile o servizio
 
@@ -593,8 +593,7 @@ giornaliera e in caso di rendita di invalidità
 1 L’importo massimo del guadagno annuo assicurato secondo l’articolo 28 capo-
 
 verso 4 della legge necessario per determinare l’indennità giornaliera e, secondo
-l’articolo 40 capoverso 3 della legge, per determinare la rendita d’invalidità
-ammonta a 149 423 franchi.46
+l’articolo 40 capoverso 3 della legge, per determinare la rendita d’invalidità ammonta a 150 918 franchi.46
 2 Il guadagno il cui importo supera il guadagno massimo assicurato non è preso in
 
 considerazione. È fatta salva la determinazione del grado dell’incapacità al lavoro
@@ -615,16 +614,16 @@ Nuovo testo giusta il n. I dell’O del 27 apr. 2005, in vigore dal 1° lug. 200
 RS 832.10
 Nuovo testo giusta il n. 5 dell’all. all’O del 27 giu. 1995 sull’assicurazione militare,
 in vigore dal 1° gen. 1996 (RU 1995 3867).
-Nuovo testo giusta l’art. 5 dell’O AM del 30 nov. 2012 concernente l’adeguamento,
-in vigore dal 1° gen. 2013 (RU 2012 7167).
+Nuovo testo giusta l’art. 5 dell’O AM del 5 nov. 2015 concernente l’adeguamento, in
+vigore dal 1° gen. 2015 (RU 2014 3893).
 Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003
 (RU 2002 3937).
 
-833.11
-
-Ordinanza
+Assicurazione militare. O
 
 Art. 16
+
+833.11
 
 Guadagno assicurato in caso d’indennità giornaliera
 
@@ -690,9 +689,8 @@ zione per l’invalidità, l’ordinamento delle indennità di perdita di guadag
 
 l’assicurazione militare versa i contributi del datore di lavoro e del lavoratore alla
 Cassa federale di compensazione e li conteggia con quest’ultima.49
-3
+3 Gli articoli 6quater e 34d dell’ordinanza del 31 ottobre 194750 sull’assicurazione per
 
-Gli articoli 6quater e 34d dell’ordinanza del 31 ottobre 194750 sull’assicurazione per
 la vecchiaia e per i superstiti (OAVS) concernenti i contributi dovuti dagli assicurati
 attivi dopo i 65 rispettivamente dopo i 64 anni e il salario di poco conto non sono
 applicabili.51
@@ -748,11 +746,11 @@ RS 831.101
 Nuovo testo giusta il n. I dell’O del 27 apr. 2005, in vigore dal 1° lug. 2005
 (RU 2005 2885).
 
-833.11
-
-Ordinanza
+Assicurazione militare. O
 
 b.
+
+833.11
 
 10 per cento dell’indennità giornaliera o della rendita integrale d’invalidità,
 ma al massimo 10 franchi per i coniugati e per le persone sole con obblighi
@@ -883,11 +881,11 @@ Nuovo testo giusta il n. I dell’O del 21 mag. 2003, in vigore dal 1° gen. 200
 Nuovo testo giusta l’art. 7 dell’O AM del 29 ott. 2008 concernente l’adeguamento,
 in vigore dal 1° gen. 2009 (RU 2008 5193).
 
-833.11
-
-Ordinanza
+Assicurazione militare. O
 
 Art. 27
+
+833.11
 
 Riscatto della rendita per menomazione dell’integrità
 
@@ -1010,9 +1008,9 @@ Nuovo testo giusta il n. I dell’O del 21 mag. 2003, in vigore dal 1° gen. 200
 Nuovo testo giusta il n. I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004
 (RU 2003 3883).
 
-833.11
+Assicurazione militare. O
 
-Ordinanza
+833.11
 
 concorrono con le rendite dell’assicurazione militare; le rendite vedovili e
 per orfani sono cumulate;
@@ -1143,9 +1141,9 @@ RS 172.041.0
 Abrogato dal n. I dell’O del 27 apr. 2005, con effetto dal 1° lug. 2005 (RU 2005 2885).
 Abrogato dal n. I dell’O del 22 nov. 2000, con effetto dal 1° gen. 2001 (RU 2000 2919).
 
-833.11
+Assicurazione militare. O
 
-Ordinanza
+833.11
 
 Sezione 5:77 Gestione dell’assicurazione militare78
 Art. 35a79
