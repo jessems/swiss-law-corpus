@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "815.1"
 title: "Verordnung zum Bundesgesetz über die direkte Bundessteuer"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/815.1/versions/1775/show_as_json"
+version: "2015-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/815.1/versions/1857/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16572"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zum Bundesgesetz über die direkte Bundessteuer
 
-vom 08.11.1994 (Stand 01.01.2013)
+vom 08.11.1994 (Stand 01.01.2015)
 
 Landammann und Regierungsrat des Kantons St.Gallen
 
@@ -60,9 +60,7 @@ als Verordnung:[^3]
 
 # (2.) II. Besteuerung der natürlichen Personen
 
-###### Art. 5\* Zeitliche Bemessung
-
-<sup>1</sup> Die Einkommenssteuern werden nach Art. 41 und 208 bis 220a DBG bemessen.
+###### Art. 5\* …
 
 # (3.) III. Verfahren
 
@@ -102,9 +100,7 @@ als Verordnung:[^3]
 
 <sup>1</sup> Steuern und Steuerbussen werden in einem Betrag[^15] bezogen.
 
-###### Art. 11\* Entschädigung der politischen Gemeinde
-
-<sup>1</sup> Die politische Gemeinde erhält für die Mitwirkung je alleinstehenden Steuerpflichtigen und je gemeinsam steuerpflichtige Ehegatten eine Provision von Fr. 10.– je Jahr, für das wenigstens eine Steuerrechnung zuzustellen ist.
+###### Art. 11\* …
 
 ###### Art. 12 Inventar und Siegelung[^16]
 
@@ -143,6 +139,7 @@ nGS 39–93
 | Art. 3, Abs. 1, c) | geändert | 33–117 | 20.10.1998 | *keine Angabe* |
 | Art. 5 | geändert | 36–24 | 12.12.2000 | *keine Angabe* |
 | Art. 5 | geändert | 48–43 | 04.12.2012 | 01.01.2013 |
+| Art. 5 | aufgehoben | 2015-044 | 16.12.2014 | 01.01.2015 |
 | Art. 5<sup>bis</sup> | eingefügt | 44–50 | 20.01.2009 | 01.01.2009 |
 | Art. 6, Abs. 2 | geändert | 33–117 | 20.10.1998 | *keine Angabe* |
 | Art. 7 | geändert | 44–50 | 20.01.2009 | *keine Angabe* |
@@ -150,6 +147,7 @@ nGS 39–93
 | Art. 9, Abs. 2 | geändert | 33–117 | 20.10.1998 | *keine Angabe* |
 | Art. 9, Abs. 3 | geändert | 33–117 | 20.10.1998 | *keine Angabe* |
 | Art. 11 | geändert | 37–15 | 04.12.2001 | *keine Angabe* |
+| Art. 11 | aufgehoben | 2015-044 | 16.12.2014 | 01.01.2015 |
 | Art. 12, Abs. 1 | geändert | 33–117 | 20.10.1998 | *keine Angabe* |
 | Art. 13, Abs. 1 | geändert | 33–117 | 20.10.1998 | *keine Angabe* |
 | Art. 14, Abs. 1 | geändert | 33–117 | 20.10.1998 | *keine Angabe* |
@@ -177,6 +175,8 @@ nGS 39–93
 | 20.01.2009 | *keine Angabe* | Art. 7 | geändert | 44–50 |
 | 04.12.2012 | 01.01.2013 | Art. 5 | geändert | 48–43 |
 | 04.12.2012 | 01.01.2013 | Art. 9 | geändert | 48–43 |
+| 16.12.2014 | 01.01.2015 | Art. 5 | aufgehoben | 2015-044 |
+| 16.12.2014 | 01.01.2015 | Art. 11 | aufgehoben | 2015-044 |
 
 [^1]: SR 642.11.
 [^2]: SR 642.118.2.
