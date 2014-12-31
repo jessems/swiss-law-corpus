@@ -4,125 +4,76 @@ sr: "172.327.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/1"
 title: "Verordnung vom 9. Dezember 2005 über die Kommission für Wirtschaftspolitik"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/1/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-1-20130101-de-pdf-a.pdf"
-format: "pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/1/20150101/de/xml/fedlex-data-admin-ch-eli-cc-2006-1-20150101-de-xml-2.xml"
+format: "akn"
 ---
 
-Verordnung
-über die Kommission für Wirtschaftspolitik
-
 172.327.9
 
-vom 9. Dezember 2005 (Stand am 1. Januar 2013)
+Verordnung<br>über die Kommission für Wirtschaftspolitik
+
+vom 9. Dezember 2005 (Stand am 1. Januar 2015)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 57 Absatz 2 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 19971,
+
+gestützt auf Artikel 57*c* Absatz 2 des Regierungs- und<br>Verwaltungsorganisationsgesetzes vom 21. März 1997[^1],[^2]
+
 verordnet:
-Art. 1
 
-Stellung
+###### Art. 1[^3] Stellung
 
-Die Kommission für Wirtschaftspolitik (Kommission) ist eine ständige Verwaltungskommission mit beratender Funktion im Sinne der Kommissionenverordnung
-vom 3. Juni 19962.
-Art. 2
+Die Kommission für Wirtschaftspolitik (Kommission) ist eine ständige Verwaltungskommission mit beratender Funktion im Sinne von Artikel 8*a* Absatz 2 der Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 1998[^4].
 
-Aufgaben
+###### Art. 2 Aufgaben
 
-1 Die Kommission berät das Eidgenössische Departement für Wirtschaft, Bildung und
+<sup>1</sup> Die Kommission berät das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)[^5] und das Staatssekretariat für Wirtschaft (SECO) in Fragen einer innovativen, wettbewerbsorientierten und Arbeitsplätze schaffenden Wirtschaftspolitik und ihrer Rahmenbedingungen. Sie orientiert sich dabei an den schweizerischen Gegebenheiten, am europäischen und globalen Umfeld sowie an einer nachhaltigen Entwicklung.
 
-Forschung (WBF)3 und das Staatssekretariat für Wirtschaft (SECO) in Fragen einer
-innovativen, wettbewerbsorientierten und Arbeitsplätze schaffenden Wirtschaftspolitik und ihrer Rahmenbedingungen. Sie orientiert sich dabei an den schweizerischen
-Gegebenheiten, am europäischen und globalen Umfeld sowie an einer nachhaltigen
-Entwicklung.
-2 Sie nimmt Stellung zu grundsätzlichen Fragen des Arbeitsmarktes.
-3 Sie äussert sich zu wesentlichen Fragen der Aussenwirtschaftspolitik.
+<sup>2</sup> Sie nimmt Stellung zu grundsätzlichen Fragen des Arbeitsmarktes.
 
-Art. 3
+<sup>3</sup> Sie äussert sich zu wesentlichen Fragen der Aussenwirtschaftspolitik.
 
-Zusammensetzung und Wahl der Kommission
+###### Art. 3 Zusammensetzung und Wahl der Kommission
 
-1 Die Kommission setzt sich zusammen aus einem Präsidenten oder einer Präsidentin
+<sup>1</sup> Die Kommission setzt sich zusammen aus einem Präsidenten oder einer Präsidentin und höchstens 19 weiteren Mitgliedern. Abweichungen der Mitgliederanzahl sind zu begründen. Die Mitglieder werden vom Bundesrat auf Antrag des WBF gewählt.
 
-und höchstens 19 weiteren Mitgliedern. Abweichungen der Mitgliederanzahl sind zu
-begründen. Die Mitglieder werden vom Bundesrat auf Antrag des WBF gewählt.
-2 Der Bundesrat bestimmt den Präsidenten oder die Präsidentin; im Übrigen konsti-
+<sup>2</sup> Der Bundesrat bestimmt den Präsidenten oder die Präsidentin; im Übrigen konstituiert sich die Kommission selber.
 
-tuiert sich die Kommission selber.
-3 Bei der Auswahl der Kommissionsmitglieder berücksichtigt der Bundesrat Vertreter
+<sup>3</sup> Bei der Auswahl der Kommissionsmitglieder berücksichtigt der Bundesrat Vertreter und Vertreterinnen der Wirtschaft, von Verbänden (inkl. Arbeitgeber- und Arbeitnehmerverbände), der Kantone, der Wissenschaft und der Bundesverwaltung.
 
-und Vertreterinnen der Wirtschaft, von Verbänden (inkl. Arbeitgeber- und Arbeitnehmerverbände), der Kantone, der Wissenschaft und der Bundesverwaltung.
+<sup>4</sup> Für die Amtsdauer, die Amtszeit und die Altersgrenze gelten die Bestimmungen der Kommissionenverordnung vom 3. Juni 1996[^6].
 
-AS 2006 1
-1
-SR 172.010
-2
-[AS 1996 1651, 2000 1157, 2008 5949 Ziff. II. AS 2009 6137 Ziff. II 1]. Siehe heute: die
-Art. 8a ff. RVOV (SR 172.010.1).
-3
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst.
-Die Anpassung wurde im ganzen Text vorgenommen.
+###### Art. 4 Arbeitsweise und Sekretariat
 
-1
+<sup>1</sup> Die Kommission wird nach Bedarf, in der Regel zweimal im Jahr, durch den Präsidenten oder die Präsidentin einberufen.
 
-172.327.9
+<sup>2</sup> Das Sekretariat wird vom SECO geführt.
 
-Ausserparlamentarische Kommissionen
+###### Art. 5 Amtsgeheimnis und Information
 
-4 Für die Amtsdauer, die Amtszeit und die Altersgrenze gelten die Bestimmungen der
+<sup>1</sup> Die Beratungen sowie die Unterlagen und Dokumente, die der Kommission vorgelegt oder von ihr erstellt werden, sind vertraulich.
 
-Kommissionenverordnung vom 3. Juni 19964.
-Art. 4
+<sup>2</sup> Die Kommissionsmitglieder unterstehen den für die Angestellten des Bundes geltenden Vorschriften über das Amtsgeheimnis.
 
-Arbeitsweise und Sekretariat
+<sup>3</sup> Die Pflicht, das Amtsgeheimnis zu wahren, bleibt auch nach Austritt aus der Kommission bestehen.
 
-1 Die Kommission wird nach Bedarf, in der Regel zweimal im Jahr, durch den
+<sup>4</sup> Mit Bewilligung des WBF darf über die Geschäfte der Kommission öffentlich informiert werden.
 
-Präsidenten oder die Präsidentin einberufen.
-2 Das Sekretariat wird vom SECO geführt.
+###### Art. 6 Entschädigung und Kostenträger
 
-Art. 5
+<sup>1</sup> Die Entschädigungen der Kommissionsmitglieder richten sich nach den Bestimmungen der Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 1998[^7].[^8]
 
-Amtsgeheimnis und Information
+<sup>2</sup> Die Kosten der Kommission werden vom WBF getragen. Das WBF legt ein jährliches Kostendach fest.
 
-1 Die Beratungen sowie die Unterlagen und Dokumente, die der Kommission vor-
-
-gelegt oder von ihr erstellt werden, sind vertraulich.
-2 Die
-
-Kommissionsmitglieder unterstehen den für die Angestellten des Bundes
-geltenden Vorschriften über das Amtsgeheimnis.
-
-3 Die
-
-Pflicht, das Amtsgeheimnis zu wahren, bleibt auch nach Austritt aus der
-Kommission bestehen.
-
-4 Mit Bewilligung des WBF darf über die Geschäfte der Kommission öffentlich
-
-informiert werden.
-Art. 6
-
-Entschädigung und Kostenträger
-
-1 Die Entschädigungen der Kommissionsmitglieder richten sich nach den Bestim-
-
-mungen der Verordnung vom 12. Dezember 19965 über die Taggelder und Vergütungen der Mitglieder ausserparlamentarischer Kommissionen.
-2 Die Kosten der Kommission werden vom WBF getragen. Das WBF legt ein jähr-
-
-liches Kostendach fest.
-Art. 7
-
-Inkrafttreten
+###### Art. 7 Inkrafttreten
 
 Diese Verordnung tritt am 15. Januar 2006 in Kraft.
 
-4
-5
-
-2
-
-[AS 1996 1651, 2000 1157, 2008 5949 Ziff. II. AS 2009 6137 Ziff. II 1]. Siehe heute: die
-Art. 8a ff. RVOV (SR 172.010.1).
-[AS 1997 167. AS 2009 6137 Ziff. II 2]
+[^1]: SR 172.010
+[^2]: Fassung gemäss Ziff. I der V vom 5. Dez. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4459).
+[^3]: Fassung gemäss Ziff. I der V vom 5. Dez. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4459).
+[^4]: SR 172.010.1
+[^5]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+[^6]: [AS 1996 1651, 2000 1157, 2008 5949 Ziff. II. AS 2009 6137 Ziff. II 1]. Siehe heute: die Art. 8a ff. RVOV (SR 172.010.1).
+[^7]: SR 172.010.1
+[^8]: Fassung gemäss Ziff. I der V vom 5. Dez. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4459).
