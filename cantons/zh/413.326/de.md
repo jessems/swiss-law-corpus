@@ -1,214 +1,269 @@
 ---
 jurisdiction: "ZH"
 number: "413.326"
-title: "Reglement über die Aufnahme an die Berufsmittelschulen und den Berufsmaturitätsabschluss"
+title: "Berufsmaturitätsreglement"
 lang: "de"
-version: "2009-08-17"
-source: "https://zh.odat.ch/cc/413.326-066.html"
+version: "2015-01-01"
+source: "https://zh.odat.ch/cc/413.326-087.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22975"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Reglement über die Aufnahme an die Berufsmittelschulen und den Berufsmaturitätsabschluss (Berufsmaturitätsreglement)
+Berufsmaturitätsreglement (BMR)
 
-(vom 1. Oktober 2002)[^1]
+(vom 8. September 2014)[^1][^2]
 
-Der Bildungsrat beschliesst:
+Der Bildungsrat,
 
-# I. Gegenstand
+gestützt auf § 3 lit. d EG BBG[^3],
+
+beschliesst:
+
+# A. Allgemeines
 
 ###### § 1 Geltungsbereich
 
-<sup>1</sup> Das Reglement gilt für die vom Bundesamt für Berufsbildung und Technologie (Bundesamt) zur Abnahme von Berufsmaturitätsprüfungen gestalterischer, gewerblicher, kaufmännischer oder technischer Richtung anerkannten Berufsmittelschulen (BMS) im Kanton Zürich.
+<sup>1</sup> Dieses Reglement regelt die Zulassung zum Berufsmaturitätsunterricht, den Berufsmaturitätsunterricht und die Abschlussprüfungen der Berufsmaturität von eidgenössisch anerkannten Bildungsgängen zum Erwerb der Berufsmaturität im Kanton Zürich.
 
-<sup>2</sup> Für die Handelsmittelschulen, die auf die kaufmännische Berufsmaturität vorbereiten, gelten die speziellen kantonalen Reglemente (Reglement für die Aufnahme in die kantonalen Handelsmittelschulen vom 10. Januar 1995, Promotionsreglement für die kantonalen Handelsmittelschulen vom 10. Januar 1995 und Reglement für die Abschlussprüfungen der kantonalen Handelsmittelschulen vom 14. Januar 1997).
+<sup>2</sup> Es gilt für alle kantonalen und nichtkantonalen Anbieter von Bildungsgängen gemäss Abs. 1 (Anbieter). Für die kantonalen Handels- und Informatikmittelschulen gilt dieses Reglement, soweit nicht besondere Vorschriften bestehen.
 
-###### § 2 Ausbildungsformen und Dauer
+###### § 2 Nachteils-ausgleichsmassnahmen
 
-<sup>1</sup> Im Kanton Zürich kann die Berufsmaturität nach sämtlichen Ausbildungsformen gemäss Art. 4 der eidgenössischen Berufsmaturitätsverordnung[^2] erworben werden.
+<sup>1</sup> Die Schulleitung entscheidet auf Gesuch hin über Massnahmen, die dem Ausgleich behinderungsbedingter Erschwernisse dienen. Sie gestattet besondere Hilfsmittel oder ordnet besondere Rahmenbedingungen an, damit die Leistungsfähigkeit der Kandidatin oder des Kandidaten angemessen beurteilt werden kann.
 
-<sup>2</sup> Der lehrbegleitende BMS-Unterricht beginnt grundsätzlich zu Beginn der Lehre und endet grundsätzlich mit dem Lehrabschluss.
+<sup>2</sup> Sie bezeichnet die erforderlichen Gesuchsunterlagen.
 
-# II. Lehrbegleitende BMS
+<sup>3</sup> Sie kann ein Gutachten einer vom Mittelschul- und Berufsbildungsamt (Amt) gemäss § 7 Abs. 3 des Reglements über die Qualifikationsverfahren der beruflichen Grundbildung vom 20. Dezember 2013 (RQV BBG)[^4] anerkannten Fachstelle verlangen.
 
-###### § 3 Aufnahmeprüfung und Prüfungsleitung
+###### § 3 Duplikate von Notenausweis und Berufsmaturitätszeugnis
 
-Die Aufnahme in die lehrbegleitende BMS erfolgt mit einer Aufnahmeprüfung. Die BMS-Leitung ist Prüfungsleitung für die Aufnahmeprüfungen.
+<sup>1</sup> Der Anbieter kann auf Gesuch hin und gegen eine Umtriebsentschädigung ein Duplikat des Notenausweises oder des Berufsmaturitätszeugnisses erstellen. Werden die Prüfungsergebnisse der Berufsmaturitätsprüfung gemäss § 30 Abs. 2 von einer Prüfungskommission eröffnet, so ist diese zuständig.
 
-###### § 4 Fächer der Aufnahmeprüfung
+<sup>2</sup> Das Duplikat enthält den Vermerk «Duplikat» und das Ausstelldatum.
 
-Die Aufnahmeprüfung wird schriftlich durchgeführt und umfasst folgende Fächer
+<sup>3</sup> Zulässig ist die Aktualisierung des Namens, des Geschlechts, des Bürgerorts sowie der Nationalität, sofern ein amtlicher Nachweis vorliegt.
 
-- Mathematik,
-- Deutsch,
-- Französisch,
-- Englisch,
-- Gestalten für die Berufsmaturität gestalterischer Richtung.
+<sup>4</sup> Die Aufbewahrung der notwendigen Unterlagen obliegt der für die Ausstellung der Duplikate zuständigen Stelle.
 
-###### § 5 Stoff der Aufnahmeprüfung
+# B. Zulassung zum Berufsmaturitätsunterricht während der beruflichen Grundbildung (BM 1)
 
-Die Aufnahmeprüfung stützt sich auf die bis und mit 3. Sekundarschulklasse (Abteilung A in der dreiteiligen Sekundarschule bzw. Stammklasse mit erweiterten Anforderungen in der gegliederten Sekundarschule) erworbenen Kenntnisse entsprechend dem vom Bildungsrat erlassenen aktuellen Anschlussprogramm Sekundarschule-Mittelschulen.
+###### § 4 Zulassungsvoraussetzungen
 
-###### § 6 Gewichtung der Fächer
+Zugelassen wird, wer einen Lehrvertrag bzw. einen Ausbildungsvertrag für eine betrieblich oder schulisch organisierte Grundbildung zur Erlangung des Eidgenössischen Fähigkeitszeugnisses (EFZ) vorweist und
 
-| Fach | Technische Berufsmaturität | Kaufmännische Berufsmaturität | Gewerbliche Berufsmaturität | Gestalterische Berufsmaturität |
-|---|---|---|---|---|
-| Deutsch | 2 | 2 | 2 | 2 |
-| Englisch | 1 | 1 | 1 | 1 |
-| Französisch | 1 | 1 | 1 | 1 |
-| Mathematik | 4 | 2 | 2 | 2 |
-| Gestalten | – | – | – | 2 |
-| Total | 8 | 6 | 6 | 8 |
+- a. die Aufnahmeprüfung gemäss §§ 5 ff. bestanden hat oder
+- b. die Voraussetzungen gemäss § 12 für eine prüfungsfreie Zulassung erfüllt.
 
-###### § 7 Bewertung der Leistungen
+###### § 5 Aufnahmeprüfung – a. Erstellung und Durchführung
 
-Die Leistungen werden in allen Fächern mit ganzen oder halben Noten bewertet. Das Prüfungsergebnis wird durch eine Gesamtnote ausgedrückt. Diese wird als Mittelwert aus den Fachnoten der Prüfungsfächer auf eine Dezimalstelle gerundet.
+<sup>1</sup> Die kantonalen Anbieter und die nichtkantonalen Anbieter mit einer Leistungsvereinbarung gemäss § 25 Abs. 3 des Einführungsgesetzes zum Bundesgesetz über die Berufsbildung vom 14. Januar 2008 (EG BBG) führen eine einheitliche und zeitgleich stattfindende schriftliche Aufnahmeprüfung bzw. Nachprüfung durch. Sie erstellen die Prüfungsaufgaben gestützt auf das Anschlussprogramm des Bildungsrates und unter Einbezug von Lehrpersonen der Sekundarstufe I.
 
-###### § 8 Aufnahme in die BMS
+<sup>2</sup> Anbieter ohne Leistungsvereinbarung gemäss § 25 Abs. 3 EG BBG können die einheitliche Aufnahmeprüfung bzw. Nachprüfung verwenden, wenn sie diese zeitgleich mit den Anbietern gemäss Abs. 1 durchführen.
 
-Die Prüfung ist bestanden, wenn der Mittelwert der Fachnoten mindestens 4,0 beträgt. Die Prüfung bleibt ein Jahr gültig, d. h., der Eintritt kann auch im Folgejahr erfolgen.
+<sup>3</sup> Die Prüfungen sind nicht öffentlich.
 
-###### § 9 Prüfungsfreie Aufnahme in die BMS technischer, kaufmännischer und gewerblicher Richtung
+###### § 6 b. Absenzen
 
-Prüfungsfrei in die BMS aufgenommen wird,
+<sup>1</sup> Wer die Aufnahmeprüfung oder Teile davon nicht antreten oder zu Ende führen kann, hat dies der Prüfungsleitung umgehend mitzuteilen.
 
-- wer im Jahr des Eintritts in die BMS oder im Vorjahr eine Aufnahmeprüfung an eine eidgenössisch anerkannte Mittelschule auf der Sekundarstufe II bestanden hat oder bereits Schülerin oder Schüler eines entsprechenden Ausbildungsganges war,
-- wer im Jahr des Eintritts in die BMS oder im Vorjahr eine Aufnahmeprüfung an eine Handelsmittelschule oder Informatikmittelschule bestanden hat oder bereits Schülerin oder Schüler eines entsprechenden Ausbildungsganges war.
+<sup>2</sup> Der Verhinderungsgrund ist zu belegen. Werden medizinische Gründe geltend gemacht, ist ein ärztliches Zeugnis vorzulegen.
 
-###### § 10 Eingeschränkte Aufnahmeprüfung in die BMS gestalterischer Richtung
+<sup>3</sup> Gründe, die vor oder während der Aufnahmeprüfung bereits erkennbar waren, können nicht nachträglich geltend gemacht werden.
 
-Wer die Bedingungen für die prüfungsfreie Aufnahme nach § 9 oder § 11 erfüllt, muss für die Aufnahme in die BMS gestalterischer Richtung einzig die gestalterische Prüfung ablegen.
+<sup>4</sup> Im Falle von unentschuldigter Abwesenheit oder einer Absenz ohne wichtigen Grund gilt die Aufnahmeprüfung als nicht bestanden.
 
-###### § 11 Aufnahme in ein höheres Semester
+###### § 7 c. Unregelmässigkeiten
 
-Wer eine Diplommittelschule oder eine zweijährige Verkehrsschule abgeschlossen hat, kann prüfungsfrei ins 2. Schuljahr eintreten, sofern das Amt eine verkürzte Lehre bewilligt hat.
+Die Schulleitung erklärt die Aufnahmeprüfung als nicht bestanden, wenn eine Kandidatin oder ein Kandidat unerlaubte Hilfsmittel verwendet oder zu verwenden versucht oder während der Aufnahmeprüfung unerlaubterweise mit Dritten kommuniziert.
 
-###### § 12 Besondere Fälle und Entscheid
+*d. Fächer und Prüfungsdauer*
 
-<sup>1</sup> Die BMS-Leitung kann bei ihren Entscheiden über die Aufnahme besonderen Umständen Rechnung tragen.
+| § 8. <sup>1</sup>Es werden folgende Fächer geprüft: |  |
+|---|---|
+| Deutsch | 90 Minuten |
+| Französisch | 30 Minuten |
+| Englisch | 30 Minuten |
+| Mathematik | 90 Minuten |
 
-<sup>2</sup> Die Aufnahme in die BMS erfolgt in allen Fällen definitiv.
+<sup>2</sup> Für den Bildungsgang mit der Ausrichtung Gestaltung und Kunst ist zusätzlich eine Prüfung im Fach Gestalten zu absolvieren. Sie dauert 180 Minuten.
 
-# III. Lehrgänge für gelernte Berufsleute
+###### § 9 e. Bewertung und Gewichtung der Leistungen
 
-###### § 13[^3] Aufnahme, besondere Fälle und Entscheid
+<sup>1</sup> Die Prüfungsfächer werden je nach Ausrichtung und Typ der Berufsmaturität wie folgt gewichtet:
 
-<sup>1</sup> Die Aufnahme in die Lehrgänge technischer, gewerblicher und gestalterischer Richtung erfolgt mit einer Aufnahmeprüfung unter Anwendung der Bestimmungen über die lehrbegleitende BMS dieses Reglements.
+| Ausrichtung | Technik,<br>Architektur,<br>Life<br>Sciences | Natur,<br>Landschaft<br>und<br>Lebensmittel | Typ<br>Wirtschaft | Wirtschaft und<br>Dienstleistungen<br>Typ Dienstleistungen | Gestaltung<br>und Kunst | Gesundheit<br>und Soziales |
+|---|---|---|---|---|---|---|
+| Deutsch | 2 | 2 |  | 2 2 | 2 | 2 |
+| Französisch | 1 | 1 |  | 1 1 | 1 | 1 |
+| Englisch | 1 | 1 |  | 1 1 | 1 | 1 |
+| Mathematik | 4 | 4 |  | 2 2 | 2 | 2 |
+| Gestalten | – | – |  | – – | 2 | – |
+| **Total** | **8** | **8** |  | **6** **6** | **8** | **6** |
 
-<sup>2</sup> Die Aufnahme in den Lehrgang kaufmännischer Richtung erfolgt mit einer Aufnahmeprüfung im Fachbereich Wirtschaft und Gesellschaft, in den Fächern Deutsch, Französisch und Englisch auf dem Niveau der kaufmännischen Lehrabschlussprüfung. Die Prüfung ist bestanden, wenn der Mittelwert aus den Fachnoten der Prüfungsfächer mindestens 4,0 beträgt und nicht mehr als eine Prüfungsnote ungenügend ist. Der Fachbereich Wirtschaft und Gesellschaft zählt doppelt, die Sprachfächer zählen einfach.
+<sup>2</sup> Die Leistungen in den Prüfungsfächern werden auf ganze oder halbe Noten gerundet.
 
-<sup>3</sup> Die Aufnahme in den Lehrgang kaufmännischer Richtung erfolgt prüfungsfrei für gelernte Berufsleute mit eidgenössischem Fähigkeitszeugnis als kaufmännische Angestellte oder kaufmännischer Angestellter, wenn der Mittelwert der Zeugnisnoten im eidgenössischen Fähigkeitszeugnis im Fachbereich Wirtschaft und Gesellschaft, in den Fächern Deutsch, Französisch und Englisch mindestens 4,5 beträgt.
+<sup>3</sup> Das Prüfungsergebnis wird durch eine Gesamtnote dargestellt. Diese ist das auf eine Dezimalstelle gerundete Mittel aus der Summe der gewichteten Noten in den Prüfungsfächern.
 
-<sup>4</sup> Die Aufnahme in den Lehrgang kaufmännischer Richtung erfolgt prüfungsfrei für gelernte Berufsleute mit eidgenössischem Fähigkeitszeugnis als Detailhandelsfachfrau oder -fachmann, wenn
+###### § 10 f. Bestehensnorm
 
-- a. der Mittelwert ihrer Zeugnisnoten im eidgenössischen Fähigkeitszeugnis mindestens 4,8 beträgt,
-- b. sie sich in den Fächern Englisch und Französisch über das Niveau B1 gemäss dem Gemeinsamen Europäischen Referenzrahmen für Sprachen ausweisen,
-- c. sie die Abschlussprüfung im Freifach Betriebswirtschaft (Schwerpunkt Rechnungswesen) bestanden haben.
+Die Aufnahmeprüfung ist bestanden, wenn die Gesamtnote mindestens 4,0 beträgt.
 
-<sup>5</sup> Die BMS-Leitung kann bei ihren Entscheiden über die Aufnahme besonderen Umständen Rechnung tragen.
+###### § 11 g. Entscheid
 
-<sup>6</sup> Die Aufnahme in die BMS erfolgt für Lehrgänge von mindestens drei Semestern definitiv. Bei Lehrgängen von zwei Semestern ist die definitive Aufnahme vom Bestehen einer Probezeit von einem Semester abhängig.
+<sup>1</sup> Die Schulleitung erwahrt die Prüfungsergebnisse und eröffnet den Entscheid.
 
-# IV. Unterricht
+<sup>2</sup> Die bestandene Aufnahmeprüfung berechtigt zum Eintritt in den Berufsmaturitätsunterricht des laufenden oder des folgenden Kalenderjahres.
 
-###### § 14 Anwendbares Recht
+###### § 12 Prüfungsfreie Zulassung
 
-Die Organisation und die Gliederung des Unterrichts sowie die Bedingungen für die Semesterpromotion richten sich nach Art. 13 ff. der eidgenössischen Berufsmaturitätsverordnung[^2].
+<sup>1</sup> Kandidatinnen und Kandidaten sind unter Vorbehalt von Abs. 2 von der Aufnahmeprüfung befreit, wenn sie im Jahr des Eintritts oder im vorangegangenen Kalenderjahr
 
-###### § 15 Projektwochen
+- a. die Aufnahmeprüfung an eine eidgenössisch anerkannte gymnasiale Mittelschule auf der Sekundarstufe II oder eine anerkannte Handelsmittelschule, Informatikmittelschule oder Fachmittelschule bestanden haben oder
+- b. bereits Schülerin oder Schüler einer dieser Schulen waren.
 
-Zur Förderung der Interdisziplinarität und der Fremdsprachenkompetenzen wird während der lehrbegleitenden Ausbildungszeit mindestens eine Projektwoche durchgeführt.
+<sup>2</sup> Für die Zulassung zum Bildungsgang mit der Ausrichtung Gestaltung und Kunst ist zusätzlich die Prüfung im Fach Gestalten mit der Mindestnote 4,0 zu absolvieren.
 
-# V. Berufsmaturitätsabschluss
+###### § 13 Zulassungsentscheid
 
-###### § 16 Abschlussprüfungen
+<sup>1</sup> Die Schulleitung entscheidet über die Zulassung.
 
-<sup>1</sup> Der Berufsmaturitätsabschluss richtet sich nach der eidgenössischen Berufsmaturitätsverordnung[^2].
+<sup>2</sup> Sie kann bei ihren Entscheiden besonderen Umständen angemessen Rechnung tragen.
 
-<sup>2</sup> Die kantonale Berufsmaturitätskommission (die Kommission) bezeichnet für den Berufsmaturitätsabschluss auf Antrag der Schulen die Prüfungsfächer und die Fächer ohne Abschlussprüfung, soweit sie nicht durch die eidgenössische Berufsmaturitätsverordnung[^2] oder durch den eidgenössischen Rahmenlehrplan bestimmt sind.
+# C. Zulassung zum Berufsmaturitätsunterricht nach Abschluss der beruflichen Grundbildung (BM 2)
 
-###### § 17 Zeitpunkt und Dauer der Prüfungen
+###### § 14 Zulassungsvoraussetzungen
 
-Die Kommission legt auf Antrag der Schulen Zeitpunkt und Dauer aller Prüfungen fest.
+Zugelassen wird, wer den Abschluss einer beruflichen Grundbildung mit EFZ nachweist und
 
-###### § 18 Prüfungsleitung
+- a. die Aufnahmeprüfung gemäss § 15 bestanden hat,
+- b. die Voraussetzungen für eine prüfungsfreie Zulassung gemäss §§ 16 f. erfüllt oder
+- c. eine Promotionsprüfung gemäss § 18 absolviert.
 
-<sup>1</sup> Die BMS-Leitung ist Prüfungsleitung für die Berufsmaturitätsprüfungen. Die Prüfungsleitung ist für die Organisation, die Durchführung und die Administration verantwortlich.
+###### § 15 Aufnahmeprüfung
 
-<sup>2</sup> Wo Kreiskommissionen die kaufmännische Lehrabschlussprüfung organisieren, ist diese Kommission auch für die Durchführung der kaufmännischen Berufsmaturitätsprüfungen zuständig.
+<sup>1</sup> Soweit nachfolgend nichts Abweichendes geregelt wird, richtet sich die Aufnahmeprüfung nach §§ 5ff.
 
-###### § 19 Hilfsmittel
+<sup>2</sup> Für den Bildungsgang mit der Ausrichtung Wirtschaft und Dienstleistungen, Typ Wirtschaft, stützen sich die Prüfungsaufgaben in den Fächern Deutsch, Französisch und Englisch auf das Niveau der Abschlussprüfung Kauffrau/Kaufmann EFZ, Profil erweiterte Grundbildung (E-Profil).
 
-Die Prüfungsleitung legt die Hilfsmittel fest und orientiert die Kandidatinnen und Kandidaten im Voraus.
+###### § 16 Prüfungsfreie Zulassung – a. Abgebrochene BM 1
 
-###### § 20 Mitwirkung von Prüfungsexpertinnen und -experten
+Kandidatinnen und Kandidaten werden, mit Ausnahme des Bildungsgangs mit der Ausrichtung Wirtschaft und Dienstleistungen, Typ Wirtschaft, ohne Aufnahmeprüfung zugelassen, wenn sie innerhalb der letzten zwei Kalenderjahre den Berufsmaturitätsunterricht während der beruflichen Grundbildung (BM 1) mit gleicher Ausrichtung abgebrochen haben.
 
-<sup>1</sup> Die mündlichen und schriftlichen Prüfungen werden von den Examinatorinnen und Examinatoren unter Beizug von Expertinnen und Experten abgenommen.
+###### § 17 b. Bildungsgang mit Ausrichtung Wirtschaft und Dienstleistungen, Typ Wirtschaft
 
-<sup>2</sup> Die Expertinnen und Experten sind in der Regel externe Fachleute und werden von der Prüfungsleitung bestimmt.
+<sup>1</sup> Zum Bildungsgang mit Ausrichtung Wirtschaft und Dienstleistungen, Typ Wirtschaft, wird prüfungsfrei zugelassen, wer innerhalb der letzten zwei Kalenderjahre die berufliche Grundbildung Kauffrau/ Kaufmann EFZ, E-Profil, mit einem Mittelwert der Fachnoten Standardsprache, erste Fremdsprache, zweite Fremdsprache, Wirtschaft und Gesellschaft I und II von mindestens 4,5 absolviert hat.
 
-<sup>3</sup> Die Expertinnen und Experten orientieren die Prüfungsleitung über ihre Feststellungen. Die Prüfungsleitung erstellt zuhanden der Kommission eine Zusammenfassung der Expertenberichte.
+<sup>2</sup> Liegen im Zeitpunkt über den Entscheid über die prüfungsfreie Zulassung die entsprechenden EFZ-Fachnoten noch nicht vor, wird auf die letzte Semesterzeugnisnote des jeweiligen Faches abgestellt. Das Fach Wirtschaft und Gesellschaft zählt doppelt.
 
-###### § 21 Zutritt zu den Prüfungen
+###### § 18 Promotionsprüfung
 
-Die Prüfungen sind nicht öffentlich. Zutritt haben neben den Durchführungs- und Aufsichtsorganen, der eigenen Schulleitung, den Vertretungen des Bundes und des Kantons Zürich nur Personen mit einer schriftlichen Bewilligung der Kommission oder des Mittelschul- und Berufsbildungsamtes.
+Nichtkantonale Anbieter ohne Leistungsvereinbarung gemäss § 25 Abs. 3 EG BBG können anstelle einer Aufnahmeprüfung eine Promotionsprüfung in das 2. Semester durchführen.
 
-###### § 22 Beaufsichtigung der Prüfungen und Erwahrung der Ergebnisse
+###### § 19 Zulassungsentscheid
 
-Die Kommission beaufsichtigt Organisation und Durchführung der Prüfungen und erwahrt die Prüfungsergebnisse.
+<sup>1</sup> Die Schulleitung entscheidet über die Zulassung.
 
-###### § 23 Bestehen und Wiederholen des Berufsmaturitätsabschlusses
+<sup>2</sup> Sie kann bei ihren Entscheiden besonderen Umständen angemessen Rechnung tragen.
 
-<sup>1</sup> Die Voraussetzungen für das Bestehen sowie das Wiederholen des Berufsmaturitätsabschlusses richten sich nach Art. 28 und 29 der eidgenössischen Berufsmaturitätsverordnung[^2].
+<sup>3</sup> Es besteht kein Anspruch auf die Zulassung an eine bestimmte Schule.
 
-<sup>2</sup> Über Gesuche gemäss Art. 29 Abs. 6 der eidgenössischen Berufsmaturitätsverordnung[^2] zur Wiederholung aller Prüfungsfächer entscheidet die Prüfungsleitung.
+# D. Berufsmaturitätsunterricht
 
-<sup>3</sup> Eine Prüfungswiederholung findet am nächsten ordentlichen Prüfungstermin der BMS statt.
+###### § 20 Gruppenarbeiten
 
-###### § 24 Berufsmaturitätszeugnisse
+Bei Gruppenarbeiten kann der gemeinschaftliche Teil der Leistung mit einer einheitlichen Note bewertet werden.
 
-Die Berufsmaturitätszeugnisse werden durch die Präsidentin oder den Präsidenten der Kommission und durch die BMS-Leitung unterschrieben.
+###### § 21 Projektwochen
 
-# VI. Gemeinsame Bestimmungen
+Die Anbieter führen im Bildungsgang während der beruflichen Grundbildung (BM 1) mindestens eine Projektwoche zur Förderung des interdisziplinären Arbeitens oder der Fremdsprachenkompetenzen durch. Diese gilt als schulische Präsenzzeit im Sinne von Art. 5 Abs. 3 der Verordnung vom 24. Juni 2009 über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung, BMV)[^5].
 
-###### § 25 Unregelmässigkeiten und Abwesenheit
+###### § 22 Unregelmässigkeiten
 
-<sup>1</sup> Ist eine Kandidatin oder ein Kandidat aus wichtigen Gründen, wie zum Beispiel Krankheit und Unfall, verhindert, an der Aufnahme- bzw. Berufsmaturitätsprüfung teilzunehmen, ist dies vorgängig der Prüfungsleitung mitzuteilen und innert einer Frist von fünf Tagen eine schriftliche Bestätigung einzureichen. Die Prüfungsleitung ordnet die Nachprüfungen an. Im Falle von unentschuldigter Abwesenheit gilt die Aufnahme- bzw. Berufsmaturitätsprüfung als nicht bestanden.
+<sup>1</sup> Wird eine Arbeit nicht fristgemäss abgegeben oder nicht selbstständig und entsprechend den Rahmenbedingungen verfasst oder erfolgt die Präsentation nicht termingemäss, entscheidet die zuständige Lehrperson nach Anhörung der oder des Lernenden über einen angemessenen Notenabzug oder über die Wiederholung der Arbeit unter angemessenem Notenabzug.
 
-<sup>2</sup> Bei Unregelmässigkeiten, insbesondere bei der Verwendung unerlaubter Hilfsmittel, kann die Prüfungsleitung die Kandidatin bzw. den Kandidaten von der Prüfung wegweisen. Die Aufnahme- oder Berufsmaturitätsprüfung gilt in diesen Fällen als nicht bestanden.
+<sup>2</sup> Verwendet eine Lernende oder ein Lernender bei einer Prüfung unerlaubte Hilfsmittel oder versucht, solche zu verwenden, oder kommuniziert während einer Prüfung unerlaubterweise mit Dritten, entscheidet die zuständige Lehrperson über die Wegweisung von der Prüfung und einen angemessenen Notenabzug.
 
-<sup>3</sup> Kandidatinnen und Kandidaten, die gemäss Abs. 2 dieser Bestimmung abgewiesen werden, werden am nächsten ordentlichen Termin zu einer Wiederholungsprüfung zugelassen. Über Ausnahmen entscheidet die Prüfungsleitung.
+# E. Berufsmaturitätsprüfung
 
-# VII. Rechtsmittel
+###### § 23 Abschlussprüfungen – a. Allgemeines
 
-###### § 26 Einsprache
+<sup>1</sup> Die Schulleitung ist für die Organisation, die Durchführung und die Administration verantwortlich. Sie bestimmt die Prüfungsleitung.
 
-<sup>1</sup> Gegen Entscheide einer BMS über Aufnahme, Promotion, Ausschluss und Wegweisung kann bei der BMS Einsprache erhoben werden.
+<sup>2</sup> Die Prüfungsleitung bestimmt Fachexpertinnen und Fachexperten. Diese überwachen die Prüfung und wirken bei der Notengebung mit. Sie erstellen zuhanden der Prüfungsleitung ein Protokoll.
 
-<sup>2</sup> Gegen Entscheide der Kommission über Prüfungsergebnisse der Abschlussprüfungen kann bei der Kommission Einsprache erhoben werden.
+<sup>3</sup> Die Prüfungen sind nicht öffentlich.
 
-###### § 27 Rekurs
+###### § 24 b. Prüfungsstoff und Prüfungsfächer
 
-Gegen Einspracheentscheide kann beim Mittelschul- und Berufsbildungsamt Rekurs eingereicht werden.
+<sup>1</sup> Der Prüfungsstoff orientiert sich am Rahmenlehrplan des Bundes für die Berufsmaturität und am kantonalen Lehrplan.
 
-###### § 28 Verfahren
+<sup>2</sup> Die Anbieter melden der kantonalen Berufsmaturitätskommission, welche Fächer vorzeitig abgeschlossen werden (Art. 22 Abs. 2 BMV).
 
-Das Verfahren richtet sich nach dem Verwaltungsrechtspflegegesetz[^4] des Kantons Zürich.
+###### § 25 Dispensation von Abschlussprüfungen
 
-# VIII. Übergangsbestimmungen
+Die kantonale Berufsmaturitätskommission entscheidet über Dispensationsgesuche gemäss Art. 15 Abs. 2 BMV.
 
-###### § 29 Berufsmaturitätsabschluss nach altem Recht
+###### § 26 Absenzen und Unregelmässigkeiten – a. Absenz aus wichtigen Gründen
 
-Für Schülerinnen und Schüler, die ihre Ausbildung nach den Vorschriften der eidgenössischen Berufsmaturitätsverordnung vom 8. Februar 1983 absolvierten, gilt diese eidgenössische Verordnung auch für den Berufsmaturitätsabschluss und gegebenenfalls für das Wiederholen des Berufsmaturitätsabschlusses.
+<sup>1</sup> Wer Prüfungen aus wichtigen Gründen nicht antreten oder zu Ende führen kann, hat die Schulleitung umgehend zu informieren.
 
-# IX. Schlussbestimmung
+<sup>2</sup> Der Verhinderungsgrund ist zu belegen. Werden medizinische Gründe geltend gemacht, ist ein ärztliches Zeugnis vorzulegen.
 
-###### § 30 Inkrafttreten
+<sup>3</sup> Die Schulleitung ordnet eine Nachprüfung innert angemessener Frist an.
 
-Dieses Reglement tritt auf den 1. Januar 2003 in Kraft und ersetzt das Berufsmaturitätsreglement vom 23. Juni 1999.
+<sup>4</sup> Gründe, die vor oder während der Prüfung bereits erkennbar waren, können nicht nachträglich geltend gemacht werden.
 
-[^1]: OS 57, 326.
-[^2]: SR 412.103.1.
-[^3]: Fassung gemäss RRB vom 24. Juni 2009 (OS 64, 370; ABl 2009, 1243). In Kraft seit 17. August 2009.
-[^4]: LS 175.2.
+###### § 27 b. Absenz ohne wichtigen Grund
+
+<sup>1</sup> Bleibt eine Kandidatin oder ein Kandidat ohne wichtigen Verhinderungsgrund einer Prüfung fern, so gilt die ganze Berufsmaturitätsprüfung als nicht bestanden.
+
+<sup>2</sup> Erscheint eine Kandidatin oder ein Kandidat nach Beginn der Prüfung, kann die mit der Prüfungsaufsicht betraute Person sie oder ihn zur Prüfung zulassen, wenn die übrigen Teilnehmenden dadurch nicht gestört werden.
+
+<sup>3</sup> Stört eine Kandidatin oder ein Kandidat trotz Ermahnung durch die mit der Prüfungsaufsicht betraute Person andere Teilnehmende, kann sie oder er von der Prüfung ausgeschlossen werden. Die bis zum Ausschluss erstellte Arbeit wird bewertet.
+
+###### § 28 c. Unregelmässigkeiten bei der interdisziplinären Projektarbeit
+
+Wird die interdisziplinäre Projektarbeit nicht fristgemäss abgegeben oder nicht selbstständig und entsprechend den Rahmenbedingungen verfasst oder erfolgt die Präsentation nicht termingemäss, entscheidet nach Anhörung der Kandidatin oder des Kandidaten
+
+- a. die zuständige Lehrperson über einen angemessenen Notenabzug oder über die Nachbesserung der Arbeit unter angemessenem Notenabzug,
+- b. die Schulleitung über das Nichtbestehen der Berufsmaturitätsprüfung.
+
+###### § 29 d. Andere Unregelmässigkeiten
+
+Die Schulleitung erklärt die Berufsmaturitätsprüfung als nicht bestanden, wenn eine Kandidatin oder ein Kandidat unerlaubte Hilfsmittel verwendet oder zu verwenden versucht, während einer Prüfung unerlaubterweise mit Dritten kommuniziert oder die Zulassung mit unrichtigen oder unvollständigen Angaben erwirkt hat.
+
+###### § 30 Entscheid
+
+<sup>1</sup> Die kantonale Berufsmaturitätskommission erwahrt die Prüfungsergebnisse. Die Schulleitung eröffnet den Entscheid.
+
+<sup>2</sup> Zählen die Prüfungsergebnisse sowohl für das EFZ als auch für die Berufsmaturität während der beruflichen Grundbildung (BM 1), so kann die kantonale Berufsmaturitätskommission die für das EFZ zuständige Prüfungskommission ermächtigen, diese zu erwahren und zu eröffnen.
+
+<sup>3</sup> Die kantonale Berufsmaturitätskommission oder die zuständige Prüfungskommission kann bei ihren Entscheiden über das Bestehen der Berufsmaturität besonderen Umständen angemessen Rechnung tragen.
+
+###### § 31 Wiederholung
+
+Die Berufsmaturitätsprüfung kann frühestens am nächsten ordentlichen Prüfungstermin, spätestens nach drei Jahren wiederholt werden.
+
+# F. Rechtsmittel
+
+###### § 32
+
+Der Einsprache unterstehen
+
+- a. Entscheide der Schulleitung über Zulassung, Promotion, Ausschluss und Wegweisung,
+- b. Entscheide der kantonalen Berufsmaturitätskommission über Prüfungsergebnisse der Abschlussprüfungen.
+
+# G. Schlussbestimmung
+
+###### § 33 Übergangsbestimmung
+
+<sup>1</sup> Kandidatinnen und Kandidaten, welche die Aufnahmeprüfung 2014 bestanden haben, werden zum Berufsmaturitätsunterricht des Kalenderjahrs 2015 zugelassen.
+
+<sup>2</sup> Für Kandidatinnen und Kandidaten, die ihre Berufsmaturitätsausbildung vor dem 1. Januar 2015 begonnen haben, gilt das bisherige Recht.
+
+[^1]: OS 69, 461; Begründung siehe ABl 2014-09-19.
+[^2]: Inkrafttreten: 1. Januar 2015.
+[^3]: LS 413.31.
+[^4]: LS 413.325.
+[^5]: SR 412.103.1.
