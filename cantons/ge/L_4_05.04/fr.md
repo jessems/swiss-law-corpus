@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 4 05.04"
 title: "Règlement sur la conservation de la végétation arborée"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/170961/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/170962/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30993"
 format: "pdf"
 ---
@@ -138,6 +138,15 @@ justificatifs utiles.
 3 Les végétaux de compensation doivent être traités avec soin pour assurer leur pérennité. En cas de disparition ou de dépérissement, le département exige leur remplacement.
 4 Dans les cas où le département estime que la plantation d'arbres de compensation n'est pas possible, d'autres mesures en faveur de la nature, telles que les toitures végétalisées
 extensives, peuvent être prises en considération.(2)
+Art. 17A(8) Entreprises reconnues par le département
+1 Lorsque la valeur de remplacement, fixée conformément à l'article 15, atteint ou dépasse 20 000 F, le département recommande que les mesures compensatoires soient réalisées
+par une entreprise reconnue.
+2 Pour être reconnue par le département, une entreprise doit compter, dans son personnel, au minimum un employé pouvant attester :
+a) être titulaire du certificat fédéral de capacité (CFC) d'horticulteur ou d'horticultrice, orientation paysagisme, ou d'un titre jugé équivalent; et
+b) avoir suivi le cours annuel spécialisé dispensé par le département ou par le formateur désigné par ce dernier.
+3 La liste des entreprises reconnues est établie par la direction générale. Elle est diffusée par cette dernière, ainsi que par la direction des autorisations de construire et, le cas échéant,
+par le formateur désigné par le département; elle est jointe aux autorisations d'abattage.
+4 Le formateur est choisi par le département pour une période de 4 ans.
 Art. 18 Contributions de remplacement
 1 Lorsque les conditions nécessaires à des compensations en nature ne sont pas ou que partiellement réunies, le département perçoit, en lieu et place, une contribution correspondant
 en tout ou partie à la valeur de remplacement fixée à l’article 15, alinéa 2. Cette contribution doit parvenir au département avant l’exécution des abattages autorisés.
@@ -160,12 +169,14 @@ Art. 19 Responsabilité
 compensatoires.
 2 En cas de changement de propriétaire, cette responsabilité incombe au nouveau propriétaire.
 Art. 20 Commission des arbres
-1 Une commission technique de 3 spécialistes assiste le département en matière de conservation et de renouvellement du patrimoine arboré.
+1 Une commission technique de 5 spécialistes assiste le département en matière de conservation et de renouvellement du patrimoine arboré. (8)
 2 En particulier, elle participe à l’élaboration des directives émises par le département.
+3 Elle accompagne le département pour le suivi et le contrôle des mesures réalisées en application de l'article 17A. (8)
 
 Chapitre IV Emoluments
 Art. 21 Bases de calcul
 1 Pour toute requête d'abattage, d'élagage d'arbres ou de défrichage de haies vives et de boqueteaux, le département perçoit un émolument calculé comme suit :
+
 a) requête d’abattage :
 
 minimum
@@ -240,12 +251,14 @@ Entrée en vigueur
 12.10.2011
 03.09.2012
 15.05.2014
+15.10.2014
 
 11.11.2008
 18.05.2010
 01.01.2011
 03.09.2012
 15.05.2014
+01.01.2015
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (3, 6, 8/4, 9/1)
@@ -257,3 +270,4 @@ a. : 18/3
 5. n. : 21/5, 21/6, 22A
 6. n.t. : rectification selon 7C/1, B 2 05 (3/1, 8/4, 9/1)
 7. n.t. : rectification selon 7C/1, B 2 05 (3/1, 8/4, 9/1)
+8. n. : 17A, 20/3; n.t. : 20/1
