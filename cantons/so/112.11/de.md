@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "112.11"
 title: "Gesetz über das Kantons- und Gemeindebürgerrecht"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/78871/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/78873/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15849"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Gesetz über das Kantons- und
 Gemeindebürgerrecht
 (Bürgerrechtsgesetz)
-Vom 6. Juni 1993 (Stand 1. Januar 2013)
+Vom 6. Juni 1993 (Stand 1. Januar 2015)
 
 Der Kantonsrat von Solothurn
 gestützt auf Artikel 24 der Kantonsverfassung vom 8. Juni 1986 1)
@@ -25,7 +25,8 @@ beschliesst:
 § 1
 Inhalt des Bürgerrechtsgesetzes
 1
-Das Gesetz regelt den Erwerb und den Verlust des Kantons- und des Gemeindebürgerrechts.
+Das Gesetz regelt den Erwerb und den Verlust des Kantons- und des
+Gemeindebürgerrechts.
 § 2
 Kantons- und Gemeindebürgerrecht
 1
@@ -87,7 +88,7 @@ Ehegatten sowie durch eingetragene Partnerschaft verbundene Personen
 können einzeln oder gemeinsam eingebürgert werden.
 2
 Die Einbürgerung erstreckt sich in der Regel auch auf die unmündigen
-Kinder, die unter der elterlichen Sorge der Gesuchstellerin oder des Ge suchstellers stehen, auf Jugendliche von mehr als 16 Jahren jedoch nur,
+Kinder, die unter der elterlichen Sorge der Gesuchstellerin oder des Gesuchstellers stehen, auf Jugendliche von mehr als 16 Jahren jedoch nur,
 wenn sie ihrer Einbürgerung schriftlich zustimmen.
 § 8
 Minderjährige und Personen unter umfassender Beistandschaft*
@@ -161,11 +162,11 @@ Partner oder eingetragene Partnerin das Schweizer Bürgerrecht bereits besitzt.*
 3
 
 112.11
+4
+
 Diese Fristen werden nicht unterbrochen, wenn der Bewerber oder die
 Bewerberin den Wohnsitz für nicht mehr als ein Jahr zur Ausbildung, zur
 Ausübung des Berufes oder zur Erholung vorübergehend aufgibt.
-4
-
 § 15
 b) weitere Voraussetzungen
 1
@@ -192,7 +193,8 @@ müssen als Voraussetzung für die Aufnahme ins Bürgerrecht einen Neubürgerkur
 einer erfolgreich bestandenen Lernkontrolle abgeschlossen werden kann.
 2
 Vermittelt werden die in der Schweiz geltenden Grundwerte und Grundrechte, die demokratisch-rechtsstaatliche Ordnung sowie wirtschaftliche,
-kulturelle und politische Grundzüge der Schweiz, des Kantons und der Gemeinden.
+kulturelle und politische Grundzüge der Schweiz, des Kantons und der
+Gemeinden.
 3
 Das Departement kann vom Besuch des Neubürgerkurses befreien, wenn
 die vorausgesetzten Kenntnisse auf andere Art nachgewiesen werden.
@@ -225,7 +227,7 @@ Gebührentarif fest.
 § 18
 Wohnsitzerfordernis
 1
-Wer zwei Jahre in der Gemeinde Wohnsitz hat, kann ein Gesuch um Einbürgerung stellen, sofern die eidgenössischen und kantonalen Einbürgerungsvoraussetzungen erfüllt sind.
+Wer zwei Jahre in der Gemeinde Wohnsitz hat, kann ein Gesuch um Ein bürgerung stellen, sofern die eidgenössischen und kantonalen Einbürgerungsvoraussetzungen erfüllt sind.
 § 19
 Aufnahmepflicht
 1
@@ -272,9 +274,9 @@ entlassen, wenn sie das Bürgerrecht einer anderen Gemeinde besitzen.
 5
 
 112.11
-Aus öffentlichen Mitteln unterstützte Personen, die mehrere Bürgerrechte besitzen, dürfen aus dem Bürgerrecht der Gemeinde nur entlassen werden, wenn die anderen Bürgergemeinden zustimmen.
 2
 
+Aus öffentlichen Mitteln unterstützte Personen, die mehrere Bürgerrechte besitzen, dürfen aus dem Bürgerrecht der Gemeinde nur entlassen werden, wenn die anderen Bürgergemeinden zustimmen.
 § 26*
 
 Ehegatten sowie durch eingetragene Partnerschaft verbundene
@@ -283,15 +285,22 @@ Personen, Kinder und Jugendliche
 Für Ehegatten sowie eingetragene Partner und Partnerinnen, Kinder und
 Jugendliche gilt § 7 dieses Gesetzes sinngemäss.
 § 27
-Unentgeltlichkeit
+Gebühren*
 1
-Die Entlassung aus dem Kantons- und dem Gemeindebürgerrecht ist kostenlos.
+Wer aus dem Kantonsbürgerrecht entlassen wird, hat eine Gebühr zu bezahlen, welche die Verfahrenskosten deckt. Die Höhe der Gebühr legt der
+Kantonsrat im Gebührentarif fest.*
+2
+Für die Entlassung aus dem Gemeindebürgerrecht kann die Bürgergemeinde in einem rechtsetzenden Reglement eine Gebühr erheben, welche
+die Verfahrenskosten deckt.*
+3
+Die Zustellung der Entlassungsurkunde darf nicht von der Entrichtung der
+Gebühr abhängig gemacht werden.*
 
 5. Feststellungsverfahren
 § 28
 Zuständigkeit
 1
-Wenn fraglich ist, ob eine Person das Kantons- oder ein Gemeindebürger recht besitzt, entscheidet der Regierungsrat.
+Wenn fraglich ist, ob eine Person das Kantons- oder ein Gemeindebürgerrecht besitzt, entscheidet der Regierungsrat.
 
 6. Verfahren und Rechtsschutz*
 § 28bis* Begründungspflicht
@@ -316,12 +325,6 @@ Angaben, die zur Beurteilung der Einbürgerungsvoraussetzungen,
 insbesondere der Integration in die schweizerischen Verhältnisse erforderlich sind.
 3
 Der Regierungsrat kann die Einzelheiten in der Verordnung regeln.
-§ 28quater* Rechtsschutz
-1
-Entscheide der Bürger- oder Einheitsgemeinde können innert 10 Tagen
-mit Beschwerde an das Departement weitergezogen werden.
-2
-Entscheide des Departements können innert 10 Tagen an das Verwaltungsgericht weitergezogen werden.
 1)
 
 6
@@ -329,10 +332,16 @@ Entscheide des Departements können innert 10 Tagen an das Verwaltungsgericht we
 BGS 114.1.
 
 112.11
+§ 28quater* Rechtsschutz
+1
+Entscheide der Bürger- oder Einheitsgemeinde können innert 10 Tagen
+mit Beschwerde an das Departement weitergezogen werden.
+2
+Entscheide des Departements können innert 10 Tagen an das Verwaltungsgericht weitergezogen werden.
+3
 Beschlüsse des Regierungsrates können innert 10 Tagen mit Beschwerde
 beim Verwaltungsgericht angefochten werden. Die Überprüfungsbefugnis
 des Verwaltungsgerichtes gegenüber Beschlüssen des Regierungsrates beschränkt sich auf die Überprüfung von Rechtswidrigkeit und Willkür.
-3
 
 7. Übergangs- und Schlussbestimmungen*
 § 29
@@ -371,7 +380,6 @@ werden nach dem für die Gesuchsteller günstigeren Recht beurteilt.
 § 33* Änderung bisherigen Rechts
 1
 Die Änderungen wurden in den entsprechenden Erlassen nachgeführt.
-Inkrafttreten am 1. Januar 1994.
 
 1)
 2)
@@ -384,6 +392,11 @@ GS 74, 393.
 Art. 76 Abs. 1 lit. c KV wurde am 18.06.1993 aufgehoben.
 
 7
+
+112.11
+Inkrafttreten am 1. Januar 1994.
+
+8
 
 112.11
 * Änderungstabelle - Nach Beschluss
@@ -436,12 +449,25 @@ Titel 7.
 §8
 
 25.01.2012
+04.11.2014
 
 01.01.2013
+01.01.2015
 
 § 8 Abs. 1
+§ 27
 
-8
+04.11.2014
+04.11.2014
+04.11.2014
+
+01.01.2015
+01.01.2015
+01.01.2015
+
+§ 27 Abs. 1
+§ 27 Abs. 2
+§ 27 Abs. 3
 
 Änderung
 totalrevidiert
@@ -460,10 +486,21 @@ geändert
 Sachüberschrift
 geändert
 geändert
+Sachüberschrift
+geändert
+geändert
+eingefügt
+eingefügt
 
 GS Fundstelle
 GS 2012, 8
 GS 2012, 8
+GS 2014, 55
+GS 2014, 55
+GS 2014, 55
+GS 2014, 55
+
+9
 
 112.11
 * Änderungstabelle - Nach Artikel
@@ -487,6 +524,25 @@ Inkrafttreten
 § 15bis
 § 23
 § 26
+§ 27
+
+25.01.2012
+28.06.2006
+03.09.2008
+24.09.2006
+28.06.2006
+04.11.2014
+
+01.01.2013
+01.01.2006
+01.01.2009
+01.01.2006
+01.01.2006
+01.01.2015
+
+§ 27 Abs. 1
+§ 27 Abs. 2
+§ 27 Abs. 3
 Titel 6.
 § 28bis
 § 28ter
@@ -495,11 +551,9 @@ Titel 7.
 § 32
 § 33
 
-25.01.2012
-28.06.2006
-03.09.2008
-24.09.2006
-28.06.2006
+04.11.2014
+04.11.2014
+04.11.2014
 04.11.2009
 04.11.2009
 04.11.2009
@@ -508,11 +562,9 @@ Titel 7.
 24.09.2006
 24.09.2006
 
-01.01.2013
-01.01.2006
-01.01.2009
-01.01.2006
-01.01.2006
+01.01.2015
+01.01.2015
+01.01.2015
 01.03.2010
 01.03.2010
 01.03.2010
@@ -520,6 +572,8 @@ Titel 7.
 01.03.2010
 01.01.2006
 01.01.2006
+
+10
 
 Änderung
 geändert
@@ -531,6 +585,11 @@ geändert
 totalrevidiert
 aufgehoben
 totalrevidiert
+Sachüberschrift
+geändert
+geändert
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -542,6 +601,8 @@ eingefügt
 GS Fundstelle
 GS 2012, 8
 GS 2012, 8
+GS 2014, 55
+GS 2014, 55
+GS 2014, 55
+GS 2014, 55
 -
-
-9
