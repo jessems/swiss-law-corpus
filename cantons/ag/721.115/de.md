@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "721.115"
 title: "Verordnung über die Führung des informatisierten Grundbuchs"
 lang: "de"
-version: "2012-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/721.115/versions/1360/show_as_json"
+version: "2015-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/721.115/versions/2040/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1418"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Verordnung<br>über die Führung des informatisierten Grundbuchs
 
 (i-GBV)
 
-Vom 18.03.2009 (Stand 01.01.2012)
+Vom 18.03.2009 (Stand 01.01.2015)
 
 Der Regierungsrat des Kantons Aargau,
 
-gestützt auf die §§ 136, 145 und 170 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch und Partnerschaftsgesetz (EG ZGB) vom 27. März 1911[^1],
+gestützt auf die §§ 136, 145 und 170 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch und Partnerschaftsgesetz (EG ZGB) vom 27. März 1911[^1] und § 7 des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007[^2], \*
 
 beschliesst:
 
@@ -33,9 +33,17 @@ beschliesst:
 
 ###### § 3 Datenzugriff im Abrufverfahren
 
-<sup>1</sup> Der Zugriff im Abrufverfahren auf Daten des Grundbuchs kann mit Personen und Behörden gemäss Art. 28 Abs. 1 der Grundbuchverordnung (GBV) vom 23. September 2011[^2] vereinbart werden. \*
+<sup>1</sup> Der Zugriff im Abrufverfahren auf Daten des Grundbuchs kann mit Personen und Behörden gemäss Art. 28 Abs. 1 der Grundbuchverordnung (GBV) vom 23. September 2011[^3] vereinbart werden. \*
 
 <sup>2</sup> Das Departement Volkswirtschaft und Inneres ist zuständig für den Abschluss von Vereinbarungen über den Datenzugriff und den Entzug der Zugriffsberechtigung bei Missbrauch.
+
+###### § 3a \* Elektronischer Geschäftsverkehr
+
+<sup>1</sup> Der elektronische Geschäftsverkehr gemäss Art. 39 ff. GBV ist für die Grundbuchämter zugelassen.
+
+<sup>2</sup> Eingaben an das Grundbuchamt sind entweder vollständig in Papierform oder vollständig elektronisch einzureichen.
+
+<sup>3</sup> Zu einer elektronischen Eingabe gehörende Papierschuldbriefe sind unter Angabe der elektronischen Referenznummer innert zehn Tagen nachzureichen.
 
 ###### § 4 Personendaten
 
@@ -94,16 +102,21 @@ Dr. Grünenfelder
 | 26.10.2011 | 01.01.2012 | § 3 Abs. 1 | geändert | 2011/6-16 |
 | 26.10.2011 | 01.01.2012 | § 4 Abs. 1 | geändert | 2011/6-16 |
 | 26.10.2011 | 01.01.2012 | § 5 | aufgehoben | 2011/6-16 |
+| 29.10.2014 | 01.01.2015 | Ingress | geändert | 2014/6-11 |
+| 29.10.2014 | 01.01.2015 | § 3a | eingefügt | 2014/6-11 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 18.03.2009 | 01.07.2009 | Erstfassung | 2009 S. 126 |
+| Ingress | 29.10.2014 | 01.01.2015 | geändert | 2014/6-11 |
 | § 2 Abs. 1 | 26.10.2011 | 01.01.2012 | geändert | 2011/6-16 |
 | § 3 Abs. 1 | 26.10.2011 | 01.01.2012 | geändert | 2011/6-16 |
+| § 3a | 29.10.2014 | 01.01.2015 | eingefügt | 2014/6-11 |
 | § 4 Abs. 1 | 26.10.2011 | 01.01.2012 | geändert | 2011/6-16 |
 | § 5 | 26.10.2011 | 01.01.2012 | aufgehoben | 2011/6-16 |
 
 [^1]: SAR 210.100
-[^2]: SR 211.432.1
+[^2]: SAR 271.200
+[^3]: SR 211.432.1
