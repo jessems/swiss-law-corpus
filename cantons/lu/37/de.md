@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "37"
 title: "Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen"
 lang: "de"
-version: "2014-07-01"
-source: "https://www.lexfind.ch/tolv/54345/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/54347/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10210"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Verordnung
 über die Aufgaben der Departemente
 und der Staatskanzlei sowie die Gliederung
 der Departemente in Dienststellen
-vom 6. Mai 2003* (Stand 1. Juli 2014)
+vom 6. Mai 2003* (Stand 1. Januar 2015)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 24 Absatz 1, 27 und 33 Absatz 2 des Organisationsgesetzes vom
@@ -261,21 +261,22 @@ c. Finanzdepartement
 7. … 23, 24
 d. Gesundheits- und Sozialdepartement
 1. Departementssekretariat
-2. Dienststelle Gesundheit
-3. Dienststelle Lebensmittelkontrolle und Verbraucherschutz 25
-3bis Veterinärdienst 26
+2. Dienststelle Gesundheit und Sport 25
+3. Dienststelle Lebensmittelkontrolle und Verbraucherschutz 26
+3bis Veterinärdienst 27
 4. Dienststelle Soziales und Gesellschaft
-5. Dienststelle Wirtschaft und Arbeit 27
+5. Dienststelle Wirtschaft und Arbeit 28
 e. Justiz- und Sicherheitsdepartement
-1. Departementssekretariat 28
-2. Dienststelle Gemeinden, Handelsregister und Staatsarchiv 29
-3. … 30
-4. … 31
-5. Luzerner Polizei; Leitung: Polizeikommandant oder -kommandantin 32
+1. Departementssekretariat 29
+2. Dienststelle Gemeinden, Handelsregister und Staatsarchiv 30
+3. … 31
+4. … 32
+5. Luzerner Polizei; Leitung: Polizeikommandant oder -kommandantin 33
 6. Amt für Migration
 7. Strassenverkehrsamt
-8. Dienststelle Militär, Zivilschutz und Justizvollzug 33
-9.–11. … 34
+8. Dienststelle Militär, Zivilschutz und Justizvollzug 34
+9.–11. … 35
+
 21
 
 Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 497).
@@ -286,26 +287,25 @@ Aufgehoben durch Verordnung über die Errichtung, Organisation und Finanzierung 
 Fassung von Unterabsatz c gemäss Änderung vom 16. März 2007, in Kraft seit dem 1. Juli 2007
 (G 2007 33).
 25
-Fassung gemäss Änderung vom 22. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 563).
+Fassung gemäss Änderung vom 28. Oktober 2014, in Kraft seit dem 1. Januar 2015 (G 2014 369).
 26
-Eingefügt durch Änderung vom 22. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 563).
+Fassung gemäss Änderung vom 22. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 563).
 27
-Fassung gemäss Änderung vom 18. Januar 2011, in Kraft seit dem 1. Februar 2011 (G 2011 34).
+Eingefügt durch Änderung vom 22. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 563).
 28
-Gemäss Änderung vom 13. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 324), wurde
-Ziffer 1 neu gefasst, Ziffer 3 aufgehoben und Ziffer 12 neu eingefügt.
+Fassung gemäss Änderung vom 18. Januar 2011, in Kraft seit dem 1. Februar 2011 (G 2011 34).
 29
-Fassung gemäss Änderung vom 25. Juni 2013, in Kraft seit dem 1. Januar 2014 (G 2013 286).
-30
 Gemäss Änderung vom 13. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 324), wurde
 Ziffer 1 neu gefasst, Ziffer 3 aufgehoben und Ziffer 12 neu eingefügt.
+30
+Fassung gemäss Änderung vom 25. Juni 2013, in Kraft seit dem 1. Januar 2014 (G 2013 286).
 31
-Aufgehoben durch Änderung vom 25. Juni 2013, in Kraft seit dem 1. Januar 2014 (G 2013 286).
+Gemäss Änderung vom 13. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 324), wurde
+Ziffer 1 neu gefasst, Ziffer 3 aufgehoben und Ziffer 12 neu eingefügt.
 32
-Fassung gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369).
+Aufgehoben durch Änderung vom 25. Juni 2013, in Kraft seit dem 1. Januar 2014 (G 2013 286).
 33
-Gemäss Änderung vom 16. März 2007, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde Ziffer 8
-neu gefasst und die Ziffern 9–11 wurden aufgehoben.
+Fassung gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369).
 34
 Gemäss Änderung vom 16. März 2007, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde Ziffer 8
 neu gefasst und die Ziffern 9–11 wurden aufgehoben.
@@ -316,16 +316,16 @@ Nr. 37
 7
 
 Dienstaufsicht:
-12. … 35
-13. … 36
-14. … 37
-15. Staatsanwaltschaft 38
+12. … 36
+13. … 37
+14. … 38
+15. Staatsanwaltschaft 39
 f.
 
 Staatskanzlei
 administrativ zugeordnet:
 – Finanzkontrolle
-– kantonaler Datenschutzbeauftragter oder kantonale Datenschutzbeauftragte 39
+– kantonaler Datenschutzbeauftragter oder kantonale Datenschutzbeauftragte 40
 
 IV. Schlussbestimmungen
 §9
@@ -333,7 +333,7 @@ IV. Schlussbestimmungen
 Aufhebung eines Erlasses
 
 Die Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die
-Gliederung der Departemente in Dienststellen vom 14. August 2000 40 wird aufgehoben.
+Gliederung der Departemente in Dienststellen vom 14. August 2000 41 wird aufgehoben.
 
 § 10
 Inkrafttreten
@@ -346,16 +346,19 @@ Staatsschreiber: Viktor Baumeler
 
 35
 
+Gemäss Änderung vom 16. März 2007, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde Ziffer 8
+neu gefasst und die Ziffern 9–11 wurden aufgehoben.
+36
 Aufgehoben durch Änderung vom 25. Juni 2013, in Kraft seit dem 1. Januar 2014 (G 2013 286).
+37
 Aufgehoben durch Verordnung über die Gemeindeaufsicht vom 7. April 2014, in Kraft seit dem
 1. Juli 2014 (G 2014 181).
-37
+38
 Aufgehoben durch Änderung vom 9. Dezember 2011, in Kraft seit dem 1. Januar 2012
 (G 2011 395).
-38
-Fassung gemäss Änderung vom 14. Dezember 2010, in Kraft seit dem 1. Januar 2011 (G 2010 358).
 39
-Fassung gemäss Änderung vom 13. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 324).
+Fassung gemäss Änderung vom 14. Dezember 2010, in Kraft seit dem 1. Januar 2011 (G 2010 358).
 40
+Fassung gemäss Änderung vom 13. November 2007, in Kraft seit dem 1. Januar 2008 (G 2007 324).
+41
 G 2000 280 (SRL Nr. 37)
-36
