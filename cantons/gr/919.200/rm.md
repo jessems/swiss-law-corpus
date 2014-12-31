@@ -1,364 +1,317 @@
 ---
 jurisdiction: "GR"
 number: "919.200"
-title: "Schulordnung für das landwirtschaftliche Bildungs- und Beratungszentrum Plantahof (LBBZ)"
+title: "Schulordnung für das landwirtschaftliche Bildungs- und Beratungszentrum Plantahof"
 lang: "rm"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/40150/rm"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/40155/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7789"
 format: "pdf"
 ---
 
 919.200
 
-Urden da scola per il center da furmaziun e
-cussegliaziun agricula Plantahof (CFCA)
-sa basond sin l'art. 36 da la lescha chantunala d'agricultura 1) e sin l'art. 10
-da l'ordinaziun d'agricultura 2) dal chantun Grischun
-relaschà da la regenza ils 8 d'october 2001
+Urden da scola per il center da furmaziun e cussegliaziun
+agricula Plantahof
+dals 16-09-2014 (versiun dals 01-01-2015)
 
-I.
-
-Disposiziuns generalas
-
+sa basond sin l'art. 36 al. 1 da la lescha per mantegnair e promover l'agricultura 1) e
+sin l'art. 10 da l'ordinaziun davart l'agricultura 2)
+relaschà da la regenza ils 16 da settember 2014
 Art. 1
-La scola dat, resguardond spezialmain l'agricultura da muntogna ed il Intent
-svilup dal territori rural, ina scolaziun a las scolaras ed als scolars ch'als
-qualifitgescha d'avair success en lur professiun u en ina scolaziun
-cuntinuanta. Ella promova la furmaziun da la persunalitad da las scolaras
-e dals scolars ed instruescha la moda da patratgar globalmain.
+Intent e champ d'applicaziun
+1
+L'urden da scola serva a garantir in manaschi da scola ordinà.
+2
+El vala per las persunas en scolaziun e per las persunas che han incumbensas en il
+rom da la furmaziun agricula da la scola agricula al center da furmaziun e
+cussegliaziun agricula Plantahof (Plantahof).
 Art. 2
+Incumbensa
 1
-Il center da furmaziun e cussegliaziun agricula porscha en emprima Purschida da
-furmaziun
-lingia la furmaziun agricula fundamentala.
-2
-Sco scolaziuns vegnan purschids principalmain:
-a) curs da commerzi, da turissem e d'administraziun;
-b) scola da manader da gestiun;
-c) maturitad professiunala
+Resguardond spezialmain l'agricultura da muntogna ed il svilup dal territori rural
+intermediescha il Plantahof a las persunas en scolaziun ina scolaziun che las
+qualifitgescha d'avair success en lur professiun u en ina scolaziun cuntinuanta. El
+promova la persunalitad da las persunas en scolaziun ed instruescha la moda da
+patratgar globalmain.
 Art. 3
-La scola resguarda adequatamain la trilinguitad dal chantun cun concepir Lingua
-ils plans d'instrucziun e cun dar l'instrucziun. Lingua d'instrucziun è per d'instrucziun
-regla il tudestg.
+Purschida da furmaziun
+1
+En il rom da la furmaziun fundamentala agricula porscha il Plantahof ils suandants
+diploms:
+a)
+attest federal da furmaziun professiunala sco practicista agrara u practicist
+agrar;
+b)
+attestat federal da qualificaziun sco pura u pur.
+
+1)
+2)
+
+DG 910.000
+DG 910.050
+
+* tabellas da las modificaziuns a la fin dal relasch
+
+1
+
+919.200
+2
+
+En il rom da la furmaziun professiunala superiura vegnan purschids en spezial ils
+suandants studis cumplementars a la professiun:
+a)
+la scola da mandra u da manader d'in manaschi agricul cun ils diploms
+certificat professiunal federal e diplom federal;
+b)
+la scolaziun da pura cun certificat professiunal federal e cun diplom federal.
+3
+Cun il consentiment dal departament d'economia publica e fatgs socials
+(departament) po il Plantahof manar ulteriuras purschidas da furmaziun, er ensemen
+cun autras scolas.
 Art. 4
-1
-L'instrucziun da la furmaziun fundamentala professiunala è gratuita. Custs
-Davart ils custs per alimentaziun e per alloschi sco er davart las taxas da
-scola d'autras scolaziuns relascha la regenza in reglament spezial 3).
-2
-A las scolaras ed als scolars vegnan mess a quint ils custs per excursiuns,
-per meds e per materialias d'instrucziun.
-
-1) DG 910.000
-2) DG 910.050
-3) DG 919.300
-
-1-1-2009
-
-1
-
-919.200
-
-Urden da scola per il Plantahof (CFCA)
-Per ils roms d'elecziun e facultativs sco er per roms che mainan ad in
-diplom spezial po vegnir dumandada ina participaziun als custs.
-
-3
-
-Art. 5
-Igl è chaussa da las persunas cun la tgira dals geniturs respectivamain da
-las scolaras e dals scolars maiorens da far in'assicuranza cunter accidents
-durant l'instrucziun a scola, durant il temp liber e durant las vacanzas.
-2
-In'assicuranza privata da responsabladad che surpiglia donns visavi la
-scola e visavi terzas persunas sto vegnir fatga da tut las scolaras e da tut
-ils scolars.
-
-Assicuranzas
-
-1
-
-Responsabladad
-
-Art. 6
-La scola na stat betg buna per la proprietad e per il possess da scolaras, da
-scolars e da participants da curs.
-
-Surveglianza
-
-Art. 6a 1)
-La surveglianza da la scola d'agricultura Plantahof è chaussa dal
-departament.
-
-Organisaziun dal
-manaschi da scola
-
-Art. 7
-La direcziun procura per in'organisaziun cunvegnenta dal manaschi da
-scola e relascha las regulaziuns necessarias per quest intent en furma
-scritta.
-
-II.
-Direcziun da la
-scola
-
-Direcziun d'ina
-scolaziun
-
-Magistra u
-magister da classa
-
-Direcziun da la scola
-
-Art. 8
-La direcziun da la scola vegn ademplida da la scheffa u dal schef da
-secziun "furmaziun".
-Art. 9
-Las singulas scolaziuns vegnan manadas d'ina persuna d'instrucziun che
-vegn designada da la direcziun.
-Art. 10
-1
-La manadra u il manader da la scolaziun numna ina magistra u in
-magister da classa per mintga classa.
-2
-La direcziun definescha las incumbensas da questas persunas
-d'instrucziun.
-
-1) integrà
-
-tenor l'art. 1 cifra 21 da l'ordinaziun davart la delegaziun da
-cumpetenzas da la regenza als departaments ed als posts da servetsch, DG
-170.340; entrà en vigur il 1. da schaner 2009
-
-2
-
-1-1-2009
-
-Urden da scola per il Plantahof (CFCA)
-
-919.200
-
-Art. 11
-La direcziun da la scola sco er la manadra u il manader e las magistras ed Conferenza da las
-ils magisters principals da las scolaziuns respectivas furman la conferenza persunas
-d'instrucziun
-da las persunas d'instrucziun. Questa conferenza vegn presidiada da la
-manadra u dal manader da la scolaziun respectiva.
-
-III.
-
-Entrada ed extrada
-
-Art. 12
-1
-La direcziun definescha las cundiziuns d'admissiun, uschenavant ch'i na Entrada
-dat betg regulaziuns d'admissiun surordinadas.
-2
-La direcziun da la scola decida davart l'admissiun.
-Art. 13
-1
-Tgi che vul extrar anticipadamain da la scola, sto preschentar ina Extrada
-decleraziun en scrit da las represchentantas legalas u dals represchentants
-legals. Scolaras e scolars maiorens suttascrivan sezs la decleraziun en
-scrit.
-2
-La scola po metter a quint cumplainamain las taxas da scola che ston
-vegnir pajadas eventualmain per il semester cumenzà.
-3
-Per scolaziuns frequentadas incumplettamain na vegn per regla betg
-emess in attestat.
-
-IV.
-
-Frequentaziun da la scola
-
-Art. 14
-Las scolaras ed ils scolars èn obligads da frequentar tut las lecziuns Preschientscha
-d'instrucziun e tut las occurrenzas che vegnan purschidas da la scola sco
-roms obligatorics u roms d'elecziun obligatorics.
-Art. 15
-Sin dumonda motivada decida la direcziun da la scola davart ina Dispensaziun
-dispensaziun. Questa dispensaziun po vegnir colliada cun cundiziuns e
-cun pretensiuns. Ina dispensaziun na dat betg il dretg d'ina restituziun dals
-custs per l'alimentaziun, per l'alloschi u per taxas da scola ch'èn
-eventualmain vegnidas pajadas.
-Art. 16
-Cun s'inscriver en il cudeschet d'absenzas motivescha la scolara u il scolar Absenzas
-sia absenza. Absenzas fin ad in mez di visescha la magistra u il magister
-da classa, absenzas pli lungas la manadra u il manader da la scolaziun.
-
-1-1-2009
-
-3
-
-919.200
-
-Urden da scola per il Plantahof (CFCA)
-
-V.
 Internat
+1
+La scolaziun po vegnir frequentada a l'internat, al mez internat u a l'externat.
+2
+A l'entrada en l'internat sto vegnir pajada ina cauziun. Ella serva a metter a quint
+pretensiuns dal chantun pervia da perditas da chaussas affidadas sco clavs sco er
+pervia da chaussas donnegiadas en l'internat.
+Art. 5
+Custs
+1
+L'instrucziun da la furmaziun fundamentala professiunala e dals examens
+respectivs è gratuita. En la furmaziun professiunala superiura surpiglian las persunas
+en scolaziun las taxas da scola e las taxas d'examen.
+2
+Ils custs per l'alimentaziun e per l'alloschi sco er per excursiuns, per meds e per
+materialias d'instrucziun surpiglian las persunas en scolaziun.
+3
+Per ils roms d'elecziun e facultativs sco er per roms u moduls che mainan ad in
+diplom spezial pon ils custs vegnir adossads a las persunas en scolaziun.
+Art. 6
+Direcziun da la scola
+1
+La direcziun strategica da la scola è chaussa da la direcziun dal Plantahof.
+2
+La direcziun nominescha ina direcziun da la scola ch'è responsabla per la gestiun
+operativa, manaschiala e pedagogica da la scola. La direcziun da la scola relascha ils
+reglaments necessaris per quai, sco per exempel l'urden da chasa.
+Art. 7
+Persunas d'instrucziun
+1
+La direcziun da la scola descriva las incumbensas da las persunas d'instrucziun.
+2
+Ella designescha las persunas d'instrucziun che mainan ils singuls studis e che
+instrueschan en quels.
+3
+Ella fixescha per mintga classa ina persuna d'instrucziun da classa sco er la
+direcziun da l'internat.
+Art. 8
+Conferenzas da las persunas d'instrucziun
+1
+Per mintga studi exista ina conferenza da las persunas d'instrucziun.
 
-Direcziun
+2
 
-Art. 17
-Ensemen cun la scola vegn manà in internat. La scolaziun po vegnir
-frequentada a l'internat, al mez internat u a l'externat.
-Art. 18
-La direcziun designescha la manadra u il manader da l'internat.
+919.200
+2
 
-VI.
+La persuna d'instrucziun che maina il studi, las persunas d'instrucziun da classa da
+quest studi sco er la direcziun da la scola furman la conferenza respectiva da las
+persunas d'instrucziun. La direcziun da la scola po integrar ulteriuras persunas
+d'instrucziun dal studi.
+3
+La persuna d'instrucziun che maina il studi presidiescha la conferenza.
+Art. 9
+Admissiun
+1
+En il rom da las disposiziuns surordinadas relascha la direcziun da la scola in
+reglament davart l'admissiun als singuls studis.
+2
+Ella decida davart l'admissiun.
+Art. 10
 Promoziun
-
+1
+La conferenza da las persunas d'instrucziun dal studi correspundent decida – sin
+fundament da las prestaziuns ed a maun da las disposiziuns da promoziun
+surordinadas – davart la promoziun.
+Art. 11
 Attestats
+1
+L'attestat valitescha las prestaziuns e las cumpetenzas da las persunas en scolaziun.
+2
+En la furmaziun fundamentala serva el ultra da quai ad orientar la represchentanza
+legala sco er las furmaturas ed ils furmaturs da la professiun.
+Art. 12
+Obligaziun da preschientscha
+1
+Las persunas en scolaziun da la furmaziun fundamentala ston frequentar tut las
+uras d'instrucziun e tut las occurrenzas dals roms obligatorics e dals roms d'elecziun
+obligatorics.
+2
+Per ils studis da la furmaziun professiunala superiura relascha la direcziun da la
+scola in reglament davart l'obligaziun da preschientscha.
+Art. 13
+Dispensaziun
+1
+Las dumondas da dispensaziun ston vegnir inoltradas en scrit e cun ina motivaziun
+a la direcziun da la scola. Dumondas da persunas en scolaziun che n'èn anc betg
+maiorennas basegnan la conferma en scrit da la represchentanza legala u da la
+furmatura respectivamain dal furmatur da la professiun.
+2
+La direcziun da la scola decida davart ina dispensaziun.
+3
+Ina dispensaziun na dat betg il dretg d'ina restituziun dals custs per l'alimentaziun e
+per l'alloschi ubain da las taxas da scola.
 
-Taxas d'examen
+3
 
-Meds enivrants
+919.200
+Art. 14
+Extrada ordaifer la furmaziun fundamentala
+1
+Tgi che vul extrar da la scola durant in studi sto declerar quai en scrit. Persunas en
+scolaziun che n'èn betg maiorennas ston agiuntar a la decleraziun ina conferma en
+scrit da la represchentanza legala.
+2
+Las taxas da scola e las participaziuns als custs pon vegnir messas a quint
+cumplainamain per il semester u per il modul cumenzà. I n'exista nagin dretg d'ina
+restituziun da taxas da scola u da participaziuns als custs gia pajadas per il semester
+u per il modul cumenzà.
+3
+Per studis frequentads incumplettamain na vegn da princip betg emess in attestat.
+Art. 15
+Drogas
+1
+Il consum da drogas sco er fimar èn scumandads sin l'entir areal da scola.
+2
+Il consum d'alcohol è scumandà per persunas en scolaziun da la furmaziun
+fundamentala sin l'entir areal da scola.
+3
+La direcziun da la scola po permetter excepziuns areguard il consum d'alcohol, en
+spezial per festivitads u per occurrenzas.
+Art. 16
+Disciplina en scola
+1
+Il cumportament en scola, sin excursiuns e sin l'areal da scola è marcà da maniera,
+giustia, sinceradad, colleghialitad, toleranza e respect vicendaivel.
+2
+Las persunas en scolaziun ston suandar l'urden da scola ed ils reglaments da la
+direcziun da la scola. Medemamain ston vegnir suandadas las ordinaziuns da las
+persunas d'instrucziun, da la direcziun da l'internat e da la scola sco er da las
+collavuraturas e dals collavuraturs dal manaschi.
+3
+Las persunas en scolaziun han quità dals indrizs e dal material da scola sco er da
+l'ambient.
+Art. 17
 
+Sancziuns
+1. mesiras educativas
+1
+Cuntravenziuns cunter la disciplina da scola pon vegnir chastiadas cun ina spedida
+da l'instrucziun, cun in avertiment en scrit u cun in chasti fin ad in mez di.
+2
+Sco lavur da chasti vegnan las persunas en scolaziun al Plantahof occupadas en ina
+moda che promova lur furmaziun u lur educaziun.
+Art. 18
+2. exclusiun
+1
+In'exclusiun da la scola u da l'internat vegn disponida u smanatschada, sch'ina
+persuna en scolaziun:
+a)
+cuntrafa repetidamain en greva moda a la disciplina da scola;
+b)
+periclitescha la cuminanza da las scolaras e dals scolars u da las singulas
+persunas en scolaziun;
+c)
+donnegia intenziunadamain indrizs u material da scola;
 4
 
-Promoziun ed attestat
-
-Art. 19
-La conferenza da persunas d'instrucziun da la scolaziun correspundenta
-decida davart la promoziun, e quai sin fundament da las prestaziuns. Ils
-reglaments da promoziun respectivs reglan ils detagls.
-Art. 20
-1
-L'attestat valitescha las prestaziuns e las cumpetenzas da las scolaras e
-dals scolars. El serva a l'orientaziun dals geniturs, da las scolaras, dals
-scolars e dals patruns d'emprendissadi.
-2
-Las represchentantas legalas u ils represchentants legals vegnan
-infurmads mo, sche la scolara u il scolar è minoren u sch'ella u el ha dà a
-la direcziun da la scola ina autorisaziun en scrit per far quai.
-3
-L'attestat sto vegnir suttascrit da la persuna ch'è vegnida autorisada
-legalmain da far quai. I pon vegnir consegnads rapports intermediars.
-Art. 21
-Per ils examens en la furmaziun fundamentala na vegnan incassadas
-naginas taxas. Per tut ils auters examens sa drizza la tariffa tenor ils
-reglaments d'examen respectivs.
-
-VII.
-Reglas da
-cumportament
-
-Internat
-
-Cumportament en scola e sin l'areal da scola
-
-Art. 22
-1
-Il cumportament en scola e sin l'areal da scola duai star sut l'ensaina da
-fairness, da toleranza e da respect vicendaivel. Las scolaras ed ils scolars
-èn obligads da suandar las directivas da la direcziun da la scola, dals
-magisters e dals collavuraturs.
-Art. 23
-1
-En l'entir areal dal Plantahof èsi scumandà da consumar alcohol e da
-fimar. La direcziun po permetter excepziuns.
-
-1-1-2009
-
-Urden da scola per il Plantahof (CFCA)
-
 919.200
-
-Art. 24
-Las scolaras ed ils scolars ston deponer ina cauziun al cumenzament dal Cauziun
-semester. Ils custs per eventualas perditas da clavs e per eventuals donns
-en l'internat pon vegnir deducids da la cauziun.
-
-VIII. Chastis ed autras mesiras
-Art. 25
-1
-Sche las scolaras u sch'ils scolars violeschan l'urden da scola u ses Chastis
-relaschs executivs u sch'els n'observan betg las directivas da la direcziun,
-da la manadra u dal manader da la scola ubain da las persunas
-d'instrucziun sco er da las collavuraturas e dals collavuraturs, vegnan els
-chastiads cun reprimanda u cun chasti.
+d)
+consumescha, posseda u fa commerzi cun drogas illegalas;
+e)
+engola objects da la scola u da persunas en scolaziun.
 2
-Per ademplir il chasti ston las scolaras ed ils scolars survegnir
-in'occupaziun raschunaivla.
-Art. 26
-1
-L'exclusiun da la scola u da l'internat po vegnir smanatschada Mesiras
-(ultimatum) u disponida, sch'ina scolara u in scolar:
-a) violescha grevamain l'urden da scola, il reglament da chasa u la
-disciplina en scola;
-b) periclitescha la cuminanza da scola ubain singulas scolaras e singuls
-scolars;
-c) donnegia cun malart mobiglias e material da scola;
-d) consumescha, posseda u commerzialisescha drogas illegalas u
-fermas;
-e) ha engulà objects da la scola u da conscolaras e da conscolars.
-2
-Ina exclusiun da l'internat po vegnir disponida er temporarmain.
-Art. 27
-Sch'ina scolara u sch'in scolar daventa chastiabel malgrà la smanatscha Consequenzas da
-l'ultimatum
-d'exclusiun, vegn fatga la dumonda d'exclusiun.
-Art. 28
-1
-Ils chastis vegnan dads da la direcziun da la scola u da las persunas Cumpetenzas
-d'instrucziun. Las persunas d'instrucziun dastgan pronunziar chastis da fin
-2 uras, la direcziun da la scola u da l'internat chastis pli lungs.
-2
-In ultimatum u l'exclusiun da l'internat vegnan disponids da la directura
-u dal directur.
+In'exclusiun da l'internat po vegnir disponida er temporarmain.
 3
-Davart l'exclusiun da la scola decida il departament. La dumonda sto
-vegnir fatga da la direcziun.
+Sche l'exclusiun è smanatschada e sch'i dat ina nova cuntravenziun tenor l'alinea 1,
+vegn ordinada l'exclusiun.
+Art. 19
+3. cumpetenza
+1
+Per l'ordinaziun e per la smanatscha d'exclusiuns da la scola è cumpetent il
+departament, per l'ordinaziun e per la smanatscha d'exclusiuns da l'internat la
+direcziun.
+2
+Mesiras educativas pon vegnir prendidas da la direcziun da la scola e da la
+direcziun da l'internat. Persunas d'instrucziun dastgan ordinar spedidas da
+l'instrucziun sco er chastis d'ina durada da fin a 2 uras.
+Art. 20
+Giurisdicziun
+1
+Cunter decisiuns da la direcziun, da la direcziun da la scola u da la conferenza da
+las persunas d'instrucziun po vegnir recurrì entaifer 30 dis tar il departament.
+2
+Cunter decisiuns davart mesiras educativas po vegnir recurrì entaifer 5 dis tar la
+direcziun. Quella decida definitivamain.
+Art. 21
+Discussiun
+1
+Persunas en scolaziun, cunter las qualas èn vegnidas relaschadas mesiras, pon
+pretender ina discussiun persunala cun la persuna d'instrucziun da classa, cun la
+direcziun da la scola ubain cun la direcziun.
+Art. 22
+Aboliziun dal dretg vertent, entrada en vigur
+1
+L'urden da scola per il center da furmaziun e cussegliaziun agricula Plantahof
+(CFCA) dals 8 d'october 20011) vegn abolì.
+2
+Quest urden da scola entra en vigur il 1. da schaner 2015.
 
-1-1-2009
+1)
+
+CUL 2001, 3394 e CUL 2008, 4366
 
 5
 
 919.200
 
-Urden da scola per il Plantahof (CFCA)
-
-Attenziun
-giuridica
-
-Art. 29
-Las scolaras u ils scolars che vegnan chastiads pon pretender ina
-discussiun persunala cun la persuna d'instrucziun da classa, cun la
-direcziun da la scola u cun la directura u il directur.
-
-Communicaziun
-
-Meds legals
-
-Art. 30
-La reprimanda, l'ultimatum e l'exclusiun ston vegnir communitgads en
-scrit cun indicaziun da las pussaivladads da far recurs. Per scolaras e per
-scolars minorens vegn fatga la communicaziun er a la represchentanta
-legala u al represchentant legal ed a la patruna u al patrun
-d'emprendissadi.
-Art. 31
-1
-Cunter chastis disponids po vegnir fatg recurs entaifer 10 dis tar la
-directura u tar il directur.
-2
-Cunter chastis u decisiuns da la directura u dal directur po vegnir fatg
-recurs entaifer 10 dis tar il departament.
-
-IX.
-Entrada en vigur,
-aboliziun dal
-dretg vertent
-
-Entrada en vigur
-
-Art. 32
-Quest urden da scola entra en vigur il 1. da november 2001 e remplazza
-quel dals 11 da fanadur 1977 1).
-
-1) CUL 1977, 192; CUL 1985, 1417 e CUL 1993, 2739
+Tabella da las modificaziuns - tenor conclus
+Conclus
+16-09-2014
 
 6
 
-1-1-2009
+Entrada en vigur
+01-01-2015
+
+Element
+relasch
+
+Modificaziun
+emprima versiun
+
+Publicaziun en la CUL
+-
+
+919.200
+
+Tabella da las modificaziuns - tenor element
+Element
+relasch
+
+Conclus
+16-09-2014
+
+Entrada en vigur
+01-01-2015
+
+Modificaziun
+emprima versiun
+
+Publicaziun en la CUL
+-
+
+7

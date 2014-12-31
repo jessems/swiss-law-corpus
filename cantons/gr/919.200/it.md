@@ -1,344 +1,282 @@
 ---
 jurisdiction: "GR"
 number: "919.200"
-title: "Schulordnung für das landwirtschaftliche Bildungs- und Beratungszentrum Plantahof (LBBZ)"
+title: "Schulordnung für das landwirtschaftliche Bildungs- und Beratungszentrum Plantahof"
 lang: "it"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/40150/it"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/40155/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7789"
 format: "pdf"
 ---
 
 919.200
 
-Regolamento scolastico per il Centro di formazione
-e consulenza agraria Plantahof (CFCA)
-emanato dal Governo l'8 ottobre 2001
-ai sensi dell'art. 36 della Legge sull'agricoltura 1) e dell'art. 10
-dell'Ordinanza sull'agricoltura 2) del Cantone dei Grigioni
+Regolamento scolastico per il Centro di formazione e
+consulenza agraria Plantahof
+del 16 settembre 2014 (stato 1 gennaio 2015)
 
-I.
-
-Disposizioni generali
-
+emanato dal Governo il 16 settembre 2014
+in virtù dell'art. 36 cpv. 1 della legge sulla conservazione e il promovimento
+dell'agricoltura1) e dell'art. 10 dell'ordinanza sull'agricoltura2)
 Art. 1
-Tenendo conto specialmente dell'agricoltura di montagna e dello sviluppo Scopo
-del territorio agricolo, la scuola trasmette alle allieve e agli allievi una
-formazione che li renda capaci di ottenere successo nella loro professione
-e in un perfezionamento. Essa favorisce la formazione della personalità
-delle allieve e degli allievi ed insegna il pensiero globale.
+Scopo e campo d'applicazione
+1
+Il regolamento scolastico serve a garantire un'attività scolastica regolare.
+2
+Esso vale per gli apprendisti e per le persone della scuola agraria del Centro di formazione e consulenza agraria Plantahof (Plantahof) a cui sono affidati compiti nel
+quadro della formazione agraria.
 Art. 2
+Incarico
 1
-Il Centro di formazione e consulenza agraria offre in particolare la Offerta formativa
-formazione agricola di base.
-2
-Quali indirizzi formativi vengono principalmente offerti:
-a) corso di commercio, turismo e amministrazione
-b) scuola di capo d'azienda
-c) maturità professionale
+Tenendo conto specialmente dell'agricoltura di montagna e dello sviluppo dello
+spazio rurale, il Plantahof trasmette agli apprendisti una formazione che permetta
+loro di ottenere successo nella professione e in un perfezionamento. Esso promuove
+la personalità degli apprendisti e trasmette la capacità di pensare in modo globale.
 Art. 3
-Nell'allestimento dei piani d'insegnamento e nell'impartire le lezioni, la Lingua
-scuola tiene adeguatamente conto del trilinguismo cantonale. Di regola la d'insegnamento
-lingua d'insegnamento è il tedesco.
+Offerta di formazione
+1
+Nel quadro della formazione agricola di base, il Plantahof offre i diplomi seguenti:
+a)
+certificato federale di formazione pratica quale addetto alle attività agricole;
+b)
+attestato federale di capacità quale agricoltore.
+2
+Nel quadro della formazione professionale superiore vengono offerti in particolare
+i seguenti cicli di formazione svolti parallelamente all'esercizio di un'attività professionale:
+a)
+la scuola di responsabile di azienda con attestato professionale federale e diploma federale;
+b)
+la formazione di contadina con attestato professionale federale e diploma federale.
+1)
+2)
+
+CSC 910.000
+CSC 910.050
+
+* Tabelle con le modifiche in fondo all'atto normativo
+
+1
+
+919.200
+3
+
+Con il consenso del Dipartimento dell'economica pubblica e socialità (Dipartimen to), il Plantahof può gestire altre offerte di formazione, anche in collaborazione con
+altre scuole.
 Art. 4
-1
-L'insegnamento nella formazione professionale di base è gratuito. Il Costi
-Governo emana un regolamento speciale 3) sui costi del vitto, dell'alloggio,
-nonché sulle tasse per altri indirizzi formativi.
-
-1) CSC 910.000
-2) CSC 910.050
-3) CSC 919.300
-
-1.1.2009
-
-1
-
-919.200
-
-Regolamento scolastico per il Plantahof (CFCA)
-Alle scolare e agli scolari vengono fatturate le spese per le gite, i testi ed
-il materiale didattici.
-3
-Per la scelta di materie opzionali e facoltative, che conducono
-all'ottenimento di un attestato speciale, può essere pretesa una partecipazione ai costi.
-2
-
-Assicurazioni
-
-Responsabilità
-
-Vigilanza
-
-Organizzazione
-dell'esercizio
-scolastico
-
-Art. 5
-1
-La stipulazione di un'assicurazione contro gli infortuni durante
-l'insegnamento, il tempo libero e le vacanze, è di competenza di chi
-detiene l'autorità parentale, risp. delle allieve e degli allievi maggiorenni.
-2
-Tutte le allieve e tutti gli allievi devono stipulare un'assicurazione
-responsabilità civile privata, che si faccia carico di danni nei confronti
-della scuola e di terzi.
-Art. 6
-La scuola non risponde del possesso e della proprietà, delle allieve e degli
-allievi, nonché di chi partecipa ai corsi.
-Art. 6a 1)
-La vigilanza sulla Scuola agraria Plantahof compete al Dipartimento.
-Art. 7
-La Direzione provvede ad un'opportuna organizzazione dell'esercizio
-scolastico ed emana in forma scritta le regolamentazioni necessarie.
-
-II.
-Direzione
-scolastica
-
-Direzione di un
-indirizzo
-formativo
-
-Insegnante di
-classe
-
-Direzione scolastica
-
-Art. 8
-La Direzione viene assunta dalla responsabile o dal responsabile del settore „formazione“.
-Art. 9
-I singoli indirizzi formativi vengono diretti dall'insegnante designata o
-designato dalla Direzione.
-Art. 10
-1
-La o il responsabile dell'indirizzo formativo nomina per ogni classe una
-o un insegnante di classe.
-
-1) Introduzione giusta art. 1 n. 21 dell'ordinanza sulla delega di competenze del
-
-Governo ai dipartimenti e ai servizi, CSC 170.340, entrata in vigore il
-1° gennaio 2009
-
-2
-
-1.1.2009
-
-Regolamento scolastico per il Plantahof (CFCA)
-
-2
-
-919.200
-
-La Direzione definisce i compiti di questi insegnanti.
-
-Art. 11
-La Direzione scolastica, nonché la o il responsabile e le e gli insegnanti Conferenze degli
-principali dei rispettivi indirizzi formativi formano la conferenza degli insegnanti
-insegnanti, presieduta dalla responsabile o dal responsabile del relativo
-indirizzo formativo.
-
-III.
-
-Ammissione e licenziamento
-
-Art. 12
-1
-La Direzione stabilisce le condizioni di ammissione, nella misura in cui Ammissione
-non esistano regolamentazioni di ammissione di rango superiore.
-2
-La Direzione scolastica decide in merito all'ammissione.
-Art. 13
-1
-Chi vuole abbandonare anticipatamente la scuola, deve presentare una Licenziamento
-dichiarazione scritta della o del rappresentante legale. Allieve e allievi
-maggiorenni firmano di proprio pugno la dichiarazione.
-2
-La scuola può fatturare interamente un'eventuale tassa scolastica per il
-semestre iniziato.
-3
-Per i corsi non frequentati completamente, non viene di regola rilasciato
-un attestato.
-
-IV.
-
-Frequenza della scuola
-
-Art. 14
-Le allieve e gli allievi sono tenuti a frequentare tutte le ore di insegna- Presenza
-mento e manifestazioni offerte dalla scuola quali materie obbligatorie o ad
-opzione obbligatoria.
-Art. 15
-Sulla base di una richiesta motivata, la Direzione scolastica decide Dispensa
-riguardo ad una dispensa, che può essere vincolata a condizioni e oneri.
-Una dispensa non dà diritto al rimborso per spese di vitto, alloggio o di
-un'eventuale tassa scolastica versata.
-Art. 16
-L'allieva o l'allievo motiva l'assenza tramite un'iscrizione nel libretto delle Assenze
-assenze. Assenze fino a mezza giornata vengono vistate dall'insegnante di
-classe, assenze più lunghe dalla o dal responsabile dell'indirizzo
-formativo.
-1.1.2009
-
-3
-
-919.200
-
-Regolamento scolastico per il Plantahof (CFCA)
-
-V.
 Internato
+1
+La formazione può essere seguita in internato, in semi-internato o in esternato.
+2
+Al momento dell'entrata in internato va prestata una cauzione. Essa serve a compensare le pretese del Cantone risultanti dalla perdita di oggetti consegnati, ad esempio chiavi, nonché da danneggiamenti nell'internato.
+Art. 5
+Costi
+1
+L'insegnamento nella formazione professionale di base e i rispettivi esami sono
+gratuiti. Nella formazione professionale superiore la tassa scolastica e le tasse degli
+esami sono a carico degli apprendisti.
+2
+I costi per vitto e alloggio, nonché per escursioni, materiale didattico e altro mate riale sono a carico degli apprendisti.
+3
+Per la scelta di materie opzionali e facoltative, nonché di materie o moduli che portano all'ottenimento di un attestato speciale, può essere prevista una partecipazione
+ai costi degli apprendisti.
+Art. 6
+Gestione della scuola
+1
+La gestione strategica della scuola compete alla direzione del Plantahof.
+2
+La direzione nomina una direzione scolastica alla quale compete la gestione operativa, aziendale e pedagogica della scuola. La direzione scolastica emana a questo
+scopo i regolamenti necessari come ad esempio il regolamento interno.
+Art. 7
+Insegnanti
+1
+La direzione scolastica descrive i compiti degli insegnanti.
+2
+Essa designa gli insegnanti responsabili per la gestione dei singoli cicli di forma zione e per l'insegnamento in tali cicli.
+3
+Essa designa un insegnante di classe per ogni classe e la direzione dell'internato.
+Art. 8
+Conferenze degli insegnanti
+1
+Per ogni ciclo di formazione esiste una conferenza degli insegnanti.
+2
+L'insegnante responsabile per la gestione del ciclo di formazione, gli insegnanti di
+classe di questo ciclo di formazione, nonché la direzione scolastica costituiscono la
+conferenza degli insegnanti. La direzione scolastica può coinvolgere altri insegnanti
+del ciclo di formazione.
+3
+L'insegnante responsabile per la gestione del ciclo di formazione detiene la presidenza.
 
-Direzione
-dell'internato
+2
 
-Art. 17
-Con la scuola viene gestito un internato. La formazione può essere seguita
-in internato, in semi-internato o in esternato.
-Art. 18
-La Direzione scolastica stabilisce la Direzione dell'internato.
-
-VI.
+919.200
+Art. 9
+Ammissione
+1
+Nel quadro delle disposizioni di rango superiore, la direzione scolastica emana un
+regolamento concernente l'ammissione ai singoli cicli di formazione.
+2
+Essa decide in merito all'ammissione.
+Art. 10
 Promozione
+1
+La conferenza degli insegnanti del rispettivo ciclo di formazione decide in merito
+alla promozione sulla base delle prestazioni e in base alle condizioni di promozione
+di rango superiore.
+Art. 11
+Pagelle
+1
+La pagella valuta le prestazioni e le competenze degli apprendisti.
+2
+Nella formazione di base serve inoltre a informare il rappresentante legale, nonché
+i formatori.
+Art. 12
+Obbligo di presenza
+1
+Gli apprendisti che seguono la formazione di base devono frequentare tutte le lezioni e le manifestazioni delle materie obbligatorie e d'opzione obbligatoria.
+2
+Per i cicli di formazione della formazione professionale superiore la direzione scolastica emana un regolamento relativo all'obbligo di presenza.
+Art. 13
+Dispensa
+1
+Le domande di dispensa devono essere presentate alla direzione scolastica per
+iscritto e motivate. Le domande di apprendisti non maggiorenni richiedono la con ferma scritta del rappresentante legale o del formatore.
+2
+La direzione scolastica decide in merito alla dispensa.
+3
+Una dispensa non dà diritto al rimborso dei costi di vitto e alloggio o della tassa
+scolastica.
+Art. 14
+Abbandono al di fuori della formazione di base
+1
+Chi vuole abbandonare la scuola durante un ciclo di formazione deve rilasciare una
+dichiarazione scritta. Gli apprendisti non maggiorenni devono allegare alla dichiarazione una conferma scritta del rappresentante legale.
+2
+Tasse scolastiche e partecipazioni ai costi possono essere fatturate integralmente
+per il semestre o per il modulo iniziati. Non vi è alcun diritto al rimborso di tasse
+scolastiche o partecipazioni ai costi già versate per il semestre o per il modulo iniziati.
+3
+Per i cicli di formazione non frequentati integralmente, non viene di principio rila sciata una pagella.
 
-Attestati
+3
 
-Tasse d'esame
+919.200
+Art. 15
+Sostanze che creano dipendenza
+1
+È vietato consumare droghe e fumare su tutta l'area scolastica.
+2
+Per gli apprendisti della formazione di base è vietato consumare alcol su tutta l'area
+scolastica.
+3
+Per quanto riguarda il consumo di alcol, la direzione scolastica può ammettere eccezioni, in particolare in occasione di festeggiamenti o eventi.
+Art. 16
+Disciplina scolastica
+1
+Il comportamento a scuola, durante escursioni e sull'area scolastica è caratterizzato
+da buone maniere, equità, onestà, collegialità, tolleranza e rispetto reciproco.
+2
+Gli apprendisti devono osservare il regolamento scolastico e i regolamenti della direzione scolastica. Allo stesso modo vanno osservate le disposizioni degli insegnanti, della direzione dell'internato e scolastica, nonché dei collaboratori della manutenzione d'azienda.
+3
+Gli apprendisti rispettano le attrezzature e il materiale scolastici, nonché l'ambiente.
+Art. 17
 
-Sostanze che
-creano
-dipendenza
-
+Sanzioni
+1. Provvedimenti educativi
+1
+Le violazioni alla disciplina scolastica possono essere punite con l'allontanamento
+dalle lezioni, con ammonimento scritto o con lavoro di punizione fino a mezza giornata.
+2
+Quale lavoro di punizione, per gli apprendisti del Plantahof viene trovata un'occupazione utile alla loro formazione o educazione.
+Art. 18
+2. Espulsione
+1
+L'espulsione dalla scuola o dall'internato viene decisa o comminata se un apprendista:
+a)
+commette ripetute o gravi infrazioni alla disciplina scolastica;
+b)
+mette in pericolo la comunità degli apprendisti o singoli apprendisti;
+c)
+danneggia intenzionalmente attrezzature scolastiche o materiale scolastico;
+d)
+consuma, detiene o traffica droghe illegali;
+e)
+ruba oggetti appartenenti alla scuola o ad apprendisti.
+2
+Un'espulsione dall'internato può anche avvenire per un periodo limitato.
+3
+In caso di comminatoria di espulsione e nuova violazione conformemente al capoverso 1 viene disposta l'espulsione.
+Art. 19
+3. Competenza
+1
+Per la disposizione e la comminatoria di espulsioni dalla scuola è competente il Dipartimento, per la disposizione e la comminatoria di espulsioni dall'internato è competente la direzione.
 4
 
-Promozione e attestato
-
-Art. 19
-La conferenza degli insegnanti del rispettivo indirizzo formativo decide in
-merito alla promozione, sulla base delle prestazioni. I dettagli sono
-disciplinati nei rispettivi regolamenti sulla promozione.
-Art. 20
-1
-L'attestato valuta le prestazioni e le competenze delle allieve e degli
-allievi. Esso serve ad orientare i genitori, le allieve, gli allievi ed il maestro di tirocinio.
-2
-I rappresentanti legali vengono informati soltanto se l'allieva o l'allievo è
-minorenne o se in tal senso ha fornito un'autorizzazione scritta alla
-Direzione scolastica.
-3
-L'attestato va firmato dalla persona autorizzata per legge a farlo. Possono
-essere consegnate valutazioni intermedie.
-Art. 21
-Non vengono riscosse tasse per gli esami nella formazione di base. Per
-tutti gli altri esami la tariffa si orienta ai rispettivi regolamenti d'esame.
-
-VII.
-Regole di
-comportamento
-
-Internato
-
-Comportamento a scuola e nell'area scolastica
-
-Art. 22
-1
-Il comportamento a scuola e nell'area scolastica deve essere caratterizzato da lealtà, tolleranza e rispetto reciproco. Le allieve e gli allievi sono
-tenuti a seguire le indicazioni della Direzione scolastica, del corpo insegnante, di collaboratrici e collaboratori.
-Art. 23
-1
-Sull'intera area del Plantahof è vietato consumare alcol e fumare. La
-Direzione può concedere eccezioni.
-
-1.1.2009
-
-Regolamento scolastico per il Plantahof (CFCA)
-
 919.200
-
-Art. 24
-All'inizio del semestre le allieve e gli allievi devono depositare una cau- Cauzione
-zione. Le spese per eventuali perdite di chiavi e danni all'internato possono essere dedotti dalla cauzione.
-
-VIII. Punizioni e altre misure
-Art. 25
-1
-Se un'allieva o un allievo contravviene al regolamento scolastico o ai Punizioni
-relativi atti esecutivi, oppure non osserva le istruzioni della Direzione,
-della Direzione scolastica, del corpo insegnante o di collaboratrici e collaboratori, riceve un biasimo o viene punito con un lavoro speciale.
 2
-Il lavoro speciale di punizione deve occupare le allieve e gli allievi in
-maniera sensata.
-Art. 26
-1
-L'espulsione dalla scuola o dall'internato può essere minacciata (ulti- Misure
-matum) o decisa se un'allieva o un allievo:
-a) contravviene in modo grave al regolamento scolastico, al regolamento interno o alla disciplina scolastica;
-b) mette in pericolo la comunità scolastica o singoli allievi;
-c) danneggia intenzionalmente attrezzature e materiale scolastico;
-d) consuma, detiene o traffica droghe illegali o pesanti;
-e) ha rubato oggetti della scuola o di altre allieve o allievi.
-2
-Un'espulsione dall'internato può anche essere decisa per un periodo
-limitato.
-Art. 27
-Se un'allieva o un allievo, nonostante la minaccia d'espulsione si rende Conseguenze
-dell'ultimatum
-nuovamente passibile di pena, segue una richiesta di espulsione.
-Art. 28
-1
-Le punizioni sono decise dalla Direzione scolastica o dal corpo inse- Competenze
-gnante. L'insegnante può decidere un lavoro speciale di punizione della
-durata massima di due ore, la Direzione scolastica o dell'internato possono
-decidere lavori di punizione più lunghi.
-2
-Un ultimatum e l'espulsione dall'internato vengono disposti dalla Direttrice o dal Direttore.
-3
-In merito all'espulsione dalla scuola decide il Dipartimento. La richiesta
-va presentata dalla Direzione.
 
-1.1.2009
+I provvedimenti educativi possono essere adottati dalla direzione scolastica e
+dell'internato. Gli insegnanti possono disporre allontanamenti dalle lezioni, nonché
+lavori di punizione per una durata fino a due ore.
+Art. 20
+Rimedi giuridici
+1
+Le decisioni della direzione, della direzione scolastica o della conferenza degli insegnanti possono essere impugnate entro 30 giorni con ricorso al Dipartimento.
+2
+Contro le decisioni in merito a provvedimenti educativi è possibile sollevare opposizione alla direzione entro cinque giorni. Quest'ultima decide in via definitiva.
+Art. 21
+Incontro chiarificatore
+1
+Gli apprendisti nei confronti dei quali vengono emanati provvedimenti possono
+chiedere un incontro chiarificatore personale con l'insegnante di classe, con la direzione scolastica o con la direzione.
+Art. 22
+Abrogazione del diritto previgente, entrata in vigore
+1
+Il Regolamento scolastico per il Centro di formazione e consulenza agraria Plantahof (CFCA) dell'8 ottobre 20011) è abrogato.
+2
+Il presente regolamento scolastico entra in vigore il 1° gennaio 2015.
+
+1)
+
+AGS 2001, 3394 e AGS 2008, 4366
 
 5
 
 919.200
 
-Regolamento scolastico per il Plantahof (CFCA)
-
-Diritto di essere
-sentito
-
-Art. 29
-Allieve o allievi che vengono puniti possono richiedere un colloquio personale con l'insegnante di classe, la Direzione scolastica o con la Direttrice o il Direttore.
-
-Comunicazione
-
-Rimedi giuridici
-
-Art. 30
-Ammonimento, ultimatum ed espulsione devono essere comunicati per
-iscritto dietro indicazione delle possibilità di ricorso. Per allieve e allievi
-minorenni la comunicazione viene inviata anche al rappresentante legale e
-alla maestra o al maestro di tirocinio.
-Art. 31
-1
-Contro punizioni decise può essere interposto ricorso alla Direttrice o al
-Direttore, entro 10 giorni.
-2
-Contro disposizioni o decisioni della Direttrice o del Direttore può essere
-presentato ricorso al Dipartimento, entro 10 giorni.
-
-IX.
-Entrata in vigore,
-abrogazioni
-
-Entrata in vigore
-
-Art. 32
-Il presente regolamento scolastico entra in vigore il 1° novembre 2001 e
-sostituisce quello dell'11 luglio 1977 1).
-
-1) AGS 1977, 192; AGS 1985, 1417 e AGS 1993, 2739
+Tabella modifiche - Secondo decisione
+Decisione
+16.09.2014
 
 6
 
-1.1.2009
+Entrata in vigore
+01.01.2015
+
+Elemento
+atto normativo
+
+Cambiamento
+prima versione
+
+Rimando AGS
+-
+
+919.200
+
+Tabella modifiche - Secondo articolo
+Elemento
+atto normativo
+
+Decisione
+16.09.2014
+
+Entrata in vigore
+01.01.2015
+
+Cambiamento
+prima versione
+
+Rimando AGS
+-
+
+7
