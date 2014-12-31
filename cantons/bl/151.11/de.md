@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "151.11"
 title: "Verordnung über den Sozialplan"
 lang: "de"
-version: "2013-12-01"
-source: "https://www.lexfind.ch/tolv/16773/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/221878/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3876"
 format: "pdf"
 ---
@@ -15,8 +15,7 @@ format: "pdf"
 
 Verordnung
 über den Sozialplan
-Vom 19. Juni 2012 (Stand 1. Dezember 2013)
-
+Vom 19. Juni 2012 (Stand 1. Januar 2015)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Absatz 2 der Verfassung des Kantons Basel-Landschaft vom
 17. Mai 19841) und § 25 des Gesetzes vom 25. September 19972) über die
@@ -40,18 +39,18 @@ in 2. Priorität den Mitarbeitenden bei der externen Stellensuche Unterstützung
 c.
 wenn die Wiederbeschäftigung beim Kanton und die Suche auf dem externen Arbeitsmarkt nicht angezeigt sind, können eine vorzeitige Pensionierung oder andere Massnahmen erwogen werden.
 3
-Mitarbeitende, denen gemäss § 19 Absatz 3 Buchstabe b des Personalgesetzes ein zumutbarer Aufgabenbereich zugewiesen wurde, oder denen gemäss
-§ 50a Absatz 1 des Dekrets vom 8. Juni 20004) zum Personalgesetz (Personaldekret) eine Einmaleinlage in die Pensionskasse ausgerichtet wird, fallen nicht
-unter den Geltungsbereich.
+Mitarbeitende, denen gemäss § 19 Absatz 3 Buchstabe b des Personalgesetzes4) ein zumutbarer Aufgabenbereich zugewiesen wurde, fallen nicht unter
+den Geltungsbereich. *
+
 1)
 2)
 3)
 4)
 
-GS 29.276, SGS 100
-GS 32.1008, SGS 150
-GS 32.1008, SGS 150
-GS 33.1248, SGS 150.1
+SGS 100, GS 29.276
+SGS 150, GS 32.1008
+SGS 150, GS 32.1008
+SGS 150, GS 32.1008
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -64,8 +63,8 @@ GS 37.0974
 § 2
 Grundsätze
 1
-Die hier beschriebenen Massnahmen können ausschliesslich von Entlastungsprogrammen und Umstrukturierungen direkt betroffenen Mitarbeitenden in
-Anspruch genommen werden.
+Die hier beschriebenen Massnahmen können ausschliesslich von Entlastungsprogrammen und Umstrukturierungen direkt betroffenen Mitarbeitenden
+in Anspruch genommen werden.
 2
 Es werden keine Unterschiede nach Funktion, Alter, Geschlecht, Familienstand, privaten und sozialen Verpflichtungen der betroffenen Mitarbeitenden
 gemacht.
@@ -92,14 +91,14 @@ und über Härtefallmassnahmen befindet.
 § 4
 Abfederungsmassnahmen
 1
-Es stehen drei verschiedene Gruppen von Abfederungsmassnahmen zur Milderung der Folgen des Stellenabbaus zur Verfügung:
+Es stehen 3 verschiedene Gruppen von Abfederungsmassnahmen zur Milderung der Folgen des Stellenabbaus zur Verfügung:
 a.
 Unterstützung bei der internen Wiederbeschäftigung,
 b.
 Unterstützung bei der externen Stellensuche und
 c.
-vorzeitige Pensionierungen oder andere Massnahmen, die die Folgen des
-Stellenverlusts abfedern.
+vorzeitige Pensionierungen oder andere Massnahmen, die die Folgen
+des Stellenverlusts abfedern.
 2
 Es steht für jeden Fall nur eine Massnahmengruppe zur Verfügung. Eine Kumulation von Massnahmen - auch nacheinander - ist ausgeschlossen.
 § 5
@@ -116,8 +115,6 @@ GS 37.0974
 
 151.11
 
-2
-
 Auf Basis einer individuellen Standortbestimmung und einer Evaluation der
 Abfederungsmassnahmen wird die geeignete Gruppe von Abfederungsmassnahmen ausgewählt.
 3
@@ -125,6 +122,8 @@ Beide Parteien können zum Schluss kommen, dass die Gespräche über die
 Vereinbarung gescheitert sind und keine Vereinbarung zustande kommt.
 4
 Die Vereinbarungen werden der paritätischen Sozialplan-Kommission, gescheiterte Vereinbarungen darüber hinaus dem Regierungsrat zur Kenntnis gebracht.
+2
+
 § 6
 Form und Gegenstand der Vereinbarung
 1
@@ -166,19 +165,18 @@ Kommt keine Vereinbarung zustande, so können die betreffenden Mitarbeitenden ke
 Änderung der Vereinbarung
 1
 Die Vereinbarung kann nachträglich nicht mehr geändert werden.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.0974
 
-4
-
 151.11
 
-2
+4
 
 Liegen schwerwiegende Gründe vor, dass der Vollzug der Vereinbarung nicht
 mehr möglich wird oder nicht mehr sinnvoll ist, so kann eine neue Vereinbarung nur mit dem Einverständnis der Sozialplan-Kommission erfolgen.
+2
+
 § 9
 Fristen für die Vereinbarung
 1
@@ -229,11 +227,11 @@ GS 37.0974
 
 151.11
 
-4
-
 Führt eine neue Stelle zu einem tieferen Lohn, wird ab Stellenantritt während
 12 Monaten zulasten des Projektkredits des Entlastungsprogramms bzw. der
 Umstrukturierung die Lohndifferenz als Zulage bezahlt.
+4
+
 § 12
 Ablehnung von Stellenangeboten oder von Stellensuchenden
 1
@@ -290,12 +288,13 @@ GS 37.0974
 § 16
 Vorzeitige Pensionierung
 1
-Endet das Arbeitsverhältnis 6 Monate oder weniger vor dem frühest möglichen Zeitpunkt für eine vorzeitige Pensionierung, kann das Arbeitsverhältnis
-bis zu diesem Zeitpunkt verlängert werden.
+Endet das Arbeitsverhältnis 6 Monate oder weniger vor dem frühestmöglichen
+Zeitpunkt für eine vorzeitige Pensionierung, kann das Arbeitsverhältnis bis zu
+diesem Zeitpunkt verlängert werden.
 2
-Der maximale Beitrag an den Auskauf der Rentenkürzung gemäss Dekrets
-vom 22. April 2004 über die berufliche Vorsorge durch die Basellandschaftliche
-Pensionskasse (BLPK Dekret) wird wie folgt in Bruttomonatslöhnen berechnet:
+Der maximale Beitrag an die Basellandschaftliche Pensionskasse für den
+Auskauf der Rentenkürzung infolge erleichterter vorzeitiger Pensionierung wird
+wie folgt in Bruttomonatslöhnen berechnet: *
 Dienstjahre
 Beitrag
 
@@ -314,15 +313,17 @@ Beitrag
 Ab 25
 12
 
-3
-
-Der Beitrag wird entsprechend reduziert, wenn er höher als der maximal mögliche Auskauf ist.
+Der Beitrag gemäss Absatz 2 wird entsprechend reduziert, wenn er höher ist
+als der maximal mögliche Auskauf der Rentenkürzung gemäss Vorsorgereglement der Basellandschaftlichen Pensionskasse. Wird anstelle einer Rente Kapital bezogen, wird der maximale Auskauf auf dem verbleibenden Rententeil
+berechnet. *
 4
 Als Dienstjahre zählen die zum Zeitpunkt des Kündigungstermins vollendeten
 Dienstjahre.
 5
 Als Bruttomonatslohn gilt der zum Zeitpunkt des Kündigungstermins gültige
-Lohnsatz gemäss Lohntabelle im Personaldekret1).
+Lohnsatz gemäss Lohntabelle im Personaldekret5).
+3
+
 § 17
 Finanzielle Abfindungen
 1
@@ -363,8 +364,6 @@ Ab 25
 9
 10
 
-2
-
 Die finanzielle Abfindung wird in der Regel auf den Zeitpunkt des von der Anstellungsbehörde ausgesprochenen Kündigungstermins ausgerichtet.
 3
 Der Zeitpunkt der Ausrichtung der finanziellen Abfindung wird in der Vereinbarung festgehalten.
@@ -372,6 +371,8 @@ Der Zeitpunkt der Ausrichtung der finanziellen Abfindung wird in der Vereinbarun
 Die finanzielle Abfindung entfällt, wenn die betroffenen Mitarbeitenden, vor
 dem von der Anstellungsbehörde ausgesprochenen Kündigungstermin, selbst
 künden.
+2
+
 § 18
 Finanzierung einer Aus- oder Weiterbildung
 1
@@ -379,7 +380,7 @@ Die Vereinbarung über die Finanzierung einer Aus- oder Weiterbildung kann
 die ganze oder teilweise Übernahme der Aus- oder Weiterbildungskosten und
 eine Lohnfortzahlung bis maximal 6 Monate umfassen.
 
-1) GS 33.1248, SGS 150.1
+5) SGS 150.1, GS 33.1248
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -393,7 +394,7 @@ GS 37.0974
 § 19
 Maximaler Leistungsumfang
 1
-Die Kosten für die erbrachten Leistungen dürfen den in § 25 des Personalgesetzes1) festgelegten Rahmen nicht überschreiten.
+Die Kosten für die erbrachten Leistungen dürfen den in § 25 des Personalgesetzes6) festgelegten Rahmen nicht überschreiten.
 2
 Die Höhe bzw. der Umfang der Leistungen bemisst sich am Beschäftigungsgrad.
 3
@@ -431,18 +432,18 @@ erklären, kann im Rahmen der Vereinbarung zusätzlich eine Durchhalteprämie
 vereinbart werden.
 2
 Die Durchhalteprämie wird in Form einer Leistungsprämie gemäss § 25 des
-Personaldekrets2) auf den festgelegten Zeitpunkt hin ausgerichtet.
+Personaldekrets7) auf den festgelegten Zeitpunkt hin ausgerichtet.
 
-1) GS 32.1008, SGS 150
-2) GS 33.1248, SGS 150.1
+6) SGS 150, GS 32.1008
+7) SGS 150.1, GS 33.1248
 
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.0974
 
-8
-
 151.11
+
+8
 
 § 23
 Härtefallmassnahmen
@@ -466,15 +467,10 @@ Sozialplans auf das Ende des Arbeitsverhältnisses.
 Beteiligen sich Mitarbeitende nicht aktiv an der Umsetzung der vereinbarten
 Massnahmen, kann die Anstellungsbehörde dem Regierungsrat beantragen,
 die Massnahme vorzeitig zu beenden.
-§ 25
-Rückzahlungsverpflichtung
-1
-Mitarbeitende, die sich nach dem Abschluss der Vereinbarung vorzeitig pensionieren lassen und eine Einmaleinlage in die Pensionskasse gemäss
-§ 50a Absatz 1 des Personaldekrets1) beanspruchen, müssen die im Rahmen
-der Vereinbarung bereits erbrachten geldwerten Leistungen bis maximal zur
-Höhe der Einmaleinlage zurückerstatten.
-2
-Die Rückerstattungspflicht bildet Teil der Vereinbarung.
+§ 25 *
+
+…
+
 § 26
 Besondere Stellen
 1
@@ -490,8 +486,14 @@ Finanzierung
 1
 Die Kosten für die Abfederungsmassnahmen für die Entlastungsprogramme
 bzw. die Umstrukturierungen sind in einem entsprechenden Kredit vorzusehen.
-1) GS 33.1248, SGS 150.1
-
+2
+Im Kredit werden auch die Kosten allfälliger Härtefallmassnahmen vorgesehen.
+3
+Der Kredit wird von der zuständigen Direktion verwaltet.
+§ 29
+Wahl der paritätischen Sozialplan-Kommission
+1
+Die Mitglieder und die Vorsitzende bzw. der Vorsitzende werden vom Regierungsrat gewählt.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.0974
@@ -500,20 +502,12 @@ GS 37.0974
 
 151.11
 
-2
-
-Im Kredit werden auch die Kosten allfälliger Härtefallmassnahmen vorgesehen.
-3
-Der Kredit wird von der zuständigen Direktion verwaltet.
-§ 29
-Wahl der paritätischen Sozialplan-Kommission
-1
-Die Mitglieder und die Vorsitzende bzw. der Vorsitzende werden vom Regierungsrat gewählt.
-2
 Sie setzt sich aus 2 Arbeitnehmenden- und 2 Arbeitgebendenvertretern aus
 dem Kreis der Mitarbeitenden des Kantons Basel-Landschaft zusammen.
 3
 Für die Arbeitnehmendenvertretung können die Arbeitsgemeinschaft Basellandschaftlicher Personalverbände, die Personalverbände oder die Mitarbeitenden Wahlvorschläge einbringen.
+2
+
 § 30
 Organisation der paritätischen Sozialplan-Kommission
 1
@@ -532,11 +526,10 @@ Bei gescheiterten Vereinbarungen prüft sie, ob sie dem Regierungsrat
 einen Antrag zur Verbesserung der Situation stellen will.
 c.
 Die paritätische Sozialplan-Kommission gibt dem Regierungsrat eine
-Empfehlung ab, wenn eine Anstellungsbehörde die vorzeitige Beendigung
-von Massnahmen beantragt.
+Empfehlung ab, wenn eine Anstellungsbehörde die vorzeitige Beendigung von Massnahmen beantragt.
 d.
-Sie genehmigt die Änderung von Vereinbarungen, deren Umsetzung nicht
-mehr möglich ist.
+Sie genehmigt die Änderung von Vereinbarungen, deren Umsetzung
+nicht mehr möglich ist.
 e.
 Sie beschliesst über beantragte Härtefallleistungen.
 2
@@ -548,15 +541,6 @@ Richtlinien
 Das Personalamt erlässt Richtlinien zur einheitlichen Umsetzung dieser Verordnung.
 2
 Die Richtlinien des Personalamtes sind verbindlich.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 37.0974
-
-10
-
-151.11
-
 § 33
 Schlussbestimmung
 1
@@ -568,10 +552,10 @@ GS 37.0974
 
 151.11
 
-11
+10
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -600,6 +584,46 @@ GS 37.0974
 totalrevidiert
 
 GS 38.270
+
+10.02.2015
+
+01.01.2015
+
+§ 1 Abs. 3
+
+geändert
+
+GS 2015.010
+
+10.02.2015
+
+01.01.2015
+
+§ 16 Abs. 2
+
+geändert
+
+GS 2015.010
+
+10.02.2015
+
+01.01.2015
+
+§ 16 Abs. 3
+
+geändert
+
+GS 2015.010
+
+10.02.2015
+
+01.01.2015
+
+§ 25
+
+aufgehoben
+
+GS 2015.010
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -607,12 +631,12 @@ GS 37.0974
 
 151.11
 
-12
+11
 
 Änderungstabelle - Nach Artikel
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -639,6 +663,46 @@ GS 37.0974
 totalrevidiert
 
 GS 38.270
+
+§ 1 Abs. 3
+
+10.02.2015
+
+01.01.2015
+
+geändert
+
+GS 2015.010
+
+§ 16 Abs. 2
+
+10.02.2015
+
+01.01.2015
+
+geändert
+
+GS 2015.010
+
+§ 16 Abs. 3
+
+10.02.2015
+
+01.01.2015
+
+geändert
+
+GS 2015.010
+
+§ 25
+
+10.02.2015
+
+01.01.2015
+
+aufgehoben
+
+GS 2015.010
 
 * Änderungstabellen am Schluss des Erlasses
 
