@@ -1,40 +1,49 @@
 ---
 jurisdiction: "TI"
 number: "173.320"
-title: "Decreto esecutivo sull’indennità di rincaro 2014"
+title: "Decreto esecutivo sull’indennità di rincaro 2015"
 lang: "it"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/105351/it"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/105354/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20134"
 format: "pdf"
 ---
 
 2.5.4.5.1
 Decreto esecutivo
-sull’indennità di rincaro 2014
-(dell’11 dicembre 2013)
+sull’indennità di rincaro 2015
+(del 17 dicembre 2014)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 –
 –
 
-richiamata la Legge 10 giugno 1985 concernente l’adeguamento degli stipendi statali al
-rincaro;
+richiamata la legge concernente l’adeguamento degli stipendi statali al rincaro del 10 giugno
+1985;
 considerati i seguenti dati:
-indice nazionale dei prezzi al consumo di novembre 2010
-in base al quale sono stati adeguati gli stipendi al 1° gennaio 2011 punti 104.2
-indice nazionale dei prezzi al consumo del mese di novembre 2013 punti 103.3
+indice nazionale dei prezzi al consumo di novembre 2010 in base al quale sono stati adeguati
+gli stipendi al 1° gennaio 2011
+punti 104.2
+indice nazionale dei prezzi al consumo del mese di novembre 2014 punti 103.2
 decreta:
 
 Art. 1
-Gli stipendi al 1° gennaio 2014 rimangono invariati rispetto a quelli in vigore dal 1°
-gennaio 2011 e sono stabiliti su base 104.2 punti (tabella dicembre 2005=100) dell’indice
+Gli stipendi al 1° gennaio 2015 rimangono invariati rispetto a quelli in vigore dal
+1° gennaio 2011 e sono stabiliti su base 104.2 punti (tabella dicembre 2005=100) dell’indice
 nazionale dei prezzi al consumo (novembre 2010).
 Classe
 B
 A
 
-Minimo
+Minimo (fr.)
+118’080.–
+fino a
+114’235.–
+fino a
+
+Massimo (fr.)
+166’595.–
+160’539.–
 
 39
 38
@@ -98,12 +107,6 @@ Minimo
 39’595.–
 37’777.–
 
-fino a
-fino a
-
-Massimo
-214’907.–
-187’095.–
 166’595.–
 160’539.–
 154’484.–
@@ -136,19 +139,15 @@ Massimo
 47’646.–
 
 Art. 2
-L’importo annuo dell’indennità per l’economia domestica è fissato a fr. 1’892.40.
-È riservata la modifica dell’art. 13 della Legge sugli stipendi degli impiegati dello Stato e dei
-docenti con effetto al 1° gennaio 2014.
+L’importo annuo dell’assegno per i figli è determinato dalla legge sugli assegni di
+famiglia del 18 dicembre 2008.
 
 Art. 3
-L’importo annuo dell’assegno per i figli è determinato dalla legge cantonale sugli
-assegni di famiglia del 18 dicembre 2008.
-Art. 4
-Le pensioni base dei Magistrati pensionati entrati in carica prima del 1 gennaio 1986, e
+Le pensioni base dei Magistrati pensionati entrati in carica prima del 1° gennaio 1986 e
 dei loro superstiti, quelle dei Consiglieri di Stato pensionati e quelle dei loro coniugi superstiti,
-acquisite al 31 dicembre 2013 rimangono invariate nei limiti stabiliti dall’art. 1.
-Art. 5
+acquisite al 31 dicembre 2014, rimangono invariate nei limiti stabiliti dall’art. 1.
+Art. 4
 Questo decreto viene pubblicato sul Bollettino ufficiale delle leggi e degli atti esecutivi
-ed entra in vigore il 1° gennaio 2014.
+ed entra in vigore il 1° gennaio 2015.
 
-Pubblicato nel BU 2013, 511.
+Pubblicato nel BU 2014, 546.
