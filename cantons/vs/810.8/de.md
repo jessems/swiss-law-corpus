@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "810.8"
 title: "Gesetz über die Organisation des Rettungswesens"
 lang: "de"
-version: "1996-12-01"
-source: "https://www.lexfind.ch/tolv/93520/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/93522/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18595"
 format: "pdf"
 ---
@@ -210,14 +210,14 @@ und das erforderliche Personal für das zuständige Departement vor.
 Die im vorliegenden Kapitel vorgesehenen Subventionierungsbedingungen
 und -modalitäten werden auf dem Verordnungswege präzisiert.
 3
-Die kantonalen Subventionen zu Handen der als gemeinnützig anerkannten
-Unternehmungen und Institutionen, einschliesslich der Sanitätsalarm- und
--einsatzzentrale und der kantonalen Dachorganisation des Rettungswesens,
-beziehen sich nur auf die berücksichtigten Kosten, welche sind:
-a) die im Zusammenhang mit der Planung anfallenden Kosten,
+Die Subventionen der öffentlichen Hand zuhanden der als gemeinnützig
+anerkannten Unternehmungen und Institutionen, einschliesslich der
+Sanitätsalarm- und -einsatzzentrale und der kantonalen Dachorganisation des
+Rettungswesens, beziehen sich nur auf die berücksichtigten Kosten, nämlich:1
+a) die im Zusammenhang mit der Planung anfallenden Kosten;
 b) die in den Investitions- und Betriebsvoranschlägen der subventionierten
-Unternehmungen und Institutionen vorgesehenen und durch das
-zuständige Departement genehmigten Kosten.
+Unternehmungen und Institutionen vorgesehenen und vom zuständigen
+Departement genehmigten Kosten.
 Art. 15
 Fortbildungskosten
 1
@@ -227,11 +227,12 @@ interkantonaler und Bundesebene im Bereich der Fortbildung der Berufsleute
 des Rettungswesens tätigen öffentlichen und privaten Organisationen und
 Institutionen zusammen, und organisiert nach Bedarf Kurse.
 2
-Der Kanton kann, unter Vorbehalt der Beteiligung von Dritten, ganz oder
-teilweise die Fortbildungskosten von berufsmässig oder nicht berufsmässig im
-Rettungswesen tätigen Personen, zu folgenden Bedingungen übernehmen:
+Die öffentliche Hand kann, unter Vorbehalt der Beteiligung von Dritten, die
+Fortbildungskosten von berufsmässig oder nicht berufsmässig im
+Rettungswesen tätigen Personen zu folgenden Bedingungen ganz oder
+teilweise übernehmen:1
 a) Fortbildung, die in Schulen, Kursen oder Programmen absolviert wurde,
-die durch das zuständige Departement anerkannt sind;
+die vom zuständigen Departement anerkannt sind;
 b) Einhaltung der durch die Planung festgelegten jährlichen
 Fortbildungsbedürfnisse sowie Einhaltung der für die Gewährung der
 Subventionen geltenden Modalitäten, die sich namentlich auf die
@@ -246,11 +247,11 @@ Rettungswesen tätigen Personen mitzuwirken.
 -5Art. 16
 Nicht rückerstattbare Kosten
 1
-Der Kanton übernimmt die nicht rückerstattbaren Kosten, die durch von der
-Sanitätsalarm- und -einsatzzentrale angeordnete Rettungsaktionen entstanden
-sind, nachdem das gegen die geretteten Personen oder für sie haftende
-Drittpersonen eingeleitete Betreibungsverfahren gescheitert und nachdem die
-Gesetzgebung über die Sozialfürsorge angewendet worden ist.
+Die öffentliche Hand übernimmt die nicht rückerstattbaren Kosten, die durch
+von der Sanitätsalarm- und -einsatzzentrale angeordnete Rettungsaktionen
+entstanden sind, nachdem das gegen die geretteten Personen oder für sie
+haftende Drittpersonen eingeleitete Betreibungsverfahren gescheitert und
+nachdem die Gesetzgebung über die Sozialfürsorge angewandt worden ist.1
 2
 Der Staatsrat kann der kantonalen Dachorganisation des Rettungswesens die
 administrativen Aufgaben in Bezug auf die nicht rückerstattbaren Kosten
@@ -282,7 +283,7 @@ Rettungswesens.
 Die Beteiligung des Kantons an die Betriebskosten der Sanitätsalarm- und
 -einsatzzentrale und der kantonalen Dachorganisation des Rettungswesens
 wird in der Form eines jährlichen Globalbudgets gewährt.
-Art. 19
+Art. 19 1
 
 Investitionskosten
 der
@@ -290,20 +291,20 @@ als
 gemeinnützig
 anerkannten
 Ambulanzunternehmungen
-Der Kanton kann, unter Vorbehalt der Beteiligung von Dritten, die durch den
-Kauf von Fahrzeugen und der Ausrüstung entstehenden berücksichtigten
-Investitionskosten der im Sinne von Artikel 12 als gemeinnützig anerkannten
-Ambulanzunternehmungen übernehmen.
+Die öffentliche Hand kann, unter Vorbehalt der Beteiligung von Dritten, die
+durch den Kauf von Fahrzeugen und Ausrüstung entstehenden
+berücksichtigten Investitionskosten der im Sinne von Artikel 12 als
+gemeinnützig anerkannten Ambulanzunternehmungen übernehmen.
 Art. 20
 
 Zusätzliche Betriebskosten der als gemeinnützig anerkannten
 Unternehmungen und Institutionen
 1
-Die Beteiligung des Kantons an die zusätzlichen Betriebskosten, die den im
-Sinne des Artikels 12 als gemeinnützig anerkannten Unternehmungen und
-Institutionen aus den auferlegten Bedingungen entstehen, beträgt maximal
-40 Prozent der jährlich durch das zuständige Departement berücksichtigten
-Zusatzkosten.
+Die Beteiligung der öffentlichen Hand an die zusätzlichen Betriebskosten,
+die den im Sinne vom Artikel 12 als gemeinnützig anerkannten
+Unternehmungen und Institutionen aus den auferlegten Bedingungen
+entstehen, beträgt maximal 40 Prozent der jährlich vom zuständigen
+Departement berücksichtigten Zusatzkosten.1
 
 810.8
 -6Der Staatsrat kann für Ambulanzunternehmungen und für andere als
@@ -315,6 +316,31 @@ in der Form eines Globalbudgets der kantonalen Dachorganisation des
 Rettungswesens gewährt, wobei sie die Aufteilung unter den verschiedenen
 als gemeinnützig anerkannten Unternehmungen und Institutionen vornimmt.
 2
+
+Art. 20bis 1
+
+Finanzielle Beteiligung der öffentlichen Hand
+
+1
+
+Die Personal- und Betriebskosten der kantonalen Dachorganisation für
+Rettungswesen und der Zentrale 144 gehen zulasten des Kantons.
+2
+Die Kosten des Dispositivs für das Rettungswesen, namentlich die
+Fortbildungskosten, die nicht rückerstattbaren Kosten, die Investitionskosten
+der als gemeinnützig anerkannten Ambulanzunternehmungen und die
+zusätzlichen
+Betriebskosten
+der
+als
+gemeinnützig
+anerkannten
+Unternehmungen und Institutionen, werden zu 50 Prozent vom Kanton und zu
+50 Prozent von den Gemeinden finanziert.
+3
+Die Finanzierung durch die Gemeinden wird anhand der ständigen
+Wohnbevölkerung und der Übernachtungen im Kanton aufgeteilt, gemäss
+einem Verteilschlüssel, der mittels Verordnung bestimmt wird.
 
 5. Kapitel:
 
@@ -352,7 +378,9 @@ Sanktionen
 Mit einer vom zuständigen Departement ausgesprochenen Busse bis zu 20 000
 Franken wird bestraft, wer gegen die Bestimmungen dieses Gesetzes oder
 seiner Vollzugsbestimmungen handelt, und zwar insbesondere:
-a) jede Person, die ohne Bewilligung eine Unternehmung betreibt, die im
+
+810.8
+-7a) jede Person, die ohne Bewilligung eine Unternehmung betreibt, die im
 Rettungswesen tätig ist;
 b) jede Person, die für eine im Rettungswesen tätige Unternehmung
 verantwortlich ist, die über zu wenig oder nicht genügend ausgebildetes
@@ -368,9 +396,7 @@ Administrativmassnahmen
 1
 Ausser den in Artikel 23 des vorliegenden Gesetzes vorgesehenen
 Sanktionen, kann das zuständige Departement jede Massnahme ergreifen, die
-
-810.8
--7dazu geeignet ist, den rechtswidrigen Zustand zu beseitigen.
+dazu geeignet ist, den rechtswidrigen Zustand zu beseitigen.
 2
 In schweren Fällen kann der Staatsrat einer im Rettungswesen tätigen
 Unternehmung oder Institution die Betriebsbewilligung provisorisch oder
@@ -405,25 +431,43 @@ Der Staatsrat legt auf dem Verordnungswege alle notwendigen
 Übergangsbestimmungen fest, insbesondere die den bestehenden, im
 Rettungswesen tätigen Unternehmungen gewährte Frist zur Anpassung an die
 Anforderungen dieses Gesetzes.
-Art. 29
+
+810.8
+-8Art. 29
 Aufhebung
 Dieses Gesetz hebt alle ihm zuwiderhandelnden Bestimmungen oder
 Vereinbarungen auf, insbesondere:
-- das Bergrettungsreglement vom 30. April 1980 und
-- das Reglement vom 12. Dezember 1980 betreffend den Betrieb offizieller
+a) das Bergrettungsreglement vom 30. April 1980 und
+b) das Reglement vom 12. Dezember 1980 betreffend den Betrieb offizieller
 oder privater Ambulanzdienste.
 Art. 30
 Inkrafttreten
 1
 Das vorliegende Gesetz unterliegt dem fakultativen Referendum.
 2
-Das Datum der Inkraftsetzung wird vom Staatsrat festgesetzt1 .
+Das Datum der Inkraftsetzung wird vom Staatsrat festgesetzt.
 So angenommen in zweiter Lesung im Grossen Rate zu Sitten, den 27. März
 1996.
 Der Präsident des Grossen Rates: Jean-René Fournier
 Die Schriftführer: Herbert Marty, Roland Carron
+Titel und Änderungen
+Gesetz über die Organisation des
+Rettungswesens vom 27. März 1996
 1
+Änderung vom 16. Dezember 2014 (Dekret
+über die Anwendung der Bestimmungen über
+die Ausgaben- und Schuldenbremse im
+Rahmen des Budgets 2015, Ziff. 7)
 
 Powered by TCPDF (www.tcpdf.org)
 
-Inkrafttreten am l. Dezember 1996.
+Veröffentlichung
+
+Inkrafftreten
+01.12.1996
+
+Abl. Nr. 4/2015;
+Abl. Nr. 18/2015;
+Abl. Nr. 50/2015
+
+01.01.2015

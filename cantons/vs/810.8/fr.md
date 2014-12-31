@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "810.8"
 title: "Gesetz über die Organisation des Rettungswesens"
 lang: "fr"
-version: "1996-12-01"
-source: "https://www.lexfind.ch/tolv/93520/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/93522/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18595"
 format: "pdf"
 ---
@@ -22,7 +22,7 @@ sur la proposition du Conseil d'Etat,
 ordonne:
 
 Chapitre 1: Dispositions générales
-Article premier
+Art. 1
 But
 Le but de la présente loi est de promouvoir la qualité et la rapidité des secours
 aux personnes accidentées, malades ou en danger par la coordination, la
@@ -192,10 +192,10 @@ département compétent pour l'application de la présente loi.
 Les conditions et modalités des subventions prévues au présent chapitre sont
 précisées par voie d'ordonnance.
 3
-Les subventions du canton pour les entreprises et institutions reconnues
-d'intérêt public, y compris la centrale d'alarme et d'engagement sanitaire et
-l'organisation cantonale faîtière des secours portent uniquement sur les frais
-retenus, à savoir:
+Les subventions des pouvoirs publics pour les entreprises et institutions
+reconnues d'intérêt public, y compris la centrale d'alarme et d'engagement
+sanitaire et l'organisation faîtière des secours portent uniquement sur les frais
+retenus, à savoir:1
 a) les frais en rapport avec la planification;
 b) les frais prévus dans les budgets d'investissements et d'exploitation des
 entreprises et institutions subventionnées et approuvés par le département
@@ -209,10 +209,10 @@ privés oeuvrant au niveau cantonal, intercantonal ou fédéral dans le domaine
 du perfectionnement des professionnels des secours et au besoin organise des
 cours.
 2
-Le canton peut, sous réserve de la participation de tiers, prendre en charge
-tout ou partie des frais de perfectionnement des personnes qui exercent à titre
-professionnel ou non des activités dans le domaine des secours aux conditions
-suivantes:
+Les pouvoirs publics peuvent, sous réserve de la participation de tiers,
+prendre en charge tout ou partie des frais de perfectionnement des personnes
+qui exercent à titre professionnel ou non des activités dans le domaine des
+secours aux conditions suivantes:1
 a) perfectionnement suivi dans des écoles, des cours ou des programmes
 agréés par le département compétent;
 b) respect des besoins annuels en perfectionnement définis par la
@@ -226,11 +226,11 @@ exerçant des activités dans le domaine des secours.
 Art. 16
 Frais non récupérables
 1
-Le canton prend en charge les frais non récupérables occasionnés par des
-opérations de sauvetage engagées par la centrale d'alarme et d'engagement
-sanitaire après l'échec d'une procédure de recouvrement auprès des personnes
-secourues ou de leurs ayants droit et après application de la législation sur
-l'aide sociale.
+Les pouvoirs publics prennent en charge les frais non récupérables
+occasionnés par des opérations de sauvetage engagées par la centrale d'alarme
+et d'engagement sanitaire après l'échec d'une procédure de recouvrement
+auprès des personnes secourues ou de leurs ayants droit et après application de
+la législation sur l'aide sociale.1
 2
 Le Conseil d'Etat peut déléguer à l'organisation cantonale faîtière des secours
 les tâches administratives relatives aux frais non récupérables.
@@ -265,22 +265,23 @@ secours.
 La participation du canton aux frais de fonctionnement de la centrale
 d'alarme et d'engagement sanitaire et de l'organisation cantonale faîtière des
 secours est octroyée sous la forme d'une enveloppe budgétaire annuelle.
-Art. 19
+Art. 19 1
 
 Frais d'investissements des entreprises d'ambulances reconnues
 d'intérêt public
-Le canton peut prendre en charge, sous réserve de la participation de tiers, les
-frais d'investissements retenus relatifs à l'achat de véhicules et à l'équipement
-des entreprises d'ambulances reconnues d'intérêt public au sens de l'article 12.
+Les pouvoirs publics peuvent prendre en charge, sous réserve de la
+participation de tiers, les frais d'investissements retenus relatifs à l'achat de
+véhicules et à l'équipement des entreprises d'ambulances reconnues d'intérêt
+public au sens de l'article 12.
 Art. 20
 
 Frais d'exploitation supplémentaires des entreprises et institutions
 reconnues d'intérêt public
 1
-La participation du canton aux frais d'exploitation supplémentaires découlant
-des obligations imposées aux entreprises et institutions reconnues d'intérêt
-public au sens de l'article 12 s'élève au maximum au 40% de ces frais
-supplémentaires retenus annuellement par le département compétent.
+La participation des pouvoirs publics aux frais d'exploitation supplémentaires
+découlant des obligations imposées aux entreprises et institutions reconnues
+d'intérêt public au sens de l'article 12 s'élève au maximum au 40 pour cent de
+ces frais supplémentaires retenus annuellement par le département compétent.1
 2
 Le Conseil d'Etat peut prévoir un subventionnement différencié pour les
 entreprises d'ambulances et les autres entreprises ou institutions reconnues
@@ -290,9 +291,26 @@ Les subventions prévues au présent article sont octroyées sous la forme d'une
 enveloppe budgétaire annuelle à l'organisation cantonale faîtière des secours,
 charge à cette dernière de procéder à la répartition entre les différentes
 entreprises ou institutions reconnues d'intérêt public.
+Art. 20bis 1
+1
+
+Participations financières des pouvoirs publics
+
+Les coûts de fonctionnement et de personnel relatifs à l'Organisation
+cantonale faîtière des secours et à la Centrale 144 sont à la charge du canton.
 
 810.8
--6-
+-6Les coûts du dispositif pré-hospitalier, notamment les frais de
+perfectionnement, les frais non récupérables, les frais d'investissement des
+entreprises d'ambulances reconnues d'intérêt public et les frais d'exploitation
+supplémentaires des entreprises et institutions reconnues d'intérêt public sont
+financés à hauteur de 50 pour cent par le canton et à hauteur de 50 pour cent
+par les communes.
+3
+Le financement communal est réparti en fonction de la population résidente
+et des séjours dans le canton (nuitées), selon une clé de répartition fixée par
+voie d'ordonnance.
+2
 
 Chapitre 5: Tarif, assurances
 Art. 21
@@ -335,7 +353,9 @@ exigé;
 d) toute personne convaincue d'un autre manquement professionnel grave;
 e) toute personne qui perturbe, sans motif légitime, une action de secours en
 abusant notamment de la radio ou d'autres moyens de liaison.
-Art. 24
+
+810.8
+-7Art. 24
 Mesures administratives
 1
 En sus des sanctions prévues à l'article 23, le département compétent peut
@@ -349,9 +369,7 @@ qualité des prestations fournies est insuffisante.
 Le Conseil d'Etat peut décider de refuser, réduire, suspendre ou supprimer les
 subventions aux entreprises ou institutions qui n'observent pas les dispositions
 de la présente loi, l'organisation cantonale faîtière des secours entendue.
-
-810.8
--7Art. 25
+Art. 25
 Entreprises et institutions reconnues d'intérêt public
 Le Conseil d'Etat peut retirer le caractère d'intérêt public à une entreprise,
 institution ou organisation qui ne répond plus aux exigences des articles 6 et
@@ -374,18 +392,38 @@ loi.
 Art. 29
 Abrogation
 La présente loi abroge toute disposition ou convention contraire, notamment:
-- le règlement du 30 avril 1980 sur les secours en montagne, et
-- le règlement du 12 décembre 1980 concernant l'exploitation d'ambulance à
+a) le règlement du 30 avril 1980 sur les secours en montagne, et
+b) le règlement du 12 décembre 1980 concernant l'exploitation d'ambulance à
 titre officiel ou privé.
 Art. 30
 Entrée en vigueur
+1
 La présente loi est soumise au référendum facultatif.
-Le Conseil d'Etat fixe la date d'entrée en vigueur1 .
+2
+Le Conseil d'Etat fixe la date d'entrée en vigueur.
 Ainsi adopté en seconds débats en séance du Grand Conseil, à Sion, le 27mars
 1996.
 Le président du Grand Conseil: Jean-René Fournier
 Les secrétaires: Roland Carron, Herbert Marty
+
+810.8
+-8Intitulé et modifications
+
+Publication
+
+Loi sur l'organisation des secours du 27
+mars 1996
 1
-Entrée en vigueur le 1er décembre 1996.
+Modification du 16 décembre 2014 (Décret
+BO No 4/2015; BO
+concernant l'application des dispositions sur le No 18/2015; BO No
+frein aux dépenses et à l'endettement dans le
+50/2015
+cadre du budget 2015, ch. 7)
 
 Powered by TCPDF (www.tcpdf.org)
+
+Entrée en
+vigueur
+01.12.1996
+01.01.2015
