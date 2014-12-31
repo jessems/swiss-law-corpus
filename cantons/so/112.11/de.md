@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "112.11"
 title: "Gesetz über das Kantons- und Gemeindebürgerrecht"
 lang: "de"
-version: "2013-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/112.11/versions/4068/show_as_json"
+version: "2015-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/112.11/versions/4356/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15849"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über das Kantons- und Gemeindebürgerrecht
 
 (Bürgerrechtsgesetz)
 
-Vom 06.06.1993 (Stand 01.01.2013)
+Vom 06.06.1993 (Stand 01.01.2015)
 
 Der Kantonsrat von Solothurn
 
@@ -197,9 +197,13 @@ beschliesst:
 
 <sup>1</sup> Für Ehegatten sowie eingetragene Partner und Partnerinnen, Kinder und Jugendliche gilt § 7 dieses Gesetzes sinngemäss.
 
-###### § 27 Unentgeltlichkeit
+###### § 27 Gebühren\*
 
-<sup>1</sup> Die Entlassung aus dem Kantons- und dem Gemeindebürgerrecht ist kostenlos.
+<sup>1</sup> Wer aus dem Kantonsbürgerrecht entlassen wird, hat eine Gebühr zu bezahlen, welche die Verfahrenskosten deckt. Die Höhe der Gebühr legt der Kantonsrat im Gebührentarif fest.\*
+
+<sup>2</sup> Für die Entlassung aus dem Gemeindebürgerrecht kann die Bürgergemeinde in einem rechtsetzenden Reglement eine Gebühr erheben, welche die Verfahrenskosten deckt.\*
+
+<sup>3</sup> Die Zustellung der Entlassungsurkunde darf nicht von der Entrichtung der Gebühr abhängig gemacht werden.\*
 
 # 5. Feststellungsverfahren
 
@@ -293,6 +297,10 @@ GS 92, 776
 | 04.11.2009 | 01.03.2010 | Titel 7. | geändert | - |
 | 25.01.2012 | 01.01.2013 | § 8 | Sachüberschrift geändert | GS 2012, 8 |
 | 25.01.2012 | 01.01.2013 | § 8 Abs. 1 | geändert | GS 2012, 8 |
+| 04.11.2014 | 01.01.2015 | § 27 | Sachüberschrift geändert | GS 2014, 55 |
+| 04.11.2014 | 01.01.2015 | § 27 Abs. 1 | geändert | GS 2014, 55 |
+| 04.11.2014 | 01.01.2015 | § 27 Abs. 2 | eingefügt | GS 2014, 55 |
+| 04.11.2014 | 01.01.2015 | § 27 Abs. 3 | eingefügt | GS 2014, 55 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -307,6 +315,10 @@ GS 92, 776
 | § 15<sup>bis</sup> | 03.09.2008 | 01.01.2009 | totalrevidiert | - |
 | § 23 | 24.09.2006 | 01.01.2006 | aufgehoben | - |
 | § 26 | 28.06.2006 | 01.01.2006 | totalrevidiert | - |
+| § 27 | 04.11.2014 | 01.01.2015 | Sachüberschrift geändert | GS 2014, 55 |
+| § 27 Abs. 1 | 04.11.2014 | 01.01.2015 | geändert | GS 2014, 55 |
+| § 27 Abs. 2 | 04.11.2014 | 01.01.2015 | eingefügt | GS 2014, 55 |
+| § 27 Abs. 3 | 04.11.2014 | 01.01.2015 | eingefügt | GS 2014, 55 |
 | Titel 6. | 04.11.2009 | 01.03.2010 | eingefügt | - |
 | § 28<sup>bis</sup> | 04.11.2009 | 01.03.2010 | eingefügt | - |
 | § 28<sup>ter</sup> | 04.11.2009 | 01.03.2010 | eingefügt | - |
