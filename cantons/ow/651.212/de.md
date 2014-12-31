@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "651.212"
 title: "Ausführungsbestimmungen über die Fischerei im Eugenisee in Engelberg"
 lang: "de"
-version: "2014-07-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/651.212/versions/874/show_as_json"
+version: "2015-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/651.212/versions/1850/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13240"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>über die Fischerei im Eugenisee in Engelberg
 
-vom 30.03.1999 (Stand 01.07.2014)
+vom 30.03.1999 (Stand 01.01.2015)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -35,7 +35,7 @@ beschliesst:
 
 <sup>2</sup> Eine Person darf je Tag nur ein Patent lösen. \*
 
-<sup>3</sup> Die Patente können persönlich am Vortag und am Tag der Gültigkeit während der Öffnungszeiten am Bahnhof zb in Engelberg sowie bei der Fischereiverwaltung in Sarnen gegen Barzahlung gelöst werden. Diese und allenfalls weitere Ausgabestellen werden jeweils anfangs April im Amtsblatt veröffentlicht. Die Patente für Sonntag und/oder Montag können bereits am Freitag zuvor gelöst werden. \*
+<sup>3</sup> Die Patente können persönlich am Vortag und am Tag der Gültigkeit während der Öffnungszeiten am Bahnhof zb in Engelberg sowie beim Amt für Landwirtschaft und Umwelt in Sarnen gegen Barzahlung gelöst werden. Diese und allenfalls weitere Ausgabestellen werden jeweils anfangs April im Amtsblatt veröffentlicht. Die Patente für Sonntag und/oder Montag können bereits am Freitag zuvor gelöst werden. \*
 
 <sup>4</sup> Berechtigt zum Bezug der Patente sind Erwachsene und Jugendliche ab dem Kalenderjahr, in welchem sie das 10. Altersjahr erreichen. \*
 
@@ -72,7 +72,7 @@ beschliesst:
 
 ###### Art. 6 \* Verbotener Ort und Haftung
 
-<sup>1</sup> Entlang des Eisengeländers der Kantonsstrasse ist das Fischen verboten. Für Schäden, welche die Fischer durch die Werkanlagen erleiden, haften der Kanton und die ewl Kraftwerke AG nicht.
+<sup>1</sup> Entlang des Eisengeländers der Kantonsstrasse ist das Fischen verboten. Für Schäden, welche die Fischer durch die Werkanlagen erleiden, haften der Kanton und die ewl Kraftwerke AG[^3] nicht.
 
 ###### Art. 7 Wasserfahrzeuge
 
@@ -80,7 +80,7 @@ beschliesst:
 
 ###### Art. 8 \* Zufahrt
 
-<sup>1</sup> Die Zufahrt mit Fahrzeugen zum Eugenisee und das Abstellen der Fahrzeuge auf dem Grundstück der ewl Kraftwerke AG und am Seeweg sind verboten.
+<sup>1</sup> Die Zufahrt mit Fahrzeugen zum Eugenisee und das Abstellen der Fahrzeuge auf dem Grundstück der ewl Kraftwerke AG[^4] und am Seeweg sind verboten.
 
 ###### Art. 9 \* Patentgebühren
 
@@ -88,9 +88,9 @@ beschliesst:
 
 ###### Art. 9a \* Patente für Gruppen
 
-<sup>1</sup> Für geführte Gruppen kann die Fischereiverwaltung ein besonderes Patent ausstellen. Die Patentgebühr beträgt Fr. 10.– und berechtigt zum Fang von zwei Fischen.
+<sup>1</sup> Für geführte Gruppen kann das Amt für Landwirtschaft und Umwelt ein besonderes Patent ausstellen. Die Patentgebühr beträgt Fr. 10.– und berechtigt zum Fang von zwei Fischen. \*
 
-<sup>2</sup> Die Fischereiverwaltung kann zeitliche Einschränkungen sowie die Fanggerätschaften und die maximale Gruppengrösse festlegen.
+<sup>2</sup> Das Amt für Landwirtschaft und Umwelt kann zeitliche Einschränkungen sowie die Fanggerätschaften und die maximale Gruppengrösse festlegen. \*
 
 ###### Art. 10 Statistik
 
@@ -100,15 +100,15 @@ beschliesst:
 
 ###### Art. 11 Administrativmassnahmen
 
-<sup>1</sup> Wer die Vorschriften der Fischereigesetzgebung verletzt, dem kann die Fischereiverwaltung das Patent entziehen. In leichten Fällen kann sie eine Verwarnung aussprechen, welche auf dem Patent vermerkt wird. Für den Patententzug wird eine Entscheidgebühr von Fr. 50.– erhoben.
+<sup>1</sup> Wer die Vorschriften der Fischereigesetzgebung verletzt, dem kann das Amt für Landwirtschaft und Umwelt das Patent entziehen. In leichten Fällen kann sie eine Verwarnung aussprechen, welche auf dem Patent vermerkt wird. Für den Patententzug wird eine Entscheidgebühr von Fr. 50.– erhoben. \*
 
 ###### Art. 12 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Mit dem Inkrafttreten dieser Ausführungsbestimmungen werden die Ausführungsbestimmungen über die Fischerei im Eugenisee in Engelberg vom 10. Februar 1998[^3] aufgehoben.
+<sup>1</sup> Mit dem Inkrafttreten dieser Ausführungsbestimmungen werden die Ausführungsbestimmungen über die Fischerei im Eugenisee in Engelberg vom 10. Februar 1998[^5] aufgehoben.
 
 ###### Art. 13 Inkrafttreten
 
-<sup>1</sup> Diese Ausführungsbestimmungen treten, unter Vorbehalt der Genehmigung durch das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation[^4], am 15. April 1999 in Kraft.
+<sup>1</sup> Diese Ausführungsbestimmungen treten, unter Vorbehalt der Genehmigung durch das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation[^6], am 15. April 1999 in Kraft.
 
 **Informationen zum Erlass**
 
@@ -121,6 +121,7 @@ geändert durch
 - Nachtrag vom 31. März 2009, vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK) genehmigt am 28. Mai 2009, in Kraft seit 15. April 2009 (OGS 2009, 17)
 - Nachtrag vom 2. März 2010, vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK) genehmigt am 10. Juni 2010, in Kraft seit 15. April 2010 (OGS 2010, 12)
 - Nachtrag vom 20. Mai 2014, vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK) am 18. Juli 2014 als nicht genehmigungsbedürftig erklärt, in Kraft seit 1. Juli 2014 (OGS 2014, 22)
+- Nachtrag zu den AB über die Fischerei vom 4. November 2014, in Kraft seit 1. Januar 2015 (OGS 2014, 49)
 
 OGS 1999, 71
 
@@ -153,6 +154,10 @@ OGS 1999, 71
 | 02.03.2010 | 15.04.2010 | Art. 4 | totalrevidiert | OGS 2010, 12 |
 | 02.03.2010 | 15.04.2010 | Art. 5 | totalrevidiert | OGS 2010, 12 |
 | 20.05.2014 | 01.07.2014 | Art. 9a | eingefügt | OGS 2014, 22 |
+| 04.11.2014 | 01.01.2015 | Art. 2 Abs. 3 | geändert | OGS 2014, 49 |
+| 04.11.2014 | 01.01.2015 | Art. 9a Abs. 1 | geändert | OGS 2014, 49 |
+| 04.11.2014 | 01.01.2015 | Art. 9a Abs. 2 | geändert | OGS 2014, 49 |
+| 04.11.2014 | 01.01.2015 | Art. 11 Abs. 1 | geändert | OGS 2014, 49 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -164,6 +169,7 @@ OGS 1999, 71
 | Art. 2 Abs. 2 | 02.03.2010 | 15.04.2010 | geändert | OGS 2010, 12 |
 | Art. 2 Abs. 3 | 28.03.2006 | 01.05.2006 | geändert | OGS 2006, 26 |
 | Art. 2 Abs. 3 | 03.02.2010 | 15.04.2010 | geändert | OGS 2010, 12 |
+| Art. 2 Abs. 3 | 04.11.2014 | 01.01.2015 | geändert | OGS 2014, 49 |
 | Art. 2 Abs. 4 | 02.03.2010 | 15.04.2010 | geändert | OGS 2010, 12 |
 | Art. 2 Abs. 5 | 28.03.2006 | 01.05.1006 | geändert | OGS 2006, 26 |
 | Art. 2 Abs. 5 | 02.03.2010 | 15.04.2010 | geändert | OGS 2010, 12 |
@@ -183,8 +189,13 @@ OGS 1999, 71
 | Art. 9 | 09.03.2004 | 01.04.2004 | totalrevidiert | OGS 2004, 27 |
 | Art. 9 | 28.03.2006 | 01.05.2006 | totalrevidiert | OGS 2006, 26 |
 | Art. 9a | 20.05.2014 | 01.07.2014 | eingefügt | OGS 2014, 22 |
+| Art. 9a Abs. 1 | 04.11.2014 | 01.01.2015 | geändert | OGS 2014, 49 |
+| Art. 9a Abs. 2 | 04.11.2014 | 01.01.2015 | geändert | OGS 2014, 49 |
+| Art. 11 Abs. 1 | 04.11.2014 | 01.01.2015 | geändert | OGS 2014, 49 |
 
 [^1]: GDB 651.21
 [^2]: GDB 651.211
-[^3]: OGS 1999, 10
-[^4]: Vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation genehmigt am 31. Mai 1999
+[^3]: heute: Obermatt Kraftwerke AG
+[^4]: heute: Obermatt Kraftwerke AG
+[^5]: OGS 1999, 10
+[^6]: Vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation genehmigt am 31. Mai 1999
