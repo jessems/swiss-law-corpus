@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "721.8"
 title: "Gesetz über die Nutzbarmachung der Wasserkräfte"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/94009/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/94010/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18674"
 format: "pdf"
 ---
@@ -1105,18 +1105,16 @@ Art. 70 2
 
 Fonds pour le rachat d'aménagements hydroélectriques
 
-Le 10 pour cent de toutes les redevances et de l'impôt spécial sur les forces
-hydrauliques perçus par l'Etat est versé à un fonds spécial, rémunéré selon les
-conditions usuelles et géré par le département compétent.
+Abrogé.5
 2
 Ce fonds sera affecté, en application du droit de retour, au rachat
 d'aménagements hydroélectriques ou à l'acquisition de droits de participation
 dans des sociétés exploitant de tels aménagements. Il peut aussi être affecté à
+la réalisation des buts imposés aux Forces Motrices Valaisannes SA par
+l'article 2 de la loi sur les Forces Motrices Valaisannes sous forme de
 
 721.8
-- 20 la réalisation des buts imposés aux Forces Motrices Valaisannes SA par
-l'article 2 de la loi sur les Forces Motrices Valaisannes sous forme de
-contributions financières, de contributions à fonds perdu, de prêts sans intérêts
+- 20 contributions financières, de contributions à fonds perdu, de prêts sans intérêts
 ou de prêts à d'autres conditions favorables.
 3
 Lorsque les ressources ordinaires du fonds ne sont pas suffisantes pour
@@ -1135,11 +1133,7 @@ mise en service de l'usine, un impôt spécial sur les forces hydrauliques égal
 60 pour cent du taux maximum prévu dans la loi fédérale sur l'utilisation des
 forces hydrauliques.
 2
-Le 15 pour cent de 1'impôt spécial brut revenant au canton est versé chaque
-année dans un fonds de financement destiné à l'augmentation du capital social
-des Forces motrices valaisannes (FMV). Ce fonds est à disposition du canton
-et des communes qui pourront l'utiliser proportionnellement à leurs droits
-dans la société organisée selon la présente loi.
+Abrogé.5
 3
 Ce fonds de financement est exempté de tous impôts et est géré par le
 département compétent.
@@ -1172,15 +1166,15 @@ modernisation ne ressortissant pas à l'obligation d'entretien courant sont
 effectués dans le but d'améliorer la qualité ou la quantité d'énergie produite
 dans l'installation de forces hydrauliques, le canton peut, sur demande
 expresse du concessionnaire, prélever durant la période de construction
-
-721.8
-- 21 l'impôt spécial calculé sur la force hydraulique réellement utilisée.
+l'impôt spécial calculé sur la force hydraulique réellement utilisée.
 Art. 74
 Règlement d'exécution cantonal
 Le Conseil d'Etat édicte dans un règlement d'exécution les dispositions
 concernant les modalités du calcul et de la perception des redevances, de
 l'impôt spécial sur les forces hydrauliques, de la taxe de pompage-turbinage
-(en particulier, relativement à la répartition entre les communes ou l'Etat), la
+
+721.8
+- 21 (en particulier, relativement à la répartition entre les communes ou l'Etat), la
 participation communale au fonds pour la correction et l'entretien des cours
 d'eau cantonaux et communaux, le fonds pour le rachat d'aménagements
 hydroélectriques et le fonds cantonal de préfinancement du capital social des
@@ -1229,10 +1223,11 @@ kilowatt.
 2
 Le département compétent, en collaboration avec les communes qui
 disposent de la force, a en tout temps libre accès aux stations et appareils de
+jaugeage. Il peut en particulier exiger du concessionnaire le dépôt des données
+et pièces nécessaires au contrôle de ces indications.
 
 721.8
-- 22 jaugeage. Il peut en particulier exiger du concessionnaire le dépôt des données
-et pièces nécessaires au contrôle de ces indications.
+- 22 -
 
 Chapitre 5: Registre des droits d'eau
 Art. 78
@@ -1283,16 +1278,16 @@ demande d'intéressés, ordonner ou réserver la connexion des réseaux de ligne
 de plusieurs entreprises électriques.
 2
 Les frais qui en résultent sont à la charge des entreprises électriques.
-
-721.8
-- 23 Art. 83
+Art. 83
 
 Obligation de l'entreprise d'alimenter en courant son rayon de
 distribution
 1
 Chaque entreprise jouissant d'un droit exclusif pour la distribution du courant
 électrique est tenue d'alimenter, dans la mesure de ses possibilités et à des
-conditions normales, tous les consommateurs de son rayon.
+
+721.8
+- 23 conditions normales, tous les consommateurs de son rayon.
 2
 Une entreprise électrique n'est pas habilitée à réserver soit à son profit soit en
 faveur d'un tiers le monopole d'installation de travaux intérieurs et de la vente
@@ -1326,9 +1321,10 @@ Chapitre 7: Forces motrices valaisannes
 Art. 87 à 93 2
 Abrogés
 Art. 93bis 2
-1
 
 Garanties de l'Etat
+
+1
 
 En compensation des charges découlant des buts d'intérêt public fixés par
 l'article 2 de la loi sur les Forces Motrices Valaisannes, le canton peut
@@ -1339,20 +1335,20 @@ s'avèrent nécessaires pour assurer l'équilibre financier de la société.
 L'octroi des cautionnements relève de la seule et pleine compétence du
 Grand Conseil.
 
-721.8
-- 24 -
-
 Chapitre 8: Protection juridique et dispositions pénales
 Art. 94
 Protection juridique
 1
 Les décisions prises dans le cadre de la présente loi peuvent être attaquées
 selon le droit administratif en vigueur.
-2
-Les communes ont qualité pour recourir auprès du Tribunal administratif
+
+721.8
+- 24 Les communes ont qualité pour recourir auprès du Tribunal administratif
 cantonal contre les décisions du Conseil d'Etat annulant ou modifiant une
 décision communale. Elles peuvent invoquer comme motifs de recours la
 violation du droit et l'inopportunité de la décision.
+2
+
 Art. 95
 Contestations: a) en général
 En tant qu'elles ne relèvent pas d'une autre autorité en vertu du droit fédéral ou
@@ -1396,16 +1392,16 @@ Lorsque l'infraction a été commise dans la gestion d'une personne morale,
 d'une société en nom collectif ou d'une autre collectivité sans personnalité
 juridique, il est loisible de renoncer à poursuivre les personnes punissables et
 de condamner à leur place au paiement de l'amende la personne morale, la
-
-721.8
-- 25 société en nom collectif ou la collectivité sans personnalité juridique.
+société en nom collectif ou la collectivité sans personnalité juridique.
 3
 Demeure réservé pour l'autorité le droit de:
 a) décider la déchéance de la concession de droits d'eau (art. 52 de la présente
 loi);
 b) ordonner la remise en état conformément aux dispositions légales ou de la
 concession de droits d'eau.
-Art. 100 Procédure et prescription
+
+721.8
+- 25 Art. 100 Procédure et prescription
 1
 Le département compétent réprime les infractions prévues à l'article 99 de la
 présente loi. Sont applicables les dispositions générales de la loi cantonale sur
@@ -1450,16 +1446,16 @@ e) Les articles 3 et 33 à 43 de la loi du 23 janvier 1987 concernant
 l'application de la loi fédérale sur l'aménagement du territoire;
 f) Les articles 4 et 20 à 42 de l'ordonnance du 5 janvier 1983 sur les
 constructions;
-
-721.8
-- 26 g) Les articles 5, 6 et 8 de l'ordonnance du 18 juin 1982 sur l'organisation et
+g) Les articles 5, 6 et 8 de l'ordonnance du 18 juin 1982 sur l'organisation et
 les attributions de la Commission cantonale pour la protection de la nature,
 du paysage et des sites;
 h) Les articles 15, 38 à 49 et 228 à 233 de la loi sur les routes du 3 septembre
 1965;
 i) Les articles premier à 6 du règlement du 18 octobre 1954 concernant
 l'établissement et l'exploitation des téléphériques et skilifts sans concession
-fédérale ainsi que les articles 2 à 6 de l'ordonnance du 5 février 1958
+
+721.8
+- 26 fédérale ainsi que les articles 2 à 6 de l'ordonnance du 5 février 1958
 concernant l'établissement et l'exploitation de téléphériques et téléskis sans
 concession fédérale;
 k) Les articles 1, 2 et 6 de la loi cantonale sur le travail du 16 novembre 1966
@@ -1503,16 +1499,17 @@ Les ouvrages et installations, qui reviennent à la communauté qui dispose de
 la force lors de l'exercice du droit de retour ou par rachat et qui servent à
 l'alimentation en énergie électrique de celle-ci, ne sont pas soumis à l'impôt
 sur les bénéfices en capital.
-
-721.8
-- 27 Seule la réalisation des réserves latentes est soumise à l'impôt sur les
+2
+Seule la réalisation des réserves latentes est soumise à l'impôt sur les
 bénéfices en capital, dans la mesure où ces réserves latentes sont transférées
 par une écriture comptable, par la vente ou l'apport contre rémunération dans
 la fortune d'une association de communes, d'une société de personnes ou de
 capitaux et où ces apports de biens ne sont pas destinés au seul
 approvisionnement en énergie de la communauté qui dispose de la force. Le
 taux de l'impôt est de quatre pour cent pour l'impôt cantonal et de quatre pour
-cent pour l'impôt communal.
+
+721.8
+- 27 cent pour l'impôt communal.
 3
 Les dispositions relatives au remploi (au sens de la législation fiscale en
 vigueur) sont applicables par analogie. Il incombe aux autorités fiscales
@@ -1520,8 +1517,6 @@ cantonales d'appliquer ces prescriptions.
 4
 La procédure de taxation, de réclamation et de recours est réglée par la loi
 fiscale en vigueur.
-2
-
 Art. 104
 
 c) Détermination de la date de mise en service des installations
@@ -1575,6 +1570,11 @@ oevre de la réforme de la pérequation
 financière et de la répartition des tâches entre
 la Confédération, le canton et les communes
 du 15.09.2011
+5
+Modification du 12 mars 2014 (Décret
+concernant la première phase de l'examen des
+tâches et des structures de l'Etat du 12 mars
+2014 (ETS 1), chiff. 9)
 
 Powered by TCPDF (www.tcpdf.org)
 
@@ -1596,3 +1596,8 @@ BO No 38/2011
 
 1.01.2009
 1.01.2012
+
+BO No 15/2014; BO
+41/2014
+
+01.01.2015
