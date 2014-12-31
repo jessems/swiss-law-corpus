@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "268.11"
 title: "Vollziehungsverordnung zum Gesetz über die öffentliche Beurkundung"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/66810/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/66815/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12993"
 format: "pdf"
 ---
@@ -460,6 +460,12 @@ nicht verwendet werden.
 2 Der Stempel enthält das Kantonswappen sowie den Namen, den Vornamen und den Beruf der Urkundsperson sowie
 die Bezeichnung «Urkundsperson des Kantons Nidwalden».
 
+§ 34a
+
+8. elektronische Ausfertigung 19
+
+Die Urkundspersonen sind ermächtigt, die von ihnen errichteten öffentlichen Urkunden zusätzlich elektronisch
+auszufertigen. Der Regierungsrat erlässt die erforderlichen Bestimmungen.
 § 35
 
 Urkundenregister
@@ -536,7 +542,6 @@ Verfahrensvorschriften eingehalten wurden.
 
 1 Wenn eine Urkundspartei erklärt, taub zu sein, hat sie die Urkunde selber zu lesen und darauf unterschriftlich zu
 bestätigen, dass sie die Urkunde gelesen habe und dass diese ihren Willen enthalte.
-
 2 Zusätzlich zur Bescheinigung gemäss § 37 Ziff. 4 hat die Urkundsperson zu bestätigen, dass diese besondern
 Verfahrensvorschriften eingehalten wurden.
 
@@ -626,14 +631,13 @@ Gegenstände von Anfang bis Ende ununterbrochen beigewohnt hat.
 3 Die Urkundsperson ist berechtigt, die Urkunde erst nach Abschluss der Versammlung zu verfassen und sie nach dem
 Einholen der Unterschriften des Versammlungsvorsitzenden und des Protokollführers zu unterzeichnen; verweigern
 Vorsitzender oder Protokollführer ihre Unterschrift, hat die Urkundsperson dies am Schluss der Urkunde unter Angabe
-der ihr allenfalls genannten Gründe festzuhalten.
 
+der ihr allenfalls genannten Gründe festzuhalten.
 § 43
 
 3. weitere gesellschaftsrechtliche Feststellungen
 
 Die öffentliche Urkunde über weitere durch die Gesetzgebung vorgeschriebene gesellschaftsrechtliche Feststellungen
-
 besteht in der Bescheinigung der Urkundsperson, dass die vom Bundesrecht verlangten Anforderungen nach ihren
 Feststellungen oder nach den ihr unterbreiteten Unterlagen erfüllt sind.
 § 44
@@ -719,6 +723,13 @@ Abschrift
 Urkundsperson vorgewiesen oder von ihr selbst hergestellten Schriftstück übereinstimmt.
 2 Bei mehrseitigen Schriftstücken ist die Beglaubigung auf jeder Seite anzubringen.
 
+§ 47a
+
+Elektronische Beglaubigung 19
+
+Die Urkundspersonen sind ermächtigt, die Übereinstimmung der von ihnen erstellen elektronischen Kopien mit den
+Originaldokumenten in Papierform und die Echtheit von Unterschriften elektronisch zu beglaubigen. Der Regierungsrat
+erlässt die erforderlichen Bestimmungen.
 § 48
 
 Überbeglaubigung
@@ -731,9 +742,11 @@ Landschreiber sowie die Landratssekretärin oder der Landratssekretär 14 zustä
 14 einzutragen.
 
 VI.
-§ 49
 
 GEBÜHREN
+
+§ 49
+
 Grundsatz
 
 Die Gebühren richten sich nach den Vorschriften der Verordnung über die Beurkundungsgebühren 5 .
@@ -804,7 +817,6 @@ b) vorsorgliche Einstellung
 
 Die Beurkundungskommission kann in schweren Fällen die Beurkundungsbefugnis für die Dauer des Strafverfahrens
 vorsorglich entziehen.
-
 § 57
 
 c) Disziplinarstrafen
@@ -939,3 +951,8 @@ Fassung gemäss Landratsbeschluss vom 14. Dezember 2011, A 2011, 1769; in Kraft 
 18
 
 Fassung gemäss Landratsbeschluss vom 14. Dezember 2011, A 2011, 1743; A 2012, 558; in Kraft seit 1. Januar 2013
+
+19
+
+Fassung gemäss Landratsbeschluss vom 14. Dezember 2011, A 2011, 1769; A 2014, 2227; in Kraft seit 1. Januar
+2015
