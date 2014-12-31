@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/248"
 title: "Organisationsverordnung vom 20. April 2011 für das Eidgenössische Departement für auswärtige Angelegenheiten (OV-EDA)"
 short: "OV-EDA"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/248/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-248-20130101-de-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/248/20150101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-248-20150101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ für auswärtige Angelegenheiten
 172.211.1
 
 (OV-EDA)
-vom 20. April 2011 (Stand am 1. Januar 2013)
+vom 20. April 2011 (Stand am 1. Januar 2015)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 43 Absatz 2 und 47 Absatz 2 des Regierungs- und
@@ -79,13 +79,12 @@ SR 172.010.1
 
 172.211.1
 
-Bundeskanzlei und eidgenössische Departemente
+Bundesrat und Bundesverwaltung
 
 c.
 
 Es ist zuständig für die humanitäre Hilfe des Bundes und gestaltet in
-Zusammenarbeit mit dem Eidgenössischen Volkswirtschaftsdepartement
-(EVD) die Entwicklungspolitik des Bundes.
+Zusammenarbeit mit dem Eidgenössischen Departement für Wirtschaft, Bildung und Forschung3 die Entwicklungspolitik des Bundes.
 
 d.
 
@@ -137,16 +136,22 @@ Art. 5
 1 Das Generalsekretariat (GS-EDA) übt die Funktionen nach Artikel 42 RVOG aus
 
 und nimmt insbesondere folgende Aufgaben wahr:
-a.
+
+3
 
 2
 
-Es unterstützt den Departementsvorsteher oder die Departementsvorsteherin
-als Mitglied des Bundesrates und als Chef oder Chefin des EDA.
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst.
 
 Organisationsverordnung für das EDA
 
 172.211.1
+
+a.
+
+Es unterstützt den Departementsvorsteher oder die Departementsvorsteherin
+als Mitglied des Bundesrates und als Chef oder Chefin des EDA.
 
 b.
 
@@ -217,9 +222,9 @@ Weisungsbefugnisse gegenüber den Direktorinnen und Direktoren;
 
 172.211.1
 
-Bundeskanzlei und eidgenössische Departemente
+Bundesrat und Bundesverwaltung
 
-d.3 ist zuständig für die Beziehungen zur Europäischen Union und nimmt departementsintern die dazugehörigen Aufsichtsaufgaben und für die Bundesverwaltung die entsprechenden Koordinationsaufgaben wahr.
+d.4 ist zuständig für die Beziehungen zur Europäischen Union und nimmt departementsintern die dazugehörigen Aufsichtsaufgaben und für die Bundesverwaltung die entsprechenden Koordinationsaufgaben wahr.
 3 Das Staatssekretariat:
 
 a.
@@ -272,7 +277,7 @@ sicher.
 
 wahr:
 
-3
+4
 
 4
 
@@ -385,7 +390,7 @@ Sie bearbeitet überdies folgende Aufgabenbereiche:
 3.
 Art. 9
 
-Bundeskanzlei und eidgenössische Departemente
+Bundesrat und Bundesverwaltung
 
 Rechtsfragen der internationalen Sicherheit und Neutralität,
 diplomatisches und konsularisches Recht.
@@ -393,7 +398,7 @@ Direktion für Entwicklung und Zusammenarbeit
 
 1 Die Direktion für Entwicklung und Zusammenarbeit (DEZA) verfolgt die Ziele,
 
-die im Bundesgesetz vom 19. März 19764 über die internationale Entwicklungszusammenarbeit und humanitäre Hilfe und im Bundesgesetz vom 24. März 20065
+die im Bundesgesetz vom 19. März 19765 über die internationale Entwicklungszusammenarbeit und humanitäre Hilfe und im Bundesgesetz vom 24. März 20066
 über die Zusammenarbeit mit den Staaten Osteuropas festgelegt sind.
 2 Zur Verfolgung dieser Ziele erarbeitet sie zusammen mit dem Staatssekretariat für
 Wirtschaft (SECO) und dem EFD die Gesamtkonzeption des schweizerischen Beitrages an die internationale Entwicklungszusammenarbeit.
@@ -403,7 +408,7 @@ Katastrophenhilfe im Ausland.
 4 Sie führt das Kompetenzzentrum Verträge und Beschaffungen für das gesamte
 
 EDA.
-Art. 9a6
+Art. 9a7
 
 Direktion für europäische Angelegenheiten
 
@@ -445,9 +450,9 @@ Direktion für Ressourcen
 
 rum des EDA in Ressourcenfragen. Sie stellt die Ressourcen sicher, steuert sie und
 erbringt die für eine ergebnisorientierte Betriebsführung erforderlichen Dienstleistungen.
-4
 5
 6
+7
 
 6
 
@@ -514,7 +519,7 @@ die Bundesreisezentrale.
 
 im Auftrag des Bundes:
 
-7
+8
 
 a.
 
@@ -526,7 +531,7 @@ Dienstleistungen im Zusammenhang mit dem Vollzug der Weg- und Ausweisung auslän
 
 c.
 
-Dienstleistungen im Zusammenhang mit der Organisation von Konferenzen.7
+Dienstleistungen im Zusammenhang mit der Organisation von Konferenzen.8
 
 Fassung gemäss Ziff. I 3 der V vom 15. Juni 2012 (Neugliederung der Departemente), in
 Kraft seit 1. Jan. 2013 (AS 2012 3631).
@@ -536,7 +541,7 @@ Kraft seit 1. Jan. 2013 (AS 2012 3631).
 172.211.1
 Art. 11
 
-Bundeskanzlei und eidgenössische Departemente
+Bundesrat und Bundesverwaltung
 
 Konsularische Direktion
 
@@ -562,11 +567,8 @@ c.
 
 Sie dient als Schnittstelle und Informationsdrehscheibe zwischen den Auslandvertretungen und den Ansprechpartnern in der Schweiz und im Ausland.
 
-d.
-
-Sie betreut konsularische Schutzfälle sowie Belange der Auslandschweizerinnen und Auslandschweizer; vorbehalten bleibt die Zuständigkeit des
-Eidgenössischen Justiz- und Polizeidepartements im Bereich der Auslandschweizerfürsorge und der internationalen Kindsentführungen.
-
+d.9 Sie betreut konsularische Schutzfälle sowie Belange der Auslandschweizerinnen und Auslandschweizer; vorbehalten bleibt die Zuständigkeit des Eidgenössischen Justiz- und Polizeidepartements im Bereich der internationalen
+Kindsentführungen.
 e.
 
 Sie koordiniert und optimiert die Zusammenarbeit bei der Erbringung konsularischer Dienstleistungen innerhalb des Departements, mit anderen Bundesstellen und kantonalen Gremien sowie mit internationalen Partnern anderer
@@ -588,39 +590,45 @@ ausländischen Behörden und Amtsstellen ermächtigt sind.
 4 Sie erbringen im Rahmen ihrer Zuständigkeit die nötigen konsularischen Dienst-
 
 leistungen.
-5 Sie sind der Politischen Direktion unterstellt; vorbehalten bleiben die Funktionen
 
-der Direktion für Ressourcen nach Artikel 10.
+9
 
 8
+
+Fassung gemäss Ziff. I 1 der V vom 5. Nov. 2014 (Verschiebung des Bereichs «Sozialhilfe für Auslandschweizerinnen und -schweizer» vom EJPD ins EDA), in Kraft seit
+1. Jan. 2015 (AS 2014 3789).
 
 Organisationsverordnung für das EDA
 
 172.211.1
 
+5 Sie sind der Politischen Direktion unterstellt; vorbehalten bleiben die Funktionen
+
+der Direktion für Ressourcen nach Artikel 10.
+
 5. Abschnitt: …
-Art. 138
+Art. 1310
 
 3. Kapitel: Schlussbestimmungen
 Art. 14
 
 Aufhebung bisherigen Rechts
 
-Die Organisationsverordnung vom 29. März 20009 für das Eidgenössische Departement für auswärtige Angelegenheiten wird aufgehoben.
+Die Organisationsverordnung vom 29. März 200011 für das Eidgenössische Departement für auswärtige Angelegenheiten wird aufgehoben.
 Art. 15
 
 Änderung bisherigen Rechts
 
-…10
+…12
 Art. 16
 
 Inkrafttreten
 
 Diese Verordnung tritt am 15. Mai 2011 in Kraft.
 
-8
-9
 10
+11
+12
 
 Aufgehoben durch Ziff. I 3 der V vom 15. Juni 2012 (Neugliederung der Departemente),
 mit Wirkung seit 1. Jan. 2013 (AS 2012 3631).
@@ -633,4 +641,4 @@ Die Änderung kann unter AS 2011 1631 konsultiert werden.
 
 10
 
-Bundeskanzlei und eidgenössische Departemente
+Bundesrat und Bundesverwaltung
