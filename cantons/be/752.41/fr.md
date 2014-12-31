@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "752.41"
 title: "Wassernutzungsgesetz"
 lang: "fr"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/106827/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/106831/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20276"
 format: "pdf"
 ---
@@ -15,11 +15,10 @@ format: "pdf"
 
 Loi
 sur l'utilisation des eaux (LUE)
-du 23.11.1997 (état au 01.08.2011)
+du 23.11.1997 (état au 01.01.2015)
 
 Le Grand Conseil du canton de Berne,
-vu les articles 2, 38 et 75 de la loi fédérale du 22 décembre 1916 sur
-l'utilisation des forces hydrauliques1),
+vu les articles 2, 38 et 75 de la loi fédérale du 22 décembre 1916 sur l'utilisation des forces hydrauliques1),
 sur proposition du Conseil-exécutif,
 arrête:
 
@@ -27,8 +26,7 @@ arrête:
 Art. 1
 Objet
 1
-La présente loi règle l'utilisation durable des eaux publiques et des eaux
-privées ainsi que les tâches du canton en matière de gestion des eaux.
+La présente loi règle l'utilisation durable des eaux publiques et des eaux privées ainsi que les tâches du canton en matière de gestion des eaux.
 Art. 2
 Eaux publiques et eaux privées
 1
@@ -47,8 +45,7 @@ c
 les eaux de surface stagnantes et courantes pérennes ayant formé un lit
 qu'elles empruntent en permanence.
 2
-Les droits privés existants (titre d'acquisition ou exercice d'un droit
-immémorial) portant sur des eaux publiques sont reconnus.
+Les droits privés existants (titre d'acquisition ou exercice d'un droit immémorial) portant sur des eaux publiques sont reconnus.
 3
 
 Sont réputées privées les autres eaux, en particulier les sources qui ne sont
@@ -79,16 +76,12 @@ droits immémoriaux
 Art. 4
 Eaux privées
 1
-L'utilisation des eaux privées et des eaux publiques en vertu de droits
-immémoriaux est régie par les prescriptions du droit civil, sous réserve de
-l'article 5.
+L'utilisation des eaux privées et des eaux publiques en vertu de droits immémoriaux est régie par les prescriptions du droit civil, sous réserve de l'article 5.
 Art. 5
 Assujettissement à autorisation
 1
 Lorsque l'utilisation des eaux privées ou des eaux publiques en vertu de
-droits immémoriaux modifie les caractéristiques physiques, chimiques ou
-biologiques de l'eau, elle requiert une autorisation du service compétent de la
-Direction des travaux publics, des transports et de l'énergie (TTE).
+droits immémoriaux modifie les caractéristiques physiques, chimiques ou biologiques de l'eau, elle requiert une autorisation du service compétent de la Direction des travaux publics, des transports et de l'énergie (TTE).
 2
 
 L'utilisation de la force hydraulique des eaux privées ou des eaux publiques
@@ -121,8 +114,7 @@ Art. 8
 Usage commun accru
 1
 Est réputé usage commun accru le prélèvement d'eau effectué dans les eaux
-de surface à titre temporaire sans installations fixes. Il est soumis à
-l'autorisation de la commune du lieu de prélèvement.
+de surface à titre temporaire sans installations fixes. Il est soumis à l'autorisation de la commune du lieu de prélèvement.
 2
 
 Le Conseil-exécutif édicte les dispositions d'exécution nécessaires.
@@ -167,8 +159,7 @@ d'usage pour une durée maximale de 40 ans.
 Art. 12
 b Renouvellement et modification
 1
-Les dispositions relatives à l'octroi de la concession s'appliquent au
-renouvellement ou à toute modification importante de la concession.
+Les dispositions relatives à l'octroi de la concession s'appliquent au renouvellement ou à toute modification importante de la concession.
 2
 
 Sont en règle générale considérées comme modifications importantes d’une
@@ -189,8 +180,7 @@ c
 l’augmentation de plus de cinq pour cent de la hauteur de chute brute
 concédée, pour les eaux utilisées,
 d
-l’augmentation combinée du débit et de la hauteur de chute brute
-concédés, pour les eaux utilisées,
+l’augmentation combinée du débit et de la hauteur de chute brute concédés, pour les eaux utilisées,
 e
 la modification du mode d’utilisation.
 3
@@ -199,8 +189,7 @@ d’usage l’augmentation de plus de dix pour cent de la capacité de prélève
 concédée. *
 4
 
-La concession pour un droit d'eau d'usage doit être renouvelée en règle
-générale après expiration de sa durée.1)
+La concession pour un droit d'eau d'usage doit être renouvelée en règle générale après expiration de sa durée.1)
 Art. 13
 c Transfert
 1
@@ -218,8 +207,7 @@ aux héritiers.
 Art. 14 *
 Force hydraulique
 1
-La concession de force hydraulique ou d’accumulation par pompage est
-octroyée, lorsque la puissance maximale à partir du générateur
+La concession de force hydraulique ou d’accumulation par pompage est octroyée, lorsque la puissance maximale à partir du générateur
 a
 b
 
@@ -248,8 +236,7 @@ Ancien alinéa 3
 Art. 15
 Eau d'usage
 1
-La concession d'eau d'usage est accordée, lorsque la capacité de
-prélèvement *
+La concession d'eau d'usage est accordée, lorsque la capacité de prélèvement *
 a
 b
 
@@ -282,9 +269,7 @@ de la TTE.
 Art. 17
 1
 L'autorisation d'élaboration d'un projet habilite le ou la bénéficiaire à accéder
-aux biens-fonds désignés dans l'autorisation et à procéder aux travaux et
-recherches nécessaires à l'élaboration du projet d'installation destinée à
-l'utilisation des eaux.
+aux biens-fonds désignés dans l'autorisation et à procéder aux travaux et recherches nécessaires à l'élaboration du projet d'installation destinée à l'utilisation des eaux.
 2
 
 Le service compétent de la TTE délivre l'autorisation d'élaboration d'un projet.
@@ -304,8 +289,7 @@ dans l'utilisation ou l'exploitation de leurs biens-fonds.
 4
 
 L'autorisation d'élaboration d'un projet est accordée pour une durée limitée
-comprise entre deux et cinq ans selon l'étendue du projet. Dans des cas
-dûment motivés, elle peut être prolongée au maximum pour la même durée.
+comprise entre deux et cinq ans selon l'étendue du projet. Dans des cas dûment motivés, elle peut être prolongée au maximum pour la même durée.
 
 4.2 Autres procédures
 Art. 18
@@ -316,8 +300,7 @@ réputée autorité directrice pour les procédures auxquelles s'applique la loi
 coordination.
 2
 
-La procédure est régie par les dispositions de la loi sur la procédure et la
-juridiction administratives.
+La procédure est régie par les dispositions de la loi sur la procédure et la juri diction administratives.
 3
 
 La direction de la procédure incombe dans tous les cas au service compétent
@@ -329,8 +312,7 @@ est octroyé par le service compétent de la TTE.
 Art. 19
 Procédure en deux étapes a Installations soumises à EIE
 1
-Les usines hydroélectriques qui sont soumises à étude d'impact sur
-l'environnement (EIE) font l'objet d'une procédure en deux étapes.
+Les usines hydroélectriques qui sont soumises à étude d'impact sur l'environnement (EIE) font l'objet d'une procédure en deux étapes.
 2
 
 Au cours de la première étape, l'autorité concédante statue dans l'acte de
@@ -348,8 +330,7 @@ dans sa décision les autres éléments, conditions et charges nécessaires.
 Art. 20
 b Installations non soumises à EIE
 1
-Après avoir entendu les requérants, l'autorité compétente peut également
-ordonner l'application d'une procédure en deux étapes à des installations non
+Après avoir entendu les requérants, l'autorité compétente peut également ordonner l'application d'une procédure en deux étapes à des installations non
 soumises à étude d'impact, si elle le juge opportun. Cette décision n'affecte pas
 la compétence.
 
@@ -390,14 +371,12 @@ Art. 23
 Exploitation
 1
 Les installations destinées à l'utilisation des eaux doivent être exploitées
-conformément aux dispositions de la concession ou de l'autorisation
-d'utilisation et maintenues en parfait état de fonctionnement.
+conformément aux dispositions de la concession ou de l'autorisation d'utilisation et maintenues en parfait état de fonctionnement.
 Art. 24
 Responsabilité
 1
 Les ayants droit répondent de tous les dommages causés par la construction
-ou l'exploitation des installations destinées à l'utilisation des eaux,
-conformément aux dispositions du droit civil.
+ou l'exploitation des installations destinées à l'utilisation des eaux, conformément aux dispositions du droit civil.
 Art. 25
 Règlement d'utilisation et obligation de créer une corporation
 1
@@ -431,8 +410,7 @@ potable.
 Art. 27
 Régénération
 1
-Le canton peut subventionner la régénération des eaux dans la limite des
-crédits budgétaires.
+Le canton peut subventionner la régénération des eaux dans la limite des crédits budgétaires.
 
 6 Extinction du droit d'utilisation
 Art. 28
@@ -487,8 +465,7 @@ b
 les équipements électriques des installations moyennant une indemnité
 calculée d'après leur durée d'utilisation et leur état.
 2
-Les ayants droit sont tenus de maintenir en état de fonctionnement les
-installations et équipements qui font l'objet d'un droit de retour au canton.
+Les ayants droit sont tenus de maintenir en état de fonctionnement les installations et équipements qui font l'objet d'un droit de retour au canton.
 3
 
 Si le canton veut faire valoir le droit de retour, l'autorité concédante le signifie
@@ -501,14 +478,12 @@ Art. 32
 Fourniture d'une sûreté
 a par la personne requérante
 1
-Le service compétent de la TTE peut exiger une sûreté de la personne
-requérante pour
+Le service compétent de la TTE peut exiger une sûreté de la personne requérante pour
 a
 b
 
 les frais liés à l'examen de la demande et à la décision;
-la couverture des dommages causés par les travaux d'élaboration du
-projet aux propriétaires fonciers touchés.
+la couverture des dommages causés par les travaux d'élaboration du projet aux propriétaires fonciers touchés.
 2
 L'affectation et la restitution de la sûreté sont réglées dans la concession ou
 dans l'autorisation d'utilisation.
@@ -535,8 +510,7 @@ d'eau dans son état initial.
 Art. 34
 Redevance unique de concession
 1
-Une redevance unique est due pour l'octroi, la modification ou le
-renouvellement d'une concession.
+Une redevance unique est due pour l'octroi, la modification ou le renouvellement d'une concession.
 2
 
 La redevance de concession due pour des droits d'eau d'usage n'excède pas
@@ -549,8 +523,7 @@ pour l'accumulation par pompage n'excède pas le sextuple du taux de la taxe
 d'eau annuelle ou de la redevance annuelle de pompage.
 4
 
-Aucune redevance n'est due pour les usines hydroélectriques dont la
-puissance brute moyenne n’excède pas un mégawatt. *
+Aucune redevance n'est due pour les usines hydroélectriques dont la puissance brute moyenne n’excède pas un mégawatt. *
 Art. 35 *
 
 Taxe d'eau annuelle
@@ -562,16 +535,31 @@ annuelle est due pour l'utilisation de la force hydraulique. *
 
 Cette taxe *
 
-a
+a*
 
-varie par progression linéaire entre 0 et 100 pour cent du taux maximal
-par kilowatt de puissance brute moyenne au sens du droit fédéral, pour
-une puissance brute moyenne comprise entre un et deux mégawatts;
-b
-s'élève à 100 pour cent du taux maximal par kilowatt de puissance brute
-moyenne au sens du droit fédéral, pour une puissance brute moyenne
-supérieure à deux mégawatts.
+b*
+
+c*
+
+varie par progression linéaire, pour une puissance brute moyenne comprise entre un et deux mégawatts, entre 0 et 100 pour cent du taux maximal par kilowatt de puissance brute moyenne au sens du droit fédéral
+pour les installations subventionnées par la RPC, et de zéro franc à dix
+francs de moins que le taux maximal par kilowatt de puissance brute
+moyenne au sens du droit fédéral pour les installations non subventionnées par la RPC;
+s'élève, pour une puissance brute moyenne supérieure à deux et allant
+jusqu'à dix mégawatts, à 100 pour cent du taux maximal par kilowatt de
+puissance brute moyenne au sens du droit fédéral pour les installations
+subventionnées par la RPC, et à dix francs de moins que le taux maximal
+par kilowatt de puissance brute moyenne au sens du droit fédéral pour les
+installations non subventionnées par la RPC;
+s'élève à dix francs de moins que le taux maximal par kilowatt de puissance brute moyenne au sens du droit fédéral, pour une puissance brute
+moyenne supérieure à dix mégawatts.
+
+11
+
+752.41
+
 3
+
 Une redevance de pompage annuelle est due pour l'utilisation de l'eau à des
 fins d'accumulation par pompage permettant d'utiliser plusieurs fois la hauteur
 de chute. Cette redevance s'élève à quatre francs maximum par kilowatt de
@@ -579,19 +567,13 @@ puissance de pompage installée.
 4
 
 En vertu de la législation fédérale sur l'utilisation des forces hydrauliques, les
-impôts spéciaux portés en compte sont déduits de la taxe d'eau et de la
-redevance de pompage.
+impôts spéciaux portés en compte sont déduits de la taxe d'eau et de la redevance de pompage.
 Art. 36
 b Eau d'usage
 1
 Une taxe d'eau annuelle est due pour un droit d'eau d'usage. Elle s'élève au
 maximum à 15 francs par litre par minute concédé à huit centimes par mètre
 cube d'eau prélevée. *
-
-11
-
-752.41
-
 2
 
 Pour l'utilisation de l'eau pour le rejet de chaleur, la taxe d'eau s'élève à cinq
@@ -610,14 +592,12 @@ Art. 36a
 Fonds pour la régénération des eaux *
 1
 Le canton gère un financement spécial pour la régénération des eaux et le
-versement d'indemnités. Faute d'autres moyens financiers disponibles, le
-canton peut subventionner ou financer des mesures
+versement d'indemnités. Faute d'autres moyens financiers disponibles, le canton peut subventionner ou financer des mesures
 a
 b
 
 de régénération dans le domaine des eaux publiques;
-de protection, de conservation et de mise en valeur des paysages
-auxquels l'utilisation des eaux porte atteinte;
+de protection, de conservation et de mise en valeur des paysages auxquels l'utilisation des eaux porte atteinte;
 c
 d'acquisition de droits réels dans le cadre de mesures au sens des lettres
 a et b.
@@ -629,62 +609,50 @@ perçue sur les redevances au sens du 3e alinéa et due par les redevables. *
 Le financement spécial est alimenté par les redevances de concession
 uniques et annuelles perçues pour l'utilisation de la force hydraulique, à raison
 de 10 pour cent de leur produit annuel.2)
+1)
+2)
+
+Ancien alinéa 3
+Ancien alinéa 2
+
+752.41
 4
+
+12
 
 Les avoirs du fonds portent des intérêts qui lui sont acquis. *
 
 5
 
-Le financement spécial est administré par le service compétent de la
-Direction de l'économie publique.3)
+Le financement spécial est administré par le service compétent de la Direction de l'économie publique.1)
 6
 
 Tous les frais occasionnés par le financement spécial sont portés à la charge
-de celui-ci.4)
+de celui-ci.2)
 7
 
-1)
-2)
-3)
-4)
-5)
-
-Les modalités de détail sont fixées par voie de décret. 5)
-
-Ancien alinéa 3
-Ancien alinéa 2
-Anciens alinéas 3 à 5
-Anciens alinéas 3 à 5
-Anciens alinéas 3 à 5
-
-752.41
-
-12
+Les modalités de détail sont fixées par voie de décret. 3)
 
 Art. 37
 Affectation des redevances
 1
 Les redevances uniques et les redevances périodiques qui sont perçues sur
 l'utilisation des eaux publiques à des fins d'alimentation en eau potable sont
-versées à un financement spécial au sens de l'article 10 de la loi du 10
-novembre 1987 sur les finances5).
+versées à un financement spécial au sens de l'article 10 de la loi du 10 novembre 1987 sur les finances4).
 2
 
 Les subventions cantonales à des installations d'alimentation en eau au sens
-de l'article 5 de la loi du 11 novembre 1996 sur l'alimentation en eau 6) sont
-exclusivement portées au débit de ce financement spécial.
+de l'article 5 de la loi du 11 novembre 1996 sur l'alimentation en eau 5) sont exclusivement portées au débit de ce financement spécial.
 Art. 38
 Dispositions d'exécution
 1
-Le Grand Conseil règle les modalités de perception et les taux des
-redevances par voie de décret.
+Le Grand Conseil règle les modalités de perception et les taux des redevances par voie de décret.
 
 8 Tâches en matière de gestion des ressources en eau
 Art. 39
 Réseau de mesure hydrométrique
 1
-Le service compétent de la TTE établit et exploite le réseau de mesure
-hydrométrique cantonal, qui englobe en particulier
+Le service compétent de la TTE établit et exploite le réseau de mesure hydrométrique cantonal, qui englobe en particulier
 a
 b
 c
@@ -698,8 +666,23 @@ les débits de dotation et
 e
 des stations pluviométriques.
 2
-Le service compétent de la TTE travaille en collaboration avec la
-Confédération et les cantons voisins.
+Le service compétent de la TTE travaille en collaboration avec la Confédération et les cantons voisins.
+1)
+2)
+3)
+4)
+5)
+
+Anciens alinéas 3 à 5
+Anciens alinéas 3 à 5
+Anciens alinéas 3 à 5
+Abrogée par L du 26.3.2002 sur le pilotage des finances et des prestations (LFP); RSB 620.0
+RSB 752.32
+
+13
+
+752.41
+
 Art. 40
 Schémas d'utilisation et de protection
 1
@@ -708,28 +691,14 @@ une utilisation rationnelle ainsi qu'à une protection qualitative et quantitati
 des eaux superficielles et souterraines.
 2
 
-Quiconque détient des documents utiles est tenu d'en garantir l'accès au
-service compétent de la TTE. Le secret commercial est garanti.
-
-5)
-6)
-
-Abrogée par L du 26.3.2002 sur le pilotage des finances et des prestations (LFP); RSB 620.0
-RSB 752.32
-
-13
-
-752.41
-
+Quiconque détient des documents utiles est tenu d'en garantir l'accès au service compétent de la TTE. Le secret commercial est garanti.
 Art. 41
 Système d'information sur la gestion des ressources en eau
 1
-Le canton établit et gère un système d'information sur la gestion des
-ressources en eau.
+Le canton établit et gère un système d'information sur la gestion des ressources en eau.
 2
 
-Dans le champ d'application de la présente loi, ce système contient des
-informations sur
+Dans le champ d'application de la présente loi, ce système contient des informations sur
 a
 b
 c
@@ -749,8 +718,7 @@ la carte de protection des eaux.
 Art. 42
 Actes punissables
 1
-Sera punie d’une amende jusqu’à concurrence de 40 000 francs toute
-personne qui aura intentionnellement *
+Sera punie d’une amende jusqu’à concurrence de 40 000 francs toute personne qui aura intentionnellement *
 a*
 
 accompli des actes au sens de l’article 17, alinéa 1, sans autorisation
@@ -765,6 +733,11 @@ la présente loi.
 2
 Si l'acte punissable a été commis par négligence, l'auteur sera puni d'une
 amende jusqu'à concurrence de 20 000 francs.
+
+752.41
+
+14
+
 Art. 43
 
 Infractions commises en qualité d'organe, de représentant ou de
@@ -773,22 +746,14 @@ représentante ou de partie à un contrat
 Quiconque commet une infraction en qualité d'organe d'une personne morale,
 de représentant ou de représentante de tiers ou de partie à un contrat engage
 sa propre responsabilité pénale.
-
-752.41
-
-14
-
 2
 
 Les organes d'une personne morale ou les personnes représentées qui, en
 violation d'un devoir légal, manquent intentionnellement ou par négligence à
-leur obligation de prévenir une infraction au sens de l'article 42 ou d'en
-supprimer les effets sont soumis aux mêmes dispositions pénales que l'auteur
-de l'infraction.
+leur obligation de prévenir une infraction au sens de l'article 42 ou d'en supprimer les effets sont soumis aux mêmes dispositions pénales que l'auteur de l'infraction.
 3
 
-La personne morale ou la société en nom collectif ou en commandite
-répondent, solidairement avec l'auteur de l'infraction, des amendes prononcées
+La personne morale ou la société en nom collectif ou en commandite répondent, solidairement avec l'auteur de l'infraction, des amendes prononcées
 en vertu des alinéas 1 et 2. Elles peuvent exercer les droits de partie dans la
 procédure pénale.
 
@@ -797,8 +762,7 @@ Art. 44
 Compétences
 1
 Les litiges survenant entre le canton et les ayants droit, ou entre ayants droit,
-au sujet de droits et d'obligations découlant du rapport de droit établi pour
-l'utilisation des eaux sont tranchés par les autorités de justice administrative.
+au sujet de droits et d'obligations découlant du rapport de droit établi pour l'utilisation des eaux sont tranchés par les autorités de justice administrative.
 2
 
 En cas de litige concernant le caractère public ou privé de l'eau au sens de la
@@ -806,13 +770,11 @@ présente loi, le service compétent de la TTE rend une décision de constatatio
 Art. 45
 Expropriation
 1
-La législation cantonale sur l'expropriation est applicable aux demandes
-d'indemnisation au titre d'une expropriation formelle ou matérielle fondée sur la
+La législation cantonale sur l'expropriation est applicable aux demandes d'indemnisation au titre d'une expropriation formelle ou matérielle fondée sur la
 présente loi.
 2
 
-S'il est l'autorité concédante, le Grand Conseil statue sur le droit
-d'expropriation. Le Conseil-exécutif est compétent dans les autres cas.
+S'il est l'autorité concédante, le Grand Conseil statue sur le droit d'expropriation. Le Conseil-exécutif est compétent dans les autres cas.
 Art. 46 *
 Voies de recours
 1
@@ -821,8 +783,11 @@ conformément aux dispositions de la loi de coordination, de la législation sur
 les constructions et de la loi sur la procédure et la juridiction administratives.
 2
 
-Les décisions du Grand Conseil sont susceptibles de recours de droit
-administratif.
+Les décisions du Grand Conseil sont susceptibles de recours de droit administratif.
+
+15
+
+752.41
 
 10 Dispositions transitoires et finales
 Art. 47
@@ -830,11 +795,6 @@ Disposition transitoire
 1
 Les concessions, autorisations et droits privés existants ne sont pas touchés
 par la présente loi quant à leur existence et leur étendue.
-
-15
-
-752.41
-
 2
 
 Les obligations d'adaptation et de mise en conformité prévues par la loi sont
@@ -857,8 +817,7 @@ Les textes législatifs suivants sont abrogés:
 2.
 
 la loi du 3 décembre 1950 sur l'utilisation des eaux (LUE),
-l'ordonnance du 30 novembre 1951 portant exécution de la loi du 3
-décembre 1950 sur l'utilisation des eaux.
+l'ordonnance du 30 novembre 1951 portant exécution de la loi du 3 décembre 1950 sur l'utilisation des eaux.
 
 Art. 50
 Entrée en vigueur
@@ -872,16 +831,12 @@ janvier 2001.
 T2 Dispositions transitoires de la modification du 25.01.2011 *
 Art. T2-1 *
 1
-L'article 12, alinéas 2 et 3, l'article 14, alinéa 2 et l'article 15, alinéa 3
-s'appliquent aux concessions existantes même si celles-ci comportent des
-dispositions divergentes relatives à leur modification.
+L'article 12, alinéas 2 et 3, l'article 14, alinéa 2 et l'article 15, alinéa 3 s'appliquent aux concessions existantes même si celles-ci comportent des dispositions divergentes relatives à leur modification.
 2
 
-Les dispositions sur les compétences relatives aux modifications peu
-importantes apportées aux concessions au sens de l'article 14, alinéa 2 et de
-l'article 15, alinéa 3 s'appliquent aux demandes de concessions en suspens à
-l'entrée en vigueur de la présente modification.
-
+Les dispositions sur les compétences relatives aux modifications peu importantes apportées aux concessions au sens de l'article 14, alinéa 2 et de l'article
+15, alinéa 3 s'appliquent aux demandes de concessions en suspens à l'entrée
+en vigueur de la présente modification.
 1)
 2)
 
@@ -894,12 +849,8 @@ Abrogée par L cantonale du 15.5.2011 sur l'énergie (LCEn); RSB 741.1
 
 3
 
-S'agissant des concessions d'utilisation de l'eau pour le rejet de chaleur
-octroyées avant l'entrée en vigueur de la présente modification, la taxe d'eau
-annuelle s'élève au maximum par kilowatt concédé à dix francs et à 0,2
-centime au maximum par kilowatt-heure d'énergie thermique rejetée, jusqu'au
-remplacement de l'installation de refroidissement ou au plus tard jusqu'au
-renouvellement de la concession.
+S'agissant des concessions d'utilisation de l'eau pour le rejet de chaleur octroyées avant l'entrée en vigueur de la présente modification, la taxe d'eau annuelle s'élève au maximum par kilowatt concédé à dix francs et à 0,2 centime
+au maximum par kilowatt-heure d'énergie thermique rejetée, jusqu'au remplacement de l'installation de refroidissement ou au plus tard jusqu'au renouvellement de la concession.
 
 Berne, le 11 novembre 1996
 
@@ -946,9 +897,11 @@ Décision
 25.01.2011
 25.01.2011
 25.01.2011
+07.09.2016
+07.09.2016
+07.09.2016
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.1998
 01.01.2003
 01.01.2003
@@ -979,6 +932,9 @@ vigueur
 01.08.2011
 01.08.2011
 01.08.2011
+01.01.2015
+01.01.2015
+01.01.2015
 
 Elément
 
@@ -1016,6 +972,9 @@ Art. 36 al. 2
 Art. 42 al. 1, a
 Titre T2
 Art. T2-1
+Art. 35 al. 2, a
+Art. 35 al. 2, b
+Art. 35 al. 2, c
 
 première version
 modifié
@@ -1046,6 +1005,9 @@ modifié
 modifié
 modifié
 introduit
+introduit
+modifié
+modifié
 introduit
 
 97-139
@@ -1078,6 +1040,9 @@ introduit
 11-47
 11-47
 11-47
+17-015
+17-015
+17-015
 
 752.41
 
@@ -1103,6 +1068,9 @@ Art. 34 al. 4
 Art. 35
 Art. 35 al. 1
 Art. 35 al. 2
+Art. 35 al. 2, a
+Art. 35 al. 2, b
+Art. 35 al. 2, c
 Art. 36 al. 1
 Art. 36 al. 1
 Art. 36 al. 2
@@ -1134,6 +1102,9 @@ Art. T2-1
 22.09.2002
 25.01.2011
 25.01.2011
+07.09.2016
+07.09.2016
+07.09.2016
 22.09.2002
 25.01.2011
 22.09.2002
@@ -1150,8 +1121,7 @@ Art. T2-1
 25.01.2011
 25.01.2011
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.1998
 01.08.2011
 01.08.2011
@@ -1167,6 +1137,9 @@ vigueur
 01.01.2003
 01.08.2011
 01.08.2011
+01.01.2015
+01.01.2015
+01.01.2015
 01.01.2003
 01.08.2011
 01.01.2003
@@ -1204,6 +1177,9 @@ modifié
 modifié
 modifié
 modifié
+introduit
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -1233,6 +1209,9 @@ introduit
 03-37
 11-47
 11-47
+17-015
+17-015
+17-015
 03-37
 11-47
 03-37
