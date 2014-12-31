@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/389"
 title: "Verordnung vom 21. Mai 2008 über Geoinformation (Geoinformationsverordnung, GeoIV)"
 short: "GeoIV"
 lang: "de"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-389-20140101-de-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20150101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-389-20150101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 510.620
 
 (Geoinformationsverordnung, GeoIV)
-vom 21. Mai 2008 (Stand am 1. Januar 2014)
+vom 21. Mai 2008 (Stand am 1. Januar 2015)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 3 Absatz 2, 5, 6, 9 Absatz 2, 12 Absatz 2, 13 Absätze 1–4,
@@ -73,7 +73,7 @@ seit 1. Jan. 2012 (AS 2011 4659).
 
 510.620
 
-Organisation und Verwaltung
+Militärische Organisation und Verwaltung
 
 e.
 
@@ -218,7 +218,7 @@ entsprechen.
 
 510.620
 
-Organisation und Verwaltung
+Militärische Organisation und Verwaltung
 
 2 Das Bundesamt für Landestopografie legt die allgemeine Beschreibungssprache
 
@@ -371,7 +371,7 @@ SR 152.1
 
 510.620
 
-Organisation und Verwaltung
+Militärische Organisation und Verwaltung
 
 7. Abschnitt: Geometadaten
 Art. 17
@@ -534,7 +534,7 @@ die Nutzerin oder der Nutzer registriert ist;
 
 510.620
 
-Organisation und Verwaltung
+Militärische Organisation und Verwaltung
 
 c.
 
@@ -677,7 +677,7 @@ macht.
 
 510.620
 
-Organisation und Verwaltung
+Militärische Organisation und Verwaltung
 
 2 Das Bundesamt für Landestopografie kann für diese Geodienste Vorschriften über
 
@@ -831,7 +831,7 @@ Fassung gemäss Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010
 
 510.620
 
-Organisation und Verwaltung
+Militärische Organisation und Verwaltung
 
 2 Er gilt nicht für den Austausch unter Behörden nach Artikel 14 GeoIG und für die
 
@@ -1009,7 +1009,7 @@ Eingefügt durch Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010
 
 510.620
 
-Organisation und Verwaltung
+Militärische Organisation und Verwaltung
 
 2 Für den Wiederverkauf von Verlagsprodukten wird ein Umsatzrabatt aufgrund des
 
@@ -1185,7 +1185,7 @@ Eingefügt durch Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010
 
 510.620
 
-Organisation und Verwaltung
+Militärische Organisation und Verwaltung
 
 1bis Von einer Gebühr befreit ist die Nutzung von Daten der kartografischen Landesvermessung, die:
 
@@ -1334,7 +1334,7 @@ Eingefügt durch Anhang Ziff. 2 der V vom 2. Sept. 2009 über den Kataster der �
 
 510.620
 
-Organisation und Verwaltung
+Militärische Organisation und Verwaltung
 
 a.
 
@@ -1495,9 +1495,10 @@ Zugangsberechtigungsstufe
 
 Katalog der Geobasisdaten des Bundesrechts
 
-Fasung gemäss Ziff. II der V vom 28. März 2012 (AS 2012 1791). Bereinigt gemäss
-Fassung gemäss Ziff. II 2 der V vom 27. Juni 2012 (AS 2012 3683 4169) und Art. 30
-Ziff. 2 der V vom 23. Okt. 2013 über Informationssysteme im Bereich der Landwirtschaft, in Kraft seit 1. Jan. 2014 (AS 2013 4009).
+Fasung gemäss Ziff. II der V vom 28. März 2012 (AS 2012 1791). Bereinigt gemäss Ziff.
+II 2 der V vom 27. Juni 2012 (AS 2012 3683 4169), Art. 30 Ziff. 2 der V vom 23. Okt.
+2013 über Informationssysteme im Bereich der Landwirtschaft (AS 2013 4009) und Anhang Ziff. II 2 der V vom 29. Okt. 2014 über den Schutz der Kulturgüter bei bewaffneten
+Konfikten, bei Katastrophen und in Notlagen, in Kraft seit 1. Jan. 2015 (AS 2014 3555).
 
 19
 
@@ -1704,7 +1705,7 @@ Bezeichnung
 
 Zugangsberechtigungsstufe
 
-Organisation und Verwaltung
+Militärische Organisation und Verwaltung
 
 510.620
 
@@ -2082,7 +2083,7 @@ Bezeichnung
 
 Zugangsberechtigungsstufe
 
-Organisation und Verwaltung
+Militärische Organisation und Verwaltung
 
 36
 
@@ -2337,7 +2338,7 @@ Art. 29 ff.
 SR 211.432.2
 Art. 6
 SR 746.1 Art. 1
-SR 520.31 Art. 3
+SR 520.31 Art. 2
 
 Kantone
 [V+D]
@@ -2477,10 +2478,8 @@ Einteilungen
 Rohrleitungen
 (amtliche Vermessung)
 
-Schweizerisches
-Inventar der Kulturgüter
-von nationaler (und
-regionaler) Bedeutung
+Kulturgüterschutzinventar
+mit Objekten von nationaler Bedeutung
 Inventar Trinkwasserversorgung in Notlagen
 
 24
@@ -2495,7 +2494,7 @@ Bezeichnung
 
 Zugangsberechtigungsstufe
 
-Organisation und Verwaltung
+Militärische Organisation und Verwaltung
 
 510.620
 
@@ -2679,7 +2678,7 @@ A
 
 510.620
 
-Organisation und Verwaltung
+Militärische Organisation und Verwaltung
 
 Kantone
 [BAFU]
@@ -3066,7 +3065,7 @@ B
 
 510.620
 
-Organisation und Verwaltung
+Militärische Organisation und Verwaltung
 
 Kantone
 [BAFU]
@@ -3452,43 +3451,16 @@ X
 
 510.620
 
+Kantone
+[BAFU]
+
+A
+
 Grundwasseraustritte,
 -fassungen und
 -anreicherungsanlagen
 Lärmbelastungskataster
 für Nationalstrassen
-
-Lärmbelastungskataster
-für Haupt- und übrige
-Strassen
-Lärmempfindlichkeitsstufen (in Nutzungszonen)
-Verzeichnis der bewilligten Freisetzungsversuche
-Landwirtschaftlicher
-Produktionskataster
-Register Ursprungsbezeichnungen (GUB) und
-geografische Angaben
-(GGA)
-Rebbaukataster
-
-Hanglagen
-
-30
-
-B
-A
-
-SR 721.80
-Art. 29a
-SR 814.20 Art. 82
-SR 814.201
-Art. 36, 40
-SR 814.201
-Art. 30
-
-Kantone
-[BAFU]
-
-A
 
 Kantone
 [BAFU]
@@ -3536,9 +3508,30 @@ Art. 178 Abs. 5
 SR 910.13
 Art. 43, 45
 
+Lärmbelastungskataster
+für Militärflugplätze
+Lärmbelastungskataster
+für Haupt- und übrige
+Strassen
+Lärmempfindlichkeitsstufen (in Nutzungszonen)
+Verzeichnis der bewilligten Freisetzungsversuche
+Landwirtschaftlicher
+Produktionskataster
+Register Ursprungsbezeichnungen (GUB) und
+geografische Angaben
+(GGA)
+Rebbaukataster
+
+Hanglagen
+
+30
+
 Kantone
 [BAFU]
 BAFU
+
+B
+A
 
 X
 
@@ -3551,7 +3544,7 @@ SR 814.20 Art. 58 Kantone
 SR 814.20 Art. 58 Kantone
 [BAFU]
 
-Download-Dienst
+Zugangsberechtigungsstufe
 
 Trinkwasserversorgung
 (weitere Erhebungen)
@@ -3560,8 +3553,13 @@ Wasserversorgungsanlagen
 Inventar der bestehenden
 Wasserentnahmen
 
-Lärmbelastungskataster
-für Militärflugplätze
+SR 721.80
+Art. 29a
+SR 814.20 Art. 82
+SR 814.201
+Art. 36, 40
+SR 814.201
+Art. 30
 
 Zuständige
 Stelle
@@ -3570,17 +3568,17 @@ Art. 8 Abs. 1)
 [Fachstelle des
 Bundes]
 
-Zugangsberechtigungsstufe
+ÖREB Kataster
 
 Rechtsgrundlage
 
-ÖREB Kataster
+Georeferenzdaten
 
 Bezeichnung
 
-Georeferenzdaten
+Download-Dienst
 
-Organisation und Verwaltung
+Militärische Organisation und Verwaltung
 
 138
 X
@@ -3823,7 +3821,7 @@ Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2014 ang
 
 510.620
 
-Organisation und Verwaltung
+Militärische Organisation und Verwaltung
 
 Kantone
 [BAFU]
@@ -4097,7 +4095,7 @@ SR 451.37
 Art. 1 ff.
 SR 451
 Art. 23e–23h
-SR 520.31 Art. 3
+SR 520.31 Art. 2
 
 B
 
@@ -4200,7 +4198,7 @@ X
 
 510.620
 
-Organisation und Verwaltung
+Militärische Organisation und Verwaltung
 
 Kantone
 [BAFU]
@@ -4305,4 +4303,4 @@ Die Änderungen können unter AS 2008 2809 konsultiert werden.
 
 36
 
-Organisation und Verwaltung
+Militärische Organisation und Verwaltung
