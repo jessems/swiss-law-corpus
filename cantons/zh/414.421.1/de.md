@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.421.1"
 title: "Diplomreglement zum Master of Advanced Studies Pädagogische Hochschule Zürich in Bildungsmanagement sowie zum Master of Advanced Studies Pädagogische Hochschule Zürich in Bildungsinnovation"
 lang: "de"
-version: "2013-04-01"
-source: "https://zh.odat.ch/cc/414.421.1-080.html"
+version: "2015-01-01"
+source: "https://zh.odat.ch/cc/414.421.1-087.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23533"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -28,19 +28,19 @@ Dieses Diplomreglement regelt die Studiengänge «Master of Advanced Studies Pä
 
 ###### § 2 Anwendbares Recht
 
-<sup>1</sup> Das Prorektorat Weiterbildung und Forschung erlässt für jeden MAS-Studiengang einen Studienplan.
+<sup>1</sup> Das Prorektorat Weiterbildung und Forschung erlässt für die MAS-Studiengänge einen Studienplan.[^2]
 
-<sup>2</sup> Wo dieses Reglement sowie der Studienplan keine besonderen Regelungen treffen, kommen die Vorschriften zu den Zertifikatslehrgängen / Certificate of Advanced Studies (ZLG/CAS) der Weisung zu Weiterbildungsveranstaltungen der Pädagogischen Hochschule Zürich in ihrer jeweils geltenden Fassung zur Anwendung.
+<sup>2</sup> Wo dieses Reglement sowie der Studienplan keine besonderen Regelungen treffen, kommen die Vorschriften zu den Zertifikatslehrgängen /Certificate of Advanced Studies (ZLG/CAS) der Weisung zu Weiterbildungsveranstaltungen der Pädagogischen Hochschule Zürich in ihrer jeweils geltenden Fassung zur Anwendung.
 
 ###### § 3 Rechtsstellung der Studierenden
 
-Die Teilnehmenden der MAS-Studiengänge werden für das Diplomstudium immatrikuliert und gelten als Studierende in der Weiterbildung gemäss der Verordnung zum Fachhochschulgesetz[^2].
+Die Teilnehmenden der MAS-Studiengänge werden für das Diplomstudium immatrikuliert und gelten als Studierende in der Weiterbildung gemäss der Verordnung zum Fachhochschulgesetz[^3].
 
 ###### § 4 Urheberrechte
 
 <sup>1</sup> Für sämtliche Werke geistigen Eigentums (urheberrechtlich geschützte Werke einschliesslich Computerprogramme, Erfindungen, Designs), die von Studierenden im Rahmen des Diplomstudiums geschaffen werden, liegen die Verwendungsbefugnisse bzw. das Eigentum bei der Pädagogischen Hochschule Zürich (PHZH). In besonderen Fällen sind abweichende Vereinbarungen möglich.
 
-<sup>2</sup> Die Weisung zum Umgang mit geistigem Eigentum an der Pädagogischen Hochschule Zürich[^3] gilt analog.
+<sup>2</sup> Die Weisung zum Umgang mit geistigem Eigentum an der Pädagogischen Hochschule Zürich[^4] gilt analog.
 
 # B. Studiengang
 
@@ -63,7 +63,7 @@ Für den Abschluss des MAS-Studiengangs müssen die Studierenden an der PHZH min
 
 ###### § 7 Maximale Studiendauer
 
-<sup>1</sup> Die Dauer des MAS-Studiengangs ist auf maximal sieben Jahre beschränkt. Die Studiengangsleitung kann auf Gesuch hin eine Verlängerung aus triftigen und belegten Gründen zulassen.
+<sup>1</sup> Die Dauer des MAS-Studiengangs ist auf maximal sieben Jahre beschränkt. Die Abteilungs- und Zentrumsleitung kann auf Gesuch hin eine Verlängerung aus triftigen und belegten Gründen zulassen. Sie kann den Entscheid delegieren.[^2]
 
 <sup>2</sup> Für die Berechnung der maximalen Studiendauer gemäss Abs. 1 fällt der Beginn des MAS-Studiengangs auf das Datum des Zertifikats, das als Abschluss des ersten anrechenbaren ZLG/CAS erworben wurde.
 
@@ -91,6 +91,14 @@ Die Anmeldung zum Diplomstudium erfolgt jeweils im Herbstsemester während oder 
 
 Der Bezug von Leistungen der PHZH in Zusammenhang mit dem Diplomstudium setzt die Immatrikulation voraus.
 
+###### § 11a[^5] Studienunterbruch
+
+<sup>1</sup> Studierenden, die aus wichtigen Gründen wie unvorhersehbare Belastung aus gesundheitlichen Gründen oder aufgrund beruflicher oder familiärer Veränderungen das Diplomstudium unterbrechen müssen, kann im Rahmen der maximalen Studiendauer während längstens zwei Semestern Urlaub gewährt werden.
+
+<sup>2</sup> Das Gesuch ist schriftlich und unter Nachweis des Urlaubsgrundes so früh als möglich einzureichen. Die Abteilungs- oder Zentrumsleitung entscheidet über Urlaubsgesuche. Sie kann den Entscheid delegieren.
+
+<sup>3</sup> Während des Studienunterbruchs bleiben die betreffenden Studierenden immatrikuliert. Leistungen der PHZH in Zusammenhang mit dem Diplomstudium dürfen nicht bezogen werden.
+
 # D. Diplomprüfung
 
 ###### § 12 Inhalt
@@ -99,7 +107,7 @@ Die Diplomprüfung besteht aus einer Masterarbeit und dem Prüfungskolloquium.
 
 ###### § 13 Masterarbeit
 
-<sup>1</sup> Der Beginn der Masterarbeit setzt die Immatrikulation voraus und hat im Rahmen des ersten Diplommoduls zu erfolgen. Die Masterarbeit muss innerhalb von zwölf Monaten nach der Auftragserteilung eingereicht werden. Die Studiengangsleitung legt den Abgabetermin fest.
+<sup>1</sup> Der Beginn der Masterarbeit setzt die Immatrikulation voraus und hat im Rahmen des ersten Diplommoduls zu erfolgen. Die Masterarbeit muss innerhalb von zwölf Monaten nach der Auftragserteilung eingereicht werden, vorbehältlich eines Studienunterbruchs. Die Studiengangsleitung legt den Abgabetermin fest.[^2]
 
 <sup>2</sup> Die Studiengangsleitung beauftragt eine Gutachterin oder einen Gutachter aus dem Kreis der Dozierenden und wissenschaftlichen Mitarbeitenden oder eine externe Fachperson mit der Betreuung und Beurteilung der Masterarbeit. Sie kann auch selbst die Gutachtertätigkeit übernehmen. Die Gutachterin oder der Gutachter muss über vertiefte Fachkenntnisse im entsprechenden Themenbereich verfügen.
 
@@ -160,5 +168,7 @@ Dieses Reglement tritt auf den 1. April 2013 in Kraft. Es ersetzt das Diplomregl
 Für Studierende, die das Diplomstudium vor dem 1. Januar 2013 begonnen haben, bleiben die Bestimmungen des Diplomreglements zum Master of Advanced Studies (MAS) Pädagogische Hochschule Zürich in Bildungsmanagement vom 1. November 2010 bzw. des Diplomreglements zum Master of Advanced Studies (MAS) Pädagogische Hochschule Zürich in Bildungsinnovation vom 1. November 2010 weiterhin anwendbar.
 
 [^1]: OS 68, 117; Begründung siehe ABl 2013-01-18.
-[^2]: LS 414.101.
-[^3]: LS 414.410.2.
+[^2]: Fassung gemäss B vom 17. September 2014 (OS 69, 513; ABl 2014-09-26). In Kraft seit 1. Januar 2015.
+[^3]: LS 414.101.
+[^4]: LS 414.410.2.
+[^5]: Eingefügt durch B vom 17. September 2014 (OS 69, 513; ABl 2014-09-26). In Kraft seit 1. Januar 2015.
