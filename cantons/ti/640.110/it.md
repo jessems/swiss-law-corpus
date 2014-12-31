@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "640.110"
 title: "Regolamento della legge tributaria"
 lang: "it"
-version: "2014-04-11"
-source: "https://www.lexfind.ch/tolv/119195/it"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/119198/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21598"
 format: "pdf"
 ---
@@ -49,9 +49,10 @@ l’immobile ha più di 10 anni.
 deduzione dei costi effettivi e la deduzione complessiva.
 3Non è possibile avvalersi della deduzione complessiva per beni immobili utilizzati da terzi
 principalmente a fini commerciali.
-4La Divisione delle contribuzioni stabilisce le spese di manutenzione, i premi di assicurazione, le spese
-di amministrazione e gli investimenti destinati al risparmio di energia e alla protezione dell’ambiente
-che sono deducibili, tenendo conto delle ordinanze emesse in materia di imposta federale diretta.
+4La Divisione delle contribuzioni stabilisce le spese di manutenzione, i premi di assicurazione, le
+spese di amministrazione e gli investimenti destinati al risparmio di energia e alla protezione
+dell’ambiente che sono deducibili, tenendo conto delle ordinanze emesse in materia di imposta
+federale diretta.
 Art. 3-4
 
 6
@@ -211,8 +212,8 @@ Criteri di attribuzione dei contribuenti ai singoli uffici
 (art. 180 LT)
 a) imposizione delle persone fisiche
 Art. 16
-Per l’imposta sul reddito e sulla sostanza delle persone fisiche l’attribuzione dei contribuenti
-ai singoli uffici circondariali di tassazione avviene secondo i seguenti criteri:
+Per l’imposta sul reddito e sulla sostanza delle persone fisiche l’attribuzione dei
+contribuenti ai singoli uffici circondariali di tassazione avviene secondo i seguenti criteri:
 a) 1. per le persone fisiche assoggettate a motivo della loro appartenenza personale (art. 2 LT) fa
 stato il comune di domicilio o di dimora fiscali alla fine del periodo fiscale o
 13
@@ -228,9 +229,9 @@ b) per le persone sotto tutela fa stato il Comune di residenza o, se esse soggio
 al di fuori del Comune, il Comune sede dell’autorità tutoria;
 c) per le persone fisiche assoggettate in virtù della loro appartenenza economica (art. 3 e 4 LT) fa
 stato il luogo in cui si verificano le condizioni dell’assoggettamento alla fine del periodo fiscale o al
-momento in cui cessa l’imponibilità. Se queste condizioni si verificano contemporaneamente in più
+momento in cui cessa l’imponibilità. Se queste condizioni si verificano contemporaneamente in
 15
-luoghi, fa stato il luogo in cui si trova la preponderanza dei beni imponibili;
+più luoghi, fa stato il luogo in cui si trova la preponderanza dei beni imponibili;
 d) per le comunioni ereditarie e le società di persone fa stato il luogo a cui appartengono
 economicamente oppure dove vi è la sede o l’amministrazione.
 b) imposizione degli utili immobiliari
@@ -242,10 +243,10 @@ tassazione competenti in base al domicilio del contribuente al momento del trasf
 utili immobiliari è assegnata all’ufficio competente per la tassazione ordinaria dell’immobile oggetto di
 17
 trasferimento o al quale il trasferimento imponibile si riferisce.
-3Per le comproprietà e le indivise, fa stato il luogo di situazione dell’immobile.18
+3In presenza di una comunione ereditaria l’ufficio di tassazione competente per la tassazione è quello
+18
+in cui è situato l’immobile oggetto di trasferimento o al quale l’imposizione fa riferimento.
 Informazioni di altre autorità
-(art. 185 LT)
-
 10
 
 Nota marginale modificata dal R 14.12.2004; in vigore dal 1.1.2005 - BU 2004, 454.
@@ -264,9 +265,11 @@ Cpv. modificato dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 554.
 17
 Cpv. modificato dal R 17.12.2002; in vigore dal 1.1.2003 - BU 2002, 467.
 18
-Cpv. introdotto dal R 9.12.2009; in vigore dal 1.1.2010 a partire dal periodo fiscale 2010 - BU 2009, 537.
+Cpv. modificato dal R 17.12.2014; in vigore dal 1.1.2015 - BU 2014, 566; precedente modifica: BU 2009,
+537.
 11
 
+(art. 185 LT)
 Art. 18
 La Divisione delle contribuzioni disciplina il genere e le modalità di trasmissione delle
 informazioni che le autorità amministrative e giudiziarie devono comunicare in modo sistematico e
@@ -282,8 +285,8 @@ fr. 50.--.
 Tassa di esenzione
 (art. 226a LT)
 20
-Art. 19a 1Per ogni decisione positiva di esenzione dal pagamento dell’imposta sull’utile e sul capitale
-viene percepita una tassa di fr. 50.--.
+Art. 19a 1Per ogni decisione positiva di esenzione dal pagamento dell’imposta sull’utile e sul
+capitale viene percepita una tassa di fr. 50.--.
 2Per ogni decisione positiva di esenzione dal pagamento dell’imposta di successione e donazione
 viene percepita una tassa di fr. 50.--.
 3Per ogni preavviso o decisione negativa viene percepita una tassa di fr. 100.--.
@@ -301,8 +304,9 @@ Diffida per inosservanza dei termini di pagamento
 22
 (art. 242 LT, art. 253a LT)
 23
-1Per ogni diffida inviata al contribuente che non osserva i termini di pagamento di imposte,
+1
 Art. 21
+Per ogni diffida inviata al contribuente che non osserva i termini di pagamento di imposte,
 di interessi, di multe o di spese viene percepita una tassa di fr. 50.--.
 2Per ogni diffida inviata al contribuente che non osserva i termini di versamento del deposito o di
 24
@@ -318,9 +322,7 @@ crescita in giudicato delle decisioni
 25
 Art. 22a 1Ogni singolo Ufficio è competente a certificare la crescita in giudicato delle proprie
 decisioni. Per le decisioni oggetto di una procedura esecutiva la certificazione è rilasciata dall’Ufficio
-esazione e condoni, rispettivamente dal competente Ufficio di tassazione quando oggetto della
-26
-procedura esecutiva è un’imposta comunale.
+
 19
 
 Art. modificato dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 554.
@@ -336,12 +338,12 @@ Art. modificato dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 554.
 Cpv. introdotto dal R 9.4.2014; in vigore dall’11.4.2014 - BU 2014, 184.
 25
 Art. introdotto dal R 5.7.2005; in vigore dall'8.7.2005 - BU 2005, 216.
-26
-Cpv. modificato dal R 6.9.2005; in vigore dal 9.9.2005 - BU 2005, 277.
 20
 
+esazione e condoni, rispettivamente dal competente Ufficio di tassazione quando oggetto della
+26
+procedura esecutiva è un’imposta comunale.
 2Le certificazioni che attestano la crescita in giudicato delle decisioni dell’Ufficio imposte alla fonte
-
 sono sempre di competenza di quest’ultimo ufficio.
 Tassa per il rilascio di attestazioni fiscali
 27
@@ -362,7 +364,7 @@ Art. 24
 dell’imposta alla fonte comunale. Esso può versare ai Comuni una o più rate di acconto.
 2Ai fini della determinazione dell’appartenenza fiscale comunale delle persone assoggettate alle
 trattenute dell’imposta alla fonte valgono per analogia i criteri degli articoli 122 capoverso 4 e 277
-capoverso 3 LT. Quando non è possibile fare una ripartizione secondo questi criteri, l’imposta è
+capoverso 3 e 3bis LT. Quando non è possibile fare una ripartizione secondo questi criteri, l’imposta è
 29
 attribuita al Comune ove ha sede o domicilio il debitore della prestazione imponibile.
 Provvigione di rappresentanza
@@ -375,39 +377,52 @@ incassata di pertinenza comunale.
 un aggravio amministrativo importante, in particolare i riscatti di attestati carenza beni, le procedure
 esecutive, l’allestimento delle domande di garanzia o di sequestro e le relative procedure
 amministrative.
+3L’Ufficio imposte alla fonte rappresenta il Comune nella procedura di riscossione dell’imposta alla
+31
+fonte e trattiene una provvigione del 5% sulla parte d’imposta di pertinenza comunale.
 Capitolo VIII
 Disposizioni finali
 Abrogazioni
 Art. 25
 Con l’entrata in vigore del presente Regolamento sono abrogati:
-a) il decreto esecutivo concernente la tassazione dei terreni agricoli e forestali del 21 dicembre 1976;
+a) il decreto esecutivo concernente la tassazione dei terreni agricoli e forestali del 21 dicembre
+1976;
 b) il decreto esecutivo concernente il Dipartimento competente in materia fiscale e l’organizzazione
 dell’Amministrazione cantonale delle contribuzioni del 1° settembre 1992;
 c) il decreto esecutivo concernente il Comune di iscrizione a ruolo dei coniugi ai fini della
 determinazione dell’ufficio giurisdizionale competente per la tassazione ed il riparto del 20
 dicembre 1988;
-d) il decreto esecutivo concernente facilitazioni di pagamento dell’imposta di successione a carico di
-assuntori d’aziende agricole del 21 dicembre 1976;
-e) il decreto esecutivo concernente l’appartenenza fiscale in sede comunale delle persone
-assoggettate alle trattenute d’imposta alla fonte del 18 novembre 1986;
-f) il regolamento di applicazione della legge tributaria in materia di previdenza professionale dell’11
-dicembre 1986;
-g) il regolamento di applicazione della legge tributaria in materia di imposte di successione e
-donazione del 17 novembre 1987;
-27
+26
 
+Cpv. modificato dal R 6.9.2005; in vigore dal 9.9.2005 - BU 2005, 277.
 Nota marginale modificata dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 554.
+28
 Art. modificato dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 554.
 29
-Cpv. modificato dal R 17.12.2002; in vigore dal 1.1.2003 - BU 2002, 467.
+Cpv. modificato dal R 17.12.2014; in vigore dal 1.1.2015 - BU 2014, 566; precedente modifica: BU 2002,
+467.
 30
 Art. introdotto dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 554.
-28
+31
+Cpv. introdotto dal R 17.12.2014; in vigore dal 1.1.2015 - BU 2014, 566.
+27
 
+d)
+e)
+f)
+g)
 h)
 i)
 l)
 
+il decreto esecutivo concernente facilitazioni di pagamento dell’imposta di successione a carico di
+assuntori d’aziende agricole del 21 dicembre 1976;
+il decreto esecutivo concernente l’appartenenza fiscale in sede comunale delle persone
+assoggettate alle trattenute d’imposta alla fonte del 18 novembre 1986;
+il regolamento di applicazione della legge tributaria in materia di previdenza professionale dell’11
+dicembre 1986;
+il regolamento di applicazione della legge tributaria in materia di imposte di successione e
+donazione del 17 novembre 1987;
 il regolamento di applicazione della legge 17 dicembre 1964 concernente l’imposta sul maggior
 valore immobiliare del 28 giugno 1966;
 il regolamento concernente il prelievo di una tassa per diffide in materia fiscale del 29 settembre
