@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "BeB 111.100"
 title: "Gemeindeordnung der Bürgergemeinde Bettingen"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/BeB%20111.100/versions/2356/show_as_json"
+version: "2015-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/BeB%20111.100/versions/3295/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4997"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ BeB 111.100
 
 Gemeindeordnung der Bürgergemeinde Bettingen[^1]
 
-Vom 18. April 1985 (Stand 1. Januar 2013)
+Vom 18. April 1985 (Stand 1. Januar 2015)
 
 Die Versammlung der Bürgergemeinde Bettingen,
 
@@ -212,9 +212,9 @@ beschliesst folgende Gemeindeordnung:
 
 <sup>1</sup> Der Bürgerrat ist die verwaltende und die vollziehende Behörde der Bürgergemeinde.
 
-###### § 30 Mitgliederzahl
+###### § 30 \* Mitgliederzahl
 
-<sup>1</sup> Der Bürgerrat besteht aus dem Bürgerratspräsidenten und weiteren vier Mitgliedern.
+<sup>1</sup> Der Bürgerrat besteht aus dem Bürgerratspräsidenten und weiteren zwei Mitgliedern.
 
 ###### § 31 Aufgaben und Befugnisse
 
@@ -408,6 +408,7 @@ KB 07.09.1985
 | 25.04.2012 | 01.01.2013 | § 45 Abs. 1 | geändert | - |
 | 25.04.2012 | 01.01.2013 | § 46 | Titel geändert | - |
 | 25.04.2012 | 01.01.2013 | § 49 Abs. 1, lit. a) | geändert | - |
+| 08.12.2014 | 01.01.2015 | § 30 | totalrevidiert | - |
 
 # Änderungstabelle - Nach Artikel
 
@@ -421,6 +422,7 @@ KB 07.09.1985
 | § 8 Abs. 2 | 25.04.2012 | 01.01.2013 | geändert | - |
 | § 24 Abs. 1 | 25.04.2012 | 01.01.2013 | geändert | - |
 | § 26 Abs. 2 | 25.04.2012 | 01.01.2013 | geändert | - |
+| § 30 | 08.12.2014 | 01.01.2015 | totalrevidiert | - |
 | § 31 Abs. 1, lit. 6. | 25.04.2012 | 01.01.2013 | aufgehoben | - |
 | § 31 Abs. 1, lit. 9. | 26.11.1992 | 01.01.1993 | eingefügt | - |
 | § 35 | 25.04.2012 | 01.01.2013 | aufgehoben | - |
