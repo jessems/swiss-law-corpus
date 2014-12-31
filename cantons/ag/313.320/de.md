@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "313.320"
 title: "Dekret über die Entschädigung von nebenamtlich tätigen Personen im Gesundheitswesen"
 lang: "de"
-version: "2012-04-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/313.320/versions/1430/show_as_json"
+version: "2015-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/313.320/versions/2043/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/369"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Dekret<br>über die Entschädigung von nebenamtlich tätigen Personen im Gesundh
 
 (DEPG)
 
-Vom 15.03.2005 (Stand 01.04.2012)
+Vom 15.03.2005 (Stand 01.01.2015)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -54,6 +54,12 @@ beschliesst:
 <sup>1</sup> Pro geleisteten Pikettdienst-Tag wird für Werktage eine Entschädigung von Fr. 300.– und für Wochenend- und Feiertage eine Entschädigung von Fr. 800.– ausgerichtet. \*
 
 <sup>2</sup> Die Pikettentschädigung ist das Entgelt für die an den Pikettdienst-Tagen gewährleistete jederzeitige Erreichbarkeit für amtsärztliche Tätigkeiten sowie für die jederzeitige Bereitschaft zu einem Einsatz im Rahmen des aargauischen sanitätsdienstlichen Katastrophenbewältigungskonzepts. \*
+
+###### § 4a \* Einsatzleiterinnen und -leiter Sanität
+
+<sup>1</sup> Die Einsatzleiterinnen und -leiter Sanität erhalten für die effektiv geleistete Einsatzzeit eine Entschädigung von Fr. 50.– pro Stunde.
+
+<sup>2</sup> Für Pikettdienst wird eine jährliche pauschale Entschädigung von Fr. 4'000.– ausgerichtet.
 
 ###### § 5 \* …
 
@@ -235,6 +241,7 @@ i.V. Meier
 | 10.05.2011 | 01.04.2012 | § 17a | aufgehoben | 2011/3-27 |
 | 10.05.2011 | 01.07.2011 | § 17b | eingefügt | 2011/3-27 |
 | 10.05.2011 | 01.04.2012 | § 17b | aufgehoben | 2011/3-27 |
+| 04.11.2014 | 01.01.2015 | § 4a | eingefügt | 2014/6-14 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -245,6 +252,7 @@ i.V. Meier
 | § 2 Abs. 1 | 10.05.2011 | 01.01.2011 | geändert | 2011/3-27 |
 | § 4 Abs. 1 | 10.05.2011 | 01.01.2011 | geändert | 2011/3-27 |
 | § 4 Abs. 2 | 10.05.2011 | 01.01.2011 | geändert | 2011/3-27 |
+| § 4a | 04.11.2014 | 01.01.2015 | eingefügt | 2014/6-14 |
 | § 5 | 10.05.2011 | 01.07.2011 | aufgehoben | 2011/3-27 |
 | § 6 | 10.05.2011 | 01.07.2011 | aufgehoben | 2011/3-27 |
 | § 8 Abs. 1, lit. b) | 04.07.2007 | 01.09.2007 | aufgehoben | 2007 S. 136 |
