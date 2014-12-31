@@ -3,14 +3,13 @@ jurisdiction: "NW"
 number: "863.1"
 title: "Gesetz über die Märkte und das Reisendengewerbe"
 lang: "de"
-version: "2005-09-01"
-source: "https://www.lexfind.ch/tolv/63319/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/63323/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12067"
 format: "pdf"
 ---
 
-863.1 Gesetz über die Märkte und das Reisendengewerbe (Markt- und
-Reisendengesetz)
+863.1 Gesetz über die Märkte und das Reisendengewerbe (Markt- und Reisendengesetz, MRG 10 )
 vom 1. Juni 2005 1
 Der Landrat von Nidwalden,
 gestützt auf Art. 30 und 60 der Kantonsverfassung, in Ausführung des Bundesgesetzes vom 23. März 2001 über das
@@ -112,9 +111,9 @@ Benützung öffentlichen oder privaten Grundes
 
 1 Die Bewilligung und die Bewilligungsfreiheit für ein Reisendengewerbe begründen keinen Anspruch, öffentlichen
 Grund über den Gemeingebrauch hinaus oder fremden privaten Grund zu benützen.
-2 Die Bewilligung für den Sondergebrauch an öffentlichen Wegen, Strassen und Plätzen richtet sich nach dem
+2 Die Bewilligung für den Sondergebrauch an öffentlichen Wegen, Strassen und Plätzen richtet sich nach der
+Planungs- und Baugesetzgebung 4 sowie der Strassengesetzgebung 5 . 10
 
-Baugesetz 4 und dem Strassengesetz 5 .
 Art. 10
 
 Aufsicht
@@ -214,3 +213,7 @@ A 1949, 129
 9
 
 A 1857, 259; GB 1890, Bd. 1, 259
+
+10
+
+Fassung gemäss Landratsbeschluss vom 21. Mai 2014, A 2014, 874, 2227, 2228; in Kraft seit 1. Januar 2015
