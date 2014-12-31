@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "387.21"
 title: "Verordnung zur Interkantonalen Vereinbarung für soziale Einrichtungen IVSE"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/387.21/versions/1828/show_as_json"
+version: "2015-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/387.21/versions/1849/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13916"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zur Interkantonalen Vereinbarung für soziale Einrichtungen IVSE\*
 
-vom 17.01.1989 (Stand 01.01.2013)
+vom 17.01.1989 (Stand 01.01.2015)
 
 Die Regierung des Kantons St.Gallen
 
@@ -33,6 +33,7 @@ als Verordnung:[^2]
 - b) private stationäre Kinder- und Jugendeinrichtungen sowie heilpädagogische Gross- und Pflegefamilien mit einer kantonalen Betriebsbewilligung;
 - c) kantonal anerkannte Einrichtungen der Sonderschulung;
 - d) …
+- e)\* stationäre Einrichtungen der Suchthilfe, die über eine Leistungsvereinbarung mit dem Kanton verfügen.
 
 <sup>2</sup> Der Interkantonalen Vereinbarung für soziale Einrichtungen IVSE[^4] sind die nach dem Gesetz über die soziale Sicherung und Integration von Menschen mit Behinderung vom 7. August 2012[^5] anerkannten Einrichtungen für Menschen mit Behinderung unterstellt.
 
@@ -49,7 +50,8 @@ als Verordnung:[^2]
 <sup>1</sup> Die Unterstellung verfügen:
 
 - a) das Departement des Innern für Einrichtungen nach Art. 1 Bst. a und b dieses Erlasses;
-- b) das Bildungsdepartement für Einrichtungen nach Art. 1 Bst. c dieses Erlasses.
+- b)\* das Bildungsdepartement für Einrichtungen nach Art. 1 Bst. c dieses Erlasses;
+- c)\* das Gesundheitsdepartement für Einrichtungen nach Art. 1 Bst. e dieses Erlasses.
 
 ###### Art. 4\* c) Widerruf
 
@@ -65,6 +67,8 @@ als Verordnung:[^2]
 
 <sup>3</sup> Die fachliche Aufsicht über Einrichtungen für Menschen mit Behinderung richtet sich nach den besonderen Vorschriften über Einrichtungen für Menschen mit Behinderung.[^9]
 
+<sup>4</sup> Die fachliche Aufsicht über stationäre Einrichtungen der Suchthilfe richtet sich nach den besonderen Vorschriften über stationäre Einrichtungen der Suchthilfe.[^10]\*
+
 ###### Art. 6\* …
 
 ###### Art. 7\* Wirtschaftliche Aufsicht a) Unterlagen
@@ -77,7 +81,7 @@ als Verordnung:[^2]
 - d) Beschlüsse über unvorhergesehene Ausgaben.
 - e) Stellen- oder Pensenplan einschliesslich einer Übersicht über die Besoldungsansätze.
 
-<sup>2</sup> Erfolgt die Leistungsabgeltung nach der Methode P (Pauschalen) der Interkantonalen Vereinbarung für soziale Einrichtungen IVSE[^10], gelten die Vorgaben der Leistungsvereinbarung.
+<sup>2</sup> Erfolgt die Leistungsabgeltung nach der Methode P (Pauschalen) der Interkantonalen Vereinbarung für soziale Einrichtungen IVSE[^11], gelten die Vorgaben der Leistungsvereinbarung.
 
 <sup>3</sup> Vorbehalten bleiben besondere Richtlinien und Weisungen des nach Art. 3 dieses Erlasses zuständigen Departementes.
 
@@ -93,7 +97,7 @@ als Verordnung:[^2]
 
 ###### Art. 11\* Zuständigkeit
 
-<sup>1</sup> Das Amt für Soziales ist Verbindungsstelle nach der Interkantonalen Vereinbarung für soziale Einrichtungen IVSE.[^11]
+<sup>1</sup> Das Amt für Soziales ist Verbindungsstelle nach der Interkantonalen Vereinbarung für soziale Einrichtungen IVSE.[^12]
 
 <sup>2</sup> Die aufnehmende Einrichtung reicht der Verbindungsstelle in der Regel vor der Unterbringung das Gesuch um Kostenübernahmegarantie ein.
 
@@ -115,6 +119,8 @@ als Verordnung:[^2]
 
 <sup>2</sup> Für kantonal anerkannte Einrichtungen der Sonderschulung nach Art. 1 Bst. c dieses Erlasses erfolgt die Erteilung der Kostenübernahmegarantie nach Weisung des Bildungsdepartementes.
 
+<sup>2<sup>bis</sup></sup> Für stationäre Einrichtungen der Suchthilfe nach Art. 1 Bst. e dieses Erlasses erfolgt die Erteilung der Kostenübernahmegarantie nach Weisung des Gesundheitsdepartementes.\*
+
 <sup>3</sup> Die Kostenübernahmegarantie kann befristet und mit Auflagen erfolgen.
 
 ###### Art. 13<sup>bis</sup>\* abis) Altersgrenze
@@ -127,19 +133,23 @@ als Verordnung:[^2]
 
 - a) bei der zivilrechtlichen Unterbringung, wenn die Kindes- und Erwachsenenschutzbehörde die Unterbringung beschlossen hat;
 - b) bei der Unterbringung durch die Eltern, wenn die zuständige Behörde der Wohnsitzgemeinde Richtigkeit und Notwendigkeit bestätigt hat;
-- c) bei der Unterbringung von ausserkantonalen Kindern und Jugendlichen in st.gallischen Son-derschulen oder von st.gallischen Kindern und Jugendlichen in ausserkantonalen Sonderschulen.
+- c) bei der Unterbringung von ausserkantonalen Kindern und Jugendlichen in st.gallischen Sonderschulen oder von st.gallischen Kindern und Jugendlichen in ausserkantonalen Sonderschulen.
 
 ###### Art. 15\* c) Aufenthalt in Behinderteneinrichtungen
 
-<sup>1</sup> Die Kostenbeteiligung nach Art. 28 der Interkantonalen Vereinbarung für soziale Einrichtungen IVSE[^12] richtet sich nach dem Gesetz über die soziale Sicherung und Integration von Menschen mit Behinderung vom 7.August 2012[^13].
+<sup>1</sup> Die Kostenbeteiligung nach Art. 28 der Interkantonalen Vereinbarung für soziale Einrichtungen IVSE[^13] richtet sich nach dem Gesetz über die soziale Sicherung und Integration von Menschen mit Behinderung vom 7.August 2012[^14].
 
 <sup>2</sup> Die anerkannte Einrichtung kann verpflichtet werden, bei Anpassung der Leistungsstufe eine neue Kostenübernahmegarantie einzuholen.
+
+###### Art. 15a\* cbis) Aufenthalt in stationären Einrichtungen der Suchthilfe
+
+<sup>1</sup> Die Kostenbeteiligung richtet sich nach dem Suchtgesetz vom 14. Januar 1999[^15].
 
 ###### Art. 16\* d) Dauer
 
 <sup>1</sup> Die Kostenübernahmegarantie wird in der Regel für die Aufenthaltsdauer erteilt.
 
-<sup>2</sup> Die Kosten der zivilrechtlichen Unterbringung nach Art. 43 des Sozialhilfegesetzes[^14] werden jährlich aufgrund der budgetierten Leistungsabgeltung aufgeteilt.
+<sup>2</sup> Die Kosten der zivilrechtlichen Unterbringung nach Art. 43 des Sozialhilfegesetzes[^16] werden jährlich aufgrund der budgetierten Leistungsabgeltung aufgeteilt.
 
 ###### Art. 17\* Verweigerung der Kostenübernahmegarantie
 
@@ -150,6 +160,8 @@ als Verordnung:[^2]
 
 <sup>2</sup> Für kantonal anerkannte Einrichtungen der Sonderschulung nach Art. 1 Bst. c dieses Erlasses erfolgt die Verweigerung der Kostenübernahmegarantie nach Weisung des Bildungsdepartementes.
 
+<sup>3</sup> Für stationäre Einrichtungen der Suchthilfe nach Art. 1 Bst. e dieses Erlasses erfolgt die Verweigerung der Kostenübernahmegarantie nach Weisung des Gesundheitsdepartementes.\*
+
 # (4.) IV. Berechnung von Beiträgen der Unterhaltspflichtigen und Leistungsabgeltungen\*
 
 ###### Art. 18\* Beiträge der Unterhaltspflichtigen a) Höhe
@@ -158,11 +170,11 @@ als Verordnung:[^2]
 
 ###### Art. 19\* b) Weiterverrechnung
 
-<sup>1</sup> Von der Sozialhilfe übernommene Beiträge der Unterhaltspflichtigen werden nach dem Bundesgesetz über die Zuständigkeit für die Unterstützung Bedürftiger[^15], dem Sozialhilfegesetz[^16] und dem Strafprozessgesetz[^17] weiterverrechnet. Abweichende Vereinbarungen über gegenseitige Rückerstattungspflichten bleiben vorbehalten.
+<sup>1</sup> Von der Sozialhilfe übernommene Beiträge der Unterhaltspflichtigen werden nach dem Bundesgesetz über die Zuständigkeit für die Unterstützung Bedürftiger[^17], dem Sozialhilfegesetz[^18] und dem Strafprozessgesetz[^19] weiterverrechnet. Abweichende Vereinbarungen über gegenseitige Rückerstattungspflichten bleiben vorbehalten.
 
 ###### Art. 20\* Anrechenbarer Aufwand und Ertrag a) im Allgemeinen
 
-<sup>1</sup> Die zuständigen Departemente erlassen Richtlinien zu den anrechenbaren Gehaltsansätzen für das Fachpersonal. Für das Personal richten sich die Gehaltsansätze sachgemäss nach dem Anhang der Personalverordnung vom 13. Dezember 2011[^18].
+<sup>1</sup> Die zuständigen Departemente erlassen Richtlinien zu den anrechenbaren Gehaltsansätzen für das Fachpersonal. Für das Personal richten sich die Gehaltsansätze sachgemäss nach dem Anhang der Personalverordnung vom 13. Dezember 2011[^20].
 
 ###### Art. 21\* b) heilpädagogische Gross- und Pflegefamilien
 
@@ -182,7 +194,7 @@ als Verordnung:[^2]
 
 # (5.) V. Schlussbestimmungen
 
-###### Art. 23 [^19]
+###### Art. 23 [^21]
 
 ###### Art. 24 Vollzugsbeginn
 
@@ -200,10 +212,14 @@ nGS 34–67
 | Gliederungstitel 1. | geändert | 44–82 | 26.05.2009 | *keine Angabe* |
 | Art. 1 | geändert | 44–82 | 26.05.2009 | *keine Angabe* |
 | Art. 1 | geändert | 48–38 | 11.12.2012 | 01.01.2013 |
+| Art. 1, Abs. 1, e) | eingefügt | 2015-037 | 16.12.2014 | 01.01.2015 |
 | Art. 2 | geändert | 48–38 | 11.12.2012 | 01.01.2013 |
 | Art. 3 | geändert | 48–38 | 11.12.2012 | 01.01.2013 |
+| Art. 3, Abs. 1, b) | geändert | 2015-037 | 16.12.2014 | 01.01.2015 |
+| Art. 3, Abs. 1, c) | eingefügt | 2015-037 | 16.12.2014 | 01.01.2015 |
 | Art. 4 | geändert | 44–82 | 26.05.2009 | *keine Angabe* |
 | Art. 5 | geändert | 48–38 | 11.12.2012 | 01.01.2013 |
+| Art. 5, Abs. 4 | eingefügt | 2015-037 | 16.12.2014 | 01.01.2015 |
 | Art. 6 | aufgehoben | 44–82 | 26.05.2009 | *keine Angabe* |
 | Art. 7 | geändert | 44–82 | 26.05.2009 | *keine Angabe* |
 | Art. 8 | geändert | 44–82 | 26.05.2009 | *keine Angabe* |
@@ -213,11 +229,14 @@ nGS 34–67
 | Art. 11 | geändert | 44–82 | 26.05.2009 | *keine Angabe* |
 | Art. 12 | geändert | 44–82 | 26.05.2009 | *keine Angabe* |
 | Art. 13 | geändert | 44–82 | 26.05.2009 | *keine Angabe* |
+| Art. 13, Abs. 2<sup>bis</sup> | eingefügt | 2015-037 | 16.12.2014 | 01.01.2015 |
 | Art. 13<sup>bis</sup> | geändert | 48–47 | 11.12.2012 | 01.01.2013 |
 | Art. 14 | geändert | 48–47 | 11.12.2012 | 01.01.2013 |
 | Art. 15 | geändert | 48–38 | 11.12.2012 | 01.01.2013 |
+| Art. 15a | eingefügt | 2015-037 | 16.12.2014 | 01.01.2015 |
 | Art. 16 | geändert | 42–16 | 19.12.2006 | *keine Angabe* |
 | Art. 17 | geändert | 44–82 | 26.05.2009 | *keine Angabe* |
+| Art. 17, Abs. 3 | eingefügt | 2015-037 | 16.12.2014 | 01.01.2015 |
 | Gliederungstitel 4. | geändert | 42–16 | 19.12.2006 | *keine Angabe* |
 | Art. 18 | geändert | 42–16 | 19.12.2006 | *keine Angabe* |
 | Art. 19 | geändert | 42–16 | 19.12.2006 | *keine Angabe* |
@@ -259,6 +278,13 @@ nGS 34–67
 | 11.12.2012 | 01.01.2013 | Art. 14 | geändert | 48–47 |
 | 11.12.2012 | 01.01.2013 | Art. 15 | geändert | 48–38 |
 | 11.12.2012 | 01.01.2013 | Art. 20 | geändert | 48–38 |
+| 16.12.2014 | 01.01.2015 | Art. 1, Abs. 1, e) | eingefügt | 2015-037 |
+| 16.12.2014 | 01.01.2015 | Art. 3, Abs. 1, b) | geändert | 2015-037 |
+| 16.12.2014 | 01.01.2015 | Art. 3, Abs. 1, c) | eingefügt | 2015-037 |
+| 16.12.2014 | 01.01.2015 | Art. 5, Abs. 4 | eingefügt | 2015-037 |
+| 16.12.2014 | 01.01.2015 | Art. 13, Abs. 2<sup>bis</sup> | eingefügt | 2015-037 |
+| 16.12.2014 | 01.01.2015 | Art. 15a | eingefügt | 2015-037 |
+| 16.12.2014 | 01.01.2015 | Art. 17, Abs. 3 | eingefügt | 2015-037 |
 
 [^1]: sGS 381.1.
 [^2]: nGS 24–11. In Vollzug ab 1. März 1989.
@@ -269,13 +295,15 @@ nGS 34–67
 [^7]: eidgV über die Aufnahme von Pflegekindern vom 19. Oktober 1977, SR 211.222.338; SoG, sGS 213.95; Sonderschulverordnung, sGS 213.951; SHG, sGS 381.1; PKV, sGS 912.3.
 [^8]: Gesetz über Kantonsbeiträge an private Sonderschulen, sGS 213.95.
 [^9]: BehG, sGS 381.4; BehV, sGS 381.41.
-[^10]: sGS 381.31.
+[^10]: sGS 311.2; Art. 51 GesG, sGS 311.1; Art. 4 ff. und 16 f. VEG, sGS 325.11.
 [^11]: sGS 381.31.
 [^12]: sGS 381.31.
-[^13]: Gesetz über die soziale Sicherung und Integration von Menschen mit Behinderung, sGS 381.40.
-[^14]: sGS 381.1.
-[^15]: SR 851.1.
+[^13]: sGS 381.31.
+[^14]: Gesetz über die soziale Sicherung und Integration von Menschen mit Behinderung, sGS 381.40.
+[^15]: sGS 311.2.
 [^16]: sGS 381.1.
-[^17]: sGS 962.1.
-[^18]: sGS 143.11.
-[^19]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^17]: SR 851.1.
+[^18]: sGS 381.1.
+[^19]: sGS 962.1.
+[^20]: sGS 143.11.
+[^21]: Änderungen bisherigen Rechts werden nicht aufgeführt.
