@@ -1,490 +1,311 @@
 ---
 jurisdiction: "VS"
 number: "810.20"
-title: "Verordnung über die Spitalplanung und -finanzierung"
+title: "Verordnung über die Spitalplanung und Spitalfinanzierung"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/99997/de"
+version: "2015-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/810.20/versions/1100/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19531"
-format: "pdf"
+format: "lexwork"
 ---
 
 810.20
--1-
 
-Verordnung
-über die Spitalplanung und -finanzierung
-vom 30. Mai 2012
+Verordnung<br>über die Spitalplanung und Spitalfinanzierung
+
+vom 01.10.2014 (Stand 01.01.2015)
+
 Der Staatsrat des Kantons Wallis
-eingesehen das Bundesgesetz über die Krankenversicherung vom 18. März
-1994 (KVG);
-eingesehen das Gesetz über die Krankenanstalten und –institutionen vom 12.
-Oktober 2006 (GKAI);
-eingesehen das Dekret betreffend die Spitalfinanzierung vom 15. Dezember
-2011;
-auf Antrag des Departements für Finanzen, Institutionen und Gesundheit,
+
+eingesehen das Bundesgesetz über die Krankenversicherung vom 18. März 1994 (KVG);
+
+eingesehen das Gesetz über die Krankenanstalten und -institutionen vom 13. März 2014 (GKAI);
+
+auf Antrag des Departements für Gesundheit, Soziales und Kultur,
+
 verordnet:
 
-1. Abschnitt:
+# 1 Allgemeine Bestimmungen
 
-Allgemeine Bestimmungen
+###### Art. 1 Zweck
 
-Art. 1
-Zweck
-Die vorliegende Verordnung präzisiert und ergänzt die Bestimmungen des
-Dekrets betreffend die Spitalfinanzierung vom 15. Dezember 2011 sowie die
-Bestimmungen des Gesetzes über die Krankenanstalten und –institutionen
-vom 12. Oktober 2006 (im Folgenden „GKAI“) betreffend die Planung und
-Finanzierung der Spitäler.
-Art. 2
-Anwendungsbereich
-1
-Die vorliegende Verordnung findet auf die Spitäler Anwendung, die auf der
-Walliser Spitalliste stehen.
-2
-Vorbehalten bleiben die besonderen Bestimmungen über die Spitäler, die
-ausserhalb des Kantons gelegen sind, und auf der Spitalliste stehen.
-3
-Vorbehalten bleiben die besonderen Bestimmungen, die in Anwendung von
-interkantonalen Vereinbarungen erlassen werden, insbesondere in Bezug auf
-das Spital Chablais, das zukünftige Spital Riviera-Chablais Vaud-Valais und
-die Universitätsspitäler.
-Art. 3
-Zuständige Behörden
-1
-Der Staatsrat erstellt die Spitalplanung nach den Bestimmungen des Dekrets
-betreffend die Spitalfinanzierung und den Bestimmungen des GKAI.
-2
-Der Staatsrat betraut das Departement, welches für das Gesundheitswesen
-zuständig ist (im Folgenden „das Departement“) mit der Ausführung der
-vorliegenden Verordnung. Insbesondere kann er das Departement im Rahmen
-seiner Planungsentscheide mit den betreffenden Vollzugsmodalitäten
-beauftragen.
+<sup>1</sup> Die vorliegende Verordnung präzisiert und ergänzt die Bestimmungen des Gesetzes über die Krankenanstalten und -institutionen vom 13. März 2014 (nachfolgend: GKAI) über die Planung und Finanzierung der Spitäler.
 
-810.20
--2Art. 4
-Richtlinien des Departements
-Das Departement erlässt bei Bedarf die nützlichen Richtlinien zur Anwendung
-der vorliegenden Verordnung. Sie behandeln insbesondere:
-a) die buchhalterischen Anforderungen, denen die Listenspitäler genügen
-müssen (Art.11);
-b) die Modalitäten der Organisation der Ausbildung des Personals und die
-Anrechnung der damit verbundenen Kosten (Art. 12 Abs. 2);
-c) die Vorlegung des Betriebsbudgets (Art. 14 Abs. 3);
-d) die Vorlegung des Investitionsbudgets (Art. 15 Abs. 2);
-e) die Finanzierung der Kosten für universitäre Lehre und Forschung (Art.
-24);
-f) die vorübergehenden Begleitmassnahmen in Verbindung mit den
-Änderungen der Tarifstruktur bezüglich des Anteils des Kantons an der
-Vergütung (Art. 19).
+###### Art. 2 Anwendungsbereich
 
-2. Abschnitt:
+<sup>1</sup> Die vorliegende Verordnung gilt für die Spitäler, die auf der Walliser Spitalliste aufgeführt sind.
 
-Spitalplanung
+<sup>2</sup> Vorbehalten bleiben die besonderen Bestimmungen über die Spitäler, die ausserhalb des Kantons gelegen sind und auf der Spitalliste aufgeführt sind.
 
-Art. 5
-Definitionen
-Im Sinne der vorliegenden Verordnung bedeuten:
-a) Spital, die Anstalten und ihre Abteilungen, wie sie in Artikel 39 Absatz 1
-KVG definiert werden, insbesondere die öffentlichen oder privaten
-Spitäler oder Kliniken für somatische Akutpflege, Psychiatrie und
-Rehabilitation;
-b) Spitalliste, die Liste der Spitäler, die vom Staatsrat aufgrund von Artikel
-39 KVG bezeichnet werden, um den Spitalpflegebedarf der Walliser
-Bevölkerung zu decken;
-c) Leistungsaufträge, die vom Staatsrat im Rahmen der Spitalplanung
-erteilten Aufträge. Der Staatsrat weist jedem Spital, das auf der Spitalliste
-steht, einen Auftrag zu, der das Spektrum der Leistungen festlegt, die diese
-Anstalt zulasten der Krankenversicherung erbringen kann. Die Aufträge
-bilden einen festen Bestandteil der Spitalliste;
-d) Leistungsverträge, die Verträge, die der Staatsrat in Anwendung von
-Artikel 5 des Dekrets betreffend die Spitalfinanzierung mit den Spitälern
-abschliessen kann. Der Vertrag ermöglicht es insbesondere, die mit dem
-Leistungsauftrag verbundenen strategischen und operativen Modalitäten
-zu präzisieren, wie zum Beispiel die Mengenfestlegung und die
-Finanzierung der Leistungen;
-e) Listenspital, ein Spital, das auf der Walliser Liste oder auf der Liste des
-Standortkantons steht.
-Art. 6
-Erstellung der Spitalliste
-1
-Der Staatsrat erstellt die Spitalliste aufgrund der vom Bundesrat aufgestellten
-Planungskriterien sowie der Kriterien von Artikel 3 des Dekrets betreffend die
-Spitalfinazierung.
-2
-Die in einem Verfahren zur Aufnahme in die Spitalliste befindlichen Spitäler
-sind verpflichtet, dem Staatsrat in Anwendung von Artikel 3 des Dekrets
-betreffend die Spitalfinanzierung die einschlägigen Informationen zu liefern.
-3
-Die Spitalliste wird regelmässig nachgeführt unter Berücksichtigung des
-Pflegebedarfs der Bevölkerung, der Entwicklung der Medizintechnologien
+<sup>3</sup> Vorbehalten bleiben die besonderen Bestimmungen die im Rahmen von interkantonalen Vereinbarungen erlassen werden, insbesondere in Bezug auf das Spital Riviera-Chablais Waadt-Wallis und die Universitätsspitäler.
 
-810.20
--3und der Pflegepraktiken, sowie der Angemessenheit, Qualität und
-Wirtschaftlichkeit der Leistungen.
-4
-Die nach Abschluss des Verfahrens publizierte Spitalliste kann laut Artikel
-53 Absatz 1 KVG mit einer Beschwerde beim Bundesverwaltungsgericht
-angefochten werden.
-Art. 7
-Verfahren zur Erstellung der Spitalliste
-Das Verfahren zur Erstellung der Spitalliste umfasst die folgenden Phasen:
-a) Bestimmung des Spitalpflegebedarfs der Gesamtheit der Walliser
-Versicherten;
-b) Festlegung des Angebots, das von Walliser Versicherten in Spitälern
-genutzt wird, die nicht auf der geltenden Walliser Spitalliste stehen
-(Vertragsspitäler im Sinne von Artikel 49a Absatz 4 KVG und
-Listenspitäler im Standortkanton im Sinne von Artikel 41 Absatz 1bis
-KVG);
-c) Bestimmung des Angebots, das mit der Aufnahme in die Walliser
-Spitalliste garantiert werden muss, um die Deckung des unter Buchstabe a
-bestimmten Bedarfs nach Abzug des unter Buchstabe b festgelegten
-Angebots sicherzustellen;
-d) Festlegung der Leistungsaufträge für das unter Buchstabe c bestimmte
-Angebot;
-e) Publikation einer Ausschreibung, beschränkt auf die Spitäler, welche die
-verlangten Leistungen erbringen könnten;
-f) Beurteilung der eingereichten Angebote und Auswahl der berücksichtigten
-Angebote aufgrund der vom Bundesrat festgelegten Kriterien und der auf
-nationaler Ebene angestellten Vergleiche, die in Anwendung des KVG
-insbesondere die Kosten und die Qualität der medizinischen Ergebnisse
-behandeln, sowie aufgrund der Verpflichtung des Spitals zur Einhaltung
-der in Artikel 3 des Dekrets betreffend die Spitalfinanzierung festgelegten
-Kriterien;
-g) Analyse der von der Kommission für Gesundheitsplanung
-berücksichtigten Angebote und Formulierung einer Beurteilung an den
-Staatsrat;
-h) Erteilung eines Leistungsauftrags an jedes ausgesuchte Spital durch den
-Staatsrat nach den Modalitäten, wie sie in Artikel 4 des Dekrets betreffend
-die Spitalfinanzierung festgelegt sind, sowie Aufnahme in die Spitalliste;
-i) Abschluss von Leistungsverträgen zwischen dem Staatsrat und den
-Spitälern.
-Art. 8
-Kriterien des Rückzugs von der Spitalliste
-1
-Das Departement überprüft periodisch, ob die in die Spitalliste
-aufgenommenen Anstalten den Leistungsauftrag einhalten.
-2
-Im Falle der Nichteinhaltung verlangt das Departement eine Stellungnahme
-vom betreffenden Spital.
-3
-Auf Antrag des Departements und nach der Beurteilung der Kommission für
-Gesundheitsplanung kann der Staatsrat den teilweisen oder vollständigen
-Entzug des Leistungsauftrags des betreffenden Spitals vornehmen und die
-Spitalliste anpassen.
+###### Art. 3 Zuständige Behörden
 
-810.20
--4Art. 9
-Kommission für Gesundheitsplanung
-1
-Die Kommission für Gesundheitsplanung ist im Rahmen der Spitalplanung
-beauftragt, dem Staatsrat insbesondere zu den folgenden Fragen eine
-Beurteilung zu liefern:
-a) die Einschätzung des Pflegebedarfs der Walliser Versicherten;
-b) die Aufnahme in die Liste, unter Einschluss der Erteilung von
-Leistungsaufträgen an die Spitäler;
-c) der teilweise oder vollständige Entzug von Leistungsaufträgen bei den
-Spitälern.
-2
-Die Kommission tritt auf Einladung des Präsidenten zusammen, wenn es die
-Umstände erfordern. Ihre administrative Unterstützung wird von der
-Dienststelle für Gesundheit sichergestellt.
+<sup>1</sup> Der Staatsrat erstellt die Spitalplanung gemäss den GKAI-Bestimmungen.
 
-3. Abschnitt:
+<sup>2</sup> Der Staatsrat betraut das Departement, das für das Gesundheitswesen zuständig ist (nachfolgend: das Departement), mit dem Vollzug der vorliegenden Verordnung. Er kann das Departement im Rahmen seiner Planungsentscheide insbesondere mit dem Erlass der entsprechenden Vollzugsmodalitäten beauftragen.
 
-KVG-Finanzierung
+###### Art. 4 Richtlinien des Departements
 
-Art. 10
-Definitionen
-Im Sinne der vorliegenden Verordnung bedeuten:
-a) Betriebsbudget, die voraussichtlichen Aufwendungen und Erträge der
-verschiedenen Tätigkeitsbereiche;
-b) Investitionsbudget, der voraussichtliche Betrag für den Erwerb oder
-Erstellung von beweglichen oder unbeweglichen Anlagegütern, die
-betriebsnotwendig sind;
-c) Kosten der Leistungen, die Gesamtheit der Aufwendungen, welche die
-Vergütung der Leistungen nach Bundesrecht bildet, einschliesslich jener
-Aufwendungen, die mit den Investitionen verbunden sind.
-Art. 11
-Kontenplan und Buchführungsgrundsätze
-1
-Die Finanz- und die analytische Buchführung der Listenspitäler entsprechen
-den Anforderungen der Bundesgesetzgebung und den Empfehlungen des
-Dachverbandes der Spitäler H+.
-2
-Das Departement kann gewisse kantonale Anforderungen auf dem Weg von
-Richtlinien präzisieren.
-Art. 12
-Kosten der Leistungen
-1
-Die Kosten der Leistungen müssen der erbrachten Leistung angepasst sein
-und den Grundsatz der Wirtschaftlichkeit einhalten.
-2
-Die Ausbildungskosten, die in die Tarife integriert sind, müssen die
-Richtlinien über die Modalitäten der Ausbildung einhalten, die vom
-Departement im Sinne von Artikel 3 des Dekrets betreffend die
-Spitalfinanzierung erlassen wurden.
-3
-Die Kosten, die den Grundsätzen und Richtlinien des Departements nicht
-genügen, werden bei der Berechnung der mit dem Leistungsauftrag
-verbundenen Kosten nicht angerechnet.
-Art. 13
-Grundsätze der Verbuchung bezüglich der Investitionen
-1
-Die Investitionen werden in der Bilanz aktiviert.
+<sup>1</sup> Das Departement erlässt gegebenenfalls die erforderlichen Richtlinien für den Vollzug der vorliegenden Verordnung. Sie behandeln insbesondere:
 
-810.20
--5Die mit den Investitionen verbundenen Aufwendungen umfassen die Zinsen
-und Abschreibungen auf den Investitionen, unter Einschluss der Abzahlungsund Mietgeschäfte, wie sie in der Verordnung über die Kostenermittlung und
-die Leistungserfassung durch Spitäler, Geburtshäuser und Pflegeheime in der
-Krankenversicherung (VKL) festgelegt sind. Sie sind grundsätzlich durch
-einen gleichwertigen Ertrag gedeckt. Der Anteil der Leistungsvergütung, der
-mit den Investitionen verbunden ist, wird separat in einem den Investitionen
-gewidmeten Fonds auf der Passivseite der Bilanz verbucht.
-3
-Wenn der Anteil der Vergütung der mit den Investitionen verbundenen
-Leistungen die Aufwendungen im Sinne von Absatz 2 übersteigen, erfolgt die
-Verbuchung der Differenz in einem Fonds im Passif der Bilanz, der den
-Investitionen zugeteilt ist.
-4
-Die Buchungsgrundsätze für Investitionen werden periodisch durch den
-Staatsrat neu evaluiert.
-2
+- a) die buchhalterischen Anforderungen, denen die Listenspitäler genügen müssen (Art.12);
+- b) die Modalitäten der Organisation der Ausbildung des Personals und die Anrechnung der damit verbundenen Kosten (Art. 13 Abs. 2);
+- c) die Vorlegung des Betriebsbudgets (Art. 15 Abs. 3);
+- d) die Vorlegung des Investitionsbudgets (Art. 16 Abs. 2);
+- e) die Finanzierung der Kosten für die universitäre Lehre (Art. 27);
+- f) die vorübergehenden Begleitmassnahmen in Verbindung mit den Änderungen der Tarifstruktur bezüglich des Anteils des Kantons an der Vergütung (Art. 20).
 
-Art. 14
-Betriebsbudget
-1
-Die Listenspitäler erstellen zuhanden des Departements bis zum 31. März ein
-Betriebsrahmenbudget, dem alle Belege beigefügt sind.
-2
-Die Listenspitäler erstellen auf den 30. August ein detailliertes
-Betriebsbudget (unter Einschluss eines Tätigkeitsbudgets pro Bereich).
-3
-Das Departement präzisiert mit Richtlinien den Grad der vorzulegenden
-Details.
-4
-Das Departement teilt den Listenspitälern das anerkannte Tätigkeitsbudget
-mit.
-Art. 15
-Investitionsbudget
-1
-Die Listenspitäler erstellen ein detailliertes Jahresbudget der Investitionen,
-die mit den Infrastrukturen und Ausstattungen verbunden sind, und sie
-übergeben es dem Departement auf den 30. August.
-2
-Das Departement präzisiert mit Richtlinien den Grad der vorzulegenden
-Details.
-3
-Nach ihrer Überprüfung entscheidet der Staatsrat über die eingereichten
-Budgets unter dem Gesichtspunkt der Wirtschaftlichkeit und der Einhaltung
-des Leistungsauftrags.
-Art. 16
-Modalitäten der Auszahlung der KVG-Finanzierung
-1
-Der Anteil des Kantons an der KVG-Finanzierung wird in monatlichen Raten
-bezahlt, die höchstens 95 Prozent des vom Departement anerkannten Budgets
-ausmachen.
-2
-Die Listenspitäler liefern dem Departement auf den 15. Januar jedes Jahres
-eine provisorische Abrechnung über die KVG-Finanzierung, und eine
-definitive Abrechnung auf den 30. April.
-3
-Das Departement bezahlt 97 Prozent der provisorischen Abrechnung, die
-anfangs Jahr berücksichtigt wurde. Der restliche Betrag wird nach der
-Genehmigung der definitiven Abrechnung bezahlt.
-4
-Wenn es die Umstände rechtfertigen, insbesondere in einem vertragslosen
-Zustand, kann der Staatsrat die mit der KVG-Finanzierung verbundenen
+# 2 Spitalplanung
 
-810.20
--6Anzahlungen vorzeitig leisten.
-Art. 17
-Tarifverträge
-1
-Das Departement kann, falls es dies für nötig erachtet, als Beobachter an den
-Verhandlungen über die Tarifverträge teilnehmen.
-2
-Vor der Genehmigung der Tarifverträge oder der Tariffestsetzung bei Fehlen
-einer Vereinbarung kann der Kanton, falls er es für nötig erachtet, die
-Vormeinung der Konventionskommission beantragen.
-Art. 18
-Schwankung der Anzahl Austritte oder Tage nach KVG
-Jede Schwankung von mehr als drei Prozent der Gesamtzahl der Austritte
-oder Tage nach KVG, die im Budget vorgesehen sind, das vom Departement
-mitgeteilt wurde, muss von den Listenspitälern im Lauf des Rechnungsjahres
-gerechtfertigt und gemeldet werden, und muss Gegenstand eines Gesuchs um
-eine Budgetanpassung bilden.
-Art. 19
-Begleitmassnahmen für die Einführung von neuen Tarifstrukturen
-1
-Im Falle der Einführung von neuen Tarifstrukturen im Rahmen der
-Vergütung der Spitalbehandlungen kann der Kanton für beschränkte Zeit
-Begleitmassnahmen vorsehen, um die Neutralität seiner Beteiligung
-sicherzustellen.
-2
-Das Departement präzisiert mittels Richtlinien die Modalitäten der
-Begleitmassnahmen.
+###### Art. 5 Definitionen
 
-4. Abschnitt:
+<sup>1</sup> Im Sinne der vorliegenden Verordnung wird verstanden unter:
 
-Kantonale Subventionierung
+- a) Spital: die Anstalten und ihre Abteilungen, wie sie in Artikel 39 Absatz 1 KVG definiert werden, insbesondere die öffentlichen oder privaten Spitäler oder Kliniken für somatische Akutversorgung, Psychiatrie und Rehabilitation;
+- b) Spitalliste: die Liste der vom Staatsrat für die Deckung des Spitalversorgungsbedarfs der Walliser Bevölkerung gemäss Artikel 39 KVG bezeichneten Spitäler;
+- c) Leistungsaufträge: die vom Staatsrat im Rahmen der Spitalplanung gemäss Artikel 9 GKAI erteilten Aufträge. Der Staatsrat weist jedem Spital, das auf der Spitalliste steht, einen Auftrag zu, der das Spektrum der Leistungen festlegt, die diese Anstalt zulasten der Krankenversicherung erbringen kann. Die Aufträge bilden einen festen Bestandteil der Spitalliste;
+- d) Leistungsverträge: die Verträge, die das Departement gemäss Artikel 10 GKAI mit den Spitälern abschliesst. Der Vertrag ermöglicht es insbesondere, die mit dem Leistungsauftrag verbundenen strategischen und operativen Modalitäten zu präzisieren, wie zum Beispiel der Leistungsumfang und die Leistungsfinanzierung;
+- e) Listenspital: ein Spital, das auf der Walliser Spitalliste oder auf der Liste des Standortkantons steht.
 
-Art. 20
-Definitionen
-Im Sinne der vorliegenden Verordnung bedeuten:
-a) Subventionierte Spitäler, die Spitäler oder Tätigkeitsbereiche in den
-Spitälern, die keinen Erwerbszweck verfolgen und Subventionen
-beanspruchen können;
-b) Berücksichtigte Ausgaben, die Ausgaben, die mit der Gesundheitsplanung
-verbunden sind und vom Departement jährlich über das Budget genehmigt
-werden, dies entsprechend dem Artikel 9 GKAI;
-c) Nicht berücksichtigte Ausgaben, die Ausgaben, für die eine kantonale
-Beteiligung ausgeschlossen ist.
-Art. 21
-Modalitäten der Gewährung und des Entzugs von Subventionen
-1
-Im Hinblick auf die Gewährung von Subventionen müssen die Spitäler beim
-Kanton aufgrund eines detaillierten und begründeten Dossiers ein schriftliches
-Gesuch einreichen.
-2
-Das Departement kann die ihm nützlich erscheinenden Schriftstücke und
-Dokumente verlangen, um zu prüfen, ob die Bedingungen für eine
-Subventionierung erfüllt sind.
-3
-Der Staatsrat kann den Entzug der Gewährung von Subventionen
-beschliessen, wenn das subventionierte Spital die Bedingungen nicht mehr
-erfüllt, oder wenn die Leistung für die Deckung des Gesundheitsbedarfs der
+###### Art. 6 Erstellung der Spitalliste
 
-810.20
--7Walliser Bevölkerung laut Gesundheitsplanung nicht mehr als unerlässlich
-anerkannt wird.
-4
-Der Staatsrat kann im Fall der Verletzung der in Artikel 7 GKAI
-vorgeschriebenen Subventionsbedingungen, der Verordnungen oder der
-Richtlinien des Departements die Rückerstattung der Gesamtheit oder eines
-Teils der gewährten Subventionen verlangen.
-5
-Der Staatsrat legt in einem Entscheid den Betrag der Rückerstattung, die
-Rückzahlungsfristen und den Zinssatz ab der Entstehung des
-Rückerstattungsanspruchs fest.
-6
-Unter Vorbehalt besonderer Bestimmungen findet das Gesetz über die
-Subventionen Anwendung.
-Art. 22
-Berücksichtigte und nicht berücksichtigte Ausgaben
-1
-Die Subventionierung erstreckt sich einzig auf die berücksichtigten
-Ausgaben.
-2
-Das Departement bestimmt die nicht berücksichtigten Ausgaben der
-subventionierten Spitäler bei der Prüfung des Budgets und bei der Prüfung des
-Rechnungsabschlusses der Spitäler.
-Art. 23
-Modalitäten der Auszahlung der Subventionen
-Die Subventionen werden den Spitälern in regelmässigen Anzahlungen
-überwiesen. Der Saldo wird nach der Genehmigung der definitiven
-Abrechnung überwiesen.
-Art. 24
-Gemeinwirtschaftliche Leistungen
-1
-Die Beteiligung des Kantons an den berücksichtigten Betriebs- und
-Investitionsausgaben der gemeinwirtschaftlichen Leistungen erstreckt sich im
-Rahmen der im Budget verfügbaren Mittel auf Leistungen, die zur
-Gesundheitsplanung gehören, und deren Finanzierung trotz einer rationellen
-und effizienten Geschäftsführung nicht sichergestellt werden kann.
-2
-Die Kosten der subventionierten Spitäler für universitäre Lehre und
-Forschung im Sinne von Artikel 49 Absatz 3 KVG werden den Richtlinien
-des Departements entsprechend vom Kanton finanziert.
-3
-Für das geriatrische Tagesspital, die psychiatrischen Behandlungszentren und
-das Tagesspital der psychiatrischen und psychogeriatrischen Spitäler, unter
-Ausschluss der Liaisonpsychiatrie, kann der Kanton die berücksichtigten
-Ausgaben decken, die nicht von den Krankenversicherern oder von anderen
-Versicherern übernommen werden können.
-4
-Der Staatsrat kann gewisse sonstige Leistungen für die Subventionierung
-anerkennen.
-5
-Das Departement bestimmt die berücksichtigten Ausgaben jährlich über das
-Budget.
-Art. 25
-Pilotprojekte
-1
-Im Rahmen der Gesundheitsplanung, der Finanzkompetenzen und der im
-Budget verfügbaren Mittel kann das Departement den subventionierten
-Spitälern eine finanzielle Beteiligung für Pilotprojekte gewähren, die
+<sup>1</sup> Der Staatsrat erstellt die Spitalliste gemäss den Planungskriterien aus Ab- schnitt 11 der Verordnung über die Krankenversicherung vom 27. Juni 1995 (KVV) und gemäss Artikel 8 und 9 GKAI. Der Staatsrat kann für jede Versorgungsart eine separate Liste erstellen (insbesondere somatische Akutversorgung, Rehabilitation, Psychiatrie).
 
-810.20
--8insbesondere die Einführung von Instrumenten zur Messung, zur Analyse und
-zur Behandlung der Pflegequalität, der Patientensicherheit und der Billigkeit
-der Leistungen betreffen.
-2
-Nach Anhörung der subventionierten Spitäler legt das Departement den
-Betrag fest und präzisiert die Modalitäten der Subventionierung der
-Pilotprojekte, an denen die subventionierten Spitäler teilnehmen müssen.
-3
-Die Pilotprojekte bilden Gegenstand einer regelmässigen Evaluation.
-Art. 26
-Allfällige Zusatzbudgets
-1
-Sofern es sich nicht um laufende Ausgaben handelt, deren Entwicklung mit
-der erforderlichen Sorgfalt verfolgt werden kann, können die subventionierten
-Spitäler im Laufe des Rechnungsjahrs, falls notwendig, dringlich und
-unvorhersehbar, beim Departement um ein Zusatzbudget nachsuchen.
-2
-Das Departement entscheidet über die Annahme oder Ablehnung dieser
-Gesuche. Gegebenenfalls übermittelt es sie nach den geltenden Verfahren an
-den Staatsrat oder an den Grossen Rat.
+<sup>2</sup> Spitäler, die sich im Aufnahmeverfahren auf die Spitalliste befinden, sind verpflichtet, dem Staatsrat alle gemäss Artikel 8 GKAI sachdienlichen Informationen zur Verfügung zu stellen.
 
-5. Abschnitt:
+<sup>3</sup> Die Spitalliste wird unter Berücksichtigung des Versorgungsbedarfs der Bevölkerung, des technischen, medizinischen und pflegerischen Fortschritts sowie der Wirksamkeit, Qualität und Wirtschaftlichkeit der Leistungen regelmässig aktualisiert.
 
-Schlussbestimmungen
+<sup>4</sup> Die nach Abschluss des Verfahrens publizierte Spitalliste kann laut Artikel 53 Absatz 1 KVG mit einer Beschwerde beim Bundesverwaltungsgericht angefochten werden.
 
-Art. 27
-Kontrollen und Sanktionen
-1
-Die auf der Liste stehenden und/oder subventionierten Spitäler bilden
-Gegenstand von Kontrollen durch das Departement, welche die Einhaltung
-der Planung, der Leistungsaufträge und –verträge, der Wirtschaftlichkeit der
-Leistungen, des Budgets, der Rechnungslegung und der Verwendung der
-KVG-Finanzierung und der kantonalen Subventionen umfasst.
-2
-Auf Antrag des Departements verkürzt, suspendiert oder streicht der Staatsrat
-die Subventionen für den Fall, dass die subventionierten Spitäler das Gesetz,
-die Verordnungen oder die Richtlinien des Departements nicht einhalten
-sollte.
-3
-Auf Antrag des Departements verkürzt, suspendiert oder streicht der Staatsrat
-die Leistungsaufträge für den Fall, dass die auf der Liste stehenden und/oder
-subventionierten Spitäler das Gesetz, die Verordnungen oder die Richtlinien
-des Departements nicht einhalten sollten.
-Art. 28
-Rechtswege
-Unter Vorbehalt besonderer Bestimmungen findet das Gesetz über das
-Verwaltungsverfahren
-und
-die
-Verwaltungsrechtspflege
-(VVRG)
-Anwendung.
-Art. 29
-Aufhebung
-Alle Bestimmungen, die dieser Verordnung zuwiderlaufen, werden
-aufgehoben, namentlich die Artikel 4, 5 Absatz 1 und 2, die Artikel 6, 7, 9, 11
-und von 13 bis 35 der Verordnung über die Gesundheitsplanung und die
-Subventionierung der Krankenanstalten und –institutionen vom 19. Dezember
-2007.
+###### Art. 7 Verfahren zur Erstellung der Spitalliste
 
-810.20
--9Art. 30
-Inkrafttreten
-1
-Das Departement wird mit der Ausführung dieser Verordnung beauftragt.
-2
-Sie wird im Amtsblatt veröffentlicht und tritt am 1. Januar 2012 in Kraft.
-So angenommen im Staatsrat zu Sitten, den 30. Mai 2012.
-Die Präsidentin des Staatsrates: Esther Waeber-Kalbermatten
-Der Staatskanzler: Philipp Spörri
+<sup>1</sup> Die Spitalliste wird gemäss folgenden Schritten erstellt:
 
-Powered by TCPDF (www.tcpdf.org)
+- a) Bestimmung des Spitalversorgungsbedarfs der Gesamtheit der im Wallis versicherten Personen;
+- b) Festlegung des Angebots, das von Walliser Versicherten in Spitälern genutzt wird, die nicht auf der geltenden Walliser Spitalliste aufgeführt sind (Vertragsspitäler im Sinne von Artikel 49a Absatz 4 KVG und Listenspitäler im Standortkanton im Sinne von Artikel 41 Absatz 1<sup>bis</sup> KVG);
+- c) Bestimmung des Angebots, das mit der Aufnahme auf die Walliser Spitalliste garantiert werden muss, um die Deckung des unter Buchstabe a bestimmten Bedarfs nach Abzug des unter Buchstabe b festgelegten Angebots sicherzustellen;
+- d) Festlegung der Leistungsaufträge für das unter Buchstabe c bestimmte Angebot;
+- e) Publikation der Ausschreibung für die Spitäler, die in der Lage sind, die verlangten Leistungen zu erbringen;
+- f) Beurteilung der eingereichten Angebote und Auswahl der berücksichtigten Angebote aufgrund der unter Abschnitt 11 KVV und in Artikel 8 und 9 GKAI aufgeführten Planungskriterien und der auf nationaler Ebene insbesondere zur Wirtschaftlichkeit und Qualität der Leistungserbringung gemäss KVG durchgeführten Vergleiche;
+- g) Vernehmlassung zu den Leistungsauftragsentwürfen bei den Spitälern, die ein Angebot eingereicht haben;
+- h) Die Kommission für Gesundheitsplanung prüft die Leistungsauftragsentwürfe und die Ergebnisse des Vernehmlassungsverfahren und gibt dem Staatsrat eine entsprechende Vormeinung ab;
+- i) Erteilung der Leistungsaufträge an die berücksichtigten Spitäler durch den Staatsrat gemäss den Modalitäten aus Artikel 9 GKAI sowie Aufnahme auf die Spitalliste;
+- j) Abschluss von Leistungsverträgen zwischen dem Departement und den Spitälern; die Verträge haben grundsätzlich eine Kündigungsfrist von 6 Monaten, unter Vorbehalt von Artikel 8 der vorliegenden Verordnung.
+
+<sup>2</sup> Vorbehalten bleiben die Bestimmungen aus dem Gesundheitsgesetz vom 14. Februar 2008 über die Versorgungssicherheit und Patientensicherheit.
+
+<sup>3</sup> Aus Gründen der öffentlichen Gesundheit und der Deckung des Versorgungsbedarfs kann der Staatsrat zeitlich befristete Aufträge vergeben bis zum Abschluss des oben beschriebenen ordentlichen Auswahlverfahrens.
+
+###### Art. 8 Kriterien für den Ausschluss von der Spitalliste
+
+<sup>1</sup> Das Departement prüft regelmässig, ob die auf der Spitalliste aufgeführten Anstalten den Leistungsauftrag und die Bedingungen für die Aufnahme auf die Spitalliste einhalten.
+
+<sup>2</sup> Bei Nichteinhaltung verlangt das Departement eine Stellungnahme des betreffenden Spitals.
+
+<sup>3</sup> Der Staatsrat kann auf Antrag des Departements und nach Einholen der Vormeinung der Kommission für Gesundheitsplanung einen teilweisen oder vollständigen Entzug des Leistungsauftrags des betreffenden Spitals erlassen und die Spitalliste unverzüglich anpassen.
+
+###### Art. 9 Kommission für Gesundheitsplanung
+
+<sup>1</sup> Die Kommission für Gesundheitsplanung ist im Rahmen der Spitalplanung beauftragt, dem Staatsrat insbesondere zu den folgenden Punkten eine Vormeinung abzugeben:
+
+- a) die Aufnahme auf die Liste einschliesslich die Vergabe der Leistungsaufträge an die Spitäler;
+- b) der teilweise oder vollständige Entzug der Leistungsaufträge der Spitäler.
+
+<sup>2</sup> Der Präsident oder die Präsidentin beruft die Kommission zu allen anderen Themen der Gesundheitsplanung ein, wenn es die Umstände gemäss Artikel 11 GKAI verlangen.
+
+<sup>3</sup> Die Kommission erstattet dem Staatsrat jährlich einen Tätigkeitsbericht und veröffentlicht diesen.
+
+###### Art. 10 Veröffentlichung der Statistiken
+
+<sup>1</sup> Die Veröffentlichung der Statistiken wird in einer spezifischen Verordnung geregelt.
+
+# 3 KVG-Finanzierung - Allgemeine Bedingungen
+
+###### Art. 11 Definitionen
+
+<sup>1</sup> Im Sinne der vorliegenden Verordnung bedeuten:
+
+- a) Betriebsbudget: die voraussichtlichen Aufwendungen und Erträge der verschiedenen Tätigkeitsbereiche;
+- b) Investitionsbudget: der voraussichtliche Betrag für den Erwerb oder Erstellung von betriebsnotwendigen beweglichen oder unbeweglichen Anlagegütern;
+- c) Kosten der Leistungen: die Gesamtheit der Aufwendungen, welche die Vergütung der Leistungen nach Bundesrecht bildet, einschliesslich jener Aufwendungen, die mit den Investitionen verbunden sind.
+
+###### Art. 12 Kontenplan und Buchführungsgrundsätze
+
+<sup>1</sup> Die Finanz- und die analytische Buchführung der Listenspitäler entsprechen den Anforderungen der Bundesgesetzgebung und den Empfehlungen des Dachverbandes der Spitäler H+.
+
+<sup>2</sup> Das Departement kann gewisse kantonale Anforderungen in Richtlinien festlegen, insbesondere bezüglich der Rechnungsprüfung der Listenspitäler.
+
+###### Art. 13 Kosten der Leistungen
+
+<sup>1</sup> Die Kosten müssen der erbrachten Leistung angepasst sein und den Grundsatz der Wirtschaftlichkeit berücksichtigen.
+
+<sup>2</sup> Für die in die Tarife integrierten Ausbildungskosten gelten die Weisungen des Departements über die Modalitäten der Organisation der Ausbildung gemäss Artikel 8 Absatz 1 Buchstabe e GKAI.
+
+<sup>3</sup> Die Kosten, die den Grundsätzen und Richtlinien des Departements nicht genügen, werden bei der Berechnung der mit dem Leistungsauftrag verbundenen Kosten nicht berücksichtigt.
+
+###### Art. 14 Buchungsgrundsätze betreffend Investitionen
+
+<sup>1</sup> Die Investitionen von Listenspitälern werden in der Bilanz aktiviert.
+
+<sup>2</sup> Die mit den Investitionen verbundenen Aufwendungen umfassen die Zinsen und Abschreibungen auf den Investitionen, unter Einschluss der Abzahlungs- und Mietgeschäfte, wie sie in der Verordnung über die Kostenermittlung und die Leistungserfassung durch Spitäler, Geburtshäuser und Pflegeheime in der Krankenversicherung vom 3. Juli 2002 (VKL) festgelegt sind. Sie sind grundsätzlich durch einen gleichwertigen Ertrag gedeckt.
+
+<sup>3</sup> Der entsprechende Anteil der Vergütung wird zur Deckung des Investitionsaufwandes verwendet.
+
+<sup>4</sup> Wenn der Anteil der Vergütung der mit den Investitionen verbundenen Leistungen die Aufwendungen im Sinne von Absatz 2 übersteigen, kann die Differenz in einem Fonds für Investitionen auf der Passivseite der Bilanz verbucht werden.
+
+<sup>5</sup> Die Buchungsgrundsätze für Investitionen werden periodisch durch den Staatsrat neu evaluiert.
+
+###### Art. 15 Betriebsbudget
+
+<sup>1</sup> Die Listenspitäler erstellen zuhanden des Departements bis zum 31. März ein Betriebsrahmenbudget, dem alle Belege beigefügt sind.
+
+<sup>2</sup> Die Listenspitäler erstellen auf den 30. August ein detailliertes Betriebsbudget (unter Einschluss eines Tätigkeitsbudgets pro Bereich).
+
+<sup>3</sup> Das Departement präzisiert mit Richtlinien den Grad der vorzulegenden Details.
+
+<sup>4</sup> Das Departement teilt den Listenspitälern das anerkannte Tätigkeitsbudget mit.
+
+###### Art. 16 Investitionsbudget
+
+<sup>1</sup> Die Listenspitäler erstellen ein detailliertes Jahresbudget der Investitionen, die mit den Infrastrukturen und Einrichtungen verbunden sind und übergeben es dem Departement auf den 30. August.
+
+<sup>2</sup> Das Departement präzisiert den Detaillierungsgrad in einer Richtlinie.
+
+<sup>3</sup> Nach ihrer Überprüfung entscheidet der Staatsrat über die eingereichten Budgets im Hinblick auf die Wirtschaftlichkeit und die Einhaltung des Leistungsauftrags.
+
+###### Art. 17 Modalitäten der Auszahlung der KVG-Finanzierung
+
+<sup>1</sup> Der Anteil des Kantons an der KVG-Finanzierung wird in monatlichen Raten bezahlt, die höchstens 95 Prozent des vom Departement anerkannten Budgets ausmachen.
+
+<sup>2</sup> Die Listenspitäler liefern dem Departement auf den 15. Januar jedes Jahres eine provisorische Abrechnung über die KVG-Finanzierung und eine definitive Abrechnung auf den 30. April.
+
+<sup>3</sup> Das Departement bezahlt 97 Prozent der provisorischen Abrechnung, die anfangs Jahr berücksichtigt wurde. Der restliche Betrag wird nach der Genehmigung der definitiven Abrechnung bezahlt, unter Vorbehalt der Bestimmungen aus Abschnitt 4 über den Gesamtumfang der kantonalen Vergütung und das Globalbudget.
+
+<sup>4</sup> Wenn es die Umstände rechtfertigen, insbesondere in einem vertragslosen Zustand, kann der Staatsrat die mit der KVG-Finanzierung verbundenen Akontozahlungen vorzeitig leisten.
+
+###### Art. 18 Tarifverträge
+
+<sup>1</sup> Das Departement kann, falls es dies für nötig erachtet, als Beobachter an den Verhandlungen über die Tarifverträge beiwohnen.
+
+###### Art. 19 Schwankung der Anzahl Austritte oder Tage nach KVG
+
+<sup>1</sup> Jede Schwankung von mehr als drei Prozent der Gesamtzahl der Austritte oder Tage nach KVG, die im Budget vorgesehen sind, das vom Departement mitgeteilt wurde, muss von den Listenspitälern im Lauf des Rechnungsjahres gerechtfertigt und gemeldet werden.
+
+###### Art. 20 Begleitmassnahmen für die Einführung von neuen Tarifstrukturen
+
+<sup>1</sup> Im Falle der Einführung von neuen Tarifstrukturen im Rahmen der Vergütung der Spitalbehandlungen kann der Kanton für beschränkte Zeit Begleitmassnahmen vorsehen, um die Neutralität seiner Beteiligung sicherzustellen.
+
+<sup>2</sup> Das Departement präzisiert mittels Richtlinien die Modalitäten der Begleitmassnahmen.
+
+# 4 KVG-Finanzierung - Gesamtumfang der Vergütungen des Kantons und Globalbudget
+
+###### Art. 21 Gesamtumfang der Vergütungen des Kantons
+
+<sup>1</sup> Das Departement legt jährlich den Gesamtumfang der Vergütungen des Kantons gemäss Artikel 13 GKAI fest, dabei werden die im Kanton erbrachten Leistungen von den ausserkantonal erbrachten Leistungen separat ausgewiesen.
+
+<sup>2</sup> Das Departement erstellt Unterkategorien nach Leistungen und Tätigkeitsbereichen.
+
+<sup>3</sup> Bei einer Überschreitung des Aktivitätsvolumens pro Leistungs- oder Tätigkeitsbereich entspricht der variable Teil pro Leistungserbringer, der das Budget übersteigt, 30 Prozent der Differenz zwischen dem auf der Grundlage der tatsächlichen Tätigkeit des berücksichtigten Leistungserbringers berechneten Betrag (Gesamtumfang laut effektiver Tätigkeit) und der budgetierten finanziellen Beteiligung für diesen Leistungserbringer (Gesamtumfang laut Budget). Die definitive Beteiligung des Kantons pro Leistungserbringer wird anhand nachfolgender Formel bestimmt: Gesamtumfang laut Budget plus 30 Prozent der Budgetüberschreitung (Gesamtumfang laut effektiver Tätigkeit minus Gesamtumfang laut Budget).
+
+###### Art. 22 Globalbudget
+
+<sup>1</sup> Gemäss Artikel 12 Absatz 2 GKAI kann der Kanton für die Finanzierung gewisser Leistungen ein Globalbudget im Sinne von Artikel 51 KVG festlegen.
+
+<sup>2</sup> Der Staatsrat legt das Globalbudget auf Antrag des Departements und nach Einholen der Vormeinung der betroffenen Leistungserbringer und Versicherer fest.
+
+<sup>3</sup> Die in Artikel 21 der vorliegenden Verordnung vorgesehenen Bestimmungen gelten nicht für Leistungen, für die ein Globalbudget gilt.
+
+# 5 Kantonale Subventionierung
+
+###### Art. 23 Definitionen
+
+<sup>1</sup> Im Sinne der vorliegenden Verordnung bedeuten:
+
+- a) Subventionierte Spitäler: nicht gewinnorientierte Spitäler oder nicht gewinnorientierte Tätigkeitsbereiche von Spitälern, die Subventionen beanspruchen können;
+- b) Berücksichtigte Ausgaben: die Ausgaben, die mit der Gesundheitsplanung verbunden sind und vom Departement jährlich über das Budget genehmigt werden entsprechend Artikel 16 GKAI;
+- c) nicht berücksichtigte Ausgaben: die Ausgaben, für die eine kantonale Beteiligung ausgeschlossen ist.
+
+###### Art. 24 Modalitäten der Gewährung und des Entzugs von Subventionen
+
+<sup>1</sup> Im Hinblick auf die Gewährung von Subventionen müssen die Spitäler beim Kanton aufgrund eines detaillierten und begründeten Dossiers ein schriftliches Gesuch einreichen.
+
+<sup>2</sup> Das Departement kann die ihm nützlich erscheinenden Schriftstücke und Dokumente verlangen, um zu prüfen, ob die Bedingungen für eine Subventionierung erfüllt sind.
+
+<sup>3</sup> Der Staatsrat kann den Entzug der Gewährung von Subventionen beschliessen, wenn das subventionierte Spital die Bedingungen nicht mehr erfüllt oder wenn die Leistung für die Deckung des Gesundheitsbedarfs der Walliser Bevölkerung laut Gesundheitsplanung nicht mehr als unerlässlich anerkannt wird.
+
+<sup>4</sup> Der Staatsrat kann im Fall der Verletzung der in Artikel 14 GKAI vorgeschriebenen Subventionsbedingungen, der Verordnungen oder der Richtlinien des Departements die Rückerstattung der Gesamtheit oder eines Teils der gewährten Subventionen verlangen.
+
+<sup>5</sup> Der Staatsrat legt in einem Entscheid den Betrag der Rückerstattung, die Rückzahlungsfristen und den Zinssatz ab der Entstehung des Rückerstattungsanspruchs fest.
+
+<sup>6</sup> Unter Vorbehalt besonderer Bestimmungen findet das Gesetz über die Subventionen Anwendung.
+
+###### Art. 25 Berücksichtigte und nicht berücksichtigte Ausgaben
+
+<sup>1</sup> Die Subventionierung erstreckt sich einzig auf die berücksichtigten Ausgaben.
+
+<sup>2</sup> Das Departement bestimmt die nicht berücksichtigten Ausgaben der subventionierten Spitäler bei der Prüfung des Budgets und bei der Prüfung der Rechnung der Spitäler.
+
+###### Art. 26 Modalitäten der Auszahlung der Subventionen
+
+<sup>1</sup> Die Subventionen werden den Spitälern mit regelmässigen Akontozahlungen überwiesen. Der Saldo wird nach der Genehmigung der definitiven Abrechnung überwiesen.
+
+###### Art. 27 Gemeinwirtschaftliche Leistungen
+
+<sup>1</sup> Die Beteiligung des Kantons an den berücksichtigten Betriebs- und Investitionsausgaben der gemeinwirtschaftlichen Leistungen erstreckt sich im Rahmen der im Budget verfügbaren Mittel auf Leistungen, die zur Gesundheitsplanung gehören und deren Finanzierung trotz einer rationellen und effizienten Geschäftsführung nicht sichergestellt werden kann.
+
+<sup>2</sup> Die Kosten der subventionierten Spitäler für universitäre Lehre im Sinne von Artikel 49 Absatz 3 KVG werden den Richtlinien des Departements entsprechend vom Kanton finanziert.
+
+<sup>3</sup> Für das geriatrische Tagesspital, die psychiatrischen Behandlungszentren und das Tagesspital der psychiatrischen und psychogeriatrischen Spitäler, unter Ausschluss der Liaisonpsychiatrie, kann der Kanton die berücksichtigten Ausgaben decken, die nicht von den Krankenversicherern oder von anderen Versicherern übernommen werden können.
+
+<sup>4</sup> Der Staatsrat kann gewisse sonstige Leistungen, insbesondere die in Artikel 21 GKAI genannten Leistungen, für die Subventionierung anerkennen.
+
+<sup>5</sup> Das Departement bestimmt die berücksichtigten Ausgaben jährlich über das Budget.
+
+###### Art. 28 Pilotprojekte
+
+<sup>1</sup> Das Departement kann sich im Rahmen der Gesundheitsplanung, der finanziellen Zuständigkeit und des Voranschlags finanziell an Pilotprojekten in Spitälern beteiligen, insbesondere wenn diese die Einführung von Mess- und Analyseinstrumente zur Qualitätssicherung sowie den Umgang mit der Versorgungsqualität, die Patientensicherheit und die Wirksamkeit der Leistungen betreffen.
+
+<sup>2</sup> Das Departement legt nach Anhörung der subventionierten Spitäler den Betrag fest und präzisiert die Modalitäten der Subventionierung der Pilotprojekte, an denen sich die subventionierten Spitäler beteiligen müssen.
+
+<sup>3</sup> Die Pilotprojekte werden regelmässig evaluiert.
+
+###### Art. 29 Allfällige Zusatzbudgets
+
+<sup>1</sup> Sofern es sich nicht um laufende Ausgaben handelt, deren Entwicklung mit der erforderlichen Sorgfalt verfolgt werden kann, können die subventionierten Spitäler im Laufe des Rechnungsjahrs, falls notwendig, dringlich und unvorhersehbar, beim Departement um ein Zusatzbudget nachsuchen.
+
+<sup>2</sup> Das Departement entscheidet über die Annahme oder Ablehnung dieser Gesuche. Gegebenenfalls übermittelt es sie nach den geltenden Verfahren an den Staatsrat oder an den Grossen Rat.
+
+###### Art. 30 Versicherte von anderen Sozialversicherungen als jener des KVG
+
+<sup>1</sup> Wenn die Bundesgesetzgebung zu den anderen Sozialversicherungen als jener des KVG im Sinne von Artikel 17 GKAI trotz rationellem und effizienten Vorgehen keine vollständige Deckung der Kosten der betreffenden Leistungen gewährt, kann die Differenz durch den Kanton zu denselben Bedingungen, die für gemeinwirtschaftliche Leistungen gelten, übernommen werden (Art. 27).
+
+# 6 Schlussbestimmungen
+
+###### Art. 31 Rechtswege
+
+<sup>1</sup> Unter Vorbehalt besonderer Bestimmungen gilt das Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege (VVRG).
+
+###### Art. 32 Aufhebung
+
+<sup>1</sup> Alle Bestimmungen, die dieser Verordnung zuwiderlaufen werden aufgehoben, namentlich die Verordnung über die Spitalplanung und -finanzierung vom 30. Mai 2012.
+
+###### Art. 33 Inkrafttreten
+
+<sup>1</sup> Das Departement ist mit dem Vollzug dieser Verordnung beauftragt.
+
+<sup>2</sup> Sie wird im Amtsblatt veröffentlicht und tritt gleichzeitig mit dem Gesetz über die Krankenanstalten und -institutionen vom 13. März 2014 (GKAI) in Kraft.
+
+CSW BO/Abl. 41/2014, 43/2014
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| 01.10.2014 | 01.01.2015 | Erlass | Erstfassung | BO/Abl. 41/2014, 43/2014 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| Erlass | 01.10.2014 | 01.01.2015 | Erstfassung | BO/Abl. 41/2014, 43/2014 |
