@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "187.143"
 title: "Verordnung der Synode über Entschädigungen in der Evangelischen Landeskirche des Kantons Thurgau"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/187.143/versions/926/show_as_json"
+version: "2015-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/187.143/versions/1126/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18401"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung der Synode über Entschädigungen in der Evangelischen Landeskirche des Kantons Thurgau
 
-vom 26.11.2012 (Stand 01.01.2013)
+vom 26.11.2012 (Stand 01.01.2015)
 
 # 1. Allgemeine Bestimmungen
 
@@ -56,9 +56,10 @@ vom 26.11.2012 (Stand 01.01.2013)
 - 1. Beitrag an die reinen Kurskosten:
   -  für kantonale, vom Kirchenrat als obligatorisch erklärte Kurse: Landeskirche 100 %;
   -  für kantonale, vom Kirchenrat empfohlene freiwillige Kurse und Supervision: Landeskirche 50 %, Kirchgemeinde 50 %;
-  -  für übrige Kurse und Supervision: Landeskirche 30 %, Kirchgemeinde 50-70 %.
+  -  für übrige Kurse und Supervision: Landeskirche 30 %, Kirchgemeinde 50-70 %;
+  -  für Overheadkosten, die von offiziellen schweizerischen landeskirchlichen Anbietern in Rechnung gestellt werden: Landeskirche 100 %.
 - 2. Verpflegung und Unterkunft: Kursteilnehmende leisten einen Selbstbehalt von 25 % der Kosten für Verpflegung und Unterkunft. Der Restbetrag, höchstens aber Fr. 135.– für die Vollpension pro Tag, wird aufgeteilt wie die reinen Kurskosten.
-- 3. Als maximale Nettokosten für Kursgeld, Verpflegung und Unterkunft werden Fr. 2 500.– pro Woche bzw. Fr. 500.– pro Kurstag anerkannt. Als maximale Kosten für Einzel-Supervision werden pro Stunde Fr. 160.– anerkannt.
+- 3. \* Als maximale Nettokosten für Kursgeld, Verpflegung und Unterkunft werden Fr. 2 500.– pro Woche beziehungsweise Fr. 500.– pro Kurstag anerkannt, miteingerechnet allfällige in Rechnung gestellte Overheadkosten. Anstelle von Kursen können pro Jahr maximal 10 Stunden Einzel-Supervision in Anspruch genommen werden. Als maximale Kosten für Einzel-Supervision werden pro Stunde Fr. 160.– anerkannt.
 
 <sup>2</sup> An Kosten für Reise und Kursmaterial werden keine Beiträge ausgerichtet.
 
@@ -86,35 +87,44 @@ vom 26.11.2012 (Stand 01.01.2013)
 
 <sup>1</sup> Die vertretungsweise Übernahme der im Folgenden genannten Dienste wird wie folgt entschädigt:
 
-- 1. Gottesdienst
+- 1. \* Gottesdienst
   -  Jeder weitere Gottesdienst am gleichen Tag
-- 2. Jugendgottesdienst
+- 2. \* Jugendgottesdienst
   -  Jeder weitere Jugendgottesdienst am gleichen Tag
-- 3. Trauung inklusive Vorgespräch
-- 4. Abdankung inklusive Vorgespräch
-- 5. Bereitschaftsdienst für Kasualien pro Woche
-- 6. Heimgottesdienst
+- 3. \* Trauung inklusive Vorgespräch
+- 4. \* Abdankung inklusive Vorgespräch
+- 5. \* Bereitschaftsdienst für Kasualien pro Woche
+- 6. \* Heimgottesdienst
   -  Jeder weitere Heimgottesdienst am gleichen Tag
-- 7. Konfirmationsunterricht Einzellektion
+- 7. \* Konfirmationsunterricht Einzellektion (45 Min.)
 
 # 6. Tätigkeit in Sitzungen
 
 ###### § 10 Sitzungsgelder
 
-<sup>1</sup> Die Sitzungsgelder richten sich nach folgenden Ansätzen:
+<sup>1</sup> Die Sitzungsgelder für die Mitglieder der Synode richten sich nach folgenden Ansätzen: \*
 
-- 1. Ganzer Tag (über 4 Std.)
-- 2. Halber Tag (bis zu 4 Std.)
+- 1. \* Ganzer Tag:
+- 2. \* Halber Tag:
 
-<sup>2</sup> Aktenstudium gehört zum Kommissionsauftrag.
+Halbtagessitzungen sind Sitzungen, die weder länger als 4 Stunden dauern, noch die üblichen Pausenzeiten von 12.30 bis 13.30 Uhr sowie 18.00 bis 19.00 Uhr ganz oder teilweise einschliessen.
 
-<sup>3</sup> Sitzungsgelder werden nur an die im Protokoll aufgeführten Teilnehmenden ausgerichtet. Der Aktuar oder die Aktuarin des entsprechenden Gremiums führt eine Präsenzliste.
+<sup>2</sup> Die Sitzungsgelder für Mitglieder von Kommissionen und Arbeitsgruppen richten sich nach folgenden Ansätzen: \*
+
+- 1. \* Ganzer Tag (über 4 Stunden):
+- 2. \* Halber Tag (bis zu 4 Stunden):
+
+<sup>3</sup> Aktenstudium gehört zum Auftrag. \*
+
+<sup>4</sup> Sitzungsgelder werden nur an die im Protokoll aufgeführten Teilnehmenden ausgerichtet. Der Aktuar oder die Aktuarin des entsprechenden Gremiums führt eine Präsenzliste. \*
 
 ###### § 11 Präsidialzulage, Protokollführung
 
-<sup>1</sup> Wer eine Sitzung der Synode leitet oder deren Protokoll erstellt, erhält eine Zulage von Fr. 500.–.
+<sup>1</sup> Wer eine Sitzung der Synode leitet, erhält eine Zulage von Fr. 500.–. \*
 
-<sup>2</sup> Wer eine Sitzung des Synodalbüros, einer Kommission oder einer Arbeitsgruppe leitet oder deren Protokoll erstellt, erhält eine Zulage von Fr. 140.– bei einer Ganztagessitzung bzw. von Fr. 95.– bei einer Halbtagessitzung.
+<sup>2</sup> Die Protokollführung einer Synode wird mit Fr. 1 000.– für eine ganztägige Sitzung beziehungsweise mit Fr. 500.– für eine Halbtagessitzung entschädigt. Ist die mit der Protokollführung betraute Person nicht Mitglied der Synode, so erhält sie als Präsenzzeitentschädigung an der Sitzung zusätzlich das übliche Sitzungsgeld. \*
+
+<sup>3</sup> Wer eine Sitzung des Synodalbüros, einer synodalen oder kirchenrätlichen Kommission oder einer Arbeitsgruppe leitet oder deren Protokoll erstellt, erhält eine Zulage von Fr. 140.– bei einer Ganztagessitzung beziehungsweise von Fr. 95.– bei einer Halbtagessitzung. \*
 
 ###### § 12 Berichte, Referate
 
@@ -146,13 +156,19 @@ vom 26.11.2012 (Stand 01.01.2013)
 
 <sup>1</sup> Der Aktuar oder die Aktuarin erstellt die Abrechnung für die Entschädigung sämtlicher Mitglieder der Kommission. Diese wird durch das Präsidium visiert und dem Kirchenrat weitergeleitet.
 
-# 8. Entschädigung der Dekane oder Dekaninnen und der Mentoren oder Mentorinnen
+# 8. Entschädigung der Dekane oder Dekaninnen, Mentoren oder Mentorinnen und der in der Ombudsstelle eingesetzten Personen \*
 
 ###### § 15 Entschädigung Dekane und Dekaninnen
 
 <sup>1</sup> Die Dekane und Dekaninnen werden für ihre Tätigkeit mit einer Pauschale von Fr. 7 000.– pro Jahr entschädigt.
 
 <sup>2</sup> Dem Dekan oder der Dekanin steht für die Spesen (inklusive Fahrspesen und Porti) eine Jahrespauschale von Fr. 700.– zu.
+
+###### § 16<sup>bis</sup> \* Entschädigung Ombudsstelle
+
+<sup>1</sup> Inhaber oder Inhaberinnen der Ombudsstelle und deren Stellvertreter oder Stellvertreterinnen werden nach Aufwand entschädigt, zu einem Stundenansatz von Fr. 100.– für die Gesprächsführung und Fr. 50.– für die Vor- und Nachbereitung.
+
+<sup>2</sup> Von der Ombudsstelle eingesetztes Personal, das im administrativen Bereich tätig ist, wird mit Fr. 50.– pro Stunde entschädigt.
 
 ###### § 16 Entschädigung Mentoren oder Mentorinnen
 
@@ -202,3 +218,26 @@ Pro Hauptmahlzeit: maximal Fr. 35.–.
 | Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
 |---|---|---|---|---|
 | Erlass | 26.11.2012 | 01.01.2013 | Erstfassung | 49/2012 |
+| § 6 Abs. 1, 1., c. | 24.11.2014 | 01.01.2015 | geändert | 50/2014 |
+| § 6 Abs. 1, 1., d. | 24.11.2014 | 01.01.2015 | eingefügt | 50/2014 |
+| § 6 Abs. 1, 3. | 24.11.2014 | 01.01.2015 | geändert | 50/2014 |
+| § 9 Abs. 1, 1. | 24.11.2014 | 01.01.2015 | geändert | 50/2014 |
+| § 9 Abs. 1, 2. | 24.11.2014 | 01.01.2015 | geändert | 50/2014 |
+| § 9 Abs. 1, 3. | 24.11.2014 | 01.01.2015 | geändert | 50/2014 |
+| § 9 Abs. 1, 4. | 24.11.2014 | 01.01.2015 | geändert | 50/2014 |
+| § 9 Abs. 1, 5. | 24.11.2014 | 01.01.2015 | geändert | 50/2014 |
+| § 9 Abs. 1, 6. | 24.11.2014 | 01.01.2015 | geändert | 50/2014 |
+| § 9 Abs. 1, 7. | 24.11.2014 | 01.01.2015 | geändert | 50/2014 |
+| § 10 Abs. 1 | 24.11.2014 | 01.01.2015 | geändert | 50/2014 |
+| § 10 Abs. 1, 1. | 24.11.2014 | 01.01.2015 | geändert | 50/2014 |
+| § 10 Abs. 1, 2. | 24.11.2014 | 01.01.2015 | geändert | 50/2014 |
+| § 10 Abs. 2 | 24.11.2014 | 01.01.2015 | geändert | 50/2014 |
+| § 10 Abs. 2, 1. | 24.11.2014 | 01.01.2015 | eingefügt | 50/2014 |
+| § 10 Abs. 2, 2. | 24.11.2014 | 01.01.2015 | eingefügt | 50/2014 |
+| § 10 Abs. 3 | 24.11.2014 | 01.01.2015 | geändert | 50/2014 |
+| § 10 Abs. 4 | 24.11.2014 | 01.01.2015 | eingefügt | 50/2014 |
+| § 11 Abs. 1 | 24.11.2014 | 01.01.2015 | geändert | 50/2014 |
+| § 11 Abs. 2 | 24.11.2014 | 01.01.2015 | geändert | 50/2014 |
+| § 11 Abs. 3 | 24.11.2014 | 01.01.2015 | eingefügt | 50/2014 |
+| Titel 8. | 24.11.2014 | 01.01.2015 | geändert | 50/2014 |
+| § 16<sup>bis</sup> | 24.11.2014 | 01.01.2015 | eingefügt | 50/2014 |
