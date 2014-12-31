@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "440.1"
 title: "Kulturförderungsgesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/97619/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/97621/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19167"
 format: "pdf"
 ---
@@ -12,12 +12,13 @@ format: "pdf"
 440.1
 -1-
 
-Kulturförderungsgesetz (KFG)
+Kulturförderungsgesetz
+(KFG)
 vom 15. November 1996
 Der Grosse Rat des Kantons Wallis
 eingesehen die Artikel 31 und 42 der kantonalen Verfassung;
 auf Antrag des Staatsrates,
-verordnet: 1
+verordnet:
 Art. 1
 Zweck und Gegenstand des Gesetzes
 1
@@ -60,9 +61,6 @@ c) achtet er auf eine angemessene Aufteilung der kulturellen Aktivitäten im
 Kanton;
 d) fördert er den kulturellen Austausch innerhalb des Kantons und nach
 aussen.
-1
-
-GS/VS 1997, 46
 
 440.1
 -2Art. 5
@@ -162,7 +160,7 @@ Kantonaler Kulturfonds
 Der Staat errichtet einen kantonalen Kulturfonds, der finanziert wird durch:
 a) Vermächtnisse, Schenkungen und weitere Mittel, die ihm zugewiesen
 werden können;
-b) eine Vermögenserträge.
+b) Aufgehoben.2
 Art. 15
 Künstlerische Gestaltung von Gebäuden
 1
@@ -389,10 +387,10 @@ Walliser Geschichte von Bedeutung sind;
 g) seine Bestände durch Veröffentlichungen oder auf anderem Weg zur
 Geltung zu bringen.
 Art. 31
-...2
 
 c) Zugänglichkeit des Archivgutes
 
+Aufgehoben.1
 Art. 32
 Kantonsbibliothek: a) Auftrag
 Die Kantonsbibliothek (nachstehend: Bibliothek):
@@ -410,10 +408,6 @@ aufzubewahren, zu erschliessen und zugänglich zu machen;
 b) Dokumentensammlungen, andere Informationsquellen und einen für die
 Aus- und Allgemeinbildung notwendigen Informationsdienst öffentlich
 zugänglich zu machen;
-2
-
-Aufgehoben durch Art. 57 Bst. b des Gesetzes über die Information der Öffentlichkeit, den Datenschutz und die
-Archivierung (GIDA) vom 9. Okt. 2008. In Kraft seit 1. Jan. 2011 (Abl. Nr. 51/2010)
 
 440.1
 -8c) ihre Sammlungen durch Veröffentlichungen, Ausstellungen oder andere
@@ -480,16 +474,37 @@ Vollzug und Inkrafttreten
 1
 Der Staatsrat ist mit dem Vollzug des Gesetzes beauftragt und wird zu
 diesem Zweck die notwendigen Anordnungen erlassen; er bestimmt dessen
-Inkrafttreten.3
+Inkrafttreten.
 2
 Das vorliegende Gesetz unterliegt dem fakultativen Referendum.
 So angenommen in zweiter Lesung im Grossen Rate zu Sitten, den 15.
 November 1996.
 Der Präsident des Grossen Rates: Hermann Fux
 Die Schriftführer: Herbert Marty, Florian Boisset
-
-3
+Titel und Änderungen
+Veröffentlichung
+Kulturförderungsgesetz vom 15. November
+GS/VS 1997, 46;
+1996
+GSG/VS 1997, 345
+1
+Aufgehoben durch Art. 57 Bst. b des Gesetzes
+Abl. Nr. 51/2010
+über die Information der Öffentlichkeit, den
+Datenschutz und die Archivierung vom 9. Okt.
+2008 (GIDA).
+2
+Änderung vom 12. März 2014 (Dekret über
+Abl. Nr. 15/2014;
+die erste Phase der Prüfung der Aufgaben und
+Abl. Nr. 41/2014
+Strukturen des Staates vom 12. März 2014
+(PAS 1), Ziff. 5)
 
 Powered by TCPDF (www.tcpdf.org)
 
-Inkrafttreten am 1. Juli 1997 gemäss Beschluss vom 18. Juni 1997 (GS/VS 1997, 345)
+Inkrafftreten
+01.07.1997
+01.01.2011
+
+01.01.2015
