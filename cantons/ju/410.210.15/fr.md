@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "410.210.15"
 title: "Ordonnance sur la reconnaissance des titres d'enseignement"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/50991/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/50993/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9646"
 format: "pdf"
 ---
@@ -67,9 +67,8 @@ de la technologie et de la formation concernant les diplômes étrangers.
 directeurs de
 l'instruction
 publique, l'Office
-2
+2 Il reconnaît, sous réserve de réciprocité, les décisions de reconnaissance
 fédéral de la
-Il reconnaît, sous réserve de réciprocité, les décisions de reconnaissance
 technologie et de des autres cantons de l'espace BEJUNE.
 la formation et
 par l'espace
@@ -79,15 +78,11 @@ reconnaissance
 
 Art. 6 1 La reconnaissance d'équivalence permet à son bénéficiaire d'être
 engagé dans les écoles du Canton du niveau correspondant.
-2
+2 Elle ne confère aucun droit à un engagement effectif.
+3 L'autorité d'engagement
 
-Elle ne confère aucun droit à un engagement effectif.
-
-3
-
-Le Département règle, par voie de directives, les incidences de la
-reconnaissance sur le traitement de l'intéressé lorsque ce dernier est employé
-de l'Etat.
+règle les incidences de la reconnaissance sur le
+traitement de l'intéressé lorsque ce dernier est employé de l'Etat.5)
 Procédure
 
 Art. 7 1 Celui qui entend obtenir une reconnaissance d'équivalence adresse
@@ -100,13 +95,11 @@ d) la liste et la durée des cours suivis;
 e) un certificat de bonne vie et mœurs délivré par l'autorité du domicile du
 requérant;
 f) un extrait du casier judiciaire.
-2
+2 Le Département peut solliciter l'avis d'une commission spéciale désignée à
 
-Le Département peut solliciter l'avis d'une commission spéciale désignée à
 cet effet.
-3
+3 L'examen du dossier porte sur le niveau des études de formation générale,
 
-L'examen du dossier porte sur le niveau des études de formation générale,
 sur la durée et les contenus de la formation professionnelle et, le cas échéant,
 sur le niveau des études scientifiques.
 4
@@ -130,9 +123,8 @@ les règlements suisses de reconnaissance;
 b) diplômes d'un autre niveau ou secteur d'enseignement;
 c) diplômes étrangers;
 d) diplômes obtenus dans un système de formation particulier.
-2
+2 Cette reconnaissance est délivrée sur la base de l'examen du dossier du
 
-Cette reconnaissance est délivrée sur la base de l'examen du dossier du
 requérant, d'une procédure de visites dans les classes de ce dernier, le cas
 échéant, d'un préavis sollicité auprès de la Haute Ecole pédagogique, de
 l'Institut fédéral des hautes études en formation professionnelle ou de l'Office
@@ -179,10 +171,13 @@ Le chancelier : Sigismond Jacquod
 2)
 3)
 4)
+5)
 
 RSJU 173.11
 RSJU 412.11
 RSJU 175.1
 RSJU 410.210.11
+Nouvelle teneur selon l'article 16 de l'ordonnance du 2 décembre 2014 sur les traitements
+du personnel de l'Etat, en vigueur depuis le 1er janvier 2015 (RSJU 173.411.01)
 
 4
