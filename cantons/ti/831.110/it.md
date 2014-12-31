@@ -3,16 +3,18 @@ jurisdiction: "TI"
 number: "831.110"
 title: "Regolamento generale della legge cantonale di applicazione della legge federale sulla protezione dell’ambiente"
 lang: "it"
-version: "2012-11-09"
-source: "https://www.lexfind.ch/tolv/102318/it"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/102324/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19840"
 format: "pdf"
 ---
 
-9.2.1.1.1
+831.110
+
 Regolamento
 generale della legge cantonale di applicazione
-della legge federale sulla protezione dell’ambiente (RLaLPAmb)
+della legge federale sulla protezione dell’ambiente
+(RLaLPAmb)
 (del 17 maggio 2005)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
@@ -44,34 +46,36 @@ LPAmb;
 g) esercita la sorveglianza ed è competente ad ordinare i provvedimenti di cui all’art. 26 cpv. 3
 LaLPAmb.
 Divisione dell’ambiente
-1
-Art. 2a
-La Divisione dell’ambiente è competente per il perseguimento e il giudizio delle
+Art. 2a1 La Divisione dell’ambiente è competente per il perseguimento e il giudizio delle
 contravvenzioni di cui all’art. 27 cpv. 2 LaLPAmb.
-Servizio della protezione dell’ambiente: SPAAS
-1La Sezione della protezione dell’aria, dell’acqua e del suolo (in seguito SPAAS) è il
-Art. 3
-Servizio incaricato dell’esame dei problemi della protezione dell’ambiente ai sensi dell’art. 42
-LPAmb. Essa coadiuva in generale il Dipartimento nello svolgimento di tutti i compiti e di tutte le
-competenze decisionali ad esso attribuiti.
-2Essa può emanare le opportune direttive nell’ambito della protezione dell’ambiente.
-3…2
+Sezione della protezione dell’aria, dell’acqua
+e del suolo2
+Art. 33
+La Sezione della protezione dell’aria, dell’acqua e del suolo (in seguito SPAAS):
+a) è il servizio della protezione dell’ambiente ai sensi dell’art. 42 LPAmb;
+b) coadiuva il Dipartimento nello svolgimento dei compiti e delle competenze decisionali ad esso
+attribuiti;
+c) può emanare direttive nell’ambito della protezione dell’ambiente;
+d) è competente per le decisioni e i provvedimenti in materia di siti inquinati, fatta eccezione
+degli ordini di risanamento e delle relative decisioni di ripartizione delle spese.
 Titolo II
 Rapporto cantonale sulla protezione dell’ambiente
+Art. introdotto dal R 15.12.2009; in vigore dal 1.1.2010 - BU 2009, 558.
+Nota marginale modificata dal R 8.10.2014; in vigore dal 10.10.2014 - BU 2014, 470.
+3 Art. modificato dal R 8.10.2014; in vigore dal 10.10.2014 - BU 2014, 470; precedente modifica: BU
+2009, 558.
+1
+2
+
+1
+
+831.110
 e piani dei provvedimenti
 Rapporto cantonale sulla protezione dell’ambiente
 1Il Rapporto cantonale sulla protezione dell’ambiente (in seguito: Rapporto cantonale)
 Art. 4
 (art. 7 LaLPAmb):
-1
-2
-
-Art. introdotto dal R 15.12.2009; in vigore dal 1.1.2010 - BU 2009, 558.
-Cpv. abrogato dal R 15.12.2009; in vigore dal 1.1.2010 - BU 2009, 558.
-
-1
-
-raccoglie i dati sullo stato e sull’evoluzione del carico inquinante e informa sui problemi della
+a) raccoglie i dati sullo stato e sull’evoluzione del carico inquinante e informa sui problemi della
 protezione dell’ambiente nel Cantone;
 b) fissa, in modo coordinato ed integrato, gli obiettivi e le priorità a medio e lungo termine della
 politica di protezione dell’ambiente nei vari settori, promuovendo i principi dello sviluppo
@@ -79,8 +83,6 @@ sostenibile e dell’uso parsimonioso delle risorse;
 c) informa sui provvedimenti adottati, sui loro risultati e sui provvedimenti previsti.
 2Il Rapporto cantonale è coordinato con le altre politiche settoriali del Cantone e con i relativi
 strumenti pianificatori e finanziari.
-a)
-
 Piani dei provvedimenti:
 a) contenuto
 1I piani dei provvedimenti hanno i contenuti stabiliti dalla legislazione federale e
@@ -128,19 +130,19 @@ Art. 9
 Le autorità competenti a concedere sussidi e indennità e a coprire costi di risanamento
 sono quelle stabilite dall’art. 23 LaLPAmb, riservata la competenza del Dipartimento per importi
 fino a fr. 100'000.-- e della SPAAS per importi fino a fr. 30'000.--.
+2
+
+831.110
+
 Titolo IV
 Tasse
 Tasse
-
-2
-
 1L’autorità e i servizi specializzati prelevano una tassa per le proprie prestazioni e
 Art. 10
 controlli.
 2L’ammontare della tassa è stabilito in funzione della natura delle prestazioni fornite, della
 complessità dell’esame e sulla base delle tariffe SIA.
 3L’allegato 1 può stabilire tasse più precise.
-
 Titolo V
 Disposizioni transitorie e finali
 Regolamenti comunali
@@ -150,23 +152,21 @@ LaLPAmb entro due anni dall’entrata in vigore del presente regolamento.
 Entrata in vigore
 Art. 12
 Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti
-3
-esecutivi ed entra in vigore unitamente ai suoi allegati contemporaneamente alla Legge cantonale
+esecutivi ed entra in vigore4 unitamente ai suoi allegati contemporaneamente alla Legge cantonale
 di applicazione della legge federale sulla protezione dell’ambiente (LaLPAmb) del 24 marzo 2004.
-
-Allegato 1: Tasse
-
-4
-
+Allegato 1: Tasse5
 1. Nell’ambito del Regolamento di applicazione dell’Ordinanza contro l’inquinamento
 atmosferico (ROIAt)
-1L’ammontare delle tasse per controlli e analisi è stabilito secondo il seguente tariffario:
+1L’ammontare delle tasse per controlli e analisi rispettivamente per verifica e gestione dei risultati
+di misurazioni da parte di terzi è stabilito secondo il seguente tariffario:
 a) misurazione di impianti di processo:
 primo impianto: fr. 3200.–
 impianti successivi: fr. 2400.–
-b) misurazioni di impianti a gasolio o a gas:
+b) verifica/gestione dei risultati di misurazioni da parte di terzi di impianti a gasolio o a gas:
+b1) di potenza termica pari o inferiore a 1 MW
 dal 1° settembre 2011 al 31 agosto 2015: fr. 15.–
 dal 1° settembre 2015: fr 10.–
+b2) di potenza termica superiore a 1 MW: fr. 150.–
 c) prima misurazione di impianti di potenza termica da 40 kW a 70 kW alimentati a legna ai
 sensi dell’allegato 5 dell’OIAt, cifra 31, cpv. 1, lettera «c»:
 primo impianto: costo fisso fr. 400.– + 1 fr. / kW di potenza termica,
@@ -187,7 +187,17 @@ impianti successivi: fr. 800.–
 h) misurazione periodica di impianti a legna di potenza termica da 501 kW a 1 MW:
 primo impianto: fr. 800.–
 impianti successivi: fr. 400.–
+Entrata in vigore 1.1.2006 - BU 2005, 341.
+Allegato modificato dal R 5.11.2014; in vigore dal 1.1.2015 - BU 2014, 481; precedenti modifiche: BU
+2011, 369; BU 2012, 525.
+4
+5
+
+3
+
+831.110
 i)
+
 prima misurazione di impianti a legna di potenza termica > 1 MW,
 primo impianto: fr. 2000.–
 impianti successivi: fr. 1000.–
@@ -195,30 +205,18 @@ l)
 misurazione periodica di impianti a legna di potenza termica > 1 MW,
 primo impianto: fr. 1000.–
 impianti successivi: fr. 500.–
-3
-
-Entrata in vigore 1.1.2006 - BU 2005, 341.
-Allegato modificato dal R 7.11.2012; in vigore dal 9.11.2012 - BU 2012, 525; precedente modifica: BU
-2011, 369.
-4
-
-3
-
 m) misura semplificata di impianti a legna di potenza termica fino a 70 kW con strumento
 portatile fr. 200.–
 n) misura semplificata di impianti a legna di potenza termica oltre 70 kW con strumento portatile
 fr. 300.–
 o) analisi delle ceneri: fr. 150.–
 p) misurazione di motori a combustione stazionari, generatori di elettricità e turbine a gas:
-primo impianto: fr. 800.–
-impianti successivi: fr. 400.–
-q) prelievi offline: fr. 200.r) lavanderie chimiche/lavaggio metalli con solventi clorurati (con sonda PID):
+primo impianto: fr. 1800.–
+impianti successivi: fr. 1300.–
+q) prelievi offline: fr. 200.–
+r) lavanderie chimiche/lavaggio metalli con solventi clorurati (con sonda PID):
 primo impianto: fr. 100.–
 impianti successivi: fr. 50.–
-s) controllo sistema di recupero attivo o passivo dei vapori di benzina presso le stazioni di
-servizio:
-prima misurazione: fr. 10.– per pistola,
-misura periodica: fr. 5.– per pistola.
 2Per le analisi degli impianti non inclusi nella lista precedente, e per quelli che necessitano, per
 importanza o difficoltà di esecuzione, metodi o durata inusuali, i costi sono calcolati secondo le
 seguenti tariffe:
@@ -255,13 +253,11 @@ radiazioni non ionizzanti (RORNI)
 Sono prelevate tasse da fr. 300.-- a fr. 5000.--.
 5. Nell’ambito del Regolamento di applicazione dell’Ordinanza federale concernente
 l’esame dell’impatto sull’ambiente (ROEIA)
-5
-Sono prelevate tasse da fr. 300.-- a fr. 10’000.--.
-
+Sono prelevate tasse da fr. 300.-- a fr. 10’000.--.6
 Pubblicato nel BU 2005, 350.
 
-5
-
-Cifra introdotta dal R 20.3.2007; in vigore dal 29.5.2007 - BU 2007, 423.
+6
 
 4
+
+Cifra introdotta dal R 20.3.2007; in vigore dal 29.5.2007 - BU 2007, 423.
