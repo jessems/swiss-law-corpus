@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "405.100"
 title: "Reglement über den Gemeindeanteil an den Gehältern des Personals der obligatorischen Schulzeit und an den Betriebsausgaben der spezialisierten Institutionen"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/182065/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/182066/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32195"
 format: "pdf"
 ---
@@ -73,6 +73,10 @@ d) Institut St-Raphaël in Grimisuat;
 e) Institut Don Bosco – St-Joseph in Sitten;
 f) Institut Ste-Agnès in Sitten;
 g) Institut La Castalie in Monthey.
+1bis
+Sonderpädagogische Zentren werden, was die Betriebsausgaben angeht
+(ausgenommen Besoldung des Personals der obligatorischen Schulzeit), als
+heilpädagogische Institutionen eingestuft.1
 2
 Die Betriebsausgaben (ohne die Besoldung des Personals der obligatorischen
 Schulzeit) der unter Absatz 1 erwähnten heilpädagogischen Einrichtungen
@@ -94,16 +98,36 @@ Schulzeit) der unter Absatz 1 erwähnten sozialpädagogischen Einrichtungen
 entsprechen dem Betrag, der das Departement für Erziehung (nachstehend
 „das Departement“) für die Schüler, die in diesen Einrichtungen die
 obligatorische Schulzeit absolvieren, als subventionsberechtigt anerkennt.
+3
+Der vom Elternbeitrag nicht abgedeckte Betrag für den Transport von
+Kindern zu professionellen Pflegefamilien, die über eine Bewilligung der
+kantonalen Dienststelle für die Jugend verfügen, fliesst ebenfalls in die
+Betriebsausgaben der sozialpädagogischen Institutionen mit ein.1
 Art. 6
 Schülerzahlen der obligatorischen Schulzeit
+1
 Zum Schülerbestand der obligatorischen Schulzeit und der spezialisierten
-Institutionen zählen sämtliche Schüler, die im Wallis in einer Schule der
-folgenden Stufe eingeschult sind:
-a) Primarstufe, einschliesslich Kindergarten;
-b) Orientierungsstufe und
-c) spezialisierte Institutionen (heilpädagogische und sozialpädagogische
-Einrichtungen), wie im vorliegenden Reglement aufgelistet, an denen die
-obligatorische Schulzeit absolviert werden kann.
+Institutionen zählen sämtliche Schüler, die im Wallis ihren Wohnsitz haben
+und wie folgt eingeschult sind:1
+1
+a) in einer öffentlichen Walliser Primarschule (inkl. Kindergarten);
+b) in einer öffentlichen Walliser Orientierungsschule oder1
+c) in
+einer
+spezialisierten
+Institution
+(heilpädagogische
+und
+sozialpädagogische Einrichtungen), wie im vorliegenden Reglement
+aufgelistet, an der die obligatorische Schulzeit absolviert werden kann.1
+
+405.100
+-3Schüler aus dem Asylbereich werden nicht zum Schülerbestand dazu
+gerechnet; die mit ihrer Einschulung verbundenen Ausgaben werden gemäss
+dem im vorliegenden Reglement vorgesehenen Verteilschlüssel auf die
+Gemeinden und den Kanton aufgeteilt.1
+2
+
 Art. 7
 Durchschnittskosten pro Schüler
 1
@@ -114,9 +138,7 @@ Besoldung des Personals der obligatorischen Schulzeit durch den unter Artikel
 2
 Die Durchschnittskosten pro Schüler an den Betriebsausgaben der
 spezialisierten Institutionen erhält man, indem man die unter Artikel 3, 4 und
-
-405.100
--35 definierten Betriebsausgaben der spezialisierten Institutionen durch den
+5 definierten Betriebsausgaben der spezialisierten Institutionen durch den
 unter Artikel 6 definierten Schülerbestand der obligatorischen Schulzeit
 dividiert.
 
@@ -140,22 +162,29 @@ die Verantwortung tragen.
 3
 Die Schuldirektion bzw. die Schulkommission, die Gemeinde oder die
 Gemeindevereinigung muss die Liste mit den per 31. Dezember in ihrer/n
-Schule/n eingeschulten Schülern innerhalb der gegebenen Fristen auf der
-Datenbank zur Schulverwaltung aktualisieren.
+Schule/n eingeschulten Schülern jedes Jahr bis zum darauffolgenden 31.
+Januar auf der Datenbank zur Schulverwaltung aktualisieren und dabei die
+Korrektheit der Informationen und insbesondere die Wohnadresse der Schüler
+überprüfen.1
 4
 Jede Gemeinde erstellt anschliessend mithilfe der Datenbank eine nominative
 Liste sämtlicher Schüler, die in der Gemeinde ihren Wohnsitz haben. Die
 Gemeinde ist dafür verantwortlich, die Anzahl Schüler, die in der Gemeinde
-per 31. Dezember ihren Wohnsitz haben und im Kanton eingeschult sind,
-innerhalb der gegebenen Fristen zu bestätigen. Bei Fehlern muss die
-Gemeinde die betroffene Schuldirektion resp. die Schulkommission, die
-Gemeinde oder die Gemeindevereinigung kontaktieren, damit die Änderungen
-innerhalb der gegebenen Fristen vorgenommen werden. Bei Streitfällen
-entscheidet das Departement.
+per 31. Dezember ihren Wohnsitz haben und im Kanton eingeschult sind, bis
+zum 28. Februar zu bestätigen. Bei Fehlern muss die Gemeinde die betroffene
+Schuldirektion resp. die Schulkommission, die Gemeinde oder die
+Gemeindevereinigung kontaktieren, damit die Änderungen innerhalb der
+gegebenen Fristen vorgenommen werden. Bei Streitfällen entscheidet das
+Departement.1
 5
 Die Gemeinden sind dafür verantwortlich, die Schülerliste, wie in Absatz 3
 beschrieben, zu bestätigen, da diese Listen dem Kanton als Grundlage für die
-Fakturierung der Gemeindebeiträge dienen.
+Fakturierung der Gemeindebeiträge dienen. Bestätigt eine Gemeinde die Liste
+mit den in ihrem Gemeindegebiet wohnhaften Schülern nicht innerhalb der
+
+405.100
+-4gegebenen Fristen, sind die in den Schuldatenbanken per 28. Februar
+eingetragenen Angaben massgebend.1
 6
 Die Gemeinden sind dafür verantwortlich, ihre Beiträge für die
 verschiedenen
@@ -169,6 +198,19 @@ harmonisierten Rechnungsmodell zu budgetieren und zu verbuchen.
 Die Gemeinden müssen ihre Beiträge gemäss den Bestimmungen der
 Verordnung zum Inkasso- und Eintreibungsverfahren vom 28. Juni 2006
 innerhalb der gegebenen Fristen bezahlen.
+8
+Bei fehlerhaften Angaben zum Wohnsitz der Schüler, die eine oder mehrere
+Gemeinden betreffen, müssen die Gemeinden sämtliche Rechnungen des
+Kantons
+in
+den
+vorgegebenen
+Fristen
+begleichen.
+Allfällige
+Kompensationszahlungen haben zwischen den betroffenen Gemeinden zu
+1
+erfolgen.
 Art. 9
 Gemeindeanteil
 1
@@ -178,16 +220,14 @@ Besoldung des Personals der obligatorischen Schulzeit beträgt 30 Prozent.
 Der Anteil der Gemeinden an den Durchschnittskosten pro Schüler an den
 Betriebsausgaben der spezialisierten Institutionen (ohne Besoldung des
 Personals der obligatorischen Schulzeit) beträgt 70 Prozent.
-
-405.100
--4Der Gesamtanteil der Gemeinden an den Durchschnittskosten pro Schüler
+3
+Der Gesamtanteil der Gemeinden an den Durchschnittskosten pro Schüler
 entspricht der Summe der unter Absatz 1 und 2 definierten Anteile der
 Gemeinden.
 4
 Die Beiträge der Gemeinden erhält man, indem man den unter Absatz 3
 definierten Anteil mit der Anzahl Schüler sämtlicher Unterrichtsstufen
 multipliziert, die in der Gemeinde ihren Wohnsitz haben.
-3
 
 3. Abschnitt:
 
@@ -213,9 +253,13 @@ aus dem Voranschlag und der Jahresrechnung des Staates.
 Der Staat stellt den Schuldirektionen und den Gemeinden die nötigen
 Instrumente und Anweisungen zur Nutzung der Datenbank zur
 Schulverwaltung zur Verfügung.
+
+405.100
+-5Das Departement lässt den Gemeinden jedes Jahr grundsätzlich bis
+spätestens Ende September die nötigen Informationen zur Ausarbeitung des
+Budgets zukommen.1
 5
-Das Departement lässt den Gemeinden jedes Jahr die nötigen Informationen
-zur Ausarbeitung des Budgets zukommen.
+
 Art. 11
 Beiträge des Kantons
 1
@@ -242,14 +286,30 @@ Art. 12
 Übergangsbestimmungen
 Die Rechnung für das Jahr 2012 wird den Gemeinden nach Annahme des
 vorliegenden Reglements zugestellt.
-
-405.100
--5Art. 13
+Art. 13
 Inkrafttreten
 Das vorliegende Reglement wird im Amtsblatt veröffentlicht und tritt
 rückwirkend auf den 1. Januar 2012 in Kraft.
 So beschlossen im Staatsrat zu Sitten, den 20. Juni 2012.
 Die Präsidentin des Staatsrats: Esther Waeber-Kalbermatten
 Der Staatskanzler: Philipp Spörri
+Titel und Änderungen
+Reglement über den Gemeindeanteil an den
+Gehältern des Personals der obligatorischen
+Schulzeit und an den Betriebsausgaben der
+spezialisierten Institutionen vom 20. Juni
+2012
+1
+Änderung vom 11. Februar 2015
 
 Powered by TCPDF (www.tcpdf.org)
+
+Veröffentlichung
+Abl. Nr. 26/2012
+
+Inkrafftreten
+01.01.2012
+
+Abl. Nr. 8/2015
+
+01.01.2015
