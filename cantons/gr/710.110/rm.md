@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "710.110"
 title: "Verordnung über den kantonalen Finanzhaushalt"
 lang: "rm"
-version: "2012-12-01"
-source: "https://www.lexfind.ch/tolv/43591/rm"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/43594/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8124"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 710.110
 
 Ordinaziun da finanzas dal chantun Grischun (OFC)
-dals 25-09-2012 (versiun dals 01-12-2012)
+dals 25-09-2012 (versiun dals 01-01-2015)
 
 sa basond sin l'art. 45 al. 1 da la constituziun chantunala1),
 relaschada da la regenza ils 25 da settember 2012
@@ -140,13 +140,13 @@ per expensas imprevisas.
 Sch'in project cuntegna tant expensas libramain disponiblas sco er liadas, ston
 quellas vegnir cumprovadas.
 4
-Per mintga credit brut sto vegnir manà da princip mo in conto en il quint economic
-u en il quint d'investiziun.
+…*
 Art. 8
 3. clausula concernent il stadi dals pretschs
 1
 Sch'il credit d'impegn cuntegna ina clausula concernent il stadi dals pretschs,
-s'augmenta u sa reducescha el en la dimensiun da la midada da l'index.
+s'augmenta u sa reducescha el a norma da l'index dals pretschs che furma la basa per
+il conclus da credit. *
 2
 Sch'i vegn concludì in credit net cun ina clausula concernent il stadi dals pretschs,
 s'augmenta u sa reducescha el a norma da la midada dal credit brut, nun che las
@@ -363,9 +363,8 @@ Contribuziuns d'investiziun sco er midadas da participaziuns e d'emprests da la
 facultad administrativa ston vegnir registradas en il quint d'investiziun
 independentamain da l'import.
 3
-Lavurs da mantegniment senza midada d'intent u senza augment da la valur vi
-d'edifizis dal chantun sco er lavurs da mantegniment vi da vias fin a 3 milliuns
-francs per unitad vegnan messas a quint al quint economic.
+Il mantegniment architectonic vi da vias fin a 3 milliuns francs per unitad vegn
+mess a quint al quint economic. *
 Art. 22
 Quint da la circulaziun dals daners
 1
@@ -393,6 +392,7 @@ i resulta cun gronda probabilitad ina deflussiun da meds finanzials per
 ademplir questa obligaziun;
 c)
 l'import da l'obligaziun po vegnir stimà en moda fidada; e
+
 7
 
 710.110
@@ -447,16 +447,16 @@ cumuladas al cumenzament ed a la fin da la perioda.
 Art. 27
 Valitaziun da la facultad finanziala
 1
-La facultad finanziala vegn structurada sco suonda:
+La facultad finanziala vegn valitada per il di da referenza da la bilantscha sco
+suonda: *
 a)
 meds finanzials liquids a la valur nominala;
 b)
 pretensiuns a la valur nominala;
-c)
-vaglias cun valur da bursa a la valur da bursa;
 8
 
 710.110
+c) *
 d)
 e)
 f)
@@ -464,6 +464,7 @@ g)
 h)
 i)
 
+vaglias cun valur da bursa a la valur da bursa media a la fin da l'onn;
 vaglias senza valur da bursa a la valur d'acquisiziun;
 valutas estras a la valur da bursa;
 posiziuns transitoricas activas a la valur nominala;
@@ -507,6 +508,9 @@ valitadas separadamain. Las valurs da las ulteriuras posiziuns pon vegnir
 rectifitgadas pauschalmain. La tariffa da la rectificaziun pauschala importa
 maximalmain 5 pertschient.
 
+9
+
+710.110
 4. Contabilitad e gestiun publica
 Art. 30
 Princips per calcular las taxas
@@ -515,11 +519,7 @@ Las taxas han da correspunder al princip dal chaschunader, al princip da la gara
 dals custs ed al princip d'equivalenza. Per las prestaziuns spezialas e per ils acts
 uffizials particulars che vegnan furnids en l'interess u per incumbensa da terzas
 persunas ston las persunas participadas surpigliar ils custs.
-9
-
-710.110
 2
-
 Las taxas vegnan calculadas tenor:
 a)
 ils custs totals;
@@ -567,19 +567,18 @@ suandants princips per concluder contracts d'assicuranza:
 a)
 las ristgas cun in potenzial da donns da main che 100 000 francs per onn na
 vegnan betg assicuradas;
+10
+
+710.110
 b)
+
 las ristgas cun in potenzial da donns da passa 100 000 francs per onn vegnan
 da princip assicuradas; exceptads èn products d'assicuranza cun ina relaziun
 nuncuntentaivla tranter il pretsch e la prestaziun.
 2
 L'administraziun da finanzas è cumpetenta per concluder ils contracts d'assicuranza
 sco er per furmar retenziuns a favur da ristgas betg assicuradas.
-
-10
-
-710.110
 3
-
 Ils stabiliments chantunals, las persunas giuridicas cun ina participaziun da
 maioritad dal chantun sco er las instituziuns che vegnan cunfinanziadas dal chantun
 pon er vegnir assicurads en ils contracts generals chantunals.
@@ -590,9 +589,9 @@ Garanzias da survegnir contribuziuns
 1
 Las contribuziuns chantunalas ch'èn vegnidas garantidas a favur da projects singuls
 da terzas persunas ston vegnir registradas il pli tard per il di da referenza da la
-bilantscha suenter avair deducì sco retenziun ils pajaments ch'èn vegnids fatgs, nun
-ch'ellas vegnian passivadas autramain. Las garanzias da survegnir contribuziuns ston
-vegnir munidas cun ina clausula da scadenza.
+bilantscha suenter avair deducì sco retenziun ils pajaments ch'èn vegnids fatgs. Las
+garanzias da survegnir contribuziuns ston vegnir munidas cun ina clausula da
+scadenza. *
 2
 Las garanzias da survegnir contribuziuns a favur da las expensas che sa repetan
 mintga onn dal manaschi da terzas persunas ston vegnir dumandadas cun la resalva
@@ -604,7 +603,7 @@ projects singuls cumplementars ston vegnir dumandadas cun la resalva da credit e
 pon betg vegnir registradas sco retenziuns.
 4
 Las obligaziuns che sa basan sin in credit d'impegn ston vegnir passivadas tenor il
-princip da la limitaziun da la perioda.
+progress dal project. *
 5
 Las garanzias da survegnir contribuziuns a favur da projects cun passa 2 persunas
 participadas e cun resalvas essenzialas vegnan passivadas pir cur che las premissas
@@ -621,30 +620,26 @@ retschavidra u per retschavider, per sectur e per onn.
 2
 Resalvadas restan contribuziuns cun obligaziun legala sco er contribuziuns da
 commembras e da commembers.
-Art. 36
-Cumpetenzas per conceder contribuziuns
-1
-Da princip sa drizza la cumpetenza per conceder e per pajar contribuziuns tenor la
-legislaziun speziala.
 
 11
 
 710.110
+Art. 36
+Cumpetenzas per conceder contribuziuns
+1
+Da princip sa drizza la cumpetenza per conceder contribuziuns tenor la legislaziun
+speziala. *
 2
-
-Cun resalva da regulaziuns da dretg spezial vegn la cumpetenza per garantir e per
-pajar senza garanzia contribuziuns surdada sco suonda als departaments ed als posts
-da servetsch:
-a)
-per contribuziuns unicas fin 20 000 francs per cas singul als posts da servetsch
-e fin 100 000 francs per cas singul als departaments;
-b)
-per contribuziuns unicas fin 5000 francs per cas singul als posts da servetsch e
-fin 20 000 francs per cas singul als departaments;
+Sche la legislaziun speziala n'excluda betg ina delegaziun, vegn la cumpetenza per
+conceder contribuziuns surdada – tenor l'artitgel 44 – als departaments ed als posts
+da servetsch. En cas da contribuziuns libramain fixablas pon ils departaments limitar
+questas cumpetenzas. *
+a) * …
+b) * …
 3
-Per il pajament da contribuziuns empermessas, transitoricas sco er fixadas en quai
-che reguarda l'intent, l'import, l'onn da pajament la retschavidra ed il retschavider èn
-cumpetents ils posts da servetsch.
+Per il pajament da contribuziuns empermessas u transitoricas sco er fixadas per
+lescha u per contract en quai che reguarda l'intent, l'import, l'onn da pajament sco er
+la retschavidra ed il retschavider èn cumpetents ils posts da servetsch. *
 
 6. Cumpetenzas
 Art. 37
@@ -766,21 +761,19 @@ concerna ils custs da planisaziun e da projectaziun per preparar in project.
 Art. 44
 Delegaziun da las cumpetenzas d'expensas
 1
-La cumpetenza d'expensas è il dretg da duvrar credits tenor il budget, ch'èn vegnids
-approvads. Ella tutga a la regenza, nun ch'ella saja vegnida delegada ad in'obligaziun
-concreta tras in relasch giuridic u en il cas singul tras in conclus da la regenza.
+La cumpetenza d'expensas è il dretg da surpigliar obligaziuns finanzialas en il rom
+dals credits tenor il budget, ch'èn vegnids approvads. Ella tutga a la regenza, nun
+ch'ella saja vegnida delegada ad in'obligaziun concreta tras ils alineas qua sutvart,
+tras in relasch giuridic u en il cas singul tras in conclus da la regenza. *
 2
-Ils departaments concludan obligaziuns unicas fin a 300 000 francs per unitad. Els
-pon surpigliar obligaziuns periodicas fin a 100 000 francs per unitad e per onn. Las
-obligaziuns ch'èn indispensablas per il cumbat cunter donns pon ils departaments
-concluder senza limita d'import.
+Ils departaments concludan obligaziuns fin a 300 000 francs per unitad.
+Obligaziuns ch'èn indispensablas per il cumbat cunter donns pon ils departaments
+concluder senza limita d'import. *
 3
-Ils posts da servetsch concludan expensas unicas fin 50 000 francs per unitad ed
-expensas regularas fin 25 000 francs per unitad ed onn. Senza limita d'import èn els
-cumpetents per obligaziuns, per las qualas ins n'è betg obligà da dumandar in credit
-posteriur tenor l'artitgel 20 alinea 3 literas a e b da la lescha da finanzas e da las
-qualas l'intent, la retschavidra u il retschavider, la dimensiun ed il termin èn vegnids
-fixads u concludids legalmain.
+Ils posts da servetsch concludan obligaziuns fin a 50 000 francs per unitad. Senza
+limitas d'import èn els cumpetents per obligaziuns, per las qualas els n'èn betg
+obligads da dumandar in credit posteriur tenor l'artitgel 20 alinea 3 literas a e b da la
+lescha da finanzas. *
 4
 Senza disposiziuns divergentas valan a partir dal stgalim dal departament las
 cumpetenzas tenor l'alinea 3 er per ils contos da bilantscha. Per la construcziun e per
@@ -790,17 +783,17 @@ Sche l'expensa ch'è vegnida approvada oriundamain vegn surpassada per
 maximalmain 10 pertschient, sa drizza la cumpetenza d'approvar las obligaziuns
 supplementaras tenor ils alineas 2 fin 4. Autramain èn decisivs ils custs totals
 inclusiv las obligaziuns supplementaras per fixar la cumpetenza.
-
-14
-
-710.110
 Art. 45
 Champ d'applicaziun da las cumpetenzas d'expensas
 1
 Las cumpetenzas d'expensas valan per:
 a)
 surdar lavurs;
+14
+
+710.110
 b)
+
 cumprar bains, rauba e servetschs; cumprar e barattar immobiglias en la
 facultad administrativa sco er servituts;
 c)
@@ -851,50 +844,69 @@ fin a 10 000 francs il post da servetsch ch'è cumpetent per l'incassament;
 b)
 en ils ulteriurs cas il departament da finanzas e vischnancas.
 3
-Per tut las amortisaziuns sin fundament d'attests da perdita èn cumpetents ils posts
-da servetsch ch'èn incumbensads cun l'incassament.
+Per tut las amortisaziuns sin fundament d'attests da perdita e da pretensiuns che
+vegnan transfurmadas en arrest èn cumpetents ils posts da servetsch ch'èn
+incumbensads cun l'incassament. *
 
 15
 
 710.110
 Art. 49
-Persunas cun dretg da far expensas
+Persunas autorisadas *
 1
 Las manadras ed ils manaders dals posts da servetsch sco er lur substitutas e lur
-substituts han il dretg da far expensas en lur sectur spezial. Ils departaments pon
-conceder las cumpetenzas d'expensas e d'entradas dal tuttafatg u per part er ad autras
-collavuraturas ed ad auters collavuraturs.
+substituts han il dretg da far expensas en lur sectur. Ils departaments pon conceder
+questa autorisaziun dal tuttafatg u per part er ad autras collavuraturas ed ad auters
+collavuraturs. *
 2
 Las scheffas ed ils schefs dals departaments, las secretarias ed ils secretaris dals
-departaments sco er la directura u il directur da la chanzlia han il dretg da far
-expensas er per tut ils posts da servetsch e per tut ils secturs spezials ch'èn suttamess
-ad ellas ed ad els.
+departaments sco er la direcziun da la chanzlia han il dretg da far expensas per il
+departament respectivamain per la chanzlia chantunala sco er per tut ils posts da
+servetsch e per tut ils secturs ch'èn suttamess ad ellas ed ad els. *
 3
-Tgi che vegn favurisà tras in'expensa u tgi che ha empustà sulet ina prestaziun, n'ha
-betg il dretg da far l'expensa en quest cas.
+Tgi che vegn favurisà tras in'expensa, n'ha betg il dretg da far l'expensa e da dar
+l'instrucziun en quest cas. Tgi che ha approvà in'expensa u tgi che ha empustà sulet
+ina prestaziun, n'ha betg il dretg da dar l'instrucziun en quest cas. *
 4
-Las persunas cun dretg da far expensas e lur funcziun ston vegnir annunziadas a
-l'administraziun da finanzas agiuntond ils models da suttascripziun.
+…*
+Art. 49a *
+Dretg da dar instrucziuns
+1
+Pajaments dastgan vegnir fatgs mo, sche l'obligaziun correspundenta è vegnida
+approvada d'ina persuna che ha il dretg da far expensas.
+2
+Las persunas che han il dretg da far expensas han – cun excepziun da l'artitgel 49
+alinea 3 – er il dretg da dar instrucziuns en lur sectur. Ils posts da servetsch fixeschan
+– en enclegientscha cun l'administraziun da finanzas – las ulteriuras persunas che
+han il dretg da dar instrucziuns.
 
 8. Cudeschaziuns e pajaments
 Art. 50
 Quittanzas da cudeschaziuns
 1
-Mintga quittanza d'ina expensa sto cuntegnair, ultra da la conferma da la
-correctadad materiala e calculatorica, la suttascripziun d'ina ulteriura persuna cun
-dretg da far expensas.
+Mintga mussament d'in pajament pretenda las suttascripziuns da duas persunas. El
+sto cuntegnair, ultra da la conferma da la correctadad materiala e calculatorica, la
+suttascripziun d'ina persuna che ha il dretg da dar instrucziuns. Questa persuna
+conferma cun sia suttascripziun che l'expensa è vegnida approvada ordavant
+correctamain. Sche l'import approvà sa chatta sur la limita tenor l'artitgel 44, sto
+vegnir inditgada la basa da delegaziun correspundenta. *
 2
-Mussaments d'entradas basegnan la suttascripziun d'ina persuna che ha il dretg da
-far expensas. La manadra u il manader dal post da servetsch po delegar en scrit
-questa autorisaziun da suttascriver. Ils models correspundents da las suttascripziuns
-ston vegnir tramess a l'administraziun da finanzas.
+Mussaments d'entradas basegnan da princip la suttascripziun d'ina persuna che ha il
+dretg da dar instrucziuns. *
+3
+Il mussament electronic ha il medem status sco il mussament sin palpiri. *
 Art. 51
 Pajaments anticipads e parzials
 1
 Pajaments anticipads n'èn betg permess. Exceptads da quai èn ils pajaments
 anticipads che vegnan concludids per contract e ch'èn usitads en la branscha. Davart
 ulteriuras excepziuns decida la regenza.
+
+16
+
+710.110
 2
+
 Pajaments parzials pon vegnir prestads per quant che las prestaziuns èn vegnidas
 furnidas ed èn cumprovadas. Els na dastgan betg surpassar ils probabels custs totals
 dal chantun.
@@ -909,9 +921,6 @@ Sch'i basegna passa 10 onns per far rendaquints e per liquidar auters cas penden
 ston ils posts da servetsch dumandar ils documents avant la scadenza dal termin tar
 ils posts ch'als tegnan en salv.
 
-16
-
-710.110
 9. Disposiziuns finalas
 Art. 53
 Nova valitaziun dals instituts autonoms da retg public
@@ -941,45 +950,303 @@ Grischun dals 14 da december 2004.
 Tabella da las modificaziuns - tenor conclus
 Conclus
 25-09-2012
+16-12-2014
+16-12-2014
+16-12-2014
+16-12-2014
+16-12-2014
+16-12-2014
+16-12-2014
+16-12-2014
+16-12-2014
+16-12-2014
+16-12-2014
+16-12-2014
+16-12-2014
+16-12-2014
+16-12-2014
+16-12-2014
+16-12-2014
+16-12-2014
+16-12-2014
+16-12-2014
+16-12-2014
+16-12-2014
+16-12-2014
+16-12-2014
+16-12-2014
+16-12-2014
 
 18
 
 Entrada en vigur
 01-12-2012
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
 
 Element
 relasch
+Art. 7 al. 4
+Art. 8 al. 1
+Art. 21 al. 3
+Art. 27 al. 1
+Art. 27 al. 1, c)
+Art. 34 al. 1
+Art. 34 al. 4
+Art. 36 al. 1
+Art. 36 al. 2
+Art. 36 al. 2, a)
+Art. 36 al. 2, b)
+Art. 36 al. 3
+Art. 44 al. 1
+Art. 44 al. 2
+Art. 44 al. 3
+Art. 48 al. 3
+Art. 49
+Art. 49 al. 1
+Art. 49 al. 2
+Art. 49 al. 3
+Art. 49 al. 4
+Art. 49a
+Art. 50 al. 1
+Art. 50 al. 2
+Art. 50 al. 3
+Agiunta 1
 
 Modificaziun
 emprima versiun
+aboliziun
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+aboliziun
+aboliziun
+midada
+midada
+midada
+midada
+midada
+midada dal titel
+midada
+midada
+midada
+aboliziun
+integraziun
+midada
+midada
+integraziun
+midada dal cuntegn
 
 Publicaziun en la CUL
--
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
 
 710.110
 
 Tabella da las modificaziuns - tenor element
 Element
 relasch
+Art. 7 al. 4
+Art. 8 al. 1
+Art. 21 al. 3
+Art. 27 al. 1
+Art. 27 al. 1, c)
+Art. 34 al. 1
+Art. 34 al. 4
+Art. 36 al. 1
+Art. 36 al. 2
+Art. 36 al. 2, a)
+Art. 36 al. 2, b)
+Art. 36 al. 3
+Art. 44 al. 1
+Art. 44 al. 2
+Art. 44 al. 3
+Art. 48 al. 3
+Art. 49
+Art. 49 al. 1
+Art. 49 al. 2
+Art. 49 al. 3
+Art. 49 al. 4
+Art. 49a
+Art. 50 al. 1
+Art. 50 al. 2
+Art. 50 al. 3
+Agiunta 1
 
 Conclus
 25-09-2012
+16-12-2014
+16-12-2014
+16-12-2014
+16-12-2014
+16-12-2014
+16-12-2014
+16-12-2014
+16-12-2014
+16-12-2014
+16-12-2014
+16-12-2014
+16-12-2014
+16-12-2014
+16-12-2014
+16-12-2014
+16-12-2014
+16-12-2014
+16-12-2014
+16-12-2014
+16-12-2014
+16-12-2014
+16-12-2014
+16-12-2014
+16-12-2014
+16-12-2014
+16-12-2014
 
 Entrada en vigur
 01-12-2012
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
 
 Modificaziun
 emprima versiun
+aboliziun
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+aboliziun
+aboliziun
+midada
+midada
+midada
+midada
+midada
+midada dal titel
+midada
+midada
+midada
+aboliziun
+integraziun
+midada
+midada
+integraziun
+midada dal cuntegn
 
 Publicaziun en la CUL
--
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
 
 19
 
 710.110-A1
 
 Agiunta 1: Structura da la contabilitad (art. 17)
-(versiun dals 1-12-2012)
+(versiun dals 01-01-2015)
 
 1.
 
@@ -991,7 +1258,7 @@ b) pretensiuns;
 c) investiziuns finanzialas da curta durada;
 d) posiziuns transitoricas activas;
 e) provisiuns e lavurs cumenzadas;
-f) investiziuns finanzialas;
+f) investiziuns finanzialas a lunga vista;
 g) bains d'investiziun materials inclusiv immobiglias da l'acquist preventiv;
 h) pretensiuns envers finanziaziuns spezialas e fonds en il chapital ester.
 
@@ -1003,9 +1270,8 @@ La facultad administrativa vegn structurada sco suonda:
 a) bains d'investiziun materials;
 b) bains d'investiziun immaterials;
 c) emprests;
-d) participaziuns;
-e) contribuziuns d'investiziun;
-f) amortisaziuns supplementaras cumuladas.
+d) participaziuns e chapitals da basa;
+e) contribuziuns d'investiziun.
 
 3.
 
@@ -1019,6 +1285,7 @@ d) retenziuns da curta durada;
 e) debits finanzials da lunga durada;
 f) retenziuns da lunga durada;
 g) obligaziuns envers finanziaziuns spezialas e fonds en chapital ester.
+
 1
 
 710.110-A1
@@ -1030,7 +1297,7 @@ L'agen chapital vegn structurà sco suonda:
 a) obligaziuns respectivamain pajaments anticipads envers finanziaziuns spezialas;
 b) fonds;
 c) prefinanziaziuns;
-d) reserva per l'augment da la valur pervia da la midada al MAC2;
+d) reserva per l'augment da la valur;
 e) reserva da la nova valitaziun da la facultad finanziala;
 f) ulteriur agen chapital;
 g) surpli da bilantscha / deficit da bilantscha.
@@ -1044,7 +1311,7 @@ Ils suandants contos da bilantscha ston vegnir inditgads detagliadamain:
 a) obligaziuns respectivamain pajaments anticipads envers finanziaziuns spezialas;
 b) fonds;
 c) prefinanziaziuns;
-d) reserva per l'augment da la valur pervia da la midada al MAC2;
+d) reserva per l'augment da la valur;
 e) reserva da la nova valitaziun da la facultad finanziala;
 f) ulteriur agen chapital;
 g) surpli da bilantscha / deficit da bilantscha.
@@ -1055,32 +1322,35 @@ g) surpli da bilantscha / deficit da bilantscha.
 
 Glista da las retenziuns
 
+1
 Sin la glista da las retenziuns ston vegnir menziunadas separadamain tut las
 retenziuns essenzialas.
-2 Las retenziuns ston vegnir structuradas tenor categorias.
-3 La glista da las retenziuns cumpiglia:
+2
+Las retenziuns ston vegnir structuradas tenor categorias.
+3
+La glista da las retenziuns cumpiglia:
 a) la designaziun dal gener da la retenziun;
 b) in commentari davart il gener da la retenziun;
 c) il stadi da las retenziuns a la fin da l'onn precedent en francs;
 d) il stadi da las retenziuns a la fin da l'onn current en francs;
-e) in commentari davart la midada da la retenziun;
-f) la motivaziun da la cuntinuaziun da la retenziun.
+e) in commentari davart la midada da la retenziun.
+
+7.
 1
 
 2
 
-710.110-A1
-7.
-
 Glista da las participaziuns e da las garanzias
 
 La glista da las participaziuns cuntegna en spezial:
+
+710.110-A1
 a) emprests e participaziuns che stattan en connex cun l'adempliment da las
 incumbensas publicas u cun l'interessenza publica;
 b) las furmas da la collavuraziun interchantunala e las instituziuns purtadras
-excorporadas, a las qualas il chantun è participà sco commember u sco purtader;
-c) la collavuraziun sin basa contractuala.
-2 En la glista da las garanzias ston vegnir inscrits tut ils causals, dals quals po
+excorporadas, a las qualas il chantun è participà sco commember u sco purtader.
+2
+En la glista da las garanzias ston vegnir inscrits tut ils causals, dals quals po
 resultar en il futur in'obligaziun finanziala essenziala. Ella cumpiglia en spezial:
 a) obligaziuns finanzialas eventualas, cun las qualas la vischnanca surpiglia
 in'obligaziun finanziala a favur da terzas persunas, en spezial cauziuns,
@@ -1088,12 +1358,12 @@ obligaziuns da garanzia e garanzias da deficit;
 b) obligaziuns da leasing;
 c) ulteriurs fatgs da caracter eventual, sco chastis convenziunals e chaparras
 penalas, nun che quels sajan gia vegnids cudeschads sco retenziuns.
-1
 
 8.
 
 Glista da las investiziuns
 
+1
 La glista da las investiziuns cuntegna la summa da las valurs d'investiziun
 cudeschadas e las amortisaziuns cumuladas al cumenzament ed a la fin da la
 perioda.
@@ -1107,7 +1377,6 @@ d'augments u da perditas da valur;
 d) amortisaziuns;
 e) differenzas dal curs da stgomi;
 f) auters moviments.
-1
 
 9.
 
@@ -1119,14 +1388,14 @@ b) ils custs reals ed ils ulteriurs custs da manaschi;
 c) las amortisaziuns da la facultad administrativa;
 d) ils custs finanzials;
 e) ils apports a fonds ed a finanziaziuns spezialas;
-3
-
-710.110-A1
 f) ils custs da transfers;
 g) las contribuziuns transitoricas;
 h) ils custs extraordinaris;
 i) ils custs sin fundament da scuntradas internas;
 j) il retgav fiscal;
+3
+
+710.110-A1
 k) ils retgavs da regals e da concessiuns;
 l) las indemnisaziuns;
 m) ils differents retgavs;
@@ -1144,7 +1413,7 @@ Structura dals geners dal quint d'investiziun
 Il quint d'investiziun cumpiglia:
 a) las expensas per bains d'investiziun materials;
 b) las investiziuns a quint da terzas persunas;
-c) ils bains d'investiziun immaterials;
+c) bains d'investiziun immaterials;
 d) ils emprests;
 e) las participaziuns ed ils chapitals da basa;
 f) las atgnas contribuziuns d'investiziun;
@@ -1167,26 +1436,21 @@ Structura funcziunala
 Il quint economic ed il quint d'investiziun èn structurads tenor las suandantas
 funcziuns:
 0 administraziun generala
+1 urden public e segirezza publica, defensiun
+2 furmaziun
+3 cultura, sport e temp liber, baselgia
+4 sanadad
+5 segirezza sociala
 
 4
 
 710.110-A1
-1
-2
-3
-4
-5
 6
 7
 8
 9
 
-urden public e segirezza publica, defensiun
-furmaziun
-cultura, sport e temp liber, baselgia
-sanadad
-segirezza sociala
-traffic
+contact e telecommunicaziun
 protecziun da l'ambient ed organisaziun dal territori
 economia publica
 finanzas e taglias

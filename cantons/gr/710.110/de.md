@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "710.110"
 title: "Verordnung über den kantonalen Finanzhaushalt"
 lang: "de"
-version: "2012-12-01"
-source: "https://www.lexfind.ch/tolv/43591/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/43594/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8124"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 710.110
 
 Verordnung über den kantonalen Finanzhaushalt (FHV)
-Vom 25. September 2012 (Stand 1. Dezember 2012)
+Vom 25. September 2012 (Stand 1. Januar 2015)
 
 Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung1)
 von der Regierung erlassen am 25. September 2012
@@ -128,13 +128,12 @@ Er kann für unvorhergesehene Aufwände oder Ausgaben eine Reserve von höchsten
 Enthält ein Vorhaben sowohl frei bestimmbare als auch gebundene Ausgaben, sind
 diese auszuweisen.
 4
-Für jeden Bruttokredit ist in der Erfolgs- oder Investitionsrechnung grundsätzlich
-nur ein Konto zu führen.
+…*
 Art. 8
 3. Preisstandklausel
 1
 Enthält der Verpflichtungskredit eine Preisstandklausel, erhöht oder vermindert er
-sich im Ausmass der Indexveränderung.
+sich nach Massgabe des dem Kreditbeschluss zugrunde gelegten Preisindexes. *
 2
 Wird ein Nettokredit mit einer Preisstandklausel beschlossen, erhöht oder vermin dert er sich nach Massgabe der Bruttokredit-Veränderung, sofern die Einnahmen
 nicht indexiert sind.
@@ -306,7 +305,8 @@ Investitionsbeiträge sowie Veränderungen von Beteiligungen und von Darlehen de
 Verwaltungsvermögens sind unabhängig vom Betrag in der Investitionsrechnung zu
 erfassen.
 3
-Bauliche Unterhaltsarbeiten ohne Zweckänderung und Wertsteigerung an kantonseigenen Hochbauten sowie baulicher Unterhalt an Strassen bis drei Millionen Franken pro Einheit werden der Erfolgsrechnung belastet.
+Der bauliche Unterhalt an Strassen bis drei Millionen Franken pro Einheit wird der
+Erfolgsrechnung belastet. *
 Art. 22
 Geldflussrechnung
 1
@@ -373,13 +373,12 @@ der Periode.
 Art. 27
 Bewertung des Finanzvermögens
 1
-Das Finanzvermögen wird per Bilanzstichtag wie folgt bewertet:
+Das Finanzvermögen wird per Bilanzstichtag wie folgt bewertet: *
 a)
 flüssige Mittel zu Nominalwerten;
 b)
 Forderungen zu Nominalwerten;
-c)
-Wertschriften mit Kurswert zum Kurswert;
+c) * Wertschriften mit Kurswert zum durchschnittlichen Kurswert am Jahresende;
 d)
 Wertschriften ohne Kurswert zum Anschaffungswert;
 e)
@@ -455,7 +454,8 @@ Dienststellen mit mehreren Produktgruppen haben eine Kosten- und Leistungsrechnu
 710.110
 2
 
-Für Dienststellen mit einer Produktgruppe richtet sich der Entscheid über die Führung einer KLR insbesondere nach folgenden Kriterien:
+Für Dienststellen mit einer Produktgruppe richtet sich der Entscheid über die
+Führung einer KLR insbesondere nach folgenden Kriterien:
 a)
 Notwendigkeit für die Ermittlung von Gebühren oder Leistungen gegenüber
 Dritten;
@@ -494,22 +494,20 @@ sowie vom Kanton mitfinanzierte Institutionen können in den kantonalen Rahmenve
 Art. 34
 Beitragszusicherungen
 1
-Zugesicherte Kantonsbeiträge an Einzelvorhaben Dritter sind spätestens per Bilanzstichtag nach Abzug der geleisteten Zahlungen als Rückstellungen zu erfassen,
-sofern sie nicht anderweitig passiviert werden. Die Beitragszusicherungen sind mit
-einer Verfallklausel zu versehen.
+Zugesicherte Kantonsbeiträge an Einzelvorhaben Dritter sind spätestens per Bilanzstichtag nach Abzug der geleisteten Zahlungen als Rückstellungen zu erfassen.
+Die Beitragszusicherungen sind mit einer Verfallklausel zu versehen. *
 2
 Beitragszusicherungen an jährlich wiederkehrende Betriebsaufwendungen Dritter
 sind unter Kreditvorbehalt zu stellen und nicht als Rückstellungen zu erfassen.
-
+3
+Beitragsverpflichtungen aufgrund von mehrjährigen Finanzierungs- und Programmvereinbarungen mit dem Bund sowie ergänzenden Einzelprojekten sind unter
+Kreditvorbehalt zu stellen und nicht als Rückstellungen zu erfassen.
 10
 
 710.110
-3
-
-Beitragsverpflichtungen aufgrund von mehrjährigen Finanzierungs- und Programmvereinbarungen mit dem Bund sowie ergänzenden Einzelprojekten sind unter
-Kreditvorbehalt zu stellen und nicht als Rückstellungen zu erfassen.
 4
-Auf einem Verpflichtungskredit basierende Verpflichtungen sind nach dem Grundsatz der Periodenabgrenzung zu passivieren.
+
+Auf einem Verpflichtungskredit basierende Verpflichtungen sind gemäss Projektfortschritt zu passivieren. *
 5
 Beitragszusicherungen an Vorhaben mit mehr als zwei Beteiligten und wesentlichen Vorbehalten werden erst passiviert, wenn diese erfüllt sind.
 6
@@ -523,22 +521,17 @@ Vorbehalten bleiben Beiträge mit gesetzlicher Verpflichtung sowie Mitgliederbei
 Art. 36
 Zuständigkeiten für die Beitragsgewährung
 1
-Grundsätzlich richtet sich die Zuständigkeit für die Zusicherung und Auszahlung
-von Beiträgen nach der Spezialgesetzgebung.
+Grundsätzlich richtet sich die Zuständigkeit für die Gewährung von Beiträgen nach
+der Spezialgesetzgebung. *
 2
-Vorbehältlich spezialgesetzlicher Regelung wird die Kompetenz zur Zusicherung
-und zusicherungsfreien Auszahlung von Beiträgen wie folgt an die Departemente
-und Dienststellen übertragen:
-a)
-für einmalige Beiträge bis 20 000 Franken pro Einzelfall die Dienststellen und
-bis 100 000 Franken pro Einzelfall die Departemente;
-b)
-für jährlich wiederkehrende Beiträge bis 5000 Franken pro Einzelfall die
-Dienststellen und bis 20 000 Franken pro Einzelfall die Departemente.
+Schliesst die Spezialgesetzgebung eine Delegation nicht aus, so wird die Kompetenz zur Gewährung von Beiträgen gemäss Artikel 44 an die Departemente und
+Dienststellen übertragen. Bei frei bestimmbaren Beiträgen können die Departemente
+diese Kompetenzen beschränken. *
+a) * …
+b) * …
 3
-Für die Auszahlung von zugesicherten oder durchlaufenden sowie bezüglich
-Zweck, Höhe, Auszahlungsjahr und Empfänger feststehenden Beiträgen sind die
-Dienststellen zuständig.
+Für die Auszahlung von zugesicherten oder durchlaufenden Beiträgen sowie gesetzlich oder vertraglich bezüglich Zweck, Höhe, Auszahlungsjahr und Empfänger
+feststehenden Beiträgen sind die Dienststellen zuständig. *
 
 6. Zuständigkeiten
 Art. 37
@@ -550,18 +543,15 @@ das Finanz- und Rechnungswesen zu organisieren und die notwendigen Weisungen zu 
 b)
 die Erstellung des Budgets, des rollenden Finanzplans und der Jahresrechnung
 zu koordinieren.
-
-11
-
-710.110
 2
-
 Es setzt jährlich die Zinssätze für die Aktiv- und Passivkapitalien, die Verzugs- und
-Vergütungszinsen, die Mahn- und Inkassogebühren sowie die massgebenden Gebühren für Rückerstattungen fest. Die Verzugszinsen betragen höchstens sechs Prozent,
-die Gebühren für Mahnungen höchstens 30 Franken, für Betreibungsbegehren
+Vergütungszinsen, die Mahn- und Inkassogebühren sowie die massgebenden Gebühren für Rückerstattungen fest. Die Verzugszinsen betragen höchstens sechs Prozent, die Gebühren für Mahnungen höchstens 30 Franken, für Betreibungsbegehren
 höchstens 50 Franken und für Rechtsöffnungsbegehren höchstens 200 Franken.
 3
 Es erteilt Vollmachten an Rechtsanwälte für die Vertretung des Kantons in Forde rungssachen.
+11
+
+710.110
 Art. 38
 Mitberichtsverfahren
 1
@@ -598,22 +588,20 @@ verantwortlich;
 b)
 stellen sicher, dass ihre Ausgaben und Einnahmen auf einer genügenden
 Rechtsgrundlage beruhen;
+c)
+stellen die Einhaltung der Haushaltsgrundsätze bei der Verwendung ihrer Kredite und der ihnen anvertrauten Vermögenswerte sicher;
+d)
+führen über die Rückstellungen und die Eventualverpflichtungen Kontrolle;
+e)
+machen die finanziellen Ansprüche gegenüber Dritten geltend;
+f)
+führen ein Inventar der bedeutenden Vermögenswerte;
+g)
+erstellen und kontrollieren die Rechnungsbelege auf ihre materielle und rechnerische Richtigkeit.
 
 12
 
 710.110
-c)
-d)
-e)
-f)
-g)
-
-stellen die Einhaltung der Haushaltsgrundsätze bei der Verwendung ihrer Kredite und der ihnen anvertrauten Vermögenswerte sicher;
-führen über die Rückstellungen und die Eventualverpflichtungen Kontrolle;
-machen die finanziellen Ansprüche gegenüber Dritten geltend;
-führen ein Inventar der bedeutenden Vermögenswerte;
-erstellen und kontrollieren die Rechnungsbelege auf ihre materielle und rechnerische Richtigkeit.
-
 Art. 42
 Bewirtschaftung von Finanzanlagen und Schulden
 1
@@ -647,26 +635,26 @@ betrifft.
 Art. 44
 Delegation von Ausgabenkompetenzen
 1
-Die Ausgabenkompetenz ist das Recht, genehmigte Budgetkredite zu verwenden.
-Sie steht der Regierung zu, soweit sie nicht durch Rechtserlass oder im Einzelfall
-durch Regierungsbeschluss für eine konkrete Verpflichtung delegiert ist.
+Die Ausgabenkompetenz ist das Recht, im Rahmen der genehmigten Budgetkredite
+finanzielle Verpflichtungen einzugehen. Sie steht der Regierung zu, soweit sie nicht
+durch die nachstehenden Absätze, durch Rechtserlass oder im Einzelfall durch Regierungsbeschluss für eine konkrete Verpflichtung delegiert ist. *
 2
-Die Departemente beschliessen einmalige Verpflichtungen bis 300 000 Franken pro
-Einheit. Sie können wiederkehrende Verpflichtungen bis zu 100 000 Franken pro
-Einheit und Jahr eingehen. Verpflichtungen, die zur Schadenabwehr unerlässlich
-sind, können die Departemente ohne Betragslimite beschliessen.
-13
-
-710.110
+Die Departemente beschliessen Verpflichtungen bis 300 000 Franken pro Einheit.
+Verpflichtungen, die zur Schadenabwehr unerlässlich sind, können die Departemente
+ohne Betragslimite beschliessen. *
 3
-
-Die Dienststellen beschliessen einmalige Verpflichtungen bis 50 000 Franken pro
-Einheit und wiederkehrende Verpflichtungen bis 25 000 Franken pro Einheit und
-Jahr. Sie sind ohne Betragslimiten zuständig für nachtragskreditbefreite Verpflichtungen gemäss Artikel 20 Absatz 3 Litera a und b des Finanzhaushaltsgesetzes, deren Zweck, Empfänger, Umfang und Zeitpunkt gesetzlich festgelegt oder beschlossen sind.
+Die Dienststellen beschliessen Verpflichtungen bis 50 000 Franken pro Einheit. Sie
+sind ohne Betragslimiten zuständig für nachtragskreditbefreite Verpflichtungen
+gemäss Artikel 20 Absatz 3 Litera a und b des Finanzhaushaltsgesetzes. *
 4
 Ohne anderslautende Bestimmungen ab Stufe Departemente gelten die Kompetenzen gemäss Absatz 3 auch für Bilanzkonten. Für den Bau und Unterhalt der Strassen
 verdoppeln sich die Beträge.
+
+13
+
+710.110
 5
+
 Wird die ursprünglich genehmigte Verpflichtung um maximal zehn Prozent überschritten, bestimmt sich die Zuständigkeit zur Genehmigung der Zusatzverpflichtun gen nach den Absätzen 2 bis 4. Ansonsten sind die Gesamtaufwendungen inklusive
 der Zusatzverpflichtungen für die Bestimmung der Zuständigkeit massgebend.
 Art. 45
@@ -705,12 +693,7 @@ Einnahmenverzichte
 1
 Der Verzicht auf Einnahmen, die dem Kanton rechtlich zustehen, gilt grundsätzlich
 als Ausgabe im Sinne von Artikel 3 Absatz 2 des Finanzhaushaltsgesetzes.
-
-14
-
-710.110
 2
-
 Auf die Einforderung von Guthaben darf nur ganz oder teilweise verzichtet werden, wenn die Bezahlung für den Schuldner eine unzumutbare Härte darstellt.
 3
 Die Departemente können Einnahmenverzichte bis 20 000 Franken pro Einheit
@@ -721,35 +704,52 @@ Abschreibung von Forderungen
 Bei einer erfolglosen Eintreibung einer Forderung ist nach Möglichkeit ein Verlustschein zu erwirken. Wenn die Eintreibung einer Forderung aufgrund vorliegender
 Unterlagen aussichtslos erscheint, kann der Ausstand administrativ abgeschrieben
 werden.
+14
+
+710.110
 2
+
 Über administrative Abschreibungen entscheiden im Einzelfall:
 a)
 bis 10 000 Franken die für das Inkasso zuständige Dienststelle;
 b)
 in den übrigen Fällen das Departement für Finanzen und Gemeinden.
 3
-Für sämtliche Abschreibungen aufgrund von Verlustscheinen sind die mit dem Inkasso beauftragten Dienststellen zuständig.
+Für sämtliche Abschreibungen aufgrund von Verlustscheinen und von Forderungen, die in Haft umgewandelt werden, sind die mit dem Inkasso beauftragten Dienststellen zuständig. *
 Art. 49
-Ausgabenberechtigte Personen
+Berechtigte Personen *
 1
-Die Dienststellenleitenden und Stellvertretenden sind für ihren Fachbereich ausgabenberechtigt. Die Departemente können diese Ausgaben- und Einnahmenkompetenzen ganz oder teilweise auch anderen Mitarbeitenden gewähren.
+Die Dienststellenleitenden und Stellvertretenden sind für ihren Bereich ausgabenberechtigt. Die Departemente können diese Berechtigung ganz oder teilweise auch
+anderen Mitarbeitenden gewähren. *
 2
-Die Departementsvorstehenden, die Departementssekretärinnen und Departementssekretäre sowie die Kanzleidirektion sind auch für alle ihnen unterstellten Dienststellen und Fachbereiche ausgabenberechtigt.
+Die Departementsvorstehenden, die Departementssekretärinnen und Departementssekretäre sowie die Kanzleidirektion sind für das Departement beziehungsweise die
+Standeskanzlei sowie für alle ihnen unterstellten Dienststellen und Bereiche ausga benberechtigt. *
 3
-Wer durch eine Ausgabe begünstigt wird oder eine Leistung alleine bestellt hat, ist
-für diesen Fall nicht ausgabenberechtigt.
+Wer durch eine Ausgabe begünstigt wird, ist für diesen Fall nicht ausgaben- und
+anweisungsberechtigt. Wer eine Ausgabe genehmigt oder eine Leistung alleine bestellt hat, ist für diesen Fall nicht anweisungsberechtigt. *
 4
-Die ausgabenberechtigten Personen und deren Funktion sind der Finanzverwaltung
-unter Beilage der Unterschriftenmuster zu melden.
+…*
+Art. 49a *
+Anweisungsberechtigung
+1
+Zahlungen dürfen nur vorgenommen werden, wenn die entsprechende Verpflichtung von einer ausgabenberechtigten Person genehmigt worden ist.
+2
+Die ausgabenberechtigten Personen sind mit Ausnahme von Artikel 49 Absatz 3 für
+ihren Bereich auch anweisungsberechtigt. Die Dienststellen bestimmen im Einvernehmen mit der Finanzverwaltung die weiteren anweisungsberechtigten Personen.
 
 8. Buchungs- und Zahlungsverkehr
 Art. 50
 Buchungsbelege
 1
-Jeder Ausgabenbeleg muss neben der Bestätigung der materiellen und rechnerischen Richtigkeit die Unterschrift einer weiteren ausgabenberechtigten Person tragen.
+Jeder Auszahlungsbeleg erfordert die Unterschriften von zwei Personen. Er muss
+neben der Bestätigung der materiellen und rechnerischen Richtigkeit die Unterschrift
+einer anweisungsberechtigten Person tragen. Diese bestätigt mit ihrer Unterschrift,
+dass die Ausgabe vorgängig korrekt genehmigt worden ist. Liegt der genehmigte Betrag über der Limite gemäss Artikel 44, ist die entsprechende Delegationsgrundlage
+anzugeben. *
 2
-Einnahmenbelege bedürfen grundsätzlich der Unterschrift einer ausgabenberechtigten Person. Der Dienststellenleitende kann diese Unterschriftenberechtigung
-schriftlich delegieren. Die Unterschriftenmuster sind der Finanzverwaltung zuzustellen.
+Einnahmenbelege bedürfen grundsätzlich der Unterschrift einer anweisungsberechtigten Person. *
+3
+Der elektronische Beleg ist dem Beleg in Papierform gleichgestellt. *
 
 15
 
@@ -799,18 +799,147 @@ kantonalen Finanzhaushalt vom 14. Dezember 2004.
 Änderungstabelle - Nach Beschluss
 Beschluss
 25.09.2012
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
 
 Inkrafttreten
 01.12.2012
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
 
 Element
 Erlass
+Art. 7 Abs. 4
+Art. 8 Abs. 1
+Art. 21 Abs. 3
+Art. 27 Abs. 1
+Art. 27 Abs. 1, c)
+Art. 34 Abs. 1
+Art. 34 Abs. 4
+Art. 36 Abs. 1
+Art. 36 Abs. 2
+Art. 36 Abs. 2, a)
+Art. 36 Abs. 2, b)
+Art. 36 Abs. 3
+Art. 44 Abs. 1
+Art. 44 Abs. 2
+Art. 44 Abs. 3
+Art. 48 Abs. 3
+Art. 49
+Art. 49 Abs. 1
+Art. 49 Abs. 2
+Art. 49 Abs. 3
+Art. 49 Abs. 4
+Art. 49a
+Art. 50 Abs. 1
+Art. 50 Abs. 2
+Art. 50 Abs. 3
+Anhang 1
 
 Änderung
 Erstfassung
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+geändert
+eingefügt
+Inhalt geändert
 
 AGS Fundstelle
--
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
 
 17
 
@@ -819,25 +948,154 @@ AGS Fundstelle
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 7 Abs. 4
+Art. 8 Abs. 1
+Art. 21 Abs. 3
+Art. 27 Abs. 1
+Art. 27 Abs. 1, c)
+Art. 34 Abs. 1
+Art. 34 Abs. 4
+Art. 36 Abs. 1
+Art. 36 Abs. 2
+Art. 36 Abs. 2, a)
+Art. 36 Abs. 2, b)
+Art. 36 Abs. 3
+Art. 44 Abs. 1
+Art. 44 Abs. 2
+Art. 44 Abs. 3
+Art. 48 Abs. 3
+Art. 49
+Art. 49 Abs. 1
+Art. 49 Abs. 2
+Art. 49 Abs. 3
+Art. 49 Abs. 4
+Art. 49a
+Art. 50 Abs. 1
+Art. 50 Abs. 2
+Art. 50 Abs. 3
+Anhang 1
 
 18
 
 Beschluss
 25.09.2012
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
 
 Inkrafttreten
 01.12.2012
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
 
 Änderung
 Erstfassung
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+geändert
+eingefügt
+Inhalt geändert
 
 AGS Fundstelle
--
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
 
 710.110-A1
 
 Anhang 1: Aufbau des Rechnungswesens (Art. 17)
-(Stand 1. Dezember 2012)
+(Stand 1. Januar 2015)
 
 1.
 
@@ -849,7 +1107,7 @@ b) Forderungen;
 c) kurzfristige Finanzanlagen;
 d) aktive Rechnungsabgrenzungen;
 e) Vorräte und angefangene Arbeiten;
-f) Finanzanlagen;
+f) langfristige Finanzanlagen;
 g) Sachanlagen inklusive Immobilien aus vorsorglichem Erwerb;
 h) Forderungen gegenüber Spezialfinanzierungen und Fonds im Fremdkapital.
 
@@ -861,9 +1119,8 @@ Das Verwaltungsvermögen wird wie folgt unterteilt:
 a) Sachanlagen;
 b) immaterielle Anlagen;
 c) Darlehen;
-d) Beteiligungen;
-e) Investitionsbeiträge;
-f) kumulierte zusätzliche Abschreibungen.
+d) Beteiligungen und Grundkapitalien;
+e) Investitionsbeiträge.
 
 3.
 
@@ -877,6 +1134,7 @@ d) kurzfristige Rückstellungen;
 e) langfristige Finanzverbindlichkeiten;
 f) langfristige Rückstellungen;
 g) Verbindlichkeiten gegenüber Spezialfinanzierungen und Fonds im Fremdkapital.
+
 1
 
 710.110-A1
@@ -888,7 +1146,7 @@ Das Eigenkapital wird wie folgt unterteilt:
 a) Verpflichtungen bzw. Vorschüsse gegenüber Spezialfinanzierungen;
 b) Fonds;
 c) Vorfinanzierungen;
-d) Aufwertungsreserve aus der Umstellung auf HRM2;
+d) Aufwertungsreserve;
 e) Neubewertungsreserve Finanzvermögen;
 f) übriges Eigenkapital;
 g) Bilanzüberschuss / Bilanzfehlbetrag.
@@ -902,7 +1160,7 @@ Es sind folgende Bilanzkonten detailliert aufzuführen:
 a) Verpflichtungen beziehungsweise Vorschüsse gegenüber Spezialfinanzierungen;
 b) Fonds;
 c) Vorfinanzierungen;
-d) Aufwertungsreserve aus der Umstellung auf HRM2;
+d) Aufwertungsreserve;
 e) Neubewertungsreserve Finanzvermögen;
 f) übriges Eigenkapital;
 g) Bilanzüberschuss / Bilanzfehlbetrag.
@@ -913,41 +1171,44 @@ g) Bilanzüberschuss / Bilanzfehlbetrag.
 
 Rückstellungsspiegel
 
-1
 Im Rückstellungsspiegel sind alle wesentlichen Rückstellungen einzeln aufzuführen.
-2 Die Rückstellungen sind nach Kategorien zu gliedern.
-3 Der Rückstellungsspiegel enthält:
+2
+Die Rückstellungen sind nach Kategorien zu gliedern.
+3
+Der Rückstellungsspiegel enthält:
 a) Bezeichnung der Rückstellungsart;
 b) Kommentar zur Rückstellungsart;
 c) Stand Rückstellungshöhe Ende Vorjahr in Franken;
 d) Stand Rückstellungen Ende laufendes Jahr in Franken;
-e) Kommentar zur Veränderung der Rückstellung;
-f) Begründung des Weiterbestandes der Rückstellung.
+e) Kommentar zur Veränderung der Rückstellung.
+1
+
+7.
+1
 
 2
-
-710.110-A1
-7.
 
 Beteiligungs- und Gewährleistungsspiegel
 
 Der Beteiligungsspiegel enthält insbesondere:
+
+710.110-A1
 a) Darlehen und Beteiligungen, die mit der öffentlichen Aufgabenerfüllung im
 Zusammenhang stehen;
-b) Formen der interkantonalen Zusammenarbeit und die ausgelagerten Trägerschaften, an denen der Kanton als Mitglied oder Träger beteiligt ist;
-c) Zusammenarbeit auf vertraglicher Basis.
-2 Im Gewährleistungsspiegel sind alle Tatbestände aufzuführen, aus denen sich in
+b) Formen der interkantonalen Zusammenarbeit und die ausgelagerten Trägerschaften, an denen der Kanton als Mitglied oder Träger beteiligt ist.
+2
+Im Gewährleistungsspiegel sind alle Tatbestände aufzuführen, aus denen sich in
 Zukunft eine wesentliche Verpflichtung ergeben kann. Er umfasst insbesondere:
 a) Eventualverbindlichkeiten, bei denen der Kanton zugunsten Dritter eine Verpflichtung eingeht, insbesondere Bürgschaften, Garantieverpflichtungen und Defizitgarantien;
 b) Leasingverbindlichkeiten;
 c) sonstige Sachverhalte mit Eventualcharakter, falls diese noch nicht als Rückstellungen verbucht wurden, wie Konventionalstrafen und Reuegelder.
-1
 
 8.
 
 Anlagespiegel
 
-1 Der Anlagespiegel enthält die Summe der Anlagebuchwerte und die kumulierten
+1
+Der Anlagespiegel enthält die Summe der Anlagebuchwerte und die kumulierten
 Abschreibungen zu Beginn und am Ende der Periode.
 2
 Die Bruttobuchwerte sind bezogen auf folgende Bewegungen abzustimmen:
@@ -971,14 +1232,14 @@ d) den Finanzaufwand;
 e) die Einlagen in Fonds und Spezialfinanzierungen;
 f) den Transferaufwand;
 g) die durchlaufenden Beiträge;
-3
-
-710.110-A1
 h) den ausserordentlichen Aufwand;
 i) die Aufwände aufgrund der internen Verrechnungen;
 j) den Fiskalertrag;
 k) die Erträge aus Regalien und Konzessionen;
 l) die Entgelte;
+3
+
+710.110-A1
 m) die verschiedenen Erträge;
 n) den Finanzertrag;
 o) die Entnahmen aus Fonds und Spezialfinanzierungen;
@@ -1019,23 +1280,18 @@ gegliedert:
 0 Allgemeine Verwaltung
 1 Öffentliche Ordnung und Sicherheit, Verteidigung
 2 Bildung
+3 Kultur, Sport und Freizeit, Kirche
+4 Gesundheit
+5 Soziale Sicherheit
+6 Verkehr und Nachrichtenübermittlung
+7 Umweltschutz und Raumordnung
 
 4
 
 710.110-A1
-3
-4
-5
-6
-7
 8
 9
 
-Kultur, Sport und Freizeit, Kirche
-Gesundheit
-Soziale Sicherheit
-Verkehr
-Umweltschutz und Raumordnung
 Volkswirtschaft
 Finanzen und Steuern
 

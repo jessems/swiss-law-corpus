@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "710.110"
 title: "Verordnung über den kantonalen Finanzhaushalt"
 lang: "it"
-version: "2012-12-01"
-source: "https://www.lexfind.ch/tolv/43591/it"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/43594/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8124"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 710.110
 
 Ordinanza sulla gestione finanziaria cantonale (OGFC)
-del 25 settembre 2012 (stato 1 dicembre 2012)
+del 25 settembre 2012 (stato 1 gennaio 2015)
 
 emanata dal Governo il 25 settembre 2012
 visto l'art. 45 cpv. 1 della Costituzione cantonale1),
@@ -120,12 +120,13 @@ impreviste.
 Se un progetto contiene sia uscite liberamente determinabili, sia uscite vincolate,
 esse devono essere indicate.
 4
-Di principio, per ogni credito lordo nel conto economico o degli investimenti va tenuto un solo conto.
+…*
 Art. 8
 3. Clausola del livello dei prezzi
 1
 Se il credito d'impegno contiene una clausola del livello dei prezzi, esso aumenta o
-diminuisce in proporzione alla variazione dell'indice.
+diminuisce in rapporto all'indice dei prezzi alla base del decreto di concessione del
+credito. *
 2
 Se viene deciso un credito netto con una clausola del livello dei prezzi, esso aumenta o diminuisce in proporzione alla variazione del credito lordo, purché le entrate non siano indicizzate.
 3
@@ -306,9 +307,8 @@ per unità vengono attribuite al conto economico.
 I contributi per investimenti, nonché le modifiche di partecipazioni e di prestiti dei
 beni amministrativi devono essere registrati nel conto degli investimenti indipendentemente dal loro importo.
 3
-I lavori di manutenzione edilizia senza modifica della destinazione, l'incremento
-del valore di edifici di proprietà del Cantone, nonché la manutenzione edilizia delle
-strade fino a tre milioni di franchi per unità vengono addebitati al conto economico.
+La manutenzione edilizia delle strade fino a tre milioni di franchi per unità viene
+addebitata al conto economico. *
 Art. 22
 Conto dei flussi monetari
 1
@@ -381,13 +381,12 @@ all'inizio e alla fine del periodo.
 Art. 27
 Valutazione dei beni patrimoniali
 1
-I beni patrimoniali vengono valutati come segue alla data di chiusura del bilancio:
+I beni patrimoniali vengono valutati come segue alla data di chiusura del bilancio: *
 a)
 attivi liquidi ai valori nominali;
 b)
 crediti ai valori nominali;
-c)
-titoli con valore di borsa al valore di borsa;
+c) * titoli con valore di borsa al valore di borsa medio alla fine dell'anno;
 d)
 titoli senza valore di borsa al valore d'acquisto;
 e)
@@ -496,7 +495,7 @@ quadro cantonali.
 Art. 34
 Garanzie di sussidio
 1
-I sussidi cantonali garantiti a singoli progetti di terzi vanno registrati quali accantonamenti al più tardi per la data di chiusura del bilancio, dopo deduzione dei versamenti effettuati, se non vengono iscritti al passivo in altro modo. Le garanzie di sus sidio vanno dotate di una clausola risolutiva.
+I sussidi cantonali garantiti a singoli progetti di terzi vanno registrati quali accantonamenti al più tardi per la data di chiusura del bilancio, dopo deduzione dei versamenti effettuati. Le garanzie di sussidio vanno dotate di una clausola risolutiva. *
 2
 Le garanzie di sussidio per spese d'esercizio annuali ricorrenti di terzi devono essere subordinate alla concessione del credito e non devono essere registrate quali accantonamenti.
 
@@ -509,7 +508,7 @@ Gli impegni contributivi scaturiti in base ad accordi di finanziamento e di prog
 quali accantonamenti.
 4
 Gli impegni che si basano su un credito d'impegno devono essere iscritti al passivo
-in base al principio della limitazione al periodo.
+secondo l'avanzamento del progetto. *
 5
 Le garanzie di sussidio a progetti con più di due partecipanti e sostanziali riserve
 vengono iscritte al passivo solo quando sono soddisfatti i requisiti posti.
@@ -525,17 +524,16 @@ Sono fatti salvi i sussidi con obbligo legale, nonché le quote sociali.
 Art. 36
 Competenze per la concessione di sussidi
 1
-In linea di principio la competenza per la garanzia e il versamento di sussidi si con forma alla legislazione specifica.
+In linea di principio la competenza per la concessione di sussidi si conforma alla
+legislazione specifica. *
 2
-Fatta salva una regolamentazione della legge specifica, la competenza per la garan zia e per il versamento senza garanzia di sussidi viene trasferita come segue ai dipartimenti e ai servizi:
-a)
-per sussidi una tantum fino a 20 000 franchi per caso i servizi e fino a 100 000
-franchi per caso i dipartimenti;
-b)
-per sussidi annuali ricorrenti fino a 5000 franchi per caso i servizi e fino a
-20 000 franchi per caso i dipartimenti;
+Se la legislazione specifica non esclude una delega, la competenza per la concessione di sussidi viene trasferita ai dipartimenti e ai servizi conformemente all'articolo 44. In caso di sussidi liberamente determinabili i dipartimenti possono limitare
+queste competenze. *
+a) * …
+b) * …
 3
-Per il versamento di sussidi garantiti o di sussidi da riversare, nonché di sussidi certi quanto a scopo, ammontare, anno in cui vengono versati e beneficiari sono compe tenti i servizi.
+I servizi sono competenti per il versamento di sussidi garantiti o di sussidi da river sare, nonché di sussidi certi per legge o per contratto quanto a scopo, ammontare,
+anno in cui vengono versati e beneficiari. *
 
 6. Competenze
 Art. 37
@@ -547,16 +545,15 @@ organizzare le finanze e la contabilità ed emanare le necessarie istruzioni;
 b)
 coordinare l'allestimento del preventivo, del piano finanziario continuo e del
 conto annuale.
-
-11
-
-710.110
 2
-
 Esso stabilisce annualmente i tassi d'interesse per i capitali attivi e passivi, gli interessi di mora e di accredito, le tasse di diffida e di incasso, nonché le tasse determi nanti per i rimborsi. Gli interessi di mora ammontano al massimo al 6 per cento, le
 tasse di diffida al massimo a 30 franchi, per domande d'esecuzione al massimo a 50
 franchi e per domande di rigetto dell'opposizione al massimo a 200 franchi.
+11
+
+710.110
 3
+
 Esso conferisce procure ad avvocati per rappresentare il Cantone in cause di credito.
 Art. 38
 Procedura di corapporto
@@ -591,21 +588,21 @@ controllano costantemente l'impiego dei crediti, inclusi gli impegni non ancora
 pagati, e sono competenti per il loro rispetto;
 b)
 garantiscono che le loro uscite ed entrate si fondino su una base giuridica suf ficiente;
+c)
+garantiscono il rispetto dei principi della gestione finanziaria nell'impiego dei
+propri crediti e dei valori patrimoniali loro affidati;
+d)
+effettuano controlli sugli accantonamenti e sugli impegni eventuali;
+e)
+fanno valere i diritti finanziari nei confronti di terzi;
+f)
+tengono un inventario dei valori patrimoniali importanti;
 
 12
 
 710.110
-c)
-d)
-e)
-f)
 g)
 
-garantiscono il rispetto dei principi della gestione finanziaria nell'impiego dei
-propri crediti e dei valori patrimoniali loro affidati;
-effettuano controlli sugli accantonamenti e sugli impegni eventuali;
-fanno valere i diritti finanziari nei confronti di terzi;
-tengono un inventario dei valori patrimoniali importanti;
 allestiscono e controllano i giustificativi delle fatture per quanto riguarda esattezza materiale e aritmetica.
 
 Art. 42
@@ -640,23 +637,22 @@ un progetto.
 Art. 44
 Delega di competenze in materia di uscite
 1
-La competenza in materia di uscite è il diritto di impiegare i crediti di preventivo
-approvati. Essa spetta al Governo nella misura in cui non venga delegata da un atto
-normativo o, nel caso singolo, da un decreto governativo per un impegno concreto.
+La competenza in materia di uscite è il diritto di contrarre impegni finanziari nel
+quadro di crediti di preventivo approvati. Essa spetta al Governo nella misura in cui
+per un impegno concreto non venga delegata dai capoversi seguenti, da un atto normativo o, nel caso singolo, da un decreto governativo. *
 2
-I dipartimenti decidono impegni una tantum fino a 300 000 franchi per unità. Essi
-possono assumere impegni ricorrenti fino a 100 000 franchi per unità e anno. I dipartimenti possono decidere impegni indispensabili per la protezione contro i danni
-senza limiti di importo.
+I dipartimenti decidono impegni fino a 300 000 franchi per unità. I dipartimenti
+possono decidere impegni indispensabili per la protezione contro i danni senza limiti
+di importo. *
+3
+I servizi decidono impegni fino a 50 000 franchi per unità. Essi sono competenti
+senza limiti di importo per gli impegni per i quali non è necessario un credito suppletivo conformemente all'articolo 20 capoverso 3 lettere a e b della legge sulla gestione finanziaria. *
 
 13
 
 710.110
-3
-
-I servizi decidono impegni una tantum fino a 50 000 franchi per unità e impegni ri correnti fino a 25 000 franchi per unità e anno. Essi sono competenti senza limiti di
-importo per gli impegni per i quali non è necessario un credito suppletivo conformemente all'articolo 20 capoverso 3 lettere a e b della legge sulla gestione finanziaria,
-per i quali scopo, destinatario, entità e momento sono fissati per legge o decisi.
 4
+
 Senza disposizioni di altro tenore, a partire dal livello dei dipartimenti le competenze conformemente al capoverso 3 valgono anche per i conti di bilancio. Per la costruzione e la manutenzione delle strade questi importi si raddoppiano.
 5
 Se l'impegno originariamente approvato viene superato di al massimo il 10 per cento, la competenza per l'autorizzazione degli impegni aggiuntivi si determina in base
@@ -718,34 +714,49 @@ fino a 10 000 franchi il servizio incaricato dell'incasso;
 b)
 negli altri casi il Dipartimento delle finanze e dei comuni.
 3
-Per tutti gli ammortamenti sulla base di attestati di carenza di beni sono competenti
-i servizi incaricati dell'incasso.
+Per tutti gli ammortamenti sulla base di attestati di carenza di beni e di crediti commutati in arresto sono competenti i servizi incaricati dell'incasso. *
 Art. 49
-Persone aventi diritto di autorizzare delle uscite
+Persone aventi diritto *
 1
-I responsabili dei servizi e i loro supplenti hanno diritto di autorizzare delle uscite.
-I dipartimenti possono concedere completamente o in parte questa competenza in
-materia di uscite ed entrate anche ad altri collaboratori.
+I responsabili dei servizi e i loro supplenti hanno diritto di autorizzare delle uscite
+per il loro settore. I dipartimenti possono concedere del tutto o in parte questo diritto
+anche ad altri collaboratori. *
 2
-I direttori dei dipartimenti, i segretari di concetto e la direzione della Cancelleria
-hanno il diritto di autorizzare delle uscite anche per tutti i servizi e i settori specifici
-loro subordinati.
+I direttori dei dipartimenti, i segretari di concetto e il Cancelliere hanno il diritto di
+autorizzare delle uscite per il dipartimento rispettivamente per la Cancelleria dello
+Stato, nonché per tutti i servizi e i settori loro subordinati. *
 3
-Chi viene favorito da un'uscita o chi da solo ha ordinato una prestazione, in questo
-caso non ha il diritto di autorizzare l'uscita.
+Chi viene favorito da un'uscita, non ha in questo caso il diritto di autorizzare l'usci ta e di impartire istruzioni. Chi approva un'uscita o chi da solo ha ordinato una prestazione, non ha in questo caso il diritto di impartire istruzioni. *
 4
-Le persone aventi diritto di autorizzare delle uscite e la loro funzione devono essere
-notificate all'Amministrazione delle finanze allegando un campione della loro firma.
+…*
+Art. 49a *
+Diritto di impartire istruzioni
+1
+I versamenti possono avvenire solo se il corrispondente impegno è stato approvato
+da una persona avente diritto di autorizzare delle uscite.
+2
+A eccezione dell'articolo 49 capoverso 3, le persone aventi diritto di autorizzare
+delle uscite hanno anche il diritto di impartire istruzioni per il loro settore. D'accordo
+con l'Amministrazione delle finanze, i servizi determinano le altre persone aventi diritto di impartire istruzioni.
 
 8. Registrazioni contabili e pagamenti
 Art. 50
 Documenti giustificativi
 1
-Ogni documento giustificativo di un'uscita, oltre ad attestare la sua esattezza materiale ed aritmetica, deve essere provvisto della firma di un'altra persona avente diritto di autorizzare delle uscite.
+Ogni documento giustificativo del versamento richiede la firma di due persone. Oltre ad attestare la correttezza materiale e aritmetica, esso deve essere provvisto della
+firma di una persona avente diritto di impartire istruzioni. Con la sua firma questa
+persona conferma che l'uscita è stata previamente approvata in modo corretto. Se
+l'importo approvato è superiore al limite conformemente all'articolo 44, va indicata
+la corrispondente base di delega. *
+15
+
+710.110
 2
-I documenti giustificativi di entrate necessitano di principio della firma di una persona avente diritto di autorizzare delle uscite. Il capo del servizio può delegare per
-iscritto questo diritto di firma. I campioni delle firme devono essere trasmessi
-all'Amministrazione delle finanze.
+
+I documenti giustificativi di entrate necessitano di principio della firma di una persona avente diritto di impartire istruzioni. *
+3
+Il documento giustificativo elettronico è equiparato al documento giustificativo
+cartaceo. *
 Art. 51
 Anticipi e pagamenti parziali
 1
@@ -753,9 +764,6 @@ Non sono ammessi anticipi. Sono fatti salvi anticipi stabiliti contrattualmente 
 usuali per il settore. Il Governo decide in merito a ulteriori eccezioni.
 2
 Pagamenti parziali possono essere effettuati nella misura in cui le prestazioni ven gono fornite e dimostrate. Essi non possono superare gli impegni complessivi prevedibili del Cantone.
-15
-
-710.110
 Art. 52
 Obbligo di conservazione
 1
@@ -794,18 +802,147 @@ Per la chiusura del conto annuale 2012 vale ancora l'ordinanza sulla gestione fi
 Tabella modifiche - Secondo decisione
 Decisione
 25.09.2012
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
 
 Entrata in vigore
 01.12.2012
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
 
 Elemento
 atto normativo
+Art. 7 cpv. 4
+Art. 8 cpv. 1
+Art. 21 cpv. 3
+Art. 27 cpv. 1
+Art. 27 cpv. 1, c)
+Art. 34 cpv. 1
+Art. 34 cpv. 4
+Art. 36 cpv. 1
+Art. 36 cpv. 2
+Art. 36 cpv. 2, a)
+Art. 36 cpv. 2, b)
+Art. 36 cpv. 3
+Art. 44 cpv. 1
+Art. 44 cpv. 2
+Art. 44 cpv. 3
+Art. 48 cpv. 3
+Art. 49
+Art. 49 cpv. 1
+Art. 49 cpv. 2
+Art. 49 cpv. 3
+Art. 49 cpv. 4
+Art. 49a
+Art. 50 cpv. 1
+Art. 50 cpv. 2
+Art. 50 cpv. 3
+Allegato 1
 
 Cambiamento
 prima versione
+abrogazione
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+abrogazione
+abrogazione
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica titolo
+modifica
+modifica
+modifica
+abrogazione
+introduzione
+modifica
+modifica
+introduzione
+contenuto modificato
 
 Rimando AGS
--
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
 
 17
 
@@ -814,25 +951,154 @@ Rimando AGS
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
+Art. 7 cpv. 4
+Art. 8 cpv. 1
+Art. 21 cpv. 3
+Art. 27 cpv. 1
+Art. 27 cpv. 1, c)
+Art. 34 cpv. 1
+Art. 34 cpv. 4
+Art. 36 cpv. 1
+Art. 36 cpv. 2
+Art. 36 cpv. 2, a)
+Art. 36 cpv. 2, b)
+Art. 36 cpv. 3
+Art. 44 cpv. 1
+Art. 44 cpv. 2
+Art. 44 cpv. 3
+Art. 48 cpv. 3
+Art. 49
+Art. 49 cpv. 1
+Art. 49 cpv. 2
+Art. 49 cpv. 3
+Art. 49 cpv. 4
+Art. 49a
+Art. 50 cpv. 1
+Art. 50 cpv. 2
+Art. 50 cpv. 3
+Allegato 1
 
 18
 
 Decisione
 25.09.2012
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
 
 Entrata in vigore
 01.12.2012
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
 
 Cambiamento
 prima versione
+abrogazione
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+abrogazione
+abrogazione
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica titolo
+modifica
+modifica
+modifica
+abrogazione
+introduzione
+modifica
+modifica
+introduzione
+contenuto modificato
 
 Rimando AGS
--
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
+2014-039
 
 710.110-A1
 
 Allegato 1: Struttura della contabilità (art. 17)
-(Stato: 1° dicembre 2012)
+(Stato 1° gennaio 2015)
 
 1.
 
@@ -844,7 +1110,7 @@ b) crediti;
 c) investimenti finanziari a breve termine;
 d) delimitazioni contabili attive;
 e) scorte e lavori in corso;
-f) investimenti finanziari;
+f) investimenti finanziari a lungo termine;
 g) investimenti materiali, inclusi immobili da acquisto preventivo;
 h) crediti verso finanziamenti speciali e fondi nel capitale di terzi.
 
@@ -856,9 +1122,8 @@ I beni amministrativi vengono suddivisi come segue:
 a) investimenti materiali;
 b) investimenti immateriali;
 c) mutui;
-d) partecipazioni;
-e) contributi per investimenti;
-f) ammortamenti supplementari cumulati.
+d) partecipazioni e capitali azionari;
+e) contributi per investimenti.
 
 3.
 
@@ -884,7 +1149,7 @@ Il capitale proprio viene suddiviso come segue:
 a) impegni e anticipi a favore di finanziamenti speciali;
 b) fondi;
 c) prefinanziamenti;
-d) riserva di rivalutazione dal passaggio al MCA2;
+d) riserva di rivalutazione;
 e) riserva di nuova valutazione dei beni patrimoniali;
 f) altro capitale proprio;
 g) eccedenza di bilancio / disavanzo di bilancio.
@@ -893,16 +1158,17 @@ g) eccedenza di bilancio / disavanzo di bilancio.
 
 Documentazione del capitale proprio
 
+1
 La documentazione del capitale proprio mostra le cause delle variazioni del capitale proprio.
-2 Vanno indicati dettagliatamente i seguenti conti di bilancio:
+2
+Vanno indicati dettagliatamente i seguenti conti di bilancio:
 a) impegni e anticipi a favore di finanziamenti speciali;
 b) fondi;
 c) prefinanziamenti;
-d) riserva di rivalutazione dal passaggio al MCA2;
+d) riserva di rivalutazione;
 e) riserva di nuova valutazione dei beni patrimoniali;
 f) altro capitale proprio;
 g) eccedenza di bilancio / disavanzo di bilancio.
-1
 
 6.
 
@@ -917,8 +1183,7 @@ a) designazione del tipo di accantonamento;
 b) commento sul tipo di accantonamento;
 c) stato dell'importo degli accantonamenti alla fine dell'anno precedente in franchi;
 d) stato degli accantonamenti alla fine dell'anno corrente in franchi;
-e) commento in merito alla modifica dell'accantonamento;
-f) motivazione dell'ulteriore esistenza dell'accantonamento.
+e) commento in merito alla modifica dell'accantonamento.
 1
 
 2
@@ -932,7 +1197,6 @@ Lo specchietto delle partecipazioni contiene segnatamente:
 a) mutui e partecipazioni in relazione all'adempimento di compiti pubblici;
 b) forme di collaborazione intercantonale ed enti esternalizzati, ai quali il Cantone
 partecipa quale membro o responsabile.
-c) collaborazione su base contrattuale.
 2
 Nello specchietto delle garanzie vanno presentate tutte le fattispecie dalle quali in
 futuro può risultare un considerevole impegno. Esso comprende segnatamente:
@@ -947,7 +1211,8 @@ Specchietto degli investimenti
 
 Lo specchietto degli investimenti contiene la somma dei valori contabili degli
 investimenti e gli ammortamenti cumulati all'inizio e alla fine del periodo.
-2 I valori contabili lordi vanno coordinati in relazione ai seguenti movimenti:
+2
+I valori contabili lordi vanno coordinati in relazione ai seguenti movimenti:
 a) entrate;
 b) uscite e alienazioni;
 c) incrementi o diminuzioni durante il periodo, che risultano da nuove valutazioni,
@@ -971,10 +1236,10 @@ f) le spese di riversamento;
 g) i contributi da riversare;
 h) le spese straordinarie;
 i) le spese dovute a compensazioni interne;
+j) il gettito fiscale;
 3
 
 710.110-A1
-j) il gettito fiscale;
 k) i ricavi da regalie e concessioni;
 l) i ricavi e le tasse;
 m) i ricavi diversi;
@@ -1019,18 +1284,17 @@ funzioni:
 2 Formazione
 3 Cultura, sport e tempo libero, chiesa
 4 Sanità
+5 Sicurezza sociale
 
 4
 
 710.110-A1
-5
 6
 7
 8
 9
 
-Sicurezza sociale
-Trasporti
+Trasporti e comunicazioni
 Protezione dell'ambiente e pianificazione territoriale
 Economia pubblica
 Finanze e imposte
