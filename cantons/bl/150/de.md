@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "150"
 title: "Gesetz über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons"
 lang: "de"
-version: "2013-07-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/150/versions/1076/show_as_json"
+version: "2015-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/150/versions/1744/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3061"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter de
 
 (Personalgesetz)
 
-Vom 25.09.1997 (Stand 01.07.2013)
+Vom 25.09.1997 (Stand 01.01.2015)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -47,7 +47,7 @@ beschliesst:[^2]
 
 ###### § 2 Weitere Unterstellungen
 
-<sup>1</sup> Unter Vorbehalt abweichender Regelungen in anderen Gesetzen gilt dieses Gesetz auch für
+<sup>1</sup> Unter Vorbehalt abweichender Regelungen in anderen Gesetzen gilt dieses Gesetz auch für:
 
 - a. die nebenamtlichen Richterinnen und Richter;
 - b. die Inhaberinnen und Inhaber anderer Nebenämter des Kantons.
@@ -258,13 +258,15 @@ beschliesst:[^2]
 
 ###### § 23 Erreichen der Altersgrenze
 
-<sup>1</sup> Das Arbeitsverhältnis endet grundsätzlich am letzten Tag des Monates, in dem die Mitarbeiterinnen und Mitarbeiter das 64. Altersjahr vollendet haben. \*
+<sup>1</sup> Das Arbeitsverhältnis endet grundsätzlich am letzten Tag des Monates, in dem die Mitarbeiterinnen und Mitarbeiter das 65. Altersjahr vollendet haben. \*
 
-<sup>2</sup> Das Arbeitsverhältnis kann im gegenseitigen Einvernehmen über die Altersgrenze hinaus bis zum Ende des laufenden Kalender- oder Schuljahres verlängert werden.
+<sup>2</sup> Das Arbeitsverhältnis kann im gegenseitigen Einvernehmen über die Altersgrenze hinaus bis höchstens zur Vollendung des 70. Altersjahres verlängert werden. \*
 
 <sup>3</sup> Lehrkräfte können durch die Anstellungsbehörde verpflichtet werden, das Schulsemester zu vollenden, in dem sie die Altersgrenze erreichen.
 
 <sup>4</sup> Für Mitarbeiterinnen und Mitarbeiter, die im Rahmen befristeter Arbeitsverhältnisse beschäftigt werden, gilt keine Altersgrenze.
+
+<sup>5</sup> Im Falle einer Teilpensionierung darf die Summe des Teilpensionierungs- und des Beschäftigungsgrads nicht höher als 100% sein. \*
 
 ###### § 24 Beendigung im gegenseitigen Einvernehmen
 
@@ -510,9 +512,9 @@ beschliesst:[^2]
 
 ###### § 53 Sozialversicherungen
 
-<sup>1</sup> Es besteht eine Vorsorgeeinrichtung als rechtsfähige Körperschaft des öffentlichen Rechts gemäss Bundesgesetz über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge.
+<sup>1</sup> … \*
 
-<sup>2</sup> Der Landrat regelt in den Statuten die Organisation, die Beitrittspflicht, die Beitragsleistungen der Versicherten und der angeschlossenen Arbeitgeberinnen und Arbeitgeber sowie die Leistungen der Vorsorgeeinrichtung.
+<sup>2</sup> … \*
 
 <sup>3</sup> Der Regierungsrat kann zur Absicherung der Folgen von Krankheit und Unfall Kollektivversicherungen abschliessen.
 
@@ -713,7 +715,7 @@ GS 32.1008
 
 # Anhänge
 
-- [Anhang 1: Vademekum](https://bl.clex.ch/api/annex_document_dictionaries/709)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/2533)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -755,6 +757,12 @@ GS 32.1008
 | 14.06.2012 | 01.01.2013 | § 71 Abs. 4 | eingefügt | GS 37.1140 |
 | 21.06.2012 | 01.01.2013 | § 71 Abs. 3 | geändert | wg. GS 37.1049 |
 | 21.06.2012 | 01.01.2013 | § 72 Abs. 2 | geändert | wg. GS 37.1049 |
+| 16.05.2013 | 01.01.2015 | § 23 Abs. 1 | geändert | GS 38.0273 |
+| 16.05.2013 | 01.01.2015 | § 23 Abs. 2 | geändert | GS 38.0273 |
+| 16.05.2013 | 01.01.2015 | § 23 Abs. 5 | eingefügt | GS 38.0273 |
+| 16.05.2013 | 01.01.2015 | § 53 Abs. 1 | aufgehoben | GS 38.0273 |
+| 16.05.2013 | 01.01.2015 | § 53 Abs. 2 | aufgehoben | GS 38.0273 |
+| 16.05.2013 | 01.01.2015 | Anhang 1 | Name und Inhalt geändert | GS 38.0273 |
 | 16.05.2013 | 01.07.2013 | § 1 | totalrevidiert | GS 38.223 |
 | 16.05.2013 | 01.07.2013 | § 6 | totalrevidiert | GS 38.223 |
 | 16.05.2013 | 01.07.2013 | § 7 | totalrevidiert | GS 38.223 |
@@ -797,12 +805,17 @@ GS 32.1008
 | § 20a | 14.06.2012 | 01.01.2013 | eingefügt | GS 37.1140 |
 | § 22 | 09.02.2012 | 01.07.2012 | aufgehoben | GS 37.887 |
 | § 23 Abs. 1 | 24.02.2000 | 01.07.2000 | geändert | GS 33.1280 |
+| § 23 Abs. 1 | 16.05.2013 | 01.01.2015 | geändert | GS 38.0273 |
+| § 23 Abs. 2 | 16.05.2013 | 01.01.2015 | geändert | GS 38.0273 |
+| § 23 Abs. 5 | 16.05.2013 | 01.01.2015 | eingefügt | GS 38.0273 |
 | § 25 | 14.06.2012 | 01.01.2013 | totalrevidiert | GS 37.1140 |
 | § 25a | 09.02.2012 | 01.07.2012 | aufgehoben | GS 37.887 |
 | § 25b | 09.02.2012 | 01.07.2012 | eingefügt | GS 37.887 |
 | § 32 | 17.10.2002 | 01.04.2002 | totalrevidiert | GS 34.1065 |
 | § 35 | 16.05.2013 | 01.07.2013 | totalrevidiert | GS 38.223 |
 | § 38 Abs. 1 | 10.02.2011 | 01.01.2013 | geändert | wg. GS 37.1165 |
+| § 53 Abs. 1 | 16.05.2013 | 01.01.2015 | aufgehoben | GS 38.0273 |
+| § 53 Abs. 2 | 16.05.2013 | 01.01.2015 | aufgehoben | GS 38.0273 |
 | § 55 | 24.04.2008 | 01.09.2008 | totalrevidiert | GS 36.737 |
 | § 56 Abs. 1 | 12.03.2009 | 01.01.2011 | geändert | GS 37.96 |
 | § 60 Abs. 1 | 12.03.2009 | 01.01.2011 | geändert | GS 37.96 |
@@ -818,6 +831,7 @@ GS 32.1008
 | § 72 Abs. 2 | 21.06.2012 | 01.01.2013 | geändert | wg. GS 37.1049 |
 | § 72 Abs. 3 | 22.02.2001 | 01.04.2002 | geändert | GS 34.183 |
 | § 76a | 09.02.2012 | 01.07.2012 | aufgehoben | GS 37.887 |
+| Anhang 1 | 16.05.2013 | 01.01.2015 | Name und Inhalt geändert | GS 38.0273 |
 
 [^1]: GS 29.276, SGS 100
 [^2]: In der Volksabstimmung vom 23. November 1997 angenommen
