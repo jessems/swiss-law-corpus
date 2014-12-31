@@ -1,48 +1,64 @@
 ---
 jurisdiction: "GL"
 number: "IX D/3/1"
-title: "Beschluss über die Bemessung des höchstzulässigen Pachtzinses für Alpen"
+title: "Verordnung über die Bemessung des höchstzulässigen Pachtzinszuschlags für Sömmerungsbetriebe"
 lang: "de"
-version: "2002-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/IX%20D/3/1/versions/896/show_as_json"
+version: "2015-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IX%20D/3/1/versions/1792/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7248"
 format: "lexwork"
 ---
 
 IX D/3/1
 
-Beschluss über die Bemessung des höchstzulässigen Pachtzinses für Alpen
+Verordnung über die Bemessung des höchstzulässigen Pachtzinszuschlags für Sömmerungsbetriebe
 
-Vom 22.11.2000 (Stand 01.01.2002)
+(Pachtzins-Verordnung)
+
+Vom 24.06.2015 (Stand 01.01.2015)
 
 Der Landrat,
 
-gestützt auf Artikel 6a Absatz 3 des Einführungsgesetzes vom 3. Mai 1987 zum Bundesgesetz über die landwirtschaftliche Pacht[^1],
+gestützt auf Artikel 11 des Einführungsgesetzes zu den Bundesgesetzen über die Landwirtschaft, über das bäuerliche Bodenrecht und über die landwirtschaftliche Pacht[^1],
 
-beschliesst:
+verordnet:
 
-###### Art. 1 Höhe des Zuschlages
+###### Art. 1 Grundsatz
 
-<sup>1</sup> Der Pachtzinszuschlag für die Erneuerung der bestimmungsgemässen Infrastruktur eines Alpbetriebes beträgt 65 Franken je Stoss Grossvieh (in RGVE).
+<sup>1</sup> Die Notwendigkeit des Pachtzinszuschlags für den Erhalt des Sömmerungsbetriebes wird vermutet, wenn ein solcher nach altem Recht vereinbart war.
 
-<sup>2</sup> Die maximal anrechenbare Stosszahl entspricht der in der Alpordnung (Art. 15 Kantonales Landwirtschaftsgesetz) für den jeweiligen Alpbetrieb festgelegten höchstzulässigen Bestossung mit Grossvieh.
+<sup>2</sup> Die Vermutung gilt bis zu einem um höchstens einen Fünftel höheren Pachtzins.
 
-###### Art. 2 Inkrafttreten
+<sup>3</sup> Im Übrigen und darüber hinaus ist die Notwendigkeit glaubhaft zu machen.
 
-<sup>1</sup> Der Beschluss tritt auf den 1. Januar 2002 in Kraft.
+###### Art. 2 Höhe des Zuschlags bei Anwendung der Schätzungsanleitung 2004
 
-SBE VIII/3 130
+<sup>1</sup> Liegt der Berechnung des Pachtzinses die Schätzungsanleitung 2004 zugrunde, beträgt der Zuschlag je Normalstoss höchstens:
+
+- a. 30 Franken für Schafe;
+- b. 90 Franken für Milchkühe, -schafe und -ziegen;
+- c. 65 Franken für die übrigen Tiere.
+
+<sup>2</sup> Der Zuschlag ist in dem Masse zu reduzieren, wie der Alpeigentümer beispielsweise durch Pächterinvestitionen, Baurechte oder die nur teilweise Verpachtung des Betriebes entlastet wird.
+
+<sup>3</sup> Entlastungen in Bezug auf die Erschliessung reduzieren den Zuschlag um 30 bis 50 Prozent. Betreffen die Entlastungen die Gebäulichkeiten, beträgt die Kürzung 20 bis 40 Prozent, betreffen sie die Weide, beträgt diese 10 bis 30 Prozent.
+
+###### Art. 3 Höhe des Zuschlags bei Anwendung einer älteren Anleitung
+
+<sup>1</sup> Basiert die Pachtzinsberechnung auf einer älteren Anleitung, beträgt der Zuschlag 75 Franken je Stoss Grossvieh (in RGVE).
+
+SBE 2015 28
 
 # Änderungstabelle - Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
-| 22.11.2000 | 01.01.2002 | Erlass | Erstfassung | SBE VIII/3 130 |
+| 24.06.2015 | 01.01.2015 | Erlass | Erstfassung | SBE 2015 28 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
-| Erlass | 22.11.2000 | 01.01.2002 | Erstfassung | SBE VIII/3 130 |
+| Erlass | 24.06.2015 | 01.01.2015 | Erstfassung | SBE 2015 28 |
 
-[^1]: Art. 6a Einführungsgesetz zum Bundesgesetz über die landwirtschaftliche Pacht (GS IX D/2/7) von der LG am 6. Mai 2001 und vom EJPD am 20. September 2001 genehmigt
+[^1]: GS IX D/1/1
