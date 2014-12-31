@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "831.31"
 title: "Verordnung des Regierungsrates zum Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/92532/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/92534/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18482"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung des Regierungsrates zum Gesetz über
 Ergänzungsleistungen zur Alters-, Hinterlassenen- und
 Invalidenversicherung
-vom 11. Dezember 2007 (Stand 1. Januar 2014)
+vom 11. Dezember 2007 (Stand 1. Januar 2015)
 
 1. Allgemeine Bestimmungen
 § 1
@@ -36,7 +36,8 @@ Kostenbeteiligung in der Krankenversicherung
 Rahmen von Artikel 103 der Verordnung über die Krankenversicherung (KVV)1)
 vergütet.
 2 Bei vorübergehendem Aufenthalt in einem Spital wird die Kostenbeteiligung nach
-Artikel 64 Absatz 5 des Bundesgesetzes über die Krankenversicherung 2) nicht vergütet.
+Artikel 64 Absatz 5 des Bundesgesetzes über die Krankenversicherung (KVG) 2)
+nicht vergütet. *
 
 1)
 2)
@@ -60,12 +61,14 @@ für einen Notfalltransport in der Schweiz;
 2.
 für eine notwendige Verlegung;
 3. * für den Transport zum nächstgelegenen medizinischen Behandlungsort;
-4. * für den Transport von Bezügerinnen und Bezügern einer IV-Rente oder einer
-IV-Hilflosenentschädigung zu einer Tagesstruktur.
-2 Für den Transport zum nächstgelegenen medizinischen Behandlungsort oder zu Tagesstrukturen werden nur die Kosten vergütet, die dem günstigsten Tarif der öffentli chen Transportmittel für Fahrten auf dem direkten Weg entsprechen, sofern die versicherte Person wegen ihrer Behinderung nicht auf die Benützung eines anderen
-Transportmittels angewiesen ist. *
-3 Für Personenwagen werden pauschal höchstens 70 Rp./km vergütet. Erfolgen Abgabe und Amortisation durch die IV, beträgt der Ansatz höchstens 25 Rp./km. Ist ein
-Rollstuhltaxi nötig, werden neben den Ansätzen für Personenwagen zusätzlich pauschal 10 Franken pro Tag für das Ein- und Ausladen eines Rollstuhls vergütet. *
+4. * für den Transport zur nächstgelegenen Tagesstruktur nach § 12.
+2 Für den Transport nach Absatz 1 Ziffern 3 und 4 werden nur die Kosten vergütet,
+die dem günstigsten Tarif der öffentlichen Transportmittel für Fahrten auf dem direkten Weg entsprechen. *
+3 Ist der versicherten Person wegen ihrer Krankheit oder Behinderung die Benützung
+der öffentlichen Transportmittel nicht möglich, werden die Kosten eines anderen,
+zumutbaren Transportmittels vergütet. *
+4 Für private Personenwagen werden pauschal höchstens 70 Rp./km vergütet; erfolgen Abgabe oder Amortisation durch die IV, beträgt der Ansatz höchstens
+25 Rp./km. *
 § 5
 Vergütung nach dem Tod
 1 Ist eine versicherte Person gestorben, welche in die Berechnung der jährlichen Ergänzungsleistungen einbezogen war, so werden ihre Krankheits- und Behinderungskosten vergütet, wenn ihre Rechtsnachfolger dies innert zwölf Monaten nach dem
@@ -78,28 +81,44 @@ anspruchsberechtigten Bezügerinnen und Bezüger einer jährlichen Ergänzungsle
 Senectute und anerkannten Spitexorganisationen in Rechnung gestellte Kosten, die
 ausgewiesen und noch nicht bezahlt sind, können diesen direkt vergütet werden. *
 
-2. Heim-, Spital- oder Kuraufenthalte
-§ 6
-Heim, Spital
-1 Bei Aufenthalt in einer inner- oder ausserkantonalen Institution werden höchstens
-folgende Tagestaxen für Hotellerie und Betreuung vergütet: *
-1. * Kinderheim oder heimähnliche Institution wie Pflegefamilie, die eine professionelle Betreuung von Kindern garantiert:
-Fr. 205.–
-2. * andere Pflegefamilie:
-Fr. 120.–
-
 2
 
 RRV Ergänzungsleistungen zur AHV/IV
 
 831.31
 
-3. *
-4. *
-
-Alters- und Pflegeheim ohne Pflegeeinstufung:
+2. Heim-, Spital- oder Kuraufenthalte
+§ 5b *
+Anerkannte Heime
+1 Anerkannte Heime im Kanton Thurgau im Sinne von Artikel 25a Absatz 1 der Verordnung über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELV)1) sind:
+1.
+Einrichtungen, die auf der Spitalliste gemäss § 29 KVG 2) und der Pflegeheimliste gemäss § 25 der Verordnung des Regierungsrates zum Gesetz über die
+Krankenversicherung3) aufgeführt sind;
+2.
+Einrichtungen mit Betriebsbewilligung gemäss § 6b des Gesetzes über die öffentliche Sozialhilfe (SHG)4);
+3.
+Einrichtungen für stationäre Aufenthalte mit Betriebsbewilligung gemäss
+§ 6c SHG;
+4.
+Einrichtungen mit Betriebsbewilligung gemäss Artikel 13 Absatz 1 Buchstabe
+a der Verordnung über die Aufnahme von Pflegekindern (PAVO)5);
+5.
+Pflegefamilien mit Bewilligung gemäss Artikel 4 PAVO;
+6.
+Sonderschulheime mit Betriebsbewilligung gemäss § 7 der Verordnung des
+Regierungsrates über die Sonderschulung, Heilpädagogische Früherziehung,
+Spitalschulung und spezielle Unterstützungsangebote 6).
+§ 6
+Maximal anrechenbare Tagestaxe *
+1 Bei Aufenthalt in einer inner- oder ausserkantonalen Institution werden höchstens
+folgende Tagestaxen für Hotellerie und Betreuung vergütet: *
+1. * Kinderheim oder heimähnliche Institution wie Pflegefamilie, die eine professionelle Betreuung von Kindern garantiert:
+Fr. 205.–
+2. * andere Pflegefamilie:
+Fr. 120.–
+3. * Alters- und Pflegeheim ohne Pflegeeinstufung:
 Fr. 135.–
-von der Politischen Gemeinde bewilligtes Betreuungs- und Pflegeangebot: Fr.
+4. * von der Politischen Gemeinde bewilligtes Betreuungs- und Pflegeangebot: Fr.
 120.–
 5. * Wohnheim für Invalide (Menschen mit Behinderung), exklusive Hilflosenentschädigung:
 Fr. 135.–
@@ -108,6 +127,26 @@ a bis l Krankenpflege-Leistungsverordnung (KLV), die den Pflegestufen 1 bis
 12 entsprechen:
 6.1. * Pflegestufen 1-2:
 Fr. 170.–
+1)
+2)
+3)
+4)
+5)
+6)
+
+SR 831.301
+832.1
+832.10
+850.1
+SR 211.222.338
+411.411
+
+3
+
+831.31
+
+RRV Ergänzungsleistungen zur AHV/IV
+
 6.2. * Pflegestufen 3-4:
 Fr. 175.–
 6.3. * Pflegestufen 5-6:
@@ -136,20 +175,23 @@ Verpflegungsbeitrag
 1 Bei vorübergehendem Aufenthalt in einem Heim, Spital oder Heilbad wird für die
 Verpflegung ein Betrag abgezogen. Der Abzug richtet sich nach Artikel 11 der Verordnung über die Alters- und Hinterlassenenversicherung 1).
 
-1)
-
-SR 831.101
-
-3
-
-831.31
-
-RRV Ergänzungsleistungen zur AHV/IV
-
 3. Hilfe, Pflege und Betreuung zu Hause und in Tagesstrukturen
 § 9
 Spitexorganisationen
 1 Kosten von nach Artikel 51 KVV2) anerkannten Spitexorganisationen für die Behandlungs- und Grundpflege werden zum Tarif vergütet, welcher zwischen den Versicherern und den Leistungserbringern vereinbart wurde.
+
+1)
+2)
+
+4
+
+SR 831.101
+SR 832.102
+
+RRV Ergänzungsleistungen zur AHV/IV
+
+831.31
+
 § 9a *
 Eigenanteil an ambulante Pflegeleistungen
 1 An die Kosten der ambulanten Pflegeleistungen werden maximal 10 % des Beitrags des Krankenversicherers vergütet, höchstens aber die nach Abzug des Beitrags
@@ -172,27 +214,22 @@ Familienangehörige und Partnerin oder Partner in faktischer Lebensgemeinschaft 
 1 Kosten für Pflege und Betreuung von zu Hause wohnenden Bezügerinnen und Bezügern mit einer Hilflosenentschädigung für mittelschwere oder schwere Hilflosigkeit durch Familienangehörige oder durch die Partnerin oder den Partner in faktischer Lebensgemeinschaft werden nur vergütet, wenn diese Personen: *
 1.
 nicht in der EL-Berechnung eingeschlossen sind und
-2.
-durch die Pflege und Betreuung eine länger dauernde, wesentliche Erwerbseinbusse erleiden.
-
-2)
-
-4
-
-SR 832.102
-
-RRV Ergänzungsleistungen zur AHV/IV
-
-831.31
-
-Die Kosten werden im Umfang des Erwerbsausfalls vergütet, höchstens jedoch mit
+2. * durch die Pflege und Betreuung eine länger dauernde, wesentliche Erwerbseinbusse erleiden und
+3. * das ordentliche Rentenalter noch nicht erreicht haben und keine vorbezogene
+AHV-Altersrente beziehen.
+2 Die Kosten werden im Umfang des Erwerbsausfalls vergütet, höchstens jedoch mit
 40 000 Franken pro Jahr (einschliesslich der Sozialversicherungsabgaben).
 3 Kosten für hauswirtschaftliche Leistungen durch Familienangehörige, die Partnerin
 oder den Partner in faktischer Lebensgemeinschaft, Spitexorganisationen oder Dritte
 werden nicht zusätzlich vergütet. *
 4 Eine Vergütung darf erst ausgerichtet werden, nachdem das Gesundheitsamt die
 Kosten geprüft und genehmigt hat. *
-2
+
+5
+
+831.31
+
+RRV Ergänzungsleistungen zur AHV/IV
 
 § 12
 Tagesstrukturen
@@ -214,19 +251,6 @@ erbracht wird, welche: *
 nicht im gleichen Haushalt lebt oder
 2.
 nicht über eine anerkannte Spitexorganisation eingesetzt wird.
-
-1)
-2)
-
-SR 831.26
-SR 831.30
-
-5
-
-831.31
-
-RRV Ergänzungsleistungen zur AHV/IV
-
 § 14
 Begleitetes oder betreutes Wohnen
 1 Die Kosten für begleitetes oder betreutes Wohnen zu Hause werden mit höchstens
@@ -241,9 +265,21 @@ das Heim die Richtlinien des Kantons für begleitetes oder betreutes Wohnen
 erfüllt und
 3.
 die Notwendigkeit im Einzelfall ärztlich bescheinigt ist.
+1)
+2)
+
+6
+
+SR 831.26
+SR 831.30
+
+RRV Ergänzungsleistungen zur AHV/IV
+
+831.31
+
 § 15
 Anrechnung der Hilflosenentschädigung
-1 Erhöht sich der Betrag der Kostenvergütung nach Artikel 14 Absatz 4 ELG1), so
+1 Erhöht sich der Betrag der Kostenvergütung nach Artikel 14 Absatz 4 ELG3), so
 wird die Hilflosenentschädigung der Invaliden- und der Unfallversicherung von den
 Pflege- und Betreuungskosten nach den §§ 9 bis 11 abgezogen. Der Mindestbeitrag
 nach Artikel 14 Absatz 3 ELG darf jedoch nicht unterschritten werden.
@@ -264,26 +300,13 @@ Person ohne diese Zusätze allein nicht zur betreffenden Körperhygiene fähig
 ist;
 3.
 Nachtstühle bei zu Hause lebenden Personen.
-
-1)
-
-6
-
-SR 831.30
-
-RRV Ergänzungsleistungen zur AHV/IV
-
-831.31
-
-Anspruch auf eine Vergütung in Höhe eines Drittels des Kostenbeitrages der AHV
+2 Anspruch auf eine Vergütung in Höhe eines Drittels des Kostenbeitrages der AHV
 besteht zudem bei Hilfsmitteln:
 1.
 die im Anhang zur Verordnung über die Abgabe von Hilfsmitteln durch die
 Altersversicherung aufgeführt sind und
 2.
 an welche die AHV einen Kostenbeitrag geleistet hat.
-2
-
 § 17
 Leihweise Abgabe
 1 Vergütet werden im Rahmen der Hauspflege die Kosten für die leihweise Abgabe
@@ -291,6 +314,17 @@ von Elektrobetten, Krankenheber und Aufzugständer (Bettgalgen), sofern die Notw
 § 18
 Reparaturen, Anpassungen und Erneuerungen
 1 Für die Vergütung der Reparatur-, Anpassungs- und Erneuerungskosten gelten sinngemäss die Vorschriften der Invalidenversicherung.
+
+3)
+
+SR 831.30
+
+7
+
+831.31
+
+RRV Ergänzungsleistungen zur AHV/IV
+
 § 19
 Verhältnis zu Leistungen anderer Versicherungen
 1 Ein Anspruch auf Vergütung der Kosten besteht nur, soweit die Hilfsmittel nicht
@@ -312,12 +346,6 @@ Diäten
 weder in einem Heim noch Spital leben, werden mit höchstens 2 400 Franken pro
 Jahr vergütet.
 
-7
-
-831.31
-
-RRV Ergänzungsleistungen zur AHV/IV
-
 6. Schlussbestimmung
 § 22
 Inkrafttreten
@@ -336,13 +364,20 @@ RRV Ergänzungsleistungen zur AHV/IV
 Änderungstabelle - Nach Paragraph
 Element
 Erlass
+§ 3 Abs. 2
 § 4 Abs. 1, 3.
 § 4 Abs. 1, 3.
 § 4 Abs. 1, 4.
+§ 4 Abs. 1, 4.
+§ 4 Abs. 2
 § 4 Abs. 2
 § 4 Abs. 3
+§ 4 Abs. 3
+§ 4 Abs. 4
 § 5a
 § 5a Abs. 2
+§ 5b
+§6
 § 6 Abs. 1
 § 6 Abs. 1, 1.
 § 6 Abs. 1, 2.
@@ -370,24 +405,23 @@ Erlass
 § 6 Abs. 1, 7.
 § 6 Abs. 1, 7.,
 7.1.
-§ 6 Abs. 1, 7.,
-7.2.
-§ 6 Abs. 2
-§ 7 Abs. 3
-§ 9a
-§ 10 Abs. 2
-§ 10 Abs. 3
-§ 11
 
 Beschluss
 11.12.2007
+28.10.2014
 27.11.2012
 03.12.2013
 03.12.2013
+28.10.2014
 27.11.2012
+28.10.2014
 27.11.2012
+28.10.2014
+28.10.2014
 14.12.2010
 03.12.2013
+28.10.2014
+28.10.2014
 27.11.2012
 14.12.2010
 14.12.2010
@@ -400,13 +434,20 @@ Beschluss
 
 Inkrafttreten
 01.01.2008
+01.01.2015
 01.01.2013
 01.01.2014
 01.01.2014
+01.01.2015
 01.01.2013
+01.01.2015
 01.01.2013
+01.01.2015
+01.01.2015
 01.01.2011
 01.01.2014
+01.01.2015
+01.01.2015
 01.01.2013
 01.01.2011
 01.01.2011
@@ -421,11 +462,18 @@ Inkrafttreten
 Erstfassung
 geändert
 geändert
+geändert
 eingefügt
+geändert
 eingefügt
+geändert
+eingefügt
+geändert
 eingefügt
 geändert
 geändert
+eingefügt
+Titel geändert
 geändert
 geändert
 geändert
@@ -438,13 +486,20 @@ eingefügt
 
 Amtsblatt
 ABl. 50/2007
+44/2014
 48/2012
 49/2013
 49/2013
+44/2014
 48/2012
+44/2014
 48/2012
+44/2014
+44/2014
 50/2010
 49/2013
+44/2014
+44/2014
 48/2012
 50/2010
 50/2010
@@ -522,48 +577,22 @@ eingefügt
 
 50/2010
 50/2010
-
-14.12.2010
-
-01.01.2011
-
-eingefügt
-
-50/2010
-
-27.11.2012
-14.12.2010
-27.11.2012
-27.11.2012
-27.11.2012
-03.12.2013
-
-01.01.2013
-01.01.2011
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2014
-
-eingefügt
-geändert
-eingefügt
-geändert
-eingefügt
-Titel geändert
-
-48/2012
-50/2010
-48/2012
-48/2012
-48/2012
-49/2013
 
 9
 
 831.31
 Element
+§ 6 Abs. 1, 7.,
+7.2.
+§ 6 Abs. 2
+§ 7 Abs. 3
+§ 9a
+§ 10 Abs. 2
+§ 10 Abs. 3
+§ 11
 § 11 Abs. 1
+§ 11 Abs. 1, 2.
+§ 11 Abs. 1, 3.
 § 11 Abs. 3
 § 11 Abs. 3
 § 11 Abs. 4
@@ -576,25 +605,58 @@ Element
 RRV Ergänzungsleistungen zur AHV/IV
 
 Beschluss
-03.12.2013
-14.12.2010
-03.12.2013
-14.12.2010
-14.12.2010
-14.12.2010
 14.12.2010
 
 Inkrafttreten
-01.01.2014
-01.01.2011
-01.01.2014
-01.01.2011
-01.01.2011
-01.01.2011
 01.01.2011
 
 Änderung
+eingefügt
+
+Amtsblatt
+50/2010
+
+27.11.2012
+14.12.2010
+27.11.2012
+27.11.2012
+27.11.2012
+03.12.2013
+03.12.2013
+28.10.2014
+28.10.2014
+14.12.2010
+03.12.2013
+14.12.2010
+14.12.2010
+14.12.2010
+14.12.2010
+
+01.01.2013
+01.01.2011
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2014
+01.01.2014
+01.01.2015
+01.01.2015
+01.01.2011
+01.01.2014
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+
+eingefügt
 geändert
+eingefügt
+geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -602,8 +664,15 @@ geändert
 geändert
 geändert
 
-Amtsblatt
+48/2012
+50/2010
+48/2012
+48/2012
+48/2012
 49/2013
+49/2013
+44/2014
+44/2014
 50/2010
 49/2013
 50/2010
