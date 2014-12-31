@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.121"
 title: "Verordnung über die Organisation und die Aufgaben der Gesundheits- und Fürsorgedirektion"
 lang: "de"
-version: "2014-09-01"
-source: "https://www.lexfind.ch/tolv/127549/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/127552/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22769"
 format: "pdf"
 ---
@@ -152,7 +152,7 @@ Kommission Rettungswesen,
 
 l
 
-Kommission für Sozial- und Existenzsicherungspolitik, [Fassung vom 24. 10. 2012]
+Kommission für Sozial-, Existenzsicherungs- und Familienpolitik, [Fassung vom 29. 10. 2014]
 
 m Sanitätskollegium,
 n
@@ -165,7 +165,7 @@ Kantonale Kommission für die Integration der ausländischen Bevölkerung, [Eing
 
 p
 
-Familienkonferenz, [Eingefügt am 1. 6. 2011]
+... [Aufgehoben am 29. 10. 2014]
 
 q
 
@@ -487,31 +487,28 @@ zum Lastenausgleich von Aufwendungen der Gemeinden für institutionelle Leistung
 
 f
 
-Suchtfragen und Gesundheitsförderung, soweit sie nicht medizinischer Natur sind, [Die Buchstaben f bis l entsprechen den
-bisherigen Buchstaben e bis k]
+Suchtfragen und Gesundheitsförderung, soweit sie nicht medizinischer Natur sind, [Entspricht dem bisherigen Buchstaben
+e]
 
 g
 
 Massnahmen und Einrichtungen zur sozialen und beruflichen Integration (insbesondere präventive und
 familienunterstützende Institutionen, Einrichtungen der familienergänzenden Kinderbetreuung, Frauenhäuser,
-Beschäftigungsmassnahmen), [Die Buchstaben f bis l entsprechen den bisherigen Buchstaben e bis k]
+Beschäftigungsmassnahmen), [Entspricht dem bisherigen Buchstaben f]
 
 h
 
-die Entwicklung einer kantonalen Integrationspolitik sowie die Koordination zwischen den Direktionen und die Vernetzung
-mit Bund, anderen Kantonen, Gemeinden und privaten Organisationen, [Die Buchstaben f bis l entsprechen den bisherigen
-Buchstaben e bis k]
+die Entwicklung einer kantonalen Integrationspolitik sowie den Vollzug der kantonalen Integrationsgesetzgebung,
+[Fassung vom 22. 10. 2014]
 
 i
 
-den Vollzug der kantonalen, interkantonalen und internationalen Sozialhilfe, [Die Buchstaben f bis l entsprechen den
-bisherigen Buchstaben e bis k]
+den Vollzug der kantonalen, interkantonalen und internationalen Sozialhilfe, [Entspricht dem bisherigen Buchstaben h]
 
 k
 
 die Opferhilfe, einschliesslich der Vorbereitung von Eingaben und die Vertretung der Direktion vor kantonalen und
-eidgenössischen Verwaltungsjustizbehörden und Gerichten, [Die Buchstaben f bis l entsprechen den bisherigen Buchstaben
-e bis k]
+eidgenössischen Verwaltungsjustizbehörden und Gerichten, [Entspricht dem bisherigen Buchstaben i]
 
 l
 
@@ -641,10 +638,10 @@ Bewilligungen und Zulassungen in seinem Bereich.
 
 Art. 15
 Kantonsarztamt (KAZA)
-
 1 Das Kantonsarztamt bearbeitet alle Geschäfte, die ihm die Gesetzgebung zuweist oder deren Natur seine Mitwirkung als
 
 Fachinstanz erfordert.
+
 2 Es ist insbesondere zuständig für
 
 a
@@ -876,9 +873,9 @@ Anhang II
 29.11.2000 V
 BAG 01–1, in Kraft am 1. 2. 2001 bzw. am 1. 1. 2002 (Artikel 16 Absatz 2 Buchstabe h)
 Änderungen
-
 24.10.2001 V
 BAG 01–76, in Kraft am 1. 1. 2002
+
 3.7.2002 V
 BAG 02–49, in Kraft am 1. 8. 2002
 23.10.2002 V
@@ -909,3 +906,7 @@ Kantonale Verordnung über die Tierarzneimittel, BAG 11–111 (Art. 17), in Kraf
 über den Übergangsrat der Universitären Psychiatrischen Dienste Bern, BAG 14–16 (Art. 6), in Kraft am 1. 1. 2014
 20.8.2014 V
 über die Kantonale Ethikkommission für die Forschung, BAG 14–75 (Art. 9), in Kraft am 1. 9. 2014
+22.10.2014 V
+über die Integration der ausländischen Bevölkerung, BAG 14–95 (Art. 22), in Kraft am 1. 1. 2015
+29.10.2014 V
+über die öffentliche Sozialhilfe, BAG 14–107 (II.), in Kraft am 1. 1. 2015
