@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "413.141"
 title: "Verordnung des Regierungsrates über die Rechtsstellung der Lehrpersonen an den Berufs- und Mittelschulen"
 lang: "de"
-version: "2014-02-01"
-source: "https://www.lexfind.ch/tolv/89400/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/89401/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18051"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung des Regierungsrates über die Rechtsstellung
 der Lehrpersonen an den Berufs- und Mittelschulen *
-vom 2. März 2004 (Stand 1. Februar 2014)
+vom 2. März 2004 (Stand 1. Januar 2015)
 
 1. Allgemeine Bestimmungen
 § 1
@@ -851,6 +851,21 @@ die Materialkosten aufgekommen ist. Andernfalls kann er auf seine Kosten Kopien
 erstellen.
 
 8. … *
+8a. Übergangs- und Schlussbestimmung *
+§ 66a * Übergangsbestimmung Einreihung und Einstufung
+1 Führt die Anwendung der Verordnung des Grossen Rates über die Besoldung der
+Lehrpersonen1) zu einer tieferen Besoldung als im Vormonat, wird in diejenige
+Lohnposition des massgebenden Lohnbandes eingestuft, welche mindestens der bisherigen Besoldung entspricht. Der Stufenanstieg wird solange ausgesetzt, bis die ordentliche Anrechnung der Berufserfahrung erreicht ist. Liegt die bisherige Einstufung über dem Maximum des Lohnbandes, wird die bisherige Besoldung als eine separate, nicht veränderbare Lohnposition weitergeführt.
+2 Die Besitzstandswahrung nach Absatz 1 gilt nur bei gleicher Tätigkeit und ununterbrochener Anstellung im thurgauischen Schuldienst.
+
+1)
+
+20
+
+177.250
+
+Rechtsstellung Lehrpersonen Berufs- und Mittelschulen (RSV BM)
+
 § 66 *
 
 …
@@ -870,10 +885,6 @@ erstellen.
 § 70 *
 
 …
-
-20
-
-Rechtsstellung Lehrpersonen Berufs- und Mittelschulen (RSV BM)
 
 413.141
 
@@ -1386,6 +1397,8 @@ Element
 § 65
 Titel 8.
 Titel 8.
+Titel 8a.
+§ 66a
 § 66
 § 66 Abs. 1
 § 66 Abs. 2, 1.
@@ -1410,6 +1423,8 @@ Beschluss
 16.05.2006
 16.08.2011
 14.01.2014
+16.09.2014
+16.09.2014
 14.01.2014
 16.08.2011
 16.08.2011
@@ -1436,6 +1451,8 @@ Inkrafttreten
 01.08.2006
 01.08.2011
 01.02.2014
+01.01.2015
+01.01.2015
 01.02.2014
 01.08.2011
 01.08.2011
@@ -1460,6 +1477,8 @@ Inkrafttreten
 geändert
 geändert
 aufgehoben
+eingefügt
+eingefügt
 aufgehoben
 geändert
 geändert
@@ -1484,6 +1503,8 @@ Amtsblatt
 22/2006
 33/2011
 3/2014
+38/2014
+38/2014
 3/2014
 33/2011
 33/2011
