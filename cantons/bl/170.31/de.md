@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "170.31"
 title: "Verordnung über die Gebühren der Gerichte"
 lang: "de"
-version: "2012-11-01"
-source: "https://www.lexfind.ch/tolv/11505/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/11512/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2981"
 format: "pdf"
 ---
@@ -15,11 +15,11 @@ format: "pdf"
 
 Verordnung
 über die Gebühren der Gerichte (Gebührentarif, GebT)
-Vom 15. November 2010 (Stand 1. November 2012)
+Vom 15. November 2010 (Stand 1. Januar 2015)
 
 Das Kantonsgericht des Kantons Basel-Landschaft,
-gestützt auf § 10 Absatz 4 Buchstabe c des Gerichtsorganisationsgesetzes
-vom 22. Februar 20011),
+gestützt auf § 11 Absatz 2 Buchstabe a des Gerichtsorganisationsgesetzes
+vom 22. Februar 20011), *
 beschliesst:
 
 1 Allgemeine Bestimmungen
@@ -29,8 +29,7 @@ Geltungsbereich
 Die Bestimmungen dieser Verordnung gelten für:
 a.
 die Friedensrichterinnen und Friedensrichter;
-b.
-die Bezirksgerichte;
+b. * die Zivilkreisgerichte;
 c.
 das Strafgericht;
 d.
@@ -71,7 +70,7 @@ In Verfahren mit umfangreichem Aktenmaterial, mit komplizierten rechtlichen
 oder tatsächlichen Verhältnissen, in solchen mit besonders hohem Streitwert
 und in Strafsachen mit zivilen Adhäsionsklagen können die Gebühren bis auf
 das Doppelte des ordentlichen Ansatzes, in Ausnahmefällen bis auf die in
-§ 52 Absatz 3 des Gesetzes vom 22. Februar 20011) über die Organisation der
+§ 52 Absatz 3 des Gesetzes vom 22. Februar 20012) über die Organisation der
 Gerichte vorgesehene Maximalgebühr erhöht werden.
 3
 In den Gebühren sind die Auslagen wie der Kanzleiaufwand, die Post- und
@@ -84,8 +83,7 @@ Diese Grundsätze gelten, sofern die anwendbaren Verfahrensbestimmungen
 nichts anderes vorsehen.
 6
 Werden die Auslagen nicht in die Gebühr eingeschlossen, so können der
-Kanzleiaufwand, die Post- und Telekommunikationsspesen, sowie die Publikationskosten mit einer Pauschale bis 400 Fr., in Fällen mit erheblichem Aufwand
-mit einer Pauschale bis 600 Fr. abgerechnet werden.
+Kanzleiaufwand, die Post- und Telekommunikationsspesen, sowie die Publikationskosten mit einer Pauschale bis CHF 400, in Fällen mit erheblichem Aufwand mit einer Pauschale bis CHF 600 abgerechnet werden.
 § 4
 
 Ermässigung und Verzicht auf die Auferlegung von Verfahrenskosten
@@ -98,7 +96,7 @@ Gebühr die nachfolgend verankerten Mindestbeträge unterschreiten oder von
 der Erhebung einer Gebühr gänzlich absehen.
 3
 Überdies kann das zuständige Gericht von einer Kostenauflage ganz oder
-teilweise absehen, wenn Gründe der Billigkeit oder die Erreichung des Strafzweckes dies erfordern, die Einbringlichkeit von Verfahrenskosten von vornherein ausserhalb jeglicher Möglichkeit liegt oder ein Härtefall nach § 5 Absatz 2
+teilweise absehen, wenn Gründe der Billigkeit oder die Erreichung des Straf zweckes dies erfordern, die Einbringlichkeit von Verfahrenskosten von vornherein ausserhalb jeglicher Möglichkeit liegt oder ein Härtefall nach § 5 Absatz 2
 dieser Verordnung gegeben ist.
 § 5
 Nachträglicher Erlass auferlegter Verfahrenskosten
@@ -110,7 +108,7 @@ nachweist und im Zeitpunkt des Kostenerlassgesuchs bereits feststeht, dass
 diese nicht bloss vorübergehender Natur ist. Die Bedürftigkeit richtet sich nach
 den Kriterien, die zur Gewährung der unentgeltlichen Rechtspflege im Zivilprozess relevant sind.
 
-1) GS 34.161, SGS 170
+2) GS 34.161, SGS 170
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -122,20 +120,18 @@ GS 37.0248
 
 3
 
-Zudem können die Verfahrenskosten ganz oder teilweise erlassen oder gestundet werden, wenn Gründe der Billigkeit oder die Erreichung des Strafzweckes dies erfordern.
+Zudem können die Verfahrenskosten ganz oder teilweise erlassen oder gestundet werden, wenn Gründe der Billigkeit oder die Erreichung des Straf zweckes dies erfordern.
 4
 Der nachträgliche Erlass von Verfahrenskosten ist ausgeschlossen, wenn die
 unentgeltliche Prozessführung wegen Aussichtslosigkeit verweigert wurde oder
 mit Sicherheit verweigert worden wäre.
 5
 Über Kostenerlassgesuche entscheidet das Präsidium des Gerichts, welches
-den Entscheid gefällt hat. Erfolgt der Kosteneinzug durch die Justizverwaltung,
-so ist diese für die Bewilligung der Stundung zuständig.
+den Entscheid gefällt hat. Erfolgt der Kosteneinzug durch die Gerichtsverwaltung, so ist diese für die Bewilligung der Stundung zuständig. *
 6
 Gegen den Entscheid über die Abweisung des Kostenerlassgesuchs kann die
 kostenpflichtige Person innert 10 Tagen seit Zustellung schriftlich und begründet Beschwerde erheben:
-a.
-in Zivilsachen gegen Entscheide der Präsidien der Bezirksgerichte beim
+a. * in Zivilsachen gegen Entscheide der Präsidien der Zivilkreisgerichte beim
 Präsidium des Kantonsgerichts, Abteilung Zivilrecht;
 b.
 in Zivilsachen gegen Entscheide des Präsidiums des Kantonsgerichts bei
@@ -154,27 +150,24 @@ Kanzleigebühren
 Für Kanzleitätigkeiten können von den Gerichten folgende Gebühren erhoben
 werden:
 a.
-für das Kopieren von Akten pro Seite: 1 - 2 Fr.; bei Massenkopien pro
-Seite: 0.50 Fr.
+für das Kopieren von Akten pro Seite: CHF 1–2; bei Massenkopien pro
+Seite: CHF 0.50.
 b.
-für Vollstreckbarkeits- und Rechtskraftbescheinigungen: 20 Fr.
+für Vollstreckbarkeits- und Rechtskraftbescheinigungen: CHF 20.
 c.
-für andere Bescheinigungen und Beurkundungen: 20 - 50 Fr.
+für andere Bescheinigungen und Beurkundungen: CHF 20–50.
 d.
-für die Gewährung von Akteneinsicht: 20 - 1'000 Fr.
+für die Gewährung von Akteneinsicht: CHF 20–1'000.
 e.
 für das Erstellen oder die Abschrift von Protokollauszügen pro Seite:
-10 Fr.
+CHF 10.
 f.
-für Mahnschreiben: 20 - 50 Fr.
+für Mahnschreiben: CHF 20–50.
 2
-Für die Verwahrung von Geld, Wertpapieren und Sachen bis 5'000 Fr. wird für
-jedes angefangene Jahr eine Gebühr von 1% des hinterlegten Wertes erhoben, mindestens aber 20 Fr. sowie 1/2% vom 5'000 Fr. übersteigenden Wert,
-mindestens aber 50 Fr.. Die Hinterlage haftet für Gebühren und Auslagen.
-3
-Hinterlegte Geldsummen ab 5'000 Fr. sind vom 3. Monat an zu dem jeweils
-bei der Basellandschaftlichen Kantonalbank gültigen Kontokorrent-Zinssatz zu
-verzinsen.
+Für die Verwahrung von Geld, Wertpapieren und Sachen bis CHF 5'000 wird
+für jedes angefangene Jahr eine Gebühr von 1 % des hinterlegten Wertes erhoben, mindestens aber CHF 20 sowie 1/2 % vom CHF 5'000 übersteigenden
+Wert, mindestens aber CHF 50. Die Hinterlage haftet für Gebühren und Auslagen.
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.0248
@@ -183,10 +176,14 @@ GS 37.0248
 
 170.31
 
-4
+3
 
-Für die übrigen Verrichtungen der Kanzlei kann eine Gebühr von 20 bis
-1'000 Fr. erhoben werden.
+Hinterlegte Geldsummen ab CHF 5'000 sind vom 3. Monat an zu dem jeweils
+bei der Basellandschaftlichen Kantonalbank gültigen Kontokorrent-Zinssatz zu
+verzinsen.
+4
+Für die übrigen Verrichtungen der Kanzlei kann eine Gebühr von CHF 20–
+1'000 erhoben werden.
 
 2 Gebühren in Zivilverfahren
 § 7
@@ -195,50 +192,44 @@ Friedensrichterinnen und Friedensrichter
 Von den Friedensrichterinnen und Friedensrichtern werden folgende Gebühren erhoben:
 a.
 für die Abschreibung eines Verfahrens zufolge Klagrückzugs, Klaganerkennung oder aus anderen Gründen sowie für das Ausstellen einer Klagebewilligung, sofern in diesen Fällen keine Verhandlung durchgeführt
-wurde: 50 - 300 Fr.
+wurde: CHF 50–300.
 b.
 in allen übrigen Fällen, namentlich für einen Entscheid, einen Urteilsvorschlag, sowie für das Ausstellen einer Klagebewilligung oder bei
 Abschreibung eines Verfahrens zufolge Vergleichs, Klagrückzugs bzw.
 Klaganerkennung, wenn zuvor eine Verhandlung durchgeführt wurde:
-100 - 500 Fr.
+CHF 100–500.
 2
 Bei der Durchführung weiterer Verhandlungen kann die Gebühr um die Hälfte
 erhöht werden.
 § 8
-Bezirksgerichte
+Zivilkreisgerichte *
 1
-Die Gebühren der Bezirksgerichte betragen:
+Die Gebühren der Zivilkreisgerichte betragen: *
 a.
-für die vorsorglichen Massnahmen: 100 - 5'000 Fr.
+für die vorsorglichen Massnahmen: CHF 100-5'000.
 b.
-für den Rechtsschutz in klaren Fällen: 100 - 5'000 Fr.
+für den Rechtsschutz in klaren Fällen: CHF 100-5'000.
 c.
-für die Entgegennahme von Schutzschriften: 100 -1'000 Fr.
+für die Entgegennahme von Schutzschriften: CHF 100-1'000.
 d.
-für das gerichtliche Verbot: 100 - 1'000 Fr.
+für das gerichtliche Verbot: CHF 100-1'000.
 e.
-für das Schlichtungsverfahren: 100 - 500 Fr.
+für das Schlichtungsverfahren: CHF 100-500.
 f.
 für Endentscheide mit einem Streitwert:
 1.
-bis 10'000 Fr.: 200 - 1'500 Fr.
+bis CHF 10'000: CHF 200-1'500.
 2.
-bis 30'000 Fr.: 500 - 3'000 Fr.
+bis CHF 30'000: CHF 500-3'000.
 3.
-bis 100'000 Fr.: 1'500 - 10'000 Fr.
+bis CHF 100'000: CHF 1'500-10'000.
 4.
-ab Fr. 100'001: 2'000 - 30'000 Fr.
+ab CHF 100'001: CHF 2'000-30'000.
 g.
-für Endentscheide mit unbestimmtem Streitwert: 200 - 30'000 Fr.
+für Endentscheide mit unbestimmtem Streitwert: CHF 200-30'000.
 h.
 für Eheschutzmassnahmen und Schutzmassnahmen bei eingetragenen
-Partnerschaften: 200 - 3'000 Fr.
-i.
-für Ehescheidungen, Eheungültigkeitsverfahren, Ehetrennungen und Auflösungen eingetragener Partnerschaften: 200 - 15'000 Fr.
-2
-Ferner werden die folgenden Gebühren erhoben:
-a.
-für die vorsorgliche Beweisführung: 100 - 5'000 Fr.
+Partnerschaften: CHF 200-3'000.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.0248
@@ -247,23 +238,31 @@ GS 37.0248
 
 170.31
 
-b.
+i.
 
+für Ehescheidungen, Eheungültigkeitsverfahren, Ehetrennungen und Auflösungen eingetragener Partnerschaften: CHF 200-15'000.
+2
+Ferner werden die folgenden Gebühren erhoben:
+a.
+für die vorsorgliche Beweisführung: CHF 100-5'000.
+b.
 für die Abweisung eines Erläuterungs- und Berichtigungsgesuches:
-100 - 1'000 Fr.
+CHF 100-1'000.
 c.
-für Verfügungen, Massnahmen und Beschlüsse in Betreibungs- und Konkurssachen, soweit die Festsetzung der Gebühren den Kantonen überlassen ist: 100 - 1'000 Fr.
+für Verfügungen, Massnahmen und Beschlüsse in Betreibungs- und
+Konkurssachen, soweit die Festsetzung der Gebühren den Kantonen
+überlassen ist: CHF 100-1'000.
 d.
-für Entscheide über Wiederherstellungsgesuche: 100 - 1'000 Fr.
+für Entscheide über Wiederherstellungsgesuche: CHF 100-1'000.
 e.
-für Kraftloserklärungen: 100 - 3'000 Fr.
+für Kraftloserklärungen: CHF 100-3'000.
 f.
-für Verschollenheitsverfahren: 100 - 1'000 Fr.
+für Verschollenheitsverfahren: CHF 100-1'000.
 g.
-für die Erledigung von Rechtshilfegesuchen: 100 - 1'000 Fr.
+für die Erledigung von Rechtshilfegesuchen: CHF 100-1'000.
 h.
-für die Abweisung eines Revisionsbegehrens: 100 - 2'000 Fr.
-i. * für den Entscheid über die Vollstreckung von Gerichtsentscheiden und öffentlichen Urkunden: 100 - 1'000 Fr.
+für die Abweisung eines Revisionsbegehrens: CHF 100-2'000.
+i. * für den Entscheid über die Vollstreckung von Gerichtsentscheiden und öffentlichen Urkunden: CHF 100-1'000.
 3
 Eine Gebühr bis zur Hälfte der Gebühr des Endentscheids wird erhoben:
 a.
@@ -284,30 +283,30 @@ werden, gelten die Bestimmungen von § 8 sinngemäss.
 2
 Das Kantonsgericht, Abteilung Zivilrecht, erhebt ferner die folgenden Gebühren:
 a.
-für die Beurteilung von Beschwerden: 200 - 10'000 Fr.
+für die Beurteilung von Beschwerden: CHF 200-10'000.
 b.
-für Verfügungen und Entscheide des Präsidiums: 200 - 10'000 Fr.
+für Verfügungen und Entscheide des Präsidiums: CHF 200-10'000.
 c.
 für Verfügungen und Entscheide im Bereiche der Schiedsgerichtsbarkeit:
-500 - 10'000 Fr.
+CHF 500-10'000.
 
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.0248
 
+6
+
 170.31
 
-6
 3 Gebühren in Strafverfahren
 
 3.1 Erstinstanzliches Gericht und Zwangsmassnahmengericht
 § 10
 Strafgericht und Jugendgericht
 1
-Die vom Präsidium, der Dreierkammer und der Fünferkammer des Strafgerichts und des Jugendgerichts für Endentscheide festzulegende Gebühr beträgt
-100 - 30'000 Fr..
+Die vom Präsidium, der Dreierkammer und der Fünferkammer des Strafgerichts und des Jugendgerichts für Endentscheide festzulegende Gebühr beträgt CHF 100-30'000.
 2
-Bei selbständigen nachträglichen Entscheiden sowie selbständigen Massnahmeverfahren beträgt die Gebühr 300 - 10'000 Fr..
+Bei selbständigen nachträglichen Entscheiden sowie selbständigen Massnahmeverfahren beträgt die Gebühr CHF 300-10'000.
 3
 Bei Durchführung des abgekürzten Verfahrens kann eine Reduktion bis zur
 Hälfte der Gebühr des Endentscheids erfolgen.
@@ -315,28 +314,27 @@ Hälfte der Gebühr des Endentscheids erfolgen.
 Bei Verfahrenseinstellung zufolge Abschlusses eines Vergleiches kann die
 Gebühr nach Ermessen reduziert, oder es kann von der Erhebung einer Gebühr gänzlich abgesehen werden.
 5
-Bleibt eine ordnungsgemäss vorgeladene beschuldigte Person der Hauptverhandlung fern und muss das Gericht deshalb eine neue Verhandlung ansetzen,
-so kann die Hälfte der Gebühr erhoben werden, welche bei Durchführung der
-Hauptverhandlung verlegt worden wäre.
+Bleibt eine ordnungsgemäss vorgeladene beschuldigte Person der Hauptverhandlung fern und muss das Gericht deshalb eine neue Verhandlung anset zen, so kann die Hälfte der Gebühr erhoben werden, welche bei Durchführung
+der Hauptverhandlung verlegt worden wäre.
 § 11
 Zwangsmassnahmengericht
 1
 Die vom Zwangsmassnahmengericht für Entscheide festzulegende Gebühr
-beträgt 100 - 10'000 Fr.
+beträgt CHF 100-10'000.
 
 3.2 Berufungsgericht und Beschwerdeinstanz
 § 12
 Berufungsgericht
 1
-Die von der Dreierkammer des Kantonsgerichts, Abteilung Strafrecht, für Endentscheide festzulegende Gebühr beträgt 1'000 - 30'000 Fr..
+Die von der Dreierkammer des Kantonsgerichts, Abteilung Strafrecht, für Endentscheide festzulegende Gebühr beträgt CHF 1'000-30'000.
 2
-Die von der Fünferkammer des Kantonsgerichts, Abteilung Strafrecht, für Endentscheide festzulegende Gebühr beträgt 2'000 - 30'000 Fr..
+Die von der Fünferkammer des Kantonsgerichts, Abteilung Strafrecht, für Endentscheide festzulegende Gebühr beträgt CHF 2'000-30'000.
 3
-Die für das Nichteintreten auf ein Revisionsgesuch festzulegende Gebühr beträgt 500 - 3'000 Fr..
+Die für das Nichteintreten auf ein Revisionsgesuch festzulegende Gebühr beträgt CHF 500-3'000.
 § 13
 Beschwerdeinstanz
 1
-Die von der Dreierkammer des Kantonsgerichts, Abteilung Strafrecht, für Entscheide festzulegende Gebühr beträgt 500 - 20'000 Fr..
+Die von der Dreierkammer des Kantonsgerichts, Abteilung Strafrecht, für Entscheide festzulegende Gebühr beträgt CHF 500-20'000.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -349,13 +347,13 @@ GS 37.0248
 2
 
 Wird die Beschwerde durch die Verfahrensleitung alleine beurteilt, so beträgt
-die festzulegende Gebühr 300 - 10'000 Fr.
+die festzulegende Gebühr CHF 300-10'000.
 
 3.3 Gemeinsame Bestimmungen
 § 14
 Gebühren
 1
-Verfahrensleitende Anordnungen, Zwischenentscheide und andere Verfügungen führen zu keiner separaten Gebühr, werden jedoch bei der Gebührenfestlegung des Endentscheids angemessen berücksichtigt.
+Verfahrensleitende Anordnungen, Zwischenentscheide und andere Verfügungen führen zu keiner separaten Gebühr, werden jedoch bei der Gebührenfest legung des Endentscheids angemessen berücksichtigt.
 2
 Eine Gebühr bis zur Hälfte der Gebühr des Endentscheids wird erhoben:
 a.
@@ -364,7 +362,7 @@ b.
 für die Verschiebung einer bereits festgelegten Verhandlung auf Begehren einer Partei, sofern kein anderer Fall während dieser Zeit geladen
 werden kann.
 3
-Die Gebühr beträgt 200 - 3'000 Fr.:
+Die Gebühr beträgt CHF 200-3'000:
 a.
 für die Abweisung von Gesuchen um Erläuterung oder Berichtigung von
 Entscheiden;
@@ -391,7 +389,7 @@ Rechtspflege für die Privatklägerschaft.
 § 16
 Gebührenfestlegung
 1
-Verfahrensleitende Anordnungen, Zwischenentscheide und andere Verfügungen führen zu keiner separaten Gebühr, werden jedoch bei der Gebührenfestlegung des Endentscheids angemessen berücksichtigt.
+Verfahrensleitende Anordnungen, Zwischenentscheide und andere Verfügungen führen zu keiner separaten Gebühr, werden jedoch bei der Gebührenfest legung des Endentscheids angemessen berücksichtigt.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -406,33 +404,33 @@ Steuer- und Enteignungsgericht
 1
 Das Steuer- und Enteignungsgericht erhebt folgende Gebühren:
 a.
-für einen Endentscheid des Präsidiums: 100 - 500 Fr.
+für einen Endentscheid des Präsidiums: CHF 100-500.
 b.
-für einen Endentscheid der Dreierkammer: 400 - 2'000 Fr.
+für einen Endentscheid der Dreierkammer: CHF 400-2'000.
 c.
-für einen Endentscheid der Fünferkammer: 500 - 5'000 Fr.
+für einen Endentscheid der Fünferkammer: CHF 500-5'000.
 § 18
 Kantonsgericht, Abteilung Verfassungs- und Verwaltungsrecht
 1
 Die Abteilung Verfassungs- und Verwaltungsrecht erhebt folgende Gebühren:
 a.
-für einen Endentscheid des Präsidiums: 100 - 1'000 Fr.
+für einen Endentscheid des Präsidiums: CHF 100-1'000.
 b.
-für einen Endentscheid der Fünferkammer: 500 - 30'000 Fr.
+für einen Endentscheid der Fünferkammer: CHF 500-30'000.
 § 19
 Kantonsgericht, Abteilung Sozialversicherungsrecht
 1
 Die Abteilung Sozialversicherungsrecht erhebt folgende Gebühren:
 a.
-bei Streitigkeiten um die Bewilligung oder die Verweigerung von Leistungen des Bundesgesetzes vom 19. Juni 1959 über die Invalidenversicherung: 200 - 1'000 Fr.
+bei Streitigkeiten um die Bewilligung oder die Verweigerung von Leistungen des Bundesgesetzes vom 19. Juni 1959 über die Invalidenversicherung: CHF 200-1'000.
 b.
-in allen übrigen Verfahren bei leichtsinniger oder mutwilliger Prozessführung: 100 -3'000 Fr.
+in allen übrigen Verfahren bei leichtsinniger oder mutwilliger Prozessführung: CHF 100-3'000.
 
 5 Schlussbestimmungen
 § 20
 Aufhebung bisherigen Rechts
 1
-Die Verordnung vom 3. Mai 20041) über die Gebühren der Gerichte und der
+Die Verordnung vom 3. Mai 2004 1) über die Gebühren der Gerichte und der
 Strafverfolgungsbehörden wird aufgehoben.
 § 21
 Inkrafttreten
@@ -484,6 +482,66 @@ eingefügt
 
 GS 37.1109
 
+31.10.2014
+
+01.01.2015
+
+Ingress
+
+geändert
+
+GS 2014.121
+
+31.10.2014
+
+01.01.2015
+
+§ 1 Abs. 1, lit. b.
+
+geändert
+
+GS 2014.121
+
+31.10.2014
+
+01.01.2015
+
+§ 5 Abs. 5
+
+geändert
+
+GS 2014.121
+
+31.10.2014
+
+01.01.2015
+
+§ 5 Abs. 6, lit. a.
+
+geändert
+
+GS 2014.121
+
+31.10.2014
+
+01.01.2015
+
+§8
+
+Titel geändert
+
+GS 2014.121
+
+31.10.2014
+
+01.01.2015
+
+§ 8 Abs. 1
+
+geändert
+
+GS 2014.121
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.0248
@@ -512,6 +570,66 @@ Erlass
 Erstfassung
 
 GS 37.0248
+
+Ingress
+
+31.10.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.121
+
+§ 1 Abs. 1, lit. b.
+
+31.10.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.121
+
+§ 5 Abs. 5
+
+31.10.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.121
+
+§ 5 Abs. 6, lit. a.
+
+31.10.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.121
+
+§8
+
+31.10.2014
+
+01.01.2015
+
+Titel geändert
+
+GS 2014.121
+
+§ 8 Abs. 1
+
+31.10.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.121
 
 § 8 Abs. 2, lit. i.
 
