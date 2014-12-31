@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "787.11"
 title: "Verordnung über die Gebühren des Chemiewehr-Stützpunkts des Kantons Basel-Landschaft"
 lang: "de"
-version: "2004-10-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/787.11/versions/957/show_as_json"
+version: "2015-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/787.11/versions/974/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3551"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Gebühren des Chemiewehr-Stützpunkts des Kantons Basel-Landschaft
 
-Vom 14.09.2004 (Stand 01.10.2004)
+Vom 14.09.2004 (Stand 01.01.2015)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -35,7 +35,7 @@ beschliesst:
   -  Rüstwagen 3/2: 300 Fr.
   -  Chemiewehr-Einsatzleitwagen: 150 Fr.
   -  Zisterne (Anhänger): 250 Fr.
-- b. Fahrzeuge und Gerätschaften der Johnson Controls IFM AG, Emergency Services
+- b. \* Fahrzeuge und Gerätschaften der Industriefeuerwehr Regio Basel AG (IFRB)
   -  Kdo- / Pikettfahrzeug: 75 Fr.
   -  Fahrzeug Chemiefachberatung: 75 Fr.
   -  Messgruppenfahrzeug: 100 Fr.
@@ -118,12 +118,14 @@ GS 35.0238
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 14.09.2004 | 01.10.2004 | Erlass | Erstfassung | GS 35.0238 |
+| 28.10.2014 | 01.01.2015 | § 2 Abs. 1, Bst. b. | geändert | GS 2014.107 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 14.09.2004 | 01.10.2004 | Erstfassung | GS 35.0238 |
+| § 2 Abs. 1, Bst. b. | 28.10.2014 | 01.01.2015 | geändert | GS 2014.107 |
 
 [^1]: GS 29.276, SGS 100
 [^2]: GS 31.112, SGS 787.11
