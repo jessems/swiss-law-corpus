@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "234.110"
 title: "Verwaltungsrechtspflegegesetz"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/84631/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/84636/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17147"
 format: "pdf"
 ---
@@ -52,18 +52,19 @@ Das Gesetz ist nicht anwendbar auf:
 a) das Verwaltungsstrafverfahren, soweit nicht Verwaltungsbehörden für den
 Verfügungserlass zuständig sind;
 b) die Gewährung und Verweigerung von Zahlungserleichterungen für öffentliche Abgaben, namentlich deren Stundung.
-c) ….
+c) …
 d) Weisungen und Dienstbefehle an untergeordnete Behörden und Funktionäre;
 e) Verfügungen und Entscheide, für welche das Bundesrecht oder das kantonale Recht abweichende Verfahrensvorschriften vorsieht.
-§44
 
-SRSZ 1.2.2014
-
-d) Anwendung des Justizgesetzes
+SRSZ 1.1.2015
 
 1
 
 234.110
+§44
+
+d) Anwendung des Justizgesetzes
+
 Die Bestimmungen über den Ausstand, über Vorladungen und andere Zustellungen, Fristen, Erläuterung und Berichtigung sowie die allgemeinen Bestimmungen des kantonalen Prozessrechts im Justizgesetz gelten sinngemäss auch
 für das Verfahren vor den Verwaltungsbehörden und den selbständigen Rekursbehörden.
 2
@@ -112,10 +113,11 @@ d) Zwischenbescheid
 
 Zwischenbescheide sind verfahrensleitende Anordnungen, welche die Behörde
 im Verwaltungs- oder Verwaltungsgerichtsverfahren trifft.
-II. Allgemeine Verfahrensvorschriften
+
 2
 
 234.110
+II. Allgemeine Verfahrensvorschriften
 
 A. Zuständigkeit
 §95
@@ -136,6 +138,7 @@ Streitigkeiten aus öffentlich-rechtlichen Verträgen und Konzessionen.
 
 2. Prüfung der Zuständigkeit
 
+1
 Betrachtet sich die Behörde als zuständig, so stellt sie dies durch einen Zwischenbescheid fest, wenn eine Partei die Zuständigkeit bestreitet.
 2
 Verneint die Behörde ihre Zuständigkeit, so erlässt sie einen Nichteintretensentscheid. Bleibt dieser unangefochten, so leitet sie die Sache an die zuständige
@@ -143,7 +146,6 @@ Instanz weiter, nötigenfalls nach vorangegangenem Meinungsaustausch.
 3
 Wird eine Behörde irrtümlich angegangen, leitet sie die Sache unter Mitteilung
 an die Parteien an die zuständige Instanz weiter.
-1
 
 B. Parteien
 § 11
@@ -164,15 +166,15 @@ handeln oder einen Vertreter bestellen kann.
 
 Die Vorschriften der Schweizerischen Zivilprozessordnung über die Streitgenossenschaft und den Parteiwechsel sind für das Verfahren vor den Verwaltungsbehörden, den selbständigen Rekurskommissionen und dem Verwaltungsgericht
 sinngemäss anwendbar.
-§ 14
-
-SRSZ 1.2.2014
-
-4. Beiladung
+SRSZ 1.1.2015
 
 3
 
 234.110
+§ 14
+
+4. Beiladung
+
 Werden durch eine Verfügung oder einen Entscheid voraussichtlich schützenswerte Interessen eines Dritten betroffen, so kann ihn die Behörde auf sein
 Gesuch hin oder auf Antrag einer Partei oder von Amtes wegen als Nebenpartei
 in das Verfahren einbeziehen.
@@ -204,7 +206,6 @@ diesem Register wird im Amtsblatt publiziert.
 
 b) Vollmacht
 
-1
 Der von einer Partei bestellte Vertreter hat eine schriftliche Vollmacht des
 Auftraggebers einzureichen.
 2
@@ -213,12 +214,12 @@ Frist ansetzen mit der Androhung, dass bei Nichtbeachtung der Aufforderung auf
 das Verfahren nicht eingetreten werde.
 3
 Solange die Partei die Vollmacht nicht widerruft, gilt ihr Vertreter als Empfänger aller behördlichen Zustellungen.
+1
 
 § 16a 8
 
 6. Massenverfahren
 
-1
 Treten in einer Sache mehr als 20 Parteien mit weitgehend identischen Eingaben auf, um gleiche Interessen wahrzunehmen, so kann die Behörde verlangen,
 dass sie für das Verfahren einen oder mehrere Zustellempfänger bestellen.
 2
@@ -227,11 +228,13 @@ beauftragt die Behörde einen oder mehrere Zustellempfänger.
 3
 Anordnungen über die Ansetzung einer Frist zur Bestellung eines Zustellempfängers oder über die Bezeichnung eines Zustellempfängers können nur mit der
 Hauptsache angefochten werden.
+1
 
-C. Verfahrensgrundsätze
 4
 
 234.110
+
+C. Verfahrensgrundsätze
 § 17
 
 1. Schriftlichkeit des Verfahrens
@@ -290,13 +293,13 @@ b) bei Verfügungen, die durch Einsprache angefochten werden;
 c) bei Veranlagungsverfügungen im öffentlichen Abgaberecht und bei Verfügungen im Sozialversicherungsrecht;
 1
 
-d) bei Verfügungen, mit welchen dem Begehren einer Partei voll entsprochen
-oder durch welche niemand beschwert wird;
-SRSZ 1.2.2014
+SRSZ 1.1.2015
 
 5
 
 234.110
+d) bei Verfügungen, mit welchen dem Begehren einer Partei voll entsprochen
+oder durch welche niemand beschwert wird;
 e) bei Vollstreckungsverfügungen oder andern Verfügungen, die ihrer Natur
 nach oder aus Gründen der Dringlichkeit den Ausschluss der Anhörung
 rechtfertigen.
@@ -356,12 +359,13 @@ abklären, kann die Behörde auch Zeugen einvernehmen.
 Die Vorschriften der Schweizerischen Zivilprozessordnung über die Beweisabnahme und die Beweissicherung sind sinngemäss anwendbar.
 1
 
-§ 25
 6
+
+234.110
+§ 25
 
 b) Beweiswürdigung
 
-234.110
 Die Behörde würdigt die Beweise nach pflichtgemässem Ermessen.
 § 26 12
 
@@ -414,21 +418,22 @@ gegenstandslos geworden ist.
 c) Sachverfügung und Sachentscheid
 
 In allen andern Fällen erlässt die Behörde eine Sachverfügung oder einen Sachentscheid.
-§ 30
 
-SRSZ 1.2.2014
-
-d) Form
+SRSZ 1.1.2015
 
 7
 
 234.110
-1
+§ 30
+
+d) Form
+
 Schriftliche Verfügungen sind unter Vorbehalt abweichender Vorschriften zu
 begründen.
 2
 Entscheide und selbständig anfechtbare Zwischenbescheide sind den Parteien
 schriftlich zuzustellen, auch wenn sie vorgängig mündlich eröffnet wurden.
+1
 
 § 31 14
 
@@ -476,12 +481,13 @@ andern Gründen nicht möglich ist, oder wenn es sich um Allgemeinverfügungen
 handelt.
 1
 
-§ 34
 8
+
+234.110
+§ 34
 
 8. Widerruf
 
-234.110
 Verfügungen können auf Gesuch einer Partei oder von Amtes wegen von der
 erlassenden Behörde oder der Aufsichtsbehörde ausserhalb eines Revisionsverfahrens abgeändert oder aufgehoben werden, wenn sich die Verhältnisse geändert haben oder erhebliche öffentliche Interessen es erfordern und dabei der
 Grundsatz von Treu und Glauben nicht verletzt wird.
@@ -528,12 +534,12 @@ a) gegen Verfügungen und Entscheide, womit ein Verfahren durch eine Sachoder Ni
 
 1
 
-b) gegen Zwischenbescheide, welche sich beziehen auf:
-SRSZ 1.2.2014
+SRSZ 1.1.2015
 
 9
 
 234.110
+b) gegen Zwischenbescheide, welche sich beziehen auf:
 1. die Zuständigkeit, wenn die Behörde sie trotz Bestreitung bejaht (§ 10
 Abs. 1);
 2. Ausschliessungs- oder Ablehnungsbegehren (§ 4);
@@ -650,9 +656,7 @@ B. Verwaltungsbeschwerde
 
 1. Zulässigkeit
 
-Verfügungen, Entscheide und die in § 36 Abs. 1 Buchstabe b erwähnten Zwischenbescheide einer Verwaltungsbehörde können durch Verwaltungsbeschwer-
-
-SRSZ 1.2.2014
+Verfügungen, Entscheide und die in § 36 Abs. 1 Buchstabe b erwähnten Zwischenbescheide einer Verwaltungsbehörde können durch VerwaltungsbeschwerSRSZ 1.1.2015
 
 11
 
@@ -696,7 +700,6 @@ verletzt wird.
 
 4. Beschwerdefrist
 
-1
 Die Beschwerdefrist beträgt 20 Tage, sofern nicht ein anderer Erlass eine
 abweichende Frist vorschreibt.
 2
@@ -705,6 +708,7 @@ zehn Tage.
 3
 Rechtsverweigerungs- und Rechtsverzögerungsbeschwerden sind an keine Frist
 gebunden.
+1
 
 § 48
 
@@ -761,7 +765,7 @@ Die direkte Überweisung an das Verwaltungsgericht ist ausgeschlossen, wenn
 die Beschwerde vorwiegend aufsichtsrechtlicher Natur ist, ein Ausstandsbegehren betrifft oder die Verwaltungsgerichtsbeschwerde nach §§ 53 und 54 unzulässig ist.
 1
 
-SRSZ 1.2.2014
+SRSZ 1.1.2015
 
 13
 
@@ -870,7 +874,7 @@ h) Einzelrichterentscheid
 
 Ist auf eine verwaltungsgerichtliche Beschwerde oder Klage offensichtlich mangels einer Sachurteilsvoraussetzung nicht einzutreten oder ist sie wegen klaren Rechts ohne weiteres begründet oder unbegründet, trifft der Präsident
 oder ein vom Verwaltungsgericht bezeichneter Richter einen Einzelrichterentscheid.
-SRSZ 1.2.2014
+SRSZ 1.1.2015
 
 15
 
@@ -941,6 +945,7 @@ V. Verwaltungsgerichtliche Klage
 
 1. Gegenstand der Klage
 
+1
 Das Verwaltungsgericht beurteilt als einzige Instanz:
 a) Streitigkeiten aus öffentlich-rechtlichen Verträgen;
 b) Streitigkeiten aus Konzessionen zwischen einem Gemeinwesen und dem
@@ -949,7 +954,7 @@ c) Streitigkeiten über öffentlich-rechtliche Entschädigungsansprüche gegenü
 Gemeinwesen, andern Körperschaften und Anstalten des öffentlichen
 Rechts, sofern eine Entschädigungspflicht durch Rechtssatz vorgeschrieben
 ist;
-d) Streitigkeiten über Ansprüche aus einem dem öffentlichen Recht unterstellten Arbeitsverhältnis, einschliesslich Streitigkeiten über Ansprüche gegenüber der Versicherungskasse des Kantons Schwyz;
+d) Streitigkeiten über Ansprüche aus einem dem öffentlichen Recht unterstellten Arbeitsverhältnis, einschliesslich Streitigkeiten über Ansprüche gegenüber der Pensionskasse des Kantons Schwyz;
 e) Streitigkeiten aus dem Sozialversicherungsrecht, soweit für sie nach Bundesrecht oder kantonalem Recht der Klageweg vorgesehen ist;
 f) öffentlich-rechtliche Streitigkeiten zwischen Gemeinwesen, Anstalten und
 anderen Körperschaften des öffentlichen Rechts;
@@ -961,7 +966,6 @@ ZGB und 955 ZGB sowie Art. 5 SchKG beurteilen die Zivilgerichte.
 3
 Widerklagen im Sinne der Schweizerischen Zivilprozessordnung sind zulässig,
 sofern der Gegenstand der Widerklage auch Gegenstand einer verwaltungsgerichtlichen Klage sein könnte.
-1
 
 § 68
 
@@ -974,7 +978,7 @@ Kommt eine Partei dieser Pflicht nicht nach, so kann das Verwaltungsgericht
 darauf bei der Kostenauflage Rücksicht nehmen.
 1
 
-SRSZ 1.2.2014
+SRSZ 1.1.2015
 
 17
 
@@ -1001,12 +1005,12 @@ VI. Kosten
 
 1. Erhebung von Kosten
 
-1
 Die Behörden erheben für den Erlass von Verfügungen, Entscheiden und Zwischenbescheiden die in der Gebührenordnung und den dazu gehörenden Tarifen
 vorgesehenen Gebühren und Entschädigungen für Barauslagen.
 2
 Ist das Verfahren nach Bundesrecht oder kantonalem Recht unentgeltlich,
 werden keine Kosten erhoben.
+1
 
 § 72 37
 
@@ -1029,6 +1033,7 @@ im Ermessen der Behörde.
 
 3. Kostenvorschuss
 
+1
 Die Behörde kann von einer Partei, die den Erlass einer Verfügung oder eines
 Entscheides verlangt oder die Durchführung von Beweiserhebungen beantragt,
 einen Kostenvorschuss verlangen.
@@ -1038,7 +1043,6 @@ leisten.
 3
 Kommt die Partei trotz Ansetzung einer angemessenen Nachfrist ihrer Kostenvorschusspflicht nicht nach, so tritt die Behörde auf das Begehren oder die
 Beweisanträge nicht ein.
-1
 
 18
 
@@ -1105,7 +1109,7 @@ c) der unmittelbare Zwang gegen den Pflichtigen oder seine Sachen;
 d) Ordnungsbusse für jeden Tag bis zur Erfüllung.
 1
 
-SRSZ 1.2.2014
+SRSZ 1.1.2015
 
 19
 
@@ -1151,7 +1155,7 @@ VIII. Schlussbestimmungen
 
 1. Anwendung des Gesetzes auf bisherige Erlasse
 
-Soweit in früheren Erlassen auf die Vorschriften der Verordnung über das Verfahren in Administrativrechtsstreitigkeiten vom 7. Oktober 185846 oder des Gesetzes über die Verwaltungsrechtspflege im Kanton Schwyz vom 18. Juli 1951 47
+Soweit in früheren Erlassen auf die Vorschriften der Verordnung über das Verfahren in Administrativrechtsstreitigkeiten vom 7. Oktober 1858 46 oder des Gesetzes über die Verwaltungsrechtspflege im Kanton Schwyz vom 18. Juli 1951 47
 verwiesen wird, sind die Bestimmungen dieses Gesetzes massgebend.
 § 81 48
 20
@@ -1162,7 +1166,7 @@ verwiesen wird, sind die Bestimmungen dieses Gesetzes massgebend.
 3. Änderung bisherigen Rechts
 
 Die nachstehenden Erlasse werden wie folgt geändert:
-a) Gesetz über die Haftung des Gemeinwesens und die Verantwortlichkeit seiner Funktionäre50
+a) Gesetz über die Haftung des Gemeinwesens und die Verantwortlichkeit seiner Funktionäre 50
 
 § 14 Abs. 2
 2
@@ -1186,7 +1190,7 @@ Die Einreichung eines Steuererlassgesuches hemmt den Bezug nicht.
 5
 Bei offensichtlich unbegründeten Gesuchen können Verfahrenskosten erhoben
 werden.
-c) Gesetz über die Erhebung der Handänderungssteuer vom 27. April 197752
+c) Gesetz über die Erhebung der Handänderungssteuer vom 27. April 1977 52
 
 § 20 Abs. 2
 2
@@ -1199,13 +1203,13 @@ Eine Handlung ist rechtzeitig erfolgt, wenn sie vor Ablauf der Frist vorgenommen
 die Bestimmungsstelle gelangen oder für sie der Schweizerischen Post übergeben sein. Zahlungen müssen spätestens am letzten Tag der Frist zugunsten der
 Bestimmungsstelle der Schweizerischen Post übergeben oder einem Post- oder
 Bankkonto in der Schweiz belastet worden sein.
-SRSZ 1.2.2014
+SRSZ 1.1.2015
 
 21
 
 234.110
 e) Verordnung über die Landumlegung und die Grenzbereinigung vom
-30. November 198954
+30. November 1989 54
 
 § 25 Abs. 2
 2
@@ -1217,7 +1221,7 @@ Stoffe vom 9. Dezember 1981 55
 1
 Verfügungen über Spreng- und andere Verwendungsausweise unterliegen der
 Beschwerde an das zuständige Bundesamt.
-g) Gesetz über das Halten von Hunden vom 23. Juni 198356
+g) Gesetz über das Halten von Hunden vom 23. Juni 1983 56
 
 § 11 Abs. 3
 3
@@ -1231,7 +1235,7 @@ wird aufgehoben.
 i)
 
 Kantonale Verordnung zum Bundesgesetz über den Schutz der Gewässer vom
-19. April 200058
+19. April 2000 58
 
 § 46 Abs. 3 Satz 2
 wird aufgehoben.
@@ -1267,7 +1271,7 @@ Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfa
 Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 3
 Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt
-des Inkrafttretens.60
+des Inkrafttretens. 60
 1
 
 Übergangsbestimmung zur Änderung vom 17. März 1988
@@ -1294,20 +1298,20 @@ Verordnung eröffnet werden, bestimmen sich die Weiterziehbarkeit und das
 Verfahren vor der Rechtsmittelinstanz nach neuem Recht.
 1
 
-SRSZ 1.2.2014
+SRSZ 1.1.2015
 
 23
 
 234.110
 1
-
 Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS
 16-455 mit Änderungen vom 4. Dezember 1975 (GS 16-727), vom 14. Mai 1987 (GS 17-704),
 vom 17. März 1988 (GS 17-773), vom 27. Januar 1993 (GS 18-339), vom 14. Dezember 1995
 (GS 19-77), vom 8. Mai 1996 (GS 19-118), vom 26. Juni 1997 (GS 19-198), vom 10. Februar
 1999 (GS 19-382), vom 22. März 2000 (GS 19-567), vom 29. Mai 2002 (AnwV; Abl 2002 923),
-vom 24. Oktober 2007 (GS 21-148), vom 18. November 2009 (Justizverordnung, GS 22-82v) und
-vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
+vom 24. Oktober 2007 (GS 21-148), vom 18. November 2009 (Justizverordnung, GS 22-82v),
+vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97) und vom 21.
+Mai 2014 (Pensionskassengesetz, GS 24-7c).
 2
 Abs. 1 Ingress in der Verfassung vom 17. März 1988.
 3
@@ -1317,13 +1321,15 @@ Fassung vom 18. November 2009.
 5
 Abs. 2 (neu) in der Fassung vom 17. März 1988; der bisherige Abs. 2 wird zu Abs. 3.
 6
+
 Fassung vom 18. November 2009.
+
 7
-8
 
 Abs. 2 und 3 in der Fassung vom und Abs. 4 aufgehoben am 29. Mai 2002.
 Neu eingefügt am 14. Dezember 1995.
 
+8
 9
 
 Abs. 2 neu eingefügt am 18. November 2009; bisherige Abs. 2 und 3 werden zu Abs. 3 und 4.
@@ -1332,21 +1338,19 @@ Abs. 3 in der Fassung gemäss § 241 der Zivilprozessordnung vom 25. Oktober 197
 Abs. 3 in der Fassung vom 18. November 2009.
 12
 Abs. 4 in der Fassung vom 17. Dezember 2013.
-13
-Ingress und Bst. c in der Fassung vom 17. März 1988.
 10
 
-14
+13
+
+Ingress und Bst. c in der Fassung vom 17. März 1988.
 Abs. 1 Bst. b in der Fassung vom 14. Dezember 1995 und Abs. 3 neu eingefügt am 24. Oktober 2007.
 15
 Neu eingefügt am 24. Oktober 2007.
 16
-
 Neu eingefügt am 24. Oktober 2007.
-
 17
-
 Fassung vom 24. Oktober 2007 (Abs. 2 neu).
+18
 Abs. 1 in der Fassung vom 18. November 2009.
 19
 Abs. 2 in der Fassung vom 17. März 1988; Abs. 3 und 4 (neu) in der Fassung vom 18. November 2009.
@@ -1366,7 +1370,10 @@ Oktober 2007.
 Aufgehoben am 24. Oktober 2007.
 26
 Aufgehoben am 24. Oktober 2007.
+14
+
 27
+
 Abs. 2 Bst. b in der Fassung vom 17. März 1988 und Bst. d neu eingefügt am 8. Mai 1996
 sowie Abs. 4 neu eingefügt am 26. Juni 1997.
 28
@@ -1384,46 +1391,42 @@ Neu eingefügt am 17. März 1988.
 34
 Fassung vom 18. November 2009.
 35
-Abs. 1 Bst. d in der Fassung vom 22. März 2000; Abs. 2 und 3 in der Fassung vom 18. November 2009.
-36
-Abs. 1 in der Fassung vom 18. November 2009 und Abs. 2 neu eingefügt am 24. Oktober
-2007.
-18
-
+Abs. 2 und 3 in der Fassung vom 18. November 2009; Abs. 1 Bst. d in der Fassung vom 21.
+Mai 2014.
 24
 
 234.110
+36
+
+Abs. 1 in der Fassung vom 18. November 2009 und Abs. 2 neu eingefügt am 24. Oktober
+2007.
 37
-38
-
 Abs. 4 neu eingefügt am 17. März 1988.
+38
 Abs. 3 in der Fassung vom 17. März 1988.
-
 39
-
 Fassung vom 17. März 1988.
-
 40
-
-Fassung vom 17. März 1988.
-
 41
 
+Fassung vom 17. März 1988.
 Abs. 2 in der Fassung vom 18. November 2009.
+
+42
 Abs. 1 Bst. c und d (neu) und Abs. 3 in der Fassung vom 14. Dezember 1995; Abs. 5 neu
 eingefügt am 14. Dezember 1995.
 43
 Abs. 1 in der Fassung vom und Abs. 3 neu eingefügt am 14. Dezember 1995.
 44
-Neu eingefügt am 14. Dezember 1995.
-45
-SRSZ 210.100.
-42
 
+Neu eingefügt am 14. Dezember 1995.
+SRSZ 210.100.
 46
+RGS I 142, GS 1-395, 8-457, 9-453.
+45
+
 47
 
-RGS I 142, GS 1-395, 8-457, 9-453.
 GS 13-422, 15-737.
 
 48
@@ -1434,44 +1437,39 @@ Aufgehoben am 17. März 1988.
 
 Fassung vom 24. Oktober 2008.
 SRSZ 140.100; GS 15-733.
-
-50
 51
-52
-
 SRSZ 172.200; GS 19-492.
-SRSZ 172.500; GS 16-863.
+50
 
+52
 53
-
-SRSZ 231.110; GS 16-427.
-SRSZ 400.210; GS 17-861.
-55
-SRSZ 541.320; GS 17-326.
 54
-
+55
 56
-
-SRSZ 546.100; GS 17-445.
-
 57
 
+SRSZ 172.500; GS 16-863.
+SRSZ 231.110; GS 16-427.
+SRSZ 400.210; GS 17-861.
+SRSZ 541.320; GS 17-326.
+SRSZ 546.100; GS 17-445.
 SRSZ 711.110; GS 19-603.
-SRSZ 712.110; GS 19-580.
 
 58
-59
 
+SRSZ 712.110; GS 19-580.
 Fassung vom 17. Dezember 2013.
+60
 Am 1. Januar 1975 in Kraft getreten; Änderungen vom 14. Mai 1987 am 1. September 1988
 (Abl 1988 673), vom 17. März 1988 am 1. Februar 1989 (GS 17-777), vom 14. Dezember 1995
 am 1. Januar 1997 (Abl 1996 899), vom 8. Mai 1996 am 1. Juli 1996 (Abl 1996 900), vom 26.
 Juni 1997 am 1. Januar 1999 (Abl 1998 1774), vom 10. Februar 1999 am 1. Juli 2000 (Abl
 2000 845), vom 22. März 2000 am 1. Juli 2000 (Abl 2000 819), vom 29. Mai 2002 am 1. September 2002 (GS 20-224), vom 24. Oktober 2007 am 1. Januar 2009 (Abl 2008 2697), vom 18.
-November 2009 am 1. Januar 2011 (Abl 2010 1508) und vom 17. Dezember 2013 am 1. Januar
-2014 (Abl 2013 2974) in Kraft getreten.
-60
+November 2009 am 1. Januar 2011 (Abl 2010 1508), vom 17. Dezember 2013 am 1. Januar
+2014 (Abl 2013 2974) und vom 21. Mai 2014 am 1. Januar 2015 (Abl 2014 1906) in Kraft
+getreten.
+59
 
-SRSZ 1.2.2014
+SRSZ 1.1.2015
 
 25
