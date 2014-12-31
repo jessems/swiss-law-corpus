@@ -3,27 +3,25 @@ jurisdiction: "GL"
 number: "VI C/1/2"
 title: "Verordnung zum Steuergesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/33199/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/33200/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6780"
 format: "pdf"
 ---
 
 VI C/1/2
 Verordnung zum Steuergesetz
-Vom 28. Februar 2001 (Stand 1. Januar 2011)
+Vom 28. Februar 2001 (Stand 1. Januar 2015)
 
 Der Landrat,
 gestützt auf Artikel 251 des Steuergesetzes vom 7. Mai 2000 (StG)1),
 beschliesst:
 
 1. Kantonssteuern
-1.1. Verfahrensbestimmungen
-Art. 1
-1
+1.1. …… *
+Art. 1 *
 
-Das Verfahren richtet sich nach den Bestimmungen des Steuergesetzes,
-sofern dieses besondere Vorschriften enthält, und im Übrigen nach den Bestimmungen des Gesetzes vom 4. Mai 1986 über die Verwaltungsrechtspflege2).
+……
 
 1.2. Verfahrensgrundsätze
 1.2.1. Allgemeine Bestimmungen
@@ -51,10 +49,8 @@ wenn der Adressat zur Erfüllung der Aufforderung gemahnt worden ist;
 wenn die Rechtsnachteile in der ersten Aufforderung und in der Mahnung ausdrücklich erwähnt worden sind.
 
 1)
-2)
 
 GS VI C/1/1
-GS III G/1
 
 SBE VII/9 417
 
@@ -495,7 +491,8 @@ Kindes- und Erwachsenenschutz- oder gerichtliches Inventar
 
 1
 
-Stellt die kantonale Steuerverwaltung fest, dass ein Kindes- und Erwachsenenschutz- oder gerichtliches Inventar unvollständig ist, macht sie der Kindes- und Erwachsenenschutzbehörde oder dem Gericht Mitteilung.
+Stellt die kantonale Steuerverwaltung fest, dass ein Kindes- und Erwachsenenschutz- oder gerichtliches Inventar unvollständig ist, macht sie
+der Kindes- und Erwachsenenschutzbehörde oder dem Gericht Mitteilung.
 
 1.6. Verfahren bei der Grundstückgewinnsteuer
 Art. 39
@@ -787,6 +784,26 @@ geändert
 
 SBE XI/7 491
 
+25.06.2014
+
+01.01.2015
+
+Titel 1.1.
+
+aufgehoben
+
+SBE 2014 48
+
+25.06.2014
+
+01.01.2015
+
+Art. 1
+
+aufgehoben
+
+SBE 2014 48
+
 12
 
 VI C/1/2
@@ -801,6 +818,26 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Titel 1.1.
+
+25.06.2014
+
+01.01.2015
+
+aufgehoben
+
+SBE 2014 48
+
+Art. 1
+
+25.06.2014
+
+01.01.2015
+
+aufgehoben
+
+SBE 2014 48
 
 Art. 12
 
