@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "800.1"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/98240/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/98246/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19255"
 format: "pdf"
 ---
@@ -110,7 +110,8 @@ Staatsrat
 1
 Der Staatsrat bestimmt mittels der Gesundheitsplanung die kantonale
 Gesundheitspolitik und übt die Aufsicht über die Organisation des kantonalen
-Gesundheitswesens aus.
+Gesundheitswesens aus. Er kann Gesundheitsregionen nach Versorgungsart
+festlegen.3
 2
 Er sorgt für den Vollzug der Staatsverträge, des Bundesrechts, der
 interkantonalen Konkordate und des kantonalen Rechts, unter Vorbehalt der
@@ -118,8 +119,11 @@ Kompetenzen des Grossen Rates.
 3
 Er sorgt dafür, dass jeder gesetzgeberische Entwurf, der Auswirkungen auf
 die Gesundheit haben kann, von einer Evaluation begleitet wird.
+4
+Der Staatsrat erstellt einen jährlichen Bericht zur Gesundheitspolitik
+zuhanden des Grossen Rates.3
 Art. 6
-Departement für Gesundheit
+Gesundheitsdepartement
 1
 Das vom Staatsrat bezeichnete Departement (in der Folge: das Departement)
 koordiniert und verwirklicht die kantonale Gesundheitspolitik.
@@ -127,16 +131,20 @@ koordiniert und verwirklicht die kantonale Gesundheitspolitik.
 Es übt seine Aufgaben in Zusammenarbeit mit den übrigen Departementen
 aus, welche sich mit Fragen des Gesundheitswesens befassen. Falls nötig
 werden Gemeinden, betroffene Berufsverbände sowie andere öffentliche oder
-private Organisationen und Institutionen beigezogen.
-3
-Es kann den Vollzug bestimmter Aufgaben an öffentliche oder private
-Organisationen und Institutionen delegieren und die delegierten Aufgaben, die
 
 800.1
--3zu erreichenden Ziele und die Art der Finanzierung festlegen, wobei die
-kantonale Gesundheitsplanung berücksichtigt wird.
+-3private Organisationen und Institutionen beigezogen.
+3
+Es führt regelmässige Kontrollen der Krankenanstalten und -institutionen im
+Rahmen der zur Verfügung stehenden finanziellen Mittel und Ressourcen
+durch.3
 4
-Nötigenfalls kann das Departement externe Experten beiziehen.
+Es kann den Vollzug bestimmter Aufgaben an öffentliche oder private
+Organisationen und Institutionen delegieren und die delegierten Tätigkeiten,
+die zu erreichenden Ziele und die Art der Finanzierung festlegen, wobei die
+kantonale Gesundheitsplanung berücksichtigt wird.3
+5
+Nötigenfalls kann das Departement externe Experten beiziehen.3
 Art. 7
 Dienststelle für Gesundheitswesen
 Die Dienststelle für Gesundheitswesen führt die Aufgaben aus, die ihr vom
@@ -189,18 +197,19 @@ b) die Aufsicht über den Handel mit Giftstoffen.
 3
 Es berät die Departemente und die Dienststellen der kantonalen Verwaltung
 in diesen Bereichen.
-4
-Es erfüllt die übrigen Aufgaben, die ihm durch die eidgenössischen und
+
+800.1
+-4Es erfüllt die übrigen Aufgaben, die ihm durch die eidgenössischen und
 kantonale Gesetzgebung übertragen werden.
+4
+
 Art. 11
 Kantonstierarzt
 Das kantonale Veterinäramt wird vom Kantonstierarzt geleitet. Es erfüllt die
 Aufgaben, die ihm durch die eidgenössischen und kantonale Gesetzgebung
 übertragen werden. Es berät die Departemente und die Dienststellen der
 kantonalen Verwaltung in diesen Bereichen.
-
-800.1
--4Art. 12
+Art. 12
 Gemeinden
 1
 Die Gemeinden arbeiten am Vollzug des vorliegenden Gesetzes mit,
@@ -228,7 +237,36 @@ erachtet.
 3
 Der Staatsrat legt die Aufgaben, die Zusammensetzung und die Arbeitsweise
 des Gesundheitsrates fest.
-Art. 14
+Art. 13bis 3
+1
+
+Walliser Gesundheitsobservatorium
+
+Das
+Walliser
+Gesundheitsobservatorium
+wird
+beauftragt,
+gesundheitsrelevante Daten zu erfassen und auszuwerten. Es ist namentlich
+für die kantonalen und eidgenössischen statistischen Erhebungen im
+Gesundheitsbereich zuständig.
+2
+Es stellt die erfassten Informationen den Behörden, den Fachpersonen und
+der Öffentlichkeit zur Verfügung.
+3
+Das Gesundheitsobservatorium ist eine selbstständige öffentlich-rechtliche
+Anstalt.
+4
+Die berücksichtigten Ausgaben des Gesundheitsobservatoriums werden vom
+Kanton übernommen
+5
+Der Staatsrat legt überdies in einer Verordnung die Zusammensetzung des
+Observatoriums, seine Tätigkeiten, seine Geschäftsführung und seine
+Finanzierung sowie die Koordination mit dem zuständigen kantonalen Amt
+für Statistik fest.
+
+800.1
+-5Art. 14
 Beratende Organe
 1
 Der Staatsrat ernennt die beratenden Kommissionen namentlich in den
@@ -268,12 +306,9 @@ Gegenseitiger Respekt
 1
 Die Gesundheitsfachperson achtet darauf, dass die menschliche Würde und
 die individuellen Patientenrechte beachtet werden.
-
-800.1
--5Der Patient nimmt Rücksicht auf die Gesundheitsfachpersonen und die
-anderen Patienten.
 2
-
+Der Patient nimmt Rücksicht auf die Gesundheitsfachpersonen und die
+anderen Patienten.
 Art. 17
 Recht auf Behandlung
 1
@@ -297,7 +332,9 @@ wird.
 2
 Bei gleicher therapeutischer Heilwirkung wählt die Gesundheitsfachperson
 die wirtschaftlichste Behandlung.
-Art. 19
+
+800.1
+-6Art. 19
 Mitarbeit bei der Behandlung
 1
 Der Patient gibt der Gesundheitsfachperson vollständig und wahrheitsgetreue
@@ -331,9 +368,6 @@ Bei einer schwereren Gefährdung der öffentlichen Gesundheit müssen die
 Gesundheitsfachpersonen auf Anordnung des Kantonsarztes gewisse
 Aufgaben annehmen.
 
-800.1
--6-
-
 2. Kapitel:
 
 Aufgeklärte Wahl der Pflege
@@ -361,7 +395,9 @@ eingegangenen Risiken aufgeklärt hat.
 Im Notfall muss die Gesundheitsfachperson gemäss den objektiven
 Interessen des Patienten handeln und dessen vermuteten Willen
 berücksichtigen.
-Art. 23
+
+800.1
+-7Art. 23
 Recht auf Information
 1
 Der Patient hat ein Recht, auf einfache, für ihn verständliche und
@@ -395,9 +431,7 @@ seiner Stelle zu entscheiden hat, welche Pflege ihm zukommen soll.
 3
 Die Patientenverfügung kann vom Verfasser jederzeit ohne formale
 Ansprüche geändert oder aufgehoben werden.
-
-800.1
--7Art. 25
+Art. 25
 Wirkungen der Patientenverfügung
 1
 Hat der Patient eine Verfügung verfasst und befindet er sich in einer
@@ -422,7 +456,9 @@ Arzt einer Krankenanstalt oder -institution nach Rücksprache mit dem
 Patienten bzw. der Person, die an seiner Stelle zu entscheiden hat, sowie dem
 Pflegepersonal, für eine beschränkte Zeit Zwangsmassnahmen vorschreiben,
 die für die Betreuung des Patienten absolut notwendig sind, wenn:
-a) andere Massnahmen, die die persönliche Freiheit weniger einschränken,
+
+800.1
+-8a) andere Massnahmen, die die persönliche Freiheit weniger einschränken,
 nicht zum Erfolg führten oder es keine solchen gibt und
 b) das Verhalten des Patienten eine schwere Gefahr für seine Sicherheit oder
 Gesundheit oder diejenige von anderen Personen darstellt.
@@ -458,17 +494,14 @@ Jede Person, die Pflege erteilt, muss für jeden Patienten ein Dossier führen.
 Die Elemente des Dossiers müssen so lange aufbewahrt werden, als sie für
 die Gesundheit des Patienten oder seiner Familie von Interesse sind,
 mindestens aber zehn Jahre.
-
-800.1
--8Das Dossier kann in elektronischer Form geführt werden, sofern jede
+3
+Das Dossier kann in elektronischer Form geführt werden, sofern jede
 Hinzufügung, Streichung oder übrige Änderung sichtbar bleibt und man den
 Verfasser und das Datum identifizieren kann.
 4
 Der Staatsrat legt auf dem Verordnungsweg die Modalitäten der Führung des
 Dossiers fest und bezeichnet die Gesundheitsfachpersonen, die von dieser
 Verpflichtung ausgenommen sind, und unter welchen Voraussetzungen.
-3
-
 Art. 29
 Zugang zum Dossier des Patienten
 1
@@ -484,7 +517,9 @@ welche Dritte betreffen und dem Berufsgeheimnis unterstehen.
 Bedeutet die Einsichtnahme in das Dossier eine konkrete psychologische
 Gefährdung für den Patienten, muss die Gesundheitsfachperson verlangen,
 dass sie selbst oder der behandelnde Arzt bei der Einsichtnahme zugegen ist.
-Art. 30
+
+800.1
+-9Art. 30
 Dossiers bei Aufgabe der Tätigkeit
 1
 Die Gesundheitsfachperson, die ihre Tätigkeit aufgibt, teilt dies ihren
@@ -521,9 +556,7 @@ des vorliegenden Gesetzes vom Berufsgeheimnis entbunden werden.
 2
 Ausserdem sind die gesetzlichen Bestimmungen über die Auskunftspflicht
 und die Zeugnispflicht vorbehalten.
-
-800.1
--9Art. 33
+Art. 33
 Kommission für die Aufhebung des Berufsgeheimnisses
 1
 Das Departement bezeichnet in jedem Einzelfall eine Kommission, die auch
@@ -558,7 +591,9 @@ Strafund
 die
 Gesundheitsbehörden informieren, wenn sie feststellen, dass eine Person nicht
 eines natürlichen Todes gestorben ist oder wenn sie Gründe haben, dies zu
-vermuten.
+
+800.1
+- 10 vermuten.
 2
 Sie können ohne Einwilligung des Patienten und nachdem sie von der
 Kommission für die Aufhebung des Berufsgeheimnisses vom
@@ -596,9 +631,7 @@ Kontaktpflege nach aussen
 1
 Der Patient hat das Recht, in grösstmöglichem Masse Kontakte zur
 Aussenwelt zu pflegen. Dabei sind die Erfordernisse der jeweiligen
-
-800.1
-- 10 Behandlung sowie die Betriebsweise der Krankenanstalt zu berücksichtigen.
+Behandlung sowie die Betriebsweise der Krankenanstalt zu berücksichtigen.
 2
 Wird ein Kind in eine Krankenanstalt eingewiesen, hat es das Recht, ohne
 zeitliche Einschränkungen und in einer angemessenen Umgebung Kontakt zu
@@ -620,7 +653,9 @@ Krankenanstalt zurückbehalten werden.
 Wünscht ein Patient trotz gegenteiliger Meinung der Gesundheitsfachperson
 eine Krankenanstalt zu verlassen, können die Gesundheitsfachperson und die
 Krankenanstalt von ihm verlangen, dass er diesen Entscheid schriftlich
-bestätigt, nachdem er über die mit dem Verlassen der Anstalt eingegangenen
+
+800.1
+- 11 bestätigt, nachdem er über die mit dem Verlassen der Anstalt eingegangenen
 Risiken klar aufgeklärt wurde.
 3
 Vorbehalten bleiben die Bestimmungen über die fürsorgerische
@@ -653,9 +688,7 @@ Ziele
 Die Krankenanstalten und -institutionen verpflichten sich ebenso wie die
 Gesundheitsfachpersonen aktiv die bestmögliche Qualität der Pflege
 sicherzustellen und die Sicherheit der Patienten zu fördern.
-
-800.1
-- 11 Art. 41
+Art. 41
 System zur Meldung und zur Handhabung von Zwischenfällen
 Im Rahmen der Verpflichtung zur Patientensicherheit und zur Pflegequalität
 schaffen die Krankenanstalten des Kantons ein System zur Meldung und zur
@@ -680,7 +713,9 @@ einfachen und die schweren Zwischenfälle.
 Die einfachen Zwischenfälle umfassen jedes Ereignis, jede Tätigkeit, jedes
 Verhalten und jede Panne, die den Tod einer Person oder eine schwere oder
 dauerhafte Beeinträchtigung ihrer Gesundheit hätte verursachen können, die
-eine leichte oder vorübergehende Beeinträchtigung der Gesundheit oder
+
+800.1
+- 12 eine leichte oder vorübergehende Beeinträchtigung der Gesundheit oder
 andere Unannehmlichkeiten verursacht haben oder die die gute Erteilung der
 Pflege oder den angemessenen Betrieb einer medizinischen Dienststelle
 beeinträchtigt haben.
@@ -714,19 +749,8 @@ Verordnungsweg präzisiert.
 Unter Vorbehalt von Absatz 2 müssen die Mitglieder der KPSPQ und die
 verantwortlichen Organe der Pflegequalität über alle Informationen, die ihnen
 im Rahmen des Systems zur Meldung und zur Handhabung der
-
-800.1
-- 12 spitalmedizinischen
+spitalmedizinischen Zwischenfälle übermittelt werden, Stillschweigen
 bewahren.
-
-Zwischenfälle
-
-übermittelt
-
-werden,
-
-Stillschweigen
-
 Art. 46
 Befreiung vom Amts- und Berufsgeheimnis
 Die Mitarbeiter der Krankenanstalten sind vor der KPSPQ und vor dem
@@ -746,7 +770,9 @@ werden.
 Die KPSPQ kann Personen, die ein berechtigtes Interesse nachweisen,
 namentlich wissenschaftlicher Art, ermächtigen, die Datenbank abzufragen.
 Sie erlässt Weisungen zum Zugang zur Datenbank.
-Art. 48
+
+800.1
+- 13 Art. 48
 Ausdehnung des Systems
 1
 Auf Antrag der KPSPQ und nach Anhörung der betreffenden
@@ -787,9 +813,7 @@ Das Departement ist zuständig, die unabhängigen Informations- und
 Beratungsdienste bei der pränatalen Analyse zu bezeichnen; dabei
 vergewissert es sich, dass das Personal über die nötigen Kenntnisse auf
 diesem Gebiet verfügt.
-
-800.1
-- 13 Art. 51
+Art. 51
 Schwangerschaftsabbruch
 1
 Das Departement legt in Weisungen, die dem Staatsrat zur Genehmigung
@@ -821,7 +845,9 @@ Koordinatoren.
 3
 Das Departement bezeichnet die unabhängige Behörde, die zuständig ist,
 ausnahmsweise die Entnahme von regenerierbarem Gewebe oder
-regenerierbaren Zellen von minderjährigen oder urteilsunfähigen Personen zu
+
+800.1
+- 14 regenerierbaren Zellen von minderjährigen oder urteilsunfähigen Personen zu
 genehmigen. Es regelt das Verfahren.
 4
 Der Staat unterstützt Informationskampagnen zur Förderung von
@@ -853,9 +879,7 @@ gemäss Bundesrecht durchgeführt.
 2
 Die biomedizinische Forschung, bei der Personen einbezogen werden, muss
 folgende Bedingungen erfüllen:
-
-800.1
-- 14 a) der verantwortliche Forscher ist Mitglied eines medizinischen
+a) der verantwortliche Forscher ist Mitglied eines medizinischen
 Berufsstands und verfügt über die entsprechende Praxisbewilligung;
 b) die möglichen Gewinne der Forschung stehen in einem günstigen
 Verhältnis zu den vorhersehbaren Risiken für die Versuchspersonen;
@@ -875,7 +899,9 @@ Mitteilungsverfahren.
 Ausserdem gelten die Bestimmungen des Bundesrechts über klinische
 Versuche mit Arzneimitteln sinngemäss für jegliche biomedizinische
 Forschung.
-Art. 55
+
+800.1
+- 15 Art. 55
 Register der biomedizinischen Forschung am Menschen
 1
 Das Departement führt ein Register aller biomedizinischen Forschungen, die
@@ -912,9 +938,7 @@ Lehre
 1
 Ohne seine Einwilligung oder diejenige seines gesetzlichen Vertreters kann
 ein Patient nicht zur Mitwirkung an Lehrveranstaltungen herangezogen
-
-800.1
-- 15 werden. Der Patient kann die Zustimmung jederzeit und ohne
+werden. Der Patient kann die Zustimmung jederzeit und ohne
 Beeinträchtigung seiner Behandlung zurückziehen.
 2
 Wird von der Lehrveranstaltung eine Ton- oder eine Bildaufnahme gemacht,
@@ -935,9 +959,12 @@ einer übertragbaren Krankheit, die eine Gefahr für die öffentliche Gesundheit
 darstellt, muss der Arzt eine Todesfeststellung bescheinigen und allenfalls die
 zuständigen Behörden benachrichtigen, um die Bergung der Leiche
 durchzuführen.
-3
-Der Staatsrat erlässt auf dem Verordnungsweg die Modalitäten zur
+
+800.1
+- 16 Der Staatsrat erlässt auf dem Verordnungsweg die Modalitäten zur
 Feststellung des Todes.
+3
+
 Art. 59
 Autopsie
 1
@@ -973,9 +1000,6 @@ und die Verfahrensregeln fest.
 
 Gesundheitsfachpersonen
 
-800.1
-- 16 -
-
 1. Kapitel:
 
 Allgemeines
@@ -1005,7 +1029,9 @@ Gesundheitswesens ausgeschlossen ist.
 Die Werbung für alternative Behandlungsmethoden und Behandlungen, die
 das Wohlbefinden anstreben, muss objektiv sein, dem öffentlichen Bedürfnis
 entsprechen und darf weder irreführend noch aufdringlich sein. Es ist
-namentlich untersagt, Titel oder Qualifikationen zu verwenden, die zu
+
+800.1
+- 17 namentlich untersagt, Titel oder Qualifikationen zu verwenden, die zu
 Verwechslungen mit der Ausbildung einer Gesundheitsfachperson Anlass
 geben können.
 Art. 63
@@ -1035,9 +1061,8 @@ Bewilligung für übrige Gesundheitsberufe
 Wer auf eigene Verantwortung eine Tätigkeit ausüben will, die zu den
 übrigen Gesundheitsberufen gehört, benötigt eine Bewilligung des
 Departements.
-
-800.1
-- 17 Für die Ausübung eines anderen Gesundheitsberufs unter der Aufsicht und
+2
+Für die Ausübung eines anderen Gesundheitsberufs unter der Aufsicht und
 der Verantwortung einer Gesundheitsfachperson oder im Rahmen einer
 Krankenanstalt oder -institution braucht es keine Bewilligung. Die
 Gesundheitsfachperson, die Krankenanstalt oder -institution, die einen
@@ -1050,8 +1075,6 @@ der Staatsrat aber die Ausübung eines übrigen Gesundheitsberufs unter der
 Aufsicht und der Verantwortung einer Gesundheitsfachperson oder im
 Rahmen einer Krankenanstalt oder -institution dennoch einer Bewilligung
 gemäss Bedingungen von Artikel 67 unterstellen.
-2
-
 Art. 66
 
 Bedingungen für das Ausstellen einer Bewilligung für
@@ -1066,7 +1089,9 @@ Gesundheitsberufe
 1
 Das Departement erteilt der selbstständigen Gesundheitsfachperson eine
 Bewilligung, wenn sie:
-a) das erforderliche Diplom oder den erforderlichen Titel besitzt;
+
+800.1
+- 18 a) das erforderliche Diplom oder den erforderlichen Titel besitzt;
 b) die nötige praktische Erfahrung aufweist;
 c) frei ist von psychischen und physischen Beschwerden, die mit der
 Ausübung der betreffenden Tätigkeit unvereinbar sind;
@@ -1092,9 +1117,7 @@ seinen Beruf für die Patienten sicher auszuüben.
 Das Departement kann verlangen, dass von einem Vertrauensarzt, der vom
 Departement bezeichnet wurde, eine Expertise durchgeführt wird, um die
 physische oder psychische Eignung zur Berufsausübung zu beurteilen.
-
-800.1
-- 18 Art. 69
+Art. 69
 Vertretung
 1
 Eine Person, die eine Bewilligung zur Ausübung eines Gesundheitsberufs
@@ -1125,9 +1148,12 @@ nicht mehr erfüllt sind.
 2
 Vorbehalten bleiben die strafrechtlichen Bestimmungen des vorliegenden
 Gesetzes über den Entzug oder die Einschränkung der Bewilligung.
-3
-Das Departement ist zuständig, allfällige vorsorgliche Massnahmen
+
+800.1
+- 19 Das Departement ist zuständig, allfällige vorsorgliche Massnahmen
 anzuordnen.
+3
+
 Art. 72
 Register der Bewilligungen
 1
@@ -1155,9 +1181,7 @@ Schutz der Titel
 Eine Gesundheitsfachperson darf nur einen Titel tragen oder sich auf eine
 besondere Ausbildung berufen, wenn sie über den entsprechenden Titel
 verfügt oder wenn die fragliche Ausbildung vom Departement auf
-
-800.1
-- 19 Vormeinung der Aufsichtskommission der Gesundheitsberufe anerkannt
+Vormeinung der Aufsichtskommission der Gesundheitsberufe anerkannt
 wurde.
 Art. 75
 Ort der Berufsausübung
@@ -1185,7 +1209,9 @@ Fällt eine zu erbringende Leistung nicht in ihren Kompetenzbereich, hat die
 Gesundheitsfachperson eine andere hierfür zuständige Gesundheitsfachperson
 zu Rate zu ziehen oder den Patienten an eine kompetente Fachperson
 weiterzuleiten.
-Art. 77
+
+800.1
+- 20 Art. 77
 Unlautere Vereinbarungen
 Es ist den Gesundheitsfachpersonen untersagt, Vereinbarungen namentlich
 finanzieller Art zu treffen, die den Interessen des Patienten oder der
@@ -1215,9 +1241,8 @@ Sanitätsnotrufzentrale,
 des
 Gesundheitsnetzes Wallis und der Dienststelle für Gesundheitswesen
 zusammen.
-
-800.1
-- 20 Die Kommission richtet die nötigen Weisungen und Richtlinien an die
+2
+Die Kommission richtet die nötigen Weisungen und Richtlinien an die
 Partner, damit der Bereitschaftsdienst optimal funktioniert.
 3
 Bei Pannen unterbreitet sie dem Staatsrat Anträge für Korrekturmassnahmen
@@ -1228,8 +1253,6 @@ vorübergehend oder dauernd subventionieren. Im Rahmen seiner finanziellen
 Kompetenzen und des Budgets präzisiert der Staatsrat in einer Verordnung
 sowohl den Satz als auch die Bedingungen und Modalitäten dieser
 Subventionen.
-2
-
 Art. 80
 Werbung für Gesundheitsfachpersonen
 1
@@ -1249,6 +1272,9 @@ müssen persönlich oder über ihren Arbeitgeber durch eine berufliche
 Haftpflichtversicherung gedeckt sein; diese muss eine Deckung bieten, die der
 Art und dem Ausmass der mit ihrer Tätigkeit verbundenen Risiken
 angemessen ist.
+
+800.1
+- 21 -
 
 4. Kapitel:
 
@@ -1278,9 +1304,7 @@ Staatsrat über die Liste der dem vorliegenden Gesetz unterstellten Berufe
 betraut.
 2
 Diese Kommission ist insbesondere zuständig für Beschwerden bezüglich:
-
-800.1
-- 21 a) beruflicher Verfehlungen einer Person, die einen Beruf des
+a) beruflicher Verfehlungen einer Person, die einen Beruf des
 Gesundheitswesens ausübt, namentlich Verhaltensweisen, die die
 physische oder psychische Integrität eines Patienten gefährden könnten
 oder bereits verletzt haben;
@@ -1314,13 +1338,17 @@ Gegenstand und Definition
 Dieser Titel regelt die Betriebsbewilligungen der Krankenanstalten und
 -institutionen, um die Erhaltung der öffentlichen Gesundheit und den Schutz
 der Patienten zu gewährleisten.
-2
-Die öffentlichen oder privaten Krankenanstalten und -institutionen im Sinne
+
+800.1
+- 22 Die öffentlichen oder privaten Krankenanstalten und -institutionen im Sinne
 des vorliegenden Gesetzes bezwecken die Förderung, die Verbesserung, die
 Erhaltung oder die Wiederherstellung der Gesundheit. Ihre Leistungen werden
 namentlich in den Bereichen der Prävention, der Diagnose, der Unterstützung
-und der Pflege, der Behandlung, der Rehabilitierung sowie des Transports, der
-Unterbringung und der Betreuung der Patienten erbracht.
+und der kurativen und palliativen Pflege, der Behandlung, der Rehabilitation
+sowie des Transports, der Unterbringung und der Betreuung der Patienten
+erbracht.3
+2
+
 Art. 85
 Kategorien
 1
@@ -1339,9 +1367,7 @@ Institutionen.
 2
 Der Staatsrat kann weitere Kategorien von Krankenanstalten und
 -institutionen bezeichnen, namentlich Einrichtungen auf einer Zwischenstufe
-
-800.1
-- 22 zwischen den im vorangehenden Absatz angeführten Kategorien,
+zwischen den im vorangehenden Absatz angeführten Kategorien,
 Forschungsinstitute sowie spezifische Anstalten und Institutionen, deren
 Schaffung oder Betrieb durch bundesgesetzliche Bestimmungen
 vorgeschrieben wird, insbesondere durch die Bestimmungen des
@@ -1355,7 +1381,7 @@ Bewilligung
 Art. 86
 Bewilligungspflicht
 Die Schaffung, die Erweiterung, der Umbau sowie der Betrieb einer
-Krankenanstalt oder institution auf dem Gebiete des Kantons unterliegen der
+Krankenanstalt oder institution auf dem Gebiete des Kantons unterliegen der
 Bewilligung durch das Departement.
 Art. 87
 Bedingungen für die Erteilung der Bewilligung
@@ -1371,10 +1397,13 @@ Ziele verfügen;
 d) über die notwendige Ausrüstung verfügen;
 e) über geeignete Räumlichkeiten verfügen, die den hygienischen
 Anforderungen genügen und die Sicherheit der Patienten gewährleisten.
+
+800.1
+- 23 Der Staatsrat kann auf dem Verordnungsweg für jede Kategorie von
+Krankenanstalten und institutionen detaillierte Bedingungen für die Erteilung
+der Bewilligung festsetzen.
 2
-Der Staatsrat kann auf dem Verordnungsweg für jede Kategorie von
-Krankenanstalten und institutionen detaillierte Bedingungen für die
-Erteilung der Bewilligung festsetzen.
+
 Art. 88
 Dauer der Bewilligung
 1
@@ -1397,12 +1426,23 @@ oder bezüglich der Qualität der angebotenen Leistungen feststellt.
 Der Entzug oder die Einschränkung von Bewilligungen werden
 veröffentlicht.
 
-800.1
-- 23 Art. 90
+3. Kapitel Verpflichtungen der Krankenanstalten und
+-institutionen
+Art. 90 3
+
 Meldepflicht
+
+1
+
 Ändern sich die Verhältnisse bezüglich der Bedingungen, die zur Erteilung
 der Bewilligung geführt haben, ist diese Änderung unverzüglich dem
 Departement mitzuteilen.
+2
+Jeder schwere Zwischenfall im Zusammenhang mit einer Behandlung oder
+den Patientenrechten muss unverzüglich dem Departement, gemeldet werden,
+welches diesen der Aufsichtskommission der Gesundheitsberufe oder der
+kantonalen Kommission für die Patientensicherheit und die Pflegequalität zur
+Vormeinung unterbreitet.
 Art. 91
 Aufsicht und Inspektion
 Das Departement kann in den Krankenanstalten und -institutionen
@@ -1410,6 +1450,41 @@ Inspektionen durchführen. Dabei wird geprüft, ob die für die Erteilung der
 Bewilligung erforderlichen Bedingungen eingehalten werden. Für diese
 Aufgabe können Sachverständige oder private Organisationen und
 Institutionen herangezogen werden.
+Art. 91bis 3
+1
+
+Sicherheits- und Qualitätsstandards
+
+Die Krankenanstalten und -institutionen müssen die Sicherheits- und
+Qualitätsstandards einhalten, die national und international wissenschaftlich
+anerkannt sind, insbesondere was die jährlichen Fallzahlen anbelangt
+(kritische Menge).
+
+800.1
+- 24 Das Spital ist verpflichtet, einen Patienten in eine andere Anstalt in der
+Schweiz verlegen zu lassen, wenn eine Behandlung gemäss den Standards aus
+Absatz 1 des vorliegenden Artikels nicht gewährleistet werden kann.
+2
+
+Art. 91ter 3
+
+Qualitätssicherung
+
+1
+
+Die Krankenanstalten und -institutionen müssen über eine Qualitätssicherung
+verfügen.
+2
+Das Departement bestimmt den Inhalt der Qualitätssicherung für jede
+Krankenanstalt oder-institution unter Berücksichtigung der ausgeübten
+Tätigkeit.
+Art. 91quater 3
+Orientierung der Öffentlichkeit
+Die Spitäler veröffentlichen:
+a) die Daten in Bezug auf die Qualitätsindikatoren;
+b) die Liste seiner Chefärzte und Kaderärzte mit Angabe ihres Titels und
+Fachgebiets;
+c) die genehmigten Spitaltarife.
 Art. 92
 Werbung
 Die Bestimmungen von Artikel 80 des vorliegenden Gesetzes über die
@@ -1446,16 +1521,16 @@ Programme zur Förderung der Gesundheit und zur Verhütung von
 Krankheiten und Unfällen im Sinne des vorliegenden Gesetzes haben die
 Erarbeitung und die Verwirklichung von Massnahmen, namentlich in den
 nachstehend aufgeführten Bereichen, zum Inhalt:
-a) Information und Erziehung der Bevölkerung in Bezug auf
+
+800.1
+- 25 a) Information und Erziehung der Bevölkerung in Bezug auf
 Gesundheitsprobleme und Mittel zu deren Verhütung;
 b) frühzeitige Erkennung von Gesundheitsproblemen;
 c) präventive oder frühzeitige Behandlung von Gesundheitsproblemen;
 d) Unterstützung und Beratung der direkt betroffenen Personen, namentlich
 der Eltern;
 e) epidemiologische Forschung;
-
-800.1
-- 24 f) Aus- und Weiterbildung der Gesundheitsfachpersonen und anderer
+f) Aus- und Weiterbildung der Gesundheitsfachpersonen und anderer
 Personen, die sich mit der Förderung der Gesundheit und der Verhütung
 von Krankheiten und Unfällen befassen.
 2
@@ -1500,19 +1575,20 @@ Bereichen als erforderlich erachteten Massnahmen vorschlagen.
 Die Kommission für Gesundheitsförderung setzt sich aus Vertretern der
 verschiedenen Partner in diesen Bereichen zusammen. Der Staatsrat regelt die
 Aufgaben, die Zusammensetzung und die Arbeitsweise dieser Kommission.
-Art. 97
+
+800.1
+- 26 Art. 97
 Finanzierung
 1
 Auf Vormeinung der Kommission für Gesundheitsförderung subventioniert
 das Departement Programme zur Gesundheitsförderung und Verhütung von
 Krankheiten und Unfällen für die Bevölkerung und für bestimmte
-Bevölkerungskategorien, die von den Krankenanstalten und institutionen
-oder Berufsverbänden durchgeführt werden, die die Voraussetzungen für die
+Bevölkerungskategorien, die von den Krankenanstalten und institutionen oder
+Berufsverbänden durchgeführt werden, die die Voraussetzungen für die
 Subventionierungen erfüllen; diese werden vom Staatsrat auf dem
 Verordnungsweg festgesetzt.
-
-800.1
-- 25 Das Departement kann Pilotprojekte zur Nachdiplom-Ausbildung von
+2
+Das Departement kann Pilotprojekte zur Nachdiplom-Ausbildung von
 Hausärzten im Kanton subventionieren.
 3
 Neben den Mitteln, die jährlich auf Rechnung des Departements vom
@@ -1529,8 +1605,13 @@ zur
 Gesundheitsförderung und Verhütung von Krankheiten und Unfällen, die von
 der Kommission für Gesundheitsförderung als Prioritäten für die öffentliche
 Gesundheit betrachtet werden.
-2
-
+4
+Die anerkannten Ausgaben der ambulanten Versorgung im Suchtbereich
+werden von der öffentlichen Hand subventioniert und zu 70 Prozent zulasten
+des Kantons und 30 Prozent zulasten der Gemeinden aufgeteilt. Der Anteil der
+Gemeinden wird anhand des Gesetzes über die Harmonisierung der
+Finanzierung der Sozialsysteme sowie der Systeme für die soziale und
+berufliche Eingliederung vom 8. April 2004 aufgeteilt.4
 Art. 98
 
 Kantonaler Fonds für Gesundheitsförderung und Verhütung von
@@ -1560,7 +1641,9 @@ auf die Welt zu kommen und aufzuwachsen.
 Diese Massnahmen umfassen insbesondere die Unterstützung und Beratung
 der künftigen Eltern und der Familien, die Vornahme der notwendigen
 Kontrolluntersuchungen und die Verhütung jeglicher Form von
-Misshandlung.
+
+800.1
+- 27 Misshandlung.
 Art. 101 Sexuelle und reproduktive Gesundheit
 1
 Der Staat unterstützt Massnahmen zur Sexualinformation und -erziehung und
@@ -1574,9 +1657,8 @@ Art. 102 2 Schulärztliche Tätigkeit und Schulzahnpflege
 Die schulärztlichen Massnahmen umfassen insbesondere die Überwachung
 des Gesundheitszustandes der Schülerinnen und Schüler in den öffentlichen
 und privaten Schulen.
-
-800.1
-- 26 Die schulärztlichen Massnahmen werden durch die Schulärzte, die
+2
+Die schulärztlichen Massnahmen werden durch die Schulärzte, die
 Schulkrankenschwestern und die übrigen vom Staatsrat bezeichneten
 Gesundheitsfachpersonen in Zusammenarbeit mit dem Lehrkörper und den
 Eltern vollzogen.
@@ -1590,8 +1672,6 @@ Der Staatsrat regelt auf dem Verordnungsweg die Organisation der
 Schulzahnpflege, die diesbezüglichen präventiven und therapeutischen
 Massnahmen, die vom Staat oder den Gemeinden übernommenen Leistungen
 sowie die Bedingungen dieser Übernahmen.
-2
-
 Art. 103 Psychische Gesundheit
 1
 Der Staat unterstützt Programme:
@@ -1619,7 +1699,9 @@ Jugendliche.
 Der Staatsrat regelt die Aufgaben und die Organisation der Institutionen, die
 mit der Erarbeitung und der Verwirklichung dieser Programme betraut
 werden, und übernimmt die entsprechende Koordination.
-Art. 105
+
+800.1
+- 28 Art. 105
 
 Verhütung
 von
@@ -1639,9 +1721,7 @@ er vorschreibt.
 Der Staatsrat regelt die Aufgaben und die Organisation der Institutionen, die
 mit der Verhütung übertragbarer Krankheiten und Infektionskrankheiten
 betraut werden.
-
-800.1
-- 27 Art. 106 Verhütung von Krankheiten mit stark zunehmender Verbreitung
+Art. 106 Verhütung von Krankheiten mit stark zunehmender Verbreitung
 Der Staat unterstützt Programme zur Verhütung von Krankheiten mit einer
 stark zunehmenden Verbreitung. Dabei werden insbesondere Informationsund Erziehungsmassnahmen gefördert.
 Art. 107 Unfallverhütung
@@ -1678,7 +1758,9 @@ Personal erfordern.
 Art. 110 Ausnahmen
 Der Staatsrat kann Ausnahmen vorsehen, um besondere Situationen zu
 berücksichtigen, wie:
-a) Zimmer in Alters- und Pflegeheimen;
+
+800.1
+- 29 a) Zimmer in Alters- und Pflegeheimen;
 b) in Zimmern von Hotels und Beherbergungsstätten;
 c) Gefängniszellen.
 Art. 111 Tabakwerbung
@@ -1690,9 +1772,7 @@ Art. 112 Sanktionen
 Jede Widerhandlung gegen Artikel 109 bis 111 des vorliegenden Gesetzes,
 namentlich von Verantwortlichen für den Betrieb von öffentlichen Räumen
 nach den Artikeln 109 und 111, kann mit Busse bis zu 20'000 Franken bestraft
-
-800.1
-- 28 werden.
+werden.
 2
 Unabhängig von den in Absatz 1 vorgesehenen Strafen kann der Staatsrat
 alle zur Beseitigung eines rechtswidrigen Zustandes geeigneten Massnahmen
@@ -1731,7 +1811,9 @@ der Kanton zuständig ist.
 Die Voraussetzungen für die Erteilung der Bewilligung und die
 Anforderungen an die Fabrikation werden in der Bundesgesetzgebung
 geregelt.
-Art. 116 Bewilligung zur Vermarktung
+
+800.1
+- 30 Art. 116 Bewilligung zur Vermarktung
 1
 Für die Vermarktung von Medikamenten bedarf es einer Bewilligung des
 Instituts; die in der Bundesgesetzgebung vorgesehenen Ausnahmen bleiben
@@ -1748,9 +1830,7 @@ Das Departement kann die Fabrikation und/oder die Vermarktung von
 Medikamenten, die nach einer Magistralrezeptur, einer offizinalen
 Zubereitung oder nach eigener Formel, hergestellt werden, untersagen, wenn
 sie ungeeignet sind oder eine Gefahr für die Gesundheit darstellen.
-
-800.1
-- 29 Art. 117 Verschreibung von Arzneimitteln und Medizinprodukten
+Art. 117 Verschreibung von Arzneimitteln und Medizinprodukten
 1
 Die Verschreibung von Arzneimitteln ist, im Rahmen ihrer jeweiligen
 Kompetenzen, den Ärzten, Zahnärzten, Chiropraktikern und Tierärzten
@@ -1788,12 +1868,15 @@ Art. 120 Detailhandelsbewilligung
 1
 Der Detailhandel mit Arzneimitteln und Medizinprodukten bedarf einer
 Bewilligung durch das Departement.
-2
-Diese Bewilligung wird nur erteilt, wenn der Gesuchsteller über die
+
+800.1
+- 31 Diese Bewilligung wird nur erteilt, wenn der Gesuchsteller über die
 erforderlichen Titel, Qualifikationen und Kenntnisse sowie über angemessene
 Räumlichkeiten und Einrichtungen verfügt.
 3
 Der Staatsrat regelt auf dem Verordnungswege die Anforderungen.
+2
+
 Art. 121 Werbung
 Werbung für Arzneimittel und Medizinprodukte ist im Rahmen der
 entsprechenden Bundesgesetzgebung zulässig.
@@ -1804,9 +1887,7 @@ Die Einrichtungen, die Blut und Blutprodukte aufbewahren wollen, müssen
 2
 Der Staatsrat legt die Voraussetzungen für die Bewilligung und das
 Bewilligungsverfahren fest.
-
-800.1
-- 30 Art. 123 Aufsicht und Inspektion
+Art. 123 Aufsicht und Inspektion
 1
 Das Departement vergewissert sich über den Kantonsapotheker, dass die
 Bedingungen für die Bewilligungen, die im Rahmen der kantonalen
@@ -1846,7 +1927,9 @@ der Bundesgesetzgebung aufgeführten übertragbaren Krankheiten. Diese
 Aufgaben umfassen namentlich:
 a) die Koordination zwischen dem Bund, den Kantonen und den beteiligten
 Organen auf Kantons- und Gemeindeebene;
-b) die Anordnung bestimmter Massnahmen, insbesondere:
+
+800.1
+- 32 b) die Anordnung bestimmter Massnahmen, insbesondere:
 - epidemiologische Untersuchungen und medizinische Aufsicht;
 - Isolierung bzw. Verlegung von kranken Personen in Krankenanstalten;
 - betroffene Personen unter Quarantäne zu stellen;
@@ -1862,9 +1945,7 @@ Anwendung der Bundesgesetzgebung über die Bekämpfung von
 übertragbaren Krankheiten, namentlich die Kompetenzen des Kantonsarztes,
 der Dienststelle für Gesundheitswesen, der Gemeinden, der Bezirksärzte und
 der Krankenanstalten.
-
-800.1
-- 31 Art. 126 Koordinationskommission
+Art. 126 Koordinationskommission
 1
 Der Staatsrat ernennt eine Koordinationskommission für die Bekämpfung
 von übertragbaren Krankheiten.
@@ -1900,7 +1981,9 @@ Polizei und der Aufsicht der Gemeindebehörden.
 2
 Um die öffentliche Gesundheit zu schützen, namentlich um die Verbreitung
 von übertragbaren Krankheiten zu verhindern, übt das Departement die
-Aufsicht aus über die Friedhöfe und die übrigen Begräbnisstätten in Bezug auf
+
+800.1
+- 33 Aufsicht aus über die Friedhöfe und die übrigen Begräbnisstätten in Bezug auf
 die Erd- und Feuerbestattung, den Leichentransport sowie die Eingriffe an
 Leichen.
 3
@@ -1920,9 +2003,7 @@ Art. 130 Behörden
 1
 Das Departement erfüllt die in der Bundesgesetzgebung vorgesehenen
 Aufgaben betreffend die Herstellung, die Dispensierung, den Ankauf und den
-
-800.1
-- 32 Gebrauch von Betäubungsmitteln. Es führt die notwendigen Kontrollen durch
+Gebrauch von Betäubungsmitteln. Es führt die notwendigen Kontrollen durch
 und erteilt die Bewilligungen.
 2
 Der Staatsrat regelt auf dem Verordnungsweg die Einzelheiten betreffend die
@@ -1966,7 +2047,9 @@ Art. 133 Disziplinarmassnahmen
 Bei Verletzung der Berufspflichten und der Bestimmungen des vorliegenden
 Gesetzes kann das Departement gegenüber Gesundheitsfachpersonen und
 Verantwortlichen von Krankenanstalten und -institutionen folgende
-Disziplinarmassnahmen aussprechen:
+
+800.1
+- 34 Disziplinarmassnahmen aussprechen:
 a) Verwarnung;
 b) Verweis;
 c) Busse bis zu 20'000 Franken;
@@ -1982,17 +2065,14 @@ Eine Busse kann neben dem Berufsausübungsverbot ausgesprochen werden.
 Während des Disziplinarverfahrens kann das Departement die
 Berufsausübungsbewilligung einschränken, sie mit Auflagen versehen oder
 entziehen.
-
-800.1
-- 33 Die vorgesehenen Strafen können mit der Aufforderung verbunden werden,
+4
+Die vorgesehenen Strafen können mit der Aufforderung verbunden werden,
 eine Zusatzausbildung zu absolvieren oder die Wiederherstellung der
 Übereinstimmung mit den Bedingungen der Berufsausübung oder des
 Betriebs zu veranlassen.
 5
 Bei Verletzung von Berufspflichten entscheidet das Departement auf
 Vormeinung der Aufsichtskommission der Gesundheitsberufe.
-4
-
 Art. 134 Weitere Verwaltungsmassnahmen
 1
 Unabhängig von den im vorliegenden Gesetz vorgesehenen
@@ -2026,7 +2106,9 @@ a) behauptet, über ein Diplom oder einen Nachdiplom-Titel zu verfügen,
 obwohl er es oder ihn nicht rechtmässig erhalten hat;
 b) eine Bezeichnung benützt und fälschlicherweise glauben macht, dass er
 eine universitäre Ausbildung oder eine Nachdiplomausbildung beendet
-hat;
+
+800.1
+- 35 hat;
 c) ohne die entsprechende Bewilligung einen Beruf des Gesundheitswesens
 ausübt;
 d) gegen die Bestimmungen des vorliegenden Gesetzes und seiner
@@ -2048,12 +2130,10 @@ Art. 137 Zuständigkeit und Verfahren
 Das Departement ist für geringfügige Übertretungen, die mit einer Busse
 geahndet werden können, zuständig. Die Bestimmungen über das
 Verwaltungsstrafverfahren sind anwendbar.
-
-800.1
-- 34 Der ordentliche Strafrichter ist für die mit Busse und/oder Haft bedrohten
+2
+Der ordentliche Strafrichter ist für die mit Busse und/oder Haft bedrohten
 Übertretungen zuständig. Die Bestimmungen der Strafprozessordnung sind
 anwendbar.
-2
 
 12. Titel:
 
@@ -2078,7 +2158,10 @@ So angenommen in zweiter Lesung im Grossen Rat in Sitten, den 14. Februar
 2008.
 Der Präsident des Grossen Rates: Georges Mariétan
 Der Chef des Parlamentsdienstes: Claude Bumann
-Titel und Änderungen
+
+800.1
+- 36 Titel und Änderungen
+Gesundheitsgesetz vom 14. Februar 2008
 1
 
 Fassung gemäss Art. 10 des Dekrets über die
@@ -2090,19 +2173,41 @@ die zweite Etappe der Neugestaltung des
 Finanzausgleichs und der Aufgabenteilung
 zwischen Bund, Kanton und Gemeinden vom
 15.09.2011
+3
+Fassung gemäss Gesetz über die
+Krankenanstalten und -institutionen (GKAI)
+vom 13. März 2014, Art. 50
+4
+Änderung vom 16. Dezember 2014 (Dekret
+über die Anwendung der Bestimmungen über
+die Ausgaben- und Schuldenbremse im
+Rahmen des Budgets 2015, Ziff. 6)
 
 Powered by TCPDF (www.tcpdf.org)
 
 Veröffentlichung
+
+Inkrafftreten
+
 GS/VS, 2009, 2 und
 363
 GS/VS 2010, 190
 
-Inkrafftreten
-1.07.2009
+01.07.2009
 
-BO Nr. 38/2011
+Abl. Nr. 38/2011
 
-1.01.2012
+01.01.2012
 
-1.01.2011
+Abl. Nr. 15/2014;
+Abl. Nr. 39/2014
+
+01.01.2015
+
+Abl. Nr. 4/2015;
+Abl. Nr. 18/2015;
+Abl. Nr. 50/2015
+
+01.01.2015
+
+01.01.2011
