@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "705.100"
 title: "Bauverordnung"
 lang: "de"
-version: "2004-06-01"
-source: "https://www.lexfind.ch/tolv/97141/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/97143/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19110"
 format: "pdf"
 ---
@@ -72,8 +72,13 @@ Der Staatsrat führt es nach und ergänzt es, sofern dies notwendig ist.
 
 705.100
 -2Art. 5
+
+2
+
 Ausnützungsziffer
+
 1
+
 Die Ausnützungsziffer (AZ) ist die Verhältniszahl der Bruttogeschossfläche
 (die gesamte anrechenbare Bruttogeschossfläche) und der Landfläche
 (beanspruchte Fläche des Baugrundstückes).
@@ -87,7 +92,11 @@ Geschossflächen
 einschliesslich
 der
 Mauerund
-Wandquerschnitte.
+Wandquerschnitte. Für Gebäude der Hotellerie sind die Räume, die nicht den
+gewerblichen Grundtätigkeiten der Hotellerie dienen (insbesondere Räume für
+Sport, Gesundheit und Wellness sowie Kongresssäle und Räume für kulturelle
+Angebote), bei der Berechnung der anrechenbaren Bruttogeschossfläche nicht
+zu berücksichtigen.2
 3
 Die anrechenbare Landfläche ist gleich der Fläche der von der Baueingabe
 erfassten baulich noch nicht ausgenützten Grundstücke oder Grundstückteile
@@ -129,12 +138,12 @@ Art. 8 1
 Register - Verzeichnis
 Die Gemeinde führt durch einen Registerhalter oder einen Gemeinderat
 ernannten Beauftragten:
-1. Ein Register, welches enthält:
-a) das Verzeichnis der beanspruchten Landflächen in der Bauzone;
-b) das Verzeichnis der Nutzungsübertragungen in der Bauzone.
 
 705.100
--3Dieses Register ist regelmässig nachzuführen und nötigenfalls durch einen
+-31. Ein Register, welches enthält:
+a) das Verzeichnis der beanspruchten Landflächen in der Bauzone;
+b) das Verzeichnis der Nutzungsübertragungen in der Bauzone.
+Dieses Register ist regelmässig nachzuführen und nötigenfalls durch einen
 Situationsplan zu ergänzen. Es ist öffentlich und kann von jedem
 Interessierten eingesehen werden.
 2. Ein Verzeichnis, welches alle durch den Gemeinderat und die Kantonale
@@ -188,13 +197,14 @@ die in Artikel 18 des Baugesetzes vorgesehenen Inventare erstellen.
 Die Inventare und dazugehörigen Vorschriften werden während 30 Tagen
 öffentlich aufgelegt. Die Bekanntmachung erfolgt durch Veröffentlichung im
 Amtsblatt und in der Standortgemeinde gemäss Ortsgebrauch.
-3
-Die Einsprachen sind begründet und schriftlich innert 30 Tagen nach
-Veröffentlichung im Amtsblatt an den Gemeinderat zu richten. Zur
-Einsprache berechtigt sind Personen gemäss Artikel 40 des Baugesetzes.
 
 705.100
--4Art. 13
+-4Die Einsprachen sind begründet und schriftlich innert 30 Tagen nach
+Veröffentlichung im Amtsblatt an den Gemeinderat zu richten. Zur
+Einsprache berechtigt sind Personen gemäss Artikel 40 des Baugesetzes.
+3
+
+Art. 13
 Wirkung der öffentlichen Auflage
 Vom Zeitpunkt der öffentlichen Auflage der Inventare bis zum Eintritt der
 Rechtskraft des Genehmigungsentscheides darf am Zustand der im Inventar
@@ -239,10 +249,9 @@ Objekte, deren Schutz noch nicht geregelt ist, können im
 Baubewilligungsverfahren besonderen Nebenbestimmungen unterstellt
 werden.
 Art. 18 1
+1
 
 Vernehmlassung bei den kantonalen Dienststellen
-
-1
 
 Bildet ein Bauvorhaben Gegenstand eines Inventars des Bundes oder des
 Kantons, so überweist die Gemeinde die Bauakten an das kantonale
@@ -253,19 +262,15 @@ Bodenveränderungen bewirken oder spätere Grabungen verunmöglichen,
 jener Dienststelle zur Stellungnahme zu unterbreiten, welche mit der
 archäologischen Forschung beauftragt ist.
 
-3. Kapitel:
-
-Baubewilligungsverfahren
-
 705.100
 -5-
 
+3. Kapitel:
 1. Abschnitt:
-Art. 19
+Art. 19 1
 1
 
-1
-
+Baubewilligungsverfahren
 Besondere Voraussetzungen des Bauens
 
 Bewilligungspflichtige Bauvorhaben
@@ -317,11 +322,12 @@ m) die Beseitigung der natürlichen Pflanzendecke für den Bau oder die
 Korrektur von Skipisten, ausgenommen die Behebung einzelner örtlich
 begrenzter Gefahrenstellen auf einer Fläche von höchstens 500 m2
 ausserhalb geschützter Gebiete;
-n) Reklameeinrichtungen;
-o) Hecken und Pflanzungen am Strassenrand gemäss dem Strassengesetz.
 
 705.100
--6Ferner ist eine Baubewilligung erforderlich für:
+-6n) Reklameeinrichtungen;
+o) Hecken und Pflanzungen am Strassenrand gemäss dem Strassengesetz.
+2
+Ferner ist eine Baubewilligung erforderlich für:
 a) das Aufstellen von mobilen Wohnwagen, Zelten und dergleichen
 ausserhalb eines bewilligten Campingplatzes;
 b) innerhalb der Bauzonen Terrainveränderungen (Auffüllungen und
@@ -342,8 +348,6 @@ Automobilsport, Karting, Motocross, Trial usw.) merklich zu verändern.
 3
 Vorbehalten bleiben die strengeren Vorschriften für die in Inventaren näher
 bezeichneten besonders schutzwürdigen Objekte.
-2
-
 Art. 20 1 Bewilligungsfreie Bauten und Anlagen
 Unter Vorbehalt strengerer kommunaler Bestimmungen bedürfen nach der
 Verordnung keiner Bewilligung:
@@ -370,11 +374,10 @@ Art. 21
 1
 Einer Baubewilligung bedarf jede wesentliche Änderung der in Artikel 19
 genannten Bauten und Anlagen.
-2
-Als wesentliche Änderung gilt insbesondere:
 
 705.100
--7a) die äussere Umgestaltung, wie die Änderung von Fassaden, Änderungen
+-7Als wesentliche Änderung gilt insbesondere:
+a) die äussere Umgestaltung, wie die Änderung von Fassaden, Änderungen
 der Fassadenfarbe sowie die Verwendung neuer Materialien bei
 Renovationsbauten;
 b) die Änderung der Zweckbestimmung von Bauten und Anlagen, wenn
@@ -383,6 +386,8 @@ die Baulinienabstände relevant ist oder zu einer wesentlichen
 Mehrbelastung der Erschliessungsanlagen führt;
 c) die Änderung an Gebäuden oder Gebäudeteilen, die klassiert oder
 inventarisiert sind.
+2
+
 Art. 22 1
 
 Zuständigkeit des Bundes
@@ -431,10 +436,10 @@ c) die im Verfahren nach dem Bodenverbesserungsgesetz vorgesehenen
 Massnahmen;
 d) Bauten und Anlagen, die im Plangenehmigungsverfahren nach dem
 kantonalen Gesetz über die Nutzbarmachung der Wasserkräfte bewilligt
-werden;
 
 705.100
--8e) die in den Plänen nach der Gesetzgebung über die Wasserläufe
+-8werden;
+e) die in den Plänen nach der Gesetzgebung über die Wasserläufe
 festgesetzten wasserbaulichen Bauten und Anlagen;
 f) die nicht bundesrechtlich konzessionierten Luftseilbahnen mit
 Personenbeförderung und die Skilifte;
@@ -1419,6 +1424,8 @@ Bauverordnung vom 2. Oktober 1996
 58bis; n.W.: Art. 8, 12, 18 bis 20, 22 bis 14, 26
 bis 29, 31 bis 37, 39 bis 46, 48, 50 bis 53, 55
 bis 64
+2
+Änderung vom 20. August 2014
 a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut
 
 Veröffentlichung
@@ -1428,6 +1435,10 @@ Abl. Nr. 26/2004
 Inkrafftreten
 1.1.1997
 1.6.2004
+
+Abl. Nr. 51/2014
+
+01.01.2015
 
 705.100
 - 24 -
