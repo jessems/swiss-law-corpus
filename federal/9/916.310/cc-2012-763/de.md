@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/763"
 title: "Verordnung vom 31. Oktober 2012 über die Tierzucht (Tierzuchtverordnung, TZV)"
 short: "TZV"
 lang: "de"
-version: "2014-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/763/20140701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-763-20140701-de-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/763/20150101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-763-20150101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 916.310
 
 (Tierzuchtverordnung, TZV)
-vom 31. Oktober 2012 (Stand am 1. Juli 2014)
+vom 31. Oktober 2012 (Stand am 1. Januar 2015)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 144 Absatz 2, 146, 147a Absatz 2 und 177
@@ -74,6 +74,10 @@ c.
 Zuchtwertschätzung: ein nach den geltenden Regeln der Tierzucht wissenschaftlich anerkanntes statistisches Verfahren zur Schätzung des genetischen
 Wertes eines Tieres im Vergleich zu Tieren derselben Population;
 
+d.
+
+genetische Bewertung: vereinfachtes Verfahren zur Schätzung des Zuchtwertes eines Tieres im Vergleich zu einer Referenzpopulation;
+
 AS 2012 6407
 1
 SR 910.1
@@ -86,10 +90,6 @@ Fassung gemäss Ziff. I der V vom 21. Mai 2014, in Kraft seit 1. Juli 2014
 916.310
 
 Landwirtschaftliche Produktion
-
-d.
-
-genetische Bewertung: vereinfachtes Verfahren zur Schätzung des Zuchtwertes eines Tieres im Vergleich zu einer Referenzpopulation;
 
 e.
 
@@ -1338,11 +1338,6 @@ Abstammungsausweis für Zuchttiere von Equiden
 
 Der Abstammungsausweis für Zuchttiere von Equiden ist Teil des Equidenpasses. Er
 muss zusätzlich zu den Angaben im Equidenpass nach Artikel 15d der Tierseuchenverordnung vom 27. Juni 199515 folgende Daten enthalten:
-
-15
-
-16
-
 a.
 
 Name und Adresse der für die Führung des Herdebuches zum Zeitpunkt der
@@ -1372,6 +1367,19 @@ g.
 
 Prüfung des Ursprungsnachweises, falls vorhanden;
 
+gbis.16 grafisches und verbales Signalement;
+
+15
+16
+
+16
+
+SR 916.401
+Eingefügt durch Anhang Ziff. 1 der V vom 20. Juni 2014, in Kraft seit 1. Aug. 2014
+(AS 2014 2243).
+
+Tierzuchtverordnung
+
 h.
 
 alternative Kennzeichnungsmethode;
@@ -1379,10 +1387,6 @@ alternative Kennzeichnungsmethode;
 i.
 
 Ergebnisse der Leistungsprüfungen, falls vorhanden.
-
-SR 916.401
-
-Tierzuchtverordnung
 
 Art. 29
 
@@ -1431,6 +1435,12 @@ ET-Zentrums sowie der Abnehmerin oder des Abnehmers.
 muss dies klar aus der Bescheinigung hervorgehen. Alle Embryonen in einem
 Behälter müssen vom selben Muttertier stammen.
 
+17
+
+916.310
+
+Landwirtschaftliche Produktion
+
 8. Abschnitt:
 Einfuhr von Zucht- und Nutztieren sowie von Samen von Stieren
 im Rahmen der Zollkontingente
@@ -1439,29 +1449,19 @@ Art. 31
 Ausnahmen von der Generaleinfuhrbewilligung
 
 Tiere aus Übersiedlungs-, Ausstattungs- und Erbschaftsgut nach den Artikeln 14–16
-der Zollverordnung vom 1. November 200616 können ohne Generaleinfuhrbewilligung eingeführt werden.
-
-16
-
-SR 631.01
-
-17
-
-916.310
+der Zollverordnung vom 1. November 200617 können ohne Generaleinfuhrbewilligung eingeführt werden.
 Art. 32
-
-Landwirtschaftliche Produktion
 
 Zuteilung der Kontingentsanteile
 
 1 Kontingentsanteile für Tiere der Schweine-, Schaf- und Ziegengattung werden in
 
-der Reihenfolge des Eingangs der Gesuche beim BLW zugeteilt.17
+der Reihenfolge des Eingangs der Gesuche beim BLW zugeteilt.18
 2 Das Zollkontingent für Tiere der Rindviehgattung wird versteigert. 70 Prozent der
 
 Kontingentsanteile werden vor Beginn der Kontingentsperiode und 30 Prozent im
 ersten Halbjahr der Kontingentsperiode versteigert.
-Art. 3318
+Art. 3319
 
 Einfuhr von Samen von Stieren
 
@@ -1473,6 +1473,12 @@ der Kontingentsanteile für Tiere der Schweine-, Schaf- und
 Ziegengattung
 
 1 Kontingentsanteile werden nur zugeteilt für:
+
+17
+18
+19
+
+18
 
 a.
 
@@ -1491,6 +1497,16 @@ Nutztiere, für die im Herkunftsland keine Zuchtorganisation anerkannt ist,
 zur wissenschaftlichen Forschung, zur Erhaltung gefährdeter Rassen oder
 zum Bestandesaufbau von bisher in der Schweiz nicht gehaltenen Rassen.
 
+SR 631.01
+Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3975).
+Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 3975).
+
+Tierzuchtverordnung
+
+916.310
+
 2 Gitzi und Lämmer bei Fuss bis zum Alter von 14 Tagen können ohne Anrechnung
 
 an das Zollkontingent zum Kontingentszollansatz eingeführt werden, wenn sie
@@ -1498,12 +1514,6 @@ nachweislich vom importierten Muttertier abstammen.
 3 Mit dem Gesuch um einen Kontingentsanteil müssen beim BLW eingereicht wer-
 
 den:
-
-17
-18
-
-18
-
 a.
 
 eine Kopie des Abstammungsausweises des Zuchttieres;
@@ -1517,15 +1527,6 @@ c.
 
 ein schriftlicher Nachweis für das Alter und die Abstammung der Jungtiere
 nach Absatz 2.
-
-Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3975).
-Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3975).
-
-Tierzuchtverordnung
-
-916.310
 
 4 Das BLW entscheidet über die Richtigkeit der Ausweise und Nachweise und teilt
 
@@ -1550,7 +1551,7 @@ Rindviehgattung im Zollkontingent zu.
 5 Zucht- und Nutztiere können nur innerhalb des Zollkontingents eingeführt werden,
 
 wenn die anmeldepflichtige Person nach Artikel 26 des Zollgesetzes vom 18. März
-200519 der Zollstelle beim Zollveranlagungsverfahren eine Bestätigung des BLW
+200520 der Zollstelle beim Zollveranlagungsverfahren eine Bestätigung des BLW
 nach Absatz 4 vorweist.
 6 Die Zollstelle kontrolliert die Bestätigung.
 
@@ -1561,7 +1562,17 @@ Vollzug
 
 Das BLW vollzieht diese Verordnung, soweit damit nicht andere Behörden betraut
 sind.
+
+20
+
+SR 631.0
+
+19
+
+916.310
 Art. 37
+
+Landwirtschaftliche Produktion
 
 Aufsicht über die Organisationen
 
@@ -1576,21 +1587,10 @@ Art. 38
 
 Aufhebung und Änderung bisherigen Rechts
 
-1 Die Verordnung vom 14. November 200720 über die Tierzucht wird aufgehoben.
+1 Die Verordnung vom 14. November 200721 über die Tierzucht wird aufgehoben.
 2 Die Änderung bisherigen Rechts wird in Anhang 2 geregelt.
-19
-20
 
-SR 631.0
-[AS 2007 6411, 2008 2275 Ziff. II 1 5871, 2009 6365, 2010 2525 Ziff. II, 2011 5297
-Anhang 2 Ziff. 7]
-
-19
-
-916.310
 Art. 39
-
-Landwirtschaftliche Produktion
 
 Übergangsbestimmungen
 
@@ -1613,13 +1613,18 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2013 in Kraft.
 
+21
+
 20
+
+[AS 2007 6411, 2008 2275 Ziff. II 1 5871, 2009 6365, 2010 2525 Ziff. II, 2011 5297
+Anhang 2 Ziff. 7]
 
 916.310
 
 Tierzuchtverordnung
 
-Anhang 121
+Anhang 122
 (Art. 4)
 
 Fristen zur Einreichung der Gesuche um Ausrichtung
@@ -1696,10 +1701,25 @@ Gesuchsfrist
 
 Herdebuchtier
 
+15. Dezember
+
+Feldprüfungen
+Stationsprüfungen
+
 durchschnittlicher Bestand von
 Herdebuchtieren an den Stichtagen: 31. Dezember, 31. März,
 30. Juni und 30. September
 1. Dezember bis 30. November
+1. Dezember bis 30. November
+
+Art. 17
+
+Stichtag/Referenzperiode
+
+Gesuchsfrist
+
+Feldprüfungen für Ebergeruch
+
 1. Dezember bis 30. November
 
 15. Dezember
@@ -1708,10 +1728,7 @@ Herdebuchtieren an den Stichtagen: 31. Dezember, 31. März,
 
 3. Schweinezucht
 
-Feldprüfungen
-Stationsprüfungen
-
-21
+22
 
 15. Dezember
 15. Dezember
@@ -1725,23 +1742,8 @@ Bereinigt gemäss Ziff. II der V vom 21. Mai 2014, in Kraft seit 1. Juli 2014
 
 Landwirtschaftliche Produktion
 
-Art. 17
-
-Stichtag/Referenzperiode
-
-Gesuchsfrist
-
-Feldprüfungen für Ebergeruch
-Infrastruktur zur Durchführung der
-Stationsprüfungen, für die Erhebung und
-Auswertung von Fruchtbarkeits- und
-Schlachtdaten, für die Typisierung genetischer Marker und für die Publikation
-und Verbreitung der Zuchtergebnisse
-
-1. Dezember bis 30. November
 1. Dezember bis 30. November
 
-15. Dezember
 15. Dezember
 
 Art. 18
@@ -1817,6 +1819,12 @@ Belegstation A und B
 
 15. Dezember
 
+Infrastruktur zur Durchführung der
+Stationsprüfungen, für die Erhebung und
+Auswertung von Fruchtbarkeits- und
+Schlachtdaten, für die Typisierung genetischer Marker und für die Publikation
+und Verbreitung der Zuchtergebnisse
+
 4. Schafzucht ohne Milchschafzucht
 
 5. Ziegen- und Milchschafzucht
@@ -1825,18 +1833,18 @@ Belegstation A und B
 
 7. Honigbienenzucht
 
-22
-
-916.310
-
-Tierzuchtverordnung
-
 8. Massnahmen zur Erhaltung von Schweizer Rassen
 Art. 23 und 24
+
+22
 
 Referenzperiode
 
 Gesuchsfrist
+
+916.310
+
+Tierzuchtverordnung
 
 Gesuche Projekte zur Erhaltung
 von Schweizer Rassen
@@ -1892,9 +1900,9 @@ Anhang 2
 (Art. 38)
 
 Änderung bisherigen Rechts
-…22
+…23
 
-22
+23
 
 24
 
