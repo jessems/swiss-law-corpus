@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/822"
 title: "Bundesgesetz vom 23. Juni 2006 über die kollektiven Kapitalanlagen (Kollektivanlagengesetz, KAG)"
 short: "KAG"
 lang: "de"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/822/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-822-20140101-de-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/822/20150101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-822-20150101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 951.31
 
 (Kollektivanlagengesetz, KAG)
-vom 23. Juni 2006 (Stand am 1. Januar 2014)
+vom 23. Juni 2006 (Stand am 1. Januar 2015)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 98 Absätze 1 und 2 und 122 Absatz 1
@@ -70,7 +70,7 @@ BBl 2005 6395
 951.31
 f.
 
-Kredit
+Kreditinstitute
 
 Personen, die in der Schweiz ausländische kollektive Kapitalanlagen vertreten.3
 
@@ -213,7 +213,7 @@ SR 955.0
 951.31
 Art. 4
 
-Kredit
+Kreditinstitute
 
 Interne Sondervermögen
 
@@ -356,7 +356,7 @@ SR 171.10
 
 951.31
 
-Kredit
+Kreditinstitute
 
 werden. Die Anlagebedürfnisse der Anlegerinnen und Anleger werden in gleichmässiger Weise befriedigt.
 2 Die kollektiven Kapitalanlagen können offen oder geschlossen sein.
@@ -443,7 +443,7 @@ d.
 
 Unternehmen mit professioneller Tresorerie;
 
-e. und f. …26
+e. und f.26 …
 3bis Vermögende Privatpersonen können schriftlich erklären, dass sie als qualifizierte
 Anlegerinnen und Anleger gelten wollen. Der Bundesrat kann die Eignung dieser
 Personen als qualifizierte Anlegerinnen und Anleger zusätzlich von Bedingungen,
@@ -458,7 +458,7 @@ dass sie nicht als solche gelten wollen.28
 
 Vorschriften dieses Gesetzes befreien, sofern sie ausschliesslich qualifizierten Anlegerinnen und Anlegern offenstehen und der Schutzzweck des Gesetzes dadurch nicht
 beeinträchtigt wird, namentlich von den Vorschriften über:29
-a.
+a.30 …
 
 24
 25
@@ -467,8 +467,6 @@ a.
 28
 29
 30
-
-…30
 
 Fassung gemäss Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. Juni 2013
 (AS 2013 585; BBl 2012 3639).
@@ -489,7 +487,7 @@ Aufgehoben durch Ziff. I des BG vom 28. Sept. 2012, mit Wirkung seit 1. Juni 201
 
 951.31
 
-Kredit
+Kreditinstitute
 
 b.
 
@@ -653,7 +651,7 @@ Eingefügt durch Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. März 2013
 
 951.31
 
-Kredit
+Kreditinstitute
 
 2 Die FINMA kann die Erteilung der Bewilligung zudem davon abhängig machen,
 
@@ -794,7 +792,7 @@ Fassung gemäss Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. März 2013
 
 951.31
 
-Kredit
+Kreditinstitute
 
 3 Überdies darf er insbesondere folgende weitere Dienstleistungen erbringen:
 
@@ -930,7 +928,7 @@ Eingefügt durch Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. März 2013
 
 951.31
 
-Kredit
+Kreditinstitute
 
 entsprechenden Dokumenten vorgesehen sind. Retrozessionen und andere Vermögensvorteile sind der kollektiven Kapitalanlage gutzuschreiben.
 3 Sie dürfen Anlagen auf eigene Rechnung nur zum Marktpreis übernehmen und
@@ -1069,7 +1067,7 @@ SR 172.021
 
 951.31
 
-Kredit
+Kreditinstitute
 
 sen, dass sie unter Beachtung der vertraglichen oder reglementarischen Frist die
 Auszahlung ihrer Anteile in bar verlangen können.54
@@ -1214,7 +1212,7 @@ Eingefügt durch Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. März 2013
 951.31
 Art. 33
 
-Kredit
+Kreditinstitute
 
 Rechte
 
@@ -1373,7 +1371,7 @@ SR 220
 951.31
 Art. 39
 
-Kredit
+Kreditinstitute
 
 Eigene Mittel
 
@@ -1526,7 +1524,7 @@ Eingefügt durch Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. März 2013
 
 951.31
 
-Kredit
+Kreditinstitute
 
 b.
 
@@ -1662,7 +1660,7 @@ in Kraft seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
 
 951.31
 
-Kredit
+Kreditinstitute
 
 3. Kapitel:
 Arten der offenen kollektiven Kapitalanlagen und Anlagevorschriften
@@ -1804,7 +1802,7 @@ Effekten oder in anderen kurzfristig verfügbaren Mitteln halten.
 
 951.31
 
-Kredit
+Kreditinstitute
 
 Art. 61
 
@@ -1823,9 +1821,9 @@ Art. 63
 
 Besondere Pflichten
 
-1 Die Fondsleitung haftet den Anlegerinnen und Anlegern dafür, dass die Immobi-
+1 Die Fondsleitung haftet den Anlegerinnen und Anlegern dafür, dass die Immobili-
 
-liengesellschaften, die zum Immobilienfonds gehören, die Vorschriften dieses Gesetzes und des Fondsreglementes einhalten.
+engesellschaften, die zum Immobilienfonds gehören, die Vorschriften dieses Gesetzes und des Fondsreglementes einhalten.
 2 Die Fondsleitung, die Depotbank sowie deren Beauftragte und die ihnen nahe
 
 stehenden natürlichen und juristischen Personen dürfen von Immobilienfonds keine
@@ -1851,15 +1849,6 @@ Der Auftrag bedarf der Genehmigung der FINMA.83
 2 Die Genehmigung wird erteilt, wenn die Schätzungsexpertinnen und Schätzungs-
 
 experten:84
-
-81
-82
-83
-84
-85
-
-26
-
 a.
 
 die erforderlichen Qualifikationen aufweisen;
@@ -1868,9 +1857,15 @@ b.
 
 unabhängig sind;
 
-c.
+c.85 …
+81
+82
+83
+84
+85
 
-…85
+26
+
 Eingefügt durch Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. März 2013
 (AS 2013 585; BBl 2012 3639).
 Fassung gemäss Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. März 2013
@@ -1950,7 +1945,7 @@ Fassung gemäss Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. März 2013
 951.31
 Art. 69
 
-Kredit
+Kreditinstitute
 
 Zulässige Anlagen
 
@@ -2082,7 +2077,7 @@ Fassung gemäss Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. März 2013
 
 951.31
 
-Kredit
+Kreditinstitute
 
 4 Der Bundesrat regelt die Anforderungen für die Tätigkeiten der Depotbank und
 
@@ -2211,7 +2206,7 @@ Fassung gemäss Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. Juni 2013
 951.31
 Art. 79
 
-Kredit
+Kreditinstitute
 
 Ausnahmen vom Recht auf jederzeitige Rückgabe
 
@@ -2340,7 +2335,7 @@ SR 220. Heute: Art. 957 ff. OR.
 951.31
 Art. 88
 
-Kredit
+Kreditinstitute
 
 Bewertung zum Verkehrswert
 
@@ -2474,7 +2469,7 @@ sind.
 
 951.31
 
-Kredit
+Kreditinstitute
 
 Art. 94
 
@@ -2617,7 +2612,7 @@ SR 220
 
 951.31
 
-Kredit
+Kreditinstitute
 
 2 Komplementäre müssen Aktiengesellschaften mit Sitz in der Schweiz sein. Sie
 
@@ -2770,7 +2765,7 @@ SR 220
 
 951.31
 
-Kredit
+Kreditinstitute
 
 Art. 108
 
@@ -2915,7 +2910,7 @@ Fassung gemäss Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. März 2013
 
 951.31
 
-Kredit
+Kreditinstitute
 
 a.
 
@@ -3043,7 +3038,7 @@ Eingefügt durch Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. März 2013
 
 951.31
 
-Kredit
+Kreditinstitute
 
 Art. 124
 
@@ -3072,9 +3067,10 @@ Art. 126
 
 Auftrag
 
-1 Folgende Personen müssen eine von der FINMA zugelassene123 Prüfgesellschaft
+1 Folgende
 
-beauftragen:
+Personen müssen eine von der Eidgenössischen Revisionsaufsichtsbehörde nach Artikel 9a Absatz 1 des Revisionsaufsichtsgesetzes vom 16. Dezember
+2005123 zugelassene Prüfgesellschaft mit einer Prüfung nach Artikel 24 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007124 beauftragen:125
 a.
 
 die Fondsleitung für sich selbst und für die von ihr verwalteten Anlagefonds;
@@ -3091,116 +3087,57 @@ d.
 
 die SICAF;
 
-e.124 der Vermögensverwalter kollektiver Kapitalanlagen;
+e.126 der Vermögensverwalter kollektiver Kapitalanlagen;
 f.
-
-der Vertreter ausländischer kollektiver Kapitalanlagen.
-
-2 …125
-3 Von der gleichen Prüfgesellschaft zu prüfen sind:
-
-a.
 
 122
 
-die Fondsleitung und die von ihr verwalteten Anlagefonds;
+123
+124
+125
+
+126
+
+44
+
+der Vertreter ausländischer kollektiver Kapitalanlagen.
 
 Ausdruck gemäss Anhang Ziff. 14 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
 in Kraft seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829). Die Anpassung wurde im
 ganzen Text vorgenommen.
-123 Ausdruck gemäss Anhang Ziff. 14 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
-in Kraft seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829). Die Anpassung wurde im
-ganzen Text vorgenommen.
-124 Fassung gemäss Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. März 2013
+SR 221.302
+SR 956.1
+Fassung gemäss Anhang Ziff. 4 des BG vom 20. Juni 2014 (Bündelung der Aufsicht über
+Revisionsunternehmen und Prüfgesellschaften), in Kraft seit 1. Jan. 2015 (AS 2014 4073;
+BBl 2013 6857).
+Fassung gemäss Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. März 2013
 (AS 2013 585; BBl 2012 3639).
-125 Aufgehoben durch Anhang Ziff. 14 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
-mit Wirkung seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
-
-44
 
 Kollektivanlagengesetz
 
-b.
-
 951.31
+
+2 …127
+3 Von der gleichen Prüfgesellschaft zu prüfen sind:
+
+a.
+
+die Fondsleitung und die von ihr verwalteten Anlagefonds;
+
+b.
 
 die SICAV und die gegebenenfalls von ihr nach Artikel 51 Absatz 5 beauftragte Fondsleitung.
 
 4 Die FINMA kann in den Fällen von Absatz 3 Buchstabe b Ausnahmen gestatten.
+5 Die in Absatz 1 genannten Personen, verwaltete Anlagefonds sowie jede zu den
 
-Art. 127126
+Immobilienfonds oder zu den Immobilieninvestmentgesellschaften gehörenden
+Immobiliengesellschaften müssen ihre Jahresrechnung und gegebenenfalls Konzernrechnung von einem staatlich beaufsichtigten Revisionsunternehmen nach den
+Grundsätzen der ordentlichen Revision des Obligationenrechts128 prüfen lassen.129
+6 Der Bundesrat regelt die Einzelheiten. Er kann die FINMA ermächtigen, in Belan-
 
-Zulassungsvoraussetzungen für Prüfgesellschaften und leitende
-Prüferinnen und Prüfer
-
-1 Die Zulassungsvoraussetzungen für Prüfgesellschaften und leitende Prüferinnen
-
-und Prüfer richten sich nach Artikel 26 des Finanzmarktaufsichtsgesetzes vom
-22. Juni 2007127.
-2 Der
-
-Bundesrat kann zusätzliche oder erleichterte Zulassungsvoraussetzungen
-erlassen. Die Vorschriften des Revisionsaufsichtsgesetzes vom 16. Dezember
-2005128 bleiben vorbehalten.
-
-Art. 128129
-
-Aufgaben der Prüfgesellschaft
-
-1 Die Prüfgesellschaft prüft, ob die Bewilligungsträger die gesetzlichen, vertrag-
-
-lichen, statutarischen und reglementarischen Vorschriften einhalten, und führt unangemeldet Zwischenprüfungen durch. Sie prüft jährlich namentlich:
-a.
-
-die Jahresrechnung des Anlagefonds, der SICAV, der Kommanditgesellschaft für kollektive Kapitalanlagen und der SICAF;
-
-b.
-
-die Jahresrechnung jeder zum Immobilienfonds oder zur Immobilieninvestmentgesellschaft gehörenden Immobiliengesellschaft;
-
-c.130 den Prospekt, die Wesentlichen Informationen für die Anlegerinnen und Anleger und den vereinfachten Prospekt;
-d.131 die Jahresrechnung der Fondsleitung, des Vermögensverwalters kollektiver
-Kapitalanlagen sowie des Vertreters ausländischer kollektiver Kapitalanlagen.
-2 Der Bundesrat erlässt Ausführungsbestimmungen zum Inhalt und zur Durchfüh-
-
-rung der Prüfung, zur Form der Berichterstattung und zu den Anforderungen an die
-Prüfgesellschaft. Er kann die FINMA ermächtigen, Ausführungsbestimmungen zu
-technischen Angelegenheiten zu erlassen.
-
-126
-127
-128
-129
-130
-131
-
-Fassung gemäss Anhang Ziff. 14 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
-in Kraft seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
-SR 956.1
-SR 221.302
-Fassung gemäss Anhang Ziff. 14 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
-in Kraft seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
-Fassung gemäss Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. März 2013
-(AS 2013 585; BBl 2012 3639).
-Fassung gemäss Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. März 2013
-(AS 2013 585; BBl 2012 3639).
-
-45
-
-951.31
-Art. 129
-
-Kredit
-
-Prüfungsgeheimnis
-
-1 Der Prüfgesellschaft ist untersagt, den Anlegerinnen und Anlegern oder Dritten
-
-Informationen weiterzugeben, die ihr bei ihrer Tätigkeit anvertraut werden oder die
-sie dabei wahrgenommen hat.
-2 Vorbehalten bleiben die eidgenössischen und kantonalen Bestimmungen über die
-
-Zeugnis- und Auskunftspflicht gegenüber Behörden.
+gen von beschränkter Tragweite, namentlich in vorwiegend technischen Angelegenheiten, Ausführungsbestimmungen zu erlassen.130
+Art. 127–129131
 Art. 130132
 
 Auskunftspflichten
@@ -3214,6 +3151,40 @@ zur Erfüllung der Prüfungspflicht benötigt.
 
 gungsträger arbeiten zusammen.
 Art. 131133
+
+127
+128
+129
+
+130
+
+131
+
+132
+133
+
+Aufgehoben durch Anhang Ziff. 14 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
+mit Wirkung seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
+SR 220
+Eingefügt durch Anhang Ziff. 4 des BG vom 20. Juni 2014 (Bündelung der Aufsicht über
+Revisionsunternehmen und Prüfgesellschaften), in Kraft seit 1. Jan. 2015 (AS 2014 4073;
+BBl 2013 6857).
+Eingefügt durch Anhang Ziff. 4 des BG vom 20. Juni 2014 (Bündelung der Aufsicht über
+Revisionsunternehmen und Prüfgesellschaften), in Kraft seit 1. Jan. 2015 (AS 2014 4073;
+BBl 2013 6857).
+Aufgehoben durch Anhang Ziff. 4 des BG vom 20. Juni 2014 (Bündelung der Aufsicht
+über Revisionsunternehmen und Prüfgesellschaften), mit Wirkung seit 1. Jan. 2015
+(AS 2014 4073; BBl 2013 6857).
+Fassung gemäss Anhang Ziff. 14 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
+in Kraft seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
+Aufgehoben durch Anhang Ziff. 14 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
+mit Wirkung seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
+
+45
+
+951.31
+
+Kreditinstitute
 
 2. Kapitel: Aufsicht
 Art. 132134
@@ -3236,32 +3207,6 @@ Aufsichtsinstrumente
 1 Für Verletzungen der vertraglichen, statutarischen und reglementarischen Bestim-
 
 mungen sind die Aufsichtsinstrumente nach den Artikeln 30–37 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007136 sinngemäss anwendbar.137
-
-132
-133
-134
-135
-136
-137
-
-46
-
-Fassung gemäss Anhang Ziff. 14 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
-in Kraft seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
-Aufgehoben durch Anhang Ziff. 14 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
-mit Wirkung seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
-Fassung gemäss Anhang Ziff. 14 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
-in Kraft seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
-Fassung gemäss Anhang Ziff. 14 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
-in Kraft seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
-SR 956.1
-Fassung gemäss Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. März 2013
-(AS 2013 585; BBl 2012 3639).
-
-Kollektivanlagengesetz
-
-951.31
-
 2 Artikel 37 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007 gilt sinngemäss
 
 auch für die Genehmigung nach diesem Gesetz.
@@ -3289,7 +3234,30 @@ FINMA tätig werden, kann die FINMA die Auflösung verfügen.
 2 Zur Wahrung der Interessen der Anlegerinnen und Anleger kann die FINMA die
 
 Überführung der kollektiven Kapitalanlage in eine gesetzmässige Form vorschreiben.
+
+134
+135
+136
+137
+138
+
+46
+
+Fassung gemäss Anhang Ziff. 14 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
+in Kraft seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
+Fassung gemäss Anhang Ziff. 14 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
+in Kraft seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
+SR 956.1
+Fassung gemäss Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. März 2013
+(AS 2013 585; BBl 2012 3639).
+Fassung gemäss Anhang Ziff. 14 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
+in Kraft seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
+
+Kollektivanlagengesetz
+
 Art. 136
+
+951.31
 
 Andere Massnahmen
 
@@ -3310,22 +3278,6 @@ satz 2 Buchstaben a–d oder f überschuldet ist oder ernsthafte Liquiditätspro
 hat, und besteht keine Aussicht auf Sanierung oder ist diese gescheitert, so entzieht
 die FINMA dem Bewilligungsträger die Bewilligung, eröffnet den Konkurs und
 macht diesen öffentlich bekannt.140
-
-138
-
-Fassung gemäss Anhang Ziff. 14 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
-in Kraft seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
-139 Fassung gemäss Anhang Ziff. 3 des BG vom 18. März 2011 (Sicherung der Einlagen), in
-Kraft seit 1. Sept. 2011 (AS 2011 3919; BBl 2010 3993).
-140 Fassung gemäss Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. März 2013
-(AS 2013 585; BBl 2012 3639).
-
-47
-
-951.31
-
-Kredit
-
 2 Die
 
 Bestimmungen über das Nachlassverfahren (Art. 293–336 des BG vom
@@ -3346,6 +3298,32 @@ den Artikeln 197–220 des Bundesgesetzes vom 11. April 1889145 über Schuldbetr
 2 Der Konkurs ist unter Vorbehalt der Artikel 138a–138c nach den Artikeln 221–270
 SchKG durchzuführen.
 3 Die FINMA kann abweichende Verfügungen und Anordnungen treffen.
+
+139
+140
+141
+142
+143
+144
+145
+
+Fassung gemäss Anhang Ziff. 3 des BG vom 18. März 2011 (Sicherung der Einlagen), in
+Kraft seit 1. Sept. 2011 (AS 2011 3919; BBl 2010 3993).
+Fassung gemäss Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. März 2013
+(AS 2013 585; BBl 2012 3639).
+SR 281.1
+SR 220
+Fassung gemäss Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. März 2013
+(AS 2013 585; BBl 2012 3639).
+Fassung gemäss Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. März 2013
+(AS 2013 585; BBl 2012 3639).
+SR 281.1
+
+47
+
+951.31
+
+Kreditinstitute
 
 Art. 138a146
 
@@ -3374,33 +3352,6 @@ Art. 138b147
 Verteilung und Schluss des Verfahrens
 
 1 Die Verteilungsliste wird nicht aufgelegt.
-
-141
-142
-143
-144
-145
-146
-147
-
-48
-
-SR 281.1
-SR 220
-Fassung gemäss Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. März 2013
-(AS 2013 585; BBl 2012 3639).
-Fassung gemäss Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. März 2013
-(AS 2013 585; BBl 2012 3639).
-SR 281.1
-Eingefügt durch Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. März 2013
-(AS 2013 585; BBl 2012 3639).
-Eingefügt durch Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. März 2013
-(AS 2013 585; BBl 2012 3639).
-
-Kollektivanlagengesetz
-
-951.31
-
 2 Nach der Verteilung legen die Konkursliquidatorinnen oder Konkursliquidatoren
 
 der FINMA einen Schlussbericht vor.
@@ -3423,7 +3374,33 @@ FINMA alle Auskünfte und Unterlagen erteilen, die diese zur Erfüllung ihrer Au
 2 Die FINMA kann Bewilligungsträger verpflichten, ihr die Informationen zu lie-
 
 fern, die sie zur Erfüllung ihrer Aufgabe benötigt.151
+
+146
+147
+148
+149
+150
+151
+
+48
+
+Eingefügt durch Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. März 2013
+(AS 2013 585; BBl 2012 3639).
+Eingefügt durch Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. März 2013
+(AS 2013 585; BBl 2012 3639).
+Eingefügt durch Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. März 2013
+(AS 2013 585; BBl 2012 3639).
+SR 952.0
+Fassung gemäss Anhang Ziff. 14 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
+in Kraft seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
+Eingefügt durch Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. März 2013
+(AS 2013 585; BBl 2012 3639).
+
+Kollektivanlagengesetz
+
 Art. 140
+
+951.31
 
 Zustellung von Urteilen
 
@@ -3438,33 +3415,7 @@ zugängliche Auskünfte und Unterlagen über Bewilligungsträger gemäss Artikel
 Absatz 2 nach Massgabe von Artikel 42 Absätze 2–4 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007153 übermitteln, sofern diese Behörden in ihrem Hoheitsgebiet für die Beaufsichtigung der Tätigkeit der Bewilligungsträger verantwortlich
 sind.
 Art. 142154
-148
-149
-150
-151
-152
-153
-154
-
-Eingefügt durch Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. März 2013
-(AS 2013 585; BBl 2012 3639).
-SR 952.0
-Fassung gemäss Anhang Ziff. 14 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
-in Kraft seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
-Eingefügt durch Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. März 2013
-(AS 2013 585; BBl 2012 3639).
-Fassung gemäss Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. März 2013
-(AS 2013 585; BBl 2012 3639).
-SR 956.1
-Aufgehoben durch Anhang Ziff. 14 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
-mit Wirkung seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
-
-49
-
-951.31
 Art. 143155
-
-Kredit
 
 Grenzüberschreitende Prüfungen
 
@@ -3489,6 +3440,33 @@ Erhebung und Meldung von Daten158
 
 schäftstätigkeit und über die Entwicklung der von ihnen verwalteten oder vertretenen kollektiven Kapitalanlagen zu erheben, die sie benötigt, um die Transparenz im
 Markt der kollektiven Kapitalanlagen zu gewährleisten oder ihre Aufsichtstätigkeit
+
+152
+153
+154
+155
+156
+157
+158
+
+Fassung gemäss Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. März 2013
+(AS 2013 585; BBl 2012 3639).
+SR 956.1
+Aufgehoben durch Anhang Ziff. 14 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
+mit Wirkung seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
+Fassung gemäss Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. März 2013
+(AS 2013 585; BBl 2012 3639).
+SR 956.1
+SR 172.021
+Fassung gemäss Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. März 2013
+(AS 2013 585; BBl 2012 3639).
+
+49
+
+951.31
+
+Kreditinstitute
+
 auszuüben. Sie kann diese Daten durch Dritte erheben lassen oder die Bewilligungsträger verpflichten, ihr diese zu melden.159
 2 Beauftragte Dritte haben über die erhobenen Daten das Geheimnis zu bewahren.
 3 Die statistischen Meldepflichten gegenüber der Schweizerischen Nationalbank, die
@@ -3508,27 +3486,6 @@ Anlegern sowie den Gesellschaftsgläubigern für den daraus entstandenen Schaden
 sofern er nicht beweist, dass ihn kein Verschulden trifft. Haftbar gemacht werden
 können alle mit der Gründung, der Geschäftsführung, der Vermögensverwaltung,
 dem Vertrieb, der Prüfung oder der Liquidation befassten Personen:
-155
-156
-157
-158
-159
-160
-
-50
-
-Fassung gemäss Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. März 2013
-(AS 2013 585; BBl 2012 3639).
-SR 956.1
-SR 172.021
-Fassung gemäss Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. März 2013
-(AS 2013 585; BBl 2012 3639).
-Fassung gemäss Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. März 2013
-(AS 2013 585; BBl 2012 3639).
-SR 951.11
-
-Kollektivanlagengesetz
-
 a.
 
 der Fondsleitung,
@@ -3565,8 +3522,6 @@ i.
 
 des Liquidators.
 
-951.31
-
 2 Die Verantwortlichkeit nach Absatz 1 gilt auch für den Schätzungsexperten und
 
 den Vertreter der Anlegergemeinschaft.161
@@ -3574,6 +3529,22 @@ den Vertreter der Anlegergemeinschaft.161
 
 sem verursachten Schaden, sofern er nicht nachweist, dass er bei der Auswahl,
 Instruktion und Überwachung die nach den Umständen gebotene Sorgfalt angewendet hat. Der Bundesrat kann die Anforderungen an die Überwachung regeln. Vorbehalten bleibt Artikel 31 Absatz 6.162
+159
+
+Fassung gemäss Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. März 2013
+(AS 2013 585; BBl 2012 3639).
+160 SR 951.11
+161 Fassung gemäss Anhang Ziff. 14 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
+in Kraft seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
+162 Fassung gemäss Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. März 2013
+(AS 2013 585; BBl 2012 3639).
+
+50
+
+Kollektivanlagengesetz
+
+951.31
+
 4 Die
 
 Verantwortlichkeit der Organe der Fondsleitung, der SICAV und SICAF
@@ -3596,21 +3567,6 @@ Ersatzpflicht jeder einzelnen beklagten Person festsetzt.
 3 Das Gericht bestimmt unter Würdigung aller Umstände den Rückgriff auf die
 
 Beteiligten.
-
-161
-
-Fassung gemäss Anhang Ziff. 14 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
-in Kraft seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
-162 Fassung gemäss Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. März 2013
-(AS 2013 585; BBl 2012 3639).
-163 SR 220
-
-51
-
-951.31
-
-Kredit
-
 Art. 147
 
 Verjährung
@@ -3631,28 +3587,29 @@ Vergehen
 1 Mit Freiheitsstrafe bis zu 3 Jahren oder mit Geldstrafe wird bestraft, wer vorsätz-
 
 lich:
-a.
-
-…164
-
+a.164 …
 b.
 
 ohne Bewilligung beziehungsweise Genehmigung eine kollektive Kapitalanlage bildet;
 
-c.
+c.165 …
 
-…165
+163
+164
+
+SR 220
+Aufgehoben durch Anhang Ziff. 14 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
+mit Wirkung seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
+165 Aufgehoben durch Anhang Ziff. 14 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
+mit Wirkung seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
+
+51
+
+951.31
+
+Kreditinstitute
 
 d.166 ohne Bewilligung beziehungsweise Genehmigung in- und ausländische kollektive Kapitalanlagen vertreibt;
-
-164
-165
-166
-167
-168
-
-52
-
 e.
 
 die Geschäftsbücher nicht ordnungsgemäss führt oder Geschäftsbücher, Belege und Unterlagen nicht vorschriftsgemäss aufbewahrt;
@@ -3670,28 +3627,9 @@ g.
 die Jahresrechnung, den Jahresbericht, Halbjahresbericht, Prospekt, die Wesentlichen Informationen für die Anlegerinnen und Anleger oder den vereinfachten Prospekt:168
 1. nicht oder nicht ordnungsgemäss erstellt,
 2. nicht oder nicht innerhalb der vorgeschriebenen Fristen veröffentlicht,
-
-Aufgehoben durch Anhang Ziff. 14 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
-mit Wirkung seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
-Aufgehoben durch Anhang Ziff. 14 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
-mit Wirkung seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
-Fassung gemäss Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. März 2013
-(AS 2013 585; BBl 2012 3639).
-Fassung gemäss Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. März 2013
-(AS 2013 585; BBl 2012 3639).
-Fassung gemäss Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. März 2013
-(AS 2013 585; BBl 2012 3639).
-
-Kollektivanlagengesetz
-
-3.
-4.
-
-951.31
-
-nicht oder nicht innerhalb der vorgeschriebenen Fristen der FINMA
+3. nicht oder nicht innerhalb der vorgeschriebenen Fristen der FINMA
 einreicht,
-…169
+4.169 …
 
 h.
 
@@ -3699,10 +3637,7 @@ der Prüfgesellschaft, dem Untersuchungsbeauftragten, dem Sachwalter, dem
 Liquidator oder der FINMA falsche Auskünfte erteilt oder die verlangten
 Auskünfte verweigert;
 
-i.
-
-…170
-
+i.170 …
 j.
 
 als Schätzungsexperte die ihm auferlegten Pflichten grob verletzt;
@@ -3718,7 +3653,34 @@ worden ist oder das sie in ihrer dienstlichen Stellung wahrgenommen hat.
 3 Im Fall einer Wiederholung innert fünf Jahren nach der rechtskräftigen Verurtei-
 
 lung beträgt die Geldstrafe mindestens 45 Tagessätze.171
+
+166
+167
+168
+169
+170
+171
+
+52
+
+Fassung gemäss Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. März 2013
+(AS 2013 585; BBl 2012 3639).
+Fassung gemäss Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. März 2013
+(AS 2013 585; BBl 2012 3639).
+Fassung gemäss Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. März 2013
+(AS 2013 585; BBl 2012 3639).
+Aufgehoben durch Anhang Ziff. 14 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
+mit Wirkung seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
+Aufgehoben durch Anhang Ziff. 14 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
+mit Wirkung seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
+Fassung gemäss Anhang Ziff. 14 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
+in Kraft seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
+
+Kollektivanlagengesetz
+
 Art. 149
+
+951.31
 
 Übertretungen
 
@@ -3735,13 +3697,6 @@ in der Werbung für eine kollektive Kapitalanlage unzulässige, falsche oder
 irreführende Angaben macht;
 
 c.172 ein internes Sondervermögen vertreibt;
-
-169
-170
-171
-172
-173
-
 d.
 
 die vorgeschriebenen Meldungen an die FINMA, die Schweizerische Nationalbank oder die Anlegerinnen und Anleger unterlässt oder darin falsche
@@ -3753,25 +3708,9 @@ ein strukturiertes Produkt an nicht qualifizierte Anlegerinnen und Anleger
 vertreibt, ohne dass:173
 1. die Bedingungen von Artikel 5 Absatz 1 Buchstabe a eingehalten werden,
 2. ein vereinfachter Prospekt vorliegt,
-Aufgehoben durch Anhang Ziff. 14 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
-mit Wirkung seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
-Aufgehoben durch Anhang Ziff. 14 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
-mit Wirkung seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
-Fassung gemäss Anhang Ziff. 14 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
-in Kraft seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
-Fassung gemäss Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. März 2013
-(AS 2013 585; BBl 2012 3639).
-Fassung gemäss Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. März 2013
-(AS 2013 585; BBl 2012 3639).
-
-53
-
-951.31
-
-Kredit
-
 3.174 die Hinweise gemäss Artikel 5 Absatz 2 Buchstabe c im vereinfachten
 Prospekt aufgeführt werden.
+
 2 Wer fahrlässig handelt, wird mit Busse bis zu 150 000 Franken bestraft.
 3 Im Fall einer Wiederholung innerhalb von fünf Jahren seit der rechtskräftigen
 
@@ -3785,6 +3724,35 @@ Strafverfolgung bei Verstössen gegen das Kundengeheimnis
 Verfolgung und Beurteilung von Verstössen gegen das Kundengeheimnis (Art. 148
 Abs. 1 Bst. k) obliegen den Kantonen.
 Art. 151178
+
+172
+173
+174
+175
+176
+177
+178
+
+Fassung gemäss Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. März 2013
+(AS 2013 585; BBl 2012 3639).
+Fassung gemäss Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. März 2013
+(AS 2013 585; BBl 2012 3639).
+Fassung gemäss Anhang Ziff. 14 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
+in Kraft seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
+Fassung gemäss Anhang Ziff. 14 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
+in Kraft seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
+Aufgehoben durch Anhang Ziff. 14 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
+mit Wirkung seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
+Fassung gemäss Anhang Ziff. 14 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
+in Kraft seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
+Aufgehoben durch Anhang Ziff. 14 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
+mit Wirkung seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
+
+53
+
+951.31
+
+Kreditinstitute
 
 7. Titel: Schlussbestimmungen179
 1. Kapitel: Vollzug; Aufhebung und Änderung bisherigen Rechts180
@@ -3801,38 +3769,6 @@ Art. 153
 Aufhebung und Änderung bisherigen Rechts
 
 Die Aufhebung und die Änderung bisherigen Rechts werden im Anhang geregelt.
-
-174
-175
-176
-177
-178
-179
-180
-181
-
-54
-
-Fassung gemäss Anhang Ziff. 14 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
-in Kraft seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
-Fassung gemäss Anhang Ziff. 14 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
-in Kraft seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
-Aufgehoben durch Anhang Ziff. 14 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
-mit Wirkung seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
-Fassung gemäss Anhang Ziff. 14 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
-in Kraft seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
-Aufgehoben durch Anhang Ziff. 14 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
-mit Wirkung seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
-Fassung gemäss Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. März 2013
-(AS 2013 585; BBl 2012 3639).
-Eingefügt durch Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. März 2013
-(AS 2013 585; BBl 2012 3639).
-Fassung gemäss Anhang Ziff. 14 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
-in Kraft seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
-
-Kollektivanlagengesetz
-
-951.31
 
 2. Kapitel: Übergangsbestimmungen182
 Art. 154
@@ -3863,6 +3799,29 @@ Art. 155
 1 Innert sechs Monaten ab Inkrafttreten dieses Gesetzes haben sich ausländische
 
 kollektive Kapitalanlagen, die neu diesem Gesetz unterstehen, bei der FINMA zu
+179
+180
+181
+182
+183
+
+54
+
+Fassung gemäss Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. März 2013
+(AS 2013 585; BBl 2012 3639).
+Eingefügt durch Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. März 2013
+(AS 2013 585; BBl 2012 3639).
+Fassung gemäss Anhang Ziff. 14 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
+in Kraft seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
+Eingefügt durch Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. März 2013
+(AS 2013 585; BBl 2012 3639).
+Fassung gemäss Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. März 2013
+(AS 2013 585; BBl 2012 3639).
+
+Kollektivanlagengesetz
+
+951.31
+
 melden und ein Gesuch um Genehmigung zu stellen. Bis zum Entscheid über die
 Genehmigung können sie ihre Tätigkeit fortführen.
 2 Die FINMA entscheidet über die Genehmigung innert zweier Jahre ab Inkrafttreten
@@ -3885,19 +3844,6 @@ veröffentlichen und der FINMA einreichen.
 
 kollektiver Kapitalanlagen der FINMA nachzuweisen, dass sie eine Prüfgesellschaft
 (Art. 126 ff.) bezeichnet haben.
-182
-
-Eingefügt durch Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. März 2013
-(AS 2013 585; BBl 2012 3639).
-183 Fassung gemäss Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. März 2013
-(AS 2013 585; BBl 2012 3639).
-
-55
-
-951.31
-
-Kredit
-
 Art. 157
 
 Übergangsbestimmungen für Bewilligungsträger und schweizerische
@@ -3933,6 +3879,17 @@ Bezeichnung gegen Artikel 12 verstösst, diese anzupassen.
 2 Wird die erforderliche Anpassung der Bezeichnung nicht innert Frist vorgenom-
 
 men, setzt die FINMA dem Rechtsträger eine Nachfrist. Nach unbenutztem Ablauf
+184
+
+Fassung gemäss Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. März 2013
+(AS 2013 585; BBl 2012 3639).
+
+55
+
+951.31
+
+Kreditinstitute
+
 der Nachfrist löst die FINMA den Rechtsträger zum Zwecke der Liquidation auf und
 ernennt die Liquidatoren.
 
@@ -3946,26 +3903,16 @@ kollektive Kapitalanlagen
 1 Fondsleitungen, SICAV und Kommanditgesellschaften für kollektive Kapitalanlagen müssen der FINMA die angepassten Fondsverträge, Anlagereglemente und
 Gesellschaftsverträge innert zweier Jahre ab Inkrafttreten der Änderung vom
 28. September 2012 zur Genehmigung einreichen.
-2 Fondsleitungen und SICAV, die Anlageentscheide von schweizerischen kollekti-
+2 Fondsleitungen
 
-ven Kapitalanlagen ins Ausland delegiert haben, ohne dass zwischen der FINMA
-und den relevanten ausländischen Aufsichtsbehörden eine entsprechende Vereinbarung besteht, obwohl das ausländische Recht eine solche Vereinbarung verlangt,
-melden die Delegation unverzüglich der FINMA. Sie müssen innerhalb eines Jahres
-184
+und SICAV, die Anlageentscheide von schweizerischen kollektiven Kapitalanlagen ins Ausland delegiert haben, ohne dass zwischen der
+FINMA und den relevanten ausländischen Aufsichtsbehörden eine entsprechende
+Vereinbarung besteht, obwohl das ausländische Recht eine solche Vereinbarung
+verlangt, melden die Delegation unverzüglich der FINMA. Sie müssen innerhalb
+eines Jahres nach Inkrafttreten dieser Änderung Erklärungen vorlegen, in denen sich
+diese Behörden zur Zusammenarbeit und zum Informationsaustausch gegenüber der
+FINMA verpflichten.
 
-Fassung gemäss Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. März 2013
-(AS 2013 585; BBl 2012 3639).
-185 Eingefügt durch Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. März 2013
-(AS 2013 585; BBl 2012 3639).
-
-56
-
-Kollektivanlagengesetz
-
-951.31
-
-nach Inkrafttreten dieser Änderung Erklärungen vorlegen, in denen sich diese Behörden zur Zusammenarbeit und zum Informationsaustausch gegenüber der FINMA
-verpflichten.
 3 In besonderen Fällen kann die FINMA die Fristen nach diesem Artikel erstrecken.
 
 Art. 158b
@@ -3986,7 +3933,18 @@ bestehenden schweizerischen kollektiven Kapitalanlagen einzig an nach Artikel 73
 zulässige Dritt- und Sammelverwahrer übertragen wurde und diese Übertragung im
 Interesse einer sachgerechten Verwahrung liegt.
 
+185
+
+56
+
+Eingefügt durch Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. März 2013
+(AS 2013 585; BBl 2012 3639).
+
+Kollektivanlagengesetz
+
 Art. 158c
+
+951.31
 
 Übergangsbestimmungen für Vermögensverwalter und
 Fondsleitungen von ausländischen kollektiven Kapitalanlagen
@@ -4017,14 +3975,9 @@ Anforderungen genügen und ein Bewilligungsgesuch stellen. Bis zum Entscheid
 
 die nach bisherigem Recht ausländische kollektive Kapitalanlagen
 vertrieben haben, ohne dass zwischen der FINMA und den relevanten Aufsichtsbehörden eine entsprechende Vereinbarung bestanden hat, müssen zur Fortführung
-dieses Vertriebs der FINMA innerhalb eines Jahres nach Inkrafttreten dieser Ände57
-
-951.31
-
-Kredit
-
-rung Erklärungen vorlegen, in welchen sich diese Behörden zur Zusammenarbeit
+dieses Vertriebs der FINMA innerhalb eines Jahres nach Inkrafttreten dieser Änderung Erklärungen vorlegen, in welchen sich diese Behörden zur Zusammenarbeit
 und zum Informationsaustausch gegenüber der FINMA verpflichten.
+
 4 Ausländische kollektive Kapitalanlagen, welche in der Schweiz ausschliesslich an
 qualifizierte Anlegerinnen und Anleger vertrieben werden, müssen innert zweier
 Jahre ab Inkrafttreten dieser Änderung die Voraussetzungen nach Artikel 120 Absatz
@@ -4043,6 +3996,12 @@ gemäss Artikel 10 Absatz 3bis
 Vermögende Privatpersonen, die innert zweier Jahre nach Inkrafttreten der Änderung vom 28. September 2012 die Voraussetzungen nach Artikel 10 Absatz 3bis
 nicht erfüllen, dürfen keine qualifizierten Anlegerinnen und Anlegern vorbehaltenen
 kollektiven Kapitalanlagen mehr tätigen.
+
+57
+
+951.31
+
+Kreditinstitute
 
 4. Kapitel: Referendum und Inkrafttreten186
 Art. 159
@@ -4089,4 +4048,4 @@ Die Änderungen können unter AS 2006 5379 konsultiert werden.
 
 60
 
-Kredit
+Kreditinstitute

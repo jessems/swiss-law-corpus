@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/822"
 title: "Legge federale del 23 giugno 2006 sugli investimenti collettivi di capitale (Legge sugli investimenti collettivi, LICol)"
 short: "LICol"
 lang: "it"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/822/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-822-20140101-it-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/822/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-822-20150101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sugli investimenti collettivi di capitale
 951.31
 
 (Legge sugli investimenti collettivi, LICol)
-del 23 giugno 2006 (Stato 1° gennaio 2014)
+del 23 giugno 2006 (Stato 1° gennaio 2015)
 
 L’Assemblea federale della Confederazione Svizzera;
 visti gli articoli 98 capoversi 1 e 2, nonché 122 capoverso 1 della Costituzione
@@ -67,6 +67,8 @@ f.
 le persone che rappresentano in Svizzera investimenti collettivi di capitale
 esteri.3
 
+2 Non sono sottoposti alla presente legge segnatamente:
+
 RU 2006 5379
 1
 RS 101
@@ -80,9 +82,7 @@ Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 201
 
 951.31
 
-Credito
-
-2 Non sono sottoposti alla presente legge segnatamente:
+Istituti di credito
 
 a.
 
@@ -115,9 +115,7 @@ g.
 
 le associazioni e le fondazioni ai sensi del Codice civile4;
 
-h.5
-
-i gestori patrimoniali di investimenti collettivi di capitale i cui investitori
+h.5 i gestori patrimoniali di investimenti collettivi di capitale i cui investitori
 sono qualificati ai sensi dell’articolo 10 capoverso 3, 3bis o 3ter e che soddisfano una delle condizioni seguenti:
 1. i valori patrimoniali gestiti, compresi quelli acquisiti mediante l’effetto
 leva, non superano complessivamente i 100 milioni di franchi,
@@ -125,7 +123,6 @@ leva, non superano complessivamente i 100 milioni di franchi,
 superano i 500 milioni di franchi e sono costituiti da investimenti collettivi non finanziati mediante l’effetto leva per i quali non è previsto il diritto di riscatto per i primi cinque anni a contare dall’investimento
 iniziale in ciascuno degli investimenti collettivi di capitale,
 3. sono esclusivamente società del gruppo imprenditoriale al quale appartiene il gestore patrimoniale.
-
 2bis I gestori patrimoniali di investimenti collettivi di capitale di cui al capoverso 2
 lettera h possono assoggettarsi alla presente legge se lo esige il Paese in cui l’investimento collettivo di capitale è costituito o distribuito. Il Consiglio federale disciplina i dettagli. A prescindere dall’assoggettamento alla presente legge, può prevedere
 un obbligo di registrazione allo scopo di raccogliere dati rilevanti per l’economia
@@ -157,7 +154,7 @@ FF 2012 3229).
 Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013
 (RU 2013 585; FF 2012 3229).
 
-Legge sugli investimenti collettivi
+Investimenti collettivi. LF
 
 951.31
 
@@ -232,7 +229,7 @@ RS 955.0
 951.31
 b.
 
-Credito
+Istituti di credito
 
 non emettono relative quote;
 
@@ -309,7 +306,7 @@ RS 954.1
 Introdotto dal n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585;
 FF 2012 3229).
 
-Legge sugli investimenti collettivi
+Investimenti collettivi. LF
 
 c.
 
@@ -377,7 +374,7 @@ Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 201
 
 951.31
 
-Credito
+Istituti di credito
 
 può dispensare quest’ultimo dall’obbligo di essere sottoposto a una vigilanza riconosciuta di cui all’articolo 31 capoverso 3 o 36 capoverso 3.23
 Art. 8
@@ -441,7 +438,7 @@ Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° giu. 201
 Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° giu. 2013
 (RU 2013 585; FF 2012 3229).
 
-Legge sugli investimenti collettivi
+Investimenti collettivi. LF
 
 951.31
 
@@ -521,7 +518,7 @@ FF 2012 3229).
 
 951.31
 
-Credito
+Istituti di credito
 
 Art. 12
 
@@ -599,7 +596,7 @@ Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 201
 Abrogato dal n. I della LF del 28 set. 2012, con effetto dal 1° mar. 2013 (RU 2013 585;
 FF 2012 3229).
 
-Legge sugli investimenti collettivi
+Investimenti collettivi. LF
 
 Art. 14
 
@@ -687,7 +684,7 @@ Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 201
 
 951.31
 
-Credito
+Istituti di credito
 
 b.
 
@@ -761,7 +758,7 @@ Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 201
 Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013
 (RU 2013 585; FF 2012 3229).
 
-Legge sugli investimenti collettivi
+Investimenti collettivi. LF
 
 951.31
 
@@ -836,7 +833,7 @@ menti collettivi di capitale sottoposti a una vigilanza riconosciuta.
 
 951.31
 
-Credito
+Istituti di credito
 
 4 In quanto il diritto estero richieda la conclusione di un accordo sulla collaborazione
 
@@ -893,7 +890,7 @@ FF 2012 3229).
 Abrogato dal n. I della LF del 28 set. 2012, con effetto dal 1° mar. 2013 (RU 2013 585;
 FF 2012 3229).
 
-Legge sugli investimenti collettivi
+Investimenti collettivi. LF
 
 951.31
 
@@ -959,7 +956,7 @@ FF 2012 3229).
 
 951.31
 
-Credito
+Istituti di credito
 
 3 Se la direzione del fondo gestisce più fondi di investimento, l’ammontare della par-
 
@@ -1019,7 +1016,7 @@ Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° gen. 201
 Introdotto dal n. I della LF del 28 set. 2012, in vigore dal 1° gen. 2014 (RU 2013 585;
 FF 2012 3229).
 
-Legge sugli investimenti collettivi
+Investimenti collettivi. LF
 
 951.31
 
@@ -1086,7 +1083,7 @@ Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 201
 
 951.31
 
-Credito
+Istituti di credito
 
 Art. 2954
 
@@ -1166,7 +1163,7 @@ Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 201
 Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013
 (RU 2013 585; FF 2012 3229).
 
-Legge sugli investimenti collettivi
+Investimenti collettivi. LF
 
 951.31
 
@@ -1238,7 +1235,7 @@ Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 201
 
 951.31
 
-Credito
+Istituti di credito
 
 4 Nelle pubblicazioni occorre indicare agli investitori la possibilità di fare valere le
 
@@ -1312,7 +1309,7 @@ Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 201
 Introdotto dal n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585;
 FF 2012 3229).
 
-Legge sugli investimenti collettivi
+Investimenti collettivi. LF
 
 Art. 37
 
@@ -1385,7 +1382,7 @@ RS 220
 
 951.31
 
-Credito
+Istituti di credito
 
 Art. 41
 
@@ -1471,7 +1468,7 @@ alle categorie di azioni e ai diritti ad esse connessi;
 Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013
 (RU 2013 585; FF 2012 3229).
 
-Legge sugli investimenti collettivi
+Investimenti collettivi. LF
 
 951.31
 
@@ -1548,7 +1545,7 @@ RS 954.1
 
 951.31
 
-Credito
+Istituti di credito
 
 4 Lo statuto può prevedere che gli azionisti imprenditori e gli azionisti investitori
 
@@ -1616,7 +1613,7 @@ RS 220
 Nuovo testo giusta il n. 14 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati
 finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
 
-Legge sugli investimenti collettivi
+Investimenti collettivi. LF
 
 951.31
 
@@ -1684,7 +1681,7 @@ finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
 
 951.31
 
-Credito
+Istituti di credito
 
 b.
 
@@ -1747,7 +1744,7 @@ debitore o un’impresa non devono superare una determinata percentuale.
 
 24
 
-Legge sugli investimenti collettivi
+Investimenti collettivi. LF
 
 951.31
 
@@ -1817,7 +1814,7 @@ immobiliari facenti parte del fondo immobiliare.
 
 951.31
 
-Credito
+Istituti di credito
 
 2 La direzione del fondo, la banca depositaria, i loro mandatari e le persone fisiche e
 
@@ -1888,7 +1885,7 @@ FF 2012 3229).
 Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013
 (RU 2013 585; FF 2012 3229).
 
-Legge sugli investimenti collettivi
+Investimenti collettivi. LF
 
 Art. 66
 
@@ -1962,7 +1959,7 @@ tradizionali.
 951.31
 Art. 71
 
-Credito
+Istituti di credito
 
 Altri fondi per investimenti alternativi
 
@@ -2022,7 +2019,7 @@ Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 201
 Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013
 (RU 2013 585; FF 2012 3229).
 
-Legge sugli investimenti collettivi
+Investimenti collettivi. LF
 
 951.31
 
@@ -2092,7 +2089,7 @@ Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 201
 
 951.31
 
-Credito
+Istituti di credito
 
 3 Il prospetto deve essere messo gratuitamente a disposizione su richiesta delle per-
 
@@ -2110,11 +2107,9 @@ danti le caratteristiche essenziali degli investimenti collettivi di capitale in
 Sono presentate in modo da consentire agli investitori di comprendere la natura e i
 rischi degli investimenti collettivi di capitale e di adottare decisioni di investimento
 fondate.
-3 Il
+3 Il prospetto semplificato contiene un compendio delle indicazioni chiave del pros-
 
-prospetto semplificato contiene un compendio delle indicazioni chiave del
-prospetto. È redatto in modo facilmente comprensibile.
-
+petto. È redatto in modo facilmente comprensibile.
 4 Il Consiglio federale stabilisce le caratteristiche e le indicazioni essenziali. La
 
 FINMA può concretizzare le indicazioni essenziali tenendo conto degli sviluppi
@@ -2161,7 +2156,7 @@ Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° giu. 201
 Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° giu. 2013
 (RU 2013 585; FF 2012 3229).
 
-Legge sugli investimenti collettivi
+Investimenti collettivi. LF
 
 951.31
 
@@ -2231,7 +2226,7 @@ emissione e di riscatto di quote.
 
 951.31
 
-Credito
+Istituti di credito
 
 2 Il valore netto di inventario risulta dal valore venale degli investimenti dopo dedu-
 
@@ -2295,7 +2290,7 @@ giudice non disponga una diversa ripartizione.
 Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013
 (RU 2013 585; FF 2012 3229).
 
-Legge sugli investimenti collettivi
+Investimenti collettivi. LF
 
 951.31
 
@@ -2372,7 +2367,7 @@ RS 220. Ora: gli art. 957 segg. CO.
 
 951.31
 
-Credito
+Istituti di credito
 
 4.94 cambiamenti di persone responsabili della direzione del fondo, della
 SICAV o del gestore patrimoniale di investimenti collettivi di capitale,
@@ -2436,7 +2431,7 @@ Di detta mod. è tenuto conto in tutto il presente testo.
 
 951.31
 
-Legge sugli investimenti collettivi
+Investimenti collettivi. LF
 
 Sezione 5: Investimenti collettivi di capitale aperti multi-comparto
 Art. 92
@@ -2508,7 +2503,7 @@ RS 221.301
 
 951.31
 
-Credito
+Istituti di credito
 
 Art. 96
 
@@ -2581,7 +2576,7 @@ obbligazioni99.
 
 RS 220
 
-Legge sugli investimenti collettivi
+Investimenti collettivi. LF
 
 951.31
 
@@ -2653,7 +2648,7 @@ FF 2012 3229).
 
 951.31
 
-Credito
+Istituti di credito
 
 d.
 
@@ -2726,7 +2721,7 @@ lo 82.
 
 RS 220
 
-Legge sugli investimenti collettivi
+Investimenti collettivi. LF
 
 Art. 106
 
@@ -2809,7 +2804,7 @@ FF 2012 3229).
 951.31
 Art. 111
 
-Credito
+Istituti di credito
 
 Ditta
 
@@ -2873,7 +2868,7 @@ Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl – R
 Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013
 (RU 2013 585; FF 2012 3229).
 
-Legge sugli investimenti collettivi
+Investimenti collettivi. LF
 
 Art. 118
 
@@ -2938,7 +2933,7 @@ Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 201
 
 951.31
 
-Credito
+Istituti di credito
 
 c.
 
@@ -3001,7 +2996,7 @@ FF 2012 3229).
 
 42
 
-Legge sugli investimenti collettivi
+Investimenti collettivi. LF
 
 951.31
 
@@ -3038,8 +3033,11 @@ Art. 126
 
 Mandato
 
-1 Le persone seguenti designano una società di audit abilitata118 dalla FINMA:
+1 Le seguenti persone incaricano una società di audit abilitata dall’Autorità federale
 
+di sorveglianza dei revisori conformemente all’articolo 9a capoverso 1 della legge
+del 16 dicembre 2005118 sui revisori di effettuare una verifica conformemente
+all’articolo 24 della legge del 22 giugno 2007119 sulla vigilanza dei mercati finanziari:120
 a.
 
 la direzione del fondo per sé stessa e per i fondi di investimento che amministra;
@@ -3056,27 +3054,28 @@ d.
 
 la SICAF;
 
-e.119 il gestore patrimoniale di investimenti collettivi di capitale;
-f.
-
-il rappresentante di investimenti collettivi di capitale esteri.
-
 117
 
 Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013
 (RU 2013 585; FF 2012 3229).
-118 Nuova espressione giusta il n. 14 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei
-mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
-119 Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013
-(RU 2013 585; FF 2012 3229).
+118 RS 221.302
+119 RS 956.1
+120 Nuovo testo giusta il n. 4 dell’all. alla L del 20 giu. 2014 (Concentrazione della
+sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015
+(RU 2014 4073; FF 2013 5901).
 
 43
 
 951.31
 
-Credito
+Istituti di credito
 
-2 ...120
+e.121 il gestore patrimoniale di investimenti collettivi di capitale;
+f.
+
+il rappresentante di investimenti collettivi di capitale esteri.
+
+2 ...122
 3 Devono essere controllati dalla medesima società di audit:
 
 a.
@@ -3088,86 +3087,16 @@ b.
 la SICAV e, se del caso, la direzione del fondo che essa ha incaricato conformemente all’articolo 51 capoverso 5.
 
 4 La FINMA può consentire eccezioni nei casi di cui al capoverso 3 lettera b.
+5 Le persone menzionate al capoverso 1, i fondi d’investimento amministrati nonché
+tutte le società immobiliari appartenenti ai fondi immobiliari o alle società d’investimento immobiliare sottopongono il loro conto annuale ed eventualmente il loro
+conto di gruppo alla verifica di un’impresa di revisione sotto sorveglianza statale
+secondo i principi della revisione ordinaria del Codice delle obbligazioni123.124
+6 Il Consiglio federale disciplina i dettagli. Può autorizzare la FINMA a emanare
 
-Art. 127121
-
-Condizioni di abilitazione delle società di audit e degli auditor
-responsabili
-
-1 Le condizioni di abilitazione delle società di audit e degli auditor responsabili sono
-rette dall’articolo 26 della legge del 22 giugno 2007122 sulla vigilanza dei mercati
-finanziari.
-2 Il Consiglio federale può prevedere condizioni di abilitazione ulteriori o agevolate.
-
-Rimangono salve le disposizioni della legge del 16 dicembre 2005123 sui revisori.
-Art. 128124
-
-Compiti della società di audit
-
-1 La società di audit verifica se i titolari dell’autorizzazione adempiono le prescrizi-
-
-oni legali, contrattuali, statutarie e regolamentari ed effettua verifiche intermedie
-senza preavviso. Ogni anno controlla segnatamente:125
-a.
-
-il conto annuale del fondo di investimento, della SICAV, della società in
-accomandita per investimenti collettivi di capitale e della SICAF;
-
-b.
-
-il conto annuale di tutte le società immobiliari appartenenti al fondo immobiliare o alla società di investimento immobiliare;
-
-c.126 il prospetto, le informazioni chiave per gli investitori e il prospetto semplificato;
-d.127 il conto annuale della direzione del fondo, del gestore patrimoniale degli
-investimenti collettivi di capitale nonché del rappresentante degli investimenti collettivi di capitale esteri.
-
-120
-121
-122
-123
-124
-125
-126
-127
-
-44
-
-Abrogato dal n. 14 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari,
-con effetto dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
-Nuovo testo giusta il n. 14 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati
-finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
-RS 956.1
-RS 221.302
-Nuovo testo giusta il n. 14 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati
-finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
-Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013
-(RU 2013 585; FF 2012 3229).
-Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013
-(RU 2013 585; FF 2012 3229).
-Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013
-(RU 2013 585; FF 2012 3229).
-
-Legge sugli investimenti collettivi
-
-951.31
-
-2 Il Consiglio federale emana disposizioni d’esecuzione relative al contenuto e allo
-
-svolgimento della verifica, alla forma del resoconto e alle esigenze poste alla società
-di audit. Può autorizzare la FINMA ad emanare disposizioni d’esecuzione relative a
-questioni tecniche.
-Art. 129
-
-Segreto della verifica
-
-1 La società di audit ha il divieto di fornire agli investitori o a terzi le informazioni
-
-che le sono state confidate o di cui ha preso conoscenza nell’esercizio delle sue
-attività.
-2 Sono fatte salve le disposizioni federali e cantonali sull’obbligo di testimoniare e di
-
-informare le autorità.
-Art. 130128
+disposizioni d’esecuzione negli ambiti di portata ridotta, segnatamente negli ambiti
+prevalentemente tecnici.125
+Art. 127 a 129126
+Art. 130127
 
 Obblighi di informazione
 
@@ -3179,10 +3108,44 @@ inoltre tutte le informazioni necessarie all’adempimento del suo obbligo di ve
 2 La società di audit della banca depositaria e la società di audit degli altri titolari
 dell’autorizzazione si prestano collaborazione reciproca.
 
-Art. 131129
+121
+122
+123
+124
+
+125
+
+126
+
+127
+
+44
+
+Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013
+(RU 2013 585; FF 2012 3229).
+Abrogato dal n. 14 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari,
+con effetto dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
+RS 220
+Introdotto dal n. 4 dell’all. alla L del 20 giu. 2014 (Concentrazione della sorveglianza
+sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015
+(RU 2014 4073; FF 2013 5901).
+Introdotto dal n. 4 dell’all. alla L del 20 giu. 2014 (Concentrazione della sorveglianza
+sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015
+(RU 2014 4073; FF 2013 5901).
+Abrogati dal n. 4 dell’all. alla L del 20 giu. 2014 (Concentrazione della sorveglianza sulle
+imprese di revisione e sulle società di audit), con effetto dal 1° gen. 2015 (RU 2014 4073;
+FF 2013 5901).
+Nuovo testo giusta il n. 14 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati
+finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
+
+Investimenti collettivi. LF
+
+951.31
+
+Art. 131128
 
 Capitolo 2: Vigilanza
-Art. 132130
+Art. 132129
 
 Vigilanza
 
@@ -3192,29 +3155,14 @@ presente legge e sorveglia l’osservanza delle disposizioni legali, contrattual
 2 Essa non controlla l’opportunità politico-commerciale delle decisioni prese dai
 
 titolari dell’autorizzazione.
-
-128
-
-Nuovo testo giusta il n. 14 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati
-finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
-129 Abrogato dal n. 14 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari,
-con effetto dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
-130 Nuovo testo giusta il n. 14 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati
-finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
-
-45
-
-951.31
-Art. 133131
-
-Credito
+Art. 133130
 
 Strumenti di vigilanza
 
 1 In caso di violazione delle disposizioni contrattuali, statutarie e regolamentari sono
 
 applicabili per analogia gli strumenti di vigilanza di cui agli articoli 30–37 della
-legge del 22 giugno 2007132 sulla vigilanza dei mercati finanziari.133
+legge del 22 giugno 2007131 sulla vigilanza dei mercati finanziari.132
 2 L’articolo 37 della legge del 22 giugno 2007 sulla vigilanza dei mercati finanziari
 si applica per analogia anche all’approvazione secondo la presente legge.
 3 Se i diritti degli investitori risultano minacciati, la FINMA può obbligare i titolari
@@ -3224,7 +3172,7 @@ dell’autorizzazione a prestare garanzie.
 
 FINMA può, a spese della parte inadempiente, eseguire essa stessa l’operazione
 ordinata.
-Art. 134134
+Art. 134133
 
 Liquidazione
 
@@ -3237,6 +3185,31 @@ Misure in caso di attività non autorizzata o non approvata
 1 La FINMA può disporre lo scioglimento di persone che operano senza la sua
 
 autorizzazione o approvazione.
+128
+129
+130
+131
+132
+133
+
+Abrogato dal n. 14 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari,
+con effetto dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
+Nuovo testo giusta il n. 14 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati
+finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
+Nuovo testo giusta il n. 14 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati
+finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
+RS 956.1
+Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013
+(RU 2013 585; FF 2012 3229).
+Nuovo testo giusta il n. 14 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati
+finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
+
+45
+
+951.31
+
+Istituti di credito
+
 2 Per tutelare gli interessi degli investitori, la FINMA può prescrivere la trasforma-
 
 zione dell’investimento collettivo di capitale in una forma conforme alla legge.
@@ -3251,52 +3224,30 @@ di investimento.
 2 Essa può revocare i periti designati dai fondi immobiliari o dalle società immobi-
 
 liari di investimento.
-Art. 137135
+Art. 137134
 
 Dichiarazione di fallimento
 
 1 Ove vi sia un timore fondato che il titolare dell’autorizzazione ai sensi dell’arti-
 
-colo 13 capoverso 2 lettere a–d o f sia eccessivamente indebitato o abbia seri pro131
-132
-133
-134
-135
-
-46
-
-Nuovo testo giusta il n. 14 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati
-finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
-RS 956.1
-Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013
-(RU 2013 585; FF 2012 3229).
-Nuovo testo giusta il n. 14 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati
-finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
-Nuovo testo giusta il n. 3 dell’all. alla LF del 18 mar. 2011 (Garanzia dei depositi), in
-vigore dal 1° set. 2011 (RU 2011 3919; FF 2010 3513).
-
-Legge sugli investimenti collettivi
-
-951.31
-
-blemi di liquidità e se non vi è alcuna prospettiva di risanamento o il risanamento è
-fallito, la FINMA gli revoca l’autorizzazione, dichiara il fallimento e lo rende pubblico.136
+colo 13 capoverso 2 lettere a–d o f sia eccessivamente indebitato o abbia seri problemi di liquidità e se non vi è alcuna prospettiva di risanamento o il risanamento è
+fallito, la FINMA gli revoca l’autorizzazione, dichiara il fallimento e lo rende pubblico.135
 2 Le disposizioni relative alla procedura concordataria (art. 293–336 della LF dell’11
 
-apr. 1889 sulla esecuzione e sul fallimento137), alla moratoria del diritto della società
-anonima (art. 725 e 725a del Codice delle obbligazioni138) e all’avviso al giudice
+apr. 1889 sulla esecuzione e sul fallimento136), alla moratoria del diritto della società
+anonima (art. 725 e 725a del Codice delle obbligazioni137) e all’avviso al giudice
 (art. 728c cpv. 3 del Codice delle obbligazioni) non si applicano al titolare
 dell’autorizzazione di cui al capoverso 1.
 3 La FINMA nomina uno o più liquidatori del fallimento. Essi sottostanno alla sua
 
-vigilanza e su richiesta le fanno rapporto.139
-Art. 138140
+vigilanza e su richiesta le fanno rapporto.138
+Art. 138139
 
 Effetti e svolgimento
 
 1 Il decreto di fallimento ha gli effetti di una dichiarazione di fallimento secondo gli
 
-articoli 197–220 della legge federale dell’11 aprile 1889141 sulla esecuzione e sul
+articoli 197–220 della legge federale dell’11 aprile 1889140 sulla esecuzione e sul
 fallimento (LEF).
 2 Fatti
 
@@ -3304,7 +3255,33 @@ salvi gli articoli 138a–138c, il fallimento deve essere liquidato conformement
 
 3 La FINMA può prendere decisioni e disposizioni derogatorie.
 
-Art. 138a142
+134
+135
+136
+137
+138
+139
+140
+
+46
+
+Nuovo testo giusta il n. 3 dell’all. alla LF del 18 mar. 2011 (Garanzia dei depositi), in
+vigore dal 1° set. 2011 (RU 2011 3919; FF 2010 3513).
+Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013
+(RU 2013 585; FF 2012 3229).
+RS 281.1
+RS 220
+Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013
+(RU 2013 585; FF 2012 3229).
+Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013
+(RU 2013 585; FF 2012 3229).
+RS 281.1
+
+Investimenti collettivi. LF
+
+Art. 138a141
+
+951.31
 
 Assemblea dei creditori e comitato dei creditori
 
@@ -3326,32 +3303,7 @@ un’assemblea dei creditori o istituito un comitato dei creditori per ogni segm
 patrimoniale.
 3 La FINMA non è vincolata alle proposte del liquidatore del fallimento.
 
-136
-137
-138
-139
-140
-141
-142
-
-Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013
-(RU 2013 585; FF 2012 3229).
-RS 281.1
-RS 220
-Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013
-(RU 2013 585; FF 2012 3229).
-Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013
-(RU 2013 585; FF 2012 3229).
-RS 281.1
-Introdotto dal della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585;
-FF 2012 3229).
-
-47
-
-951.31
-Art. 138b143
-
-Credito
+Art. 138b142
 
 Ripartizione e chiusura della procedura
 
@@ -3362,14 +3314,14 @@ FINMA.
 3 La FINMA prende le disposizioni necessarie per chiudere la procedura. Rende
 
 pubblica la chiusura.
-Art. 138c144
+Art. 138c143
 
 Procedure estere di insolvenza
 
-Gli articoli 37f e 37g della legge dell’8 novembre 1934145 sulle banche si applicano
+Gli articoli 37f e 37g della legge dell’8 novembre 1934144 sulle banche si applicano
 per analogia al riconoscimento dei decreti esteri di fallimento e delle misure estere di
 insolvenza nonché al coordinamento con la procedura estera di insolvenza.
-Art. 139146
+Art. 139145
 
 Obbligo di informazione
 
@@ -3379,35 +3331,17 @@ mettere a disposizione della FINMA tutte le informazioni e i documenti necessari
 all’adempimento del suo compito.
 2 La FINMA può obbligare i titolari dell’autorizzazione a fornirle le informazioni
 
-necessarie all’adempimento del suo compito.147
-Art. 140
+necessarie all’adempimento del suo compito.146
 
-Notificazione delle sentenze
-
-I tribunali civili cantonali e il Tribunale federale notificano gratuitamente alla
-FINMA copia integrale delle sentenze rese nelle controversie tra le persone o società
-sottoposte alla presente legge e gli investitori.
-Art. 141148
-
-Assistenza amministrativa
-
-In conformità con l’articolo 42 capoversi 2–4 della legge del 22 giugno 2007149 sulla
-vigilanza dei mercati finanziari, la FINMA può trasmettere alle autorità estere di
-vigilanza sui mercati finanziari informazioni e documenti non accessibili al pubblico
-riguardanti titolari dell’autorizzazione ai sensi dell’articolo 13 capoverso 2, se tali
-autorità sono responsabili nel loro territorio della vigilanza sull’attività dei titolari
-dell’autorizzazione.
-
+141
+142
 143
 144
 145
 146
-147
-148
-149
 
-48
-
+Introdotto dal della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585;
+FF 2012 3229).
 Introdotto dal della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585;
 FF 2012 3229).
 Introdotto dal della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585;
@@ -3417,23 +3351,38 @@ Nuovo testo giusta il n. 14 dell’all. alla LF del 22 giu. 2007 sulla vigilanza
 finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
 Introdotto dal della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585;
 FF 2012 3229).
-Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013
-(RU 2013 585; FF 2012 3229).
-RS 956.1
 
-Legge sugli investimenti collettivi
+47
 
 951.31
+Art. 140
 
-Art. 142150
-Art. 143151
+Istituti di credito
+
+Notificazione delle sentenze
+
+I tribunali civili cantonali e il Tribunale federale notificano gratuitamente alla
+FINMA copia integrale delle sentenze rese nelle controversie tra le persone o società
+sottoposte alla presente legge e gli investitori.
+Art. 141147
+
+Assistenza amministrativa
+
+In conformità con l’articolo 42 capoversi 2–4 della legge del 22 giugno 2007148 sulla
+vigilanza dei mercati finanziari, la FINMA può trasmettere alle autorità estere di
+vigilanza sui mercati finanziari informazioni e documenti non accessibili al pubblico
+riguardanti titolari dell’autorizzazione ai sensi dell’articolo 13 capoverso 2, se tali
+autorità sono responsabili nel loro territorio della vigilanza sull’attività dei titolari
+dell’autorizzazione.
+Art. 142149
+Art. 143150
 
 Verifiche transfrontaliere
 
 1 In
 
 conformità con l’articolo 43 capoversi 2 lettere a e b e 4 della legge del
-22 giugno 2007152 sulla vigilanza dei mercati finanziari, la FINMA può permettere
+22 giugno 2007151 sulla vigilanza dei mercati finanziari, la FINMA può permettere
 alle autorità estere di vigilanza sui mercati finanziari di effettuare verifiche dirette
 presso titolari dell’autorizzazione ai sensi dell’articolo 13 capoverso 2, se tali autorità sono responsabili nel loro territorio della vigilanza sull’attività dei titolari
 dell’autorizzazione.
@@ -3443,30 +3392,29 @@ dell’autorizzazione.
 lanza estera intende prendere visione di informazioni che concernono direttamente o
 indirettamente singoli investitori, la FINMA raccoglie essa stessa le informazioni e
 le trasmette all’autorità di vigilanza sui mercati finanziari richiedente. La procedura
-è retta dalla legge federale del 20 dicembre 1968153 sulla procedura amministrativa.
+è retta dalla legge federale del 20 dicembre 1968152 sulla procedura amministrativa.
 Art. 144
 
-Rilevamento e notifica di dati154
+Rilevamento e notifica di dati153
 
 1 Per garantire la trasparenza del mercato degli investimenti collettivi di capitale o
-
 esercitare la sua attività di vigilanza, la FINMA è autorizzata a rilevare dati relativi
 all’attività commerciale dei titolari dell’autorizzazione e all’evoluzione degli
 investimenti collettivi di capitale da essi amministrati o rappresentati. Essa può
-incaricare terzi del rilevamento di questi dati oppure obbligare i titolari dell’autorizzazione a notificarglieli.155
-2 I terzi incaricati devono serbare il segreto sui dati rilevati.
-3 Sono fatti salvi gli obblighi di fornire informazioni statistiche alla Banca nazionale
-svizzera sanciti dalla legge federale del 3 ottobre 2003156 sulla Banca nazionale e la
-competenza della FINMA e della Banca nazionale di scambiarsi dati.
 
+147
+148
+149
 150
 151
 152
 153
-154
-155
-156
 
+48
+
+Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013
+(RU 2013 585; FF 2012 3229).
+RS 956.1
 Abrogato dal n. 14 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari,
 con effetto dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
 Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013
@@ -3475,15 +3423,16 @@ RS 956.1
 RS 172.021
 Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013
 (RU 2013 585; FF 2012 3229).
-Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013
-(RU 2013 585; FF 2012 3229).
-RS 951.11
 
-49
+Investimenti collettivi. LF
 
 951.31
 
-Credito
+incaricare terzi del rilevamento di questi dati oppure obbligare i titolari dell’autorizzazione a notificarglieli.154
+2 I terzi incaricati devono serbare il segreto sui dati rilevati.
+3 Sono fatti salvi gli obblighi di fornire informazioni statistiche alla Banca nazionale
+svizzera sanciti dalla legge federale del 3 ottobre 2003155 sulla Banca nazionale e la
+competenza della FINMA e della Banca nazionale di scambiarsi dati.
 
 Titolo sesto: Responsabilità e disposizioni penali
 Capitolo 1: Responsabilità
@@ -3535,15 +3484,32 @@ al liquidatore.
 
 2 La responsabilità ai sensi del capoverso 1 si applica anche ai periti incaricati delle
 
-stime e al rappresentante della comunità degli investitori.157
+stime e al rappresentante della comunità degli investitori.156
 3 Chiunque delega a un terzo l’esecuzione di un compito risponde del danno causato
 
 da costui, sempreché non provi di aver usato la diligenza richiesta dalle circostanze
 in materia di scelta, di istruzione e di sorveglianza. Il Consiglio federale può stabilire
-le esigenze relative alla sorveglianza. È fatto salvo l’articolo 31 capoverso 6.158
+le esigenze relative alla sorveglianza. È fatto salvo l’articolo 31 capoverso 6.157
+
+154
+
+Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013
+(RU 2013 585; FF 2012 3229).
+155 RS 951.11
+156 Nuovo testo giusta il n. 14 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati
+finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
+157 Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013
+(RU 2013 585; FF 2012 3229).
+
+49
+
+951.31
+
+Istituti di credito
+
 4 La responsabilità degli organi della direzione del fondo, della SICAV e della
 
-SICAF è retta dalle disposizioni del Codice delle obbligazioni159 relative alla società
+SICAF è retta dalle disposizioni del Codice delle obbligazioni158 relative alla società
 anonima.
 5 La responsabilità della società in accomandita per investimenti collettivi di capitale
 
@@ -3556,20 +3522,6 @@ Solidarietà e regresso
 
 te nella misura in cui il danno le può essere imputato personalmente a motivo della
 sua colpa e delle circostanze.
-157
-
-Nuovo testo giusta il n. 14 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati
-finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
-158 Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013
-(RU 2013 585; FF 2012 3229).
-159 RS 220
-
-50
-
-Legge sugli investimenti collettivi
-
-951.31
-
 2 L’attore può proporre azione nei confronti di più responsabili per la totalità del
 
 danno e chiedere al giudice di stabilire nell’ambito della medesima procedura il
@@ -3597,51 +3549,49 @@ Delitti
 1 È punito con una pena detentiva sino a tre anni o con una pena pecuniaria chiun-
 
 que, intenzionalmente:
-a.160 ...
+a.159 ...
 b.
 
 costituisce senza autorizzazione o senza approvazione un investimento collettivo di capitale;
 
-c.161 ...
-d.162 distribuisce senza autorizzazione o senza approvazione investimenti collettivi di capitale svizzeri o esteri;
+c.160 ...
+
+158
+159
+
+RS 220
+Abrogata dal n. 14 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari,
+con effetto dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
+160 Abrogata dal n. 14 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari,
+con effetto dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
+
+50
+
+Investimenti collettivi. LF
+
+951.31
+
+d.161 distribuisce senza autorizzazione o senza approvazione investimenti collettivi di capitale svizzeri o esteri;
 e.
 
 non tiene una contabilità regolare o non conserva conformemente alle prescrizioni i libri, i giustificativi e i documenti;
 
-f.163 nel conto annuale, nel rapporto annuale, nel rapporto semestrale, nel prospetto e nelle informazioni chiave per gli investitori o nel prospetto semplificato o in altre informazioni:
+f.162 nel conto annuale, nel rapporto annuale, nel rapporto semestrale, nel prospetto e nelle informazioni chiave per gli investitori o nel prospetto semplificato o in altre informazioni:
 1. fornisce indicazioni false o tace fatti importanti,
 2. non fornisce tutte le indicazioni prescritte;
-
-160
-
-Abrogata dal n. 14 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari,
-con effetto dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
-161 Abrogata dal n. 14 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari,
-con effetto dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
-162 Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013
-(RU 2013 585; FF 2012 3229).
-163 Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013
-(RU 2013 585; FF 2012 3229).
-
-51
-
-951.31
-
-Credito
-
-g.164 trattandosi del conto annuale, del rapporto annuale, del rapporto semestrale,
+g.163 trattandosi del conto annuale, del rapporto annuale, del rapporto semestrale,
 del prospetto, delle informazioni chiave per gli investitori o del prospetto
 semplificato:
 1. non li allestisce o non li allestisce in modo regolare,
 2. non li pubblica o non li pubblica entro il termine prescritto,
 3. non li presenta o non li presenta entro il termine prescritto alla FINMA,
-4. ...165
+4. ...164
 h.
 
 fornisce indicazioni false o rifiuta di fornire indicazioni alla società di audit,
 all’incaricato dell’inchiesta, all’amministratore, al liquidatore o alla FINMA;
 
-i.166 ...
+i.165 ...
 j.
 
 in quanto perito incaricato delle stime, viola gravemente gli obblighi che gli
@@ -3656,7 +3606,34 @@ in qualità di organo, di impiegato, di mandatario o di liquidatore di una direz
 2 È punito con la multa sino a 250 000 franchi chi ha agito per negligenza.
 3 In caso di recidiva entro cinque anni da una condanna passata in giudicato, la pena
 
-pecuniaria è di almeno 45 aliquote giornaliere.167
+pecuniaria è di almeno 45 aliquote giornaliere.166
+
+161
+162
+163
+164
+165
+166
+
+Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013
+(RU 2013 585; FF 2012 3229).
+Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013
+(RU 2013 585; FF 2012 3229).
+Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013
+(RU 2013 585; FF 2012 3229).
+Abrogato dal n. 14 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari,
+con effetto dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
+Abrogata dal n. 14 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari,
+con effetto dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
+Nuovo testo giusta il n. 14 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati
+finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
+
+51
+
+951.31
+
+Istituti di credito
+
 Art. 149
 
 Contravvenzioni
@@ -3672,17 +3649,7 @@ b.
 
 fornisce indicazioni non ammesse, false o fallaci nella pubblicità su un investimento collettivo di capitale;
 
-c.168 distribuisce un portafoglio collettivo interno;
-
-164
-165
-166
-167
-168
-169
-
-52
-
+c.167 distribuisce un portafoglio collettivo interno;
 d.
 
 non effettua le comunicazioni prescritte alla FINMA, alla Banca nazionale
@@ -3690,46 +3657,58 @@ svizzera o agli investitori o vi inserisce false indicazioni;
 
 e.
 
-distribuisce a investitori non qualificati un prodotto strutturato senza che:169
-
-Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013
-(RU 2013 585; FF 2012 3229).
-Abrogato dal n. 14 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari,
-con effetto dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
-Abrogata dal n. 14 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari,
-con effetto dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
-Nuovo testo giusta il n. 14 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati
-finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
-Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013
-(RU 2013 585; FF 2012 3229).
-Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013
-(RU 2013 585; FF 2012 3229).
-
-Legge sugli investimenti collettivi
-
-951.31
-
+distribuisce a investitori non qualificati un prodotto strutturato senza che:168
 1. siano rispettate le condizioni di cui all’articolo 5 capoverso 1 lettera a,
 2. vi sia un prospetto semplificato,
-3.170 nel prospetto semplificato siano menzionate le indicazioni di cui
+3.169 nel prospetto semplificato siano menzionate le indicazioni di cui
 all’articolo 5 capoverso 2 lettera c.
+
 2 È punito con la multa sino a 150 000 franchi chi ha agito per negligenza.
 3 In caso di recidiva entro cinque anni da una condanna passata in giudicato, la multa
 
-è di almeno 10 000 franchi.171
-4 ...172
+è di almeno 10 000 franchi.170
+4 ...171
 
-Art. 150173
+Art. 150172
 
 Perseguimento penale in caso di violazione del segreto di clienti
 
 Il perseguimento penale e il giudizio delle infrazioni al segreto di clienti (art. 148
 cpv. 1 lett. k) incombono ai Cantoni.
-Art. 151174
+Art. 151173
 
-Titolo settimo: Disposizioni finali175
-Capitolo 1: Esecuzione; abrogazione e modifica del diritto vigente176
-Art. 152177
+167
+168
+169
+170
+171
+172
+173
+
+52
+
+Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013
+(RU 2013 585; FF 2012 3229).
+Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013
+(RU 2013 585; FF 2012 3229).
+Nuovo testo giusta il n. 14 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati
+finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
+Nuovo testo giusta il n. 14 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati
+finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
+Abrogato dal n. 14 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari,
+con effetto dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
+Nuovo testo giusta il n. 14 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati
+finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
+Abrogato dal n. 14 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari,
+con effetto dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
+
+Investimenti collettivi. LF
+
+951.31
+
+Titolo settimo: Disposizioni finali174
+Capitolo 1: Esecuzione; abrogazione e modifica del diritto vigente175
+Art. 152176
 
 Esecuzione
 
@@ -3743,39 +3722,7 @@ Abrogazione e modifica del diritto vigente
 
 L’abrogazione e la modifica del diritto vigente sono disciplinate nell’allegato.
 
-170
-171
-172
-173
-174
-175
-176
-177
-
-Nuovo testo giusta il n. 14 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati
-finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
-Nuovo testo giusta il n. 14 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati
-finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
-Abrogato dal n. 14 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari,
-con effetto dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
-Nuovo testo giusta il n. 14 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati
-finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
-Abrogato dal n. 14 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari,
-con effetto dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
-Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013
-(RU 2013 585; FF 2012 3229).
-Introdotto dal n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585;
-FF 2012 3229).
-Nuovo testo giusta il n. 14 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati
-finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
-
-53
-
-951.31
-
-Credito
-
-Capitolo 2: Disposizioni transitorie178
+Capitolo 2: Disposizioni transitorie177
 Art. 154
 
 Disposizioni transitorie per i fondi di investimento svizzeri
@@ -3792,13 +3739,37 @@ a.
 pubblicare un prospetto semplificato per ogni fondo immobiliare e per ogni
 altro fondo per investimenti tradizionali;
 
-b.179 fornire alla FINMA la prova che i gestori patrimoniali di investimenti collettivi di capitale svizzeri da esse incaricati sottostanno a una vigilanza statale.
+b.178 fornire alla FINMA la prova che i gestori patrimoniali di investimenti collettivi di capitale svizzeri da esse incaricati sottostanno a una vigilanza statale.
 3 Entro un anno a contare dall’entrata in vigore della presente legge le direzioni dei
 
 fondi devono sottoporre per approvazione alla FINMA il testo adattato dei regolamenti dei fondi.
 4 In casi particolari la FINMA può prorogare i termini menzionati nel presente
 
 articolo.
+
+174
+175
+176
+177
+178
+
+Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013
+(RU 2013 585; FF 2012 3229).
+Introdotto dal n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585;
+FF 2012 3229).
+Nuovo testo giusta il n. 14 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati
+finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
+Introdotto dal n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585;
+FF 2012 3229).
+Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013
+(RU 2013 585; FF 2012 3229).
+
+53
+
+951.31
+
+Istituti di credito
+
 Art. 155
 
 Disposizioni transitorie per gli investimenti collettivi
@@ -3826,20 +3797,6 @@ di investimenti collettivi di capitale esteri devono pubblicare e presentare all
 FINMA un prospetto semplificato per ogni investimento collettivo di capitale estero
 da essi rappresentato in Svizzera e ivi paragonabile a un fondo immobiliare o a un
 altro fondo per investimenti tradizionali.
-
-178
-
-Introdotto dal n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585;
-FF 2012 3229).
-179 Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013
-(RU 2013 585; FF 2012 3229).
-
-54
-
-Legge sugli investimenti collettivi
-
-951.31
-
 2 Entro un anno a contare dall’entrata in vigore della presente legge i rappresentanti
 
 di investimenti collettivi di capitale esteri devono fornire alla FINMA la prova della
@@ -3856,7 +3813,7 @@ a.
 
 le SICAF;
 
-b.180 i gestori patrimoniali di investimenti collettivi di capitale.
+b.179 i gestori patrimoniali di investimenti collettivi di capitale.
 2 Entro un anno a contare dall’entrata in vigore della presente legge essi ne devono
 
 soddisfare le esigenze e presentare un’istanza di autorizzazione o di approvazione.
@@ -3867,7 +3824,19 @@ contare dall’entrata in vigore della presente legge.
 4 In casi particolari la FINMA può prorogare i termini menzionati nel presente
 
 articolo.
+
+179
+
+54
+
+Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013
+(RU 2013 585; FF 2012 3229).
+
+Investimenti collettivi. LF
+
 Art. 158
+
+951.31
 
 Disposizioni transitorie per i soggetti giuridici che utilizzano
 una designazione ai sensi dell’articolo 12
@@ -3880,7 +3849,7 @@ dici la cui designazione viola l’articolo 12 devono adeguarla.
 FINMA accorda una proroga al soggetto giuridico. Trascorsa infruttuosa la proroga,
 la FINMA pronuncia lo scioglimento del soggetto giuridico in vista della sua liquidazione e designa i liquidatori.
 
-Capitolo 3:181
+Capitolo 3:180
 Disposizioni transitorie della modifica del 28 settembre 2012
 Art. 158a
 
@@ -3892,19 +3861,6 @@ di capitale svizzeri
 2012 le direzioni dei fondi, le SICAV e le società in accomandita per investimenti
 collettivi di capitale sottopongono per approvazione alla FINMA i testi adattati dei
 contratti del fondo, dei regolamenti di investimento e dei contratti di società.
-180
-
-Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013
-(RU 2013 585; FF 2012 3229).
-181 Introdotto dal n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585;
-FF 2012 3229).
-
-55
-
-951.31
-
-Credito
-
 2 Le direzioni dei fondi e le SICAV che hanno delegato all’estero decisioni di inve-
 
 stimenti collettivi di capitale svizzeri senza che tra la FINMA e le autorità rilevanti
@@ -3928,9 +3884,20 @@ un gestore patrimoniale di investimenti collettivi di capitale ai sensi dell’a
 2 Entro due anni a contare dall’entrata in vigore della modifica, le banche depositarie
 confermano alla FINMA che la custodia del patrimonio del fondo di investimenti
 collettivi di capitale svizzeri esistenti è stata trasferita unicamente a depositari terzi e
+
+180
+
+Introdotto dal n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585;
+FF 2012 3229).
+
+55
+
+951.31
+
+Istituti di credito
+
 collettivi autorizzati secondo l’articolo 73 e che questo trasferimento è nell’interesse
 di una custodia adeguata.
-
 Art. 158c
 
 Disposizioni transitorie per gestori patrimoniali e direzioni
@@ -3957,13 +3924,6 @@ collettivi di capitale
 tano assoggettati alla presente legge in seguito alla modifica del 28 settembre 2012
 si annunciano alla FINMA entro sei mesi a contare dall’entrata in vigore di tale
 modifica.
-
-56
-
-Legge sugli investimenti collettivi
-
-951.31
-
 2 Entro due anni a contare dall’entrata in vigore della modifica, si conformano ai
 
 requisiti legali e presentano un’istanza di autorizzazione. Possono proseguire
@@ -3986,7 +3946,13 @@ Svizzera, a investitori non qualificati devono soddisfare le esigenze previste d
 nuovo articolo 120 capoverso 2.
 6 In casi particolari la FINMA può prorogare i termini previsti nel presente articolo.
 
+56
+
+Investimenti collettivi. LF
+
 Art. 158e
+
+951.31
 
 Disposizioni transitorie concernenti i privati facoltosi
 di cui all’articolo 10 capoverso 3bis
@@ -3995,43 +3961,43 @@ I privati facoltosi che entro due anni dall’entrata in vigore della modifica d
 28 settembre 2012 non adempiono le condizioni di cui all’articolo 10 capoverso 3bis
 non potranno più investire in investimenti collettivi di capitale riservati agli investitori qualificati.
 
-Capitolo 4: Referendum ed entrata in vigore182
+Capitolo 4: Referendum ed entrata in vigore181
 Art. 159
 
-...183
+...182
 
 1 La presente legge sottostà a referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 2007184
+Data dell’entrata in vigore: 1° gennaio 2007183
 
-182
+181
 
 Introdotto dal n. I della LF del 28 set. 2012, in vigore dal 1° mar. 2013 (RU 2013 585;
 FF 2012 3229).
-183 Abrogata dal n. I della LF del 28 set. 2012, con effetto dal 1° mar. 2013 (RU 2013 585;
+182 Abrogata dal n. I della LF del 28 set. 2012, con effetto dal 1° mar. 2013 (RU 2013 585;
 FF 2012 3229).
-184 DCF del 22 nov. 2006
+183 DCF del 22 nov. 2006
 
 57
 
 951.31
 
-Credito
+Istituti di credito
 
 Allegato
 (art. 153)
 
 Abrogazione e modifica del diritto vigente
 I
-La legge federale del 18 marzo 1994185 sui fondi di investimento è abrogata.
+La legge federale del 18 marzo 1994184 sui fondi di investimento è abrogata.
 II
 Le leggi federali qui appresso sono modificate come segue:
 
-…186
+…185
 
+184
 185
-186
 
 58
 
