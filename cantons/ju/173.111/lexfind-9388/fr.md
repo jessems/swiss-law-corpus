@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "173.111"
 title: "Ordonnance sur le personnel de l'Etat"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/49668/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/49670/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9388"
 format: "pdf"
 ---
@@ -324,6 +324,11 @@ obligatoire
 Art. 22 1 Le Service de l'enseignement gère une centrale des remplacements
 chargée de pourvoir aux remplacements des enseignants de la scolarité
 obligatoire empêchés de dispenser leurs leçons.
+1bis
+
+Les candidats à des remplacements sont tenus de s'inscrire à la centrale
+des remplacements. En principe, aucun remplacement ne peut être confié à
+des personnes qui n'y sont pas inscrites.13)
 2
 
 La centrale des remplacements peut répondre à des demandes spécifiques
@@ -353,24 +358,50 @@ et de formation, pour leur personnel respectif, sont compétents pour autoriser
 le remplacement ou l'engagement de personnel enseignant jusqu’à une
 année au maximum.
 
-Renvoi
+Remplacement
+d'un enseignant
+et prise en
+charge des
+élèves
 
-Art. 25 Le statut et les normes de rétributions des remplaçants, les motifs de
-remplacements, les droits et les obligations des enseignants remplacés sont
-réglés par une ordonnance particulière.
+Art. 2514) 1 Toute absence prévisible d'un enseignant annoncée au moins une
+semaine à l'avance auprès de la direction donne lieu à l'engagement d'un
+remplaçant afin de garantir, dans toute la mesure du possible, le suivi du
+programme pédagogique.
+
+6
+
+173.111
+
+2
+
+Dans les autres cas, la direction organise la prise en charge des élèves
+durant la première journée avec les enseignants disponibles.
+Durée du
+remplacement
+
+Art. 25a13) 1 La durée du remplacement est déterminée par le temps
+d'absence de l'enseignant remplacé. Le retour de l'enseignant met fin à
+l'activité du remplaçant.
+2
+
+En cas de congé, l'enseignant remplacé ne peut pas, par un retour
+prématuré, mettre fin à un remplacement dont la durée avait été
+préalablement fixée par l'autorité compétente.
+3
+
+En cas de maladie ou d'accident du remplaçant, ce dernier, lorsqu'il a
+débuté son activité mais que la durée de celle-ci n'a pas encore été définie,
+est payé, en fonction des périodes prévues d'enseignement, pendant 30 jours
+d'incapacité au maximum. Si la période d'activité avait été arrêtée, seule celleci est rémunérée. Les dispositions relatives à l'assurance perte de gain sont
+réservées.
 SECTION 2 : Autorités d'engagement
-
 Autorités
 d'engagement
 
 Art. 26 1 Le Département de la Formation, de la Culture et des Sports
 engage les enseignants au bénéfice d'un contrat de durée indéterminée et
 ceux engagés temporairement pour une durée supérieure à douze mois.
-
-6
-
-173.111
-
 2
 
 Le Service de l'enseignement et le Centre jurassien d'enseignement et de
@@ -393,11 +424,17 @@ revues spécialisées.
 
 La mise au concours interne est publiée par le biais d'Intranet et par voie de
 circulaire interne.
+
+7
+
+173.111
+
 4
 
 Le Service de l'enseignement et le Centre jurassien d'enseignement et de
 formation déterminent les autres moyens d’informer le public sur les postes à
 repourvoir.
+
 b) Contenu
 
 Art. 28 La mise au concours contient les rubriques suivantes :
@@ -429,15 +466,12 @@ postulations pour les enseignants dépendant du Service de l'enseignement.
 La commission d’école procède à l’examen des candidatures, ainsi qu’aux
 présélections et aux auditions.
 
-7
-
-173.111
-
 3
 
 Le Service de l'enseignement recueille les postulations des enseignants de
 la pédagogie spécialisée. Il procède à l'examen des candidatures, aux
 présélections et aux auditions.
+
 b) Pour les
 enseignants
 relevant du
@@ -455,6 +489,16 @@ Art. 31 Le Service de l'enseignement et le Centre jurassien d'enseignement
 et de formation peuvent procéder à une évaluation complémentaire des
 candidatures.
 
+2
+
+La direction de la division organise et procède à l’examen des candidatures,
+ainsi qu’aux présélections et aux auditions. Le directeur général du Centre
+jurassien d'enseignement et de formation peut participer à la procédure.
+
+8
+
+173.111
+
 Proposition
 d'engagement
 
@@ -463,20 +507,12 @@ l'enseignement de la scolarité obligatoire, la commission d’école adresse un
 proposition motivée d'engagement au Service de l'enseignement.
 Parallèlement, la commission d'école informe par écrit les intéressés du sort
 de leur candidature dans le cadre de la proposition formulée.
-
-2
-
-La direction de la division organise et procède à l’examen des candidatures,
-ainsi qu’aux présélections et aux auditions. Le directeur général du Centre
-jurassien d'enseignement et de formation peut participer à la procédure.
-
 2
 
 A l’issue de la procédure d'évaluation des candidatures pour l'enseignement
 au Centre jurassien d'enseignement et de formation, la direction de la division
 adresse une proposition motivée d'engagement au Centre jurassien
 d'enseignement et de formation.
-
 3
 
 La proposition d'engagement comprend les éléments suivants :
@@ -492,11 +528,6 @@ La proposition d'engagement à l'intention du Département de la Formation,
 de la Culture et des Sports est accompagnée du préavis du Service de
 l'enseignement ou du Centre jurassien d'enseignement et de formation pour
 les enseignants qui relèvent de leurs compétences respectives.
-
-8
-
-173.111
-
 Communication
 aux candidats
 
@@ -519,6 +550,10 @@ Art. 34 1 Le supérieur hiérarchique a notamment les tâches suivantes :
 a) il établit une description pour chaque poste de son unité, conformément
 aux directives du Service des ressources humaines;
 b) il donne aux employés les instructions utiles à l'exercice de leurs tâches;
+
+9
+
+173.111
 c) il s'assure du respect des dispositions légales et réglementaires, ainsi que
 de ses instructions;
 d) il soutient et motive les employés dans l'accomplissement de leurs tâches;
@@ -535,6 +570,7 @@ et d'évaluation.
 
 Restent réservées les dispositions légales particulières applicables au corps
 enseignant.
+
 Tâches de
 l'employé
 
@@ -549,10 +585,6 @@ a) le titre et la dénomination de la fonction;
 b) les liens hiérarchiques;
 c) la mission et les tâches de l'employé;
 d) le profil requis.
-9
-
-173.111
-
 2
 
 La description de poste est révisée régulièrement en fonction des besoins.
@@ -583,12 +615,15 @@ matière informatique.
 Il les informe des principaux droits et devoirs de l'employé et leur précise le
 programme de formation en relation avec leur fonction.
 
+10
+
+173.111
+
 3
 
 Les correspondants en matière de ressources humaines donnent les
 informations complémentaires et s'assurent de la bonne intégration des
 nouveaux employés.
-
 b) Dans les
 écoles
 
@@ -600,7 +635,12 @@ l'intégration des nouveaux enseignants.
 Elles veillent à ce que leur soit présenté le fonctionnement général de l'école
 et les informent des droits et devoirs définis dans la description de poste des
 enseignants.
+3
 
+Avant son entrée en fonction, le remplaçant doit être informé de manière
+détaillée de sa tâche par l'enseignant remplacé. Dans les cas de force
+majeure, la responsabilité en incombe au directeur de l'établissement ou au
+collègue le plus apte à informer le remplaçant.13)
 c) Supervision et
 informations
 communes
@@ -620,11 +660,6 @@ Ils collaborent dans la diffusion d'informations aux nouveaux employés.
 Art. 40 1 Il est interdit à l’employé de solliciter, de se faire promettre ou
 d’accepter, pour lui ou pour autrui, des dons et des avantages en rapport avec
 l’exécution de son travail.
-
-10
-
-173.111
-
 2
 
 Les avantages de faible importance conformes aux usages sociaux ne
@@ -645,6 +680,9 @@ présentes dispositions.
 L’employé est notamment tenu :
 
 a) de signer la charte informatique de l'Etat;
+11
+
+173.111
 b) de respecter en tout temps les normes de sécurité édictées par le Service
 de l'informatique;
 c) de s'abstenir de tout acte mettant en péril la sécurité ou le bon
@@ -672,14 +710,11 @@ L'horaire de travail des employés de l'administration cantonale est majoré
 d'une heure par semaine, afin de compenser les jours de congé arrêtés
 annuellement par le Gouvernement. Pour les emplois à temps partiel, le
 rattrapage s'effectue au prorata du taux d'activité.
+
 3
 
 Avec le rattrapage mentionné à l'alinéa 2, la durée moyenne du travail
 quotidien est de 8 heures 12 minutes pour un emploi à plein temps.
-
-11
-
-173.111
 
 Horaire de travail
 des enseignants
@@ -700,11 +735,14 @@ d'interventions devant se dérouler en dehors de l'horaire normal ou en cas de
 demande expresse du supérieur hiérarchique. L’article 60, alinéa 2, est
 réservé.
 
+12
+
+173.111
+
 3
 
 Restent réservés les cas dans lesquels les employés sont soumis à des
 obligations d'horaires particuliers.
-
 Heures flexibles
 
 Art. 45 1 Pour les employés non soumis à un horaire particulier, le travail du
@@ -716,7 +754,6 @@ heures.
 En dehors des heures de présence obligatoire, l'employé peut répartir de
 façon autonome son emploi du temps de la journée, dans la limite du travail
 de jour et sous réserve de ses obligations de service.
-
 3
 
 Le Gouvernement peut décider d'une annualisation du temps de travail
@@ -734,18 +771,12 @@ occupé à temps partiel.
 Lorsque le volume de travail ou les besoins des administrés l'exigent, le chef
 de l'unité administrative peut imposer à un employé une présence hors du
 temps bloqué.
-
 Durée maximale
 et durée du
 repos quotidien
 
 Art. 47 1 La durée de travail quotidienne ne peut en principe pas excéder 12
 heures.
-
-12
-
-173.111
-
 2
 
 La durée de travail hebdomadaire ne peut toutefois pas dépasser 50 heures,
@@ -769,6 +800,10 @@ vaut pour une année.
 
 Le traitement de l'employé est réduit dans les mêmes proportions. Cette
 réduction est prélevée sur le treizième salaire.
+13
+
+173.111
+
 Semaines de
 vacances non
 payées
@@ -802,10 +837,6 @@ b) l'affectation d'au maximum deux semaines, par année, du compte des
 heures valorisées;
 c) l'affectation d'au maximum deux semaines, par année, du compte des
 heures variables;
-
-13
-
-173.111
 d) la conversion en temps de la moitié des gratifications d'ancienneté, à la
 valeur de celles-ci si elles sont prises en espèces.
 2
@@ -824,10 +855,14 @@ Le compte épargne-temps peut être alimenté à concurrence de maximum
 quatre semaines par année.
 5
 
+Le crédit du compte épargne-temps ne peut dépasser vingt-six semaines.
+
+14
+
+173.111
+
 Utilisation du
 compte épargnetemps
-
-Le crédit du compte épargne-temps ne peut dépasser vingt-six semaines.
 
 Art. 52 1 Le congé prélevé sur le compte épargne-temps requiert l'accord du
 chef du département concerné.
@@ -835,7 +870,6 @@ chef du département concerné.
 
 Le congé doit être pris par semaines entières et ne peut être inférieur à
 quatre semaines. Il peut être cumulé avec des vacances ordinaires.
-
 3
 
 Pour un congé jusqu'à trois mois, le bénéficiaire en informe le chef de l'unité
@@ -844,7 +878,6 @@ humaines, au moins trois mois à l'avance. Pour les congés d'une durée
 supérieure à trois mois, il en informe le chef de l'unité administrative au moins
 six mois à l'avance. Le chef de département peut accepter des délais plus
 courts.
-
 Remplacement
 durant le congé
 
@@ -869,11 +902,6 @@ ou de mutation
 Art. 55 1 Lorsque l'intéressé quitte l'administration, le compte épargne-temps
 est en principe compensé en totalité par des congés pris avant le jour de
 départ.
-
-14
-
-173.111
-
 2
 
 Le chef du département concerné peut autoriser une compensation en
@@ -904,6 +932,11 @@ l'administration
 Art. 56 1 Le temps de travail des employés de l'administration cantonale doit
 être comptabilisé au moyen d'un système d'enregistrement des temps de
 présence.
+
+15
+
+173.111
+
 2
 
 Le Gouvernement peut dispenser un employé de l'enregistrement des temps
@@ -911,6 +944,7 @@ de présence. L'intéressé présente une requête motivée dans ce sens, au
 moyen de la formule établie par le Service des ressources humaines. La
 décision est communiquée à ce dernier service et au chef de l'unité
 administrative de l'intéressé.
+
 3
 
 Le Gouvernement peut dispenser certaines fonctions de l'enregistrement
@@ -935,14 +969,11 @@ confier cette tâche à un tiers.
 En cas d'oubli ou de perte de la carte ou de la clé magnétique, ainsi que de
 panne du système d'enregistrement, l'employé enregistre manuellement ses
 arrivées et départs.
+
 4
 
 Le Service des ressources humaines peut procéder à des contrôles
 ponctuels ou ciblés, d'autorité ou sur demande d'un supérieur hiérarchique.
-
-15
-
-173.111
 
 Procédure
 d'enregistrement
@@ -968,6 +999,11 @@ d'unité administrative.
 
 Le Service des ressources humaines procède à la clôture automatique des
 décomptes l'avant-dernier jour du mois suivant.
+
+16
+
+173.111
+
 Personnes non
 soumises au
 système
@@ -981,7 +1017,6 @@ Dès le moment où une personne est dispensée de l'enregistrement des
 présences au sens de l’article 56, alinéa 2, aucune prétention ne peut être
 élevée s'agissant de soldes d'heures. L'employé est réputé y avoir renoncé
 par le dépôt de sa requête de dispense.
-
 Heures variables
 et heures
 valorisées
@@ -1005,11 +1040,6 @@ semaines de travail au 31 juillet. En cas de dépassement des limites précitée
 Le solde négatif des heures variables ne peut excéder deux semaines de
 travail au 31 juillet. En cas de dépassement des limites précitées à cette date,
 l'excédent est compensé sur les vacances de l'intéressé.
-
-16
-
-173.111
-
 3
 
 Pour des raisons particulières, le Service des ressources humaines peut
@@ -1036,6 +1066,11 @@ l'avance son supérieur hiérarchique.
 
 La période du congé est décidée d'entente entre l'employé et le supérieur
 hiérarchique.
+
+17
+
+173.111
+
 Compte des
 heures
 valorisées
@@ -1047,6 +1082,7 @@ dimanche, les jours fériés et les jours de pont. Elles sont comptabilisées à
 
 Les heures valorisées, y compris la majoration de 25 %, dénommée temps
 compensatoire, sont comptabilisées dans un compte spécifique.
+
 3
 
 Le temps compensatoire doit être régulièrement compensé durant l'année.
@@ -1055,6 +1091,7 @@ Le temps compensatoire doit être régulièrement compensé durant l'année.
 
 Le solde positif au 31 juillet est en principe crédité sur le compte des heures
 variables et le compte remis à zéro.
+
 5
 
 Sur requête de l'employé, le compte peut être utilisé de la manière suivante :
@@ -1087,11 +1124,6 @@ une
 
 Tout solde négatif éventuel est en principe déduit du traitement à verser au
 moment du décompte final.
-
-17
-
-173.111
-
 SECTION 6 :
 
 Pauses et temps de présence
@@ -1119,9 +1151,13 @@ Art. 67 1 Lors de déplacements ou de voyages de service, le temps
 nécessaire au déplacement compte comme temps de travail.
 2
 
-Représentation
-
 La pause obligatoire de midi ne compte pas comme temps de travail.
+
+18
+
+173.111
+
+Représentation
 
 Art. 68 1 La participation à une manifestation, y compris le temps nécessaire
 au déplacement, en qualité de représentant d'une unité ou de l'Etat, validée
@@ -1130,7 +1166,6 @@ par le supérieur hiérarchique, compte comme temps de travail.
 
 La même règle s'applique pour la participation à un enterrement en qualité
 de représentant d'une unité ou de l'Etat.
-
 SECTION 7 : Temps de présence des enseignants
 Temps de
 présence des
@@ -1161,11 +1196,6 @@ la Culture et des Sports est requis.
 
 Tout solde négatif éventuel est en principe déduit du traitement à verser au
 moment du décompte final.
-
-18
-
-173.111
-
 SECTION 8 : Absences
 Obligation
 d'annoncer
@@ -1179,6 +1209,10 @@ Art. 72
 Chaque absence est comptabilisée, pour le personnel de
 l'administration cantonale, en fonction du motif, selon la liste établie par le
 Service des ressources humaines.
+
+19
+
+173.111
 
 Mesures en cas
 d’absence
@@ -1206,6 +1240,7 @@ médical doit être produit le quatrième jour d'absence au plus tard.
 Toute absence prévisible de deux semaines et plus doit être signalée
 immédiatement au Service des ressources humaines au moyen d'une formule
 établie par ce dernier.
+
 3
 
 En accord avec le Service des ressources humaines ou, le cas échéant,
@@ -1218,6 +1253,7 @@ En cas de maladie pendant une période de vacances ou de congés
 compensés (ponts), le personnel de l'administration cantonale et les
 magistrats doivent fournir un certificat médical dès le premier jour, sous peine
 de la perte des vacances et congés concernés.
+
 5
 
 Le Service des ressources humaines ou, le cas échéant, le Service de
@@ -1228,10 +1264,6 @@ médicaux
 
 Art. 75 1 Les certificats médicaux sont transmis systématiquement au Service
 des ressources humaines, avec copie à l'unité administrative concernée.
-19
-
-173.111
-
 2
 
 En cas d’absence prolongée, l’employé doit présenter spontanément chaque
@@ -1244,6 +1276,10 @@ de sa capacité résiduelle. L'employé ne peut, par période d'une semaine,
 effectuer des heures au-delà du taux d'activité fixé par son médecin, dans le
 certificat médical.
 
+20
+
+173.111
+
 Examen auprès
 du médecinconseil
 
@@ -1254,13 +1290,11 @@ formation.
 
 Un examen peut être requis, notamment en vue d'organiser une reprise
 d'activité ou pour toute autre circonstance nécessitant un avis médical.
-
 3
 
 Les frais résultant de l’examen médical sont à la charge de l’employeur. Les
 frais peuvent être mis à la charge de l’employé si l'examen a été rendu
 nécessaire par un comportement abusif de sa part.
-
 Comptabilisation
 des visites
 médicales
@@ -1274,7 +1308,6 @@ le Service des ressources humaines.
 
 Les absences supplémentaires, dépassant les limites fixées à l'alinéa 1, sont
 à compenser ou à imputer sur les vacances.
-
 Maladie grave
 d'un membre de
 la famille
@@ -1287,17 +1320,11 @@ cinq jours par année. La présentation d'un certificat médical peut être exig
 
 Les absences supplémentaires, dépassant les limites fixées à l'alinéa 1, sont
 à compenser ou à imputer sur les vacances.
-
 3
 
 Dans des cas de rigueur, sur requête, le département auquel est rattaché le
 Service des ressources humaines peut octroyer des congés particuliers,
 après avoir requis le préavis du département dont relève l'intéressé.
-
-20
-
-173.111
-
 Absences pour
 cause de service
 de défense
@@ -1309,6 +1336,11 @@ et de secours, à titre d'exercices, de formation ou d'intervention, peut
 comptabiliser les absences qui surviennent durant son horaire normal comme
 temps de travail. Ces absences sont indiquées conformément à la liste établie
 par le Service des ressources humaines.
+
+21
+
+173.111
+
 2
 
 L'employé annonce préalablement au Service des ressources humaines, si
@@ -1329,6 +1361,7 @@ En cas d'absence pour une intervention, le temps consacré à cette dernière,
 additionné, le cas échéant, au travail accompli durant la journée, ne peut
 excéder la durée de travail quotidienne de l'intéressé, au prorata de son taux
 d'occupation.
+
 5
 
 En cas d'intervention entre 23 heures et 6 heures précédant une journée de
@@ -1337,6 +1370,7 @@ un congé durant la matinée ou la journée suivant l'intervention. Il lui incom
 de présenter au chef de son unité administrative une attestation de son
 responsable du service de défense contre l'incendie et de secours, précisant
 la durée de l'intervention.
+
 Absences pour
 l'exercice d'une
 activité sportive
@@ -1356,10 +1390,6 @@ humaines. Pour les enseignants, le préavis du Service de l'enseignement ou
 du Centre jurassien d'enseignement et de formation, selon le degré où ils
 enseignent, est requis.
 
-21
-
-173.111
-
 3
 
 En règle générale, la moitié du congé est considérée comme temps de
@@ -1371,6 +1401,11 @@ Sport (J+S)
 Art. 81 1 Les employés qui participent en tant qu'élèves à un cours J+S
 peuvent bénéficier d'un congé payé d'une durée maximale de cinq jours
 ouvrables par année civile.
+
+22
+
+173.111
+
 2
 
 Les employés qui assument une fonction de chef de cours/de camp J+S, de
@@ -1379,18 +1414,15 @@ peuvent prétendre au congé, au sens de l'alinéa 1, que s'ils sont au bénéfi
 d'une formation J+S reconnue correspondant à l'activité sportive concernée et
 que l'activité considérée est directement consacrée à des institutions de l'Etat
 ou proches de ce dernier (notamment les écoles publiques, l'Institut SaintGermain, la Fondation Pérène).
-
 3
 
 Les employés qui assument la fonction de cuisinier lors d'un cours ou d'un
 camp J+S peuvent bénéficier d'un congé payé d'une durée maximale de cinq
 jours ouvrables par année civile.
-
 4
 
 Les prestations de la Caisse de compensation auxquelles ces activités
 donnent droit sont acquises à la République et Canton du Jura.
-
 5
 
 Le département auquel est rattaché l'employé concerné fixe, en accord avec
@@ -1418,11 +1450,6 @@ Art. 83 1 Pour les activités liées au congé de jeunesse tel que défini à l'
 329e du Code des obligations, les employés âgés de moins de 30 ans
 peuvent bénéficier d'un congé payé d'une durée maximale de cinq jours
 ouvrables par année civile.
-
-22
-
-173.111
-
 2
 
 Les employés qui participent à un cours de formation ou de
@@ -1431,6 +1458,11 @@ ou de conseil, peuvent prétendre au congé au sens de l'alinéa 1, s'ils ont
 moins de 30 ans et si le congé jeunesse consiste en une manifestation avec
 enfants ou adolescents, en un camp de jeunesse, ou en un cours de
 formation ou de perfectionnement.
+
+23
+
+173.111
+
 SECTION 9 : Occupations accessoires
 Occupations
 accessoires
@@ -1451,11 +1483,13 @@ Dans les cas où l’activité paraît de prime abord incompatible avec l’exer
 de la fonction ou pourrait porter préjudice à l’image du service public ou de
 l'Etat, le Service des ressources humaines transmet la demande au
 Gouvernement pour décision.
+
 4
 
 Le Gouvernement invite, sous peine de résiliation du contrat de travail,
 l’employé à cesser une activité accessoire incompatible avec l'exercice de sa
 fonction ou qui porte préjudice à l'image du service public.
+
 Cours et fonction
 d'expert
 
@@ -1468,23 +1502,23 @@ de l'intéressé.
 
 Lorsqu'il est désigné par l’autorité pour assurer une telle tâche, l'employé est
 dispensé de toute autorisation.
+
 3
 
 Pour l’exercice de sa fonction, l’employé peut prélever le temps nécessaire
 sur son temps de travail ou bénéficier des congés nécessaires, compensés
 par des heures variables ou valorisées ou par des vacances.
-
-23
-
-173.111
-
 4
 
 L'employé qui prélève le temps nécessaire sur son temps de travail restitue
 la rémunération perçue à l'Etat. Dans le cas contraire, la rémunération est
 acquise à l'employé.
-SECTION 10 : Entretien de développement et d'évaluation
 
+24
+
+173.111
+
+SECTION 10 : Entretien de développement et d'évaluation
 Entretien de
 développement
 et d'évaluation
@@ -1501,12 +1535,10 @@ d'évaluation par l’employé et son supérieur hiérarchique sont signés et r
 Les indications portant sur l'appréciation de l'employé sont consignées dans
 le procès-verbal d'entretien. Le cas échéant, les documents mentionnent les
 divergences entre les intéressés.
-
 3
 
 Au cours de l'entretien de développement et d'évaluation, la description
 individuelle du poste est examinée et, s'il y a lieu, modifiée en conséquence.
-
 4
 
 Le chef de l'unité administrative informe annuellement le Service des
@@ -1530,16 +1562,10 @@ par les intéressés sont signés et remis à chacun des participants.
 Les indications portant sur l'appréciation de l'enseignant sont consignées
 dans le procès-verbal d'entretien. Le cas échéant, les documents mentionnent
 les divergences entre les intéressés.
-
 4
 
 Au cours de l'entretien de développement et d'évaluation, la description
 individuelle du poste est examinée et, s'il y a lieu, modifiée en conséquence.
-
-24
-
-173.111
-
 5
 
 Les personnes désignées par le Département de la Formation, de la Culture
@@ -1549,6 +1575,9 @@ respectifs :
 a) de la date des entretiens effectués;
 b) le cas échéant, des mesures de formation ou d’accompagnement
 décidées;
+25
+
+173.111
 c) le cas échéant, des divergences d'appréciation;
 d) le cas échéant, des descriptions de poste modifiées.
 c) Pour les
@@ -1568,10 +1597,12 @@ jurassien d'enseignement et de formation.
 
 Les documents établis lors de l'entretien sont signés et remis à chacun des
 participants. Le cas échéant, les documents mentionnent les divergences.
+
 3
 
 Au cours de l'entretien de développement et d'évaluation, la description
 individuelle du poste est examinée et, s'il y a lieu, modifiée en conséquence.
+
 4
 
 Le chef de l'unité administrative informe annuellement le Service des
@@ -1594,10 +1625,6 @@ ou de porter l'uniforme.
 
 L'obligation est indiquée dans le contrat de travail de l’employé.
 
-25
-
-173.111
-
 CHAPITRE VI : Droits et obligations des employés
 SECTION 1 : Assurance pour perte de gain
 Participation à
@@ -1608,8 +1635,12 @@ Art. 90
 Sur proposition du Service des ressources humaines, le
 Gouvernement fixe la participation des employés au financement de
 l’assurance pour perte de gain, pour l'année civile à venir.
-SECTION 2 : Programme d'allégement lié à l'âge
 
+26
+
+173.111
+
+SECTION 2 : Programme d'allégement lié à l'âge
 Principe
 
 Art. 91 1 Les employés de l'Etat peuvent bénéficier d'une baisse progressive
@@ -1632,7 +1663,6 @@ l’évaluation des fonctions.
 
 L'intéressé doit en outre être engagé sur la base d'un contrat de durée
 indéterminée, à un taux minimum de 60%.
-
 Modalités
 
 Art. 93 1 La baisse progressive du temps de travail peut intervenir au plus tôt
@@ -1642,11 +1672,6 @@ tôt à l'âge de 58 ans.
 
 Le taux d'activité résiduel est d'au minimum 70 % après trois ans. Lors de la
 prise complète de la retraite, à l'issue de la période de cinq ans, il est de 50%.
-
-26
-
-173.111
-
 3
 
 Dans les limites de l'alinéa 2, l'intéressé peut aménager la baisse de son
@@ -1664,14 +1689,21 @@ Délai d'annonce
 Art. 94 1 L'intéressé doit annoncer son intention de bénéficier de la baisse
 progressive de son temps de travail au moins six mois à l'avance. Le chef du
 département concerné peut accepter un délai plus court.
+
+27
+
+173.111
+
 2
 
 L'intéressé communique simultanément le plan de réduction choisi pour la
 totalité de la période.
+
 3
 
 Ce choix est en principe irrévocable. Le Gouvernement statue sur les
 conditions d'annulation de l'aménagement.
+
 Incidences
 financières
 
@@ -1681,11 +1713,12 @@ son temps de travail, conformément à l'alinéa 2.
 
 L’Etat prend en charge la moitié de la réduction du traitement lorsque le
 salaire du bénéficiaire, ramené, le cas échéant, à celui d’un emploi à plein
-temps, ne dépasse pas le traitement correspondant à l'annuité 10 de la classe
+temps, ne dépasse pas le traitement correspondant à l'annuité 25 de la classe
 11 de l'échelle des traitements. Lorsque le traitement du bénéficiaire, ramené,
 le cas échéant, à celui d’un emploi à plein temps, excède ce dernier, la
 réduction prise en charge par l’Etat s’élève à celle valable pour la classe de
-traitement et l’annuité précitées.
+traitement et l’annuité précitées.14)
+
 3
 
 Sauf avis contraire de l'employé et en dérogation à l’article 13, alinéa 4, de
@@ -1694,15 +1727,12 @@ progressive du temps de travail n'a pas d'effet sur les prestations de vieilless
 de la Caisse de pensions. La part de cotisations destinée à maintenir la
 couverture est prise en charge par l’employeur et l’employé conformément
 aux articles 57 et 58 de la loi précitée.
+
 4
 
 Pour les employés exerçant une profession pénible au sens de l’article 92,
 alinéa 1, la part de cotisations destinée à maintenir la couverture est prise en
 charge en totalité par l’employeur.
-
-27
-
-173.111
 
 SECTION 3 : Vacances
 Vacances pour le Art. 96 1 Les employés de l'administration cantonale et les magistrats ont
@@ -1723,6 +1753,10 @@ En cas de cessation des rapports de service au cours d’une année, le droit
 aux vacances pour cette année-là est proportionnel au nombre de mois
 complets d’activité.
 
+28
+
+173.111
+
 b) Fixation des
 vacances
 
@@ -1740,7 +1774,6 @@ consécutive durant l'année.
 
 Le solde des vacances peut être fractionné, à raison de journées entières ou
 de demi-journées.
-
 d) Réduction du
 droit aux
 vacances
@@ -1758,18 +1791,12 @@ absences excédant trois mois.
 
 Si la réduction du droit aux vacances ne peut plus être opérée sur l'année en
 cours, elle est reportée sur l'année suivante.
-
 4
 
 Le Gouvernement peut, sur proposition du Service des ressources
 humaines, réduire le droit aux vacances dès le premier jour d'absence lorsque
 celle-ci résulte d'une faute intentionnelle ou d'une négligence grave de
 l’employé.
-
-28
-
-173.111
-
 e) Echéance
 
 Art. 100 Les vacances non prises le 31 décembre de l'année suivante sont
@@ -1782,6 +1809,15 @@ enseignant
 
 Art. 101 1 Les vacances du corps enseignant sont prises durant les vacances
 scolaires.
+1bis
+
+Les vacances scolaires coïncidant avec une période d'incapacité de travail
+ne peuvent être compensées.13)
+
+29
+
+173.111
+
 2
 
 Durant la semaine qui précède la reprise des cours au début de l'année
@@ -1791,10 +1827,12 @@ prises. Ils peuvent par ailleurs être convoqués pour l'équivalent d'un jour a
 maximum par la direction du cercle scolaire ou de la division du Centre
 jurassien d'enseignement et de formation pour participer à l'organisation de la
 rentrée scolaire, conformément à un échéancier annuel.
+
 3
 
 La participation aux séances relatives à l'organisation de la rentrée scolaire
 est requise uniquement sur le lieu d'enseignement principal.
+
 4
 
 Les cas de rigueur demeurent réservés.
@@ -1824,10 +1862,6 @@ Service des ressources humaines.
 L'intéressé qui entend bénéficier d'un congé en informe sans délai son
 supérieur hiérarchique.
 
-29
-
-173.111
-
 4
 
 Pour des motifs justifiés, le Service des ressources humaines peut accorder
@@ -1838,8 +1872,11 @@ formation, selon le degré d'enseignement concerné.
 
 5
 
-Le remplacement de l'enseignant qui a obtenu un congé est régi par
-l'ordonnance concernant le remplacement des enseignants4).
+…15).
+
+30
+
+173.111
 
 Congé de
 maternité
@@ -1855,7 +1892,6 @@ En cas de naissance multiple, le congé de maternité est de 20 semaines.
 
 Le congé est payé, au prorata du taux d'occupation. Les indemnités de
 l'assurance pour perte de gain sont acquises à l'Etat.
-
 Congé
 d'allaitement
 
@@ -1869,7 +1905,6 @@ Dès la fin du congé d'allaitement, l'employée peut bénéficier d'une heure d
 congé payé pour l'allaitement par jour complet de travail, au plus tard jusqu'à
 ce que l'enfant atteigne l'âge d'un an révolu. Un certificat médical attestant
 l'allaitement est fourni mensuellement au Service des ressources humaines.
-
 3
 
 Congé de
@@ -1890,10 +1925,6 @@ temps de travail.
 
 Le congé est payé au prorata du taux d'occupation.
 
-30
-
-173.111
-
 4
 
 Le congé doit être pris en une seule fois, dans les 4 mois suivant la
@@ -1910,6 +1941,10 @@ de 16 ans révolus, l'employé peut bénéficier d'un congé de 16 semaines.
 
 Si les deux parents sont des employés de l'Etat, un partage des 16
 semaines de congés est possible entre eux.
+31
+
+173.111
+
 3
 
 Le congé est payé au prorata du taux d'occupation.
@@ -1940,15 +1975,11 @@ législatif, d'un exécutif ou d'une commission d'une collectivité publique.
 Est également considéré comme exercice d'une charge publique
 l'accomplissement d'un mandat à caractère syndical (activité exercée au sein
 d'un syndicat ou par mandat de celui-ci).
+
 3
 
 Le Service des ressources humaines tient un registre des charges publiques
 des employés et le communique une fois par année au Gouvernement.
-
-31
-
-173.111
-
 b) Procédure
 visant à
 l'exercice d'une
@@ -1976,10 +2007,12 @@ l'exercice d'une charge publique incompatible avec sa fonction.
 L'exercice d'une charge publique est notamment incompatible avec la
 fonction lorsque :
 a) l'indépendance de l'employé en serait compromise;
+32
+
+173.111
 b) l'employé se verrait confronté à des conflits d'intérêts;
 c) la crédibilité de l'employé ou de l'administration en serait atteinte;
 d) la pleine capacité de travail de l'employé ne serait plus assurée.
-
 3
 
 d) Demande de
@@ -1994,7 +2027,6 @@ ressources humaines, au moyen d'une formule établie par ce dernier.
 
 Le Service des ressources humaines statue, sous réserve de recours au
 département auquel il est rattaché.
-
 e) Utilisation du
 congé
 
@@ -2008,11 +2040,6 @@ de correspondance et d'autres documents et l’établissement de factures.
 Le temps de congé constitue la durée maximale mise à disposition de
 l'intéressé. Il ne peut être utilisé qu'en fonction des besoins effectifs, dans les
 limites prévues à l'alinéa 1.
-
-32
-
-173.111
-
 f) Comptabilisation des
 absences pour
 l'exercice d'une
@@ -2043,12 +2070,14 @@ Art. 114 Lorsque l’exercice d'une charge publique nécessite des absences
 excédant le congé accordé à cette fin, l'intéressé peut bénéficier des
 possibilités suivantes, avec l'accord du Gouvernement :
 a) des congés non payés;
+33
+
+173.111
 b) une réduction temporaire de son taux d'activité, avec une diminution de
 salaire correspondante;
 c) l'autorisation d'exercer sa charge en partie sur son temps de travail,
 moyennant une restitution adéquate à l'Etat de la rémunération perçue
 pour ladite charge.
-
 h) Information
 relative à
 l'absence
@@ -2074,19 +2103,16 @@ compétente
 Art. 117 1 L'employé qui désire suspendre son activité pour accepter une
 mission d’intérêt général ou pour toute autre raison importante peut bénéficier
 d'un congé non payé.
-
-33
-
-173.111
-
 2
 
 Le Service des ressources humaines statue sur les demandes des
 employés, après avoir obtenu le préavis du chef de l'unité administrative.
-Prise en compte
+Préavis
 
-Art. 118 Les congés non payés de plus de six mois ne comptent pas comme
-temps de service pour le calcul des allocations d’ancienneté.
+Art. 11814) Sauf cas de force majeure, la demande de congé non payé doit
+être présentée au moins un mois à l'avance pour une période d'un à quatorze
+jours ouvrables, respectivement au moins trois mois à l'avance pour un congé
+dont la durée excède quatorze jours.
 
 Cotisations à la
 Caisse de
@@ -2100,6 +2126,10 @@ cotisation de risque (part de l'assuré et part de l'employeur).
 Demeurent réservées les dispositions de la législation sur la Caisse de
 pensions de la République et Canton du Jura.
 
+34
+
+173.111
+
 SECTION 8 : Protection de la personnalité
 Principe
 
@@ -2110,7 +2140,6 @@ physique ou psychique ou qui l’empêche d’exercer sa fonction est interdit.
 
 Sont notamment interdits le harcèlement sexuel et le harcèlement
 psychologique.
-
 Harcèlement
 sexuel et
 psychologique
@@ -2138,11 +2167,6 @@ besoin, elle peut en parler à son supérieur hiérarchique ou à ses collègues
 
 La personne qui s'estime atteinte dans sa personnalité peut en outre
 s'adresser à un membre du groupe de confiance.
-
-34
-
-173.111
-
 Groupe de
 confiance
 
@@ -2163,6 +2187,11 @@ Le membre saisi d'une demande entend la personne plaignante, seul ou
 avec un autre membre. Avec l'accord de cette dernière, le membre du groupe
 de confiance entend la personne mise en cause, seul ou avec un autre
 membre.
+
+35
+
+173.111
+
 3
 
 En accord avec les intéressés, le membre du groupe de confiance tente une
@@ -2181,11 +2210,13 @@ dernières.
 Lorsque la médiation aboutit, un protocole d'accord est établi et mentionné
 au procès-verbal. Les intéressés conviennent s'il y a lieu d'informer le
 supérieur hiérarchique et de quelle manière.
+
 3
 
 Si la médiation échoue, le groupe de confiance établit un rapport formel à
 l'intention des parties et du Service des ressources humaines. Ce dernier
 prend les mesures qu’il juge nécessaires.
+
 Relations entre
 le Service des
 ressources
@@ -2196,15 +2227,6 @@ confiance
 Art. 126 1 Le Service des ressources humaines peut solliciter en tout temps
 les membres du groupe de confiance afin d'intervenir auprès d'employés et de
 leur offrir leurs bons offices.
-2
-
-Les membres du groupe de confiance peuvent intervenir auprès du Service
-des ressources humaines, afin de l'informer de situations où des mesures
-autres que la médiation sont jugées nécessaires.
-
-35
-
-173.111
 
 Confidentialité
 
@@ -2218,6 +2240,13 @@ Non-ingérence
 Art. 128 1 Les membres du groupe de confiance s'abstiennent d'intervenir si
 une procédure impliquant la personne plaignante est en cours auprès du
 supérieur hiérarchique ou du Service des ressources humaines.
+
+2
+
+Les membres du groupe de confiance peuvent intervenir auprès du Service
+des ressources humaines, afin de l'informer de situations où des mesures
+autres que la médiation sont jugées nécessaires.
+
 2
 
 Le supérieur hiérarchique ou le Service des ressources humaines
@@ -2229,6 +2258,11 @@ Sanctions
 Art. 129 1 En cas de comportement violant les droits de la personnalité,
 l'autorité d'engagement peut ouvrir une procédure de licenciement à
 l'encontre de l'employé responsable.
+
+36
+
+173.111
+
 2
 
 Des faits de harcèlement avérés peuvent, selon leur fréquence, leur durée
@@ -2262,11 +2296,6 @@ ou qui est menacé d'une telle action concernant des infractions qui auraient
 une assistance juridique. Il en est de même si la défense adéquate d’un
 employé, menacé ou agressé injustement, nécessite que celui-ci intente une
 action en justice.
-
-36
-
-173.111
-
 2
 
 L'employé qui entend bénéficier d'une assistance juridique adresse une
@@ -2293,6 +2322,11 @@ clarifier les problèmes particuliers liés aux administrés, aux élèves, aux
 parents d'élèves et aux autorités, de prendre de la distance et de trouver des
 solutions face aux difficultés quotidiennes (organisation, tensions,
 découragement, lassitude, etc.).
+
+37
+
+173.111
+
 3
 
 Le Service des ressources humaines, sur requête spécifique ou collective
@@ -2300,6 +2334,7 @@ d'un service, peut mettre en place des mesures telles que la supervision
 permettant à l'employé d'avoir un soutien professionnel et psychologique sur
 le long terme.
 SECTION 9 : Protection de la santé
+
 Interdiction
 générale de
 fumer
@@ -2315,6 +2350,7 @@ bâtiments et des établissements pour fumer, dans le cadre de leur temps de
 pause au sens de l'article 66. Les chefs des unités administratives et les
 directeurs des établissements scolaires peuvent décider de modalités
 complémentaires.
+
 3
 
 Prévention
@@ -2323,11 +2359,6 @@ Une réglementation spécifique demeure réservée.
 
 Art. 134 1 Le Service des ressources humaines répond de la mise en œuvre
 des mesures de santé et de sécurité au travail.
-
-37
-
-173.111
-
 2
 
 Un organe de coordination pour la promotion de la santé et de la sécurité au
@@ -2352,12 +2383,15 @@ Les employés de l'Etat sont tenus de collaborer à la mise en œuvre des
 prescriptions sur l'hygiène, la protection de la santé et la prévention des
 accidents et maladies professionnels.
 
+38
+
+173.111
+
 6
 
 Ils doivent, en particulier, utiliser les équipements individuels de protection et
 employer correctement les dispositifs de sécurité et s'abstenir de les enlever
 ou de les modifier sans autorisation du supérieur hiérarchique.
-
 7
 
 Ils ont l'obligation de signaler immédiatement au supérieur hiérarchique les
@@ -2381,11 +2415,6 @@ de grève
 Art. 136 En cas de préavis de grève, le Gouvernement désigne les secteurs
 dans lesquels un service minimum doit être assuré ainsi que les moyens
 nécessaires.
-
-38
-
-173.111
-
 SECTION 11 :
 
 Principe
@@ -2414,16 +2443,23 @@ Procédure
 Art. 138 1 L'employé qui entend participer à un cours sollicite l'autorisation
 préalable de son supérieur hiérarchique, au moyen de la formule établie par le
 Service des ressources humaines, et transmet la demande à ce dernier.
+
+39
+
+173.111
+
 2
 
 Les chefs d'unité administrative et les magistrats requièrent le préavis du
 chef du département auquel ils sont rattachés.
+
 3
 
 Le Service des ressources humaines statue sur les demandes pour
 lesquelles les coûts totaux ne dépassent pas 10 000 francs. Le département
 auquel est rattaché ce service statue sur les demandes pour lesquelles les
 coûts totaux excèdent ce montant.
+
 4
 
 Congés
@@ -2438,10 +2474,6 @@ formations reconnues.
 Les congés peuvent être payés en totalité ou en partie, conformément aux
 principes mentionnés à l'article 140. En règle générale, la part des congés
 payés est proportionnelle à la participation aux frais de formation.
-
-39
-
-173.111
 
 Répartition des
 coûts entre
@@ -2489,6 +2521,10 @@ Peuvent faire l'objet d'une prise en charge totale ou partielle par
 a) les finances de cours;
 b) les taxes d'examen;
 c) les frais de déplacement, de repas et d'hébergement.
+40
+
+173.111
+
 2
 
 Les taxes d’examen sont prises en charge selon les mêmes modalités que
@@ -2498,7 +2534,6 @@ les finances de cours.
 S'ils sont pris en charge, les frais de déplacement, de repas et
 d’hébergement sont indemnisés à 100 % de la même manière que pour un
 déplacement professionnel.
-
 Décompte
 
 Art. 142 1 Les frais engendrés par des cours de perfectionnement et de
@@ -2507,7 +2542,6 @@ formation sont portés sur les décomptes de frais de l'employé.
 
 Pour les cours qui ont fait l'objet d'une décision du département, ils sont
 portés sur un décompte particulier au moyen d'un formulaire ad hoc.
-
 Comptabilisation
 du temps
 consacré au
@@ -2518,9 +2552,6 @@ Art. 143 Le temps consacré au perfectionnement professionnel, obligatoire
 ou volontaire, est comptabilisé indépendamment du taux d’occupation à
 raison de 8 heures 12 minutes par journée complète et de 4 heures 6 minutes
 par demi-journée, quel que soit le lieu de la formation.
-40
-
-173.111
 
 Obligation de
 rembourser
@@ -2557,6 +2588,11 @@ l’employeur proportionnellement à la durée de travail non effectuée.
 
 L'employé qui interrompt son perfectionnement professionnel sans juste
 motif est tenu au remboursement des frais engagés par l’employeur.
+
+41
+
+173.111
+
 4
 
 L'autorité au sens de l'article 138, alinéa 3, peut renoncer totalement ou
@@ -2564,22 +2600,17 @@ partiellement au remboursement, lorsque le perfectionnement professionnel
 ou l’activité professionnelle doit être interrompu pour des raisons impératives
 (notamment un changement fondamental dans l’organisation familiale, une
 maladie, un accident, une invalidité, un échec).
-5
-
-La décision par laquelle le perfectionnement professionnel est autorisé
+5 La décision par laquelle le perfectionnement professionnel est autorisé
 précise les modalités de prise en charge et de remboursement en cas de
 départ anticipé ou d’arrêt de la formation.
+
 Contrôle et suivi
 
 Art. 145 Le Service des ressources humaines contrôle le respect des
 décisions en matière de décompte de temps et, en collaboration avec la
 Trésorerie générale, les décomptes de frais spécifiques.
-
-41
-
-173.111
-
 SECTION 12 : Formation continue pour les enseignants
+
 Principe
 
 Art. 146 1 Le Département de la Formation, de la Culture et des Sports, le
@@ -2607,6 +2638,11 @@ appelés à consacrer une partie des vacances scolaires à leur formation.
 
 Les cours de formation continue à caractère non obligatoire se déroulent en
 dehors du temps scolaire.
+
+42
+
+173.111
+
 Prise en charge
 des frais
 
@@ -2630,15 +2666,10 @@ cinq ans à suivre une formation complémentaire.
 
 Elle a lieu en totalité hors du temps scolaire. L'enseignant concerné ne reçoit
 aucune indemnité.
-
 3
 
 Ce programme peut être décidé en tout temps, avant et durant toute la
 première année de retour à l'enseignement.
-42
-
-173.111
-
 SECTION 13 : Certificat et attestation de travail
 Certificat et
 attestation de
@@ -2666,6 +2697,11 @@ Etablissement
 Art. 152 1 Le Service des ressources humaines et le supérieur hiérarchique
 ou le chef de l'unité administrative de l'employé préparent et signent
 conjointement le certificat ou l'attestation.
+
+43
+
+173.111
+
 2
 
 Pour les enseignants, le certificat est préparé par la direction du cercle
@@ -2673,6 +2709,7 @@ scolaire ou de la division du Centre jurassien d'enseignement et de formation
 concernée et transmis, avec leur signature, au Service de l'enseignement ou
 au Centre jurassien d'enseignement et de formation à fin de validation et de
 cosignature par le chef de l'unité administrative concernée.
+
 3
 
 Le Service de l'enseignement et le Centre jurassien d'enseignement et de
@@ -2680,6 +2717,7 @@ formation établissent, en collaboration avec le Service des ressources
 humaines, les certificats de travail et les attestations des membres des
 directions des écoles ou des divisions du Centre jurassien d'enseignement et
 de formation.
+
 4
 
 La requête est traitée dans un délai de 15 jours dans la mesure du possible.
@@ -2689,11 +2727,6 @@ Mobilité interne
 
 Art. 153 1 Le Service des ressources humaines est responsable de la
 mobilité interne.
-
-43
-
-173.111
-
 2
 
 La mobilité interne vise à aider les chefs des unités administratives et les
@@ -2729,6 +2762,10 @@ notamment de la fermeture de classes, tout poste vacant d'un ordre
 d'enseignement correspondant peut être proposé à l'enseignant concerné,
 avant sa mise au concours.
 
+44
+
+173.111
+
 Transferts pour
 les enseignants
 
@@ -2740,7 +2777,6 @@ d'enseignement.
 
 L'enseignant ainsi que les commissions d'écoles et les directions de
 divisions concernées sont préalablement entendus.
-
 Indemnités
 
 Art. 157 Le versement d'indemnités en cas de mutation ou de transfert est
@@ -2755,9 +2791,6 @@ Art. 158 En cas de résiliation d'un commun accord, le Service des
 ressources humaines règle les modalités de la fin des rapports de service
 pour les employés de l'administration cantonale, le Service de l’enseignement
 et le Centre jurassien d'enseignement et de formation pour les enseignants.
-44
-
-173.111
 
 Démission
 
@@ -2786,6 +2819,10 @@ c) la restitution des clés par l'intéressé;
 d) les modalités de libération du poste de travail et de la récupération des
 affaires personnelles par l'intéressé.
 
+45
+
+173.111
+
 Entretien de
 départ
 
@@ -2799,15 +2836,18 @@ de l'unité administrative concernée, pour les employés de l'administration
 cantonale. Il est organisé par le Service de l’enseignement ou par le Centre
 jurassien de formation et d'enseignement ou, en cas de délégation, par la
 direction du cercle scolaire ou de la division concernée, pour les enseignants.
+
 3
 
 L'entretien porte notamment sur les conditions de travail générales au sein
 de l'unité administrative ou de l'école concernée.
+
 4
 
 Sur la base de l'entretien, l'autorité compétente détermine si des mesures
 doivent être prises, notamment en matière d'organisation et de
 fonctionnement de l'unité.
+
 Suppléance pour
 le personnel de
 l'administration
@@ -2818,10 +2858,6 @@ service ou à une absence prolongée nécessitant une suppléance, le chef de
 l'unité administrative ou le chef du département concerné, s'il s'agit de
 suppléer à ce dernier, organise la suppléance. Au besoin, le concours du
 Service des ressources humaines peut être requis.
-45
-
-173.111
-
 2
 
 En règle générale, une suppléance ne peut être organisée que si l'absence
@@ -2843,6 +2879,10 @@ humaines. Elle correspond à la différence, calculée sur la base de l'annuité
 entre la classe de traitement du suppléant et la classe de traitement de la
 personne remplacée. L'indemnité est versée trimestriellement.
 
+46
+
+173.111
+
 CHAPITRE IX : Application de la loi
 SECTION 1 : Autorité de conciliation
 Président
@@ -2854,7 +2894,6 @@ ressources humaines.
 
 Il ne peut être choisi parmi les personnes soumises au statut du personnel
 de l'Etat, ni parmi les députés et députés suppléants du Parlement.
-
 Rémunération
 du président et
 des membres
@@ -2876,11 +2915,6 @@ l'administration de la justice et des tribunaux7).
 Les membres de l'autorité de conciliation qui sont employés de l'Etat
 assument leur fonction durant leur temps de travail. Ils ne sont pas
 indemnisés.
-
-46
-
-173.111
-
 Secrétariat
 
 Art. 165 Le secrétariat de l'autorité de conciliation est assuré par le Service
@@ -2904,6 +2938,10 @@ exécutoire et ne peut plus être contestée ultérieurement.
 Dans les cas où la voie de l'action administrative est ouverte, la requête peut
 être adressée à l'autorité de conciliation tant que la prétention n'est pas
 prescrite.
+47
+
+173.111
+
 4
 
 Composition de
@@ -2948,10 +2986,6 @@ Art. 171 1 La procédure devant l'autorité de conciliation est gratuite.
 
 L'autorité de conciliation n'alloue pas de dépens.
 
-47
-
-173.111
-
 SECTION 2 : Réseau en matière de ressources humaines
 Principe
 
@@ -2971,6 +3005,10 @@ législation soient appliquées de manière uniforme.
 
 Il organise des rencontres régulières afin de faciliter la coordination des
 activités en matière de ressources humaines et de politique du personnel.
+
+48
+
+173.111
 
 Correspondants
 RH
@@ -3005,11 +3043,6 @@ personnel de l'Etat, le Service des ressources humaines peut, avec l'accord
 du chef du département auquel il est rattaché ou sur demande de ce dernier,
 procéder aux investigations nécessaires. Le chef du département concerné
 est informé.
-
-48
-
-173.111
-
 2
 
 Le Gouvernement peut mandater le Service des ressources humaines, un
@@ -3027,12 +3060,18 @@ mois de décembre, une contribution facultative annuelle de 25 francs pour les
 employés en fonction à ce moment-là qui exercent une activité à plus de
 50 %. Ce montant est reversé à la coordination des syndicats de la fonction
 publique.
+
+49
+
+173.111
+
 2
 
 L'employé qui entend refuser de verser la contribution remplit une formule
 établie par le Service des ressources humaines, au plus tard jusqu'à la fin du
 mois d'octobre. Sauf révocation expresse, le refus est valable pour une durée
 indéterminée.
+
 3
 
 Une information est communiquée à ce sujet aux employés de l'Etat.
@@ -3054,16 +3093,11 @@ Section de l'entretien des routes du Service des infrastructures, de la Police
 cantonale et des agents de détention, à l’exclusion de celles relatives au
 compte-épargne temps, applicables antérieurement à l’entrée en vigueur de la
 présente ordonnance continuent de s’appliquer jusqu’au 31 décembre
-2014.12)
+2015.12)
 3
 
 Le Service des ressources humaines règle les modalités de mise en
 application des dispositions concernant l’horaire de travail.
-
-49
-
-173.111
-
 Modification de
 l’ordonnance
 scolaire
@@ -3078,13 +3112,17 @@ Article 199
 Abrogé
 Article 204
 Abrogé
+
+50
+
+173.111
+
 Article 206
 Abrogé
 Articles 210 à 212
 Abrogés
 CHAPITRE VI du Titre cinquième (art. 213)
 Abrogés
-
 Modification de
 l’ordonnance sur
 les conditions
@@ -3105,11 +3143,6 @@ PREAMBULE
 …11)
 Article premier
 Abrogé
-
-50
-
-173.111
-
 SECTION 2 (art. 4 à 10)
 Abrogés
 SECTION 3 (art. 11 à 12)
@@ -3120,6 +3153,11 @@ SECTION 5 (art. 19 à 22)
 Abrogés
 Articles 23 à 25
 Abrogés
+
+51
+
+173.111
+
 Article 26
 …11)
 Article 28
@@ -3138,11 +3176,6 @@ Article 38
 …11)
 Articles 39 à 41
 Abrogés
-
-51
-
-173.111
-
 Articles 43 à 45
 Abrogés
 Clause
@@ -3150,20 +3183,28 @@ abrogatoire
 
 Art. 180 Sont abrogés :
 1.
+2.
+3.
+4.
+
+5.
 
 l’ordonnance du 5 juillet 2011 relative à l’autorité de conciliation en
 matière de personnel de l’Etat;
-2. l’arrêté du 25 octobre 2011 concernant le congé de paternité en cas de
+l’arrêté du 25 octobre 2011 concernant le congé de paternité en cas de
 naissance ou d'adoption d'un enfant;
-3. l'ordonnance du 18 août 1981 concernant les traitements, les vacances et
+l'ordonnance du 18 août 1981 concernant les traitements, les vacances et
 les fonctions accessoires autorisées du personnel de l'Etat;
-4. la directive du 9 février 1999 relative aux congés payés octroyés aux
+la directive du 9 février 1999 relative aux congés payés octroyés aux
 magistrats, fonctionnaires et employés assumant une charge publique
 autre que celle de parlementaire fédéral ou cantonal;
-5. l'ordonnance du 10 juin 1980 concernant le travail supplémentaire, le
+l'ordonnance du 10 juin 1980 concernant le travail supplémentaire, le
 travail de nuit et le travail accompli hors des jours ouvrables par le
 personnel de l’Etat;
-6. l'ordonnance du 1er février 1994 sur les mutations d’agents de
+52
+
+173.111
+l'ordonnance du 1er février 1994 sur les mutations d’agents de
 l’administration jurassienne;
 7. les directives du 26 août 2008 concernant l'octroi de congés
 extraordinaires pour l'exercice d'une activité sportive ou pour un congé
@@ -3185,10 +3226,7 @@ personnalité et en particulier le harcèlement sur le lieu de travail;
 15. l'ordonnance du 4 mars 1980 concernant le versement des allocations
 familiales et pour enfants aux magistrats, fonctionnaires et employés
 occupés à temps partiel.
-
-52
-
-173.111
+6.
 
 Entrée en
 vigueur
@@ -3202,20 +3240,26 @@ Le président : Philippe Receveur
 Le chancelier : Sigismond Jacquod
 
 1)
+2)
+3)
+4)
+5)
+6)
 
 RSJU 173.11
 RSJU 172.111
-3)
 RSJU 173.51
-4)
 RSJU 410.252.5
-5)
 RSJU 555.1
-6)
 RSJU 173.461.111
+
+53
+
+173.111
+
 7)
+
 RSJU 186.1
-8)
 RSJU 175.1
 9)
 RSJU 410.111
@@ -3226,11 +3270,17 @@ Texte inséré dans ladite ordonnance
 12)
 Nouvelle teneur selon le ch. I de l'ordonnance du 27 novembre 2012, en vigueur depuis le
 1er janvier 2013. Nouvelle teneur selon le ch. I de l'ordonnance du 3 décembre 2013, en
-vigueur depuis le 1er janvier 2014
-2)
-
-53
-
-173.111
+vigueur depuis le 1er janvier 2014. Nouvelle teneur selon le ch. I de l'ordonnance du
+11 novembre 2014, en vigueur depuis le 1er janvier 2015
+13)
+Introduit par l'article 14 de l'ordonnance du 2 décembre 2014 sur les traitements du
+personnel de l'Etat, en vigueur depuis le 1er janvier 2015 (RSJU 173.411.01)
+14)
+Nouvelle teneur selon l'article 14 de l'ordonnance du 2 décembre 2014 sur les traitements
+du personnel de l'Etat, en vigueur depuis le 1er janvier 2015 (RSJU 173.411.01)
+15)
+Abrogé par l'article 14 de l'ordonnance du 2 décembre 2014 sur les traitements du
+personnel de l'Etat, en vigueur depuis le 1er janvier 2015 (RSJU 173.411.01)
+8)
 
 54
