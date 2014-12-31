@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "387.21"
 title: "Verordnung zur Interkantonalen Vereinbarung für soziale Einrichtungen IVSE"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/70416/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/70420/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13916"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Gesetzessammlung des Kantons St.Gallen
 Verordnung
 zur Interkantonalen Vereinbarung für soziale Einrichtungen
 IVSE*
-vom 17. Januar 1989 (Stand 1. Januar 2013)
+vom 17. Januar 1989 (Stand 1. Januar 2015)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -38,6 +38,8 @@ b) private stationäre Kinder- und Jugendeinrichtungen sowie heilpädagogische
 Gross- und Pflegefamilien mit einer kantonalen Betriebsbewilligung;
 c) kantonal anerkannte Einrichtungen der Sonderschulung;
 d) …
+e)* stationäre Einrichtungen der Suchthilfe, die über eine Leistungsvereinbarung
+mit dem Kanton verfügen.
 1
 
 Der Interkantonalen Vereinbarung für soziale Einrichtungen IVSE 4 sind die nach
@@ -78,7 +80,8 @@ b) Zuständigkeit
 Die Unterstellung verfügen:
 a) das Departement des Innern für Einrichtungen nach Art. 1 Bst. a und b dieses
 Erlasses;
-b) das Bildungsdepartement für Einrichtungen nach Art. 1 Bst. c dieses Erlasses.
+b)* das Bildungsdepartement für Einrichtungen nach Art. 1 Bst. c dieses Erlasses;
+c)* das Gesundheitsdepartement für Einrichtungen nach Art. 1 Bst. e dieses Erlasses.
 1
 
 Art. 4*
@@ -108,16 +111,12 @@ Die fachliche Aufsicht über Einrichtungen für Menschen mit Behinderung richtet
 sich nach den besonderen Vorschriften über Einrichtungen für Menschen mit Behinderung.9
 3
 
-Art. 6*
-
 6
 7
 8
 9
 
 2
-
-…
 
 sGS 381.31.
 eidgV über die Aufnahme von Pflegekindern vom 19. Oktober 1977, SR 211.222.338; SoG,
@@ -126,6 +125,14 @@ Gesetz über Kantonsbeiträge an private Sonderschulen, sGS 213.95.
 BehG, sGS 381.4; BehV, sGS 381.41.
 
 387.21
+Die fachliche Aufsicht über stationäre Einrichtungen der Suchthilfe richtet sich
+nach den besonderen Vorschriften über stationäre Einrichtungen der Suchthilfe. 10*
+4
+
+Art. 6*
+
+…
+
 Art. 7*
 
 Wirtschaftliche Aufsicht
@@ -139,7 +146,7 @@ d) Beschlüsse über unvorhergesehene Ausgaben.
 e) Stellen- oder Pensenplan einschliesslich einer Übersicht über die Besoldungsansätze.
 1
 
-Erfolgt die Leistungsabgeltung nach der Methode P (Pauschalen) der Interkantonalen Vereinbarung für soziale Einrichtungen IVSE 10, gelten die Vorgaben der
+Erfolgt die Leistungsabgeltung nach der Methode P (Pauschalen) der Interkantonalen Vereinbarung für soziale Einrichtungen IVSE 11, gelten die Vorgaben der
 Leistungsvereinbarung.
 2
 
@@ -170,9 +177,20 @@ Art. 11*
 
 Zuständigkeit
 
-Das Amt für Soziales ist Verbindungsstelle nach der Interkantonalen Vereinbarung für soziale Einrichtungen IVSE.11
+Das Amt für Soziales ist Verbindungsstelle nach der Interkantonalen Vereinbarung für soziale Einrichtungen IVSE.12
 1
 
+10
+11
+12
+
+sGS 311.2; Art. 51 GesG, sGS 311.1; Art. 4 ff. und 16 f. VEG, sGS 325.11.
+sGS 381.31.
+sGS 381.31.
+
+3
+
+387.21
 Die aufnehmende Einrichtung reicht der Verbindungsstelle in der Regel vor der
 Unterbringung das Gesuch um Kostenübernahmegarantie ein.
 2
@@ -185,15 +203,6 @@ Die Einrichtung meldet der Verbindungsstelle Wohnsitzwechsel und Austritte der
 betreuten Personen.
 4
 
-10
-11
-
-sGS 381.31.
-sGS 381.31.
-
-3
-
-387.21
 Art. 12*
 
 c) Einholen der Kostenübernahmegarantie
@@ -218,6 +227,9 @@ dieses Erlasses erfolgt die Erteilung der Kostenübernahmegarantie nach Weisung
 des Bildungsdepartementes.
 2
 
+Für stationäre Einrichtungen der Suchthilfe nach Art. 1 Bst. e dieses Erlasses erfolgt die Erteilung der Kostenübernahmegarantie nach Weisung des Gesundheitsdepartementes.*
+2bis
+
 3
 
 Die Kostenübernahmegarantie kann befristet und mit Auflagen erfolgen.
@@ -238,40 +250,44 @@ Kostenübernahmegarantie für Kinder- und Jugendeinrichtungen wird erteilt:
 a) bei der zivilrechtlichen Unterbringung, wenn die Kindes- und Erwachsenenschutzbehörde die Unterbringung beschlossen hat;
 b) bei der Unterbringung durch die Eltern, wenn die zuständige Behörde der
 Wohnsitzgemeinde Richtigkeit und Notwendigkeit bestätigt hat;
-c) bei der Unterbringung von ausserkantonalen Kindern und Jugendlichen in
-st.gallischen Son-derschulen oder von st.gallischen Kindern und Jugendlichen
-in ausserkantonalen Sonderschulen.
 1
+
+4
+
+387.21
+c)
+
+bei der Unterbringung von ausserkantonalen Kindern und Jugendlichen in
+st.gallischen Sonderschulen oder von st.gallischen Kindern und Jugendlichen
+in ausserkantonalen Sonderschulen.
 
 Art. 15*
 
 c) Aufenthalt in Behinderteneinrichtungen
 
 Die Kostenbeteiligung nach Art. 28 der Interkantonalen Vereinbarung für soziale
-Einrichtungen IVSE12 richtet sich nach dem Gesetz über die soziale Sicherung und
-Integration von Menschen mit Behinderung vom 7.August 201213.
+Einrichtungen IVSE13 richtet sich nach dem Gesetz über die soziale Sicherung und
+Integration von Menschen mit Behinderung vom 7.August 201214.
 1
 
-12
-13
-
-4
-
-sGS 381.31.
-Gesetz über die soziale Sicherung und Integration von Menschen mit Behinderung,
-
-387.21
 Die anerkannte Einrichtung kann verpflichtet werden, bei Anpassung der Leistungsstufe eine neue Kostenübernahmegarantie einzuholen.
 2
 
+Art. 15a*
+1
+
+Die Kostenbeteiligung richtet sich nach dem Suchtgesetz vom 14. Januar 199915.
+
 Art. 16*
 1
+
+cbis) Aufenthalt in stationären Einrichtungen der Suchthilfe
 
 d) Dauer
 
 Die Kostenübernahmegarantie wird in der Regel für die Aufenthaltsdauer erteilt.
 
-Die Kosten der zivilrechtlichen Unterbringung nach Art. 43 des Sozialhilfegesetzes14 werden jährlich aufgrund der budgetierten Leistungsabgeltung aufgeteilt.
+Die Kosten der zivilrechtlichen Unterbringung nach Art. 43 des Sozialhilfegesetzes16 werden jährlich aufgrund der budgetierten Leistungsabgeltung aufgeteilt.
 2
 
 Art. 17*
@@ -287,6 +303,24 @@ b) die Taxordnung nicht den tatsächlichen Betriebskosten angepasst ist.
 Für kantonal anerkannte Einrichtungen der Sonderschulung nach Art. 1 Bst. c
 dieses Erlasses erfolgt die Verweigerung der Kostenübernahmegarantie nach Weisung des Bildungsdepartementes.
 2
+
+Für stationäre Einrichtungen der Suchthilfe nach Art. 1 Bst. e dieses Erlasses erfolgt die Verweigerung der Kostenübernahmegarantie nach Weisung des Gesundheitsdepartementes.*
+3
+
+13
+14
+15
+16
+
+sGS 381.31.
+Gesetz über die soziale Sicherung und Integration von Menschen mit Behinderung,
+sGS 381.40.
+sGS 311.2.
+sGS 381.1.
+
+5
+
+387.21
 
 IV. Berechnung von Beiträgen der Unterhaltspflichtigen und
 Leistungsabgeltungen*
@@ -305,31 +339,17 @@ Art. 19*
 b) Weiterverrechnung
 
 Von der Sozialhilfe übernommene Beiträge der Unterhaltspflichtigen werden
-nach dem Bundesgesetz über die Zuständigkeit für die Unterstützung Bedürftiger15, dem Sozialhilfegesetz 16 und dem Strafprozessgesetz17 weiterverrechnet. Abweichende Vereinbarungen über gegenseitige Rückerstattungspflichten bleiben
+nach dem Bundesgesetz über die Zuständigkeit für die Unterstützung Bedürftiger17, dem Sozialhilfegesetz 18 und dem Strafprozessgesetz19 weiterverrechnet. Abweichende Vereinbarungen über gegenseitige Rückerstattungspflichten bleiben
 vorbehalten.
 1
 
-14
-15
-16
-17
-
-sGS 381.40.
-sGS 381.1.
-SR 851.1.
-sGS 381.1.
-sGS 962.1.
-
-5
-
-387.21
 Art. 20*
 
 Anrechenbarer Aufwand und Ertrag
 a) im Allgemeinen
 
 Die zuständigen Departemente erlassen Richtlinien zu den anrechenbaren Gehaltsansätzen für das Fachpersonal. Für das Personal richten sich die Gehaltsansätze sachgemäss nach dem Anhang der Personalverordnung vom 13. Dezember
-201118.
+201120.
 1
 
 Art. 21*
@@ -350,6 +370,19 @@ dem erhöhten anrechenbaren Gehalt den Betrag nach Abs. 1 Bst. c dieser Bestimmu
 Die Naturalbezüge der leiblichen Familie werden nach den Richtlinien der eidgenössischen Steuerverwaltung über die Bewertung der Naturalbezüge bei Unterbringung von Kindern und Jugendlichen bewertet.
 3
 
+17
+18
+19
+20
+
+6
+
+SR 851.1.
+sGS 381.1.
+sGS 962.1.
+sGS 143.11.
+
+387.21
 Art. 22*
 1
 
@@ -360,7 +393,7 @@ Zu Unrecht bezogene Beiträge sind mit Zins zurückzuerstatten.
 V. Schlussbestimmungen
 Art. 23
 
-19
+21
 
 Art. 24
 
@@ -368,32 +401,34 @@ Vollzugsbeginn
 
 1
 
+(5.)
+
 Diese Verordnung wird ab 1. März 1989 angewendet.
 
-18
-19
+21
 
-6
-
-sGS 143.11.
 Änderungen bisherigen Rechts werden nicht aufgeführt.
 
-(5.)
+7
 
 387.21
 
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
-Gliederungstitel 0
+Erlasstitel
 Ingress
 Gliederungstitel 1.
 Art. 1
 Art. 1
+Art. 1, Abs. 1, e)
 Art. 2
 Art. 3
+Art. 3, Abs. 1, b)
+Art. 3, Abs. 1, c)
 Art. 4
 Art. 5
+Art. 5, Abs. 4
 Art. 6
 Art. 7
 Art. 8
@@ -403,17 +438,22 @@ Gliederungstitel 3.
 Art. 11
 Art. 12
 Art. 13
+Art. 13, Abs. 2bis
 Art. 13bis
 Art. 14
 Art. 15
+Art. 15a
 Art. 16
 Art. 17
+Art. 17, Abs. 3
 Gliederungstitel 4.
 Art. 18
 Art. 19
 Art. 20
 Art. 21
 Art. 22
+
+8
 
 Änderungstyp
 Grunderlass
@@ -422,10 +462,14 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
 geändert
 geändert
 geändert
+eingefügt
 geändert
+geändert
+eingefügt
 aufgehoben
 geändert
 geändert
@@ -435,11 +479,14 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
 geändert
 geändert
 geändert
+eingefügt
 geändert
 geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -454,10 +501,14 @@ nGS-Fundstelle
 44–82
 44–82
 48–38
+2015-037
 48–38
 48–38
+2015-037
+2015-037
 44–82
 48–38
+2015-037
 44–82
 44–82
 44–82
@@ -467,11 +518,14 @@ nGS-Fundstelle
 44–82
 44–82
 44–82
+2015-037
 48–47
 48–47
 48–38
+2015-037
 42–16
 44–82
+2015-037
 42–16
 42–16
 42–16
@@ -486,10 +540,14 @@ Erlassdatum
 26.05.2009
 26.05.2009
 11.12.2012
+16.12.2014
 11.12.2012
 11.12.2012
+16.12.2014
+16.12.2014
 26.05.2009
 11.12.2012
+16.12.2014
 26.05.2009
 26.05.2009
 26.05.2009
@@ -499,11 +557,14 @@ Erlassdatum
 26.05.2009
 26.05.2009
 26.05.2009
+16.12.2014
 11.12.2012
 11.12.2012
 11.12.2012
+16.12.2014
 19.12.2006
 26.05.2009
+16.12.2014
 19.12.2006
 19.12.2006
 19.12.2006
@@ -518,10 +579,14 @@ keine Angabe
 keine Angabe
 keine Angabe
 01.01.2013
+01.01.2015
 01.01.2013
 01.01.2013
+01.01.2015
+01.01.2015
 keine Angabe
 01.01.2013
+01.01.2015
 keine Angabe
 keine Angabe
 keine Angabe
@@ -531,11 +596,14 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+01.01.2015
 01.01.2013
 01.01.2013
 01.01.2013
+01.01.2015
 keine Angabe
 keine Angabe
+01.01.2015
 keine Angabe
 keine Angabe
 keine Angabe
@@ -543,99 +611,91 @@ keine Angabe
 keine Angabe
 keine Angabe
 
-Änderungstyp
-Grunderlass
-geändert
-aufgehoben
-geändert
-
-nGS-Fundstelle
-34–67
-34–65
-34–65
-42–16
-
+387.21
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
 17.01.1989
 26.05.1999
 26.05.1999
 19.12.2006
+19.12.2006
+19.12.2006
+19.12.2006
+19.12.2006
+19.12.2006
+19.12.2006
+19.12.2006
+26.05.2009
+26.05.2009
+26.05.2009
+26.05.2009
+26.05.2009
+26.05.2009
+26.05.2009
+26.05.2009
+26.05.2009
+26.05.2009
+26.05.2009
+11.12.2012
+11.12.2012
+11.12.2012
+11.12.2012
+11.12.2012
+11.12.2012
+11.12.2012
+11.12.2012
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
 
 Vollzugsbeginn
 01.03.1989
 keine Angabe
 keine Angabe
 keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
 
 Bestimmung
 Erlass
 Ingress
 Art. 10
 Art. 9
-
-7
-
-387.21
-Erlassdatum
-19.12.2006
-19.12.2006
-19.12.2006
-19.12.2006
-19.12.2006
-19.12.2006
-19.12.2006
-26.05.2009
-26.05.2009
-26.05.2009
-26.05.2009
-26.05.2009
-26.05.2009
-26.05.2009
-26.05.2009
-26.05.2009
-26.05.2009
-26.05.2009
-11.12.2012
-11.12.2012
-11.12.2012
-11.12.2012
-11.12.2012
-11.12.2012
-11.12.2012
-11.12.2012
-
-8
-
-Vollzugsbeginn
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-
-Bestimmung
 Gliederungstitel 3.
 Art. 16
 Gliederungstitel 4.
@@ -643,7 +703,7 @@ Art. 18
 Art. 19
 Art. 21
 Art. 22
-Gliederungstitel 0
+Erlasstitel
 Gliederungstitel 1.
 Art. 1
 Art. 4
@@ -662,8 +722,19 @@ Art. 13bis
 Art. 14
 Art. 15
 Art. 20
+Art. 1, Abs. 1, e)
+Art. 3, Abs. 1, b)
+Art. 3, Abs. 1, c)
+Art. 5, Abs. 4
+Art. 13, Abs. 2bis
+Art. 15a
+Art. 17, Abs. 3
 
 Änderungstyp
+Grunderlass
+geändert
+aufgehoben
+geändert
 geändert
 geändert
 geändert
@@ -690,8 +761,19 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 nGS-Fundstelle
+34–67
+34–65
+34–65
+42–16
 42–16
 42–16
 42–16
@@ -718,3 +800,12 @@ nGS-Fundstelle
 48–47
 48–38
 48–38
+2015-037
+2015-037
+2015-037
+2015-037
+2015-037
+2015-037
+2015-037
+
+9
