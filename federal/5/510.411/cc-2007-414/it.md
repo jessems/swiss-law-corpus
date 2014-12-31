@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/414"
 title: "Ordinanza del 4 luglio 2007 sulla protezione delle informazioni della Confederazione (Ordinanza sulla protezione delle informazioni, OPrI)"
 short: "OPrI"
 lang: "it"
-version: "2013-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/414/20130601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-414-20130601-it-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/414/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-414-20150101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza
 sulla protezione delle informazioni della Confederazione
 (Ordinanza sulla protezione delle informazioni, OPrI)
-del 4 luglio 2007 (Stato 1° giugno 2013)
+del 4 luglio 2007 (Stato 1° gennaio 2015)
 
 Il Consiglio federale svizzero,
 visti gli articoli 8 capoverso 1 e 43 capoverso 2 della legge del 21 marzo 19971
@@ -29,7 +29,7 @@ Oggetto
 
 1 La presente ordinanza disciplina la protezione, nella misura in cui è necessaria
 
-nell'interesse del Paese, delle informazioni della Confederazione e dell’esercito.
+nell’interesse del Paese, delle informazioni della Confederazione e dell’esercito.
 Essa stabilisce segnatamente la classificazione e il trattamento di dette informazioni.
 2 Sono fatte salve le disposizioni previste da leggi speciali.
 
@@ -79,7 +79,7 @@ RS 172.010.1
 
 510.411
 
-Organizzazione e amministrazione
+Organizzazione e amministrazione militare
 
 b.
 
@@ -123,7 +123,7 @@ i.
 
 sicurezza informatica:
 la sicurezza informatica garantisce la confidenzialità, la disponibilità,
-l’integrità e la verificabilità nell'ambito del trattamento elettronico di informazioni;
+l’integrità e la verificabilità nell’ambito del trattamento elettronico di informazioni;
 
 j.
 
@@ -145,6 +145,7 @@ Livelli di classificazione
 
 livelli di classificazione seguenti, conformemente al livello di protezione che occorre
 loro accordare:
+
 2
 
 O sulla protezione delle informazioni
@@ -176,7 +177,7 @@ Informazioni SEGRETE
 non autorizzate può causare un danno grave agli interessi nazionali. Si tratta segnatamente di informazioni la cui conoscenza può esporre a grave pericolo:
 a.
 
-la capacità d'azione dell’Assemblea federale o del Consiglio federale;
+la capacità d’azione dell’Assemblea federale o del Consiglio federale;
 
 b.
 
@@ -215,7 +216,7 @@ persone non autorizzate può causare un danno agli interessi nazionali. Si tratt
 segnatamente di informazioni la cui conoscenza può pregiudicare:
 a.
 
-la libera formazione dell’opinione e della volontà dell'Assemblea federale o
+la libera formazione dell’opinione e della volontà dell’Assemblea federale o
 del Consiglio federale;
 
 b.
@@ -245,7 +246,7 @@ Svizzera;
 
 510.411
 
-Organizzazione e amministrazione
+Organizzazione e amministrazione militare
 
 g.
 
@@ -327,7 +328,7 @@ O sulla protezione delle informazioni
 
 510.411
 
-porsi a un controllo di sicurezza relativo alle persone si fonda sull'ordinanza del
+porsi a un controllo di sicurezza relativo alle persone si fonda sull’ordinanza del
 19 dicembre 20016 sui controlli di sicurezza relativi alle persone.
 Art. 11
 
@@ -363,7 +364,7 @@ a persone che devono averne conoscenza.
 3 In caso di domanda di accesso a documenti ufficiali, l’organo competente verifica,
 
 indipendentemente da eventuali menzioni di classificazione, se, conformemente alla
-legge federale del 17 dicembre 20047 sul principio di trasparenza dell’amministrazione, l'accesso va accordato, limitato, negato o prorogato.
+legge federale del 17 dicembre 20047 sul principio di trasparenza dell’amministrazione, l’accesso va accordato, limitato, negato o prorogato.
 4 Il
 
 trattamento di informazioni classificate provenienti dall’estero si fonda sui
@@ -371,17 +372,19 @@ pertinenti accordi in materia di protezione delle informazioni. In assenza di un
 accordo, il trattamento si fonda sulle prescrizioni in materia di trattamento applicabili al livello di classificazione svizzero equivalente a quello estero.
 Art. 14
 
-Verifica del livello di protezione e dell'elenco dei destinatari
+Verifica del livello di protezione e dell’elenco dei destinatari
 
 L’autore di un’informazione classificata CONFIDENZIALE e numerata o di
 un’informazione classificata SEGRETO ne verifica il livello di protezione e l’elenco
-dei destinatari almeno ogni cinque anni e sempre nel quadro dell'obbligo di offerta
+dei destinatari almeno ogni cinque anni e sempre nel quadro dell’obbligo di offerta
 all’Archivio federale.
-
 6
+
 7
 
-RS 120.4
+[RU 2002 377, 2005 4571 n. II, 2006 4177 art. 13 4705 n. II 1, 2008 4943 n. I 3 5747 all.
+n. 2, 2009 6937 all. 4 n. II 2. RU 2011 1031 art. 31 cpv. 1]. Vedi ora l’O del
+4 mar. 2011 (RS 120.4).
 RS 152.3
 
 5
@@ -389,7 +392,7 @@ RS 152.3
 510.411
 Art. 15
 
-Organizzazione e amministrazione
+Organizzazione e amministrazione militare
 
 Protezione in caso di errata o mancata classificazione
 
@@ -424,11 +427,36 @@ Prescrizioni in materia di trattamento
 
 1 Il trattamento di informazioni classificate e le operazioni con pertinenti supporti di
 
-informazioni sono disciplinati nell'allegato.
+informazioni sono disciplinati nell’allegato.
 2 La Conferenza dei segretari generali emana prescrizioni in materia di trattamento.8
 3 Essa disciplina le operazioni semplificate nel settore delle informazioni dei servizi
 
 di informazione e della polizia conformemente alle loro esigenze; al riguardo garantisce una sufficiente protezione delle informazioni ai sensi della presente ordinanza.9
+4 La
+
+Cancelleria federale disciplina il trattamento di informazioni classificate
+SEGRETO nel quadro della procedura di corapporto secondo l’articolo 15 della
+legge del 21 marzo 199710 sull’organizzazione del Governo e dell’Amministrazione;
+al riguardo garantisce una sufficiente protezione delle informazioni secondo la
+presente ordinanza.11
+
+8
+9
+10
+11
+
+6
+
+Nuovo testo giusta il n. I dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010
+(RU 2010 3207).
+Nuovo testo giusta il n. I dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010
+(RU 2010 3207).
+RS 172.010
+Introdotto dal n. I dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3543).
+
+O sulla protezione delle informazioni
+
+510.411
 
 Sezione 5: Organi di sicurezza
 Art. 19
@@ -443,29 +471,15 @@ della protezione delle informazioni.
 piti seguenti:
 a.
 
-8
-9
-
-6
-
 provvedono alla concretizzazione della protezione delle informazioni nel
 proprio settore di competenza;
 
-Nuovo testo giusta il n. I dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010
-(RU 2010 3207).
-Nuovo testo giusta il n. I dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010
-(RU 2010 3207).
-
-O sulla protezione delle informazioni
-
 b.
-
-510.411
 
 controllano periodicamente la presenza e la completezza dei supporti di
 informazioni classificati SEGRETO.
 
-Art. 2010
+Art. 2012
 
 Comitato di coordinamento per la protezione delle informazioni
 in seno alla Confederazione
@@ -496,7 +510,7 @@ d.
 
 assicura l’informazione della Conferenza dei segretari generali;
 
-e.11 presenta ogni due anni alla Conferenza dei segretari generali un rapporto su
+e.13 presenta ogni due anni alla Conferenza dei segretari generali un rapporto su
 questioni strategiche della protezione delle informazioni;
 f.
 
@@ -506,17 +520,27 @@ può far capo ad altri servizi.
 
 emana un proprio regolamento interno e un regolamento interno per l’organo di
 coordinamento.
-Art. 20a12
+
+12
+13
+
+Nuovo testo giusta il n. I dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010
+(RU 2010 3207).
+Nuovo testo giusta il n. I del 1° mag. 2013, in vigore dal 1° giu. 2013
+(RU 2013 1341).
+
+7
+
+510.411
+Art. 20a14
+
+Organizzazione e amministrazione militare
 
 Organo di coordinamento per la protezione delle informazioni
 in seno alla Confederazione
 
 1 L’organo di coordinamento assiste il comitato di coordinamento. Esso ha i compiti
 seguenti:
-
-10
-11
-12
 
 a.
 
@@ -536,18 +560,7 @@ d.
 
 allestisce i necessari mezzi didattici;
 
-Nuovo testo giusta il n. I dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010
-(RU 2010 3207).
-Nuovo testo giusta il n. I del 1° mag. 2013, in vigore dal 1° giu. 2013
-(RU 2013 1341).
-Introdotto dal n. I dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 3207).
-
-7
-
-510.411
 e.
-
-Organizzazione e amministrazione
 
 può eseguire le ispezioni di sicurezza previste in accordi internazionali e altri
 controlli d’intesa con i dipartimenti e la Cancelleria federale.
@@ -571,14 +584,14 @@ Abrogazione e modifica del diritto previgente
 
 a.
 
-l’ordinanza del 10 dicembre 199013 sulla classificazione e il trattamento delle informazioni nel settore civile dell’amministrazione;
+l’ordinanza del 10 dicembre 199015 sulla classificazione e il trattamento delle informazioni nel settore civile dell’amministrazione;
 
 b.
 
-l’ordinanza del 1° maggio 199014 sulla protezione d’informazioni militari
+l’ordinanza del 1° maggio 199016 sulla protezione d’informazioni militari
 (Ordinanza sulla protezione d’informazioni).
 
-2 ...15
+2 ...17
 
 Art. 23
 
@@ -587,6 +600,23 @@ Disposizioni transitorie
 1 La menzione di classificazione AD USO INTERNO va apposta unicamente sui
 
 supporti di informazioni allestiti dopo l’entrata in vigore della presente ordinanza.
+
+14
+15
+16
+17
+
+8
+
+Introdotto dal n. I dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 3207).
+[RU 1991 44, 1999 2424 art. 27 n. 1]
+[RU 1990 887, 1999 2424 art. 27 n. 3]
+Le mod. possono essere consultate alla RU 2007 3401.
+
+O sulla protezione delle informazioni
+
+510.411
+
 2 Gli adeguamenti tecnici volti a garantire la protezione delle informazioni, in parti-
 
 colare la loro classificazione e il loro trattamento, devono essere eseguiti entro il
@@ -599,26 +629,24 @@ Entrata in vigore
 
 al 31 dicembre 2011.
 2 La durata di validità della presente ordinanza è prorogata sino al 31 dicembre
-2014.16
+2014.18
+3 La durata di validità della presente ordinanza è prorogata sino al 31 dicembre
+2017.19
 
-13
-14
-15
-16
+18
+19
 
-8
-
-[RU 1991 44, 1999 2424 art. 27 n. 1]
-[RU 1990 887, 1999 2424 art. 27 n. 3]
-Le mod. possono essere consultate alla RU 2007 3401.
 Introdotto dal n. I dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 3207).
+Introdotto dal n. I dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3543).
+
+9
 
 510.411
 
-O sulla protezione delle informazioni
+Organizzazione e amministrazione militare
 
 Allegato
-(art. 18 cpv. 1)17
+(art. 18 cpv. 1)20
 
 Prescrizioni in materia di trattamento
 SEGRETO
@@ -632,10 +660,10 @@ Competenza
 Mezzo
 elettronicamente: unicamente con
 (sono fatte salve le regolamentazioni mezzi autorizzati dall’organo di
-convenute nel quadro
 coordinamento
+convenute nel quadro
 dell’esecuzione dell’O del 29 ago.
-199018 sulla procedura di tutela del
+199021 sulla procedura di tutela del
 segreto in occasione di mandati con
 contenuto classificato dal punto di
 vista militare)
@@ -670,7 +698,7 @@ nessuna
 
 Registrazione
 
-moduli dell'organo di coordinamento
+moduli dell’organo di coordinamento
 
 elenco dei destinatari
 
@@ -678,17 +706,17 @@ facoltativa
 
 Produzione
 
-17
-18
+20
+21
 
-9
+10
 
 Cfr. anche le prescrizioni dettagliate in materia di trattamento emanate dall’organo di coordinamento (art. 18 cpv. 2).
 RS 510.413
 
 510.411
 
-Organizzazione e amministrazione
+O sulla protezione delle informazioni
 
 SEGRETO
 
@@ -698,36 +726,37 @@ AD USO INTERNO
 
 Competenza
 
+unicamente su mezzi autorizzati
+dall’organo di coordinamento;
+crittaggio sui sistemi del posto di
+lavoro o crittaggio sui supporti di
+dati amovibili
+
+crittaggio sui sistemi del posto di
+lavoro o crittaggio sui supporti di
+dati amovibili
+
+possibilità di accesso
+unicamente per le persone
+autorizzate
+
 autore e detentori
 di segreti
 
 Memorizzazione e conservazione
 elettronica
 
-unicamente su mezzi autorizzati
-crittaggio sui sistemi del posto di
-dall’organo di coordinamento;
-lavoro o crittaggio sui supporti di
-crittaggio sui sistemi del posto di
-dati amovibili
-lavoro o crittaggio sui supporti di
-dati amovibili
 Le chiavi devono essere conservate sotto chiave, separatamente dalle
 informazioni crittate.
-
-possibilità di accesso
-unicamente per le persone
-autorizzate
-
 fisica
 
 cassaforte
 
+contenitore di sicurezza
+
 possibilità di accesso
 unicamente per le persone
 autorizzate
-
-contenitore di sicurezza
 
 Trasmissione, invio e ricezione
 Telefono e cellulare
@@ -750,29 +779,11 @@ E-mail (ed eventuali allegati)
 
 crittaggio e verificabilità
 
-10
-
 crittaggio
-
-codificazione o rete della
-Confederazione
 
 autorizzato; protezione
 necessaria; per es. rete della
 Confederazione
-
-autore e detentori
-di segreti
-
-510.411
-
-O sulla protezione delle informazioni
-
-SEGRETO
-
-CONFIDENZIALE
-
-AD USO INTERNO
 
 Trasmissione di dati
 
@@ -790,9 +801,26 @@ Comunicazione verbale
 
 Unicamente in presenza di persone autorizzate; unicamente in settori protetti dalle intercettazioni
 
+11
+
+codificazione o rete della
+Confederazione
+
+autore e detentori
+di segreti
+
+510.411
+
+Organizzazione e amministrazione militare
+
+SEGRETO
+
+CONFIDENZIALE
+
+AD USO INTERNO
+
 Competenza
 
-Trasmissione, invio e ricezione
 Consegna a mano
 
 autorizzata unicamente contro
@@ -803,6 +831,9 @@ numerati: unicamente contro
 ricevuta
 
 autorizzata
+
+autore e detentori
+di segreti
 
 Invio postale, invio per corriere
 
@@ -822,7 +853,7 @@ convenute nel quadro di procedure
 in materia di tutela del segreto)
 
 unicamente con mezzi autorizzati
-dall'organo di coordinamento e
+dall’organo di coordinamento e
 mediante l’impiego di software di
 sicurezza conformi agli standard
 della Confederazione
@@ -830,7 +861,7 @@ della Confederazione
 unicamente con mezzi autorizzati
 dall’organo di coordinamento
 (eccezione: esercito) e mediante
-l'impiego di software di sicurezza
+l’impiego di software di sicurezza
 conformi agli standard della
 Confederazione
 
@@ -847,7 +878,7 @@ autorizzata
 Copiatura
 
 autorizzata in maniera limitata e
-unicamente con l'autorizzazione
+unicamente con l’autorizzazione
 dell’autore
 
 autorizzata in maniera limitata
@@ -862,19 +893,18 @@ autorizzata in maniera limitata
 
 autorizzata
 
-autore e detentori
-di segreti
+Trasmissione, invio e ricezione
 
 Utilizzazione
 
-11
+12
 
 autore e detentori
 di segreti
 
 510.411
 
-Organizzazione e amministrazione
+O sulla protezione delle informazioni
 
 SEGRETO
 
@@ -884,17 +914,17 @@ AD USO INTERNO
 
 Competenza
 
-Verifica regolare della classificazione e dell'elenco dei destinatari
+Verifica regolare della classificazione e dell’elenco dei destinatari
 
 almeno ogni cinque anni e sempre
 nel quadro dell’obbligo di offerta
-all'Archivio federale (art. 14)
+all’Archivio federale (art. 14)
 
 unicamente in caso di esemplari
 no
 numerati: almeno ogni cinque anni
-e sempre nel quadro dell'obbligo di
-offerta all’Archivio federale
+e sempre nel quadro dell’obbligo
+di offerta all’Archivio federale
 (art. 14)
 
 autore
@@ -920,15 +950,15 @@ archiviazione)
 
 distruzione autorizzata in maniera
 limitata e unicamente da parte
-dell'autore
+dell’autore
 
 Gestione delle informazioni
 
-12
+13
 
 autorizzata in maniera limitata; in
 caso di esemplari numerati:
-unicamente da parte dell'autore
+unicamente da parte dell’autore
 
 no
 
@@ -936,3 +966,9 @@ autorizzata in maniera limitata
 
 autore e detentori
 di segreti
+
+Organizzazione e amministrazione militare
+
+14
+
+510.411
