@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "640.110"
 title: "Verordnung zum Gesetz über die direkten Steuern"
 lang: "de"
-version: "2014-11-16"
-source: "https://www.lexfind.ch/tolv/12044/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/12046/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3056"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Steuerverordnung
 
 Verordnung zum Gesetz über die direkten Steuern
 (Steuerverordnung, StV)
-Vom 14. November 2000 (Stand 16. November 2014)
+Vom 14. November 2000 (Stand 1. Januar 2015)
 Der Regierungsrat des Kantons Basel-Stadt,
 in Ausführung des Gesetzes über die direkten Steuern (StG) vom
 12. April 2000 1),
@@ -3000,27 +3000,28 @@ Anhang
 zu den §§ 50 und 137
 
 1. Kapitalisierungssätze zu § 50 Abs. 4:
-– Für die Steuerperiode 2009 wird der Kapitalisierungssatz zur Bestimmung des Ertragswerts (Vermögenssteuerwert) von vermieteten und verpachteten Grundstücken auf 7,5% festgelegt (RRB vom 15. 9. 2009, KtBl
-2009 II 1563);
-– ab Steuerperiode 2011 wird der Kapitalisierungssatz zur Bestimmung des
-Ertragswerts (Vermögenssteuerwert) von vermieteten und verpachteten
-Grundstücken auf 7% festgelegt (RRB vom 20. 9. 2011, KtBl 2011 II
-1502);
-– ab Steuerperiode 2013 wird der Kapitalisierungssatz zur Bestimmung des
-Ertragswerts (Vermögenssteuerwert) von vermieteten und verpachteten
-Grundstücken auf 6,5% festgelegt (RRB vom 17. 9. 2013, KtBl 2013 II
-1574).
+– Für die Steuerperiode 2009 wird der Kapitalisierungssatz zur Bestimmung des Ertragswerts (Vermögenssteuerwert) von vermieteten und verpachteten Grundstücken auf 7,5% festgelegt (RRB vom
+15. 9. 2009, KtBl 2009 II 1563);
+– ab Steuerperiode 2011 wird der Kapitalisierungssatz zur Bestimmung des Ertragswerts (Vermögenssteuerwert) von vermieteten
+und verpachteten Grundstücken auf 7% festgelegt (RRB vom 20. 9.
+2011, KtBl 2011 II 1502);
+– ab Steuerperiode 2013 wird der Kapitalisierungssatz zur Bestimmung des Ertragswerts (Vermögenssteuerwert) von vermieteten
+und verpachteten Grundstücken auf 6,5% festgelegt (RRB vom 17.
+9. 2013, KtBl 2013 II 1574).
 
 2. Sätze für den Zinsausgleich zu § 137 Abs. 1:
 Der Satz für den Zinsausgleich ist wie folgt festgelegt worden:
-– für das Kalenderjahr 2012 bei natürlichen und juristischen Personen auf
-0.5% für Gutschriftszins auf Steuervorauszahlungen und auf 4% für Belastungszins bei Steuerausständen (RRB vom 20. 9. 2011, KtBl 2011 II
-1502);
-– für das Kalenderjahr 2013 bei natürlichen und juristischen Personen auf
-0.5% für Gutschriftszins auf Steuervorauszahlungen und auf 4% für Belastungszins bei Steuerausständen (RRB vom 25. 9. 2012, KtBl 2012 II
-1712);
-– für das Kalenderjahr 2014 bei natürlichen und juristischen Personen auf
-0.5% für Gutschriftszins auf Steuervorauszahlungen und auf 4% für Belastungszins bei Steuerausständen (RRB vom 24. 9. 2013, KtBl 2013 II
-1623).
+– für das Kalenderjahr 2013 bei natürlichen und juristischen Personen
+auf 0.5% für Gutschriftszins auf Steuervorauszahlungen und auf 4%
+für Belastungszins bei Steuerausständen (RRB vom 25. 9. 2012,
+KtBl 2012 II 1712);
+– für das Kalenderjahr 2014 bei natürlichen und juristischen Personen
+auf 0.5% für Gutschriftszins auf Steuervorauszahlungen und auf 4%
+für Belastungszins bei Steuerausständen (RRB vom 24. 9. 2013,
+KtBl 2013 II 1623);
+– für das Kalenderjahr 2015 bei natürlichen und juristischen Personen
+auf 0.5% für Gutschriftszins auf Steuervorauszahlungen und auf 4%
+für Belastungszins bei Steuerausständen (RRB vom 16. 9. 2013,
+KtBl 2014 II 1654).
 
 1
