@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "852.1"
 title: "Kinder- und Jugendhilfegesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://zh.odat.ch/cc/852.1-079.html"
+version: "2015-01-01"
+source: "https://zh.odat.ch/cc/852.1-092.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22899"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -338,9 +338,9 @@ Gebührenpflichtig sind für die Leistungen
 
 <sup>3</sup> Der Betrag gemäss Abs. 2 wird mit der Zahl der unter 20-jährigen Bevölkerung der Gemeinden multipliziert. Der Kostenanteil entspricht 40% dieses Betrages.
 
-###### § 40[^4] Subventionen
+###### § 40 Subventionen
 
-<sup>1</sup> Die Direktion kann an Gemeinden und Dritte, die zusätzliche Aufgaben im Bereich der ambulanten Kinder- und Jugendhilfe erfüllen, Subventionen ausrichten.
+<sup>1</sup> Die Direktion kann an Gemeinden und Dritte, die zusätzliche Aufgaben im Bereich der ambulanten Kinder- und Jugendhilfe erfüllen, Subventionen bis zu zwei Dritteln der anrechenbaren Kosten ausrichten.[^9]
 
 <sup>2</sup> Zusätzliche Aufgaben sind insbesondere:
 
@@ -369,15 +369,15 @@ Das Gesetz über die Jugendhilfe (Jugendhilfegesetz) vom 14. Juni 1981 wird aufg
 
 Die nachstehenden Gesetze werden wie folgt geändert:
 
-- a. 10 Gesetz über die Bezirksverwaltung (BezVG) vom 10. März 1985[^9]: . . .[^10]
+- a. 10 Gesetz über die Bezirksverwaltung (BezVG) vom 10. März 1985[^10]: . . .[^11]
 
 # b.[^6]
 
-Einführungsgesetz zum Schweizerischen Zivilgesetzbuch (EG zum ZGB) vom 2. April 1911[^11]: . . .[^10]
+Einführungsgesetz zum Schweizerischen Zivilgesetzbuch (EG zum ZGB) vom 2. April 1911[^12]: . . .[^11]
 
 # c.[^4]
 
-Einführungsgesetz zum Bundesgesetz über die Berufsbildung (EG BBG) vom 14. Januar 2008[^12]: . . .[^10]
+Einführungsgesetz zum Bundesgesetz über die Berufsbildung (EG BBG) vom 14. Januar 2008[^13]: . . .[^11]
 
 ###### § 44[^4] Übergangsbestimmungen
 
@@ -393,7 +393,8 @@ Einführungsgesetz zum Bundesgesetz über die Berufsbildung (EG BBG) vom 14. Jan
 [^6]: Inkrafttreten: 1. Januar 2013 (OS 67, 642).
 [^7]: Fassung gemäss Einführungsgesetz zum Kindes- und Erwachsenenschutzrecht vom 25. Juni 2012 (OS 67, 443; ABl 2011, 2567). In Kraft seit 1. Januar 2013.
 [^8]: SR 831.10, SR 831.20.
-[^9]: LS 173.1.
-[^10]: Text siehe OS 66, 991.
-[^11]: LS 230.
-[^12]: LS 413.31.
+[^9]: Fassung gemäss Gesetz über die Anpassung der Gesetzgebung im Bereich der Bildungsdirektion an das Gesetz über die Information und den Datenschutz vom 24. August 2015 (OS 71, 9; ABl 2014-11-14). In Kraft seit 1. Januar 2015.
+[^10]: LS 173.1.
+[^11]: Text siehe OS 66, 991.
+[^12]: LS 230.
+[^13]: LS 413.31.
