@@ -1,18 +1,18 @@
 ---
 jurisdiction: "ZH"
 number: "415.423.12"
-title: "Rahmenordnung für den Master of Arts (MA) in Wirtschaftswissenschaften an der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich"
+title: "Rahmenverordnung für den Master of Arts (MA) in Wirtschaftswissenschaften an der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich"
 lang: "de"
-version: "2012-03-01"
-source: "https://zh.odat.ch/cc/415.423.12-076.html"
+version: "2015-01-01"
+source: "https://zh.odat.ch/cc/415.423.12-087.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23348"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Rahmenordnung für den Master of Arts (MA) in Wirtschaftswissenschaften an der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich
+Rahmenverordnung für den Master of Arts (MA) in Wirtschaftswissenschaften an der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich
 
-(vom 10. April 2006)[^1]
+(vom 25. August 2014)[^1][^2]
 
 Der Universitätsrat beschliesst:
 
@@ -20,113 +20,117 @@ Der Universitätsrat beschliesst:
 
 ###### § 1 Anwendungsbereich
 
-<sup>1</sup> Diese Rahmenordnung regelt das Masterstudium in den Wirtschaftswissenschaften an der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich.
+<sup>1</sup> Diese Rahmenverordnung regelt das Masterstudium in den Wirtschaftswissenschaften an der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich.
 
 <sup>2</sup> Spezielle Regelungen aus bilateralen Vereinbarungen mit anderen Wirtschaftswissenschaftlichen Fakultäten betreffend Masterstudiengänge (Joint Degrees) bleiben vorbehalten.
 
-###### § 2 Ausrichtung des Studiums und akademischer Grad
+###### § 2 Ausrichtung des Studiums
 
 <sup>1</sup> Das Masterstudium vermittelt den Studierenden eine fortgeschrittene wissenschaftliche Bildung und die Fähigkeit zum selbstständigen wissenschaftlichen Arbeiten. Es befähigt zum Übertritt in wissenschaftlich orientierte Berufsfelder und zum Weiterstudium auf der Doktoratsstufe.
 
-<sup>2</sup> Die Fakultät verleiht für ein bestandenes Masterstudium den akademischen Grad eines Master of Arts in Wirtschaftswissenschaften. Die Fakultät kann diesen Titel mit zusätzlichen Angaben zur gewählten Studienrichtung versehen.
+<sup>2</sup> Der Studienabschluss erfolgt in einem der in der Studienordnung aufgeführten Schwerpunkte. Die Studienordnung regelt die Einzelheiten.
 
-<sup>3</sup> Der Studienabschluss erfolgt in einer der in der Studienordnung aufgeführten Studienrichtungen. Die Studienordnung regelt die Einzelheiten.
+###### § 3 Titel
 
-<sup>4</sup> Der akademische Grad «Master of Arts» wird mit «MA» abgekürzt. Er kann mit dem Zusatz «Universität Zürich» bzw. «University of Zurich» (abgekürzt «UZH») geführt werden.
+<sup>1</sup> Die Wirtschaftswissenschaftliche Fakultät verleiht für einen erfolgreich absolvierten Masterstudiengang folgenden Titel: «Master of Arts UZH in Wirtschaftswissenschaften». Die Verleihung des Titels erfolgt durch die Aushändigung der unterzeichneten Diplomurkunde.
 
-###### § 3 Studienordnung
+<sup>2</sup> Der Titel «Master of Arts UZH» wird mit «MA UZH» abgekürzt.
 
-Die Fakultät erlässt eine Studienordnung, in der insbesondere die Anforderungen für den Masterabschluss in den einzelnen Studienrichtungen, die Modalitäten der Prüfungen und Leistungsnachweise sowie die Vergabe von Kreditpunkten geregelt werden.
+<sup>3</sup> Die Fakultät kann die wissenschaftlichen Ausrichtungen präzisieren. Die Präzisierung erfolgt mit dem Zusatz «in» im Titel. Die wissenschaftliche Ausrichtung soll in der Regel in deutscher Sprache benannt werden. Bei Programmen, die weitestgehend auf Englisch unterrichtet und absolviert werden, kann die wissenschaftliche Präzisierung in englischer Sprache erfolgen. Soweit eine Präzisierung vorgenommen wird, ist diese in der Studienordnung aufzunehmen.
 
-###### § 4 Prüfungsdelegierte oder Prüfungsdelegierter
+###### § 4 Studienordnung
 
-<sup>1</sup> Zur Behandlung von Anträgen im Zusammenhang mit der Erbringung, Anerkennung und Anrechnung von Studienleistungen bestimmt der Lehrbereich eine Prüfungsdelegierte oder einen Prüfungsdelegierten.
+Die Fakultät erlässt eine Studienordnung, in der insbesondere die Anforderungen für den Masterabschluss in den einzelnen Schwerpunkten, die Modalitäten der Prüfungen und Leistungsnachweise sowie die Vergabe von ECTS Credits geregelt werden.
+
+###### § 5 Prüfungsdelegierte oder Prüfungsdelegierter
+
+<sup>1</sup> Zur Behandlung von Anträgen im Zusammenhang mit der Erbringung, Anerkennung und Anrechnung von Studienleistungen bestimmt die Fakultät eine Prüfungsdelegierte oder einen Prüfungsdelegierten.
 
 <sup>2</sup> Die Fakultät überträgt der oder dem Prüfungsdelegierten die notwendigen Entscheidungsbefugnisse.
 
-# 2. Module und Kreditpunkte
+# 2. Module und ECTS Credits
 
-###### § 5 Kreditpunktesystem
+###### § 6 ECTS Credits
 
 <sup>1</sup> Zur Messung aller Studienleistungen wird das European Credit Transfer System (ECTS) verwendet.
 
-<sup>2</sup> Das Curriculum wird so gestaltet, dass Vollzeit-Studierende 60 Kreditpunkte pro Jahr erwerben können. Ein Punkt entspricht einem Arbeitspensum von etwa 30 Stunden.
+<sup>2</sup> Das Curriculum wird so gestaltet, dass Vollzeitstudierende 60 ECTS Credits pro Jahr erwerben können. Ein ECTS Credit entspricht einem Arbeitspensum von etwa 30 Stunden.
 
-###### § 6 Module
+###### § 7 Module
 
 <sup>1</sup> Die Lerninhalte werden in inhaltlich und zeitlich kohärente Einheiten, die sogenannten Module, gegliedert.
 
-<sup>2</sup> Für jedes bestandene Modul wird eine Anzahl von Kreditpunkten vergeben, die dem für das Bestehen des Moduls erforderlichen mittleren Aufwand entspricht.
+<sup>2</sup> Für jedes bestandene Modul wird eine Anzahl von ECTS Credits vergeben, die dem für das Bestehen des Moduls erforderlichen mittleren Aufwand entspricht.
 
-<sup>3</sup> Für das Bestehen eines Moduls muss ein expliziter Leistungsnachweis erbracht werden. Die Vergabe von Punkten auf der Basis blosser Anwesenheit ist ausgeschlossen.
+<sup>3</sup> Für das Bestehen eines Moduls muss ein expliziter Leistungsnachweis erbracht werden. Die Vergabe von ECTS Credits auf der Basis blosser Anwesenheit ist ausgeschlossen.
 
-<sup>4</sup> Die Punkte für ein Modul werden entweder vollständig oder gar nicht vergeben.
+<sup>4</sup> Die ECTS Credits für ein Modul werden entweder vollständig oder gar nicht vergeben.
 
 <sup>5</sup> Module erstrecken sich in der Regel über ein Semester.
 
-###### § 7 Modultypen
+###### § 8 Modultypen
 
 <sup>1</sup> Es wird unterschieden zwischen:
 
-- Pflichtmodulen, die für alle Studierenden einer Studienrichtung obligatorisch sind,
+- Pflichtmodulen, die für alle Studierenden eines Schwerpunktes obligatorisch sind,
 - Wahlpflichtmodulen, die aus einer vorgegebenen Liste auszuwählen sind,
 - Wahlmodulen, die frei wählbar sind.
 
 <sup>2</sup> Die Studienordnung regelt die Einzelheiten.
 
-###### § 8 Information
+###### § 9 Information
 
-Für jedes Modul wird in geeigneter Form bekannt gegeben, welche Qualifikationen es vermittelt, unter welchen Voraussetzungen es absolviert werden kann, wie viele Punkte erworben werden können und welche Leistungen für das Bestehen erforderlich sind.
+Für jedes Modul wird in geeigneter Form bekannt gegeben, welche Qualifikationen es vermittelt, unter welchen Voraussetzungen es absolviert werden kann, wie viele ECTS Credits erworben werden können und welche Leistungen für das Bestehen erforderlich sind.
 
-###### § 9 Erwerb der Abschlussqualifikation
+###### § 10 Erwerb der Abschlussqualifikation
 
-Abschlussqualifikationen werden erworben, indem – durch Bestehen von Modulen und unter Einhaltung der in der Studienordnung genannten Bedingungen – die für den betreffenden Abschluss erforderliche Anzahl von Punkten erreicht wird.
+Abschlussqualifikationen werden erworben, indem – durch Bestehen von Modulen und unter Einhaltung der in der Studienordnung genannten Bedingungen – die für den betreffenden Abschluss erforderliche Anzahl von ECTS Credits erreicht wird.
 
-###### § 10 Leistungsbewertung
+###### § 11 Leistungsbewertung
 
-<sup>1</sup> Die beim Absolvieren eines Moduls erzielten Leistungen werden bewertet. Es wird zwischen benoteten und unbenoteten Modulen unterschieden.
+<sup>1</sup> Leistungsnachweise werden benotet oder mit «bestanden»/ «nicht bestanden» bewertet. Welche Leistungsnachweise benotet werden, regelt die Studienordnung.
 
-<sup>2</sup> Für benotete Module werden Noten von 6 bis 1 vergeben, wobei 6 die beste und 1 die geringste Leistung bezeichnet. Viertelnoten sind zulässig. Noten unter 4 sind ungenügend.
+<sup>2</sup> Für benotete Leistungsnachweise werden Noten von 6 bis 1 vergeben, wobei 6 die höchste und 1 die geringste Note bezeichnet. Note 4 oder höher ist genügend. Halb- und Viertelnoten sind zulässig, Halbnotenschritte werden bevorzugt.
 
-<sup>3</sup> Ein benotetes Modul ist bestanden, wenn im zugehörigen Leistungsnachweis eine Note von 4 oder besser erzielt worden ist.
+<sup>3</sup> Werden Teilnoten gebildet, so sind auch diese in Halb- bzw. Viertelnoten anzugeben. Bei der Verrechnung von Teilnoten sind Halb- bzw. Viertelnotenschritte einzuhalten.
 
-<sup>4</sup> Bei unbenoteten Modulen wird beim Leistungsnachweis zwischen «bestanden» und «nicht bestanden» unterschieden.
+###### § 12 Wiederholung
 
-###### § 11 Wiederholung
-
-<sup>1</sup> Ein nicht bestandenes Modul kann beliebig oft wiederholt werden, sofern das Modul weiter im Lehrangebot ist und allfällige zeitliche Restriktionen gemäss § 25 sowie die Höchstgrenze für die Gesamtzahl der Fehlversuche gemäss § 28 eingehalten werden. Jeder nicht bestandene Leistungsnachweis zählt als Fehlversuch. Es besteht kein Anrecht auf eine unmittelbare Wiederholung nach einem nicht bestandenen Modul.
+<sup>1</sup> Ein nicht bestandenes Modul kann beliebig oft wiederholt werden, sofern das Modul weiter im Lehrangebot ist und allfällige zeitliche Restriktionen gemäss § 27 sowie die Höchstgrenze für die Gesamtzahl der Fehlversuche gemäss § 31 eingehalten werden. Jeder nicht bestandene Leistungsnachweis zählt als Fehlversuch. Es besteht kein Anrecht auf eine unmittelbare Wiederholung nach einem nicht bestandenen Modul.
 
 <sup>2</sup> Eine nicht genügende Masterarbeit kann einmal wiederholt werden, wobei ein neues Thema gestellt wird.
 
-<sup>3</sup> Wurde ein Modul bestanden, so können für das gleiche oder ein inhaltlich ähnliches Modul keine weiteren Punkte erworben werden. Ausserdem ist es nicht möglich, durch erneutes Absolvieren solcher Module eine bessere Benotung zu erreichen. In Zweifelsfällen entscheidet die oder der Prüfungsdelegierte über die Ähnlichkeit von Modulen, insbesondere im Zusammenhang mit § 13.
+<sup>3</sup> Wurde ein Modul bestanden, so können für das gleiche oder ein inhaltlich ähnliches Modul keine weiteren ECTS Credits erworben werden. Ausserdem ist es nicht möglich, durch erneutes Absolvieren solcher Module eine bessere Benotung zu erreichen. In Zweifelsfällen entscheidet die oder der Prüfungsdelegierte über die Ähnlichkeit von Modulen, insbesondere im Zusammenhang mit § 15.
 
-###### § 12 Leistungsausweis
+###### § 13 Mitteilung der Studienresultate
 
-<sup>1</sup> Nach Ende jedes Semesters erhalten die Studierenden einen Leistungsausweis (Transcript of Records) ihrer bisherigen Studienleistungen. Dieser enthält eine Aufstellung über alle bisher absolvierten Module mit den dafür vergebenen Punkten und Noten. Er weist sowohl die bestandenen als auch die nicht bestandenen Module aus.[^2]
+<sup>1</sup> Nach Abschluss eines Semesters erhalten die Studierenden einen Leistungsausweis (Transcript of Records) über die bisher erbrachten Studienleistungen. Dieser enthält eine Aufstellung über alle bisher absolvierten Module mit den dafür vergebenen ECTS Credits und, soweit vorhanden, Noten. Er weist die bestandenen und nicht bestandenen Module aus. Bei Leistungen, die nicht an der UZH erbracht worden sind, wird zusätzlich angegeben, an welcher Universität die Leistungsüberprüfung stattgefunden hat.
 
-<sup>2</sup> Allfällige Unstimmigkeiten bezüglich der neu ausgewiesenen Leistungen sind dem Dekanat innerhalb von 30 Tagen schriftlich anzuzeigen. Der Entscheid des Dekanats unterliegt dem Rekurs an die Rekurskommission der Zürcher Hochschulen.
+<sup>2</sup> Der Leistungsausweis unterliegt bezüglich der neu ausgewiesenen Leistungen der Einsprache an die Prüfungsdelegierte oder den Prüfungsdelegierten. Die Einsprache ist innert 30 Tagen seit Erhalt beim Dekanat einzureichen.
 
-###### § 12a[^3] Prüfungseinsicht
+<sup>3</sup> Der Einspracheentscheid unterliegt dem Rekurs an die Rekurskommission der Zürcher Hochschulen.
+
+###### § 14 Prüfungseinsicht
 
 Zur Sicherstellung der Geheimhaltung von Prüfungsfragen können die Herausgabe der Prüfungsunterlagen und die Herstellung von Kopien oder Abschriften eingeschränkt oder verweigert sowie die Dauer der Einsichtnahme beschränkt werden.
 
 # 3. Anerkennung von Leistungen
 
-###### § 13 Anerkennung von Leistungen
+###### § 15 Anerkennung von Leistungen
 
-<sup>1</sup> Auf Antrag kann die oder der Prüfungsdelegierte Studienleistungen, die auf Master-Niveau in einem anderen Lehrbereich, an einer anderen Fakultät oder einer anderen anerkannten Hochschule erbracht worden sind, anerkennen.
+<sup>1</sup> Auf Antrag kann die oder der Prüfungsdelegierte Studienleistungen, die auf Masterniveau in einem anderen Lehrbereich, an einer anderen Fakultät oder einer anderen anerkannten Hochschule erbracht worden sind, anerkennen.
 
-<sup>2</sup> Bei der Anerkennung und Anrechnung ausserhalb des Lehrbereichs erbrachter Leistungen prüft die oder der Prüfungsdelegierte, ob die zur Anrechnung vorgesehenen Module den Bestimmungen dieser Rahmenordnung und der zugehörigen Studienordnung entsprechen.
+<sup>2</sup> Bei der Anerkennung und Anrechnung ausserhalb des Lehrbereichs erbrachter Leistungen prüft die oder der Prüfungsdelegierte, ob die zur Anrechnung vorgesehenen Module den Bestimmungen dieser Rahmenverordnung und der zugehörigen Studienordnung entsprechen.
 
 <sup>3</sup> Es obliegt den Studierenden, die dafür notwendigen Unterlagen beizubringen.
 
 # 4. Erwerb von Leistungsnachweisen
 
-###### § 14 Prüfung
+###### § 16 Prüfung
 
-Als Prüfung im Sinne dieser Rahmenordnung gilt jeder Bestandteil eines Leistungsnachweises, der dem Erwerb von Punkten dient, zum Beispiel eine Klausur, eine mündliche Prüfung, ein Seminarvortrag usw.
+Als Prüfung im Sinne dieser Rahmenverordnung gilt jeder Bestandteil eines Leistungsnachweises, der dem Erwerb von ECTS Credits dient, z.B. eine Klausur, eine mündliche Prüfung, ein Seminarvortrag usw.
 
-###### § 15 An- und Abmeldung
+###### § 17 An- und Abmeldung
 
 <sup>1</sup> Für das Absolvieren jedes Moduls ist eine Anmeldung erforderlich. Modalitäten und Anmeldetermine werden in der Studienordnung geregelt und in geeigneter Form bekannt gegeben.
 
@@ -136,43 +140,43 @@ Als Prüfung im Sinne dieser Rahmenordnung gilt jeder Bestandteil eines Leistung
 
 <sup>4</sup> Verspätete An- und Abmeldungen werden nicht entgegengenommen. Über Ausnahmen in Härtefällen entscheidet die oder der Prüfungsdelegierte.
 
-###### § 16 Prüfungsverhinderung und Prüfungsabbruch
+###### § 18 Prüfungsverhinderung und Prüfungsabbruch
 
-<sup>1</sup> Ist eine Kandidatin oder ein Kandidat durch einen zwingenden Grund, der zum Zeitpunkt des Abmeldetermins nicht bestand und nicht voraussehbar war, daran gehindert, an einer Prüfung teilzunehmen, so teilt sie oder er dies dem Dekanat umgehend mit und reicht ein schriftliches Abmeldegesuch ein. Tritt ein solcher Verhinderungsgrund unmittelbar vor oder während einer Prüfung ein, so hat die Kandidatin oder der Kandidat den Rücktritt unverzüglich dem Dekanat beziehungsweise bei begonnenen Prüfungen der Prüferin oder dem Prüfer (bei Klausuren der Prüfungsaufsicht) schriftlich mitzuteilen. Das Abmeldungsgesuch bzw. die schriftliche Mitteilung ist umgehend zusammen mit den entsprechenden Bestätigungen (z.B. Arztzeugnis) dem Dekanat einzureichen. Die Einzelheiten regelt die Studienordnung.[^2]
+<sup>1</sup> Ist eine Kandidatin oder ein Kandidat durch einen zwingenden Grund, der zum Zeitpunkt des Abmeldetermins nicht bestand und nicht voraussehbar war, daran gehindert, an einer Prüfung teilzunehmen, so teilt sie oder er dies dem Dekanat umgehend mit und reicht ein schriftliches Abmeldegesuch ein. Tritt ein solcher Verhinderungsgrund unmittelbar vor oder während einer Prüfung ein, so hat die Kandidatin oder der Kandidat den Rücktritt unverzüglich dem Dekanat bzw. bei begonnenen Prüfungen der Prüferin oder dem Prüfer (bei Klausuren der Prüfungsaufsicht) schriftlich mitzuteilen. Das Abmeldegesuch bzw. die schriftliche Mitteilung ist umgehend zusammen mit den entsprechenden Bestätigungen (z.B. Arztzeugnis) dem Dekanat einzureichen. Die Einzelheiten regelt die Studienordnung.
 
 <sup>2</sup> Ausgeschlossen ist die Geltendmachung von Gründen, die sich auf eine bereits abgelegte Prüfung beziehen, sofern diese Gründe für die Kandidatin oder den Kandidaten vor oder während der Prüfung erkennbar waren.
 
-<sup>3</sup> Werden medizinische Gründe geltend gemacht, ist ein ärztliches Zeugnis vorzulegen. In Zweifelsfällen kann der Lehrbereich eine Ärztin oder einen Arzt seines Vertrauens beiziehen.
+<sup>3</sup> Werden medizinische Gründe geltend gemacht, ist ein ärztliches Zeugnis vorzulegen. In Zweifelsfällen kann die Fakultät eine Ärztin oder einen Arzt ihres Vertrauens beiziehen.
 
-###### § 17 Abmeldung und unentschuldigtes Fernbleiben von einer Prüfung
+###### § 19 Abmeldung und unentschuldigtes Fernbleiben von einer Prüfung
 
 <sup>1</sup> Über die Genehmigung einer Abmeldung oder eines Prüfungsabbruches entscheidet die oder der Prüfungsdelegierte. Falls ein Nichtbestehen der Prüfung aufgrund der vor Abbruch erzielten Prüfungsleistungen feststeht, gilt die Prüfung als nicht bestanden.
 
 <sup>2</sup> Bleibt eine Kandidatin oder ein Kandidat ohne genehmigte Abmeldung oder ohne zwingenden Verhinderungs- oder Abbruchsgrund einer Prüfung fern oder wird eine begonnene Prüfung nicht fortgesetzt, so gilt die Prüfung als nicht bestanden.
 
-###### § 18 Prüfungszulassung
+###### § 20 Prüfungszulassung
 
 Wer an der Wirtschaftswissenschaftlichen Fakultät oder an einer anderen Hochschule in einem gleichartigen Studienfach wegen Nichtbestehens von Prüfungen oder wegen Nichteinhaltens von Prüfungsreglementen endgültig abgewiesen worden ist, wird zu keiner Prüfung mehr zugelassen.
 
-###### § 19 Sprache
+###### § 21 Sprache
 
-<sup>1</sup> Die Prüfungsleistungen sind grundsätzlich in derjenigen Sprache zu erbringen, in der das betreffende Modul gelehrt wird. Die Verwendung von Deutsch, Englisch, Französisch oder Italienisch an Stelle der vorgesehenen Sprache ist mit Zustimmung der Dozentin oder des Dozenten des betreffenden Moduls erlaubt.
+<sup>1</sup> Die Prüfungsleistungen sind grundsätzlich in derjenigen Sprache zu erbringen, in der das betreffende Modul gelehrt wird. Die Verwendung von Deutsch, Englisch, Französisch oder Italienisch anstelle der vorgesehenen Sprache ist mit Zustimmung der Dozentin oder des Dozenten des betreffenden Moduls erlaubt.
 
 <sup>2</sup> Die Masterarbeit ist in deutscher oder englischer Sprache abzufassen. Der Lehrbereich kann die Abfassung in einer anderen Sprache bewilligen.
 
-###### § 20[^2] Prüfungsbetrug
+###### § 22 Prüfungsbetrug
 
 <sup>1</sup> Bei Prüfungsbetrug, insbesondere wenn jemand unerlaubte Hilfsmittel verwendet, während einer Prüfung unerlaubterweise mit Dritten kommuniziert, ein Plagiat einreicht, die Masterarbeit nicht selbstständig verfasst hat oder die Zulassung gestützt auf unrichtige oder unvollständige Angaben erschlichen hat, erklärt die Fakultät den Leistungsausweis als nicht bestanden.
 
 <sup>2</sup> Die Einleitung eines Disziplinarverfahrens bleibt vorbehalten.
 
-<sup>3</sup> In der Regel werden die betroffenen Prüfungen für nicht bestanden und allenfalls bereits ausgestellte Leistungsausweise und Dokumente durch Beschluss des Fakultätsausschusses für ungültig erklärt. Abhängig von der Schwere des Falls sind leichtere oder weitergehende Sanktionen möglich.
+<sup>3</sup> In der Regel werden die betroffenen Prüfungen für nicht bestanden und allenfalls bereits ausgestellte Leistungsausweise und Dokumente durch Beschluss des Fakultätsausschusses für ungültig erklärt. Abhängig von der Schwere des Falls sind leichtere oder weiter gehende Sanktionen möglich.
 
-<sup>4</sup> Wurde aufgrund einer für ungültig erklärten Prüfung ein Titel gemäss § 2 verliehen, so ist dieser durch Fakultätsbeschluss abzuerkennen; allfällige Urkunden sind einzuziehen.
+<sup>4</sup> Wurde aufgrund einer für ungültig erklärten Prüfung ein Titel gemäss § 3 verliehen, so ist dieser durch Fakultätsbeschluss abzuerkennen; allfällige Urkunden sind einzuziehen.
 
 # 5. Zulassung
 
-###### § 21 Zulassung
+###### § 23 Zulassung
 
 <sup>1</sup> Die Zulassung zum Masterstudium setzt grundsätzlich einen Bachelorabschluss in Wirtschaftswissenschaftlicher Richtung einer universitären Hochschule oder einen gleichwertigen Abschluss voraus.
 
@@ -186,7 +190,7 @@ Wer an der Wirtschaftswissenschaftlichen Fakultät oder an einer anderen Hochsch
 
 <sup>6</sup> Für die Zulassung zu spezialisierten Masterstudiengängen können für alle Bewerberinnen und Bewerber identische Bedingungen gestellt werden.
 
-<sup>7</sup> Die Überprüfung der Abschlüsse für die Zulassung zum Masterstudium erfolgt nach Massgabe von Art. 3 der Bologna-Richtlinien[^4] der Schweizerischen Universitätskonferenz.
+<sup>7</sup> Die Überprüfung der Abschlüsse für die Zulassung zum Masterstudium erfolgt nach Massgabe von Art. 3 der Bologna-Richtlinien der Schweizerischen Universitätskonferenz.
 
 <sup>8</sup> Die Studienordnung regelt die Einzelheiten.
 
@@ -194,21 +198,21 @@ Wer an der Wirtschaftswissenschaftlichen Fakultät oder an einer anderen Hochsch
 
 # 6. Studienstruktur
 
-###### § 22 Umfang des Masterstudiums
+###### § 24 Umfang des Masterstudiums
 
-Für den Masterabschluss müssen insgesamt 120 Punkte erworben werden. Bei einem Vollzeitstudium entspricht dies einer Studiendauer von zwei Jahren.
+Für den Masterabschluss müssen insgesamt 120 ECTS Credits erworben werden. Bei einem Vollzeitstudium entspricht dies einer Studiendauer von zwei Jahren.
 
-###### § 23 Gebiete
+###### § 25 Gebiete
 
 <sup>1</sup> Das Masterstudium umfasst überwiegend Module aus Gebieten der Wirtschaftswissenschaften.
 
-<sup>2</sup> Von den total 120 Punkten sind mindestens 60 im Bereich der Wirtschaftswissenschaften zu erwerben. Davon können auf begründetes Gesuch hin im Hinblick auf den Erwerb des Lehrdiploms für Wirtschaft und Recht auch Punkte im Bereich der Rechtswissenschaften erworben werden.
+<sup>2</sup> Von den total 120 ECTS Credits sind mindestens 60 im Bereich der Wirtschaftswissenschaften zu erwerben. Davon können auf begründetes Gesuch hin im Hinblick auf den Erwerb des Lehrdiploms für Wirtschaft und Recht auch ECTS Credits im Bereich der Rechtswissenschaften erworben werden.
 
-<sup>3</sup> Die Studienordnung regelt die Einzelheiten, insbesondere legt sie inhaltliche Bedingungen für den Erwerb von Punkten in bestimmten Gebieten und Veranstaltungsformen fest.
+<sup>3</sup> Die Studienordnung regelt die Einzelheiten, insbesondere legt sie inhaltliche Bedingungen für den Erwerb von ECTS Credits in bestimmten Gebieten und Veranstaltungsformen fest.
 
-###### § 24 Masterarbeit
+###### § 26 Masterarbeit
 
-<sup>1</sup> Als Bestandteil des Masterstudiums ist eine Masterarbeit im Umfang von 30 Punkten anzufertigen. Sie ist eine durch die Kandidatin oder den Kandidaten selbstständig abzufassende schriftliche Arbeit, welche eine Thematik der Wirtschaftswissenschaften behandelt. Die Studienordnung regelt die Einzelheiten.
+<sup>1</sup> Als Bestandteil des Masterstudiums ist eine Masterarbeit im Umfang von 30 ECTS Credits anzufertigen. Sie ist eine durch die Kandidatin oder den Kandidaten selbstständig abzufassende schriftliche Arbeit, die eine Thematik der Wirtschaftswissenschaften behandelt. Die Studienordnung regelt die Einzelheiten.
 
 <sup>2</sup> Die Frist für das Verfassen der Masterarbeit beträgt sechs Monate. Verspätet eingereichte Masterarbeiten gelten als nicht bestanden.
 
@@ -216,102 +220,85 @@ Für den Masterabschluss müssen insgesamt 120 Punkte erworben werden. Bei einem
 
 # 7. Studienabschluss
 
-###### § 25 Anmeldung zum Masterabschluss
+###### § 27 Anmeldung zum Masterabschluss
 
 <sup>1</sup> Wenn eine Kandidatin oder ein Kandidat die für den Masterabschluss erforderlichen Studienleistungen erbracht hat, meldet sie oder er sich im Dekanat für den Masterabschluss an.
 
-<sup>2</sup> Für den Masterabschluss können nur Punkte angerechnet werden, deren Erwerb nicht mehr als fünf Jahre zurückliegt. Stichtage sind der Tag der Anmeldung zum Masterabschluss einerseits und der letzte Tag des Semesters, in dem ein Punkt erworben wurde, anderseits.
+<sup>2</sup> Für den Masterabschluss können nur ECTS Credits angerechnet werden, deren Erwerb nicht mehr als fünf Jahre zurückliegt. Stichtage sind der Tag der Anmeldung zum Masterabschluss einerseits und der letzte Tag des Semesters, in dem ein ECTS Credit erworben wurde, anderseits.
 
-<sup>3</sup> In begründeten Fällen kann die oder der Prüfungsdelegierte die Anrechnung von Punkten, die zu einem früheren Zeitpunkt erworben worden sind, bewilligen.
+<sup>3</sup> In begründeten Fällen kann die oder der Prüfungsdelegierte die Anrechnung von ECTS Credits, die zu einem früheren Zeitpunkt erworben worden sind, bewilligen.
 
-###### § 26 Masterabschluss
+###### § 28 Masterabschluss
 
-<sup>1</sup> Das Masterstudium ist erfolgreich abgeschlossen, wenn unter Einhaltung der in der Studienordnung genannten Bedingungen insgesamt mindestens 120 Punkte erworben worden sind, die gemäss § 25 Abs. 2 anrechenbar sind.
+Das Masterstudium ist erfolgreich abgeschlossen, wenn unter Einhaltung der in der Studienordnung genannten Bedingungen insgesamt mindestens 120 ECTS Credits erworben worden sind, die gemäss § 27 Abs. 2 anrechenbar sind.
 
-<sup>2</sup> Über die erforderliche Mindestpunktzahl hinaus können bis zu 30 weitere Punkte für den Masterabschluss angerechnet werden, sofern die in dieser Rahmenordnung und der Studienordnung genannten Bedingungen erfüllt sind.
+###### § 29 Anrechnung von Modulen an den Studienabschluss
 
-###### § 27 Benotung und Prädikate
+<sup>1</sup> Darüber hinaus können Studienleistungen im Umfang von maximal 10 ECTS Credits über die geforderten Studienleistungen hinaus an den Abschluss angerechnet werden. Für die Anrechnung werden die absolvierten Module grundsätzlich in chronologisch aufsteigender Reihenfolge berücksichtigt. Wenn nicht alle Module berücksichtigt werden können, werden bei Modulen, die im gleichen Semester absolviert wurden, die von den Studierenden bezeichneten Module an den Abschluss angerechnet. Einzelheiten regelt die Studienordnung.
 
-<sup>1</sup> Der Notendurchschnitt ergibt sich aus dem mit der jeweiligen Punktzahl gewichteten Durchschnitt der Einzelnoten aller für den Masterabschluss angerechneten bestandenen benoteten Module des Masterstudiums. Die Berechnung des Notendurchschnitts erfolgt exakt, das Ergebnis wird auf zwei Nachkommastellen gerundet.
+<sup>2</sup> Darüber hinaus erbrachte Studienleistungen werden im Academic Record als «nicht an den Abschluss angerechnete Leistungen» ausgewiesen.
 
-<sup>2</sup> Für besonders gute Abschlüsse werden aufgrund der erzielten Notendurchschnitte folgende Prädikate verliehen:
+###### § 30 Gewichtete Gesamtnote
 
-- 5,5 bis 6: summa cum laude (mit Auszeichnung)
-- 5 bis unter 5,5: magna cum laude (sehr gut)
+<sup>1</sup> Der Abschluss wird mit einer gewichteten Gesamtnote bewertet. Die benoteten Module fliessen mit dem Gewicht ihrer ECTS Credits in die gewichtete Gesamtnote ein.
 
-###### § 28 Endgültige Abweisung
+<sup>2</sup> Die Berechnung des Notendurchschnitts erfolgt exakt, das Ergebnis wird auf eine Nachkommastelle gerundet.
 
-<sup>1</sup> Wird die Masterarbeit auch im Wiederholungsfall als ungenügend bewertet oder sind in anderen Modulen, die für den Masterabschluss anrechenbar sind insgesamt mehr als neun Fehlversuche gemäss § 11 unternommen worden, so hat die betreffende Kandidatin oder der betreffende Kandidat die geforderten Studienleistungen endgültig nicht erbracht und wird vom Masterstudium der Wirtschaftswissenschaften ausgeschlossen.
+<sup>3</sup> Die Notenskala reicht von 6 bis 1, wobei 6 die höchste und 1 die geringste Note bezeichnet. Note 4 oder höher ist genügend.
 
-<sup>2</sup> Werden Studienleistungen im Umfang von mehr als 20 Punkten gemäss § 13 angerechnet, so reduziert sich die Zahl der Fehlversuche auf sieben. Details regelt die Studienordnung.
+<sup>4</sup> Für besonders gute Abschlüsse werden aufgrund der gewichteten Gesamtnote folgende Prädikate verliehen:
 
-###### § 29 Mindestleistungen bei Anrechnung
+- a. ab 5,5 summa cum laude,
+- b. ab 5,0 magna cum laude.
 
-Wenn Studienleistungen, die an einer anderen Hochschule oder in einem anderen Studiengang erbracht worden sind, für den Masterabschluss angerechnet werden, so gelten zusätzlich zu den allgemeinen Bestimmungen von § 11 die folgenden Bedingungen:
+###### § 31 Endgültige Abweisung
 
-- a. Mindestens 48 Punkte müssen an der Universität Zürich erworben werden, davon mindestens 30 in Wirtschaftswissenschaften.
-- b. Die Masterarbeit muss gemäss den Bestimmungen dieser Rahmenordnung sowie der Studienordnung angefertigt werden. Die Punkte für die Masterarbeit können nicht auf die gemäss lit. a erforderlichen Punkte angerechnet werden.
+<sup>1</sup> Wird die Masterarbeit auch im Wiederholungsfall als ungenügend bewertet oder sind in anderen Modulen, die für den Masterabschluss anrechenbar sind, insgesamt mehr als neun Fehlversuche gemäss § 12 unternommen worden, so hat die betreffende Kandidatin oder der betreffende Kandidat die geforderten Studienleistungen endgültig nicht erbracht und wird vom Masterstudium der Wirtschaftswissenschaften ausgeschlossen.
 
-###### § 30 Leistungen vor Aufnahme des Masterstudiums
+<sup>2</sup> Werden Studienleistungen im Umfang von mehr als 20 ECTS Credits gemäss § 15 angerechnet, so reduziert sich die Zahl der Fehlversuche auf sieben. Details regelt die Studienordnung.
+
+###### § 32 Mindestleistungen bei Anrechnung
+
+Wenn Studienleistungen, die an einer anderen Hochschule oder in einem anderen Studiengang erbracht worden sind, für den Masterabschluss angerechnet werden, so gelten zusätzlich zu den allgemeinen Bestimmungen von § 15 die folgenden Bedingungen:
+
+- a. Mindestens 48 ECTS Credits müssen an der Universität Zürich erworben werden, davon mindestens 30 in Wirtschaftswissenschaften.
+- b. Die Masterarbeit muss gemäss den Bestimmungen dieser Rahmenverordnung sowie der Studienordnung angefertigt werden. Die ECTS Credits für die Masterarbeit können nicht auf die gemäss lit. a erforderlichen ECTS Credits angerechnet werden.
+
+###### § 33 Leistungen vor Aufnahme des Masterstudiums
 
 <sup>1</sup> Studienleistungen, die vor Aufnahme des Masterstudiums erbracht wurden, kann die oder der Prüfungsdelegierte für den Masterabschluss anrechnen, wenn es sich um Leistungen auf dem Niveau des Masterstudiums handelt.
 
-<sup>2</sup> Für einen Bachelorabschluss angerechnete Punkte können nicht nochmals für das Masterstudium angerechnet werden.
+<sup>2</sup> Für einen Bachelorabschluss angerechnete ECTS Credits können nicht nochmals für das Masterstudium angerechnet werden.
 
-# 8. Zeugnis (Academic Record), Urkunde und Diplomzusatz
+# 8. Zeugnis (Academic Record), Diplomurkunde und Diplomzusatz
 
-###### § 31 Dokumente
+###### § 34 Abschlussdokumente
 
-Die Absolventinnen und Absolventen des Masterstudiums erhalten drei Dokumente: das Zeugnis (Academic Record), die Urkunde und den Diplomzusatz (Diploma Supplement).
+Die Absolventinnen und Absolventen erhalten folgende Abschlussdokumente: die Diplomurkunde, das Diploma Supplement und den Academic Record (Abschlusszeugnis).
 
-###### § 32 Zeugnis
+###### § 35 Diplomurkunde
 
-<sup>1</sup> Nach der Promotionssitzung des Fakultätsausschusses wird der Kandidatin oder dem Kandidaten ein Zeugnis (Academic Record) zugestellt. Dieses enthält die Ergebnisse sämtlicher gemäss § 26 für den Masterabschluss angerechneter Module sowie den dabei erzielten Notendurchschnitt. Ferner werden mit entsprechenden Kennzeichnungen alle an der Universität bestandenen, aber nicht für den Masterabschluss angerechneten Module des Masterstudiums ausgewiesen.[^2]
+<sup>1</sup> Die Diplomurkunde trägt das Siegel der Universität und der Fakultät sowie die Unterschrift der Rektorin bzw. des Rektors der Universität Zürich sowie der Dekanin oder des Dekans der Fakultät.
 
-<sup>2</sup> Das Zeugnis (Academic Record) gilt als Ausweis über den bestandenen Masterabschluss.
+<sup>2</sup> Die Diplomurkunde weist die gewichtete Gesamtnote und das erzielte Prädikat aus.
 
-###### § 33 Ernennung
+<sup>3</sup> Sie wird in deutscher Sprache ausgefertigt. Mit der Urkunde wird eine englische Übersetzung abgegeben.
 
-<sup>1</sup> Die Ernennung zum Master of Arts erfolgt durch die Aushändigung der unterzeichneten Urkunde.
+###### § 36 Diploma Supplement
 
-<sup>2</sup> Diese trägt das Siegel der Universität und der Fakultät sowie die Unterschriften der Rektorin oder des Rektors und der Dekanin oder des Dekans.
+Das Diploma Supplement ist eine standardisierte Erläuterung des Studienabschlusses. Es wird in deutscher und englischer Sprache ausgestellt.
 
-<sup>3</sup> Mit der Urkunde wird eine durch die Universität autorisierte englische Übersetzung der Urkunde abgegeben.
+###### § 37 Academic Record
 
-###### § 34 Diplomzusatz
+<sup>1</sup> Im Academic Record (Abschlusszeugnis) werden alle an den Abschluss angerechneten sowie die anerkannten, aber nicht an den Abschluss angerechneten Leistungen mit der jeweiligen Bewertung ausgewiesen; ferner werden die Note und der Titel der Masterarbeit aufgeführt. Anerkannte Studienleistungen werden im Academic Record als «nicht an den Abschluss angerechnete Leistungen» ausgewiesen. Bei Leistungen, die nicht an der UZH erbracht worden sind, wird zusätzlich angegeben, an welcher Universität die Leistungsüberprüfung stattgefunden hat.
 
-Der Diplomzusatz (Diploma supplement) ist eine standardisierte Erläuterung des Studienabschlusses. Er wird zusammen mit der Urkunde in deutscher und englischer Sprache abgegeben.
+<sup>2</sup> Der Academic Record wird in deutscher Sprache ausgestellt.
 
 # 9. Schluss- und Übergangsbestimmungen
 
-###### § 35 Sonderfälle
+###### § 38 Sonderfälle
 
-Fälle, die von dieser Rahmenordnung nicht oder nicht ausreichend erfasst sind, werden durch Beschluss des Lehrbereichs geregelt.
+Fälle, die von dieser Rahmenverordnung nicht oder nicht ausreichend erfasst sind, werden durch Beschluss der Fakultät geregelt.
 
-###### § 36 Übergangs- und Übertrittsbestimmungen
-
-<sup>1</sup> Studierende im Hauptfach, die noch nach der Prüfungs- und Promotionsordnung für das Lizenziatsstudium und das Doktorat in Ökonomie an der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich vom 26. Februar 2001 (PPO 2001) studieren, können ihr Studium noch nach PPO 2001 abschliessen, sofern sie das Lizenziat bis spätestens 30. April 2010 erwerben.
-
-<sup>2</sup> Studierende des Lizenziatsstudiums werden nach PPO 2001 zum Masterstudium in Wirtschaftswissenschaften zugelassen wenn sie:
-
-- a. die Vorprüfung bestanden und
-- b. im Hauptstudium nach PPO 2001 mindestens 60 Punkte erworben haben.
-
-<sup>3</sup> Einzelheiten werden in der Studienordnung geregelt.
-
-<sup>4</sup> Wer vom Lizenziatsstudium nach PPO 2001 ins Masterstudium wechselt, verliert das Recht auf den Diplomabschluss nach PPO 2001.
-
-<sup>5</sup> Für die vor Beginn des Masterstudiums erbrachten Leistungen im Lizenziatsstudium nach PPO 2001 wird kein Bachelorabschluss vergeben.
-
-<sup>6</sup> Für das Nebenfachstudium erlässt die Fakultät separate Regelungen.
-
-<sup>7</sup> Bis zum Erlass einer neuen Promotionsordnung für das Doktorat in Ökonomie gelten ferner die Bestimmungen der PPO 2001 für das Doktorat in Ökonomie weiter.
-
-###### § 37 Inkrafttreten
-
-Die vorliegende Rahmenordnung tritt auf den 1. September 2006 in Kraft.
-
-[^1]: OS 61, 164.
-[^2]: Fassung gemäss URB vom 12. Dezember 2011 (OS 67, 60; ABl 2011, 3891). In Kraft seit 1. März 2012.
-[^3]: Eingefügt durch URB vom 12. Dezember 2011 (OS 67, 60; ABl 2011, 3891). In Kraft seit 1. März 2012.
-[^4]: SR 414.205.1.
+[^1]: OS 69, 530; Begründung siehe ABl 2014-10-31.
+[^2]: Inkrafttreten: 1. Januar 2015.
