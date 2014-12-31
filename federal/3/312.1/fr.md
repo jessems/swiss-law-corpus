@@ -5,1316 +5,658 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/226"
 title: "Loi fédérale du 20 mars 2009 sur la procédure pénale applicable aux mineurs (Procédure pénale applicable aux mineurs, PPMin)"
 short: "PPMin"
 lang: "fr"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/226/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-226-20110101-fr-pdf-a.pdf"
-format: "pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/226/20150101/fr/xml/fedlex-data-admin-ch-eli-cc-2010-226-20150101-fr-xml-2.xml"
+format: "akn"
 ---
 
-Loi fédérale
-sur la procédure pénale applicable aux mineurs
-
 312.1
+
+Loi fédérale <br>sur la procédure pénale applicable aux mineurs
 
 (Procédure pénale applicable aux mineurs, PPMin)
-du 20 mars 2009 (Etat le 1er janvier 2011)
+
+du 20 mars 2009 (Etat le 1<sup>er</sup> janvier 2015)
 
 L’Assemblée fédérale de la Confédération suisse,
-vu l’art. 123, al. 1, de la Constitution1,
-vu le message du Conseil fédéral du 21 décembre 20052,
-vu le rapport additionnel du 22 août 20073,
+
+vu l’art. 123, al. 1, de la Constitution[^1],<br>vu le message du Conseil fédéral du 21 décembre 2005[^2],<br>vu le rapport additionnel du 22 août 2007[^3],
+
 arrête:
 
-Chapitre 1
+# Chapitre 1 Objet et principes
 
-Objet et principes
+###### Art. 1 Objet
 
-Art. 1
+La présente loi régit la poursuite et le jugement des infractions prévues par le droit fédéral commises par des mineurs au sens de l’art. 3, al. 1, du droit pénal des mineurs du 20 juin 2003 (DPMin)[^4], ainsi que l’exécution des sanctions prononcées à l’encontre de ceux-ci.
 
-Objet
-
-La présente loi régit la poursuite et le jugement des infractions prévues par le droit
-fédéral commises par des mineurs au sens de l’art. 3, al. 1, du droit pénal des
-mineurs du 20 juin 2003 (DPMin)4, ainsi que l’exécution des sanctions prononcées à
-l’encontre de ceux-ci.
-Art. 2
-
-Compétence
+###### Art. 2 Compétence
 
 La poursuite et le jugement des infractions ainsi que l’exécution des sanctions relèvent de la compétence exclusive des cantons.
-Art. 3
 
-Applicabilité du code de procédure pénale
+###### Art. 3 Applicabilité du code de procédure pénale
 
-1 Sauf dispositions particulières de la présente loi, le code de procédure pénale du
+<sup>1</sup> Sauf dispositions particulières de la présente loi, le code de procédure pénale du 5 octobre 2007 (CPP)[^5] est applicable.
 
-5 octobre 2007 (CPP)5 est applicable.
-2 Ne sont pas applicables les dispositions du CPP portant sur:
+<sup>2</sup>
 
-a.
+Ne sont pas applicables les dispositions du CPP portant sur:
 
-les autorités pénales compétentes en matière de contraventions et la procédure pénale en matière de contraventions (art. 17 et 357);
+- a. les autorités pénales compétentes en matière de contraventions et la procédure pénale en matière de contraventions (art. 17 et 357);
+- b. la juridiction fédérale (art. 23 à 28);
+- c. les fors (art. 31 et 32) ainsi que les fors spéciaux en cas d’implication de plusieurs personnes (art. 33) et en cas d’infractions commises en des lieux différents (art. 34);
+- d. la procédure simplifiée (art. 358 à 362);
+- e. la procédure en matière de cautionnement préventif (art. 372 et 373);
+- f. la procédure à l’égard de prévenus irresponsables (art. 374 et 375).
 
-b.
+<sup>3</sup> Lorsque le CPP s’applique, ses dispositions doivent être interprétées à la lumière des principes définis à l’art. 4 de la présente loi.
 
-la juridiction fédérale (art. 23 à 28);
+###### Art. 4 Principes
 
-c.
+<sup>1</sup> La protection et l’éducation du mineur sont déterminantes dans l’application de la présente loi. L’âge et le degré de développement du mineur doivent être pris en compte de manière appropriée.
 
-les fors (art. 31 et 32) ainsi que les fors spéciaux en cas d’implication de plusieurs personnes (art. 33) et en cas d’infractions commises en des lieux différents (art. 34);
+<sup>2</sup> Les autorités pénales respectent les droits de la personnalité du mineur à tous les stades de la procédure et lui permettent de participer activement à celle-ci. Sous réserve de dispositions de procédure particulières, elles l’entendent personnellement.
 
-RO 2010 1573
-1
-RS 101
-2
-FF 2006 1057
-3
-FF 2008 2759
-4
-RS 311.1
-5
-RS 312.0
+<sup>3</sup> Elles veillent à ce que la procédure pénale n’empiète pas plus qu’il ne le faut sur la vie privée du mineur et sur la sphère d’influence de ses représentants légaux.
 
-1
+<sup>4</sup> Lorsque cela paraît indiqué, les autorités pénales impliquent les représentants légaux ou l’autorité civile.
 
-312.1
+###### Art. 5 Renonciation à toute poursuite pénale
 
-Procédure pénale
+<sup>1</sup>
 
-d.
+L’autorité d’instruction, le ministère public des mineurs ou le tribunal renonce à toute poursuite pénale dans les cas suivants:
 
-la procédure simplifiée (art. 358 à 362);
+- a. les conditions d’exemption prévues à l’art. 21 DPMin[^6] sont remplies et il n’y a pas lieu de prendre de mesures de protection ou l’autorité civile a déjà ordonné des mesures appropriées;
+- b. une conciliation ou une médiation a abouti à un accord.
 
-e.
+<sup>2</sup> Au surplus, l’art. 8, al. 2 à 4, CPP[^7] est applicable.
 
-la procédure en matière de cautionnement préventif (art. 372 et 373);
+# Chapitre 2 Autorités pénales des mineurs
 
-f.
+###### Art. 6 Autorités de poursuite pénale
 
-la procédure à l’égard de prévenus irresponsables (art. 374 et 375).
+<sup>1</sup>
 
-3 Lorsque le CPP s’applique, ses dispositions doivent être interprétées à la lumière
+Sont des autorités de poursuite pénale:
 
-des principes définis à l’art. 4 de la présente loi.
-Art. 4
+- a. la police;
+- b. l’autorité d’instruction;
+- c. le ministère public des mineurs, lorsque le droit cantonal prévoit cette institution (art. 21).
 
-Principes
+<sup>2</sup>
 
-1 La protection et l’éducation du mineur sont déterminantes dans l’application de la
+Les cantons désignent en tant qu’autorité d’instruction:
 
-présente loi. L’âge et le degré de développement du mineur doivent être pris en
-compte de manière appropriée.
-2 Les autorités pénales respectent les droits de la personnalité du mineur à tous les
+- a. soit un ou plusieurs juges des mineurs;
+- b. soit un ou plusieurs procureurs des mineurs.
 
-stades de la procédure et lui permettent de participer activement à celle-ci. Sous
-réserve de dispositions de procédure particulières, elles l’entendent personnellement.
-3 Elles veillent à ce que la procédure pénale n’empiète pas plus qu’il ne le faut sur la
+<sup>3</sup> Le juge des mineurs est membre du tribunal des mineurs. Au surplus, les dispositions concernant la récusation (art. 9 de la présente loi et art. 56 à 60 CPP[^8]) sont réservées.
 
-vie privée du mineur et sur la sphère d’influence de ses représentants légaux.
-4 Lorsque
+<sup>4</sup> Le procureur des mineurs soutient l’accusation devant le tribunal des mineurs.
 
-cela paraît indiqué, les autorités pénales impliquent les représentants
-légaux ou l’autorité civile.
-Art. 5
+###### Art. 7 Tribunaux
 
-Renonciation à toute poursuite pénale
+<sup>1</sup>
 
-1 L’autorité d’instruction, le ministère public des mineurs ou le tribunal renonce à
+Les autorités judiciaires suivantes ont des attributions judiciaires dans le cadre de la procédure pénale des mineurs:
 
-toute poursuite pénale dans les cas suivants:
-a.
+- a. le tribunal des mesures de contrainte;
+- b. le tribunal des mineurs;
+- c. l’autorité de recours des mineurs;
+- d. la juridiction d’appel des mineurs.
 
-les conditions d’exemption prévues à l’art. 21 DPMin6 sont remplies et il n’y
-a pas lieu de prendre de mesures de protection ou l’autorité civile a déjà
-ordonné des mesures appropriées;
+<sup>2</sup> Le tribunal des mineurs se compose d’un président et de deux assesseurs.
 
-b.
+<sup>3</sup> Les cantons peuvent conférer les attributions de l’autorité de recours des mineurs à la juridiction d’appel des mineurs.
 
-une conciliation ou une médiation a abouti à un accord.
+###### Art. 8 Organisation
 
-2 Au surplus, l’art. 8, al. 2 à 4, CPP7 est applicable.
+<sup>1</sup> Les cantons fixent les modalités d’élection des membres des autorités pénales des mineurs, ainsi que la composition, l’organisation, la surveillance et les compétences de ces autorités, à moins que ces questions soient réglées exhaustivement par la présente loi ou d’autres lois fédérales.
 
-Chapitre 2
+<sup>2</sup> Ils peuvent instaurer des autorités pénales des mineurs à compétence intercantonale.
 
-Autorités pénales des mineurs
+<sup>3</sup> Ils peuvent instituer un premier procureur des mineurs ou un procureur général des mineurs.
 
-Art. 6
+# Chapitre 3 Règles générales de procédure
 
-Autorités de poursuite pénale
+###### Art. 9 Récusation
 
-1 Sont des autorités de poursuite pénale:
+<sup>1</sup> Le prévenu mineur capable de discernement et ses représentants légaux peuvent demander dans les dix jours suivant la notification de l’ordonnance pénale (art. 32) ou de l’acte d’accusation (art. 33) que le juge des mineurs qui a mené l’instruction ne participe pas à la procédure devant le tribunal des mineurs. Ils ne sont pas tenus de motiver leur demande de récusation.
 
-6
-7
+<sup>2</sup> Ils sont informés de leur droit de récusation dans l’ordonnance pénale ou dans l’acte d’accusation.
 
-2
+###### Art. 10 For
 
-a.
+<sup>1</sup> La poursuite des infractions ressortit à l’autorité du lieu où le prévenu mineur a sa résidence habituelle lors de l’ouverture de la procédure.
 
-la police;
+<sup>2</sup>
 
-b.
+Si le prévenu mineur n’a pas de résidence habituelle en Suisse, est compétente:
 
-l’autorité d’instruction;
+- a. lorsque l’infraction a été commise en Suisse, l’autorité du lieu de commission de l’acte;
+- b. lorsque l’infraction a été commise à l’étranger, l’autorité du lieu d’origine du prévenu mineur ou, s’il est étranger, l’autorité du lieu où il a été appréhendé pour la première fois en raison de l’infraction.
 
-c.
+<sup>3</sup> Les contraventions sont poursuivies au lieu où elles ont été commises. Si des indices laissent supposer qu’il convient d’ordonner ou de modifier des mesures de protection, l’action pénale est déléguée à l’autorité du lieu où le prévenu mineur a sa résidence habituelle.
 
-le ministère public des mineurs, lorsque le droit cantonal prévoit cette institution (art. 21).
+<sup>4</sup>
 
-RS 311.1
-RS 312.0
+L’autorité suisse compétente peut se charger de la poursuite pénale sur requête de l’autorité étrangère aux conditions suivantes:
 
-applicable aux mineurs
+- a. le prévenu mineur a sa résidence habituelle en Suisse ou il est de nationalité suisse;
+- b. il a commis à l’étranger une infraction réprimée également par le droit suisse;
+- c. les conditions d’une poursuite en vertu des art. 4 à 7 du code pénal (CP)[^9] ne sont pas remplies.
 
-312.1
+<sup>5</sup> L’autorité compétente applique exclusivement le droit suisse si le prévenu mineur est poursuivi en vertu de l’al. 4 ou des art. 4 à 7 CP.
 
-2 Les cantons désignent en tant qu’autorité d’instruction:
+<sup>6</sup> L’exécution ressortit à l’autorité du lieu où le jugement a été rendu, sous réserve des dispositions de conventions intercantonales.
 
-a.
+<sup>7</sup> Le Tribunal pénal fédéral tranche s’il y a conflit de compétence entre les cantons.
 
-soit un ou plusieurs juges des mineurs;
+###### Art. 11 Disjonction des procédures
 
-b.
+<sup>1</sup> Les procédures concernant des personnes majeures et des mineurs sont disjointes.
 
-soit un ou plusieurs procureurs des mineurs.
+<sup>2</sup> A titre exceptionnel, il peut être renoncé à la disjonction des procédures, si celle-ci devait rendre l’instruction notablement plus difficile.
 
-3 Le juge des mineurs est membre du tribunal des mineurs. Au surplus, les disposi-
+###### Art. 12 Participation des représentants légaux
 
-tions concernant la récusation (art. 9 de la présente loi et art. 56 à 60 CPP8) sont
-réservées.
-4 Le procureur des mineurs soutient l’accusation devant le tribunal des mineurs.
+<sup>1</sup> Les représentants légaux et l’autorité civile sont tenus de participer à la procédure si l’autorité pénale des mineurs l’ordonne.
 
-Art. 7
+<sup>2</sup> Si les représentants légaux ne s’exécutent pas, l’autorité d’instruction ou le tribunal des mineurs peut leur donner un avertissement, les dénoncer à l’autorité civile ou leur infliger une amende d’ordre de 1000 francs au plus. L’amende d’ordre peut faire l’objet d’un recours auprès de l’autorité de recours des mineurs.
 
-Tribunaux
+###### Art. 13 Personne de confiance
 
-1 Les autorités judiciaires suivantes ont des attributions judiciaires dans le cadre de
+Le prévenu mineur peut faire appel à une personne de confiance à tous les stades de la procédure, à moins que l’intérêt de l’instruction ou un intérêt privé prépondérant ne s’y oppose.
 
-la procédure pénale des mineurs:
-a.
+###### Art. 14 Huis clos
 
-le tribunal des mesures de contrainte;
+<sup>1</sup> La procédure pénale se déroule à huis clos. L’autorité d’instruction et les tribunaux peuvent informer le public de l’état de la procédure sous une forme appropriée.
 
-b.
+<sup>2</sup>
 
-le tribunal des mineurs;
+Le tribunal des mineurs et la juridiction d’appel peuvent ordonner une audience publique aux conditions suivantes:
 
-c.
+- a. le prévenu mineur capable de discernement ou ses représentants légaux l’exigent ou l’intérêt public le commande;
+- b. cela ne nuit pas aux intérêts du prévenu mineur.
 
-l’autorité de recours des mineurs;
+###### Art. 15 Consultation du dossier
 
-d.
+<sup>1</sup>
 
-la juridiction d’appel des mineurs.
+Dans l’intérêt du prévenu mineur, le droit de consulter des informations sur sa situation personnelle peut être restreint pour:
 
-2 Le tribunal des mineurs se compose d’un président et de deux assesseurs.
-3 Les cantons peuvent conférer les attributions de l’autorité de recours des mineurs à
-la juridiction d’appel des mineurs.
+- a. le mineur lui-même;
+- b. ses représentants légaux;
+- c. la partie plaignante;
+- d. l’autorité civile.
 
-Art. 8
+<sup>2</sup> Le défenseur et le ministère public des mineurs peuvent consulter tout le dossier. Ils ne sont pas autorisés à en divulguer le contenu dans la mesure où le droit de le consulter a été restreint.
 
-Organisation
-
-1 Les cantons fixent les modalités d’élection des membres des autorités pénales des
-
-mineurs, ainsi que la composition, l’organisation, la surveillance et les compétences
-de ces autorités, à moins que ces questions soient réglées exhaustivement par la
-présente loi ou d’autres lois fédérales.
-2 Ils peuvent instaurer des autorités pénales des mineurs à compétence intercanto-
-
-nale.
-3 Ils peuvent instituer un premier procureur des mineurs ou un procureur général des
-
-mineurs.
-
-Chapitre 3
-
-Règles générales de procédure
-
-Art. 9
-
-Récusation
-
-1 Le prévenu mineur capable de discernement et ses représentants légaux peuvent
-
-demander dans les dix jours suivant la notification de l’ordonnance pénale (art. 32)
-ou de l’acte d’accusation (art. 33) que le juge des mineurs qui a mené l’instruction
-ne participe pas à la procédure devant le tribunal des mineurs. Ils ne sont pas tenus
-de motiver leur demande de récusation.
-8
-
-RS 312.0
-
-3
-
-312.1
-
-Procédure pénale
-
-2 Ils sont informés de leur droit de récusation dans l’ordonnance pénale ou dans
-
-l’acte d’accusation.
-Art. 10
-
-For
-
-1 La poursuite des infractions ressortit à l’autorité du lieu où le prévenu mineur a sa
-
-résidence habituelle lors de l’ouverture de la procédure.
-2 Si le prévenu mineur n’a pas de résidence habituelle en Suisse, est compétente:
-
-a.
-
-lorsque l’infraction a été commise en Suisse, l’autorité du lieu de commission de l’acte;
-
-b.
-
-lorsque l’infraction a été commise à l’étranger, l’autorité du lieu d’origine du
-prévenu mineur ou, s’il est étranger, l’autorité du lieu où il a été appréhendé
-pour la première fois en raison de l’infraction.
-
-3 Les contraventions sont poursuivies au lieu où elles ont été commises. Si des
-
-indices laissent supposer qu’il convient d’ordonner ou de modifier des mesures de
-protection, l’action pénale est déléguée à l’autorité du lieu où le prévenu mineur a sa
-résidence habituelle.
-4 L’autorité suisse compétente peut se charger de la poursuite pénale sur requête de
-
-l’autorité étrangère aux conditions suivantes:
-a.
-
-le prévenu mineur a sa résidence habituelle en Suisse ou il est de nationalité
-suisse;
-
-b.
-
-il a commis à l’étranger une infraction réprimée également par le droit
-suisse;
-
-c.
-
-les conditions d’une poursuite en vertu des art. 4 à 7 du code pénal (CP)9 ne
-sont pas remplies.
-
-5 L’autorité compétente applique exclusivement le droit suisse si le prévenu mineur
-est poursuivi en vertu de l’al. 4 ou des art. 4 à 7 CP.
-6 L’exécution ressortit à l’autorité du lieu où le jugement a été rendu, sous réserve
-
-des dispositions de conventions intercantonales.
-7 Le Tribunal pénal fédéral tranche s’il y a conflit de compétence entre les cantons.
-
-Art. 11
-
-Disjonction des procédures
-
-1 Les procédures concernant des personnes majeures et des mineurs sont disjointes.
-2 A titre exceptionnel, il peut être renoncé à la disjonction des procédures, si celle-ci
-
-devait rendre l’instruction notablement plus difficile.
-
-9
-
-4
-
-RS 311.0
-
-applicable aux mineurs
-
-Art. 12
-
-312.1
-
-Participation des représentants légaux
-
-1 Les représentants légaux et l’autorité civile sont tenus de participer à la procédure
-
-si l’autorité pénale des mineurs l’ordonne.
-2 Si les représentants légaux ne s’exécutent pas, l’autorité d’instruction ou le tribunal
-
-des mineurs peut leur donner un avertissement, les dénoncer à l’autorité civile ou
-leur infliger une amende d’ordre de 1000 francs au plus. L’amende d’ordre peut
-faire l’objet d’un recours auprès de l’autorité de recours des mineurs.
-Art. 13
-
-Personne de confiance
-
-Le prévenu mineur peut faire appel à une personne de confiance à tous les stades de
-la procédure, à moins que l’intérêt de l’instruction ou un intérêt privé prépondérant
-ne s’y oppose.
-Art. 14
-
-Huis clos
-
-1 La procédure pénale se déroule à huis clos. L’autorité d’instruction et les tribunaux
-
-peuvent informer le public de l’état de la procédure sous une forme appropriée.
-2 Le tribunal des mineurs et la juridiction d’appel peuvent ordonner une audience
-
-publique aux conditions suivantes:
-a.
-
-le prévenu mineur capable de discernement ou ses représentants légaux
-l’exigent ou l’intérêt public le commande;
-
-b.
-
-cela ne nuit pas aux intérêts du prévenu mineur.
-
-Art. 15
-
-Consultation du dossier
-
-1 Dans l’intérêt du prévenu mineur, le droit de consulter des informations sur sa
-
-situation personnelle peut être restreint pour:
-a.
-
-le mineur lui-même;
-
-b.
-
-ses représentants légaux;
-
-c.
-
-la partie plaignante;
-
-d.
-
-l’autorité civile.
-
-2 Le défenseur et le ministère public des mineurs peuvent consulter tout le dossier.
-
-Ils ne sont pas autorisés à en divulguer le contenu dans la mesure où le droit de le
-consulter a été restreint.
-Art. 16
-
-Conciliation et réparation
+###### Art. 16 Conciliation et réparation
 
 L’autorité d’instruction et le tribunal des mineurs peuvent tenter:
-a.
 
-d’aboutir à une conciliation entre le lésé et le prévenu mineur lorsque la procédure porte sur une infraction poursuivie sur plainte;
+- a. d’aboutir à une conciliation entre le lésé et le prévenu mineur lorsque la procédure porte sur une infraction poursuivie sur plainte;
+- b. d’obtenir une réparation lorsqu’une exemption de peine au titre de l’art. 21, al. 1, let. c, DPMin[^10] entre en ligne de compte.
 
-5
+###### Art. 17 Médiation
 
-312.1
+<sup>1</sup>
 
-Procédure pénale
+L’autorité d’instruction et les tribunaux peuvent en tout temps suspendre la procédure et charger une organisation ou une personne compétente dans le domaine de la médiation d’engager une procédure de médiation dans les cas suivants:
 
-b.
+- a. il n’y a pas lieu de prendre de mesures de protection ou l’autorité civile a déjà ordonné les mesures appropriées;
+- b. les conditions fixées à l’art. 21, al. 1, DPMin[^11] ne sont pas remplies.
 
-d’obtenir une réparation lorsqu’une exemption de peine au titre de l’art. 21,
-al. 1, let. c, DPMin10 entre en ligne de compte.
+<sup>2</sup> Si la médiation aboutit à un accord, la procédure est classée.
 
-Art. 17
+# Chapitre 4 Parties et défense
 
-Médiation
+## Section 1 Parties
 
-1 L’autorité d’instruction et les tribunaux peuvent en tout temps suspendre la pro-
-
-cédure et charger une organisation ou une personne compétente dans le domaine de
-la médiation d’engager une procédure de médiation dans les cas suivants:
-a.
-
-il n’y a pas lieu de prendre de mesures de protection ou l’autorité civile a
-déjà ordonné les mesures appropriées;
-
-b.
-
-les conditions fixées à l’art. 21, al. 1, DPMin11 ne sont pas remplies.
-
-2 Si la médiation aboutit à un accord, la procédure est classée.
-
-Chapitre 4
-Section 1
-
-Parties et défense
-Parties
-
-Art. 18
-
-Définition
+###### Art. 18 Définition
 
 Ont qualité de partie:
-a.
 
-le prévenu mineur;
+- a. le prévenu mineur;
+- b. ses représentants légaux;
+- c. la partie plaignante;
+- d. le ministère public des mineurs ou le procureur des mineurs, à la procédure devant le tribunal des mineurs et lors de la procédure de recours.
 
-b.
+###### Art. 19 Prévenu mineur
 
-ses représentants légaux;
+<sup>1</sup> Le prévenu mineur agit au travers de ses représentants légaux.
 
-c.
+<sup>2</sup> S’il est capable de discernement, il peut exercer de manière indépendante ses droits de partie.
 
-la partie plaignante;
+<sup>3</sup> L’autorité peut restreindre le droit du prévenu mineur de participer à certains actes de procédure en fonction de son âge, afin de préserver le développement de sa personnalité. Cette restriction ne s’applique pas à la défense.
 
-d.
+###### Art. 20 Partie plaignante
 
-le ministère public des mineurs ou le procureur des mineurs, à la procédure
-devant le tribunal des mineurs et lors de la procédure de recours.
+<sup>1</sup> La partie plaignante peut participer à l’instruction si les intérêts du prévenu mineur ne s’y opposent pas.
 
-Art. 19
+<sup>2</sup> Elle ne participe pas aux débats, sauf si des circonstances particulières l’exigent.
 
-Prévenu mineur
+###### Art. 21 Ministère public des mineurs
 
-1 Le prévenu mineur agit au travers de ses représentants légaux.
-2 S’il est capable de discernement, il peut exercer de manière indépendante ses droits
+Lorsque l’instruction est menée par un juge des mineurs, le droit cantonal prévoit un ministère public des mineurs. Celui-ci:
 
-de partie.
-3 L’autorité peut restreindre le droit du prévenu mineur de participer à certains actes
+- a. engage l’accusation devant le tribunal des mineurs;
+- b. peut participer aux débats devant le tribunal des mineurs et devant la juridiction d’appel; il est tenu d’y participer si le tribunal l’exige;
+- c. peut faire appel contre les jugements du tribunal des mineurs;
+- d. soutient l’accusation devant la juridiction d’appel;
+- e. accomplit les tâches prévues par le droit cantonal.
 
-de procédure en fonction de son âge, afin de préserver le développement de sa
-personnalité. Cette restriction ne s’applique pas à la défense.
-Art. 20
+###### Art. 22 Premier procureur des mineurs ou procureur général des mineurs
 
-Partie plaignante
+Si le droit cantonal prévoit un premier procureur des mineurs ou un procureur général des mineurs, les art. 322, al. 1, 354, al. 1, let. c, et 381, al. 2, CPP[^12] sont applicables par analogie.
 
-1 La partie plaignante peut participer à l’instruction si les intérêts du prévenu mineur
+## Section 2 Défense
 
-ne s’y opposent pas.
-2 Elle ne participe pas aux débats, sauf si des circonstances particulières l’exigent.
+###### Art. 23 Défense privée
 
-10
-11
+Le prévenu mineur capable de discernement et ses représentants légaux peuvent désigner un avocat.
 
-6
-
-RS 311.1
-RS 311.1
-
-applicable aux mineurs
-
-Art. 21
-
-312.1
-
-Ministère public des mineurs
-
-Lorsque l’instruction est menée par un juge des mineurs, le droit cantonal prévoit un
-ministère public des mineurs. Celui-ci:
-a.
-
-engage l’accusation devant le tribunal des mineurs;
-
-b.
-
-peut participer aux débats devant le tribunal des mineurs et devant la juridiction d’appel; il est tenu d’y participer si le tribunal l’exige;
-
-c.
-
-peut faire appel contre les jugements du tribunal des mineurs;
-
-d.
-
-soutient l’accusation devant la juridiction d’appel;
-
-e.
-
-accomplit les tâches prévues par le droit cantonal.
-
-Art. 22
-
-Premier procureur des mineurs ou procureur général des mineurs
-
-Si le droit cantonal prévoit un premier procureur des mineurs ou un procureur général des mineurs, les art. 322, al. 1, 354, al. 1, let. c, et 381, al. 2, CPP12 sont applicables par analogie.
-
-Section 2
-
-Défense
-
-Art. 23
-
-Défense privée
-
-Le prévenu mineur capable de discernement et ses représentants légaux peuvent
-désigner un avocat.
-Art. 24
-
-Défense obligatoire
+###### Art. 24 Défense obligatoire
 
 Le prévenu mineur doit avoir un défenseur dans les cas suivants:
-a.
 
-il est passible d’une privation de liberté de plus d’un mois ou d’un placement;
+- a. il est passible d’une privation de liberté de plus d’un mois ou d’un placement;
+- b. il ne peut pas suffisamment défendre ses intérêts dans la procédure et ses représentants légaux ne le peuvent pas non plus;
+- c. la détention provisoire ou la détention pour des motifs de sûreté a duré plus de 24 heures;
+- d. il est placé dans un établissement à titre provisionnel;
+- e. le ministère public des mineurs ou le procureur des mineurs intervient personnellement aux débats.
 
-b.
+###### Art. 25 Défense d’office
 
-il ne peut pas suffisamment défendre ses intérêts dans la procédure et ses
-représentants légaux ne le peuvent pas non plus;
+<sup>1</sup>
 
-c.
+L’autorité compétente désigne un défenseur d’office lorsque le prévenu mineur doit avoir un défenseur et que l’une des conditions suivantes est remplie:
 
-la détention provisoire ou la détention pour des motifs de sûreté a duré plus
-de 24 heures;
+- a. le prévenu mineur ou ses représentants légaux n’ont pas choisi de défenseur malgré une sommation;
+- b. le défenseur s’est vu retirer son mandat ou l’a abandonné et le prévenu mineur ou ses représentants légaux n’ont pas désigné un nouveau défenseur dans le délai imparti;
+- c. le prévenu mineur et ses représentants légaux ne disposent pas des ressources financières nécessaires.
 
-d.
+<sup>2</sup> L’indemnisation du défenseur d’office est régie par l’art. 135 CPP[^13]. Les parents peuvent être soumis à l’obligation de rembourser prévue à l’art 135, al. 4, CPP au titre de leur obligation d’entretien.
 
-il est placé dans un établissement à titre provisionnel;
+# Chapitre 5 Mesures de contraintes, mesures de protection et observation
 
-e.
+###### Art. 26 Compétence
 
-le ministère public des mineurs ou le procureur des mineurs intervient personnellement aux débats.
+<sup>1</sup>
 
-Art. 25
+L’autorité d’instruction est compétente pour ordonner:
 
-Défense d’office
+- a. les mesures de contraintes qui peuvent être ordonnées par le ministère public aux termes du CPP[^14];
+- b. la détention provisoire;
+- c.[^15] à titre provisionnel, les mesures de protection prévues aux art. 12 à 15 et 16*a* DPMin[^16];
+- d. l’observation au sens de l’art. 9 DPMin.
 
-1 L’autorité compétente désigne un défenseur d’office lorsque le prévenu mineur
+<sup>2</sup> Le tribunal des mesures de contrainte est compétent pour ordonner ou autoriser les autres mesures de contrainte.
 
-doit avoir un défenseur et que l’une des conditions suivantes est remplie:
-12
+<sup>3</sup> Lorsqu’une autorité judiciaire est saisie, elle est compétente pour ordonner les mesures de contrainte prévues par la loi.
 
-RS 312.0
+###### Art. 27 Détention provisoire et détention pour des motifs de sûreté
 
-7
+<sup>1</sup> La détention provisoire et la détention pour des motifs de sûreté ne sont prononcées qu’à titre exceptionnel et seulement si aucune mesure de substitution n’est envisageable.
 
-312.1
+<sup>2</sup> Si elle estime que la détention provisoire doit être prolongée au-delà de sept jours, l’autorité d’instruction adresse une demande au tribunal des mesures de contrainte avant l’expiration de ce délai. Celui-ci statue sans retard, au plus tard dans les 48 heures à compter de la réception de la demande. La procédure est régie par les art. 225 et 226 CPP[^17].
 
-Procédure pénale
+<sup>3</sup> Le tribunal des mesures de contrainte peut prolonger la détention provisoire plusieurs fois, mais pour un mois au plus à chaque fois. La procédure est régie par l’art. 227 CPP.
 
-a.
+<sup>4</sup> Le prévenu mineur capable de discernement et ses représentants légaux peuvent en tout temps demander la mise en liberté du mineur à l’autorité qui a ordonné sa détention. La procédure est régie par l’art. 228 CPP.
 
-le prévenu mineur ou ses représentants légaux n’ont pas choisi de défenseur
-malgré une sommation;
+<sup>5</sup> Le recours contre les prononcés du tribunal des mesures de contrainte est régi par l’art. 222 CPP.
 
-b.
+###### Art. 28 Exécution de la détention provisoire et de la détention pour des motifs de sûreté
 
-le défenseur s’est vu retirer son mandat ou l’a abandonné et le prévenu
-mineur ou ses représentants légaux n’ont pas désigné un nouveau défenseur
-dans le délai imparti;
+<sup>1</sup> La détention provisoire et la détention pour des motifs de sûreté sont exécutées dans un établissement réservé aux mineurs ou dans une division particulière d’une maison d’arrêts où les mineurs sont séparés des détenus adultes. Une prise en charge appropriée est assurée.
 
-c.
+<sup>2</sup> Le prévenu mineur peut, à sa demande, avoir une occupation si la procédure n’en est pas entravée et si la situation dans l’établissement ou la maison d’arrêt le permet.
 
-le prévenu mineur et ses représentants légaux ne disposent pas des ressources financières nécessaires.
+<sup>3</sup> L’exécution peut être confiée à des établissements privés.
 
-2 L’indemnisation du défenseur d’office est régie par l’art. 135 CPP13. Les parents
+###### Art. 29 Mesures de protection ordonnées à titre provisionnel et observation
 
-peuvent être soumis à l’obligation de rembourser prévue à l’art 135, al. 4, CPP au
-titre de leur obligation d’entretien.
+<sup>1</sup> Les mesures de protection à titre provisionnel et l’observation sont ordonnées par écrit et motivées.
 
-Chapitre 5
-Mesures de contraintes, mesures de protection et observation
-Art. 26
+<sup>2</sup> L’observation institutionnelle est imputée sur la peine de manière appropriée. L’art. 16 DPMin[^18] est applicable par analogie.
 
-Compétence
+# Chapitre 6 Procédure
 
-1 L’autorité d’instruction est compétente pour ordonner:
+## Section 1 Instruction
 
-a.
+###### Art. 30 Autorité d’instruction
 
-les mesures de contraintes qui peuvent être ordonnées par le ministère public
-aux termes du CPP14;
+<sup>1</sup> L’autorité d’instruction dirige la poursuite pénale et effectue tous les actes de procédure nécessaires à l’établissement de la vérité.
 
-b.
+<sup>2</sup> Lors de l’instruction, elle exerce les compétences et effectue les tâches que le CPP[^19] attribue au ministère public à ce stade de la procédure.
 
-la détention provisoire;
+###### Art. 31 Collaboration
 
-c.
+<sup>1</sup> Lors de l’examen de la situation personnelle du prévenu mineur, l’autorité d’instruction collabore avec toutes les autorités judiciaires pénales et civiles, les autorités administratives, les établissements publics et privés et les personnes actives dans le domaine médical ou social; elle requiert d’eux les renseignements dont elle a besoin.
 
-à titre provisionnel, les mesures de protection prévues aux art. 12 à 15
-DPMin15;
+<sup>2</sup> Ces autorités, établissements et personnes sont tenus de fournir les renseignements demandés; le secret professionnel est réservé.
 
-d.
+## Section 2 Procédure de l’ordonnance pénale
 
-l’observation au sens de l’art. 9 DPMin.
+###### Art. 32
 
-2 Le tribunal des mesures de contrainte est compétent pour ordonner ou autoriser les
+<sup>1</sup> L’autorité d’instruction clôt l’instruction par une ordonnance pénale si le jugement de l’infraction n’est pas de la compétence du tribunal des mineurs.
 
-autres mesures de contrainte.
-3 Lorsqu’une autorité judiciaire est saisie, elle est compétente pour ordonner les
+<sup>2</sup> Elle peut interroger le prévenu mineur avant de rendre l’ordonnance pénale.
 
-mesures de contrainte prévues par la loi.
-Art. 27
+<sup>3</sup> Elle peut statuer dans l’ordonnance pénale sur les prétentions civiles qui ne nécessitent pas d’instruction particulière.
 
-Détention provisoire et détention pour des motifs de sûreté
+<sup>4</sup>
 
-1 La détention provisoire et la détention pour des motifs de sûreté ne sont pronon-
+L’ordonnance pénale est notifiée:
 
-cées qu’à titre exceptionnel et seulement si aucune mesure de substitution n’est
-envisageable.
-2 Si elle estime que la détention provisoire doit être prolongée au-delà de sept jours,
+- a. au prévenu mineur capable de discernement et à ses représentants légaux;
+- b. à la partie plaignante et aux autres participants à la procédure, si leurs conclusions ont été traitées;
+- c. au ministère public des mineurs, si le droit cantonal le prévoit.
 
-l’autorité d’instruction adresse une demande au tribunal des mesures de contrainte
-avant l’expiration de ce délai. Celui-ci statue sans retard, au plus tard dans les
-48 heures à compter de la réception de la demande. La procédure est régie par les
-art. 225 et 226 CPP16.
-13
-14
-15
-16
+<sup>5</sup>
 
-8
+Peuvent faire opposition par écrit à l’ordonnance pénale, dans les dix jours:
 
-RS 312.0
-RS 312.0
-RS 311.1
-RS 312.0
+- a. le prévenu mineur capable de discernement et ses représentants légaux;
+- b. la partie plaignante, en ce qui concerne les aspects civils et les frais et indemnités;
+- c. les autres participants à la procédure, s’ils sont touchés dans leurs intérêts;
+- d. le ministère public des mineurs, si le droit cantonal le prévoit.
 
-applicable aux mineurs
+<sup>6</sup> Au surplus, la procédure est régie par les art. 352 à 356 CPP[^20].
 
-312.1
+## Section 3 Mise en accusation
 
-3 Le tribunal des mesures de contrainte peut prolonger la détention provisoire plu-
+###### Art. 33
 
-sieurs fois, mais pour un mois au plus à chaque fois. La procédure est régie par
-l’art. 227 CPP.
-4 Le prévenu mineur capable de discernement et ses représentants légaux peuvent en
+<sup>1</sup> L’autorité compétente engage l’accusation devant le tribunal des mineurs si elle considère que les faits et la situation personnelle du prévenu mineur sont établis de manière suffisante et qu’aucune ordonnance pénale n’a été rendue.
 
-tout temps demander la mise en liberté du mineur à l’autorité qui a ordonné sa
-détention. La procédure est régie par l’art. 228 CPP.
-5 Le recours contre les prononcés du tribunal des mesures de contrainte est régi par
+<sup>2</sup>
 
-l’art. 222 CPP.
-Art. 28
+La mise en accusation relève de la compétence:
 
-Exécution de la détention provisoire et de la détention pour
-des motifs de sûreté
+- a. du ministère public des mineurs si l’instruction a été menée par un juge des mineurs;
+- b. du procureur des mineurs s’il a mené lui-même l’instruction.
 
-1 La détention provisoire et la détention pour des motifs de sûreté sont exécutées
+<sup>3</sup>
 
-dans un établissement réservé aux mineurs ou dans une division particulière d’une
-maison d’arrêts où les mineurs sont séparés des détenus adultes. Une prise en charge
-appropriée est assurée.
-2 Le prévenu mineur peut, à sa demande, avoir une occupation si la procédure n’en
+L’autorité compétente notifie l’acte d’accusation:
 
-est pas entravée et si la situation dans l’établissement ou la maison d’arrêt le permet.
-3 L’exécution peut être confiée à des établissements privés.
+- a. au prévenu mineur et à ses représentants légaux;
+- b. à la partie plaignante;
+- c. au tribunal des mineurs, lorsqu’elle lui remet le dossier et les objets et valeurs patrimoniales séquestrés.
 
-Art. 29
+## Section 4 Procédure devant le tribunal des mineurs
 
-Mesures de protection ordonnées à titre provisionnel et observation
+###### Art. 34 Compétence
 
-1 Les mesures de protection à titre provisionnel et l’observation sont ordonnées par
+<sup>1</sup>
 
-écrit et motivées.
-2 L’observation
+Le tribunal des mineurs statue en première instance sur les infractions pour lesquelles entrent en ligne de compte:
 
-institutionnelle est imputée sur la peine de manière appropriée.
-L’art. 16 DPMin17 est applicable par analogie.
+- a. un placement;
+- b. une amende de plus de 1000 francs;
+- c. une peine privative de liberté de plus de trois mois.
 
-Chapitre 6
-Section 1
+<sup>2</sup> Il statue sur les infractions retenues dans une ordonnance pénale ayant fait l’objet d’une opposition.
 
-Procédure
-Instruction
+<sup>3</sup> Les cantons qui ont désigné des procureurs des mineurs en tant qu’autorité d’instruction peuvent prévoir que les infractions retenues dans une ordonnance pénale ayant fait l’objet d’une contravention sont jugées par le président du tribunal des mineurs.
 
-Art. 30
+<sup>4</sup> Si le tribunal des mineurs estime que le jugement d’une infraction relève de la compétence de l’autorité d’instruction, il peut soit statuer lui-même, soit renvoyer l’affaire à l’autorité d’instruction, qui rend une ordonnance pénale.
 
-Autorité d’instruction
+<sup>5</sup> Lorsque le tribunal des mineurs est saisi, il est compétent pour ordonner les mesures de contrainte prévues par la loi.
 
-1 L’autorité d’instruction dirige la poursuite pénale et effectue tous les actes de
+<sup>6</sup> Il peut statuer sur les prétentions civiles si elles ne nécessitent pas d’instruction particulière.
 
-procédure nécessaires à l’établissement de la vérité.
-2 Lors de l’instruction, elle exerce les compétences et effectue les tâches que le
+###### Art. 35 Comparution personnelle et exclusion
 
-CPP18 attribue au ministère public à ce stade de la procédure.
+<sup>1</sup> Le prévenu mineur et ses représentants légaux sont tenus de comparaître personnellement aux débats devant le tribunal des mineurs et la juridiction d’appel des mineurs, sauf s’ils en ont été dispensés.
 
-17
-18
+<sup>2</sup> Le prévenu mineur, ses représentants légaux ou sa personne de confiance peuvent être exclus de tout ou partie des débats lorsque des intérêts publics ou privés prépondérants le justifient.
 
-RS 311.1
-RS 312.0
-
-9
-
-312.1
-
-Procédure pénale
-
-Art. 31
-
-Collaboration
-
-1 Lors
-
-de l’examen de la situation personnelle du prévenu mineur, l’autorité
-d’instruction collabore avec toutes les autorités judiciaires pénales et civiles, les
-autorités administratives, les établissements publics et privés et les personnes actives
-dans le domaine médical ou social; elle requiert d’eux les renseignements dont elle a
-besoin.
-
-2 Ces autorités, établissements et personnes sont tenus de fournir les renseignements
-
-demandés; le secret professionnel est réservé.
-
-Section 2
-
-Procédure de l’ordonnance pénale
-
-Art. 32
-1 L’autorité d’instruction clôt l’instruction par une ordonnance pénale si le jugement
-
-de l’infraction n’est pas de la compétence du tribunal des mineurs.
-2 Elle peut interroger le prévenu mineur avant de rendre l’ordonnance pénale.
-3 Elle peut statuer dans l’ordonnance pénale sur les prétentions civiles qui ne nécessitent pas d’instruction particulière.
-4 L’ordonnance pénale est notifiée:
-
-a.
-
-au prévenu mineur capable de discernement et à ses représentants légaux;
-
-b.
-
-à la partie plaignante et aux autres participants à la procédure, si leurs
-conclusions ont été traitées;
-
-c.
-
-au ministère public des mineurs, si le droit cantonal le prévoit.
-
-5 Peuvent faire opposition par écrit à l’ordonnance pénale, dans les dix jours:
-
-a.
-
-le prévenu mineur capable de discernement et ses représentants légaux;
-
-b.
-
-la partie plaignante, en ce qui concerne les aspects civils et les frais et
-indemnités;
-
-c.
-
-les autres participants à la procédure, s’ils sont touchés dans leurs intérêts;
-
-d.
-
-le ministère public des mineurs, si le droit cantonal le prévoit.
-
-6 Au surplus, la procédure est régie par les art. 352 à 356 CPP19.
-
-Section 3
-
-Mise en accusation
-
-Art. 33
-1 L’autorité compétente engage l’accusation devant le tribunal des mineurs si elle
-
-considère que les faits et la situation personnelle du prévenu mineur sont établis de
-manière suffisante et qu’aucune ordonnance pénale n’a été rendue.
-19
-
-10
-
-RS 312.0
-
-applicable aux mineurs
-
-312.1
-
-2 La mise en accusation relève de la compétence:
-
-a.
-
-du ministère public des mineurs si l’instruction a été menée par un juge des
-mineurs;
-
-b.
-
-du procureur des mineurs s’il a mené lui-même l’instruction.
-
-3 L’autorité compétente notifie l’acte d’accusation:
-
-a.
-
-au prévenu mineur et à ses représentants légaux;
-
-b.
-
-à la partie plaignante;
-
-c.
-
-au tribunal des mineurs, lorsqu’elle lui remet le dossier et les objets et
-valeurs patrimoniales séquestrés.
-
-Section 4
-
-Procédure devant le tribunal des mineurs
-
-Art. 34
-
-Compétence
-
-1 Le tribunal des mineurs statue en première instance sur les infractions pour les-
-
-quelles entrent en ligne de compte:
-a.
-
-un placement;
-
-b.
-
-une amende de plus de 1000 francs;
-
-c.
-
-une peine privative de liberté de plus de trois mois.
-
-2 Il statue sur les infractions retenues dans une ordonnance pénale ayant fait l’objet
-
-d’une opposition.
-3 Les
-
-cantons qui ont désigné des procureurs des mineurs en tant qu’autorité
-d’instruction peuvent prévoir que les infractions retenues dans une ordonnance
-pénale ayant fait l’objet d’une contravention sont jugées par le président du tribunal
-des mineurs.
-
-4 Si le tribunal des mineurs estime que le jugement d’une infraction relève de la
-
-compétence de l’autorité d’instruction, il peut soit statuer lui-même, soit renvoyer
-l’affaire à l’autorité d’instruction, qui rend une ordonnance pénale.
-5 Lorsque le tribunal des mineurs est saisi, il est compétent pour ordonner les mesu-
-
-res de contrainte prévues par la loi.
-6 Il peut statuer sur les prétentions civiles si elles ne nécessitent pas d’instruction
-
-particulière.
-Art. 35
-
-Comparution personnelle et exclusion
-
-1 Le prévenu mineur et ses représentants légaux sont tenus de comparaître person-
-
-nellement aux débats devant le tribunal des mineurs et la juridiction d’appel des
-mineurs, sauf s’ils en ont été dispensés.
-2 Le prévenu mineur, ses représentants légaux ou sa personne de confiance peuvent
-
-être exclus de tout ou partie des débats lorsque des intérêts publics ou privés prépondérants le justifient.
-11
-
-312.1
-
-Procédure pénale
-
-Art. 36
-
-Procédure par défaut
+###### Art. 36 Procédure par défaut
 
 La procédure par défaut n’est possible qu’aux conditions suivantes:
-a.
 
-le prévenu mineur ne se présente pas aux débats malgré deux citations;
+- a. le prévenu mineur ne se présente pas aux débats malgré deux citations;
+- b. il a été interrogé par l’autorité d’instruction;
+- c. les preuves réunies permettent de rendre un jugement en son absence;
+- d. seule une peine est envisagée.
 
-b.
+###### Art. 37 Communication et motivation
 
-il a été interrogé par l’autorité d’instruction;
+<sup>1</sup> Dans la mesure du possible, le jugement est communiqué et motivé oralement.
 
-c.
+<sup>2</sup> Le tribunal remet le dispositif du jugement aux parties et aux autres participants à la procédure à l’issue des débats ou le leur notifie dans les cinq jours.
 
-les preuves réunies permettent de rendre un jugement en son absence;
+<sup>3</sup>
 
-d.
+Le jugement est notifié et motivé par écrit:
 
-seule une peine est envisagée.
+- a. au prévenu mineur capable de discernement et à ses représentants légaux;
+- b. au procureur des mineurs ou au ministère public des mineurs;
+- c. à la partie plaignante et aux autres participants à la procédure, lorsque leurs conclusions ont été traitées.
 
-Art. 37
+<sup>4</sup>
 
-Communication et motivation
+Le tribunal peut renoncer à une motivation écrite aux conditions suivantes:
 
-1 Dans la mesure du possible, le jugement est communiqué et motivé oralement.
-2 Le tribunal remet le dispositif du jugement aux parties et aux autres participants à
+- a. il motive le jugement par oral;
+- b. il n’a pas prononcé de privation de liberté ni de mesure de protection.
 
-la procédure à l’issue des débats ou le leur notifie dans les cinq jours.
-3 Le jugement est notifié et motivé par écrit:
+<sup>5</sup>
 
-a.
+Le tribunal notifie ultérieurement le jugement motivé aux parties si l’une d’elles:
 
-au prévenu mineur capable de discernement et à ses représentants légaux;
+- a. le demande dans les dix jours suivant la notification du dispositif;
+- b. forme un recours.
 
-b.
+<sup>6</sup> Si la partie plaignante est seule à former un recours, le tribunal ne motive le jugement que dans la mesure où il concerne le comportement punissable à l’origine du préjudice subi par la partie plaignante ou les prétentions civiles de celle-ci.
 
-au procureur des mineurs ou au ministère public des mineurs;
+# Chapitre 7 Voies de recours
 
-c.
+###### Art. 38 Qualité pour recourir
 
-à la partie plaignante et aux autres participants à la procédure, lorsque leurs
-conclusions ont été traitées.
+<sup>1</sup>
 
-4 Le tribunal peut renoncer à une motivation écrite aux conditions suivantes:
+Ont qualité pour recourir:
 
-a.
+- a. le prévenu mineur capable de discernement;
+- b. ses représentants légaux ou, en leur absence, l’autorité civile.
 
-il motive le jugement par oral;
+<sup>2</sup> L’autorité qui a soutenu l’accusation devant le tribunal des mineurs a qualité pour faire appel.
 
-b.
+<sup>3</sup> Au surplus, l’art. 382, CPP[^21] est applicable.
 
-il n’a pas prononcé de privation de liberté ni de mesure de protection.
+###### Art. 39 Recours
 
-5 Le tribunal notifie ultérieurement le jugement motivé aux parties si l’une d’elles:
+<sup>1</sup> La recevabilité et les motifs du recours sont régis par l’art. 393 CPP[^22].
 
-a.
+<sup>2</sup>
 
-le demande dans les dix jours suivant la notification du dispositif;
+De plus, le recours est recevable contre:
 
-b.
+- a. les mesures de protection ordonnées à titre provisionnel;
+- b. l’observation;
+- c. la restriction de la consultation du dossier;
+- d. la détention provisoire et la détention pour des motifs de sûreté;
+- e. les autres prononcés rendus par la direction de la procédure, lorsqu’il en résulte un préjudice irréparable.
 
-forme un recours.
+<sup>3</sup> La compétence de statuer sur les recours appartient à l'autorité de recours; en cas de recours contre la détention provisoire ou la détention pour des motifs de sûreté, elle appartient au tribunal des mesures de contrainte.
 
-6 Si la partie plaignante est seule à former un recours, le tribunal ne motive le juge-
+###### Art. 40 Appel
 
-ment que dans la mesure où il concerne le comportement punissable à l’origine du
-préjudice subi par la partie plaignante ou les prétentions civiles de celle-ci.
+<sup>1</sup>
 
-Chapitre 7
+La juridiction d’appel des mineurs statue sur:
 
-Voies de recours
+- a. les appels formés contre des jugements rendus en première instance par le tribunal des mineurs;
+- b. la suspension d’une mesure de protection ordonnée à titre provisionnel.
 
-Art. 38
+<sup>2</sup> Lorsque la juridiction d’appel des mineurs est saisie, elle est compétente pour ordonner les mesures de contrainte prévues par la loi.
 
-Qualité pour recourir
-
-1 Ont qualité pour recourir:
-
-a.
-
-le prévenu mineur capable de discernement;
-
-b.
-
-ses représentants légaux ou, en leur absence, l’autorité civile.
-
-2 L’autorité qui a soutenu l’accusation devant le tribunal des mineurs a qualité pour
-
-faire appel.
-3 Au surplus, l’art. 382, CPP20 est applicable.
-20
-
-12
-
-RS 312.0
-
-applicable aux mineurs
-
-Art. 39
-
-312.1
-
-Recours
-
-1 La recevabilité et les motifs du recours sont régis par l’art. 393 CPP21.
-2 De plus, le recours est recevable contre:
-
-a.
-
-les mesures de protection ordonnées à titre provisionnel;
-
-b.
-
-l’observation;
-
-c.
-
-la restriction de la consultation du dossier;
-
-d.
-
-la détention provisoire et la détention pour des motifs de sûreté;
-
-e.
-
-les autres prononcés rendus par la direction de la procédure, lorsqu’il en
-résulte un préjudice irréparable.
-
-3 La compétence de statuer sur les recours appartient à l'autorité de recours; en cas
-
-de recours contre la détention provisoire ou la détention pour des motifs de sûreté,
-elle appartient au tribunal des mesures de contrainte.
-Art. 40
-
-Appel
-
-1 La juridiction d’appel des mineurs statue sur:
-
-a.
-
-les appels formés contre des jugements rendus en première instance par le
-tribunal des mineurs;
-
-b.
-
-la suspension d’une mesure de protection ordonnée à titre provisionnel.
-
-2 Lorsque la juridiction d’appel des mineurs est saisie, elle est compétente pour
-
-ordonner les mesures de contrainte prévues par la loi.
-Art. 41
-
-Révision
+###### Art. 41 Révision
 
 Le tribunal des mineurs statue sur les demandes de révision.
 
-Chapitre 8
+# Chapitre 8 Exécution
 
-Exécution
+###### Art. 42 Compétence
 
-Art. 42
+<sup>1</sup> L’exécution des peines et des mesures de protection relève de la compétence de l’autorité d’instruction.
 
-Compétence
+<sup>2</sup> Elle peut être confiée à des établissements publics ou privés ou à des particuliers.
 
-1 L’exécution des peines et des mesures de protection relève de la compétence de
-
-l’autorité d’instruction.
-2 Elle peut être confiée à des établissements publics ou privés ou à des particuliers.
-
-Art. 43
-
-Voies de recours
+###### Art. 43 Voies de recours
 
 Peuvent faire l’objet d’un recours:
 
-21
+- a. la modification d’une mesure;
+- b. le transfert dans un autre établissement;
+- c. le refus ou la révocation de la libération conditionnelle;
+- d. la fin de la mesure.
 
-a.
+# Chapitre 9 Frais
 
-la modification d’une mesure;
+###### Art. 44 Frais de procédure
 
-b.
+<sup>1</sup> Les frais de procédure sont supportés en premier lieu par le canton dans lequel le jugement a été rendu.
 
-le transfert dans un autre établissement;
+<sup>2</sup> Au surplus, les art. 422 à 428 CPP[^23] sont applicables par analogie.
 
-RS 312.0
+<sup>3</sup> Si les conditions sont réunies pour que les frais soient mis à la charge du prévenu mineur (art. 426 CPP), ses parents peuvent être déclarés solidairement responsables.
 
-13
+###### Art. 45 Frais d’exécution
 
-312.1
+<sup>1</sup>
 
-Procédure pénale
+Sont réputés frais d’exécution:
 
-c.
+- a. les frais de l’exécution des mesures de protection et des peines;
+- b. les frais occasionnés par l’observation ou le placement à titre provisionnel ordonnés pendant la procédure.
 
-le refus ou la révocation de la libération conditionnelle;
+<sup>2</sup> Le canton dans lequel le prévenu mineur a son domicile lors de l’ouverture de la procédure supporte les frais d’exécution, exceptés les frais de l’exécution des peines.
 
-d.
+<sup>3</sup>
 
-la fin de la mesure.
+Le canton dans lequel le jugement a été rendu supporte:
 
-Chapitre 9
+- a. l’ensemble des frais d’exécution lorsque le prévenu mineur n’a pas de domicile en Suisse;
+- b. les frais de l’exécution des peines.
 
-Frais
+<sup>4</sup> Les réglementations contractuelles des cantons sur la répartition des frais sont réservées.
 
-Art. 44
+<sup>5</sup> Les parents participent aux frais des mesures de protection et de l’observation au titre de leur obligation d’entretien au sens du droit civil.
 
-Frais de procédure
+<sup>6</sup> Si le prévenu mineur dispose d’un revenu régulier de par son travail ou d’une fortune, il peut être astreint à participer dans une juste proportion aux frais d’exécution.
 
-1 Les frais de procédure sont supportés en premier lieu par le canton dans lequel le
+# Chapitre 10 Dispositions finales
 
-jugement a été rendu.
-2 Au surplus, les art. 422 à 428 CPP22 sont applicables par analogie.
-3 Si les conditions sont réunies pour que les frais soient mis à la charge du prévenu
+## Section 1 Modification du droit en vigueur
 
-mineur (art. 426 CPP), ses parents peuvent être déclarés solidairement responsables.
-Art. 45
+###### Art. 46
 
-Frais d’exécution
+<sup>1</sup> La modification du droit en vigueur est réglée en annexe.
 
-1 Sont réputés frais d’exécution:
+<sup>2</sup> L’Assemblée fédérale peut adapter par voie d’ordonnance les dispositions de lois fédérales qui, bien que contraires à la présente loi, n’ont pas été formellement modifiées par celle-ci.
 
-a.
+## Section 2 Dispositions transitoires
 
-les frais de l’exécution des mesures de protection et des peines;
+###### Art. 47 Droit applicable
 
-b.
+<sup>1</sup> Les procédures pendantes et les mesures d’exécution en cours à l’entrée en vigueur de la présente loi se poursuivent selon le nouveau droit, à moins que les dispositions qui suivent en disposent autrement.
 
-les frais occasionnés par l’observation ou le placement à titre provisionnel
-ordonnés pendant la procédure.
+<sup>2</sup> Les actes de procédure ordonnés ou accomplis avant l’entrée en vigueur de la présente loi conservent leur validité.
 
-2 Le canton dans lequel le prévenu mineur a son domicile lors de l’ouverture de la
+###### Art. 48 Compétence
 
-procédure supporte les frais d’exécution, exceptés les frais de l’exécution des peines.
-3 Le canton dans lequel le jugement a été rendu supporte:
+<sup>1</sup> Les procédures pendantes et les mesures d’exécution en cours à l’entrée en vigueur de la présente loi se poursuivent devant les autorités compétentes selon le nouveau droit à moins que les dispositions qui suivent en disposent autrement.
 
-a.
+<sup>2</sup> Les conflits de compétences entre autorités d’un même canton sont tranchés par l'autorité cantonale de recours des mineurs; ceux qui opposent des autorités de cantons différents sont tranchés par le Tribunal pénal fédéral. Ce prononcé n’est pas attaquable séparément par la voie du recours.
 
-l’ensemble des frais d’exécution lorsque le prévenu mineur n’a pas de domicile en Suisse;
+###### Art. 49 Procédure de première instance
 
-b.
+<sup>1</sup> Si la procédure est pendante devant un tribunal des mineurs à l’entrée en vigueur de la présente loi, le juge des mineurs ne peut participer aux débats qu’avec le consentement exprès du mineur.
 
-les frais de l’exécution des peines.
+<sup>2</sup> Si les débats sont déjà en cours devant un juge unique ou un tribunal collégial à l’entrée en vigueur de la présente loi, ils se poursuivent selon l’ancien droit devant le juge ou le tribunal de première instance compétent jusqu’alors.
 
-4 Les réglementations contractuelles des cantons sur la répartition des frais sont
+###### Art. 50 Procédure par défaut
 
-réservées.
-5 Les parents participent aux frais des mesures de protection et de l’observation au
+<sup>1</sup> Lorsque la procédure par défaut a été ouverte avant l’entrée en vigueur de la présente loi, elle est poursuivie selon l’ancien droit.
 
-titre de leur obligation d’entretien au sens du droit civil.
-6 Si le prévenu mineur dispose d’un revenu régulier de par son travail ou d’une
+<sup>2</sup> Si le droit cantonal ne connaît pas de procédure par défaut, le nouveau droit est applicable.
 
-fortune, il peut être astreint à participer dans une juste proportion aux frais d’exécution.
+###### Art. 51 Voies de recours
 
-22
+<sup>1</sup> Un prononcé rendu avant l’entrée en vigueur de la présente loi peut faire l’objet d’un recours selon l’ancien droit. Celui-ci est examiné selon l’ancien droit par l’autorité compétente sous l’empire de ce dernier.
 
-14
+<sup>2</sup> Si l’ancien droit ne prévoit pas de voie de recours, le prononcé peut faire l’objet d’un recours selon le nouveau droit.
 
-RS 312.0
+<sup>3</sup> Au surplus, l’art. 453, al. 2, CPP[^24] est applicable.
 
-applicable aux mineurs
+###### Art. 52 Principes de procédure du nouveau droit réservés
 
-312.1
+Lorsque l’ancien droit s’applique après l’entrée en vigueur de la présente loi, les autorités tiennent compte des principes de la présente loi; elles veillent en particulier au respect des principes procéduraux suivants:
 
-Chapitre 10 Dispositions finales
-Section 1
-Modification du droit en vigueur
-Art. 46
-1 La modification du droit en vigueur est réglée en annexe.
-2 L’Assemblée fédérale peut adapter par voie d’ordonnance les dispositions de lois
+- a. la renonciation à toute poursuite pénale (art. 5);
+- b. la récusation (art. 9);
+- c. la participation des représentants légaux (art. 12);
+- d. la qualité de partie (art. 18);
+- e. la défense du mineur (art. 23 à 25);
+- f. la détention provisoire et la détention pour des motifs de sûreté (art. 27 et 28).
 
-fédérales qui, bien que contraires à la présente loi, n’ont pas été formellement modifiées par celle-ci.
+###### Art. 53 Exécution
 
-Section 2
+<sup>1</sup> L’exécution des mesures de protection qui touchent à leur fin à l’entrée en vigueur de la présente loi peut être menée à terme par l’autorité compétente en vertu de l’ancien droit. Celle-ci examine toutefois dans chaque cas si une délégation à l’autorité compétente en vertu de la présente loi est opportune.
 
-Dispositions transitoires
+<sup>2</sup> Lorsqu’une observation ou un placement à titre provisionnel est en cours à l’entrée en vigueur de la présente loi, le nouveau droit s’applique à l’exécution.
 
-Art. 47
+## Section 3 Référendum et entrée en vigueur
 
-Droit applicable
+###### Art. 54
 
-1 Les procédures pendantes et les mesures d’exécution en cours à l’entrée en vigueur
+<sup>1</sup> La présente loi est sujette au référendum.
 
-de la présente loi se poursuivent selon le nouveau droit, à moins que les dispositions
-qui suivent en disposent autrement.
-2 Les actes de procédure ordonnés ou accomplis avant l’entrée en vigueur de la
+<sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-présente loi conservent leur validité.
-Art. 48
-
-Compétence
-
-1 Les procédures pendantes et les mesures d’exécution en cours à l’entrée en vigueur
-
-de la présente loi se poursuivent devant les autorités compétentes selon le nouveau
-droit à moins que les dispositions qui suivent en disposent autrement.
-2 Les conflits de compétences entre autorités d’un même canton sont tranchés par
-
-l'autorité cantonale de recours des mineurs; ceux qui opposent des autorités de
-cantons différents sont tranchés par le Tribunal pénal fédéral. Ce prononcé n’est pas
-attaquable séparément par la voie du recours.
-Art. 49
-
-Procédure de première instance
-
-1 Si la procédure est pendante devant un tribunal des mineurs à l’entrée en vigueur
-
-de la présente loi, le juge des mineurs ne peut participer aux débats qu’avec le
-consentement exprès du mineur.
-2 Si les débats sont déjà en cours devant un juge unique ou un tribunal collégial à
-
-l’entrée en vigueur de la présente loi, ils se poursuivent selon l’ancien droit devant le
-juge ou le tribunal de première instance compétent jusqu’alors.
-Art. 50
-
-Procédure par défaut
-
-1 Lorsque la procédure par défaut a été ouverte avant l’entrée en vigueur de la pré-
-
-sente loi, elle est poursuivie selon l’ancien droit.
-2 Si le droit cantonal ne connaît pas de procédure par défaut, le nouveau droit est
-
-applicable.
-15
-
-312.1
-
-Procédure pénale
-
-Art. 51
-
-Voies de recours
-
-1 Un prononcé rendu avant l’entrée en vigueur de la présente loi peut faire l’objet
-
-d’un recours selon l’ancien droit. Celui-ci est examiné selon l’ancien droit par
-l’autorité compétente sous l’empire de ce dernier.
-2 Si l’ancien droit ne prévoit pas de voie de recours, le prononcé peut faire l’objet
-
-d’un recours selon le nouveau droit.
-3 Au surplus, l’art. 453, al. 2, CPP23 est applicable.
-
-Art. 52
-
-Principes de procédure du nouveau droit réservés
-
-Lorsque l’ancien droit s’applique après l’entrée en vigueur de la présente loi, les
-autorités tiennent compte des principes de la présente loi; elles veillent en particulier
-au respect des principes procéduraux suivants:
-a.
-
-la renonciation à toute poursuite pénale (art. 5);
-
-b.
-
-la récusation (art. 9);
-
-c.
-
-la participation des représentants légaux (art. 12);
-
-d.
-
-la qualité de partie (art. 18);
-
-e.
-
-la défense du mineur (art. 23 à 25);
-
-f.
-
-la détention provisoire et la détention pour des motifs de sûreté (art. 27
-et 28).
-
-Art. 53
-
-Exécution
-
-1 L’exécution des mesures de protection qui touchent à leur fin à l’entrée en vigueur
-
-de la présente loi peut être menée à terme par l’autorité compétente en vertu de
-l’ancien droit. Celle-ci examine toutefois dans chaque cas si une délégation à
-l’autorité compétente en vertu de la présente loi est opportune.
-2 Lorsqu’une observation ou un placement à titre provisionnel est en cours à l’entrée
-
-en vigueur de la présente loi, le nouveau droit s’applique à l’exécution.
-
-23
-
-16
-
-RS 312.0
-
-applicable aux mineurs
-
-Section 3
-
-312.1
-
-Référendum et entrée en vigueur
-
-Art. 54
-1 La présente loi est sujette au référendum.
-2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
-
-Date de l'entrée en vigueur: 1er janvier 201124
-
-24
-
-ACF du 31 mars 2010
-
-17
-
-312.1
-
-Procédure pénale
+Date de l'entrée en vigueur: 1<sup>er</sup> janvier 2011[^25]
 
 Annexe
+
 (art. 46, al. 1)
 
-Modification du droit en vigueur
+# Modification du droit en vigueur
+
 Les lois fédérales mentionnées ci-après sont modifiées comme suit:
-...25
 
-25
+...[^26]
 
-18
-
-Les modifications peuvent être consultées au RO 2010 1573
+[^1]: RS 101
+[^2]: FF 2006 1057
+[^3]: FF 2008 2759
+[^4]: RS 311.1
+[^5]: RS 312.0
+[^6]: RS 311.1
+[^7]: RS 312.0
+[^8]: RS 312.0
+[^9]: RS 311.0
+[^10]: RS 311.1
+[^11]: RS 311.1
+[^12]: RS 312.0
+[^13]: RS 312.0
+[^14]: RS 312.0
+[^15]: Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 13 déc. 2013 sur l’interdiction d’exercer une activité, l’interdiction de contact et l’interdiction géographique, en vigueur depuis le 1er janv. 2015 (RO 2014 2055; FF 2012 8151).
+[^16]: RS 311.1
+[^17]: RS 312.0
+[^18]: RS 311.1
+[^19]: RS 312.0
+[^20]: RS 312.0
+[^21]: RS 312.0
+[^22]: RS 312.0
+[^23]: RS 312.0
+[^24]: RS 312.0
+[^25]: ACF du 31 mars 2010
+[^26]: Les mod. peuvent être consultées au RO 2010 1573
