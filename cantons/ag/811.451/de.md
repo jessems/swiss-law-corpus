@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "811.451"
 title: "Verordnung über das Pilotprojekt «Pforte Arbeitsmarkt»"
 lang: "de"
-version: "2012-07-01"
-source: "https://www.lexfind.ch/tolv/5984/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/5985/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1572"
 format: "pdf"
 ---
@@ -12,24 +12,24 @@ format: "pdf"
 811.451
 
 Verordnung
-über das Pilotprojekt «Pforte Arbeitsmarkt»
-(V Pforte Arbeitsmarkt)
-Vom 9. Mai 2012 (Stand 1. Juli 2012)
+über das Pilotprojekt «Pforte Arbeitsmarkt» (V Pforte
+Arbeitsmarkt)
+Vom 9. Mai 2012 (Stand 1. Januar 2015)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 3, 5 und 6 des Einführungsgesetzes zum Bundesgesetz über die
 obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung sowie zum
-Bundesgesetz über die Arbeitsvermittlung und den Personalverleih (EG
-AVIG/AVG) vom 14. September 2004 1), § 11 Abs. 1 und 2 des Einführungsgesetzes zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und die
-Invalidenversicherung (EG AHVG/IVG) vom 15. März 1994 2), § 63 des Gesetzes
-über die öffentliche Sozialhilfe und die soziale Prävention (Sozialhilfe- und Präventionsgesetz, SPG) vom 6. März 2001 3) sowie § 9 des Gesetzes über die Organisation des Regierungsrates und der kantonalen Verwaltung (Organisationsgesetz) vom
-26. März 1985 4),
+Bundesgesetz über die Arbeitsvermittlung und den Personalverleih (EG AVIG/AVG)
+vom 14. September 2004 1), § 11 Abs. 1 und 2 des Einführungsgesetzes zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und die Invalidenversicherung (EG AHVG/IVG) vom 15. März 1994 2), § 63 des Gesetzes über die öffentliche Sozialhilfe und die soziale Prävention (Sozialhilfe- und Präventionsgesetz,
+SPG) vom 6. März 2001 3) sowie § 9 des Gesetzes über die Organisation des Regierungsrates und der kantonalen Verwaltung (Organisationsgesetz) vom 26. März
+1985 4),
 beschliesst:
 § 1
 Zweck des Pilotprojekts
 1
 Das Pilotprojekt «Pforte Arbeitsmarkt» (Pilotprojekt) untersucht und beurteilt die
-Auswirkungen der Einrichtung und des Betriebs einer gemeinsamen Kompetenzstelle im Bereich der Integration von Stellensuchenden in den Arbeitsmarkt für die Arbeitslosenversicherung, die Invalidenversicherung und die Sozialhilfe.
+Auswirkungen der Einrichtung und des Betriebs einer gemeinsamen Kompetenzstelle im Bereich der Integration von Stellensuchenden in den Arbeitsmarkt für die
+Arbeitslosenversicherung, die Invalidenversicherung und die Sozialhilfe.
 § 2
 Organisation
 1
@@ -53,19 +53,16 @@ AGS 2012/3-20
 811.451
 2
 
-Der Verein bezweckt den Betrieb des Pilotprojekts und dessen Evaluation. Die
-Statuten des Vereins sind öffentlich zugänglich. Sie enthalten namentlich Bestimmungen zur Organisation und zur Mitgliedschaft.
+Der Verein bezweckt den Betrieb des Pilotprojekts und dessen Evaluation. Die Sta tuten des Vereins sind öffentlich zugänglich. Sie enthalten namentlich Bestimmungen zur Organisation und zur Mitgliedschaft.
 3
 Der Kanton schliesst mit den anderen Trägerinstitutionen des Pilotprojekts gemäss
-Absatz 1 und mit dem Verein eine Zusammenarbeits- und Leistungsvereinbarung
-ab.
+Absatz 1 und mit dem Verein eine Zusammenarbeits- und Leistungsvereinbarung ab.
 § 3
 Lead-System (Fallüberwachungssystem)
 1
 Der Verein betreibt für das Pilotprojekt ein Fallüberwachungssystem.
 2
-Das Fallüberwachungssystem dient der Durchführung sowie der Kontrolle und
-Beaufsichtigung der Durchführung des Pilotprojekts, der Zusammenarbeit zwischen
+Das Fallüberwachungssystem dient der Durchführung sowie der Kontrolle und Beaufsichtigung der Durchführung des Pilotprojekts, der Zusammenarbeit zwischen
 den Trägerinstitutionen des Pilotprojekts und der Evaluation des Pilotprojekts.
 3
 Im Fallüberwachungssystem werden Personendaten bearbeitet von:
@@ -81,27 +78,23 @@ Die Mitarbeitenden im Pilotprojekt sowie die Leiterin oder der Leiter des Pilotp
 Die Personendaten, die im Fallüberwachungssystem bearbeitet werden dürfen, sind
 im Anhang festgelegt.
 6
-Das Amt für Wirtschaft und Arbeit (AWA) ist für die Einhaltung des Datenschutzes beim Betrieb des Fallüberwachungssystems verantwortlich.
+Das Amt für Wirtschaft und Arbeit (AWA) ist für die Einhaltung des Datenschutzes
+beim Betrieb des Fallüberwachungssystems verantwortlich.
 § 4
 Personendaten von Arbeitgebenden mit Betrieben in den Pilotgemeinden
+1
 Das Fallüberwachungssystem enthält die im Anhang festgelegten Personendaten
 von Arbeitgebenden mit Betrieben in den Pilotgemeinden.
-
-1
-
 § 5
 Evaluation
-Ziel der Evaluation ist namentlich die Überprüfung der Durchführung und der
-Wirkungen des Pilotprojekts.
-2
-Das Pilotprojekt wird ab 2013 jährlich mit einem Bericht für die Trägerinstitutionen des Pilotprojekts evaluiert.
 1
-
+Ziel der Evaluation ist namentlich die Überprüfung der Durchführung und der Wirkungen des Pilotprojekts.
+2
+Das Pilotprojekt wird ab 2013 jährlich mit einem Bericht für die Trägerinstitutio nen des Pilotprojekts evaluiert.
 § 6
 Evaluationsdaten
-Evaluationsdaten werden erhoben, um die Wirkungen der verstärkten Zusammenarbeit der Trägerinstitutionen des Pilotprojekts bei der Integration von Stellensuchenden in den Arbeitsmarkt und bei der Beratung von Arbeitgebenden zu beurteilen. Evaluationsdaten dürfen nur im Rahmen dieser Zwecksetzung verwendet werden.
-
 1
+Evaluationsdaten werden erhoben, um die Wirkungen der verstärkten Zusammen arbeit der Trägerinstitutionen des Pilotprojekts bei der Integration von Stellensuchenden in den Arbeitsmarkt und bei der Beratung von Arbeitgebenden zu beurteilen. Evaluationsdaten dürfen nur im Rahmen dieser Zwecksetzung verwendet werden.
 
 2
 
@@ -122,9 +115,8 @@ Die Sicherheitsrichtlinien der Staatskanzlei für den Informatikarbeitsplatz in 
 kantonalen Verwaltung vom 8. Dezember 2008 sind einzuhalten.
 § 8
 Inkrafttreten
-Diese Verordnung tritt am 1. Juli 2012 in Kraft und gilt bis 31. März 2016.
-
 1
+Diese Verordnung tritt am 1. Juli 2012 in Kraft und gilt bis 31. März 2020. *
 
 Aarau, 9. Mai 2012
 
@@ -136,8 +128,58 @@ GRÜNENFELDER
 
 3
 
-SAR 811.451
-Anhang (§§ 3 / 4) 1 (Stand 1. Juli 2012)
+811.451
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+12.03.2014
+12.03.2014
+
+4
+
+Inkrafttreten
+01.01.2015
+01.01.2015
+
+Element
+§ 8 Abs. 1
+Anhang 1
+
+Änderung
+geändert
+Inhalt geändert
+
+AGS Fundstelle
+AGS 2014/5-1
+AGS 2014/5-1
+
+811.451
+
+Änderungstabelle - Nach Paragraph
+Element
+§ 8 Abs. 1
+Anhang 1
+
+Beschluss
+12.03.2014
+12.03.2014
+
+Inkrafttreten
+01.01.2015
+01.01.2015
+
+Änderung
+geändert
+Inhalt geändert
+
+AGS Fundstelle
+AGS 2014/5-1
+AGS 2014/5-1
+
+5
+
+811.451
+Anhang (§§ 3 / 4) 1 (Stand 1. Januar 2015) 2
 
 Datenkatalog
 Abkürzungen:
@@ -147,7 +189,8 @@ BUR Betriebs- und Unternehmensregister
 IV
 Invalidenversicherung
 OSIV Informationssystem Open System IV
-UID Unternehmens-Identifikationsnummer
+UID
+Unternehmens-Identifikationsnummer
 
 Folgende Personendaten dürfen bearbeitet werden:
 
@@ -167,20 +210,23 @@ Fallüberweisung extern an ALV, IV oder Sozialdienst (ja / nein)
 Datenbearbeitung im AVAM
 Datenbearbeitung im OSIV
 Datenbearbeitung durch beteiligte Sozialdienste
-Anmeldung bei der ALV
 1
+2
 
 Anhang zur Verordnung über das Pilotprojekt «Pforte Arbeitsmarkt» (V Pforte Arbeitsmarkt) vom 9. Mai 2012 (SAR 811.451)
+AGS 2014/5-1
 
 1
 
-SAR 811.451
+811.451
+Anmeldung bei der ALV
 Anmeldung / Meldung bei der IV
 Anmeldung bei den beteiligten Sozialdiensten (zuständiger Sozialdienst sowie
 zuständige Sozialdienstmitarbeiterin / zuständiger Soziadienstmitarbeiter mit Name
 und Vorname)
 Abmeldung vom Pilotprojekt (Abmeldedatum)
-Zuständige Mitarbeiterin / Zuständiger Mitarbeiter (Name, Vorname, Team für Einfachproblematik, Team für Mehrfachproblematik)
+Zuständige Mitarbeiterin / Zuständiger Mitarbeiter (Name, Vorname, Team für
+Personalberatung, Team für Eingliederungsberatung)
 Evaluationsdaten
 
 von Arbeitgebenden:
