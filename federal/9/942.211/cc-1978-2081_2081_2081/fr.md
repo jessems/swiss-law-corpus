@@ -5,16 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1978/2081_2081_2081"
 title: "Ordonnance du 11 décembre 1978 sur l'indication des prix (OIP)"
 short: "OIP"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/2081_2081_2081/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1978-2081_2081_2081-20130101-fr-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/2081_2081_2081/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1978-2081_2081_2081-20150101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-942.211
 Ordonnance
 sur l’indication des prix
+
+942.211
+
 (OIP)1
-du 11 décembre 1978 (Etat le 1er janvier 2013)
+du 11 décembre 1978 (Etat le 1er janvier 2015)
 
 Le Conseil fédéral suisse,
 vu les art. 16, 16a, 17 et 20 de la loi fédérale du 19 décembre 1986
@@ -49,6 +51,12 @@ aux marchandises offertes au consommateur;
 b.
 
 aux actes juridiques, conclus par les consommateurs, ayant des effets identiques ou semblables à ceux de l’achat, tels que ventes par acomptes, contrats
+de location-vente et de prêt-bail (leasing) et offres de reprise liées à un achat
+(actes juridiques semblables à l’achat);
+
+c.
+
+à l’offre des prestations de services énumérées à l’art. 10;
 
 RO 1978 2081
 1
@@ -59,27 +67,21 @@ RS 241
 3
 RS 784.10
 4
-Règlement (CE) no 1008/2008 du Parlement européen et du Conseil du
-24 septembre 2008 établissant des règles communes pour l’exploitation de services
-aériens dans la Communauté (refonte).
+R (CE) no 1008/2008 du Parlement européen et du Conseil du 24 sept. 2008 établissant
+des règles communes pour l’exploitation de services aériens dans la Communauté
+(refonte).
 5
 RS 0.748.127.192.68
 6
-Nouvelle teneur selon le ch. I 6 de l’O du 7 déc. 2012 (nouvelles bases légales en métrologie), en vigueur depuis le 1er janv. 2013 (RO 2012 7065).
+Nouvelle teneur selon le ch. I 6 de l’O du 7 déc. 2012 (Nouvelles bases légales en
+métrologie), en vigueur depuis le 1er janv. 2013 (RO 2012 7065).
 
 1
 
 942.211
+d.
 
 Prix
-
-de location-vente et de prêt-bail (leasing) et offres de reprise liées à un achat
-(actes juridiques semblables à l’achat);
-c.
-
-à l’offre des prestations de services énumérées à l’art. 10;
-
-d.
 
 à la publicité s’adressant aux consommateurs pour l’ensemble des marchandises et prestations de services.
 
@@ -140,7 +142,7 @@ Nouvelle teneur selon le ch. I de l’O du 12 oct. 2011, en vigueur depuis le 1e
 Introduit par le ch. I de l’O du 28 avril 1999, en vigueur depuis le 1er nov. 1999
 (RO 1999 1637).
 
-Indication des prix
+Indication des prix. O
 
 Section 2
 
@@ -291,9 +293,10 @@ Nouvelle teneur selon l’art. 39 ch. 2 de l’O du 5 sept. 2012 sur les déclar
 Introduit par le ch. I de l’O du 14 déc. 1987, en vigueur depuis le 1er mars 1988
 (RO 1988 241).
 RS 941.20
-Nouvelle teneur selon le ch. I 6 de l’O du 7 déc. 2012 (nouvelles bases légales en métrologie), en vigueur depuis le 1er janv. 2013 (RO 2012 7065).
+Nouvelle teneur selon le ch. I 6 de l’O du 7 déc. 2012 (Nouvelles bases légales en
+métrologie), en vigueur depuis le 1er janv. 2013 (RO 2012 7065).
 
-Indication des prix
+Indication des prix. O
 
 Chapitre 3
 
@@ -396,7 +399,8 @@ u.32 pompes funèbres;
 v.33 prestations de notariat.
 2 Les taxes publiques, les redevances de droits d’auteur et les suppléments non
 
-optionnels de tous genres, mis à la charge du client, doivent être inclus dans le prix.34
+optionnels de tous genres, mis à la charge du client, doivent être inclus dans le prix.
+Les taxes de séjour peuvent être indiquées séparément.34
 3 En cas de modification du taux de la taxe sur la valeur ajoutée, le nouveau prix doit
 
 être indiqué dans les trois mois qui suivent l’entrée en vigueur de cette modification.
@@ -414,9 +418,7 @@ aisément lisibles.
 2 L’indication doit mettre en évidence le genre et l’unité des prestations de services
 
 ou les tarifs auxquels les prix se rapportent.
-3 Dans l’hôtellerie et la restauration, l’indication du prix des boissons doit mettre en
 
-évidence la quantité à laquelle ce prix se rapporte. L’indication de quantité n’est pas
 28
 29
 30
@@ -441,17 +443,20 @@ Introduite par le ch. I de l’O du 12 oct. 2011, en vigueur depuis le 1er avril
 (RO 2011 4959).
 Introduite par le ch. I de l’O du 12 oct. 2011, en vigueur depuis le 1er avril 2012
 (RO 2011 4959).
-Nouvelle teneur selon le ch. I de l’O du 12 oct. 2011, en vigueur depuis le 1er avril 2012
-(RO 2011 4959).
+Nouvelle teneur selon le ch. II de l’O du 5 nov. 2014, en vigueur depuis le 1er janv. 2015
+(RO 2014 4161).
 Introduit par le ch. I de l’O du 28 avril 1999, en vigueur depuis le 1er nov. 1999
 (RO 1999 1637).
 Introduit par le ch. I de l’O du 28 avril 1999 (RO 1999 1637). Abrogé par le ch. I de l’O
 du 21 janv. 2004, avec effet au 1er juin 2004 (RO 2004 827).
 
-Indication des prix
+Indication des prix. O
 
 942.211
 
+3 Dans l’hôtellerie et la restauration, l’indication du prix des boissons doit mettre en
+
+évidence la quantité à laquelle ce prix se rapporte. L’indication de quantité n’est pas
 requise pour les boissons chaudes, les cocktails ainsi que pour les boissons préparées
 avec de l’eau ou additionnées de glace.37
 4 Dans les établissements qui hébergent des personnes, le prix de la nuitée avec ou
@@ -493,7 +498,6 @@ celui-ci a expressément confirmé qu’il acceptait l’offre.42
 5 Les prestations de services offertes par Internet ou par communication de données
 
 ne peuvent être facturées au consommateur que si celui-ci a été préalablement informé de leur prix en caractères bien visibles et aisément lisibles, et qu’il a expressément accepté l’offre.43
-
 37
 38
 39
@@ -595,7 +599,7 @@ ch. I de l’O du 12 oct. 2011, en vigueur depuis le 1er avril 2012 (RO 2011 495
 Introduit par le ch. I de l’O du 12 oct. 2011, en vigueur depuis le 1er avril 2012
 (RO 2011 4959).
 
-Indication des prix
+Indication des prix. O
 
 942.211
 
@@ -744,7 +748,7 @@ Nouvelle teneur selon le ch. I de l’O du 14 déc. 1987, en vigueur depuis le 1
 Nouvelle teneur selon le ch. I de l’O du 28 avril 1999, en vigueur depuis le 1er nov. 1999
 (RO 1999 1637).
 
-Indication des prix
+Indication des prix. O
 
 942.211
 
@@ -829,8 +833,7 @@ Chapitre 7
 Dispositions pénales
 
 Art. 2163
-Les infractions à la présente ordonnance seront poursuivies conformément aux dispositions de la loi fédérale du 19 décembre 1986 contre la concurrence déloyale et de
-la loi fédérale du 9 juin 1977 sur la métrologie.
+Les infractions à la présente ordonnance sont poursuivies conformément aux dispositions de la loi fédérale du 19 décembre 1986 contre la concurrence déloyale.
 
 Chapitre 8
 
@@ -868,14 +871,14 @@ sations intéressées des pourparlers relatifs à l’indication des prix.
 12
 
 Abrogé par le ch. I de l’O du 23 août 1995, avec effet au 1er nov. 1995 (RO 1995 4186).
-Nouvelle teneur selon le ch. I de l’O du 14 déc. 1987, en vigueur depuis le 1er mars 1988
-(RO 1988 241).
+Nouvelle teneur selon le ch. II de l’O du 5 nov. 2014, en vigueur depuis le 1er janv. 2015
+(RO 2014 4161).
 Nouvelle teneur selon le ch. I de l’O du 12 oct. 2011, en vigueur depuis le 1er avril 2012
 (RO 2011 4959).
 La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
 l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
 
-Indication des prix
+Indication des prix. O
 
 Art. 24
 
