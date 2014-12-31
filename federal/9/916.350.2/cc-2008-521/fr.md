@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/521"
 title: "Ordonnance du 25 juin 2008 concernant les suppléments et l'enregistrement des données dans le domaine du lait (Ordonnance sur le soutien du prix du lait, OSL)"
 short: "OSL"
 lang: "fr"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/521/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-521-20140101-fr-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/521/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-521-20150101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance
 concernant les suppléments et l’enregistrement des données
 dans le domaine du lait
 (Ordonnance sur le soutien du prix du lait, OSL)
-du 25 juin 2008 (Etat le 1er janvier 2014)
+du 25 juin 2008 (Etat le 1er janvier 2015)
 
 Le Conseil fédéral suisse,
 vu les art. 28, al. 2, 38, al. 2, 39, al. 2, 43, al. 1, et 177 de la loi du 29 avril 1998
@@ -61,6 +61,7 @@ frais.
 
 centrifugation à une teneur en matière grasse déterminée, avant la transformation en
 fromage, le supplément est multiplié par le coefficient figurant à l’annexe, en fonction de la teneur en matière grasse.
+
 RO 2008 3839
 1
 RS 910.1
@@ -184,50 +185,38 @@ reçues et versées au titre des suppléments.
 Section 3
 Enregistrement, communication et conservation des données
 concernant le lait
-Art. 7
-
-Communication des données contractuelles
-
-Les utilisateurs qui achètent en premier le lait aux producteurs communiquent au
-service administratif:
-
-7
-8
-
-a.
-
-le 10 juillet au plus tard les quantités convenues avec les producteurs ou
-leurs organisations pour la période allant du 1er mai au 30 avril de l’année
-suivante ou pour l’année civile et la durée de validité des contrats d’achat de
-lait conclus;
-
-b.
-
-le 10 du mois suivant l’entrée en force du contrat au plus tard, les modifications convenues dans le courant de la période et les nouveaux contrats
-d’achat de lait.
-
-Introduit par le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 3993).
-Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 3993).
-
-3
-
-916.350.2
+Art. 79
 Art. 8
-
-Production agricole
 
 Enregistrement et communication des données relatives
 à la production
 
 1 Les utilisateurs de lait enregistrent chaque jour les quantités de lait livrées par les
 producteurs, en distinguant entre ce qui provient de l’exploitation et ce qui provient
-de l’exploitation d’estivage.9
+de l’exploitation d’estivage.10
 2 Ils communiquent tous les mois au service administratif les quantités livrées par
 
 producteur, le 10 du mois suivant au plus tard, séparément selon l’exploitation et
-l’exploitation d’estivage. 10
+l’exploitation d’estivage. 11
+7
+8
+9
+10
+
+Introduit par le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 3993).
+Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 3993).
+Abrogé par le ch. I de l’O du 29 oct. 2014, avec effet au 1er janv. 2015 (RO 2014 4049).
+Nouvelle teneur selon le ch. I de l’O du 19 janv. 2011, en vigueur depuis le 1er janv. 2011
+(RO 2011 497).
+
+3
+
+916.350.2
+
+Production agricole
+
 3 Les données relatives à la production provenant d’exploitations d’estivage sont
 
 communiquées au service administratif au terme de la période d’estivage, au plus
@@ -270,7 +259,7 @@ la quantité de produits fabriqués.
 
 du mois suivant au plus tard, comment ils ont mis en valeur les matières premières.
 Les données sont communiquées conformément à la structure de saisie prédéfinie
-par le service administratif. 11
+par le service administratif. 12
 4 Les données relatives à la mise en valeur du lait dans les exploitations d’estivage
 
 sont communiquées au service administratif au terme de la période d’estivage, au
@@ -285,32 +274,36 @@ vendeurs sans intermédiaire enregistrent chaque jour, en kilogrammes, la
 quantité de lait écoulée par la vente directe et en communiquent tous les mois la
 quantité et l’utilisation au service administratif, le 10 du mois suivant au plus tard.
 
-9
-10
-11
-
-4
-
-Nouvelle teneur selon le ch. I de l’O du 19 janv. 2011, en vigueur depuis le 1er janv. 2011
-(RO 2011 497).
-Nouvelle teneur selon le ch. I de l’O du 27 oct. 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 5883).
-Nouvelle teneur selon le ch. I de l’O du 27 oct. 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 5883).
-
-O sur le soutien du prix du lait
-
-916.350.2
-
 2 Ils peuvent communiquer la quantité mensuelle de lait et sa mise en valeur tous les
 
 six mois, respectivement le 10 juillet et le 10 janvier au plus tard, lorsque moins de
-600 kg de lait sont commercialisés par mois. 12
+600 kg de lait sont commercialisés par mois. 13
 3 Les exploitations d’estivage pratiquant la vente directe doivent communiquer les
 
 données relatives à la mise en valeur visées à l’art. 9 et le lait vendu directement en
-tant que lait entier.13
-Art. 1114
+tant que lait entier.14
+
+11
+12
+13
+14
+
+4
+
+Nouvelle teneur selon le ch. I de l’O du 27 oct. 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 5883).
+Nouvelle teneur selon le ch. I de l’O du 27 oct. 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 5883).
+Nouvelle teneur selon le ch. I de l’O du 27 oct. 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 5883).
+Introduit par le ch. I de l’O du 6 mai 2009, en vigueur depuis le 1er juil. 2009
+(RO 2009 2603).
+
+O sur le soutien du prix du lait
+
+Art. 1115
+
+916.350.2
 
 Conservation des données
 
@@ -324,7 +317,7 @@ Service administratif
 
 Art. 12
 
-Tâches du service administratif15
+Tâches du service administratif16
 
 1 L’OFAG désigne un service extérieur à l’administration chargé de la gestion des
 
@@ -355,34 +348,11 @@ e.
 relever d’autres données relatives à la production et à la mise en valeur des
 produits concernés;
 
-f.
-
-mettre à la disposition de l’OFAG les données relatives aux contrats, à la
-production et à la mise en valeur;
-
-g.16 arrêter la mesure administrative visée à l’art. 169, al. 1, let. a ou h, LAgr si
-des personnes soumises à l’obligation d’annoncer conformément aux art. 7 à
-10 ne communiquent pas les données en dépit d’une mise en demeure.
-12
-13
-14
-15
-
-Nouvelle teneur selon le ch. I de l’O du 27 oct. 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 5883).
-Introduit par le ch. I de l’O du 6 mai 2009, en vigueur depuis le 1er juil. 2009
-(RO 2009 2603).
-Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 3993).
-Introduit par le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 3993).
-
-5
-
-916.350.2
-
-Production agricole
-
+f.17 mettre à la disposition de l’OFAG les données relatives à la production et à
+la mise en valeur;
+g.18 arrêter la mesure administrative visée à l’art. 169, al. 1, let. a ou h, LAgr si
+des personnes soumises à l’obligation d’annoncer conformément aux art. 8
+à 10 ne communiquent pas les données en dépit d’une mise en demeure.
 3 Il est soumis à la surveillance de l’OFAG.
 
 Art. 13
@@ -392,10 +362,31 @@ Convention de prestations
 1 L’OFAG fixe les tâches du service administratif dans une convention de presta-
 
 tions. Le montant, la procédure, les conditions et la rétribution des prestations exigées sont réglés dans cette convention.
+
+15
+16
+17
+18
+
+Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 3993).
+Introduit par le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 3993).
+Nouvelle teneur selon le ch. I de l’O du 29 oct. 2014, en vigueur depuis le 1er janv. 2015
+(RO 2014 4049).
+Introduite par le ch. I de l’O du 6 mai 2009 (RO 2009 2603). Nouvelle teneur selon
+le ch. I de l’O du 29 oct. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 4049).
+
+5
+
+916.350.2
+
+Production agricole
+
 2 La
 
 convention de prestations est adjugée conformément à la loi fédérale du
-16 décembre 1994 sur les marchés publics17.
+16 décembre 1994 sur les marchés publics19.
 
 Section 5
 
@@ -410,8 +401,8 @@ Exécution
 cette tâche n’incombe pas au service administratif.
 2 Il effectue des inspections par sondage, ouvre une enquête s’il soupçonne des
 
-infractions et arrête les mesures administratives qui s'imposent.18
-3 …19
+infractions et arrête les mesures administratives qui s'imposent.20
+3 …21
 
 Art. 15
 
@@ -420,13 +411,13 @@ Abrogation du droit en vigueur
 Sont abrogées:
 1.
 
-l’ordonnance du 7 décembre 1998 sur le soutien du prix du lait20,
+l’ordonnance du 7 décembre 1998 sur le soutien du prix du lait22,
 
 2.
 
 l’ordonnance du DFE du 7 décembre 1998 concernant le montant des aides
 pour les produits laitiers et les dispositions relatives à l’importation de
-poudre de lait entier21.
+poudre de lait entier23.
 
 Art. 16
 
@@ -435,17 +426,14 @@ Entrée en vigueur
 1 La présente ordonnance entre en vigueur le 1er janvier 2009, sous réserve de l’al. 2.
 2 Les art. 7, 8 et 10 entrent en vigueur le 1er mai 2009.
 
-16
-17
-18
 19
 20
 21
+22
+23
 
 6
 
-Introduite par le ch. I de l’O du 6 mai 2009, en vigueur depuis le 1er juil. 2009
-(RO 2009 2603).
 RS 172.056.1
 Nouvelle teneur selon le ch. I de l’O du 6 mai 2009, en vigueur depuis le 1er juil. 2009
 (RO 2009 2603).
@@ -459,7 +447,7 @@ du 23 oct. 2013, avec effet au 1er janv. 2014 (RO 2013 3993).
 
 O sur le soutien du prix du lait
 
-Annexe22
+Annexe24
 (art. 1, al. 4, et 2, al. 2)
 
 Coefficients de conversion servant au calcul des suppléments
@@ -504,7 +492,7 @@ Coefficient
 1.003
 1.000
 
-22
+24
 
 Mise à jour selon le ch. II de l’O du 23 oct. 2013, en vigueur depuis le 1er janv. 2014
 (RO 2013 3993).

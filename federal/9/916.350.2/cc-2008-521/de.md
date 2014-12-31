@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/521"
 title: "Verordnung vom 25. Juni 2008 über die Zulagen und die Datenerfassung im Milchbereich (Milchpreisstützungsverordnung, MSV)"
 short: "MSV"
 lang: "de"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/521/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-521-20140101-de-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/521/20150101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-521-20150101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Zulagen und die Datenerfassung im Milchbereich
 (Milchpreisstützungsverordnung, MSV)
-vom 25. Juni 2008 (Stand am 1. Januar 2014)
+vom 25. Juni 2008 (Stand am 1. Januar 2015)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 28 Absatz 2, 38 Absatz 2, 39 Absatz 2, 43 Absatz 1 und 177
@@ -167,49 +167,39 @@ in der Abrechnung über den Milchkauf separat auszuweisen und die Buchhaltung so
 
 3. Abschnitt:
 Aufzeichnung, Meldung und Aufbewahrung von Milchdaten
-Art. 7
+Art. 79
+Art. 8
 
-Meldung der Vertragsdaten
+Aufzeichnung und Meldung der Produktionsdaten
 
-Die Milchverwerter und Milchverwerterinnen, die Milch als Erstmilchkäufer von
-den Produzenten und Produzentinnen kaufen, müssen der Administrationsstelle
-melden:
-a.
+1 Die Milchverwerter und Milchverwerterinnen müssen die Milchmengen, die ihnen
 
+die Produzenten und Produzentinnen liefern, täglich aufzeichnen, getrennt nach
+Betrieb und Sömmerungsbetrieb.10
 6
 7
 8
+9
 
-bis zum 10. Juli die mit den Produzenten und Produzentinnen oder ihren Organisationen für die Periode vom 1. Mai bis zum 30. April des Folgejahres
-oder für das Kalenderjahr vereinbarten Mengen und die Laufzeit der abgeschlossenen Milchkaufverträge;
 Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
 (AS 2013 3993).
 Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
 (AS 2013 3993).
 Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
 (AS 2013 3993).
+Aufgehoben durch Ziff. I der V vom 29. Okt. 2014, mit Wirkung seit 1. Jan. 2015
+(AS 2014 4049).
 
 3
 
 916.350.2
-b.
-
-Art. 8
 
 Landwirtschaftliche Produktion
 
-bis zum 10. Tag des dem Vertragsbeginn folgenden Monats die im Laufe der
-Periode vereinbarten Änderungen und die neuen Milchkaufverträge.
-Aufzeichnung und Meldung der Produktionsdaten
-
-1 Die Milchverwerter und Milchverwerterinnen müssen die Milchmengen, die ihnen
-
-die Produzenten und Produzentinnen liefern, täglich aufzeichnen, getrennt nach
-Betrieb und Sömmerungsbetrieb.9
 2 Sie müssen der Administrationsstelle bis zum 10. Tag des folgenden Monats die
 
 pro Monat je Produzentin und Produzent gelieferte Menge, getrennt nach Betrieb
-und Sömmerungsbetrieb, melden.10
+und Sömmerungsbetrieb, melden.11
 3 Die Produktionsdaten von Sömmerungsbetrieben müssen der Administrationsstelle
 
 nach Ablauf der Sömmerungsperiode, spätestens aber bis zum 15. Dezember, gemeldet werden.
@@ -250,15 +240,24 @@ die Menge der hergestellten Produkte.
 3 Die Milchverwerter und Milchverwerterinnen müssen der Administrationsstelle
 
 monatlich bis zum 10. Tag des folgenden Monats melden, wie sie die Rohstoffe
-verwertet haben. Die Meldung muss sich nach der vorgegebenen Struktur der Administrationsstelle richten.11
+verwertet haben. Die Meldung muss sich nach der vorgegebenen Struktur der Administrationsstelle richten.12
 4 Die
 
 Verwertungsdaten von Sömmerungsbetrieben müssen der Administrationsstelle nach Ablauf der Sömmerungsperiode, spätestens aber bis zum 15. Dezember,
 gemeldet werden.
+Art. 10
 
-9
+Aufzeichnung und Meldung der Direktvermarktung
+
+1 Die Direktvermarkter und Direktvermarkterinnen müssen die Milchmenge, die sie
+
+für die Direktvermarktung verwenden, täglich in Kilogramm aufzeichnen und die
+Menge pro Monat und deren Verwertung bis zum 10. Tag des folgenden Monats der
+Administrationsstelle melden.
+
 10
 11
+12
 
 4
 
@@ -271,25 +270,16 @@ Fassung gemäss Ziff. I der V vom 27. Okt. 2010, in Kraft seit 1. Jan. 2011
 
 Milchpreisstützungsverordnung
 
-Art. 10
-
 916.350.2
 
-Aufzeichnung und Meldung der Direktvermarktung
-
-1 Die Direktvermarkter und Direktvermarkterinnen müssen die Milchmenge, die sie
-
-für die Direktvermarktung verwenden, täglich in Kilogramm aufzeichnen und die
-Menge pro Monat und deren Verwertung bis zum 10. Tag des folgenden Monats der
-Administrationsstelle melden.
 2 Sie können die Milchmenge und deren Verwertung halbjährlich, bis zum 10. Juli
 
 und bis zum 10. Januar, melden, wenn während eines Monats weniger als 600 kg
-vermarktet wurden.12
+vermarktet wurden.13
 3 Sömmerungsbetriebe mit Direktvermarktung müssen die Verwertungsdaten nach
 
-Artikel 9 sowie die als Vollmilch direkt verkaufte Milch melden.13
-Art. 1114
+Artikel 9 sowie die als Vollmilch direkt verkaufte Milch melden.14
+Art. 1115
 
 Aufbewahrung der Daten
 
@@ -299,17 +289,12 @@ Belege betreffend Zulagen mindestens fünf Jahre aufbewahren.
 4. Abschnitt: Administrationsstelle
 Art. 12
 
-Aufgaben der Administrationsstelle15
+Aufgaben der Administrationsstelle16
 
 1 Das BLW bezeichnet für die Verwaltung der Zulagen und der Meldung der Milch-
 
 daten eine verwaltungsexterne Stelle (Administrationsstelle). Die Administrationsstelle muss rechtlich, organisatorisch und finanziell von den einzelnen milchwirtschaftlichen Organisationen und Unternehmen unabhängig sein.
 2 Die Administrationsstelle hat namentlich folgende Aufgaben:
-
-12
-13
-14
-15
 
 a.
 
@@ -332,10 +317,20 @@ e.
 
 Sie erhebt weitere Produktions- und Verwertungsdaten.
 
-f.
+f.17
 
-Sie stellt dem BLW die Vertrags-, Produktions- und Verwertungsdaten zur
-Verfügung.
+Sie stellt dem BLW die Produktions- und Verwertungsdaten zur Verfügung.
+
+g.18 Sie verfügt Verwaltungsmassnahmen nach Artikel 169 Absatz 1 Buchstabe a
+oder h LwG, wenn Meldepflichtige nach den Artikeln 8–10 die Daten trotz
+Mahnung nicht melden.
+3 Die Administrationsstelle untersteht der Aufsicht des BLW.
+13
+14
+15
+16
+17
+18
 
 Fassung gemäss Ziff. I der V vom 27. Okt. 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 5883).
@@ -344,19 +339,17 @@ Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
 (AS 2013 3993).
 Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
 (AS 2013 3993).
+Fassung gemäss Ziff. I der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 4049).
+Eingefügt durch Ziff. I der V vom 6. Mai 2009 (AS 2009 2603). Fassung gemäss Ziff. I
+der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4049).
 
 5
 
 916.350.2
+Art. 13
 
 Landwirtschaftliche Produktion
-
-g.16 Sie verfügt Verwaltungsmassnahmen nach Artikel 169 Absatz 1 Buchstabe a
-oder h LwG, wenn Meldepflichtige nach den Artikeln 7–10 die Daten trotz
-Mahnung nicht melden.
-3 Die Administrationsstelle untersteht der Aufsicht des BLW.
-
-Art. 13
 
 Leistungsvereinbarung
 
@@ -366,7 +359,7 @@ rung fest. Umfang, Verfahren, Bedingungen und Abgeltung der verlangten Leistunge
 2 Die
 
 Leistungsvereinbarung wird nach dem Bundesgesetz vom 16. Dezember
-199417 über das öffentliche Beschaffungswesen vergeben.
+199419 über das öffentliche Beschaffungswesen vergeben.
 
 5. Abschnitt: Schlussbestimmungen
 Art. 14
@@ -378,8 +371,8 @@ Vollzug
 betraut ist.
 2 Es führt stichprobenweise Inspektionen durch, eröffnet bei Verdacht auf Wider-
 
-handlungen eine Untersuchung und verfügt Verwaltungsmassnahmen.18
-3 …19
+handlungen eine Untersuchung und verfügt Verwaltungsmassnahmen.20
+3 …21
 
 Art. 15
 
@@ -388,11 +381,11 @@ Aufhebung bisherigen Rechts
 Die folgenden Verordnungen werden aufgehoben:
 1.
 
-Verordnung vom 7. Dezember 199820 über Zulagen und Beihilfen im Milchbereich,
+Verordnung vom 7. Dezember 199822 über Zulagen und Beihilfen im Milchbereich,
 
 2.
 
-Verordnung des EVD vom 7. Dezember 199821 über die Höhe der Beihilfen
+Verordnung des EVD vom 7. Dezember 199823 über die Höhe der Beihilfen
 für Milchprodukte und Vorschriften für die Einfuhr von Vollmilchpulver.
 
 Art. 16
@@ -402,16 +395,14 @@ Inkrafttreten
 1 Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 1. Januar 2009 in Kraft.
 2 Die Artikel 7, 8 und 10 treten am 1. Mai 2009 in Kraft.
 
-16
-17
-18
 19
 20
 21
+22
+23
 
 6
 
-Eingefügt durch Ziff. I der V vom 6. Mai 2009, in Kraft seit 1. Juli 2009 (AS 2009 2603).
 SR 172.056.1
 Fassung gemäss Ziff. I der V vom 6. Mai 2009, in Kraft seit 1. Juli 2009 (AS 2009 2603).
 Eingefügt durch Ziff. I der V vom 25. Mai 2011 (AS 2011 2411). Aufgehoben durch Ziff.
@@ -424,7 +415,7 @@ I der V vom 23. Okt. 2013, mit Wirkung seit 1. Jan. 2014 (AS 2013 3993).
 
 Milchpreisstützungsverordnung
 
-Anhang22
+Anhang24
 (Art. 1 Abs. 4 und 2 Abs. 2)
 
 Umrechnungsfaktoren für die Zulagen für Milch,
@@ -469,7 +460,7 @@ Faktor
 1.003
 1.000
 
-22
+24
 
 Bereinigt gemäss Ziff. II der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014
 (AS 2013 3993).
