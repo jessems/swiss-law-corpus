@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "173.8"
 title: "Gesetz betreffend den Tarif der Kosten und Entschädigungen vor Gerichts- oder Verwaltungsbehörden"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/95410/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/95415/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18875"
 format: "pdf"
 ---
@@ -189,7 +189,8 @@ Il oscille entre un minimum et un maximum arrêtés eu égard aux principes de
 la couverture des frais et de l'équivalence des prestations.
 3
 Lorsque des circonstances particulières le justifient, l'autorité peut majorer
-ces limites jusqu'au double et jusqu'au quintuple en matière pénale.
+ces limites jusqu'au double et jusqu'au quintuple en matière pénale et en
+matière de droit public.2
 Art. 14
 Réduction ou renonciation
 1
@@ -216,53 +217,53 @@ Autres contestations civiles de nature pécuniaire
 1
 Pour les contestations civiles de nature pécuniaire, soumises à la procédure
 ordinaire ou simplifiée, et tranchées en première ou unique instance,
-l'émolument est calculé d'après le barème suivant:
+l'émolument est calculé d'après le barème suivant:2
 Pour une valeur litigieuse:
 l'émolument est fixé dans les limites:
 jusqu'à
 2'000 francs
 de
 180 à
-1'000 francs
+1'200 francs
 de
 2'001 à
 8'000 francs
 de
 650 à
-1'500 francs
+1'800 francs
 de
 8'001 à
 20'000 francs
 de
 900 à
-3'000 francs
+3'600 francs
 de
 20'001 à
 50'000 francs
 de
 1'800 à
-5'000 francs
+6'000 francs
 de
 50'001 à 100'000 francs
 de
 2'700 à
-8'000 francs
+9'600 francs
 de 100'001 à 200'000 francs
 de
 4'500 à
-15'000 francs
+18'000 francs
 de 200'001 à 500'000 francs
 de
 9'000 à
-35'000 francs
+42'000 francs
 de 500'001 à 1'000'000 francs
 de
 18'000 à
-50'000 francs
+60'000 francs
 au-dessus
 de 1'000'000 francs
 de
-27'000 à 100'000 francs
+27'000 à 120'000 francs
 2
 Les principes déterminant la valeur litigieuse à considérer pour le calcul des
 dépens (art. 28) s'appliquent par analogie.
@@ -276,7 +277,7 @@ d'un jugement à caractère final.
 Autres contestations non pécuniaires
 1
 Pour les contestations non pécuniaires soumises à la procédure ordinaire ou
-simplifiée, l'émolument est de 280 à 8'000 francs.
+simplifiée, l'émolument est de 280 à 9'600 francs.2
 2
 L'émolument prévu à l'alinéa 1 s'applique également aux procédures en
 modification du jugement de divorce, de séparation de corps, de contribution
@@ -285,17 +286,15 @@ d'entretien ou de dissolution du partenariat enregistré.
 Si, dans un procès en divorce, en séparation de corps ou en dissolution du
 partenariat enregistré, la contestation porte également sur la liquidation des
 rapports patrimoniaux, il est perçu, en sus, l'émolument prévu à l'article 16.
-Art. 18
-Autres procédures
-L'émolument est de 90 à 4'000 francs pour les autres procédures, en particulier
+Art. 18 2 Autres procédures
+L'émolument est de 90 à 4'800 francs pour les autres procédures, en particulier
 pour les affaires relevant de la protection de l'enfant et de l'adulte, les affaires
 non contentieuses, les causes soumises à une procédure sommaire, les
 procédures de recours limités au droit, de révision, d'interprétation et de
 rectification ainsi que pour les incidents de procédure.
-Art. 19
-Appel ou recours au Tribunal cantonal
+Art. 19 2 Appel ou recours au Tribunal cantonal
 L'émolument est calculé par référence au barème applicable en première
-instance compte tenu d'un coefficient de réduction de 60 pour cent.
+instance et peut tenir compte d'un coefficient de réduction de 60 pour cent.
 
 III. En matière pénale
 Art. 20
@@ -311,24 +310,23 @@ b) 40 à 500 francs pour la procédure devant le juge des mineurs;
 c) 90 à 1'000 francs pour la procédure devant le tribunal des mineurs;
 d) 90 à 500 Francs pour la procédure d'appel devant le tribunal des mineurs;
 e) 90 à 1'000 francs pour la procédure d'appel devant le Tribunal cantonal.
-Art. 22
-Autres procédures
+Art. 22 2 Autres procédures
 Pour les autres causes pénales, il est perçu un émolument de:
-a) 40 à 1'000 francs pour la procédure de conciliation devant le ministère
+a) 40 à 1'200 francs pour la procédure de conciliation devant le ministère
 public;
-b) 90 à 5'000 francs pour les autres procédures devant le ministère public;
-c) 90 à 2'000 francs pour la procédure devant le tribunal de district;
-d) 190 à 5'000 francs pour la procédure devant le tribunal d'arrondissement;
-e) 90 à 1'000 francs pour la procédure devant le tribunal des mesures de
+b) 90 à 6'000 francs pour les autres procédures devant le ministère public;
+c) 90 à 2'400 francs pour la procédure devant le tribunal de district;
+d) 190 à 6'000 francs pour la procédure devant le tribunal d'arrondissement;
+e) 90 à 1'200 francs pour la procédure devant le tribunal des mesures de
 contrainte;
-f) 380 à 5'000 francs pour la procédure d'appel ou de révision devant le
+f) 380 à 6'000 francs pour la procédure d'appel ou de révision devant le
 Tribunal cantonal;
-g) 90 à 2'000 francs pour la procédure de recours devant la chambre pénale
-du Tribunal cantonal ou un juge du Tribunal cantonal et jusqu'à 5'000
 
 173.8
--6francs en matière d'entraide judiciaire internationale;
-h) 90 à 1'000 francs pour la procédure devant le tribunal de l'application des
+-6g) 90 à 2'400 francs pour la procédure de recours devant la chambre pénale
+du Tribunal cantonal ou un juge du Tribunal cantonal et jusqu'à 6'000
+francs en matière d'entraide judiciaire internationale;
+h) 90 à 1'200 francs pour la procédure devant le tribunal de l'application des
 peines et mesures et dans les procédures d'autres affaires judiciaires
 pénales au sens de la loi d'application du code pénal suisse.
 
@@ -337,12 +335,12 @@ Art. 23
 Procédures devant les autorités administratives
 1
 Dans les affaires non pécuniaires, les autorités administratives perçoivent
-l'émolument suivant:
-a) communes, districts, organes de l'administration cantonale, corporations et
-établissements de droit public de 50 à 600 francs;
-b) départements de 50 à 800 francs;
-c) Conseil d'Etat et autorité cantonale de surveillance des avocats de 50 à
-1'000 francs.
+l'émolument suivant:1
+a) commune, districts, organes de l'Administration cantonale, corporations et
+établissements de droit public de 90 à 1000 francs;
+b) département de 90 à 1650 francs;
+c) Conseil d'Etat et autorité cantonale de surveillance des avocats de 90 à
+1800 francs.
 2
 Dans les affaires pécuniaires, l'émolument peut atteindre le triple de ces
 montants.
@@ -357,22 +355,24 @@ b) en conformité de l'article 16 pour les procédures ordinaires dans les
 affaires pécuniaires;
 c) entre un minimum de 280 francs et un maximum de 8'000 francs pour les
 procédures ordinaires dans les affaires non pécuniaires.
-Art. 25
-Procédures de recours
+Art. 25 2 Procédures de recours
 Dans les procédures de recours de droit administratif, il est perçu un
-émolument de 280 à 4'000 francs.
+émolument de 280 à 5'000 francs.
 Art. 26
 Assurances sociales
 1
 Sauf disposition contraire du droit fédéral, les procédures devant la cour des
-assurances sociales du Tribunal cantonal sont exemptées d'émolument.
-Toutefois, l'émolument prévu à l'article 25 est applicable lorsque la partie a
-agi témérairement ou à la légère.
+assurances sociales du Tribunal cantonal sont soumises à un émolument de
+280 à 5'000 francs.2
 2
 Le tribunal arbitral au sens de la loi fédérale sur l'assurance maladie perçoit
 un émolument de 470 à 20'000 francs.
 
 Chapitre 4: Dépens
+
+173.8
+-7-
+
 Section 1:
 
 Généralités
@@ -382,9 +382,7 @@ Honoraires du conseil juridique - critères de détermination
 1
 Les honoraires sont fixés entre un minimum et un maximum prévus par le
 présent chapitre, d'après la nature et l'importance de la cause, ses difficultés,
-
-173.8
--7l'ampleur du travail, le temps utilement consacré par le conseil juridique, et la
+l'ampleur du travail, le temps utilement consacré par le conseil juridique, et la
 situation financière de la partie.
 2
 Les honoraires sont, en règle générale, proportionnels à la valeur litigieuse.
@@ -436,20 +434,20 @@ en matière d'assistance judiciaire perçoit, en sus du remboursement de ses
 débours justifiés, des honoraires correspondant au 70 pour cent des honoraires
 prévus aux articles 31 à 40, mais au moins à une rémunération équitable telle
 que définie par la jurisprudence du Tribunal fédéral.
-2
-Est rémunéré au plein tarif par le département dont relèvent les finances:
+
+173.8
+-8Est rémunéré au plein tarif par le département dont relèvent les finances:
 a) le conseil juridique commis d'office au sens de l'article 132 alinéa 1 lettre a
 CPP (défense obligatoire);
 b) le conseil juridique commis d'office au sens de l'article 132 alinéa 1 lettre
 b CPP, lorsque le prévenu est au bénéfice d'une ordonnance de classement
-
-173.8
--8ou est acquitté.
+ou est acquitté.
+3
 La procédure d'indemnisation du conseil juridique commis d'office et de
 recouvrement des prestations versées sont réglementées par le code de
 procédure pénale suisse, le code de procédure civile suisse, la loi sur
 l'assistance judiciaire (LAJ) et son ordonnance.
-3
+2
 
 Section 2:
 
@@ -568,7 +566,9 @@ de 350'001 à 400'000 francs
 de
 19'400 à
 26'200 francs
-de 400'001 à 450'000 francs
+
+173.8
+-9de 400'001 à 450'000 francs
 de
 21'000 à
 28'300 francs
@@ -584,9 +584,7 @@ de 600'001 à 700'000 francs
 de
 26'700 à
 33'400 francs
-
-173.8
--9de 700'001 à 800'000 francs
+de 700'001 à 800'000 francs
 de
 28'900 à
 36'100 francs
@@ -645,15 +643,13 @@ suit:
 devant le tribunal de police
 de 250 à 650 francs
 devant la police, dans la procédure d'investigation
-(avocat de la première heure)
-de 250 à 1'600 francs
-devant le ministère public comme autorité
-de conciliation
-de 60 à 1'100 francs
-devant le ministère public pour les autres
 
 173.8
-- 10 procédures
+- 10 (avocat de la première heure)
+devant le ministère public comme autorité
+de conciliation
+devant le ministère public pour les autres
+procédures
 devant le tribunal des mesures de contrainte
 devant le tribunal de district
 devant le tribunal d'arrondissement
@@ -670,6 +666,8 @@ code pénal suisse
 
 Section 4:
 
+de 250 à 1'600 francs
+de 60 à 1'100 francs
 de 550 à 5'500 francs
 de 550 à 3'300 francs
 de 550 à 3'300 francs
@@ -706,7 +704,9 @@ Art. 39
 Procédures de recours
 Pour la procédure de recours de droit administratif, les honoraires sont fixés
 entre 1'100 et 11'000 francs.
-Art. 40
+
+173.8
+- 11 Art. 40
 Assurances sociales
 1
 Pour la procédure devant la cour des assurances sociales du Tribunal
@@ -716,9 +716,7 @@ maladie, les honoraires sont fixés entre 550 et 11'000 francs.
 Les honoraires fixés à l'article 32 s'appliquent aux procédures fondées sur
 l'article 52 de la loi fédérale sur la prévoyance professionnelle vieillesse,
 survivants et invalidité ainsi que sur l'article 52 de la loi fédérale sur
-
-173.8
-- 11 l'assurance-vieillesse et survivants.
+l'assurance-vieillesse et survivants.
 
 Chapitre 5: Dispositions diverses, transitoires et finales
 Art. 41
@@ -761,7 +759,9 @@ Art. 44
 Abrogation
 La loi fixant le tarif des frais et dépens devant les autorités judiciaires ou
 administratives du 14 mai 1998 est abrogée.
-Art. 45
+
+173.8
+- 12 Art. 45
 Modifications du droit en vigueur
 1. L'article 13a du règlement d'exécution de la loi concernant la protection
 des données à caractère personnel du 26 février 1986 est modifié comme il
@@ -771,9 +771,8 @@ La loi fixant le tarif des frais et dépens devant les autorités judiciaires ou
 administratives (LTar.) s'applique par analogie pour la délivrance d'extraits et
 d'attestations. Les principes de la couverture des frais et de la proportionnalité
 doivent être respectés.
-
-173.8
-- 12 Pour la procédure de première instance et de recours, l'article 23 alinéa 1
+2
+Pour la procédure de première instance et de recours, l'article 23 alinéa 1
 lettre a et alinéa 2 LTar. s'applique par analogie.
 2. Le troisième considérant de l'arrêté fixant la part des frais administratifs
 mis à la charge du débiteur dans le cadre de la procédure d'encaissement
@@ -817,10 +816,10 @@ administratives et sont réglés dans la loi fixant le tarif des frais et dépen
 devant les autorités judiciaires et administratives (LTar.) sont applicables.
 8. Le quatrième considérant de l'arrêté fixant les émoluments à percevoir en
 matière d'aide au logement du 23 février 1994 est modifié comme il suit:
-vu la loi fixant le tarif des frais et dépens devant les autorités judiciaires et
-administratives (LTar);
-2
 
+173.8
+- 13 vu la loi fixant le tarif des frais et dépens devant les autorités judiciaires et
+administratives (LTar);
 Art. 46
 Droit transitoire
 1
@@ -830,21 +829,43 @@ frais avant l'entrée en vigueur de la présente loi.
 Pour le surplus, la présente loi s'applique aux procédures pendantes lors de
 son entrée en vigueur, en tenant compte des avances faites sur la base de
 l'ancien droit.
-
-173.8
-- 13 Art. 47
+Art. 47
 Entrée en vigueur
 1
 La présente loi est soumise au référendum facultatif.
 2
-Le Conseil d'Etat fixe la date de son entrée en vigueur.1
+Le Conseil d'Etat fixe la date de son entrée en vigueur.
 Ainsi adopté en deuxième lecture en séance du Grand Conseil, à Sion, le 11
 février 2009.
 Le président du Grand Conseil: Paul-André Roux
 Le chef du Service parlementaire: Claude Bumann
+Intitulé et modifications
 
+Publication
+
+Loi fixant le tarif des frais et dépens devant
+les autorités judiciaires ou administratives
+du 11 février 2009
 1
+Modification du 12 mars 2014 (Décret
+BO No 15/2014; BO
+concernant la première phase de l'examen des
+No 41/2014
+tâches et des structures de l'Etat du 12 mars
+2014 (ETS 1), ch. 2)
+2
+Modification du 16 décembre 2014 (Décret
+BO No 4/2015; BO
+concernant l'application des dispositions sur le No 18/2015; BO No
+frein aux dépenses et à l'endettement dans le
+50/2015
+cadre du budget 2015, ch. 1)
 
 Powered by TCPDF (www.tcpdf.org)
 
-Entrée en vigueur le 1er janvier 2011
+Entrée en
+vigueur
+01.01.2011
+01.01.2015
+
+01.01.2015

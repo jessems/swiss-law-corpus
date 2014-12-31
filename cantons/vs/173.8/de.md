@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "173.8"
 title: "Gesetz betreffend den Tarif der Kosten und Entschädigungen vor Gerichts- oder Verwaltungsbehörden"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/95410/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/95415/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18875"
 format: "pdf"
 ---
@@ -217,7 +217,8 @@ Sie bewegt sich zwischen einem Minimum und einem Maximum, welche
 nach dem Kostendeckungs- und Äquivalenzprinzip festgesetzt werden.
 3
 Wenn es besondere Umstände rechtfertigen, kann die Behörde diese
-Grenzwerte verdoppeln oder im Strafbereich verfünffachen.
+Grenzwerte verdoppeln oder im Strafbereich und im öffentlich-rechtlichen
+Bereich verfünffachen.2
 Art. 14
 Herabsetzung oder Verzicht
 1
@@ -244,58 +245,57 @@ Andere geldwerte Streitigkeiten des Zivilrechts
 1
 Für geldwerte Streitigkeiten des Zivilrechts, die im ordentlichen oder
 vereinfachten Verfahren vor erster oder einziger Instanz entschieden werden,
-wird die Gebühr gemäss folgender Tabelle festgesetzt:
-Für den Streitwert
-wird die Gebühr wie folgt festgesetzt:
+wird die Gebühr gemäss folgender Tabelle festgesetzt:2
 
 173.8
--5in Franken
-
+-5Für den Streitwert
+wird die Gebühr wie folgt festgesetzt:
+in Franken
 in Franken
 bis
 2'000
 von
 180 bis
-1'000
+1'200
 von
 2'001 bis
 8'000
 von
 650 bis
-1'500
+1'800
 von
 8'001 bis
 20'000
 von
 900 bis
-3'000
+3'600
 von
 20'001 bis
 50'000
 von
 1'800 bis
-5'000
+6'000
 von
 50'001 bis 100'000
 von
 2'700 bis
-8'000
+9'600
 von 100'001 bis 200'000
 von
 4'500 bis
-15'000
+18'000
 von 200'001 bis 500'000
 von
 9'000 bis
-35'000
+42'000
 von 500'001 bis 1'000'000
 von
 18'000 bis
-50'000
+60'000
 mehr
 als 1'000'000
 von
-27'000 bis 100'000
+27'000 bis 120'000
 2
 Die Grundsätze für die Bestimmungen des Streitwertes (Art. 28) gelten
 analog.
@@ -307,7 +307,7 @@ Art. 17
 Andere nicht geldwerte Streitigkeiten
 1
 Für nicht geldwerte Streitigkeiten des ordentlichen oder vereinfachten
-Verfahrens belaufen sich die Gebühren auf 280 bis 8'000 Franken.
+Verfahrens belaufen sich die Gebühren auf 280 bis 9'600 Franken.2
 2
 .Die in Absatz 1 vorgesehene Gebühr ist auch anwendbar auf Verfahren zur
 Änderung eines Scheidungs-, Trennungs- oder Unterhaltsurteils oder der
@@ -317,18 +317,16 @@ Wenn sich in einem Scheidungs- oder Trennungsprozess oder einem Prozess
 auf Auflösung der eingetragenen Partnerschaft die Streitigkeit auch auf die
 güterrechtliche Auseinandersetzung bezieht, wird zudem die in Artikel 16
 vorgesehene Gebühr erhoben.
-Art. 18
-Andere Verfahren
-Für andere Verfahren wird eine Gebühr von 90 bis 4'000 Franken erhoben,
+Art. 18 2 Andere Verfahren
+Für andere Verfahren wird eine Gebühr von 90 bis 4'800 Franken erhoben,
 insbesondere bei Fällen des Schutzes der Kinder und Jugendlichen, bei nicht
-streitiger Gerichtsbarkeit, im summarischen Verfahren, auf das Rechts
-beschränkte Beschwerdeverfahren, im Revisions-, Erläuterungs- und
+streitiger Gerichtsbarkeit, im summarischen Verfahren, bei auf das Recht
+beschränkten Beschwerdeverfahren, im Revisions-, Erläuterungs- und
 Berichtigungsverfahren sowie bei Prozesseinreden.
-Art. 19
-Berufung und Beschwerde an das Kantonsgericht
+Art. 19 2 Berufung und Beschwerde an das Kantonsgericht
 Die Gebühr wird entsprechend der für Fälle erster Instanz geltenden Tabelle
-und in Berücksichtigung eines Reduktions-Koeffizienten von 60 Prozent
-festgelegt.
+festgelegt und kann einen Reduktions-Koeffizienten von 60 Prozent
+berücksichtigen.
 
 III. Im Strafrecht
 Art. 20
@@ -347,16 +345,15 @@ b) 40 bis 500 Franken für das Verfahren vor dem Jugendrichter;
 c) 90 bis 1000 Franken für das Verfahren vor dem Jugendgericht;
 d) 90 bis 500 Franken für das Berufungsverfahren vor dem Jugendgericht;
 e) 90 bis 1000 Franken für das Berufungsverfahren vor dem Kantonsgericht.
-Art. 22
-Andere Verfahren
+Art. 22 2 Andere Verfahren
 Für andere Verfahren wird eine Gebühr erhoben von:
-a) 40 bis 1000 Franken für das Versöhnungsverfahren vor dem Staatsanwalt;
-b) 90 bis 5000 Franken für die anderen Verfahren vor dem Staatsanwalt;
-c) 90 bis 2000 Franken für das Verfahren vor dem Bezirksgericht;
-d) 190 bis 5000 Franken für das Verfahren vor dem Kreisgericht;
+a) 40 bis 1'200 Franken für das Versöhnungsverfahren vor dem Staatsanwalt;
+b) 90 bis 6'000 Franken für die anderen Verfahren vor dem Staatsanwalt;
+c) 90 bis 2'400 Franken für das Verfahren vor dem Bezirksgericht;
+d) 190 bis 6'000 Franken für das Verfahren vor dem Kreisgericht;
 e) 90
 bis
-1000
+1'200
 Franken
 für
 das
@@ -364,13 +361,13 @@ Verfahren
 vor
 dem
 Zwangsmassnahmengericht;
-f) 380 bis 5000 Franken für das Berufungs- oder Revisionsverfahren vor dem
-Kantonsgericht;
-g) 90 bis 2000 Franken für das Beschwerdeverfahren vor der Strafkammer
-des Kantonsgerichtes oder einem Richter des Kantonsgerichts und bis
-5'000 Franken bei internationalen Rechtshilfegesuchen;
-h) 90 bis 1000 Franken für Verfahren vor dem Straf- und
-Massnahmenvollzugsrichter und in anderen Strafgerichtsverfahren im
+f) 380 bis 6'000 Franken für das Berufungs- oder Revisionsverfahren vor
+dem Kantonsgericht;
+g) 90 bis 2'400 Franken für das Beschwerdeverfahren vor der Strafkammer
+des Kantonsgerichts oder einem Richter des Kantonsgerichts und bis 6'000
+Franken bei internationalen Rechtshilfegesuchen;
+h) 90 bis 1'200 Franken für Verfahren vor dem Straf- und
+Massnahmen-vollzugsgericht und in anderen Strafgerichtsverfahren im
 Sinne des Einführungsgesetzes zum Schweizerischen Strafgesetzbuch.
 
 IV. Im öffentlichen Recht und Sozialversicherungsrecht
@@ -378,12 +375,12 @@ Art. 23
 Verfahren vor den Verwaltungsbehörden
 1
 Bei nicht geldwerten Fällen erheben die Verwaltungsbehörden folgende
-Gebühren:
+Gebühren:1
 a) Gemeinden, Bezirke, Organe der kantonalen Verwaltung, Körperschaften
-und öffentlich-rechtliche Anstalten 50 bis 600 Franken
-b) Departemente 50 bis 800 Franken
-c) Staatsrat und die kantonale Aufsichtsbehörde der Anwälte 50 bis 1000
-Franken
+und öffentlich-rechtliche Anstalten 90 bis 1'000 Franken;
+b) Departemente 90 bis 1'650 Franken;
+c) Staatsrat und kantonale Aufsichtsbehörde der Anwälte 90 bis 1'800
+Franken.
 2
 In geldwerten Fällen kann die Gebühr das Dreifache dieser Beträge
 erreichen.
@@ -399,17 +396,18 @@ c) zwischen einem Minimum von 280 Franken und einem Maximum von
 8'000 Franken für ordentliche Verfahren bei nicht geldwerten Fällen.
 
 173.8
--7Art. 25
+-72
+
+Art. 25
 Beschwerdeverfahren
 Für das Verfahren bei einer Verwaltungsgerichtsbeschwerde wird eine Gebühr
-von 280 bis 4'000 Franken erhoben.
+von 280 bis 5'000 Franken erhoben.
 Art. 26
 Sozialversicherungen
 1
-Unter Vorbehalt gegensätzlicher Bestimmungen des Bundesrechts sind die
-Verfahren vor der Sozialversicherungsabteilung des Kantonsgerichts
-gebührenfrei. Die in Artikel 25 vorgesehene Gebühr ist jedoch anwendbar,
-wenn die Partei rücksichtslos oder leichtfertig gehandelt hat.
+Unter Vorbehalt gegensätzlicher Bestimmungen des Bundesrechts wird für
+die Verfahren vor der Sozialversicherungsabteilung des Kantonsgerichts eine
+Gebühr von 280 bis 5'000 Franken erhoben.2
 2
 Das Schiedsgericht im Sinne des Bundesgesetzes über die
 Krankenversicherung erhebt eine Gebühr von 470 bis 20'000 Franken.
@@ -459,11 +457,10 @@ koordinieren waren, das Dossier des Beweisverfahrens einen ganz besonderen
 Umfang annahm, die Rechts- und Sachverhaltsfragen heikel waren, der
 Rechtsbeistand mehrere Parteien vertreten musste oder sein Klient mehreren
 Parteien gegenüberstand, kann die Behörde als Honorar einen höheren Betrag
+gewähren, als im Tarif vorgesehen ist.
 
 173.8
--8gewähren, als im Tarif vorgesehen ist.
-2
-Wenn ein offensichtliches Missverhältnis zwischen Streitwert und
+-8Wenn ein offensichtliches Missverhältnis zwischen Streitwert und
 Prozessinteresse der Parteien oder zwischen der Entschädigung gemäss
 vorliegendem Tarif und der effektiven Arbeit des Rechtsbeistands besteht,
 kann die Behörde das Honorar unter das erwähnte Minimum senken.
@@ -472,6 +469,8 @@ Im Falle des Prozessabstandes, des Beschwerderückzuges, des
 Säumnisurteils, des Vergleichs, des Nichteintretens und allgemein, wenn der
 Fall nicht durch ein Sachurteil endet, können die Honorare entsprechend
 gekürzt werden.
+2
+
 Art. 30
 Unentgeltlicher Rechtsbeistand
 1
@@ -524,10 +523,11 @@ bei einer Streitigkeit geldwerter Natur, das zu einem Endurteil führt,
 angewandt.
 Für den Streitwert
 wird die Gebühr wie folgt festgesetzt:
+in Franken
+in Franken
 
 173.8
--9in Franken
-von
+-9von
 von
 von
 von
@@ -553,7 +553,6 @@ von
 von
 über
 
-in Franken
 bis
 2'000
 von
@@ -686,10 +685,10 @@ Partnerschaft.
 Wenn sich in einem Scheidungs- oder Trennungsprozess oder im Verfahren
 auf Auflösung der eingetragenen Partnerschaft der Streit auch auf die
 vermögensrechtliche Auseinandersetzung bezieht, wird darüber hinaus ein
+proportionales Honorar festgesetzt.
 
 173.8
-- 10 proportionales Honorar festgesetzt.
-Art. 35
+- 10 Art. 35
 
 Berufung,
 Beschwerde,
@@ -757,9 +756,6 @@ vor dem Straf- und Massnahmenvollzugsrichter und 300 bis 2'200 Franken
 in den anderen Strafgerichtsverfahren im Sinne des
 EGStGB
 
-173.8
-- 11 -
-
 4. Abschnitt:
 
 Honorar des Rechtsbeistands im Bereich des
@@ -771,9 +767,12 @@ Verfahren vor den Verwaltungsbehörden
 1
 Die Parteien haben grundsätzlich keinen Anspruch auf Entschädigung für das
 Verfahren vor einer Verwaltungsbehörde, die in erster Instanz entscheidet.
-2
-Für das Verfahren bei einer Verwaltungsbeschwerde wird das Honorar
+
+173.8
+- 11 Für das Verfahren bei einer Verwaltungsbeschwerde wird das Honorar
 festgesetzt auf 550 bis 8'800 Franken.
+2
+
 Art. 38
 Verfahren durch Klageeinreichung
 Bei der Klage vor dem Kantonsgericht wird das Honorar festgesetzt wie folgt:
@@ -819,9 +818,7 @@ oder der Ausfällung des Entscheides geleistet wird.
 3
 Der nur von einer Partei aufgrund einer von ihr beantragten besonderen
 Prozesshandlung verlangte Vorschuss bildet Gegenstand einer speziellen
-
-173.8
-- 12 Verbuchung unmittelbar nach Abschluss der Prozesshandlung.
+Verbuchung unmittelbar nach Abschluss der Prozesshandlung.
 Art. 42
 Stempelgebühren
 1
@@ -831,7 +828,9 @@ der Behörde werden auf freiem Papier geschrieben.
 2
 Die Urteile, Entscheide, gerichtlichen Vergleiche, Klageabstand und
 Klageanerkennung, welche die Verpflichtung zur Zahlung einer Summe
-enthalten, sind vom Wertstempel befreit.
+
+173.8
+- 12 enthalten, sind vom Wertstempel befreit.
 3
 Die Sitzungen des Gemeinderichters oder einer Gerichtsbehörde sowie die
 Urteile der Gerichtsbehörden und die Entscheide der Kinder- und
@@ -873,9 +872,7 @@ vor Gerichts- und Verwaltungsbehörden (GTar);
 wird geändert wie folgt:
 Sie führt die Untersuchung durch, verhört die von ihr zuvor vereidigten
 Zeugen und setzt, wenn nötig nach Anordnung einer Expertise, die Höhe der
-
-173.8
-- 13 Schäden fest. Die Zeugen werden nach Massgabe des Gesetzes betreffend den
+Schäden fest. Die Zeugen werden nach Massgabe des Gesetzes betreffend den
 Tarif der Kosten und Entschädigungen vor Gerichts- und
 Verwaltungsbehörden (GTar) entschädigt.
 5. Der Artikel 1 Absatz 2 des Reglements über die Gebühren und
@@ -884,7 +881,9 @@ vom 29. April 2003 wird geändert wie folgt:
 In Fällen, die in diesem Reglement nicht vorgesehen sind, wird die Behörde
 sinngemäss vorgehen, wobei sie sich auf die Bestimmungen des Gesetzes
 betreffend den Tarif der Kosten und Entschädigungen vor Gerichts- und
-Verwaltungsbehörden (GTar) stützt;
+
+173.8
+- 13 Verwaltungsbehörden (GTar) stützt;
 6. Der Artikel 1 Absatz 2 des Beschlusses betreffend die beim Vollzug des
 Gesundheitsgesetzes anfallenden Kosten und Gebühren vom 2 März 1997
 wird geändert wie folgt:
@@ -924,14 +923,43 @@ Inkrafttreten
 1
 Das vorliegende Gesetz unterliegt dem fakultativen Referendum.
 2
-Der Staatsrat setzt das Datum des Inkrafttretens fest.1
+Der Staatsrat setzt das Datum des Inkrafttretens fest.
 So angenommen in zweiter Lesung im Grossen Rat in Sitten, den 11. Februar
 2009.
 Der Präsident des Grossen Rates: Paul-André Roux
 Der Chef des Parlamentsdienstes: Claude Bumann
 
+173.8
+- 14 Titel und Änderungen
+Gesetz betreffend den Tarif der Kosten und
+Entschädigungen vor Gerichts- oder
+Verwaltungsbehörden vom 11. Februar
+2009
 1
+Änderung vom 12. März 2014 (Dekret über
+die erste Phase der Prüfung der Aufgaben und
+Strukturen des Staates vom 12. März 2014
+(PAS 1), Ziff. 2)
+2
+Änderung vom 16. Dezember 2014 (Dekret
+über die Anwendung der Bestimmungen über
+die Ausgaben- und Schuldenbremse im
+Rahmen des Budgets 2015, Ziff. 1)
 
 Powered by TCPDF (www.tcpdf.org)
 
-Inkrafttreten am 1. Januar 2011
+Veröffentlichung
+
+Inkrafftreten
+01.01.2011
+
+Abl. Nr. 15/2014;
+Abl. Nr. 41/2014
+
+01.01.2015
+
+Abl. Nr. 4/2015;
+Abl. Nr. 18/2015;
+Abl. Nr. 50/2015
+
+01.01.2015
