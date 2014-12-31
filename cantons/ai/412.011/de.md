@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "412.011"
 title: "Standeskommissionsbeschluss zur Gymnasialverordnung"
 lang: "de"
-version: "2014-09-16"
-source: "https://www.lexfind.ch/tolv/3112/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/3116/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/970"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ zur Gymnasialverordnung
 vom 14. August 20061
 
 Die Standeskommission des Kantons Appenzell I.Rh.,
-gestützt auf Art. 3 Abs. 3 und 4, Art. 4 Abs. 3, 12 Abs. 1 und 15 Abs. 1 der Gymnasialverordnung vom 30. November 1998 (GymV),2
+gestützt auf Art. 3 Abs. 3 und 4, Art. 4 Abs. 3, Art. 12 Abs. 1 und Art. 15 Abs. 1 der
+Gymnasialverordnung vom 30. November 1998 (GymV),2
 beschliesst:
 
 I. Stellenpläne
@@ -180,7 +181,7 @@ V. Übergangsbestimmung und Inkrafttreten
 Art. 18
 Dieser Beschluss tritt nach Annahme durch die Standeskommission in Kraft.
 
-Gesetzessammlung Appenzell I. Rh. – März 2014
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
 
 412.011
 
@@ -189,8 +190,8 @@ Gesetzessammlung Appenzell I. Rh. – März 2014
 Anhang
 Für die im Standeskommissionsbeschluss festgelegten Einreihungen ist die nachstehende Einstufungstabelle massgebend:
 
-Gehaltsskala 2014
-Beschluss der Standeskommission vom 25. März 2014
+Gehaltsskala 2015
+Beschluss der Standeskommission vom 13. Januar 2015
 Kl.
 
 1
