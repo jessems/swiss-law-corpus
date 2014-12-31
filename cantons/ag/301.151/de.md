@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "301.151"
 title: "Verordnung über die Gebühren in den Bereichen Gesundheit, Soziales und Zivilschutz"
 lang: "de"
-version: "2014-09-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/301.151/versions/2003/show_as_json"
+version: "2015-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/301.151/versions/2058/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/195"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Gebühren in den Bereichen Gesundheit, Soziales und Zivilschutz \*
 
-Vom 10.06.1991 (Stand 01.09.2014)
+Vom 10.06.1991 (Stand 01.01.2015)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -193,6 +193,8 @@ beschliesst:
 ###### § 8 \* Lebensmittel; chemische Untersuchungen; Inspektionen; Ausfuhrbescheinigungen \*
 
 <sup>1</sup> Die Gebühren für die Lebensmittelkontrolle, für amtliche chemische, mikrobielle, enzymatische, immunologische, sensorische und mikroskopische Untersuchungen sowie für Inspektionen richten sich nach dem Gebührentarif für die amtlichen Laboratorien der Lebensmittelkontrolle der Schweiz vom 10./11. September 1998, welcher beim Amt für Verbraucherschutz oder bei der Staatskanzlei eingesehen werden kann. \*
+
+<sup>1<sup>bis</sup></sup> Für die Ausfertigung der Verfügung bei Beanstandungen im Bereich der Lebensmittelkontrolle wird eine Kanzleigebühr von Fr. 30.– erhoben. \*
 
 <sup>2</sup> Die nach Aufwand zu bemessende Gebühr für besondere Dienstleistungen und Kontrollen im Sinne von Art. 45 Abs. 2 lit. d des Lebensmittelgesetzes (LMG) vom 9. Oktober 1992[^5] beziehungsweise von Art. 75 Abs. 3 der Lebensmittel- und Gebrauchsgegenständeverordnung (LGV) vom 23. November 2005[^6] richtet sich nach den geltenden kantonalen Lohnverrechnungsansätzen. Sie kann, sofern die Untersuchung im öffentlichen Interesse liegt, angemessen herabgesetzt oder erlassen werden. \*
 
@@ -444,6 +446,7 @@ Bd. 13 S. 514
 | 25.06.2014 | 01.09.2014 | § 3 Abs. 3 | geändert | 2014/4-07 |
 | 25.06.2014 | 01.09.2014 | § 3a Abs. 1, lit. h) | eingefügt | 2014/4-07 |
 | 25.06.2014 | 01.09.2014 | § 3a Abs. 1, lit. i) | eingefügt | 2014/4-07 |
+| 17.12.2014 | 01.01.2015 | § 8 Abs. 1<sup>bis</sup> | eingefügt | 2014/6-22 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -515,6 +518,7 @@ Bd. 13 S. 514
 | § 8 | 20.11.1996 | 01.01.1997 | totalrevidiert | 1996 S. 381 |
 | § 8 | 04.07.2007 | 01.09.2007 | Titel geändert | 2007 S. 129 |
 | § 8 Abs. 1 | 23.11.2005 | 01.01.2006 | geändert | 2005 S. 747 |
+| § 8 Abs. 1<sup>bis</sup> | 17.12.2014 | 01.01.2015 | eingefügt | 2014/6-22 |
 | § 8 Abs. 2 | 04.07.2007 | 01.09.2007 | geändert | 2007 S. 129 |
 | § 8 Abs. 3 | 04.07.2007 | 01.09.2007 | eingefügt | 2007 S. 129 |
 | § 9 | 23.11.2005 | 01.01.2006 | totalrevidiert | 2005 S. 723 |
