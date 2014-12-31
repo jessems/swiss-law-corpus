@@ -3,13 +3,13 @@ jurisdiction: "SZ"
 number: "172.219"
 title: "Verordnung über den Wechsel der zeitlichen Bemessung bei natürlichen Personen"
 lang: "de"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/85788/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/85790/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17444"
 format: "pdf-layout"
 ---
 
-# Verordnung über den Wechsel der zeitlichen Bemessung bei natürlichen Personen (Übergangsverordnung; ÜbeV)[^1]
+# Verordnung über den Wechsel der zeitlichen Bemessung bei natürlichen Personen (Übergangsverordnung, ÜbeV)[^1]
 
 (Vom 19. Dezember 2000)
 
