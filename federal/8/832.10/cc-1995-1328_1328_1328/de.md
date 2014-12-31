@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/1328_1328_1328"
 title: "Bundesgesetz vom 18. März 1994 über die Krankenversicherung (KVG)"
 short: "KVG"
 lang: "de"
-version: "2014-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1328_1328_1328/20140301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1328_1328_1328-20140301-de-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1328_1328_1328/20150101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1328_1328_1328-20150101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 832.10
 
 (KVG)
-vom 18. März 1994 (Stand am 1. März 2014)
+vom 18. März 1994 (Stand am 1. Januar 2015)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 34bis der Bundesverfassung1,2
@@ -139,9 +139,9 @@ SR 192.12
 Fassung gemäss Anhang Ziff. II 11 des Gaststaatgesetzes vom 22. Juni 2007, in Kraft seit
 1. Jan. 2008 (AS 2007 6637; BBl 2006 8017).
 
-832.10
+Krankenversicherung. BG
 
-Bundesgesetz
+832.10
 
 a.13 in der Schweiz tätig sind oder dort ihren gewöhnlichen Aufenthalt (Art. 13
 Abs. 2 ATSG14) haben;
@@ -273,9 +273,9 @@ Fassung gemäss Ziff. I 8 des BG vom 14. Dez. 2001 betreffend die Bestimmungen �
 die Personenfreizügigkeit im Abk. zur Änd. des Übereink. zur Errichtung der EFTA,
 in Kraft seit 1. Juni 2002 (AS 2002 685; BBl 2001 4963).
 
-832.10
+Krankenversicherung. BG
 
-Bundesgesetz
+832.10
 
 2 Mit den Informationen nach Absatz 1 gelten auch die in einem Mitgliedstaat der
 
@@ -399,9 +399,9 @@ Eingefügt durch Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Okt. 2000
 SR 832.20
 SR 832.20
 
-832.10
+Krankenversicherung. BG
 
-Bundesgesetz
+832.10
 
 losenversicherung die Pflicht nach Absatz 1 nicht erfüllt, so kann der Versicherer die
 gleichen Forderungen ihnen gegenüber geltend machen.
@@ -527,11 +527,11 @@ Eingefügt durch Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Jan. 2001
 Eingefügt durch Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Jan. 2001
 (AS 2000 2305; BBl 1999 793).
 
-832.10
-
-Bundesgesetz
+Krankenversicherung. BG
 
 Art. 14
+
+832.10
 
 Rückversicherung
 
@@ -659,9 +659,9 @@ SR 831.10
 Eingefügt durch Anhang Ziff. 110 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
 in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069 Art. 1 Bst. b; BBl 2001 4202).
 
-832.10
+Krankenversicherung. BG
 
-Bundesgesetz
+832.10
 
 3. Abschnitt: Förderung der Gesundheit
 Art. 19
@@ -802,11 +802,11 @@ Heute: nach Art. 61 Abs. 5.
 Fassung gemäss Ziff. I des BG vom 21. Dez. 2007 (Spitalfinanzierung), in Kraft seit
 1. Jan. 2009 (AS 2008 2049; BBl 2004 5551).
 
-832.10
-
-Bundesgesetz
+Krankenversicherung. BG
 
 Art. 22
+
+832.10
 
 Kontrolle der Verwaltungskosten
 
@@ -907,7 +907,7 @@ Allgemeine Leistungen bei Krankheit
 tungen, die der Diagnose oder Behandlung einer Krankheit und ihrer Folgen dienen.
 2 Diese Leistungen umfassen:
 
-a.64 die Untersuchungen und Behandlungen, die ambulant, stationär oder in einem Pflegeheim sowie die Pflegeleistungen, die in einem Spital durchgeführt werden von:
+a.64 die Untersuchungen und Behandlungen, die ambulant, stationär oder in einem Pflegeheim, sowie die Pflegeleistungen, die in einem Spital durchgeführt werden von:
 1. Ärzten oder Ärztinnen,
 2. Chiropraktoren oder Chiropraktorinnen,
 3. Personen, die auf Anordnung oder im Auftrag eines Arztes oder einer
@@ -944,9 +944,9 @@ Fassung gemäss Ziff. I des BG vom 21. Dez. 2007 (Spitalfinanzierung), in Kraft 
 Aufgehoben durch Ziff. I des BG vom 21. Dez. 2007 (Spitalfinanzierung), mit Wirkung
 seit 1. Jan. 2009 (AS 2008 2049; BBl 2004 5551).
 
-832.10
+Krankenversicherung. BG
 
-Bundesgesetz
+832.10
 
 fbis.67 den Aufenthalt bei Entbindung in einem Geburtshaus (Art. 29);
 g.
@@ -1076,11 +1076,11 @@ Fassung gemäss Ziff. II des BG vom 23. März 2001, in Kraft seit 1. Okt. 2002
 (AS 2002 2989; BBl 1998 3005 5376).
 SR 311.0
 
-832.10
-
-Bundesgesetz
+Krankenversicherung. BG
 
 Art. 31
+
+832.10
 
 Zahnärztliche Behandlungen
 
@@ -1224,9 +1224,9 @@ Heilbäder;
 Fassung gemäss Ziff. I des BG vom 21. Dez. 2007 (Spitalfinanzierung), in Kraft seit
 1. Jan. 2009 (AS 2008 2049; BBl 2004 5551).
 
-832.10
+Krankenversicherung. BG
 
-Bundesgesetz
+832.10
 
 m.80 Transport- und Rettungsunternehmen;
 n.81 Einrichtungen, die der ambulanten Krankenpflege durch Ärzte und Ärztinnen dienen.
@@ -1371,7 +1371,7 @@ Eingefügt durch Ziff. I des BG vom 21. Dez. 2007 (Spitalfinanzierung), in Kraft
 Fassung gemäss Ziff. I des BG vom 21. Dez. 2007 (Spitalfinanzierung), in Kraft seit
 1. Jan. 2009 (AS 2008 2049; BBl 2004 5551).
 
-Bundesgesetz
+Krankenversicherung. BG
 
 832.10
 
@@ -1490,9 +1490,9 @@ BBl 1991 II 185 910, 1994 V 921, 1999 4523).
 
 22
 
-832.10
+Krankenversicherung. BG
 
-Bundesgesetz
+832.10
 
 das Spital die auf Kanton und Versicherer entfallenden Anteile je gesondert aus. Der
 Bundesrat regelt die Einzelheiten.102
@@ -1570,8 +1570,7 @@ auf den benötigten Zeitaufwand abstellen (Zeittarif);
 
 b.
 
-für die einzelnen Leistungen Taxpunkte festlegen und den Taxpunktwert
-bestimmen (Einzelleistungstarif);
+für die einzelnen Leistungen Taxpunkte festlegen und den Taxpunktwert bestimmen (Einzelleistungstarif);
 
 c.
 
@@ -1618,11 +1617,11 @@ Koordination mit den Tarifordnungen der anderen Sozialversicherungen.
 Eingefügt durch Ziff. I des BG vom 23. Dez. 2011, in Kraft seit 1. Jan. 2013
 (AS 2012 4085; BBl 2011 7385 7393).
 
-832.10
-
-Bundesgesetz
+Krankenversicherung. BG
 
 Art. 44
+
+832.10
 
 Tarifschutz
 
@@ -1746,9 +1745,9 @@ Fassung gemäss Ziff. I des BG vom 21. Dez. 2007 (Spitalfinanzierung), in Kraft 
 
 26
 
-832.10
+Krankenversicherung. BG
 
-Bundesgesetz
+832.10
 
 2 Die Tarifpartner setzen gemeinsam mit den Kantonen eine Organisation ein, die für
 
@@ -1850,8 +1849,7 @@ a.
 
 erlässt das Departement:
 1. eine Liste der Analysen mit Tarif,
-2. eine Liste der in der Rezeptur verwendeten Präparate, Wirk- und Hilfsstoffe mit Tarif; dieser umfasst auch die Leistungen des Apothekers
-oder der Apothekerin,
+2. eine Liste der in der Rezeptur verwendeten Präparate, Wirk- und Hilfsstoffe mit Tarif; dieser umfasst auch die Leistungen des Apothekers oder der Apothekerin,
 3. Bestimmungen über die Leistungspflicht und den Umfang der Vergütung bei Mitteln und Gegenständen, die der Untersuchung oder Behandlung dienen;
 
 Fassung gemäss Ziff. I 3 des BG vom 13. Juni 2008 über die Neuordnung der Pflegefinanzierung, in Kraft seit 1. Jan. 2011 (AS 2009 3517 6847 Ziff. I; BBl 2005 2033).
@@ -1860,11 +1858,11 @@ Fassung gemäss Ziff. I 3 des BG vom 13. Juni 2008 über die Neuordnung der Pfle
 
 28
 
-832.10
-
-Bundesgesetz
+Krankenversicherung. BG
 
 b.
+
+832.10
 
 erstellt das Bundesamt eine Liste der pharmazeutischen Spezialitäten und
 konfektionierten Arzneimittel mit Preisen (Spezialitätenliste). Diese hat auch
@@ -1992,11 +1990,11 @@ c.
 die Kantonsregierung bezüglich der von ihr genehmigten Tarifverträge nach
 Artikel 46 Absatz 4.
 
-832.10
-
-Bundesgesetz
+Krankenversicherung. BG
 
 Art. 55a122
+
+832.10
 
 Einschränkung der Zulassung zur Tätigkeit
 zulasten der Krankenversicherung
@@ -2127,9 +2125,9 @@ Eingefügt durch Ziff. I des BG vom 23. Dez. 2011, in Kraft seit 1. Jan. 2013
 (AS 2012 4087; BBl 2011 2519 2529). Siehe auch die UeB dieser Änd. am Schluss dieses
 Textes.
 
-832.10
+Krankenversicherung. BG
 
-Bundesgesetz
+832.10
 
 nicht einigen, so entscheidet in Abweichung von Artikel 58 Absatz 1 ATSG124 das
 Schiedsgericht nach Artikel 89.125
@@ -2272,9 +2270,9 @@ welchen Fällen zusätzlich eine Konzernrechnung zu erstellen ist.128
 Fassung gemäss Ziff. I des BG vom 8. Okt. 2004 (Gesamtstrategie und Risikoausgleich),
 in Kraft seit 1. Jan. 2005 (AS 2005 1071; BBl 2004 4259).
 
-832.10
+Krankenversicherung. BG
 
-Bundesgesetz
+832.10
 
 5 Der Geschäftsbericht ist nach den Vorschriften des Obligationenrechts129 über die
 
@@ -2393,11 +2391,11 @@ in Kraft seit 1. Juni 2002 (AS 2002 685; BBl 2001 4963).
 
 36
 
-832.10
-
-Bundesgesetz
+Krankenversicherung. BG
 
 Art. 63
+
+832.10
 
 Entschädigungen an Dritte
 
@@ -2527,9 +2525,9 @@ Fassung gemäss Ziff. I des BG vom 19. März 2010, in Kraft seit 1. Jan. 2012
 (AS 2011 3523; BBl 2009 6617 6631).
 Siehe auch die UeB Änd. 19.3.2010 am Schluss dieses Textes.
 
-832.10
+Krankenversicherung. BG
 
-Bundesgesetz
+832.10
 
 5 Der Versicherer bewahrt die Verlustscheine und die gleichwertigen Rechtstitel bis
 
@@ -2645,11 +2643,11 @@ Fassung gemäss Ziff. I 8 des BG vom 14. Dez. 2001 betreffend die Bestimmungen �
 die Personenfreizügigkeit im Abk. zur Änd. des Übereink. zur Errichtung der EFTA,
 in Kraft seit 1. Juni 2002 (AS 2002 685; BBl 2001 4963).
 
-832.10
-
-Bundesgesetz
+Krankenversicherung. BG
 
 c.
+
+832.10
 
 den Bezügern und Bezügerinnen einer Leistung der schweizerischen Arbeitslosenversicherung sowie deren Familienangehörigen.
 
@@ -2790,9 +2788,9 @@ Fassung gemäss Anhang Ziff. 11 des BG vom 6. Okt. 2000 über den Allgemeinen Te
 des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371;
 BBl 1991 II 185 910, 1994 V 921, 1999 4523).
 
-832.10
+Krankenversicherung. BG
 
-Bundesgesetz
+832.10
 
 2 Der neue Versicherer kann Vorbehalte des bisherigen Versicherers bis zum Ablauf
 
@@ -2909,11 +2907,11 @@ BBl 1991 II 185 910, 1994 V 921, 1999 4523).
 
 44
 
-832.10
-
-Bundesgesetz
+Krankenversicherung. BG
 
 Art. 75
+
+832.10
 
 Finanzierungsverfahren und Rechnungsablage
 
@@ -3044,9 +3042,9 @@ Aufgehoben durch Anhang Ziff. 11 des BG vom 6. Okt. 2000 über den Allgemeinen T
 des Sozialversicherungsrechts, mit Wirkung seit 1. Jan. 2003 (AS 2002 3371;
 BBl 1991 II 185 910, 1994 V 921, 1999 4523).
 
-832.10
+Krankenversicherung. BG
 
-Bundesgesetz
+832.10
 
 Art. 81180
 Art. 82181
@@ -3197,7 +3195,7 @@ Eingefügt durch Anhang Ziff. 11 des BG vom 23 Juni 2006 (Neue AHVVersichertennu
 SR 642.11
 SR 431.01
 
-Bundesgesetz
+Krankenversicherung. BG
 
 832.10
 
@@ -3214,8 +3212,7 @@ der inneren Sicherheit (BWIS) erfüllt sind;
 h.
 
 im Einzelfall und auf schriftlich begründetes Gesuch hin:
-1. Sozialhilfebehörden, wenn die Daten für die Festsetzung, Änderung
-oder Rückforderung von Leistungen beziehungsweise für die Verhinderung ungerechtfertigter Bezüge erforderlich sind,
+1. Sozialhilfebehörden, wenn die Daten für die Festsetzung, Änderung oder Rückforderung von Leistungen beziehungsweise für die Verhinderung ungerechtfertigter Bezüge erforderlich sind,
 2. Zivilgerichten, wenn die Daten für die Beurteilung eines familien- oder
 erbrechtlichen Streitfalles erforderlich sind,
 3. Strafgerichten und Strafuntersuchungsbehörden, wenn die Daten für die
@@ -3328,11 +3325,11 @@ des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (AS 2002 3371;
 BBl 1991 II 185 910, 1994 V 921, 1999 4523).
 SR 830.1
 
-832.10
-
-Bundesgesetz
+Krankenversicherung. BG
 
 Art. 86212
+
+832.10
 
 Beschwerde (Art. 56 ATSG213)
 
@@ -3463,11 +3460,11 @@ Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG 
 Eingefügt durch Anhang Ziff. II 8 des Heilmittelgesetzes vom 15. Dez. 2000, in Kraft seit
 1. Jan. 2002 (AS 2001 2790; BBl 1999 3453).
 
-832.10
-
-Bundesgesetz
+Krankenversicherung. BG
 
 Art. 93
+
+832.10
 
 Übertretungen
 
@@ -3619,9 +3616,9 @@ Gemeinschaft zu- und abwandern; in der jeweils gültigen Fassung des Freizügigk
 Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG – SR 171.10).
 SR 0.632.31
 
-832.10
+Krankenversicherung. BG
 
-Bundesgesetz
+832.10
 
 hang K sowie die Verordnungen Nr. 1408/71 und Nr. 574/72 in ihrer angepassten Fassung.
 2 Soweit Bestimmungen dieses Gesetzes den Ausdruck «Mitgliedstaaten der Euro-
@@ -3734,9 +3731,9 @@ Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3427; BBl 2007 6121).
 
 56
 
-832.10
+Krankenversicherung. BG
 
-Bundesgesetz
+832.10
 
 2 Bestimmungen der Krankenkassen über Leistungen bei Krankenpflege, die über
 
@@ -3811,43 +3808,181 @@ Versicherern Daten zu den Versicherten nach Absatz 1 verlangen.
 
 Art. 106255
 
-3. Kapitel: Referendum und Inkrafttreten
-Art. 107
-1 Dieses Gesetz untersteht dem fakultativen Referendum.
-2 Der Bundesrat bestimmt das Inkrafttreten. Er kann die Fristen in den Artikeln 98
+Prämienkorrektur durch einen Ausgleich unter den Versicherten
 
-Absatz 1, 99 Absatz 1 und 100 verkürzen.
-Datum des Inkrafttretens: 1. Januar 1996256
-Art. 11–14, 18, 61 Abs. 4, 76 Abs. 4, 97–104 und 107 Abs. 2: 1. Juni 1995257
+1 Versicherte, die ihren Wohnsitz in einem Kanton haben, in dem die Kosten im
+
+Verhältnis zu den Prämien zwischen dem 1. Januar 1996 und dem 31. Dezember
+2013 im Vergleich zu den Kosten im Verhältnis zu den Prämien in der Schweiz
+überdurchschnittlich waren (zu wenig bezahlte Prämien), müssen einen Prämienzuschlag bezahlen. Der Prämienzuschlag ist für jede im betreffenden Kanton versicherte Person gleich hoch. Die Versicherer erheben den Prämienzuschlag.
+2 Versicherte, die ihren Wohnsitz in einem Kanton haben, in dem die Kosten im
+
+Verhältnis zu den Prämien zwischen dem 1. Januar 1996 und dem 31. Dezember
+2013 im Vergleich zu den Kosten im Verhältnis zu den Prämien in der Schweiz
+unterdurchschnittlich waren (zu viel bezahlte Prämien), haben Anspruch auf einen
+Prämienabschlag. Der Prämienabschlag ist für jede im betreffenden Kanton versicherte Person gleich hoch. Die Versicherer gewähren den Prämienabschlag.
+3 Der jährliche Prämienzuschlag entspricht höchstens dem jährlichen Betrag, auf den
+
+die versicherte Person aufgrund der Verteilung der folgenden Lenkungsabgaben
+Anspruch hat:
 
 252
 
-253
-254
-255
-256
-257
+Eingefügt durch Ziff. I des BG vom 24. März 2000 (AS 2000 2305; BBl 1999 793).
+Aufgehoben durch Ziff. I 3 des BG vom 13. Juni 2008 über die Neuordnung der Pflegefinanzierung, mit Wirkung seit 1. Jan. 2011 (AS 2009 3517 6847 Ziff. I; BBl 2005 2033).
+253 Aufgehoben durch Ziff. I des BG vom 21. Dez. 2007 (Risikoausgleich), mit Wirkung seit
+1. Jan. 2012 (AS 2009 4755 4757; BBl 2004 5551).
+254 Eingefügt durch Ziff. I des BG vom 16. Dez. 2005, in Kraft seit 1. Jan. 2007
+(AS 2006 4823; BBl 2002 6845).
+255 Fassung gemäss Ziff. I des BG vom 21. März 2014 (Prämienkorrektur), in Kraft vom
+1. Jan. 2015 bis zum 31. Dez. 2017 (AS 2014 2463; BBl 2012 1923).
 
 58
 
-Eingefügt durch Ziff. I des BG vom 24. März 2000 (AS 2000 2305; BBl 1999 793).
-Aufgehoben durch Ziff. I 3 des BG vom 13. Juni 2008 über die Neuordnung der Pflegefinanzierung, mit Wirkung seit 1. Jan. 2011 (AS 2009 3517 6847 Ziff. I; BBl 2005 2033).
-Aufgehoben durch Ziff. I des BG vom 21. Dez. 2007 (Risikoausgleich), mit Wirkung seit
-1. Jan. 2012 (AS 2009 4755 4757; BBl 2004 5551).
-Eingefügt durch Ziff. I des BG vom 16. Dez. 2005, in Kraft seit 1. Jan. 2007
-(AS 2006 4823; BBl 2002 6845).
-Aufgehoben durch Ziff. II 43 des BG vom 20. März 2008 zur formellen Bereinigung des
-Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3427; BBl 2007 6121).
-Art. 1 der V vom 12. April 1995 über die Inkraftsetzung und Einführung des BG vom
-18. März 1994 über die Krankenversicherung (AS 1995 1367).
-Art. 1 der V vom 12. April 1995 über die Inkraftsetzung und Einführung des BG vom
-18. März 1994 über die Krankenversicherung (AS 1995 1367).
-
-Bundesgesetz
+Krankenversicherung. BG
 
 832.10
 
-Schlussbestimmungen der Änderung vom 24. März 2000258
+a.
+
+CO2-Abgabe nach dem CO2-Gesetz vom 23. Dezember 2011256;
+
+b.
+
+Abgabe auf flüchtigen organischen Verbindungen nach dem Umweltschutzgesetz vom 7. Oktober 1983257.
+
+4 Die Summe der Prämienzuschläge, welche die Versicherten eines Kantons bezah-
+
+len müssen, entspricht höchstens den zu wenig bezahlten Prämien nach Absatz 1.
+5 Der jährliche Prämienabschlag, auf den die Versicherten eines Kantons Anspruch
+
+haben, wird entsprechend einem prozentualen Anteil der zu viel bezahlten Prämien
+nach Absatz 2 festgelegt. Der Anteil ist für alle betroffenen Kantone gleich.
+6 Die
+
+Summe der Prämienabschläge, die allen Versicherten gesamthaft gewährt
+werden, beträgt maximal 266 Millionen Franken.
+
+7 Jeder Versicherer verwendet die von ihm erhobenen Prämienzuschläge für die
+
+Abschläge bei den Prämien seiner Versicherten. Verbleibende Differenzen zwischen
+den von den einzelnen Versicherern erhobenen Zuschlägen und den von ihnen
+gewährten Abschlägen werden jährlich unter den Versicherern vollständig ausgeglichen.
+Art. 106a258
+
+Beiträge zur Prämienkorrektur durch die Versicherer und den Bund
+
+1 Die Versicherer und der Bund bezahlen einen Beitrag in einen Fonds zugunsten der
+
+Versicherten, in deren Wohnsitzkanton zu viel Prämien bezahlt wurden.
+2 Die Versicherer leisten in den Fonds einen einmaligen Betrag von 33 Franken pro
+
+versicherte Person am Ende des zweiten Jahres nach Inkrafttreten der Änderung vom
+21. März 2014 dieses Gesetzes.
+3 Die
+
+Versicherer finanzieren ihre Beiträge über einen Einmalzuschlag auf den
+Prämien. Sie können ihre Beiträge auch aus den Reserven finanzieren, falls diese
+übermässig sind.
+
+4 Die Versicherer unterbreiten die Einmalzuschläge auf den Prämien dem Bundes-
+
+amt zur Genehmigung und informieren die Versicherten transparent darüber.
+5 Der Bund leistet einen einmaligen Sonderbeitrag von 266 Millionen Franken.
+6 Er entrichtet jeweils einen Drittel des Sonderbeitrages nach Absatz 5 im Januar der
+
+ersten drei Jahre nach Inkrafttreten der Änderung vom 21. März 2014 dieses Gesetzes an den Fonds.
+Art. 106b259
+
+Verteilung des Beitrags der Versicherer und des Bundes
+
+1 Der Gesamtbetrag des Fonds wird jeweils im Februar an die Versicherer verteilt,
+
+und zwar entsprechend der Zahl der Versicherten in den Kantonen, in denen nach
+Artikel 106 Absatz 2 zu viel Prämien bezahlt wurden. Die Verteilung erfolgt so, dass
+256
+257
+258
+
+SR 641.71
+SR 814.01
+Eingefügt durch Ziff. I des BG vom 21. März 2014 (Prämienkorrektur), in Kraft vom
+1. Jan. 2015 bis zum 31. Dez. 2017 (AS 2014 2463; BBl 2012 1923).
+259 Eingefügt durch Ziff. I des BG vom 21. März 2014 (Prämienkorrektur), in Kraft vom
+1. Jan. 2015 bis zum 31. Dez. 2017 (AS 2014 2463; BBl 2012 1923).
+
+59
+
+832.10
+
+Kranken- und Unfallversicherung
+
+alle Versicherten in allen Kantonen denselben Prozentsatz der zu viel bezahlten
+Prämien zurückerhalten.
+2 Die Versicherer verteilen mittels einer ausgewiesenen Prämienrückerstattung den
+
+Betrag, der durch den Fonds an sie verteilt wurde, an die Versicherten in denjenigen
+Kantonen, in denen nach Artikel 106 Absatz 2 zu viel Prämien bezahlt wurden. Die
+Verteilung erfolgt so, dass alle Versicherten in denjenigen Kantonen, in denen zu
+viel Prämien bezahlt wurden, denselben prozentualen Anteil an den zu viel bezahlten
+Prämien zurückerhalten.
+3 Der Fonds wird durch die gemeinsame Einrichtung (Art. 18) verwaltet. Die ge-
+
+meinsame Einrichtung erstattet dem Bundesamt nach Erfüllung dieser Aufgabe
+einen umfassenden Bericht.
+Art. 106c260
+
+Umsetzung der Prämienkorrektur
+
+1 Der Bundesrat regelt die Einzelheiten der Umsetzung der Prämienkorrektur, insbe-
+
+sondere die Modalitäten:
+a.
+
+der Berechnung und der Erhebung des Prämienzuschlags nach Artikel 106;
+
+b.
+
+der Berechnung und der Gewährung des Prämienabschlags nach Artikel 106;
+
+c.
+
+der Prämienrückerstattung nach Artikel 106b;
+
+d.
+
+des Ausgleichs unter den Versicherern nach Artikel 106.
+
+2 Der Bundesrat kann einen Betrag pro versicherte Person und Jahr festlegen, der
+
+von den zu wenig bezahlten Prämien abgezogen wird, um den Zufallsschwankungen
+bei der Prämienfestlegung Rechnung zu tragen.
+3 Das Bundesamt legt in einer Verordnung den jährlichen Prämienzuschlag nach
+
+Artikel 106 und den jährlichen Prämienabschlag nach Artikel 106 sowie die Prämienrückerstattung nach Artikel 106b fest.
+
+3. Kapitel: Referendum und Inkrafttreten
+Art. 107
+1 Dieses Gesetz untersteht dem fakultativen Referendum.
+
+260
+
+60
+
+Eingefügt durch Ziff. I des BG vom 21. März 2014 (Prämienkorrektur), in Kraft vom
+1. Jan. 2015 bis zum 31. Dez. 2017 (AS 2014 2463; BBl 2012 1923).
+
+Krankenversicherung. BG
+
+832.10
+
+2 Der Bundesrat bestimmt das Inkrafttreten. Er kann die Fristen in den Artikeln 98
+
+Absatz 1, 99 Absatz 1 und 100 verkürzen.
+Datum des Inkrafttretens: 1. Januar 1996261
+Art. 11–14, 18, 61 Abs. 4, 76 Abs. 4, 97–104 und 107 Abs. 2: 1. Juni 1995262
+
+Schlussbestimmungen der Änderung vom 24. März 2000263
 1 Soweit die in den Artikeln 7 Absatz 7, 62 Absatz 2bis und 64 Absatz 8 erwähnten
 
 Verträge, Vereinbarungen oder statutarischen Ansprüche von der vorliegenden
@@ -3858,47 +3993,40 @@ bestimmungen zu Artikel 65. Ist der Erlass der definitiven Regelung zu Artikel 6
 nicht fristgerecht möglich, so kann die Kantonsregierung eine provisorische Regelung treffen.
 
 Übergangsbestimmung der Änderung vom 8. Oktober 2004
-(Pflegetarife)259
-Schlussbestimmungen zur Änderung vom 18. März 2005260
+(Pflegetarife)264
+Schlussbestimmungen zur Änderung vom 18. März 2005265
 (Prämienverbilligung)
 Das in Artikel 65 Absatz 1bis festgesetzte System der Prämienverbilligung für Kinder und junge Erwachsene in Ausbildung wird innert einem Jahr nach Inkrafttreten
 dieser Änderung durch die Kantone umgesetzt.
 
 Übergangsbestimmungen der Änderung vom 20. Dezember 2006
-(Pflegetarife)261
-1 Bis zum Inkrafttreten einer neuen Regelung für die Kostenübernahme der Leitun-
+(Pflegetarife)266
 
-gen der Krankenpflege zu Hause, ambulant oder im Pflegeheim dürfen in Abweichung von Artikel 25 Absatz 2 Buchstabe a262 die auf Grund von Artikel 104a263
-vom Departement festgesetzten Rahmentarife nicht überschritten werden. Vorbehalten sind dabei diejenigen Tarife und Tarifverträge, die am 1. Januar 2004 bereits die
-Rahmentarife überschritten haben. Sie werden auf der am 1. Januar 2004 geltenden
-Höhe begrenzt. Vorbehalten bleiben die vom Departement vorgenommenen Anpassungen an die Teuerungsentwicklung gemäss dem Landesindex der Konsumentenpreise.
-2 Die Tarife werden erstmals per 1. Januar 2007 und danach jährlich der Teuerung
-
-angepasst.
-
-258
-259
-260
 261
 262
 263
+264
+265
+266
 
+Art. 1 der V vom 12. April 1995 über die Inkraftsetzung und Einführung des BG vom
+18. März 1994 über die Krankenversicherung (AS 1995 1367).
+Art. 1 der V vom 12. April 1995 über die Inkraftsetzung und Einführung des BG vom
+18. März 1994 über die Krankenversicherung (AS 1995 1367).
 AS 2000 2305; BBl 1999 793
 AS 2004 4375; BBl 2004 4259. Aufgehoben durch Ziff. I des BG vom 20. Dez. 2006
 (Pflegetarife) (AS 2006 5767; BBl 2006 7555 7563).
 AS 2005 3587; BBl 2004 4327
-AS 2006 5767; BBl 2006 7555 7563
-Dieser Bst. hat heute eine neue Fassung.
-Dieser Art. ist heute aufgehoben.
+AS 2006 5767; BBl 2006 7555 7563. In Kraft bis zum 31. Dez. 2008.
 
-59
+61
 
 832.10
 
 Kranken- und Unfallversicherung
 
 Übergangsbestimmungen zur Änderung vom 21. Dezember 2007
-(Spitalfinanzierung)264
+(Spitalfinanzierung)267
 1 Die Einführung der leistungsbezogenen Pauschalen nach Artikel 49 Absatz 1 sowie
 
 die Anwendung der Finanzierungsregelung nach Artikel 49a mit Einschluss der
@@ -3930,30 +4058,30 @@ Erwachsene unterschreitet, können ihren Vergütungsanteil zwischen 45 und 55 Pr
 6 Die Umsetzung der Regelung nach Artikel 41 Absatz 1bis erfolgt ebenfalls im Einführungszeitpunkt nach Absatz 1.
 
 Übergangsbestimmungen zur Änderung vom 21. Dezember 2007
-(Risikoausgleich)265
+(Risikoausgleich)268
 1. Weiterführung des bisherigen Risikoausgleichs
 Bis zum Inkrafttreten der Änderung vom 21. Dezember 2007 (Risikoausgleich) gilt
-der bisherige Risikoausgleich nach Artikel 105266.
+der bisherige Risikoausgleich nach Artikel 105269.
 2. Neuer Risikoausgleich
 1 Versicherer, die unter ihren Versicherten weniger Frauen, ältere Personen und
 
 Personen mit einem erhöhten Krankheitsrisiko haben als der Durchschnitt aller
 Versicherer, müssen der gemeinsamen Einrichtung (Art. 18) zugunsten von Versicherern mit überdurchschnittlich vielen Frauen, älteren Personen und Personen mit
-264
-265
-266
+einem erhöhten Krankheitsrisiko Abgaben entrichten, welche die durchschnittlichen
+267
+268
+269
 
-60
+62
 
 AS 2008 2049; BBl 2004 5551
 AS 2009 4755; BBl 2004 5551
 AS 1995 1328
 
-Bundesgesetz
+Krankenversicherung. BG
 
 832.10
 
-einem erhöhten Krankheitsrisiko Abgaben entrichten, welche die durchschnittlichen
 Risikounterschiede zwischen den massgebenden Risikogruppen in vollem Umfang
 ausgleichen.
 2 Als Kriterium für das erhöhte Krankheitsrisiko ist der Aufenthalt in einem Spital
@@ -3995,18 +4123,18 @@ die Frist, nach deren Ablauf die gemeinsame Einrichtung eine Neuberechnung des R
 rung vom 21. Dezember 2007 (Risikoausgleich) befristet.
 
 Übergangsbestimmungen zur Änderung vom 13. Juni 2008
-(Pflegefinanzierung)267
+(Pflegefinanzierung)270
 1 Die Beiträge an die Pflegeleistungen gemäss Artikel 25a Absatz 1 sind erstmals so
 
 festzulegen, dass sie der Summe der Vergütungen für die im dem Inkrafttreten
 vorangehenden Jahr ambulant und im Pflegeheim erbrachten Pflegeleistungen entsprechen. Kann diese Regelung im ersten Jahr nach Inkrafttreten dieser Gesetzesänderung nicht eingehalten werden, so nimmt der Bundesrat in den nachfolgenden
 Jahren die erforderlichen Anpassungen vor.
 
-267
+270
 
 AS 2009 3517 6487 Ziff. I; BBl 2005 2033
 
-61
+63
 
 832.10
 
@@ -4017,8 +4145,8 @@ Kranken- und Unfallversicherung
 bei Inkrafttreten dieser Änderung geltenden Tarife und Tarifverträge sind
 innert drei Jahren an die vom Bundesrat festgesetzten Beiträge an die Pflegeleistungen anzugleichen. Die Kantonsregierungen regeln die Angleichung.
 
-Übergangsbestimmung zur Änderung vom 12. Juni 2009268
-Übergangsbestimmungen zur Änderung vom 19. März 2010269
+Übergangsbestimmung zur Änderung vom 12. Juni 2009271
+Übergangsbestimmungen zur Änderung vom 19. März 2010272
 1 Der Versicherer vergütet die Leistungen an die versicherte Person (tiers garant), an
 den Leistungserbringer (tiers payant) oder an den Kanton, wenn der Kanton folgende
 Kosten übernimmt:
@@ -4046,26 +4174,26 @@ das System der Prämienverbilligung nach Artikel 65 Absatz 1 ein. Solange die
 Prämienverbilligung direkt an die versicherte Person ausgerichtet wird, übernimmt
 der Kanton anstatt 85 Prozent 87 Prozent der Forderungen nach Artikel 64a Absatz 4.
 
-Übergangsbestimmung zur Änderung vom 23. Dezember 2011270
+Übergangsbestimmung zur Änderung vom 23. Dezember 2011273
 Für die Leistungserbringer nach Artikel 35 Absatz 2 Buchstabe a legt der Bundesrat
 die Methode zur Kontrolle der Wirtschaftlichkeit nach Artikel 56 Absatz 6 fest,
 wenn Versicherer und Leistungserbringer sich nicht innert 12 Monaten nach Inkrafttreten der vorliegenden Änderung vertraglich auf eine Methode geeinigt haben.
 
-268
-269
-270
+271
+272
+273
 
-62
+64
 
 AS 2009 5265; BBl 2009 3413 3423. In Kraft bis 31. Dez. 2011.
 AS 2011 3523; BBl 2009 6617 6631
 AS 2012 4087; BBl 2011 2519 2529
 
-Bundesgesetz
+Krankenversicherung. BG
 
 832.10
 
-Übergangsbestimmungen zur Änderung vom 21. Juni 2013271
+Übergangsbestimmungen zur Änderung vom 21. Juni 2013274
 (Vorübergehende Wiedereinführung der bedarfsabhängigen
 Zulassung)
 1 Kein Bedürfnisnachweis ist erforderlich für Ärztinnen und Ärzte, die vor Inkraft-
@@ -4075,15 +4203,14 @@ eigener Praxis zulasten der obligatorischen Krankenpflegeversicherung tätig war
 2 Ärztinnen und Ärzte, die vor Inkrafttreten der Änderung vom 21. Juni 2013 ihre
 
 Tätigkeit in einer Einrichtung nach Artikel 36a oder im ambulanten Bereich eines
-Spitals nach Artikel 39 ausgeübt haben, müssen den Bedürfnisnachweis nicht
-erbringen, wenn sie ihre Tätigkeit in der gleichen Einrichtung oder im ambulanten
+Spitals nach Artikel 39 ausgeübt haben, müssen den Bedürfnisnachweis nicht erbringen, wenn sie ihre Tätigkeit in der gleichen Einrichtung oder im ambulanten
 Bereich des gleichen Spitals weiter ausüben.
 
-271
+274
 
 AS 2013 2065; BBl 2012 9439. In Kraft bis 30. Juni 2016.
 
-63
+65
 
 832.10
 
@@ -4092,16 +4219,17 @@ Kranken- und Unfallversicherung
 Anhang
 
 Aufhebung und Änderung von Bundesgesetzen
-1. Das Bundesgesetz vom 13. Juni 1911272 über die
+
+1. Das Bundesgesetz vom 13. Juni 1911275 über die
 Krankenversicherung wird aufgehoben.
 2.‒6.
-…273
+…276
 
-272
+275
 
 [BS 8 281; AS 1959 858, 1964 965, 1968 64, 1971 1465 II Art. 6 Ziff. 2,
 1977 2249 Ziff. I 611, 1978 1836 Anhang Ziff. 4, 1982 196 1676 Anhang Ziff. 1 2184
 Art. 114, 1990 1091, 1991 362 Ziff. II 412, 1992 288 Anhang Ziff. 37, 1995 511]
-273 Die Änderungen können unter AS 1995 1328 konsultiert werden.
+276 Die Änderungen können unter AS 1995 1328 konsultiert werden.
 
-64
+66
