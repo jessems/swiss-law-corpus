@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/685"
 title: "Ordinanza del 26 novembre 2003 sull'organizzazione dell'esercito (OOE)"
 short: "OOE"
 lang: "it"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/685/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-685-20140101-it-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/685/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-685-20150101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
