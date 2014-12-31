@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "811.1"
 title: "Steuergesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/80975/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/80984/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16389"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 811.1
 
 Steuergesetz
-vom 9. April 1998 (Stand 1. Januar 2013)
+vom 9. April 1998 (Stand 1. Januar 2015)
 
 Der Grosse Rat des Kantons St.Gallen
 hat von der Botschaft der Regierung vom 13. Mai 19971 sowie von der Nachtragsbotschaft vom 24. Juni 19972 und von der 2. Nachtragsbotschaft vom 16. Dezember
@@ -337,6 +337,10 @@ nicht gemeinsam besteuerter Eltern werden jenem Elternteil zugerechnet, dem der
 Kinderabzug nach Art. 48 Abs. 1 Bst. a dieses Gesetzes zusteht.
 3
 
+Selbständig besteuert werden:
+a) Minderjährige, die nicht unter elterlicher Sorge stehen;
+4
+
 6
 
 6
@@ -344,11 +348,7 @@ Kinderabzug nach Art. 48 Abs. 1 Bst. a dieses Gesetzes zusteht.
 BG über die Harmonisierung der direkten Steuern der Kantone und Gemeinden vom 14. Dezember 1990, SR 642.14.
 
 811.1
-Selbständig besteuert werden:
-a) Minderjährige, die nicht unter elterlicher Sorge stehen;
 b) Kinder für Einkommen aus Erwerbstätigkeit und für Grundstückgewinne.
-4
-
 Art. 21*
 
 Personengemeinschafen
@@ -549,6 +549,7 @@ Als echte Mitarbeiterbeteiligungen gelten:
 a) Aktien, Genussscheine, Partizipationsscheine, Genossenschaftsanteile oder
 Beteiligungen anderer Art, welche die Arbeitgeberin, deren Muttergesellschaft
 oder eine andere Konzerngesellschaft den Mitarbeitern abgibt;
+b) Optionen auf den Erwerb von Beteiligungen nach Bst. a dieser Bestimmung.
 2
 
 9
@@ -558,7 +559,6 @@ oder eine andere Konzerngesellschaft den Mitarbeitern abgibt;
 BG über die von der Schweiz als Gaststaat gewährten Vorrechte, Immunitäten und Erleichterungen sowie finanziellen Beiträge vom 22. Juni 2007, SR 192.12.
 
 811.1
-b) Optionen auf den Erwerb von Beteiligungen nach Bst. a dieser Bestimmung.
 Als unechte Mitarbeiterbeteiligungen gelten Anwartschaften auf blosse Bargeldabfindungen.
 3
 
@@ -596,14 +596,14 @@ c) Selbständige Erwerbstätigkeit
 Steuerbar sind alle Einkünfte aus einem Handels-, Industrie-, Gewerbe-, Landund Forstwirtschaftsbetrieb, aus einem freien Beruf sowie aus jeder anderen selbständigen Erwerbstätigkeit.
 1
 
-11
-
-811.1
 Zu den Einkünften aus selbständiger Erwerbstätigkeit zählen auch alle Kapitalgewinne aus Veräusserung, Verwertung oder buchmässiger Aufwertung von Geschäftsvermögen. Der Veräusserung gleichgestellt ist die Überführung von Geschäftsvermögen in das Privatvermögen oder in ausländische Betriebe oder
 Betriebsstätten. Als Geschäftsvermögen gelten alle Vermögenswerte, die ganz oder
 vorwiegend der selbständigen Erwerbstätigkeit dienen. Gleiches gilt für Beteiligungen von wenigstens 20 Prozent am Grund- oder Stammkapital einer Kapitalgesellschaft oder Genossenschaft, wenn der Eigentümer sie im Zeitpunkt des Erwerbs zum Geschäftsvermögen erklärt.
 2
 
+11
+
+811.1
 Führt der Steuerpflichtige eine ordnungsgemässe Buchhaltung, gilt Art. 82 dieses
 Gesetzes sachgemäss.
 3
@@ -633,14 +633,14 @@ kann in diesem Fall entsprechende, als Gewinn versteuerte stille Reserven gelten
 machen.
 2
 
-12
-
-811.1
 Die Besteuerung der stillen Reserven kann, solange die Steuerpflicht im Kanton
 besteht, unterbleiben, wenn eine Personenunternehmung als Folge der Umstrukturierung ganz oder teilweise in eine Holding- oder Domizilgesellschaft überführt
 wird.
 3
 
+12
+
+811.1
 Art. 32bis*
 
 2.2 Weitere Tatbestände
@@ -672,19 +672,23 @@ Vorsorge dienend gilt die Auszahlung der Versicherungsleistung ab dem
 vollendeten 60. Altersjahr des Versicherten aufgrund eines wenigstens fünfjährigen Vertragsverhältnisses, das vor Ablauf des 66. Altersjahres eingegangen wurde;
 b) Einkünfte aus der Veräusserung oder Rückzahlung von Obligationen mit
 überwiegender Einmalverzinsung (globalverzinsliche Obligationen, DiskontObligationen), die dem Inhaber anfallen;
-1
-
-13
-
-811.1
-c)
-
-Dividenden, Gewinnanteile, Liquidationsüberschüsse und geldwerte Vorteile
+c) Dividenden, Gewinnanteile, Liquidationsüberschüsse und geldwerte Vorteile
 aus Beteiligungen aller Art, soweit sie keine Rückzahlung von Grund- oder
 Stammkapital sowie von Einlagen, Aufgeldern und Zuschüssen, die von den
 Inhabern der Beteiligungsrechte nach dem 31. Dezember 1996 geleistet worden sind, darstellen. Ein bei der Rückgabe von Beteiligungsrechten im Sinn
 von Art. 4a des Bundesgesetzes vom 13. Oktober 1965 über die Verrechnungssteuer10 an die Kapitalgesellschaft oder Genossenschaft erzielter Vermögensertrag gilt in dem Jahr als realisiert, in welchem die Verrechnungssteuerforderung entsteht (Art. 12 Abs. 1 und 1bis des Bundesgesetzes vom 13. Oktober
 1965 über die Verrechnungssteuer 11);
+1
+
+10
+11
+
+SR 642.21.
+SR 642.21.
+
+13
+
+811.1
 d) Einkünfte aus Vermietung, Verpachtung, Nutzniessung oder sonstiger Nutzung beweglicher Sachen oder nutzbarer Rechte;
 e) Einkünfte aus Anteilen an kollektiven Kapitalanlagen, soweit die Gesamterträge die Erträge aus direktem Grundbesitz übersteigen;
 f) Einkünfte aus immateriellen Gütern.
@@ -715,15 +719,6 @@ Beteiligung übersteigt. Dies gilt sinngemäss auch, wenn mehrere Beteiligte die
 Übertragung gemeinsam vornehmen.
 1
 
-10
-11
-
-14
-
-SR 642.21.
-SR 642.21.
-
-811.1
 Mitwirkung nach Abs. 1 Bst. a dieser Bestimmung liegt vor, wenn der Verkäufer
 weiss oder wissen muss, dass der Gesellschaft zur Finanzierung des Kaufpreises
 Mittel entnommen und nicht wieder zugeführt werden.
@@ -740,10 +735,13 @@ b) der Mietwert von Grundstücken, soweit sie dem Steuerpflichtigen aufgrund
 von Eigentum oder aufgrund eines unentgeltlichen Nutzungsrechts für den
 Eigengebrauch zur Verfügung stehen;
 c) Einkünfte aus Baurechtsverträgen;
-d) Einkünfte aus der Ausbeutung von Kies, Sand und anderen Bestandteilen des
-Bodens.
 1
 
+14
+
+811.1
+d) Einkünfte aus der Ausbeutung von Kies, Sand und anderen Bestandteilen des
+Bodens.
 Der Mietwert nach Abs. 1 Bst. b dieser Bestimmung entspricht dem mittleren
 Preis, zu dem Grundstücke gleicher oder ähnlicher Grösse, Lage und Beschaffenheit in der betreffenden Gegend vermietet werden. Er ist auch dann voll steuerbar,
 wenn das Grundstück zu einem tieferen Mietzins an eine nahe stehende Person
@@ -778,16 +776,13 @@ a) alle andern Einkünfte, die an die Stelle des Einkommens aus Erwerbstätigkei
 treten;
 b) einmalige oder wiederkehrende Zahlungen bei Tod sowie für bleibende körperliche oder gesundheitliche Nachteile;
 c) Entschädigungen für die Aufgabe oder Nichtausübung einer Tätigkeit;
-1
-
-15
-
-811.1
 d) Entschädigungen für die Nichtausübung eines Rechtes;
 e) Einkünfte aus Lotterien und lotterieähnlichen Veranstaltungen, ausgenommen
 die Gewinne in Spielbanken gemäss Art. 37 lit. k dieses Gesetzes;
 f) Unterhaltsbeiträge, die ein Steuerpflichtiger bei Scheidung, gerichtlicher oder
 tatsächlicher Trennung für sich erhält, sowie Unterhaltsbeiträge, die ein Elternteil für die unter seiner elterlichen Sorge stehenden Kinder erhält.
+1
+
 Art. 37*
 
 h) Steuerfreie Einkünfe
@@ -795,20 +790,35 @@ h) Steuerfreie Einkünfe
 Steuerfrei sind:
 a) der Vermögensanfall infolge Erbschaft, Vermächtnis, Schenkung oder güterrechtlicher Auseinandersetzung;
 b) die Kapitalgewinne aus der Veräusserung von beweglichem Privatvermögen;
-c) der Vermögensanfall aus rückkaufsfähiger privater Kapitalversicherung, ausgenommen aus Freizügigkeitspolicen und Freizügigkeitskonten. Art. 33 Abs. 1
-Bst. a dieses Gesetzes bleibt vorbehalten;
-d) die Kapitalzahlungen, die bei Stellenwechsel vom Arbeitgeber oder von Einrichtungen der beruflichen Vorsorge ausgerichtet werden, wenn sie der Empfänger innert Jahresfrist zum Einkauf in eine Einrichtung der beruflichen Vorsorge verwendet;
-e) die Unterstützungen aus öffentlichen oder privaten Mitteln;
-f) die Leistungen in Erfüllung familienrechtlicher Verpflichtungen, ausgenommen die Unterhaltsbeiträge nach Art. 36 Bst. f dieses Gesetzes;
-g) der Sold für Militär- und Zivilschutzdienst;
-h) die Zahlung von Genugtuungssummen;
-i) die Einkünfte aufgrund der Bundesgesetzgebung über Ergänzungsleistungen
-zur Alters-, Hinterlassenen- und Invalidenversicherung;
-k) die bei Glücksspielen in Spielbanken gemäss Bundesgesetz über Glücksspiele
-und Spielbanken erzielten Gewinne;
-l) der Sold der Milizfeuerwehrleute bis zum Betrag von Fr. 5000.– für Dienstleistungen im Zusammenhang mit der Erfüllung der Kernaufgaben der Feuerwehr, wie Übungen, Pikettdienste, Kurse, Inspektionen und Ernstfalleinsätze
-zur Rettung, Brandbekämpfung, allgemeine Schadenwehr, Elementarschadenbewältigung. Ausgenommen sind Pauschalzulagen für Kader sowie Funktionszulagen und Entschädigungen für administrative Arbeiten und für Dienstleistungen, welche die Feuerwehr freiwillig erbringt.
 1
+
+15
+
+811.1
+c)
+d)
+
+e)
+f)
+g)
+h)
+i)
+k)
+l)
+
+der Vermögensanfall aus rückkaufsfähiger privater Kapitalversicherung, ausgenommen aus Freizügigkeitspolicen und Freizügigkeitskonten. Art. 33 Abs. 1
+Bst. a dieses Gesetzes bleibt vorbehalten;
+die Kapitalzahlungen, die bei Stellenwechsel vom Arbeitgeber oder von Einrichtungen der beruflichen Vorsorge ausgerichtet werden, wenn sie der Empfänger innert Jahresfrist zum Einkauf in eine Einrichtung der beruflichen Vorsorge verwendet;
+die Unterstützungen aus öffentlichen oder privaten Mitteln;
+die Leistungen in Erfüllung familienrechtlicher Verpflichtungen, ausgenommen die Unterhaltsbeiträge nach Art. 36 Bst. f dieses Gesetzes;
+der Sold für Militär- und Zivilschutzdienst;
+die Zahlung von Genugtuungssummen;
+die Einkünfte aufgrund der Bundesgesetzgebung über Ergänzungsleistungen
+zur Alters-, Hinterlassenen- und Invalidenversicherung;
+die bei Glücksspielen in Spielbanken gemäss Bundesgesetz über Glücksspiele
+und Spielbanken erzielten Gewinne;
+der Sold der Milizfeuerwehrleute bis zum Betrag von Fr. 5000.– für Dienstleistungen im Zusammenhang mit der Erfüllung der Kernaufgaben der Feuerwehr, wie Übungen, Pikettdienste, Kurse, Inspektionen und Ernstfalleinsätze
+zur Rettung, Brandbekämpfung, allgemeine Schadenwehr, Elementarschadenbewältigung. Ausgenommen sind Pauschalzulagen für Kader sowie Funktionszulagen und Entschädigungen für administrative Arbeiten und für Dienstleistungen, welche die Feuerwehr freiwillig erbringt.
 
 Art. 38
 
@@ -818,9 +828,6 @@ a) Grundsatz
 Zur Ermittlung des Reineinkommens werden von den gesamten steuerbaren Einkünften die Aufwendungen und die allgemeinen Abzüge gemäss Art. 39 bis 46 dieses Gesetzes abgezogen.
 1
 
-16
-
-811.1
 Das Reineinkommen entspricht wenigstens dem Aufwand der davon lebenden
 Personen, wenn nicht der Steuerpflichtige nachweist, dass der Aufwand aus steuerfreien Einkünften oder aus Vermögen bestritten wurde.
 2
@@ -837,6 +844,9 @@ c) die übrigen für die Ausübung des Berufes erforderlichen Kosten;
 d) die mit dem Beruf zusammenhängenden Weiterbildungs- und Umschulungskosten.
 1
 
+16
+
+811.1
 Für die Berufskosten nach Abs. 1 lit. a bis c dieser Bestimmung legt die Regierung
 Pauschalansätze fest; dem Steuerpflichtigen steht im Falle von Abs. 1 lit. a und c
 dieser Bestimmung der Nachweis höherer Kosten offen.
@@ -870,20 +880,20 @@ Art. 41
 
 Geschäftsmässig begründet sind:
 a) Abschreibungen, soweit sie einem angemessenen Ausgleich der in der Steuerperiode eingetretenen endgültigen Wertverminderung entsprechen;
-1
-
-17
-
-811.1
 b) Wertberichtigungen, soweit sie einem angemessenen Ausgleich der in der
 Steuerperiode eingetretenen vorübergehenden Wertverminderung entsprechen;
 c) Rückstellungen, soweit sie zum Ausgleich drohender Verluste notwendig sind
 oder dem Ausgleich von bestehenden Verpflichtungen dienen, deren Rechtsbestand oder Höhe noch unbestimmt ist;
 d) Rücklagen für Forschungs- und Entwicklungsaufträge an Dritte, soweit ihre
 geschäftliche Notwendigkeit ausgewiesen ist.
+1
+
 Wertberichtigungen, Rückstellungen und Rücklagen, die nicht mehr geschäftsmässig begründet sind, werden dem Geschäftsertrag zugerechnet.
 2
 
+17
+
+811.1
 Art. 42
 
 3. Verluste
@@ -918,9 +928,6 @@ Betriebsnotwendig ist Anlagevermögen, das dem Betrieb unmittelbar dient; ausges
 Vermögensanlage oder nur durch ihren Ertrag dienen.
 3
 
-18
-
-811.1
 Art. 44*
 
 d) Privatvermögen
@@ -938,6 +945,9 @@ Steuerpflichtige aufgrund gesetzlicher Vorschriften, im Einvernehmen mit den Beh
 nicht subventioniert sind.
 3
 
+18
+
+811.1
 Der Steuerpflichtige kann für Grundstücke des Privatvermögens, die vorwiegend
 Wohnzwecken dienen, anstelle der tatsächlichen Kosten und Prämien einen Pauschalabzug geltend machen. Die Regierung legt diesen Pauschalabzug fest.
 4
@@ -962,11 +972,6 @@ Einrichtungen der beruflichen Vorsorge;
 e) Einlagen, Prämien und Beiträge zum Erwerb von Ansprüchen auf Leistungen
 aus anerkannten Formen der gebundenen Selbstvorsorge nach Art. 82 BVG;
 f) die Prämien und Beiträge für die Erwerbsersatzordnung, die Arbeitslosenversicherung und die obligatorische Unfallversicherung;
-1
-
-19
-
-811.1
 g) die Einlagen, Prämien und Beiträge für die Lebens-, die Kranken- und die
 nicht unter Bst. f dieser Bestimmung fallende Unfallversicherung sowie die
 Zinsen von Sparkapitalien des Steuerpflichtigen und der von ihm unterhaltenen Personen, bis zum Gesamtbetrag von Fr. 4800.– für gemeinsam steuerpflichtige Ehegatten und von Fr. 2400.– für die übrigen Steuerpflichtigen.
@@ -976,12 +981,20 @@ Fr. 600.– für jedes Kind, für das der Steuerpflichtige einen Kinderabzug gel
 h) die Kosten der Betreuung von Kindern unter 14 Jahren durch Drittpersonen,
 höchstens Fr. 7500.– für jedes Kind, das mit dem Steuerpflichtigen, der für seinen Unterhalt sorgt, im gleichen Haushalt lebt, soweit diese Kosten in direktem kausalem Zusammenhang mit der Erwerbstätigkeit, der Ausbildung oder
 der Erwerbsunfähigkeit des Steuerpflichtigen stehen;
-i) Mitgliederbeiträge und Zuwendungen an politische Parteien bis zum Gesamtbetrag von Fr. 20 000.– für gemeinsam steuerpflichtige Ehegatten und von
+1
+
+19
+
+811.1
+i)
+
+Mitgliederbeiträge und Zuwendungen an politische Parteien bis zum Gesamtbetrag von Fr. 20 000.– für gemeinsam steuerpflichtige Ehegatten und von
 Fr. 10 000.– für die übrigen Steuerpflichtigen, wenn die politischen Parteien:
 1. im Parteienregister nach Art. 76 a des Bundesgesetzes vom 17. Dezember
 1976 über die politischen Rechte12 eingetragen sind oder
 2. in einem kantonalen Parlament vertreten sind oder
 3. in einem Kanton bei den letzten Wahlen des kantonalen Parlamentes wenigstens 3 Prozent der Stimmen erreicht haben.
+
 Bei gemeinsam steuerpflichtigen Ehegatten werden vom Erwerbseinkommen, das
 ein Ehegatte unabhängig vom Beruf, Geschäft oder Gewerbe des andern Ehegatten
 erzielt, Fr. 500.– abgezogen; ein gleicher Abzug wird bei erheblicher Mitarbeit eines Ehegatten im Beruf, Geschäft oder Gewerbe des andern Ehegatten gewährt.
@@ -996,6 +1009,21 @@ a) die Krankheits- und Unfallkosten des Steuerpflichtigen und der von ihm unterh
 diese 2 Prozent der Nettoeinkünfte übersteigen;
 abis) die behinderungsbedingten Kosten des Steuerpflichtigen oder der von ihm
 unterhaltenen Personen mit Behinderungen im Sinn des eidgenössischen Behindertengleichstellungsgesetzes vom 13. Dezember 200213, soweit der Steuerpflichtige die Kosten selber trägt;
+b) …
+c) die freiwilligen Leistungen von Geld und übrigen Vermögenswerten an juristische Personen mit Sitz in der Schweiz, die zufolge öffentlicher oder ausschliesslich gemeinnütziger Zwecksetzung von der Steuerpflicht befreit sind,
+soweit die Zuwendungen im Steuerjahr Fr. 500.– übersteigen, insgesamt
+höchstens 20 Prozent der Nettoeinkünfte. Im gleichen Umfang abziehbar sind
+entsprechende freiwillige Leistungen an Bund, Kantone und Gemeinden sowie
+deren Anstalten.
+1
+
+Art. 47
+
+f) Nicht abziehbare Kosten und Aufwendungen
+
+Nicht abziehbar sind die übrigen Kosten und Aufwendungen, insbesondere:
+a) die Aufwendungen für den Unterhalt des Steuerpflichtigen und seiner Familie
+sowie der durch die berufliche Stellung des Steuerpflichtigen bedingte Privataufwand;
 1
 
 12
@@ -1007,27 +1035,12 @@ SR 161.1.
 SR 151.3.
 
 811.1
-b) …
-c) die freiwilligen Leistungen von Geld und übrigen Vermögenswerten an juristische Personen mit Sitz in der Schweiz, die zufolge öffentlicher oder ausschliesslich gemeinnütziger Zwecksetzung von der Steuerpflicht befreit sind,
-soweit die Zuwendungen im Steuerjahr Fr. 500.– übersteigen, insgesamt
-höchstens 20 Prozent der Nettoeinkünfte. Im gleichen Umfang abziehbar sind
-entsprechende freiwillige Leistungen an Bund, Kantone und Gemeinden sowie
-deren Anstalten.
-Art. 47
-
-f) Nicht abziehbare Kosten und Aufwendungen
-
-Nicht abziehbar sind die übrigen Kosten und Aufwendungen, insbesondere:
-a) die Aufwendungen für den Unterhalt des Steuerpflichtigen und seiner Familie
-sowie der durch die berufliche Stellung des Steuerpflichtigen bedingte Privataufwand;
 b) die Aufwendungen für Schuldentilgung;
 c) die Aufwendungen für die Anschaffung, Herstellung oder Wertvermehrung
 von Vermögensgegenständen;
 d) Einkommens-, Vermögens-, Quellen-, Grundstückgewinn-, Erbschafts-,
 Schenkungs-, Handänderungs- und Vergnügungssteuern sowie gleichartige
 ausländische Steuern.
-1
-
 Art. 48*
 
 g) Sozialabzüge
@@ -1038,15 +1051,9 @@ aufkommt und keinen Abzug nach Art. 45 Abs. 1 Bst. c dieses Erlasses beansprucht
 1. Fr. 7200.– für jedes unter der elterlichen Sorge oder Obhut des Steuerpflichtigen stehende Kind, das noch nicht schulpflichtig ist;
 2. Fr. 10 200.– für jedes unter der elterlichen Sorge oder Obhut des Steuerpflichtigen stehende oder volljährige Kind, das in der schulischen oder beruflichen
 Ausbildung steht;
-1
-
-21
-
-811.1
-3.
-
-höchstens weitere Fr. 13 000.– für Ausbildungskosten für jedes unter der elterlichen Sorge oder Obhut des Steuerpflichtigen stehende oder volljährige Kind,
+3. höchstens weitere Fr. 13 000.– für Ausbildungskosten für jedes unter der elterlichen Sorge oder Obhut des Steuerpflichtigen stehende oder volljährige Kind,
 das in der schulischen oder beruflichen Ausbildung steht, soweit sie der Steuerpflichtige selbst trägt und sie Fr. 3000.– übersteigen.
+1
 
 Stehen Kinder unter gemeinsamer elterlicher Sorge nicht gemeinsam besteuerter
 Eltern, kommt der Kinderabzug jenem Elternteil zu, der für das Kind Unterhaltsbeiträge nach Art. 45 Abs. 1 Bst. c dieses Erlasses erhält. Werden keine Unterhaltsbeiträge geleistet, kommt der Kinderabzug jenem Elternteil zu, der für den Unterhalt des Kindes zur Hauptsache aufkommt. Der Kinderabzug nach
@@ -1067,6 +1074,9 @@ Art. 49*
 
 …
 
+21
+
+811.1
 Art. 50*
 
 h) Steuerberechnung
@@ -1089,9 +1099,6 @@ ganze Einkommen 8,5 Prozent.
 Für gemeinsam steuerpflichtige Ehegatten wird der Steuersatz des halben steuerbaren Einkommens angewendet.
 3
 
-22
-
-811.1
 Abs. 3 dieser Bestimmung wird auch auf verwitwete, getrennt lebende, geschiedene und ledige Steuerpflichtige angewendet, die mit Kindern oder unterstützungsbedürftigen Personen zusammenleben und deren Unterhalt zur Hauptsache
 bestreiten.
 4
@@ -1123,6 +1130,9 @@ Die einfache Steuer beträgt für Kapitalleistungen bis Fr. 50 000.– 1,5 Proze
 gemeinsam steuerpflichtige Ehegatten und 1,7 Prozent für die übrigen Steuerpflichtigen. Sie erhöht sich auf der gesamten Kapitalleistung um 0,1 Prozent je weitere Fr. 50000.– bis höchstens 4,0 Prozent.
 2
 
+22
+
+811.1
 Der Steuersatz für Ehegatten nach Abs. 2 dieser Bestimmung wird auch für verwitwete, getrennt lebende, geschiedene und ledige Steuerpflichtige angewendet, die
 mit Kindern oder unterstützungsbedürftigen Personen zusammen leben und deren
 Unterhalt zur Hauptsache bestreiten.
@@ -1145,9 +1155,6 @@ die Summe der in den letzten zwei Geschäftsjahren realisierten stillen Reserven
 abziehbar.
 1
 
-23
-
-811.1
 Werden keine Einkaufsbeiträge nach Art. 45 Abs. 1 Bst. d dieses Erlasses abgezogen, bestimmt sich die einfache Steuer auf dem Betrag der realisierten stillen Reserven, für den der Steuerpflichtige die Zulässigkeit eines Einkaufs nachweist, nach
 Art. 52 Abs. 2 dieses Erlasses. Für den Restbetrag der realisierten stillen Reserven
 bestimmt sich die einfache Steuer ebenfalls nach Art. 52 Abs. 2 dieses Erlasses.
@@ -1185,6 +1192,9 @@ a) Grundsatz
 Das Vermögen wird zum Verkehrswert bewertet, soweit die nachfolgenden Bestimmungen nichts anderes vorsehen.
 1
 
+23
+
+811.1
 Art. 55*
 
 b) Bewegliches Vermögen
@@ -1207,9 +1217,6 @@ nicht der Vermögenssteuer, sind jedoch bei Zuteilung im Wertschriftenverzeichni
 aufzuführen.
 2
 
-24
-
-811.1
 Bei der Bewertung bestrittener oder unsicherer Rechte und Forderungen wird die
 Verlustwahrscheinlichkeit berücksichtigt.
 3
@@ -1243,6 +1250,9 @@ Die Schätzung des Ertragswertes richtet sich nach der Bundesgesetzgebung über
 das bäuerliche Bodenrecht.
 2
 
+24
+
+811.1
 Art. 59
 
 Ergänzende Vermögenssteuer
@@ -1269,12 +1279,9 @@ Vorbehalten bleibt die Besteuerung bei Ersatzbeschaffung
 Art. 132 Abs. 1 lit. d dieses Gesetzes ausserhalb des Kantons.
 2
 
-gemäss
-
-25
-
-811.1
 Art. 61*
+
+gemäss
 
 c) Berechnung
 
@@ -1311,6 +1318,9 @@ a) der Hausrat und die persönlichen Gebrauchsgegenstände;
 b) anwartschaftliche oder nicht rückkaufsfähige Ansprüche auf periodische Leistungen.
 1
 
+25
+
+811.1
 Art. 64*
 
 Steuerberechnung
@@ -1336,9 +1346,6 @@ Die einfache Steuer vom steuerbaren Vermögen beträgt 1,7 Promille.
 Restbeträge des steuerbaren Vermögens unter Fr. 1000.– fallen für die Steuerberechnung ausser Betracht.
 2
 
-26
-
-811.1
 IV. Zeitliche Bemessung
 Art. 66
 
@@ -1374,6 +1381,9 @@ Für die Ermittlung des Einkommens aus selbständiger Erwerbstätigkeit ist das
 Ergebnis der in die Steuerperiode fallenden Geschäftsabschlüsse massgebend.
 2
 
+26
+
+811.1
 Steuerpflichtige mit selbständiger Erwerbstätigkeit erstellen in jeder Steuerperiode und am Ende der Steuerpflicht einen Geschäftsabschluss. Kein Geschäftsabschluss ist zu erstellen, wenn die Erwerbstätigkeit erst im letzten Quartal der Steuerperiode aufgenommen wird.
 3
 
@@ -1395,9 +1405,6 @@ Erbt der Steuerpflichtige während der Steuerperiode Vermögen oder entfällt di
 wirtschaftliche Zugehörigkeit zu einem andern Kanton während der Steuerperiode, gilt Abs. 3 dieser Bestimmung sachgemäss.
 4
 
-27
-
-811.1
 Art. 69*
 
 Begründung und Auflösung der Ehe
@@ -1426,6 +1433,9 @@ a) die Kapitalgesellschaften (Aktiengesellschaften, Kommanditaktiengesellschafte
 b) die Vereine, die Stiftungen, die Korporationen des Privatrechts sowie die Körperschaften und die Anstalten des öffentlichen Rechts.
 1
 
+27
+
+811.1
 Die kollektiven Kapitalanlagen mit direktem Grundbesitz nach Art. 58 des eidgenössischen Kollektivanlagengesetzes vom 23. Juni 200614 sind den juristischen Personen gleichgestellt. Die Investmentgesellschaften mit festem Kapital nach Art. 110
 des eidgenössischen Kollektivanlagengesetzes vom 23. Juni 200615 werden wie Kapitalgesellschaften besteuert.
 2
@@ -1444,15 +1454,6 @@ Juristische Personen sind aufgrund persönlicher Zugehörigkeit steuerpflichtig,
 wenn sich ihr Sitz oder ihre tatsächliche Verwaltung im Kanton befindet.
 1
 
-14
-15
-
-28
-
-SR 951.31.
-SR 951.31.
-
-811.1
 Art. 72
 
 b) Wirtschafliche Zugehörigkeit
@@ -1474,6 +1475,15 @@ Faustpfand auf Grundstücken im Kanton gesichert sind;
 Als Betriebsstätte gilt eine feste Geschäftseinrichtung, in der die Geschäftstätigkeit eines Unternehmens ganz oder teilweise ausgeübt wird.
 3
 
+14
+15
+
+28
+
+SR 951.31.
+SR 951.31.
+
+811.1
 Art. 73
 
 Umfang der Steuerpflicht
@@ -1504,9 +1514,6 @@ Betriebsstätte innert der folgenden sieben Geschäftsjahre Gewinne, erfolgt in 
 dann berücksichtigt, wenn im betreffenden Staat auch eine Betriebsstätte unterhalten wird.
 2
 
-29
-
-811.1
 Juristische Personen ohne Sitz oder tatsächliche Verwaltung in der Schweiz versteuern für Geschäftsbetriebe, Betriebsstätten und Grundstücke den im Kanton erzielten Gewinn und das im Kanton gelegene Kapital.
 3
 
@@ -1531,6 +1538,9 @@ des Sitzes und der tatsächlichen Verwaltung ausserhalb des Kantons oder mit der
 Aufgabe der im Kanton steuerbaren Werte.
 2
 
+29
+
+811.1
 Die Folgen des Beginns, der Änderung und des Endes der Steuerpflicht aufgrund
 persönlicher und wirtschaftlicher Zugehörigkeit werden im interkantonalen Verhältnis durch die Bundesgesetzgebung über die Steuerharmonisierung 16 und durch
 die Grundsätze des Bundesrechts über das Verbot der interkantonalen Doppelbesteuerung bestimmt.
@@ -1555,17 +1565,9 @@ zum Betrag ihres Reinvermögens. Die Haftung entfällt, wenn der Haftende nachwe
 Für die Steuern einer aufgrund wirtschaftlicher Zugehörigkeit steuerpflichtigen
 juristischen Person haften solidarisch bis zum Betrag des Reinerlöses Personen, die
 a) Geschäftsbetriebe oder Betriebsstätten im Kanton auflösen;
+b) Grundstücke im Kanton oder durch solche Grundstücke gesicherte Forderungen veräussern oder verwerten.
 2
 
-16
-
-30
-
-BG über die Harmonisierung der direkten Steuern der Kantone und Gemeinden vom
-14. Dezember 1990, SR 642.14.
-
-811.1
-b) Grundstücke im Kanton oder durch solche Grundstücke gesicherte Forderungen veräussern oder verwerten.
 Käufer und Verkäufer einer im Kanton gelegenen Liegenschaft haften für die aus
 der Vermittlungstätigkeit geschuldete Steuer solidarisch bis zu 3 Prozent der
 Kaufsumme, wenn die die Liegenschaft vermittelnde juristische Person weder ihren Sitz noch ihre tatsächliche Verwaltung in der Schweiz hat; Käufer und Verkäufer haften jedoch nur, soweit sie einem Händler oder Vermittler mit steuerrechtlichem Wohnsitz im Ausland einen entsprechenden Auftrag erteilt haben.
@@ -1581,42 +1583,67 @@ Ausnahmen von der Steuerpflicht
 Von der Steuerpflicht sind befreit:
 a) der Bund und seine Anstalten, soweit das Bundesrecht es vorsieht;
 b) der Staat und seine Anstalten;
-c) der katholische und der evangelische Konfessionsteil sowie ihre Anstalten, die
+1
+
+16
+
+30
+
+BG über die Harmonisierung der direkten Steuern der Kantone und Gemeinden vom
+14. Dezember 1990, SR 642.14.
+
+811.1
+c)
+d)
+e)
+
+f)
+g)
+
+h)
+i)
+
+j)
+
+k)
+
+2
+
+der katholische und der evangelische Konfessionsteil sowie ihre Anstalten, die
 Christkatholische Kirchgemeinde St.Gallen und die Israelitische Gemeinde
 St.Gallen;
-d) die politischen Gemeinden, die Schul-, die katholischen und die evangelischen
+die politischen Gemeinden, die Schul-, die katholischen und die evangelischen
 Kirchgemeinden sowie ihre Anstalten;
-e) die Einrichtungen der beruflichen Vorsorge von Unternehmen mit Sitz oder
+die Einrichtungen der beruflichen Vorsorge von Unternehmen mit Sitz oder
 Betriebsstätte in der Schweiz und von ihnen nahestehenden Unternehmen sowie die Einrichtungen des öffentlichen Rechts, sofern deren Mittel dauernd
 und ausschliesslich der Personalvorsorge dienen;
-f) die inländischen Sozialversicherungs- und Ausgleichskassen, insbesondere
+die inländischen Sozialversicherungs- und Ausgleichskassen, insbesondere
 Arbeitslosen-, Krankenversicherungs-, Alters-, Invaliden- und Hinterlassenenversicherungskassen, soweit das Bundesrecht es vorsieht;
-g) die juristischen Personen, die öffentliche oder gemeinnützige Zwecke verfolgen, für den Gewinn und das Kapital, die ausschliesslich und unwiderruflich
+die juristischen Personen, die öffentliche oder gemeinnützige Zwecke verfolgen, für den Gewinn und das Kapital, die ausschliesslich und unwiderruflich
 diesen Zwecken gewidmet sind. Unternehmerische Zwecke sind grundsätzlich
 nicht gemeinnützig. Der Erwerb und die Verwaltung von wesentlichen Kapitalbeteiligungen an Unternehmen gelten als gemeinnützig, wenn das Interesse
 an der Unternehmenserhaltung dem gemeinnützigen Zweck untergeordnet ist
 und keine geschäftsleitenden Tätigkeiten ausgeübt werden;
-h) die juristischen Personen, die kantonal oder gesamtschweizerisch Kultuszwecke verfolgen, für den Gewinn und das Kapital, die ausschliesslich und unwiderruflich diesen Zwecken gewidmet sind;
-1
+die juristischen Personen, die kantonal oder gesamtschweizerisch Kultuszwecke verfolgen, für den Gewinn und das Kapital, die ausschliesslich und unwiderruflich diesen Zwecken gewidmet sind;
+die ausländischen Staaten für ihre inländischen, ausschliesslich dem unmittelbaren Gebrauch der diplomatischen und konsularischen Vertretungen bestimmten Liegenschaften sowie die von der Steuerpflicht befreiten institutionellen Begünstigten nach Art. 2 Abs. 1 des eidgenössischen Gaststaatgesetzes
+vom 22. Juni 200717 für die Liegenschaften, die Eigentum der institutionellen
+Begünstigten sind und von deren Dienststellen benützt werden;
+die kollektiven Kapitalanlagen mit direktem Grundbesitz, sofern deren Anleger ausschliesslich steuerbefreite Einrichtungen der beruflichen Vorsorge nach
+Bst. e oder steuerbefreite inländische Sozialversicherungs- und Ausgleichskassen nach Bst. f dieses Absatzes sind.
+die vom Bund konzessionierten Verkehrs- und Infrastrukturunternehmen, die
+für diese Tätigkeit Abgeltungen erhalten oder aufgrund ihrer Konzession
+einen ganzjährigen Betrieb von nationaler Bedeutung aufrechterhalten müssen. Die Steuerbefreiung erstreckt sich auch auf Gewinne aus der konzessionierten Tätigkeit, die frei verfügbar sind. Von der Steuerbefreiung werden jedoch Nebenbetriebe und Liegenschaften ausgenommen, die keine notwendige
+Beziehung zur konzessionierten Tätigkeit haben.
+
+…
+
+17
+
+SR 192.12.
 
 31
 
 811.1
-i)
-
-die ausländischen Staaten für ihre inländischen, ausschliesslich dem unmittelbaren Gebrauch der diplomatischen und konsularischen Vertretungen bestimmten Liegenschaften sowie die von der Steuerpflicht befreiten institutionellen Begünstigten nach Art. 2 Abs. 1 des eidgenössischen Gaststaatgesetzes
-vom 22. Juni 200717 für die Liegenschaften, die Eigentum der institutionellen
-Begünstigten sind und von deren Dienststellen benützt werden;
-j) die kollektiven Kapitalanlagen mit direktem Grundbesitz, sofern deren Anleger ausschliesslich steuerbefreite Einrichtungen der beruflichen Vorsorge nach
-Bst. e oder steuerbefreite inländische Sozialversicherungs- und Ausgleichskassen nach Bst. f dieses Absatzes sind.
-k) die vom Bund konzessionierten Verkehrs- und Infrastrukturunternehmen, die
-für diese Tätigkeit Abgeltungen erhalten oder aufgrund ihrer Konzession
-einen ganzjährigen Betrieb von nationaler Bedeutung aufrechterhalten müssen. Die Steuerbefreiung erstreckt sich auch auf Gewinne aus der konzessionierten Tätigkeit, die frei verfügbar sind. Von der Steuerbefreiung werden jedoch Nebenbetriebe und Liegenschaften ausgenommen, die keine notwendige
-Beziehung zur konzessionierten Tätigkeit haben.
-2
-
-…
-
 Für die nach Abs. 1 Bst. e bis h und j dieser Bestimmung von der Steuerpflicht befreiten juristischen Personen bleibt die Erhebung der Grundstückgewinnsteuer
 vorbehalten.
 3
@@ -1642,18 +1669,7 @@ a) dem Saldo der Erfolgsrechnung;
 b) allen vor Berechnung des Saldos der Erfolgsrechnung ausgeschiedenen Teilen
 des Geschäftsergebnisses, die nicht zur Deckung von geschäftsmässig begründetem Aufwand verwendet werden, wie insbesondere:
 1. Kosten für die Anschaffung, Herstellung oder Wertvermehrung von Gegenständen des Anlagevermögens,
-1
-
-17
-
-32
-
-SR 192.12.
-
-811.1
-2.
-
-geschäftsmässig nicht begründete Abschreibungen, Wertberichtigungen und
+2. geschäftsmässig nicht begründete Abschreibungen, Wertberichtigungen und
 Rückstellungen,
 3. Einlagen in die Reserven,
 4. Einzahlungen auf das Eigenkapital aus Mitteln der juristischen Person,
@@ -1664,6 +1680,8 @@ Kapital-, Aufwertungs- und Liquidationsgewinne. Der Liquidation ist die Beendigu
 Verwaltung, eines Geschäftsbetriebs oder einer Betriebsstätte ins Ausland
 gleichgestellt;
 d) den Zinsen auf verdecktem Eigenkapital.
+1
+
 Der steuerbare Reingewinn juristischer Personen, die keine Erfolgsrechnung erstellen, bestimmt sich sachgemäss nach Abs. 1 dieser Bestimmung.
 2
 
@@ -1677,11 +1695,14 @@ Art. 83
 
 Kein steuerbarer Gewinn entsteht durch:
 a) Kapitaleinlagen von Mitgliedern von Kapitalgesellschaften und Genossenschaften, einschliesslich Aufgelder und Leistungen à fonds perdu;
+1
+
+32
+
+811.1
 b) Verlegung des Sitzes oder der tatsächlichen Verwaltung, eines Geschäftsbetriebs oder einer Betriebsstätte in einen andern Kanton, soweit keine Veräusserung oder buchmässigen Aufwertungen vorgenommen werden;
 c) Kapitalzuwachs aus Erbschaft, Vermächtnis oder Schenkung;
 d) Mitgliederbeiträge bei Vereinen und Einlagen in das Vermögen von Stiftungen.
-1
-
 Art. 84*
 1
 
@@ -1696,15 +1717,12 @@ c) die freiwilligen Leistungen von Geld und übrigen Vermögenswerten bis
 20 Prozent des Reingewinns an juristische Personen mit Sitz oder
 Betriebsstätte in der Schweiz, die wegen Verfolgung öffentlicher oder gemeinnütziger Zwecke von der Steuerpflicht befreit sind, sowie an Bund, Kantone,
 Gemeinden und deren Anstalten;
-2
-
-33
-
-811.1
 d) die Rabatte, Skonti, Umsatzbonifikationen und Rückvergütungen auf dem
 Entgelt für Lieferungen sowie die zur Verteilung an die Versicherten bestimmten Überschüsse von Versicherungsgesellschaften;
 e) die Rücklagen für Forschungs- und Entwicklungsaufträge an Dritte bis zu
 10 Prozent des ausgewiesenen Gewinns, soweit ihre geschäftliche Notwendigkeit ausgewiesen ist, insgesamt jedoch höchstens bis zu 1 Million Franken.
+2
+
 Nicht zum geschäftsmässig begründeten Aufwand gehören Zahlungen von Bestechungsgeldern im Sinn des schweizerischen Strafrechts an schweizerische oder
 fremde Amtsträger.
 3
@@ -1722,12 +1740,15 @@ soweit sie geschäftsmässig begründet sind.
 
 Geschäftsmässig begründet sind:
 a) Abschreibungen, soweit sie einem angemessenen Ausgleich der in der Steuerperiode eingetretenen endgültigen Wertverminderung entsprechen;
+2
+
+33
+
+811.1
 b) Wertberichtigungen, soweit sie einem angemessenen Ausgleich der in der
 Steuerperiode eingetretenen vorübergehenden Wertverminderung entsprechen;
 c) Rückstellungen, soweit sie zum Ausgleich drohender Verluste notwendig sind
 oder dem Ausgleich von bestehenden Verpflichtungen dienen, deren Rechtsbestand oder Höhe noch unbestimmt ist.
-2
-
 Abschreibungen auf Beteiligungen gemäss Art. 91 Abs. 2 dieses Gesetzes, Wertberichtigungen, Rückstellungen und Rücklagen gemäss Art. 84 Abs. 2 lit. e dieses Gesetzes, die nicht mehr geschäftsmässig begründet sind, werden dem steuerbaren
 Reingewinn zugerechnet.
 3
@@ -1746,9 +1767,6 @@ nicht Kapitaleinlagen nach Art. 83 Bst. a dieses Gesetzes sind, können auch Ver
 noch nicht mit Gewinnen verrechnet werden konnten.
 2
 
-34
-
-811.1
 Art. 87*
 
 6. Ersatzbeschaffungen
@@ -1773,6 +1791,9 @@ des Grund- oder Stammkapitals oder wenigstens 10 Prozent des Gewinns und der
 Reserven der anderen Gesellschaft ausmacht und diese Beteiligung während wenigstens eines Jahres im Besitz der Kapitalgesellschaft oder Genossenschaft war.
 4
 
+34
+
+811.1
 Art. 88*
 
 7. Umstrukturierungen
@@ -1789,9 +1810,6 @@ Umstrukturierungen oder von fusionsähnlichen Zusammenschlüssen;
 d) bei der Übertragung von Betrieben oder Teilbetrieben sowie von Gegenständen des betrieblichen Anlagevermögens auf eine inländische Tochtergesellschaft. Als Tochtergesellschaft gilt eine Kapitalgesellschaft oder Genossenschaft, an der die übertragende Kapitalgesellschaft oder Genossenschaft zu wenigstens 20 Prozent am Grund- oder Stammkapital beteiligt ist.
 1
 
-35
-
-811.1
 Bei einer Übertragung auf eine Tochtergesellschaft nach Abs. 1 Bst. d dieser Bestimmung werden die übertragenen stillen Reserven im Verfahren nach Art. 199 ff.
 dieses Erlasses nachträglich besteuert, soweit während den der Umstrukturierung
 nachfolgenden fünf Jahren die übertragenen Vermögenswerte oder Beteiligungsoder Mitgliedschaftsrechte an der Tochtergesellschaft veräussert werden. Die Tochtergesellschaft kann in diesem Fall entsprechende, als Gewinn versteuerte stille Reserven geltend machen.
@@ -1807,6 +1825,9 @@ b) die Übertragung von Gegenständen des betrieblichen Anlagevermögens auf
 eine Gesellschaft, die nach den Art. 92 oder 93 dieses Erlasses besteuert wird.
 3
 
+35
+
+811.1
 Werden im Fall einer Übertragung nach Abs. 3 dieser Bestimmung während der
 nachfolgenden fünf Jahre die übertragenen Vermögenswerte veräussert oder wird
 während dieser Zeit die einheitliche Leitung aufgegeben, werden die übertragenen
@@ -1828,9 +1849,6 @@ Die Kapitalgesellschaften und die Genossenschaften entrichten als einfache
 Steuer 3,75 Prozent vom steuerbaren Gewinn.
 1
 
-36
-
-811.1
 Art. 90*
 
 2. Gemischte Beteiligungsgesellschafen
@@ -1849,6 +1867,9 @@ Der Ertrag aus einer Beteiligung wird bei der Berechnung der Ermässigung nicht
 berücksichtigt, soweit auf der gleichen Beteiligung eine Abschreibung vorgenommen wird, die mit der Gewinnausschüttung im Zusammenhang steht.
 3
 
+36
+
+811.1
 Art. 91*
 
 2.2 Kapitalgewinne auf Beteiligungen
@@ -1872,15 +1893,6 @@ Er-mässigung für jeden folgenden Veräusserungsgewinn nur gewährt werden,
 wenn die Beteiligungsrechte am Ende des Steuerjahrs vor dem Verkauf einen Verkehrswert von wenigstens Fr. 1'000'000.– hatten.
 3
 
-18
-19
-
-BG betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationenrecht) vom 30. März 1911, SR 220.
-BG betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationenrecht) vom 30. März 1911, SR 220.
-
-37
-
-811.1
 Die Gestehungskosten werden um die vorgenommenen Abschreibungen herabgesetzt, soweit diese eine Kürzung der Ermässigung nach Art. 90 Abs. 3 dieses Gesetzes zur Folge hatten. Nach einer Aufwertung nach Art. 670 OR20 werden die
 Gestehungskosten entsprechend erhöht. Bei Beteiligungen, die bei einer erfolgsneutralen Umstrukturierung zu Buchwerten übertragen worden sind, wird auf die
 ursprünglichen Gestehungskosten abgestellt.
@@ -1897,6 +1909,17 @@ die Beteiligungen oder die Erträge aus den Beteiligungen längerfristig wenigst
 zwei Drittel der gesamten Aktiven oder Erträge ausmachen.
 1
 
+18
+19
+20
+
+BG betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationenrecht) vom 30. März 1911, SR 220.
+BG betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationenrecht) vom 30. März 1911, SR 220.
+BG betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationenrecht) vom 30. März 1911, SR 220.
+
+37
+
+811.1
 Vorbehalten bleibt die Besteuerung:
 a) der Erträge aus schweizerischem Grundeigentum, unter Berücksichtigung der
 Abzüge, die einer üblichen hypothekarischen Belastung entsprechen;
@@ -1918,13 +1941,6 @@ dieser Bestimmung entfällt, soweit sie Kapital- und Aufwertungsgewinne auf Bete
 gewesen wäre.
 3
 
-20
-
-38
-
-BG betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationenrecht) vom 30. März 1911, SR 220.
-
-811.1
 Art. 93*
 
 4. Domizilgesellschafen
@@ -1946,6 +1962,9 @@ aus Beteiligungen, deren Erträge nicht der Besteuerung unterliegen, können nur
 mit Erträgen aus solchen Beteiligungen verrechnet werden.
 2
 
+38
+
+811.1
 Von der Ermässigung nach Abs. 1 Bst. b dieser Bestimmung ausgeschlossen sind
 Erträge, für die eine Entlastung von ausländischen Quellensteuern beansprucht
 wird und für die ein Staatsvertrag die ordentliche Besteuerung in der Schweiz vor aussetzt.
@@ -1970,9 +1989,6 @@ Gewinne, die auf 12 Monate berechnet Fr. 10 000.– nicht erreichen, werden nich
 besteuert.
 2
 
-39
-
-811.1
 III. Kapitalsteuer
 Art. 96
 1
@@ -2002,10 +2018,13 @@ c) Übrige juristische Personen und kollektive Kapitalanlagen
 
 Als steuerbares Eigenkapital gilt bei:
 a) den übrigen juristischen Personen das Reinvermögen;
-b) den kollektiven Kapitalanlagen der auf den direkten Grundbesitz entfallende
-Anteil am Reinvermögen.
 1
 
+39
+
+811.1
+b) den kollektiven Kapitalanlagen der auf den direkten Grundbesitz entfallende
+Anteil am Reinvermögen.
 Die Vermögenswerte werden nach den für die Vermögenssteuer natürlicher Personen geltenden Grundsätzen bewertet.
 2
 
@@ -2031,11 +2050,20 @@ Die Gewinnsteuer wird an die Kapitalsteuer angerechnet.
 Für gemischte Beteiligungsgesellschaften ermässigt sich die Kapitalsteuer im Verhältnis der Beteiligungen zu den gesamten Aktiven.
 3
 
-40
-
-811.1
 Eigenkapital der übrigen juristischen Personen und der kollektiven Kapitalanlagen mit direktem Grundbesitz unter Fr. 50 000.– wird nicht besteuert.
 4
+
+IIIbis. Mindeststeuer*
+Art. 99bis*
+
+(2.2.3bis.)
+
+Steuerberechnung
+
+Die Kapitalgesellschaften und die Genossenschaften entrichten ab dem fünften
+Geschäftsjahr nach der Gründung eine einfache Mindeststeuer von Fr. 250.–, wenn
+die einfachen Gewinn- und Kapitalsteuern zusammen diesen Betrag nicht erreichen.
+1
 
 IV. Minimalsteuer auf Grundstücken
 Art. 100*
@@ -2046,10 +2074,13 @@ Art. 101*
 
 …
 
-V. Zeitliche Bemessung
-Art. 102
+40
 
 (2.2.4.)
+
+811.1
+V. Zeitliche Bemessung
+Art. 102
 
 (2.2.5.)
 
@@ -3059,9 +3090,9 @@ Steuerpflichtigen, für gleichmässige Steuerveranlagungen und einen einheitlich
 Steuerbezug.
 2
 
-Für die Erfüllung der Aufgaben, die gemäss Art. 160 dieses Gesetzes dem Gemeindesteueramt übertragen sind, kann das kantonale Steueramt Weisungen erteilen und Vorgaben festlegen. Es regelt insbesondere die elektronische Erfassung
-und Verarbeitung der für den Vollzug notwendigen Daten sowie deren Austausch
-und stellt die Steuerformulare zur Verfügung.
+Für die Erfüllung der Aufgaben, die gemäss Art. 160 dieses Gesetzes dem
+Gemeindesteueramt übertragen sind, kann das kantonale Steueramt Weisungen
+erteilen und Vorgaben festlegen. Es regelt insbesondere die elektronische Erfassung und Verarbeitung der für den Vollzug notwendigen Daten sowie deren Austausch und stellt die Steuerformulare zur Verfügung.
 3
 
 58
@@ -3871,8 +3902,8 @@ Nachlass Aufschluss verschaffen können, vorzuweisen;
 c) alle Räumlichkeiten und Behältnisse zu öffnen, die dem Erblasser zur Verfügung gestanden haben.
 1
 
-Erben und gesetzliche Vertreter von Erben, die mit dem Erblasser in einem gemeinsamen Haushalt gelebt oder Vermögensgegenstände des Erblassers verwahrt
-oder verwaltet haben, müssen auch Einsicht in ihre Räume und Behältnisse
+Erben und gesetzliche Vertreter von Erben, die mit dem Erblasser in einem
+gemeinsamen Haushalt gelebt oder Vermögensgegenstände des Erblassers verwahrt oder verwaltet haben, müssen auch Einsicht in ihre Räume und Behältnisse
 gewähren.
 2
 
@@ -4360,7 +4391,8 @@ Berechnung
 
 Die Steuer beträgt:
 a) 0,2 bis 0,8 Promille für Grundstücke von natürlichen und juristischen Personen;
-b) 0,2 Promille für Grundstücke von juristischen Personen, die von der Steuerpflicht befreit sind und deren Grundstücke unmittelbar öffentlichen oder gemeinnützigen Zwecken dienen.
+b) 0,2 Promille für Grundstücke von juristischen Personen, die von der Steuerpflicht befreit sind und deren Grundstücke unmittelbar öffentlichen oder
+gemeinnützigen Zwecken dienen.
 1
 
 81
@@ -4424,7 +4456,8 @@ Art. 244
 Steuerfreie Handänderungen
 
 Von der Steuerpflicht sind befreit:
-a) Handänderungen von Grundstücken, die unmittelbar öffentlichen oder gemeinnützigen Zwecken dienen;
+a) Handänderungen von Grundstücken, die unmittelbar öffentlichen oder
+gemeinnützigen Zwecken dienen;
 1
 
 82
@@ -4676,7 +4709,8 @@ a) Zuständigkeit
 Das kantonale Steueramt ahndet Verletzungen von Verfahrenspflichten und Steuerhinterziehungen, welche die Staatssteuern, bei Einkommens- und Vermögenssteuern einschliesslich die Gemeindesteuern, betreffen.
 1
 
-Die vom Gemeinderat der politischen Gemeinde bezeichnete Stelle ahndet Verletzungen von Verfahrenspflichten und Steuerhinterziehungen, welche die Gemeindesteuern betreffen.
+Die vom Gemeinderat der politischen Gemeinde bezeichnete Stelle ahndet Verletzungen von Verfahrenspflichten und Steuerhinterziehungen, welche die
+Gemeindesteuern betreffen.
 2
 
 Art. 256*
@@ -5311,17 +5345,24 @@ nGS 41–18 (sGS 811.110).
 97
 
 811.1
+Art. 320*
 
-Übergangsbestimmung des III. Nachtrags vom 28. September 200852
+Übergangsbestimmung des X. Nachtrags vom 5. August 201452
+
+Art. 99bis dieses Erlasses wird auf alle Geschäftsjahre angewendet, die nach dem
+31. Dezember 2014 enden.
+1
+
+Übergangsbestimmung des III. Nachtrags vom 28. September 200853
 II.
 Verluste gelten nach Art. 86 Abs. 1 dieses Erlasses als berücksichtigt, wenn für eine
 Steuerperiode die Minimalsteuer nach Art. 100 dieses Erlasses nach bisherigem
 Recht entrichtet wurde.
-Übergangsbestimmung des VI. Nachtrags vom 28. Juli 200953
+Übergangsbestimmung des VI. Nachtrags vom 28. Juli 200954
 III.
 Auf Erbgänge, die vor dem 1. Januar 2010 eröffnet wurden, wird Art. 203bis dieses
 Erlasses nicht angewendet.
-Übergangsbestimmung des VIII. Nachtrags vom 27. November 201154
+Übergangsbestimmung des VIII. Nachtrags vom 27. November 201155
 III.
 Für Personen, die bei Vollzugsbeginn dieses Nachtrags nach dem Aufwand besteuert werden, wird noch während drei Jahren Art. 27 des Steuergesetzes vom 9. April
 1998 in der Fassung vor Erlass dieses Nachtrags angewendet.
@@ -5329,9 +5370,11 @@ Für Personen, die bei Vollzugsbeginn dieses Nachtrags nach dem Aufwand besteuer
 52
 53
 54
+55
 
 98
 
+nGS 2014-074.
 nGS 43–159.
 nGS 44–119.
 nGS 47–24.
@@ -5582,6 +5625,8 @@ Art. 93
 Art. 95
 Art. 98
 Art. 99
+Gliederungstitel 2.2.3bis.
+Art. 99bis
 Art. 100
 Art. 101
 Art. 105
@@ -5589,8 +5634,6 @@ Art. 106
 Art. 113
 Art. 117
 Art. 117bis
-Gliederungstitel 2.3.2bis.
-Art. 122bis
 
 100
 
@@ -5629,14 +5672,14 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+eingefügt
 aufgehoben
 aufgehoben
 geändert
 geändert
 geändert
 geändert
-eingefügt
-eingefügt
 eingefügt
 
 nGS-Fundstelle
@@ -5674,6 +5717,8 @@ nGS-Fundstelle
 43–159
 43–159
 43–159
+2014-074
+2014-074
 43–159
 43–159
 43–159
@@ -5681,8 +5726,6 @@ nGS-Fundstelle
 35–63
 47–147
 47–147
-43–159
-43–159
 
 Erlassdatum
 26.05.2000
@@ -5719,6 +5762,8 @@ Erlassdatum
 28.09.2008
 28.09.2008
 28.09.2008
+05.08.2014
+05.08.2014
 28.09.2008
 28.09.2008
 28.09.2008
@@ -5726,8 +5771,6 @@ Erlassdatum
 26.05.2000
 26.06.2012
 26.06.2012
-28.09.2008
-28.09.2008
 
 Vollzugsbeginn
 keine Angabe
@@ -5764,6 +5807,8 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+01.01.2015
+01.01.2015
 keine Angabe
 keine Angabe
 keine Angabe
@@ -5771,11 +5816,11 @@ keine Angabe
 keine Angabe
 01.01.2013
 01.01.2013
-keine Angabe
-keine Angabe
 
 811.1
 Bestimmung
+Gliederungstitel 2.3.2bis.
+Art. 122bis
 Art. 122ter
 Art. 122quater
 Art. 124
@@ -5817,12 +5862,12 @@ Art. 239
 Art. 240
 Art. 246
 Art. 248
-Art. 248bis
-Art. 250
 
 Änderungstyp
 eingefügt
 eingefügt
+eingefügt
+eingefügt
 geändert
 geändert
 geändert
@@ -5861,8 +5906,6 @@ geändert
 geändert
 geändert
 aufgehoben
-geändert
-eingefügt
 geändert
 
 nGS-Fundstelle
@@ -5870,6 +5913,8 @@ nGS-Fundstelle
 43–159
 43–159
 43–159
+43–159
+43–159
 47–147
 47–147
 41–85
@@ -5906,8 +5951,6 @@ nGS-Fundstelle
 41–85
 44–119
 47–147
-44–119
-44–119
 44–119
 
 Erlassdatum
@@ -5915,6 +5958,8 @@ Erlassdatum
 28.09.2008
 28.09.2008
 28.09.2008
+28.09.2008
+28.09.2008
 26.06.2012
 26.06.2012
 24.09.2006
@@ -5951,8 +5996,6 @@ Erlassdatum
 24.09.2006
 28.07.2009
 26.06.2012
-28.07.2009
-28.07.2009
 28.07.2009
 
 Vollzugsbeginn
@@ -5960,33 +6003,10 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
-01.01.2013
-01.01.2013
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
 keine Angabe
 keine Angabe
 01.01.2013
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
 01.01.2013
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-01.01.2013
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -5998,12 +6018,37 @@ keine Angabe
 01.01.2013
 keine Angabe
 keine Angabe
+keine Angabe
+keine Angabe
+01.01.2013
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+01.01.2013
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+01.01.2013
 keine Angabe
 
 101
 
 811.1
 Bestimmung
+Art. 248bis
+Art. 250
 Art. 251
 Art. 251bis
 Art. 252
@@ -6045,12 +6090,12 @@ Art. 302
 Art. 303
 Art. 304
 Art. 305
-Art. 306
-Art. 307
 
 102
 
 Änderungstyp
+eingefügt
+geändert
 geändert
 eingefügt
 aufgehoben
@@ -6071,8 +6116,6 @@ geändert
 aufgehoben
 geändert
 geändert
-aufgehoben
-aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
@@ -6096,6 +6139,8 @@ aufgehoben
 aufgehoben
 
 nGS-Fundstelle
+44–119
+44–119
 44–119
 44–119
 41–85
@@ -6137,10 +6182,10 @@ nGS-Fundstelle
 47–147
 47–147
 47–147
-47–147
-47–147
 
 Erlassdatum
+28.07.2009
+28.07.2009
 28.07.2009
 28.07.2009
 24.09.2006
@@ -6182,8 +6227,6 @@ Erlassdatum
 26.06.2012
 26.06.2012
 26.06.2012
-26.06.2012
-26.06.2012
 
 Vollzugsbeginn
 keine Angabe
@@ -6199,15 +6242,15 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
-01.01.2013
-keine Angabe
-keine Angabe
-keine Angabe
-01.01.2013
 keine Angabe
 keine Angabe
 01.01.2013
+keine Angabe
+keine Angabe
+keine Angabe
 01.01.2013
+keine Angabe
+keine Angabe
 01.01.2013
 01.01.2013
 01.01.2013
@@ -6232,6 +6275,8 @@ keine Angabe
 
 811.1
 Bestimmung
+Art. 306
+Art. 307
 Art. 308
 Art. 309
 Art. 310
@@ -6243,6 +6288,7 @@ Art. 315
 Art. 316
 Art. 316bis
 Art. 317
+Art. 320
 
 Änderungstyp
 aufgehoben
@@ -6254,8 +6300,11 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+aufgehoben
+aufgehoben
 eingefügt
 geändert
+eingefügt
 
 nGS-Fundstelle
 47–147
@@ -6267,8 +6316,11 @@ nGS-Fundstelle
 47–147
 47–147
 47–147
+47–147
+47–147
 43–140
 44–119
+2014-074
 
 Erlassdatum
 26.06.2012
@@ -6280,8 +6332,11 @@ Erlassdatum
 26.06.2012
 26.06.2012
 26.06.2012
+26.06.2012
+26.06.2012
 10.06.2008
 28.07.2009
+05.08.2014
 
 Vollzugsbeginn
 01.01.2013
@@ -6293,8 +6348,11 @@ Vollzugsbeginn
 01.01.2013
 01.01.2013
 01.01.2013
+01.01.2013
+01.01.2013
 keine Angabe
 keine Angabe
+01.01.2015
 
 Änderungstyp
 Grunderlass
@@ -6320,9 +6378,6 @@ geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-aufgehoben
 geändert
 
 nGS-Fundstelle
@@ -6350,9 +6405,6 @@ nGS-Fundstelle
 35–63
 35–63
 41–85
-35–63
-36–75
-35–64
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -6380,15 +6432,9 @@ Erlassdatum
 26.05.2000
 26.05.2000
 26.05.2000
-26.05.2000
-24.09.2000
-09.11.2000
 
 Vollzugsbeginn
 01.01.1999
-keine Angabe
-keine Angabe
-keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -6438,14 +6484,14 @@ Art. 197
 Art. 203
 Art. 205
 Art. 222
-Art. 233
-Art. 10
-Art. 57
 
 103
 
 811.1
 Erlassdatum
+26.05.2000
+24.09.2000
+09.11.2000
 09.11.2000
 09.11.2000
 09.11.2000
@@ -6475,9 +6521,6 @@ Erlassdatum
 24.09.2006
 24.09.2006
 10.06.2008
-28.09.2008
-28.09.2008
-28.09.2008
 28.09.2008
 28.09.2008
 28.09.2008
@@ -6538,6 +6581,9 @@ keine Angabe
 keine Angabe
 
 Bestimmung
+Art. 233
+Art. 10
+Art. 57
 Art. 58
 Art. 61
 Art. 159
@@ -6578,12 +6624,12 @@ Art. 34
 Art. 43
 Art. 52bis
 Art. 53
-Art. 55
-Art. 65
-Art. 70
 
 Änderungstyp
 geändert
+aufgehoben
+geändert
+geändert
 geändert
 aufgehoben
 geändert
@@ -6622,12 +6668,12 @@ eingefügt
 geändert
 geändert
 eingefügt
-geändert
-geändert
-geändert
 geändert
 
 nGS-Fundstelle
+35–63
+36–75
+35–64
 35–64
 35–64
 35–64
@@ -6668,12 +6714,12 @@ nGS-Fundstelle
 43–159
 43–159
 43–159
-43–159
-43–159
-43–159
 
 811.1
 Erlassdatum
+28.09.2008
+28.09.2008
+28.09.2008
 28.09.2008
 28.09.2008
 28.09.2008
@@ -6714,9 +6760,6 @@ Erlassdatum
 28.07.2009
 28.07.2009
 28.07.2009
-28.07.2009
-01.01.2010
-03.08.2010
 
 Vollzugsbeginn
 keine Angabe
@@ -6764,6 +6807,9 @@ keine Angabe
 keine Angabe
 
 Bestimmung
+Art. 55
+Art. 65
+Art. 70
 Art. 82
 Art. 86
 Art. 87
@@ -6804,9 +6850,6 @@ Art. 254
 Art. 254bis
 Art. 272
 Art. 273
-Art. 317
-Art. 8, Abs. 1, a)
-Art. 256
 
 Änderungstyp
 geändert
@@ -6818,6 +6861,9 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
 aufgehoben
 aufgehoben
 geändert
@@ -6847,13 +6893,13 @@ geändert
 eingefügt
 geändert
 eingefügt
-geändert
-geändert
-geändert
 geändert
 geändert
 
 nGS-Fundstelle
+43–159
+43–159
+43–159
 43–159
 43–159
 43–159
@@ -6894,14 +6940,14 @@ nGS-Fundstelle
 44–119
 44–119
 44–119
-44–119
-44–119
-45–102
 
 105
 
 811.1
 Erlassdatum
+28.07.2009
+01.01.2010
+03.08.2010
 03.08.2010
 03.08.2010
 03.08.2010
@@ -6911,9 +6957,6 @@ Erlassdatum
 03.08.2010
 27.11.2011
 24.04.2012
-26.06.2012
-26.06.2012
-26.06.2012
 26.06.2012
 26.06.2012
 26.06.2012
@@ -6957,9 +7000,9 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
-01.01.2013
-01.01.2013
-01.01.2013
+keine Angabe
+keine Angabe
+keine Angabe
 01.01.2013
 01.01.2013
 01.01.2013
@@ -6994,6 +7037,9 @@ keine Angabe
 01.01.2013
 
 Bestimmung
+Art. 317
+Art. 8, Abs. 1, a)
+Art. 256
 Art. 257
 Art. 260
 Art. 261
@@ -7034,9 +7080,6 @@ Art. 287
 Art. 288
 Art. 289
 Art. 290
-Art. 291
-Art. 292
-Art. 293
 
 Änderungstyp
 geändert
@@ -7051,6 +7094,9 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
 aufgehoben
 geändert
 eingefügt
@@ -7072,9 +7118,6 @@ geändert
 geändert
 aufgehoben
 geändert
-aufgehoben
-aufgehoben
-aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
@@ -7084,6 +7127,9 @@ aufgehoben
 aufgehoben
 
 nGS-Fundstelle
+44–119
+44–119
+45–102
 45–102
 45–102
 45–102
@@ -7093,9 +7139,6 @@ nGS-Fundstelle
 45–102
 47–24
 47–149
-47–147
-47–147
-47–147
 47–147
 47–147
 47–147
@@ -7153,6 +7196,12 @@ Erlassdatum
 26.06.2012
 26.06.2012
 26.06.2012
+26.06.2012
+26.06.2012
+26.06.2012
+05.08.2014
+05.08.2014
+05.08.2014
 
 Vollzugsbeginn
 01.01.2013
@@ -7178,8 +7227,17 @@ Vollzugsbeginn
 01.01.2013
 01.01.2013
 01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2015
+01.01.2015
+01.01.2015
 
 Bestimmung
+Art. 291
+Art. 292
+Art. 293
 Art. 294
 Art. 295
 Art. 296
@@ -7203,6 +7261,9 @@ Art. 313
 Art. 314
 Art. 315
 Art. 316
+Gliederungstitel 2.2.3bis.
+Art. 99bis
+Art. 320
 
 Änderungstyp
 aufgehoben
@@ -7228,6 +7289,12 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
 
 nGS-Fundstelle
 47–147
@@ -7253,5 +7320,11 @@ nGS-Fundstelle
 47–147
 47–147
 47–147
+47–147
+47–147
+47–147
+2014-074
+2014-074
+2014-074
 
 107
