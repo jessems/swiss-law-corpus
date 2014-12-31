@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "700"
 title: "Planungs- und Baugesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/86335/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/86337/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17563"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 700
 
 Planungs- und Baugesetz
-vom 21. Dezember 2011 (Stand 1. Januar 2013)
+vom 21. Dezember 2011 (Stand 1. Januar 2015)
 
 1. Teil: Allgemeine Bestimmungen
 § 1
@@ -51,8 +51,10 @@ Zuständigkeit der Gemeinde
 Baureglement. Diese Befugnis kann dem Gemeindeparlament übertragen werden.
 Vorbehalten bleibt das fakultative Referendum gemäss § 16 Absatz 1 des Gesetzes
 über die Gemeinden2).
-2 Geringfügige Änderungen von Zonenplan und Baureglement können durch die Gemeindebehörde beschlossen werden. Diese Änderungen sind nach Erledigung der
-Einsprachen der Gemeindeabstimmung zu unterbreiten, wenn es ein von der Gemeindeordnung festzulegender Anteil der Stimmberechtigten während der Auflagefrist verlangt. Wird kein Anteil festgelegt, beträgt das Quorum fünf Prozent.
+2 Geringfügige Änderungen von Zonenplan und Baureglement können durch die
+Gemeindebehörde beschlossen werden. Diese Änderungen sind nach Erledigung der
+Einsprachen der Gemeindeabstimmung zu unterbreiten, wenn es ein von der
+Gemeindeordnung festzulegender Anteil der Stimmberechtigten während der Auflagefrist verlangt. Wird kein Anteil festgelegt, beträgt das Quorum fünf Prozent.
 3 Die Gemeindebehörde erlässt Richt-, Sondernutzungs- und Landumlegungspläne
 und trifft die zur Erschliessung notwendigen Massnahmen. Vorbehalten bleibt das
 fakultative Referendum gemäss § 24 Absatz 3.
@@ -86,8 +88,9 @@ Inkraftsetzung
 der Pläne und Vorschriften nach diesem Gesetz.
 § 7
 Elektronische Daten
-1 Der Austausch elektronischer Daten zwischen Behörden des Kantons und der Gemeinden sowie der Bezug elektronischer Daten durch Private richten sich nach der
-Gesetzgebung über Geoinformation.
+1 Der Austausch elektronischer Daten zwischen Behörden des Kantons und der
+Gemeinden sowie der Bezug elektronischer Daten durch Private richten sich nach
+der Gesetzgebung über Geoinformation.
 
 2. Teil: Raumplanung
 2.1. Allgemeine Planungspflichten
@@ -120,7 +123,7 @@ Planungs- und Baugesetz (PBG)
 Mitwirkung von Gemeinden und Organisationen
 1 Über Erlass und Änderungen des kantonalen Richtplans sind Gemeinden und beschwerdeberechtigte Organisationen gemäss dem Bundesgesetz über den Umweltschutz1), dem Bundesgesetz über den Natur- und Heimatschutz 2) sowie dem Gesetz
 zum Schutz und zur Pflege der Natur und der Heimat 3) rechtzeitig und sachgerecht
-zu informieren. Es ist ihnen die Möglichkeit einzuräumen, in geeigneter Weise mitzuwirken.
+zu informieren. Es ist ihnen die Möglichkeit einzuräumen, in geeigneter Weise mit zuwirken.
 § 11
 Vorprüfung
 1 Genehmigungspflichtige Pläne und Reglemente können rechtzeitig vor der
@@ -132,11 +135,12 @@ Planauflage beziehungsweise Beschlussfassung dem Kanton zur Vorprüfung vorgeleg
 Kantonaler Richtplan
 1 Der kantonale Richtplan dient der Koordination der raumwirksamen Tätigkeiten
 auf die angestrebte Entwicklung.
-2 Er enthält grundlegende Aussagen zu den Bereichen Siedlung, Landschaft, Verkehr, Versorgung, Entsorgung sowie weiteren Raumnutzungen.
+2 Er enthält grundlegende Aussagen zu den Bereichen Siedlung, Landschaft, Verkehr,
+Versorgung, Entsorgung sowie weiteren Raumnutzungen.
 § 13
 Regionale Richtpläne
 1 Die regionalen Richtpläne erfassen und koordinieren diejenigen Bereiche und Räume, die einer abgestimmten Raumordnung bedürfen.
-2 Sie enthalten, abgestimmt auf den kantonalen Richtplan, Aussagen zu überkommu nalen, raumwirksamen Entwicklungen und Aufgaben sowie zur Umsetzung von Agglomerationsprogrammen.
+2 Sie enthalten, abgestimmt auf den kantonalen Richtplan, Aussagen zu überkommunalen, raumwirksamen Entwicklungen und Aufgaben sowie zur Umsetzung von Agglomerationsprogrammen.
 § 14
 Richtpläne der Gemeinden
 1 Die Richtpläne der Gemeinden koordinieren abgestimmt auf die übergeordneten
@@ -172,7 +176,8 @@ wird.
 2.2.2.1.1. Zonenplan und Baureglement
 § 17
 Zonenplan
-1 Der Zonenplan trennt das Baugebiet vom Nichtbaugebiet. Er unterteilt das Gemeindegebiet in Bauzonen, Landwirtschaftszonen, Schutzzonen und weitere Zonen.
+1 Der Zonenplan trennt das Baugebiet vom Nichtbaugebiet. Er unterteilt das
+Gemeindegebiet in Bauzonen, Landwirtschaftszonen, Schutzzonen und weitere Zonen.
 2 Den Zonenarten gemäss Absatz 1 werden einzelne Nutzungszonen zugeordnet.
 3 Die Nutzungszonen gemäss Absatz 2 können mit überlagernden Zonen, welche für
 bestimmte Bereiche besondere Inhalte und Vorschriften enthalten, ergänzt werden.
@@ -198,7 +203,6 @@ Gebäudelängen und -breiten;
 Höhenmasse der Bauten und Anlagen;
 9.
 Anforderungen an die Erstellung von höheren Häusern und Hochhäusern;
-10. Bauweise;
 
 5
 
@@ -206,6 +210,7 @@ Anforderungen an die Erstellung von höheren Häusern und Hochhäusern;
 
 Planungs- und Baugesetz (PBG)
 
+10. Bauweise;
 11. Gestaltung und Einordnung der Bauten und Anlagen;
 12. Umgebungsgestaltung;
 13. technische Anforderungen;
@@ -230,7 +235,7 @@ Steinschlag oder andere Naturereignisse bedroht sind.
 2 Sie werden auf der Grundlage der vom Kanton erarbeiteten Gefahrenkarten festgelegt und enthalten die zur Gefahrenprävention und -abwehr notwendigen Nutzungseinschränkungen oder Massnahmen.
 § 21
 Strategische Arbeitszonen
-1 Strategische Arbeitszonen sind Bauzonen und umfassen grössere zusammenhängende Gebiete, welche sich aufgrund ihrer Lage und Erschliessung für die Ansiedlung bedeutender Industrie-, Gewerbe- oder Dienstleistungsbetriebe eignen.
+1 Strategische Arbeitszonen sind Bauzonen und umfassen grössere zusammenhängende Gebiete, welche sich aufgrund ihrer Lage und Erschliessung für die Ansied lung bedeutender Industrie-, Gewerbe- oder Dienstleistungsbetriebe eignen.
 2 Sie werden auf der Grundlage der Vorgaben des kantonalen Richtplans ausgeschieden.
 3 Baubewilligungen innerhalb strategischer Arbeitszonen bedürfen der Zustimmung
 des Kantons. Die Zustimmung wird erteilt, sofern das zu beurteilende Bauvorhaben
@@ -343,6 +348,9 @@ Einleitungsbeschluss
 1 Die Gemeindebehörde kann den Beschluss über den Perimeter auch vorgängig fassen.
 2 Der Beschluss ist den Eigentümern der einbezogenen und angrenzenden Grundstücke schriftlich mitzuteilen. Im Übrigen richtet sich das Verfahren nach den §§ 29
 bis 31 sinngemäss.
+§ 27a * Planungskosten
+1 Die Gemeindebehörde kann die Grundeigentümer je nach Interessenlage und Flächenanteil verpflichten, angemessene Beiträge an die Planungskosten zu leisten oder
+diese zu übernehmen.
 
 2.2.3. Öffentliche Bekanntmachung und Planauflage
 § 28
@@ -358,9 +366,17 @@ schriftliche Mitteilung an die betroffenen Grundeigentümer ersetzt werden, wenn
 nur einzelne kleine Grundstücke betroffen sind.
 § 30
 Publikation
-1 Die Auflage ist im kantonalen Amtsblatt zu veröffentlichen, in der Gemeinde öffentlich bekannt zu machen und den betroffenen Grundeigentümern, die in der Gemeinde keinen Wohnsitz oder Sitz haben, schriftlich mitzuteilen, soweit Name und
-Adresse bekannt sind.
-2 Die Publikation enthält:
+1 Die Auflage ist im kantonalen Amtsblatt zu veröffentlichen, in der Gemeinde öffentlich bekannt zu machen und den betroffenen Grundeigentümern, die in der
+Gemeinde keinen Wohnsitz oder Sitz haben, schriftlich mitzuteilen, soweit Name
+und Adresse bekannt sind.
+
+9
+
+700
+
+Planungs- und Baugesetz (PBG)
+
+Die Publikation enthält:
 1.
 den Namen der Gemeinde, in welcher der Plan aufgelegt wird, die Art des
 Plans und das vom Plan betroffene Gebiet;
@@ -370,20 +386,15 @@ den Ort, den Beginn und das Ende der Auflage;
 den Hinweis auf das Recht zur Einsprache während der Auflage;
 4.
 bei Planungszonen zusätzlich die Geltungsdauer und das planerische Ziel.
-
-9
-
-700
-
-Planungs- und Baugesetz (PBG)
-
-Die Publikation ist der für die Führung des Katasters der öffentlich-rechtlichen Eigentumsbeschränkungen zuständigen kantonalen Stelle zu melden.
-3
+3 Die Publikation ist der für die Führung des Katasters der öffentlich-rechtlichen
+Eigentumsbeschränkungen zuständigen kantonalen Stelle zu melden.
+2
 
 § 31
 Einsprache
-1 Wer durch Pläne und zugehörige Vorschriften oder durch Planungszonen berührt
-ist und ein schutzwürdiges Interesse hat, kann während der Auflagefrist bei der Gemeindebehörde Einsprache erheben.
+1 Wer durch Pläne und zugehörige Vorschriften oder durch Planungszonen berührt ist
+und ein schutzwürdiges Interesse hat, kann während der Auflagefrist bei der
+Gemeindebehörde Einsprache erheben.
 2 Die Gemeindebehörde entscheidet über die Einsprache.
 3 Die Einsprache ist direkt beim Departement zu erheben, wenn dieses anstelle einer
 Gemeinde Planungsmassnahmen trifft.
@@ -393,9 +404,11 @@ Plans, ist das Auflageverfahren zu wiederholen.
 2.3. Plansicherung
 § 32
 Planungszone
-1 Zur Sicherstellung planerischer Massnahmen oder der Erschliessung kann die Gemeindebehörde für eine Dauer bis zu zwei Jahren Planungszonen festlegen.
+1 Zur Sicherstellung planerischer Massnahmen oder der Erschliessung kann die
+Gemeindebehörde für eine Dauer bis zu zwei Jahren Planungszonen festlegen.
 2 Diese Frist kann aus triftigen Gründen um höchstens zwei Jahre verlängert werden.
-3 Sind bei Ablauf der Fristen die Planung betreffende Rechtsmittel hängig, verlängert sich die Geltungsdauer der Planungszone bis zur rechtskräftigen Erledigung.
+3 Sind bei Ablauf der Fristen die Planung betreffende Rechtsmittel hängig, verlängert
+sich die Geltungsdauer der Planungszone bis zur rechtskräftigen Erledigung.
 § 33
 Erlass
 1 Die Festlegung der Planungszonen und die Verlängerung ihrer Geltungsdauer richten sich nach den Bestimmungen des Planauflageverfahrens.
@@ -405,10 +418,6 @@ Wirkung
 1 Innerhalb der Planungszone werden neue Bauten und Anlagen nur bewilligt, wenn
 sie die vorgesehene Planung nicht erschweren oder beeinträchtigen. Die Ausführung
 bewilligter Bauten und Anlagen ist gestattet.
-§ 35
-Ende
-1 Die Planungszone fällt dahin mit dem Inkrafttreten der Massnahme, zu deren Sicherstellung sie festgelegt wurde. Sie ist aufzuheben, wenn die Gründe weggefallen
-sind, aus denen sie festgelegt wurde.
 
 10
 
@@ -416,8 +425,11 @@ Planungs- und Baugesetz (PBG)
 
 700
 
-Das Dahinfallen und die Aufhebung werden in gleicher Weise veröffentlicht, bekannt gemacht und mitgeteilt wie der Erlass.
-2
+§ 35
+Ende
+1 Die Planungszone fällt dahin mit dem Inkrafttreten der Massnahme, zu deren Sicherstellung sie festgelegt wurde. Sie ist aufzuheben, wenn die Gründe weggefallen
+sind, aus denen sie festgelegt wurde.
+2 Das Dahinfallen und die Aufhebung werden in gleicher Weise veröffentlicht, bekannt gemacht und mitgeteilt wie der Erlass.
 
 3. Teil: Erschliessung
 3.1. Grundsätze
@@ -441,15 +453,17 @@ Beiträge, Gebühren
 1 Die Gemeinde erhebt Beiträge gemäss § 43 und Gebühren gemäss § 49. Die Summe der Beiträge und der Anschlussgebühren darf die Gesamtheit der Kosten für die
 Erschliessungswerke und die zugehörigen zentralen Anlagen nicht überschreiten.
 2 Die Bemessungsfaktoren für die Beiträge sowie die Voraussetzungen, die Berechnungsfaktoren und die Fälligkeit der Gebühren sind in einem Reglement festzulegen.
-3 Für den Vollzug der Gebührenerhebung kann die Gemeinde im Reglement gemäss
-Absatz 2 öffentlich-rechtlichen und privatrechtlichen Unternehmungen hoheitliche
-Befugnis übertragen.
 
 11
 
 700
 
 Planungs- und Baugesetz (PBG)
+
+Für den Vollzug der Gebührenerhebung kann die Gemeinde im Reglement gemäss
+Absatz 2 öffentlich-rechtlichen und privatrechtlichen Unternehmungen hoheitliche
+Befugnis übertragen.
+3
 
 § 39
 Anzahlungen, Sicherstellung
@@ -471,12 +485,6 @@ Verjährung
 1 Die Veranlagungs- und die Bezugsverjährung von Beiträgen und Gebühren betragen fünf Jahre. Im Übrigen gelten die §§ 152 und 153 des Gesetzes über die Staatsund Gemeindesteuern (Steuergesetz) 1) sinngemäss.
 2 Während der Stundung steht die Verjährung still.
 
-3.2.2. Beiträge
-§ 43
-Grundsatz
-1 Erfahren Grundstücke durch den Bau, den Ausbau oder die Korrektion von
-Erschliessungsanlagen einen besonderen Vorteil, sind die Eigentümer durch die Gemeinde zu Beiträgen heranzuziehen.
-
 1)
 
 12
@@ -487,13 +495,17 @@ Planungs- und Baugesetz (PBG)
 
 700
 
-Die Beiträge dürfen den Mehrwert des Grundstücks nicht übersteigen. Sie werden
+3.2.2. Beiträge
+§ 43
+Grundsatz
+1 Erfahren Grundstücke durch den Bau, den Ausbau oder die Korrektion von
+Erschliessungsanlagen einen besonderen Vorteil, sind die Eigentümer durch die
+Gemeinde zu Beiträgen heranzuziehen.
+2 Die Beiträge dürfen den Mehrwert des Grundstücks nicht übersteigen. Sie werden
 nach den für das Werk zu deckenden Kosten bemessen und auf die Eigentümer nach
 Massgabe des ihnen erwachsenen Vorteils verlegt. Der Regierungsrat kann Mindestansätze festlegen.
 3 Massgebend für die Entstehung des Anspruchs und die Bemessung des Beitrags ist
 der Zeitpunkt, zu dem das Werk fertig gestellt ist.
-2
-
 § 44
 Kostenverteiler
 1 Die Gemeindebehörde erstellt den Kostenverteiler. Dieser enthält:
@@ -505,8 +517,7 @@ das Verzeichnis der Eigentümer;
 die prozentuale Überwälzung der Gesamtkosten auf die Grundeigentümer;
 4.
 die mutmassliche Höhe der gemäss Kostenvoranschlag zu erwartenden Beiträge.
-2 Wo für die Festsetzung der Beiträge feste Ansätze gelten, entfallen die Angaben
-gemäss den Ziffern 3 und 4.
+2 Wo für die Festsetzung der Beiträge feste Ansätze gelten, entfallen die Angaben ge mäss den Ziffern 3 und 4.
 § 45
 Eröffnung
 1 Der Kostenverteiler wird den betroffenen Grundeigentümern zugestellt und mit einem allfälligen Gestaltungsplan oder mit dem Bauprojekt während 20 Tagen öffentlich aufgelegt.
@@ -520,16 +531,17 @@ Höhe des Beitrags bei der Gemeindebehörde Einsprache erheben.
 Abrechnung
 1 Bei der Beitragserhebung nach dem System der prozentualen Kostenüberwälzung
 sind die Bauabrechnung und der definitive Kostenverteiler den betroffenen Grundeigentümern zu eröffnen.
-§ 48
-Einsprache gegen Abrechnung
-1 Einsprachen gegen die Bauabrechnung oder den definitiven Kostenverteiler sind
-innert 20 Tagen bei der Gemeindebehörde zu erheben.
 
 13
 
 700
 
 Planungs- und Baugesetz (PBG)
+
+§ 48
+Einsprache gegen Abrechnung
+1 Einsprachen gegen die Bauabrechnung oder den definitiven Kostenverteiler sind
+innert 20 Tagen bei der Gemeindebehörde zu erheben.
 
 3.2.3. Gebühren
 § 49
@@ -550,14 +562,10 @@ der erweiterten Anlagen.
 4.1.1. Zweck und Voraussetzungen
 § 51
 Zweck
-1 Die Gemeindebehörde nimmt eine Landumlegung vor, wenn im Wesentlichen
-nicht bebaute Gebiete wegen der Form oder Grösse einzelner Grundstücke nicht
-zweckmässig bebaubar, erschliessbar oder zonengemäss nutzbar sind oder wenn
-ganz oder teilweise bebaute Gebiete nicht anders saniert oder verdichtet bebaut wer den können.
-2 Die Landumlegung wird in der Regel zusammen mit einem Gestaltungsplan durchgeführt. In diesen Fällen kann der Eintrag der neuen Grundstücksgrenze im Grundbuch vom Grundeigentümer oder der Gemeindebehörde erst mit Vorlage der
-Rechtskraftbescheinigung des Gestaltungsplans verlangt werden.
-3 Die für die öffentlichen Anlagen und Werke erforderlichen Flächen sind vor der
-Neuzuteilung auszuscheiden.
+1 Die Gemeindebehörde nimmt eine Landumlegung vor, wenn im Wesentlichen nicht
+bebaute Gebiete wegen der Form oder Grösse einzelner Grundstücke nicht zweckmässig bebaubar, erschliessbar oder zonengemäss nutzbar sind oder wenn ganz oder
+teilweise bebaute Gebiete nicht anders saniert oder verdichtet bebaut werden kön nen.
+
 1)
 
 14
@@ -568,13 +576,18 @@ Planungs- und Baugesetz (PBG)
 
 700
 
+Die Landumlegung wird in der Regel zusammen mit einem Gestaltungsplan durchgeführt. In diesen Fällen kann der Eintrag der neuen Grundstücksgrenze im Grundbuch vom Grundeigentümer oder der Gemeindebehörde erst mit Vorlage der
+Rechtskraftbescheinigung des Gestaltungsplans verlangt werden.
+3 Die für die öffentlichen Anlagen und Werke erforderlichen Flächen sind vor der
+Neuzuteilung auszuscheiden.
+2
+
 § 52
 Bebaute Grundstücke
 1 Bebaute Grundstücke können in die Landumlegung einbezogen werden, wenn die
 Umlegung für diese Grundstücke ohne nennenswerten Nachteil durchgeführt werden
-kann oder wenn der Wert bestehender Gebäude und Anlagen im Verhältnis zum
-Wert des Grundstücks bei zonengemässer Bebauung nur unbedeutend ins Gewicht
-fällt.
+kann oder wenn der Wert bestehender Gebäude und Anlagen im Verhältnis zum Wert
+des Grundstücks bei zonengemässer Bebauung nur unbedeutend ins Gewicht fällt.
 § 53
 Einleitungsbeschluss
 1 Der Beschluss, in einem bestimmten Gebiet eine Landumlegung durchzuführen, ist
@@ -594,7 +607,7 @@ das Unternehmen einbezogenen Fläche oder ihrem Wert stehen.
 2 Erfolgt die Neuzuteilung nach dem Verhältnis der Flächen, hat jeder Eigentümer
 Anspruch auf anteilmässige Zuteilung eines dem eingeworfenen nach Lage, Bebaubarkeit und Güte möglichst gleichwertigen Grundstücks, sofern er wenigstens soviel
 Boden eingeworfen hat, dass dieser für eine Bauparzelle ausreicht.
-3 Erfolgt die Neuzuteilung nach dem Verhältnis der Werte, hat jeder Eigentümer An spruch auf anteilmässige Zuteilung eines dem eingeworfenen wertmässig möglichst
+3 Erfolgt die Neuzuteilung nach dem Verhältnis der Werte, hat jeder Eigentümer Anspruch auf anteilmässige Zuteilung eines dem eingeworfenen wertmässig möglichst
 entsprechenden Grundstücks, sofern der Zuteilungsanspruch für eine Bauparzelle
 ausreicht.
 4 Für nicht in Fläche abgegoltene Minderwerte oder für andere durch die Landumle gung verursachte Vor- oder Nachteile erfolgt der Ausgleich in Geld.
@@ -613,7 +626,7 @@ amtliche Schätzung gemäss der Verordnung des Regierungsrates über die Steuers
 2 Massgebend für die Schätzung ist der Verkehrswert der Grundstücke zum Zeitpunkt des Beschlusses über die Durchführung der Landumlegung.
 § 57
 Lastenbereinigung
-1 Mit der Neuzuteilung sind Dienstbarkeiten, Grundlasten sowie Vor- und Anmerkungen zu bereinigen und den neuen Verhältnissen anzupassen.
+1 Mit der Neuzuteilung sind Dienstbarkeiten, Grundlasten sowie Vor- und Anmer kungen zu bereinigen und den neuen Verhältnissen anzupassen.
 2 Für die Ordnung der Grundpfandverhältnisse sind die Artikel 802 bis 804 des
 Schweizerischen Zivilgesetzbuches 2) massgebend.
 § 58
@@ -624,8 +637,8 @@ Mitwirkung, Planauflage, Einsprache
 § 59
 Zweck
 1 Behindert in einer Bauzone der ungünstige Verlauf der Grenze zwischen zwei
-Grundstücken die zweckmässige Bebauung oder eine andere Nutzung eines Grundstücks, nimmt die Gemeindebehörde von sich aus oder auf Antrag eines Eigentümers die Grenzbereinigung vor, sofern dem Nachbargrundstück kein wesentlicher
-Nachteil erwächst.
+Grundstücken die zweckmässige Bebauung oder eine andere Nutzung eines Grundstücks, nimmt die Gemeindebehörde von sich aus oder auf Antrag eines Eigentümers
+die Grenzbereinigung vor, sofern dem Nachbargrundstück kein wesentlicher Nachteil erwächst.
 § 60
 Durchführung, Verfahren
 1 Die Grenze wird unter bestmöglicher Wahrung der Flächen der einbezogenen
@@ -716,7 +729,8 @@ bei Zuweisung von Grundstücken zu strategischen Arbeitszonen.
 fällt die Stundung dahin.
 § 68
 Rückerstattung
-1 Die nach § 64 geleisteten Mehrwertabgaben sind bei Auszonung durch das Gemeinwesen zurückzuerstatten.
+1 Die nach § 64 geleisteten Mehrwertabgaben sind bei Auszonung durch das
+Gemeinwesen zurückzuerstatten.
 2 Entschädigungen für Eigentumsbeschränkungen, die einer Enteignung gleichkommen, richten sich nach dem Gesetz über die Enteignung 2).
 § 69
 Anspruch, Gesuche
@@ -775,8 +789,9 @@ Planungs- und Baugesetz (PBG)
 
 § 73
 Öffentliche Verkehrsflächen
-1 Verkehrsintensive Einrichtungen, die mehr als 2000 Personenwagenfahrten pro
-Tag generieren können, müssen mit öffentlichen Verkehrsmitteln und für den Langsamverkehr gut erreichbar sein. Die Gemeinde kann im Baureglement weitergehen de Anforderungen festlegen.
+1 Verkehrsintensive Einrichtungen, die mehr als 2000 Personenwagenfahrten pro Tag
+generieren können, müssen mit öffentlichen Verkehrsmitteln und für den Langsamverkehr gut erreichbar sein. Die Gemeinde kann im Baureglement weitergehende
+Anforderungen festlegen.
 2 Wer verkehrsintensive Einrichtungen errichten, wesentlich ändern oder erweitern
 will, hat in einem Bericht zuhanden der Gemeindebehörde darzulegen, ob die Anforderungen gemäss Absatz 1 erfüllt sind oder wie sie erfüllt werden können.
 3 Soweit erforderlich legt die Gemeindebehörde auf der Grundlage des Berichtes im
@@ -796,7 +811,8 @@ richtet sich nach dem Gesetz über Strassen und Wege 1).
 Wald und Ufergehölze2)
 1 Der Abstand von Bauten und Anlagen beträgt gegenüber Wald 25 m, gegenüber
 Ufergehölzen 15 m.
-2 Die Gemeindebehörde kann aus besonderen Gründen in Sondernutzungsplänen andere Abstände vorsehen.
+2 Die Gemeindebehörde kann aus besonderen Gründen in Sondernutzungsplänen
+andere Abstände vorsehen.
 
 1)
 2)
@@ -813,7 +829,8 @@ Planungs- und Baugesetz (PBG)
 § 76
 Gewässer
 1 Ist die Lage von Bauten und Anlagen nicht durch besondere gesetzliche Vorschriften bestimmt, beträgt der Abstand gegenüber Seen, Weihern und Flüssen 30 m, gegenüber Bächen und Kanälen 15 m.
-2 Die Gemeindebehörde kann aus besonderen Gründen in Sondernutzungsplänen andere Abstände vorsehen.
+2 Die Gemeindebehörde kann aus besonderen Gründen in Sondernutzungsplänen
+andere Abstände vorsehen.
 § 77
 Näherbaurecht
 1 Der vorgeschriebene Grenzabstand kann mit schriftlicher Zustimmung des benachbarten Grundeigentümers und mit Bewilligung der Gemeindebehörde herabgesetzt
@@ -837,7 +854,8 @@ Teilung eines überbauten Grundstücks
 1 Soll bei einem Grundstück im Baugebiet die Grenze korrigiert werden, so benachrichtigt das Grundbuchamt nach dem Vorliegen der Geometer-Mutation die zuständige Gemeindebehörde.
 2 Wird die Ausnützung durch die Teilung auf ein anderes Grundstück verlagert, so
 stellt die zuständige Gemeindebehörde durch Verfügung fest, in welchem Mass dieses Grundstück bereits in die Berechnung der Ausnützung einbezogen worden ist.
-Die Vorbelastung der Ausnützung ist im Grundbuch als öffentlich-rechtliche Eigen tumsbeschränkung anzumerken.
+Die Vorbelastung der Ausnützung ist im Grundbuch als öffentlich-rechtliche
+Eigentumsbeschränkung anzumerken.
 
 21
 
@@ -850,7 +868,7 @@ Inanspruchnahme anderer Grundstücke
 1 Die Gemeindebehörde bewilligt die Inanspruchnahme von angrenzenden oder
 durch unbedeutende Unterbrüche getrennten Grundstücken in derselben Nutzungszone zur Berechnung der Nutzungsziffern, wenn die betroffenen Grundeigentümer
 sich schriftlich zu einem Verzicht auf die Nutzung im vereinbarten Umfang verpflichten und keine öffentlichen Interessen entgegenstehen.
-2 Die Gemeindebehörde lässt den Transfer im Grundbuch als Eigentumsbeschrän kung anmerken.
+2 Die Gemeindebehörde lässt den Transfer im Grundbuch als Eigentumsbeschränkung anmerken.
 
 6.1.5. Beschaffenheit
 § 82
@@ -888,14 +906,13 @@ Planungs- und Baugesetz (PBG)
 6.1.6. Nebenanlagen, Ersatzabgaben
 § 86
 Spielplätze, Freizeitflächen
-1 Bei Mehrfamilienhäusern sind auf privatem Grund entsprechend den örtlichen Verhältnissen und nach Massgabe von Zahl und Art der Wohnungen angemessene
-Spielplätze oder Freizeitflächen an geeigneter Lage zu erstellen und dauernd zu unterhalten.
+1 Bei Mehrfamilienhäusern sind auf privatem Grund entsprechend den örtlichen Verhältnissen und nach Massgabe von Zahl und Art der Wohnungen angemessene Spielplätze oder Freizeitflächen an geeigneter Lage zu erstellen und dauernd zu unterhalten.
 2 Die Gemeinde kann in der Bau- und Nutzungsordnung auch für andere Bebauungen Spielplätze oder Freizeitflächen vorsehen.
 3 Nach Möglichkeit sollen mehreren Gebäuden dienende Spielplätze oder Freizeitflächen geschaffen werden.
 § 87
 Ersatzabgaben
 1 Ist die Anlage der erforderlichen Spielplätze oder Freizeitflächen nicht möglich,
-sinnvoll oder zumutbar, kann der Bauherr zur Leistung einer Ersatzabgabe verpflichtet werden.
+sinnvoll oder zumutbar, kann der Bauherr zur Leistung einer Ersatzabgabe verpflich tet werden.
 2 Die Gemeinde legt Voraussetzungen, Höhe und Verwendungszweck der Ersatzabgabe in einem Reglement fest.
 § 88
 Parkfelder, Verkehrsflächen
@@ -925,12 +942,13 @@ Planungs- und Baugesetz (PBG)
 Ersatzabgabe
 1 Wer die vorgeschriebenen Parkfelder nicht erstellen kann, hat eine Ersatzabgabe zu
 leisten.
-2 Eine Ersatzabgabe ist nicht geschuldet, wenn die Pflicht zur Erstellung von Parkfeldern in der Bau- und Nutzungsordnung oder aufgrund wichtiger öffentlicher Interessen im Einzelfall aufgehoben wird.
+2 Eine Ersatzabgabe ist nicht geschuldet, wenn die Pflicht zur Erstellung von Parkfeldern in der Bau- und Nutzungsordnung oder aufgrund wichtiger öffentlicher In teressen im Einzelfall aufgehoben wird.
 3 Die Gemeinde legt Voraussetzungen, Höhe und Verwendungszweck der Ersatzabgabe in einem Reglement fest.
 § 90
 Verkehrsintensive Einrichtungen
-1 Parkierungsanlagen verkehrsintensiver Einrichtungen gemäss § 73 sowie von Einkaufszentren, Fachmärkten, Freizeitanlagen und Verwaltungen mit mehr als 100
-Parkplätzen sind in den kantonalen und regionalen Zentren sowie in den Agglomerationsgemeinden zu bewirtschaften.
+1 Parkierungsanlagen verkehrsintensiver Einrichtungen gemäss § 73 sowie von
+Einkaufszentren, Fachmärkten, Freizeitanlagen und Verwaltungen mit mehr als 100
+Parkplätzen sind in den kantonalen und regionalen Zentren sowie in den Agglomera tionsgemeinden zu bewirtschaften.
 2 Die Betreiber von Einrichtungen gemäss Absatz 1 erheben für die Benützung von
 Parkplätzen für Kundschaft und Angestellte Gebühren.
 3 Die Gebühren sind spätestens ab der 91. Parkminute zu erheben. Der Betrag darf
@@ -986,11 +1004,11 @@ möglich, sinnvoll und zumutbar anzupassen.
 6.3. Weitere Vorschriften
 § 95
 Öffentliche Einrichtungen auf Privatgrund
-1 Die Grundeigentümer haben das Anbringen insbesondere von Verkehrssignalen,
-öffentlichen Beleuchtungseinrichtungen, Verteilkabinen, Hydranten oder Tafeln mit
+1 Die Grundeigentümer haben das Anbringen insbesondere von Verkehrssignalen, öffentlichen Beleuchtungseinrichtungen, Verteilkabinen, Hydranten oder Tafeln mit
 Strassennamen, Höhenbezeichnungen oder Angaben über Werkleitungen an Bauten
 und Anlagen auf ihrem Grundstück zu dulden.
-2 Die Grundeigentümer sind vorher anzuhören. Sie haben Anspruch auf angemessene Berücksichtigung ihrer Wünsche sowie auf Ersatz von Schaden, der durch die Arbeiten entsteht.
+2 Die Grundeigentümer sind vorher anzuhören. Sie haben Anspruch auf angemessene
+Berücksichtigung ihrer Wünsche sowie auf Ersatz von Schaden, der durch die Arbeiten entsteht.
 3 Über streitige Ansprüche entscheidet die Enteignungskommission.
 
 25
@@ -1084,7 +1102,7 @@ sind.
 Visierpflicht
 1 Vor Einreichung des Baugesuchs sind Visiere aufzustellen, die den Standort und
 die Dimension des Vorhabens bezeichnen.
-2 Die Visiere sind bis zum rechtskräftigen Entscheid über das Baugesuch zu belas sen.
+2 Die Visiere sind bis zum rechtskräftigen Entscheid über das Baugesuch zu belassen.
 § 102
 Auflage
 1 Das Baugesuch ist während 20 Tagen öffentlich aufzulegen.
@@ -1103,7 +1121,7 @@ Planungs- und Baugesetz (PBG)
 
 § 103
 Einspracheverfahren
-1 Wer vom Bauvorhaben berührt ist und ein schutzwürdiges Interesse hat, kann wäh rend der Auflagefrist bei der Gemeindebehörde schriftlich und begründet Einsprache
+1 Wer vom Bauvorhaben berührt ist und ein schutzwürdiges Interesse hat, kann während der Auflagefrist bei der Gemeindebehörde schriftlich und begründet Einsprache
 erheben.
 2 Die Einsprachen sind zur Stellungnahme an den Bauherrn weiterzuleiten.
 3 Die Gemeindebehörde entscheidet nach Durchführung des Einspracheverfahrens
@@ -1112,18 +1130,19 @@ gleichzeitig über das Baugesuch und die öffentlich-rechtlichen Einsprachen.
 § 104
 Privatrechtliche Einsprachen gegen übermässige Einwirkungen
 1 Privatrechtliche Einsprachen gegen die Erstellung von Bauten und Anlagen sind,
-soweit der Tatbestand einer übermässigen Einwirkung auf fremdes Eigentum gemäss Artikel 684 des Schweizerischen Zivilgesetzbuches 1) streitig ist, im öffentlich-rechtlichen Verfahren zu entscheiden.
+soweit der Tatbestand einer übermässigen Einwirkung auf fremdes Eigentum gemäss
+Artikel 684 des Schweizerischen Zivilgesetzbuches 1) streitig ist, im öffentlich-rechtlichen Verfahren zu entscheiden.
 2 Die zuständige Behörde beurteilt Einsprachen nach Absatz 1 gleichzeitig mit dem
 Entscheid über die Baubewilligung.
 3 Im Rekurs- und Beschwerdeverfahren sind neue Rechtsbegehren, Behauptungen
-und Beweisanträge zulässig, soweit sie den Tatbestand einer übermässigen Einwirkung betreffen. Auf Begehren einer Partei hat das Verwaltungsgericht eine mündliche Verhandlung durchzuführen.
+und Beweisanträge zulässig, soweit sie den Tatbestand einer übermässigen Einwirkung betreffen. Auf Begehren einer Partei hat das Verwaltungsgericht eine mündli che Verhandlung durchzuführen.
 4 Gegen die Entscheide des Verwaltungsgerichts über die Anwendung von Artikel 684 des Schweizerischen Zivilgesetzbuches sind die gleichen Rechtsmittel an
 das Bundesgericht zulässig, wie sie gegen kantonal letztinstanzliche Entscheidungen
 in anderen Zivilstreitigkeiten gegeben sind.
 § 105
 Andere privatrechtliche Einsprachen
 1 Will ein Einsprecher an seiner Einsprache festhalten, soweit sie privatrechtlicher
-Natur ist und nicht den Tatbestand der übermässigen Einwirkung im Sinne von Arti kel 684 des Schweizerischen Zivilgesetzbuches betrifft, hat er innert 30 Tagen auf
+Natur ist und nicht den Tatbestand der übermässigen Einwirkung im Sinne von Artikel 684 des Schweizerischen Zivilgesetzbuches betrifft, hat er innert 30 Tagen auf
 Unterlassung des Bauvorhabens zu klagen. Die Frist beginnt mit Zustellung des Entscheides, durch den das Bauvorhaben erstinstanzlich bewilligt wird.
 2 Der Baustreit ist beim Friedensrichteramt am Ort der gelegenen Sache anhängig zu
 machen. Das Amt orientiert die Gemeindebehörde umgehend über den Eingang der
@@ -1198,10 +1217,11 @@ weiterer Bewilligungen oder der Zustimmung kantonaler oder kommunaler Behörden,
 zu koordinieren. Der Regierungsrat erlässt die Verfahrensvorschriften.
 2 Ist aufgrund besonderer Vorschriften vor Erlass der einzelnen Entscheide eine öffentliche Auflage vorgesehen, richten sich Ort und Dauer der Auflage nach dem
 Baubewilligungsverfahren.
-3 Zuständigkeit und Verfahren für die Anfechtung koordinierter Entscheide von Gemeinden oder kantonalen Ämtern richten sich nach dem Rechtsmittel, das gegen den
-Baubewilligungsentscheid zulässig ist.
+3 Zuständigkeit und Verfahren für die Anfechtung koordinierter Entscheide von
+Gemeinden oder kantonalen Ämtern richten sich nach dem Rechtsmittel, das gegen
+den Baubewilligungsentscheid zulässig ist.
 4 Sind Entscheide von Departementen mit der Baubewilligung zu koordinieren, ist
-gegen sämtliche koordinierten Entscheide nur Beschwerde an das Verwaltungsge richt zulässig.
+gegen sämtliche koordinierten Entscheide nur Beschwerde an das Verwaltungsgericht zulässig.
 § 113
 Parteistellung von Gemeinwesen
 1 Ist eine Gemeinde in einem umstrittenen Bewilligungsverfahren Partei und wäre
@@ -1262,18 +1282,16 @@ Widerhandlungen in Geschäftsbetrieben
 1 Wird eine Widerhandlung beim Besorgen der Angelegenheiten einer juristischen
 Person, einer Kollektiv- oder Kommanditgesellschaft, Einzelfirma oder Personengesamtheit ohne Rechtspersönlichkeit oder sonst in Ausübung geschäftlicher oder
 dienstlicher Verrichtungen für einen anderen begangen, finden die Strafbestimmungen auf jene natürlichen Personen Anwendung, die gehandelt haben oder hätten handeln sollen.
-2 Wer es als Geschäftsherr, Arbeitgeber, Auftraggeber oder Vertreter vorsätzlich
-oder fahrlässig in Verletzung einer Rechtspflicht unterlässt, eine Widerhandlung des
-Untergebenen, Beauftragten oder Vertreters abzuwenden oder in ihrer Wirkung aufzuheben, untersteht den Strafbestimmungen, die für den entsprechend handelnden
-Täter gelten.
+2 Wer es als Geschäftsherr, Arbeitgeber, Auftraggeber oder Vertreter vorsätzlich oder
+fahrlässig in Verletzung einer Rechtspflicht unterlässt, eine Widerhandlung des Untergebenen, Beauftragten oder Vertreters abzuwenden oder in ihrer Wirkung aufzuheben, untersteht den Strafbestimmungen, die für den entsprechend handelnden Täter gelten.
 3 Ist der Geschäftsherr, Arbeitgeber, Auftraggeber oder Vertretene eine juristische
 Person, Kollektiv- oder Kommanditgesellschaft, Einzelfirma oder Personengesamtheit ohne Rechtspersönlichkeit, wird Absatz 2 auf die schuldigen Organe, Organmitglieder, geschäftsführenden Gesellschafter, tatsächlich leitenden Personen oder Liquidatoren angewendet.
 
 7.4. Kosten
 § 119
 Gebühren, Auslagen
-1 Die Gemeinde ist befugt, für die Durchführung der baupolizeilichen Aufgaben kostendeckende Gebühren zu erheben und für die notwendigen Auslagen und externen
-Kosten Ersatz zu verlangen.
+1 Die Gemeinde ist befugt, für die Durchführung der baupolizeilichen Aufgaben
+kostendeckende Gebühren zu erheben und für die notwendigen Auslagen und externen Kosten Ersatz zu verlangen.
 2 Ansätze und Berechnungsfaktoren sind in einem Reglement festzulegen.
 
 32
@@ -1347,3 +1365,30 @@ in Kraft2).
 
 Änderung bisherigen Rechtes, ABl. 2012, Seite 30 ff.
 In Kraft gesetzt auf den 1. Januar 2013.
+
+700
+
+Planungs- und Baugesetz (PBG)
+
+Änderungstabelle - Nach Paragraph
+Element
+Erlass
+§ 27a
+
+Beschluss
+21.12.2011
+28.05.2014
+
+Inkrafttreten
+01.01.2013
+01.01.2015
+
+Änderung
+Erstfassung
+eingefügt
+
+Amtsblatt
+ABl. 1/2012
+23/2014
+
+35
