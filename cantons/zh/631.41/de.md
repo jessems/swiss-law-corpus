@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "631.41"
 title: "Verordnung über die Quellensteuer für ausländische Arbeitnehmer"
 lang: "de"
-version: "2010-08-01"
-source: "https://www.lexfind.ch/tolv/128833/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/128839/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22955"
 format: "pdf"
 ---
@@ -22,8 +22,8 @@ Der Regierungsrat beschliesst:
 A. Steuerpflicht
 § 1. 1 Ausländische Arbeitnehmer, welche die fremdenpolizeiliche I. Arbeitnehmer
 Niederlassungsbewilligung nicht besitzen, im Kanton jedoch steuer- mit Wohnsitz
-rechtlichen Wohnsitz oder Aufenthalt haben, unterliegen für Einkünf- im Kanton
-te im Sinne von § 4 einem Steuerabzug an der Quelle.
+rechtlichen Wohnsitz oder Aufenthalt haben, unterliegen für Einkünfte im Kanton
+im Sinne von § 4 einem Steuerabzug an der Quelle.
 2 Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe leben,
 werden im ordentlichen Verfahren veranlagt, wenn einer der Ehegatten das Schweizer Bürgerrecht oder die Niederlassungsbewilligung
 besitzt.
@@ -44,9 +44,9 @@ B. Steuerberechnung
 § 4.
 net.
 
-1
+1. 1. 15 - 87
 
-1. 10. 10 - 70
+1
 
 Die Quellensteuer wird von den Bruttoeinkünften berech- I. Steuerbare
 Leistungen
@@ -112,8 +112,7 @@ als der durch die Finanzdirektion festgelegte Betrag, wird, falls Wohn- Veranlag
 sitz oder Aufenthalt im Kanton besteht, eine nachträgliche Veranlagung für das gesamte Einkommen und Vermögen durchgeführt. Die
 an der Quelle abgezogene Steuer wird dabei zinslos angerechnet.
 2 Dauert die Steuerpflicht im Kanton kein volles Kalenderjahr, sind
-die an der Quelle besteuerten, auf zwölf Monate umgerechneten
-Bruttoeinkünfte massgebend.
+die an der Quelle besteuerten, auf zwölf Monate umgerechneten Bruttoeinkünfte massgebend.
 3 In den Folgejahren wird bis zum Ende der Quellensteuerpflicht
 eine nachträgliche Veranlagung für das gesamte Einkommen und Vermögen auch dann durchgeführt, wenn die durch die Finanzdirektion
 festgelegte Limite vorübergehend oder dauernd wieder unterschritten
@@ -140,7 +139,7 @@ im ordentlichen Verfahren veranlagt.
 2 Der Steuerpflichtige ist in diesen Fällen verpflichtet, fristgerecht
 eine Steuererklärung einzureichen.
 
-1. 10. 10 - 70
+1. 1. 15 - 87
 
 3
 
@@ -215,12 +214,12 @@ Quelle unterworfenen Steuerpflichtigen, die fortan im ordentlichen Steueramtes
 Verfahren zu veranlagen sind.
 
 E. Erhebung der Quellensteuer im interkantonalen Verhältnis
-§ 19. Ist die der Quellensteuer unterliegende Person nicht im I. AusserKanton steuerpflichtig, überweist das kantonale Steueramt die ein- kantonale
-gegangenen Steuerbeträge der Steuerbehörde des zur Besteuerung Steuerpflichtige
-befugten Kantons.
-§ 20. 1 Steuerpflichtige mit ausserkantonalem Schuldner der steuer- II. Ausserbaren Leistung unterliegen der Quellensteuer nach Massgabe dieser kantonale
+§ 19. Ist die der Quellensteuer unterliegende Person nicht im Kan- I. Ausserton steuerpflichtig, überweist das kantonale Steueramt die eingegan- kantonale
+genen Steuerbeträge der Steuerbehörde des zur Besteuerung befugten Steuerpflichtige
+Kantons.
+§ 20. 1 Steuerpflichtige mit ausserkantonalem Schuldner der II. Aussersteuerbaren Leistung unterliegen der Quellensteuer nach Massgabe kantonale
 Schuldner
-Verordnung.
+dieser Verordnung.
 2 Die vom ausserkantonalen Schuldner abgezogene und überwiesene Steuer wird an die nach Massgabe dieser Verordnung geschuldete
 Steuer angerechnet.
 3 Dem Steuerpflichtigen werden zu viel bezogene Steuern zinslos
@@ -236,7 +235,7 @@ mittelverfahren sowie Steuerstrafrecht finden auf die Erhebung der
 Quellensteuern sinngemäss Anwendung.
 § 22. Die Durchführung der Quellenbesteuerung obliegt dem II. Durchkantonalen Steueramt in Zusammenarbeit mit dem Schuldner der führung
 steuerbaren Leistung sowie den Gemeindesteuerämtern.
-1. 10. 10 - 70
+1. 1. 15 - 87
 
 5
 
@@ -303,8 +302,8 @@ Quellensteuerverordnung I
 renz zurückzahlen.
 2 Das kantonale Steueramt kann dem Steuerpflichtigen zu viel
 abgezogene und abgerechnete Quellensteuern auch direkt zurückerstatten.
-§ 31. 1 Der Schuldner der steuerbaren Leistung erhält für seine IX. BezugsMitwirkung eine Bezugsprovision von 4% des abgelieferten Steuer- provision
-betrags.
+§ 31. 1 Der Schuldner der steuerbaren Leistung erhält für seine IX. BezugsMitwirkung eine Bezugsprovision von 3% des abgelieferten Steuer- provision
+betrages.7
 2 Verletzt der Schuldner der steuerbaren Leistung seine Verfahrenspflichten, kann das kantonale Steueramt die Bezugsprovision herabsetzen. Muss mangels Einreichung einer Abrechnung vom kantonalen
 Steueramt eine Schätzung vorgenommen oder muss gemäss § 29 eine
 Nachforderung verfügt werden, entfällt die Bezugsprovision.6
@@ -333,7 +332,7 @@ dessteuer sowie für die Personalsteuer ausgeschieden.
 Gemeinde
 2 Den verbleibenden Betrag teilen sich der Kanton und die Gesamtheit der Gemeinden im Verhältnis der Staatssteuer zum gewogenen
 Mittel der Gemeindesteuern.
-1. 10. 10 - 70
+1. 1. 15 - 87
 
 7
 
@@ -380,22 +379,22 @@ II. Nachträgliche
 Veranlagung
 
 § 41. Steuerpflichtige, die 1994 der nachträglichen Veranlagung
-unterlagen, werden bis Ende 1995 im nachträglichen Verfahren veranlagt, auch wenn die durch die Finanzdirekton ab 1. Januar 1995 festgelegte Limite unterschritten wird.
+unterlagen, werden bis Ende 1995 im nachträglichen Verfahren veranlagt, auch wenn die durch die Finanzdirektion ab 1. Januar 1995 festgelegte Limite unterschritten wird.
 
 III. Inkrafttreten
 
 § 42. Die Verordnung tritt nach Genehmigung durch den Kantonsrat am 1. Januar 1995 in Kraft.
-
 1
 
 OS 52, 760.
 LS 631.1.
 3 LS 631.11.
-4 Fassung gemäss RRB vom 3. Juni 1998 (OS 54, 617). In Kraft seit 1. Januar
-1999.
+4 Fassung gemäss RRB vom 3. Juni 1998 (OS 54, 617). In Kraft seit 1. Januar 1999.
 5 Aufgehoben durch RRB vom 3. Juni 1998 (OS 54, 617).
 6 Fassung gemäss RRB vom 30. Juni 2010 (OS 65, 466; ABl 2010, 1481). In Kraft
 seit 1. August 2010.
+7 Fassung gemäss RRB vom 2. Juli 2014 (OS 69, 335; ABl 2014-07-11). In Kraft
+seit 1. Januar 2015.
 2
 
 8
