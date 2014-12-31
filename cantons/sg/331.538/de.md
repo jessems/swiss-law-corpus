@@ -1,29 +1,29 @@
 ---
 jurisdiction: "SG"
 number: "331.538"
-title: "Regierungsbeschluss über die Prämienverbilligung 2014 für Personen im Kanton St.Gallen"
+title: "Regierungsbeschluss über die Prämienverbilligung 2015 für Personen im Kanton St.Gallen"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/331.538/versions/1539/show_as_json"
+version: "2015-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/331.538/versions/1846/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14408"
 format: "lexwork"
 ---
 
 331.538
 
-Regierungsbeschluss<br>über die Prämienverbilligung 2014 für Personen im Kanton St.Gallen
+Regierungsbeschluss<br>über die Prämienverbilligung 2015 für Personen im Kanton St.Gallen
 
-vom 10.12.2013 (Stand 01.01.2014)
+vom 09.12.2014 (Stand 01.01.2015)
 
 Die Regierung des Kantons St.Gallen
 
 erlässt
 
-gestützt auf Art. 19 der Verordnung zum Einführungsgesetz zur Bundesgesetzgebung über die Krankenversicherung vom 12. Dezember1995[^1]
+gestützt auf Art. 19 der Verordnung zum Einführungsgesetz zur Bundesgesetzgebung über die Krankenversicherung vom 12. Dezember 1995[^1]
 
 als Beschluss:[^2]
 
-# (I.) I. Referenzprämien
+# (1.) I. Referenzprämien
 
 ###### Art. 1 Prämienregionen a) Grundsatz
 
@@ -31,28 +31,28 @@ als Beschluss:[^2]
 
 ###### Art. 2 b) Zugehörigkeit
 
-<sup>1</sup> Die Zugehörigkeit zur Prämienregion richtet sich nach dem steuerrechtlichen Wohnsitz am 1. Januar des Jahres der Prämienverbilligung.
+<sup>1</sup> Die Zugehörigkeit zur Prämienregion richtet sich nach dem zivilrechtlichen Wohnsitz am 1. Januar des Jahres der Prämienverbilligung.
 
-<sup>2</sup> Für Zuzügerinnen und Zuzüger aus dem Ausland sowie für erwerbstätige vorläufig aufgenommene Ausländerinnen und Ausländer (Ausweis F), erwerbstätige Asylsuchende (Ausweis N) und Kurzaufenthalterinnen und Kurzaufenthalter (Ausweis L) mit einer ununterbrochenen Aufenthaltsdauer ab einem Jahr richtet sich die Referenzprämie nach dem steuerrechtlichen Wohnsitz im Zeitpunkt der Antragstellung. Eine Änderung in der Zugehörigkeit zur Prämienregion wird im Folgejahr berücksichtigt.
+<sup>2</sup> Für Zuzügerinnen und Zuzüger aus dem Ausland sowie für erwerbstätige, vorläufig aufgenommene Ausländerinnen und Ausländer (Ausweis F), erwerbstätige Asylsuchende (Ausweis N) und Kurzaufenthalterinnen und Kurzaufenthalter (Ausweis L) mit einer ununterbrochenen Aufenthaltsdauer ab einem Jahr richtet sich die Referenzprämie nach dem zivilrechtlichen Wohnsitz im Zeitpunkt der Antragstellung.
 
 ###### Art. 3 Höhe
 
 <sup>1</sup> Die regionalen Referenzprämien betragen:
 
-- a) für eine erwachsene Person
-  -  Region 1: Fr. 3742.20
-  -  Region 2: Fr. 3394.20
-  -  Region 3: Fr. 3279.–
+- a) für eine erwachsene Person ab dem 26. Altersjahr
+  -  Region 1: Fr. 3867.00
+  -  Region 2: Fr. 3520.20
+  -  Region 3: Fr. 3387.00
 - b) für eine erwachsene Person bis zum vollendeten 25. Altersjahr
-  -  Region 1: Fr. 3548.40
-  -  Region 2: Fr. 3235.20
-  -  Region 3: Fr. 3130.80
+  -  Region 1: Fr. 3718.80
+  -  Region 2: Fr. 3404.40
+  -  Region 3: Fr. 3262.80
 - c) für ein Kind
-  -  Region 1: Fr. 844.80
-  -  Region 2: Fr. 775.20
-  -  Region 3: Fr. 756.–
+  -  Region 1: Fr. 866.40
+  -  Region 2: Fr. 789.60
+  -  Region 3: Fr. 768.00
 
-# (II.) II. Belastungsgrenzen
+# (2.) II. Belastungsgrenzen
 
 ###### Art. 4 Massgebendes Einkommen
 
@@ -63,27 +63,27 @@ als Beschluss:[^2]
 <sup>1</sup> Die Belastungsgrenzen in Prozent betragen:
 
 - a) für Alleinstehende ohne Kinder
-  -  massgebendes Einkommen bis Fr. 7500.–: 11,8 Prozent
-  -  massgebendes Einkommen bis Fr. 7501.– bis 12 500.–: 13,8 Prozent
-  -  massgebendes Einkommen ab Fr. 12 501.–: 14,8 Prozent
+  -  massgebendes Einkommen bis Fr. 7500.–: 12,4 Prozent
+  -  massgebendes Einkommen von Fr. 7501.– bis Fr. 12 500.–: 14,4 Prozent
+  -  massgebendes Einkommen ab Fr. 12 501.–: 15,4 Prozent
 - b) für Verheiratete ohne Kinder
-  -  massgebendes Einkommen bis Fr. 10 000.–: 11,8 Prozent
-  -  massgebendes Einkommen bis Fr. 10 001.– bis 15 000.–: 13,8 Prozent
-  -  massgebendes Einkommen ab Fr. 15 001.–: 14,8 Prozent
+  -  massgebendes Einkommen bis Fr. 10 000.–: 12,4 Prozent
+  -  massgebendes Einkommen von Fr. 10 001.– bis Fr. 15 000.–: 14,4 Prozent
+  -  massgebendes Einkommen ab Fr. 15 001.–: 15,4 Prozent
 - c) für Alleinstehende mit Kindern
-  -  massgebendes Einkommen bis Fr. 10 000.–: 11,8 Prozent
-  -  massgebendes Einkommen bis Fr. 10 001.– bis 15 000.–: 13,8 Prozent
-  -  massgebendes Einkommen ab Fr. 15 001.–: 15,8 Prozent
+  -  massgebendes Einkommen bis Fr. 10 000.–: 12,4 Prozent
+  -  massgebendes Einkommen von Fr. 10 001.– bis Fr. 15 000.–: 14,4 Prozent
+  -  massgebendes Einkommen ab Fr. 15 001.–: 16,4 Prozent
 - d) für Verheiratete mit Kindern
-  -  massgebendes Einkommen bis Fr. 15 000.–: 11,8 Prozent
-  -  massgebendes Einkommen bis Fr. 15 001.– bis 20 000.–: 13,8 Prozent
-  -  massgebendes Einkommen ab Fr. 20 001.–: 15,8 Prozent
+  -  massgebendes Einkommen bis Fr. 15 000.–: 12,4 Prozent
+  -  massgebendes Einkommen von Fr. 15 001.– bis Fr. 20 000.–: 14,4 Prozent
+  -  massgebendes Einkommen ab Fr. 20 001.–: 16,4 Prozent
 
-# (III.) III. Obergrenze des Einkommens
+# (3.) III. Obergrenze des Einkommens
 
-###### Art. 6 Betrag a) bei zivilrechtlichem Wohnsitz im Kanton
+###### Art. 6 Betrag a) ordentlich besteuerte Personen
 
-<sup>1</sup> Die massgebende Obergrenze des Reineinkommens zur Verbilligung der Referenzprämien nach Art. 65 Abs. 1bis des Bundesgesetzes über die Krankenversicherung vom 18. März 1994[^4] beträgt bei Personen mit zivilrechtlichem Wohnsitz im Kanton:
+<sup>1</sup> Die massgebende Obergrenze des Reineinkommens zur Verbilligung der Referenzprämien nach Art. 65 Abs. 1bis des Bundesgesetzes über die Krankenversicherung vom 18. März 1994[^4] beträgt bei ordentlich besteuerten Personen:
 
 - a) für Alleinstehende ohne Kinder Fr. 25 000.–
 - b) für Alleinstehende mit einem Kind Fr. 45 000.–
@@ -98,11 +98,11 @@ als Beschluss:[^2]
 - k) für Verheiratete mit vier Kindern Fr. 77 500.–
 - l) für Verheiratete mit fünf und mehr Kindern Fr. 80 000.–
 
-<sup>2</sup> Art. 12 Abs. 3 und 4 der Verordnung zum Einführungsgesetz zur Bundesgesetzgebung über die Krankenversicherung vom 12. Dezember 1995[^5] werden sachgemäss angewendet.
+<sup>2</sup> Art. 12 Abs. 3 der Verordnung zum Einführungsgesetz zur Bundesgesetzgebung über die Krankenversicherung vom 12. Dezember 1995[^5] wird sachgemäss angewendet.
 
-###### Art. 7 b) bei Jahresaufenthalt
+###### Art. 7 b) quellenbesteuerte Personen
 
-<sup>1</sup> Die massgebende Obergrenze des Bruttoeinkommens zur Verbilligung der Referenzprämien nach Art. 65 Abs. 1 des Bundesgesetzes über die Krankenversicherung vom 18. März 1994[^6] beträgt bei quellenbesteuerten Personen mit fremdenpolizeilicher Bewilligung zum Jahresaufenthalt im Kanton:
+<sup>1</sup> Die massgebende Obergrenze des Bruttoeinkommens zur Verbilligung der Referenzprämien nach Art. 65 Abs. 1bis des Bundesgesetzes über die Krankenversicherung vom 18. März 1994[^6] beträgt bei quellenbesteuerten Personen im Kanton:
 
 - a) für Alleinstehende ohne Kinder Fr. 33 400.–
 - b) für Alleinstehende mit einem Kind Fr. 60 000.–
@@ -117,37 +117,34 @@ als Beschluss:[^2]
 - k) für Verheiratete mit vier Kindern Fr. 103 400.–
 - l) für Verheiratete mit fünf und mehr Kindern Fr. 106 700.–
 
-<sup>2</sup> Art. 12 Abs. 3 und 4 der Verordnung zum Einführungsgesetz zur Bundesgesetzgebung über die Krankenversicherung vom 12. Dezember 1995[^7] werden sachgemäss angewendet.
+<sup>2</sup> Art. 12 Abs. 3 der Verordnung zum Einführungsgesetz zur Bundesgesetzgebung über die Krankenversicherung vom 12. Dezember 1995[^7] wird sachgemäss angewendet.
 
-# (IV.) IV. Schlussbestimmungen
+# (4.) IV. Schlussbestimmungen
 
-###### Art. 8 Aufhebung bisherigen Rechts
+###### Art. 8 [^8]
 
-<sup>1</sup> Der Regierungsbeschluss über die Prämienverbilligung 2013 für Personen im Kanton St.Gallen vom 4. Dezember 2012[^8] wird aufgehoben.
+###### Art. 9 [^9]
 
-###### Art. 9 Vollzugsbeginn
-
-<sup>1</sup> Dieser Erlass wird ab 1. Januar 2014 angewendet.
-
-nGS 2014–030
+nGS 2015-034
 
 # \* Änderungstabelle - Nach Bestimmung
 
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
-| Erlass | Grunderlass | 2014–030 | 10.12.2013 | 01.01.2014 |
+| Erlass | Grunderlass | 2015-034 | 09.12.2014 | 01.01.2015 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
 | Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
 |---|---|---|---|---|
-| 10.12.2013 | 01.01.2014 | Erlass | Grunderlass | 2014–030 |
+| 09.12.2014 | 01.01.2015 | Erlass | Grunderlass | 2015-034 |
 
 [^1]: sGS 331.111.
-[^2]: Im Amtsblatt veröffentlicht am 23. Dezember 2013, ABl 2013, 3519 ff.; in Vollzug ab 1. Januar 2014.
+[^2]: Im Amtsblatt veröffentlicht am 22. Dezember 2014, ABl 2014, 3548 ff.; in Vollzug ab 1. Januar 2015.
 [^3]: sGS 331.111.
 [^4]: SR 832.10.
 [^5]: sGS 331.111.
 [^6]: SR 832.10.
 [^7]: sGS 331.111.
-[^8]: nGS 48–31 (sGS 331.538).
+[^8]: Die Aufhebung bisherigen Rechts wird nicht aufgeführt.
+[^9]: Der Vollzugsbeginn wird nicht aufgeführt.
