@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/318"
 title: "Ordinanza del 13 aprile 2005 sul trasferimento internazionale dei beni culturali (Ordinanza sul trasferimento dei beni culturali, OTBC)"
 short: "OTBC"
 lang: "it"
-version: "2014-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/318/20140701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-318-20140701-it-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/318/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-318-20150101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul trasferimento internazionale dei beni culturali
 444.11
 
 (Ordinanza sul trasferimento dei beni culturali, OTBC)
-del 13 aprile 2005 (Stato 1° luglio 2014)
+del 13 aprile 2005 (Stato 1° gennaio 2015)
 
 Il Consiglio federale svizzero,
 visto l’articolo 31 della legge del 20 giugno 20031 sul trasferimento dei beni
@@ -53,7 +53,7 @@ Gabinetto delle stampe e il Centro Dürrenmatt di Neuchâtel,
 4. il Museo Vela di Ligornetto,
 5. il Museo degli automi musicali di Seewen,
 6. il Politecnico federale di Zurigo con le sue collezioni,
-
+7. la collezione d’arte e di beni culturali della Fondazione federale Gottfried Keller,
 RU 2005 1883
 1
 RS 444.1
@@ -66,10 +66,8 @@ Nuovo testo giusta l’art. 10 dell’O del 21 mag. 2014 sull’Elenco federale 
 
 Trasferimento dei beni culturali
 
-7.
 8.
 
-la collezione d’arte e di beni culturali della Fondazione federale Gottfried Keller,
 la Collezione d’arte della Confederazione;
 
 d.
@@ -106,8 +104,7 @@ d’arte e nelle aste pubbliche di trasferire un bene culturale;
 i.
 
 eventi straordinari:
-1. conflitti armati ai sensi dell’articolo 3 della legge federale del 6 ottobre
-19663 per la protezione dei beni culturali in caso di conflitto armato,
+1.3 conflitti armati,
 2. catastrofi naturali,
 3. altri eventi straordinari che minacciano il patrimonio culturale di uno
 Stato.
@@ -123,20 +120,21 @@ L’allacciamento all’Elenco federale è assicurato mediante collegamento iper
 L’Ufficio federale della cultura (UFC) disciplina le modalità dell’allacciamento
 d’intesa con i Cantoni.
 
-2
+2 La Confederazione garantisce alle autorità e al pubblico l’accesso illimitato e
+
+gratuito agli elenchi cantonali mediante procedure elettroniche di richiamo (Internet).
+3
 
 2
 
-RS 520.3
+Nuovo testo giusta il n. II 1 dell’all. all’O del 29 ott. 2014 sulla protezione dei beni
+culturali in caso di conflitti armati, catastrofi e situazioni d’emergenza, in vigore dal
+1° gen. 2015 (RU 2014 3555).
 
-Ordinanza sul trasferimento dei beni culturali
+O sul trasferimento dei beni culturali
 
 444.11
 
-2 La Confederazione garantisce alle autorità e al pubblico l’accesso illimitato e
-
-gratuito agli elenchi cantonali mediante procedure elettroniche di richiamo
-(Internet).
 3 I Cantoni sono responsabili del contenuto degli elenchi.
 
 Sezione 3: Importazione ed esportazione
@@ -145,7 +143,9 @@ Art. 3
 Domanda di autorizzazione per l’esportazione temporanea
 (art. 5 LTBC)
 
-1 La domanda di autorizzazione per l’esportazione di un bene culturale iscritto
+1 La
+
+domanda di autorizzazione per l’esportazione di un bene culturale iscritto
 nell’Elenco federale deve essere presentata al Servizio specializzato almeno 30
 giorni prima della prevista esportazione dalla Svizzera.
 2 La domanda deve indicare:
@@ -269,7 +269,7 @@ progetti previsti.
 
 4
 
-Ordinanza sul trasferimento dei beni culturali
+O sul trasferimento dei beni culturali
 
 Art. 9
 
@@ -420,7 +420,7 @@ stima di un bene culturale non oltrepassa i 5000 franchi, gli obblighi di cui ag
 articoli 15–17 LTBC decadono.
 6
 
-Ordinanza sul trasferimento dei beni culturali
+O sul trasferimento dei beni culturali
 
 444.11
 
@@ -568,7 +568,7 @@ Nuovo testo giusta il n. 7 dell’all. 9 all’O del 1° nov. 2006 sulle dogane,
 Nuovo testo giusta il n. 7 dell’all. 9 all’O del 1° nov. 2006 sulle dogane, in vigore dal
 1° mag. 2007 (RU 2007 1469).
 
-Ordinanza sul trasferimento dei beni culturali
+O sul trasferimento dei beni culturali
 
 Art. 24
 
