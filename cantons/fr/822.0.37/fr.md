@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "822.0.37"
 title: "Verordnung über die Referenztarife der Spitäler und Geburtshäuser"
 lang: "fr"
-version: "2013-10-01"
-source: "https://www.lexfind.ch/tolv/31609/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/31610/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6502"
 format: "pdf"
 ---
@@ -59,8 +59,8 @@ Fribourg répertoriés dans la liste hospitalière
 fribourgeoise
 b) pour les autres prestations
 
-9 700.–
-10 800.–
+9 550.–
+10 600.–
 
 Art. 1a
 Le tarif de référence selon l’article 41 al. 1bis, 2e phr., LAMal pour les
@@ -75,19 +75,19 @@ Fr.
 
 a) réadaptation générale, générale de type neurologique et
 pulmonaire
-673.–
+685.–
 b) réadaptation gériatrique
-670.–
+682.–
 c) réadaptation cardio-vasculaire
 636.–
 d) réadaptation en paraplégie
-1 319.–
+1 328.–
 e) neuroréhabilitation intensive
 763.–
 f) autres formes de réadaptation
 673.–
 g) soins palliatifs
-710.–
+722.–
 2 Le jour d’admission et tous les jours du séjour hospitalier, sans le jour de
 sortie et sans les jours entiers de congé, font partie de la durée du séjour
 (application des règles et définitions pour la facturation SwissDRG).
@@ -106,13 +106,14 @@ Hôpitaux et maisons de naissance, tarifs de référence – O
 psychiatrie
 
 822.0.37
-690.–
+715.–
 
-2 Les jours d’admission et de sortie ainsi que les congés jusqu’à deux jours
+2 Le jour d’admission et tous les jours du séjour hospitalier, sans le jour de
 
-sont considérés comme journées entières d’hospitalisation.
+sortie et sans les jours entiers de congé, font partie de la durée du séjour
+(application des règles et définitions pour la facturation SwissDRG).
+
 Art. 4
-
 Le tarif de référence est un tarif maximal. Il est appliqué uniquement
 lorsque le tarif de l’hôpital ou de la maison de naissance hors canton est
 égal au tarif de référence ou lui est supérieur. Lorsque le tarif de
