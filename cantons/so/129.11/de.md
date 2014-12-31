@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "129.11"
 title: "Notariatsverordnung"
 lang: "de"
-version: "2013-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/129.11/versions/4061/show_as_json"
+version: "2015-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/129.11/versions/4348/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15638"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Notariatsverordnung
 
-Vom 21.08.1959 (Stand 01.01.2013)
+Vom 21.08.1959 (Stand 01.01.2015)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -462,7 +462,7 @@ beschliesst:
 <sup>2</sup> Die Haftpflichtversicherung muss folgenden Anforderungen genügen:
 
 - a) Versicherer ist eine der Aufsicht des Bundes unterstehende Versicherungseinrichtung;
-- b) die Versicherungssumme beträgt pro Schadenereignis mindestens 1 Million Franken;
+- b)\* die Versicherungssumme beträgt mindestens 1 Million Franken pro Schadenereignis oder mindestens 2 Millionen Franken pro Jahr; sind mehrere Notare gemeinsam versichert (Kanzleiversicherung), beträgt die Versicherungssumme pro Jahr mindestens 2 Millionen Franken multipliziert mit deren Anzahl; bei Kanzleiversicherungen mit über 5 mitversicherten Notaren beträgt die Versicherungssumme pro Jahr mindestens 10 Millionen Franken;
 - c) ein allfällig vereinbarter Selbstbehalt für Vermögensschäden kann vom Versicherer dem Geschädigten gegenüber nicht geltend gemacht werden;
 - d) der Versicherungsschutz besteht für Schäden, die während der Dauer der Berufsausübung verursacht werden, auch wenn sie erst nach deren Beendigung bekannt und angemeldet werden;
 - e) der Versicherer verpflichtet sich, das Aussetzen oder Aufhören des Versicherungsschutzes der Staatskanzlei mitzuteilen.
@@ -580,6 +580,7 @@ GS 81, 168
 | 25.09.2012 | 01.01.2013 | § 45<sup>bis</sup> | eingefügt | GS 2012, 69 |
 | 25.09.2012 | 01.01.2013 | § 51 | Sachüberschrift geändert | GS 2012, 69 |
 | 25.09.2012 | 01.01.2013 | § 51<sup>bis</sup> | eingefügt | GS 2012, 69 |
+| 28.10.2014 | 01.01.2015 | § 61 Abs. 2, b) | geändert | GS 2014, 48 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -621,6 +622,7 @@ GS 81, 168
 | § 57 | 11.09.1966 | 01.01.1967 | aufgehoben | - |
 | § 58 | 11.09.1966 | 01.01.1967 | aufgehoben | - |
 | § 61 | 12.02.1991 | 01.05.1991 | totalrevidiert | - |
+| § 61 Abs. 2, b) | 28.10.2014 | 01.01.2015 | geändert | GS 2014, 48 |
 | § 62 | 12.02.1991 | 01.05.1991 | aufgehoben | - |
 | § 67 | 28.09.2010 | 01.01.2011 | totalrevidiert | - |
 | § 71 | 12.02.1991 | 01.05.1991 | totalrevidiert | - |
