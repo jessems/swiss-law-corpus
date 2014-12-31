@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/748"
 title: "Verordnung vom 19. November 2003 über die Berufsbildung (Berufsbildungsverordnung, BBV)"
 short: "BBV"
 lang: "de"
-version: "2014-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/748/20140701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-748-20140701-de-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/748/20150101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-748-20150101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 412.101
 
 (Berufsbildungsverordnung, BBV)
-vom 19. November 2003 (Stand am 1. Juli 2014)
+vom 19. November 2003 (Stand am 1. Januar 2015)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 65 Absatz 1 des Berufsbildungsgesetzes
@@ -517,10 +517,10 @@ Berufsbildungsverordnung
 412.101
 
 5. Abschnitt: Überbetriebliche Kurse und vergleichbare dritte Lernorte
-Art. 21
 (Art. 23 BBG)
-1 Die Kantone unterstützen die Organisationen der Arbeitswelt bei der Bildung von
 
+Art. 21
+1 Die Kantone unterstützen die Organisationen der Arbeitswelt bei der Bildung von
 Trägerschaften für überbetriebliche Kurse und vergleichbare dritte Lernorte.
 2 Die Beteiligung der Betriebe an den Kosten für überbetriebliche Kurse und ver-
 
@@ -530,15 +530,17 @@ gleichbare dritte Lernorte darf die Vollkosten nicht übersteigen.
 überbetrieblichen Kurse und vergleichbarer dritter Lernorte entstehen.
 
 6. Abschnitt: Eidgenössische Berufsmaturität
-Art. 229
 (Art. 25 BBG)
 
+Art. 229
 Die eidgenössische Berufsmaturität richtet sich nach der Berufsmaturitätsverordnung vom 24. Juni 200910.
 
 3. Kapitel:
-Art. 23
 
 Höhere Berufsbildung
+
+Art. 23
+
 Allgemeine Bestimmungen
 (Art. 27 BBG)
 
@@ -657,8 +659,9 @@ Höhere Fachschulen
 Die höheren Fachschulen werden in einer Verordnung des Departements für Wirtschaft, Bildung und Forschung (WBF)11 über die Bildungsgänge der höheren Fachschulen geregelt.
 
 4. Kapitel: Berufsorientierte Weiterbildung
-Art. 29
 (Art. 32 BBG)
+
+Art. 29
 1 Der Bund beteiligt sich an Massnahmen, die die Koordination, die Qualität und die
 
 Transparenz des Weiterbildungsangebotes, das berufsorientiert genutzt werden kann,
@@ -771,9 +774,6 @@ Organisationen der Arbeitswelt haben ein Vorschlagsrecht.
 2 Die Prüfungsexpertinnen und -experten halten die Resultate sowie ihre Beobach-
 
 tungen während des Qualifikationsverfahrens schriftlich fest, einschliesslich Einwände der Kandidatinnen und Kandidaten.
-3 Benötigt eine Kandidatin oder ein Kandidat auf Grund einer Behinderung beson-
-
-dere Hilfsmittel oder mehr Zeit, so wird dies angemessen gewährt.
 
 12
 
@@ -781,6 +781,9 @@ Berufsbildungsverordnung
 
 412.101
 
+3 Benötigt eine Kandidatin oder ein Kandidat auf Grund einer Behinderung beson-
+
+dere Hilfsmittel oder mehr Zeit, so wird dies angemessen gewährt.
 4 In Fächern, die zweisprachig unterrichtet wurden, kann die Prüfung ganz oder
 
 teilweise in der zweiten Sprache stattfinden.
@@ -841,20 +844,20 @@ der Inhaberin oder des Inhabers auf eine geeignete Weise veröffentlichen.
 
 betroffenen Person ein. Diese kann ihre Zustimmung ohne Angabe von Gründen
 verweigern oder nachträglich rückgängig machen.
+
+13
+
+412.101
 Art. 38
+
+Berufsbildung
 
 Titel
 (Art. 19 Abs. 2 Bst. e, Art. 28 Abs. 2 und 29 Abs. 3 BBG)
 
 1 Das SBFI führt ein Verzeichnis der geschützten Titel in den Landessprachen. Es
+
 kann zusätzlich englische Titel benennen, wenn diese international eindeutig sind.
-
-13
-
-412.101
-
-Berufsbildung
-
 2 Auf Antrag der Inhaberin oder des Inhabers des Titels stellt das SBFI ein Doku-
 
 ment mit einer Beschreibung des Inhalts der Bildung oder der fachlichen Qualifikation in Englisch aus. …13
@@ -901,10 +904,6 @@ für Berufsbildnerinnen und Berufsbildner, die einen 40-stündigen Kurs besuchen
 2 Wer die Mindestanforderungen nicht bereits bei Aufnahme seiner Tätigkeit erfüllt,
 
 hat die entsprechenden Qualifikationen innerhalb von fünf Jahren nachzuholen.
-3 Über fachliche Gleichwertigkeiten einzelner Berufsbildungsverantwortlicher ent-
-
-scheidet die kantonale Behörde nach Rücksprache mit den Anbietern der entsprechenden Bildung.
-
 13
 
 14
@@ -916,6 +915,9 @@ Berufsbildungsverordnung
 
 412.101
 
+3 Über fachliche Gleichwertigkeiten einzelner Berufsbildungsverantwortlicher ent-
+
+scheidet die kantonale Behörde nach Rücksprache mit den Anbietern der entsprechenden Bildung.
 4 Für die Bildung in bestimmten Berufen können über die Mindestanforderungen
 
 nach dieser Verordnung hinausgehende Anforderungen aufgestellt werden. Diese
@@ -971,19 +973,19 @@ eine berufspädagogische Qualifikation im Äquivalent von 100 Lernstunden.
 2 Anstelle der Lernstunden nach Absatz 1 Buchstabe c können 40 Kursstunden
 
 treten. Diese werden durch einen Kursausweis bestätigt.
+
+15
+
+412.101
 Art. 45
+
+Berufsbildung
 
 Andere Berufsbildnerinnen und Berufsbildner
 (Art. 45 BBG)
 
 Berufsbildnerinnen und Berufsbildner in überbetrieblichen Kursen und vergleichbaren dritten Lernorten sowie in Lehrwerkstätten und anderen für die Bildung in
 beruflicher Praxis anerkannten Institutionen verfügen über:
-15
-
-412.101
-
-Berufsbildung
-
 a.
 
 einen Abschluss der höheren Berufsbildung oder eine gleichwertige Qualifikation auf dem Gebiet, in dem sie unterrichten;
@@ -1034,6 +1036,11 @@ eine berufspädagogische Bildung von:
 3 Für das Erteilen von allgemeinbildendem Unterricht, von Sportunterricht oder von
 
 Fächern, die ein Hochschulstudium voraussetzen, ist erforderlich:
+
+14
+
+16
+
 a.
 
 eine Lehrbefähigung für die obligatorische Schule, ergänzt durch eine Zusatzqualifikation für allgemeinbildenden Unterricht beziehungsweise für
@@ -1047,7 +1054,14 @@ c.
 
 ein entsprechendes Hochschulstudium, ergänzt durch eine berufspädagogische Bildung von 1800 Lernstunden.14
 
+Fassung gemäss Art. 82 Ziff. 3 der Sportförderungsverordnung vom 23. Mai 2012, in
+Kraft seit 1. Okt. 2012 (AS 2012 3967).
+
+Berufsbildungsverordnung
+
 Art. 47
+
+412.101
 
 Nebenberufliche Bildungstätigkeit
 (Art. 45 und 46 BBG)
@@ -1060,17 +1074,6 @@ Berufstätigkeit auf dem entsprechenden Gebiet aus.
 2 Die Tätigkeit im Hauptberuf umfasst mindestens die Hälfte der wöchentlichen
 
 Arbeitszeit.
-14
-
-16
-
-Fassung gemäss Art. 82 Ziff. 3 der Sportförderungsverordnung vom 23. Mai 2012, in
-Kraft seit 1. Okt. 2012 (AS 2012 3967).
-
-Berufsbildungsverordnung
-
-412.101
-
 3 Wer weniger als durchschnittlich vier Wochenstunden unterrichtet, unterliegt nicht
 
 den Vorschriften nach den Artikeln 45 Buchstabe c und 46 Absatz 2 Buchstabe b
@@ -1124,9 +1127,6 @@ Rahmenlehrpläne
 
 menlehrpläne. Diese regeln die zeitlichen Anteile, die inhaltliche Zusammensetzung
 und die vertiefende Praxis nach den jeweiligen Anforderungen an die Berufsbildungsverantwortlichen.
-2 Die zuständige Institution organisiert die Bildungsgänge. Diese verbinden Fach-
-
-kompetenz mit berufspädagogischer Handlungskompetenz.
 
 17
 
@@ -1134,10 +1134,14 @@ kompetenz mit berufspädagogischer Handlungskompetenz.
 
 Berufsbildung
 
+2 Die zuständige Institution organisiert die Bildungsgänge. Diese verbinden Fach-
+
+kompetenz mit berufspädagogischer Handlungskompetenz.
+
 4. Abschnitt: Kurse für Prüfungsexpertinnen und -experten
-Art. 50
 (Art. 47 BBG)
 
+Art. 50
 Das SBFI sorgt in Zusammenarbeit mit den Kantonen und den für das Qualifikationsverfahren zuständigen Organisationen der Arbeitswelt für ein Kursangebot für
 Prüfungsexpertinnen und -experten und bietet diese zu Kursen auf.
 
@@ -1415,8 +1419,9 @@ Pauschalbeiträge nach Artikel 53 BBG.
 Berufsbildung
 
 2. Abschnitt: Pauschalbeiträge
-Art. 62
 (Art. 53 BBG)
+
+Art. 62
 1 Der Kredit des Bundes für Pauschalbeiträge an die Kantone nach Artikel 53 BBG
 
 wird wie folgt aufgeteilt:
@@ -1596,9 +1601,9 @@ c.
 die Information über die Ergebnisse und deren Verbreitung.
 
 4. Abschnitt: Kürzung oder Verweigerung von Bundesbeiträgen
-Art. 67
 (Art. 58 BBG)
 
+Art. 67
 Die Kürzung oder Verweigerung von Bundesbeiträgen nach Artikel 58 BBG bemisst
 sich nach der Schwere der Pflichtverletzung des Beitragsempfängers. Die Kürzung
 beträgt höchstens ein Drittel.
@@ -1624,18 +1629,16 @@ in ihrer Region.
 2 Der Antrag wird schriftlich beim SBFI eingereicht und enthält namentlich folgende
 Angaben:
 
+a.
 19
 
 24
 
+zu fördernde Massnahmen;
 Eingefügt durch Ziff. I der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 6005).
 
 Berufsbildungsverordnung
-
-a.
-
-zu fördernde Massnahmen;
 
 b.
 
@@ -1691,7 +1694,10 @@ Revision
 2 Für die Buchführung der vom Bundesrat für verbindlich erklärten Berufsbildungs-
 
 fonds gelten die Bestimmungen nach den Artikeln 957–964 des Obligationenrechts24.
+3 Die Rechnungen der vom Bundesrat für verbindlich erklärten Fonds werden jähr-
 
+lich durch unabhängige Stellen revidiert. Die Revisionsberichte werden dem SBFI
+zur Kenntnisnahme eingereicht.
 20
 21
 22
@@ -1713,63 +1719,58 @@ SR 220
 
 Berufsbildung
 
-3 Die Rechnungen der vom Bundesrat für verbindlich erklärten Fonds werden jähr-
+9. Kapitel: Anerkennung ausländischer Abschlüsse25
+Art. 6926
 
-lich durch unabhängige Stellen revidiert. Die Revisionsberichte werden dem SBFI
-zur Kenntnisnahme eingereicht.
-
-9. Kapitel: Ausländische Diplome und Ausweise
-Art. 69
-
-Anerkennung
+Eintreten
 (Art. 68 BBG)
 
-1 Das SBFI anerkennt ausländische Diplome und Ausweise, wenn diese:
-
+Das SBFI oder Dritte (gemäss Art. 67 BBG) vergleichen auf Gesuch hin einen
+ausländischen Abschluss mit einem entsprechenden schweizerischen Abschluss der
+Berufsbildung, wenn:
 a.
 
-im Herkunftsstaat staatlich ausgestellt oder staatlich anerkannt sind; und
+der ausländische Abschluss auf staatlichen Rechts- oder Verwaltungsvorschriften beruht und von der zuständigen Behörde oder Institution im Herkunftsstaat verliehen worden ist; und
 
 b.
 
-einem schweizerischen Ausweis oder Titel gleichwertig sind.
+die Inhaberin oder der Inhaber des ausländischen Abschlusses Sprachkenntnisse in einer Amtssprache des Bundes nachweist, die für die Berufsausübung in der Schweiz erforderlich sind.
 
-2 Einem schweizerischen Diplom oder Ausweis gleichwertig ist ein ausländisches
+Art. 69a27
 
-Diplom oder ein ausländischer Ausweis dann, wenn:
+Reglementierte Berufe
+(Art. 68 BBG)
+
+1 Das SBFI oder Dritte anerkennen einen ausländischen Abschluss für die Ausübung
+
+eines reglementierten Berufs, wenn er im Vergleich mit dem entsprechenden
+schweizerischen Abschluss der Berufsbildung die folgenden Voraussetzungen
+erfüllt:
 a.
 
-die gleiche Bildungsstufe gegeben ist;
+Die gleiche Bildungsstufe ist gegeben.
 
 b.
 
-die Bildungsdauer äquivalent ist;
+Die Bildungsdauer ist gleich.
 
 c.
 
-die Inhalte vergleichbar sind; und
+Die Bildungsinhalte sind vergleichbar.
 
 d.
 
-der Bildungsgang neben theoretischen auch praktische Qualifikationen umfasst.
+Der ausländische Bildungsgang umfasst neben theoretischen auch praktische
+Qualifikationen oder es ist eine einschlägige Berufserfahrung vorhanden.
 
-3 Antragsberechtigt ist, wer in der Schweiz Wohnsitz hat oder als Grenzgängerin
+2 Berechtigt der ausländische Abschluss zwar zur Ausübung des entsprechenden
 
-oder Grenzgänger tätig ist.
-4 Völkerrechtliche Verträge bleiben vorbehalten.
+Berufs im Herkunftsstaat, sind jedoch die Voraussetzungen nach Absatz 1 nicht alle
+erfüllt, so sorgen das SBFI oder Dritte, bei Bedarf in Zusammenarbeit mit Expertinnen und Experten, für Massnahmen zum Ausgleich der Unterschiede zwischen dem
+ausländischen und dem entsprechenden schweizerischen Abschluss (Ausgleichsmassnahmen) namentlich in Form einer Eignungsprüfung oder eines Anpassungslehrgangs. Käme der Ausgleich der Absolvierung eines bedeutenden Teils der schweizerischen Ausbildung gleich, so kommen Ausgleichsmassnahmen nicht in Betracht.
+3 Die Kosten für die Ausgleichsmassnahmen werden den Absolventinnen und Ab-
 
-Art. 69a25
-
-Anerkennung kroatischer Berufsqualifikationen
-(Art. 68 BBG)
-
-1 Kroatische Berufsqualifikationen von Staatsangehörigen aus EU-/EFTA-Ländern,
-
-welche die Ausübung eines reglementierten Berufs in der Schweiz ermöglichen,
-werden in Anwendung der Richtlinie 2005/36/EG26 in der für die Schweiz verbindlichen Fassung gemäss Anhang III Abschnitt A Ziffer 1 des Abkommens vom
-21. Juni 199927 zwischen der Schweizerischen Eidgenossenschaft einerseits und der
-Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die
-Freizügigkeit anerkannt.
+solventen in Rechnung gestellt.
 
 25
 26
@@ -1777,41 +1778,82 @@ Freizügigkeit anerkannt.
 
 26
 
-Eingefügt durch Ziff. II der V vom 14. Sept. 2005 (AS 2005 4645). Fassung gemäss
-Ziff. I der V vom 20. Juni 2014, in Kraft seit 1. Juli 2014 (AS 2014 1873).
-Richtlinie 2005/36/EG des Europäischen Parlaments und des Rates vom
-7. September 2005 über die Anerkennung von Berufsqualifikationen.
-SR 0.142.112.681
+Fassung gemäss Anhang Ziff. 2 der V vom 12. Nov. 2014 zum Hochschulförderungs- und
+-koordinationsgesetz, in Kraft seit 1. Jan. 2015 (AS 2014 4137).
+Fassung gemäss Anhang Ziff. 2 der V vom 12. Nov. 2014 zum Hochschulförderungs- und
+-koordinationsgesetz, in Kraft seit 1. Jan. 2015 (AS 2014 4137).
+Eingefügt durch Anhang Ziff. 2 der V vom 12. Nov. 2014 zum Hochschulförderungs- und
+-koordinationsgesetz, in Kraft seit 1. Jan. 2015 (AS 2014 4137).
 
 Berufsbildungsverordnung
 
+Art. 69b28
+
 412.101
 
-2 Für die Anerkennung im sektoriellen System der Berufsqualifikationen von Kran-
-
-kenschwestern und Krankenpflegern für allgemeine Pflege gelten die entsprechenden Bestimmungen in Anhang III Ziffer 1 des Vertrags über den Beitritt der Republik Kroatien zur EU28 und in der Richtlinie 2013/25/EU29.
-Art. 70
-
-Ausgleichsmassnahmen
+Nicht reglementierte Berufe
 (Art. 68 BBG)
 
-1 Wird die Ausübung einer Berufstätigkeit durch Rechtsvorschriften an den Besitz
+1 Sind bei einem ausländischen Abschluss eines Berufs, dessen Ausübung nicht
 
-eines bestimmten Diploms oder Ausweises gebunden und verfügt die Gesuchstellerin oder der Gesuchsteller über ein ausländisches Diplom oder einen ausländischen
-Ausweis, der in der Schweiz nicht als gleichwertig anerkannt ist, so sorgt das SBFI
-in Zusammenarbeit mit den Kantonen oder mit Organisationen der Arbeitswelt für
-Ausgleichsmassnahmen, mit denen die verlangten Qualifikationen erreicht werden
-können.
-2 Absatz 1 gilt sinngemäss für die Ausübung einer Berufstätigkeit, wenn die Vergü-
+reglementiert ist, die Voraussetzungen nach Artikel 69a Absatz 1 Buchstabe a und b
+erfüllt, so ordnen das SBFI oder Dritte den Abschluss durch eine Niveaubestätigung
+dem schweizerischen Bildungssystem zu.
+2 Sind sämtliche Voraussetzungen nach Artikel 69a Absatz 1 erfüllt, so anerkennen
 
-tung dieser Tätigkeit oder einer diesbezüglichen Erstattung durch eine Sozialversicherung an den Besitz eines bestimmten Diploms oder Ausweises gebunden ist.
-3 Ausgleichsmassnahmen
+das SBFI oder Dritte den ausländischen Abschluss.
+Art. 69c29
 
-bestehen in ergänzenden Eignungsprüfungen, Anpassungslehrgängen oder anderen Qualifikationsverfahren.
+Anerkennung kroatischer Berufsqualifikationen
+(Art. 68 BBG)
 
-4 Die Kosten für Ausgleichsmassnahmen werden den Absolventinnen und Absol-
+1 Kroatische Berufsqualifikationen von Staatsangehörigen aus EU-/EFTA-Ländern,
 
-venten in Rechnung gestellt.
+welche die Ausübung eines reglementierten Berufs in der Schweiz ermöglichen,
+werden in Anwendung der Richtlinie 2005/36/EG30 in der für die Schweiz verbindlichen Fassung gemäss Anhang III Abschnitt A Ziffer 1 des Abkommens vom
+21. Juni 199931 zwischen der Schweizerischen Eidgenossenschaft einerseits und der
+Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit anerkannt.
+2 Für die Anerkennung im sektoriellen System der Berufsqualifikationen von Kran-
+
+kenschwestern und Krankenpflegern für allgemeine Pflege gelten die entsprechenden Bestimmungen in Anhang III Ziffer 1 des Vertrags über den Beitritt der Republik Kroatien zur EU32 und in der Richtlinie 2013/25/EU33.
+
+28
+29
+
+30
+31
+32
+
+33
+
+Eingefügt durch Anhang Ziff. 2 der V vom 12. Nov. 2014 zum Hochschulförderungs- und
+-koordinationsgesetz, in Kraft seit 1. Jan. 2015 (AS 2014 4137).
+Ursprünglich: Art. 69a. Eingefügt durch Ziff. II der V vom 14. Sept. 2005
+(AS 2005 4645). Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit
+1. Juli 2014 (AS 2014 1873).
+Richtlinie 2005/36/EG des Europäischen Parlaments und des Rates vom
+7. September 2005 über die Anerkennung von Berufsqualifikationen.
+SR 0.142.112.681
+Vertrag zwischen dem Königreich Belgien, der Republik Bulgarien, der Tschechischen
+Republik, dem Königreich Dänemark, der Bundesrepublik Deutschland, der Republik
+Estland, Irland, der Hellenischen Republik, dem Königreich Spanien, der Französischen
+Republik, der Italienischen Republik, der Republik Zypern, der Republik Lettland, der
+Republik Litauen, dem Grossherzogtum Luxemburg, der Republik Ungarn, der Republik
+Malta, dem Königreich der Niederlande, der Republik Österreich, der Republik Polen,
+der Portugiesischen Republik, Rumänien, der Republik Slowenien, der Slowakischen
+Republik, der Republik Finnland, dem Königreich Schweden, dem Vereinigten Königreich Grossbritannien und Nordirland (Mitgliedstaaten der Europäischen Union) und
+der Republik Kroatien über den Beitritt der Republik Kroatien zur Europäischen Union,
+Fassung gemäss ABl. L 112 vom 24.4.2012, S. 10.
+Richtlinie 2013/25/EU des Rates vom 13. Mai 2013 zur Anpassung bestimmter Richtlinien im Bereich des Niederlassungsrechts und des freien Dienstleistungsverkehrs aufgrund des Beitritts der Republik Kroatien, Fassung gemäss ABl. L 158 vom 10.06.2013,
+S. 368.
+
+27
+
+412.101
+
+Berufsbildung
+
+Art. 7034
 
 10. Kapitel: Schlussbestimmungen
 1. Abschnitt: Vollzug
@@ -1823,48 +1865,25 @@ SBFI
 1 Das SBFI vollzieht diese Verordnung, soweit die Zuständigkeit nicht anders gere-
 
 gelt ist.
-
-28
-
-29
-
-Vertrag zwischen dem Königreich Belgien, der Republik Bulgarien, der Tschechischen
-Republik, dem Königreich Dänemark, der Bundesrepublik Deutschland, der Republik
-Estland, Irland, der Hellenischen Republik, dem Königreich Spanien, der Französischen
-Republik, der Italienischen Republik, der Republik Zypern, der Republik Lettland, der
-Republik Litauen, dem Grossherzogtum Luxemburg, der Republik Ungarn, der Republik
-Malta, dem Königreich der Niederlande, der Republik Österreich, der Republik Polen, der
-Portugiesischen Republik, Rumänien, der Republik Slowenien, der Slowakischen Republik, der Republik Finnland, dem Königreich Schweden, dem Vereinigten Königreich
-Grossbritannien und Nordirland (Mitgliedstaaten der Europäischen Union) und der Republik Kroatien über den Beitritt der Republik Kroatien zur Europäischen Union, Fassung
-gemäss ABl. L 112 vom 24.4.2012, S. 10.
-Richtlinie 2013/25/EU des Rates vom 13. Mai 2013 zur Anpassung bestimmter Richtlinien im Bereich des Niederlassungsrechts und des freien Dienstleistungsverkehrs aufgrund des Beitritts der Republik Kroatien, Fassung gemäss ABl. L 158 vom 10.06.2013,
-S. 368.
-
-27
-
-412.101
-
-Berufsbildung
-
 2 Es
 
 ist Kontaktstelle für die gegenseitige Diplomanerkennung im Rahmen des
 Vollzugs folgender internationaler Verträge:
 a.
 
-Abkommen vom 21. Juni 199930 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit;
+Abkommen vom 21. Juni 199935 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit;
 
 b.
 
-Übereinkommen vom 4. Januar 196031 zur Errichtung einer Europäischen
+Übereinkommen vom 4. Januar 196036 zur Errichtung einer Europäischen
 Freihandelsassoziation (EFTA).
 
-Art. 71a32
+Art. 71a37
 
 Gebühren des SBFI
 
 Die Gebühren für erstinstanzliche Verfügungen und für Dienstleistungen im Aufgabenbereich des SBFI richten sich nach der Gebührenverordnung SBFI vom 16.
-Juni 200633.
+Juni 200638.
 Art. 72
 
 Zutrittsrecht und Auskunftspflicht
@@ -1877,7 +1896,27 @@ Berufsbildung betreffen.
 2 Das SBFI kann bei den Kantonen und den direkt mit Vollzugsaufgaben betrauten
 
 Dritten Informationen und Auskünfte einholen.
+
+34
+35
+36
+37
+38
+
+28
+
+Aufgehoben durch Anhang Ziff. 2 der V vom 12. Nov. 2014 zum Hochschulförderungsund -koordinationsgesetz, mit Wirkung seit 1. Jan. 2015 (AS 2014 4137).
+SR 0.142.112.681
+SR 0.632.31
+Eingefügt durch Anhang Ziff. 2 der Gebührenverordnung SBFI vom 16. Juni 2006,
+in Kraft seit 1. Aug. 2006 (AS 2006 2639).
+SR 412.109.3
+
+Berufsbildungsverordnung
+
 Art. 73
+
+412.101
 
 Entzug von Ausweisen und Titeln
 (Art. 63 BBG)
@@ -1895,25 +1934,8 @@ Art. 74
 1 Die Aufhebung und die Änderung bisherigen Rechts werden im Anhang geregelt.
 2 Für die Aufhebung von Ausbildungsreglementen, die gestützt auf Artikel 12 des
 
-Bundesgesetzes vom 19. April 197834 über die Berufsbildung vom WBF erlassen
+Bundesgesetzes vom 19. April 197839 über die Berufsbildung vom WBF erlassen
 wurden, ist das SBFI zuständig.
-
-30
-31
-32
-33
-
-28
-
-SR 0.142.112.681
-SR 0.632.31
-Eingefügt durch Anhang Ziff. 2 der Gebührenverordnung SBFI vom 16. Juni 2006,
-in Kraft seit 1. Aug. 2006 (AS 2006 2639).
-SR 412.109.3
-
-Berufsbildungsverordnung
-
-412.101
 
 3. Abschnitt: Übergangsbestimmungen
 Art. 75
@@ -1939,7 +1961,20 @@ interkantonalen Rechts an.
 die Titelumwandlungen sowie für die Anerkennung ausländischer Diplome und
 Ausweise bis zum Inkrafttreten der massgebenden eidgenössischen Bildungserlasse
 das Schweizerische Rote Kreuz (SRK) zuständig.
+
+39
+
+[AS 1979 1687, 1985 660 Ziff. I 21, 1987 600 Art. 17 Ziff. 3, 1991 857 Anhang Ziff. 4,
+1992 288 Anhang Ziff. 17 2521 Art. 55 Ziff. 1, 1996 2588 Art. 25 Abs. 2 und
+Anhang Ziff. 1, 1998 1822 Art. 2, 1999 2374 Ziff. I 2, 2003 187 Anhang Ziff. II 2.
+AS 2003 4557 Anhang Ziff. I 1]
+
+29
+
+412.101
 Art. 76
+
+Berufsbildung
 
 Berufsbildungsverantwortliche ausserhalb des altrechtlichen
 Geltungsbereichs
@@ -1947,7 +1982,7 @@ Geltungsbereichs
 
 1 Berufsbildnerinnen und Berufsbildner ausserhalb des Geltungsbereiches des Bun-
 
-desgesetzes vom 19. April 197835 über die Berufsbildung, die während mindestens
+desgesetzes vom 19. April 197840 über die Berufsbildung, die während mindestens
 fünf Jahren Lernende gebildet haben, gelten als qualifiziert im Sinne der Artikel 44
 und 45.
 2 Die eidgenössische Kommission für Berufsbildungsverantwortliche überprüft die
@@ -1965,29 +2000,10 @@ Lehrkräfte.
 
 kationen allenfalls erforderlich sind. Das SBFI entscheidet über Gleichwertigkeiten
 und über allfällige Nachqualifikationen.
-34
-
-35
-
-[AS 1979 1687, 1985 660 Ziff. I 21, 1987 600 Art. 17 Ziff. 3, 1991 857 Anhang Ziff. 4,
-1992 288 Anhang Ziff. 17 2521 Art. 55 Ziff. 1, 1996 2588 Art. 25 Abs. 2 und
-Anhang Ziff. 1, 1998 1822 Art. 2, 1999 2374 Ziff. I 2, 2003 187 Anhang Ziff. II 2.
-AS 2003 4557 Anhang Ziff. I 1]
-[AS 1979 1687, 1985 660 Ziff. I 21, 1987 600 Art. 17 Ziff. 3, 1991 857 Anhang Ziff. 4,
-1992 288 Anhang Ziff. 17 2521 Art. 55 Ziff. 1, 1996 2588 Art. 25 Abs. 2 und
-Anhang Ziff. 1, 1998 1822 Art. 2, 1999 2374 Ziff. I 2, 2003 187 Anhang Ziff. II 2.
-AS 2003 4557 Anhang Ziff. I 1]
-
-29
-
-412.101
-
-Berufsbildung
-
 4 Allfällige Nachqualifikationen haben innerhalb von fünf Jahren nach dem Ent-
 
 scheid des SBFI zu erfolgen.
-Art. 76a36
+Art. 76a41
 
 Lehrbefähigung für das Erteilen von Sportunterricht
 
@@ -2007,21 +2023,43 @@ gemäss dem BBG und dieser Verordnung mitfinanziert.
 
 a.
 
+40
+
+41
+42
+
+30
+
 Aufgaben nach Artikel 53 Absatz 2 BBG, für die der Bund bisher gestützt
 auf eines der folgenden Gesetze Beiträge gewährt hat, unterstützt er weiterhin nach diesen Gesetzen:
-1. Bundesgesetz vom 19. April 197837 über die Berufsbildung,
-2. Landwirtschaftsgesetz vom 29. April 199838,
-3. Waldgesetz vom 4. Oktober 199139,
-4. Bundesgesetz vom 19. Juni 199240 über Finanzhilfen an die Höheren
-Fachschulen im Sozialbereich.
+1. Bundesgesetz vom 19. April 197842 über die Berufsbildung,
+[AS 1979 1687, 1985 660 Ziff. I 21, 1987 600 Art. 17 Ziff. 3, 1991 857 Anhang Ziff. 4,
+1992 288 Anhang Ziff. 17 2521 Art. 55 Ziff. 1, 1996 2588 Art. 25 Abs. 2 und
+Anhang Ziff. 1, 1998 1822 Art. 2, 1999 2374 Ziff. I 2, 2003 187 Anhang Ziff. II 2.
+AS 2003 4557 Anhang Ziff. I 1]
+Eingefügt durch Art. 82 Ziff. 3 der Sportförderungsverordnung vom 23. Mai 2012, in
+Kraft seit 1. Okt. 2012 (AS 2012 3967).
+[AS 1979 1687, 1985 660 Ziff. I 21, 1987 600 Art. 17 Ziff. 3, 1991 857 Anhang Ziff. 4,
+1992 288 Anhang Ziff. 17 2521 Art. 55 Ziff. 1, 1996 2588 Art. 25 Abs. 2 und
 
+Berufsbildungsverordnung
+
+2.
+3.
+4.
 b.
-
-Die übrigen Aufgaben nach Artikel 53 Absatz 2 BBG unterstützt der Bund
-im Rahmen der verfügbaren Mittel nach Artikel 53 Absatz 1 BBG.
 
 Art. 78
 
+412.101
+
+Landwirtschaftsgesetz vom 29. April 199843,
+Waldgesetz vom 4. Oktober 199144,
+Bundesgesetz vom 19. Juni 199245 über Finanzhilfen an die Höheren
+Fachschulen im Sozialbereich.
+
+Die übrigen Aufgaben nach Artikel 53 Absatz 2 BBG unterstützt der Bund
+im Rahmen der verfügbaren Mittel nach Artikel 53 Absatz 1 BBG.
 Bauvorhaben und Mieten
 (Art. 73 Abs. 3 BBG)
 
@@ -2033,29 +2071,6 @@ eingereicht wurden, werden nach bisherigem Recht beurteilt.
 
 werden Subventionen nach bisherigem Recht nur gewährt, wenn bis spätestens vier
 Jahre nach Inkrafttreten des BBG ein Bauprojekt vorgelegt wird.
-36
-37
-
-38
-39
-40
-
-30
-
-Eingefügt durch Art. 82 Ziff. 3 der Sportförderungsverordnung vom 23. Mai 2012, in
-Kraft seit 1. Okt. 2012 (AS 2012 3967).
-[AS 1979 1687, 1985 660 Ziff. I 21, 1987 600 Art. 17 Ziff. 3, 1991 857 Anhang Ziff. 4,
-1992 288 Anhang Ziff. 17 2521 Art. 55 Ziff. 1, 1996 2588 Art. 25 Abs. 2 und
-Anhang Ziff. 1, 1998 1822 Art. 2, 1999 2374 Ziff. I 2, 2003 187 Anhang Ziff. II 2.
-AS 2003 4557 Anhang Ziff. I 1]
-SR 910.1
-SR 921.0
-[AS 1992 1973. AS 2003 4557 Anhang I 2]
-
-Berufsbildungsverordnung
-
-412.101
-
 3 Wurde für ein Bauvorhaben eine Subvention zugesichert, so ist die Schlussabrech-
 
 nung für das realisierte Vorhaben bis spätestens zehn Jahre nach dem Inkrafttreten
@@ -2074,6 +2089,16 @@ nach Artikel 59 Absatz 1 Buchstabe a BBG.
 Art. 79
 Diese Verordnung tritt am 1. Januar 2004 in Kraft.
 
+43
+44
+45
+
+Anhang Ziff. 1, 1998 1822 Art. 2, 1999 2374 Ziff. I 2, 2003 187 Anhang Ziff. II 2.
+AS 2003 4557 Anhang Ziff. I 1]
+SR 910.1
+SR 921.0
+[AS 1992 1973. AS 2003 4557 Anhang I 2]
+
 31
 
 412.101
@@ -2085,14 +2110,14 @@ Anhang
 
 Aufhebung und Änderung bisherigen Rechts
 I
-Die Verordnung vom 7. November 197941 über die Berufsbildung (BBV) wird
+Die Verordnung vom 7. November 197946 über die Berufsbildung (BBV) wird
 aufgehoben.
 II
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…42
+…47
 
-41
-42
+46
+47
 
 32
 
