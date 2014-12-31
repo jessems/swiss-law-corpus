@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "145.11"
 title: "Dienstordnung der Sicherheitsdirektion"
 lang: "de"
-version: "2014-07-01"
-source: "https://www.lexfind.ch/tolv/12533/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/12539/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3116"
 format: "pdf"
 ---
@@ -15,10 +15,12 @@ format: "pdf"
 
 Dienstordnung
 der Sicherheitsdirektion *
-Vom 23. Oktober 1984 (Stand 1. Juli 2014)
+Vom 23. Oktober 1984 (Stand 1. Januar 2015)
 
-Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 8 des Verwaltungsorganisationsgesetzes vom 6. Juni 19831) und § 6 des Dekrets vom
-6. Juni 19832) zum Verwaltungsorganisationsgesetz, beschliesst: *
+Der Regierungsrat des Kantons Basel-Landschaft,
+gestützt auf § 8 des Verwaltungsorganisationsgesetzes vom 6. Juni 19831) und
+§ 6 des Dekrets vom 6. Juni 19832) zum Verwaltungsorganisationsgesetz, *
+beschliesst:
 
 1 Allgemeine Bestimmungen
 § 1
@@ -33,12 +35,10 @@ juristische Vorbereitung der Gesetzgebung,
 Begutachtung der vom Regierungsrat zugewiesenen Rechtsfragen,
 3.
 Massnahmen staatsrechtlicher Natur im Verkehr mit anderen Kantonen, dem Bund oder dem Ausland,
-*
-4.
-Aufsicht über die Erbschafts-, Grundbuch-, Betreibungs- und Konkursämter sowie über das Notariatswesen und das Handels- und
+4. * Aufsicht über die Erbschafts-, Grundbuch-, Betreibungs- und Konkursämter sowie über das Notariatswesen und das Handels- und
 Güterrechtsregister;
 5. * Kindes- und Erwachsenenschutz,
-6. * administrative und organisatorische Aufsicht über die Staatsanwaltschaft,
+6. * die Staatsanwaltschaft,
 7.
 Aufsicht über die Stiftungen und die Einrichtungen der beruflichen
 Vorsorge,
@@ -49,13 +49,7 @@ Bürgerrechtswesen,
 10. * Zivilstandswesen
 11. * Integrationsfragen
 12. * Kindesschutz- und Familienfragen.
-*
-b.
-im Bereich des Polizeiwesens:
-1.
-Sicherheits-, Kriminal- und Verkehrspolizei,
-2.
-Verfügung über die Polizei Basel-Landschaft,
+
 1) GS 28.436, SGS 140
 2) GS 28.448, SGS 140.1
 
@@ -66,18 +60,24 @@ GS 28.710
 145.11
 
 2
-3.
-4.
-5.
-6.
-7.
+b. *
 
 c. *
 
+im Bereich des Polizeiwesens:
+1.
+Sicherheits-, Kriminal- und Verkehrspolizei,
+2.
+Verfügung über die Polizei Basel-Landschaft,
+3.
 Motorfahrzeugkontrolle,
+4.
 kantonale Koordinationsstelle Strafregister,
+5.
 Straf- und Massnahmenvollzug sowie Bewährungshilfe,
+6.
 Gefängniswesen,
+7.
 Begutachtung von Begnadigungsgesuchen zu Handen der Begnadigungsinstanz,
 8.
 Opferhilfe,
@@ -152,26 +152,21 @@ Die Motorfahrzeugprüfstation beider Basel ist der Direktion administrativ zugeo
 Bereiche
 1
 Die Dienststellen sind folgenden Bereichen zugeordnet:
-a.
-Bereich Generalsekretariat: umfassend das Generalsekretariat und die
-Motorfahrzeugprüfstation beider Basel,
-b.
-Bereich Polizei: umfassend die Polizei Basel-Landschaft,
-c.
-Bereich Sicherheit 1: umfassend das Amt für Migration, das Amt für Militär und Bevölkerungsschutz und die Motorfahrzeugkontrolle
-d.
-Bereich Sicherheit 2: umfassend die Jugendanwaltschaft, das Massnahmenzentrum für junge Erwachsene Arxhof und die Staatsanwaltschaft,
-e.
-Bereich Zivilrecht: umfassend die Bezirksschreiberei Arlesheim, die Bezirksschreiberei Binningen, die Bezirksschreiberei Laufen, die Bezirksschreiberei Liestal, die Bezirksschreiberei Sissach und die Bezirksschreiberei Waldenburg.
+a. * Bereich Generalsekretariat: umfassend das Generalsekretariat und die
+Motorfahrzeugprüfstation beider Basel;
+b. * Bereich Polizei: umfassend die Polizei Basel-Landschaft;
+c. * Bereich Sicherheit 1: umfassend das Amt für Migration, das Amt für Militär und Bevölkerungsschutz und die Motorfahrzeugkontrolle;
+d. * Bereich Sicherheit 2: umfassend die Jugendanwaltschaft und das Massnahmenzentrum für junge Erwachsene Arxhof;
+e. * Bereich Zivilrecht: umfassend die Bezirksschreiberei Arlesheim, die Bezirksschreiberei Binningen, die Bezirksschreiberei Laufen, die Bezirksschreiberei Liestal, die Bezirksschreiberei Sissach und die Bezirksschreiberei Waldenburg;
+f. * Bereich Staatsanwaltschaft.
 2
 Der Rechtsdienst des Regierungsrates ist keinem Bereich zugeordnet.
 § 3*
 Direktionsvorsteherin oder Direktionsvorsteher
 1
-Die Direktionsvorsteherin oder der Direktionsvorsteher erlässt die Pflichtenhefte für die Bereichsleiterinnen und Bereichsleiter und regelt deren Stellvertretung.
+Die Direktionsvorsteherin oder der Direktionsvorsteher erlässt die Stellenbeschriebe für die Bereichsleiterinnen und Bereichsleiter und regelt deren Stellvertretung. *
 2
 Sie oder er oder die Generalsekretärin oder der Generalsekretär als Beauftragte/er überweist den Bereichen die in ihren Geschäftsbereich fallenden Aufgaben.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 28.710
@@ -217,12 +212,11 @@ Dienststellenleiterinnen und Dienststellenleiter
 Die Dienststellenleiterin oder der Dienststellenleiter unterzeichnet die Verfügungen im Namen der Dienststelle.
 2
 Sie oder er kann die Unterschriftsberechtigung an Mitarbeitende delegieren,
-unter Vorbehalt von § 4 Absatz 2 zweiter Satz.
+unter Vorbehalt von § 4 Absatz 2 2. Satz.
 3
-Sie oder er erlässt die Pflichtenhefte für die Abteilungs- und Ressortleiterinnen und -leiter.
+Sie oder er erlässt die Stellenbeschriebe für die Abteilungs- und Ressortleite rinnen und -leiter. *
 4
-Die Delegation der Unterschriftenberechtigung und die Pflichtenhefte bedürfen der Genehmigung der Direktionsvorsteherin oder des Direktionsvorstehers.
-
+Die Delegation der Unterschriftsberechtigung und die Stellenbeschriebe bedürfen der Genehmigung der Direktionsvorsteherin oder des Direktionsvorstehers. *
 1) GS 35.327, SGS 175.11
 
 * Änderungstabellen am Schluss des Erlasses
@@ -268,21 +262,17 @@ Die Organisation, Aufgaben und Befugnisse des Amts für Militär und Bevölkerun
 § 11 *
 Massnahmezentrum für junge Erwachsene Arxhof
 1
-Das Massnahmezentrum für junge Erwachsene Arxhof ist zuständig für den
-Vollzug von Massnahmen gemäss Artikeln 100bis, 93bis Absatz 2 und 95 Absatz 3 des Schweizerischen Strafgesetzbuches.
+Das Massnahmenzentrum für junge Erwachsene Arxhof ist zuständig für den
+Vollzug von Massnahmen gemäss § 2 der Verordnung vom 21. Januar 20142)
+über das Massnahmenzentrum für junge Erwachsene Arxhof. *
 2
-Für die Organisation des Massnahmezentrums für junge Erwachsene Arxhof
-gilt die Verordnung vom 1. Juni 19932) über das Massnahmezentrum für junge
-Erwachsene Arxhof. *
-§ 12
-Bezirksschreibereien
-1
-Die Bezirksschreibereien haben die Befugnisse, die ihnen die Gesetzgebung
-überträgt, namentlich in folgenden Bereichen:
-a.
-Notariatswesen,
+Für die Organisation des Massnahmenzentrums für junge Erwachsene Arxhof
+gilt die Verordnung vom 21. Januar 20143) über das Massnahmenzentrum für
+junge Erwachsene Arxhof. *
+
 1) GS 33.1454, SGS 145.12
-2) GS 31.246, SGS 266.11
+2) GS 2014.008, SGS 266.11
+3) GS 2014.008, SGS 266.11
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -292,6 +282,13 @@ GS 28.710
 
 145.11
 
+§ 12
+Bezirksschreibereien
+1
+Die Bezirksschreibereien haben die Befugnisse, die ihnen die Gesetzgebung
+überträgt, namentlich in folgenden Bereichen:
+a.
+Notariatswesen,
 b.
 Grundbuchführung,
 c.
@@ -347,12 +344,10 @@ Auskunftsersuchen von Adoptivkindern
 Verfügungen im Bereich des Pflegekinderwesens
 4.
 Bewilligungen von Namensänderungen
-5. * ...
+*
+5.
+...
 6. * ...
-7.
-Von Amtes wegen zu erhebende Klagen auf Ungültigerklärung der
-Ehe und der eingetragenen Partnerschaft
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 28.710
@@ -360,10 +355,13 @@ GS 28.710
 145.11
 
 7
-8.
+7.
 
 b. *
 
+Von Amtes wegen zu erhebende Klagen auf Ungültigerklärung der
+Ehe und der eingetragenen Partnerschaft
+8.
 Verfügungen und Entscheide im Bereich des Zivilstandswesens gemäss Dekret vom 12. März 19981) über das Zivilstandswesen
 9.
 Verfügungen im Bereich des Erwerbs und Verlusts des Bürgerrechts
@@ -405,8 +403,7 @@ Zentrale Dienste.
 Jugendanwaltschaft
 1
 Die Jugendanwaltschaft hat die Aufgaben und Befugnisse, die ihr die Gesetzgebung im Bereich der Jugendstrafrechtspflege überträgt.
-2
-Sie besteht aus der leitenden Jugendanwältin oder dem leitenden Jugendanwalt, den Jugendanwältinnen und Jugendanwälten, den Untersuchungsbeauftragten, den Sozialarbeiterinnen und Sozialarbeitern und dem Sekretariat. *
+
 1) GS 33.140, SGS 211.1A
 2) GS 31.262, SGS 110
 3) SR 210
@@ -418,7 +415,9 @@ GS 28.710
 145.11
 
 8
+2
 
+Sie besteht aus der leitenden Jugendanwältin oder dem leitenden Jugendanwalt, den Jugendanwältinnen und Jugendanwälten, den Untersuchungsbeauftragten, den Sozialarbeiterinnen und Sozialarbeitern und dem Sekretariat. *
 § 15 *
 Polizei Basel-Landschaft
 1
@@ -474,9 +473,6 @@ die Beschwerdeinstruktion im Rahmen der Vorbereitung von Beschwerdeentscheiden d
 sachlich zuständigen Direktion wahrgenommen wird;
 b.
 die Mitwirkung bei der Ausarbeitung von Rechtserlassen;
-c.
-die Ausarbeitung von juristischen Gutachten und Mitberichten zu Handen
-des Landrates, des Regierungsrats und der Direktionen;
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -485,8 +481,11 @@ GS 28.710
 145.11
 
 9
-d.
+c.
 
+die Ausarbeitung von juristischen Gutachten und Mitberichten zu Handen
+des Landrates, des Regierungsrats und der Direktionen;
+d.
 die Ausarbeitung von Rechtsschriften an das Kantonsgericht und an die
 Bundesbehörden in verfassungs- und verwaltungsrechtlichen Verfahren
 sowie die Vertretung des Regierungsrats und des Landrats vor dem
@@ -527,10 +526,6 @@ b.
 Allgemeine Hauptabteilung I (inklusive passive Rechtshilfe für die gesamte Staatsanwaltschaft),
 c.
 Allgemeine Hauptabteilung II,
-d.
-Allgemeine Hauptabteilung III,
-e.
-Hauptabteilung Betäubungsmitteldelikte und Organisierte Kriminalität,
 1) SR 312.0
 2) GS 37.85, SGS 250
 
@@ -541,9 +536,13 @@ GS 28.710
 145.11
 
 10
+d.
+e.
 f.
 g.
 
+Allgemeine Hauptabteilung III,
+Hauptabteilung Betäubungsmitteldelikte und Organisierte Kriminalität,
 Hauptabteilung Wirtschaftskriminalität,
 Hauptabteilung Strafbefehle.
 
@@ -589,9 +588,6 @@ a.
 richterlichen Verboten,
 b.
 sämtlichen Straftaten aus dem Bereich der Strassenverkehrsgesetzgebung,
-c.
-Übertretungen und
-
 1) GS 37.85, SGS 250
 2) SR 311.0
 3) SR 812.121
@@ -604,8 +600,10 @@ GS 28.710
 
 145.11
 
+c.
 d.
 
+Übertretungen und
 Vergehen, sofern
 1.
 sie mit wenig Untersuchungshandlungen verbunden sind und
@@ -642,7 +640,6 @@ Die Regierungsratsverordnung über die Organisation der Kantonspolizei vom
 Inkrafttreten
 1
 Diese Ordnung tritt am 1. November 1984 in Kraft.
-
 1)
 2)
 3)
@@ -1341,6 +1338,126 @@ totalrevidiert
 
 GS 38.202
 
+28.10.2014
+
+01.01.2015
+
+§ 1 Abs. 1, lit. a., 6.
+
+geändert
+
+GS 2014.107
+
+28.10.2014
+
+01.01.2015
+
+§ 2a Abs. 1, lit. a.
+
+geändert
+
+GS 2014.107
+
+28.10.2014
+
+01.01.2015
+
+§ 2a Abs. 1, lit. b.
+
+geändert
+
+GS 2014.107
+
+28.10.2014
+
+01.01.2015
+
+§ 2a Abs. 1, lit. c.
+
+geändert
+
+GS 2014.107
+
+28.10.2014
+
+01.01.2015
+
+§ 2a Abs. 1, lit. d.
+
+geändert
+
+GS 2014.107
+
+28.10.2014
+
+01.01.2015
+
+§ 2a Abs. 1, lit. e.
+
+geändert
+
+GS 2014.107
+
+28.10.2014
+
+01.01.2015
+
+§ 2a Abs. 1, lit. f.
+
+eingefügt
+
+GS 2014.107
+
+28.10.2014
+
+01.01.2015
+
+§ 3 Abs. 1
+
+geändert
+
+GS 2014.107
+
+28.10.2014
+
+01.01.2015
+
+§ 5 Abs. 3
+
+geändert
+
+GS 2014.107
+
+28.10.2014
+
+01.01.2015
+
+§ 5 Abs. 4
+
+geändert
+
+GS 2014.107
+
+28.10.2014
+
+01.01.2015
+
+§ 11 Abs. 1
+
+geändert
+
+GS 2014.107
+
+28.10.2014
+
+01.01.2015
+
+§ 11 Abs. 2
+
+geändert
+
+GS 2014.107
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 28.710
@@ -1439,6 +1556,16 @@ wg. GS 37.1145
 geändert
 
 GS 38.138
+
+§ 1 Abs. 1, lit. a., 6.
+
+28.10.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.107
 
 § 1 Abs. 1, lit. a., 8.
 
@@ -1580,6 +1707,66 @@ eingefügt
 
 GS 36.329
 
+§ 2a Abs. 1, lit. a.
+
+28.10.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.107
+
+§ 2a Abs. 1, lit. b.
+
+28.10.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.107
+
+§ 2a Abs. 1, lit. c.
+
+28.10.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.107
+
+§ 2a Abs. 1, lit. d.
+
+28.10.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.107
+
+§ 2a Abs. 1, lit. e.
+
+28.10.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.107
+
+§ 2a Abs. 1, lit. f.
+
+28.10.2014
+
+01.01.2015
+
+eingefügt
+
+GS 2014.107
+
 §3
 
 23.10.2007
@@ -1589,6 +1776,16 @@ GS 36.329
 totalrevidiert
 
 GS 36.329
+
+§ 3 Abs. 1
+
+28.10.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.107
 
 § 3a
 
@@ -1630,6 +1827,26 @@ totalrevidiert
 
 GS 34.760
 
+§ 5 Abs. 3
+
+28.10.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.107
+
+§ 5 Abs. 4
+
+28.10.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.107
+
 § 5a
 
 17.12.2002
@@ -1639,6 +1856,23 @@ GS 34.760
 totalrevidiert
 
 GS 34.760
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 28.710
+
+145.11
+
+15
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
 
 §6
 
@@ -1700,6 +1934,16 @@ totalrevidiert
 
 GS 36.329
 
+§ 11 Abs. 1
+
+28.10.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.107
+
 § 11 Abs. 2
 
 04.06.2013
@@ -1709,6 +1953,16 @@ GS 36.329
 geändert
 
 GS 38.138
+
+§ 11 Abs. 2
+
+28.10.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.107
 
 § 12 Abs. 1, lit. f.
 
@@ -1739,23 +1993,6 @@ GS 34.760
 eingefügt
 
 GS 36.329
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 28.710
-
-145.11
-
-15
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 12 Abs. 4, lit. a., 3.
 
