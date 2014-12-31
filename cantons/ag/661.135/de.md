@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "661.135"
 title: "Verordnung über die von der Kantonspolizei zu beziehenden Gebühren"
 lang: "de"
-version: "2013-07-01"
-source: "https://www.lexfind.ch/tolv/2274/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/2275/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/790"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über die von der Kantonspolizei zu beziehenden Gebühren
-Vom 24. April 1996 (Stand 1. Juli 2013)
+Vom 24. April 1996 (Stand 1. Januar 2015)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 2 Abs. 1 des Dekretes über die durch den Staat zu beziehenden Gebühren vom 23. November 1977 1) sowie § 25 Abs. 3 und § 26 Abs. 2 des Dekretes
@@ -59,7 +59,6 @@ AGS 1996 S. 114
 
 661.135
 § 2a * Personen- und Passkontrollen
-1
 Die Gebühren für die Durchführung der Personen- und Passkontrollen auf Flugplätzen werden dem Betreiber oder der Betreiberin des Flugplatzes auferlegt und
 betragen:
 a)
@@ -70,8 +69,9 @@ b)
 pro Einsatz während der Nacht (Einsatzbeginn ab
 20.00 Uhr) sowie an Sonn- und Feiertagen
 Fr. 125.–
-§ 2b * Arbeitsbücher
 1
+
+§ 2b * Arbeitsbücher
 Die Gebühren im Bereich der Kontrolle der Arbeits-, Lenk- und Ruhezeit der berufsmässigen Motorfahrzeugführer und Motorfahrzeugführerinnen betragen:
 a)
 für ein Arbeitsbuch nach Massgabe der Kosten, mindestens aber
@@ -81,11 +81,12 @@ für die Befreiung von der Pflicht zur Führung des Arbeitsbuchs pro Person
 Fr. 15.–
 2
 Die Mehrwertsteuer ist in diesen Ansätzen inbegriffen. *
-§ 2c * Verbrechensprävention
-Die Gebühr für Dienstleistungen der Fachstelle Verbrechensprävention der Kantonspolizei beträgt Fr. 150.– pro Einsatzstunde und Beratungsperson. Teile einer
-Stunde werden anteilsmässig berechnet.
 1
 
+§ 2c * Verbrechensprävention
+1
+Die Gebühr für Dienstleistungen der Fachstelle Verbrechensprävention der Kantonspolizei beträgt Fr. 150.– pro Einsatzstunde und Beratungsperson. Teile einer
+Stunde werden anteilsmässig berechnet.
 § 2d * Sportliche, kulturelle und weitere Anlässe *
 1
 Die Gebühr für Einsatzkräfte der Kantonspolizei bei sportlichen, kulturellen oder
@@ -98,8 +99,7 @@ mehrmals stattfindenden Sportveranstaltungen kann im Rahmen einer Vereinbarung
 eine Jahrespauschale festgelegt werden, die mindestens ein Viertel der effektiven
 Kosten ausmachen muss. *
 3
-Die Gebühr für eine Bewilligung gemäss Art. 3a Abs. 1 des Konkordats über
-Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen vom 15. November
+Die Gebühr für eine Bewilligung gemäss Art. 3a Abs. 1 des Konkordats über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen vom 15. November
 2007 1) beträgt je nach Aufwand Fr. 50.– bis Fr. 2'000.–. *
 
 1)
@@ -110,21 +110,21 @@ SAR 533.100
 
 661.135
 § 2e * Verkehrsunterricht
-1
 Für die Durchführung des Verkehrsunterrichts im Kindergarten und an der Volksschule durch die Kantonspolizei wird eine Gebühr zu Lasten der Trägergemeinde
 erhoben.
 2
 Die Gebühr beträgt Fr. 150.– pro Unterrichtsstunde und Instruktionsperson. Teile
 einer Stunde werden anteilsmässig berechnet. Für den Hin- und Rückfahrtsweg wird
 eine Pauschale von Fr. 150.– verrechnet.
+1
+
 § 2f * Ausnahme- und Schwertransporte
 1
 Für die verkehrspolizeiliche Planung und Begleitung von Ausnahme- und Schwertransporten wird eine Gebühr von Fr. 150.– pro Stunde und Einsatzkraft erhoben.
 Teile einer Stunde werden anteilsmässig berechnet. Für den Hin- und Rückfahrtsweg wird eine Pauschale von Fr. 150.– verrechnet.
 § 2g * Nukleartransporte
-Die Gebühr für die sicherheitspolizeiliche Planung und Begleitung von Nukleartransporten (Castor) beträgt Fr. 120.– pro Stunde und Einsatzkraft. Teile einer Stunde werden anteilsmässig berechnet.
 1
-
+Die Gebühr für die sicherheitspolizeiliche Planung und Begleitung von Nukleartransporten (Castor) beträgt Fr. 120.– pro Stunde und Einsatzkraft. Teile einer Stunde werden anteilsmässig berechnet.
 § 2h * Amts- und Rechtshilfe
 1
 Für ausserordentliche Dienstleistungen im Rahmen der Amts- und Rechtshilfe, wie
@@ -143,21 +143,18 @@ Fr. 6.50
 
 § 2k * Private Sicherheitsdienste
 1
-Die Gebühren im Bereich der privaten Sicherheitsdienste betragen je nach Aufwand:
-a)
-Bearbeitung von Bewilligungsgesuchen, Änderungen,
-Entzug von Bewilligungen etc.
-Fr. 100.– bis Fr. 1'000.–
-b)
-Bearbeitung von Meldungen zu Anstellungen von Personen mit Sicherheitsaufgaben
-Fr. 20.– bis Fr. 100.–
+Die Gebühr für Leistungen im Bereich der privaten Sicherheitsdienste, wie die
+Bearbeitung von Bewilligungsgesuchen, Änderungen, Entzug von Bewilligungen,
+Bearbeitung von Meldungen zu Anstellungen von Personen mit Sicherheitsaufgaben, etc., beträgt Fr. 120.– pro Stunde und Einsatzkraft. Teile einer Stunde werden
+anteilsmässig berechnet. *
+a) * …
+b) * …
 
 3
 
 661.135
 § 3
 Kanzleigebühren
-1
 Die Kanzleigebühren für die Erstellung von Kopien von Unfallrapporten und anderen Anzeigesachen und deren Abgabe an Versicherungsgesellschaften und weitere
 Berechtigte betragen:
 a)
@@ -171,27 +168,25 @@ Höchstens
 Fr. 330.–
 2
 Die Mehrwertsteuer ist in diesen Ansätzen inbegriffen. *
-§ 4*
-Mehrwertsteuer
-Die nach den bundesrechtlichen Bestimmungen zu entrichtende Mehrwertsteuer
-ist, wo nicht ausdrücklich vermerkt, in diesen Ansätzen nicht enthalten.
-
 1
 
+§ 4*
+Mehrwertsteuer
+1
+Die nach den bundesrechtlichen Bestimmungen zu entrichtende Mehrwertsteuer
+ist, wo nicht ausdrücklich vermerkt, in diesen Ansätzen nicht enthalten.
 § 5
 Aufhebung bisherigen Rechts
+1
 § 1 lit. d der Verordnung über die Kanzleigebühren vom 14. Oktober 1991 1) ist
 aufgehoben.
 2
 Die §§ 13 Abs. 2 und 3, 15 Abs. 7, 26a sowie 29 der Verordnung über die Steuern,
 Abgaben und Gebühren im Strassenverkehr vom 5. November 1984 2) sind aufgehoben. *
-1
-
 § 6
 Inkrafttreten
 Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. Juli
 1996 in Kraft.
-
 1
 
 Aarau, den 24. April 1996
@@ -237,6 +232,9 @@ Beschluss
 27.09.2006
 27.09.2006
 15.05.2013
+17.12.2014
+17.12.2014
+17.12.2014
 
 Inkrafttreten
 01.01.1999
@@ -261,6 +259,9 @@ Inkrafttreten
 01.01.2007
 01.01.2007
 01.07.2013
+01.01.2015
+01.01.2015
+01.01.2015
 
 Element
 § 2a
@@ -285,6 +286,9 @@ Element
 § 2 Abs. 3
 § 2k
 § 2d Abs. 3
+§ 2k Abs. 1
+§ 2k Abs. 1, lit. a)
+§ 2k Abs. 1, lit. b)
 
 Änderung
 eingefügt
@@ -309,6 +313,9 @@ geändert
 eingefügt
 eingefügt
 eingefügt
+geändert
+aufgehoben
+aufgehoben
 
 AGS Fundstelle
 AGS 1998 S. 317
@@ -333,6 +340,9 @@ AGS 2005 S. 763
 AGS 2006 S. 186
 AGS 2006 S. 186
 AGS 2013/3-23
+AGS 2014/6-22
+AGS 2014/6-22
+AGS 2014/6-22
 
 5
 
@@ -359,6 +369,9 @@ Element
 § 2h
 § 2i
 § 2k
+§ 2k Abs. 1
+§ 2k Abs. 1, lit. a)
+§ 2k Abs. 1, lit. b)
 § 3 Abs. 2
 §4
 § 5 Abs. 2
@@ -385,6 +398,9 @@ Beschluss
 04.09.2002
 04.09.2002
 27.09.2006
+17.12.2014
+17.12.2014
+17.12.2014
 04.09.2002
 04.09.2002
 04.09.2002
@@ -409,6 +425,9 @@ Inkrafttreten
 01.01.2003
 01.01.2003
 01.01.2007
+01.01.2015
+01.01.2015
+01.01.2015
 01.01.2003
 01.01.2003
 01.01.2003
@@ -433,6 +452,9 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
+aufgehoben
+aufgehoben
 eingefügt
 totalrevidiert
 eingefügt
@@ -457,6 +479,9 @@ AGS 2002 S. 300
 AGS 2002 S. 300
 AGS 2002 S. 300
 AGS 2006 S. 186
+AGS 2014/6-22
+AGS 2014/6-22
+AGS 2014/6-22
 AGS 2002 S. 300
 AGS 2002 S. 300
 AGS 2002 S. 300
