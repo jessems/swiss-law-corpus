@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "416.10"
 title: "Loi sur l'Université"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/53591/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/53593/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10088"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur l'Université (LU)
 
 Etat au
 er
-1 août 2013
+1 janvier 2015
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 15 mai 2002,
@@ -541,17 +541,17 @@ CHAPITRE 4
 Les facultés
 Facultés
 
-Art. 32
+Art. 322)
 
 1
 
-L’Université comprend cinq facultés:
+L’Université comprend quatre facultés:
 
 a) la faculté des lettres et sciences humaines;
 b) la faculté des sciences;
 c) la faculté de droit;
 d) la faculté des sciences économiques et sociales;
-e) la faculté de théologie.
+e) abrogée.
 2
 
 D’autres unités distinctes peuvent être placées sous la responsabilité du
@@ -597,11 +597,16 @@ b) de représentant-e-s:
 – des collaborateurs et collaboratrices de l’enseignement et de la
 recherche;
 – des étudiant-e-s et des doctorant-e-s;
-– du personnel administratif et technique.
+2)
+
+er
+
+Teneur selon L du 30 septembre 2014 (FO 2014 N° 42) avec effet au 1 janvier 2015
 
 7
 
 416.10
+– du personnel administratif et technique.
 2
 
 Le règlement de faculté assure une représentation équitable des diverses
@@ -664,16 +669,15 @@ administratifs de la faculté.
 
 Il ou elle assure la coordination avec les services du domaine central.
 
+8
+
+416.10
 c) Le Conseil des
 professeur-e-s
-
-8
 
 Art. 39 1Le Conseil des professeur-e-s est formé des professeur-e-s
 ordinaires et extraordinaires de la faculté et est présidé par le doyen ou la
 doyenne.
-
-416.10
 2
 
 Il propose la nomination des membres du corps professoral. Il soumet à
@@ -751,14 +755,13 @@ invité-e-s
 Art. 45 1Le titre de professeur-e invité-e est conféré temporairement à un ou
 une professeur-e d’une autre université appelé-e à assurer une suppléance ou
 à enseigner occasionnellement.
+9
+
+416.10
 2
 
 Cette charge peut exceptionnellement être conférée à une personnalité
 éminente qui n'a pas le titre de professeur-e.
-
-9
-
-416.10
 f) Chargé-e-s de
 cours
 
@@ -1136,7 +1139,7 @@ elle a besoin.
 2
 
 Le rectorat en fixe l'organisation et désigne les responsables des services au
-sens de l'article 80 de la loi sur le statut de la fonction publique2).
+sens de l'article 80 de la loi sur le statut de la fonction publique3).
 Nomination et
 statut
 
@@ -1165,7 +1168,7 @@ service de l'Université.
 
 Elle peut assurer la protection et la valorisation des résultats de la recherche,
 notamment par des demandes de brevets et par leur exploitation commerciale
-2)
+3)
 
 14
 
@@ -1272,7 +1275,7 @@ Autorité de
 recours et droit
 applicable
 
-Art. 803) 1Les décisions prises par une faculté peuvent faire l’objet d’un
+Art. 804) 1Les décisions prises par une faculté peuvent faire l’objet d’un
 recours auprès du rectorat, celles prises par le rectorat d’un recours au
 département.
 2
@@ -1284,13 +1287,13 @@ communauté universitaire.
 
 décisions du département peuvent faire l'objet d'un recours auprès du
 Tribunal cantonal, conformément à la loi sur la procédure et la juridiction
-administratives (LPJA), du 27 juin 19794).
+administratives (LPJA), du 27 juin 19795).
 
 CHAPITRE 13
 Dispositions transitoires et finales
 Abrogation
 
-Art. 81 La loi sur l'Université, du 26 juin 19965), est abrogée.
+Art. 81 La loi sur l'Université, du 26 juin 19966), est abrogée.
 
 Mesures
 d'application
@@ -1318,9 +1321,9 @@ Loi promulguée par le Conseil d'Etat le 8 janvier 2003.
 L'entrée en vigueur est fixée avec effet au 15 octobre 2003, sous réserve des
 articles 30, 31, 66 et 67 qui entrent en vigueur au 1er janvier 2003 et des
 articles 27 et 28 qui entrent en vigueur au 1er avril 2003.
-3)
 4)
 5)
+6)
 
 16
 
