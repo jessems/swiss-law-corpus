@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "673.353"
 title: "Reglement über die Einschätzung und Schadenerledigung bei Gebäuden"
 lang: "de"
-version: "2008-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/673.353/versions/818/show_as_json"
+version: "2015-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/673.353/versions/2106/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32077"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement<br>über die Einschätzung und Schadenerledigung bei Gebäuden
 
 (Schätzungsreglement)
 
-Vom 07.12.2007 (Stand 01.01.2008)
+Vom 07.12.2007 (Stand 01.01.2015)
 
 Der Verwaltungsrat der Aargauischen Gebäudeversicherungsanstalt,
 
@@ -27,17 +27,19 @@ beschliesst:
 
 ###### § 1
 
-<sup>1</sup> Die Geschäftsleitung bestimmt für jeden Kreis eine verantwortliche Schätzerin beziehungsweise einen verantwortlichen Schätzer.
+<sup>1</sup> Die Geschäftsleitung setzt für die Einschätzung und Schadenerledigung bei Gebäuden Schätzungsexpertinnen und -experten beziehungsweise Schadenexpertinnen und -experten ein. \*
 
 <sup>2</sup> Sie sorgt dabei für eine zweckmässige Arbeitsaufteilung.
 
-<sup>3</sup> Sie kann vorübergehend Hilfskräfte für Schätzungsarbeiten einstellen, sofern der Arbeitsanfall dies erfordert.
+<sup>2<sup>bis</sup></sup> Die Schätzungsexpertinnen und -experten beziehungsweise die Schadenexpertinnen und -experten werden nach Bedarf örtlich auf Regionen zugeteilt. \*
+
+<sup>3</sup> Die Geschäftsleitung kann vorübergehend Hilfskräfte für Schätzungsarbeiten einstellen, sofern der Arbeitsanfall dies erfordert. \*
 
 ###### § 2
 
-<sup>1</sup> Die Schätzerinnen beziehungsweise Schätzer führen Einschätzungen, Schadenerledigungen und Schätzungsrevisionen durch und nehmen Aufgaben im Zusammenhang mit der Elementarschadenprävention wahr.
+<sup>1</sup> Die Schätzungsexpertinnen und -experten beziehungsweise Schadenexpertinnen und -experten führen Einschätzungen, Schadenerledigungen und Schätzungsrevisionen durch und nehmen Aufgaben im Zusammenhang mit der Elementarschadenprävention wahr. \*
 
-<sup>2</sup> Zur Ermittlung von speziellen Versicherungswerten können die Schätzerin beziehungsweise der Schätzer in Absprache mit der Chefschätzerin beziehungsweise dem Chefschätzer externe Beratende beiziehen.
+<sup>2</sup> Zur Ermittlung von speziellen Versicherungswerten können die Schätzungsexpertinnen und -experten beziehungsweise Schadenexpertinnen und -experten in Absprache mit der Chefschätzerin beziehungsweise dem Chefschätzer externe Beratende beiziehen. \*
 
 ###### § 3
 
@@ -45,7 +47,7 @@ beschliesst:
 
 <sup>2</sup> Die Versicherten haben der Schätzung beizuwohnen oder sich vertreten zu lassen. Es ist Zutritt zu allen Räumen zu gewähren, auch zu jenen anderer Nutzungsberechtigter.
 
-<sup>3</sup> Die Versicherten sind verpflichtet, den Schätzerinnen beziehungsweise Schätzern auf Verlangen alle wünschbaren Auskünfte, insbesondere hinsichtlich der gefahrenerhöhenden Umstände, zu erteilen und die notwendigen Unterlagen (Baupläne, Bauabrechnungen usw.) vorzulegen.
+<sup>3</sup> Die Versicherten sind verpflichtet, den Schätzungsexpertinnen und -experten auf Verlangen alle wünschbaren Auskünfte, insbesondere hinsichtlich der gefahrenerhöhenden Umstände, zu erteilen und die notwendigen Unterlagen (Baupläne, Bauabrechnungen usw.) vorzulegen. \*
 
 <sup>4</sup> Die Gebäudeversicherung hat insbesondere von sich aus eine Schätzung anzuordnen, wenn in Erfahrung gebracht wird, dass der Wert eines Gebäudes der Einschätzung nicht mehr entspricht.
 
@@ -134,7 +136,7 @@ beschliesst:
 
 <sup>2</sup> Den Versicherten ist der Zeitpunkt der Abschätzung rechtzeitig bekannt zu geben. Sie sind berechtigt, hiezu auf eigene Kosten eine Sachverständige beziehungsweise einen Sachverständigen beizuziehen. Das Resultat der Schätzung wird in einem Abschätzungsformular festgehalten.
 
-<sup>3</sup> Die Schätzerinnen beziehungsweise Schätzer haben Umfang und Ursache des Schadens festzustellen. Hiezu sind sie berechtigt, Mauerwerk oder Holzteile freizulegen, Böden aufbrechen zu lassen etc. Ebenso können sie Kostenvoranschläge einverlangen.
+<sup>3</sup> Die Schätzungsexpertinnen und -experten beziehungsweise die Schadenexpertinnen und -experten haben Umfang und Ursache des Schadens festzustellen. Hiezu sind sie berechtigt, Mauerwerk oder Holzteile freizulegen, Böden aufbrechen zu lassen etc. Ebenso können sie Kostenvoranschläge einverlangen. \*
 
 <sup>4</sup> Bei einem Gebäude, das steigend versichert ist, erfolgt die Abschätzung gestützt auf den vom Eigentümer beziehungsweise der Eigentümerin nachzuweisenden Versicherungswert im Zeitpunkt des Schadeneintritts.
 
@@ -191,12 +193,26 @@ Rickenbach
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 07.12.2007 | 01.01.2008 | Erlass | Erstfassung | 2008 S. 4 |
+| 20.03.2015 | 01.01.2015 | § 1 Abs. 1 | geändert | 2015/3-09 |
+| 20.03.2015 | 01.01.2015 | § 1 Abs. 2<sup>bis</sup> | eingefügt | 2015/3-09 |
+| 20.03.2015 | 01.01.2015 | § 1 Abs. 3 | geändert | 2015/3-09 |
+| 20.03.2015 | 01.01.2015 | § 2 Abs. 1 | geändert | 2015/3-09 |
+| 20.03.2015 | 01.01.2015 | § 2 Abs. 2 | geändert | 2015/3-09 |
+| 20.03.2015 | 01.01.2015 | § 3 Abs. 3 | geändert | 2015/3-09 |
+| 20.03.2015 | 01.01.2015 | § 13 Abs. 3 | geändert | 2015/3-09 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 07.12.2007 | 01.01.2008 | Erstfassung | 2008 S. 4 |
+| § 1 Abs. 1 | 20.03.2015 | 01.01.2015 | geändert | 2015/3-09 |
+| § 1 Abs. 2<sup>bis</sup> | 20.03.2015 | 01.01.2015 | eingefügt | 2015/3-09 |
+| § 1 Abs. 3 | 20.03.2015 | 01.01.2015 | geändert | 2015/3-09 |
+| § 2 Abs. 1 | 20.03.2015 | 01.01.2015 | geändert | 2015/3-09 |
+| § 2 Abs. 2 | 20.03.2015 | 01.01.2015 | geändert | 2015/3-09 |
+| § 3 Abs. 3 | 20.03.2015 | 01.01.2015 | geändert | 2015/3-09 |
+| § 13 Abs. 3 | 20.03.2015 | 01.01.2015 | geändert | 2015/3-09 |
 
 [^1]: SAR 673.100
 [^2]: AGS 1996 S. 430
