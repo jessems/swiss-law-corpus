@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "418.10"
 title: "Loi sur les aides à la formation"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/55980/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/55982/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10541"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur les aides à la formation (LAF)
 
 Etat au
 er
-1 janvier 2014
+1 janvier 2015
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu l'accord intercantonal de la Conférence suisse des directeurs cantonaux de
@@ -619,13 +619,27 @@ bonne foi et que cette mesure le mettrait dans une situation difficile.
 418.10
 TITRE III
 Dispositions financières
-Financement
+Répartition des
+dépenses entre
+l'Etat et les
+communes
 
-Art. 35 1Le montant total des dépenses liées à l'octroi d'aides à la formation
-est pris en charge par le budget de l'Etat.
+Art. 356) 1Le montant total net des bourses accordées est supporté à raison
+de 60% par l'Etat et de 40% par l'ensemble des communes.
 2
 
-Les subventions fédérales acquises sont réservées.
+Abrogé.
+
+Répartition des
+Art. 35a7) La part incombant
+dépenses entre les fonction de la population.
+communes
+Modalités
+
+aux communes est répartie entre elles en
+
+Art. 35b8) Le Conseil d'Etat fixe les modalités du versement de la part des
+communes à l'Etat.
 
 TITRE IV
 Dispositions d'exécution, transitoire et finales
@@ -647,16 +661,16 @@ Abrogation
 et modification du
 droit en vigueur
 
-Art. 38 1La loi sur les bourses d'études et de formation, du 1er février 19946),
+Art. 38 1La loi sur les bourses d'études et de formation, du 1er février 19949),
 est abrogée.
 2
 
 Sont remplacés par le terme "loi sur les aides à la formation", le terme "loi sur
 les bourses" figurant à l'article 2, alinéa 5, de la loi sur le fonds pour la
-formation et le perfectionnement professionnels, du 17 août 19997), et le terme
-"loi sur les bourses d'études et d'apprentissage" aux articles 2, lettre b, 4,
-alinéa 1, et 7 du décret sur le fonds pour l'encouragement des études et de la
-formation professionnelle, du 3 février 19938).
+formation et le perfectionnement professionnels, du 17 août 199910), et le
+terme "loi sur les bourses d'études et d'apprentissage" aux articles 2, lettre b,
+4, alinéa 1, et 7 du décret sur le fonds pour l'encouragement des études et de
+la formation professionnelle, du 3 février 199311).
 Entrée en vigueur
 
 Art. 39
@@ -674,11 +688,21 @@ Loi promulguée par le Conseil d'Etat en date du 8 avril 2013.
 L'entrée en vigueur est fixée avec effet au 1er juillet 2013.
 
 6)
-7)
-8)
 
+er
+
+Teneur selon L du 18 février 2014 (FO 2014 N° 11) avec effet au 1 janvier 2015
+er
+Introduit par L du 18 février 2014 (FO 2014 N° 11) avec effet au 1 janvier 2015
+8)
+er
+Introduit par L du 18 février 2014 (FO 2014 N° 11) avec effet au 1 janvier 2015
+9)
 FO 1994 N° 12
+10)
 RSN 414.111
+11)
 RSN 418.11
+7)
 
 9
