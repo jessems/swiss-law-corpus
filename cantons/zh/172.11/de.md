@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "172.11"
 title: "Verordnung über die Organisation des Regierungsrates und der kantonalen Verwaltung"
 lang: "de"
-version: "2014-04-01"
-source: "https://www.lexfind.ch/tolv/123553/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/123560/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22227"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ leitet und koordiniert das Verfahren.
 § 3. 1 Vor Ablauf der Legislatur erstellt der Regierungsrat einen c. Legislaturbericht
 Legislaturbericht.
 
-1. 4. 14 - 84
+1. 1. 15 - 87
 
 1
 
@@ -138,7 +138,7 @@ laufenden Jahres erforderlichen Korrekturmassnahmen.
 4 Die Staatskanzlei stellt die Berichtsentwürfe der Finanzdirektion
 zur Besonderen Stellungnahme zu.
 
-1. 4. 14 - 84
+1. 1. 15 - 87
 
 3
 
@@ -234,7 +234,7 @@ c. Beziehungspflege mit Regierungen des In- und Auslands,
 d. Mitwirkung bei aussenpolitischen Entscheiden des Bundes im
 Rahmen des Bundesrechts.
 
-1. 4. 14 - 84
+1. 1. 15 - 87
 
 5
 
@@ -322,7 +322,7 @@ des Regierungsrates die Öffentlichkeit.
 Regierungsrates teil.
 3 Sie oder er leitet die Kommunikationsabteilung des Regierungsrates und ist der Staatsschreiberin oder dem Staatsschreiber unterstellt.
 
-1. 4. 14 - 84
+1. 1. 15 - 87
 
 7
 
@@ -412,7 +412,7 @@ Vorstössen, zu Initiativen und zu Ergebnissen von Kommissionsberatungen, ausgen
 d. Erlass, Änderung und Aufhebung von Verordnungen,
 e. Vernehmlassungen an die Bundesversammlung sowie den Bundesrat und seine Departemente,
 
-1. 4. 14 - 84
+1. 1. 15 - 87
 
 9
 
@@ -500,7 +500,7 @@ Verwaltungseinheit delegiert, gilt deren Eingabe als solche der Direktion.
 2 Die Eingaben werden den Akten beigelegt.
 3 Die Konferenz der Generalsekretärinnen und -sekretäre regelt
 die Einzelheiten.
-1. 4. 14 - 84
+1. 1. 15 - 87
 
 11
 
@@ -598,7 +598,7 @@ besondere Vollmachten erteilen.
 Beschlüssen
 oder ausnahmsweise durch besondere Mitteilung eröffnet.
 
-1. 4. 14 - 84
+1. 1. 15 - 87
 
 13
 
@@ -694,7 +694,7 @@ Einheiten aus.
 4 Sie gewährleisten die Aufgabenerfüllung der in ihrem Zuständigkeitsbereich liegenden Anstalten und die zweckmässige Verwendung
 der Mittel von Fonds.
 
-1. 4. 14 - 84
+1. 1. 15 - 87
 
 15
 
@@ -780,7 +780,7 @@ b. in den Aufgabenbereichen gemäss Anhang 3 dieser Verordnung.
 2 Die Direktionsvorsteherin oder der Direktionsvorsteher kann Verwaltungseinheiten und Mitarbeitende ermächtigen, in bestimmten
 Aufgabenbereichen namens der Direktion zu entscheiden.
 
-1. 4. 14 - 84
+1. 1. 15 - 87
 
 17
 
@@ -866,7 +866,7 @@ Regierungsrates und der Staatskanzlei.
 2 Die Mitglieder bezeichnen ihre Stellvertretung.
 3 Vertretungen der obersten kantonalen Gerichte und der Finanzkontrolle werden zu den Sitzungen des Forums eingeladen.
 
-1. 4. 14 - 84
+1. 1. 15 - 87
 
 19
 
@@ -961,7 +961,7 @@ seit 1. Januar 2012.
 In Kraft seit 1. Januar 2012.
 2
 
-1. 4. 14 - 84
+1. 1. 15 - 87
 
 21
 
@@ -991,6 +991,8 @@ Kraft seit 1. Januar 2014.
 Kraft seit 1. Januar 2014.
 28 Eingefügt durch RRB vom 29. Januar 2014 (OS 69, 117; ABl 2014-02-14). In
 Kraft seit 1. April 2014.
+29 Fassung gemäss RRB vom 10. September 2014 (OS 69, 400; ABl 2014-09-26).
+In Kraft seit 1. Januar 2015.
 
 22
 
@@ -1051,7 +1053,7 @@ Enteignungsrecht
 Rechtsetzungstechnik
 Übertretungsstrafrecht und Aufsicht über die Statthalterämter
 
-1. 4. 14 - 84
+1. 1. 15 - 87
 
 23
 
@@ -1141,7 +1143,7 @@ weiterer Risikoaktivitäten
 19. Wirtschaftliche Landesversorgung
 20. Gastgewerbe, Ruhetage und Ladenöffnung
 
-1. 4. 14 - 84
+1. 1. 15 - 87
 
 25
 
@@ -1151,25 +1153,17 @@ VOG RR
 
 E. Gesundheitsdirektion
 1.
-2.
-3.
-4.
-5.
-6.
-7.
-8.
-9.
 
 Gesundheitswesen einschliesslich Prävention und Gesundheitsförderung,
 Aufsicht und Bewilligungen
-Somatische und Psychiatrische Versorgung
-Spitalwesen und -finanzierung
-Medizinisches und pharmazeutisches Berufswesen
-Kranken- und Unfallversicherungswesen
-Kantonsapotheke und kantonales Laboratorium
-Gift-, Heil-, Betäubungsmittelwesen
-Lebensmittelkontrolle
-Veterinärwesen, Viehhandel, Tierseuchen und Tierschutz
+2. Somatische und Psychiatrische Versorgung
+3. Spitalwesen und -finanzierung
+4. Medizinisches und pharmazeutisches Berufswesen
+5. Kranken- und Unfallversicherungswesen
+6.29 Kantonsapotheke und Kantonales Labor
+7. Gift-, Heil-, Betäubungsmittelwesen
+8. Lebensmittelkontrolle
+9. Veterinärwesen, Viehhandel, Tierseuchen und Tierschutz
 
 F. Bildungsdirektion
 1.
@@ -1235,7 +1229,7 @@ Beiträge)
 26. Fischerei und Jagd
 27. Lärmschutz
 
-1. 4. 14 - 84
+1. 1. 15 - 87
 
 27
 
@@ -1303,7 +1297,7 @@ b. Amt für Verkehr
 4.2 Administrativ angegliederte Einheiten
 a. Zürcher Verkehrsverbund ZVV
 
-1. 4. 14 - 84
+1. 1. 15 - 87
 
 29
 
@@ -1315,7 +1309,7 @@ b. Integrierte Psychiatrie Winterthur
 c. Kinder- und Jugendpsychiatrischer Dienst
 d. Kantonsapotheke
 e. Kantonale Heilmittelkontrolle
-f. Kantonales Laboratorium
+f.29 Kantonales Labor
 g. Veterinäramt
 5.2 Weitere Verwaltungseinheiten9
 a. Kantonsärztlicher Dienst
@@ -1325,7 +1319,7 @@ b. Kantonszahnärztlicher Dienst
 a. Volksschulamt
 b. Mittelschul- und Berufsbildungsamt
 c. Hochschulamt
-d. Amt für Jugend- und Berufsberatung
+d. Amt für Jugend und Berufsberatung
 e. Lehrmittelverlag
 7. Baudirektion
 7.1 Verwaltungseinheiten mit Amtsstruktur
@@ -1389,7 +1383,7 @@ Verordnungen
 
 4.2 Amt für Verkehr
 
-1. 4. 14 - 84
+1. 1. 15 - 87
 
 Gesamter Aufgabenbereich, einschliesslich
 Anordnungen betreffend die Erwerbstätigkeit
@@ -1410,7 +1404,7 @@ im eigenen Namen
 
 5. Gesundheitsdirektion7, 11
 5.110
-5.2
+5.229
 5.3
 5.410
 5.5
@@ -1420,7 +1414,7 @@ im eigenen Namen
 5.99
 
 Veterinäramt
-Kantonales Laboratorium
+Kantonales Labor
 Kantonsapotheke
 Heilmittelkontrolle
 Psychiatrische Universitätsklinik
@@ -1484,7 +1478,7 @@ b. Aufsicht über die Adoptionsvermittlung.
 7. Baudirektion
 7.114, 19 Amt für Landschaft und Natur
 
-1. 4. 14 - 84
+1. 1. 15 - 87
 
 a. Anordnungen im Bereich Bodenschutz,
 b. Anordnungen im Bereich Direktzahlungen,
