@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.2"
 title: "Verordnung über die Ämterzuteilung"
 lang: "de"
-version: "2013-08-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/153.2/versions/1260/show_as_json"
+version: "2015-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/153.2/versions/1302/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20426"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Ämterzuteilung
 
-Vom 9. Dezember 1998 (Stand 1. August 2013)
+Vom 9. Dezember 1998 (Stand 1. Januar 2015)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -106,9 +106,9 @@ beschliesst:
 <sup>1</sup> Die Gesundheitsdirektion gliedert sich in folgende Ämter:
 
 - 1. Direktionssekretariat
-- 2. Medizinalamt
+- 2. \* Amt für Gesundheit
 - 3. \* Ambulante Psychiatrische Dienste
-- 4. Gesundheitsamt
+- 4. \* …
 - 5. \* …
 - 6. \* Amt für Verbraucherschutz
 - 7. Rettungsdienst
@@ -174,6 +174,8 @@ GS 26, 251
 | 12.03.2013 | 01.08.2013 | § 3 Abs. 1, 3. | geändert | GS 2013/009 |
 | 12.03.2013 | 01.08.2013 | § 3 Abs. 2 | eingefügt | GS 2013/009 |
 | 30.04.2013 | 04.05.2013 | § 4 Abs. 1, 13. | aufgehoben | GS 2013/014 |
+| 01.04.2014 | 01.01.2015 | § 7 Abs. 1, 2. | geändert | GS 2014/009 |
+| 01.04.2014 | 01.01.2015 | § 7 Abs. 1, 4. | aufgehoben | GS 2014/009 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -201,7 +203,9 @@ GS 26, 251
 | § 6 Abs. 1, 8. | 26.09.2006 | 01.01.2007 | geändert | GS 28, 793 |
 | § 6 Abs. 1, 9. | 26.09.2006 | 01.01.2007 | aufgehoben | GS 28, 793 |
 | § 6 Abs. 3 | 26.09.2006 | 01.01.2007 | aufgehoben | GS 28, 793 |
+| § 7 Abs. 1, 2. | 01.04.2014 | 01.01.2015 | geändert | GS 2014/009 |
 | § 7 Abs. 1, 3. | 08.06.2004 | 01.01.2004 | geändert | GS 28, 107 |
+| § 7 Abs. 1, 4. | 01.04.2014 | 01.01.2015 | aufgehoben | GS 2014/009 |
 | § 7 Abs. 1, 5. | 08.06.2004 | 01.01.2004 | aufgehoben | GS 28, 107 |
 | § 7 Abs. 1, 6. | 11.11.2008 | 01.01.2009 | geändert | GS 29, 961 |
 | § 7 Abs. 1, 8. | 11.11.2008 | 01.01.2009 | aufgehoben | GS 29, 961 |
