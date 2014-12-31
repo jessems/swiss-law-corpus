@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "400"
 title: "Raumplanungs- und Baugesetz"
 lang: "de"
-version: "2013-10-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/400/versions/916/show_as_json"
+version: "2015-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/400/versions/1075/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2515"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Raumplanungs- und Baugesetz
 
 (RBG)
 
-Vom 08.01.1998 (Stand 01.10.2013)
+Vom 08.01.1998 (Stand 01.01.2015)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -239,7 +239,7 @@ beschliesst:[^2]
 
 <sup>2</sup> Die Zonenpläne unterteilen das Gemeindegebiet in verschiedene Nutzungszonen und ordnen diesen die Lärmempfindlichkeitsstufen zu.
 
-<sup>3</sup> Die Zonenreglemente bestimmen Art und Mass der Nutzung, insbesondere die Bauweise, die Gebäudemasse (Gebäudelänge, Gebäudetiefe, Gebäudehöhe oder Geschosszahl), die maximal zulässige bauliche Nutzung sowie die Dachformen und ihre Ausgestaltung. Die maximal zulässige bauliche Nutzung wird mit der Bebauungs- und Nutzungsziffer, der Bebauungsziffer allein, der Nutzungsziffer allein, der Ausnützungsziffer nach ORL[^4] oder einem anderen System bestimmt.
+<sup>3</sup> Die Zonenreglemente bestimmen Art und Mass der Nutzung, insbesondere die Bauweise, die Gebäudemasse (Gebäudelänge, Gebäudetiefe, Gebäudehöhe oder Geschosszahl), die maximal zulässige, bauliche Nutzung sowie die Dachformen und ihre Ausgestaltung. Die maximal zulässige, bauliche Nutzung wird mit der Überbauungs-, Grünflächen- und / oder der Ausnützungsziffer bestimmt. \*
 
 <sup>4</sup> Die Zonenreglemente können im Interesse eines harmonischen Strassen-, Orts- und Landschaftsbildes Vorschriften über die Gestaltung, die Baumaterialien und Farbgebung der Bauten und Anlagen sowie über die Bepflanzung, den ökologischen Ausgleich und den Biotopverbund enthalten.
 
@@ -369,7 +369,7 @@ beschliesst:[^2]
 - a. \* die betroffenen Grundeigentümerinnen und Grundeigentümer sowie weitere Personen, die durch den angefochtenen Plan berührt sind und ein schutzwürdiges Interesse an dessen Änderung oder Aufhebung haben.
 - b. kantonale Vereinigungen in Form einer juristischen Person, die sich nach den Statuten hauptsächlich und dauernd dem Natur- und Heimatschutz oder dem Umweltschutz widmen, und die seit mindestens 5 Jahren vor der Einspracheerhebung bestehen.
 
-<sup>3</sup> Die Einsprachen sind vom Gemeinderat soweit als möglich auf dem Wege der Verständigung zu erledigen. Über die unerledigten Einsprachen entscheidet der Regierungsrat als Beschwerdebehörde. Das Verfahren ist unter Vorbehalt von § 20 Absatz 2 des Verwaltungsverfahrensgesetzes vom 13. Juni 1988[^5] kostenlos. \*
+<sup>3</sup> Die Einsprachen sind vom Gemeinderat soweit als möglich auf dem Wege der Verständigung zu erledigen. Über die unerledigten Einsprachen entscheidet der Regierungsrat als Beschwerdebehörde. Das Verfahren ist unter Vorbehalt von § 20 Absatz 2 des Verwaltungsverfahrensgesetzes vom 13. Juni 1988[^4] kostenlos. \*
 
 <sup>4</sup> Die Gemeinden reichen mit dem Antrag zur Genehmigung der Zonenvorschriften den nach Bundesrecht vorgeschriebenen Bericht ein.
 
@@ -520,7 +520,7 @@ beschliesst:[^2]
 
 ###### § 50 Ausnahmeüberbauung nach einheitlichem Plan
 
-<sup>1</sup> Die Zonenvorschriften können vorsehen, dass der Gemeinderat bei Überbauungen nach einheitlichem Plan im Baubewilligungsverfahren Ausnahmen, unter anderem von den Bebauungs- und Nutzungsziffern, der Gebäudelänge und der Gebäudehöhe im Sinne der verdichteten Bauweise gestatten kann, sofern eine hohe Wohnqualität und gute Einfügung in die landschaftliche und bauliche Umgebung gewährleistet sind.
+<sup>1</sup> Die Zonenvorschriften können vorsehen, dass der Gemeinderat bei Überbauungen nach einheitlichem Plan im Baubewilligungsverfahren Ausnahmen, unter anderem von den Nutzungsmassen nach § 18 RBG, der Gebäudelänge und der Gebäudehöhe im Sinne der verdichteten Bauweise gestatten kann, sofern eine hohe Wohnqualität und gute Einfügung in die landschaftliche und bauliche Umgebung gewährleistet sind. \*
 
 <sup>2</sup> Die Zonenvorschriften regeln die Mindestfläche für eine solche Überbauung und legen die maximal zulässigen Abweichungen von den für dieses Gebiet geltenden Zonenvorschriften fest.
 
@@ -561,7 +561,7 @@ beschliesst:[^2]
 
 <sup>4</sup> Planungszonen dürfen für die Dauer von 5 Jahren erlassen werden.
 
-<sup>5</sup> Planungszonen sind im Grundbuch anzumerken.[^6]
+<sup>5</sup> Planungszonen sind im Grundbuch anzumerken.[^5]
 
 <sup>6</sup> Sie sind bei Rechtskraft der zu sichernden Planung mit öffentlicher Anzeige aufzuheben und beim Grundbuchamt zur Löschung zu beantragen.
 
@@ -619,7 +619,7 @@ beschliesst:[^2]
 
 <sup>2</sup> Der Umlegungsperimeter ist während 30 Tagen öffentlich aufzulegen. Die Auflage wird im Amtsblatt und auf andere geeignete Weise bekannt gemacht. Die betroffenen Grundeigentümerinnen und Grundeigentümer werden mit eingeschriebenem Brief auf die Auflage hingewiesen.
 
-<sup>3</sup> Grundeigentümerinnen und Grundeigentümer, deren Grundstücke innerhalb des Umlegungsperimeters oder daran angrenzend liegen, können innerhalb der Auflagefrist beim Regierungsrat schriftlich und begründet Beschwerde erheben. Das Verfahren ist unter Vorbehalt von § 20 Absatz 2 des Verwaltungsverfahrensgesetzes vom 13. Juni 1988[^7] kostenlos. Sobald über die Beschwerde rechtskräftig entschieden ist, gilt die Baulandumlegung als beschlossen. \*
+<sup>3</sup> Grundeigentümerinnen und Grundeigentümer, deren Grundstücke innerhalb des Umlegungsperimeters oder daran angrenzend liegen, können innerhalb der Auflagefrist beim Regierungsrat schriftlich und begründet Beschwerde erheben. Das Verfahren ist unter Vorbehalt von § 20 Absatz 2 des Verwaltungsverfahrensgesetzes vom 13. Juni 1988[^6] kostenlos. Sobald über die Beschwerde rechtskräftig entschieden ist, gilt die Baulandumlegung als beschlossen. \*
 
 <sup>4</sup> Bleibt der Umlegungsperimeter unangefochten, erklärt der Gemeinderat die Baulandumlegung als beschlossen.
 
@@ -627,7 +627,7 @@ beschliesst:[^2]
 
 <sup>1</sup> Durch den Beschluss der Baulandumlegung werden die Grundeigentümerinnen und Grundeigentümer, deren Grundstücke innerhalb des Umlegungsperimeters liegen, zur Teilnahme an der Umlegung verpflichtet.
 
-<sup>2</sup> Der Einbezug der Grundstücke in den Umlegungsperimeter wird im Grundbuch angemerkt.[^8]
+<sup>2</sup> Der Einbezug der Grundstücke in den Umlegungsperimeter wird im Grundbuch angemerkt.[^7]
 
 ###### § 61 Baulandumlegungsgenossenschaft
 
@@ -703,7 +703,7 @@ beschliesst:[^2]
 
 <sup>3</sup> Mit der Auflage des Neuzuteilungsplanes werden ebenfalls die Entscheide der Schätzungskommission aufgelegt, welche für die Neuzuteilung massgebend sind.
 
-<sup>4</sup> Dinglich Berechtigte, welche von der Baulandumlegung unmittelbar betroffen sind, können innert der Auflagefrist bei der Vollzugskommission schriftlich und begründet Einsprache erheben. Die eingegangenen Einsprachen erledigt die Vollzugskommission soweit als möglich auf dem Wege der Verständigung. Über unerledigte Einsprachen entscheidet der Regierungsrat. Das Verfahren ist unter Vorbehalt von § 20 Absatz 2 des Verwaltungsverfahrensgesetzes vom 13. Juni 1988[^9] kostenlos. \*
+<sup>4</sup> Dinglich Berechtigte, welche von der Baulandumlegung unmittelbar betroffen sind, können innert der Auflagefrist bei der Vollzugskommission schriftlich und begründet Einsprache erheben. Die eingegangenen Einsprachen erledigt die Vollzugskommission soweit als möglich auf dem Wege der Verständigung. Über unerledigte Einsprachen entscheidet der Regierungsrat. Das Verfahren ist unter Vorbehalt von § 20 Absatz 2 des Verwaltungsverfahrensgesetzes vom 13. Juni 1988[^8] kostenlos. \*
 
 ###### § 70 Genehmigung und Eintrag im Grundbuch
 
@@ -729,7 +729,7 @@ beschliesst:[^2]
 
 ###### § 72 Grenzregulierung
 
-<sup>1</sup> Wird die zweckmässige Überbauung nur eines Grundstücks oder nur einer Gruppe von Grundstücken infolge ungünstigen Grenzverlaufs erschwert oder verunmöglicht, so kann zur Grenzverbesserung eine Baulandumlegung im vereinfachten Verfahren (Grenzregulierung) gemäss dem Wohnbau- und Eigentumsförderungsgesetz des Bundes[^10] durchgeführt werden.
+<sup>1</sup> Wird die zweckmässige Überbauung nur eines Grundstücks oder nur einer Gruppe von Grundstücken infolge ungünstigen Grenzverlaufs erschwert oder verunmöglicht, so kann zur Grenzverbesserung eine Baulandumlegung im vereinfachten Verfahren (Grenzregulierung) gemäss dem Wohnbau- und Eigentumsförderungsgesetz des Bundes[^9] durchgeführt werden.
 
 <sup>2</sup> Die interessierte Grundeigentümerin bzw. der interessierte Grundeigentümer kann beim Gemeinderat die Mitwirkung der Eigentümerinnen bzw. der Eigentümer der anstossenden Grundstücke verlangen.
 
@@ -763,7 +763,7 @@ beschliesst:[^2]
 
 <sup>3</sup> Der Regierungsrat regelt in der Verordnung, in welchen Fällen Grenzmutationen der Bewilligung einer kantonalen Behörde bedürfen.
 
-<sup>4</sup> Auflagen, die mit der Mutationsbewilligung verbunden werden, sind auf Anmeldung der Bewilligungsbehörde hin im Grundbuch anzumerken.[^11]
+<sup>4</sup> Auflagen, die mit der Mutationsbewilligung verbunden werden, sind auf Anmeldung der Bewilligungsbehörde hin im Grundbuch anzumerken.[^10]
 
 # 3 Enteignung und Eigentumsbeschränkungen
 
@@ -797,7 +797,7 @@ beschliesst:[^2]
 
 ###### § 79 Anmerkung im Grundbuch
 
-<sup>1</sup> Bei Eigentumsbeschränkungen, die einer Enteignung gleichkommen, ist die Auszahlung von Entschädigungen und deren Betrag im Grundbuch anzumerken. [^12]
+<sup>1</sup> Bei Eigentumsbeschränkungen, die einer Enteignung gleichkommen, ist die Auszahlung von Entschädigungen und deren Betrag im Grundbuch anzumerken. [^11]
 
 <sup>2</sup> Die Anmeldung dieser Anmerkung beim Grundbuchamt obliegt dem entschädigungspflichtigen Gemeinwesen.
 
@@ -877,7 +877,7 @@ beschliesst:[^2]
 
 ###### § 89 Nutzungsumlagerung
 
-<sup>1</sup> Sofern eine Bebauungs- und Nutzungsziffer vorgesehen ist, können die Gemeinden eine Nutzungsumlagerung gestatten, wobei von der Bebauungsziffer abgewichen werden kann.
+<sup>1</sup> Sofern eine Überbauungsziffer in Kombination mit einer Ausnützungsziffer nach § 18 RBG vorgesehen ist, können die Gemeinden eine Nutzungsumlagerung gestatten, wobei von der Überbauungsziffer abgewichen werden kann. \*
 
 <sup>2</sup> Die Gemeinden regeln in den Zonenvorschriften die Voraussetzungen für die Nutzungsumlagerung.
 
@@ -887,9 +887,9 @@ beschliesst:[^2]
 
 ###### § 90 Grenzabstände
 
-<sup>1</sup> Der Grenzabstand ist die kürzeste Entfernung zwischen Fassadenaussenfläche und Grundstücksgrenze.
+<sup>1</sup> Der Grenzabstand ist die Entfernung zwischen der projizierten Fassadenlinie und der Parzellengrenze. Fassadenüberragende Gebäudeteile nach § 53 RBV gelten als für die Ermittlung der projizierten Fassadenlinie unbedeutend vorspringende Gebäudeteile. \*
 
-<sup>2</sup> Fassaden mit oder ohne Öffnung müssen entsprechend ihrer Länge (FL) und Geschosszahl (GZ) folgende Grenzabstände gegenüber Nachbargrundstücken einhalten:
+<sup>2</sup> Fassadenabschnitte mit oder ohne Öffnung müssen entsprechend ihrer Länge (Fassadenlänge FL) und Geschosszahl (GZ) folgende Grenzabstände in Metern gegenüber Nachbargrundstücken einhalten: \*
 
 |  | GZ 1 | GZ 2 | GZ 3 | GZ 4 | GZ 5 |
 |---|---|---|---|---|---|
@@ -904,7 +904,7 @@ beschliesst:[^2]
 
 ###### § 91 Gebäudeabstand
 
-<sup>1</sup> Der Gebäudeabstand ist gleich der Summe der beiden vorgeschriebenen Grenzabstände.
+<sup>1</sup> Der Gebäudeabstand ist die Entfernung zwischen den projizierten Fassadenlinien zweier Gebäude. \*
 
 <sup>2</sup> Bei Bauten auf demselben Grundstück ist er in gleicher Weise einzuhalten, wie wenn eine Grenze zwischen ihnen läge, sofern es sich nicht um eingeschossige, unbewohnbare Nebenbauten wie Garagen, Schöpfe und Kleinbauten handelt.
 
@@ -962,7 +962,7 @@ beschliesst:[^2]
 
 ###### § 96 Baulinien
 
-<sup>1</sup> Baulinien bilden die Grenze, über die hinaus nicht gebaut werden darf.
+<sup>1</sup> Baulinien begrenzen die Bebauung und dienen insbesondere der Sicherung bestehender und geplanter Anlagen und Flächen sowie der baulichen Gestaltung. \*
 
 <sup>2</sup> Baulinien gehen den Vorschriften über den Abstand der Bauten von Verkehrswegen, Wäldern, Gewässern und Friedhöfen vor.
 
@@ -1062,7 +1062,7 @@ beschliesst:[^2]
 
 ###### § 104b \* Solaranlagen
 
-<sup>1</sup> Solaranlagen in Bauzonen und in Landwirtschaftszonen sind grundsätzlich baubewilligungsfrei im Sinne von Artikel 18a Absatz 2 Buchstabe a des Bundesgesetzes vom 22. Juni 1979[^13] über die Raumplanung (RPG). Sie sind der zuständigen Behörde vor der Realisierung zu melden.
+<sup>1</sup> Solaranlagen in Bauzonen und in Landwirtschaftszonen sind grundsätzlich baubewilligungsfrei im Sinne von Artikel 18a Absatz 2 Buchstabe a des Bundesgesetzes vom 22. Juni 1979[^12] über die Raumplanung (RPG). Sie sind der zuständigen Behörde vor der Realisierung zu melden.
 
 <sup>2</sup> Bewilligungspflichtig sind Solaranlagen, die in Kernzonen, in Ortsbildschutzzonen oder in Denkmalschutzzonen errichtet werden sollen. Solche Solaranlagen müssen auf Dächern genügend angepasst sein.
 
@@ -1158,7 +1158,7 @@ beschliesst:[^2]
 - e. für Bauten innerhalb von Industrie- und Gewerbezonen, unter Berücksichtigung feuerpolizeilicher Gesichtspunkte;
 - f. wenn auf der Nachbarparzelle bei Inkrafttreten dieses Gesetzes bereits ein Gebäude mit geringerem Abstand, als dieses Gesetz vorschreibt, steht;
 - g. bei nachträglichen, energietechnisch bedingten Aussendämmungen;
-- h. für unterirdische Einstellhallen und Garagen, welche das gewachsene Terrain geringfügig überragen.
+- h. \* für unterirdische Einstellhallen und Garagen, die das massgebende Terrain geringfügig überragen.
 
 <sup>2</sup> Die Baubewilligungsbehörde kann Ausnahmen von den Abstandsvorschriften für Stützmauern, Einfriedigungen, Abgrabungen und Aufschüttungen gestatten:
 
@@ -1176,7 +1176,7 @@ beschliesst:[^2]
 
 <sup>2</sup> Sie kann an die Ausnahme die Auflage knüpfen, dass die Grundeigentümerin oder der Grundeigentümer bei der Ausführung des öffentlichen Werkes darauf verzichtet, den durch die Veränderung entstandenen Mehrwert geltend zu machen (Revers).
 
-<sup>3</sup> Der Revers ist im Grundbuch anzumerken. Nach Ablauf von 5 Jahren seit der Eintragung verringert sich der von der Grundeigentümerin oder vom Grundeigentümer zu tragende Mehrwert um jährlich 5%. Nach Ablauf von 25 Jahren erlischt der Revers.[^14]
+<sup>3</sup> Der Revers ist im Grundbuch anzumerken. Nach Ablauf von 5 Jahren seit der Eintragung verringert sich der von der Grundeigentümerin oder vom Grundeigentümer zu tragende Mehrwert um jährlich 5%. Nach Ablauf von 25 Jahren erlischt der Revers.[^13]
 
 ## 5.3 Bauten und Anlagen ausserhalb der Bauzone
 
@@ -1449,6 +1449,14 @@ beschliesst:[^2]
 
 <sup>2</sup> Die bei Inkrafttreten dieses Gesetzes hängigen Baugesuche werden nach dem neuen Recht, die hängigen Beschwerden nach dem alten Recht beurteilt.
 
+###### § 139a \* Übergangsbestimmungen der Änderung vom 22. Mai 2014 in Bezug auf die Umsetzung der Interkantonalen Vereinbarung über die Harmonisierung der Baubegriffe (IVHB)
+
+<sup>1</sup> Die Gemeinden müssen ihre Vorschriften innerhalb von 15 Jahren seit Inkrafttreten der mit der Übernahme der IVHB verbundenen Änderungen anpassen.
+
+<sup>2</sup> Der Regierungsrat kann diese Frist für Gemeinden auf deren Gesuch hin erstrecken.
+
+<sup>3</sup> Der Regierungsrat legt die notwendigen Anpassungen in der Verordnung vom 27. Oktober 1998[^14] zum Raumplanungs- und Baugesetz fest. Für diejenigen Gemeinden, die ihre Zonenvorschriften noch nicht an die IVHB angepasst haben, gilt weiterhin das bisherige Recht.
+
 ## 7.2 Änderung bisherigen Rechts
 
 ###### § 140 Änderung des Verwaltungsverfahrensgesetzes
@@ -1518,7 +1526,8 @@ GS 33.0289
 
 # Anhänge
 
-- [Anhang 1: Vademekum](https://bl.clex.ch/api/annex_document_dictionaries/481)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/705)
+- [Anhang 2: Skizzen IVHB-RBG](https://bl.clex.ch/api/annex_document_dictionaries/706)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -1554,6 +1563,17 @@ GS 33.0289
 | 27.06.2013 | 01.10.2013 | § 104b | eingefügt | GS 38.256 |
 | 27.06.2013 | 01.10.2013 | § 12a | eingefügt | GS 38.257 |
 | 27.06.2013 | 01.10.2013 | § 13 Abs. 2 | geändert | GS 38.257 |
+| 22.05.2014 | 01.01.2015 | § 18 Abs. 3 | geändert | GS 2014.105 |
+| 22.05.2014 | 01.01.2015 | § 50 Abs. 1 | geändert | GS 2014.105 |
+| 22.05.2014 | 01.01.2015 | § 89 Abs. 1 | geändert | GS 2014.105 |
+| 22.05.2014 | 01.01.2015 | § 90 Abs. 1 | geändert | GS 2014.105 |
+| 22.05.2014 | 01.01.2015 | § 90 Abs. 2 | geändert | GS 2014.105 |
+| 22.05.2014 | 01.01.2015 | § 91 Abs. 1 | geändert | GS 2014.105 |
+| 22.05.2014 | 01.01.2015 | § 96 Abs. 1 | geändert | GS 2014.105 |
+| 22.05.2014 | 01.01.2015 | § 113 Abs. 1, Bst. h. | geändert | GS 2014.105 |
+| 22.05.2014 | 01.01.2015 | § 139a | eingefügt | GS 2014.105 |
+| 22.05.2014 | 01.01.2015 | Anhang 1 | Name und Inhalt geändert | GS 2014.105 |
+| 22.05.2014 | 01.01.2015 | Anhang 2 | eingefügt | GS 2014.105 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -1566,16 +1586,24 @@ GS 33.0289
 | § 13 Abs. 2 | 27.06.2013 | 01.10.2013 | geändert | GS 38.257 |
 | § 13 Abs. 4, Bst. b. | 16.10.2008 | 01.02.2009 | geändert | GS 36.889 |
 | § 13 Abs. 5 | 10.06.2004 | 01.01.2005 | geändert | GS 35.302 |
+| § 18 Abs. 3 | 22.05.2014 | 01.01.2015 | geändert | GS 2014.105 |
 | § 31 Abs. 2, Bst. a. | 16.10.2008 | 01.02.2009 | geändert | GS 36.889 |
 | § 31 Abs. 3 | 10.06.2004 | 01.01.2005 | geändert | GS 35.302 |
+| § 50 Abs. 1 | 22.05.2014 | 01.01.2015 | geändert | GS 2014.105 |
 | § 51 Abs. 1 | 16.10.2008 | 01.02.2009 | geändert | GS 36.889 |
 | § 51 Abs. 2 | 16.10.2008 | 01.02.2009 | geändert | GS 36.889 |
 | § 52a | 09.12.2009 | 01.10.2010 | eingefügt | GS 37.37 |
 | § 59 Abs. 3 | 10.06.2004 | 01.01.2005 | geändert | GS 35.302 |
 | § 69 Abs. 4 | 10.06.2004 | 01.01.2005 | geändert | GS 35.302 |
+| § 89 Abs. 1 | 22.05.2014 | 01.01.2015 | geändert | GS 2014.105 |
+| § 90 Abs. 1 | 22.05.2014 | 01.01.2015 | geändert | GS 2014.105 |
+| § 90 Abs. 2 | 22.05.2014 | 01.01.2015 | geändert | GS 2014.105 |
+| § 91 Abs. 1 | 22.05.2014 | 01.01.2015 | geändert | GS 2014.105 |
+| § 96 Abs. 1 | 22.05.2014 | 01.01.2015 | geändert | GS 2014.105 |
 | § 97 Abs. 5 | 05.02.2004 | 01.07.2004 | geändert | GS 35.170 |
 | § 104a | 09.12.2009 | 01.10.2010 | eingefügt | GS 37.37 |
 | § 104b | 27.06.2013 | 01.10.2013 | eingefügt | GS 38.256 |
+| § 113 Abs. 1, Bst. h. | 22.05.2014 | 01.01.2015 | geändert | GS 2014.105 |
 | § 113 Abs. 4 | 05.02.2004 | 01.07.2004 | eingefügt | GS 35.170 |
 | § 115 | 08.06.2006 | 01.09.2006 | totalrevidiert | GS 35.954 |
 | § 116 | 08.06.2006 | 01.09.2006 | aufgehoben | GS 35.954 |
@@ -1589,21 +1617,24 @@ GS 33.0289
 | § 136 Abs. 2 | 21.04.2005 | 01.01.2007 | geändert | GS 35.1089 |
 | § 137 Abs. 3 | 16.10.2008 | 01.02.2009 | geändert | GS 36.889 |
 | § 138 Abs. 1 | 16.10.2008 | 01.02.2009 | geändert | GS 36.889 |
+| § 139a | 22.05.2014 | 01.01.2015 | eingefügt | GS 2014.105 |
+| Anhang 1 | 22.05.2014 | 01.01.2015 | Name und Inhalt geändert | GS 2014.105 |
+| Anhang 2 | 22.05.2014 | 01.01.2015 | eingefügt | GS 2014.105 |
 
 [^1]: GS 29.276, SGS 100
 [^2]: In der Volksabstimmung vom 15. März 1998 angenommen.
 [^3]: GS 29.677, SGS 175
-[^4]: Richtlinie des Instituts für Orts-, Regional- und Landesplanung der ETH Zürich.
-[^5]: GS 29.677, SGS 175
-[^6]: Vom Bund genehmigt am 22. Juni 1998.
-[^7]: GS 29.677, SGS 175
-[^8]: Vom Bund genehmigt am 22. Juni 1998.
-[^9]: GS 29.677, SGS 175
-[^10]: SR 843, Art. 7-11 WEG
+[^4]: GS 29.677, SGS 175
+[^5]: Vom Bund genehmigt am 22. Juni 1998.
+[^6]: GS 29.677, SGS 175
+[^7]: Vom Bund genehmigt am 22. Juni 1998.
+[^8]: GS 29.677, SGS 175
+[^9]: SR 843, Art. 7-11 WEG
+[^10]: Vom Bund genehmigt am 22. Juni 1998.
 [^11]: Vom Bund genehmigt am 22. Juni 1998.
-[^12]: Vom Bund genehmigt am 22. Juni 1998.
-[^13]: SR 700
-[^14]: Vom Bund genehmigt am 22. Juni 1998.
+[^12]: SR 700
+[^13]: Vom Bund genehmigt am 22. Juni 1998.
+[^14]: GS 33.340, SGS 400.11
 [^15]: GS 29.677, SGS 175
 [^16]: GS 33.331
 [^17]: GS 31.847, SGS 271
