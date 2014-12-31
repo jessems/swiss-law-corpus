@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "842.11"
 title: "Verordnung zum Einführungsgesetz zum Bundesgesetz über die Krankenversicherung"
 lang: "de"
-version: "2013-07-06"
-source: "https://www.lexfind.ch/tolv/118602/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/243715/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21520"
 format: "pdf"
 ---
@@ -17,12 +17,12 @@ Verordnung
 zum Einführungsgesetz zum Bundesgesetz über die
 Krankenversicherung
 (V EG KVG)
-Vom 25. Juni 2013 (Stand 6. Juli 2013)
+Vom 25. Juni 2013 (Stand 1. Januar 2015)
 
 Der Regierungsrat des Kantons Zug,
 gestützt auf Art. 64a des Bundesgesetzes über die Krankenversicherung
-vom 18. März 1994 (KVG)1), Art. 105a ff. Verordnung über die Krankenversicherung vom 27. Juni 1995 (KVV)2) sowie §§ 5e und 5f des Einführungsgesetzes zum Bundesgesetz über die Krankenversicherung vom 29. Februar
-1996 (EG KVG)3),
+vom 18. März 1994 (KVG)1), Art. 105a ff. Verordnung über die Krankenversicherung vom 27. Juni 1995 (KVV)2) sowie §§ 5e und 5f des Einführungsgesetzes zum Bundesgesetz über die Krankenversicherung vom 29.
+Februar 1996 (EG KVG)3),
 beschliesst:
 
 1. Revisionsstelle nach Art. 64a Abs. 3 KVG4)
@@ -50,11 +50,11 @@ GS 2013/027
 1
 
 842.11
-2. Zuständige kantonale Behörde im Sinne von Art. 64a KVG1)
+2. Zuständige kantonale Behörde im Sinne von Art. 64a KVG7)
 § 2
 Durchführungsstelle Krankenversicherungsausstände
 1
-Zuständige kantonale Behörde im Sinne von Art. 64a KVG) 2) ist die
+Zuständige kantonale Behörde im Sinne von Art. 64a KVG)8) ist die
 gemeinsame Verwaltungsstelle «Durchführungsstelle Krankenversicherungsausstände» der Einwohner- und Bürgergemeinden bei der Stadt Zug.
 § 3
 Datenbezug der Durchführungsstelle
@@ -65,16 +65,14 @@ zu beziehen.
 2
 Für die folgenden Daten der versicherten Person sowie der Schuldnerin
 oder des Schuldners kann ein elektronischer Zugriff im Abrufverfahren
-(Online-Zugriff) auf die Einwohnerkontrollregister eingerichtet werden:
-Name, Vorname, Geschlecht, Geburtsdatum, AHV-Versichertennummer,
-Heimatort, Wohnsitz, Adresse, Zuzugs-, Wegzugs- und Umzugsdaten, Zuzugs- und Wegzugsort.
+(Online-Zugriff) auf die Einwohnerkontrollregister eingerichtet werden: Name, Vorname, Geschlecht, Geburtsdatum, AHV-Versichertennummer, Heimatort, Wohnsitz, Adresse, Zuzugs-, Wegzugs- und Umzugsdaten, Zuzugsund Wegzugsort.
 § 4
 Auskunftserteilung durch die Durchführungsstelle
 1
 Die Durchführungsstelle darf Organen, die für die Übernahme von Forderungen aus der obligatorischen Krankenpflegeversicherung nach Art. 64a
-KVG3) zuständig sind, die nötigen Auskünfte erteilen.
+KVG9) zuständig sind, die nötigen Auskünfte erteilen.
 
-3. Liste nach Art. 64a Abs. 7 KVG4)
+3. Liste nach Art. 64a Abs. 7 KVG10)
 § 5
 Inhalt der Liste
 1
@@ -84,17 +82,17 @@ b) Name des Versicherers;
 c) Datum der Aufnahme in die Liste;
 d) Mutationsdatum.
 
-1)
-2)
-3)
-4)
+7)
+
+SR 832.10
+SR 832.10
+9)
+SR 832.10
+10)
+SR 832.10
+8)
 
 2
-
-SR 832.10
-SR 832.10
-SR 832.10
-SR 832.10
 
 842.11
 § 6
@@ -103,16 +101,17 @@ Zugriffsberechtigung
 Zum Zugriff auf die Liste berechtigt sind:
 a) Leistungserbringer mit einer KVG-Zulassung bzw. einer gültigen
 ZSR-Nummer;
-b) die für den Vollzug von Art. 64a KVG1) zuständigen Stellen der Einwohner- und Bürgergemeinden;
-c) das Medizinalamt.
+b) die für den Vollzug von Art. 64a KVG 11) zuständigen Stellen der
+Einwohner- und Bürgergemeinden;
+c) * das Amt für Gesundheit.
 2
 Das Zugriffsrecht der Leistungserbringer umfasst die Daten nach § 5 Abs.
 1 Bst. a–c, das Zugriffsrecht der behördlichen Stellen alle Daten nach § 5
 Abs. 1.
 3
 Wer Daten aus der Liste bezieht, ist verantwortlich für die Einhaltung des
-Berufs- beziehungsweise Amtsgeheimnisses2), der Schweigepflicht nach
-Art. 33 ATSG3) und der Vorschriften des Datenschutzgesetzes4). Bei Missbrauch kann die Durchführungsstelle den Zugriff sperren. Vorbehalten
+Berufs- beziehungsweise Amtsgeheimnisses12), der Schweigepflicht nach
+Art. 33 ATSG13) und der Vorschriften des Datenschutzgesetzes 14). Bei Missbrauch kann die Durchführungsstelle den Zugriff sperren. Vorbehalten
 bleibt die strafrechtliche Verfolgung.
 § 7
 Elektronischer Zugriff
@@ -130,18 +129,18 @@ Die Einsichtnahme durch die Zugriffsberechtigten erfolgt elektronisch im
 Abrufverfahren mit einem Benutzernamen und einem Passwort. Ausgenommen davon sind die zuständigen Stellen der Bürgergemeinden, welche von
 der Durchführungsstelle telefonisch oder schriftlich Auskunft erhalten.
 2
-Die Leistungserbringer und das Medizinalamt haben für die Einsichtnahme Name, Vorname und Geburtsdatum der versicherten Person oder deren
-AHV-Versichertennummer anzugeben.
+Die Leistungserbringer und das Amt für Gesundheit haben für die Einsichtnahme Name, Vorname und Geburtsdatum der versicherten Person
+oder deren AHV-Versichertennummer anzugeben. *
 
-1)
-2)
-3)
-4)
+11)
 
 SR 832.10
 Art. 320 und 321 des Schweizerischen Strafgesetzbuches (StGB, SR 311.0)
+13)
 Bundesgesetz über den Allgemeinen Teil des Sozialversicherungsrechts (SR 832.10)
+14)
 DSG, BGS 157.1
+12)
 
 3
 
@@ -149,7 +148,7 @@ DSG, BGS 157.1
 3
 
 Die zuständigen Stellen der Einwohner- und Bürgergemeinden können
-Einsicht in die Liste nehmen, soweit als sie nach § 5 Abs. 2 EG KVG 1) zuständig sind und Aufgaben nach §§ 5f Abs. 1 und 5g Abs.1 EG KVG 2) erfüllen.
+Einsicht in die Liste nehmen, soweit als sie nach § 5 Abs. 2 EG KVG 15) zuständig sind und Aufgaben nach §§ 5f Abs. 1 und 5g Abs.1 EG KVG 16) erfüllen.
 4
 Sämtliche elektronischen Einsichtnahmen werden elektronisch protokolliert.
 § 9
@@ -162,35 +161,46 @@ informiert sie darüber unter Mitteilung an den Versicherer und die zuständige 
 4. Inkrafttreten
 § 10
 1
-Die Verordnung tritt am Tage nach der Publikation im Amtsblatt in Kraft3)
+Die Verordnung tritt am Tage nach der Publikation im Amtsblatt in
+Kraft17)
 
-1)
-2)
-3)
+15)
+
+BGS 842.1
+BGS 842.1
+17)
+Inkrafttreten am 6. Juli 2013
+16)
 
 4
-
-BGS 842.1
-BGS 842.1
-Inkrafttreten am 6. Juli 2013
 
 842.11
 
 Änderungstabelle - Nach Beschluss
 Beschluss
 25.06.2013
+01.04.2014
+01.04.2014
 
 Inkrafttreten
 06.07.2013
+01.01.2015
+01.01.2015
 
 Element
 Erlass
+§ 6 Abs. 1, c)
+§ 8 Abs. 2
 
 Änderung
 Erstfassung
+geändert
+geändert
 
 GS Fundstelle
 GS 2013/027
+GS 2014/009
+GS 2014/009
 
 5
 
@@ -199,17 +209,27 @@ GS 2013/027
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+§ 6 Abs. 1, c)
+§ 8 Abs. 2
 
 6
 
 Beschluss
 25.06.2013
+01.04.2014
+01.04.2014
 
 Inkrafttreten
 06.07.2013
+01.01.2015
+01.01.2015
 
 Änderung
 Erstfassung
+geändert
+geändert
 
 GS Fundstelle
 GS 2013/027
+GS 2014/009
+GS 2014/009
