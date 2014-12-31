@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/812"
 title: "Verordnung vom 21. November 2012 über die anerkannten Standards zur Rechnungslegung (VASR)"
 short: "VASR"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/812/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-812-20130101-de-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/812/20150101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-812-20150101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die anerkannten Standards zur Rechnungslegung
 (VASR)
-vom 21. November 2012 (Stand am 1. Januar 2013)
+vom 21. November 2012 (Stand am 1. Januar 2015)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 962a Absatz 5 des Obligationenrechts (OR)1
@@ -22,6 +22,7 @@ sowie Artikel 6b Absätze 1 und 2 des Bankengesetzes vom 8. November 19342,
 Artikel 16 Absatz 2 des Börsengesetzes vom 24. März 19953
 und Artikel 87 des Kollektivanlagengesetzes vom 23. Juni 20064,
 verordnet:
+
 Art. 1
 
 Anerkannte Standards zur Rechnungslegung
@@ -87,11 +88,10 @@ Rechnungslegungsvorschriften der FINMA
 
 gemäss Börsengesetz vom 24. März 1995 sind die Rechnungslegungsvorschriften
 der Eidgenössischen Finanzmarktaufsicht (FINMA) für Banken und Effektenhändler
-(Art. 28 der Bankenverordnung vom 17. Mai 19729) einem anerkannten Standard
-zur Rechnungslegung gleichgestellt.
+(Art. 25 –42 der Bankenverordnung vom 30. April 20149) einem anerkannten Standard zur Rechnungslegung gleichgestellt.10
 2 Für kollektive Kapitalanlagen gemäss dem Kollektivanlagengesetz vom 23. Juni
 
-200610 (KAG) sind die Rechnungslegungsvorschriften der FINMA für kollektive
+200611 (KAG) sind die Rechnungslegungsvorschriften der FINMA für kollektive
 Kapitalanlagen (Art. 91 KAG) einem anerkannten Standard zur Rechnungslegung
 gleichgestellt.
 Art. 3
@@ -107,22 +107,25 @@ Diese Verordnung tritt am 1. Januar 2013 in Kraft.
 
 9
 10
+11
 
 2
 
 SR 952.02
+Fassung gemäss Anhang 2 Ziff. 1 der Bankenverordnung vom 30. April 2014, in Kraft
+seit 1. Jan. 2015 (AS 2014 1269).
 SR 951.31
 
-Anerkannte Standards zur Rechnungslegung
+Anerkannte Standards zur Rechnungslegung. V
 
 221.432
 Anhang
 (Art. 3)
 
 Änderung bisherigen Rechts
-…11
+…12
 
-11
+12
 
 Die Änderung kann unter AS 2012 6709 konsultiert werden.
 
