@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "362"
 title: "Einführungsgesetz zum Bundesgesetz über die Krankenversicherung"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/9620/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/9626/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2684"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Einführungsgesetz zum Bundesgesetz über die
 Krankenversicherung (EG KVG)
-Vom 25. März 1996 (Stand 1. Januar 2014)
+Vom 25. März 1996 (Stand 1. Januar 2015)
 
 Der Landrat des Kantons Basel-Landschaft beschliesst: 1)
 
@@ -120,6 +120,11 @@ Anspruch
 1
 Obligatorisch Krankenpflegeversicherte mit unteren und mittleren Einkommen
 haben Anspruch auf Prämienverbilligung.
+1bis
+Junge Erwachsene bis 25 Jahre haben keinen Anspruch auf Prämienverbilligung, wenn ihre Eltern in günstigen wirtschaftlichen Verhältnissen leben und
+wenn für sie eine Ausbildungszulage nach dem Bundesgesetz über die Familienzulagen1) ausgerichtet wird. Dies gilt nicht für Personen, die verheiratet sind
+oder in eingetragener Partnerschaft leben oder denen bei der Staatssteuer ein
+Kinderabzug gewährt wird oder die Sozialhilfe beziehen. *
 2
 Die Höhe der Prämienverbilligung entspricht der Differenz zwischen der
 Jahresrichtprämie und einem Prozentanteil am massgebenden Jahreseinkommen.
@@ -130,7 +135,8 @@ Für anspruchsberechtigte Kinder sowie anspruchsberechtigten jungen Erwachsenen 
 Jahresrichtprämie ausgerichtet.
 § 8a *
 
-Einkommensobergrenzen, Prozentanteil und Jahresrichtprämie *
+Einkommensobergrenzen, Prozentanteil, Jahresrichtprämie
+und günstige wirtschaftliche Verhältnisse *
 1
 Der Landrat legt fest: *
 a.
@@ -139,17 +145,34 @@ Obergrenzen des massgebenden Jahreseinkommens,
 b.
 den Prozentanteil am massgebenden Jahreseinkommen.
 2
-Der Regierungsrat legt die Jahresrichtprämien für jede bundesrechtliche Prämienkategorie fest. Diejenige für Erwachsene legt er mindestens 20% unter
-dem kantonalen Prämiendurchschnitt für die obligatorische Krankenpflegeversicherung fest.
+Der Regierungsrat legt fest: *
+a. * die Jahresrichtprämien für jede bundesrechtliche Prämienkategorie, wobei diejenige für Erwachsene mindestens 20% unter dem kantonalen Prämiendurchschnitt für die obligatorische Krankenpflegeversicherung liegt;
+*
+b.
+die Untergrenzen des massgebenden Jahreseinkommens für günstige,
+wirtschaftliche Verhältnisse von Eltern junger Erwachsener, wobei diese
+mindestens um den Faktor 2,75 grösser sind als die anspruchsabschliessenden Obergrenzen des massgebenden Jahreinkommens der jeweiligen
+Berechnungseinheiten.
 § 9*
 Massgebendes Jahreseinkommen
 1
 Das massgebende Jahreseinkommen entspricht dem Zwischentotal der steuerbaren Einkünfte (ohne Einkünfte aus Liegenschaften) vermehrt um *
 a.
 das Nettoeinkommen aus nicht selbst bewohnten Liegenschaften,
+1) SR 836.2
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 32.474
+
+4
+
+362
+
 b.
-20 Prozent des steuerbaren Vermögens, sowie vermindert um
 c.
+
+20 Prozent des steuerbaren Vermögens, sowie vermindert um
 geleistete Unterhaltsbeiträge, für die bei der Staatsteuer ein Abzug
 gewährt wird,
 d.
@@ -159,22 +182,14 @@ Das Nettoeinkommen aus nicht selbst bewohnten Liegenschaften gemäss
 Absatz 1 Buchstabe a entspricht den steuerbaren Einkünften aus diesen Liegenschaften abzüglich dem Pauschalabzug für Liegenschaftsunterhaltskosten. *
 3
 Massgebend ist die rechtskräftige Steuerveranlagung für das Vor-Vorjahr.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 32.474
-
-362
-
 4
-4
-
 Die Personen, die durch die Steuerveranlagung gemäss Absatz 3 als Steuersubjekte erfasst sind, werden zur Berechnung der Prämienverbilligung zusammengefasst (Berechnungseinheit).
 5
 Für Personen, die keine Steuerveranlagung gemäss Absatz 3 haben
 a.
-und die die Volljährigkeit erreichen, richten sich das massgebende Jahreseinkommen und die Berechnungseinheit nach den Verhältnissen des
-Vorjahres,
+und die die Volljährigkeit erreichen, richten sich das massgebende
+Jahreseinkommen und die Berechnungseinheit nach den Verhältnissen
+des Vorjahres,
 b.
 bestimmt in den übrigen Fällen der Regierungsrat das massgebende
 Jahreseinkommen und die Berechnungseinheit.
@@ -201,7 +216,16 @@ bei Tod einer Person, die eine Berechnungseinheit gebildet hat.
 Verwirkung
 1
 Gesuche um Prämienverbilligung sind bis Ende des Anspruchsjahres einzureichen, ansonsten der Anspruch verwirkt.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 32.474
+
+362
+
+5
 2
+
 Antragsformulare für Prämienverbilligung, die von Amtes wegen oder auf Gesuch hin zugestellt worden sind, sind innerhalb eines Jahres seit Zustellung
 einzureichen, ansonsten der Anspruch verwirkt.
 § 10 *
@@ -217,13 +241,6 @@ Bei verspäteter Ausrichtung besteht kein Anspruch auf Verzugszins.
 3
 Kleinbeträge werden nicht ausgerichtet. Der Regierungsrat legt die Grenze
 fest.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 32.474
-
-362
-
-5
 § 11a *
 
 …
@@ -238,6 +255,10 @@ Mitwirkung der Betroffenen
 Personen, die Anspruch auf Prämienverbilligung erheben, haben den
 Vollzugsbehörden alle zur Abklärung der Anspruchsberechtigung erforderlichen Angaben wahrheitsgetreu zu vermitteln. Dies gilt auch für Angaben zur
 Vermeidung von Mehrfachsubventionen.
+2
+Bei der Bearbeitung von Gesuchen von jungen Erwachsenen können zur
+Überprüfung der wirtschaftlichen Verhältnisse ihrer Eltern deren Steuerdaten
+beigezogen werden, wenn diese im Kanton Basel-Landschaft Wohnsitz haben. *
 § 12a *
 
 …
@@ -249,7 +270,18 @@ KVG einer Person mit Anspruch auf Prämienverbilligung.
 2
 Die im Kanton Basel-Landschaft tätigen Krankenversicherer melden der Ausgleichskasse auf Anfrage den gesamten Versichertenbestand nach KVG für
 den Abgleich der Datenbestände gemäss Verordnung des EDI über den Datenaustausch für die Prämienverbilligung1).
+
+1) SR 832.102.2
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 32.474
+
+362
+
+6
 3
+
 Die Ausgleichskasse meldet einem im Kanton Basel-Landschaft tätigen Krankenversicherer auf Anfrage den gesamten Verfügungsbestand der bei diesem
 Krankenversicherer nach KVG versicherten Personen für den Abgleich der Datenbestände.
 § 12c * Mitwirkung der kantonalen Steuerverwaltung
@@ -266,19 +298,8 @@ Rückerstattungen
 1
 Zu Unrecht ausgerichtete Leistungen sind zurückzuerstatten. Das Verfahren
 richtet sich nach den Bestimmungen des Bundesgesetzes vom 6. Oktober
-20002) über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG). *
-1) SR 832.102.2
-2) SR 830.1
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 32.474
-
-362
-
-6
+20001) über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG). *
 2
-
 Kleinbeträge werden nicht zurückerstattet. Der Regierungsrat legt die Grenze
 fest. *
 § 13a * Verrechnung
@@ -297,6 +318,16 @@ vorzusehen.
 Gegen Einspracheentscheide kann Beschwerde beim Kantonsgericht (Abteilung Sozialversicherungsrecht) erhoben werden. *
 3
 Die Fristen für Einsprache und Beschwerde betragen 30 Tage. *
+
+1) SR 830.1
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 32.474
+
+7
+
+362
 
 5 Finanzierung von Pflegeleistungen *
 § 15a * Finanzierung von Pflegeleistungen durch die Gemeinde
@@ -318,21 +349,10 @@ Spitex-Organisationen und Pflegefachpersonen, mit welchen die Gemeinde eine Leis
 mit Einwilligung der Gemeinde beigezogen wurden;
 b.
 Pflegeheimen und Spitälern, die auf der Pflegeheimliste des Kantons aufgeführt sind;
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 32.474
-
-7
-
-362
-
 c.
-
 anderen Pflegeheimen und Spitälern, jedoch höchstens mit demjenigen
 Betrag, den die Gemeinde bei einem Aufenthalt in einem Pflegeheim oder
 Spital, welches auf der Pflegeheimliste des Kantons aufgeführt ist, ausrichten würde.
-
 § 15c * Anrechenbare Normkosten der Pflegeleistungen
 1
 Der Regierungsrat legt periodisch, mindestens alle 4 Jahre, nach Anhörung
@@ -344,6 +364,15 @@ welche die obligatorische Krankenpflegeversicherung nach der Bundesgesetzgebung 
 3
 Die zuständige Direktion kann zum Zweck der Ermittlung der anrechenbaren
 Normkosten bei den Leistungserbringern Daten erheben und Betriebsvergleiche durchführen.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 32.474
+
+362
+
+8
+
 § 15d * Kostenanteil der versicherten Person
 1
 Der Kostenanteil der versicherten Person entspricht
@@ -368,16 +397,7 @@ keine Notwendigkeit eines Aufenthalts in einer Rehabilitationsklinik oder
 einer geriatrischen Abteilung eines Spitals;
 c.
 Überweisung durch einen Spitalarzt mit einem Zeugnis, aus dem der Pflegebedarf und die erforderlichen Pflegemassnahmen hervorgehen.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 32.474
-
-362
-
-8
 2
-
 Der Kanton stellt das Angebot für Leistungen der ambulanten und stationären
 Akut- und Übergangspflege sicher und übernimmt die daraus entstehenden
 Kosten anteilmässig nach der Krankenversicherungsgesetzgebung. Er kann
@@ -392,13 +412,35 @@ Die Verwaltungsprozessordnung vom 16. Dezember 1993 1) wird wie folgt geändert:
 Das Spitalgesetz vom 24. Juni 19763) wird wie folgt geändert: ...4)
 3
 Das Schulgesetz vom 26. April 19795) wird wie folgt geändert: ...6)
+1)
+2)
+3)
+4)
+5)
+6)
+
+GS 31.847, SGS 271
+GS 32.477
+GS 26.187, SGS 930
+GS 32.477
+GS 27.169, SGS 640
+GS 32.478
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 32.474
+
+362
+
+9
+
 § 17
 Aufhebung bisherigen Rechts
 1
-Das Gesetz vom 18. Mai 1989 7) über die Krankenpflegeversicherung (GKV)
+Das Gesetz vom 18. Mai 1989 1) über die Krankenpflegeversicherung (GKV)
 wird aufgehoben.
 2
-Das Dekret vom 5. Juni 1989 8) über die Krankenpflegeversicherung (DKV)
+Das Dekret vom 5. Juni 1989 2) über die Krankenpflegeversicherung (DKV)
 wird aufgehoben.
 § 17a *
 
@@ -415,26 +457,11 @@ im Jahr 2011 entstanden ist.
 § 18
 Inkrafttreten
 1
-Dieses Gesetz tritt am 1. Januar 1996 in Kraft. Es untersteht der nachträglichen Volksabstimmung innert 6 Monaten gemäss § 63 Absatz 4 der Kantonsverfassung vom 17. Mai 19849).
-1)
-2)
-3)
-4)
-5)
-6)
-7)
-8)
-9)
+Dieses Gesetz tritt am 1. Januar 1996 in Kraft. Es untersteht der nachträglichen Volksabstimmung innert 6 Monaten gemäss § 63 Absatz 4 der Kantonsverfassung vom 17. Mai 19843).
 
-GS 31.847, SGS 271
-GS 32.477
-GS 26.187, SGS 930
-GS 32.477
-GS 27.169, SGS 640
-GS 32.478
-GS 30.160, SGS 362
-GS 30.166, SGS 362.1
-GS 29.276, SGS 100
+1) GS 30.160, SGS 362
+2) GS 30.166, SGS 362.1
+3) GS 29.276, SGS 100
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -442,7 +469,7 @@ GS 32.474
 
 362
 
-9
+10
 
 Änderungstabelle - Nach Beschluss
 Beschluss
@@ -841,7 +868,7 @@ GS 32.474
 
 362
 
-10
+11
 Beschluss
 
 Inkraft seit
@@ -882,13 +909,83 @@ eingefügt
 
 GS 2014.013
 
+08.05.2014
+
+01.01.2015
+
+§ 8 Abs. 1bis
+
+eingefügt
+
+GS 2014.078
+
+08.05.2014
+
+01.01.2015
+
+§ 8a
+
+Titel geändert
+
+GS 2014.078
+
+08.05.2014
+
+01.01.2015
+
+§ 8a Abs. 2
+
+geändert
+
+GS 2014.078
+
+08.05.2014
+
+01.01.2015
+
+§ 8a Abs. 2, lit. a.
+
+eingefügt
+
+GS 2014.078
+
+08.05.2014
+
+01.01.2015
+
+§ 8a Abs. 2, lit. b.
+
+eingefügt
+
+GS 2014.078
+
+08.05.2014
+
+01.01.2015
+
+§ 12 Abs. 2
+
+eingefügt
+
+GS 2014.078
+
+08.05.2014
+
+01.01.2015
+
+Anhang 1
+
+Name und Inhalt geändert
+
+GS 2014.078
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.474
 
 362
 
-11
+12
 
 Änderungstabelle - Nach Artikel
 Element
@@ -991,6 +1088,16 @@ totalrevidiert
 
 GS 35.1057
 
+§ 8 Abs. 1bis
+
+08.05.2014
+
+01.01.2015
+
+eingefügt
+
+GS 2014.078
+
 § 8 Abs. 2bis
 
 01.12.2011
@@ -1021,6 +1128,16 @@ Titel geändert
 
 GS 35.1057
 
+§ 8a
+
+08.05.2014
+
+01.01.2015
+
+Titel geändert
+
+GS 2014.078
+
 § 8a Abs. 1
 
 21.09.2006
@@ -1030,6 +1147,36 @@ GS 35.1057
 geändert
 
 GS 35.1057
+
+§ 8a Abs. 2
+
+08.05.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.078
+
+§ 8a Abs. 2, lit. a.
+
+08.05.2014
+
+01.01.2015
+
+eingefügt
+
+GS 2014.078
+
+§ 8a Abs. 2, lit. b.
+
+08.05.2014
+
+01.01.2015
+
+eingefügt
+
+GS 2014.078
 
 §9
 
@@ -1141,6 +1288,16 @@ aufgehoben
 
 GS 35.1057
 
+§ 12 Abs. 2
+
+08.05.2014
+
+01.01.2015
+
+eingefügt
+
+GS 2014.078
+
 § 12a
 
 01.12.2011
@@ -1221,6 +1378,23 @@ geändert
 
 GS 34.598
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 32.474
+
+362
+
+13
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 15 Abs. 3
 
 06.06.2002
@@ -1281,23 +1455,6 @@ eingefügt
 
 GS 37.481
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 32.474
-
-362
-
-12
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
-
 § 15e
 
 09.12.2010
@@ -1327,6 +1484,16 @@ GS 37.823
 totalrevidiert
 
 GS 37.823
+
+Anhang 1
+
+08.05.2014
+
+01.01.2015
+
+Name und Inhalt geändert
+
+GS 2014.078
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1360,7 +1527,18 @@ GS-Nr.
 
 In Kraft seit
 
+23.10.2014
+
 Bemerkungen
+LRV 2014/090
+
+08.05.2014
+
+2014.078
+
+01.01.2015
+
+LRV 2013/066
 
 14.11.2013
 
