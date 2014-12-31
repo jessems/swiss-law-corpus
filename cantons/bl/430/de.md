@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "430"
 title: "Strassengesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/8847/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/8852/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2444"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 430
 
 Strassengesetz
-Vom 24. März 1986 (Stand 1. Januar 2008)
+Vom 24. März 1986 (Stand 1. Januar 2015)
 
 Der Landrat des Kantons Basel-Landschaft beschliesst: 1)
 
@@ -465,7 +465,7 @@ einen Beitrag von in der Regel 50% zu leisten.
 
 Festsetzung, Eröffnung und Fälligkeit der dem Kanton geschuldeten Beiträge
 1
-Die dem Kanton geschuldeten Beiträge werden durch die Bau- und Landwirtschaftsdirektion aufgrund der in diesem Gesetz enthaltenen Kriterien festgesetzt.
+Die dem Kanton geschuldeten Beiträge werden durch die Bau- und Umweltschutzdirektion aufgrund der in diesem Gesetz enthaltenen Kriterien festgesetzt. *
 2
 Die Beiträge werden den betroffenen Gemeinden und Dritten mit der Projektvorlage eröffnet. Der definitive Beitrag ergibt sich aufgrund der Gesamtabrechnung. Die Fälligkeit von Teilzahlungen der Beiträge von Gemeinden und Dritten
 wird entsprechend dem Baufortschritt durch die Bau- und Umweltschutzdirekion bestimmt. *
@@ -490,12 +490,160 @@ GS 29.252
 
 430
 
+6 bis Gewerbeparkkarte *
+§ 37a * Ausgabe
+1
+Der Kanton stellt eine Gewerbeparkkarte aus, mit welcher gewerblich genutzte Fahrzeuge erleichtert parkiert werden können.
+§ 37b * Bezug der Gewerbeparkkarte
+1
+Für jedes gewerblich genutzte Fahrzeug kann eine Gewerbeparkkarte bezogen werden.
+2
+Gewerbeparkkarten sind weder unter den Firmenfahrzeugen noch auf andere
+Gewerbebetriebe übertragbar.
+3
+Der Bezug steht basellandschaftlichen, ausserkantonalen und ausländischen
+Gewerbetreibenden offen.
+§ 37c * Fahrzeugeinsatz
+1
+Der Gewerbebetrieb muss im Antrag auf Erteilung einer Gewerbeparkkarte
+glaubhaft darlegen, dass er für den Transport von Material, Maschinen oder
+Werkzeug ein Fahrzeug benötigt und
+a.
+ihm aufgrund des Gewichts, der Grösse oder der Beschaffenheit der Ladung der Transport in einem öffentlichen Verkehrsmittel nicht zugemutet
+werden kann oder
+b.
+er auf die Mitführung eines Ersatzteil- oder Werkzeugsortiments angewiesen ist.
+2
+Für Fahrzeuge mit gewerbetypischen Karosserieformen (Lieferwagen, Kastenwagen, Kombi, vergleichbare Karosserieformen) bestätigen die Inhaberinnen oder Inhaber oder die Geschäftsführenden des Gewerbebetriebs mit ihrer
+Unterschrift die Richtigkeit der Angaben im Antrag auf Erteilung der Gewerbeparkkarte.
+3
+Bei Fahrzeugen mit anderen Karosserieformen kann die Amtsstelle eine Begutachtung des Fahrzeugs auf dem Amt verlangen.
+4
+Der Geschäftssitz gilt nicht als Einsatzort.
+§ 37d * Fahrzeugbeschriftung
+1
+Während der Nutzung der Gewerbeparkkarte müssen die Fahrzeuge entweder von aussen mit der Unternehmensbezeichnung versehen sein, oder es
+muss ein Schild hinter die Fahrzeugscheibe gelegt werden.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 29.252
+
+430
+
+12
+
+§ 37e * Parkierberechtigungen
+1
+Es gelten folgende Parkierberechtigungen (inklusive Anhänger) auf öffentlichem Grund, ausgenommen mit Schranken abgesperrte Parkflächen oder
+Parkhäuser:
+a.
+Zeitlich unbegrenztes Parkieren in der blauen Zone1);
+b.
+zeitlich unbegrenztes Parkieren auf Parkierungsflächen, die ein Parkieren
+von 2 Stunden und länger zulassen;
+c.
+Parkieren bis maximal 4 Stunden an Stellen, für die ein Parkverbot gilt,
+wobei
+1.
+Parkierverbote gemäss Artikel 19 Absätze 2-4 der Verkehrsregelnverordnung2) zu beachten sind;
+2.
+der Beginn der Parkzeit mit der Parkscheibe anzuzeigen ist;
+3.
+Flächen mit der Aufschrift «Polizei», «Taxi» oder dergleichen ausgenommen sind.
+2
+Fahrzeuge, die berechtigterweise mit einer Gewerbeparkkarte parkiert sind,
+müssen keine weiteren, öffentlichen Parkierungsgebühren (Parkuhren usw.)
+entrichten.
+3
+Die Parkierberechtigung ist auf den notwendigen Fahrzeugeinsatz (§37c) und
+auf die Dauer des Arbeitseinsatzes beschränkt.
+4
+Die Gewerbeparkkarte ist von aussen gut sichtbar hinter der Frontscheibe anzubringen.
+§ 37f * Gebühren
+1
+Die Gebühr für die Gewerbeparkkarte beträgt 100 Franken pro Jahr.
+§ 37g * Einnahmenverteilung
+1
+Der Kanton erhält 30 Franken für jede ausgestellte Gewerbeparkkarte.
+2
+70 Franken werden im Verhältnis der Anzahl Einwohnerinnen und Einwohner
+unter den Gemeinden aufgeteilt.
+§ 37h * Gewerbeparkkarten der Gemeinden
+1
+Die Gemeinden können für ihr Gebiet eigene Gewerbeparkkarten vorsehen.
+2
+Sie regeln den Bezug, die Berechtigungen und die Gebühren selbst.
+3
+Einschränkungen für ortsfremde Gewerbetreibende sind unzulässig.
+
+1) Artikel 48 Absatz 2 Buchstabe a Strassensignalisationsverordnung (SR 741.21)
+2) Verkehrsregelnverordnung vom 13. November 1962 (VRV; SR 741.11)
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 29.252
+
+13
+
+430
+
+§ 37i *
+Ausserkantonale Gewerbeparkkarten
+1
+Der Regierungsrat kann mit anderen Kantonen, mit ausserkantonalen
+Gemeinden oder mit ausländischen Behörden einen Staatsvertrag über die
+Ausstellung von Gewerbeparkkarten im Paket abschliessen.
+2
+Der Regierungsrat schliesst die Staatsverträge im Sinne von § 77 Absatz 1 Buchstabe d der Verfassung des Kantons Basel-Landschaft vom
+17. Mai 19841) endgültig ab.
+3
+Ein Staatsvertrag darf abgeschlossen werden, sofern folgende Voraussetzungen erfüllt sind:
+a.
+Der Fahrzeugeinsatz und die Parkierberechtigung sind im Vertragsgebiet
+mindestens im Umfang gemäss § 37c und § 37e auf allen Parkfeldern
+gewährleistet; es gibt keine weitergehenden Ausnahmen.
+b.
+Die Gebühr für das Paket der Gewerbeparkkarten muss tiefer sein als die
+Summe der einzelnen Gewerbeparkkarten.
+c.
+Der Gebührenanteil der Gemeinden von mindestens 70 Franken muss
+gewahrt bleiben.
+d.
+Einnahmenverteilung: Nach Abzug von 30 Franken zugunsten der ausstellenden Behörde werden die Einnahmen im Verhältnis der Gebühren
+der Einzel-Gewerbeparkkarten der Vereinbarungspartner geteilt; die innerkantonale Verteilung richtet sich nach § 37g Absatz 2.
+e.
+Der Bezug steht basellandschaftlichen, ausserkantonalen und ausländischen Gewerbebetrieben offen.
+§ 37j *
+Strafbestimmungen
+1
+Widerhandlungen gegen obige Vorschriften werden mit einer Busse in gleicher Höhe geahndet, wie sie die Ordnungsbussenverordnung 2) betreffend
+Parkscheiben (für die blaue Zone) vorsieht.
+2
+Das vereinfachte Verfahren gemäss Ordnungsbussengesetz 3) und Ordnungsbussenverordnung ist sinngemäss anwendbar.
+3
+Vorbehalten bleiben die eidgenössischen Strafbestimmungen.
+
 7 Verwaltung und Benutzung der Strassen
 § 38
 Verwaltung der Strassen
 1
 Die Verwaltung der Kantonsstrassen obliegt der Bau- und Umweltschutzdirektion. Die Verwaltung der Gemeindestrassen obliegt dem Gemeinderat. *
+
+1) SGS 100, GS 29.276
+2) SR 741.031
+3) SR 741.03
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 29.252
+
+14
+
+430
+
 2
+
 Die Strassenverwaltungen haben dafür zu sorgen, dass der Zustand der öffentlichen Strassen ihren bestimmungsgemässen Gebrauch erlaubt. Bau- und
 Unterhaltsarbeiten an öffentlichen Strassen sind zu koordinieren.
 § 39
@@ -518,7 +666,7 @@ a. * von der Bau- und Umweltschutzdirektion für Kantonsstrassen,
 b.
 vom Gemeinderat für Gemeindestrassen.
 3
-Der Regierungsrat setzt die Gebühren für die durch die Bau- und Landwirtschaftsdirektion ausgestellten Bewilligungen fest. Die Gebühren für Bewilligungen an Gemeindestrassen legt der Gemeinderat fest.
+Der Regierungsrat setzt die Gebühren für die durch die Bau- und Umweltschutzdirektion ausgestellten Bewilligungen fest. Die Gebühren für Bewilligungen an Gemeindestrassen legt der Gemeinderat fest. *
 § 41
 Bauten und Anlagen im, über und unter dem Strassenareal
 1
@@ -531,23 +679,22 @@ b.
 vom Gemeinderat für Gemeindestrassen.
 3
 Der Regierungsrat setzt die Gebühren für die durch die Bau- und Umweltschutzdirektion ausgestellten Bewilligungen fest. Der Gemeinderat legt die Gebühren für die von ihm erteilten Bewilligungen fest. *
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 29.252
-
-12
-
-430
-
 4
-
 Die für die Ausführung einer bewilligungspflichtigen Nutzung erforderlichen
 Bauten und Anlagen verbleiben im Eigentum des Bewilligungsnehmers.
 5
 Der Bewilligungsnehmer hat auf seine Kosten alle zur Vermeidung von Unfällen zumutbaren Vorkehrungen wie Signalisationen, Absperrungen und Beleuchtungen zu treffen. Er haftet für Schäden, die bei Nichteinhaltung dieser
 Verpflichtungen entstehen.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 29.252
+
+15
+
+430
+
 6
+
 Der Bewilligungsnehmer muss diese Bauten und Anlagen entsprechend den
 geltenden Vorschriften gestalten und unterhalten.
 7
@@ -579,15 +726,6 @@ kann der Verkehr auf andere Strassen umgeleitet werden. Anstösser oder Benütze
 2
 Wird die durch die Umleitung beanspruchte Strasse beschädigt, hat jener den
 Schaden gutzumachen, in dessen Interesse die Umleitung erfolgte.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 29.252
-
-13
-
-430
-
 § 43a * Verkehrsstaus
 1
 Die kantonalen Behörden leiten unverzüglich die nachfolgenden Massnahmen ein, um im Interesse der betroffenen Anwohner und Verkehrsteilnehmer
@@ -596,7 +734,16 @@ a.
 Planung und Umsetzung von Verkehrsleit-Massnahmen unter umfassender Berücksichtigung der möglichen Szenarien, insbesondere von vorhersehbaren Szenarien wie Grossveranstaltungen, Ferienverkehr usw.;
 b.
 Erarbeiten von vorsorglichen Massnahmen- und Einsatzplänen für unvorhersehbare Verkehrsengpässe und -blockaden bei Unfällen, Elementarereignissen usw.;
+* Änderungstabellen am Schluss des Erlasses
+
+GS 29.252
+
+16
+
+430
+
 c.
+
 Sicherstellung der Zusammenarbeit der zuständigen kantonalen Behörden sowie der Zusammenarbeit mit zuständigen ausserkantonalen Stellen;
 d.
 die Bereitstellung und den Einsatz von ausreichendem Fachpersonal und
@@ -625,27 +772,18 @@ Bei allen 3 Röhren sind die Einrichtungen für Verkehrssicherheit, Brandschutz 
 2
 Der Regierungsrat erstattet der Öffentlichkeit über die eingeleiteten Schritte
 und über den Sachstand mindestens halbjährlich Bericht.
-1) Im Initiativtext § 43a; aus gesetzestechnischen Gründen in § 43b umbenannt (Belchentunnel-Initiative).
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 29.252
-
-14
-
-430
-
 § 44
 Aufhebung bisherigen Rechts
 1
-Das Gesetz vom 30. November 1916 1) über das Strassenwesen wird aufgehoben.
+Das Gesetz vom 30. November 1916 2) über das Strassenwesen wird aufgehoben.
 § 45
 Inkrafttreten
 1
-Der Regierungsrat beschliesst das Inkrafttreten2) dieses Gesetzes.
+Der Regierungsrat beschliesst das Inkrafttreten3) dieses Gesetzes.
 
-1) GS 16.335
-2) Mit RRB vom 24. Juni 1986 auf den 1. Januar 1987 in Kraft gesetzt.
+1) Im Initiativtext § 43a; aus gesetzestechnischen Gründen in § 43b umbenannt (Belchentunnel-Initiative).
+2) GS 16.335
+3) Mit RRB vom 24. Juni 1986 auf den 1. Januar 1987 in Kraft gesetzt.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -653,7 +791,7 @@ GS 29.252
 
 430
 
-15
+17
 
 Änderungstabelle - Nach Beschluss
 Beschluss
@@ -926,13 +1064,170 @@ geändert
 
 GS 36.265
 
+13.02.2014
+
+01.01.2015
+
+§ 35 Abs. 1
+
+geändert
+
+GS 2014.067
+
+13.02.2014
+
+01.01.2015
+
+Titel 6bis
+
+eingefügt
+
+GS 2014.067
+
+13.02.2014
+
+01.01.2015
+
+§ 37a
+
+eingefügt
+
+GS 2014.067
+
+13.02.2014
+
+01.01.2015
+
+§ 37b
+
+eingefügt
+
+GS 2014.067
+
+13.02.2014
+
+01.01.2015
+
+§ 37c
+
+eingefügt
+
+GS 2014.067
+
+13.02.2014
+
+01.01.2015
+
+§ 37d
+
+eingefügt
+
+GS 2014.067
+
+13.02.2014
+
+01.01.2015
+
+§ 37e
+
+eingefügt
+
+GS 2014.067
+
+13.02.2014
+
+01.01.2015
+
+§ 37f
+
+eingefügt
+
+GS 2014.067
+
+13.02.2014
+
+01.01.2015
+
+§ 37g
+
+eingefügt
+
+GS 2014.067
+
+13.02.2014
+
+01.01.2015
+
+§ 37h
+
+eingefügt
+
+GS 2014.067
+
+13.02.2014
+
+01.01.2015
+
+§ 37i
+
+eingefügt
+
+GS 2014.067
+
+13.02.2014
+
+01.01.2015
+
+§ 37j
+
+eingefügt
+
+GS 2014.067
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 29.252
 
 430
 
-16
+18
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+13.02.2014
+
+01.01.2015
+
+§ 40 Abs. 3
+
+geändert
+
+GS 2014.067
+
+13.02.2014
+
+01.01.2015
+
+Anhang 1
+
+Name und Inhalt geändert
+
+GS 2014.067
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 29.252
+
+430
+
+19
 
 Änderungstabelle - Nach Artikel
 Element
@@ -1135,6 +1430,16 @@ aufgehoben
 
 GS 36.265
 
+§ 35 Abs. 1
+
+13.02.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.067
+
 § 35 Abs. 2
 
 08.01.1998
@@ -1144,6 +1449,116 @@ GS 36.265
 geändert
 
 GS 33.338
+
+Titel 6bis
+
+13.02.2014
+
+01.01.2015
+
+eingefügt
+
+GS 2014.067
+
+§ 37a
+
+13.02.2014
+
+01.01.2015
+
+eingefügt
+
+GS 2014.067
+
+§ 37b
+
+13.02.2014
+
+01.01.2015
+
+eingefügt
+
+GS 2014.067
+
+§ 37c
+
+13.02.2014
+
+01.01.2015
+
+eingefügt
+
+GS 2014.067
+
+§ 37d
+
+13.02.2014
+
+01.01.2015
+
+eingefügt
+
+GS 2014.067
+
+§ 37e
+
+13.02.2014
+
+01.01.2015
+
+eingefügt
+
+GS 2014.067
+
+§ 37f
+
+13.02.2014
+
+01.01.2015
+
+eingefügt
+
+GS 2014.067
+
+§ 37g
+
+13.02.2014
+
+01.01.2015
+
+eingefügt
+
+GS 2014.067
+
+§ 37h
+
+13.02.2014
+
+01.01.2015
+
+eingefügt
+
+GS 2014.067
+
+§ 37i
+
+13.02.2014
+
+01.01.2015
+
+eingefügt
+
+GS 2014.067
+
+§ 37j
+
+13.02.2014
+
+01.01.2015
+
+eingefügt
+
+GS 2014.067
 
 § 38 Abs. 1
 
@@ -1164,6 +1579,16 @@ GS 36.265
 geändert
 
 GS 36.265
+
+§ 40 Abs. 3
+
+13.02.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.067
 
 § 41 Abs. 2, lit. a.
 
@@ -1195,6 +1620,23 @@ eingefügt
 
 GS 34.1063
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 29.252
+
+430
+
+20
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 43b
 
 09.01.2003
@@ -1204,6 +1646,16 @@ GS 34.1063
 eingefügt
 
 GS 34.1267
+
+Anhang 1
+
+13.02.2014
+
+01.01.2015
+
+Name und Inhalt geändert
+
+GS 2014.067
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1238,6 +1690,14 @@ GS-Nr.
 In Kraft seit
 
 Bemerkungen
+
+13.02.2014
+
+2014.067
+
+01.01.2015
+
+LRV 2013-198
 
 21.06.2007
 
