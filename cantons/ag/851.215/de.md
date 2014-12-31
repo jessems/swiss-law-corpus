@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "851.215"
 title: "Verordnung über den Betrieb des Informationssystems CaseNet im Bereich der häuslichen Gewalt"
 lang: "de"
-version: "2013-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/851.215/versions/1639/show_as_json"
+version: "2015-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/851.215/versions/2041/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1527"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über den Betrieb des Informationssystems CaseNet im Bereich der h
 
 (V CaseNet)
 
-Vom 17.11.2010 (Stand 01.01.2013)
+Vom 17.11.2010 (Stand 01.01.2015)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -25,16 +25,16 @@ beschliesst:
 
 # 1. Datenbearbeitung
 
-###### § 1 Datenbekanntgabe durch die Kantonspolizei
+###### § 1 Datenbekanntgabe durch die Polizeistellen \*
 
-<sup>1</sup> In Fällen häuslicher Gewalt gibt die Kantonspolizei die aus den polizeilichen Informationssystemen stammenden erforderlichen Personendaten der Anlaufstelle gegen häusliche Gewalt (AHG) bekannt. Sie verwendet dafür ein Web-Formular.
+<sup>1</sup> In Fällen häuslicher Gewalt geben die Polizeistellen (Kantonspolizei beziehungsweise Regionalpolizei) die erforderlichen Personendaten der Anlaufstelle gegen häusliche Gewalt (AHG) bekannt. \*
 
-<sup>2</sup> Die Kantonspolizei erfasst folgende Personendaten im Web-Formular (Stammdaten):
+<sup>2</sup> Die Polizeistellen verwenden dafür ein Web-Formular, in dem sie folgende Personendaten (Stammdaten) erfassen: \*
 
-- a) Personalien der von Gewalt betroffenen Person: Name, Vorname, Geschlecht, Geburtsdatum, Heimatort, Adresse, Wohnort, Beruf, Telefonnummer, Status,
-- b) Personalien der Gewalt ausübenden Person: Name, Vorname, Geschlecht, Geburtsdatum, Heimatort, Adresse, Wohnort, Beruf, Telefonnummer, Status,
-- c) Personalien der minderjährigen Kinder von betroffenen Personen: Name, Vorname, Geschlecht, Geburtsdatum,
-- d) \* Ereignis und dessen Folgen: Ort und Zeit des Polizeieinsatzes, zuständige Polizeikraft, erfolgte Strafanzeige, getroffene Massnahmen wie Inhaftierung, Wegweisung oder Einweisung, Information der Gemeinde und der Kindes- und Erwachsenenschutzbehörde, Zustimmung der von Gewalt betroffenen Person zur Übermittlung der Daten an die Opferhilfestelle,
+- a) \* Personalien der von Gewalt betroffenen Person: Name, Vorname, Geschlecht, Geburtsdatum, Heimatort, Adresse, Wohnort, Beruf, Telefonnummer, Aufenthaltsstatus,
+- b) \* Personalien der Gewalt ausübenden Person: Name, Vorname, Geschlecht, Geburtsdatum, Heimatort, Adresse, Wohnort, Beruf, Telefonnummer, Aufenthaltsstatus, Beziehung zur von Gewalt betroffenen Person,
+- c) \* Personalien der minderjährigen Kinder von betroffenen Personen: Name, Vorname, Geschlecht, Geburtsdatum, Name und Vorname der Mutter und des Vaters, Heimatort, Adresse, Wohnort, Schule/Beruf, Telefonnummer, Aufenthaltsstatus,
+- d) \* Ereignis und dessen Folgen: Ort und Zeit des Polizeieinsatzes, zuständige Polizeikraft, Schilderung des Vorgangs und Aussagen der betroffenen Personen, Angaben über Verletzungen und Allgemeinzustand der von Gewalt betroffenen Person sowie der minderjährigen Kinder, durchgeführte Alkohol- und Drogentests, Angaben über Verhalten der Beteiligten während der Intervention, erfolgte Strafanzeige, erfolgter Strafantrag, Information über Wiederholungsfall, getroffene Massnahmen wie Inhaftierung, Wegweisung, Einweisung oder Sicherstellung von Waffen, Information der Gemeinde und der Kindes- und Erwachsenenschutzbehörde, Angaben über im gleichen Haushalt lebende minderjährige Personen, Zustimmung der von Gewalt betroffenen Person zur Übermittlung der Daten an die Opferhilfestelle, Personalien und Kontaktdaten der meldenden Person, Zeitpunkt der Meldung, Beziehung der meldenden Person zur gewaltausübenden und gewaltbetroffenen Person,
 - e) weitere für die Fallbearbeitung notwendige Personendaten.
 
 ###### § 2 Datenbearbeitung durch die AHG
@@ -47,14 +47,14 @@ beschliesst:
 
 <sup>1</sup> Die AHG entscheidet fallweise über die Freigabe der gemäss § 2 erfassten Personendaten an folgende am Informationssystem CaseNet beteiligten Fachstellen:
 
-- a) Beratungsstelle für Betroffene von häuslicher Gewalt Aargau,
+- a) \* …
 - b) Kinderschutzgruppe Kantonsspital Aarau,
 - c) Kinderschutzgruppe Kantonsspital Baden,
 - d) Frauenhaus Aargau,
 - e) Schulpsychologischer Dienst Aargau,
 - f) Jugendpsychologischer Dienst Aargau.
 
-<sup>2</sup> Sie räumt den Mitarbeiterinnen und Mitarbeitern der beteiligten Fachstellen personenbezogen den Zugriff auf diejenigen im Informationssystem CaseNet erfassten Personendaten ein, die diese zur Erfüllung ihrer Aufgaben benötigen.
+<sup>2</sup> Sie räumt den Mitarbeitenden der beteiligten Fachstellen personenbezogen den Zugriff auf diejenigen im Informationssystem CaseNet erfassten Personendaten ein, die diese zur Erfüllung ihrer Aufgaben benötigen. \*
 
 ###### § 4 Datenerfassung durch die beteiligten Fachstellen
 
@@ -104,7 +104,7 @@ beschliesst:
 
 <sup>3</sup> Ist eine Person unter mehreren Einträgen erfasst, werden lediglich jene Daten gelöscht, deren Aufbewahrungsdauer abgelaufen ist.
 
-<sup>4</sup> Die Löschungen der im Informationssystem CaseNet erfassten Personendaten erfolgt ausschliesslich durch die AHG.
+<sup>4</sup> Die Löschung der im Informationssystem CaseNet erfassten Personendaten erfolgt ausschliesslich durch die AHG. \*
 
 # 3. Schlussbestimmung
 
@@ -132,13 +132,33 @@ Dr. Grünenfelder
 |---|---|---|---|---|
 | 17.11.2010 | 01.01.2011 | Erlass | Erstfassung | 2010/5-37 |
 | 30.05.2012 | 01.01.2013 | § 1 Abs. 2, lit. d) | geändert | 2012/6-07 |
+| 29.10.2014 | 01.01.2015 | § 1 | Titel geändert | 2014/6-12 |
+| 29.10.2014 | 01.01.2015 | § 1 Abs. 1 | geändert | 2014/6-12 |
+| 29.10.2014 | 01.01.2015 | § 1 Abs. 2 | geändert | 2014/6-12 |
+| 29.10.2014 | 01.01.2015 | § 1 Abs. 2, lit. a) | geändert | 2014/6-12 |
+| 29.10.2014 | 01.01.2015 | § 1 Abs. 2, lit. b) | geändert | 2014/6-12 |
+| 29.10.2014 | 01.01.2015 | § 1 Abs. 2, lit. c) | geändert | 2014/6-12 |
+| 29.10.2014 | 01.01.2015 | § 1 Abs. 2, lit. d) | geändert | 2014/6-12 |
+| 29.10.2014 | 01.01.2015 | § 3 Abs. 1, lit. a) | aufgehoben | 2014/6-12 |
+| 29.10.2014 | 01.01.2015 | § 3 Abs. 2 | geändert | 2014/6-12 |
+| 29.10.2014 | 01.01.2015 | § 10 Abs. 4 | geändert | 2014/6-12 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 17.11.2010 | 01.01.2011 | Erstfassung | 2010/5-37 |
+| § 1 | 29.10.2014 | 01.01.2015 | Titel geändert | 2014/6-12 |
+| § 1 Abs. 1 | 29.10.2014 | 01.01.2015 | geändert | 2014/6-12 |
+| § 1 Abs. 2 | 29.10.2014 | 01.01.2015 | geändert | 2014/6-12 |
+| § 1 Abs. 2, lit. a) | 29.10.2014 | 01.01.2015 | geändert | 2014/6-12 |
+| § 1 Abs. 2, lit. b) | 29.10.2014 | 01.01.2015 | geändert | 2014/6-12 |
+| § 1 Abs. 2, lit. c) | 29.10.2014 | 01.01.2015 | geändert | 2014/6-12 |
 | § 1 Abs. 2, lit. d) | 30.05.2012 | 01.01.2013 | geändert | 2012/6-07 |
+| § 1 Abs. 2, lit. d) | 29.10.2014 | 01.01.2015 | geändert | 2014/6-12 |
+| § 3 Abs. 1, lit. a) | 29.10.2014 | 01.01.2015 | aufgehoben | 2014/6-12 |
+| § 3 Abs. 2 | 29.10.2014 | 01.01.2015 | geändert | 2014/6-12 |
+| § 10 Abs. 4 | 29.10.2014 | 01.01.2015 | geändert | 2014/6-12 |
 
 [^1]: SAR 851.200
 [^2]: SAR 150.700
