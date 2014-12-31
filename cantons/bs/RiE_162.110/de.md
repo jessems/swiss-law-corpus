@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "RiE 162.110"
 title: "Personalreglement"
 lang: "de"
-version: "2013-12-29"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20162.110/versions/2796/show_as_json"
+version: "2015-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20162.110/versions/3245/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4957"
 format: "lexwork"
 ---
@@ -13,13 +13,13 @@ RiE 162.110
 
 Personalreglement
 
-Vom 16. Juli 2002 (Stand 29. Dezember 2013)
+Vom 16. Juli 2002 (Stand 1. Januar 2015)
 
 Der Gemeinderat Riehen
 
 erlässt gestützt auf § 49 der Personalordnung vom 24. April 2002[^1] folgendes Reglement:
 
-# I. Allgemeinese \*
+# I. Allgemeines \*
 
 ###### § 1 Geltungsbereich
 
@@ -33,7 +33,7 @@ erlässt gestützt auf § 49 der Personalordnung vom 24. April 2002[^1] folgende
 
 <sup>1</sup> Der Gemeinderat kann das vorliegende Reglement durch Beschlüsse weiter ausführen.
 
-<sup>2</sup> Die Gemeindeverwalterin oder der Gemeindeverwalter sowie die Abteilungsleitenden und die Leitung Personelles können das vorliegende Reglement in ihrem Verantwortungsbereich durch generelle Weisungen konkretisieren.
+<sup>2</sup> Die Gemeindeverwalterin oder der Gemeindeverwalter sowie die Abteilungsleitenden und die Leitung des Fachbereichs Personal können das vorliegende Reglement in ihrem Verantwortungsbereich durch generelle Weisungen konkretisieren. \*
 
 <sup>3</sup> Beschlüsse und generelle Weisungen unterliegen nicht der Publikation, sind aber den betroffenen Mitarbeiterinnen und Mitarbeitern in geeigneter Form zur Kenntnis zu bringen. Sie dürfen nichts enthalten, was der Personalordnung, dem vorliegenden Reglement oder den individuellen Zusicherungen im Arbeitsvertrag widerspricht.
 
@@ -67,7 +67,7 @@ erlässt gestützt auf § 49 der Personalordnung vom 24. April 2002[^1] folgende
 
 <sup>3</sup> Unterlagen mit Personendaten sind bei Nichtanstellung zurückzugeben oder zu vernichten. Vorbehalten bleibt eine weitere Aufbewahrung mit Zustimmung der betroffenen Person.
 
-<sup>4</sup> Die Gemeindeverwalterin oder der Gemeindeverwalter regelt gemeinsam mit der Leitung Personelles die Aufbewahrung von Personalakten und das Zugriffsrecht in einer Richtlinie.
+<sup>4</sup> Die Gemeindeverwalterin oder der Gemeindeverwalter regelt gemeinsam mit der Leitung des Fachbereichs Personal die Aufbewahrung von Personalakten und das Zugriffsrecht in einer Richtlinie. \*
 
 # II. Anstellung, Stellenwechsel und Beförderung
 
@@ -87,7 +87,7 @@ erlässt gestützt auf § 49 der Personalordnung vom 24. April 2002[^1] folgende
 
 <sup>3</sup> Die Abteilungsleitenden entscheiden über die Begründung, Änderung und Beendigung der Arbeitsverhältnisse des übrigen Gemeindepersonals.
 
-<sup>4</sup> Die Anstellungsinstanzen treffen ihren Entscheid unter Beizug der direkten Vorgesetzten der betroffenen Mitarbeiterinnen und Mitarbeiter sowie der Leitung Personelles.
+<sup>4</sup> Die Anstellungsinstanzen treffen ihren Entscheid unter Beizug der direkten Vorgesetzten der betroffenen Mitarbeiterinnen und Mitarbeiter sowie der Leitung des Fachbereichs Personal. \*
 
 ###### § 8 Vertrauensärztliche Untersuchung
 
@@ -123,17 +123,13 @@ erlässt gestützt auf § 49 der Personalordnung vom 24. April 2002[^1] folgende
 
 <sup>2</sup> Rekurse gegen Kündigungen im Probeverhältnis haben keine aufschiebende Wirkung.
 
-###### § 12 Interne Übertritte
+###### § 12 Interner Stellenwechsel \*
 
-<sup>1</sup> Der interne Übertritt von Mitarbeiterinnen und Mitarbeitern erfolgt durch schriftliche Vereinbarung. Zuständig für den Abschluss auf Seiten der Arbeitgeberin sind die bisherige und die neue Anstellungsinstanz.
+<sup>1</sup> Der interne Stellen- oder Funktionswechsel erfolgt durch den Abschluss eines neuen Arbeitsvertrags oder durch eine ergänzende schriftliche Vereinbarung. Zuständig auf Seiten der Arbeitgeberin sind die bisherige und die neue Anstellungsinstanz. \*
 
 <sup>2</sup> Die Vereinbarung einer neuen Probezeit ist nicht statthaft. Dagegen kann vereinbart werden, dass die neue Anstellungsinstanz sowie die betreffende Mitarbeiterin oder der betreffende Mitarbeiter das Recht haben, innert einer bestimmten Frist die Rückkehr an den bisherigen Arbeitsplatz zu verlangen. Bei einer Rückkehr zur bisherigen Stelle bleiben die Ansprüche der Mitarbeiterin oder des Mitarbeiters gewahrt.
 
-###### § 13 Beförderungen
-
-<sup>1</sup> Bei Beförderungen mit Funktionswechsel wird in der Regel ein neuer Arbeitsvertrag abgeschlossen.
-
-<sup>2</sup> Beförderungen, namentlich solche ohne Funktionswechsel, können auch durch schriftliche Mitteilung gemäss § 59 Abs. 1 dieses Reglements bekannt gegeben werden. In diesem Fall gelten die Bedingungen gemäss der schriftlichen Mitteilung als genehmigt, sofern die betroffene Mitarbeiterin oder der betroffene Mitarbeiter nicht innert 10 Tagen widerspricht.
+###### § 13 \* …
 
 ###### § 14 Beschäftigung von Mitarbeiterinnen und Mitarbeitern im Pensionierungsalter
 
@@ -153,7 +149,7 @@ erlässt gestützt auf § 49 der Personalordnung vom 24. April 2002[^1] folgende
 
 <sup>2</sup> Die Jahresarbeitszeit dient der effizienten, termin- und qualitätsgerechten Erfüllung von Aufträgen und Dienstleistungen der Gemeinde. Zugleich soll sie den Mitarbeiterinnen und Mitarbeitern erlauben, ihre Arbeitszeit und ihren Tagesablauf flexibler zu gestalten.
 
-<sup>3</sup> Die Gemeindeverwalterin oder der Gemeindeverwalter und die Leitung Personelles sind befugt, das Jahresarbeitszeitmodell durch generelle Weisungen weiter zu konkretisieren.
+<sup>3</sup> Die Gemeindeverwalterin oder der Gemeindeverwalter und die Leitung des Fachbereichs Personal können das Jahresarbeitszeitmodell durch generelle Weisungen weiter konkretisieren. \*
 
 <sup>4</sup> Die Gemeindeverwalterin oder der Gemeindeverwalter kann für gewisse Funktionen oder Funktionsgruppen Weisungen erlassen, die vom Grundmodell der Jahresarbeitszeit abweichen. Im Schulbereich regelt das Schulrecht die Zuständigkeiten für abweichende Regelungen. \*
 
@@ -203,6 +199,18 @@ erlässt gestützt auf § 49 der Personalordnung vom 24. April 2002[^1] folgende
 
 <sup>2</sup> Bezüglich Anspruchsberechtigung und Höhe der Zuschläge gelten die Bestimmungen der Lohnordnung.
 
+###### § 19c \* Homeoffice
+
+<sup>1</sup> Homeoffice ermöglicht den Mitarbeiterinnen und Mitarbeitern, unter Berücksichtigung der betrieblichen Anforderungen regelmässig einen Teil ihrer Arbeitszeit im Rahmen des Jahresarbeitszeitmodells ausserhalb des Betriebs zu erbringen.
+
+<sup>2</sup> Homeoffice wird auf Antrag der Vorgesetzten von der Anstellungsinstanz bewilligt, sofern sich der Aufgabenbereich dafür eignet und der ausserbetriebliche Arbeitsplatz die erforderlichen Voraussetzungen erfüllt.
+
+<sup>3</sup> In einer Vereinbarung werden die Präsenzzeiten und die maximale Arbeitszeit definiert, die im Rahmen des Homeoffice geleistet werden dürfen. Zuständig ist die Anstellungsinstanz.
+
+<sup>4</sup> Die Bestimmungen betreffend Zuschläge für Arbeit in der Nacht sowie an Sonn- und Feiertagen sind beim Homeoffice nicht anwendbar, sofern die Arbeit nicht ausdrücklich für diese Zeiträume angeordnet wurde.
+
+<sup>5</sup> Die Gemeindeverwalterin oder der Gemeindeverwalter regelt die Einzelheiten in einer Richtlinie.
+
 ###### § 20 Zeiteinteilung
 
 <sup>1</sup> Mitarbeiterinnen und Mitarbeiter sprechen ihre Arbeitszeit mit ihren direkten Vorgesetzten und dem Arbeitsteam ab. Sie informieren weitere Mitarbeiterinnen und Mitarbeiter, die von der Zeiteinteilung Kenntnis haben müssen. Bei Uneinigkeit entscheiden die direkten Vorgesetzten, wobei diese auf die Interessen des Betriebs und die Interessen der betroffenen Mitarbeiterin oder des betroffenen Mitarbeiters sowie des Arbeitsteams angemessen Rücksicht nehmen.
@@ -218,44 +226,78 @@ erlässt gestützt auf § 49 der Personalordnung vom 24. April 2002[^1] folgende
 
 ###### § 21 Einschränkungen
 
-<sup>1</sup> Mitarbeiterinnen, Mitarbeiter und Vorgesetzte wirken darauf hin, dass
+<sup>1</sup> Für die Erbringung der Arbeitsleistungen gelten folgende Einschränkungen: \*
 
-- a) die tägliche Arbeitszeit nur ausnahmsweise mehr als 12 Stunden beträgt,
-- b) die wöchentliche Arbeitszeit nur ausnahmsweise mehr als 50 Stunden beträgt,
-- c) nach spätestens sechs Stunden Arbeitszeit eine unbezahlte Pause erfolgt, welche mindestens 45 Minuten dauert und es Mitarbeiterinnen und Mitarbeitern erlaubt, den Arbeitsplatz zu verlassen,
-- d) \* nur ausnahmsweise Abend-, Nacht-, Samstags- oder Sonn- und Feiertagsarbeit geleistet wird und diese den betreffenden Mitarbeiterinnen und Mitarbeitern möglichst früh im Voraus angezeigt wird. Vorbehalten bleibt § 19 Abs. 1 Satz 2.
-- e) Jugendliche unter zwanzig Jahren und Lehrlinge nicht mehr als 9 Stunden pro Tag beschäftigt werden,
-- f) bei der Einteilung der Arbeitszeit auf die persönlichen und familiären Verpflichtungen der Mitarbeiterinnen und Mitarbeiter angemessen Rücksicht genommen wird.
+- a) Die tägliche Arbeitszeit beträgt maximal 12 Stunden.
+- b) Die wöchentliche Arbeitszeit beträgt maximal 50 Stunden.
+- c) Nach spätestens sechs Stunden Arbeitszeit erfolgt eine unbezahlte Pause, welche mindestens 45 Minuten dauert und es Mitarbeiterinnen und Mitarbeitern erlaubt, den Arbeitsplatz zu verlassen.
+- d) Abend-, Nacht-, Samstags- oder Sonn- und Feiertagsarbeit darf nur ausnahmsweise geleistet werden. Diese muss den betreffenden Mitarbeiterinnen und Mitarbeitern möglichst früh im Voraus angezeigt werden. Vorbehalten bleibt § 19 Abs. 1 Satz 2.
+- e) Die tägliche Arbeitszeit von Jugendlichen unter zwanzig Jahren und von Lernenden beträgt maximal 9 Stunden pro Tag.
+- f) Bei der Einteilung der Arbeitszeit ist auf die persönlichen und familiären Verpflichtungen der Mitarbeiterinnen und Mitarbeiter angemessen Rücksicht zu nehmen.
 
-<sup>2</sup> Diese Bestimmung findet auch auf Teilzeitbeschäftigte Anwendung. Bei der Bemessung der Höchstarbeitszeiten gemäss lit. a und b wird die Verpflichtung der Teilzeitbeschäftigten aus anderen Arbeitsverhältnissen berücksichtigt.
+<sup>1<sup>bis</sup></sup> Abweichungen von den Einschränkungen gemäss Abs. 1 Bst. a, b, c und e müssen von den Vorgesetzen genehmigt werden. \*
+
+<sup>2</sup> Diese Bestimmung findet auch auf Teilzeitbeschäftigte Anwendung. Bei der Bemessung der Höchstarbeitszeiten gemäss Bst. a und b wird die Verpflichtung der Teilzeitbeschäftigten aus anderen Arbeitsverhältnissen berücksichtigt. \*
 
 <sup>3</sup> Lärm verursachende Tätigkeiten werden nur in Ausnahmefällen vor 7 Uhr, zwischen 12 und 13 Uhr sowie nach 19 Uhr ausgeführt.
 
 <sup>4</sup> … \*
 
-###### § 22 Jahreszeitsaldo
+###### § 22 \* Jahresarbeitszeitsaldo und Bandbreiten der Arbeitszeitschwankungen
 
 <sup>1</sup> Die effektiv geleistete Arbeitszeit soll pro Kalenderjahr der hochgerechneten wöchentlichen Arbeitszeit gemäss § 16 dieses Reglements entsprechen.
 
-<sup>2</sup> Führen Arbeitszeitschwankungen zu Mehr- oder Minderleistungen, dürfen diese jeweils am Monatsende maximal plus 80 respektive minus 40 Stunden erreichen. Unter Vorbehalt der nachstehenden Bestimmungen verfallen Mehrleistungen über 80 Stunden; bei Minderleistungen erfolgt ab der 41. Stunde ein entsprechender Lohnabzug.
+<sup>2</sup> Führen Arbeitszeitschwankungen zu Mehr- oder Minderleistungen, dürfen diese jeweils am Monatsende maximal plus 40 respektive minus 40 Stunden erreichen.
 
-<sup>3</sup> Wenn es die Interessen des Betriebs erfordern, können die direkten Vorgesetzten unter Berücksichtigung von § 21 dieses Reglements zeitweilig die Bandbreite der Arbeitszeitschwankungen bis zu plus 120 respektive minus 60 Stunden erweitern. Im gleichen Sinne kann die Anstellungsinstanz die Bandbreite der Arbeitszeitschwankungen auf plus 160 respektive minus 80 Stunden erweitern.
+<sup>3</sup> Mehrleistungen von über 40 Stunden verfallen, sofern sie nicht als betrieblich bedingt vom oder von der direkten Vorgesetzten genehmigt wurden. Bei Minderleistungen erfolgt ab der 41. Stunde ein entsprechender Lohnabzug.
 
-<sup>4</sup> Mitarbeiterinnen und Mitarbeiter erhalten mindestens einmal monatlich einen Auszug über die geleistete Arbeitszeit. Mindestens zweimal pro Jahr besprechen sie mit ihren direkten Vorgesetzten die Arbeitszeitplanung.
+<sup>4</sup> Wenn es die Interessen des Betriebs erfordern, können die direkten Vorgesetzten unter Berücksichtigung von § 21 dieses Reglements zeitweilig die Bandbreite der Arbeitszeitschwankungen bis zu plus 80 Stunden erweitern.
 
-<sup>5</sup> Weicht die effektiv geleistete Arbeitszeit erheblich von der Arbeitszeitplanung ab, treffen die direkten Vorgesetzten nach Anhörung der Mitarbeiterinnen und Mitarbeiter die notwendigen Massnahmen. Sie können die Bandbreite der Arbeitszeitschwankungen gemäss Abs. 2 hiervor auf plus 40 oder minus 20 Stunden herabsetzen, wobei eine solche Einschränkung den Mitarbeiterinnen und Mitarbeitern mindestens einen Monat im voraus schriftlich anzuzeigen ist.
+<sup>5</sup> Im gleichen Sinne kann die Anstellungsinstanz auf schriftlichen Antrag der Vorgesetzten die Bandbreite der Arbeitszeitschwankungen auf plus 120 respektive minus 60 Stunden erweitern. Mit dem Antrag muss ein Vorschlag unterbreitet werden, mit welchen Massnahmen der Jahreszeitsaldo im Umfang von Abs. 2 innert nützlicher Frist wieder erreicht werden soll.
 
-<sup>6</sup> … \*
+<sup>5<sup>bis</sup></sup> Vorbehalten bleiben besondere Bestimmungen für bestimmte Funktionen oder Funktionsgruppen gemäss § 15 Abs. 4 sowie für Teilzeitbeschäftigte gemäss § 22a dieses Reglements.
 
-###### § 22a \* Jahreszeitsaldo für Teilzeitbeschäftigte
+<sup>6</sup> …
 
-<sup>1</sup> Für Teilzeitbeschäftigte gelten bezüglich der maximalen Abweichung die gleichen Werte wie für Vollzeitbeschäftigte.
+###### § 22a \* Jahresarbeitszeitsaldo für Teilzeitbeschäftigte
 
-<sup>2</sup> Betragen die Pensen weniger als 50% und können die Mehrleistungen aus betrieblichen Gründen nicht kompensiert werden, so passt die Anstellungsinstanz die gemäss § 22 maximal zulässigen Abweichungen an.
+<sup>1</sup> Für Teilzeitbeschäftigte gelten grundsätzlich bezüglich der maximalen Abweichung die gleichen Werte wie für Vollzeitbeschäftigte.
 
-###### § 23 Kompensation
+<sup>2</sup> Betragen die Mehrleistungen mehr als plus 20 bzw. minus 20 Stunden, überprüfen die betroffenen Mitarbeiterinnen und Mitarbeiter mit ihren Vorgesetzten die geplanten Arbeiten.
 
-<sup>1</sup> Der Abbau positiver Arbeitszeitsaldi ist wie die Zeiteinteilung gemäss § 20 dieses Reglements mit den Vorgesetzten abzusprechen. Er kann stunden- oder tageweise erfolgen.
+<sup>3</sup> Sollen Teilzeitbeschäftigte über einen längeren Zeitraum betrieblich bedingte Mehrleistungen erbringen, kann die Anstellungsinstanz einen befristeten Zusatzvertrag vereinbaren. Dauern die Mehrleistungen mehr als vier Monate, ist das Pensum anzupassen.
+
+<sup>4</sup> Wenn aus betrieblichen Gründen ein Zusatzvertrag gemäss Abs. 3 nicht sinnvoll ist, weil der zusätzliche Arbeitseinsatz zeitlich nicht planbar ist, kann die Gemeindeverwalterin oder der Gemeindeverwalter eine Barvergütung vereinbaren.
+
+<sup>5</sup> Insgesamt darf die Mehrarbeit das Pensum einer Vollzeitbeschäftigung nicht übersteigen.
+
+<sup>6</sup> Betragen die Pensen weniger als 50%, kann die Anstellungsinstanz die Bandbreiten der Arbeitszeitschwankungen gemäss § 22 dieses Reglements anpassen. Die Einschränkung muss den Mitarbeiterinnen und Mitarbeitern mindestens einen Monat im Voraus schriftlich mitgeteilt werden.
+
+###### § 22b \* Steuerung des Jahresarbeitszeitsaldos
+
+<sup>1</sup> Mitarbeiterinnen und Mitarbeiter erhalten einmal monatlich einen Auszug über die geleistete Arbeitszeit. Den Abteilungsleitenden wird periodisch ein Monitoring zur Verfügung gestellt.
+
+<sup>2</sup> Mindestens zweimal pro Jahr besprechen die direkten Vorgesetzten mit ihren Mitarbeiterinnen und Mitarbeitern die Arbeitszeitplanung.
+
+<sup>3</sup> Weicht die effektiv geleistete Arbeitszeit erheblich von der Arbeitszeitplanung ab, treffen die direkten Vorgesetzten nach Anhörung der Mitarbeiterinnen und Mitarbeiter die notwendigen Massnahmen.
+
+<sup>4</sup> Sie können die Bandbreite der Arbeitszeitschwankungen gemäss § 22 Abs. 2 hiervor auf plus 20 oder minus 20 Stunden herabsetzen. Eine solche Einschränkung muss den Mitarbeiterinnen und Mitarbeitern mindestens einen Monat im Voraus schriftlich mitgeteilt werden.
+
+###### § 23 \* Kompensation
+
+<sup>1</sup> Mehrleistungen sind in der Regel durch Freizeit zu kompensieren. Die Kompensation kann stunden- oder tageweise erfolgen.
+
+<sup>2</sup> Die Kompensation darf den Bezug des Ferienguthabens des laufenden Kalenderjahrs nicht beeinträchtigen.
+
+<sup>3</sup> Der Abbau positiver Arbeitszeitsaldi ist wie die Zeiteinteilung gemäss § 20 dieses Reglements mit den direkten Vorgesetzten abzusprechen.
+
+<sup>4</sup> Ist eine Kompensation betriebsbedingt nicht oder nur teilweise möglich, kommt § 23a zur Anwendung.
+
+###### § 23a \* Barvergütung
+
+<sup>1</sup> Können Mehrleistungen im Ausnahmefall in den nächsten 12 Monaten nicht kompensiert werden, kann die Gemeindeverwalterin oder der Gemeindeverwalter bzw. die Gemeindepräsidentin oder der Gemeindepräsident als Anstellungsinstanz auf schriftlichen Antrag der Vorgesetzten und nach Rücksprache mit der Leitung des Fachbereichs Personal eine Barvergütung bewilligen.
+
+<sup>2</sup> Für Mehrleistungen der Gemeindeverwalterin oder des Gemeindeverwalters gewährt der Gemeinderat nur im Ausnahmefall eine Barvergütung gemäss Abs. 1.
 
 ###### § 24 Austritt
 
@@ -316,7 +358,7 @@ erlässt gestützt auf § 49 der Personalordnung vom 24. April 2002[^1] folgende
 
 <sup>1</sup> Das Gesuch um bezahlten Urlaub wird nach Massgabe von § 14 Abs. 3 Personalordnung und § 37[^2] dieses Reglements (Weiterbildung) bewilligt.
 
-<sup>2</sup> Über die Bewilligung von bezahltem Urlaub bis zu vier Arbeitstagen entscheiden die direkten Vorgesetzten. Bei länger dauerndem oder wiederkehrendem Urlaub entscheidet die Anstellungsinstanz nach Rücksprache mit der Leitung Personelles. \*
+<sup>2</sup> Über die Bewilligung von bezahltem Urlaub bis zu vier Arbeitstagen entscheiden die direkten Vorgesetzten. Bei länger dauerndem oder wiederkehrendem Urlaub entscheidet die Anstellungsinstanz nach Rücksprache mit der Leitung des Fachbereichs Personal. \*
 
 ###### § 33 Öffentliches Amt
 
@@ -362,13 +404,13 @@ erlässt gestützt auf § 49 der Personalordnung vom 24. April 2002[^1] folgende
 
 <sup>3</sup> Über die Gewährung von bezahltem Urlaub entscheiden direkte Vorgesetzte und Anstellungsinstanz nach Massgabe von § 32 dieses Reglements. Eine Kombination von bezahltem und unbezahltem Urlaub ist möglich.
 
-<sup>4</sup> Hinsichtlich der Tragung der Kurskosten und weiterer Spesen entscheidet die Anstellungsinstanz nach Rücksprache mit der Leitung Personelles im Rahmen ihrer Finanzkompetenzen. \*
+<sup>4</sup> Hinsichtlich der Tragung der Kurskosten und weiterer Spesen entscheidet die Anstellungsinstanz nach Rücksprache mit der Leitung des Fachbereichs Personal im Rahmen ihrer Finanzkompetenzen und des Spesenreglements. \*
 
 <sup>5</sup> Leistet die Arbeitgeberin Beiträge an die Weiterbildung einer Mitarbeiterin oder eines Mitarbeiters von über CHF 5'000, werden die Modalitäten schriftlich vereinbart. Die Vereinbarung sieht eine vollständige oder teilweise Rückzahlung dieses Beitrags vor, wenn das Arbeitsverhältnis vor einem bestimmten Zeitpunkt ohne Zutun der Arbeitgeberin aufgelöst wird. \*
 
 ###### § 38 \* Weiterer bezahlter und unbezahlter Urlaub
 
-<sup>1</sup> Die Anstellungsinstanz kann nach Rücksprache mit der Leitung Personelles folgende Urlaube bewilligen:
+<sup>1</sup> Die Anstellungsinstanz kann nach Rücksprache mit der Leitung des Fachbereichs Personal folgende Urlaube bewilligen: \*
 
 - a) bezahlten oder unbezahlten Urlaub, namentlich zur Teilnahme von Mitarbeiterinnen oder Mitarbeitern an kulturellen und sportlichen Anlässen von nationaler Bedeutung;
 - b) unbezahlten Urlaub für die Betreuung und Begleitung von Angehörigen bei schweren Erkrankungen oder in schweren Lebenskrisen.
@@ -378,6 +420,8 @@ erlässt gestützt auf § 49 der Personalordnung vom 24. April 2002[^1] folgende
 ###### § 39 Unbezahlter Urlaub
 
 <sup>1</sup> Über die Gewährung von unbezahltem Urlaub entscheiden direkte Vorgesetzte und Anstellungsinstanz nach Massgabe von § 32 dieses Reglements.
+
+<sup>1<sup>bis</sup></sup> Der Bezug des Ferienguthabens des laufenden Kalenderjahrs und der Abbau älterer Ferienguthaben sind zu berücksichtigen. \*
 
 <sup>2</sup> Bei unbezahltem Urlaub von mehr als drei Monaten wird der Ferienanspruch entsprechend gekürzt.
 
@@ -460,7 +504,7 @@ erlässt gestützt auf § 49 der Personalordnung vom 24. April 2002[^1] folgende
 - c) die Nebenbeschäftigung während den Ferien der Mitarbeiterin oder des Mitarbeiters ausgeübt werden soll und der Erholungszweck dadurch gefährdet erscheint;
 - d) die Mitarbeiterin oder der Mitarbeiter eine Nebenbeschäftigung nicht ordnungsgemäss gemeldet hat.
 
-<sup>3</sup> In den übrigen Fällen entscheidet die Anstellungsinstanz nach pflichtgemässem Ermessen. Sie versieht die Bewilligung mit den notwendigen Auflagen, namentlich zum Ausgleich von unvermeidlich in Anspruch genommener Arbeitszeit oder zur Vermeidung von Ungleichbehandlungen der Mitarbeiterinnen und Mitarbeiter. Bei Nebeneinnahmen über 10 000 Franken pro Jahr kann der darüber hinausgehende Betrag bis zu 80% abgeschöpft werden.
+<sup>3</sup> In den übrigen Fällen entscheidet die Anstellungsinstanz nach pflichtgemässem Ermessen. Sie versieht die Bewilligung mit den notwendigen Auflagen, namentlich zum Ausgleich von unvermeidlich in Anspruch genommener Arbeitszeit oder zur Vermeidung von Ungleichbehandlungen der Mitarbeiterinnen und Mitarbeiter. Bei Nebeneinnahmen über 10'000 Franken pro Jahr kann der darüber hinausgehende Betrag bis zu 80% abgeschöpft werden.
 
 <sup>4</sup> Bei teilzeitbeschäftigten Mitarbeiterinnen und Mitarbeitern besteht eine Melde-, Bewilligungs- oder Abgabepflicht nur, wenn die voraussichtliche Gesamtarbeitszeit einen Beschäftigungsgrad von 100% überschreitet oder eine Bedingung von § 16 Personalordnung erfüllt ist. Die vorstehenden Bestimmungen gelten sinngemäss.
 
@@ -476,13 +520,15 @@ erlässt gestützt auf § 49 der Personalordnung vom 24. April 2002[^1] folgende
 
 <sup>1</sup> Die Annahme von Vorteilen gemäss § 20 Personalordnung und gemäss Art. 322 quater und sexies Strafgesetzbuch ist den Mitarbeiterinnen und Mitarbeitern verboten.
 
-<sup>2</sup> Erhalten Mitarbeiterinnen und Mitarbeiter sozial übliche Trinkgelder, übergeben sie diese unaufgefordert den in den verschiedenen Abteilungen und Gruppen bezeichneten Kassen. Über die Verwendung entscheiden die mit Trinkgeldern bedachten Arbeitsteams gemeinschaftlich. Sie haben über ihre Kasse nach Weisungen der Leitung Personelles Buch zu führen und die Abteilungsleitenden und die Leitung Personelles über den Verwendungszweck zu orientieren. Diese nehmen periodisch Einblick in die Buchführung und ergreifen die erforderlichen Massnahmen, wenn die Zuwendungen den Charakter unzulässiger Vorteile annehmen.
+<sup>2</sup> Erhalten Mitarbeiterinnen und Mitarbeiter sozial übliche Trinkgelder, übergeben sie diese unaufgefordert den in den verschiedenen Abteilungen und Gruppen bezeichneten Kassen. Über die Verwendung entscheiden die mit Trinkgeldern bedachten Arbeitsteams gemeinschaftlich. Sie haben über ihre Kasse nach Weisungen der Leitung des Fachbereichs Personal Buch zu führen und die Abteilungsleitenden und die Leitung des Fachbereichs Personal über den Verwendungszweck zu orientieren. Diese nehmen periodisch Einblick in die Buchführung und ergreifen die erforderlichen Massnahmen, wenn die Zuwendungen den Charakter unzulässiger Vorteile annehmen. \*
 
 <sup>3</sup> Sozial übliche Naturalgeschenke dürfen bis zum Wert von hundert Franken angenommen werden. Übersteigen die Geschenke diesen Wert, entscheidet die Anstellungsinstanz unter Beizug der Leitung Personelles über deren Verwendung.
 
-###### § 51a \* Abschiedsgeschenk bei Pensionierun
+###### § 51a \* Abschiedsgeschenk bei Pensionierung
 
-<sup>1</sup> Die Arbeitgeberin richtet den Mitarbeiterinnen und Mitarbeitern, die in Pension gehen, ein Abschiedsgeschenk bis zum Wert von CHF 300 aus.
+<sup>1</sup> Die Arbeitgeberin richtet den Mitarbeiterinnen und Mitarbeitern, die ihr Arbeitsverhältnis in Folge einer vorzeitigen oder ordentlichen Pensionierung beenden, ein Abschiedsgeschenk bis zum Wert von CHF 300 aus.
+
+<sup>2</sup> Zuständig ist die Leitung des Fachbereichs Personal.
 
 ###### § 51b \* Freiwillige Nebenleistungen
 
@@ -517,7 +563,7 @@ erlässt gestützt auf § 49 der Personalordnung vom 24. April 2002[^1] folgende
 
 <sup>1</sup> Dauert die Arbeitsunfähigkeit gemäss § 12 Personalordnung mehr als drei Arbeitstage, reicht die Mitarbeiterin oder der Mitarbeiter den direkten Vorgesetzten unaufgefordert ein Arztzeugnis ein.
 
-<sup>2</sup> Fehlen Mitarbeiterinnen oder Mitarbeiter wiederholt, können die direkten Vorgesetzten nach Rücksprache mit der Leitung Personelles ein Arztzeugnis ab dem zweiten Tag verlangen. \*
+<sup>2</sup> Fehlen Mitarbeiterinnen oder Mitarbeiter wiederholt, können die direkten Vorgesetzten nach Rücksprache mit der Leitung des Fachbereichs Personal ein Arztzeugnis ab dem zweiten Tag verlangen. \*
 
 <sup>3</sup> Die Anordnung einer vertrauensärztlichen Untersuchung gemäss § 8 dieses Reglements bleibt vorbehalten.
 
@@ -527,15 +573,15 @@ erlässt gestützt auf § 49 der Personalordnung vom 24. April 2002[^1] folgende
 
 <sup>1</sup> Streitigkeiten betreffend das Arbeitsverhältnis werden wenn immer möglich einvernehmlich geregelt.
 
-###### § 57 Leitung Personelles
+###### § 57 Leitung des Fachbereichs Personal \*
 
-<sup>1</sup> Die Leitung Personelles stellt die Beratung und Unterstützung der Vorgesetzten bei der Umsetzung der übergeordneten Personalpolitik und der Führungsrichtlinien sicher. Sie wirkt darauf hin, dass in der Gemeindeverwaltung professionelle und zeitgemässe Personalarbeit geleistet wird, und erbringt abteilungsübergreifende Dienstleistungen im Bereich des Personalmanagements.
+<sup>1</sup> Die Leitung des Fachbereichs Personal stellt die Beratung und Unterstützung der Vorgesetzten bei der Umsetzung der übergeordneten Personalpolitik und der Führungsrichtlinien sicher. Sie wirkt darauf hin, dass in der Gemeindeverwaltung professionelle und zeitgemässe Personalarbeit geleistet wird, und erbringt abteilungsübergreifende Dienstleistungen im Bereich des Personalmanagements. \*
 
-<sup>2</sup> Zur Erfüllung dieser Aufgaben hat die Leitung Personelles fachliche Weisungskompetenz. Die Funktion ist direkt dem Gemeindeverwalter unterstellt.
+<sup>2</sup> Zur Erfüllung dieser Aufgaben hat die Leitung des Fachbereichs Personal fachliche Weisungskompetenz. Die Funktion ist direkt dem Gemeindeverwalter unterstellt. \*
 
 ###### § 58 Beratung und Ombudsstelle
 
-<sup>1</sup> Für Fragen gemäss § 24 Personalordnung kann sich eine Mitarbeiterin oder ein Mitarbeiter an die Leitung Personelles wenden. Entsprechende Anfragen werden vertraulich behandelt. Je nach Fall kann die Leitung Personelles im Einverständnis mit der ratsuchenden Person auch externe Beraterinnen und Berater beiziehen.
+<sup>1</sup> Für Fragen gemäss § 24 Personalordnung kann sich eine Mitarbeiterin oder ein Mitarbeiter an die Leitung des Fachbereichs Personal wenden. Entsprechende Anfragen werden vertraulich behandelt. Je nach Fall kann die Leitung des Fachbereichs Personal im Einverständnis mit der ratsuchenden Person auch externe Beraterinnen und Berater beiziehen. \*
 
 <sup>2</sup> Der Gemeinderat kann zudem eine von der Verwaltung unabhängige Ombudsstelle einrichten. Der Anschluss an eine bestehende Ombudseinrichtung ist möglich.
 
@@ -549,7 +595,7 @@ erlässt gestützt auf § 49 der Personalordnung vom 24. April 2002[^1] folgende
 
 ###### § 60 Verfügung
 
-<sup>1</sup> Für den Erlass von Verfügungen gegenüber Mitarbeiterinnen und Mitarbeitern ist die Anstellungsinstanz zuständig. Sie zieht für ihren Entscheid die direkten Vorgesetzten und die Leitung Personelles bei.
+<sup>1</sup> Für den Erlass von Verfügungen gegenüber Mitarbeiterinnen und Mitarbeitern ist die Anstellungsinstanz zuständig. Sie zieht für ihren Entscheid die direkten Vorgesetzten und die Leitung des Fachbereichs Personal bei. \*
 
 <sup>2</sup> Soweit sich der massgebliche Sachverhalt, die Begehren der Mitarbeiterin oder des Mitarbeiters sowie weitere relevante Vorbringen nicht bereits aus eigener Wahrnehmung ergeben, hört die verfügende Instanz die betroffene Mitarbeiterin oder den betroffenen Mitarbeiter vor Erlass einer Verfügung nochmals ausdrücklich mündlich oder schriftlich an. Bei einer mündlichen Anhörung kann sich die oder der Betroffene von einer Vertrauensperson begleiten oder vertreten lassen.
 
@@ -600,13 +646,13 @@ erlässt gestützt auf § 49 der Personalordnung vom 24. April 2002[^1] folgende
 
 <sup>2</sup> Bei Gesetzgebungsvorhaben und wichtigen Projekten kann der Gemeinderat zur Vorbereitung des Geschäfts eine paritätisch zusammengesetzte Kommission einsetzen.
 
-# XI. Ausführungs- und Schlussbestimmungen \*
+# XI. Ausführungs-, Übergangs- und Schlussbestimmungen \*
 
-###### § 66 Umwandlung der Arbeitsverhältnisse \*
+###### § 66 Ergänzende Richtlinien und Weisungen \*
 
-<sup>1</sup> Die Gemeindeverwalterin oder der Gemeindeverwalter erlässt gemeinsam mit der Leitung Personelles ergänzende Weisungen oder Richtlinien.
+<sup>1</sup> Die Gemeindeverwalterin oder der Gemeindeverwalter erlässt gemeinsam mit der Leitung des Fachbereichs Personal ergänzende Weisungen oder Richtlinien. \*
 
-<sup>2</sup> Diese regeln insbesondere
+<sup>2</sup> Diese regeln insbesondere \*
 
 - a) die Jahresarbeitszeit
 - b) die Übertragung von Ferien auf das nächste Kalenderjahr
@@ -614,6 +660,18 @@ erlässt gestützt auf § 49 der Personalordnung vom 24. April 2002[^1] folgende
 - d) die Entgegennahme von Trinkgeldern und Geschenken
 - e) die Ausrichtung eines Abschiedsgeschenks bei Pensionierung
 - f) die Dienstwohnungen
+
+###### § 66a \* Saldierung allfälliger positiver Mehrleistungsguthaben per 31.12.2015
+
+<sup>1</sup> Sollten Mehrleistungsguthaben im 2015 aus betrieblichen Gründen nicht oder nur teilweise durch Freizeit kompensiert werden können, werden die Jahresarbeitszeitsaldi von über 20 Stunden für alle Mitarbeiterinnen und Mitarbeiter per 31.12.2015 auf 20 Stunden gekürzt.
+
+<sup>2</sup> Die gekürzten Mehrleistungen werden durch eine einmalige Barvergütung abgegolten.
+
+<sup>3</sup> Vorbehalten bleiben die besonderen Regelungen für einzelne Funktionen oder Funktionsgruppen mit besonders starken saisonalen Schwankungen.
+
+###### § 66b \* Beschäftigung im Pensionierungsalter
+
+<sup>1</sup> Bis Ende 2015 bewilligt die Gemeindeverwalterin oder der Gemeindeverwalter bzw. die Gemeindepräsidentin oder der Gemeindepräsident auf Antrag der Anstellungsinstanz und nach Rücksprache mit der Leitung des Fachbereichs Personal Vertragsverlängerungen oder Neuanstellungen gemäss § 39 Abs. 2 der Personalordnung.
 
 ###### § 67 \* …
 
@@ -662,12 +720,8 @@ KB 24.07.2002
 | 09.12.2008 | 01.01.2009 | § 19 Abs. 5 | eingefügt | - |
 | 09.12.2008 | 01.01.2009 | § 19a | eingefügt | - |
 | 09.12.2008 | 01.01.2009 | § 19b | eingefügt | - |
-| 09.12.2008 | 01.01.2009 | § 21 Abs. 1, lit. d) | geändert | - |
 | 09.12.2008 | 01.01.2009 | § 21 Abs. 4 | aufgehoben | - |
-| 09.12.2008 | 01.01.2009 | § 22 Abs. 6 | aufgehoben | - |
-| 09.12.2008 | 01.01.2009 | § 22a | eingefügt | - |
 | 09.12.2008 | 01.01.2009 | § 25 | aufgehoben | - |
-| 09.12.2008 | 01.01.2009 | § 32 Abs. 2 | geändert | - |
 | 09.12.2008 | 01.01.2009 | § 35 | totalrevidiert | - |
 | 09.12.2008 | 01.01.2009 | § 36 Abs. 2, lit. a) | geändert | - |
 | 09.12.2008 | 01.01.2009 | § 36 Abs. 2, lit. b) | geändert | - |
@@ -675,17 +729,13 @@ KB 24.07.2002
 | 09.12.2008 | 01.01.2009 | § 36 Abs. 2, lit. d) | geändert | - |
 | 09.12.2008 | 01.01.2009 | § 36 Abs. 2, lit. e) | geändert | - |
 | 09.12.2008 | 01.01.2009 | § 36 Abs. 2, lit. f) | eingefügt | - |
-| 09.12.2008 | 01.01.2009 | § 37 Abs. 4 | geändert | - |
 | 09.12.2008 | 01.01.2009 | § 37 Abs. 5 | geändert | - |
 | 09.12.2008 | 01.01.2009 | § 38 | totalrevidiert | - |
 | 09.12.2008 | 01.01.2009 | § 42 Abs. 1 | geändert | - |
 | 09.12.2008 | 01.01.2009 | § 46 | totalrevidiert | - |
-| 09.12.2008 | 01.01.2009 | § 51a | eingefügt | - |
 | 09.12.2008 | 01.01.2009 | § 51b | eingefügt | - |
 | 09.12.2008 | 01.01.2009 | § 53 | totalrevidiert | - |
-| 09.12.2008 | 01.01.2009 | § 55 Abs. 2 | geändert | - |
-| 09.12.2008 | 01.01.2009 | Titel XI. | geändert | - |
-| 09.12.2008 | 01.01.2009 | § 66 | Titel geändert | - |
+| 09.12.2008 | 01.01.2009 | § 66 Abs. 2 | geändert | - |
 | 09.12.2008 | 01.01.2009 | § 67 | aufgehoben | - |
 | 09.12.2008 | 01.01.2009 | § 68 | aufgehoben | - |
 | 09.12.2008 | 01.01.2009 | § 69 | aufgehoben | - |
@@ -695,8 +745,40 @@ KB 24.07.2002
 | 09.12.2008 | 01.01.2009 | § 73 | aufgehoben | - |
 | 16.06.2009 | 01.08.2009 | § 26 Abs. 3 | aufgehoben | - |
 | 18.06.2013 | 27.06.2013 | § 15 Abs. 4 | geändert | - |
-| 17.12.2013 | 29.12.2013 | § 22 Abs. 6 | eingefügt | KB 28.12.2013 |
 | 17.12.2013 | 29.12.2013 | § 45a | eingefügt | - |
+| 23.12.2014 | 01.01.2015 | § 2 Abs. 2 | geändert | - |
+| 23.12.2014 | 01.01.2015 | § 5a Abs. 4 | geändert | - |
+| 23.12.2014 | 01.01.2015 | § 7 Abs. 4 | geändert | - |
+| 23.12.2014 | 01.01.2015 | § 12 | Titel geändert | - |
+| 23.12.2014 | 01.01.2015 | § 12 Abs. 1 | geändert | - |
+| 23.12.2014 | 01.01.2015 | § 13 | aufgehoben | - |
+| 23.12.2014 | 01.01.2015 | § 15 Abs. 3 | geändert | - |
+| 23.12.2014 | 01.01.2015 | § 19c | eingefügt | - |
+| 23.12.2014 | 01.01.2015 | § 21 Abs. 1 | geändert | - |
+| 23.12.2014 | 01.01.2015 | § 21 Abs. 1<sup>bis</sup> | eingefügt | - |
+| 23.12.2014 | 01.01.2015 | § 21 Abs. 2 | geändert | - |
+| 23.12.2014 | 01.01.2015 | § 22 | totalrevidiert | - |
+| 23.12.2014 | 01.01.2015 | § 22a | totalrevidiert | - |
+| 23.12.2014 | 01.01.2015 | § 22b | eingefügt | - |
+| 23.12.2014 | 01.01.2015 | § 23 | totalrevidiert | - |
+| 23.12.2014 | 01.01.2015 | § 23a | eingefügt | - |
+| 23.12.2014 | 01.01.2015 | § 32 Abs. 2 | geändert | - |
+| 23.12.2014 | 01.01.2015 | § 37 Abs. 4 | geändert | - |
+| 23.12.2014 | 01.01.2015 | § 38 Abs. 1 | geändert | - |
+| 23.12.2014 | 01.01.2015 | § 39 Abs. 1<sup>bis</sup> | eingefügt | - |
+| 23.12.2014 | 01.01.2015 | § 51 Abs. 2 | geändert | - |
+| 23.12.2014 | 01.01.2015 | § 51a | totalrevidiert | - |
+| 23.12.2014 | 01.01.2015 | § 55 Abs. 2 | geändert | - |
+| 23.12.2014 | 01.01.2015 | § 57 | Titel geändert | - |
+| 23.12.2014 | 01.01.2015 | § 57 Abs. 2 | geändert | - |
+| 23.12.2014 | 01.01.2015 | § 58 Abs. 1 | geändert | - |
+| 23.12.2014 | 01.01.2015 | § 60 Abs. 1 | geändert | - |
+| 23.12.2014 | 01.01.2015 | Titel XI. | geändert | - |
+| 23.12.2014 | 01.01.2015 | § 66 | Titel geändert | - |
+| 23.12.2014 | 01.01.2015 | § 66 Abs. 1 | geändert | - |
+| 23.12.2014 | 01.01.2015 | § 66a | eingefügt | - |
+| 23.12.2014 | 01.01.2015 | § 66b | eingefügt | - |
+| 23.12.2015 | 01.01.2015 | § 57 Abs. 1 | geändert | - |
 
 # Änderungstabelle - Nach Artikel
 
@@ -704,9 +786,16 @@ KB 24.07.2002
 |---|---|---|---|---|
 | Erlass | 16.07.2002 | 01.07.2002 | Erstfassung | KB 24.07.2002 |
 | Titel I. | 09.12.2008 | 01.01.2009 | geändert | - |
+| § 2 Abs. 2 | 23.12.2014 | 01.01.2015 | geändert | - |
 | § 4 | 09.12.2008 | 01.01.2009 | Titel geändert | - |
 | § 5a | 09.12.2008 | 01.01.2009 | eingefügt | - |
+| § 5a Abs. 4 | 23.12.2014 | 01.01.2015 | geändert | - |
+| § 7 Abs. 4 | 23.12.2014 | 01.01.2015 | geändert | - |
+| § 12 | 23.12.2014 | 01.01.2015 | Titel geändert | - |
+| § 12 Abs. 1 | 23.12.2014 | 01.01.2015 | geändert | - |
+| § 13 | 23.12.2014 | 01.01.2015 | aufgehoben | - |
 | § 14 Abs. 1 | 09.12.2008 | 01.01.2009 | geändert | - |
+| § 15 Abs. 3 | 23.12.2014 | 01.01.2015 | geändert | - |
 | § 15 Abs. 4 | 18.06.2013 | 27.06.2013 | geändert | - |
 | § 15a | 09.12.2008 | 01.01.2009 | eingefügt | - |
 | § 18 Abs. 1 | 09.12.2008 | 01.01.2009 | geändert | - |
@@ -715,14 +804,19 @@ KB 24.07.2002
 | § 19 Abs. 5 | 09.12.2008 | 01.01.2009 | eingefügt | - |
 | § 19a | 09.12.2008 | 01.01.2009 | eingefügt | - |
 | § 19b | 09.12.2008 | 01.01.2009 | eingefügt | - |
-| § 21 Abs. 1, lit. d) | 09.12.2008 | 01.01.2009 | geändert | - |
+| § 19c | 23.12.2014 | 01.01.2015 | eingefügt | - |
+| § 21 Abs. 1 | 23.12.2014 | 01.01.2015 | geändert | - |
+| § 21 Abs. 1<sup>bis</sup> | 23.12.2014 | 01.01.2015 | eingefügt | - |
+| § 21 Abs. 2 | 23.12.2014 | 01.01.2015 | geändert | - |
 | § 21 Abs. 4 | 09.12.2008 | 01.01.2009 | aufgehoben | - |
-| § 22 Abs. 6 | 09.12.2008 | 01.01.2009 | aufgehoben | - |
-| § 22 Abs. 6 | 17.12.2013 | 29.12.2013 | eingefügt | KB 28.12.2013 |
-| § 22a | 09.12.2008 | 01.01.2009 | eingefügt | - |
+| § 22 | 23.12.2014 | 01.01.2015 | totalrevidiert | - |
+| § 22a | 23.12.2014 | 01.01.2015 | totalrevidiert | - |
+| § 22b | 23.12.2014 | 01.01.2015 | eingefügt | - |
+| § 23 | 23.12.2014 | 01.01.2015 | totalrevidiert | - |
+| § 23a | 23.12.2014 | 01.01.2015 | eingefügt | - |
 | § 25 | 09.12.2008 | 01.01.2009 | aufgehoben | - |
 | § 26 Abs. 3 | 16.06.2009 | 01.08.2009 | aufgehoben | - |
-| § 32 Abs. 2 | 09.12.2008 | 01.01.2009 | geändert | - |
+| § 32 Abs. 2 | 23.12.2014 | 01.01.2015 | geändert | - |
 | § 35 | 09.12.2008 | 01.01.2009 | totalrevidiert | - |
 | § 36 Abs. 2, lit. a) | 09.12.2008 | 01.01.2009 | geändert | - |
 | § 36 Abs. 2, lit. b) | 09.12.2008 | 01.01.2009 | geändert | - |
@@ -730,18 +824,30 @@ KB 24.07.2002
 | § 36 Abs. 2, lit. d) | 09.12.2008 | 01.01.2009 | geändert | - |
 | § 36 Abs. 2, lit. e) | 09.12.2008 | 01.01.2009 | geändert | - |
 | § 36 Abs. 2, lit. f) | 09.12.2008 | 01.01.2009 | eingefügt | - |
-| § 37 Abs. 4 | 09.12.2008 | 01.01.2009 | geändert | - |
+| § 37 Abs. 4 | 23.12.2014 | 01.01.2015 | geändert | - |
 | § 37 Abs. 5 | 09.12.2008 | 01.01.2009 | geändert | - |
 | § 38 | 09.12.2008 | 01.01.2009 | totalrevidiert | - |
+| § 38 Abs. 1 | 23.12.2014 | 01.01.2015 | geändert | - |
+| § 39 Abs. 1<sup>bis</sup> | 23.12.2014 | 01.01.2015 | eingefügt | - |
 | § 42 Abs. 1 | 09.12.2008 | 01.01.2009 | geändert | - |
 | § 45a | 17.12.2013 | 29.12.2013 | eingefügt | - |
 | § 46 | 09.12.2008 | 01.01.2009 | totalrevidiert | - |
-| § 51a | 09.12.2008 | 01.01.2009 | eingefügt | - |
+| § 51 Abs. 2 | 23.12.2014 | 01.01.2015 | geändert | - |
+| § 51a | 23.12.2014 | 01.01.2015 | totalrevidiert | - |
 | § 51b | 09.12.2008 | 01.01.2009 | eingefügt | - |
 | § 53 | 09.12.2008 | 01.01.2009 | totalrevidiert | - |
-| § 55 Abs. 2 | 09.12.2008 | 01.01.2009 | geändert | - |
-| Titel XI. | 09.12.2008 | 01.01.2009 | geändert | - |
-| § 66 | 09.12.2008 | 01.01.2009 | Titel geändert | - |
+| § 55 Abs. 2 | 23.12.2014 | 01.01.2015 | geändert | - |
+| § 57 | 23.12.2014 | 01.01.2015 | Titel geändert | - |
+| § 57 Abs. 1 | 23.12.2015 | 01.01.2015 | geändert | - |
+| § 57 Abs. 2 | 23.12.2014 | 01.01.2015 | geändert | - |
+| § 58 Abs. 1 | 23.12.2014 | 01.01.2015 | geändert | - |
+| § 60 Abs. 1 | 23.12.2014 | 01.01.2015 | geändert | - |
+| Titel XI. | 23.12.2014 | 01.01.2015 | geändert | - |
+| § 66 | 23.12.2014 | 01.01.2015 | Titel geändert | - |
+| § 66 Abs. 1 | 23.12.2014 | 01.01.2015 | geändert | - |
+| § 66 Abs. 2 | 09.12.2008 | 01.01.2009 | geändert | - |
+| § 66a | 23.12.2014 | 01.01.2015 | eingefügt | - |
+| § 66b | 23.12.2014 | 01.01.2015 | eingefügt | - |
 | § 67 | 09.12.2008 | 01.01.2009 | aufgehoben | - |
 | § 68 | 09.12.2008 | 01.01.2009 | aufgehoben | - |
 | § 69 | 09.12.2008 | 01.01.2009 | aufgehoben | - |
