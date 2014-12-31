@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "740.111"
 title: "Verordnung über die Geoinformation im Kanton Aargau"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/5932/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/5937/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1559"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Geoinformation im Kanton Aargau (Kantonale
 Geoinformationsverordnung, KGeoIV)
-Vom 16. November 2011 (Stand 1. Januar 2014)
+Vom 16. November 2011 (Stand 1. Januar 2015)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 3 Abs. 3, 5, 7, 8 Abs. 3, 9 Abs. 3 und 4, 11 Abs. 2, 13, 19 Abs. 3,
@@ -738,7 +738,7 @@ Beschluss
 31.10.2012
 31.10.2012
 31.10.2012
-06.11.2013
+31.10.2012
 
 Inkrafttreten
 01.01.2013
@@ -757,7 +757,7 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
-01.01.2014
+01.01.2013
 
 Element
 § 21 Abs. 1, lit. b)
@@ -778,11 +778,29 @@ Element
 § 52 Abs. 4
 Anhang 01
 
+31.10.2012
+31.10.2012
 06.11.2013
 
+01.01.2013
+01.01.2013
 01.01.2014
 
+Anhang 02
 Anhang 03
+Anhang 01
+
+06.11.2013
+05.11.2014
+05.11.2014
+
+01.01.2014
+01.01.2015
+01.01.2015
+
+Anhang 03
+Anhang 01
+Anhang 02
 
 Änderung
 geändert
@@ -803,6 +821,11 @@ geändert
 geändert
 Name und Inhalt geändert
 Inhalt geändert
+Inhalt geändert
+Name und Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 
 AGS Fundstelle
 AGS 2012/7-27
@@ -821,8 +844,13 @@ AGS 2012/7-27
 AGS 2012/7-27
 AGS 2012/7-27
 AGS 2012/7-27
+AGS 2012/7-27
+AGS 2012/7-27
+AGS 2012/7-27
 AGS 2013/7-27
 AGS 2013/7-27
+AGS 2014/6-16
+AGS 2014/6-16
 
 15
 
@@ -865,7 +893,7 @@ Beschluss
 31.10.2012
 31.10.2012
 31.10.2012
-06.11.2013
+31.10.2012
 
 Inkrafttreten
 01.01.2013
@@ -884,12 +912,30 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
-01.01.2014
+01.01.2013
 
-Anhang 03
+Anhang 01
 
 06.11.2013
 
+01.01.2014
+
+Anhang 01
+Anhang 02
+Anhang 02
+Anhang 03
+Anhang 03
+
+05.11.2014
+31.10.2012
+05.11.2014
+31.10.2012
+06.11.2013
+
+01.01.2015
+01.01.2013
+01.01.2015
+01.01.2013
 01.01.2014
 
 16
@@ -912,6 +958,11 @@ geändert
 geändert
 geändert
 Name und Inhalt geändert
+Name und Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 
 AGS Fundstelle
@@ -931,11 +982,16 @@ AGS 2012/7-27
 AGS 2012/7-27
 AGS 2012/7-27
 AGS 2012/7-27
+AGS 2012/7-27
 AGS 2013/7-27
+AGS 2014/6-16
+AGS 2012/7-27
+AGS 2014/6-16
+AGS 2012/7-27
 AGS 2013/7-27
 
 740.111
-Anhang 1 1 (Stand 1. Januar 2014)
+Anhang 1 1 (Stand 1. Januar 2015)
 Katalog der Geobasisdaten nach kantonalem Recht
 
 3-AG Kantonales Objektregister
@@ -992,7 +1048,8 @@ B
 
 Anhang 1 zur Verordnung über die Geoinformation im Kanton Aargau (Kantonale Geoinformationsverordnung, KGeoIV) vom 16. November
 
-2011 (SAR 740.111) (AGS 2013/7-27)
+2011 (SAR 740.111)
+
 1
 
 740.111
@@ -1045,22 +1102,17 @@ BKS VS
 
 A
 
-12-AG Vertragsperimeter Römerstadt Augusta Raurica
-
-SAR 490.700 §§ 1 ff.
-
-BKS AK KA
-
-A
-
 8-AG Aufgehoben.
 9-AG Aufgehoben.
+
+12-AG Aufgehoben.
 
 2
 
 740.111
-13-AG Inventar der Baudenkmäler
-
+13-AG Inventare der
+Baudenkmäler und
+Kulturobjekte
 14-AG Inspektoratsregionen
 Volksschulen
 15-AG Inventar der archäologischen Hinterlassenschaften
@@ -1409,27 +1461,6 @@ A
 
 •
 
-47-AG Wasserbauprojekte
-
-SAR 713.100 § 120
-
-BVU ALG WB
-
-B
-
-49-AG Gewässerabstandslinien
-
-SAR 713.100 § 127
-
-BVU ALG WB
-
-A
-
-•
-
-50-AG Innerortsstrecken an
-Kantonsstrassen
-
 SAR 713.100 § 83 Abs. 3
 
 BVU ATB
@@ -1448,8 +1479,11 @@ A
 
 •
 
+47-AG Aufgehoben.
 48-AG Aufgehoben.
-
+49-AG Aufgehoben.
+50-AG Innerortsstrecken an
+Kantonsstrassen
 51-AG Bodenbedeckung (Erweiterungen und Mehranforderungen gemäss DM.01-AVAG)
 (Erweiterung von 55)
 
@@ -1903,20 +1937,23 @@ Abs. 4, 23 Abs. 3
 SAR 773.211 § 31 Abs. 1
 SAR 773.200 §§ 21
 Abs. 4, 23 Abs. 3
-
-BVU AE
-B
-BVU AE
-B
-BVU AE
-B
-
 SAR 773.211 § 31 Abs. 1
+
+BVU AE
+
+BVU AE
+
+B
+
+B
+
+BVU AE
+B
 
 13
 
 740.111
-Anhang 2 1 (Stand 1. Januar 2013)
+Anhang 2 1 (Stand 1. Januar 2015)
 Kantonale Zuständigkeiten für die Geobasisdaten nach Bundesrecht
 
 Identifikator
@@ -1925,18 +1962,14 @@ nach Bundesrecht
 Bezeichnung
 
 7
+
 8
 14
 17
-
 23
 26
-
 27
-
 28
-
-29
 
 1
 
@@ -1948,39 +1981,38 @@ Fachstelle]
 
 Gemeinde
 
-Grundbuch: öffentlich zugängliche DVI ARP GN
-Informationen
-Grundbuch: übrige Daten gemäss
 DVI ARP GN
+Grundbuch: Grundstücksbezeichnung, Grundstücksbeschreibung, Eigentümer,
+Eigentumsform, Erwerbsdatum
+DVI ARP GN
+Grundbuch: übrige Daten gemäss
 eGRISDM
 Strassenverkehrszählung regionales BVU AVK
 und lokales Netz
-Inventar der historischen
 BKS AK
+Inventar der historischen
 Verkehrswege der Schweiz
 regional und lokal
-Biotope von regionaler und lokaler BVU ALG NL
-Bedeutung
-Kantonales Inventar der AuenBVU ALG NL
-gebiete von nationaler und
-regionaler Bedeutung
-Kantonales Inventar der Hoch- und BVU ALG NL
-Übergangsmoore von nationaler
-und regionaler Bedeutung
-Kantonales Inventar der FlachBVU ALG NL
-moore von nationaler und
-regionaler Bedeutung
-Kantonales Inventar der
+Übrige Biotope von regionaler und BVU ALG NL
+lokaler Bedeutung
 BVU ALG NL
-Amphibienlaichgebiete von
-nationaler und regionaler
-Bedeutung
+Kantonales Inventar der
+Auengebiete von nationaler,
+regionaler und lokaler Bedeutung
+Kantonales Inventar der Hoch- und BVU ALG NL
+Übergangsmoore von nationaler,
+regionaler und lokaler Bedeutung
+BVU ALG NL
+Kantonales Inventar der Flachmoore von nationaler, regionaler
+und lokaler Bedeutung
 
 Anhang 2 zur Verordnung über die Geoinformation im Kanton Aargau (Kantonale Geoinformationsverordnung, KGeoIV) vom 16. November 2011 (SAR 740.111)
 
 1
 
 740.111
+29
+
 30
 51
 52
@@ -2000,11 +2032,13 @@ Anhang 2 zur Verordnung über die Geoinformation im Kanton Aargau (Kantonale Geo
 67B
 68
 69
-73A
-73B
-73C
+
 2
 
+Kantonales Inventar der
+Amphibienlaichgebiete von
+nationaler, regionaler und lokaler
+Bedeutung
 Aufgehoben.
 Plan für das Grundbuch (amtliche
 Vermessung)
@@ -2035,11 +2069,8 @@ Bedeutung
 Fruchtfolgeflächen gemäss
 Sachplan FFF
 Richtpläne der Kantone
-Nutzungsplanung (kantonal, Teil
-ALG)
-Nutzungsplanung (kantonal, Teil
-ARE)
-Nutzungsplanung (kommunal)
+
+BVU ALG NL
 
 DVI ARP VA
 DVI ARP VA
@@ -2057,18 +2088,24 @@ DVI ARP VA
 BVU AfU BW
 BVU AVK
 [BVU AVK]
-
-•
-
 BVU ARE
 BVU ARE
-BVU ALG
-BVU ARE
-[BVU ARE]
 
 •
 
 740.111
+73A
+
+BVU ALG
+
+73C
+
+Nutzungsplanung (kantonal, Teil
+ALG)
+Nutzungsplanung (kantonal, Teil
+ARE)
+Nutzungsplanung (kommunal)
+
 74
 75
 
@@ -2096,35 +2133,40 @@ Fusswegnetze
 81
 
 Wanderwegnetze
-BVU AVK
-Hochwasserschutz und -sicherheit BVU ALG WB
+Hochwasserschutz und -sicherheit
 (weitere Erhebungen)
 Aufgehoben.
 Aufgehoben.
-Schifffahrts-Gewässernetz
-BVU ALG GN
+Einschränkungen für die
+Binnenschifffahrt
 Risikokataster (Erhebungen der
-DGS AVS CS
 Kantone)
 Abfallanlagen
-BVU AfU AA
 Deponieverzeichnis
-BVU AfU AA
 Kataster der belasteten Standorte
-BVU AfU AA
 Kantonale Erhebungen der
-BVU AfU LL
 Luftbelastung (Messnetze)
-Ergebnisse Kantonale Beobachtung BVU AfU BW
-Bodenbelastung (FABO)
-Regionale Entwässerungsplanung BVU AfU AS
+Ergebnisse Kantonale
+Überwachung Bodenbelastung
+Regionale Entwässerungsplanung
 REP
-Kommunale Entwässerungs[BVU AfU AS]
-planung GEP
+Kommunale Entwässerungsplanung GEP
 Gewässerschutzbereiche
-BVU AfU BW
 Grundwasserschutzzonen
-[BVU AfU BW]
+
+BVU AVK
+BVU ALG WB
+
+Grundwasserschutzareale
+Wasserqualität (weitere
+Erhebungen)
+Hydrologische Verhältnisse
+(weitere Erhebungen)
+
+BVU AfU BW
+BVU AfU BW
+
+73B
 
 83
 84
@@ -2142,42 +2184,41 @@ Grundwasserschutzzonen
 132
 134
 136
-138
-139
 
-140
-
-Grundwasserschutzareale
-Wasserqualität (weitere
-Erhebungen)
-Hydrologische Verhältnisse
-(weitere Erhebungen)
-Trinkwasserversorgung (weitere
-Erhebungen)
-Inventar über Grundwasservorkommen und Wasserversorgungsanlagen
-Inventar der bestehenden
-Wasserentnahmen
-
-•
-•
+BVU ARE
+[BVU ARE]
 
 •
 
 •
-
-BVU AfU BW
-BVU AfU BW
-BVU AfU BW
-BVU AfU BW
-BVU AfU BW
+•
 
 BVU ALG GN
+DGS AVS CS
+BVU AfU AA
+BVU AfU AA
+BVU AfU AA
+BVU AfU LL
+BVU AfU BW
+BVU AfU AS
+[BVU AfU AS]
+
+•
+
+BVU AfU BW
+[BVU AfU BW]
+
+•
+
+BVU AfU BW
 
 3
 
 740.111
+138
+139
+140
 141
-
 144
 145
 146
@@ -2198,14 +2239,13 @@ BVU ALG GN
 167A
 167B
 168
-172
-173
-174
-182
-183
-
 4
 
+Trinkwasserversorgung (weitere
+Erhebungen)
+Inventar über Grundwasservorkommen und Wasserversorgungsanlagen
+Inventar der bestehenden
+Wasserentnahmen
 Grundwasseraustritte,
 -fassungen und
 -anreicherungsanlagen
@@ -2214,7 +2254,7 @@ Lärmempfindlichkeitsstufen
 (in Nutzungszonen)
 Aufgehoben.
 Rebbaukataster
-Hang- und Steillagen
+Hanglagen
 Landwirtschaftliche Kulturflächen
 Gebietsüberwachung
 Schadorganismen
@@ -2235,17 +2275,12 @@ Gefahrenkataster: Prozesse Sturz,
 Rutschung
 Gefahrenkataster: Prozess
 Hochwasser
-Jagd- und Jagdbanngebiete
-kantonal
-Vogelreservate kantonal
-Aufgehoben.
-Fischschongebiete
-Radondatenbank
-Stromversorgungssicherheit:
-Netzgebiete
+Jagdbanngebiete kantonal
 
 BVU AfU BW
-
+BVU AfU BW
+BVU ALG GN
+BVU AfU BW
 BVU ATB
 [BVU ARE]
 
@@ -2267,54 +2302,67 @@ BVU ALG WB
 BVU AW
 BVU ALG WB
 BVU AW SJF
-BVU AW SJF
-BVU AW SJF
-DGS AVS CS
-BVU AE
 
 •
 
 740.111
+172
+173
+174
+182
+183
 184
 185
 187
 188
-
 189
-
 190
 191
 192
 194
 195
 
+Vogelreservate kantonal
+Aufgehoben.
+Fischschongebiete
+Radondatenbank
+Stromversorgungssicherheit:
+Netzgebiete
 Kantonale
-BVU AVK
 Ausnahmetransportrouten
 Rodungen und Rodungsersatz
-BVU AW
 Pärke von nationaler Bedeutung
-BVU ALG NL
-Kantonales Inventar der Kultur[BKS AK DP]
-güter von regionaler und lokaler
+Kantonales Inventar der Kulturgüter von regionaler und lokaler
 Bedeutung
-Kantonales Inventar der Trocken- BVU ALG NL
-wiesen und -weiden von nationaler,
+Kantonales Inventar der Trockenwiesen und -weiden von nationaler,
 regionaler und lokaler Bedeutung
 Gewässerraum
-BVU ALG WB
-Planung der Revitalisierungen von BVU ALG WB
+Planung der Revitalisierungen von
 Gewässern
-Planung und Berichterstattung der BVU ALG WB
+Planung und Berichterstattung der
 Sanierung Wasserkraft
 Stauanlagen unter kantonaler
-BVU ALG WB
 Aufsicht
 Ruhezonen für Wildtiere (inkl.
-BVU AW
 Routennetz)
 
+BVU AW SJF
+BVU AW SJF
+DGS AVS CS
+BVU AE
+BVU AVK
+BVU AW
+BVU ALG NL
+[BKS AK DP]
+
 •
+
+BVU ALG NL
+BVU ALG WB
+BVU ALG WB
+BVU ALG WB
+BVU ALG WB
+BVU AW
 
 5
 
