@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "643.11"
 title: "Verordnung über das Gymnasium (Maturitätsschule und Fachmittelschule)"
 lang: "de"
-version: "2014-08-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/643.11/versions/924/show_as_json"
+version: "2015-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/643.11/versions/1447/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2034"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über das Gymnasium \*
 
 (Maturitätsschule und Fachmittelschule)
 
-Vom 13.05.2003 (Stand 01.08.2014)
+Vom 13.05.2003 (Stand 01.01.2015)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -73,7 +73,7 @@ beschliesst:
 
 <sup>2</sup> Eine Schulwoche dauert von Montag bis Freitag. Der Schulrat des einzelnen Gymnasiums kann generell oder für einzelne Anlässe eine abweichende Regelung beschliessen, wenn organisatorische oder räumliche Gründe dies erfordern. \*
 
-<sup>3</sup> Ausfallende Unterrichtszeit ist soweit als möglich vor- oder nachzuholen.
+<sup>3</sup> Ausfallende Unterrichtszeit ist so weit als möglich vor- oder nachzuholen.
 
 ###### § 6 Haus- und Absenzenordnung
 
@@ -91,39 +91,69 @@ beschliesst:
 
 # 2 Klassen- und Kursbildung
 
-###### § 8 \* Einzugsgebiete
+###### § 8 \* Angebot Maturitätsprofile und Berufsfelder \*
 
-<sup>1</sup> Die Einzugsgebiete der Gymnasien umfassen folgende Sekundarschulkreise:
+<sup>1</sup> Der Kanton Basel-Landschaft bietet an den Maturitätsabteilungen nach den eidgenössischen und interkantonalen Bestimmungen folgende Maturitätsprofile an: \*
 
-- a. Gymnasium Liestal: Sekundarschulkreise Ergolz 1, ohne Schülerinnen und Schüler aus Giebenach, Ergolz 2 und Frenkentäler sowie Schülerinnen und Schüler aus angrenzenden Amtsbezirken des Kantons Solothurn.
-- b. Gymnasium Muttenz: Sekundarschulkreis Rheintal sowie Schülerinnen und Schüler aus Giebenach sowie aus dem Fricktal.
-- c. Gymnasium Münchenstein: Sekundarschulkreis Birseck, ohne Schülerinnen und Schüler aus Ettingen, Schülerinnen und Schüler aus angrenzenden Amtsbezirken des Kantons Solothurn sowie die Schülerinnen und Schüler für die Fachmittelschule und das Maturitätsprofil M aus dem Sekundarschulkreis Laufental und aus angrenzenden Amtsbezirken des Kantons Solothurn.
-- d. Gymnasium Oberwil: Sekundarschulkreis Birsigtal sowie Schülerinnen und Schüler aus Ettingen und aus angrenzenden Amtsbezirken des Kantons Solothurn.
-- e. Regionales Gymnasium Laufental-Thierstein: Sekundarschulkreis Laufental sowie Schülerinnen und Schüler aus angrenzenden Amtsbezirken des Kantons Solothurn.
+- a. \* Anwendungen der Mathematik und Physik,
+- b. \* Biologie und Chemie,
+- c. \* Latein,
+- d. \* Italienisch,
+- e. \* Spanisch,
+- f. \* Wirtschaft und Recht,
+- g. \* Bildnerisches Gestalten,
+- h. \* Musik (an den Gymnasien in Liestal, Münchenstein, Muttenz und Oberwil),
+- i. \* Griechisch (am Gymnasium Liestal),
+- j. \* Russisch (am Gymnasium Münchenstein).
+
+<sup>2</sup> Das Angebot eines Maturitätsprofils wird an einem kantonalen Gymnasium geführt, sofern mindestens 4 Schülerinnen und Schüler für die Bildung eines Kurses der 1. Klasse zusammengefasst werden können. \*
+
+<sup>3</sup> Der Kanton Basel-Landschaft bietet an Fachmittelschulen folgende Berufsfelder an: \*
+
+- a. Pädagogik,
+- b. Gesundheit,
+- c. Soziales,
+- d. Kunst.
+
+###### § 8a \* Anmeldung
+
+<sup>1</sup> Schülerinnen und Schüler melden sich für ein öffentliches Gymnasium bzw. eine Fachmittelschule des Kantons Basel-Landschaft, Basel-Stadt, Aargau oder Solothurn an.
+
+<sup>2</sup> Mit der Anmeldung geben sie 2 Prioritäten betreffend Schulort oder Maturitätsprofil an.
+
+<sup>3</sup> Mindestens 1 Schulort muss innerhalb des Kantons Basel-Landschaft gewählt werden.
+
+<sup>4</sup> Es sind nur Maturitätsprofile wählbar, die im Kanton Basel-Landschaft angeboten werden.
 
 ###### § 9 Klassenbildung
 
-<sup>1</sup> Die Schulleitungskonferenz koordiniert die Klassenbildung der Gymnasien und legt die Klassenbildungspläne der Dienststelle Gymnasien zur Genehmigung vor. \*
+<sup>1</sup> Die Dienststelle Gymnasien koordiniert die Klassenbildung der Gymnasien in interkantonaler Absprache und genehmigt deren Klassenbildungspläne. \*
 
-<sup>2</sup> Die Klassenbestände können durch folgende Massnahmen ausgeglichen werden:
+<sup>2</sup> Sie berücksichtigt dabei die verfügbaren Kapazitäten, die kantonalen Klassenbildungsnormen sowie die Bestimmungen des Regionalen Schulabkommens vom 19. August 2008[^2], des Vertrags vom 27. November 2001[^3] über das Regionale Gymnasium Laufental-Thierstein und des Vertrags vom 2. Juni 1998[^4] über die Aufnahme von Schülerinnen und Schülern des Kantons Aargau an basellandschaftlichen Gymnasien. \*
 
-- a. durch Bildung profilgemischter Klassen;
-- b. durch Zuweisung von Schülerinnen und Schülern an ein Gymnasium ausserhalb des Einzugsgebietes.
+- a. \* …
+- b. \* …
 
-<sup>3</sup> Zuteilungen an ein Gymnasium ausserhalb des Einzugsgebietes auf Wunsch von Schülerinnen und Schülern sowie Erziehungsberechtigten sind möglich, sofern dadurch die Klassenbildung der beiden betroffenen Gymnasien nicht tangiert wird. \*
+<sup>3</sup> … \*
 
-<sup>4</sup> Die Schulleitung jedes Gymnasiums bringt den Klassenbildungsplan ihres Gymnasiums dem Schulrat zur Kenntnis. \*
+<sup>4</sup> … \*
 
-###### § 10 \* Zuteilung von Schülerinnen und Schülern ausserhalb des Einzugsgebietes
+###### § 10 \* Zuteilung der Schülerinnen und Schüler \*
 
-<sup>1</sup> Über Zuteilungen ausserhalb des Einzugsgebietes entscheidet die Schulleitung des Gymnasiums des Einzugsgebietes in Rücksprache mit der Schuleitung des aufnehmenden Gymnasiums. Sie eröffnet ihren Entscheid den Erziehungsberechtigten bzw. den volljährigen Schülerinnen oder Schülern schriftlich mit einer Rechtsmittelbelehrung.
+<sup>1</sup> Die Schülerinnen und Schüler haben Anspruch auf Zuteilung zu einem basellandschaftlichen Gymnasium bzw. einer basellandschaftlichen Fachmittelschule, in der Regel zu demjenigen bzw. derjenigen, welches bzw. welche ihrem Wohnort am nächsten liegt. \*
+
+<sup>2</sup> Sie haben unter Vorbehalt von § 8 Absatz 2 Anspruch auf Zuteilung zu einem gewünschten Maturitätsprofil. \*
+
+<sup>3</sup> Den Wünschen der Schülerinnen und Schüler in Bezug auf den Schulort wird nach Möglichkeit im Rahmen der Klassenbildung gemäss § 9 entsprochen. \*
+
+<sup>4</sup> Die Dienststelle Gymnasien teilt den Erziehungsberechtigten bzw. den volljährigen Schülerinnen und Schülern die Zuteilung schriftlich mit. \*
 
 ###### § 11 Kurse der Maturitätsschule \*
 
-<sup>1</sup> Bei der Bildung von Kursen der Maturitätsschule sind zu Beginn eines Kurses folgende Kursgrössen einzuhalten (( )\* gilt für das Regionale Gymnasium Laufen-Thierstein ): \*
+<sup>1</sup> Bei der Bildung von Kursen der Maturitätsschule sind zu Beginn eines Kurses folgende Kursgrössen einzuhalten (( )\* gilt für das Regionale Gymnasium Laufen-Thierstein): \*
 
-- a. Freifachpraktika: Chemie, Physik, Informatik, Biologie: min. 8 (6)\* , max. 12
-- b. Freifächer, die in ein Ergänzungsfach bzw. einen Wahlkurs münden : min. 8 (6)\* , max. 24
+- a. Freifachpraktika: Chemie, Physik, Informatik, Biologie: min. 8 (6)\*, max. 12
+- b. Freifächer, die in ein Ergänzungsfach bzw. einen Wahlkurs münden : min. 8 (6)\*, max. 24
 - c. Übrige Freifächer: min. 10 (8)\*
 - d. Ergänzungsfach- und Wahlkurse: Durchschnitt 12 (8)\*
 
@@ -478,13 +508,13 @@ beschliesst:
 
 <sup>1</sup> Mit dieser Verordnung werden aufgehoben:
 
-- a. Schulordnung vom 19. März 1985[^2] für die Gymnasien;
-- b. Reglement vom 20. August 2002[^3] über die Bildung von Klassen und Kursen an den Gymnasien (Klassenbildungsreglement Gymnasien);
-- c. Verordnung vom 5. Januar 1988[^4] über die Typenverteilung an den Gymnasien.
+- a. Schulordnung vom 19. März 1985[^5] für die Gymnasien;
+- b. Reglement vom 20. August 2002[^6] über die Bildung von Klassen und Kursen an den Gymnasien (Klassenbildungsreglement Gymnasien);
+- c. Verordnung vom 5. Januar 1988[^7] über die Typenverteilung an den Gymnasien.
 
 ###### § 44a \* Übergangsbestimmung zur Änderung vom 17. Mai 2010
 
-<sup>1</sup> Für Schülerinnen und Schüler, die im Schuljahr 2011/2012 die 3. Klasse der FMS besuchen, gilt § 12a in der Fassung vom 11. Mai 2004[^5].
+<sup>1</sup> Für Schülerinnen und Schüler, die im Schuljahr 2011/2012 die 3. Klasse der FMS besuchen, gilt § 12a in der Fassung vom 11. Mai 2004[^8].
 
 ###### § 45 Inkrafttreten
 
@@ -536,6 +566,32 @@ GS 34.0985
 | 14.02.2012 | 01.03.2012 | § 10 | totalrevidiert | GS 37.833 |
 | 13.03.2012 | 01.08.2012 | § 4a | eingefügt | GS 37.859 |
 | 11.06.2013 | 01.08.2014 | § 42 Abs. 1, Bst. g. | aufgehoben | wg. GS 38.147 |
+| 28.01.2014 | 01.01.2015 | § 8 | Titel geändert | GS 2014.010 |
+| 28.01.2014 | 01.01.2015 | § 8 Abs. 1 | geändert | GS 2014.010 |
+| 28.01.2014 | 01.01.2015 | § 8 Abs. 1, Bst. a. | geändert | GS 2014.010 |
+| 28.01.2014 | 01.01.2015 | § 8 Abs. 1, Bst. b. | geändert | GS 2014.010 |
+| 28.01.2014 | 01.01.2015 | § 8 Abs. 1, Bst. c. | geändert | GS 2014.010 |
+| 28.01.2014 | 01.01.2015 | § 8 Abs. 1, Bst. d. | geändert | GS 2014.010 |
+| 28.01.2014 | 01.01.2015 | § 8 Abs. 1, Bst. e. | geändert | GS 2014.010 |
+| 28.01.2014 | 01.01.2015 | § 8 Abs. 1, Bst. f. | eingefügt | GS 2014.010 |
+| 28.01.2014 | 01.01.2015 | § 8 Abs. 1, Bst. g. | eingefügt | GS 2014.010 |
+| 28.01.2014 | 01.01.2015 | § 8 Abs. 1, Bst. h. | eingefügt | GS 2014.010 |
+| 28.01.2014 | 01.01.2015 | § 8 Abs. 1, Bst. i. | eingefügt | GS 2014.010 |
+| 28.01.2014 | 01.01.2015 | § 8 Abs. 1, Bst. j. | eingefügt | GS 2014.010 |
+| 28.01.2014 | 01.01.2015 | § 8 Abs. 2 | eingefügt | GS 2014.010 |
+| 28.01.2014 | 01.01.2015 | § 8 Abs. 3 | eingefügt | GS 2014.010 |
+| 28.01.2014 | 01.01.2015 | § 8a | eingefügt | GS 2014.010 |
+| 28.01.2014 | 01.01.2015 | § 9 Abs. 1 | geändert | GS 2014.010 |
+| 28.01.2014 | 01.01.2015 | § 9 Abs. 2 | geändert | GS 2014.010 |
+| 28.01.2014 | 01.01.2015 | § 9 Abs. 2, Bst. a. | aufgehoben | GS 2014.010 |
+| 28.01.2014 | 01.01.2015 | § 9 Abs. 2, Bst. b. | aufgehoben | GS 2014.010 |
+| 28.01.2014 | 01.01.2015 | § 9 Abs. 3 | aufgehoben | GS 2014.010 |
+| 28.01.2014 | 01.01.2015 | § 9 Abs. 4 | aufgehoben | GS 2014.010 |
+| 28.01.2014 | 01.01.2015 | § 10 | Titel geändert | GS 2014.010 |
+| 28.01.2014 | 01.01.2015 | § 10 Abs. 1 | geändert | GS 2014.010 |
+| 28.01.2014 | 01.01.2015 | § 10 Abs. 2 | eingefügt | GS 2014.010 |
+| 28.01.2014 | 01.01.2015 | § 10 Abs. 3 | eingefügt | GS 2014.010 |
+| 28.01.2014 | 01.01.2015 | § 10 Abs. 4 | eingefügt | GS 2014.010 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -549,10 +605,36 @@ GS 34.0985
 | § 5 Abs. 1 | 11.05.2004 | 01.08.2004 | geändert | GS 35.145 |
 | § 5 Abs. 2 | 30.03.2004 | 01.08.2004 | geändert | GS 35.73 |
 | § 8 | 17.05.2011 | 01.08.2011 | totalrevidiert | GS 37.530 |
+| § 8 | 28.01.2014 | 01.01.2015 | Titel geändert | GS 2014.010 |
+| § 8 Abs. 1 | 28.01.2014 | 01.01.2015 | geändert | GS 2014.010 |
+| § 8 Abs. 1, Bst. a. | 28.01.2014 | 01.01.2015 | geändert | GS 2014.010 |
+| § 8 Abs. 1, Bst. b. | 28.01.2014 | 01.01.2015 | geändert | GS 2014.010 |
+| § 8 Abs. 1, Bst. c. | 28.01.2014 | 01.01.2015 | geändert | GS 2014.010 |
+| § 8 Abs. 1, Bst. d. | 28.01.2014 | 01.01.2015 | geändert | GS 2014.010 |
+| § 8 Abs. 1, Bst. e. | 28.01.2014 | 01.01.2015 | geändert | GS 2014.010 |
+| § 8 Abs. 1, Bst. f. | 28.01.2014 | 01.01.2015 | eingefügt | GS 2014.010 |
+| § 8 Abs. 1, Bst. g. | 28.01.2014 | 01.01.2015 | eingefügt | GS 2014.010 |
+| § 8 Abs. 1, Bst. h. | 28.01.2014 | 01.01.2015 | eingefügt | GS 2014.010 |
+| § 8 Abs. 1, Bst. i. | 28.01.2014 | 01.01.2015 | eingefügt | GS 2014.010 |
+| § 8 Abs. 1, Bst. j. | 28.01.2014 | 01.01.2015 | eingefügt | GS 2014.010 |
+| § 8 Abs. 2 | 28.01.2014 | 01.01.2015 | eingefügt | GS 2014.010 |
+| § 8 Abs. 3 | 28.01.2014 | 01.01.2015 | eingefügt | GS 2014.010 |
+| § 8a | 28.01.2014 | 01.01.2015 | eingefügt | GS 2014.010 |
 | § 9 Abs. 1 | 14.02.2012 | 01.03.2012 | geändert | GS 37.833 |
+| § 9 Abs. 1 | 28.01.2014 | 01.01.2015 | geändert | GS 2014.010 |
+| § 9 Abs. 2 | 28.01.2014 | 01.01.2015 | geändert | GS 2014.010 |
+| § 9 Abs. 2, Bst. a. | 28.01.2014 | 01.01.2015 | aufgehoben | GS 2014.010 |
+| § 9 Abs. 2, Bst. b. | 28.01.2014 | 01.01.2015 | aufgehoben | GS 2014.010 |
 | § 9 Abs. 3 | 14.02.2012 | 01.03.2012 | geändert | GS 37.833 |
+| § 9 Abs. 3 | 28.01.2014 | 01.01.2015 | aufgehoben | GS 2014.010 |
 | § 9 Abs. 4 | 14.02.2012 | 01.03.2012 | eingefügt | GS 37.833 |
+| § 9 Abs. 4 | 28.01.2014 | 01.01.2015 | aufgehoben | GS 2014.010 |
 | § 10 | 14.02.2012 | 01.03.2012 | totalrevidiert | GS 37.833 |
+| § 10 | 28.01.2014 | 01.01.2015 | Titel geändert | GS 2014.010 |
+| § 10 Abs. 1 | 28.01.2014 | 01.01.2015 | geändert | GS 2014.010 |
+| § 10 Abs. 2 | 28.01.2014 | 01.01.2015 | eingefügt | GS 2014.010 |
+| § 10 Abs. 3 | 28.01.2014 | 01.01.2015 | eingefügt | GS 2014.010 |
+| § 10 Abs. 4 | 28.01.2014 | 01.01.2015 | eingefügt | GS 2014.010 |
 | § 11 | 11.05.2004 | 01.08.2004 | Titel geändert | GS 35.145 |
 | § 11 Abs. 1 | 11.05.2004 | 01.08.2004 | geändert | GS 35.145 |
 | § 12 | 17.05.2011 | 01.08.2011 | aufgehoben | GS 37.530 |
@@ -582,8 +664,11 @@ GS 34.0985
 | § 43c | 17.05.2011 | 01.08.2011 | totalrevidiert | GS 37.530 |
 | § 44a | 17.05.2011 | 01.08.2011 | eingefügt | GS 37.530 |
 
-[^1]: GS 29.276, SGS 100
-[^2]: GS 29.29, SGS 643.11
-[^3]: GS 34.617, SGS 643.111
-[^4]: GS 29.567, SGS 643.14
-[^5]: GS 35.145
+[^1]: SGS 100, GS 29.276
+[^2]: SGS 649.2, GS 37.189
+[^3]: SGS 643.12, GS 34.543
+[^4]: SGS 649.221, GS 34.548
+[^5]: GS 29.29, SGS 643.11
+[^6]: GS 34.617, SGS 643.111
+[^7]: GS 29.567, SGS 643.14
+[^8]: GS 35.145
