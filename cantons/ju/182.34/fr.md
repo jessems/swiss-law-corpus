@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "182.34"
 title: "Loi instituant le Conseil de prud’hommes"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/47817/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/47819/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9003"
 format: "pdf"
 ---
@@ -64,16 +64,16 @@ Art. 410)
 Art. 56)
 Fonction
 
+Président et
+greffier
+
 Art. 6 1 Les membres du Conseil de prud’hommes sont nommés pour la
 législature.20)
 2
 
-Ils entrent en fonction en même temps que les magistrats et les
-fonctionnaires.
-3
+Ils entrent en fonction en même temps que les magistrats.31)
 
-Président et
-greffier
+3
 
 …10)
 
@@ -526,6 +526,10 @@ RS 281.1
 RS 151.1
 30)
 RS 272
+31)
+Nouvelle teneur selon le ch. XI de la loi du 1er octobre 2014 portant modification des actes
+législatifs liés au changement de statut des magistrats, fonctionnaires, employés de l’Etat
+et des enseignants, en vigueur depuis le 1er janvier 2015
 20)
 
 10
