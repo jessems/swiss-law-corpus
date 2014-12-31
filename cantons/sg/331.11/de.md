@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "331.11"
 title: "Einführungsgesetz zur Bundesgesetzgebung über die Krankenversicherung"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/74725/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/74730/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14811"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Einführungsgesetz
 zur Bundesgesetzgebung über die Krankenversicherung
-vom 9. November 1995 (Stand 1. Januar 2012)
+vom 9. November 1995 (Stand 1. Januar 2015)
 
 Der Grosse Rat des Kantons St.Gallen
 hat von der Botschaft der Regierung vom 23. Mai 19951 Kenntnis genommen und
@@ -309,7 +309,8 @@ SR 832.102.
 
 331.11
 b) durch die politischen Gemeinden zu 23 Prozent.
-Der Anteil der politischen Gemeinden wird nach der mittleren Bevölkerung gemäss der letzten Erhebung der kantonalen Statistikstelle berechnet.
+Der Anteil der politischen Gemeinden wird nach der Bevölkerung gemäss der
+letzten Erhebung der kantonalen Statistikstelle berechnet.*
 4
 
 2. Prämienverbilligung
@@ -328,22 +329,38 @@ Art. 10
 Voraussetzungen
 a) Personen
 
-Eine Prämienverbilligung wird Personen gewährt, die:
-a) im Kanton St.Gallen ihren steuerrechtlichen Wohnsitz haben;
+Eine Prämienverbilligung wird in der Schweiz obligatorisch krankenversicherten
+Personen gewährt, die:*
+a)* im Kanton St.Gallen am 1. Januar des Jahres, für das die Prämienverbilligung
+beansprucht wird, ihren zivilrechtlichen Wohnsitz haben;
 b) ein die Prämienverbilligung auslösendes Einkommen erzielen.
 1
 
 Keine Prämienverbilligung wird gewährt:
-1. Quellensteuerpflichtigen, ausgenommen ausländischen Arbeitnehmern mit
-einer fremdenpolizeilichen Bewilligung zum Jahresaufenthalt;
+1.* Quellensteuerpflichtigen, ausgenommen ausländischen Arbeitnehmern mit
+einer fremdenpolizeilichen Bewilligung zum Jahresaufenthalt und Grenzgängern mit zivilrechtlichem Wohnsitz in einem Mitgliedstaat der Europäischen
+Union, die in einem Arbeitsverhältnis im Kanton stehen;
 2. nicht versicherungspflichtigen Personen, die sich freiwillig der Bundesgesetzgebung unterstellen;
-3. in Ausbildung stehenden Personen bis zum vollendeten 25. Altersjahr, für deren Unterhalt die Eltern zur Hauptsache aufkommen.
+3.* in Ausbildung stehenden Personen bis zum vollendeten 25. Altersjahr, wenn
+für die Person eine Ausbildungszulage nach dem Bundesgesetz über die Familienzulagen vom 24. März 200612 oder nach dem Bundesgesetz über die Familienzulagen in der Landwirtschaft vom 20. Juni 195213 bezogen wird. Der Anspruch dieser Personen wird gemeinsam mit dem Anspruch der Eltern berechnet.
 2
 
-Für Neugeborene und für Personen, die im Kanton St.Gallen Wohnsitz nehmen,
-bestimmt die Regierung den Beginn der Anspruchsberechtigung durch Verordnung.
+Für folgende Personen bestimmt die Regierung den Beginn der Anspruchsberechtigung durch Verordnung:*
+a)* Neugeborene;
+b)* Zuzüger aus dem Ausland und Personen mit einer Aufenthaltsberechtigung
+im Kanton;
+c)* Grenzgänger mit zivilrechtlichem Wohnsitz in einem Mitgliedstaat der Europäischen Union, die in einem Arbeitsverhältnis im Kanton stehen.
 3
 
+12
+13
+
+6
+
+SR 836.2.
+SR 836.1.
+
+331.11
 Art. 11
 
 b) Einkommen
@@ -352,12 +369,29 @@ Die Regierung setzt das die Prämienverbilligung auslösende Einkommen unter
 teilweiser Berücksichtigung des steuerbaren Vermögens durch Verordnung fest.
 1
 
+Grundlage bildet in der Regel die definitive Steuerveranlagung des vorletzten
+Jahres vor dem Jahr, für das die Prämienverbilligung beansprucht wird.*
 2
-
-Grundlage bildet in der Regel die letzte definitive Steuerveranlagung.
 
 Entspricht das ermittelte Einkommen offensichtlich nicht der wirtschaftlichen
 Leistungsfähigkeit, wird auf diese abgestellt.
+3
+
+Art. 11bis*
+
+c) Anmeldung
+
+Der Anspruch auf Prämienverbilligung setzt eine Anmeldung bei der Sozialversicherungsanstalt bis am 31. März des Jahres voraus, für das die Prämienverbilligung
+beansprucht wird.
+1
+
+Für folgende Personen bestimmt die Regierung die Frist zur Anmeldung der Prämienverbilligung durch Verordnung:
+a) Zuzüger aus dem Ausland und Personen mit einer Aufenthaltsberechtigung
+im Kanton;
+b) Grenzgänger mit zivilrechtlichem Wohnsitz in einem Mitgliedstaat der Europäischen Union, die in einem Arbeitsverhältnis im Kanton stehen.
+2
+
+Für Anmeldungen, die nicht fristgemäss eingereicht werden, gilt Art. 41 des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober 200014 sachgemäss.
 3
 
 Art. 12
@@ -370,20 +404,28 @@ Die Regierung bestimmt die Höhe der Prämienverbilligung durch Verordnung.
 Für Bezüger von Ergänzungsleistungen entspricht die Verbilligung den anrechenbaren Krankenversicherungsprämien.
 2
 
-6
-
-331.11
 Art. 13
-1
 
 Rückerstattung
 
-Eine zu Unrecht bezogene Prämienverbilligung wird zurückerstattet.
+Für die Rückerstattung und den Erlass der Rückerstattung einer unrechtmässig
+bezogenen Prämienverbilligung wird Art. 25 Abs. 1 und 2 des Bundesgesetzes über
+den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober 200015 sachgemäss angewendet.*
+1
 
-Der Rückerstattungsanspruch verjährt nach einem Jahr, seit die zuständige Behörde vom Sachverhalt Kenntnis erhalten hat, spätestens nach Ablauf von fünf
-Jahren seit Ausrichtung der Prämienverbilligung.
 2
 
+…*
+
+14
+15
+
+SR 830.1.
+SR 830.1.
+
+7
+
+331.11
 Art. 14*
 
 Finanzierung
@@ -428,9 +470,6 @@ Art. 14bis*
 
 …
 
-7
-
-331.11
 Art. 15*
 
 Verfahren und Mitwirkung
@@ -439,12 +478,15 @@ Die Regierung regelt das Verfahren der Durchführung der Prämienverbilligung
 sowie die Mitwirkung der politischen Gemeinden und der Versicherer durch Verordnung.
 1
 
+8
+
+331.11
 Art. 16*
 
 Einsprache
 
 Gegen Verfügungen der Sozialversicherungsanstalt kann innert dreissig Tagen
-seit Eröffnung schriftlich Einsprache erhoben werden. Im Übrigen werden die Verfahrensbestimmungen der Bundesgesetzgebung über den Allgemeinen Teil des Sozialversicherungsrechts 12 sachgemäss angewendet.
+seit Eröffnung schriftlich Einsprache erhoben werden. Im Übrigen werden die Verfahrensbestimmungen der Bundesgesetzgebung über den Allgemeinen Teil des Sozialversicherungsrechts 16 sachgemäss angewendet.
 1
 
 IIbis. Mammographie-Screening-Programm*
@@ -456,7 +498,7 @@ Mammographie-Screening-Programm
 
 Der Kanton St.Gallen führt ein Mammographie- Screening-Programm nach der
 eidgenössischen Verordnung über die Qualitätssicherung bei Programmen zur
-Früherkennung von Brustkrebs durch Mammographie vom 23. Juni 1999.13
+Früherkennung von Brustkrebs durch Mammographie vom 23. Juni 1999.17
 1
 
 Die Regierung kann die Durchführung des Programms mit Leistungsvereinbarung einer privaten Organisation übertragen.
@@ -470,25 +512,14 @@ Die politischen Gemeinden liefern dem Kanton oder der von ihm bezeichneten
 privaten Organisation die zur Durchführung des Programms erforderlichen Personendaten.
 1
 
-12
-13
-
-8
-
-Art. 52 des BG über den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober
-2000, SR 830.1; Art. 10 bis 12 der eidgV über den Allgemeinen Teil des Sozialversicherungsrechts vom 11. September 2002, SR 830.11.
-SR 832.102.4.
-
-331.11
-
 III. Schlussbestimmungen
 Art. 17
 
-14
+18
 
 Art. 18
 
-15
+19
 
 Art. 19
 
@@ -497,10 +528,31 @@ Aufhebung bisherigen Rechts
 (3.)
 
 Aufgehoben werden:
-a) das Gesetz über die Krankenversicherung vom 16. Oktober 1966;16
-b) Art. 36ter Abs. 1 lit. d des Gesundheitsgesetzes vom 28. Juni 1979;17
-c) Art. 25bis Abs. 2 des Gesetzes über die öffentliche Fürsorge vom 18. Mai 1964.18
+a) das Gesetz über die Krankenversicherung vom 16. Oktober 1966;20
+b) Art. 36ter Abs. 1 lit. d des Gesundheitsgesetzes vom 28. Juni 1979;21
 1
+
+16
+17
+18
+19
+20
+21
+
+Art. 52 des BG über den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober
+2000, SR 830.1; Art. 10 bis 12 der eidgV über den Allgemeinen Teil des Sozialversicherungsrechts vom 11. September 2002, SR 830.11.
+SR 832.102.4.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+nGS 26–130 (sGS 331.11).
+sGS 311.1.
+
+9
+
+331.11
+c)
+
+Art. 25bis Abs. 2 des Gesetzes über die öffentliche Fürsorge vom 18. Mai 1964.22
 
 Art. 20*
 
@@ -535,32 +587,21 @@ Vollzugsbeginn
 
 Die Regierung bestimmt den Vollzugsbeginn dieses Gesetzes.
 
-Übergangsbestimmung des V. Nachtrags vom 26. Juni 201219
+Übergangsbestimmung des V. Nachtrags vom 26. Juni 201223
 II.
-14
-15
-16
-17
-18
-19
-
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-nGS 26–130 (sGS 331.11).
-sGS 311.1.
-sGS 381.1.
-nGS 47–90.
-
-9
-
-331.11
 Art. 14bis Abs. 1 Bst. b und Abs. 2 des Einführungsgesetzes zur Bundesgesetzgebung über die Krankenversicherung vom 9. November 1995 in der Fassung vor der
 Aufhebung durch diesen Erlass werden auf Prämien oder Kostenbeteiligungen mit
 Fälligkeit vor dem 1. Januar 2012 angewendet, wenn die erstmalige Betreibung im
 Kanton St.Gallen angehoben und ein Pfändungsverlustschein ausgestellt worden
 ist.
 
+22
+23
+
 10
+
+sGS 381.1.
+nGS 47–90.
 
 331.11
 
@@ -580,7 +621,20 @@ Art. 8f
 Gliederungstitel 2.1ter.
 Art. 8g
 Art. 8h
+Art. 8h, Abs. 4
 Art. 9
+Art. 10, Abs. 1
+Art. 10, Abs. 1, a)
+Art. 10, Abs. 2, 1.
+Art. 10, Abs. 2, 3.
+Art. 10, Abs. 3
+Art. 10, Abs. 3, a)
+Art. 10, Abs. 3, b)
+Art. 10, Abs. 3, c)
+Art. 11, Abs. 2
+Art. 11bis
+Art. 13, Abs. 1
+Art. 13, Abs. 2
 Art. 14
 Art. 14
 Art. 14a
@@ -592,7 +646,6 @@ Gliederungstitel 2bis.
 Art. 16bis
 Art. 16ter
 Art. 20
-Art. 21
 
 Änderungstyp
 Grunderlass
@@ -610,6 +663,19 @@ eingefügt
 eingefügt
 eingefügt
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+aufgehoben
 geändert
 geändert
 eingefügt
@@ -621,7 +687,6 @@ eingefügt
 eingefügt
 eingefügt
 geändert
-geändert
 
 nGS-Fundstelle
 43–131
@@ -638,7 +703,20 @@ nGS-Fundstelle
 47–90
 47–90
 47–90
+2015-012
 42–66
+2015-012
+2015-012
+2015-012
+2015-012
+2015-012
+2015-012
+2015-012
+2015-012
+2015-012
+2015-012
+2015-012
+2015-012
 43–40
 45–49
 47–90
@@ -650,7 +728,6 @@ nGS-Fundstelle
 43–130
 43–130
 42–66
-42–66
 
 Erlassdatum
 09.11.1995
@@ -667,7 +744,20 @@ Erlassdatum
 26.06.2012
 26.06.2012
 26.06.2012
+18.11.2014
 29.11.2006
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
 23.09.2007
 20.04.2010
 26.06.2012
@@ -678,7 +768,6 @@ Erlassdatum
 29.07.2008
 29.07.2008
 29.07.2008
-29.11.2006
 29.11.2006
 
 Vollzugsbeginn
@@ -696,7 +785,20 @@ keine Angabe
 keine Angabe
 01.01.2012
 01.01.2012
+01.01.2015
 keine Angabe
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
 keine Angabe
 keine Angabe
 01.01.2012
@@ -708,25 +810,22 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
-keine Angabe
+
+11
+
+331.11
+Bestimmung
+Art. 21
 
 Änderungstyp
-Grunderlass
 geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
 
 nGS-Fundstelle
-43–131
 42–66
-42–66
-42–66
-42–55
-43–40
-43–40
+
+Erlassdatum Vollzugsbeginn
+29.11.2006
+keine Angabe
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -737,29 +836,6 @@ Erlassdatum
 23.01.2007
 23.09.2007
 23.09.2007
-
-Vollzugsbeginn
-01.01.1996
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-
-Bestimmung
-Erlass
-Art. 9
-Art. 20
-Art. 21
-Art. 16
-Art. 14
-Art. 14bis
-
-11
-
-331.11
-Erlassdatum
 29.07.2008
 29.07.2008
 29.07.2008
@@ -780,10 +856,27 @@ Erlassdatum
 26.06.2012
 26.06.2012
 26.06.2012
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
 
 12
 
 Vollzugsbeginn
+01.01.1996
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -804,8 +897,25 @@ keine Angabe
 01.01.2012
 01.01.2012
 01.01.2012
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
 
 Bestimmung
+Erlass
+Art. 9
+Art. 20
+Art. 21
+Art. 16
+Art. 14
+Art. 14bis
 Gliederungstitel 2bis.
 Art. 16bis
 Art. 16ter
@@ -826,8 +936,25 @@ Art. 8h
 Art. 14a
 Art. 14bis
 Art. 15
+Art. 8h, Abs. 4
+Art. 10, Abs. 1
+Art. 10, Abs. 1, a)
+Art. 10, Abs. 2, 1.
+Art. 10, Abs. 2, 3.
+Art. 10, Abs. 3
+Art. 10, Abs. 3, a)
+Art. 10, Abs. 3, b)
+Art. 10, Abs. 3, c)
+Art. 11, Abs. 2
 
 Änderungstyp
+Grunderlass
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -848,8 +975,25 @@ eingefügt
 eingefügt
 aufgehoben
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
 
 nGS-Fundstelle
+43–131
+42–66
+42–66
+42–66
+42–55
+43–40
+43–40
 43–130
 43–130
 43–130
@@ -870,3 +1014,41 @@ nGS-Fundstelle
 47–90
 47–90
 47–90
+2015-012
+2015-012
+2015-012
+2015-012
+2015-012
+2015-012
+2015-012
+2015-012
+2015-012
+2015-012
+
+331.11
+Erlassdatum
+18.11.2014
+18.11.2014
+18.11.2014
+
+Vollzugsbeginn
+01.01.2015
+01.01.2015
+01.01.2015
+
+Bestimmung
+Art. 11bis
+Art. 13, Abs. 1
+Art. 13, Abs. 2
+
+Änderungstyp
+eingefügt
+geändert
+aufgehoben
+
+nGS-Fundstelle
+2015-012
+2015-012
+2015-012
+
+13
