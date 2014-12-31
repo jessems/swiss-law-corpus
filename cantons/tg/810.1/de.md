@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "810.1"
 title: "Gesetz über das Gesundheitswesen"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/88222/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/88224/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17866"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 810.1
 
 Gesetz über das Gesundheitswesen (Gesundheitsgesetz)
-vom 5. Juni 1985 (Stand 1. August 2013)
+vom 5. Juni 1985 (Stand 1. Januar 2015)
 
 1. Öffentliche Gesundheitspflege
 § 1
@@ -303,9 +303,8 @@ Holdinggesellschaft betrieben werden.
 2 Der Kanton hält die kapital- und stimmenmässige Mehrheit an der Betriebsgesellschaft und der entsprechenden Holdinggesellschaft. Die Übertragung von Aktien an
 Dritte bedarf der Zustimmung des Grossen Rates.
 3 Der Regierungsrat vertritt das Aktienkapital des Kantons.
-4 Der Kanton behält in der Regel das Eigentum an den Immobilien der kantonalen
-Krankenanstalten und vermietet diese nach marktgerechten Bedingungen an die
-Betriebsgesellschaft oder das entsprechende Spital.
+4 Der Kanton stellt der Betriebsgesellschaft beziehungsweise der Holdinggesellschaft oder einer ihrer Konzerngesellschaften die Spitalbauten im Baurecht oder
+mietweise zu marktgerechten Bedingungen zur Verfügung. *
 5 Die Rechtsbeziehungen zwischen der Betriebsgesellschaft und Dritten sowie die
 Haftung der Betriebsgesellschaft, ihrer Organe und ihres Personals richten sich nach
 dem Privatrecht. Die Dienstverhältnisse werden auf Grundlage des Arbeitsvertrags rechtes (Kollektivverträge) geregelt.
@@ -588,6 +587,7 @@ Erstfassung
 § 23b
 § 28
 § 28a
+§ 28a Abs. 4
 § 29
 § 30
 § 30
@@ -608,7 +608,6 @@ Titel 4.3.
 § 33i Abs. 1
 § 33i Abs. 2
 § 33k
-§ 33l
 
 10.09.2003
 10.02.1999
@@ -630,6 +629,7 @@ Titel 4.3.
 21.11.2007
 10.02.1999
 29.06.2011
+07.05.2014
 10.02.1999
 10.02.1999
 29.06.2011
@@ -649,7 +649,6 @@ Titel 4.3.
 29.02.2012
 25.03.2009
 25.03.2009
-21.10.2009
 21.10.2009
 
 01.01.2004
@@ -672,6 +671,7 @@ Titel 4.3.
 01.04.2008
 01.01.2000
 01.01.2012
+01.01.2015
 01.01.2000
 01.01.2000
 01.01.2012
@@ -691,7 +691,6 @@ Titel 4.3.
 01.01.2013
 01.04.2011
 01.04.2011
-01.06.2010
 01.06.2010
 
 geändert
@@ -716,6 +715,7 @@ aufgehoben
 eingefügt
 geändert
 geändert
+geändert
 aufgehoben
 aufgehoben
 eingefügt
@@ -732,7 +732,6 @@ aufgehoben
 eingefügt
 aufgehoben
 geändert
-eingefügt
 eingefügt
 eingefügt
 
@@ -759,6 +758,7 @@ ABl. 24/1987
 48/2007
 39/1999
 27/2011
+20/2014
 39/1999
 39/1999
 27/2011
@@ -778,13 +778,13 @@ ABl. 24/1987
 10/2012
 14/2009
 14/2009
-44/2009
 44/2009
 
 15
 
 810.1
 Element
+§ 33l
 Titel 5.
 § 34 Abs. 1
 § 34 Abs. 2
@@ -815,6 +815,7 @@ Beschluss
 21.10.2009
 21.10.2009
 21.10.2009
+21.10.2009
 29.02.2012
 27.03.2013
 27.03.2013
@@ -836,6 +837,7 @@ Inkrafttreten
 01.06.2010
 01.06.2010
 01.06.2010
+01.06.2010
 01.01.2013
 01.08.2013
 01.08.2013
@@ -852,6 +854,7 @@ Inkrafttreten
 01.01.2013
 
 Änderung
+eingefügt
 geändert
 geändert
 eingefügt
@@ -873,6 +876,7 @@ geändert
 geändert
 
 Amtsblatt
+44/2009
 44/2009
 44/2009
 44/2009
