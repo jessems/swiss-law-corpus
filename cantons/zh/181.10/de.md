@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "181.10"
 title: "Kirchenordnung der Evangelisch-reformierten Landeskirche des Kantons Zürich"
 lang: "de"
-version: "2010-09-01"
-source: "https://www.lexfind.ch/tolv/133074/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/133077/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23713"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ Zürich besteht aufgrund des Wortes Gottes, das im Evangelium von
 Jesus Christus Gestalt gefunden hat.
 2 Sie führt die von Huldrych Zwingli und Heinrich Bullinger begonnene Reformation weiter.
 
-1. 10. 10 - 70
+1. 1. 15 - 87
 
 1
 
@@ -71,8 +71,7 @@ Art. 4 1 Die Kirche lebt aus dem befreienden Zuspruch Gottes.
 Aus ihm leitet sie ihre Verantwortung in der Gesellschaft ab.
 2 Die Landeskirche nimmt das prophetische Wächteramt wahr. In
 der Ausrichtung aller Lebensbereiche am Evangelium tritt sie ein für
-die Würde des Menschen, die Ehrfurcht vor dem Leben und die
-Bewahrung der Schöpfung.
+die Würde des Menschen, die Ehrfurcht vor dem Leben und die Bewahrung der Schöpfung.
 
 Auftrag
 
@@ -145,7 +144,7 @@ namentlich mit mission 21.
 3 Sie unterstützt insbesondere das Hilfswerk der Evangelischen
 Kirchen Schweiz HEKS sowie Brot für alle BFA als Werke des Schweizerischen Evangelischen Kirchenbundes.
 
-1. 10. 10 - 70
+1. 1. 15 - 87
 
 3
 
@@ -205,8 +204,7 @@ Stimm- und
 Wahlrecht
 
 Art. 20 1 Stimm- und wahlberechtigt in Angelegenheiten der
-Kirchgemeinde, des kirchlichen Bezirkes und der Landeskirche ist,
-wer
+Kirchgemeinde, des kirchlichen Bezirkes und der Landeskirche ist, wer
 a. Mitglied der Landeskirche ist,
 b. im betreffenden Gemeinwesen politischen Wohnsitz hat,
 c. das 16. Altersjahr vollendet hat.
@@ -246,7 +244,7 @@ für die Zusammenarbeit mit den weiteren kantonalen kirchlichen Körperschaften 
 3 Der Kirchenrat regelt die Einzelheiten in einer Verordnung. Er
 kann diese gemeinsam mit den weiteren kantonalen kirchlichen Körperschaften erlassen.
 
-1. 10. 10 - 70
+1. 1. 15 - 87
 
 5
 
@@ -263,7 +261,8 @@ a. das 16. Altersjahr noch nicht vollendet hat und deren Eltern der
 Landeskirche angehören,
 b. das 16. Altersjahr noch nicht vollendet hat und deren Eltern dies so
 bestimmen, ohne selber der Landeskirche anzugehören,
-c. als Mitglied der Landeskirche nach Vollendung des 16. Altersjahres nicht ausdrücklich ihren Austritt oder ihre Nichtzugehörigkeit erklärt hat.
+c. als Mitglied der Landeskirche nach Vollendung des 16. Altersjahres
+nicht ausdrücklich ihren Austritt oder ihre Nichtzugehörigkeit erklärt hat.
 2 Mitglied der Landeskirche wird jede Person, die
 a. als Mitglied einer auf dem Boden reformatorischen Glaubens- und
 Schriftverständnisses stehenden Kirche Wohnsitz im Kanton Zürich
@@ -283,9 +282,8 @@ beitrittswilligen Person ein Aufnahmegespräch. Sie holen beim Kirchenrat aufgru
 eine Bescheinigung ein und vollziehen nach deren Vorliegen die Aufnahme.
 2 Personen, die einer anderen kantonalen kirchlichen Körperschaft
 angehören, haben bei dieser vor der Aufnahme ihren Austritt zu erklären.
-3 Aufgenommene, die noch nicht getauft sind, empfangen als
-Zeichen ihrer Zugehörigkeit zur Gemeinde Jesu Christi in der Regel
-die Taufe.
+3 Aufgenommene, die noch nicht getauft sind, empfangen als Zeichen
+ihrer Zugehörigkeit zur Gemeinde Jesu Christi in der Regel die Taufe.
 
 Austritt, Nichtzugehörigkeit
 
@@ -323,8 +321,7 @@ Nachhaltigkeit verpflichtet.
 Art. 30 1 Kirchliche Handlungen und Dienste stehen im Rahmen Kirchliche
 Handlungen
 der Kirchenordnung allen Mitgliedern der Landeskirche offen.
-2 Der Kirchenrat erlässt Empfehlungen betreffend kirchliche
-Handlungen für Personen, die nicht Mitglieder der Landeskirche sind.
+2 Der Kirchenrat erlässt Empfehlungen betreffend kirchliche Handlungen für Personen, die nicht Mitglieder der Landeskirche sind.
 
 1. Abschnitt: Verkündigung und Gottesdienst
 A. Grundlagen
@@ -333,7 +330,7 @@ und Tat. Sie berührt das ganze Leben.
 2 Der Gottesdienst ist Mittelpunkt der Verkündigung. Er ist Quell
 des Lebens der Gemeinde und Zeugnis in der Welt.
 
-1. 10. 10 - 70
+1. 1. 15 - 87
 
 7
 
@@ -428,7 +425,7 @@ Art. 44 Taufe und Abendmahl sind die Sakramente der refor- Taufe und
 mierten Kirche. Sie sind Zeichen für den Bund Gottes mit den Men- Abendmahl
 schen in Jesus Christus und Bekenntnis des Glaubens.
 
-1. 10. 10 - 70
+1. 1. 15 - 87
 
 9
 
@@ -519,7 +516,7 @@ Gottesdienst statt.
 auf einen Sonntag fallen, Gottesdienst zu halten, wenn nicht am Tag
 davor oder danach ein Gottesdienst stattfindet.
 
-1. 10. 10 - 70
+1. 1. 15 - 87
 
 11
 
@@ -530,8 +527,8 @@ Evangelisch-reformierte Landeskirche – Kirchenordnung
 Weitere
 Gottesdienste
 
-Art. 54 1 Die Kirchenpflege kann im Einvernehmen mit dem
-Pfarramt regelmässig oder aus besonderem Anlass weitere Gottesdienste ansetzen.
+Art. 54 1 Die Kirchenpflege kann im Einvernehmen mit dem Pfarramt regelmässig oder aus besonderem Anlass weitere Gottesdienste
+ansetzen.
 2 Der Kirchenrat kann für die ganze Landeskirche ausserordentliche Gottesdienste ansetzen.
 
 Gemeinsame
@@ -614,7 +611,7 @@ führung von Gottesdiensten in besonderen Lebenslagen.
 2 Sie klären im Gespräch mit den Beteiligten die theologisch und
 liturgisch verantwortete Gestaltung solcher Gottesdienste.
 
-1. 10. 10 - 70
+1. 1. 15 - 87
 
 13
 
@@ -699,7 +696,7 @@ Botschaft und der christlichen Überlieferung Glauben zu wecken und
 zu vertiefen.
 3 Spiritualität ist Lebensgestaltung aus dem Glauben.
 
-1. 10. 10 - 70
+1. 1. 15 - 87
 
 15
 
@@ -787,7 +784,7 @@ Art. 81 1 Kirchgemeinden, Landeskirche und evangelische Bil- Grundsatz
 dungsorte fördern die Bildungsarbeit mit Erwachsenen.
 2 Die Kirchgemeinden nutzen Beratung, Aus- und Weiterbildung,
 Grundlagenarbeit und Kursmodelle der Gesamtkirchlichen Dienste.
-1. 10. 10 - 70
+1. 1. 15 - 87
 
 17
 
@@ -877,7 +874,7 @@ gionsgemeinschaften, kirchlichen Organisationen, sozialen und kulturellen Instit
 2 Sie koordinieren ihre Öffentlichkeitsarbeit untereinander und
 mit anderen kirchlichen Organisationen.
 
-1. 10. 10 - 70
+1. 1. 15 - 87
 
 19
 
@@ -968,7 +965,7 @@ gleichen Geheimhaltungspflicht.
 offenlegen. Dieser kann die Zustimmung erteilen, wenn überwiegende
 kirchliche, öffentliche oder private Interessen dies gebieten.
 
-1. 10. 10 - 70
+1. 1. 15 - 87
 
 21
 
@@ -1054,7 +1051,7 @@ oder der Dekan leitet die Feier.
 3 Die Pfarrerin oder der Pfarrer bestätigt das Ordinationsgelübde
 und hält anschliessend die Antrittspredigt.
 
-1. 10. 10 - 70
+1. 1. 15 - 87
 
 23
 
@@ -1086,7 +1083,8 @@ d. diakonische Aufgaben, soweit diese nicht von Sozialdiakoninnen
 und Sozialdiakonen wahrgenommen werden,
 e. Gestaltung von und Mitwirkung in religionspädagogischen Angeboten sowie Bildungsarbeit mit Erwachsenen,
 f. Vertretung von Anliegen der Landeskirche, des Schweizerischen
-Evangelischen Kirchenbundes und seiner Werke, der Missionswerke und der Ökumene,
+Evangelischen Kirchenbundes und seiner Werke, der Missionswerke
+und der Ökumene,
 g. Betreuung des Pfarrarchivs und der kirchlichen Register sowie
 Beurkundung von Taufen, Konfirmationen, Trauungen und Abdankungen,
 h. Weiterbildung im Blick auf die Selbst-, Sozial- und Fachkompetenz.
@@ -1150,7 +1148,7 @@ der Kirchenrat die Anstellung in einem Zusatzdienst, so wird die
 betreffende Pfarrstelle als Teilamt fortgeführt, sofern sie durch eine
 gewählte Pfarrerin oder einen gewählten Pfarrer besetzt ist.
 
-1. 10. 10 - 70
+1. 1. 15 - 87
 
 25
 
@@ -1222,8 +1220,7 @@ dem Gesetz über die politischen Rechte7.
 2 Die Kirchenpflege teilt der Pfarrerin oder dem Pfarrer mindestens sechs Monate vor Ablauf der Amtsdauer mit, ob sie eine Bestätigung oder Nichtbestätigung im Amt vorschlägt. Sie hört die Pfarrerin
 oder den Pfarrer vor ihrem Entscheid an.
 Art. 126 Bei aufgeteilten Pfarrstellen kommt eine Wahl oder c. Stellenteilung
-Bestätigungswahl zustande, wenn beide Vorgeschlagenen gewählt
-werden.
+Bestätigungswahl zustande, wenn beide Vorgeschlagenen gewählt werden.
 Art. 127 Der Kirchenrat stellt die Pfarrerinnen und Pfarrer in Pfarrstellen
 in Institutionen,
 Institutionen sowie die Stellvertreterinnen und Stellvertreter an.
@@ -1245,7 +1242,7 @@ Anstellung vom Kirchenrat zu erteilen. Der Kirchenrat regelt die Ausnahmen.
 2 Die Wählbarkeit setzt die Wahlfähigkeit und die zur Führung des
 Pfarramtes nötige persönliche Befähigung voraus.
 
-1. 10. 10 - 70
+1. 1. 15 - 87
 
 27
 
@@ -1339,7 +1336,7 @@ Art. 140 1 Der Kirchenrat gibt Empfehlungen für die Stellenpen- Stellenumfang
 sen im Bereich der Gemeindedienste heraus.
 2 Kirchgemeinden, die Beiträge aus dem Finanzausgleich beziehen,
 dürfen die empfohlenen Stellenpensen nicht überschreiten.
-1. 10. 10 - 70
+1. 1. 15 - 87
 
 29
 
@@ -1365,8 +1362,8 @@ Art. 142 1 Der Kirchenrat leitet die Gesamtkirchlichen Dienste.
 Er regelt deren Aufgaben, Organisation und Zuständigkeiten.
 2 Die Gesamtkirchlichen Dienste übernehmen Aufgaben, die sich
 der Landeskirche gesamthaft stellen.
-3 Sie erbringen Leistungen zugunsten der Kirchgemeinden und von
-regionalen Projekten und Aufgaben, insbesondere für kirchliche
+3 Sie erbringen Leistungen zugunsten der Kirchgemeinden und
+von regionalen Projekten und Aufgaben, insbesondere für kirchliche
 Behörden und Dienststellen, Pfarrerinnen und Pfarrer sowie Angestellte und Freiwillige. Sie stellen Beratungsangebote und Kursmodelle
 zur Verfügung, bieten Aus- und Weiterbildungen an und leisten Grundlagenarbeit.
 
@@ -1424,7 +1421,7 @@ Art. 150 1 Die Kirchenpflege, die Pfarrerinnen und Pfarrer sowie Grundsatz
 die Angestellten sind in gemeinsamer Verantwortung zum Aufbau der der Zuordnung
 Gemeinde gerufen.
 
-1. 10. 10 - 70
+1. 1. 15 - 87
 
 31
 
@@ -1514,7 +1511,7 @@ in der Kirchgemeindeversammlung vorsieht.
 2 Bei Erneuerungswahlen ist die stille Wahl ausgeschlossen.
 3 Die Bestimmungen des Gemeindegesetzes6 und des Gesetzes über
 die politischen Rechte7 über Gemeindewahlen finden subsidiär Anwendung.
-1. 10. 10 - 70
+1. 1. 15 - 87
 
 33
 
@@ -1610,7 +1607,7 @@ die politischen Rechte7 über Gemeindewahlen finden subsidiär Anwendung.
 Art. 168 Die Rechnungsprüfungskommission konstituiert sich mit Konstituierung
 Ausnahme der Präsidentin oder des Präsidenten selber.
 
-1. 10. 10 - 70
+1. 1. 15 - 87
 
 35
 
@@ -1675,7 +1672,7 @@ e. Wahlvorschlag für die Konventsleitung zuhanden der Kirchenpflege.
 Kirchenpflege, deren zuständigem Mitglied oder dem Pfarrkonvent
 Anträge unterbreiten.
 
-Art. 173 1 Die Kirchenpflege wählt auf Vorschlag des Gemeinde- b. Konventskonventes aus dessen Mitte die Konventsleitung auf eine bestimmte leitung
+Art. 173 1 Die Kirchenpflege wählt auf Vorschlag des Gemein- b. Konventsdekonventes aus dessen Mitte die Konventsleitung auf eine bestimmte leitung
 Dauer.
 2 Die Konventsleitung führt den Vorsitz im Gemeindekonvent und
 vertritt diesen gegenüber der Kirchenpflege.
@@ -1697,7 +1694,7 @@ den politischen Gemeinden und den Schulgemeinden.
 
 Schulgemeinden
 
-1. 10. 10 - 70
+1. 1. 15 - 87
 
 37
 
@@ -1727,8 +1724,8 @@ des Kirchenrates unterliegt.
 3 Die Kirchgemeinschaften decken ihre Ausgaben durch Beiträge
 der Landeskirche und freiwillige Zuwendungen.
 4 Im Übrigen sind auf die Kirchgemeinschaften die Bestimmungen
-über die Kirchgemeinden sinngemäss anwendbar. Der Kirchenrat
-kann Ausnahmen vorsehen.
+über die Kirchgemeinden sinngemäss anwendbar. Der Kirchenrat kann
+Ausnahmen vorsehen.
 
 Zusammenarbeit
 
@@ -1785,7 +1782,7 @@ Art. 185 1 Für die Organisation und Geschäftsführung der Be- Organisation
 zirkskirchenpflege gelten die Bestimmungen des Gemeindegesetzes6 und Geschäftsführung
 über die Gemeindebehörden sinngemäss.
 
-1. 10. 10 - 70
+1. 1. 15 - 87
 
 39
 
@@ -1856,8 +1853,7 @@ Art. 190 Dem Pfarrkapitel kommen namentlich zu:
 Aufgaben
 a. Stellungnahme zu kirchlichen Fragen auf Einladung des Kirchenrates oder der Bezirkskirchenpflege,
 b. Behandlung theologischer und gesellschaftlicher Fragen im Blick
-auf die pfarramtliche Arbeit und auf die Entwicklung neuer
-Lösungsansätze in der kirchlichen Praxis,
+auf die pfarramtliche Arbeit und auf die Entwicklung neuer Lösungsansätze in der kirchlichen Praxis,
 c. Antragstellung zu kirchlichen Anliegen, bezüglich des eigenen
 Bezirkes zuhanden der Bezirkskirchenpflege und des Diakonatskapitels, im Übrigen zuhanden des Kirchenrates.
 Art. 191 1 Die Dekanin oder der Dekan leitet das Pfarrkapitel Dekanin
@@ -1866,7 +1862,7 @@ und vertritt dieses nach aussen.
 2 Neu gewählte Dekaninnen und Dekane werden im Rahmen eines a. Stellung
 Gottesdienstes durch ein Mitglied des Kirchenrates im Amt eingesetzt.
 
-1. 10. 10 - 70
+1. 1. 15 - 87
 
 41
 
@@ -1956,7 +1952,7 @@ c. in Zusammenarbeit mit der zuständigen Bezirkskirchenpflege Vermittlung bei S
 d. Förderung der Zusammenarbeit zwischen den Mitgliedern des
 Diakonatskapitels,
 
-1. 10. 10 - 70
+1. 1. 15 - 87
 
 43
 
@@ -2046,7 +2042,7 @@ vom Statistischen Amt des Kantons Zürich zuletzt ermittelt worden
 ist. Den Kirchgemeinschaften steht unabhängig von der Mitgliederzahl
 je ein Sitz zu.
 
-1. 10. 10 - 70
+1. 1. 15 - 87
 
 45
 
@@ -2140,7 +2136,7 @@ der Kirchgemeinden an die Landeskirche in Steuerprozenten,
 e. die jährliche Kenntnisnahme des Finanzplanes der Landeskirche,
 f. die Prüfung und Genehmigung der Rechnungen der Landeskirche
 und ihrer Fonds.
-1. 10. 10 - 70
+1. 1. 15 - 87
 
 47
 
@@ -2224,7 +2220,7 @@ n. Aufsicht über die selbstständigen, aufgrund des Zivilgesetzbuches10
 zur Förderung von Aufgaben der Landeskirche geschaffenen kirchlichen Stiftungen,
 o. Stellungnahme zu Fragen theologischer und kirchlicher sowie ethischer und gesellschaftlicher Natur durch öffentliche Erklärungen,
 
-1. 10. 10 - 70
+1. 1. 15 - 87
 
 49
 
@@ -2308,7 +2304,7 @@ b. Rekursentscheide des Kirchenrates über erstinstanzliche Anordnungen der Bezi
 c. erstinstanzliche Anordnungen des Kirchenrates.
 2 Gegen Anordnungen und Rekursentscheide im Bereich des Personalrechtes ist der Rekurs an die Rekurskommission unzulässig.
 
-1. 10. 10 - 70
+1. 1. 15 - 87
 
 51
 
@@ -2401,7 +2397,7 @@ a. Beiträge der Kirchgemeinden,
 b. Kostenbeiträge des Kantons,
 c. weitere Mittel gemäss Finanzverordnung.
 
-1. 10. 10 - 70
+1. 1. 15 - 87
 
 Finanzierung
 
@@ -2495,7 +2491,7 @@ Pfarrhaus oder keine Pfarrwohnung bewohnen, Amtsräume zur Verfügung.
 die von Pfarrerinnen und Pfarrern zu leistende Entschädigung für die
 Nutzung von Pfarrhaus oder Pfarrwohnung fest.
 
-1. 10. 10 - 70
+1. 1. 15 - 87
 
 55
 
@@ -2581,9 +2577,13 @@ Vom Regierungsrat genehmigt am 25. November 2009.
 11 SR 311.0.
 12 Fassung gemäss B vom 5. Januar 2010 (OS 65, 516). In Kraft seit 1. September
 2010.
+13 Fassung gemäss B vom 26. November 2013 (OS 69, 598; ABl 2013-11-29). In
+Kraft seit 1. Januar 2015.
+14 Fassung gemäss B vom 25. März 2014 (OS 69, 600; ABl 2014-03-28). In Kraft
+seit 1. Januar 2015.
 2
 
-1. 10. 10 - 70
+1. 1. 15 - 87
 
 57
 
@@ -2714,7 +2714,7 @@ Volketswil
 Wangen-Brüttisellen
 
 Bezirk Pfäffikon
-Bauma
+Bauma-Sternenberg14
 Fehraltorf
 Hittnau
 Illnau-Effretikon
@@ -2724,7 +2724,6 @@ Lindau
 Pfäffikon
 Russikon
 
-Sternenberg
 Weisslingen
 Wila
 Wildberg
@@ -2735,11 +2734,10 @@ Dägerlen
 Dättlikon
 Dinhard
 Elgg
-Ellikon a. d. Th.
 Elsau
 Hettlingen
-
 Neftenbach
+
 Pfungen
 Rickenbach
 Schlatt
@@ -2747,8 +2745,8 @@ Seuzach
 Sitzberg
 Turbenthal
 Wiesendangen
-
 Winterthur Stadt
+
 Winterthur Mattenbach
 Oberwinterthur
 Winterthur Seen
@@ -2758,25 +2756,24 @@ Winterthur Wülflingen
 Zell
 
 Bezirk Andelfingen
-Altikon-Thalheim12
+Altikon-ThalheimEllikon12, 13
 Andelfingen
 Benken
 Berg a. I.
-Buch a. I.
 
+Buch a. I.
 Dorf
 Feuerthalen
 Flaach-Volken
 Henggart
-Laufen
 
+Laufen
 Marthalen
 Ossingen
 Rheinau-Ellikon
-Stammheim
 Trüllikon-Truttikon
 
-1. 10. 10 - 70
+1. 1. 15 - 87
 
 59
 
