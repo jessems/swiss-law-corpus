@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "322.0"
 title: "Loi d’introduction du Code de procédure pénale suisse"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/58375/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/58377/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11037"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ d’introduction du Code de procédure pénale suisse
 
 Etat au
 er
-1 janvier 2011
+1 janvier 2015
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu le code de procédure pénale suisse (code de procédure pénale, CPP), du 5
@@ -46,8 +46,8 @@ cantonal
 Art. 2 Les dispositions du code de procédure pénale suisse et de la présente
 loi régissent les procédures relevant du droit pénal cantonal.
 
-Immunité (art. 7
-al.2 CPP)
+Immunité (art. 7,
+al. 2 CPP)
 
 Art. 3 L'immunité des membres du Grand Conseil et du Conseil d'Etat est
 réglée dans les lois relatives à leur organisation et leur statut.
@@ -115,6 +115,73 @@ des
 
 fonctions
 
+CHAPITRE 2A4)
+Procureures et procureurs assistants
+Subordination
+
+Art. 6a5) Les procureures et procureurs assistants sont subordonnés au
+procureur général ou au procureur que ce dernier désigne.
+
+Champ
+d'intervention
+
+Art. 6b6) 1Les procureures et les procureurs assistants peuvent intervenir
+dans toutes les affaires dans lesquelles le prévenu est passible d'une peine
+privative de liberté de 4 mois au plus, d'une peine pécuniaire de 120 joursamende au plus, d'un travail d'intérêt général de 480 heures au plus, ou d'une
+amende.
+2
+
+S'il apparaît en cours de procédure que le prévenu encourt une peine
+supérieure, l'affaire est transmise au procureur général ou au procureur que ce
+dernier désigne.
+3
+
+Les preuves administrées demeurent acquises au dossier et les actes
+d'enquête accomplis gardent leur validité.
+Compétences
+
+Art. 6c7)
+
+1
+
+Les procureures et les procureurs assistants sont compétents pour:
+
+a) ouvrir une instruction (art. 309, al. 1 CPP);
+b) rendre une ordonnance de non-entrée en matière (art. 310 CPP);
+c) ordonner la suspension et la reprise de l'instruction (art. 314 et 315 CPP);
+d) ordonner le classement de la procédure (art. 319 CPP);
+e) rendre une ordonnance pénale (art. 352 CPP);
+f) engager l'accusation devant le tribunal compétent (art. 324 CPP);
+g) présenter des propositions écrites au tribunal ou comparaître en personne
+(art. 337 CPP);
+h) rendre les décisions judiciaires ultérieures indépendantes (art. 363 CPP);
+4)
+5)
+6)
+7)
+
+2
+
+er
+
+Introduit par L du 30 septembre 2014 (FO 2014 N° 42) avec effet au 1 janvier 2015
+er
+Introduit par L du 30 septembre 2014 (FO 2014 N° 42) avec effet au 1 janvier 2015
+er
+Introduit par L du 30 septembre 2014 (FO 2014 N° 42) avec effet au 1 janvier 2015
+er
+Introduit par L du 30 septembre 2014 (FO 2014 N° 42) avec effet au 1 janvier 2015
+
+322.0
+i) statuer en matière de défense d'office ou de conseil juridique gratuit (art.
+132 à 134 et 137 CPP) ainsi qu'en matière d'indemnisation du défenseur
+d'office ou du conseil juridique gratuit (art. 135 et 138 CPP).
+2
+
+Les procureures et les procureurs assistants peuvent ordonner tous actes
+d'instruction et toutes mesures de contrainte, à l'exception de ceux qui doivent
+être soumis au tribunal des mesures de contrainte.
+
 CHAPITRE 3
 Entraide judiciaire
 Entraide judiciaire
@@ -141,14 +208,15 @@ nationale (art. 43 à 53 CPP) ainsi qu'aux règles générales de procédure son
 applicables par analogie.
 Délégation
 
-Art. 8 Le ministère public peut déléguer l'exécution des demandes d'entraide
-judiciaire aux greffières ou aux greffiers rédacteurs ainsi qu'à la police.
+Art. 88) Le ministère public peut déléguer l'exécution des demandes
+d'entraide judiciaire aux greffières ou aux greffiers rédacteurs, aux procureures
+ou aux procureurs assistants ainsi qu'à la police.
 
 CHAPITRE 4
 Règles générales de procédure
 Langue de
-procédure (art. 67
-al.1 CPP)
+procédure (art. 67,
+al. 1 CPP)
 
 Art. 9 La procédure devant les autorités pénales est conduite en langue
 française.
@@ -162,43 +230,46 @@ pour édicter des règles sur l'admission des chroniqueurs judiciaires ainsi que
 sur leurs droits et leurs devoirs.
 
 Casier judiciaire
-(art. 84 al. 6 CPP)
-
-Art. 10a4) Le Conseil d'Etat désigne l'autorité compétente en matière de
-casier judiciaire et édicte les dispositions d'exécution nécessaires
-
+Art. 10a9) Le Conseil d'Etat désigne l'autorité compétente en
+(art. 84, al. 6 CPP) casier judiciaire et édicte les dispositions d'exécution nécessaires
 Notification par
 voie électronique
 (art. 86 CPP)
-
-Art. 11 Le Conseil d’Etat règle la notification par voie électronique.
-
-4)
-
-2
-
-er
-
-Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-
-322.0
 Publication
-officielle (art. 88
+officielle (art. 88,
 al.1 CPP)
 
+matière de
+
+Art. 11 Le Conseil d’Etat règle la notification par voie électronique.
 Art. 12 La notification par publication officielle a lieu dans la Feuille officielle
 de la République et Canton de Neuchâtel (ci-après: la Feuille officielle).
 
-Collaboration avec Art. 12a5) Sur requête motivée, les autorités judiciaires transmettent aux
+Collaboration avec Art. 12a10) Sur requête motivée, les autorités judiciaires transmettent aux
 les autorités
 autorités administratives chargées de la détention et de la probation copie de
 administratives
 
 tout ou partie des dossiers pénaux, nécessaires à l'accomplissement de leurs
 missions.
+8)
 
+er
+
+Teneur selon L du 30 septembre 2014 (FO 2014 N° 42) avec effet au 1 janvier 2015
+er
+Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+10)
+er
+Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+9)
+
+3
+
+322.0
 Consultation des Art. 13 1La consultation du dossier d'une procédure pénale définitivement
-dossiers en dehors terminée doit, si le dossier n'a pas encore été versé aux archives de l'Etat,
+dossiers en dehors
+terminée doit, si le dossier n'a pas encore été versé aux archives de l'Etat,
 de la procédure
 
 faire l'objet d'une demande écrite et motivée adressée au ministère public.
@@ -210,9 +281,11 @@ transparence des activités étatiques et de protection des données.
 CHAPITRE 5
 Parties et autres participants à la procédure
 Qualité de partie
-Art. 14 1L'autorité ou le pouvoir exécutif des collectivités publiques a qualité
-(art. 104 al.2 CPP) de partie, avec tous les droits rattachés à cette qualité, dans toute affaire où la
+(art. 104, al. 2
+CPP)
 
+Art. 14 1L'autorité ou le pouvoir exécutif des collectivités publiques a qualité
+de partie, avec tous les droits rattachés à cette qualité, dans toute affaire où la
 responsabilité de dite collectivité publique ou de ses agents est en cause.
 2
 
@@ -257,15 +330,6 @@ Conseil d'Etat.
 
 Ce tarif est établi par décret.
 
-5)
-
-er
-
-Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-
-3
-
-322.0
 Rémunération
 1. Informations
 complémentaires
@@ -283,6 +347,9 @@ les débours dont le remboursement est réclamé.
 L'autorité compétente informe le défenseur d'office ou le conseil juridique
 gratuit qu'à défaut d'obtenir ces renseignements, elle statuera au vu du dossier
 de la cause.
+4
+
+322.0
 2. Observations
 
 Art. 19 L'autorité compétente donne connaissance au bénéficiaire des
@@ -337,33 +404,37 @@ par voie d'exécution forcée.
 Le dispositif du jugement ou de la décision fixant les frais d'honoraires,
 dûment attestés, valent titre exécutoire en faveur de l'Etat, au sens de l'article
 80 de la loi fédérale sur la poursuite pour dettes et la faillite (LP), du 11 avril
-18896 ).
+188911 ).
 
-6)
-
-4
-
-RS 281.1
-
-322.0
 CHAPITRE 7
 Moyens de preuve
 Auditions par les
-Art. 25 Les greffiers rédacteurs des tribunaux et du ministère public peuvent
-collaborateurs (art. procéder à toute audition sur délégation de l'autorité pénale à laquelle ils sont
-142 al.1 CPP)
+Art. 2512) Les greffières et les greffiers rédacteurs ainsi que les procureures et
+collaborateurs (art. les procureurs assistants peuvent procéder à toute audition sur délégation de
+142, al. 1 CPP)
 
-rattachés.
+l'autorité pénale à laquelle ils sont rattachés.
 
 Auditions par la
-Art. 26 Les officiers et agents de la police judiciaire peuvent procéder à
 police judiciaire
-l'audition des prévenus et des personnes appelées à donner des
-(art. 142 al.2 CPP)
+(art. 142, al. 2
+CPP)
 
+Art. 26 Les officiers et agents de la police judiciaire peuvent procéder à
+l'audition des prévenus et des personnes appelées à donner des
 renseignements ainsi que, sur mandat du ministère public, à l'audition de
 témoins.
 
+11)
+12)
+
+RS 281.1
+er
+Teneur selon L du 30 septembre 2014 (FO 2014 N° 42) avec effet au 1 janvier 2015
+
+5
+
+322.0
 Mesures visant à
 protéger des
 personnes en
@@ -375,8 +446,8 @@ Art. 27 1La direction de la procédure peut en tout temps ordonner les
 mesures qui lui paraissent adéquates pour la protection d'une personne en
 dehors de la procédure.
 
-Experts (art. 183
-al.2 CPP)
+Experts (art. 183,
+al. 2 CPP)
 
 Art. 28 1La commission administrative des autorités judiciaires peut établir
 une liste d'experts officiels auxquels les autorités chargées de l'instruction et
@@ -395,16 +466,16 @@ Cette liste n'est pas exhaustive.
 CHAPITRE 8
 Mesures de contrainte
 Compétences
-Art. 29 1Lorsque la police est habilitée à ordonner ou à exécuter des mesures
 policières en
-de contrainte, seuls les officiers de la police judiciaire sont compétents pour
 matière de
-ordonner:
 mesures de
-contrainte (art. 198
-a) le lancement d'un avis de recherche (art. 210, al. 1, CPP);
-al. 2 CPP)
+contrainte (art.
+198, al. 2 CPP)
 
+Art. 29 1Lorsque la police est habilitée à ordonner ou à exécuter des mesures
+de contrainte, seuls les officiers de la police judiciaire sont compétents pour
+ordonner:
+a) le lancement d'un avis de recherche (art. 210, al. 1, CPP);
 b) la visite domiciliaire (art. 213, al. 2, CPP);
 c) l'examen corporel (art. 241, al. 3, CPP);
 d) la perquisition (art. 241, al. 3, CPP);
@@ -428,9 +499,6 @@ aux particuliers ayant apporté une contribution déterminante aux recherches.
 
 Elle en fixe le montant définitivement.
 
-5
-
-322.0
 3
 
 Elle ne peut toutefois octroyer une récompense supérieure à 15.000 francs
@@ -438,16 +506,19 @@ sans avoir obtenu au préalable l'autorisation de la commission administrative
 des autorités judiciaires.
 Procédure
 appliquée par la
-police (art. 219
-al.5 CPP)
+police (art. 219, al.
+5 CPP)
 
 Art. 31 Seuls les officiers de la police judiciaire sont compétents pour
 ordonner la prolongation de la garde au poste au-delà de trois heures.
 
 Mort suspecte (art. Art. 32 Les professionnels de la santé sont tenus d'annoncer immédiatement
-253 al.4 CPP)
+253, al. 4 CPP)
 les cas de morts suspectes à la police judiciaire ou au ministère public.
 
+6
+
+322.0
 CHAPITRE 9
 Procédure préliminaire
 Obligation de
@@ -463,10 +534,12 @@ Le titulaire de fonction publique procède par voie hiérarchique.
 
 Conduite de
 l’instruction (art.
-311 al.1 CPP)
+311, al. 1 CPP)
 
-Art. 34 1Hormis les mesures de contrainte, les procureurs peuvent confier
-tous actes d'instruction aux greffiers rédacteurs du ministère public.
+Art. 3413) 1Hormis les mesures de contrainte qui doivent être soumises au
+tribunal des mesures de contrainte, les procureurs peuvent confier tous actes
+d'instruction aux greffières ou aux greffiers rédacteurs du ministère public ou
+aux procureures ou procureurs assistants.
 2
 
 Ils doivent cependant accomplir eux-mêmes les actes essentiels de
@@ -475,16 +548,21 @@ l'instruction.
 CHAPITRE 10
 Voies de droit
 Qualité pour
-Art. 35 Le procureur général
 recourir du
-instance ont qualité pour:
 Ministère public
-(art. 381 al.2 CPP) a) former recours;
+(art. 381, al. 2
+CPP)
 
-et le procureur qui a procédé en première
-
+Art. 3514) Le procureur général et le procureur qui a procédé en première
+instance ont qualité pour:
+a) former recours;
 b) former des appels;
 c) déposer des demandes de révision.
+2
+
+Si la procédure de première instance a été menée par une procureure ou un
+procureur assistant, la qualité pour recourir appartient au procureur général ou
+au procureur que ce dernier désigne.
 
 CHAPITRE 11
 Frais
@@ -504,12 +582,9 @@ Publications
 officielles (art. 444
 CPP)
 
-6
-
 Art. 37 Chaque autorité pénale se charge des publications que son activité
 nécessite dans la Feuille officielle.
 
-322.0
 CHAPITRE 13
 Disposition finale
 Abrogation du droit Art. 38
@@ -517,21 +592,33 @@ en vigueur
 
 Les textes législatifs suivants sont abrogés:
 
-a) code de procédure pénale neuchâtelois (CPPN), du 19 avril 19457);
-b) loi portant adhésion au concordat sur l'entraide judiciaire et la coopération
-intercantonale en matière pénale, du 1er février 19948).
+a) code de procédure pénale neuchâtelois (CPPN), du 19 avril 194515);
+13)
+14)
 
-Entrée en vigueur: 1er janvier 20119).
+er
+
+Teneur par L du 30 septembre 2014 (FO 2014 N° 42) avec effet au 1 janvier 2015
+er
+Teneur par L du 30 septembre 2014 (FO 2014 N° 42) avec effet au 1 janvier 2015
+
+7
+
+322.0
+b) loi portant adhésion au concordat sur l'entraide judiciaire et la coopération
+intercantonale en matière pénale, du 1er février 199416).
+
+Entrée en vigueur: 1er janvier 201117).
 Loi promulguée par le Conseil d'Etat le 21 mai 2010.
 
-7)
-8)
-9)
+15)
 
 RLN II 3
 FO 1994 N° 12
+17)
 Chiffre III de la L portant adoption d'une nouvelle organisation judiciaire neuchâteloise et
 adaptation (première partie) de la législation cantonale à la réforme de la justice fédérale, du
 27 janvier 2010 (FO 2010 N° 5).
+16)
 
-7
+8
