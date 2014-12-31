@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "142.211.3"
 title: "Weisungen über die Kriterien zur individuellen Lohnbestimmung für Lehrende an kantonalen Schulen"
 lang: "de"
-version: "2012-05-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/142.211.3/versions/849/show_as_json"
+version: "2015-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/142.211.3/versions/884/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2650"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Weisungen<br>über die Kriterien zur individuellen Lohnbestimmung für Lehrende an kantonalen Schulen
 
-vom 26.05.2010 (Stand 01.05.2012)
+vom 26.05.2010 (Stand 01.01.2015)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 
@@ -49,12 +49,13 @@ beschliesst:
 
 ###### Art. 5 Laufbahnqualifikation
 
-<sup>1</sup> Im Rahmen des Laufbahnqualifikationsverfahrens wird die Qualität der Erfüllung des Berufsauftrages der Lehrenden[^4] bewertet.
+<sup>1</sup> Im Rahmen des Laufbahnqualifikationsverfahrens wird die Qualität der Erfüllung des Berufsauftrages der Lehrenden bewertet.
 
 <sup>2</sup> An Stelle des Mitarbeitendengesprächs wird in den folgenden Fällen eine Laufbahnqualifikation eingeleitet:
 
 - a) generell im ersten Jahr nach dem Anstellungsbeginn;
 - b) \* jeweils im zweiten Semester der 5., 10., 15. und 20. Laufbahnstufe;
+- b1) \* mindestens einmal zwischen der 21. und 40. Laufbahnstufe nach Absprache zwischen der oder dem Lehrenden und der Schulleitung;
 - c) falls im Rahmen des Mitarbeitendengesprächs die Leistungen nicht als gut beurteilt werden;
 - d) jederzeit auf Anordnung der Schulleitung oder auf Antrag der oder des Lehrenden.
 
@@ -67,7 +68,7 @@ beschliesst:
 - a) im Rahmen des Mitarbeitendengesprächs die Leistungen als gut beurteilt worden sind;
 - b) aufgrund des Ergebnisses des Laufbahnqualifikationsverfahrens eine Beförderung erfolgt ist.
 
-<sup>2</sup> Lohnmassnahmen nach Abs. 1 können ausgesetzt werden, wenn der Regierungsrat im Rahmen der Gesamtsumme, die für Lohnerhöhungen oder -kürzungen zur Verfügung steht[^5], keinen Anteil für individuelle Lohnmassnahmen vorsieht.
+<sup>2</sup> Lohnmassnahmen nach Abs. 1 können ausgesetzt werden, wenn der Regierungsrat im Rahmen der Gesamtsumme, die für Lohnerhöhungen oder -kürzungen zur Verfügung steht[^4], keinen Anteil für individuelle Lohnmassnahmen vorsieht.
 
 <sup>3</sup> Das Departement Bildung informiert den Regierungsrat jährlich über die individuellen Lohnmassnahmen, die Nichtbeförderungen und die zusätzlichen Anstiege.
 
@@ -103,7 +104,7 @@ beschliesst:
 
 ###### Art. 11 Eröffnung der Entscheide aus der Laufbahnqualifikation
 
-<sup>1</sup> Im Anschluss an das Beurteilungsgespräch eröffnet die beurteilende Person der oder dem Lehrenden mündlich den Antrag an die Schulleitung auf Beförderung oder Nichtbeförderung sowie allfällig beantragte Massnahmen. Die Beförderung setzt eine gute Leistung voraus.[^6]
+<sup>1</sup> Im Anschluss an das Beurteilungsgespräch eröffnet die beurteilende Person der oder dem Lehrenden mündlich den Antrag an die Schulleitung auf Beförderung oder Nichtbeförderung sowie allfällig beantragte Massnahmen. Die Beförderung setzt eine gute Leistung voraus.[^5]
 
 <sup>2</sup> Die Schulleitung entscheidet über die Beförderung oder Nichtbeförderung und eröffnet der oder dem Lehrenden schriftlich ihren Entscheid. Bei Nichtbeförderung werden die Gründe dargelegt. Weiter gibt die Schulleitung allfällig angeordnete Massnahmen bekannt.
 
@@ -111,7 +112,7 @@ beschliesst:
 
 <sup>1</sup> Lehrende, die mit Entscheiden nach Art. 11 nicht einverstanden sind, können bei der Schulleitung innert 14 Tagen schriftlich und unter Angabe der Gründe Einsprache erheben.
 
-<sup>2</sup> Kommt keine Einigung zustande, erlässt die Schulleitung eine anfechtbare Verfügung.[^7] Hinsichtlich der aufschiebenden Wirkung, der Kosten und der weiteren Verfahrensbestimmungen kommen das Personalgesetz[^8] und das Gesetz über die Verwaltungsrechtspflege[^9] zur Anwendung.
+<sup>2</sup> Kommt keine Einigung zustande, erlässt die Schulleitung eine anfechtbare Verfügung.[^6] Hinsichtlich der aufschiebenden Wirkung, der Kosten und der weiteren Verfahrensbestimmungen kommen das Personalgesetz[^7] und das Gesetz über die Verwaltungsrechtspflege[^8] zur Anwendung.
 
 ###### Art. 13 Folgen bei Ausbleiben von guten Leistungen oder Nichtbestehen der Laufbahnqualifikation
 
@@ -119,13 +120,13 @@ beschliesst:
 
 <sup>2</sup> Besteht eine Lehrende oder ein Lehrender das Laufbahnqualifikationsverfahren nicht, so ordnet die Schulleitung im nächsten Kalenderjahr eine Wiederholung der Laufbahnqualifikation an. Individuelle Lohnmassnahmen werden erst dann wieder gewährt, wenn das Laufbahnqualifikationsverfahren bestanden ist.
 
-<sup>3</sup> Bei wiederholter Nichtbeförderung oder bei deutlich ungenügenden Leistungen prüft die Schulleitung die Auflösung des Arbeitsverhältnisses. Vorbehalten bleiben weitere Massnahmen.[^10]
+<sup>3</sup> Bei wiederholter Nichtbeförderung oder bei deutlich ungenügenden Leistungen prüft die Schulleitung die Auflösung des Arbeitsverhältnisses. Vorbehalten bleiben weitere Massnahmen.[^9]
 
 # (3.) III. Besoldung
 
 ###### Art. 14 Laufbahnstufen und Besoldungshöhe
 
-<sup>1</sup> Der Arbeitgeber richtet den kantonalen Lehrenden der Kategorie A[^11] bei vollem Pensum jährlich die folgende Besoldung aus[^12]:
+<sup>1</sup> Der Arbeitgeber richtet den kantonalen Lehrenden der Kategorie A[^10] bei vollem Pensum jährlich die folgende Besoldung aus[^11]:
 
 | Laufbahnstufe | Besoldungshöhe |
 |---|---|
@@ -149,12 +150,32 @@ beschliesst:
 | 18 | 154 143 |
 | 19 | 154 939 |
 | 20 | 156 619 |
+| 21 \* | 157 205 |
+| 22 \* | 157 792 |
+| 23 \* | 158 378 |
+| 24 \* | 158 964 |
+| 25 \* | 159 550 |
+| 26 \* | 160 137 |
+| 27 \* | 160 723 |
+| 28 \* | 161 309 |
+| 29 \* | 161 895 |
+| 30 \* | 162 482 |
+| 31 \* | 163 068 |
+| 32 \* | 163 654 |
+| 33 \* | 164 240 |
+| 34 \* | 164 827 |
+| 35 \* | 165 413 |
+| 36 \* | 165 999 |
+| 37 \* | 166 585 |
+| 38 \* | 167 172 |
+| 39 \* | 167 758 |
+| 40 \* | 168 344 |
 
-<sup>2</sup> Für die Lehrenden der Kategorien B, C und D[^13] gelten die entsprechend tieferen Besoldungswerte.
+<sup>2</sup> Für die Lehrenden der Kategorien B, C und D[^12] gelten die entsprechend tieferen Besoldungswerte.
 
 <sup>3</sup> Lehrende, welche in der zweiten Hälfte des Kalenderjahres in eine kantonale Schule eintreten, können erstmals zu Beginn des übernächsten Kalenderjahres auf der nächst höheren Stufe besoldet werden.
 
-<sup>4</sup> Sofern der Regierungsrat im Rahmen des Budgets generelle Lohnmassnahmen für die kantonalen Angestellten beschliesst[^14], werden die Tabellenwerte von Abs. 1 entsprechend angepasst und im Amtsblatt veröffentlicht.
+<sup>4</sup> Sofern der Regierungsrat im Rahmen des Budgets generelle Lohnmassnahmen für die kantonalen Angestellten beschliesst[^13], werden die Tabellenwerte von Abs. 1 entsprechend angepasst und im Amtsblatt veröffentlicht.
 
 <sup>5</sup> Erbringen einzelne Lehrende aussergewöhnlich gute Leistungen, kann ihnen die Schulleitung einen zusätzlichen Anstieg in der Laufbahnstufe bewilligen.
 
@@ -168,7 +189,7 @@ beschliesst:
 
 ###### Art. 16
 
-<sup>1</sup> Abschnitt III tritt für alle am 1. August 2010 oder später eintretenden Lehrenden am 1. August 2010 in Kraft; für Lehrende mit bestehenden Arbeitsverträgen am 1. Januar 2011. Die bestehenden Löhne sind garantiert.[^15] Die bestehenden Arbeitsverträge werden beibehalten.
+<sup>1</sup> Abschnitt III tritt für alle am 1. August 2010 oder später eintretenden Lehrenden am 1. August 2010 in Kraft; für Lehrende mit bestehenden Arbeitsverträgen am 1. Januar 2011. Die bestehenden Löhne sind garantiert.[^14] Die bestehenden Arbeitsverträge werden beibehalten.
 
 <sup>2</sup> Die weiteren Bestimmungen treten am 1. Januar 2011 in Kraft.
 
@@ -186,6 +207,27 @@ Lf. Nr. / Abl. 1161
 | 26.05.2010 | 01.08.2010 | Erlass | Erstfassung | 1161 |
 | 20.03.2012 | 01.05.2012 | Art. 5 Abs. 2, b) | geändert | 1218 / 2012, S. 364 |
 | 20.03.2012 | 01.05.2012 | Art. 5 Abs. 3 | eingefügt | 1218 / 2012, S. 364 |
+| 09.12.2014 | 01.01.2015 | Art. 5 Abs. 2, b1) | eingefügt | 1277 / 2014, S. 1356 |
+| 09.12.2014 | 01.01.2015 | Art. 14 Abs. 1, Tabelle, "21" | eingefügt | 1277 / 2014, S. 1356 |
+| 09.12.2014 | 01.01.2015 | Art. 14 Abs. 1, Tabelle, "22" | eingefügt | 1277 / 2014, S. 1356 |
+| 09.12.2014 | 01.01.2015 | Art. 14 Abs. 1, Tabelle, "23" | eingefügt | 1277 / 2014, S. 1356 |
+| 09.12.2014 | 01.01.2015 | Art. 14 Abs. 1, Tabelle, "24" | eingefügt | 1277 / 2014, S. 1356 |
+| 09.12.2014 | 01.01.2015 | Art. 14 Abs. 1, Tabelle, "25" | eingefügt | 1277 / 2014, S. 1356 |
+| 09.12.2014 | 01.01.2015 | Art. 14 Abs. 1, Tabelle, "26" | eingefügt | 1277 / 2014, S. 1356 |
+| 09.12.2014 | 01.01.2015 | Art. 14 Abs. 1, Tabelle, "27" | eingefügt | 1277 / 2014, S. 1356 |
+| 09.12.2014 | 01.01.2015 | Art. 14 Abs. 1, Tabelle, "28" | eingefügt | 1277 / 2014, S. 1356 |
+| 09.12.2014 | 01.01.2015 | Art. 14 Abs. 1, Tabelle, "29" | eingefügt | 1277 / 2014, S. 1356 |
+| 09.12.2014 | 01.01.2015 | Art. 14 Abs. 1, Tabelle, "30" | eingefügt | 1277 / 2014, S. 1356 |
+| 09.12.2014 | 01.01.2015 | Art. 14 Abs. 1, Tabelle, "31" | eingefügt | 1277 / 2014, S. 1356 |
+| 09.12.2014 | 01.01.2015 | Art. 14 Abs. 1, Tabelle, "32" | eingefügt | 1277 / 2014, S. 1356 |
+| 09.12.2014 | 01.01.2015 | Art. 14 Abs. 1, Tabelle, "33" | eingefügt | 1277 / 2014, S. 1356 |
+| 09.12.2014 | 01.01.2015 | Art. 14 Abs. 1, Tabelle, "34" | eingefügt | 1277 / 2014, S. 1356 |
+| 09.12.2014 | 01.01.2015 | Art. 14 Abs. 1, Tabelle, "35" | eingefügt | 1277 / 2014, S. 1356 |
+| 09.12.2014 | 01.01.2015 | Art. 14 Abs. 1, Tabelle, "36" | eingefügt | 1277 / 2014, S. 1356 |
+| 09.12.2014 | 01.01.2015 | Art. 14 Abs. 1, Tabelle, "37" | eingefügt | 1277 / 2014, S. 1356 |
+| 09.12.2014 | 01.01.2015 | Art. 14 Abs. 1, Tabelle, "38" | eingefügt | 1277 / 2014, S. 1356 |
+| 09.12.2014 | 01.01.2015 | Art. 14 Abs. 1, Tabelle, "39" | eingefügt | 1277 / 2014, S. 1356 |
+| 09.12.2014 | 01.01.2015 | Art. 14 Abs. 1, Tabelle, "40" | eingefügt | 1277 / 2014, S. 1356 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -193,20 +235,40 @@ Lf. Nr. / Abl. 1161
 |---|---|---|---|---|
 | Erlass | 26.05.2010 | 01.08.2010 | Erstfassung | 1161 |
 | Art. 5 Abs. 2, b) | 20.03.2012 | 01.05.2012 | geändert | 1218 / 2012, S. 364 |
+| Art. 5 Abs. 2, b1) | 09.12.2014 | 01.01.2015 | eingefügt | 1277 / 2014, S. 1356 |
 | Art. 5 Abs. 3 | 20.03.2012 | 01.05.2012 | eingefügt | 1218 / 2012, S. 364 |
+| Art. 14 Abs. 1, Tabelle, "21" | 09.12.2014 | 01.01.2015 | eingefügt | 1277 / 2014, S. 1356 |
+| Art. 14 Abs. 1, Tabelle, "22" | 09.12.2014 | 01.01.2015 | eingefügt | 1277 / 2014, S. 1356 |
+| Art. 14 Abs. 1, Tabelle, "23" | 09.12.2014 | 01.01.2015 | eingefügt | 1277 / 2014, S. 1356 |
+| Art. 14 Abs. 1, Tabelle, "24" | 09.12.2014 | 01.01.2015 | eingefügt | 1277 / 2014, S. 1356 |
+| Art. 14 Abs. 1, Tabelle, "25" | 09.12.2014 | 01.01.2015 | eingefügt | 1277 / 2014, S. 1356 |
+| Art. 14 Abs. 1, Tabelle, "26" | 09.12.2014 | 01.01.2015 | eingefügt | 1277 / 2014, S. 1356 |
+| Art. 14 Abs. 1, Tabelle, "27" | 09.12.2014 | 01.01.2015 | eingefügt | 1277 / 2014, S. 1356 |
+| Art. 14 Abs. 1, Tabelle, "28" | 09.12.2014 | 01.01.2015 | eingefügt | 1277 / 2014, S. 1356 |
+| Art. 14 Abs. 1, Tabelle, "29" | 09.12.2014 | 01.01.2015 | eingefügt | 1277 / 2014, S. 1356 |
+| Art. 14 Abs. 1, Tabelle, "30" | 09.12.2014 | 01.01.2015 | eingefügt | 1277 / 2014, S. 1356 |
+| Art. 14 Abs. 1, Tabelle, "31" | 09.12.2014 | 01.01.2015 | eingefügt | 1277 / 2014, S. 1356 |
+| Art. 14 Abs. 1, Tabelle, "32" | 09.12.2014 | 01.01.2015 | eingefügt | 1277 / 2014, S. 1356 |
+| Art. 14 Abs. 1, Tabelle, "33" | 09.12.2014 | 01.01.2015 | eingefügt | 1277 / 2014, S. 1356 |
+| Art. 14 Abs. 1, Tabelle, "34" | 09.12.2014 | 01.01.2015 | eingefügt | 1277 / 2014, S. 1356 |
+| Art. 14 Abs. 1, Tabelle, "35" | 09.12.2014 | 01.01.2015 | eingefügt | 1277 / 2014, S. 1356 |
+| Art. 14 Abs. 1, Tabelle, "36" | 09.12.2014 | 01.01.2015 | eingefügt | 1277 / 2014, S. 1356 |
+| Art. 14 Abs. 1, Tabelle, "37" | 09.12.2014 | 01.01.2015 | eingefügt | 1277 / 2014, S. 1356 |
+| Art. 14 Abs. 1, Tabelle, "38" | 09.12.2014 | 01.01.2015 | eingefügt | 1277 / 2014, S. 1356 |
+| Art. 14 Abs. 1, Tabelle, "39" | 09.12.2014 | 01.01.2015 | eingefügt | 1277 / 2014, S. 1356 |
+| Art. 14 Abs. 1, Tabelle, "40" | 09.12.2014 | 01.01.2015 | eingefügt | 1277 / 2014, S. 1356 |
 
 [^1]: BVO (bGS 142.211)
 [^2]: Art. 1 Abs. 2 Anstellungsverordnung Volksschule (bGS 412.21)
 [^3]: Art. 55 Personalgesetz (PG; bGS 142.21), Art. 21 Personalverordnung (PGV; bGS 142.212)
-[^4]: Anhang 3 zur Personalverordnung (PGV; bGS 142.212)
-[^5]: Art. 35 Abs. 2 Personalgesetz (PG; bGS 142.21)
-[^6]: Art. 7 Abs. 1 BVO
-[^7]: Art. 70 Abs. 1 Personalgesetz (PG; bGS 142.21)
-[^8]: insb. Art. 70 Abs. 4 und 5 Personalgesetz (PG; bGS 142.21)
-[^9]: VRPG (bGS 143.1)
-[^10]: Art. 69 Personalgesetz (PG; bGS 142.21)
-[^11]: Art. 18 Abs. 2 BVO
-[^12]: Stand per 1. Januar 2014 (RRB vom 10. Dezember 2013; Abl. 2013, S. 1392)
-[^13]: Art. 18 Abs. 2 BVO
-[^14]: Art. 35 Abs. 3 Personalgesetz (PG; bGS 142.21)
-[^15]: Art. 24 Abs. 2 BVO
+[^4]: Art. 35 Abs. 2 Personalgesetz (PG; bGS 142.21)
+[^5]: Art. 7 Abs. 1 BVO
+[^6]: Art. 70 Abs. 1 Personalgesetz (PG; bGS 142.21)
+[^7]: insb. Art. 70 Abs. 4 und 5 Personalgesetz (PG; bGS 142.21)
+[^8]: VRPG (bGS 143.1)
+[^9]: Art. 69 Personalgesetz (PG; bGS 142.21)
+[^10]: Art. 18 Abs. 2 BVO
+[^11]: Stand per 1. Januar 2015 (RRB vom 9. Dezember 2014; Abl. 2014, S. 1355)
+[^12]: Art. 18 Abs. 2 BVO
+[^13]: Art. 35 Abs. 3 Personalgesetz (PG; bGS 142.21)
+[^14]: Art. 24 Abs. 2 BVO
