@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/191"
 title: "Regolamento di previdenza del 3 dicembre 2007 della Cassa di previdenza del Settore dei PF per i collaboratori del Settore dei PF (RP-PF 1)"
 short: "RP-PF 1"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/191/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-191-20130101-it-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/191/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-191-20150101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ per i collaboratori del Settore dei PF
 172.220.142.1
 
 (RP-PF 1)
-del 9 novembre 2007 (Stato 1° gennaio 2013)
+del 9 novembre 2007 (Stato 1° gennaio 2015)
 
 L’organo paritetico della Cassa di previdenza del Settore dei PF (OP PF),
 visto l’articolo 32c capoverso 3 della legge del 24 marzo 20001
@@ -76,7 +76,7 @@ FF 2008 5254
 
 172.220.142.1
 
-Personale federale
+Consiglio federale e Amministrazione federale
 
 2 Per ognuno di questi piani previdenziali la persona assicurata può inoltre scegliere
 
@@ -201,7 +201,7 @@ dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1�
 172.220.142.1
 Art. 12
 
-Personale federale
+Consiglio federale e Amministrazione federale
 
 Obbligo di informazione di PUBLICA, certificato personale
 
@@ -325,7 +325,7 @@ professione principale;
 172.220.142.1
 c.
 
-Personale federale
+Consiglio federale e Amministrazione federale
 
 invalide ai sensi della LAI nella misura di almeno il 70 per cento;
 
@@ -357,10 +357,7 @@ con la cessazione del rapporto di lavoro, sempreché a quel momento non sia
 maturato un diritto a prestazioni di vecchiaia o di invalidità;
 
 b.6 con il compimento del 65° anno di età, fatto salvo l’articolo 18b.
-c.
-
-…7
-
+c.7 …
 2 Per quanto concerne i rischi di decesso e di invalidità la persona interessata rimane
 
 assicurata presso PUBLICA per la durata di un mese dalla cessazione del rapporto di
@@ -466,7 +463,7 @@ dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1�
 
 172.220.142.1
 
-Personale federale
+Consiglio federale e Amministrazione federale
 
 determinante è stabilito forfetariamente in base allo stipendio medio del pertinente
 gruppo professionale.
@@ -571,20 +568,20 @@ di vecchiaia
 45–54
 55–70
 
-4,20
-5,35
-7,85
-10,35
+4,60
+5,85
+8,55
+11,25
 
-11,70
-14,90
-21,75
-28,70
+12,75
+16,25
+23,70
+31,25
 
-7,50
-9,55
-13,90
-18,35
+8,15
+10,40
+15,15
+20,00
 
 piano per i quadri 1 per le persone impiegate del livello di funzione 10–12:
 Graduazione delle età
@@ -604,20 +601,20 @@ di vecchiaia
 45–54
 55–70
 
-4,20
-5,35
-8,80
-11,25
+4,60
+5,85
+9,60
+12,25
 
-11,70
-14,90
-24,40
-31,30
+12,75
+16,25
+26,60
+34,10
 
-7,50
-9,55
-15,60
-20,05
+8,15
+10,40
+17,00
+21,85
 
 piano per i quadri 2 per le persone impiegate a partire dal livello di funzione 13:
 Graduazione delle età
@@ -634,17 +631,17 @@ di vecchiaia
 
 22–34
 
-5,15
+5,60
 
-14,30
+15,60
 
-9,15
+10,00
 
 9
 
 172.220.142.1
 
-Personale federale
+Consiglio federale e Amministrazione federale
 
 Graduazione delle età
 (classe di contributo)
@@ -662,17 +659,17 @@ di vecchiaia
 45–54
 55–70
 
-6,30
-9,75
-12,25
+6,85
+10,60
+13,35
 
-17,50
-27,10
-34,00.
+19,05
+29,50
+37,05.
 
-11,20
-17,35
-21,75
+12,20
+18,90
+23,70
 
 14
 
@@ -737,15 +734,13 @@ completa. La mutazione ha di volta in volta effetto dal primo giorno del mese su
 5 ...16
 
 14
-
 15
 16
 
 10
 
-Nuovo testo giusta il n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate
-dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012
-(RU 2012 2091).
+Nuovo testo giusta l’all. alla Dec. dell’OP PF del 25 nov. 2013, approvata dal Consiglio
+dei PF il 26 set. 2013 e dal CF l’8 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3407).
 Nuovo testo giusta il n. I della Dec. dell’OP PF del 24 mar. 2012, approvata dal CF il
 15 mar. 2013, in vigore dal 1° gen. 2013 (RU 2013 993).
 Abrogato dal n. I della Dec. dell’OP PF del 24 mar. 2012, approvata dal CF il 15 mar.
@@ -778,8 +773,8 @@ tutte le età.
 2 Il premio di rischio è pagato dalla persona assicurata e dal datore di lavoro. La
 
 quota della persona assicurata al premio di rischio ammonta, indipendentemente dal
-piano in cui è assicurata, all’1,1 per cento del guadagno assicurato. Il premio di
-rischio pagato dal datore di lavoro ammonta almeno all’1,1 per cento.17
+piano in cui è assicurata, allo 0,75 per cento del guadagno assicurato. Il premio di
+rischio pagato dal datore di lavoro ammonta almeno allo 0,75 per cento.17
 Art. 27
 
 Pagamento dei contributi di risparmio e del premio di rischio
@@ -798,8 +793,6 @@ lavoro figurano nella tabella dell’allegato 2.
 razione.
 4 Esso termina:
 
-17
-
 a.
 
 con il decesso della persona assicurata;
@@ -812,23 +805,24 @@ c.
 
 con la cessazione del rapporto di lavoro;
 
-Nuovo testo giusta il n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate
-dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012
-(RU 2012 2091).
-
-11
-
-172.220.142.1
 d.
-
-Personale federale
 
 tuttavia, al più tardi al compimento del 65° anno di età della persona assicurata per il premio di rischio e del 70° anno di età per i contributi di risparmio
 (art. 24 e art. 25);
 
 5 È fatto salvo l’articolo 28.
 
+17
+
+giusta l’all. alla Dec. dell’OP PF del 25 nov. 2013, approvata dal Consiglio dei PF il 26
+set. 2013 e dal CF l’8 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3407).
+
+11
+
+172.220.142.1
 Art. 28
+
+Consiglio federale e Amministrazione federale
 
 Obbligo di pagare i contributi e i premi in caso di entrata o uscita
 nel corso del mese, di congedo non pagato, di mantenimento della
@@ -872,6 +866,11 @@ previdenza in caso di riduzione dello stipendio annuo determinante
 
 mantiene la previdenza di cui all’articolo 18c, deve pagare oltre ai propri contributi
 di risparmio e al premio di rischio anche i contributi di risparmio e il premio di
+rischio del datore di lavoro per il mantenimento della previdenza al livello del precedente guadagno assicurato (art. 24 e 26).
+2 Un’eventuale partecipazione finanziaria del datore di lavoro al mantenimento della
+
+previdenza avviene ai sensi delle disposizioni del diritto del lavoro.
+
 18
 
 19
@@ -893,13 +892,9 @@ Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lu
 Cassa di previdenza del Settore dei PF per i collaboratori
 del Settore dei PF. R di previdenza
 
-172.220.142.1
-
-rischio del datore di lavoro per il mantenimento della previdenza al livello del precedente guadagno assicurato (art. 24 e 26).
-2 Un’eventuale partecipazione finanziaria del datore di lavoro al mantenimento della
-
-previdenza avviene ai sensi delle disposizioni del diritto del lavoro.
 Art. 30
+
+172.220.142.1
 
 Prestazioni di uscita apportate
 
@@ -934,7 +929,11 @@ l’invalidità sono rimborsati (art. 57 cpv. 3).
 5 Se sono stati effettuati prelievi anticipati per la promozione della proprietà d’abita-
 
 zioni, i riscatti possono essere effettuati soltanto dopo il rimborso di tali prelievi
-anticipati. Se l’importo anticipato non può essere rimborsato conformemente all’arti21
+anticipati. Se l’importo anticipato non può essere rimborsato conformemente all’articolo 93 capoverso 2 lettera a, i riscatti possono essere effettuati nella misura in cui,
+unitamente ai prelievi anticipati, non superino le prestazioni massime ai sensi del
+presente regolamento.
+
+21
 
 22
 
@@ -958,13 +957,9 @@ l’ultimo per. entra in vigore il 1° gen. 2013 (RU 2012 2091).
 13
 
 172.220.142.1
-
-Personale federale
-
-colo 93 capoverso 2 lettera a, i riscatti possono essere effettuati nella misura in cui,
-unitamente ai prelievi anticipati, non superino le prestazioni massime ai sensi del
-presente regolamento.
 Art. 32a25
+
+Consiglio federale e Amministrazione federale
 
 Riscatto mediante conferimento unico fino al compimento
 del 65° anno di età
@@ -1016,8 +1011,12 @@ Riscatto mediante pagamenti rateali
 menti rateali mensili.
 2 Fatto salvo il capoverso 6, la durata dei pagamenti rateali può protrarsi al massimo
 
-fino al compimento del 60º anno di età della persona assicurata. Se la persona assicurata effettua un conferimento unico o desidera un aumento delle rate, la decorrenza dei pagamenti rateali viene rispettivamente ridotta. Non è possibile effettuare più
-pagamenti rateali al contempo.
+fino al compimento del 60º anno di età della persona assicurata. Se la persona assicurata effettua un conferimento unico o desidera un aumento delle rate, la decorrenza dei pagamenti rateali viene rispettivamente ridotta. Non è possibile effettuare
+più pagamenti rateali al contempo.
+3 Le rate sono composte:
+
+a.
+
 25
 
 26
@@ -1026,6 +1025,8 @@ pagamenti rateali al contempo.
 
 14
 
+dall’ammortamento della somma di riscatto pari ad almeno 250 franchi al
+mese;
 Introdotto dal n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate dal
 Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012
 (RU 2012 2091).
@@ -1040,13 +1041,6 @@ Cassa di previdenza del Settore dei PF per i collaboratori
 del Settore dei PF. R di previdenza
 
 172.220.142.1
-
-3 Le rate sono composte:
-
-a.
-
-dall’ammortamento della somma di riscatto pari ad almeno 250 franchi al
-mese;
 
 b.
 
@@ -1120,7 +1114,7 @@ a PUBLICA dopo il pensionamento della persona assicurata, esso viene rimborsato.
 
 172.220.142.1
 
-Personale federale
+Consiglio federale e Amministrazione federale
 
 Capitolo 5: Misure di risanamento
 Art. 34
@@ -1269,7 +1263,7 @@ Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° ge
 
 172.220.142.1
 
-Personale federale
+Consiglio federale e Amministrazione federale
 
 c.30 il debito residuo ancora mancante dopo l’interruzione del pagamento rateale
 conformemente all’articolo 32c capoverso 6 lettere a–c.
@@ -1398,7 +1392,7 @@ dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1�
 
 172.220.142.1
 
-Personale federale
+Consiglio federale e Amministrazione federale
 
 conto del PC (art. 25). Se la comunicazione del prelievo di capitale è effettuata meno
 di tre mesi prima del pensionamento, i costi amministrativi sono fatturati alla persona assicurata conformemente al regolamento delle spese. La liquidazione in capitale
@@ -1539,7 +1533,7 @@ stesso gruppo di beneficiari.
 172.220.142.1
 Art. 44
 
-Personale federale
+Consiglio federale e Amministrazione federale
 
 Diritto alla rendita per coniugi
 
@@ -1687,7 +1681,7 @@ età: a due terzi della rendita di invalidità assicurata;
 
 172.220.142.1
 
-Personale federale
+Consiglio federale e Amministrazione federale
 
 b.
 
@@ -1824,7 +1818,7 @@ dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1�
 
 172.220.142.1
 
-Personale federale
+Consiglio federale e Amministrazione federale
 
 Sezione 3: Prestazioni di invalidità
 Art. 51
@@ -1962,7 +1956,7 @@ Nuovo testo giusta il n. I della Dec. dell’OP PF del 24 mar. 2012, approvata d
 
 172.220.142.1
 
-Personale federale
+Consiglio federale e Amministrazione federale
 
 questo caso il guadagno assicurato al momento in cui è subentrata l’incapacità al
 lavoro che ha portato all’invalidità. Eventuali compensazioni del rincaro fino alla
@@ -2098,7 +2092,7 @@ della rendita di invalidità.
 
 172.220.142.1
 
-Personale federale
+Consiglio federale e Amministrazione federale
 
 Capitolo 7: Rendita transitoria, invalidità professionale e piano sociale
 Sezione 1: Rendita transitoria
@@ -2241,7 +2235,7 @@ per figli complementare alla rendita per invalidità professionale per ogni figl
 
 172.220.142.1
 
-Personale federale
+Consiglio federale e Amministrazione federale
 
 avrebbe diritto a una rendita per orfani nel caso del loro decesso (art. 47). Il diritto a
 una rendita per figli nasce simultaneamente al diritto alla rendita di invalidità professionale. Esso si estingue con la soppressione della rendita di invalidità professionale
@@ -2365,7 +2359,7 @@ della nascita del diritto.
 
 172.220.142.1
 
-Personale federale
+Consiglio federale e Amministrazione federale
 
 2 Se le condizioni della prestazione mutano dopo la prima assegnazione della stessa,
 
@@ -2507,7 +2501,7 @@ dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1�
 172.220.142.1
 f.
 
-Personale federale
+Consiglio federale e Amministrazione federale
 
 le prestazioni di assicurazioni private ai cui costi il datore di lavoro ha contribuito almeno per metà;
 
@@ -2633,7 +2627,7 @@ invita a fornirle le indicazioni necessarie al trasferimento della prestazione d
 
 172.220.142.1
 
-Personale federale
+Consiglio federale e Amministrazione federale
 
 3 PUBLICA informa gli assicurati che non concludono un nuovo rapporto di lavoro
 
@@ -2742,14 +2736,8 @@ trasferimento della prestazione di uscita di cui al capoverso 1 lettera a solo s
 ammesse nell’assicurazione secondo il regolamento dell’istituto di previdenza del
 nuovo datore di lavoro e se mantengono la previdenza ai sensi dell’articolo 33b
 LPP.54
-Art. 85
 
-Calcolo
-
-1 La prestazione di uscita è calcolata in base all’articolo 15 LFLP (diritti nel primato
-
-dei contributi) e corrisponde all’importo dell’avere di vecchiaia ai sensi dell’articolo 36 esistente al momento della cessazione del rapporto di lavoro più un eventuale avere proveniente dal conto del PC (art. 25). In ogni caso è dato almeno diritto
-alla prestazione di uscita secondo l’articolo 17 LFLP o all’avere di vecchiaia secon52
+52
 
 53
 
@@ -2768,16 +2756,39 @@ dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1�
 39
 
 172.220.142.1
+Art. 84a55
 
-Personale federale
+Consiglio federale e Amministrazione federale
 
-do l’articolo 15 LPP, qualora quest’ultimo superi la prestazione di uscita secondo
+Diritto in caso di riduzione dello stipendio annuo determinante dopo
+il compimento del 60° anno di età
+
+Se per motivi diversi dall’invalidità il suo stipendio annuo determinante si riduce
+dopo il compimento del 60° anno di età, la persona assicurata può optare, oltre alle
+possibilità di cui all’articolo 84, tra:
+a.
+
+il mantenimento presso PUBLICA dell’avere di vecchiaia risparmiato fino a
+quel momento;
+
+b.
+
+il mantenimento della previdenza secondo le condizioni dell’articolo 18c.
+
+Art. 85
+
+Calcolo
+
+1 La prestazione di uscita è calcolata in base all’articolo 15 LFLP (diritti nel primato
+
+dei contributi) e corrisponde all’importo dell’avere di vecchiaia ai sensi dell’articolo 36 esistente al momento della cessazione del rapporto di lavoro più un eventuale avere proveniente dal conto del PC (art. 25). In ogni caso è dato almeno diritto
+alla prestazione di uscita secondo l’articolo 17 LFLP o all’avere di vecchiaia secondo l’articolo 15 LPP, qualora quest’ultimo superi la prestazione di uscita secondo
 l’articolo 17 LFLP.
 2 Fatto salvo il capoverso 5, deduzione fatta dei prelievi anticipati per la proprietà
 
 d’abitazioni, del ricavo della realizzazione di pegni su averi di previdenza e dei
 pagamenti in seguito a divorzio, l’importo minimo ai sensi dell’articolo 17 LFLP si
-compone della somma:55
+compone della somma:56
 a.
 
 delle prestazioni di uscita portate con sé e dei riscatti effettuati dalla persona
@@ -2796,45 +2807,17 @@ con interesse.
 
 2bis Se la persona assicurata non ha ancora saldato una parte della somma di riscatto,
 la somma di riscatto mancante viene dedotta dalla prestazione di uscita di cui al
-capoverso 1.56
-3 Il tasso di interesse per la rimunerazione secondo il capoverso 2 è retto dalla LFLP.
-Per la durata di una copertura insufficiente esso può essere ridotto al tasso con cui
-viene rimunerato l’avere di vecchiaia.57
-4 Non sono computati (art. 17 cpv. 2 lett. f LFLP) i contributi eventualmente prele-
+capoverso 1.57
 
-vati per colmare la copertura insufficiente (art. 34).58
-5 Per i contributi di risparmio che la persona assicurata ha pagato in caso di congedo
-
-non pagato di cui all’articolo 18a o di mantenimento della previdenza per la vecchiaia di cui all’articolo 18c, non viene calcolato un supplemento del 4 per cento per
-anno di età a contare dal 20° anno di età ai sensi del capoverso 2 lettera b (art. 17
-cpv. 6 LFLP).59
-Art. 86
-
-Rettifica delle prestazioni di uscita
-
-Se PUBLICA ha fornito una prestazione di uscita troppo bassa, l’interesse sugli
-arretrati è retto dall’articolo 7 LFLP (allegato 1).
 55
-
 56
 
 57
 
-58
-
-59
-
 40
 
-Nuovo testo giusta il n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate
-dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012
-(RU 2012 2091).
-Introdotto dal n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate dal
-Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012
-(RU 2012 2091).
-Nuovo testo giusta il n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate
-dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012
-(RU 2012 2091).
+Introdotto dall’all. alla Dec. dell’OP PF del 25 nov. 2013, approvata dal Consiglio dei PF
+il 26 set. 2013 e dal CF l’8 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3407).
 Nuovo testo giusta il n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate
 dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012
 (RU 2012 2091).
@@ -2845,9 +2828,27 @@ Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lu
 Cassa di previdenza del Settore dei PF per i collaboratori
 del Settore dei PF. R di previdenza
 
-Art. 87
-
 172.220.142.1
+
+3 Il tasso di interesse per la rimunerazione secondo il capoverso 2 è retto dalla LFLP.
+Per la durata di una copertura insufficiente esso può essere ridotto al tasso con cui
+viene rimunerato l’avere di vecchiaia.58
+4 Non sono computati (art. 17 cpv. 2 lett. f LFLP) i contributi eventualmente prele-
+
+vati per colmare la copertura insufficiente (art. 34).59
+5 Per i contributi di risparmio che la persona assicurata ha pagato in caso di congedo
+
+non pagato di cui all’articolo 18a o di mantenimento della previdenza per la
+vecchiaia di cui all’articolo 18c, non viene calcolato un supplemento del 4 per cento
+per anno di età a contare dal 20° anno di età ai sensi del capoverso 2 lettera b (art. 17
+cpv. 6 LFLP).60
+Art. 86
+
+Rettifica delle prestazioni di uscita
+
+Se PUBLICA ha fornito una prestazione di uscita troppo bassa, l’interesse sugli
+arretrati è retto dall’articolo 7 LFLP (allegato 1).
+Art. 87
 
 Partecipazione del datore di lavoro al riscatto
 
@@ -2865,6 +2866,13 @@ Informazioni in caso di libero passaggio
 
 In caso di libero passaggio la persona assicurata e il nuovo istituto di previdenza o di
 libero passaggio o la fondazione dell’istituto collettore ricevono le seguenti informazioni da PUBLICA:
+
+58
+
+59
+
+60
+
 a.
 
 l’entità dell’avere di vecchiaia secondo l’articolo 36;
@@ -2882,6 +2890,22 @@ d.
 
 l’entità dei prelievi anticipati per la promozione della proprietà d’abitazioni
 secondo gli articoli 91 segg.;
+
+Nuovo testo giusta il n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate
+dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012
+(RU 2012 2091).
+Nuovo testo giusta il n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate
+dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012
+(RU 2012 2091).
+Introdotto dal n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate dal
+Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012
+(RU 2012 2091).
+
+41
+
+172.220.142.1
+
+Consiglio federale e Amministrazione federale
 
 e.
 
@@ -2920,13 +2944,6 @@ avere trasferito la prestazione di uscita a un nuovo istituto di previdenza o a 
 istituto di libero passaggio, tale prestazione di uscita le deve essere restituita con
 interesse nella misura in cui è necessaria al pagamento delle prestazioni ai superstiti
 o delle prestazioni di invalidità.
-
-41
-
-172.220.142.1
-
-Personale federale
-
 2 Se la prestazione di uscita è stata pagata a una persona invalida o ai suoi superstiti,
 
 l’entità delle prestazioni ai superstiti o delle prestazioni di invalidità è calcolata in
@@ -2953,6 +2970,14 @@ Prelievo anticipato
 1 Le richieste di prelievo anticipato per il finanziamento della proprietà d’abitazioni
 
 ad uso proprio sono trattate nell’ordine della loro ricezione.
+
+42
+
+Cassa di previdenza del Settore dei PF per i collaboratori
+del Settore dei PF. R di previdenza
+
+172.220.142.1
+
 2 L’importo minimo del prelievo anticipato ammonta a 20 000 franchi. Tale importo
 
 minimo non si applica all’acquisto di quote di partecipazione a cooperative di
@@ -2960,18 +2985,13 @@ costruzione e di partecipazioni analoghe.
 3 Il prelievo anticipato può essere fatto valere ogni cinque anni fino al compimento
 
 del 62° anno di età. Se prima dell’ammissione a PUBLICA la persona assicurata ha
-effettuato un prelievo anticipato presso un altro istituto di previdenza, gli anni trascorsi da quel momento devono essere presi in considerazione.60
+effettuato un prelievo anticipato presso un altro istituto di previdenza, gli anni trascorsi da quel momento devono essere presi in considerazione.61
 4 La persona assicurata può effettuare fino al 50° anno di età un prelievo anticipato
 
 pari all’entità della prestazione di uscita.
 5 La persona assicurata che ha superato l’età di 50 anni può effettuare al massimo un
 
 prelievo anticipato pari al maggiore di entrambi gli importi seguenti:
-
-60
-
-42
-
 a.
 
 l’importo della prestazione di uscita attestata al compimento del 50° anno di
@@ -2984,15 +3004,6 @@ b.
 la metà della differenza tra la prestazione di uscita al momento del prelievo
 anticipato e la prestazione di libero passaggio già destinata a quel momento
 alla proprietà d’abitazioni.
-
-Nuovo testo giusta il n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate
-dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012
-(RU 2012 2091).
-
-Cassa di previdenza del Settore dei PF per i collaboratori
-del Settore dei PF. R di previdenza
-
-172.220.142.1
 
 6 Nel caso delle persone assicurate coniugate il prelievo anticipato presuppone il
 
@@ -3025,7 +3036,24 @@ previdenza.
 
 2 L’importo prelevato anticipatamente può essere rimborsato fino:
 
-a.61 al compimento del 62° anno di età;
+a.62 al compimento del 62° anno di età;
+61
+
+62
+
+Nuovo testo giusta il n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate
+dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012
+(RU 2012 2091).
+Nuovo testo giusta il n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate
+dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012
+(RU 2012 2091).
+
+43
+
+172.220.142.1
+
+Consiglio federale e Amministrazione federale
+
 b.
 
 al verificarsi di un altro caso di previdenza; oppure
@@ -3051,9 +3079,6 @@ essere prelevato anticipatamente.
 3 Il consenso scritto del creditore pignoratizio è necessario, sempre che sia interessa-
 
 ta la somma costituita in pegno, per:
-
-61
-
 a.
 
 il pagamento in contanti della prestazione di uscita;
@@ -3066,16 +3091,6 @@ c.
 
 il trasferimento, in seguito a divorzio, di una parte della prestazione di uscita
 all’istituto di previdenza del coniuge della persona assicurata.
-
-Nuovo testo giusta il n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate
-dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012
-(RU 2012 2091).
-
-43
-
-172.220.142.1
-
-Personale federale
 
 4 Se
 
@@ -3110,6 +3125,13 @@ cui la persona assicurata ha fatto valere la sua pretesa.
 menti corrispondenti e d’intesa con la persona assicurata, direttamente al venditore,
 al costruttore, al mutuante o agli aventi diritto ai sensi dell’articolo 1 capoverso 1
 lettera b OPPA.
+44
+
+Cassa di previdenza del Settore dei PF per i collaboratori
+del Settore dei PF. R di previdenza
+
+172.220.142.1
+
 3 Il capoverso 2 si applica per analogia al pagamento in seguito alla realizzazione del
 
 pegno costituito sulla prestazione di previdenza.
@@ -3132,13 +3154,6 @@ nella medesima proporzione.
 delle prestazioni in caso di decesso e di invalidità, PUBLICA informa la persona
 assicurata in merito alle possibilità di concludere un’assicurazione di rischio presso
 un’assicurazione privata.
-
-44
-
-Cassa di previdenza del Settore dei PF per i collaboratori
-del Settore dei PF. R di previdenza
-
-172.220.142.1
 
 Capitolo 11: Divorzio
 Art. 98
@@ -3167,6 +3182,12 @@ essere computata nelle pretese fondate sul divorzio che garantiscono la previden
 la persona assicurata ha il diritto di riscattarla nuovamente nella misura della prestazione di uscita trasferita, se non è sopraggiunto un caso di previdenza. È fatto salvo
 l’articolo 57 capoverso 3.
 
+45
+
+172.220.142.1
+
+Consiglio federale e Amministrazione federale
+
 Capitolo 12: Contenzioso
 Art. 100
 1 Il giudizio delle controversie tra PUBLICA, i datori di lavoro e gli aventi diritto
@@ -3178,12 +3199,6 @@ presso la quale la persona assicurata era impiegata.
 3 Le decisioni dei tribunali cantonali possono essere impugnate con ricorso al Tribu-
 
 nale federale (art. 86 cpv. 1 lett. d LTF).
-
-45
-
-172.220.142.1
-
-Personale federale
 
 Capitolo 13: Disposizioni finali
 Sezione 1: Disposizioni transitorie
@@ -3213,24 +3228,35 @@ Prestazioni assicurative secondo il diritto previgente
 
 1 Tutte le rendite, i supplementi fissi, le rendite transitorie e le rendite AI di sostitu-
 
-zione, fondati sul diritto previgente, sono trasferiti per lo stesso importo.62
+zione, fondati sul diritto previgente, sono trasferiti per lo stesso importo.63
 2 La riduzione delle rendite di vecchiaia consecutive all’ottenimento di una rendita
 
 transitoria secondo il diritto previgente è retta dal diritto previgente (allegato 7).
 3 Le rendite assegnate in seguito alla cessazione amministrativa ai sensi dell’arti-
 
 colo 32 degli Statuti della CFA e dell’articolo 43 degli Statuti della CPC sono convertite in rendite di vecchiaia di uguale entità al raggiungimento dell’età ordinaria
-dell’AVS.63
-4 Il presente regolamento si applica alle rendite fondate sul diritto previgente e
-
-trasferite ai sensi del capoverso 1 per quanto concerne:
-
-62
-
+dell’AVS.64
 63
+
+64
 
 46
 
+Nuovo testo giusta il n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate
+dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012
+(RU 2012 2091).
+Nuovo testo giusta il n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate
+dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012
+(RU 2012 2091).
+
+Cassa di previdenza del Settore dei PF per i collaboratori
+del Settore dei PF. R di previdenza
+
+172.220.142.1
+
+4 Il presente regolamento si applica alle rendite fondate sul diritto previgente e
+
+trasferite ai sensi del capoverso 1 per quanto concerne:
 a.
 
 l’adeguamento delle rendite all’evoluzione dei prezzi (art. 75);
@@ -3255,24 +3281,11 @@ il calcolo del sovraindennizzo (art. 77):
 1. in caso di decesso del beneficiario della rendita,
 2. al raggiungimento dell’età ordinaria AVS da parte del beneficiario della
 rendita, oppure
-Nuovo testo giusta il n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate
-dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012
-(RU 2012 2091).
-Nuovo testo giusta il n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate
-dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012
-(RU 2012 2091).
-
-Cassa di previdenza del Settore dei PF per i collaboratori
-del Settore dei PF. R di previdenza
-
-3.
+3. in caso di nuovo calcolo del diritto alle prestazioni da parte dell’assicurazione militare, dell’assicurazione contro gli infortuni o di un’altra
+assicurazione sociale.65
 
 Art. 103
 
-172.220.142.1
-
-in caso di nuovo calcolo del diritto alle prestazioni da parte dell’assicurazione militare, dell’assicurazione contro gli infortuni o di un’altra
-assicurazione sociale.64
 Supplemento fisso, rendita transitoria e rendita AI di sostituzione
 secondo il diritto previgente
 
@@ -3304,29 +3317,8 @@ in base alle constatazioni del servizio medico.
 persona che percepisce una rendita di invalidità insorta prima del 1° giugno 2003 ha
 diritto a una rendita AI di sostituzione ai sensi del presente regolamento, corrispondente al grado di invalidità professionale ancora esistente. Ciò si applica anche
 quando la persona non aveva alcun diritto a un supplemento fisso e il diritto a una
-rendita AI è stato ridotto per la prima volta con effetto a contare dall’entrata in
-vigore del presente regolamento.65
-3 Se il grado di invalidità professionale è ridotto in seguito a una decisione dell’AI o
-
-del MedicalService, con effetto a contare dall’entrata in vigore del presente regolamento, l’entità della rendita AI di sostituzione fondata sul diritto previgente è ridotta
-in maniera corrispondente alla riduzione del grado di invalidità professionale.66
-4 Il diritto alla rendita AI di sostituzione fondato sul diritto previgente si estingue
-
-quando il beneficiario della rendita decede, ma al più tardi quando raggiunge l’età
-ordinaria AVS.
-
-64
-
 65
 
-66
-
-Nuovo testo giusta il n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate
-dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012
-(RU 2012 2091).
-Nuovo testo giusta il n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate
-dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012
-(RU 2012 2091).
 Nuovo testo giusta il n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate
 dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012
 (RU 2012 2091).
@@ -3334,9 +3326,20 @@ dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1�
 47
 
 172.220.142.1
-Art. 104
 
-Personale federale
+Consiglio federale e Amministrazione federale
+
+rendita AI è stato ridotto per la prima volta con effetto a contare dall’entrata in
+vigore del presente regolamento.66
+3 Se il grado di invalidità professionale è ridotto in seguito a una decisione dell’AI o
+
+del MedicalService, con effetto a contare dall’entrata in vigore del presente regolamento, l’entità della rendita AI di sostituzione fondata sul diritto previgente è ridotta
+in maniera corrispondente alla riduzione del grado di invalidità professionale.67
+4 Il diritto alla rendita AI di sostituzione fondato sul diritto previgente si estingue
+
+quando il beneficiario della rendita decede, ma al più tardi quando raggiunge l’età
+ordinaria AVS.
+Art. 104
 
 Trasferimento di rendite di invalidità
 
@@ -3353,67 +3356,68 @@ vigore del presente regolamento sono trasferite a rendite di invalidità di pari
 e 56) del diritto alla rendita nel caso delle rendite di invalidità e di invalidità professionale ai sensi dei capoversi 1 e 2. Esso si applica parimenti all’inizio (art. 62 e 52)
 e al calcolo (art. 63 e 57) del diritto alle prestazioni in seguito all’aumento del grado
 di invalidità o di invalidità professionale, sempreché tale aumento abbia effetto dopo
-l’entrata in vigore del presente regolamento.67
+l’entrata in vigore del presente regolamento.68
 4 Per le rendite di invalidità o di invalidità professionale ai sensi dei capoversi 1 e 2
 
 si applica il presente regolamento all’estinzione del diritto alla rendita (art. 62 cpv. 6
-e 52a).68
+e 52a).69
 5 Se il diritto a una rendita di invalidità o di invalidità professionale ai sensi dei
 
 capoversi 1 e 2 è ridotto in seguito a una decisione dell’AI o del MedicalService con
 effetto a contare dall’entrata in vigore del presente regolamento, l’entità della rendita
 è ridotta in maniera corrispondente alla riduzione del diritto alla rendita. L’entità
 della rendita di invalidità insorta prima del 1° giugno 2003 rimane immutata se, con
-effetto a contare dall’entrata in vigore del presente regolamento, l’AI assegna per la
-prima volta una rendita o viene modificato per la prima volta il diritto alla rendita.69
-Art. 10570
 
-Reinserimento di beneficiari di rendite di invalidità trasferite
+66
 
-Se una persona beneficiaria di una rendita di invalidità insorta prima del 1° giugno
-2003 o di una rendita di invalidità professionale di PUBLICA o di una rendita di
-invalidità di PUBLICA (art. 104 cpv. 1 o 2) insorta prima del 1° luglio 2008 è reinserita con effetto a partire dall’entrata in vigore del presente regolamento, una
-prestazione di uscita secondo l’articolo 46 OCPC 1 o l’articolo 27 capoverso 3
-OCPC 2 viene calcolata per il giorno precedente l’entrata in vigore del presente
-regolamento. Per il calcolo della prestazione di uscita (art. 54 cpv. 3) questo importo
-è preso in considerazione nell’avere di vecchiaia accumulato dall’entrata in vigore
-del presente regolamento secondo l’articolo 54 capoverso 2.
 67
 
 68
-69
 
-70
+69
 
 48
 
 Nuovo testo giusta il n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate
 dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012
 (RU 2012 2091).
+Nuovo testo giusta il n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate
+dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012
+(RU 2012 2091).
+Nuovo testo giusta il n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate
+dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012
+(RU 2012 2091).
 Nuovo testo giusta il n. I della Dec. dell’OP PF del 24 mar. 2012, approvata dal CF il
 15 mar. 2013, in vigore dal 1° gen. 2013 (RU 2013 993).
-Nuovo testo giusta il n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate
-dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012
-(RU 2012 2091).
-Nuovo testo giusta il n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate
-dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012
-(RU 2012 2091).
 
 Cassa di previdenza del Settore dei PF per i collaboratori
 del Settore dei PF. R di previdenza
 
-Art. 106
-
 172.220.142.1
 
-Riassunzione di beneficiari di rendite di invalidità trasferite71
+effetto a contare dall’entrata in vigore del presente regolamento, l’AI assegna per la
+prima volta una rendita o viene modificato per la prima volta il diritto alla rendita.70
+Art. 10571
+
+Reinserimento di beneficiari di rendite di invalidità trasferite
+
+Se una persona beneficiaria di una rendita di invalidità insorta prima del 1° giugno
+2003 o di una rendita di invalidità professionale di PUBLICA o di una rendita di
+invalidità di PUBLICA (art. 104 cpv. 1 o 2) insorta prima del 1° luglio 2008 è reinserita con effetto a partire dall’entrata in vigore del presente regolamento, una prestazione di uscita secondo l’articolo 46 OCPC 1 o l’articolo 27 capoverso 3 OCPC 2
+viene calcolata per il giorno precedente l’entrata in vigore del presente regolamento.
+Per il calcolo della prestazione di uscita (art. 54 cpv. 3) questo importo è preso in
+considerazione nell’avere di vecchiaia accumulato dall’entrata in vigore del presente
+regolamento secondo l’articolo 54 capoverso 2.
+Art. 106
+
+Riassunzione di beneficiari di rendite di invalidità trasferite72
 
 1 Se è riassunta nel Settore dei PF (Consiglio dei PF, PFZ, PFL, IPS, FNP, LPMR,
 
 IFADPA) e adempie le condizioni dell’assicurazione presso PUBLICA, la persona
 beneficiaria di una rendita di vecchiaia secondo il diritto in vigore fino al 30 giugno
 2008 è nuovamente assicurata presso PUBLICA. In questo caso il suo diritto alla
-rendita cessa in misura pari al guadagno assicurato.72
+rendita cessa in misura pari al guadagno assicurato.73
 2 Il capitale di copertura ancora disponibile al momento della riassunzione è accredi-
 
 tato come prestazione di entrata conformemente ai principi attuariali.
@@ -3430,6 +3434,33 @@ Garanzia secondo l’articolo 25 della legge su PUBLICA
 
 regolamentari di risparmio del datore di lavoro e della persona impiegata siano stati
 versati per intero e corrispondentemente al grado di occupazione il giorno precedente l’entrata in vigore del presente regolamento.
+70
+
+71
+
+72
+
+73
+
+Nuovo testo giusta il n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate
+dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012
+(RU 2012 2091).
+Nuovo testo giusta il n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate
+dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012
+(RU 2012 2091).
+Nuovo testo giusta il n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate
+dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012
+(RU 2012 2091).
+Nuovo testo giusta il n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate
+dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012
+(RU 2012 2091).
+
+49
+
+172.220.142.1
+
+Consiglio federale e Amministrazione federale
+
 2 Il diritto alla garanzia non è preso in considerazione e decade nel calcolo dell’avere
 
 di vecchiaia ai sensi dell’articolo 106 capoverso 3.
@@ -3449,24 +3480,7 @@ una riduzione attuariale del diritto alla garanzia.
 cui al capoverso 4 e di restituzione o di nuovo riscatto integrali prima del pensionamento, il diritto iniziale alla garanzia è ripristinato. Nel caso contrario è effettuata
 una riduzione attuariale del diritto originale alla garanzia in misura pari alla mancata
 restituzione o al mancato nuovo riscatto.
-
-71
-
-72
-
-Nuovo testo giusta il n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate
-dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012
-(RU 2012 2091).
-Nuovo testo giusta il n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate
-dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012
-(RU 2012 2091).
-
-49
-
-172.220.142.1
-Art. 107a73
-
-Personale federale
+Art. 107a74
 
 Disposizioni transitorie relative alle modifiche del 31 marzo 2011
 e del 10 maggio 2011
@@ -3481,6 +3495,37 @@ fiche del 31 marzo 2011 e del 10 maggio 2011 è retta per analogia dall’artico
 capoverso 4 lettera b, se la persona che beneficia di una rendita di vecchiaia insorta
 tra il 1° luglio 2008 e l’entrata in vigore della presente modifica decede prima del
 raggiungimento dell’età AVS.
+Art. 107b75
+
+Disposizioni transitorie della modifica del 25 novembre 2013
+
+1 La riduzione a vita a partire dal raggiungimento dell’età AVS delle rendite di
+
+vecchiaia insorte tra il 1° luglio 2012 e l’entrata in vigore delle modifiche del
+25 novembre 2013, dovuta all’ottenimento di una rendita transitoria, è retta per
+analogia dall’articolo 102 capoverso 2.
+2 La riduzione delle rendite per superstiti insorte dopo l’entrata in vigore delle modi-
+
+fiche del 25 novembre 2013 è retta per analogia dall’articolo 102 capoverso 4 lettera b, se la persona che beneficia di una rendita di vecchiaia insorta tra il 1° luglio
+2012 e l’entrata in vigore della presente modifica decede prima del raggiungimento
+dell’età AVS.
+
+74
+
+75
+
+50
+
+Introdotto dal n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate dal
+Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012
+(RU 2012 2091).
+Introdotto dall’all. alla Dec. dell’OP PF del 25 nov. 2013, approvata dal Consiglio dei PF
+il 26 set. 2013 e dal CF l’8 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3407).
+
+Cassa di previdenza del Settore dei PF per i collaboratori
+del Settore dei PF. R di previdenza
+
+172.220.142.1
 
 Sezione 2: Entrata in vigore
 Art. 108
@@ -3493,20 +3538,13 @@ tratto di affiliazione. La loro validità è subordinata al consenso della parte
 al contratto di affiliazione e dell’organo paritetico nonché all’approvazione del
 Consiglio federale.
 
-73
-
-50
-
-Introdotto dal n. I delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate dal
-Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012
-(RU 2012 2091).
-
-Cassa di previdenza del Settore dei PF per i collaboratori
-del Settore dei PF. R di previdenza
+51
 
 172.220.142.1
 
-Allegato 174
+Consiglio federale e Amministrazione federale
+
+Allegato 176
 (art. 8)
 
 Interessi
@@ -3596,38 +3634,39 @@ di uscita
 
 Nel 2013 l’interesse minimo LPP ammonta a: da definire.
 
-74
+76
+
+52
 
 Nuovo testo giusta il n. II della Dec. dell’OP PF del 24 mar. 2012, approvata dal CF il
 15 mar. 2013, in vigore dal 1° gen. 2013 (RU 2013 993).
 
-51
+Cassa di previdenza del Settore dei PF per i collaboratori
+del Settore dei PF. R di previdenza
 
 172.220.142.1
 
-Personale federale
-
-Allegato 1a75
+Allegato 1a77
 (art. 32c cpv. 3 lett. c)
 
 Premio di rischio
 Il premio di rischio per l’ammortamento del debito in caso di invalidità o decesso è
-del 3 % (stato 2012).
+del 2 per cento (stato 2015).
 
-75
-
-52
+77
 
 Introdotto dal n. II cpv. 3 delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate dal
-Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° gen. 2013
-(RU 2012 2091).
+Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011 (RU 2012 2091). Nuovo testo
+giusta l’all. alla Dec. dell’OP PF del 25 nov. 2013, approvata dal Consiglio dei PF il 26
+set. 2013 e dal CF l’8 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3407).
+
+53
 
 172.220.142.1
 
-Cassa di previdenza del Settore dei PF per i collaboratori
-del Settore dei PF. R di previdenza
+Consiglio federale e Amministrazione federale
 
-Allegato 276
+Allegato 278
 (art. 27 cpv. 2)
 
 Quota della persona assicurata al contributo di risparmio
@@ -3649,6 +3688,48 @@ della persona
 impiegata ( %)
 impiegata ( %)
 
+22–34
+
+4,60
+
+0,75
+
+5,35
+
+8,15
+
+35–44
+
+5,85
+
+0,75
+
+6,60
+
+10,40
+
+45–54
+
+8,55
+
+0,75
+
+9,30
+
+15,15
+
+55–70
+
+11,25
+
+0,75
+
+12,00
+
+20,00
+
+b.
+
 Contributo di
 più il premio
 risparmio (art. 24) di rischio
@@ -3656,50 +3737,6 @@ del datore
 del datore di
 di lavoro ( %)
 lavoro ( %)
-
-22–34
-
-4,20
-
-1,10
-
-5,30
-
-7,50
-
-35–44
-
-5,35
-
-1,10
-
-6,45
-
-9,55
-
-45–54
-
-7,85
-
-1,10
-
-8,95
-
-13,90
-
-55–70
-
-10,35
-
-1,10
-
-11,45
-
-18,35
-
-b.
-
-(almeno 1,1 %)
 
 piano per i quadri 1 per le persone impiegate del livello di funzione 10–12:
 
@@ -3717,6 +3754,51 @@ Premio di rischio Totale
 della persona
 impiegata ( %)
 
+22–34
+
+4,60
+
+0,75
+
+5,35
+
+8,15
+
+35–44
+
+5,85
+
+0,75
+
+6,60
+
+10,40
+
+45–54
+
+9,60
+
+0,75
+
+10,35
+
+17,00
+
+55–70
+
+12,25
+
+0,75
+
+13,00
+
+21,85
+
+c.
+
+(almeno
+0,75 %)
+
 Contributo di
 più il premio
 risparmio (art. 24) di rischio
@@ -3725,49 +3807,8 @@ del datore di
 di lavoro ( %)
 lavoro ( %)
 
-22–34
-
-4,20
-
-1,10
-
-5,30
-
-7,50
-
-35–44
-
-5,35
-
-1,10
-
-6,45
-
-9,55
-
-45–54
-
-8,80
-
-1,10
-
-9,90
-
-15,60
-
-55–70
-
-11,25
-
-1,10
-
-12,35
-
-20,05
-
-c.
-
-(almeno 1,1 %)
+(almeno
+0,75 %)
 
 piano per i quadri 2 per le persone impiegate a partire dal livello di funzione 13:
 
@@ -3795,61 +3836,62 @@ lavoro ( %)
 
 22–34
 
-5,15
+5,60
 
-1,10
+0,75
 
-6,25
+6,35
 
-9,15
+10,00
 
 35–44
 
-6,30
+6,85
 
-1,10
+0,75
 
-7,40
+7,60
 
-11,20
+12,20
 
 45–54
 
-9,75
+10,60
 
-1,10
+0,75
 
-10,85
+11,35
 
-17,35
+18,90
 
 55–70
 
-12,25
-
-1,10
-
 13,35
 
-21,75
+0,75
 
-76
+14,10
 
-(almeno 1,1 %)
+23,70
 
-Nuovo testo giusta il n. II cpv. 2 delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug.
-2012 (RU 2012 2091).
+78
 
-53
+54
+
+(almeno
+0,75 %)
+
+Nuovo testo giusta l’all. alla Dec. dell’OP PF del 25 nov. 2013, approvata dal Consiglio
+dei PF il 26 set. 2013 e dal CF l’8 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3407).
 
 172.220.142.1
 
-Personale federale
+Cassa di previdenza del Settore dei PF per i collaboratori del Settore dei PF. R di previdenza
 
-Allegato 377
+Allegato 379
 (art. 32)
 
-Riscatto
+Tabella relativa al riscatto
 Standard (nessun
 PC)
 
@@ -3873,43 +3915,19 @@ Quadri _2 (PC 2)
 
 Età
 
-AV max.
-(in % GA)
+Età
 
 Età
 
-AV max.
-(in % GA)
+Età
 
 Età
 
-AV max.
-(in % GA)
+Età
 
 Età
 
-AV max.
-(in % GA)
-
 Età
-
-AV max.
-(in % GA)
-
-Età
-
-AV max.
-(in % GA)
-
-Età
-
-AV max.
-(in % GA)
-
-Età
-
-AV max.
-(in % GA)
 
 Età
 
@@ -3937,72 +3955,31 @@ AV max.
 40
 41
 42
+79
 
-11.70 %
-23.40 %
-35.10 %
-46.80 %
-58.50 %
-70.20 %
-81.90 %
-93.60 %
-105.30 %
-117.00 %
-128.70 %
-140.40 %
-152.10 %
-167.00 %
-181.90 %
-196.80 %
-211.70 %
-226.60 %
-241.50 %
-256.40 %
-271.30 %
+55
 
-22
-23
-24
-25
-26
-27
-28
-29
-30
-31
-32
-33
-34
-35
-36
-37
-38
-39
-40
-41
-42
-
-12.70 %
-25.40 %
-38.10 %
-50.80 %
-63.50 %
-76.20 %
-88.90 %
-101.60 %
-114.30 %
-127.00 %
-139.70 %
-152.40 %
-165.10 %
-181.00 %
-196.90 %
-212.80 %
-228.70 %
-244.60 %
-260.50 %
-276.40 %
-292.30 %
+12,75%
+25,50%
+38,25%
+51,00%
+63,75%
+76,50%
+89,25%
+102,00%
+114,75%
+127,50%
+140,25%
+153,00%
+165,75%
+182,00%
+198,25%
+214,50%
+230,75%
+247,00%
+263,25%
+279,50%
+295,75%
 
 22
 23
@@ -4026,27 +4003,30 @@ AV max.
 41
 42
 
-13.70 %
-27.40 %
-41.10 %
-54.80 %
-68.50 %
-82.20 %
-95.90 %
-109.60 %
-123.30 %
-137.00 %
-150.70 %
-164.40 %
-178.10 %
-195.00 %
-211.90 %
-228.80 %
-245.70 %
-262.60 %
-279.50 %
-296.40 %
-313.30 %
+AV max.
+(in % GA)
+
+13,75%
+27,50%
+41,25%
+55,00%
+68,75%
+82,50%
+96,25%
+110,00%
+123,75%
+137,50%
+151,25%
+165,00%
+178,75%
+196,00%
+213,25%
+230,50%
+247,75%
+265,00%
+282,25%
+299,50%
+316,75%
 
 22
 23
@@ -4070,27 +4050,30 @@ AV max.
 41
 42
 
-11.70 %
-23.40 %
-35.10 %
-46.80 %
-58.50 %
-70.20 %
-81.90 %
-93.60 %
-105.30 %
-117.00 %
-128.70 %
-140.40 %
-152.10 %
-167.00 %
-181.90 %
-196.80 %
-211.70 %
-226.60 %
-241.50 %
-256.40 %
-271.30 %
+AV max.
+(in % GA)
+
+14,75%
+29,50%
+44,25%
+59,00%
+73,75%
+88,50%
+103,25%
+118,00%
+132,75%
+147,50%
+162,25%
+177,00%
+191,75%
+210,00%
+228,25%
+246,50%
+264,75%
+283,00%
+301,25%
+319,50%
+337,75%
 
 22
 23
@@ -4114,27 +4097,30 @@ AV max.
 41
 42
 
-12.70 %
-25.40 %
-38.10 %
-50.80 %
-63.50 %
-76.20 %
-88.90 %
-101.60 %
-114.30 %
-127.00 %
-139.70 %
-152.40 %
-165.10 %
-181.00 %
-196.90 %
-212.80 %
-228.70 %
-244.60 %
-260.50 %
-276.40 %
-292.30 %
+AV max.
+(in % GA)
+
+12,75%
+25,50%
+38,25%
+51,00%
+63,75%
+76,50%
+89,25%
+102,00%
+114,75%
+127,50%
+140,25%
+153,00%
+165,75%
+182,00%
+198,25%
+214,50%
+230,75%
+247,00%
+263,25%
+279,50%
+295,75%
 
 22
 23
@@ -4158,27 +4144,30 @@ AV max.
 41
 42
 
-13.70 %
-27.40 %
-41.10 %
-54.80 %
-68.50 %
-82.20 %
-95.90 %
-109.60 %
-123.30 %
-137.00 %
-150.70 %
-164.40 %
-178.10 %
-195.00 %
-211.90 %
-228.80 %
-245.70 %
-262.60 %
-279.50 %
-296.40 %
-313.30 %
+AV max.
+(in % GA)
+
+13,75%
+27,50%
+41,25%
+55,00%
+68,75%
+82,50%
+96,25%
+110,00%
+123,75%
+137,50%
+151,25%
+165,00%
+178,75%
+196,00%
+213,25%
+230,50%
+247,75%
+265,00%
+282,25%
+299,50%
+316,75%
 
 22
 23
@@ -4202,27 +4191,30 @@ AV max.
 41
 42
 
-14.30 %
-28.60 %
-42.90 %
-57.20 %
-71.50 %
-85.80 %
-100.10 %
-114.40 %
-128.70 %
-143.00 %
-157.30 %
-171.60 %
-185.90 %
-203.40 %
-220.90 %
-238.40 %
-255.90 %
-273.40 %
-290.90 %
-308.40 %
-325.90 %
+AV max.
+(in % GA)
+
+14,75%
+29,50%
+44,25%
+59,00%
+73,75%
+88,50%
+103,25%
+118,00%
+132,75%
+147,50%
+162,25%
+177,00%
+191,75%
+210,00%
+228,25%
+246,50%
+264,75%
+283,00%
+301,25%
+319,50%
+337,75%
 
 22
 23
@@ -4246,27 +4238,30 @@ AV max.
 41
 42
 
-15.30 %
-30.60 %
-45.90 %
-61.20 %
-76.50 %
-91.80 %
-107.10 %
-122.40 %
-137.70 %
-153.00 %
-168.30 %
-183.60 %
-198.90 %
-217.40 %
-235.90 %
-254.40 %
-272.90 %
-291.40 %
-309.90 %
-328.40 %
-346.90 %
+AV max.
+(in % GA)
+
+15,60%
+31,20%
+46,80%
+62,40%
+78,00%
+93,60%
+109,20%
+124,80%
+140,40%
+156,00%
+171,60%
+187,20%
+202,80%
+221,85%
+240,90%
+259,95%
+279,00%
+298,05%
+317,10%
+336,15%
+355,20%
 
 22
 23
@@ -4290,38 +4285,84 @@ AV max.
 41
 42
 
-16.30 %
-32.60 %
-48.90 %
-65.20 %
-81.50 %
-97.80 %
-114.10 %
-130.40 %
-146.70 %
-163.00 %
-179.30 %
-195.60 %
-211.90 %
-231.40 %
-250.90 %
-270.40 %
-289.90 %
-309.40 %
-328.90 %
-348.40 %
-367.90 %
+AV max.
+(in % GA)
 
-77
+16,60%
+33,20%
+49,80%
+66,40%
+83,00%
+99,60%
+116,20%
+132,80%
+149,40%
+166,00%
+182,60%
+199,20%
+215,80%
+235,85%
+255,90%
+275,95%
+296,00%
+316,05%
+336,10%
+356,15%
+376,20%
 
-54
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
 
-Nuovo testo giusta il n. II cpv. 2 delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011,
-in vigore dal 1° lug. 2012 (RU 2012 2091).
+Nuovo testo giusta giusta l’all. alla Dec. dell’OP PF del 25 nov. 2013, approvata dal Consiglio dei PF il 26 set. 2013 e dal CF l’8 ott. 2014, in vigore
+dal 1° gen. 2015 (RU 2014 3407).
+
+AV max.
+(in % GA)
+
+17,60%
+35,20%
+52,80%
+70,40%
+88,00%
+105,60%
+123,20%
+140,80%
+158,40%
+176,00%
+193,60%
+211,20%
+228,80%
+249,85%
+270,90%
+291,95%
+313,00%
+334,05%
+355,10%
+376,15%
+397,20%
 
 172.220.142.1
 
-Cassa di previdenza del Settore dei PF. Reg. di previdenza
+Consiglio federale e Amministrazione federale
 
 Standard (nessun
 PC)
@@ -4346,96 +4387,405 @@ Quadri _2 (PC 2)
 
 Età
 
-AV max.
-(in % GA)
+Età
+
+Età
+
+Età
+
+Età
+
+Età
+
+Età
+
+Età
 
 Età
 
 AV max.
 (in % GA)
 
-Età
+43 312,00%
+44 328,25%
+45 351,95%
+46 375,65%
+47 399,35%
+48 423,05%
+49 446,75%
+50 470,45%
+51 494,15%
+52 517,85%
+53 551,91%
+54 586,65%
+55 629,63%
+56 673,47%
+57 718,19%
+58 763,80%
+59 810,33%
+60 857,79%
+61 906,19%
+62 955,57%
+63 1005,93%
+64 1057,30%
+65 1109,69%
+
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+61
+62
+63
+64
+65
 
 AV max.
 (in % GA)
 
-Età
+334,00%
+351,25%
+376,95%
+402,65%
+428,35%
+454,05%
+479,75%
+505,45%
+531,15%
+556,85%
+593,69%
+631,26%
+677,14%
+723,93%
+771,66%
+820,34%
+870,00%
+920,65%
+972,31%
+1025,01%
+1078,76%
+1133,58%
+1189,50%
+
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+61
+62
+63
+64
+65
 
 AV max.
 (in % GA)
 
-Età
+356,00%
+374,25%
+401,95%
+429,65%
+457,35%
+485,05%
+512,75%
+540,45%
+568,15%
+595,85%
+635,47%
+675,88%
+724,64%
+774,39%
+825,12%
+876,88%
+929,66%
+983,51%
+1038,43%
+1094,45%
+1151,59%
+1209,87%
+1269,31%
+
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+61
+62
+63
+64
+65
 
 AV max.
 (in % GA)
 
-Età
+312,00%
+328,25%
+354,85%
+381,45%
+408,05%
+434,65%
+461,25%
+487,85%
+514,45%
+541,05%
+578,47%
+616,64%
+663,07%
+710,43%
+758,74%
+808,02%
+858,28%
+909,54%
+961,84%
+1015,17%
+1069,58%
+1125,07%
+1181,67%
+
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+61
+62
+63
+64
+65
 
 AV max.
 (in % GA)
 
-Età
+334,00%
+351,25%
+379,85%
+408,45%
+437,05%
+465,65%
+494,25%
+522,85%
+551,45%
+580,05%
+620,25%
+661,26%
+710,58%
+760,89%
+812,21%
+864,55%
+917,95%
+972,40%
+1027,95%
+1084,61%
+1142,40%
+1201,35%
+1261,48%
+
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+61
+62
+63
+64
+65
 
 AV max.
 (in % GA)
 
-Età
+356,00%
+374,25%
+404,85%
+435,45%
+466,05%
+496,65%
+527,25%
+557,85%
+588,45%
+619,05%
+662,03%
+705,87%
+758,09%
+811,35%
+865,68%
+921,09%
+977,61%
+1035,27%
+1094,07%
+1154,05%
+1215,23%
+1277,64%
+1341,29%
+
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+61
+62
+63
+64
+65
 
 AV max.
 (in % GA)
 
-Età
+374,25%
+393,30%
+422,80%
+452,30%
+481,80%
+511,30%
+540,80%
+570,30%
+599,80%
+629,30%
+671,39%
+714,31%
+765,65%
+818,01%
+871,42%
+925,90%
+981,47%
+1038,15%
+1095,96%
+1154,93%
+1215,08%
+1276,43%
+1339,01%
+
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+61
+62
+63
+64
+65
 
 AV max.
 (in % GA)
 
-43
-44
-45
-46
-47
-48
-49
-50
-51
-52
-53
-54
-55
-56
-57
-58
-59
-60
-61
-62
-63
-64
-65
-
-286.20 %
-301.10 %
-322.85 %
-344.60 %
-366.35 %
-388.10 %
-409.85 %
-431.60 %
-453.35 %
-475.10 %
-506.35 %
-538.23 %
-577.69 %
-617.95 %
-659.01 %
-700.89 %
-743.60 %
-787.18 %
-831.62 %
-876.95 %
-923.19 %
-970.36 %
-1018.46 %
+396,25%
+416,30%
+446,80%
+477,30%
+507,80%
+538,30%
+568,80%
+599,30%
+629,80%
+660,30%
+704,01%
+748,59%
+801,61%
+855,69%
+910,85%
+967,12%
+1024,51%
+1083,05%
+1142,76%
+1203,67%
+1265,79%
+1329,16%
+1393,79%
 
 43
 44
@@ -4461,379 +4811,46 @@ AV max.
 64
 65
 
-308.20 %
-324.10 %
-347.85 %
-371.60 %
-395.35 %
-419.10 %
-442.85 %
-466.60 %
-490.35 %
-514.10 %
-548.13 %
-582.84 %
-625.20 %
-668.41 %
-712.47 %
-757.42 %
-803.27 %
-850.04 %
-897.74 %
-946.39 %
-996.02 %
-1046.64 %
-1098.27 %
+AV max.
+(in % GA)
 
-43
-44
-45
-46
-47
-48
-49
-50
-51
-52
-53
-54
-55
-56
-57
-58
-59
-60
-61
-62
-63
-64
-65
+418,25%
+439,30%
+470,80%
+502,30%
+533,80%
+565,30%
+596,80%
+628,30%
+659,80%
+691,30%
+736,63%
+782,86%
+837,57%
+893,37%
+950,28%
+1008,34%
+1067,56%
+1127,96%
+1189,57%
+1252,41%
+1316,51%
+1381,89%
+1448,57%
 
-330.20 %
-347.10 %
-372.85 %
-398.60 %
-424.35 %
-450.10 %
-475.85 %
-501.60 %
-527.35 %
-553.10 %
-589.91 %
-627.46 %
-672.71 %
-718.86 %
-765.94 %
-813.96 %
-862.94 %
-912.90 %
-963.86 %
-1015.83 %
-1068.85 %
-1122.93 %
-1178.08 %
-
-43
-44
-45
-46
-47
-48
-49
-50
-51
-52
-53
-54
-55
-56
-57
-58
-59
-60
-61
-62
-63
-64
-65
-
-286.20 %
-301.10 %
-325.50 %
-349.90 %
-374.30 %
-398.70 %
-423.10 %
-447.50 %
-471.90 %
-496.30 %
-530.63 %
-565.64 %
-608.25 %
-651.72 %
-696.05 %
-741.27 %
-787.40 %
-834.45 %
-882.43 %
-931.38 %
-981.31 %
-1032.24 %
-1084.18 %
-
-43
-44
-45
-46
-47
-48
-49
-50
-51
-52
-53
-54
-55
-56
-57
-58
-59
-60
-61
-62
-63
-64
-65
-
-308.20 %
-324.10 %
-350.50 %
-376.90 %
-403.30 %
-429.70 %
-456.10 %
-482.50 %
-508.90 %
-535.30 %
-572.41 %
-610.25 %
-655.76 %
-702.17 %
-749.52 %
-797.81 %
-847.06 %
-897.31 %
-948.55 %
-1000.82 %
-1054.14 %
-1108.52 %
-1163.99 %
-
-43
-44
-45
-46
-47
-48
-49
-50
-51
-52
-53
-54
-55
-56
-57
-58
-59
-60
-61
-62
-63
-64
-65
-
-330.20 %
-347.10 %
-375.50 %
-403.90 %
-432.30 %
-460.70 %
-489.10 %
-517.50 %
-545.90 %
-574.30 %
-614.19 %
-654.87 %
-703.27 %
-752.63 %
-802.99 %
-854.34 %
-906.73 %
-960.17 %
-1014.67 %
-1070.26 %
-1126.97 %
-1184.81 %
-1243.80 %
-
-43
-44
-45
-46
-47
-48
-49
-50
-51
-52
-53
-54
-55
-56
-57
-58
-59
-60
-61
-62
-63
-64
-65
-
-343.40 %
-360.90 %
-388.00 %
-415.10 %
-442.20 %
-469.30 %
-496.40 %
-523.50 %
-550.60 %
-577.70 %
-616.35 %
-655.78 %
-702.90 %
-750.95 %
-799.97 %
-849.97 %
-900.97 %
-952.99 %
-1006.05 %
-1060.17 %
-1115.38 %
-1171.68 %
-1229.12 %
-
-43
-44
-45
-46
-47
-48
-49
-50
-51
-52
-53
-54
-55
-56
-57
-58
-59
-60
-61
-62
-63
-64
-65
-
-365.40 %
-383.90 %
-412.00 %
-440.10 %
-468.20 %
-496.30 %
-524.40 %
-552.50 %
-580.60 %
-608.70 %
-648.97 %
-690.05 %
-738.85 %
-788.63 %
-839.40 %
-891.19 %
-944.02 %
-997.90 %
-1052.85 %
-1108.91 %
-1166.09 %
-1224.41 %
-1283.90 %
-
-43
-44
-45
-46
-47
-48
-49
-50
-51
-52
-53
-54
-55
-56
-57
-58
-59
-60
-61
-62
-63
-64
-65
-
-387.40 %
-406.90 %
-436.00 %
-465.10 %
-494.20 %
-523.30 %
-552.40 %
-581.50 %
-610.60 %
-639.70 %
-681.59 %
-724.33 %
-774.81 %
-826.31 %
-878.83 %
-932.41 %
-987.06 %
-1042.80 %
-1099.66 %
-1157.65 %
-1216.80 %
-1277.14 %
-1338.68 %
-
-Frase abrogata
 Esempio:
 Uomo, nato il 15 maggio 1980, guadagno assicurato = fr. 50 000.–, assicurato nel piano standard, senza conto del piano complementare:
-Data del calcolo: 1° gennaio 2013
-avere di vecchiaia acquisito fr. 20 000.–  età LPP = 33  tasso = 140,40 %  riscatto max. = 140,40 % × 50 000 - 20 000 = fr. 50 200.–
+1. Data del calcolo: 1° gennaio 2015
+avere di vecchiaia acquisito fr. 20 000.–  età LPP = 35  tasso = 182,00 %  riscatto max. = 182,00 % × 50 000 – 20 000 = fr. 71 000.–.
 
-55
+56
+
+Cassa di previdenza del Settore dei PF per i collaboratori
+del Settore dei PF. R di previdenza
 
 172.220.142.1
 
-Personale federale
-
-Allegato 478
+Allegato 480
 (art. 39, 46 e 57)
 
 Tassi di conversione
@@ -4841,6 +4858,8 @@ Età
 
 Tasso di conversione
 
+58
+59
 60
 61
 62
@@ -4855,41 +4874,42 @@ donne*
 69
 70
 
+4,80 %
+4,90 %
+5,01 %
+5,12 %
+5,24 %
+5,37 %
+5,45 %
 5,51 %
-5,62 %
-5,74 %
-5,87 %
-5,95 %
-6,00 %
-6,15 %
-6,15 %
-6,30 %
-6,47 %
-6,65 %
-6,84 %
-7,04 %
+5,65 %
+5,65 %
+5,82 %
+5,98 %
+6,16 %
+6,35 %
+6,56 %
 
-*
+* Art. 41a cpv. 2 LPers
 
-Art. 41a cpv. 2 LPers
+80
 
-78
+Nuovo testo giusta l’all. alla Dec. dell’OP PF del 25 nov. 2013, approvata dal Consiglio
+dei PF il 26 set. 2013 e dal CF l’8 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3407).
 
-Nuovo testo giusta il n. II cpv. 2 delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug.
-2012 (RU 2012 2091).
-
-56
+57
 
 172.220.142.1
 
-Cassa di previdenza del Settore dei PF. Reg. di previdenza
+Consiglio federale e Amministrazione federale
 
-Allegato 579
+Allegato 581
 (art. 60 cpv. 4 lett. a e c)
 
 Rendita transitoria
-Riduzione della rendita mensile di vecchiaia all’ottenimento della
-rendita transitoria (RT) e riscatto della riduzione di rendita riduzione a vita immediata
+Riduzione della rendita mensile di vecchiaia all’ottenimento della rendita
+transitoria (RT) e riscatto della riduzione di rendita – riduzione
+a vita immediata
 Tabella 1:
 Riduzione a vita immediata della rendita di vecchiaia (art. 60 cpv. 4 lett. a)
 a) età AVS 65
@@ -4918,46 +4938,46 @@ Mese
 
 5
 
-249.25
-207.05
-161.40
-112.00
-58.40
+230.30
+191.05
+148.75
+103.10
+53.65
 0.00
 
-245.75
-203.25
-157.30
-107.55
-53.55
-0.00
-
-242.20
-199.45
-153.15
-103.05
-48.65
-0.00
-
-238.70
-195.65
-149.05
-98.60
-43.80
-0.00
-
-235.20
-191.85
+227.05
+187.55
 144.95
-94.15
-38.95
+99.00
+49.20
 0.00
 
-231.65
-188.05
-140.80
-89.65
-34.05
+223.75
+184.00
+141.15
+94.85
+44.70
+0.00
+
+220.50
+180.50
+137.35
+90.75
+40.25
+0.00
+
+217.20
+176.95
+133.55
+86.60
+35.75
+0.00
+
+213.95
+173.45
+129.75
+82.50
+31.30
 0.00
 
 Età all’inizio
@@ -4966,7 +4986,9 @@ della rendita
 
 Mese
 
-79
+81
+
+58
 
 60
 61
@@ -4987,56 +5009,55 @@ Mese
 
 11
 
-228.15
-184.25
-136.70
-85.20
-29.20
+210.70
+169.90
+125.95
+78.40
+26.85
 0.00
 
-224.65
-180.40
-132.60
-80.75
-24.35
+207.40
+166.40
+122.10
+74.25
+22.35
 0.00
 
-221.10
-176.60
-128.45
-76.25
-19.45
+204.15
+162.85
+118.30
+70.15
+17.90
 0.00
 
-217.60
-172.80
-124.35
-71.80
-14.60
+200.85
+159.35
+114.50
+66.00
+13.40
 0.00
 
-214.10
-169.00
-120.25
-67.35
-9.75
+197.60
+155.80
+110.70
+61.90
+8.95
 0.00
 
-210.55
-165.20
-116.10
-62.85
-4.85
+194.30
+152.30
+106.90
+57.75
+4.45
 0.00
 
-Nuovo testo giusta il n. II cpv. 2 delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug.
-2012 (RU 2012 2091).
-
-57
+Nuovo testo giusta l’all. alla Dec. dell’OP PF del 25 nov. 2013, approvata dal Consiglio
+dei PF il 26 set. 2013 e dal CF l’8 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3407).
 
 172.220.142.1
 
-Personale federale
+Cassa di previdenza del Settore dei PF per i collaboratori
+del Settore dei PF. R di previdenza
 
 b) età AVS 64
 
@@ -5063,41 +5084,52 @@ Mese
 
 5
 
-213.10
-166.25
-115.45
-60.20
+197.35
+153.80
+106.65
+55.55
 0.00
 
-209.20
-162.00
-110.85
-55.20
+193.70
+149.85
+102.40
+50.90
 0.00
 
-205.30
-157.80
-106.25
-50.15
+190.10
+145.95
+98.15
+46.30
 0.00
 
-201.40
-153.55
-101.65
-45.15
+186.45
+142.00
+93.90
+41.65
 0.00
 
-197.50
-149.30
-97.05
-40.15
+182.85
+138.10
+89.60
+37.05
 0.00
 
-193.60
-145.10
-92.45
-35.10
+179.20
+134.15
+85.35
+32.40
 0.00
+
+Età all’inizio
+dell’ottenimento
+della rendita
+
+Mese
+60
+61
+62
+63
+64
 
 6
 
@@ -5111,52 +5143,41 @@ Mese
 
 11
 
-189.70
-140.85
-87.85
-30.10
+175.60
+130.25
+81.10
+27.80
 0.00
 
-185.75
-136.60
-83.20
-25.10
+171.95
+126.30
+76.85
+23.15
 0.00
 
-181.85
-132.40
-78.60
-20.05
+168.30
+122.35
+72.60
+18.50
 0.00
 
-177.95
-128.15
-74.00
-15.05
+164.70
+118.45
+68.35
+13.90
 0.00
 
-174.05
-123.90
-69.40
-10.05
+161.05
+114.50
+64.05
+9.25
 0.00
 
-170.15
-119.70
-64.80
-5.00
+157.45
+110.60
+59.80
+4.65
 0.00
-
-Età all’inizio
-dell’ottenimento
-della rendita
-
-Mese
-60
-61
-62
-63
-64
 
 Spiegazione:
 1. Gli importi che figurano nelle tabelle corrispondono alla riduzione della rendita
@@ -5172,25 +5193,25 @@ Calcolo:
 Importo secondo le tabelle 1a oppure b × quota del lavoratore × (RT al mese/1000)
 = riduzione a vita della rendita mensile di vecchiaia.
 
-58
+59
+
+172.220.142.1
+
+Consiglio federale e Amministrazione federale
 
 a.
 
 età AVS 65:
-249.25 × 0.5 × 2.32 = fr. 289.15
+230.30 × 0.5 × 2.32 = fr. 267.15
 
 b.
 
 età AVS 64:
-213.10 × 0.5 × 2.32 = fr. 247.20
-
-Cassa di previdenza del Settore dei PF. Reg. di previdenza
-
-172.220.142.1
+197.35 × 0.5 × 2.32 = fr. 228.95
 
 Tabella 2:
-Riscatto della riduzione della rendita mensile di vecchiaia in caso di riduzione a
-vita immediata (art. 60 cpv. 4 lett. c)
+Riscatto della riduzione della rendita mensile di vecchiaia in caso di riduzione
+a vita immediata (art. 60 cpv. 4 lett. c)
 Valori in contanti per il riscatto della riduzione della rendita
 Età
 
@@ -5205,19 +5226,19 @@ Donne
 64
 65
 
-18.218
-17.878
-17.529
-17.171
-16.805
-16.429
+20.064
+19.646
+19.220
+18.786
+18.344
+17.893
 
-17.447
-17.080
-16.704
-16.318
-15.923
-15.518
+19.099
+18.656
+18.203
+17.741
+17.271
+16.792
 
 Esempio 2:
 La persona assicurata va in pensione all’età di 60 anni e ottiene una rendita transitoria.
@@ -5227,28 +5248,31 @@ riscatta tale riduzione con un conferimento unico.
 Calcolo:
 (Fattore secondo la tabella 2 × riduzione mensile [secondo l’esempio 1] × 12) =
 quota del datore di lavoro = conferimento unico
+
+60
+
 a.
 
 età AVS 65:
-18.218 × 289.15 × 12 = fr. 63 212.80
+20.064 × 267.15 × 12 = fr. 64 321.15
 
 b.
 
 età AVS 64:
-17.447 × 247.20 × 12 = fr. 51 754.80
-
-59
+19.099 × 228.95 × 12 = fr. 52 472.60
 
 172.220.142.1
 
-Personale federale
+Cassa di previdenza del Settore dei PF per i collaboratori
+del Settore dei PF. R di previdenza
 
-Allegato 680
-(art. 60 cpv. 4 lett. b e cpv. 5)
+Allegato 682
+(art. 60 cpv. 4 lett. b e 5)
 
 Rendita transitoria
 Riduzione della rendita mensile di vecchiaia all’ottenimento della rendita
-transitoria (RT) e riscatto della riduzione di rendita riduzione a vita a partire dal raggiungimento dell’età AVS
+transitoria (RT) e riscatto della riduzione di rendita – riduzione a vita
+a partire dal raggiungimento dell’età AVS
 I. Riduzione a vita a partire dal raggiungimento dell’età AVS
 (art. 60 cpv. 4 lett. b)
 Tabella:
@@ -5278,46 +5302,46 @@ Mese
 
 5
 
-338.25
-265.10
-194.75
-127.15
-62.25
+304.70
+239.70
+176.75
+115.85
+56.95
 0.00
 
-332.15
-259.25
-189.10
-121.75
-57.05
-0.00
-
-326.05
-253.40
-183.50
-116.35
-51.90
-0.00
-
-319.95
-247.50
-177.85
+299.30
+234.45
+171.70
 110.95
-46.70
+52.20
 0.00
 
-313.85
-241.65
-172.20
-105.50
-41.50
-0.00
-
-307.75
-235.80
+293.85
+229.20
 166.60
-100.10
-36.30
+106.05
+47.45
+0.00
+
+288.45
+223.95
+161.55
+101.15
+42.70
+0.00
+
+283.05
+218.70
+156.45
+96.20
+37.95
+0.00
+
+277.60
+213.45
+151.40
+91.30
+33.20
 0.00
 
 6
@@ -5332,46 +5356,46 @@ Mese
 
 11
 
-301.70
-229.95
-160.95
-94.70
-31.15
+272.20
+208.25
+146.30
+86.40
+28.50
 0.00
 
-295.60
-224.05
-155.30
-89.30
-25.95
+266.80
+203.00
+141.25
+81.50
+23.75
 0.00
 
-289.50
-218.20
-149.70
-83.90
-20.75
+261.35
+197.75
+136.15
+76.60
+19.00
 0.00
 
-283.40
-212.35
-144.05
-78.50
-15.55
+255.95
+192.50
+131.10
+71.70
+14.25
 0.00
 
-277.30
-206.50
-138.40
-73.05
-10.40
+250.55
+187.25
+126.00
+66.75
+9.50
 0.00
 
-271.20
-200.60
-132.80
-67.65
-5.20
+245.10
+182.00
+120.95
+61.85
+4.75
 0.00
 
 Età all’inizio
@@ -5380,9 +5404,7 @@ della rendita
 
 Mese
 
-80
-
-60
+82
 
 60
 61
@@ -5391,12 +5413,14 @@ Mese
 64
 65
 
-Nuovo testo giusta il n. II cpv. 2 delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug.
-2012 (RU 2012 2091).
+Nuovo testo giusta l’all. alla Dec. dell’OP PF del 25 nov. 2013, approvata dal Consiglio
+dei PF il 26 set. 2013 e dal CF l’8 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3407).
+
+61
 
 172.220.142.1
 
-Cassa di previdenza del Settore dei PF. Reg. di previdenza
+Consiglio federale e Amministrazione federale
 
 b) età AVS 64
 
@@ -5423,88 +5447,40 @@ Mese
 
 5
 
-271.95
-200.05
-130.80
-64.15
+246.95
+182.35
+119.65
+58.90
 0.00
 
-265.95
-194.30
-125.25
-58.80
+241.55
+177.15
+114.60
+54.00
 0.00
 
-259.95
-188.50
-119.70
-53.45
+236.20
+171.90
+109.55
+49.10
 0.00
 
-254.00
-182.75
-114.15
-48.10
+230.80
+166.70
+104.45
+44.20
 0.00
 
-248.00
-176.95
-108.60
-42.75
+225.40
+161.45
+99.40
+39.25
 0.00
 
-242.00
-171.20
-103.05
-37.40
-0.00
-
-6
-
-7
-
-8
-
-9
-
-10
-
-11
-
-236.00
-165.45
-97.50
-32.10
-0.00
-
-230.00
-159.65
-91.90
-26.75
-0.00
-
-224.00
-153.90
-86.35
-21.40
-0.00
-
-218.05
-148.10
-80.80
-16.05
-0.00
-
-212.05
-142.35
-75.25
-10.70
-0.00
-
-206.05
-136.55
-69.70
-5.35
+220.05
+156.25
+94.35
+34.35
 0.00
 
 Età all’inizio
@@ -5518,6 +5494,54 @@ Mese
 63
 64
 
+6
+
+7
+
+8
+
+9
+
+10
+
+11
+
+214.65
+151.00
+89.30
+29.45
+0.00
+
+209.25
+145.80
+84.20
+24.55
+0.00
+
+203.90
+140.55
+79.15
+19.65
+0.00
+
+198.50
+135.35
+74.10
+14.75
+0.00
+
+193.10
+130.10
+69.05
+9.80
+0.00
+
+187.75
+124.90
+63.95
+4.90
+0.00
+
 Spiegazione:
 1. Gli importi che figurano nelle tabelle corrispondono alla riduzione della rendita
 per 1000 franchi di rendita transitoria ottenuta, se la persona beneficiaria della
@@ -5526,24 +5550,27 @@ rendita transitoria la finanzia personalmente per intero.
 nelle tabelle devono essere ponderati in funzione della quota percentuale della
 persona assicurata al finanziamento.
 Esempio:
-La rendita transitoria ammonta a fr. 27 840.– all’anno (fr. 2320.– al mese). È richiesta a contare dal 60° anno di età. Il datore di lavoro finanzia il 50 per cento dei
-costi.
+La rendita transitoria ammonta a fr. 27 840.– all’anno (fr. 2320.– al mese). È richiesta a contare dal 60° anno di età. Il datore di lavoro finanzia il 50 per cento dei costi.
 Calcolo:
-Importo secondo le tabelle a oppure b × quota del datore di lavoro × (RT al mese/1000) = riduzione a vita della rendita mensile di vecchiaia.
+Importo secondo le tabelle a oppure b × quota del datore di lavoro × (RT al
+mese/1000) = riduzione a vita della rendita mensile di vecchiaia.
+
+62
+
 a.
 
 età AVS 65:
-338.25 × 0.5 × 2.32 = fr. 392.35
+304.70 × 0.5 × 2.32 = fr. 353.45
 
 b.
 
 età AVS 64:
-271.95 × 0.5 × 2.32 = fr. 315.45
-61
+246.95 × 0.5 × 2.32 = fr. 286.45
 
 172.220.142.1
 
-Personale federale
+Cassa di previdenza del Settore dei PF per i collaboratori
+del Settore dei PF. R di previdenza
 
 II. Riduzione della rendita per superstiti (art. 60 cpv. 5)
 Tasso per la riduzione posticipata all’anno
@@ -5562,45 +5589,45 @@ a. età AVS 65
 
 b. età AVS 64
 
-5,3 %
-5,5 %
-5,7 %
-6,0 %
-6,2 %
-0%
+4,9%
+5,1%
+5,3%
+5,5%
+5,8%
+0,0%
 
-5,4 %
-5,6 %
-5,9 %
-6,2 %
-0%
+5,0%
+5,2%
+5,4%
+5,7%
+0,0%
 
 Esempio di calcolo:
 Una persona assicurata va in pensione all’età di 60 anni e ha diritto a una rendita di
 vecchiaia di fr. 6000.– al mese. Ottiene una rendita transitoria di fr. 2320.–. La
 persona assicurata muore all’età di 63 anni.
 A. Calcolo/riduzione della rendita per coniugi/conviventi:
-Il tasso per la riduzione posticipata ammonta a 2 × 5,3 % = 10,6 %. La riduzione
-originariamente prevista di fr. 392.35 viene ridotta di fr. 41.60 e ammonta ora a
-fr. 350.75; la rendita di vecchiaia ridotta ammonta pertanto a fr. 5649.25 La rendita
+Il tasso per la riduzione posticipata ammonta a 2 × 4,9 % = 9,8 %. La riduzione
+originariamente prevista di fr. 353.45 viene ridotta di fr. 34.65 e ammonta ora a
+fr. 318.80; la rendita di vecchiaia ridotta ammonta pertanto a fr. 5681.20 La rendita
 per superstiti ammonta a vita a due terzi della rendita di vecchiaia ridotta, ovvero a
-fr. 3766.15
+fr. 3787.45.
 B. Calcolo/riduzione della rendita per orfani:
 La rendita per orfani ammonta a un sesto della rendita di vecchiaia ridotta, ovvero a
-fr. 941.55.
+fr. 946.85.
 
-62
+63
 
 172.220.142.1
 
-Cassa di previdenza del Settore dei PF. Reg. di previdenza
+Consiglio federale e Amministrazione federale
 
-Allegato 781
-(art. 102 cpv. 2 e 107a cpv. 1)
+Allegato 783
+(art. 102 cpv. 2, 107a cpv. 1 e 107b cpv. 1)
 
 Rendita transitoria
-I. Riduzione a vita della rendita mensile di vecchiaia insorta
-prima del 1° luglio 2008 a partire dal raggiungimento dell’età AVS
+I. Riduzione a vita della rendita mensile di vecchiaia insorta prima
+del 1° luglio 2008 a partire dal raggiungimento dell’età AVS
 a causa dell’ottenimento di una rendita transitoria (art. 102 cpv. 2)
 a) età AVS 65
 
@@ -5670,21 +5697,6 @@ Mese
 20.60
 0.00
 
-Età all’inizio
-dell’ottenimento
-della rendita
-
-Mese
-
-81
-
-60
-61
-62
-63
-64
-65
-
 6
 
 7
@@ -5739,14 +5751,30 @@ Mese
 2.95
 0.00
 
-Nuovo testo giusta il n. II cpv. 2 delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate dal Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug.
-2012 (RU 2012 2091).
+Età all’inizio
+dell’ottenimento
+della rendita
 
+Mese
+
+83
+
+64
+
+60
+61
+62
 63
+64
+65
+
+Nuovo testo giusta l’all. alla Dec. dell’OP PF del 25 nov. 2013, approvata dal Consiglio
+dei PF il 26 set. 2013 e dal CF l’8 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3407).
 
 172.220.142.1
 
-Personale federale
+Cassa di previdenza del Settore dei PF per i collaboratori
+del Settore dei PF. R di previdenza
 
 b) età AVS 64
 
@@ -5809,6 +5837,17 @@ Mese
 20.15
 0.00
 
+Età all’inizio
+dell’ottenimento
+della rendita
+
+Mese
+60
+61
+62
+63
+64
+
 6
 
 7
@@ -5857,17 +5896,6 @@ Mese
 2.90
 0.00
 
-Età all’inizio
-dell’ottenimento
-della rendita
-
-Mese
-60
-61
-62
-63
-64
-
 Spiegazione:
 Gli importi che figurano nelle tabelle corrispondono alla riduzione della rendita per
 1000 franchi di rendita transitoria ottenuta secondo il diritto previgente e finanziata
@@ -5878,22 +5906,15 @@ richiesta a contare dal 60° anno di età.
 La riduzione della rendita di vecchiaia ammonta al mese:
 a.
 
-età AVS 65 (tabelle a):
-
-fr. 434.05
+età AVS 65 (tabelle a): fr. 434.05
 
 b.
 
-età AVS 64 (tabelle b):
-
-fr. 329.95
+età AVS 64 (tabelle b): fr. 329.95
 
 Calcolo:
 Fattore secondo le tabelle a e b x (RT al mese/1000) = riduzione a vita della rendita
 mensile di vecchiaia.
-
-64
-
 a.
 
 196.40 × 2.21 = fr. 434.05
@@ -5902,9 +5923,11 @@ b.
 
 149.30 × 2.21 = fr. 329.95
 
+65
+
 172.220.142.1
 
-Cassa di previdenza del Settore dei PF. Reg. di previdenza
+Consiglio federale e Amministrazione federale
 
 II. Riduzione a vita della rendita mensile di vecchiaia insorta
 tra il 1° luglio 2008 e il 30 giugno 2012 a partire dal raggiungimento dell’età
@@ -6037,12 +6060,20 @@ dell’ottenimento
 della rendita
 
 Mese
+
+66
+
 60
 61
 62
 63
 64
 65
+
+172.220.142.1
+
+Cassa di previdenza del Settore dei PF per i collaboratori
+del Settore dei PF. R di previdenza
 
 b) età AVS 64
 
@@ -6104,12 +6135,6 @@ Mese
 105.35
 38.15
 0.00
-
-65
-
-172.220.142.1
-
-Personale federale
 
 Età all’inizio
 dell’ottenimento
@@ -6184,7 +6209,11 @@ Calcolo:
 Importo secondo le tabelle a oppure b × quota del lavoratore × (RT al mese/1000) =
 riduzione a vita della rendita mensile di vecchiaia.
 
-66
+67
+
+172.220.142.1
+
+Consiglio federale e Amministrazione federale
 
 a.
 
@@ -6196,10 +6225,300 @@ b.
 età AVS 64:
 280.30 × 0.5 × 2.21 = fr. 309.75
 
-Cassa di previdenza del Settore dei PF. Reg. di previdenza
+III. Riduzione a vita della rendita mensile di vecchiaia insorta
+tra il 1° luglio 2012 e il 31 dicembre 2014 a partire dal raggiungimento dell’età
+AVS a causa dell’ottenimento di una rendita transitoria (art. 107b cpv. 1)
+Tabella:
+a) età AVS 65
+
+Età all’inizio
+dell’ottenimento
+della rendita
+
+Mese
+60
+61
+62
+63
+64
+65
+
+0
+
+1
+
+2
+
+3
+
+4
+
+5
+
+338.25
+265.10
+194.75
+127.15
+62.25
+0.00
+
+332.15
+259.25
+189.10
+121.75
+57.05
+0.00
+
+326.05
+253.40
+183.50
+116.35
+51.90
+0.00
+
+319.95
+247.50
+177.85
+110.95
+46.70
+0.00
+
+313.85
+241.65
+172.20
+105.50
+41.50
+0.00
+
+307.75
+235.80
+166.60
+100.10
+36.30
+0.00
+
+Età all’inizio
+dell’ottenimento
+della rendita
+
+Mese
+
+68
+
+60
+61
+62
+63
+64
+65
+
+6
+
+7
+
+8
+
+9
+
+10
+
+11
+
+301.70
+229.95
+160.95
+94.70
+31.15
+0.00
+
+295.60
+224.05
+155.30
+89.30
+25.95
+0.00
+
+289.50
+218.20
+149.70
+83.90
+20.75
+0.00
+
+283.40
+212.35
+144.05
+78.50
+15.55
+0.00
+
+277.30
+206.50
+138.40
+73.05
+10.40
+0.00
+
+271.20
+200.60
+132.80
+67.65
+5.20
+0.00
 
 172.220.142.1
-Allegato 882
+
+Cassa di previdenza del Settore dei PF per i collaboratori
+del Settore dei PF. R di previdenza
+
+b) età AVS 64
+
+Età all’inizio
+dell’ottenimento
+della rendita
+
+Mese
+60
+61
+62
+63
+64
+
+0
+
+1
+
+2
+
+3
+
+4
+
+5
+
+271.95
+200.05
+130.80
+64.15
+0.00
+
+265.95
+194.30
+125.25
+58.80
+0.00
+
+259.95
+188.50
+119.70
+53.45
+0.00
+
+254.00
+182.75
+114.15
+48.10
+0.00
+
+248.00
+176.95
+108.60
+42.75
+0.00
+
+242.00
+171.20
+103.05
+37.40
+0.00
+
+Età all’inizio
+dell’ottenimento
+della rendita
+
+Mese
+60
+61
+62
+63
+64
+
+6
+
+7
+
+8
+
+9
+
+10
+
+11
+
+236.00
+165.45
+97.50
+32.10
+0.00
+
+230.00
+159.65
+91.90
+26.75
+0.00
+
+224.00
+153.90
+86.35
+21.40
+0.00
+
+218.05
+148.10
+80.80
+16.05
+0.00
+
+212.05
+142.35
+75.25
+10.70
+0.00
+
+206.05
+136.55
+69.70
+5.35
+0.00
+
+Spiegazione:
+1. Gli importi che figurano nelle tabelle corrispondono alla riduzione della rendita
+per 1000 franchi di rendita transitoria ottenuta, se la persona beneficiaria della
+rendita transitoria la finanzia personalmente per intero.
+2. Se è prevista una partecipazione del datore di lavoro al finanziamento conformemente all’ordinanza sul personale del Settore dei PF (RS 172.220.113), gli importi
+nelle tabelle devono essere ponderati in funzione della quota percentuale della
+persona assicurata al finanziamento.
+Esempio:
+La rendita transitoria ammonta a fr. 27 840.– all’anno (fr. 2320.– al mese). È richiesta a contare dal 60° anno di età. Il datore di lavoro finanzia il 50 per cento dei costi.
+Calcolo:
+Importo secondo le tabelle a oppure b × quota del datore di lavoro × (RT al mese/
+1000) = riduzione a vita della rendita mensile di vecchiaia.
+a.
+
+età AVS 65:
+338.25 × 0.5 × 2.32 = fr. 392.35
+
+b.
+
+età AVS 64:
+271.95 × 0.5 × 2.32 = fr. 315.45
+69
+
+172.220.142.1
+
+Consiglio federale e Amministrazione federale
+
+Allegato 884
 (art. 5)
 
 Glossario ed elenco delle abbreviazioni
@@ -6276,17 +6595,18 @@ Legge federale del 25 giugno 1982 sulla previdenza
 professionale per la vecchiaia, i superstiti e l’invalidità,
 RS 831.40
 
-82
+84
+
+70
 
 Aggiornato dal n. II cpv. 1 delle Dec. dell’OP PF del 31 mar./10 mag. 2011, approvate dal
 Consiglio dei PF il 6/7 lug. 2011 e dal CF il 19 ott. 2011, in vigore dal 1° lug. 2012
 (RU 2012 2091).
 
-67
+Cassa di previdenza del Settore dei PF per i collaboratori
+del Settore dei PF. R di previdenza
 
 172.220.142.1
-
-Personale federale
 
 LTF
 
@@ -6346,4 +6666,10 @@ Statuti della CPC
 Ordinanza del 24 agosto 1994 sulla Cassa pensioni della
 Confederazione, RU 1995 533
 
-68
+71
+
+172.220.142.1
+
+72
+
+Consiglio federale e Amministrazione federale
