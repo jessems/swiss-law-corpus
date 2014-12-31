@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/153"
 title: "Accord européen du 26 mai 2000 relatif au transport international des marchandises dangereuses par voies de navigation intérieures (ADN) (avec R)"
 short: "ADN"
 lang: "fr"
-version: "2014-01-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/153/20140115/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-153-20140115-fr-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/153/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-153-20150101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Approuvé par l’Assemblée fédérale le 1er octobre 20101
 Instrument d’adhésion déposé par la Suisse le 8 février 2011
 Entré en vigueur pour la Suisse le 8 mars 2011
 
-(Etat le 15 janvier 2014)
+(Etat le 1er janvier 2015)
 
 Les Parties Contractantes,
 désireuses d’établir d’un commun accord des principes et des règles uniformes aux
@@ -81,7 +81,7 @@ Art. 2
 
 Règlement annexé à l’Accord
 
-(1) Le Règlement annexé au présent Accord2 fait partie intégrante dudit accord.
+(1) Le Règlement2 annexé au présent Accord fait partie intégrante dudit accord.
 Toute référence au présent Accord implique en même temps une référence au
 Règlement annexé.
 (2) Le Règlement annexé comprend:
@@ -131,20 +131,20 @@ de marchandises dangereuses effectué par un bateau sur des voies de navigation 
 d)
 
 par «voies de navigation intérieures», l’ensemble des voies navigables intérieures y compris les voies de navigation maritime sur le territoire d’une
+Partie contractante qui sont ouvertes à la navigation des bateaux en vertu du
+droit national;
 
-Ce R n’est pas publié au RO. Il peut être consulté gratuitement à l’Office fédéral des
-transports, Mühlestrasse 6, 3063 Ittigen, ou téléchargé sur le site
+R modifié par les D du Secrétaire général de l’ONU du 2 oct. 2012 (RO 2012 7483) et du
+2 oct. 2014 en application de l’art. 20 de l’ADN, en vigueur depuis le 1er janv. 2015
+(RO 2014 4709). Ce R n’est pas publié au RO. Il peut être consulté gratuitement à
+l’Office fédéral des transports, Mühlestrasse 6, 3063 Ittigen, ou téléchargé sur le site
 www.bav.admin.ch/grundlagen.
-R modifié par la D du 2 oct. 2012 du Secrétaire général de l’ONU en application de
-l’art. 20 de l’ADN, en vigueur depuis le 1er janv. 2013 (RO 2012 7483).
 
 Transport international des marchandisesdangereuses
 par voies de navigation intérieures. Ac. européen
 
 0.747.208
 
-Partie contractante qui sont ouvertes à la navigation des bateaux en vertu du
-droit national;
 e)
 
 par «voies de navigation maritime», les voies de navigation intérieures
@@ -221,8 +221,9 @@ internationaux à des conditions différentes de celles imposées par le Règlem
 
 Les accords particuliers, bilatéraux ou multilatéraux, visés par le présent paragraphe,
 seront communiqués immédiatement au Secrétaire exécutif de la Commission économique pour l’Europe qui les communiquera aux Parties contractantes non signataires de ces accords.
-(2) Chaque Partie contractante conserve le droit de délivrer des autorisations spéciales pour le transport international en bateaux-citernes de marchandises dangereuses
-dont le transport en bateaux-citernes n’est pas autorisé selon les prescriptions relatives au transport du Règlement annexé, sous réserve du respect des procédures relatives aux autorisations spéciales du Règlement annexé.
+(2) Chaque Partie contractante conserve le droit de délivrer des autorisations spéciales pour le transport international en bateaux-citernes de marchandises dangereuses dont le transport en bateaux-citernes n’est pas autorisé selon les prescriptions
+relatives au transport du Règlement annexé, sous réserve du respect des procédures
+relatives aux autorisations spéciales du Règlement annexé.
 (3) Les Parties contractantes conservent le droit d’autoriser, dans les cas suivants,
 les transports internationaux de marchandises dangereuses à bord d’un bateau qui ne
 satisfait pas aux conditions fixées au Règlement annexé sous réserve que la procédure fixée au Règlement annexé soit respectée:
@@ -350,7 +351,8 @@ Art. 13
 
 Extinction
 
-(1) Si après l’entrée en vigueur du présent Accord le nombre des Parties contractantes se trouve ramené à moins de cinq pendant une période de douze mois consécutifs, le présent Accord cessera de produire ses effets à partir de la fin de ladite période de douze mois.
+(1) Si après l’entrée en vigueur du présent Accord le nombre des Parties contractantes se trouve ramené à moins de cinq pendant une période de douze mois consécutifs, le présent Accord cessera de produire ses effets à partir de la fin de ladite
+période de douze mois.
 (2) Dans le cas où un accord mondial portant réglementation du transport multimodal des marchandises dangereuses viendrait à être conclu, toute disposition du présent Accord, à l’exception de celles relevant exclusivement de la navigation intérieure, de la construction et de l’équipement des bateaux, du transport en vrac ou en
 bateaux-citernes, qui serait en contradiction avec l’une quelconque des dispositions
 de cet accord mondial serait, dans les rapports entre les Parties au présent Accord
@@ -479,8 +481,8 @@ relatives sont adoptées conformément aux dispositions de l’art. 20, par. 4;
 c)
 
 les propositions relatives à la recommandation d’agrément des sociétés de
-classification ou du retrait de cette recommandation et les décisions y relatives sont adoptées conformément à la procédure des dispositions de l’art. 20,
-par. 4;
+classification ou du retrait de cette recommandation et les décisions y relatives sont adoptées conformément à la procédure des dispositions de
+l’art. 20, par. 4;
 
 d)
 
@@ -495,8 +497,7 @@ Art. 18
 
 Comité de sécurité
 
-Il est institué un Comité de sécurité chargé d’examiner toutes les propositions relatives à la modification du Règlement annexé, notamment celles concernant la sécurité
-de la navigation, la construction, l’équipement et les équipages des bateaux. Le
+Il est institué un Comité de sécurité chargé d’examiner toutes les propositions relatives à la modification du Règlement annexé, notamment celles concernant la sécurité de la navigation, la construction, l’équipement et les équipages des bateaux. Le
 Comité fonctionnera dans le cadre des activités des organes de la Commission
 économique pour l’Europe, de la Commission centrale pour la navigation du Rhin et
 de la Commission du Danube qui sont compétents en matière de transport de marchandises dangereuses par voies de navigation intérieures.
@@ -536,8 +537,7 @@ les Recommandations de l’Organisation des Nations Unies relatives au transport
 marchandises dangereuses ainsi que des amendements proposés par un organe
 subsidiaire de la Commission économique pour l’Europe compétent dans le domaine
 du transport des marchandises dangereuses.
-(2) Toute proposition d’amendement au Règlement annexé sera, en principe, soumise au Comité de sécurité qui soumettra au Comité d’administration les amendements
-provisoires qu’il aura adoptés.
+(2) Toute proposition d’amendement au Règlement annexé sera, en principe, soumise au Comité de sécurité qui soumettra au Comité d’administration les amendements provisoires qu’il aura adoptés.
 (3) A la demande expresse d’une Partie contractante, ou si le secrétariat du Comité
 d’administration le juge approprié, les propositions d’amendement peuvent également être soumises directement au Comité d’administration. De telles propositions
 seront examinées à une première session et, si elles sont jugées acceptables, elles
@@ -742,13 +742,11 @@ Entrée en vigueur
 2011
 2010
 
-*
-
-Réserves et déclarations.
-Les réserves et déclarations ne sont pas publiées au RO, à l’exception de celles de la
-Suisse. Les textes en français et en anglais peuvent être consultés à l’adresse du site
-Internet des Nations Unies : http://treaties.un.org/ ou obtenus à la Direction du droit
-international public (DDIP), Section des traités internationaux, 3003 Berne.
+* Réserves et déclarations.
+Les réserves et déclarations ne sont pas publiées au RO, à l’exception de celles de la Suisse.
+Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des
+Nations Unies : http://treaties.un.org/ ou obtenus à la Direction du droit international public
+(DDIP), Section des traités internationaux, 3003 Berne.
 
 4
 

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/153"
 title: "Accordo europeo del 26 maggio 2000 sul trasporto internazionale di merci pericolose per via navigabile interna (ADN) (con R)"
 short: "ADN"
 lang: "it"
-version: "2014-01-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/153/20140115/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-153-20140115-it-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/153/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-153-20150101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,13 +16,14 @@ Traduzione1
 
 Accordo europeo
 sul trasporto internazionale di merci pericolose
-per via navigabile interna (ADN)
+per via navigabile interna
+(ADN)
 Concluso a Ginevra il 26 maggio 2000
 Approvato dall’Assemblea federale il 1° ottobre 20102
 Ratificato dalla Svizzera con strumento depositato l’8 febbraio 2011
 Entrato in vigore per la Svizzera l’8 marzo 2011
 
-(Stato 15 gennaio 2014)
+(Stato 1° gennaio 2015)
 
 Le Parti Contraenti,
 desiderando stabilire di comune accordo dei principi e delle regole uniformi allo
@@ -56,7 +57,6 @@ Campo d’applicazione
 nave sulle vie navigabili interne.
 (2) Il presente Accordo non si applica al trasporto internazionale di merci pericolose
 con navi marittime su rotte di navigazione marittima che facciano parte di vie navigabili interne.
-
 RU 2011 1015; FF 2010 827
 1
 I testi originali francese e tedesco sono pubblicati sotto lo stesso numero nell’ediz. franc.,
@@ -128,24 +128,23 @@ c.
 
 «trasporto internazionale di merci pericolose» ogni trasporto di merci pericolose effettuato da una nave su una via navigabile interna situata sul territorio di almeno due Parti Contraenti;
 
-Conformemente all’art. 20 dell’ADN e con effetto dal 1° gen. 2013, il 2 ott. 2012 il
-Segretario Generale delle Nazioni Unite ha messo in vigore il Regolamento modificato
-allegato all’ADN (RU 2012 7483). Il Regolamento allegato all’ADN non è pubblicato
-nella RU. Il testo tedesco o francese può essere consultato nei locali dell’UFT o sul sito
-dell’Ufficio federale dei trasporti:
-www.bav.admin.ch/dokumentation/grundlagen/index.html?lang=it > Disposizioni
-d’esecuzione.
-
-Trasporto internazionale di merci pericolose per via navigabile interna.
-Acc. europeo
-
-0.747.208
-
 d.
 
 «via navigabile interna» ogni via di navigazione interna incluse le vie di
 navigazione marittima situate nel territorio di una Parte Contraente aperte
 alla navigazione di navi in virtù della legislazione nazionale;
+
+Conformemente all’art. 20 il 2 ott. 2012 il Segretario Generale delle Nazioni Unite ha
+messo in vigore il R modificato all. all’ADN (RU 2012 7483). Il 2 ott. 2014 il Segretario
+Generale delle Nazioni Unite ha messo in vigore il R modificato, in vigore dal
+1° gen. 2015 (RU 2014 4709). Questo R non è pubblicato nella RU. Può essere consultato
+gratuitamente all’Ufficio federale dei trasporti, Mühlestrasse 6, 3063 Ittigen, o scaricato
+dal sito Internet: www.bav.admin.ch/grundlagen.
+
+Trasporto internazionale di merci pericolose per via navigabile interna.
+Acc. europeo
+
+0.747.208
 
 e.
 
@@ -199,6 +198,7 @@ Diritto degli Stati
 
 Ogni Parte Contraente conserva il diritto di regolare o vietare l’ingresso di merci
 pericolose nel suo territorio per ragioni diverse dalla sicurezza nel corso del trasporto.
+
 3
 
 0.747.208
@@ -352,7 +352,8 @@ Art. 13
 
 Cessazione
 
-(1) Se, dopo l’entrata in vigore del presente Accordo, il numero delle Parti Contraenti è minore di cinque per un periodo di dodici mesi consecutivi, il presente Accordo cessa di produrre i suoi effetti alla fine del citato periodo di dodici mesi.
+(1) Se, dopo l’entrata in vigore del presente Accordo, il numero delle Parti Contraenti è minore di cinque per un periodo di dodici mesi consecutivi, il presente
+Accordo cessa di produrre i suoi effetti alla fine del citato periodo di dodici mesi.
 (2) Nel caso venga concluso un accordo mondiale per la regolazione del trasporto
 multimodale di merci pericolose, tutte le disposizioni del presente Accordo, con
 l’esclusione di quelle riguardanti esclusivamente le vie navigabili interne, la costruzione e l’equipaggiamento delle navi, il trasporto alla rinfusa o in cisterna che siano

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/153"
 title: "Europäisches Übereinkommen vom 26. Mai 2000 über die internationale Beförderung von gefährlichen Gütern auf Binnenwasserstrassen (ADN) (mit V)"
 short: "ADN"
 lang: "de"
-version: "2014-01-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/153/20140115/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-153-20140115-de-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/153/20150101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-153-20150101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Von der Bundesversammlung genehmigt am 1. Oktober 20101
 Schweizerische Beitrittsurkunde hinterlegt am 8. Februar 2011
 In Kraft getreten für die Schweiz am 8. März 2011
 
-(Stand am 15. Januar 2014)
+(Stand am 1. Januar 2015)
 
 Die Vertragsparteien,
 in dem Wunsche, gemeinsam einheitliche Prinzipien und Regeln aufzustellen mit
@@ -129,10 +129,11 @@ d.
 der Seeschifffahrtsstrassen auf dem Gebiet einer Vertragspartei, die nach
 dem innerstaatlichen Recht für die Befahrung mit Schiffen zugelassen sind;
 
-Die ADN-Verordnung wird in der AS nicht veröffentlicht. Sie wurde am 2. Okt. 2012 auf
-den 1. Jan. 2013 in Kraft gesetzt (AS 2012 7483). Sie kann beim Bundesamt für Verkehr,
-Mühlestrasse 6, 3063 Ittigen, gratis eingesehen oder im Internet unter
-www.bav.admin.ch/grundlagen abgerufen werden.
+Die ADN-Verordnung und ihre Änd. werden in der AS nicht veröffentlicht.
+Sie wurden vom Generalsekretär der Vereinten Nationen in Anwendung von Artikel 20
+am 2. Okt. 2012 (AS 2012 7483) und erneut am 2. Okt. 2014 auf den 1. Jan. 2015 in Kraft
+gesetzt (AS 2014 4709). Sie kann beim Bundesamt für Verkehr, Mühlestrasse 6,
+3063 Ittigen, gratis eingesehen oder im Internet unter www.bav.admin.ch/grundlagen abgerufen werden.
 
 Internationale Beförderung von gefährlichen Gütern
 auf Binnenwasserstrassen. Europäisches Übereink.
@@ -396,7 +397,8 @@ Vereinten Nationen erklären, dass dieses Übereinkommen ganz oder teilweise auf
 
 Schifffahrt
 
-den in der nach Absatz 3a oder 3b abgegebenen Erklärung genannten Binnenwasserstrassen gilt. Das Übereinkommen wird für die in der Notifikation genannten Binnenwasserstrassen einen Monat nach Eingang dieser Notifikation beim Generalsekretär wirksam.
+den in der nach Absatz 3a oder 3b abgegebenen Erklärung genannten Binnenwasserstrassen gilt. Das Übereinkommen wird für die in der Notifikation genannten
+Binnenwasserstrassen einen Monat nach Eingang dieser Notifikation beim Generalsekretär wirksam.
 Art. 15
 
 Streitigkeiten
