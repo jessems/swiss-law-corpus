@@ -3,168 +3,142 @@ jurisdiction: "AG"
 number: "495.235"
 title: "Museum Aargau Benutzungs- und Gebührenreglement Schloss Habsburg"
 lang: "de"
-version: "2013-07-01"
-source: "https://www.lexfind.ch/tolv/6152/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/6153/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1624"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-495.235
 Museum Aargau
+
 Schloss Habsburg
+
 CH-5245 Habsburg
+
 Tel.: +41 (0)848 871 200
+
 Fax: +41 (0)62 888 48 41
 
 Museum Aargau
-Benutzungs- und Gebührenreglement Schloss Habsburg
-gestützt auf § 17 Abs. 3 des Kulturgesetzes (KG) vom 31. März 2009 1)
 
-1.
+Benutzungs- und Gebührenreglement Schloss Habsburg 1
 
-Allgemeines
+gestützt auf § 17 Abs. 3 des Kulturgesetzes (KG) vom 31. März 2009 2
 
-Das Schloss Habsburg ist ein Denkmal von nationaler Bedeutung. Seine geschichtliche Bausubstanz
-darf durch die Nutzung in keiner Weise beeinträchtigt werden.
-Das Museum Aargau entscheidet über die Art der musealen Benutzung der Schlossanlage. Es kann
-einzelne Aufgabenbereiche an Dritte delegieren oder für solche Dritte beiziehen.
+# 1. Allgemeines
 
-2.
+Das Schloss Habsburg ist ein Denkmal von nationaler Bedeutung. Seine geschichtliche Bausubstanz darf durch die Nutzung in keiner Weise beeinträchtigt werden.
 
-Museum
+Das Museum Aargau entscheidet über die Art der musealen Benutzung der Schlossanlage. Es kann einzelne Aufgabenbereiche an Dritte delegieren oder für solche Dritte beiziehen.
 
-2.1.
+# 2. Museum
 
-Öffnungszeiten
+- 2.1. Öffnungszeiten
 
-Das Schloss Habsburg ist in der Regel vom 1. Oktober bis 30. April von 9.00 bis 24.00 Uhr täglich
-ausser am Montag und Dienstag und vom 1. Mai bis 30. September von 9.00 bis 24.00 Uhr täglich
-ausser am Montag dem Publikum zugänglich.
-Von Mitte Januar bis Mitte Februar bleibt das Schloss wegen Betriebsferien jeweils geschlossen.
-An allgemeinen Feiertagen ist das Schloss Habsburg geöffnet.
-Befristete Abweichungen und Schliesstage an Feiertagen etc. werden von der Museumsdirektion
-festgelegt und öffentlich bekannt gemacht.
+Das Museum auf Schloss Habsburg ist in der Regel vom 1. April bis 31. Oktober von 10.00 bis 22.00 Uhr täglich ausser Montag dem Publikum zugänglich. Vom 1. November bis 31. März ist das Museum jeweils von 11.00 bis 22.00 Uhr von Mittwoch bis Sonntag geöffnet. Während den Weihnachtsferien ist das Museum geschlossen.
 
-2.2.
+An allgemeinen Feiertagen ist das Museum auf Schloss Habsburg geöffnet.
 
-Eintritt
+Befristete Abweichungen und Schliesstage an Feiertagen etc. werden von der Museumsdirektion festgelegt und öffentlich bekannt gemacht.
+
+- 2.2. Eintritt
 
 Für den Besuch von Schloss Habsburg wird keine Eintrittsgebühr erhoben (siehe Ziffer 4.2.).
-An ausgewählten Veranstaltungen können Eintrittsgebühren erhoben werden.
 
-2.3.
+An ausgewählten Tagen (Internationaler Museumstag, Spezialveranstaltungen etc.) können Eintrittsgebühren erhoben werden.
 
-Geschichtsvermittlung
+- 2.3. Geschichtsvermittlung
 
-Es werden Führungen und Geschichtsvermittlungsangebote angeboten (siehe Ziffer 4.3.).
+Es werden Führungen und Geschichtsvermittlungsprogramme angeboten (siehe Ziffer 4.3.).
 
-2.4.
+- 2.4. Sonderöffnungen
 
-Verbote
+Besuche und Führungen ausserhalb der Öffnungszeiten sind auf Anfrage möglich (siehe Ziffer 4.4.).
 
-Das Rauchen ist im Schloss Habsburg strikte untersagt. Ausgenommen hiervon ist das Treppenhaus.
+Anfragen sind schriftlich einzureichen. Das Museum Aargau entscheidet abschliessend über Sonderöffnungen.
 
-1)
+- 2.5. Verbote
 
-SAR 495.200
+Das Rauchen ist in sämtlichen Räumen des Schlosses und Nebengebäuden strikte untersagt.
 
-1
+# 3. Veranstaltungen
 
-495.235
+- 3.1. Allgemeine Bestimmungen
 
-3.
+Als Veranstalter von öffentlichen kulturellen Anlässen tritt das Museum Aargau auf. Es kann die Veranstaltung Dritten übertragen.
 
-Veranstaltungen
+Die zum Restaurant gehörenden Räumlichkeiten können gemietet werden. Hierfür ist der Pächter des Restaurants anzufragen. Vermietungen seitens des Museum Aargau werden nicht angeboten.
 
-3.1.
+- 3.2. Nutzungsbestimmungen
 
-Allgemeine Bestimmungen
+### 3.2.1. Dekorationen
 
-Als Veranstalter von öffentlichen kulturellen Anlässen tritt das Museum Aargau auf. Es kann die
-Veranstaltung Dritten überlassen.
-Die zum Restaurant gehörenden Räumlichkeiten können gemietet werden. Hierfür ist der Wirt des
-Restaurants anzufragen.
-Vermietungen seitens des Museum Aargau werden nicht angeboten.
+Das Anbringen von Dekorationen an Wänden, Pfeilern und Decken im grossen Turm, im kleinen Burghof und im Bereich des Treppenhauses ist nicht gestattet.
 
-4.
+### 3.2.2. Film- oder Fotoaufnahmen
 
-Eintrittspreise und Gebühren (in Franken)
+Für Aufnahmen, die veröffentlicht werden, bedarf es einer Bewilligung des Museum Aargau. Der Zweck und die weitere Verwendung der Aufnahmen sind dem Museum Aargau frühzeitig schriftlich bekannt zu geben. Das Museum Aargau entscheidet abschliessend über die Bewilligung der Aufnahmen. Allfällige Kosten werden in Absprache mit dem Museum berechnet.
 
-4.1.
+### 3.2.3. Haftung
 
-Allgemeines
+Der Kanton lehnt bei Unfällen und Beschädigungen jede Haftung ab. Für Schäden an Gebäude und Mobiliar haftet gegenüber dem Kanton der Veranstalter beziehungsweise der Mieter. Der Abschluss einer Haftpflicht- und Veranstaltungsversicherung wird dringend empfohlen.
 
-Ist für eine Leistung nachfolgend keine Gebühr festgelegt, wird sie einer vergleichbaren Position
-zugeordnet oder sie wird nach Aufwand berechnet.
-Bei personellen Leistungen wird im Minimum eine Stunde verrechnet. Angebrochene Stunden werden
-voll verrechnet.
+# 4. Eintritte und Gebühren (in Franken)
 
-4.2.
+- 4.1. Allgemeine Bestimmungen
 
-Eintritte
+Ist für eine Leistung nachfolgend keine Gebühr festgelegt, wird sie einer vergleichbaren Position zugeordnet oder nach Aufwand berechnet.
+
+Bei personellen Leistungen wird im Minimum eine halbe Stunde verrechnet. Es wird auf die halbe Stunde aufgerundet abgerechnet.
+
+- 4.2. Eintritte
 
 Eintritte sind unentgeltlich.
 
-4.3.
+- 4.3. Führungen und Workshops
 
-Führungen und Workshops
+Führungen für Gruppen mit maximal 25 Personen.
 
-Führung (Gruppe max. 25 Personen, Dauer ca. 1 Std.)
-Führung (Gruppe max. 25 Personen, Dauer ca. 1.5 Std.)
-Führung Schulklassen (Dauer 1 Std.)
-Führung Schulklassen (Dauer 1.5 Std.)
-2 Begleitpersonen
-Workshops Geschichtsvermittlung
+Die Gebühren für Führungen richten sich nach Länge des Angebots.
 
-130.00
-150.00
-130.00
-150.00
-unentgeltlich
-nach Aufwand
+| Führungen | 80.00 – 170.00 |
+|---|---|
 
-Bei Verspätung besteht kein Anspruch auf die volle Dauer der Führung.
-Bei Fernbleiben wird die Gebühr in Rechnung gestellt.
+Die Gebühren für Spezialführungen und Workshops richten sich nach Länge des Angebots, benötigter Infrastruktur, anfallenden Materialkosten sowie personellem Aufwand.
 
-4.4.
+| Spezialführungen und Workshops | 130.00 pro Mitarbeiterin/Mitarbeiter und Stunde (minimal 130.00) zuzüglich Sachkosten |
+|---|---|
 
-Annullierung
+- 4.4. Sonderöffnungen
 
-Bei der Annullierung von Führungen und Vermittlungsangeboten von weniger als 15 Tagen vor dem
-reservierten Termin ist eine Annullierungsgebühr von Fr. 100.00 zu entrichten. Bei Absage oder
-Fernbleiben bei Führungen und Vermittlungsangeboten am Tag des Angebots werden die vollen
-Kosten in Rechnung gestellt. Bei Verspätung am Tag des Angebots besteht kein Anspruch auf die
-volle Dauer des Angebots.
+| Sonderöffnung des Museums | 120.00 pro Stunde (inklusive einer Aufsicht) zusätzliche Aufsichten 50.00 pro Aufsicht und Stunde Anzahl Aufsichten nach Aufwand |
+|---|---|
 
-Bei der Annullierung von Sonderöffnungen, Veranstaltungen und Anlässen wird wie folgt Rechnung
-gestellt
-– 60 bis 15 Tage vor dem reservierten Termin: Annullierungsgebühr von Fr. 100.00.
-– weniger als 15 Tagen vor dem Termin: Hälfte der Gebühren (ohne Eintritte) und der vereinbarten
-Leistungen (Personal, Verpflegung etc.).
-– Bei Absage oder Fernbleiben am Tag des Angebots werden die vollen Kosten in Rechnung
-gestellt.
+- 4.5. Annullierungen
 
-2
+Bei Annullierungen von Führungen und Vermittlungsangeboten wird wie folgt Rechnung gestellt:
 
-495.235
-5.
+- - weniger als 15 Tage vor dem reservierten Termin: Annullierungsgebühr von Fr. 100.00, beziehungsweise volle Gebühr bei Angeboten unter Fr. 100.00,
+- - bei Absage oder Fernbleiben am Tag des Angebots: Angebotsgebühr. Bei Verspätung am Tag des Angebots besteht kein Anspruch auf die volle Dauer des Angebots.
 
-Schlussbestimmung
+Bei Annullierungen von Sonderöffnungen wird wie folgt Rechnung gestellt:
+
+- - 60 bis 15 Tage vor dem reservierten Termin: Annullierungsgebühr von Fr. 100.00,
+- - weniger als 15 Tage vor dem reservierten Termin: 50% der Gesamtkosten inklusive vereinbarter Leistungen (Personal, Verpflegung),
+- - bei Absage oder Fernbleiben am reservierten Termin werden die Gesamtkosten inklusive vereinbarter Leistungen (Personal, Verpflegung) in Rechnung gestellt.
+
+# 5. Schlussbestimmung
 
 Bei vertraglichen Streitigkeiten gilt der Gerichtsstand Lenzburg.
 
-6.
+# 6. Inkrafttreten
 
-Inkrafttreten
+Das Reglement tritt auf den 1. Januar 2015 in Kraft.
 
-Das Reglement tritt auf den 1. Juli 2013 in Kraft.
+Wildegg, 17. Oktober 2014 Museum Aargau
 
-Lenzburg, 25. März 2013
+Jörn Wagenbach
 
-Museum Aargau
+Ziffer 4 vom Regierungsrat am 5. November 2014 genehmigt.
 
-Thomas Pauli-Gabi
-
-Ziffer 4 vom Regierungsrat am 3. April 2013 genehmigt.
-
-3
+[^1]: Stand 1. Januar 2015; AGS 2014/6-3 / 2014/6-22 2 SAR 495.200
