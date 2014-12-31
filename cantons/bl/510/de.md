@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "510"
 title: "Landwirtschaftsgesetz Basel-Landschaft"
 lang: "de"
-version: "2010-08-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/510/versions/1007/show_as_json"
+version: "2015-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/510/versions/1008/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2306"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Landwirtschaftsgesetz Basel-Landschaft
 
 (LG BL)
 
-Vom 08.01.1998 (Stand 01.08.2010)
+Vom 08.01.1998 (Stand 01.01.2015)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -488,7 +488,7 @@ beschliesst:[^2]
 
 ###### § 48 Vollzug durch die Gemeinden
 
-<sup>1</sup> Die Gemeinden unterstützen den Kanton bei der Durchführung von agrarpolitischen Massnahmen des Bundes und des Kantons, namentlich bei der Erhebung von Daten, den Feldkontrollen und soweit möglich bei der Beratung.
+<sup>1</sup> Die Gemeinden unterstützen den Kanton bei der Durchführung von agrarpolitischen Massnahmen des Bundes und des Kantons, namentlich bei der Erhebung von Daten, den Feldkontrollen, der Bekämpfung von Schadorganismen und, soweit möglich, bei der Beratung. \*
 
 <sup>2</sup> Die Gemeinden bezeichnen und entschädigen insbesondere:
 
@@ -539,7 +539,7 @@ GS 33.0073
 
 # Anhänge
 
-- [Anhang 1: Vademekum](https://bl.clex.ch/api/annex_document_dictionaries/556)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/560)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -592,6 +592,8 @@ GS 33.0073
 | 28.01.2010 | 01.08.2010 | § 43a | eingefügt | GS 37.119 |
 | 28.01.2010 | 01.08.2010 | § 46 Abs. 5 | geändert | GS 37.119 |
 | 28.01.2010 | 01.08.2010 | § 47 Abs. 2 | geändert | GS 37.119 |
+| 16.01.2014 | 01.01.2015 | § 48 Abs. 1 | geändert | GS 2014.045 |
+| 16.01.2014 | 01.01.2015 | Anhang 1 | Name und Inhalt geändert | GS 2014.045 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -644,6 +646,8 @@ GS 33.0073
 | § 46 Abs. 5 | 28.01.2010 | 01.08.2010 | geändert | GS 37.119 |
 | § 47 Abs. 1 | 17.10.2002 | 01.01.2003 | geändert | GS 34.781 |
 | § 47 Abs. 2 | 28.01.2010 | 01.08.2010 | geändert | GS 37.119 |
+| § 48 Abs. 1 | 16.01.2014 | 01.01.2015 | geändert | GS 2014.045 |
+| Anhang 1 | 16.01.2014 | 01.01.2015 | Name und Inhalt geändert | GS 2014.045 |
 
 [^1]: GS 29.276, SGS 100
 [^2]: In der Volksabstimmung vom 15. März 1998 angenommen.
