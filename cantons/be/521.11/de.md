@@ -3,516 +3,1035 @@ jurisdiction: "BE"
 number: "521.11"
 title: "Kantonale Verordnung über den Zivilschutz"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/111862/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/111879/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20781"
 format: "pdf"
 ---
 
-521.11
-27. Oktober 2004
+1
 
-Kantonale Verordnung über den Zivilschutz
-(Kantonale Zivilschutzverordnung, KZSV)
+521.11
+
+Kantonale Verordnung über den Zivilschutz (Kantonale
+Zivilschutzverordnung, KZSV)
+vom 03.12.2014 (Stand 01.01.2015)
+
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 78 des Kantonalen Bevölkerungsschutz- und Zivilschutzgesetzes (KBZG) vom 24. Juni
-2004 [BSG 521.1]),
+gestützt auf Artikel 47 Absatz 3, 62 Absatz 3, 82 Absatz 5 und 90 des Kantonalen Bevölkerungsschutz- und Zivilschutzgesetzes vom 19. März 2014 (KBZG) 1),
 auf Antrag der Polizei- und Militärdirektion,
 beschliesst:
-1. Zweck
-Art. 1
-Diese Verordnung regelt Zuständigkeiten, Aufgaben, Organisation und Finanzierung in den Bereichen
-Zivilschutz und Kulturgüterschutz.
-2. Grundsätze, Organisation
-Art. 2
-Standardstrukturen
-1 Die Standardstruktur umfasst
 
+1 Allgemein
+Art. 1
+1
+Diese Verordnung regelt die Organisation, Zuständigkeiten, Einsätze, Ausund Weiterbildung, Dienstgrade und Funktionsbezeichnungen sowie Finanzierung im Bereich Zivilschutz.
+
+2 Grundsätze und Organisation
+Art. 2
+Standardstruktur
+1
+Die Standardstruktur einer Zivilschutzorganisation (ZSO) umfasst
 a
+b
+c
+d
+e
+f
 
 das Kommando,
-
-b
-
 die Führungsunterstützung,
-
-c
-
 den Schutz und die Betreuung,
-
-d
-
-die Unterstützung,
-
-e
-
 den Kulturgüterschutz,
-
-f
-
+die Unterstützung,
 die Logistik.
+2
+Ausnahmen von der Standardstruktur und von den in Artikel 47 Absatz 2
+KBZG vorgegebenen Mindestbeständen können durch das Amt für Bevölkerungsschutz, Sport und Militär (BSM) bei speziellen topographischen und demographischen Voraussetzungen sowie unter Berücksichtigung der Gefahrenanalyse und Risikobeurteilung bewilligt werden.
 
-2 Ausnahmen von der in Artikel 47 Absatz 2 KBZG [BSG 521.1] vorgegebenen Standardstruktur und den
+1)
 
-vorgegebenen Mindestbeständen können durch das Amt für Bevölkerungsschutz, Sport und Militär (BSM)
-bewilligt werden
-a
+BSG 521.1
+* Änderungstabellen am Schluss des Erlasses
+15-5
 
-bei ungünstigen topographischen und demographischen Voraussetzungen,
+521.11
 
-b
-
-auf Grund der Gefahrenanalyse.
+2
 
 Art. 3
-Kantonale Formationen
-Kantonale Formationen werden gebildet für
-a
+Freiwilliger Schutzdienst
+1
+Personen, die freiwillig Schutzdienst leisten wollen, richten ein schriftliches
+Gesuch an die zuständige ZSO für Dienstleistungen in regionalen Formationen
+und an das BSM für Dienstleistungen in den kantonalen Formationen.
+2
 
-die psychologische und seelsorgerliche erste Hilfe,
+Dem Gesuch nach Absatz 1 ist die schriftliche Einwilligung des Arbeitgebers
+beizulegen. Bei einem Wechsel des Arbeitsgebers ist sie erneut einzuholen
+und der zuständigen ZSO vorzulegen.
+3
 
-b
+Die Übernahme des freiwilligen Schutzdienstes gilt nur für die Organisation,
+die über die Einteilung entschieden hat.
+4
 
-die Kontaktstelle bei einem Störfall der KKW,
-
-c
-
-den Bereich Strahlenschutz (Sachkundige),
-
-d
-
-die Führungsunterstützung der kantonalen Führungsorgane,
-
-e
-
-weitere Bereiche, je nach Beschluss des Regierungsrates.
-
+Personen, die freiwillig Schutzdienst leisten wollen, müssen im Rekrutierungszentrum die Tauglichkeitsprüfung ablegen und ärztlich als schutzdiensttauglich
+erklärt werden.
 Art. 4
-Zuteilung, Einteilung
-Die Einteilung in die kantonalen Formationen erfolgt mehrheitlich im Rahmen der Rekrutierung.
+Wohnsitzwechsel
+1
+Bei einem Wechsel des Wohnsitzes wird die oder der Schutzdienstpflichtige
+in die zuständige ZSO des neuen Wohnsitzes eingeteilt.
+2
+
+Bei Zustimmung der betroffenen ZSO können Schutzdienstpflichtige in einer
+ZSO ausserhalb des Wohnsitzes eingeteilt werden.
+3
+
+Die ZSO der Wohnsitzgemeinde entscheidet über die Einteilung der Schutzdienstpflichtigen.
+
+3 Zuständigkeiten
 Art. 5
-
-Freiwillige Dienstleistungen
-1 Wer freiwillig Schutzdienst leisten will, richtet ein schriftliches Gesuch an
-
+Polizei- und Militärdirektion
+1
+Die Polizei- und Militärdirektion, im Einvernehmen mit der Erziehungsdirektion,
 a
-
-die zuständige Zivilschutzorganisation für Dienstleistungen in kommunalen Formationen,
-
 b
 
-das BSM für Dienstleistungen in Formationen des Kantons.
-
-2 Die freiwillige Übernahme des Schutzdienstes gilt nur für die Organisation, die über die Einteilung
-
-entschieden hat.
-3. Zuständigkeiten
-Art. 6
-Polizei und Militärdirektion
-Die Polizei- und Militärdirektion, im Einvernehmen mit der Erziehungsdirektion
-a
-
-genehmigt die Verzeichnisse der Kulturgüter von nationaler und regionaler Bedeutung,
-
-b
-
-legt den Bedarf an kantonalen Kulturgüterschutzräumen zum Schutze der Sammlungen
-beweglicher Kulturgüter von öffentlichem Interesse fest,
-
-c
-
+legt den Bedarf an kantonalen Kulturgüterschutzräumen zum Schutze der
+Sammlungen beweglicher Kulturgüter von öffentlichem Interesse fest,
 ordnet besondere Schutzmassnahmen für gefährdete Kulturgüter an.
 
-Art. 7
-Amt für Bevölkerungsschutz, Sport und Militär
-1 Das BSM ist die für den Zivilschutz und Kulturgüterschutz verantwortliche Organisationseinheit.
-2 Dem BSM obliegen für den Bereich Zivilschutz folgende Aufgaben:
+Art. 6
+BSM
+1
+Das BSM ist die für den Zivilschutz zuständige Stelle der Polizei- und Militärdirektion.
+
+3
+2
+
+521.11
+Ihm obliegen für den Bereich Zivilschutz namentlich folgende Aufgaben:
 
 a
 
-Es legt im Zusammenhang mit dem Auftrag zur Systemsteuerung die Leistungsindikatoren und
-Standards namentlich in den Bereichen Ausbildung, Einsatz, Schutzbauten, Alarmierungs- und
-Übermittlungssysteme, Material, Personal und Kontrollführung fest.
-
 b
-
-Es sorgt für einheitliche Ausbildungsunterlagen.
-
 c
-
-Es überprüft periodisch den Vollzug der Zivilschutzmassnahmen und die Einsatzbereitschaft der
-Zivilschutzorganisationen und der Infrastruktur gestützt auf die Vorgaben von Bund und Kanton.
-
 d
-
-Es regelt Bereitstellung, Ausrüstung, Ausbildung und Kontrollführung der kantonalen
-Formationen, führt diese und setzt sie ein. [Fassung vom 23. 11. 2011]
-
 e
-
-Es koordiniert die grenzüberschreitende Hilfeleistung beim Einsatz von Zivilschutzformationen.
-
 f
-
-Es schafft die Voraussetzungen für eine elektronische Bewirtschaftung der für das Kontrollwesen
-notwendigen Daten.
-
 g
-
-Es genehmigt Organigramm und Bestandestabelle der Zivilschutzorganisationen.
-
 h
-
-Es bewilligt die Einsätze der Zivilschutzorganisationen zugunsten der Gemeinschaft anhand der
-Verordnung vom 6. Juni 2008 über Einsätze des Zivilschutzes zugunsten der Gemeinschaft
-(VEZG) [ SR 520.14] . [Fassung vom 23. 11. 2011]
-
 i
-
-Es entscheidet über Ausnahmeregelungen bei Instandstellungsarbeiten. [Fassung vom 23. 11.
-2011]
-
 k
 
-Es bewilligt die Gesuche um vorzeitige Entlassung aus der Schutzdienstpflicht zugunsten einer
-Partnerorganisation des Bevölkerungsschutzes. [Fassung vom 23. 11. 2011]
-
 l
+m
 
-Es genehmigt die Gesuche in den Bereichen Schutzbauten, Alarmierung und Übermittlung.
-[Fassung vom 23. 11. 2011]
-
-m Es besorgt das Inkasso und die Verwaltung der Ersatzbeiträge. [Fassung vom 23. 11. 2011]
 n
-
-Es überprüft die Wirkungsziele bei Katastrophen und in Notlagen. [Eingefügt am 23. 11. 2011]
-
 o
+1)
+2)
 
-Es erlässt Weisungen in seinem Zuständigkeitsbereich. [Eingefügt am 23. 11. 2011]
+Es legt im Zusammenhang mit dem Auftrag des Controllings und der Systemsteuerung die Leistungsindikatoren und Standards namentlich in den
+Bereichen Ausbildung, Einsatz, Personal und Kontrollführung fest und gibt
+Empfehlungen zur Materialbeschaffung ab.
+Es trägt die Verantwortung für einheitliche Ausbildungen (Grundausbildung, Zusatz- und Kaderausbildung sowie Kaderweiterbildung).
+Es koordiniert die Ausbildung mit dem Bund, den Ausbildungszentren für
+Zivilschutz des Kantons Bern und den anderen Kantonen.
+Es überprüft periodisch die Einsatzbereitschaft der ZSO gestützt auf die
+Vorgaben von Bund und Kanton.
+Es regelt die Bereitstellung, die Ausrüstung, die Ausbildung und die
+Kontrollführung der kantonalen Formationen, führt diese und setzt sie ein.
+Es entscheidet über die Zulassung zum freiwilligen Schutzdienst in den
+kantonalen Formationen.
+Es ist verantwortlich für die Einhaltung der gesetzlich festgelegten Obergrenzen bezüglich zulässiger Diensttage der Schutzdienstpflichtigen der
+kantonalen Formationen.
+Es koordiniert die überörtliche Hilfeleistung beim Einsatz von Zivilschutzformationen.
+Es genehmigt die Organisationsstruktur und die Bestandestabelle der
+ZSO.
+Es beurteilt und bewilligt die Einsätze der ZSO zugunsten der
+Gemeinschaft anhand der eidgenössischen Verordnung vom 6. Juni 2008
+über Einsätze des Zivilschutzes zugunsten der Gemeinschaft (VEZG) 1)
+durch Verfügung.
+Es beurteilt und bewilligt Instandstellungsarbeiten und entscheidet über
+Ausnahmeregelungen.
+Es beurteilt und bewilligt die Gesuche um vorzeitige Entlassung aus der
+Schutzdienstpflicht zugunsten von Partnerorganisationen gemäss Artikel
+20 des Bundesgesetzes vom 4. Oktober 2002 über den Bevölkerungsschutz und den Zivilschutz (Bevölkerungs- und Zivilschutzgesetz, BZG)2).
+Es entscheidet über Schadenersatzansprüche und Rückgriffsforderungen
+betreffend Schäden, die bei Schutzdienstleistungen von Zivilschutzangehörigen in seinem Zuständigkeitsbereich entstanden sind.
+Es erlässt Weisungen in seinem Zuständigkeitsbereich.
+SR 520.14
+SR 520.1
 
-3 Dem BSM obliegen, im Einvernehmen mit dem Amt für Kultur, für den Bereich Kulturgüterschutz
+521.11
 
-folgende Aufgaben:
+4
+
+3
+
+Dem BSM obliegen, im Einvernehmen mit dem Amt für Kultur, im Kulturgüterschutz folgende Aufgaben:
 a
-
-Es berät und unterstützt Vollzugsorgane und Private in Kulturgüterschutzfragen,
-
 b
-
-Es sorgt für den Vollzug der Kulturgüterschutzmassnahmen durch die zuständigen Stellen,
-
 c
 
-Es erlässt die nötigen Weisungen im Kulturgüterschutz.
+Es berät und unterstützt Vollzugsorgane und Private in Fragen des Kulturgüterschutzes.
+Es sorgt für den Vollzug der Kulturgüterschutzmassnahmen des Zivilschutzes durch die zuständigen Stellen.
+Es erlässt Weisungen im Kulturgüterschutz.
 
-Art. 8
+Art. 7
 Amt für Kultur
+1
 Das Amt für Kultur
 a
 
-stellt Antrag für die Aufnahme von Kulturgütern ins Verzeichnis der Objekte von nationaler und
-regionaler Bedeutung,
-
 b
+c
 
+bezeichnet die im Kanton Bern liegenden Kulturgüter von nationaler und
+regionaler Bedeutung und beantragt beim Bundesamt für Bevölkerungsschutz deren Aufnahme ins Schweizerische Inventar der Kulturgüter von
+nationaler und regionaler Bedeutung,
 erstellt und verwaltet die entsprechenden Sicherstellungsdokumentationen,
+unterstützt die Gemeinden bei der Auswahl und Dokumentation der zu
+schützenden Kulturgüter von lokaler Bedeutung.
 
-c
-
-unterstützt die Gemeinden bei der Auswahl und Dokumentation der zu schützenden Kulturgüter
-von lokaler Bedeutung.
-
-Art. 9
+Art. 8
 Staatsarchiv
-1 Das Staatsarchiv ist Fachstelle für die Betreuung der archivalischen Kulturgüter.
-2 Es sammelt, erschliesst und verwahrt das archivalische Kulturgut des Kantons, überwacht die
+1
+Das Staatsarchiv ist die Fachstelle für die Betreuung der archivalischen Kulturgüter.
+2
 
-historischen Abteilungen der Gemeinden und berät die Vollzugsorgane in Fragen der Erhaltung von
-archivalischen Kulturgütern.
+Die Aufgaben des Staatsarchivs im Kulturgüterschutz richten sich nach dem
+Gesetz vom 31. März 2009 über die Archivierung (ArchG)1).
+Art. 9
+Fachausschuss Zivilschutz (FAZS)
+1
+Der Fachausschuss Zivilschutz (FAZS) wird vom BSM zur Beratung von
+Grundsatzfragen des Zivilschutzes und von konkreten Projekten konsultiert.
+Dessen Mitglieder sind zudem für die Information der Zivilschutzkommandantinnen und Zivilschutzkommandanten in ihrer Verwaltungsregion zuständig.
+2
+
+a
+b
+c
+d
+1)
+
+Der FAZS besteht aus
+je einer delegierten Zivilschutzkommandantin oder einem delegierten Zivilschutzkommandanten der fünf Verwaltungsregionen,
+einer Vertreterin oder einem Vertreter der regionalen Ausbildungszentren,
+einer Delegierten oder eines Delegierten des bernischen Zivilschutzverbandes sowie
+Vertreterinnen und Vertretern des BSM.
+BSG 108.1
+
+5
+3
+
+521.11
+Das BSM leitet den FAZS und führt dessen Sekretariat.
+
+4
+
+Die Mitglieder des FAZS sowie allfällig beigezogene Expertinnen und Experten werden gemäss der Verordnung vom 2. Juli 1980 über die Taggelder und
+Reiseentschädigungen der Mitglieder staatlicher Kommissionen 1) entschädigt.
 Art. 10
-Gemeinde
-1 Die Gemeinde ist verantwortlich, dass unter Berücksichtigung der Vorgaben von Bund und Kanton im
-
-Zivilschutz geregelt werden [Fassung vom 23. 11. 2011]
+Gemeinden
+1
+Die Gemeinden sind namentlich verantwortlich für
 a
 
-die personellen und materiellen Mittel,
-
+die Bereitstellung der personellen und materiellen Mittel, die ausreichen,
+um eine Katastrophe oder Notlage in der Gemeinde im Verbund des Bevölkerungsschutzes gemäss Gefahrenanalyse zu bewältigen,
 b
-
-die Ausbildung der Schutzdienstpflichtigen,
-
+die Bereitstellung der personellen und materiellen Mittel, um im Rahmen
+der erhöhten Bereitschaft durch den Kanton koordiniert überörtlich eingesetzt werden zu können,
 c
-
-die Aufgebots- und Finanzkompetenzen,
-
+die Bereitstellung der personellen und materiellen Mittel, um gemäss Artikel 9 KBZG durch den Kanton koordiniert überörtlich eingesetzt werden
+zu können,
 d
-
-die Vorbereitung der Mobilisierung sowie der Mittel Schutzbauten, Alarmierung und Übermittlung,
-
+die Ausbildung der Schutzdienstpflichtigen gemäss Artikel 60 KBZG,
 e
-
-die Einsatzbereitschaft der baulichen und technischen Infrastruktur sowie der personellen und
-materiellen Mittel,
-
+die Bewilligung von freiwilligem Schutzdienst in den ZSO,
 f
-
-die periodische Nachführung der Zuweisungsplanung, [Fassung vom 23. 11. 2011]
-
+die Regelung der Aufgebots- und Finanzkompetenzen,
 g
-
-die Pflichten und Befugnisse der Kommandantin oder des Kommandanten der
-Zivilschutzorganisation und der Geschäftsleiterin oder des Geschäftsleiters der
-Zivilschutzorganisation sowie deren Stellvertretung. [Eingefügt am 23. 11. 2011]
-
-2 Im Weitern regelt er
-
+die Regelung der Pflichten und Befugnisse der Kommandantin oder des
+Kommandanten der ZSO, der Leiterin oder des Leiters der Zivilschutzgeschäftsstelle sowie deren Stellvertreterinnen oder Stellvertreter,
+h
+die Wahl und die Ernennung der Kommandantin oder des Kommandanten
+der ZSO, der Leiterin oder des Leiters der Zivilschutzgeschäftsstelle sowie deren Stellvertreterinnen oder Stellvertreter,
+i
+die Einhaltung der gesetzlich festgelegten Obergrenzen bezüglich zulässiger Diensttage der Schutzdienstpflichtigen,
+k
+die Erfassung der geleisteten Diensttage im Personalinformationssystem
+der Armee PISA gemäss den Vorgaben des Bundes und des BSM,
+l
+der Entscheid über Schadenersatzansprüche und Rückgriffsforderungen
+betreffend Schäden, die bei Schutzdienstleistungen von Zivilschutzangehörigen in ihrem Zuständigkeitsbereich entstanden sind.
+2
+Im Weiteren sind die Gemeinden verantwortlich für
 a
-
-das Vorgehen bei der Zusammenlegung der Zivilschutzorganisationen mehrerer Gemeinden,
-
 b
 
-den Vollzug der Massnahmen zur Steuerung des Schutzraumbaus und zur Werterhaltung und
-Betriebsbereitschaft von Schutzräumen, Anlagen und Material,
+1)
 
-c
+das Vorgehen bei der Zusammenlegung von ZSO mehrerer Gemeinden,
+die Bezeichnung der Kulturgüter von lokaler Bedeutung und die Genehmigung der entsprechenden Verzeichnisse.
+BSG 152.256
 
-die Bezeichnung der Kulturgüter von lokaler Bedeutung und die Genehmigung der
-entsprechenden Verzeichnisse,
+521.11
 
-d
-
-den Vollzug des elektronischen Datenflusses in die zentrale Datenbank Kontrollwesen des
-Kantons nach den Vorgaben des BSM.
+6
 
 Art. 11
-Zivilschutzkommando, Zivilschutzstelle
-Die Leitungen der Zivilschutzorganisationen (ZSO) besuchen periodisch die vom Kanton angeordneten
-Informations- und Ausbildungsanlässe.
-4. Einsätze
+Kantonale Formationen
+1
+Die kantonalen Formationen erfüllen Aufgaben in folgenden Bereichen:
+a
+b
+
+psychologische und seelsorgerliche erste Hilfe,
+Unterstützung bei der Bewältigung von Grossereignissen und Katastrophen im Zusammenhang mit atomaren, biologischen und chemischen Gefahren (ABC-Ereignisse),
+c
+Führungsunterstützung der kantonalen Führungsorgane,
+d
+Fachberatung für die regionalen ZSO im Kulturgüterschutz,
+e
+subsidiäre Einsätze zugunsten der regionalen ZSO,
+f
+zusätzliche Spezialaufgaben im Rahmen des Bevölkerungsschutzes, die
+durch regionale ZSO nicht abgedeckt werden können.
+2
+Die Einteilung in die kantonalen Formationen erfolgt in der Regel im Rahmen
+der Rekrutierung.
+3
+
+Schutzdienstleistende Spitzensportlerinnen und Spitzensportler, die dem Kaderförderprogramm der Swiss Olympic angehören, werden in die kantonale
+Formation eingeteilt.
+
+4 Einsätze
 Art. 12
-
 Aufgebot
-1 Das BSM regelt das Aufgebot der kantonalen Formationen.
-2 Es kann ZSO zu Einsätzen verpflichten und die zuständige Stelle der Gemeinde mit dem Aufgebot
+1
+Die Gemeinden regeln mit der für den Zivilschutz zuständigen Stelle das Verfahren für Aufgebote von Schutzdienstpflichtigen gemäss Artikel 54 KBZG.
+2
 
-beauftragen.
+Das BSM kann eine ZSO zu überörtlichen Einsätzen verpflichten und die für
+den Zivilschutz zuständige Stelle der Gemeinde mit dem Aufgebot beauftragen.
+3
+
+Es erstellt zur Sicherstellung der überörtlichen Hilfe bei Katastrophen oder in
+Notlagen eine Planung der erhöhten Einsatzbereitschaft über alle ZSO. Die
+Planung ist mehrjährig und wird mindestens ein Jahr im Voraus den ZSO bekannt gegeben.
+4
+
+Die Aufgebotskompetenz für die kantonalen Formationen liegt beim BSM.
+
 Art. 13
 Aufgebotsform, Aufgebotsfrist
-1 Aufgebote zu Dienstleistungen des Zivilschutzes erfolgen in der Regel schriftlich und mindestens 42
+1
+Aufgebote zu Dienstleistungen des Zivilschutzes erfolgen in der Regel schriftlich und mindestens 42 Tage vor dem Einsatz. In begründeten Ausnahmefällen
+sind kürzere Fristen zulässig.
+2
 
-Tage [Fassung vom 23. 11. 2011] vor dem Dienstanlass.
-2 Kürzere Fristen sind zulässig, wenn die Art des Einsatzes eine 42-tägige [Fassung vom 23. 11. 2011]
+Im Ereignisfall sind auch mündliche oder technisch übermittelte Aufgebote
+verbindlich.
 
-Frist nicht zulässt.
-3 Im Ereignisfall sind auch mündliche oder technisch übermittelte Aufgebote verbindlich.
-4 Ein mündliches oder elektronisch übermitteltes Aufgebot wird nachträglich in schriftlicher Form durch die
+7
 
-aufbietende Stelle bestätigt. [Eingefügt am 23. 11. 2011]
+521.11
+
+3
+
+Ein mündliches oder technisch übermitteltes Aufgebot wird den Schutzdienstpflichtigen nachträglich in schriftlicher Form durch die aufbietende Stelle bestätigt.
 Art. 14
-Dienstleistungspflicht
-Die Vorgaben des Bundes gemäss den Artikeln 7 bis 10 der Verordnung vom 5. Dezember 2003 über den
-Zivilschutz (Zivilschutzverordnung, ZSV [SR 520.11]) zu Einrückungspflicht, Erkrankungen und Unfälle vor
-dem Einrücken, Verschiebung von Dienstleistungen und Urlaub gelten auch für Einsätze, zu denen der
-Kanton oder die Gemeinde aufbietet.
-Art. 15
 Aufgebot Personalreserve
-1 Die in die Personalreserve eingeteilten Schutzdienstpflichtigen, welche eine Grundausbildung absolviert
-
-haben, werden aufgeboten
+1
+Die in die Personalreserve eingeteilten Schutzdienstpflichtigen werden nach
+Absolvieren der Grundausbildung aufgeboten
 a
 
-bei einer Katastrophe oder in einer Notlage, sofern die Anzahl der aktiv in einer
-Zivilschutzorganisation eingeteilten Schutzdienstpflichtigen nicht zur Bewältigung des Ereignisses
-ausreicht,
-
+bei einer Katastrophe oder in einer Notlage, sofern die Anzahl der aktiv in
+einer ZSO eingeteilten Schutzdienstpflichtigen nicht zur Bewältigung des
+Ereignisses ausreicht,
 b
-
-bei Instandstellungsarbeiten, sofern die aktiv eingeteilten Schutzdienstpflichtigen ihre jährliche
-Dienstpflicht gemäss Artikel 55 Absätze 2 und 3 KBZG erbracht haben,
-
+bei Instandstellungsarbeiten, sofern die Mittel gemäss Artikel 56 Absatz 2
+KBZG ausgeschöpft sind,
 c
+für Einsätze zugunsten der Gemeinschaft.
+2
+Angehörige der Personalreserve gemäss Absatz 1 müssen vor Einsatzbeginn
+ausgerüstet werden, absolvieren eine Sofortausbildung im Fachdienst und werden über den Einsatz und die Sicherheitsbestimmungen informiert und instruiert.
+Art. 15
+Katastrophen, Notlagen und Grossereignisse
+1
+Einsätze bei Katastrophen, Notlagen und Grossereignissen gemäss Artikel 2
+KBZG umfassen die Schadensbekämpfung, die Sofortmassnahmen zur Verhütung von Folgeschäden, die behelfsmässige Sicherstellung der überlebenswichtigen Infrastrukturen und die unaufschiebbaren Räumungsarbeiten.
+2
 
-für Einsätze zu Gunsten der Gemeinschaft.
-
-2 Angehörige der Personalreserven gemäss Absatz 1 werden vor Einsatzbeginn ausgerüstet und über
-
-den Einsatz und die Sicherheitsbestimmungen informiert.
+Das zuständige zivile Führungsorgan entscheidet zusammen mit den zuständigen Organen der Gemeinden über das Einsatzende bei Grossereignissen,
+Katastrophen und in Notlagen.
 Art. 16
-Abgrenzung der Einsätze
-1 Einsätze in Katastrophen und Notlagen umfassen die Schadenbekämpfung, die Sofortmassnahmen zur
+Instandstellungsarbeiten
+1
+Einsätze für Instandstellungsarbeiten resultieren aus einer Katastrophe, einer
+Notlage oder einem Grossereignis.
+2
 
-Verhütung von Folgeschäden, die behelfsmässige Sicherstellung der überlebenswichtigen Infrastrukturen
-und die unaufschiebbaren Räumungsarbeiten.
-2 Die zuständigen Führungsorgane bestimmen das Ende der Einsätze bei Katastrophen und in Notlagen.
-3 Einsätze für Instandstellungen resultieren aus einer Katastrophe oder einer Notlage.
+Instandstellungsarbeiten gemäss Artikel 56 KBZG, die nicht über die Jahresplanung gemäss Artikel 21 Absatz 1 bewilligt werden, sind dem BSM gemäss
+dessen Vorgaben spätestens 70 Tage vor Einsatzbeginn zur Prüfung einzureichen und durch dieses zu bewilligen. In begründeten Ausnahmefällen beträgt
+die Frist 20 Tage vor Einsatzbeginn.
 
-Art. 17 [Fassung vom 23. 11. 2011]
+521.11
+
+8
+
+Art. 17
 Einsätze zugunsten der Gemeinschaft
-Einsätze des Zivilschutzes zugunsten der Gemeinschaft erfüllen die Vorgaben der VEZG und werden vom
-BSM bewilligt.
+1
+Einsätze des Zivilschutzes zugunsten der Gemeinschaft gemäss Artikel 57
+KBZG haben die Vorgaben der VEZG zu erfüllen und sind beim BSM gemäss
+dessen Vorgaben spätestens 100 Tage vor Einsatzbeginn auf dem Dienstweg
+zu beantragen. In begründeten Ausnahmefällen beträgt die Frist 20 Tage vor
+Einsatzbeginn.
+2
+
+Das BSM bewilligt die Einsätze zugunsten der Gemeinschaft durch Verfügung.
+3
+
+Bei grossen regionalen Einsätzen im Zusammenhang mit Grossanlässen
+muss das BSM zu deren Koordination beigezogen werden.
+4
+
+Einsätze, die durch mehrere ZSO unterstützt werden, werden durch das BSM
+koordiniert. Die Einsatzführung obliegt grundsätzlich der lokal zuständigen
+ZSO.
+
+5 Ausbildung
 Art. 18
-Freiwillige Leistung von Einsätzen
-1 Die Absprache mit der Arbeitgeberin oder dem Arbeitgeber erfolgt durch den Schutzdienstpflichtigen.
-
-2 Die Zustimmung erfolgt schriftlich mit Unterschrift der Arbeitgeberin oder des Arbeitgebers.
-3 Arbeitslose holen beim zuständigen regionalen Arbeitsvermittlungsbüro das Einverständnis in
-
-schriftlicher Form ein.
-5. Ausbildung und Weiterbildung
-Art. 19
-Zuständigkeit
-1 Die Gemeinden führen die Ausbildung der Schutzdienstpflichtigen ihrer ZSO nach den Vorgaben des
-
-BSM durch.
-2 Auf Ersuchen der Gemeinden kann das BSM gegen Verrechnung besondere Ausbildungsanlässe
-
-organisieren und durchführen.
-Art. 20
-Kurse
-1 Die Gemeinden koordinieren die Kurse mit kleinen Teilnehmerzahlen unter sich.
-2 Die Koordination der Ausbildung mit andern Kantonen fällt in die Kompetenz des BSM.
-3 Lehrgänge für Spezialistinnen und Spezialisten sowie Kader sind nach Bedarf, jedoch mindestens alle
-
-zwei Jahre durchzuführen.
-4 Das BSM ist für die Durchführung des beim Kanton zu absolvierenden Teils der
-
-Kommandantenausbildung zuständig. [Eingefügt am 23. 11. 2011]
-Art. 21 [Fassung vom 23. 11. 2011]
 Aufgebot
-Aufgebote für Dienstleistungen nach Artikel 6 der Einführungsverordnung vom 23. November 2011 zum
-Bundesgesetz über den Bevölkerungsschutz und den Zivilschutz (EV BZG) [BSG 521.12] erfolgen durch
-die zuständigen Stellen des Kantons oder der Gemeinden mindestens 42 Tage vor Dienstbeginn.
-Art. 22
+1
+Aufgebote für Dienstleistungen nach Artikel 61 KBZG erfolgen durch die gemäss Artikel 60 KBZG zuständigen Stellen des Kantons oder der Gemeinden
+mindestens 42 Tage vor Dienstbeginn.
+Art. 19
 Wiederholungskurse
-1 Ziele der Wiederholungskurse sind
-
+1
+Ziele der Wiederholungskurse nach Artikel 61 Absatz 1 Buchstabe e KBZG
+sind
 a
+b
+c
 
 die Festigung der Fachkenntnisse,
+die Erreichung und Aufrechterhaltung der Einsatzbereitschaft,
+die Zusammenarbeit mit den Partnerorganisationen.
+2
+Die Gemeinden führen die Wiederholungskurse nach den Vorgaben des BSM
+durch.
+Art. 20
+Empfehlung zur Weiterausbildung
+1
+Zu Ausbildungen gemäss Artikel 61 Absatz 1 Buchstaben b bis d KBZG werden nur Zivilschutzangehörige zugelassen, die im letzten Dienst eine schriftliche Empfehlung der entsprechenden Ausbildungsinstitution beziehungsweise
+des Zivilschutzkommandos erhalten haben.
 
+9
+
+521.11
+
+Art. 21
+Einreichung Jahresplanung und Ausbildungsprogramm
+1
+Die Jahresplanung für die Wiederholungskurse gemäss Artikel 61 Absatz 1
+Buchstabe e KBZG und die planbaren Instandstellungsarbeiten sind durch die
+Zivilschutzkommandos dem BSM jährlich bis zum 15. November gemäss Vorlage des Kantons schriftlich einzureichen.
+2
+
+Das BSM prüft die Einhaltung der gesetzlichen Vorgaben und genehmigt die
+Jahresplanung.
+3
+
+Die vom BSM genehmigte Jahresplanung gilt als Bewilligung für Wiederholungskurse und planbare Instandstellungsarbeiten.
+4
+
+Eine Kopie des Grobkonzepts für die Wiederholungskurse gemäss den Vorgaben des Bundes und des BSM ist dem BSM 56 Tage vor Dienstbeginn vorzulegen.
+5
+
+Das BSM prüft das Grobkonzept inhaltlich und genehmigt es.
+
+Art. 22
+Informationsveranstaltungen
+1
+Das BSM führt Informationsveranstaltungen für die Kommandantinnen und
+Kommandanten der ZSO, für die Leiterinnen und Leiter der Zivilschutzgeschäftsstellen sowie für deren Stellvertreterinnen oder Stellvertreter durch.
+Art. 23
+Lehrpersonal
+1
+Das hauptamtliche Lehrpersonal der Zivilschutzausbildungszentren ist verpflichtet, die von Bund und Kanton angeordneten Vor- und Weiterbildungskurse
+zu besuchen.
+2
+
+Für die Ausbildung namentlich in den Bereichen Care-Team und Kulturgüterschutz sowie für einzelne Ausbildungssequenzen zu fachspezifischen Themen
+kann Fach- und Lehrpersonal eingesetzt werden, das die Voraussetzungen gemäss Artikel 62 Absatz 2 KBZG nicht erfüllt. Weitere Ausnahmen können durch
+das BSM bewilligt werden.
+
+6 Dienstgrade und Funktionsbezeichnungen
+Art. 24
+Dienstgrade und Funktionsbezeichnungen
+1
+Die Dienstgrade und die Funktionsbezeichnungen sind im Anhang geregelt.
+2
+3
+
+Schutzdienstleistende im Grade eines Korporals und höher bilden das Kader.
+
+Kommandantinnen und Kommandanten einer ZSO mit mehreren Kompanien
+bekleiden den Dienstgrad eines Majors, solche einer ZSO mit einer Kompanie
+jenen eines Hauptmanns.
+
+521.11
+
+10
+
+4
+
+Wo vorhanden, werden Stellvertretungsfunktionen immer einen Dienstgrad
+tiefer eingereiht als die jeweilige Hauptfunktion.
+Art. 25
+
+Zivilschutzausbildungszentrumsleiterinnen und -leiter sowie
+hauptamtliche Instruktorinnen und Instruktoren
+1
+Die Leiterinnen und Leiter der Zivilschutzausbildungszentren bekleiden den
+Dienstgrad eines Majors, hauptamtliche Instruktorinnen und Instruktoren jenen
+eines Hauptmanns.
+Art. 26
+Beförderung des Kaders
+1
+Kadermitglieder können erst nach der erfolgreichen Absolvierung der entsprechenden Ausbildung, die für die Ausübung einer höheren Funktion notwendig
+ist, durch die zuständige Stelle befördert werden.
+Art. 27
+Beförderung ohne Zusatzausbildung
+1
+Folgende Beförderungen können ohne Zusatzausbildung des Zivilschutzangehörigen durch die zuständige Stelle vollzogen werden:
+a
 b
-
-die Erreichung der Einsatzbereitschaft,
-
 c
 
-die Zusammenarbeit mit Partnerorganisationen.
-
-2 Die Gemeinden führen die Wiederholungskurse nach den Vorgaben des BSM durch.
-
-Art. 23
-Weiterbildung
-Die Weiterbildung der Kader und der Spezialistinnen und Spezialisten ist nach den Vorgaben des BSM
-durchzuführen und erfolgt im Rahmen zentraler oder dezentraler Vorkurse.
-Art. 24
-Dienstleistungspflicht
-Die Vorgaben des Bundes gemäss den Artikeln 7 bis 10 ZSV bezüglich Einrückungspflicht, Erkrankungen
-und Unfälle vor dem Einrücken, Verschiebung von Dienstleistungen und Urlaub gelten auch für
-Ausbildungsanlässe und Wiederholungskurse, zu denen der Kanton oder die Gemeinde aufbietet.
-Art. 25
-Lehrpersonal
-1 Das Lehrpersonal ist verpflichtet, die vom Kanton angeordneten Vor- und Weiterbildungskurse zu
-
-besuchen.
-2 Das Lehrpersonal setzt die Vorgaben des BSM um. [Fassung vom 23. 11. 2011]
-
-6. Schutzräume
-Art. 26
-Beurteilung der Schutzraumbaupflicht
-Massgebend für die Festlegung der Schutzraumbaupflicht ist die Anzahl Zimmer gemäss Baugesuch.
-Art. 27
-Kulturgüterschutz
-Bei Bauvorhaben sind die Eigentümerinnen und Eigentümer sowie die Besitzerinnen und die Besitzer von
-beweglichen Kulturgütern im Rahmen der technischen Möglichkeiten verpflichtet, Kulturgüterschutzräume
-zu erstellen oder zu dulden.
+Zivilschutzsoldaten zu Gefreiten,
+Korporale zu Wachtmeistern,
+Leutnants zu Oberleutnants.
+2
+Voraussetzung für eine Beförderung gemäss Absatz 1 ist eine überdurchschnittliche Qualifikation aus Ausbildungen und/oder Einsätzen, eine hohe
+Leistungsbereitschaft und die Absolvierung der jährlichen Ausbildungsdienste
+und der Einsätze.
 Art. 28
-Steuerung Schutzraumbau
-1 Die für den Arbeitsbereich (z.B. Industrie und Gewerbegebäude) erstellten Schutzräume können durch
+Spezialistinnen und Spezialisten
+1
+Basierend auf Artikel 1 Absatz 5 der Verordnung des VBS vom 9. Dezember
+2003 über die Funktionen, die Grade und den Sold im Zivilschutz (FGSV) [SR
+520.112] gelten die Schutzdienstleistenden folgender Funktionen als Spezialistinnen und Spezialisten:
+a
+b
+c
+d
+e
+f
+g
 
-die Gemeinde berücksichtigt werden, sofern eine Zuweisung der Bevölkerung möglich und zumutbar ist
-und die Bedingungen des Betriebes dies zulassen.
-2 Die Zuweisung der ständigen Wohnbevölkerung auf die Schutzräume ist mindestens alle fünf Jahre
+Personen mit Spezialistenfunktionen gemäss Artikel 1 Absatz 2 FGSV,
+Polycom-Spezialist/-in,
+Absturzsicherungsspezialist/-in,
+Tiefenrettungsspezialist/-in,
+Holzerspezialist/-in,
+Zuweisungsplanungsspezialist/-in (Zupla-Spezialist/-in),
+Dekontaminationsspezialist/-in (nur für Angehörige der kantonalen Formation),
 
-nachzuführen. [Fassung vom 23. 11. 2011]
+11
+
+521.11
+
+h
+
+Seuchenabwehrspezialist/-in (nur für Angehörige der kantonalen Formation).
+2
+Das BSM kann basierend auf Artikel 1 Absatz 5 FGSV weitere Spezialistenfunktionen bezeichnen.
+3
+
+Zur Erlangung einer Spezialistenfunktion gemäss Absatz 1 Buchstabe b bis h
+ist eine vom BSM anerkannte Zusatzausbildung zu absolvieren. Die Ernennung
+zur Spezialistin oder zum Spezialisten wird in diesen Fällen ausschliesslich
+durch das BSM vorgenommen.
+
+7 Finanzen
 Art. 29
-Gesuche zum privaten Schutzraumbau
-Bauherren reichen im Rahmen des Baubewilligungsverfahrens die Schutzraumbaugesuche oder
-Schutzraumbefreiungsgesuche nach den Vorgaben des BSM ein.
+
+Kostentragung im überörtlichen Einsatz bei Katastrophen, Notlagen oder Grossereignissen
+1
+Überörtliche Hilfe durch eine ZSO bei Katastrophen, in Notlagen oder bei
+Grossereignissen werden den Gesuchstellerinnen und Gesuchstellern mit einem Pauschalbetrag von 40 Franken pro Schutzdienstleistendem und Einsatztag verrechnet.
+2
+
+Das BSM passt den Pauschalbetrag in der Regel alle fünf Jahre der Teuerung
+an.
+3
+
+Im Pauschalbetrag von 40 Franken sind enthalten: Aufgebot, Sold,
+Administration, Zwischenverpflegung und Mittagessen, Kleiderreinigung und
+Spesen.
+4
+
+Weitere Rechnungsstellungen erfolgen nach Aufwand und vorgängiger Absprache mit der Führungskoordinatorin oder dem Führungskoordinator des
+BSM.
 Art. 30
-Gesuche im öffentlichen Schutzraumbau
-Bei einer Finanzierung aus dem Ersatzbeitragsfonds genehmigt das BSM die anrechenbaren Kosten. An
-Stelle einer Kostenabrechnung kann ein Pauschalbetrag pro Schutzplatz vereinbart werden.
-Art. 30a [Eingefügt am 23. 11. 2011]
-Erneuerung privater und öffentlicher Schutzräume
-Bei einer Finanzierung aus dem Ersatzbeitragsfonds der Gemeinde genehmigt das BSM die
-anrechenbaren Kosten.
+Kostentragung für Instandstellungen
+1
+Überörtliche Hilfe durch eine ZSO für Instandstellungen wird den Gesuchstellerinnen und Gesuchstellern gemäss Offerte der dienstbringenden ZSO verrechnet.
 Art. 31
-Schlusskontrollen bei neuen und erneuerten Schutzräumen
-1 Die Schlusskontrolle der privaten Schutzräume und die Durchsetzung der Mängelbehebung erfolgen
+Kostentragung für Einsätze zugunsten der Gemeinschaft
+1
+Bei einer überörtlichen Hilfe durch eine ZSO für Einsätze zugunsten der
+Gemeinschaft wird die Frage der Kostentragung in einer Leistungsvereinbarung mit den Gesuchstellerinnen und Gesuchstellern geregelt.
 
-durch die Gemeinde.
-2 Die Gemeinde erstellt eine Vollzugsmeldung zu Handen des BSM.
-3 Die Schlusskontrolle der öffentlichen Schutzräume und der Kulturgüterschutzräume sowie die
+521.11
 
-Durchsetzung der Mängelerhebung erfolgen durch das BSM.
+12
+
 Art. 32
-Periodische Kontrollen der bestehenden Schutzräume
-Die Gemeinden kontrollieren periodisch die bestehenden Schutzräume nach den Vorgaben des Bundes
-und des Kantons.
+Kostentragung im Bereich der Ausbildung
+1
+Einsätze von Personal des BSM in der Ausbildung (Klassenlehrer usw.) werden den Leistungsbestellerinnen und Leistungsbestellern in Rechnung gestellt.
+Die Tarife richten sich nach der Verordnung vom 22. Februar 1995 über die Gebühren der Kantonsverwaltung (Gebührenverordnung, GebV)1).
+2
+
+Der Kanton richtet für Informationsveranstaltungen nach Artikel 22 keine Entschädigung aus. Die Gemeinden tragen die Kosten für Sold, Verpflegung,
+Transport und Unterkunft.
+3
+
+Bei Ausbildungen gemäss Artikel 61 Absätze 2 und 4 KBZG tragen die
+Gemeinden die Kosten für Sold, Verpflegung, Transport, Unterkunft sowie weitere externe Kosten. Der Anspruch auf Erwerbsersatz ist gewährleistet.
+
+8 Übergangs- und Schlussbestimmungen
 Art. 33
-Aufhebung von Schutzräumen
-1 Gesuche um Aufhebung von Schutzräumen sind über die Gemeinde an das BSM einzureichen.
-2 Das BSM entscheidet nach Vorgabe des Bundes über das Gesuch.
-
-7. Anlagen
-
+Übergangsregelung
+1
+Solange eine ZSO nicht an die entsprechenden Systeme angeschlossen ist,
+entfällt die Verpflichtung zur Erfassung der geleisteten Diensttage im Personalinformationssystem der Armee PISA gemäss Artikel 10 Absatz 1 Buchstabe k.
 Art. 34
-1 Der Regierungsrat bestimmt, ob nicht nach Bundesrecht erstellte kantonseigene Schutzanlagen
-
-bereitgestellt oder aufgehoben werden müssen.
-2 Für die bereitzustellenden Anlagen legt er die Betriebsbereitschaft fest.
-
-8. Finanzen
-Art. 35
-Kostentragung für Einsätze des Zivilschutzes zu Gunsten der Gemeinschaft
-Die Kosten für Sold, Verpflegung, Transport, Unterkunft und Aufgebot werden durch die aufbietende
-Stelle übernommen. Sie können den Leistungsempfängerinnen und Leistungsempfängern weiterbelastet
-werden.
-Art. 36
-Kostentragung im Bereiche der Ausbildung
-1 Einsätze von Personal des BSM in der Ausbildung (Klassenlehrer usw.) werden den
-
-Leistungsbestellerinnen und Leistungsbestellern in Rechnung gestellt. Die Tarife richten sich nach
-Verordnung vom 22. Februar 1995 über die Gebühren der Kantonsverwaltung (GebV [BSG 154.21]).
-2 Die Kosten für die Grund- und Kaderausbildung der Schutzdienstpflichtigen, welche später in eine
-
-kantonale Formation eingeteilt werden, sind den Gemeinden zurückzuerstatten.
-3 Der Kanton richtet für Ausbildungsanlässe nach Artikel 11 keine Entschädigungen aus. Die Gemeinden
-
-tragen die Kosten für Sold, Verpflegung, Transport und Unterkunft. Der Anspruch auf Erwerbsersatz wird
-gewährleistet.
-4 Die Gemeinden tragen die Kosten für Sold, Verpflegung, Transport und Unterkunft der vom Kanton
-
-gemäss Artikel 6 Absatz 2 EV BZG durchgeführten Kommandantenausbildung. Der Anspruch auf
-Erwerbsersatz wird gewährleistet. [Eingefügt am 23. 11. 2011]
-9. Schlussbestimmungen
-Art. 37
 Aufhebung eines Erlasses
-Die Kantonale Verordnung vom 30. Juni 1999 über den Zivilschutz (KZSV, BSG 521.11) wird aufgehoben.
-Art. 38
+1
+Die Kantonale Verordnung vom 27. Oktober 2004 über den Zivilschutz
+(Kantonale Zivilschutzverordnung, KZSV) (BSG 521.11) wird aufgehoben.
+Art. 35
 Inkrafttreten
-Diese Verordnung tritt am 1. Januar 2005 in Kraft.
-Bern, 27. Oktober 2004
+1
+Diese Verordnung tritt am 1. Januar 2015 in Kraft.
+2
+
+Sie ist in Anwendung der Artikel 7 und 8 des Publikationsgesetzes vom 18.
+Januar 19932) amtlich zu veröffentlichen (ausserordentliche Veröffentlichung).
+
+Bern, 3. Dezember 2014
+
+1)
+2)
+
+BSG 154.21
+BSG 103.1
+
 Im Namen des Regierungsrates
 Die Präsidentin: Egger-Jenzer
-Der Staatsschreiber: Nuspliger
-Anhang
-27.10.2004 V
-BAG 04–92, in Kraft am 1. 1. 2005
-Änderungen
-23.11.2011 EV
-zum Bundesgesetz über den Bevölkerungsschutz und den Zivilschutz, BAG 12–3 (Art. 17), in Kraft am 1.
-1. 2012
+Der Staatsschreiber: Auer
+
+13
+
+521.11
+
+Änderungstabelle - nach Beschluss
+Beschluss
+03.12.2014
+
+Inkrafttreten
+01.01.2015
+
+Element
+Erlass
+
+Änderung
+Erstfassung
+
+BAG-Fundstelle
+15-5
+
+521.11
+
+14
+
+Änderungstabelle - nach Artikel
+Element
+Erlass
+
+Beschluss
+03.12.2014
+
+Inkrafttreten
+01.01.2015
+
+Änderung
+Erstfassung
+
+BAG-Fundstelle
+15-5
+
+1
+
+521.11-A1
+
+Anhang 1 zu Artikel 24 Absatz 1
+(Stand 01.01.2015)
+
+Dienstgrade und Funktionsbezeichnungen
+1. Dienstgrade im Zivilschutz
+Funktion
+
+Dienstgrad
+(Abkürzung)
+
+Chef/-in Zivilschutz
+Kanton Bern
+
+Oberst
+
+BSM
+
+Stv Chef/-in Zivilschutz
+Kanton Bern
+
+Oberstleutnant
+(Oberstlt)
+
+BSM
+
+Kantonale/r ZivilschutzInspektor/-in
+
+Major (Maj)
+
+BSM
+
+Zivilschutzkommandant/-in
+
+Major (Maj)
+oder Hauptmann (Hptm)
+
+zuständige Stelle
+der ZSO
+
+Gradabzeichen
+
+Maj
+
+Zivilschutzkommandant/-in
+Stellvertreter/-in
+
+Ernennung
+durch
+
+Hptm
+
+Hauptmann
+(Hptm)
+oder Oberleutnant (Oblt)
+
+zuständige Stelle
+der ZSO
+Hptm
+
+Obtl
+
+2
+
+521.11-A1
+
+Funktion
+
+Dienstgrad
+(Abkürzung)
+
+Chef/-in Lage
+Chef/-in Telematik
+Chef/-in ABC-Schutz
+Chef/-in Logistische Koordination
+Chef/-in Kulturgüterschutz
+Zugführer/-in
+Betreuung
+Zugführer/-in
+Unterstützung
+
+Leutnant (Lt)
+(Beförderung
+zum Oberleutnant [Oblt]
+möglich)
+
+Chef/-in Logistisches
+Element
+
+Feldweibel
+(Fw)
+
+Zivilschutzkommandant/-in
+
+Rechnungs- und
+Haushaltsführer/-in
+
+Fourier (Four)
+
+Zivilschutzkommandant/-in
+
+Gruppenführer/-in Lage
+Gruppenführer/-in
+Telematik
+Gruppenführer/-in
+Betreuung
+Gruppenführer/-in
+Kulturgüterschutz
+Gruppenführer/-in
+Unterstützung
+Küchenchef/-in
+
+Korporal (Kpl)
+(Beförderung
+zum Wachtmeister [Wm]
+möglich)
+
+Zivilschutzkommandant/-in
+
+Gradabzeichen
+
+Lt
+
+Kpl
+
+Oblt
+
+Wm
+
+Ernennung
+durch
+
+Zivilschutzkommandant/-in
+
+3
+Funktion
+Spezialistenfunktionen
+gemäss Artikel 28 Absatz 1 Bst b bis h KZSV:
+Polycom-Spezialist/-in
+Absturzsicherungsspezialist/-in
+Tiefenrettungsspezialist/-in
+Holzerspezialist/-in
+Zuweisungsplanungsspezialist/-in
+(Zupla-Spezialist/-in)
+Dekontaminationsspezialist/-in (nur für
+Angehörige der kantonalen Formationen)
+Seuchenabwehrspezialist/-in (nur für Angehörige der kantonalen
+Formationen)
+Spezialistenfunktionen
+gemäss Artikel 1 Absatz
+2 FGSV:
+Zentralist/-in
+Polycom-Dispatcher/-in
+A-Spürer/-in
+Sachkundige/r
+Strahlenschutz
+Psychologische/r
+Nothelfer/-in
+Sanitäter/-in
+Fahrer/-in
+KulturgüterschutzSpezialist/-in
+Grundfunktionen gemäss Artikel 1 Absatz 2
+FGSV:
+Stabsassistent/-in
+Betreuer/-in
+Pionier/-in
+Anlagewart/-in
+Materialwart/-in
+Koch/Köchin
+
+521.11-A1
+Dienstgrad
+(Abkürzung)
+
+Zivilschutzsoldat (Sdt)
+(Beförderung
+zum Gefreiten
+[Gfr] möglich)
+
+Zivilschutzsoldat (Sdt)
+(Beförderung
+zum Gefreiten
+[Gfr] möglich)
+
+Zivilschutzsoldat (Sdt)
+(Beförderung
+zum Gefreiten
+[Gfr] möglich)
+
+Gradabzeichen
+
+Sdt
+
+Ernennung
+durch
+
+Gfr
+BSM
+
+Sdt
+
+Gfr
+
+Zivilschutzkommandant/-in
+
+Zivilschutzkommandant/-in
+Sdt
+
+Gfr
+
+4
+
+521.11-A1
+
+2. Funktionsbezeichnungen im Zivilschutz
+Funktion (Abkürzung)
+
+Funktionsbezeichnung
+
+Dienstgrad
+
+Stabsassistent/-in
+(Stabsassi)
+
+Zivilschutzsoldat (Sdt)
+oder Gefreiter (Gfr)
+
+Betreuer/-in (Betreu)
+
+Zivilschutzsoldat (Sdt)
+oder Gefreiter (Gfr)
+
+Pionier/-in (Pi)
+
+Zivilschutzsoldat (Sdt)
+oder Gefreiter (Gfr)
+
+Materialwart/-in (Matw)
+
+Zivilschutzsoldat (Sdt)
+oder Gefreiter (Gfr)
+
+Anlagewart/-in (Anlw)
+
+Zivilschutzsoldat (Sdt)
+oder Gefreiter (Gfr)
+
+Koch/Köchin (Koch)
+
+Zivilschutzsoldat (Sdt)
+oder Gefreiter (Gfr)
+
+Sanitäter/-in (San)
+
+Zivilschutzsoldat (Sdt)
+oder Gefreiter (Gfr)
+
+Fahrer/-in (Fhr)
+
+Zivilschutzsoldat (Sdt)
+oder Gefreiter (Gfr)
+
+5
+
+521.11-A1
+
+3. Dienstgrade und Funktionsbezeichnungen des Personals
+der Ausbildungszentren, des Care-Teams Kanton Bern sowie
+der Führungskoordinatorinnen und Führungskoordinatoren Front
+Funktion
+
+Dienstgrad
+(Abkürzung)
+
+Gradabzeichen
+
+Ernennung durch
+
+Leiter/-in Zivilschutzausbildungszentrum
+
+Major (Maj)
+
+zuständige Stelle
+des Zivilschutzausbildungszentrums
+
+Hauptamtliche/r Zivilschutzinstruktor/-in
+
+Hauptmann
+(Hptm)
+
+zuständige Stelle
+des Zivilschutzausbildungszentrums
+
+Leiter/-in Care-Team
+Kanton Bern
+
+Major (Maj)
+
+BSM
+
+Stv Leiter/-in Care-Team
+Kanton Bern
+
+Hauptmann
+(Hptm)
+
+BSM
+
+Einsatzleiter/-in Care-Team Hauptmann
+Kanton Bern
+(Hptm)
+
+BSM
+
+Care Profi
+
+Oberleutnant
+(Oblt)
+
+Care Giver
+
+Korporal (Kpl)
+
+kein
+GradBSM
+abzeichen
+kein
+GradBSM
+abzeichen
+
+6
+
+521.11-A1
+Funktion
+
+Führungskoordinator/-in
+Front
+
+Dienstgrad
+(Abkürzung)
+
+Major (Maj)
+
+Gradabzeichen
+
+Ernennung durch
+
+BSM
