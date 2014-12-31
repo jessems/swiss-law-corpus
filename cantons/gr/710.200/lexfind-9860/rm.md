@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "710.200"
 title: "Finanzhaushaltsverordnung für die Gemeinden"
 lang: "rm"
-version: "2012-12-01"
-source: "https://www.lexfind.ch/tolv/52400/rm"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/52411/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9860"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 710.200
 
 Ordinaziun da finanzas per las vischnancas
-dals 25-09-2012 (versiun dals 01-12-2012)
+dals 25-09-2012 (versiun dals 01-01-2015)
 
 sa basond sin l'art. 45 al. 1 da la constituziun chantunala1)
 relaschada da la regenza ils 25 da settember 2012
@@ -630,46 +630,15 @@ quota da l'indebitament brut;
 g)
 quota d'investiziun.
 2
-Per calcular quests indicaturs da finanzas valan las suandantas definiziuns:
-a)
-Grad da l'atgna finanziaziun: Il grad da l'atgna finanziaziun è l'atgna
-finanziaziun en pertschients da l'investiziun netta.
-b)
-Quota da la grevezza da tschains: La quota da la grevezza da tschains è la
-differenza tranter ils custs da tschains ed il retgav dal tschains en pertschients
-dal retgav current (retgav dal manaschi senza contribuziuns transitoricas,
-senza retgav finanzial, senza prelevaziuns da fonds e finanziaziuns spezialas,
-senza retgav extraordinari sco er senza scuntradas internas).
-c)
-Debit net en francs per abitanta u abitant: Il debit net è il chapital ester minus
-la facultad finanziala, dividì tras il dumber d'abitantas e d'abitants tenor
-STATPOP.
-d)
-Quota da l'atgna finanziaziun: La quota da l'atgna finanziaziun è l'atgna
-finanziaziun en pertschients dal retgav current (retgav dal manaschi senza
-contribuziuns transitoricas, senza retgav finanzial, senza prelevaziuns da fonds
-e finanziaziuns spezialas, senza retgav extraordinari sco er senza scuntradas
-internas).
-e)
-Quota dal servetsch da chapital: La quota dal servetsch da chapital èn ils custs
-nets dals tschains e las amortisaziuns ordinarias en pertschients dal retgav
-current (retgav dal manaschi senza contribuziuns transitoricas, senza retgav
-finanzial, senza prelevaziuns da fonds e finanziaziuns spezialas, senza retgav
-extraordinari sco er senza scuntradas internas).
-f)
-Quota da l'indebitament brut: La quota da l'indebitament brut correspunda als
-debits bruts en pertschients dal retgav current (retgav dal manaschi senza
-contribuziuns transitoricas, senza retgav finanzial, senza prelevaziuns da fonds
-e finanziaziuns spezialas, senza retgav extraordinari sco er senza scuntradas
-internas).
-g)
-Quota d'investiziun: La quota d'investiziun correspunda a las investiziuns
-bruttas (senza investiziuns extraordinarias e senza contribuziuns transitoricas)
-en pertschients da las expensas totalas consolidadas (expensas currentas senza
-amortisaziuns sin la facultad administrativa, senza contribuziuns transitoricas,
-senza apports a fonds ed a finanziaziuns spezialas, senza custs extraordinaris,
-senza scuntradas internas; plus las investiziuns bruttas senza investiziuns
-extraordinarias e senza contribuziuns transitoricas).
+Per calcular quests indicaturs da finanzas valan las definiziuns armonisadas per las
+vischnancas da l'entira Svizra. *
+a) * …
+b) * …
+c) * …
+d) * …
+e) * …
+f) * …
+g) * …
 
 7. Disposiziuns finalas
 Art. 31
@@ -677,15 +646,12 @@ Nova valitaziun da la facultad finanziala
 1
 Cun midar al MAC2 sto la facultad finanziala vegnir valitada da nov tenor
 l'artitgel 20.
-11
-
-710.200
 2
-
 En la bilantscha d'avertura sto il gudogn u la perdita che resulta da la nova
 valitaziun vegnir attribuì a la "reserva da la nova valitaziun da la facultad
 finanziala". A la fin da l'emprim onn da gestiun vegn il saldo da la reserva da la nova
-valitaziun transferì al conto "ulteriur agen chapital" e liquidà uschia.
+valitaziun transferì al conto "surpli da bilantscha / deficit da bilantscha" e liquidà
+uschia. *
 Art. 32
 Nova valitaziun da la facultad administrativa
 1
@@ -701,7 +667,12 @@ administrativa sto vegnir inditgà en l'agiunta.
 3
 Il gudogn da la nova valitaziun sto vegnir attribuì en la bilantscha d'avertura a la
 "reserva per l'augment da la valur pervia da la midada al MAC2" ed il saldo sto
-vegnir cudeschà a la fin da l'emprim onn sin il conto "ulteriur agen chapital".
+vegnir cudeschà a la fin da l'emprim onn sin il conto "surpli da bilantscha / deficit da
+bilantscha". *
+
+11
+
+710.200
 Art. 33
 Nova valitaziun da retenziuns e da posiziuns transitoricas
 1
@@ -710,8 +681,16 @@ valitadas da nov.
 2
 Il gudogn u la perdita da la nova valitaziun sto vegnir attribuì en la bilantscha
 d'avertura a la "reserva per l'augment da la valur pervia da la midada al MAC2" ed il
-saldo sto vegnir cudeschà a la fin da l'emprim onn sin il conto "ulteriur agen
-chapital".
+saldo sto vegnir cudeschà a la fin da l'emprim onn sin il conto "surpli da bilantscha /
+deficit da bilantscha". *
+Art. 33a *
+Rapport davart l'adattaziun da la bilantscha
+1
+Cun midar al MAC2 ston las midadas da la bilantscha vegnir fixadas e
+commentadas en in rapport. L'uffizi da vischnancas metta a disposiziun in model.
+2
+Il rapport vegn rendì enconuschent a la radunanza communala u al parlament
+communal avant l'emprim rendaquint tenor il MAC2.
 Art. 34
 Entrada en vigur
 1
@@ -724,18 +703,77 @@ Questa ordinaziun entra en vigur il 1. da december 2012.
 Tabella da las modificaziuns - tenor conclus
 Conclus
 25-09-2012
+16-12-2014
+16-12-2014
+16-12-2014
+16-12-2014
+16-12-2014
+16-12-2014
+16-12-2014
+16-12-2014
+16-12-2014
+16-12-2014
+16-12-2014
+16-12-2014
 
 Entrada en vigur
 01-12-2012
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
 
 Element
 relasch
+Art. 30 al. 2
+Art. 30 al. 2, a)
+Art. 30 al. 2, b)
+Art. 30 al. 2, c)
+Art. 30 al. 2, d)
+Art. 30 al. 2, e)
+Art. 30 al. 2, f)
+Art. 30 al. 2, g)
+Art. 31 al. 2
+Art. 32 al. 3
+Art. 33 al. 2
+Art. 33a
 
 Modificaziun
 emprima versiun
+midada
+aboliziun
+aboliziun
+aboliziun
+aboliziun
+aboliziun
+aboliziun
+aboliziun
+midada
+midada
+midada
+integraziun
 
 Publicaziun en la CUL
--
+2014-038
+2014-038
+2014-038
+2014-038
+2014-038
+2014-038
+2014-038
+2014-038
+2014-038
+2014-038
+2014-038
+2014-038
 
 13
 
@@ -744,20 +782,79 @@ Publicaziun en la CUL
 Tabella da las modificaziuns - tenor element
 Element
 relasch
+Art. 30 al. 2
+Art. 30 al. 2, a)
+Art. 30 al. 2, b)
+Art. 30 al. 2, c)
+Art. 30 al. 2, d)
+Art. 30 al. 2, e)
+Art. 30 al. 2, f)
+Art. 30 al. 2, g)
+Art. 31 al. 2
+Art. 32 al. 3
+Art. 33 al. 2
+Art. 33a
 
 14
 
 Conclus
 25-09-2012
+16-12-2014
+16-12-2014
+16-12-2014
+16-12-2014
+16-12-2014
+16-12-2014
+16-12-2014
+16-12-2014
+16-12-2014
+16-12-2014
+16-12-2014
+16-12-2014
 
 Entrada en vigur
 01-12-2012
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
 
 Modificaziun
 emprima versiun
+midada
+aboliziun
+aboliziun
+aboliziun
+aboliziun
+aboliziun
+aboliziun
+aboliziun
+midada
+midada
+midada
+integraziun
 
 Publicaziun en la CUL
--
+2014-038
+2014-038
+2014-038
+2014-038
+2014-038
+2014-038
+2014-038
+2014-038
+2014-038
+2014-038
+2014-038
+2014-038
 
 710.200-A1
 
