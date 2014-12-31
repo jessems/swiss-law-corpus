@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "780"
 title: "Umweltschutzgesetz Basel-Landschaft"
 lang: "de"
-version: "2014-10-01"
-source: "https://www.lexfind.ch/tolv/15198/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/222068/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3592"
 format: "pdf"
 ---
@@ -14,8 +14,7 @@ format: "pdf"
 780
 
 Umweltschutzgesetz Basel-Landschaft (USG BL)
-Vom 27. Februar 1991 (Stand 1. Oktober 2014)
-
+Vom 27. Februar 1991 (Stand 1. Januar 2015)
 Der Landrat des Kantons Basel-Landschaft,
 gestützt auf die §§ 63 Absatz 1, 112 und 113 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 19841),
 beschliesst:2)
@@ -37,7 +36,8 @@ Verursacherprinzip
 1
 Wer Massnahmen nach diesem Gesetz verursacht, trägt die Kosten dafür.
 2
-Vorbehalten bleiben die abweichenden Vorschriften in kantonalen Spezialgesetzen.
+Vorbehalten bleiben die abweichenden Vorschriften in kantonalen
+Spezialgesetzen.
 § 3
 Zusammenarbeit
 1
@@ -45,8 +45,8 @@ Der Kanton arbeitet im Umweltbereich mit den Gemeinden sowie den Nachbarkantonen
 Gemeinden und die Nachbarn über sie betreffende Angelegenheiten und sorgt
 wenn nötig für die Koordination.
 2
-Der Kanton kann Anlagen und Projekte, die dem Umweltschutz dienen und im
-kantonalen Interesse stehen, unterstützen oder sich daran beteiligen.
+Der Kanton kann Anlagen und Projekte, die dem Umweltschutz dienen und
+im kantonalen Interesse stehen, unterstützen oder sich daran beteiligen.
 
 1) GS 29.276, SGS 100
 2) In der Volksabstimmung vom 2. Juni 1991 angenommen.
@@ -94,12 +94,11 @@ Die Liste der im Verzeichnis enthaltenen Anlagen und Lager steht jeder Person zu
 § 6
 Kosten *
 1
-*
-...
+... *
 2
 ... *
 3
-Die Kosten für Massnahmen zur Verhinderung und Abwehr von Störfällen sowie zu deren Feststellung und Behebung werden dem Verursacher überbunden.
+Die Kosten für Massnahmen zur Verhinderung und Abwehr von Störfällen so wie zu deren Feststellung und Behebung werden dem Verursacher überbunden.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -167,16 +166,16 @@ GS 30.787
 
 780
 
-2
-
 Absatz 1 gilt nicht für Anlagen, deren Ausstoss an Schwefeldioxid und Stickoxiden nicht höher ist als beim Betrieb einer entsprechenden Anlage mit Heizöl
 «extra leicht».
 3
 Steht fest oder ist zu erwarten, dass in den Kantonen Basel-Landschaft oder
 Basel-Stadt ein Immissionsgrenzwert für Schwefeldioxid oder Stickstoffdioxid
-überschritten wird, so ordnet die kantonale Behörde an, dass in Neubauten und
-beim Ersatz von bestehenden Anlagen schadstoffarme Heizungsanlagen eingebaut werden. Der Regierungsrat legt die Anforderungen an schadstoffarme
-Heizungsanlagen fest.
+überschritten wird, so ordnet die kantonale Behörde an, dass in Neubauten
+und beim Ersatz von bestehenden Anlagen schadstoffarme Heizungsanlagen
+eingebaut werden. Der Regierungsrat legt die Anforderungen an schadstoffarme Heizungsanlagen fest.
+2
+
 § 10
 Emissionsgutschriften
 1
@@ -259,9 +258,9 @@ Sie berücksichtigen dabei eine bestehende Lärmvorbelastung nur in mehrheitlich
 klein gehalten werden; es darf in der Regel eine Bautiefe nicht übersteigen.
 3
 Das Verfahren für die Zuordnung richtet sich nach den Paragraphen 3–6 des
-Baugesetzes vom 15. Juni 19671).
+Baugesetzes vom 15. Juni 19674).
 
-1) GS 23.607, SGS 400
+4) GS 23.607, SGS 400
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -291,7 +290,9 @@ Sie treffen Massnahmen zur Verminderung und Beruhigung des privaten
 Motorfahrzeugverkehrs.
 3
 Sie sorgen durch bauliche, betriebliche, verkehrslenkende oder -beschränkende Massnahmen dafür, dass Fussgängerinnen und Fussgänger sowie der
-nichtmotorisierte und der öffentliche Verkehr gegenüber dem privaten Motorfahrzeugverkehr bevorzugt und vor vermeidbaren Behinderungen und Gefährdungen geschützt werden.
+nichtmotorisierte und der öffentliche Verkehr gegenüber dem privaten
+Motorfahrzeugverkehr bevorzugt und vor vermeidbaren Behinderungen und
+Gefährdungen geschützt werden.
 4
 Der Kanton setzt sich dafür ein, dass Umweltbelastungen durch Eisenbahn-,
 Flug- und Schiffsverkehr möglichst tief gehalten werden.
@@ -365,14 +366,14 @@ GS 30.787
 
 780
 
-4
-
 Ist die dezentrale Kompostierung nicht möglich oder nicht sinnvoll, sollen
 kompostierbare Abfälle unter Ausschöpfung ihres Energiepotenzials in zentralen Anlagen verwertet werden, soweit dies technisch möglich und wirtschaftlich
 ist. *
 5
 Die Gemeinden betreiben, unterstützen oder beteiligen sich an Kompostierungsanlagen für kompostierbare Abfälle, die weder dezentral kompostiert
 noch in zentralen Anlagen unter Ausschöpfung des Energiepotenzials verwertet werden können. *
+4
+
 § 21
 Sammlung der Siedlungsabfälle
 1
@@ -410,8 +411,7 @@ muss diese der Verkäuferin oder dem Verkäufer des ursprünglichen Produkts
 zurückgeben oder, wenn dies nicht möglich ist, einer öffentlichen Sammelstelle
 zuführen.
 2
-Wer im Detailhandel Produkte verkauft, die nach dem Gebrauch Sonderabfälle ergeben, muss diese zurücknehmen und für ihre Wiederverwertung
-oder Beseitigung sorgen. Wenn nötig leistet der Kanton dabei Unterstützung.
+Wer im Detailhandel Produkte verkauft, die nach dem Gebrauch Sonderabfälle ergeben, muss diese zurücknehmen und für ihre Wiederverwertung oder Beseitigung sorgen. Wenn nötig leistet der Kanton dabei Unterstützung.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 30.787
@@ -420,12 +420,12 @@ GS 30.787
 
 780
 
-3
-
 Die Gemeinden sorgen für die Sammlung von Sonderabfällen, die nicht der
 Verkäuferin oder dem Verkäufer zurückgegeben werden können, und für den
 Transport zu den Abfallanlagen oder zu den vom Kanton bezeichneten Sammelstellen. Der Kanton sorgt für die Wiederverwertung oder Beseitigung dieser
 Abfälle.
+3
+
 § 24
 Abfälle aus Industrie und Gewerbe
 1
@@ -459,9 +459,9 @@ kann für organische Abfälle aus Feld, Wald und Garten, die unter den gegebenen
 Bewilligungspflicht
 1
 Die Baubewilligung für eine Abfallanlage wird nur erteilt, wenn in der Region
-ein Bedürfnis für die Anlage besteht.1)
-1) Vom Bundesrat am 24. Oktober 1991 unter dem Vorbehalt genehmigt, «dass der Passus 'Bedürfnis in der Region' so
-ausgelegt wird, dass ein solches Bedürfnis auch dann besteht, wenn die zu bewilligende Abfallanlage einem überregiona len oder gesamtschweizerischen Bedürfnis entspricht und der vorgesehene Standort geeignet ist».
+ein Bedürfnis für die Anlage besteht.5)
+5) Vom Bundesrat am 24. Oktober 1991 unter dem Vorbehalt genehmigt, «dass der Passus 'Bedürfnis in der Region' so
+ausgelegt wird, dass ein solches Bedürfnis auch dann besteht, wenn die zu bewilligende Abfallanlage einem überregionalen oder gesamtschweizerischen Bedürfnis entspricht und der vorgesehene Standort geeignet ist».
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -470,8 +470,6 @@ GS 30.787
 10
 
 780
-
-2
 
 Für die folgenden Anlagen ist eine Betriebsbewilligung der kantonalen Behörde nötig:
 a.
@@ -495,8 +493,11 @@ b.
 die Kontrolle der Anlage und ihrer Schadstoffemissionen jederzeit
 gewährleistet ist.
 4
-Die Betreiberin oder der Betreiber einer Anlage zur Behandlung von Sonderabfällen ist verpflichtet, der kantonalen Behörde jährlich über Herkunft,
-Menge, Art und Zusammensetzung der behandelten Abfälle und über die Auswirkungen der Behandlung auf die Umwelt zu berichten. Die kantonale Behörde legt den Bericht zur Einsicht öffentlich auf.
+Die Betreiberin oder der Betreiber einer Anlage zur Behandlung von Sonderabfällen ist verpflichtet, der kantonalen Behörde jährlich über Herkunft, Menge,
+Art und Zusammensetzung der behandelten Abfälle und über die Auswirkungen der Behandlung auf die Umwelt zu berichten. Die kantonale Behörde legt
+den Bericht zur Einsicht öffentlich auf.
+2
+
 § 28
 Zuweisung der Abfälle zu den Abfallanlagen
 1
@@ -530,10 +531,10 @@ GS 30.787
 
 780
 
+Der Regierungsrat regelt die Sicherheitsleistungen im einzelnen, insbesondere ihre Höhe und die Frist, während der sie nach Abschluss der Deponie beim
+Kanton verbleiben.
 2
 
-Der Regierungsrat regelt die Sicherheitsleistungen im einzelnen, insbesondere ihre Höhe und die Frist, während der sie nach Abschluss der Deponie
-beim Kanton verbleiben.
 § 30
 Möglichkeiten des Kantons
 1
@@ -549,12 +550,13 @@ oder privaten Unternehmen Vereinbarungen über eine Beteiligung an solchen
 Anlagen oder über den gemeinsamen Betrieb treffen.
 4
 Der Kanton kann an die Erstellung und den Umbau von Abfallanlagen bis zur
-Höhe der entsprechenden Bundesleistungen Beiträge leisten, Darlehen gewähren oder Bürgschaften übernehmen.
+Höhe der entsprechenden Bundesleistungen Beiträge leisten, Darlehen
+gewähren oder Bürgschaften übernehmen.
 § 31
 Kosten
 1
 Der Kanton überwälzt die Kosten, die ihm für die Behandlung, Verwertung
-und Beseitigung der Abfälle sowie für die übrigen Aufwendungen der Abfallbewirtschaftung entstehen, den Lieferantinnen und Lieferanten der Abfälle.
+und Beseitigung der Abfälle sowie für die übrigen Aufwendungen der Abfallbe wirtschaftung entstehen, den Lieferantinnen und Lieferanten der Abfälle.
 2
 Für die Gemeinden richtet sich die Gebühr nach den durchschnittlichen
 Kosten aller Beseitigungsanlagen und der Menge der gelieferten Abfälle.
@@ -602,18 +604,15 @@ die mechanische Verdichtung des Bodens;
 e.
 Bodenerosion und Bodenschwund.
 § 34
-Bodenuntersuchungen
+Beratung in Fragen der umweltverträglichen Bewirtschaftung *
 1
-Landwirtschaftliche Betriebe und gewerbsmässige Gärtnereien müssen den
-Boden, den sie bewirtschaften, regelmässig auf wesentliche Bodeneigenschaften und den Gehalt an Pflanzennährstoffen untersuchen lassen.
+Der Kanton sorgt dafür, dass die landwirtschaftlichen Betriebe und die Gärtnereien in Fragen der umweltverträglichen Bodenbewirtschaftung und Düngung beraten werden. Die Beratung ist kostenlos. *
 2
-Der Kanton sorgt wenn nötig dafür, dass die Bodenproben in Laboratorien
-analysiert und ausgewertet werden. Er beteiligt sich an den Kosten.
+Die Gemeinden und der Kanton beraten die Bewirtschafterinnen und Bewirtschafter von Familien- und Pflanzlandgärten in gleicher Weise. *
 3
-Der Kanton sorgt dafür, dass die landwirtschaftlichen Betriebe und die Gärtnereien entsprechend den Untersuchungsresultaten über eine umweltverträgliche Bodenbewirtschaftung und Düngung beraten werden. Die Beratung ist
-kostenlos.
+…*
 4
-Die Gemeinden und der Kanton beraten die Bewirtschafterinnen und Bewirtschafter von Familien- und Pflanzlandgärten in gleicher Weise.
+…*
 § 35
 Erhaltung der Bodenfruchtbarkeit
 1
@@ -623,6 +622,9 @@ gewerbsmässigen Gärtnereien, die der langfristigen Erhaltung der Bodenfruchtba
 Das flächenweise Abbrennen von Ernterückständen auf landwirtschaftlichen
 Nutzflächen sowie das Abbrennen von Hecken, Feldgehölzen und Böschungen
 ist verboten.
+3
+Der Regierungsrat erlässt Bestimmungen über die Bodenbewirtschaftung für
+Gebiete, in denen die Bodenfruchtbarkeit stark gefährdet oder bereits beeinträchtigt ist.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -632,10 +634,6 @@ GS 30.787
 
 780
 
-3
-
-Der Regierungsrat erlässt Bestimmungen über die Bodenbewirtschaftung für
-Gebiete, in denen die Bodenfruchtbarkeit stark gefährdet oder bereits beeinträchtigt ist.
 § 36
 Verunreinigter Aushub
 1
@@ -671,14 +669,22 @@ und die sich daraus ergebenden Konsequenzen.
 Schneeräumung, Bekämpfung von Glatteis
 1
 Der Regierungsrat kann Gebiete bezeichnen, in denen die Verwendung von
-bestimmten Auftaumitteln zur Schneeräumung und zur Bekämpfung von Glatteis im Interesse der Erhaltung der Bodenfruchtbarkeit oder der Vegetation verboten ist.
+bestimmten Auftaumitteln zur Schneeräumung und zur Bekämpfung von
+Glatteis im Interesse der Erhaltung der Bodenfruchtbarkeit oder der Vegetation
+verboten ist.
 § 39
 Altlasten und Bodensanierung
 1
 Die kantonale Behörde ordnet die Sanierung von Altlasten und Bodenverunreinigungen an, die eine Gefahr für Mensch oder Umwelt darstellen. Ist nach
 dem Stand der Technik keine Sanierung möglich, so ordnet die Behörde Massnahmen an, welche für die bestmögliche Zurückhaltung der Schadstoffe an Ort
 sorgen.
-
+2
+Die Sanierung ist Aufgabe der Verursacherinnen und Verursacher. Können
+diese nicht ermittelt werden oder sind sie zahlungsunfähig, so übernimmt der
+Kanton die Sanierung.
+3
+Die kantonale Behörde führt ein Verzeichnis der Altlasten und wesentlichen
+Bodenverunreinigungen. Das Verzeichnis ist öffentlich.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 30.787
@@ -687,26 +693,17 @@ GS 30.787
 
 780
 
-2
-
-Die Sanierung ist Aufgabe der Verursacherinnen und Verursacher. Können
-diese nicht ermittelt werden oder sind sie zahlungsunfähig, so übernimmt der
-Kanton die Sanierung.
-3
-Die kantonale Behörde führt ein Verzeichnis der Altlasten und wesentlichen
-Bodenverunreinigungen. Das Verzeichnis ist öffentlich.
-
 6 Vollzug und Verfahren
 § 40
 Information und Beratung
 1
 Die kantonalen Behörden informieren regelmässig über Fragen des Umweltschutzes, den Stand der Umweltbelastung und die Möglichkeiten zur Verminderung dieser Belastung.
 2
-Die kantonalen Behörden führen Beratungen über Massnahmen zur Verhütung, Verminderung und Beseitigung von Umweltbelastungen durch. Sie
-können diese Aufgabe privaten Organisationen übertragen.
+Die kantonalen Behörden führen Beratungen über Massnahmen zur Verhütung, Verminderung und Beseitigung von Umweltbelastungen durch. Sie können diese Aufgabe privaten Organisationen übertragen.
 3
-Die Gemeinden informieren die Bevölkerung und das Gewerbe über Umweltschutzfragen, die in ihren Zuständigkeitsbereich gehören, insbesondere
-über die Abfallvermeidung, die Problematik der Abfallbeseitigung und die getrennten Abfallsammlungen.
+Die Gemeinden informieren die Bevölkerung und das Gewerbe über Umweltschutzfragen, die in ihren Zuständigkeitsbereich gehören, insbesondere über
+die Abfallvermeidung, die Problematik der Abfallbeseitigung und die getrennten
+Abfallsammlungen.
 § 41
 Ausbildung
 1
@@ -728,6 +725,11 @@ geben.
 2
 Der Kanton kann die Entwicklung und Einführung neuer Technologien, die zur
 Entlastung der Umwelt und insbesondere zur Abfallvermeidung führen, mit Beiträgen oder anderen Massnahmen unterstützen.
+§ 43
+Raumplanung
+1
+Beim Erlass und bei der Änderung von raumwirksamen Plänen berücksichtigen die kantonalen und die kommunalen Behörden die lufthygienischen und
+klimatologischen Verhältnisse sowie die Bodenfruchtbarkeit.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -737,16 +739,10 @@ GS 30.787
 
 15
 
-§ 43
-Raumplanung
-1
-Beim Erlass und bei der Änderung von raumwirksamen Plänen berücksichtigen die kantonalen und die kommunalen Behörden die lufthygienischen und
-klimatologischen Verhältnisse sowie die Bodenfruchtbarkeit.
 § 44
 Gebühren
 1
-Die kantonalen und die kommunalen Behörden erheben Gebühren für Bewilligungen, Kontrollen und Dienstleistungen nach diesem Gesetz und seinen
-Ausführungsbestimmungen.
+Die kantonalen und die kommunalen Behörden erheben Gebühren für Bewilligungen, Kontrollen und Dienstleistungen nach diesem Gesetz und seinen Ausführungsbestimmungen.
 § 45
 Umweltverträglichkeitsprüfung
 1
@@ -784,6 +780,10 @@ unsachgemässe Abfallbeseitigung.
 2
 Sie führen Ermittlungen über den Sachverhalt durch, insbesondere über die
 Häufigkeit und Stärke der Immissionen, und stellen im Rahmen ihrer Möglichkeiten den Verursacher fest.
+3
+Soweit die Gemeinden zuständig sind, treffen sie die nötigen Massnahmen.
+In den übrigen Fällen leiten sie ihre Feststellungen und Beurteilungen an die
+zuständige kantonale Behörde weiter.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -793,10 +793,6 @@ GS 30.787
 
 780
 
-3
-
-Soweit die Gemeinden zuständig sind, treffen sie die nötigen Massnahmen. In
-den übrigen Fällen leiten sie ihre Feststellungen und Beurteilungen an die zuständige kantonale Behörde weiter.
 § 49
 Selbstverpflichtung des Kantons und der Gemeinden
 1
@@ -845,6 +841,11 @@ Mit Busse wird bestraft: *
 a.
 wer gegen die Auskunftspflicht über gefährliche Anlagen und Lager verstösst oder wesentliche Veränderungen dieser Anlagen und Lager nicht
 umgehend meldet (§ 5);
+b.
+wer gegen die Meldepflicht für gewerbliche und industrielle Anlagen sowie für Feuerungsanlagen mit bedeutender Leistung verstösst (§ 7);
+c.
+wer in einer Feuerungs- oder Verbrennungsanlage einen verbotenen
+Brennstoff einsetzt (§ 9);
 * Änderungstabellen am Schluss des Erlasses
 
 GS 30.787
@@ -853,21 +854,15 @@ GS 30.787
 
 780
 
-b.
-
-wer gegen die Meldepflicht für gewerbliche und industrielle Anlagen sowie
-für Feuerungsanlagen mit bedeutender Leistung verstösst (§ 7);
-c.
-wer in einer Feuerungs- oder Verbrennungsanlage einen verbotenen
-Brennstoff einsetzt (§ 9);
 d.
+
 wer verwertbare Abfälle oder Sonderabfälle wiederholt oder in schwerwiegender Weise mit dem Siedlungsabfall vermischt (§§ 20 und 23);
 e.
 wer als Verkäuferin oder Verkäufer Sonderabfälle nicht zurücknimmt
 (§ 23);
 f.
-wer Siedlungs- oder Sonderabfälle aus Industrie oder Gewerbe nicht nach
-diesem Gesetz wiederverwertet oder beseitigt (§ 24);
+wer Siedlungs- oder Sonderabfälle aus Industrie oder Gewerbe nicht
+nach diesem Gesetz wiederverwertet oder beseitigt (§ 24);
 g.
 wer Baustellenabfälle oder Fahrzeuge nicht nach diesem Gesetz wiederverwertet oder beseitigt (§ 25);
 h.
@@ -895,43 +890,46 @@ mit Busse bis zu 10'000 Franken bestraft. *
 3
 Versuch und Gehilfenschaft sind strafbar.
 4
-Die Artikel 6 und 7 des Bundesgesetzes über das Verwaltungsstrafrecht1) gelten für strafbare Handlungen nach diesem Gesetz.
+Die Artikel 6 und 7 des Bundesgesetzes über das Verwaltungsstrafrecht 6) gelten für strafbare Handlungen nach diesem Gesetz.
 
-1) SR 313.0
+8 Änderung und Aufhebung bisherigen Rechts
+§ 52
+Änderung des Steuer- und Finanzgesetzes
+1
+Das Gesetz vom 7. Februar 1974 7) über die Staats- und Gemeindesteuern
+und den Finanzausgleich (Steuer- und Finanzgesetz) wird wie folgt
+geändert: ...8)
+
+6) SR 313.0
+7) GS 25.427, SGS 331
+8) GS 30.802
 
 * Änderungstabellen am Schluss des Erlasses
 
 GS 30.787
 
+18
+
 780
 
-18
-8 Änderung und Aufhebung bisherigen Rechts
-
-§ 52
-Änderung des Steuer- und Finanzgesetzes
-1
-Das Gesetz vom 7. Februar 1974 1) über die Staats- und Gemeindesteuern
-und den Finanzausgleich (Steuer- und Finanzgesetz) wird wie folgt
-geändert: ...2)
 § 53
 Änderung des Baugesetzes
 1
-Das Baugesetz vom 15. Juni 1967 wird wie folgt geändert: ... 3)
+Das Baugesetz vom 15. Juni 1967 wird wie folgt geändert: ... 9)
 § 54
 
 Änderung des Ergänzungsgesetzes zum Felderregulierungsgesetz
 1
-Das Gesetz vom 24. Januar 19464) über die Ergänzung des Gesetzes vom
-2. September 1895 betreffend Felderregulierungen und Anlegung von Feldwegen wird wie folgt geändert: ...5)
+Das Gesetz vom 24. Januar 1946 10) über die Ergänzung des Gesetzes vom
+2. September 1895 betreffend Felderregulierungen und Anlegung von Feldwegen wird wie folgt geändert: ...11)
 § 55
 Aufhebung bisherigen Rechts
 1
 Es werden aufgehoben:
 a.
-das Gesetz vom 5. März 19736) über die Lufthygiene,
+das Gesetz vom 5. März 197312) über die Lufthygiene,
 b.
-das Gesetz vom 5. Dezember 19747) über die Verwertung und Beseitigung von Abfällen (Abfallgesetz).
+das Gesetz vom 5. Dezember 1974 13) über die Verwertung und Beseitigung von Abfällen (Abfallgesetz).
 
 9 Schlussbestimmungen
 § 56
@@ -941,27 +939,26 @@ Die Gemeinden müssen innert 2 Jahren nach Inkrafttreten dieses Gesetzes
 Reglemente über Abfälle schaffen, die dem neuen Recht entsprechen.
 § 56a *
 
-Übergangsbestimmungen betreffend Deponien Feldreben,
-Rothausstrasse und Margelacker, Muttenz
+Übergangsbestimmungen betreffend Deponien Feldreben, Rothausstrasse und Margelacker, Muttenz
 1
 Der Regierungsrat ist beauftragt, im Rahmen der Umweltschutzgesetzgebung
 des Bundes eine unverzügliche und nachhaltige Lösung des Altlastenproblems
 bei den Muttenzer Deponien Feldreben, Rothausstrasse und Margelacker herbeizuführen.
-1)
-2)
-3)
-4)
-5)
-6)
-7)
+2
+Die bereits initialisierten Verhandlungen mit der Basler Chemisch-Pharmazeutischen Industrie sind beförderlich zum Abschluss zu bringen.
+3
+Verhandlungsziel muss eine Vereinbarung sein, in welcher - unter Wahrung
+des Bundesrechts - die Chemisch-Pharmazeutische Industrie
+a.
+ein klares Bekenntnis zum Trinkwasserschutz sowie zu einer möglichst
+hohen Beteiligung an der Finanzierung der notwendigen Untersuchungen
+und risikogerechten Sanierung bei den Muttenzer Deponien ablegt, und
 
-GS 25.427, SGS 331
-GS 30.802
-GS 30.803
-GS 19.363, SGS 515 B
-GS 30.803
-GS 25.127, SGS 786
-GS 25.771, SGS 784
+9) GS 30.803
+10) GS 19.363, SGS 515 B
+11) GS 30.803
+12) GS 25.127, SGS 786
+13) GS 25.771, SGS 784
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -971,30 +968,23 @@ GS 30.787
 
 780
 
-2
-
-Die bereits initialisierten Verhandlungen mit der Basler Chemisch-Pharmazeutischen Industrie sind beförderlich zum Abschluss zu bringen.
-3
-Verhandlungsziel muss eine Vereinbarung sein, in welcher - unter Wahrung
-des Bundesrechts - die Chemisch-Pharmazeutische Industrie
-a.
-ein klares Bekenntnis zum Trinkwasserschutz sowie zu einer möglichst
-hohen Beteiligung an der Finanzierung der notwendigen Untersuchungen
-und risikogerechten Sanierung bei den Muttenzer Deponien ablegt, und
 b.
+
 sich verpflichtet, einen Fonds für Härtefälle bereitzustellen zur Entlastung
 von Kleinen und Mittleren Unternehmen sowie von privaten Haus- und
-Grundeigentümern, für welche die Kosten einer notwendigen Untersuchung und einer risikogerechten Sanierung der Muttenzer Deponien zu einem Härtefall führen.
+Grundeigentümern, für welche die Kosten einer notwendigen Untersuchung und einer risikogerechten Sanierung der Muttenzer Deponien zu
+einem Härtefall führen.
+
 § 57
 Inkrafttreten
 1
-Der Regierungsrat bestimmt das Inkrafttreten dieses Gesetzes1), nachdem
+Der Regierungsrat bestimmt das Inkrafttreten dieses Gesetzes 14), nachdem
 der Bundesrat die Bestimmungen genehmigt hat, welche nach Artikel 37 des
-Bundesgesetzes vom 7. Oktober 19832) über den Umweltschutz der Genehmigung unterliegen.3)
+Bundesgesetzes vom 7. Oktober 198315) über den Umweltschutz der Genehmigung unterliegen.16)
 
-1) Vom Regierungsrat am 24. Dezember 1991 auf den 1. Januar 1992 in Kraft gesetzt.
-2) SR 814.01
-3) Vom Bundesrat am 24. Oktober 1991 genehmigt.
+14) Vom Regierungsrat am 24. Dezember 1991 auf den 1. Januar 1992 in Kraft gesetzt.
+15) SR 814.01
+16) Vom Bundesrat am 24. Oktober 1991 genehmigt.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1004,8 +994,8 @@ GS 30.787
 
 20
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -1194,6 +1184,66 @@ GS 2014.080
 aufgehoben
 
 GS 2014.080
+
+29.01.2015
+
+01.01.2015
+
+§ 34
+
+Titel geändert
+
+GS 2015.052
+
+29.01.2015
+
+01.01.2015
+
+§ 34 Abs. 1
+
+geändert
+
+GS 2015.052
+
+29.01.2015
+
+01.01.2015
+
+§ 34 Abs. 2
+
+geändert
+
+GS 2015.052
+
+29.01.2015
+
+01.01.2015
+
+§ 34 Abs. 3
+
+aufgehoben
+
+GS 2015.052
+
+29.01.2015
+
+01.01.2015
+
+§ 34 Abs. 4
+
+aufgehoben
+
+GS 2015.052
+
+29.01.2015
+
+01.01.2015
+
+Anhang 1
+
+Name und Inhalt geändert
+
+GS 2015.052
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1206,7 +1256,7 @@ GS 30.787
 Änderungstabelle - Nach Artikel
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -1354,6 +1404,56 @@ aufgehoben
 
 GS 2014.080
 
+§ 34
+
+29.01.2015
+
+01.01.2015
+
+Titel geändert
+
+GS 2015.052
+
+§ 34 Abs. 1
+
+29.01.2015
+
+01.01.2015
+
+geändert
+
+GS 2015.052
+
+§ 34 Abs. 2
+
+29.01.2015
+
+01.01.2015
+
+geändert
+
+GS 2015.052
+
+§ 34 Abs. 3
+
+29.01.2015
+
+01.01.2015
+
+aufgehoben
+
+GS 2015.052
+
+§ 34 Abs. 4
+
+29.01.2015
+
+01.01.2015
+
+aufgehoben
+
+GS 2015.052
+
 § 47
 
 13.12.2006
@@ -1393,6 +1493,16 @@ GS 35.1088
 eingefügt
 
 GS 37.801
+
+Anhang 1
+
+29.01.2015
+
+01.01.2015
+
+Name und Inhalt geändert
+
+GS 2015.052
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1427,6 +1537,14 @@ GS-Nr.
 In Kraft seit
 
 Bemerkungen
+
+29.01.2015
+
+2015.052
+
+01.01.2015
+
+LRV 2014-171
 
 20.02.2014
 
