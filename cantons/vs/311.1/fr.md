@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "311.1"
 title: "Einführungsgesetz zum Schweizerischen Strafgesetzbuch"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/96810/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/96812/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19067"
 format: "pdf"
 ---
@@ -197,13 +197,15 @@ Art. 18
 Autorités administratives
 Les autorités administratives chargées de l'exécution des peines et mesures
 sont:
-a) le département dont relève la sécurité (ci-après: département);
-b) abrogée 4
+a) le département
+dont relève la sécurité (ci-après: département);
+b) abrogée4
 c) le service de l’application des peines et mesures (SAPEM, ci-après:
-service); 4
-d) abrogée 4
-e) le département dont relèvent les finances publiques;
-f) le tribunal de police. 3
+service);4
+d) abrogée4
+e) le département dont relèvent
+les finances publiques;
+f) le tribunal de police.3
 Art. 19
 Département
 1
@@ -219,15 +221,17 @@ sociale du condamné;
 d) fixer la participation du condamné aux frais d'exécution de la peine ou de
 la mesure lorsqu'il refuse sans droit d'exécuter le travail qui lui est attribué
 (art. 46 al. 2 lettre c);
-
-311.1
--5e) rendre les décisions postérieures à un jugement pénal exécutoire qui ne
+e) rendre les décisions postérieures à un jugement pénal exécutoire qui ne
 sont pas attribuées à une autorité judiciaire ou à une autre autorité
 administrative.
 2
 Le département peut déléguer, par décision rendue publique, certaines de ses
-compétences au chef de service. 4
-Art. 20 4
+compétences au chef de service.4
+
+311.1
+-5Art. 20
+
+4
 
 Service: a) unités d'organisation
 
@@ -280,25 +284,25 @@ les offices régionaux de placement, l'Hôpital du Valais / Réseau Santé
 Valais, les centres médico-sociaux régionaux, les services officiels de la
 curatelle, les services de l'administration cantonale susceptibles de
 contribuer à la réinsertion des condamnés ainsi que les polices cantonale et
-municipales; 4
-
-311.1
--6b) des partenaires de droit privé disposés à soutenir la réinsertion des
+municipales;4
+b) des partenaires de droit privé disposés à soutenir la réinsertion des
 condamnés selon les modalités fixées dans une convention de
 collaboration.
 3
 Les services officiels de la curatelle et les partenaires de droit privé ont droit
-à une rémunération arrêtée par convention. 4
+à une rémunération arrêtée par convention.4
 4
 Le service négocie les conventions de collaboration, organise et coordonne
 l'activité des partenaires du réseau, et rémunère leurs prestations.
-Art. 23
+
+311.1
+-6Art. 23
 b) missions
 L'autorité de probation:
 a) fournit l'assistance de probation au sens du code pénal (art. 93 CP);
 b) assure le suivi des règles de conduite (art. 94 CP);
 c) fait rapport à l'autorité d'exécution en cas d'insoumission (art. 95 al. 3 CP);
-d) fournit l'assistance sociale facultative au sens du code pénal (art. 96 CP). 4
+d) fournit l'assistance sociale facultative au sens du code pénal (art. 96 CP).4
 Art. 24
 Département dont relèvent les finances publiques
 1
@@ -336,9 +340,7 @@ b) visiter les détenus et internés placés dans les établissements cantonaux
 ainsi que les détenus et internés jugés en Valais et placés dans les
 établissements d'autres cantons afin de contrôler l'exécution de leurs
 obligations, le respect de leurs droits et les conditions de vie dans
-
-311.1
--7l'établissement.
+l'établissement.
 Art. 27
 
 c) autorité compétente pour porter plainte en raison de la violation
@@ -347,9 +349,11 @@ Les autorités ayant qualité pour porter plainte en raison de la violation d'un
 obligation d'entretien sont:
 a) le service cantonal de l'action sociale;
 b) l'autorité de protection de l'enfant et de l'adulte, dans les cas où le service
-cantonal de l'action sociale n'est pas saisi du cas; 4
+cantonal de l'action sociale n'est pas saisi du cas;4
 c) le conseil municipal, si la commune verse une allocation d'assistance.
-Art. 28
+
+311.1
+-7Art. 28
 d) département dont relève la santé publique
 Le département dont relève la santé publique est l'autorité compétente pour
 recevoir, à des fins statistiques, les annonces en matière d'interruption de
@@ -394,13 +398,11 @@ peine pécuniaire (art. 35 al. 2 CP), il peut demander des sûretés sous forme 
 gage immobilier grevant un immeuble sis en Suisse, d'un cautionnement
 solidaire donné par une caution domiciliée en Suisse ou d'une garantie
 bancaire délivrée par un institut ayant son siège en Suisse.
-
-311.1
--8Abrogé 4
+4
+Abrogé4
 5
 Le recouvrement de la peine pécuniaire et de l'amende est arrêté, pour le
 surplus, dans une ordonnance du Conseil d'Etat.
-4
 
 2.2 Travail d'intérêt général
 Art. 31
@@ -409,8 +411,9 @@ Principes
 Le travail d'intérêt général est aménagé de telle manière que les atteintes aux
 droits de la personne condamnée soient globalement comparables à celles
 occasionnées par d'autres méthodes d'exécution.
-2
-Il est accompli au profit d'institutions sociales, d'oeuvres d'utilité publique ou
+
+311.1
+-8Il est accompli au profit d'institutions sociales, d'oeuvres d'utilité publique ou
 de personnes dans le besoin, ou encore pour le compte d'une administration
 (bénéficiaire). A défaut de bénéficiaire, cette peine peut être accomplie auprès
 d'un atelier exploité par l'Etat, exécutant des tâches au profit de la collectivité.
@@ -424,6 +427,8 @@ manquement commis par le condamné, et de tout incident causé ou subi
 par ce dernier;
 d) l'obligation pour le bénéficiaire d'attester de l'exécution du travail en fin
 d'exercice.
+2
+
 Art. 32
 Régime juridique
 1
@@ -453,9 +458,7 @@ condamnée lors de l'exécution du travail d'intérêt général.
 La personne condamnée qui exécute une peine sous la forme de travail
 d'intérêt général est assurée contre les risques d'accident, à titre supplétif, par
 l'Etat.
-
-311.1
--9Art. 33
+Art. 33
 Procédure
 1
 Dans le but de désigner le bénéficiaire, le service se renseigne sur la
@@ -470,7 +473,9 @@ attestation par laquelle elle déclare:
 a) ne pas être atteinte, à sa connaissance, d'une affection dangereuse pour
 autrui;
 b) être apte au travail qui lui est assigné;
-c) s'astreindre à un devoir de confidentialité à propos des faits parvenus à sa
+
+311.1
+-9c) s'astreindre à un devoir de confidentialité à propos des faits parvenus à sa
 connaissance lors de l'exécution de sa peine.
 4
 Si la personne condamnée ne respecte pas les conditions fixées dans
@@ -492,7 +497,7 @@ La procédure est arrêtée, pour le surplus, dans une ordonnance du Conseil
 d'Etat.
 
 2.3 Assistance de probation - Règles de conduite - Assistance
-sociale facultative
+sociale facultative - Mesures d'interdiction
 Art. 34
 Prononcé
 L'autorité judiciaire statue sur l'assistance de probation ou les règles de
@@ -514,9 +519,7 @@ prestation.
 4
 L'assistance au condamné peut être pluridisciplinaire afin de satisfaire à
 plusieurs problématiques. Au moment d'initier une collaboration
-
-311.1
-- 10 pluridisciplinaire, et en cours d'exercice, le service aménage des entretiens de
+pluridisciplinaire, et en cours d'exercice, le service aménage des entretiens de
 réseau réunissant tous les partenaires concernés. L'entretien de réseau a pour
 objectif:
 a) l'identification des problèmes faisant obstacle à l'insertion sociale;
@@ -527,7 +530,9 @@ d) l'évaluation périodique du processus d'insertion.
 5
 Les autres modalités de collaboration avec les partenaires du réseau sont
 arrêtées dans une ordonnance du Conseil d'Etat.
-Art. 36
+
+311.1
+- 10 Art. 36
 
 Prévention de la récidive, échec de la mise à l'épreuve,
 insoumission
@@ -559,6 +564,32 @@ b) le condamné exécutant sa peine en milieu ouvert.
 2
 Au besoin, le service procède aux démarches nécessaires auprès des
 partenaires du réseau probation.
+Art. 38a 5 Interdiction géographique
+1
+
+Le juge de l'application des peines et mesures est l'autorité compétente pour
+rendre toutes les décisions relatives à l'exécution de l'interdiction
+géographique.
+2
+Le service:
+a) introduit d'office la procédure devant le juge de l'application des peines et
+mesures en lui adressant un dossier complet ainsi qu'une proposition;
+b) exécute les décisions, en particulier procède à la programmation et à la
+pose de l'appareil technique pouvant servir à localiser le condamné,
+informe celui-ci sur les modalités et la finalité de la mesure, ainsi que sur
+la sanction en cas d'infraction à l'interdiction de contact ou de périmètre;
+c) accompagne le condamné pendant la durée de la mesure et prend les
+mesures commandées par les circonstances en cas d'inobservation de
+l'interdiction.
+3
+La police cantonale:
+a) réceptionne l'alerte communiquée par l'organe de surveillance technique en
+cas d'inobservation de l'interdiction;
+b) intervient sans délai auprès du condamné en infraction et le dénonce au
+service ainsi qu'au Ministère public.
+
+311.1
+- 11 -
 
 2.4 Casier judiciaire
 Art. 39
@@ -574,9 +605,7 @@ soumis à inscription et rendus par les autorités cantonales (art. 366 al. 1 et
 2 CP);
 b) la communication de faits survenus pendant le délai d'épreuve, nécessitant
 une décision par l'autorité compétente;
-
-311.1
-- 11 c) le contrôle et, si nécessaire, l'exécution des éliminations qui doivent être
+c) le contrôle et, si nécessaire, l'exécution des éliminations qui doivent être
 opérées d'office (art. 369 CP);
 d) l'information au public et aux autorités concernant le casier judiciaire
 informatisé.
@@ -619,7 +648,14 @@ CP). Demeure réservé le placement auprès d'établissements privés de
 condamnés exécutant une peine sous forme de semi-détention ou de travail
 externe, ou une mesure au sens des articles 59 à 61 et 63 alinéa 3 du code
 pénal (art. 379 CP).
-Art. 42a 4 Personnel pénitentiaire et personnel éducatif
+
+311.1
+- 12 Art. 42a
+
+4
+
+Personnel pénitentiaire et personnel éducatif
+
 1
 
 En fonction des principes retenus aux alinéas 2 et 3, le Conseil d'Etat arrête
@@ -633,9 +669,8 @@ Le recrutement, la formation et les conditions de travail doivent permettre au
 personnel de fournir un haut niveau de prise en charge des personnes
 détenues, conforme aux buts assignés par la loi pénale à l'exécution des peines
 et mesures privatives de liberté.
-
-311.1
-- 12 Le personnel a l'obligation:
+3
+Le personnel a l'obligation:
 a) de traiter chaque personne détenue avec humanité et dans le respect de sa
 dignité humaine;
 b) de s'abstenir d'utiliser la force sauf en cas de légitime défense, de tentative
@@ -644,8 +679,6 @@ recours et de manière proportionnée;
 c) de collaborer activement avec les autorités de surveillance.
 4
 Demeure réservée la législation sur le personnel de l'Etat.
-3
-
 Art. 43
 Plan d'exécution
 1
@@ -659,11 +692,11 @@ perfectionnement ainsi que les mesures d'encouragement à la fréquentation
 de ces cours en cas de détention de longue durée.
 2
 Il est établi par l'établissement, en collaboration avec la personne concernée
-ou son représentant légal; il est soumis pour approbation à l'office. 4
+ou son représentant légal; il est soumis pour approbation à l'office.4
 3
 Il peut être réévalué périodiquement, d'office ou sur requête.
 4
-Abrogé 4
+Abrogé4
 Art. 44 4
 1
 
@@ -681,7 +714,9 @@ e) travail et formation;
 f) loisirs et relations avec le monde extérieur;
 g) contrôles et inspections;
 h) procédure, réclamation et plainte;
-i) exécution en semi-détention et par journées séparées.
+
+311.1
+- 13 i) exécution en semi-détention et par journées séparées.
 2
 L'ordonnance doit:
 a) prendre en compte la Recommandation du Comité des Ministres aux Etats
@@ -694,15 +729,12 @@ exigences de la vie collective dans l'établissement;
 d) limiter le recours aux mesures de contrainte directes aux seuls cas où
 celles-ci sont indispensables au maintien de l'ordre, de la sécurité et du bon
 fonctionnement de l'établissement, ou encore pour des impératifs de
-
-311.1
-- 13 sécurité publique.
+sécurité publique.
+3
 Le recours contre une sanction disciplinaire est adressé à un juge du Tribunal
 cantonal. Il n'a pas d'effet suspensif, sauf décision contraire du juge saisi. La
 loi sur la procédure et la juridiction administratives est applicable pour le
 surplus.
-3
-
 Art. 45
 Travail, rémunération
 1
@@ -739,11 +771,14 @@ concurrence du prix de pension concordataire.
 Les frais d'exécution occasionnés par le condamné en provenance d'un autre
 canton sont réclamés à l'autorité de placement par le service, sous déduction
 de la participation du condamné à ces frais.
-4
-La décision fixant la participation du condamné aux frais d'exécution pour
+
+311.1
+- 14 La décision fixant la participation du condamné aux frais d'exécution pour
 refus sans droit d'exécuter un travail est sujette à recours au Conseil d'Etat,
 puis au Tribunal cantonal. La prétention de l'Etat se prescrit par un an dès la
 libération définitive, mais au plus tard par dix ans à compter de celle-ci.
+4
+
 Art. 47
 
 Frais médicaux
@@ -756,9 +791,7 @@ La prise en charge des primes de l'assurance obligatoire des soins, de la
 franchise, de la quote-part des coûts dépassant la franchise et de la
 contribution aux coûts d'hospitalisation, est arrêtée par la législation du canton
 dans lequel le détenu était régulièrement établi au moment de son arrestation
-
-311.1
-- 14 ou de son jugement.
+ou de son jugement.
 3
 Le service vérifie que le détenu soumis à la LAMal est assuré pour les soins
 et signale ce dernier à l'autorité compétente du canton dans lequel il était
@@ -802,7 +835,9 @@ Art. 50
 Placement thérapeutique institutionnel
 Sauf convention contraire, les articles 47 à 49 règlent la prise en charge des
 frais médicaux en cas de placement dans un établissement thérapeutique.
-Art. 51
+
+311.1
+- 15 Art. 51
 Risque d'accident et de maladie professionnels
 1
 Le service qui place un détenu contre rémunération hors de l'établissement
@@ -822,9 +857,7 @@ Composition
 1
 La commission pour l'examen de la dangerosité est une commission
 administrative interdisciplinaire, nommée par le Conseil d'Etat pour une
-
-311.1
-- 15 période administrative.
+période administrative.
 2
 Elle se compose:
 a) d'un représentant du Pouvoir judiciaire et d'un représentant du ministère
@@ -854,10 +887,9 @@ d'autres condamnés à l'examen de la commission.
 
 Chapitre 4: Droit de grâce
 Art. 54 1
+1
 
 Mémoire recours
-
-1
 
 Le recours en grâce doit être présenté sous la forme d'un mémoire signé par
 le condamné ou par son représentant autorisé. Le mémoire doit être adressé au
@@ -866,7 +898,9 @@ Conseil réservée à l'examen des recours en grâce.
 2
 Le recours en grâce doit être motivé et accompagné:
 a) des pièces nécessaires à l'examen du cas;
-b) des pièces donnant tous renseignements utiles sur la situation personnelle,
+
+311.1
+- 16 b) des pièces donnant tous renseignements utiles sur la situation personnelle,
 familiale, professionnelle et financière du recourant;
 c) d'une copie du (des) jugement(s) se rapportant à la cause;
 d) d'un extrait du casier judiciaire;
@@ -881,12 +915,9 @@ Enquête - Rapport
 1
 Le Conseil d'Etat procède à une enquête et établit un rapport qui est remis
 aux députés le jour prévu pour le traitement.
-
-311.1
-- 16 Il sera fait de ce rapport confidentiel un usage compatible avec les principes
-généraux régissant la protection de la personnalité.
 2
-
+Il sera fait de ce rapport confidentiel un usage compatible avec les principes
+généraux régissant la protection de la personnalité.
 Art. 56
 Effet suspensif
 1
@@ -923,6 +954,9 @@ En cas de rejet total ou partiel de la grâce, une nouvelle demande ne peut êtr
 introduite avant le délai d'une année à compter de la décision, sauf
 circonstance exceptionnelle dûment établie par le recourant.
 
+311.1
+- 17 -
+
 Chapitre 5: Droit pénal cantonal
 Art. 59 2
 
@@ -943,9 +977,7 @@ Règlements communaux
 Dans les limites de la législation fédérale et de l'article 61 de la présente loi,
 les communes sont compétentes pour légiférer sur les contraventions de
 police.
-
-311.1
-- 17 Art. 61
+Art. 61
 Prostitution de rue
 1
 La prostitution de rue est interdite aux endroits suivants:
@@ -982,7 +1014,9 @@ Art. 64
 Régime transitoire
 Les dispositions de la présente loi définissant les compétences des autorités
 judiciaires et administratives s'appliquent à l'exécution des jugements pénaux
-prononcés en application de l'ancien droit.
+
+311.1
+- 18 prononcés en application de l'ancien droit.
 Art. 65
 Modification du droit en vigueur
 1. La loi d'organisation judiciaire du 27 juin 2000 est modifiée comme il suit:
@@ -1001,14 +1035,10 @@ Procédure sommaire a) principe
 cf. texte modifié
 Art. 34k
 b) réclamation - appel
-
-311.1
-- 18 cf. texte modifié
-Art. 34l
 cf. texte modifié
-
+Art. 34l
 Procédure ordinaire
-
+cf. texte modifié
 Art. 66
 Prononcés pénaux administratifs
 1
@@ -1019,7 +1049,7 @@ Lorsque le recouvrement de l'amende est inexécutable par la voie de la
 poursuite, les autorités administratives compétentes interviennent auprès du
 juge de l'application des peines et mesures pour demander la conversion de
 l'amende en peine privative de liberté de substitution si la législation spéciale
-prévoit ce mode de recouvrement. 3
+prévoit ce mode de recouvrement.3
 Art. 67
 Abrogations
 1
@@ -1042,12 +1072,15 @@ Entrée en vigueur
 1
 Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi et édicte
 les dispositions d'exécution nécessaires.
-2
-Jusqu'à l'entrée en vigueur des ordonnances et règlements prévus par la
+
+311.1
+- 19 Jusqu'à l'entrée en vigueur des ordonnances et règlements prévus par la
 présente loi, demeurent en force, dans la mesure où leurs dispositions ne
 contreviennent pas aux règles susmentionnées, les ordonnances et règlements
 du Conseil d'Etat adoptés en exécution de la loi d'application du code pénal
 suisse du 16 mai 1990.
+2
+
 Art. 69
 Votation populaire
 1
@@ -1059,11 +1092,14 @@ Ainsi adopté en deuxième lecture en séance du Grand Conseil, à Sion, le
 14septembre 2006.
 Le président du Grand Conseil: Albert Bétrisey
 Le chef du Service parlementaire: Claude Bumann
-
-311.1
-- 19 Intitulé et modifications
+Intitulé et modifications
 
 1
+
+Publication
+RO/VS 2006, 24;
+320
+BO No 45/2008
 
 Nouvelle teneur selon ch. II de la
 modification du 9.10.2008 de la loi sur
@@ -1071,39 +1107,35 @@ l'organisation des Conseils et les rapports entre
 les pouvoirs
 2
 Nouvelle teneur selon l'art. 47 ch. 5 de la loi
+BO No 13/2009
 d'application du code de procédure pénale
+26/2010
 suisse du 11.02.2009
 3
 Nouvelle teneur selon ch. III de la loi
+BO No 39/2012
 modifiant le droit applicable à la poursuite et
 au jugement des contraventions de droit
 cantonal et communal, et au prononcé des
 amendes d'ordre du 13.09.2012
 4
 Nouvelle teneur selon le décret du 13.12.2012
+BO No 51/2012
 (valable jusqu'au 31.12.2017)
+5
+Modification du 13 novembre 2014
+BO No 51/2014; BO
+No 4/2015
 
 Powered by TCPDF (www.tcpdf.org)
-
-Publication
-RO/VS 2006, 24;
-320
-BO No 45/2008
 
 Entrée en
 vigueur
 1.01.2007
 1.03.2009
 
-BO No 13/2009
-26/2010
-
 1.01.2011
-
-BO No 39/2012
-
 1.01.2013
 
-BO No 51/2012
-
 1.01.2013
+01.01.2015
