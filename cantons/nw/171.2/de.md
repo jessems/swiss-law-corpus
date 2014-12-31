@@ -3,14 +3,13 @@ jurisdiction: "NW"
 number: "171.2"
 title: "Gesetz über den Finanzhaushalt der Gemeinden"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/69013/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/69016/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13481"
 format: "pdf"
 ---
 
-171.2 Gesetz über den Finanzhaushalt der Gemeinden
-(Gemeindefinanzhaushaltgesetz, GemFHG)
+171.2 Gesetz über den Finanzhaushalt der Gemeinden (Gemeindefinanzhaushaltgesetz, GemFHG)
 vom 21. Oktober 2009
 Der Landrat von Nidwalden,
 gestützt auf Art. 60 und in Ausführung von Art. 70–90 der Kantonsverfassung,
@@ -70,8 +69,8 @@ Gemeinden;
 
 die kommunalen Kommissionen.
 
-2 Es gilt unter Vorbehalt abweichender gesetzlicher Bestimmungen für selbständige Anstalten sowie für andere
-Behörden und Organisationen des kommunalen öffentlichen Rechts.
+2 Es gilt unter Vorbehalt abweichender Bestimmungen für selbständige Anstalten sowie für andere Behörden und
+Organisationen des kommunalen öffentlichen Rechts.
 
 Art. 3
 
@@ -102,8 +101,8 @@ Einnahmen, Ausgaben und Anlagen
 
 1 Einnahmen sind Zahlungen Dritter, die das Vermögen vermehren oder die mit Bezug auf das Verwaltungsvermögen
 erfolgen.
-
 2 Eine Ausgabe ist die Bindung von Finanzvermögen zur Erfüllung öffentlicher Aufgaben. Sie bedarf einer
+
 Rechtsgrundlage und eines Kredits.
 3 Eine Anlage ist ein Finanzvorfall, dem ein frei realisierbarer Wert gegenübersteht und der zu einer Umschichtung
 innerhalb des Finanzvermögens führt.
@@ -342,8 +341,8 @@ werden;
 
 Wirkungsorientierung: Die finanziellen Entscheidungen sind auf ihre Wirkung hin auszurichten. Die Wirkung einer
 Ausgabe kann anhand von Indikatoren bezogen auf die Zielerreichung und das Kosten-Leistungs-Verhältnis
-
 gemessen werden.
+
 B.
 
 Finanzplan
@@ -354,8 +353,10 @@ Zuständigkeiten und Verfahren
 
 1 Der Finanzplan ist vom administrativen Rat jährlich für die auf das Budget folgenden zwei Jahre zu erstellen. Der
 Finanzplan für die Investitionsrechnung wird für weitere zwei Jahre erstellt.
-2 Der administrative Rat leitet den Finanzplan dem zuständigen Organ zur Kenntnisnahme zu.
+2 Der administrative Rat leitet den Finanzplan der Finanzkommission und bei ausserordentlicher Organisation gemäss
 
+dem Gesetz über Organisation und Verwaltung der Gemeinden (Gemeindegesetz, GemG) 2 zusätzlich dem
+Einwohnerrat zur Kenntnisnahme zu. 5
 Art. 12
 
 Zweck
@@ -378,11 +379,11 @@ die finanz- und wirtschaftspolitisch relevanten Eckdaten;
 
 2.
 
-den Planaufwand und –ertrag;
+den Planaufwand und -ertrag;
 
 3.
 
-die Planinvestitionsausgaben und –einnahmen;
+die Planinvestitionsausgaben und -einnahmen;
 
 4.
 
@@ -561,10 +562,13 @@ Erfolgsrechnung
 Ergebnis je mit dem Aufwand- beziehungsweise dem Ertragsüberschuss aus, ferner das Gesamtergebnis, welches das
 Eigenkapital verändert.
 2 Aufwand und Ertrag gelten als ausserordentlich, wenn mit ihnen nicht gerechnet werden konnte und sie nicht zum
-operativen Bereich gehören. Als ausserordentlicher Aufwand respektive ausserordentlicher Ertrag gelten auch
-zusätzliche Abschreibungen, die Abtragung des Bilanzfehlbetrags sowie Einlagen in und Entnahmen aus Eigenkapital.
-3 Die Bildung und Auflösung von Vorfinanzierungen werden als ausserordentlicher Aufwand beziehungsweise als
-ausserordentlicher Ertrag verbucht.
+operativen Bereich gehören. Als ausserordentlicher Aufwand respektive ausserordentlicher Ertrag gelten Einlagen in das
+und Entnahmen aus dem Eigenkapital. 5
+3 Die Bildung und Auflösung von Vorfinanzierungen und finanzpolitischen Reserven werden als ausserordentlicher
+Aufwand beziehungsweise als ausserordentlicher Ertrag verbucht. 5
+4 Aus den finanzpolitischen Reserven sind Entnahmen nur bis zu einer Höhe von 10 Prozent des Nettosteuerertrages
+je Rechnungsjahr zulässig. 5
+5 Ein Aufwandüberschuss ist aus der finanzpolitischen Reserve zu decken, sofern kein Bilanzüberschuss besteht. 5
 
 Art. 26
 
@@ -776,7 +780,7 @@ Wechselkursdifferenzen;
 
 andere Bewegungen.
 
-5.
+E.
 
 Haushaltgleichgewicht und Beurteilung der Finanzlage
 
@@ -790,92 +794,45 @@ abzuschreiben; die entsprechenden Beträge sind im Budget zu berücksichtigen.
 
 Art. 35
 
-Finanzkennzahlen
+Finanzkennzahlen 5
 
-1 Die Finanzlage wird in erster Priorität anhand folgender Finanzkennzahlen aufgezeigt:
+1 Die Finanzlage wird anhand folgender Finanzkennzahlen aufgezeigt:
 
 1.
+
+Nettoschuld I und II je Einwohnerin beziehungsweise
+Einwohner in Franken;
+
+2.
 
 Nettoverschuldungsquotient;
 
-2.
+3.
 
 Selbstfinanzierungsgrad;
 
-3.
+4.
 
-Zinsbelastungsanteil.
-2 Finanzkennzahlen zweiter Priorität sind:
+Zinsbelastungsanteil;
 
-1.
-
-Nettoschuld in Franken je Einwohnerin beziehungsweise Einwohner;
-
-2.
+5.
 
 Selbstfinanzierungsanteil;
 
-3.
-
-Kapitaldienstanteil;
-
-4.
+6.
 
 Bruttoverschuldungsanteil;
 
-5.
-
-Investitionsanteil.
-3 Für die Berechnung dieser Finanzkennzahlen gelten folgende Definitionen:
-
-1.
-
-Nettoverschuldungsquotient: Der Nettoverschuldungsquotient ist die Differenz zwischen Fremdkapital und
-Finanzvermögen in Prozenten des Fiskalertrags;
-
-2.
-
-Selbstfinanzierungsgrad: Der Selbstfinanzierungsgrad ist die Selbstfinanzierung in Prozenten der Nettoinvestition;
-
-3.
-
-Zinsbelastungsanteil: Der Zinsbelastungsanteil ist die Differenz zwischen Zinsaufwand und Zinsertrag in Prozenten
-des laufenden Ertrags (betrieblicher Ertrag ohne durchlaufende Beiträge, Finanzertrag, Entnahmen aus Fonds und
-Spezialfinanzierungen, ausserordentlicher Ertrag sowie interne Verrechnungen);
-
-4.
-
-Nettoschuld in Franken je Einwohnerin beziehungsweise Einwohner: Die Nettoschuld ist das Fremdkapital
-abzüglich das Finanzvermögen oder alternativ berechnet das Verwaltungsvermögen abzüglich das Eigenkapital.
-Die Kennzahl kann berechnet werden mit oder ohne Darlehen und Beteiligungen beziehungsweise
-Grundkapitalien. Sie wird durch die Anzahl Einwohnerinnen und Einwohner geteilt;
-
-5.
-
-Selbstfinanzierungsanteil: Der Selbstfinanzierungsanteil ist die Selbstfinanzierung in Prozenten des laufenden
-Ertrags (betrieblicher Ertrag ohne durchlaufende Beiträge, Finanzertrag, Entnahmen aus Fonds und
-Spezialfinanzierungen, ausserordentlicher Ertrag sowie interne Verrechnungen);
-
-6.
-
-Kapitaldienstanteil: Der Kapitaldienstanteil ist der Nettozinsaufwand und die ordentlichen Abschreibungen in
-Prozent des laufenden Ertrags (betrieblicher Ertrag ohne durchlaufende Beiträge, Finanzertrag, Entnahmen aus
-Fonds und Spezialfinanzierungen, ausserordentlicher Ertrag sowie interne Verrechnungen);
-
 7.
 
-Bruttoverschuldungsanteil: Der Bruttoverschuldungsanteil entspricht den Bruttoschulden in Prozenten des
-laufenden Ertrags (betrieblicher Ertrag ohne durchlaufende Beiträge, Finanzertrag, Entnahmen aus Fonds und
-Spezialfinanzierungen, ausserordentlicher Ertrag sowie interne Verrechnungen);
+Investitionsanteil;
 
 8.
 
-Investitionsanteil: Der Investitionsanteil entspricht den Bruttoinvestitionen (ohne ausserordentliche Investitionen und
-durchlaufende Beiträge) in Prozenten des konsolidierten Gesamtaufwands (laufender Aufwand ohne
-Abschreibungen auf dem Verwaltungsvermögen, ohne durchlaufende Beiträge, ohne Einlagen in Fonds und
-Spezialfinanzierungen, ohne ausserordentlicher Aufwand, ohne interne Verrechnungen; zuzüglich der
-Bruttoinvestitionen ohne ausserordentliche Investitionen und ohne durchlaufende Beiträge).
+Kapitaldienstanteil.
+2 Für die Berechnung dieser Finanzkennzahlen gelten die Empfehlungen des Schweizerischen
 
+Rechnungslegungsgremiums für den öffentlichen Sektor (SRS-CSPCP) 6
 III.
 
 KREDITRECHT
@@ -895,6 +852,7 @@ Verpflichtungen einzugehen.
 beantragen.
 4 Kredite sind für jenen Zweck zu verwenden, für den sie bewilligt wurden.
 5 Nicht beanspruchte Kredite verfallen grundsätzlich.
+
 6 Kredite werden aufgrund sorgfältiger Schätzungen des voraussichtlichen Bedarfs festgelegt.
 
 B.
@@ -910,8 +868,8 @@ Verpflichtungskredit
 einzugehen.
 3 Der Rahmenkredit gibt die Ermächtigung, für mehrere in einem Programm zusammengefasste Einzelvorhaben bis
 zum bewilligten Betrag Verpflichtungen einzugehen.
-4 Verpflichtungskredite sind notwendig für einmalige neue Ausgaben für einen bestimmten Zweck über 250’000
-Franken sowie für wiederkehrende neue Ausgaben für einen bestimmten Zweck über 25’000 Franken.
+4 Verpflichtungskredite sind notwendig für einmalige neue Ausgaben für einen bestimmten Zweck über 250'000
+Franken sowie für wiederkehrende neue Ausgaben für einen bestimmten Zweck über 25'000 Franken.
 5 Verpflichtungskredite sind dem zuständigen Organ mit einem erläuternden Bericht zu unterbreiten.
 
 Art. 38
@@ -945,8 +903,8 @@ Verfall und Abrechnung
 1 Ein Verpflichtungskredit verfällt, wenn die Zeitdauer, für die er bewilligt wurde, abgelaufen ist, der Zweck erreicht ist
 oder das Vorhaben aufgegeben wird; dem zuständigen Organ ist die Abrechnung zu unterbreiten.
 2 Der administrative Rat kann bei ausserordentlichen Umständen die Geltungsdauer eines Verpflichtungskredites
-
 verlängern.
+
 Art. 42
 
 Kontrolle
@@ -964,11 +922,12 @@ Zusatzkredit
 2 Zeigt sich vor oder während der Ausführung eines Vorhabens, dass der bewilligte Verpflichtungskredit um über 5
 Prozent überschritten wird, muss der administrative Rat vor dem Eingehen neuer Verpflichtungen ohne Verzug einen
 Zusatzkredit anfordern; Abs. 3 und 4 bleiben vorbehalten.
-3 Bei einer Überschreitung bis 50’000 Franken muss kein Zusatzkredit eingeholt werden. Hingegen ist bei der
+3 Bei einer Überschreitung bis 50'000 Franken muss kein Zusatzkredit eingeholt werden. Hingegen ist bei der
 Abrechnung die Kostenüberschreitung zu begründen.
 4 Für teuerungsbedingte Mehrkosten muss kein Zusatzkredit eingeholt werden, falls die Ausgabenbewilligung eine
 Preisstandsklausel enthält. Vorbehalten bleiben zudem gebundene Ausgaben. Mehrkosten aufgrund von gebundenen
 Ausgaben benötigen keinen Zusatzkredit.
+
 5 Über den Zusatzkredit entscheidet das zuständige Organ.
 
 C.
@@ -1021,7 +980,6 @@ Verfall
 
 1 Nicht beanspruchte Budget- und Nachtragskredite verfallen unter Vorbehalt nachfolgender Bestimmungen am Ende
 des Rechnungsjahres.
-
 2 Im Falle von zeitlichen Verzögerungen bei der Realisierung von Investitionsvorhaben, Einzelmassnahmen oder
 Projekten kann der administrative Rat nicht vollständig beanspruchte Budget- und Nachtragskredite auf das Folgejahr
 übertragen.
@@ -1045,8 +1003,8 @@ Die Errichtung einer Spezialfinanzierung bedarf einer gesetzlichen Grundlage. Ha
 zweckgebunden werden.
 2 Aufwand und Ertrag der Spezialfinanzierungen werden in der Erfolgsrechnung verbucht, Investitionsausgaben und einnahmen in der Investitionsrechnung. Saldi von Spezialfinanzierungen werden bilanziert.
 3 Der Spezialfinanzierung sind in der Regel im Sinne einer Vollkostenrechnung alle direkten und kalkulatorischen
-Aufwände und Ausgaben beziehungsweise Erträge und Einnahmen zu belasten beziehungsweise gutzuschreiben.
 
+Aufwände und Ausgaben beziehungsweise Erträge und Einnahmen zu belasten beziehungsweise gutzuschreiben.
 IV.
 
 RECHNUNGSLEGUNG
@@ -1134,6 +1092,9 @@ ermittelt werden kann.
 des künftigen Mittelabflusses mit Unsicherheiten behaftet sind.
 5 Vorfinanzierungen werden gebildet für konkret absehbare Aufgaben und für Ertragsminderungen; jede
 Vorfinanzierung ist gesondert auszuweisen.
+6 Finanzpolitische Reserven werden gebildet beziehungsweise aufgelöst, um das Budget und die Jahresrechnung zu
+
+beeinflussen. 5
 
 Art. 54
 
@@ -1149,8 +1110,7 @@ berichtigt.
 
 Art. 55
 
-Bewertung und Abschreibung des Verwaltungsvermögens
-1. Grundsätze
+Bewertung und Abschreibung des Verwaltungsvermögens 5
 
 1 Anlagen im Verwaltungsvermögen werden zu Anschaffungs- beziehungsweise Herstellungskosten bilanziert.
 Entstehen keine Kosten beziehungsweise wurde kein Preis bezahlt, wird der Verkehrswert als Anschaffungskosten
@@ -1185,19 +1145,9 @@ Investitionsbeiträgen fest. Er kann für verursacherorientierte Betriebe der Ge
 Abschreibungsmethode festlegen.
 
 Art. 56
-
-2. zusätzliche Abschreibungen im Rahmen der Jahresrechnung
-
-1 Ergibt sich nach Vornahme der Abschreibungen gemäss Art. 55 ein Ertragsüberschuss auf der zweiten Stufe, können
-zusätzliche Abschreibungen vorgenommen werden.
-2 Zusätzliche Abschreibungen sind vorab auf dem Bilanzfehlbetrag vorzunehmen.
-
-3 Die zusätzlichen Abschreibungen werden in der Anlagebuchhaltung nicht der einzelnen Anlage zugeordnet, sondern
-als zusätzliche Abschreibungen auf den Sachgütern beziehungsweise auf den Investitionsbeiträgen gesondert
-ausgewiesen.
-4 Sie werden als ausserordentlicher Aufwand verbucht.
-
 C.
+
+… 5
 
 Konsolidierung
 
@@ -1328,6 +1278,7 @@ Inventar
 
 1 Die Verwaltungseinheiten führen Wert- und Sachinventare und aktualisieren diese laufend. Sie erstellen in der Regel
 per Bilanzstichtag eine physische Aufnahme zur Kontrolle des Inventars.
+
 2 Wertinventare enthalten die aktivierten, Sachinventare die nicht aktivierten Anlagen, Vorräte und Lagerbestände.
 
 Art. 66
@@ -1371,8 +1322,8 @@ Massnahmen
 1 Das interne Kontrollsystem umfasst regulatorische, organisatorische und technische Massnahmen. Der
 administrative Rat erlässt nach Rücksprache mit der Finanzkommission die erforderlichen Weisungen.
 2 Die Leitungen der Verwaltungseinheiten sind verantwortlich für die Einführung, den Einsatz und die Überwachung
-
 des Kontrollsystems in ihrem Zuständigkeitsbereich.
+
 Art. 70
 
 Ziele
@@ -1516,6 +1467,7 @@ Gebühren
 1 Die Gemeinden erheben für alle durch die kantonale Gesetzgebung umschriebenen Amtshandlungen,
 Dienstleistungen, Verfügungen und Entscheide amtliche Kosten nach Massgabe der anwendbaren Tarife, sofern nicht
 die Unentgeltlichkeit vorgesehen ist.
+
 2 Die Ausnahmen gemäss Art. 8 des Gebührengesetzes 3 sind sinngemäss anwendbar.
 3 Die Gemeinden können in ihrem autonomen Wirkungskreis durch Erlass weitere Gebühren erheben.
 
@@ -1560,7 +1512,6 @@ Art. 84
 Beschlussfassung
 
 Sämtliche Aufwendungen der Gemeinden sind mit dem Budget oder durch besondere Vorlagen zu beschliessen; Art. 88
-
 Ziff. 8–11 und Art. 134 Ziff. 4–8 des Gemeindegesetzes 2 bleiben vorbehalten.
 Art. 85
 
@@ -1570,7 +1521,7 @@ Finanzkompetenz
 1 Die Gemeindeordnung legt im Rahmen der Gesetzgebung fest, über welche einmalige Ausgaben und jährlich
 wiederkehrende Ausgaben der administrative Rat, und bei der ausserordentlichen Organisation der Einwohnerrat, frei
 bestimmen können, wobei die Höhe der Beträge nach der Art der Aufgabe abgestuft werden kann; die
-Gemeindeordnung kann bestimmen, dass auch anderen Gemeindebehörden oder –kommissionen für ihren
+Gemeindeordnung kann bestimmen, dass auch anderen Gemeindebehörden oder -kommissionen für ihren
 Aufgabenbereich eine beschränkte Finanzkompetenz zukommt.
 2 Von der Finanzkompetenz darf nicht Gebrauch gemacht werden, wenn die Stimmberechtigten beziehungsweise der
 Einwohnerrat gegenteilig entschieden haben.
@@ -1592,6 +1543,7 @@ Art. 87
 Finanzaufsicht
 
 1 Sind die Finanzbeschlüsse oder die Vermögensverwaltung einer Gemeinde mit den Bestimmungen dieses Gesetzes
+
 unvereinbar, kann der Regierungsrat die in Art. 207–211 des Gemeindegesetzes 2 vorgesehenen Massnahmen
 vorkehren.
 2 Ebenso ist er zum Eingreifen berechtigt, wenn durch einen Gemeindebeschluss erhebliche Vermögenswerte
@@ -1628,24 +1580,29 @@ Einführung der neuen Rechnungslegung
 
 Die Gemeinden setzen die Bestimmungen dieses Gesetzes betreffend die Rechnungslegung binnen vier Jahren nach
 dem Inkrafttreten dieses Gesetzes um.
+Art. 91a
+
+Finanzpolitische Reserven 5
+
+Die in der Bilanz per 31. Dezember 2014 enthaltenen kumulierten, zusätzlichen Abschreibungen im
+Verwaltungsvermögen sind als finanzpolitische Reserven in das Eigenkapital der Gemeinden zu übertragen.
 Art. 92
 
 Änderung des Gemeindegesetzes
 
 Das Gesetz vom 28. April 1974 über Organisation und Verwaltung der Gemeinden (Gemeindegesetz) 2 wird wie folgt
-geändert: ...
+geändert: …
 Art. 93
 
 Änderung des Finanzausgleichsgesetzes
 
 Das Gesetz vom 17. April 2002 über den direkten Finanzausgleich (Finanzausgleichsgesetz) 4 wird wie folgt geändert:
-...
+…
 Art. 94
 
 Inkrafttreten
 
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
-
 2 Es tritt auf den 1. Januar 2010 in Kraft.
 
 Endnoten
@@ -1664,3 +1621,11 @@ NG 265.5
 4
 
 NG 512.1
+
+5
+
+Fassung gemäss Landratsbeschluss vom 11. Juni 2014, A 2014; 1115, 1578; in Kraft seit 1. Januar 2015
+
+6
+
+www.srs.cspcp.ch
