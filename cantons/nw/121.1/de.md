@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "121.1"
 title: "Gesetz über Erwerb und Verlust des Kantons- und des Gemeindebürgerrechts"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/68410/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/68413/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13343"
 format: "pdf"
 ---
@@ -240,7 +240,7 @@ Kantonsbürgerrecht 7
 
 Art. 19
 
-Einspracheverfahren 7
+Einwendungsverfahren 10
 
 1 Das Gesuch um Erteilung des Kantonsbürgerrechts wird unter Angabe folgender Personalien im Amtsblatt
 veröffentlicht:
@@ -274,7 +274,7 @@ Wohnadresse;
 Zusicherung des Gemeindebürgerrechts.
 
 2 Aktivbürgerinnen und Aktivbürger können binnen 20 Tagen nach erfolgter Veröffentlichung schriftlich und begründet
-Einsprache erheben.
+Einwendung erheben. 10
 
 Art. 20
 
@@ -290,16 +290,12 @@ Ausländerinnen und Ausländern;
 
 der Landrat auf Antrag des Regierungsrates bei Gesuchen von volljährigen Ausländerinnen und Ausländern.
 
-Art. 21 –22a
+Art. 21–22a
 III.
 
 … 7
 
 ENTLASSUNG UND ENTZUG
-
-Art. 23
-
-Entlassung aus dem Schweizerbürgerrecht
 
 Art. 23
 
@@ -363,7 +359,7 @@ V.
 
 ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN
 
-Art. 30 –31
+Art. 30–31
 Art. 32
 
 … 3
@@ -441,3 +437,7 @@ Fassung gemäss Landratsbeschluss vom 23. Januar 2008, A 2008, 179, 694; in Kraf
 9
 
 Fassung gemäss Landratsbeschluss vom 14. Dezember 2011, A 2011, 1743; A 2012, 558; in Kraft seit 1. Januar 2013
+
+10
+
+Fassung gemäss Landratsbeschluss vom 21. Mai 2014, A 2014, 874, 2227, 2228; in Kraft seit 1. Januar 2015
