@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 05.04"
 title: "Règlement d’application de diverses dispositions de la loi générale sur les contributions publiques"
 lang: "fr"
-version: "2014-02-15"
-source: "https://www.lexfind.ch/tolv/177274/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/177275/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31586"
 format: "pdf"
 ---
@@ -291,93 +291,93 @@ verser à d’autres communes, où ils réalisent un revenu ou ont de la fortune
 total des impôts personnes physiques qu’elle a encaissé au cours du dernier exercice connu, et pour autant que le taux de ses centimes additionnels ait été supérieur au taux moyen
 pondéré des centimes de toutes les communes.
 2 Le taux de la part privilégiée est augmenté de 10% si cet excédent a été supérieur à 25% dudit total.
-Art. 11C(234) Taux de la part privilégiée
-La part privilégiée de chaque commune, qui ne peut être abaissée de plus de 5 points d'une année à l'autre, est la suivante pour l'année 2014 :
+Art. 11C(237) Taux de la part privilégiée
+La part privilégiée de chaque commune, qui ne peut être abaissée de plus de 5 points d'une année à l'autre, est la suivante pour l'année 2015 :
 1. Aire-la-Ville
 
 80% 24. Gy
 
-73%
+68%
 
 2. Anières
 
-26% 25. Hermance
+25% 25. Hermance
 
-46%
+53%
 
 3. Avully
 
 80% 26. Jussy
 
-52%
+47%
 
 4. Avusy
 
 80% 27. Laconnex
 
-67%
+63%
 
 5. Bardonnex
 
-75% 28. Lancy
+77% 28. Lancy
 
-56%
+55%
 
 6. Bellevue
 
-50% 29. Meinier
+45% 29. Meinier
 
-68%
+69%
 
 7. Bernex
 
 80% 30. Meyrin
 
-32%
+38%
 
 8. Carouge
 
-25% 31. Onex
+26% 31. Onex
 
 80%
 
 9. Cartigny
 
-65% 32. Perly-Certoux
+80% 32. Perly-Certoux
 
-57%
+55%
 
 10. Céligny
 
-27% 33. Plan-les-Ouates
+28% 33. Plan-les-Ouates
 
-21%
+20%
 
 11. Chancy
 
-80% 34. Pregny-Chambésy 20%
+80% 34. Pregny-Chambésy 26%
 
-12. Chêne-Bougeries 26% 35. Presinge
+12. Chêne-Bougeries 25% 35. Presinge
 
-41%
+36%
 
 13. Chêne-Bourg
 
-69% 36. Puplinge
+72% 36. Puplinge
 
-77%
+79%
 
 14. Choulex
 
-57% 37. Russin
+58% 37. Russin
 
-68%
+63%
 
 15. Collex-Bossy
 
 80% 38. Satigny
 
-27%
+28%
 
 16. Collonge-Bellerive 20% 39. Soral
 
@@ -387,13 +387,13 @@ La part privilégiée de chaque commune, qui ne peut être abaissée de plus de 
 
 20% 40. Thônex
 
-52%
+54%
 
 18. Confignon
 
-78% 41. Troinex
+80% 41. Troinex
 
-62%
+68%
 
 19. Corsier
 
@@ -403,26 +403,26 @@ La part privilégiée de chaque commune, qui ne peut être abaissée de plus de 
 
 20. Dardagny
 
-79% 43. Vernier
+80% 43. Vernier
 
-80%
+78%
 
 21. Genève
 
 27% 44. Versoix
 
-80%
+79%
 
 22. Genthod
 
 20% 45. Veyrier
 
-40%
+42%
 
-23. Grand-Saconnex 45%
+23. Grand-Saconnex 42%
 
-Art. 12(234) Péréquation centimes additionnels 2014
-Le nombre de centimes additionnels à percevoir en 2014 au profit du fonds de péréquation financière intercommunale est de 43,5. Une part, égale à 20% de l'impôt cantonal sur le
+Art. 12(237) Péréquation centimes additionnels 2015
+Le nombre de centimes additionnels à percevoir en 2015 au profit du fonds de péréquation financière intercommunale est de 43,5. Une part, égale à 20% de l'impôt cantonal sur le
 bénéfice et le capital des personnes morales, leur sert de base d'application.
 
 Chapitre II(26) Taxe professionnelle communale
@@ -480,21 +480,24 @@ b) s/primes brutes d’assurance et autres produits
 
 c) (221)
 12. Véhicules
-a) exploitation de garages, importation et distribution, accessoires, équipements électriques et pièces détachées 0,2
+a) exploitation de garages, importation et distribution, accessoires, équipements électriques et pièces détachées
 b) parkings
 
+0,2
 6,0(235)
 
 13. (221)
 14. Avocats, huissiers, notaires et conseillers juridiques
-15. Banques, sociétés financières, gérants de fortune, bureaux de change et intermédiaires financiers
+
+6,0(213)
+
+15. Banques, sociétés financières, gérants de fortune, bureaux de change, intermédiaires et conseillers en investissements et en placements financiers
 a) s/intérêts actifs
+1,6
 b) s/commissions et autres produits
 16. Bars, dancings et discothèques
 
-6,0(213)
-1,6
-6,0(235)
+6,0(238)
 0,6(235)
 
 17. (235)
@@ -641,7 +644,6 @@ b) vente en gros
 0,6(221)
 
 67. (221)
-
 68. Ferblanterie, installations sanitaires et couvreurs
 a) détail et installation
 b) gros
@@ -670,13 +672,11 @@ b) fabrication et gros
 78. Horlogerie, bijouterie, orfèvrerie (détail)
 79. Horlogerie, bijouterie, orfèvrerie (fabrication et gros)
 80. Horticulteurs, jardiniers-paysagistes, pépiniéristes
+81. Hôtels
 
 1,2(221)
 1,7(221)
 0,4(227)
-
-81. Hôtels
-
 1,6(221)
 
 82. (213)
@@ -697,7 +697,7 @@ b) fabrication et gros
 
 1,4(232)
 0,4(232)
-1,0(225)
+0,6(238)
 
 92. (213)
 93. Location de matériels divers
@@ -710,31 +710,32 @@ b) fabrication et gros
 100. Médecins et professions assimilées
 101. Meubles (fabrication et vente)
 102. Meubles et objets d’occasion, entreprises de récupération
-103. Minoteries
-104. Musique (magasins spécialisés et production)
-105. Nettoyage, imprégnation de sols et désinfection
 
 1,8(225)
 0,3(232)
-0,7(225)
+0,6(238)
 0,6(225)
-1,2(225)
+1,1(238)
 0,9(232)
-2,0(225)
+2,5(238)
 5,8(225)
 0,7(225)
 0,7(232)
-0,8(205)
-1,0(225)
+
+103. (238)
+104. Musique (magasins spécialisés et production)
+105. Nettoyage, imprégnation de sols et désinfection
+
+0,5(238)
 0,9(232)
 
 106. (108)
 107. Casinos
-108. Antiquaires, galeries de tableaux et d’objets d’art
 
 6,0(225)
-0,9(232)
 
+108. Antiquaires, galeries de tableaux et d’objets d’art
+0,9(232)
 109. (213)
 110. Vente d’animaux et produits y relatifs
 111. Opticiens, acousticiens
@@ -743,17 +744,17 @@ b) fabrication et gros
 114. Papeteries
 115. Papiers et cartonnage (fabriques et commerce de gros)
 
-0,3(225)
+0,2(238)
 1,3(225)
 1,4(225)
 0,8(225)
 0,6(186)
-0,9(225)
+1,0(238)
 
 116. (114)
 117. Parfums, produits cosmétiques et d’hygiène corporelle (vente au détail)
 
-0,3(225)
+0,4(238)
 
 118. (108)
 119. (232)
@@ -767,23 +768,23 @@ b) fabrication et gros
 0,7(232)
 
 123. (225)
-124. Photographes et laboratoires de développement
+124. Photographes et vidéastes
 125. Pierres précieuses, pierres artificielles et industrielles (en gros)
 126. (225)
-
-1,7(225)
-0,4(225)
-
 127. (213)
+
+1,2(238)
+0,8(238)
+
 128. Pompes funèbres
 
-0,9(225)
+0,8(238)
 
 129. (213)
 130. (213)
 131. Parfums, produits chimiques et de droguerie, médicaments (fabrication et grossistes)
 
-1,7(225)
+1,4(238)
 
 132. (235)
 133. (133)
@@ -812,7 +813,7 @@ c) (225)
 140. Régies et agences immobilières (s/commissions de régie et honoraires)
 
 0,4(232)
-4,1(225)
+4,8(238)
 1,1(225)
 
 141. (108)
@@ -825,10 +826,10 @@ et autres services
 147. Serrureries et constructions métalliques
 148. Sociétés d’exploitation de brevets ou de licences (s/royalties encaissées)
 
-1,6(216)
+1,5(238)
 0,2(225)
 1,7(232)
-0,5(225)
+0,3(238)
 0,8(232)
 3,0(232)
 
@@ -851,7 +852,7 @@ b) société de base
 156. Tapis
 
 0,5(225)
-0,6(225)
+0,5(238)
 0,7(216)
 2,9(225)
 
@@ -877,7 +878,7 @@ b) s/commissions et honoraires
 
 0,8(232)
 1,0(232)
-0,6(225)
+0,7(238)
 0,4(232)
 
 166. (108)
@@ -888,6 +889,7 @@ b) s/commissions et honoraires
 0,7(225)
 
 2 Sur la part du chiffre des affaires constituée par des commissions, le coefficient est uniformément de 4,5‰ sous réserve d’un taux différent fixé pour un groupe professionnel
+
 particulier.(108)
 3 Le coefficient applicable aux gains réalisés par un contribuable sur des opérations immobilières est de 5,5‰. (108)
 4 Sauf disposition contraire, le coefficient applicable est le même pour tous les stades d’activité d’un même groupe professionnel. Lorsqu’une fabrique vend au détail une partie de sa
@@ -961,6 +963,7 @@ Art. 29A(228) Calcul de l’impôt et remboursement du trop perçu
 2 Le remboursement de l'impôt perçu en trop en cas de fin de détention ou de départ du détenteur hors du canton est effectué sur demande et présentation des justificatifs requis.
 
 Chapitre IIA(95) Impôt sur les cycles et véhicules assimilés
+
 Art. 29B(211)
 Les communes autorisées à délivrer les signes distinctifs avec permis pour cyclomoteurs reçoivent à titre de rétrocession une somme de 3 F prélevée sur l’impôt perçu à l’occasion de
 la délivrance du signe distinctif.
@@ -1636,8 +1639,13 @@ a. : 12A/1 (n° : 5, 9, 17, 28, 50, 52, 132)
 19.12.2012 01.01.2013
 
 236. n.t. : rectification selon 7C/1, B 2 05 (30, 32/1, 32/3, 32/7 phr. 1, 32/7a, 36/2, 40, 45)
+237. n.t. : 11C, 12
+238. n.t. : 12A/1 (n° : 15, 91, 95, 97, 99, 104, 110, 115, 117, 124, 125, 128, 131, 139, 143, 146, 154, 164);
+a. : 12A/1 (n° : 103)
 
 15.02.2014 15.02.2014
+03.12.2014 01.01.2015
+17.12.2014 01.01.2015
 
 04.03.2013 04.03.2013
 04.12.2013 01.01.2014
