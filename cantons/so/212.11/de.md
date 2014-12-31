@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "212.11"
 title: "Verordnung über den Zivilstandsdienst"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/78687/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/78689/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15802"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 212.11
 Verordnung über den Zivilstandsdienst
 (VZD)
-Vom 12. Dezember 2006 (Stand 1. Januar 2013)
+Vom 12. Dezember 2006 (Stand 1. Januar 2015)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf Artikel 39 - 49 des Schweizerischen Zivilgesetzbuches (ZGB)
@@ -81,7 +81,8 @@ Wenn neue Mitarbeitende den eidgenössischen Fachausweis noch nicht
 erworben haben, entscheidet der Leiter oder die Leiterin des Zivilstandsamtes über Einschränkungen im Funktionsbereich.
 4
 Die Befugnisse zur Beurkundung des Personenstandes werden durch die
-Aufsichtsbehörde erteilt, sobald der Leiter oder die Leiterin des Zivilstandsamtes dies für die neuen Mitarbeitenden aufgrund der erworbenen Fachkenntnisse beantragt. Dieser Antrag kann frühestens drei Monate nach Arbeitsbeginn gestellt werden.
+Aufsichtsbehörde erteilt, sobald der Leiter oder die Leiterin des Zivilstandsamtes dies für die neuen Mitarbeitenden aufgrund der erworbenen Fachkenntnisse beantragt. Dieser Antrag kann frühestens drei Monate nach
+Arbeitsbeginn gestellt werden.
 § 5
 Grundausbildung und Weiterbildung
 1
@@ -179,8 +180,9 @@ Trauungslokal
 Jedes Zivilstandsamt hat ein dem feierlichen Rahmen der Beurkundung
 entsprechendes Trauungslokal. In diesem Raum können auch andere Beurkundungen als die der Eheschliessung erfolgen.
 2
-Alternativ zum Trauungslokal auf dem Zivilstandsamt kann die Trauung
-in einem andern geeigneten Raum durchgeführt werden. Die Aufsichtsbehörde bezeichnet die Schlösser, welche geeignet sind und regelt die weiteren Einzelheiten.
+Alternativ zum Trauungslokal auf dem Zivilstandsamt kann die Trauung in
+einem andern geeigneten Raum durchgeführt werden. Die Aufsichtsbehörde bezeichnet die Schlösser, welche geeignet sind und regelt die weiteren
+Einzelheiten.
 3
 Ausserhalb des Zivilstandsamtes besteht kein Rechtsanspruch zur Durchführung der Trauung.
 § 15
@@ -188,11 +190,8 @@ Ausserhalb des Zivilstandsamtes besteht kein Rechtsanspruch zur Durchführung de
 Organisatorische Vorschriften über die Beurkundung der Trauung
 und der eingetragenen Partnerschaft
 1
-Die Beurkundung der Trauung oder der eingetragenen Partnerschaft
-können von Montag bis Freitag, jeweils zwischen 8 und 12 sowie zwischen
-14 und 18 Uhr vorgenommen werden. Ausserhalb dieser Zeiten und an
-Samstagen werden die Beurkundung der Trauung oder der eingetragenen
-Partnerschaft nur ausnahmsweise vorgenommen.
+Die Beurkundung der Trauung oder der eingetragenen Partnerschaft können von Montag bis Freitag, jeweils zwischen 8 und 12 sowie zwischen 14
+und 18 Uhr vorgenommen werden. Ausserhalb dieser Zeiten und an Samstagen werden die Beurkundung der Trauung oder der eingetragenen Partnerschaft nur ausnahmsweise vorgenommen.
 2
 An Sonntagen und an den anderen öffentlichen Ruhetagen, an eidgenössischen Feiertagen, an Ostermontag und Pfingstmontag sowie an örtlichen
 Feiertagen werden die Beurkundungen der Trauung oder der eingetragenen Partnerschaft nicht vorgenommen.
@@ -224,9 +223,10 @@ Gerichtsurteile nach Artikel 40 ZStV sind dem Zivilstandsamt mitzuteilen,
 in dessen Kreis das erstinstanzliche Gericht liegt. Die Urteile der Einwohner
 und Einwohnerinnen von Bettlach, Grenchen und Selzach sind dem Zivilstandsamt des Kreises Grenchen mitzuteilen.
 2
-Die Bürgergemeinde meldet Gemeindebürgerrechtserteilungen an Bürger und Bürgerinnen des Kantons der Abteilung für die Zivilstandsaufsicht;
-sie legt der Meldung den Einbürgerungsbeschluss und eine Urkunde über
-den Personenstand bei.
+Die Bürgergemeinde meldet Gemeindebürgerrechtserteilungen an Bürger
+und Bürgerinnen des Kantons der Abteilung für die Zivilstandsaufsicht; sie
+legt der Meldung den Einbürgerungsbeschluss und eine Urkunde über den
+Personenstand bei.
 3
 Die Erwachsenenschutzbehörde meldet dem Zivilstandsamt des Heimatortes die Errichtung und Aufhebung von umfassenden Beistandschaften wegen dauernder Urteilsunfähigkeit.*
 
@@ -234,8 +234,7 @@ Die Erwachsenenschutzbehörde meldet dem Zivilstandsamt des Heimatortes die Erri
 § 18
 Verfahrensgrundsätze
 1
-Das Verfahren vor den Zivilstandsämtern und den Aufsichtsbehörden
-richtet sich nach dem Gesetz über den Rechtsschutz in Verwaltungssachen
+Das Verfahren vor den Zivilstandsämtern und den Aufsichtsbehörden richtet sich nach dem Gesetz über den Rechtsschutz in Verwaltungssachen
 (Verwaltungsrechtspflegegesetz, VRG) vom 15. November 1970 1), soweit
 Bundesrecht nichts Anderes vorschreibt.
 § 19
@@ -279,42 +278,52 @@ GS 95, 144 (BGS 212.11).
 * Änderungstabelle - Nach Beschluss
 Beschluss
 03.09.2012
+27.05.2014
 
 6
 
 Inkrafttreten
 01.01.2013
+01.01.2015
 
 Element
 § 17 Abs. 3
+Anhang 1
 
 Änderung
 geändert
+Inhalt geändert
 
 GS Fundstelle
 GS 2012, 55
+GS 2014, 24
 
 212.11
 * Änderungstabelle - Nach Artikel
 Element
 § 17 Abs. 3
+Anhang 1
 
 Beschluss
 03.09.2012
+27.05.2014
 
 Inkrafttreten
 01.01.2013
+01.01.2015
 
 Änderung
 geändert
+Inhalt geändert
 
 GS Fundstelle
 GS 2012, 55
+GS 2014, 24
 
 7
 
 212.11
-Anhang 1
+Anhang 11)
 
 Verzeichnis der Zivilstandskreise
 
@@ -330,42 +339,33 @@ Kreis-Gemeinden
 
 Solothurn
 
-Solothurn sowie die Gemeinden
-des Bezirks Lebern ohne
-Bettlach, Grenchen und Selzach
-
-2. Grenchen
-
-Grenchen
-
-Bettlach, Grenchen und Selzach
-
-3. BucheggbergWasseramt
-
-Solothurn
-
 Alle Gemeinden der Bezirke
+Solothurn, Lebern,
 Bucheggberg und Wasseramt
 
-4. Thal-Gäu
+2. Thal-Gäu
 
-Balsthal-Klus
+Balsthal
 
 Alle Gemeinden der Bezirke
 Thal und Gäu
 
-5. Olten-Gösgen
+3. Olten-Gösgen
 
 Olten
 
 Alle Gemeinden der Bezirke
 Olten und Gösgen
 
-6. DorneckThierstein
+4. DorneckThierstein
 
 Dornach
 
 Alle Gemeinden der Bezirke
 Dorneck und Thierstein
+
+1)
+
+Anhang 1 Fassung vom 27. Mai 2014.
 
 1
