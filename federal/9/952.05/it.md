@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/648"
 title: "Ordinanza dell'Autorità federale di vigilanza sui mercati finanziari del 30 agosto 2012 sull'insolvenza di banche e società di intermediazione mobiliare (Ordinanza FINMA sull'insolvenza bancaria, OIB-FINMA)"
 short: "OIB-FINMA"
 lang: "it"
-version: "2012-11-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/648/20121106/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-648-20121106-it-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/648/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-648-20150101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ di valori mobiliari
 952.05
 
 (Ordinanza FINMA sull’insolvenza bancaria, OIB-FINMA)
-del 30 agosto 2012 (Stato 1° novembre 2012)
+del 30 agosto 2012 (Stato 1° gennaio 2015)
 
 L’Autorità federale di vigilanza sui mercati finanziari (FINMA),
 visti gli articoli 28 capoverso 2 e 34 capoverso 3 della legge dell’8 novembre 19341
@@ -71,6 +71,7 @@ RS 211.423.4
 1
 
 952.05
+
 Art. 3
 
 Banche e casse di risparmio
@@ -130,7 +131,7 @@ Codice penale5.
 RS 956.1
 RS 311.0
 
-Ordinanza FINMA sull’insolvenza bancaria
+O FINMA sull’insolvenza bancaria
 
 952.05
 
@@ -268,7 +269,7 @@ il controllo del liquidatore del fallimento.
 
 4
 
-Ordinanza FINMA sull’insolvenza bancaria
+O FINMA sull’insolvenza bancaria
 
 Art. 13
 
@@ -399,7 +400,7 @@ massa del fallimento.
 
 RS 281.1
 
-Ordinanza FINMA sull’insolvenza bancaria
+O FINMA sull’insolvenza bancaria
 
 Art. 19
 
@@ -527,7 +528,7 @@ dura di pignoramento si applica l’articolo 230 capoversi 3 e 4 LEF11.
 RS 281.1
 RS 281.1
 
-Ordinanza FINMA sull’insolvenza bancaria
+O FINMA sull’insolvenza bancaria
 
 952.05
 
@@ -552,13 +553,13 @@ Depositi privilegiati
 a.
 
 tutti i crediti dei clienti derivanti da un’attività bancaria o di negoziazione di
-titoli che sono contabilizzati o dovrebbero essere contabilizzati nelle poste di
-bilancio secondo l’articolo 25 capoverso 1 numeri 2.3–2.5 dell’ordinanza del
-17 maggio 197212 sulle banche;
+titoli che sono contabilizzati o dovrebbero essere contabilizzati nella posta di
+bilancio Impegni risultanti da depositi della clientela;
 
 b.
 
-le obbligazioni di cassa depositate presso la banca a nome del deponente.
+le obbligazioni di cassa contabilizzate nella posta di bilancio Obbligazioni di
+cassa, depositate presso la banca a nome del deponente.12
 
 2 Non sono depositi privilegiati ai sensi dell’articolo 37a LBCR:
 
@@ -603,7 +604,8 @@ b.
 
 i crediti iscritti nei libri della banca ai sensi dell’articolo 8.
 
-RS 952.02
+Nuovo testo giusta il n. I dell’O della FINMA del 27 mar. 2014, in vigore dal
+1° gen. 2015 (RU 2014 1309).
 RS 831.461.3
 RS 831.425
 
@@ -673,7 +675,7 @@ del fallimento.
 
 RS 281.1
 
-Ordinanza FINMA sull’insolvenza bancaria
+O FINMA sull’insolvenza bancaria
 
 952.05
 
@@ -823,7 +825,7 @@ dell’attivo e del passivo della massa sono stati liquidati, il liquidatore del
 
 RS 957.1
 
-Ordinanza FINMA sull’insolvenza bancaria
+O FINMA sull’insolvenza bancaria
 
 952.05
 
@@ -958,7 +960,7 @@ che intende nominare sia in grado – in termini di tempo e competenze professio
 interessi non non si oppongano al conferimento del mandato.
 14
 
-Ordinanza FINMA sull’insolvenza bancaria
+O FINMA sull’insolvenza bancaria
 
 952.05
 
@@ -1100,7 +1102,7 @@ proprio:
 
 RS 220
 
-Ordinanza FINMA sull’insolvenza bancaria
+O FINMA sull’insolvenza bancaria
 
 952.05
 
@@ -1232,7 +1234,7 @@ effetto al momento dell’omologazione del piano di risanamento.
 
 18
 
-Ordinanza FINMA sull’insolvenza bancaria
+O FINMA sull’insolvenza bancaria
 
 Art. 52
 
@@ -1382,7 +1384,7 @@ del soggetto di diritto che si assume integralmente o in parte i contratti
 finanziari emerge, dopo l’assunzione, un motivo indipendente che comporti
 la disdetta o il diritto di disdetta.
 
-Ordinanza FINMA sull’insolvenza bancaria
+O FINMA sull’insolvenza bancaria
 
 952.05
 

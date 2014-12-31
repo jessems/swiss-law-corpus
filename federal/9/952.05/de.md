@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/648"
 title: "Verordnung der Eidgenössischen Finanzmarktaufsicht vom 30. August 2012 über die Insolvenz von Banken und Wertpapierhäusern (Bankeninsolvenzverordnung-FINMA, BIV-FINMA)"
 short: "BIV-FINMA"
 lang: "de"
-version: "2012-11-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/648/20121106/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-648-20121106-de-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/648/20150101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-648-20150101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 der Eidgenössischen Finanzmarktaufsicht
 über die Insolvenz von Banken und Effektenhändlern
 (Bankeninsolvenzverordnung-FINMA, BIV-FINMA)
-vom 30. August 2012 (Stand am 1. November 2012)
+vom 30. August 2012 (Stand am 1. Januar 2015)
 
 Die Eidgenössische Finanzmarktaufsicht (FINMA),
 gestützt auf die Artikel 28 Absatz 2 und 34 Absatz 3 des Bankengesetzes
@@ -53,13 +53,7 @@ Pfandbriefzentralen nach dem PfG.
 2 Für natürliche und juristische Personen, die ohne die erforderliche Bewilligung
 
 tätig sind, sind die Bestimmungen zur Bankensanierung (Art. 40–57) nicht anwendbar. Die FINMA kann sie jedoch dann für anwendbar erklären, wenn ein hinreichendes öffentliches Interesse vorliegt.
-Art. 3
 
-Universalität
-
-1 Wird ein Konkurs- oder ein Sanierungsverfahren eröffnet, so erstreckt es sich auf
-
-sämtliche verwertbaren Vermögenswerte, die der Bank zu diesem Zeitpunkt gehören, unabhängig davon, ob sie sich im In- oder im Ausland befinden.
 AS 2012 5573
 1
 SR 952.0
@@ -71,9 +65,15 @@ SR 211.423.4
 1
 
 952.05
+Art. 3
 
 Banken und Sparkassen
 
+Universalität
+
+1 Wird ein Konkurs- oder ein Sanierungsverfahren eröffnet, so erstreckt es sich auf
+
+sämtliche verwertbaren Vermögenswerte, die der Bank zu diesem Zeitpunkt gehören, unabhängig davon, ob sie sich im In- oder im Ausland befinden.
 2 Alle in- und ausländischen Gläubiger und Gläubigerinnen der Bank und ihrer
 
 ausländischen Zweigniederlassungen sind in gleicher Weise und mit gleichen Privilegien berechtigt, am in der Schweiz eröffneten Konkurs- oder Sanierungsverfahren
@@ -115,11 +115,6 @@ hervorgeht, dass die eingesehenen Informationen ausschliesslich zur Wahrung der
 eigenen unmittelbaren Vermögensinteressen verwendet werden. Für den Fall der
 Zuwiderhandlung kann vorgängig auf die Strafdrohung nach Artikel 48 des Finanzmarktaufsichtsgesetzes vom 22. Juni 20074 und Artikel 292 des Schweizerischen
 Strafgesetzbuches5 hingewiesen werden.
-5 Der oder die Sanierungsbeauftragte oder der Konkursliquidator oder die Konkurs-
-
-liquidatorin und, nach Abschluss des Sanierungs- oder Konkursverfahrens, die
-FINMA entscheiden über die Akteneinsicht.
-
 4
 5
 
@@ -130,9 +125,13 @@ SR 311.0
 
 Bankeninsolvenzverordnung-FINMA
 
-Art. 6
-
 952.05
+
+5 Der oder die Sanierungsbeauftragte oder der Konkursliquidator oder die Konkurs-
+
+liquidatorin und, nach Abschluss des Sanierungs- oder Konkursverfahrens, die
+FINMA entscheiden über die Akteneinsicht.
+Art. 6
 
 Anzeige an die FINMA
 
@@ -185,9 +184,6 @@ Anerkennung ausländischer Konkursdekrete und Massnahmen
 1 Anerkennt die FINMA ein ausländisches Konkursdekret oder eine ausländische
 
 Insolvenzmassnahme nach Artikel 37g BankG, so sind für das in der Schweiz befindliche Vermögen die Bestimmungen dieser Verordnung anwendbar.
-2 Die FINMA kann einem Anerkennungsersuchen auch ohne Vorliegen des Gegen-
-
-rechts entsprechen, sofern dies im Interesse der betroffenen Gläubiger und Gläubigerinnen liegt.
 
 6
 
@@ -199,6 +195,9 @@ SR 172.021
 
 Banken und Sparkassen
 
+2 Die FINMA kann einem Anerkennungsersuchen auch ohne Vorliegen des Gegen-
+
+rechts entsprechen, sofern dies im Interesse der betroffenen Gläubiger und Gläubigerinnen liegt.
 3 Sie bestimmt den einheitlichen Insolvenzort in der Schweiz und den Kreis der
 
 Gläubiger und Gläubigerinnen nach Artikel 37g Absatz 4 BankG.
@@ -563,12 +562,14 @@ Privilegierte Einlagen
 a.
 
 alle Kundenforderungen aus einer Bank- oder Effektenhandelstätigkeit, die
-in den Bilanzpositionen nach Artikel 25 Absatz 1 Ziffern 2.3–2.5 der Bankenverordnung vom 17. Mai 197212 verbucht sind oder verbucht sein müssten;
+in der Bilanzposition Verpflichtungen aus Kundeneinlagen verbucht sind
+oder verbucht sein müssten;
 
 b.
 
-Kassenobligationen, die auf den Namen des Einlegers oder der Einlegerin
-bei der Bank hinterlegt sind.
+in der Bilanzposition Kassenobligationen verbuchte Kassenobligationen, die
+auf den Namen des Einlegers oder der Einlegerin bei der Bank hinterlegt
+sind.12
 
 2 Keine privilegierten Einlagen im Sinne von Artikel 37a BankG sind:
 
@@ -587,15 +588,16 @@ vertragliche und ausservertragliche Schadenersatzforderungen wie Ersatzforderung
 3 Forderungen von Bankstiftungen nach Artikel 5 Absatz 2 der Verordnung vom
 
 13. November 198513 über die steuerliche Abzugsberechtigung für Beiträge an anerkannte Vorsorgeformen und von Freizügigkeitsstiftungen nach Artikel 19 Absatz 2
-der Freizügigkeitsverordnung vom 3. Oktober 199414 gelten als Einlagen der einzelnen Vorsorgenehmer und -nehmerinnen und Versicherten. Auszahlungen für diese
-Forderungen erfolgen hingegen an die jeweilige Bank- oder Freizügigkeitsstiftung.
+der Freizügigkeitsverordnung vom 3. Oktober 199414 gelten als Einlagen der einzel-
+
 11
 12
 13
 14
 
 SR 281.1
-SR 952.02
+Fassung gemäss Ziff. I der V der FINMA vom 27. März 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 1309).
 SR 831.461.3
 SR 831.425
 
@@ -605,6 +607,8 @@ SR 831.425
 
 Banken und Sparkassen
 
+nen Vorsorgenehmer und -nehmerinnen und Versicherten. Auszahlungen für diese
+Forderungen erfolgen hingegen an die jeweilige Bank- oder Freizügigkeitsstiftung.
 Art. 26
 
 Prüfung der Forderungen
@@ -661,10 +665,6 @@ Absatz 1 SchKG15 zu verlangen.
 
 masse noch von einzelnen Abtretungsgläubigern oder Abtretungsgläubigerinnen
 fortgeführt, so gilt die Forderung als anerkannt, und die Gläubiger und Gläubigerinnen haben kein Recht mehr, diese mittels Kollokationsklage anzufechten.
-4 Führen einzelne Abtretungsgläubiger oder Abtretungsgläubigerinnen den Zivilpro-
-
-zess oder das Verwaltungsverfahren fort, so dient der Betrag, um den im Rahmen
-ihres Obsiegens der Anteil des unterliegenden Gläubigers oder der unterliegenden
 15
 
 10
@@ -675,6 +675,10 @@ Bankeninsolvenzverordnung-FINMA
 
 952.05
 
+4 Führen einzelne Abtretungsgläubiger oder Abtretungsgläubigerinnen den Zivilpro-
+
+zess oder das Verwaltungsverfahren fort, so dient der Betrag, um den im Rahmen
+ihres Obsiegens der Anteil des unterliegenden Gläubigers oder der unterliegenden
 Gläubigerin an der Konkursmasse herabgesetzt wird, zur Befriedigung der Abtretungsgläubiger oder Abtretungsgläubigerinnen bis zur vollen Deckung ihrer kollozierten Forderungen sowie der Prozesskosten. Ein Überschuss fällt an die Konkursmasse.
 Art. 29
 
@@ -726,6 +730,14 @@ b.
 
 unverhältnismässig hohe Verwaltungskosten verursachen;
 
+SR 281.1
+
+11
+
+952.05
+
+Banken und Sparkassen
+
 c.
 
 an einem repräsentativen Markt gehandelt werden; oder
@@ -734,14 +746,7 @@ d.
 
 nicht von bedeutendem Wert sind.
 
-SR 281.1
-
-11
-
-952.05
 Art. 32
-
-Banken und Sparkassen
 
 Öffentliche Versteigerung
 
@@ -791,7 +796,6 @@ handlung.
 
 Gläubigern und Gläubigerinnen mit und setzt ihnen eine Frist, innert der sie über
 einzelne darin aufgeführte Verwertungshandlungen von der FINMA eine anfechtbare Verfügung verlangen können.
-
 17
 18
 
