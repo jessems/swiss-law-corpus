@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VI C/1/7"
 title: "Verordnung über den Steuerbezug"
 lang: "de"
-version: "2012-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VI%20C/1/7/versions/926/show_as_json"
+version: "2015-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VI%20C/1/7/versions/1671/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6865"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ VI C/1/7
 
 Verordnung über den Steuerbezug
 
-Vom 22.11.2000 (Stand 01.01.2012)
+Vom 22.11.2000 (Stand 01.01.2015)
 
 Der Landrat,
 
@@ -25,7 +25,7 @@ verordnet:
 
 <sup>1</sup> Der Bezug des in der provisorischen oder endgültigen Steuerrechnung ausgewiesenen Betrages erfolgt in drei Raten per 1. Juni, 1. September und 1. Dezember mit jeweils 30 Tagen Zahlungsfrist.
 
-<sup>2</sup> Periodische Steuern im Sinne dieser Verordnung sind Einkommens- und Vermögenssteuern von natürlichen Personen, Gewinn- und Kapitalsteuern von juristischen Personen sowie die auf diesen Steuern geschuldeten kantonalen und kommunalen Zuschläge. Die Feuerwehrersatzabgabe wird ebenfalls durch den Kanton bezogen.
+<sup>2</sup> … \*
 
 ###### Art. 2 Fälligkeitstermine nicht periodische Steuern
 
@@ -37,7 +37,7 @@ verordnet:
 
 <sup>1</sup> Für verspätete Zahlungen werden Verzugszinsen im Sinne von Artikel 187 Absatz 2 StG erhoben.
 
-<sup>2</sup> Auf Steuerrückerstattungen werden Vergütungszinsen im Sinne von Artikel 190 Absatz 3 Ziffer 2 StG berechnet.
+<sup>2</sup> … \*
 
 <sup>3</sup> Auf Nachsteuern wird ab Verfalltag der jeweiligen Steuerperiode ein Verzugszins erhoben.
 
@@ -53,14 +53,14 @@ verordnet:
 
 ###### Art. 6 Schlussabrechnung
 
-<sup>1</sup> Die Schlussabrechnung ist innert 30 Tagen nach Zustellung zu begleichen.
+<sup>1</sup> … \*
 
 <sup>2</sup> Mit der Schlussabrechnung werden Ausgleichszinsen im Sinne von Artikel 190 Absatz 3 StG berechnet:
 
 - a. zu Gunsten der Steuerpflichtigen auf zuviel bezahlten Steuerbeträgen, die sie aufgrund von provisorischen Rechnungen bis zur Schlussabrechnung bezahlt haben, oder
 - b. zu Lasten der Steuerpflichtigen auf zu wenig bezahlten Steuerbeträgen aufgrund der definitiven Schlussabrechnung.
 
-<sup>3</sup> Wird die Einschätzung im Rechtsmittelverfahren geändert, erfolgt eine neue Schlussabrechnung, wobei auch die Zinsen neu berechnet werden.
+<sup>3</sup> … \*
 
 ###### Art. 7 Verfalltag
 
@@ -124,12 +124,20 @@ SBE XI/8 493
 | 22.11.2000 | 01.01.2001 | Erlass | Erstfassung | SBE XI/8 493 |
 | 24.11.2010 | 01.01.2012 | Art. 8 | totalrevidiert | SBE XI/8 493 |
 | 24.11.2010 | 01.01.2012 | Art. 9 | totalrevidiert | SBE XI/8 493 |
+| 25.06.2014 | 01.01.2015 | Art. 1 Abs. 2 | aufgehoben | SBE 2014 48 |
+| 25.06.2014 | 01.01.2015 | Art. 3 Abs. 2 | aufgehoben | SBE 2014 48 |
+| 25.06.2014 | 01.01.2015 | Art. 6 Abs. 1 | aufgehoben | SBE 2014 48 |
+| 25.06.2014 | 01.01.2015 | Art. 6 Abs. 3 | aufgehoben | SBE 2014 48 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 22.11.2000 | 01.01.2001 | Erstfassung | SBE XI/8 493 |
+| Art. 1 Abs. 2 | 25.06.2014 | 01.01.2015 | aufgehoben | SBE 2014 48 |
+| Art. 3 Abs. 2 | 25.06.2014 | 01.01.2015 | aufgehoben | SBE 2014 48 |
+| Art. 6 Abs. 1 | 25.06.2014 | 01.01.2015 | aufgehoben | SBE 2014 48 |
+| Art. 6 Abs. 3 | 25.06.2014 | 01.01.2015 | aufgehoben | SBE 2014 48 |
 | Art. 8 | 24.11.2010 | 01.01.2012 | totalrevidiert | SBE XI/8 493 |
 | Art. 9 | 24.11.2010 | 01.01.2012 | totalrevidiert | SBE XI/8 493 |
 
