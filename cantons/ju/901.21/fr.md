@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "901.21"
 title: "Décret concernant les mesures d’organisation à prendre en matière de développement de l’économie"
 lang: "fr"
-version: "1979-01-01"
-source: "https://www.lexfind.ch/tolv/45797/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/45800/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8553"
 format: "pdf"
 ---
@@ -30,9 +30,8 @@ Gouvernement les propositions de décisions par lesquelles l'Etat, pour
 développer l'économie cantonale, acquiert des immeubles ou se fait
 concéder sur eux d'autres droits, transfère des terrains, prend leur
 équipement en charge ou y participe (art. 3, al. 1 et 2, de la loi).
-2
+2 Il prend les mesures préparatoires en accord avec le Service cantonal
 
-Il prend les mesures préparatoires en accord avec le Service cantonal
 de l'aménagement du territoire, le Service cantonal des constructions et
 les autorités des communes intéressées.
 3
@@ -71,11 +70,9 @@ participation au capital de la Société.
 Le Gouvernement nomme les représentants de l'Etat au sein de
 l'administration. Ils sont choisis, selon une proportion fixée par les
 statuts, parmi les employeurs et les travailleurs de l'économie
-jurassienne, ainsi que parmi les fonctionnaires de l'administration
-cantonale.
-3
+jurassienne, ainsi que parmi les employés de l'administration cantonale.6)
+3 Les frais d'administration de la Société sont couverts par les ressources
 
-Les frais d'administration de la Société sont couverts par les ressources
 du fonds pour l'encouragement de l'économie jurassienne (art. 5 de la
 loi) pour l'organisation duquel le Gouvernement édicte une ordonnance.
 Cautionnement
@@ -105,9 +102,8 @@ Confédération et les communes, encourage la reconversion et la
 réintégration des travailleurs qui sont menacés de chômage ou qui ont
 perdu leur emploi par suite de mesures destinées à développer
 l'économie (art. 9 de la loi).
-2
+2 En liaison avec les organes intéressés, le Service de l'économie et de
 
-En liaison avec les organes intéressés, le Service de l'économie et de
 l'habitat soumet au Gouvernement ses propositions quant aux mesures à
 prendre.
 
@@ -118,7 +114,7 @@ prendre.
 Financement
 
 Art. 7 Les frais de reconversion sont pris à charge par l'Etat,
-conformément à la loi sur la formation professionnelle3) et à la loi sur le
+conformément à la loi sur la formation professionnelle 3) et à la loi sur le
 service de l'emploi et l'assurance-chômage4).
 SECTION 4 : Organisation
 
@@ -158,14 +154,23 @@ Le secrétaire général : Joseph Boinay
 2)
 3)
 4)
-5)
 
 Décret du 15 septembre 1971 concernant les mesures d'organisation à prendre en
 matière de développement de l'économie (RSB 901.21)
 RSJU 901.1
 RSJU 413.11
 RSJU 823.11
-er
-1 janvier 1979
 
 3
+
+901.21
+
+5)
+6)
+
+1er janvier 1979
+Nouvelle teneur selon le ch. XXXVI de la loi du 1 er octobre 2014 portant modification
+des actes législatifs liés au changement de statut des magistrats, fonctionnaires,
+employés de l'Etat et des enseignants, en vigueur depuis le 1 er janvier 2015
+
+4
