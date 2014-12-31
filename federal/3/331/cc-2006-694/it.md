@@ -4,8 +4,8 @@ sr: "331"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/694"
 title: "Ordinanza del 29 settembre 2006 sul casellario giudiziale (Ordinanza VOSTRA)"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/694/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-694-20130101-it-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/694/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-694-20150101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sul casellario giudiziale
 331
 
 (Ordinanza VOSTRA)
-del 29 settembre 2006 (Stato 1° gennaio 2013)
+del 29 settembre 2006 (Stato 1° gennaio 2015)
 
 Il Consiglio federale svizzero,
 visto l’articolo 367 capoversi 3 e 6 del Codice penale1 (CP) e
@@ -25,7 +25,7 @@ ordina:
 
 Sezione 1: Oggetto
 Art. 1
-Per il sistema d’informazione VOSTRA sul casellario giudiziale, la presente ordinanza disciplina, a tenore degli articoli 365–371 CP, in particolare:
+Per il sistema d’informazione VOSTRA sul casellario giudiziale, la presente ordinanza disciplina, a tenore degli articoli 365–371a CP, in particolare:3
 a.
 
 l’autorità responsabile;
@@ -65,14 +65,15 @@ l’utilizzo dei dati di VOSTRA per scopi di ricerca, pianificazione e statistic
 Sezione 2: Autorità responsabile
 Art. 2
 1 L’Ufficio federale di giustizia (UFG) è responsabile di VOSTRA.
-2 Coordina le attività delle autorità e dei servizi collegati a VOSTRA e provvede
 
-affinché assolvano i loro compiti conformemente alle prescrizioni.
 RU 2006 4503
 1
 RS 311.0
 2
 RS 172.010
+3
+Nuovo testo giusta il n. I dell’O del 19 nov. 2014, in vigore dal 1° gen. 2015
+(RU 2014 4461).
 
 1
 
@@ -80,6 +81,9 @@ RS 172.010
 
 Casellario giudiziale
 
+2 Coordina le attività delle autorità e dei servizi collegati a VOSTRA e provvede
+
+affinché assolvano i loro compiti conformemente alle prescrizioni.
 3 Aiuta le autorità e i servizi collegati a VOSTRA a risolvere problemi di applica-
 
 zione e tiene corsi di base e di perfezionamento per il trattamento dei dati del casellario giudiziale.
@@ -92,23 +96,23 @@ alla rettificazione.
 
 to per il trattamento.
 
-Sezione 3: Dati raccolti, diritti di trattamento dei dati e momento
-dell’iscrizione
+Sezione 3:
+Dati raccolti, diritti di trattamento dei dati e momento dell’iscrizione
 Art. 3
 
 Sentenze
 
 1 In VOSTRA sono iscritte:
 
-3
 4
+5
 
 2
 
 a.
 
 le condanne pronunciate dalle autorità penali civili e militari per crimini o
-delitti previsti dal CP, dal Codice penale militare3 (CPM) o da altre leggi federali, tranne i casi di cui all’articolo 9 lettera b;
+delitti previsti dal CP, dal Codice penale militare4 (CPM) o da altre leggi federali, tranne i casi di cui all’articolo 9 lettera b;
 
 b.
 
@@ -121,33 +125,38 @@ c.
 le condanne per contravvenzioni previste dal CP, dal CPM o da altre leggi
 federali se:
 1. è inflitta una multa superiore a 5000 franchi o lavoro di pubblica utilità
-per oltre 180 ore, o
+per oltre 180 ore,
 2. l’autorità giudicante è autorizzata o obbligata esplicitamente nella rispettiva legge federale a pronunciare, in caso di nuovo reato, una multa
-di un determinato ammontare minimo o, oltre alla multa, una pena pecuniaria o una pena detentiva;
+di un determinato ammontare minimo o, oltre alla multa, una pena pecuniaria o una pena detentiva, o
+3.5 è inflitta un’interdizione di esercitare un’attività o un divieto di avere
+contatti e di accedere ad aree determinate;
 
 d.
 
 le condanne per contravvenzioni non soggette all’obbligo di iscrizione giusta
 la lettera c se sono parte di una sentenza soggetta all’obbligo di iscrizione;
 
+RS 321.0
+Introdotto dal n. I dell’O del 19 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4461).
+
+331
+
+O VOSTRA
+
 e.
 
 le sentenze emesse all’estero contro cittadini svizzeri e quelle comunicate
 all’UFG conformemente alla Convenzione europea di assistenza giudiziaria
-in materia penale del 20 aprile 19594 e ai trattati internazionali vigenti se sono adempiute le condizioni di iscrizione che secondo il CP (art. 366 cpv. 1
+in materia penale del 20 aprile 19596 e ai trattati internazionali vigenti se sono adempiute le condizioni di iscrizione che secondo il CP (art. 366 cpv. 1
 e 2 lett. c) e la presente ordinanza vigono per sentenze svizzere comparabili.
-RS 321.0
-RS 0.351.1
 
-Ordinanza VOSTRA
+2 L’iscrizione delle sentenze contro minori è retta dall’articolo 366 capoversi 3 e 3bis
 
-331
-
-2 L’iscrizione delle sentenze contro minori è retta dall’articolo 366 capoverso 3 CP.
+CP.7
 3 Le condanne con la sospensione condizionale o la sospensione condizionale par-
 
 ziale della pena sono iscritte con la pertinente indicazione (art. 42 e 43 CP, art. 36 e
-37 CPM e art. 35 della LF del 20 giu. 20035 sul diritto penale minorile, DPMin).
+37 CPM e art. 35 della LF del 20 giu. 20038 sul diritto penale minorile, DPMin).
 Sanzioni
 
 Art. 4
@@ -165,7 +174,7 @@ le pene accessorie;
 
 c
 
-le pene detentive sostitutive inflitte dal giudice nella formulazione della sentenza (art. 106 cpv. 2 CP e art. 60c cpv. 2 CPM6);
+le pene detentive sostitutive inflitte dal giudice nella formulazione della sentenza (art. 106 cpv. 2 CP e art. 60c cpv. 2 CPM9);
 
 d
 
@@ -175,9 +184,11 @@ e.
 
 la cauzione preventiva (art. 66 CP);
 
-f.
+f.10
 
-l’interdizione dell’esercizio di una professione (art. 67 CP e art. 50 CPM);
+l’interdizione di esercitare un’attività (art. 67 CP e art. 50 CPM) e il divieto
+di avere contatti e di accedere ad aree determinate (art. 67b CP e art. 50b
+CPM);
 
 g.
 
@@ -191,25 +202,43 @@ i.
 
 l’esclusione dall’esercito (art. 48 e 49 CPM).
 
-2 Nel caso di minori, l’iscrizione di sanzioni è retta dall’articolo 366 capoverso 3 CP.
+2 Nel caso di minori, l’iscrizione di sanzioni è retta dall’articolo 366 capoversi 3
 
+e 3bis CP.11
 Art. 5
 
 Decisioni successive
 
 In VOSTRA sono iscritte le seguenti decisioni successive che comportano una
 modifica di iscrizioni esistenti:
-
-5
 6
 7
 8
+9
+10
+11
+
+RS 0.351.1
+Nuovo testo giusta il n. I dell’O del 19 nov. 2014, in vigore dal 1° gen. 2015
+(RU 2014 4461).
+RS 311.1
+RS 321.0
+Nuovo testo giusta il n. I dell’O del 19 nov. 2014, in vigore dal 1° gen. 2015
+(RU 2014 4461).
+Nuovo testo giusta il n. I dell’O del 19 nov. 2014, in vigore dal 1° gen. 2015
+(RU 2014 4461).
+
+3
+
+331
+
+Casellario giudiziale
 
 a.
 
 la revoca o il rifiuto della revoca della sospensione condizionale o della sospensione condizionale parziale della pena; vanno iscritte anche le conseguenze di una revoca o di un rifiuto della revoca: la pena unica, l’ammonimento, la protrazione del periodo di prova, la disposizione dell’assistenza
-riabilitativa e di norme di condotta (art. 46 e 95 CP, art. 40 CPM7 e art. 35
-cpv. 2 DPMin8 in combinato disposto con l’art. 31 DPMin);
+riabilitativa e di norme di condotta (art. 46 e 95 CP, art. 40 CPM12 e art. 35
+cpv. 2 DPMin13 in combinato disposto con l’art. 31 DPMin);
 
 b.
 
@@ -218,37 +247,72 @@ dell’articolo 32 capoverso 4 DPMin, ordinata da un tribunale;
 
 c.
 
-l’attenuazione quanto a contenuto e durata nonché la revoca dell’interdizione
-dell’esercizio di una professione (art. 67a CP e art. 50a CPM).
-
-RS 311.1
-RS 321.0
-RS 321.0
-RS 311.1
-
-3
-
-331
-
-Casellario giudiziale
+per le interdizioni di esercitare un’attività o i divieti di avere contatti e di accedere ad aree determinate:
+1. la soppressione dell’interdizione o del divieto (art. 67c cpv. 4–6 CP,
+art. 19 DPMin, art. 50c cpv. 4–6 CPM),
+2. l’attenuazione quanto a durata o contenuto dell’interdizione o del divieto (art. 67c cpv. 4 e 5 CP, art. 18 DPMin, art. 50c cpv. 4 e 5 CPM),
+3. l’estensione, quanto a contenuto, dell’interdizione o del divieto (art. 67d
+cpv. 1 CP, art. 18 DPMin, art. 50d cpv. 1 CPM),
+4. la pronuncia di un’interdizione o di un divieto aggiuntivi o a posteriori
+(art. 67d cpv. 1 e 2 CP, art. 18 e 19 cpv. 4 DPMin, art. 50d cpv. 1–2
+CPM),
+5. la proroga dell’interdizione o del divieto (art. 67 cpv. 6 e 67b cpv. 5 CP,
+art. 18 DPMin, art. 50 cpv. 6 e 50b cpv. 5 CPM),
+6. la disposizione o la soppressione dell’assistenza riabilitativa (art. 67c
+cpv. 7 CP, art. 50c cpv. 7 CPM).14
 
 Art. 6
 
-Decisioni d’esecuzione
+Decisioni d’esecuzione e dati relativi all’esecuzione15
 
-In VOSTRA sono iscritte seguenti decisioni che concernono l’esecuzione delle pene
-o misure:
+1 In VOSTRA sono iscritte seguenti decisioni che concernono l’esecuzione delle
+
+pene o misure:
+
+12
+13
+14
+15
+16
+
+4
+
 a.
 
 le decisioni dell’autorità competente o del tribunale di cui alle disposizioni
 seguenti:
 1. CP: articoli 62 capoversi 1–4, 62a capoversi 1–3 e 5, 62c capoversi 1–
 4, 63a capoverso 2, 63b capoversi 2, 4 e 5, 64a capoversi 1–3, 95 capoversi 4 e 5, 86 (compresa la liberazione condizionale in caso di pena detentiva sostitutiva), 87 e 89 capoverso 2,
-2. DPMin9: articoli 18, 19, 28 capoverso 1, 29 capoversi 1–3 e 31 capoversi 1–3;
+2. DPMin16: articoli 18, 19, 28 capoverso 1, 29 capoversi 1–3 e 31 capoversi 1–3;
 
 b.
 
 la grazia e l’amnistia.
+
+RS 321.0
+RS 311.1
+Nuovo testo giusta il n. I dell’O del 19 nov. 2014, in vigore dal 1° gen. 2015
+(RU 2014 4461).
+Nuovo testo giusta il n. I dell’O del 19 nov. 2014, in vigore dal 1° gen. 2015
+(RU 2014 4461).
+RS 311.1
+
+331
+
+O VOSTRA
+
+2 Se contro una persona in Svizzera è stata pronunciata un’interdizione di esercitare
+
+un’attività o un divieto di avere contatti e di accedere ad aree determinate ai sensi
+del CP o del CPM17, l’autorità competente per l’esecuzione della pena detentiva o
+della misura privativa della libertà iscrive in VOSTRA le relative date d’inizio e di
+fine, qualora debba essere iscritta in VOSTRA anche la sentenza alla base della
+privazione della libertà.18
+3 Se una sentenza contiene un’interdizione di esercitare un’attività o un divieto di
+avere contatti e di accedere ad aree determinate ai sensi del CP o del CPM e se
+nell’esecuzione di tale sentenza è stata revocata la sospensione condizionale della
+pena o della misura, la liberazione definitiva dalla pena detentiva interamente eseguita o la liberazione definitiva di cui all’articolo 62b capoverso 2 CP è iscritta in
+VOSTRA.19
 
 Art. 7
 
@@ -287,9 +351,9 @@ Iscrizioni escluse
 
 Non sono iscritte:
 
-9
-
-4
+17
+18
+19
 
 a.
 
@@ -299,15 +363,19 @@ b.
 
 le condanne per le quali si è rinunciato a infliggere una pena;
 
-RS 311.1
+RS 321.0
+Introdotto dal n. I dell’O del 19 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4461).
+Introdotto dal n. I dell’O del 19 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4461).
 
-Ordinanza VOSTRA
+5
 
 331
 
+Casellario giudiziale
+
 c.
 
-le sentenze di assoluzione che comprendono soltanto una pubblicazione della sentenza (art. 68 CP e art. 50b CPM10), una confisca (art. 69–72 CP e art.
+le sentenze di assoluzione che comprendono soltanto una pubblicazione della sentenza (art. 68 CP e art. 50b CPM20), una confisca (art. 69–72 CP e art.
 51–52 CPM) o assegnamenti al danneggiato (art. 73 CP e art. 53 CPM);
 
 d.
@@ -320,9 +388,9 @@ e.
 le decisioni che commutano:
 1. pene pecuniarie o multe in lavoro di pubblica utilità o pene detentive,
 2. lavoro di pubblica utilità in pene pecuniarie, multe o pene detentive,
-3.11 prestazioni personali in multe o privazione della libertà,
-4.12 multe in prestazioni personali o privazione della libertà,
-5.13 privazione della libertà in prestazioni personali;
+3.21 prestazioni personali in multe o privazione della libertà,
+4.22 multe in prestazioni personali o privazione della libertà,
+5.23 privazione della libertà in prestazioni personali;
 
 f.
 
@@ -336,7 +404,7 @@ Art. 10
 
 Dati e diritti di trattamento dei dati
 
-1 L’allegato 1 disciplina i dati e i relativi campi di dati.
+1 L’allegato 1 disciplina i dati e i relativi campi di dati di VOSTRA.24
 
 2 Le autorizzazioni delle autorità federali e delle autorità cantonali per il trattamento
 di tali dati figurano in forma di tabelle rispettivamente nell’allegato 2 e nell’allegato 3.
@@ -357,30 +425,70 @@ settimane dall’apertura del procedimento penale o dal cambiamento intervenuto.
 
 mette in questione lo scopo del procedimento penale.
 
-10
-11
-12
-13
+20
+21
+22
+23
+24
+
+6
 
 RS 321.0
 Introdotto dal n. I 2 dell’O del 3 dic. 2010, in vigore dal 1° gen. 2013 (RU 2010 5971).
 Introdotto dal n. I 2 dell’O del 3 dic. 2010, in vigore dal 1° gen. 2013 (RU 2010 5971).
 Introdotto dal n. I 2 dell’O del 3 dic. 2010, in vigore dal 1° gen. 2013 (RU 2010 5971).
+Nuovo testo giusta il n. I dell’O del 19 nov. 2014, in vigore dal 1° gen. 2015
+(RU 2014 4461).
 
-5
+O VOSTRA
 
 331
 
-Casellario giudiziale
+Art. 11a25
+
+Dati relativi all’ordinazione di estratti per privati ed estratti specifici
+per privati
+
+1 I dati personali relativi all’ordinazione di estratti per privati (art. 24) o di estratti
+specifici per privati (art. 25b) sono iscritti e trattati in VOSTRA e in una banca dati
+ausiliaria separata.
+2 Nella banca dati ausiliaria non sono iscritti dati personali degni di particolare
+
+protezione. Essa serve esclusivamente a sbrigare le ordinazioni degli estratti e contiene:
+a.
+
+i dati personali necessari all’identificazione e all’ubicazione del richiedente;
+
+b.
+
+i dati necessari all’ordinazione;
+
+c.
+
+i dati necessari al trattamento dell’ordinazione;
+
+d.
+
+i dati relativi ai costi e al pagamento;
+
+e.
+
+i dati necessari all’invio dell’estratto;
+
+f.
+
+i dati della conferma di cui all’articolo 371a capoverso 2 CP.
+
+3 Ai fini dell’elaborazione dell’estratto, un’interfaccia integra in VOSTRA determi-
+
+nati dati della banca dati ausiliaria.
+4 L’allegato 1a disciplina i dati e i relativi campi di dati.
 
 Sezione 4: Eliminazione dei dati
 Art. 12
 1 Sono eliminati senza indugio da VOSTRA:
 
-a.
-
-le iscrizioni nei casi di cui all’articolo 369 CP;
-
+a.26 le iscrizioni nei casi di cui agli articoli 369 e 369a CP;
 b.
 
 le iscrizioni relative a persone la cui morte è comunicata da un’autorità;
@@ -402,9 +510,36 @@ estere hanno dato seguito alla richiesta.
 
 nale parziale è retta dalle regole per l’eliminazione di pene con la condizionale
 (art. 369 cpv. 3 CP).
+3 I termini per l’eliminazione di cui all’articolo 369a CP si applicano anche alle
 
-Sezione 5: Autorità partecipanti e i loro obblighi di iscrizione,
-comunicazione e cooperazione
+interdizioni dell’esercizio della professione pronunciate in base alle precedenti
+
+25
+26
+
+Introdotto dal n. I dell’O del 19 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4461).
+Nuovo testo giusta il n. I dell’O del 19 nov. 2014, in vigore dal 1° gen. 2015
+(RU 2014 4461).
+
+7
+
+331
+
+Casellario giudiziale
+
+versioni del CP o del CPM27 a tutela di minori o di altre persone particolarmente
+vulnerabili.28
+4 In caso di sentenza straniera, la durata dell’interdizione di esercitare un’attività o
+
+del divieto di avere contatti e di accedere ad aree determinate si fonda sulla durata
+indicata nella sentenza.29
+5 I dati riguardanti l’ordinazione di estratti per privati o di estratti specifici per pri-
+
+vati (art. 11a) sono eliminati un anno dopo l’ordinazione degli estratti.30
+
+Sezione 5:
+Autorità partecipanti e i loro obblighi di iscrizione, comunicazione e
+cooperazione
 Art. 13
 
 Ufficio federale di giustizia
@@ -417,8 +552,11 @@ dati comunicati da autorità federali non collegate;
 
 b.
 
-sentenze straniere conformemente all’articolo 3 capoverso 1 lettera e.
+sentenze straniere conformemente all’articolo 3 capoverso 1 lettera e;
 
+c.31 sentenze contenenti un’interdizione di esercitare un’attività o un divieto di
+avere contatti e di accedere ad aree determinate;
+d.32 decisioni successive conformemente all’articolo 5 lettera c.
 2 Tratta le seguenti richieste di estratto di VOSTRA:
 
 a.
@@ -439,28 +577,35 @@ svizzere collegate.
 4 Comunica allo Stato d’origine, se noto, condanne e decisioni successive contro
 
 cittadini stranieri in virtù della Convenzione europea di assistenza giudiziaria in
-materia penale del 20 aprile 195914 e dei trattati internazionali vigenti. Il Dipartimento federale di giustizia e polizia (DFGP) può emanare istruzioni circa le comunicazioni alle autorità estere.
-
-14
-
-6
-
-RS 0.351.1
-
-Ordinanza VOSTRA
-
+materia penale del 20 aprile 195933 e dei trattati internazionali vigenti. Il Dipartimento federale di giustizia e polizia (DFGP) può emanare istruzioni circa le comunicazioni alle autorità estere.
 Art. 14
-
-331
 
 Servizi di coordinamento cantonali
 
 1 I servizi di coordinamento cantonali hanno i compiti seguenti:
+27
+28
+29
+30
+31
+32
+33
 
-a.
+8
 
-iscrivono in VOSTRA i procedimenti penali pendenti, le sentenze, le decisioni successive e le decisioni d’esecuzione delle autorità cantonali non collegate a VOSTRA;
+RS 321.0
+Introdotto dal n. I dell’O del 19 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4461).
+Introdotto dal n. I dell’O del 19 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4461).
+Introdotto dal n. I dell’O del 19 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4461).
+Introdotta dal n. I dell’O del 19 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4461).
+Introdotta dal n. I dell’O del 19 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4461).
+RS 0.351.1
 
+331
+
+O VOSTRA
+
+a.34 iscrivono in VOSTRA i procedimenti penali pendenti, le sentenze, le decisioni successive e le decisioni d’esecuzione delle autorità cantonali non collegate a VOSTRA. Sono fatti salvi i casi menzionati all’articolo 13 capoverso 1 lettere c e d;
 b.
 
 allestiscono estratti di VOSTRA per le autorità cantonali non collegate;
@@ -469,7 +614,7 @@ c.
 
 sono gli interlocutori cantonali per l’UFG per quanto concerne l’osservanza
 delle disposizioni del CP in materia di casellario giudiziale, della presente
-ordinanza e delle relative istruzioni.
+ordinanza e delle relative istruzioni;
 
 d.
 
@@ -485,12 +630,10 @@ Art. 15
 Servizio di coordinamento della giustizia militare
 
 Il servizio di coordinamento della giustizia militare ha i compiti seguenti:
-a.
-
-iscrive in VOSTRA i procedimenti penali pendenti, le sentenze, le decisioni
+a.35 iscrive in VOSTRA i procedimenti penali pendenti, le sentenze, le decisioni
 successive e le decisioni d’esecuzione delle autorità della giustizia militare
-non collegate a VOSTRA;
-
+non collegate a VOSTRA. Sono fatti salvi i casi menzionati all’articolo 13
+capoverso 1 lettere c e d;
 b.
 
 allestisce estratti di VOSTRA per le autorità della giustizia militare non collegate;
@@ -508,7 +651,8 @@ Art. 16
 
 Altre autorità collegate autorizzate all’iscrizione on line
 
-Le autorità seguenti, se collegate a VOSTRA, vi iscrivono i loro dati:
+1 Le autorità seguenti, se collegate a VOSTRA, vi iscrivono i loro dati:
+
 a.
 
 le autorità della giustizia penale, comprese le autorità amministrative della
@@ -523,6 +667,24 @@ c.
 
 le autorità preposte all’esecuzione penale.
 
+2 Sono fatti salvi i casi menzionati all’articolo 13 capoverso 1 lettere c e d.36
+
+34
+35
+36
+
+Nuovo testo giusta il n. I dell’O del 19 nov. 2014, in vigore dal 1° gen. 2015
+(RU 2014 4461).
+Nuovo testo giusta il n. I dell’O del 19 nov. 2014, in vigore dal 1° gen. 2015
+(RU 2014 4461).
+Introdotto dal n. I dell’O del 19 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4461).
+
+9
+
+331
+
+Casellario giudiziale
+
 Art. 17
 
 Autorità non collegate che comunicano dati per iscrizione
@@ -532,16 +694,12 @@ Autorità non collegate che comunicano dati per iscrizione
 autorità cantonali della giustizia e dell’esecuzione penale non collegate a
 VOSTRA comunicano i dati al competente servizio di coordinamento cantonale.
 
-7
-
-331
-
-Casellario giudiziale
-
 2 Le autorità della giustizia militare non collegate a VOSTRA comunicano i loro dati
 
 al servizio di coordinamento della giustizia militare per iscrizione in VOSTRA.
 L’Ufficio dell’uditore in capo disciplina i particolari.
+2bis I servizi di coordinamento cantonali e il servizio di coordinamento della giustizia
+militare comunicano all’UFG le sentenze e le decisioni successive di cui all’articolo 13 capoverso 1 lettere c e d.37
 3 Le autorità della giustizia penale della Confederazione non collegate a VOSTRA e
 
 le autorità amministrative della Confederazione e dei Cantoni che pronunciano
@@ -581,6 +739,17 @@ procedurale avviata.
 
 no di una espressa base legale formale per tale trasmissione e solo per gli stessi
 obiettivi per i quali hanno ricevuto tali dati.
+
+37
+
+10
+
+Introdotto dal n. I dell’O del 19 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4461).
+
+331
+
+O VOSTRA
+
 Art. 19
 
 Obbligo d’informazione degli uffici di stato civile e del controllo
@@ -588,20 +757,13 @@ degli abitanti
 
 Gli uffici di stato civile e del controllo degli abitanti sono tenuti a fornire gratuitamente informazioni alle autorità abilitate all’iscrizione per verificare i dati personali
 da trattare.
-
-8
-
-Ordinanza VOSTRA
-
 Art. 20
-
-331
 
 Comunicazione circa l’insuccesso del periodo di prova
 
 1 Se nell’ambito dell’iscrizione della sentenza constata che una pena sospesa condi-
 
-zionalmente è stata revocata senza che sia stata pronunciata una pena unica conformemente all’articolo 46 capoverso 1 CP, all’articolo 40 capoverso 1 CPM15 o all’articolo 31 capoverso 2 DPMin16, l’autorità che procede all’iscrizione comunica la
+zionalmente è stata revocata senza che sia stata pronunciata una pena unica conformemente all’articolo 46 capoverso 1 CP, all’articolo 40 capoverso 1 CPM38 o all’articolo 31 capoverso 2 DPMin39, l’autorità che procede all’iscrizione comunica la
 revoca all’autorità competente per l’esecuzione della sentenza revocata.
 2 Se in occasione dell’iscrizione di una sentenza pronunciata all’estero constata che
 
@@ -623,38 +785,31 @@ Accesso mediante procedura di richiamo
 
 1 L’accesso mediante procedura di richiamo è retto dall’articolo 367 capoversi 2, 2bis
 
-e 4 CP.17
+e 4 CP.40
 2 L’Ufficio federale di polizia può inoltre accedere mediante procedura di richiamo
 
-ai dati concernenti sentenze di cui all’articolo 366 capoversi 1, 2 e 3 lettere a e b CP
-nonché procedimenti penali pendenti, se l’adempimento dei compiti seguenti lo
-richiede (art. 367 cpv. 3 CP):18
-a.19 prevenzione di reati secondo l’articolo 2 capoversi 1 e 2 della legge federale
-del 21 marzo 199720 sulle misure per la salvaguardia della sicurezza interna
-(LMSI), nella misura in cui rientra nel suo settore di competenza;
-15
-16
-17
-18
-19
-20
+ai dati concernenti sentenze di cui all’articolo 366 capoversi 1, 2 e 3 lettere a, b e d
+
+38
+39
+40
 
 RS 321.0
 RS 311.1
 Nuovo testo giusta il n. I 2 dell’O del 3 dic. 2010, in vigore dal 1° gen. 2013
 (RU 2010 5971).
-Nuovo testo giusta il n. I 2 dell’O del 3 dic. 2010, in vigore dal 1° gen. 2013
-(RU 2010 5971).
-Nuovo testo giusta il n. 13 dell’all. all’O del 12 dic. 2008, in vigore dal 1° gen. 2009
-(RU 2008 6305).
-RS 120
 
-9
+11
 
 331
 
 Casellario giudiziale
 
+e 3bis CP nonché procedimenti penali pendenti, se l’adempimento dei compiti
+seguenti lo richiede (art. 367 cpv. 3 CP):41
+a.42 prevenzione di reati secondo l’articolo 2 capoversi 1 e 2 della legge federale
+del 21 marzo 199743 sulle misure per la salvaguardia della sicurezza interna
+(LMSI), nella misura in cui rientra nel suo settore di competenza;
 b.
 
 indagini preliminari relative a reati di cui agli articoli 336 e 337 CP;
@@ -683,8 +838,8 @@ direzione dell’Ufficio di comunicazione in materia di riciclaggio di denaro;
 g.
 
 pronuncia o revoca delle misure d’allontanamento nei confronti di stranieri
-secondo la legge federale del 26 marzo 193121 concernente la dimora e il
-domicilio degli stranieri come pure preparazione delle decisioni di espulsione ai sensi dell’articolo 121 capoverso 2 della Costituzione federale22;
+secondo la legge federale del 26 marzo 193144 concernente la dimora e il
+domicilio degli stranieri come pure preparazione delle decisioni di espulsione ai sensi dell’articolo 121 capoverso 2 della Costituzione federale45;
 
 h.
 
@@ -692,34 +847,29 @@ trasmissione di informazioni all’Ufficio europeo di polizia Europol ai sensi
 dell’articolo 355a CP, nella misura in cui Europol necessita di tali dati per
 gli scopi di cui alle lettere a e b.
 
-i.
-
-…23
-
+i.46 …
 3 Inoltre, per quanto necessario all’espletamento di procedure di naturalizzazione, le
 
 autorità cantonali competenti in materia di naturalizzazione possono consultare,
 mediante una procedura di richiamo, dati concernenti sentenze di cui all’articolo 366
-capoversi 1, 2 e 3 lettere a e b CP nonché procedure penali pendenti (art. 367 cpv. 3
-CP).24
-4 Il Servizio delle attività informative della Confederazione può inoltre accedere
-mediante procedura di richiamo ai dati concernenti sentenze di cui all’articolo 366
-capoversi 1, 2 e 3 lettere a e b CP nonché procedure penali pendenti, se l’adempimento dei compiti seguenti lo richiede (art. 367 cpv. 3 CP):25
+capoversi 1, 2, 3 lettere a, b e d e 3bis CP nonché procedimenti penali pendenti
+(art. 367 cpv. 3 CP).47
+41
+42
+43
+44
 
-a.
+45
+46
+47
 
-21
+12
 
-22
-23
-24
-25
-
-10
-
-prevenzione di reati secondo l’articolo 2 capoversi 1 e 2 LMSI, nella misura
-in cui rientra nel suo settore di competenza;
-
+Nuovo testo giusta il n. I dell’O del 19 nov. 2014, in vigore dal 1° gen. 2015
+(RU 2014 4461).
+Nuovo testo giusta il n. 13 dell’all. all’O del 12 dic. 2008, in vigore dal 1° gen. 2009
+(RU 2008 6305).
+RS 120
 [CS 1 117; RU 1949 225, 1987 1665, 1988 332, 1990 1587 art. 3 cpv. 2, 1991 362 n. II 11
 1034 n. III, 1995 146, 1999 1111 2253 2262 all. n. 1, 2000 1891 n. IV 2, 2002 685 n. I 1
 701 n. I 1 3988 all. n. 3, 2003 4557 all. n. II 2, 2004 1633 n. I 1 4655 n. I 1, 2005 5685
@@ -729,14 +879,22 @@ all. n. 2, 2006 979 art. 2 n. 1 1931 art. 18 n. 1 2197 all. n. 3 3459 all. n. 1 
 RS 101
 Abrogata dal n. 13 dell’all. all’O del 12 dic. 2008, con effetto dal 1° gen. 2009
 (RU 2008 6305).
-Introdotto dal n. I dell’O del 14 dic. 2007 (RU 2008 51). Nuovo testo giusta il n. I 2
-dell’O del 3 dic. 2010, in vigore dal 1° gen. 2013 (RU 2010 5971).
-Nuovo testo giusta il n. I 2 dell’O del 3 dic. 2010, in vigore dal 1° gen. 2013
-(RU 2010 5971).
+Introdotto dal n. I dell’O del 14 dic. 2007 (RU 2008 51). Nuovo testo giusta il n. I dell’O
+del 19 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4461).
 
 331
 
-Ordinanza VOSTRA
+O VOSTRA
+
+4 Il Servizio delle attività informative della Confederazione può inoltre accedere
+mediante procedura di richiamo ai dati concernenti sentenze di cui all’articolo 366
+capoversi 1, 2, 3 lettere a, b e d e 3bis CP nonché procedimenti penali pendenti, se
+l’adempimento dei compiti seguenti lo richiede (art. 367 cpv. 3 CP):48
+
+a.
+
+prevenzione di reati secondo l’articolo 2 capoversi 1 e 2 LMSI, nella misura
+in cui rientra nel suo settore di competenza;
 
 b.
 
@@ -752,7 +910,7 @@ legge federale del 16 dicembre 2005 sugli stranieri nonché preparazione delle d
 d.
 
 trasmissione di informazioni ad autorità estere di sicurezza nell’ambito di
-richieste di nullaosta (richieste clearing); i dati la cui trasmissione non rientra nell’interesse della persona in questione possono essere trasmessi unicamente con il suo consenso.26
+richieste di nullaosta (richieste clearing); i dati la cui trasmissione non rientra nell’interesse della persona in questione possono essere trasmessi unicamente con il suo consenso.49
 
 Art. 22
 
@@ -760,13 +918,7 @@ Estratti rilasciati ad autorità svizzere su richiesta scritta
 
 1 Le seguenti autorità non collegate a VOSTRA possono richiedere, sotto forma di
 
-un estratto di VOSTRA, i dati concernenti sentenze di cui all’articolo 366 capoversi
-1, 2 e 3 lettere a e b CP, necessari all’adempimento dei compiti elencati:27
-
-26
-27
-28
-
+un estratto di VOSTRA, i dati concernenti sentenze di cui all’articolo 366 capoversi 1, 2, 3 lettere a, b e d e 3bis CP, necessari all’adempimento dei compiti elencati:50
 a.
 
 le autorità di cui all’articolo 367
@@ -782,33 +934,53 @@ federale:
 per l’espletamento di procedimenti
 penali;
 
-c.
-
 il servizio dell’UFG competente
 per l’assistenza giudiziaria internazionale:
 
 per procedure internazionali in materia
 di assistenza giudiziaria e di estradizione;
 
+c.
+
+48
+49
+50
+
+per l’adempimento dei loro compiti
+legali secondo l’articolo 365 capoverso 2 CP;
+
+Nuovo testo giusta il n. I dell’O del 19 nov. 2014, in vigore dal 1° gen. 2015
+(RU 2014 4461).
+Introdotto dal n. 13 dell’all. all’O del 12 dic. 2008, in vigore dal 1° gen. 2009
+(RU 2008 6305).
+Nuovo testo giusta il n. I dell’O del 19 nov. 2014, in vigore dal 1° gen. 2015
+(RU 2014 4461).
+
+13
+
+331
+
+Casellario giudiziale
+
 d.
 
 le autorità tutorie cantonali e
-comunali:
+comunali51:
 
 per la pronuncia e la revoca di misure
-tutorie;
+tutorie52;
 
-e.
+e. 53 le autorità cantonali competenti
+per la privazione della libertà
+personale a fini assistenziali:
 
-le autorità cantonali competenti per per la pronuncia e la revoca della
-la privazione della libertà
-privazione della libertà a fini assistenpersonale a fini assistenziali:
-ziali;
+per la pronuncia e la revoca della
+privazione della libertà a fini assistenziali;
 
 f.
 
 le autorità cantonali competenti per per controlli di sicurezza civili e militari secondo l’articolo 2 capoverso 4
-l’esecuzione dei controlli di siculettera c LMSI28;
+l’esecuzione dei controlli di siculettera c LMSI54;
 rezza relativi alle persone:
 
 g.
@@ -816,30 +988,10 @@ g.
 le autorità federali e cantonali
 competenti in materia di grazia:
 
-per l’adempimento dei loro compiti
-legali secondo l’articolo 365 capoverso 2 CP;
-
 per l’espletamento di procedure di
 grazia;
 
-Introdotto dal n. 13 dell’all. all’O del 12 dic. 2008, in vigore dal 1° gen. 2009
-(RU 2008 6305).
-Nuovo testo giusta il n. I 2 dell’O del 3 dic. 2010, in vigore dal 1° gen. 2013
-(RU 2010 5971).
-RS 120
-
-11
-
-331
-
-Casellario giudiziale
-
-h.
-
-… 29
-
-i.
-
+h.55 …
 il servizio federale competente
 per la protezione delle persone
 conformemente all’articolo 22
@@ -850,7 +1002,7 @@ sussistono indizi secondo cui potrebbero costituire un pericolo per persone
 degne di protezione giusta l’articolo 22
 capoverso 1 LMSI;
 
-j.30 l’Autorità federale di sorveglianza
+j.56 l’Autorità federale di sorveglianza
 dei revisori:
 
 per la concessione o la revoca delle
@@ -860,18 +1012,57 @@ confronti delle persone fisiche attive
 per conto di imprese di revisione sotto
 sorveglianza statale.
 
-1bis L’autorità cantonale secondo l’articolo 316 capoverso 1bis del Codice civile31
+i.
+
+1bis L’autorità cantonale secondo l’articolo 316 capoverso 1bis del Codice civile57
 
 può richiedere, sotto forma di un estratto di VOSTRA, i dati concernenti sentenze di
-cui all’articolo 366 capoversi 1, 2 e 3 lettere a e b CP e procedimenti penali pendenti
-ai fini della verifica dell’idoneità dei futuri genitori adottivi secondo l’articolo 5
-capoverso 6 dell’ordinanza del 29 giugno 201132 sull’adozione.33
+cui all’articolo 366 capoversi 1, 2, 3 lettere a, b e d e 3bis CP e procedimenti penali
+pendenti ai fini della verifica dell’idoneità dei futuri genitori adottivi secondo
+l’articolo 5 capoverso 6 dell’ordinanza del 29 giugno 201158 sull’adozione.59
+
+51
+
+52
+
+53
+54
+55
+56
+57
+58
+59
+
+14
+
+Dall’entrata in vigore della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle
+persone e diritto della filiazione; RU 2011 725) il 1° gen. 2013: autorità cantonali di
+protezione degli adulti e dei minori.
+Dall’entrata in vigore della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle
+persone e diritto della filiazione; RU 2011 725) il 1° gen. 2013: misure di protezione degli
+adulti e dei minori
+Priva d’oggetto dall’entrata in vigore della LF del 19 dic. 2008 (Protezione degli adulti,
+diritto delle persone e diritto della filiazione; RU 2011 725) il 1° gen. 2013.
+RS 120
+Abrogata dal n. I dell’O del n. I dell’O del 14 dic. 2007, con effetto dal 15 feb. 2008
+(RU 2008 51).
+Introdotta dal n. II dell’O del 14 nov. 2012, in vigore dal 1° dic. 2012 (RU 2012 6071).
+RS 210
+RS 211.221.36
+Introdotto dal n. II 2 dell’all. all’O del 29 giu. 2011 sull’adozione (RU 2011 3637 5195).
+Nuovo testo giusta il n. I dell’O del 19 nov. 2014, in vigore dal 1° gen. 2015
+(RU 2014 4461).
+
+331
+
+O VOSTRA
+
 1ter Le autorità non collegate a VOSTRA possono richiedere, per l’adempimento dei
 
-compiti elencati nell’articolo 367 capoverso 2bis CP, un estratto concernente sentenze di cui all’articolo 366 capoversi 1, 2 e 3 lettere a e b CP.34
+compiti elencati nell’articolo 367 capoverso 2bis CP, un estratto concernente sentenze di cui all’articolo 366 capoversi 1, 2, 3 e 3bis CP.60
 2 A tale scopo le autorità presentano richiesta scritta all’UFG o al servizio di coordi-
 
-namento cantonale.35
+namento cantonale.61
 Art. 23
 
 Estratti rilasciati ad autorità estere
@@ -884,42 +1075,16 @@ oppure se lo Stato richiedente concede la reciprocità.
 
 Art. 24
 
-Estratti rilasciati a privati
+Estratto per privati. Principi62
 
 1 Soltanto l’UFG è abilitato al rilascio di estratti a privati.
 2 Il privato deve comprovare la propria identità.
-29
-30
-31
-32
-33
-34
-35
+3 L’UFG può rilasciare un estratto su una terza persona unicamente con il consenso
 
-12
-
-Abrogata dal n. I dell’O del n. I dell’O del 14 dic. 2007, con effetto dal 15 feb. 2008
-(RU 2008 51).
-Introdotta dal n. II dell’O del 14 nov. 2012, in vigore dal 1° dic. 2012 (RU 2012 6071).
-RS 210
-RS 211.221.36
-Introdotto dal n. II 2 dell’all. all’O del 29 giu. 2011 sull’adozione, in vigore dal 1° gen.
-2012 (RU 2011 3637 5195).
-Introdotto dal n. I 2 dell’O del 3 dic. 2010, in vigore dal 1° gen. 2013 (RU 2010 5971
-2011 5195).
-Nuovo testo giusta il n. II 2 dell’all. all’O del 29 giu. 2011 sull’adozione, in vigore dal
-1° gen. 2012 (RU 2011 3637).
-
-Ordinanza VOSTRA
-
-331
-
-3 Un privato può ottenere un estratto su terzi unicamente se questi danno il loro
-
-consenso scritto.
+scritto di quest’ultima.63
 Art. 25
 
-Contenuto degli estratti rilasciati a privati
+Estratto per privati. Contenuto64
 
 1 L’estratto rilasciato a privati riporta i seguenti dati personali (all. 1 n. 1):
 
@@ -943,6 +1108,13 @@ indirizzo (n. 1.10).
 
 a privati giusta l’articolo 371 CP, vengono indicati i seguenti dati su sentenze (all. 1
 n. 4) o su decisioni successive e decisioni d’esecuzione (all. 1 n. 5):
+
+60
+61
+62
+63
+64
+
 1.
 
 data della sentenza, della notifica e del passaggio in giudicato nonché autorità giudicante (n. 4.2);
@@ -954,6 +1126,23 @@ data della sentenza di grado inferiore e autorità di grado inferiore (n. 4.3);
 3.
 
 pena iniziale, complementare, parzialmente complementare, unica (n. 4.7);
+
+Introdotto dal n. I 2 dell’O del 3 dic. 2010 (RU 2010 5971 2011 5195). Nuovo testo giusta
+il n. I dell’O del 19 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4461).
+Nuovo testo giusta il n. II 2 dell’all. all’O del 29 giu. 2011 sull’adozione, in vigore dal
+1° gen. 2012 (RU 2011 3637).
+Nuovo testo giusta il n. I dell’O del 19 nov. 2014, in vigore dal 1° gen. 2015
+(RU 2014 4461).
+Nuovo testo giusta il n. I dell’O del 19 nov. 2014, in vigore dal 1° gen. 2015
+(RU 2014 4461).
+Nuovo testo giusta il n. I dell’O del 19 nov. 2014, in vigore dal 1° gen. 2015
+(RU 2014 4461).
+
+15
+
+331
+
+Casellario giudiziale
 
 4.
 
@@ -981,9 +1170,10 @@ ammontare e valuta delle multe, pene detentive sostitutive (n. 4.14);
 durata del periodo di prova (n. 4.15);
 
 10. tipo di misura (n. 4.16);
-11. in caso di interdizione all’esercizio di una professione: durata, tipo di attività
-vietata nonché portata dell’interdizione (interdizione totale dell’esercizio
-dell’attività o interdizione di esercitare autonomamente l’attività) (n. 4.17);
+11.65 in caso di interdizione di esercitare un’attività e di divieto di avere contatti e
+di accedere ad aree determinate: contenuto secondo il dispositivo della sentenza, senza menzione del nominativo della persona con cui è vietato il contatto, data d’inizio, durata secondo il dispositivo della sentenza, informazioni
+sulla sospensione dell’interdizione o del divieto (data di inizio e di fine
+dell’esecuzione), data di un eventuale nuovo inizio della decorrenza del termine e data prevista di fine dell’interdizione o del divieto (n. 4.17);
 12. menzione di un’eventuale norma di condotta o assistenza riabilitativa
 (n. 4.19);
 13. pene accessorie (n. 4.20);
@@ -992,12 +1182,6 @@ dell’attività o interdizione di esercitare autonomamente l’attività) (n. 4
 16. tipo di decisione (n. 5.4);
 17. data della liberazione (n. 5.5);
 18. pena eseguita, non eseguita (n. 5.6);
-13
-
-331
-
-Casellario giudiziale
-
 19. misura (revoca, modifica o nuova misura) (n. 5.7);
 20. durata del periodo di prova prorogato (n. 5.8);
 21. menzione di un’eventuale norma di condotta o assistenza riabilitativa
@@ -1007,11 +1191,223 @@ Casellario giudiziale
 24. menzione se vi è stato o no un ripristino della misura (n. 5.12);
 25. pena residua (n. 5.13);
 26. esecuzione successiva della pena con la condizionale (n. 5.14);
-27. grazia e amnistia (n. 5.15).
+27. grazia e amnistia (n. 5.15);
+65
+
+16
+
+Nuovo testo giusta il n. I dell’O del 19 nov. 2014, in vigore dal 1° gen. 2015
+(RU 2014 4461).
+
+331
+
+O VOSTRA
+
+28.66 in caso di interdizione di esercitare un’attività e di divieto di avere contatti
+e di accedere ad aree determinate: dati di cui al numero 11, informazioni
+sull’interdizione o sul divieto cui si riferisce la decisione ulteriore, nuovo
+contenuto secondo il dispositivo della decisione, senza menzione del nominativo della persona con cui è vietato il contatto, informazioni sulla nuova
+durata, data di passaggio in giudicato della modifica, data di sospensione
+dell’interdizione o del divieto, informazioni sulle misure di accompagnamento (n. 5.16).
 3 Se il casellario giudiziale non contiene alcuna sentenza o nessuna sentenza che
 
 secondo l’articolo 371 CP andrebbe riportata nell’estratto rilasciato a privati, su
 quest’ultimo figura la menzione: non figura nel casellario giudiziale.
+Art. 25a67
+
+Estratto per privati. Calcolo del periodo durante il quale i
+dati figurano nell’estratto per privati conformemente all’articolo 371
+capoverso 4 CP
+
+1 Per una sentenza che non contiene nessuna delle sanzioni di cui all’articolo 369
+CP, ma che contiene un’interdizione o un divieto secondo l’articolo 67 capoversi 2,
+3 o 4 o 67b CP oppure secondo l’articolo 50 capoverso 2, 3 o 4 o 50b CPM68, il
+termine di riferimento ai sensi dell’articolo 369 CP è di dieci anni dal passaggio in
+giudicato. In applicazione dell’articolo 371 capoverso 4 CP, la sentenza non compare più nell’estratto per privati cinque anni dopo il passaggio in giudicato. Si applica l’articolo 371 capoverso 5 CP.
+2 Per una sentenza che non contiene né una sanzione di cui all’articolo 369 CP né
+
+un’interdizione o un divieto secondo il capoverso 1, ma che contiene un’interdizione
+o un divieto secondo l’articolo 16a DPMin69, il termine di riferimento ai sensi
+dell’articolo 369 CP è di sette anni dal passaggio in giudicato. In applicazione
+dell’articolo 371 capoverso 4 CP, se sono adempiute le condizioni di cui all’articolo 371 capoverso 2 CP, la sentenza non compare più nell’estratto per privati tre
+anni e mezzo dopo il passaggio in giudicato. Si applica l’articolo 371 capoverso 5
+CP.
+Art. 25b70
+
+Estratto specifico per privati. Principi
+
+1 Soltanto l’UFG è abilitato a rilasciare a privati estratti specifici secondo l’arti-
+
+colo 371a CP.
+2 Il privato deve comprovare la propria identità e allegare l’attestazione scritta di cui
+
+all’articolo 371a capoverso 2 CP.
+3 L’UFG può rilasciare un estratto su una terza persona unicamente con il consenso
+
+scritto di quest’ultima.
+
+66
+67
+68
+69
+70
+
+Introdotto dal n. I dell’O del 19 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4461).
+Introdotto dal n. I dell’O del 19 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4461).
+RS 321.0
+RS 311.1
+Introdotto dal n. I dell’O del 19 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4461).
+
+17
+
+331
+
+Casellario giudiziale
+
+Art. 25c71
+
+Estratto specifico per privati. Attestazione del datore di lavoro o
+dell’organizzazione
+
+1 L’attestazione del datore di lavoro o dell’organizzazione che esige la presentazione
+
+dell’estratto specifico per privati deve in ogni caso contenere i seguenti dati:
+a.
+
+nome, indirizzo, telefono e indirizzo e-mail del datore di lavoro o dell’organizzazione;
+
+b.
+
+nome e firma di una persona dipendente dal datore di lavoro o dell’organizzazione che ha partecipato alla procedura di assunzione;
+
+c.
+
+data dell’attestazione;
+
+d.
+
+cognome, nome e data di nascita del privato;
+
+e.
+
+attività del privato presso il datore di lavoro o l’organizzazione.
+
+2 Con l’attestazione scritta, il datore di lavoro o l’organizzazione conferma che il
+
+privato si candida presso di sé a un’attività professionale o a un’attività extraprofessionale organizzata implicante il contatto regolare con minorenni o altre persone
+particolarmente vulnerabili o che esercita presso di sé una siffatta attività e pertanto
+deve presentare un estratto specifico per privati.
+3 L’attestazione è valida per tre mesi dal suo rilascio.
+4 L’UFG verifica la correttezza del contenuto delle attestazioni mediante controlli a
+
+campione.
+Art. 25d72
+
+Estratto specifico per privati. Contenuto
+
+1 L’estratto specifico per privati riporta in ogni caso i seguenti dati personali (all. 1
+
+n. 1):
+a.
+
+cognome, cognome di nascita, nome (n. 1.2);
+
+b.
+
+data di nascita (n. 1.4);
+
+c.
+
+luogo di origine, cittadinanza (n. 1.6);
+
+d.
+
+indirizzo (n. 1.10).
+
+2 Se il casellario giudiziale contiene una sentenza che deve figurare nell’estratto
+
+specifico per privati giusta l’articolo 371a capoverso 3 CP o secondo il capoverso 4
+del presente articolo, in tale estratto sono indicati tutti i dati menzionati nell’articolo 25 capoverso 2 relativi a tale sentenza.
+3 Se
+
+il casellario giudiziale non contiene nessuna sentenza che deve figurare
+nell’estratto specifico per privati giusta l’articolo 371a capoverso 3 CP o secondo il
+capoverso 4 del presente articolo, su quest’ultimo figura la menzione: «Non è iscritta
+alcuna interdizione di esercitare un’attività e alcun divieto di avere contatti e di
+accedere ad aree determinate pronunciati a tutela di minori o di altre persone particolarmente vulnerabili».
+
+71
+72
+
+18
+
+Introdotto dal n. I dell’O del 19 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4461).
+Introdotto dal n. I dell’O del 19 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4461).
+
+O VOSTRA
+
+331
+
+4 Nell’estratto
+
+specifico per privati figurano anche le sentenze che contengono
+un’interdizione dell’esercizio di una professione secondo le precedenti versioni del
+CP o del CPM73 pronunciate a tutela di minori o di altre persone particolarmente
+vulnerabili.
+Art. 25e74
+
+Estratto specifico per privati. Definizione delle attività per le quali
+può essere chiesto un estratto specifico per privati secondo
+l’articolo 371a CP
+
+1 Le espressioni «attività professionale» e «attività extraprofessionale organizzata»
+
+sono definite nell’articolo 67a capoverso 1 CP e nell’articolo 50a capoverso 1
+CPM75.
+2 Sono
+
+considerate attività implicanti il contatto regolare con minorenni o altre
+persone particolarmente vulnerabili:
+a.
+
+le attività esercitate specificamente a contatto diretto con minorenni o altre
+persone particolarmente vulnerabili, segnatamente:
+1. l’insegnamento,
+2. l’educazione e la consulenza,
+3. l’assistenza e la sorveglianza,
+4. la cura,
+5. gli esami e i trattamenti di natura fisica,
+6. gli esami e i trattamenti di natura psicologica,
+7. la ristorazione,
+8. il trasporto,
+9. la vendita e il prestito diretti di oggetti destinati specificamente ai minori o ad altre persone particolarmente vulnerabili, nonché l’attività di
+intermediario diretto in tale vendita o prestito, se essa rappresenta
+l’attività principale del privato in questione;
+
+b.
+
+altre attività, esercitate soprattutto o regolarmente in istituti che offrono servizi di cui alla lettera a; sono fatte salve le attività per le quali è certo che, a
+causa della loro ubicazione o del loro orario, non possono implicare alcun
+contatto con minorenni o altre persone particolarmente vulnerabili.
+
+3 Sono considerate particolarmente vulnerabili ai sensi dell’articolo 67 capoverso 2
+
+CP le persone che, a causa della loro età, di una malattia o di una deficienza fisica o
+psichica di lunga durata, dipendono dall’aiuto di terzi nelle attività della vita quotidiana o nella determinazione della loro esistenza.
+
+73
+74
+75
+
+RS 321.0
+Introdotto dal n. I dell’O del 19 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4461).
+RS 321.0
+
+19
+
+331
+
+Casellario giudiziale
 
 Sezione 7: Diritto all’informazione delle persone interessate
 Art. 26
@@ -1019,7 +1415,7 @@ Art. 26
 
 conto. All’occorrenza può consultare l’iscrizione completa che la concerne; sono
 fatte salve le restrizioni del diritto d’accesso secondo l’articolo 9 della legge federale
-del 19 giugno 199236 sulla protezione dei dati (LPD).
+del 19 giugno 199276 sulla protezione dei dati (LPD).
 2 Chi intende far valere il proprio diritto all’informazione deve comprovare la pro-
 
 pria identità e presentare una domanda scritta.
@@ -1038,24 +1434,14 @@ Sicurezza dei dati
 
 1 Per garantire la sicurezza dei dati si applicano in particolare:
 
-36
-
-14
-
-RS 235.1
-
-Ordinanza VOSTRA
-
-331
-
 a.
 
-l’ordinanza del 26 settembre 200337 sull’informatica nell’Amministrazione
+l’ordinanza del 26 settembre 200377 sull’informatica nell’Amministrazione
 federale;
 
 b.
 
-l’ordinanza del 14 giugno 199338 relativa alla legge federale sulla protezione
+l’ordinanza del 14 giugno 199378 relativa alla legge federale sulla protezione
 dei dati.
 
 2 Le autorità collegate prendono, nel proprio settore, provvedimenti adeguati d’or-
@@ -1077,16 +1463,30 @@ Esigenze tecniche
 
 cabili nell’ambito della tecnologia dell’informazione e della comunicazione della
 Confederazione.
+76
+77
+78
+
+20
+
+RS 235.1
+RS 172.010.58
+RS 235.11
+
+331
+
+O VOSTRA
+
 2 Il DFGP emana istruzioni in merito ai particolari.
 
 Sezione 9: Emolumenti e ripartizione dei costi
 Art. 30
 
-Emolumenti per estratti rilasciati a privati
+Emolumenti per estratti per privati ed estratti specifici per privati79
 
-1 L’UFG riscuote un emolumento di 20 franchi per il rilascio di un estratto del
+1 L’UFG riscuote un emolumento di 20 franchi per il rilascio di un estratto per
 
-casellario giudiziale a privati.
+privati o di un estratto specifico per privati.80
 2 Se per la medesima persona sono chiesti più estratti, l’emolumento di 20 franchi è
 
 riscosso per ogni estratto.
@@ -1096,24 +1496,9 @@ riscosso per ogni estratto.
 zione di terzi, le prestazioni in relazione al traffico dei pagamenti e all’incasso
 nonché nell’ambito della trasmissione, della comunicazione e del trattamento delle
 ordinazioni.
-5 Per il resto è applicabile l’ordinanza generale dell’8 settembre 200439 sugli emo-
+5 Per il resto è applicabile l’ordinanza generale dell’8 settembre 200481 sugli emo-
 
 lumenti.
-
-37
-38
-39
-
-RS 172.010.58
-RS 235.11
-RS 172.041.1
-
-15
-
-331
-
-Casellario giudiziale
-
 Art. 31
 
 Ripartizione dei costi tra Confederazione e Cantoni
@@ -1134,7 +1519,26 @@ Art. 32
 
 Diritto applicabile
 
-Il trattamento di dati personali rilevati da VOSTRA per scopi di ricerca, pianificazione e statistica è retto dall’articolo 22 della LPD40.
+Il trattamento di dati personali rilevati da VOSTRA per scopi di ricerca, pianificazione e statistica è retto dall’articolo 22 della LPD82.
+
+79
+80
+81
+82
+
+Nuovo testo giusta il n. I dell’O del 19 nov. 2014, in vigore dal 1° gen. 2015
+(RU 2014 4461).
+Nuovo testo giusta il n. I dell’O del 19 nov. 2014, in vigore dal 1° gen. 2015
+(RU 2014 4461).
+RS 172.041.1
+RS 235.1
+
+21
+
+331
+
+Casellario giudiziale
+
 Art. 33
 
 Comunicazione dei dati ’
@@ -1153,30 +1557,28 @@ Art. 34
 
 Abrogazione del diritto previgente
 
-L’ordinanza del 1° dicembre 199941 sul casellario giudiziale informatizzato è abrogata.
+L’ordinanza del 1° dicembre 199983 sul casellario giudiziale informatizzato è abrogata.
 Art. 35
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2007.
 
-40
-41
+83
 
-16
+22
 
-RS 235.1
 [RU 1999 3509, 2000 2964, 2003 3669 all. n. 7 5267 all. n. 1, 2004 4813 all. n. 9,
 2006 939]
 
 331
 
-Ordinanza VOSTRA
+O VOSTRA
 
-Allegato 1
+Allegato 184
 (art. 10 cpv. 1)
 
-Dati e campi di dati
+Dati e campi di dati di VOSTRA
 1.
 
 Dati personali
@@ -1281,7 +1683,12 @@ Numero di riferimento usato dall’autorità responsabile del procedimento
 
 Imputazioni
 
-17
+84
+
+Aggiornato dal n. II cpv. 1 dell’O del 19 nov. 2014, in vigore dal 1° gen. 2015
+(RU 2014 4461).
+
+23
 
 331
 
@@ -1359,9 +1766,10 @@ Tipo di misura
 
 4.17
 
-In caso di interdizione all’esercizio di una professione: durata, tipo di attività
-vietata nonché portata dell’interdizione (interdizione totale dell’esercizio
-dell’attività interdizione di esercitare autonomamente l’attività o)
+In caso di interdizione di esercitare un’attività e di divieto di avere contatti e
+di accedere ad aree determinate: contenuto secondo il dispositivo della sentenza, data d’inizio, durata secondo il dispositivo della sentenza, informazioni sulla sospensione dell’interdizione o del divieto (data di inizio e di fine
+dell’esecuzione, autorità che iscrive i dati), data di un’eventuale ripresa della
+decorrenza del termine e data prevista di fine dell’interdizione o del divieto
 
 4.18
 
@@ -1395,6 +1803,10 @@ Data della decisione, della notifica e del passaggio in giudicato
 
 Autorità giudicante
 
+24
+
+O VOSTRA
+
 5.4
 
 Tipo di decisione
@@ -1406,10 +1818,6 @@ Data della liberazione
 5.6
 
 Pena eseguita, non eseguita
-
-18
-
-Ordinanza VOSTRA
 
 5.7
 
@@ -1423,6 +1831,8 @@ Durata del periodo di prova prorogato
 
 Menzione di un’eventuale norma di condotta o assistenza riabilitativa
 
+331
+
 5.10
 
 Ammonimento
@@ -1435,8 +1845,6 @@ Menzione se vi è stata o no revoca
 
 Menzione se vi è stato o no un ripristino della misura
 
-331
-
 5.13
 
 Pena residua
@@ -1448,6 +1856,15 @@ Esecuzione successiva della pena con la condizionale in caso di pene residue
 5.15
 
 Grazia e amnistia
+
+5.16
+
+In caso di interdizione di esercitare un’attività e di divieto di avere contatti e
+di accedere ad aree determinate: dati di cui al n. 4.17, informazioni
+sull’interdizione o sul divieto cui si riferisce la decisione ulteriore, nuovo
+contenuto secondo il dispositivo della decisione, informazioni sulla nuova
+durata, data di passaggio in giudicato della modifica, data di sospensione
+dell’interdizione o del divieto, informazioni sulle misure di accompagnamento
 
 6.
 
@@ -1473,13 +1890,270 @@ Autorità richiedente e data della richiesta
 
 Autorità estera richiesta
 
-19
+25
 
 331
 
 Casellario giudiziale
 
-Allegato 242
+Allegato 1a85
+(art. 11a cpv. 4)
+
+Dati e campi di dati relativi all’ordinazione di estratti
+per privati ed estratti specifici per privati
+1.
+
+Dati personali
+
+1.1
+
+Cognome, cognome di nascita, nome
+
+1.2
+
+Data di nascita
+
+1.3
+
+Sesso
+
+1.4
+
+Luogo di origine, cittadinanza
+
+1.5
+
+Stato civile
+
+1.6
+
+Indirizzo
+
+1.7
+
+Indirizzo e-mail
+
+1.8
+
+Numero di telefono
+
+1.9
+
+Genitori
+
+1.10
+
+Indirizzo di spedizione
+
+1.11
+
+Documento d’identità (numero/tipo)
+
+2.
+
+Dati sull’ordinazione
+
+2.1
+
+Numero di ordinazione generato automaticamente
+
+2.2
+
+Data e ora dell’ordinazione
+
+2.3
+
+Data e ora della stampa del modulo di ordinazione da parte del richiedente
+
+2.4
+
+In caso di ordinazione all’ufficio postale: ufficio postale, sportello, impiegato che ha trattato l’ordinazione
+
+2.5
+
+Stato dell’ordinazione
+
+2.6
+
+Numero di estratti richiesti
+
+2.7
+
+Modalità di ordinazione
+
+2.8
+
+Data e ora della trasmissione cumulativa di ordinazioni all’ufficio postale
+
+3.
+
+Dati relativi al trattamento delle ordinazioni dopo il loro ricevimento
+
+3.1
+
+Stato del trattamento dell’ordinazione
+
+3.2
+
+Data e ora dell’iscrizione elettronica della domanda presso l’UFG
+
+3.3
+
+Commento del supporto tecnico
+
+85
+
+26
+
+Introdotto dal n. II cpv. 2 dell’O del 19 nov. 2014, in vigore dal 1° gen. 2015
+(RU 2014 4461).
+
+O VOSTRA
+
+3.4
+
+In caso di rispedizione: motivo della rispedizione
+
+3.5
+
+In caso di rispedizione: data e ora della rispedizione
+
+331
+
+3.6
+
+In caso di domanda di un estratto digitale: data e ora del download
+
+3.7
+
+Stato del download dell’estratto digitale
+
+3.8
+
+In caso di autenticazione: indicazione del Paese per il quale l’estratto deve
+essere autenticato
+
+3.9
+
+In caso di autenticazione: data dell’autenticazione
+
+4.
+
+Dati relativi ai costi e al pagamento
+
+4.1
+
+Importo totale dovuto in franchi svizzeri
+
+4.2
+
+Spese di autenticazione
+
+4.3
+
+Spese di spedizione
+
+4.4
+
+Modalità di pagamento
+
+4.5
+
+Stato del pagamento
+
+4.6
+
+Informazioni adminpay
+
+4.7
+
+Numero di transazione in caso di pagamento con carta di credito
+
+4.8
+
+Stato del pagamento con carta di credito
+
+4.9
+
+Data e ora della fine del processo di pagamento con carta di credito
+
+5.
+
+Dati relativi all’invio degli estratti
+
+5.1
+
+Data e ora previste per l’invio dell’estratto per privati
+
+5.2
+
+Data di invio
+
+5.3
+
+Modalità di invio dell’estratto
+
+5.4
+
+In caso di invio mediante corriere straniero: numero d’invio generato automaticamente
+
+5.5
+
+In caso di invio mediante corriere straniero: indicazione del corriere
+
+5.6
+
+In caso di invio per raccomandata: numero della raccomandata
+
+5.7
+
+Invio di estratto autenticato: data e ora
+
+6.
+
+Dati relativi all’attestazione del datore di lavoro o dell’organizzazione in
+caso di ordinazione di estratti per privati
+
+6.1
+
+Nome del datore di lavoro o dell’organizzazione
+
+6.2
+
+Indirizzo del datore di lavoro o dell’organizzazione
+
+6.3
+
+Numero di telefono del datore di lavoro o dell’organizzazione
+
+6.4
+
+Indirizzo e-mail del datore di lavoro o dell’organizzazione
+
+6.5
+
+Nome della persona che ha partecipato alla procedura di assunzione
+27
+
+331
+
+Casellario giudiziale
+
+6.6
+
+Data dell’attestazione
+
+6.7
+
+Descrizione dell’attività del privato presso il datore di lavoro o l’organizzazione
+
+28
+
+331
+
+VOSTRA. O
+
+Allegato 286
 (art. 8 cpv. 3 e 10 cpv. 2)
 
 Diritto di trattamento dei dati del casellario giudiziale da parte di autorità federali
@@ -1506,14 +2180,13 @@ penale
 Casellario giudiziale
 
 1. Dati personali
-Numero attribui- A
-to ai dati personali (numero
-sistematico
-progressivo)
+Numero attri- A
+buito ai dati
+personali
+(numero sistematico progressivo)
+86
 
-42
-
-20
+29
 
 A
 
@@ -1537,40 +2210,35 @@ relativi alle
 persone
 
 Ufficio
-federale
-della
-migrazione
-
 Ufficio
 federale
-della
-migrazione
-
-Ufficio
 federale
 della
-migrazione
-
+della
+migrazione migrazione
 Settore
-dell’asilo
-
-Settore
+dell’asilo Settore
 degli
 stranieri
 
+Ufficio
+federale
+della
+migrazione
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
 Cittadinanza
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
 
 Organo
 preposto
@@ -1579,14 +2247,14 @@ servizio
 civile
 
 Autorità
-Ufficio Servizio Autorità
-amminifederale federale compestrative
+Ufficio Servizio
+amminifederale federale
+strative
 di
 di
-tente in
 federali
-giustizia sicurezza materia
-che pronun(SFS) e di grazia
+giustizia sicurezza
+che pronun(SFS) e
 Assisten- Autorità
 ciano
 za giudecisioni
@@ -1601,8 +2269,15 @@ revisori
 Autorità
 competente in
 materia
+di grazia
+
+Autorità
+competente in
+materia
 di
 amnistia
+
+A
 
 A
 
@@ -1614,18 +2289,17 @@ A
 
 A
 
-A
+Nuovo testo giusta il n. II 13 dell’all. 4 all’O del 4 dic. 2009 sul Servizio delle attività informative della Confederazione (RU 2009 6937). Aggiornato dal n. I 2
+dell’O del 3 dic. 2010 (RU 2010 5971), dal n. 3 dell’all. 3 all’O del 4 mar. 2011 sui controlli di sicurezza relativi alle persone (RU 2011 1031), dal n. II dell’O
+del 14 nov. 2012 (RU 2012 6071) e dal n. II cpv. 3 dell’O del 19 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4461).
 
-Nuovo testo giusta il n. II 13 dell’all. 4 all’O del 4 dic. 2009 sul Servizio delle attività informative della Confederazione (RU 2009 6937). Aggiornato dal n. 3
-dell’all. 3 all’O del 4 mar. 2011 sui controlli di sicurezza relativi alle persone (RU 2011 1031), dal n. II dell’O del 14 nov. 2012 (RU 2012 6071) e dal n. I 2
-dell’O del 3 dic. 2010, in vigore dal 1° gen. 2013 (RU 2010 5971)
+331
 
-VOSTRA. O
+Casellario giudiziale
 
 Nome del campo
 di dati
 
-331
 con accesso diretto (on line)
 Ufficio
 federale
@@ -1643,24 +2317,33 @@ penale
 Casellario giudiziale
 
 Cognome,
+E
 cognome di
 nascita, nome
+E
 Cognomi
 precedenti
 Data, luogo e
+E
 Paese di nascita
 Sesso
-Luogo di origine, cittadinanza
+E
+Luogo di
+E
+origine, cittadinanza
 Genitori
+E
+E
 Stato civile,
 coniuge
 Indirizzo,
+E
 domicilio
 sconosciuto,
 senza fissa
 dimora
 
-21
+30
 
 Personale Autorità di Servizio
 dell’
@@ -1668,8 +2351,8 @@ controllo
 delle
 esercito della
 attività
-(AFC 1) Confedera- informative della
-zione
+(AFC 1) Confedera- informatizione
+ve della
 competenti Confedeper i
 razione
 controlli di
@@ -1678,27 +2361,21 @@ relativi alle
 persone
 
 Ufficio
-federale
-della
-migrazione
-
 Ufficio
 federale
-della
-migrazione
-
-Ufficio
 federale
 della
-migrazione
-
+della
+migrazione migrazione
 Settore
-dell’asilo
-
-Settore
+dell’asilo Settore
 degli
 stranieri
 
+Ufficio
+federale
+della
+migrazione
 Cittadinanza
 
 Organo
@@ -1708,14 +2385,14 @@ servizio
 civile
 
 Autorità
-Ufficio Servizio Autorità
-amminifederale federale compestrative
+Ufficio Servizio
+amminifederale federale
+strative
 di
 di
-tente in
 federali
-giustizia sicurezza materia
-che pronun(SFS) e di grazia
+giustizia sicurezza
+che pronun(SFS) e
 Assisten- Autorità
 ciano
 za giudecisioni
@@ -1730,13 +2407,16 @@ revisori
 Autorità
 competente in
 materia
+di grazia
+
+Autorità
+competente in
+materia
 di
 amnistia
 
 E
 
-E
-
 A
 
 E
@@ -1764,8 +2444,6 @@ A
 A
 
 –
-
-E
 
 A
 
@@ -1796,8 +2474,6 @@ A
 A
 
 –
-
-E
 
 E
 
@@ -1828,9 +2504,6 @@ A
 A
 
 –
-
-E
-E
 
 E
 E
@@ -1880,9 +2553,6 @@ A
 E
 E
 
-E
-E
-
 A
 A
 
@@ -1924,8 +2594,6 @@ A
 
 –
 –
-
-E
 
 E
 
@@ -1959,7 +2627,7 @@ A
 
 331
 
-Casellario giudiziale
+VOSTRA. O
 
 Nome del campo
 di dati
@@ -2000,8 +2668,267 @@ Menzione di
 un eventuale
 procedimento
 penale pendente
+A
+Menzione di
+un’eventuale
+domanda
+pendente al
 
-22
+31
+
+Personale Autorità di Servizio
+dell’
+delle
+controllo
+esercito della
+attività
+(AFC 1) Confedera- informatizione
+ve della
+competenti Confedeper i
+razione
+controlli di
+sicurezza
+relativi alle
+persone
+
+Ufficio
+Ufficio
+federale
+federale
+della
+della
+migrazione migrazione
+Settore
+dell’asilo Settore
+degli
+stranieri
+
+Ufficio
+federale
+della
+migrazione
+Cittadinanza
+
+Organo
+preposto
+all’esecuzione del
+servizio
+civile
+
+Ufficio Servizio
+Autorità
+amminifederale federale
+di
+strative
+di
+federali
+giustizia sicurezza
+che pronun(SFS) e
+Assisten- Autorità
+ciano
+za giudecisioni
+federale
+diziaria di
+penali
+sorveglianza
+dei
+revisori
+(ASR)
+
+Autorità
+competente in
+materia
+di grazia
+
+Autorità
+competente in
+materia
+di
+amnistia
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+–
+
+E
+
+A
+
+E
+
+–
+
+A
+
+A
+
+A
+
+A
+
+A
+
+–
+
+A
+
+A
+
+A
+
+A
+
+–
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+–
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+–
+
+A
+
+–
+
+A
+
+A
+
+–
+
+–
+
+–
+
+A
+
+A
+
+A
+
+–
+
+A
+
+A
+
+A
+
+A
+
+A
+
+–
+
+A
+
+A
+
+A
+
+A
+
+–
+
+331
+
+Casellario giudiziale
+
+Nome del campo
+di dati
+
+con accesso diretto (on line)
+Ufficio
+federale
+di
+giustizia
+
+previa richiesta scritta
+
+Autorità Ufficio Giustizia
+della
+federale militare
+giustizia di polizia
+penale
+
+Casellario giudiziale
+
+casellario
+giudiziale
+straniero
+Data della
+A
+prima iscrizione
+e dell’ultima
+mutazione
+
+A
 
 Personale Autorità di Servizio
 dell’
@@ -2019,27 +2946,21 @@ relativi alle
 persone
 
 Ufficio
-federale
-della
-migrazione
-
 Ufficio
 federale
-della
-migrazione
-
-Ufficio
 federale
 della
-migrazione
-
+della
+migrazione migrazione
 Settore
-dell’asilo
-
-Settore
+dell’asilo Settore
 degli
 stranieri
 
+Ufficio
+federale
+della
+migrazione
 Cittadinanza
 
 Organo
@@ -2049,14 +2970,14 @@ servizio
 civile
 
 Autorità
-Ufficio Servizio Autorità
-amminifederale federale compestrative
+Ufficio Servizio
+amminifederale federale
+strative
 di
 di
-tente in
 federali
-giustizia sicurezza materia
-che pronun(SFS) e di grazia
+giustizia sicurezza
+che pronun(SFS) e
 Assisten- Autorità
 ciano
 za giudecisioni
@@ -2071,267 +2992,13 @@ revisori
 Autorità
 competente in
 materia
-di
-amnistia
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-–
-
-E
-
-A
-
-E
-
-–
-
-A
-
-A
-
-A
-
-A
-
-A
-
-–
-
-A
-
-A
-
-A
-
-A
-
-–
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-–
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-–
-
-A
-
-–
-
-A
-
-A
-
-–
-
-–
-
-–
-
-VOSTRA. O
-
-Nome del campo
-di dati
-
-331
-con accesso diretto (on line)
-Ufficio
-federale
-di
-giustizia
-
-previa richiesta scritta
-
-Autorità Ufficio Giustizia
-della
-federale militare
-giustizia di polizia
-penale
-
-Casellario giudiziale
-
-Menzione di
-A
-un’eventuale
-domanda
-pendente al
-casellario
-giudiziale
-straniero
-Data della
-A
-prima iscrizione
-e dell’ultima
-mutazione
-
-Personale Autorità di Servizio
-dell’
-controllo
-delle
-esercito della
-attività
-(AFC 1) Confedera- informative della
-zione
-competenti Confedeper i
-razione
-controlli di
-sicurezza
-relativi alle
-persone
-
-Ufficio
-federale
-della
-migrazione
-
-Ufficio
-federale
-della
-migrazione
-
-Ufficio
-federale
-della
-migrazione
-
-Settore
-dell’asilo
-
-Settore
-degli
-stranieri
-
-Cittadinanza
-
-Organo
-preposto
-all’esecuzione del
-servizio
-civile
-
-Autorità
-Ufficio Servizio Autorità
-amminifederale federale compestrative
-di
-di
-tente in
-federali
-giustizia sicurezza materia
-che pronun(SFS) e di grazia
-Assisten- Autorità
-ciano
-za giudecisioni
-federale
-diziaria di
-penali
-sorveglianza
-dei
-revisori
-(ASR)
+di grazia
 
 Autorità
 competente in
 materia
 di
 amnistia
-
-A
-
-A
-
-A
-
-–
-
-A
-
-A
-
-A
-
-A
-
-A
-
-–
-
-A
-
-A
-
-A
-
-A
-
-–
-
-A
 
 A
 
@@ -2432,19 +3099,50 @@ A
 
 –
 
-3. Dati su procedimenti penali pendenti
-Numero attribui- A
 A
-A
-A
-to ai dati personali giusta il
-n. 1.1
 
-23
+A
+
+A
+
+A
+
+–
+
+A
+
+–
+
+E
+
+A
+
+–
+
+–
+
+–
+
+3. Dati su procedimenti penali pendenti
+Numero attri- A
+A
+A
+A
+buito ai dati
+personali giusta
+il
+n. 1.1
+Data di notifica E
+E
+A
+E
+del procedimento
+
+32
 
 331
 
-Casellario giudiziale
+VOSTRA. O
 
 Nome del campo
 di dati
@@ -2465,13 +3163,11 @@ penale
 
 Casellario giudiziale
 
-Data di notifica E
-del procedimento
-Autorità respon- E
-sabile del
-procedimento
-Numero di
 E
+Autorità responsabile del
+procedimento
+E
+Numero di
 riferimento
 utilizzato
 dall’autorità
@@ -2484,13 +3180,19 @@ A
 Numero della
 sentenza (numero sistematico
 progressivo)
+E
+Data della
+sentenza, della
+notifica e del
+passaggio in
+giudicato
 
-24
+33
 
 Personale Autorità di Servizio
 dell’
-controllo
 delle
+controllo
 esercito della
 attività
 (AFC 1) Confedera- informatizione
@@ -2503,27 +3205,21 @@ relativi alle
 persone
 
 Ufficio
-federale
-della
-migrazione
-
 Ufficio
 federale
-della
-migrazione
-
-Ufficio
 federale
 della
-migrazione
-
+della
+migrazione migrazione
 Settore
-dell’asilo
-
-Settore
+dell’asilo Settore
 degli
 stranieri
 
+Ufficio
+federale
+della
+migrazione
 Cittadinanza
 
 Organo
@@ -2532,15 +3228,15 @@ all’esecuzione del
 servizio
 civile
 
+Ufficio Servizio
 Autorità
-Ufficio Servizio Autorità
-amminifederale federale compestrative
+amminifederale federale
 di
+strative
 di
-tente in
 federali
-giustizia sicurezza materia
-che pronun(SFS) e di grazia
+giustizia sicurezza
+che pronun(SFS) e
 Assisten- Autorità
 ciano
 za giudecisioni
@@ -2551,6 +3247,11 @@ sorveglianza
 dei
 revisori
 (ASR)
+
+Autorità
+competente in
+materia
+di grazia
 
 Autorità
 competente in
@@ -2648,6 +3349,36 @@ A
 
 –
 
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+–
+
 E
 
 A
@@ -2662,58 +3393,29 @@ A
 
 A
 
-–
+A
 
 A
 
-–
+A
 
 E
 
 A
 
-–
-
-–
-
-–
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
 A
 
 A
 
 –
 
-VOSTRA. O
+331
+
+Casellario giudiziale
 
 Nome del campo
 di dati
 
-331
 con accesso diretto (on line)
 Ufficio
 federale
@@ -2730,12 +3432,6 @@ penale
 
 Casellario giudiziale
 
-Data della
-E
-sentenza, della
-notifica e del
-passaggio in
-giudicato
 nonché autorità
 giudicante
 Data della sen- E
@@ -2751,8 +3447,13 @@ dall’autorità
 giudicante
 Cantone d’ese- E
 cuzione (sentenza militare)
+In contradditto- E
+rio, in contumacia, decreto
+d’accusa
+Pena iniziale, E
+complementare,
 
-25
+34
 
 Personale Autorità di Servizio
 dell’
@@ -2760,8 +3461,8 @@ controllo
 delle
 esercito della
 attività
-(AFC 1) Confedera- informative della
-zione
+(AFC 1) Confedera- informatizione
+ve della
 competenti Confedeper i
 razione
 controlli di
@@ -2770,27 +3471,21 @@ relativi alle
 persone
 
 Ufficio
-federale
-della
-migrazione
-
 Ufficio
 federale
-della
-migrazione
-
-Ufficio
 federale
 della
-migrazione
-
+della
+migrazione migrazione
 Settore
-dell’asilo
-
-Settore
+dell’asilo Settore
 degli
 stranieri
 
+Ufficio
+federale
+della
+migrazione
 Cittadinanza
 
 Organo
@@ -2800,14 +3495,14 @@ servizio
 civile
 
 Autorità
-Ufficio Servizio Autorità
-amminifederale federale compestrative
+Ufficio Servizio
+amminifederale federale
+strative
 di
 di
-tente in
 federali
-giustizia sicurezza materia
-che pronun(SFS) e di grazia
+giustizia sicurezza
+che pronun(SFS) e
 Assisten- Autorità
 ciano
 za giudecisioni
@@ -2818,6 +3513,11 @@ sorveglianza
 dei
 revisori
 (ASR)
+
+Autorità
+competente in
+materia
+di grazia
 
 Autorità
 competente in
@@ -2885,6 +3585,36 @@ A
 
 –
 
+A
+
+A
+
+E
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+–
+
 E
 
 A
@@ -2915,7 +3645,7 @@ A
 
 –
 
-A
+E
 
 A
 
@@ -2935,7 +3665,7 @@ A
 
 A
 
-A
+E
 
 A
 
@@ -2947,7 +3677,7 @@ A
 
 331
 
-Casellario giudiziale
+VOSTRA. O
 
 Nome del campo
 di dati
@@ -2968,12 +3698,6 @@ penale
 
 Casellario giudiziale
 
-In contradditto- E
-rio, in contumacia, decreto
-d’accusa
-Pena iniziale,
-E
-complementare,
 parzialmente
 complementare,
 unica
@@ -2986,252 +3710,6 @@ E
 Data della
 perpetrazione
 (data o periodo)
-
-26
-
-Personale Autorità di Servizio
-dell’
-controllo
-delle
-esercito della
-attività
-(AFC 1) Confedera- informatizione
-ve della
-competenti Confedeper i
-razione
-controlli di
-sicurezza
-relativi alle
-persone
-
-Ufficio
-federale
-della
-migrazione
-
-Ufficio
-federale
-della
-migrazione
-
-Ufficio
-federale
-della
-migrazione
-
-Settore
-dell’asilo
-
-Settore
-degli
-stranieri
-
-Cittadinanza
-
-Organo
-preposto
-all’esecuzione del
-servizio
-civile
-
-Autorità
-Ufficio Servizio Autorità
-amminifederale federale compestrative
-di
-di
-tente in
-federali
-giustizia sicurezza materia
-che pronun(SFS) e di grazia
-Assisten- Autorità
-ciano
-za giudecisioni
-federale
-diziaria di
-penali
-sorveglianza
-dei
-revisori
-(ASR)
-
-Autorità
-competente in
-materia
-di
-amnistia
-
-E
-
-A
-
-E
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-E
-
-A
-
-A
-
-A
-
-–
-
-E
-
-A
-
-E
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-E
-
-A
-
-A
-
-A
-
-–
-
-E
-
-A
-
-E
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-E
-
-A
-
-A
-
-A
-
-–
-
-E
-
-A
-
-E
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-E
-
-A
-
-A
-
-A
-
-–
-
-E
-
-A
-
-E
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-E
-
-A
-
-A
-
-A
-
-–
-
-VOSTRA. O
-
-Nome del campo
-di dati
-
-331
-con accesso diretto (on line)
-Ufficio
-federale
-di
-giustizia
-
-previa richiesta scritta
-
-Autorità Ufficio Giustizia
-della
-federale militare
-giustizia di polizia
-penale
-
-Casellario giudiziale
-
 E
 Tipo e durata
 della pena
@@ -3242,6 +3720,222 @@ dell’esecuzione
 condizionale
 parziale, con la
 condizionale)
+
+35
+
+Personale Autorità di Servizio
+dell’
+delle
+controllo
+esercito della
+attività
+(AFC 1) Confedera- informatizione
+ve della
+competenti Confedeper i
+razione
+controlli di
+sicurezza
+relativi alle
+persone
+
+Ufficio
+Ufficio
+federale
+federale
+della
+della
+migrazione migrazione
+Settore
+dell’asilo Settore
+degli
+stranieri
+
+Ufficio
+federale
+della
+migrazione
+Cittadinanza
+
+Organo
+preposto
+all’esecuzione del
+servizio
+civile
+
+Ufficio Servizio
+Autorità
+amminifederale federale
+di
+strative
+di
+federali
+giustizia sicurezza
+che pronun(SFS) e
+Assisten- Autorità
+ciano
+za giudecisioni
+federale
+diziaria di
+penali
+sorveglianza
+dei
+revisori
+(ASR)
+
+Autorità
+competente in
+materia
+di grazia
+
+Autorità
+competente in
+materia
+di
+amnistia
+
+E
+
+A
+
+E
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+E
+
+A
+
+A
+
+A
+
+–
+
+E
+
+A
+
+E
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+E
+
+A
+
+A
+
+A
+
+–
+
+E
+
+A
+
+E
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+E
+
+A
+
+A
+
+A
+
+–
+
+E
+
+A
+
+E
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+E
+
+A
+
+A
+
+A
+
+–
+
+331
+
+Casellario giudiziale
+
+Nome del campo
+di dati
+
+con accesso diretto (on line)
+Ufficio
+federale
+di
+giustizia
+
+previa richiesta scritta
+
+Autorità Ufficio Giustizia
+della
+federale militare
+giustizia di polizia
+penale
+
+Casellario giudiziale
+
 In caso di pena E
 pecuniaria,
 numero di
@@ -3250,180 +3944,16 @@ ammontare
 (valuta) della
 singola aliquota
 giornaliera
-
-27
-
-Personale Autorità di Servizio
-dell’
-controllo
-delle
-esercito della
-attività
-(AFC 1) Confedera- informative della
-zione
-competenti Confedeper i
-razione
-controlli di
-sicurezza
-relativi alle
-persone
-
-Ufficio
-federale
-della
-migrazione
-
-Ufficio
-federale
-della
-migrazione
-
-Ufficio
-federale
-della
-migrazione
-
-Settore
-dell’asilo
-
-Settore
-degli
-stranieri
-
-Cittadinanza
-
-Organo
-preposto
-all’esecuzione del
-servizio
-civile
-
-Autorità
-Ufficio Servizio Autorità
-amminifederale federale compestrative
-di
-di
-tente in
-federali
-giustizia sicurezza materia
-che pronun(SFS) e di grazia
-Assisten- Autorità
-ciano
-za giudecisioni
-federale
-diziaria di
-penali
-sorveglianza
-dei
-revisori
-(ASR)
-
-Autorità
-competente in
-materia
-di
-amnistia
-
-E
-
-A
-
-E
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-E
-
-A
-
-A
-
-A
-
-–
-
-E
-
-A
-
-E
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-E
-
-A
-
-A
-
-A
-
-–
-
-331
-
-Casellario giudiziale
-
-Nome del campo
-di dati
-
-con accesso diretto (on line)
-Ufficio
-federale
-di
-giustizia
-
-previa richiesta scritta
-
-Autorità Ufficio Giustizia
-della
-federale militare
-giustizia di polizia
-penale
-
-Casellario giudiziale
-
 In caso di pena E
 con la sospensione condizionale parziale,
 durata complessiva nonché
 durata della
 parte della pena
 con la sospensione condizionale
-Ammontare e
-E
+Ammontare e E
 valuta delle
-multe, pene
-detentive sostitutive
-Durata del
-E
-periodo di prova
-Tipo di misura E
 
-28
+36
 
 Personale Autorità di Servizio
 dell’
@@ -3441,27 +3971,21 @@ relativi alle
 persone
 
 Ufficio
-federale
-della
-migrazione
-
 Ufficio
 federale
-della
-migrazione
-
-Ufficio
 federale
 della
-migrazione
-
+della
+migrazione migrazione
 Settore
-dell’asilo
-
-Settore
+dell’asilo Settore
 degli
 stranieri
 
+Ufficio
+federale
+della
+migrazione
 Cittadinanza
 
 Organo
@@ -3471,14 +3995,14 @@ servizio
 civile
 
 Autorità
-Ufficio Servizio Autorità
-amminifederale federale compestrative
+Ufficio Servizio
+amminifederale federale
+strative
 di
 di
-tente in
 federali
-giustizia sicurezza materia
-che pronun(SFS) e di grazia
+giustizia sicurezza
+che pronun(SFS) e
 Assisten- Autorità
 ciano
 za giudecisioni
@@ -3489,6 +4013,11 @@ sorveglianza
 dei
 revisori
 (ASR)
+
+Autorità
+competente in
+materia
+di grazia
 
 Autorità
 competente in
@@ -3586,42 +4115,13 @@ A
 
 –
 
-E
-
-A
-
-E
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-E
-
-A
-
-A
-
-A
-
-–
+331
 
 VOSTRA. O
 
 Nome del campo
 di dati
 
-331
 con accesso diretto (on line)
 Ufficio
 federale
@@ -3638,35 +4138,41 @@ penale
 
 Casellario giudiziale
 
+multe, pene
+detentive
+sostitutive
+Durata del
 E
+periodo di prova
+Tipo di misura E
 In caso di
-interdizione
-dell’esercizio di
-una professione,
-durata, tipo di
-attività vietata
-nonché portata
-dell’interdizione
-(interdizione
-totale dell’esercizio dell’attività, interdizione
-di esercitare
-autonomamente
-l’attività)
-Durata in giorni E
-del carcere
-preventivo
-computato
+E
+interdizione di
+esercitare
+un’attività e di
+divieto di avere
+contatti e di
+accedere ad aree
+determinate:
+contenuto
+secondo il
+dispositivo della
+sentenza, data
+d’inizio, durata
+secondo il
+dispositivo della
+sentenza,
 
-29
+37
 
 Personale Autorità di Servizio
 dell’
-controllo
 delle
+controllo
 esercito della
 attività
-(AFC 1) Confedera- informative della
-zione
+(AFC 1) Confedera- informatizione
+ve della
 competenti Confedeper i
 razione
 controlli di
@@ -3675,27 +4181,21 @@ relativi alle
 persone
 
 Ufficio
-federale
-della
-migrazione
-
 Ufficio
 federale
-della
-migrazione
-
-Ufficio
 federale
 della
-migrazione
-
+della
+migrazione migrazione
 Settore
-dell’asilo
-
-Settore
+dell’asilo Settore
 degli
 stranieri
 
+Ufficio
+federale
+della
+migrazione
 Cittadinanza
 
 Organo
@@ -3704,15 +4204,15 @@ all’esecuzione del
 servizio
 civile
 
+Ufficio Servizio
 Autorità
-Ufficio Servizio Autorità
-amminifederale federale compestrative
+amminifederale federale
 di
+strative
 di
-tente in
 federali
-giustizia sicurezza materia
-che pronun(SFS) e di grazia
+giustizia sicurezza
+che pronun(SFS) e
 Assisten- Autorità
 ciano
 za giudecisioni
@@ -3723,6 +4223,11 @@ sorveglianza
 dei
 revisori
 (ASR)
+
+Autorità
+competente in
+materia
+di grazia
 
 Autorità
 competente in
@@ -3761,33 +4266,48 @@ A
 –
 
 E
+A
 
+A
 A
 
 E
-
 A
 
 A
-
 A
 
 A
-
 A
 
 A
+A
 
+A
+A
+
+A
+A
+
+A
+A
+
+A
 A
 
 E
-
 A
 
 A
-
 A
 
+A
+A
+
+A
+A
+
+–
 –
 
 331
@@ -3813,13 +4333,29 @@ penale
 
 Casellario giudiziale
 
+informazioni
+sulla sospensione dell’interdizione o del
+divieto (data di
+inizio e di fine
+dell’esecuzione,
+autorità che
+iscrive i dati),
+data di
+un’eventuale
+ripresa della
+decorrenza del
+termine e data
+prevista di fine
+dell’interdizione
+o del divieto
+E
+Durata (in
+giorni) del
+carcere preventivo computato
 Menzione di
 E
-un’eventuale
-norma di condotta o assistenza riabilitativa
-Pene accessorie E
-Regole relative E
-alla commisurazione della pena
+
+38
 
 Personale Autorità di Servizio
 dell’
@@ -3837,38 +4373,38 @@ relativi alle
 persone
 
 Ufficio
-federale
-della
-migrazione
-
 Ufficio
 federale
-della
-migrazione
-
-Ufficio
 federale
 della
-migrazione
-
+della
+migrazione migrazione
 Settore
-dell’asilo
-
-Settore
+dell’asilo Settore
 degli
 stranieri
 
+Ufficio
+federale
+della
+migrazione
 Cittadinanza
 
+Organo
+preposto
+all’esecuzione del
+servizio
+civile
+
 Autorità
-Ufficio Servizio Autorità
-amminifederale federale compestrative
+Ufficio Servizio
+amminifederale federale
+strative
 di
 di
-tente in
 federali
-giustizia sicurezza materia
-che pronun(SFS) e di grazia
+giustizia sicurezza
+che pronun(SFS) e
 Assisten- Autorità
 ciano
 za giudecisioni
@@ -3879,6 +4415,11 @@ sorveglianza
 dei
 revisori
 (ASR)
+
+Autorità
+competente in
+materia
+di grazia
 
 Autorità
 competente in
@@ -3917,63 +4458,26 @@ A
 –
 
 E
+
+A
+
 E
 
 A
+
+A
+
+A
+
+A
+
+A
+
+A
+
 A
 
 E
-E
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-E
-E
-
-A
-A
-
-A
-A
-
-A
-A
-
-–
-–
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
 
 A
 
@@ -3983,49 +4487,78 @@ A
 
 –
 
-A
+331
 
-A
+VOSTRA. O
 
-A
+Nome del campo
+di dati
 
-A
+con accesso diretto (on line)
+Ufficio
+federale
+di
+giustizia
 
-A
+previa richiesta scritta
 
-A
+Autorità Ufficio Giustizia
+della
+federale militare
+giustizia di polizia
+penale
 
+Casellario giudiziale
+
+un’eventuale
+norma di condotta o assistenza riabilitativa
+Pene accessorie E
+Regole relative E
+alla commisurazione della pena
+
+E
 E
 
 A
-
 A
 
 E
-
-M
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
 E
 
-A
+Personale Autorità di Servizio
+dell’
+delle
+controllo
+esercito della
+attività
+(AFC 1) Confedera- informatizione
+ve della
+competenti Confedeper i
+razione
+controlli di
+sicurezza
+relativi alle
+persone
+
+Ufficio
+Ufficio
+federale
+federale
+della
+della
+migrazione migrazione
+Settore
+dell’asilo Settore
+degli
+stranieri
+
+Ufficio
+federale
+della
+migrazione
 
 A
-
-E
-
-M
+A
 
 5. Dati su decisioni successive e decisioni d’esecuzione
 A
@@ -4034,14 +4567,14 @@ A
 A
 A
 Numero della
-decisione (numero sistematico
-progressivo)
+decisione
+(numero sistematico progressivo)
+E
+E
+A
+E
+A
 Data della
-E
-E
-A
-E
-A
 decisione, della
 notifica e del
 passaggio in
@@ -4052,9 +4585,10 @@ E
 A
 E
 A
-giudicante
 
-30
+39
+
+Cittadinanza
 
 Organo
 preposto
@@ -4062,12 +4596,143 @@ all’esecuzione del
 servizio
 civile
 
-VOSTRA. O
+Ufficio Servizio
+Autorità
+amminifederale federale
+di
+strative
+di
+federali
+giustizia sicurezza
+che pronun(SFS) e
+Assisten- Autorità
+ciano
+za giudecisioni
+federale
+diziaria di
+penali
+sorveglianza
+dei
+revisori
+(ASR)
+
+Autorità
+competente in
+materia
+di grazia
+
+Autorità
+competente in
+materia
+di
+amnistia
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+E
+E
+
+A
+A
+
+A
+A
+
+A
+A
+
+–
+–
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+–
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+E
+
+A
+
+A
+
+E
+
+M
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+E
+
+A
+
+A
+
+E
+
+M
+
+331
+
+Casellario giudiziale
 
 Nome del campo
 di dati
 
-331
 con accesso diretto (on line)
 Ufficio
 federale
@@ -4084,6 +4749,7 @@ penale
 
 Casellario giudiziale
 
+giudicante
 Tipo di
 E
 decisione
@@ -4095,19 +4761,20 @@ non eseguita
 Misura (revoca, E
 modifica o
 nuova misura)
-E
 Durata del
+E
 periodo di prova
 prorogato
 Menzione di
 E
 un’eventuale
-norma di condotta o assistenza riabilitativa
+norma di
+condotta o
+assistenza
+riabilitativa
 Ammonimento E
-Menzione se vi è E
-stata o no revoca
 
-31
+40
 
 Personale Autorità di Servizio
 dell’
@@ -4115,8 +4782,8 @@ controllo
 delle
 esercito della
 attività
-(AFC 1) Confedera- informative della
-zione
+(AFC 1) Confedera- informatizione
+ve della
 competenti Confedeper i
 razione
 controlli di
@@ -4125,27 +4792,21 @@ relativi alle
 persone
 
 Ufficio
-federale
-della
-migrazione
-
 Ufficio
 federale
-della
-migrazione
-
-Ufficio
 federale
 della
-migrazione
-
+della
+migrazione migrazione
 Settore
-dell’asilo
-
-Settore
+dell’asilo Settore
 degli
 stranieri
 
+Ufficio
+federale
+della
+migrazione
 Cittadinanza
 
 Organo
@@ -4155,14 +4816,14 @@ servizio
 civile
 
 Autorità
-Ufficio Servizio Autorità
-amminifederale federale compestrative
+Ufficio Servizio
+amminifederale federale
+strative
 di
 di
-tente in
 federali
-giustizia sicurezza materia
-che pronun(SFS) e di grazia
+giustizia sicurezza
+che pronun(SFS) e
 Assisten- Autorità
 ciano
 za giudecisioni
@@ -4173,6 +4834,11 @@ sorveglianza
 dei
 revisori
 (ASR)
+
+Autorità
+competente in
+materia
+di grazia
 
 Autorità
 competente in
@@ -4361,53 +5027,38 @@ E
 M
 
 E
-E
 
-A
 A
 
 E
-E
 
-A
-A
-
-A
 A
 
 A
+
 A
 
 A
+
 A
 
 A
-A
 
-A
-A
-
-A
 A
 
 E
-E
 
 A
-A
 
-A
 A
 
 E
-E
 
-M
 M
 
 331
 
-Casellario giudiziale
+VOSTRA. O
 
 Nome del campo
 di dati
@@ -4429,6 +5080,9 @@ penale
 Casellario giudiziale
 
 Menzione se vi E
+è stata o no
+revoca
+Menzione se vi E
 è stato o no un
 ripristino della
 misura
@@ -4442,7 +5096,299 @@ condizionale
 Grazia e
 E
 amnistia
+In caso di
+E
+interdizione di
+esercitare
+un’attività e di
+divieto di avere
+contatti e di
+accedere ad aree
 
+41
+
+Personale Autorità di Servizio
+dell’
+delle
+controllo
+esercito della
+attività
+(AFC 1) Confedera- informatizione
+ve della
+competenti Confedeper i
+razione
+controlli di
+sicurezza
+relativi alle
+persone
+
+Ufficio
+Ufficio
+federale
+federale
+della
+della
+migrazione migrazione
+Settore
+dell’asilo Settore
+degli
+stranieri
+
+Ufficio
+federale
+della
+migrazione
+Cittadinanza
+
+Organo
+preposto
+all’esecuzione del
+servizio
+civile
+
+Ufficio Servizio
+Autorità
+amminifederale federale
+di
+strative
+di
+federali
+giustizia sicurezza
+che pronun(SFS) e
+Assisten- Autorità
+ciano
+za giudecisioni
+federale
+diziaria di
+penali
+sorveglianza
+dei
+revisori
+(ASR)
+
+Autorità
+competente in
+materia
+di grazia
+
+Autorità
+competente in
+materia
+di
+amnistia
+
+E
+
+A
+
+E
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+E
+
+A
+
+A
+
+E
+
+M
+
+E
+
+A
+
+E
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+E
+
+A
+
+A
+
+E
+
+M
+
+E
+E
+
+A
+A
+
+E
+E
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+E
+E
+
+A
+A
+
+A
+A
+
+E
+E
+
+M
+M
+
+E
+
+A
+
+E
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+E
+
+A
+
+A
+
+E
+
+M
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+–
+
+331
+
+Casellario giudiziale
+
+Nome del campo
+di dati
+
+con accesso diretto (on line)
+Ufficio
+federale
+di
+giustizia
+Casellario giudiziale
+
+determinate:
+dati di cui
+all’all. 1 n. 4.17,
+informazioni
+sull’interdizione
+o sul divieto cui
+si riferisce la
+decisione
+ulteriore, nuovo
+contenuto
+secondo il
+dispositivo della
+decisione,
+informazioni
+sulla nuova
+durata, data di
+passaggio in
+giudicato della
+modifica, data
+di sospensione
+dell’interdizione
+o del divieto,
+informazioni
+
+42
+
+Autorità Ufficio Giustizia
+della
+federale militare
+giustizia di polizia
+penale
+
+previa richiesta scritta
 Personale Autorità di Servizio
 dell’
 controllo
@@ -4459,38 +5405,38 @@ relativi alle
 persone
 
 Ufficio
-federale
-della
-migrazione
-
 Ufficio
 federale
-della
-migrazione
-
-Ufficio
 federale
 della
-migrazione
-
+della
+migrazione migrazione
 Settore
-dell’asilo
-
-Settore
+dell’asilo Settore
 degli
 stranieri
 
+Ufficio
+federale
+della
+migrazione
 Cittadinanza
 
+Organo
+preposto
+all’esecuzione del
+servizio
+civile
+
 Autorità
-Ufficio Servizio Autorità
-amminifederale federale compestrative
+Ufficio Servizio
+amminifederale federale
+strative
 di
 di
-tente in
 federali
-giustizia sicurezza materia
-che pronun(SFS) e di grazia
+giustizia sicurezza
+che pronun(SFS) e
 Assisten- Autorità
 ciano
 za giudecisioni
@@ -4505,115 +5451,123 @@ revisori
 Autorità
 competente in
 materia
+di grazia
+
+Autorità
+competente in
+materia
 di
 amnistia
 
-E
+331
 
-A
+VOSTRA. O
 
-E
+Nome del campo
+di dati
 
-A
+con accesso diretto (on line)
+Ufficio
+federale
+di
+giustizia
+Casellario giudiziale
 
-A
+Autorità Ufficio Giustizia
+della
+federale militare
+giustizia di polizia
+penale
 
-A
+previa richiesta scritta
+Personale Autorità di Servizio
+dell’
+delle
+controllo
+esercito della
+attività
+(AFC 1) Confedera- informatizione
+ve della
+competenti Confedeper i
+razione
+controlli di
+sicurezza
+relativi alle
+persone
 
-A
+Ufficio
+Ufficio
+federale
+federale
+della
+della
+migrazione migrazione
+Settore
+dell’asilo Settore
+degli
+stranieri
 
-A
-
-A
-
-A
-
-E
-
-A
-
-A
-
-E
-
-M
-
-E
-E
-
-A
-A
-
-E
-E
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-E
-E
-
-A
-A
-
-A
-A
-
-E
-E
-
-M
-M
+Ufficio
+federale
+della
+migrazione
 
 E
 
-A
+E
 
 E
 
-A
+Organo
+preposto
+all’esecuzione del
+servizio
+civile
 
-A
+Ufficio Servizio
+Autorità
+amminifederale federale
+di
+strative
+di
+federali
+giustizia sicurezza
+che pronun(SFS) e
+Assisten- Autorità
+ciano
+za giudecisioni
+federale
+diziaria di
+penali
+sorveglianza
+dei
+revisori
+(ASR)
 
-A
+Autorità
+competente in
+materia
+di grazia
 
-A
+Autorità
+competente in
+materia
+di
+amnistia
 
-A
+–
 
-A
+–
 
-A
+–
 
-E
+–
 
-A
+–
 
-A
+–
 
-E
-
-M
-
-E
+–
 
 E
 
@@ -4667,13 +5621,35 @@ E
 
 –
 
+E
+
+E
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+Cittadinanza
+
+sulle misure di
+accompagnamento
 6. Dati concernenti richieste a casellari giudiziali stranieri
+E
+–
+E
+–
+–
 Dati personali E
-E
-–
-E
-–
-–
 giusta il n. 1
 Motivo della
 E
@@ -4689,180 +5665,33 @@ E
 E
 –
 –
-eventuale arresto
-
-32
-
-Organo
-preposto
-all’esecuzione del
-servizio
-civile
-
-VOSTRA. O
-
-Nome del campo
-di dati
-
-331
-con accesso diretto (on line)
-Ufficio
-federale
-di
-giustizia
-
-previa richiesta scritta
-
-Autorità Ufficio Giustizia
-della
-federale militare
-giustizia di polizia
-penale
-
-Casellario giudiziale
-
+eventuale
+arresto
 Autorità
 E
+E
+–
+E
+–
+–
 richiedente e
 data della
 richiesta
 Autorità stranie- E
+E
+–
+E
+–
+–
 ra richiesta
 
-33
-
-Personale Autorità di Servizio
-dell’
-controllo
-delle
-esercito della
-attività
-(AFC 1) Confedera- informative della
-zione
-competenti Confedeper i
-razione
-controlli di
-sicurezza
-relativi alle
-persone
-
-Ufficio
-federale
-della
-migrazione
-
-Ufficio
-federale
-della
-migrazione
-
-Ufficio
-federale
-della
-migrazione
-
-Settore
-dell’asilo
-
-Settore
-degli
-stranieri
-
-Cittadinanza
-
-Organo
-preposto
-all’esecuzione del
-servizio
-civile
-
-Autorità
-Ufficio Servizio Autorità
-amminifederale federale compestrative
-di
-di
-tente in
-federali
-giustizia sicurezza materia
-che pronun(SFS) e di grazia
-Assisten- Autorità
-ciano
-za giudecisioni
-federale
-diziaria di
-penali
-sorveglianza
-dei
-revisori
-(ASR)
-
-Autorità
-competente in
-materia
-di
-amnistia
-
-E
-
-–
-
-E
-
-–
-
-–
-
-E
-
-E
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-E
-
-–
-
-E
-
-–
-
-–
-
-E
-
-E
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
+43
 
 331
 
 Casellario giudiziale
 
-Allegato 343
+Allegato 387
 (art. 8 cpv. 3 e 10 cpv. 2)
 
 Diritto di trattamento dei dati del casellario giudiziale da parte di autorità cantonali
@@ -4883,18 +5712,12 @@ sistematico progressivo)
 Cognome, cognome di
 E
 nascita, nome
-Cognomi precedenti
-E
-Data, luogo e Paese di
-E
-nascita
-Sesso
-E
+87
+88
+89
+90
 
-43
 44
-
-34
 
 Previa richiesta scritta
 
@@ -4920,24 +5743,22 @@ cantonale
 
 Autorità
 Autorità
-tutorie e
-competenti
-autorità
-per la privacompetenti in zione della
-materia di
-libertà peradozione
-sonale a fini
-assistenziali
-
 Autorità
 competenti
-in materia
+tutorie88 e
+competenti
+autorità
+per la priva- in materia
 di controlli
+competenti in zione della
 di sicurezza
-relativi alle
-persone
+materia di
+libertà peradozione
+sonale a fini relativi alle
+89
+assistenziali persone
 secondo la
-LMSI44
+LMSI90
 
 Autorità
 competente
@@ -4989,63 +5810,18 @@ A
 
 –
 
-A
-E
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-–
-–
-
-E
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-–
-
-Nuovo testo giusta il n. II dell’O del 14 dic. 2007 (RU 2008 51). Aggiornato dal n. II 2 dell’all. all’O del 29 giu. 2011 sull’adozione, in vigore dal 1° gen. 2012
-(RU 2011 3637).
+Nuovo testo giusta il n. II dell’O del 14 dic. 2007 (RU 2008 51). Aggiornato dal n. II 2 dell’all. all’O del 29 giu. 2011 sull’adozione (RU 2011 3637) e dal n. II
+cpv. 3 dell’O del 19 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4461).
+Dall’entrata in vigore della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione; RU 2011 725) il 1° gen. 2013: autorità di
+protezione degli adulti e dei minori.
+Colonna priva d’oggetto dall’entrata in vigore della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione; RU 2011 725) il
+1° gen. 2013.
 RS 120
+
+331
 
 VOSTRA. O
 
-331
 Con accesso diretto (on line)
 
 Previa richiesta scritta
@@ -5079,24 +5855,21 @@ cantonale
 
 Autorità
 Autorità
-tutorie e
-competenti
-autorità
-per la privacompetenti in zione della
-materia di
-libertà peradozione
-sonale a fini
-assistenziali
-
 Autorità
 competenti
-in materia
+competenti
+tutorie88 e
+autorità
+per la priva- in materia
 di controlli
+competenti in zione della
 di sicurezza
-relativi alle
-persone
+materia di
+libertà peradozione
+sonale a fini relativi alle
+assistenziali89 persone
 secondo la
-LMSI
+LMSI90
 
 Autorità
 competente
@@ -5108,6 +5881,31 @@ competente
 in materia
 di amnistia
 
+Cognomi precedenti
+
+E
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+–
+
+Data, luogo e Paese di
+nascita
+Sesso
 Attinenza, nazionalità
 Genitori
 Stato civile, coniuge
@@ -5121,72 +5919,10 @@ Menzione di un’eventuale
 sentenza
 Menzione di un eventuale
 procedimento penale
-pendente
-Menzione di un’eventuale
-domanda pendente al
-casellario giudiziale
-straniero
-Data della prima iscrizione
-e dell’ultima mutazione
 
-E
-E
-E
 E
 
 E
-E
-E
-E
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-–
-–
-–
-–
-
-A
-
-A
 
 A
 
@@ -5207,6 +5943,94 @@ A
 –
 
 E
+E
+E
+E
+E
+
+E
+E
+E
+E
+E
+
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+
+–
+–
+–
+–
+–
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+–
+
+E
 
 E
 
@@ -5272,115 +6096,72 @@ A
 
 –
 
-A
+Con accesso diretto (on line)
+
+45
 
 A
 
-A
-
-A
-
-A
-
-–
-
-A
-
-A
-
-A
-
-A
-
-–
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-–
-
-35
+Previa richiesta scritta
 
 331
 
 Casellario giudiziale
 
 Con accesso diretto (on line)
-Nome del campo
-di dati
 
-Servizi di
-coordinamento
-(SCC)
-
+pendente
+Menzione di un’eventuale A
+domanda pendente al
+casellario giudiziale
+straniero
+Data della prima iscrizione A
+e dell’ultima mutazione
 2. Dati concernenti false identità
 Cognome, nome
 E
 Data di nascita
 E
 
-Autorità
-preposte
-all’esecuzione penale
+A
 
-Polizia degli
-stranieri
+A
 
-Uffici della
-Autorità
-competenti
-circolazione
-per la naturalizzazione
-a livello
-cantonale
+A
 
-Autorità
-Autorità
-tutorie e
-competenti
-autorità
-per la privacompetenti in zione della
-materia di
-libertà peradozione
-sonale a fini
-assistenziali
+A
 
-Autorità
-competenti
-in materia
-di controlli
-di sicurezza
-relativi alle
-persone
-secondo la
-LMSI
+–
 
-Autorità
-competente
-in materia
-di grazia
+A
 
-Autorità
-competente
-in materia
-di amnistia
+A
+
+A
+
+A
+
+–
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+–
 
 E
 E
@@ -5525,13 +6306,13 @@ Numero d’identità giusta
 A
 A
 il n. 1.1
+E
+E
 Data di notifica del
-E
-E
 procedimento
-E
-E
 Autorità responsabile
+E
+E
 del procedimento
 Numero di riferimento
 E
@@ -5543,33 +6324,22 @@ E
 4. Dati su sentenze
 Numero della sentenza
 (numero sistematico
-progressivo)
 
-36
+46
 
 A
 
 Previa richiesta scritta
 
-Autorità
-della
-giustizia
-penale
-
 A
+
+331
 
 VOSTRA. O
 
-331
 Con accesso diretto (on line)
 
-Nome del campo
-di dati
-
-Servizi di
-coordinamento
-(SCC)
-
+progressivo)
 Data della sentenza, della E
 notifica e del passaggio in
 giudicato nonché autorità
@@ -5599,244 +6369,6 @@ E
 Data della perpetrazione
 E
 (data o periodo)
-
-37
-
-Previa richiesta scritta
-
-Autorità
-della
-giustizia
-penale
-
-Autorità
-preposte
-all’esecuzione penale
-
-Polizia degli
-stranieri
-
-Autorità
-Uffici della
-competenti
-circolazione
-per la naturalizzazione
-a livello
-cantonale
-
-Autorità
-Autorità
-tutorie e
-competenti
-autorità
-per la privacompetenti in zione della
-materia di
-libertà peradozione
-sonale a fini
-assistenziali
-
-Autorità
-competenti
-in materia
-di controlli
-di sicurezza
-relativi alle
-persone
-secondo la
-LMSI
-
-Autorità
-competente
-in materia
-di grazia
-
-Autorità
-competente
-in materia
-di amnistia
-
-E
-
-E
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-–
-
-E
-
-E
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-–
-
-E
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-–
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-–
-
-E
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-–
-
-E
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-–
-
-E
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-–
-
-E
-E
-
-A
-E
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-–
-–
-
-331
-
-Casellario giudiziale
-
-Con accesso diretto (on line)
-Nome del campo
-di dati
-
-Servizi di
-coordinamento
-(SCC)
-
 Tipo e gravità della pena
 E
 principale nonché forma
@@ -5844,6 +6376,207 @@ dell’esecuzione (senza
 condizionale, con la
 condizionale parziale,
 con la condizionale)
+
+47
+
+Previa richiesta scritta
+
+E
+
+E
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+–
+
+E
+
+E
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+–
+
+E
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+–
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+–
+
+E
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+–
+
+E
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+–
+
+E
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+–
+
+E
+E
+
+A
+E
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+–
+–
+
+E
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+–
+
+331
+
+Casellario giudiziale
+
+Con accesso diretto (on line)
+
 In caso di pena pecuniaria, E
 numero di aliquote giornaliere nonché ammontare
 (valuta) della singola
@@ -5862,82 +6595,25 @@ alternative
 Durata del periodo di prova E
 Tipo di misura
 E
+In caso di interdizione di
+A
+esercitare un’attività e di
+divieto di avere contatti e di
+accedere ad aree determinate: contenuto secondo il
+dispositivo della sentenza,
+data d’inizio, durata secondo il dispositivo della
+sentenza, informazioni sulla
+sospensione
+dell’interdizione o del
+divieto (data di inizio e di
+fine dell’esecuzione, autorità che iscrive i dati), data di
+un’eventuale ripresa della
+decorrenza del termine e
 
-38
+48
 
 Previa richiesta scritta
 
-Autorità
-della
-giustizia
-penale
-
-Autorità
-preposte
-all’esecuzione penale
-
-Polizia degli
-stranieri
-
-Uffici della
-Autorità
-competenti
-circolazione
-per la naturalizzazione
-a livello
-cantonale
-
-Autorità
-Autorità
-tutorie e
-competenti
-autorità
-per la privacompetenti in zione della
-materia di
-libertà peradozione
-sonale a fini
-assistenziali
-
-Autorità
-competenti
-in materia
-di controlli
-di sicurezza
-relativi alle
-persone
-secondo la
-LMSI
-
-Autorità
-competente
-in materia
-di grazia
-
-Autorità
-competente
-in materia
-di amnistia
-
-E
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-–
-
 E
 
 A
@@ -6000,218 +6676,53 @@ A
 
 E
 E
-
-A
 A
 
 A
-A
-
 A
 A
 
 A
 A
-
-A
 A
 
 A
 A
+A
 
 A
 A
+A
 
+A
+A
+A
+
+A
+A
+A
+
+A
+A
+A
+
+A
 A
 A
 
 –
 –
+–
+
+331
 
 VOSTRA. O
 
-331
 Con accesso diretto (on line)
 
-Nome del campo
-di dati
-
-Servizi di
-coordinamento
-(SCC)
-
-Previa richiesta scritta
-
-Autorità
-della
-giustizia
-penale
-
-Autorità
-preposte
-all’esecuzione penale
-
-Polizia degli
-stranieri
-
-Autorità
-Uffici della
-competenti
-circolazione
-per la naturalizzazione
-a livello
-cantonale
-
-Autorità
-Autorità
-tutorie e
-competenti
-autorità
-per la privacompetenti in zione della
-materia di
-libertà peradozione
-sonale a fini
-assistenziali
-
-Autorità
-competenti
-in materia
-di controlli
-di sicurezza
-relativi alle
-persone
-secondo la
-LMSI
-
-Autorità
-competente
-in materia
-di grazia
-
-E
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-E
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-–
-
-E
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-–
-
-E
-E
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-–
-–
-
-5. Dati su decisioni successive e decisioni d’esecuzione
-A
-A
-A
-Numero della decisione
-(numero sistematico
-progressivo)
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-–
-
-In caso di interdizione
-E
-dell’esercizio di una
-professione, durata, tipo
-di attività vietata nonché
-portata dell’interdizione
-(interdizione totale
-dell’esercizio dell’attività
-interdizione di esercitare
-autonomamente l’attività)
-Durata in giorni del carcere E
-preventivo computato
+data prevista di fine dell’interdizione o del divieto
+Durata (in giorni) del car- E
+cere preventivo computato
 Menzione di un’eventuale E
 norma di condotta o
 assistenza riabilitativa
@@ -6221,45 +6732,242 @@ Regole relative alla
 E
 commisurazione della pena
 
-39
+Previa richiesta scritta
 
-Autorità
-competente
-in materia
-di amnistia
+E
 
-331
+A
 
-Casellario giudiziale
+A
 
-Con accesso diretto (on line)
-Nome del campo
-di dati
+A
 
-Servizi di
-coordinamento
-(SCC)
+A
 
+A
+
+A
+
+A
+
+A
+
+–
+
+E
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+–
+
+E
+E
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+–
+–
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+–
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+E
+
+M
+
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+
+E
+E
+E
+E
+E
+
+M
+M
+M
+M
+M
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+E
+
+M
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+E
+
+M
+
+5. Dati su decisioni successive e decisioni d’esecuzione
+A
+A
+A
+Numero della decisione
+(numero sistematico
+progressivo)
+E
+E
 E
 Data della decisione,
 della notifica e del
 passaggio in giudicato
 Autorità giudicante
 E
+E
+E
 Tipo di decisione
+E
+E
 E
 Data della liberazione
 E
+E
+E
 Pena eseguita, non eseguita E
 E
-Misura (revoca, modifica
-o nuova misura)
-Durata del periodo
 E
+Misura (revoca, modifica
+E
+E
+E
+o nuova misura)
+E
+E
+E
+Durata del periodo
 di prova prorogato
 Menzione di un’eventuale E
+E
+E
 norma di condotta o
 assistenza riabilitativa
+
+49
+
+331
+
+Casellario giudiziale
+
+Con accesso diretto (on line)
+
 Ammonimento
 E
 Menzione se vi è stata
@@ -6269,160 +6977,63 @@ Menzione se vi è stato o no E
 un ripristino della misura
 Pena residua
 E
+Esecuzione successiva
+E
+della pena con la condizionale
+Grazia e
+E
+amnistia
+In caso di interdizione di
+A
+esercitare un’attività e di
+divieto di avere contatti e di
+accedere ad aree determinate: dati di cui all’all. 1
+n. 4.17, informazioni
+sull’interdizione o sul
+divieto cui si riferisce la
+decisione ulteriore, nuovo
+contenuto secondo il
+dispositivo della decisione,
+informazioni sulla nuova
+durata, data di passaggio in
+giudicato della modifica,
+data di sospensione
+dell’interdizione o del
+divieto, informazioni sulle
+misure di accompagnamento
 
-40
+50
 
 Previa richiesta scritta
 
-Autorità
-della
-giustizia
-penale
-
-Autorità
-preposte
-all’esecuzione penale
-
-Polizia degli
-stranieri
-
-Uffici della
-Autorità
-competenti
-circolazione
-per la naturalizzazione
-a livello
-cantonale
-
-Autorità
-Autorità
-tutorie e
-competenti
-autorità
-per la privacompetenti in zione della
-materia di
-libertà peradozione
-sonale a fini
-assistenziali
-
-Autorità
-competenti
-in materia
-di controlli
-di sicurezza
-relativi alle
-persone
-secondo la
-LMSI
-
-Autorità
-competente
-in materia
-di grazia
-
-Autorità
-competente
-in materia
-di amnistia
-
-E
-
-E
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-E
-
-M
-
-E
-E
-E
 E
 E
 
 E
 E
-E
-E
-E
 
-A
-A
-A
 A
 A
 
 A
 A
-A
+
 A
 A
 
 A
 A
-A
+
 A
 A
 
 A
 A
-A
-A
-A
 
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-
-E
-E
-E
 E
 E
 
 M
-M
-M
-M
-M
-
-E
-
-E
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-E
-
 M
 
 E
@@ -6475,29 +7086,9 @@ E
 M
 M
 
-E
-
-E
-
 A
 
 A
-
-A
-
-A
-
-A
-
-A
-
-E
-
-M
-
-E
-
-E
 
 A
 
@@ -6514,183 +7105,32 @@ A
 E
 
 M
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+–
+
+331
 
 VOSTRA. O
 
-331
 Con accesso diretto (on line)
-
-Previa richiesta scritta
-
-Nome del campo
-di dati
-
-Servizi di
-coordinamento
-(SCC)
-
-Autorità
-della
-giustizia
-penale
-
-Autorità
-preposte
-all’esecuzione penale
-
-Polizia degli
-stranieri
-
-Autorità
-Uffici della
-competenti
-circolazione
-per la naturalizzazione
-a livello
-cantonale
-
-Autorità
-Autorità
-tutorie e
-competenti
-autorità
-per la privacompetenti in zione della
-materia di
-libertà peradozione
-sonale a fini
-assistenziali
-
-Autorità
-competenti
-in materia
-di controlli
-di sicurezza
-relativi alle
-persone
-secondo la
-LMSI
-
-Autorità
-competente
-in materia
-di grazia
-
-Autorità
-competente
-in materia
-di amnistia
-
-Esecuzione successiva
-della pena con la condizionale
-Grazia e amnistia
-
-E
-
-E
-
-E
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-E
-
-M
-
-E
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-E
-
-M
-
-E
-E
-E
-
-–
-–
-–
-
-–
-–
-–
-
-–
-–
-–
-
-–
-–
-–
-
-–
-–
-–
-
-–
-–
-–
-
-–
-–
-–
-
-E
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-E
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
 
 6. Dati concernenti richieste a casellari giudiziali stranieri
 Dati personali giusta il n. 1 E
@@ -6713,10 +7153,76 @@ Autorità straniera richiesta E
 E
 E
 
-41
+51
+
+Previa richiesta scritta
+
+E
+E
+E
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+E
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+E
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
 
 Casellario giudiziale
 
-42
+52
 
 331
