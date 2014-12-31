@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "177.112"
 title: "Verordnung des Regierungsrates über die Rechtsstellung des Staatspersonals"
 lang: "de"
-version: "2014-06-01"
-source: "https://www.lexfind.ch/tolv/90028/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/90032/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18147"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung des Regierungsrates über die Rechtsstellung
 des Staatspersonals
-vom 9. Dezember 2003 (Stand 1. Juni 2014)
+vom 9. Dezember 2003 (Stand 1. Januar 2015)
 
 1. Allgemeine Bestimmungen
 1.1. Geltungsbereich
@@ -697,23 +697,32 @@ Entlassung aus der Militärdienstpflicht:
 1
 8.
 Todesfälle:
-8.1. Ehepartnerin/Ehepartner :
+8.1.
+Ehepartnerin/Ehepartner :
 3
-8.2. Lebenspartnerin/Lebenspartner:
+8.2.
+Lebenspartnerin/Lebenspartner:
 3
-8.3. eigene Kinder oder Stiefkinder:
+8.3.
+eigene Kinder oder Stiefkinder:
 3
-8.4. Enkelkinder und weitere Nachkommen:
+8.4.
+Enkelkinder und weitere Nachkommen:
 1
-8.5. Eltern:
+8.5.
+Eltern:
 2
-8.6. Geschwister:
+8.6.
+Geschwister:
 2
-8.7. Schwiegereltern:
+8.7.
+Schwiegereltern:
 2
-8.8. Eltern der Lebenspartnerin / Lebenspartners:
+8.8.
+Eltern der Lebenspartnerin / Lebenspartners:
 2
-8.9. Schwiegertöchter und -söhne:
+8.9.
+Schwiegertöchter und -söhne:
 1
 8.10. Lebenspartnerin/Lebenspartner des Sohnes/der Tochter:
 1
@@ -811,7 +820,8 @@ gänzliche oder teilweise Übernahme der übrigen Kosten, namentlich der Kurskos
 Verfahren zur Kostenübernahme
 1 Mitarbeiterinnen und Mitarbeiter, die eine freiwillige Weiterbildung absolvieren
 möchten und um eine Kostenbeteiligung des Kantons ersuchen, haben vor Beginn
-der Weiterbildung ein begründetes Gesuch bei der Leiterin oder dem Leiter des Amtes, der Anstalt, des Gerichtes oder dem Departement einzureichen.
+der Weiterbildung ein begründetes Gesuch bei der Leiterin oder dem Leiter des
+Amtes, der Anstalt, des Gerichtes oder dem Departement einzureichen.
 
 20
 
@@ -833,10 +843,14 @@ Höhe der Aufwendungen des Kantons:
 1.
 Aufwendungen des Kantons
 Pflichtzeit
-1.1. bis Fr. 5 000.keine
-1.2. Fr. 5 001.- bis Fr. 15 000.12 Monate
-1.3. Fr. 15 001.- bis Fr. 30 000.24 Monate
-1.4. über Fr. 30 000.36 Monate
+1.1.
+bis Fr. 5 000.keine
+1.2.
+Fr. 5 001.- bis Fr. 15 000.12 Monate
+1.3.
+Fr. 15 001.- bis Fr. 30 000.24 Monate
+1.4.
+über Fr. 30 000.36 Monate
 3 Als Aufwendungen des Kantons gelten die Kosten gemäss § 56 Absatz 2. Die
 Kosten für die Lohnfortzahlung bei Dienstausfall berechnen sich aufgrund der
 Grundbesoldung und allfälliger Funktionszulagen.
@@ -888,12 +902,9 @@ Aufgaben und Pflichten
 der Stellenbeschreibung und den besonderen Weisungen der vorgesetzten Person.
 3 Mitarbeiterinnen und Mitarbeiter haben alle Aufgaben zu erfüllen, die wesensmässig zu ihrem Tätigkeitsgebiet gehören und die ihnen aufgrund ihrer Kenntnisse und
 Fähigkeiten von der vorgesetzten Person übertragen werden.
-§ 63
-Änderungen des Dienstverhältnisses
-1 Wenn es die betrieblichen Verhältnisse erfordern, kann den Mitarbeiterinnen und
-Mitarbeitern, mit Ausnahme der auf Amtsdauer gewählten Personen sowie der Auszubildenden, eine andere zumutbare Funktion, eine andere Stelle oder ein anderer
-Arbeitsort zugewiesen werden.
-
+§ 62a * Meldung von Unregelmässigkeiten
+1 Mitarbeiterinnen und Mitarbeiter sind berechtigt, Unregelmässigkeiten einer vorgesetzten Stelle oder der vom Regierungsrat bezeichneten Meldestelle zu melden. Zulässig sind nur Meldungen, die in gutem Glauben erfolgen.
+2 Wer in gutem Glauben eine Meldung erstattet, verstösst nicht gegen die Treuepflicht und darf deswegen in seiner beruflichen Stellung nicht benachteiligt werden.
 1)
 
 22
@@ -904,14 +915,21 @@ RRV Rechtsstellung des Staatspersonals (RSV)
 
 177.112
 
-Eine Reduktion oder eine Erhöhung des Beschäftigungsgrades kann erfolgen, wenn
+Die Meldung wird vertraulich behandelt. Es werden geeignete technische und organisatorische Schutzmassnahmen getroffen, um die Vertraulichkeit zu gewährleisten.
+4 Der Regierungsrat regelt die Einzelheiten.
+3
+
+§ 63
+Änderungen des Dienstverhältnisses
+1 Wenn es die betrieblichen Verhältnisse erfordern, kann den Mitarbeiterinnen und
+Mitarbeitern, mit Ausnahme der auf Amtsdauer gewählten Personen sowie der Auszubildenden, eine andere zumutbare Funktion, eine andere Stelle oder ein anderer
+Arbeitsort zugewiesen werden.
+2 Eine Reduktion oder eine Erhöhung des Beschäftigungsgrades kann erfolgen, wenn
 die betrieblichen Verhältnisse dies verlangen.
 3 Solche Änderungen sind unabhängig davon, ob sie Auswirkungen auf die Besoldung haben oder nicht, unter Einhaltung analoger Fristen und Termine zur ordentlichen Kündigung mitzuteilen, zu begründen und die betroffenen Mitarbeiterinnen
 und Mitarbeiter sind anzuhören.
 4 Sofern keine einvernehmliche Lösung erzielt werden kann, kann die Änderung mit
 einer ordentlichen Kündigung verbunden werden.
-2
-
 § 64
 Freistellung
 1 In begründeten Fällen können Mitarbeiterinnen und Mitarbeiter ohne Einfluss auf
@@ -929,25 +947,22 @@ Auswertungen vornehmen.
 3 Bei Missbrauch der Internet- und E-Mail-Dienste kann gegen fehlbare Personen
 eine Administrativuntersuchung eingeleitet werden.
 
-6.2. Arbeitszeit
-§ 65
-Arbeitszeit im Allgemeinen
-1 Die jährliche Bruttoarbeitszeit auf Basis einer 42-Stunden-Woche beträgt bei einem
-vollen Pensum 2184 Stunden. Vorbehalten bleiben abweichende Spezialregelungen
-bei besonderen betrieblichen Verhältnissen sowie für Personen mit Kaderarbeitszeit. *
-
 23
 
 177.112
 
 RRV Rechtsstellung des Staatspersonals (RSV)
 
-Die Ausgestaltung der Arbeitszeit hat den Bedürfnissen der Kundinnen und Kunden und des Betriebes Rechnung zu tragen und berücksichtigt im weiteren die Inter essen der Mitarbeiterinnen und Mitarbeiter.
+6.2. Arbeitszeit
+§ 65
+Arbeitszeit im Allgemeinen
+1 Die jährliche Bruttoarbeitszeit auf Basis einer 42-Stunden-Woche beträgt bei einem
+vollen Pensum 2184 Stunden. Vorbehalten bleiben abweichende Spezialregelungen
+bei besonderen betrieblichen Verhältnissen sowie für Personen mit Kaderarbeitszeit. *
+2 Die Ausgestaltung der Arbeitszeit hat den Bedürfnissen der Kundinnen und Kunden und des Betriebes Rechnung zu tragen und berücksichtigt im weiteren die Inter essen der Mitarbeiterinnen und Mitarbeiter.
 3 In der Regel gilt die Jahresarbeitszeit. Sofern aus betrieblichen Gründen erforderlich, können die Leiterinnen und Leiter der Departemente, der Staatskanzlei, der
 Ämter, Anstalten und Gerichte auch andere Arbeitszeitmodelle, namentlich die Wochenarbeitszeit, wählen.
 4 Das Personalamt erlässt Richtlinien.
-2
-
 § 65a * Kaderarbeitszeit
 1 Für die Leiterinnen und Leiter der Generalsekretariate, Ämter, Anstalten und
 Betriebe sowie für die Präsidentinnen und Präsidenten der Bezirksgerichte, des
@@ -967,12 +982,6 @@ Jahresarbeitszeit
 Mitarbeiterinnen und Mitarbeiter unter Berücksichtigung der Kalenderlage der
 Feier- und öffentlichen Ruhetage jährlich neu.
 2 Die Jahresarbeitszeit setzt die Erfassung der Arbeitszeit voraus.
-§ 67
-Arbeitszeitsaldo bei Jahresarbeitszeit
-1 Der Arbeitszeitsaldo während des Kalenderjahres darf bei vollzeitbeschäftigten
-Personen höchstens plus 200 beziehungsweise minus 100 Stunden betragen. Die
-Kompensation eines positiven Arbeitszeitsaldos ist mit der vorgesetzten Person
-abzusprechen; sie kann aus betrieblichen Gründen angeordnet werden.
 
 24
 
@@ -980,7 +989,13 @@ RRV Rechtsstellung des Staatspersonals (RSV)
 
 177.112
 
-Der Arbeitszeitsaldo darf beim Übertrag auf das folgende Kalenderjahr bei vollzeitbeschäftigten Personen höchstens plus 42 Stunden beziehungsweise minus 20 Stunden betragen. Die Leiterinnen und Leiter der Departemente, der Staatskanzlei, der
+§ 67
+Arbeitszeitsaldo bei Jahresarbeitszeit
+1 Der Arbeitszeitsaldo während des Kalenderjahres darf bei vollzeitbeschäftigten
+Personen höchstens plus 200 beziehungsweise minus 100 Stunden betragen. Die
+Kompensation eines positiven Arbeitszeitsaldos ist mit der vorgesetzten Person
+abzusprechen; sie kann aus betrieblichen Gründen angeordnet werden.
+2 Der Arbeitszeitsaldo darf beim Übertrag auf das folgende Kalenderjahr bei vollzeitbeschäftigten Personen höchstens plus 42 Stunden beziehungsweise minus 20 Stunden betragen. Die Leiterinnen und Leiter der Departemente, der Staatskanzlei, der
 Ämter, Anstalten und Gerichte können den Zeitpunkt des Übertrages aus betrieblichen Gründen um bis zu sechs Monate, in begründeten Ausnahmefällen bis zu einem
 Jahr aufschieben.
 3 Zeitguthaben, die am Ende der Aufschubsfrist die Höchstgrenze überschreiten, verfallen. Die Leiterinnen und Leiter der Departemente, der Staatskanzlei, der Ämter,
@@ -989,12 +1004,11 @@ Anstalten und Gerichte können aber in begründeten Ausnahmefällen mit Zustimmu
 4 Ein positiver oder negativer Arbeitszeitsaldo ist bis zum Dienstaustritt auszuglei chen. Ein positiver Saldo kann finanziell abgegolten werden, wenn ein Abbau aus
 betrieblichen oder triftigen persönlichen Gründen bis zum Austritt nicht erfolgen
 kann. Ein negativer Arbeitszeitsaldo wird in der Regel mit der Besoldung verrech net.
-2
-
 § 68
 Arbeitszeit und Brückentagregelung bei Wochenarbeitszeit
 1 Bei der Wochenarbeitszeit beträgt die tatsächliche Arbeitszeit in der Regel 42,5
-Stunden pro Woche. Die Differenz zwischen den tatsächlich geleisteten Arbeitsstunden und der Normalarbeitszeit im Jahresdurchschnitt wird durch Gewährung zusätzlicher Freitage zur Brückenbildung zwischen öffentlichen Ruhetagen oder durch andere Formen flexibler Arbeitsgestaltung ausgeglichen.
+Stunden pro Woche. Die Differenz zwischen den tatsächlich geleisteten Arbeitsstunden und der Normalarbeitszeit im Jahresdurchschnitt wird durch Gewährung zusätzlicher Freitage zur Brückenbildung zwischen öffentlichen Ruhetagen oder durch
+andere Formen flexibler Arbeitsgestaltung ausgeglichen.
 § 69
 Überstunden bei Wochenarbeitszeit
 1 Es gelten jene Arbeitsstunden als Überstunden, welche auf vorgängige Anordnung
@@ -1003,14 +1017,16 @@ Regelarbeitszeit hinaus geleistet werden. Sie sind gesondert auszuweisen.
 2 Überstunden sind durch Freizeit zu kompensieren. Die Kompensation hat in Absprache mit der vorgesetzten Person in der Regel innert 12 Monaten zu erfolgen; sie
 kann aus betrieblichen Gründen angeordnet werden.
 3 Ein Anspruch auf Entschädigung der Überstunden oder auf eine Überstundenzulage besteht nicht. Vorbehalten bleiben besondere Bestimmungen für einzelne Personalbereiche.
-4 Leiterinnen und Leiter der Departemente, der Staatskanzlei, der Ämter, Anstalten
-und Gerichte können in begründeten Ausnahmefällen mit Zustimmung des Personalamtes eine Entschädigung der Überstunden gewähren.
 
 25
 
 177.112
 
 RRV Rechtsstellung des Staatspersonals (RSV)
+
+Leiterinnen und Leiter der Departemente, der Staatskanzlei, der Ämter, Anstalten
+und Gerichte können in begründeten Ausnahmefällen mit Zustimmung des Personalamtes eine Entschädigung der Überstunden gewähren.
+4
 
 § 70
 Grundsätze der Arbeitszeitgestaltung
@@ -1269,6 +1285,7 @@ Titel 4.6.
 § 59 Abs. 2
 § 59 Abs. 3
 § 59 Abs. 4
+§ 62a
 § 64a
 § 65 Abs. 1
 § 65a
@@ -1310,6 +1327,7 @@ Beschluss
 23.11.2010
 16.01.2006
 27.11.2007
+18.11.2014
 13.12.2011
 25.09.2012
 25.09.2012
@@ -1349,6 +1367,7 @@ Inkrafttreten
 01.01.2011
 01.01.2006
 01.01.2008
+01.01.2015
 01.01.2012
 01.01.2013
 01.01.2013
@@ -1389,6 +1408,7 @@ geändert
 geändert
 geändert
 eingefügt
+eingefügt
 geändert
 eingefügt
 eingefügt
@@ -1427,6 +1447,7 @@ ABl. 3/2006
 ABl. 47/2010
 ABl. 3/2006
 ABl. 48/2007
+ABl. 50/2014
 ABl. 51/2011
 ABl. 40/2012
 ABl. 40/2012
