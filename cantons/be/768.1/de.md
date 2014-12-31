@@ -3,231 +3,345 @@ jurisdiction: "BE"
 number: "768.1"
 title: "Kantonale Luftfahrtverordnung"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/106017/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/106027/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20198"
 format: "pdf"
 ---
 
+1
+
 768.1
-1. Dezember 1999
 
 Kantonale Luftfahrtverordnung (KLFV)
+vom 01.12.1999 (Stand 01.01.2015)
+
 Der Regierungsrat des Kantons Bern,
-gestützt auf das Bundesgesetz vom 21. Dezember 1948 über die Luftfahrt [SR 748.0] (Luftfahrtgesetz,
-LFG),
+gestützt auf das Bundesgesetz vom 21. Dezember 1948 über die Luftfahrt 1)
+(Luftfahrtgesetz, LFG),
 auf Antrag der Bau-, Verkehrs- und Energiedirektion,
 beschliesst:
-
 Art. 1
 Zweck
-Diese Verordnung regelt die kantonalen Zuständigkeiten und Aufgaben in der Luftfahrt.
+1
+Diese Verordnung regelt die kantonalen Zuständigkeiten und Aufgaben in der
+Luftfahrt.
 Art. 2
+
 Zuständigkeiten zum Vollzug des Luftfahrtrechts des Bundes
 1. Regierungsrat
+1
 Der Regierungsrat ist zuständig für Stellungnahmen zu
 a
-
-Vorschriften des Bundesrates zur Verhinderung von Anschlägen auf Flugplätzen (Art. 12 Abs. 3
-LFG [SR 748.0]),
-
 b
+c
 
-Gesuchen für die Plangenehmigung für einen neuen Flugplatz (Art. 37d Abs. 1 LFG), Konzepten
-und Sachplänen des Bundes.
+Vorschriften des Bundesrates zur Verhinderung von Anschlägen auf Flugplätzen (Art. 12 Abs. 3 LFG2)),
+Gesuchen für die Plangenehmigung für einen neuen Flugplatz (Art. 37d
+Abs. 1 LFG),
+Konzepten und Sachplänen des Bundes.
 
 Art. 3
 2. Bau-, Verkehrs- und Energiedirektion
-1 Die Bau-, Verkehrs- und Energiedirektion ist unter Vorbehalt der Zuständigkeit des Regierungsrates
-
-nach Absatz 2 zuständig für
+1
+Die Bau-, Verkehrs- und Energiedirektion ist unter Vorbehalt der Zuständigkeit
+des Regierungsrates nach Absatz 2 zuständig für
 a
-
-den Antrag auf Ernennung der Vertretung in der eidgenössischen Luftfahrtkommission (Art. 5
-LFG [SR 748.0]),
-
 b
 
-die Stellungnahme zu Sicherheits- und Lärmzonen (Art. 42 Abs. 3 LFG) und für das Weiterleiten
-von Einsprachen gegen solche Zonen (Art. 43 Abs. 2 LFG) sowie für die Stellung-nahme zu
-Projektierungszonen (Art. 37n Abs. 1 LFG) und zu Baulinien (Art. 37q Abs. 1 LFG),
+1)
+
+den Antrag auf Ernennung der Vertretung in der eidgenössischen Luftfahrtkommission (Art. 5 LFG3)),
+die Stellungnahme zu Sicherheits- und Lärmzonen (Art. 42 Abs. 3 LFG)
+und für das Weiterleiten von Einsprachen gegen solche Zonen (Art. 43
+Abs. 2 LFG) sowie für die Stellung-nahme zu Projektierungszonen (Art.
+37n Abs. 1 LFG) und zu Baulinien (Art. 37q Abs. 1 LFG),
+
+SR 748.0
+SR 748.0
+3)
+SR 748.0
+* Änderungstabellen am Schluss des Erlasses
+00-7
+2)
+
+768.1
+
+2
 
 c
 
-die Stellungnahme zu Plangenehmigungsgesuchen, auf die das ordentliche Verfahren
-angewendet wird (Art. 37d Abs. 1 LFG),
-
+die Stellungnahme zu Plangenehmigungsgesuchen, auf die das ordentliche Verfahren angewendet wird (Art. 37d Abs. 1 LFG),
 d
-
 die Stellungnahme zu Flugräumen und Flugwegen (Art. 8 Abs. 7 LFG),
-
 e
-
-die Stellungnahme zu Streckenkonzessionen (Art. 28 Abs. 6 LFG) für den ganzjährigen
-Linienverkehr,
-
+die Stellungnahme zu Streckenkonzessionen (Art. 28 Abs. 6 LFG) für den
+ganzjährigen Linienverkehr,
 f
-
-die Stellungnahme zu Gesuchen für Änderungen des Betriebsreglements, die wesentliche
-Auswirkungen auf die Fluglärmbelastung haben (LFG 36d Abs. 1),
-
+die Stellungnahme zu Gesuchen für Änderungen des Betriebsreglements,
+die wesentliche Auswirkungen auf die Fluglärmbelastung haben (LFG 36d
+Abs. 1),
 g
-
-die Stellungnahme zu Betriebsreglementen für die zivile Benützung von Militärflugplätzen (Art. 30
-Abs. 3 der Verordnung des Bundesrates vom 23. November 1994 über die Infrastruktur der
-Luftfahrt, VIL [SR 748.131.1]).
-
-2 In wichtigen Einzelfällen kann der Regierungsrat die Zuständigkeit der Bau-, Verkehrs- und
-
-Energiedirektion gemäss den Buchstaben c und f des Absatzes 1 an sich ziehen.
+die Stellungnahme zu Betriebsreglementen für die zivile Benützung von
+Militärflugplätzen (Art. 30 Abs. 3 der Verordnung des Bundesrates vom
+23. November 1994 über die Infrastruktur der Luftfahrt, VIL 1)).
+2
+In wichtigen Einzelfällen kann der Regierungsrat die Zuständigkeit der Bau-,
+Verkehrs- und Energiedirektion gemäss den Buchstaben c und f des Absatzes
+1 an sich ziehen.
 Art. 4
-3. Amt für öffentlichen Verkehr
-1 Das Amt für öffentlichen Verkehr ist zuständig für
-
+3. Das Amt für öffentlichen Verkehr und Verkehrskoordination *
+1
+Das Amt für öffentlichen Verkehr und Verkehrskoordination ist zuständig für *
 a
 
-die Stellungnahme zu allen übrigen Geschäften, zu denen der Kanton vom Bund angehört wird,
-
+die Stellungnahme zu allen übrigen Geschäften, zu denen der Kanton
+vom Bund angehört wird,
 b
-
-alle übrigen Massnahmen im Rahmen des Vollzugs des Luftfahrtrechts des Bundes.
-
-2 Das Amt für öffentlichen Verkehr ist als Fachstelle für Fluglärm zuständig für die Behandlung von
-
-Fluglärmklagen aus der Bevölkerung.
+alle übrigen Massnahmen im Rahmen des Vollzugs des Luftfahrtrechts
+des Bundes.
+2
+Das Amt für öffentlichen Verkehr und Verkehrskoordination ist als Fachstelle
+für Fluglärm zuständig für die Behandlung von Fluglärmklagen aus der Bevölkerung. *
 Art. 5
 Anhörung
-Die zuständige Behörde hört betroffene Körperschaften und Vereinigungen wie Gemeinden, UmweltWirtschafts- und Tourismusvereinigungen insbesondere zu folgenden Geschäften an:
+1
+Die zuständige Behörde hört betroffene Körperschaften und Vereinigungen
+wie Gemeinden, Umwelt- Wirtschafts- und Tourismusvereinigungen insbesondere zu folgenden Geschäften an:
 a
+b
+c
+d
+e
+1)
 
 Plangenehmigungsverfahren, auf die das ordentliche Verfahren angewendet wird,
-
-b
-
 Streckenkonzessionsgesuche für den ganzjährigen Linienverkehr,
-
-c
-
 Flugräume und Flugwege,
+Änderungen des Betriebsreglementes, die wesentliche Auswirkungen auf
+die Fluglärmbelastung haben,
+Erlass oder Änderung von Betriebsreglementen für die zivile Benützung
+von Militärflugplätzen.
+SR 748.131.1
 
-d
+3
 
-Änderungen des Betriebsreglementes, die wesentliche Auswirkungen auf die Fluglärmbelastung
-haben,
-
-e
-
-Erlass oder Änderung von Betriebsreglementen für die zivile Benützung von Militärflugplätzen.
+768.1
 
 Art. 6
 Gemeindevorschriften
-Die Gemeinden sind ermächtigt, für unbemannte Luftfahrzeuge mit einem Gewicht von weniger als 30
-Kilogramm, insbesondere für Modellluftfahrzeuge, Vorschriften zur Verminderung der Umweltbelastung
-und der Gefährdung von Personen und Sachen auf der Erde (im Sinne von Art. 2a Abs. 2 der Verordnung
-des Bundesrates vom 14. November 1973 über die Luftfahrt, Luftfahrtverordnung, LFV [SR 748.01] und
-Art. 19 der Verordnung des EVED vom 24. November 1994 über Luftfahrzeuge besonderer Kategorien,
-VLK [SR 748.941]) zu erlassen.
-Art. 7
-... [Aufgehoben am 27. 10. 2010]
+1
+Die Gemeinden sind ermächtigt, für unbemannte Luftfahrzeuge mit einem
+Gewicht von weniger als 30 Kilogramm, insbesondere für Modellluftfahrzeuge,
+Vorschriften zur Verminderung der Umweltbelastung und der Gefährdung von
+Personen und Sachen auf der Erde (im Sinne von Art. 2a Abs. 2 der Verord nung des Bundesrates vom 14. November 1973 über die Luftfahrt, Luftfahrtverordnung, LFV1) und Art. 19 der Verordnung des EVED vom 24. November 1994
+über Luftfahrzeuge besonderer Kategorien, VLK2)) zu erlassen.
+Art. 7 *
+
+…
+
 Art. 8
 Flugunfalluntersuchungen
-Zuständig zum Stellen von Anträgen auf Untersuchungshandlungen (Art. 16 der Verordnung des
-Bundesrates vom 23. November 1994 über die Untersuchung von Flugunfällen und schweren Vorfällen,
-VFU [SR 748.126.3]) ist die Regierungsstatthalterin oder der Regierungsstatthalter am Ort des
-Geschehens.
+1
+Zuständig zum Stellen von Anträgen auf Untersuchungshandlungen (Art. 16
+der Verordnung des Bundesrates vom 23. November 1994 über die Untersuchung von Flugunfällen und schweren Vorfällen, VFU 3)) ist die Regierungsstatthalterin oder der Regierungsstatthalter am Ort des Geschehens.
 Art. 9
 Leitbild
-1 Der Regierungsrat legt in einem Leitbild die Grundsätze zur bernischen Luftverkehrspolitik fest,
+1
+Der Regierungsrat legt in einem Leitbild die Grundsätze zur bernischen Luftverkehrspolitik fest, insbesondere zum Flughafen Bern-Belp, zu den Flugfeldern, zu den Helikopterflugfeldern, zu den Gebirgslandeplätzen und zu den
+nichtmotorisierten Fluggeräten (Leitbild Luftverkehr).
+2
 
-insbesondere zum Flughafen Bern-Belp, zu den Flugfeldern, zu den Helikopterflugfeldern, zu den
-Gebirgslandeplätzen und zu den nichtmotorisierten Fluggeräten (Leitbild Luftverkehr).
-2 Die Bau, Verkehrs- und Energiedirektion erstattet dem Regierungsrat periodisch Bericht über die
-
-Realisierung der im Leitbild vorgesehenen Massnahmen. Sie informiert ihn dabei über die Meinung der
-Luftfahrtkommission und setzt sich damit auseinander.
+Die Bau, Verkehrs- und Energiedirektion erstattet dem Regierungsrat periodisch Bericht über die Realisierung der im Leitbild vorgesehenen Massnahmen. Sie informiert ihn dabei über die Meinung der Luftfahrtkommission und
+setzt sich damit auseinander.
 Art. 10
+
 Luftfahrtkommission
 1. Aufgaben
-1 Die Luftfahrtkommission dient dem Meinungsaustausch ihrer Mitglieder über Fragen der den Kanton
+1
+Die Luftfahrtkommission dient dem Meinungsaustausch ihrer Mitglieder über
+Fragen der den Kanton Bern betreffenden Luftfahrt.
+2
 
-Bern betreffenden Luftfahrt.
-2 Sie berät die Bau-, Verkehrs- und Energiedirektion bei der Umsetzung und Weiterentwicklung des
+Sie berät die Bau-, Verkehrs- und Energiedirektion bei der Umsetzung und
+Weiterentwicklung des Leitbildes Luftverkehr.
 
-Leitbildes Luftverkehr.
-3 Die Direktion beruft die Kommission zweimal im Jahr ein. Das Amt für öffentlichen Verkehr und bei
+1)
+2)
+3)
 
-Bedarf weitere kantonale Fachstellen orientieren über die aktuellen Luftfahrtgeschäfte.
+SR 748.01
+SR 748.941
+SR 748.126.3
 
+768.1
+
+4
+
+3
+
+Die Direktion beruft die Kommission zweimal im Jahr ein. Das Amt für öffentlichen Verkehr und Verkehrskoordination und bei Bedarf weitere kantonale
+Fachstellen orientieren über die aktuellen Luftfahrtgeschäfte. *
 Art. 11
 2. Zusammensetzung
-1 Die Kommission ist wie folgt zusammengesetzt:
-
+1
+Die Kommission ist wie folgt zusammengesetzt:
 a
+b
+c
+d
+e
+f
+g
 
 eine Person der Flughafenkommission Bern-Belp,
+zwei bis vier Personen der Umweltorganisationen,
+eine Person der kantonalen Wirtschaftsverbände,
+eine Person der kantonalen Tourismusverbände,
+eine Person des Betriebs des Flughafens Bern-Belp,
+eine Person des Linienflugverkehrs des Flughafens Bern-Belp,
+eine Person der general-aviation.
+2
+Die Direktion der Bau-, Verkehrs- und Energiedirektion präsidiert die Kommission.
+3
 
+Die Kommissionsmitglieder werden von der Bau-, Verkehrs- und Energiedirektion für eine Legislaturperiode ernannt.
+4
+
+Das Amt für öffentlichen Verkehr und Verkehrskoordination besorgt das Sekretariat. *
+Art. 12
+3. Teilnehmende ohne Stimmrecht
+1
+Die Kommission lädt in der Regel je eine Vertretung des Bundesamtes für Zivilluftfahrt (BAZL), des Bundesamtes für Umwelt, Wald und Landschaft (BUWAL) und der Dienste, die den Flughafen im Bundesinteresse benützen, zu ihren Sitzungen ein. Sie kann zur Erläuterung bestimmter Kommissionsgeschäfte
+weitere Sachver-ständige des Bundes oder des Kantons oder Dritte an die Sitzungen einladen.
+2
+
+Zur Information und Kommunikation unter Betroffenen und Beteiligten der bernischen Luftfahrt kann sie weitere Dritte und Betroffene einladen.
+Art. 13
+Aufheben von Erlassen
+1
+Folgende Erlasse werden aufgehoben:
+a
 b
 
-zwei bis vier Personen der Umweltorganisationen,
+die Verordnung vom 3. Oktober 1950 betreffend Aufhebung der Sicherungsbeschlagnahme von Luftfahrzeugen,
+die Verordnung vom 26. Januar 1951 zum Bundesgesetz über die Luftfahrt vom 21. Dezember 1948 und
+
+5
+
+768.1
 
 c
 
-eine Person der kantonalen Wirtschaftsverbände,
+die Verordnung vom 17. Juni 1987 über die kantonale Fluglärmkommission.
 
-d
-
-eine Person der kantonalen Tourismusverbände,
-
-e
-
-eine Person des Betriebs des Flughafens Bern-Belp,
-
-f
-
-eine Person des Linienflugverkehrs des Flughafens Bern-Belp,
-
-g
-
-eine Person der general-aviation.
-
-2 Die Direktion der Bau-, Verkehrs- und Energiedirektion präsidiert die Kommission.
-3 Die Kommissionsmitglieder werden von der Bau-, Verkehrs- und Energiedirektion für eine
-
-Legislaturperiode ernannt.
-4 Das Amt für öffentlichen Verkehr besorgt das Sekretariat.
-
-Art. 12
-3. Teilnehmende ohne Stimmrecht
-1 Die Kommission lädt in der Regel je eine Vertretung des Bundesamtes für Zivilluftfahrt (BAZL), des
-
-Bundesamtes für Umwelt, Wald und Landschaft (BUWAL) und der Dienste, die den Flughafen im
-Bundesinteresse benützen, zu ihren Sitzungen ein. Sie kann zur Erläuterung bestimmter
-Kommissionsgeschäfte weitere Sachver-ständige des Bundes oder des Kantons oder Dritte an die
-Sitzungen einladen.
-2 Zur Information und Kommunikation unter Betroffenen und Beteiligten der bernischen Luftfahrt kann sie
-
-weitere Dritte und Betroffene einladen.
-Art. 13
-Aufheben von Erlassen
-Folgende Erlasse werden aufgehoben:
-1
-
-die Verordnung vom 3. Oktober 1950 betreffend Aufhebung der Sicherungsbeschlagnahme von
-Luftfahrzeugen,
-
-2. die Verordnung vom 26. Januar 1951 zum Bundesgesetz über die Luftfahrt vom 21. Dezember
-1948 und
-3. die Verordnung vom 17. Juni 1987 über die kantonale Fluglärmkommission.
 Art. 14
 Inkrafttreten
+1
 Diese Verordnung tritt am 1. März 2000 in Kraft.
+
 Bern, 1. Dezember 1999
+
 Im Namen des Regierungsrates
 Der Präsident: Bhend
 Der Staatsschreiber: Nuspliger
-Anhang
-1.12.1999 V
-BAG 00–7, in Kraft am 1. 3. 2000
-Änderungen
-27.10.2010 V
-BAG 10–108, in Kraft am 1. 1. 2011
+
+768.1
+
+6
+
+Änderungstabelle - nach Beschluss
+Beschluss
+01.12.1999
+27.10.2010
+29.10.2014
+29.10.2014
+29.10.2014
+29.10.2014
+29.10.2014
+
+Inkrafttreten
+01.03.2000
+01.01.2011
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+
+Element
+Erlass
+Art. 7
+Art. 4
+Art. 4 Abs. 1
+Art. 4 Abs. 2
+Art. 10 Abs. 3
+Art. 11 Abs. 4
+
+Änderung
+Erstfassung
+aufgehoben
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+00-7
+10-108
+14-100
+14-100
+14-100
+14-100
+14-100
+
+7
+
+768.1
+
+Änderungstabelle - nach Artikel
+Element
+Erlass
+Art. 4
+Art. 4 Abs. 1
+Art. 4 Abs. 2
+Art. 7
+Art. 10 Abs. 3
+Art. 11 Abs. 4
+
+Beschluss
+01.12.1999
+29.10.2014
+29.10.2014
+29.10.2014
+27.10.2010
+29.10.2014
+29.10.2014
+
+Inkrafttreten
+01.03.2000
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2011
+01.01.2015
+01.01.2015
+
+Änderung
+Erstfassung
+Titel geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+
+BAG-Fundstelle
+00-7
+14-100
+14-100
+14-100
+10-108
+14-100
+14-100
