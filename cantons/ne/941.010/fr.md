@@ -1,380 +1,1291 @@
 ---
 jurisdiction: "NE"
 number: "941.010"
-title: "Règlement d'exécution de la loi sur la police du commerce"
+title: "Règlement d'exécution des lois sur la police du commerce et sur les établissements publics"
 lang: "fr"
-version: "2013-05-28"
-source: "https://www.lexfind.ch/tolv/59206/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/59208/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11206"
 format: "pdf"
 ---
 
 941.010
-4
-novembre
-1992
+17
+décembre
+2014
 
-Règlement d'exécution
-de la loi sur la police du commerce
+Règlement
+d'exécution des lois sur la police du commerce et sur les
+établissements publics (RELPComEP)
 
 Etat au
 er
-1 août 2013
+1 janvier 2015
 
-Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi sur la police du commerce, du 30 septembre 19911);
-sur la proposition des conseillers d'Etat, chefs des départements de Police et
-de l'Economie publique,
+Le Conseil d’Etat de la République et Canton de Neuchâtel,
+vu la loi sur la police du commerce (LPCom), du 18 février 20141),
+vu la loi sur les établissements publics (LEP), du 18 février 20142),
+sur la proposition du conseiller d'Etat, chef du Département du développement
+territorial et de l'environnement,
 arrête:
 
 CHAPITRE PREMIER
-Autorités compétentes
-Département
+Dispositions générales
+Organisation
 
-Article premier2) 1Le Département du développement territorial et de
-l'environnement (ci-après: le département) est chargé de l’application de la loi
-sur la police du commerce, du 30 septembre 1991, et de ses dispositions
-d’exécution.
+Article premier 1Le département compétent (ci-après: le département) est
+celui dont dépend le service de la consommation et des affaires vétérinaires
+(ci-après: le service).
 2
 
-Sous réserve des compétences attribuées au département de l'Economie
-publique en matière de placement privé, de location de service, de métrologie
-et de contrôle des métaux précieux, il est chargé de l'application de la loi sur la
-police du commerce, du 30 septembre 19913), et de ses dispositions
-d'exécution.
-Service
-
-Art. 24) 1Le service de la consommation et des affaires vétérinaires5) (ciaprès: le service) est l'organe d’exécution du département.
-2
-
-Les dispositions spéciales concernant le commerce ambulant ou temporaire
-sont réservées.
+Le service est l'organe d'exécution du département.
 
 CHAPITRE 2
-Autorisation
-Demande
+Règles générales pour l'autorisation et l'annonce
+Teneur de
+l'autorisation
 
-Art. 36)
+Art. 2 L'autorisation comprend les clauses suivantes:
+a) l'identité du titulaire;
+b) l'identité de la personne responsable;
+c) la durée de l'autorisation si l'activité est prévue pour une période limitée ou
+des périodes limitées de chaque année, ou le fait que la durée est
+indéterminée;
+d) l'emplacement de l'activité autorisée;
+e) le domaine d'activité;
+f) les dimensions de l'activité si le présent règlement le prévoit;
+g) les éventuelles charges et conditions.
 
-1
+Modification de
+l'autorisation
 
-La demande d'autorisation est adressée par écrit au service.
-
+Art. 3 1La modification de clauses de l'autorisation requiert le dépôt d'une
+demande de modification.
 2
 
-Elle indique notamment:
+L'activité peut être poursuivie durant la procédure de modification:
 
-a) les nom, prénom et domicile du requérant, ainsi que ses qualifications
-professionnelles:
+a) si elle reste conforme aux clauses de l'autorisation ou;
+o
 
-RLN XVI 539
+FO 2014 N 51
 1)
 RSN 941.01
 2)
-La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-er
-(FO 2013 N° 31), avec effet au 1 août 2013.
-3)
-RSN 941.01
-4)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-5)
-Anciennement service du commerce et des patentes
-6)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+RSN 933.10
 
 1
 
 941.010
-b) le genre d'activité projetée, le lieu où elle doit s'exercer et sa durée
-probable;
-c) la forme juridique de l'entreprise et, le cas échéant, sa raison individuelle ou
-sociale.
-Pièces à produire
-a) en général
+b) si elle n'est plus conforme aux clauses de l'autorisation en ce qui concerne
+l'article 2, lettre b, pour autant que la demande porte sur la modification de
+ces clauses.
+Délais
+1. autorisation
 
-Art. 47)
-
-1
-
-La demande doit être accompagnée:
-
-a) d'un extrait du casier judiciaire central suisse ou du casier judiciaire du
-canton d'origine du requérant;
-b) d'une déclaration de l'office des poursuites et des faillites établissant que ni
-le requérant personnellement ni son entreprise n'ont fait l'objet d'une saisie
-infructueuse ni ne se trouvent en faillite.
+Art. 4 1La demande d'autorisation doit être déposée 30 jours au moins avant
+le début prévu de l'activité.
 2
 
-Le service peut requérir tous autres renseignements ou justificatifs utiles.
+Le service rend sa décision au plus tard 30 jours après réception du dossier
+de demande complet.
+3
 
-b) pièces
-comptables
+Est réputé complet un dossier qui comprend toutes les informations et pièces
+requises et répond à toutes les exigences légales auxquelles est soumise
+l'activité.
+4
 
-Art. 5 Pour le commerce de détail des boissons alcooliques, ainsi que
-l'exploitation des camions-magasins, le requérant doit en outre produire les
-documents nécessaires pour permettre la fixation de la redevance annuelle
-prévue par la loi.
+Les communes et autres entités administratives appelées à formuler un
+préavis ou produire des décisions les communiquent dans les 15 jours; à
+défaut, le service peut considérer que rien ne s'oppose à l'octroi de
+l'autorisation.
+5
 
-Communication
+Les mêmes délais s'appliquent aux modifications de l'autorisation.
 
-Art. 6 Une copie de l'autorisation est communiquée à la commune sur le
-territoire de laquelle l'activité autorisée doit s'exercer.
+2. annonce
 
-Retrait
-
-Art. 78) 1Le service est compétent pour donner l'avertissement formel prévu
-par la loi et pour retirer l'autorisation d'exercer une activité commerciale,
-conformément à l'article 33 de la loi.
+Art. 5 1L'annonce d'activité soumise à obligation d'annonce doit être faite au
+plus tard le jour ouvrable qui précède le début de l'activité.
 2
 
-Le titulaire de l'autorisation doit être préalablement entendu.
+Est réputée faite une annonce qui comprend toutes les informations requises
+pour l'activité.
+Titulaire
+
+Art. 6 Est considérée comme entité qui exerce l'activité celle qui en retire le
+bénéfice économique.
+
+Conditions d'octroi
+pour l'entité
+
+Art. 7 1L'entité remplit les conditions d'octroi de l'autorisation selon l'article 17,
+alinéa 1, LPCom si la personne qui en exerce la direction les remplit et si:
+a) tous les associés les remplissent, dans le cas d'une société simple, d’une
+société en nom collectif ou d’une société en commandite;
+b) la personne qui en exerce la présidence les remplit, dans les autres cas.
+2
+
+Une collectivité publique, un établissement de droit public ou une institution au
+sens de la loi de santé (LS), du 6 février 19953), sont considérés comme
+entités remplissant d'office les conditions d'octroi de l'autorisation selon l'article
+17 LPCom.
+Documents requis
+
+Art. 8 1L'absence de condamnation au sens de l'article 17, alinéa 1, lettre b,
+LPCom est établie par la production d'un extrait du casier judiciaire datant de
+moins d'un mois, pour les activités suivantes:
+a) tenir un établissement public;
+b) organiser une loterie dont la valeur d'émission est supérieure à 5.000
+francs;
+c) exercer le commerce de détail de boissons alcooliques;
+d) exercer une activité de détective ou d'agent d'investigation privé;
+e) exercer le tatouage, le maquillage permanent et le perçage;
+3)
+
+2
+
+RSN 800.1
+
+941.010
+f) exercer l’octroi de crédits à la consommation et le courtage en crédit.
+2
+
+Lorsque l’entité est une personne morale active dans toute la Suisse, au
+bénéfice d’une bonne réputation, une déclaration du requérant suffit pour ce
+qui concerne l’article 7, alinéa 1; le service requiert un extrait du casier
+judiciaire en cas de doute.
+3
+
+Pour les autres activités soumises à autorisation, une déclaration du
+requérant suffit; le service requiert un extrait du casier judiciaire en cas de
+doute.
+4
+
+L'identité de l'entité exploitante inscrite au registre du commerce est établie
+par la fourniture d'un extrait datant de moins de trois mois.
+5
+
+L'identité de l'entité exploitante qui revêt la forme d'une fondation ou d'une
+association et n'est pas inscrite au registre du commerce est établie par la
+production de ses statuts.
+6
+
+L'identité d'une autre entité exploitante qui n'est pas inscrite au registre du
+commerce est établie par la production, par les personnes qui la constituent,
+de passeports, cartes d'identités ou permis de conduire ou l'envoi de
+photocopies de tels, ou encore par la production d'extraits du casier judiciaire,
+complétés s'il y a lieu par une preuve que la personne est habilitée à agir pour
+l'entité.
+7
+
+L'identité de la personne responsable et du suppléant est établie par la
+production du passeport, d'une carte d'identité ou d'un permis de conduire ou
+l'envoi d'une photocopie d'un de ces documents.
+Annonce de
+suppléance
+
+Art. 9 Si la personne responsable désigne un suppléant, elle en communique
+l'identité au service.
+
+Présence de la
+personne
+responsable
+
+Art. 10 1La personne responsable doit exercer pleinement sa responsabilité
+par sa présence dans l'entreprise durant la plus grande partie de la durée de
+l'activité autorisée et par l'exercice de la direction opérationnelle de l'activité.
+2
+
+Si toutefois l'activité est exercée plus de 84 heures par semaine, la personne
+responsable doit être présente dans l'entreprise selon ce que les usages de la
+branche prévoient pour un emploi à plein temps.
+3
+
+En l'absence de la personne responsable, le suppléant doit être présent dans
+l'entreprise lorsque l'activité autorisée y est exercée.
+Remplacement de
+la personne
+responsable
+
+Art. 11 1En cas de départ de la personne responsable, le titulaire de
+l'autorisation doit la remplacer dans les meilleurs délais.
+2
+
+Dans l'intervalle, le suppléant ou à défaut la personne qui dirige l'entité ou à
+défaut celle qui préside son organe décisionnel, est considéré comme
+personne responsable.
+Adresse postale
+
+Art. 12 1Le titulaire de l'autorisation ou la personne responsable doit disposer
+d'une adresse postale dans le canton.
+2
+
+Pour les activités fixes, l'adresse postale est au lieu où est exercée l'activité.
+
+Publicité de
+l'autorisation
+
+Art. 13 1Les autorisations doivent être affichées à la vue du public selon les
+modalités suivantes:
+
+3
+
+941.010
+a) autorisation de tenir un établissement public: au lieu d'accueil principal;
+b) autorisation de tenir une piscine publique: à la caisse;
+c) autorisation d'organiser une loterie: à chaque lieu de vente de billets;
+d) autorisation d'exploiter un automate délivrant des produits du tabac: à
+proximité immédiate de l'automate;
+e) autorisation d'exercer le commerce de détail de boissons alcooliques: à la
+caisse ou à proximité des caisses;
+f) autorisation d'exercer le débit de boissons alcooliques: avec l'autorisation
+de tenir un établissement public;
+g) autorisation d'exercer une autre activité soumise à autorisation, à
+l'exception de celles citées à l'alinéa 2: au lieu d'accueil des clients.
+2
+
+Ne doivent pas être affichées mais tenues à disposition des organes de
+contrôle, les autorisations de tenir une manifestation publique, d'y exercer le
+débit de boissons alcooliques, ainsi que d'organiser une tombola, un loto ou un
+jeu semblable.
+Durée
+
+Art. 14 1A défaut de dispositions contraires ou de caractère occasionnel de
+l'activité, l'autorisation est de durée indéterminée.
+2
+
+La durée de l'autorisation peut être limitée à une année au minimum si le
+titulaire reprend une activité après une période d'interdiction d'exercer ou si
+son extrait privé du casier judiciaire fait mention d'une condamnation dont
+l'incompatibilité avec l'activité n'est pas manifeste.
+Avertissements
+
+Art. 15 1L'avertissement est formulé comme un rappel du fait que des
+infractions répétées peuvent conduire à un retrait d'autorisation.
+2
+
+Il ne constitue pas une décision au sens de la loi sur la procédure et la
+juridiction administratives (LPJA), du 27 juin 19794).
 
 CHAPITRE 3
-Redevance annuelle et émoluments
-Redevance
-annuelle
-a) fixation
+Etablissements publics, maisons de jeu et logements de vacances
+Exemption
 
-Art. 89) 1Lorsque l'autorisation est soumise au paiement d'une redevance
-annuelle, le service en fixe le montant.
+Art. 16 Les établissements publics temporaires qui font partie d'une
+manifestation publique ne sont pas soumis à autorisation.
+
+Emplacement
+
+Art. 17 1L'autorisation de tenir un établissement public est liée à un
+établissement défini.
 2
 
-Il se fonde en principe sur les indications fournies par le titulaire de
-l'autorisation, mais il peut s'en écarter, en particulier si ces indications se
-révèlent incomplètes ou inexactes, ou si les circonstances sont de nature à
-éveiller des doutes sérieux quant à leur exactitude.
-3
+Une entité peut être titulaire de plusieurs autorisations, pour des
+établissements publics différents.
+Domaines
+d'activité et taille
 
-Il procède alors par appréciation, cas échéant sur la base des données de
-l'expérience.
-b) exigibilité
-
-Art. 9 La redevance annuelle est payable d'avance, jusqu'au 31 août de
-chaque année.
-
-Emoluments
-
-Art. 1010) Les émoluments perçus par le département ou par le service sont
-les suivants.
-
-7)
-
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-9)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-10)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-8)
-
-2
-
-941.010
-Fr.
-
-a) pour l'octroi, le refus ou le retrait de l'autorisation
-d'exercer une activité commerciale ............................
-
-100.–
-
-à
-
-500.–
-
-b) pour le renouvellement d'une telle autorisation ..........
-
-100.–
-
-à
-
-200.–
-
-c) pour une visite des lieux ............................................
-d) pour d'autres mesures administratives ......................
-
-40.– l'heure
-100.–
-
-à
-
-500.–
-
-CHAPITRE 4
-Prescriptions pour certains commerces
-Commerce
-d'occasions
-
-Art. 11 1Le commerçant dresse et tient à jour la liste de tous les objets qu'il
-acquiert pour un prix de 200 francs ou moins.
-2
-
-Les objets acquis sont inscrits de manière détaillée. Exceptionnellement, ils
-peuvent être mentionnés par lots.
-3
-
-Pour chaque objet, ou lot d'objets, la liste indique la date de l'acquisition, ainsi
-que le nom et le domicile du fournisseur. En cas de revente, elle précise
-également la date à laquelle celle-ci est intervenue.
-Crédit à la
-consommation
-a) opérations soumises à la loi
-
-Art. 1211)
-
-b) champ
-d'application
-dans l'espace
-c) notion et
-constatation du
-surendettement
-d) publicité
-
-Art. 12a12)
-Art. 12b13)
-Art. 12c14)
-
-CHAPITRE 5
-Surveillance
-En général
-
-Art. 13 1Le département organise, en collaboration avec les communes, la
-surveillance et les contrôles nécessaires pour assurer l'application de la loi et
-de ses dispositions d'exécution, notamment en ce qui concerne l'exercice du
-commerce dans le canton (art. 4 à 7), l'ouverture et la fermeture des magasins
-durant la semaine, le dimanche et les jours fériés (art. 9 à 19), ainsi que
-l'organisation des expositions commerciales (art. 22 à 26).
-2
-
-Il prend au besoin les mesures prévues par les articles 83 à 85 de la loi.
-
-Dans le commerce Art. 14
-d'occasions
-
-1
-
-Les agents de la police cantonale et de la police locale surveillent
-l'exercice du commerce d'occasions.
-2
-
-Ils contrôlent régulièrement:
-
-a) les locaux professionnels utilisés par le titulaire de l'autorisation;
-11)
-
-Abrogé par A du 6 janvier 2004 (FO 2004 N° 2)
-Abrogé par A du 6 janvier 2004 (FO 2004 N° 2)
-13)
-Abrogé par A du 6 janvier 2004 (FO 2004 N° 2)
-14)
-Abrogé par A du 6 janvier 2004 (FO 2004 N° 2)
-12)
-
-3
-
-941.010
-b) les objets qui s'y trouvent;
-c) la liste des acquisitions prévue à l'article 11;
-d) les livres comptables et leurs pièces justificatives.
-3
-
-Ils procèdent en outre d'office à tous autres contrôles et vérifications
-nécessaires.
-
-CHAPITRE 6
-Sort des biens séquestrés
-Sommation
-
-Art. 1515) Lorsque des objets ou des valeurs séquestrés en application de
-l'article 84 de la loi servent de garantie au paiement d'amendes, de frais, de
-redevances, d'émoluments ou d'autres droits, faute d'avoir été confisqués par
-le juge pénal, le service fixe au débiteur un délai convenable pour s'exécuter.
-
-Réalisation
-
-Art. 16 1Si le débiteur s'exécute dans le délai fixé, les objets et valeurs
-séquestrés sont restitués à la personne qui les détenait lors du séquestre.
-2
-
-A défaut, ils sont vendus aux enchères publiques.
-
-3
-
-Exceptionnellement, le département peut autoriser la vente de gré à gré,
-lorsque tous les intéressés y consentent et qu'une telle vente paraît nécessaire
-pour assurer une réalisation convenable des objets et valeurs séquestrés.
-Répartition
-
-Art. 17 1Le montant des amendes, frais, redevances, émoluments ou autres
-droits dus à l'Etat est prélevé sur le produit de la réalisation.
-2
-
-Le solde éventuel est versé à la personne qui détenait les objets ou les
-valeurs lors du séquestre.
-
-CHAPITRE 7
-Dispositions finales
-Modification du
-droit antérieur
-a) cinéma
-
-Art. 18 L'article 21, alinéa premier, du règlement d'exécution de la loi sur le
-cinéma, du 6 décembre 196616), est abrogé et remplacé par la disposition
-suivante:
-Art. 2117)
-
-b) métrologie
-
-Art. 19 Le titre, le préambule et l'article premier de l'arrêté d'application de la
-loi concernant la création d'un office de vérification en métrologie, du 6 mars
-198918), sont modifiés comme suit19)
-
-c) substances
-explosibles
-
-Art. 20 Le préambule du règlement concernant les substances explosibles,
-du 10 décembre 198420), est modifié comme suit21):
-
-15)
-
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-RLN III 779; actuellement R du 2 avril 2003 (RSN 933.401)
-17)
-Texte inséré dans ladite loi
-18)
-RLN XIV 111; actuellement R du 23 décembre 1998 (RSN 941.151)
-19)
-Texte inséré dans ledit arrêté
-20)
-RSN 944.161; actuellement R du 5 novembre 1997
-21)
-Texte inséré dans ledit règlement
-16)
+Art. 18 1L'autorisation précise les domaines d'activité selon les catégories
+suivantes:
+a) hôtellerie;
+b) camping;
+c) logement d'hôtes;
+d) remise de boissons;
+4)
 
 4
 
+RSN 152.130
+
 941.010
-Abrogation
+e) remise de denrées alimentaires préemballées acquises de tiers;
+f) préparation et remise de denrées alimentaires;
+g) organisation régulière de danses publiques;
+h) organisation régulière d'attractions;
+i) offre régulière de jeux publics;
+j) utilisation régulière de sonorisation ou de faisceau laser;
+k) accueil de manifestations.
+2
 
-Art. 21 L'arrêté remettant aux communes l'organisation, le contrôle et la
-surveillance des commissionnaires-portefaix, du 27 avril 190922), est abrogé.
+Le domaine d'activité est considéré comme régulier s'il excède 10 jours par
+an.
+3
 
-Entrée en vigueur
+La taille de l'établissement est déterminée selon l'échelle du guide des bonnes
+pratiques d'hygiène de la branche.
+4
 
-Art. 22
+Si l'établissement accueille des clients dans des locaux fermés, l'autorisation
+en fixe le nombre maximum.
+Autocontrôle en
+matière de
+denrées
+alimentaires
+
+Art. 19 1Sont soumis à l'exigence d'un concept d'autocontrôle selon l'article
+17, alinéa 2, LPCom les établissements qui exercent des activités énumérées
+à l'article 18, alinéa 1, lettres d à f.
+2
+
+Le concept d'autocontrôle doit répondre aux exigences de la législation
+fédérale sur les denrées alimentaires, selon les modalités du guide des bonnes
+pratiques d'hygiène de la branche.
+3
+
+La personne responsable et son éventuel suppléant doivent maîtriser le
+concept d'autocontrôle et les bonnes pratiques d'hygiène.
+4
+
+Les directives de travail doivent être conçues de manière à être comprises par
+les employés de l'établissement.
+5
+
+Le service peut:
+
+a) convoquer la personne responsable et son éventuel suppléant pour
+s'assurer qu'ils maîtrisent le concept d'autocontrôle et les bonnes pratiques
+d'hygiène;
+b) requérir que les directives de travail lui soient remises dans une traduction
+française si elles sont rédigées dans une autre langue.
+6
+
+Les établissements publics temporaires sont soumis à des exigences
+d'autocontrôle limitées à la traçabilité des denrées alimentaires et à des
+directives de travail conformes aux bonnes pratiques d'hygiène.
+Accès aux locaux
+par le requérant
+
+Art. 20 Le titulaire du permis d’exploiter et le titulaire de l’autorisation doivent
+permettre au requérant d’une future autorisation agréée par le titulaire du
+permis d’exploiter, de visiter l’établissement public dans toute la mesure
+nécessaire à l’élaboration du concept d’autocontrôle.
+
+Logements de
+vacances
+
+Art. 21
 
 1
 
-Le présent règlement entre en vigueur le 1er juillet 1993.
+Sont considérés comme logements de vacances, les locaux qui:
+
+a) constituent des unités d'habitation séparées (maisons, appartements),
+équipées des infrastructures usuelles d'un logement (cuisine, sanitaires);
+b) sont mis en location sans aucune offre de prestations hôtelières;
+c) sont généralement loués pour des durées prédéfinies.
+2
+
+Le logement mis à disposition de tiers à titre onéreux par celui qui y habite est
+assimilé à un logement de vacances durant la période de mise à disposition.
+
+5
+
+941.010
+3
+
+Les logements de vacances ne relèvent pas de l'hôtellerie ou de la
+parahôtellerie au sens de l'article 4, lettres e et f, LPCom.
+Hôtellerie et
+parahôtellerie
+
+Art. 22 1L'autorisation pour l'exercice des activités d'hôtellerie, de camping et
+logements d'hôtes est octroyée si les logements et installations sanitaires sont
+conformes aux normes d'hygiène et de salubrité publique.
+2
+
+La demande d'autorisation doit être accompagnée d'un rapport de la
+commission de salubrité publique datant de moins d'une année, qui atteste de
+cette conformité.
+3
+
+Le service peut en tout temps requérir du titulaire de l'autorisation la
+communication du dernier rapport de la commission de salubrité publique
+relatif à son établissement.
+Contrôle des hôtes Art. 23
+
+1
+
+Les nom, prénom et date de naissance des hôtes doivent être
+enregistrés et transmis chaque jour à la police.
+2
+
+La transmission est effectuée par le guichet unique.
+
+3
+
+Pour les très petits établissements, le service peut autoriser une autre forme
+de transmission.
+Mandat de
+prestations
+
+Art. 24 1Le mandat de prestations selon l'article 10, alinéa 2, LEP est conclu
+avec la commission professionnelle neuchâteloise des métiers de l'hôtellerie et
+de la restauration (CPNHR).
+2
+
+Le département est compétent pour conclure le mandat de prestations.
+
+Permis
+d'exploitation
+
+Art. 25 1Le permis d'exploitation mentionne les domaines d'activité autorisés
+selon les catégories énumérées à l'article 18.
+2
+
+Les articles 2, lettres a, c, d, e, f et g, 3 et 4 s'appliquent par analogie au
+contenu et à la procédure de délivrance du permis.
+Prolongations
+occasionnelles
+
+Art. 26 1Les prolongations occasionnelles selon l'article 20, alinéa 1, LEP
+doivent être émises en utilisant la prestation ad hoc du guichet unique, au plus
+tard une heure avant la fermeture ordinaire.
+2
+
+La commune peut bloquer temporairement la délivrance de prolongations
+occasionnelles pour un établissement public en cas de non-respect de l'article
+8 LEP.
+Prolongations
+permanentes
+1. secteurs exclus
+
+Art. 27 Le Conseil général délimite les éventuels secteurs à l'intérieur
+desquels des prolongations permanentes ne sont pas accordées.
+
+2. procédure
+
+Art. 28 1Le requérant adresse sa demande au Conseil communal qui la met à
+l'enquête publique selon les modalités de la législation sur les constructions,
+sauf si l'immeuble se situe dans un secteur où les prolongations permanentes
+ne sont pas accordées.
+2
+
+En cas d'opposition, le Conseil communal tente une conciliation entre le
+requérant et les opposants.
+3
+
+Le Conseil communal rend une décision dans les 30 jours qui suivent:
+
+a) la fin de l'enquête publique s'il n'y a pas d'opposition;
+6
+
+941.010
+b) la fin de la procédure de conciliation s'il y a opposition.
+4
+
+Les voies de droit sont celles fixées par la législation sur les constructions.
+
+3. restriction
+
+Art. 29 Un établissement public au bénéfice d'une prolongation permanente
+ne peut organiser de strip-tease après 2h00.
+
+Restriction d'accès Art. 30
+
+1
+
+Après minuit, l'accès aux établissements publics est interdit aux
+personnes de moins de 16 ans, sauf si elles sont accompagnées par un
+adulte, représentant légal ou à qui la garde a été confiée.
+2
+
+Le service peut prescrire une interdiction d’accès à l’établissement aux
+mineurs, si l’autorisation comprend l’organisation régulière d'attractions qui le
+justifient.
+3
+
+Le titulaire de l’autorisation peut fixer un âge minimum pour l’accès à son
+établissement public, de façon permanente ou temporaire.
+4
+
+Les restrictions d'accès doivent être affichées, s'il y a lieu, de manière bien
+visible à l'entrée de l'établissement.
+Publicité
+
+Art. 31 Les établissements publics qui bénéficient d’une exonération de
+redevance ne peuvent faire de publicité visant à attirer une clientèle autre que
+celle à laquelle ils se consacrent.
+
+Son et laser
+
+Art. 32 Les appareils à faisceau laser et de sonorisation ne sont pas soumis
+à autorisation mais doivent être annoncés selon l'ordonnance sur la protection
+contre les nuisances sonores et les rayons laser s'ils sont utilisés dans un
+établissement public de manière non régulière.
+
+Redevance
+1. perception
+
+Art. 33 1La taxe de base est perçue pour l'année en cours, auprès de l'entité
+qui exploite l'établissement public au 1er janvier.
+2
+
+En cas d’ouverture d’un nouvel établissement public en cours d’année, la taxe
+de base pour la première année est perçue au prorata, pour le nombre de mois
+d’exploitation.
+3
+
+La taxe proportionnelle est perçue sur le chiffre d'affaires de l'année
+précédente.
+4
+
+En cas de cessation d'activité, il est établi une taxation de bouclement sur le
+chiffre d'affaires réalisé jusqu'à la date de l'annulation de l'autorisation.
+2. taxation d'office
+
+Art. 34 1Si au 30 juin, malgré un rappel, le titulaire d'une autorisation de
+durée indéterminée n'a pas déclaré le chiffre d'affaires soumis à redevance et
+fourni les documents probants demandés, le service procède à une estimation
+et à une taxation d'office.
+2
+
+Le service ne reconsidère sa décision que si l'assujetti peut démontrer, avant
+le 31 décembre, que l'estimation était manifestement inexacte.
+Redevance pour
+activité
+occasionnelle
+
+Art. 355) 1La taxe de base pour autorisation d’exploiter un établissement
+public moins de 25 jours par an est de 20 francs par jour.
+2
+
+La taxe de base doit être payée avant la délivrance de l'autorisation.
+
+5)
+
+er
+
+Teneur selon A du 16 février 2015 (FO 2015 N° 7) avec effet rétroactif au 1 janvier 2015
+
+7
+
+941.010
+3
+
+La taxe proportionnelle est perçue à la fin de l'activité, sur le chiffre d'affaires
+réalisé durant la période d'activité.
+4
+
+Pour les établissements d'hôtellerie et de parahôtellerie qui comptent moins
+de 250 nuitées dans l'année, la taxe de base est de 2 francs par nuitée.
+Taxe de séjour
+1. montant
+
+Art. 36
+
+1
+
+La taxe de séjour est de:
+
+a) 2 francs par nuitée et par personne dans les campings et hébergements
+collectifs;
+b) 3 francs par nuitée et par personne dans les autres établissements publics
+et les logements de vacances;
+c) de 200 francs par année pour les unités d'habitation qui séjournent de
+manière permanente dans les campings, les nuitées n'étant pas taxées en
+sus.
+2Sont exonérés de la taxe:
+
+a) les mineurs;
+b) les militaires et personnes astreintes à la protection civile en service;
+c) les membres d'une association à but non lucratif logeant dans un dortoir lui
+appartenant;
+d) les personnes qui séjournent plus de 60 jours consécutifs dans le même
+établissement public ou le même logement de vacances, dès le 61ème jour;
+e) les personnes qui ont leur résidence principale dans l'établissement public.
+2. encaissement
+
+Art. 37 1Le responsable de l'encaissement de la taxe de séjour doit fournir
+chaque année au service un décompte des nuitées de l'année précédente.
+2
+
+Le service procède à l'encaissement de la taxe de séjour auprès du
+responsable.
+3Le responsable est débiteur de la taxe, même s'il omet de la prélever auprès
+
+de ses hôtes.
+4
+
+Les dispositions relatives à la taxation d'office selon l'article 34 sont
+applicables par analogie.
+Maisons de jeux
+
+Art. 38
+
+1
+
+Les maisons de jeux peuvent ouvrir de 10h00 à 4h00.
 
 2
 
-Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
+Les établissements publics situés dans le bâtiment qui abrite la maison de
+jeux et qui entretiennent un lien de connexité avec elle peuvent ouvrir selon les
+mêmes horaires.
+Danses publiques
+
+Art. 39 Il est interdit d'organiser une danse publique le Vendredi-Saint et le
+jour de Noël.
+
+CHAPITRE 4
+Manifestations publiques
+Exclusion
+
+Art. 40 1Ne constituent pas des manifestations publiques, les événements ou
+prestations qui sont:
+a) réservés à des invités selon une liste préétablie;
+
+8
+
+941.010
+b) destinés aux personnes qui fréquentent un établissement scolaire ou de
+soins et leur famille;
+c) destinés aux habitants d'un quartier, ne font pas l'objet de publicité au-delà,
+ne comportent pas de vente de boissons spiritueuses et ne réunissent pas
+plus de 200 personnes;
+d) de nature culturelle, religieuse ou sportive et se déroulent dans des lieux
+conçus à cet effet;
+e) organisés dans ses locaux par le titulaire d'une autorisation d'exploiter un
+établissement public, dans le respect des conditions de l'autorisation.
+2
+
+Les établissements publics temporaires actifs dans le cadre des événements
+ou prestations décrits à l'alinéa 1 lettres a, b et c bénéficient de l'exemption
+prévue à l'article 16.
+Points de vente
+
+Art. 41 1Lorsque la manifestation publique comprend plusieurs points de
+vente, le requérant de l'autorisation accompagne sa demande d'une liste de
+ces points de vente avec description de leur activité.
+2
+
+Il doit transmettre aux points de vente les documents fournis par l'Etat ou la
+commune, qui leur sont destinés.
+3
+
+Le respect des activités annoncées pour chaque point de vente constitue une
+charge liée à l'autorisation.
+Domaines
+d'activité et taille
+
+Art. 42 1L'autorisation précise les domaines d'activité selon les catégories
+suivantes:
+a) remise de boissons;
+b) remise de denrées alimentaires préemballées acquises de tiers;
+c) préparation et remise de denrées alimentaires;
+d) offre de jeux publics;
+e) organisation de danse publique;
+f) utilisation de sonorisation ou de faisceau laser.
+2
+
+La taille de la manifestation est déterminée selon l'échelle suivante, en
+fonction du nombre de clients par jour:
+a) A: moins de 200;
+b) B: de 200 à 999;
+c) C: de 1000 à 4999;
+d) D: de 5000 à 19.999;
+e) E: de 20.000 à 50.000;
+f) F: plus de 50.000.
+Refus
+d'autorisation
+
+Art. 43 Les motifs de refus d'autorisation au sens de l'article 17, alinéa 5,
+LPCom sont notamment:
+a) le fait que les personnes qui dirigent l'entité requérante ou la personne
+responsable ont enfreint le droit public ou des obligations fixées en vertu de
+la législation, de manière grave ou répétée dans le cadre de l'organisation
+de manifestations publiques;
+b) un risque manifeste pour la sécurité ou l'ordre public engendré par les
+activités prévues, qui ne peut être maitrisé par des moyens raisonnables.
+
+9
+
+941.010
+Redevance
+
+Art. 44 1La redevance due par le titulaire d'une autorisation de manifestation
+publique qui se tient à l’intérieur d’un bâtiment ou d’une tente est:
+a) de 50 francs par jour pour les manifestations de taille A;
+b) de 100 francs par jour pour les manifestations de taille B;
+c) de 200 francs par jour pour les manifestations de taille C;
+d) de 500 francs par jour dans les autres cas.
+2
+
+La redevance due par le titulaire d'une autorisation de manifestation publique
+qui se déroule entièrement ou partiellement à l’extérieur est de 50 francs par
+jour et par commerce ou point de vente.
+3
+
+La redevance doit être payée avant la délivrance de l'autorisation.
+
+CHAPITRE 5
+Boissons alcooliques
+Emplacements
+
+Art. 45 1L'autorisation d'exercer le commerce de détail ou le débit de
+boissons alcooliques est liée à un commerce ou une manifestation définis.
+2
+
+Une entité peut être titulaire de plusieurs autorisations, pour des commerces
+ou des manifestations différents.
+Exclusion
+
+Art. 46 Les événements ou prestations qui ne sont pas considérés comme
+manifestations publiques selon l'article 40, lettres a à d, ne sont soumis ni à
+autorisation de débit de boissons alcooliques ni à redevance.
+
+Débit dans les
+manifestations
+publiques
+
+Art. 47 L'autorisation de débit de boissons alcooliques
+manifestation publique est délivrée à l'entité organisatrice.
+
+Domaines
+d'activité
+
+Art. 48 1L'autorisation précise les domaines d'activité selon les catégories
+suivantes:
+
+dans
+
+une
+
+a) commerce de détail de boissons fermentées;
+b) commerce de détail de boissons alcooliques;
+c) débit de boissons fermentées;
+d) débit de boissons alcooliques.
+2
+
+Elle indique la durée de validité selon les modalités suivantes:
+
+a) autorisation permanente;
+b) autorisation pour manifestation publique, de durée déterminée;
+c) autorisation pour établissement public temporaire, de durée déterminée.
+3
+
+Une manifestation publique ne peut obtenir d'autorisation de commerce de
+détail.
+Protection de la
+jeunesse
+
+Art. 496) 1Le requérant d'une autorisation de débit de boissons alcooliques
+dans une manifestation publique doit fournir un concept de protection de la
+jeunesse.
+2
+
+Le concept indique notamment:
+
+a) les mesures prises pour assurer le respect de la législation en ce qui
+concerne la vente de boissons alcooliques aux mineurs;
+
+6)
+
+10
+
+er
+
+Teneur selon A du 16 février 2015 (FO 2015 N° 7) avec effet rétroactif au 1 janvier 2015
+
+941.010
+b) les mesures prises pour la promotion des boissons sans alcool auprès des
+jeunes;
+c) d'éventuelles restrictions de vente de boissons alcooliques durant une
+période appropriée précédant la fin de la manifestation;
+d) la manière dont la mise en œuvre du concept par d'autres entités qui
+débitent des boissons alcooliques au sein de la manifestation est assurée.
+3
+
+Si le concept paraît insuffisant en regard des risques inhérents à la
+manifestation publique, le service peut exiger son renforcement.
+4
+
+Pour les manifestations de tailles A et B, une déclaration du requérant, selon
+laquelle il s'engage à prendre les mesures propres à garantir le respect des
+limites d'âge pour la remise de boissons alcooliques, suffit.
+Redevance pour
+lieux de vente
+multiples
+
+Art. 50 1La redevance minimale pour commerce de détail de boissons
+alcooliques due par un titulaire qui exploite plusieurs lieux de vente est égale
+au minimum prévu fixé à l'article 22 LPCom multiplié par le nombre de ces
+lieux.
+2
+
+La redevance pour débit de boissons alcooliques est due pour chaque lieu de
+vente.
+Taxation d'office
+
+Art. 51 1Si au 30 juin, malgré un rappel, le titulaire de l'autorisation n'a pas
+déclaré le chiffre d'affaires soumis à redevance et fourni les documents
+probants demandés, le service procède à une estimation et à une taxation
+d'office.
+2
+
+Le service ne reconsidère sa décision que si l'assujetti peut démontrer, avant
+le 31 décembre, que l'estimation était manifestement inexacte.
+Redevance pour
+manifestations
+publiques
+
+Art. 52 1La redevance due par le titulaire d'une autorisation de débit de
+boissons alcooliques dans une manifestation publique qui se tient à l’intérieur
+d’un bâtiment ou d’une tente est:
+a) de 80 francs pour les manifestations de taille A;
+b) de 150 francs pour les manifestations de taille B;
+c) de 400 francs pour les manifestations de taille C;
+d) de 600 francs pour dans les autres cas.
+2
+
+La redevance due par le titulaire d'une autorisation de débit de boissons
+alcooliques dans une manifestation publique qui se déroule entièrement ou
+partiellement à l’extérieur est de 80 francs par jour et par point de vente.
+3
+
+La redevance est réduite de moitié si l'autorisation ne porte que sur le débit de
+boissons fermentées.
+4
+
+Le titulaire ne peut répercuter la redevance sur d'autres entités qui ont une
+activité commerciale au sein de la manifestation que si elles débitent des
+boissons alcooliques.
+5
+
+La redevance doit être payée avant la délivrance de l'autorisation.
+
+Redevance pour
+autorisation
+temporaire
+
+Art. 53 1La redevance minimale pour autorisation de commerce de détail ou
+de débit de boissons alcooliques occasionnels est de 80 francs par jour et par
+point de vente.
+2
+
+Elle est de 40 francs par jour et par point de vente si l’autorisation ne
+
+11
+
+941.010
+concerne que les boissons fermentées.
+3
+
+La redevance minimale doit être payée avant la délivrance de l'autorisation.
+
+4
+
+Le solde éventuel est perçu à la fin de l'activité, sur le chiffre d'affaires réalisé
+durant la période d'activité.
+
+CHAPITRE 6
+Produits du tabac
+Emplacements
+
+Art. 54 1L'autorisation d'exploiter un automate délivrant des produits du tabac
+est liée à un emplacement défini.
+2
+
+Une entité peut être titulaire de plusieurs autorisations, pour des
+emplacements différents.
+Affichage
+
+Art. 55 L'interdiction de vente de tabac aux mineurs doit être signalée aux
+points de vente par un affichage bien visible.
+
+Accès aux
+automates
+
+Art. 56 1Les automates qui délivrent des produits du tabac doivent être
+installés dans des locaux fermés.
+2
+
+L'exploitation d'un automate de vente de produits du tabac doit être surveillée
+par l'entité qui exploite les locaux.
+3
+
+L'entité qui exploite les locaux contrôle que le client qui accède à l'automate
+est majeur, à moins que l'automate puisse déterminer son âge.
+
+CHAPITRE 7
+Loteries, lotos et tombolas
+Exemption
+
+Art. 57 1Les tombolas et lotos dont la valeur d'émission est inférieure à 5.000
+francs ne sont pas soumis à autorisation.
+2
+
+Si plusieurs tombolas ou lotos sont organisés simultanément par la même
+entité ou de manière successive au cours d'une même réunion, la valeur
+d'émission totale de ces jeux est déterminante.
+Teneur de
+l'autorisation
+
+Art. 58 L'autorisation comprend les clauses spécifiques suivantes:
+a) le but auquel sera affecté le produit du jeu;
+b) le nombre, le prix, ainsi que la valeur totale des billets;
+c) le nombre et la valeur totale des lots;
+d) le lot le plus élevé;
+e) le délai d'exploitation.
+
+Exigences pour les Art. 59
+tombolas
+
+Les tombolas doivent être conformes aux règles suivantes:
+
+a) le 10% au moins des billets doit être gagnant;
+b) la vente, le tirage et la délivrance des lots ont lieu exclusivement durant la
+réunion récréative à l'occasion de laquelle la tombola est organisée.
+Organisateurs de
+loteries
+
+12
+
+Art. 60 L'autorisation d'organiser une loterie n'est accordée à des entités de
+droit privé que si elles revêtent la forme d'association à but non lucratif ou de
+fondation à but non lucratif.
+
+941.010
+Exploitation de la
+loterie
+
+Art. 61
+
+1
+
+Les billets de loterie:
+
+a) portent la mention de la date du tirage et de publication des résultats;
+b) mentionnent que les lots non réclamés six mois après le tirage sont acquis
+au titulaire de l'autorisation;
+c) sont exclus du tirage s'ils n'ont pas été vendus.
+2
+
+Le tirage des billets gagnants:
+
+a) est public;
+b) est communiqué au service dans un délai de 5 jours;
+c) est publié selon les modalités inscrites sur les billets mais au moins sur un
+site internet qui reste accessible au moins six mois après le tirage.
+Rapport
+Art. 62 Le titulaire de l'autorisation d'organiser une loterie adresse au service
+d'exploitation de la dans les 30 jours qui suivent le tirage, un rapport qui indique:
+loterie
+
+a) le nombre de billets vendus et le produit brut de la vente;
+b) le nombre et la valeur totale des lots distribués;
+c) les frais d'acquisition des lots;
+d) les frais d'exploitation;
+e) le produit net de la loterie.
+Fréquence des
+loteries
+
+Art. 63 Une entité ne peut organiser plus d'une loterie par période de douze
+mois.
+
+CHAPITRE 8
+Tatouage, maquillage permanent et perçage
+Domaines
+d'activité
+
+Art. 64 L'autorisation précise les domaines d'activité selon les catégories
+suivantes:
+a) tatouage et maquillage permanent;
+b) perçage.
+
+Autocontrôle et
+bonnes pratiques
+de travail
+
+Art. 65
+
+1
+
+L'octroi de l'autorisation est conditionné à la mise en place:
+
+a) d'un concept d'autocontrôle relatif aux matériaux utilisés et;
+b) des bonnes pratiques de travail de la branche dont l'application est
+recommandée par la Confédération.
+2
+
+Le concept d'autocontrôle doit répondre aux exigences de la législation
+fédérale sur les denrées alimentaires et les objets usuels.
+3
+
+La personne responsable et son éventuel suppléant doivent maîtriser le
+concept d'autocontrôle et les bonnes pratiques de travail.
+4
+
+Les directives de travail doivent être rédigées de manière à être comprises
+par les employés du titulaire de l'autorisation.
+5
+
+Le service peut:
+
+a) convoquer la personne responsable et son éventuel suppléant pour
+s'assurer qu'ils maîtrisent le concept d'autocontrôle et les bonnes pratiques
+de travail;
+13
+
+941.010
+b) requérir que les directives de travail lui soient remises dans une traduction
+française si elles sont rédigées dans une autre langue.
+
+CHAPITRE 9
+Commerce professionnel d'occasions et achat de métaux précieux
+Assujettissement
+
+Art. 66 1Exerce le commerce professionnel d'occasions celui qui acquiert
+pour les revendre des objets mobiliers auprès de tiers qui n'en font pas
+professionnellement commerce ou agit comme intermédiaire pour de telles
+transactions, il:
+a) est inscrit au registre du commerce ou;
+b) procède à plus de cinq transactions par année ou à des transactions dont le
+montant total dépasse 20.000 francs.
+2
+
+Les commerçants d'art et personnes pratiquant la vente aux enchères au
+sens de la législation fédérale sur le transfert des biens culturels ne sont pas
+considérés comme exerçant le commerce professionnel d'occasions.
+Informations
+requises
+
+Art. 67 L'annonce
+mentionne:
+
+d'exercice
+
+du
+
+commerce
+
+professionnel
+
+d'occasions
+
+a) le nom et l'adresse du commerçant;
+b) le lieu de l'activité;
+c) le type d'objets traités;
+d) la période d'activité, si elle n'est pas permanente.
+Métaux précieux
+1. définition
+
+Art. 68 Les métaux précieux sont ceux définis par la législation fédérale sur le
+contrôle des métaux précieux.
+
+2. informations
+requises
+
+Art. 69 L'annonce d'exercice de l'achat de métaux précieux aux particuliers
+mentionne:
+a) le nom et l'adresse du commerçant;
+b) le lieu de l'activité;
+c) la désignation exacte (marque et modèle) de la balance utilisée;
+d) la limite de validité de la vérification métrologique;
+e) la période d'activité, si elle n'est pas permanente.
+
+Transactions
+importantes
+
+Art. 70 1Lorsqu'elle acquiert des objets mobiliers d'un même vendeur pour un
+montant de plus de 10.000 francs ou agit comme intermédiaire pour une telle
+transaction, la personne qui exerce le commerce professionnel d'occasions ou
+l'achat de métaux précieux doit relever l'identité du vendeur sur la base d’un
+document d’identité.
+2
+
+Si le vendeur est une personne morale, la personne qui exerce le commerce
+professionnel d'occasions ou l'achat de métaux précieux doit vérifier que la
+personne physique qui établit la transaction dispose des pouvoirs nécessaires.
+
+CHAPITRE 10
+Solariums et activités esthétiques à risque
+Solarium:
+informations
+requises
+
+14
+
+Art. 71
+
+1
+
+L'annonce d'exploitation de solarium indique:
+
+a) le nom et l'adresse de l'exploitant;
+
+941.010
+b) le lieu de l'exploitation;
+c) le nombre d'appareils.
+2
+
+L'annonce est accompagnée des documents suivants:
+
+a) certificats de conformité à la norme européenne applicable;
+b) instructions de maintenance pour le personnel;
+c) instructions et avertissements aux clients.
+Activités
+esthétiques à
+risque
+1 définition
+
+Art. 72 Sont des activités esthétiques à risque:
+a) l'utilisation de rayonnement électromagnétique (laser, lumière intense
+pulsée, infrarouge, radiofréquences);
+b) l'utilisation d'ultrasons;
+c) les injections de produits pour le traitement des rides;
+d) le blanchiment des dents.
+
+2. exemption
+
+Art. 73 Les activités esthétiques à risque ne sont pas soumises à obligation
+d'annonce si:
+a) elles sont exercées sous le contrôle et la responsabilité d’un médecin ou
+d'un médecin-dentiste;
+b) elles sont exercées par un hygiéniste dentaire diplômé pour ce qui concerne
+le blanchiment des dents.
+
+3. informations
+requises
+
+Art. 74 L'annonce d'exercice d'activité esthétique à risque mentionne:
+a) le nom et l'adresse de la personne responsable;
+b) le lieu de l'exploitation;
+c) la nature des activités exercées;
+d) le nombre d'appareils pour chaque activité;
+e) les produits utilisés.
+
+CHAPITRE 11
+Foires et marchés
+Restrictions de
+vente
+
+Art. 75 Les interdictions et restrictions de vente de marchandises énumérées
+à l'annexe 1, chiffre 1, lettres a, b et c et chiffre 2, lettres c, d et e, de
+l'ordonnance sur le commerce itinérant, du 4 septembre 2002, s'appliquent
+également aux foires et marchés.
+
+CHAPITRE 12
+Dispositions transitoires et finales
+Permis
+d'exploitation
+
+Art. 76 1Le permis d'exploitation octroyé selon l'article 53 LEP est provisoire;
+il est remplacé par un permis définitif lorsque la conformité de l'immeuble au
+sens de l'article 15 LEP a été établie.
+2
+
+S'il apparaît que l'immeuble au bénéfice d'un permis provisoire ne remplit pas
+les exigences de l'article 15 LEP, le service octroie un délai approprié au
+propriétaire pour procéder à la mise en conformité.
+3
+
+A l'échéance du délai, le permis provisoire est caduc. Si la mise en conformité
+a été effectuée, il est remplacé par un permis définitif.
+15
+
+941.010
+Procédure
+provisoire pour les
+prolongations
+occasionnelles
+
+Art. 77 1En dérogation à l'article 26, les dispositions du présent article sont
+applicables tant que la prestation n'est pas disponible sur le guichet unique.
+2
+
+Les prolongations occasionnelles sont:
+
+a) éditées par la commune, sur la base d'un modèle fourni par le service;
+b) délivrées par lots de 12 au minimum;
+c) valables tant que le titulaire de l'autorisation ne change pas.
+3
+
+La commune peut:
+
+a) limiter à 12 le nombre de prolongations occasionnelles selon l'article 20 LEP
+délivrées en une fois;
+b) refuser l'octroi d'un nouveau lot de prolongations occasionnelles en cas de
+non-respect de l'article 8 LEP.
+4
+
+Le titulaire doit:
+
+a) afficher sa prolongation occasionnelle complétée, à l'entrée de son
+établissement, de manière visible de l'extérieur, avant l'heure de fermeture
+ordinaire;
+b) aviser la police par voie électronique, selon les modalités prescrites, au plus
+tard une heure avant la fermeture ordinaire.
+5
+
+La commune peut également suspendre la délivrance de nouvelles
+autorisations en cas d'utilisation abusive ou de non-respect des modalités
+d'utilisation.
+Procédure
+provisoire pour le
+contrôle des hôtes
+
+Art. 78 En dérogation à l'article 23, le service peut autoriser jusqu'au
+31 décembre 2015 d'autres modalités de transmission si la prestation n'est pas
+disponible sur le guichet unique ou si l'établissement public n'est pas équipé
+en informatique.
+
+Horaires
+er
+d'ouverture au 1
+janvier 2015
+
+Art. 79 Les horaires d'ouverture selon l'ancien droit sont applicables jusqu'au
+1er janvier 2015 à 6h00.
+
+Prolongations
+permanentes
+
+Art. 80 Si une procédure de conciliation a été engagée avant le 31 décembre
+2017, l'autorisation de prolongation d'ouverture selon l'article 54 LEP reste
+valable jusqu'à la décision du Conseil communal.
+
+Abrogations
+
+Art. 81 Sont abrogés:
+a) le règlement d'exécution de la loi sur la police du commerce, du 4 novembre
+19927);
+b) le règlement d'exécution de la loi sur les établissements publics (RLEP), du
+28 juin 19938);
+c) le règlement concernant les loteries et le commerce professionnel des
+valeurs à lots, du 14 août 20029);
+d) l’arrêté d'exécution de la loi sur les collectes, du 4 novembre 199210);
+7)
+
+RLN XVI 539
+FO 1993 N° 50
+9)
+FO 2002 N° 61
+10)
+RLN XVI 547
+8)
+
+16
+
+941.010
+e) l’arrêté désignant les autorités compétentes en matière de commerce
+itinérant, du 8 janvier 200311);
+f) le règlement concernant l'obtention du certificat neuchâtelois de capacité
+pour chef-fe d'établissement, du 25 octobre 199512).
+Entrée en vigueur
+
+Art. 82 1Le règlement entre en vigueur le 1er janvier 2015, à l'exception de
+l'article 56, alinéa 3, qui entre en vigueur le 1er janvier 2016.
+2
+
+Il est publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-22)
+11)
+12)
 
-RLN I 152
+FO 2003 N° 4
+FO 1995 N° 83
 
-5
+17
