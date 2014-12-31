@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "310"
 title: "Finanzhaushaltsgesetz"
 lang: "de"
-version: "2014-10-01"
-source: "https://www.lexfind.ch/tolv/180623/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/180641/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32080"
 format: "pdf"
 ---
@@ -14,10 +14,12 @@ format: "pdf"
 310
 
 Finanzhaushaltsgesetz
-Vom 18. Juni 1987 (Stand 1. Oktober 2014)
+Vom 18. Juni 1987 (Stand 1. Januar 2015)
 
-Der Landrat des Kantons Basel-Landschaft, gestützt auf § 135 der Verfassung
-des Kantons Basel-Landschaft vom 17. Mai 19841), beschliesst:2)
+Der Landrat des Kantons Basel-Landschaft,
+gestützt auf § 135 der Verfassung des Kantons Basel-Landschaft vom 17. Mai
+19841),
+beschliesst:2)
 
 1 Geltungsbereich und Grundsätze der Haushaltführung
 § 1
@@ -25,8 +27,7 @@ Geltungsbereich
 1
 Dieses Gesetz regelt die Führung des Finanzhaushaltes. *
 2
-Es gilt für den Landrat, den Regierungsrat, die kantonale Verwaltung, die Gerichte und die unselbständigen öffentlich-rechtlichen Anstalten, mit Ausnahme
-der Basellandschaftlichen Beamtenversicherungskasse.
+Es gilt für den Landrat, den Regierungsrat, die kantonale Verwaltung, die Gerichte und die unselbständigen öffentlich-rechtlichen Anstalten. *
 3
 Unter Vorbehalt abweichender Bestimmungen gilt dieses Gesetz sinngemäss
 für die Beteiligung des Kantons an der Motorfahrzeugprüfstation beider Basel
@@ -47,13 +48,7 @@ Die Grundsätze sind durch dauernden Vergleich zwischen Ist- und SollZustand sow
 Rechtsgrundlage *
 1
 Alle Ausgaben bedürfen einer rechtlichen Grundlage.
-2
-Eine rechtliche Grundlage liegt insbesondere vor, wenn eine Ausgabe
-a.
-die Folge der Anwendung zwingender Vorschriften des Bundes ist;
-b.
-die unmittelbare oder voraussehbare Folge der Anwendung kantonaler
-Gesetze ist;
+
 1) GS 29.276, SGS 100
 2) In der Volksabstimmung vom 6. Dezember 1987 angenommen.
 
@@ -65,10 +60,17 @@ GS 29.492
 
 310
 
-c.
-d.
+2
 
+Eine rechtliche Grundlage liegt insbesondere vor, wenn eine Ausgabe
+a.
+die Folge der Anwendung zwingender Vorschriften des Bundes ist;
+b.
+die unmittelbare oder voraussehbare Folge der Anwendung kantonaler
+Gesetze ist;
+c.
 die Folge eines Gerichtsentscheides ist;
+d.
 der Beschaffung der für die Verwaltungstätigkeit erforderlichen Mittel und
 deren Erneuerung dient, vorbehältlich der Neubauten;
 e.
@@ -110,8 +112,6 @@ Gewährleistung der sachgerechten Aufgabenerfüllung durch den Subventionsempfä
 e.
 Nachweis angemessener Eigenleistungen des Subventionsempfängers
 und Nutzung seiner Ertragsmöglichkeiten.
-3
-Die Gewährung von Subventionen kann mit Bedingungen und Auflagen verbunden werden. Subventionsverhältnisse sind so zu gestalten, dass die Aufgabe mit einem Mindestmass an öffentlichen Mitteln und Verwaltungsaufwand erfüllt wird.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -120,8 +120,10 @@ GS 29.492
 310
 
 3
-4
+3
 
+Die Gewährung von Subventionen kann mit Bedingungen und Auflagen verbunden werden. Subventionsverhältnisse sind so zu gestalten, dass die Aufgabe mit einem Mindestmass an öffentlichen Mitteln und Verwaltungsaufwand erfüllt wird.
+4
 Soll der laufende Aufwand eines Betriebes subventioniert werden, hat die zuständige Behörde für angemessene Mitsprache- und Einsichtsrechte zu sorgen.
 5
 Eine Subventionsverfügung darf auf höchstens 4 Jahre erlassen werden und
@@ -155,6 +157,14 @@ Die Aktivseite wird in Finanz- und Verwaltungsvermögen gegliedert.
 
 …
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 29.492
+
+4
+
+310
+
 § 10 *
 Erfolgsrechnung
 1
@@ -163,21 +173,12 @@ Die Erfolgsrechnung enthält den Aufwand und den Ertrag eines Rechnungsjahres. D
 Die Erfolgsrechnung weist aus:
 a.
 das Ergebnis aus betrieblicher Tätigkeit
-* Änderungstabellen am Schluss des Erlasses
-
-GS 29.492
-
-310
-
-4
 b.
-c.
-d.
-
 das Ergebnis aus Finanzierung
+c.
 das ausserordentliche Ergebnis
+d.
 das Gesamtergebnis.
-
 § 11
 Investitionsrechnung
 1
@@ -216,10 +217,6 @@ werden können.
 2
 Die Finanzkommission legt aufgrund eines Berichtes des Regierungsrates
 jährlich den Rahmen für den Erwerb von Aktien im Finanzvermögen fest. *
-3
-Der Erwerb von Wertschriften im Finanzvermögen hat ausschliesslich der Kapitalanlage zu dienen. *
-4
-Der Regierungsrat achtet bei den Anlagen im Finanzvermögen auf eine angemessene Risikostreuung und auf eine marktübliche Rendite. Er erlässt Richtlinien. *
 * Änderungstabellen am Schluss des Erlasses
 
 GS 29.492
@@ -228,6 +225,11 @@ GS 29.492
 
 310
 
+3
+
+Der Erwerb von Wertschriften im Finanzvermögen hat ausschliesslich der Kapitalanlage zu dienen. *
+4
+Der Regierungsrat achtet bei den Anlagen im Finanzvermögen auf eine angemessene Risikostreuung und auf eine marktübliche Rendite. Er erlässt Richtlinien. *
 § 14
 Übertragung von Vermögenswerten
 1
@@ -267,12 +269,6 @@ nicht aktiviert. *
 Ist bei einer Position des Verwaltungsvermögens eine dauernde Wertminderung absehbar, wird deren bilanzierter Wert berichtigt.
 6
 Bei der Abnahme der Staatsrechnung kann der Landrat zusätzliche Abschreibungen auf dem Verwaltungsvermögen genehmigen.
-7
-Werden bei gemeinsamen Betrieben mit anderen Kantonen oder Institutionen
-separate Kostenrechnungen geführt, sind die Vermögenswerte nach betriebswirtschaftlichen Grundsätzen abzuschreiben.
-8
-... *
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 29.492
@@ -280,7 +276,12 @@ GS 29.492
 310
 
 6
+7
 
+Werden bei gemeinsamen Betrieben mit anderen Kantonen oder Institutionen
+separate Kostenrechnungen geführt, sind die Vermögenswerte nach betriebswirtschaftlichen Grundsätzen abzuschreiben.
+8
+... *
 § 16 *
 Bewertung des Fremdkapitals und des Finanzvermögens
 1
@@ -297,7 +298,7 @@ Ist bei einer Position des Finanzvermögens eine dauernde Wertminderung
 absehbar, wird deren bilanzierter Wert berichtigt.
 § 16a * Abschreibung des Bilanzfehlbetrages
 1
-Ein Bilanzfehlbetrag ist innerhalb von fünf Jahren linear abzuschreiben.
+Ein Bilanzfehlbetrag ist innerhalb von 5 Jahren linear abzuschreiben.
 § 17
 Zweckvermögen (Fonds, Legate, Stiftungen)
 1
@@ -322,12 +323,6 @@ Als Ausgabe gilt die Verwendung von Mitteln für die Erfüllung öffentlicher Ve
 Einnahmen sind Verwertung von Verwaltungsvermögen, Leistungen Dritter an
 die Schaffung von Verwaltungsvermögen, sowie jene Finanzvorfälle, welche
 das Eigenkapital vermehren oder den Bilanzfehlbetrag vermindern.
-§ 19
-Bruttoverbuchung, Sollprinzip
-1
-Aufwand und Ertrag bzw. Ausgaben und Einnahmen dürfen nicht verrechnet
-werden. Vorbehalten bleibt § 32 Absatz 7. *
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 29.492
@@ -336,8 +331,12 @@ GS 29.492
 
 310
 
+§ 19
+Bruttoverbuchung, Sollprinzip
+1
+Aufwand und Ertrag bzw. Ausgaben und Einnahmen dürfen nicht verrechnet
+werden. Vorbehalten bleibt § 32 Absatz 7. *
 2
-
 Aufwand bzw. Ausgaben und Erträge bzw. Einnahmen sind in der Erfolgsund in der Investitionsrechnung zum Zeitpunkt des Leistungsbezuges oder der
 Leistungserbringung zu erfassen. *
 2bis
@@ -373,7 +372,6 @@ Alle Kredite sind aufgrund sorgfältiger Ermittlung des voraussichtlichen Finanz
 Voranschlagskredite
 1
 Der Voranschlagskredit ist die Ermächtigung, die Erfolgs- und die Investitionsrechnung für den bezeichneten Zweck bis zum festgelegten Betrag zu belasten. Vorbehalten bleibt § 29. *
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 29.492
@@ -481,9 +479,9 @@ Die Kredite sind sparsam und wirtschaftlich zu verwenden.
 Über die getätigten Ausgaben und über die eingegangenen und die zur Vollendung des Vorhabens voraussichtlich noch erforderlichen Verpflichtungen ist
 Kontrolle zu führen.
 3
-Die Abrechnung eines Verpflichtungskredites ist in der Regel innert zwei
-Jahren nach Abschluss des Vorhabens oder der Inbetriebnahme des Werkes
-dem Landrat zur Genehmigung vorzulegen. *
+Die Abrechnung eines Verpflichtungskredites ist in der Regel innert 2 Jahren
+nach Abschluss des Vorhabens oder der Inbetriebnahme des Werkes dem
+Landrat zur Genehmigung vorzulegen. *
 * Änderungstabellen am Schluss des Erlasses
 
 GS 29.492
@@ -580,11 +578,8 @@ Der Steuerfuss darf nicht unter 100% gesenkt werden, wenn der Selbstfinanzierung
 1
 Ein Aufwandüberschuss im Voranschlag der Erfolgsrechnung ist in einem ersten Schritt durch Massnahmen auf der Aufwandseite auszugleichen. Der Regierungsrat weist in der Vorlage zum Budget nach, dass der Handlungsspielraum auf der Aufwandseite ausgeschöpft ist. *
 2
-Ein Aufwandüberschuss im Voranschlag der Erfolgsrechnung ist durch Eigenkapital zu decken, soweit dieses 100 Mio. Fr. übersteigt. *
-3
-Reicht das gemäss Absatz 2 verfügbare Eigenkapital zur Deckung aus, muss
-der Landrat den Steuerfuss bei 100% festlegen.
-
+Ein Aufwandüberschuss im Voranschlag der Erfolgsrechnung ist durch Eigenkapital zu decken, soweit dieses 100 Millionen Franken übersteigt. Der Bilanzfehlbetrag, der durch die im Jahr 2013 beschlossene Reform der beruflichen
+Vorsorge für den Kanton Basel-Landschaft entsteht, wird im Eigenkapital ausserhalb der Defizitbremse ausgewiesen. § 16a findet darauf keine Anwendung. *
 * Änderungstabellen am Schluss des Erlasses
 
 GS 29.492
@@ -593,8 +588,11 @@ GS 29.492
 
 310
 
-4
+3
 
+Reicht das gemäss Absatz 2 verfügbare Eigenkapital zur Deckung aus, muss
+der Landrat den Steuerfuss bei 100% festlegen.
+4
 Reicht das gemäss Absatz 2 verfügbare Eigenkapital zur Deckung nicht aus,
 muss der Landrat den Steuerfuss wie folgt festlegen:
 a.
@@ -633,8 +631,7 @@ Die §§ 33c - 33f gelten für den Zahlungsverkehr zwischen dem Kanton und
 den Einwohnergemeinden im Bereich unübertragbarer Aufgaben (kurz: allgemeiner Zahlungsverkehr).
 2
 Sie gelten nicht für Zahlungen zur Abgeltung übertragener Aufgaben wie
-Steuerveranlagung, Steuerbezug oder Gemeindepolizei.
-
+Steuerveranlagung oder Steuerbezug. *
 * Änderungstabellen am Schluss des Erlasses
 
 GS 29.492
@@ -1915,6 +1912,36 @@ geändert
 
 GS 38.72
 
+16.05.2013
+
+01.01.2015
+
+§ 1 Abs. 2
+
+geändert
+
+GS 38.0273
+
+16.05.2013
+
+01.01.2015
+
+§ 32b Abs. 2
+
+geändert
+
+GS 38.0273
+
+16.05.2013
+
+01.01.2015
+
+Anhang 1
+
+Inhalt geändert
+
+GS 38.0273
+
 27.06.2013
 
 01.10.2014
@@ -1924,6 +1951,26 @@ GS 38.72
 totalrevidiert
 
 GS 2014.087
+
+16.01.2014
+
+01.01.2015
+
+§ 33b Abs. 2
+
+geändert
+
+GS 2014.045
+
+16.01.2014
+
+01.01.2015
+
+Anhang 1
+
+Name und Inhalt geändert
+
+GS 2014.045
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1963,6 +2010,16 @@ GS 29.492
 geändert
 
 GS 36.1124
+
+§ 1 Abs. 2
+
+16.05.2013
+
+01.01.2015
+
+geändert
+
+GS 38.0273
 
 § 2 Abs. 2
 
@@ -2314,16 +2371,6 @@ eingefügt
 
 GS 32.569
 
-§ 21 Abs. 1
-
-20.05.1996
-
-01.01.1997
-
-eingefügt
-
-GS 32.569
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 29.492
@@ -2340,6 +2387,16 @@ Inkraft seit
 Wirkung
 
 Publiziert mit
+
+§ 21 Abs. 1
+
+20.05.1996
+
+01.01.1997
+
+eingefügt
+
+GS 32.569
 
 § 23 Abs. 1
 
@@ -2651,6 +2708,16 @@ geändert
 
 GS 36.1225
 
+§ 32b Abs. 2
+
+16.05.2013
+
+01.01.2015
+
+geändert
+
+GS 38.0273
+
 § 33
 
 25.06.2009
@@ -2680,6 +2747,16 @@ GS 36.1225
 eingefügt
 
 GS 36.273
+
+§ 33b Abs. 2
+
+16.01.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.045
 
 § 33c
 
@@ -2721,6 +2798,23 @@ eingefügt
 
 GS 36.273
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 29.492
+
+310
+
+23
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 34 Abs. 2
 
 20.05.1996
@@ -2750,23 +2844,6 @@ GS 32.569
 eingefügt
 
 GS 32.569
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 29.492
-
-310
-
-23
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 35 Abs. 1, lit. i.
 
@@ -2938,6 +3015,26 @@ eingefügt
 
 GS 36.1225
 
+Anhang 1
+
+16.05.2013
+
+01.01.2015
+
+Inhalt geändert
+
+GS 38.0273
+
+Anhang 1
+
+16.01.2014
+
+01.01.2015
+
+Name und Inhalt geändert
+
+GS 2014.045
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 29.492
@@ -2972,11 +3069,27 @@ In Kraft seit
 
 Bemerkungen
 
+16.01.2014
+
+2014.045
+
+01.01.2015
+
+LRV 2012-227
+
 27.06.2013
 
 2014.087
 
 01.10.2014
+
+16.05.2013
+
+38.0273
+
+01.01.2015
+
+LRV 2012/176
 
 01.11.2012
 
