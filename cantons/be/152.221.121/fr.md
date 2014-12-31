@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.121"
 title: "Verordnung über die Organisation und die Aufgaben der Gesundheits- und Fürsorgedirektion"
 lang: "fr"
-version: "2014-09-01"
-source: "https://www.lexfind.ch/tolv/127549/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/127552/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22769"
 format: "pdf"
 ---
@@ -153,7 +153,8 @@ Commission des soins préhospitaliers,
 
 l
 
-Commission pour la politique sociale et la politique de couverture du minimum vital, [Teneur du 24. 10. 2012]
+Commission pour la politique sociale, la politique de couverture du minimum vital et la politique de la famille, [Teneur du 29. 1
+2014]
 
 m Collège de santé,
 n
@@ -166,7 +167,7 @@ Commission cantonale pour l'intégration de la population étrangère, [Introdui
 
 p
 
-Conférence de la famille, [Introduite le 1. 6. 2011]
+... [Abrogée le 29. 10. 2014]
 
 q
 
@@ -211,8 +212,8 @@ les autres questions d'organisation au sein de la Direction.
 
 général ou de la secrétaire générale, des secrétaires généraux adjoints ou des secrétaires générales adjointes, des chefs ou che
 d'offices et des directeurs ou directrices des unités administratives assimilées. [Teneur du 22. 11. 2006]
-Art. 6
 
+Art. 6
 Secrétaire général ou secrétaire générale, chefs ou cheffes d'office
 
 1 Le secrétaire général ou la secrétaire générale et les chefs ou cheffes d'office veillent à l'accomplissement des tâches attribuée
@@ -492,27 +493,27 @@ du 1. 6. 2011]
 
 f
 
-les questions de toxicomanie et de promotion de la santé, à l'exception des aspects médicaux, [Anciennes lettres e à k]
+les questions de toxicomanie et de promotion de la santé, à l'exception des aspects médicaux, [Ancienne lettre e]
 
 g
 
 les mesures et structures favorisant l'insertion sociale et professionnelle (en particulier les institutions de prévention et de
 soutien à la famille, les structures d'accueil de la petite enfance, les maisons pour femmes en détresse et les mesures
-d'occupation), [Anciennes lettres e à k]
+d'occupation), [Ancienne lettre f]
 
 h
 
-l'élaboration d'une politique d'intégration cantonale ainsi que, dans ce domaine, la coordination entre les Directions et la
-collaboration avec la Confédération, d'autres cantons, des communes et des organisations privées, [Anciennes lettres e
+l'élaboration d'une politique d'intégration cantonale ainsi que l'exécution de la législation cantonale sur l'intégration, [Teneur d
+22. 10. 2014]
 
 i
 
-l'exécution de l'aide sociale cantonale, intercantonale et internationale, [Anciennes lettres e à k]
+l'exécution de l'aide sociale cantonale, intercantonale et internationale, [Ancienne lettre h]
 
 k
 
 l'aide aux victimes d'infractions, y compris le traitement des demandes ainsi que la représentation de la Direction auprès des
-autorités de justice administrative et des tribunaux aux niveaux cantonal et fédéral, [Anciennes lettres e à k]
+autorités de justice administrative et des tribunaux aux niveaux cantonal et fédéral, [Ancienne lettre i]
 
 l
 
@@ -539,7 +540,6 @@ les conseils et l'information, dans son domaine, aux organes et au personnel des
 spécialisées, notamment en matière de formation continue et de perfectionnement. [Ancienne lettre p]
 
 Art. 13
-
 Office des hôpitaux (ODH)
 1 L'Office des hôpitaux exécute les tâches incombant au canton en vertu de la législation sur les hôpitaux et de la législation sur
 
@@ -877,12 +877,12 @@ Modifications
 24.10.2001 O
 ROB 01–76; en vigueur dès le 1. 1. 2002
 3.7.2002 O
+
 ROB 02–49; en vigueur dès le 1. 8. 2002
 23.10.2002 O
 ROB 02–75; en vigueur dès le 1. 1. 2003
 3.12.2003 O
 ROB 04–01; en vigueur dès le 1. 1. 2004
-
 3.8.2005 O
 ROB 05–71; en vigueur dès le 1. 7. 2005
 26.10.2005 O
@@ -907,3 +907,7 @@ ROB 12–97 (art. 15); O sur la protection de l'enfant et de l'adulte (OPEA); en
 ROB 14–16 (art. 6); O sur le conseil transitoire des Services psychiatriques universitaires de Berne; en vigueur dès le 1. 1. 2014
 20.8.2014 O
 ROB 14–75 (art. 9); O sur la Commission cantonale d'éthique de la recherche (OCCER); en vigueur dès le 1. 9. 2014
+22.10.2014 O
+ROB 14–95 (art. 22); O sur l'intégration de la population étrangère (O sur l'intégration, OInt); en vigueur dès le 1. 1. 2015
+29.10.2014 O
+ROB 14–107 (II.); O sur l'aide sociale (OASoc); en vigueur dès le 1. 1. 2015
