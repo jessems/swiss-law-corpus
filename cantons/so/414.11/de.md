@@ -3,18 +3,19 @@ jurisdiction: "SO"
 number: "414.11"
 title: "Mittelschulgesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/80861/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/80863/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16370"
 format: "pdf"
 ---
 
 414.11
 Mittelschulgesetz
-Vom 29. Juni 2005 (Stand 1. Januar 2011)
+Vom 29. Juni 2005 (Stand 1. Januar 2015)
 
 Der Kantonsrat von Solothurn
-gestützt auf Artikel 71 Absatz 1 sowie auf Artikel 105 und Artikel 108 Ab sätze 1 und 2 der Kantonsverfassung vom 8. Juni 1986 1)
+gestützt auf Artikel 71 Absatz 1 sowie auf Artikel 105 und Artikel 108
+Absätze 1 und 2 der Kantonsverfassung vom 8. Juni 1986 1)
 nach Kenntnisnahme von Botschaft und Entwurf des Regierungsrates vom
 2. Mai 2005 (RRB Nr. 2005/1025)
 beschliesst:
@@ -30,7 +31,7 @@ Auftrag
 Die kantonalen Mittelschulen bieten gymnasiale Maturitätslehrgänge an,
 welche die Anerkennungsbestimmungen des Bundes und der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren sowie der schweizerischen Rahmenlehrpläne erfüllen.
 2
-Die kantonalen Mittelschulen führen progymnasiale Lehrgänge (Untergymnasien).
+Die kantonalen Mittelschulen führen progymnasiale Lehrgänge (Sekundarschule P) nach der Volksschulgesetzgebung.*
 3
 Der Regierungsrat kann den kantonalen Mittelschulen die Führung weiterer Bildungsgänge übertragen.
 4
@@ -42,7 +43,7 @@ Die kantonalen Mittelschulen sind allgemeinbildende Schulen auf der Sekundarstuf
 2
 Die gymnasialen Maturitätslehrgänge bereiten auf den Zugang zu Bildungsgängen der Tertiärstufe, insbesondere zu den universitären Hochschulen, vor.
 3
-Die progymnasialen Lehrgänge bereiten auf die gymnasialen Maturitätslehrgänge vor.
+…*
 4
 Zweck und Ausgestaltung weiterer Bildungsgänge gemäss § 2 Absatz 3
 richten sich nach der einschlägigen Gesetzgebung.
@@ -51,6 +52,7 @@ Rechtsform und Schulorte
 1
 Die kantonalen Mittelschulen sind öffentlich-rechtliche Anstalten ohne
 Rechtspersönlichkeit.
+
 1)
 
 BGS 111.1.
@@ -60,26 +62,31 @@ GS 100, 180
 1
 
 414.11
+2
+
 Sie werden in Solothurn und Olten geführt (Kantonsschule Solothurn und
 Kantonsschule Olten).
 3
 Das Departement kann Bestimmungen über die Zuweisung der Schüler
 und Schülerinnen an die Schulorte erlassen.
-2
-
 § 5
 Dauer der Ausbildungsgänge
 1
 Die gymnasialen Maturitätslehrgänge dauern vier Jahre.
+1bis
+Für Schüler und Schülerinnen mit einer besonderen musischen oder
+sportlichen Leistungsfähigkeit kann ein auf fünf Jahre verlängerter Maturitätslehrgang geführt werden.*
 2
 Der Regierungsrat legt die Dauer der übrigen Ausbildungsgänge fest.
 § 6
-
-Bildungspläne
-
-Die Bildungspläne richten sich nach den schweizerischen Vorgaben, insbesondere dem Rahmenlehrplan für die Maturitätsschulen der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren, sowie den Vorgaben des Departementes für Bildung und Kultur.
+Stundentafeln und Lehrplan*
 1
-
+Der Regierungsrat erlässt die Stundentafeln.*
+2
+Das Departement erlässt den kantonalen Lehrplan für die gymnasialen
+Maturitätslehrgänge.*
+3
+Die Stundentafeln und der Lehrplan richten sich nach den schweizerischen Vorgaben, insbesondere dem Rahmenlehrplan für die Maturitätsschulen der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren.*
 § 7
 Schuljahr
 1
@@ -101,26 +108,26 @@ Das Departement führt zur Steuerung und Entwicklung des Bildungswesens eine Bil
 2
 Es bestimmt die zu erhebenden Informationen und Daten in den Bereichen Schüler und Schülerinnen, Bildungsabschlüsse, Schulpersonal und Bildungsausgaben sowie die zuständige Stelle für die Datenbearbeitung.
 3
-Die öffentlichen und privaten Schulträger liefern die notwendigen Informationen und Daten, insbesondere auch jene, die der Kanton dem Bund
-im Rahmen der Bildungsstatistik weiterzuleiten hat.
+Die öffentlichen und privaten Schulträger liefern die notwendigen Informationen und Daten, insbesondere auch jene, die der Kanton dem
+Bund im Rahmen der Bildungsstatistik weiterzuleiten hat.
 4
 Der Datenschutz richtet sich nach der Informations- und Datenschutzgesetzgebung.
 
+2
+
 2. Schüler und Schülerinnen
+
+414.11
+
 § 9
 Aufnahme
 1
 Schüler und Schülerinnen können eintreten, wenn sie die Aufnahmebedingungen erfüllen und ihren Wohnsitz oder ihren ständigen Aufenthalt
 im Kanton Solothurn haben.
-
 2
-
-414.11
-Ausserkantonale Schüler und Schülerinnen können aufgenommen werden, wenn sie die Aufnahmebedingungen erfüllen. Sie haben ein Schulgeld zu bezahlen. Die Höhe des Schulgeldes richtet sich nach der Vereinbarung mit dem Herkunftskanton.
+Ausserkantonale Schüler und Schülerinnen können aufgenommen werden, wenn sie die Aufnahmebedingungen erfüllen. Sie haben ein Schulgeld zu bezahlen. Die Höhe des Schulgeldes richtet sich nach der Vereinba rung mit dem Herkunftskanton.
 3
 Das Departement legt die Bedingungen für die Aufnahme in die kanto nalen Mittelschulen fest.
-2
-
 § 10
 Promotion und Prüfungen
 1
@@ -158,19 +165,17 @@ zu informieren und in das Schulgeschehen einzubeziehen.
 2
 Schule und Eltern arbeiten im Rahmen ihrer Verantwortlichkeit zusammen.
 
+3
+
+414.11
 4. Lehrpersonen
 § 15
 Anstellung
 1
 Anstellungsverhältnis und Besoldung der Lehrpersonen richten sich, soweit dieses Gesetz nichts anderes bestimmt, nach der Gesetzgebung über
 das Staatspersonal.
-3
-
-414.11
-Das Departement legt die Voraussetzungen für die Lehrberechtigung der
-Lehrpersonen fest.
 2
-
+…*
 § 16
 
 Information, Mitwirkung und Mitverantwortung der Lehrpersonen
@@ -181,7 +186,7 @@ Schule und auf angemessene Mitwirkung.
 Die Lehrpersonen sind für die Abwicklung eines geordneten Unterrichts
 mitverantwortlich und wirken in der Schulentwicklung mit.
 3
-Der Regierungsrat bestimmt den Dienstauftrag.
+…*
 § 17
 Kündigung
 1
@@ -203,9 +208,18 @@ selbstständige Schule.
 2
 Für die Koordination wird eine Mittelschulkonferenz eingesetzt.
 3
-Das Departement bestimmt die Organisation der Mittelschulen.
+Der Regierungsrat bestimmt die Organisation der Mittelschulen.*
+§ 19bis* Maturitätskommission
+1
+Der Regierungsrat setzt eine Maturitätskommission ein und regelt deren
+Aufgaben und Befugnisse.
+
+4
 
 6. Finanzen
+
+414.11
+
 § 20
 Betriebsmittel
 1
@@ -222,14 +236,11 @@ e)
 Fonds, Schenkungen, Spenden und weitere Drittmittel.
 2
 Der Kantonsrat bewilligt die für die Anwendung dieses Gesetzes notwendigen Beiträge des Kantons.
-4
-
-414.11
-Er kann ausserordentliche Beiträge an Bauten, Veranstaltungen und Projekte gewähren.
+3
+Er kann ausserordentliche Beiträge an Bauten, Veranstaltungen und
+Projekte gewähren.
 4
 Für Voranschlag, Finanzplanung, Rechnung und Revision der Mittelschulen gilt die Gesetzgebung über die wirkungsorientierte Verwaltungsführung.
-3
-
 § 21
 Schulgeldvereinbarungen
 1
@@ -245,9 +256,12 @@ Aktivitäten zu entrichten.
 Für den Besuch des Instrumentalunterrichts werden Gebühren erhoben.
 3
 Die Schüler und Schülerinnen beziehungsweise deren Eltern haben die
-Kosten für die Lehrmittel zu tragen. Während der obligatorischen Schulzeit werden die Lehrmittel kostenlos zur Verfügung gestellt oder abgegeben.
+Kosten für die Lehrmittel zu tragen. Während der obligatorischen Schulzeit
+werden die Lehrmittel kostenlos zur Verfügung gestellt oder abgegeben.
 4
 An den Kosten für besondere Veranstaltungen wie Schullager, Spezialwochen, Exkursionen haben sich die Schüler und Schülerinnen beziehungsweise deren Eltern angemessen zu beteiligen.
+4bis
+Für den Besuch von Freifächern kann ein Beitrag erhoben werden.*
 5
 Der Regierungsrat bestimmt die Höhe der Gebühren und regelt die Einzelheiten.
 § 23
@@ -259,21 +273,14 @@ einen in die obligatorische Schulzeit fallenden Bildungsgang der kantonalen Mitt
 Der Regierungsrat bestimmt die Höhe der Gemeindebeiträge und regelt
 die Einzelheiten.
 
+5
+
+414.11
 7. Rechtspflege
 § 24* Verfahren und Weiterzug von Verfügungen
 1
 Der Erlass von Verfügungen und deren Weiterzug richten sich grundsätzlich nach dem Gesetz über den Rechtsschutz in Verwaltungssachen 1) und
 dem Gesetz über die Gerichtsorganisation2).
-
-1)
-2)
-
-BGS 124.11.
-BGS 125.12.
-
-5
-
-414.11
 § 25* Beschwerden in Leistungs- und Disziplinarsachen
 1
 Verfügungen, die Leistungen der Schüler und Schülerinnen zum Gegenstand haben wie Entscheide über Aufnahme, Promotion, Erwerb von Maturitätszeugnissen oder anderen Abschlusszeugnissen und Entlassungen sowie Verfügungen, die Disziplinarmassnahmen gegen Schüler und Schülerinnen betreffen, können innert 10 Tagen an das Departement weitergezogen werden.
@@ -283,7 +290,7 @@ Entscheide des Departements können innert 10 Tagen an das Verwaltungsgericht we
 Anstände aus dem Anstellungsvertrag
 1
 Rechtsschutz und Rechtspflege aus dem Anstellungsvertrag richten sich
-nach § 53 Abs. 1 und 3 des Staatspersonalgesetzes1) .
+nach § 53 Abs. 1 und 3 des Staatspersonalgesetzes3) .
 
 8. Weitere Bestimmungen
 § 27
@@ -309,7 +316,20 @@ Die Schulversuche sind zeitlich zu befristen.
 3
 Der Übertritt der Schüler und Schülerinnen an weiterführende Ausbildungsgänge darf durch die Versuche nicht erschwert werden.
 
+1)
+2)
+3)
+
+6
+
+BGS 124.11.
+BGS 125.12.
+BGS 126.1.
+
+414.11
+
 9. Übergangs- und Schlussbestimmungen
+
 § 29
 Aufhebung von Erlassen
 1
@@ -317,33 +337,22 @@ Alle diesem Gesetz widersprechenden Bestimmungen werden aufgehoben.
 2
 Insbesondere fallen dahin:
 a)
-Gesetz über die Kantonsschule Solothurn vom 29. August 1909 2).
-1)
-2)
-
-6
-
-BGS 126.1.
-GS 64, 484 (BGS 414.11).
-
-414.11
+Gesetz über die Kantonsschule Solothurn vom 29. August 1909 1).
 b)
+Gesetz über die Kantonsschule Olten vom 26. Mai 1963 2).
 c)
-d)
-e)
-f)
-g)
-
-Gesetz über die Kantonsschule Olten vom 26. Mai 1963 3).
 Gesetz über die Neuregelung des Bereichs Handelsschulen an den
-Kantonsschulen vom 25. Juni 19952).
+Kantonsschulen vom 25. Juni 19953).
+d)
 Vollzugsverordnung zum Gesetz über die Kantonsschule Solothurn
-vom 5. Oktober 19093).
-Ausbau der solothurnischen Mittelschulen, VB vom 2. Juli 1967 4).
+vom 5. Oktober 19094).
+e)
+Ausbau der solothurnischen Mittelschulen, VB vom 2. Juli 1967 5).
+f)
 Gesetz über die Trägerschaft des gymnasialen Unterrichts auf der
-Unterstufe vom 1. April 1990 5).
-Verordnung zum Gesetz über die Trägerschaft des gymnasialen Unterrichts auf der Unterstufe vom 30. Januar 19916).
-
+Unterstufe vom 1. April 19906).
+g)
+Verordnung zum Gesetz über die Trägerschaft des gymnasialen Unterrichts auf der Unterstufe vom 30. Januar 19917).
 § 30
 Änderung von Erlassen
 1
@@ -357,13 +366,15 @@ Die Referendumsfrist ist am 21. Oktober 2005 unbenutzt abgelaufen.
 Inkrafttreten am 1. Januar 2007.
 Publiziert im Amtsblatt vom 9. Dezember 2005.
 
-3)
+1)
 2)
 3)
 4)
 5)
 6)
+7)
 
+GS 64, 484 (BGS 414.11).
 GS 82, 405 (BGS 414.115).
 GS 93, 588 (BGS 414.115.1).
 GS 64, 575 (BGS 414.112).
@@ -374,56 +385,184 @@ GS 92, 19 (BGS 414.117.2).
 7
 
 414.11
-Änderungstabelle - Nach Beschluss
+* Änderungstabelle - Nach Beschluss
 Beschluss
 29.10.2008
 29.10.2008
 03.11.2010
+10.12.2014
+10.12.2014
+10.12.2014
+10.12.2014
+
+Inkrafttreten
+01.01.2009
+01.01.2009
+01.01.2011
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+
+Element
+§ 24
+§ 25
+§ 8bis
+§ 2 Abs. 2
+§ 3 Abs. 3
+§ 5 Abs. 1bis
+§6
+
+10.12.2014
+10.12.2014
+10.12.2014
+10.12.2014
+10.12.2014
+10.12.2014
+10.12.2014
+10.12.2014
+
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+
+§ 6 Abs. 1
+§ 6 Abs. 2
+§ 6 Abs. 3
+§ 15 Abs. 2
+§ 16 Abs. 3
+§ 19 Abs. 3
+§ 19bis
+§ 22 Abs. 4bis
 
 8
 
-Inkrafttreten
-01.01.2009
-01.01.2009
-01.01.2011
-
-Element
-§ 24
-§ 25
-§ 8bis
-
 Änderung
 totalrevidiert
 totalrevidiert
 eingefügt
+geändert
+aufgehoben
+eingefügt
+Sachüberschrift
+geändert
+geändert
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+eingefügt
 
 GS Fundstelle
 GS 105
+GS 2014, 71
+GS 2014, 71
+GS 2014, 71
+GS 2014, 71
+GS 2014, 71
+GS 2014, 71
+GS 2014, 71
+GS 2014, 71
+GS 2014, 71
+GS 2014, 71
+GS 2014, 71
+GS 2014, 71
 
 414.11
-Änderungstabelle - Nach Artikel
+* Änderungstabelle - Nach Artikel
 Element
+§ 2 Abs. 2
+§ 3 Abs. 3
+§ 5 Abs. 1bis
+§6
+
+Beschluss
+10.12.2014
+10.12.2014
+10.12.2014
+10.12.2014
+
+Inkrafttreten
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+
+§ 6 Abs. 1
+§ 6 Abs. 2
+§ 6 Abs. 3
 § 8bis
+§ 15 Abs. 2
+§ 16 Abs. 3
+§ 19 Abs. 3
+§ 19bis
+§ 22 Abs. 4bis
 § 24
 § 25
 
-Beschluss
+10.12.2014
+10.12.2014
+10.12.2014
 03.11.2010
+10.12.2014
+10.12.2014
+10.12.2014
+10.12.2014
+10.12.2014
 29.10.2008
 29.10.2008
 
-Inkrafttreten
+01.01.2015
+01.01.2015
+01.01.2015
 01.01.2011
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
 01.01.2009
 01.01.2009
 
 Änderung
+geändert
+aufgehoben
+eingefügt
+Sachüberschrift
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+geändert
+eingefügt
 eingefügt
 totalrevidiert
 totalrevidiert
 
 GS Fundstelle
+GS 2014, 71
+GS 2014, 71
+GS 2014, 71
+GS 2014, 71
+GS 2014, 71
+GS 2014, 71
+GS 2014, 71
 GS 105
+GS 2014, 71
+GS 2014, 71
+GS 2014, 71
+GS 2014, 71
+GS 2014, 71
 -
 
 9
