@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "800.10"
 title: "Gesetz über die Krankenanstalten und -institutionen"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/93923/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/93927/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18660"
 format: "pdf"
 ---
@@ -14,48 +14,107 @@ format: "pdf"
 
 Gesetz
 über die Krankenanstalten und -institutionen
-vom 12. Oktober 2006
+(GKAI)
+vom 13. März 2014
 Der Grosse Rat des Kantons Wallis
 eingesehen die Artikel 19, 31 und 42 der Kantonsverfassung;
 eingesehen das Bundesgesetz über die Krankenversicherung vom 18. März
-1994 (KVG);
+1994 (KVG), insbesondere die Änderung vom 21. Dezember 2007 über die
+Spitalfinanzierung;
 auf Antrag des Staatsrates,
-verordnet:
+verordnet: 1
 
-Erster Titel:
+1. Kapitel:
+
+Allgemeine Bestimmungen
+
+1. Abschnitt:
 
 Allgemeines
 
 Art. 1
-Gegenstand und Definition
-Im Sinne des vorliegenden Gesetzes ist unter Krankenanstalt oder -institution
-jede öffentliche oder private Krankenanstalt oder -institution zu verstehen,
-deren Zweck die Förderung, Verbesserung, Erhaltung oder Wiederherstellung
-der Gesundheit ist. Ihre Leistungen werden namentlich in den Bereichen der
-Prävention, der Diagnose, der Unterstützung und der Heilbehandlung und
-Palliativpflege, der Behandlung, der Rehabilitierung sowie des Transports, der
-Unterbringung und der Betreuung der Patienten erbracht.
+Zweck
+Das vorliegende Gesetz bezweckt die Abdeckung des Versorgungsbedarfs
+durch die Krankenanstalten und -institutionen.
 Art. 2
-Grundsatz der Gleichheit
-Jede im vorliegenden Gesetz benutzte Bezeichnung einer Person, eines
-Statuts, einer Funktion oder eines Berufes wird für Frau und Mann im
-gleichen Sinne verwendet.
+Gegenstand
+1
+Das vorliegende Gesetz regelt:
+a) die allgemeinen Bestimmungen über die Planung und Finanzierung der
+Krankenanstalten und -institutionen;
+b) die besonderen Bestimmungen über die Planung und Finanzierung der
+Spitäler.
+2
+Vorbehalten bleiben:
+a) die besonderen Bestimmungen über die Anstalten und Institutionen der
+Langzeitpflege;
+b) das Gesundheitsgesetz vom 14. Februar 2008, insbesondere dessen dritter
+Titel
+(Beziehungen
+zwischen
+den
+Patienten
+und
+den
+Gesundheitsfachpersonen sowie den Krankenanstalten und -institutionen)
+und dessen fünfter Titel (Aufsicht über die Krankenanstalten und
+-institutionen).
+Art. 3
+Definitionen
+Im vorliegenden Gesetz versteht man unter:
+a) Krankenanstalten und -institutionen: erwähnt in Artikel 25a und 39 KVG
+und Artikel 85 Absatz 1 Buchstaben a, c, d und f des Gesundheitsgesetzes
+vom 14. Februar 2008, das heisst: Spitäler, Rehabilitationseinrichtungen,
+Geburtshäuser, Pflegeheime, Tages- und Nachtstrukturen sowie an Spitäler
+angegliederte medizinisch-technische Institute;
+1
 
-Zweiter Titel:
-Kapitel I:
+Im vorliegenden Gesetz gilt jede Bezeichnung der Person, des Status oder der Funktion in gleicher Weise für Mann
+und Frau.
 
-Gesundheitsplanung, Spitalpolitik und
-Subventionierung
+800.10
+-2b) andere Anstalten und Institutionen: namentlich die regionalen
+Gesundheitsnetze sowie besondere Einrichtungen und Institutionen, deren
+Schaffung oder Betrieb von der Bundesgesetzgebung, insbesondere den
+Bestimmungen des Zivilgesetzbuches über die fürsorgerische
+Unterbringung und des Jugendstrafrechts, vorgeschrieben werden.
+c) finanzielle Beteiligung: die finanziellen Verpflichtungen, die sich aus dem
+KVG ergeben;
+d) Subventionierung: die finanziellen Verpflichtungen, die auf einer
+kantonalen Gesetzesgrundlage beruhen;
+e) Listenspital: ein Spital, das gemäss Artikel 41 Absatz 1bis KVG auf der
+Spitalliste des Wohnkantons des Versicherten oder jener des
+Standortkantons aufgeführt ist;
+f) Vertragsspital: ein Spital, das nicht auf einer Liste steht, das aber gemäss
+Artikel 49a Absatz 4 KVG Verträge über die Vergütung von Leistungen
+aus der obligatorischen Krankenpflegeversicherung abschliessen kann;
+g) Walliser Versicherte: Personen mit Wohnsitz im Kanton gemäss Artikel
+23ff. des Schweizerischen Zivilgesetzbuches.
+Art. 4
+Zweisprachigkeit
+Patienten in den Spitälern, denen die Planung zentralisierte Aufgaben
+zuordnet, wird eine Betreuung in Deutsch und Französisch gewährleistet.
+Art. 5
+Zuständige Behörden
+1
+Der Staatsrat bestimmt über die Planung periodisch seine Gesundheitspolitik.
+Die Planung der Spitäler und der anderen Krankenanstalten und -institutionen
+wird gemeinsam mit den betroffenen Partnern erarbeitet und in die kantonale
+Gesundheitsplanung integriert.
+2
+Der Staatsrat übt die Aufsicht über die Krankenanstalten und -institutionen
+aus.
+3
+Der Grosse Rat übt die Oberaufsicht über die Krankenanstalten und
+-institutionen aus.
+
+2. Abschnitt:
 
 Gesundheitsplanung
 
-Art. 3
+Art. 6
 Gesundheitsplanung
 1
-Der Staatsrat bestimmt periodisch, mittels der Planung, seine
-Gesundheitspolitik. Er unterbreitet darüber jährlich einen schriftlichen Bericht
-zu Handen des Grossen Rates.
-2
 Die
 Gesundheitsplanung
 wird
@@ -67,705 +126,904 @@ a) die Evaluation der Gesundheitsbedürfnisse;
 b) die Bestimmung der Ziele der Gesundheitspolitik;
 c) die Gesundheitsförderung und die Verhütung von Krankheiten und
 Unfällen;
-d) die Abgrenzung der Gesundheitsregionen;
+d) die Liste der Krankenanstalten und -institutionen im Sinne des KVG, unter
+angemessener Berücksichtigung der öffentlichen und privaten
+Institutionen und Anstalten;
+e) die anerkannten Leistungen zur Deckung des Bedarfs in der somatischen
+Akutpflege; vorbehalten bleibt die Entschädigung durch den Kanton im
+Sinne von Artikel 13 des vorliegenden Gesetzes;
 
 800.10
--2e) die Abgrenzung der drei Spitalzonen Oberwallis, Mittelwallis und
-Chablais mit mindestens einem Akutspital pro Zone. Die
-Spitzenmedizin-Disziplinen werden dem Spital Sitten zugewiesen;
-f) aufgehoben 1
-g) aufgehoben 1
-h) die Koordination der Tätigkeit der verschiedenen Partner des
+-3f) die Gesamtanzahl Betten für jeden Leistungserbringer in der
+Rehabilitation und Psychiatrie sowie für jedes Pflegeheim;
+g) die Koordination der Tätigkeit der verschiedenen Partner des
 Gesundheitswesens im Rahmen einer Gesamtkonzeption des
-Gesundheitssystems, welche die Spitäler, die Alters- und Pflegeheime, die
-Sozialmedizinischen Zentren, die anderen Krankenanstalten und
--institutionen, die Notfalldienste vor dem Spitaleintritt und die Partner des
+Gesundheitssystems, welche die Spitäler, die Pflegeheime, die
+sozialmedizinischen Zentren, die anderen Krankenanstalten und
+-institutionen, die prähospitalen Notfalldienste und die Partner des
 ambulanten Bereichs umfasst;
-i) die Evaluation der Qualität und der Effizienz der erbrachten Leistungen in
-Bezug auf die Gesundheitsbedürfnisse und die Ziele der
-Gesundheitspolitik.
-3
-Die Erstellung, die Auswertung und die Veröffentlichung der Statistiken, die
-für den Vollzug dieses Gesetzes erforderlich sind, werden durch das
-Departement in Zusammenarbeit mit den betroffenen Partnern geregelt.
-4
-Die für die Bestimmung der Gesundheitsplanung erforderlichen Mittel
-werden alljährlich vom Staatsrat im Voranschlag festgelegt.
-Art. 4 1
-Aufgehoben
-Art. 5
-
-Anerkennung des gemeinnützigen Charakters / Entzug der
-Anerkennung
-1
-Der Staatsrat kann die Krankenanstalten und -institutionen als gemeinnützig
-anerkennen, die namentlich die kantonale Gesundheitsplanung beachten und
-nicht gewinnorientiert sind.
+h) die Evaluation der Pflegequalität, der Patientensicherheit und der Effizienz
+der erbrachten Leistungen in Bezug auf die Gesundheitsbedürfnisse der
+Bevölkerung und die Ziele der Gesundheitspolitik.
 2
-Falls die Gemeinnützigkeit einer subventionierten Krankenanstalt oder
--institution nicht mehr anerkannt wird, kann der Staatsrat die Subvention mit
-Zins ab Beginn des Rückerstattungsanspruchs zurückfordern.
+Bei der Ausarbeitung der Planung ist der Staatsrat darauf bedacht, den
+Bedarf zu decken, mit Vorrang für eine qualitativ hochstehende Versorgung.
+Sofern dies mit der Kostenentwicklung zu vereinbaren ist, sorgt er dafür, dass
+die Gesundheitstätigkeiten und die Mittel unter Berücksichtigung der sozialen
+und wirtschaftlichen Auswirkungen der Gesundheitspolitik gerecht über das
+gesamte Kantonsgebiet verteilt werden.
 3
-Die Höhe der Rückerstattung berechnet sich nach dem Verhältnis der
-Zeitdauer, während welcher die Krankenanstalt oder -institution ihre Tätigkeit
-gemäss den Subventionsbedingungen ausgeübt hat und der ursprünglich
-geplanten Dauer dieser Tätigkeit.
+Das für das Gesundheitswesen zuständige Departement (nachstehend: das
+Departement) regelt in Zusammenarbeit mit den betroffenen Partnern die
+Erstellung, die Auswertung und die Veröffentlichung der Statistiken, die für
+den Vollzug des vorliegenden Gesetzes erforderlich sind. Die
+Krankenanstalten und -institutionen stellen die Daten kostenlos zur
+Verfügung.
 4
-Der Staatsrat präzisiert auf dem Verordnungsweg die Bedingungen der
-Gewährung und der Aberkennung des gemeinnützigen Charakters.
-Art. 6
-Planungskommission
+Die für die Festlegung der Gesundheitsplanung erforderlichen Mittel werden
+vom Staatsrat jährlich im Voranschlag vorgesehen.
+5
+Die stationäre Grund- und Akutversorgung sowie die stationäre
+Rehabilitation werden zwingend in jeder der drei Regionen - Oberwallis,
+Mittelwallis und Chablais - angeboten. Die psychiatrische Versorgung wird in
+den beiden Sprachregionen angeboten.
+6
+Die hochspezialisierten Leistungen des Spital Wallis werden im Spital Sitten
+zentralisiert. Insofern trägt das Spital Sitten die Bezeichnung Kantonsspital.
+Art. 7
+Spitalliste und Leistungsaufträge
 1
-Der Staatsrat ernennt eine Kommission für Gesundheitsplanung. Diese
-Kommission berät den Staatsrat in Fragen der kantonalen
-Gesundheitsplanung. Sie erarbeitet diesbezüglich alle zweckmässigen
-Vorschläge.
+Der Staatsrat trägt die innerkantonalen und ausserkantonalen Spitäler, die
+unter Vorbehalt von Absatz 2 des vorliegenden Artikels zur Sicherung der
+Deckung des Pflegebedarfs notwendig sind, in die in Artikel 6 Absatz 1
+Buchstabe d vorgesehene Liste ein. Im Sinne von Artikel 39 Absatz 1
+Buchstabe e KVG erteilt der Staatsrat jedem auf der Liste stehenden Spital
+einen Leistungsauftrag. Vorbehalten bleibt Artikel 41a KVG hinsichtlich der
+Aufnahmepflicht.
 2
-Der Staatsrat umschreibt die Aufgaben der Planungskommission und regelt
-die Modalitäten der Kommissionstätigkeit.
+Die Liste und die Aufträge müssen ein im Verhältnis zu den
+Spitalbedürfnissen der Walliser Bevölkerung ausreichendes Leistungsangebot
+sicherstellen, unter Abzug der Bedürfnisse, die durch das Angebot der
+Vertragsspitäler oder der ausserkantonalen Spitäler im Anschluss an die
+Ausübung der Wahlfreiheit im Sinne des KVG gedeckt sind.
+3
+Die Auswahl der auf der Liste stehenden Spitäler und die Erteilung von
+Leistungsaufträgen für die verschiedenen medizinischen Disziplinen halten
 
 800.10
--3Die Planungskommission wird durch den Chef der Dienststelle für
-Gesundheitswesen präsidiert. Sie umfasst elf bis fünfzehn Mitglieder, darunter
-drei aus den drei Spitalzonen stammende Vertreter der Gemeinden, und
-wenigstens je einen Vertreter des GNW, der Alters- und Pflegeheime, der
-Sozialmedizinischen Zentren, der Versicherer, der Ärzteschaft, des
-Pflegepersonals
+-4sich an die Planungskriterien, die im KVG und in dessen
+Ausführungsbestimmungen vorgesehen sind. Diese Kriterien umfassen
+insbesondere die Mindestfallzahl, die erforderlich ist, um die Qualität der
+Leistungen und deren wirtschaftlichen Charakter zu garantieren, sowie den
+Zugang der Patienten zu den Behandlungen.
+Art. 8
+
+Bedingungen für die Aufnahme in die kantonale Spitalliste und für
+die Erteilung von Leistungsaufträgen an die im Wallis gelegenen
+Anstalten
+1
+Die im Wallis gelegenen Spitäler, die auf der Liste des Kantons Wallis
+stehen und über einen Leistungsauftrag verfügen, müssen die folgenden
+Bedingungen erfüllen:
+a) Einhaltung der Ausführungsmodalitäten der Planung, die vom
+Departement im Auftrag des Staatsrates auf dem Verordnungsweg
+festgelegt werden;
+b) Koordination mit den anderen Leistungserbringern, damit für alle
+Patienten der Zugang zu angemessener und qualitativ hochwertiger
+Versorgung gewährleistet ist;
+c) Einreichung der Budgets und der Rechnungsabschlüsse, die sich aus den
+Tätigkeiten gemäss den Leistungsaufträgen ergeben, beim Departement
+zur Überprüfung der Wirtschaftlichkeit unter dem Blickwinkel der
+Planung und der finanziellen Beteiligung des Kantons;
+d) Erstellung von Statistiken und sonstigen Messinstrumenten, die für die
+Anwendung des vorliegenden Gesetzes erforderlich sind, gemäss den vom
+Departement in Zusammenarbeit mit den betroffenen Anstalten
+festgelegten Modalitäten;
+e) Beteiligung an der Ausbildung des Personals und Einhaltung der
+Weisungen des Departements über die Modalitäten der Organisation der
+Ausbildung sowie Rechtfertigung der damit verbundenen Ausgaben;
+f) Einreichung der Investitionsbudgets beim Staatsrat zur Überprüfung der
+Wirtschaftlichkeit, der Einhaltung der Leistungsaufträge sowie der
+Einhaltung der Grundsätze der Verbuchung von Investitionen und der
+Verwendung des Anteils der entsprechenden Vergütung, die vom Staatsrat
+auf dem Verordnungsweg festgelegt werden;
+g) die Betriebs- und Investitionsausgaben, die nicht dem Grundsatz der
+Wirtschaftlichkeit entsprechen und/oder den Leistungsauftrag nicht
+einhalten, werden bei der Berechnung der mit dem Leistungsauftrag
+verbundenen Kosten nicht berücksichtigt;
+h) Anerkennung der Anstalt durch das Schweizerische Institut für ärztliche
+Weiter- und Fortbildung (SIWF) als Weiterbildungsstätte für Ärzte.
+2
+Die Kriterien für die Erstellung und die Aufhebung der Spitalliste werden in
+einer Verordnung des Staatsrates präzisiert.
+Art. 9
+Leistungsaufträge
+1
+Der Staatsrat erteilt jeder Anstalt, die auf der Spitalliste steht, einen
+Leistungsauftrag im Sinne von Artikel 39 Absatz 1 Buchstabe e KVG.
+2
+Im Leistungsauftrag wird der Leistungsumfang festgelegt, den jede Anstalt
+zulasten der obligatorischen Krankenpflegeversicherung erbringen kann. Er ist
+
+800.10
+-5integraler Bestandteil der Spitalliste. Der Leistungsumfang kann namentlich
+über Leistungsgruppen oder einen Negativkatalog von ausgeschlossenen
+Leistungen festgelegt werden.
+3
+Der Leistungsauftrag kann namentlich enthalten:
+a) die Pflicht, über eine Notfallstation zu verfügen;
+b) die Pflicht, einen bestimmten Leistungsumfang zur Sicherstellung der
+Versorgung zu gewährleisten;
+c) besondere Anforderungen in Sachen Infrastruktur, Personalbestand und
+unterstützende Dienste für die Erbringung bestimmter Leistungen;
+d) die regionale Aufteilung des Angebots für die Anstalten mit mehreren
+Standorten, damit der Zugang der Patienten zur Behandlung innert
+nützlicher Frist gewährleistet ist;
+e) die Pflicht, sich an Gesundheitsförderungs- und Präventionsmassnahmen
+zu beteiligen.
+4
+Der Leistungsauftrag wird von einem Leistungsvertrag begleitet, in dem die
+Ausführungsbestimmungen des Auftrags festgelegt sind, namentlich Menge,
+Preis und Qualität im Sinne von Artikel 10 des vorliegenden Gesetzes sowie
+eine angemessene Frist für die Kündigung des Leistungsauftrags. Die
+Leistungsverträge sind nicht integraler Bestandteil der kantonalen Spitalliste.
+5
+Der Staatsrat kann weiteren Anstalten und Institutionen Leistungsaufträge
+erteilen, namentlich im Bereich der Langzeitpflege gemäss der
+entsprechenden Gesetzgebung.
+Art. 10
+Leistungsverträge
+1
+Das Departement schliesst mit den Spitälern, die auf der in den Artikeln 6
+Absatz 1 Buchstabe d und 7 genannten Liste stehen, regelmässig
+Leistungsverträge ab.
+2
+Die Leistungsverträge legen die Ausführungsbestimmungen der
+Leistungsaufträge fest. Sie beinhalten namentlich:
+a) die von den Spitälern erwarteten Ergebnisse, die Modalitäten der
+Evaluation, der Auswertung und der Kontrolle;
+b) die finanzielle Beteiligung des Staates, die Berechnungsgrundlagen und
+Auszahlungsmodalitäten;
+c) die den Spitälern gestellten Auflagen und Bedingungen sowie die Folgen
+im Falle der Nichteinhaltung ihrer Verpflichtungen, namentlich
+hinsichtlich der finanziellen Beteiligung des Kantons.
+Art. 11
+Kommission für Gesundheitsplanung
+1
+Der Staatsrat ernennt eine Kommission für Gesundheitsplanung. Er achtet
+auf eine ausgeglichene Vertretung der Regionen des Kantons. Diese
+Kommission ist ein vorberatendes Organ für den Staatsrat im Bereich der
+kantonalen Gesundheitsplanung. Sie muss namentlich für die in Absatz 2
+genannten Bereiche konsultiert werden. Sie erarbeitet diesbezüglich alle
+zweckmässigen Vorschläge.
+2
+Zum Aufgabenbereich der Kommission für Gesundheitsplanung gehört die
+Erarbeitung der Gesundheitsplanung und der Leistungsaufträge. Die
+Kommission nimmt zu diesem Zweck die in Artikel 10 vorgesehenen
+Evaluationen zur Kenntnis.
+
+800.10
+-6Sie kann Unterkommissionen bilden.
+4
+Die Kommission trifft sich periodisch auf Einladung des Präsidenten. Drei
+Mitglieder der Kommission können den Präsidenten auffordern, die
+Kommission einzuberufen, um eine besondere Frage zu diskutieren. Das
+Sekretariat wird von der Dienststelle für Gesundheitswesen sichergestellt.
+5
+Sie erstellt einen schriftlichen Tätigkeitsbericht zuhanden des Staatsrates und
+veröffentlicht diesen.
+6
+Die Kommission für Gesundheitsplanung umfasst:
+a) den Chef der Dienststelle für Gesundheitswesen, der die Kommission
+präsidiert;
+b) den Kantonsarzt;
+c) drei Vertreter der Walliser Gemeinden, auf Vorschlag des Verbands
+Walliser Gemeinden;
+d) drei Vertreter des Spital Wallis, davon ein Vertreter jedes Spitalzentrums
+und mindestens ein Arzt, auf Vorschlag des Spital Wallis;
+e) einen Vertreter der privaten Spitäler, auf Vorschlag der im Wallis
+gelegenen Privatkliniken;
+f) einen Arzt aus dem Oberwallis und einen aus dem französischsprachigen
+Wallis, auf Vorschlag des Walliser Ärzteverbandes beziehungsweise
+seiner Oberwalliser und Unterwalliser Gruppierung;
+g) einen Vertreter der Pflegeheime, auf Vorschlag der Vereinigung der
+Walliser Alters- und Pflegeheime (VWAP);
+h) einen Vertreter der sozialmedizinischen Zentren, auf Vorschlag der
+Walliser Vereinigung der sozialmedizinischen Zentren;
+i) zwei Vertreter der Pflegefachpersonen, auf Vorschlag der Sektion Wallis
+des
+Schweizer
+Berufsverbands
 der
-Krankenanstalten
-sowie
-der
-übrigen
-Gesundheitsfachpersonen, die durch ihre Berufs- oder Dachverbände
-vorgeschlagen werden.
+Pflegefachfrauen
+und
+Pflegefachmänner;
+j) einen Patientenvertreter aus dem Oberwallis und einen Patientenvertreter
+aus dem französischsprachigen Wallis, auf Vorschlag der betroffenen
+Kreise;
+k) einen Vertreter der Kantonalen Walliser Rettungsorganisation (KWRO),
+auf Vorschlag der KWRO;
+l) einen Vertreter der Krankenversicherer, auf Vorschlag der Versicherer mit
+einer Bewilligung zur Durchführung der sozialen Krankenversicherung im
+Wallis.
+7
+Der Staatsrat legt die Aufgabengebiete der Kommission für
+Gesundheitsplanung in einer Verordnung fest und regelt die Modalitäten ihrer
+Tätigkeit.
 3
 
-Kapitel II:
+3. Abschnitt:
 
-Subventionierungsbedingungen und -modalitäten
+KVG-Finanzierung
 
-Art. 7
-Allgemeine Bedingungen
-Die Subventionierung der Krankenanstalten und -institutionen unterliegt
-folgenden allgemeinen Bedingungen:
-a) Anerkennung ihrer Gemeinnützigkeit durch den Staatsrat;
-b) Einhaltung
-der
-Planungs-,
-Subventionierungsund
-Finanzierungsmodali-täten, welche vom Staatsrat oder vom Departement
-festgelegt werden;
-c) Einhaltung der Entscheide und Richtlinien des Staatrates und des
-Departements im Bereich der Tarife und Konventionen;
-d) Anwendung eines vom Departement genehmigten einheitlichen
-finanziellen und analytischen Kontenplanes für jeden Anstalts- und
-Institutionstyp;
-e) Genehmigung der Voranschläge und Rechnungen durch das Departement
-unter dem Gesichtspunkt der Subventionierung;
-f) Erstellung der für die Anwendung dieses Gesetzes erforderlichen
-Statistiken und anderen Instrumente nach den vom Departement
-festgelegten Modalitäten;
-g) Mitwirkung an Studien- und Forschungsprojekten im Bereich des
-Gesundheitswesens und der Prävention nach den vom Departement
-festgelegten Modalitäten;
-h) Beachtung der Gesamtarbeitsverträge und subsidiär der vom Departement
-vorgeschriebenen Normen bezüglich der Sozial- und Lohnbedingungen für
-das Personal im Rahmen der zur Verfügung stehenden finanziellen Mittel;
-i) Mitwirkung bei der Ausbildung des Personals der Krankenanstalten und
--institutionen.
-Art. 8
-Gegenstand der Subventionen
+Art. 12
+Spitalleistungen gemäss KVG
 1
-Die Subventionierung der Investitionsausgaben umfasst die finanzielle
-Beteiligung der öffentlichen Hand an den Kosten für den Bau, die Einrichtung
-und den Umbau der als gemeinnützig anerkannten Krankenanstalten und
--institutionen.
+Der Kanton beteiligt sich an der Finanzierung der stationären
+KVG-Leistungen für Walliser Versicherte, die von den Listenspitälern gemäss
+den einschlägigen Bestimmungen des Bundes erbracht werden.
 2
-Die Subventionierung der Betriebsausgaben umfasst die finanzielle
-Beteiligung der öffentlichen Hand an den Betriebsausgaben der als
-gemeinnützig anerkannten Krankenanstalten und institutionen.
-Art. 9
+Nach Anhörung der betroffenen Leistungserbringer und Versicherer kann der
+Staat für die Finanzierung gewisser Leistungen ein Globalbudget im Sinne
+von Artikel 51 KVG festlegen.
+
+800.10
+-7Die stationären KVG-Leistungen bilden Gegenstand von Tarifen, welche die
+Vergütung der Betriebskosten einschliesslich der Investitionsausgaben
+umfassen. Die KVG-Tarife unterliegen der Genehmigung durch den Staatsrat.
+4
+Der Staatsrat legt mindestens neun Monate vor dem Beginn des
+Kalenderjahres den kantonalen Anteil der Vergütung der stationären
+KVG-Leistungen für die Walliser Versicherten fest.
+5
+Im Falle eines ausserkantonalen Aufenthalts in einem Spital, das auf der
+Walliser Liste steht, sowie im Falle eines ausserkantonalen Spitalaufenthalts
+aus medizinischen Gründen im Sinne des KVG übernimmt der Kanton seinen
+Anteil gemäss dem vereinbarten Tarif des betreffenden Spitals.
+6
+Im Falle eines ausserkantonalen Spitalaufenthalts eines Walliser
+Versicherten in einem Spital, das auf der KVG-Liste seines Standortkantons
+steht, übernimmt der Kanton seinen Anteil gemäss dem Tarif zulasten des
+anderen Kantons, jedoch höchstens bis zum Anteil, den er für einen
+Aufenthalt in einem Spital, das auf der Walliser Liste steht, übernehmen
+würde.
+7
+Der Kanton Wallis beteiligt sich nicht an der Finanzierung des
+Spitalaufenthalts eines Walliser Versicherten, der ohne medizinische Gründe
+im Sinne des KVG die Dienste einer Krankenanstalt oder -institution
+beansprucht, die weder auf der Spitalliste des Wallis noch auf der Liste ihres
+Standortkantons steht.
+8
+Der Staatsrat legt die Ausführungsbestimmungen zum vorliegenden Artikel
+in einer Verordnung fest, insbesondere hinsichtlich der Instanzen, die befugt
+sind, über die Beteiligung des Kantons an ausserkantonalen Spitalaufenthalten
+aus medizinischen Gründen zu entscheiden.
+3
+
+Art. 13
+Gesamtumfang der Vergütungen des Kantons
+1
+Die gesamte finanzielle Beteiligung des Kantons wird jährlich auf der
+Grundlage der Spitalplanung, der tatsächlichen Tätigkeit (Anzahl Fälle und
+Casemix-Index) der vorangehenden Jahre, der freien Spitalwahl, der
+Wirtschaftlichkeit und Nützlichkeit der Leistungen, der Entwicklung der
+Tarifstruktur und der anerkannten Tarife budgetiert.
+2
+Falls das auf der Grundlage der tatsächlichen Tätigkeit des laufenden Jahres
+berechnete Gesamtvolumen der Vergütungen über der budgetierten
+finanziellen Beteiligung des Kantons liegt, beschränkt der Kanton seine
+Beteiligung auf dem Betrag, der das Budget übersteigt, auf 30 Prozent
+(variabler Teil).
+3
+Die Aufteilung der finanziellen Beteiligung des Kantons zwischen den
+verschiedenen Leistungserbringern ist proportional zur tatsächlichen Tätigkeit
+jedes Leistungserbringers, einschliesslich der variablen finanziellen
+Beteiligung im Sinne von Absatz 2.
+4
+Der Kanton kann bei unvorhergesehenen Ereignissen wie beispielsweise
+einer Pandemie, einer über die kantonale Planung hinausgehenden
+demographischen Zunahme oder einem Rückgang der ausserkantonalen
+Hospitalisierungen ausnahmsweise auf die Beschränkung der über das Budget
+hinausgehenden finanziellen Beteiligung verzichten.
+
+800.10
+5
+
+Der Staatsrat erlässt
+Verordnungsweg.
+
+4. Abschnitt:
+
+die
+
+-8Ausführungsbestimmungen
+
+auf
+
+dem
+
+Subventionierung der Krankenanstalten und
+-institutionen durch den Kanton
+
+Art. 14
+Allgemeine Subventionsbedingungen
+Die Subventionierung der Krankenanstalten und -institutionen oder der
+Tätigkeitsbereiche von nicht gewinnorientierten Anstalten und Institutionen
+unterliegt folgenden allgemeinen Bedingungen:
+a) Anerkennung ihres unverzichtbaren Charakters zur Deckung der
+Gesundheitsbedürfnisse
+der
+Walliser
+Bevölkerung
+gemäss
+Gesundheitsplanung;
+b) Aufnahme jedes Patienten zur Behandlung und Pflege, der mit ihrer
+Ausrüstung und gemäss ihres Auftrags gepflegt werden kann;
+c) Beachtung der Bestimmungen des vorliegenden Gesetzes, der spezifischen
+Gesetzgebung über die Langzeitpflege und des Gesundheitsgesetzes;
+d) Einhaltung der vom Staatsrat oder vom Departement festgelegten
+Planungs- und Subventionierungsmodalitäten;
+e) Einhaltung der Entscheide und Weisungen des Staatsrates und des
+Departements in Sachen Tarife, Vereinbarungen und Leistungsverträge;
+f) Anwendung eines vom Departement genehmigten einheitlichen
+finanziellen und analytischen Kontenplans;
+g) Unterbreitung der Voranschläge und Rechnungen zuhanden des
+Departements zur Genehmigung unter dem Gesichtspunkt der
+Subventionierung;
+h) Erstellung der für die Anwendung des vorliegenden Gesetzes
+erforderlichen Statistiken und anderen Instrumente gemäss den vom
+Departement festgelegten Modalitäten;
+i) Mitwirkung an Studien- und Forschungsprojekten im Bereich des
+Gesundheitswesens und der Prävention gemäss den vom Departement
+festgelegten Modalitäten;
+j) Einhaltung der von den als gemeinnützig anerkannten Dachorganisationen
+herausgegebenen Personalstatuten oder Gesamtarbeitsverträge und
+subsidiär der vom Departement vorgeschriebenen Normen bezüglich der
+Sozial- und Lohnbedingungen für das Personal im Rahmen der zur
+Verfügung stehenden finanziellen Mittel;
+k) Mitwirkung bei der Ausbildung des Personals der Krankenanstalten und
+-institutionen gemäss den vom Departement festgelegten Modalitäten;
+l) Einhaltung der Staatsratsentscheide bezüglich der elektronischen
+Verarbeitung der Patientendossiers und der Datenübermittlung.
+Art. 15
+Rückzug der kantonalen Subventionierung
+1
+Falls eine Krankenanstalt oder -institution die Bedingungen für die kantonale
+Subventionierung nicht mehr erfüllt, kann der Staatsrat die kantonale
+Subvention einschliesslich Zinsen ab Beginn des Rückerstattungsanspruchs
+zurückfordern.
+2
+Die Höhe der Rückerstattung berechnet sich nach dem Verhältnis der Dauer,
+während welcher die Krankenanstalt oder -institution ihre Tätigkeit gemäss
+
+800.10
+-9den Subventionsbedingungen ausgeübt hat und der ursprünglich geplanten
+Dauer dieser Tätigkeit.
+3
+Der Staatsrat präzisiert in einer Verordnung die Bedingungen und
+Modalitäten dieser Rückerstattung von Subventionen.
+Art. 16
 Berücksichtigte und nicht berücksichtigte Ausgaben
 1
-Die Subventionierung im Sinne dieses Gesetzes bezieht sich ausschliesslich
-auf die berücksichtigten Ausgaben, nämlich:
-
-800.10
--4a) die Ausgaben, die im Zusammenhang mit der vom Staatsrat
-verabschiedeten Gesundheitsplanung anfallen;
-b) die in den Investitions- und Betriebsvoranschlägen der subventionierten
-Krankenanstalten und -institutionen vorgesehenen Ausgaben, die
-alljährlich vom Departement bewilligt werden.
+Die Subventionierung der Krankenanstalten und -institutionen im Sinne des
+vorliegenden Gesetzes umfasst einzig die berücksichtigten Ausgaben,
+nämlich:
+a) die Ausgaben in Verbindung mit der Gesundheitsplanung;
+b) die Ausgaben, die jährlich auf dem Budgetweg vom Departement
+genehmigt werden.
 2
 Die subventionierten Krankenanstalten und -institutionen können im Verlauf
 des Geschäftsjahres beim Departement Nachtragskredite beantragen. Das
-Departement entscheidet über Annahme oder Ablehnung dieser Gesuche
-innerhalb der im FHG vorgesehenen Grenzen.
+Departement entscheidet über die Annahme oder Ablehnung dieser Gesuche
+innerhalb der im Gesetz über die Geschäftsführung und den Finanzhaushalt
+des Kantons und deren Kontrolle (FHG) vorgesehenen Grenzen.
 3
 Die nicht berücksichtigten Ausgaben werden von der betroffenen Anstalt
 oder Institution übernommen.
-
-Kapitel III: Spitalpolitik
-Art. 10
-Zuständige Behörden
-Zuständige Behörden im Bereich der Spitalpolitik sind der Grosse Rat und der
-Staatsrat.
-Art. 11
-Kompetenzen des Grossen Rates
-Der Grosse Rat übt die Oberaufsicht über das GNW aus. Er nimmt nach
-Prüfung durch eine Kommission zum jährlichen Geschäftsbericht Stellung.
-Art. 12
-Kompetenzen des Staatsrates
-1
-Der Staatsrat erstellt die Gesundheitsplanung, welche die Leistungsaufträge
-der Spitäler und der medizinisch-technischen Institute umfasst.
-2
-Bei der Ausarbeitung der Gesundheitsplanung achtet er prioritär auf die
-Sicherstellung der Pflegequalität im Rahmen der Gesamtkonzeption des
-Gesundheitssystems, das die Spitäler, die Alters- und Pflegeheime, die
-Sozialmedizinischen Zentren, die übrigen Krankenanstalten und -institutionen
-und die Partner des ambulanten Bereichs umfasst.
-3
-Soweit es die Eindämmung der Kosten erlaubt, achtet er darauf, dass:
-a) Spitaltätigkeiten an allen gegenwärtigen Standorten angeboten werden;
-b) die
-Ressourcen
-gleichmässig
-verteilt
-werden,
-wobei
-die
-sozio-ökonomischen Auswirkungen der Gesundheitspolitik zu beachten
-sind.
-4
-Er unterbreitet dem Grossen Rat mit dem Voranschlag den Betrag der
-finanziellen Beteiligung am GNW.
-5
-Er schliesst mit dem GNW Leistungsverträge ab. Er kann mit privaten
-Anstalten und Institutionen Leistungsverträge abschliessen.
-6
-Er bezeichnet die Verwaltungsratsmitglieder des GNW sowie dessen
-Präsidenten. Vor der Ernennung des Generaldirektors durch den
-Verwaltungsrat genehmigt er den ausgewählten Kandidaten oder lehnt ihn ab.
-7
-Er bezeichnet das Kontrollorgan des GNW.
-8
-Er übt die Aufsicht über das GNW aus und prüft durch das zuständige
-Departement namentlich die Umsetzung der Gesundheitsplanung, die
-Geschäftsführung und die Jahresrechnung. Er nimmt vor der Prüfung durch
-den Grossen Rat schriftlich Stellung zum jährlichen Geschäftsbericht des
-
-800.10
--5GNW.
-9
-Er genehmigt die Jahresrechnung des GNW.
-
-Kapitel IV: Gesundheitsnetz Wallis
-Art. 13
-Statut und Ziele des Gesundheitsnetzes Wallis
-1
-Das „Gesundheitsnetz Wallis“ ist eine selbständige, mit juristischer
-Persönlichkeit ausgestattete Unternehmung des öffentlichen Rechts, mit Sitz
-in Sitten.
-2
-Der Zweck des GNW ist die Umsetzung der Spitalplanung und die
-Koordination der Aktivitäten der in ihm eingebundenen Spitäler und
-medizinisch-technischen Institute. Im Rahmen der Planung kann der Staatsrat
-dem GNW andere Leistungsaufträge übertragen.
-Art. 14
-In das GNW eingebundene Krankenanstalten und -institutionen
-1
-Bei Inkrafttreten des Gesetzes sind in das GNW eingebunden:
-a) die Spitäler Brig, Visp, Siders, einschliesslich der Klinik Ste-Claire, Sitten,
-Martinach, des Chablais und die Klinik St-Amé in St-Maurice;
-b) das Zentralinstitut der Walliser Spitäler (ZIWS), für dessen delegierte
-Aktivitäten das Departement verantwortlich bleibt;
-c) das Walliser Zentrum für Pneumologie (WZP);
-d) die Psychiatrischen Institutionen des Mittel- und Unterwallis (IPVR).
-Der Staatsrat listet die in das GNW eingebundenen Krankenanstalten und
--institutionen in einer Verordnung auf, die dem Grossen Rat bei jeder
-Änderung zur Genehmigung unterbreitet wird.
-2
-Für die kantonalen Krankenanstalten, die Disziplinen mit kantonalem
-Charakter und die delegierten Tätigkeiten gemäss den Artikeln 27, 28 und 39
-des vorliegenden Gesetzes bestimmt der Staatsrat in einer Verordnung:
-a) den allgemeinen Auftrag;
-b) die spezifischen Aufgaben;
-c) die Organisation und die Funktionsweise;
-d) die Finanzierung;
-e) die Modalitäten der Zusammenarbeit mit dem GNW.
-Art. 15
-Zuständigkeiten des GNW
-1
-Zwecks Erreichung seiner Ziele leitet und verwaltet das GNW die in das
-GNW eingebundenen Krankenanstalten und -institutionen.
-2
-Das GNW übt seine Zuständigkeiten aus in Anwendung der Bestimmungen
-der eidgenössischen und der kantonalen Gesetzgebung, insbesondere der
-Gesundheitsgesetzgebung und des FHG, sowie der interkantonalen Verträge.
-3
-Beim Spital des Chablais werden die Zuständigkeiten des GNW in
-Anwendung des vorliegenden Gesetzes ausgeübt, wobei die besonderen
-Bestimmungen der Waadtländer und Walliser Gesundheitsbehörden
-vorbehalten bleiben.
-4
-Das GNW hat insbesondere die folgenden Zuständigkeiten:
-a) es verhandelt mit dem Staatsrat die finanzielle Beteiligung des Staates;
-b) es beteiligt sich an der Ausarbeitung der Gesundheitsplanung;
-
-800.10
--6c) es verhandelt die Tarife mit den Versicherern und unterzeichnet die
-entsprechenden Spitalverträge im Rahmen der ihm vom Staat zur
-Verfügung gestellten Mittel;
-d) es bestimmt die Lohn- und Budgetpolitik im Rahmen der ihm vom Staat
-zur Verfügung gestellten Mittel. Es handelt mit den Sozialpartnern die
-Lohn- und Sozialbedingungen aus und unterzeichnet sie, gegebenenfalls in
-Form von Gesamtarbeitsverträgen;
-e) es nimmt die Aufteilung der finanziellen Beteiligung des Kantons
-zwischen den in das GNW eingebundenen Krankenstalten und
--institutionen, welche als Leistungszentren geführt werden, aufgrund der
-Planung und der Leistungsaufträge sowie der berücksichtigten Ausgaben
-gemäss den Bestimmungen von Artikel 9 des vorliegenden Gesetzes vor.
-Es hat für ein ausgeglichenes Budget zu sorgen;
-f) es legt dem Departement die Voranschläge, die Rechnungen und die
-Ergebnisse der eingebundenen Krankenstalten und -institutionen vor und
-legt diese definitiv fest;
-g) es ernennt oder entlässt auf Antrag der betreffenden Zentrumsdirektionen
-die Chefärzte sowie andere Inhaber von anerkannten spezialisierten
-Kaderfunktionen, welche eine kantonale Koordination erfordern;
-h) es optimiert die im Zusammenhang mit der Verwaltung der in das GNW
-eingebundenen Krankenstalten und -institutionen stehenden gemeinsamen
-Aufgaben, insbesondere die Fakturierung, die Anschaffung von Gütern
-und Dienstleistungen (Informatik, Ausrüstungen, Arzneimittel,
-Versicherungen usw.);
-i) es informiert im Sinne der Transparenz regelmässig sein Personal,
-sämtliche Partner und die Bevölkerung über das Funktionieren und die
-Verwaltung des GNW;
-j) es erlässt die Richtlinien, welche für die Umsetzung und für die
-Verfolgung der Spitalplanung notwendig sind, insbesondere in den
-nachfolgenden Bereichen:
-1. Rahmenbedingungen für die Anstellung, die Aus- und Weiterbildung
-sowie die Entlöhnung des Personals;
-2. Personaldotation und die Anstellungs- und Entlassungskriterien für die
-Chefärzte sowie die Inhaber von anderen Spezialfunktionen, welche eine
-kantonale Koordination erfordern;
-3. Qualitätsprogramme;
-4. Forschungsprogramme sowie die Programme zur Gesundheitsförderung
-und Prävention;
-5. Informatik;
-6. Statistiken sowie die übrigen Messinstrumente, welche der
-Tätigkeitsanalyse dienen;
-7. Finanzbuchhaltung und Kostenrechnung;
-8. Fakturierungsmodalitäten;
-9. Verwendung der jährlichen Betriebsergebnisse der in das GNW
-eingebundenen Krankenstalten und -institutionen.
-Diese Richtlinien, deren Liste vom Staatsrat in einer Verordnung bestimmt
-wird, müssen vom Departement genehmigt werden.
-Art. 16
-Organe des GNW
-Die Organe des GNW sind folgende:
-
-800.10
--7a) der Verwaltungsrat;
-b) die Generaldirektion;
-c) die Spitalzentrumsdirektionen.
 Art. 17
-Verwaltungsrat: a) Zusammensetzung
+Versicherte von anderen Sozialversicherungen als jener des KVG
 1
-Der Verwaltungsrat setzt sich aus sieben Mitgliedern zusammen, welche
-durch den Staatsrat für die Dauer einer Verwaltungsperiode ernannt werden
-und maximal drei Verwaltungsperioden im Amt sein können. Dabei sorgt der
-Staatsrat für eine ausgeglichene Aufteilung zwischen den Regionen.
+Für Walliser Versicherte werden die Leistungen, die von den
+subventionierten Spitälern erbracht wurden und anderen Sozialversicherungen
+als jener des KVG unterliegen (Unfallversicherung, Invalidenversicherung,
+Militärversicherung), gemäss der einschlägigen Bundesgesetzgebung
+finanziert.
 2
-Die nachfolgenden Personen können nicht Mitglied des Verwaltungsrats
-sein:
-a) die Verwaltungsratsmitglieder, die Direktoren, die Ärzte sowie das
-Personal der in das GNW eingebundenen Krankenanstalten und
--institutionen;
-b) das Personal des GNW;
-c) die Staatsbeamten;
-d) die Personen, welche sich in einem Interessenskonflikt befinden;
-e) die Personen, welche zum Zeitpunkt ihrer Ernennung 70-jährig und älter
-sind.
-3
-Ein Mitglied des Verwaltungsrates darf bei Diskussionen und Abstimmungen
-in den Fällen nicht anwesend sein, für welche in Artikel 10 des Gesetzes über
-das Verwaltungsverfahren und die Verwaltungsrechtspflege (VVRG) der
-Ausstand vorgesehen ist.
+Falls die Bundesgesetzgebung keine vollständige Deckung der Kosten der
+betreffenden Leistungen garantiert, kann die Differenz im Umfang und zu den
+Modalitäten, wie sie vom Staatsrat auf dem Verordnungsweg festgelegt
+werden, vom Kanton übernommen werden.
 Art. 18
-b) Kompetenzen
-Der Verwaltungsrat hat die folgenden unveräusserlichen Kompetenzen:
-a) er genehmigt die notwendigen internen Reglemente, bestimmt die
-Zusammensetzung, die Organisation und die Funktionsweise der
-Generaldirektion und der Spitalzentrumsdirektionen und legt die
-Delegation der Zuständigkeiten an die verschiedenen Hierarchiestufen des
-GNW fest;
-b) er ernennt mit vorheriger Genehmigung durch den Staatsrat den
-Generaldirektor und legt dessen Pflichtenheft fest;
-c) er ernennt die anderen Mitglieder der General- und der
-Spitalzentrumsdirektionen, wobei er darauf achtet, dass die
-Verantwortlichkeiten und die Stellen ausgeglichen auf die Regionen
-verteilt sind, insbesondere für die Verwaltung, das Pflegepersonal, und die
-medizinischen Bereiche, für die er die Pflichtenhefte erstellt;
-d) er erstellt den Voranschlag und die Jahresrechnung;
-e) er erarbeitet den Jahresbericht zu Handen des Staatsrates und des Grossen
-Rates;
-f) er stellt die Information, insbesondere durch die Generaldirektion und die
-Spitalzentrumsdirektionen, sicher;
-g) er kann externe Experten beiziehen.
+Innerkantonale Anstalten
+Der Staatsrat sorgt für den Vollzug des Bundesrechts (KVG) und der
+interkantonalen Vereinbarungen unter Vorbehalt der Kompetenzen des
+Grossen Rates, was die finanzielle Beteiligung und die Subventionierung des
+Kantons sowie die Organisation und Beaufsichtigung von innerkantonalen
+Anstalten angeht.
 Art. 19
-Generaldirektion des GNW und Spitalzentrumsdirektionen
+Delegierte Tätigkeiten - Betriebs- und Investitionsausgaben
 1
-Die Generaldirektion des GNW gewährleistet die operative Verwaltung des
-GNW gemäss dem Pflichtenheft, das durch den Verwaltungsrat erstellt
-worden ist.
-
-800.10
--8Die Spitalzentrumsdirektionen sind der Generaldirektion des GNW
-unterstellt. Sie führen die Aufgaben aus, die ihnen von der Generaldirektion
-des GNW übertragen werden.
+Der Staatsrat kann im Rahmen der Gesundheitsplanung die Ausführung
+bestimmter öffentlicher medizinischer Tätigkeiten oder Tätigkeiten auf dem
+Gebiet der Volksgesundheit vorübergehend oder dauerhaft an Spitäler oder
+Krankeninstitutionen delegieren.
 2
-
-Art. 20
-Arbeitsverhältnisse
-1
-Die Arbeitsverhältnisse der Generaldirektion des GNW sowie des gesamten
-medizinischen und nicht medizinischen Personals der in das GNW
-eingebundenen Krankenanstalten und -institutionen werden ausschliesslich
-privatrechtlich geregelt. Vorbehalten bleiben die Artikel 21, 52, 53 und 54 des
-vorliegenden Gesetzes.
-2
-Die Rechtsnatur der Arbeitsverhältnisse der Generaldirektion und des
-gesamten Personals des GNW ist privatrechtlich.
-Art. 21
-Verantwortlichkeit
-1
-Die Verantwortlichkeit der Mitglieder des Verwaltungsrates, der
-Generaldirektion und des Personals des GNW wird sinngemäss im Gesetz
-über die Verantwortlichkeit der öffentlichen Gemeinwesen und ihrer
-Amtsträger geregelt.
-2
-Das GNW haftet primär gegenüber dem Geschädigten. Der Staat haftet
-subsidiär für Schäden am Geschädigten, für welche das GNW nicht
-aufkommen kann.
-3
-Dem GNW bzw. dem Staat steht gemäss Artikel 14 ff. Gesetz über die
-Verantwortlichkeit der öffentlichen Gemeinwesen und ihrer Amtsträger der
-Rückgriff gegenüber dem Urheber des Schadens zu.
-4
-Die in Absatz 1 aufgeführten Mitglieder der Organe und des Personals, die
-das GNW oder den Staat direkt schädigen, übernehmen diesen gegenüber die
-primäre Haftung gemäss Artikel 13 des Gesetzes über die Verantwortlichkeit
-der öffentlichen Gemeinwesen und ihrer Amtsträger. Ist der Staat der
-Geschädigte, haftet das GNW subsidiär.
-
-Kapitel V:
-
-Subventionierung des Gesundheitsnetzes Wallis
-
-Art. 22
-Spezifische Bedingungen für die Gewährung von Subventionen
-In Ergänzung zu Artikel 7 unterliegt die Subventionierung des GNW den
-nachfolgenden, zusätzlichen besonderen Bedingungen:
-a) Unterbreitung der Voranschläge und der Rechnungen zu Handen des
-Departements;
-b) Genehmigung der Verwendung des Betriebsgewinns durch das
-Departement;
-c) Genehmigung der Massnahmen zur Deckung des Betriebsverlustes durch
-das Departements;
-d) Genehmigung der Schaffung oder Verlängerung eines Chefarzt-Postens
-durch das Departement unter dem Gesichtspunkt der Gesundheitsplanung
-und der Einhaltung der vom Staatsrat erstellten Modalitäten für die
-Subventionierung der Honorare der Spitalärzte;
-e) Organisation einer medizinischen Permanenz und Organisation der
-Notfalldienste
-gemäss
-der
-vom
-Staatsrat
-beschlossenen
-Gesundheitsplanung;
-
-800.10
--9f) Planungskonforme Organisation eines Notfalldienstes vor Spitaleintritt,
-der in Zusammenarbeit mit den betroffenen Partnern den ganzen Kanton
-abdeckt.
-Art. 23 bis 26 1
-Aufgehoben
-Art. 27
-Kantonale Krankenanstalten - Schaffung und Betriebsausgaben
-1
-Der Grosse Rat ist zuständig für alle Entscheide bezüglich der Schaffung
-einer kantonalen Krankenanstalt oder Änderung des Statuts der bestehenden
-Anstalten.
-2
-Die Beteiligung des Kantons an den Betriebsausgaben der kantonalen
-Krankenanstalten umfasst die anrechenbaren Kosten im Sinne der
-Gesetzgebung über die Krankenversicherung, die weder von den
-Krankenversicherern noch den anderen Sozialversicherungen oder den
-Privatversicherern übernommen werden.
-Art. 28 1
-Aufgehoben
-Art. 29
-Delegierte Tätigkeiten - Betriebsausgaben
-1
-Der Staatsrat kann im Rahmen der Gesundheitsplanung die Ausführung von
-bestimmten medizinischen Tätigkeiten oder Tätigkeiten auf dem Gebiet der
-Volksgesundheit
-vorübergehend
-oder
-dauernd
-Spitälern
-oder
-medizinisch-technischen Instituten, die Spitälern angegliedert sind,
-delegieren.
-2
-Die berücksichtigten Betriebsergebnisse der delegierten Tätigkeiten werden
-vom Kanton übernommen.
-Art. 30
-Gemeinnützige Leistungen - Betriebsausgaben
-1
-Aus Gründen der Volksgesundheit (Sicherheit der Patienten, Zugang zu
-Pflege im Nahbereich, Zugang zu Leistungen, die von den
-Sozialversicherun-gen nicht übernommen werden, usw.) kann der Staatsrat
-gewisse Leistungen, die zur Gesundheits- und Spitalplanung gehören und
-deren Finanzierung trotz einer rationellen und effizienten Geschäftsführung
-nicht sichergestellt werden kann, als gemeinnützige Aufgabe anerkennen, im
-Besonderen die Organisation eines medizinischen Bereitschaftsdienstes und
-eines durchgehenden Notfalldienstes, in Zusammenarbeit mit den
-freipraktizierenden Ärzten und dem Walliser Ärzteverband.
-2
-Der Staatsrat subventioniert, vorübergehend oder dauernd, im Rahmen seiner
-finanziellen Zuständigkeiten und des Voranschlags die gemeinnützigen
-Leistungen im Sinne dieser Bestimmung.
-3
-Der Staatsrat bestimmt in einer Verordnung den Satz und die Modalitäten
-dieser Subventionen.
-
-800.10
-- 10 Art. 31
-
-Kantonale Krankenanstalten, Dienste mit kantonalem Charakter
-und delegierte Tätigkeiten - Investitionsausgaben
-1
-Die Investitionsausgaben der kantonalen Krankenanstalten werden vom
+Die berücksichtigten Ausgaben der delegierten Tätigkeiten werden vom
 Kanton übernommen.
-2
-Aufgehoben 1
-3
-Die Investitionsausgaben der delegierten Tätigkeiten werden vom Kanton
-übernommen.
-4
-Aufgehoben 1
-Art. 32 1
-Aufgehoben
-Art. 33
-
-Patienten, welche Leistungen von Sozialversicherern ausserhalb
-des KVG beziehen
-Für die im Wallis wohnhaften Patienten, für welche andere Versicherungen
-als die Krankenversicherer zuständig sind, finanziert der Kanton den Saldo
-des anwendbaren Pauschalbetrags.
-Art. 34 1
-Aufgehoben
-
-Kapitel VI: Übrige Gesundheitseinrichtungen und -institutionen
-Art. 35
-
-Interkantonale Krankenanstalten und -institutionen
-a) Betriebsausgaben
-Die Betriebsausgaben der von mehreren Kantonen betriebenen
-Krankenanstalten oder institutionen werden, unter Vorbehalt eines anders
-lautenden interkantonalen Abkommens, vom Kanton im Verhältnis seiner
-Beteiligung an der Krankenanstalt oder -institution übernommen.
-Art. 36 1 b) Investitionsausgaben
-Aufgehoben
-Art. 37
-
-Ausserkantonale Krankenanstalten und -institutionen
-a) Betriebsausgaben
-1
-Der Kanton kann die Betriebsausgaben der ausserkantonalen, als
-gemeinnützig
-anerkannten
-Krankenanstalten
-oder
--institutionen
-subventionieren.
-2
-Der Subventionierungssatz und die Beziehungen mit diesen
-Krankenanstalten oder institutionen werden durch den Staatsrat vertraglich
-geregelt. Überschreiten diese Verträge die finanziellen Kompetenzen des
-Staatsrates, so sind sie dem Grossen Rat zur Genehmigung zu unterbreiten.
 
 800.10
-- 11 Art. 38
-b) Investitionsausgaben
-1
-Der Kanton kann die Investitionsausgaben der ausserkantonalen, als
-gemeinnützig
-anerkannten
-Krankenanstalten
-oder
--institutionen
-subventionieren.
-2
-Der Subventionierungssatz und die Beziehungen mit diesen
-Krankenanstalten oder institutionen werden durch den Staatsrat vertraglich
-geregelt. Überschreiten diese Verträge die finanziellen Kompetenzen des
-Staatsrates, so sind sie dem Grossen Rat zur Genehmigung zu unterbreiten.
-Art. 39
-Übrige Anstalten und Institutionen
+- 10 Art. 20
+Andere Anstalten und Institutionen
 1
 Der Staatsrat kann im Rahmen seiner finanziellen Zuständigkeit und des
-Voranschlags die Betriebs- oder Investitionsausgaben anderer, als
-gemeinnützig
-anerkannter
-Krankenanstalten
-oder
--institutionen
-subventionieren.
+Voranschlags
+die
+Betriebsoder
+Investitionsausgaben
+anderer
+Krankenanstalten oder -institutionen subventionieren.
 2
-Andere Anstalten und Institutionen im Sinne dieser Bestimmung sind
-namentlich regionale Gesundheitsnetze sowie besondere Einrichtungen und
-Institutionen, deren Schaffung oder Betrieb von der Bundesgesetzgebung,
-insbesondere den Bestimmungen des Zivilgesetzbuches über den
-fürsorgerischen Freiheitsentzug und des Jugendstrafrechts, vorgeschrieben
-werden.
+Der Staatsrat präzisiert in einer Verordnung die Ausführungsmodalitäten
+unter Berücksichtigung der Gesundheitsplanung.
+Art. 21
+Gemeinwirtschaftliche Leistungen
+1
+Der Staatsrat kann, vorübergehend oder dauerhaft, im Rahmen seiner
+finanziellen
+Zuständigkeiten
+und
+des
+Voranschlags
+die
+gemeinwirtschaftlichen Leistungen suventionieren, insbesondere in folgenden
+Bereichen:
+a) Aufrechterhaltung von Spitalkapazitäten aus regionalpolitischen Gründen;
+b) Forschung und universitäre Lehre im Sinne von Artikel 49 Absatz 3
+Buchstabe b KVG;
+c) punktuelle Massnahmen, die zur Verhinderung eines Personalmangels
+beitragen;
+d) Seelsorge;
+e) Vorbereitung und Prävention für den Fall ausserordentlicher Situationen
+im Gesundheitsbereich;
+f) Gemeinnützigkeit gewisser Leistungen, die zur Gesundheitsplanung
+gehören und deren Finanzierung trotz einer rationellen und effizienten
+Geschäftsführung nicht sichergestellt werden kann, insbesondere die
+Organisation eines Bereitschaftsdienstes, eines 24-Stunden-Pikettdienstes
+und eines 24-Stunden-Notfalldienstes in Zusammenarbeit mit den frei
+praktizierenden Ärzten und des Walliser Ärzteverbands;
+g) gefängnismedizinischer Dienst.
+2
+Aus Gründen der Volksgesundheit, insbesondere um den Versorgungsbedarf
+der Walliser Bevölkerung abzudecken, kann der Staat die Anstalten und
+Institutionen verpflichten, gemeinwirtschaftliche Leistungen anzubieten. In
+diesem Falle stellt er die Finanzierung sicher.
 3
-Der Staatsrat bestimmt in einer Verordnung die Ausführungsmodalitäten,
-wobei er die Gesundheitsplanung berücksichtigt.
-
-Kapitel VII:
-
-Umsetzung des KVG
-
-Art. 40
-Konventionskommission a) Befugnisse
-1
-Der Staatsrat ernennt eine Konventionskommission.
-2
-Diese Kommission ist ein beratendes Organ des Staatsrates und hat diesem
-alle zweckmässigen Vorschläge zu unterbreiten, namentlich über:
-a) die zwischen den Partnern im Rahmen der Bundesgesetzgebung über die
-Krankenversicherung abgeschlossenen Tarifverträge;
-b) die Modalitäten der Zuteilung der Subventionen an die Betriebsausgaben
-der Krankenanstalten und -institutionen, namentlich betreffend die Tarife.
-Art. 41
-b) Zusammensetzung
-1
-Die Konventionskommission umfasst die Partner der aus der Anwendung der
-Bundesgesetzgebung über die Krankenversicherung entspringenden Verträge.
-2
-Die Kommission setzt sich aus elf vom Staatsrat ernannten Mitgliedern
-zusammen. Sie umfasst:
-a) den Chef der Dienststelle für Gesundheitswesen als Präsidenten;
-b) zwei Vertreter des GNW;
-c) zwei Vertreter der Versicherer, die ermächtigt sind, im Kanton Wallis die
-soziale Krankenversicherung durchzuführen;
-d) zwei Vertreter der Ärzteschaft, die vom Walliser Ärzteverband bezeichnet
-werden;
-e) zwei vom Verband der Walliser Gemeinden ernannte Vertreter der
-Gemeinden;
+Der Kanton kann sich in Bereichen, in denen ein Leistungsauftrag besteht
+und gemeinnützig anerkannte Aufgaben erfüllt werden, an gewissen
+Investitionsausgaben der Spitäler, die nicht vom KVG gedeckt werden,
+beteiligen.
+Art. 22
+Kompetenzen des Staatsrates
+Für die delegierten Tätigkeiten, die anderen Krankenanstalten und
+-institutionen und die gemeinwirtschaftlichen Leistungen gemäss den Artikeln
+19 bis 21 des vorliegenden Gesetzes präzisiert der Staatsrat in einer
+Verordnung die Bedingungen und Modalitäten der Subvention des Kantons,
+namentlich:
+a) ihren allgemeinen Auftrag;
+b) ihre spezifischen Aufgaben;
+c) ihre Organisation und Funktionsweise;
+d) ihre Finanzierung;
+e) die Modalitäten der Zusammenarbeit.
 
 800.10
-- 12 f) einen Vertreter der Alters- und Pflegeheime, der durch die Walliser
-Vereinigung der Alters- und Pflegeheime bestimmt wird;
-g) einen Vertreter der Sozialmedizinischen Zentren, der durch die Walliser
-Vereinigung der Sozialmedizinischen Zentren bestimmt wird.
-3
-Je nach behandeltem Gegenstand kann die Kommission Vertreter anderer
-betroffener Partner beiziehen.
-4
-Der Staatsrat legt die Modalitäten der Kommissionstätigkeit fest.
-Art. 42 1
-Aufgehoben
+- 11 -
 
-Kapitel VIII:
+5. Abschnitt:
 
-Kontrollen und Sanktionen
+Koordination der Leistungserbringer
 
-Art. 43
-Überwachung und Kontrolle
-Die subventionierten gemeinnützigen Krankenanstalten und -institutionen
-werden vom Departement hinsichtlich der Einhaltung des Auftrags, des
-Voranschlags und der Verwendung der Subventionen kontrolliert.
-Art. 44
-Sanktionen
-Die den gemeinnützigen Krankenanstalten und institutionen gewährten
-Subventionen werden auf Vorschlag des Departementes vom Staatsrat
-eingeschränkt, suspendiert oder aufgehoben, wenn die durchgeführten
-Kontrollen Widerhandlungen gegen die Gesetzgebung über die
-Subventionierung der Krankenanstalten und -institutionen aufzeigen.
-
-Dritter Titel:
-Kapitel I:
-
-Übergangs- und Schlussbestimmungen
-Übertragung der Infrastrukturen
-
-Art. 45
-Übertragung des Eigentums
+Art. 23
+Kantonale Koordinationsstelle
 1
-Das Eigentum an den Grundstücken und Gebäuden, die für die Ausübung der
-Tätigkeiten im Zusammenhang mit der Spitalplanung nötig sind, wird an den
-Kanton übertragen, der sie dem GNW zur Verfügung stellt. Das Eigentum an
-den Ausrüstungen wird dem GNW übertragen. Der Staatsrat bestimmt in einer
-Verordnung die Modalitäten für die Übertragung der Infrastrukturen.
-2
-Die Infrastrukturen des Spitals des Chablais und die des Zentralinstituts der
-Walliser Spitäler sind nicht von der Übertragung betroffen. Die spätere
-Übertragung der Infrastrukturen dieser Institutionen an den Kanton unter
-denselben Bedingungen und Modalitäten bleibt vorbehalten.
-3
-Der Staatsrat erstellt die endgültige Liste der zu übertragenden
-Spitalinfrastrukturen. Die Übertragung schliesst alle Infrastrukturen ein, die
-für die Ausübung der Tätigkeiten im Rahmen der Spitalplanung notwendig
-sind.
-4
-Allfällige Forderungen von Dritten, insbesondere von religiösen
-Gemeinschaften, mit Ausnahme der öffentlichen Gemeinwesen, werden nur
-berücksichtigt, wenn sie vor Ablauf des Dekrets vom 4. September 2003 über
-das GNW geltend gemacht und begründet worden sind.
-
-800.10
-- 13 Art. 46 und 47
-Aufgehoben
-
-1
-
-Art. 48
-Entschädigung a) Grundsätze
-1
-Die ehemaligen Besitzer von übertragenen Infrastrukturen haben Anrecht auf
-eine Entschädigung für den Boden, die Bauwerke und die Ausrüstungen.
-2
-Für die Berechnung der Entschädigung wird der Beitrag der ehemaligen
-Besitzer an die nötigen Investitionen für den Erwerb, den Bau und den Umbau
-der übertragenen Güter berücksichtigt. Bei der Entschädigung müssen die
-Gleichbehandlung der Gemeindeverbände und die Billigkeit gegenüber den
-religiösen Kongregationen beachtet werden.
-3
-Es wird keine Entschädigung gewährt für:
-a) die von den Anstalten getätigten Investitionen, die aus dem
-Betriebsvermögen finanziert wurden;
-b) die Investitionen, die vom Kanton im Rahmen der Schuldenübernahme der
-Spitäler im Jahre 1990 finanziert wurden.
-4
-Die Entschädigung wird an die früheren Eigentümer ausbezahlt. Es ist
-Aufgabe der Gemeindeverbände, die auf sie entfallende Entschädigung auf
-ihre Mitglieder aufzuteilen.
+Der Kanton schafft eine kantonale Koordinationsstelle. Sie umfasst die
+Spitäler, den Walliser Ärzteverband und die als gemeinnützig anerkannten
+Dachverbände der Pflegeheime und der sozialmedizinischen Zentren. Weitere
+Institutionen können sich anschliessen.
+2 Diese Stelle stellt die Information und Begleitung der Patienten zwischen
+den Pflegeeinrichtungen sicher, damit die Pflegekontinuität gewährleistet
+wird.
+3 Sie wird von einem Vorstand geleitet, der von einem vom Departement
+bezeichneten Vertreter präsidiert wird. Alle Partner sind in diesem
+Vorstand vertreten.
+4 Das Personal der kantonalen Koordinationsstelle ist hierarchisch dem
+Vorstand untergeordnet und administrativ einer der Partnerinstitutionen
+angegliedert.
 5
-Der Staatsrat bestimmt in einer Verordnung die für die Berechnung der
-Entschädigungen anzuwendenden Regeln.
-Art. 49
-b) Finanzierung
+Die kantonale Koordinationsstelle bildet im Sinne von Artikel 19 des
+vorliegenden Gesetzes eine delegierte Tätigkeit und wird als solche finanziert.
+Sie untersteht der Aufsicht und Verantwortung des Departements. Die
+Aufgaben sowie die Organisations- und Finanzierungsmodalitäten werden auf
+dem Verordnungsweg festgelegt.
+
+2. Kapitel:
+1. Abschnitt:
+
+Spital Wallis
+Statut und Organisation
+
+Art. 24
+Statut und Ziele des Spital Wallis
 1
-Der Kanton übernimmt das Total der zu zahlenden Entschädigungen.
+Das Spital Wallis ist eine öffentlich-rechtliche Anstalt mit eigener
+Rechtspersönlichkeit mit Sitz in Sitten. Sie ist im Handelsregister unter der
+Benennung «Spital Wallis» eingetragen.
 2
-Der Gesamtbetrag der Entschädigungen wird durch einen spezifischen
-Budgetkredit finanziert.
-Art. 50
+Das Spital Wallis übernimmt Aufgaben im öffentlichen Interesse der
+Walliser Bevölkerung und der anderen Patienten, denen es hochwertige
+Versorgungsqualität anbietet.
+3
+Das Spital Wallis erbringt namentlich in folgenden Bereichen Leistungen:
+a) stationäre, ambulante und notfallmässige Spitalversorgung;
+b) Prävention;
+c) Ausbildung;
+d) Forschung.
+4
+Der Staatsrat kann ihm weitere Aufträge erteilen.
+Art. 25
+Zusammensetzung des Spital Wallis2
+1
+Beim Inkrafttreten des vorliegenden Gesetzes besteht das Spital Wallis aus:
+a) dem Spitalzentrum Oberwallis mit den Spitälern Brig und Visp;
+b) dem Spitalzentrum des französischsprachigen Wallis mit den Spitälern
+Sierre inklusive Klinik Sainte-Claire, Montana (Walliser Zentrum für
+Pneumologie), Sion, Martigny, Saint-Maurice (Klinik Saint-Amé) und
+Monthey (Psychiatrische Institutionen des Mittel- und Unterwallis IPVR);
+2
+
+Änderung gemäss Verordnung über die Zusammensetzung des Spital Wallis vom 17. Februar 2016 (SGS/VS
+800.101)
+
+800.10
+- 12 c) dem Zentralinstitut der Walliser Spitäler (ZIWS), dessen delegierte
+Tätigkeiten unter der Aufsicht des Departements bleiben.
+2
+Der Staatsrat kann die Liste der Spitalstandorte in einer Verordnung ändern,
+die dem Grossen Rat zur Genehmigung vorgelegt wird. Artikel 6 Absatz 5 des
+vorliegenden Gesetzes bleibt vorbehalten.
+Art. 26
+Beziehung zum Spital Riviera-Chablais Waadt-Wallis
+Die Beziehungen zwischen dem Spital Wallis und dem Spital
+Riviera-Chablais Waadt-Wallis werden in interkantonalen Vereinbarungen
+geregelt.
+Art. 27
+Planung und Finanzierung des Spital Wallis
+Für das Spital Wallis gelten die Bedingungen und Modalitäten für die Planung
+und Finanzierung des vorliegenden Gesetzes (insbesondere Spitalliste,
+Leistungsaufträge, Leistungsverträge, Spitalleistungen gemäss KVG).
+Art. 28
+Organe des Spital Wallis
+Die Organe des Spital Wallis sind:
+a) der Verwaltungsrat;
+b) die Generaldirektion;
+c) die Spitalzentrumsdirektionen und die Direktion des ZIWS;
+d) die Revisionsstelle.
+Art. 29
+Zusammensetzung des Verwaltungsrates
+1
+Der Verwaltungsrat setzt sich aus sieben Mitgliedern zusammen, die vom
+Staatsrat für die Dauer einer Verwaltungsperiode ernannt werden und
+maximal drei Verwaltungsperioden im Amt bleiben können. Der Staatsrat
+sorgt dafür, dass die Medizinalberufe und die Patienten vertreten sind. Er
+berücksichtigt ebenfalls die Regionen des Kantons (Oberwallis, Mittelwallis
+und Chablais).
+2
+Die folgenden Personen können nicht Mitglieder des Verwaltungsrates sein:
+a) Direktoren, Ärzte und Personal des Spital Wallis;
+b) Staatsangestellte;
+c) Personen, die sich in einem Interessenkonflikt befinden;
+d) Personen, die zum Zeitpunkt ihrer Ernennung 70-jährig und älter sind.
+3
+Ein Mitglied des Verwaltungsrates darf bei Diskussionen und
+Abstimmungen, die Fälle betreffen, für welche in Artikel 10 des Gesetzes
+über das Verwaltungsverfahren und die Verwaltungsrechtspflege (VVRG) der
+Ausstand vorgesehen ist, nicht anwesend sein.
+4
+Der Staatsrat legt die Entschädigung für die Verwaltungsratsmitglieder des
+Spital Wallis fest.
+5
+Der Staatsrat kann jederzeit aus gerechtfertigten Gründen einen
+Verwaltungsrat seines Amtes entheben.
+Art. 30
+Kompetenzen des Verwaltungsrates
+Der Verwaltungsrat hat folgende unveräusserliche Kompetenzen:
+a) er legt im Rahmen des vom Staatsrat auferlegten Auftragsschreibens in
+Anwendung des Gesetzes über die Beteiligung des Staates an juristischen
+
+800.10
+- 13 Personen und anderen Einrichtungen sowie unter Einhaltung der
+Gesundheitsplanung und der Leistungsaufträge und -verträge die
+Unternehmensstrategie fest;
+b) er legt die Organisation und die Arbeitsweise der Generaldirektion und
+der Spitalzentrumsdirektionen sowie die Delegation der Kompetenzen auf
+den verschiedenen Hierarchiestufen des Spital Wallis fest;
+c) er genehmigt die Richtlinien des Spital Wallis;
+d) er bestimmt die Bedingungen, Kriterien und Vorgehensweisen für die
+Anstellung und Entlassung des Personals;
+e) er ernennt den Generaldirektor und die anderen Mitglieder der
+Generaldirektion und der Spitalzentrumsdirektionen; dabei schenkt er
+einer starken Vertretung der Ärzteschaft und der Pflegefachpersonen
+Beachtung; er unterbreitet die Ernennung des Generaldirektors dem
+Staatsrat zur vorgängigen Genehmigung;
+f) er ernennt die Departements-Chefärzte und Abteilungs-Chefärzte;
+g) er genehmigt die Schaffung von Stellen für Kaderärzte unter Einhaltung
+der Subventionsbedingungen und Modalitäten für die Entlöhnung von
+Kaderärzten, die vom Staatsrat auf dem Verordnungsweg festgelegt
+werden;
+h) er fördert die Verständigung zwischen den verschiedenen Pflegeberufen
+und der Generaldirektion und den Spitalzentrumsdirektionen, damit diese
+Fachpersonen konsultiert und angehört werden;
+i) er setzt ein internes Kontrollsystem ein;
+j) er genehmigt den konsolidierten Voranschlag und die konsolidierte
+Jahresrechnung sowie den Voranschlag und die Jahresrechnung pro
+Zentrum;
+k) er achtet auf eine ausgeglichene Haushaltsführung;
+l) er nimmt den Jahresbericht zuhanden des Staatsrates und des Grossen
+Rates an;
+m) er beteiligt sich an der Erarbeitung der Gesundheitsplanung und
+entscheidet über die Aufteilung der medizinischen Disziplinen auf die
+verschiedenen Standorte des Spital Wallis auf der Grundlage des vom
+Staatsrat erteilten Leistungsauftrags;
+n) er unterzeichnet die Tarifverträge im Rahmen der zur Verfügung
+stehenden finanziellen Mittel;
+o) er legt zusammen mit den Sozialpartnern im Rahmen der zur Verfügung
+stehenden
+finanziellen
+Mittel,
+gegebenenfalls
+mittels
+Gesamtarbeitsverträgen, die Lohn- und Sozialbedingungen fest;
+p) er definiert gemäss der Gesetzgebung über das öffentliche
+Beschaffungswesen die Vergabekriterien für Liefer-, Dienstleistungs- und
+Bauaufträge für das Spital Wallis gemäss den Bedingungen und
+Modalitäten, die vom Staatsrat auf dem Verordnungsweg festgelegt
+werden;
+q) er gewährleistet die Information und Kommunikation in Deutsch und
+Französisch für die Patienten und die gesamte Walliser Bevölkerung.
+
+800.10
+- 14 Art. 31
+Generaldirektion des Spital Wallis und Spitalzentrumsdirektionen
+1
+Die Generaldirektion des Spital Wallis beteiligt sich an der Erarbeitung der
+Unternehmensstrategie und gewährleistet die operative Verwaltung des Spital
+Wallis gemäss dem vom Verwaltungsrat erstellten Pflichtenheft.
+2
+Die Spitalzentrumsdirektionen und die Direktion des ZIWS sind der
+Generaldirektion unterstellt. Sie führen die Aufgaben aus, die ihnen von der
+Generaldirektion des Spital Wallis übertragen werden.
+3
+Der Staatsrat erlässt Richtlinien bezüglich der Entlohnung der Mitglieder der
+Generaldirektion und der Spitalzentrumsdirektionen.
+Art. 32
+Ärztekollegien der Spitalzentren
+1
+An jedem Spitalzentrum wird ein Ärztekollegium für Kaderärzte geschaffen.
+Es umfasst Vertreter der niedergelassenen Ärzte. Sein Reglement wird vom
+Verwaltungsrat genehmigt.
+2
+Es übt bei den Spitalzentrumsdirektionen und beim Verwaltungsrat eine
+beratende und informative Funktion aus.
+3
+Seine Zuständigkeiten betreffen die medizinische Strategie, die
+Qualitätspolitik, das medizinische Personal und die medizinisch-technischen
+Investitionen. Es sorgt für den Zusammenhalt der verschiedenen Bereiche des
+Spital Wallis und den Kontakt zu externen Partnern.
+Art. 33
+Qualitätskontrolle der ärztlichen und pflegerischen Leistungen
+1
+Die Qualitätskontrolle der ärztlichen und pflegerischen Leistungen wird
+namentlich von einer Qualitätsabteilung sichergestellt. Diese Kontrolle betrifft
+unter anderem die Patientenakten und enthält die kontinuierliche Verfolgung
+der Qualitätsindikatoren.
+2
+Die Abteilung informiert bei einer festgestellten Unzulänglichkeit
+unverzüglich die Generaldirektion und den Verwaltungsrat, welche die
+nötigen Korrekturmassnahmen ergreifen.
+3
+Der Verwaltungsrat erstellt die nötigen Richtlinien für die Umsetzung des
+vorliegenden Artikels, insbesondere bezüglich Handhabung von
+Zwischenfällen. Er unterbreitet diese dem Departement zur Genehmigung.
+4
+Vorbehalten bleiben die Artikel 40 bis 48 des Gesundheitsgesetzes über die
+Pflegequalität und Patientensicherheit.
+Art. 34
+Einsicht in Patientenakten: Verfahren
+1
+Anfragen um Einsicht in Patientenakten können an den Rechtsdienst des
+Spitals adressiert werden, der diese unter Einhaltung der Patientenrechte
+behandelt.
+2
+Wenn das Spital der Meinung ist, der Anfrage sei ohne Vorbehalt oder
+bedingungslos zuzustimmen, übergibt es dem Antragsteller schnellstmöglich
+eine Kopie der medizinischen Daten.
+3
+Wenn das Spital der Meinung ist, dass eine Einsicht unter bestimmten
+Bedingungen möglich ist, macht es den Antragsteller auf die zu erfüllenden
+Anforderungen aufmerksam. Wenn diese nicht innerhalb der vorgegebenen
+Frist erfüllt werden oder ein Grund vorliegt, der die Übermittlung der
+
+800.10
+- 15 Angaben verunmöglicht, verfasst der Rechtsdienst eine Verfügung im Sinne
+von Artikel 5 VVRG. Gegen die Verfügung kann beim Kantonsgericht
+Beschwerde eingereicht werden (Art. 72 ff. VVRG).
+Art. 35
+Arbeitsverhältnisse
+Die Arbeitsverhältnisse des gesamten Personals des Spital Wallis werden
+ausschliesslich privatrechtlich geregelt. Vorbehalten bleibt Artikel 36 des
+vorliegenden Gesetzes.
+Art. 36
+Verantwortlichkeit
+1
+Die Verantwortlichkeit der Organe und des Personals des Spital Wallis wird
+analog im kantonalen Gesetz über die Verantwortlichkeit der öffentlichen
+Gemeinwesen und ihrer Amtsträger geregelt.
+2
+Das Spital Wallis haftet primär gegenüber dem Geschädigten. Der Staat
+haftet subsidiär für Schäden gegenüber dem Geschädigten, für die das Spital
+Wallis nicht aufkommen kann.
+3
+Dem Spital Wallis beziehungsweise dem Staat steht gemäss Artikel 14 ff. des
+Gesetzes über die Verantwortlichkeit der öffentlichen Gemeinwesen und ihrer
+Amtsträger der Rückgriff auf den Urheber des Schadens zu.
+4
+Die Mitglieder der Organe und des Personals, die in Absatz 1 aufgeführt
+sind, die das Spital Wallis oder den Staat direkt schädigen, übernehmen diesen
+gegenüber die primäre Haftung gemäss Artikel 13 des Gesetzes über die
+Verantwortlichkeit der öffentlichen Gemeinwesen und ihrer Amtsträger. Ist
+der Staat der Geschädigte, haftet das Spital Wallis subsidiär.
+5
+Der vorliegende Artikel gilt nicht für private ambulante Tätigkeiten von
+Kaderärzten in ihren Privatpraxen im Spital Wallis. Der Arzt informiert den
+Patienten über den privatärztlichen Charakter dieser Tätigkeit.
+
+2. Abschnitt:
+
+Zuständigkeit des Grossen Rates und des
+Staatsrates
+
+Art. 37
+Grosser Rat
+Der Grosse Rat übt die Oberaufsicht über das Spital Wallis aus. Er nimmt
+nach Prüfung durch eine Kommission zum jährlichen Geschäftsbericht
+Stellung.
+Art. 38
+Staatsrat
+1
+Der Staatsrat bezeichnet die Mitglieder und den Präsidenten des
+Verwaltungsrates des Spital Wallis.
+2
+Er bezeichnet die Revisionsstelle des Spital Wallis.
+3
+Er übt die Aufsicht über das Spital Wallis aus und prüft durch das zuständige
+Departement die Umsetzung der Gesundheitsplanung, die Geschäftsführung
+und die Jahresrechnung. Er nimmt zum jährlichen Geschäftsbericht des Spital
+Wallis vor der Prüfung durch den Grossen Rat schriftlich Stellung.
+4
+Er unterbreitet dem Grossen Rat im Voranschlag die Höhe der finanziellen
+Beteiligung am Spital Wallis.
+
+800.10
+5
+
+- 16 Er genehmigt die Jahresrechnung des Spital Wallis.
+
+3. Abschnitt:
+
+Kantonale Subventionen Spital Wallis
+
+Art. 39
+Besondere Bedingungen für das Spital Wallis
+1
+In Ergänzung zu Artikel 14 unterliegt die Subventionierung des Spital Wallis
+durch den Kanton den folgenden zusätzlichen besonderen Bedingungen:
+a) Genehmigung der Verwendung des Betriebsgewinns durch das
+Departement;
+b) Genehmigung der Massnahmen zur Deckung des Betriebsverlustes durch
+das Departement;
+c) Genehmigung der Schaffung oder Verlängerung eines Chefarzt-Postens
+durch das Departement unter dem Gesichtspunkt der Gesundheitsplanung
+und der Einhaltung der Bedingungen und Modalitäten der
+Subventionierung der Entlohnung der Kaderärzte, die vom Staatsrat auf
+dem Verordnungsweg festgelegt werden;
+d) Organisation eines medizinischen Bereitschaftsdienstes und Organisation
+der Notfalldienste gemäss der vom Staatsrat beschlossenen
+Gesundheitsplanung;
+e) Mitarbeit an der planungskonformen Organisation eines prähospitalen
+Notfalldienstes, der in Zusammenarbeit mit den betroffenen Partnern den
+ganzen Kanton abdeckt.
+2
+Vorbehalten bleiben die Artikel 18, 19 und 21 des vorliegenden Gesetzes
+über die interkantonalen Krankenanstalten, die delegierten Tätigkeiten und die
+gemeinwirtschaftlichen Leistungen.
+Art. 40
+Umlaufvermögen
+1
+Der Staat Wallis gewährt die Sicherheiten und/oder Darlehen bis zu einem
+Maximalbetrag in Höhe von 30 Prozent des Jahresbudgets, um das für den
+Betrieb und die Investitionen des Spital Wallis unerlässliche Umlaufvermögen
+sicherzustellen.
+2
+Der Staat Wallis kann dem Spital Wallis eine zusätzliche Bürgschaft für neue
+Bauten gewähren.
+3
+Im Fall von Verlusten darf der kumulierte und in der Bilanz ausgewiesene
+Betrag drei Prozent des jährlichen Betriebsbudgets nicht überschreiten. Über
+diesen Betrag hinausgehende Defizite müssen ab dem folgenden
+Geschäftsjahr vom Spital Wallis finanziert werden.
+4
+Der Staatsrat ist im Rahmen der gewährten Höchstlimite für die Festlegung
+der Form, der Höhe und der Bedingungen des Umlaufvermögens zuständig.
+
+4. Abschnitt:
+
+Infrastrukturen
+
+Art. 41
+Unbewegliche Infrastrukturen im Eigentum des Kantons
+1
+Die jetzigen oder künftigen unbeweglichen Infrastrukturen, das heisst die
+Grundstücke und die Bauten, die für die Ausübung der Tätigkeiten in
+Verbindung mit der Gesundheitsplanung notwendig sind, stehen im Eigentum
+des Kantons, der sie dem Spital Wallis zur Verfügung stellt.
+
+800.10
+- 17 Das Spital Wallis finanziert den Restwert der unbeweglichen Infrastrukturen
+im Eigentum des Kantons. Der Staat fakturiert die Abschreibungen und die
+Zinsen gemäss den gesetzlichen Bestimmungen des Bundes. Diese Kosten
+werden den Spitaltarifen belastet.
+3
+Die unbeweglichen Infrastrukturen im Eigentum des Kantons werden vom
+Spital Wallis im Einvernehmen mit dem Departement verwaltet. Die
+Verwaltungskosten, die neuen Investitionen sowie die Unterhalts- und
+Renovierungskosten bezüglich der unbeweglichen Infrastrukturen werden
+vom Spital Wallis finanziert und den Spitaltarifen belastet.
+4
+Der Kauf neuer Grundstücke kann vom Staat finanziert werden, sofern die
+damit verbundenen Kosten nicht in die Tarife eingeschlossen werden können.
+5
+Der Staatsrat präzisiert die Modalitäten der Zurverfügungstellung der
+Infrastrukturen in einer Verordnung.
+2
+
+Art. 42
+
+Unbewegliche Infrastrukturen, die nicht auf den Kanton
+übertragen wurden
+Für die unbeweglichen Infrastrukturen, die nicht auf den Kanton übertragen
+wurden, werden die damit verbundenen Kosten vom Spital Wallis finanziert
+und in die Spitaltarife eingebunden.
+Art. 43
+Bewegliche Infrastrukturen
+1
+Die beweglichen Infrastrukturen stehen im Eigentum des Spital Wallis.
+2
+Die mit den beweglichen Infrastrukturen verbundenen Kosten werden vom
+Spital Wallis finanziert und in die Spitaltarife eingebunden.
+Art. 44
+Genehmigung der Investitionen durch den Kanton
+1
+Das Spital Wallis unterbreitet dem Staatsrat mindestens alle zwei Jahre einen
+strategischen Vierjahresplan der Investitionen zur Genehmigung.
+2
+Das Spital Wallis unterbreitet dem Staatsrat das detaillierte Jahresbudget der
+Investitionen zur Genehmigung.
+3
+Beträchtliche Änderungen des detaillierten Jahresbudgets der Investitionen
+werden dem Staatsrat zur Genehmigung unterbreitet.
+4
+Der Staatsrat legt die Modalitäten der Anwendung des vorliegenden Artikels
+auf dem Verordnungsweg fest.
+Art. 45
 
 Gewinnbeteiligung
 im
@@ -773,110 +1031,188 @@ Falle
 des
 Verkaufs
 von
-Spitalinfrastruk-turen
+Spitalinfrastrukturen
 1
-Veräussert der Kanton eine Infrastruktur, die ihm in Anwendung des
-vorliegenden Gesetzes übertragen wurde, innerhalb einer Frist von 50 Jahren
-ab Inkrafttreten des Gesetzes, hat der frühere Eigentümer Anspruch auf
-mindestens 50 Prozent des Gewinns.
+Veräussert der Staat eine Infrastruktur, die ihm in Anwendung des Gesetzes
+über die Krankenanstalten und -institutionen vom 12. Oktober 2006
+übertragen wurde, bis zum 31. Januar 2057, hat der frühere Eigentümer
+Anspruch auf mindestens 50 Prozent des Gewinns.
 2
 Der frühere Eigentümer oder, wenn es keinen solchen gibt, die
-Standortgemeinde der Infrastruktur erhält für eine Frist von 50 Jahren ab
-Inkrafttreten der vorliegenden Bestimmung ein Vorkaufsrecht.
+Standortgemeinde der Infrastruktur erhält bis zum 31. Januar 2057 ein
+Vorkaufsrecht.
 3
-Der Staatsrat bestimmt in einer Verordnung sowohl die Modalitäten für die
+Der Staatsrat präzisiert in einer Verordnung sowohl die Modalitäten für die
 Berechnung der Gewinnbeteiligung als auch die Modalitäten für die
 Ausübung des Vorkaufsrechts.
-Art. 51
-Steuerbefreiung
-Die Eigentumsübertragungen und Eintragungen des Vorkaufsrechts sind auf
-kommunaler und kantonaler Ebene steuer-, abgaben- und gebührenfrei.
 
 800.10
-- 14 -
+- 18 -
 
-Kapitel II:
+3. Kapitel:
 
-Lohn- und Sozialbedingungen des Personals der
-früheren kantonalen Krankenanstalten
+Kontrollen und Sanktionen
 
-Art. 52
-Personal der kantonalen Krankenanstalten a) Lohnbedingungen
+Art. 46
+Aufsicht und Kontrolle
+Die Krankenanstalten und -institutionen, die auf der Spitalliste stehen
+und/oder subventioniert werden, bilden Gegenstand von Kontrollen durch das
+Departement, die sich insbesondere über die Einhaltung des
+Leistungsauftrags, der Leistungsverträge, der Subventionierung und der
+Versorgungsqualität erstrecken.
+Art. 47
+Sanktionen
+Auf Antrag des Departements vermindert, suspendiert oder beendet der
+Staatsrat seine Beteiligung an der Finanzierung durch die Streichung von der
+Liste und seiner Subventionierung der Krankanstalten und -institutionen,
+wenn die vorgenommenen Kontrollen Verletzungen des vorliegenden
+Gesetzes aufdecken.
+
+4. Kapitel:
+
+Übergangs- und Schlussbestimmungen
+
+Art. 48
+Richtlinien
+Das Departement erlässt die zweckdienlichen Richtlinien für die Anwendung
+des vorliegenden Gesetzes.
+Art. 49
+Spital Chablais
+Bis zur Eröffnung des Spital Riviera-Chablais Waadt-Wallis als
+selbstständige, öffentlich-rechtliche Anstalt werden die Zuständigkeiten des
+Spital Wallis gemäss dem vorliegenden Gesetz ausgeübt, unter Vorbehalt von
+besonderen gesetzlichen Bestimmungen, welche die Zuständigkeiten der
+Waadtländer und Walliser Gesundheitsbehörden festlegen.
+Art. 50
+Änderungen des Gesundheitsgesetzes
+Das Gesundheitsgesetz vom 14. Februar 2008 (GSG/VS 800.1) wird wie folgt
+geändert:
+Art. 5 al. 1 et 4
+Staatsrat
 1
-Mit Inkrafttreten des vorliegenden Gesetzes gilt für das Personal der
-kantonalen Krankenanstalten die Lohnskala des Personals des GNW.
-2
-Die früheren Lohnbedingungen werden beibehalten, vorbehaltlich
-Änderungen des Pflichtenhefts.
-3
-Die Anwendungsmodalitäten sowie die Übergangsbestimmungen werden
-vom Staatsrat in einer Verordnung bestimmt.
-Art. 53
-b) Sozialbedingungen
-1
-Mit Inkrafttreten des vorliegenden Gesetzes gelten für das Personal der
-kantonalen Krankenanstalten die Sozialbedingungen des Personals des GNW.
-2
-Die Anwendungsmodalitäten sowie die Übergangsbestimmungen werden
-vom Staatsrat in einer Verordnung bestimmt.
-
-Kapitel III: Berufliche Vorsorge
-Art. 54
-1
-Mit Inkrafttreten des vorliegenden Gesetzes werden die aktiven Versicherten
-der kantonalen Krankenanstalten von der Vorsorgekasse für das Personal des
-Staates Wallis (VPSW) an die Vorsorgekasse Gesundheit Wallis (VKGW)
-übertragen.
-2
-Die Versicherten, die bei Inkrafttreten des vorliegenden Gesetzes eine Rente
-von der VPSW beziehen, bleiben Mitglieder dieser Vorsorgeeinrichtung.
-3
-Der Staatsrat bestimmt in einer Verordnung die besonderen Modalitäten für
-die kurz vor der Pension stehenden aktiven Versicherten.
+Der Staatsrat bestimmt mittels der Gesundheitsplanung die kantonale
+Gesundheitspolitik und übt die Aufsicht über die Organisation des kantonalen
+Gesundheitswesens aus. Er kann Gesundheitsregionen nach Versorgungsart
+festlegen.
 4
-Die Finanzierung des nicht vom Eigenkapital gedeckten Teils der
-Freizügigkeitsleistungen der Versicherten der kantonalen Krankenanstalten
-und -institutionen, die ins GNW übertragen werden, wird vom Kanton wie
-folgt übernommen:
-a) Zahlung eines Betrags von neun Millionen Franken im Rahmen eines
-spezifischen Budgetkredits für die Dienststelle für Gesundheitswesen im
-Jahr 2007;
-b) Zahlung des Restbetrages durch den Spezialfonds zur Finanzierung, wie er
-im Gesetz über die staatlichen Vorsorgeeinrichtungen vorgesehen ist.
-
-Kapitel IV: Schlussbestimmungen
-Art. 55
-Aufhebung der gesetzlichen Bestimmungen
-Alle Bestimmungen, die diesem Gesetz zuwiderlaufen, werden aufgehoben,
-insbesondere:
-a) das Dekret über das Gesundheitsnetz Wallis vom 4. September 2003;
-b) die Artikel 95 bis 112, 115 bis 124, 127 bis 130 des Gesundheitsgesetzes
-vom 9. Februar 1996.
+Der Staatsrat erstellt einen jährlichen Bericht zur Gesundheitspolitik
+zuhanden des Grossen Rates.
+Art. 6 al. 3, 4 et 5
+Gesundheitsdepartement
+3
+Es führt regelmässige Kontrollen der Krankenanstalten und -institutionen im
+Rahmen der zur Verfügung stehenden finanziellen Mittel und Ressourcen
+durch.
+4
+Es kann den Vollzug bestimmter Aufgaben an öffentliche oder private
+Organisationen und Institutionen delegieren und die delegierten Tätigkeiten,
+die zu erreichenden Ziele und die Art der Finanzierung festlegen, wobei die
 
 800.10
-- 15 Art. 56
+- 19 kantonale Gesundheitsplanung berücksichtigt wird.
+5
+Nötigenfalls kann das Departement externe Experten beiziehen.
+Art. 13 bis Walliser Gesundheitsobservatorium
+1
+Das
+Walliser
+Gesundheitsobservatorium
+wird
+beauftragt,
+gesundheitsrelevante Daten zu erfassen und auszuwerten. Es ist namentlich
+für die kantonalen und eidgenössischen statistischen Erhebungen im
+Gesundheitsbereich zuständig.
+2
+Es stellt die erfassten Informationen den Behörden, den Fachpersonen und
+der Öffentlichkeit zur Verfügung.
+3
+Das Gesundheitsobservatorium ist eine selbstständige öffentlich-rechtliche
+Anstalt.
+4
+Die berücksichtigten Ausgaben des Gesundheitsobservatoriums werden vom
+Kanton übernommen.
+5
+Der Staatsrat legt überdies in einer Verordnung die Zusammensetzung des
+Observatoriums, seine Tätigkeiten, seine Geschäftsführung und seine
+Finanzierung sowie die Koordination mit dem zuständigen kantonalen Amt
+für Statistik fest.
+Art. 84 al. 2 Gegenstand und Definition
+2
+Die öffentlichen oder privaten Krankenanstalten und -institutionen im Sinne
+des vorliegenden Gesetzes bezwecken die Förderung, die Verbesserung, die
+Erhaltung oder die Wiederherstellung der Gesundheit. Ihre Leistungen werden
+namentlich in den Bereichen der Prävention, der Diagnose, der Unterstützung
+und der kurativen und palliativen Pflege, der Behandlung, der Rehabilitation
+sowie des Transports, der Unterbringung und der Betreuung der Patienten
+erbracht.
+3. Kapitel Verpflichtungen der Krankenanstalten und -institutionen3
+Art. 90
+Meldepflicht
+1
+Ändern sich die Verhältnisse bezüglich der Bedingungen, die zur Erteilung
+der Bewilligung geführt haben, ist diese Änderung unverzüglich dem
+Departement mitzuteilen.
+2
+Jeder schwere Zwischenfall im Zusammenhang mit einer Behandlung oder
+den Patientenrechten muss unverzüglich dem Departement, gemeldet werden,
+welches diesen der Aufsichtskommission der Gesundheitsberufe oder der
+kantonalen Kommission für die Patientensicherheit und die Pflegequalität zur
+Vormeinung unterbreitet.
+Art. 91bis Sicherheits- und Qualitätsstandards
+1
+Die Krankenanstalten und -institutionen müssen die Sicherheits- und
+Qualitätsstandards einhalten, die national und international wissenschaftlich
+anerkannt sind, insbesondere was die jährlichen Fallzahlen anbelangt
+(kritische Menge).
+3
+
+Vor Artikel 90
+
+800.10
+- 20 Das Spital ist verpflichtet, einen Patienten in eine andere Anstalt in der
+Schweiz verlegen zu lassen, wenn eine Behandlung gemäss den Standards aus
+Absatz 1 des vorliegenden Artikels nicht gewährleistet werden kann.
+2
+
+Art. 91ter Qualitätssicherung
+1
+Die Krankenanstalten und -institutionen müssen über eine Qualitätssicherung
+verfügen.
+2
+Das Departement bestimmt den Inhalt der Qualitätssicherung für jede
+Krankenanstalt oder-institution unter Berücksichtigung der ausgeübten
+Tätigkeit.
+Art. 91quater Orientierung der Öffentlichkeit
+Die Spitäler veröffentlichen:
+a) die Daten in Bezug auf die Qualitätsindikatoren;
+b) die Liste seiner Chefärzte und Kaderärzte mit Angabe ihres Titels und
+Fachgebiets;
+c) die genehmigten Spitaltarife.
+
+Art. 51
+Aufhebung gesetzlicher Bestimmungen
+Alle Bestimmungen, die dem vorliegenden Gesetz zuwiderlaufen, werden
+aufgehoben, namentlich das Gesetz über die Krankenanstalten und
+-institutionen vom 12. Oktober 2006 (SGS/VS 800.10).
+Art. 52
 Inkrafttreten
 1
-Dieses Gesetz untersteht dem fakultativen Referendum.
+Dieser Rechtserlass untersteht dem fakultativen Referendum.
 2
-Der Staatsrat setzt den Zeitpunkt des Inkrafttretens dieses Gesetzes fest.
-So angenommen in zweiter Lesung im Grossen Rat in Sitten, den 12. Oktober
-2006.
-Der Präsident des Grossen Rates: Albert Bétrisey
+Der Staatsrat legt das Inkrafttreten fest.
+So angenommen in einziger Lesung (Art. 101 RGR) im Grossen Rat in Sitten,
+den 13. März 2014.
+Die Präsidentin des Grossen Rates: Marcelle Monnet-Terrettaz
 Der Chef des Parlamentsdienstes: Claude Bumann
 Titel und Änderungen
-1
-
-Aufgehoben durch das Dekret betreffend die
-Spitalfinanzierung vom 15.12.2011 (gültig
-längstens bis 31. Dezember 2014)
+Gesetz über die Krankenanstalten und
+-institutionen (GKAI) vom 13. März 2014
 
 Powered by TCPDF (www.tcpdf.org)
 
 Veröffentlichung
-GS/VS 2006
-Abl. Nr. 51/2011
+Abl. Nr. 15/2014;
+Abl. Nr. 39/2014
 
 Inkrafftreten
-1.02.2007
-1.01.2012
+01.01.2015
