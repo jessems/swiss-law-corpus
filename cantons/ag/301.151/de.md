@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "301.151"
 title: "Verordnung über die Gebühren in den Bereichen Gesundheit, Soziales und Zivilschutz"
 lang: "de"
-version: "2014-09-01"
-source: "https://www.lexfind.ch/tolv/764/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/766/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/195"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Gebühren in den Bereichen Gesundheit, Soziales
 und Zivilschutz *
-Vom 10. Juni 1991 (Stand 1. September 2014)
+Vom 10. Juni 1991 (Stand 1. Januar 2015)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 2 des Dekrets über die durch den Staat zu beziehenden Gebühren vom
@@ -392,6 +392,8 @@ Die Gebühren für die Lebensmittelkontrolle, für amtliche chemische, mikrobiel
 enzymatische, immunologische, sensorische und mikroskopische Untersuchungen
 sowie für Inspektionen richten sich nach dem Gebührentarif für die amtlichen Laboratorien der Lebensmittelkontrolle der Schweiz vom 10./11. September 1998, welcher beim Amt für Verbraucherschutz oder bei der Staatskanzlei eingesehen werden
 kann. *
+1bis
+Für die Ausfertigung der Verfügung bei Beanstandungen im Bereich der Lebensmittelkontrolle wird eine Kanzleigebühr von Fr. 30.– erhoben. *
 
 6
 
@@ -517,8 +519,7 @@ Fr. 5.60
 Federwild, Hasen, anderes Wild nach Aufwand pro
 Stunde
 Fr. 130.–
-i) * Trichinenuntersuchung bei Schlachttieren
-und Wildschweinen
+i) * Trichinenuntersuchung bei Schlachttieren und Wildschweinen
 Fr. 15.– zuzüglich Laborkosten
 4
 Die Gebühren für die Schlachttier- und Fleischuntersuchung in Betrieben mit geringer Kapazität durch tierärztliche Fleischkontrolleurinnen und Fleischkontrolleure
@@ -546,8 +547,7 @@ h)
 Federwild, Hasen, anderes Wild nach Aufwand pro
 Stunde
 Fr. 130.–
-i) * Trichinenuntersuchung bei Schlachttieren
-und Wildschweinen
+i) * Trichinenuntersuchung bei Schlachttieren und Wildschweinen
 Fr. 15.– zuzüglich Laborkosten
 5
 Die Gebühren für die Schlachttieruntersuchung im Herkunftsbestand durch tierärztliche Fleischkontrolleurinnen und Fleischkontrolleure betragen: *
@@ -636,6 +636,7 @@ vom 15. März 2011 2) richten sich nach Aufwand und betragen Fr. 150.– pro Stu
 § 12 * Projektgenehmigungen Schwimmbäder
 Die Gebühren für Projektgenehmigungen gemäss den Bestimmungen der Verordnung über die öffentlichen Bäder (Bäderverordnung, BäV) vom 21. März 2001 3)
 betragen Fr. 200.– bis Fr. 800.–.
+
 1
 
 1)
@@ -1086,6 +1087,7 @@ Beschluss
 25.06.2014
 25.06.2014
 25.06.2014
+17.12.2014
 
 14
 
@@ -1123,6 +1125,7 @@ Inkrafttreten
 01.09.2014
 01.09.2014
 01.09.2014
+01.01.2015
 
 Element
 § 2 Abs. 1, lit. a)
@@ -1158,6 +1161,7 @@ Element
 § 3 Abs. 3
 § 3a Abs. 1, lit. h)
 § 3a Abs. 1, lit. i)
+§ 8 Abs. 1bis
 
 Änderung
 geändert
@@ -1191,6 +1195,7 @@ geändert
 geändert
 aufgehoben
 geändert
+eingefügt
 eingefügt
 eingefügt
 
@@ -1228,6 +1233,7 @@ AGS 2014/4-7
 AGS 2014/4-7
 AGS 2014/4-7
 AGS 2014/4-7
+AGS 2014/6-22
 
 301.151
 
@@ -1559,6 +1565,7 @@ Element
 §8
 §8
 § 8 Abs. 1
+§ 8 Abs. 1bis
 § 8 Abs. 2
 § 8 Abs. 3
 §9
@@ -1596,6 +1603,7 @@ Beschluss
 20.11.1996
 04.07.2007
 23.11.2005
+17.12.2014
 04.07.2007
 04.07.2007
 23.11.2005
@@ -1631,6 +1639,7 @@ Inkrafttreten
 01.01.1997
 01.09.2007
 01.01.2006
+01.01.2015
 01.09.2007
 01.09.2007
 01.01.2006
@@ -1666,6 +1675,7 @@ Inkrafttreten
 totalrevidiert
 Titel geändert
 geändert
+eingefügt
 geändert
 eingefügt
 totalrevidiert
@@ -1701,6 +1711,7 @@ AGS Fundstelle
 AGS 1996 S. 381
 AGS 2007 S. 129
 AGS 2005 S. 747
+AGS 2014/6-22
 AGS 2007 S. 129
 AGS 2007 S. 129
 AGS 2005 S. 723
