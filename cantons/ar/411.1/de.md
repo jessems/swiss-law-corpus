@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "411.1"
 title: "Verordnung zum Gesetz über Schule und Bildung"
 lang: "de"
-version: "2013-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/411.1/versions/792/show_as_json"
+version: "2015-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/411.1/versions/901/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2183"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Gesetz über Schule und Bildung
 
 (Schulverordnung)
 
-vom 26.03.2001 (Stand 01.01.2013)
+vom 26.03.2001 (Stand 01.01.2015)
 
 Der Kantonsrat von Appenzell Ausserrhoden,
 
@@ -35,7 +35,7 @@ verordnet:
 
 ###### Art. 2 Volksschulangebote des Kantons
 
-<sup>1</sup> Der Kanton kann zentrale Schulen auf der Volksschulstufe führen, wenn nur wenig Lernende in jeder Gemeinde ein Schulangebot nutzen (z.B. nachobligatorische Schuljahre, Förderangebote, Sonderschulen) oder wenn eine Zusammenarbeit zwischen Gemeinden gemäss Art. 1 nicht sinnvoll oder möglich ist.
+<sup>1</sup> Der Kanton kann zentrale Schulen auf der Volksschulstufe führen, wenn nur wenig Lernende in jeder Gemeinde ein Schulangebot nutzen (z.B. Förderangebote, Sonderschulen) oder wenn eine Zusammenarbeit zwischen Gemeinden gemäss Art. 1 nicht sinnvoll oder möglich ist. \*
 
 <sup>2</sup> Führt der Kanton anstelle der Gemeinden Schulen auf der Volksschulstufe, leisten die entlasteten Gemeinden dafür kostendeckende Schulgelder, reduziert um den Betriebskostenbeitrag gemäss Art. 45 Schulgesetz.
 
@@ -75,7 +75,7 @@ verordnet:
 - b) integriertes Modell (heterogene Stammklassen; Niveaugruppen in einzelnen Fächern);
 - c) separatives Modell (Sekundarschule, Realschule).
 
-<sup>3</sup> Das zehnte Schuljahr wird durch eine Gemeinde allein, durch mehrere Gemeinden zusammen, durch den Kanton oder durch Vereinbarung in ausserkantonalen oder privaten Schulen angeboten.
+<sup>3</sup> … \*
 
 <sup>4</sup> Das Departement Bildung kann für die Sekundarstufe I andere Organisationsmodelle bewilligen. \*
 
@@ -143,37 +143,7 @@ verordnet:
 
 <sup>5</sup> Der Regierungsrat erlässt die notwendigen Weisungen. Er kann die Kompetenz an das Departement Bildung delegieren.
 
-###### Art. 13 Schulen der Sekundarstufe II a) Kantonsschule Trogen
-
-<sup>1</sup> Das Leistungsangebot (Produktegruppen) der Kantonsschule besteht aus:
-
-- a) Gymnasium mit je zweijähriger Grund- und Schwerpunktsausbildung (9.-12. Schuljahr);
-- b) \* Berufsfachschule Wirtschaft und Berufsmaturität;
-- c) \* Fachmittelschule mit Fachmaturität;
-- d) \* Nebenbetrieb (Mensa).
-
-<sup>2</sup> Die Kantonsschule kann zusätzlich führen:
-
-- a) \* Sekundarstufe I (7.–9. Schuljahr);
-- b) Angebote für Lernende mit besonderen Bedürfnissen und Begabungen auf der Sekundarstufe II;
-- c) Angebote im Rahmen der Erwachsenenbildung;
-- d) \* Brückenangebote.
-
-<sup>3</sup> Die zusätzlichen Angebote gemäss Abs. 2 sind vom Regierungsrat zu genehmigen. Sie sind in der Regel kostendeckend zu führen.
-
-<sup>4</sup> Die Lehrpläne halten sich beim Gymnasium an das eidgenössische Maturitätsanerkennungsreglement, bei der Berufsfachschule Wirtschaft und Berufsmaturität an den Rahmenlehrplan des Bundesamtes für Berufsbildung und Technologie und bei der Fachmittelschule an den Rahmenlehrplan der Erziehungsdirektorenkonferenz. \*
-
-<sup>5</sup> Der Betrieb der Kantonsschule orientiert sich an einem Tagesschulmodell.
-
-<sup>6</sup> Die Kantonsschule kann gegen entsprechende Entschädigung in allen Abteilungen auch ausserkantonale Lernende aufnehmen.
-
-<sup>7</sup> Der Kantonsrat bewilligt der Kantonsschule ein Globalbudget. Dies geschieht auf Basis des durch den Regierungsrat genehmigten Businessplans.
-
-###### Art. 14 b) Zusammenarbeit mit ausserkantonalen Mittelschulen
-
-<sup>1</sup> Der Regierungsrat kann mit andern Kantonen Vereinbarungen über eine Zusammenarbeit im Bereich der Mittelschulen, über den Schulbesuch von Lernenden in den entsprechenden Institutionen und über die Kostentragung abschliessen.
-
-###### Art. 15 \* …
+###### Art. 13–15 \* …
 
 ###### Art. 16 Musikschulen
 
@@ -241,18 +211,14 @@ verordnet:
 
 <sup>3</sup> Die Erziehungsberechtigten haben beim Departement Bildung ein Gesuch einzureichen. Gründe für einen abweichenden Schulort können unter anderem unzumutbare Schulwege sein.
 
-###### Art. 23 Beiträge der Erziehungsberechtigten und Studierenden
+###### Art. 23 Beiträge der Erziehungsberechtigten \*
 
-<sup>1</sup> In der Volksschule können von den Erziehungsberechtigten angemessene Kostenbeiträge verlangt werden für:
+<sup>1</sup> Von den Erziehungsberechtigten können angemessene Kostenbeiträge verlangt werden für: \*
 
 - a) spezielle obligatorische Schulveranstaltungen, insbesondere für Schulreisen, Schulverlegungen, Sportwochen und Sonderwochen;
 - b) ausserordentliche Materialkosten im Werken und in der Hauswirtschaft.
 
-<sup>2</sup> Allfällige Gebühren für Aufnahmeverfahren in die Mittelschule werden vom Regierungsrat festgelegt. \*
-
-<sup>3</sup> Besuchen Lernende aufgrund einer Vereinbarung des Kantons ausserkantonale Schulen der Sekundarstufe II, müssen die von der Schule bzw. von deren Standortkanton für die eigenen Lernenden festgelegten Kostenbeiträge und Gebühren von den Erziehungsberechtigten übernommen werden.
-
-<sup>4</sup> Für Studierende an Schulen der Tertiärstufe (Universitäten, Fachhochschulen, Höhere Fachschulen), für welche der Kanton aufgrund von Vereinbarungen das Schulgeld übernimmt, kann der Kantonsrat eine angemessene Kostenbeteiligung der Studierenden festlegen, insbesondere bei Zweitstudien und Nachdiplomstudien.
+<sup>2–4</sup> … \*
 
 <sup>5</sup> Von den Lernenden und Erziehungsberechtigten wird erwartet, dass sie sich persönlich für eine erfolgreiche Ausbildung einsetzen.
 
@@ -326,7 +292,7 @@ verordnet:
 
 ###### Art. 30 Schulversäumnisse, Urlaub
 
-<sup>1</sup> Bei Schulversäumnissen von Lernenden haben deren Erziehungsberechtigte der Klassenlehrperson eine schriftliche Begründung einzureichen. Volljährige Lernende unterzeichnen die Entschuldigung selber. \*
+<sup>1</sup> Bei Schulversäumnissen von Lernenden haben deren Erziehungsberechtigte der Klassenlehrperson eine schriftliche Begründung einzureichen. \*
 
 <sup>2</sup> Gesuche um Beurlaubung von Lernenden sind rechtzeitig an die Schulleitung zu richten. Diese entscheidet über die Bewilligung.
 
@@ -407,13 +373,13 @@ verordnet:
 
 ###### Art. 36 Lehrmittel
 
-<sup>1</sup> Der Einkauf und die Auslieferung der verbindlichen und empfohlenen Lehrmittel für die Volksschule erfolgt durch das Departement Bildung. Es kann diese Aufgabe der Lehrmittelverwaltung eines andern Kantons oder Privaten übertragen.
+<sup>1</sup> Der Einkauf und die Auslieferung der verbindlichen und empfohlenen Lehrmittel erfolgt durch das Departement Bildung. Es kann diese Aufgabe der Lehrmittelverwaltung eines andern Kantons oder Privaten übertragen. \*
 
 <sup>2</sup> Das Departement Bildung kann in Ausnahmefällen eigene Lehrmittel produzieren.
 
-<sup>3</sup> Die Abgabe der Lehrmittel an die Lernenden der Volksschule erfolgt in der Regel leihweise; ausgenommen ist das eigentliche Verbrauchsmaterial.
+<sup>3</sup> Die Abgabe der Lehrmittel an die Lernenden erfolgt in der Regel leihweise; ausgenommen ist das eigentliche Verbrauchsmaterial. \*
 
-<sup>4</sup> In der Volksschule übernehmen die Schulträger die Kosten für die Lehrmittel, ab der Sekundarstufe II die Lernenden.
+<sup>4</sup> Die Schulträger übernehmen die Kosten für die Lehrmittel. \*
 
 ###### Art. 37 Dauer des Schuljahres, Ferien
 
@@ -494,11 +460,11 @@ verordnet:
 
 # (9.) IX. Schulinstanzen
 
-###### Art. 47 Kantonale Kommissionen
+###### Art. 47 Volksschulkommission \*
 
-<sup>1</sup> Der Regierungsrat erlässt für die Volksschulkommission und die Mittelschulkommission Pflichtenhefte, in welchen die Aufgaben und Kompetenzen geregelt sind. \*
+<sup>1</sup> Der Regierungsrat erlässt für die Volksschulkommission ein Pflichtenheft, in welchem die Aufgaben und Kompetenzen geregelt sind. \*
 
-<sup>2</sup> Für die Vertretung der Lehrenden in den kantonalen Kommissionen gemäss Art. 48 und 49 Schulgesetz steht dem kantonalen Lehrerinnen- und Lehrerverein (Volksschulkommission) und dem Konvent der Kantonsschule (Mittelschulkommission) ein Vorschlagsrecht zu. \*
+<sup>2</sup> Für die Vertretung der Lehrenden in der Volksschulkommission steht dem kantonalen Lehrerinnen- und Lehrerverein ein Vorschlagsrecht zu. \*
 
 <sup>3</sup> Führt der Kanton an kantonalen Schulen Volksschulangebote gemäss Art. 5 Abs. 1 Satz 2 Schulgesetz, sind die Gemeinden, für welche der Kanton das Angebot führt, in den entsprechenden Aufsichtskommissionen vertreten.
 
@@ -614,15 +580,33 @@ Lf. Nr. / Abl. 1119
 | 20.02.2012 | 01.01.2013 | Art. 26 Abs. 2, d) | geändert | 1207 / 2012, S. 262 |
 | 20.02.2012 | 01.01.2013 | Art. 26 Abs. 2, e) | geändert | 1207 / 2012, S. 262 |
 | 20.02.2012 | 01.01.2013 | Art. 30 Abs. 1 | geändert | 1207 / 2012, S. 262 |
+| 24.03.2014 | 01.01.2015 | Art. 2 Abs. 1 | geändert | 1272 / 2014, S. 367 |
+| 24.03.2014 | 01.01.2015 | Art. 6 Abs. 3 | aufgehoben | 1272 / 2014, S. 367 |
+| 24.03.2014 | 01.01.2015 | Art. 13 | aufgehoben | 1272 / 2014, S. 367 |
+| 24.03.2014 | 01.01.2015 | Art. 14 | aufgehoben | 1272 / 2014, S. 367 |
+| 24.03.2014 | 01.01.2015 | Art. 23 | Titel geändert | 1272 / 2014, S. 367 |
+| 24.03.2014 | 01.01.2015 | Art. 23 Abs. 1 | geändert | 1272 / 2014, S. 367 |
+| 24.03.2014 | 01.01.2015 | Art. 23 Abs. 2 | aufgehoben | 1272 / 2014, S. 367 |
+| 24.03.2014 | 01.01.2015 | Art. 23 Abs. 3 | aufgehoben | 1272 / 2014, S. 367 |
+| 24.03.2014 | 01.01.2015 | Art. 23 Abs. 4 | aufgehoben | 1272 / 2014, S. 367 |
+| 24.03.2014 | 01.01.2015 | Art. 30 Abs. 1 | geändert | 1272 / 2014, S. 367 |
+| 24.03.2014 | 01.01.2015 | Art. 36 Abs. 1 | geändert | 1272 / 2014, S. 367 |
+| 24.03.2014 | 01.01.2015 | Art. 36 Abs. 3 | geändert | 1272 / 2014, S. 367 |
+| 24.03.2014 | 01.01.2015 | Art. 36 Abs. 4 | geändert | 1272 / 2014, S. 367 |
+| 24.03.2014 | 01.01.2015 | Art. 47 | Titel geändert | 1272 / 2014, S. 367 |
+| 24.03.2014 | 01.01.2015 | Art. 47 Abs. 1 | geändert | 1272 / 2014, S. 367 |
+| 24.03.2014 | 01.01.2015 | Art. 47 Abs. 2 | geändert | 1272 / 2014, S. 367 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 26.03.2001 | 01.08.2001 | Erstfassung | 1119 |
+| Art. 2 Abs. 1 | 24.03.2014 | 01.01.2015 | geändert | 1272 / 2014, S. 367 |
 | Art. 4 | 02.06.2008 | 01.08.2009 | totalrevidiert | 1084 / 2008, S. 495 |
 | Art. 5 Abs. 4 | 02.06.2008 | 01.08.2009 | geändert | 1084 / 2008, S. 495 |
 | Art. 6 Abs. 1 | 24.09.2007 | 01.01.2008 | geändert | 1055 / 2007, S. 993 |
+| Art. 6 Abs. 3 | 24.03.2014 | 01.01.2015 | aufgehoben | 1272 / 2014, S. 367 |
 | Art. 6 Abs. 4 | 24.09.2007 | 01.01.2008 | geändert | 1055 / 2007, S. 993 |
 | Art. 7 | 02.06.2008 | 01.08.2009 | totalrevidiert | 1084 / 2008, S. 495 |
 | Art. 8 | 24.09.2007 | 01.01.2008 | Titel geändert | 1025 / 2007, S. 1012 |
@@ -650,12 +634,14 @@ Lf. Nr. / Abl. 1119
 | Art. 11 Abs. 7 | 24.09.2007 | 01.01.2008 | geändert | 1025 / 2007, S. 1012 |
 | Art. 12 | 24.09.2007 | 01.01.2008 | aufgehoben | 1025 / 2007, S. 1012 |
 | Art. 12a | 02.06.2008 | 01.08.2009 | eingefügt | 1084 / 2008, S. 495 |
+| Art. 13 | 24.03.2014 | 01.01.2015 | aufgehoben | 1272 / 2014, S. 367 |
 | Art. 13 Abs. 1, b) | 13.09.2004 | 01.10.2004 | geändert | 899 / 2004, S. 807 |
 | Art. 13 Abs. 1, c) | 13.09.2004 | 01.10.2004 | geändert | 899 / 2004, S. 807 |
 | Art. 13 Abs. 1, d) | 13.09.2004 | 01.10.2004 | geändert | 899 / 2004, S. 807 |
 | Art. 13 Abs. 2, a) | 24.09.2007 | 01.01.2008 | geändert | 1055 / 2007, S. 993 |
 | Art. 13 Abs. 2, d) | 24.09.2007 | 01.01.2008 | geändert | 1055 / 2007, S. 993 |
 | Art. 13 Abs. 4 | 13.09.2004 | 01.10.2004 | geändert | 899 / 2004, S. 807 |
+| Art. 14 | 24.03.2014 | 01.01.2015 | aufgehoben | 1272 / 2014, S. 367 |
 | Art. 15 | 24.09.2007 | 01.01.2008 | aufgehoben | 1055 / 2007, S. 993 |
 | Art. 17 | 24.09.2007 | 01.01.2008 | aufgehoben | 1055 / 2007, S. 993 |
 | Art. 22 Abs. 1 | 02.06.2008 | 01.08.2009 | geändert | 1084 / 2008, S. 495 |
@@ -663,11 +649,17 @@ Lf. Nr. / Abl. 1119
 | Art. 22 Abs. 1<sup>ter</sup> | 02.06.2008 | 01.08.2009 | eingefügt | 1084 / 2008, S. 495 |
 | Art. 22 Abs. 1<sup>quater</sup> | 02.06.2008 | 01.08.2009 | eingefügt | 1084 / 2008, S. 495 |
 | Art. 22 Abs. 1<sup>quinquies</sup> | 02.06.2008 | 01.08.2009 | eingefügt | 1084 / 2008, S. 495 |
+| Art. 23 | 24.03.2014 | 01.01.2015 | Titel geändert | 1272 / 2014, S. 367 |
+| Art. 23 Abs. 1 | 24.03.2014 | 01.01.2015 | geändert | 1272 / 2014, S. 367 |
 | Art. 23 Abs. 2 | 24.09.2007 | 01.01.2008 | geändert | 1055 / 2007, S. 993 |
+| Art. 23 Abs. 2 | 24.03.2014 | 01.01.2015 | aufgehoben | 1272 / 2014, S. 367 |
+| Art. 23 Abs. 3 | 24.03.2014 | 01.01.2015 | aufgehoben | 1272 / 2014, S. 367 |
+| Art. 23 Abs. 4 | 24.03.2014 | 01.01.2015 | aufgehoben | 1272 / 2014, S. 367 |
 | Art. 26 Abs. 2, d) | 20.02.2012 | 01.01.2013 | geändert | 1207 / 2012, S. 262 |
 | Art. 26 Abs. 2, e) | 20.02.2012 | 01.01.2013 | geändert | 1207 / 2012, S. 262 |
 | Art. 29 | 02.06.2008 | 01.08.2009 | aufgehoben | 1090 / 2008, S. 500 |
 | Art. 30 Abs. 1 | 20.02.2012 | 01.01.2013 | geändert | 1207 / 2012, S. 262 |
+| Art. 30 Abs. 1 | 24.03.2014 | 01.01.2015 | geändert | 1272 / 2014, S. 367 |
 | Art. 30 Abs. 3 | 02.06.2008 | 01.08.2009 | geändert | 1084 / 2008, S. 495 |
 | Art. 30 Abs. 4 | 02.06.2008 | 01.08.2009 | aufgehoben | 1084 / 2008, S. 495 |
 | Art. 33 Abs. 6 | 02.06.2008 | 01.08.2009 | geändert | 1084 / 2008, S. 495 |
@@ -678,6 +670,9 @@ Lf. Nr. / Abl. 1119
 | Art. 35 Abs. 4 | 02.06.2008 | 01.08.2009 | aufgehoben | 1084 / 2008, S. 495 |
 | Art. 35a | 02.06.2008 | 01.08.2009 | eingefügt | 1084 / 2008, S. 495 |
 | Art. 35b | 02.06.2008 | 01.08.2009 | eingefügt | 1084 / 2008, S. 495 |
+| Art. 36 Abs. 1 | 24.03.2014 | 01.01.2015 | geändert | 1272 / 2014, S. 367 |
+| Art. 36 Abs. 3 | 24.03.2014 | 01.01.2015 | geändert | 1272 / 2014, S. 367 |
+| Art. 36 Abs. 4 | 24.03.2014 | 01.01.2015 | geändert | 1272 / 2014, S. 367 |
 | Art. 41 | 24.09.2007 | 01.01.2008 | aufgehoben | 1055 / 2007, S. 993 |
 | Art. 44 Abs. 2 | 24.09.2007 | 01.01.2008 | aufgehoben | 1025 / 2007, S. 1012 |
 | Art. 44 Abs. 3 | 24.09.2007 | 01.01.2008 | aufgehoben | 1025 / 2007, S. 1012 |
@@ -688,8 +683,11 @@ Lf. Nr. / Abl. 1119
 | Art. 45 Abs. 3 | 24.09.2007 | 01.01.2008 | eingefügt | 1025 / 2007, S. 1012 |
 | Art. 46 Abs. 1 | 14.06.2004 | 01.10.2004 | geändert | 872 / 2004, S. 549 |
 | Art. 46 Abs. 2 | 14.06.2004 | 01.10.2004 | geändert | 872 / 2004, S. 549 |
+| Art. 47 | 24.03.2014 | 01.01.2015 | Titel geändert | 1272 / 2014, S. 367 |
 | Art. 47 Abs. 1 | 24.09.2007 | 01.01.2008 | geändert | 1055 / 2007, S. 993 |
+| Art. 47 Abs. 1 | 24.03.2014 | 01.01.2015 | geändert | 1272 / 2014, S. 367 |
 | Art. 47 Abs. 2 | 24.09.2007 | 01.01.2008 | geändert | 1055 / 2007, S. 993 |
+| Art. 47 Abs. 2 | 24.03.2014 | 01.01.2015 | geändert | 1272 / 2014, S. 367 |
 | Art. 53 | 02.06.2008 | 01.08.2009 | totalrevidiert | 1090 / 2008, S. 500 |
 
 [^1]: Schulgesetz (bGS 411.0)
