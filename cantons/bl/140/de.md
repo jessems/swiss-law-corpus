@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "140"
 title: "Gesetz über die Organisation des Regierungsrates und der kantonalen Verwaltung"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/13031/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/13037/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3204"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Gesetz
 über die Organisation des Regierungsrates und der kantonalen Verwaltung (Verwaltungsorganisationsgesetz)
-Vom 6. Juni 1983 (Stand 1. Januar 2014)
+Vom 6. Juni 1983 (Stand 1. Januar 2015)
 
 Der Landrat des Kantons Basel-Landschaft beschliesst: 1)
 
@@ -384,9 +384,9 @@ Jeder Vorgesetzte organisiert und leitet die ihm unterstellte Verwaltungseinheit
 Der Regierungsrat erlässt Richtlinien für die Verwaltungsführung.
 3.3 Stabsstellen der Direktionen
 § 35
-Das Direktionssekretariat
+Das Generalsekretariat *
 1
-Das Direktionssekretariat ist die allgemeine Stabsstelle der Direktion.
+Das Generalsekretariat ist die allgemeine Stabsstelle der Direktion. *
 2
 Es können ihm auch andere als Stabsaufgaben übertragen werden.
 § 36
@@ -815,6 +815,36 @@ aufgehoben
 
 GS 37.1080
 
+13.02.2014
+
+01.01.2015
+
+§ 35
+
+Titel geändert
+
+GS 2014.067
+
+13.02.2014
+
+01.01.2015
+
+§ 35 Abs. 1
+
+geändert
+
+GS 2014.067
+
+13.02.2014
+
+01.01.2015
+
+Anhang 1
+
+Name und Inhalt geändert
+
+GS 2014.067
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 28.436
@@ -903,6 +933,26 @@ GS 36.874
 totalrevidiert
 
 GS 36.874
+
+§ 35
+
+13.02.2014
+
+01.01.2015
+
+Titel geändert
+
+GS 2014.067
+
+§ 35 Abs. 1
+
+13.02.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.067
 
 § 38 Abs. 1
 
@@ -1054,6 +1104,16 @@ aufgehoben
 
 GS 32.75
 
+Anhang 1
+
+13.02.2014
+
+01.01.2015
+
+Name und Inhalt geändert
+
+GS 2014.067
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 28.436
@@ -1088,6 +1148,14 @@ GS-Nr.
 In Kraft seit
 
 Bemerkungen
+
+13.02.2014
+
+2014.067
+
+01.01.2015
+
+LRV 2013-198
 
 22.03.2012
 
