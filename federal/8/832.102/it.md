@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/3867_3867_3867"
 title: "Ordinanza del 27 giugno 1995 sull'assicurazione malattie (OAMal)"
 short: "OAMal"
 lang: "it"
-version: "2014-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3867_3867_3867/20141101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3867_3867_3867-20141101-it-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3867_3867_3867/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3867_3867_3867-20150101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’assicurazione malattie
 832.102
 
 (OAMal)
-del 27 giugno 1995 (Stato 1° novembre 2014)
+del 27 giugno 1995 (Stato 1° gennaio 2015)
 
 Il Consiglio federale svizzero,
 visto l’articolo 81 della legge federale del 6 ottobre 20001 sulla parte generale del
@@ -43,6 +43,7 @@ a.6 gli stranieri con permesso di soggiorno di breve durata o di dimora ai sensi
 degli articoli 32 e 33 della legge federale del 16 dicembre 20057 sugli stranieri (LStr), valevole almeno tre mesi;
 b.8 gli stranieri esercitanti un’attività lucrativa dipendente con permesso di soggiorno di breve durata valevole meno di tre mesi, se non beneficiano di una
 copertura assicurativa equivalente per le cure in Svizzera;
+
 RU 1995 3867
 1
 RS 830.1
@@ -2247,11 +2248,7 @@ d.157 dispongono delle attrezzature corrispondenti al loro campo d’attività;
 e.158 partecipano alle misure di controllo di qualità di cui all’articolo 77, intese a
 garantire, nell’ambito del loro campo d’attività, l’effettuazione di cure di
 buona qualità e adeguate.
-Art. 52a159
 
-Organizzazioni di fisioterapia
-
-Le organizzazioni di fisioterapia sono autorizzate se:
 151
 152
 153
@@ -2260,7 +2257,6 @@ Le organizzazioni di fisioterapia sono autorizzate se:
 156
 157
 158
-159
 
 Nuovo testo giusta il n. I dell’O del 17 set. 1997, in vigore dal 1° gen. 1998
 (RU 1997 2272).
@@ -2278,14 +2274,17 @@ Nuovo testo giusta il n. I dell’O del 17 set. 1997, in vigore dal 1° gen. 199
 (RU 1997 2272).
 Nuovo testo giusta il n. I dell’O del 17 set. 1997, in vigore dal 1° gen. 1998
 (RU 1997 2272).
-Introdotto dal n. I dell’O del 24 giu. 2009, in vigore dal 1° ago. 2009 (RU 2009 3525).
 
 33
 
 832.102
+Art. 52a159
 
 Assicurazione contro le malattie e gli infortuni
 
+Organizzazioni di fisioterapia
+
+Le organizzazioni di fisioterapia sono autorizzate se:
 a.
 
 sono riconosciute giusta la legislazione del Cantone in cui esercitano;
@@ -2346,6 +2345,7 @@ Principio
 
 1 Sono autorizzati quali laboratori gli istituti che:
 
+159
 160
 
 34
@@ -2367,17 +2367,18 @@ d.
 adempiono le altre condizioni stabilite per i laboratori dalla legislazione
 della Confederazione o del Cantone;
 
-e.
-
-sono riconosciuti dall’UFSP, se eseguono analisi per la diagnosi di malattie
-trasmissibili;
-
+Introdotto dal n. I dell’O del 24 giu. 2009, in vigore dal 1° ago. 2009 (RU 2009 3525).
 Introdotto dal n. I dell’O del n. I dell’O del 4 lug. 2012, in vigore dal 1° gen. 2013
 (RU 2012 4089).
 
 Assicurazione malattie. O
 
+e.
+
 832.102
+
+sono riconosciuti dall’UFSP, se eseguono analisi per la diagnosi di malattie
+trasmissibili;
 
 ebis.161 dispongono di una corrispondente autorizzazione dell’UFSP se eseguono
 esami citogenetici o genetico-molecolari;
@@ -2429,11 +2430,6 @@ a.
 
 sono posti sotto la direzione di un medico, di un farmacista o di un responsabile con formazione universitaria in scienze naturali, riconosciuta dal dipartimento;
 
-b.
-
-il direttore ai sensi della lettera a attesta una formazione di perfezionamento
-in analisi di laboratorio, definita dal dipartimento.
-
 161
 
 Introdotta dall’art. 37 n. 2 dell’O del 14 feb. 2007 sugli esami genetici sull’essere umano,
@@ -2445,8 +2441,12 @@ in vigore dal 1° apr. 2007 (RU 2007 651).
 35
 
 832.102
+b.
 
 Assicurazione contro le malattie e gli infortuni
+
+il direttore ai sensi della lettera a attesta una formazione di perfezionamento
+in analisi di laboratorio, definita dal dipartimento.
 
 4 Per l’esecuzione di determinate analisi, il dipartimento può stabilire esigenze sup-
 
@@ -2760,24 +2760,23 @@ Art. 59abis 173 Fatturazione nel settore ambulatoriale e nei settori della
 riabilitazione e della psichiatria
 Per il settore ambulatoriale e per i settori della riabilitazione e della psichiatria il
 dipartimento emana disposizioni d’esecuzione sulla rilevazione, il trattamento e la
-trasmissione delle diagnosi e delle procedure, nel rispetto del principio della proporzionalità.
+trasmissione delle diagnosi e delle procedure, nel rispetto del principio della proporzionalità. A questo scopo il dipartimento stabilisce le classificazioni per la codifica
+applicabili in tutta la Svizzera.
 Art. 59ater 174 Misure atte a proteggere i dati e conservazione
 1 Per l’elaborazione delle indicazioni mediche ai sensi dell’articolo 59 capoverso 1,
 
 gli assicuratori prendono le misure tecniche e organizzative atte a proteggere i dati,
-in particolare quelle secondo gli articoli 21 e 22 dell’ordinanza del 14 giugno
-1993175 relativa alla legge federale sulla protezione dei dati.
+
 171
 172
 173
 
 RS 431.012.1
 RS 235.1
-Introdotto dal n. I dell’O del n. I dell’O del 4 lug. 2012, in vigore dal 1° gen. 2013
-(RU 2012 4089).
-174 Introdotto dal n. I dell’O del n. I dell’O del 4 lug. 2012, in vigore dal 1° gen. 2013
-(RU 2012 4089).
-175 RS 235.11
+Introdotto dal n. I dell’O del 4 lug. 2012 (RU 2012 4089). Nuovo testo giusta il n. I dell’O
+del 14 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4391). Vedi anche le disp. trans. di
+detta mod. alla fine del presente testo.
+174 Introdotto dal n. I dell’O del 4 lug. 2012, in vigore dal 1° gen. 2013 (RU 2012 4089).
 
 40
 
@@ -2785,6 +2784,8 @@ Assicurazione malattie. O
 
 832.102
 
+in particolare quelle secondo gli articoli 21 e 22 dell’ordinanza del 14 giugno
+1993175 relativa alla legge federale sulla protezione dei dati.
 2 Se le indicazioni mediche ai sensi dell’articolo 59 capoverso 1 non sono conservate
 
 sotto forma criptata, le generalità degli assicurati sono sostituite da uno pseudonimo
@@ -2832,7 +2833,28 @@ competenti devono essere informate dei risultati di dette verifiche.
 3 L’autorità competente applica per analogia i capoversi 1 e 2 all’atto di stabilire le
 tariffe previste negli articoli 43 capoverso 5, 47 o 48 della legge.
 
+175
+176
+177
+178
+179
+180
+
+RS 235.11
+Originario avanti art. 59a. Introdotto dal n. I dell’O del 17 set. 1997, in vigore dal
+1° gen. 1998 (RU 1997 2272).
+RU 1997 2440
+Originario avanti art. 59a. Introdotto dal n. I dell’O del 17 set. 1997, in vigore dal
+1° gen. 1998 (RU 1997 2272).
+Introdotto dal n. I 8 dell’O del 18 ago. 2004, vigore il 1° set. 2004 (RU 2004 4037).
+Introdotto dal n. I dell’O del 27 giu. 2007, in vigore dal 1° ago. 2007 (RU 2007 3573).
+
+41
+
+832.102
 Art. 59d181
+
+Assicurazione contro le malattie e gli infortuni
 
 Importi forfettari riferiti alle prestazioni
 
@@ -2841,30 +2863,6 @@ Importi forfettari riferiti alle prestazioni
 parti contraenti sottopongono la convenzione tariffale all’approvazione del
 Consiglio federale conformemente agli articoli 46 capoverso 4 e 49 capoverso 2
 della legge. La convenzione tariffale include la struttura tariffale uniforme e le
-
-176
-177
-178
-179
-180
-181
-
-Originario avanti art. 59a. Introdotto dal n. I dell’O del 17 set. 1997, in vigore dal
-1° gen. 1998 (RU 1997 2272).
-RU 1997 2440
-Originario avanti art. 59a. Introdotto dal n. I dell’O del 17 set. 1997, in vigore dal
-1° gen. 1998 (RU 1997 2272).
-Introdotto dal n. I 8 dell’O del 18 ago. 2004, vigore il 1° set. 2004 (RU 2004 4037).
-Introdotto dal n. I dell’O del 27 giu. 2007, in vigore dal 1° ago. 2007 (RU 2007 3573).
-Introdotto dal n. I dell’O del 22 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5097).
-Vedi anche le disp. fin. di detta mod. alla fine del presente testo.
-
-41
-
-832.102
-
-Assicurazione contro le malattie e gli infortuni
-
 modalità di applicazione della tariffa. Alla richiesta di approvazione vanno allegati,
 in particolare, i seguenti documenti:
 a.
@@ -2912,12 +2910,14 @@ nuovo importo all’approvazione del Consiglio federale.
 
 analogia l’articolo 49a capoversi 1 e 2 della legge.
 
-182
-
-42
+181
 
 Introdotto dal n. I dell’O del 22 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5097).
 Vedi anche le disp. fin. di detta mod. alla fine del presente testo.
+182 Introdotto dal n. I dell’O del 22 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5097).
+Vedi anche le disp. fin. di detta mod. alla fine del presente testo.
+
+42
 
 Assicurazione malattie. O
 
@@ -5669,7 +5669,6 @@ assicurate.
 
 Titolo 2: ...
 Art. 123 a 126340
-Abrogati
 
 Parte quarta: Decisione, spese di comunicazione e pubblicazione
 di dati341
@@ -6184,11 +6183,10 @@ zione dei dati certificato ai sensi dell’articolo 59a capoverso 6. Fino a quan
 l’assicuratore non dispone di un servizio di ricezione dei dati certificato, una trasmissione sistematica secondo l’articolo 59a capoverso 3 di indicazioni mediche è
 unicamente possibile se queste indicazioni sono trasmesse direttamente al medico di
 fiducia ai sensi dell’articolo 57 della legge.
-2 Entro il 31 dicembre 2014, per il settore ambulatoriale e per i settori della riabili-
+2 I fornitori di prestazioni nel settore ambulatoriale e nei settori della riabilitazione e
 
-tazione e della psichiatria, il dipartimento emana disposizioni sulla rilevazione, il
-trattamento e la trasmissione delle diagnosi e delle procedure e pubblica le classificazioni per la codifica applicabili in tutta la Svizzera. Fino alla pubblicazione delle
-classificazioni applicabili, i fornitori di prestazioni nel settore ambulatoriale e nei
+della psichiatria trasmettono le diagnosi e le procedure secondo le modalità e le
+
 384
 385
 386
@@ -6209,30 +6207,29 @@ Assicurazione malattie. O
 
 832.102
 
-settori della riabilitazione e della psichiatria trasmettono le diagnosi e le procedure
-secondo le modalità e le codifiche fissate nelle convenzioni tariffali applicabili.
+codifiche convenute nelle convenzioni tariffali applicabili fino a quando il dipartimento non ha fissato le classificazioni ad essi applicabili (art. 59abis).390
 
-Disposizione transitoria della modifica dell’8 maggio 2013390
+Disposizione transitoria della modifica dell’8 maggio 2013391
 L’articolo 65f si applica parimenti alle domande di estensione dell’indicazione e di
 modificazione o soppressione di una limitazione ancora pendenti presso l’UFSP al
 momento dell’entrata in vigore della presente modifica.
 
-Disposizioni transitorie della modifica del 29 novembre 2013391
+Disposizioni transitorie della modifica del 29 novembre 2013392
 1 Le esenzioni decise dai Cantoni in virtù dell’articolo 2 capoverso 4bis rimangono
 
 valide fino alla loro scadenza.
 2 Alle prestazioni fornite prima del 1° marzo 2014 è applicabile l’articolo 104 capo-
 
-verso 2 lettera c nella versione della modifica del 3 dicembre 2010392. Determinante
+verso 2 lettera c nella versione della modifica del 3 dicembre 2010393. Determinante
 è la data del trattamento.
 
 390
-391
-392
 
-RU 2013 1353
-RU 2013 4523
-RU 2010 6161
+Nuovo testo giusta il n. II dell’O del 14 nov. 2014, in vigore dal 1° gen. 2015
+(RU 2014 4391).
+391 RU 2013 1353
+392 RU 2013 4523
+393 RU 2010 6161
 
 93
 
@@ -6240,7 +6237,7 @@ RU 2010 6161
 
 Assicurazione contro le malattie e gli infortuni
 
-Allegato 1393
+Allegato 1394
 (art. 71)
 
 Tasse per l’iscrizione nell’elenco delle specialità
@@ -6281,7 +6278,7 @@ g. riesame
 2. tassa annuale per ogni medicamento ammesso e per ogni imballaggio
 iscritto
 
-393
+394
 
 94
 
@@ -6292,13 +6289,12 @@ Introdotto dal n. II dell’O dell’8 mag. 2013, in vigore dal 1° gen. 2014 (R
 Assicurazione malattie. O
 
 832.102
-Allegato 2394
+Allegato 2395
 
 Abrogazione e modifica di ordinanze
 
 1. Sono abrogate:
 
-394
 395
 396
 397
@@ -6307,49 +6303,50 @@ Abrogazione e modifica di ordinanze
 400
 401
 402
+403
 
 a.
 
-l’ordinanza I del 22 dicembre 1964395 sull’assicurazione contro le malattie
+l’ordinanza I del 22 dicembre 1964396 sull’assicurazione contro le malattie
 concernente la contabilità e il controllo delle casse malati e delle federazioni
 di riassicurazione riconosciute dalla Confederazione, come pure il calcolo
 dei sussidi federali;
 
 b.
 
-l’ordinanza II del 22 dicembre 1964396 sull’assicurazione contro le malattie
+l’ordinanza II del 22 dicembre 1964397 sull’assicurazione contro le malattie
 concernente l’assicurazione collettiva esercitata dalle casse malati riconosciute dalla Confederazione;
 
 c.
 
-l’ordinanza III del 15 gennaio 1965397 sull’assicurazione contro le malattie
+l’ordinanza III del 15 gennaio 1965398 sull’assicurazione contro le malattie
 concernente le prestazioni delle casse malati e delle federazioni di riassicurazione riconosciute dalla Confederazione;
 
 d.
 
-l’ordinanza IV del 15 gennaio 1965398 sull’assicurazione contro le malattie
+l’ordinanza IV del 15 gennaio 1965399 sull’assicurazione contro le malattie
 concernente il riconoscimento, per la medesima, dei certificati cantonali
 d’idoneità rilasciati ai chiropratici;
 
 e.
 
-l’ordinanza V del 2 febbraio 1965399 sull’assicurazione contro le malattie
+l’ordinanza V del 2 febbraio 1965400 sull’assicurazione contro le malattie
 concernente il riconoscimento delle casse malati e delle federazioni di riassicurazione come pure la loro sicurezza finanziaria;
 
 f.
 
-l’ordinanza VI dell’11 marzo 1966400 sull’assicurazione contro le malattie
+l’ordinanza VI dell’11 marzo 1966401 sull’assicurazione contro le malattie
 concernente l’autorizzazione data al personale sanitario ausiliario di esercitare a carico dell’assicurazione contro le malattie;
 
 g.
 
-l’ordinanza VII del 29 marzo 1966401 sull’assicurazione contro le malattie
+l’ordinanza VII del 29 marzo 1966402 sull’assicurazione contro le malattie
 concernente l’autorizzazione data ai laboratori di eseguire analisi a carico
 dell’assicurazione contro le malattie;
 
 h.
 
-l’ordinanza VIII del 30 ottobre 1968402 sull’assicurazione contro le malattie
+l’ordinanza VIII del 30 ottobre 1968403 sull’assicurazione contro le malattie
 concernente la scelta dei medicamenti e delle analisi;
 
 Originario all.
@@ -6371,14 +6368,14 @@ i.
 
 Assicurazione contro le malattie e gli infortuni
 
-l’ordinanza del 22 novembre 1989403 concernente l’esercizio di altri generi
+l’ordinanza del 22 novembre 1989404 concernente l’esercizio di altri generi
 d’assicurazione da parte delle casse malati riconosciute.
 
 2. a 10.
-...404
+...405
 
-403
 404
+405
 
 96
 
