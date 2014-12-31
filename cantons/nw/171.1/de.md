@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "171.1"
 title: "Gesetz über Organisation und Verwaltung der Gemeinden"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/67431/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/67435/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13143"
 format: "pdf"
 ---
@@ -602,8 +602,8 @@ Art. 46
 1 Jedes zur Beratung gelangende Geschäft wird zunächst vom Antragsteller erläutert.
 2 Mit Zustimmung der Gemeindeversammlung können zur Erläuterung einzelner Geschäfte Sachverständige ohne
 Stimmrecht beigezogen werden.
-3 Die Mitwirkung nicht stimmberechtigter Einsprecher und Grundeigentümer bei der Beratung von Zonenplan sowie
-Bau- und Zonenreglement richtet sich nach Art. 82 des Baugesetzes 4 . 18
+3 Die Mitwirkung von nicht stimmberechtigten, einwendenden Personen sowie der Grundeigentümerinnen und
+Grundeigentümer bei der Beratung des Zonenplans und des Bau- und Zonenreglements richtet sich nach der Planungsund Baugesetzgebung 4 . 37
 
 Art. 47
 
@@ -637,9 +637,9 @@ Art. 50
 b) Gegen-, Abänderungs- und Verwerfungsanträge
 
 1 Gegen-, Abänderungs- und Verwerfungsanträge können von jedem Aktivbürger gestellt werden.
-2 Beim Erlass oder bei der Änderung des Zonenplans oder eines Bebauungsplans sowie der zugehörigen Vorschriften
+2 Beim Erlass oder bei der Änderung des Zonenplans oder eines Bebauungsplans sowie der zugehörigen
 
-richtet sich das Verfahren gemäss Art. 82 beziehungsweise Art. 90 des Baugesetzes 4 . 18
+Bestimmungen richtet sich das Verfahren nach der Planungs- und Baugesetzgebung 4 . 37
 Art. 51
 
 6. Ordnungsruf, Wortentzug
@@ -2325,10 +2325,8 @@ IV.
 
 FINANZHAUSHALT DER GEMEINDEN
 
-Art. 175 –202
+Art. 175–202 … 34
 V.
-
-… 34
 
 DIE AUFSICHT DES KANTONS
 
@@ -2876,3 +2874,7 @@ Fassung gemäss Landratsbeschluss vom 9. Juni 2010, A 2010, 1031, 1575; in Kraft
 36
 
 Fassung gemäss Landratsbeschluss vom 26. September 2012, A 2012, 1467, 1915; in Kraft seit 1. Januar 2013
+
+37
+
+Fassung gemäss Landratsbeschluss vom 21. Mai 2014, A 2014, 874, 2227, 2228; in Kraft seit 1. Januar 2015
