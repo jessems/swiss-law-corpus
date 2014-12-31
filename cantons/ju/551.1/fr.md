@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "551.1"
 title: "Loi sur la police cantonale"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/50502/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/50504/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9547"
 format: "pdf"
 ---
@@ -138,7 +138,7 @@ d'exécution
 Art. 9 Une ordonnance d'exécution donne les précisions utiles sur :
 a) les tâches et l'organisation de la police cantonale;
 b) les attributions, les devoirs et les droits des agents du corps de police;
-c) le pouvoir disciplinaire;
+c) …10);
 d) les traitements, les indemnités et le logement;
 e) l'armement, l'habillement et l'équipement du corps de police;
 f) les mutations;
@@ -321,9 +321,8 @@ saisis.6)
 III. Statut des membres de la police cantonale
 Principe
 
-Art. 24 Sous réserve des présentes dispositions, les membres de la police
-cantonale sont soumis aux lois et règlements qui fixent le statut et le
-traitement des fonctionnaires de l'Etat.
+Art. 2411) Sous réserve des présentes dispositions, les membres de la
+police cantonale sont soumis à la législation sur le personnel de l'Etat.
 Art. 25 1 Chaque membre de la police cantonale jouit du respect de ses
 droits fondamentaux, notamment du respect de sa dignité, de sa personne
 et de sa vie privée.
@@ -340,6 +339,7 @@ personne de citoyenneté suisse ou au bénéfice d'un permis d'établissement
 de type C qui a l'exercice des droits civils, jouit d'une bonne réputation,
 d'une bonne santé et remplit les conditions suivantes :
 a) être âgée de 20 à 28 ans au plus;
+
 6
 
 551.1
@@ -430,18 +430,7 @@ doit porter la déposition des agents de la police cantonale.
 
 Les mêmes règles s'appliquent à la production en justice de pièces
 officielles et à la remise d'attestations.
-Sanctions
-disciplinaires
-
-Art. 33 1 Toute violation d'un devoir de service ou de fonction est réprimée
-selon la loi sur le statut des magistrats, fonctionnaires et employés de la
-République et Canton du Jura4).
-2
-
-Les autorités judiciaires peuvent signaler au Gouvernement les
-manquements d'un organe de police judiciaire propres à entraîner une
-sanction disciplinaire.
-
+Art. 3310)
 IV. Principes régissant l'intervention de la police
 En général
 
@@ -455,10 +444,6 @@ Art. 35 Tout agent du corps de police se conforme aux ordres reçus sauf
 s'ils sont manifestement contraires aux principes de l'article 34 ou émanent
 d'une autorité qui ne dispose pas de compétences pour en donner.
 
-8
-
-551.1
-
 Légitimation
 et droit
 d'identification
@@ -467,6 +452,11 @@ Art. 36 1 Les agents de la police cantonale ont le droit d'exiger que toute
 personne qu'ils interpellent dans l'intérêt public établisse son identité. Ils
 doivent faire connaître préalablement leur qualité en présentant une pièce
 de légitimation.
+
+8
+
+551.1
+
 2
 
 Lorsque la personne interpellée n'est pas en mesure de prouver son
@@ -542,28 +532,34 @@ Le président : Vincent Theurillat
 Le vice-chancelier : Jean-Claude Montavon
 
 1)
-2)
-3)
-4)
-5)
-6)
-
-7)
-8)
-
-9)
 
 RSJU 101
 RSJU 321.1
+3)
 RSJU 173.111.3
+4)
 RSJU 173.11
+5)
 1er janvier 2005
+6)
 Nouvelle teneur selon le ch. Xlll de la loi du 22 novembre 2006 modifiant les actes
 législatifs liés à la réforme du Code pénal suisse, en vigueur depuis le 1er janvier 2007
+7)
 Introduite par le ch. I de la loi du 19 décembre 2008, en vigueur depuis le 1er avril 2009
+8)
 Nouvelle teneur selon le ch. I de la loi du 19 décembre 2008, en vigueur depuis le
 1er avril 2009
+9)
 Nouvelle teneur selon l'article 58, alinéa 5, de la loi d'introduction du Code de procédure
 pénale suisse du 16 juin 2010 (RSJU 321.1), en vigueur depuis le 1er janvier 2011
+10)
+Abrogé(e) par le ch. XXVII de la loi du 1er octobre 2014 portant modification des actes
+législatifs liés au changement de statut des magistrats, fonctionnaires, employés de
+l'Etat et des enseignants, en vigueur depuis le 1er janvier 2015
+11)
+Nouvelle teneur selon le ch. XXVII de la loi du 1er octobre 2014 portant modification des
+actes législatifs liés au changement de statut des magistrats, fonctionnaires, employés
+de l'Etat et des enseignants, en vigueur depuis le 1er janvier 2015
+2)
 
 10
