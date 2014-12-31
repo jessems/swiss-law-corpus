@@ -1,10 +1,10 @@
 ---
 jurisdiction: "BE"
 number: "153.411.104"
-title: "Reglement Nr. 4, Vorbezug oder Verpfändung zur Finanzierung von Wohneigentum zum eigenen Bedarf, Übertragungen bei Ehescheidung: Leistungskürzung und Wiedereinkauf"
+title: "Teilliquidationsreglement"
 lang: "fr"
-version: "2000-01-01"
-source: "https://www.lexfind.ch/tolv/125521/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/125523/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22487"
 format: "pdf"
 ---
