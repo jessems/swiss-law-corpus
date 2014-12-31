@@ -3,1179 +3,754 @@ jurisdiction: "BE"
 number: "215.341.2"
 title: "Geodatenverordnung"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/120641/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/120649/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21827"
 format: "pdf"
 ---
 
+1
+
 215.341.2
-27. April 2005
 
 Geodatenverordnung (GeoV)
+vom 27.04.2005 (Stand 01.01.2015)
+
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 46 Absatz 1 des Gesetzes vom 15. Januar 1996 über die amtliche Vermessung (AVG
-[BSG 215.341]) und Artikel 36 Absatz 1 der Verordnung des Bundesrates vom 18. November 1992 über
-die amtliche Vermessung (VAV [SR 211.432.2]),
+gestützt auf Artikel 46 Absatz 1 des Gesetzes vom 15. Januar 1996 über die
+amtliche Vermessung (AVG1)) und Artikel 36 Absatz 1 der Verordnung des Bundesrates vom 18. November 1992 über die amtliche Vermessung (VAV 2)),
 auf Antrag der Bau-, Verkehrs- und Energiedirektion,
 beschliesst:
-1. Grundsätze
+
+1 Grundsätze
 Art. 1
-1 Der Kanton verwaltet die Geodaten so, dass sie für seine Verwaltungsstellen effizient verwendbar sind.
+1
+Der Kanton verwaltet die Geodaten so, dass sie für seine Verwaltungsstellen
+effizient verwendbar sind. Er betreibt hierzu geeignete Datenbearbeitungssysteme.
+2
 
-Er betreibt hierzu geeignete Datenbearbeitungssysteme.
-2 Die qualitativen und technischen Anforderungen an Geodaten sind so festzulegen, dass die Daten
+Die qualitativen und technischen Anforderungen an Geodaten sind so festzulegen, dass die Daten einfach auszutauschen und breit nutzbar sind. Sie sind
+einheitlich zu strukturieren und zu dokumentieren.
+3
 
-einfach auszutauschen und breit nutzbar sind. Sie sind einheitlich zu strukturieren und zu dokumentieren.
-3 Für raumbezogene Aufgaben des Kantons sind die vorhandenen Daten zu nutzen. Fehlende Geodaten
+Für raumbezogene Aufgaben des Kantons sind die vorhandenen Daten zu
+nutzen. Fehlende Geodaten sind koordiniert zu beschaffen. Geodaten werden
+nur einmal erhoben und bedarfsgerecht nachgeführt.
+4
 
-sind koordiniert zu beschaffen. Geodaten werden nur einmal erhoben und bedarfsgerecht nachgeführt.
-4 Die kantonalen Verwaltungsstellen gewähren einander einfachen und direkten Zugang zu ihren
+Die kantonalen Verwaltungsstellen gewähren einander einfachen und direkten
+Zugang zu ihren Geodaten. Vorbehalten bleiben Einschränkungen auf Grund
+der Gesetzgebung über den Datenschutz.
 
-Geodaten. Vorbehalten bleiben Einschränkungen auf Grund der Gesetzgebung über den Datenschutz.
-2. Begriffe
+2 Begriffe
 Art. 2
-1 Geodaten sind alle raum- und ortsbezogenen Daten. Sie beschreiben die Eigenschaften bestimmter
+1
+Geodaten sind alle raum- und ortsbezogenen Daten. Sie beschreiben die
+Eigenschaften bestimmter Landflächen, Orte und Objekte insbesondere hinsichtlich Lage, Beschaffenheit, Nutzung und Rechtsverhältnissen.
+1)
 
-Landflächen, Orte und Objekte insbesondere hinsichtlich Lage, Beschaffenheit, Nutzung und
-Rechtsverhältnissen.
-2 Geodatenmodelle sind Abbildungen der Wirklichkeit. Sie legen Struktur und Inhalt von Geodaten fest.
+BSG 215.341
+SR 211.432.2
+* Änderungstabellen am Schluss des Erlasses
+05-36
+2)
 
-3. Kantonale Geodatensammlung
+2
+
+215.341.2
+
+2
+
+Geodatenmodelle sind Abbildungen der Wirklichkeit. Sie legen Struktur und Inhalt von Geodaten fest.
+
+3 Kantonale Geodatensammlung
 Art. 3
 Grundsatz
-Geodaten, die für mehrere Verwaltungsstellen von Interesse sind, werden in die kantonale
-Geodatensammlung aufgenommen.
+1
+Geodaten, die für mehrere Verwaltungsstellen von Interesse sind, werden in
+die kantonale Geodatensammlung aufgenommen.
 Art. 4
 Anforderungen
+1
 Die Aufnahme von Daten in die kantonale Geodatensammlung setzt insbesondere voraus, dass diese
 a
-
-in der Regel flächendeckend über den ganzen Kanton bestehen,
-
 b
-
-eine definierte Qualität aufweisen,
-
 c
-
-auf einem abgestimmten Datenmodell basieren,
-
 d
-
-in der Regel nachgeführt werden und
-
 e
 
+in der Regel flächendeckend über den ganzen Kanton bestehen,
+eine definierte Qualität aufweisen,
+auf einem abgestimmten Datenmodell basieren,
+in der Regel nachgeführt werden und
 genügend dokumentiert sind.
 
 Art. 5
 Vereinbarung
-1 Eine Vereinbarung zwischen der Verwaltungsstelle, welche die Datenherrschaft ausübt, und dem Amt
-
-für Geoinformation regelt die Aufnahme der Daten in die kantonale Geodatensammlung.
-
-2 Gegenstand der Vereinbarung sind insbesondere
+1
+Eine Vereinbarung zwischen der Verwaltungsstelle, welche die Datenherrschaft ausübt, und dem Amt für Geoinformation regelt die Aufnahme der Daten
+in die kantonale Geodatensammlung.
+2
 
 a
-
-das Datenmodell mit den Themen, Objekten und Eigenschaften, die in die kantonale
-Geodatensammlung aufgenommen werden,
-
 b
-
-die Aktualisierung der Daten in der kantonalen Geodatensammlung und die Aufbewahrung von
-Zeitzuständen,
-
 c
 
-die Zuständigkeiten, die Qualitätssicherung und die Freigabe sowie die Bedingungen für die
-Nutzung dieser Daten.
+Gegenstand der Vereinbarung sind insbesondere
+das Datenmodell mit den Themen, Objekten und Eigenschaften, die in die
+kantonale Geodatensammlung aufgenommen werden,
+die Aktualisierung der Daten in der kantonalen Geodatensammlung und
+die Aufbewahrung von Zeitzuständen,
+die Zuständigkeiten, die Qualitätssicherung und die Freigabe sowie die
+Bedingungen für die Nutzung dieser Daten.
 
 Art. 6
 Datenherrschaft, Verantwortlichkeit
-1 Die Aufnahme von Daten in die kantonale Geodatensammlung führt zu keiner Änderung bezüglich
-
-Datenherrschaft und Verantwortlichkeit. Die Verwaltungsstelle, welche die Datenherrschaft ausübt, bleibt
-insbesondere zuständig für den Datenschutz.
-2 Das Amt für Geoinformation betreut das Gesamtsystem und ist dafür besorgt, dass die gespeicherten
-
-Daten den Nutzerinnen und Nutzern zur Verfügung stehen. Es trägt die Verantwortung im Sinne von
-Artikel 8 Absatz 2 des Datenschutzgesetzes.
-Art. 7
-Öffentlichkeit
-Für die Öffentlichkeit der Daten der kantonalen Geodatensammlung gelten die Vorschriften der
-Informations- und Datenschutzgesetzgebung sowie der besonderen Gesetzgebung.
-Art. 8
-Sperrrecht
-Der Anhang bezeichnet diejenigen Daten, für die in den Datenbearbeitungssystemen ein Sperrcode zu
-führen ist.
-Art. 9
-Direkter Zugriff mit Informatikmitteln
-1 Sind Daten der kantonalen Geodatensammlung mit Angaben zu bestimmten Personen verknüpft oder
-
-ist die Zuordnung zu bestimmten Personen möglich, darf darauf mit Informatikmitteln nur dann direkt
-zugegriffen werden, wenn es die Gesetzgebung erlaubt.
-2 Weitere direkte Zugriffe, soweit nicht besonders schützenswerte Daten betreffend, regelt der Anhang.
-
-Art. 10
-Abgabestelle
-1 Das Amt für Geoinformation gibt die Daten der kantonalen Geodatensammlung ab.
-2 Für die Abgabe von Daten der amtlichen Vermessung gelten die Vorschriften der besonderen
-
-Gesetzgebung.
-Art. 11
-Form der Abgabe
-1 Die Abgabe der Daten der kantonalen Geodatensammlung erfolgt in numerischer oder grafischer Form.
-2 Auf die Daten der amtlichen Vermessung dürfen die Stellen der Zentral- und Bezirksverwaltung des
-
-Kantons mit Informatikmitteln direkt zugreifen.
-3 Im Einvernehmen mit der betroffenen Gemeindedienststelle für Vermessung oder den
-
-Nachführungsgeometerinnen bzw. Nachführungsgeometern kann das Amt für Geoinformation mittels
-Verfügung weiteren Behörden oder privaten Personen den direkten Zugriff mit Informatikmitteln auf die
-Daten der amtlichen Vermessung gewähren.
-Art. 12
-Bedingungen und Auflagen
-1 Das Amt für Geoinformation kann die Abgabe der Daten aus der kantonalen Geodatensammlung mit
-
-Bedingungen und Auflagen verbinden.
-2 Es weist die Bezügerinnen und Bezüger von Daten insbesondere darauf hin, dass
-
-a
-
-sie die Urheberrechte zu beachten haben,
-
-b
-
-sie beim Bearbeiten von Geodaten, die als Personendaten gelten, die
-Datenschutzbestimmungen einhalten müssen,
-
-c
-
-Geodaten insbesondere durch die Verknüpfung mit andern Daten zu Personendaten werden
-können.
-
-Art. 13
-Gewährleistung und Haftung
-1 Der Kanton leistet für die Richtigkeit der Daten der kantonalen Geodatensammlung keine Gewähr.
-
-Bezügerinnen und Bezüger von Daten müssen sich insbesondere selber Klarheit über die Aktualität, die
-Qualität und die Vollständigkeit der Daten verschaffen.
-2 Eine Haftung für Schaden bleibt vorbehalten, wenn der Kanton widerrechtlich Personendaten bearbeitet
-
-oder wenn die zuständige Abgabestelle falsche eigentümerverbindliche Daten der amtlichen Vermessung
-abgibt.
-Art. 14
-Gebühren
-1 Die Gebühren für den Bezug von Daten aus der kantonalen Geodatensammlung sollen in der Regel die
-
-Kosten decken, die dem Kanton durch die Datenauslieferung entstehen. Sie richten sich nach dem
-Gebührentarif des Amtes für Geoinformation.
-2 Daten zu Forschungs- und Ausbildungszwecken können kostenlos abgeben werden.
-3 Die elektronische Veröffentlichung kann kostenlos erfolgen.
-4 Die Bestimmungen über die Gebühren für den Bezug von numerischen Daten der amtlichen
-
-Vermessung und die Reproduktion von Daten der amtlichen Vermessung zu gewerblichen Zwecken sowie
-für die Veröffentlichung aller Art bleiben vorbehalten.
-Art. 15
-Datensicherheit
-1 Für die Sicherheit der Daten der kantonalen Geodatensammlung gilt die Schweizer Norm SN 612 010,
-
-Ausgabe 2000.
-2 Soweit diese Daten als Personendaten zu qualifizieren sind und für die Datensicherheit kantonale
-
-Vorschriften oder Weisungen fehlen, sind die für die Sicherheit der Informatiksysteme und -anwendungen
-des Bundes massgeblichen Vorschriften und Weisungen sinngemäss anwendbar.
-4. Inkrafttreten
-Art. 16
-Diese Verordnung tritt am 1. Juli 2005 in Kraft.
-Bern, 27. April 2005
-Im Namen des Regierungsrates
-Die Präsidentin: Egger-Jenzer
-Der Staatsschreiber: Nuspliger
-Anhang
-zu Artikel 8 und 9 [Fassung vom 17. 10. 2007]
-Nr.
-
-Datensatz
-Datenherr
-Thema
-Objekt
-
 1
+Die Aufnahme von Daten in die kantonale Geodatensammlung führt zu keiner
+Änderung bezüglich Datenherrschaft und Verantwortlichkeit. Die Verwaltungsstelle, welche die Datenherrschaft ausübt, bleibt insbesondere zuständig für
+den Datenschutz.
 
-ADM_ADT: Regionen des kantonalen
-Sachplans Abbau, Deponie, Transporte
+3
 
-Kanton Publikation Digitale Analoge
-intern
-Abgabe Abgabe
-
-Amt für Geoinformation
-Regionen des kantonalen Sachplans
+215.341.2
 
 2
 
+Das Amt für Geoinformation betreut das Gesamtsystem und ist dafür besorgt,
+dass die gespeicherten Daten den Nutzerinnen und Nutzern zur Verfügung stehen. Es trägt die Verantwortung im Sinne von Artikel 8 Absatz 2 des Datenschutzgesetzes.
+Art. 7
+Öffentlichkeit
+1
+Für die Öffentlichkeit der Daten der kantonalen Geodatensammlung gelten die
+Vorschriften der Informations- und Datenschutzgesetzgebung sowie der besonderen Gesetzgebung.
+Art. 8
+Sperrrecht
+1
+Der Anhang bezeichnet diejenigen Daten, für die in den Datenbearbeitungssystemen ein Sperrcode zu führen ist.
+Art. 9
+Direkter Zugriff mit Informatikmitteln
+1
+Sind Daten der kantonalen Geodatensammlung mit Angaben zu bestimmten
+Personen verknüpft oder ist die Zuordnung zu bestimmten Personen möglich,
+darf darauf mit Informatikmitteln nur dann direkt zugegriffen werden, wenn es
+die Gesetzgebung erlaubt.
+2
+
+Weitere direkte Zugriffe, soweit nicht besonders schützenswerte Daten betreffend, regelt der Anhang.
+Art. 10
+Abgabestelle
+1
+Das Amt für Geoinformation gibt die Daten der kantonalen Geodatensammlung ab.
+2
+
+Für die Abgabe von Daten der amtlichen Vermessung gelten die Vorschriften
+der besonderen Gesetzgebung.
+Art. 11
+Form der Abgabe
+1
+Die Abgabe der Daten der kantonalen Geodatensammlung erfolgt in numerischer oder grafischer Form.
+2
+
+Auf die Daten der amtlichen Vermessung dürfen die Stellen der Zentral- und
+Bezirksverwaltung des Kantons mit Informatikmitteln direkt zugreifen.
+3
+
+Im Einvernehmen mit der betroffenen Gemeindedienststelle für Vermessung
+oder den Nachführungsgeometerinnen bzw. Nachführungsgeometern kann das
+Amt für Geoinformation mittels Verfügung weiteren Behörden oder privaten Personen den direkten Zugriff mit Informatikmitteln auf die Daten der amtlichen
+Vermessung gewähren.
+
+4
+
+215.341.2
+
+Art. 12
+Bedingungen und Auflagen
+1
+Das Amt für Geoinformation kann die Abgabe der Daten aus der kantonalen
+Geodatensammlung mit Bedingungen und Auflagen verbinden.
+2
+
+Es weist die Bezügerinnen und Bezüger von Daten insbesondere darauf hin,
+dass
+a
+b
+c
+
+sie die Urheberrechte zu beachten haben,
+sie beim Bearbeiten von Geodaten, die als Personendaten gelten, die Datenschutzbestimmungen einhalten müssen,
+Geodaten insbesondere durch die Verknüpfung mit andern Daten zu Personendaten werden können.
+
+Art. 13
+Gewährleistung und Haftung
+1
+Der Kanton leistet für die Richtigkeit der Daten der kantonalen Geodatensammlung keine Gewähr. Bezügerinnen und Bezüger von Daten müssen sich
+insbesondere selber Klarheit über die Aktualität, die Qualität und die Vollständigkeit der Daten verschaffen.
+2
+
+Eine Haftung für Schaden bleibt vorbehalten, wenn der Kanton widerrechtlich
+Personendaten bearbeitet oder wenn die zuständige Abgabestelle falsche
+eigentümerverbindliche Daten der amtlichen Vermessung abgibt.
+Art. 14
+Gebühren
+1
+Die Gebühren für den Bezug von Daten aus der kantonalen Geodatensammlung sollen in der Regel die Kosten decken, die dem Kanton durch die Datenauslieferung entstehen. Sie richten sich nach dem Gebührentarif des Amtes für
+Geoinformation.
+2
+
+Daten zu Forschungs- und Ausbildungszwecken können kostenlos abgeben
+werden.
+3
+
+Die elektronische Veröffentlichung kann kostenlos erfolgen.
+
+4
+
+Die Bestimmungen über die Gebühren für den Bezug von numerischen Daten
+der amtlichen Vermessung und die Reproduktion von Daten der amtlichen Vermessung zu gewerblichen Zwecken sowie für die Veröffentlichung aller Art bleiben vorbehalten.
+Art. 15
+Datensicherheit
+1
+Für die Sicherheit der Daten der kantonalen Geodatensammlung gilt die
+Schweizer Norm SN 612 010, Ausgabe 2000.
+
+5
+
+215.341.2
+
+2
+
+Soweit diese Daten als Personendaten zu qualifizieren sind und für die Daten sicherheit kantonale Vorschriften oder Weisungen fehlen, sind die für die Sicherheit der Informatiksysteme und -anwendungen des Bundes massgeblichen
+Vorschriften und Weisungen sinngemäss anwendbar.
+
+4 Inkrafttreten
+Art. 16
+1
+Diese Verordnung tritt am 1. Juli 2005 in Kraft.
+
+Bern, 27. April 2005
+
+Im Namen des Regierungsrates
+Die Präsidentin: Egger-Jenzer
+Der Staatsschreiber: Nuspliger
+
+6
+
+215.341.2
+
+Änderungstabelle - nach Beschluss
+Beschluss
+27.04.2005
+17.10.2007
+29.10.2008
+14.10.2009
+27.10.2010
+29.10.2014
+
+Inkrafttreten
+01.07.2005
+01.01.2008
+01.01.2008
+01.01.2010
+01.01.2011
+01.01.2015
+
+Element
+Erlass
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+
+Änderung
+Erstfassung
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+
+BAG-Fundstelle
+05-36
+07-105
+08-125
+09-119
+10-108
+14-100
+
+7
+
+215.341.2
+
+Änderungstabelle - nach Artikel
+Element
+Erlass
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+
+Beschluss
+27.04.2005
+17.10.2007
+29.10.2008
+14.10.2009
+27.10.2010
+29.10.2014
+
+Inkrafttreten
+01.07.2005
+01.01.2008
+01.01.2008
+01.01.2010
+01.01.2011
+01.01.2015
+
+Änderung
+Erstfassung
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+
+BAG-Fundstelle
+05-36
+07-105
+08-125
+09-119
+10-108
+14-100
+
+1
+
+215.341.2-A1
+
+Anhang 1 zu Artikel 8 und 9
+(Stand 01.01.2015)
+Nr. Datensatz
+Datenherr
+Thema
+Objekt
+ADM_ADT: Regionen des kantonalen Sachplans Abbau, De1
+ponie, Transporte
+Amt für Geoinformation
+Regionen des kantonalen Sachplans
 Nummer der Kontaktstelle
-
-x
-
-x
-
-x
-
-x
-
 Name der Kontaktstelle
-
-x
-
-x
-
-x
-
-x
-
 Adresse der Kontaktstelle
-
-x
-
-x
-
-x
-
-x
-
 Postleitzahl und Ort der Kontaktstelle
-
-x
-
-x
-
-x
-
-x
-
 Telefonnummer der Kontaktstelle
-
-x
-
-x
-
-x
-
-x
-
 Faxnummer der Kontaktstelle
-
-x
-
-x
-
-x
-
-x
-
 E-Mail-Adresse der Kontaktstelle
-
-x
-
-x
-
-x
-
-x
-
 Regionsnummer
-
-x
-
-x
-
-x
-
-x
-
 Regionsname
-
-x
-
-x
-
-x
-
-x
-
 Objektcode
-
-x
-
-x
-
-x
-
-x
-
 Seenummer
-
-x
-
-x
-
-x
-
-x
-
 Bezirksnummer
-
-x
-
-x
-
-x
-
-x
-
 Kantonsnummer
-
-x
-
-x
-
-x
-
-x
-
 Gemeindename
-
-x
-
-x
-
-x
-
-x
-
 Identifikationscode
-
-x
-
-x
-
-x
-
-x
-
-Nummer des Betreibungs- und Konkursamtes
-
-x
-
-x
-
-x
-
-x
-
-Name des Betreibungs- und Konkursamtes
-
-x
-
-x
-
-x
-
-x
-
-Bezeichnung des Betreibungs- und
-Konkursamtes
-
-x
-
-x
-
-x
-
-x
-
-Hauptsitz des Betreibungs- und Konkursamtes
-
-x
-
-x
-
-x
-
-x
-
-Adresse des Hauptsitzes des Betreibungs- und
-Konkursamtes
-
-x
-
-x
-
-x
-
-x
-
-Postleitzahl und Ort des Hauptsitzes
-
-x
-
-x
-
-x
-
-x
-
-Telefonnummer des Hauptsitzes
-
-x
-
-x
-
-x
-
-x
-
-Faxnummer des Hauptsitzes
-
-x
-
-x
-
-x
-
-x
-
-E-Mail-Adresse des Hauptsitzes
-
-x
-
-x
-
-x
-
-x
-
-Objektcode
-
-x
-
-x
-
-x
-
-x
-
-Seenummer
-
-x
-
-x
-
-x
-
-x
-
-Bezirksnummer
-
-x
-
-x
-
-x
-
-x
-
-Kantonsnummer
-
-x
-
-x
-
-x
-
-x
-
-Gemeindename
-
-x
-
-x
-
-x
-
-x
-
-Identifikationscode
-
-x
-
-x
-
-x
-
-x
-
-Nummer des Betreibungs- und Konkursamtes
-
-x
-
-x
-
-x
-
-x
-
-Name des Betreibungs- und Konkursamtes
-
-x
-
-x
-
-x
-
-x
+2
 
 ADM_BAKA: Betreibungs- und Konkursämter
 Amt für Geoinformation
 Betreibungs- und Konkursregionen
+Nummer des Betreibungs- und Konkursamtes
+Name des Betreibungs- und Konkursamtes
+Bezeichnung des Betreibungs- und Konkursamtes
+Hauptsitz des Betreibungs- und Konkursamtes
+Adresse des Hauptsitzes des Betreibungs- und Konkursamtes
+Postleitzahl und Ort des Hauptsitzes
+Telefonnummer des Hauptsitzes
+Faxnummer des Hauptsitzes
+E-Mail-Adresse des Hauptsitzes
+Objektcode
+Seenummer
+Bezirksnummer
+Kantonsnummer
+Gemeindename
+Identifikationscode
 
+Kanton Publikaintern
+tion
+
+Digitale Analoge
+Abgabe Abgabe
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+2
+
+215.341.2-A1
+
+Nr. Datensatz
+Datenherr
+Thema
+Objekt
 Dienststellen der Betreibungs- und Konkursämter
+Nummer des Betreibungs- und Konkursamtes
+Name des Betreibungs- und Konkursamtes
+Bezeichnung des Betreibungs- und Konkursamtes
+Nummer der Dienststelle
+Name der Dienststelle
+Bezeichnung der Dienststelle
+Adresse der Dienststelle
+Postleitzahl und Ort der Dienststelle
+Telefonnummer der Dienststelle
+Faxnummer der Dienststelle
+Postkonto der Dienststelle
+Identifikationscode
+3
+
+ADM_BIZ: Berufsberatungs- und Informationszentren
+Amt für Geoinformation
+Berufsinformationszentren
+Regionsnummer
+Regionsname
+Nummer des Berufsberatungs- und Informationszentrums
+Bezeichnung des Berufsberatungs- und Informationszentrums
+Name des Berufsberatungs- und Informationszentrums
+Adresse des Berufsberatungs- und Informationszentrums
+Postleitzahl und Ort des Berufsberatungs- und Informationszentrums
+Telefonnummer des Berufsberatungs- und Informationszentrums
+Faxnummer des Berufsberatungs- und Informationszentrums
+E-Mail-Adresse des Berufsberatung- und Informationszentrums
+Bemerkungen
+Objektcode
+Seenummer
+Bezirksnummer
+Kantonsnummer
+Gemeindename
+Identifikationscode
+Regionen der Berufsinformationszentren
+Regionsnummer
+Regionsname
+Objektcode
+Kantonsnummer
+Bezirksnummer
+Seenummer
+Gemeindename
+
+Kanton Publikaintern
+tion
+
+Digitale Analoge
+Abgabe Abgabe
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
 
 3
 
-Bezeichnung des Betreibungs- und
-Konkursamtes
+215.341.2-A1
 
-x
-
-x
-
-x
-
-x
-
-Nummer der Dienststelle
-
-x
-
-x
-
-x
-
-x
-
-Name der Dienststelle
-
-x
-
-x
-
-x
-
-x
-
-Bezeichnung der Dienststelle
-
-x
-
-x
-
-x
-
-x
-
-Adresse der Dienststelle
-
-x
-
-x
-
-x
-
-x
-
-Postleitzahl und Ort der Dienststelle
-
-x
-
-x
-
-x
-
-x
-
-Telefonnummer der Dienststelle
-
-x
-
-x
-
-x
-
-x
-
-Faxnummer der Dienststelle
-
-x
-
-x
-
-x
-
-x
-
-Postkonto der Dienststelle
-
-x
-
-x
-
-x
-
-x
-
+Nr. Datensatz
+Datenherr
+Thema
+Objekt
 Identifikationscode
-
-x
-
-x
-
-x
-
-x
-
-Regionsnummer
-
-x
-
-x
-
-x
-
-x
-
-Regionsname
-
-x
-
-x
-
-x
-
-x
-
-Nummer des Berufsberatungs- und
-Informationszentrums
-
-x
-
-x
-
-x
-
-x
-
-Bezeichnung des Berufsberatungs- und
-Informationszentrums
-
-x
-
-x
-
-x
-
-x
-
-Name des Berufsberatungs- und
-Informationszentrums
-
-x
-
-x
-
-x
-
-x
-
-Adresse des Berufsberatungs- und
-Informationszentrums
-
-x
-
-x
-
-x
-
-x
-
-Postleitzahl und Ort des Berufsberatungs- und
-Informationszentrums
-
-x
-
-x
-
-x
-
-x
-
-Telefonnummer des Berufsberatungs- und
-Informationszentrums
-
-x
-
-x
-
-x
-
-x
-
-Faxnummer des Berufsberatungs- und
-Informationszentrums
-
-x
-
-x
-
-x
-
-x
-
-E-Mail-Adresse des Berufsberatung- und
-Informationszentrums
-
-x
-
-x
-
-x
-
-x
-
-Bemerkungen
-
-x
-
-x
-
-x
-
-x
-
-Objektcode
-
-x
-
-x
-
-x
-
-x
-
-Seenummer
-
-x
-
-x
-
-x
-
-x
-
-Bezirksnummer
-
-x
-
-x
-
-x
-
-x
-
-Kantonsnummer
-
-x
-
-x
-
-x
-
-x
-
-Gemeindename
-
-x
-
-x
-
-x
-
-x
-
-Identifikationscode
-
-x
-
-x
-
-x
-
-x
-
-Regionsnummer
-
-x
-
-x
-
-x
-
-x
-
-Regionsname
-
-x
-
-x
-
-x
-
-x
-
-Objektcode
-
-x
-
-x
-
-x
-
-x
-
-ADM_BIZ: Berufsberatungs- und
-Informationszentren
-Amt für Geoinformation
-Berufsinformationszentren
-
-Regionen der Berufsinformationszentren
-
 4
 
-Kantonsnummer
+5
 
-x
+6
 
-x
+Kanton Publikaintern
+tion
 
-x
-
-x
-
-Bezirksnummer
-
-x
-
-x
-
-x
-
-x
-
-Seenummer
-
-x
-
-x
-
-x
-
-x
-
-Gemeindename
-
-x
-
-x
-
-x
-
-x
-
-Identifikationscode
-
-x
-
-x
-
-x
-
-x
-
-Aufsichtskreisnummer
-
-x
-
-x
-
-x
-
-x
-
-Aufsichtskreisbezeichnung
-
-x
-
-x
-
-x
-
-x
-
-Aufsichtskreisname
-
-x
-
-x
-
-x
-
-x
-
-Kontaktperson des Aufsichtskreises
-
-x
-
-x
-
-x
-
-x
-
-Adresse der Kontaktperson
-
-x
-
-x
-
-x
-
-x
-
-Postleitzahl und Ort der Kontaktperson
-
-x
-
-x
-
-x
-
-x
-
-Telefonnummer der Kontaktperson
-
-x
-
-x
-
-x
-
-x
-
-Faxnummer der Kontaktperson
-
-x
-
-x
-
-x
-
-x
-
-E-Mail-Adresse der Kontaktperson
-
-x
-
-x
-
-x
-
-x
-
-Kantonsnummer
-
-x
-
-x
-
-x
-
-x
-
-Bezirksnummer
-
-x
-
-x
-
-x
-
-x
-
-Gemeindenummer
-
-x
-
-x
-
-x
-
-x
-
-Gemeindename
-
-x
-
-x
-
-x
-
-x
-
-Identifikationscode
-
-x
-
-x
-
-x
-
-x
-
-Gerichtsregionsnummer
-
-x
-
-x
-
-x
-
-x
-
-Gerichtsregionsbezeichnung
-
-x
-
-x
-
-x
-
-x
-
-Gerichtsregionsname
-
-x
-
-x
-
-x
-
-x
-
-Gerichtssitz
-
-x
-
-x
-
-x
-
-x
-
-Adresse des Regionalgerichts
-
-x
-
-x
-
-x
-
-x
-
-Postleitzahl und Ort des Regionalgerichts
-
-x
-
-x
-
-x
-
-x
-
-Telefonnummer des Regionalgerichts
-
-x
-
-x
-
-x
-
-x
-
-Faxnummer des Regionalgerichts
-
-x
-
-x
-
-x
-
-x
-
-Objektcode
-
-x
-
-x
-
-x
-
-x
-
-Seenummer
-
-x
-
-x
-
-x
-
-x
-
-Kantonsnummer
-
-x
-
-x
-
-x
-
-x
-
-Bezirksnummer
-
-x
-
-x
-
-x
-
-x
-
-Gemeindename
+Digitale Analoge
+Abgabe Abgabe
 
 x
 
@@ -1188,3840 +763,2343 @@ x
 ADM _FAK: Fischereiaufsichtskreise
 Amt für Geoinformation
 Fischereiaufsichtskreise
+Aufsichtskreisnummer
+Aufsichtskreisbezeichnung
+Aufsichtskreisname
+Kontaktperson des Aufsichtskreises
+Adresse der Kontaktperson
+Postleitzahl und Ort der Kontaktperson
+Telefonnummer der Kontaktperson
+Faxnummer der Kontaktperson
+E-Mail-Adresse der Kontaktperson
+Kantonsnummer
+Bezirksnummer
+Gemeindenummer
+Gemeindename
+Identifikationscode
 
-5 [Fassung
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
 
 ADM_RG: Regionalgerichte
-
-vom 27. 10.
-2010]
-
 Amt für Geoinformation
 Regionalgerichte
-
-Identifikationscode
-6 [Fassung
-
-x
-
-x
-
-x
-
-x
-
-Handelsregisterregionsnummer
-
-x
-
-x
-
-x
-
-x
-
-Handelsregisterregionsbezeichnung
-
-x
-
-x
-
-x
-
-x
-
-Handelsregisteramtsname
-
-x
-
-x
-
-x
-
-x
-
-Adresse des Handelsregisteramtes
-
-x
-
-x
-
-x
-
-x
-
-Postleitzahl und Ort des Handelsregisteramtes
-
-x
-
-x
-
-x
-
-x
-
-Telefonnummer des Handelsregisteramtes
-
-x
-
-x
-
-x
-
-x
-
-Faxnummer des Handelsregisteramtes
-
-x
-
-x
-
-x
-
-x
-
+Gerichtsregionsnummer
+Gerichtsregionsbezeichnung
+Gerichtsregionsname
+Gerichtssitz
+Adresse des Regionalgerichts
+Postleitzahl und Ort des Regionalgerichts
+Telefonnummer des Regionalgerichts
+Faxnummer des Regionalgerichts
 Objektcode
-
-x
-
-x
-
-x
-
-x
-
 Seenummer
-
-x
-
-x
-
-x
-
-x
-
-Bezirksnummer
-
-x
-
-x
-
-x
-
-x
-
 Kantonsnummer
-
-x
-
-x
-
-x
-
-x
-
+Bezirksnummer
 Gemeindename
-
-x
-
-x
-
-x
-
-x
-
 Identifikationscode
 
 x
-
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
 x
 
 x
-
 x
-
-IHG-Regionsnummer
-
 x
-
 x
-
 x
-
 x
-
-IHG-Regionsname
-
+x
+x
+x
+x
+x
+x
+x
 x
 
 x
-
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
 x
 
 x
-
-IHG-Regionsbezeichnung
-
 x
-
 x
-
 x
-
 x
-
-Adresse der Kontaktstelle
-
 x
-
 x
-
 x
-
 x
-
-Postleitzahl und Ort der Kontaktstelle
-
 x
-
 x
-
 x
-
 x
-
-Telefonnummer der Kontaktstelle
-
-x
-
-x
-
-x
-
-x
-
-Faxnummer der Kontaktstelle
-
-x
-
-x
-
-x
-
-x
-
-E-Mail-Adresse der Kontaktstelle
-
-x
-
-x
-
-x
-
-x
-
-Objektcode
-
-x
-
-x
-
-x
-
-x
-
-Seenummer
-
-x
-
-x
-
-x
-
-x
-
-Bezirksnummer
-
-x
-
-x
-
-x
-
-x
-
-Kantonsnummer
-
-x
-
-x
-
-x
-
-x
-
-Gemeindename
-
-x
-
-x
-
-x
-
-x
-
-Identifikationscode
-
-x
-
-x
-
-x
-
 x
 
 ADM_HRA: Handelsregisterämter
-
-vom 14. 10.
-2009]
-
 Amt für Geoinformation
 Handelsregisteramt
+Handelsregisterregionsnummer
+Handelsregisterregionsbezeichnung
+Handelsregisteramtsname
 
-7
+x
+x
+x
+
+x
+x
+x
+
+x
+x
+x
+
+x
+x
+x
+
+4
+
+215.341.2-A1
+
+Nr. Datensatz
+Datenherr
+Thema
+Objekt
+Adresse des Handelsregisteramtes
+Postleitzahl und Ort des Handelsregisteramtes
+Telefonnummer des Handelsregisteramtes
+Faxnummer des Handelsregisteramtes
+Objektcode
+Seenummer
+Bezirksnummer
+Kantonsnummer
+Gemeindename
+Identifikationscode
+
+Kanton Publikaintern
+tion
+
+Digitale Analoge
+Abgabe Abgabe
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
 
 ADM_IHG: IHG-Regionen
 Amt für Geoinformation
 IHG-Regionen
+IHG-Regionsnummer
+IHG-Regionsname
+IHG-Regionsbezeichnung
+Adresse der Kontaktstelle
+Postleitzahl und Ort der Kontaktstelle
+Telefonnummer der Kontaktstelle
+Faxnummer der Kontaktstelle
+E-Mail-Adresse der Kontaktstelle
+Objektcode
+Seenummer
+Bezirksnummer
+Kantonsnummer
+Gemeindename
+Identifikationscode
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
 
 8...
-[Aufgehoben
-am 27. 10.
-2010]
-
-9 [Fassung
-
+9
 ADM_GBA: Grundbuchämter
-
-vom 14. 10.
-2009]
-
 Amt für Geoinformation
 Grundbuchämter
-
-10
-
 Grundbuchamtnummer
-
-x
-
-x
-
-x
-
-x
-
 Grundbuchamtname
-
-x
-
-x
-
-x
-
-x
-
 Grundbuchamtbezeichnung
-
-x
-
-x
-
-x
-
-x
-
 Adresse des Grundbuchamtes
-
-x
-
-x
-
-x
-
-x
-
 Postleitzahl und Ort des Grundbuchamtes
-
-x
-
-x
-
-x
-
-x
-
 Telefonnummer des Grundbuchamtes
-
-x
-
-x
-
-x
-
-x
-
 Faxnummer des Grundbuchamtes
-
-x
-
-x
-
-x
-
-x
-
 E-Mail-Adresse des Grundbuchamtes
-
-x
-
-x
-
-x
-
-x
-
 Name der Dienststelle
-
-x
-
-x
-
-x
-
-x
-
 Adresse der Dienststelle
 
 x
-
+x
+x
+x
+x
+x
+x
+x
+x
 x
 
 x
-
+x
+x
+x
+x
+x
+x
+x
+x
 x
 
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+7
+
+5
+
+215.341.2-A1
+
+Nr. Datensatz
+Datenherr
+Thema
+Objekt
 Postleitzahl und Ort der Dienststelle
-
-x
-
-x
-
-x
-
-x
-
 Telefonnummer der Dienststelle
-
-x
-
-x
-
-x
-
-x
-
 Faxnummer der Dienststelle
-
-x
-
-x
-
-x
-
-x
-
 E-Mail-Adresse der Dienststelle
-
-x
-
-x
-
-x
-
-x
-
 Objektcode
-
-x
-
-x
-
-x
-
-x
-
 Seenummer
-
-x
-
-x
-
-x
-
-x
-
 Bezirksnummer
-
-x
-
-x
-
-x
-
-x
-
 Kantonsnummer
-
-x
-
-x
-
-x
-
-x
-
 Gemeindename
-
-x
-
-x
-
-x
-
-x
-
 Identifikationscode
+10
 
-x
-
-x
-
-x
-
-x
-
-Aufsichtskreisnummer
-
-x
-
-x
-
-x
-
-x
-
-Aufsichtskreisname
-
-x
-
-x
-
-x
-
-x
-
-Kontaktperson des Aufsichtskreises
-
-x
-
-x
-
-x
-
-x
-
-Adresse der Kontaktperson
-
-x
-
-x
-
-x
-
-x
-
-Postleitzahl und Ort der Kontaktperson
-
-x
-
-x
-
-x
-
-x
-
-Objektcode
-
-x
-
-x
-
-x
-
-x
-
-Seenummer
-
-x
-
-x
-
-x
-
-x
-
-Bezirksnummer
-
-x
-
-x
-
-x
-
-x
-
-Kantonsnummer
-
-x
-
-x
-
-x
-
-x
-
-Gemeindename
-
-x
-
-x
-
-x
-
-x
-
-Identifikationscode
-
-x
-
-x
-
-x
-
-x
+11
 
 ADM_NAK: Naturschutzaufsichtskreise
 Amt für Geoinformation
 Naturschutzaufsichtskreise
-
-11
-
+Aufsichtskreisnummer
+Aufsichtskreisname
+Kontaktperson des Aufsichtskreises
+Adresse der Kontaktperson
+Postleitzahl und Ort der Kontaktperson
+Objektcode
+Seenummer
+Bezirksnummer
+Kantonsnummer
+Gemeindename
+Identifikationscode
 ADM_RAV: Regionale Arbeitsvermittlung
-
 Amt für Geoinformation
 RAV-Stützpunkte
 RAV-Regionsnummer
-
-x
-
-x
-
-x
-
-x
-
 RAV-Zentrumsnummer
-
-x
-
-x
-
-x
-
-x
-
 RAV-Stützpunktsnummer
-
-x
-
-x
-
-x
-
-x
-
 RAV-Stützpunktsname
-
-x
-
-x
-
-x
-
-x
-
 RAV-Stützpunktsadresse
-
-x
-
-x
-
-x
-
-x
-
 RAV-Stützpunktspostleitzahl und -ort
-
-x
-
-x
-
-x
-
-x
-
 RAV-Stützpunktstelefonnummer
-
-x
-
-x
-
-x
-
-x
-
 RAV-Stützpunktsfaxnummer
-
-x
-
-x
-
-x
-
-x
-
 RAV-Stützpunkts-E-Mail-Adresse
-
-x
-
-x
-
-x
-
-x
-
 Identifikationscode
-
-x
-
-x
-
-x
-
-x
-
+RAV-Regionen
 RAV-Regionsnummer
-
-x
-
-x
-
-x
-
-x
-
 RAV-Regionsname
-
-x
-
-x
-
-x
-
-x
-
 RAV-Regionsadresse
 
+Kanton Publikaintern
+tion
+
+Digitale Analoge
+Abgabe Abgabe
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
 x
 
 x
-
+x
+x
+x
+x
+x
+x
+x
+x
 x
 
 x
+x
+x
+x
+x
+x
+x
+x
+x
+x
 
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+
+x
+x
+x
+
+x
+x
+x
+
+x
+x
+x
+
+6
+
+215.341.2-A1
+
+Nr. Datensatz
+Datenherr
+Thema
+Objekt
 RAV-Regionspostleitzahl und -ort
-
-x
-
-x
-
-x
-
-x
-
 RAV-Regionstelefonnummer
-
-x
-
-x
-
-x
-
-x
-
 RAV-Regionsfaxnummer
-
-x
-
-x
-
-x
-
-x
-
 Objektcode
-
-x
-
-x
-
-x
-
-x
-
 Seenummer
-
-x
-
-x
-
-x
-
-x
-
 Bezirksnummer
-
-x
-
-x
-
-x
-
-x
-
 Kantonsnummer
-
-x
-
-x
-
-x
-
-x
-
 Gemeindename
-
-x
-
-x
-
-x
-
-x
-
 Identifikationscode
-
-x
-
-x
-
-x
-
-x
-
-RAV-Regionsnummer
-
-x
-
-x
-
-x
-
-x
-
-RAV-Zentrumsnummer
-
-x
-
-x
-
-x
-
-x
-
-RAV-Zentrumsname
-
-x
-
-x
-
-x
-
-x
-
-RAV-Zentrumsbezeichnung
-
-x
-
-x
-
-x
-
-x
-
-RAV-Zentrumsadresse
-
-x
-
-x
-
-x
-
-x
-
-RAV-Zentrumspostleitzahl und -ort
-
-x
-
-x
-
-x
-
-x
-
-RAV-Zentrumstelefonnummer
-
-x
-
-x
-
-x
-
-x
-
-RAV-Zentrumsfaxnummer
-
-x
-
-x
-
-x
-
-x
-
-RAV-Zentrums-E-Mail-Adresse
-
-x
-
-x
-
-x
-
-x
-
-Objektcode
-
-x
-
-x
-
-x
-
-x
-
-Seenummer
-
-x
-
-x
-
-x
-
-x
-
-Bezirksnummer
-
-x
-
-x
-
-x
-
-x
-
-Kantonsnummer
-
-x
-
-x
-
-x
-
-x
-
-Gemeindename
-
-x
-
-x
-
-x
-
-x
-
-RAV-Regionen
-
 RAV-Zentren
-
-Identifikationscode
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-Zwangsmassnahmengerichtsregionsbezeichnung x
-
-x
-
-x
-
-x
-
-Zwangsmassnahmengerichtsregionsname
-
-x
-
-x
-
-x
-
-x
-
-Zwangsmassnahmengerichtssitz
-
-x
-
-x
-
-x
-
-x
-
-Adresse des Zwangsmassnahmengerichts
-
-x
-
-x
-
-x
-
-x
-
-Postleitzahl und Ort des
-Zwangsmassnahmengerichts
-
-x
-
-x
-
-x
-
-x
-
-Telefonnummer des
-Zwangsmassnahmengerichts
-
-x
-
-x
-
-x
-
-x
-
-Faxnummer des Zwangsmassnahmengerichts
-
-x
-
-x
-
-x
-
-x
-
+RAV-Regionsnummer
+RAV-Zentrumsnummer
+RAV-Zentrumsname
+RAV-Zentrumsbezeichnung
+RAV-Zentrumsadresse
+RAV-Zentrumspostleitzahl und -ort
+RAV-Zentrumstelefonnummer
+RAV-Zentrumsfaxnummer
+RAV-Zentrums-E-Mail-Adresse
 Objektcode
-
-x
-
-x
-
-x
-
-x
-
 Seenummer
-
-x
-
-x
-
-x
-
-x
-
 Bezirksnummer
-
-x
-
-x
-
-x
-
-x
-
 Kantonsnummer
-
-x
-
-x
-
-x
-
-x
-
 Gemeindename
-
-x
-
-x
-
-x
-
-x
-
 Identifikationscode
+12
 
-x
-
-x
-
-x
-
-x
-
-Regionsnummer der Schlichtungsbehörde
-
-x
-
-x
-
-x
-
-x
-
-Regionsbezeichnung der Schlichtungsbehörde
-
-x
-
-x
-
-x
-
-x
-
-Regionsname der Schlichtungsbehörde
-
-x
-
-x
-
-x
-
-x
-
-Sitz der Schlichtungsbehörde
-
-x
-
-x
-
-x
-
-x
-
-Adresse der Schlichtungsbehörde
-
-x
-
-x
-
-x
-
-x
-
-Postleitzahl und Ort der Schlichtungsbehörde
-
-x
-
-x
-
-x
-
-x
-
-Telefonnummer der Schlichtungsbehörde
-
-x
-
-x
-
-x
-
-x
-
-Faxnummer der Schlichtungsbehörde
-
-x
-
-x
-
-x
-
-x
-
-Objektcode
-
-x
-
-x
-
-x
-
-x
-
-Seenummer
-
-x
-
-x
-
-x
-
-x
-
-Bezirksnummer
-
-x
-
-x
-
-x
-
-x
-
-Kantonsnummer
-
-x
-
-x
-
-x
-
-x
-
-Gemeindename
-
-x
-
-x
-
-x
-
-x
-
-Identifikationscode
-
-x
-
-x
-
-x
-
-x
-
-12 [Fassung ADM_RZMG: Regionale
-vom 27. 10. Zwangsmassnahmengerichte
-2010]
-
+ADM_RZMG: Regionale Zwangsmassnahmengerichte
 Amt für Geoinformation
 Zwangsmassnahmengerichte
 Zwangsmassnahmengerichtsregionsnummer
+Zwangsmassnahmengerichtsregionsbezeichnung
+Zwangsmassnahmengerichtsregionsname
+Zwangsmassnahmengerichtssitz
+Adresse des Zwangsmassnahmengerichts
+Postleitzahl und Ort des Zwangsmassnahmengerichts
+Telefonnummer des Zwangsmassnahmengerichts
+Faxnummer des Zwangsmassnahmengerichts
+Objektcode
+Seenummer
+Bezirksnummer
+Kantonsnummer
+Gemeindename
+Identifikationscode
 
-12a
+Kanton Publikaintern
+tion
 
-ADM_RSB: Regionale Schlichtungsbehörden
+Digitale Analoge
+Abgabe Abgabe
 
-[Eingefügt
-am 27. 10.
-2010]
+x
+x
+x
+x
+x
+x
+x
+x
+x
 
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+7
+
+215.341.2-A1
+
+Nr. Datensatz
+Datenherr
+Thema
+Objekt
+12a ADM_RSB: Regionale Schlichtungsbehörden
 Amt für Geoinformation
 Schlichtungsbehörden
-
+Regionsnummer der Schlichtungsbehörde
+Regionsbezeichnung der Schlichtungsbehörde
+Regionsname der Schlichtungsbehörde
+Sitz der Schlichtungsbehörde
+Adresse der Schlichtungsbehörde
+Postleitzahl und Ort der Schlichtungsbehörde
+Telefonnummer der Schlichtungsbehörde
+Faxnummer der Schlichtungsbehörde
+Objektcode
+Seenummer
+Bezirksnummer
+Kantonsnummer
+Gemeindename
+Identifikationscode
 13
+
+14
+
+Kanton Publikaintern
+tion
+
+Digitale Analoge
+Abgabe Abgabe
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
 
 ADM_RP: Raumplanungsregionen
 Amt für Geoinformation
 Raumplanungsregionen
-
-14
-
 Raumplanungsregionsnummer
-
-x
-
-x
-
-x
-
-x
-
 Raumplanungsregionsname
-
-x
-
-x
-
-x
-
-x
-
 Raumplanungsregionsbezeichnung
-
-x
-
-x
-
-x
-
-x
-
 Adresse der Raumplanungsregion
-
-x
-
-x
-
-x
-
-x
-
 Postleitzahl und Ort der Raumplanungsregion
-
-x
-
-x
-
-x
-
-x
-
 Telefonnummer der Raumplanungsregion
-
-x
-
-x
-
-x
-
-x
-
 Faxnummer der Raumplanungsregion
-
-x
-
-x
-
-x
-
-x
-
 E-Mail-Adresse der Raumplanungsregion
-
-x
-
-x
-
-x
-
-x
-
 Objektcode
-
-x
-
-x
-
-x
-
-x
-
 Seenummer
-
-x
-
-x
-
-x
-
-x
-
 Bezirksnummer
-
-x
-
-x
-
-x
-
-x
-
 Kantonsnummer
-
-x
-
-x
-
-x
-
-x
-
 Gemeindename
-
-x
-
-x
-
-x
-
-x
-
 Identifikationscode
 
 x
-
-x
-
-x
-
-x
-
-Regionale Schulinspektoratsnummer
-
-x
-
-x
-
-x
-
-x
-
-Regionaler Schulinspektoratsname
-
-x
-
-x
-
-x
-
 x
-
-Regionale Schulinspektoratsbezeichnung
-
-x
-
-x
-
 x
-
 x
-
-Code des regionalen Schulinspektorats
-
 x
-
 x
-
 x
-
 x
-
-Regionale Schulinspektoratskreisnummer
-
 x
-
 x
-
 x
-
 x
-
-Regionaler Schulinspektoratskreisname
-
 x
-
 x
 
 x
-
 x
-
-Vermerk
-
 x
-
 x
-
 x
-
 x
-
-Adresse des regionalen Schulinspektorats
-
 x
-
 x
-
 x
-
 x
-
-Postleitzahl und Ort des regionalen
-Schulinspektorats
-
 x
-
 x
-
 x
-
 x
-
-Telefonnummer des regionalen
-Schulinspektorats
 
 x
-
 x
-
 x
-
 x
-
-Faxnummer des regionalen Schulinspektorats
-
 x
-
 x
-
 x
-
 x
-
-Regionaler Schulinspektoratskreisname,
-Zweigstelle
-
 x
-
 x
-
 x
-
 x
-
-Vermerk, Zweigstelle
-
 x
-
 x
 
 x
-
 x
-
-Adresse des regionalen Schulinspektorats,
-Zweigstelle
-
 x
-
 x
-
 x
-
 x
-
-Postleitzahl und Ort des regionalen
-Schulinspektorats, Zweigstelle
-
 x
-
 x
-
 x
-
 x
-
-Telefonnummer des regionalen
-Schulinspektorats, Zweigstelle
-
 x
-
 x
-
 x
-
 x
 
 ADM_RSI: Regionale Schulinspektorate
 Amt für Geoinformation
 Kreise der regionalen Schulinspektorate
-
-Faxnummer des regionalen Schulinspektorats,
-Zweigstelle
-
-x
-
-x
-
-x
-
-x
-
-Objektcode
-
-x
-
-x
-
-x
-
-x
-
-Seenummer
-
-x
-
-x
-
-x
-
-x
-
-Bezirksnummer
-
-x
-
-x
-
-x
-
-x
-
-Kantonsnummer
-
-x
-
-x
-
-x
-
-x
-
-Gemeindename
-
-x
-
-x
-
-x
-
-x
-
-Identifikationscode
-
-x
-
-x
-
-x
-
-x
-
 Regionale Schulinspektoratsnummer
-
-x
-
-x
-
-x
-
-x
-
 Regionaler Schulinspektoratsname
-
-x
-
-x
-
-x
-
-x
-
 Regionale Schulinspektoratsbezeichnung
-
-x
-
-x
-
-x
-
-x
-
 Code des regionalen Schulinspektorats
 
 x
-
+x
+x
 x
 
 x
-
+x
+x
 x
 
+x
+x
+x
+x
+
+x
+x
+x
+x
+
+8
+
+215.341.2-A1
+
+Nr. Datensatz
+Kanton PublikaDatenherr
+intern
+tion
+Thema
+Objekt
+Regionale Schulinspektoratskreisnummer
+x
+x
+Regionaler Schulinspektoratskreisname
+x
+x
+Vermerk
+x
+x
+Adresse des regionalen Schulinspektorats
+x
+x
+Postleitzahl und Ort des regionalen Schulinspektorats
+x
+x
+Telefonnummer des regionalen Schulinspektorats
+x
+x
+Faxnummer des regionalen Schulinspektorats
+x
+x
+Regionaler Schulinspektoratskreisname, Zweigstelle
+x
+x
+Vermerk, Zweigstelle
+x
+x
+Adresse des regionalen Schulinspektorats, Zweigstelle
+x
+x
+Postleitzahl und Ort des regionalen Schulinspektorats, Zweigstelle
+x
+x
+Telefonnummer des regionalen Schulinspektorats, Zweigstelle
+x
+x
+Faxnummer des regionalen Schulinspektorats, Zweigstelle
+x
+x
 Objektcode
-
 x
-
 x
-
-x
-
-x
-
 Seenummer
-
 x
-
 x
-
-x
-
-x
-
 Bezirksnummer
-
 x
-
 x
-
-x
-
-x
-
 Kantonsnummer
-
 x
-
 x
-
-x
-
-x
-
 Gemeindename
-
 x
-
 x
-
-x
-
-x
-
 Identifikationscode
-
 x
-
 x
-
-x
-
-x
-
-Regionale Verkehrskonferenznummer
-
-x
-
-x
-
-x
-
-x
-
-Regionaler Verkehrskonferenzname
-
-x
-
-x
-
-x
-
-x
-
-Regionale Verkehrskonferenzbezeichnung
-
-x
-
-x
-
-x
-
-x
-
-Adresse der Kontaktstelle der Verkehrskonferenz x
-
-x
-
-x
-
-x
-
-Postleitzahl und Ort der Kontaktstelle der
-Verkehrskonferenz
-
-x
-
-x
-
-x
-
-x
-
-Telefonnummer der Kontaktstelle der
-Verkehrskonferenz
-
-x
-
-x
-
-x
-
-x
-
-Faxnummer der Kontaktstelle der
-Verkehrskonferenz
-
-x
-
-x
-
-x
-
-x
-
-E-Mail-Adresse der Kontaktstelle der
-Verkehrskonferenz
-
-x
-
-x
-
-x
-
-x
-
-Regionale Verkehrskonferenzbezeichnung
-
-x
-
-x
-
-x
-
-x
-
-Adresse der Kontaktstelle der Verkehrskonferenz x
-
-x
-
-x
-
-x
-
-Postleitzahl und Ort der Kontaktstelle der
-Verkehrskonferenz
-
-x
-
-x
-
-x
-
-x
-
-Telefonnummer der Kontaktstelle der
-Verkehrskonferenz
-
-x
-
-x
-
-x
-
-x
-
-Faxnummer der Kontaktstelle der
-Verkehrskonferenz
-
-x
-
-x
-
-x
-
-x
-
 Regionale Schulinspektorate
+Regionale Schulinspektoratsnummer
+x
+x
+Regionaler Schulinspektoratsname
+x
+x
+Regionale Schulinspektoratsbezeichnung
+x
+x
+Code des regionalen Schulinspektorats
+x
+x
+Objektcode
+x
+x
+Seenummer
+x
+x
+Bezirksnummer
+x
+x
+Kantonsnummer
+x
+x
+Gemeindename
+x
+x
+Identifikationscode
+x
+x
+
+Digitale Analoge
+Abgabe Abgabe
 
 15
 
 ADM_RVK: Regionale Verkehrskonferenzen
 Amt für Geoinformation
 Regionale Verkehrskonferenzen
+Regionale Verkehrskonferenznummer
+Regionaler Verkehrskonferenzname
+Regionale Verkehrskonferenzbezeichnung
+Adresse der Kontaktstelle der Verkehrskonferenz
+Postleitzahl und Ort der Kontaktstelle der Verkehrskonferenz
+Telefonnummer der Kontaktstelle der Verkehrskonferenz
+Faxnummer der Kontaktstelle der Verkehrskonferenz
+E-Mail-Adresse der Kontaktstelle der Verkehrskonferenz
+Regionale Verkehrskonferenzbezeichnung
 
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+9
+
+215.341.2-A1
+
+Nr. Datensatz
+Datenherr
+Thema
+Objekt
+Adresse der Kontaktstelle der Verkehrskonferenz
+Postleitzahl und Ort der Kontaktstelle der Verkehrskonferenz
+Telefonnummer der Kontaktstelle der Verkehrskonferenz
+Faxnummer der Kontaktstelle der Verkehrskonferenz
+E-Mail-Adresse der Kontaktstelle der Verkehrskonferenz
+Objektcode
+Seenummer
+Bezirksnummer
+Kantonsnummer
+Gemeindename
+Identifikationscode
 16
-
-E-Mail-Adresse der Kontaktstelle der
-Verkehrskonferenz
-
-x
-
-x
-
-x
-
-x
-
-Objektcode
-
-x
-
-x
-
-x
-
-x
-
-Seenummer
-
-x
-
-x
-
-x
-
-x
-
-Bezirksnummer
-
-x
-
-x
-
-x
-
-x
-
-Kantonsnummer
-
-x
-
-x
-
-x
-
-x
-
-Gemeindename
-
-x
-
-x
-
-x
-
-x
-
-Identifikationscode
-
-x
-
-x
-
-x
-
-x
-
-Oberingenieurkreisnummer
-
-x
-
-x
-
-x
-
-x
-
-Oberingenieurkreisbezeichnung
-
-x
-
-x
-
-x
-
-x
-
-Oberingenieurkreisname
-
-x
-
-x
-
-x
-
-x
-
-Oberingenieur
-
-x
-
-x
-
-x
-
-x
-
-Adresse des Oberingenieurkreis
-
-x
-
-x
-
-x
-
-x
-
-Postleitzahl und Ort des Oberingenieurkreises
-
-x
-
-x
-
-x
-
-x
-
-Telefonnummer des Oberingenieurkreises
-
-x
-
-x
-
-x
-
-x
-
-Faxnummer des Oberingenieurkreises
-
-x
-
-x
-
-x
-
-x
-
-E-Mail-Adresse des Oberingenieurs
-
-x
-
-x
-
-x
-
-x
-
-Objektcode
-
-x
-
-x
-
-x
-
-x
-
-Seenummer
-
-x
-
-x
-
-x
-
-x
-
-Bezirksnummer
-
-x
-
-x
-
-x
-
-x
-
-Kantonsnummer
-
-x
-
-x
-
-x
-
-x
-
-Gemeindename
-
-x
-
-x
-
-x
-
-x
-
-Identifikationscode
-
-x
-
-x
-
-x
-
-x
-
-Oberingenieurkreisnummer
-
-x
-
-x
-
-x
-
-x
-
-Strasseninspektoratsnummer
-
-x
-
-x
-
-x
-
-x
-
-Strasseninspektoratsbezeichnung
-
-x
-
-x
-
-x
-
-x
-
-Strasseninspektoratsname
-
-x
-
-x
-
-x
-
-x
-
-Strasseninspektoratsbezirk
-
-x
-
-x
-
-x
-
-x
-
-Adresse des Strasseninspektorats
-
-x
-
-x
-
-x
-
-x
-
-Postleitzahl und Ort des Strasseninspektorats
-
-x
-
-x
-
-x
-
-x
-
-Telefonnummer des Strasseninspektorats
-
-x
-
-x
-
-x
-
-x
-
-Faxnummer des Strasseninspektorats
-
-x
-
-x
-
-x
-
-x
-
-Objektcode
-
-x
-
-x
-
-x
-
-x
-
-Seenummer
-
-x
-
-x
-
-x
-
-x
-
-Bezirksnummer
-
-x
-
-x
-
-x
-
-x
-
-Kantonsnummer
-
-x
-
-x
-
-x
-
-x
 
 ADM_TBA: Tiefbauamtkreise
 Amt für Geoinformation
 Oberingenieurkreise
-
-Strasseninspektorate
-
-Gemeindename
-
-x
-
-x
-
-x
-
-x
-
-Identifikationscode
-
-x
-
-x
-
-x
-
-x
-
-Regionsnummer der Staatsanwaltschaft
-
-x
-
-x
-
-x
-
-x
-
-Regionsbezeichnung der Staatsanwaltschaft
-
-x
-
-x
-
-x
-
-x
-
-Regionsname der Staatsanwaltschaft
-
-x
-
-x
-
-x
-
-x
-
-Sitz der Staatsanwaltschaft
-
-x
-
-x
-
-x
-
-x
-
-Adresse der Staatsanwaltschaft
-
-x
-
-x
-
-x
-
-x
-
-Postleitzahl und Ort der Staatsanwaltschaft
-
-x
-
-x
-
-x
-
-x
-
-Telefonnummer der Staatsanwaltschaft
-
-x
-
-x
-
-x
-
-x
-
-Faxnummer der Staatsanwaltschaft
-
-x
-
-x
-
-x
-
-x
-
+Oberingenieurkreisnummer
+Oberingenieurkreisbezeichnung
+Oberingenieurkreisname
+Oberingenieur
+Adresse des Oberingenieurkreis
+Postleitzahl und Ort des Oberingenieurkreises
+Telefonnummer des Oberingenieurkreises
+Faxnummer des Oberingenieurkreises
+E-Mail-Adresse des Oberingenieurs
 Objektcode
-
-x
-
-x
-
-x
-
-x
-
 Seenummer
-
-x
-
-x
-
-x
-
-x
-
+Bezirksnummer
+Kantonsnummer
+Gemeindename
+Identifikationscode
+Strasseninspektorate
+Oberingenieurkreisnummer
+Strasseninspektoratsnummer
+Strasseninspektoratsbezeichnung
+Strasseninspektoratsname
+Strasseninspektoratsbezirk
+Adresse des Strasseninspektorats
+Postleitzahl und Ort des Strasseninspektorats
+Telefonnummer des Strasseninspektorats
+Faxnummer des Strasseninspektorats
+Objektcode
+Seenummer
 Bezirksnummer
 
+Kanton Publikaintern
+tion
+
+Digitale Analoge
+Abgabe Abgabe
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
 x
 
 x
-
+x
+x
+x
+x
+x
+x
+x
+x
+x
 x
 
 x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
 
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+10
+
+215.341.2-A1
+
+Nr. Datensatz
+Datenherr
+Thema
+Objekt
 Kantonsnummer
-
-x
-
-x
-
-x
-
-x
-
 Gemeindename
+Identifikationscode
+17
 
+18
+
+Kanton Publikaintern
+tion
+
+Digitale Analoge
+Abgabe Abgabe
+
+x
+x
 x
 
 x
-
+x
 x
 
 x
+x
+x
 
+x
+x
+x
+
+ADM_RSA: Regionale Staatsanwaltschaften
+Amt für Geoinformation
+Staatsanwaltschaften
+Regionsnummer der Staatsanwaltschaft
+Regionsbezeichnung der Staatsanwaltschaft
+Regionsname der Staatsanwaltschaft
+Sitz der Staatsanwaltschaft
+Adresse der Staatsanwaltschaft
+Postleitzahl und Ort der Staatsanwaltschaft
+Telefonnummer der Staatsanwaltschaft
+Faxnummer der Staatsanwaltschaft
+Objektcode
+Seenummer
+Bezirksnummer
+Kantonsnummer
+Gemeindename
 Identifikationscode
 
 x
-
-x
-
-x
-
-x
-
-Waldabteilungsnummer
-
-x
-
-x
-
-x
-
-x
-
-Waldabteilungsbezeichnung
-
-x
-
-x
-
-x
-
 x
-
-Waldabteilungsname
-
-x
-
-x
-
 x
-
 x
-
-Adresse der Waldabteilung
-
 x
-
 x
-
 x
-
 x
-
-Postleitzahl und Ort der Waldabteilung
-
 x
-
 x
-
 x
-
 x
-
-Telefonnummer der Waldabteilung
-
 x
-
 x
 
 x
-
 x
-
-Faxnummer der Waldabteilung
-
 x
-
 x
-
 x
-
 x
-
-E-Mail-Adresse der Waldabteilung
-
 x
-
 x
-
 x
-
 x
-
-Adresse der Aussenstelle 1
-
 x
-
 x
-
 x
-
 x
 
-Postleitzahl und Ort der Aussenstelle 1
-
 x
-
 x
-
 x
-
 x
-
-Telefonnummer der Aussenstelle 1
-
 x
-
 x
-
 x
-
 x
-
-Faxnummer der Aussenstelle 1
-
 x
-
 x
-
 x
-
 x
-
-Adresse der Aussenstelle 2
-
 x
-
 x
 
 x
-
 x
-
-Postleitzahl und Ort der Aussenstelle 2
-
 x
-
 x
-
 x
-
 x
-
-Telefonnummer der Aussenstelle 2
-
 x
-
 x
-
 x
-
 x
-
-Faxnummer der Aussenstelle 2
-
 x
-
 x
-
 x
-
 x
-
-17 [Fassung ADM_RSA: Regionale Staatsanwaltschaften
-vom 27. 10.
-2010]
-
-Amt für Geoinformation
-Staatsanwaltschaften
-
-18
 
 ADM_WABT: Waldabteilungen
 Amt für Geoinformation
 Waldabteilungen
+Waldabteilungsnummer
+Waldabteilungsbezeichnung
+Waldabteilungsname
+Adresse der Waldabteilung
+Postleitzahl und Ort der Waldabteilung
+Telefonnummer der Waldabteilung
+Faxnummer der Waldabteilung
+E-Mail-Adresse der Waldabteilung
+Adresse der Aussenstelle 1
+Postleitzahl und Ort der Aussenstelle 1
+Telefonnummer der Aussenstelle 1
+Faxnummer der Aussenstelle 1
+Adresse der Aussenstelle 2
+Postleitzahl und Ort der Aussenstelle 2
+Telefonnummer der Aussenstelle 2
+Faxnummer der Aussenstelle 2
+Objektcode
+Seenummer
 
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+11
+
+215.341.2-A1
+
+Nr. Datensatz
+Datenherr
+Thema
+Objekt
+Bezirksnummer
+Kantonsnummer
+Gemeindename
+Identifikationscode
 19
 
-Objektcode
-
-x
-
-x
-
-x
-
-x
-
-Seenummer
-
-x
-
-x
-
-x
-
-x
-
-Bezirksnummer
-
-x
-
-x
-
-x
-
-x
-
-Kantonsnummer
-
-x
-
-x
-
-x
-
-x
-
-Gemeindename
-
-x
-
-x
-
-x
-
-x
-
-Identifikationscode
-
-x
-
-x
-
-x
-
-x
-
-Wildhüterregionsnummer
-
-x
-
-x
-
-x
-
-x
-
-Wildhüterregionsname
-
-x
-
-x
-
-x
-
-x
-
-Wildhüterregionsbezeichnung
-
-x
-
-x
-
-x
-
-x
-
-Objektcode
-
-x
-
-x
-
-x
-
-x
-
-Seenummer
-
-x
-
-x
-
-x
-
-x
-
-Bezirksnummer
-
-x
-
-x
-
-x
-
-x
-
-Kantonsnummer
-
-x
-
-x
-
-x
-
-x
-
-Gemeindename
-
-x
-
-x
-
-x
-
-x
-
-Identifikationscode
-
-x
-
-x
-
-x
-
-x
-
-Wildhüterregionsnummer
-
-x
-
-x
-
-x
-
-x
-
-Wildhüterregionsname
-
-x
-
-x
-
-x
-
-x
-
-Wildhüterregionsbezeichnung
-
-x
-
-x
-
-x
-
-x
-
-Wildhüternummer
-
-x
-
-x
-
-x
-
-x
-
-Wildhütername
-
-x
-
-x
-
-x
-
-x
-
-Adresse des Wildhüters
-
-x
-
-x
-
-x
-
-x
-
-Postleitzahl und Ort des Wildhüters
-
-x
-
-x
-
-x
-
-x
-
-Telefonnummer des Wildhüters
-
-x
-
-x
-
-x
-
-x
-
-Natel des Wildhüters
-
-x
-
-x
-
-x
-
-x
-
-Objektcode
-
-x
-
-x
-
-x
-
-x
-
-Seenummer
-
-x
-
-x
-
-x
-
-x
-
-Bezirksnummer
-
-x
-
-x
-
-x
-
-x
-
-Kantonsnummer
-
-x
-
-x
-
-x
-
-x
-
-Gemeindename
-
-x
-
-x
-
-x
-
-x
-
-Identifikationscode
-
-x
-
-x
-
-x
-
-x
-
-Kantonsnummer
-
-x
-
-x
-
-x
-
-x
-
-Bezirksnummer
-
-x
-
-x
-
-x
-
-x
+20
 
 ADM_WAK: Wildhüteraufsichtskreise
 Amt für Geoinformation
 Regionen der Wildhüteraufsicht
-
+Wildhüterregionsnummer
+Wildhüterregionsname
+Wildhüterregionsbezeichnung
+Objektcode
+Seenummer
+Bezirksnummer
+Kantonsnummer
+Gemeindename
+Identifikationscode
 Wildhüteraufsichtskreise
-
-20
-
-AMO: Bearbeitungslose und Stand der
-amtlichen Vermessung
+Wildhüterregionsnummer
+Wildhüterregionsname
+Wildhüterregionsbezeichnung
+Wildhüternummer
+Wildhütername
+Adresse des Wildhüters
+Postleitzahl und Ort des Wildhüters
+Telefonnummer des Wildhüters
+Natel des Wildhüters
+Objektcode
+Seenummer
+Bezirksnummer
+Kantonsnummer
+Gemeindename
+Identifikationscode
+AMO: Bearbeitungslose und Stand der amtlichen Vermessung
 Amt für Geoinformation
 Ersterhebungen
-
-Gemeindenummer
-
-x
-
-x
-
-x
-
-x
-
-Gemeindename
-
-x
-
-x
-
-x
-
-x
-
-Gemeindenummer
-
-x
-
-x
-
-x
-
-x
-
-Losgruppe (im Kanton Bern ohne Bedeutung)
-
-x
-
-x
-
-x
-
-x
-
-Losnummer
-
-x
-
-x
-
-x
-
-x
-
-Losbuchstaben
-
-x
-
-x
-
-x
-
-x
-
-Losstück
-
-x
-
-x
-
-x
-
-x
-
-Universeller Schlüssel (swisstopo)
-
-x
-
-x
-
-x
-
-x
-
-Arbeitsstand
-
-x
-
-x
-
-x
-
-x
-
-Vermessungsstandard
-
-x
-
-x
-
-x
-
-x
-
-Anerkennungsjahr des Vermessungsoperates
-durch den Bund
-
-x
-
-x
-
-x
-
-x
-
-Anerkennungsdatum des Vermessungsoperates x
-durch den Bund
-
-x
-
-x
-
-x
-
-Fixpunkte
-
-x
-
-x
-
-x
-
-x
-
-Bodenbedeckung
-
-x
-
-x
-
-x
-
-x
-
-Einzelobjekte und Linienelemente
-
-x
-
-x
-
-x
-
-x
-
-Höhen
-
-x
-
-x
-
-x
-
-x
-
-Nomenklatur
-
-x
-
-x
-
-x
-
-x
-
-Liegenschaften
-
-x
-
-x
-
-x
-
-x
-
-Rohrleitungen
-
-x
-
-x
-
-x
-
-x
-
-Administrative und technische Einteilung
-
-x
-
-x
-
-x
-
-x
-
 Kantonsnummer
-
-x
-
-x
-
-x
-
-x
-
 Bezirksnummer
-
-x
-
-x
-
-x
-
-x
-
 Gemeindenummer
-
-x
-
-x
-
-x
-
-x
-
 Gemeindename
-
-x
-
-x
-
-x
-
-x
-
 Gemeindenummer
-
-x
-
-x
-
-x
-
-x
-
 Losgruppe (im Kanton Bern ohne Bedeutung)
 
+Kanton Publikaintern
+tion
+
+Digitale Analoge
+Abgabe Abgabe
+
+x
+x
+x
 x
 
 x
-
+x
+x
 x
 
 x
+x
+x
+x
 
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+
+12
+
+215.341.2-A1
+
+Nr. Datensatz
+Kanton PublikaDatenherr
+intern
+tion
+Thema
+Objekt
 Losnummer
-
 x
-
 x
-
-x
-
-x
-
 Losbuchstaben
-
 x
-
 x
-
-x
-
-x
-
 Losstück
-
 x
-
 x
-
-x
-
-x
-
 Universeller Schlüssel (swisstopo)
-
 x
-
 x
-
-x
-
-x
-
 Arbeitsstand
-
 x
-
 x
-
-x
-
-x
-
 Vermessungsstandard
-
 x
-
 x
-
+Anerkennungsjahr des Vermessungsoperates durch den Bund
 x
-
 x
-
-Anerkennungsjahr des Vermessungsoperates
-durch den Bund
-
+Anerkennungsdatum des Vermessungsoperates durch den Bund
 x
-
 x
-
-x
-
-x
-
-Anerkennungsdatum des Vermessungsoperates x
-durch den Bund
-
-x
-
-x
-
-x
-
 Fixpunkte
-
+x
+x
+Bodenbedeckung
+x
+x
+Einzelobjekte und Linienelemente
+x
+x
+Höhen
+x
+x
+Nomenklatur
+x
+x
+Liegenschaften
+x
+x
+Rohrleitungen
+x
+x
+Administrative und technische Einteilung
+x
+x
+Zweitvermessungen, Erneuerungen, Umkartierungen und provisorische Numerisierungen
+Kantonsnummer
+x
+x
+Bezirksnummer
+x
+x
+Gemeindenummer
+x
+x
+Gemeindename
+x
+x
+Gemeindenummer
+x
+x
+Losgruppe (im Kanton Bern ohne Bedeutung)
+x
+x
+Losnummer
+x
+x
+Losbuchstaben
+x
+x
+Losstück
+x
+x
+Universeller Schlüssel (swisstopo)
+x
+x
+Arbeitsstand
+x
+x
+Vermessungsstandard
+x
+x
+Anerkennungsjahr des Vermessungsoperates durch den Bund
+x
+x
+Anerkennungsdatum des Vermessungsoperates durch den Bund
+x
+x
+Fixpunkte
+x
+x
+Bodenbedeckung
+x
+x
+Einzelobjekte und Linienelemente
+x
+x
+Höhen
+x
+x
+Nomenklatur
+x
+x
+Liegenschaften
+x
+x
+Rohrleitungen
+x
+x
+Administrative und technische Einteilung
+x
 x
 
-x
-
-x
-
-Zweitvermessungen, Erneuerungen,
-Umkartierungen und provisorische
-Numerisierungen
-
-x
+Digitale Analoge
+Abgabe Abgabe
 
 21
 
-Bodenbedeckung
-
-x
-
-x
-
-x
-
-x
-
-Einzelobjekte und Linienelemente
-
-x
-
-x
-
-x
-
-x
-
-Höhen
-
-x
-
-x
-
-x
-
-x
-
-Nomenklatur
-
-x
-
-x
-
-x
-
-x
-
-Liegenschaften
-
-x
-
-x
-
-x
-
-x
-
-Rohrleitungen
-
-x
-
-x
-
-x
-
-x
-
-Administrative und technische Einteilung
-
-x
-
-x
-
-x
-
-x
-
-Standortnummer
-
-x
-
-x
-
-x
-
-x
-
-Zusatzinfo zu Standort
-
-x
-
-x
-
-x
-
-x
-
-Art des Standortes (Code)
-
-x
-
-x
-
-x
-
-x
-
-Art des Standortes
-
-x
-
-x
-
-x
-
-x
-
-Standortname
-
-x
-
-x
-
-x
-
-x
-
-Ungefähre Mittelpunktskoordinate X
-
-x
-
-x
-
-x
-
-x
-
-Ungefähre Mittelpunktskoordinate Y
-
-x
-
-x
-
-x
-
-x
-
-Nummer der Hauptgemeinde
-
-x
-
-x
-
-x
-
-x
-
-Name der Hauptgemeinde
-
-x
-
-x
-
-x
-
-x
-
-Betroffene Gemeinden
-
-x
-
-x
-
-x
-
-x
-
-Amtsbezirk
-
-x
-
-x
-
-x
-
-x
-
-Untersuchungen vorhanden?
-
-x
-
-x
-
-x
-
-x
-
-Status nach Untersuchung gemäss Art. 8 AltlV
-(Code)
-
-x
-
-x
-
-x
-
-x
-
-Status nach Untersuchung gemäss Art. 8 AltlV
-
-x
-
-x
-
-x
-
-x
-
-Priorität einer Untersuchung (Code)
-
-x
-
-x
-
-x
-
-x
-
-Priorität einer Untersuchung
-
-x
-
-x
-
-x
-
-x
-
-Vorgefundene oder erwartete Schadstoffe
-
-x
-
-x
-
-x
-
-x
-
-Ungefähre Fläche der Belastung
-
-x
-
-x
-
-x
-
-x
-
-Ungefähres Volumen der Belastung
-
-x
-
-x
-
-x
-
-x
-
-Beginn Ablagerungs- resp. Betriebszeitraum
-
-x
-
-x
-
-x
-
-x
-
-Ende Ablagerungs- resp. Betriebszeitraum
-
-x
-
-x
-
-x
-
-x
-
-Unfallzeitpunkt
-
-x
-
-x
-
-x
-
-x
-
-Datum Benachrichtigung der Grundeigentümer
-
-x
-
-x
-
-x
-
-x
-
-Datum Eintrag in KBS
-
-x
-
-x
-
-x
-
-x
-
-Kontaktadresse für weitere Informationen
-
-x
-
-x
-
-x
-
-x
-
 BALISKBS: Kataster der belasteten Standorte
-Amt für Wasser und Abfall [Fassung vom 29. 10.
-2008]
+Amt für Wasser und Abfall
 
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+13
+
+215.341.2-A1
+
+Nr. Datensatz
+Datenherr
+Thema
+Objekt
 Belastete Standorte
-
+Standortnummer
+Zusatzinfo zu Standort
+Art des Standortes (Code)
+Art des Standortes
+Standortname
+Ungefähre Mittelpunktskoordinate X
+Ungefähre Mittelpunktskoordinate Y
+Nummer der Hauptgemeinde
+Name der Hauptgemeinde
+Betroffene Gemeinden
+Amtsbezirk
+Untersuchungen vorhanden?
+Status nach Untersuchung gemäss Art. 8 AltlV (Code)
+Status nach Untersuchung gemäss Art. 8 AltlV
+Priorität einer Untersuchung (Code)
+Priorität einer Untersuchung
+Vorgefundene oder erwartete Schadstoffe
+Ungefähre Fläche der Belastung
+Ungefähres Volumen der Belastung
+Beginn Ablagerungs- resp. Betriebszeitraum
+Ende Ablagerungs- resp. Betriebszeitraum
+Unfallzeitpunkt
+Datum Benachrichtigung der Grundeigentümer
+Datum Eintrag in KBS
+Kontaktadresse für weitere Informationen
 22
 
 DIPANU: Digitale Parzellennummern
 Amt für Geoinformation
 Digitale Parzellennummern
-
-23
-
 Gemeindenummer
-
-x
-
-x
-
-x
-
-x
-
 Gemeindename
-
-x
-
-x
-
-x
-
-x
-
 Grundbuchkreisnummer innerhalb Gemeinde
-
-x
-
-x
-
-x
-
-x
-
 Grundbuchkreisname innerhalb Gemeinde
-
-x
-
-x
-
-x
-
-x
-
 Grundstücknummer
-
-x
-
-x
-
-x
-
-x
-
 Teilgrundstücknummer
-
-x
-
-x
-
-x
-
-x
-
 Grundstückart Abkürzung
-
-x
-
-x
-
-x
-
-x
-
 Grundstückbezeichnung
-
-x
-
-x
-
-x
-
-x
-
 Lagekoordinate Y
-
-x
-
-x
-
-x
-
-x
-
 Lagekoordinate X
-
-x
-
-x
-
-x
-
-x
-
 Fläche Teilgrundstück
-
-x
-
-x
-
-x
-
-x
-
 Fläche Gesamtgrundstück
-
-x
-
-x
-
-x
-
-x
-
 Qualitätscode der Fläche
 
+Kanton Publikaintern
+tion
+
+Digitale Analoge
+Abgabe Abgabe
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
 x
 
 x
-
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
 x
 
 x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
 
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+14
+
+215.341.2-A1
+
+Nr. Datensatz
+Datenherr
+Thema
+Objekt
 Qualitätscode der Vermessung
 
-x
-
-x
-
-x
-
-x
-
-Objektnummer
-
-x
-
-x
-
-x
-
-x
-
-Lokale Bezeichnung des Standortes
-
-x
-
-x
-
-x
-
-x
-
-Gemeinde
-
-x
-
-x
+Kanton Publikaintern
+tion
 
-x
-
-x
+Digitale Analoge
+Abgabe Abgabe
 
-Stand der Koordination
-
 x
 
 x
@@ -5030,2356 +3108,1398 @@ x
 
 x
 
-ESP-Typ
-
 x
-
 x
-
 x
-
 x
-
-Bemerkungen
-
 x
-
 x
 
 x
-
 x
-
-Objektnummer
-
 x
-
 x
-
 x
-
 x
 
-Gemeinde
-
 x
-
 x
-
 x
-
 x
-
-Lokale Bezeichnung des Standortes
-
 x
-
 x
 
 x
-
 x
-
-Lokale Bezeichnung des Standortteiles
-
 x
-
 x
-
 x
-
 x
-
-Teilobjekt-Nummer
 
 x
-
 x
-
 x
-
 x
-
-Teilobjektfläche in Hektaren
-
 x
-
 x
-
 x
-
 x
-
-ESP-Typ
 
 x
-
 x
-
 x
-
 x
-
-Bemerkungen
-
 x
-
 x
-
 x
-
 x
 
-Objektnummer, 0 = Aussparung
-
 x
-
 x
-
 x
-
 x
-
-999999 = Aussparung
-
 x
-
 x
-
 x
-
 x
 
-Objektnummer Flachmoor nationale Bedeutung
-
 x
-
 x
-
 x
-
 x
-
-Name Flachmoor nationale Bedeutung
-
 x
-
 x
-
 x
-
 x
-
-ESP: Entwicklungsschwerpunkte
-Amt für Gemeinden und Raumordnung
-Entwicklungsschwerpunkte Standorte
-
-Entwicklungsschwerpunkte Perimeter
-
-24
 
 FEU_GEB: Feuchtgebiete
 Naturschutzinspektorat
 Feuchtgebiete
+Objektnummer, 0 = Aussparung
+999999 = Aussparung
+Objektnummer Flachmoor nationale Bedeutung
+Name Flachmoor nationale Bedeutung
+n = national, r = regional, a = Aussparung
+Objektnummer alphanumerisch, Aussparung ist leer
+
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
 
 25
-
-n = national, r = regional, a = Aussparung
-
-x
-
-x
-
-x
-
-x
-
-Objektnummer alphanumerisch, Aussparung ist
-leer
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-Objektnummer
-
-x
-
-x
-
-x
-
-x
-
-Objektname
-
-x
-
-x
-
-x
-
-x
-
-Beschlussart
-
-x
-
-x
-
-x
-
-x
-
-Beschlussnummer
-
-x
-
-x
-
-x
-
-x
-
-Beschlussdatum
-
-x
-
-x
-
-x
-
-x
-
-Lagekoordinate X
-
-x
-
-x
-
-x
-
-x
-
-Lagekoordinate Y
-
-x
-
-x
-
-x
-
-x
-
-Baumart
-
-x
-
-x
-
-x
-
-x
-
-Bemerkungen zur Baumart
-
-x
-
-x
-
-x
-
-x
-
-Einzelbaum, Hecke, Pflanzenschutzgebiet, etc.
-
-x
-
-x
-
-x
-
-x
-
-Bemerkungen
-
-x
-
-x
-
-x
-
-x
-
-Bemerkungen zur Digitalisierung
-
-x
-
-x
-
-x
-
-x
-
-Objektnummer
-
-x
-
-x
-
-x
-
-x
-
-Objektname
-
-x
-
-x
-
-x
-
-x
-
-Beschlussart
-
-x
-
-x
-
-x
-
-x
-
-Beschlussnummer
-
-x
-
-x
-
-x
-
-x
-
-Beschlussdatum
-
-x
-
-x
-
-x
-
-x
-
-Lagekoordinate X
-
-x
-
-x
-
-x
-
-x
-
-Lagekoordinate Y
-
-x
-
-x
-
-x
-
-x
-
-Baumart
-
-x
-
-x
-
-x
-
-x
-
-Bemerkungen zur Baumart
-
-x
-
-x
-
-x
-
-x
-
-Einzelbaum, Hecke, Pflanzenschutzgebiet, etc.
-
-x
-
-x
-
-x
-
-x
-
-Bemerkungen
-
-x
-
-x
-
-x
-
-x
-
-Bemerkungen zur Digitalisierung
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
 
 FFF: Fruchtfolgeflächen
 Amt für Gemeinden und Raumordnung
 Fruchtfolgeflächen
 Fruchtfolgeflächen
 
+x
+
+x
+
+x
+
+x
+
 26
 
 GBO: Geschützte botanische Objekte
 Naturschutzinspektorat
 Geschützte botanische Objekte (Flächen)
+Objektnummer
+Objektname
+Beschlussart
+Beschlussnummer
+Beschlussdatum
+Lagekoordinate X
 
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+
+23
+
+24
+
+ESP: Entwicklungsschwerpunkte
+Amt für Gemeinden und Raumordnung
+Entwicklungsschwerpunkte Standorte
+Objektnummer
+Lokale Bezeichnung des Standortes
+Gemeinde
+Stand der Koordination
+ESP-Typ
+Bemerkungen
+Entwicklungsschwerpunkte Perimeter
+Objektnummer
+Gemeinde
+Lokale Bezeichnung des Standortes
+Lokale Bezeichnung des Standortteiles
+Teilobjekt-Nummer
+Teilobjektfläche in Hektaren
+ESP-Typ
+Bemerkungen
+
+15
+
+215.341.2-A1
+
+Nr. Datensatz
+Datenherr
+Thema
+Objekt
+Lagekoordinate Y
+Baumart
+Bemerkungen zur Baumart
+Einzelbaum, Hecke, Pflanzenschutzgebiet, etc.
+Bemerkungen
+Bemerkungen zur Digitalisierung
 Geschützte botanische Objekte (Punkte)
-
+Objektnummer
+Objektname
+Beschlussart
+Beschlussnummer
+Beschlussdatum
+Lagekoordinate X
+Lagekoordinate Y
+Baumart
+Bemerkungen zur Baumart
+Einzelbaum, Hecke, Pflanzenschutzgebiet, etc.
+Bemerkungen
+Bemerkungen zur Digitalisierung
 27
+
+28
+
+Kanton Publikaintern
+tion
+
+Digitale Analoge
+Abgabe Abgabe
+
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
 
 GB_KREIS: Grundbuchkreise 1:5000
 Amt für Geoinformation
 Gemeinde- und Grundbuchkreisgrenzen
 Kantonsnummer
-
-28
-
 Bezirksnummer
-
-x
-
-x
-
-x
-
-x
-
 Gemeindenummer
-
-x
-
-x
-
-x
-
-x
-
 Gemeindename
-
-x
-
-x
-
-x
-
-x
-
 Grundbuchkreisnummer innerhalb Gemeinde
-
-x
-
-x
-
-x
-
-x
-
 Grundbuchkreisname innerhalb Gemeinde
-
-x
-
-x
-
-x
-
-x
-
 Code Seefläche
-
-x
-
-x
-
-x
-
-x
-
 Code Flächentyp
 
 x
-
+x
+x
+x
+x
+x
+x
 x
 
 x
-
+x
+x
+x
+x
+x
+x
 x
 
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+
+GEBADR: Gebäudeadressen, basierend auf GRUDA A47
+Amt für Geoinformation
+Gebäudeadressen
 Gebäudenummer
-
-x
-
-x
-
-x
-
-x
-
 Grobkoordinate Y und X
-
-x
-
-x
-
-x
-
-x
-
 Nutzungs des Gebäudes
-
-x
-
-x
-
-x
-
-x
-
 Art des Gebäudes
-
-x
-
-x
-
-x
-
-x
-
 Lokalisation
-
-x
-
-x
-
-x
-
-x
-
 Hausnummer
-
-x
-
-x
-
-x
-
-x
-
 Postleitzahl
-
-x
-
-x
-
-x
-
-x
-
 Name der Ortschaft
 
 x
-
+x
+x
+x
+x
+x
+x
 x
 
 x
-
+x
+x
+x
+x
+x
+x
 x
 
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+
+16
+
+215.341.2-A1
+
+Nr. Datensatz
+Datenherr
+Thema
+Objekt
 Gebäudeabdeckung
-
-x
-
-x
-
-x
-
-x
-
 Kantonsnummer
-
-x
-
-x
-
-x
-
-x
-
 Bezirksnummer
-
-x
-
-x
-
-x
-
-x
-
 Gemeindenummer
-
-x
-
-x
-
-x
-
-x
-
 Gemeindename
-
-x
-
-x
-
-x
-
-x
-
 Abdeckungsgrad
-
-x
-
-x
-
-x
-
-x
-
-Objektnummer
-
-x
-
-x
-
-x
-
-x
-
-Objektname
-
-x
-
-x
-
-x
-
-x
-
-Beschlussart
-
-x
-
-x
-
-x
-
-x
-
-Beschlussnummer
-
-x
-
-x
-
-x
-
-x
-
-Beschlussdatum
-
-x
-
-x
-
-x
-
-x
-
-Lagekoordinate X
-
-x
-
-x
-
-x
-
-x
-
-Lagekoordinate Y
-
-x
-
-x
-
-x
-
-x
-
-Gesteinsart
-
-x
-
-x
-
-x
-
-x
-
-Petrographie, Stratigraphie
-
-x
-
-x
-
-x
-
-x
-
-Herkunft des Objektes
-
-x
-
-x
-
-x
-
-x
-
-Bemerkungen zum Objekt
-
-x
-
-x
-
-x
-
-x
-
-Bemerkungen zu Flächen
-
-x
-
-x
-
-x
-
-x
-
-GEBADR: Gebäudeadressen, basierend auf
-GRUDA A47
-Amt für Geoinformation
-Gebäudeadressen
-
 29
+
+30
+
+31
 
 GGO: Geschützte geologische Objekte
 Naturschutzinspektorat
 Geschützte geologische Objekte (Punkte)
-
+Objektnummer
+Objektname
+Beschlussart
+Beschlussnummer
+Beschlussdatum
+Lagekoordinate X
+Lagekoordinate Y
+Gesteinsart
+Petrographie, Stratigraphie
+Herkunft des Objektes
+Bemerkungen zum Objekt
+Bemerkungen zu Flächen
 Bemerkungen zur Digitalisierung
-30
-
-x
-
-x
-
-x
-
-x
-
-GHKCHER: Gefahrenhinweiskarte
-Chemieereignisse
+GHKCHER: Gefahrenhinweiskarte Chemieereignisse
 Kantonales Laboratorium
 Konsultationsbereich Chemieereignisse
 Nummer zur Identifikation der Anlage
-
-1
-
-2
-
-2
-
-Nummer der Anlage auf dem aktuellen
-Risikokataster
-
-1
-
-2
-
-2
-
+Nummer der Anlage auf dem aktuellen Risikokataster
 Grösstes Teilgefahrenpotenzial in der Anlage
-
-1
-
-2
-
-2
-
 Gesamt-Teilgefahrenpotenzial
-
-1
-
-2
-
-2
-
 Gasleitung KL
-
-1
-
-2
-
-2
-
-Gasleitungen ab 2000 kg reagierender
-1
-Gasmenge bei einem Totalversagen der Leitung
-
-2
-
-2
-
+Gasleitungen ab 2000 kg reagierender Gasmenge bei einem
+Totalversagen der Leitung
 Brandradius
-
-1
-
-2
-
-2
-
 Dreifacher Brandradius
-
-1
-
-2
-
-2
-
 Konsultationsbereich Bahn
-
-1
-
-2
-
-2
-
-Konsultationsbereich der Gasleitungen des
-dreifachen Feuerballradius
-
-1
-
-2
-
-2
-
-Konsultationsbereich Nationalstrasse
-
-1
-
-2
-
-2
-
 Konsultationsbereich Gasleitung
+Konsultationsbereich der Gasleitungen des dreifachen Feuerballradius
+Konsultationsbereich Nationalstrasse
+GHK_DOL: Gefahrenpotential Dolinen 1:25 000
+Amt für Wald, Abteilung Naturgefahren / Tiefbauamt / Amt für
+Wasser und Abfall
 
-31
+Kanton Publikaintern
+tion
 
-GHK_DOL: Gefahrenpotential Dolinen 1:25
-000
-Amt für Wald, Abteilung Naturgefahren /
-Tiefbauamt / Amt für Wasser und Abfall [Fassung
-vom 29. 10. 2008]
+Digitale Analoge
+Abgabe Abgabe
 
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+2
+2
+2
+2
+2
+
+2
+2
+2
+2
+2
+
+1
+1
+1
+1
+1
+1
+
+2
+
+2
+
+1
+1
+1
+
+2
+2
+2
+
+2
+2
+2
+
+1
+
+2
+
+2
+
+1
+
+2
+
+2
+
+17
+
+215.341.2-A1
+
+Nr. Datensatz
+Datenherr
+Thema
+Objekt
 Gefahrenpotential Doline 1:25 000
 Prozessbereichscode
+
+Kanton Publikaintern
+tion
+
+Digitale Analoge
+Abgabe Abgabe
+
+x
+
+x
+
+x
+
+x
+
 32
 
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-GHK_LAW: Gefahrenpotential Lawinen 1:25
-000
-Amt für Wald, Abteilung Naturgefahren /
-Tiefbauamt / Amt für Wasser und Abfall [Fassung
-vom 29. 10. 2008]
-
+GHK_LAW: Gefahrenpotential Lawinen 1:25 000
+Amt für Wald, Abteilung Naturgefahren / Tiefbauamt / Amt für
+Wasser und Abfall
 Gefahrenpotential Lawine 1:25 000
 Prozessbereichscode
+
+x
+
+x
+
+x
+
+x
+
 33
 
-GHK_MURG: Gefahrenpotential Murgänge
-1:25'000
-Amt für Wald, Abteilung Naturgefahren /
-Tiefbauamt / Amt für Wasser und Abfall [Fassung
-vom 29. 10. 2008]
-
+GHK_MURG: Gefahrenpotential Murgänge 1:25'000
+Amt für Wald, Abteilung Naturgefahren / Tiefbauamt / Amt für
+Wasser und Abfall
 Gefahrenpotential Murgang 1:25'000
 Prozessbereichscode
+
+x
+
+x
+
+x
+
+x
+
 34
 
-GHK_RUT: Gefahrenpotential Rutschungen
-1:25'000
-
-Amt für Wald, Abteilung Naturgefahren /
-Tiefbauamt / Amt für Wasser und Abfall [Fassung
-vom 29. 10. 2008]
-
+GHK_RUT: Gefahrenpotential Rutschungen 1:25'000
+Amt für Wald, Abteilung Naturgefahren / Tiefbauamt / Amt für
+Wasser und Abfall
 Gefahrenpotential Rutschung kartiert 1:25'000
 Prozessbereichscode
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-Detaillierungsgrad der Gefahrenuntersuchungen x
-
-x
-
-x
-
-x
-
-Detaillierungsgrad der Gefahrenuntersuchungen, x
-französisch
-
-x
-
-x
-
-x
-
 Gefahrenpotential Rutschung modelliert 1:25'000
 Prozessbereichscode
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
 35
 
-GHK_STEI: Gefahrenpotential Steinschlag
-1:25'000
-Amt für Wald, Abteilung Naturgefahren /
-Tiefbauamt / Amt für Wasser und Abfall [Fassung
-vom 29. 10. 2008]
-
+GHK_STEI: Gefahrenpotential Steinschlag 1:25'000
+Amt für Wald, Abteilung Naturgefahren / Tiefbauamt / Amt für
+Wasser und Abfall
 Gefahrenpotential Steinschlag 1:25'000
 Prozessbereichscode
+
+x
+
+x
+
+x
+
+x
+
 36
 
-GHK_SYN: Synoptische
-Gefahrenhinweiskarte 1:25'000
-Amt für Wald, Abteilung Naturgefahren /
-Tiefbauamt / Amt für Wasser und Abfall [Fassung
-vom 29. 10. 2008]
-
+GHK_SYN: Synoptische Gefahrenhinweiskarte 1:25'000
+Amt für Wald, Abteilung Naturgefahren / Tiefbauamt / Amt für
+Wasser und Abfall
 Synoptische Gefahrenhinweiskarte 1:25'000
 Prozessbereichscode
+
+x
+
+x
+
+x
+
+x
+
 37
 
-GHK_UEB: Gefahrenpotential Übersarung
-1:25'000
-Amt für Wald, Abteilung Naturgefahren /
-Tiefbauamt / Amt für Wasser und Abfall [Fassung
-vom 29. 10. 2008]
-
+GHK_UEB: Gefahrenpotential Übersarung 1:25'000
+Amt für Wald, Abteilung Naturgefahren / Tiefbauamt / Amt für
+Wasser und Abfall
 Gefahrenpotential Übersarung 1:25'000
 Prozessbereichscode
+
+x
+
+x
+
+x
+
+x
+
 38
 
 GK5: Naturgefahrenkarten 1:5'000
 Amt für Wald, Abteilung Naturgefahren
 Projektperimeter GK5
-
+Detaillierungsgrad der Gefahrenuntersuchungen
+Detaillierungsgrad der Gefahrenuntersuchungen, französisch
 Gefahrengebiete: Lawinengefahren
 Prozessgruppe
-
-x
-
-x
-
-x
-
-x
-
 Gefahrenstufe
 
 x
-
 x
 
 x
-
 x
 
+x
+x
+
+x
+x
+
+x
+x
+
+x
+x
+
+x
+x
+
+x
+x
+
+18
+Nr. Datensatz
+Datenherr
+Thema
+Objekt
 Prozessgruppe, französisch
-
-x
-
-x
-
-x
-
-x
-
 Gefahrenstufe, französisch
-
-x
-
-x
-
-x
-
-x
-
-Prozessgruppe
-
-x
-
-x
-
-x
-
-x
-
-Gefahrenstufe
-
-x
-
-x
-
-x
-
-x
-
-Prozessgruppe, französisch
-
-x
-
-x
-
-x
-
-x
-
 Gefahrengebiete: Sturzgefahren
-
-Gefahrenstufe, französisch
-
-x
-
-x
-
-x
-
-x
-
 Prozessgruppe
-
-x
-
-x
-
-x
-
-x
-
 Gefahrenstufe
-
-x
-
-x
-
-x
-
-x
-
 Prozessgruppe, französisch
-
-x
-
-x
-
-x
-
-x
-
 Gefahrenstufe, französisch
-
-x
-
-x
-
-x
-
-x
-
-Prozessgruppe
-
-x
-
-x
-
-x
-
-x
-
-Gefahrenstufe
-
-x
-
-x
-
-x
-
-x
-
-Prozessgruppe, französisch
-
-x
-
-x
-
-x
-
-x
-
-Gefahrenstufe, französisch
-
-x
-
-x
-
-x
-
-x
-
-Prozessgruppe
-
-x
-
-x
-
-x
-
-x
-
-Gefahrenstufe
-
-x
-
-x
-
-x
-
-x
-
-Prozessgruppe, französisch
-
-x
-
-x
-
-x
-
-x
-
-Gefahrenstufe, französisch
-
-x
-
-x
-
-x
-
-x
-
-Gefahrenstufe
-
-x
-
-x
-
-x
-
-x
-
-Gefahrenstufe, französisch
-
-x
-
-x
-
-x
-
-x
-
-Prozess
-
-x
-
-x
-
-x
-
-x
-
-Prozess, französisch
-
-x
-
-x
-
-x
-
-x
-
-X-Koordinate
-
-x
-
-x
-
-x
-
-x
-
-Y-Koordinate
-
-x
-
-x
-
-x
-
-x
-
-Eintretenswahrscheinlichkeitsmatrix
-
-x
-
-x
-
-x
-
-x
-
-Prozess
-
-x
-
-x
-
-x
-
-x
-
-Prozess, französisch
-
-x
-
-x
-
-x
-
-x
-
-X-Koordinate
-
-x
-
-x
-
-x
-
-x
-
-Y-Koordinate
-
-x
-
-x
-
-x
-
-x
-
-Eintretenswahrscheinlichkeitsmatrix
-
-x
-
-x
-
-x
-
-x
-
-Prozess
-
-x
-
-x
-
-x
-
-x
-
-Prozess, französisch
-
-x
-
-x
-
-x
-
-x
-
-X-Koordinate
-
-x
-
-x
-
-x
-
-x
-
-Y-Koordinate
-
-x
-
-x
-
-x
-
-x
-
-Eintretenswahrscheinlichkeitsmatrix
-
-x
-
-x
-
-x
-
-x
-
-Prozess
-
-x
-
-x
-
-x
-
-x
-
-Prozess, französisch
-
-x
-
-x
-
-x
-
-x
-
 Gefahrengebiete: Wassergefahren
-
+Prozessgruppe
+Gefahrenstufe
+Prozessgruppe, französisch
+Gefahrenstufe, französisch
 Gefahrengebiete: Rutschgefahren
-
+Prozessgruppe
+Gefahrenstufe
+Prozessgruppe, französisch
+Gefahrenstufe, französisch
 Gefahrengebiete: Absenkung / Einsturz / Dolinen
-
+Prozessgruppe
+Gefahrenstufe
+Prozessgruppe, französisch
+Gefahrenstufe, französisch
 Synoptische Gefahren
-
+Gefahrenstufe
+Gefahrenstufe, französisch
 Gefahrenindex: Lawinengefahren
-
-Gefahrenindex: Sturzgefahren
-
-Gefahrenindex: Wassergefahren
-
-Gefahrenindex: Rutschgefahren
-
-X-Koordinate
-
-x
-
-x
-
-x
-
-x
-
-Y-Koordinate
-
-x
-
-x
-
-x
-
-x
-
-Eintretenswahrscheinlichkeitsmatrix
-
-x
-
-x
-
-x
-
-x
-
 Prozess
-
-x
-
-x
-
-x
-
-x
-
 Prozess, französisch
-
-x
-
-x
-
-x
-
-x
-
 X-Koordinate
-
-x
-
-x
-
-x
-
-x
-
+Y-Koordinate
+Eintretenswahrscheinlichkeitsmatrix
+Gefahrenindex: Sturzgefahren
+Prozess
+Prozess, französisch
+X-Koordinate
+Y-Koordinate
+Eintretenswahrscheinlichkeitsmatrix
+Gefahrenindex: Wassergefahren
+Prozess
+Prozess, französisch
+X-Koordinate
 Y-Koordinate
 
+215.341.2-A1
+Kanton Publikaintern
+tion
+
+Digitale Analoge
+Abgabe Abgabe
+
+x
 x
 
 x
-
 x
 
 x
+x
 
+x
+x
+
+x
+x
+x
+x
+
+x
+x
+x
+x
+
+x
+x
+x
+x
+
+x
+x
+x
+x
+
+x
+x
+x
+x
+
+x
+x
+x
+x
+
+x
+x
+x
+x
+
+x
+x
+x
+x
+
+x
+x
+x
+x
+
+x
+x
+x
+x
+
+x
+x
+x
+x
+
+x
+x
+x
+x
+
+x
+x
+x
+x
+
+x
+x
+x
+x
+
+x
+x
+x
+x
+
+x
+x
+x
+x
+
+x
+x
+
+x
+x
+
+x
+x
+
+x
+x
+
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+
+x
+x
+x
+x
+
+x
+x
+x
+x
+
+x
+x
+x
+x
+
+19
+
+215.341.2-A1
+
+Nr. Datensatz
+Datenherr
+Thema
+Objekt
 Eintretenswahrscheinlichkeitsmatrix
-
-x
-
-x
-
-x
-
-x
-
-Gewässerabschnittstyp GN5
-
-x
-
-x
-
-x
-
-x
-
-Gewässerabschnittscode GN5
-
-x
-
-x
-
-x
-
-x
-
-Routennummer GN5 Kanton Bern
-
-x
-
-x
-
-x
-
-x
-
-Gewässercode GN5 Kanton Bern
-
-x
-
-x
-
-x
-
-x
-
-Gewässernummer GN5 Kanton Bern
-
-x
-
-x
-
-x
-
-x
-
-Gewässerabschnittsnummer GN5 Kanton Bern
-
-x
-
-x
-
-x
-
-x
-
-Hauptlauf / Nebenlauf der Gewässer GN5
-
-x
-
-x
-
-x
-
-x
-
-Lokalname
-
-x
-
-x
-
-x
-
-x
-
-2. Lokalname
-
-x
-
-x
-
-x
-
-x
-
-Namencode GN5
-
-x
-
-x
-
-x
-
-x
-
-Bundesgewässer GN200
-
-x
-
-x
-
-x
-
-x
-
-Gewässercode GN200 Bund
-
-x
-
-x
-
-x
-
-x
-
-Gewässernummer GN200 Bund
-
-x
-
-x
-
-x
-
-x
-
-Gewässerabschnittsnummer GN200 Bund
-
-x
-
-x
-
-x
-
-x
-
-Bundesname GN200
-
-x
-
-x
-
-x
-
-x
-
-Mutationscode der Geometrie GN5
-
-x
-
-x
-
-x
-
-x
-
-Mutationscode der Sachdaten GN5
-
-x
-
-x
-
-x
-
-x
-
-Mutations-Identifikation GN5
-
-x
-
-x
-
-x
-
-x
-
-Darstellungsart der Gewässerachsen
-
-x
-
-x
-
-x
-
-x
-
-Routennummer GN5 der Gewässerstrecken
-Kanton Bern
-
-x
-
-x
-
-x
-
-x
-
-Gewässernummer GN5 Kanton Bern
-
-x
-
-x
-
-x
-
-x
-
-Gewässerabschnittslänge
-
-x
-
-x
-
-x
-
-x
-
-Lokalname
-
-x
-
-x
-
-x
-
-x
-
-2. Lokalname
-
-x
-
-x
-
-x
-
-x
-
-Bundesname GN200
-
-x
-
-x
-
-x
-
-x
-
-Darstellungsart der Gewässerachsen
-
-x
-
-x
-
-x
-
-x
-
+Gefahrenindex: Rutschgefahren
+Prozess
+Prozess, französisch
+X-Koordinate
+Y-Koordinate
+Eintretenswahrscheinlichkeitsmatrix
 Gefahrenindex: Absenkung / Einsturz / Dolinen
-
+Prozess
+Prozess, französisch
+X-Koordinate
+Y-Koordinate
+Eintretenswahrscheinlichkeitsmatrix
 39
 
 GN5: Gewässernetz 1:5'000
 Tiefbauamt
 Gewässernetz (Abschnitte)
-
+Gewässerabschnittstyp GN5
+Gewässerabschnittscode GN5
+Routennummer GN5 Kanton Bern
+Gewässercode GN5 Kanton Bern
+Gewässernummer GN5 Kanton Bern
+Gewässerabschnittsnummer GN5 Kanton Bern
+Hauptlauf / Nebenlauf der Gewässer GN5
+Lokalname
+2. Lokalname
+Namencode GN5
+Bundesgewässer GN200
+Gewässercode GN200 Bund
+Gewässernummer GN200 Bund
+Gewässerabschnittsnummer GN200 Bund
+Bundesname GN200
+Mutationscode der Geometrie GN5
+Mutationscode der Sachdaten GN5
+Mutations-Identifikation GN5
+Darstellungsart der Gewässerachsen
 Gewässernetz (Route)
+Routennummer GN5 der Gewässerstrecken Kanton Bern
+Gewässernummer GN5 Kanton Bern
+Gewässerabschnittslänge
+Lokalname
+2. Lokalname
+Bundesname GN200
 
+Kanton Publikaintern
+tion
+
+Digitale Analoge
+Abgabe Abgabe
+
+x
+
+x
+
+x
+
+x
+
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+
+20
+
+215.341.2-A1
+
+Nr. Datensatz
+Datenherr
+Thema
+Objekt
+Darstellungsart der Gewässerachsen
 40
+
+41
 
 GRENZ5: Politische Grenzen 1:5'000
 Amt für Geoinformation
 Kantonsgrenzen
 Kantonsnummer
-
-x
-
-x
-
-x
-
-x
-
 Kantonsname
-
-x
-
-x
-
-x
-
-x
-
-Kantonsnummer
-
-x
-
-x
-
-x
-
-x
-
-Bezirksnummer
-
-x
-
-x
-
-x
-
-x
-
-Gemeindename
-
-x
-
-x
-
-x
-
-x
-
-Code Seefläche
-
-x
-
-x
-
-x
-
-x
-
-Code Flächentyp
-
-x
-
-x
-
-x
-
-x
-
-Kantonsnummer
-
-x
-
-x
-
-x
-
-x
-
-Bezirksnummer
-
-x
-
-x
-
-x
-
-x
-
-Gemeindenummer
-
-x
-
-x
-
-x
-
-x
-
-Gemeindename
-
-x
-
-x
-
-x
-
-x
-
-Kantonsnummer
-
-x
-
-x
-
-x
-
-x
-
-Bezirksnummer
-
-x
-
-x
-
-x
-
-x
-
-Gemeindenummer
-
-x
-
-x
-
-x
-
-x
-
-Gemeindename
-
-x
-
-x
-
-x
-
-x
-
-Code Seefläche
-
-x
-
-x
-
-x
-
-x
-
-Code Flächentyp
-
-x
-
-x
-
-x
-
-x
-
-Typ des Zuströmungsbereiches
-
-x
-
-x
-
-x
-
-x
-
-Nummern der zugehörigen Schutzzone
-
-x
-
-x
-
-x
-
-x
-
-Interne Nummerierung WEA
-
-x
-
-x
-
-x
-
-x
-
-Ordnungsnummer (einmalige Laufnummer pro
-Quadratkilometer)
-
-x
-
-x
-
-x
-
-x
-
-Bezeichnung der Objekte, für welche eine
-Schutzzone besteht
-
-x
-
-x
-
-x
-
-x
-
-Quellschüttung in Liter pro Minute
-
-x
-
-x
-
-x
-
-x
-
-Code zur Symbolisierung der konzessionierten
-Entnahmemenge bzw. der Quellschüttungen
-(Code)
-
-x
-
-x
-
-x
-
-x
-
 Amtsbezirksgrenzen
-
+Kantonsnummer
+Bezirksnummer
+Gemeindename
+Code Seefläche
+Code Flächentyp
 Seegrenzen
-
+Kantonsnummer
+Bezirksnummer
+Gemeindenummer
+Gemeindename
 Gemeindegrenzen
-
-41
-
+Kantonsnummer
+Bezirksnummer
+Gemeindenummer
+Gemeindename
+Code Seefläche
+Code Flächentyp
 GSK25: Digitale Gewässerschutzkarte
-Amt für Wasser und Abfall [Fassung vom 29. 10.
-2008]
-
+Amt für Wasser und Abfall
 Zuströmbereiche
-
-Fassungen und Schüttungen bzw.
-Konzessionsentnahmemengen
-
-Code zur Symbolisierung der konzessionierten
-Entnahmemenge bzw. der Quellschüttungen
-(Text)
-
-x
-
-x
-
-x
-
-x
-
+Typ des Zuströmungsbereiches
+Nummern der zugehörigen Schutzzone
+Fassungen und Schüttungen bzw. Konzessionsentnahmemengen
+Interne Nummerierung WEA
+Ordnungsnummer (einmalige Laufnummer pro Quadratkilometer)
+Bezeichnung der Objekte, für welche eine Schutzzone besteht
+Quellschüttung in Liter pro Minute
+Code zur Symbolisierung der konzessionierten Entnahmemenge
+bzw. der Quellschüttungen (Code)
+Code zur Symbolisierung der konzessionierten Entnahmemenge
+bzw. der Quellschüttungen (Text)
 Nummer der Schutzzone
-
-x
-
-x
-
-x
-
-x
-
 Rotationswinkel für Punktsymbole
-
-x
-
-x
-
-x
-
-x
-
 Minimale Quellschüttung in Liter pro Minute
-
-x
-
-x
-
-x
-
-x
-
 Maximale Quellschüttung in Liter pro Minute
 
-x
+Kanton Publikaintern
+tion
 
-x
+Digitale Analoge
+Abgabe Abgabe
 
 x
 
 x
-
-Interne Nummerierung WEA
 
 x
 
 x
 
 x
-
 x
 
-Ordnungsnummer (einmalige Laufnummer pro
-Quadratkilometer)
-
 x
-
 x
 
 x
-
 x
 
-Ordnungsnummer
-
 x
-
 x
 
 x
-
 x
-
-Fassungstyp (Code)
-
 x
-
 x
-
 x
 
 x
-
-Fassungstyp (Text)
-
 x
-
 x
-
 x
-
 x
 
-Bezeichnung der Objekte, für welche eine
-Schutzzone besteht
-
 x
-
 x
-
 x
-
 x
-
-Quellschüttung in Liter pro Minute
-
 x
 
 x
-
 x
-
 x
-
-Beschriftung Schüttung
-
 x
-
 x
 
 x
-
 x
-
-Beschriftung Fassungen mit Schutzzone
-
 x
-
 x
 
 x
-
 x
-
 x
-
 x
 
 x
-
 x
-
 x
-
 x
 
 x
-
 x
-
-Nummer der Schutzzone
-
 x
-
 x
 
 x
-
 x
-
-Flächentyp
-
 x
-
 x
-
 x
-
 x
 
-Spezifikation zu Schutzzonen und
-Grundwasserschutzarealen
-
 x
-
 x
-
 x
-
 x
-
-Flächentyp (Text)
-
 x
-
 x
 
 x
-
 x
-
-Stationsnummer
-
 x
-
 x
-
 x
-
 x
 
-Stationsname
-
 x
-
 x
-
 x
-
 x
-
-Gemeindename
-
 x
-
 x
 
 x
-
 x
 
-X-Koordinate
-
 x
-
 x
 
 x
-
 x
 
-Y-Koordinate
-
 x
-
 x
 
 x
-
+x
 x
+x
 
-Messeinheit
+x
+x
+x
+x
 
+x
 x
+x
+x
 
+x
 x
+x
+x
 
 x
 
 x
 
-Start der Messungen
+x
 
 x
 
@@ -7389,908 +4509,691 @@ x
 
 x
 
-Messgrösse
+x
 
 x
+x
+x
+x
 
 x
+x
+x
+x
 
+x
 x
+x
+x
 
+x
 x
+x
+x
+
+21
+
+215.341.2-A1
 
+Nr. Datensatz
+Datenherr
+Thema
+Objekt
 Fassungen länger 40 m
-
+Interne Nummerierung WEA
+Ordnungsnummer (einmalige Laufnummer pro Quadratkilometer)
+Ordnungsnummer
+Fassungstyp (Code)
+Fassungstyp (Text)
+Bezeichnung der Objekte, für welche eine Schutzzone besteht
+Quellschüttung in Liter pro Minute
+Beschriftung Schüttung
+Beschriftung Fassungen mit Schutzzone
 Überlagerte Schutzzonen
 Nummer der Schutzzone
 Fluss- und Seeflächen
 Typ der Gewässerfläche
-Gewässerschutzbereiche Schutzzonen und
-Areale
-
+Gewässerschutzbereiche Schutzzonen und Areale
+Nummer der Schutzzone
+Flächentyp
+Spezifikation zu Schutzzonen und Grundwasserschutzarealen
+Flächentyp (Text)
 42
 
 GW25: Digitale Grundwasserkarte
-Amt für Wasser und Abfall [Fassung vom 29. 10.
-2008]
-
+Amt für Wasser und Abfall
 Grundwassermessstellen (Punkte)
-
+Stationsnummer
+Stationsname
+Gemeindename
+X-Koordinate
+Y-Koordinate
+Messeinheit
+Start der Messungen
+Messgrösse
 Typ der Messstelle
-
-x
-
-x
-
-x
-
-x
-
 Ende der Messungen
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-Kennziffer für Grundwassergebiet
-
-x
-
-x
-
-x
-
-x
-
-Kurzbezeichnung
-
-x
-
-x
-
-x
-
-x
-
-Geografische Bezeichnung
-
-x
-
-x
-
-x
-
-x
-
-Länge des Pfeilsymbols
-
-x
-
-x
-
-x
-
-x
-
-Datum der Grundwasserspiegelmessung
-
-x
-
-x
-
-x
-
-x
-
-Grundwasserstand
-
-x
-
-x
-
-x
-
-x
-
-Grundwasserstockwerk
-
-x
-
-x
-
-x
-
-x
-
-Legendenattribut
-
-x
-
-x
-
-x
-
-x
-
-Länge der Isohypse
-
-x
-
-x
-
-x
-
-x
-
-Kote der Isohypse
-
-x
-
-x
-
-x
-
-x
-
-Messdatum
-
-x
-
-x
-
-x
-
-x
-
-Kote ganzzahlig
-
-x
-
-x
-
-x
-
-x
-
-Zählkurventyp
-
-x
-
-x
-
-x
-
-x
-
-Kennziffer Grundwassergebiet
-
-x
-
-x
-
-x
-
-x
-
-Kurzbezeichnung Grundwassergebiet
-
-x
-
-x
-
-x
-
-x
-
-Name Grundwassergebiet
-
-x
-
-x
-
-x
-
-x
-
-Grundwasserspiegel frei/gespannt
-
-x
-
-x
-
-x
-
-x
-
-Grundwasserstand
-
-x
-
-x
-
-x
-
-x
-
-Grundwasserstockwerk
-
-x
-
-x
-
-x
-
-x
-
-Angabe zur Herkunft der Abstickmessungen
-
-x
-
-x
-
-x
-
-x
-
-Erläuternde Hinweise zur Herkunft der
-Originaldaten
-
-x
-
-x
-
-x
-
-x
-
-Datenquelle
-
-x
-
-x
-
-x
-
-x
-
-Fläche des Teilgebietes
-
-x
-
-x
-
-x
-
-x
-
-Umfang des Teilgebietes
-
-x
-
-x
-
-x
-
-x
-
-Codierung Gebietstyp (numerisch)
-
-x
-
-x
-
-x
-
-x
-
-Codierung Gebietstyp (Text)
-
-x
-
-x
-
-x
-
-x
-
-Beschreibung Gebietstyp
-
-x
-
-x
-
-x
-
-x
-
-Teilfläche innerhalb Kanton (ja/nein)
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
 Oberflächengewässer (Flächen)
 Typ der Gewässerfläche
 Grundwasserfliessrichtungen (Linien)
+Kennziffer für Grundwassergebiet
+Kurzbezeichnung
+Geografische Bezeichnung
+Länge des Pfeilsymbols
+Datum der Grundwasserspiegelmessung
+Grundwasserstand
+Grundwasserstockwerk
 
+Kanton Publikaintern
+tion
+
+Digitale Analoge
+Abgabe Abgabe
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+x
+x
+x
+
+x
+x
+x
+x
+
+x
+x
+x
+x
+
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+
+22
+
+215.341.2-A1
+
+Nr. Datensatz
+Datenherr
+Thema
+Objekt
+Legendenattribut
 Grundwasserspiegel-Isohypsen (Linien)
-
+Länge der Isohypse
+Kote der Isohypse
+Messdatum
+Kote ganzzahlig
+Zählkurventyp
+Kennziffer Grundwassergebiet
+Kurzbezeichnung Grundwassergebiet
+Name Grundwassergebiet
+Grundwasserspiegel frei/gespannt
+Grundwasserstand
+Grundwasserstockwerk
+Angabe zur Herkunft der Abstickmessungen
+Erläuternde Hinweise zur Herkunft der Originaldaten
+Datenquelle
 Grundwasservorkommen in Lockergesteinen
-
+Fläche des Teilgebietes
+Umfang des Teilgebietes
+Codierung Gebietstyp (numerisch)
+Codierung Gebietstyp (Text)
+Beschreibung Gebietstyp
+Teilfläche innerhalb Kanton (ja/nein)
 43
+
+44
 
 HISTGP: Historische Grenzpunkte
 Amt für Geoinformation
 Kantonsgrenzstein
 Steinnummer
-
 UP5-Blattnummer
-
-x
-
-x
-
-x
-
-x
-
 Protokollnummer
-
-x
-
-x
-
-x
-
-x
-
 Punktnummer
-
-x
-
-x
-
-x
-
-x
-
 Protokoll vorhanden
-
-x
-
-x
-
-x
-
-x
-
-Steinnummer
-
-x
-
-x
-
-x
-
-x
-
-UP5-Blattnummer
-
-x
-
-x
-
-x
-
-x
-
-Protokollnummer
-
-x
-
-x
-
-x
-
-x
-
-Hochmoornummer, numerisch
-
-x
-
-x
-
-x
-
-x
-
-Hochmoornummer
-
-x
-
-x
-
-x
-
-x
-
-Hochmoorname
-
-x
-
-x
-
-x
-
-x
-
-Naturschutzgebietsnummer
-
-x
-
-x
-
-x
-
-x
-
-Jahr der Feldaufnahme
-
-x
-
-x
-
-x
-
-x
-
-Landschaftstyp
-
-x
-
-x
-
-x
-
-x
-
-Lebensraum 1
-
-x
-
-x
-
-x
-
-x
-
-Element 1
-
-x
-
-x
-
-x
-
-x
-
-Vegetationseinheit 1
-
-x
-
-x
-
-x
-
-x
-
-Lebensraum 2
-
-x
-
-x
-
-x
-
-x
-
-Element 2
-
-x
-
-x
-
-x
-
-x
-
-Vegetationseinheit 2
-
-x
-
-x
-
-x
-
-x
-
-Störungen und Folgen 1
-
-x
-
-x
-
-x
-
-x
-
-Störungen und Folgen 2
-
-x
-
-x
-
-x
-
-x
-
-Störungen und Folgen 3
-
-x
-
-x
-
-x
-
-x
-
-Störungen und Folgen 4
-
-x
-
-x
-
-x
-
-x
-
-Objektnummer Hochmoorinventar (numerisch)
-
-x
-
-x
-
-x
-
-x
-
-Objektname Hochmoorinventar
-
-x
-
-x
-
-x
-
-x
-
-Jahr der Feldaufnahme
-
-x
-
-x
-
-x
-
-x
-
-Nummer Naturschutzgebiet (auch zukünftige,
-noch nicht vollständig)
-
-x
-
-x
-
-x
-
-x
-
-IVS Nummer
-
-x
-
-x
-
-x
-
-x
-
-IVS Typ
-
-x
-
-x
-
-x
-
-x
-
 Historische Grenzsteine
-
-44
-
+Steinnummer
+UP5-Blattnummer
+Protokollnummer
 HM_VEG: Vegetation der Hochmoore
 Naturschutzinspektorat
 Vegetation (Flächen)
+Hochmoornummer, numerisch
+Hochmoornummer
+Hochmoorname
 
+Kanton Publikaintern
+tion
+
+Digitale Analoge
+Abgabe Abgabe
+
+x
+
+x
+
+x
+
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+
+x
+x
+x
+
+x
+x
+x
+
+x
+x
+x
+
+x
+x
+x
+
+x
+x
+x
+
+x
+x
+x
+
+x
+x
+x
+
+x
+x
+x
+
+23
+
+215.341.2-A1
+
+Nr. Datensatz
+Datenherr
+Thema
+Objekt
+Naturschutzgebietsnummer
+Jahr der Feldaufnahme
+Landschaftstyp
+Lebensraum 1
+Element 1
+Vegetationseinheit 1
+Lebensraum 2
+Element 2
+Vegetationseinheit 2
+Störungen und Folgen 1
+Störungen und Folgen 2
+Störungen und Folgen 3
+Störungen und Folgen 4
 Erhebungsperimeter
-
+Objektnummer Hochmoorinventar (numerisch)
+Objektname Hochmoorinventar
+Jahr der Feldaufnahme
+Nummer Naturschutzgebiet (auch zukünftige, noch nicht vollständig)
 45
-
-IVS: Inventar historischer Verkehrswege der
-Schweiz
-Tiefbauamt
-Inventarkarte IVS
 
 46
 
-KLEK: Kantonales
-Landschaftsentwicklungskonzept
+IVS: Inventar historischer Verkehrswege der Schweiz
+Tiefbauamt
+Inventarkarte IVS
+IVS Nummer
+IVS Typ
+KLEK: Kantonales Landschaftsentwicklungskonzept
 Amt für Gemeinden und Raumordnung
 KLEK Verbundachsen
 Objektnummer
-
-x
-
-x
-
-x
-
-x
-
 Objektname
-
-x
-
-x
-
-x
-
-x
-
 Bemerkungen
-
-x
-
-x
-
-x
-
-x
-
-Objektnummer
-
-x
-
-x
-
-x
-
-x
-
-Name des Fliessgewässers
-
-x
-
-x
-
-x
-
-x
-
-Bemerkungen
-
-x
-
-x
-
-x
-
-x
-
-Objektnummer
-
-x
-
-x
-
-x
-
-x
-
-Bemerkungen
-
-x
-
-x
-
-x
-
-x
-
-Objektnummer
-
-x
-
-x
-
-x
-
-x
-
-Teilobjekt-Nummer
-
-x
-
-x
-
-x
-
-x
-
-Objektname
-
-x
-
-x
-
-x
-
-x
-
-Bemerkungen
-
-x
-
-x
-
-x
-
-x
-
-Objektnummer
-
-x
-
-x
-
-x
-
-x
-
-Name des kantonalen Aufwertungsgebiets
-
-x
-
-x
-
-x
-
-x
-
-Bemerkungen
-
-x
-
-x
-
-x
-
-x
-
-Objektnummer
-
-x
-
-x
-
-x
-
-x
-
-Objektname
-
-x
-
-x
-
-x
-
-x
-
-Bemerkungen
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-Objektnummer
-
-x
-
-x
-
-x
-
-x
-
-Agglomerations-Programme „Siedlung und
-Verkehr“
-
-x
-
-x
-
-x
-
-x
-
-Bemerkungen
-
-x
-
-x
-
-x
-
-x
-
 KLEK Schwerpunkt Gewässeraufwertung
-
+Objektnummer
+Name des Fliessgewässers
+Bemerkungen
 KLEK Überregionale Wildtierkorridore
-
+Objektnummer
+Bemerkungen
 KLEK Massnahmeperimeter Wildtiere
+Objektnummer
+Teilobjekt-Nummer
+Objektname
+Bemerkungen
 
+Kanton Publikaintern
+tion
+
+Digitale Analoge
+Abgabe Abgabe
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+
+x
+x
+x
+
+x
+x
+x
+
+x
+x
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+x
+
+x
+x
+
+x
+x
+
+x
+x
+
+x
+x
+x
+
+x
+x
+x
+
+x
+x
+x
+
+x
+x
+x
+
+x
+x
+x
+
+x
+x
+x
+
+x
+x
+x
+
+x
+x
+x
+
+x
+x
+
+x
+x
+
+x
+x
+
+x
+x
+
+x
+x
+x
+x
+
+x
+x
+x
+x
+
+x
+x
+x
+x
+
+x
+x
+x
+x
+
+24
+
+215.341.2-A1
+
+Nr. Datensatz
+Datenherr
+Thema
+Objekt
 KLEK Aufwertungsgebiete
-
+Objektnummer
+Name des kantonalen Aufwertungsgebiets
+Bemerkungen
 KLEK Verbreitungshindernisse für Wildtiere
-
+Objektnummer
+Objektname
+Bemerkungen
 47
 
 KM_NETZ: Kilometernetz
@@ -8300,537 +5203,243 @@ Masche
 
 48
 
-KRPS: Kantonaler Richtplan, Elemente
-Siedlung
+KRPS: Kantonaler Richtplan, Elemente Siedlung
 Amt für Gemeinden und Raumordnung
-Agglomerationsprogramme 'Verkehr und
-Siedlung'
-
+Agglomerationsprogramme 'Verkehr und Siedlung'
+Objektnummer
+Agglomerations-Programme „Siedlung und Verkehr“
+Bemerkungen
 Temporärsiedlungen in den Alpen
 Objektnummer
-
-x
-
-x
-
-x
-
-x
-
-Objektnummer
-
-x
-
-x
-
-x
-
-x
-
-Name des Zentrums
-
-x
-
-x
-
-x
-
-x
-
-Zentrenstufe nach Richtplan
-
-x
-
-x
-
-x
-
-x
-
-Steuerungsmodus
-
-x
-
-x
-
-x
-
-x
-
-Objektnummer
-
-x
-
-x
-
-x
-
-x
-
-Standortgemeinde
-
-x
-
-x
-
-x
-
-x
-
-Orts- und Flurname
-
-x
-
-x
-
-x
-
-x
-
-Bedeutung nach Sachplan ADT
-
-x
-
-x
-
-x
-
-x
-
-Stand der Koordination
-
-x
-
-x
-
-x
-
-x
-
-Bemerkungen
-
-x
-
-x
-
-x
-
-x
-
-Objektnummer
-
-x
-
-x
-
-x
-
-x
-
-ADT-Nummer (intern)
-
-x
-
-x
-
-x
-
-x
-
-Standortgemeinde
-
-x
-
-x
-
-x
-
-x
-
-Orts- und Flurname
-
-x
-
-x
-
-x
-
-x
-
-Typ der Abfallentsorgungsanlage
-
-x
-
-x
-
-x
-
-x
-
-Stand der Koordination
-
-x
-
-x
-
-x
-
-x
-
-Bemerkungen
-
-x
-
-x
-
-x
-
-x
-
-Objektnummer
-
-x
-
-x
-
-x
-
-x
-
-Gemeinde
-
-x
-
-x
-
-x
-
-x
-
-Vorhaben
-
-x
-
-x
-
-x
-
-x
-
-Unternehmung
-
-x
-
-x
-
-x
-
-x
-
-Stand der Koordination
-
-x
-
-x
-
-x
-
-x
-
-Bemerkungen
-
-x
-
-x
-
-x
-
-x
-
-Objektnummer
-
-x
-
-x
-
-x
-
-x
-
-Grundwasserfassungsanlage
-
-x
-
-x
-
-x
-
-x
-
-Unternehmung
-
-x
-
-x
-
-x
-
-x
-
-Standortgemeinde
-
-x
-
-x
-
-x
-
-x
-
-Stand der Koordination
-
-x
-
-x
-
-x
-
-x
-
-Status der Fassung
-
-x
-
-x
-
-x
-
-x
-
-Bemerkungen
-
-x
-
-x
-
-x
-
-x
-
 Zentrenstruktur nach kantonalem Richtplan
+Objektnummer
+Name des Zentrums
+Zentrenstufe nach Richtplan
+Steuerungsmodus
 
 49
 
-KRPVE: Kantonaler Richtplan, Elemente Verund Entsorgung
+KRPVE: Kantonaler Richtplan, Elemente Ver- und Entsorgung
 Amt für Gemeinden und Raumordnung
 Abbaustandorte
-
+Objektnummer
+Standortgemeinde
+Orts- und Flurname
+Bedeutung nach Sachplan ADT
+Stand der Koordination
+Bemerkungen
 Abfallentsorgungsanlagen
+Objektnummer
+ADT-Nummer (intern)
+Standortgemeinde
+Orts- und Flurname
+Typ der Abfallentsorgungsanlage
+Stand der Koordination
 
+Kanton Publikaintern
+tion
+
+Digitale Analoge
+Abgabe Abgabe
+
+x
+x
+x
+
+x
+x
+x
+
+x
+x
+x
+
+x
+x
+x
+
+x
+x
+x
+
+x
+x
+x
+
+x
+x
+x
+
+x
+x
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+x
+x
+
+x
+x
+x
+
+x
+x
+x
+
+x
+x
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+x
+x
+x
+
+x
+x
+x
+x
+
+x
+x
+x
+x
+
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+
+25
+
+215.341.2-A1
+
+Nr. Datensatz
+Datenherr
+Thema
+Objekt
+Bemerkungen
 Energieerzeugungsanlagen
-
+Objektnummer
+Gemeinde
+Vorhaben
+Unternehmung
+Stand der Koordination
+Bemerkungen
 Grundwasserfassungen
-
+Objektnummer
+Grundwasserfassungsanlage
+Unternehmung
+Standortgemeinde
+Stand der Koordination
+Status der Fassung
+Bemerkungen
 50
 
-KRPVRK: Kantonaler Richtplan, Elemente
-Verkehr
+KRPVRK: Kantonaler Richtplan, Elemente Verkehr
 Amt für Gemeinden und Raumordnung
-Prioritäre Ausbauten im öffentlichen Verkehr
-(Punkte)
+Prioritäre Ausbauten im öffentlichen Verkehr (Punkte)
 Objektnummer
-
-x
-
-x
-
-x
-
-x
-
 Bahnhof, Knotenpunkt
-
-x
-
-x
-
-x
-
-x
-
 Art des Bauvorhabens
-
-x
-
-x
-
-x
-
-x
-
 Stand der Koordination
-
-x
-
-x
-
-x
-
-x
-
 Bemerkungen
-
-x
-
-x
-
-x
-
-x
-
+Prioritäre Ausbauten im öffentlichen Verkehr (Linien)
 Objektnummer
-
-x
-
-x
-
-x
-
-x
-
 Abschnitt von .. bis …
-
-x
-
-x
-
-x
-
-x
-
 Art des Ausbaus
-
-x
-
-x
-
-x
-
-x
-
 Stand der Koordination
-
-x
-
-x
-
-x
-
-x
-
 Bemerkungen
-
-x
-
-x
-
-x
-
-x
-
+Fertigstellung des Nationalstrassennetzes
 Objektnummer
-
-x
-
-x
-
-x
-
-x
-
 Nummer der Nationalstrasse
-
-x
-
-x
-
-x
-
-x
-
 Abschnitt von ... bis …
-
-x
-
-x
-
-x
-
-x
-
 Gefordertes Jahr der Realisierung
-
-x
-
-x
-
-x
-
-x
-
 Bemerkungen
-
-x
-
-x
-
-x
-
-x
-
+Aufwertung der Strassenklassen
 Objektnummer
-
-x
-
-x
-
-x
-
-x
-
 Nummer der Strasse
-
-x
-
-x
-
-x
-
-x
-
 Abschnitt von ... bis …
-
-x
-
-x
-
-x
-
-x
-
 Stand der Koordination
-
-x
-
-x
-
-x
-
-x
-
 Aufwertungstyp
 
-x
+Kanton Publikaintern
+tion
+
+Digitale Analoge
+Abgabe Abgabe
 
 x
 
@@ -8838,1358 +5447,982 @@ x
 
 x
 
+x
+
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+
+26
+
+215.341.2-A1
+
+Nr. Datensatz
+Datenherr
+Thema
+Objekt
 Bemerkungen
-
-x
-
-x
-
-x
-
-x
-
-Objektnummer
-
-x
-
-x
-
-x
-
-x
-
-Standortgemeinde
-
-x
-
-x
-
-x
-
-x
-
-Ort, Gebiet der Festlegung
-
-x
-
-x
-
-x
-
-x
-
-Bezug aus dem Fahrleistungskredit
-
-x
-
-x
-
-x
-
-x
-
-Bemerkungen
-
-x
-
-x
-
-x
-
-x
-
-Prioritäre Ausbauten im öffentlichen Verkehr
-(Linien)
-
-Fertigstellung des Nationalstrassennetzes
-
-Aufwertung der Strassenklassen
-
 Fahrleistungsmodell
-
+Objektnummer
+Standortgemeinde
+Ort, Gebiet der Festlegung
+Bezug aus dem Fahrleistungskredit
+Bemerkungen
 51
-
-LAW_KAT: Lawinenkataster
-Amt für Wald, Abteilung Naturgefahren /
-Tiefbauamt / Amt für Wasser und Abfall [Fassung
-vom 29. 10. 2008]
-
-Lawinenkataster
 
 52
 
+53
+
+54
+
+Kanton Publikaintern
+tion
+
+Digitale Analoge
+Abgabe Abgabe
+
+x
+
+x
+
+x
+
+x
+
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+
+LAW_KAT: Lawinenkataster
+Amt für Wald, Abteilung Naturgefahren / Tiefbauamt / Amt für
+Wasser und Abfall
+Lawinenkataster
 Katasternummer
-
-x
-
-x
-
-x
-
-x
-
 Lawinentyp
-
-x
-
-x
-
-x
-
-x
-
 Erster Name der Lawine
-
-x
-
-x
-
-x
-
-x
-
 Zweiter Name der Lawine
-
-x
-
-x
-
-x
-
-x
-
 Dritter Name der Lawine
-
-x
-
-x
-
-x
-
-x
-
 Name der erstbetroffenen Gemeinde
-
-x
-
-x
-
-x
-
-x
-
 Name der zweitbetroffenen Gemeinde
-
-x
-
-x
-
-x
-
-x
-
 Anzahl Ereignisse mit betroffenen Personen
-
-x
-
-x
-
-x
-
-x
-
 Anzahl Ereignisse total
-
-x
-
-x
-
-x
-
-x
-
 Anzahl Tote total
-
-x
-
-x
-
-x
-
-x
-
 Anzahl Verletzte total
-
-x
-
-x
-
-x
-
-x
-
 Anzahl Betroffenen total
-
-x
-
-x
-
-x
-
-x
-
 Anzahl Ereignisse mit betroffenen Gebäuden
-
-x
-
-x
-
-x
-
-x
-
 Anzahl Ereignisse mit betroffenen Strassen
 
 x
-
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
 x
 
 x
-
 x
-
-Gemeindenummer
-
 x
-
 x
-
 x
-
 x
-
-Grundbuchkreisnummer innerhalb Gemeinde
-
+x
+x
+x
+x
+x
+x
+x
 x
 
 x
-
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
 x
 
 x
-
-Grundbuchkreisbezeichnung innerhalb
-Gemeinde
-
 x
-
 x
-
 x
-
 x
-
-Gemeindename
-
 x
-
 x
-
 x
-
 x
-
-Landrichtwert
-
 x
-
 x
-
 x
-
 x
-
-Eignungsklasse
-
-x
-
-x
-
-x
-
-x
-
-Eignungsnummer
-
-x
-
-x
-
-x
-
-x
-
-Eignungsnummer (Text)
-
-x
-
-x
-
-x
-
-x
-
-Objektnummer der Moorlandschaft
-
-x
-
-x
-
-x
-
-x
-
-Name der Moorlandschaft
-
-x
-
-x
-
-x
-
-x
-
-Kantonszugehörigkeit der Moorlandschaft bzw.
-des Teils
-
-x
-
-x
-
-x
-
-x
-
-Datum der Detailabgrenzung des Kantons
-
-x
-
-x
-
-x
-
-x
-
-Bemerkung zu kantonaler Detailabgrenzung
-
-x
-
-x
-
-x
-
 x
 
 LRW: Landrichtwerte
-Steuerverwaltung, Abteilung Amtliche Bewertung
-der Grundstücke und Wasserkräfte
+Steuerverwaltung, Abteilung Amtliche Bewertung der Grundstücke
+und Wasserkräfte
 Landrichtwerte (Flächen)
+Gemeindenummer
+Grundbuchkreisnummer innerhalb Gemeinde
+Grundbuchkreisbezeichnung innerhalb Gemeinde
+Gemeindename
+Landrichtwert
 
-53
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
 
 LWEK74: Landwirtschaftliche Eignungskarte
 Amt für Landwirtschaft und Natur
 Landwirtschaftliche Eignungskarte
+Eignungsklasse
+Eignungsnummer
+Eignungsnummer (Text)
 
-54
+x
+x
+x
 
-MOORDTKT: Bundesinventar der
-Moorlandschaften (Detailabgrenzung Kanton)
-Bundesamt für Umwelt (BAFU) / Amt für
-Gemeinden und Raumordnung
+x
+x
+x
+
+x
+x
+x
+
+x
+x
+x
+
+MOORDTKT: Bundesinventar der Moorlandschaften (Detailabgrenzung Kanton)
+
+27
+
+215.341.2-A1
+
+Nr. Datensatz
+Datenherr
+Thema
+Objekt
+Bundesamt für Umwelt (BAFU) / Amt für Gemeinden und Raumordnung
 Moorlandschaften (Detail Kanton)
-
+Objektnummer der Moorlandschaft
+Name der Moorlandschaft
+Kantonszugehörigkeit der Moorlandschaft bzw. des Teils
+Datum der Detailabgrenzung des Kantons
+Bemerkung zu kantonaler Detailabgrenzung
 55
-
-MWK: Mietwertkategorien
-Steuerverwaltung, Abteilung Amtliche Bewertung
-der Grundstücke und Wasserkräfte
-Mietwertkategorien (Flächen)
 
 56
 
+57
+
+Kanton Publikaintern
+tion
+
+Digitale Analoge
+Abgabe Abgabe
+
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+
+MWK: Mietwertkategorien
+Steuerverwaltung, Abteilung Amtliche Bewertung der Grundstücke
+und Wasserkräfte
+Mietwertkategorien (Flächen)
 Gemeindenummer
-
-x
-
-x
-
-x
-
-x
-
 Grundbuchkreisnummer innerhalb Gemeinde
-
-x
-
-x
-
-x
-
-x
-
-Grundbuchkreisbezeichnung innerhalb
-Gemeinde
-
-x
-
-x
-
-x
-
-x
-
+Grundbuchkreisbezeichnung innerhalb Gemeinde
 Gemeindename
-
-x
-
-x
-
-x
-
-x
-
 Mietwertkategorie
 
 x
-
-x
-
-x
-
-x
-
-Bedeutung
-
-x
-
-x
-
-x
-
-x
-
-Gebietsnummer
-
-x
-
-x
-
-x
-
-x
-
-Lokalname
-
-x
-
-x
-
-x
-
-x
-
-Beschlussart, Behörde
-
-x
-
-x
-
-x
-
-x
-
-Beschlussnummer
-
-x
-
-x
-
-x
-
-x
-
-Beschlussdatum
-
-x
-
-x
-
-x
-
-x
-
-Anzahl Vorranggebiete
-
-x
-
-x
-
-x
-
-x
-
-Landschaftstyp
-
-x
-
-x
-
-x
-
-x
-
-Kartierungsjahr
-
-x
-
-x
-
-x
-
 x
-
-Plandatum
-
-x
-
-x
-
-x
-
-x
-
-Planmassstab
-
-x
-
-x
-
-x
-
-x
-
-Schutzziele
-
-x
-
-x
-
-x
-
-x
-
-Beeinträchtigungen
-
-x
-
-x
-
-x
-
-x
-
-Zoologische Besonderheiten
-
-x
-
-x
-
-x
-
-x
-
-Botanische Besonderheiten
-
-x
-
-x
-
-x
-
-x
-
-Bemerkungen
-
-x
-
-x
-
-x
-
-x
-
-Blatteinteilung, Kacheln 1km x 1km (Biel)
-
 x
-
-x
-
-x
-
 x
-
-Blatteinteilung, Kacheln 1.75km x 1.2km (Biel)
-
 x
 
 x
-
 x
-
 x
-
-Orthofoto-Mosaik der Region Biel (Rasterdaten)
-
 x
-
 x
 
 x
-
 x
-
-Blatteinteilung, Kacheln 1km x 1km (St-Imier)
-
 x
-
 x
-
 x
 
 x
-
-Blatteinteilung, Kacheln 1.75km x 1.2km (StImier)
-
 x
-
 x
-
 x
-
 x
 
 NSG: Naturschutzgebiete
 Naturschutzinspektorat
 Perimeter der Naturschutzgebiete
+Bedeutung
+Gebietsnummer
+Lokalname
+Beschlussart, Behörde
+Beschlussnummer
+Beschlussdatum
+Anzahl Vorranggebiete
+Landschaftstyp
+Kartierungsjahr
+Plandatum
+Planmassstab
+Schutzziele
+Beeinträchtigungen
+Zoologische Besonderheiten
+Botanische Besonderheiten
+Bemerkungen
 
-57
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
 
 O_BIEL: Orthofoto-Mosaik der Region Biel
 Amt für Geoinformation
+Blatteinteilung, Kacheln 1km x 1km (Biel)
+Blatteinteilung, Kacheln 1.75km x 1.2km (Biel)
+Orthofoto-Mosaik der Region Biel (Rasterdaten)
 
-58
+x
+x
+x
 
-O_STIM: Orthofoto-Mosaik der Region StImier
+x
+x
+x
+
+x
+x
+x
+
+x
+x
+x
+
+28
+
+215.341.2-A1
+
+Nr. Datensatz
+Datenherr
+Thema
+Objekt
+58 O_STIM: Orthofoto-Mosaik der Region St-Imier
 Amt für Geoinformation
-
-Orthofoto-Mosaik der Region St-Imier
-(Rasterdaten)
+Blatteinteilung, Kacheln 1km x 1km (St-Imier)
+Blatteinteilung, Kacheln 1.75km x 1.2km (St-Imier)
+Orthofoto-Mosaik der Region St-Imier (Rasterdaten)
 59
 
-x
-
-x
-
-x
-
-x
-
-Eindeutige ID für Absturz
-
-x
-
-x
-
-x
-
-x
-
-Bachnummer nach GN5_99
-
-x
-
-x
-
-x
-
-x
-
-Abschnittsnummer ab Mündung
-
-x
-
-x
-
-x
-
-x
-
-Absturznummer
-
-x
-
-x
-
-x
-
-x
-
-Datum Feldaufnahme
-
-x
-
-x
-
-x
-
-x
-
-Position des Absturzes in [m] von der Mündung
-
-x
-
-x
-
-x
-
-x
-
-Absturztyp
-
-x
-
-x
-
-x
-
-x
-
-Absturzmaterial
-
-x
-
-x
-
-x
-
-x
-
-Absturzhöhe [cm]
-
-x
-
-x
-
-x
-
-x
-
-Details zum Absturz
-
-x
-
-x
-
-x
-
-x
-
-Bemerkungen
-
-x
-
-x
-
-x
-
-x
-
-Eindeutige ID für Bauwerk
-
-x
-
-x
-
-x
-
-x
-
-Bachnummer nach GN5_99
-
-x
-
-x
-
-x
-
-x
-
-Abschnittsnummer ab Mündung
-
-x
-
-x
-
-x
-
-x
-
-Bauwerknummer
-
-x
-
-x
-
-x
-
-x
-
-Datum Feldaufnahme
-
-x
-
-x
-
-x
-
-x
-
-Position des Bauwerkes in [m] von der Mündung x
-
-x
-
-x
-
-x
-
-Bauwerktyp
-
-x
-
-x
-
-x
-
-x
-
-Bauwerkhöhe [cm]
-
-x
-
-x
-
-x
-
-x
-
-Bemerkungen
-
-x
-
-x
-
-x
-
-x
-
-Eindeutige ID für Gewässerabschnitt
-
-x
-
-x
-
-x
-
-x
-
-Einzugsgebietsnummer
-
-x
-
-x
-
-x
-
-x
-
-Name des Einzugsgebiets
-
-x
-
-x
-
-x
-
-x
-
-Bachnummer nach GN5_99
-
-x
-
-x
-
-x
-
-x
-
-Abschnittsnummer (ab Mündung)
-
-x
-
-x
-
-x
-
-x
-
-Datum Feldaufnahme
-
-x
-
-x
-
-x
-
-x
-
-Abschnittsanfang
-
-x
-
-x
-
-x
-
-x
-
-Abschnittsende
-
-x
-
-x
-
-x
-
-x
-
-Mittlere Sohlenbreite
-
-x
-
-x
-
-x
-
-x
-
-Eindolung
-
-x
-
-x
-
-x
-
-x
-
-Viele natürliche Abstürze
-
-x
-
-x
-
-x
-
-x
-
-Variabilität der Wasserspiegelbreite
-
-x
-
-x
-
-x
-
-x
-
-OEKOMORF: Ökomorphologie der
-Fliessgewässer
+OEKOMORF: Ökomorphologie der Fliessgewässer
 Gewässer- und Bodenschutzlabor
 Abstürze
-
+Eindeutige ID für Absturz
+Bachnummer nach GN5_99
+Abschnittsnummer ab Mündung
+Absturznummer
+Datum Feldaufnahme
+Position des Absturzes in [m] von der Mündung
+Absturztyp
+Absturzmaterial
+Absturzhöhe [cm]
+Details zum Absturz
+Bemerkungen
 Bauwerke
-
+Eindeutige ID für Bauwerk
+Bachnummer nach GN5_99
+Abschnittsnummer ab Mündung
+Bauwerknummer
+Datum Feldaufnahme
+Position des Bauwerkes in [m] von der Mündung
+Bauwerktyp
+Bauwerkhöhe [cm]
+Bemerkungen
 Ökomorphologie der Fliessgewässer
+Eindeutige ID für Gewässerabschnitt
+Einzugsgebietsnummer
+Name des Einzugsgebiets
+Bachnummer nach GN5_99
+Abschnittsnummer (ab Mündung)
+Datum Feldaufnahme
+Abschnittsanfang
+Abschnittsende
+Mittlere Sohlenbreite
+Eindolung
+Viele natürliche Abstürze
+Variabilität der Wasserspiegelbreite
 
+Kanton Publikaintern
+tion
+
+Digitale Analoge
+Abgabe Abgabe
+
+x
+x
+x
+
+x
+x
+x
+
+x
+x
+x
+
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+29
+
+215.341.2-A1
+
+Nr. Datensatz
+Datenherr
+Thema
+Objekt
+Variabilität der Wassertiefe
+Sohlenverbauung
+Material Verbauung Sohle
+Verbauung Böschungsunterkante links
+Verbauung Böschungsunterkante rechts
+Material Verbauung Böschungsunterkante links
+Material Verbauung Böschungsunterkante rechts
+Mittlere Breite des Uferbereichs links
+Berechnete Uferbereichsbreite nach BWG links
+Mittlere Breite des Uferbereichs rechts
+Berechnete Uferbereichsbreite nach BWG rechts
+Bewuchs Uferbereich links
+Bewuchs Uferbereich rechts
+Algenbewuchs
+Makrophytenbewuchs
+Totholz
+Natürlichkeitsgrad
+Bemerkungen
+Gewässerordnung
+Kombination GEWORD und KLASSEZH
+Biogeografischer Naturraum nach BUWAL
 60
 
-Variabilität der Wassertiefe
-
-x
-
-x
-
-x
-
-x
-
-Sohlenverbauung
-
-x
-
-x
-
-x
-
-x
-
-Material Verbauung Sohle
-
-x
-
-x
-
-x
-
-x
-
-Verbauung Böschungsunterkante links
-
-x
-
-x
-
-x
-
-x
-
-Verbauung Böschungsunterkante rechts
-
-x
-
-x
-
-x
-
-x
-
-Material Verbauung Böschungsunterkante links
-
-x
-
-x
-
-x
-
-x
-
-Material Verbauung Böschungsunterkante rechts x
-
-x
-
-x
-
-x
-
-Mittlere Breite des Uferbereichs links
-
-x
-
-x
-
-x
-
-x
-
-Berechnete Uferbereichsbreite nach BWG links
-
-x
-
-x
-
-x
-
-x
-
-Mittlere Breite des Uferbereichs rechts
-
-x
-
-x
-
-x
-
-x
-
-Berechnete Uferbereichsbreite nach BWG rechts x
-
-x
-
-x
-
-x
-
-Bewuchs Uferbereich links
-
-x
-
-x
-
-x
-
-x
-
-Bewuchs Uferbereich rechts
-
-x
-
-x
-
-x
-
-x
-
-Algenbewuchs
-
-x
-
-x
-
-x
-
-x
-
-Makrophytenbewuchs
-
-x
-
-x
-
-x
-
-x
-
-Totholz
-
-x
-
-x
-
-x
-
-x
-
-Natürlichkeitsgrad
-
-x
-
-x
-
-x
-
-x
-
-Bemerkungen
-
-x
-
-x
-
-x
-
-x
-
-Gewässerordnung
-
-x
-
-x
-
-x
-
-x
-
-Kombination GEWORD und KLASSEZH
-
-x
-
-x
-
-x
-
-x
-
-Biogeografischer Naturraum nach BUWAL
-
-x
-
-x
-
-x
-
-x
-
-Haltestellennummer
-
-x
-
-x
-
-x
-
-x
-
-Haltestellenname
-
-x
-
-x
-
-x
-
-x
-
-Gemeindenummer
-
-x
-
-x
-
-x
-
-x
-
-X-Koordinate
-
-x
-
-x
-
-x
-
-x
-
-Y-Koordinate
-
-x
-
-x
-
-x
-
-x
-
-Verkehrsmittel (Code)
-
-x
-
-x
-
-x
-
-x
-
-Verkehrsmittel
-
-x
-
-x
-
-x
-
-x
-
-Haltestellennummer
-
-x
-
-x
-
-x
-
-x
-
-Haltestellenname
-
-x
-
-x
-
-x
-
-x
-
-Gemeindenummer
-
-x
-
-x
-
-x
-
-x
-
-X-Koordinate
-
-x
-
-x
-
-x
-
-x
-
-Y-Koordinate
-
-x
-
-x
-
-x
-
-x
-
-Verkehrsmittel (Code)
-
-x
-
-x
-
-x
-
-x
-
-Verkehrsmittel
-
-x
-
-x
-
-x
-
-x
-
-OEV: Linien, Haltestellen und Einzugsgebiete
-des öffentlichen Verkehrs
-Amt für öffentlichen Verkehr
+OEV: Linien, Haltestellen und Einzugsgebiete des öffentlichen
+Verkehrs
+Amt für öffentlichen Verkehr und Verkehrskoordination
 Tramhaltestellen
-
+Haltestellennummer
+Haltestellenname
+Gemeindenummer
+X-Koordinate
+Y-Koordinate
+Verkehrsmittel (Code)
+Verkehrsmittel
 Ortsverkehrshaltestellen
-
+Haltestellennummer
+Haltestellenname
+Gemeindenummer
+X-Koordinate
+Y-Koordinate
+Verkehrsmittel (Code)
+Verkehrsmittel
 Bushaltestellen
 Haltestellennummer
 
+Kanton Publikaintern
+tion
+
+Digitale Analoge
+Abgabe Abgabe
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
 x
 
 x
@@ -10198,1044 +6431,666 @@ x
 
 x
 
+x
+
+30
+Nr. Datensatz
+Datenherr
+Thema
+Objekt
 Haltestellenname
-
-x
-
-x
-
-x
-
-x
-
 Gemeindenummer
-
-x
-
-x
-
-x
-
-x
-
 X-Koordinate
-
-x
-
-x
-
-x
-
-x
-
 Y-Koordinate
-
-x
-
-x
-
-x
-
-x
-
 Verkehrsmittel (Code)
-
-x
-
-x
-
-x
-
-x
-
 Verkehrsmittel
-
-x
-
-x
-
-x
-
-x
-
-Haltestellennummer
-
-x
-
-x
-
-x
-
-x
-
-Haltestellenname
-
-x
-
-x
-
-x
-
-x
-
-Gemeindenummer
-
-x
-
-x
-
-x
-
-x
-
-X-Koordinate
-
-x
-
-x
-
-x
-
-x
-
-Y-Koordinate
-
-x
-
-x
-
-x
-
-x
-
-Verkehrsmittel (Code)
-
-x
-
-x
-
-x
-
-x
-
-Verkehrsmittel
-
-x
-
-x
-
-x
-
-x
-
-Haltestellennummer
-
-x
-
-x
-
-x
-
-x
-
-Haltestellenname
-
-x
-
-x
-
-x
-
-x
-
-Gemeindenummer
-
-x
-
-x
-
-x
-
-x
-
-X-Koordinate
-
-x
-
-x
-
-x
-
-x
-
-Y-Koordinate
-
-x
-
-x
-
-x
-
-x
-
-Verkehrsmittel (Code)
-
-x
-
-x
-
-x
-
-x
-
-Verkehrsmittel
-
-x
-
-x
-
-x
-
-x
-
-Haltestellennummer
-
-x
-
-x
-
-x
-
-x
-
-Haltestellenname
-
-x
-
-x
-
-x
-
-x
-
-Gemeindenummer
-
-x
-
-x
-
-x
-
-x
-
-X-Koordinate
-
-x
-
-x
-
-x
-
-x
-
-Y-Koordinate
-
-x
-
-x
-
-x
-
-x
-
-Verkehrsmittel (Code)
-
-x
-
-x
-
-x
-
-x
-
-Verkehrsmittel
-
-x
-
-x
-
-x
-
-x
-
-Linienabschnitt
-
-x
-
-x
-
-x
-
-x
-
-Linien
-
-x
-
-x
-
-x
-
-x
-
-Verkehrsmittel (Code)
-
-x
-
-x
-
-x
-
-x
-
-Verkehrsmittel
-
-x
-
-x
-
-x
-
-x
-
-Linienabschnitt
-
-x
-
-x
-
-x
-
-x
-
-Linien
-
-x
-
-x
-
-x
-
-x
-
 Seilbahnhaltestellen
-
+Haltestellennummer
+Haltestellenname
+Gemeindenummer
+X-Koordinate
+Y-Koordinate
+Verkehrsmittel (Code)
+Verkehrsmittel
 Schiffhaltestellen
-
+Haltestellennummer
+Haltestellenname
+Gemeindenummer
+X-Koordinate
+Y-Koordinate
+Verkehrsmittel (Code)
+Verkehrsmittel
 Bahnhaltestellen
-
+Haltestellennummer
+Haltestellenname
+Gemeindenummer
+X-Koordinate
+Y-Koordinate
+Verkehrsmittel (Code)
+Verkehrsmittel
 Tramlinien
-
+Linienabschnitt
+Linien
+Verkehrsmittel (Code)
+Verkehrsmittel
 Ortsverkehrslinien
-
-Verkehrsmittel (Code)
-
-x
-
-x
-
-x
-
-x
-
-Verkehrsmittel
-
-x
-
-x
-
-x
-
-x
-
 Linienabschnitt
-
-x
-
-x
-
-x
-
-x
-
 Linien
-
-x
-
-x
-
-x
-
-x
-
 Verkehrsmittel (Code)
-
-x
-
-x
-
-x
-
-x
-
 Verkehrsmittel
-
-x
-
-x
-
-x
-
-x
-
-Linienabschnitt
-
-x
-
-x
-
-x
-
-x
-
-Linien
-
-x
-
-x
-
-x
-
-x
-
-Verkehrsmittel (Code)
-
-x
-
-x
-
-x
-
-x
-
-Verkehrsmittel
-
-x
-
-x
-
-x
-
-x
-
-Linienabschnitt
-
-x
-
-x
-
-x
-
-x
-
-Linien
-
-x
-
-x
-
-x
-
-x
-
-Verkehrsmittel (Code)
-
-x
-
-x
-
-x
-
-x
-
-Verkehrsmittel
-
-x
-
-x
-
-x
-
-x
-
-Linienabschnitt
-
-x
-
-x
-
-x
-
-x
-
-Linien
-
-x
-
-x
-
-x
-
-x
-
-Verkehrsmittel (Code)
-
-x
-
-x
-
-x
-
-x
-
-Verkehrsmittel
-
-x
-
-x
-
-x
-
-x
-
-Haltestellennummer
-
-x
-
-x
-
-x
-
-x
-
-Haltestellenname
-
-x
-
-x
-
-x
-
-x
-
-Einwohner im Einzugsgebiet (VZ 1990)
-
-x
-
-x
-
-x
-
-x
-
-Grundlage
-
-x
-
-x
-
-x
-
-x
-
-Verkehrsmittel (Code)
-
-x
-
-x
-
-x
-
-x
-
-Verkehrsmittel
-
-x
-
-x
-
-x
-
-x
-
-Haltestellennummer
-
-x
-
-x
-
-x
-
-x
-
-Haltestellenname
-
-x
-
-x
-
-x
-
-x
-
-Einwohner im Einzugsgebiet (VZ 1990)
-
-x
-
-x
-
-x
-
-x
-
-Grundlage
-
-x
-
-x
-
-x
-
-x
-
-Verkehrsmittel (Code)
-
-x
-
-x
-
-x
-
-x
-
-Verkehrsmittel
-
-x
-
-x
-
-x
-
-x
-
-Haltestellennummer
-
-x
-
-x
-
-x
-
-x
-
-Haltestellenname
-
-x
-
-x
-
-x
-
-x
-
-Einwohner im Einzugsgebiet (VZ 1990)
-
-x
-
-x
-
-x
-
-x
-
 Buslinien
+Linienabschnitt
 
+215.341.2-A1
+Kanton Publikaintern
+tion
+
+Digitale Analoge
+Abgabe Abgabe
+
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+
+x
+x
+x
+x
+
+x
+x
+x
+x
+
+x
+x
+x
+x
+
+x
+x
+x
+x
+
+x
+x
+x
+x
+
+x
+x
+x
+x
+
+x
+x
+x
+x
+
+x
+
+x
+
+x
+
+x
+
+31
+Nr. Datensatz
+Datenherr
+Thema
+Objekt
+Linien
+Verkehrsmittel (Code)
+Verkehrsmittel
 Seilbahnlinien
-
+Linienabschnitt
+Linien
+Verkehrsmittel (Code)
+Verkehrsmittel
 Schifflinien
-
+Linienabschnitt
+Linien
+Verkehrsmittel (Code)
+Verkehrsmittel
 Bahnlinien
-
+Linienabschnitt
+Linien
+Verkehrsmittel (Code)
+Verkehrsmittel
 Bahneinzugsgebiete
-
+Haltestellennummer
+Haltestellenname
+Einwohner im Einzugsgebiet (VZ 1990)
+Grundlage
+Verkehrsmittel (Code)
+Verkehrsmittel
 Buseinzugsgebiete
-
+Haltestellennummer
+Haltestellenname
+Einwohner im Einzugsgebiet (VZ 1990)
+Grundlage
+Verkehrsmittel (Code)
+Verkehrsmittel
 Ortsverkehreinzugsgebiete
-
-Grundlage
-
-x
-
-x
-
-x
-
-x
-
-Verkehrsmittel (Code)
-
-x
-
-x
-
-x
-
-x
-
-Verkehrsmittel
-
-x
-
-x
-
-x
-
-x
-
 Haltestellennummer
-
-x
-
-x
-
-x
-
-x
-
 Haltestellenname
-
-x
-
-x
-
-x
-
-x
-
 Einwohner im Einzugsgebiet (VZ 1990)
-
-x
-
-x
-
-x
-
-x
-
 Grundlage
-
-x
-
-x
-
-x
-
-x
-
 Verkehrsmittel (Code)
-
-x
-
-x
-
-x
-
-x
-
 Verkehrsmittel
-
-x
-
-x
-
-x
-
-x
-
-Haltestellennummer
-
-x
-
-x
-
-x
-
-x
-
-Haltestellenname
-
-x
-
-x
-
-x
-
-x
-
-Einwohner im Einzugsgebiet (VZ 1990)
-
-x
-
-x
-
-x
-
-x
-
-Grundlage
-
-x
-
-x
-
-x
-
-x
-
-Verkehrsmittel (Code)
-
-x
-
-x
-
-x
-
-x
-
-Verkehrsmittel
-
-x
-
-x
-
-x
-
-x
-
-Haltestellennummer
-
-x
-
-x
-
-x
-
-x
-
-Haltestellenname
-
-x
-
-x
-
-x
-
-x
-
-Einwohner im Einzugsgebiet (VZ 1990)
-
-x
-
-x
-
-x
-
-x
-
-Grundlage
-
-x
-
-x
-
-x
-
-x
-
-Verkehrsmittel (Code)
-
-x
-
-x
-
-x
-
-x
-
-Verkehrsmittel
-
-x
-
-x
-
-x
-
-x
-
-Güteklasse
-
-x
-
-x
-
-x
-
-x
-
-Grundlage
-
-x
-
-x
-
-x
-
-x
-
-Bezirksnummer (BFS)
-
-x
-
-x
-
-x
-
-x
-
-Gemeindenummer (BFS)
-
-x
-
-x
-
-x
-
-x
-
-Ortschaftsnummer
-
-x
-
-x
-
-x
-
-x
-
-Kombination von Gemeinde- und
-x
-Ortschaftsnummer (=[Gemeindenummer * 1'000]
-+ Ortschaftsnummer)
-
-x
-
-x
-
-x
-
-Ortschaftsname
-
-x
-
-x
-
-x
-
-x
-
-Gemeindename
-
-x
-
-x
-
-x
-
-x
-
 Schiffeinzugsgebiet
+Haltestellennummer
+Haltestellenname
 
+215.341.2-A1
+Kanton Publikaintern
+tion
+
+Digitale Analoge
+Abgabe Abgabe
+
+x
+x
+x
+
+x
+x
+x
+
+x
+x
+x
+
+x
+x
+x
+
+x
+x
+x
+x
+
+x
+x
+x
+x
+
+x
+x
+x
+x
+
+x
+x
+x
+x
+
+x
+x
+x
+x
+
+x
+x
+x
+x
+
+x
+x
+x
+x
+
+x
+x
+x
+x
+
+x
+x
+x
+x
+
+x
+x
+x
+x
+
+x
+x
+x
+x
+
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+
+x
+x
+
+x
+x
+
+x
+x
+
+x
+x
+
+32
+
+215.341.2-A1
+
+Nr. Datensatz
+Datenherr
+Thema
+Objekt
+Einwohner im Einzugsgebiet (VZ 1990)
+Grundlage
+Verkehrsmittel (Code)
+Verkehrsmittel
 Seilbahneinzugsgebiet
-
+Haltestellennummer
+Haltestellenname
+Einwohner im Einzugsgebiet (VZ 1990)
+Grundlage
+Verkehrsmittel (Code)
+Verkehrsmittel
 Trameinzugsgebiete
-
+Haltestellennummer
+Haltestellenname
+Einwohner im Einzugsgebiet (VZ 1990)
+Grundlage
+Verkehrsmittel (Code)
+Verkehrsmittel
 öV-Erschliessungsgüte
-
+Güteklasse
+Grundlage
 61
+
+62
 
 ORT: Ortschaften
 Amt für Geoinformation
 Ortschaften
-
-62
-
+Bezirksnummer (BFS)
+Gemeindenummer (BFS)
+Ortschaftsnummer
+Kombination von Gemeinde- und Ortschaftsnummer
+(=[Gemeindenummer * 1'000] + Ortschaftsnummer)
+Ortschaftsname
+Gemeindename
 RISIKAT: Gefahrenstoff-Risikokataster
-
 Kantonales Laboratorium
 Anlagenstandort
 Identifikation der Anlage
-
-1
-
-2
-
-2
-
-Kantonsinterne Identifikationsnummer der
-Anlage/Betrieb
-
-1
-
-2
-
-2
-
-Nummer der Anlage auf dem aktuellen
-Risikokataster
-
-1
-
-2
-
-2
-
+Kantonsinterne Identifikationsnummer der Anlage/Betrieb
+Nummer der Anlage auf dem aktuellen Risikokataster
 X-Koordinate
-
-1
-
-2
-
-2
-
 Y-Koordinate
-
-1
-
-2
-
-2
-
 Art der Einsatzplanung
+Menge der maximal vorliegenden Sonderabfälle mit berücksichtigten Gefahreneigenschaften (t)
+
+Kanton Publikaintern
+tion
+
+Digitale Analoge
+Abgabe Abgabe
+
+x
+x
+x
+x
+
+x
+x
+x
+x
+
+x
+x
+x
+x
+
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+
+x
+x
+
+x
+x
+
+x
+x
+
+x
+x
+
+x
+x
+x
+
+x
+x
+x
+
+x
+x
+x
+
+x
+x
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+x
+
+x
+x
+
+x
+x
+
+x
+x
+
+1
+1
+1
+1
+1
+1
+
+2
+2
+2
+2
+2
+2
+
+2
+2
+2
+2
+2
+2
 
 1
 
@@ -11243,399 +7098,197 @@ Art der Einsatzplanung
 
 2
 
-Menge der maximal vorliegenden Sonderabfälle
-mit berücksichtigten Gefahreneigenschaften (t)
+33
 
-1
+215.341.2-A1
 
-2
-
-2
-
+Nr. Datensatz
+Datenherr
+Thema
+Objekt
 Relevante radioaktive Gefahren
-
-1
-
-2
-
-2
-
 Relevante biologische Gefahren
-
-1
-
-2
-
-2
-
 Ausmassberechnung auf Grundwasser
-
-1
-
-2
-
-2
-
 Ausmassberechnung auf Oberflächengewässer
-
-1
-
-2
-
-2
-
 Beurteilung Löschwasserrückhalt
-
-1
-
-2
-
-2
-
 Abklärung hängig oder Kontrolle abgeschlossen
-
-1
-
-2
-
-2
-
-Beurteilung der Massnahmen für die relevanten
-Gefahrstoffe
-
-1
-
-2
-
-2
-
+Beurteilung der Massnahmen für die relevanten Gefahrstoffe
 Totales Gefahrenpotenzial
-
-1
-
-2
-
-2
-
 Explosion
-
-1
-
-2
-
-2
-
 Giftige Gase
-
-1
-
-2
-
-2
-
 BLEVE/Gaswolkenbrand
-
-1
-
-2
-
-2
-
 Giftige/explosible Gase aus Reaktionen
-
-1
-
-2
-
-2
-
 Brennbare Flüssigkeiten
-
-1
-
-2
-
-2
-
 Brennbare Feststoffe
-
-1
-
-2
-
-2
-
 Oxidierende Stoffe
-
-1
-
-2
-
-2
-
 Giftstoffe
-
-1
-
-2
-
-2
-
 Säuren
-
-1
-
-2
-
-2
-
 Laugen
-
-1
-
-2
-
-2
-
 Reizende Stoffe
-
-1
-
-2
-
-2
-
 Wassergefährdende Stoffe
-
-1
-
-2
-
-2
-
-Leitungsnummer
-
-1
-
-2
-
-2
-
-Name des Anlagestandorts
-
-1
-
-2
-
-2
-
-Name der Gemeinde
-
-1
-
-2
-
-2
-
-Gasanlagetyp
-
-1
-
-2
-
-2
-
-Gasleitungen ab 2000 kg reagierender
-1
-Gasmenge bei einem Totalversagen der Leitung
-
-2
-
-2
-
-Brandradius
-
-2
-
-2
-
 Gasstationen KL
-
+Leitungsnummer
+Name des Anlagestandorts
+Name der Gemeinde
+Gasanlagetyp
 Gasleitung KL
-
-1
-
+Gasleitungen ab 2000 kg reagierender Gasmenge bei einem
+Totalversagen der Leitung
+Brandradius
 Dreifacher Brandradius
-
-1
-
-2
-
-2
-
-Konsultationsbereich der Gasleitungen entspricht 1
-dem Feuerballradius (schraffierte Fläche) und
-dem dreifachen Feuerballradius (parallele Linien)
-entlang der Gasleitung
-
-2
-
-2
-
 Konsultationsbereich Gasleitung
-
+Konsultationsbereich der Gasleitungen entspricht dem Feuerballradius (schraffierte Fläche) und dem dreifachen Feuerballradius
+(parallele Linien) entlang der Gasleitung
 63
 
 SCHB_LAW: Lawinenverbauungen 1:5'000
 Amt für Wald, Abteilung Naturgefahren
 Lawinenverbauungsperimeter
 Projektart
-
-x
-
-x
-
-x
-
-x
-
 Projektbezeichnung
-
-x
-
-x
-
-x
-
-x
-
 Verbauungstyp
-
-x
-
-x
-
-x
-
-x
-
 Nummer Lawinenverbauung
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-Erfassungsjahr
-
-x
-
-x
-
-x
-
-x
-
-Strassennummerierung
-
-x
-
-x
-
-x
-
-x
-
-Streckenbezeichnung
-
-x
-
-x
-
-x
-
-x
-
-Strassentyp
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
 Lawinenverbauungsprojekte
+
+Kanton Publikaintern
+tion
+
+Digitale Analoge
+Abgabe Abgabe
+
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+
+2
+2
+2
+2
+2
+2
+2
+2
+2
+2
+2
+2
+2
+2
+2
+2
+2
+2
+2
+2
+
+2
+2
+2
+2
+2
+2
+2
+2
+2
+2
+2
+2
+2
+2
+2
+2
+2
+2
+2
+2
+
+1
+1
+1
+1
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+1
+
+2
+
+2
+
+1
+1
+
+2
+2
+
+2
+2
+
+1
+
+2
+
+2
+
+x
+x
+x
+x
+
+x
+x
+x
+x
+
+x
+x
+x
+x
+
+x
+x
+x
+x
+
+34
+
+215.341.2-A1
+
+Nr. Datensatz
+Datenherr
+Thema
+Objekt
 Nummer Lawinenverbauung
 64
+
+65
+
+66
 
 SCHW: Schutzfunktionen der Wälder 1:25'000
 Amt für Wald, Abteilung Naturgefahren
@@ -11645,827 +7298,624 @@ Waldflächen mit Schutzfunktion gegen Lawinen
 Rastercode
 Waldflächen mit Schutzfunktion gegen Murgang
 Rastercode
-Waldflächen mit Schutzfunktion gegen
-Rutschung
+Waldflächen mit Schutzfunktion gegen Rutschung
 Rastercode
-Waldflächen mit Schutzfunktion gegen
-Steinschlag
+Waldflächen mit Schutzfunktion gegen Steinschlag
 Rastercode
-Waldflächen mit Schutzfunktion gegen
-Übersarung
+Waldflächen mit Schutzfunktion gegen Übersarung
 Rastercode
-
-65
-
 SNBE: Strassennetz
 Tiefbauamt
 Nationalstrassennetz
-
+Erfassungsjahr
+Strassennummerierung
+Streckenbezeichnung
+Strassentyp
 Hauptstrassennetz
 Erfassungsjahr
-
 Strassentyp
-
-x
-
-x
-
-x
-
-x
-
 Strassennummerierung
-
-x
-
-x
-
-x
-
-x
-
 Streckenbezeichnung
-
-x
-
-x
-
-x
-
-x
-
-Erfassungsjahr
-
-x
-
-x
-
-x
-
-x
-
-Strassennummerierung
-
-x
-
-x
-
-x
-
-x
-
-Streckenbezeichnung
-
-x
-
-x
-
-x
-
-x
-
-Strassentyp
-
-x
-
-x
-
-x
-
-x
-
-Erfassungsjahr
-
-x
-
-x
-
-x
-
-x
-
-Strassennummerierung
-
-x
-
-x
-
-x
-
-x
-
-Streckenbezeichnung
-
-x
-
-x
-
-x
-
-x
-
-Strassentyp
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-Koordinate X
-
-x
-
-x
-
-x
-
-x
-
-Koordinate Y
-
-x
-
-x
-
-x
-
-x
-
-Lagergut
-
-x
-
-x
-
-x
-
-x
-
-Tankvolumen
-
-x
-
-x
-
-x
-
-x
-
-Art der Verlegung
-
-x
-
-x
-
-x
-
-x
-
-Strasse Gebäude
-
-x
-
-x
-
-x
-
-x
-
-Postleitzahl und Ort
-
-x
-
-x
-
-x
-
-x
-
-Jahr des Einbaus
-
-x
-
-x
-
-x
-
-x
-
-Objektnummer, 0 = Aussparung
-
-x
-
-x
-
-x
-
-x
-
-999999 = Aussparung
-
-x
-
-x
-
-x
-
-x
-
-r = regional, a = Aussparung
-
-x
-
-x
-
-x
-
-x
-
-Objektnummer alphanumerisch, Aussparung ist
-leer
-
-x
-
-x
-
-x
-
-x
-
 Übrige Hauptstrassen
-
+Erfassungsjahr
+Strassennummerierung
+Streckenbezeichnung
+Strassentyp
 Übrige Kantonsstrassen
-
-66
-
+Erfassungsjahr
+Strassennummerierung
+Streckenbezeichnung
+Strassentyp
 STREU: Streusiedlungsgebiete
 Amt für Gemeinden und Raumordnung
 Streusiedlungsgebiete
 Streusiedlungsgebiet ja/nein
 
-67
+Kanton Publikaintern
+tion
 
-TAKA: Tankkataster 1:5'000
-Amt für Wasser und Abfall [Fassung vom 29. 10.
-2008]
+Digitale Analoge
+Abgabe Abgabe
 
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+x
+x
+x
+
+x
+x
+x
+x
+
+x
+x
+x
+x
+
+x
+x
+x
+x
+
+x
+x
+x
+x
+
+x
+x
+x
+x
+
+x
+x
+x
+x
+
+x
+x
+x
+x
+
+x
+x
+x
+x
+
+x
+x
+x
+x
+
+x
+x
+x
+x
+
+x
+x
+x
+x
+
+x
+x
+x
+x
+
+x
+x
+x
+x
+
+x
+x
+x
+x
+
+x
+x
+x
+x
+
+x
+
+x
+
+x
+
+x
+
+35
+
+215.341.2-A1
+
+Nr. Datensatz
+Datenherr
+Thema
+Objekt
+67 TAKA: Tankkataster 1:5'000
+Amt für Wasser und Abfall
 Tankkataster
-
+Koordinate X
+Koordinate Y
+Lagergut
+Tankvolumen
+Art der Verlegung
+Strasse Gebäude
+Postleitzahl und Ort
+Jahr des Einbaus
 68
+
+69
+
+70
+
+Kanton Publikaintern
+tion
+
+Digitale Analoge
+Abgabe Abgabe
+
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+x
 
 TRO_STA: Trockenstandorte
 Naturschutzinspektorat
 Trockenstandorte
+Objektnummer, 0 = Aussparung
+999999 = Aussparung
+r = regional, a = Aussparung
+Objektnummer alphanumerisch, Aussparung ist leer
 
-69
+x
+x
+x
+x
+
+x
+x
+x
+x
+
+x
+x
+x
+x
+
+x
+x
+x
+x
 
 UP5: Digitaler Übersichtsplan
 Amt für Geoinformation
-
-70
-
 Situation und Höhenkurven (Rasterdaten)
-
-x
-
-x
-
-x
-
-x
-
 Parzellengrenzen (Rasterdaten)
-
-x
-
-x
-
-x
-
-x
-
 Parzellennummern (Rasterdaten)
 
 x
-
-x
-
-x
-
-x
-
-Zonenabkürzung Deutsch
-
-x
-
-x
-
-x
-
-x
-
-Zonenabkürzung Französisch
-
-x
-
-x
-
-x
-
-x
-
-Zonenbezeichnung lokal
-
-x
-
-x
-
-x
-
-x
-
-Name Überbauungsordnung lokal
-
-x
-
-x
-
-x
-
-x
-
-Plannummer
-
-x
-
-x
-
-x
-
-x
-
-Gemeindenummer
-
-x
-
-x
-
-x
-
-x
-
-Gemeindename
-
-x
-
-x
-
-x
-
-x
-
-Zonenabkürzung Deutsch
-
-x
-
-x
-
-x
-
-x
-
-Zonenabkürzung Französisch
-
-x
-
-x
-
-x
-
-x
-
-Zonenbezeichnung lokal
-
-x
-
-x
-
-x
-
-x
-
-Name Uferschutzplan lokal
-
-x
-
-x
-
-x
-
-x
-
-Plannummer
-
-x
-
-x
-
-x
-
-x
-
-Gemeindenummer
-
-x
-
 x
-
 x
 
 x
-
-Gemeindename
-
 x
-
 x
 
 x
-
 x
-
-Zonenabkürzung Deutsch
-
 x
 
 x
-
 x
-
 x
 
-Zonenabkürzung Französisch
-
 x
-
 x
-
 x
-
 x
-
-Zonenbezeichnung lokal
-
 x
-
 x
-
 x
 
 x
-
-Name Raumplanung lokal
-
 x
-
 x
-
 x
-
 x
-
-Plannummer
-
 x
-
 x
 
 x
-
 x
-
-Gemeindenummer
-
 x
-
 x
-
 x
-
 x
-
-Gemeindename
-
 x
 
 x
-
 x
-
 x
-
-Zonenabkürzung Deutsch
-
 x
-
 x
-
 x
-
 x
 
-Zonenabkürzung Französisch
-
 x
-
 x
-
 x
-
 x
-
-Zonenbezeichnung lokal
-
 x
-
 x
 
 x
-
 x
-
-Name Landschaftsschutzgebiet lokal
-
 x
-
 x
-
 x
-
 x
-
-Plannummer
 
 x
-
 x
-
 x
-
 x
-
-Gemeindenummer
-
 x
-
 x
 
 x
-
 x
-
-Gemeindename
-
 x
-
 x
-
 x
-
 x
 
 UZP: Übersichtszonenplan 1:25'000
 Amt für Gemeinden und Raumordnung
-Perimeter der Überbauungsordnungen und der
-Zonen mit Planungspflicht
+Perimeter der Überbauungsordnungen und der Zonen mit Planungspflicht
+Zonenabkürzung Deutsch
+Zonenabkürzung Französisch
+Zonenbezeichnung lokal
+Name Überbauungsordnung lokal
+Plannummer
+Gemeindenummer
+Gemeindename
+Perimeter der Uferschutzplanungen nach See- und Flussufergesetz
+Zonenabkürzung Deutsch
+Zonenabkürzung Französisch
+Zonenbezeichnung lokal
+Name Uferschutzplan lokal
+Plannummer
+Gemeindenummer
 
-Perimeter der Uferschutzplanungen nach Seeund Flussufergesetz
+36
 
+215.341.2-A1
+
+Nr. Datensatz
+Datenherr
+Thema
+Objekt
+Gemeindename
 Bauzonen (23 Kategorien)
-
+Zonenabkürzung Deutsch
+Zonenabkürzung Französisch
+Zonenbezeichnung lokal
+Name Raumplanung lokal
+Plannummer
+Gemeindenummer
+Gemeindename
 Landschaftsschutzgebiete
-
+Zonenabkürzung Deutsch
+Zonenabkürzung Französisch
+Zonenbezeichnung lokal
+Name Landschaftsschutzgebiet lokal
+Plannummer
+Gemeindenummer
+Gemeindename
 71
-
-VELO: Regionale Velowanderrouten
-
-Tiefbauamt, Fuss- und Veloverkehr
-Regionale Velowanderrouten
 
 72
 
+73
+
+VELO: Regionale Velowanderrouten
+Tiefbauamt, Fuss- und Veloverkehr
+Regionale Velowanderrouten
 Routennummer
-
-x
-
-x
-
-x
-
-x
-
 Routenname
-
-x
-
-x
-
-x
-
-x
-
 Routenklasse
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-x
-
-Routentyp
-
-x
-
-x
-
-x
-
-x
-
-Kategorisierung der Wanderrouten
-
-x
-
-x
-
-x
-
-x
-
-Klasse der zugrunde liegenden Strasse
-
-x
-
-x
-
-x
-
-x
-
-Oberflächenbeschaffenheit
-
-x
-
-x
-
-x
-
-x
-
-Gemeindenummer
-
-x
-
-x
-
-x
-
-x
-
-Objektnummer WNI
-
-x
-
-x
-
-x
-
-x
-
-Objektteilnummer WNI
-
-x
-
-x
-
-x
-
-x
-
-Fläche
-
-x
-
-x
-
-x
-
-x
-
-Gemeindenummer
-
-x
-
-x
-
-x
-
-x
-
-Gemeindename
-
-x
-
-x
-
-x
-
-x
-
-Aufnahmejahr
-
-x
-
-x
-
-x
-
-x
-
-Regionale Waldplanung (RWP) Region
-
-x
-
-x
-
-x
-
-x
-
-Fläche
-
-x
-
-x
-
-x
-
-x
-
-WANDERN: Kantonaler Inventar-/ Richtplan
-des Wanderroutennetzes
-Tiefbauamt und Bundesamt für
-Landestopographie
+WANDERN: Kantonaler Inventar-/ Richtplan des Wanderroutennetzes
+Tiefbauamt und Bundesamt für Landestopographie
 Richtplan des Wanderroutennetz 1:25 000
 Klassifikation der Wegsegmente
 Inventarplan des Wanderroutennetz
-
-73
-
+Routentyp
+Kategorisierung der Wanderrouten
+Klasse der zugrunde liegenden Strasse
+Oberflächenbeschaffenheit
 WNI: Waldnaturschutzinventar
 Naturschutzinspektorat
 Waldnaturschutzinventar
+Gemeindenummer
+Objektnummer WNI
+Objektteilnummer WNI
+Fläche
+Erhebungsperimeter des Waldnaturschutzinventars
 
-Erhebungsperimeter des
-Waldnaturschutzinventars
+Kanton Publikaintern
+tion
+
+Digitale Analoge
+Abgabe Abgabe
+
+x
+
+x
+
+x
+
+x
+
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+x
+x
+
+x
+x
+x
+
+x
+x
+x
+
+x
+x
+x
+
+x
+x
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+x
+x
+x
+
+x
+x
+x
+x
+
+x
+x
+x
+x
+
+x
+x
+x
+x
+
+x
+x
+x
+x
+
+x
+x
+x
+x
+
+x
+x
+x
+x
+
+x
+x
+x
+x
+
+37
+Nr. Datensatz
+Datenherr
+Thema
+Objekt
+Gemeindenummer
+Gemeindename
+Aufnahmejahr
+Regionale Waldplanung (RWP) Region
+Fläche
+
+215.341.2-A1
+Kanton Publikaintern
+tion
+
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
+
+Digitale Analoge
+Abgabe Abgabe
+
+x
+x
+x
+x
+x
+
+x
+x
+x
+x
+x
 
 x = freigegeben (ohne Einschränkung)
 S = Sperrrecht gemäss Art. 8
-1 = freigegeben für BVE: alle Ämter; GEF: RA, KAPA, KAZA, KL; JGK: AGR,
-Regierungsstatthalterämter; POM: alle Ämter; STA: AI; VOL: alle Ämter ohne RAV
+1 = freigegeben für BVE: alle Ämter; GEF: RA, KAPA, KAZA, KL; JGK: AGR, Regierungsstatthalterämter; POM: alle Ämter; STA: AI; VOL: alle Ämter ohne RAV
 2 = freigegeben für Gebäudeversicherung des Kantons Bern (GBV) und Gemeinden
-Anhang I
-27.4.2005 V
-BAG 05–36, in Kraft am 1. 7. 2005
-Änderungen
-17.10.2007 V
-
-BAG 07–105, in Kraft am 1. 1. 2008
-29.10.2008 V
-über die Organisation und die Aufgaben der Bau-, Verkehrs- und Energiedirektion, BAG 08–125 (II.), in
-Kraft am 1. 1. 2009
-14.10.2009 V
-BAG 09–119, in Kraft am 1. 1. 2010
-27.10.2010 V
-BAG 10–108, in Kraft am 1. 1. 2011
