@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "910.11.1"
 title: "RÈGLEMENT sur la promotion de l'économie agricole"
 lang: "fr"
-version: "2013-07-01"
-source: "https://www.lexfind.ch/tolv/94421/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/94423/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18729"
 format: "pdf"
 ---
 
-Adopté le 15.12.2010, entrée en vigueur le 01.01.2011 - Etat au 01.07.2013 (en vigueur)
+Adopté le 15.12.2010, entrée en vigueur le 01.01.2011 - Etat au 01.01.2015 (en vigueur)
 
 RÈGLEMENT
 sur la promotion de l'économie agricole
@@ -50,24 +50,15 @@ Compétences du service
 1
 Le service en charge de l'agriculture (ci-après : le service) est compétent pour statuer sur toutes les demandes d'aides
 financières, sous réserve des compétences du chef de département, notamment pour :
-a.
-b.
-c.
-d.
-e.
-f.
-g.
+a. établir la liste des frais reconnusA, soit le tarif forfaitaire ou la partie du coût des actions soutenues auxquels le taux
+de subvention s'applique ;
+b. recevoir, examiner et instruire les demandes d'aides financières ;
+c. coordonner les demandes d'aides financières avec les autres autorités concernées ;
+d. octroyer les aides financières et en fixer les conditions et les charges ;
+e. assurer au besoin le suivi, technique et financier, des projets subventionnés ;
+f. verser les aides financières aux bénéficiaires ;
+g. contrôler que les objectifs des projets sont atteints.
 2
-
-établir la liste des frais reconnusA, soit le tarif forfaitaire ou la partie du coût des actions soutenues auxquels le
-taux de subvention s'applique ;
-recevoir, examiner et instruire les demandes d'aides financières ;
-coordonner les demandes d'aides financières avec les autres autorités concernées ;
-octroyer les aides financières et en fixer les conditions et les charges ;
-assurer au besoin le suivi, technique et financier, des projets subventionnés ;
-verser les aides financières aux bénéficiaires ;
-contrôler que les objectifs des projets sont atteints.
-
 Le service est également compétent pour octroyer et verser les aides individuelles prévues par le présent règlement.
 
 SECTION II
@@ -80,83 +71,53 @@ Demande d'octroi1
 La demande d'octroi d'aide financière est adressée par écrit au service jusqu'au 30 novembre de l'année précédant
 l'exercice concerné par la demande.
 2
-
 Le requérant adresse au service une demande motivée, comprenant une description des actions visées et un dossier
 explicatif contenant tous les documents techniques et financiers demandés par le service ou nécessaires à son évaluation.
 3
-
 Le requérant a l'obligation de renseigner et de collaborer avec l'autorité compétente pendant toute la procédure.
-
 Art. 5
 Dossier explicatif
 1
 Le dossier explicatif est constitué des pièces suivantes :
-a.
-
-l'identité du requérant, accompagnée le cas échéant des statuts, de l’inscription au registre du commerce et du
+a. l'identité du requérant, accompagnée le cas échéant des statuts, de l’inscription au registre du commerce et du
+dernier rapport de révision des comptes ;
+b. les objectifs qualitatifs ou quantitatifs visés par le projet ;
+c. le montant de l'aide demandée avec la liste des subventions sollicitées ou obtenues d'autres organismes pour le
 
 910.11.1
-b.
-c.
-d.
-e.
-
-f.
-g.
-h.
-i.
 
 R. promotion agricole
 
-dernier rapport de révision des comptes ;
-les objectifs qualitatifs ou quantitatifs visés par le projet ;
-le montant de l'aide demandée avec la liste des subventions sollicitées ou obtenues d'autres organismes pour le
 même projet ;
-le coût total estimatif et le financement des actions prévues ;
-la démonstration par un rapport succinct que le requérant répond aux conditions légales et règlementaires
-d'octroi de l'aide financière, notamment selon les principes d'opportunité, de subsidiarité et de développement
-durable ;
-la désignation du bénéficiaire direct de l'aide, le cas échéant des bénéficiaires indirects ;
-le descriptif des prestations propres non facturées dont le présent règlement prévoit la prise en compte dans les
-frais reconnus ;
-les documents attestant des spécificités et de la qualité des produits ou des prestations proposées ;
-les éléments démontrant qu'une part significative des produits ou des prestations provient du canton ou que le
+d. le coût total estimatif et le financement des actions prévues ;
+e. la démonstration par un rapport succinct que le requérant répond aux conditions légales et règlementaires d'octroi de
+l'aide financière, notamment selon les principes d'opportunité, de subsidiarité et de développement durable ;
+f. la désignation du bénéficiaire direct de l'aide, le cas échéant des bénéficiaires indirects ;
+g. le descriptif des prestations propres non facturées dont le présent règlement prévoit la prise en compte dans les frais
+reconnus ;
+h. les documents attestant des spécificités et de la qualité des produits ou des prestations proposées ;
+i. les éléments démontrant qu'une part significative des produits ou des prestations provient du canton ou que le
 soutien favorise les intérêts de l'économie agricole vaudoise.
-
 Art. 6
 Analyse des demandes
 1
 Le service procède à l'analyse des demandes d'aide financière sur la base des éléments suivants :
-a.
-b.
-c.
-d.
-e.
-f.
-g.
-
-la concordance du projet avec les objectifs et les priorités de politique agricole ;
-le respect des principes du développement durable ;
-la garantie de la participation effective du requérant au projet ;
-la conformité légale et règlementaire du projet et des aides financières requises ;
-la viabilité économique et la pérennité du projet ;
-les résultats et les effets attendus des actions prévues ;
-la priorité relative du projet en regard des disponibilités budgétaires.
-
+a. la concordance du projet avec les objectifs et les priorités de politique agricole ;
+b. le respect des principes du développement durable ;
+c. la garantie de la participation effective du requérant au projet ;
+d. la conformité légale et règlementaire du projet et des aides financières requises ;
+e. la viabilité économique et la pérennité du projet ;
+f. les résultats et les effets attendus des actions prévues ;
+g. la priorité relative du projet en regard des disponibilités budgétaires.
 Art. 7
 Décision d'octroi
 1
 Le service rend une décision motivée qu'il communique par écrit au requérant.
 2
-
 La décision fixe les modalités d'octroi, d'usage et de suivi de l'aide financière, ainsi que ses conditions et charges.
-
 3
-
 Le bénéficiaire doit faire mention du soutien de l’Etat sous une forme tangible, déterminée en accord avec le service.
-
 4
-
 La présentation d'un compte rendu, d'un rapport final ou des comptes relatifs à l'aide financière octroyée peut être exigée
 préalablement au décompte ou au versement final de celle-ci.
 Art. 8
@@ -165,15 +126,11 @@ Contrôle, versement et suivi
 Les aides financières sont versées après la présentation et le contrôle des pièces justificatives requises par la décision
 d'octroi.
 2
-
 Des acomptes peuvent être consentis sur demande, au plus tôt dans les 3 mois qui précèdent la réalisation des actions
 soutenues.
 3
-
 Le service s'assure que l'aide financière est utilisée conformément à la décision d'octroi.
-
 4
-
 L'obligation de renseigner du requérant subsiste pour le bénéficiaire de l'aide financière jusqu'à la fin du délai de
 prescription prévu par la loi sur les subventions A.
 Art. 9
@@ -183,13 +140,10 @@ Les demandes d'aides financières basées sur une convention de subventionnement
 service jusqu'au 30 novembre de l'année précédant l'exercice concerné par la demande, sous la forme d'un
 programme annuel.
 2
-
 Le service verse les aides financières annuellement, pour les éléments retenus du programme annuel. Il peut verser des
 acomptes.
 3
-
 Le bénéficiaire présente un rapport d'activité et de gestion à la fin de chaque exercice annuel.
-
 Art. 10
 Aides financières multiples
 1
@@ -197,13 +151,7 @@ Lorsqu'une même action ou démarche peut faire l'objet de plusieurs aides finan
 le montant des aides financières ainsi que les procédures de suivi et de contrôle sont fixés en concertation entre les services
 concernés, compte tenu de la nature prépondérante du projet en cause.
 2
-
 Un service pilote est désigné afin de communiquer au bénéficiaire toutes les informations administratives nécessaires.
-
-Mesure d'encouragement
-
-910.11.1
-
 Art. 11
 Restitution des aides financières
 1
@@ -222,6 +170,11 @@ Art. 13
 Demande d'octroi
 1
 Les demandes d'octroi d'aide individuelle sont adressées par écrit au service.
+
+Mesure d'encouragement
+
+910.11.1
+
 2
 
 Les demandes d'aides individuelles octroyées dans le cadre des marchés publics surveillés de bétail sont effectuées lors de
@@ -250,21 +203,16 @@ Le service informe les consommateurs sur les produits agricoles vaudois typiques
 terroirs du canton, identifiés par un signe de qualité public ou issus de méthodes de production respectueuses de
 l'environnement et des animaux au sens des législations en vigueur.
 2
-
 Par signe de qualité public, on entend les désignations instaurées par la législation fédérale ou cantonale.
-
 Art. 17
 Moyens d'informations
 1
 L’information est réalisée par :
-a.
-b.
+a. des campagnes d'information établies en collaboration avec les associations de consommateurs ou de producteurs,
+ou avec les milieux de la santé et de l’instruction publiques ;
+b. une communication ciblée sur les politiques publiques en matière de produits agricoles.
 
 SECTION II
-
-des campagnes d'information établies en collaboration avec les associations de consommateurs ou de
-producteurs, ou avec les milieux de la santé et de l’instruction publiques ;
-une communication ciblée sur les politiques publiques en matière de produits agricoles.
 
 ATTRACTIVITÉ DU MONDE RURAL
 
@@ -274,44 +222,26 @@ Agritourisme (art. 21 al. 2 LVLAgr)
 Par agritourisme, on entend des prestations à caractère touristique dans l’espace rural qui sont fournies au sein des
 exploitations agricoles.
 2
-
 Les organisations actives dans la promotion et l'organisation de prestations d'agritourisme peuvent bénéficier d'une aide
 financière, proportionnelle à la part de prestataires vaudois concernés, à hauteur de :
-a.
-b.
+a. 20% des frais reconnus, lorsque d’autres soutiens financiers sont déjà accordés ;
+b. 35% des frais reconnus, dans les autres cas.
 3
-
-20% des frais reconnus, lorsque d’autres soutiens financiers sont déjà accordés ;
-35% des frais reconnus, dans les autres cas.
-
 L’aide financière n’excède pas le montant de 35'000 francs par bénéficiaire.
-
 Art. 19
 Vente directe et circuits courts (art. 21 al. 2 LVLAgr)1
 1
 Les projets collectifs de vente directe ou en circuits courts visés consistent à mettre en place des modes de
 commercialisation des produits agricoles sous forme de :
-a.
-b.
-
-vente directe du producteur au consommateur ;
-vente indirecte, à condition qu'il n'y ait qu'un seul intermédiaire.
-
+a. vente directe du producteur au consommateur ;
+b. vente indirecte, à condition qu'il n'y ait qu'un seul intermédiaire.
 2
-
 Les organisations majoritairement en main de producteurs peuvent bénéficier d'une aide financière de 20 à 35% des frais
 reconnus pour la réalisation d'études de marché ou de campagnes de promotion durant la phase de démarrage de projets
 collectifs de vente directe ou en circuits courts, en fonction des disponibilités budgétaires.
 3
-
 La durée maximale de soutien est de 3 ans et l’aide maximale par projet est de 25'000 francs par année.
-
-910.11.1
-
-R. promotion agricole
-
 4
-
 En dérogation à l'alinéa 3 et dans la limite des disponibilités budgétaires, la durée maximale de soutien peut être
 prolongée jusqu'à 5 ans et l'aide maximale être exceptionnellement dépassée en fonction de l'ampleur des mesures retenues
 dans le cadre de projets soutenus par la Confédération.
@@ -321,11 +251,9 @@ Prestations pédagogiques et sociothérapeutiques (art. 21 al. 3 LVLAgr)
 Les prestations pédagogiques ou sociothérapeutiques visées sont des activités pour lesquelles la vie ou le travail sur
 l'exploitation constituent une composante essentielle.
 2
-
 Les porteurs de projets pédagogiques ou sociothérapeutiques peuvent obtenir une aide financière à hauteur de 50% des
 frais reconnus, à l’exception des frais pris en charge par d'autres partenaires financiers.
 3
-
 Les exploitants agricoles peuvent obtenir une aide financière pour l'ensemble des frais reconnus pour leurs prestations
 directes réalisées dans le cadre de projets pédagogiques.
 
@@ -338,12 +266,16 @@ Conditions d'octroi
 1
 Les organisations agricoles qui mettent en place des actions collectives de promotion peuvent obtenir une aide financière,
 pour autant qu'elles y participent financièrement.
+
+910.11.1
+
+R. promotion agricole
+
 2
 
 Seules les actions qui s'inscrivent dans l’intérêt économique général et qui sont coordonnées avec les autres partenaires de
 la promotion de l'image de l'agriculture vaudoise peuvent faire l'objet d'une telle aide financière.
 3
-
 Une collaboration étroite est instaurée durablement avec les offices de promotion en charge du tourisme ou des vins
 vaudois. Elle peut être élargie ponctuellement aux associations régionales ou à d’autres organismes de promotion
 économique ou culturels du canton.
@@ -354,44 +286,30 @@ Les organisateurs de manifestations de promotion coordonnée de l’agriculture 
 Suisse, peuvent obtenir une aide financière à hauteur de 30% des frais reconnus jusqu’à concurrence de 35'000 francs par
 manifestation.
 2
-
 Les organisations agricoles vaudoises peuvent bénéficier d’une aide financière pour leur participation à des manifestations
 de promotion à hauteur de :
-a.
-b.
-c.
-
-30% des frais reconnus, jusqu’à concurrence de 35'000 francs par manifestation, lorsque la manifestation est
+a. 30% des frais reconnus, jusqu’à concurrence de 35'000 francs par manifestation, lorsque la manifestation est
 organisée dans le canton ou en Suisse ;
-50% des frais reconnus, jusqu’à concurrence de 50'000 francs par manifestation, lorsque la manifestation est
+b. 50% des frais reconnus, jusqu’à concurrence de 50'000 francs par manifestation, lorsque la manifestation est
 organisée à l’étranger ;
-50 à 100% des frais reconnus, lorsque la manifestation est d'envergure exceptionnelle, soit plus
-de 100'000 visiteurs, ou lorsque l’Etat a ordonné la participation d’une délégation vaudoise.
-
+c. 50 à 100% des frais reconnus, lorsque la manifestation est d'envergure exceptionnelle, soit plus de 100'000 visiteurs,
+ou lorsque l’Etat a ordonné la participation d’une délégation vaudoise.
 3
-
 Ces aides peuvent être cumulées à celles versées au titre de l’appui au développement économique.
-
 4
-
 Les recettes spécifiques effectivement encaissées sont déduites.
-
 Art. 23
 Actions de promotion ciblées
 1
 Les organisateurs d'actions collectives de promotion, ciblées sur des produits, régions ou dénominations valorisant la
 production vaudoise, peuvent obtenir une aide financière de :
-a.
-
-b.
+a. 30% des frais reconnus, lorsqu’au moins trois branches de production agricole, respectivement au moins deux
+branches de production agricole avec au moins un autre secteur économique, participent conjointement à l'action de
+promotion ;
+b. 50% des frais reconnus, lorsqu’au moins trois branches de production agricole et au moins trois autres partenaires,
+secteurs économiques ou régions de production, participent conjointement à l'action de promotion.
 
 SECTION IV
-
-30% des frais reconnus, lorsqu’au moins trois branches de production agricole, respectivement au moins deux
-branches de production agricole avec au moins un autre secteur économique, participent conjointement à
-l'action de promotion ;
-50% des frais reconnus, lorsqu’au moins trois branches de production agricole et au moins trois autres
-partenaires, secteurs économiques ou régions de production, participent conjointement à l'action de promotion.
 
 EXEMPLARITÉ DE L'ETAT (ART. 23 LVLAGR)
 
@@ -407,13 +325,7 @@ Les services de l'administration et les établissements qui en dépendent utilis
 provenance locale ou régionale lors des manifestations officielles ou des apéritifs qu'ils ont la responsabilité d'organiser. Au
 moins la moitié, exprimée en francs, des produits agro-alimentaires et horticoles utilisés doivent être de provenance
 vaudoise.
-
-Mesure d'encouragement
-
-910.11.1
-
 2
-
 Lorsqu'une aide financière est accordée pour l'organisation d'une manifestation, le bénéficiaire est requis de proposer un
 assortiment composé de produits agro-alimentaires et horticoles de provenance vaudoise aux mêmes conditions que pour
 les manifestations officielles.
@@ -426,14 +338,11 @@ Art. 26
 Bénéficiaires
 1
 Peuvent bénéficier d'une aide financière en vertu du présent chapitre :
-a.
-b.
+a. les groupements de producteurs constitués d'exploitants agricoles ;
+b. les interprofessions, soit les organisations fondées par des producteurs d'un produit ou groupe de produits et par des
+transformateurs, pouvant comprendre également des commerçants.
 
 SECTION I
-
-les groupements de producteurs constitués d'exploitants agricoles ;
-les interprofessions, soit les organisations fondées par des producteurs d'un produit ou groupe de produits et par
-des transformateurs, pouvant comprendre également des commerçants.
 
 CAMPAGNES DE PROMOTION DES VENTES (ART. 24 AL. 1 LET. A LVLAGR)
 
@@ -443,23 +352,21 @@ Promotion des ventes
 Les frais d'études de marché peuvent faire l'objet d'une aide financière à hauteur de 50% des frais reconnus, jusqu’à
 concurrence de 10'000 francs par étude. En cas d’octroi d’autres soutiens financiers, ce taux est réduit à 30%.
 2
-
 Les campagnes de promotion spécifiques pour les produits agricoles peuvent faire l'objet d'une aide financière, déterminée
 en fonction du nombre de catégories de produits, définies par l’ordonnance fédérale sur la promotion des ventes de produits
 agricoles, et de l'aire géographique visée, comme suit :
-a.
-b.
-c.
+a. 30% des frais reconnus pour les campagnes de promotion dans le canton ou concernant jusqu'à trois catégories de
 
-30% des frais reconnus pour les campagnes de promotion dans le canton ou concernant jusqu'à trois catégories
-de produits ;
-40% des frais reconnus pour les campagnes de promotion en Suisse ou concernant au moins quatre catégories
-de produits ;
-50% des frais reconnus pour les campagnes de promotion à l'étranger ou concernant plus de cinq catégories de
+Mesure d'encouragement
+
+910.11.1
+
+produits ;
+b. 40% des frais reconnus pour les campagnes de promotion en Suisse ou concernant au moins quatre catégories de
+produits ;
+c. 50% des frais reconnus pour les campagnes de promotion à l'étranger ou concernant plus de cinq catégories de
 produits.
-
 3
-
 La participation active sur des points de vente peut faire l'objet d'une aide financière à hauteur de 25% des frais reconnus,
 y compris les prestations propres non facturées des producteurs.
 Art. 28
@@ -468,16 +375,13 @@ Conditions d'octroi
 Les campagnes de promotion visées doivent être structurées et viser des objectifs en matière de vente de produits, à
 échéance de 3 à 5 ans. Elles sont obligatoirement précédées d'une étude de marché.
 2
-
 Le requérant doit démontrer la provenance vaudoise des produits agricoles concernés. Il apporte la preuve qu'il bénéficie
 d'un signe de qualité public, le cas échéant.
 3
-
 Lorsque la marque n’est pas détenue par l'Etat ou des organismes régionaux, le requérant doit démontrer que les
 producteurs membres du groupement ou de l’organisation agricole titulaire en détiennent la majorité des parts sociales,
 respectivement des voix.
 4
-
 Exceptionnellement, la détention à titre individuel d'une marque par un partenaire économique contractuel des
 producteurs agricoles peut permettre l’octroi d’une aide financière à la condition d'apporter la preuve matérielle d'un
 partage durable de la plus-value obtenue entre transformateurs et producteurs.
@@ -491,13 +395,9 @@ Art. 29
 Définition
 1
 Les signes distinctifs de qualité ou de provenance sont :
-a.
-b.
-
-les signes de qualité publics instaurés pour les produits agricoles et agroalimentaires par la législation agricole ;
-les marques collectives, au sens de la loi fédérale sur la protection des marques Aet des indications de
-provenance, détenues par des organisations de producteurs et qui désignent des produits agricoles vaudois.
-
+a. les signes de qualité publics instaurés pour les produits agricoles et agroalimentaires par la législation agricole ;
+b. les marques collectives, au sens de la loi fédérale sur la protection des marques Aet des indications de provenance,
+détenues par des organisations de producteurs et qui désignent des produits agricoles vaudois.
 Art. 30
 Frais d'études
 1
@@ -509,17 +409,10 @@ Démarches de reconnaissance AOC et IGP
 Les démarches pour obtenir la reconnaissance de produits agricoles par une Appellation d'Origine Contrôlée (AOC) ou
 par une Indication Géographique Protégée (IGP) peuvent faire l'objet d'une aide financière à hauteur de 50% des frais
 reconnus.
-
-910.11.1
-
-R. promotion agricole
-
 2
-
 L’aide financière est octroyée uniquement aux démarches IGP dont le cahier des charges garantit que tout ou majeure
 partie de la matière première provient du canton.
 3
-
 Les prestations propres non facturées peuvent être prises en compte dans le calcul des frais reconnus.
 
 SECTION III
@@ -537,28 +430,22 @@ Promotion de l'élevage
 1
 Les structures régionales de l'élevage du bétail des espèces bovine, chevaline, caprine et ovine peuvent obtenir, sur la base
 d'une convention faîtière, une aide financière à hauteur de 30% des frais reconnus pour :
-a.
-b.
-c.
-d.
-
-l'organisation de concours et de marchés-concours dans le canton, par elles-mêmes ou leurs syndicats
-membres ;
-l'allocation de primes aux éleveurs vaudois participant sur le territoire vaudois aux épreuves de performance
+a. l'organisation de concours et de marchés-concours dans le canton, par elles-mêmes ou leurs syndicats membres ;
+b. l'allocation de primes aux éleveurs vaudois participant sur le territoire vaudois aux épreuves de performance
 officielles organisées dans le cadre de syndicats membres ;
-la participation de sujets d'élevage vaudois à des manifestations d'importance nationale ou internationale ;
-la mise sur pied ou le soutien d'autres activités promotionnelles ou d'initiatives, menées par les syndicats
-membres ou des groupements d'éleveurs dans le but de favoriser la sélection et la qualité du cheptel vaudois.
-
+c. la participation de sujets d'élevage vaudois à des manifestations d'importance nationale ou internationale ;
+d. la mise sur pied ou le soutien d'autres activités promotionnelles ou d'initiatives, menées par les syndicats membres
+ou des groupements d'éleveurs dans le but de favoriser la sélection et la qualité du cheptel vaudois.
 2
-
 L'organisation de manifestations d'importance nationale et internationale dans le canton peut faire l'objet d'une aide
 financière à hauteur de 50% des frais reconnus.
 3
-
 Les prestations propres non facturées peuvent être prises en compte dans le calcul des frais reconnus.
 
+910.11.1
 SECTION IV
+
+R. promotion agricole
 
 AGRICULTURE DE PROXIMITÉ
 
@@ -568,27 +455,17 @@ Nouvelles formes de commercialisation (art. 24 al. 1 let. d LVLAgr)
 Les projets collectifs mettant en place de nouvelles formes de commercialisation en lien immédiat avec les
 consommateurs peuvent faire l'objet d'une aide financière pour leurs frais de planification et d'exploitation jusqu'à la fin de
 la première année de fonctionnement comme suit :
-a.
-b.
-c.
-
-30% des frais reconnus pour les points de vente collectifs détenus par des producteurs ;
-40% des frais reconnus pour l'agriculture contractuelle de proximité et l'organisation collective de vente directe
-et en circuits courts ;
-50% des frais reconnus pour les réseaux de distribution sans intermédiaire.
-
+a. 30% des frais reconnus pour les points de vente collectifs détenus par des producteurs ;
+b. 40% des frais reconnus pour l'agriculture contractuelle de proximité et l'organisation collective de vente directe et en
+circuits courts ;
+c. 50% des frais reconnus pour les réseaux de distribution sans intermédiaire.
 2
-
 L'application des lettres b) et c) est conditionnée à une commercialisation portant sur au moins trois catégories de produits
 et en l’absence d’autres soutiens financiers.
 3
-
 Les groupements formés de producteurs et de consommateurs peuvent également bénéficier de ces aides financières.
-
 4
-
 Les investissements immobiliers sont exclus des frais reconnus.
-
 Art. 35
 Label du Pays de Vaud (art. 26 LVLAgr)
 1
@@ -607,18 +484,11 @@ Bénéficiaires
 Les organisations professionnelles agricoles, les organismes régionaux, les groupements de producteurs et les
 interprofessions peuvent bénéficier d'une aide financière pour les études économiques et les projets innovants.
 2
-
 Les exploitants d'entreprises de production agricole ou de transformation artisanale des produits agricoles peuvent
 bénéficier d'une aide financière pour les projets innovants.
 3
-
 Une entreprise de transformation est dite artisanale lorsqu'elle exerce une activité manuelle et économiquement
 indépendante et n’emploie pas plus de 10 employés équivalents temps plein.
-
-Mesure d'encouragement
-
-910.11.1
-
 Art. 37
 Etudes économiques
 1
@@ -626,44 +496,29 @@ Par étude économique, on entend l'analyse macro-économique de l'environnement
 la prospection de nouveaux marchés, la recherche de l'efficacité des systèmes de commercialisation, l'élaboration de plans
 stratégiques régionaux ou la planification de projets au niveau interprofessionnel.
 2
-
 Sous déduction des aides octroyées en vertu de la loi sur l’appui au développement économique A, les études économiques
 peuvent faire l'objet d'une aide financière comme suit :
-a.
-b.
-c.
-d.
-
-50% des frais reconnus pour la diversification des activités et des revenus agricoles à l'échelon local ;
-70% des frais reconnus pour la recherche de nouveaux débouchés pour les produits et services de l'agriculture
+a. 50% des frais reconnus pour la diversification des activités et des revenus agricoles à l'échelon local ;
+b. 70% des frais reconnus pour la recherche de nouveaux débouchés pour les produits et services de l'agriculture
 vaudoise ;
-85% des frais reconnus pour l'amélioration de la valeur ajoutée au profit de l'économie agricole à un échelon
+c. 85% des frais reconnus pour l'amélioration de la valeur ajoutée au profit de l'économie agricole à un échelon
 régional ou cantonal ;
-100% des frais reconnus pour l'analyse prospective des filières agroalimentaires à l'échelon cantonal.
-
+d. 100% des frais reconnus pour l'analyse prospective des filières agroalimentaires à l'échelon cantonal.
 Art. 38
 Projets de produits innovants
 1
 Par produits agricoles et agroalimentaires innovants, on entend tout produit nouveau, notamment de par sa forme, ses
 caractéristiques organoleptiques, son mode de production ou de fabrication, son usage final ou son mode de consommation.
 2
-
 Les projets développant des produits agricoles et agroalimentaires innovants peuvent faire l'objet d'une aide financière
 jusqu'à 30% des frais reconnus.
 3
-
 L'aide financière peut atteindre 40% des frais reconnus lorsque le produit, le procédé ou la technologie permet :
-a.
-b.
-c.
-d.
-e.
-
-l'augmentation de la valeur ajoutée au produit de base de plus de 30%,
-la réduction des coûts de production de plus de 20%,
-l'amélioration des conditions de travail ou une réduction notable de la pénibilité,
-l'amélioration de la qualité intrinsèque des produits, ou
-l'amélioration de l'environnement naturel ou de la sécurité alimentaire.
+a. l'augmentation de la valeur ajoutée au produit de base de plus de 30%,
+b. la réduction des coûts de production de plus de 20%,
+c. l'amélioration des conditions de travail ou une réduction notable de la pénibilité,
+d. l'amélioration de la qualité intrinsèque des produits, ou
+e. l'amélioration de l'environnement naturel ou de la sécurité alimentaire.
 
 SECTION II
 
@@ -676,59 +531,51 @@ Les projets de développement régional agricole, dont le soutien est prévu par
 toutes les mesures prévues par le présent règlement en complément des dispositions prévues par la loi sur les améliorations
 foncières Aou par celles de la loi sur l’appui au développement économique B.
 
+Mesure d'encouragement
+
 Chapitre V
 SECTION I
+
+910.11.1
 
 Marchés agricoles
 MARCHÉS SURVEILLÉS DE BÉTAIL
 
 Art. 40
-Organisation des marchés publics surveillés (art. 30 al. 1 et 2 LVLAgr)1
+Organisation des marchés publics surveillés (art. 30 al. 1 et 2 LVLAgr)1, 2
 1
 Le chef du département en charge de l'agriculture, en accord avec l'organisation mandatée en vertu de l'ordonnance
 fédérale sur le bétail de boucherie A, désigne l'organisation de producteurs chargée de mettre sur pied des marchés publics
 surveillés.
 2
-
 Les modalités de soutien et de collaboration à l'organisation des marchés publics surveillés font l'objet d'une convention
 entre le service et l'organisation désignée.
 3
-
 Les marchés publics surveillés sont ouverts à tous les détenteurs de bétail des régions de montagne et de plaine du canton
 et des cantons limitrophes.
 4
-
 L'organisation désignée bénéficie d’une aide financière destinée à couvrir une part des frais d'organisation des marchés
 publics surveillés, y compris les frais d'assurance, de transport et ceux relatifs à l'attribution des aides individuelles
 octroyées en vertu de la présente section. Elle est tenue de remettre au service ses comptes, un programme d'actions et son
 budget dans le courant du premier trimestre de l'année.
 5
-
 L'aide financière est fixée à 42 francs par tête de bétail détenue dans une exploitation vaudoise et amenée sur le marché
-public surveillé. Le nombre maximum de têtes de bétail est fixé chaque année par le service, dans la limite des
-disponibilités budgétaires.
+public surveillé. Elle est de 19.50 francs par tête pour la catégorie veaux d'engrais. Le nombre maximum de têtes de bétail
+est fixé chaque année par le service, dans la limite des disponibilités budgétaires.
 Art. 41
-Aides individuelles aux détenteurs de bétail (art. 30 al. 3 LVLAgr)1
+Aides individuelles aux détenteurs de bétail (art. 30 al. 3 LVLAgr)1, 2
 1
 Les détenteurs de bétail dont l'exploitation est située dans la région de montagne du territoire cantonal reçoivent une aide
-individuelle unique maximale de 300 francs par bête conduite et commercialisée sur un marché public surveillé.
-
-910.11.1
-
-R. promotion agricole
-
+individuelle unique maximale de 350 francs par bête conduite et commercialisée sur un marché public surveillé.
 2
-
 Dans cette limite et sur proposition de l'organisation désignée, le service peut adapter le montant de l'aide en fonction de
 la situation du marché, du type d'animal et des disponibilités budgétaires. Il publie le tarif en vigueur.
 3
-
 Le service peut décider, selon l'état du marché et sur proposition de l'organisation désignée, d'allouer durant une période
-limitée des aides individuelles d’au maximum 200 francs aux détenteurs de bétail des autres zones de production à
+limitée des aides individuelles d'au maximum 250 francs aux détenteurs de bétail des autres zones de production à
 l'occasion de campagnes spéciales destinées à dégager le marché public surveillé ou à prévenir son engorgement en
 fonction des variations saisonnières.
 4
-
 Le détenteur de bétail qui reprend une bête n'ayant pas trouvé preneur ou qui retourne sur son exploitation pour une durée
 de plus de 3 jours ne touche aucune aide individuelle.
 
@@ -743,11 +590,9 @@ Les groupements de producteurs agricoles, les organisations professionnelles agr
 bénéficier d'une aide financière jusqu'à 50% des frais reconnus pour la mise en place d'autres formes de commercialisation
 garantissant la transparence des marchés.
 2
-
 Cette aide est modulée en fonction des possibilités financières des acteurs du marché concerné, de l'intérêt des
 producteurs à une meilleure information et du contexte de concurrence de l'écoulement de la production primaire.
 3
-
 Ces organisations peuvent bénéficier d'une aide financière à hauteur de 30% des frais reconnus pour les frais
 d'exploitation de la mise en marché pendant une durée maximale de 3 ans.
 Art. 43
@@ -757,7 +602,6 @@ Les institutions ou organisations privées d'intérêt public, qui ont pour but 
 cantonal ou national, peuvent bénéficier d'une aide financière jusqu’à 50% des frais reconnus pour leurs prestations ou
 études relatives à une ou plusieurs catégories de produits agricoles ou viticoles vaudois.
 2
-
 Le montant de l'aide financière tient compte des possibilités financières des institutions requérantes, de l'intérêt des
 observations menées pour l'agriculture vaudoise, du contexte de concurrence dans le marché concerné et de l'importance
 relative de la branche de production observée par rapport à la valeur ajoutée globale de l'agriculture vaudoise.
@@ -773,24 +617,23 @@ Zones concernées
 1
 Les zones concernées sont les zones de montagne I à IV et la région d’estivage au sens de l'ordonnance fédérale sur le
 cadastre de la production agricole et la délimitation de zones A.
+
+910.11.1
+
+R. promotion agricole
+
 Art. 45
 Production agricole de diversification
 1
 Des aides individuelles sont octroyées pour la diversification des productions agricoles lorsqu'elles assurent une
 amélioration des revenus des exploitations sises en zones de montagne I à IV.
 2
-
 Elles sont destinées à la plantation de nouvelles cultures pérennes et à l'introduction de nouvelles espèces d'animaux
 comme suit :
-a.
-b.
+a. 200 francs par are pour les plantations ;
+b. 1'000 francs par unité de gros bétail (ci-après : UGB) pour le cheptel vif.
 3
-
-200 francs par are pour les plantations ;
-1'000 francs par unité de gros bétail (ci-après : UGB) pour le cheptel vif.
-
 Le montant cumulé de ces aides individuelles est limité à 10'000 francs par exploitation.
-
 Art. 46 1
 
 …
@@ -802,30 +645,20 @@ Les exploitants dont l’exploitation est située dans les zones de montagne I �
 de 100 francs par tête de bétail de rente conduite et commercialisée à l'occasion d'un marché-concours organisé par les
 structures régionales de l’élevage vaudois ou par un groupe d’éleveurs.
 2
-
 L’exploitant qui reprend une bête n'ayant pas été effectivement vendue ne touche aucune aide individuelle.
-
 Art. 48
-Aides individuelles aux exploitants d'alpages
+Aides individuelles aux exploitants d'alpages2
 1
 Une aide individuelle forfaitaire par pâquier normal (ci-après : PN), d'un montant maximum de 1'000 francs par année et
 par alpage, peut être octroyée aux exploitants d'alpages pour :
-a.
-
-l'élaboration d'un plan d’exploitation au sens de l’ordonnance fédérale sur les contributions d’estivage,
-
-Mesure d'encouragement
-
-b.
-2
-
-910.11.1
-
-20 francs par PN ;
-les frais de contrôle et d'entretien des installations spécifiques aux alpages, destinées à la protection ou à
+a. l'élaboration d'un plan d'exploitation au sens de l'ordonnance fédérale sur les paiements directs, 20 francs par PN ;
+b. les frais de contrôle et d'entretien des installations spécifiques aux alpages, destinées à la protection ou à
 l'amélioration de la qualité des eaux, 20 francs par PN.
-
+2
 Un PN correspond à l’estivage pendant 100 jours d’une UGB consommant des fourrages grossiers.
+3
+En dérogation à l'article 12 du présent règlement, les exploitants d'alpages sis sur territoire vaudois mais dont le domicile
+se situe en dehors du canton peuvent également bénéficier de cette aide.
 
 SECTION II
 
@@ -836,20 +669,15 @@ Promotion, recherche et vulgarisation
 1
 Les organisations professionnelles agricoles peuvent bénéficier de subventions visant la gestion durable des estivages,
 pour :
-a.
-b.
-
-la promotion de l'économie alpestre, soit l’activité socio-économique qui consiste en l’exploitation agricole et
+a. la promotion de l'économie alpestre, soit l’activité socio-économique qui consiste en l’exploitation agricole et
 forestière des alpages ;
-la délégation de tâches de recherche et de vulgarisation agricole, spécifiques et adaptées à la région d'estivage.
-
+b. la délégation de tâches de recherche et de vulgarisation agricole, spécifiques et adaptées à la région d'estivage.
 Art. 50
 Convention
 1
 Une convention avec les organisations concernées règle l'accomplissement conjoint de la promotion, de la recherche et de
 la vulgarisation alpestres dans le canton.
 2
-
 Les dispositions du règlement d’application de la loi sur l’agriculture vaudoise Aen matière de vulgarisation sont
 réservées.
 
@@ -861,33 +689,27 @@ Art. 51
 Requête d'extension1
 1
 Les requêtes d'extension pour des contributions professionnelles perçues par les organisations comprennent :
-a.
-b.
-c.
-d.
-e.
-
-f.
-
-les statuts de l'organisation requérante et les données statistiques relatives à son activité, ainsi que la
-désignation nominative de ses organes ;
-les preuves que les critères relatifs à la représentativité de l'organisation sont remplis ;
-une description de l'utilisation de la contribution pour laquelle l’extension est demandée et de ses objectifs ;
-un argumentaire détaillé concernant la nécessité de l’extension et l’intérêt public de la mesure ;
-le procès-verbal du vote par correspondance démontrant que la contribution a été acceptée à la majorité des
-deux tiers des membres de l'organisation requérante et qui indique le résultat du vote concernant la demande
-d’extension ;
-la description détaillée de la mise en œuvre, du financement et du contrôle des actions financées en tout ou
-partie par la contribution décidée.
-
+a. les statuts de l'organisation requérante et les données statistiques relatives à son activité, ainsi que la désignation
+nominative de ses organes ;
+b. les preuves que les critères relatifs à la représentativité de l'organisation sont remplis ;
+c. une description de l'utilisation de la contribution pour laquelle l’extension est demandée et de ses objectifs ;
+d. un argumentaire détaillé concernant la nécessité de l’extension et l’intérêt public de la mesure ;
+e. le procès-verbal du vote par correspondance démontrant que la contribution a été acceptée à la majorité des deux
+tiers des membres de l'organisation requérante et qui indique le résultat du vote concernant la demande d’extension ;
+f. la description détaillée de la mise en œuvre, du financement et du contrôle des actions financées en tout ou partie par
+la contribution décidée.
 Art. 52
 Déclaration de force obligatoire
 1
 A l'échéance de la procédure d'opposition, le Conseil d’Etat statue sur la requête.
 2
-
 En cas d’acceptation, la contribution est déclarée obligatoire par la voie d’un arrêté qui fixe les conditions et les charges
 qui y sont liées.
+
+Mesure d'encouragement
+
+910.11.1
+
 Art. 53
 Notification des bordereaux
 1
@@ -898,7 +720,6 @@ Contrôle
 Le service est compétent pour procéder aux opérations de contrôle liées à la perception, à l'utilisation et à la gestion des
 contributions déclarées obligatoires.
 2
-
 L'organisation qui perçoit des contributions déclarées obligatoires est tenue de renseigner en tout temps le service quant à
 l'usage qui est fait de la contribution. Cette obligation s'étend à l'ensemble de la gestion de l'organisation jusqu'à 5 ans après
 la fin de l'obligation de contribuer.
@@ -907,23 +728,12 @@ Modalités de restitution
 1
 Le chef du département en charge de l'agriculture Aest compétent pour ordonner à l’organisation bénéficiaire la restitution
 de tout ou partie des contributions perçues indûment, soit en cas :
-a.
-b.
-c.
+a. d’obtention frauduleuse de la force obligatoire,
+b. d’utilisation des contributions non conforme aux conditions légales, ou
+c. d’impossibilité non fautive d’utilisation des contributions.
 2
-
-d’obtention frauduleuse de la force obligatoire,
-d’utilisation des contributions non conforme aux conditions légales, ou
-d’impossibilité non fautive d’utilisation des contributions.
-
 Cette décision est publiée dans la Feuille des avis officiels du Canton de Vaud.
-
-910.11.1
-
-R. promotion agricole
-
 3
-
 Il appartient à l’organisation bénéficiaire de rembourser les assujettis à la contribution, sous réserve de leurs obligatoires
 sociétaires.
 
@@ -935,31 +745,22 @@ Art. 56
 Abrogations
 1
 Le présent règlement abroge les actes législatifs suivants :
-a.
-b.
-c.
-d.
-e.
-f.
-g.
-
-le règlement du 22 janvier 1997 pour la promotion des produits agricoles vaudois (RPPAV) ;
-l'arrêté du 17 octobre 1990 relatif à l'encouragement de la production animale en montagne (APAM) ;
-le règlement du 13 janvier 1988 pour l'encouragement aux cultures accessoires, à la promotion des produits de
-la montagne et aux métiers domestiques (REPROM) ;
-le règlement du 20 mai 1977 d'exécution de la loi du 18 novembre 1957 instituant un office central de la culture
+a. le règlement du 22 janvier 1997 pour la promotion des produits agricoles vaudois (RPPAV) ;
+b. l'arrêté du 17 octobre 1990 relatif à l'encouragement de la production animale en montagne (APAM) ;
+c. le règlement du 13 janvier 1988 pour l'encouragement aux cultures accessoires, à la promotion des produits de la
+montagne et aux métiers domestiques (REPROM) ;
+d. le règlement du 20 mai 1977 d'exécution de la loi du 18 novembre 1957 instituant un office central de la culture
 maraîchère (RLOCCM) ;
-le règlement du 6 octobre 1978 de la Commission consultative arboricole (RCCA) ;
-le règlement du 25 mars 1966 sur l’Office arboricole professionnel (ROAP) ;
-l'arrêté du 14 septembre 1994 relatif au placement du bétail (APB).
-
+e. le règlement du 6 octobre 1978 de la Commission consultative arboricole (RCCA) ;
+f. le règlement du 25 mars 1966 sur l’Office arboricole professionnel (ROAP) ;
+g. l'arrêté du 14 septembre 1994 relatif au placement du bétail (APB).
 Art. 57
 Exécution et entrée en vigueur
 1
 Le Département de l'économie est chargé de l’exécution du présent règlement qui entre en vigueur le 1er janvier 2011.
 
 en vigueur
-Etat au 01.07.2013
+Etat au 01.01.2015
 
 Tableau des modifications ( RPEAgr )
 
@@ -974,6 +775,7 @@ du 15.12.2010
 (RA/FAO 24/28/31.12.2010) ev le 01.01.2011
 
 modif. en
+bloc le 05.06.2013
 
 (RA/FAO 14.06.2013)
 
@@ -982,9 +784,8 @@ ev le 01.07.2013
 (RA/FAO 24/28/31.12.2010)
 
 (RA/FAO 14.06.2013)
-
-bloc le 05.06.2013
 Actes liés
+
 Art.
 4
 
@@ -992,6 +793,8 @@ Alinéa(s)
 1
 
 9
+
+En vigueur le
 
 Etat
 Modification
@@ -1041,7 +844,54 @@ historique
 
 1e
 
+910.11.1-02
+
+modif. en
+bloc le 04.03.2015
+
+(RA/FAO 10.03.2015)
+
+ev le 01.01.2015
+
+(RA/FAO 10.03.2015)
+Actes liés
+
+Art.
+40
+
+Alinéa(s)
+5
+
+41
+
 En vigueur le
+
+Etat
+Modification
+
+historique
+
+1,3
+
+Modification
+
+historique
+
+48
+
+1
+
+Modification
+
+historique
+
+48
+
+3
+
+Introduction
+
+historique
 
 910.11.1
 
