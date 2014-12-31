@@ -3,61 +3,65 @@ jurisdiction: "TG"
 number: "177.250"
 title: "Verordnung des Grossen Rates über die Besoldung der Lehrpersonen"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/177.250/versions/649/show_as_json"
+version: "2015-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/177.250/versions/2448/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18090"
 format: "lexwork"
 ---
 
 177.250
 
-Verordnung des Grossen Rates über die Besoldung der Lehrkräfte
+Verordnung des Grossen Rates über die Besoldung der Lehrpersonen \*
 
-vom 18.11.1998 (Stand 01.01.2006)
+(LBV)
+
+vom 18.11.1998 (Stand 01.01.2015)
 
 ###### § 1 Geltungsbereich
 
-<sup>1</sup> Diese Verordnung regelt die Besoldung der Lehrkräfte an den Kindergärten, Volks-, Berufs- und Mittelschulen. Sie gilt als Richtlinie für die vom Kanton subventionierten Sonderschulen.
+<sup>1</sup> Diese Verordnung regelt die Besoldung der Lehrpersonen an den Volks-, Berufs- und Mittelschulen. Sie gilt als Richtlinie für die vom Kanton subventionierten Sonderschulen. \*
 
 ###### § 2 Besoldungsrahmen
 
-<sup>1</sup> Der Besoldungsrahmen besteht aus acht Lohnbändern mit folgenden Eckwerten:
+<sup>1</sup> Der Besoldungsrahmen besteht aus Lohnbändern mit folgenden Eckwerten: \*
 
 | Lohnband | Minimum[^1] | Maximum[^2] |
 |---|---|---|
-| 1 | 55 757 | 85 228 |
-| 2 | 62 660 | 95 394 |
-| 3 | 66 677 | 101 504 |
-| 4 | 74 204 | 108 147 |
-| 5 | 79 157 | 115 362 |
-| 6 | 81 588 | 123 201 |
-| 7 | 90 844 | 131 703 |
-| 8 | 97 201 | 140 907 |
+| 1 | Fr. 68'482 (100 %) \* | Fr. 103'408 (151 %) \* |
+| 2 | Fr. 72'356 (100 %) \* | Fr. 109'258 (151 %) \* |
+| 3 | Fr. 79'003 (100 %) \* | Fr. 119'295 (151 %) \* |
+| 4 | Fr. 82'449 (100 %) \* | Fr. 124'497 (151 %) \* |
+| 5 | Fr. 87'952 (100 %) \* | Fr. 132'807 (151 %) \* |
+| 6 | Fr. 93'440 (100 %) \* | Fr. 141'095 (151 %) \* |
+| 7 | Fr. 103'548 (100 %) \* | Fr. 152'215 (147 %) \* |
+| 8 | Fr. 110'793 (100 %) \* | Fr. 162'866 (147 %) \* |
 
-<sup>2</sup> Der Regierungsrat regelt den Lohnanstieg innerhalb der Eckwerte.
+<sup>2</sup> Ein Lohnband wird in 29 Lohnpositionen unterteilt. Innerhalb eines Lohnbandes steigt die Besoldung jährlich linear mit einem Knickpunkt an. Dieser liegt in den Lohnbändern 1 bis 6 auf der Lohnposition 13 und bei den Lohnbändern 7 und 8 auf der Lohnposition 12, jeweils bei 130 % des Minimallohnes. \*
+
+<sup>3</sup> Der lineare Anstieg gemäss Abs. 2 entspricht der individuellen Besoldungsanpassung von einem Prozent des Staatspersonals. Soweit der Grosse Rat für das Staatspersonal eine individuelle Besoldungsanpassung von mehr als einem Prozent beschliesst, wird die Gesamtlohnsumme der Lehrpersonen analog zur generellen Besoldungsanpassung um den über einem Prozent liegenden Wert erhöht. \*
 
 ###### § 3 Einreihung
 
-<sup>1</sup> Die Lehrkräfte werden wie folgt eingereiht: \*
+<sup>1</sup> Die Lehrpersonen werden wie folgt eingereiht: \*
 
-| Lehrkräfte | Lohnband |
+| Lehrpersonen | Lohnband |
 |---|---|
-| Lehrkräfte für Kindergärten | 1 |
-| Lehrkräfte für Textilarbeit/Werken sowie Hauswirtschaft | 2–4 |
-| Primarlehrkräfte | 3 |
-| Sonderklassen- und Sonderschullehrkräfte | 4–6 |
-| Sekundarlehrkräfte | 6 |
-| Berufsschullehrkräfte | 4–8 |
-| Mittelschullehrkräfte | 4–8 |
-| Lehrkräfte für schulische Heilpädagogik | 3–6 |
+| Lehrpersonen für Kindergärten \* | 2 \* |
+| Lehrpersonen für Textilarbeit/Werken sowie Hauswirtschaft \* | 2–4 |
+| Primarlehrpersonen \* | 3 |
+| Sonderklassen- und Sonderschullehrpersonen \* | 4–6 |
+| Sekundarlehrpersonen \* | 6 |
+| Berufsschullehrpersonen \* | 4–8 |
+| Mittelschullehrpersonen \* | 4–8 |
+| Lehrpersonen für schulische Heilpädagogik \* | 4–6 \* |
 
 <sup>2</sup> Der Regierungsrat regelt die Einreihung von weiteren Lehrberufen.
 
-<sup>3</sup> Lehrkräfte, die nicht über einen für die Einreihung des Unterrichtes an einer bestimmten Schulstufe oder einem bestimmten Schultypus erforderlichen Ausbildungsausweis verfügen, sind tiefer zu besolden.
+<sup>3</sup> Lehrpersonen, die nicht über einen für die Einreihung des Unterrichtes an einer bestimmten Schulstufe oder einem bestimmten Schultypus erforderlichen Ausbildungsausweis verfügen, sind tiefer zu besolden. \*
 
 ###### § 4 Qualifikation
 
-<sup>1</sup> Die Besoldung basiert auf dem Besoldungsrahmen und einer qualifizierten Beurteilung der Lehrkräfte.
+<sup>1</sup> Die Besoldung basiert auf dem Besoldungsrahmen und einer qualifizierten Beurteilung der Lehrpersonen. \*
 
 <sup>2</sup> Der Regierungsrat regelt die Art dieser Beurteilung sowie den Zeitpunkt der Einführung des Qualifikationssystems.
 
@@ -65,11 +69,11 @@ vom 18.11.1998 (Stand 01.01.2006)
 
 ###### § 5 Zulagen für besondere Aufgaben
 
-<sup>1</sup> Der Regierungsrat kann für Lehrkräfte mit besonderen Aufgaben oder Funktionen Zulagen beschliessen.
+<sup>1</sup> Der Regierungsrat kann für Lehrpersonen mit besonderen Aufgaben oder Funktionen Zulagen beschliessen. \*
 
 ###### § 6 Verbot von Ortszulagen
 
-<sup>1</sup> Die Gemeinden dürfen den Lehrkräften für die Erfüllung ihres Grundauftrages keine geldwerten Leistungen zukommen lassen, die in dieser Verordnung nicht vorgesehen sind.
+<sup>1</sup> Die Gemeinden dürfen den Lehrpersonen für die Erfüllung ihres Grundauftrages keine geldwerten Leistungen zukommen lassen, die in dieser Verordnung nicht vorgesehen sind. \*
 
 ###### § 7 Zusatzlektionen
 
@@ -81,7 +85,7 @@ vom 18.11.1998 (Stand 01.01.2006)
 
 <sup>1</sup> Das Dienstaltersgeschenk entspricht jenem für das Staatspersonal, soweit es sich um finanzielle Abgeltungen handelt. Es ist in bar auszurichten.
 
-<sup>2</sup> Massgebend ist die Zahl der ohne Unterbruch im thurgauischen Schuldienst verbrachten Dienstjahre. Das Dienstaltersgeschenk ist vom Kanton oder derjenigen Schulgemeinde zu entrichten, in welcher die Lehrkraft zum Zeitpunkt der Fälligkeit tätig ist.
+<sup>2</sup> Massgebend ist die Zahl der ohne Unterbruch im thurgauischen Schuldienst verbrachten Dienstjahre. Das Dienstaltersgeschenk ist vom Kanton oder derjenigen Schulgemeinde zu entrichten, in welcher die Lehrperson zum Zeitpunkt der Fälligkeit tätig ist. \*
 
 ###### § 9 Lehraufträge, Vikariate
 
@@ -95,13 +99,11 @@ vom 18.11.1998 (Stand 01.01.2006)
 
 ###### § 11 \* Verweis auf die Besoldungsverordnung, Anhörung
 
-<sup>1</sup> Die Bestimmungen der Verordnung des Grossen Rates über die Besoldung des Staatspersonals[^3] betreffend die Besoldung unter besonderen Umständen, die Sozialzulagen[^4] und die generelle Besoldungsanpassung gelten auch für die gemäss dieser Verordnung besoldeten Lehrkräfte.
+<sup>1</sup> Die Bestimmungen der Verordnung des Grossen Rates über die Besoldung des Staatspersonals[^3] betreffend die Besoldung unter besonderen Umständen, die Sozialzulagen[^4] und die generelle Besoldungsanpassung gelten auch für die gemäss dieser Verordnung besoldeten Lehrpersonen. \*
 
 <sup>2</sup> Bei Besoldungsänderungen ist der Verband der Thurgauer Schulgemeinden anzuhören.
 
-###### § 12 \* Übergangsbestimmung
-
-<sup>1</sup> Im Zusammenhang mit dem Wechsel vom Teuerungsausgleich zur generellen Besoldungsanpassung werden die Grundbesoldung per 1. Januar 2004 zur anteiligen Ausgleichung des Rückstandes beim Teuerungsausgleich um 0.5 % und die Maxima der Lohnbänder um 1 % erhöht.
+###### § 12 \* …
 
 ###### § 13 Inkrafttreten
 
@@ -114,12 +116,51 @@ ABl. 51/1999
 | Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
 |---|---|---|---|---|
 | Erlass | 18.11.1998 | 01.01.2000 | Erstfassung | ABl. 51/1999 |
+| Erlasstitel | 12.03.2014 | 01.01.2015 | geändert | 12/2014 |
+| § 1 Abs. 1 | 12.03.2014 | 01.01.2015 | geändert | 12/2014 |
+| § 2 Abs. 1 | 12.03.2014 | 01.01.2015 | geändert | 12/2014 |
+| § 2 Abs. 1, Tabelle, "1" / "Minimum" | 12.03.2014 | 01.01.2015 | geändert | 12/2014 |
+| § 2 Abs. 1, Tabelle, "1" / "Maximum" | 12.03.2014 | 01.01.2015 | geändert | 12/2014 |
+| § 2 Abs. 1, Tabelle, "2" / "Minimum" | 12.03.2014 | 01.01.2015 | geändert | 12/2014 |
+| § 2 Abs. 1, Tabelle, "2" / "Maximum" | 12.03.2014 | 01.01.2015 | geändert | 12/2014 |
+| § 2 Abs. 1, Tabelle, "3" / "Minimum" | 12.03.2014 | 01.01.2015 | geändert | 12/2014 |
+| § 2 Abs. 1, Tabelle, "3" / "Maximum" | 12.03.2014 | 01.01.2015 | geändert | 12/2014 |
+| § 2 Abs. 1, Tabelle, "4" / "Minimum" | 12.03.2014 | 01.01.2015 | geändert | 12/2014 |
+| § 2 Abs. 1, Tabelle, "4" / "Maximum" | 12.03.2014 | 01.01.2015 | geändert | 12/2014 |
+| § 2 Abs. 1, Tabelle, "5" / "Minimum" | 12.03.2014 | 01.01.2015 | geändert | 12/2014 |
+| § 2 Abs. 1, Tabelle, "5" / "Maximum" | 12.03.2014 | 01.01.2015 | geändert | 12/2014 |
+| § 2 Abs. 1, Tabelle, "6" / "Minimum" | 12.03.2014 | 01.01.2015 | geändert | 12/2014 |
+| § 2 Abs. 1, Tabelle, "6" / "Maximum" | 12.03.2014 | 01.01.2015 | geändert | 12/2014 |
+| § 2 Abs. 1, Tabelle, "7" / "Minimum" | 12.03.2014 | 01.01.2015 | geändert | 12/2014 |
+| § 2 Abs. 1, Tabelle, "7" / "Maximum" | 12.03.2014 | 01.01.2015 | geändert | 12/2014 |
+| § 2 Abs. 1, Tabelle, "8" / "Minimum" | 12.03.2014 | 01.01.2015 | geändert | 12/2014 |
+| § 2 Abs. 1, Tabelle, "8" / "Maximum" | 12.03.2014 | 01.01.2015 | geändert | 12/2014 |
+| § 2 Abs. 2 | 12.03.2014 | 01.01.2015 | geändert | 12/2014 |
+| § 2 Abs. 3 | 12.03.2014 | 01.01.2015 | eingefügt | 12/2014 |
 | § 3 Abs. 1 | 23.02.2005 | 01.01.2006 | geändert | 9/2005 |
+| § 3 Abs. 1 | 12.03.2014 | 01.01.2015 | geändert | 12/2014 |
+| § 3 Abs. 1, Tabelle, "Lehrpersonen für Kindergärten" | 12.03.2014 | 01.01.2015 | umbenannt | 12/2014 |
+| § 3 Abs. 1, Tabelle, "Lehrpersonen für Kindergärten" / "Lohnband" | 12.03.2014 | 01.01.2015 | geändert | 12/2014 |
+| § 3 Abs. 1, Tabelle, "Lehrpersonen für Textilarbeit/Werken sowie Hauswirtschaft" | 12.03.2014 | 01.01.2015 | umbenannt | 12/2014 |
+| § 3 Abs. 1, Tabelle, "Primarlehrpersonen" | 12.03.2014 | 01.01.2015 | umbenannt | 12/2014 |
+| § 3 Abs. 1, Tabelle, "Sonderklassen- und Sonderschullehrpersonen" | 12.03.2014 | 01.01.2015 | umbenannt | 12/2014 |
+| § 3 Abs. 1, Tabelle, "Sekundarlehrpersonen" | 12.03.2014 | 01.01.2015 | umbenannt | 12/2014 |
+| § 3 Abs. 1, Tabelle, "Berufsschullehrpersonen" | 12.03.2014 | 01.01.2015 | umbenannt | 12/2014 |
+| § 3 Abs. 1, Tabelle, "Mittelschullehrpersonen" | 12.03.2014 | 01.01.2015 | umbenannt | 12/2014 |
+| § 3 Abs. 1, Tabelle, "Lehrpersonen für schulische Heilpädagogik" | 12.03.2014 | 01.01.2015 | umbenannt | 12/2014 |
+| § 3 Abs. 1, Tabelle, "Lehrpersonen für schulische Heilpädagogik" / "Lohnband" | 12.03.2014 | 01.01.2015 | geändert | 12/2014 |
+| § 3 Abs. 3 | 12.03.2014 | 01.01.2015 | geändert | 12/2014 |
+| § 4 Abs. 1 | 12.03.2014 | 01.01.2015 | geändert | 12/2014 |
+| § 5 Abs. 1 | 12.03.2014 | 01.01.2015 | geändert | 12/2014 |
+| § 6 Abs. 1 | 12.03.2014 | 01.01.2015 | geändert | 12/2014 |
+| § 8 Abs. 2 | 12.03.2014 | 01.01.2015 | geändert | 12/2014 |
 | § 11 | 22.10.2003 | 01.01.2004 | geändert | 43/2003 |
+| § 11 Abs. 1 | 12.03.2014 | 01.01.2015 | geändert | 12/2014 |
 | § 12 | 22.10.2003 | 01.01.2004 | geändert | 43/2003 |
+| § 12 | 12.03.2014 | 01.01.2015 | aufgehoben | 12/2014 |
 
-[^1]: Diese Beträge basieren auf dem Indexstand von 101,8 Punkten (Basis 1993) und sind, teilbar durch 13, auf ganze Franken gerundet.
-[^2]: Diese Beträge basieren auf dem Indexstand von 101,8 Punkten (Basis 1993) und sind, teilbar durch 13, auf ganze Franken gerundet.
-[^3]: 177.22
-[^4]: Jetzt Familienzulagen; SR 836.2.
+[^1]: Diese Beträge basieren auf dem Stand 1. Januar 2013.
+[^2]: Diese Beträge basieren auf dem Stand 1. Januar 2013.
+[^3]: RB 177.22
+[^4]: Heute: Familienzulagen, vgl. Bundesgesetz über die Familienzulagen und Finanzhilfen an Familienorganisationen (FamZG; SR 836.2)
 [^5]: In Kraft gesetzt auf den 1. Januar 2000.
