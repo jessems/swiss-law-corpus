@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/763"
 title: "Ordonnance du 31 octobre 2012 sur l'élevage (OE)"
 short: "OE"
 lang: "fr"
-version: "2014-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/763/20140701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-763-20140701-fr-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/763/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-763-20150101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’élevage
 916.310
 
 (OE)
-du 31 octobre 2012 (Etat le 1er juillet 2014)
+du 31 octobre 2012 (Etat le 1er janvier 2015)
 
 Le Conseil fédéral suisse,
 vu les art. 144, al. 2, 146, 147a, al. 2 et 177 de la loi du 29 avril 1998
@@ -74,6 +74,11 @@ b.
 épreuve de performance: procédé permettant d’établir la performance et la
 santé d’un animal, y compris la qualité de ses produits;
 
+c.
+
+estimation de la valeur d’élevage: procédé statistique reconnu scientifiquement selon les règles zootechniques en vigueur permettant d’estimer la valeur
+génétique d’un animal par rapport aux animaux de la même population;
+
 RO 2012 6407
 1
 RS 910.1
@@ -86,11 +91,6 @@ Nouvelle teneur selon le ch. I de l’O du 21 mai 2014, en vigueur depuis le 1er
 916.310
 
 Production agricole
-
-c.
-
-estimation de la valeur d’élevage: procédé statistique reconnu scientifiquement selon les règles zootechniques en vigueur permettant d’estimer la valeur
-génétique d’un animal par rapport aux animaux de la même population;
 
 d.
 
@@ -852,7 +852,7 @@ e.
 
 450 francs
 
-par épreuve en station ;
+par épreuve en station;
 
 f.
 
@@ -1418,6 +1418,7 @@ g.
 
 contrôle du certificat d’origine, s’il est disponible;
 
+gbis.16 signalement graphique et verbal;
 h.
 
 méthode d’identification de remplacement;
@@ -1469,6 +1470,11 @@ d’embryons et de l’acheteur.
 la plus petite), le certificat le mentionnera clairement. Tous les embryons d’un même
 récipient doivent provenir de la même mère.
 
+16
+
+Introduite par le ch. 1 de l’annexe à l’O du 20 juin 2014, en vigueur depuis le
+1er janv. 2015 (RO 2014 2243).
+
 17
 
 916.310
@@ -1482,18 +1488,18 @@ Art. 31
 
 Exceptions au permis général d’importation
 
-Les animaux considérés comme effets de déménagement, dot ou patrimoine héréditaire en vertu des art. 14 à 16 de l’ordonnance du 1er novembre 2006 sur les douanes16 peuvent être importés sans permis général d’importation.
+Les animaux considérés comme effets de déménagement, dot ou patrimoine héréditaire en vertu des art. 14 à 16 de l’ordonnance du 1er novembre 2006 sur les douanes17 peuvent être importés sans permis général d’importation.
 Art. 32
 
 Attribution des parts de contingent
 
 1 Les parts de contingent pour les porcins, ovins et chèvres sont attribuées d’après
 
-l’ordre d’arrivée des demandes à l’OFAG.17
+l’ordre d’arrivée des demandes à l’OFAG.18
 2 Le contingent tarifaire pour les bovins est attribué par adjudication. 70 % des parts
 
 de contingent sont attribués par adjudication avant le début de la période contingentaire et 30 % au cours du premier semestre de ladite période.
-Art. 3318
+Art. 3319
 
 Importation de semence de taureaux
 
@@ -1505,9 +1511,9 @@ de contingent pour les porcins, ovins et chèvres
 
 1 Les parts de contingent sont uniquement attribuées pour:
 
-16
 17
 18
+19
 
 18
 
@@ -1583,7 +1589,7 @@ dans le cadre du contingent.
 5 Les animaux reproducteurs et les animaux de rente ne peuvent être importés dans
 
 le cadre du contingent que si la personne assujettie à l’obligation de déclarer au sens
-de l’art. 26 de la loi du 18 mars 2005 sur les douanes19 présente au bureau de douane, lors de la procédure douanière, une attestation de l’OFAG au sens de l’al. 4.
+de l’art. 26 de la loi du 18 mars 2005 sur les douanes20 présente au bureau de douane, lors de la procédure douanière, une attestation de l’OFAG au sens de l’al. 4.
 6 Le bureau de douane contrôle l’attestation.
 
 Section 9
@@ -1597,7 +1603,7 @@ Exécution
 L’OFAG exécute la présente ordonnance, dans la mesure où d’autres autorités n’en
 sont pas chargées.
 
-19
+20
 
 RS 631.0
 
@@ -1621,7 +1627,7 @@ Art. 38
 
 Abrogation et modification du droit en vigueur
 
-1 L’ordonnance du 14 novembre 2007 sur l’élevage20 est abrogée.
+1 L’ordonnance du 14 novembre 2007 sur l’élevage21 est abrogée.
 2 La modification du droit en vigueur est réglée à l’annexe 2.
 
 Art. 39
@@ -1647,7 +1653,7 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2013.
 
-20
+21
 
 20
 
@@ -1658,7 +1664,7 @@ La présente ordonnance entre en vigueur le 1er janvier 2013.
 
 Elevage. O
 
-Annexe 121
+Annexe 122
 (art. 4)
 
 Délais pour le dépôt des demandes d’octroi
@@ -1736,7 +1742,7 @@ sur le terrain
 
 2. Elevage d’équidés
 
-21
+22
 
 Mise à jour selon le ch. II de l’O du 21 mai 2014, en vigueur depuis le 1er juil. 2014
 (RO 2014 1687).
@@ -1934,9 +1940,9 @@ Annexe 2
 (art. 38)
 
 Modification du droit en vigueur
-…22
+…23
 
-22
+23
 
 24
 

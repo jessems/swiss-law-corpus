@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/763"
 title: "Ordinanza del 31 ottobre 2012 sull'allevamento di animali (OAlle)"
 short: "OAlle"
 lang: "it"
-version: "2014-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/763/20140701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-763-20140701-it-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/763/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-763-20150101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’allevamento di animali
 916.310
 
 (OAlle)
-del 31 ottobre 2012 (Stato 1° luglio 2014)
+del 31 ottobre 2012 (Stato 1° gennaio 2015)
 
 Il Consiglio federale svizzero,
 visti gli articoli 144 capoverso 2, 146, 147a capoverso 2 e 177 della legge
@@ -71,6 +71,11 @@ b.
 esame funzionale: procedura per determinare la prestazione e lo stato di
 salute di un animale, inclusa la qualità dei suoi prodotti;
 
+c.
+
+stima dei valori genetici: procedura statistica riconosciuta scientificamente
+secondo i vigenti principi zootecnici per stimare i valori genetici di un animale in rapporto agli animali della stessa popolazione;
+
 RU 2012 6407
 1
 RS 910.1
@@ -83,11 +88,6 @@ Nuovo testo giusta il n. I dell’O del 21 mag. 2014, in vigore dal 1° lug. 201
 916.310
 
 Produzione agricola
-
-c.
-
-stima dei valori genetici: procedura statistica riconosciuta scientificamente
-secondo i vigenti principi zootecnici per stimare i valori genetici di un animale in rapporto agli animali della stessa popolazione;
 
 d.
 
@@ -1386,6 +1386,7 @@ g.
 
 verifica dell’attestato d’origine, se disponibile;
 
+gbis.16 segnalazione grafica e verbale;
 h.
 
 metodo alternativo d’identificazione;
@@ -1438,6 +1439,11 @@ certificato deve risultare chiaramente se in uno stesso contenitore (unità
 minima di stoccaggio) si trovano più embrioni. Tutti gli embrioni di uno stesso
 contenitore devono provenire dalla stessa madre.
 
+16
+
+Introdotta dal n. 1 dell’all. all’O del 20 giu. 2014, in vigore dal 1° gen. 2015
+(RU 2014 2243).
+
 17
 
 916.310
@@ -1452,7 +1458,7 @@ Art. 31
 Eccezioni al permesso generale d’importazione
 
 Per l’importazione di animali considerati masserizie in trasloco, corredi nuziali o
-oggetto ereditario secondo gli articoli 14–16 dell’ordinanza del 1° novembre 200616
+oggetto ereditario secondo gli articoli 14–16 dell’ordinanza del 1° novembre 200617
 sulle dogane non è necessario un permesso generale d’importazione.
 Art. 32
 
@@ -1460,11 +1466,11 @@ Attribuzione di quote del contingente doganale
 
 1 Le quote del contingente doganale di animali delle specie suina, ovina e caprina
 
-sono attribuite in base all’ordine d’arrivo delle domande presso l’UFAG.17
+sono attribuite in base all’ordine d’arrivo delle domande presso l’UFAG.18
 2 Il contingente doganale per animali della specie bovina è messo all’asta. Il 70 per
 
 cento del contingente doganale è messo all’asta prima del periodo di contingentamento, il rimanente 30 per cento durante il primo semestre di tale periodo.
-Art. 3318
+Art. 3319
 
 Importazione di sperma di toro
 
@@ -1477,9 +1483,9 @@ ovina e caprina
 
 1 Sono attribuite quote del contingente doganale soltanto per:
 
-16
 17
 18
+19
 
 18
 
@@ -1561,7 +1567,7 @@ l’importazione di animali della specie bovina nel quadro del contingente dogan
 5 Gli animali da allevamento e gli animali da reddito possono essere importati nel
 
 quadro del contingente doganale soltanto se la persona soggetta all’obbligo di
-dichiarazione secondo l’articolo 26 della legge del 18 marzo 200519 sulle dogane
+dichiarazione secondo l’articolo 26 della legge del 18 marzo 200520 sulle dogane
 esibisce all’ufficio doganale un certificato dell’UFAG nell’ambito della procedura
 d’imposizione doganale.
 6 L’ufficio doganale controlla il certificato.
@@ -1573,7 +1579,7 @@ Esecuzione
 
 L’UFAG è incaricato dell’esecuzione, sempre che non ne siano investite altre autorità.
 
-19
+20
 
 RS 631.0
 
@@ -1597,7 +1603,7 @@ Art. 38
 
 Abrogazione e modifica del diritto vigente
 
-1 L’ordinanza del 14 novembre 200720 sull’allevamento di animali è abrogata.
+1 L’ordinanza del 14 novembre 200721 sull’allevamento di animali è abrogata.
 2 La modifica del diritto vigente è disciplinata nell’allegato 2.
 
 Art. 39
@@ -1621,7 +1627,7 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2013.
 
-20
+21
 
 20
 
@@ -1631,7 +1637,7 @@ La presente ordinanza entra in vigore il 1° gennaio 2013.
 
 Allevamento di animali. O
 
-Allegato 121
+Allegato 122
 (art. 4)
 
 Termini per la presentazione delle domande per i contributi e
@@ -1710,7 +1716,7 @@ nell’azienda
 
 2. Allevamento di equini
 
-21
+22
 
 Aggiornato dal n. II dell’O del 21 mag. 2014, in vigore dal 1° lug. 2014 (RU 2014 1687).
 
@@ -1919,9 +1925,9 @@ Allegato 2
 (art. 38)
 
 Modifica del diritto vigente
-…22
+…23
 
-22
+23
 
 24
 
