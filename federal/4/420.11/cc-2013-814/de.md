@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/814"
 title: "Verordnung vom 29. November 2013 zum Bundesgesetz über die Förderung der Forschung und der Innovation (Forschungs- und Innovationsförderungsverordnung, V-FIFG)"
 short: "V-FIFG"
 lang: "de"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/814/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-814-20140101-de-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/814/20150101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-814-20150101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 zum Bundesgesetz über die Förderung der Forschung
 und der Innovation
 (Forschungs- und Innovationsförderungsverordnung, V-FIFG)
-vom 29. November 2013 (Stand am 1. Januar 2014)
+vom 29. November 2013 (Stand am 1. Januar 2015)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 10 Absatz 4 zweiter Satz, 15 Absatz 6, 16 Absatz 6 zweiter
@@ -505,9 +505,9 @@ Art. 21
 Bemessung der Beiträge für Forschungsinfrastrukturen
 und Forschungsinstitutionen
 
-1 Die Beitragssätze nach Artikel 15 Absatz 5 FIFG sowie die im Einzelfall massgeb-
+1 Die Beitragssätze nach Artikel 15 Absatz 5 FIFG sowie die im Einzelfall massge-
 
-lichen Beitragssätze gelten als Durchschnittswerte für die jeweilige BFI-Periode.
+blichen Beitragssätze gelten als Durchschnittswerte für die jeweilige BFI-Periode.
 2 Die Kostenbeteiligung der Kantone, der anderen öffentlichen Gemeinwesen, der
 
 Hochschulen und der Privaten kann in Form von Geld- oder Sachleistungen erfolgen.
@@ -521,9 +521,9 @@ Art. 22
 
 Bemessung der Beiträge für Technologiekompetenzzentren
 
-1 Die Beitragssätze nach Artikel 15 Absatz 5 FIFG sowie die im Einzelfall massgeb-
+1 Die Beitragssätze nach Artikel 15 Absatz 5 FIFG sowie die im Einzelfall massge-
 
-lichen Beitragssätze gelten als Durchschnittswerte für die jeweilige BFI-Periode.
+blichen Beitragssätze gelten als Durchschnittswerte für die jeweilige BFI-Periode.
 2 Die Kostenbeteiligung der Kantone, der anderen öffentlichen Gemeinwesen, der
 
 Hochschulen und der Privaten und die Beiträge der Wirtschaft aus Forschungs- und
@@ -1063,7 +1063,7 @@ teilzunehmen;
 
 b.
 
-sich in Vorhaben zu integrieren, die für die zukünftige schweizerische Forschungs- und Innovationspolitik, für den Wissenschaftsstandort Schweiz
+sich in Vorhaben zu integrieren, die für die zukünftige schweizerische Forschungs- und Innovationspolitik, für den Wissenschaftsstandort Schweiz o-
 
 SR 172.010
 Bst. f nach Inkrafttreten der Änderung vom 27. September 2013 des FIFG,
@@ -1075,8 +1075,7 @@ Forschungs- und Innovationsförderungsverordnung
 
 420.11
 
-oder für die Präsenz der Schweizer Wissenschaft im Ausland von grosser
-Bedeutung sind;
+der für die Präsenz der Schweizer Wissenschaft im Ausland von grosser Bedeutung sind;
 c.
 
 die Infrastruktur internationaler wissenschaftlicher Organisationen zu nutzen.
@@ -1224,10 +1223,9 @@ nationaler Sicht.
 
 SBFI kann für jedes Schwerpunktland oder jede Schwerpunktregion eine
 Schweizer Hochschulforschungsstätte als Leading House bestimmen, das mit der
-Koordination und der Umsetzung des Zusammenarbeitsprogramms beauftragt werden kann. Dazu konsultiert das SBFI vorgängig die Rektorenkonferenz der Schweizer Universitäten (CRUS) und die Rektorenkonferenz der Fachhochschulen der
-Schweiz (KFH).7 Ist für ein Schwerpunktland oder eine Schwerpunktregion kein
-Leading House eingesetzt, so trifft das SBFI die erforderlichen Massnahmen und
-Entscheide.
+Koordination und der Umsetzung des Zusammenarbeitsprogramms beauftragt werden kann. Dazu konsultiert das SBFI vorgängig die Rektorenkonferenz der schweizerischen Hochschulen.7 Ist für ein Schwerpunktland oder eine Schwerpunktregion
+kein Leading House eingesetzt, so trifft das SBFI die erforderlichen Massnahmen
+und Entscheide.
 3 Der SNF ist im Auftrag des SBFI für die Ausschreibung der gemeinsamen For-
 
 schungsprojekte im Rahmen der bilateralen wissenschaftlichen Zusammenarbeit
@@ -1260,7 +1258,7 @@ in der Leistungsvereinbarung mit dem SNF festgelegt.
 
 7
 
-Siehe Art. 63 Abs. 2 hiernach.
+In Kraft seit 1. Jan. 2015
 
 19
 
@@ -1329,17 +1327,19 @@ die entsprechenden Entwicklungsprioritäten im ETH-Bereich und an den übrigen H
 2 Es konsultiert dabei die Förderorgane, betroffene Bundesstellen sowie bei Bedarf
 
 den SWIR, und stellt die notwendige wissenschaftliche Expertise sicher.
-3 …8
-8
 
 20
-
-Noch nicht in Kraft. Siehe Art. 64 Abs. 2 hiernach.
 
 Forschungs- und Innovationsförderungsverordnung
 
 420.11
 
+3 Es stellt im Weiteren sicher, dass in Fällen, wo sich ein direkter Zusammenhang
+
+mit den besonders kostenintensiven Bereichen nach dem Hochschulförderungs- und
+-koordinationsgesetz vom 30. September 20118 (HFKG) ergibt, eine sachliche
+Abstimmung zwischen forschungs- und innovationspolitischer Planung nach FIFG
+und hochschulpolitischer Koordination nach HFKG erfolgt.9
 4 Der
 
 Bundesrat nimmt vom Bericht Kenntnis und beschliesst die notwendigen
@@ -1393,6 +1393,19 @@ Mehrjahresprogramme
 1 Mit ihren Mehrjahresprogrammen geben die Forschungsorgane Auskunft über die
 
 beabsichtigten Tätigkeiten in der nächsten BFI-Periode, vor allem darüber:
+
+8
+9
+
+SR 414.20
+In Kraft seit 1. Jan. 2015
+
+21
+
+420.11
+
+Förderung der Forschung und Innovation
+
 a.
 
 welche Schwerpunkte und Prioritäten sie setzen wollen und inwieweit diese
@@ -1409,11 +1422,6 @@ wie sie ihre Tätigkeiten intern und mit den andern Forschungsorganen koordinier
 d.
 
 welche personellen und finanziellen Auswirkungen zu erwarten sind.
-21
-
-420.11
-
-Förderung der Forschung und Innovation
 
 2 Das SBFI setzt den Förderorganen eine Frist, in der sie ihre Mehrjahresprogramme
 
@@ -1453,44 +1461,40 @@ Umwelt berücksichtigt haben.
 Art. 61
 1 Der Schweizerische Wissenschafts- und Innovationsrat (SWIR) ist eine ständige
 
-Verwaltungskommission nach Artikel 8a Absatz 2 der Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 19989. Er ist administrativ dem
-WBF zugeordnet.
-2 Er führt eine eigene Geschäftsstelle.
-3 Die Mittel für den Betrieb des SWIR werden im Voranschlag des SBFI eingestellt.
-
-9
-
-22
-
-SR 172.010.1
+Verwaltungskommission nach Artikel 8a Absatz 2 der Regierungs- und Verwal22
 
 Forschungs- und Innovationsförderungsverordnung
 
 420.11
+
+tungsorganisationsverordnung vom 25. November 199810. Er ist administrativ dem
+WBF zugeordnet.
+2 Er führt eine eigene Geschäftsstelle.
+3 Die Mittel für den Betrieb des SWIR werden im Voranschlag des SBFI eingestellt.
 
 9. Kapitel: Schlussbestimmungen
 Art. 62
 
 Aufhebung und Änderung anderer Erlasse
 
-1 Die Forschungs- und Innovationsförderungsverordnung vom 10. Juni 198510 wird
+1 Die Forschungs- und Innovationsförderungsverordnung vom 10. Juni 198511 wird
 
 aufgehoben.
 2 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-…11
+…12
 Art. 63
 
 Übergangsbestimmungen
 
 1 Für die Gewährung der Overheadbeiträge der KTI sowie für die Einzelheiten der
 
-Beitragsbemessung gilt bis zum Inkrafttreten der Bestimmungen über die Finanzierung und die Bundesbeiträge nach dem 7. und dem 8. Kapitel des HFKG12, längstens jedoch bis zum 31. Dezember 2016, Artikel 10s Absätze 6 und 7 mit Anhang
-sowie die dazugehörige Übergangsbestimmung vom 24. November 2010 der Forschungs- und Innovationsförderungsverordnung vom 10. Juni 198513.
+Beitragsbemessung gilt bis zum Inkrafttreten der Bestimmungen über die Finanzierung und die Bundesbeiträge nach dem 7. und dem 8. Kapitel des HFKG13, längstens jedoch bis zum 31. Dezember 2016, Artikel 10s Absätze 6 und 7 mit Anhang
+sowie die dazugehörige Übergangsbestimmung vom 24. November 2010 der Forschungs- und Innovationsförderungsverordnung vom 10. Juni 198514.
 2 Bis zum Inkrafttreten der Kapitel 1–5 des HFKG hat Artikel 52 Absatz 2, zweiter
 
 Satz folgenden Wortlaut:
-… 14
+…15
 Art. 64
 
 Inkrafttreten
@@ -1498,7 +1502,7 @@ Inkrafttreten
 1 Diese Verordnung tritt, unter Vorbehalt der Absätze 2 und 3, am 1. Januar 2014 in
 
 Kraft.
-2 Artikel 55 Absatz 3 tritt gleichzeitig mit den Kapiteln 1–5 des HFKG15 in Kraft.
+2 Artikel 55 Absatz 3 tritt gleichzeitig mit den Kapiteln 1–5 des HFKG16 in Kraft.
 3 Die Artikel 37 und 38 treten gleichzeitig mit den Bestimmungen über die Finanzie-
 
 rung und die Bundesbeiträge nach dem 7. und dem 8. Kapitel HFKG, spätestens
@@ -1510,14 +1514,16 @@ jedoch am 1. Januar 2017 in Kraft.
 13
 14
 15
+16
 
+SR 172.010.1
 [AS 1985 775, 1996 1807, 2000 187 Art. 21 Ziff. 3 1861, 2004 4263 4871, 2008 683
 4617 5747 Anhang Ziff. 8, 2010 5461, 2012 3631 Ziff. I 8, 2013 2641]
 Die Änderungen können unter AS 2013 4593 konsultiert werden.
-SR 414.20; BBl 2011 7455
+SR 414.20
 AS 2010 5461
-Eingefügt in der genannten Bestimmung.
-SR 414.20; BBl 2011 7455
+Eingefügt in der genannten Bestimmung bis 31. Dez. 2014
+SR 414.20; in Kraft seit 1. Jan. 2015
 
 23
 

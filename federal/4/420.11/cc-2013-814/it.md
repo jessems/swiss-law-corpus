@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/814"
 title: "Ordinanza del 29 novembre 2013 relativa alla legge federale sulla promozione della ricerca e dell'innovazione (Ordinanza sulla promozione della ricerca e dell'innovazione, O-LPRI)"
 short: "O-LPRI"
 lang: "it"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/814/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-814-20140101-it-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/814/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-814-20150101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza
 relativa alla legge federale sulla promozione della ricerca
 e dell’innovazione
 (Ordinanza sulla promozione della ricerca e dell’innovazione, O-LPRI)
-del 29 novembre 2013 (Stato 1° gennaio 2014)
+del 29 novembre 2013 (Stato 1° gennaio 2015)
 
 Il Consiglio federale svizzero,
 visti gli articoli 10 capoverso 4 secondo periodo, 15 capoverso 6, 16 capoverso 6
@@ -63,7 +63,7 @@ RS 420.1
 420.11
 Art. 2
 
-Promozione della ricerca e dell'innovazione
+Promozione della ricerca e dell’innovazione
 
 Procedura
 
@@ -207,7 +207,7 @@ decisione del Consiglio federale.
 
 420.11
 
-Promozione della ricerca e dell'innovazione
+Promozione della ricerca e dell’innovazione
 
 4 Il DEFR approva la versione rielaborata del bando di concorso. La SEFRI consulta
 
@@ -348,7 +348,7 @@ istituzioni di ricerca interessate;
 
 420.11
 
-Promozione della ricerca e dell'innovazione
+Promozione della ricerca e dell’innovazione
 
 b.
 
@@ -399,8 +399,7 @@ Realizzazione dei PRN
 1 Il FNS finanzia, segue e controlla i PRN.
 2 Dopo la scadenza di un periodo di finanziamento decide in merito alla proroga del
 
-sostegno sulla base di una domanda in tal senso della direzione del PRN. Alla
-domanda deve essere allegata una lettera delle istituzioni ospitanti nella quale queste
+sostegno sulla base di una domanda in tal senso della direzione del PRN. Alla domanda deve essere allegata una lettera delle istituzioni ospitanti nella quale queste
 ultime assicurano la loro dotazione finanziaria del PRN e i loro piani di sviluppo
 strutturale. Nella decisione il FNS considera anche i risultati della sua valutazione
 intermedia.
@@ -487,7 +486,7 @@ situazione finanziaria e delle prestazioni federali attese.
 420.11
 Art. 21
 
-Promozione della ricerca e dell'innovazione
+Promozione della ricerca e dell’innovazione
 
 Calcolo dei sussidi per le infrastrutture e le istituzioni di ricerca
 
@@ -616,7 +615,7 @@ scuole universitarie.
 420.11
 Art. 27
 
-Promozione della ricerca e dell'innovazione
+Promozione della ricerca e dell’innovazione
 
 Valutazione della promozione dell’innovazione
 (art. 18 cpv. 4 LPRI)
@@ -772,7 +771,7 @@ Amministrazione federale nell’ambito della promozione della ricerca e dell’i
 
 420.11
 
-Promozione della ricerca e dell'innovazione
+Promozione della ricerca e dell’innovazione
 
 Art. 34
 
@@ -806,8 +805,7 @@ dei crediti stanziati; e
 
 b.
 
-dell’aliquota massima di sussidio stabilita dal Parlamento nel decreto di
-finanziamento corrispondente.
+dell’aliquota massima di sussidio stabilita dal Parlamento nel decreto di finanziamento corrispondente.
 
 2 Stanzia i sussidi mediante decisione.
 3 I sussidi sono versati in due rate di pari importo alla fine del primo e del terzo
@@ -896,26 +894,21 @@ salve le disposizioni speciali;
 
 d.
 
-se il centro di ricerca universitario non adotta misure per promuovere la
-valorizzazione dei diritti di proprietà intellettuale sui risultati della ricerca
-entro un periodo di tempo da concordare dopo l’annuncio da parte dei ricercatori, questi ultimi possono chiedere il ritrasferimento di tali diritti;
+se il centro di ricerca universitario non adotta misure per promuovere la valorizzazione dei diritti di proprietà intellettuale sui risultati della ricerca entro un periodo di tempo da concordare dopo l’annuncio da parte dei ricercatori, questi ultimi possono chiedere il ritrasferimento di tali diritti;
 
 e.
 
 se nell'esercizio di un’attività finanziata dalla Confederazione e da terzi
-presso un centro di ricerca universitario si ottengono risultati rilevanti in
-materia di diritti di proprietà intellettuale, il centro di ricerca universitario
-RS 220
+presso un centro di ricerca universitario si ottengono risultati rilevanti in materia di diritti di proprietà intellettuale, il centro di ricerca universitario parRS 220
 
 13
 
 420.11
 
-Promozione della ricerca e dell'innovazione
+Promozione della ricerca e dell’innovazione
 
-partecipa alle entrate derivanti dalla valorizzazione dei diritti di proprietà
-intellettuale almeno in misura proporzionale alla partecipazione della Confederazione ai costi complessivi del progetto di ricerca in questione. È fatto
-salvo l’articolo 41.
+tecipa alle entrate derivanti dalla valorizzazione dei diritti di proprietà intellettuale almeno in misura proporzionale alla partecipazione della Confederazione ai costi complessivi del progetto di ricerca in questione. È fatto salvo
+l’articolo 41.
 3 Se il centro di ricerca universitario o il centro di ricerca extrauniversitario a scopo
 
 non lucrativo per il quale i ricercatori lavorano non adempie agli obblighi di valorizzazione dei risultati della ricerca cui è subordinata la concessione di aiuti federali,
@@ -1029,7 +1022,7 @@ RS 172.010
 
 420.11
 
-Promozione della ricerca e dell'innovazione
+Promozione della ricerca e dell’innovazione
 
 Sezione 2:
 Sussidi per la promozione della collaborazione svizzera a progetti di
@@ -1105,8 +1098,7 @@ l’istituzione o l’organizzazione alla quale dovrebbe essere concesso un suss
 
 c.
 
-una descrizione del progetto (programma o progetto), incluso il quadro
-finanziario;
+una descrizione del progetto (programma o progetto), incluso il quadro finanziario;
 
 Lett. f dopo l’entrata in vigore della mod. della LPRI del 27 set. 2013, FF 2013 6341
 Lett. g dopo l’entrata in vigore della mod. della LPRI del 27 set. 2013, FF 2013 6341
@@ -1179,7 +1171,7 @@ ricercatori, nonché mediante progetti specifici e attività pilota.
 
 420.11
 
-Promozione della ricerca e dell'innovazione
+Promozione della ricerca e dell’innovazione
 
 4 Qualora l’interesse per la politica scientifica nazionale e l’eccellenza scientifica di
 un progetto lo giustifichino, è possibile prescindere dal principio di reciprocità a
@@ -1198,11 +1190,8 @@ capoverso 2, l’orientamento del programma di cooperazione dal punto di vista
 nazionale.
 2 La SEFRI può designare quale leading house per i singoli Paesi o regioni prioritari
 
-un centro di ricerca universitario svizzero incaricato del coordinamento e dell’attuazione del programma di cooperazione. A tale scopo consulta preventivamente la
-Conferenza dei rettori delle università svizzere (CRUS) e la Conferenza dei rettori
-delle scuole universitarie professionali svizzere (KFH).7 Se per un Paese prioritario
-o una regione prioritaria non è stata designata una leading house, la SEFRI adotta le
-misure e le decisioni del caso.
+un centro di ricerca universitario svizzero incaricato del coordinamento e dell’attuazione del programma di cooperazione. A tal fine, consulta preventivamente la Conferenza dei rettori delle università svizzere.7 Se per un Paese prioritario o una regione prioritaria non è stata designata una leading house, la SEFRI adotta le misure e le
+decisioni del caso.
 3 Il FNS è responsabile su incarico della SEFRI della messa a concorso dei progetti
 
 di ricerca comuni nell’ambito della cooperazione scientifica bilaterale e della valutazione dei progetti e decide quali progetti ammettere alla selezione finale secondo i
@@ -1235,7 +1224,7 @@ sulle prestazioni con il FNS.
 
 18
 
-Vedi l’art. 63 cpv. 2 qui appresso.
+In vigore dal 1° gen. 2015
 
 O sulla promozione della ricerca e dell’innovazione
 
@@ -1304,18 +1293,22 @@ le relative priorità di sviluppo nel settore dei PF e nelle altre scuole univer
 a tale proposito gli organi di ricerca, i servizi federali interessati e,
 all’occorrenza, il CSSI e garantisce le necessarie perizie scientifiche.
 
-3 ... 8
+3 Garantisce inoltre che in presenza di le gami diretti con i settori particolarmente
 
+onerosi secondo la legge federale del 30 settembre 20118 sulla promozione e sul
 8
 
-Non ancora in vigore. Vedi l’art. 64 cpv. 2 qui appresso.
+RS 414.20
 
 19
 
 420.11
 
-Promozione della ricerca e dell'innovazione
+Promozione della ricerca e dell’innovazione
 
+coordinamento del settore universitario svizzero (LPSU) vi sia un’armonizzazione
+materiale fra la pianificazione della politica in materia di ricerca e innovazione
+secondo la LPRI e il coordinamento della politica universitaria secondo la LPSU.9
 4 Il Consiglio federale prende atto del rapporto e decide i provvedimenti di coordi-
 
 namento necessari.
@@ -1368,12 +1361,18 @@ Programmi pluriennali
 1 Gli organi della ricerca informano nei loro programmi pluriennali sulle attività
 
 previste per il successivo periodo ERI, in particolare su:
+a.
+
+9
 
 20
 
-a.
-
 quali priorità intendono fissare e in che misura coincidono con l’orientamento strategico della politica di promozione della ricerca e dell’innovazione della Confederazione;
+In vigore dal 1° gen. 2015
+
+O sulla promozione della ricerca e dell’innovazione
+
+420.11
 
 b.
 
@@ -1388,10 +1387,6 @@ di ricerca;
 d.
 
 quali ripercussioni ci si deve attendere a livello di personale e finanziario.
-
-O sulla promozione della ricerca e dell’innovazione
-
-420.11
 
 2 La SEFRI fissa il termine entro il quale gli organi di ricerca devono presentare i
 
@@ -1434,61 +1429,44 @@ Art. 61
 1 Il Consiglio svizzero della scienza e dell’innovazione (CSSI) è una commissione
 
 consultiva permanente secondo l’articolo 8a capoverso 2 dell’ordinanza del
-25 novembre 19989 sull’organizzazione del Governo e dell’Amministrazione. È
-aggregato amministrativamente al DEFR.
-2 Dispone di una segreteria propria.
-3 I fondi per l’esercizio del CSSI sono inseriti nel preventivo della SEFRI.
-
-9
-
-RS 172.010.1
 
 21
 
 420.11
 
-Promozione della ricerca e dell'innovazione
+Promozione della ricerca e dell’innovazione
+
+25 novembre 199810 sull’organizzazione del Governo e dell’Amministrazione. È
+aggregato amministrativamente al DEFR.
+2 Dispone di una segreteria propria.
+3 I fondi per l’esercizio del CSSI sono inseriti nel preventivo della SEFRI.
 
 Capitolo 9: Disposizioni finali
 Art. 62
 
 Abrogazione e modifica di altri atti normativi
 
-1 L’ordinanza
+1 L’ordinanza del 10 giugno 198511 sulla promozione della ricerca e dell’innovazio-
 
-del 10 giugno
-dell’innovazione è abrogata.
-
-198510
-
-sulla
-
-promozione
-
-della
-
-ricerca
-
-e
-
+ne è abrogata.
 2 Le seguenti ordinanze sono modificate come segue:
 
-…11
+…12
 Art. 63
 
 Disposizioni transitorie
 
 1 Fino all’entrata in vigore delle disposizioni sul finanziamento e i sussidi federali
 
-secondo i capitoli 7 e 8 della LPSU12 e al massimo fino al 31 dicembre 2016, per la
+secondo i capitoli 7 e 8 della LPSU13 e al massimo fino al 31 dicembre 2016, per la
 concessione dei sussidi overhead della CTI e per i dettagli relativi al calcolo dei
 sussidi valgono l’articolo 10s capoversi 6 e 7 con allegato dell’ordinanza del
-10 giungo 198513 sulla promozione della ricerca e dell’innovazione e la relativa
+10 giungo 198514 sulla promozione della ricerca e dell’innovazione e la relativa
 disposizione transitoria del 24 novembre 2010.
 2 Fino all’entrata in vigore dei capitoli 1–5 della LPSU il tenore dell’articolo 52
 
 capoverso 2 secondo periodo è il seguente:
-…14
+…15
 Art. 64
 
 Entrata in vigore
@@ -1498,7 +1476,7 @@ Entrata in vigore
 2014.
 2 L’articolo 55 capoverso 3 entra in vigore contemporaneamente ai capitoli 1–5
 
-LPSU15.
+LPSU16.
 3 Gli articoli 37 e 38 entrano in vigore contemporaneamente alle disposizioni sul
 
 finanziamento e i sussidi federali secondo i capitoli 7 e 8 LPSU, ma non oltre il
@@ -1510,13 +1488,15 @@ finanziamento e i sussidi federali secondo i capitoli 7 e 8 LPSU, ma non oltre i
 13
 14
 15
+16
 
 22
 
+RS 172.010.1
 [RU 1985 775, 1996 1807, 2000 187 art. 21 n. 3 1861, 2004 4263 4871, 2008 683 4617
 5747 all. n. 8, 2010 5461, 2012 3631 n. I 8, 2013 2641]
 Le mod. possono essere consultate alla RU 2013 4593.
 RS 414.20
 RU 2010 5461
-Testo inserito nel disp. menzionata.
-RS 414.20
+Testo inserito nel disp. menzionata al 31 dic. 2014
+RS 414.20; in vigore dal 1° gen. 2015
