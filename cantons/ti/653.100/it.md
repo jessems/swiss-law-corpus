@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "653.100"
 title: "Legge sull’imposta di bollo e sugli spettacoli cinematografici"
 lang: "it"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/120537/it"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/120539/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21812"
 format: "pdf"
 ---
@@ -40,21 +40,21 @@ a) contratti che hanno come oggetto il trasferimento della proprietà di cose mo
 713 CCS, compresa l’energia: in particolare la compravendita, i contratti di forniture
 successive, la cessione, la permuta di ogni cosa materiale o immateriale;
 b) mutui di denaro o di altre cose fungibili;
-c) appalti (art. 363 CO) di qualsiasi natura per cui il committente paga una mercede a chi compie
-prestazioni d’opera, al di fuori di un rapporto costante di servizio ad eccezione di quelli stipulati
+c) appalti (art. 363 CO) di qualsiasi natura per cui il committente paga una mercede a chi
+compie prestazioni d’opera, al di fuori di un rapporto costante di servizio ad eccezione di
 2
-da architetti, ingegneri o nell’ambito di professioni analoghe;
+quelli stipulati da architetti, ingegneri o nell’ambito di professioni analoghe;
 d) mediazione immobiliare.
 2Soggiacciono pure all’imposta i contratti misti che partecipano alle caratteristiche dei tipi
 indicati nel precedente capoverso.
 Interpretazione dei contratti
 Art. 3
-Nel giudicare del contenuto di un contratto sono determinanti la vera e concorde volontà
-dei contraenti e non gli eventuali termini e denominazioni usati nel testo.
+Nel giudicare del contenuto di un contratto sono determinanti la vera e concorde
+volontà dei contraenti e non gli eventuali termini e denominazioni usati nel testo.
 Stipulazione in forma scritta
-1Per stipulazione in forma scritta s’intende la stesura delle pattuizioni contrattuali, in uno
+1Per stipulazione in forma scritta s’intende la stesura delle pattuizioni contrattuali, in
 Art. 4
-o più atti, che portano la firma olografa di tutte le parti contraenti o di un loro rappresentante.
+uno o più atti, che portano la firma olografa di tutte le parti contraenti o di un loro rappresentante.
 2I contratti in forma scritta sono soggetti all’imposta di bollo indipendentemente dal fatto che quella
 forma sia prescritta dalla legge o richiesta dalle parti come condizione di validità (art. 12 segg. CO)
 o semplicemente scelta dalle parti a titolo di prova o per altri motivi.
@@ -69,8 +69,6 @@ contraente;
 
 Lett. abrogata dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 477.
 Lett. modificata dalla L 28.11.1988; in vigore dal 1.1.1988 - BU 1989, 5.
-
-1
 
 b)
 c)
@@ -108,10 +106,10 @@ e) le donazioni e le divisioni ereditarie ed in genere ogni contratto connesso c
 soggette all’imposta cantonale sulle donazioni e successioni;
 f) i contratti di valore non determinato e non determinabile;
 g) i patti di prelazione e di ricupera.
-h) i contratti per scrittura privata quando una delle parti contraenti è una società assoggettata per
-l'imposta ordinaria nel Cantone e che adempie ai requisiti delle società a tassazione speciale
+h) i contratti per scrittura privata quando una delle parti contraenti è una società assoggettata
+per l'imposta ordinaria nel Cantone e che adempie ai requisiti delle società a tassazione
 3
-di cui agli articoli 91-93 della legge tributaria.
+speciale di cui agli articoli 91-93 della legge tributaria.
 3Qualora potessero esservi dubbi sull’assoggettamento all’imposta di bollo o all’esenzione di un
 tipo di contratto, il contribuente può, nel termine di 60 giorni di cui all’art. 11, sottoporlo
 preventivamente alla Divisione delle contribuzioni che emanerà una decisione soggetta a reclamo
@@ -131,16 +129,14 @@ Determinazione del valore:
 a) in generale
 Art. 9
 Per la determinazione del valore dei contratti valgono le seguenti norme generali:
-a) fa stato il valore economico della prestazione contrattuale vera e propria e non valori che sono
-di semplice riferimento;
+a) fa stato il valore economico della prestazione contrattuale vera e propria e non valori che
+sono di semplice riferimento;
 b) se in uno stesso atto sono riuniti più contratti soggetti all’imposta, i valori delle singole
 contrattazioni sono sommati;
 c) se è stabilita una mercede o un prezzo unitario, lo stesso è moltiplicato per la quantità;
 3
 
 Lett. introdotta dalla L 13.11.1996; in vigore dal 1.1.1997 - BU 1996, 481.
-
-2
 
 d)
 e)
@@ -202,21 +198,18 @@ convenzione privata.
 2La Confederazione, il Cantone o altri enti di diritto pubblico secondo la legislazione federale o
 cantonale non sono soggetti ai diritti di bollo di cui alla presente legge. Fanno eccezione la Banca
 dello Stato e le aziende pubbliche di distribuzione di energia.
-3Contratti e atti notarili stipulati tra un ente pubblico e un privato sono imponibili nella misura del 50
-per cento ed a carico interamente del privato.
+3Contratti e atti notarili stipulati tra un ente pubblico e un privato sono imponibili nella misura del
+50 per cento ed a carico interamente del privato.
 TITOLO III
 Imposta sostitutiva
 Esonero e tassazione sostitutiva
-1Contribuenti iscritti a Registro di commercio possono essere esonerati dall’imposizione
+1Contribuenti iscritti a Registro di commercio possono essere esonerati
 Art. 14
-dei diritti di bollo sui contratti, imponibili ai sensi della presente legge, per scrittura privata (art. 4) o
-in forme parificate (art. 5), stipulati in relazione all’attività aziendale, purché paghino un’imposta
-sostitutiva annua calcolata su di un imponibile globale.
+dall’imposizione dei diritti di bollo sui contratti, imponibili ai sensi della presente legge, per scrittura
 
-3
-
+privata (art. 4) o in forme parificate (art. 5), stipulati in relazione all’attività aziendale, purché
+paghino un’imposta sostitutiva annua calcolata su di un imponibile globale.
 2L’assoggettamento all’imposta sostitutiva è accordato solo se siano date sufficienti garanzie per
-
 un accertamento induttivo del valore globale dei contratti normalmente imponibili e segnatamente
 se le posizioni contabili destinate a calcolare l’imponibile (art. 15) sono facilmente accertabili.
 3La tassazione sostitutiva potrà in ogni momento essere revocata, se venissero meno quelle
@@ -235,8 +228,8 @@ Limiti dell’esonero
 Art. 16
 dell’imposta, in nessuna misura, a carico delle controparti contrattuali.
 2Il pagamento dell’imposta sostitutiva non esonera il contribuente dal pagamento dell’imposta di
-bollo su contratti stipulati per atto notarile e su negozi conclusi con contratti per scrittura privata o in
-forme parificate, imponibili giusta l’art. 2 con oggetto affari estranei all’attività aziendale o non
+bollo su contratti stipulati per atto notarile e su negozi conclusi con contratti per scrittura privata o
+in forme parificate, imponibili giusta l’art. 2 con oggetto affari estranei all’attività aziendale o non
 accertabili con il metodo induttivo.
 Applicazione
 1Il regolamento di applicazione stabilirà disposizioni procedurali e di dettaglio
@@ -267,16 +260,13 @@ valore determinato o determinabile.
 Esenzioni e tassa di archivio
 1È esente dall’imposta di bollo la copia destinata all’Archivio notarile di:
 Art. 20
-a) istromenti di costituzione e aumento di capitale di società anonima e di s.a.g.l., così come ogni
-altro atto soggetto alla sovranità della legislazione federale in materia di tassa di bollo;
+a) istromenti di costituzione e aumento di capitale di società anonima e di s.a.g.l., così come
+ogni altro atto soggetto alla sovranità della legislazione federale in materia di tassa di bollo;
 b) istromenti di trasformazione di pegni immobiliari nonché raggruppamento o frazionamento di
 6
 pegni immobiliari;
 c) testamenti pubblici;
 d) contratti successori;
-e) contratti matrimoniali qualunque sia il regime dei beni, nonché qualsiasi altra
-7
-regolamentazione di pretesa riferita al regime matrimoniale;
 4
 
 Titolo modificato dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 477.
@@ -285,10 +275,12 @@ Art. modificato dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 477.
 Lett. modificata dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 477.
 5
 
-4
+e)
 
+contratti matrimoniali qualunque sia il regime dei beni, nonché qualsiasi altra
+7
+regolamentazione di pretesa riferita al regime matrimoniale;
 8
-
 ebis) convenzioni patrimoniali tra partner registrati;
 f) rinnovi e cessioni di diritto di compera;
 g) promesse di compravendita;
@@ -303,9 +295,10 @@ istromenti di valore determinato o determinabile inferiore a franchi 10’000.-;
 m) istromenti di costituzione della proprietà per piani (Codice civile svizzero, articolo 712 a-t), i
 contratti di adeguamento della proprietà per piani originaria, i contratti di conversione della
 proprietà per piani iscritta nel registro fondiario nelle forme previste dalla legge entrata in
-vigore il 1° gennaio 1912 in proprietà per piani trasformata secondo le nuove prescrizioni della
+vigore il 1° gennaio 1912 in proprietà per piani trasformata secondo le nuove prescrizioni
+della Legge federale 19 dicembre 1963 che modifica il Libro quarto del Codice civile
 9
-Legge federale 19 dicembre 1963 che modifica il Libro quarto del Codice civile svizzero;
+svizzero;
 n) istromenti aventi come oggetto un contratto esente ai sensi dell’art. 7.
 10
 o) istromenti aventi quale oggetto il trasferimento di beni connessi ad un trust;
@@ -344,11 +337,6 @@ g) per i contratti di costituzione di altre servitù fa stato il valore della co
 nei limiti che sia chiaramente espresso o desumibile dalla negoziazione.
 3Valgono inoltre le disposizioni degli art. 9 e 10.
 Percezione dei diritti d’archivio e responsabilità
-1L’Archivista notarile percepisce l’imposta di bollo e la tassa d’archivio con l’emissione
-Art. 23
-di bollette.
-2I diritti d’archivio sono dovuti in solido dalle persone che sono parte nell’istromento notarile. Vale
-analogicamente la norma dell’art. 13 cpv. 2.
 7
 
 Lett. modificata dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 477.
@@ -365,27 +353,29 @@ Cpv. modificato dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 477.
 Lett. modificata dalla L 21.6.1994; in vigore dal 1.1.1995 - BU 1994, 345.
 8
 
-5
-
-3Il
-
-notaio, se richiesto, avrà cura di accertare la stipulazione della ripartizione interna del
+1L’Archivista notarile percepisce l’imposta di bollo e la tassa d’archivio con l’emissione
+Art. 23
+di bollette.
+2I diritti d’archivio sono dovuti in solido dalle persone che sono parte nell’istromento notarile. Vale
+analogicamente la norma dell’art. 13 cpv. 2.
+3Il notaio, se richiesto, avrà cura di accertare la stipulazione della ripartizione interna del
 pagamento del bollo d’archivio; facendo difetto una tale stipulazione, si presumerà una ripartizione
 interna in parti uguali. In ogni caso resta fermo il rapporto di solidarietà debitoria verso lo Stato.
 4Il notaio anticipa il pagamento ed è surrogato nel diritto dello Stato di procedere all’incasso nei
 confronti delle parti. Fanno eccezione i supplementi di bollo giusta l’art. 22 lett. b), che devono
 essere incassati direttamente nei confronti delle parti.
+
 Decisione formale di tassazione
-1Se il valore dell’istromento è accertato in modo diverso da quanto dichiarato dal notaio,
+1Se il valore dell’istromento è accertato in modo diverso da quanto dichiarato dal
 Art. 24
-l’Archivista notarile deve intimare al notaio e alle parti una decisione formale di tassazione
+notaio, l’Archivista notarile deve intimare al notaio e alle parti una decisione formale di tassazione
 unitamente all’usuale bolletta di pagamento (destinata alle parti in caso di supplemento di bollo
 secondo l’art. 23 cpv. 4).
 2Altrimenti l’Archivista notarile è tenuto a emanare una decisione formale di tassazione solo se il
-notaio o le parti ne facciano richiesta entro 60 giorni dall’intimazione della bolletta o rispettivamente
-dalla trasmissione della bolletta all’attenzione delle parti ad opera del notaio. La facoltà delle parti
-di presentare la richiesta si estingue in ogni caso dopo un anno dalla intimazione della bolletta al
-notaio.
+notaio o le parti ne facciano richiesta entro 60 giorni dall’intimazione della bolletta o
+rispettivamente dalla trasmissione della bolletta all’attenzione delle parti ad opera del notaio. La
+facoltà delle parti di presentare la richiesta si estingue in ogni caso dopo un anno dalla intimazione
+della bolletta al notaio.
 TITOLO III
 Brevetti
 Contratti per brevetto
@@ -402,10 +392,10 @@ Art. 27
 Per la determinazione del valore valgono le norme relative all’imposta di bollo per i
 contratti per scrittura privata.
 Percezione dell’imposta e responsabilità
-1Il notaio ha cura di far bollare il brevetto dalla Divisione delle contribuzioni, procedendo
+1Il notaio ha cura di far bollare il brevetto dalla Divisione delle contribuzioni,
 Art. 28
-direttamente oppure invitando le parti a procedervi. Se il notaio anticipa il pagamento, egli è
-surrogato nel diritto dello Stato di procedere all’incasso nei confronti delle parti.
+procedendo direttamente oppure invitando le parti a procedervi. Se il notaio anticipa il pagamento,
+egli è surrogato nel diritto dello Stato di procedere all’incasso nei confronti delle parti.
 2Quanto ai termini di trasmissione del brevetto alla Divisione delle contribuzioni e alla
 responsabilità contributiva sono applicabili per analogia gli art. 11 e 13 della presente legge.
 Altri brevetti e atti notarili: esenzione
@@ -426,21 +416,17 @@ Art. 30
 PARTE III
 IMPOSTA DI BOLLO SU DOCUMENTI BANCARI
 Tipi di documenti imponibili
-1Soggiacciono all’imposta di bollo i seguenti documenti bancari, in quanto emessi da
-Art. 31
-istituti soggetti completamente alla disciplina della legge federale sulle banche e le casse di
-risparmio:
 14
 15
 
 Titolo abrogato dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 477.
 Art. abrogato dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 477.
 
-6
-
-a)
-
-gli estratti annuali dei depositi di titoli o valori a custodia, compresi gli estratti relativi a depositi
+1Soggiacciono all’imposta di bollo i seguenti documenti bancari, in quanto emessi da
+Art. 31
+istituti soggetti completamente alla disciplina della legge federale sulle banche e le casse di
+risparmio:
+a) gli estratti annuali dei depositi di titoli o valori a custodia, compresi gli estratti relativi a depositi
 estinti durante l’anno;
 b) gli atti di mutuo, esclusi quelli complementari alla costituzione di una ipoteca;
 c) gli atti di costituzione di pegno mobiliare, esclusi quelli che hanno come oggetto esclusivo una
@@ -452,8 +438,8 @@ Fanno eccezione:
 - i conti salario,
 - i conti speciali aperti esclusivamente per l’utilizzo di carte di credito,
 - i conti di deposito a risparmio,
-- i conti relativi alle prestazioni di libero passaggio nell’ambito della previdenza professionale
-(II pilastro),
+- i conti relativi alle prestazioni di libero passaggio nell’ambito della previdenza
+professionale (II pilastro),
 - i conti relativi alla previdenza individuale vincolata (III pilastro A),
 - i conti che non raggiungono durante l’anno un saldo di fr. 1’000.- o che non fruttano un
 16
@@ -462,12 +448,13 @@ f) i documenti di apertura di conti bancari, quando non è prevista l’emission
 g) gli atti relativi alla costituzione di averi fiduciari, inclusi i rinnovi di almeno 30 giorni;
 h) i mandati di amministrazione di patrimoni mobiliari ed immobiliari;
 i)
-gli impegni globali di cessione di credito a favore di una banca, con esenzione dei singoli atti di
-cessione di un avere parziale;
+gli impegni globali di cessione di credito a favore di una banca, con esenzione dei singoli atti
+di cessione di un avere parziale;
 k) i contratti di locazione di cassette di sicurezza.
 2Sono esenti i rinnovi taciti.
 3L’imposta sui documenti bancari è sostitutiva dell’imposta di bollo sui contratti, qualora il
 documento bancario, ai sensi del presente articolo, si configuri come contratto.
+
 Ammontare e percezione dell’imposta
 1L’imposta di bollo ammonta a fr. 10.- per ogni documento imponibile e va soluta
 Art. 32
@@ -488,30 +475,26 @@ Art. 34
 Sul prodotto lordo, al netto dell’IVA, degli spettacoli cinematografici viene prelevata
 un’imposta del 7 per cento.
 Destinazione dell’imposta
-1Il ricavo dell’imposta è vincolato ai fini di alimentare un Fondo cantonale per il
+1Il ricavo dell’imposta è vincolato ai fini di alimentare un Fondo cantonale per la
 Art. 35
-promovimento della produzione di film di interesse cantonale e per l’aiuto alle sale
 18
-cinematografiche.
+cinematografia.
 2Il Fondo è amministrato dal Consiglio di Stato che stabilisce in un decreto esecutivo le direttive
 circa le misure di promovimento, le condizioni cui deve soddisfare una produzione cinematografica
 per essere d’interesse cantonale e le procedure di assegnazione di contributi.
 3Il ricavo dell’imposta sugli spettacoli è assegnato al promovimento della produzione di film e
 19
 all’aiuto alle sale cinematografiche secondo una chiave di riparto stabilita dal Consiglio di Stato.
-Esenzioni
 16
 
 Lett. modificata dalla L 28.11.1988; in vigore dal 1.1.1987 - BU 1989, 5.
 Art. modificato dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 477.
 18
-Cpv. modificato dalla L 10.11.1993; in vigore dal 18.3.1994 - BU 1994, 85.
-19
-Cpv. introdotto dalla L 10.11.1993; in vigore dal 18.3.1994 - BU 1994, 85.
+Cpv. modificato dalla L 16.12.2013; in vigore dal 1.1.2015 - BU 2014, 536; precedente modifica: BU
+1994, 85.
 17
 
-7
-
+Esenzioni
 Art. 36
 Possono essere esonerati dall’imposta gli spettacoli cinematografici organizzati da enti
 culturali ed in genere di pubblico interesse, che non perseguono fini di lucro.
@@ -566,13 +549,11 @@ Qualora esistano indicazioni sufficienti per provare l’esistenza di fattispeci
 secondo la presente legge ed il contribuente si rifiutasse di dare informazioni e di presentare
 documenti, la Divisione delle contribuzioni può procedere, previa diffida, a una tassazione d’ufficio.
 Reclami
-1Contro gli accertamenti di valore e le tassazioni eseguiti dalla Divisione delle
-Art. 44
-contribuzioni, dall’ Archivista notarile e dall’ Ufficiale dei registri in virtù della presente legge (art.
-42) è data la facoltà di reclamo nel termine di 30 giorni.
-20
+19
 
+Cpv. introdotto dalla L 10.11.1993; in vigore dal 18.3.1994 - BU 1994, 85.
 Art. modificato dalla L 9.11.2005; in vigore dal 1.3.2006 - BU 2006, 36.
+21
 Art. modificato dalla L 21.6.1994; in vigore dal 1.1.1995 - BU 1994, 345.
 22
 Art. modificato dalla L 21.6.1994; in vigore dal 1.1.1995 - BU 1994, 345.
@@ -582,26 +563,29 @@ Art. modificato dalla L 21.6.1994; in vigore dal 1.1.1995 - BU 1994, 345.
 Art. modificato dalla L 21.6.1994; in vigore dal 1.1.1995 - BU 1994, 345.
 25
 Cpv. abrogato dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 477.
-21
+20
 
-8
-
+1Contro gli accertamenti di valore e le tassazioni eseguiti dalla Divisione delle
+Art. 44
+contribuzioni, dall’ Archivista notarile e dall’ Ufficiale dei registri in virtù della presente legge (art.
+42) è data la facoltà di reclamo nel termine di 30 giorni.
 2Se la Divisione delle contribuzioni stabilisce l’ imposta in modo diverso da quanto riconosciuto dal
-
 contribuente, essa è tenuta a prendere una decisione formale motivata, dalla cui intimazione
 decorre il termine di reclamo.
 3Il termine di reclamo contro le tassazioni dell’ Archivista notarile decorre dall’intimazione della
 decisione formale. Facendo difetto una tale decisione (art. 24) decorre dall’intimazione della
 bolletta.
-4Ogni reclamo va presentato per iscritto all’autorità competente per la tassazione che emanerà una
+4Ogni reclamo va presentato per iscritto all’autorità competente per la tassazione che emanerà
+una decisione motivata; la procedura è retta per analogia dalle disposizioni della Legge
 26
-decisione motivata; la procedura è retta per analogia dalle disposizioni della Legge tributaria.
-5In caso di aumento del bollo notarile dipendente da una rivalutazione del prezzo ai fini dell’imposta
-sugli utili immobiliari, l’esito di un eventuale ricorso contro l’imposta sugli utili immobiliari avrà
-automaticamente effetto sul bollo d’archivio notarile. Analoga disciplina vale in caso di rivalutazione
-ai fini della tassa di registro, indipendente da una maggiorazione dell’imponibile dell’utile
+tributaria.
+5In caso di aumento del bollo notarile dipendente da una rivalutazione del prezzo ai fini
+dell’imposta sugli utili immobiliari, l’esito di un eventuale ricorso contro l’imposta sugli utili
+immobiliari avrà automaticamente effetto sul bollo d’archivio notarile. Analoga disciplina vale in
+caso di rivalutazione ai fini della tassa di registro, indipendente da una maggiorazione
 27
-immobiliare.
+dell’imponibile dell’utile immobiliare.
+
 Ricorsi
 Art. 45
 Contro la decisione su reclamo e nel termine di 30 giorni dall’intimazione può essere
@@ -639,12 +623,6 @@ legge.
 sottratta.
 4È sempre dovuta, oltre la multa, l’imposta sottratta.
 Altre contravvenzioni
-1Le altre contravvenzioni alle norme della presente legge da parte di contribuenti e terzi
-Art. 50
-(art. 52 cpv. 3) o di pubblici ufficiali e funzionari vengono punite con multe fino a fr. 5’000.- ed in
-caso di recidiva sino a fr. 10’000.-.
-2La multa non potrà essere superiore a quella comminata per la stessa fattispecie ai sensi dell’art.
-49.
 
 26
 27
@@ -652,7 +630,12 @@ caso di recidiva sino a fr. 10’000.-.
 Cpv. modificato dalla L 21.6.1994; in vigore dal 1.1.1995 - BU 1994, 345.
 Cpv. modificato dalla L 21.6.1994; in vigore dal 1.1.1995 - BU 1994, 345.
 
-9
+1Le altre contravvenzioni alle norme della presente legge da parte di contribuenti e terzi
+Art. 50
+(art. 52 cpv. 3) o di pubblici ufficiali e funzionari vengono punite con multe fino a fr. 5’000.- ed in
+caso di recidiva sino a fr. 10’000.-.
+2La multa non potrà essere superiore a quella comminata per la stessa fattispecie ai sensi dell’art.
+49.
 
 Prescrizione delle contravvenzioni
 1L’azione per le contravvenzioni previste dalla presente legge si prescrive con la
@@ -709,11 +692,6 @@ precedente.
 Legge sul bollo del 16 giugno 1966 che hanno fatto nascere un obbligo contributivo vigente quella
 legge sono soggette al passato diritto, anche se aperte dopo l’entrata in vigore della presente
 legge.
-3Procedure con oggetto fattispecie dell’art. 1 lettere a) e b) della Legge sul bollo del 16 giugno
-1966 aperte dopo l’entrata in vigore della presente legge sono invece disciplinate dal nuovo diritto,
-a meno che il passato diritto sia più favorevole per il contribuente.
-Regime transitorio per le tassazioni globali
-
 28
 
 Cpv. modificato dalla L 21.6.1994; in vigore dal 1.1.1995 - BU 1994, 345.
@@ -724,19 +702,21 @@ Nota marginale modificata dalla L 14.12.2004; in vigore dal 1.1.2005 - BU 2005, 
 Art. modificato dalla L 14.12.2004; in vigore dal 1.1.2005 - BU 2005, 54; introdotto dalla L 4.6.2002 BU 2002, 235.
 29
 
-10
+3Procedure con oggetto fattispecie dell’art. 1 lettere a) e b) della Legge sul bollo del 16 giugno
 
+1966 aperte dopo l’entrata in vigore della presente legge sono invece disciplinate dal nuovo diritto,
+a meno che il passato diritto sia più favorevole per il contribuente.
+Regime transitorio per le tassazioni globali
 1Tassazioni globali adottate, vigente la Legge sul bollo del 16 giugno 1966, per un
 Art. 58
 periodo che va oltre alla data di entrata in vigore della presente legge sono ritenute decadute con
 quella data.
-2A titolo transitorio esse potranno tuttavia formare la base di una tassazione sostitutiva dell’importo
-di fr. 0,75 per mille giusta gli art. 14 segg. della presente legge. Gli effetti transitori potranno durare
-sino alla scadenza del periodo convenuto vigente la passata legge sul bollo, ma in nessun caso
-oltre il 31 dicembre 1987.
+2A titolo transitorio esse potranno tuttavia formare la base di una tassazione sostitutiva
+dell’importo di fr. 0,75 per mille giusta gli art. 14 segg. della presente legge. Gli effetti transitori
+potranno durare sino alla scadenza del periodo convenuto vigente la passata legge sul bollo, ma
+in nessun caso oltre il 31 dicembre 1987.
 3Trascorso quel termine la tassazione sostitutiva potrà essere accordata solo avverandosi
 integralmente le condizioni stabilite dalla presente legge.
-
 Entrata in vigore
 1Trascorsi i termini per l’esercizio del diritto di referendum, la presente legge è
 Art. 59
@@ -745,5 +725,3 @@ pubblicata nel Bollettino ufficiale delle leggi e degli atti esecutivi.
 3La parte IV “Imposta sugli spettacoli cinematografici” entra in vigore il 1° dicembre 1986.
 
 Pubblicata nel BU 1986, 289.
-
-11
