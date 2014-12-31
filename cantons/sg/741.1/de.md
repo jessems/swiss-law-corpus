@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "741.1"
 title: "Energiegesetz"
 lang: "de"
-version: "2012-11-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/741.1/versions/1432/show_as_json"
+version: "2015-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/741.1/versions/1770/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14389"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Energiegesetz
 
 (EnG)
 
-vom 26.05.2000 (Stand 01.11.2012)
+vom 26.05.2000 (Stand 01.01.2015)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -205,12 +205,16 @@ als Gesetz:[^2]
 - a) Erforschung und Erprobung erneuerbarer Energie;
 - b) Entwicklung von Energiesparmassnahmen.
 
-<sup>2</sup> Er kann im Rahmen von Förderungsprogrammen sowie der verfügbaren Sonderkredite und der Globalbeiträge des Bundes Beiträge leisten an Massnahmen zu:
+<sup>2</sup> Der Kanton leistet im Rahmen von Förderungsprogrammen Beiträge von insgesamt 5,4 Mio. Franken je Jahr an Massnahmen zu:\*
 
 - 1. sparsamer und rationeller Energienutzung, insbesondere zur Steigerung der Energieeffizienz;
 - 2. Nutzung erneuerbarer Energie;
 - 3. Abwärmenutzung;
-- 4. Aus- und Weiterbildung, Information, Beratung und Marketing im Energiebereich.
+- 4.\* Aus- und Weiterbildung, Information, Beratung, Marketing und Vernetzung im Energiebereich.
+
+<sup>2<sup>bis</sup></sup> Globalbeiträge des Bundes ergänzen die kantonalen Mittel und werden im Rahmen der Förderungsprogramme nach Abs. 2 dieser Bestimmung ausgerichtet.\*
+
+<sup>2<sup>ter</sup></sup> Der Kantonsrat legt ein für mehrere Jahre geltendes Beitragsvolumen fest, das im Durchschnitt wenigstens 5,4 Mio. Franken je Jahr beträgt.\*
 
 <sup>3</sup> Die Regierung regelt die Voraussetzungen für Ausrichtung und Rückforderung von Beiträgen durch Verordnung.
 
@@ -361,6 +365,10 @@ nGS 36–56
 | Art. 14 | geändert | 43–34 | 20.11.2007 | *keine Angabe* |
 | Art. 15 | geändert | 43–34 | 20.11.2007 | *keine Angabe* |
 | Art. 16 | geändert | 47–144 | 24.04.2012 | 01.11.2012 |
+| Art. 16, Abs. 2 | geändert | 2014-073 | 18.05.2014 | 01.01.2015 |
+| Art. 16, Abs. 2, 4. | geändert | 2014-073 | 18.05.2014 | 01.01.2015 |
+| Art. 16, Abs. 2<sup>bis</sup> | eingefügt | 2014-073 | 18.05.2014 | 01.01.2015 |
+| Art. 16, Abs. 2<sup>ter</sup> | eingefügt | 2014-073 | 18.05.2014 | 01.01.2015 |
 | Art. 16a | eingefügt | 47–144 | 24.04.2012 | 01.11.2012 |
 | Art. 17 | geändert | 47–144 | 24.04.2012 | 01.11.2012 |
 | Art. 19 | geändert | 43–34 | 20.11.2007 | *keine Angabe* |
@@ -414,6 +422,10 @@ nGS 36–56
 | 24.04.2012 | 01.11.2012 | Art. 26a | eingefügt | 47–144 |
 | 24.04.2012 | 01.11.2012 | Art. 26b | eingefügt | 47–144 |
 | 24.04.2012 | 01.11.2012 | Art. 26c | eingefügt | 47–144 |
+| 18.05.2014 | 01.01.2015 | Art. 16, Abs. 2 | geändert | 2014-073 |
+| 18.05.2014 | 01.01.2015 | Art. 16, Abs. 2, 4. | geändert | 2014-073 |
+| 18.05.2014 | 01.01.2015 | Art. 16, Abs. 2<sup>bis</sup> | eingefügt | 2014-073 |
+| 18.05.2014 | 01.01.2015 | Art. 16, Abs. 2<sup>ter</sup> | eingefügt | 2014-073 |
 
 [^1]: ABl 1999, 2537 ff.
 [^2]: Abgekürzt EnG. nGS 36–56. Vom Grossen Rat erlassen am 11. April 2000; nach unbenützter Referendumsfrist rechtsgültig geworden am 26. Mai 2000; Art. 14 bis 17 in Vollzug ab 1. Januar 2001, übrige Bestimmungen in Vollzug ab 1. Juli 2001.
