@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "181.25"
 title: "Reglement über die Entschädigungen an Mitglieder und Beauftragte landeskirchlicher Behörden und Kommissionen"
 lang: "de"
-version: "2012-01-01"
-source: "https://zh.odat.ch/cc/181.25-075.html"
+version: "2015-01-01"
+source: "https://zh.odat.ch/cc/181.25-087.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22696"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -107,13 +107,24 @@ Fraktionspräsidentinnen und Fraktionspräsidenten erhalten für ihre Arbeit sow
 
 # 3. Landeskirchliche Rekurskommission
 
-###### § 12 Besondere Entschädigungen
+###### § 12[^5] Besondere Entschädigungen
 
-Mitglieder der landeskirchlichen Rekurskommission erhalten neben den Entschädigungen gemäss § 1:
+<sup>1</sup> Die Mitglieder der landeskirchlichen Rekurskommission erhalten für die Behandlung von Rekursfällen neben den Entschädigungen gemäss § 1 lit. a und c:
 
-- Zulage für die persönliche Vorbereitungsarbeit (Aktenstudium), pro Fall Fr. 135
-- Referatsentschädigung Fr. 440
-- Sitzungsprotokoll und Ausfertigung des Rekursentscheids Fr. 330
+- Zulage für die persönliche Vorbereitungsarbeit (Akten- und Rechtsstudium), pro Fall Fr. 135
+- Referatsentschädigung, pro Referat Fr. 440
+- Sitzungsprotokoll Fr. 165
+- Ausfertigung des Rekursentscheids, pro Entscheid Fr. 165
+
+<sup>2</sup> Die Geschäftsleitung der Rekurskommission kann bei umfangreicheren Fällen die Entschädigungen gemäss Abs. 1 auf höchstens den vierfachen Betrag erhöhen.
+
+###### § 12a[^6] Sekretariatsentschädigung
+
+Die Mitglieder der landeskirchlichen Rekurskommission erhalten neben den Entschädigungen gemäss §§ 1 und 12 eine Entschädigung von Fr. 50 pro Stunde für umfangreichere Sekretariatsarbeiten.
+
+###### § 12b[^6] Auslagenersatz
+
+Ausgewiesene Auslagen, namentlich für Büromaterialien, Porti und Telefonspesen, werden aufgrund jährlicher Abrechnungen vergütet.
 
 # 4. Kirchenrat
 
@@ -125,7 +136,7 @@ Mitglieder der landeskirchlichen Rekurskommission erhalten neben den Entschädig
 
 <sup>3</sup> Der Kirchenrat kann für die Abgeltung von Spesen eine Pauschale festlegen.
 
-§§ 14 und 15.[^5]
+§§ 14 und 15.[^7]
 
 ###### § 16 Kirchenrätliche Kommissionen
 
@@ -137,7 +148,7 @@ Die Mitglieder kirchenrätlicher Kommissionen erhalten die Entschädigungen gem�
 
 <sup>1</sup> Die Mitglieder der Bezirkskirchenpflegen erhalten für Visitationen und Sitzungen die Entschädigungen gemäss § 1.
 
-<sup>2</sup> Jeder Bezirkskirchenpflege steht für das Präsidium und weitere Funktionen eine jährliche Pauschale zur Verfügung. Sie beträgt[^6]
+<sup>2</sup> Jeder Bezirkskirchenpflege steht für das Präsidium und weitere Funktionen eine jährliche Pauschale zur Verfügung. Sie beträgt[^8]
 
 - a. für Bezirkskirchenpflegen mit 5 Mitgliedern Fr. 7000,
 - b. für Bezirkskirchenpflegen mit 7 Mitgliedern Fr. 10 000,
@@ -168,5 +179,7 @@ Dieses Reglement tritt auf den 15. Juni 2007 in Kraft und ersetzt das Entschädi
 [^2]: LS 181.10.
 [^3]: LS 181.40.
 [^4]: Fassung gemäss B vom 14. Juni 2011 (OS 66, 497; ABl 2011, 1834). In Kraft seit 1. Oktober 2011.
-[^5]: Aufgehoben durch B vom 14. Juni 2011 (OS 66, 497; ABl 2011, 1834). In Kraft seit 1. Oktober 2011.
-[^6]: Fassung gemäss B vom 14. Juni 2011 (OS 66, 497; ABl 2011, 1834). In Kraft seit 1. Januar 2012.
+[^5]: Fassung gemäss B vom 25. November 2014 (OS 69, 602; ABl 2014-11-28). In Kraft seit 1. Januar 2015.
+[^6]: Eingefügt durch B vom 25. November 2014 (OS 69, 602; ABl 2014-11-28). In Kraft seit 1. Januar 2015.
+[^7]: Aufgehoben durch B vom 14. Juni 2011 (OS 66, 497; ABl 2011, 1834). In Kraft seit 1. Oktober 2011.
+[^8]: Fassung gemäss B vom 14. Juni 2011 (OS 66, 497; ABl 2011, 1834). In Kraft seit 1. Januar 2012.
