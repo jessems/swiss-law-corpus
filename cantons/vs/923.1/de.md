@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "923.1"
 title: "Kantonales Fischereigesetz"
 lang: "de"
-version: "1999-01-01"
-source: "https://www.lexfind.ch/tolv/94938/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/94939/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18801"
 format: "pdf"
 ---
@@ -13,6 +13,7 @@ format: "pdf"
 -1-
 
 Kantonales Fischereigesetz
+Fischereigesetz
 vom 15. November 1996
 Der Grosse Rat des Kantons Wallis
 eingesehen das Bundesgesetz über die Fischerei vom 21. Juni 1991 (FG);
@@ -891,12 +892,13 @@ wenn die strafbare Handlung in seine Zuständigkeit fällt.
 
 Übergangs- und Schlussbestimmungen
 
+1
+
 Art. 67
 Fischereifonds
 Der Fonds dient der Realisierung der Ziele des vorliegenden Gesetzes. Dieser
-Fonds wird geäufnet durch den Ertrag, der Einziehungen, den Verfall an den
-Staat und durch Kompensationsgelder. Er wird vom Finanzdepartement
-verwaltet und trägt Zinsen.
+Fonds wird geäufnet durch den Ertrag der Einziehungen, den Verfall an den
+Staat und durch Kompensationsgelder.
 Art. 68
 Übergangsrecht
 1
@@ -938,9 +940,30 @@ Der Staatsrat bestimmt das Inkrafttreten des vorliegenden Gesetzes nach
 Genehmigung durch die Bundesbehörde1 .
 So angenommen in zweiter Lesung im Grossen Rate zu Sitten, den 15.
 November 1996.
+
+1
+
 Der Präsident des Grossen Rates: Hermann Fux
 Die Schriftführer: Herbert Marty, Florian Boisset
-1
 Inkrafttreten am 1. Januar 1999.
 
+Titel und Änderungen
+Kantonales Fischereigesetz vom 15.
+November 1996
+1
+Änderung vom 12. März 2014 (Dekret über
+die erste Phase der Prüfung der Aufgaben und
+Strukturen des Staates vom 12. März 2014
+(PAS 1), Ziff. 10)
+
 Powered by TCPDF (www.tcpdf.org)
+
+Veröffentlichung
+
+Inkrafftreten
+01.01.1999
+
+Abl. Nr. 15/2014;
+Abl. Nr. 41/2014
+
+01.01.2015
