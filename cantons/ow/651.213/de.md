@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "651.213"
 title: "Ausführungsbestimmungen über die Fischfangstatistik"
 lang: "de"
-version: "1993-01-01"
-source: "https://www.lexfind.ch/tolv/66904/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/66906/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13011"
 format: "pdf"
 ---
@@ -12,12 +12,11 @@ format: "pdf"
 651.213
 Ausführungsbestimmungen
 über die Fischfangstatistik
-vom 19. Oktober 1992 (Stand 1. Januar 1993)
+vom 19. Oktober 1992 (Stand 1. Januar 2015)
 Der Regierungsrat des Kantons Obwalden erlässt,
 gestützt auf Artikel 27 des Bundesgesetzes über die Fischerei vom 14.
 Dezember 19731) und Artikel 3 des Gesetzes über die Fischerei vom 7.
-Dezember 19752) sowie in Ausführung von Artikel 14 der
-Fischereiverordnung vom 29. Januar 19763),
+Dezember 19752) sowie in Ausführung von Artikel 14 der Fischereiverordnung vom 29. Januar 19763),
 folgende Ausführungsbestimmungen:
 1. Allgemeines
 Art. 1
@@ -26,12 +25,9 @@ Zweck
 
 1
 
-Die Ermittlung der Fischerträge ist notwendig für die Planung der
-Fischbesätze und den Erlass von Fangvorschriften. Die Statistik soll über
-die Produktivität der Gewässer Auskunft und damit Hinweise für
-Verbesserungsmassnahmen geben. Im weitern ist sie eine Hilfe bei der
-Berechnung von Schäden nach Fischvergiftungen und bei der Beurteilung
-der Folgen von technischen Eingriffen in Gewässern.
+Die Ermittlung der Fischerträge ist notwendig für die Planung der Fischbesätze und den Erlass von Fangvorschriften. Die Statistik soll über die
+Produktivität der Gewässer Auskunft und damit Hinweise für Verbesserungsmassnahmen geben. Im weitern ist sie eine Hilfe bei der Berechnung von Schäden nach Fischvergiftungen und bei der Beurteilung der
+Folgen von technischen Eingriffen in Gewässern.
 2. Sportfischer
 Art. 2
 
@@ -39,15 +35,13 @@ Führen der Statistik
 
 1
 
-Jeder Patentinhaber ist zur wahrheitsgetreuen Führung und Abgabe
-einer Fangstatistik verpflichtet. Unwahre oder unvollständige Angaben
-haben den sofortigen Entzug oder die Verweigerung des Patentes zur
-Folge. Die Statistikformulare werden mit dem Fischerpatent gegen
-Entrichtung einer Depotgebühr von Fr. 20.– abgegeben.
+Jeder Patentinhaber ist zur wahrheitsgetreuen Führung und Abgabe einer Fangstatistik verpflichtet. Unwahre oder unvollständige Angaben haben den sofortigen Entzug oder die Verweigerung des Patentes zur Folge.
+Die Statistikformulare werden mit dem Fischerpatent gegen Entrichtung
+einer Depotgebühr von Fr. 20.– abgegeben.
 
-1
-2
-3
+1)
+2)
+3)
 
 AS 1975, 2345
 OGS 1976, 64
@@ -58,29 +52,11 @@ ABl 1992, 1279
 651.213
 2
 
-Die Depotgebühr wird bar oder per Post- bzw. Bankanweisung
-zurückerstattet. Wird das Zahlungskonto nicht bekanntgegeben, wird das
-Porto in Abzug gebracht. Ins Ausland werden keine Rückvergütungen
-vorgenommen.
+Die Depotgebühr wird bar oder per Post- bzw. Bankanweisung zurückerstattet. Wird das Zahlungskonto nicht bekanntgegeben, wird das Porto in
+Abzug gebracht. Ins Ausland werden keine Rückvergütungen vorgenommen.
 3
 
-Wer die Fangstatistik
-Rückvergütung verlustig.
-
-bis
-
-15.
-
-Januar
-
-nicht
-
-abgibt,
-
-geht
-
-der
-
+Wer die Fangstatistik bis 15. Januar nicht abgibt, geht der Rückvergütung verlustig.
 4
 
 Die Fangstatistik muss, unabhängig vom Verfall der Rückvergütung des
@@ -100,8 +76,7 @@ muss eine neue Zeile benützt werden.
 3
 
 Die Inhaber von Jahres-, Ferien- und Tagespatenten müssen das
-Gewässer und die Fischart codiert eintragen. Die Codes sind in der
-Fangstatistik aufgeführt (siehe Beispiel in der Fangstatistik).
+Gewässer und die Fischart codiert eintragen. Die Codes sind in der Fangstatistik aufgeführt (siehe Beispiel in der Fangstatistik).
 Art. 4
 
 Zeitpunkt der Eintragungen
@@ -109,8 +84,7 @@ Zeitpunkt der Eintragungen
 1
 
 Bei der Bachfischerei müssen die behändigten Fische sofort nach dem
-Fang in die Fangstatistik eingetragen werden, das heisst, bevor
-weitergefischt wird und bevor der Fangort verlassen wird.
+Fang in die Fangstatistik eingetragen werden, das heisst, bevor weitergefischt wird und bevor der Fangort verlassen wird.
 2
 
 Bei der Seefischerei (Felchen, Egli usw.) hat der Eintrag spätestens vor
@@ -124,8 +98,7 @@ Fischarten
 
 Folgende Fischarten müssen in die Fangstatistik eingetragen werden:
 a.
-alle behändigten Fische mit einem Fangmindestmass gemäss
-Fischereiverordnung;
+alle behändigten Fische mit einem Fangmindestmass gemäss Fischereiverordnung;
 b.
 Fischarten ohne Fangmindestmass (Ruchfische ab 25 cm, Egli ab
 15 cm).
@@ -145,23 +118,19 @@ Rückgabe
 
 1
 
-Der Patentinhaber muss die Fangstatistik an die Fischereiverwaltung
-zurückgeben; dies gilt auch, wenn keine Fänge getätigt worden sind.
+Der Patentinhaber muss die Fangstatistik an das Amt für Landwirtschaft
+und Umwelt zurückgeben; dies gilt auch, wenn keine Fänge getätigt worden sind. *
 Art. 8
 
 Duplikate
 
 1
 
-Wer als Inhaber eines Jahres- bzw. Ferienpatentes die Fangstatistik
-verliert, kann bei der Fischereiverwaltung eine neue Fangstatistik
-beziehen. Für die Ausstellung eines Duplikats wird eine
-Verwaltungsgebühr von Fr. 15.– erhoben.
+Wer als Inhaber eines Jahres- bzw. Ferienpatentes die Fangstatistik verliert, kann beim Amt für Landwirtschaft und Umwelt eine neue Fangstatistik beziehen. Für die Ausstellung eines Duplikats wird eine Verwaltungsgebühr von Fr. 15.– erhoben. *
 2
 
-Eine gänzlich ausgefüllte Fangstatistik wird von der Fischereiverwaltung
-ersetzt. Die Depotgebühr wird erst nach Abgabe der Ersatzstatistik
-zurückerstattet.
+Eine gänzlich ausgefüllte Fangstatistik wird vom Amt für Landwirtschaft
+und Umwelt ersetzt. Die Depotgebühr wird erst nach Abgabe der Ersatzstatistik zurückerstattet. *
 3. Berufsfischer
 Art. 9
 
@@ -188,11 +157,10 @@ Strafen
 1
 
 Zuwiderhandlungen gegen diese Vorschriften werden nach Art. 12 des
-Gesetzes über die Fischerei vom 7. Dezember 1975 4) und Art. 4 der
-Fischereiverordnung vom 29. Januar 19765) geahndet.
+Gesetzes über die Fischerei vom 7. Dezember 1975 4) und Art. 4 der Fischereiverordnung vom 29. Januar 19765) geahndet.
 
-4
-5
+4)
+5)
 
 OGS 1976, 64
 OGS 1976, 65
@@ -208,7 +176,13 @@ Inkrafttreten
 Diese Ausführungsbestimmungen treten nach der Genehmigung durch
 das Eidgenössische Departement des Innern am 1. Januar 1993 in Kraft. 6)
 
-6
+Informationen zum Erlass
+Ursprüngliche Fundstelle: ABl 1992, 1279
+geändert durch
+- Nachtrag zu den AB über die Fischerei vom 4. November 2014, in Kraft
+seit 1. Januar 2015 (OGS 2014, 49)
+
+6)
 
 4
 
@@ -228,14 +202,29 @@ Element
 Fundstelle
 
 19.10.1992
+04.11.2014
+04.11.2014
+04.11.2014
 
 01.01.1993
+01.01.2015
+01.01.2015
+01.01.2015
 
 Erlass
+Art. 7 Abs. 1
+Art. 8 Abs. 1
+Art. 8 Abs. 2
 
 Erstfassung
+geändert
+geändert
+geändert
 
 ABl 1992, 1279
+OGS 2014, 49
+OGS 2014, 49
+OGS 2014, 49
 
 5
 
@@ -253,13 +242,28 @@ Inkrafttreten
 Fundstelle
 
 Erlass
+Art. 7 Abs. 1
+Art. 8 Abs. 1
+Art. 8 Abs. 2
 
 19.10.1992
+04.11.2014
+04.11.2014
+04.11.2014
 
 01.01.1993
+01.01.2015
+01.01.2015
+01.01.2015
 
 Erstfassung
+geändert
+geändert
+geändert
 
 ABl 1992, 1279
+OGS 2014, 49
+OGS 2014, 49
+OGS 2014, 49
 
 6
