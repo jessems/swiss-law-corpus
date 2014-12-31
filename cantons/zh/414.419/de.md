@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.419"
 title: "Weisung zu Weiterbildungsveranstaltungen der Pädagogischen Hochschule Zürich"
 lang: "de"
-version: "2013-04-01"
-source: "https://www.lexfind.ch/tolv/132778/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/132782/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23654"
 format: "pdf"
 ---
@@ -22,17 +22,17 @@ gestützt auf § 24 Abs. 2 des Fachhochschulgesetzes vom 2. April 20072,
 beschliesst:
 
 A. Allgemeine Bestimmungen
-§ 1. 1 Die vorliegende Weisung regelt folgende Weiterbildungs- Geltungsbereich
-veranstaltungen des Prorektorats Weiterbildung und Forschung der
-Pädagogischen Hochschule Zürich (PHZH):
-a. Zertifikatslehrgänge/Certificate of Advanced Studies (ZLG/CAS),
+§ 1.6 1 Die vorliegende Weisung regelt folgende Weiterbildungs- Geltungsbereich
+veranstaltungen der Pädagogischen Hochschule Zürich (PHZH):
+a. Zertifikatslehrgänge / Certificate of Advanced Studies (ZLG/CAS),
 b. Einzelmodule und Modulgruppen (Module),
 c. Kurse.
-2 Vom Geltungsbereich ausgenommen sind Weiterbildungsveranstaltungen, die die PHZH gemeinsam mit Partnern oder im Auftrag
-Dritter anbietet und die sich nach vereinbarten und publizierten Zulassungs-, Abschluss- und Gebührenregelungen richten. Die entsprechende Vereinbarung kann die vorliegende Weisung als anwendbar
-erklären.
-3 Für das Diplomstudium zum Master of Advanced Studies (MAS)
-besteht ein Diplomreglement.3
+2 Auf weitere Weiterbildungsveranstaltungen ist sie analog anwendbar.
+3 Vom Geltungsbereich ausgenommen sind Weiterbildungsveranstaltungen, die die PHZH gemeinsam mit Partnern oder im Auftrag
+Dritter anbietet und die sich nach vereinbarten und publizierten Zulassungs-, Abschluss- und Gebührenregelungen richten. Die entsprechende
+Vereinbarung kann die vorliegende Weisung als anwendbar erklären.
+4 Für das Diplomstudium zum Master of Advanced Studies (MAS)
+besteht ein Diplomreglement.
 § 2. Das Prorektorat Weiterbildung und Forschung erlässt eine Ausführungsbestimmungen
 Richtlinie zu dieser Weisung.
 § 3. Die Gebühren für die Weiterbildungsveranstaltungen wer- Teilnahmeden von der Hochschulleitung festgelegt und in den Ausschreibungen gebühren
@@ -41,7 +41,7 @@ publiziert.
 ohne Angabe von Gründen möglich. Es wird eine Umtriebsgebühr in
 der Höhe von Fr. 30 bis 50 erhoben.
 
-1. 4. 13 - 80
+1. 1. 15 - 87
 
 1
 
@@ -103,21 +103,23 @@ gleichen Voraussetzungen wie für die ordentliche Zulassung.
 4 Der Entscheid über die Zulassung liegt bei der Abteilungs- oder
 Zentrumsleitung. Sie kann den Entscheid delegieren.
 
-§ 8. 1 Die Teilnahme an Modulen und Kursen steht grundsätzlich Zulassung
-allen interessierten Personen ab dem 17. Altersjahr offen. Bei ausge- zu Modulen
-wählten Angeboten kann in der Ausschreibung die Aufnahme auf eine und Kursen
-bestimmte Zielgruppe, wie zum Beispiel Schulleitungspersonen oder
-Hochschuldozierende, beschränkt werden.
+§ 8. 1 Die Teilnahme an Modulen, Kursen und Weiterbildungs- Zulassung
+veranstaltungen gemäss § 1 Abs. 2 steht grundsätzlich allen interes- zu Modulen,
+und
+sierten Personen ab dem 17. Altersjahr offen. Bei ausgewählten Ange- Kursen
+weiteren
+boten kann die Aufnahme in der Ausschreibung auf eine bestimmte Veranstaltungen
+Zielgruppe, wie zum Beispiel Schulleitungspersonen oder Hochschuldozierende, beschränkt werden.6
 2 Vorbehalten bleibt die Nichtaufnahme wegen beschränkter Platzzahl (vgl. § 11).
-§ 9.3 Auf Antrag der Abteilungs- oder Zentrumsleitung kann die Verweigerung
-Prorektorin oder der Prorektor Weiterbildung und Forschung die Zulas- der Zulassung
+§ 9.6 Auf Antrag der Abteilungs- oder Zentrumsleitung kann das Verweigerung
+zuständige Mitglied der Hochschulleitung die Zulassung verweigern, der Zulassung
 wichtigen
-sung verweigern, wenn wichtige Gründe in der Person der oder des aus
+wenn wichtige Gründe in der Person der oder des Interessierten vor- aus
 Gründen
-Interessierten vorliegen, namentlich wenn diese krass oder wiederholt
-die Interessen der PHZH verletzt hat (z. B. Missachtung von für die
-PHZH geltenden Vorschriften, Störung oder anderweitige Beeinträchtigung von Veranstaltungen oder des Betriebs, Belästigung oder Bedrohung von Angehörigen oder Gästen der PHZH, Nichtbezahlung von
-Rechnungen der PHZH trotz Mahnung).
+liegen, namentlich wenn diese krass oder wiederholt die Interessen der
+PHZH verletzt hat (z. B. Missachtung von für die PHZH geltenden
+Vorschriften, Störung oder anderweitige Beeinträchtigung von Veranstaltungen oder des Betriebs, Belästigung oder Bedrohung von Angehörigen oder Gästen der PHZH, Nichtbezahlung von Rechnungen der
+PHZH trotz Mahnung).
 
 C. Aufnahmeverfahren
 § 10. 1 Die Anmeldung zu einer Weiterbildungsveranstaltung er- Anmeldung
@@ -126,7 +128,7 @@ Unterlagen.
 2 Sowohl schriftliche Anmeldungen wie Online-Anmeldungen sind
 verbindlich.
 
-1. 4. 13 - 80
+1. 1. 15 - 87
 
 3
 
@@ -166,8 +168,7 @@ erbracht wird, werden als ein Modul mit der entsprechenden Zahl von
 Kreditpunkten nach dem Europäischen Kreditpunktesystem (ECTS)
 anerkannt, wenn die Kurse im Zeitraum von zwei Jahren absolviert
 werden.
-3 An Einzelmodule, Kurse und die Zertifikatsarbeit werden keine
-früher erbrachten Leistungen angerechnet.3
+3 An Einzelmodule, Kurse, die Zertifikatsarbeit und an Weiterbildungsveranstaltungen gemäss § 1 Abs. 2 werden keine früher erbrachten Leistungen angerechnet.6
 4 Der Entscheid über die Anrechnung liegt bei der Abteilungsoder Zentrumsleitung. Sie kann den Entscheid delegieren.
 5 Die Richtlinie regelt den Umfang der möglichen Anrechnung, die
 weiteren Anrechnungsbedingungen und das Verfahren.
@@ -176,11 +177,8 @@ Auflösung des
 Weiterbildungsverhältnisses
 
 § 14. 1 Auf Antrag der Abteilungs- oder Zentrumsleitung kann
-die Prorektorin oder der Prorektor Weiterbildung und Forschung das
-Weiterbildungsverhältnis mit einer dreissigtägigen Frist auf das Ende
-eines Semesters auflösen, wenn wichtige Gründe in der Person der
-Teilnehmerin bzw. des Teilnehmers analog § 9 vorliegen.
-
+das zuständige Mitglied der Hochschulleitung das Weiterbildungsverhältnis mit einer 30-tägigen Frist auf das Ende eines Semesters auflösen,
+wenn wichtige Gründe in der Person der Teilnehmerin bzw. des Teilnehmers analog § 9 vorliegen.6
 4
 
 Weisung zu Weiterbildungsveranstaltungen der PHZH
@@ -191,11 +189,10 @@ Weisung zu Weiterbildungsveranstaltungen der PHZH
 PHZH nicht zumutbar, kann es fristlos aufgelöst werden.
 
 D. Leistungsnachweise
-§ 15. ZLG/CAS, Module und Kurse sind inhaltlich und zeitlich Umfang der
-abgeschlossene Lehr- und Lerneinheiten. Der Umfang von ZLG/CAS Weiterbildungsund Modulen wird in Arbeitsleistung und ECTS bemessen. Dabei gilt:3 veranstaltungen
+§ 15.6 Weiterbildungsveranstaltungen sind inhaltlich und zeitlich Umfang der
+abgeschlossene Lehr- und Lerneinheiten. Der Umfang von ZLG/CAS Weiterbildungsund Modulen wird in Arbeitsleistung und ECTS bemessen. Dabei gilt: veranstaltungen
 a. ein ZLG/CAS umfasst mindestens 300 Stunden Arbeitsleistung,
-b. ein Modul verlangt pro erwerbbaren ECTS-Kreditpunkt eine Arbeitsleistung von 30 Stunden,
-c. ein Kurs dauert in der Regel zwischen 1,5 und 24 Stunden.
+b. ein Modul verlangt pro erwerbbarem ECTS-Kreditpunkt eine Arbeitsleistung von 30 Stunden.
 § 16. Die Inhalte der Weiterbildungsveranstaltungen werden von Beschreibungen
 der Abteilungs- oder Zentrumsleitung festgelegt. Sie kann diese Auf- der Weiterbildungsgabe delegieren.
 veranstaltungen
@@ -219,7 +216,7 @@ oder überarbeitet werden. Die Wiederholung oder Überarbeitung hat
 innert Frist zu erfolgen. Diese wird durch die den Leistungsnachweis
 beurteilende Person festgelegt. Leistungsnachweise, die bei der Wiederholung bzw. nach der Überarbeitung den Anforderungen nicht genügen, werden mit «definitiv nicht bestanden» beurteilt.
 
-1. 4. 13 - 80
+1. 1. 15 - 87
 
 5
 
@@ -284,6 +281,8 @@ des Präsenzunterrichts, entscheidet die Lehrgangs- oder Modulleitung,
 ob der ZLG/CAS oder die Modulgruppe dennoch als besucht gilt.
 3 Der Präsenzunterricht eines Einzelmoduls sowie eines Kurses
 muss vollständig besucht werden, damit sie als absolviert gelten.
+4 Die Abs. 1 und 2 gelten auch für Weiterbildungsveranstaltungen
+gemäss § 1 Abs. 2, sofern die Ausschreibung keine andere Präsenzpflicht vorsieht.5
 § 23.3 Die Zertifikatsarbeit oder ein anderer schriftlicher Leis- Urheberrechtstungsnachweis, der einen ZLG/CAS abschliesst, muss am Ende eine erklärung
 unterzeichnete Urheberrechtserklärung der Autorin bzw. des Autors
 enthalten. Der Wortlaut dieser Erklärung wird durch die Abteilungsoder Zentrumsleitung festgelegt.
@@ -293,16 +292,17 @@ oder die Zulassung gestützt auf unrichtige oder unvollständige Angaben erschli
 Aufnahme als widerrufen, den Leistungsnachweis als nicht bestanden
 oder den ausgestellten Ausweis als ungültig. Ausgestellte Urkunden
 werden eingezogen.
-2 Die Auflösung des Weiterbildungsverhältnisses (vgl. § 14) und die
-Einleitung eines Strafverfahrens bleiben vorbehalten.
 
-1. 4. 13 - 80
+1. 1. 15 - 87
 
 7
 
 414.419
 
 Weisung zu Weiterbildungsveranstaltungen der PHZH
+
+2 Die Auflösung des Weiterbildungsverhältnisses (vgl. § 14) und die
+Einleitung eines Strafverfahrens bleiben vorbehalten.
 
 E. Kreditpunkte und Urkunden
 Vergabe von
@@ -315,8 +315,7 @@ Sind diese Voraussetzungen nicht erfüllt, wird eine schriftliche Bestätigung f
 2 Der erfolgreiche Abschluss eines Moduls bzw. einer als Modul
 anerkannten Kurskombination wird mit der entsprechenden Anzahl
 ECTS-Punkten bestätigt.
-3 Der vollständige Besuch eines Kurses wird bestätigt. Es werden
-keine ECTS-Punkte vergeben.
+3 Der vollständige Besuch eines Kurses oder einer Weiterbildungsveranstaltung gemäss § 1 Abs. 2 wird bestätigt. Es werden keine ECTSPunkte vergeben.6
 
 Zertifikatsurkunde und
 Bestätigungen
@@ -333,23 +332,26 @@ e. die Unterschrift der Lehrgangsleitung,
 f.
 den Ort und das Datum der Erstellung der Urkunde.
 2 Die Bestätigung enthält folgende Angaben
-a. «Pädagogische Hochschule Zürich» und die Bezeichnung der zuständigen Abteilung oder des zuständigen Zentrums,
+a. «Pädagogische Hochschule Zürich» und die Bezeichnung der
+zuständigen Abteilung oder des zuständigen Zentrums,
 b. die Personalien der Teilnehmerin bzw. des Teilnehmers (Name,
 Vorname, Wohnort),
-c. die Weiterbildungsleistung, für die sie ausgestellt ist, allenfalls den
-Titel eines Leistungsnachweises,
+c. die Weiterbildungsleistung, für die sie ausgestellt ist, allenfalls
+den Titel eines Leistungsnachweises,
 d. die Anzahl allenfalls erworbener Kreditpunkte,
 e. die Unterschrift der für die Weiterbildungsveranstaltung verantwortlichen Person,
-f. den Ort und das Datum der Erstellung der Urkunde.
-3 Duplikate der Zertifikatsurkunden und Bestätigungen von an der
-PHZH absolvierten Weiterbildungsveranstaltungen können von der
-Teilnehmerin bzw. dem Teilnehmer verlangt werden, solange die entsprechenden Informationen bei der PHZH archiviert sind. Für die Erstellung von Duplikaten wird eine in der Weisung über die Gebühren
-der PHZH festgelegte Gebühr erhoben.
+f.
+den Ort und das Datum der Erstellung der Urkunde.
 8
 
 Weisung zu Weiterbildungsveranstaltungen der PHZH
 
 414.419
+
+3 Duplikate der Zertifikatsurkunden und Bestätigungen von an der
+PHZH absolvierten Weiterbildungsveranstaltungen können von der
+Teilnehmerin bzw. dem Teilnehmer verlangt werden, solange die entsprechenden Informationen bei der PHZH archiviert sind. Für die Erstellung von Duplikaten wird eine in der Weisung zu den Gebühren
+der PHZH festgelegte Gebühr erhoben.
 
 F. Schlussbestimmungen
 § 27.4
@@ -365,8 +367,12 @@ LS 414.10.
 Kraft seit 1. April 2013.
 4 Aufgehoben durch B vom 19. Dezember 2012 (OS 68, 114; ABl 2013-01-18).
 In Kraft seit 1. April 2013.
+5 Eingefügt durch B vom 17. September 2014 (OS 69, 510; ABl 2014-09-26). In
+Kraft seit 1. Januar 2015.
+6 Fassung gemäss B vom 17. September 2014 (OS 69, 510; ABl 2014-09-26). In
+Kraft seit 1. Januar 2015.
 2
 
-1. 4. 13 - 80
+1. 1. 15 - 87
 
 9
