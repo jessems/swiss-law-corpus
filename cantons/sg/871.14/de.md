@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "871.14"
 title: "Beschluss des Interkantonalen Organs betreffend Brandschutzvorschriften"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/70726/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/70730/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14010"
 format: "pdf"
 ---
@@ -15,56 +15,63 @@ Gesetzessammlung des Kantons St.Gallen
 
 Beschluss des Interkantonalen Organs betreffend
 Brandschutzvorschriften
-vom 10. Juni 2004 (Stand 1. Januar 2005)
+vom 18. September 2014 (Stand 1. Januar 2015)
 
-Das Interkantonale Organ
-gestützt auf Art. 6 Abs. 1 in Verbindung mit Art. 3 der Interkantonalen Vereinba rung zum Abbau technischer Handelshemmnisse vom 23. Oktober 19981
+Das Interkantonale Organ technische Handelshemmnisse
+gestützt auf Art. 6 Abs. 1 in Verbindung mit Art. 3 der Interkantonalen Vereinbarung zum Abbau technischer Handelshemmnisse IVTH vom 23. Oktober 19981
 beschliesst:2
 Ziff. 1
-Folgende Brandschutzvorschriften werden für verbindlich erklärt:
-a) Brandschutznorm (Fassung 26.3./8.4.2003);
-b) Brandschutzrichtlinie «Brandverhütung, Sicherheit in Betrieben und auf Baustellen» (Fassung 26.3./8.4.2003);
-c) Brandschutzrichtlinie «Baustoffe und Bauteile – Klassierung» (Fassung
-26.3./8.4.2003);
-d) Brandschutzrichtlinie «Verwendung brennbarer Baustoffe» (Fassung
-26.3./8.4.2003);
-e) Brandschutzrichtlinie «Tragwerke» (Fassung 26.3./8.4.2003);
-f) Brandschutzrichtlinie
-«Schutzabstände,
-Brandabschnitte»
-(Fassung
-26.3./8.4.2003);
-g) Brandschutzrichtlinie «Flucht- und Rettungswege» (Fassung 26.3./8.4.2003);
-h) Brandschutzrichtlinie «Kennzeichnung von Fluchtwegen, Sicherheitsbeleuchtung, Sicherheitsversorgung» (Fassung 26.3./8.4.2003);
-i) Brandschutzrichtlinie «Löscheinrichtungen» (Fassung 26.3./8.4.2003);
-j) Brandschutzrichtlinie «Sprinkleranlagen» (Fassung 26.3./8.4.2003);
-k) Brandschutzrichtlinie «Brandmeldeanlagen» (Fassung 26.3./8.4.2003);
-l) Brandschutzrichtlinie «Gasmeldeanlagen» (Fassung 26.3./8.4.2003);
-m) Brandschutzrichtlinie «Rauch- und Wärmeabzugsanlagen» (Fassung
-26.3./8.4.2003);
-n) Brandschutzrichtlinie «Blitzschutzanlagen» (Fassung 26.3./8.4.2003);
-o) Brandschutzrichtlinie «Aufzugsanlagen» (Fassung 26.3./8.4.2003);
-p) Brandschutzrichtlinie «Wärmetechnische Anlagen» (Fassung 26.3./8.4.2003);
+Folgende revidierte Brandschutzvorschriften VKF werden für verbindlich erklärt:
+a) Brandschutznorm (1_15de/1.1.2015);
+b) Brandschutzrichtlinie «Begriffe und Definitionen» (10_15de/1.1.2015);
+c) Brandschutzrichtlinie
+«Qualitätssicherung
+im
+Brandschutz»
+(11_15de/1.1.2015);
+d) Brandschutzrichtlinie «Brandverhütung und organisatorischer Brandschutz»
+(12_15de/1.1.2015);
+e) Brandschutzrichtlinie «Baustoffe und Bauteile» (13_15de/1.1.2015);
+f) Brandschutzrichtlinie «Verwendung von Baustoffen» (14_15de/1.1.2015);
+g) Brandschutzrichtlinie «Brandschutzabstände Tragwerke Brandabschnitte»
+(15_15de/1.1.2015);
+h) Brandschutzrichtlinie «Flucht- und Rettungswege» (16_15de/1.1.2015);
+i) Brandschutzrichtlinie «Kennzeichnung von Fluchtwegen Sicherheitsbeleuchtung Sicherheitsstromversorgung» (17_15de/1.1.2015);
+j) Brandschutzrichtlinie «Löscheinrichtungen» (18_15de/1.1.2015);
+k) Brandschutzrichtlinie «Sprinkleranlagen» (19_15de/1.1.2015);
+l) Brandschutzrichtlinie «Brandmeldeanlagen» (20_15de/1.1.2015);
+m) Brandschutzrichtlinie
+«Rauchund
+Wärmeabzugsanlagen»
+(21_15de/1.1.2015);
+n) Brandschutzrichtlinie «Blitzschutzsysteme» (22_15de/1.1.2015);
+o) Brandschutzrichtlinie «Beförderungsanlagen» (23_15de/1.1.2015);
+p) Brandschutzrichtlinie «Wärmetechnische Anlagen» (24_15de/1.1.2015);
+q) Brandschutzrichtlinie «Lufttechnische Anlagen» (25_15de/1.1.2015);
 1
 
 1
 2
 
 sGS 552.531.
-In Vollzug ab 1. Januar 2005.
+In Vollzug ab 1. Januar 2015.
 
-nGS 40–19
+nGS 2015-045
 
 871.14
-q) Brandschutzrichtlinie «Lufttechnische Anlagen» (Fassung 26.3./8.4.2003);
-r) Brandschutzrichtlinie «Gefährliche Stoffe» (Fassung 26.3./8.4.2003);
-s) Brandschutzrichtlinie «Brennbare Flüssigkeiten» (Fassung 26.3./8.4.2003).
-Ziff. 2
-1
+r)
+s)
+t)
 
 2
 
-Dieser Erlass wird ab 1. Januar 2005 angewendet.
+Brandschutzrichtlinie «Gefährliche Stoffe» (26_15de/1.1.2015);
+Brandschutzrichtlinie
+«Nachweisverfahren
+im
+Brandschutz»
+(27_15de/1.1.2015);
+Brandschutzrichtlinie «Anerkennungsverfahren» (28_15de/1.1.2015).
 
 871.14
 
@@ -76,16 +83,16 @@ Erlass
 Grunderlass
 
 nGS-Fundstelle
-40–19
+2015-045
 
 Erlassdatum Vollzugsbeginn
-10.06.2004
-01.01.2005
+18.09.2014
+01.01.2015
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum Vollzugsbeginn
-10.06.2004
-01.01.2005
+18.09.2014
+01.01.2015
 
 Bestimmung
 Erlass
@@ -94,6 +101,6 @@ Erlass
 Grunderlass
 
 nGS-Fundstelle
-40–19
+2015-045
 
 3
