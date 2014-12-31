@@ -4,8 +4,8 @@ sr: "632.911"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/159"
 title: "Ordonnance du 16 mars 2007 fixant les droits de douane préférentiels en faveur des pays en développement (Ordonnance sur les préférences tarifaires)"
 lang: "fr"
-version: "2014-08-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20140829/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-159-20140829-fr-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-159-20150101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ en faveur des pays en développement
 632.911
 
 (Ordonnance sur les préférences tarifaires)
-du 16 mars 2007 (Etat le 29 août 2014)
+du 16 mars 2007 (Etat le 1er janvier 2015)
 
 Le Conseil fédéral suisse,
 vu l’art. 1, al. 1, de la loi du 9 octobre 1981 sur les préférences tarifaires1,
@@ -60,8 +60,8 @@ RS 632.91
 2
 RS 632.10
 3
-RS 946.39. Le renvoi a été adapté en application de l’art. 12 al. 2 de la Loi du 18 juin
-2004 sur les publications officielles (RS 170.512).
+RS 946.39. Le renvoi a été adapté en application de l’art. 12 al. 2 de la L du 18 juin 2004
+sur les publications officielles (RS 170.512).
 4
 Nouvelle teneur selon le ch. I de l’O du 7 déc. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 7053).
@@ -232,22 +232,14 @@ Annexe 113
 (art. 2, 5, al. 4, 6, al. 1 et 2)
 
 Liste des pays et des territoires en développement
-Colonne A:
-Colonne B:
-Colonne C:
-Colonne D:
-Colonne E:
-
-Code ISO du pays
-Nom du pays
-Pays relevant du régime spécial en faveur des pays les moins
-avancés (art. 6, al. 1)
-Pays qui ont adhéré à une initiative internationale de désendettement
-et qui ne sont pas encore désendettés (art. 6, al. 2)
-Suspension de préférences tarifaires
-(art. 5, al. 4; art. 2, al. 1 de la loi du 9 oct. 1981 sur les préférences
-tarifaires)
-
+Colonne A: Code ISO du pays
+Colonne B: Nom du pays
+Colonne C: Pays relevant du régime spécial en faveur des pays les moins avancés
+(art. 6, al. 1)
+Colonne D: Pays qui ont adhéré à une initiative internationale de désendettement et
+qui ne sont pas encore désendettés (art. 6, al. 2)
+Colonne E: Suspension de préférences tarifaires (art. 5, al. 4; art. 2, al. 1 de la loi
+du 9 oct. 1981 sur les préférences tarifaires)
 A
 
 B
@@ -261,7 +253,6 @@ AM
 AO
 AR
 AZ
-BA
 BD
 BF
 BI
@@ -276,7 +267,6 @@ Arménie
 Angola
 Argentine
 Azerbaïdjan
-Bosnie et Herzégovine
 Bangladesh
 Burkina Faso
 Burundi
@@ -304,7 +294,6 @@ CF
 D E
 
 X
-
 X
 X
 X
@@ -321,9 +310,9 @@ X
 X
 
 Nouvelle teneur selon le ch. I de l’O du 15 août 2012 (RO 2012 4331). Mise à jour selon
-le ch. I de l’O du 17 sept. 2010 (RO 2010 4097, 2014 1463), le ch. I al. 1 de l’O du 6 juin
-2014 (RO 2014 1573) et le ch. I de l’O du 20 août 2014, en vigueur depuis le 29 août
-2014 (RO 2014 2749).
+le ch. I de l’O du 17 sept. 2010 (RO 2010 4097, 2014 1463), le ch. I de l’O du
+20 août 2014 (RO 2014 2749) et le ch. I al. 1 de l’O du 6 juin 2014, en vigueur depuis le
+1er janvier 2015 (RO 2014 1573 4499).
 
 5
 
@@ -773,8 +762,7 @@ exempt
 Nouvelle teneur selon le ch. II al. 1 de l’O du 25 mars 2009 (RO 2009 1149). Mise à jour
 selon le ch. I al. 2 de l’O du 10 juin 2011 (RO 2011 2541), le ch. 11 de l’annexe 3 à
 l’O du 22 juin 2011 modifiant le tarif des douanes (RO 2011 3331) et le ch. I al. 2 de l’O
-du 6 juin 2014, en vigueur depuis le 1er juil. 2014 (RO 2014 1573). L’entrée en vigueur
-de la mod. concernant la Bosnie et Herzégovine sera fixée ultérieurement.
+du 6 juin 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 1573).
 RS 632.10 annexe
 
 9

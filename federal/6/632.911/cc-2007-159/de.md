@@ -4,8 +4,8 @@ sr: "632.911"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/159"
 title: "Verordnung vom 16. März 2007 über die Präferenz-Zollansätze zugunsten der Entwicklungsländer (Zollpräferenzenverordnung)"
 lang: "de"
-version: "2014-08-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20140829/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-159-20140829-de-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20150101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-159-20150101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ zugunsten der Entwicklungsländer
 632.911
 
 (Zollpräferenzenverordnung)
-vom 16. März 2007 (Stand am 29. August 2014)
+vom 16. März 2007 (Stand am 1. Januar 2015)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 1 Absatz 1 des Zollpräferenzengesetzes vom 9. Oktober 19811,
@@ -259,7 +259,6 @@ AM
 AO
 AR
 AZ
-BA
 BD
 BF
 BI
@@ -274,7 +273,6 @@ Armenien
 Angola
 Argentinien
 Aserbaidschan
-Bosnien und Herzegowina
 Bangladesch
 Burkina Faso
 Burundi
@@ -293,13 +291,13 @@ Bhutan
 Belarus
 Belize
 Demokratische Republik
+Kongo
 
 13
 
 D E
 
 X
-
 X
 X
 X
@@ -315,67 +313,23 @@ X
 X
 
 Fassung gemäss Ziff. I der V vom 15. Aug. 2012 (AS 2012 4331). Bereinigt gemäss
-Ziff. I der V vom 17. Sept. 2010 (AS 2010 4097, 2014 1463), Ziff. I Abs. 1 der V vom
-6. Juni 2014 (AS 2014 1573) und Ziff. I der V vom 20. Aug. 2014, in Kraft seit
-29. Aug. 2014 (AS 2014 2749).
+Ziff. I der V vom 17. Sept. 2010 (AS 2010 4097, 2014 1463), Ziff. I der V vom
+20. Aug. 2014 (AS 2014 2749) und Ziff. I Abs. 1 der V vom 6. Juni 2014
+(AS 2014 1573), in Kraft seit 1. Jan. 2015 (AS 2014 4499).
 
 5
 
 632.911
 
+Zolltarife
+
 A
 
 B
 
-Zolltarife
-
 C
 
-D E
-
-Kongo
 CF
-CG
-CI
-CK
-CM
-CU
-CV
-DJ
-DM
-DO
-DZ
-EC
-ER
-ET
-FJ
-FM
-GA
-GD
-GE
-GH
-GM
-GN
-GQ
-GT
-GW
-GY
-HN
-HT
-ID
-IN
-IQ
-IR
-JM
-KE
-KG
-KH
-KI
-KM
-KN
-KP
-
-6
 
 Zentralafrikanische
 Republik
@@ -420,6 +374,51 @@ St. Kitts und Nevis
 Demokratische Volksrepublik Korea
 
 X
+
+CG
+CI
+CK
+CM
+CU
+CV
+DJ
+DM
+DO
+DZ
+EC
+ER
+ET
+FJ
+FM
+GA
+GD
+GE
+GH
+GM
+GN
+GQ
+GT
+GW
+GY
+HN
+HT
+ID
+IN
+IQ
+IR
+JM
+KE
+KG
+KH
+KI
+KM
+KN
+KP
+
+6
+
+D E
+
 X
 
 X
@@ -447,6 +446,8 @@ Die Präferenzansätze der
 Kapitel 50–64 des schweizerischen
 Zolltarifs (Spinnstoffe, Waren daraus
 und Schuhe) sowie der Nrn. 9405.9912
+(Lampenschirme) und ex 9619.0000
+(hygienische Binden und Tampons,
 
 632.911
 
@@ -460,8 +461,6 @@ C
 
 D E
 
-(Lampenschirme) und ex 9619.0000
-(hygienische Binden und Tampons,
 Windeln für Kleinkinder und ähnliche
 Waren aus Spinnstoffen) sind auf
 Waren mit Ursprung in diesem Land
@@ -504,6 +503,8 @@ NU
 PG
 PH
 PK
+PW
+PY
 
 Kasachstan
 Laos
@@ -533,6 +534,8 @@ Niue
 Papua-Neuguinea
 Philippinen
 Pakistan
+Palau
+Paraguay
 
 X
 X
@@ -550,12 +553,14 @@ X
 
 632.911
 
+Zolltarife
+
 A
 
 B
 
-PW
-PY
+C
+
 RW
 SB
 SC
@@ -584,8 +589,6 @@ UY
 UZ
 VC
 
-Palau
-Paraguay
 Ruanda
 Salomoninseln
 Seychellen
@@ -624,6 +627,9 @@ Jemen
 Sambia
 Simbabwe
 
+X
+X
+
 VE
 VN
 VU
@@ -636,14 +642,8 @@ ZW
 
 8
 
-Zolltarife
-
-C
-
 D E
 
-X
-X
 X
 
 X
@@ -773,8 +773,7 @@ frei
 Fassung gemäss Ziff. II Abs. 1 der V vom 25. März 2009 (AS 2009 1149). Bereinigt
 gemäss Ziff. I Abs. 2 der V vom 10. Juni 2011 (AS 2011 2541), Anhang 3 Ziff. 11 der V
 vom 22. Juni 2011 über die Änderung des Zolltarifs (AS 2011 3331) und Ziff. I Abs. 2
-der V vom 6. Juni 2014, in Kraft seit 1. Juli 2014 (AS 2014 1573). Das Inkrafttreten der
-Änd. betreffend Bosnien und Herzegowina wird zu einem späteren Zeitpunkt festgelegt.
+der V vom 6. Juni 2014, in Kraft seit 1. Jan. 2015 (AS 2014 1573 4499).
 SR 632.10 Anhang
 
 9
