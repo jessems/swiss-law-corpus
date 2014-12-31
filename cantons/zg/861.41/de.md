@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "861.41"
 title: "Verordnung zum Sozialhilfegesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/861.41/versions/838/show_as_json"
+version: "2015-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/861.41/versions/1372/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20984"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Sozialhilfegesetz
 
 (Sozialhilfeverordnung)
 
-Vom 20. Dezember 1983 (Stand 1. Januar 2011)
+Vom 20. Dezember 1983 (Stand 1. Januar 2015)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -61,13 +61,95 @@ beschliesst:
 
 ###### § 8 \* …
 
-# 2. Ausmass und Arten der Unterstützung
+# 2. Ausgestaltung und Arten der Unterstützung \*
 
-###### § 9 \* Ausgestaltung und Ausmass der Unterstützung
+###### § 9 \* Anwendbarkeit der SKOS-Richtlinien \*
 
 <sup>1</sup> Die Ausgestaltung und das Ausmass der Unterstützung (§§ 20 und 29 SHG) richten sich nach den Richtlinien der Schweizerischen Konferenz für Sozialhilfe (SKOS-Richtlinien).
 
 <sup>2</sup> Der Regierungsrat kann ergänzende und präzisierende Vorschriften zu den SKOS-Richtlinien erlassen oder festlegen, dass bestimmte Teile nicht anwendbar sind.
+
+## 2.1. Einkommensfreibeträge und Integrationszulagen \*
+
+###### § 9a \* Einkommensfreibeträge für Erwerbstätige
+
+<sup>1</sup> Erwerbstätige mit Unterstützungsanspruch erhalten einen vom Beschäftigungsumfang abhängigen Einkommensfreibetrag.
+
+<sup>2</sup> Der Einkommensfreibetrag wird bei der Bemessung des Unterstützungsanspruchs bedarfseitig angerechnet.
+
+<sup>3</sup> Für Erwerbstätige im ersten Arbeitsmarkt, die das 25. Altersjahr vollendet haben, werden die Einkommensfreibeträge wie folgt festgelegt:
+
+| Beschäftigungsumfang (100 Prozent = 180 oder mehr Stunden pro Monat) | Einkommensfreibetrag (pro Person und Monat) |
+|---|---|
+| bis 10 Prozent | 120 Franken |
+| 20 Prozent | 192 Franken |
+| 30 Prozent | 264 Franken |
+| 40 Prozent | 336 Franken |
+| 50 Prozent | 396 Franken |
+| 60 Prozent | 444 Franken |
+| 70 Prozent | 492 Franken |
+| 80 Prozent | 528 Franken |
+| 90 Prozent | 564 Franken |
+| 100 Prozent | 600 Franken |
+
+<sup>4</sup> Für Erwerbstätige zwischen dem vollendeten 16. und dem vollendeten 25. Altersjahr betragen die Einkommensfreibeträge die Hälfte des Betrags nach Abs. 3.
+
+###### § 9b \* Integrationszulage während der Dauer von Lehrverhältnissen
+
+<sup>1</sup> Zwischen dem vollendeten 16. und dem vollendeten 25. Altersjahr wird während der Dauer eines Lehrverhältnisses eine Integrationszulage ausbezahlt.
+
+<sup>2</sup> Die Integrationszulage beträgt:
+
+- a) im 1. Lehrjahr: 150 Franken
+- b) im 2. Lehrjahr: 200 Franken
+- c) im 3. Lehrjahr: 250 Franken
+- d) im 4. Lehrjahr: 300 Franken
+
+###### § 9c \* Integrationszulage für Nichterwerbstätige
+
+<sup>1</sup> Nichterwerbstätige, die namentlich an einem Integrations-, Beschäftigungs- oder Qualifikationsprogramm teilnehmen oder ein Praktikum absolvieren (Integrationsleistung), erhalten eine Integrationszulage.
+
+<sup>2</sup> Die Integrationszulage beträgt:
+
+- a) mindestens 150 Franken und höchstens 300 Franken monatlich;
+- b) für Nichterwerbstätige zwischen dem vollendeten 16. und dem vollendeten 25. Altersjahr die Hälfte des Betrags nach Abs. 2 Bst. a.
+
+###### § 9d \* Integrationszulage für nichterwerbstätige Alleinerziehende
+
+<sup>1</sup> Alleinerziehende, die wegen ihrer Betreuungsaufgaben weder eine Erwerbstätigkeit ausüben noch eine Integrationsleistung erbringen können, erhalten eine Integrationszulage von 200 Franken monatlich.
+
+<sup>2</sup> Die Zulage wird bis zum vollendeten 3. Altersjahr des Kindes ausgerichtet.
+
+<sup>3</sup> Bei nachweislich erhöhtem Betreuungsaufwand des Kindes wird die Zulage bis maximal zum vollendeten 6. Altersjahr ausgerichtet.
+
+###### § 9e \* Minimale Integrationszulage
+
+<sup>1</sup> Nichterwerbstätige, die trotz nachgewiesenen Bemühungen nicht in der Lage sind, eine Integrationsleistung zu erbringen, erhalten eine minimale Integrationszulage von 100 Franken monatlich.
+
+<sup>2</sup> Für Nichterwerbstätige zwischen dem vollendeten 16. und dem vollendeten 25. Altersjahr beträgt die minimale Integrationszulage 50 Franken monatlich.
+
+###### § 9f \* Berücksichtigung der Integrationszulagen
+
+<sup>1</sup> Ist das Einkommen einer Person höher als deren Bedarf zuzüglich Einkommensfreibetrag und Integrationszulagen, sind Unterstützungsleistungen ausgeschlossen.
+
+###### § 9g \* Obergrenze der kumulierten Einkommensfreibeträge und Integrationszulagen
+
+<sup>1</sup> Die Obergrenze der kumulierten Einkommensfreibeträge und Integrationszulagen wird auf 850 Franken pro Haushalt und Monat festgelegt.
+
+## 2.2. Auflagen und Weisungen \*
+
+###### § 9h \* Sicherstellung der zweckmässigen Verwendung von Unterstützungsleistungen
+
+<sup>1</sup> Die zuständige Behörde erteilt im Einzelfall Auflagen und Weisungen zur Sicherstellung der zweckmässigen Verwendung von Unterstützungsleistungen und zum Schutz der Angehörigen.
+
+<sup>2</sup> Bei der Unterstützung von Familien mit einem oder mehreren Kindern kann insbesondere die Hinterlegung von Motorfahrzeug-Kontrollschildern verlangt werden, wenn der Betrieb des Motorfahrzeuges eine zweckwidrige Verwendung der Unterstützung darstellt.
+
+<sup>3</sup> Von einer solchen Auflage ist abzusehen, wenn:
+
+- a) die Betroffenen aus beruflichen oder gesundheitlichen Gründen auf ein Motorfahrzeug angewiesen sind;
+- b) die Unterstützungsdauer weniger als sechs Monate beträgt.
+
+## 2.3. Weitere Bestimmungen \*
 
 ###### § 10 Nothilfe
 
@@ -182,6 +264,19 @@ GS 22, 437
 | 16.11.2010 | 01.01.2011 | § 22 | aufgehoben | GS 30, 691 |
 | 16.11.2010 | 01.01.2011 | § 23 | aufgehoben | GS 30, 691 |
 | 16.11.2010 | 01.01.2011 | § 24 | aufgehoben | GS 30, 691 |
+| 23.09.2014 | 01.01.2015 | Titel 2. | geändert | GS 2014/053 |
+| 23.09.2014 | 01.01.2015 | § 9 | Titel geändert | GS 2014/053 |
+| 23.09.2014 | 01.01.2015 | Titel 2.1. | eingefügt | GS 2014/053 |
+| 23.09.2014 | 01.01.2015 | § 9a | eingefügt | GS 2014/053 |
+| 23.09.2014 | 01.01.2015 | § 9b | eingefügt | GS 2014/053 |
+| 23.09.2014 | 01.01.2015 | § 9c | eingefügt | GS 2014/053 |
+| 23.09.2014 | 01.01.2015 | § 9d | eingefügt | GS 2014/053 |
+| 23.09.2014 | 01.01.2015 | § 9e | eingefügt | GS 2014/053 |
+| 23.09.2014 | 01.01.2015 | § 9f | eingefügt | GS 2014/053 |
+| 23.09.2014 | 01.01.2015 | § 9g | eingefügt | GS 2014/053 |
+| 23.09.2014 | 01.01.2015 | Titel 2.2. | eingefügt | GS 2014/053 |
+| 23.09.2014 | 01.01.2015 | § 9h | eingefügt | GS 2014/053 |
+| 23.09.2014 | 01.01.2015 | Titel 2.3. | eingefügt | GS 2014/053 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -202,7 +297,20 @@ GS 22, 437
 | § 6 Abs. 4 | 27.11.2007 | 01.01.2008 | aufgehoben | GS 29, 475 |
 | § 7 | 27.11.2007 | 01.01.2008 | aufgehoben | GS 29, 475 |
 | § 8 | 27.11.2007 | 01.01.2008 | aufgehoben | GS 29, 475 |
+| Titel 2. | 23.09.2014 | 01.01.2015 | geändert | GS 2014/053 |
 | § 9 | 27.11.2007 | 01.01.2008 | totalrevidiert | GS 29, 475 |
+| § 9 | 23.09.2014 | 01.01.2015 | Titel geändert | GS 2014/053 |
+| Titel 2.1. | 23.09.2014 | 01.01.2015 | eingefügt | GS 2014/053 |
+| § 9a | 23.09.2014 | 01.01.2015 | eingefügt | GS 2014/053 |
+| § 9b | 23.09.2014 | 01.01.2015 | eingefügt | GS 2014/053 |
+| § 9c | 23.09.2014 | 01.01.2015 | eingefügt | GS 2014/053 |
+| § 9d | 23.09.2014 | 01.01.2015 | eingefügt | GS 2014/053 |
+| § 9e | 23.09.2014 | 01.01.2015 | eingefügt | GS 2014/053 |
+| § 9f | 23.09.2014 | 01.01.2015 | eingefügt | GS 2014/053 |
+| § 9g | 23.09.2014 | 01.01.2015 | eingefügt | GS 2014/053 |
+| Titel 2.2. | 23.09.2014 | 01.01.2015 | eingefügt | GS 2014/053 |
+| § 9h | 23.09.2014 | 01.01.2015 | eingefügt | GS 2014/053 |
+| Titel 2.3. | 23.09.2014 | 01.01.2015 | eingefügt | GS 2014/053 |
 | § 10 Abs. 1 | 27.11.2007 | 01.01.2008 | geändert | GS 29, 475 |
 | § 10 Abs. 5 | 27.01.2009 | 01.07.2009 | eingefügt | GS 30, 99 |
 | § 11 Abs. 1 | 27.11.2007 | 01.01.2008 | geändert | GS 29, 475 |
