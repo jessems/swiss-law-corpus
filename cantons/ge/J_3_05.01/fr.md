@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 3 05.01"
 title: "Règlement d’exécution de la loi d’application de la loi fédérale sur l’assurance-maladie"
 lang: "fr"
-version: "2014-09-06"
-source: "https://www.lexfind.ch/tolv/176769/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/176771/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31537"
 format: "pdf"
 ---
@@ -132,22 +132,29 @@ matière sur des demandes présentées hors délai.
 Art. 10B(16) Limites de revenu
 1 En application de l'article 21, alinéa 1, de la loi, le revenu annuel déterminant ne doit pas dépasser les montants suivants :
 a) Groupe A
-assuré seul, sans charge légale 18 000 F
+assuré seul, sans charge légale
+
+18 000 F
+
 couple, sans charge légale
 
 29 000 F
 
 b) Groupe B
-assuré seul, sans charge légale 29 000 F
+assuré seul, sans charge légale
+
+29 000 F
+
 couple, sans charge légale
 
 47 000 F
 
 c) Groupe C
-assuré seul, sans charge légale 38 000 F
+assuré seul, sans charge légale
 couple, sans charge légale
 
-61 000 F
+38 000 F
+61 000 F(29)
 
 2 Ces limites sont majorées de 6 000 F par charge légale.
 3 En application de l'article 21, alinéa 4, de la loi, des subsides destinés à la réduction des primes des enfants mineurs à charge sont accordés si le revenu déterminant ne dépasse pas
@@ -171,9 +178,15 @@ assuré seul ou couple, avec une charge légale 82 000 F(17)
 6 Ces limites sont majorées de 6 000 F par charge légale supplémentaire. (17)
 Art. 11(17) Montant des subsides
 1 Le montant des subsides est de :
-– Groupe A 90 F par mois
-– Groupe B 70 F par mois
-– Groupe C 40 F par mois
+– Groupe A
+
+90 F par mois
+
+– Groupe B
+
+70 F par mois
+
+– Groupe C 30 F par mois(29)
 2 Pour la réduction des primes de chaque enfant mineur à charge, le montant des subsides est le suivant :
 – Groupes A, B, C ou D1 :
 il couvre le montant de la prime mensuelle, mais s'élève au maximum à :
@@ -181,13 +194,11 @@ il couvre le montant de la prime mensuelle, mais s'élève au maximum à :
 100 F par mois
 
 – Groupe D2 :
-
-75 F par mois
-
 – Groupe D3 :
 il est égal à la moitié de la prime moyenne cantonale fixée par le Département fédéral de l'intérieur, arrondie au franc supérieur, mais s'élève au minimum à :
 
-50 F par mois
+75 F par mois
+50 F par mois(29)
 
 3 Pour les jeunes assurés majeurs visés par l'article 20, alinéa 3, lettre b, de la loi, le montant des subsides est égal à la moitié de la prime moyenne cantonale fixée par le
 Département fédéral de l'intérieur, arrondie au franc supérieur.
@@ -270,7 +281,7 @@ demande écrite adressée au service.
 
 2 Le subside suivant est accordé :
 a) pour les assurés bénéficiant de subsides en application de l'article 10B, alinéa 1, il correspond au subside accordé pour la réduction des primes des enfants mineurs des
-assurés des groupes A, B ou C;
+assurés des groupes A, B ou C;(29)
 b) pour les assurés bénéficiant de subsides en application de l'article 10B, alinéa 3, un subside supplémentaire est accordé d'un montant identique à celui déjà accordé pour la
 réduction des primes des enfants du groupe familial.
 3 L'article 13B s'applique par analogie aux assurés non bénéficiaires de subsides dont le groupe familial s'agrandit en cours d'année d'un ou de plusieurs enfants mineurs à charge. (26)
@@ -348,8 +359,8 @@ justice(21).
 
 Chapitre V(7) Dispositions finales et transitoires(11)
 Art. 19(7) Clause abrogatoire
-Le règlement transitoire d’application de la loi fédérale sur l’assurance-maladie, du 22 novembre 1995, est abrogé.
 
+Le règlement transitoire d’application de la loi fédérale sur l’assurance-maladie, du 22 novembre 1995, est abrogé.
 Art. 20(7) Entrée en vigueur
 Le présent règlement entre en vigueur le 1 er janvier 1998.
 Art. 21(22) Dispositions transitoires
@@ -446,8 +457,12 @@ Entrée en vigueur
 09.04.2014
 
 27.08.2014
+24.09.2014
+04.02.2015
 
 06.09.2014
+01.01.2015
+01.01.2015
 
 Modifications :
 1. n.t. : 11/2
@@ -488,3 +503,5 @@ n.t. : 8A/d, 11B (note)
 26. n. : (d.: 13A-13D >> 13B-13E) 13A;
 n.t. : 10/7, 11C/1, 12 (note), 12/2, 13, 13C/3, 13D, 13E
 27. n.t. : 10/6, 11C/1, 11C/2, 12/2, 13/2, 13A/2, 13B/3, 13B/4, 13E/3
+28. n.t. : 10B/1, 11/1, 11/2, 13C/2a
+29. n.t. : 10B/1, 11/1, 11/2, 13C/2a
