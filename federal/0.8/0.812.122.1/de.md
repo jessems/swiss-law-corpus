@@ -4,14 +4,13 @@ sr: "0.812.122.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238"
 title: "Übereinkommen vom 16. November 1989 gegen Doping (mit Anhang)"
 lang: "de"
-version: "2014-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238/20140901/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1238_1238_1238-20140901-de-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238/20150101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1238_1238_1238-20150101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Übersetzung1
-
 0.812.122.1
+Übersetzung1
 
 Übereinkommen
 gegen Doping
@@ -20,7 +19,7 @@ Von der Bundesversammlung genehmigt am 22. September 19922
 Schweizerische Ratifikationsurkunde hinterlegt am 5. November 1992
 In Kraft getreten für die Schweiz am 1. Januar 1993
 
-(Stand am 1. September 2014)
+(Stand am 1. Januar 2015)
 
 Präambel
 Die Mitgliedstaaten des Europarats, die anderen Vertragsstaaten
@@ -42,8 +41,6 @@ Sports für Alle», enthalten sind;
 eingedenk der von den internationalen Sportorganisationen angenommenen Vorschriften, Leitlinien und Erklärungen gegen Doping;
 in Anbetracht dessen, dass staatliche Behörden und freiwillige Sportorganisationen
 einander ergänzende Verantwortung im Kampf gegen Doping im Sport tragen, insbesondere für die Gewähr, dass Sportveranstaltungen ordnungsgemäss und gestützt
-auf den Grundsatz des fairen Spiels durchgeführt werden, sowie für den Schutz der
-Gesundheit derjenigen, die an diesen Sportveranstaltungen teilnehmen;
 AS 1993 1238; BBl 1992 II 1345
 1
 Der Originaltext findet sich unter der gleichen Nummer in der französischen
@@ -61,6 +58,8 @@ Organisation der Vereinten Nationen für Erziehung, Wissenschaft und Kultur.
 
 Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
 
+auf den Grundsatz des fairen Spiels durchgeführt werden, sowie für den Schutz der
+Gesundheit derjenigen, die an diesen Sportveranstaltungen teilnehmen;
 in der Erkenntnis, dass diese Behörden und Organisationen zu diesem Zweck auf
 allen geeigneten Ebenen zusammenarbeiten müssen;
 unter Hinweis auf die Entschliessungen über Doping, die von der Konferenz der für
@@ -106,14 +105,14 @@ Sportorganisationen verboten wurden und in Listen aufgeführt sind, welche
 nach Artikel 11 Absatz 1 Buchstabe b von der beobachtenden Begleitgruppe
 bestätigt wurden;
 
+Übereink. gegen Doping
+
 c)
+
+0.812.122.1
 
 bedeutet «Sportler und Sportlerinnen» die Personen, die regelmässig an
 Sportveranstaltungen teilnehmen.
-
-Übereinkommen gegen Doping
-
-0.812.122.1
 
 (2) Bis eine Liste der verbotenen pharmakologischen Gruppen von Dopingwirkstoffen und Dopingmethoden von der beobachtenden Begleitgruppe nach Artikel 11
 Absatz 1 Buchstabe b bestätigt wird, gilt die Bezugsliste im Anhang zu diesem
@@ -161,6 +160,7 @@ die Durchführung von Dopingkontrollen durch ihre nationalen Sportorganisationen
 3
 
 0.812.122.1
+
 d)
 
 Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
@@ -216,7 +216,7 @@ medizinischen Bereich Tätigen wird in diesen Erziehungsprogrammen die Bedeutung
 
 4
 
-Übereinkommen gegen Doping
+Übereink. gegen Doping
 
 0.812.122.1
 
@@ -338,7 +338,7 @@ auf internationaler Ebene die in Artikel 4 Absatz 1 genannten Ziele zu erreichen
 sein, die für die Einrichtung eigener Laboratorien notwendigen Erfahrungen, Kenntnisse und Techniken zu erwerben.
 6
 
-Übereinkommen gegen Doping
+Übereink. gegen Doping
 
 Art. 9
 
@@ -435,7 +435,7 @@ Vertragsparteien dem Generalsekretär ihre Annahme der Änderung mitgeteilt habe
 
 8
 
-Übereinkommen gegen Doping
+Übereink. gegen Doping
 
 0.812.122.1
 
@@ -540,7 +540,7 @@ i)
 jede andere Handlung, Notifikation oder Mitteilung im Zusammenhang mit
 diesem Übereinkommen.
 
-Übereinkommen gegen Doping
+Übereink. gegen Doping
 
 0.812.122.1
 
@@ -559,8 +559,8 @@ Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
 
 Anhang6
 
-Liste der verbotenen Wirkstoffe und Methoden 2014/Welt-AntiDoping-Code: Jederzeit verbotene Wirkstoffe und Methoden (in
-und ausserhalb von Wettkämpfen)
+Liste der verbotenen Wirkstoffe und Methoden 2015/Welt-AntiDoping-Code: Jederzeit verbotene Wirkstoffe und Methoden
+(in und ausserhalb von Wettkämpfen)
 
 6
 
@@ -568,11 +568,11 @@ und ausserhalb von Wettkämpfen)
 
 Dieser Anhang wird in der AS nicht veröffentlicht und ist daher in der vorliegenden
 Sammlung nicht enthalten. Er ist beim Bundesamt für Sport BASPO, 2532 Magglingen,
-erhältlich (siehe 2013 841, 2014 895 2945).
+erhältlich (AS 2015 43).
 
 0.812.122.1
 
-Übereinkommen gegen Doping
+Übereink. gegen Doping
 
 Geltungsbereich am 19. Dezember 20117
 Vertragsstaaten
