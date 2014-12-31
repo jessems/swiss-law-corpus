@@ -3,14 +3,14 @@ jurisdiction: "NW"
 number: "421.1"
 title: "Einführungsgesetz zur Bundesgesetzgebung über den Zivilschutz"
 lang: "de"
-version: "2014-11-01"
-source: "https://www.lexfind.ch/tolv/65720/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/65724/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12729"
 format: "pdf"
 ---
 
-421.1 Einführungsgesetz zur Bundesgesetzgebung über den Zivilschutz (Zivilschutzgesetz, kZSG
-14 )
+421.1 Einführungsgesetz zur Bundesgesetzgebung über den Zivilschutz (Kantonales
+Zivilschutzgesetz, kZSG 15 )
 vom 22. Oktober 2003 1
 Der Landrat von Nidwalden,
 gestützt auf Art. 60 der Kantonsverfassung, in Ausführung des Bundesgesetzes vom 4. Oktober 2002 über den
@@ -51,9 +51,9 @@ Zusammenarbeit im Bevölkerungsschutz
 und Massnahmen des Bundes und der Kantone zur Zusammenarbeit mit den Partnerorganisationen des
 Bevölkerungsschutzes gemäss Art. 3 BZG sowie die Massnahmen der Gemeinden zur Schadenbegrenzung und bewältigung.
 2 Die Zusammenarbeit der kantonalen und kommunalen Behörden und Instanzen bei Katastrophen richtet sich nach
-Art. 12–19 des Gesetzes über den Katastropheneinsatz (Katastropheneinsatzgesetz, KatEG) 15 . 14
+Art. 12–19 des Gesetzes über den Katastropheneinsatz (Katastropheneinsatzgesetz, KatEG) 3 . 14
 3 Die nachbarliche und regionale Katastrophenhilfe sowie die Sicherstellung der öffentlichen Dienste in Zeiten des
-Notstandes richtet sich nach dem Gesetz für den Fall von Katastrophen und kriegerischen Ereignissen
+Notstandes richten sich nach dem Gesetz für den Fall von Katastrophen und kriegerischen Ereignissen
 (Notstandsgesetz) 4 .
 4 Der Schutz von Kulturgütern bei bewaffneten Konflikten richtet sich nach dem Einführungsgesetz zur
 Bundesgesetzgebung über den Schutz von Kulturgütern bei bewaffneten Konflikten 5 .
@@ -191,10 +191,9 @@ kantonaler und kommunaler Zivilschutzmassnahmen fest.
 
 Art. 15
 
-2. Bewilligungsverfahren
+2. Bewilligungsverfahren 15
 
 1 Das Amt verfügt gestützt auf Art. 48 BZG 2 vor der Erteilung der Baubewilligung über die Pflicht zur Erstellung von
-
 Schutzräumen oder die Leistung von Ersatzbeiträgen.
 2 Es nimmt verbindlich Stellung zu Baugesuchen, sofern Schutzräume erstellt werden müssen.
 3 Das Amt ist ermächtigt, in Baubewilligungsverfahren Einwendungen und Verwaltungsbeschwerden zu erheben.
@@ -366,23 +365,18 @@ Art. 30
 1. Notstandsgesetz
 
 Das Gesetz vom 28. April 1974 für den Fall von Katastrophen und kriegerischen Ereignissen (Notstandsgesetz) 4 wird
-wie folgt geändert:
-Art. 1 Ziffer 2 …
-
-Art. 18 …
+wie folgt geändert: …
 Art. 31
 
 2. Spitalgesetz
 
-Das Gesetz vom 24. Mai 2000 über das Kantonsspital (Spitalgesetz) 8 wird wie folgt geändert:
-Art. 3 Abs. 1 Ziff. 5 …
+Das Gesetz vom 24. Mai 2000 über das Kantonsspital (Spitalgesetz) 8 wird wie folgt geändert: …
 Art. 32
 
 3. Notstandsverordnung
 
 Die Verordnung vom 11. März 1998 zum Gesetz für den Fall von Katastrophen und kriegerischen Ereignissen
-(Notstandsverordnung) 9 wird wie folgt ergänzt:
-§ 20a …
+(Notstandsverordnung) 9 wird wie folgt ergänzt: …
 Art. 33
 
 Aufhebung bisherigen Rechts
@@ -420,7 +414,7 @@ SR 520.1
 
 3
 
-NG 911.1
+NG 911.0
 
 4
 
@@ -468,4 +462,4 @@ Fassung gemäss Landratsbeschluss vom 11. Juni 2014, A 2014, 1085, 1578; in Kraf
 
 15
 
-NG 911.0
+Fassung gemäss Landratsbeschluss vom 21. Mai 2014, A 2014, 874, 2227, 2228; in Kraft seit 1. Januar 2015
