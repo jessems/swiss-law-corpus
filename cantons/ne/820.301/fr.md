@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "820.301"
 title: "Règlement d'exécution de la loi d'introduction de la loi fédérale sur les prestations complémentaires à l'AVS et à l'AI"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/60984/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/60986/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11539"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ de la loi d'introduction de la loi fédérale sur les
 prestations complémentaires à l'AVS et à l'AI (RLCPC)
 
 Etat au
-1er janvier 2013
+er
+1 janvier 2015
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur les prestations complémentaires à l'AVS et à l'AI (LPC),
@@ -55,7 +56,7 @@ d’Etat fixe, par arrêté séparé, les taxes journalières et le montant des
 dépenses personnelles applicables aux personnes vivant en permanence ou
 pour une longue période dans les établissements spécialisés reconnus au
 sens de la loi sur l’aide financière aux établissements spécialisés pour enfants
-et adolescents du canton (LESEA), du 22 novembre 1967 5), ou de la loi sur les
+et adolescents du canton (LESEA), du 22 novembre 19675), ou de la loi sur les
 mesures en faveur des invalides, du 11 décembre 19726).
 2
 
@@ -68,13 +69,14 @@ l'alinéa 1.
 
 o
 
-FO 2007 N 94
+FO 2014 N 39
 1)
 RS 831.30
 2)
 RSN 820.30
 3)
-Teneur selon A du 19 décembre 2012 (FO 2012 N° 51) avec effet au 1er janvier 2013
+er
+Teneur selon A du 19 décembre 2012 (FO 2012 N° 51) avec effet au 1 janvier 2013
 4)
 RSN 800.1
 5)
@@ -86,13 +88,19 @@ RSN 820.22
 
 820.301
 Fortune
-Art. 37) Pour les bénéficiaires de rentes de vieillesse qui séjournent
-déterminante pour durablement dans un EMS ou un hôpital, un cinquième de la fortune nette,
+Art. 37) 1Pour les bénéficiaires de rentes de vieillesse qui séjournent
+déterminante pour durablement dans un EMS, un autre établissement spécialisé ou un hôpital, un
 le calcul du revenu
 
-après déduction de la franchise prévue à l’article 11, alinéa 1, lettre c, LPC, est
-pris en compte pour le calcul des revenus déterminants.
+cinquième de la fortune nette, après déduction de la franchise prévue à l’article
+11, alinéa 1, lettre c, LPC, est pris en compte pour le calcul des revenus
+déterminants.
+2
 
+Pour les bénéficiaires de rentes d'invalidité qui séjournent durablement dans
+un EMS, un autre établissement spécialisé ou un hôpital, un dixième de la
+fortune nette, après déduction de la franchise prévue à l'article 11, alinéa 1,
+lettre c, LPC, est pris en compte pour le calcul des revenus déterminants.
 Assurance
 obligatoire des
 soins
@@ -120,7 +128,7 @@ autorisé au sens de la loi de santé (LS), du 6 février 1995, dont la part des
 revenus déterminants est inférieure aux dépenses reconnues mais sont au
 bénéfice d’une aide individuelle, au sens de l’article 23, de la loi sur le
 financement des établissements médicaux-sociaux (LFinEMS), du 28
-septembre 2010, sont en droit de se faire rembourser les frais médicaux
+septembre 20109), sont en droit de se faire rembourser les frais médicaux
 établis selon l’article 14 LPC.
 Information
 
@@ -142,11 +150,30 @@ Exécution
 Art. 8 La Caisse cantonale neuchâteloise de compensation est chargée de
 l'exécution du présent règlement.
 
+7)
+
+8)
+9)
+
+2
+
+er
+
+Teneur selon A du 19 décembre 2012 (FO 2012 N° 51) avec effet au 1 janvier 2013, A du
+er
+24 septembre 2014 (FO 2014 N° 39) avec effet au 1 janvier 2015 et A du 17 décembre
+er
+2014 (FO 2014 N° 51) avec effet au 1 janvier 2015
+er
+Introduit par A du 19 décembre 2012 (FO 2012 N° 51) avec effet au 1 janvier 2013
+RSN 832.30
+
+820.301
 Abrogation
 
 Art. 9 Le règlement d'exécution de la loi d'introduction de la loi fédérale sur
 les prestations complémentaires à l'assurance-vieillesse, survivants et
-invalidité (RLCPC), du 13 décembre 20009), est abrogé.
+invalidité (RLCPC), du 13 décembre 200010), est abrogé.
 
 Entrée en vigueur
 et publication
@@ -155,26 +182,15 @@ Art. 10
 
 1
 
-Le présent règlement entre en vigueur le 1 er janvier 2008.
+Le présent règlement entre en vigueur le 1er janvier 2008.
 
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-7)
-8)
-9)
+10)
 
-2
-
-er
-
-Teneur selon A du 19 décembre 2012 (FO 2012 N° 51) avec effet au 1 janvier 2013
-er
-Introduit par A du 19 décembre 2012 (FO 2012 N° 51) avec effet au 1 janvier 2013
 FO 2000 N° 97
-
-152.510
 
 3
