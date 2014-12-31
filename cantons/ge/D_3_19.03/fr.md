@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 19.03"
 title: "Règlement fixant les émoluments de l'administration fiscale cantonale"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/179824/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/179825/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31863"
 format: "pdf"
 ---
@@ -33,11 +33,11 @@ Art. 2 Tarif
 a) prolongation du délai pour le retour de la déclaration en matière d'impôts périodiques (à compter du délai initial) :
 1° jusqu'à 3 mois
 
-0 F(1)
+20 F(2)
 
 2° jusqu'à 5 mois
 
-20 F
+30 F(2)
 
 3° au-delà de 5 mois
 
@@ -120,10 +120,13 @@ Entrée en vigueur
 
 31.08.2010
 27.03.2013
+24.09.2014
 
 31.08.2010
 01.01.2013
+01.01.2015
 
 Modifications et commentaire :
 a. changement de la référence du règlement (anc. D 3 05.05)
 1. n.t. : 2/a 1°
+2. n.t. : 2/a 1°, 2/a 2°
