@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/208"
 title: "Verordnung des WBF vom 11. März 2005 über Mindestvorschriften für die Anerkennung von Bildungsgängen und Nachdiplomstudien der höheren Fachschulen (MiVo-HF)"
 short: "MiVo-HF"
 lang: "de"
-version: "2014-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/208/20140201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-208-20140201-de-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/208/20150101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-208-20150101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ der höheren Fachschulen
 412.101.61
 
 (MiVo-HF)1
-vom 11. März 2005 (Stand am 1. Februar 2014)
+vom 11. März 2005 (Stand am 1. Januar 2015)
 
 Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)2,
 gestützt auf Artikel 29 Absatz 3 des Berufsbildungsgesetzes vom
@@ -38,7 +38,10 @@ a.
 
 Technik;
 
-b.5 Hotellerie-Restauration und Tourismus;
+b.5
+
+Hotellerie-Restauration und Tourismus;
+
 c.
 
 Wirtschaft;
@@ -55,6 +58,8 @@ f.
 
 Soziales und Erwachsenenbildung;
 
+g.6 Künste, Gestaltung und Design;
+
 AS 2005 1389
 1
 Abkürzung eingefügt durch Ziff. I der V des WBF vom 20. Sept. 2010, in Kraft seit
@@ -69,6 +74,9 @@ SR 412.101
 5
 Fassung gemäss Ziff. I der V des WBF vom 12. Dez. 2013, in Kraft seit 1. Febr. 2014
 (AS 2014 59).
+6
+Fassung gemäss Ziff. I der V des WBF vom 20. Sept. 2010, in Kraft seit 1. Nov. 2010
+(AS 2010 4555).
 
 1
 
@@ -76,7 +84,6 @@ Fassung gemäss Ziff. I der V des WBF vom 12. Dez. 2013, in Kraft seit 1. Febr. 
 
 Berufsbildung
 
-g.6 Künste, Gestaltung und Design;
 h.7 Verkehr und Transport.
 3 Besondere Voraussetzungen, die für einzelne Bereiche nach Absatz 2 gelten, sind
 
@@ -128,14 +135,14 @@ des Studium angeboten werden.
 
 Gebiet von mindestens 50 Prozent vorgeschrieben. Besondere Regelungen in den
 Anhängen bleiben vorbehalten.
+3 Die Berufstätigkeit wird beim berufsbegleitenden Bildungsgang wie folgt ange-
 
-6
+rechnet:
+
 7
 
 2
 
-Fassung gemäss Ziff. I der V des WBF vom 20. Sept. 2010, in Kraft seit 1. Nov. 2010
-(AS 2010 4555).
 Eingefügt durch Ziff. I der V des WBF vom 20. Sept. 2010, in Kraft seit 1. Nov. 2010
 (AS 2010 4555).
 
@@ -144,9 +151,6 @@ und Nachdiplomstudien der höheren Fachschulen. V des WBF
 
 412.101.61
 
-3 Die Berufstätigkeit wird beim berufsbegleitenden Bildungsgang wie folgt ange-
-
-rechnet:
 a.
 
 bei Bildungsgängen, die auf einem einschlägigen eidgenössischen Fähigkeitszeugnis aufbauen: als höchstens 720 Lernstunden;
@@ -207,6 +211,10 @@ e.
 
 die Inhalte des Qualifikationsverfahrens;
 
+f.
+
+die allgemeinen inhaltlichen Themenbereiche wie: Genderfragen, nachhaltige Nutzung von Ressourcen, interkulturelle Kompetenz sowie Arbeitssicherheit, Umwelt- und Gesundheitsschutz.
+
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
 Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
 Aufgehoben durch Ziff. I der V des WBF vom 20. Sept. 2010, mit Wirkung seit
@@ -215,11 +223,8 @@ Aufgehoben durch Ziff. I der V des WBF vom 20. Sept. 2010, mit Wirkung seit
 3
 
 412.101.61
-f.
 
 Berufsbildung
-
-die allgemeinen inhaltlichen Themenbereiche wie: Genderfragen, nachhaltige Nutzung von Ressourcen, interkulturelle Kompetenz sowie Arbeitssicherheit, Umwelt- und Gesundheitsschutz.
 
 2 Sie
 
@@ -523,6 +528,7 @@ Folgende Verordnungen werden aufgehoben:
 18
 19
 20
+21
 
 8
 
@@ -566,6 +572,9 @@ i.
 Verordnung vom 15. August 199620 über die Mindestvorschriften für die
 Anerkennung von höheren Fachschulen für Drogisten und Drogistinnen;
 
+j.
+
+Verordnung vom 15. Juni 199421 über Mindestvorschriften für die Ausbildung in Berufsberatung.
 [AS 2001 1167]
 [AS 1984 95, 1998 1833 Art. 2 Bst. g]
 [AS 1998 2283]
@@ -575,24 +584,20 @@ Anerkennung von höheren Fachschulen für Drogisten und Drogistinnen;
 [AS 1992 1732, 1998 1833 Art. 2 Bst. m]
 [AS 1993 2412]
 [AS 1996 2978 3246, 1998 1833 Art. 2 Bst. n]
+[AS 1994 1746]
 
 Mindestvorschriften für die Anerkennung von Bildungsgängen
 und Nachdiplomstudien der höheren Fachschulen. V des WBF
 
-412.101.61
-
-j.
-
-Verordnung vom 15. Juni 199421 über Mindestvorschriften für die Ausbildung in Berufsberatung.
-
 k.
+
+Art. 23
+
+412.101.61
 
 Verordnung vom 3. März 199422 über die Verleihung des Titels «Önologe/
 Önologin» an Absolventen und Absolventinnen der Ausbildungsrichtung
 Önologie der Ingenieurschulen HTL.
-
-Art. 23
-
 Übergangsbestimmungen
 
 1 Die Bildungsgänge und Nachdiplomstudien von höheren Fachschulen, die nach
@@ -618,10 +623,8 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. April 2005 in Kraft.
 
-21
 22
 
-[AS 1994 1746]
 [AS 1994 1156]
 
 9
@@ -704,7 +707,11 @@ Unternehmensprozesse;
 
 p.
 
-Grossanlagenbetrieb.
+Grossanlagenbetrieb;
+
+q.
+
+Energie und Umwelt.
 
 Zulassung
 
@@ -714,20 +721,20 @@ ges Fähigkeitszeugnis verfügt.
 2 Inhaberinnen und Inhaber anderer Fähigkeitszeugnisse und anderer Abschlüsse der
 
 Sekundarstufe II werden aufgenommen, wenn sie sich in einer Eignungsabklärung
-über die erforderlichen Grundkenntnisse ausweisen und vor dem Eintritt in den
-
 23
 
 10
 
-Bereinigt gemäss Ziff. II Abs. 1 der V des WBF vom 20. Sept. 2010 (AS 2010 4555) und
-Ziff. II der V des WBF vom 12. Dez. 2013, in Kraft seit 1. Febr. 2014 (AS 2014 59).
+Bereinigt gemäss Ziff. II Abs. 1 der V des WBF vom 20. Sept. 2010 (AS 2010 4555),
+Ziff. II der V des WBF vom 12. Dez. 2013 (AS 2014 59) und Ziff. I der V des WBF vom
+25. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4575).
 
 Mindestvorschriften für die Anerkennung von Bildungsgängen
 und Nachdiplomstudien der höheren Fachschulen. V des WBF
 
 412.101.61
 
+über die erforderlichen Grundkenntnisse ausweisen und vor dem Eintritt in den
 Bildungsgang in einem einschlägigen Berufsfeld eine praktische Tätigkeit von
 mindestens einem Jahr ausgeübt haben.
 3 Für
@@ -808,6 +815,12 @@ Qualifikationsverfahren
 Zum Qualifikationsverfahren wird zugelassen, wer den Bildungsgang vollständig
 besucht hat.
 
+4
+
+Titel
+
+Für die Bildungsgänge werden folgende geschützte Titel vergeben:
+
 24
 
 12
@@ -818,13 +831,8 @@ Ziff. II der V des WBF vom 12. Dez. 2013, in Kraft seit 1. Febr. 2014 (AS 2014 5
 Mindestvorschriften für die Anerkennung von Bildungsgängen
 und Nachdiplomstudien der höheren Fachschulen. V des WBF
 
-4
-
 412.101.61
 
-Titel
-
-Für die Bildungsgänge werden folgende geschützte Titel vergeben:
 Bildungsgang
 
 Titel
@@ -919,6 +927,12 @@ Abschluss der Sekundarstufe II über mindestens 2 Jahre einschlägige Berufserfa
 schluss der Sekundarstufe II über mindestens 1 Jahr einschlägige Berufserfahrung
 verfügt.
 
+3
+
+Qualifikationsverfahren
+
+Das Qualifikationsverfahren für Bildungsgänge und Nachdiplomen besteht mindestens aus:
+
 25
 
 14
@@ -929,13 +943,10 @@ Bereinigt gemäss Ziff. II Abs. 1 der V des WBF vom 20. Sept. 2010, in Kraft sei
 Mindestvorschriften für die Anerkennung von Bildungsgängen
 und Nachdiplomstudien der höheren Fachschulen. V des WBF
 
-3
+4
 
 412.101.61
 
-Qualifikationsverfahren
-
-Das Qualifikationsverfahren für Bildungsgänge und Nachdiplomen besteht mindestens aus:
 a.
 
 einer praxisorientierten Diplomarbeit;
@@ -943,8 +954,6 @@ einer praxisorientierten Diplomarbeit;
 b.
 
 einer mündlichen Prüfung im Sinne eines sich auf die Diplomarbeit beziehenden Fachgesprächs oder schriftlichen Prüfungen.
-
-4
 
 Titel
 
@@ -1053,19 +1062,7 @@ Qualifikationsverfahren
 Zum Qualifikationsverfahren wird zugelassen, wer den Bildungsgang vollständig
 besucht hat.
 
-26
-
-16
-
-Bereinigt gemäss Ziff. II Abs. 1 der V des WBF vom 20. Sept. 2010 (AS 2010 4555) und
-Ziff. II der V des WBF vom 12. Dez. 2013, in Kraft seit 1. Febr. 2014 (AS 2014 59).
-
-Mindestvorschriften für die Anerkennung von Bildungsgängen
-und Nachdiplomstudien der höheren Fachschulen. V des WBF
-
 4
-
-412.101.61
 
 Titel
 
@@ -1089,11 +1086,17 @@ c. Weinbautechnik:
 «dipl. Weinbautechnikerin HF»/
 «dipl. Weinbautechniker HF»
 
-17
+26
+
+16
+
+Bereinigt gemäss Ziff. II Abs. 1 der V des WBF vom 20. Sept. 2010 (AS 2010 4555) und
+Ziff. II der V des WBF vom 12. Dez. 2013, in Kraft seit 1. Febr. 2014 (AS 2014 59).
 
 412.101.61
 
-Berufsbildung
+Mindestvorschriften für die Anerkennung von Bildungsgängen
+und Nachdiplomstudien der höheren Fachschulen. V des WBF
 
 Anhang 527
 (Art. 1 Abs. 3)
@@ -1173,17 +1176,16 @@ gespräch und mindestens einer praxisorientierten Diplom- oder Projektarbeit.
 
 27
 
-18
-
 Bereinigt gemäss Ziff. II Abs. 1 der V des WBF vom 20. Sept. 2010, in Kraft seit
 1. Nov. 2010 (AS 2010 4555).
 
-Mindestvorschriften für die Anerkennung von Bildungsgängen
-und Nachdiplomstudien der höheren Fachschulen. V des WBF
+17
+
+412.101.61
 
 4
 
-412.101.61
+Berufsbildung
 
 Titel
 
@@ -1248,11 +1250,12 @@ Verfahren zur Feststellung der Äquivalenz. Dieses muss vom SBFI genehmigt sein
 und wird durch die Bildungsanbieter durchgeführt. Es ist bis zum 31. Dezember
 2011 befristet.
 
-19
+18
+
+Mindestvorschriften für die Anerkennung von Bildungsgängen
+und Nachdiplomstudien der höheren Fachschulen. V des WBF
 
 412.101.61
-
-Berufsbildung
 
 Anhang 628
 (Art. 1 Abs. 3)
@@ -1284,7 +1287,11 @@ sozialpädagogische Werkstattleitung;
 
 e.
 
-Gemeindeanimation.
+Gemeindeanimation;
+
+f.
+
+Sprachunterricht in der Erwachsenenbildung.
 
 2
 
@@ -1322,20 +1329,19 @@ einem Prüfungsgespräch.
 2 Die Qualifikationsverfahren der Nachdiplomstudien bestehen aus einem Prüfungs-
 
 gespräch und mindestens einer praxis- resp. projektorientierten Diplom- oder Abschlussarbeit.
-
 28
 
-20
+Bereinigt gemäss Ziff. II Abs. 1 der V des WBF vom 20. Sept. 2010 (AS 2010 4555),
+Ziff. II der V des WBF vom 12. Dez. 2013 (AS 2014 59) und Ziff. I der V des WBF vom
+25. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4575).
 
-Bereinigt gemäss Ziff. II Abs. 1 der V des WBF vom 20. Sept. 2010 (AS 2010 4555) und
-Ziff. II der V des WBF vom 12. Dez. 2013, in Kraft seit 1. Febr. 2014 (AS 2014 59).
+19
 
-Mindestvorschriften für die Anerkennung von Bildungsgängen
-und Nachdiplomstudien der höheren Fachschulen. V des WBF
+412.101.61
 
 4
 
-412.101.61
+Berufsbildung
 
 Titel
 
@@ -1359,21 +1365,26 @@ c. Sozialpädagogik:
 «dipl. Sozialpädagogin HF»/
 «dipl. Sozialpädagoge HF»
 
-d. sozialpädagogische Werkstattleitung:
-
-«dipl. sozialpädagogische Werkstattleiterin HF»
+d. sozialpädagogische Werkstatt- «dipl. sozialpädagogische Werkstattleiterin HF»
+leitung:
 «dipl. sozialpädagogischer Werkstattleiter HF»
-
 e. Gemeindeanimation:
 
 «dipl. Gemeindeanimatorin HF»/
 «dipl. Gemeindeanimator HF»
 
-21
+f. Sprachunterricht in der
+Erwachsenenbildung:
+
+«dipl. Sprachlehrerin HF»/
+«dipl. Sprachlehrer HF»
+
+20
 
 412.101.61
 
-Berufsbildung
+Mindestvorschriften für die Anerkennung von Bildungsgängen
+und Nachdiplomstudien der höheren Fachschulen. V des WBF
 
 Anhang 729
 (Art. 1 Abs. 3)
@@ -1447,17 +1458,16 @@ gespräch und mindestens einer praxisorientierten Diplom- oder Projektarbeit.
 
 29
 
-22
-
 Bereinigt gemäss Ziff. II Abs. 1 der V des WBF vom 20. Sept. 2010, in Kraft seit
 1. Nov. 2010 (AS 2010 4555).
 
-Mindestvorschriften für die Anerkennung von Bildungsgängen
-und Nachdiplomstudien der höheren Fachschulen. V des WBF
+21
+
+412.101.61
 
 4
 
-412.101.61
+Berufsbildung
 
 Titel
 
@@ -1496,11 +1506,12 @@ f. Schauspiel:
 «dipl. Schauspielerin HF»/
 «dipl. Schauspieler HF»
 
-23
+22
+
+Mindestvorschriften für die Anerkennung von Bildungsgängen
+und Nachdiplomstudien der höheren Fachschulen. V des WBF
 
 412.101.61
-
-Berufsbildung
 
 Anhang 830
 (Art. 1 Abs. 3)
@@ -1560,23 +1571,23 @@ Qualifikationsverfahren
 Zum Qualifikationsverfahren wird zugelassen, wer den Bildungsgang vollständig
 besucht hat.
 
-30
-
-24
-
-Eingefügt durch Ziff. II Abs. 2 der V des WBF vom 20. Sept. 2010, in Kraft seit
-1. Nov. 2010 (AS 2010 4555).
-
-Mindestvorschriften für die Anerkennung von Bildungsgängen
-und Nachdiplomstudien der höheren Fachschulen. V des WBF
-
 4
-
-412.101.61
 
 Titel
 
 Für Bildungsgänge werden folgende geschützte Titel vergeben:
+
+30
+
+Eingefügt durch Ziff. II Abs. 2 der V des WBF vom 20. Sept. 2010, in Kraft seit
+1. Nov. 2010 (AS 2010 4555).
+
+23
+
+412.101.61
+
+Berufsbildung
+
 Bildungsgang
 
 Titel
@@ -1597,10 +1608,4 @@ Verkehrspilot:
 «dipl. Pilotin HF»/
 «dipl. Pilot HF»
 
-25
-
-412.101.61
-
-26
-
-Berufsbildung
+24
