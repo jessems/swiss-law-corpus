@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "313.320"
 title: "Dekret über die Entschädigung von nebenamtlich tätigen Personen im Gesundheitswesen"
 lang: "de"
-version: "2012-04-01"
-source: "https://www.lexfind.ch/tolv/1109/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/1111/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/369"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Dekret
 über die Entschädigung von nebenamtlich tätigen Personen
 im Gesundheitswesen (DEPG)
-Vom 15. März 2005 (Stand 1. April 2012)
+Vom 15. März 2005 (Stand 1. Januar 2015)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf § 82 Abs. 1 lit. e der Kantonsverfassung,
@@ -23,12 +23,12 @@ beschliesst:
 1. Allgemeines
 § 1
 Geltungsbereich
-1
 Dieses Dekret regelt abschliessend die Ansprüche von Personen, die im Bereich
 des Gesundheitswesens nebenamtlich im Auftrag des Kantons tätig sind.
 2
 Lohnnebenkosten werden nur in dem durch die Sozialversicherungsgesetzgebung
 des Bunds zwingend vorgeschriebenen Rahmen ausgerichtet.
+1
 
 2. Entschädigung nach Personenkategorien
 § 2
@@ -36,8 +36,7 @@ des Bunds zwingend vorgeschriebenen Rahmen ausgerichtet.
 Amtsärztinnen und -ärzte;
 a) Jahresentschädigung *
 1
-Die Amtsärztinnen und -ärzte erhalten eine Jahresentschädigung von Fr. 20'000.–
-.*
+Die Amtsärztinnen und -ärzte erhalten eine Jahresentschädigung von Fr. 20'000.–. *
 2
 Die Jahresentschädigung ist das Entgelt für:
 a)
@@ -55,17 +54,23 @@ AGS 2005 S. 123
 313.320
 § 3
 b) Übrige Verrichtungen
-1
 Die übrigen Verrichtungen im Auftrag des Kantons werden gemäss Tarmed zum
 UV/MV/IV-Taxpunktwert entschädigt.
 2
 Gefängnisärztliche Verrichtungen und andere Verrichtungen, die der obligatorischen Krankenversicherung weiterverrechnet werden können, werden gemäss Tarmed zum KVG-Taxpunktwert entschädigt.
+1
+
 § 4
 c) Pikettentschädigung
-Pro geleisteten Pikettdienst-Tag wird für Werktage eine Entschädigung von Fr.
-300.– und für Wochenend- und Feiertage eine Entschädigung von Fr. 800.– ausgerichtet. *
+1
+Pro geleisteten Pikettdienst-Tag wird für Werktage eine Entschädigung von
+Fr. 300.– und für Wochenend- und Feiertage eine Entschädigung von Fr. 800.– ausgerichtet. *
 2
 Die Pikettentschädigung ist das Entgelt für die an den Pikettdienst-Tagen gewährleistete jederzeitige Erreichbarkeit für amtsärztliche Tätigkeiten sowie für die jederzeitige Bereitschaft zu einem Einsatz im Rahmen des aargauischen sanitätsdienstlichen Katastrophenbewältigungskonzepts. *
+§ 4a * Einsatzleiterinnen und -leiter Sanität
+Die Einsatzleiterinnen und -leiter Sanität erhalten für die effektiv geleistete Einsatzzeit eine Entschädigung von Fr. 50.– pro Stunde.
+2
+Für Pikettdienst wird eine jährliche pauschale Entschädigung von Fr. 4'000.– ausgerichtet.
 1
 
 § 5*
@@ -78,25 +83,32 @@ Die Pikettentschädigung ist das Entgelt für die an den Pikettdienst-Tagen gew�
 
 § 7
 Kontrolltierärztinnen und -tierärzte
+1
 Es werden folgende Entschädigungen ausgerichtet:
 a)
 Grundtaxe je Bestand und Besuch (inkl. Berichterstattung, Porto, Versand und MwSt)
-Fr. 48.–
 b)
 Tuberkulinisierung, einschliesslich Kontrolle, je Tier
-Fr. 7.–
 c)
 Blut- oder Gewebeprobe
-Fr. 8.50
 d)
 Blutprobe bei Zuchtstier über 2 Jahre alt
-Fr. 17.–
 e)
 Einzelmilchprobe oder Kotprobe
+
+2
+
+Fr. 48.–
+Fr. 7.–
+Fr. 8.50
+Fr. 17.–
 Fr. 7.50
+
+313.320
 f)
-Sammelmilch- oder Sammelkotproben von höchstens
-5 Einzelgemelken oder Kotproben
+
+Sammelmilch- oder Sammelkotproben von höchstens 5
+Einzelgemelken oder Kotproben
 Fr. 20.–
 g)
 Entnahme von Nachgeburtsmaterial, je Tier
@@ -112,15 +124,6 @@ Ausstellen eines Zeugnisses, namentlich von Begleitdokumenten bei tierseuchenpol
 Fr. 10.–
 2
 Zeitaufwändige Probenahmen können im Einverständnis mit dem Kantonalen Veterinäramt 1) gemäss dem für Bezirkstierärztinnen und -tierärzte üblichen Stundenansatz entschädigt werden.
-1
-
-1)
-
-2
-
-Heute: Amt für Verbraucherschutz
-
-313.320
 § 8
 Fleischkontrolleurinnen und -kontrolleure mit tierärztlichem Abschluss
 1
@@ -144,8 +147,8 @@ Fr. 5.–
 Fleischuntersuchung je Tier
 Fr. 5.50
 3.
-Schlachttieruntersuchung:
-Gruppentarif ab 5 Tiere je Tier
+Schlachttieruntersuchung: Gruppentarif ab 5 Tiere
+je Tier
 Fr. 2.50
 e) * anderes Schlachtvieh
 1.
@@ -170,12 +173,21 @@ ohne Porto, abschliessende Beurteilung inklusive Weg)
 Fr. 65.–
 j) * Fische, Federwild, Hasen, anderes Wild (Schlachttieruntersuchung und Fleischuntersuchung) pro Stunde
 Fr. 130.–
+gemäss § 6
 k)
 Spezialaufträge des Kantonalen Veterinäramtes 1)
-gemäss § 6
+
+1)
+
+Heute: Amt für Verbraucherschutz
+
+3
+
+313.320
 l)
-schriftliche Meldung bezüglich Tierschutz- und Tierseuchenüberwachung gemäss Art. 53 der Fleischhygieneverordnung (FHyV) vom 1. März 1995 2)
-Fr. 8.–
+
+schriftliche Meldung bezüglich Tierschutz- und Tierseuchenüberwachung gemäss Art. 53 der FleischhygieFr. 8.–
+neverordnung (FHyV) vom 1. März 1995 1)
 m) * Hausgeflügel, Hauskaninchen (Schlachttieruntersuchung und Fleischuntersuchung) je Tier
 Fr. 0.08
 n) * Entnahme von Gehirnmaterial für BSE-Beprobung
@@ -187,19 +199,9 @@ Fr. 15.–
 Die monatliche Berichterstattung (statistische Meldungen) ist durch die Grundtaxe
 abgegolten.
 3
-Vorbehalten bleiben Festanstellungen von Fleischkontrolleurinnen und -kontrolleuren in Grossbetrieben im Sinne von Art. 4 Abs. 5 FHyV.
-
-1)
-2)
-
-Heute: Amt für Verbraucherschutz
-AS 1995 1666; aufgehoben (AS 2005 5493)
-
-3
-
-313.320
+Vorbehalten bleiben Festanstellungen von Fleischkontrolleurinnen und
+-kontrolleuren in Grossbetrieben im Sinne von Art. 4 Abs. 5 FHyV.
 4
-
 Die Schlachttieruntersuchung im Herkunftsbestand inklusive Anfahrts- und Rückfahrtsweg wird mit Fr. 150.– pro Stunde entschädigt. *
 5
 Bei Schlachttier- und Fleischuntersuchungen in der Zeit zwischen 20.00 und
@@ -217,7 +219,8 @@ Bieneninspektorinnen und -inspektoren;
 a) Jahresentschädigung
 1
 Die kantonale Bieneninspektorin beziehungsweise der kantonale Bieneninspektor
-erhält eine Jahresentschädigung von Fr. 1'500.–, die Kreisinspektorinnen und Kreisinspektoren eine solche von Fr. 600.–.
+erhält eine Jahresentschädigung von Fr. 1'500.–, die Kreisinspektorinnen und
+Kreisinspektoren eine solche von Fr. 600.–.
 2
 Die Jahresentschädigung der kantonalen Bieneninspektorin beziehungsweise des
 kantonalen Bieneninspektors ist das Entgelt für:
@@ -231,7 +234,16 @@ d)
 Koordinationsfunktion im Seuchenfall;
 e)
 nicht einzelfallbezogene administrative Tätigkeiten.
+
+1)
+
+4
+
+AS 1995 1666; aufgehoben (AS 2005 5493)
+
+313.320
 3
+
 Die Jahresentschädigung der Kreisinspektorinnen und Kreisinspektoren ist das
 Entgelt für:
 a)
@@ -245,19 +257,12 @@ d)
 nicht einzelfallbezogene administrative Tätigkeiten.
 § 11
 b) Übrige Verrichtungen und Hilfkräfte
-1
 Die übrigen Verrichtungen im Auftrag des Kantons werden mit Fr. 35.– pro Stunde
 entschädigt.
 2
 Hilfskräfte werden mit Fr. 25.– pro Stunde entschädigt.
+1
 
-1)
-
-4
-
-SR 916.401
-
-313.320
 § 12
 Apothekenvisitatorinnen und -visitatoren
 1
@@ -267,7 +272,6 @@ sowie für andere Verrichtungen im Auftrag der Kantonsapothekerin beziehungsweis
 Drogerienvisitatorinnen und -visitatoren
 Für Visitationen (inkl. Vorbereitung, Fahrzeit und das Abfassen von Berichten)
 sowie für andere Verrichtungen im Auftrag der Kantonsapothekerin beziehungsweise des Kantonsapothekers wird eine Entschädigung von Fr. 100.– pro Stunde ausgerichtet.
-
 1
 
 3. Weitere Entschädigungen
@@ -275,9 +279,20 @@ sowie für andere Verrichtungen im Auftrag der Kantonsapothekerin beziehungsweis
 Spesen
 1
 Soweit dieses Dekret nichts Abweichendes bestimmt, werden Spesen entsprechend
-den in der kantonalen Verwaltung üblichen Ansätzen gemäss dem Dekret über Spesen, Sitzungsgelder und übrige Entschädigungen vom 14. März 2000 1) und der
-Verordnung über Spesen, Sitzungsgelder und übrige Entschädigungen vom
-31. Januar 2001 2) vergütet.
+den in der kantonalen Verwaltung üblichen Ansätzen gemäss dem Dekret über Spesen, Sitzungsgelder und übrige Entschädigungen vom 14. März 2000 2) und der Verordnung über Spesen, Sitzungsgelder und übrige Entschädigungen vom 31. Januar
+2001 3) vergütet.
+
+1)
+2)
+3)
+
+SR 916.401
+SAR 165.170
+SAR 165.171
+
+5
+
+313.320
 § 15
 Taggelder
 Für die Teilnahme an Kursen, Konferenzen, Kongressen und anderen Veranstaltungen im Auftrag der vorgesetzten Behörde wird eine Ent-schädigung von
@@ -298,33 +313,33 @@ Mit der Entschädigung gemäss §§ 12 und 13 des Dekrets ist auch die Kilometer
 Bezirksärztinnen und -ärzte sowie deren Stellvertreterinnen und Stellvertreter werden für Dienstfahrten gemäss Tarmed zu dem gemäss § 3 des Dekrets anwendbaren
 Taxpunktwert entschädigt.
 
-1)
-2)
-
-SAR 165.170
-SAR 165.171
-
-5
-
-313.320
 4. Übergangs- und Schlussbestimmungen *
 § 17
 Anpassung der Entschädigungen
-1
 Der Regierungsrat kann die in diesem Dekret aufgeführten Entschädigungen im
 Rahmen der allgemeinen Kostenentwicklung entsprechend anpassen und dabei auch
 allfällige Veränderungen im Aufgabenbereich angemessen berücksichtigen.
+1
+
 § 17a * …
 § 17b * …
 § 18
 Aufhebung bisherigen Rechts
 1
 Das Dekret über die Entschädigung der Medizinalpersonen für amtliche Verrichtungen vom 6. Dezember 1988 1) wird aufgehoben.
+
+1)
+
+6
+
+AGS Bd. 12 S. 711; Bd. 13 S. 671
+
+313.320
+
 § 19
 Publikation und Inkrafttreten
 Dieses Dekret ist in der Gesetzessammlung zu publizieren. Es tritt am 1. Mai 2005
 in Kraft.
-
 1
 
 Aarau, 15. März 2005
@@ -334,11 +349,7 @@ LÜPOLD
 Staatsschreiber
 i.V. MEIER
 
-1)
-
-6
-
-AGS Bd. 12 S. 711; Bd. 13 S. 671
+7
 
 313.320
 
@@ -374,6 +385,9 @@ Beschluss
 10.05.2011
 10.05.2011
 10.05.2011
+04.11.2014
+
+8
 
 Inkrafttreten
 01.09.2007
@@ -402,10 +416,11 @@ Inkrafttreten
 01.07.2011
 01.07.2011
 01.07.2011
-01.07.2011
 01.04.2012
 01.07.2011
+01.07.2011
 01.04.2012
+01.01.2015
 
 Element
 § 8 Abs. 1, lit. b)
@@ -438,6 +453,7 @@ Titel 4.
 § 17a
 § 17b
 § 17b
+§ 4a
 
 Änderung
 aufgehoben
@@ -466,10 +482,11 @@ geändert
 aufgehoben
 aufgehoben
 geändert
+aufgehoben
+eingefügt
 eingefügt
 aufgehoben
 eingefügt
-aufgehoben
 
 AGS Fundstelle
 AGS 2007 S. 136
@@ -502,8 +519,7 @@ AGS 2011/3-27
 AGS 2011/3-27
 AGS 2011/3-27
 AGS 2011/3-27
-
-7
+AGS 2014/6-14
 
 313.320
 
@@ -513,6 +529,7 @@ Element
 § 2 Abs. 1
 § 4 Abs. 1
 § 4 Abs. 2
+§ 4a
 §5
 §6
 § 8 Abs. 1, lit. b)
@@ -540,13 +557,12 @@ Titel 4.
 § 17b
 § 17b
 
-8
-
 Beschluss
 10.05.2011
 10.05.2011
 10.05.2011
 10.05.2011
+04.11.2014
 10.05.2011
 10.05.2011
 04.07.2007
@@ -579,6 +595,7 @@ Inkrafttreten
 01.01.2011
 01.01.2011
 01.01.2011
+01.01.2015
 01.07.2011
 01.07.2011
 01.09.2007
@@ -600,9 +617,9 @@ Inkrafttreten
 01.09.2007
 01.09.2007
 01.09.2007
-01.07.2011
 01.07.2011
 01.04.2012
+01.07.2011
 01.07.2011
 01.04.2012
 
@@ -611,30 +628,31 @@ Titel geändert
 geändert
 geändert
 geändert
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
 eingefügt
 aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
 geändert
 eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 aufgehoben
+geändert
+aufgehoben
+eingefügt
 eingefügt
 aufgehoben
 
@@ -643,6 +661,7 @@ AGS 2011/3-27
 AGS 2011/3-27
 AGS 2011/3-27
 AGS 2011/3-27
+AGS 2014/6-14
 AGS 2011/3-27
 AGS 2011/3-27
 AGS 2007 S. 136
@@ -669,3 +688,5 @@ AGS 2011/3-27
 AGS 2011/3-27
 AGS 2011/3-27
 AGS 2011/3-27
+
+9
