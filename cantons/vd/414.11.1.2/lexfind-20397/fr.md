@@ -3,98 +3,60 @@ jurisdiction: "VD"
 number: "414.11.1.2"
 title: "RÈGLEMENT fixant la rémunération des assistants à l'Université de Lausanne"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/108003/fr"
+version: "2015-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/414.11.1.2?id=ffb28a6d-89d1-4f7d-959b-c2812af2acef"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20397"
-format: "pdf"
+format: "portal-html"
 ---
 
-Adopté le 19.01.2005, entrée en vigueur le 01.01.2005 - Etat au 01.01.2005 (en vigueur)
-
 RÈGLEMENT
+
 fixant la rémunération des assistants à l'Université de Lausanne
+
 (RRA-UL)
 
-414.11.1.2
-
-du 19 janvier 2005
+du 4 février 2015
 
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 
-vu le décret du 22 décembre 2004 instituant, pour les années 2005, 2006 et 2007, un abattement sur les augmentations
-annuelles du personnel de l'Etat et une contribution de crise A
-vu le règlement du 3 juin 1998 sur les assistants à l'Université de Lausanne B
-vu le préavis du Département des finances
+vu le règlement du 13 juin 2007 sur les assistants à l'Université de Lausanne
+
+vu le préavis du Département des infrastructures et des ressources humaines
+
 arrête
 
-Art. 1
-1
+###### Art. 1
 
-La rémunération des assistants à l'Université de Lausanne est fixée de la manière suivante, au niveau de l'indice suisse des
-prix à la consommation du mois d'octobre 2004 (indice 104.3) :
-Assistants diplômés
-première année
-Fr. 55'863.deuxième année
-Fr. 57'897.troisième année
-Fr. 60'436.quatrième année
-Fr. 64'506.cinquième année
-Fr. 68'955.Premiers assistants
-première année
-Fr. 72'462.deuxième année
-Fr. 74'260.troisième année
-Fr. 77'313.quatrième année
-Fr. 80'574.cinquième année
-Fr. 83'825.Art. 2
-1
+<sup>1</sup> La rémunération des assistants à l'Université de Lausanne est fixée de la manière suivante :
 
-Les assistants à l'Université n'ont pas droit au treizième salaire, mais la rémunération figurant dans le présent règlement
-comprend une amélioration analogue à celle dont bénéficie le personnel de l'Administration cantonale au titre du treizième
-salaire.
-Art. 3
-1
+Assistants diplômé
 
-Le règlement du 25 janvier 1995 fixant la rémunération des assistants à l'Université de Lausanne est abrogé.
+| première année | Fr. 65'000.- |
+|---|---|
+| deuxième année | Fr. 66'800.- |
+| troisième année | Fr. 69'200.- |
+| quatrième année | Fr. 72'200.- |
+| cinquième année | Fr. 75'800.- |
 
-Art. 4
-1
+Premiers assistants
 
-Le Département de la formation et de la jeunesse est chargé de l'exécution du présent règlement qui entre en vigueur le
-1er janvier 2005.
+| première année | Fr. 80'000.- |
+|---|---|
+| deuxième année | Fr. 82'400.- |
+| troisième année | Fr. 84'800.- |
+| quatrième année | Fr. 87'200.- |
+| cinquième année | Fr. 89'600.- |
 
-414.11.1.2
+Ces montants se réfèrent à la valeur de 110.18 de l'indice suisse des prix à la consommation (base mai 2000).
 
-Tableau des modifications ( RRA-UL )
+###### Art. 2
 
-en vigueur
-Etat au 01.01.2005
+<sup>1</sup> Les assistants à l'Université n'ont pas droit au treizième salaire, mais la rémunération figurant dans le présent règlement comprend une amélioration analogue à celle dont bénéficie le personnel de l'Administration cantonale au titre du treizième salaire.
 
-Règlement fixant la rémunération des assistants à l'Université de
-Lausanne (RRA-UL)
-du 19.01.2005
+###### Art. 3
 
-(RA/FAO 28.01.2005)
+<sup>1</sup> Le règlement du 19 janvier 2005 fixant la rémunération des assistants à l'Université de Lausanne est abrogé.
 
-ev le 01.01.2005
+###### Art. 4
 
-Remplace le règlement du 25.01.1995 fixant la rémunération des assistants à l'Université de Lausanne
-
-(RA/FAO 28.01.2005)
-
-414.11.1.2
-
-Tableau des commentaires (RRA-UL)
-
-en vigueur
-
-lien vers acte en vigueur
-
-Règlement fixant la rémunération des assistants à l'Université de
-Lausanne (RRA-UL)
-du 19.01.2005
-
-Préambule
-Comm. A : Décret du 22.12.2004 instituant pour les années 2005, 2006 et 2007, un abattement sur les
-augmentations annuelles du personnel de l'Etat et une contribution de crise ( RSV 172.312).
-Abrogé le 01.07.2009 par arrêté du 17.06.2009 épurant la législation vaudoise à fin 2008
-Comm. B : Actuellement règlement du 13.06.2007 sur les assistants à l'Université de Lausanne (
-RSV 414.11.1.1)
+<sup>1</sup> Le Département de la formation, de la jeunesse et de la culture est chargé de l'exécution du présent règlement qui entre en vigueur le 1er janvier 2015.
