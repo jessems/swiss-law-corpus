@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "731.1"
 title: "Gesetz über die Raumplanung und das öffentliche Baurecht"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/731.1/versions/1788/show_as_json"
+version: "2015-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/731.1/versions/1853/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15243"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Raumplanung und das öffentliche Baurecht (Baugesetz)
 
 (BauG)
 
-vom 06.06.1972 (Stand 19.04.2011)
+vom 06.06.1972 (Stand 01.01.2015)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -1067,14 +1067,22 @@ Im Zonenplan wird der Zweck der jeweiligen Grünzone bezeichnet.
 
 <sup>3</sup> Flächen zum ökologischen Ausgleich, die aufgrund einer Vereinbarung neu geschaffen wurden, können nach Ablauf der Vereinbarung rückgängig gemacht werden, soweit diese nichts anderes bestimmt.
 
-###### Art. 103\* Staatsbeiträge
+###### Art. 103\* Kantonsbeiträge a) im Allgemeinen\*
 
-<sup>1</sup> Der Staat richtet der politischen Gemeinde, der die Kosten nicht allein zugemutet werden können, Beiträge aus:\*
+<sup>1</sup> Die Regierung richtet der politischen Gemeinde, der die Kosten nicht allein zugemutet werden können, Beiträge aus:\*
 
 - a) an die Kosten von Schutzmassnahmen für Natur- und Landschaftsschutz, wenn der Schutzgegenstand von wenigstens regionaler Bedeutung ist. Ausgenommen sind Beiträge an die Kosten nach dem Gesetz über die Abgeltung ökologischer Leistungen[^68];
 - b) an die Kosten der Schaffung von Flächen zum ökologischen Ausgleich von wenigstens regionaler Bedeutung.
 
 <sup>2</sup> ...\*
+
+###### Art. 103a\* b) Pärke von nationaler Bedeutung
+
+<sup>1</sup> Der Kanton kann für die Errichtung, den Betrieb und die Erhaltung von Pärken von nationaler Bedeutung nach dem Bundesgesetz über den Natur- und Heimatschutz vom 1. Juni 1966[^69] im Rahmen der vom Kantonsrat bewilligten Kredite Beiträge ausrichten.
+
+<sup>2</sup> Die materiellen Voraussetzungen richten sich nach dem Bundesgesetz über den Natur- und Heimatschutz vom 1. Juni 1966[^70].
+
+<sup>3</sup> Die Höhe des Beitrags wird in der Leistungsvereinbarung mit der Trägerschaft des Parks festgelegt.
 
 ###### Art. 104\* …
 
@@ -1125,7 +1133,7 @@ Im Zonenplan wird der Zweck der jeweiligen Grünzone bezeichnet.
 
 <sup>5</sup> Einsprache, Rekurs und Beschwerde haben keine aufschiebende Wirkung. Einsprache-, Rekurs- und Beschwerdeinstanz können eine gegenteilige Verfügung treffen. Die Verfügung ist endgültig.
 
-## (5.2.) II. Landumlegung[^69]
+## (5.2.) II. Landumlegung[^71]
 
 ###### Art. 109\* Voraussetzungen
 
@@ -1148,7 +1156,7 @@ Im Zonenplan wird der Zweck der jeweiligen Grünzone bezeichnet.
 
 ###### Art. 110<sup>bis</sup>\* b) Grundeigentümerversammlung
 
-<sup>1</sup> Die zuständige Gemeindebehörde ordnet die Grundeigentümerversammlung an, macht sie amtlich bekannt[^70] und zeigt sie den Grundeigentümern im Beizugsgebiet mit eingeschriebenem Brief an.
+<sup>1</sup> Die zuständige Gemeindebehörde ordnet die Grundeigentümerversammlung an, macht sie amtlich bekannt[^72] und zeigt sie den Grundeigentümern im Beizugsgebiet mit eingeschriebenem Brief an.
 
 <sup>2</sup> An der Grundeigentümerversammlung wird die geplante Landumlegung erläutert.
 
@@ -1156,7 +1164,7 @@ Im Zonenplan wird der Zweck der jeweiligen Grünzone bezeichnet.
 
 <sup>1</sup> Die zuständige Gemeindebehörde beschliesst nach der Grundeigentümerversammlung über die Durchführung der Landumlegung und über das Beizugsgebiet.
 
-<sup>2</sup> Sie legt den Beschluss öffentlich auf[^71] und setzt eine Einsprachefrist von dreissig Tagen an. Die Grundeigentümer im Beizugsgebiet werden mit eingeschriebenem Brief benachrichtigt.
+<sup>2</sup> Sie legt den Beschluss öffentlich auf[^73] und setzt eine Einsprachefrist von dreissig Tagen an. Die Grundeigentümer im Beizugsgebiet werden mit eingeschriebenem Brief benachrichtigt.
 
 <sup>3</sup> Der Einspracheentscheid der zuständigen Gemeindebehörde kann mit Rekurs an das zuständige Departement weitergezogen werden.
 
@@ -1202,7 +1210,7 @@ Im Zonenplan wird der Zweck der jeweiligen Grünzone bezeichnet.
 
 <sup>2</sup> Vor- und Nachteile werden in Geld ausgeglichen.
 
-<sup>3</sup> Die Ordnung der Grundpfandverhältnisse richtet sich nach Bundesrecht.[^72]
+<sup>3</sup> Die Ordnung der Grundpfandverhältnisse richtet sich nach Bundesrecht.[^74]
 
 ###### Art. 114<sup>bis</sup>\* h) Bewertungszeitpunkt
 
@@ -1226,14 +1234,14 @@ Im Zonenplan wird der Zweck der jeweiligen Grünzone bezeichnet.
 
 ###### Art. 116\* 2. Auflage und Rechtsmittel
 
-<sup>1</sup> Die zuständige Behörde oder die Umlegungskommission legt den Umlegungsplan öffentlich auf[^73] und setzt eine Einsprachefrist von dreissig Tagen an. Auf das Auflageverfahren kann verzichtet werden, wenn nur einzelne Grundeigentümer betroffen sind, diese zustimmen und keine öffentlichen Interessen berührt werden.
+<sup>1</sup> Die zuständige Behörde oder die Umlegungskommission legt den Umlegungsplan öffentlich auf[^75] und setzt eine Einsprachefrist von dreissig Tagen an. Auf das Auflageverfahren kann verzichtet werden, wenn nur einzelne Grundeigentümer betroffen sind, diese zustimmen und keine öffentlichen Interessen berührt werden.
 
 <sup>2</sup> Die Grundeigentümer und die Grundpfandgläubiger sowie die Inhaber aufgehobener oder abgeänderter Dienstbarkeiten und Grundlasten werden mit eingeschriebenem Brief benachrichtigt.
 
 <sup>3</sup> Der Einspracheentscheid kann mit Rekurs weitergezogen werden in Angelegenheiten nach:
 
 - a)\* Art. 115 lit. a bis c dieses Gesetzes an das zuständige Departement;
-- b) Art. 115 lit. d bis g dieses Gesetzes an die Verwaltungsrekurskommission[^74].
+- b) Art. 115 lit. d bis g dieses Gesetzes an die Verwaltungsrekurskommission[^76].
 
 ###### Art. 116<sup>bis</sup>\* 3. vorzeitiger Besitzesantritt
 
@@ -1273,7 +1281,7 @@ Im Zonenplan wird der Zweck der jeweiligen Grünzone bezeichnet.
 
 <sup>1</sup> Gegen die Durchführung der Grenzbereinigung und gegen die Festlegung der auszutauschenden Bodenflächen sowie gegen die Neuordnung von Dienstbarkeiten, Grundlasten und vor- und angemerkten Rechten kann Rekurs beim zuständigen Departement erhoben werden.276\*
 
-<sup>2</sup> Gegen die Festlegung der Entschädigung kann bei der Verwaltungsrekurskommission[^75] Rekurs erhoben werden.
+<sup>2</sup> Gegen die Festlegung der Entschädigung kann bei der Verwaltungsrekurskommission[^77] Rekurs erhoben werden.
 
 # (6.) SECHSTER TEIL: SCHUTZ DES GRUNDEIGENTUMS
 
@@ -1307,7 +1315,7 @@ Im Zonenplan wird der Zweck der jeweiligen Grünzone bezeichnet.
 
 <sup>3</sup> Diese Vorschriften werden beim widerrechtlichen Abbruch von Bauten sachgemäss angewendet.
 
-###### Art. 131\* Ersatzvornahme[^76]
+###### Art. 131\* Ersatzvornahme[^78]
 
 <sup>1</sup> Kommt der Pflichtige der Aufforderung der zuständigen Behörde zur Einstellung der Arbeiten, zur Schaffung des rechtmässigen Zustandes oder zur Entfernung der Baute oder Anlage nicht nach, so kann diese die erforderlichen Massnahmen auf dessen Kosten ergreifen oder von einem Dritten durchführen lassen.
 
@@ -1325,23 +1333,23 @@ Im Zonenplan wird der Zweck der jeweiligen Grünzone bezeichnet.
 
 ###### Art. 133 Aufhebung und Änderung bisherigen Rechts a) Organisationsgesetz
 
-<sup>1</sup> Art. 54 des Gesetzes über die Organisation und die Verwaltung der Gemeinden und Bezirke (Organisationsgesetz) vom 29. Dezember 1947[^77] wird aufgehoben.
+<sup>1</sup> Art. 54 des Gesetzes über die Organisation und die Verwaltung der Gemeinden und Bezirke (Organisationsgesetz) vom 29. Dezember 1947[^79] wird aufgehoben.
 
-###### Art. 134 [^78]
+###### Art. 134 [^80]
 
-###### Art. 135 [^79]
+###### Art. 135 [^81]
 
-###### Art. 136 [^80]
+###### Art. 136 [^82]
 
-###### Art. 137 [^81]
+###### Art. 137 [^83]
 
-###### Art. 138 [^82]
+###### Art. 138 [^84]
 
-###### Art. 139 [^83]
+###### Art. 139 [^85]
 
 ###### Art. 140 Kommunale Vorschriften und Pläne a) Pflicht zum Erlass
 
-<sup>1</sup> Politische Gemeinden, die noch über kein Baureglement mit Zonenplan verfügen, sind verpflichtet, innert drei Jahren ein solches dem zuständigen Departement[^84] zur Genehmigung vorzulegen.
+<sup>1</sup> Politische Gemeinden, die noch über kein Baureglement mit Zonenplan verfügen, sind verpflichtet, innert drei Jahren ein solches dem zuständigen Departement[^86] zur Genehmigung vorzulegen.
 
 <sup>2</sup> Die Regierung kann auf Gesuch hin diese Frist verlängern.\*
 
@@ -1355,7 +1363,7 @@ Im Zonenplan wird der Zweck der jeweiligen Grünzone bezeichnet.
 
 ###### Art. 142 Vollzugsvorschriften und interkantonale Vereinbarungen
 
-<sup>1</sup> Die Regierung erlässt die zum Vollzug dieses Gesetzes erforderlichen Vorschriften.[^85]\*
+<sup>1</sup> Die Regierung erlässt die zum Vollzug dieses Gesetzes erforderlichen Vorschriften.[^87]\*
 
 <sup>2</sup> Solange eine Gemeinde kein Baureglement erlassen hat, gelten für sie die Vorschriften eines von der Regierung zu erlassenden Normalbaureglementes.\*
 
@@ -1365,7 +1373,7 @@ Im Zonenplan wird der Zweck der jeweiligen Grünzone bezeichnet.
 
 <sup>1</sup> Die Regierung bestimmt, wann dieses Gesetz in Vollzug tritt.\*
 
-**Übergangsbestimmung des Nachtragsgesetzes vom 6. Januar 1983**[^86]
+**Übergangsbestimmung des Nachtragsgesetzes vom 6. Januar 1983**[^88]
 
 III.
 
@@ -1373,7 +1381,7 @@ Mit dem Vollzugsbeginn dieses Nachtragsgesetzes werden widersprechende Vorschrif
 
 Politische Gemeinden mit landwirtschaftlich nutzbarem Land, die keine Landwirtschaftszone ausgeschieden haben, sind verpflichtet, diese längstens innert fünf Jahren nach Vollzugsbeginn dieses Nachtragsgesetzes auszuscheiden. Der Regierungsrat kann die Frist auf begründetes Gesuch hin verlängern.
 
-**Übergangsbestimmung des III. Nachtragsgesetzes vom 1. Dezember 1996**[^87]
+**Übergangsbestimmung des III. Nachtragsgesetzes vom 1. Dezember 1996**[^89]
 
 III.
 
@@ -1549,8 +1557,11 @@ nGS 32–47
 | Art. 102 | aufgehoben | 19–91 | 31.05.1984 | *keine Angabe* |
 | Art. 102<sup>bis</sup> | eingefügt | 26–141 | 22.09.1991 | *keine Angabe* |
 | Art. 103 | geändert | 26–141 | 22.09.1991 | *keine Angabe* |
+| Art. 103 | Artikeltitel geändert | 2015-040 | 27.01.2015 | 01.01.2015 |
 | Art. 103, Abs. 1 | geändert | 32–21 | 01.12.1996 | *keine Angabe* |
+| Art. 103, Abs. 1 | geändert | 2015-040 | 27.01.2015 | 01.01.2015 |
 | Art. 103, Abs. 2 | aufgehoben | 32–105 | 06.11.1997 | *keine Angabe* |
+| Art. 103a | eingefügt | 2015-040 | 27.01.2015 | 01.01.2015 |
 | Art. 104 | aufgehoben | 18-56 | 06.01.1983 | *keine Angabe* |
 | Gliederungstitel 5. | geändert | 32–21 | 01.12.1996 | *keine Angabe* |
 | Gliederungstitel 5.1. | geändert | 32–21 | 01.12.1996 | *keine Angabe* |
@@ -1816,6 +1827,9 @@ nGS 32–47
 | 17.05.2009 | *keine Angabe* | Art. 82 | geändert | 44–116 |
 | 17.05.2009 | *keine Angabe* | Art. 109 | geändert | 44–116 |
 | 19.04.2011 | *keine Angabe* | Art. 76<sup>bis</sup> | aufgehoben | 47–21 |
+| 27.01.2015 | 01.01.2015 | Art. 103 | Artikeltitel geändert | 2015-040 |
+| 27.01.2015 | 01.01.2015 | Art. 103, Abs. 1 | geändert | 2015-040 |
+| 27.01.2015 | 01.01.2015 | Art. 103a | eingefügt | 2015-040 |
 
 [^1]: ABl 1970, 1273.
 [^2]: Bundesverfassung der Schweizerischen Eidgenossenschaft vom 29. Mai 1874, SR 101.
@@ -1885,22 +1899,24 @@ nGS 32–47
 [^66]: Art. 41 VRP, sGS 951.1.
 [^67]: EntG, sGS 735.1.
 [^68]: sGS 671.7.
-[^69]: Siehe auch MelG, sGS 633.1, und VV dazu, sGS 633.11.
-[^70]: Art. 7 GG, sGS 151.2.
-[^71]: Art. 9 GG, sGS 151.2.
-[^72]: Art. 802 bis 804 des Schweizerischen Zivilgesetzbuchs vom 10. Dezember 1907, SR 210.
+[^69]: Art. 23e ff. des Bundesgesetzes über den Natur- und Heimatschutz vom 1. Juli 1966, SR 451.
+[^70]: Art. 23e ff. des Bundesgesetzes über den Natur- und Heimatschutz vom 1. Juli 1966, SR 451.
+[^71]: Siehe auch MelG, sGS 633.1, und VV dazu, sGS 633.11.
+[^72]: Art. 7 GG, sGS 151.2.
 [^73]: Art. 9 GG, sGS 151.2.
-[^74]: Art. 41 VRP, sGS 951.1.
-[^75]: Art. 41 VRP, sGS 951.1.
-[^76]: Vgl. Art. 105 VRP, sGS 951.1.
-[^77]: sGS 151.1.
-[^78]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^79]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^74]: Art. 802 bis 804 des Schweizerischen Zivilgesetzbuchs vom 10. Dezember 1907, SR 210.
+[^75]: Art. 9 GG, sGS 151.2.
+[^76]: Art. 41 VRP, sGS 951.1.
+[^77]: Art. 41 VRP, sGS 951.1.
+[^78]: Vgl. Art. 105 VRP, sGS 951.1.
+[^79]: sGS 151.1.
 [^80]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^81]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^82]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^83]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^84]: Baudepartement; Art. 25 lit. a<sup>bis</sup>, a<sup>ter</sup> und b GeschR, sGS 141.3.
-[^85]: V über die kantonale Raumplanung, sGS 731.11; Altautoverordnung, sGS 731.15.
-[^86]: nGS 18–56.
-[^87]: nGS 32–21.
+[^84]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^85]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^86]: Baudepartement; Art. 25 lit. a<sup>bis</sup>, a<sup>ter</sup> und b GeschR, sGS 141.3.
+[^87]: V über die kantonale Raumplanung, sGS 731.11; Altautoverordnung, sGS 731.15.
+[^88]: nGS 18–56.
+[^89]: nGS 32–21.
