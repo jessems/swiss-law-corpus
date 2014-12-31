@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "172.111"
 title: "Décret d'organisation du Gouvernement et de l'administration cantonale"
 lang: "fr"
-version: "2013-07-01"
-source: "https://www.lexfind.ch/tolv/48752/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/48758/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9197"
 format: "pdf"
 ---
@@ -56,8 +56,8 @@ Gouvernement. Il peut faire des propositions concernant les affaires de la
 Chancellerie.
 2
 
-Le vice-chancelier, des fonctionnaires et des experts peuvent être, au
-besoin, invités à assister aux séances, avec voix consultative.
+Des employés de l’administration cantonale et des experts peuvent être, au
+besoin, invités à assister aux séances, avec voix consultative.83)
 
 1
 
@@ -2150,43 +2150,38 @@ d'informatique;
 c) coordination des efforts tendant à introduire le traitement électronique de
 l'information dans l'administration;
 d) toute autre attribution conférée par la législation.
-SECTION 11 : Service du personnel
-
-Département
-
-Art. 147 Le chef du département auquel est rattaché le Service du personnel
-est responsable de la politique du personnel de l'Etat.
+SECTION 11 : Service des ressources humaines85)
+Art. 14783) Le Service des ressources humaines est responsable de la mise
+en œuvre de la politique du personnel de l'Etat.
 
 Attributions
 
-Art. 148 Le Service du personnel a les attributions suivantes :
-a) élaboration, en collaboration avec le Service juridique, de la législation
-relative au personnel de l'Etat;
-b) règlement des questions relatives aux congés, aux indemnisations de
-suppléance, à l'engagement de temporaires;
-
+Art. 14883) Le Service des ressources humaines a les attributions suivantes :
+a) conseil et suivi des collaborateurs;
+b) gestion des ressources humaines : gestion prévisionnelle du personnel,
+inventaire des postes, recrutement du personnel, gestion des
+performances, développement des compétences, gestion de l'évolution
+professionnelle, rémunération et évaluation des fonctions, personnalisation
+des conditions de travail, mesures de santé et sécurité au travail, gestion
+du réseau interne;
 36
 
 172.111
-c) études et propositions en vue de la définition d'une politique du personnel
-de l'Etat, d'entente avec les responsables des diverses unités
-administratives : classification du personnel, enquêtes, descriptions de
-fonctions, création de postes, perfectionnement, formation permanente,
-promotions, occupations accessoires, évaluation de salaires en nature,
-indemnités kilométriques, etc.; mise en œuvre de cette politique;
-d) collaboration au règlement des cas disciplinaires;
-e) gestion des contrats collectifs d'assurance en cas de maladie et
-d'assurance-accidents;
-f) relations avec la commission du personnel de l'administration jurassienne;
-g) exercice du droit récursoire de l'Etat en matière de paiement de
+c) traitement et versement des salaires, gestion des assurances sociales et
+des contrats collectifs d'assurance en cas de maladie et d'accidents,
+exercice du droit récursoire de l'Etat en matière de paiement de
 traitements en cas d'accidents;
+d) élaboration, en collaboration avec le Service juridique, de la législation
+relative au personnel de l'Etat;
+e) coordination des procédures juridiques, notamment traitement des
+recours, des licenciements;
+f) analyses et propositions en vue de l'organisation de l'ensemble des unités
+administratives de l'administration cantonale, notamment lors de
+réorganisations, d'études de regroupement ou de collaboration;
+g) relations avec les partenaires sociaux;
 h) toute autre attribution conférée par la législation.
-Commission
-
-Art. 149 Au Service du personnel est adjointe la commission du personnel de
-l'administration jurassienne.
+Art. 14984)
 SECTION 12 : Service de la coopération
-
 Compétences du
 Gouvernement
 
@@ -2524,6 +2519,18 @@ Nouvelle teneur selon le ch. I du décret du 23 mai 2012, en vigueur depuis le 1
 Introduit par le ch. I du décret du 23 mai 2012, en vigueur depuis le 1er juillet 2013
 82)
 Titre abrogé par le ch. I du décret du 23 mai 2012, en vigueur depuis le 1er juillet 2013
+83)
+Nouvelle teneur selon le ch. IV de la loi du 1er octobre 2014 portant modification des actes
+législatifs liés au changement de statut des magistrats, fonctionnaires, employés de l’Etat
+et des enseignants, en vigueur depuis le 1er janvier 2015
+84)
+Abrogé par le ch. IV de la loi du 1er octobre 2014 portant modification des actes législatifs
+liés au changement de statut des magistrats, fonctionnaires, employés de l’Etat et des
+enseignants, en vigueur depuis le 1er janvier 2015
+85)
+Nouvelle teneur du titre selon le ch. IV de la loi du 1er octobre 2014 portant modification
+des actes législatifs liés au changement de statut des magistrats, fonctionnaires, employés
+de l’Etat et des enseignants, en vigueur depuis le 1er janvier 2015
 
 42
 
@@ -2772,9 +2779,9 @@ Attributions....................................................................
 172.111
 Article
 SECTION 11 : Service du personnel
-Département .............................................................................................................. 147
+................................................................................................................................... 147
 Attributions ................................................................................................................. 148
-Commission ............................................................................................................... 149
+(article 149 abrogé)
 SECTION 12 : Service de la coopération
 Compétences du Gouvernement ............................................................................... 150
 Attributions ................................................................................................................. 151
