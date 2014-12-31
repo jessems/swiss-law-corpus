@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/188"
 title: "Ordonnance de l'Autorité fédérale de surveillance en matière de révision du 17 mars 2008 sur la surveillance des entreprises de révision (Ordonnance ASR sur la surveillance, OSur-ASR)"
 short: "OSur-ASR"
 lang: "fr"
-version: "2008-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/188/20080401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-188-20080401-fr-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/188/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-188-20150101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,9 +15,9 @@ Ordonnance
 de l’Autorité fédérale de surveillance en matière de révision
 sur la surveillance des entreprises de révision
 (Ordonnance ASR sur la surveillance, OSur-ASR)
-du 17 mars 2008 (Etat le 1er avril 2008)
+du 17 mars 2008 (Etat le 1er janvier 2015)
 
-L’Autorité fédérale de surveillance en matière de révision,
+L’Autorité fédérale de surveillance en matière de révision (ASR),
 vu les art. 28, al. 2, et 32, al. 2, de l’ordonnance du 22 août 2007 sur la surveillance
 de la révision (OSRev)1,
 arrête:
@@ -29,12 +29,9 @@ Champ d’application et objet
 Art. 1
 1 La présente ordonnance s’applique:
 
-a.
-
-aux entreprises de révision qui fournissent des prestations en matière de
-révision à des sociétés ouvertes au public et qui sont soumises à la surveillance de l’autorité fédérale de surveillance en matière de révision (autorité
-de surveillance);
-
+a.2 aux entreprises de révision qui fournissent des prestations en matière de
+révision à des sociétés d’intérêt public et qui sont soumises à la surveillance
+de l’autorité fédérale de surveillance en matière de révision (autorité de surveillance);
 b.
 
 aux entreprises de révision qui se sont soumises volontairement à la surveillance de l’autorité de surveillance.
@@ -57,13 +54,16 @@ Art. 2
 
 Normes de révision suisses
 
-Les comptes annuels et les comptes consolidés établis d’après le code des obligations (CO)2 ou d’après les normes comptables suisses éditées par la Fondation pour
+Les comptes annuels et les comptes consolidés établis d’après le code des obligations (CO)3 ou d’après les normes comptables suisses éditées par la Fondation pour
 les Recommandations relatives à la présentation des comptes (Swiss GAAP RPC)
 
 RO 2008 759
 1
 RS 221.302.3
 2
+Nouvelle teneur selon le ch. I de l’O de l’ASR du 10 nov. 2014, en vigueur depuis le
+1er janv. 2015 (RO 2014 4093).
+3
 RS 220
 
 1
@@ -78,9 +78,9 @@ Art. 3
 
 Normes de révision étrangères
 
-1 Les comptes annuels et les comptes consolidés établis d’après les normes compta-
+1 Les comptes annuels et les comptes consolidés établis d’après les normes comp-
 
-bles étrangères doivent être révisés selon les normes de révision de l’International
+tables étrangères doivent être révisés selon les normes de révision de l’International
 Auditing and Assurance Standards Board (IAASB) qui ont été reconnues par
 l’autorité de surveillance.
 2 L’autorité de surveillance peut reconnaître d’autres normes de révision comme
@@ -105,33 +105,49 @@ vertu de dispositions légales et dont l’objet n’est pas la révision de com
 ni de comptes consolidés (révisions spéciales) doivent être vérifiées par analogie
 selon les normes de révision étrangères visées à l’art. 3, al. 1 et 2.
 
-Art. 5
+Art. 54
 
-Mesures d’assurance-qualité interne à l’entreprise
+Mesure d’assurance-qualité interne à l’entreprise
 
 1 Les
 
 entreprises de révision qui révisent des comptes annuels ou des comptes
 consolidés d’après les normes de révision suisses doivent garantir la qualité de leurs
-prestations conformément aux dispositions desdites normes.
+prestations conformément aux dispositions de la Norme Suisse de Contrôle Qualité 1
+(NCQ 1).
 
 2 Les
 
 entreprises de révision qui révisent des comptes annuels ou des comptes
 consolidés d’après les normes de révision de l’IAASB doivent garantir la qualité de
-leurs prestations conformément aux International Standards on Quality Control
-(ISQCs) de l’IAASB.
+leurs prestations aussi bien conformément à la NCQ 1 que conformément aux
+International Standards on Quality Control 1 (ISQC 1).
 Art. 6
 
 Publication des normes de révision reconnues
 
 L’autorité de surveillance publie une liste des normes de révision reconnues.
 
+4
+
 2
 
-Ordonnance ASR sur la surveillance
+Nouvelle teneur selon le ch. I de l’O de l’ASR du 10 nov. 2014, en vigueur depuis le
+1er janv. 2015 (RO 2014 4093).
+
+O ASR sur la surveillance
+
+Art. 6a5
 
 221.302.33
+
+Normes de révision pour l’audit selon les lois
+sur les marchés financiers
+
+Lorsqu’elles fournissent des prestations en matière de révision au sens de l’art. 2,
+let. a, ch. 2, de la loi du 16 décembre 2005 sur la surveillance de la révision (LSR)6,
+les sociétés d’audit se conforment aux principes d’audit établis par l’autorité fédérale
+de surveillance des marchés financiers (FINMA).
 
 Section 3
 Procédure de contrôle des entreprises de révision soumises à
@@ -159,78 +175,74 @@ Art. 8
 
 Etendue du contrôle
 
-L’autorité de surveillance vérifie en principe le respect des dispositions et des normes applicables en fonction des risques.
+L’autorité de surveillance vérifie en principe le respect des dispositions et des
+normes applicables en fonction des risques.
 Art. 9
 
 Annonce du contrôle
 
 Le contrôle est généralement annoncé à l’entreprise de révision. Il peut être inopiné
 si son but l’exige.
-Art. 10
+Art. 107
 
-Exigences relatives aux dossiers de travail et à la documentation
-des mesures d’assurance-qualité
+Exigences relatives à la documentation d’audit et des mesures
+d’assurance-qualité
 
-1 Par dossier de travail, on entend tous les enregistrements documentant la nature,
-
-l’étendue et le calendrier des opérations de révision effectuées ainsi que les résultats
-de ces opérations et les conclusions qui en sont tirées.
-2 Les dossiers de travail doivent être suffisamment complets et détaillés pour que
-
+1 La documentation d’audit doit être suffisamment complète et détaillée pour que
 l’autorité de surveillance puisse parvenir à une vue globale des contrôles effectués
-(art. 730c CO3). La documentation doit être par ailleurs conforme aux dispositions
-des normes de révision en vigueur.
-3 La documentation des mesures d’assurance-qualité au sens de l’art. 12 de la loi du
+(art. 730c CO8).
 
-16 décembre 2005 sur la surveillance de la révision (LSR)4 doit être suffisamment
-complète et détaillée pour que l’autorité de surveillance puisse parvenir à une vue
-globale des contrôles effectués et de leur mise en pratique. La documentation doit
-être par ailleurs conforme aux dispositions des normes de révision en vigueur.
+5
+6
+7
 
-3
-4
-
-RS 220
+Introduit par le ch. I de l’O de l’ASR du 10 nov. 2014, en vigueur depuis le 1er janv. 2015
+(RO 2014 4093).
 RS 221.302
+Nouvelle teneur selon le ch. I de l’O de l’ASR du 10 nov. 2014, en vigueur depuis le
+1er janv. 2015 (RO 2014 4093).
 
 3
 
 221.302.33
-Art. 11
 
 Dispositions complémentaires et d’exécution du CO
 
-Vérification des contrôles internes
+2 Par documentation d’audit, on entend tous les enregistrements documentant la
+nature, l’étendue et le calendrier des opérations de révision effectuées ainsi que les
+résultats de ces opérations et les conclusions qui en sont tirées.
+3 La documentation des mesures d’assurance-qualité au sens de l’art. 12 LSR9 doit
 
-Se fondant sur la documentation relative aux contrôles internes des dossiers de
-travail, l’autorité de surveillance vérifie notamment:
+être suffisamment complète et détaillée pour que l’autorité de surveillance puisse
+parvenir à une vue globale des contrôles effectués et de leur mise en pratique.
+4 Au surplus, la documentation doit être conforme aux dispositions des normes de
+
+révision en vigueur.
+Art. 1110
+
+Vérification des contrôles subséquents
+
+Se fondant sur la documentation relative aux contrôles subséquents effectués par
+l’entreprise de révision, l’autorité de surveillance vérifie notamment:
 a.
 
-la procédure des contrôles internes;
+la procédure des contrôles subséquents;
 
 b.
 
-la composition et la qualification de l’équipe de contrôle;
+la composition et la qualification de l’équipe qui effectue le contrôle subséquent;
 
 c.
 
-les critères de sélection des dossiers de travail contrôlés;
+les critères de sélection des prestations en matière de révision contrôlées;
 
 d.
 
-le nombre des dossiers de travail contrôlés durant un exercice comptable;
+le nombre de prestations de révision contrôlées durant un exercice comptable;
 
 e.
 
-les résultats des contrôles internes;
-
-f.
-
-le rapport au réviseur qui dirige la révision et aux organes internes responsables;
-
-g.
-
-les mesures prises pour éliminer les lacunes constatées.
+les résultats des contrôles subséquents.
 
 Art. 12
 
@@ -238,7 +250,7 @@ Vérification de la qualité des prestations de révision
 
 1 L’autorité de surveillance vérifie la qualité des prestations de révision en se fon-
 
-dant en particulier sur les dossiers de travail de l’entreprise de révision.
+dant en particulier sur la documentation d’audit de l’entreprise de révision.11
 2 Si les contrôles internes de l’entreprise de révision sont appropriés et vérifiables
 
 par l’autorité de surveillance (art. 11), celle-ci en tient compte lors de sa vérification.
@@ -252,7 +264,25 @@ Rapport de contrôle
 rapport de contrôle.
 3 Elle lui accorde à cet effet un délai approprié, soit 30 jours en règle générale.
 
+8
+9
+10
+11
+
+4
+
+RS 220
+RS 221.302
+Nouvelle teneur selon le ch. I de l’O de l’ASR du 10 nov. 2014, en vigueur depuis le
+1er janv. 2015 (RO 2014 4093).
+Nouvelle teneur selon le ch. I de l’O de l’ASR du 10 nov. 2014, en vigueur depuis le
+1er janv. 2015 (RO 2014 4093).
+
+O ASR sur la surveillance
+
 Art. 14
+
+221.302.33
 
 Réception du rapport d’inspection
 
@@ -262,14 +292,7 @@ direction ou d’administration de l’entreprise de révision.
 2 Les membres de l’organe supérieur de direction ou d’administration doivent indi-
 
 viduellement confirmer par écrit qu’ils ont pris connaissance du rapport d’inspection.
-
-4
-
-Ordonnance ASR sur la surveillance
-
 Art. 15
-
-221.302.33
 
 Ouverture d’une procédure
 
@@ -281,7 +304,7 @@ la constatation d’infractions aux dispositions légales et aux normes;
 
 b.
 
-la régularisation de la situation (art. 16, al. 4, LSR5);
+la régularisation de la situation (art. 16, al. 4, LSR12);
 
 c.
 
@@ -309,7 +332,7 @@ Entrée en vigueur
 Art. 17
 La présente ordonnance entre en vigueur le 1er avril 2008.
 
-5
+12
 
 RS 221.302
 
