@@ -1,19 +1,19 @@
 ---
 jurisdiction: "SG"
 number: "331.538.1"
-title: "Regierungsbeschluss über die Prämienverbilligung 2014 für in der Schweiz obligatorisch versicherte Personen in einem EU-Mitgliedstaat"
+title: "Regierungsbeschluss über die Prämienverbilligung 2015 für in der Schweiz obligatorisch versicherte Personen in einem EU-Mitgliedstaat"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/331.538.1/versions/1538/show_as_json"
+version: "2015-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/331.538.1/versions/1847/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16110"
 format: "lexwork"
 ---
 
 331.538.1
 
-Regierungsbeschluss<br>über die Prämienverbilligung 2014 für in der Schweiz obligatorisch versicherte Personen in einem EU-Mitgliedstaat
+Regierungsbeschluss<br>über die Prämienverbilligung 2015 für in der Schweiz obligatorisch versicherte Personen in einem EU-Mitgliedstaat
 
-vom 10.12.2013 (Stand 01.01.2014)
+vom 09.12.2014 (Stand 01.01.2015)
 
 Die Regierung des Kantons St.Gallen
 
@@ -23,7 +23,7 @@ gestützt auf Art. 19 der Verordnung zum Einführungsgesetz zur Bundesgesetzgebu
 
 als Beschluss:[^2]
 
-# (I.) I. Referenzprämien
+# (1.) I. Referenzprämien
 
 ###### Art. 1 Prämienregionen a) Grundsatz
 
@@ -31,26 +31,26 @@ als Beschluss:[^2]
 
 ###### Art. 2 b) Zugehörigkeit
 
-<sup>1</sup> Die Zugehörigkeit zur Prämienregion richtet sich nach dem Arbeitsort im Zeitpunkt der Antragstellung. Eine Änderung in der Zugehörigkeit zur Prämienregion wird im Folgejahr berücksichtigt.
+<sup>1</sup> Die Zugehörigkeit zur Prämienregion richtet sich nach dem Arbeitsort im Zeitpunkt der Antragstellung.
 
 ###### Art. 3 Höhe
 
 <sup>1</sup> Die regionalen Referenzprämien betragen:
 
-- a) für eine erwachsene Person
-  -  Region 1: Fr. 3742.20
-  -  Region 2: Fr. 3394.20
-  -  Region 3: Fr. 3279.–
+- a) für eine erwachsene Person ab dem 26. Altersjahr
+  -  Region 1: Fr. 3867.00
+  -  Region 2: Fr. 3520.20
+  -  Region 3: Fr. 3387.00
 - b) für eine erwachsene Person bis zum vollendeten 25. Altersjahr
-  -  Region 1: Fr. 3548.40
-  -  Region 2: Fr. 3235.20
-  -  Region 3: Fr. 3130.80
+  -  Region 1: Fr. 3718.80
+  -  Region 2: Fr. 3404.40
+  -  Region 3: Fr. 3262.80
 - c) für ein Kind
-  -  Region 1: Fr. 844.80
-  -  Region 2: Fr. 775.20
-  -  Region 3: Fr. 756.–
+  -  Region 1: Fr. 866.40
+  -  Region 2: Fr. 789.60
+  -  Region 3: Fr. 768.00
 
-# (II.) II. Belastungsgrenzen
+# (2.) II. Belastungsgrenzen
 
 ###### Art. 4 Massgebendes Einkommen
 
@@ -61,23 +61,23 @@ als Beschluss:[^2]
 <sup>1</sup> Die Belastungsgrenzen in Prozent betragen:
 
 - a) für erwerbstätige Personen
-  -  massgebendes Einkommen bis Fr. 7500.–: 11,8 Prozent
-  -  massgebendes Einkommen von Fr. 7501.– bis Fr. 12 500.–: 13,8 Prozent
-  -  massgebendes Einkommen ab Fr. 12 501.–: 14,8 Prozent
+  -  massgebendes Einkommen bis Fr. 7500.–: 12,4 Prozent
+  -  massgebendes Einkommen von Fr. 7501.– bis Fr. 12 500.–: 14,4 Prozent
+  -  massgebendes Einkommen ab Fr. 12 501.–: 15,4 Prozent
 - b) für erwerbstätige Personen und mitversicherte Ehepartnerinnen oder -partner
-  -  massgebendes Einkommen bis Fr. 10 000.–: 11,8 Prozent
-  -  massgebendes Einkommen von Fr. 10 001.– bis Fr. 15 000.–: 13,8 Prozent
-  -  massgebendes Einkommen ab Fr. 15 001.–: 14,8 Prozent
+  -  massgebendes Einkommen bis Fr. 10 000.–: 12,4 Prozent
+  -  massgebendes Einkommen von Fr. 10 001.– bis Fr. 15 000.–: 14,4 Prozent
+  -  massgebendes Einkommen ab Fr. 15 001.–: 15,4 Prozent
 - c) für erwerbstätige Personen und mitversicherte Kinder
-  -  massgebendes Einkommen bis Fr. 10 000.–: 11,8 Prozent
-  -  massgebendes Einkommen von Fr. 10 001.– bis Fr. 15 000.–: 13,8 Prozent
-  -  massgebendes Einkommen ab Fr. 15 001.–: 15,8 Prozent
-- d) für erwerbstätige Personen und mitversicherte Ehepartnerinnen oder -partner mit Kindern
-  -  massgebendes Einkommen bis Fr. 15 000.–: 11,8 Prozent
-  -  massgebendes Einkommen von Fr. 15 001.– bis Fr. 20 000.–: 13,8 Prozent
-  -  massgebendes Einkommen ab Fr. 20 001.–: 15,8 Prozent
+  -  massgebendes Einkommen bis Fr. 10 000.–: 12,4 Prozent
+  -  massgebendes Einkommen von Fr. 10 001.– bis Fr. 15 000.–: 14,4 Prozent
+  -  massgebendes Einkommen ab Fr. 15 001.–: 16,4 Prozent
+- d) für erwerbstätige Personen und mitversicherte Ehepartnerinnen oder -partner sowie mitversicherte Kinder
+  -  massgebendes Einkommen bis Fr. 15 000.–: 12,4 Prozent
+  -  massgebendes Einkommen von Fr. 15 001.– bis Fr. 20 000.–: 14,4 Prozent
+  -  massgebendes Einkommen ab Fr. 20 001.–: 16,4 Prozent
 
-# (III.) III. Obergrenze des Einkommens
+# (3.) III. Obergrenze des Einkommens
 
 ###### Art. 6 Betrag
 
@@ -96,40 +96,37 @@ als Beschluss:[^2]
 - k) für Verheiratete mit vier Kindern Fr. 103 400.–
 - l) für Verheiratete mit fünf und mehr Kindern Fr. 106 700.–
 
-<sup>2</sup> Art. 12 Abs. 3 und 4 der Verordnung zum Einführungsgesetz zur Bundesgesetzgebung über die Krankenversicherung vom 12. Dezember 1995[^5] werden sachgemäss angewendet.
+<sup>2</sup> Art. 12 Abs. 3 der Verordnung zum Einführungsgesetz zur Bundesgesetzgebung über die Krankenversicherung vom 12. Dezember 1995[^5] wird sachgemäss angewendet.
 
 ###### Art. 7 Kaufkraftindex
 
-<sup>1</sup> Für die Umrechnung des anrechenbaren Einkommens in die Kaufkraft im Wohnsitzstaat der anspruchsberechtigten Person werden die Umrechnungsfaktoren nach Art. 1 der Verordnung des Eidgenössischen Departementes des Innern über die Preisniveauindizes und die Durchschnittsprämien 2014 für den Anspruch auf Prämienverbilligung in der Europäischen Union, in Island und in Norwegen[^6] angewendet.
+<sup>1</sup> Für die Umrechnung des anrechenbaren Einkommens in die Kaufkraft im Wohnsitzstaat der anspruchsberechtigten Person werden die Umrechnungsfaktoren nach Art. 1 der Verordnung des Eidgenössischen Departementes des Innern über die Preisniveauindizes und die Durchschnittsprämien 2015 für den Anspruch auf Prämienverbilligung in der Europäischen Union, in Island und in Norwegen[^6] angewendet.
 
-# (IV.) IV. Schlussbestimmungen
+# (4.) IV. Schlussbestimmungen
 
-###### Art. 8 Aufhebung bisherigen Rechts
+###### Art. 8 [^7]
 
-<sup>1</sup> Der Regierungsbeschluss über die Prämienverbilligung 2013 für in der Schweiz obligatorisch versicherte Personen in einem EU-Mitgliedstaat vom 4. Dezember 2012[^7] wird aufgehoben.
+###### Art. 9 [^8]
 
-###### Art. 9 Vollzugsbeginn
-
-<sup>1</sup> Dieser Erlass wird ab 1. Januar 2014 angewendet.
-
-nGS 2014–031
+nGS 2015-035
 
 # \* Änderungstabelle - Nach Bestimmung
 
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
-| Erlass | Grunderlass | 2014–031 | 10.12.2013 | 01.01.2014 |
+| Erlass | Grunderlass | 2015-035 | 09.12.2014 | 01.01.2015 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
 | Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
 |---|---|---|---|---|
-| 10.12.2013 | 01.01.2014 | Erlass | Grunderlass | 2014–031 |
+| 09.12.2014 | 01.01.2015 | Erlass | Grunderlass | 2015-035 |
 
 [^1]: sGS 331.111.
-[^2]: Im Amtsblatt veröffentlicht am 23. Dezember 2013, ABl 2013, 3516 ff.; in Vollzug ab 1. Januar 2014.
+[^2]: Im Amtsblatt veröffentlicht am 22. Dezember 2014, ABl 2014, 3553 ff.; in Vollzug ab 1. Januar 2015.
 [^3]: sGS 331.111.
 [^4]: SR 832.10.
 [^5]: sGS 331.111.
 [^6]: SR 832.112.51.
-[^7]: nGS 48–32 (sGS 331.538.1).
+[^7]: Die Aufhebung bisherigen Rechts wird nicht aufgeführt.
+[^8]: Der Vollzugsbeginn wird nicht aufgeführt.
