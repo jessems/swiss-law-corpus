@@ -1,10 +1,10 @@
 ---
 jurisdiction: "BE"
 number: "153.411.101"
-title: "Reglement Nr. 1, Mitgliedschaft und Leistungen"
+title: "Vorsorgereglement BPK"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/125575/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/125579/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22488"
 format: "pdf"
 ---
