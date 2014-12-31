@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "842.1.13"
 title: "Verordnung über die Verbilligung der Krankenkassenprämien"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/23903/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/23908/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5390"
 format: "pdf"
 ---
@@ -14,6 +14,7 @@ Verordnung
 vom 8. November 2011
 
 über die Verbilligung der Krankenkassenprämien (VKP)
+
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Ausführungsgesetz vom 24. November 1995 zum
 Bundesgesetz über die Krankenversicherung (KVGG);
@@ -21,37 +22,27 @@ auf Antrag der Direktion für Gesundheit und Soziales,
 
 beschliesst:
 Art. 1
-
 Gegenstand und Ziel
-
 Diese Verordnung hat zum Ziel, die Bestimmungen des KVGG über die
 Verbilligung der Krankenkassenprämien umzusetzen.
 Art. 2
-
 Einreichen des Gesuches (Art. 11 KVGG)
-
-Das Gesuch zur Verbilligung der Krankenkassenprämien muss bis
+1 Das Gesuch zur Verbilligung der Krankenkassenprämien muss bis
 spätestens am 31. August des laufenden Jahres bei der kantonalen AHVAusgleichskasse (die AHV-Kasse) eingereicht werden. Diese tritt auf
 Gesuche, die nach dieser Frist eingereicht werden, nicht ein.
 2 Das Gesuch kann ausnahmsweise später eingereicht werden, wenn die
 Gesuchstellerin oder der Gesuchsteller:
-1
-
 a) Sozialhilfeempfänger wird;
 b) vom Ausland her kommend im Kanton Wohnsitz nimmt;
 c) den Anspruch auf Ergänzungsleistungen verliert.
 Art. 3
-
 Anspruchsberechtigte (Art. 12 KVGG)
-
 1 Anspruch auf Prämienverbilligung haben Versicherte und Familien, deren
-
 jährliches anrechenbares Einkommen folgende Grenzen nicht erreicht:
-
-a) 38 500 Franken für alleinstehende Personen;
+a) 36 000 Franken für alleinstehende Personen;
 b) 45 900 Franken für alleinstehende Personen mit einem oder mehreren
 unterhaltsberechtigten Kindern;
-c) 55 400 Franken für Ehepaare und eingetragene Partnerschaften.
+c) 53 900 Franken für Ehepaare und eingetragene Partnerschaften.
 
 1
 
@@ -59,71 +50,52 @@ Krankenversicherung, Prämienverbilligung – V
 
 842.1.13
 
+2
+
 Diese Einkommensgrenzen werden um 11 500 Franken je
 unterhaltsberechtigtes Kind erhöht.
 3 Die im Ausland versicherten und wohnhaften Partner und Kinder werden
-bei der Berechnung des anrechenbaren Einkommens nicht berücksichtigt.
-2
-
+für die Festlegung der Einkommensgrenze nicht berücksichtigt.
 Art. 4
 
 Ausnahmen (Art. 13 KVGG)
 
-1
+1 Keinen Anspruch auf Prämienverbilligung haben:
 
-Keinen Anspruch auf Prämienverbilligung haben:
-a) Versicherte und Familien, deren Bruttoeinkommen 150 000 Franken
-oder deren Bruttovermögenswerte 1 Million Franken übersteigen (Code
-3.910);
-
+a) Versicherte und Familien, deren Einkommen vor den allgemeinen und
+Sozialabzügen 150 000 Franken oder deren Vermögenswerte vor dem
+Schuldenabzug 1 Million Franken übersteigen (Code 3.910);
 b) Personen, die von Amtes wegen steuerlich veranlagt wurden.
+2
 Für Personen, die von Amtes wegen steuerlich veranlagt wurden, wird
 eine Verbilligung der Krankenkassenprämien trotzdem geprüft und
 gegebenenfalls zugesprochen, wenn die kantonale Steuerverwaltung
 bestätigt, dass die steuerbaren Elemente dennoch genau ermittelt werden
 konnten.
-
-2
-
 Art. 5
 
 Berechnung des Einkommens (Art. 14 KVGG)
 
 1 Als anrechenbares Einkommen gilt das Nettojahreseinkommen gemäss
 
-der letzten Steuerveranlagung (Code 4.910) vor dem 1. Januar des
-laufenden Jahres; das Einkommen wird erhöht:
+der Steuerveranlagung des Kantons Freiburg (Code 4.910); dabei wird die
+Steuerperiode berücksichtigt, die zwei Jahre vor dem Jahr liegt, für das die
+Anspruchsberechtigung für eine Prämienverbilligung überprüft wird (Jahr
+x – 2 Jahre); das Einkommen wird erhöht:
 a) für Lohn- und Rentenbezügerinnen und -bezüger um:
-–
-–
-–
-–
-
-die Versicherungsprämien und -beiträge (Codes 4.110–4.140),
-die privaten Schuldzinsen, soweit sie 30 000 Franken übersteigen
+– die Versicherungsprämien und -beiträge (Codes 4.110–4.140),
+– die privaten Schuldzinsen, soweit sie 30 000 Franken übersteigen
 (Code 4.210),
-die Unterhaltskosten für private Liegenschaften, soweit sie 15 000
+– die Unterhaltskosten für private Liegenschaften, soweit sie 15 000
 Franken übersteigen (Code 4.310),
-einen Zwanzigstel (5 %) des steuerbaren Vermögens (Code 7.910);
-
+– einen Zwanzigstel (5 %) des steuerbaren Vermögens (Code 7.910);
 b) für Personen mit selbständiger Tätigkeit um:
-–
-
-die Prämien an die Kranken- und Unfallversicherung (Code 4.110),
-
-–
-–
-
-die übrigen Prämien und Beiträge (Code 4.120),
-den Einkauf von Beitragsjahren (2. Säule, Pensionskasse) soweit er
+– die Prämien an die Kranken- und Unfallversicherung (Code 4.110),
+– die übrigen Prämien und Beiträge (Code 4.120),
+– den Einkauf von Beitragsjahren (2. Säule, Pensionskasse) soweit er
 15 000 Franken übersteigt (Code 4.140),
-die privaten Schuldzinsen, soweit sie 30 000 Franken übersteigen
+– die privaten Schuldzinsen, soweit sie 30 000 Franken übersteigen
 (Code 4.210),
-die Unterhaltskosten für private Liegenschaften, soweit sie 15 000
-Franken übersteigen (Code 4.310),
-
-–
-–
 
 2
 
@@ -131,8 +103,13 @@ Krankenversicherung, Prämienverbilligung – V
 
 842.1.13
 
+–
+
+die Unterhaltskosten für private Liegenschaften, soweit sie 15 000
+Franken übersteigen (Code 4.310),
 – einen Zwanzigstel (5 %) des steuerbaren Vermögens (Code 7.910).
-Bei quellensteuerpflichtigen Personen entspricht das anrechenbare
+Die Bestimmungen von Artikel 5 Abs. 3 und 7 bleiben vorbehalten.
+2 Bei quellensteuerpflichtigen Personen entspricht das anrechenbare
 Einkommen 80 % des steuerbaren Bruttoeinkommens zuzüglich eines
 Zwanzigstels des steuerbaren Vermögens aufgrund der verfügbaren
 Steuerdaten am 1. Januar des laufenden Jahres.
@@ -159,33 +136,32 @@ Steuerveranlagung der neuen Steuerperiode befinden, wenn die finanzielle
 Situation aus dem Jahr, das der Prüfung des Anspruchs vorangeht,
 mindestens 30 % vom anrechenbaren Einkommen im Sinne von Absatz 1
 abweicht.
-2
-
 Art. 6
 
 Höhe der Prämienverbilligung (Art. 15 KVGG)
 
 1 Die Ansätze der Prämienverbilligung werden wie folgt festgesetzt:
 
-a) 22 % der regionalen Durchschnittsprämie bei Versicherten und
+a) 16 % der regionalen Durchschnittsprämie bei Versicherten und
 Familien, deren anrechenbares Einkommen weniger als 15 % unter der
 gesetzlichen Einkommensgrenze liegt;
-b) 39 % der regionalen Durchschnittsprämie bei Versicherten und
-Familien, deren anrechenbares Einkommen zwischen 15 und 29,99 %
-unter der gesetzlichen Einkommensgrenze liegt;
-c) 62 % der regionalen Durchschnittsprämie bei Versicherten und
-Familien, deren anrechenbares Einkommen zwischen 30 und 59,99 %
-unter der gesetzlichen Einkommensgrenze liegt;
+
 3
 
 Krankenversicherung, Prämienverbilligung – V
 
 842.1.13
 
-d) 72 % der regionalen Durchschnittsprämie bei Versicherten und
+b) 33 % der regionalen Durchschnittsprämie bei Versicherten und
+Familien, deren anrechenbares Einkommen zwischen 15 und 29,99 %
+unter der gesetzlichen Einkommensgrenze liegt;
+c) 56 % der regionalen Durchschnittsprämie bei Versicherten und
+Familien, deren anrechenbares Einkommen zwischen 30 und 59,99 %
+unter der gesetzlichen Einkommensgrenze liegt;
+d) 68 % der regionalen Durchschnittsprämie bei Versicherten und
 Familien, deren anrechenbares Einkommen 60 % oder mehr unter der
 gesetzlichen Einkommensgrenze liegt;
-e) …
+e) ...
 2 Für Kinder und junge Erwachsene in Ausbildung bis zum 25. Altersjahr
 beträgt der Ansatz der Verbilligung mindestens 50 % der regionalen
 Durchschnittsprämie.
@@ -202,19 +178,35 @@ Abs. 2 KVGG)
 Die AHV-Kasse ist zuständig, die Einzelheiten der Zahlungen der
 Prämienverbilligungen zu regeln.
 Art. 7a
-Anfang und Ende des Anspruches (Art. 17 KVGG)
+
+Anfang und Ende des Anspruchs (Art. 17 KVGG)
+
 Der Anspruch auf Prämienverbilligung beginnt mit dem ersten Tag des
 Monats, in dem die Voraussetzungen zum ersten Mal erfüllt sind,
-frühestens aber ab dem ersten Tag des Monats, in dem das Gesuch bei der
-AHV-Kasse eingereicht wird. Er erlischt am letzten Tag des Monats, in
-dem die Voraussetzungen für die Prämienverbilligung wegfallen.
+frühestens aber mit dem ersten Tag des Monats, in dem das Gesuch bei
+der AHV-Ausgleichskasse eingereicht wird; das Einreichedatum ist
+dasjenige, an dem der Antrag bei der AHV-Ausgleichskasse eintrifft.
+Der Anspruch erlischt am letzten Tag des Monats, in dem die
+Voraussetzungen für die Prämienverbilligung wegfallen, spätestens
+aber am 31. Dezember.
 Art. 8
+
 Rückerstattungen (Art. 20 KVGG)
-1 Beträge, die insbesondere wegen Todesfalls der versicherten Person,
+
+1
+
+Beträge, die insbesondere wegen Todesfalls der versicherten Person,
 Wegzug ins Ausland, Militärdienst von mehr als 60 Tagen oder Wechsel
 des Versicherers zu Unrecht an den Versicherer bezahlt wurden, müssen
 der AHV-Kasse zurückerstattet werden.
+4
+
+Krankenversicherung, Prämienverbilligung – V
+
+842.1.13
+
 2 Ist der Betrag der Prämienverbilligung höher als die von der versicherten
+
 Person
 geschuldete
 Nettoprämie
@@ -225,14 +217,7 @@ zurückerstattet werden.
 3 Die AHV-Kasse ist zuständig, die Einzelheiten der Rückzahlungen zu
 regeln und entsprechend dem Bundesrecht vom Versicherer die
 persönlichen Angaben der versicherten Personen zu verlangen.
-
-4
-
-Krankenversicherung, Prämienverbilligung – V
-
 Art. 9
-
-842.1.13
 
 Aufhebung bisherigen Rechts
 
@@ -275,3 +260,9 @@ Inkrafttreten
 Diese Verordnung tritt am 1. Januar 2012 in Kraft.
 
 5
+
+Krankenversicherung, Prämienverbilligung – V
+
+842.1.13
+
+6
