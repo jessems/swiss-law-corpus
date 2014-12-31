@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "142.11"
 title: "Dienstordnung der Finanz- und Kirchendirektion"
 lang: "de"
-version: "2014-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/142.11/versions/1046/show_as_json"
+version: "2015-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/142.11/versions/1341/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3172"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Dienstordnung<br>der Finanz- und Kirchendirektion
 
-Vom 21.12.1999 (Stand 01.01.2014)
+Vom 21.12.1999 (Stand 01.01.2015)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -27,7 +27,7 @@ beschliesst:
 
 <sup>1</sup> In den Aufgabenkreis der Finanz- und Kirchendirektion (kurz: Direktion) fallen namentlich:
 
-- a. \* im Bereich des Finanz- und Rechnungswesens,
+- a. \* im Bereich des Finanz- und Rechnungswesens:
   -  Erarbeitung der Grundsätze für die Finanzpolitik,
   -  Steuerung und Koordination des kantonalen Finanzhaushaltes,
   -  Steuerung und Weiterentwicklung der Führungsinstrumente und Prozesse in Zusammenarbeit mit den Direktionen,
@@ -35,45 +35,45 @@ beschliesst:
   -  Beratung der kantonalen Verwaltung in Organisationsfragen,
   -  Steuerung und Koordination des Versicherungswesen,
   -  Verwaltung der Handschin-Stiftung,
-  -  Zentrale Bewirtschaftung von Verlustscheinen.
-- b. \* Steuerung des Vollzugs der Krankenkassenprämienverbilligung,
+  -  Zentrale Bewirtschaftung von Verlustscheinen;
+- b. \* Steuerung des Vollzugs der Krankenkassenprämienverbilligung;
 - c. im Bereich des Personalwesens:
   -  Erarbeitung der Grundsätze für die Personalpolitik,
-  -  Durchführung des zentralen Personalwesens,
+  -  Durchführung des zentralen Personalwesens;
 - d. im Bereich der Gleichstellung von Frau und Mann:
   -  Erarbeitung der Grundsätze für die Gleichstellungspolitik,
-  -  Beratung und Unterstützung der Direktionen, der Gerichte und Dritten beim Vollzug
+  -  Beratung und Unterstützung der Direktionen, der Gerichte und Dritten beim Vollzug,
   -  Koordination und Monitoring,
-  -  Entwicklung von Programmen und Massnahmen zur Förderung der Gleichstellung durch Dritte.
+  -  Entwicklung von Programmen und Massnahmen zur Förderung der Gleichstellung durch Dritte;
 - e. \* im Bereich der Informatik:
   -  Erarbeitung der Grundsätze für den Einsatz der Informatik,
   -  Koordination des Einsatzes und der Beschaffung der Informatik-Mittel,
   -  Koordination der Informatik-Ausbildung,
-  -  Erbringen von Querschnittsdienstleistungen in Zusammenarbeit mit den Direktionen (insbesondere Betrieb des Kantonsnetzes, des Mailsystems usw.)
+  -  Erbringen von Querschnittsdienstleistungen in Zusammenarbeit mit den Direktionen (insbesondere Betrieb des Kantonsnetzes, des Mailsystems usw.);
 - f. im Bereich des Gemeindewesens:
   -  Erarbeitung der Grundsätze für das Verhältnis zu den Gemeinden,
   -  Aufsicht über die Gemeinden,
-  -  Durchführung des Finanzausgleichs unter den Gemeinden,
+  -  Durchführung des Finanzausgleichs unter den Gemeinden;
 - g. \* im Bereich der Statistik:
   -  Vollzug der kantonalen Statistikaufgaben,
-  -  Vollzug von Bundesstatistiken,
+  -  Vollzug von Bundesstatistiken;
 - h. \* im Bereich der Sozialhilfe:
   -  Erarbeitung der Grundsätze für die Sozialhilfepolitik,
   -  Aufsicht über die kommunalen Sozialhilfebehörden,
-  -  Vollzug der kantonalen Sozialhilfeaufgaben.
+  -  Vollzug der kantonalen Sozialhilfeaufgaben;
 - i. im Bereich des Kirchenwesens:
   -  Wahrnehmung der rechtlichen und repräsentativen Aufgaben bei den Kirchen,
   -  Ausrichtung der Kirchensteuern und der Beiträge an die Landeskirchen,
   -  Vermittlung zwischen den Landeskirchen,
-  -  Mitwirkung bei der Verwaltung der Stiftung «Kirchen- und Schulgut».
+  -  Mitwirkung bei der Verwaltung der Stiftung «Kirchen- und Schulgut»;
 - k. \* ...
 - l. \* im Bereich der Medienpolitik:
-  -  Erarbeitung der Grundsätze für die Medienpolitik
-  -  Koordination und Unterstützung der Medienpolitik,
+  -  Erarbeitung der Grundsätze für die Medienpolitik,
+  -  Koordination und Unterstützung der Medienpolitik;
 - m. \* ...
-- n. \* im Bereich der Beteiligungen
+- n. \* im Bereich der Beteiligungen:
   -  Steuerung und Koordination des Beteiligungsportfolio,
-  -  Beratung und Unterstützung des Regierungsrates und der Fachdirektionen.
+  -  Beratung und Unterstützung des Regierungsrates und der Fachdirektionen;
 - o. \* im Bereich des Sammlungs- und Lotteriewesens sowie der Spielautomaten:
 
   -
@@ -86,27 +86,27 @@ beschliesst:
 
 <sup>1</sup> Die Direktion umfasst folgende Dienststellen:
 
-- a. \* Generalsekretariat
-- b. Finanzverwaltung
-- c. Steuerverwaltung
-- d. Personalamt
+- a. \* Generalsekretariat,
+- b. Finanzverwaltung,
+- c. Steuerverwaltung,
+- d. Personalamt,
 - e. \* ...
-- f. Statistisches Amt
-- g. \* Kantonales Sozialamt
+- f. Statistisches Amt,
+- g. \* Kantonales Sozialamt.
 
 <sup>2</sup> Die Direktion umfasst folgende Fachstellen: \*
 
-- a. Die Fachstelle für Gleichstellung von Frau und Mann
+- a. \* Unter dem Namen «Gleichstellung für Frauen und Männer Kanton Basel-Landschaft» die Fachstelle für Gleichstellung von Frau und Mann;
 - b. \* ...
 
 <sup>3</sup> ... \*
 
 <sup>4</sup> Der Direktion sind zugeordnet: \*
 
-- a. die Sozialversicherungsanstalt Basel-Landschaft
-- b. die Basellandschaftliche Pensionskasse
-- c. die Basellandschaftliche Gebäudeversicherung
-- d. die Basellandschaftliche Kantonalbank
+- a. die Sozialversicherungsanstalt Basel-Landschaft,
+- b. die Basellandschaftliche Pensionskasse,
+- c. die Basellandschaftliche Gebäudeversicherung,
+- d. die Basellandschaftliche Kantonalbank.
 
 ###### § 3 Führung
 
@@ -151,23 +151,27 @@ beschliesst:
 
 <sup>1</sup> Das Generalsekretariat ist in folgende Einheiten gegliedert:
 
-- a. Stabsaufgaben
-- b. Zentrale Informatikdienste
-- c. Informatikplanung und -koordination (IPK)
-- d. HR-Beratung
-- e. Stabsstelle Gemeinden
+- a. Stabsaufgaben,
+- b. Zentrale Informatikdienste,
+- c. Informatikplanung und -koordination (IPK),
+- d. HR-Beratung,
+- e. Stabsstelle Gemeinden.
 
 ###### § 7a \* Fachstelle für Gleichstellung von Frau und Mann
 
-<sup>1</sup> Die Fachstelle für Gleichstellung von Frau und Mann ist dem Generalsekretariat administrativ unterstellt. Die Aufgaben der Fachstelle richten sich nach dem Einführungsgesetz vom 27. November 1997[^3] zum Gleichstellungsgesetz (EG GlG) sowie nach den dazugehörigen Verordnungen.
+<sup>1</sup> Die Fachstelle für Gleichstellung von Frau und Mann ist dem Generalsekretariat administrativ unterstellt. \*
+
+<sup>2</sup> Die Aufgaben der Fachstelle richten sich nach dem Einführungsgesetz vom 27. November 1997[^3] zum Gleichstellungsgesetz (EG GlG) sowie nach den dazugehörigen Verordnungen. \*
+
+<sup>3</sup> Die Fachstelle tritt unter dem Namen «Gleichstellung für Frauen und Männer Kanton Basel-Landschaft», abgekürzt «Gleichstellung BL» oder «GfFM BL», auf. \*
 
 ###### § 8 \* Finanzverwaltung
 
 <sup>1</sup> Die Finanzverwaltung ist wie folgt gegliedert:
 
-- a. Zentrales Finanz- und Rechnungswesen
-- b. Finanzplanung und Controlling
-- c. \* Finanz- und Volkswirtschaft
+- a. Zentrales Finanz- und Rechnungswesen,
+- b. Finanzplanung und Controlling,
+- c. \* Finanz- und Volkswirtschaft.
 
 <sup>2</sup> Die Finanzverwaltung übt die Funktionen der Koordinationsstelle Beteiligungen aus. \*
 
@@ -176,27 +180,27 @@ beschliesst:
 <sup>1</sup> Die Steuerverwaltung ist wie folgt gegliedert: \*
 
 - a. Natürliche Personen 1:
-  -  Selbständigerwerbende I
-  -  Selbständigerwerbende II
-  -  Unselbständigerwerbende
-  -  Unselbständigerwerbende/Selbständigerwerbende
-- b. \* Natürliche Personen 2 (inkl. Verrechnungssteuer)
-- c. Gemeinden und Einsprachen (inkl. Nach- und Strafsteuern)
-- d. Juristische Personen
-- e. Revisorat
+  -  Selbständigerwerbende I,
+  -  Selbständigerwerbende II,
+  -  Unselbständigerwerbende,
+  -  Unselbständigerwerbende/Selbständigerwerbende;
+- b. \* Natürliche Personen 2 (inkl. Verrechnungssteuer);
+- c. Gemeinden und Einsprachen (inkl. Nach- und Strafsteuern);
+- d. Juristische Personen;
+- e. Revisorat;
 - f. Logistik:
-  -  Kanzlei
-  -  Adresszentrale
-  -  Registraturen
-  -  Fachbereich NEST
-- g. Spezialsteuern
-- h. \* Steuerbezug
-  -  Service Center
-  -  Inkasso
-  -  Buchhaltung
-  -  Verlustscheinbewirtschaftung
-  -  Erlasswesen
-- i. Quellensteuer
+  -  Kanzlei,
+  -  Adresszentrale,
+  -  Registraturen,
+  -  Fachbereich NEST;
+- g. Spezialsteuern;
+- h. \* Steuerbezug:
+  -  Service Center,
+  -  Inkasso,
+  -  Buchhaltung,
+  -  Verlustscheinbewirtschaftung,
+  -  Erlasswesen;
+- i. Quellensteuer.
 
 <sup>2</sup> Der Geschäftsleitung sind ein Stab der Geschäftsleitung und der Rechtsdienst als Stabsstellen unterstellt. \*
 
@@ -206,13 +210,13 @@ beschliesst:
 
 <sup>1</sup> Das Personalamt ist wie folgt gegliedert:
 
-- a. Dienstleistungszentrum
-- b. Personalcontrolling
-- c. Personalentwicklung
-- d. Personalhonorierung
-- e. Personalmanagement
-- f. Personalrecht
-- g. Personalsysteme
+- a. Dienstleistungszentrum,
+- b. Personalcontrolling,
+- c. Personalentwicklung,
+- d. Personalhonorierung,
+- e. Personalmanagement,
+- f. Personalrecht,
+- g. Personalsysteme.
 
 ###### § 11 \* …
 
@@ -224,12 +228,12 @@ beschliesst:
   -  Fachbereiche,
   -  Projekt-Management,
   -  Informatik,
-  -  Informations-Management,
+  -  Informations-Management;
 - b. Gemeindefinanzen:
   -  Passation von Voranschlägen und Rechnungen,
   -  Berechnung und Durchführung des Finanzausgleichs,
-  -  Vollzug des Ausgleichsfonds.
-- c. Registerwesen: Fachstelle kantonales Personenregister
+  -  Vollzug des Ausgleichsfonds;
+- c. Registerwesen: Fachstelle kantonales Personenregister.
 
 ###### § 13 \* Kantonales Sozialamt
 
@@ -309,6 +313,10 @@ GS 33.0996
 | 05.11.2013 | 01.01.2014 | § 9 Abs. 1, Bst. f., 4. | geändert | GS 38.295 |
 | 05.11.2013 | 01.01.2014 | § 9 Abs. 1, Bst. h., 5. | eingefügt | GS 38.295 |
 | 05.11.2013 | 01.01.2014 | § 10 | totalrevidiert | GS 38.295 |
+| 16.12.2014 | 01.01.2015 | § 2 Abs. 2, Bst. a. | geändert | GS 2014.125 |
+| 16.12.2014 | 01.01.2015 | § 7a Abs. 1 | geändert | GS 2014.125 |
+| 16.12.2014 | 01.01.2015 | § 7a Abs. 2 | eingefügt | GS 2014.125 |
+| 16.12.2014 | 01.01.2015 | § 7a Abs. 3 | eingefügt | GS 2014.125 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -334,6 +342,7 @@ GS 33.0996
 | § 2 Abs. 1, Bst. e. | 20.08.2002 | 01.10.2002 | aufgehoben | GS 34.587 |
 | § 2 Abs. 1, Bst. g. | 25.09.2001 | 01.01.2002 | geändert | GS 34.271 |
 | § 2 Abs. 2 | 11.04.2006 | 01.04.2006 | geändert | GS 35.920 |
+| § 2 Abs. 2, Bst. a. | 16.12.2014 | 01.01.2015 | geändert | GS 2014.125 |
 | § 2 Abs. 2, Bst. b. | 23.09.2008 | 01.07.2008 | aufgehoben | GS 36.781 |
 | § 2 Abs. 3 | 19.06.2012 | 01.07.2012 | aufgehoben | GS 37.969 |
 | § 2 Abs. 4 | 11.04.2006 | 01.04.2006 | eingefügt | GS 35.920 |
@@ -345,6 +354,9 @@ GS 33.0996
 | § 6 Abs. 2 | 02.11.2010 | 01.12.2010 | geändert | GS 37.238 |
 | § 7 | 05.11.2013 | 01.01.2014 | totalrevidiert | GS 38.295 |
 | § 7a | 19.06.2012 | 01.07.2012 | eingefügt | GS 37.969 |
+| § 7a Abs. 1 | 16.12.2014 | 01.01.2015 | geändert | GS 2014.125 |
+| § 7a Abs. 2 | 16.12.2014 | 01.01.2015 | eingefügt | GS 2014.125 |
+| § 7a Abs. 3 | 16.12.2014 | 01.01.2015 | eingefügt | GS 2014.125 |
 | § 8 | 23.09.2008 | 01.07.2008 | totalrevidiert | GS 36.781 |
 | § 8 Abs. 1, Bst. c. | 19.06.2012 | 01.07.2012 | eingefügt | GS 37.969 |
 | § 8 Abs. 2 | 02.06.2009 | 01.07.2009 | eingefügt | GS 36.1140 |
@@ -363,9 +375,9 @@ GS 33.0996
 | § 13 Abs. 1, Bst. a. | 02.11.2010 | 01.12.2010 | geändert | GS 37.238 |
 | § 13 Abs. 1, Bst. b. | 02.11.2010 | 01.12.2010 | geändert | GS 37.238 |
 
-[^1]: GS 28.448, SGS 140.1
-[^2]: GS 33.1471, SGS 150.11
-[^3]: GS 33.91, SGS 108
-[^4]: GS 30.6, SGS 175.15
+[^1]: SGS 140.1, GS 28.448
+[^2]: SGS 150.11, GS 33.1471
+[^3]: SGS 108, GS 33.0091
+[^4]: SGS 175.15, GS 30.6
 [^5]: GS 33.1001
 [^6]: GS 28.718, SGS 142.11
