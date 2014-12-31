@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/684"
 title: "Ordonnance du DDPS du 4 décembre 2003 concernant l'activité hors du service des sociétés et des associations faîtières militaires (OAAFM-DDPS)"
 short: "OAAFM-DDPS"
 lang: "fr"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/684/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-684-20040101-fr-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/684/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-684-20150101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,10 +17,10 @@ des sociétés et des associations faîtières militaires
 512.301
 
 (OAAFM-DDPS)
-du 4 décembre 2003 (Etat le 22 décembre 2003)
+du 4 décembre 2003 (Etat le 1er janvier 2015)
 
 Le Département fédéral de la défense, de la protection de la population et
-des sports,
+des sports (DDPS),
 vu l’art. 19 de l’ordonnance du 26 novembre 2003 concernant l’activité hors du service des sociétés et des associations faîtières militaires1,
 arrête:
 
@@ -79,11 +79,11 @@ RS 512.30
 
 512.301
 
-Instruction
+Instruction militaire
 
 Section 2
-Instruction militaire hors du service, instruction technique et
-concours techniques
+Instruction militaire hors du service, instruction technique
+et concours techniques
 Art. 3
 
 Instruction générale
@@ -124,19 +124,17 @@ Information en matière de politique de sécurité et de politique militaire
 Art. 7
 L’organisation faîtière ainsi que les sociétés et associations faîtières militaires peuvent présenter des exposés et organiser des séminaires pour transmettre des informations en matière de politique de sécurité et de politique militaire.
 
-2
-
-Activité hors du service des sociétés et des associations faîtières militaires O du DDPS
-
 Section 4
-
-512.301
 
 Sport militaire
 
 Art. 8
 La reconnaissance de manifestations sportives en tant qu’activité volontaire hors du
 service est impartie à l’Instruction des Forces terrestres.
+2
+
+Activité hors du service des sociétés et des associations faîtières militaires.
+O du DDPS
 
 Section 5
 
@@ -145,6 +143,8 @@ Prestations de la Confédération
 Art. 9
 
 Indemnités
+
+512.301
 
 Les indemnités annuelles se calculent sur la base d’un système de points, qui figure
 dans l’annexe.
@@ -158,6 +158,51 @@ fense le décompte annuel et le budget approuvé par l’association.
 2 Les indemnités ne sont versées qu’après le contrôle du décompte annuel et du bud-
 
 get mentionnés à l’al. 1.
+Art. 10a2
+
+Effets d’équipement
+
+1 Les articles d’équipement nécessaires peuvent être remis en prêt aux membres tant
+
+que ces derniers participent activement à la vie d’une association ou fédération
+militaire reconnue.
+2 La demande correspondante doit être soumise à la Base logistique de l’armée
+
+accompagnée de l’attestation du statut actif du membre concerné.
+3 La remise d’armes en prêt est régie par les dispositions de l’ordonnance du DDPS
+
+du 11 décembre 2003 sur le tir3.
+Art. 10b4
+
+Restitution
+
+Au besoin, la BLA peut demander la restitution des effets d’équipement remis en
+prêt.
+Art. 10c5
+
+Entretien et soin
+
+Les dispositions régissant l’obligation faite aux militaires d’entretenir et de prendre
+soin des effets d’équipement s’appliquent par analogie.
+
+2
+3
+4
+5
+
+Introduit par le ch. III 1 de l’O du DDPS du 1er déc. 2014, en vigueur depuis le
+1er janv. 2015 (RO 2014 4495).
+RS 512.311
+Introduit par le ch. III 1 de l’O du DDPS du 1er déc. 2014, en vigueur depuis le
+1er janv. 2015 (RO 2014 4495).
+Introduit par le ch. III 1 de l’O du DDPS du 1er déc. 2014, en vigueur depuis le
+1er janv. 2015 (RO 2014 4495).
+
+3
+
+512.301
+
+Instruction militaire
 
 Section 6
 
@@ -180,8 +225,6 @@ francs
 4.
 b.
 
-Art. 12
-
 en cas de décès
 en cas d’invalidité
 indemnité journalière
@@ -195,16 +238,13 @@ illimités ;
 une assurance responsabilité civile qui comprend une prestation minimale de
 trois millions de francs par dommage (dommages corporels et dommages
 matériels).
+
+Art. 12
+
 Dommages aux cultures et à la propriété
 
 Les dommages aux cultures et à la propriété qui ne sont pas assurables et qui sont en
 relation directe avec l’activité hors du service des sociétés militaires et des associations faîtières doivent être annoncés au centre des dommages du DDPS.
-
-3
-
-512.301
-
-Instruction
 
 Section 7
 
@@ -221,20 +261,21 @@ Art. 14
 Abrogation du droit en vigueur
 
 L’ordonnance du DDPS du 12 janvier 1999 concernant l’instruction hors du service
-des sociétés et des associations faîtières militaires2 est abrogée.
+des sociétés et des associations faîtières militaires6 est abrogée.
 Art. 15
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2004.
 
-2
+6
 
 4
 
 [RO 1999 1291]
 
-Activité hors du service des sociétés et des associations faîtières militaires O du DDPS
+Activité hors du service des sociétés et des associations faîtières militaires.
+O du DDPS
 
 512.301
 
@@ -306,4 +347,4 @@ des visites, des démonstrations et des campagnes de relations publiques.
 
 6
 
-Instruction
+Instruction militaire
