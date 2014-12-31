@@ -3,427 +3,584 @@ jurisdiction: "BE"
 number: "832.71"
 title: "Gesetz über die Familienzulagen"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/104120/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/104133/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20006"
 format: "pdf"
 ---
 
+1
+
 832.71
-11. Juni 2008
 
 Gesetz
 über die Familienzulagen (KFamZG)
+vom 11.06.2008 (Stand 01.01.2015)
+
 Der Grosse Rat des Kantons Bern,
-gestützt auf Artikel 26 des Bundesgesetzes vom 24. März 2006 über die Familienzulagen
-(Familienzulagengesetz, FamZG) [SR 836.2],
+gestützt auf Artikel 26 des Bundesgesetzes vom 24. März 2006 über die Familienzulagen (Familienzulagengesetz, FamZG)1),
 auf Antrag des Regierungsrates,
 beschliesst:
-1. Allgemeine Bestimmungen
+
+1 Allgemeine Bestimmungen
 Art. 1
 Obligatorische Leistungen
-1 Die obligatorischen Familienzulagen umfassen die Kinder- und die Ausbildungszulagen.
-2 Sie betragen 115 Prozent der Zulagen nach Artikel 5 FamZG und werden auf Fünffrankenbeträge
+1
+Die obligatorischen Familienzulagen umfassen die Kinder- und die Ausbildungszulagen.
+2
 
-aufgerundet.
+Sie betragen 115 Prozent der Zulagen nach Artikel 5 FamZG und werden auf
+Fünffrankenbeträge aufgerundet.
 Art. 2
 Freiwillige Leistungen
+1
 Die Familienausgleichskassen können überdies
 a
-
-höhere Kinder- und Ausbildungszulagen vorsehen,
-
 b
-
-Geburts- und Adoptionszulagen ausrichten und
-
 c
 
+höhere Kinder- und Ausbildungszulagen vorsehen,
+Geburts- und Adoptionszulagen ausrichten und
 Leistungen zur Unterstützung von Angehörigen der Armee und des Familienschutzes erbringen.
 
-2. Familienzulagen für Erwerbstätige
+2 Familienzulagen für Erwerbstätige
 2.1 Familienzulagenordnungen
 Art. 3
 Anspruchsberechtigte
-1 Die Arbeitnehmerinnen und Arbeitnehmer nichtlandwirtschaftlicher Berufe sowie Erwerbstätige in der
+1
+Die Arbeitnehmerinnen und Arbeitnehmer nichtlandwirtschaftlicher Berufe sowie Erwerbstätige in der Landwirtschaft haben gemäss Artikel 11 bis 18 FamZG
+Anspruch auf Familienzulagen.
 
-Landwirtschaft haben gemäss Artikel 11 bis 18 FamZG Anspruch auf Familienzulagen.
-2 Selbstständigerwerbende, die im Kanton ihren Geschäftssitz, eine Zweigniederlassung oder eine
+1)
 
-Betriebsstätte haben und nach der Bundesgesetzgebung über die Alters- und Hinterlassenenversicherung
-(AHV) beitragspflichtig sind, haben nach der Zulagenordnung für Erwerbstätige Anspruch auf
-Familienzulagen.
-3 Die Bestimmungen der Bundesgesetzgebung über die Familienzulagen sind auf die Familienzulagen für
+SR 836.2
+* Änderungstabellen am Schluss des Erlasses
+08-133
 
-Selbstständigerwerbende anwendbar.
+832.71
+
+2
+
+2
+
+Selbstständigerwerbende, die im Kanton ihren Geschäftssitz, eine Zweigniederlassung oder eine Betriebsstätte haben und nach der Bundesgesetzgebung
+über die Alters- und Hinterlassenenversicherung (AHV) beitragspflichtig sind,
+haben nach der Zulagenordnung für Erwerbstätige Anspruch auf Familienzulagen.
+3
+
+Die Bestimmungen der Bundesgesetzgebung über die Familienzulagen sind
+auf die Familienzulagen für Selbstständigerwerbende anwendbar.
 Art. 4
 Verrechnung und Rückerstattung
-1 Die Familienausgleichskassen können den anspruchsberechtigten Selbstständigerwerbenden sowie den
+1
+Die Familienausgleichskassen können den anspruchsberechtigten Selbstständigerwerbenden sowie den Arbeitnehmerinnen und Arbeitnehmern im Sinne von Artikel 11 Absatz 1 Buchstabe b FamZG die Beiträge mit den Familienzulagen verrechnen.
+2
 
-Arbeitnehmerinnen und Arbeitnehmern im Sinne von Artikel 11 Absatz 1 Buchstabe b FamZG die Beiträge
-mit den Familienzulagen verrechnen.
-2 Arbeitgeber im Sinne von Artikel 11 Absatz 1 Buchstabe a FamZG, die Beiträge mit Familienzulagen
-
-verrechnet haben, auf die kein Anspruch besteht, haben diese der Familienausgleichskasse
-zurückzuerstatten.
+Arbeitgeber im Sinne von Artikel 11 Absatz 1 Buchstabe a FamZG, die Beiträge mit Familienzulagen verrechnet haben, auf die kein Anspruch besteht, haben diese der Familienausgleichskasse zurückzuerstatten.
 Art. 5
 Ausweisen der Familienzulagen
-
+1
 Die Familienzulagen sind vom Lohn gesondert auszuweisen.
+
 2.2 Organisation
 2.2.1 Familienausgleichskassen
 Art. 6
 Vollzugsaufgaben
+1
 Neben den Aufgaben gemäss Artikel 15 Absatz 1 FamZG obliegen den Familienausgleichskassen
 a
 
-der Anschluss der Arbeitgeber im Sinne von Artikel 11 Absatz 1 Buchstabe a FamZG und der der
-Zulagenordnung unterstellten Selbstständigerwerbenden sowie deren unverzügliche An- und
-Abmeldung an das Zentralregister (Art. 12 Abs. 1 Bst. a) und
-
 b
 
+der Anschluss der Arbeitgeber im Sinne von Artikel 11 Absatz 1 Buchstabe
+a FamZG und der der Zulagenordnung unterstellten Selbstständigerwerbenden sowie deren unverzügliche An- und Abmeldung an das Zentralregister (Art. 12 Abs. 1 Bst. a) und
 die Durchführung der Arbeitgeberkontrolle.
 
 Art. 7
 Organisation, Haftung für Schäden
-1 Die Familienausgleichskassen haben ihre Organisation und ihre Aufgaben, ihre Leistungen und deren
+1
+Die Familienausgleichskassen haben ihre Organisation und ihre Aufgaben,
+ihre Leistungen und deren Finanzierung in einem Reglement festzuhalten. Dieses sowie nachträgliche Änderungen sind der Bernischen BVG- und Stiftungsaufsicht (BBSA) zur Genehmigung (Art. 19 Abs. 2) zu unterbreiten. *
 
-Finanzierung in einem Reglement festzuhalten. Dieses sowie nachträgliche Änderungen sind der
-zuständigen Stelle der Justiz-, Gemeinde- und Kirchendirektion zur Genehmigung (Art. 19 Abs. 2) zu
-unterbreiten.
-2 Familienausgleichskassen, die in mehreren Kantonen tätig sind, müssen für die Zulagenordnung im
+3
 
-Kanton Bern eine eigene Rechnung führen. Der Regierungsrat regelt das Nähere durch Verordnung.
-3 Für Schäden, die von einem Organ der Familienausgleichskasse widerrechtlich verursacht worden sind,
+832.71
 
-haftet die Familienausgleichskasse sowie subsidiär deren Träger.
+2
+
+Familienausgleichskassen, die in mehreren Kantonen tätig sind, müssen für
+die Zulagenordnung im Kanton Bern eine eigene Rechnung führen. Der Regierungsrat regelt das Nähere durch Verordnung.
+3
+
+Für Schäden, die von einem Organ der Familienausgleichskasse widerrechtlich verursacht worden sind, haftet die Familienausgleichskasse sowie subsidiär deren Träger.
 Art. 8
 Anerkennung
-1 Eine Familienausgleichskasse wird vom Regierungsrat als Vollzugsorgan im Sinne von Artikel 14
-
-Buchstabe a FamZG anerkannt, wenn sie
+1
+Eine Familienausgleichskasse wird vom Regierungsrat als Vollzugsorgan im
+Sinne von Artikel 14 Buchstabe a FamZG anerkannt, wenn sie
 a
-
-über die Mittel zur Durchführung ihrer Aufgaben verfügt und
-
 b
 
+über die Mittel zur Durchführung ihrer Aufgaben verfügt und
 Gewähr für eine geordnete Geschäftsführung bietet.
-
-2 Der Regierungsrat regelt die näheren Voraussetzungen für die Anerkennung und das Verfahren durch
-
-Verordnung.
+2
+Der Regierungsrat regelt die näheren Voraussetzungen für die Anerkennung
+und das Verfahren durch Verordnung.
 Art. 9
 Zusammenschluss von Familienausgleichskassen
-Der Zusammenschluss von Familienausgleichskassen richtet sich sinngemäss nach der
-Bundesgesetzgebung über die AHV.
+1
+Der Zusammenschluss von Familienausgleichskassen richtet sich sinngemäss nach der Bundesgesetzgebung über die AHV.
 Art. 10
 Entzug der Anerkennung, Ausschluss vom Vollzug und Auflösung
-1 Einer Familienausgleichskasse im Sinne von Artikel 14 Buchstabe a FamZG wird die Anerkennung
+1
+Einer Familienausgleichskasse im Sinne von Artikel 14 Buchstabe a FamZG
+wird die Anerkennung entzogen und eine Familienausgleichskasse im Sinne
+von Artikel 14 Buchstabe c FamZG wird vom Vollzug der Zulagenordnung ausgeschlossen, wenn die Voraussetzungen gemäss Artikel 8 Absatz 1 Buchstabe
+a oder b nicht mehr erfüllt sind.
+2
 
-entzogen und eine Familienausgleichskasse im Sinne von Artikel 14 Buchstabe c FamZG wird vom
-Vollzug der Zulagenordnung ausgeschlossen, wenn die Voraussetzungen gemäss Artikel 8 Absatz 1
-Buchstabe a oder b nicht mehr erfüllt sind.
-2 Einer Familienausgleichskasse im Sinne von Artikel 14 Buchstabe a FamZG kann die Anerkennung
+Einer Familienausgleichskasse im Sinne von Artikel 14 Buchstabe a FamZG
+kann die Anerkennung entzogen und eine Familienausgleichskasse im Sinne
+von Artikel 14 Buchstabe c FamZG kann vom Vollzug der Zulagenordnung ausgeschlossen werden, wenn die Kasse festgestellte Mängel nach vorangegangener Mahnung nicht behebt.
+3
 
-entzogen und eine Familienausgleichskasse im Sinne von Artikel 14 Buchstabe c FamZG kann vom
-Vollzug der Zulagenordnung ausgeschlossen werden, wenn die Kasse festgestellte Mängel nach
-vorangegangener Mahnung nicht behebt.
-3 Die zuständige Stelle der Justiz-, Gemeinde- und Kirchendirektion bestimmt das Datum der Auflösung
+Die BBSA bestimmt das Datum der Auflösung von nur im Kanton Bern tätigen
+Familienausgleichskassen im Sinne von Artikel 14 Buchstabe a FamZG, denen
+die Anerkennung entzogen worden ist. *
+4
 
-von nur im Kanton Bern tätigen Familienausgleichskassen im Sinne von Artikel 14 Buchstabe a FamZG,
-denen die Anerkennung entzogen worden ist.
-4 Der vom zuständigen Organ einer Familienausgleichskasse gefällte Beschluss, die
+Der vom zuständigen Organ einer Familienausgleichskasse gefällte Beschluss, die Familienausgleichskasse aufzulösen, muss unverzüglich der
+BBSA mitgeteilt werden. Diese bestimmt das Datum der Auflösung. *
 
-Familienausgleichskasse aufzulösen, muss unverzüglich der zuständigen Stelle der Justiz-, Gemeinde-
+832.71
 
-und Kirchendirektion mitgeteilt werden. Diese bestimmt das Datum der Auflösung.
-5 Der Regierungsrat regelt die näheren Voraussetzungen für den Entzug der Anerkennung, den
+4
 
-Ausschluss vom Vollzug und die Auflösung von Familienausgleichskassen sowie das Verfahren durch
-Verordnung.
+5
+
+Der Regierungsrat regelt die näheren Voraussetzungen für den Entzug der
+Anerkennung, den Ausschluss vom Vollzug und die Auflösung von Familienausgleichskassen sowie das Verfahren durch Verordnung.
+
 2.2.2 Familienausgleichskasse des Kantons Bern
 Art. 11
 Errichtung und Führung
-1 Unter dem Namen «Familienausgleichskasse des Kantons Bern» (FKB) besteht eine selbstständige
+1
+Unter dem Namen «Familienausgleichskasse des Kantons Bern» (FKB) besteht eine selbstständige öffentlich-rechtliche Anstalt.
+2
 
-öffentlich-rechtliche Anstalt.
-2 Die Geschäfte führt die Ausgleichskasse des Kantons Bern (AKB).
-3 Organisation, Vollzug und Verantwortlichkeiten richten sich nach der Einführungsgesetzgebung zur
+Die Geschäfte führt die Ausgleichskasse des Kantons Bern (AKB).
 
-AHV.
+3
+
+Organisation, Vollzug und Verantwortlichkeiten richten sich nach der Einführungsgesetzgebung zur AHV.
 Art. 12
 Besondere Aufgaben
-1 Neben den Aufgaben gemäss Artikel 6 hat die Familienausgleichskasse des Kantons Bern folgende
-
-Aufgaben:
+1
+Neben den Aufgaben gemäss Artikel 6 hat die Familienausgleichskasse des
+Kantons Bern folgende Aufgaben:
 a
 
-die Erfassung der Kassenzugehörigkeit der Arbeitgeber und der Personen, die der
-Zulagenordnung für Erwerbstätige unterstellt sind, und das Führen des Zentralregisters,
-
+die Erfassung der Kassenzugehörigkeit der Arbeitgeber und der Personen, die der Zulagenordnung für Erwerbstätige unterstellt sind, und das
+Führen des Zentralregisters,
 b
-
-der Anschluss der Arbeitgeber im Sinne von Artikel 11 Absatz 1 Buchstabe a FamZG sowie der
-der Zulagenordnung unterstellten Selbstständigerwerbenden, die keiner
-Familienausgleichskasse angehören,
-
+der Anschluss der Arbeitgeber im Sinne von Artikel 11 Absatz 1 Buchstabe
+a FamZG sowie der der Zulagenordnung unterstellten Selbstständigerwerbenden, die keiner Familienausgleichskasse angehören,
 c
-
-die Aufnahme von Arbeitnehmerinnen und Arbeitnehmern im Sinne von Artikel 11 Absatz 1
-Buchstabe b FamZG.
-
-2 Sie führt für diese Aufgaben eine eigene Rechnung und rechnet die Kosten dieser Aufgaben mit dem
-
-Kanton ab.
+die Aufnahme von Arbeitnehmerinnen und Arbeitnehmern im Sinne von
+Artikel 11 Absatz 1 Buchstabe b FamZG.
+2
+Sie führt für diese Aufgaben eine eigene Rechnung und rechnet die Kosten
+dieser Aufgaben mit dem Kanton ab.
 Art. 13
 Zur-Verfügung-Stellung von Daten
-1 Die zuständige Stelle der Finanzdirektion macht der Familienausgleichskasse des Kantons Bern die
+1
+Die zuständige Stelle der Finanzdirektion macht der Familienausgleichskasse
+des Kantons Bern die Daten des zentralen elektronischen Personenregisters
+(ZPV) durch ein Abrufverfahren zugänglich, die für den Vollzug der Zulagenordnung hinsichtlich Selbstständigerwerbende und Arbeitnehmerinnen und Arbeitnehmer im Sinne von Artikel 11 Absatz 1 Buchstabe b FamZG notwendig sind.
+2
 
-Daten des zentralen elektronischen Personenregisters (ZPV) durch ein Abrufverfahren zugänglich, die für
-den Vollzug der Zulagenordnung hinsichtlich Selbstständigerwerbende und Arbeitnehmerinnen und
-Arbeitnehmer im Sinne von Artikel 11 Absatz 1 Buchstabe b FamZG notwendig sind.
-2 Sie hat den Familienausgleichskassen, denen Selbstständigerwerbende angeschlossen sind, die zum
+Sie hat den Familienausgleichskassen, denen Selbstständigerwerbende angeschlossen sind, die zum Vollzug der Zulagenordnung hinsichtlich Selbstständigerwerbende notwendigen Daten auf Gesuch hin zur Verfügung zu stellen.
+Sie erhält dafür eine Vergütung nach den Bestimmungen der AHV-Gesetzgebung über die Meldungen der Steuerbehörden.
 
-Vollzug der Zulagenordnung hinsichtlich Selbstständigerwerbende notwendigen Daten auf Gesuch hin zur
-Verfügung zu stellen. Sie erhält dafür eine Vergütung nach den Bestimmungen der AHV-Gesetzgebung
-über die Meldungen der Steuerbehörden.
+5
+
+832.71
+
 2.3 Finanzierung
 Art. 14
 Grundsatz
-1 Für die Finanzierung der obligatorischen Familienzulagen kommen auf:
-
+1
+Für die Finanzierung der obligatorischen Familienzulagen kommen auf:
 a
+b
+c
 
 die Arbeitgeber im Sinne von Artikel 11 Absatz 1 Buchstabe a FamZG,
-
-b
-
 die Selbstständigerwerbenden und
-
-c
-
-die Arbeitnehmerinnen und Arbeitnehmer nicht AHV-beitragspflichtiger Arbeitgeber.
-
-2 Sie entrichten periodisch Beiträge an die Familienausgleichskasse, der sie angeschlossen sind.
-3 Mit diesen Beiträgen hat die Familienausgleichskasse
+die Arbeitnehmerinnen und Arbeitnehmer nicht AHV-beitragspflichtiger
+Arbeitgeber.
+2
+Sie entrichten periodisch Beiträge an die Familienausgleichskasse, der sie
+angeschlossen sind.
+3
 
 a
-
-ihre Aufwendungen für obligatorische Familienzulagen zu decken,
-
 b
-
-die Schwankungsreserve zu äufnen und
-
 c
 
+Mit diesen Beiträgen hat die Familienausgleichskasse
+ihre Aufwendungen für obligatorische Familienzulagen zu decken,
+die Schwankungsreserve zu äufnen und
 ihre Verwaltungskosten zu decken.
 
 Art. 15
+
 Beitragssatz, Berechnungsgrundlage für Selbstständigerwerbende
-1 Die Familienausgleichskasse hat auf einen während längerer Zeit gleich bleibenden Beitragsatz zu
+1
+Die Familienausgleichskasse hat auf einen während längerer Zeit gleich bleibenden Beitragsatz zu achten.
+2
 
-achten.
-2 Die Berechnungsgrundlage für die Beiträge der Selbstständigerwerbenden ist das AHV-pflichtige
-
-Einkommen nach Artikel 9 des Bundesgesetzes vom 20. Dezember 1946 über die Alters- und
-Hinterlassenenversicherung (AHVG) [SR 831.10], soweit es die Grenze gemäss Artikel 22 der Verordnung
-des Bundesrates vom 20. Dezember 1982 über die Unfallversicherung (UVV) [SR 832.202] nicht
-übersteigt.
+Die Berechnungsgrundlage für die Beiträge der Selbstständigerwerbenden ist
+das AHV-pflichtige Einkommen nach Artikel 9 des Bundesgesetzes vom 20.
+Dezember 1946 über die Alters- und Hinterlassenenversicherung (AHVG) 1), soweit es die Grenze gemäss Artikel 22 der Verordnung des Bundesrates vom
+20. Dezember 1982 über die Unfallversicherung (UVV)2) nicht übersteigt.
 Art. 16
 Familienausgleichskassen mit freiwilligen Leistungen
-1 Familienausgleichskassen mit freiwilligen Leistungen haben dafür eine eigene Rechnung zu führen. Der
+1
+Familienausgleichskassen mit freiwilligen Leistungen haben dafür eine eigene
+Rechnung zu führen. Der Regierungsrat regelt das Nähere durch Verordnung.
+2
 
-Regierungsrat regelt das Nähere durch Verordnung.
-2 Mit Beiträgen, die eigens für die freiwilligen Leistungen erhoben werden, sind die Aufwendungen für
+Mit Beiträgen, die eigens für die freiwilligen Leistungen erhoben werden, sind
+die Aufwendungen für diese Leistungen zu decken sowie eine Schwankungsreserve zu äufnen und die Verwaltungskosten zu decken.
+3
 
-diese Leistungen zu decken sowie eine Schwankungsreserve zu äufnen und die Verwaltungskosten zu
-decken.
-3 Die Finanzierung der freiwilligen Leistungen kann sichergestellt werden durch Beiträge
-
+Die Finanzierung der freiwilligen Leistungen kann sichergestellt werden durch
+Beiträge
 a
+b
+1)
+2)
 
 der Arbeitgeber im Sinne von Artikel 11 Absatz 1 Buchstabe a FamZG,
-
-b
-
 der Selbstständigerwerbenden,
+SR 831.10
+SR 832.202
 
+832.71
 c
-
-der Arbeitnehmerinnen und Arbeitnehmer nicht AHV-beitragspflichtiger Arbeitgeber,
-
 d
 
+6
+
+der Arbeitnehmerinnen und Arbeitnehmer nicht AHV-beitragspflichtiger
+Arbeitgeber,
 der Arbeitnehmerinnen und Arbeitnehmer AHV-beitragspflichtiger Arbeitgeber.
 
 2.4 Revision, Berichterstattung und Aufsicht
 Art. 17
 Revision
-1 Die Familienausgleichskassen haben eine Revisionsstelle zu bestimmen.
-2 Die Revisionsstelle hat die Zulassungsbedingungen nach Artikel 165 der Verordnung des Bundesrates
+1
+Die Familienausgleichskassen haben eine Revisionsstelle zu bestimmen.
+2
 
-vom 31. Oktober 1947 über die Alters- und Hinterlassenenversicherung (AHVV) [SR 831.101] zu erfüllen.
-3 Revision und Arbeitgeberkontrollen sind entsprechend der Bundesgesetzgebung über die AHV
+Die Revisionsstelle hat die Zulassungsbedingungen nach Artikel 165 der Verordnung des Bundesrates vom 31. Oktober 1947 über die Alters- und Hinterlassenenversicherung (AHVV)3) zu erfüllen.
+3
 
-durchzuführen.
+Revision und Arbeitgeberkontrollen sind entsprechend der Bundesgesetzgebung über die AHV durchzuführen.
 Art. 18
 Berichterstattung
-Die Familienausgleichskassen haben der zuständigen Stelle der Justiz-, Gemeinde- und Kirchendirektion
-spätestens sechs Monate nach Rechnungsabschluss folgende Unterlagen einzureichen:
+1
+Die Familienausgleichskassen haben der BBSA spätestens sechs Monate
+nach Rechnungsabschluss folgende Unterlagen einzureichen: *
 a
-
-die Jahresrechnung (Bilanz und Betriebsrechnung) sowie den erforderlichen statistischen
-Anhang,
-
 b
-
-den Bericht der Revisionsstelle und
-
 c
 
+die Jahresrechnung (Bilanz und Betriebsrechnung) sowie den erforderlichen statistischen Anhang,
+den Bericht der Revisionsstelle und
 eine Liste über die personelle Zusammensetzung des obersten Organs.
 
 Art. 19
 Aufsicht
-1 Die zuständige Stelle der Justiz-, Gemeinde- und Kirchendirektion beaufsichtigt die
+1
+Die BBSA beaufsichtigt die Familienausgleichskassen. *
+2
 
-Familienausgleichskassen.
-2 Sie prüft und genehmigt die eingereichten Jahresrechnungen und Reglemente.
-3 Zur Erfüllung dieser Aufgabe stehen ihr namentlich folgende Aufsichtsmittel zur Verfügung:
+Sie prüft und genehmigt die eingereichten Jahresrechnungen und Reglemente.
+3
 
+Zur Erfüllung dieser Aufgabe stehen ihr namentlich folgende Aufsichtsmittel
+zur Verfügung:
 a
-
-das Erteilen von Weisungen an die Organe und an die Revisionsstelle,
-
 b
-
-die Ermahnung und die Verwarnung von Organen der Familienausgleichskassen und
-
 c
 
-bei Familienausgleichskassen im Sinne von Artikel 14 Buchstabe a FamZG der Entzug der
-Anerkennung sowie bei Familienausgleichskassen im Sinne von Artikel 14 Buchstabe c FamZG
-der Ausschluss vom Vollzug der Zulagenordnung, wenn die Voraussetzungen dafür (Art. 10)
-vorliegen.
+3)
 
-3. Familienzulagen für Nichterwerbstätige
+das Erteilen von Weisungen an die Organe und an die Revisionsstelle,
+die Ermahnung und die Verwarnung von Organen der Familienausgleichskassen und
+bei Familienausgleichskassen im Sinne von Artikel 14 Buchstabe a FamZG der Entzug der Anerkennung sowie bei Familienausgleichskassen im
+Sinne von Artikel 14 Buchstabe c FamZG der Ausschluss vom Vollzug der
+Zulagenordnung, wenn die Voraussetzungen dafür (Art. 10) vorliegen.
+SR 831.101
+
+7
+
+832.71
+
+3 Familienzulagen für Nichterwerbstätige
 3.1 Unterstellung und Anspruch
 Art. 20
 Unterstellung
-Der Zulagenordnung für Nichterwerbstätige sind auch Erwerbstätige unterstellt, die aufgrund des Artikels
-13 Absatz 3 zweiter Satz FamZG keinen Anspruch auf Familienzulagen für Erwerbstätige haben.
+1
+Der Zulagenordnung für Nichterwerbstätige sind auch Erwerbstätige unterstellt, die aufgrund des Artikels 13 Absatz 3 zweiter Satz FamZG keinen Anspruch auf Familienzulagen für Erwerbstätige haben.
 Art. 21
 Geltendmachung des Anspruchs
-Der Anspruch auf Familienzulagen ist bei der Familienausgleichskasse des Kantons Bern geltend zu
-machen.
+1
+Der Anspruch auf Familienzulagen ist bei der Familienausgleichskasse des
+Kantons Bern geltend zu machen.
+
 3.2 Organisation
 Art. 22
 Vollzugsorgan
-1 Die Familienausgleichskasse des Kantons Bern vollzieht die Zulagenordnung für Nichterwerbstätige.
-2 Organisation, Vollzug, Verantwortlichkeit und Revision richten sich nach der Einführungsgesetzgebung
+1
+Die Familienausgleichskasse des Kantons Bern vollzieht die Zulagenordnung
+für Nichterwerbstätige.
+2
 
-zur AHV.
+Organisation, Vollzug, Verantwortlichkeit und Revision richten sich nach der
+Einführungsgesetzgebung zur AHV.
 Art. 23
 Aufgaben des Vollzugsorgans
+1
 Die Familienausgleichskasse des Kantons Bern
 a
-
-führt für die Zulagenordnung für Nichterwerbstätige eine eigene, in sich geschlossene Rechnung
-gemäss den Buchführungsvorschriften der AHV-Gesetzgebung,
-
 b
-
-behandelt die Anträge auf Familienzulagen für Nichterwerbstätige,
-
 c
-
-setzt die Familienzulagen fest und richtet sie aus,
-
 d
-
-erlässt und eröffnet Verfügungen und Einspracheentscheide,
-
 e
 
-rechnet die Kosten dieser Aufgaben mit der zuständigen Stelle der Justiz-, Gemeinde- und
-Kirchendirektion ab, verlangt Akontozahlungen und erstellt die definitive Rechnung.
+führt für die Zulagenordnung für Nichterwerbstätige eine eigene, in sich
+geschlossene Rechnung gemäss den Buchführungsvorschriften der AHVGesetzgebung,
+behandelt die Anträge auf Familienzulagen für Nichterwerbstätige,
+setzt die Familienzulagen fest und richtet sie aus,
+erlässt und eröffnet Verfügungen und Einspracheentscheide,
+rechnet die Kosten dieser Aufgaben mit der zuständigen Stelle der Justiz-,
+Gemeinde- und Kirchendirektion ab, verlangt Akontozahlungen und erstellt die definitive Rechnung.
 
 Art. 24
 Zur-Verfügung-Stellung von Daten
-Die zuständige Stelle der Finanzdirektion macht der Familienausgleichskasse des Kantons Bern die für
-den Vollzug der Zulagenordnung für Nichterwerbstätige notwendigen Daten des zentralen elektronischen
-Personenregisters (ZPV) durch ein Abrufverfahren zugänglich.
+1
+Die zuständige Stelle der Finanzdirektion macht der Familienausgleichskasse
+des Kantons Bern die für den Vollzug der Zulagenordnung für Nichterwerbstätige notwendigen Daten des zentralen elektronischen Personenregisters (ZPV)
+durch ein Abrufverfahren zugänglich.
+
+832.71
+
+8
+
 3.3 Finanzierung
 Art. 25
-1 Die Aufwendungen für die Zulagenordnung für Nichterwerbstätige werden von Kanton und Gemeinden
+1
+Die Aufwendungen für die Zulagenordnung für Nichterwerbstätige werden von
+Kanton und Gemeinden gemeinsam über den Lastenausgleich nach Artikel 29a
+des Gesetzes vom 27. November 2000 über den Finanz- und Lastenausgleich
+(FILAG)1) getragen. *
+2
 
-gemeinsam über den Lastenausgleich nach Artikel 29a [Fassung vom 1. 2. 2011] des Gesetzes vom 27.
-November 2000 über den Finanz- und Lastenausgleich (FILAG) [BSG 631.1] getragen.
-2 Die zuständige Stelle der Finanzdirektion berechnet die von den einzelnen Gemeinden zu tragenden
+Die zuständige Stelle der Finanzdirektion berechnet die von den einzelnen
+Gemeinden zu tragenden Lastenanteile nach den Bestimmungen des FILAG.
+3
 
-Lastenanteile nach den Bestimmungen des FILAG.
+Die zuständige Stelle der Justiz-, Gemeinde- und Kirchendirektion eröffnet
+den Gemeinden die Lastenanteile durch Verfügung.
 
-3 Die zuständige Stelle der Justiz-, Gemeinde- und Kirchendirektion eröffnet den Gemeinden die
-
-Lastenanteile durch Verfügung.
-4. Rechtspflege und ergänzendes Recht
+4 Rechtspflege und ergänzendes Recht
 Art. 26
 Rechtspflege
-Das Verfahren richtet sich vorbehältlich der bundesrechtlichen Regelungen nach den Bestimmungen des
-Gesetzes vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG) [BSG 155.21].
+1
+Das Verfahren richtet sich vorbehältlich der bundesrechtlichen Regelungen
+nach den Bestimmungen des Gesetzes vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG)2).
 Art. 27
 Ergänzendes Recht
-Die Bestimmungen der Bundesgesetzgebung über den Allgemeinen Teil des Sozialversicherungsrechts
-und über die AHV sind ergänzend anzuwenden, wenn dieses Gesetz keine Regelung enthält.
-5. Vollzug
-Art. 28
-Anlaufstelle
-Die Anlaufstelle des Kantons Bern für Auskunftsbegehren aus dem EU- und EFTA-Raum und für die
-Rückforderung von Familienzulagen, die zu Unrecht in den EU- und EFTA-Raum ausbezahlt worden sind,
-ist die zuständige Stelle der Justiz-, Gemeinde- und Kirchendirektion.
+1
+Die Bestimmungen der Bundesgesetzgebung über den Allgemeinen Teil des
+Sozialversicherungsrechts und über die AHV sind ergänzend anzuwenden,
+wenn dieses Gesetz keine Regelung enthält.
+
+5 Vollzug
+Art. 28 *
+
+…
+
 Art. 29
 Vollzugsvorschriften
-Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Vorschriften.
+1
+Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen
+Vorschriften.
 Art. 30
 Vollstreckbarkeit
-Die rechtskräftigen Verfügungen der Familienausgleichskassen sind vollstreckbaren gerichtlichen Urteilen
-gleichgestellt.
+1
+Die rechtskräftigen Verfügungen der Familienausgleichskassen sind vollstreckbaren gerichtlichen Urteilen gleichgestellt.
+
+1)
+2)
+
+BSG 631.1
+BSG 155.21
+
+9
+
+832.71
+
 Art. 31
 Familienzulagenkommission
-1 Der Regierungsrat lässt sich beim Vollzug dieses Gesetzes durch eine Kommission beraten.
-2 Die Mitglieder werden vom Regierungsrat für eine Amtsdauer von vier Jahren ernannt.
-3 Ihr gehören je drei Vertreterinnen oder Vertreter der Arbeitgeber und der Arbeitnehmerinnen und
+1
+Der Regierungsrat lässt sich beim Vollzug dieses Gesetzes durch eine Kommission beraten.
+2
 
-Arbeitnehmer sowie je eine Vertreterin oder ein Vertreter der privaten Familienausgleichskassen und der
-Familienausgleichskasse des Kantons Bern an.
-4 Der Regierungsrat regelt die Organisation der Kommission durch Verordnung.
+Die Mitglieder werden vom Regierungsrat für eine Amtsdauer von vier Jahren
+ernannt.
+3
 
-6. Übergangs- und Schlussbestimmungen
+Ihr gehören je drei Vertreterinnen oder Vertreter der Arbeitgeber und der
+Arbeitnehmerinnen und Arbeitnehmer sowie je eine Vertreterin oder ein Vertreter der privaten Familienausgleichskassen und der Familienausgleichskasse
+des Kantons Bern an.
+4
+
+Der Regierungsrat regelt die Organisation der Kommission durch Verordnung.
+
+6 Übergangs- und Schlussbestimmungen
 Art. 32
 Anerkennung bestehender Familienausgleichskassen
-Bestehende, nicht von AHV-Ausgleichskassen geführte Familienausgleichskassen im Sinne von Artikel 17
-Absatz 1 des Gesetzes vom 5. März 1961 über Kinderzulagen für Arbeitnehmerinnen und Arbeitnehmer
-(KZG) behalten ihre Anerkennung, wenn sie die Anforderungen der neuen Gesetzgebung über die
+1
+Bestehende, nicht von AHV-Ausgleichskassen geführte Familienausgleichskassen im Sinne von Artikel 17 Absatz 1 des Gesetzes vom 5. März 1961 über
+Kinderzulagen für Arbeitnehmerinnen und Arbeitnehmer (KZG) behalten ihre
+Anerkennung, wenn sie die Anforderungen der neuen Gesetzgebung über die
 Familienzulagen erfüllen und ihre Reglemente bis zum 30. Juni 2009 anpassen.
 Art. 33
 Aufhebung eines Erlasses
-Das Gesetz vom 5. März 1961 über Kinderzulagen für Arbeitnehmerinnen und Arbeitnehmer (KZG) (BSG
-832.71) wird aufgehoben.
+1
+Das Gesetz vom 5. März 1961 über Kinderzulagen für Arbeitnehmerinnen und
+Arbeitnehmer (KZG) (BSG 832.71) wird aufgehoben.
 Art. 34
-
 Inkrafttreten
+1
 Dieses Gesetz tritt am 1. Januar 2009 in Kraft.
+
 Bern, 11. Juni 2008
+
 Im Namen des Grossen Rates
 Die Präsidentin: Loosli-Amstutz
 Der Staatsschreiber: Nuspliger
-Vom Eidgenössischen Departement des Innern zur Kenntnis genommen am ...
-Anhang
-11.6.2008 G
-BAG 08–133, in Kraft am 1. 1. 2009
-Änderungen
-1.2.2011 G
-über den Finanz- und Lastenausgleich, BAG 11–105 (II.), in Kraft am 1. 1. 2012
+
+832.71
+
+10
+
+Änderungstabelle - nach Beschluss
+Beschluss
+11.06.2008
+01.02.2011
+17.03.2014
+17.03.2014
+17.03.2014
+17.03.2014
+17.03.2014
+17.03.2014
+
+Inkrafttreten
+01.01.2009
+01.01.2012
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+
+Element
+Erlass
+Art. 25 Abs. 1
+Art. 7 Abs. 1
+Art. 10 Abs. 3
+Art. 10 Abs. 4
+Art. 18 Abs. 1
+Art. 19 Abs. 1
+Art. 28
+
+Änderung
+Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+
+BAG-Fundstelle
+08-133
+11-105
+14-70
+14-70
+14-70
+14-70
+14-70
+14-70
+
+11
+
+832.71
+
+Änderungstabelle - nach Artikel
+Element
+Erlass
+Art. 7 Abs. 1
+Art. 10 Abs. 3
+Art. 10 Abs. 4
+Art. 18 Abs. 1
+Art. 19 Abs. 1
+Art. 25 Abs. 1
+Art. 28
+
+Beschluss
+11.06.2008
+17.03.2014
+17.03.2014
+17.03.2014
+17.03.2014
+17.03.2014
+01.02.2011
+17.03.2014
+
+Inkrafttreten
+01.01.2009
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2012
+01.01.2015
+
+Änderung
+Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+
+BAG-Fundstelle
+08-133
+14-70
+14-70
+14-70
+14-70
+14-70
+11-105
+14-70
