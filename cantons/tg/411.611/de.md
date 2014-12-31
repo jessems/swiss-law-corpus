@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "411.611"
 title: "Verordnung des Regierungsrates zum Gesetz über Beitragsleistungen an die Schulgemeinden"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/88128/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/88129/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17853"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung des Regierungsrates zum Gesetz über
 Beitragsleistungen an die Schulgemeinden
 (Beitragsverordnung)
-vom 28. September 2010 (Stand 1. Januar 2014)
+vom 28. September 2010 (Stand 1. Januar 2015)
 
 1. Beiträge an den Besoldungsaufwand
 1.1. Besoldungspauschale
@@ -34,9 +34,8 @@ Kindergarten:
 2.
 Primarschule:
 21 Schülerinnen und Schüler;
-3.
-Sekundarschule:
-20 Schülerinnen und Schüler.
+3. * Sekundarschule:
+21 Schülerinnen und Schüler.
 2 Die Lektionenfaktoren betragen: *
 1.
 Kindergarten:
@@ -44,9 +43,8 @@ Kindergarten:
 2.
 Primarschule:
 1.70;
-3.
-Sekundarschule:
-2.20.
+3. * Sekundarschule:
+2.10.
 § 3
 Besoldung Schulleitung
 1 Als anrechenbare Besoldung der Schulleitung gilt die Lohnklasse 22, Normalzone
@@ -78,12 +76,10 @@ Primarstufe in Mehrklassen mit drei oder mehr Klassen wird 10 % der durchschnitt
 § 6
 Beitrag aufgrund der Grösse einer Sekundarschule
 1 Der zusätzliche Beitrag für Sekundarschulen wird auf der Basis des Lektionenfaktors mit folgenden zusätzlichen Lektionenfaktoren angerechnet:
-1.
-Schulen bis 120 Schülerinnen und Schüler:
-0.42;
-2.
-Schulen ab 121 bis 180 Schülerinnen und Schüler :
-0.25.
+1. * Schulen bis 120 Schülerinnen und Schüler:
+0.40;
+2. * Schulen ab 121 bis 180 Schülerinnen und Schüler:
+0.23.
 2 Schulgemeinden, bei welchen der Wechsel zur nächsten Kategorie zu einer Reduktion der Anzahl Lektionen führt, wird die Differenz zum Faktor aufgerechnet. Ausgangspunkt ist die Situation vor dem Wechsel der Kategorie.
 § 7
 Anzahl ausländische Schülerinnen und Schüler
@@ -120,9 +116,9 @@ Betriebspauschale
 2. * Primarschule:
 3. * Sekundarschule:
 
-3 900.–;
-5 600.–;
-7 400.–.
+3 950.–;
+5 650.–;
+7 450.–.
 
 3. Weitere Leistungen
 § 11
@@ -134,23 +130,17 @@ Sonderschulung.
 § 12
 Begabtenförderung
 1 Der Kanton richtet den anerkannten Schulen mit Begabtenförderung in Sport oder
-Musik einen Koordinationsbeitrag von Fr. 1 800.– pro anerkannter Schülerin oder
-anerkanntem Schüler aus.
-§ 13
-Timeout-Klassen
-1 Schulgemeinden, welche eine Timeout-Klasse führen, erhalten pro Schultag der
-Schülerinnen und Schüler folgende Beiträge:
-1.
-vom Kanton Fr. 160.–;
+Tanz und Musik einen Koordinationsbeitrag von pauschal Fr. 8 000.– sowie
+Fr. 500.– pro anerkannte Schülerin oder anerkannten Schüler aus. *
+§ 13 *
+
+…
 
 3
 
 411.611
-2.
 
 RRV Beitragsverordnung
-
-von der abgebenden Schulgemeinde Fr. 100.–.
 
 § 14
 Abgangsentschädigung
@@ -180,6 +170,8 @@ Bekanntgabe der Daten und Säumnisfolgen
 1 Das Amt legt die zu erhebenden Daten, die Fristen und die Form der Bekanntgabe
 fest, welche zur Festlegung der Berechnungselemente notwendig sind. *
 2 Säumigen Schulgemeinden ist eine Nachfrist zur Einreichung der Daten zu gewähren mit dem Hinweis auf die Säumnisfolgen. *
+3 Nach unbenütztem Ablauf der Nachfrist verfällt bei beitragsberechtigten Schulgemeinden der Beitragsanspruch. Bei ausgleichszahlungspflichtigen Schulgemeinden
+legt das Amt die Ausgleichszahlung nach Ermessen fest.
 1)
 2)
 
@@ -191,10 +183,6 @@ fest, welche zur Festlegung der Berechnungselemente notwendig sind. *
 RRV Beitragsverordnung
 
 411.611
-
-Nach unbenütztem Ablauf der Nachfrist verfällt bei beitragsberechtigten Schulgemeinden der Beitragsanspruch. Bei ausgleichszahlungspflichtigen Schulgemeinden
-legt das Amt die Ausgleichszahlung nach Ermessen fest.
-3
 
 § 19
 Festlegung der Beiträge
@@ -243,14 +231,23 @@ Element
 Erlass
 § 1 Abs. 3
 § 1 Abs. 3
+§ 2 Abs. 1, 3.
 § 2 Abs. 2
+§ 2 Abs. 2, 3.
 § 3 Abs. 3
 §5
 § 5 Abs. 1
+§ 6 Abs. 1, 1.
+§ 6 Abs. 1, 2.
 § 9 Abs. 3
 § 10 Abs. 1, 1.
+§ 10 Abs. 1, 1.
+§ 10 Abs. 1, 2.
 § 10 Abs. 1, 2.
 § 10 Abs. 1, 3.
+§ 10 Abs. 1, 3.
+§ 12 Abs. 1
+§ 13
 § 18 Abs. 1
 § 18 Abs. 2
 § 21
@@ -265,14 +262,23 @@ Beschluss
 28.09.2010
 20.12.2011
 17.12.2013
+12.08.2014
 20.12.2011
+12.08.2014
 18.12.2012
 28.05.2013
 28.05.2013
+12.08.2014
+12.08.2014
 17.12.2013
 17.12.2013
+12.08.2014
 17.12.2013
+12.08.2014
 17.12.2013
+12.08.2014
+12.08.2014
+12.08.2014
 17.12.2013
 17.12.2013
 17.12.2013
@@ -285,14 +291,23 @@ Inkrafttreten
 01.01.2011
 01.01.2012
 01.01.2014
+01.01.2015
 01.01.2012
+01.01.2015
 01.01.2013
 01.01.2014
 01.01.2014
+01.01.2015
+01.01.2015
 01.01.2014
 01.01.2014
+01.01.2015
 01.01.2014
+01.01.2015
 01.01.2014
+01.01.2015
+01.01.2015
+01.01.2015
 01.01.2014
 01.01.2014
 01.01.2014
@@ -307,12 +322,21 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 Titel geändert
 geändert
 geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
 geändert
 geändert
 aufgehoben
@@ -325,14 +349,23 @@ Amtsblatt
 ABl. 39/2010
 51/2011
 51/2013
+33/2014
 51/2011
+33/2014
 51/2012
 22/2013
 22/2013
+33/2014
+33/2014
 51/2013
 51/2013
+33/2014
 51/2013
+33/2014
 51/2013
+33/2014
+33/2014
+33/2014
 51/2013
 51/2013
 51/2013
