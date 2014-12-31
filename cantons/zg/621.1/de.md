@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "621.1"
 title: "Gesetz über den direkten Finanzausgleich"
 lang: "de"
-version: "2008-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/621.1/versions/777/show_as_json"
+version: "2015-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/621.1/versions/1386/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20898"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz<br>über den direkten Finanzausgleich
 
-Vom 30. August 2007 (Stand 1. Januar 2008)
+Vom 30. August 2007 (Stand 1. Januar 2015)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -33,7 +33,7 @@ beschliesst:
 
 ###### § 2 Grundlagen
 
-<sup>1</sup> Grundlage für die Bemessung der Finanzierungsbeiträge (§ 8) und der Ausgleichsleistungen (§ 9) sind der Kantonssteuerertrag und die Wohnbevölkerung.
+<sup>1</sup> Grundlage für die Bemessung der Finanzierungsbeiträge (§ 8) und der Ausgleichsleistungen (§ 9) sind der Kantonssteuerertrag und die ständige Wohnbevölkerung. \*
 
 ###### § 3 Kantonssteuerertrag
 
@@ -41,11 +41,11 @@ beschliesst:
 
 <sup>2</sup> Als Kantonssteuerertrag gilt der verbuchte Ertrag aller Steuerarten gemäss Steuergesetz[^2], reduziert um erlassene und uneinbringliche abgeschriebene Steuern. Die Gemeindesteuern werden nicht berücksichtigt.
 
-<sup>3</sup> Steuerfussabhängige Steuerarten werden auf einen einheitlichen Steuerfuss von 80 Prozent umgerechnet. Nicht steuerfussabhängige Steuerarten werden nicht umgerechnet.
+<sup>3</sup> Steuerfussabhängige Steuerarten werden auf einen einheitlichen Steuerfuss umgerechnet, wobei letzterer bei zehn Prozentpunkten über dem durchschnittlichen Steuerfuss des vorletzten Jahres (arithmetisch, ganzzahlig gerundet) liegt. Nicht steuerfussabhängige Steuerarten werden nicht umgerechnet. \*
 
-###### § 4 Wohnbevölkerung
+###### § 4 Ständige Wohnbevölkerung \*
 
-<sup>1</sup> Bei der Wohnbevölkerung wird auf den von der Direktion des Innern amtlich festgestellten Stand vom 31. Dezember des vorletzten Jahres abgestellt.
+<sup>1</sup> Bei der ständigen Wohnbevölkerung wird auf den vom Bundesamt für Statistik amtlich festgestellten Stand vom 31. Dezember des vorletzten Jahres abgestellt. \*
 
 # 3. Finanzausgleichsberechnung
 
@@ -93,6 +93,10 @@ EN: Einwohnerzahl aller Nehmergemeinden
 
 <sup>3</sup> Der Betrag, um den die Ausgleichsleistung reduziert wird, wird den Gebergemeinden im Verhältnis ihrer Finanzierungsbeiträge gutgeschrieben.
 
+###### § 9a \* Beteiligung des Kantons am Finanzausgleich
+
+<sup>1</sup> Der Kanton beteiligt sich in den Jahren 2015 bis 2017 mit jährlich 4,5 Mio. Franken am Finanzausgleich und entlastet damit die Gebergemeinden proportional zu ihren Beiträgen.
+
 # 4. Vollzugsbestimmungen
 
 ###### § 10 Zuständigkeiten
@@ -124,12 +128,22 @@ GS 29, 383
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 30.08.2007 | 01.01.2008 | Erlass | Erstfassung | GS 29, 383 |
+| 25.09.2014 | 01.01.2015 | § 2 Abs. 1 | geändert | GS 2014/063 |
+| 25.09.2014 | 01.01.2015 | § 3 Abs. 3 | geändert | GS 2014/063 |
+| 25.09.2014 | 01.01.2015 | § 4 | Titel geändert | GS 2014/063 |
+| 25.09.2014 | 01.01.2015 | § 4 Abs. 1 | geändert | GS 2014/063 |
+| 25.09.2014 | 01.01.2015 | § 9a | eingefügt | GS 2014/063 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 30.08.2007 | 01.01.2008 | Erstfassung | GS 29, 383 |
+| § 2 Abs. 1 | 25.09.2014 | 01.01.2015 | geändert | GS 2014/063 |
+| § 3 Abs. 3 | 25.09.2014 | 01.01.2015 | geändert | GS 2014/063 |
+| § 4 | 25.09.2014 | 01.01.2015 | Titel geändert | GS 2014/063 |
+| § 4 Abs. 1 | 25.09.2014 | 01.01.2015 | geändert | GS 2014/063 |
+| § 9a | 25.09.2014 | 01.01.2015 | eingefügt | GS 2014/063 |
 
 [^1]: BGS 111.1
 [^2]: BGS 632.1
