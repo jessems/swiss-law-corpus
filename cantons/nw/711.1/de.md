@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "711.1"
 title: "Gesetz zur Erhaltung und Förderung der Gesundheit"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/180976/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/180988/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32114"
 format: "pdf"
 ---
@@ -52,7 +52,7 @@ die Institutionen im Gesundheitswesen;
 
 4.
 
-die Patientenrechte und –pflichten;
+die Patientenrechte und -pflichten;
 
 5.
 
@@ -186,7 +186,7 @@ die Überprüfung der Berufsausübungen im Zusammenhang mit Heilmitteln.
 
 Art. 9
 
-Kantonstierärztin oder Kantonsarzt
+Kantonstierärztin oder Kantonstierarzt
 
 Die Kantonstierärztin oder der Kantonstierarzt unterstützt die Direktion in veterinärmedizinischen Fragen und ist
 insbesondere zuständig für:
@@ -252,7 +252,7 @@ Sicherstellung der Ausbildung.
 
 4 Die Kosten für anerkannte Pflegeleistungen, die von Organisationen der Krankenpflege und Hilfe zu Hause erbracht
 werden und nicht in Zusammenhang mit der Erfüllung des Grundversorgungsauftrages stehen, sind durch die Pflegetaxe
-gemäss 28f des kantonalen Krankenversicherungsgesetzes 20 gedeckt.
+gemäss Art. 28f des kantonalen Krankenversicherungsgesetzes 20 gedeckt.
 
 B.
 
@@ -611,9 +611,11 @@ IV.
 
 INSTITUTIONEN IM GESUNDHEITSWESEN
 
+A. 22
 Art. 38
 
 Betriebsbewilligung
+Bewilligungspflicht 22
 
 1 Eine Betriebsbewilligung benötigen:
 
@@ -634,8 +636,8 @@ Transport- und Rettungsunternehmen, Heilbäder;
 4.
 
 öffentliche Apotheken, Spitalapotheken, Heimapotheken sowie im Versandhandel von Heilmitteln tätige
-Unternehmen;
 
+Unternehmen;
 5.
 
 Drogerien;
@@ -692,6 +694,103 @@ Entzug der Bewilligung
 1 Die Bewilligungsinstanz entzieht eine Bewilligung, wenn deren Voraussetzungen nicht mehr erfüllt sind.
 2 Sie kann bei Verletzung der Pflichten oder bei anderen Unregelmässigkeiten die Bewilligung befristen.
 
+B.
+
+Investitionsdarlehen für Pflegebetten 22
+
+Art. 41a
+
+Grundsatz 22
+
+1 Der Kanton leistet an Leistungserbringer gemäss Art. 38 Abs. 1 Ziff. 2 für die Neuerstellung von Pflegebetten zinslose
+Darlehen (Investitionsdarlehen).
+2 Er leistet keine Investitionsdarlehen an Sanierungen, Ersatzbauten und den Landerwerb.
+3 Der Leistungserbringer hat die Investitionskosten, die nicht durch die Investitionsdarlehen gedeckt werden können,
+selber zu finanzieren.
+
+Art. 41b
+
+Voraussetzungen 22
+
+1 Investitionsdarlehen sind zu leisten, wenn:
+
+1.
+
+die Pflegebetten dem Bedarf gemäss kantonaler Pflegeheimplanung entspricht;
+
+2.
+
+das Projekt ausgearbeitet ist und das Baugesuch bei der Baubewilligungsbehörde eingereicht werden kann; und
+
+3.
+
+die neue Baute beziehungsweise die Erweiterung den Bedürfnissen der Pflegebedürftigen entspricht.
+
+2 Mit dem Bau darf erst nach Beitragszusicherung durch den Kanton begonnen werden. Der Regierungsrat kann
+ausnahmsweise bewilligen, dass mit dem Bau bereits vor Zusicherung der Investitionsbeiträge begonnen werden darf.
+
+Art. 41c
+
+Darlehenshöhe 22
+
+1 Der Kanton entrichtet je Pflegebett ein Investitionsdarlehen in der Höhe von Fr. 300'000.–.
+2 Diese Darlehenshöhe entspricht dem Stand des Zürcher Baukostenindexes von 100 Punkten (Basis April 2012 = 100
+Punkte). Das auszubezahlende Darlehen ist jeweils gestützt auf den Stand des Baukostenindexes bei Einreichung des
+
+Gesuchs um Zusicherung von Investitionsdarlehen festzulegen.
+3 Die Höhe des kantonalen Investitionsdarlehens ist höchstens auf 80 Prozent der effektiven Baukosten und den
+Ansatz gemäss Abs. 1 begrenzt.
+
+Art. 41d
+
+Zuständigkeit 22
+
+1 Der Regierungsrat entscheidet über die Zusicherung von Investitionsdarlehen; er kann die Zusicherung mit Auflagen
+und Bedingungen verbinden.
+2 Er legt im Entscheid fest, für welchen Zweck die Baute zu verwenden ist.
+
+Art. 41e
+
+Rückzahlung 22
+
+1 Die Leistungserbringer haben die Investitionsdarlehen dem Kanton binnen 33 Betriebsjahren zurückzuzahlen; die
+Frist beginnt mit Inbetriebnahme der neu erstellten Baute zu laufen.
+2 Je Betriebsjahr ist mindestens 1/33 des Darlehens zurückzuzahlen. Die ganzen oder anteilsmässigen
+Darlehensrückzahlungen haben jeweils bis spätestens am 31. Dezember zu erfolgen.
+
+Art. 41f
+
+Verfahren 22
+
+Der Regierungsrat erlässt die erforderlichen Bestimmungen zum Verfahren, insbesondere zur Gesuchseinreichung und
+zur Auszahlung der Investitionsdarlehen, in einer Verordnung.
+Art. 41g
+
+Rückzahlung bei Zweckentfremdung 22
+
+1 Die Leistungserbringer haben die bestehende Restschuld vollumfänglich und sofort zurückzuzahlen, wenn:
+
+1.
+
+die Baute, für die der Kanton Investitionsdarlehen geleistet hat, für einen anderen Zweck verwendet, zweckwidrig
+umgebaut, abgerissen oder Bedingungen und Auflagen nicht eingehalten werden; und
+
+2.
+
+diese Zweckentfremdung vor Ablauf von 33 Betriebsjahren erfolgt.
+2 Die Restschuld ist am Ende desjenigen Monats fällig, in dem die Zweckentfremdung erfolgt.
+
+3 Der Regierungsrat kann von der sofortigen Rückzahlung der Restschuld aus dem Investitionsdarlehen absehen,
+wenn:
+
+1.
+
+die Baute weiterhin für die Betreuung von Pflegebedürftigen verwendet wird; oder
+
+2.
+
+ein Härtefall vorliegt.
+
 V.
 
 PATIENTENRECHTE UND -PFLICHTEN
@@ -734,7 +833,6 @@ behandelten Person sowie über die Dauer und Art der Behandlung zu enthalten.
 2 Die Aufzeichnungen sind während zehn Jahren aufzubewahren. Vorbehalten bleiben längere Aufbewahrungsfristen,
 
 insbesondere gemäss Art. 40 Heilmittelgesetz 3 und Art. 35 Transplantationsgesetz 4 .
-
 3 Gesundheitsfachpersonen, die ihre Tätigkeit vorübergehend oder endgültig einstellen, teilen dies ihren Patientinnen
 und Patienten mit. Sie händigen auf Verlangen die Aufzeichnungen aus oder leiten sie an eine von ihnen bezeichnete
 Gesundheitsfachperson weiter.
@@ -1008,7 +1106,6 @@ Gesundheitszustandes der Einzelpersonen und der Gesamtbevölkerung insbesondere 
 Sexualpädagogik, psychische Gesundheit, Ernährung, Bewegung und Entspannung.
 2 Die Gesundheitsförderung bezweckt, die Potentiale der Gesundheit zu erfassen und zu stärken. Sie setzt sowohl bei
 den Verhaltensweisen als auch bei den Verhältnissen an, in denen Einzelpersonen und die Gesamtbevölkerung leben.
-
 3 Die Prävention hat zum Ziel, Gesundheitsgefährdungen frühzeitig zu erkennen, das Eintreten von Erkrankungen und
 Unfällen zu verhindern sowie das Ausmass von deren Folgen zu vermindern.
 
@@ -1087,7 +1184,9 @@ Art. 70
 Schulärztlicher und schulzahnärztlicher Dienst
 
 1 Zur Überwachung der gesundheitlichen Verhältnisse und zur Prävention führen die Schulträger schulärztliche und
+
 schulzahnärztliche Dienste gemäss dem Volksschulgesetz 7 .
+
 2 Für die kantonalen Schulen obliegt diese Pflicht dem Kanton.
 3 Die Fachstelle wird für die Bereiche der Gesundheitsförderung und der Prävention beigezogen.
 
@@ -1182,6 +1281,7 @@ Art. 76
 übernimmt der Kanton ganz oder teilweise die Kosten einer gemäss Art. 75 Abs. 2 Ziff. 1–3 verfügten Massnahme,
 soweit nicht Versicherungen leistungspflichtig sind.
 2 Der Kanton entschädigt den Erwerbsausfall, den gesunde Personen durch Massnahmen gemäss Art. 75 Abs. 2 Ziff.
+
 1–4 erleiden, soweit er nicht anderweitig gedeckt ist. Personen, die sich nicht an die Anordnungen der zuständigen
 Organe halten, ist die Entschädigung zu kürzen.
 3 Angeordnete Untersuchungen, die von den anerkannten Laboratorien durchgeführt werden und der Abklärung von
@@ -1283,7 +1383,7 @@ Arzneimitteln eine Privatapotheke zu führen.
 Abgabe von Tierarzneimitteln eine Privatapotheke zu führen.
 3 Die Abgabe von Arzneimitteln ist nur für den eigenen Praxisbedarf für die behandelten Patientinnen und Patienten
 sowie für die behandelten Tiere gestattet. Der Handverkauf an Dritte und die Belieferung von Wiederverkäuferinnen und
-–verkäufern ist verboten.
+-verkäufern ist verboten.
 4 Patientinnen und Patienten sowie Tierhalterinnen und Tierhalter sind in geeigneter Weise zu informieren, dass sie
 verschriebene Arzneimittel auch in einer öffentlichen Apotheke beziehen können.
 
@@ -1296,8 +1396,8 @@ Abgabe nicht verschreibungspflichtiger Arzneimittel
 Amtes Arzneimittel der Kategorie C abgeben, wenn die nächste öffentliche Apotheke mit einem öffentlichen
 Verkehrsmittel nicht mit einem angemessenen Zeitaufwand erreichbar ist.
 2 Weitere Personen gestützt auf Art. 25 HMG 3 dürfen nicht verschreibungspflichtige Arzneimittel gemäss der Liste
-des Schweizerischen Heilmittelinstituts abgeben.
 
+des Schweizerischen Heilmittelinstituts abgeben.
 Art. 86
 
 Abgabebeschränkung
@@ -1345,6 +1445,7 @@ Strafbestimmungen
 
 1 Unter Vorbehalt der Strafbestimmungen des Bundesrechts wird mit Busse bis Fr. 100'000.– bestraft, wer vorsätzlich
 oder fahrlässig gegen die Art. 18, 30, 32, 34, 35, 36–38, 45, 47, 49, 50, 55, 60, 63, 71, 72, 80–86 verstösst.
+
 2 Versuch und Gehilfenschaft sind strafbar.
 3 Anstelle einer juristischen Person sind die natürlichen Personen strafbar, die für sie gehandelt haben oder hätten
 handeln sollen. Können diese nicht festgestellt werden, wird die juristische Person oder die Gesellschaft zur Bezahlung
@@ -1379,6 +1480,68 @@ ausüben, haben innerhalb von sechs Monaten ein Gesuch einzureichen.
 eine Betriebsbewilligung zu beantragen.
 6 Automaten zum Verkauf von Tabak und Tabakerzeugnissen, welche die Voraussetzungen von Art. 72 Abs. 2 nicht
 erfüllen, sind noch ein Jahr nach Inkrafttreten dieses Gesetzes zugelassen.
+
+Art. 93a
+
+Übergangsbestimmung zur Änderung vom 22. Oktober 2014
+1. Investitionsdarlehen für Pflegebetten 22
+
+1 Der Kanton hat den Leistungserbringern die jährlich geschuldete Rückzahlungsrate für Investitionsdarlehen für
+Pflegebetten gemäss Art. 41c zu erlassen:
+
+1.
+
+zu 100 Prozent in den Jahren 2015 bis 2021;
+
+2.
+
+zu zwei Dritteln in den Jahren 2022 bis 2026;
+
+3.
+
+zu einem Drittel in den Jahren 2027 bis 2031.
+
+2 Bei einer Zweckentfremdung gemäss Art. 41g hat der Leistungserbringer zusätzlich die jährlich geschuldeten
+Rückzahlungsraten, die der Kanton gemäss Abs. 1 erlassen hat, nachträglich ohne Zinsen dem Kanton zurückzuzahlen.
+Die Rückzahlungsraten sind am Ende desjenigen Monats fällig, in dem die Zweckentfremdung erfolgt.
+
+Art. 93b
+
+2. Investitionsbeiträge an Pflegeheime 22
+
+Wurden an Pflegeheime vor Inkrafttreten der Änderung vom 22. Oktober 2014 Investitionsbeiträge ausgerichtet, gelten
+für diese Beiträge weiterhin die Bestimmungen des Gesetzes vom 29. Januar 1997 über die Sozialhilfe
+(Sozialhilfegesetz) 14 und der Vollziehungsverordnung vom 28. Mai 1991 zum Sozialhilfegesetz betreffend die
+Leistungen von Investitionsbeiträgen an Heime (Sozialhilfeverordnung 2) 23 , insbesondere die Bestimmungen zur
+Zweckentfremdung.
+Art. 93c
+
+3. bedingt rückzahlbare, zinslose Darlehen an Heime für Betagte 22
+
+1 Wurden an Heime für Betagte vor Inkrafttreten der Änderung vom 22. Oktober 2014 bedingt rückzahlbare, zinslose
+Darlehen ausgerichtet, gelten unter Vorbehalt von Abs. 2 und 3 weiterhin die Bestimmungen des Gesetzes vom 29.
+Januar 1997 über die Sozialhilfe (Sozialhilfegesetz) 14 und der Vollziehungsverordnung vom 28. Mai 1991 zum
+Sozialhilfegesetz betreffend die Leistungen von Investitionsbeiträgen an Heime (Sozialhilfeverordnung 2) 23 .
+2 Die bisherigen Bestimmungen kommen nur für diejenigen Pflegebetten zur Anwendung, die vor Inkrafttreten dieses
+Gesetzes erstellt wurden.
+
+3 Die Amortisation der Darlehen hat ab Inkrafttreten der Änderung vom 22. Oktober 2014 in jährlichen Raten zu
+erfolgen. Die Raten sind derart zu bemessen, dass die Darlehen per 31. Dezember 2032 vollständig getilgt sind. § 16
+der Sozialhilfeverordnung 2 23 ist nicht mehr anwendbar.
+
+Art. 93d
+
+4. Investitionsdarlehen an Ersatzbauten 22
+
+1 An Ersatzbauten von Leistungserbringern, die gemäss Art. 62 ff. des Gesetzes vom 29. Januar 1997 über die
+
+Sozialhilfe (Sozialhilfegesetz) 14 bedingt rückzahlbare, zinslose Darlehen erhalten haben, werden einmalig
+Investitionsdarlehen gemäss Art. 41a ff. ausgerichtet.
+2 Die bei Gewährung der Investitionsdarlehen bestehende Restschuld aus dem bedingt rückzahlbaren, zinslosen
+Darlehen ist mit Inbetriebnahme des Ersatzbaus dem Kanton zurückzuzahlen.
+3 Der Anspruch auf Investitionsdarlehen erlischt, wenn nicht binnen fünf Jahren nach Inkrafttreten der Änderung vom
+22. Oktober 2014 eine rechtskräftige Baubewilligung für die Ersatzbaute vorliegt. Bei Erlöschen des Anspruchs sind
+bereits geleistete Investitionsdarlehen zurückzuzahlen.
 
 Art. 94
 
@@ -1465,7 +1628,7 @@ Art. 25b VAM, SR 812.212.21
 
 14
 
-NG 761.1
+NG 761.1, A 1997, 165, 626
 
 15
 
@@ -1494,3 +1657,11 @@ NG 742.1
 21
 
 Fassung gemäss Landratsbeschluss vom 14. Dezember 2011, A 2011, 1743; A 2012, 558; in Kraft seit 1. Januar 2013
+
+22
+
+Fassung gemäss Landratsbeschluss vom 22. Oktober 2014, A 2014, 1856, A 2015, 52; in Kraft seit 1. Januar 2015
+
+23
+
+A 1991, 991, 1588
