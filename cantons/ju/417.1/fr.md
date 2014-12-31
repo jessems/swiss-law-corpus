@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "417.1"
 title: "Loi sur l’enseignement privé"
 lang: "fr"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/48518/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/48519/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9153"
 format: "pdf"
 ---
@@ -74,21 +74,21 @@ moyennant une déclaration préalable au Département, accompagnée
 des pièces nécessaires à l’exercice de la surveillance officielle.
 
 a)
-b)12)
-
-c)
 
 le but et l’activité de l’école ne sont pas contraires à l’ordre
 public;
+12)14)
+b)
 les responsables de l’école et les membres du personnel
 présentent les qualifications professionnelles et les qualités
 requises; le personnel enseignant doit être au bénéfice d'une
-autorisation d'enseigner au sens de l'article 89a de la loi
-scolaire13);
+autorisation d'enseigner délivrée par le Département,
+l'autorisation d'enseigner pouvant être retirée conformément
+aux articles 89b et 89c de la loi sur l'école obligatoire13);
+c)
 les locaux et autres moyens disponibles permettent d’enseigner
 dans des conditions conformes au programme annoncé, ainsi
 qu’aux exigences de la sécurité et de la salubrité.
-
 2
 
 Les écoles visées à l’article 4, alinéa 2, doivent également remplir
@@ -576,6 +576,10 @@ Nouvelle teneur selon le ch. l de la loi du 22 août 2007, en vigueur depuis le 
 août 2008
 13)
 RSJU 410.11
+14)
+Nouvelle teneur selon le ch. XXV de la loi du 1er octobre 2014 portant modification
+des actes législatifs liés au changement de statut des magistrats, fonctionnaires,
+employés de l'Etat et des enseignants, en vigueur depuis le 1er janvier 2015
 2)
 
 10
