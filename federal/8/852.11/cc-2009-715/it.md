@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/715"
 title: "Ordinanza del 4 novembre 2009 sull'aiuto sociale e i prestiti ai cittadini svizzeri all'estero (OAPE)"
 short: "OAPE"
 lang: "it"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/715/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-715-20100101-it-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/715/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-715-20150101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza
 sull’aiuto sociale e i prestiti ai cittadini svizzeri all’estero
 (OAPE)
-del 4 novembre 2009 (Stato 1° gennaio 2010)
+del 4 novembre 2009 (Stato 1° gennaio 2015)
 
 Il Consiglio federale svizzero,
 visto l’articolo 25 della legge federale del 21 marzo 19731 sull’aiuto sociale e
@@ -42,11 +42,9 @@ Art. 2
 
 Doppi cittadini
 
-1 Se
+1 Se un doppio cittadino presenta una richiesta di prestazioni di aiuto sociale, la
 
-un doppio cittadino presenta una richiesta di prestazioni di aiuto sociale,
-l’Ufficio federale di giustizia (UFG) decide dapprima in merito alla cittadinanza
-preponderante. A tal fine tiene conto:
+Direzione consolare (DC) decide dapprima in merito alla cittadinanza preponderante. A tal fine tiene conto:2
 a.
 
 delle circostanze che hanno condotto all’acquisto della cittadinanza straniera;
@@ -70,12 +68,16 @@ preponderante.
 RU 2009 5861
 1
 RS 852.1
+2
+Nuovo testo giusta il n. I 6 dell’O del 5 nov. 2014 (trasferimento del settore «Aiuto
+sociale agli Svizzeri all’estero» dal DFGP al DFAE), in vigore dal 1° gen. 2015
+(RU 2014 3789).
 
 1
 
 852.11
 
-Assistenza
+Svizzeri all’estero
 
 Sezione 2: Misure preventive
 Art. 3
@@ -110,9 +112,9 @@ g.
 
 l’aiuto al collocamento e al reinserimento sociale di disabili fisici o psichici.
 
-2 L’UFG adotta misure preventive generali o specifiche dopo aver consultato la
+2 La DC adotta misure preventive generali o specifiche dopo aver consultato la
 
-rappresentanza diplomatica o consolare svizzera (rappresentanza svizzera) competente.
+rappresentanza diplomatica o consolare svizzera (rappresentanza svizzera) competente.3
 
 Sezione 3: Aiuto sociale all’estero
 Art. 4
@@ -131,6 +133,10 @@ Diritto a prestazioni periodiche
 
 1 Il richiedente ha diritto a prestazioni periodiche se:
 
+3
+
+2
+
 a.
 
 le sue spese riconosciute sono superiori ai redditi computabili;
@@ -146,18 +152,23 @@ la sua permanenza nello Stato di residenza è giustificata alla luce dell’insi
 1. risiede da diversi anni in tale Stato;
 2. molto probabilmente acquisirà in un futuro prossimo l’indipendenza
 economica in tale Stato;
-3. dimostra che per gli stretti legami familiari o di altro tipo non si può
+
+Nuovo testo giusta il n. I 6 dell’O del 5 nov. 2014 (trasferimento del settore «Aiuto
+sociale agli Svizzeri all’estero» dal DFGP al DFAE), in vigore dal 1° gen. 2015
+(RU 2014 3789).
+
+Aiuto sociale e prestiti ai cittadini svizzeri all’estero. O
+
+3.
+
+852.11
+
+dimostra che per gli stretti legami familiari o di altro tipo non si può
 ragionevolmente pretendere da lui il rimpatrio.
 
 2 Il rapporto tra i costi dell’aiuto sociale all’estero e in Svizzera non è rilevante.
 
-2
-
-Aiuto sociale e prestiti ai cittadini svizzeri all’estero. O
-
 Art. 6
-
-852.11
 
 Spese riconosciute
 
@@ -180,35 +191,49 @@ Art. 7
 Redditi computabili
 
 Sono computabili tutti i redditi che il richiedente riceve o potrebbe ricevere tempestivamente.
-Art. 8
+Art. 84
 
 Calcolo dell’importo per l’economia domestica e dell’importo non
 computabile del patrimonio
 
 1 Su proposta della rappresentanza svizzera e fondandosi sugli importi usuali in
 
-Svizzera, l’UFG fissa periodicamente per ogni Stato e, se necessario, per ogni regione l’importo per l’economia domestica.
+Svizzera, la DC fissa periodicamente per ogni Stato e, se necessario, per ogni regione l’importo per l’economia domestica.
 2 L’importo per l’economia domestica viene stabilito in funzione delle dimensioni
 
 dell’economia domestica.
-3 L’importo
+3 L’importo non computabile del patrimonio consiste in un multiplo, stabilito dalla
 
-non computabile del patrimonio consiste in un multiplo, stabilito
-dall’UFG, dell’importo per l’economia domestica determinante.
+DC, dell’importo per l’economia domestica determinante.
 Art. 9
 
 Ammontare delle prestazioni periodiche
 
 1 Le prestazioni periodiche corrispondono alla parte delle spese riconosciute che
 
-eccedono i redditi computabili. L’UFG fissa tale importo in base a un bilancio
-preventivo.
+eccedono i redditi computabili. La DC fissa tale importo in base a un bilancio preventivo.5
 2 Se il richiedente si trova in una casa di riposo, un ospedale o un istituto simile, le
 prestazioni comprendono di norma i costi giornalieri, spese accessorie incluse,
 fissati dalla legge o da una convenzione per i soggiorni in un istituto pubblico, come
 pure una somma per le piccole spese.
 
+4
+
+5
+
+Nuovo testo giusta il n. I 6 dell’O del 5 nov. 2014 (trasferimento del settore «Aiuto
+sociale agli Svizzeri all’estero» dal DFGP al DFAE), in vigore dal 1° gen. 2015
+(RU 2014 3789).
+Nuovo testo giusta il n. I 6 dell’O del 5 nov. 2014 (trasferimento del settore «Aiuto
+sociale agli Svizzeri all’estero» dal DFGP al DFAE), in vigore dal 1° gen. 2015
+(RU 2014 3789).
+
+3
+
+852.11
 Art. 10
+
+Svizzeri all’estero
 
 Diritto a una prestazione unica
 
@@ -217,12 +242,6 @@ Diritto a una prestazione unica
 volta dedotte le spese riconosciute, non bastano per far fronte a una spesa unica
 necessaria al suo sostentamento e non è disponibile un patrimonio liquidabile superiore all’importo non computabile.
 2 Le prestazioni uniche e periodiche sono cumulabili.
-
-3
-
-852.11
-
-Assistenza
 
 Sezione 4: Aiuto sociale al rimpatrio
 Art. 11
@@ -274,18 +293,20 @@ Art. 14
 Avvio d’ufficio di una procedimento
 
 Se viene a conoscenza che uno Svizzero all’estero si trova in situazione di emergenza, la rappresentanza svizzera può avviare un procedimento d’ufficio.
+
+4
+
+Aiuto sociale e prestiti ai cittadini svizzeri all’estero. O
+
 Art. 15
+
+852.11
 
 Obblighi del richiedente
 
 1 Il richiedente deve:
 
-4
-
-a.
-
-compilare e firmare i documenti dell’UFG;
-
+a.6 compilare e firmare i documenti della DC;
 b.
 
 fornire informazioni veritiere e complete sulla sua situazione e su quella dei
@@ -294,10 +315,6 @@ membri della sua economia domestica;
 c.
 
 documentare per quanto possibile le sue affermazioni;
-
-Aiuto sociale e prestiti ai cittadini svizzeri all’estero. O
-
-852.11
 
 d.
 
@@ -319,32 +336,55 @@ Collaborazione della rappresentanza svizzera
 
 1 La rappresentanza svizzera informa il richiedente dei suoi diritti e doveri.
 2 Se necessario e possibile, consiglia e assiste il richiedente.
-3 Dopo
-
-aver sentito il richiedente, completa o rettifica la domanda e sottopone
-all’UFG una proposta sul genere e l’importo delle prestazioni.
-
+3 Dopo aver sentito il richiedente, completa o rettifica la domanda e sottopone alla
+DC una proposta sul genere e l’importo delle prestazioni.7
 4 Se ha già versato una prestazione in un caso di emergenza, ne illustra i motivi nella
 
-proposta all’UFG.
+proposta alla DC.8
 Art. 17
 
 Decisione
 
-1 L’UFG decide sulla base dei documenti sottopostigli dalla rappresentanza svizzera;
+1 La DC decide sulla base dei documenti sottopostile dalla rappresentanza svizzera;
 
-se necessario, può procedere a ulteriori accertamenti.
+se necessario, può procedere a ulteriori accertamenti.9
 2 La prestazione unica viene accordata per mezzo di una garanzia di assunzione dei
 
 costi.
-3 In casi urgenti e in casi di rigore l’UFG può accordare al richiedente una presta-
 
-zione unica sulla base dei documenti presentati e senza disporre del preventivo dei
-costi.
+6
+
+7
+
+8
+
+9
+
+Nuovo testo giusta il n. I 6 dell’O del 5 nov. 2014 (trasferimento del settore «Aiuto
+sociale agli Svizzeri all’estero» dal DFGP al DFAE), in vigore dal 1° gen. 2015
+(RU 2014 3789).
+Nuovo testo giusta il n. I 6 dell’O del 5 nov. 2014 (trasferimento del settore «Aiuto
+sociale agli Svizzeri all’estero» dal DFGP al DFAE), in vigore dal 1° gen. 2015
+(RU 2014 3789).
+Nuovo testo giusta il n. I 6 dell’O del 5 nov. 2014 (trasferimento del settore «Aiuto
+sociale agli Svizzeri all’estero» dal DFGP al DFAE), in vigore dal 1° gen. 2015
+(RU 2014 3789).
+Nuovo testo giusta il n. I 6 dell’O del 5 nov. 2014 (trasferimento del settore «Aiuto
+sociale agli Svizzeri all’estero» dal DFGP al DFAE), in vigore dal 1° gen. 2015
+(RU 2014 3789).
+
+5
+
+852.11
+
+Svizzeri all’estero
+
+3 In casi urgenti e in casi di rigore la DC può accordare al richiedente una prestazione unica sulla base dei documenti presentati e senza disporre del preventivo dei
+costi.10
 4 La rappresentanza svizzera notifica la decisione al richiedente.
-5 Se l’UFG respinge la richiesta perché la permanenza nello Stato di residenza non è
+5 Se la DC respinge la richiesta perché la permanenza nello Stato di residenza non è
 
-giustificata (art. 5 cpv. 1 lett. c), il richiedente è informato della possibilità di chiedere un aiuto al rimpatrio.
+giustificata (art. 5 cpv. 1 lett. c), il richiedente è informato della possibilità di chiedere un aiuto al rimpatrio.11
 Art. 18
 
 Condizioni e oneri
@@ -356,13 +396,7 @@ zioni e oneri.
 
 momento non è possibile o opportuno alienare può essere obbligato a prestare una
 garanzia.
-
-5
-
-852.11
 Art. 19
-
-Assistenza
 
 Pagamento
 
@@ -393,7 +427,25 @@ terzi o dello Stato di residenza, possono essere concessi anticipi di prestazion
 2 Le prestazioni periodiche sono concesse al più presto a partire dalla presentazione
 
 della richiesta.
+
+10
+
+11
+
+6
+
+Nuovo testo giusta il n. I 6 dell’O del 5 nov. 2014 (trasferimento del settore «Aiuto
+sociale agli Svizzeri all’estero» dal DFGP al DFAE), in vigore dal 1° gen. 2015
+(RU 2014 3789).
+Nuovo testo giusta il n. I 6 dell’O del 5 nov. 2014 (trasferimento del settore «Aiuto
+sociale agli Svizzeri all’estero» dal DFGP al DFAE), in vigore dal 1° gen. 2015
+(RU 2014 3789).
+
+Aiuto sociale e prestiti ai cittadini svizzeri all’estero. O
+
 Art. 21
+
+852.11
 
 Riduzione ed esclusione delle prestazioni
 
@@ -412,29 +464,23 @@ Rimborso
 
 Se il richiedente si trova all’estero, l’importo da rimborsare è calcolato in base al
 corso ufficiale del giorno.
-Art. 23
+Art. 2312
 
 Conteggio
 
-La rappresentanza svizzera procede al conteggio di tutte le prestazioni con l’UFG.
+La rappresentanza svizzera procede al conteggio di tutte le prestazioni con la DC.
 Art. 24
 
 Collaborazione delle società di soccorso
 
-1 Se fa capo a una società svizzera di soccorso, la rappresentanza svizzera informa
+1 Se fa capo a una società svizzera di soccorso, la rappresentanza svizzera informa la
 
-l’UFG in merito agli accordi conclusi.
+DC in merito agli accordi conclusi.13
 Gli organi della società svizzera di soccorso che assumono compiti in materia di
 aiuto sociale sottostanno all’obbligo del segreto. Tale obbligo non si applica alle loro
 relazioni con le autorità competenti della Confederazione.
 
 2
-
-6
-
-Aiuto sociale e prestiti ai cittadini svizzeri all’estero. O
-
-852.11
 
 Sezione 6: Procedura in casi di emergenza
 Art. 25
@@ -445,13 +491,30 @@ tanza svizzera fornisce la prestazione necessaria.
 
 neo in Svizzera è concesso dal Cantone di soggiorno.
 
+12
+
+13
+
+Nuovo testo giusta il n. I 6 dell’O del 5 nov. 2014 (trasferimento del settore «Aiuto
+sociale agli Svizzeri all’estero» dal DFGP al DFAE), in vigore dal 1° gen. 2015
+(RU 2014 3789).
+Nuovo testo giusta il n. I 6 dell’O del 5 nov. 2014 (trasferimento del settore «Aiuto
+sociale agli Svizzeri all’estero» dal DFGP al DFAE), in vigore dal 1° gen. 2015
+(RU 2014 3789).
+
+7
+
+852.11
+
+Svizzeri all’estero
+
 Sezione 7: Collaborazione con i Cantoni
-Art. 26
+Art. 2614
 
 Informazione
 
-Se autorizza il rimpatrio di uno Svizzero all’estero a spese della Confederazione,
-l’UFG ne informa le autorità cantonali competenti.
+Se autorizza il rimpatrio di uno Svizzero all’estero a spese della Confederazione, la
+DC ne informa le autorità cantonali competenti.
 Art. 27
 
 Rimborso da parte della Confederazione
@@ -493,11 +556,6 @@ non ha rimborsato anticipi concessi in precedenza;
 b.
 
 ha leso gravemente interessi pubblici svizzeri.
-7
-
-852.11
-
-Assistenza
 
 Art. 30
 
@@ -509,6 +567,18 @@ l’obiettivo indicato nella richiesta.
 2 L’aiuto transitorio è limitato all’importo strettamente necessario sino al prossimo
 
 rimpatrio possibile.
+14
+
+8
+
+Nuovo testo giusta il n. I 6 dell’O del 5 nov. 2014 (trasferimento del settore «Aiuto
+sociale agli Svizzeri all’estero» dal DFGP al DFAE), in vigore dal 1° gen. 2015
+(RU 2014 3789).
+
+Aiuto sociale e prestiti ai cittadini svizzeri all’estero. O
+
+852.11
+
 3 Le spese ospedaliere e mediche comprendono anche i costi dei medicinali neces-
 
 sari.
@@ -528,8 +598,8 @@ b.
 
 2200 franchi per le spese ospedaliere e mediche.
 
-2 Se l’anticipo supera gli importi di cui al capoverso 1, la decisione spetta all’UFG.
-3 L’UFG decide in ogni caso se il richiedente:
+2 Se l’anticipo supera gli importi di cui al capoverso 1, la decisione spetta alla DC.15
+3 La DC decide in ogni caso se il richiedente:16
 
 a.
 
@@ -553,25 +623,43 @@ Art. 33
 
 Rimborso
 
-1 L’UFG è responsabile di riscuotere il rimborso degli anticipi. Può autorizzare il
+1 La DC è responsabile di riscuotere il rimborso degli anticipi. Può autorizzare il
 
-rimborso in rate mensili.
-2 Se non riesce a ottenere il rimborso, l’UFG incarica dell’esazione il Servizio cen-
+rimborso in rate mensili.17
+2 Se non riesce a ottenere il rimborso, la DC incarica dell’esazione il Servizio centra-
 
-trale d’incasso della Confederazione.
+le d’incasso della Confederazione.18
 
-Capitolo 3: Legittimazione attiva dell’UFG
-Art. 34
-L’UFG è legittimato ad agire ai sensi degli articoli 289 capoverso 2 e 329 capoverso 3 del Codice civile2.
-2
+15
 
-8
+16
 
-RS 210
+17
 
-Aiuto sociale e prestiti ai cittadini svizzeri all’estero. O
+18
+
+Nuovo testo giusta il n. I 6 dell’O del 5 nov. 2014 (trasferimento del settore «Aiuto
+sociale agli Svizzeri all’estero» dal DFGP al DFAE), in vigore dal 1° gen. 2015
+(RU 2014 3789).
+Nuovo testo giusta il n. I 6 dell’O del 5 nov. 2014 (trasferimento del settore «Aiuto
+sociale agli Svizzeri all’estero» dal DFGP al DFAE), in vigore dal 1° gen. 2015
+(RU 2014 3789).
+Nuovo testo giusta il n. I 6 dell’O del 5 nov. 2014 (trasferimento del settore «Aiuto
+sociale agli Svizzeri all’estero» dal DFGP al DFAE), in vigore dal 1° gen. 2015
+(RU 2014 3789).
+Nuovo testo giusta il n. I 6 dell’O del 5 nov. 2014 (trasferimento del settore «Aiuto
+sociale agli Svizzeri all’estero» dal DFGP al DFAE), in vigore dal 1° gen. 2015
+(RU 2014 3789).
+
+9
 
 852.11
+
+Svizzeri all’estero
+
+Capitolo 3:19 Legittimazione attiva della DC
+Art. 34
+La DC è legittimata ad agire ai sensi degli articoli 289 capoverso 2 e 329 capoverso 3 del Codice civile20.
 
 Capitolo 4: Disposizioni finali
 Art. 35
@@ -580,27 +668,29 @@ Abrogazione del diritto previgente
 
 1 L’ordinanza
 
-del 26 novembre 19733 su prestazioni assistenziali a Svizzeri
+del 26 novembre 197321 su prestazioni assistenziali a Svizzeri
 all’estero è abrogata.
-2 L’ordinanza del 3 luglio 20024 sull’aiuto finanziario agli Svizzeri in soggiorno
 
+2 L’ordinanza del 3 luglio 200222 sull’aiuto finanziario agli Svizzeri in soggiorno
 temporaneo all’estero è abrogata.
+
 Art. 36
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2010.
 
-3
-4
+19
 
-[RU 1973 1983, 2007 4477 n. IV 57]
-[RU 2002 2537, 2006 4705 n. II 16, 2007 3631, 2008 4943 n. I 9]
-
-9
-
-852.11
+20
+21
+22
 
 10
 
-Assistenza
+Nuovo testo giusta il n. I 6 dell’O del 5 nov. 2014 (trasferimento del settore «Aiuto
+sociale agli Svizzeri all’estero» dal DFGP al DFAE), in vigore dal 1° gen. 2015
+(RU 2014 3789).
+RS 210
+[RU 1973 1983, 2007 4477 n. IV 57]
+[RU 2002 2537, 2006 4705 n. II 16, 2007 3631, 2008 4943 n. I 9]

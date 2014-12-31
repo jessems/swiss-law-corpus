@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/715"
 title: "Verordnung vom 4. November 2009 über Sozialhilfe und Darlehen an Schweizer Staatsangehörige im Ausland (VSDA)"
 short: "VSDA"
 lang: "de"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/715/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-715-20100101-de-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/715/20150101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-715-20150101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ an Schweizer Staatsangehörige im Ausland
 852.11
 
 (VSDA)
-vom 4. November 2009 (Stand am 1. Januar 2010)
+vom 4. November 2009 (Stand am 1. Januar 2015)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 25 des Bundesgesetzes vom 21. März 19731 über Sozialhilfe und
@@ -47,9 +47,9 @@ Art. 2
 
 Doppelbürgerinnen und Doppelbürger
 
-1 Stellt
+1 Stellt eine Doppelbürgerin oder ein Doppelbürger ein Gesuch um Sozialhilfeleis-
 
-eine Doppelbürgerin oder ein Doppelbürger ein Gesuch um Sozialhilfeleistungen, so entscheidet das Bundesamt für Justiz (BJ) zuerst über das vorherrschende Bürgerrecht. Dabei beachtet es:
+tungen, so entscheidet die Konsularische Direktion (KD) zuerst über das vorherrschende Bürgerrecht. Dabei beachtet sie:2
 a.
 
 die Umstände, welche zum Erwerb des ausländischen Bürgerrechtes geführt
@@ -72,12 +72,15 @@ die Beziehung zur Schweiz.
 AS 2009 5861
 1
 SR 852.1
+2
+Fassung gemäss Ziff. I 6 der V vom 5. Nov. 2014 (Verschiebung des Bereichs «Sozialhilfe für Auslandschweizerinnen und -schweizer» vom EJPD ins EDA), in Kraft seit
+1. Jan. 2015 (AS 2014 3789).
 
 1
 
 852.11
 
-Fürsorge
+Auslandschweizerinnen und Auslandschweizer
 
 2. Abschnitt: Vorbeugende Massnahmen
 Art. 3
@@ -112,10 +115,10 @@ g.
 
 Hilfe bei der Platzierung und Eingliederung körperlich oder geistig Behinderter.
 
-2 Das BJ ergreift nach Rücksprache mit der zuständigen schweizerischen diploma-
+2 Die KD ergreift nach Rücksprache mit der zuständigen schweizerischen diploma-
 
 tischen oder konsularischen Vertretung (schweizerische Vertretung) generelle oder
-auf den Einzelfall bezogene Massnahmen.
+auf den Einzelfall bezogene Massnahmen.3
 
 3. Abschnitt: Sozialhilfeleistungen im Ausland
 Art. 4
@@ -134,6 +137,8 @@ Anspruch auf wiederkehrende Leistungen
 
 1 Anspruch auf wiederkehrende Leistungen hat eine Person, wenn:
 
+3
+
 2
 
 a.
@@ -149,13 +154,20 @@ c.
 
 ihr Verbleib im Aufenthaltsstaat aufgrund der gesamten Umstände gerechtfertigt ist, namentlich wenn sie:
 1. sich schon seit mehreren Jahren im Aufenthaltsstaat aufhält,
-2. mit grosser Wahrscheinlichkeit in absehbarer Zeit im Aufenthaltsstaat
-wirtschaftlich selbstständig wird,
-3. nachweist, dass ihr wegen enger familiärer Bande oder anderer Beziehungen die Heimkehr nicht zugemutet werden kann.
+
+Fassung gemäss Ziff. I 6 der V vom 5. Nov. 2014 (Verschiebung des Bereichs «Sozialhilfe für Auslandschweizerinnen und -schweizer» vom EJPD ins EDA), in Kraft seit
+1. Jan. 2015 (AS 2014 3789).
 
 Sozialhilfe und Darlehen an Schweizer Staatsangehörige im Ausland. V
 
+2.
+3.
+
 852.11
+
+mit grosser Wahrscheinlichkeit in absehbarer Zeit im Aufenthaltsstaat
+wirtschaftlich selbstständig wird,
+nachweist, dass ihr wegen enger familiärer Bande oder anderer Beziehungen die Heimkehr nicht zugemutet werden kann.
 
 2 Das Verhältnis zwischen den Sozialhilfekosten im Ausland und den Sozialhilfe-
 
@@ -184,30 +196,45 @@ Anrechenbare Einnahmen
 
 Als Einnahmen werden alle Einnahmen angerechnet, welche die gesuchstellende
 Person erhält oder rechtzeitig erhalten könnte.
-Art. 8
+Art. 84
 
-Bemessung des Haushaltgeldes und des Vermögensfreibetrags
+Bemessung des Haushaltsgeldes und des Vermögensfreibetrags
 
-1 Das BJ legt das Haushaltsgeld auf Vorschlag der schweizerischen Vertretung und
+1 Die KD legt das Haushaltsgeld auf Vorschlag der schweizerischen Vertretung und
 
 in Anlehnung an die in der Schweiz verwendeten Ansätze periodisch für jedes Land
 und bei Bedarf für jede Region fest.
 2 Das Haushaltsgeld wird nach der Grösse des Haushalts abgestuft.
-3 Der Vermögensfreibetrag besteht aus einem vom BJ festgelegten Mehrfachen des
+3 Der Vermögensfreibetrag besteht aus einem von der KD festgelegten Mehrfachen
 
-massgebenden Haushaltgeldes.
+des massgebenden Haushaltsgeldes.
 Art. 9
 
 Höhe der wiederkehrenden Leistungen
 
 1 Die wiederkehrenden Leistungen entsprechen dem Betrag, um den die anerkannten
 
-Ausgaben die anrechenbaren Einnahmen übersteigen. Das BJ legt diesen Betrag
-anhand eines Budgets fest.
+Ausgaben die anrechenbaren Einnahmen übersteigen. Die KD legt diesen Betrag
+anhand eines Budgets fest.5
 2 Die Leistungen für Personen in Heimen, Spitälern und ähnlichen Einrichtungen
 
 umfassen die für den Aufenthalt in einer öffentlichen Einrichtung gesetzlich oder
 vertraglich vereinbarte Tagestaxe samt Nebenauslagen sowie ein Taschengeld.
+4
+
+5
+
+Fassung gemäss Ziff. I 6 der V vom 5. Nov. 2014 (Verschiebung des Bereichs «Sozialhilfe für Auslandschweizerinnen und -schweizer» vom EJPD ins EDA), in Kraft seit
+1. Jan. 2015 (AS 2014 3789).
+Fassung gemäss Ziff. I 6 der V vom 5. Nov. 2014 (Verschiebung des Bereichs «Sozialhilfe für Auslandschweizerinnen und -schweizer» vom EJPD ins EDA), in Kraft seit
+1. Jan. 2015 (AS 2014 3789).
+
+3
+
+852.11
+
+Auslandschweizerinnen und Auslandschweizer
+
 Art. 10
 
 Anspruch auf eine einmalige Leistung
@@ -219,12 +246,6 @@ Freibetrag übersteigendes liquidierbares Vermögen vorhanden ist.
 2 Eine einmalige Leistung kann zusätzlich zu wiederkehrenden Leistungen gewährt
 
 werden.
-
-3
-
-852.11
-
-Fürsorge
 
 4. Abschnitt: Sozialhilfeleistungen bei der Heimkehr
 Art. 11
@@ -272,7 +293,13 @@ schweizerischen Vertretung zu stellen.
 ten Ausgaben den anrechenbaren Einnahmen gegenübergestellt sind.
 4 Dem Gesuch um eine einmalige Leistung ist ein Kostenvoranschlag beizulegen.
 
+4
+
+Sozialhilfe und Darlehen an Schweizer Staatsangehörige im Ausland. V
+
 Art. 14
+
+852.11
 
 Einleitung des Verfahrens von Amtes wegen
 
@@ -284,12 +311,7 @@ Pflichten der gesuchstellenden Person
 
 1 Die gesuchstellende Person hat:
 
-4
-
-a.
-
-die vom BJ bereitgestellten Unterlagen auszufüllen und zu unterzeichnen;
-
+a.6 die von der KD bereitgestellten Unterlagen auszufüllen und zu unterzeichnen;
 b.
 
 wahrheitsgetreu und vollständig Auskunft über die eigenen Verhältnisse und
@@ -298,10 +320,6 @@ jene der Mitglieder des Haushalts zu erteilen;
 c.
 
 ihre Angaben soweit möglich zu belegen;
-
-Sozialhilfe und Darlehen an Schweizer Staatsangehörige im Ausland. V
-
-852.11
 
 d.
 
@@ -327,29 +345,48 @@ und Pflichten aufmerksam.
 2 Sie berät und betreut die gesuchstellende Person, soweit es nötig und möglich ist.
 3 Sie ergänzt oder berichtigt die Gesuchsunterlagen nach Anhörung der gesuchstel-
 
-lenden Person und stellt dem BJ Antrag über Art und Höhe der Leistungen.
+lenden Person und stellt der KD Antrag über Art und Höhe der Leistungen.7
 4 Hat sie in einem Notfall bereits eine Leistung ausbezahlt, so legt sie im Antrag an
 
-das BJ die Gründe dar.
+die KD die Gründe dar.8
+
+6
+
+7
+
+8
+
+Fassung gemäss Ziff. I 6 der V vom 5. Nov. 2014 (Verschiebung des Bereichs «Sozialhilfe für Auslandschweizerinnen und -schweizer» vom EJPD ins EDA), in Kraft seit
+1. Jan. 2015 (AS 2014 3789).
+Fassung gemäss Ziff. I 6 der V vom 5. Nov. 2014 (Verschiebung des Bereichs «Sozialhilfe für Auslandschweizerinnen und -schweizer» vom EJPD ins EDA), in Kraft seit
+1. Jan. 2015 (AS 2014 3789).
+Fassung gemäss Ziff. I 6 der V vom 5. Nov. 2014 (Verschiebung des Bereichs «Sozialhilfe für Auslandschweizerinnen und -schweizer» vom EJPD ins EDA), in Kraft seit
+1. Jan. 2015 (AS 2014 3789).
+
+5
+
+852.11
 Art. 17
+
+Auslandschweizerinnen und Auslandschweizer
 
 Entscheid
 
-1 Das BJ entscheidet aufgrund der Unterlagen der schweizerischen Vertretung; es
+1 Die KD entscheidet aufgrund der Unterlagen der schweizerischen Vertretung; sie
 
-kann den Sachverhalt bei Bedarf weiter abklären.
+kann den Sachverhalt bei Bedarf weiter abklären.9
 2 Eine einmalige Leistung wird mit einer Kostengutsprache zugesichert.
-3 Über eine einmalige Leistung kann das BJ in dringenden Fällen und in Härtefällen
+3 Über eine einmalige Leistung kann die KD in dringenden Fällen und in Härtefällen
 
 ohne Kostenvoranschlag der gesuchstellenden Person anhand vorgelegter Belege
-entscheiden.
+entscheiden.10
 4 Die schweizerische Vertretung eröffnet den Entscheid der gesuchstellenden Per-
 
 son.
-5 Lehnt das BJ das Gesuch ab, weil der Verbleib im Aufenthaltsstaat nicht gerecht-
+5 Lehnt die KD das Gesuch ab, weil der Verbleib im Aufenthaltsstaat nicht gerecht-
 
 fertigt ist (Art. 5 Abs. 1 Bst. c), so ist die gesuchstellende Person auf die Möglichkeit
-einer Leistung bei der Heimkehr hinzuweisen.
+einer Leistung bei der Heimkehr hinzuweisen.11
 Art. 18
 
 Auflagen und Bedingungen
@@ -361,13 +398,7 @@ gungen verbunden werden.
 
 serung vorläufig nicht möglich oder nicht tunlich ist, so kann die Leistung einer
 Sicherheit verlangt werden.
-
-5
-
-852.11
 Art. 19
-
-Fürsorge
 
 Auszahlung
 
@@ -386,15 +417,33 @@ abgegeben oder Zahlungen direkt an Dritte geleistet werden.
 5 Verwaltungskosten wie Posttaxen oder Telefonspesen dürfen nicht mit der Leis-
 
 tung verrechnet werden.
+
+9
+
+10
+
+11
+
+6
+
+Fassung gemäss Ziff. I 6 der V vom 5. Nov. 2014 (Verschiebung des Bereichs «Sozialhilfe für Auslandschweizerinnen und -schweizer» vom EJPD ins EDA), in Kraft seit
+1. Jan. 2015 (AS 2014 3789).
+Fassung gemäss Ziff. I 6 der V vom 5. Nov. 2014 (Verschiebung des Bereichs «Sozialhilfe für Auslandschweizerinnen und -schweizer» vom EJPD ins EDA), in Kraft seit
+1. Jan. 2015 (AS 2014 3789).
+Fassung gemäss Ziff. I 6 der V vom 5. Nov. 2014 (Verschiebung des Bereichs «Sozialhilfe für Auslandschweizerinnen und -schweizer» vom EJPD ins EDA), in Kraft seit
+1. Jan. 2015 (AS 2014 3789).
+
+Sozialhilfe und Darlehen an Schweizer Staatsangehörige im Ausland. V
+
 Art. 20
+
+852.11
 
 Vorschüsse und Leistungsbeginn
 
 1 Ist eine ausreichende Unterstützung von dritter Seite oder vom Aufenthaltsstaat
 
-nicht rechtzeitig erhältlich, so können gegen Rückzahlungsverpflichtung oder
-Abtretung von Ansprüchen Vorschüsse auf wiederkehrende Leistungen gewährt
-werden.
+nicht rechtzeitig erhältlich, so können gegen Rückzahlungsverpflichtung oder Abtretung von Ansprüchen Vorschüsse auf wiederkehrende Leistungen gewährt werden.
 2 Wiederkehrende Leistungen werden frühestens ab Gesuchseinreichung gewährt.
 
 Art. 21
@@ -404,12 +453,10 @@ Kürzung und Ausschluss von Leistungen
 1 Die Leistungen können in den Fällen nach Artikel 7 BSDA gekürzt, abgelehnt oder
 
 entzogen werden.
-2 Ein
+2 Ein Kürzungs- oder Ausschlussgrund liegt insbesondere vor, wenn sich die ge-
 
-Kürzungs- oder Ausschlussgrund liegt insbesondere vor, wenn sich die
-gesuchstellende Person weigert, eine zumutbare Arbeit anzunehmen oder sich um
-eine solche zu bemühen.
-
+suchstellende Person weigert, eine zumutbare Arbeit anzunehmen oder sich um eine
+solche zu bemühen.
 3 Kürzung und Ausschluss von Leistungen betreffen nur den Anteil des fehlbaren
 
 Mitglieds des Haushalts.
@@ -419,29 +466,38 @@ Rückerstattung
 
 Für Rückerstattungen durch unterstützte Personen im Ausland gilt der offizielle
 Tageskurs.
-Art. 23
+Art. 2312
 
 Abrechnung
 
-Die schweizerische Vertretung rechnet mit dem BJ über alle Leistungen ab.
+Die schweizerische Vertretung rechnet mit der KD über alle Leistungen ab.
 Art. 24
 
 Mitwirkung von Organisationen
 
-1 Zieht die schweizerische Vertretung einen schweizerischen Hilfsverein zur Mit-
+1 Zieht die schweizerische Vertretung einen schweizerischen Hilfsverein zur Mitar-
 
-arbeit bei, so unterrichtet sie das BJ über die getroffenen Abmachungen.
+beit bei, so unterrichtet sie die KD über die getroffenen Abmachungen.13
 2 Die
 
 Organe des schweizerischen Hilfsvereins unterstehen der Schweigepflicht,
 soweit sie Aufgaben der Sozialhilfe übernehmen. Die Schweigepflicht gilt nicht
 gegenüber den zuständigen Behörden des Bundes.
 
-6
+12
 
-Sozialhilfe und Darlehen an Schweizer Staatsangehörige im Ausland. V
+13
+
+Fassung gemäss Ziff. I 6 der V vom 5. Nov. 2014 (Verschiebung des Bereichs «Sozialhilfe für Auslandschweizerinnen und -schweizer» vom EJPD ins EDA), in Kraft seit
+1. Jan. 2015 (AS 2014 3789).
+Fassung gemäss Ziff. I 6 der V vom 5. Nov. 2014 (Verschiebung des Bereichs «Sozialhilfe für Auslandschweizerinnen und -schweizer» vom EJPD ins EDA), in Kraft seit
+1. Jan. 2015 (AS 2014 3789).
+
+7
 
 852.11
+
+Auslandschweizerinnen und Auslandschweizer
 
 6. Abschnitt: Verfahren in Notfällen
 Art. 25
@@ -454,12 +510,12 @@ sofortige Sozialhilfe während eines vorübergehenden Aufenthaltes in der
 Schweiz nötig, so wird sie vom Aufenthaltskanton nach kantonalem Recht gewährt.
 
 7. Abschnitt: Zusammenarbeit mit den Kantonen
-Art. 26
+Art. 2614
 
 Information
 
-Ermöglicht das BJ einer Auslandschweizerin oder einem Auslandschweizer auf
-Kosten des Bundes die Heimkehr, so informiert es die zuständigen kantonalen
+Ermöglicht die KD einer Auslandschweizerin oder einem Auslandschweizer auf
+Kosten des Bundes die Heimkehr, so informiert sie die zuständigen kantonalen
 Behörden.
 Art. 27
 
@@ -481,11 +537,9 @@ Art. 28
 
 Gesuch
 
-1 Gesuche
+1 Gesuche um ein Darlehen (Vorschuss) nach Artikel 22b BSDA sind bei der zu-
 
-um ein Darlehen (Vorschuss) nach Artikel 22b BSDA sind bei der
-zuständigen schweizerischen Vertretung einzureichen.
-
+ständigen schweizerischen Vertretung einzureichen.
 2 Im Gesuch sind, soweit vorhanden, Kostengaranten anzugeben.
 
 Art. 29
@@ -494,14 +548,20 @@ Ablehnung des Gesuchs
 
 1 Das Gesuch wird abgelehnt, wenn die gesuchstellende Person ihre Notlage aus
 
-eigenen Kräften und mit eigenen Mitteln, mit Beiträgen von privater oder öffentlicher Seite, mit Versicherungsleistungen oder mit Hilfeleistungen des Aufenthaltsstates rechtzeitig beheben kann.
+eigenen Kräften und mit eigenen Mitteln, mit Beiträgen von privater oder öffent-
 
-7
+14
+
+8
+
+Fassung gemäss Ziff. I 6 der V vom 5. Nov. 2014 (Verschiebung des Bereichs «Sozialhilfe für Auslandschweizerinnen und -schweizer» vom EJPD ins EDA), in Kraft seit
+1. Jan. 2015 (AS 2014 3789).
+
+Sozialhilfe und Darlehen an Schweizer Staatsangehörige im Ausland. V
 
 852.11
 
-Fürsorge
-
+licher Seite, mit Versicherungsleistungen oder mit Hilfeleistungen des Aufenthaltsstates rechtzeitig beheben kann.
 2 Das Gesuch kann abgelehnt werden, wenn die gesuchstellende Person:
 
 a.
@@ -542,8 +602,8 @@ b.
 
 2200 Franken für Spital-, Arzt- und Medikamentenkosten.
 
-2 Übersteigen die Vorschüsse die Beträge nach Absatz 1, so entscheidet das BJ.
-3 Das BJ entscheidet in jedem Fall, wenn die gesuchstellende Person:
+2 Übersteigen die Vorschüsse die Beträge nach Absatz 1, so entscheidet die KD.15
+3 Die KD entscheidet in jedem Fall, wenn die gesuchstellende Person:16
 
 a.
 
@@ -562,37 +622,46 @@ Auszahlung
 2 Die gesuchstellende Person hat sich bei der Auszahlung durch Unterschrift zu
 
 verpflichten, innert 60 Tagen den Gegenwert zum offiziellen Tageskurs in Schweizer Franken zurückzuzahlen.
+
+15
+
+16
+
+Fassung gemäss Ziff. I 6 der V vom 5. Nov. 2014 (Verschiebung des Bereichs «Sozialhilfe für Auslandschweizerinnen und -schweizer» vom EJPD ins EDA), in Kraft seit
+1. Jan. 2015 (AS 2014 3789).
+Fassung gemäss Ziff. I 6 der V vom 5. Nov. 2014 (Verschiebung des Bereichs «Sozialhilfe für Auslandschweizerinnen und -schweizer» vom EJPD ins EDA), in Kraft seit
+1. Jan. 2015 (AS 2014 3789).
+
+9
+
+852.11
 Art. 33
+
+Auslandschweizerinnen und Auslandschweizer
 
 Rückzahlung
 
-1 Das BJ ist für das Inkasso der Rückzahlung von Vorschüssen verantwortlich. Es
+1 Die KD ist für das Inkasso der Rückzahlung von Vorschüssen verantwortlich. Sie
 
-kann die Rückzahlung in Form monatlicher Ratenzahlungen bewilligen.
-2 Sind die Inkassobemühungen des BJ gescheitert, so beauftragt es die Zentrale
+kann die Rückzahlung in Form monatlicher Ratenzahlungen bewilligen.17
+2 Sind die Inkassobemühungen der KD gescheitert, so beauftragt sie die Zentrale
 
-Inkassostelle des Bundes.
+Inkassostelle des Bundes.18
 
-8
-
-Sozialhilfe und Darlehen an Schweizer Staatsangehörige im Ausland. V
-
-852.11
-
-3. Kapitel: Klagerecht des BJ
+3. Kapitel:19 Klagerecht der KD
 Art. 34
-Das BJ ist klageberechtigte Behörde im Sinne der Artikel 289 Absatz 2 und 329
-Absatz 3 des Zivilgesetzbuches2.
+Die KD ist klageberechtigte Behörde im Sinne der Artikel 289 Absatz 2 und 329
+Absatz 3 des Zivilgesetzbuches20.
 
 4. Kapitel: Schlussbestimmungen
 Art. 35
 
 Aufhebung bisherigen Rechts
 
-1 Die Verordnung vom 26. November 19733 über Fürsorgeleistungen an Ausland-
+1 Die Verordnung vom 26. November 197321 über Fürsorgeleistungen an Ausland-
 
 schweizer wird aufgehoben.
-2 Die Verordnung vom 3. Juli 20024 über die finanzielle Hilfe an vorübergehend im
+2 Die Verordnung vom 3. Juli 200222 über die finanzielle Hilfe an vorübergehend im
 
 Ausland weilende Schweizer Staatsangehörige wird aufgehoben.
 Art. 36
@@ -601,18 +670,24 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2010 in Kraft.
 
-2
-3
-4
+17
 
-SR 210
-[AS 1973 1983, 2007 4477 Ziff. IV 57]
-[AS 2002 2537, 2006 4705 Ziff. II 16, 2007 3631, 2008 4943 Ziff. I 9]
+18
 
-9
+19
 
-852.11
+20
+21
+22
 
 10
 
-Fürsorge
+Fassung gemäss Ziff. I 6 der V vom 5. Nov. 2014 (Verschiebung des Bereichs «Sozialhilfe für Auslandschweizerinnen und -schweizer» vom EJPD ins EDA), in Kraft seit
+1. Jan. 2015 (AS 2014 3789).
+Fassung gemäss Ziff. I 6 der V vom 5. Nov. 2014 (Verschiebung des Bereichs «Sozialhilfe für Auslandschweizerinnen und -schweizer» vom EJPD ins EDA), in Kraft seit
+1. Jan. 2015 (AS 2014 3789).
+Fassung gemäss Ziff. I 6 der V vom 5. Nov. 2014 (Verschiebung des Bereichs «Sozialhilfe für Auslandschweizerinnen und -schweizer» vom EJPD ins EDA), in Kraft seit
+1. Jan. 2015 (AS 2014 3789).
+SR 210
+[AS 1973 1983, 2007 4477 Ziff. IV 57]
+[AS 2002 2537, 2006 4705 Ziff. II 16, 2007 3631, 2008 4943 Ziff. I 9]
