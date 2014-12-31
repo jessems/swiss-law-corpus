@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "540"
 title: "Gastgewerbegesetz"
 lang: "de"
-version: "2014-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/540/versions/1009/show_as_json"
+version: "2015-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/540/versions/1010/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2223"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gastgewerbegesetz
 
-Vom 05.06.2003 (Stand 01.01.2014)
+Vom 05.06.2003 (Stand 01.01.2015)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -130,9 +130,9 @@ beschliesst:[^2]
 
 <sup>1</sup> Die gemäss § 19 zuständige Behörde kann auf Antrag oder von Amtes wegen für einzelne Betriebe, generell oder an bestimmten Tagen, oder für Anlässe längere oder kürzere Öffnungszeiten festlegen, sofern die Voraussetzungen der §§ 9 und 11 erfüllt sind.
 
-<sup>2</sup> Der Regierungsrat kann bei Feiertagen und die Justiz-, Polizei- und Militärdirektion bei besonderen Ereignissen abweichende Öffnungszeiten für alle Betriebe oder Anlässe festlegen.
+<sup>2</sup> Der Regierungsrat kann bei Feiertagen und die Sicherheitsdirektion bei besonderen Ereignissen abweichende Öffnungszeiten für alle Betriebe oder Anlässe festlegen. \*
 
-<sup>3</sup> Bei besonderen, auf die Gemeinde bezogenen Ereignissen kann der Gemeinderat längere Öffnungszeiten für alle Betriebe in der Gemeinde bewilligen. Die Justiz-, Polizei- und Militärdirektion ist umgehend zu orientieren.
+<sup>3</sup> Bei besonderen, auf die Gemeinde bezogenen Ereignissen kann der Gemeinderat längere Öffnungszeiten für alle Betriebe in der Gemeinde bewilligen. Die Sicherheitsdirektion ist umgehend zu orientieren. \*
 
 ###### § 15 \* …
 
@@ -140,11 +140,13 @@ beschliesst:[^2]
 
 <sup>1</sup> Bei Betrieben oder Anlässen mit Alkoholabgabe müssen mindestens 2 alkoholfreie Kaltgetränke preisgünstiger angeboten werden als das billigste alkoholhaltige Getränk gleicher Menge.
 
-###### § 17 Meldescheine
+###### § 17 Gästekontrolle \*
 
-<sup>1</sup> Die Beherbergungsbetriebe sind verpflichtet, von jedem der bei ihnen logierenden Gäste einen Meldeschein ausfüllen zu lassen und diesen innert 24 Stunden der Polizei Basel-Landschaft zuzuleiten.
+<sup>1</sup> Die Beherbergungsbetriebe sorgen dafür, dass jeder übernachtende Gast und bei Reisegesellschaften die reiseleitende Person einen Meldeschein eigenhändig ausfüllt, unterschreibt und sich dabei durch Vorlage eines gültigen Identitätsdokuments ausweist. \*
 
-<sup>2</sup> Die Gäste sind verpflichtet, die Meldescheine vollständig und wahrheitsgetreu auszufüllen.
+<sup>2</sup> Die Beherbergungsbetriebe sind verpflichtet, die Gästedaten vor unbefugter Einsichtnahme zu schützen und 10 Jahre aufzubewahren. \*
+
+<sup>3</sup> Das Polizeigesetz[^3] regelt die Bearbeitung der Gästedaten. \*
 
 # 3 Abgabe alkoholischer Getränke \*
 
@@ -178,14 +180,14 @@ beschliesst:[^2]
 
 <sup>1</sup> Die Bewilligung wird erteilt:
 
-- a. für Betriebe nach den §§ 4 Absatz 1 Buchstaben a und b sowie 18 von der Justiz-, Polizei- und Militärdirektion.
+- a. \* für Betriebe nach den §§ 4 Absatz 1 Buchstaben a und b sowie 18 von der Sicherheitsdirektion.
 - b. für Anlässe nach § 4 Absatz 1 Buchstabe c von der Gemeinde, in welcher der Anlass stattfinden soll.
 
 ###### § 20 Publikation der Gesuche, Einsprachefrist; Vorentscheid
 
 <sup>1</sup> Gesuche um Bewilligungen nach § 4 Absatz 1 Buchstaben a und b werden im kantonalen Amtsblatt veröffentlicht. Wechselt nur die verantwortliche Person, erfolgt keine Publikation.
 
-<sup>2</sup> Einsprachen sind schriftlich und begründet innert 10 Tagen seit der Publikation bei der Justiz-, Polizei- und Militärdirektion einzureichen.
+<sup>2</sup> Einsprachen sind schriftlich und begründet innert 10 Tagen seit der Publikation bei der Sicherheitsdirektion einzureichen. \*
 
 <sup>3</sup> Über die Einsprachen wird in der Verfügung betreffend Erteilung der Bewilligung entschieden.
 
@@ -223,7 +225,7 @@ beschliesst:[^2]
 
 ###### § 26 Vollzug
 
-<sup>1</sup> Der Vollzug dieses Gesetzes obliegt der Justiz-, Polizei- und Militärdirektion in Zusammenarbeit mit den Gemeinden.
+<sup>1</sup> Der Vollzug dieses Gesetzes obliegt der Sicherheitsdirektion in Zusammenarbeit mit den Gemeinden. \*
 
 <sup>2</sup> Wo die Gemeinde für die Bewilligungserteilung zuständig ist, teilt sie ihre Entscheide auch den mitbefassten kantonalen Behörden mit und ist für den Vollzug besorgt.
 
@@ -237,7 +239,7 @@ beschliesst:[^2]
 
 <sup>2</sup> Die Direktionen informieren sich gegenseitig über alle ihre Entscheide, soweit sie bewilligungsrelevante Aspekte über Wirtspersonen oder gastgewerbliche Räumlichkeiten betreffen.
 
-<sup>3</sup> Die Gemeinden informieren die Justiz-, Polizei- und Militärdirektion über bewilligungsrelevante Vorkommnisse.
+<sup>3</sup> Die Gemeinden informieren die Sicherheitsdirektion über bewilligungsrelevante Vorkommnisse. \*
 
 # 7 Verwaltungsmassnahmen und Strafen
 
@@ -279,17 +281,17 @@ beschliesst:[^2]
 
 ###### § 32 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Das Gesetz vom 26. Februar 1959 über das Gastgewerbe und den Klein- und Mittelhandel mit alkoholhaltigen Getränken (Wirtschaftsgesetz)[^3] und das Dekret vom 30. April 1959 zum Wirtschaftsgesetz[^4] werden aufgehoben.
+<sup>1</sup> Das Gesetz vom 26. Februar 1959 über das Gastgewerbe und den Klein- und Mittelhandel mit alkoholhaltigen Getränken (Wirtschaftsgesetz)[^4] und das Dekret vom 30. April 1959 zum Wirtschaftsgesetz[^5] werden aufgehoben.
 
 ###### § 33 Inkrafttreten
 
-<sup>1</sup> Der Regierungsrat beschliesst das Inkrafttreten dieses Gesetzes[^5].
+<sup>1</sup> Der Regierungsrat beschliesst das Inkrafttreten dieses Gesetzes[^6].
 
 GS 34.1331
 
 # Anhänge
 
-- [Anhang 1: Vademekum](https://bl.clex.ch/api/annex_document_dictionaries/561)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/565)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -307,6 +309,17 @@ GS 34.1331
 | 09.12.2009 | 01.07.2010 | § 18a | eingefügt | GS 37.116 |
 | 09.12.2009 | 01.07.2010 | § 28 Abs. 1, Bst. c. | geändert | GS 37.116 |
 | 29.11.2012 | 01.01.2014 | § 25 | aufgehoben | wg. GS 38.134 |
+| 16.01.2014 | 01.01.2015 | § 14 Abs. 2 | geändert | GS 2014.045 |
+| 16.01.2014 | 01.01.2015 | § 14 Abs. 3 | geändert | GS 2014.045 |
+| 16.01.2014 | 01.01.2015 | § 17 | Titel geändert | GS 2014.045 |
+| 16.01.2014 | 01.01.2015 | § 17 Abs. 1 | geändert | GS 2014.045 |
+| 16.01.2014 | 01.01.2015 | § 17 Abs. 2 | geändert | GS 2014.045 |
+| 16.01.2014 | 01.01.2015 | § 17 Abs. 3 | eingefügt | GS 2014.045 |
+| 16.01.2014 | 01.01.2015 | § 19 Abs. 1, Bst. a. | geändert | GS 2014.045 |
+| 16.01.2014 | 01.01.2015 | § 20 Abs. 2 | geändert | GS 2014.045 |
+| 16.01.2014 | 01.01.2015 | § 26 Abs. 1 | geändert | GS 2014.045 |
+| 16.01.2014 | 01.01.2015 | § 27 Abs. 3 | geändert | GS 2014.045 |
+| 16.01.2014 | 01.01.2015 | Anhang 1 | Name und Inhalt geändert | GS 2014.045 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -314,19 +327,31 @@ GS 34.1331
 |---|---|---|---|---|
 | Erlass | 05.06.2003 | 01.01.2004 | Erstfassung | GS 34.1331 |
 | § 10 | 17.05.2009 | 01.05.2010 | totalrevidiert | GS 36.1163 |
+| § 14 Abs. 2 | 16.01.2014 | 01.01.2015 | geändert | GS 2014.045 |
+| § 14 Abs. 3 | 16.01.2014 | 01.01.2015 | geändert | GS 2014.045 |
 | § 15 | 09.12.2009 | 01.07.2010 | aufgehoben | GS 37.116 |
+| § 17 | 16.01.2014 | 01.01.2015 | Titel geändert | GS 2014.045 |
+| § 17 Abs. 1 | 16.01.2014 | 01.01.2015 | geändert | GS 2014.045 |
+| § 17 Abs. 2 | 16.01.2014 | 01.01.2015 | geändert | GS 2014.045 |
+| § 17 Abs. 3 | 16.01.2014 | 01.01.2015 | eingefügt | GS 2014.045 |
 | Titel 3 | 09.12.2009 | 01.07.2010 | geändert | GS 37.116 |
 | § 18 | 09.12.2009 | 01.07.2010 | Titel geändert | GS 37.116 |
 | § 18 Abs. 1 | 09.12.2009 | 01.07.2010 | geändert | GS 37.116 |
 | § 18 Abs. 3 | 09.12.2009 | 01.07.2010 | geändert | GS 37.116 |
 | § 18a | 09.12.2009 | 01.07.2010 | eingefügt | GS 37.116 |
+| § 19 Abs. 1, Bst. a. | 16.01.2014 | 01.01.2015 | geändert | GS 2014.045 |
+| § 20 Abs. 2 | 16.01.2014 | 01.01.2015 | geändert | GS 2014.045 |
 | § 25 | 29.11.2012 | 01.01.2014 | aufgehoben | wg. GS 38.134 |
+| § 26 Abs. 1 | 16.01.2014 | 01.01.2015 | geändert | GS 2014.045 |
 | § 27 Abs. 1 | 12.03.2009 | 01.01.2011 | geändert | GS 37.108 |
+| § 27 Abs. 3 | 16.01.2014 | 01.01.2015 | geändert | GS 2014.045 |
 | § 28 Abs. 1, Bst. c. | 09.12.2009 | 01.07.2010 | geändert | GS 37.116 |
 | § 29 Abs. 1 | 21.04.2005 | 01.01.2007 | geändert | GS 35.1087 |
+| Anhang 1 | 16.01.2014 | 01.01.2015 | Name und Inhalt geändert | GS 2014.045 |
 
 [^1]: GS 29.276, SGS 100
 [^2]: In der Volksabstimmung vom 30. November 2003 angenommen.
-[^3]: GS 21.425, SGS 540
-[^4]: GS 21.454, SGS 540.1
-[^5]: Vom Regierungsrat am 16. Dezember 2003 auf den 1. Januar 2004 in Kraft gesetzt.
+[^3]: GS 32.778, SGS 700
+[^4]: GS 21.425, SGS 540
+[^5]: GS 21.454, SGS 540.1
+[^6]: Vom Regierungsrat am 16. Dezember 2003 auf den 1. Januar 2004 in Kraft gesetzt.
