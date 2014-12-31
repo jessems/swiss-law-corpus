@@ -4,8 +4,8 @@ sr: "642.124"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/717_717_717"
 title: "Verordnung des EFD vom 10. Dezember 1992 über Fälligkeit und Verzinsung der direkten Bundessteuer"
 lang: "de"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/717_717_717/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-717_717_717-20140101-de-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/717_717_717/20150101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-717_717_717-20150101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ der direkten Bundessteuer
 
 642.124
 
-vom 10. Dezember 1992 (Stand am 1. Januar 2014)
+vom 10. Dezember 1992 (Stand am 1. Januar 2015)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf die Artikel 161–164 und 168 des Bundesgesetzes
@@ -24,6 +24,7 @@ sowie auf Artikel 1 Buchstabe c der Verordnung vom 18. Dezember 19912
 über Kompetenzzuweisungen bei der direkten Bundessteuer
 an das Finanzdepartement,
 verordnet:
+
 Art. 1
 
 Fälligkeiten
@@ -144,11 +145,11 @@ Diese Verordnung tritt am 1. Januar 1995 in Kraft und findet erstmals auf die St
 
 642.124
 
-Fälligkeit und Verzinsung der direkten Bundessteuer
+Fälligkeit und Verzinsung der direkten Bundessteuer. V
 
 Anhang4
 (Art. 3 Abs. 2, 4 Abs. 3 und 5 Abs. 2)
-Für das Kalenderjahr 2014 gelten für den Verzugszins (Art. 3 Abs. 2), den Vergütungszins (Art. 4 Abs. 3) und den Rückerstattungszins (Art. 5 Abs. 2) die Prozentsätze gemäss nachstehender Tabelle5.
+Für das Kalenderjahr 2015 gelten für den Verzugszins (Art. 3 Abs. 2), den Vergütungszins (Art. 4 Abs. 3) und den Rückerstattungszins (Art. 5 Abs. 2) die Prozentsätze gemäss nachstehender Tabelle5.
 Gültig für
 
 Verzugs- und
@@ -159,23 +160,25 @@ Vergütungszins
 für Vorauszahlungen
 (in Prozenten)
 
-2014
-20136
-20127
-20118
-20109
-200910
-200811
-200712
-200613
-200514
-200415
-200316
-200217
+2015
+20146
+20137
+20128
+20119
+201010
+200911
+200812
+200713
+200614
+200515
+200416
+200317
+200218
 
 3,0
 3,0
 3,0
+3,0
 3,5
 3,5
 4,0
@@ -187,6 +190,7 @@ für Vorauszahlungen
 4,0
 4,0
 
+0,25
 0,25
 0,25
 1,0
@@ -202,7 +206,6 @@ für Vorauszahlungen
 1,5
 
 4
-
 5
 6
 7
@@ -216,15 +219,15 @@ für Vorauszahlungen
 15
 16
 17
+18
 
-Eingefügt durch Ziff. I der V des EFD vom 29. Nov. 1994 (AS 1994 2786). Fassung
-gemäss Ziff. I der V des EFD vom 27. Sept. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 3507).
+Eingefügt durch Ziff. I der V des EFD vom 29. Nov. 1994 (AS 1994 2786). Fassung gemäss Ziff. I der V des EFD vom 19. Aug. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 2751).
 Die Tabelle enthält pro memoria auch früher festgelegte, noch häufig zur Anwendung
 gelangende Zinssätze.
+Änderung vom 27. Sept. 2013, AS 2013 3507
 Änderung vom 21. Sept. 2012, AS 2012 5425
 Änderung vom 29. Sept. 2011, AS 2011 4545
-Änderung vom 23. Nov. 2010, AS 2010 5189
+Änderung vom 5. Nov. 2010, AS 2010 5189
 Änderung vom 22. Sept. 2009, AS 2009 5397
 Änderung vom 18. Nov. 2008, AS 2008 5735
 Änderung vom 17. Sept. 2007, AS 2007 4701
