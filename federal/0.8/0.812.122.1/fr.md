@@ -4,8 +4,8 @@ sr: "0.812.122.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238"
 title: "Convention du 16 novembre 1989 contre le dopage (avec annexe)"
 lang: "fr"
-version: "2014-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238/20140901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1238_1238_1238-20140901-fr-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1238_1238_1238-20150101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Approuvée par l’Assemblée fédérale le 22 septembre 19921
 Instrument de ratification déposé par la Suisse le 5 novembre 1992
 Entrée en vigueur pour la Suisse le 1er janvier 1993
 
-(Etat le 1er septembre 2014)
+(Etat le 1er janvier 2015)
 
 Préambule
 Les Etats membres du Conseil de l’Europe, les autres Etats parties à la Convention
@@ -560,14 +560,14 @@ Conv. contre le dopage
 0.812.122.1
 Annexe4
 
-La liste des interdictions 2014/Code mondial antidopage:
+La liste des interdictions 2015/Code mondial antidopage:
 substances et méthodes interdites en permanence
 (en et hors compétition)
 
 4
 
-Cette annexe n’est publiée ni au RO ni au RS. Elle peut être obtenue auprès de l’Office
-fédéral du sport, 2532 Macolin (voir RO 2013 841, 2014 895 2945).
+Cette annexe et ses mod. ne sont pas publiées ni au RO (RO 2015 413). L’annexe peut
+être obtenue auprès de l’Office fédéral du sport, 2532 Macolin
 
 11
 
@@ -773,9 +773,9 @@ Monaco
 
 Entrée en vigueur
 
-RO 1995 4421, 1998 880, 1999 2857, 2000 2584, 2002 473, 2003 2371, 2004 1307, 2005
-1007, 2007 4465, 2009 1133 et 2012 433. Une version du champ d’application mise à
-jour est publiée sur le site web du DFAE (www.dfae.admin.ch/traites).
+RO 1995 4421, 1998 880, 1999 2857, 2000 2584, 2002 473, 2003 2371, 2004 1307,
+2005 1007, 2007 4465, 2009 1133 et 2012 433. Une version du champ d’application mise
+à jour est publiée sur le site web du DFAE (www.dfae.admin.ch/traites).
 
 0.812.122.1
 
@@ -790,6 +790,8 @@ succession (S)
 Signature sans
 réserve de ratification
 (Si)
+
+Entrée en vigueur
 
 Monténégro
 Norvège
@@ -911,20 +913,13 @@ Ukraine
 1994
 2002
 
-*
-
-a
-b
-
-Entrée en vigueur
-
-Réserves et déclarations.
+* Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et
 en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies:
 http://untreaty.un.org/ ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
-La convention ne s’applique pas au Grœnland, ni aux Iles Féroé
-Pour le Royaume en Europe
+a La convention ne s’applique pas au Grœnland, ni aux Iles Féroé
+b Pour le Royaume en Europe
 
 13
 
