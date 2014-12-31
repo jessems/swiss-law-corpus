@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/736"
 title: "Bundesgesetz vom 22. Juni 2007 über die Eidgenössische Finanzmarktaufsicht (Finanzmarktaufsichtsgesetz, FINMAG)"
 short: "FINMAG"
 lang: "de"
-version: "2013-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/736/20130701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-736-20130701-de-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/736/20150101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-736-20150101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 956.1
 
 (Finanzmarktaufsichtsgesetz, FINMAG)
-vom 22. Juni 2007 (Stand am 1. Juli 2013)
+vom 22. Juni 2007 (Stand am 1. Januar 2015)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 95 und 98 der Bundesverfassung1,
@@ -105,16 +105,13 @@ Beaufsichtigte
 Der Finanzmarktaufsicht unterstehen:
 a.
 
-die Personen, die nach den Finanzmarktgesetzen eine Bewilligung, eine Anerkennung, eine Zulassung oder eine Registrierung der Finanzmarktaufsichtsbehörde benötigen;
+die Personen, die nach den Finanzmarktgesetzen eine Bewilligung, eine Anerkennung, eine Zulassung oder eine Registrierung der Finanzmarktaufsichtsbehörde benötigen; und
 
 b.
 
-die kollektiven Kapitalanlagen; und
+die kollektiven Kapitalanlagen;
 
-c.
-
-die Prüfgesellschaften.
-
+c.11 …
 Art. 4
 
 Rechtsform, Sitz und Name
@@ -149,10 +146,14 @@ nimmt die internationalen Aufgaben wahr, die mit ihrer Aufsichtstätigkeit
 zusammenhängen.
 
 10
+11
 
 2
 
 Eingefügt durch Art. 46 des BG vom 15. Juni 2012 über die internationale Quellenbesteuerung, in Kraft seit 20. Dez. 2012 (AS 2013 27; BBl 2012 4943).
+Aufgehoben durch Anhang Ziff. 8 des BG vom 20. Juni 2014 (Bündelung der Aufsicht
+über Revisionsunternehmen und Prüfgesellschaften), mit Wirkung seit 1. Jan. 2015
+(AS 2014 4073; BBl 2013 6857).
 
 Finanzmarktaufsichtsgesetz
 
@@ -287,7 +288,7 @@ gewählt; jedes Mitglied kann zweimal wiedergewählt werden.
 
 Vertretung beider Geschlechter. Er bestimmt die Präsidentin oder den Präsidenten
 und die Vizepräsidentin oder den Vizepräsidenten. Er legt die Entschädigungen fest.
-Artikel 6a des Bundespersonalgesetzes vom 24. März 200011 gilt sinngemäss.
+Artikel 6a des Bundespersonalgesetzes vom 24. März 200012 gilt sinngemäss.
 4 Die Präsidentin oder der Präsident darf weder eine andere wirtschaftliche Tätigkeit
 
 ausüben noch ein eidgenössisches oder kantonales Amt bekleiden, es sei denn, dies
@@ -320,7 +321,7 @@ Sie erfüllt alle Aufgaben, die nicht einem anderen Organ zugewiesen sind.
 
 3 Das Organisationsreglement regelt die Einzelheiten.
 
-11
+12
 
 4
 
@@ -346,12 +347,12 @@ Revisionsstelle
 
 Die Eidgenössische Finanzkontrolle ist die externe Revisionsstelle und erstattet dem
 Verwaltungsrat und dem Bundesrat über das Ergebnis ihrer Prüfung Bericht.
-Art. 1312
+Art. 1313
 
 Personal
 
 1 Die FINMA stellt ihr Personal öffentlich-rechtlich an.
-2 Artikel 6a des Bundespersonalgesetzes vom 24. März 200013 gilt sinngemäss.
+2 Artikel 6a des Bundespersonalgesetzes vom 24. März 200014 gilt sinngemäss.
 3 Die berufliche Vorsorge des Personals richtet sich nach der Gesetzgebung über die
 
 Pensionskasse des Bundes.
@@ -382,17 +383,19 @@ nisses oder der Zugehörigkeit zu einem Organ der FINMA bestehen.
 tigung der FINMA bei Einvernahmen und in Gerichtsverfahren als Partei, Zeuginnen und Zeugen oder Sachverständige nicht über Wahrnehmungen äussern, die sie
 bei der Erfüllung ihrer Aufgaben gemacht haben und die sich auf ihre amtlichen
 Aufgaben beziehen.
-4 Dem Amtsgeheimnis unterstehen auch alle von der FINMA Beauftragten (Unter-
+4 Dem Amtsgeheimnis unterstehen auch alle von der FINMA Beauftragten (Prüf-
 
-suchungsbeauftragte, Sanierungsbeauftragte, Liquidatoren, Sachwalter, beigezogene
-Dritte).
-
-12
+beauftragte, Untersuchungsbeauftragte, Sanierungsbeauftragte, Liquidatoren, Sachwalter).15
 13
+14
+15
 
 Fassung gemäss Anhang Ziff. 4 des BG vom 14. Dez. 2012, in Kraft seit 1. Juli 2013
 (AS 2013 1493; BBl 2011 6703).
 SR 172.220.1
+Fassung gemäss Anhang Ziff. 8 des BG vom 20. Juni 2014 (Bündelung der Aufsicht über
+Revisionsunternehmen und Prüfgesellschaften), in Kraft seit 1. Jan. 2015
+(AS 2014 4073; BBl 2013 6857).
 
 5
 
@@ -414,44 +417,41 @@ gedeckt sind.
 
 a.
 
-Für die Beaufsichtigten nach dem Bankengesetz vom 8. November 193414,
-dem Börsengesetz vom 24. März 199515 und dem Pfandbriefgesetz vom
-25. Juni 193016 sind Bilanzsumme und Effektenumsatz massgebend.
+Für die Beaufsichtigten nach dem Bankengesetz vom 8. November 193416,
+dem Börsengesetz vom 24. März 199517 und dem Pfandbriefgesetz vom
+25. Juni 193018 sind Bilanzsumme und Effektenumsatz massgebend.
 
 b.
 
 Für die Beaufsichtigten nach dem Kollektivanlagengesetz vom 23. Juni
-200617 sind die Höhe des verwalteten Vermögens, der Bruttoertrag und die
+200619 sind die Höhe des verwalteten Vermögens, der Bruttoertrag und die
 Betriebsgrösse massgebend.
 
 c.
 
 Für ein Versicherungsunternehmen nach dem Versicherungsaufsichtsgesetz
-vom 17. Dezember 200418 ist sein Anteil an den gesamten Prämieneinnahmen aller Versicherungsunternehmen massgebend; für Versicherungsvermittlerinnen und -vermittler nach Artikel 43 Absatz 1 des Versicherungsaufsichtsgesetzes vom 17. Dezember 2004 sind ihre Anzahl und die
+vom 17. Dezember 200420 ist sein Anteil an den gesamten Prämieneinnahmen aller Versicherungsunternehmen massgebend; für Versicherungsvermittlerinnen und -vermittler nach Artikel 43 Absatz 1 des Versicherungsaufsichtsgesetzes vom 17. Dezember 2004 sind ihre Anzahl und die
 Betriebsgrösse massgebend.
 
 d.
 
 Für die Selbstregulierungsorganisationen nach dem Geldwäschereigesetz
-vom 10. Oktober 199719 sind Bruttoertrag und Anzahl Mitglieder massgebend; für die der FINMA direkt unterstellten Finanzintermediäre nach Artikel 2 Absatz 3 des Geldwäschereigesetzes vom 10. Oktober 1997 sind
+vom 10. Oktober 199721 sind Bruttoertrag und Anzahl Mitglieder massgebend; für die der FINMA direkt unterstellten Finanzintermediäre nach Artikel 2 Absatz 3 des Geldwäschereigesetzes vom 10. Oktober 1997 sind
 Bruttoertrag und Betriebsgrösse massgebend.
 
-e.
-
-Für die Prüfgesellschaften, die diesem Gesetz unterstehen, sind die bei der
-Prüfung von Beaufsichtigten erzielten Honorare massgebend.
-
+e.22 …
 3 Der Bundesrat kann die Aufteilung der Aufsichtsabgabe in eine fixe Grundabgabe
 
 und eine variable Zusatzabgabe vorsehen.
 4 Er regelt die Einzelheiten, namentlich:
 
-14
-15
 16
 17
 18
 19
+20
+21
+22
 
 6
 
@@ -466,13 +466,15 @@ die Aufsichtsbereiche nach Absatz 1; und
 c.
 
 die Aufteilung der durch die Aufsichtsabgabe zu finanzierenden Kosten unter den Aufsichtsbereichen.
-
 SR 952.0
 SR 954.1
 SR 211.423.4
 SR 951.31
 SR 961.01
 SR 955.0
+Aufgehoben durch Anhang Ziff. 8 des BG vom 20. Juni 2014 (Bündelung der Aufsicht
+über Revisionsunternehmen und Prüfgesellschaften), mit Wirkung seit 1. Jan. 2015
+(AS 2014 4073; BBl 2013 6857).
 
 Finanzmarktaufsichtsgesetz
 
@@ -516,12 +518,9 @@ Art. 19
 
 Verantwortlichkeit
 
-1 Die
+1 Die Verantwortlichkeit der FINMA, ihrer Organe, ihres Personals sowie der von
 
-Verantwortlichkeit der FINMA, ihrer Organe, ihres Personals sowie der
-von der FINMA Beauftragten richtet sich unter Vorbehalt von Absatz 2 nach dem
-Verantwortlichkeitsgesetz vom 14. März 195820. Die Verantwortlichkeit der privatrechtlich eingesetzten Prüfgesellschaften richtet sich nach den Bestimmungen des
-Aktienrechts (Obligationenrecht21 Art. 752–760).
+der FINMA Beauftragten richtet sich unter Vorbehalt von Absatz 2 nach dem Verantwortlichkeitsgesetz vom 14. März 195823.24
 2 Die FINMA und die von ihr Beauftragten haften nur, wenn:
 
 a.
@@ -542,12 +541,16 @@ meinden befreit.
 2 Vorbehalten bleibt das Bundesrecht über:
 
 a.
-20
-21
+
+23
+24
 
 die Mehrwertsteuer;
+
 SR 170.32
-SR 220
+Fassung gemäss Anhang Ziff. 8 des BG vom 20. Juni 2014 (Bündelung der Aufsicht über
+Revisionsunternehmen und Prüfgesellschaften), in Kraft seit 1. Jan. 2015
+(AS 2014 4073; BBl 2013 6857).
 
 7
 
@@ -623,80 +626,87 @@ Finanzmarktaufsichtsgesetz
 
 3. Kapitel: Aufsichtsinstrumente
 1. Abschnitt: Prüfung
-Art. 24
+Art. 2425
 
 Grundsatz
 
-1 Die
+1 Die FINMA kann nach Massgabe der Finanzmarktgesetze (Art. 1 Abs. 1) die
 
-FINMA führt nach Massgabe der Finanzmarktgesetze die Prüfung selbst,
-durch von ihr beigezogene Dritte oder durch von den Beaufsichtigten beauftragte
-Prüfgesellschaften aus.
-
-2 Die Beaufsichtigten tragen die Kosten der Prüfung.
-
-Art. 25
-
-Pflichten der geprüften Beaufsichtigten
-
-1 Wird nach den Finanzmarktgesetzen eine Prüfgesellschaft eingesetzt oder werden
-
-Dritte beigezogen, so haben die Beaufsichtigten diesen alle Auskünfte zu erteilen
-und Unterlagen herauszugeben, die sie zur Erfüllung ihrer Aufgaben benötigen.
-2 Die Wahl einer Prüfgesellschaft bedarf der Genehmigung durch die FINMA.
-
-Art. 26
-
-Zulassungsvoraussetzungen
-
-1 Eine Prüfgesellschaft wird zugelassen, wenn sie:
-
+Prüfung der Beaufsichtigten selbst ausführen oder sie ausführen lassen durch:
 a.
 
-nach dem Revisionsaufsichtsgesetz vom 16. Dezember 200522 beaufsichtigt
-ist;
+von den Beaufsichtigten beauftragte und der Eidgenössischen Revisionsaufsichtsbehörde nach Artikel 9a des Revisionsaufsichtsgesetzes vom
+16. Dezember 200526 zugelassene Prüfgesellschaften; oder
 
 b.
 
-für die Prüfungen nach den Finanzmarktgesetzen ausreichend organisiert ist;
-und
+Prüfbeauftragte gemäss Artikel 24a.
 
-c.
+2 Die Prüfung orientiert sich insbesondere an den Risiken, die vom Beaufsichtigten
 
-keine nach den Finanzmarktgesetzen bewilligungspflichtige Tätigkeit ausübt.
+für die Gläubigerinnen und Gläubiger, die Anlegerinnen und Anleger, die Versicherten und an der Funktionsfähigkeit der Finanzmärkte ausgehen können. Doppelspurigkeiten bei der Prüfung sind so weit möglich zu vermeiden.
+3 Für die Geheimhaltung durch die Prüfgesellschaften gilt Artikel 730b Absatz 2 des
 
-2 Leitende Prüferinnen und Prüfer werden zugelassen, wenn sie:
+Obligationenrechts27 sinngemäss.
+4 Der Bundesrat regelt bei der Prüfung gemäss Absatz 1 Buchstabe a die Grundzüge
 
-a.
+für den Inhalt und die Durchführung der Prüfung sowie die Form der Berichterstattung. Er kann die FINMA ermächtigen, Ausführungsbestimmungen zu technischen
+Angelegenheiten zu erlassen.
+5 Die Beaufsichtigten tragen die Kosten der Prüfung.
 
-als Revisionsexpertinnen oder -experten nach Artikel 4 des Revisionsaufsichtsgesetzes vom 16. Dezember 2005 zugelassen sind; und
+Art. 24a28
 
-b.
+Prüfbeauftragte
 
-das nötige Fachwissen für die Prüfung nach einem der Finanzmarktgesetze
-aufweisen.
+1 Die FINMA kann eine unabhängige und fachkundige Person beauftragen, Prüfun-
 
-3 Die Prüfungen sind mit der Sorgfalt einer ordentlichen und sachkundigen Prüferin
+gen bei Beaufsichtigten durchzuführen.
+2 Sie umschreibt in der Einsetzungsverfügung die Aufgaben der oder des Prüfbeauf-
 
-oder eines ordentlichen und sachkundigen Prüfers durchzuführen.
-Art. 27
+tragten.
+3 Die Kosten der oder des Prüfbeauftragten tragen die Beaufsichtigten.
 
-Berichterstattung und Massnahmen
+25
 
-1 Die Prüfgesellschaft erstattet dem obersten Leitungsorgan der oder des geprüften
+26
+27
+28
 
-Beaufsichtigten sowie der FINMA Bericht über ihre Prüfungen.
-
-22
-
+Fassung gemäss Anhang Ziff. 8 des BG vom 20. Juni 2014 (Bündelung der Aufsicht über
+Revisionsunternehmen und Prüfgesellschaften), in Kraft seit 1. Jan. 2015
+(AS 2014 4073; BBl 2013 6857).
 SR 221.302
+SR 220
+Eingefügt durch Anhang Ziff. 8 des BG vom 20. Juni 2014 (Bündelung der Aufsicht über
+Revisionsunternehmen und Prüfgesellschaften), in Kraft seit 1. Jan. 2015
+(AS 2014 4073; BBl 2013 6857).
 
 9
 
 956.1
+Art. 2529
 
 Finanzmarktaufsicht
 
+Pflichten der geprüften Beaufsichtigten
+
+1 Wird eine Prüfgesellschaft zur Prüfung eingesetzt oder zieht die FINMA eine
+
+Prüfungsbeauftragte oder einen Prüfbeauftragten bei, so haben die Beaufsichtigten
+dieser oder diesem alle Auskünfte zu erteilen und Unterlagen herauszugeben, die sie
+oder er zur Erfüllung ihrer oder seiner Aufgaben benötigen.
+2 Die oder der Beaufsichtigte hat die FINMA über die Wahl einer Prüfgesellschaft
+zu informieren.
+
+Art. 2630
+Art. 27
+
+Berichterstattung und Massnahmen
+
+1 Die Prüfgesellschaft erstattet der FINMA Bericht über ihre Prüfungen. Die Prüfge-
+
+sellschaft stellt den Bericht dem obersten Leitungsorgan der oder des geprüften
+Beaufsichtigten zur Verfügung.31
 2 Stellt
 
 sie Verletzungen aufsichtsrechtlicher Bestimmungen oder sonstige Missstände fest, so setzt sie der oder dem geprüften Beaufsichtigten eine angemessene
@@ -710,15 +720,58 @@ Art. 28
 
 Aufsicht über die Prüfgesellschaften
 
-1 Die FINMA überprüft die Erfüllung der Zulassungsvoraussetzungen nach diesem
-
-Gesetz und die Prüftätigkeit der Prüfgesellschaften bei den Beaufsichtigten nach den
-Finanzmarktgesetzen.
+1 …32
 2 Die FINMA und die Eidgenössische Revisionsaufsichtsbehörde erteilen einander
 
 alle Auskünfte und übermitteln alle Unterlagen, die sie für die Durchsetzung der
-jeweiligen Gesetzgebung benötigen. Sie koordinieren ihre Aufsichtstätigkeiten, um
-Doppelspurigkeiten zu vermeiden.
+jeweiligen Gesetzgebung benötigen.33
+
+29
+
+30
+
+31
+
+32
+
+33
+
+10
+
+Fassung gemäss Anhang Ziff. 8 des BG vom 20. Juni 2014 (Bündelung der Aufsicht über
+Revisionsunternehmen und Prüfgesellschaften), in Kraft seit 1. Jan. 2015
+(AS 2014 4073; BBl 2013 6857).
+Aufgehoben durch Anhang Ziff. 8 des BG vom 20. Juni 2014 (Bündelung der Aufsicht
+über Revisionsunternehmen und Prüfgesellschaften), mit Wirkung seit 1. Jan. 2015
+(AS 2014 4073; BBl 2013 6857).
+Fassung gemäss Anhang Ziff. 8 des BG vom 20. Juni 2014 (Bündelung der Aufsicht über
+Revisionsunternehmen und Prüfgesellschaften), in Kraft seit 1. Jan. 2015
+(AS 2014 4073; BBl 2013 6857).
+Aufgehoben durch Anhang Ziff. 8 des BG vom 20. Juni 2014 (Bündelung der Aufsicht
+über Revisionsunternehmen und Prüfgesellschaften), mit Wirkung seit 1. Jan. 2015
+(AS 2014 4073; BBl 2013 6857).
+Fassung gemäss Anhang Ziff. 8 des BG vom 20. Juni 2014 (Bündelung der Aufsicht über
+Revisionsunternehmen und Prüfgesellschaften), in Kraft seit 1. Jan. 2015
+(AS 2014 4073; BBl 2013 6857).
+
+Finanzmarktaufsichtsgesetz
+
+Art. 28a34
+
+956.1
+
+Wahl und Wechsel der Prüfgesellschaft
+
+1 Für die Prüfung im Rahmen eines Bewilligungsverfahrens sowie für die übrigen
+
+Prüfungen sind zwei unterschiedliche Prüfgesellschaften zu beauftragen.
+2 Die FINMA kann in begründeten Fällen vom Beaufsichtigten den Wechsel der
+
+Prüfgesellschaft verlangen.
+3 Die
+
+FINMA informiert die Eidgenössische Revisionsaufsichtsbehörde vor der
+Anordnung eines Wechsels nach Absatz 2.
 
 2. Abschnitt: Weitere Aufsichtsinstrumente
 Art. 29
@@ -730,10 +783,10 @@ Auskunfts- und Meldepflicht
 ziert oder massgebend an den Beaufsichtigten beteiligte Personen und Unternehmen
 müssen der FINMA alle Auskünfte erteilen und Unterlagen herausgeben, die sie zur
 Erfüllung ihrer Aufgaben benötigt.
-2 Die
+2 Die Beaufsichtigten und die Prüfgesellschaften, die bei ihnen Prüfungen durch-
 
-Beaufsichtigten müssen der FINMA zudem unverzüglich Vorkommnisse
-melden, die für die Aufsicht von wesentlicher Bedeutung sind.
+führen, müssen der FINMA zudem unverzüglich Vorkommnisse melden, die für die
+Aufsicht von wesentlicher Bedeutung sind.35
 Art. 30
 
 Anzeige der Eröffnung eines Verfahrens
@@ -755,13 +808,23 @@ Ergibt das Verfahren, dass die oder der Beaufsichtigte aufsichtsrechtliche Besti
 des ordnungsgemässen Zustandes mehr angeordnet werden, so kann die FINMA
 eine Feststellungsverfügung erlassen.
 
-10
+34
 
-Finanzmarktaufsichtsgesetz
+35
 
-Art. 33
+Eingefügt durch Anhang Ziff. 8 des BG vom 20. Juni 2014 (Bündelung der Aufsicht über
+Revisionsunternehmen und Prüfgesellschaften), in Kraft seit 1. Jan. 2015
+(AS 2014 4073; BBl 2013 6857).
+Fassung gemäss Anhang Ziff. 8 des BG vom 20. Juni 2014 (Bündelung der Aufsicht über
+Revisionsunternehmen und Prüfgesellschaften), in Kraft seit 1. Jan. 2015
+(AS 2014 4073; BBl 2013 6857).
+
+11
 
 956.1
+Art. 33
+
+Finanzmarktaufsicht
 
 Berufsverbot
 
@@ -798,7 +861,7 @@ aufsichtsrechtlicher Bestimmungen einen Verlust vermieden hat.
 
 unverhältnismässigem Aufwand ermitteln, so kann die FINMA ihn schätzen.
 4 Das Recht zur Einziehung verjährt nach sieben Jahren.
-5 Die strafrechtliche Einziehung nach den Artikeln 70–72 des Strafgesetzbuches23
+5 Die strafrechtliche Einziehung nach den Artikeln 70–72 des Strafgesetzbuches36
 
 geht der Einziehung nach dieser Bestimmung vor.
 6 Die eingezogenen Vermögenswerte gehen an den Bund, soweit sie nicht Geschä-
@@ -817,15 +880,15 @@ abzuklären oder von ihr angeordnete aufsichtsrechtliche Massnahmen umzusetzen
 
 suchungsbeauftragten. Sie legt fest, in welchem Umfang die oder der Untersuchungsbeauftragte an Stelle der Organe der Beaufsichtigten handeln darf.
 
-23
+36
+
+12
 
 SR 311.0
 
-11
+Finanzmarktaufsichtsgesetz
 
 956.1
-
-Finanzmarktaufsicht
 
 3 Die Beaufsichtigten haben der oder dem Untersuchungsbeauftragten Zutritt zu
 
@@ -879,13 +942,12 @@ und die Herausgabe von Akten gegenüber Strafverfolgungsbehörden und anderen
 inländischen Behörden verweigern, soweit:
 a.
 
-12
-
 die Informationen und die Akten ausschliesslich der internen Meinungsbildung dienen;
-
-Finanzmarktaufsichtsgesetz
+13
 
 956.1
+
+Finanzmarktaufsicht
 
 b.
 
@@ -934,26 +996,28 @@ den weitergeleitet werden sollen und die Rechtshilfe in Strafsachen ausgeschloss
 wäre. Sie entscheidet im Einvernehmen mit dem Bundesamt für Justiz.
 4 Betreffen die von der FINMA zu übermittelnden Informationen einzelne Kunden,
 
-so ist das Bundesgesetz vom 20. Dezember 196824 über das Verwaltungsverfahren
+so ist das Bundesgesetz vom 20. Dezember 196837 über das Verwaltungsverfahren
 anwendbar.
 Art. 43
 
 Grenzüberschreitende Prüfungen
 
-1 Die FINMA kann zur Durchsetzung der Finanzmarktgesetze direkte Prüfungen bei
+1 Die FINMA kann zur Durchsetzung der Finanzmarktgesetze (Art. 1 Abs. 1) direkte
 
-ausländischen Niederlassungen von Beaufsichtigten, für deren konsolidierte Aufsicht sie im Rahmen der Herkunftslandkontrolle verantwortlich ist, selber vornehmen oder durch Prüfgesellschaften oder beigezogene Dritte vornehmen lassen.
+Prüfungen bei ausländischen Niederlassungen von Beaufsichtigten, für deren konsolidierte Aufsicht sie im Rahmen der Herkunftslandkontrolle verantwortlich ist,
 
-24
+37
+
+14
 
 SR 172.021
 
-13
+Finanzmarktaufsichtsgesetz
 
 956.1
 
-Finanzmarktaufsicht
-
+selber vornehmen oder durch Prüfgesellschaften oder Prüfbeauftragte vornehmen
+lassen.38
 2 Sie
 
 darf ausländischen Finanzmarktaufsichtsbehörden direkte Prüfungen bei
@@ -997,14 +1061,17 @@ nachkommt.
 
 FINMA kann die ausländischen Finanzmarktaufsichtsbehörden bei ihren
 direkten Prüfungen in der Schweiz begleiten oder durch eine Prüfgesellschaft oder
-beigezogene Dritte begleiten lassen. Die betroffenen Beaufsichtigten können eine
-Begleitung verlangen.
+eine Prüfbeauftragte oder einen Prüfungsbeauftragten begleiten lassen. Die betroffenen Beaufsichtigten können eine Begleitung verlangen.39
 
 5 Die nach schweizerischem Recht organisierten Niederlassungen haben den zustän-
 
 digen ausländischen Finanzmarktaufsichtsbehörden und der FINMA die zur Durchführung der direkten Prüfungen oder der Amtshilfe durch die FINMA notwendigen
 Auskünfte zu erteilen und Einsicht in ihre Bücher zu gewähren.
 6 Als Niederlassungen gelten:
+
+38
+
+39
 
 a.
 
@@ -1014,6 +1081,19 @@ b.
 
 andere Unternehmungen, soweit ihre Tätigkeit von einer Finanzmarktaufsichtsbehörde in die konsolidierte Aufsicht einbezogen wird.
 
+Fassung gemäss Anhang Ziff. 8 des BG vom 20. Juni 2014 (Bündelung der Aufsicht über
+Revisionsunternehmen und Prüfgesellschaften), in Kraft seit 1. Jan. 2015
+(AS 2014 4073; BBl 2013 6857).
+Fassung gemäss Anhang Ziff. 8 des BG vom 20. Juni 2014 (Bündelung der Aufsicht über
+Revisionsunternehmen und Prüfgesellschaften), in Kraft seit 1. Jan. 2015
+(AS 2014 4073; BBl 2013 6857).
+
+15
+
+956.1
+
+Finanzmarktaufsicht
+
 4. Kapitel: Strafbestimmungen
 Art. 44
 
@@ -1022,15 +1102,7 @@ oder Registrierung
 
 1 Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer vorsätzlich
 
-ohne Bewilligung, Anerkennung, Zulassung oder Registrierung eine nach den Fi-
-
-14
-
-Finanzmarktaufsichtsgesetz
-
-956.1
-
-nanzmarktgesetzen bewilligungs-, anerkennungs-, zulassungs- oder registrierungspflichtige Tätigkeit ausübt.
+ohne Bewilligung, Anerkennung, Zulassung oder Registrierung eine nach den Finanzmarktgesetzen bewilligungs-, anerkennungs-, zulassungs- oder registrierungspflichtige Tätigkeit ausübt.
 2 Wer fahrlässig handelt, wird mit Busse bis zu 250 000 Franken bestraft.
 3 Im Fall einer Wiederholung innert fünf Jahren nach der rechtskräftigen Verurtei-
 
@@ -1049,16 +1121,14 @@ Beauftragten oder einem Beauftragten falsche Auskünfte erteilt.
 lung beträgt die Geldstrafe mindestens 45 Tagessätze.
 Art. 46
 
-Pflichtverletzungen der Prüfgesellschaften oder der Beauftragten
+Pflichtverletzungen der Beauftragten40
 
 1 Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer vorsätzlich
 
-als Prüferin oder Prüfer beziehungsweise als Beauftragte oder Beauftragter die
-aufsichtsrechtlichen Bestimmungen grob verletzt, indem sie oder er:
-a.
-
-im Prüfbericht wesentliche falsche Angaben macht oder wesentliche Tatsachen verschweigt;
-
+als Beauftragte oder Beauftragter die aufsichtsrechtlichen Bestimmungen grob
+verletzt, indem sie oder er:41
+a.42 im Bericht wesentliche falsche Angaben macht oder wesentliche Tatsachen
+verschweigt;
 b.
 
 eine vorgeschriebene Meldung an die FINMA nicht erstattet; oder
@@ -1071,7 +1141,30 @@ eine Aufforderung nach Artikel 27 an die oder den geprüften Beaufsichtigten unt
 3 Im Fall einer Wiederholung innert fünf Jahren nach der rechtskräftigen Verurtei-
 
 lung beträgt die Geldstrafe mindestens 45 Tagessätze.
+
+40
+
+41
+
+42
+
+16
+
+Fassung gemäss Anhang Ziff. 8 des BG vom 20. Juni 2014 (Bündelung der Aufsicht über
+Revisionsunternehmen und Prüfgesellschaften), in Kraft seit 1. Jan. 2015
+(AS 2014 4073; BBl 2013 6857).
+Fassung gemäss Anhang Ziff. 8 des BG vom 20. Juni 2014 (Bündelung der Aufsicht über
+Revisionsunternehmen und Prüfgesellschaften), in Kraft seit 1. Jan. 2015
+(AS 2014 4073; BBl 2013 6857).
+Fassung gemäss Anhang Ziff. 8 des BG vom 20. Juni 2014 (Bündelung der Aufsicht über
+Revisionsunternehmen und Prüfgesellschaften), in Kraft seit 1. Jan. 2015
+(AS 2014 4073; BBl 2013 6857).
+
+Finanzmarktaufsichtsgesetz
+
 Art. 47
+
+956.1
 
 Prüfung der Jahresrechnung
 
@@ -1091,13 +1184,6 @@ die Pflichten, die ihm oder ihr gegenüber der Prüfgesellschaft oder gegenüber
 3 Im Fall einer Wiederholung innert fünf Jahren nach der rechtskräftigen Verurtei-
 
 lung beträgt die Geldstrafe mindestens 45 Tagessätze.
-
-15
-
-956.1
-
-Finanzmarktaufsicht
-
 Art. 48
 
 Missachten von Verfügungen der FINMA
@@ -1111,7 +1197,7 @@ Widerhandlungen in Geschäftsbetrieben
 
 Von der Ermittlung der strafbaren Personen kann Umgang genommen und an ihrer
 Stelle der Geschäftsbetrieb zur Bezahlung der Busse verurteilt werden (Art. 7 des
-BG vom 22. März 197425 über das Verwaltungsstrafrecht), wenn:
+BG vom 22. März 197443 über das Verwaltungsstrafrecht), wenn:
 a.
 
 die Ermittlung der Personen, die nach Artikel 6 des Bundesgesetzes vom
@@ -1128,16 +1214,28 @@ Zuständigkeit
 
 1 Für die Widerhandlungen gegen die Strafbestimmungen dieses Gesetzes oder der
 
-Finanzmarktgesetze ist das Bundesgesetz vom 22. März 197426 über das Verwaltungsstrafrecht anwendbar, soweit das vorliegende Gesetz oder die Finanzmarktgesetze nichts anderes bestimmen. Verfolgende und urteilende Behörde ist das
+Finanzmarktgesetze ist das Bundesgesetz vom 22. März 197444 über das Verwaltungsstrafrecht anwendbar, soweit das vorliegende Gesetz oder die Finanzmarktgesetze nichts anderes bestimmen. Verfolgende und urteilende Behörde ist das
 Eidgenössische Finanzdepartement.
 2 Ist
 
 die gerichtliche Beurteilung verlangt worden oder hält das Eidgenössische
 Finanzdepartement die Voraussetzungen für eine Freiheitsstrafe oder eine freiheitsentziehende Massnahme für gegeben, so untersteht die strafbare Handlung der
 Bundesgerichtsbarkeit. In diesem Fall überweist das Eidgenössische Finanzdepartement die Akten der Bundesanwaltschaft zuhanden des Bundesstrafgerichts. Die
+
+43
+44
+
+SR 313.0
+SR 313.0
+
+17
+
+956.1
+
+Finanzmarktaufsicht
+
 Überweisung gilt als Anklage. Die Artikel 73–83 des Bundesgesetzes vom 22. März
 1974 über das Verwaltungsstrafrecht gelten sinngemäss.
-
 3 Die Vertreterin oder der Vertreter der Bundesanwaltschaft und des Eidgenössi-
 
 schen Finanzdepartements müssen zur Hauptverhandlung nicht persönlich erscheinen.
@@ -1149,18 +1247,6 @@ Vereinigung der Strafverfolgung
 
 departements als auch der Bundesgerichtsbarkeit oder der kantonalen Gerichtsbarkeit gegeben, so kann das Eidgenössische Finanzdepartement die Vereinigung der
 Strafverfolgung in der Hand der bereits mit der Sache befassten Strafverfolgungsbehörde anordnen, sofern ein enger Sachzusammenhang besteht, die Sache noch
-25
-26
-
-16
-
-SR 313.0
-SR 313.0
-
-Finanzmarktaufsichtsgesetz
-
-956.1
-
 nicht beim urteilenden Gericht hängig ist und die Vereinigung das laufende Verfahren nicht in unvertretbarem Masse verzögert.
 2 Über Anstände zwischen dem Eidgenössischen Finanzdepartement und der Bun-
 
@@ -1179,7 +1265,7 @@ Art. 53
 Verwaltungsverfahren
 
 Das Verfahren richtet sich nach den Bestimmungen des Bundesgesetzes vom
-20. Dezember 196827 über das Verwaltungsverfahren.
+20. Dezember 196845 über das Verwaltungsverfahren.
 Art. 54
 
 Rechtsschutz
@@ -1188,6 +1274,16 @@ Rechtsschutz
 
 gen über die Bundesrechtspflege.
 2 Die FINMA ist zur Beschwerde an das Bundesgericht berechtigt.
+
+45
+
+18
+
+SR 172.021
+
+Finanzmarktaufsichtsgesetz
+
+956.1
 
 6. Kapitel: Schlussbestimmungen
 1. Abschnitt: Vollzug
@@ -1205,16 +1301,6 @@ Art. 56
 Vollzug
 
 Die FINMA ist zuständig für den Vollzug dieses Gesetzes und der Finanzmarktgesetze.
-
-27
-
-SR 172.021
-
-17
-
-956.1
-
-Finanzmarktaufsicht
 
 2. Abschnitt: Änderung bisherigen Rechts
 Art. 57
@@ -1244,6 +1330,13 @@ Art. 59
 
 des Bundesamtes für Privatversicherungen und der Kontrollstelle für die Bekämpfung der Geldwäscherei gehen gemäss Artikel 58 Absatz 1 auf die FINMA über und
 werden nach dem vorliegenden Gesetz weitergeführt.
+
+19
+
+956.1
+
+Finanzmarktaufsicht
+
 2 Es besteht kein Anspruch auf Weiterführung der Funktion, des Arbeitsbereichs und
 
 der organisatorischen Einordnung; hingegen besteht während der Dauer eines Jahres
@@ -1263,16 +1356,10 @@ Zuständige Arbeitgeberin
 -bezüger:
 a.
 
-18
-
 die der Eidgenössischen Bankenkommission, dem Bundesamt für Privatversicherungen und der Kontrollstelle für die Bekämpfung der Geldwäscherei
 zugeordnet sind; und
 
-Finanzmarktaufsichtsgesetz
-
 b.
-
-956.1
 
 deren Alters-, Invaliden- oder Hinterlassenenrenten aus der beruflichen Vorsorge vor dem Inkrafttreten dieses Gesetzes bei der Pensionskasse des Bundes zu laufen begonnen haben.
 
@@ -1287,32 +1374,37 @@ Art. 61
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens:28
+Datum des Inkrafttretens:46
 Artikel 4, 7, 8, 9 Absatz 1 Buchstaben a–e und g–j sowie Absätze 2–5, Art. 10–14, 17–20,
 21 Absätze 3 und 4, 53–55, 58 Absatz 2 zweiter Satz, 59 Absätze 2–4; Anhang: Ziffer 4
 (Verwaltungsgerichtsgesetz): Gliederungstitel vor Artikel 31 und 33 Buchstabe b:
 1. Februar 2008
 Übrige Bestimmungen: 1. Januar 2009
 
-28
+46
+
+20
 
 AS 2008 5205
 
-19
+Finanzmarktaufsichtsgesetz
 
 956.1
-
-Finanzmarktaufsicht
-
 Anhang
 (Art. 57)
 
 Änderung bisherigen Rechts
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
-…29
+…47
 
-29
-
-20
+47
 
 Die Änderungen können unter AS 2008 5207 konsultiert werden.
+
+21
+
+956.1
+
+22
+
+Finanzmarktaufsicht
