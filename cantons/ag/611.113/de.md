@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "611.113"
 title: "Verordnung über die Verwendung der Mittel des Swisslos-Sportfonds"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/1613/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/1614/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/632"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Verwendung der Mittel des Swisslos-Sportfonds *
 (Swisslos-Sportfonds-Verordnung)
-Vom 7. Juli 1993 (Stand 1. August 2013)
+Vom 7. Juli 1993 (Stand 1. Januar 2015)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 33 des Dekrets über die wirkungsorientierte Steuerung von Aufgaben
@@ -29,6 +29,7 @@ Grundsatz
 Die dem Kanton jährlich zufallenden Anteile am Reingewinn der Sport-TotoGesellschaft werden zur Förderung des Jugend- und Amateursports verwendet.
 § 2
 Beitragsempfänger
+1
 Beiträge können ausgerichtet werden an:
 a)
 regionale, kantonale und schweizerische Sportverbände und Sportorganisationen sowie ihre Vereine, sofern sie ihren Sitz im Kanton Aargau haben und
@@ -38,9 +39,8 @@ Gemeinden, Gemeindeverbände und andere Körperschaften des öffentlichen
 und privaten Rechts;
 c)
 Jugendorganisationen oder gemeinnützige Institutionen, die im weitesten Sinne sportliche Tätigkeiten fördern.
-
-1
-
+2
+Keine Beiträge erhalten Organisationen, die ein auf die Erzielung von Gewinn gerichtetes Unternehmen oder Geschäft führen.
 1)
 
 SAR 612.310
@@ -51,22 +51,16 @@ AGS Bd. 14 S. 445
 1
 
 611.113
-2
-
-Keine Beiträge erhalten Organisationen, die ein auf die Erzielung von Gewinn gerichtetes Unternehmen oder Geschäft führen.
-
 1.2. Bauten und Anlagen
 § 3
 Beitragsempfänger und -bemessung
 1
 Beiträge können ausgerichtet werden an den Erwerb, die Erstellung, die Erneuerung und die Erweiterung von zweckmässigen Bauten und Anlagen, die unmittelbar
-der Sportausübung dienen und mit denen keine kommerziellen Zwecke verfolgt
-werden. Keine Beiträge sind erhältlich an deren Unterhalt sowie an den Erwerb von
+der Sportausübung dienen und mit denen keine kommerziellen Zwecke verfolgt werden. Keine Beiträge sind erhältlich an deren Unterhalt sowie an den Erwerb von
 Land oder an die Entrichtung von Baurechtszinsen.
 2
-Die Beiträge bemessen sich nach der finanziellen Lage des Gesuchstellers und
-betragen höchstens 40 % der tatsächlichen Kosten, jedoch nicht mehr als
-Fr. 200'000.– pro Baute oder Anlage innert fünf Jahren.
+Die Beiträge bemessen sich nach der finanziellen Lage des Gesuchstellers und betragen höchstens 40 % der tatsächlichen Kosten, jedoch nicht mehr als Fr. 200'000.–
+pro Baute oder Anlage innert fünf Jahren.
 § 4
 Kurs- und Sportzentren
 1
@@ -78,33 +72,29 @@ Solche Bauten und Anlagen haben in der Regel den Anforderungen an nationale
 und regionale Wettkämpfe zu entsprechen und müssen sich überdies als Ausbildungs- und Kurszentren eignen.
 § 5
 Beitragsgesuche
+1
 Beitragsgesuche sind mit den Projektplänen, allfällig notwendigen Baurechts-,
 Miet- oder Pachtverträgen, einem genauen Kostenvoranschlag und einem Vermögensausweis vor Baubeginn dem Departement Bildung, Kultur und Sport einzureichen. *
 2
 Bei Gesuchen nach § 4 ist überdies ein Bericht zur raum- und verkehrsplanerischen
 Zweckmässigkeit des Standortes beizulegen.
 3
-Auf Gesuche, die erst nach Baubeginn oder vor Ablauf von fünf Jahren seit der
-ersten Beurteilung wegen gestiegener Kosten erneut eingereicht werden, wird nicht
-eingetreten.
-1
-
+Auf Gesuche, die erst nach Baubeginn oder vor Ablauf von fünf Jahren seit der ersten Beurteilung wegen gestiegener Kosten erneut eingereicht werden, wird nicht eingetreten.
 § 6
 Beitragszusicherungen
-Beitragszusicherungen erfolgen unter dem Vorbehalt, dass alle notwendigen Bewilligungen und Zustimmungen des eidgenössischen und kantonalen Rechts eingeholt und erteilt werden.
-
 1
+Beitragszusicherungen erfolgen unter dem Vorbehalt, dass alle notwendigen Bewilligungen und Zustimmungen des eidgenössischen und kantonalen Rechts eingeholt
+und erteilt werden.
+2
+Sie gelten für die Dauer von drei Jahren und verfallen, wenn innert dieser Frist mit
+dem Bau nicht begonnen wird.
 
 2
 
 611.113
-2
-
-Sie gelten für die Dauer von drei Jahren und verfallen, wenn innert dieser Frist mit
-dem Bau nicht begonnen wird.
-
 § 7
 Beitragsauszahlung
+1
 Der zugesicherte Beitrag wird nach Vorlage der Bauabrechnung und der Quittungsbelege ausbezahlt.
 2
 Aufwendungen, die im Kostenvoranschlag nicht enthalten sind oder diesen übersteigen, sind nicht beitragsberechtigt.
@@ -112,20 +102,18 @@ Aufwendungen, die im Kostenvoranschlag nicht enthalten sind oder diesen überste
 Der Beitrag wird nicht mehr ausbezahlt, wenn die Abrechnung nicht innert fünf
 Jahren seit der Beitragszusicherung eingereicht wird. Auf begründetes Gesuch hin
 kann diese Frist verlängert werden.
-1
 
 1.3. Geräte und Ausrüstungen
 § 8
 Beitragsberechtigte Geräte und Ausrüstungen
 1
-Die Anschaffung von Geräten und Ausrüstungen, die direkt zur Sportausübung
-benötigt werden, kann mit einem Beitrag von höchstens 40 % der ausgewiesenen
+Die Anschaffung von Geräten und Ausrüstungen, die direkt zur Sportausübung benötigt werden, kann mit einem Beitrag von höchstens 40 % der ausgewiesenen
 Kosten unterstützt werden.
 2
-An persönliche Ausrüstungsgegenstände und die persönliche Sportbekleidung
-werden keine Beiträge ausgerichtet.
+An persönliche Ausrüstungsgegenstände und die persönliche Sportbekleidung werden keine Beiträge ausgerichtet.
 § 9
 Beitragsgesuche
+1
 Beitragsgesuche mit den Quittungsbelegen sind einmal jährlich beim Departement
 Bildung, Kultur und Sport einzureichen. Die Summe der eingereichten Rechnungen
 muss pro Gesuchsteller mindestens Fr. 1'000.– betragen. *
@@ -135,7 +123,6 @@ werden, erlischt der Beitragsanspruch.
 3
 Gesuche von Vereinen, die einem aargauischen Sportverband angehören, sind von
 diesem vorzuprüfen und durch ihn gesamthaft einzureichen.
-1
 
 1.4. Kurswesen
 § 10
@@ -149,6 +136,7 @@ b)
 an Trainingszusammenzüge mehrerer Vereine oder Sektionen (Trainingszentren);
 c)
 ausnahmsweise auch an andere Kurse und Veranstaltungen mit ähnlicher Zielsetzung, bzw. ähnlichem Personenkreis.
+
 3
 
 611.113
@@ -166,11 +154,10 @@ Als Beitrag an die Kosten für die Kursadministration und für die Benützung vo
 Sporthallen und -anlagen kann bei technischen Kursen ein Zuschlag auf den Kursbeitrag gewährt werden.
 § 12
 Schiedsrichterinspizienten
+1
 Verbänden kann pro Inspektionstag ein Beitrag ausgerichtet werden für Leiter von
 Schiedsrichterkursen, die nach dem Kurs dessen Teilnehmer im praktischen Einsatz
 inspizieren.
-1
-
 § 13
 Jugendlager
 1
@@ -181,17 +168,15 @@ kann ein Beitrag ausgerichtet werden. Dieser richtet sich nach der Teilnehmerzah
 Keine Beiträge erhalten Lager, die nach den Vorschriften des Bundesgesetzes über
 die Förderung von Turnen und Sport 2) unterstützt werden.
 § 14 * Anträge
-Die Sportverbände und Jugendorganisationen unterbreiten dem Departement Bildung, Kultur und Sport einmal jährlich ihre Anträge für die Kursbeiträge des folgenden Verbandsjahres.
-
 1
-
+Die Sportverbände und Jugendorganisationen unterbreiten dem Departement Bildung, Kultur und Sport einmal jährlich ihre Anträge für die Kursbeiträge des folgenden Verbandsjahres.
 § 15 * Anmeldungen und Abrechnungen
+1
 Für Kurse und Lager mit einer Beitragszusicherung ist das Programm spätestens
 drei Wochen vor Beginn dem Departement Bildung, Kultur und Sport zu melden.
 2
 Abrechnungen über Kurse und Lager sind dem Departement Bildung, Kultur und
 Sport spätestens drei Wochen nach deren Durchführung einzureichen.
-1
 
 1)
 2)
@@ -207,29 +192,25 @@ SR 415.0
 Nachwuchsförderung
 1
 Beiträge können ausgerichtet werden für die Nachwuchsförderung der aargauischen Sportverbände und der aargauischen Jugendorganisationen. Sie bemessen sich
-nach Art und Umfang der Förderungs- und Ausbildungsmassnahmen z.B. Jugendriegen, Trainingszentren für Jugendliche, Nachwuchslager, Fachkurse sowie nach
-der Grösse der Verbände und ihrem prozentualen Anteil an Jugendmitgliedern.
+nach Art und Umfang der Förderungs- und Ausbildungsmassnahmen z.B. Jugendriegen, Trainingszentren für Jugendliche, Nachwuchslager, Fachkurse sowie nach der
+Grösse der Verbände und ihrem prozentualen Anteil an Jugendmitgliedern.
 2
-Interkantonale Verbände erhalten die gleichen Beiträge für die Nachwuchsförderung der aus dem Kanton Aargau stammenden Jugendmitglieder, wenn ein entsprechender aargauischer Verband fehlt.
+Interkantonale Verbände erhalten die gleichen Beiträge für die Nachwuchsförderung der aus dem Kanton Aargau stammenden Jugendmitglieder, wenn
+ein entsprechender aargauischer Verband fehlt.
 § 17 * Anschlussprogramm an Jugend und Sport
-Kurse und Sportlager für 12- und 13-jährige Jugendliche, die unter der Aufsicht
-des Departements Bildung, Kultur und Sport durchgeführt werden, können durch
-Beiträge unterstützt werden. Ausgenommen sind Kurse und Lager, die unter der
-Aufsicht einer Schule stehen.
-
 1
-
+Kurse und Sportlager für 12- und 13-jährige Jugendliche, die unter der Aufsicht des
+Departements Bildung, Kultur und Sport durchgeführt werden, können durch Beiträge unterstützt werden. Ausgenommen sind Kurse und Lager, die unter der Aufsicht
+einer Schule stehen.
 § 18
 Versuchsprojekte
+1
 Der Regierungsrat kann andere Beitragsleistungen an zeitlich limitierte Projekte
 zur Förderung des Sports und neuer Zielgruppen beschliessen.
-1
-
 § 19
 Beiträge, Ehrengaben und Defizitgarantien
 1
-Sportveranstaltungen von besonderer, insbesondere nationaler, kantonaler oder
-regionaler Bedeutung können, im Rahmen von Richtlinien, durch Beiträge, Ehrengaben und Defizitgarantien unterstützt werden.
+Sportveranstaltungen von besonderer, insbesondere nationaler, kantonaler oder regionaler Bedeutung können, im Rahmen von Richtlinien, durch Beiträge, Ehrengaben und Defizitgarantien unterstützt werden.
 
 2. Organisation
 § 20
@@ -267,31 +248,26 @@ genehmigt die Jahresrechnung nach der Prüfung durch die Finanzkontrolle;
 e)
 führt das Aktuariat der Sport-Kommission.
 § 22 * Sport-Kommission
-Die Sport-Kommission ist beratendes Organ des Regierungsrates und des Departements Bildung, Kultur und Sport in allgemeinen Fragen des Sports und im Hinblick auf den Vollzug dieser Verordnung. Sie setzt sich aus höchstens zehn Mitgliedern zusammen. Der Chef der Sektion Sport gehört der Kommission von Amtes
-wegen an. Das Departement Finanzen und Ressourcen, das Departement Gesundheit
-und Soziales und das Departement Bau, Verkehr und Umwelt sind mit je einem
-Mitglied vertreten.
-
 1
-
+Die Sport-Kommission ist beratendes Organ des Regierungsrates und des Departements Bildung, Kultur und Sport in allgemeinen Fragen des Sports und im Hinblick
+auf den Vollzug dieser Verordnung. Sie setzt sich aus höchstens zehn Mitgliedern zusammen. Der Chef der Sektion Sport gehört der Kommission von Amtes wegen an.
+Das Departement Finanzen und Ressourcen, das Departement Gesundheit und Soziales und das Departement Bau, Verkehr und Umwelt sind mit je einem Mitglied
+vertreten.
 § 23
 Entschädigung
+1
 Die Mitglieder der Sport-Kommission erhalten zu Lasten des Swisslos-Sportfonds
 Sitzungsgelder und Reiseentschädigungen gemäss den entsprechenden kantonalen
 Bestimmungen. *
-1
-
 § 23a * Verzinsung des Fondsbestandes; Verwaltungskosten
 1
-Der einen Sockelbetrag von 10 Mio. Franken im Jahresdurchschnitt überschiessende Betrag wird gemäss § 28 Abs. 2 der Verordnung über die wirkungsorientierte Steuerung von Aufgaben und Finanzen (VAF) vom 5. Dezember 2012 1)
-verzinst. Die Verwaltungskosten sind mit dem Sockelbetrag abgegolten. *
+Der einen Sockelbetrag von 10 Mio. Franken im Jahresdurchschnitt überschiessende Betrag wird gemäss § 28 Abs. 2 der Verordnung über die wirkungsorientierte Steuerung von Aufgaben und Finanzen (VAF) vom 5. Dezember 2012 1) verzinst. *
 
 3. Schluss- und Übergangsbestimmungen
 § 24
 Kürzung, Verweigerung oder Rückforderung von Beiträgen
 1
-Werden Vorschriften dieser Verordnung missachtet oder Beiträge zu Unrecht beansprucht, kann das Departement Bildung, Kultur und Sport Beitragsleistungen
-kürzen, verweigern oder zurückverlangen. *
+Werden Vorschriften dieser Verordnung missachtet oder Beiträge zu Unrecht beansprucht, kann das Departement Bildung, Kultur und Sport Beitragsleistungen kürzen, verweigern oder zurückverlangen. *
 2
 Die strafrechtliche Ahndung bleibt vorbehalten.
 
@@ -308,8 +284,7 @@ SAR 612.311
 Gesuche um Beiträge an Bauten und Anlagen, die nach dem 1. April 1992 eingereicht wurden, werden nach den neuen Vorschriften beurteilt.
 2
 Für Schiessanlagen, die im Zeitpunkt des Inkrafttretens dieser Verordnung bereits
-erstellt sind bzw. mit deren Bauausführung bereits begonnen wurde, müssen die
-Gesuche um Beiträge innerhalb von sechs Monaten nach Inkrafttreten dieser Verordnung nachgereicht werden.
+erstellt sind bzw. mit deren Bauausführung bereits begonnen wurde, müssen die Gesuche um Beiträge innerhalb von sechs Monaten nach Inkrafttreten dieser Verordnung nachgereicht werden.
 3
 Gesuche um Beiträge an Sportzentren gemäss § 4, die innerhalb von drei Jahren
 vor Inkrafttreten dieser Verordnung eingereicht wurden, werden nach deren Vorschriften behandelt bzw. neu beurteilt.
@@ -317,23 +292,22 @@ vor Inkrafttreten dieser Verordnung eingereicht wurden, werden nach deren Vorsch
 Kurse und Lager, die im Jahre 1993 durchgeführt werden, werden nach den bisherigen Bestimmungen abgerechnet.
 § 26
 Inkrafttreten
-Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am
-1. September 1993 in Kraft.
-
 1
-
+Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. September 1993 in Kraft.
 § 27
 Aufhebung bisherigen Rechts
+1
 Durch diese Verordnung sind aufgehoben:
 a)
 das Reglement über die Ausrichtung von Beiträgen an die Kosten der Erstellung und der Erneuerung von Schiessanlagen und für besondere Bedürfnisse
 des ausserdienstlichen Schiesswesens aus den Erträgnissen der Sport-TotoWettbewerbe vom 6. Mai 1965 1);
 b)
-das Reglement über die Ausrichtung von Beiträgen für Kurse der aargauischen Turn- und Sportverbände aus den Erträgnissen der Sport-TotoWettbewerbe vom 4. November 1965 1);
+das Reglement über die Ausrichtung von Beiträgen für Kurse der aargauischen
+Turn- und Sportverbände aus den Erträgnissen der Sport-Toto-Wettbewerbe
+vom 4. November 1965 2);
 c)
 das Reglement über die Ausrichtung von Beiträgen für Nachwuchs-förderung,
-Sportanlagen und Sportgeräte aus den Erträgnissen der Sport-TotoWettbewerbe vom 2. Juni 1966 1).
-1
+Sportanlagen und Sportgeräte aus den Erträgnissen der Sport-Toto-Wettbewerbe vom 2. Juni 1966 3).
 
 Aarau, den 7. Juli 1993
 
@@ -344,7 +318,11 @@ Staatsschreiber
 i.V. MEIER
 
 1)
+2)
+3)
 
+Nicht in der AGS publiziert.
+Nicht in der AGS publiziert.
 Nicht in der AGS publiziert.
 
 7
@@ -369,6 +347,7 @@ Beschluss
 05.12.2012
 05.12.2012
 05.12.2012
+17.12.2014
 
 8
 
@@ -389,6 +368,7 @@ Inkrafttreten
 01.08.2013
 01.08.2013
 01.08.2013
+01.01.2015
 
 Element
 § 23a
@@ -407,6 +387,7 @@ Erlasstitel
 Ingress
 § 23 Abs. 1
 § 23a Abs. 1
+§ 23a Abs. 1
 
 Änderung
 eingefügt
@@ -420,6 +401,7 @@ totalrevidiert
 Titel geändert
 geändert
 totalrevidiert
+geändert
 geändert
 geändert
 geändert
@@ -443,6 +425,7 @@ AGS 2013/1-17
 AGS 2013/1-17
 AGS 2013/1-17
 AGS 2013/1-17
+AGS 2014/6-22
 
 611.113
 
@@ -463,6 +446,7 @@ Ingress
 § 23a
 § 23a Abs. 1
 § 23a Abs. 1
+§ 23a Abs. 1
 § 24 Abs. 1
 
 Beschluss
@@ -481,6 +465,7 @@ Beschluss
 06.08.1997
 29.06.2005
 05.12.2012
+17.12.2014
 10.08.2005
 
 Inkrafttreten
@@ -499,6 +484,7 @@ Inkrafttreten
 01.01.1997
 01.09.2005
 01.08.2013
+01.01.2015
 01.09.2005
 
 Änderung
@@ -515,6 +501,7 @@ geändert
 totalrevidiert
 geändert
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -535,6 +522,7 @@ AGS 2013/1-17
 AGS 1997 S. 238
 AGS 2005 S. 344
 AGS 2013/1-17
+AGS 2014/6-22
 AGS 2005 S. 422
 
 9
