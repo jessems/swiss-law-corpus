@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "270.11.5"
 title: "TARIF des frais judiciaires civils"
 lang: "fr"
-version: "2014-07-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/2c1acf3c-77a2-4ca3-b152-2f1ed9f3211b/html"
+version: "2015-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/45b93be7-9b03-4b0d-96a0-460d0d5e1c2f/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20131"
 format: "portal-html"
 ---
@@ -390,11 +390,7 @@ arrête
 
 <sup>3</sup> L'article 33 alinéa 5 est applicable.
 
-###### Art. 36 Procès en partage[^9]
-
-<sup>1</sup> L'émolument forfaitaire de décision pour un procès en partage est celui qui est dû pour une contestation en procédure simplifiée, mais au maximum 25'000 francs.
-
-<sup>2</sup> Il n'y a pas de majoration de l'émolument lorsque le procès met en cause plus de deux parties.
+###### Art. 36 …[^9]
 
 ### Chapitre III Procédures devant le juge de paix
 
@@ -519,7 +515,7 @@ arrête
 
 <sup>4</sup> Pour la fixation, la modification ou la suppression d'un droit aux relations personnelles, d'un droit à l'information et aux renseignements, de la prise en charge de l'enfant, de sa garde (art. 134 al. 4, 179 al. 1, 274, 274a, 275a et 298d al. 2 CC), ainsi que pour l'attribution des bonifications pour tâches éducatives (art. 52f bis RAVS), y compris l'enquête : 200 à 1'000 francs.
 
-<sup>4bis</sup> Pour la réception d'une déclaration sur l'autorité parentale conjointe (art. 298a al. 4 CC) : 50 francs.
+<sup>4bis</sup> Pour la réception d'une déclaration sur l'autorité parentale conjointe (art. 298a al. 4 CC) ou d'une convention d'attribution des bonifications pour tâches éducatives (art. 52f bis al. 3 RAVS) : 50 francs.
 
 <sup>5</sup> Pour un prononcé relatif à l'approbation d'une convention conférant l'autorité parentale conjointe, y compris le cas échéant la fixation de la contribution d'entretien envers un enfant (art. 134 al. 3 et 287 CC), ainsi que pour un prononcé attribuant ou modifiant l'autorité parentale (art. 298b al. 2 et 298d CC) ou transférant l'autorité parentale (art. 134 al. 3, 296 al. 3, 297 al. 2 et 298b al. 4 CC), y compris l'enquête : 200 à 1000 francs.
 
@@ -725,7 +721,7 @@ arrête
 
 ###### Art. 66 Décisions incidentes[^28]
 
-<sup>1</sup> L'émolument pour un appel contre une décision incidente est fixé conformément aux articles 61 à 63. La valeur litigieuse est celle des conclusions au fond.
+<sup>1</sup> L'émolument pour un appel contre une décision incidente est fixé conformément aux articles 62 à 64. La valeur litigieuse est celle des conclusions au fond.
 
 ###### Art. 67 Réduction de l'émolument[^29]
 
