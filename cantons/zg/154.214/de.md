@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "154.214"
 title: "Verordnung über die Arbeitszeit"
 lang: "de"
-version: "2012-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/154.214/versions/854/show_as_json"
+version: "2015-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/154.214/versions/1367/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20547"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Arbeitszeit
 
 (Arbeitszeitverordnung)
 
-Vom 4. Oktober 2011 (Stand 1. Januar 2012)
+Vom 4. Oktober 2011 (Stand 1. Januar 2015)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -45,7 +45,7 @@ beschliesst:
 
 <sup>2</sup> Die Amtsleitenden sind für die Erfüllung des Leistungsauftrages und den geordneten Betriebsablauf verantwortlich.
 
-<sup>3</sup> Organisationseinheiten mit Publikumsverkehr sind montags bis freitags geöffnet von 8.30 Uhr bis 11.45 Uhr und von 14.00 Uhr bis 17.00 Uhr, montags bis 18.00 Uhr. Im Interesse des Publikums können die Direktionen, die Staatskanzlei und die Gerichte andere Öffnungszeiten festlegen.
+<sup>3</sup> Organisationseinheiten mit Publikumsverkehr sind mindestens montags bis freitags geöffnet von 8.00 Uhr bis 11.45 Uhr und von 14.00 Uhr bis 17.00 Uhr, montags bis 18.00 Uhr. Im Interesse des Publikums können die Direktionen, die Staatskanzlei und die Gerichte andere Öffnungszeiten festlegen. \*
 
 # 2. Arbeitszeiten und Abwesenheiten
 
@@ -290,12 +290,14 @@ GS 31, 301
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 04.10.2011 | 01.01.2012 | Erlass | Erstfassung | GS 31, 301 |
+| 26.08.2014 | 01.01.2015 | § 3 Abs. 3 | geändert | GS 2014/047 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 04.10.2011 | 01.01.2012 | Erstfassung | GS 31, 301 |
+| § 3 Abs. 3 | 26.08.2014 | 01.01.2015 | geändert | GS 2014/047 |
 
 [^1]: BGS 154.21
 [^2]: Die Änderungen sind in den betreffenden Erlassen publiziert.
