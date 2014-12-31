@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 4 25.04"
 title: "Règlement relatif aux prestations complémentaires familiales"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/180066/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/180067/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31906"
 format: "pdf"
 ---
@@ -146,7 +146,7 @@ directives fédérales concernant les prestations complémentaires à l'AVS et �
 b) un montant équivalent aux allocations de formation professionnelle lorsqu'un jeune adulte âgé de plus de 16 ans, mais de moins de 18 ans, ne poursuit aucune formation ou
 études.
 Art. 20 Montants destinés à couvrir les besoins vitaux
-1 En application de l'article 36B de la loi, le revenu minimum cantonal d'aide sociale garanti s'élève à 25 555 F par année. (1)
+1 En application de l'article 36B de la loi, le revenu minimum cantonal d'aide sociale garanti s'élève à 25 661 F par année. (3)
 2 Ce montant est multiplié par :
 a) 1,53 pour 2 personnes;
 b) 1,86 pour 3 personnes;
@@ -252,10 +252,13 @@ Entrée en vigueur
 
 14.11.2012
 15.05.2014
+26.11.2014
 
 01.01.2013
 15.05.2014
+01.01.2015
 
 Modifications :
 1. n.t. : 20/1
 2. n.t. : rectification selon 7C/1, B 2 05 (6/1, 7)
+3. n.t. : 20/1
