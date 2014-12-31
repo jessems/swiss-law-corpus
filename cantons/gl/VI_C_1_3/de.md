@@ -3,21 +3,21 @@ jurisdiction: "GL"
 number: "VI C/1/3"
 title: "Verordnung über die Pauschalierung von Berufsauslagen bei unselbstständiger Erwerbstätigkeit und Gewinnungskosten bei Nebenerwerbstätigkeit"
 lang: "de"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/38738/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/38739/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7598"
 format: "pdf"
 ---
 
 VI C/1/3
-Beschluss über die Pauschalierung von Berufsauslagen
-bei unselbstständiger Erwerbstätigkeit und
-Gewinnungskosten bei Nebenerwerbstätigkeit
-Vom 21. November 2000 (Stand 1. Januar 2001)
+Verordnung über die Pauschalierung von
+Berufsauslagen bei unselbstständiger Erwerbstätigkeit
+und Gewinnungskosten bei Nebenerwerbstätigkeit *
+Vom 21. November 2000 (Stand 1. Januar 2015)
 
 Der Regierungsrat,
-gestützt auf Artikel 26 Steuergesetz (StG) vom 7. Mai 2000,1)
-beschliesst:
+gestützt auf Artikel 26 Steuergesetz (StG) vom 7. Mai 20001), *
+verordnet:
 Art. 1
 
 Grundsatz
@@ -44,7 +44,7 @@ Festlegung der Pauschalansätze
 1
 
 Der Regierungsrat setzt die Pauschalansätze (Art. 4 Abs. 3, 5 Abs. 1 und 2,
-6 Abs. 1, 8 Abs. 2 sowie 9) für jedes Bemessungsjahr fest und gibt sie in einem Anhang zu diesem Beschluss bekannt. 2)
+6 Abs. 1, 8 Abs. 2 sowie 9) fest und gibt sie in einem Anhang zu dieser Verordnung bekannt. *
 2
 Wird anstelle einer Pauschale nach den Artikeln 4 Absatz 3, 6 Absatz 1 und
 9 der Nachweis höherer Kosten angetreten, so sind die gesamten tatsächlichen Auslagen und deren berufliche Notwendigkeit nachzuweisen.
@@ -55,13 +55,12 @@ Fahrkosten
 1
 
 Als notwendige Kosten für Fahrten zwischen Wohn- und Arbeitsstätte können bei Benützung der öffentlichen Verkehrsmittel die tatsächlich entstehenden Auslagen abgezogen werden.
-1)
-2)
 
-GS VI C/1/1
-Der für das Folgejahr geltende Anhang wird jeweils Ende Jahr im Amtsblatt veröffentlicht.
+1)
 
 -
+
+GS VI C/1/1
 
 1
 
@@ -167,3 +166,324 @@ Inkrafttreten
 Diese Verordnung tritt auf den 1. Januar 2001 in Kraft.
 
 3
+
+VI C/1/3
+A1. Anhang *
+Art. A1-1 * Fahrkosten privater Fahrzeuge
+1
+
+Die Pauschalansätze
+(Art. 4 Abs. 3) betragen:
+
+für
+
+die
+
+Fahrkosten
+
+Kategorie
+Berechnungseinheit
+Fahrräder, Motorfahrräder, im Jahr
+Motorräder mit gelbem
+Kontrollschild
+Motorräder mit weissem pro Fahrkilometer
+Kontrollschild
+Autos
+pro Fahrkilometer
+
+privater
+
+Fahrzeuge
+
+Pauschale
+700 Fr.
+0.40 Fr.
+0.70 Fr.
+
+Vorbehalten bleibt Artikel 4 Absatz 4 (Abstufung im Verhältnis zur Fahrleistung, Beschränkung für Hin- und Rückfahrt über Mittag auf den vollen
+Abzug für auswärtige Verpflegung).
+Art. A1-2 * Mehrkosten für Verpflegung
+1
+
+Die
+Pauschalansätze
+für
+(Art. 5 Abs. 1 und 2) betragen:
+
+die
+
+Mehrkosten
+
+für
+
+Verpflegung
+
+Kategorie
+
+Abzug
+
+Bei auswärtiger
+Verpflegung bzw.
+Schicht- oder
+Nachtarbeit
+Bei auswärtiger
+Verpflegung bzw.
+Schicht- oder
+Nachtarbeit
+Bei auswärtigem
+Wochenaufenthalt
+Bei auswärtigem
+Wochenaufenthalt
+
+Voller Abzug
+
+pro Hauptmahlzeit im Jahr
+bzw. Tag
+15.00 Fr.
+3200 Fr.
+
+Halber Abzug
+
+7.50 Fr.
+
+1600 Fr.
+
+Voller Abzug
+
+30.00 Fr.
+
+6400 Fr.
+
+Gekürzter Abzug
+
+22.50 Fr.
+
+4800 Fr.
+
+Der gekürzte Abzug ist anzuwenden, wenn für eine der beiden täglichen
+Hauptmahlzeiten nur ein halber Abzug zulässig ist.
+Art. A1-3 * Übrige Berufskosten
+1
+
+Die Pauschale für die übrigen Berufskosten (Art. 6 Abs. 1) beträgt 3 Prozent des Nettolohnes, mindestens jedoch 2000 und höchstens 4000 Franken
+im Jahr.
+
+4
+
+VI C/1/3
+Art. A1-4 * Gelegentlicher Nebenerwerb
+1
+
+Der Pauschalabzug für die mit gelegentlicher Nebenerwerbstätigkeit verbundenen Berufskosten (Art. 9) beträgt 20 Prozent der Nettoeinkünfte, mindestens jedoch 800 und höchstens 2400 Franken im Jahr.
+
+5
+
+VI C/1/3
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+SBE Fundstelle
+
+22.04.2014
+
+01.01.2015
+
+Erlasstitel
+
+geändert
+
+SBE 2014 23
+
+22.04.2014
+
+01.01.2015
+
+Ingress
+
+geändert
+
+SBE 2014 23
+
+22.04.2014
+
+01.01.2015
+
+Art. 3 Abs. 1
+
+geändert
+
+SBE 2014 23
+
+25.11.2014
+
+01.01.2015
+
+Art. 3 Abs. 1
+
+geändert
+
+SBE 2014 66
+
+25.11.2014
+
+01.01.2015
+
+Titel A1.
+
+eingefügt
+
+SBE 2014 66
+
+25.11.2014
+
+01.01.2015
+
+Art. A1-1
+
+eingefügt
+
+SBE 2014 66
+
+25.11.2014
+
+01.01.2015
+
+Art. A1-2
+
+eingefügt
+
+SBE 2014 66
+
+25.11.2014
+
+01.01.2015
+
+Art. A1-3
+
+eingefügt
+
+SBE 2014 66
+
+25.11.2014
+
+01.01.2015
+
+Art. A1-4
+
+eingefügt
+
+SBE 2014 66
+
+6
+
+VI C/1/3
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
+Erlasstitel
+
+22.04.2014
+
+01.01.2015
+
+geändert
+
+SBE 2014 23
+
+Ingress
+
+22.04.2014
+
+01.01.2015
+
+geändert
+
+SBE 2014 23
+
+Art. 3 Abs. 1
+
+22.04.2014
+
+01.01.2015
+
+geändert
+
+SBE 2014 23
+
+Art. 3 Abs. 1
+
+25.11.2014
+
+01.01.2015
+
+geändert
+
+SBE 2014 66
+
+Titel A1.
+
+25.11.2014
+
+01.01.2015
+
+eingefügt
+
+SBE 2014 66
+
+Art. A1-1
+
+25.11.2014
+
+01.01.2015
+
+eingefügt
+
+SBE 2014 66
+
+Art. A1-2
+
+25.11.2014
+
+01.01.2015
+
+eingefügt
+
+SBE 2014 66
+
+Art. A1-3
+
+25.11.2014
+
+01.01.2015
+
+eingefügt
+
+SBE 2014 66
+
+Art. A1-4
+
+25.11.2014
+
+01.01.2015
+
+eingefügt
+
+SBE 2014 66
+
+7
