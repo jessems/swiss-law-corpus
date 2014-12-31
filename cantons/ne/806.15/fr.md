@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "806.15"
 title: "Arrêté fixant les émoluments perçus par le service de la consommation et des affaires vétérinaires (SCAV)"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/55394/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/55395/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10426"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ consommation et des affaires vétérinaires (SCAV)
 
 Etat au
 er
-1 janvier 2014
+1 janvier 2015
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur les denrées alimentaires (LDAl), du 9 octobre 19921);
@@ -94,7 +94,7 @@ adjoints, chef de la police du commerce
 – autres collaborateurs
 – vérificateurs en métrologie
 
-Émoluments
+Emoluments
 
 180.– / heure
 170.– / heure
@@ -129,6 +129,7 @@ selon les tarifs pour le contrôle officiel
 – frais d'inspection
 
 1.3
+1.4
 
 selon arrêté spécial
 
@@ -157,8 +158,15 @@ Autorisations
 
 Fr. 300.– à 1000.–
 
+Rappel en cas de non-réponse dans les délais
+fixés par une décision
+
+Fr.
+
 30.–
 1.– / km
+
+30.–
 
 2.
 
@@ -179,15 +187,6 @@ selon le tarif horaire (art. 1)
 – frais administratifs
 Fr.
 30.–
-– frais de déplacement
-Fr.
-1.– / km
-
-2.2.
-
-Autorisations:
-– autorisation de pratiquer l'insémination
-artificielle
 
 15)
 
@@ -198,18 +197,27 @@ Fr.
 Fr.
 Fr.
 
-Fr.
-
-100.–
 er
 
-Teneur selon A du 22 février 2010 (FO 2010 N° 8) avec effet rétroactif au 1 janvier 2010, A
+Teneur selon A du 17 novembre 2010 (FO 2010 N° 46) avec effet au 1 janvier 2011, A du
 er
-du 17 novembre 2010 (FO 2010 N° 46) avec effet au 1 janvier 2011 et A du 21 décembre
+21 décembre 2011 (FO 2011 N° 51) avec effet au 1 janvier 2011 et A du 17 décembre 2014
 er
-2011 (FO 2011 N° 51) avec effet au 1 janvier 2011
+(FO 2015 N° 4) avec effet au 1 janvier 2015
 
 806.15
+
+2.2.
+
+2.3.
+
+– frais de déplacement
+
+Fr.
+
+Autorisations:
+– autorisation de pratiquer l'insémination
+artificielle
 – autorisation pour pareur d'onglons
 – renouvellement annuel
 – autorisation d'organiser une exposition ou un
@@ -218,8 +226,9 @@ marché de bétail, frais de traitement
 – autorisation d'exploitation d'un centre
 collecteur de sous-produits animaux
 – autres autorisations
-2.3.
 
+Fr.
+100.–
 Fr.
 60.–
 Fr.
@@ -276,12 +285,14 @@ SCAV VD
 
 3.4
 
-3.5.
+1.– / km
 
 Contrôle ayant donné lieu à contestation:
 – frais d'enquête et de traitement
 – frais administratifs
 – frais de déplacement
+
+tarif spécial
 
 selon le tarif horaire (art. 1)
 Fr.
@@ -307,12 +318,6 @@ de médicaments vétérinaires
 – contrôle d'un commerce d'animaux avec vente
 de médicaments vétérinaires
 – frais administratifs
-– frais de déplacement
-– contrôles divers
-Animaux trouvés:
-– frais d'enquête et de traitement
-
-tarif spécial
 
 Fr.
 
@@ -344,28 +349,34 @@ Fr.
 
 Fr.
 Fr.
-Fr.
-Fr.
 
 120.–
 30.–
-1.– / km
-50.– à 300.–
-
-selon le tarif horaire (art. 1)
 3
 
 806.15
+– frais de déplacement
+– contrôles divers
+3.5.
+
+Animaux trouvés:
+– frais d'enquête et de traitement
 – frais administratifs
 – frais de déplacement
 – émolument téléphonique
 
 Fr.
 Fr.
-Fr.
 
-30.–
 1.– / km
+50.– à 300.–
+
+selon le tarif horaire (art. 1)
+Fr.
+30.–
+Fr.
+1.– / km
+Fr.
 2,30 / minute
 
 4.
@@ -432,6 +443,9 @@ Fr. 110.-
 
 – plus de 2.000 kg jusqu'à 3.000 kg
 – plus de 3.000 kg ou sur rendez-vous
+et pour chaque balance supplémentaire:
+– jusqu'à 100 kg
+– plus de 100 kg jusqu'à 200 kg
 
 selon l'ordonnance sur les
 émoluments de vérification,
@@ -450,11 +464,6 @@ jour
 
 Fr. 140.selon le tarif horaire (art. 1)
 et point 4.2.6 let. b ou c
-
-et pour chaque balance supplémentaire:
-– jusqu'à 100 kg
-– plus de 100 kg jusqu'à 200 kg
-
 Fr.
 Fr.
 
@@ -498,13 +507,22 @@ Fr.
 client et par
 jour
 
-4.2.3
+– pour une colonne 2 temps (seule)
 
 4
 
-– pour une colonne 2 temps (seule)
-
 Fr.
+
+20.-
+
+806.15
+4.2.3
+
+4.2.4.
+
+4.2.5.
+
+4.2.6.
 
 Pour le déplacement, le transport du matériel
 et l'emploi des gaz de référence et
@@ -512,28 +530,16 @@ d'étalonnage ainsi que l'utilisation de l'appareil
 mesureur de filtres gris lors du contrôle des
 appareils mesureurs des gaz d'échappement:
 – pour le premier appareil
-
-Fr.
-
-20.-
-
-55.-
-
-806.15
 – par appareil supplémentaire
 – pour les gaz de référence et d'étalonnage
 – pour l'utilisation de l'appareil mesureur de
 filtres gris
-4.2.4.
-
-4.2.5.
-
-4.2.6.
 
 Fr.
 Fr.
+Fr.
 
-25.45.-
+55.25.45.-
 
 selon le tarif METAS
 
@@ -617,21 +623,6 @@ Autorisation
 neuve
 – autorisation d'exploiter une piscine publique
 après transformation
-Prestations spéciales et autres contrôles qui ne
-sont pas effectués d'office et qui occasionnent un
-surcroît de travail dépassant le cadre des
-contrôles ordinaires:
-– selon le tarif horaire (art. 1)
-– frais administratifs
-– frais de déplacement
-
-7.
-
-Affaires vétérinaires
-
-7.1.
-
-Contrôles:
 
 Fr.
 
@@ -646,17 +637,31 @@ Fr.
 
 300.–
 
-Fr.
+Prestations spéciales et autres contrôles qui ne
+sont pas effectués d'office et qui occasionnent un
+surcroît de travail dépassant le cadre des
+contrôles ordinaires:
+5
+
+806.15
+– selon le tarif horaire (art. 1)
+– frais administratifs
+– frais de déplacement
+7.
+
+Affaires vétérinaires
+
+7.1.
+
+Contrôles:
+– contrôle d'une pharmacie privée de vétérinaire
+– contrôle de la remise de médicaments
+vétérinaires à des apiculteurs
 
 30.–
 1.- Fr./km
 
-5
-
-806.15
-– contrôle d'une pharmacie privée de vétérinaire
-– contrôle de la remise de médicaments
-vétérinaires à des apiculteurs
+Fr.
 
 250.– à 750.-
 
@@ -718,6 +723,13 @@ de surveillance, mise en quarantaine:
 
 8.2.
 
+8.3.
+8.4.
+
+6
+
+Fr.
+
 Fr.
 
 400.– à 600.–
@@ -769,13 +781,12 @@ Fr.
 50.–
 e. frais d'analyse
 selon tarif spécial
+Abrogé
+Abrogé
 
-8.3.
-8.4.
+806.15
 9.
 
-Abrogé
-Abrogé
 Exportation:
 
 9.1
@@ -785,27 +796,18 @@ l'exportation de bovins
 
 Fr.
 
+9.2
+
 établissement d'un certificat pour l'exportation
 
 Fr.
-
-a. premier certificat
-
 Fr.
 
-9.2
-
-6
-
-Fr.
-
-16.–
 60.–
-
-806.15
 
 9.3
 
+a. premier certificat
 b. certificats ultérieurs pour une même
 entreprise, ne nécessitant pas de nouveaux
 contrôles
@@ -851,8 +853,6 @@ Divers mandats pour tiers
 – frais administratifs
 – frais de déplacement
 
-Exceptions
-
 selon les tarifs pour le contrôle officiel des
 denrées alimentaires de l’Association des
 chimistes cantonaux de Suisse et selon le
@@ -870,9 +870,244 @@ Police du commerce
 
 11.1.
 
-Contrôles ayant donné lieu à contestation, Tarif horaire selon
-prestations spéciales dont les émoluments ne articles prévus mais
-au minimum Fr. 30.sont pas fixés par d'autres dispositions
+Contrôles ayant conduit à constater un état de
+fait contraire au droit, prestations spéciales et
+autres contrôles qui ne sont pas effectués d’office
+et qui occasionnent un surcroît de travail
+dépassant le cadre des contrôles ordinaires:
+– frais de contrôle et d’établissement de
+décisions:
+selon tarif horaire (art. 1), mais au maximum
+– frais administratifs
+– frais de déplacement (les contrôles de routine
+sont exemptés):
+
+11.2.
+
+11.3
+
+16.–
+
+Rappel en cas de non-réponse dans les délais
+fixés par une décision ou de non-paiement de
+facture
+Etablissement d’autorisations:
+– Tenir un établissement public permanent, taille
+C
+– Tenir un établissement public permanent,
+tailles supérieures
+– Tenir un établissement public temporaire
+– Tenir une manifestation publique taille A
+
+Fr.
+Fr.
+
+1.000.–
+par contrôle
+30.–
+
+Fr.
+
+1.– / km
+
+Fr.
+
+30.–
+
+Fr.
+
+300.–
+
+Fr.
+Fr.
+Fr.
+
+700.–
+50.–
+50.–
+7
+
+806.15
+
+11.4
+
+11.5
+
+11.6
+11.7
+
+8
+
+– Tenir une manifestation publique taille B ou C
+– Tenir une manifestation publique taille
+publique taille D et supérieure
+– Exploiter un automate délivrant des produits
+du tabac
+– Organiser une loterie
+– Organiser une tombola ou un loto
+– Exercer durablement le commerce de détail
+de boissons alcooliques
+– Exercer temporairement le commerce de
+détail de boissons alcooliques
+– Exercer durablement le débit de boissons
+alcooliques
+– Exercer temporairement le débit de boissons
+alcooliques
+– Exercer une activité de détective ou d'agent
+d'investigation privé
+– Exercer le tatouage, le maquillage permanent
+et le perçage
+– Exercer l’octroi de crédits à la consommation
+et le courtage en crédit
+– Exercer le commerce itinérant pour une durée
+inférieure à une année
+– Exercer le courtage matrimonial (art. 406c
+CO)
+– Organiser des activités sportives à risque
+– Organiser des activités sportives à risque,
+renouvellement
+– Vendre des engins pyrotechniques au public
+de manière permanente
+– Vendre des engins pyrotechniques au
+public de manière temporaire
+– Permis d’exploitation (art. 11 LEP)
+Modification d’autorisations:
+– Selon tarif horaire fixé à l'article 1 mais au
+maximum le montant prévu pour une nouvelle
+autorisation.
+Etablissement d'une autorisation demandée hors
+délai (dans la mesure où les disponibilités du
+service le permettent):
+- Une semaine après le délai, majoration
+- Deux semaines après le délai, majoration
+- Trois semaines après le délai, majoration
+Retrait d’autorisations
+Examen et validation du concept d'autocontrôle:
+- Remise de boissons
+- Remise de denrées alimentaires préemballées
+acquises de tiers
+
+Fr.
+
+100.–
+
+Fr.
+
+300.–
+
+Fr.
+Fr.
+Fr.
+
+100.–
+300.–
+50.–
+
+Fr.
+
+300.–
+
+Fr.
+
+100.–
+
+Fr.
+
+200.–
+
+Fr.
+
+50.–
+
+Fr.
+
+300.–
+
+Fr.
+
+100.–
+
+Fr.
+
+500.–
+
+Fr.
+
+100.–
+
+Fr.
+Fr.
+
+200.–
+100.–
+
+Fr.
+
+50.–
+
+Fr.
+
+500.–
+
+Fr.
+Fr.
+
+100.–
+300.–
+
+Fr.
+Fr.
+Fr.
+Fr.
+
+100.–
+150.–
+200.–
+200.–
+
+Fr.
+
+100.–
+
+Fr.
+
+250.–
+
+806.15
+
+11.8
+
+11.9
+
+Exceptions
+
+- Préparation et remise de denrées alimentaires
+- Tatouage, maquillage permanent et perçage
+- Nouvel examen suite à demandes de
+correction:
+selon tarif horaire fixé à l’article premier
+Retrait d’autorisations
+Encaissement de redevances redistribuées à des
+tiers:
+- Par entité taxée et par année, à charge du
+tiers bénéficiaire
+Dérogations
+- Dérogation d'horaire pour expositions
+commerciales, pour une année
+
+Fr.
+Fr.
+
+500.–
+250.–
+
+Fr.
+
+50.–
+
+Fr.
+
+100.–
 
 Art. 316) 1Les émoluments fixés aux articles 1 et 2 peuvent être réduits selon
 les règles suivantes:
@@ -889,46 +1124,59 @@ particulières.
 Les tarifs pour frais d'analyse mentionnés aux articles premier et 2 peuvent
 être majorés jusqu'à concurrence de 50% au cas où l'analyse présente des
 difficultés particulières en raison de la nature de l'échantillon.
+Disposition
+transitoire relative
+à la modification
+du 17 décembre
+2014
+
+Art. 3a17) Les structures d'accueil des enfants qui disposent au 31 décembre
+2014 d'une autorisation au sens de la loi sur l'accueil des enfants (LAE), du 28
+septembre 201018), sont exonérées des émoluments prévus à l'article 2,
+chiffres 11.3 et 11.7, pour l'établissement de leur première autorisation.
+
 Abrogation du droit Art. 4
 en vigueur
 
 Sont abrogées les dispositions légales suivantes:
 
 - l'arrêté fixant les émoluments et les contributions perçus par le laboratoire
-cantonal, du 22 janvier 200317);
+cantonal, du 22 janvier 200319);
 - l'arrêté concernant les émoluments perçus par le service vétérinaire
-cantonal, du 12 novembre 200318);
-
-16)
-
-er
-
-Teneur selon A du 21 décembre 2011 (FO 2011 N° 51) avec effet au 1 janvier 2012
-FO 2003 N° 8
-18)
-FO 2003 N° 88
-17)
-
-7
-
-806.15
+cantonal, du 12 novembre 200320);
 - le règlement concernant l'office de vérification en métrologie, du 23
-décembre 199819).
+décembre 199821).
 Entrée en vigueur
 
 Art. 5
+
+16)
 
 1
 
 Le présent arrêté entre en vigueur le 1er janvier 2007.
 
+er
+
+Teneur selon A du 21 décembre 2011 (FO 2011 N° 51) avec effet au 1 janvier 2012
+er
+Introduit par A du 17 décembre 2014 (FO 2015 N° 4) avec effet au 1 janvier 2015
+18)
+RSN 400.1
+19)
+FO 2003 N° 8
+20)
+FO 2003 N° 88
+21)
+FO 1999 N° 1
+17)
+
+9
+
+806.15
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-19)
-
-8
-
-FO 1999 N° 1
+10
