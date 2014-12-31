@@ -3,13 +3,13 @@ jurisdiction: "AI"
 number: "640.000"
 title: "Steuergesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/1834/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/1840/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/697"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
 1
 
 640.000
@@ -54,14 +54,14 @@ Konfession und von den juristischen Personen.
 
 Gehören bei konfessionell gemischten Ehen beide Ehegatten der Konfession einer
 staatlich anerkannten Kirchgemeinde an, wird die Kirchensteuer je zur Hälfte erhoben. Gehört nur ein Ehegatte der Konfession einer solchen an, wird die Kirchensteuer zur Hälfte erhoben. Jeder Ehegatte kann verlangen, dass die Kirchensteuer
-
-1 Mit Revisionen vom 25. April 2004, 24. April 2005, 30. April 2006, 25. April 2010 und 29. April 2012.
+1 Mit Revisionen vom 25. April 2004, 24. April 2005, 30. April 2006, 25. April 2010, 29. April 2012 und
+27. April 2014.
 2 Titel und Ingress abgeändert durch LdsgB vom 25. April 2004.
 * Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
 
 Kirchensteuer
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
 
 640.000
 
@@ -112,7 +112,7 @@ vom 18. Juni 2004 entspricht in diesem Gesetz derjenigen von Ehegatten.
 1 Abgeändert (Abs. 2 und 3) durch LdsgB vom 30. April 2006 (Inkrafttreten: 1. Januar 2007).
 2 Eingefügt durch LdsgB vom 30. April 2006 (Inkrafttreten: 1. Januar 2007).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
 3
 
 640.000
@@ -171,7 +171,7 @@ einer Vorsorgeeinrichtung mit Sitz im Kanton ausgerichtet werden;
 Wirtschaftliche
 Zugehörigkeit
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
 
 640.000
 
@@ -231,7 +231,7 @@ bereits verrechenbar sind. Erzielt die ausländische Betriebsstätte in den nach
 30. April 2006 (Inkrafttreten: 1. Januar 2007). Abs. 4 aufgehoben durch LdsgB vom 25. April 2010
 (Inkrafttreten: 1. Januar 2011).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
 5
 
 640.000
@@ -292,7 +292,7 @@ Beginn des Jahres, in dem sie volljährig werden, dem Inhaber der elterlichen So
 
 Familienbesteuerung
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
 
 640.000
 
@@ -349,10 +349,11 @@ Der überlebende Ehegatte haftet mit seinem Erbteil und dem Betrag, den er aufgr
 1 Eingefügt durch LdsgB vom 25. April 2010 (Inkrafttreten: 1. Januar 2011).
 2 Eingefügt (Abs. 3) durch LdsgB vom 30. April 2006 (Inkrafttreten: 1. Januar 2007).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
-7
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
 
 640.000
+
+7
 
 3
 
@@ -385,59 +386,86 @@ Steuerpflichtige keinen steuerrechtlichen Wohnsitz in der Schweiz hat.
 3
 
 Mit dem Steuernachfolger haften für die Steuer des Erblassers solidarisch der Erbschaftsverwalter und der Willensvollstrecker. Die Haftung entfällt, wenn der Haftende nachweist, dass er alle nach den Umständen gebotene Sorgfalt angewendet hat.
-Art. 172
-1
+Art. 17
 
-Natürliche Personen, die erstmals oder nach mindestens zehnjähriger Landesabwesenheit in der Schweiz steuerrechtlichen Wohnsitz oder Aufenthalt nehmen und
-hier keine Erwerbstätigkeit ausüben, haben das Recht, bis zum Ende der laufenden
-Steuerperiode anstelle der Einkommens- und Vermögenssteuer eine Steuer nach
-dem Aufwand zu entrichten.
 2
 
-Sind diese Personen nicht Schweizer Bürger, so steht ihnen das Recht auf Entrichtung der Steuer nach dem Aufwand auch weiterhin zu.
-3
+1
 
-Die Steuer wird nach dem Aufwand des Steuerpflichtigen und seiner Familie bemessen und nach den ordentlichen Steuersätzen berechnet. Sie muss aber min1 Abgeändert (Abs. 2 lit. c) durch LdsgB vom 25. April 2004. Abgeändert (Abs. 2 lit. a) durch LdsgB
+Natürliche Personen, die nicht das Schweizer Bürgerrecht haben und die erstmals
+oder nach mindestens zehnjähriger Landesabwesenheit in der Schweiz steuerrechtlichen Wohnsitz oder Aufenthalt nehmen und hier keine Erwerbstätigkeit ausüben,
+haben das Recht, anstelle der Einkommens- und Vermögenssteuer eine Steuer
+nach dem Aufwand zu entrichten.
+2
+
+Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe leben, müssen beide
+die Voraussetzungen nach Abs. 1 dieses Artikels erfüllen.
+
+1 Abgeändert (Abs. 2 lit. c) durch LdsgB vom 25. April 2004. Abgeändert (Abs. 2 lit. a) durch LdsgB
 vom 30. April 2006 (Inkrafttreten: 1. Januar 2007).
-2 Abgeändert (Abs. 4) durch LdsgB vom 25. April 2004.
+2 Abgeändert (Abs. 4) durch LdsgB vom 25. April 2004. Abgeändert durch LdsgB vom 27. April 2014
+(Inkrafttreten: 1. Januar 2015).
 
 Besteuerung
 nach dem Aufwand
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
 
 640.000
 
 8
 
-destens gleich hoch angesetzt werden wie die nach dem ordentlichen Tarif berechnete Steuer vom gesamten Bruttobetrag:
-a) des in der Schweiz gelegenen unbeweglichen Vermögens und von dessen Einkünften;
-b) der in der Schweiz gelegenen Fahrnis und von deren Einkünften;
-c) des in der Schweiz angelegten beweglichen Kapitalvermögens, mit Einschluss
-der grundpfändlich gesicherten Forderungen, und von dessen Einkünften;
-d) der in der Schweiz verwerteten Urheberrechte, Patente und ähnlichen Rechte
-und von deren Einkünften;
-e) der Ruhegehälter, Renten und Pensionen, die aus schweizerischen Quellen
-fliessen;
-f) der Einkünfte, für die der Steuerpflichtige aufgrund eines von der Schweiz abgeschlossenen Abkommens zur Vermeidung der Doppelbesteuerung gänzliche
-oder teilweise Entlastung von ausländischen Steuern beansprucht.
+3
+
+Die Steuer vom Einkommen wird nach den weltweiten Lebenshaltungskosten des
+Steuerpflichtigen und der von ihm unterhaltenen Personen bemessen und nach
+dem ordentlichen Tarif berechnet. Der massgebliche Aufwand wird nach dem
+höchsten der folgenden Beträge festgesetzt:
+a)
+b)
+c)
+
+Fr. 400'000.–;
+für Steuerpflichtige mit eigenem Haushalt: dem Siebenfachen des jährlichen
+Mietzinses oder Eigenmietwerts;
+für die übrigen Steuerpflichtigen: dem Dreifachen des jährlichen Pensionspreises für Unterkunft und Verpflegung.
+
 4
 
-Die Standeskommission kann die zur Erhebung der Steuer nach dem Aufwand
-erforderlichen Weisungen erlassen. Eine von Abs. 3 dieses Artikels abweichende
-Steuerbemessung und Steuerberechnung ist zulässig, wenn dies erforderlich ist,
-um den in den Abs. 1 und 2 dieses Artikels erwähnten Steuerpflichtigen die Entlastung von den Steuern eines ausländischen Staates zu ermöglichen, mit dem die
-Schweiz ein Abkommen zur Vermeidung der Doppelbesteuerung abgeschlossen
-hat.
+Die Steuer vom Vermögen wird nach einem Vermögen bemessen, das mindestens
+dem 20-fachen massgeblichen Aufwand nach Abs. 3 dieses Artikels entspricht, und
+nach dem ordentlichen Steuersatz berechnet.
+5
+
+Die Steuer nach dem Aufwand wird insgesamt wenigstens gleich hoch angesetzt
+wie die nach den ordentlichen Steuersätzen berechneten Einkommens- und Vermögenssteuern vom gesamten Bruttobetrag:
+a)
+b)
+c)
+d)
+e)
+f)
+
+des in der Schweiz gelegenen unbeweglichen Vermögens und von dessen Einkünften;
+der in der Schweiz befindlichen Fahrnis und von deren Einkünften;
+des in der Schweiz angelegten beweglichen Kapitalvermögens, mit Einschluss
+der grundpfändlich gesicherten Forderungen, und von dessen Einkünften;
+der in der Schweiz verwerteten Urheberrechte, Patente und ähnlichen Rechte
+und von deren Einkünften;
+der Ruhegehälter, Renten und Pensionen, die aus schweizerischen Quellen
+fliessen;
+der Einkünfte, für die der Steuerpflichtige aufgrund eines von der Schweiz abgeschlossenen Abkommens zur Vermeidung der Doppelbesteuerung gänzliche
+oder teilweise Entlastung von ausländischen Steuern beansprucht.
+
+6
+
+Werden Einkünfte aus einem Staat nur dann von dessen Steuern entlastet, wenn
+die Schweiz diese Einkünfte allein oder mit andern Einkünften zum Satz des Gesamteinkommens besteuert, so wird die Steuer nicht nur nach den in Abs. 5 dieses
+Artikels bezeichneten Einkünften, sondern auch nach allen aufgrund des betreffenden Doppelbesteuerungsabkommens der Schweiz zugewiesenen Einkommensbestandteilen aus dem Quellenstaat bemessen.
 Art. 181
-Angehörige diplomatischer
-und konsularischer Vertretungen
-
-1
-
-1. Steuerbare
-Einkünfte
-a. Allgemeines
+Angehörige diplomatischer und
+konsularischer
+Vertretungen
 
 1
 
@@ -445,26 +473,32 @@ Die nach Art. 2 Abs. 2 des Gaststaatgesetzes vom 22. Juni 2007 gewährten steuer
 2
 
 Bei teilweiser Steuerpflicht gilt Art. 10 Abs. 1 dieses Gesetzes.
+
+1 Abgeändert (Abs. 2) durch LdsgB vom 25. April 2004. Abgeändert (Abs. 1) durch LdsgB vom
+25. April 2010 (Inkrafttreten: 1. Januar 2011).
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
+9
+
+640.000
+
 B. Einkommenssteuer
 Art. 19
+1
 
 Der Einkommenssteuer unterliegen alle wiederkehrenden und einmaligen Einkünfte.
 2
 
 Als Einkommen gelten auch Naturalbezüge jeder Art, insbesondere freie Verpflegung und Unterkunft sowie der Wert selbstverbrauchter Erzeugnisse und Waren
 des eigenen Betriebes.
+
+1. Steuerbare
+Einkünfte
+a. Allgemeines
+
 3
 
 Die Gewinne aus der Veräusserung von Grundstücken des Privatvermögens unterliegen der Grundstückgewinnsteuer.
-
-1 Abgeändert (Abs. 2) durch LdsgB vom 25. April 2004. Abgeändert (Abs. 1) durch LdsgB vom
-25. April 2010 (Inkrafttreten: 1. Januar 2011).
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
-9
-
-640.000
-
 Art. 201
 1
 
@@ -494,10 +528,6 @@ Geldwerte Vorteile aus echten Mitarbeiterbeteiligungen, ausser aus gesperrten
 oder nicht börsenkotierten Optionen, sind im Zeitpunkt des Erwerbs als Einkommen
 aus unselbständiger Erwerbstätigkeit steuerbar. Die steuerbare Leistung entspricht
 deren Verkehrswert vermindert um einen allfälligen Erwerbspreis.
-
-ba. Einkünfte
-aus echten Mitarbeiterbeteiligungen
-
 2
 
 Bei Mitarbeiteraktien sind für die Berechnung der steuerbaren Leistung Sperrfristen
@@ -507,34 +537,35 @@ mit einem Einschlag von 6 Prozent pro Sperrjahr auf deren Verkehrswert zu berüc
 Geldwerte Vorteile aus gesperrten oder nicht börsenkotierten Mitarbeiteroptionen
 werden im Zeitpunkt der Ausübung besteuert. Die steuerbare Leistung entspricht
 dem Verkehrswert der Aktie bei Ausübung vermindert um den Ausübungspreis.
+
+1 Abgeändert durch LdsgB vom 29. April 2012 (Inkrafttreten: 1. Januar 2013).
+2 Eingefügt durch LdsgB vom 29. April 2012 (Inkrafttreten: 1. Januar 2013).
+
+ba. Einkünfte
+aus echten Mitarbeiterbeteiligungen
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
+
+640.000
+
+10
+
 4
 
 Hatte der Steuerpflichtige nicht während der gesamten Zeitspanne zwischen Erwerb und Entstehen des Ausübungsrechts der gesperrten Mitarbeiteroptionen nach
 Abs. 3 dieses Artikels steuerrechtlichen Wohnsitz oder Aufenthalt in der Schweiz,
 so werden die geldwerten Vorteile daraus anteilsmässig im Verhältnis zwischen der
 gesamten zu der in der Schweiz verbrachten Zeitspanne besteuert.
-Art. 20ter3
-Geldwerte Vorteile aus unechten Mitarbeiterbeteiligungen sind im Zeitpunkt ihres
-Zuflusses steuerbar.
-
-1 Abgeändert durch LdsgB vom 29. April 2012 (Inkrafttreten: 1. Januar 2013).
-2 Eingefügt durch LdsgB vom 29. April 2012 (Inkrafttreten: 1. Januar 2013).
-3 Eingefügt durch LdsgB vom 29. April 2012 (Inkrafttreten: 1. Januar 2013).
+Art. 20ter1
+Geldwerte Vorteile aus unechten Mitarbeiterbeteiligungen sind im Zeitpunkt ihres Zuflusses steuerbar.
+Art. 212
+c. Selbständige
+Erwerbstätigkeit
+ca. Allgemeines
 
 bb. Einkünfte
 aus unechten
 Mitarbeiterbeteiligungen
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
-
-640.000
-
-10
-
-Art. 211
-c. Selbständige
-Erwerbstätigkeit
-ca. Allgemeines
 
 1
 
@@ -557,12 +588,22 @@ dieses Gesetzes sinngemäss.
 
 Kapitalgewinne aus der Veräusserung land- und forstwirtschaftlicher Liegenschaften des Geschäftsvermögens werden den Einkünften aus selbständiger Erwerbstätigkeit zugerechnet, soweit der Veräusserungserlös den Einkommenssteuerwert,
 nicht aber die Anlagekosten übersteigt. Art. 108 Abs. 3 dieses Gesetzes ist sinngemäss anwendbar.
-Art. 222
+Art. 223
 cb. Umstrukturierungen
 
 1
 
 Stille Reserven einer Personenunternehmung (Einzelunternehmen, Personengesellschaft) werden bei Umstrukturierungen, insbesondere im Fall der Fusion, Spaltung oder Umwandlung, nicht besteuert, soweit die Steuerpflicht in der Schweiz
+1 Eingefügt durch LdsgB vom 29. April 2012 (Inkrafttreten: 1. Januar 2013).
+2 Abgeändert (Abs. 3 und 4) durch LdsgB vom 25. April 2004. Abgeändert (Abs. 2 bis 5) durch LdsgB
+vom 30. April 2006 (Inkrafttreten: 1. Januar 2007).
+3 Abgeändert durch LdsgB vom 30. April 2006 (Inkrafttreten: 1. Januar 2007).
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
+11
+
+640.000
+
 fortbesteht und die bisher für die Einkommenssteuer massgeblichen Werte übernommen werden:
 a) bei der Übertragung von Vermögenswerten auf eine andere Personenunternehmung;
 b) bei der Übertragung eines Betriebs oder eines Teilbetriebs auf eine juristische
@@ -571,16 +612,7 @@ c) beim Austausch von Beteiligungs- oder Mitgliedschaftsrechten anlässlich von
 Umstrukturierungen im Sinne von Art. 63 Abs. 1 dieses Gesetzes oder von fusionsähnlichen Zusammenschlüssen.
 2
 
-Bei einer Umstrukturierung nach Abs. 1 lit. b dieses Artikels werden die übertragenen stillen Reserven im Verfahren nach den Art. 153 - 155 dieses Gesetzes nach1 Abgeändert (Abs. 3 und 4) durch LdsgB vom 25. April 2004. Abgeändert (Abs. 2 bis 5) durch LdsgB
-vom 30. April 2006 (Inkrafttreten: 1. Januar 2007).
-2 Abgeändert durch LdsgB vom 30. April 2006 (Inkrafttreten: 1. Januar 2007).
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
-11
-
-640.000
-
-träglich besteuert, soweit während den der Umstrukturierung nachfolgenden fünf
+Bei einer Umstrukturierung nach Abs. 1 lit. b dieses Artikels werden die übertragenen stillen Reserven im Verfahren nach den Art. 153 - 155 dieses Gesetzes nachträglich besteuert, soweit während den der Umstrukturierung nachfolgenden fünf
 Jahren Beteiligungs- oder Mitgliedschaftsrechte zu einem über dem übertragenen
 steuerlichen Eigenkapital liegenden Preis veräussert werden; die juristische Person
 kann in diesem Fall entsprechende, als Gewinn versteuerte stille Reserven geltend
@@ -610,14 +642,7 @@ Art. 232
 
 Steuerbar sind die Erträge aus beweglichem Vermögen, insbesondere:
 a) Zinsen aus Guthaben, einschliesslich ausbezahlter Erträge aus rückkaufsfähigen Kapitalversicherungen mit Einmalprämie im Erlebensfall oder bei Rückkauf, ausser wenn diese Kapitalversicherungen der Vorsorge dienen. Als der
-Vorsorge dienend gilt die Auszahlung der Versicherungsleistung ab dem vollendeten 60. Altersjahr des Versicherten aufgrund eines wenigstens fünfjährigen
-Vertragsverhältnisses, das vor Ablauf des 66. Altersjahres eingegangen wurde.
-In diesem Falle ist die Leistung steuerfrei;
-b) Einkünfte aus der Veräusserung oder Rückzahlung von Obligationen mit überwiegender Einmalverzinsung (globalverzinsliche Obligationen, DiskontObligationen), die dem Inhaber anfallen;
-c) Dividenden, Gewinnanteile, Liquidationsüberschüsse und geldwerte Vorteile
-aus Beteiligungen aller Art, soweit sie keine Rückzahlung von Grund- oder
-Stammkapital sowie von Einlagen, Aufgeldern und Zuschüssen, die von den
-Inhabern der Beteiligungsrechte nach dem 31. Dezember 1996 geleistet wor1 Eingefügt durch LdsgB vom 25. April 2010 (Inkrafttreten: 1. Januar 2011).
+1 Eingefügt durch LdsgB vom 25. April 2010 (Inkrafttreten: 1. Januar 2011).
 2 Abgeändert (Abs. 1 lit. c) durch LdsgB vom 25. April 2004. Abgeändert (Abs. 1 lit. a) durch LdsgB
 vom 30. April 2006 (Inkrafttreten: 1. Januar 2007). Abgeändert (Abs. 1 lit. c und e) durch LdsgB vom
 25. April 2010 (Inkrafttreten: 1. Januar 2011).
@@ -626,9 +651,13 @@ d. Bewegliches
 Vermögen
 da. Grundsatz
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
 
 640.000
+
+b)
+
+c)
 
 d)
 e)
@@ -636,7 +665,14 @@ f).
 
 12
 
-den sind, darstellen. Ein bei der Rückgabe von Beteiligungsrechten im Sinne
+Vorsorge dienend gilt die Auszahlung der Versicherungsleistung ab dem vollendeten 60. Altersjahr des Versicherten aufgrund eines wenigstens fünfjährigen
+Vertragsverhältnisses, das vor Ablauf des 66. Altersjahres eingegangen wurde.
+In diesem Falle ist die Leistung steuerfrei;
+Einkünfte aus der Veräusserung oder Rückzahlung von Obligationen mit überwiegender Einmalverzinsung (globalverzinsliche Obligationen, DiskontObligationen), die dem Inhaber anfallen;
+Dividenden, Gewinnanteile, Liquidationsüberschüsse und geldwerte Vorteile
+aus Beteiligungen aller Art, soweit sie keine Rückzahlung von Grund- oder
+Stammkapital sowie von Einlagen, Aufgeldern und Zuschüssen, die von den
+Inhabern der Beteiligungsrechte nach dem 31. Dezember 1996 geleistet worden sind, darstellen. Ein bei der Rückgabe von Beteiligungsrechten im Sinne
 von Art. 4a des Bundesgesetzes über die Verrechnungssteuer vom 13. Oktober
 1965 (VStG) an die Kapitalgesellschaft oder Genossenschaft erzielter Vermögensertrag gilt in dem Jahr als realisiert, in welchem die Verrechnungssteuerforderung entsteht (Art. 12 Abs. 1 und 1bis VStG);
 Einkünfte aus Vermietung, Verpachtung, Nutzniessung oder sonstiger Nutzung
@@ -669,20 +705,19 @@ Grund- oder Stammkapital einer Kapitalgesellschaft oder Genossenschaft aus
 dem Privatvermögen in das Geschäftsvermögen einer Personenunternehmung
 oder einer juristischen Person, an welcher der Veräusserer oder Einbringer
 nach der Übertragung zu wenigstens 50 Prozent am Kapital beteiligt ist, soweit
+1 Eingefügt durch LdsgB vom 25. April 2010 (Inkrafttreten: 1. Januar 2011).
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
+13
+
+640.000
+
 die gesamthaft erhaltene Gegenleistung den Nennwert der übertragenen Beteiligung übersteigt. Dies gilt sinngemäss auch, wenn mehrere Beteiligte die Übertragung gemeinsam vornehmen.
 2
 
 Mitwirkung nach Abs. 1 lit. a dieses Artikels liegt vor, wenn der Verkäufer weiss
 oder wissen muss, dass der Gesellschaft zur Finanzierung des Kaufpreises Mittel
 entnommen und nicht wieder zugeführt werden.
-
-1 Eingefügt durch LdsgB vom 25. April 2010 (Inkrafttreten: 1. Januar 2011).
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
-13
-
-640.000
-
 Art. 241
 1
 
@@ -708,10 +743,6 @@ Art. 252
 
 Steuerbar sind alle Einkünfte aus der Alters-, Hinterlassenen- und Invalidenversicherung, aus Einrichtungen der beruflichen Vorsorge und aus anerkannten Formen
 der gebundenen Selbstvorsorge, mit Einschluss der Kapitalabfindungen und Rückzahlungen von Einlagen, Prämien und Beiträgen.
-
-f. Einkünfte aus
-Vorsorge
-
 2
 
 Als Einkünfte aus der beruflichen Vorsorge gelten insbesondere Leistungen aus
@@ -719,34 +750,33 @@ Vorsorgekassen, aus Spar- und Gruppenversicherungen sowie aus Freizügigkeitspol
 3
 
 Einkünfte aus Leibrenten und Verpfründung sind zu 40 Prozent steuerbar.
-Art. 263
 
-Steuerbar sind auch :
+1 Abgeändert (Abs. 2) durch LdsgB vom 25. April 2004.
+2 Abgeändert (Abs. 3) durch LdsgB vom 30. April 2006 (Inkrafttreten: 1. Januar 2007).
+
+f. Einkünfte aus
+Vorsorge
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
+
+640.000
+
+14
+
+Art. 261
+g. Übrige Einkünfte
+
+Steuerbar sind auch:
 a) alle anderen Einkünfte, die an die Stelle des Einkommens aus Erwerbstätigkeit
 treten;
 b) einmalige oder wiederkehrende Zahlungen bei Tod sowie für bleibende körperliche oder gesundheitliche Nachteile;
 c) Entschädigungen für die Aufgabe oder Nichtausübung einer Tätigkeit;
 d) Entschädigungen für die Nichtausübung eines Rechtes;
 e) Einkünfte aus Lotterien und lotterieähnlichen Veranstaltungen, ausgenommen
-die Gewinne in Spielbanken gemäss Art. 27 lit. k dieses Gesetzes;
-
-1 Abgeändert (Abs. 2) durch LdsgB vom 25. April 2004.
-2 Abgeändert (Abs. 3) durch LdsgB vom 30. April 2006 (Inkrafttreten: 1. Januar 2007).
-3 Abgeändert (lit. e und f) durch LdsgB vom 30. April 2006 (Inkrafttreten: 1. Januar 2007).
-
-g. Übrige Einkünfte
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
-
-640.000
-
-f)
-
-14
-
-Unterhaltsbeiträge, die ein Steuerpflichtiger bei Scheidung, gerichtlicher oder
+die Gewinne gemäss Art. 27 lit. k und l dieses Gesetzes;
+f) Unterhaltsbeiträge, die ein Steuerpflichtiger bei Scheidung, gerichtlicher oder
 tatsächlicher Trennung für sich erhält, sowie Unterhaltsbeiträge, die ein Elternteil für die unter seiner elterlichen Sorge stehenden Kinder erhält.
-Art. 271
+Art. 272
 
 h. Steuerfreie
 Einkünfte
@@ -767,12 +797,24 @@ i) die Einkünfte aufgrund der Bundesgesetzgebung über Ergänzungsleistungen
 zur Alters-, Hinterlassenen- und Invalidenversicherung;
 k) die bei Glücksspielen in Spielbanken gemäss Bundesgesetz über Glücksspiele
 und Spielbanken erzielten Gewinne.
-Art. 282
+l) die einzelnen Gewinne bis zu einem Betrag von Fr. 1'000.– aus einer Lotterie
+oder einer lotterieähnlichen Veranstaltung;
 
-2. Ermittlung des
-Reineinkommens
-a. Grundsatz
+1 Abgeändert (lit. e und f) durch LdsgB vom 30. April 2006 (Inkrafttreten: 1. Januar 2007). Abgeändert
+durch LdsgB vom 27. April 2014 (Inkrafttreten: 1. Januar 2015).
+2 Abgeändert (lit. c und f) durch LdsgB vom 25. April 2004. Abgeändert (lit. d, g und k) durch LdsgB
+vom 30. April 2006 (Inkrafttreten: 1. Januar 2007). Abgeändert (lit. l und m angefügt) durch LdsgB
+vom 27. April 2014 (Inkrafttreten: 1. Januar 2015).
 
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
+15
+
+640.000
+
+m) der Sold der Milizfeuerwehrleute bis zum Betrag von Fr. 5'000.– für Dienstleistungen im Zusammenhang mit der Erfüllung der Kernaufgaben der Feuerwehr,
+wie Übungen, Pikettdienste, Kurse, Inspektionen und Ernstfalleinsätze zur Rettung, Brandbekämpfung, allgemeine Schadenwehr, Elementarschadenbewältigung. Ausgenommen sind Pauschalzulagen für Kader sowie Funktionszulagen
+und Entschädigungen für administrative Arbeiten und für Dienstleistungen, welche die Feuerwehr freiwillig erbringt.
+Art. 281
 1
 
 Zur Ermittlung des Reineinkommens werden von den gesamten steuerbaren Einkünften die zu ihrer Erzielung notwendigen Aufwendungen und allgemeinen Abzüge
@@ -781,39 +823,28 @@ gemäss Art. 29 - 35 dieses Gesetzes abgezogen.
 
 Das Reineinkommen entspricht mindestens dem Aufwand der davon lebenden
 Personen, wenn der Steuerpflichtige nicht nachweist, dass der Aufwand aus steuerfreien Einkünften oder aus Vermögen bestritten wurde.
-Art. 293
 
-b. Unselbständige Erwerbstätigkeit
+2. Ermittlung des
+Reineinkommens
+a. Grundsatz
 
+Art. 292
 1
 
 Als Berufskosten werden abgezogen:
 a) die notwendigen Kosten für Fahrten zwischen Wohn- und Arbeitsstätte;
-
-1 Abgeändert (lit. c und f) durch LdsgB vom 25. April 2004. Abgeändert (lit. d, g und k) durch LdsgB
-vom 30. April 2006 (Inkrafttreten: 1. Januar 2007).
-2 Abgeändert (Abs. 1) durch LdsgB vom 25. April 2004.
-3 Abgeändert (Abs. 2) durch LdsgB vom 25. April 2004.
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
-15
-
-b)
-c)
-d)
-
-640.000
-
-die notwendigen Mehrkosten für Verpflegung ausserhalb der Wohnstätte und
+b) die notwendigen Mehrkosten für Verpflegung ausserhalb der Wohnstätte und
 bei Schichtarbeit;
-die übrigen für die Ausübung des Berufes erforderlichen Kosten;
-die mit dem Beruf zusammenhängenden Weiterbildungs- und Umschulungskosten.
+c) die übrigen für die Ausübung des Berufes erforderlichen Kosten;
+d) die mit dem Beruf zusammenhängenden Weiterbildungs- und Umschulungskosten.
+
+b. Unselbständige Erwerbstätigkeit
 
 2
 
 Für die Berufskosten nach Abs. 1 lit. a - c dieses Artikels legt die Standeskommission Pauschalansätze fest; im Falle von Abs. 1 lit. a und c dieses Artikels steht dem
 Steuerpflichtigen der Nachweis höherer Kosten offen.
-Art. 301
+Art. 303
 1
 
 Bei selbständiger Erwerbstätigkeit werden die geschäfts- oder berufsmässig begründeten Kosten abgezogen.
@@ -823,20 +854,38 @@ a) die buchmässig ausgewiesenen Abschreibungen, Wertberichtigungen und
 Rückstellungen im Sinne von Art. 31 dieses Gesetzes;
 b) die eingetretenen und verbuchten Verluste auf Geschäftsvermögen;
 c) die Beiträge und Zuwendungen an Vorsorgeeinrichtungen zugunsten des eigenen Personals, sofern jede zweckwidrige Verwendung ausgeschlossen ist;
-d) die verbuchten Rücklagen für Forschungs- und Entwicklungsaufträge an Dritte
-bis zehn Prozent des ausgewiesenen Geschäftsertrags, insgesamt jedoch
-höchstens bis eine Million Franken;
-e) die Zinsen auf Geschäftsschulden und Zinsen, die auf Beteiligungen gemäss
-Art. 21 Abs. 2 dieses Gesetzes entfallen.
+1 Abgeändert (Abs. 1) durch LdsgB vom 25. April 2004.
+2 Abgeändert (Abs. 2) durch LdsgB vom 25. April 2004.
+3 Abgeändert (Abs. 2 lit. a) durch LdsgB vom 25. April 2004. Eingefügt (Abs. 2 lit. e und Abs. 3) durch
+LdsgB vom 30. April 2006 (Inkrafttreten: 1. Januar 2007).
 
 c. Selbständige
 Erwerbstätigkeit
 ca. Allgemeines
 
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
+
+640.000
+
+d)
+
+e)
+
+16
+
+die verbuchten Rücklagen für Forschungs- und Entwicklungsaufträge an Dritte
+bis zehn Prozent des ausgewiesenen Geschäftsertrags, insgesamt jedoch
+höchstens bis eine Million Franken;
+die Zinsen auf Geschäftsschulden und Zinsen, die auf Beteiligungen gemäss
+Art. 21 Abs. 2 dieses Gesetzes entfallen.
+
 3
 
 Nicht abziehbar sind Zahlungen von Bestechungsgeldern im Sinne des schweizerischen Strafrechts an schweizerische oder fremde Amtsträger.
-Art. 312
+Art. 311
+cb. Abschreibungen, Wertberichtigungen und
+Rückstellungen
+
 1
 
 Geschäftsmässig begründet sind:
@@ -845,21 +894,6 @@ b) Wertberichtigungen, soweit sie einem angemessenen Ausgleich der in der
 Steuerperiode eingetretenen vorübergehenden Wertverminderung entsprechen;
 c) Rückstellungen, soweit sie zum Ausgleich drohender Verluste notwendig sind
 oder einem Ausgleich von drohenden Verpflichtungen dienen, deren Rechtsbestand oder Höhe am Bilanzstichtag noch unbestimmt ist.
-
-1 Abgeändert (Abs. 2 lit. a) durch LdsgB vom 25. April 2004. Eingefügt (Abs. 2 lit. e und Abs. 3) durch
-LdsgB vom 30. April 2006 (Inkrafttreten: 1. Januar 2007).
-2 Abgeändert (Abs. 4) durch LdsgB vom 25. April 2004. Abs. 4 aufgehoben durch LdsgB vom 25. April
-2010 (Inkrafttreten: 1. Januar 2011).
-
-cb. Abschreibungen, Wertberichtigungen und
-Rückstellungen
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
-
-640.000
-
-16
-
 2
 
 Wertberichtigungen, Rückstellungen und Rücklagen, die nicht mehr geschäftsmässig begründet sind, werden dem Geschäftsertrag zugerechnet.
@@ -884,13 +918,23 @@ oder zugunsten der Erfolgsrechnung aufzulösen.
 Als betriebsnotwendig gilt nur Anlagevermögen, das dem Betrieb unmittelbar dient;
 ausgeschlossen sind insbesondere Vermögensteile, die dem Unternehmen nur als
 Vermögensanlage oder durch ihren Ertrag dienen.
-Art. 331
-cd. Verluste
 
+1 Abgeändert (Abs. 4) durch LdsgB vom 25. April 2004. Abs. 4 aufgehoben durch LdsgB vom 25. April
+2010 (Inkrafttreten: 1. Januar 2011).
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
+17
+
+640.000
+
+Art. 331
 1
 
 Verluste aus den sieben der Steuerperiode vorangegangenen Geschäftsjahren
 können abgezogen werden, soweit sie bei der Berechnung des steuerbaren Einkommens dieser Jahre nicht berücksichtigt werden konnten.
+
+cd. Verluste
+
 2
 
 Mit Leistungen Dritter, die zum Ausgleich einer Unterbilanz im Rahmen einer Sanierung erbracht werden, können auch Verluste verrechnet werden, die in früheren
@@ -901,8 +945,6 @@ konnten.
 Die Abs. 1 und 2 dieses Artikels gelten auch bei Verlegung des steuerrechtlichen
 Wohnsitzes oder des Geschäftsortes innerhalb der Schweiz.
 Art. 34
-d. Privatvermögen
-
 1
 
 Bei beweglichem Privatvermögen können die Kosten der Verwaltung durch Dritte
@@ -914,14 +956,6 @@ Bei Liegenschaften des Privatvermögens können die Unterhaltskosten, die Versic
 Den Unterhaltskosten sind Investitionen gleichgestellt, die dem Energiesparen und
 dem Umweltschutz dienen, soweit sie bei der direkten Bundessteuer abziehbar
 sind.
-
-1 Eingefügt (Abs. 3) durch LdsgB vom 30. April 2006 (Inkrafttreten: 1. Januar 2007).
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
-17
-
-640.000
-
 3
 
 Abzugsfähig sind ferner die Kosten denkmalpflegerischer Arbeiten, welche der
@@ -934,7 +968,21 @@ Wohnzwecken dienen, anstelle der tatsächlichen Kosten und Prämien einen Pausch
 5
 
 Die den Erträgen aus vermieteten oder verpachteten Liegenschaften gegenüberstehenden Baurechtszinsen können abgezogen werden.
+
+1 Eingefügt (Abs. 3) durch LdsgB vom 30. April 2006 (Inkrafttreten: 1. Januar 2007).
+
+d. Privatvermögen
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
+
+640.000
+
+18
+
 Art. 351
+e. Allgemeine
+Abzüge
+
 1
 
 Von den Einkünften werden abgezogen:
@@ -957,35 +1005,27 @@ Sparkapitalien des Steuerpflichtigen und der von ihm unterhaltenen Personen.
 Die Standeskommission legt für jede Steuerperiode die Höhe der Abzüge fest.
 Für Steuerpflichtige ohne Beiträge nach lit. d und e dieses Absatzes sind höhere Abzüge zulässig;
 h) die Krankheits- und Unfallkosten des Steuerpflichtigen und der von ihm unterhaltenen Personen, soweit er die Kosten selber trägt und diese fünf Prozent der
-
-1 Abgeändert (Abs. 1) durch LdsgB vom 25. April 2004. Abgeändert (Abs. 1) durch LdsgB vom
+um die Aufwendungen (Art. 29 - 35 lit. g dieses Gesetzes) verminderten Nettoeinkünfte übersteigen;
+i) die behinderungsbedingten Kosten des Steuerpflichtigen oder der von ihm unterhaltenen Personen mit Behinderungen im Sinne des Bundesgesetzes über
+die Beseitigung von Benachteiligungen von Menschen mit Behinderungen vom
+13. Dezember 2002 (BehiG), soweit der Steuerpflichtige die Kosten selber
+trägt;
+j) die freiwilligen Leistungen von Geld und übrigen Vermögenswerten an juristische Personen mit Sitz in der Schweiz, die im Hinblick auf öffentliche oder ausschliesslich gemeinnützige Zwecke von der Steuerpflicht befreit sind, soweit die
+nachgewiesenen Zuwendungen im Steuerjahr Fr. 100 übersteigen und insge1 Abgeändert (Abs. 1) durch LdsgB vom 25. April 2004. Abgeändert (Abs. 1) durch LdsgB vom
 30. April 2006 (Inkrafttreten: 1. Januar 2007). Abgeändert (Abs. 1 lit. a) durch LdsgB vom 25. April
-2010 (Inkrafttreten: 1. Januar 2011). Eingefügt (Abs. 1 lit. k-l) durch LdsgB vom 29. April 2012 (Inkrafttreten: 1. Januar 2013).
+2010 (Inkrafttreten: 1. Januar 2011). Eingefügt (Abs. 1 lit. k-l) durch LdsgB vom 29. April 2012 (Inkrafttreten: 1. Januar 2013). Eingefügt (Abs. 1 lit. m) durch LdsgB vom 27. April 2014 (Inkrafttreten:
+1. Januar 2015).
 
-e. Allgemeine
-Abzüge
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
-
-640.000
-
-i)
-
-j)
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
+19
 
 k)
 
 l)
 
-18
+640.000
 
-um die Aufwendungen (Art. 29 - 35 lit. g dieses Gesetzes) verminderten Nettoeinkünfte übersteigen;
-die behinderungsbedingten Kosten des Steuerpflichtigen oder der von ihm unterhaltenen Personen mit Behinderungen im Sinne des Bundesgesetzes über
-die Beseitigung von Benachteiligungen von Menschen mit Behinderungen vom
-13. Dezember 2002 (BehiG), soweit der Steuerpflichtige die Kosten selber
-trägt;
-die freiwilligen Leistungen von Geld und übrigen Vermögenswerten an juristische Personen mit Sitz in der Schweiz, die im Hinblick auf öffentliche oder ausschliesslich gemeinnützige Zwecke von der Steuerpflicht befreit sind, soweit die
-nachgewiesenen Zuwendungen im Steuerjahr Fr. 100 übersteigen und insgesamt 20 Prozent der um die Aufwendungen (Art. 29 - 35 lit. g dieses Gesetzes)
+samt 20 Prozent der um die Aufwendungen (Art. 29 - 35 lit. g dieses Gesetzes)
 verminderten Nettoeinkünfte nicht übersteigen. Im gleichen Umfang abziehbar
 sind entsprechende freiwillige Leistungen an Bund, Kantone und Gemeinden
 sowie deren Anstalten.
@@ -1005,53 +1045,55 @@ in einem kantonalen Parlament vertreten sind oder
 
 in einem Kanton bei den letzten Wahlen des kantonalen Parlaments mindestens 3 Prozent der Stimmen erreicht haben.
 
+m) 5 Prozent der einzelnen Gewinne aus Lotterien oder lotterieähnlichen Veranstaltungen als Einsatzkosten, höchstens aber Fr. 5'000.
 2
 
 Bei gemeinsam steuerpflichtigen Ehegatten werden vom Erwerbseinkommen, das
 der zweitverdienende Ehegatte unabhängig vom Beruf, Geschäft oder Gewerbe des
 andern Ehegatten erzielt, Fr. 500 abgezogen; ein gleicher Abzug wird bei erheblicher Mitarbeit eines Ehegatten im Beruf, Geschäft oder Gewerbe des andern Ehegatten gewährt.
 Art. 361
-f. Nicht abziehbare Kosten und
-Aufwendungen
-
 Nicht abziehbar sind die übrigen Kosten und Aufwendungen, insbesondere:
 a) die Aufwendungen für den Unterhalt des Steuerpflichtigen und seiner Familie
 sowie der durch die berufliche Stellung der Steuerpflichtigen bedingte Privataufwand;
 b) die Ausbildungskosten;
 c) die Aufwendungen für Schuldentilgung;
+d) die Aufwendungen für die Anschaffung, Herstellung oder Wertvermehrung von
+Vermögensgegenständen;
+e) Einkommens-, Vermögens-, Quellen-, Erbschafts-, Schenkungs-, Grundstückgewinn-, Liegenschafts- und Handänderungssteuern sowie gleichartige ausländische Steuern.
 
 1 Abgeändert (lit. e) durch LdsgB vom 30. April 2006 (Inkrafttreten: 1. Januar 2007).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+f. Nicht abziehbare Kosten und
+Aufwendungen
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
 
 640.000
 
-19
+20
 
-d)
-e)
-
-die Aufwendungen für die Anschaffung, Herstellung oder Wertvermehrung von
-Vermögensgegenständen;
-Einkommens-, Vermögens-, Quellen-, Erbschafts-, Schenkungs-, Grundstückgewinn-, Liegenschafts- und Handänderungssteuern sowie gleichartige ausländische Steuern.
 Art. 371
+g. Sozialabzüge
 
 1
 
 Vom Reineinkommen werden für die Steuerberechnung abgezogen:
-a) als Kinderabzug Fr. 6'000 für das erste und zweite und Fr. 8'000 für jedes weitere unter der elterlichen Sorge oder Obhut stehende Kind sowie für jedes volljährige, in der beruflichen Ausbildung stehende Kind, für dessen Unterhalt der
+
+a)
+
+b)
+
+als Kinderabzug Fr. 6'000 für das erste und zweite und Fr. 8'000 für jedes weitere unter der elterlichen Sorge oder Obhut stehende Kind sowie für jedes volljährige, in der beruflichen Ausbildung stehende Kind, für dessen Unterhalt der
 Steuerpflichtige zur Hauptsache aufkommt und keinen Abzug gemäss Art. 35
 Abs. 1 lit. c dieses Gesetzes beansprucht. Stehen Kinder unter gemeinsamer
 elterlicher Sorge nicht gemeinsam besteuerter Eltern, kommt der Kinderabzug
 jenem Elternteil zu, der für das Kind Unterhaltsbeiträge erhält. Werden keine
-solchen geleistet, kommt der Kinderabzug jenem Elternteil zu, der für den Unterhalt des Kindes zur Hauptsache aufkommt;
-b) der Abzug gemäss lit. a dieses Absatzes erhöht sich um Fr. 8'000 für jedes
-Kind, das in der schulischen oder beruflichen Ausbildung steht und sich hiefür
+solchen geleistet, wird der Kinderabzug hälftig aufgeteilt;
+der Abzug gemäss lit. a dieses Absatzes erhöht sich um Fr. 8'000 für jedes
+Kind, das in der schulischen oder beruflichen Ausbildung steht und sich hierfür
 ständig am auswärtigen Ausbildungsort aufhalten muss oder wenn die Ausbildungskosten im Wesentlichen vom Steuerpflichtigen selbst bezahlt werden
 müssen. Dabei sind gewährte Stipendien und andere nicht rückzahlbare Ausbildungsbeträge von den Ausbildungskosten abzuziehen. Der Nachweis für die
-erbrachten Kosten ist zu erbringen;
-
-g. Sozialabzüge
+erbrachten Kosten ist zu erbringen.
 
 2
 
@@ -1063,6 +1105,9 @@ Besteht die Steuerpflicht nur während eines Teils der Steuerperiode, werden die
 Sozialabzüge anteilmässig gewährt; für die Bestimmung des Steuersatzes werden
 sie voll angerechnet.
 Art. 382
+h. Steuerberechnung
+ha. Einkommenssteuersatz
+
 1
 
 Die einfache Steuer vom Einkommen beträgt:
@@ -1075,45 +1120,55 @@ Fr.
 2
 Prozent für die weiteren
 Fr.
+3
+Prozent für die weiteren
+Fr.
+4
+Prozent für die weiteren
+Fr.
+5
+Prozent für die weiteren
+Fr.
+6
+Prozent für die weiteren
+Fr.
+7
+Prozent für die weiteren
+Fr.
+7,5
+Prozent für die weitere
+Fr.
 
 3’000
 3’000
 3’000
+3’000
+3’000
+3’000
+4’000
+4’000
+4’000
 
 1 Abgeändert (Abs. 1) durch LdsgB vom 25. April 2004. Abgeändert (Abs. 1 lit. a - c) durch LdsgB vom
 30. April 2006 (Inkrafttreten: 1. Januar 2007). Abs. 1 lit. b abgeändert und lit. d aufgehoben durch
 LdsgB vom 25. April 2010 (Inkrafttreten: 1. Januar 2011). Abs. 1 lit. c aufgehoben durch LdsgB vom
-29. April 2012 (Inkrafttreten: 1. Januar 2013).
+29. April 2012 (Inkrafttreten: 1. Januar 2013). Abgeändert (Abs. 1) durch LdsgB vom 27. April 2014
+(Inkrafttreten: 1. Januar 2015).
 2 Abgeändert (Abs. 2 und 4) durch LdsgB vom 25. April 2004. Abgeändert (Abs. 4) durch LdsgB vom
 30. April 2006 (Inkrafttreten: 1. Januar 2007). Abgeändert (Abs. 3 und 4) durch LdsgB vom 25. April
 2010 (Inkrafttreten: 1. Januar 2011).
 
-h. Steuerberechnung
-ha. Einkommenssteuersatz
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
 
 640.000
 
-3
-4
-5
-6
-7
-7,5
+21
+
 8
 8,5
 9
 8,5
 
-20
-
-Prozent für die weiteren
-Prozent für die weiteren
-Prozent für die weiteren
-Prozent für die weiteren
-Prozent für die weiteren
-Prozent für die weitere
 Prozent für die weitere
 Prozent für die weiteren
 Prozent für die weiteren
@@ -1123,19 +1178,7 @@ Fr.
 Fr.
 Fr.
 Fr.
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
 
-3’000
-3’000
-3’000
-4’000
-4’000
-4’000
 10’000
 34’000
 66’000
@@ -1158,16 +1201,14 @@ steuerbaren Gesamteinkommens berechnet, sofern der Steuerpflichtige eine Beteili
 
 Das steuerbare Gesamteinkommen wird auf die nächsten hundert Franken abgerundet.
 Art. 39
-hb. Kapitalabfindungen für wiederkehrende
-Leistungen
-
 Gehören zu den Einkünften Kapitalabfindungen für wiederkehrende Leistungen,
 wird die Steuer unter Berücksichtigung der übrigen Einkünfte zu dem Satz berechnet, der sich ergäbe, wenn anstelle der einmaligen Leistung eine entsprechende
 jährliche Leistung ausgerichtet würde.
+
+hb. Kapitalabfindungen für wiederkehrende
+Leistungen
+
 Art. 39bis1
-
-hc. Liquidationsgewinne
-
 1
 
 Bei endgültiger Aufgabe der selbständigen Erwerbstätigkeit nach dem vollendeten
@@ -1176,21 +1217,28 @@ realisierten stillen Reserven (Liquidationsgewinne) gesondert besteuert. Einkauf
 2
 
 Werden keine Einkaufsbeiträge nach Art. 35 Abs. 1 lit. d dieses Gesetzes abgezogen, bestimmt sich die einfache Steuer auf dem Betrag der realisierten stillen Reserven, für den der Steuerpflichtige die Zulässigkeit eines Einkaufs nachweist, nach
-1 Eingefügt durch LdsgB vom 30. April 2006 (Inkrafttreten: 1. Januar 2007). Abgeändert durch LdsgB
-vom 25. April 2010 (Inkrafttreten: 1. Januar 2011).
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
-21
-
-640.000
-
 Art. 40 Abs. 1 dieses Gesetzes. Für den Restbetrag der realisierten stillen Reserven
 bestimmt sich die einfache Steuer ebenfalls nach Art. 40 Abs. 1 dieses Gesetzes.
 3
 
 Abs. 1 und 2 dieser Bestimmung gelten auch für den überlebenden Ehegatten, die
-anderen Erben und die Vermächtnisnehmer, wenn sie das übernommene Unternehmen nicht fortführen. Die steuerliche Abrechnung erfolgt spätestens fünf Kalenderjahre nach Ablauf des Todesjahrs des Erblassers.
+anderen Erben und die Vermächtnisnehmer, wenn sie das übernommene Unter-
+
+1 Eingefügt durch LdsgB vom 30. April 2006 (Inkrafttreten: 1. Januar 2007). Abgeändert durch LdsgB
+vom 25. April 2010 (Inkrafttreten: 1. Januar 2011).
+
+hc. Liquidationsgewinne
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
+
+640.000
+
+22
+
+nehmen nicht fortführen. Die steuerliche Abrechnung erfolgt spätestens fünf Kalenderjahre nach Ablauf des Todesjahrs des Erblassers.
 Art. 401
+hd. Kapitalleistungen aus Vorsorge
+
 1
 
 Kapitalleistungen gemäss Art. 25 dieses Gesetzes, gleichartige Kapitalabfindungen
@@ -1198,30 +1246,35 @@ des Arbeitgebers sowie Zahlungen bei Tod und für bleibende körperliche oder ge
 Jahressteuer. Die einfache Steuer beträgt einen Viertel des Satzes gemäss Art. 38
 Abs. 1 - 3 dieses Gesetzes, mindestens aber 0,5 Prozent. Die allgemeinen Abzüge
 und die Sozialabzüge werden nicht gewährt.
-
-hd. Kapitalleistungen aus Vorsorge
-
 2
 
 Der Steueranspruch auf die Jahressteuer entsteht im Zeitpunkt, in dem die Leistung zufliesst.
 C. Vermögenssteuer
 Art. 412
+Steuerobjekt
+
 1
 
 Der Vermögenssteuer unterliegt das gesamte Reinvermögen.
-
-Steuerobjekt
 
 2
 
 Nutzniessungsvermögen wird dem Nutzniesser zugerechnet. Bei Anteilen an kollektiven Kapitalanlagen ist die Wertdifferenz zwischen den Gesamtaktiven der kollektiven Kapitalanlage und deren direktem Grundbesitz steuerbar. Hausrat und persönliche Gebrauchsgegenstände sowie anwartschaftliche oder nicht rückkaufsfähige Ansprüche auf periodische Leistungen unterliegen nicht der Vermögenssteuer.
 Art. 423
+Bewertung
+
 1
 
 Das Vermögen wird zum Verkehrswert bewertet, soweit nachfolgend nichts anderes bestimmt ist. Massgebend ist der Wert am Ende der Steuerperiode oder Steuerpflicht.
 2
 
 Immaterielle Güter und bewegliches Vermögen, die zum Geschäftsvermögen gehören, werden zum Einkommenssteuerwert bewertet.
+3
+
+Wertpapiere werden nach dem Kurswert oder, wenn kein solcher besteht, nach
+dem inneren Wert bewertet. Bei der Bewertung bestrittener oder unsicherer Rechte
+und Forderungen wird die Verlustwahrscheinlichkeit berücksichtigt.
+
 1 Abgeändert (Abs. 1) durch LdsgB vom 25. April 2004. Abgeändert (Abs. 1 und Marginalie) durch
 LdsgB vom 30. April 2006 (Inkrafttreten: 1. Januar 2007). Abgeändert (Abs. 1) durch LdsgB vom
 25. April 2010 (Inkrafttreten: 1. Januar 2011).
@@ -1229,19 +1282,11 @@ LdsgB vom 30. April 2006 (Inkrafttreten: 1. Januar 2007). Abgeändert (Abs. 1) d
 3 Abgeändert (Abs. 5) durch LdsgB vom 30. April 2006 (Inkrafttreten: 1. Januar 2007). Abgeändert
 (Abs. 2) durch LdsgB vom 25. April 2010 (Inkrafttreten: 1. Januar 2011). Abgeändert (Abs. 4 eingefügt) durch LdsgB vom 29. April 2012 (Inkrafttreten: 1. Januar 2013).
 
-Bewertung
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
+23
 
 640.000
 
-22
-
-3
-
-Wertpapiere werden nach dem Kurswert oder, wenn kein solcher besteht, nach
-dem inneren Wert bewertet. Bei der Bewertung bestrittener oder unsicherer Rechte
-und Forderungen wird die Verlustwahrscheinlichkeit berücksichtigt.
 4
 
 Bei echten Mitarbeiterbeteiligungen wird einer Sperrfrist mit einem angemessenen
@@ -1259,15 +1304,16 @@ Neu- oder der wertvermehrenden Umbaukosten. Die unter den Geltungsbereich der
 Bundesgesetzgebung über das bäuerliche Bodenrecht fallenden landwirtschaftlichen Gewerbe und Grundstücke ausserhalb der Bauzone werden zum Ertragswert
 bewertet, soweit sie vom Steuerpflichtigen oder seiner Familie land- oder forstwirtschaftlich genutzt werden.
 Art. 431
-Ergänzende
-Vermögenssteuer
-
 1
 
 Wird eine zum Ertragswert bewertete landwirtschaftliche Liegenschaft ganz oder
 teilweise veräussert oder der bisherigen land- oder forstwirtschaftlichen Nutzung
 entfremdet, wird eine ergänzende Vermögenssteuer erhoben. Der Steueranspruch
 entsteht mit dem die Steuer auslösenden Ereignis.
+
+Ergänzende
+Vermögenssteuer
+
 2
 
 Die Steuer wird bei Veräusserungen im Sinne von Art. 104 lit. a - c dieses Gesetzes und bei Ersatzbeschaffung innerhalb des Kantons gemäss Art. 104 lit. h dieses
@@ -1284,27 +1330,28 @@ Die ergänzende Vermögenssteuer wird getrennt vom übrigen Vermögen erhoben.
 Sie wird für die Dauer berechnet, während der die landwirtschaftliche Liegenschaft
 zum Ertragswert bewertet wurde, längstens für 20 Jahre.
 Art. 44
-Schuldenabzug
+Nachgewiesene Schulden, für die der Steuerpflichtige allein haftet, werden voll abgezogen, andere Schulden, wie Solidar- und Bürgschaftsschulden, nur insoweit, als
+sie der Steuerpflichtige tragen muss.
 
 1 Abgeändert (Abs. 2) durch LdsgB vom 25. April 2004.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
-23
+Schuldenabzug
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
 
 640.000
 
-Nachgewiesene Schulden, für die der Steuerpflichtige allein haftet, werden voll abgezogen, andere Schulden, wie Solidar- und Bürgschaftsschulden, nur insoweit, als
-sie der Steuerpflichtige tragen muss.
+24
+
 Art. 451
+Steuerberechnung
+
 1
 
 Vom Reinvermögen werden für die Berechnung des steuerbaren Vermögens abgezogen:
 a) für jeden Steuerpflichtigen Fr. 50’000;
 b) für jedes minderjährige, unter der elterlichen Sorge oder Obhut des Steuerpflichtigen stehende Kind, für das er einen Kinderabzug gemäss Art. 37 Abs. 1
 lit. a dieses Gesetzes beanspruchen kann, zusätzlich Fr. 20'000.
-
-Steuerberechnung
-
 2
 
 Die steuerfreien Beträge bemessen sich nach den Verhältnissen am Ende der
@@ -1318,6 +1365,8 @@ Die nach Art. 38 Abs. 4 dieses Gesetzes berechnete Einkommenssteuer auf Beteilig
 angerechnet.
 D. Zeitliche Bemessung
 Art. 462
+Steuerperiode
+
 1
 
 Die Steuern vom Einkommen und Vermögen werden für jede Steuerperiode festgesetzt und erhoben. Der Steueranspruch entsteht mit Beginn der Steuerperiode.
@@ -1334,21 +1383,8 @@ Satzbestimmung nicht umgerechnet. Art. 40 dieses Gesetzes bleibt vorbehalten.
 4
 
 Für die Abzüge gilt Abs. 3 dieses Artikels sinngemäss.
-
-1 Abgeändert (Abs. 1 lit. b) durch LdsgB vom 25. April 2004. Abgeändert (Abs. 1 lit. b) durch LdsgB
-vom 30. April 2006 (Inkrafttreten: 1. Januar 2007). Angefügt (Abs. 4) durch LdsgB vom 25. April
-2010 (Inkrafttreten: 1. Januar 2011).
-2 Abgeändert (Abs. 3 und 4) durch LdsgB vom 25. April 2004.
-
-Steuerperiode
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
-
-640.000
-
-24
-
 Art. 47
+
 Bemessungsperiode für das
 Einkommen
 
@@ -1361,15 +1397,26 @@ Für die Ermittlung des Einkommens aus selbständiger Erwerbstätigkeit ist das 
 3
 
 Steuerpflichtige mit selbständiger Erwerbstätigkeit haben in jeder Steuerperiode
-und am Ende der Steuerpflicht einen Geschäftsabschluss zu erstellen. Kein Geschäftsabschluss ist zu erstellen, wenn die Erwerbstätigkeit erst im letzten Halbjahr
+und am Ende der Steuerpflicht einen Geschäftsabschluss zu erstellen. Kein Ge1 Abgeändert (Abs. 1 lit. b) durch LdsgB vom 25. April 2004. Abgeändert (Abs. 1 lit. b) durch LdsgB
+vom 30. April 2006 (Inkrafttreten: 1. Januar 2007). Angefügt (Abs. 4) durch LdsgB vom 25. April
+2010 (Inkrafttreten: 1. Januar 2011).
+2 Abgeändert (Abs. 3 und 4) durch LdsgB vom 25. April 2004.
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
+25
+
+640.000
+
+schäftsabschluss ist zu erstellen, wenn die Erwerbstätigkeit erst im letzten Halbjahr
 der Steuerperiode aufgenommen wird.
 Art. 481
-Bemessung des
-Vermögens
-
 1
 
 Das steuerbare Vermögen bemisst sich nach dem Stand am Ende der Steuerperiode oder der Steuerpflicht.
+
+Bemessung des
+Vermögens
+
 2
 
 Für Steuerpflichtige mit selbständiger Erwerbstätigkeit, deren Geschäftsjahr nicht
@@ -1384,10 +1431,6 @@ Erbt der Steuerpflichtige während der Steuerperiode Vermögen oder entfällt di
 wirtschaftliche Zugehörigkeit zu einem andern Kanton während der Steuerperiode,
 gilt Abs. 3 dieses Artikels sinngemäss.
 Art. 492
-Begründung und
-Auflösung der
-Ehe
-
 1
 
 Bei Heirat werden die Ehegatten für die ganze laufende Steuerperiode gemeinsam
@@ -1396,46 +1439,51 @@ besteuert.
 
 Bei Scheidung und bei rechtlicher oder tatsächlicher Trennung der Ehe wird jeder
 Ehegatte für die ganze laufende Steuerperiode getrennt besteuert.
+
+Begründung und
+Auflösung der
+Ehe
+
 3
 
 Bei Tod eines Ehegatten werden die Ehegatten bis zum Todestag gemeinsam besteuert. Der Tod gilt als Beendigung der Steuerpflicht beider Ehegatten und als Beginn der Steuerpflicht des überlebenden Ehegatten.
-
-1 Abgeändert (Abs. 4) durch LdsgB vom 25. April 2004.
-2 Abgeändert (Abs. 1) durch LdsgB vom 25. April 2004. Abgeändert (Abs. 1) durch LdsgB vom
-30. April 2006 (Inkrafttreten: 1. Januar 2007).
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
-25
-
-640.000
-
 E. Ausgleich der kalten Progression
-Art. 501
+Art. 503
 1
 
 Der Grosse Rat kann die Folgen der kalten Progression bei der Einkommens- und
 Vermögenssteuer natürlicher Personen durch gleichmässige Anpassung der Abzüge und der Steuersätze voll oder teilweise ausgleichen.
-
-Anpassung an
-veränderte Verhältnisse
-
 2
 
 Verändert sich der Landesindex der Konsumentenpreise seit September 2001 oder
 seit der letzten Anpassung um mindestens zehn Prozent, schlägt die Standeskommission dem Grossen Rat geeignete Massnahmen für den Ausgleich vor. Der
+
+1 Abgeändert (Abs. 4) durch LdsgB vom 25. April 2004.
+2 Abgeändert (Abs. 1) durch LdsgB vom 25. April 2004. Abgeändert (Abs. 1) durch LdsgB vom
+30. April 2006 (Inkrafttreten: 1. Januar 2007).
+3 Abgeändert (Abs. 2) durch LdsgB vom 25. April 2004.
+
+Anpassung an
+veränderte Verhältnisse
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
+
+640.000
+
+26
+
 Grosse Rat beschliesst einen allfälligen Ausgleich spätestens sechs Monate vor
 Beginn einer neuen Steuerperiode.
 III. Gewinn- und Kapitalsteuern
 A. Steuerpflicht
-Art. 512
+Art. 511
+Steuersubjekt
+
 1
 
 Als juristische Personen werden besteuert:
 a) die Kapitalgesellschaften (Aktiengesellschaften, Kommanditaktiengesellschaften, Gesellschaften mit beschränkter Haftung) und die Genossenschaften;
 b) die Vereine, Stiftungen und die übrigen juristischen Personen.
-
-Steuersubjekt
-
 2
 
 Die kollektiven Kapitalanlagen mit direktem Grundbesitz nach Art. 58 des eidgenössischen Kollektivanlagengesetzes vom 23. Juni 2006 sind den juristischen Personen gleichgestellt. Die Investmentgesellschaften mit festem Kapital nach Art. 110
@@ -1446,28 +1494,18 @@ Ausländische juristische Personen sowie aufgrund wirtschaftlicher Zugehörigkei
 steuerpflichtige ausländische Handelsgesellschaften und andere ausländische Personengesamtheiten ohne juristische Persönlichkeit werden den inländischen juristischen Personen gleichgestellt, denen sie rechtlich oder tatsächlich am ähnlichsten
 sind.
 Art. 52
+Persönliche Zugehörigkeit
+
 1
 
 Juristische Personen sind aufgrund persönlicher Zugehörigkeit steuerpflichtig,
 wenn sich ihr Sitz oder ihre tatsächliche Verwaltung im Kanton befindet.
-
-1 Abgeändert (Abs. 2) durch LdsgB vom 25. April 2004.
-2 Abgeändert (Abs. 2) durch LdsgB vom 25. April 2010 (Inkrafttreten: 1. Januar 2011).
-
-Persönliche Zugehörigkeit
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
-
-640.000
-
-26
-
 2
 
 Verlegt eine juristische Person ihren steuerrechtlichen Sitz innerhalb des Kantons,
 dauert die Steuerhoheit des Wegzugsbezirks oder der Wegzugsgemeinde für die
 laufende Steuerperiode unverändert fort.
-Art. 531
+Art. 532
 Wirtschaftliche
 Zugehörigkeit
 
@@ -1477,6 +1515,15 @@ Juristische Personen mit Sitz und tatsächlicher Verwaltung ausserhalb des Kanto
 a) Teilhaber an Geschäftsbetrieben im Kanton sind;
 b) im Kanton Betriebsstätten unterhalten;
 c) an Grundstücken im Kanton Eigentum, dingliche Rechte oder diesen wirtschaftlich gleichkommende persönliche Nutzungsrechte haben.
+
+1 Abgeändert (Abs. 2) durch LdsgB vom 25. April 2010 (Inkrafttreten: 1. Januar 2011).
+2 Abgeändert (Abs. 3) durch LdsgB vom 25. April 2004.
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
+27
+
+640.000
+
 2
 
 Juristische Personen mit Sitz und tatsächlicher Verwaltung ausserhalb der Schweiz
@@ -1491,10 +1538,7 @@ eines Unternehmens ganz oder teilweise ausgeübt wird. Betriebsstätten sind ins
 ständige Vertretungen mit Abschlussvollmacht, Bergwerke und andere Stätten der
 Ausbeutung von Bodenschätzen sowie Bau- oder Montagehallen von mindestens
 zwölf Monate Dauer.
-Art. 542
-Umfang der
-Steuerpflicht
-
+Art. 541
 1
 
 Bei persönlicher Zugehörigkeit ist die Steuerpflicht unbeschränkt; sie erstreckt sich
@@ -1502,27 +1546,19 @@ aber nicht auf Geschäftsbetriebe, Betriebsstätten und Grundstücke ausserhalb 
 Kantons. Eine Betriebsstätte ausserhalb der Schweiz liegt auch vor, wenn mindestens 80 Prozent der Erträge aus ausländischer Quelle stammen und gleichzeitig
 mindestens 80 Prozent des eigenen oder durch Dritte geleisteten Beitrages zur
 Leistungserstellung im Ausland erbracht wird.
+
+Umfang der
+Steuerpflicht
+
 2
 
 Bei wirtschaftlicher Zugehörigkeit beschränkt sich die Steuerpflicht auf die Teile
 des Gewinns und des Kapitals, für die gemäss Art. 51 dieses Gesetzes eine Steuerpflicht im Kanton besteht.
-
-1 Abgeändert (Abs. 3) durch LdsgB vom 25. April 2004.
-2 Abgeändert (Abs. 2) durch LdsgB vom 25. April 2004.
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
-27
-
-640.000
-
-Art. 551
+Art. 552
 1
 
 Die Steuerausscheidung erfolgt im Verhältnis zu andern Kantonen und zum Ausland nach den Grundsätzen des Bundesrechts über das Verbot der interkantonalen
 Doppelbesteuerung.
-
-Steuerausscheidung
-
 2
 
 Die Steuerausscheidung für Geschäftsbetriebe, Betriebsstätten und Grundstücke
@@ -1535,6 +1571,20 @@ Juristische Personen ohne Sitz oder tatsächliche Verwaltung in der Schweiz habe
 für Geschäftsbetriebe, Betriebsstätten und Grundstücke im Kanton den im Kanton
 erzielten Gewinn und das im Kanton gelegene Kapital zu versteuern.
 4
+
+1 Abgeändert (Abs. 2) durch LdsgB vom 25. April 2004.
+2 Abgeändert (Abs. 5 und 6) durch LdsgB vom 25. April 2004. Abgeändert (Abs. 6) durch LdsgB vom
+30. April 2006 (Inkrafttreten: 1. Januar 2007). Abs. 4 aufgehoben durch LdsgB vom 25. April 2010
+(Inkrafttreten: 1. Januar 2011).
+
+Steuerausscheidung
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
+
+640.000
+
+28
+
 5
 
 Erfolgt die Steuerausscheidung nach Abs. 2 dieses Artikels, kann ein schweizerisches Unternehmen Verluste aus einer ausländischen Betriebsstätte mit inländischen Einkünften verrechnen, soweit diese Verluste im Betriebsstättestaat nicht
@@ -1544,7 +1594,10 @@ Auslandsverluste nur satzbestimmend berücksichtigt.
 
 Steuerausscheidungen zwischen Bezirken und Gemeinden innerhalb des Kantons
 sind nach den Grundsätzen gemäss Abs. 1 dieses Artikels vorzunehmen. Die Standeskommission kann weitere Weisungen erlassen und Ausscheidungsquoten festlegen, bis zu denen keine interkommunale Steuerausscheidung vorzunehmen ist.
-Art. 562
+Art. 561
+Beginn und Ende
+der Steuerpflicht
+
 1
 
 Die Steuerpflicht beginnt mit der Gründung der juristischen Person, mit der Verlegung ihres Sitzes oder ihrer tatsächlichen Verwaltung in den Kanton oder mit dem
@@ -1556,20 +1609,6 @@ Die Steuerpflicht endet mit dem Abschluss der Liquidation, mit der Verlegung des
 Sitzes oder der tatsächlichen Verwaltung ausserhalb des Kantons oder mit der Aufgabe der im Kanton steuerbaren Werte. Verlegt eine juristische Person ihren Sitz
 oder die tatsächliche Verwaltung in einen anderen Kanton, besteht die Steuerpflicht
 während der ganzen Steuerperiode, die Veranlagung erfolgt jedoch durch den Zuzugskanton.
-1 Abgeändert (Abs. 5 und 6) durch LdsgB vom 25. April 2004. Abgeändert (Abs. 6) durch LdsgB vom
-30. April 2006 (Inkrafttreten: 1. Januar 2007). Abs. 4 aufgehoben durch LdsgB vom 25. April 2010
-(Inkrafttreten: 1. Januar 2011).
-2 Abgeändert durch LdsgB vom 30. April 2006 (Inkrafttreten: 1. Januar 2007).
-
-Beginn und Ende
-der Steuerpflicht
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
-
-640.000
-
-28
-
 3
 
 Eine Steuerpflicht aufgrund wirtschaftlicher Zugehörigkeit im Sinne von Art. 53 dieses Gesetzes besteht für die ganze Steuerperiode, auch wenn sie während der
@@ -1582,7 +1621,7 @@ der Grundsätze des Bundesrechts über das Verbot der interkantonalen Doppelbest
 5
 
 Für die durch Zusammenschluss, Umwandlung oder Übernahme aufgelöste juristische Person treten die Rechtsnachfolger in deren Rechte und Pflichten ein.
-Art. 571
+Art. 572
 Haftung
 
 1
@@ -1590,6 +1629,14 @@ Haftung
 Endet die Steuerpflicht einer juristischen Person, haften die mit der Verwaltung und
 die mit ihrer Liquidation betrauten Personen solidarisch für die von ihr geschuldeten
 Steuern bis zum Betrag des Liquidationsergebnisses oder, falls die juristische Person den Sitz oder die tatsächliche Verwaltung ins Ausland verlegt, bis zum Betrag
+1 Abgeändert durch LdsgB vom 30. April 2006 (Inkrafttreten: 1. Januar 2007).
+2 Abgeändert (Abs. 3) durch LdsgB vom 25. April 2004.
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
+29
+
+640.000
+
 ihres Reinvermögens. Die gleiche Haftung haben Personen, die die Verteilung des
 Liquidationserlöses massgeblich beeinflussen oder eine Gesellschaft faktisch liquidieren, ohne dass sie formell als Liquidatoren eingesetzt sind. Die Haftung entfällt,
 wenn der Haftende nachweist, dass er alle nach den Umständen gebotene Sorgfalt
@@ -1608,29 +1655,34 @@ Sitz noch ihre tatsächliche Verwaltung in der Schweiz hat.
 4
 
 Für Steuern ausländischer Handelsgesellschaften und anderer ausländischer Personengesamtheiten ohne juristische Persönlichkeit haften die Teilhaber solidarisch.
-Art. 582
-Ausnahmen von
-der Steuerpflicht
-
+Art. 581
 1
 
 Von der Steuerpflicht sind befreit:
 a) der Bund und seine Anstalten nach Massgabe des Bundesrechts;
 b) der Kanton und seine Anstalten;
-1 Abgeändert (Abs. 3) durch LdsgB vom 25. April 2004.
-2 Abgeändert (Abs. 1 lit. h und i) durch LdsgB vom 25. April 2010 (Inkrafttreten: 1. Januar 2011). Abgeändert (Abs. 1 lit. j eingefügt, Abs. 2 aufgehoben) durch LdsgB vom 29. April 2012 (Inkrafttreten:
+c) die Bezirke, die Schul-, Kirch- und Feuerschaugemeinden sowie ihre Anstalten;
+d) die Einrichtungen der beruflichen Vorsorge von Unternehmen mit Sitz oder Betriebsstätte in der Schweiz und von ihnen nahestehenden Unternehmen, sofern
+deren Mittel der Einrichtung dauernd und ausschliesslich der Personalvorsorge
+dienen;
+e) die inländischen Sozialversicherungs- und Ausgleichskassen nach Massgabe
+des Bundesrechts;
+f) die juristischen Personen, die öffentliche oder gemeinnützige Zwecke verfolgen, für den Gewinn und das Kapital, die ausschliesslich und unwiderruflich
+diesen Zwecken gewidmet sind. Unternehmerische Zwecke sind grundsätzlich
+nicht gemeinnützig. Der Erwerb und die Verwaltung von wesentlichen Kapitalbeteiligungen an Unternehmen gelten als gemeinnützig, wenn das Interesse an
+der Unternehmenserhaltung dem gemeinnützigen Zweck untergeordnet ist und
+keine geschäftsleitenden Tätigkeiten ausgeübt werden;
+g) die juristischen Personen, die kantonal oder gesamtschweizerisch Kultuszwecke verfolgen, für den Gewinn und das Kapital, die ausschliesslich und unwiderruflich diesen Zwecken gewidmet sind;
+
+1 Abgeändert (Abs. 1 lit. h und i) durch LdsgB vom 25. April 2010 (Inkrafttreten: 1. Januar 2011). Abgeändert (Abs. 1 lit. j eingefügt, Abs. 2 aufgehoben) durch LdsgB vom 29. April 2012 (Inkrafttreten:
 1. Januar 2013).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
-29
+Ausnahmen von
+der Steuerpflicht
 
-c)
-d)
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
 
-e)
-f)
-
-g)
+640.000
 
 h)
 
@@ -1638,20 +1690,8 @@ i)
 
 j)
 
-640.000
+30
 
-die Bezirke, die Schul-, Kirch- und Feuerschaugemeinden sowie ihre Anstalten;
-die Einrichtungen der beruflichen Vorsorge von Unternehmen mit Sitz oder Betriebsstätte in der Schweiz und von ihnen nahestehenden Unternehmen, sofern
-deren Mittel der Einrichtung dauernd und ausschliesslich der Personalvorsorge
-dienen;
-die inländischen Sozialversicherungs- und Ausgleichskassen nach Massgabe
-des Bundesrechts;
-die juristischen Personen, die öffentliche oder gemeinnützige Zwecke verfolgen, für den Gewinn und das Kapital, die ausschliesslich und unwiderruflich
-diesen Zwecken gewidmet sind. Unternehmerische Zwecke sind grundsätzlich
-nicht gemeinnützig. Der Erwerb und die Verwaltung von wesentlichen Kapitalbeteiligungen an Unternehmen gelten als gemeinnützig, wenn das Interesse an
-der Unternehmenserhaltung dem gemeinnützigen Zweck untergeordnet ist und
-keine geschäftsleitenden Tätigkeiten ausgeübt werden;
-die juristischen Personen, die kantonal oder gesamtschweizerisch Kultuszwecke verfolgen, für den Gewinn und das Kapital, die ausschliesslich und unwiderruflich diesen Zwecken gewidmet sind;
 die ausländischen Staaten für ihre inländischen, ausschliesslich dem unmittelbaren Gebrauch der diplomatischen und konsularischen Vertretungen bestimmten Liegenschaften sowie die von der Steuerpflicht befreiten institutionellen Begünstigten nach Art. 2 Abs. 1 des Gaststaatgesetzes vom 22. Juni 2007 für die
 Liegenschaften, die Eigentum der institutionellen Begünstigten sind und von
 deren Dienststellen benützt werden;
@@ -1667,17 +1707,11 @@ konzessionierten Tätigkeit haben.
 B. Gewinnsteuer
 Art. 59
 
-Gegenstand der Gewinnsteuer ist der Reingewinn.
-
 1. Steuerobjekt
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
-
-640.000
-
-30
-
+Gegenstand der Gewinnsteuer ist der Reingewinn.
 Art. 601
+
 2. Berechnung
 des Reingewinns
 a. Allgemeines
@@ -1696,10 +1730,21 @@ und Rückstellungen,
 5. offene und verdeckte Gewinnausschüttungen sowie Gewinnvorwegnahmen,
 6. Geschäftsmässig nicht begründete Zuwendungen an Dritte;
 c) den der Erfolgsrechnung nicht gutgeschriebenen Erträgen, mit Einschluss der
-Kapital-, Aufwertungs- und Liquidationsgewinne. Der Liquidation ist die Beendigung der Steuerpflicht zufolge Verlegung des Sitzes oder der tatsächlichen
+Kapital-, Aufwertungs- und Liquidationsgewinne. Der Liquidation ist die Beendi1 Abgeändert (Abs. 2) durch LdsgB vom 25. April 2004. Abgeändert (Abs. 3) durch LdsgB vom
+25. April 2010 (Inkrafttreten: 1. Januar 2011).
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
+31
+
+d)
+
+640.000
+
+gung der Steuerpflicht zufolge Verlegung des Sitzes oder der tatsächlichen
 Verwaltung, eines Geschäftsbetriebes oder einer Betriebsstätte ins Ausland
 gleichgestellt;
-d) den Zinsen auf verdecktem Eigenkapital.
+den Zinsen auf verdecktem Eigenkapital.
+
 2
 
 Der steuerbare Reingewinn juristischer Personen, die keine Erfolgsrechnung erstellen, bestimmt sich sinngemäss nach Abs. 1 dieses Artikels.
@@ -1707,9 +1752,7 @@ Der steuerbare Reingewinn juristischer Personen, die keine Erfolgsrechnung erste
 
 Bei kollektiven Kapitalanlagen mit direktem Grundbesitz gelten die Nettoerträge
 aus direktem Grundbesitz als steuerbare Gewinne.
-Art. 612
-b. Geschäftsmässig begründeter Aufwand
-
+Art. 611
 1
 
 Zum geschäftsmässig begründeten Aufwand gehören auch:
@@ -1720,25 +1763,12 @@ c) die freiwilligen Leistungen in Geld und übrigen Vermögenswerten bis zu 20
 Prozent des ausgewiesenen Reingewinns an juristische Personen mit Sitz in
 der Schweiz, die wegen Verfolgung öffentlicher oder ausschliesslich gemeinnütziger Zwecke von der Steuerpflicht befreit sind, sowie an Bund, Kantone,
 Gemeinden und deren Anstalten;
-
-1 Abgeändert (Abs. 2) durch LdsgB vom 25. April 2004. Abgeändert (Abs. 3) durch LdsgB vom
-25. April 2010 (Inkrafttreten: 1. Januar 2011).
-2 Abgeändert (Abs. 1 lit. c und e) durch LdsgB vom 25. April 2004. Abgeändert durch LdsgB vom 30.
-April 2006 (Inkrafttreten: 1. Januar 2007).
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
-31
-
-d)
-
-e)
-
-640.000
-
-die Rabatte, Skonti, Umsatzbonifikationen und Rückvergütungen auf dem Entgelt für Lieferungen und Leistungen sowie zur Verteilung an die Versicherten
+d) die Rabatte, Skonti, Umsatzbonifikationen und Rückvergütungen auf dem Entgelt für Lieferungen und Leistungen sowie zur Verteilung an die Versicherten
 bestimmten Überschüsse von Versicherungsgesellschaften;
-die Rücklagen für Forschungs- und Entwicklungsaufträge an Dritte, soweit die
+e) die Rücklagen für Forschungs- und Entwicklungsaufträge an Dritte, soweit die
 geschäftliche Notwendigkeit nachgewiesen ist, bis zehn Prozent des ausgewiesenen Reingewinns, insgesamt jedoch höchstens bis eine Million Franken.
+
+b. Geschäftsmässig begründeter Aufwand
 
 2
 
@@ -1751,12 +1781,26 @@ Art. 62
 Kein steuerbarer Gewinn entsteht durch:
 a) Kapitaleinlagen von Mitgliedern von Kapitalgesellschaften und Genossenschaften, einschliesslich Aufgelder und Leistungen à fonds perdu;
 b) Verlegung des Sitzes oder der tatsächlichen Verwaltung, eines Geschäftsbetriebes oder einer Betriebsstätte in einen andern Kanton, soweit keine Veräusserung oder buchmässigen Aufwertungen vorgenommen werden;
-c) Kapitalzuwachs aus Erbschaft, Vermächtnis oder Schenkung;
-d) Mitgliederbeiträge bei Vereinen und Einlagen in das Vermögen von Stiftungen.
+1 Abgeändert (Abs. 1 lit. c und e) durch LdsgB vom 25. April 2004. Abgeändert durch LdsgB vom 30.
+April 2006 (Inkrafttreten: 1. Januar 2007).
 
 c. Erfolgsneutrale Vorgänge
 
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
+
+640.000
+
+c)
+d)
+
+32
+
+Kapitalzuwachs aus Erbschaft, Vermächtnis oder Schenkung;
+Mitgliederbeiträge bei Vereinen und Einlagen in das Vermögen von Stiftungen.
 Art. 631
+
+d. Umstrukturierungen
+
 1
 
 Stille Reserven einer juristischen Person werden bei Umstrukturierungen, insbesondere im Fall der Fusion, Spaltung oder Umwandlung nicht besteuert, soweit die
@@ -1772,17 +1816,6 @@ des betrieblichen Anlagevermögens auf eine inländische Tochtergesellschaft.
 Als Tochtergesellschaft gilt eine Kapitalgesellschaft oder Genossenschaft, an
 der die übertragende Kapitalgesellschaft oder Genossenschaft zu mindestens
 20 Prozent am Grund- oder Stammkapital beteiligt ist.
-
-1 Neue Fassung durch LdsgB vom 30. April 2006 (Inkrafttreten: 1. Januar 2007).
-
-d. Umstrukturierungen
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
-
-640.000
-
-32
-
 2
 
 Bei einer Übertragung auf eine Tochtergesellschaft nach Abs. 1 lit. d dieses Artikels werden die übertragenen stillen Reserven im Verfahren nach den Art. 153 155 dieses Gesetzes nachträglich besteuert, soweit während der Umstrukturierung
@@ -1802,6 +1835,13 @@ eine Gesellschaft, die nach Art. 69 oder 70 dieses Gesetzes besteuert wird.
 4
 
 Werden im Fall einer Übertragung nach Abs. 3 dieses Artikels während der nachfolgenden fünf Jahre die übertragenen Vermögenswerte veräussert oder wird während dieser Zeit die einheitliche Leitung aufgegeben, so werden die übertragenen
+1 Neue Fassung durch LdsgB vom 30. April 2006 (Inkrafttreten: 1. Januar 2007).
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
+33
+
+640.000
+
 stillen Reserven im Verfahren nach den Art. 153 - 155 dieses Gesetzes nachträglich
 besteuert. Die begünstigte juristische Person kann in diesem Fall entsprechende,
 als Gewinn versteuerte stille Reserven geltend machen. Die im Zeitpunkt der Sperrfristverletzung unter einheitlicher Leitung zusammengefassten inländischen Kapitalgesellschaften und Genossenschaften haften für die Nachsteuer solidarisch.
@@ -1812,27 +1852,17 @@ oder einer Genossenschaft, deren Beteiligungsrechte der übernehmenden Kapitalge
 kann dieser steuerlich nicht abgezogen werden; ein allfälliger Buchgewinn auf der
 Beteiligung wird besteuert.
 Art. 641
-e. Abschreibungen, Wertberichtigungen und
-Rückstellungen
-
 1
 
 Geschäftsmässig begründet sind:
 a) Abschreibungen, soweit sie einem angemessenen Ausgleich der in der Steuerperiode eingetretenen endgültigen Wertverminderung entsprechen;
 b) Wertberichtigungen, soweit sie einem angemessenen Ausgleich der in der
 Steuerperiode eingetretenen vorübergehenden Wertverminderung entsprechen;
-1 Abgeändert (Abs. 2 und 4) durch LdsgB vom 25. April 2004. Abs. 4 aufgehoben durch LdsgB vom
-25. April 2010 (Inkrafttreten: 1. Januar 2011).
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
-33
-
-c)
-
-640.000
-
-Rückstellungen, soweit sie zum Ausgleich drohender Verluste notwendig sind
+c) Rückstellungen, soweit sie zum Ausgleich drohender Verluste notwendig sind
 oder einem Ausgleich von drohenden Verpflichtungen dienen, deren Rechtsbestand oder Höhe am Bilanzstichtag noch unbestimmt ist.
+
+e. Abschreibungen, Wertberichtigungen und
+Rückstellungen
 
 2
 
@@ -1841,20 +1871,31 @@ begründet sind, werden dem Geschäftsertrag zugerechnet.
 3
 
 Unter bestimmten Voraussetzungen können auch Sofortabschreibungen und zusätzliche Rückstellungen zugelassen werden.
-Art. 651
+Art. 652
 1
 
 Beim Ersatz von Anlagevermögen können die stillen Reserven auf ein Ersatzobjekt
 des betriebsnotwendigen Anlagevermögens übertragen werden; ausgeschlossen ist
 die Übertragung auf Vermögen ausserhalb der Schweiz.
-
-f. Ersatzbeschaffungen
-
 2
 
 Findet die Ersatzbeschaffung nicht im gleichen Geschäftsjahr statt, kann im Umfang der stillen Reserven eine Rückstellung gebildet werden. Diese Rückstellung ist
 innert angemessener Frist zur Abschreibung auf dem Ersatzobjekt zu verwenden
 oder zugunsten der Erfolgsrechnung aufzulösen.
+
+1 Abgeändert (Abs. 2 und 4) durch LdsgB vom 25. April 2004. Abs. 4 aufgehoben durch LdsgB vom
+25. April 2010 (Inkrafttreten: 1. Januar 2011).
+2 Eingefügt (Abs. 4) durch LdsgB vom 30. April 2006 (Inkrafttreten: 1. Januar 2007). Abgeändert
+(Abs. 4) durch LdsgB vom 25. April 2010 (Inkrafttreten: 1. Januar 2011).
+
+f. Ersatzbeschaffungen
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
+
+640.000
+
+34
+
 3
 
 Als betriebsnotwendig gilt nur Anlagevermögen, das dem Betrieb unmittelbar dient;
@@ -1865,7 +1906,9 @@ Vermögensanlage oder durch ihren Ertrag dienen.
 Beim Ersatz von Beteiligungen können die stillen Reserven auf eine neue Beteiligung übertragen werden, sofern die veräusserte Beteiligung mindestens 10 Prozent
 des Grund- oder Stammkapitals oder mindestens 10 Prozent des Gewinns und der
 Reserven der anderen Gesellschaft ausmacht und diese Beteiligung während mindestens einem Jahr im Besitz der Kapitalgesellschaft oder Genossenschaft war.
-Art. 662
+Art. 661
+g. Verluste
+
 1
 
 Verluste aus den sieben der Steuerperiode vorangegangenen Geschäftsjahren
@@ -1875,28 +1918,12 @@ Grundeigentum entrichtet wurde.
 2
 
 Mit Leistungen zum Ausgleich einer Unterbilanz im Rahmen einer Sanierung, die
-nicht Kapitaleinlagen gemäss Art. 62 lit. a dieses Gesetzes sind, können auch Ver-
-
-1 Eingefügt (Abs. 4) durch LdsgB vom 30. April 2006 (Inkrafttreten: 1. Januar 2007). Abgeändert
-(Abs. 4) durch LdsgB vom 25. April 2010 (Inkrafttreten: 1. Januar 2011).
-2 Abgeändert durch LdsgB vom 25. April 2004. Eingefügt (Abs. 3) durch LdsgB vom 30. April 2006
-(Inkrafttreten: 1. Januar 2007). Abgeändert (Abs. 1) durch LdsgB vom 29. April 2012 (Inkrafttreten:
-1. Januar 2013).
-
-g. Verluste
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
-
-640.000
-
-34
-
-luste verrechnet werden, die in früheren Geschäftsjahren entstanden sind und noch
+nicht Kapitaleinlagen gemäss Art. 62 lit. a dieses Gesetzes sind, können auch Verluste verrechnet werden, die in früheren Geschäftsjahren entstanden sind und noch
 nicht mit Gewinnen verrechnet werden konnten.
 3
 
 Abs. 1 und 2 dieses Artikels gelten auch bei Verlegung des Sitzes oder tatsächlichen Verwaltung innerhalb der Schweiz.
-Art. 671
+Art. 672
 3. Steuerberechnung
 a. Gewinnsteuersatz
 
@@ -1909,7 +1936,7 @@ Grosse Rat legt den Steuersatz jährlich fest.
 Für Gewinnanteile, welche im folgenden Geschäftsjahr in Form einer Dividende
 ausgeschüttet werden, wird der Gewinnsteuersatz gemäss Absatz 1 auf Antrag
 halbiert.
-Art. 682
+Art. 683
 
 b. Gemischte
 Beteiligungsgesellschaften
@@ -1917,7 +1944,20 @@ Beteiligungsgesellschaften
 1
 
 Für Kapitalgesellschaften und Genossenschaften, die zu mindestens 10 Prozent
-am Grund- und Stammkapital oder am Gewinn und an den Reserven anderer Gesellschaften beteiligt sind oder deren Beteiligung an solchem Kapital einen Verkehrswert von mindestens einer Million Franken aufweist, ermässigt sich die Gewinnsteuer im Verhältnis des Nettoertrags aus diesen Beteiligungen zum gesamten
+am Grund- und Stammkapital oder am Gewinn und an den Reserven anderer Gesellschaften beteiligt sind oder deren Beteiligung an solchem Kapital einen Verkehrswert von mindestens einer Million Franken aufweist, ermässigt sich die Ge1 Abgeändert durch LdsgB vom 25. April 2004. Eingefügt (Abs. 3) durch LdsgB vom 30. April 2006
+(Inkrafttreten: 1. Januar 2007). Abgeändert (Abs. 1) durch LdsgB vom 29. April 2012 (Inkrafttreten:
+1. Januar 2013).
+2 Abgeändert und neue Marginalie durch LdsgB vom 30. April 2006 (Inkrafttreten: 1. Januar 2007).
+Neue Fassung durch LdsgB vom 25. April 2010 (Inkrafttreten: 1. Januar 2011).
+3 Abgeändert (Abs. 1 und 2) durch LdsgB vom 25. April 2004. Neue Fassung durch LdsgB vom
+25. April 2010 (Inkrafttreten: 1. Januar 2011).
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
+35
+
+640.000
+
+winnsteuer im Verhältnis des Nettoertrags aus diesen Beteiligungen zum gesamten
 Reingewinn.
 2
 
@@ -1934,17 +1974,6 @@ Kapitalgewinne und Buchgewinne infolge Aufwertung nach Art. 670 OR werden bei
 der Berechnung der Ermässigung nur berücksichtigt, soweit der Veräusserungserlös oder die Aufwertung die Gestehungskosten übersteigt und wenn die veräusserte
 oder aufgewertete Beteiligung mindestens 10 Prozent des Grund- oder Stammkapitals der andern Gesellschaft ausmachte oder einen Anspruch auf mindestens 10
 Prozent des Gewinns und der Reserven einer andern Gesellschaft begründete und
-
-1 Abgeändert und neue Marginalie durch LdsgB vom 30. April 2006 (Inkrafttreten: 1. Januar 2007).
-Neue Fassung durch LdsgB vom 25. April 2010 (Inkrafttreten: 1. Januar 2011).
-2 Abgeändert (Abs. 1 und 2) durch LdsgB vom 25. April 2004. Neue Fassung durch LdsgB vom
-25. April 2010 (Inkrafttreten: 1. Januar 2011).
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
-35
-
-640.000
-
 als solche während mindestens eines Jahres im Besitz der Kapitalgesellschaft oder
 Genossenschaft war.
 5
@@ -1967,32 +1996,40 @@ zwei Drittel der gesamten Aktiven oder Erträge ausmachen.
 2
 
 Vorbehalten bleibt die Besteuerung:
-a) der Erträge aus schweizerischem Grundeigentum, unter Berücksichtigung der
-Abzüge, die einer üblichen hypothekarischen Belastung entsprechen;
-b) der Erträge, für die eine Entlastung von ausländischen Quellensteuern beansprucht wird und für die ein Staatsvertrag die ordentliche Besteuerung in der
-Schweiz voraussetzt;
-c) der Kapital- und Aufwertungsgewinne auf Beteiligungen, wenn diese:
-1. Von einer Kapitalgesellschaft oder Genossenschaft als Muttergesellschaft
-zum Buchwert übertragen worden sind, bis zur Höhe der stillen Reserven,
-die zum Zeitpunkt der Übertragung bestanden haben;
-2. Bei Anerkennung einer bestehenden Kapitalgesellschaft oder Genossenschaft als Holdinggesellschaft bereits zu deren Aktiven gehört haben, bis
-zur Höhe der stillen Reserven, die zum Zeitpunkt der Anerkennung bestanden haben;
-d) der Kapital- und Aufwertungsgewinne sowie der stillen Reserven bei Beendigung der Steuerpflicht im Kanton, deren Besteuerung gemäss Art. 22 Abs. 2
-und Art. 63 Abs. 2 dieses Gesetzes unterblieb.
-3
-
-Die Gewinnsteuer auf dem nach Abs. 2 dieses Artikels steuerbaren Gewinn berechnet sich nach dem Verhältnis des steuerbaren Gewinns zum gesamten Reingewinn.
 
 1 Abgeändert (Abs. 2 lit. d und Abs. 3) durch LdsgB vom 25. April 2004.
 
 c. Holdinggesellschaften
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
 
 640.000
 
+a)
+b)
+
+c)
+
+d)
+
 36
 
+der Erträge aus schweizerischem Grundeigentum, unter Berücksichtigung der
+Abzüge, die einer üblichen hypothekarischen Belastung entsprechen;
+der Erträge, für die eine Entlastung von ausländischen Quellensteuern beansprucht wird und für die ein Staatsvertrag die ordentliche Besteuerung in der
+Schweiz voraussetzt;
+der Kapital- und Aufwertungsgewinne auf Beteiligungen, wenn diese:
+1. Von einer Kapitalgesellschaft oder Genossenschaft als Muttergesellschaft
+zum Buchwert übertragen worden sind, bis zur Höhe der stillen Reserven,
+die zum Zeitpunkt der Übertragung bestanden haben;
+2. Bei Anerkennung einer bestehenden Kapitalgesellschaft oder Genossenschaft als Holdinggesellschaft bereits zu deren Aktiven gehört haben, bis
+zur Höhe der stillen Reserven, die zum Zeitpunkt der Anerkennung bestanden haben;
+der Kapital- und Aufwertungsgewinne sowie der stillen Reserven bei Beendigung der Steuerpflicht im Kanton, deren Besteuerung gemäss Art. 22 Abs. 2
+und Art. 63 Abs. 2 dieses Gesetzes unterblieb.
+
+3
+
+Die Gewinnsteuer auf dem nach Abs. 2 dieses Artikels steuerbaren Gewinn berechnet sich nach dem Verhältnis des steuerbaren Gewinns zum gesamten Reingewinn.
 Art. 701
 d. Verwaltungsgesellschaften
 
@@ -2014,31 +2051,29 @@ Erträgen verrechnet werden.
 Von der Ermässigung gemäss Abs. 1 lit. b dieses Artikels ausgeschlossen sind
 Erträge, für die eine Entlastung von ausländischen Quellensteuern beansprucht
 wird und für die ein Staatsvertrag die ordentliche Besteuerung in der Schweiz voraussetzt.
+1 Abgeändert (Abs. 1 lit. a und b sowie Abs. 2 und 3) durch LdsgB vom 25. April 2004.
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
+37
+
+640.000
+
 4
 
 Die Gewinnsteuer berechnet sich nach dem Verhältnis des steuerbaren Gewinns
 zum gesamten Reingewinn.
-Art. 712
+Art. 711
+Bei Vereinen und Stiftungen, die sich ausschliesslich nichtwirtschaftlichen Zwecken
+widmen, wird nur der Fr. 30'000 übersteigende Gewinn besteuert.
+
 e. Vereine und
 Stiftungen
 
-Bei Vereinen und Stiftungen, die sich ausschliesslich nichtwirtschaftlichen Zwecken
-widmen, wird nur der Fr. 30'000 übersteigende Gewinn besteuert.
 C. Kapitalsteuer
 Art. 72
-
-1. Steuerobjekt
-
 Gegenstand der Kapitalsteuer ist das Eigenkapital.
 
-1 Abgeändert (Abs. 1 lit. a und b sowie Abs. 2 und 3) durch LdsgB vom 25. April 2004.
-2 Abgeändert durch LdsgB vom 30. April 2006 (Inkrafttreten: 1. Januar 2007). Marginalie abgeändert
-durch LdsgB vom 25. April 2010.
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
-37
-
-640.000
+1. Steuerobjekt
 
 Art. 73
 1
@@ -2057,7 +2092,7 @@ wirtschaftlich die Bedeutung von Eigenkapital zukommt.
 3
 
 Das steuerbare Eigenkapital wird auf die nächsten Tausend Franken abgerundet.
-Art. 741
+Art. 742
 
 1
 
@@ -2065,9 +2100,6 @@ Als steuerbares Kapital gilt bei:
 a) den übrigen juristischen Personen das Reinvermögen;
 b) den kollektiven Kapitalanlagen der auf den direkten Grundbesitz entfallende
 Anteil am Reinvermögen.
-
-b. Übrige juristische Personen
-
 2
 
 Die Vermögenswerte werden nach den für die Vermögenssteuer natürlicher Personen geltenden Grundsätzen bewertet. Das steuerbare Eigenkapital wird auf die
@@ -2077,7 +2109,22 @@ nächsten Tausend Franken abgerundet.
 Bei Veräusserung oder Zweckentfremdung von zum Ertragswert bewerteten landund forstwirtschaftlichen Liegenschaften wird eine ergänzende Kapitalsteuer zum
 Steuersatz von einem Promille erhoben; im Übrigen werden die Bestimmungen
 über die ergänzende Vermögenssteuer natürlicher Personen sinngemäss angewendet.
-Art. 752
+1 Abgeändert durch LdsgB vom 30. April 2006 (Inkrafttreten: 1. Januar 2007). Marginalie abgeändert
+durch LdsgB vom 25. April 2010.
+2 Abgeändert (Abs. 3) durch LdsgB vom 25. April 2004. Abgeändert (Abs. 1 lit. b) durch LdsgB vom
+25. April 2010 (Inkrafttreten: 1. Januar 2011).
+
+b. Übrige juristische Personen
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
+
+640.000
+
+38
+
+Art. 751
+2. Steuerberechnung
+
 1
 
 Die Kapitalsteuer beträgt:
@@ -2092,28 +2139,14 @@ für Kapitalgesellschaften im Kanton mindestens Fr. 500.
 
 Eigenkapital der übrigen juristischen Personen und der kollektiven Kapitalanlagen
 mit direktem Grundbesitz unter Fr. 50'000 wird nicht besteuert.
-
-1 Abgeändert (Abs. 3) durch LdsgB vom 25. April 2004. Abgeändert (Abs. 1 lit. b) durch LdsgB vom
-25. April 2010 (Inkrafttreten: 1. Januar 2011).
-2 Abgeändert durch LdsgB vom 30. April 2006 (Inkrafttreten: 1. Januar 2007). Abgeändert (Abs. 3)
-durch LdsgB vom 25. April 2010 (Inkrafttreten: 1. Januar 2011).
-
-2. Steuerberechnung
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
-
-640.000
-
-38
-
 D. Aufteilung der Steuererträge
-Art. 761
+Art. 762
 Steuerverwendung
 
 Vom Ertrag der Gewinn- und Kapitalsteuern fallen 43 Prozent der Staatskasse, 15
 Prozent dem Bezirk, 34 Prozent der Schulgemeinde und 8 Prozent der Kirchgemeinde zu. Art. 55 Abs. 6 dieses Gesetzes bleibt vorbehalten.
 E. Zeitliche Bemessung
-Art. 772
+Art. 773
 
 Steuerperiode
 
@@ -2131,34 +2164,36 @@ In jedem Kalenderjahr, ausgenommen im Gründungsjahr, muss ein Geschäftsabschlu
 Steuerpflicht zufolge Verlegung des Sitzes, der tatsächlichen Verwaltung, eines
 Geschäftsbetriebes oder einer Betriebsstätte ins Ausland sowie bei Abschluss der
 Liquidation.
-Art. 783
+Art. 784
 Bemessung des
 Reingewinns
 
 Der steuerbare Gewinn bemisst sich nach dem Ergebnis der Steuerperiode.
-Art. 79
 
-Bemessung des
-Eigenkapitals
-
-1
-
-Das steuerbare Eigenkapital bemisst sich nach dem Stand am Ende der Steuerperiode.
-2
-
-Bei unter- oder überjährigen Geschäftsabschlüssen bestimmt sich die Höhe der
-Kapitalsteuer nach der Dauer des Geschäftsjahres.
-
-1 Abgeändert (Abs. 1) durch LdsgB vom 25. April 2004. Neue Fassung durch LdsgB vom 30. April
+1 Abgeändert durch LdsgB vom 30. April 2006 (Inkrafttreten: 1. Januar 2007). Abgeändert (Abs. 3)
+durch LdsgB vom 25. April 2010 (Inkrafttreten: 1. Januar 2011).
+2 Abgeändert (Abs. 1) durch LdsgB vom 25. April 2004. Neue Fassung durch LdsgB vom 30. April
 2006 (Inkrafttreten: 1. Januar 2007).
-2 Abgeändert (Abs. 1) durch LdsgB vom 30. April 2006 (Inkrafttreten: 1. Januar 2007).
-3 Abgeändert durch LdsgB vom 30. April 2006 (Inkrafttreten: 1. Januar 2007).
+3 Abgeändert (Abs. 1) durch LdsgB vom 30. April 2006 (Inkrafttreten: 1. Januar 2007).
+4 Abgeändert durch LdsgB vom 30. April 2006 (Inkrafttreten: 1. Januar 2007).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
 39
 
 640.000
 
+Art. 79
+1
+
+Das steuerbare Eigenkapital bemisst sich nach dem Stand am Ende der Steuerperiode.
+
+Bemessung des
+Eigenkapitals
+
+2
+
+Bei unter- oder überjährigen Geschäftsabschlüssen bestimmt sich die Höhe der
+Kapitalsteuer nach der Dauer des Geschäftsjahres.
 IV. Quellensteuern für natürliche und juristische Personen
 A. Natürliche Personen mit steuerrechtlichem Wohnsitz
 oder Aufenthalt im Kanton
@@ -2196,25 +2231,24 @@ Art. 823
 
 Die Standeskommission bestimmt die Quellensteuertarife entsprechend den für die
 Einkommenssteuer natürlicher Personen geltenden Steuersätze und Steuerfüsse.
-Sie kann für geringfügige Nebenerwerbseinkünfte einen proportionalen Satz vorsehen. Im ganzen Kanton gelten die gleichen Tarife.
-2
-
-Der Steuerabzug umfasst die Staats-, Bezirks- und Gemeindesteuern sowie die
-direkte Bundessteuer. Der Anteil für die Bezirks- und Gemeindesteuern berechnet
-sich nach dem gewogenen Mittel der Bezirks- und Gemeindesteuern im Kanton.
-
 1 Abgeändert (Abs. 1) durch LdsgB vom 25. April 2010 (Inkrafttreten: 1. Januar 2011).
 2 Abgeändert (Abs. 2 lit. a) durch LdsgB vom 29. April 2012 (Inkrafttreten: 1. Januar 2013).
 3 Abgeändert (Abs. 4) durch LdsgB vom 25. April 2004.
 
 Steuertarif
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
 
 640.000
 
 40
 
+Sie kann für geringfügige Nebenerwerbseinkünfte einen proportionalen Satz vorsehen. Im ganzen Kanton gelten die gleichen Tarife.
+2
+
+Der Steuerabzug umfasst die Staats-, Bezirks- und Gemeindesteuern sowie die
+direkte Bundessteuer. Der Anteil für die Bezirks- und Gemeindesteuern berechnet
+sich nach dem gewogenen Mittel der Bezirks- und Gemeindesteuern im Kanton.
 3
 
 Bei der Festsetzung der Steuertarife werden Pauschalen für Berufskosten und
@@ -2259,17 +2293,17 @@ sinngemäss.
 Betragen die dem Steuerabzug an der Quelle unterworfenen Bruttoeinkünfte eines
 Steuerpflichtigen in einem Kalenderjahr mehr als den durch Bundesrecht festgelegten Betrag, wird eine nachträgliche Veranlagung durchgeführt. Die abgezogenen
 Quellensteuer wird dabei angerechnet.
-3
-
-Auf die Erhebung der Quellensteuer kann nach Absprache mit der Steuerverwaltung verzichtet werden, wenn ohnehin eine nachträgliche Veranlagung durchzuführen ist und der Arbeitgeber hinreichende Sicherheit leistet.
 
 1 Abgeändert (Abs. 1) durch LdsgB vom 25. April 2004.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
 41
 
 640.000
 
+3
+
+Auf die Erhebung der Quellensteuer kann nach Absprache mit der Steuerverwaltung verzichtet werden, wenn ohnehin eine nachträgliche Veranlagung durchzuführen ist und der Arbeitgeber hinreichende Sicherheit leistet.
 B. Natürliche und juristische Personen ohne steuerrechtlichen Wohnsitz
 oder Aufenthalt in der Schweiz
 Art. 851
@@ -2308,10 +2342,6 @@ und Nebenbezüge, nach Abzug der Gewinnungskosten.
 
 Die Standeskommission kann für die abzugsfähigen Gewinnungskosten einen
 Pauschalabzug festlegen.
-5
-
-Der mit der Organisation der Darbietung im Kanton beauftragte Veranstalter ist für
-die Steuer solidarisch haftbar.
 
 1 Abgeändert (Abs. 2) durch LdsgB vom 25. April 2004. Abgeändert (Abs. 1 lit. c eingefügt) durch
 LdsgB vom 29. April 2012 (Inkrafttreten: 1. Januar 2013).
@@ -2319,12 +2349,16 @@ LdsgB vom 29. April 2012 (Inkrafttreten: 1. Januar 2013).
 
 Künstler, Sportler und Referenten
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
 
 640.000
 
 42
 
+5
+
+Der mit der Organisation der Darbietung im Kanton beauftragte Veranstalter ist für
+die Steuer solidarisch haftbar.
 Art. 871
 Organe juristischer Personen
 
@@ -2341,6 +2375,20 @@ und Nebenbezüge. Dazu gehören auch die Entschädigungen, die nicht dem Steuerp
 3
 
 Die Steuer beträgt 18 Prozent der Bruttoeinkünfte.
+Art. 87bis2
+
+Empfänger von
+Mitarbeiterbeteiligungen
+
+1
+
+Personen, die im Zeitpunkt des Zuflusses von geldwerten Vorteilen aus gesperrten
+oder nicht börsenkotierten Mitarbeiteroptionen im Ausland wohnhaft sind, werden
+für den geldwerten Vorteil anteilmässig nach Art. 20bis Abs. 4 dieses Gesetzes
+steuerpflichtig.
+2
+
+Die Steuer beträgt 18 Prozent des geldwerten Vorteils.
 Art. 88
 
 Hypothekargläubiger
@@ -2356,7 +2404,7 @@ Als steuerbare Einkünfte gelten die Bruttoeinkünfte. Dazu gehören auch die Zi
 3
 
 Die Steuer beträgt 18 Prozent der Bruttoeinkünfte.
-Art. 892
+Art. 893
 
 Empfänger von
 Vorsorgeleistungen
@@ -2366,32 +2414,37 @@ Vorsorgeleistungen
 Im Ausland wohnhafte Steuerpflichtige, die
 a) aufgrund eines früheren öffentlichrechtlichen Arbeitsverhältnisses von einem
 Arbeitgeber oder einer Vorsorgeeinrichtung mit Sitz oder Betriebsstätte im Kanton,
-b) aus privatrechtlichen Einrichtungen der beruflichen Vorsorge oder aus anerkannten Formen der gebundenen Selbstvorsorge mit Sitz oder Betriebsstätte
+
+1 Abgeändert (Abs. 1) durch LdsgB vom 29. April 2012 (Inkrafttreten: 1. Januar 2013).
+2 Eingefügt durch LdsgB vom 27. April 2014 (Inkrafttreten: 1. Januar 2015).
+3 Abgeändert (Abs. 2) durch LdsgB vom 25. April 2004.
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
+43
+
+640.000
+
+b)
+
+aus privatrechtlichen Einrichtungen der beruflichen Vorsorge oder aus anerkannten Formen der gebundenen Selbstvorsorge mit Sitz oder Betriebsstätte
 im Kanton,
 Renten, Pensionen, Ruhegehälter, Kapitalleistungen oder andere Vergütungen erhalten, sind für diese Leistungen steuerpflichtig.
 2
 
 Die Steuer beträgt sechs Prozent der Bruttoeinkünfte.
-Art. 903
-
-Steuerbeträge
+Art. 901
 
 Der Steuerabzug gemäss Art. 86 - 89 dieses Gesetzes ist nicht mehr mit dem
 Steuerfuss zu vervielfachen. Er erhöht sich jedoch um die entsprechenden Ansätze
 für die direkte Bundessteuer.
 
-1 Abgeändert (Abs. 1) durch LdsgB vom 29. April 2012 (Inkrafttreten: 1. Januar 2013).
-2 Abgeändert (Abs. 2) durch LdsgB vom 25. April 2004.
-3 Abgeändert durch LdsgB vom 25. April 2004.
+Steuerbeträge
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
-43
+bis
 
-640.000
-
-Bbis. Natürliche Personen mit kleinen Arbeitsentgelten aus unselbständiger
-Erwerbstätigkeit1
-Art. 90bis2
+B . Natürliche Personen mit kleinen Arbeitsentgelten aus unselbständiger
+Erwerbstätigkeit2
+Art. 90bis3
 1
 
 Arbeitnehmer unterliegen für kleine Arbeitsentgelte aus unselbständiger Erwerbstätigkeit einem Steuerabzug an der Quelle.
@@ -2403,19 +2456,16 @@ Schwarzarbeit vom 17. Juni 2005 entrichtet.
 
 Der Quellensteuerpflicht unterliegende Personen
 
-Art. 90ter3
+Art. 90ter4
 Die Quellensteuer wird auf der Grundlage des vom Arbeitgeber der AHVAusgleichskasse gemeldeten Bruttolohnes ohne Berücksichtigung der übrigen Einkünfte, allfälliger Berufskosten und Sozialabzüge erhoben.
 
 Steuerbare Leistungen
 
-Art. 90quater4
+Art. 90quater5
 1
 
 Der Steuerabzug umfasst die Einkommenssteuern des Kantons, der Bezirke und
 Schulgemeinden sowie die direkte Bundessteuer.
-
-Steuerabzug
-
 2
 
 Der Steuersatz für die Einkommenssteuern ohne die direkte Bundessteuer beträgt
@@ -2424,27 +2474,29 @@ insgesamt 4.5 Prozent.
 
 Der Steuerabzug tritt an die Stelle der im ordentlichen Verfahren zu veranlagenden
 Steuern.
-C. Gemeinsame Bestimmungen
-Art. 915
-Der Steuerabzug tritt an die Stelle der im ordentlichen Verfahren zu veranlagenden
-Steuern vom Erwerbseinkommen und den Ersatzeinkünften. Art. 83 dieses Gesetzes bleibt vorbehalten.
-
-1 Titel eingefügt durch LdsgB vom 25. April 2010 (Inkrafttreten: 1. Januar 2011).
-2 Eingefügt durch LdsgB vom 25. April 2010 (Inkrafttreten: 1. Januar 2011).
+1 Abgeändert durch LdsgB vom 25. April 2004.
+2 Titel eingefügt durch LdsgB vom 25. April 2010 (Inkrafttreten: 1. Januar 2011).
 3 Eingefügt durch LdsgB vom 25. April 2010 (Inkrafttreten: 1. Januar 2011).
 4 Eingefügt durch LdsgB vom 25. April 2010 (Inkrafttreten: 1. Januar 2011).
-5 Abgeändert durch LdsgB vom 25. April 2004.
+5 Eingefügt durch LdsgB vom 25. April 2010 (Inkrafttreten: 1. Januar 2011).
 
-Abgegoltene
-Steuer
+Steuerabzug
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
 
 640.000
 
 44
 
-Art. 921
+C. Gemeinsame Bestimmungen
+Art. 911
+Abgegoltene
+Steuer
+
+Der Steuerabzug tritt an die Stelle der im ordentlichen Verfahren zu veranlagenden
+Steuern vom Erwerbseinkommen und den Ersatzeinkünften. Art. 83 dieses Gesetzes bleibt vorbehalten.
+Art. 922
+
 Pflichten des
 Schuldners der
 steuerbaren
@@ -2474,28 +2526,30 @@ aus unselbständiger Tätigkeit, eine Bezugsprovision, deren Höhe von der Stand
 
 Die zuständige AHV-Ausgleichskasse erhält für den Bezug der Quellensteuer auf
 kleinen Arbeitsentgelten aus unselbständiger Erwerbstätigkeit eine Bezugsprovision, deren Höhe das Bundesrecht festlegt.
-Art. 93
-Interkantonale
-Verhältnisse
 
+1 Abgeändert durch LdsgB vom 25. April 2004.
+2 Abgeändert (Abs. 3 und 4) durch LdsgB vom 25. April 2010 (Inkrafttreten: 1. Januar 2011). Abgeändert (Abs. 1 lit. d eingefügt) durch LdsgB vom 29. April 2012 (Inkrafttreten: 1. Januar 2013).
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
+45
+
+640.000
+
+Art. 93
 1
 
 Ist der Steuerpflichtige, für den der Schuldner den Steuerabzug vorgenommen hat,
 nicht im Kanton steuerpflichtig, überweist die Steuerbehörde die abgelieferten
 Steuern der zuständigen Steuerbehörde des zur Besteuerung befugten Kantons.
+
+Interkantonale
+Verhältnisse
+
 2
 
 Steuerpflichtige mit ausserkantonalem Schuldner unterliegen der Quellensteuer
 nach diesem Gesetz. Die vom Schuldner abgelieferte Steuer wird an die nach diesem Gesetz geschuldete Steuer angerechnet. Zuviel bezogene Steuern werden
 zinslos zurückbezahlt oder mit neuen Steuern verrechnet, zuwenig bezogene Steuern zinslos nachgefordert.
-
-1 Abgeändert (Abs. 3 und 4) durch LdsgB vom 25. April 2010 (Inkrafttreten: 1. Januar 2011). Abgeändert (Abs. 1 lit. d eingefügt) durch LdsgB vom 29. April 2012 (Inkrafttreten: 1. Januar 2013).
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
-45
-
-640.000
-
 Art. 94
 Die an der Quelle erhobene Steuer ist im Zeitpunkt der Auszahlung, Überweisung,
 Gutschrift oder Verrechnung der steuerbaren Leistung fällig. Der Steuerbetrag ist
@@ -2534,6 +2588,15 @@ a) der Erblasser seinen letzten Wohnsitz im Kanton hatte oder der Erbgang im
 Kanton eröffnet wurde;
 b) der Schenker im Zeitpunkt der Zuwendung seinen Wohnsitz im Kanton hat;
 c) im Kanton gelegene Grundstücke oder Rechte an solchen übergehen.
+
+Steuerpflicht
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
+
+640.000
+
+46
+
 2
 
 Im internationalen Verhältnis besteht die Steuerpflicht ausserdem, wenn im Kanton
@@ -2547,25 +2610,11 @@ Genossenschaften ist der Eigentümer der Beteiligung steuerpflichtig. Bei Nacher
 Der Steueranspruch entsteht:
 a) bei Zuwendungen auf den Todesfall im Zeitpunkt, in dem der Erbgang eröffnet
 wird;
-
-Steuerpflicht
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
-
-640.000
-
-b)
-c)
-d)
-
-46
-
-bei Zuwendungen aus Nacherbschaft im Zeitpunkt, in dem die Vorerbschaft
+b) bei Zuwendungen aus Nacherbschaft im Zeitpunkt, in dem die Vorerbschaft
 ausgeliefert wird;
-bei Schenkungen im Zeitpunkt des Vollzugs;
-bei Zuwendungen mit aufschiebender Bedingung im Zeitpunkt, in dem die Bedingung eintritt.
+c) bei Schenkungen im Zeitpunkt des Vollzugs;
+d) bei Zuwendungen mit aufschiebender Bedingung im Zeitpunkt, in dem die Bedingung eintritt.
 Art. 971
-
 Steuerfreie Vermögensübergänge
 
 1
@@ -2597,6 +2646,14 @@ Für Grundstücke können die Steuerbehörde und der Steuerpflichtige eine Neusc
 
 Nutzniessungen, Renten und andere wiederkehrende Leistungen werden nach
 ihrem Kapitalwert bewertet.
+1 Abgeändert (Abs. 2) durch LdsgB vom 25. April 2004.
+2 Abgeändert (Abs. 1) durch LdsgB vom 25. April 2004.
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
+47
+
+640.000
+
 4
 
 Bei einer Nacherbeneinsetzung, die sich nicht auf den Überrest beschränkt, wird
@@ -2607,31 +2664,17 @@ bewertet.
 Bei Vermögensübergängen aus Versicherungsvertrag ist für die Bewertung die
 ausbezahlte Versicherungsleistung, bei nicht fälligen Versicherungen der Rückkaufswert massgebend.
 Art. 99
-Berechnung des
-Erbanfalls
-
 1
 
 Für die Ermittlung des Erb- oder Vermächtnisanfalls werden abgezogen:
-
-1 Abgeändert (Abs. 2) durch LdsgB vom 25. April 2004.
-2 Abgeändert (Abs. 1) durch LdsgB vom 25. April 2004.
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
-47
-
-a)
-b)
-c)
-d)
-
-640.000
-
-die Schulden des Erblassers und die mit der Zuwendung übertragenen Schulden;
-die Todesfallkosten sowie die Kosten der Erbteilung, der Willensvollstreckung
+a) die Schulden des Erblassers und die mit der Zuwendung übertragenen Schulden;
+b) die Todesfallkosten sowie die Kosten der Erbteilung, der Willensvollstreckung
 und der amtlichen Erbschaftsverwaltung, soweit sie die Zuwendung mindern;
-die Ansprüche der Hausgenossen gemäss Art. 606 ZGB;
-die Entschädigungen gemäss Art. 334 und 334bis ZGB.
+c) die Ansprüche der Hausgenossen gemäss Art. 606 ZGB;
+d) die Entschädigungen gemäss Art. 334 und 334bis ZGB.
+
+Berechnung des
+Erbanfalls
 
 2
 
@@ -2662,27 +2705,33 @@ Art. 1012
 Die Steuer beträgt:
 a) 1 Prozent für Nachkommen und Stiefkinder;
 b) 4 Prozent für Eltern und Grosseltern;
-c) 6 Prozent für Geschwister und Adoptivgeschwister
-d) 9 Prozent für Nichten und Neffen
-e) 12 Prozent für Tanten, Onkel, Pflegekinder und Stiefeltern
-f) 20 Prozent für alle übrigen Empfänger
+1 Abgeändert (Abs. 1 lit. a) durch LdsgB vom 30. April 2006 (Inkrafttreten: 1. Januar 2007) und
+25. April 2010 (Inkrafttreten: 1. Januar 2011).
+2 Abgeändert (Abs. 1 lit. a) durch LdsgB vom 30. April 2006 (Inkrafttreten: 1. Januar 2007).
 
 b. Steuersätze
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
+
+640.000
+
+c)
+d)
+e)
+f)
+
+48
+
+6 Prozent für Geschwister und Adoptivgeschwister
+9 Prozent für Nichten und Neffen
+12 Prozent für Tanten, Onkel, Pflegekinder und Stiefeltern
+20 Prozent für alle übrigen Empfänger
 
 2
 
 Für Nacherben ist das Verwandtschaftsverhältnis zum ersten Erblasser massgebend.
 Art. 102
 Haftung
-1 Abgeändert (Abs. 1 lit. a) durch LdsgB vom 30. April 2006 (Inkrafttreten: 1. Januar 2007) und
-25. April 2010 (Inkrafttreten: 1. Januar 2011).
-2 Abgeändert (Abs. 1 lit. a) durch LdsgB vom 30. April 2006 (Inkrafttreten: 1. Januar 2007).
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
-
-640.000
-
-48
 
 1
 
@@ -2716,48 +2765,34 @@ b) die Belastung eines Grundstücks mit privatrechtlichen Dienstbarkeiten oder
 öffentlichrechtlichen Eigentumsbeschränkungen, wenn diese die unbeschränkte Bewirtschaftung oder den Veräusserungswert des Grundstücks dauernd und
 wesentlich beeinträchtigen und dafür ein Entgelt entrichtet wird;
 c) die Überführung eines Grundstückes sowie von Anteilen daran vom Privatvermögen in das Geschäftsvermögen des Steuerpflichtigen.
+
+1 Abgeändert durch LdsgB vom 30. April 2006 (Inkrafttreten: 1. Januar 2007). Abs. 1 lit. b aufgehoben
+und lit. c abgeändert durch LdsgB vom 25. April 2010 (Inkrafttreten: 1. Januar 2011).
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
+49
+
+640.000
+
 3
 
 Steuerpflichtig ist der Veräusserer. Mehrere Veräusserer sind gemeinsam steuerpflichtig und entrichten die Steuer nach Massgabe ihrer Anteile unter solidarischer
 Haftung.
-Art. 1042
-b. Steueraufschub
-
+Art. 1041
 1
 
 Die Grundstückgewinnsteuer wird aufgeschoben bei:
 a) Erbgang (Erbfolge, Erbteilung, Vermächtnis), Erbvorbezug oder Schenkung;
-
-1 Abgeändert durch LdsgB vom 30. April 2006 (Inkrafttreten: 1. Januar 2007). Abs. 1 lit. b aufgehoben
-und lit. c abgeändert durch LdsgB vom 25. April 2010 (Inkrafttreten: 1. Januar 2011).
-2 Abgeändert durch LdsgB vom 30. April 2006 (Inkrafttreten: 1. Januar 2007).
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
-49
-
-b)
-
-c)
-
-d)
-
-e)
-
-f)
-
-640.000
-
-Eigentumswechsel unter Ehegatten zur Abgeltung güter- und scheidungsrechtlicher Ansprüche sowie ausserordentliche Beiträge gemäss Art. 165 ZGB, auf
+b) Eigentumswechsel unter Ehegatten zur Abgeltung güter- und scheidungsrechtlicher Ansprüche sowie ausserordentliche Beiträge gemäss Art. 165 ZGB, auf
 Begehren beider Ehegatten;
-Landumlegungen zwecks Güterzusammenlegung, Quartierplanung, Grenzbereinigung, Abrundung landwirtschaftlicher Heimwesen sowie bei Landumlegungen im Enteignungsverfahren oder bei drohender Enteignung. Ausgenommen bleibt der freihändige Verkauf;
-Veräusserung eines betriebsnotwendigen Grundstückes, das im Eigentum einer juristischen Person steht, die gemäss Art. 58 lit. d - g dieses Gesetzes von
+c) Landumlegungen zwecks Güterzusammenlegung, Quartierplanung, Grenzbereinigung, Abrundung landwirtschaftlicher Heimwesen sowie bei Landumlegungen im Enteignungsverfahren oder bei drohender Enteignung. Ausgenommen bleibt der freihändige Verkauf;
+d) Veräusserung eines betriebsnotwendigen Grundstückes, das im Eigentum einer juristischen Person steht, die gemäss Art. 58 lit. d - g dieses Gesetzes von
 der Steuerpflicht befreit ist, soweit der Erlös innert angemessener Frist zum
 Erwerb eines in der Schweiz gelegenen Ersatzobjektes mit gleicher Funktion
-verwendet wird;
-Vollständiger oder teilweiser Veräusserung einer land- oder forstwirtschaftlichen Liegenschaft, soweit der Erlös innert angemessener Frist zum Erwerb eines selbstbewirtschafteten Ersatzgrundstücks oder zur Verbesserung der eigenen, selbstbewirtschafteten land- oder forstwirtschaftlichen Liegenschaften in
+verwendet wird. Bei einer Umstrukturierung wird Art. 63 dieses Gesetzes sachgemäss angewendet;
+e) Vollständiger oder teilweiser Veräusserung einer land- oder forstwirtschaftlichen Liegenschaft, soweit der Erlös innert angemessener Frist zum Erwerb eines selbstbewirtschafteten Ersatzgrundstücks oder zur Verbesserung der eigenen, selbstbewirtschafteten land- oder forstwirtschaftlichen Liegenschaften in
 der Schweiz verwendet wird;
-Veräusserung einer dauernd und ausschliesslich selbstgenutzten Wohnliegenschaft (Einfamilienhaus oder Eigentumswohnung), soweit der Erlös innert angemessener Frist zum Erwerb oder zum Bau einer gleichgenutzten Ersatzliegenschaft in der Schweiz verwendet wird.
-
+f) Veräusserung einer dauernd und ausschliesslich selbstgenutzten Wohnliegenschaft (Einfamilienhaus oder Eigentumswohnung), soweit der Erlös innert angemessener Frist zum Erwerb oder zum Bau einer gleichgenutzten Ersatzliegenschaft in der Schweiz verwendet wird.
 2
 
 Der Steuerpflichtige kann innert einem Jahr seit der Veräusserung verlangen, dass
@@ -2767,7 +2802,22 @@ die Grundstückgewinnsteuer erhoben wird.
 Bei einer Ersatzbeschaffung in einem anderen Kanton wird der aufgeschobene
 Gewinn gemäss Art. 153 ff. dieses Gesetzes nachbesteuert, wenn das Ersatzobjekt
 steuerbegründend veräussert wird und dieser Kanton im analogen Fall die Nachbesteuerung beansprucht.
+
+1 Abgeändert durch LdsgB vom 30. April 2006 (Inkrafttreten: 1. Januar 2007). Abgeändert (Abs. 1
+lit. d) durch LdsgB vom 27. April 2014 (Inkrafttreten: 1. Januar 2015).
+
+b. Steueraufschub
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
+
+640.000
+
+50
+
 Art. 1051
+2. Steuerobjekt
+a. Grundstückgewinn
+
 1
 
 Grundstückgewinn ist der Betrag, um welchen der Erlös die Anlagekosten übersteigt.
@@ -2776,30 +2826,18 @@ Grundstückgewinn ist der Betrag, um welchen der Erlös die Anlagekosten überst
 Massgebend für die Berechnung des Gewinns und der Besitzesdauer ist die letzte
 Handänderung. War der Erwerb mit einem Steueraufschub gemäss Art. 104 dieses
 Gesetzes verbunden, ist auf die frühere steuerbegründende Handänderung abzustellen.
-
-2. Steuerobjekt
-a. Grundstückgewinn
-
 Art. 106
-1
-
-Als Veräusserungserlös gilt bei entgeltlicher Veräusserung der vereinbarte Kaufpreis ohne Zugehör, einschliesslich alle weiteren Leistungen des Erwerbers.
-
-1 Abgeändert (Abs. 2) durch LdsgB vom 25. April 2004.
 
 b. Erlös
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+1
 
-640.000
-
-50
-
+Als Veräusserungserlös gilt bei entgeltlicher Veräusserung der vereinbarte Kaufpreis ohne Zugehör, einschliesslich alle weiteren Leistungen des Erwerbers.
 2
 
 Wird der Kaufpreis nicht oder nicht dem Grundstückwert entsprechend festgelegt,
 gilt als Erlös der tatsächliche Verkehrswert im Zeitpunkt der Veräusserung.
-Art. 1071
+Art. 1072
 c. Anlagekosten
 ca. Erwerbspreis
 
@@ -2826,7 +2864,7 @@ Leistungen, die steuerlich hinterzogen worden sind, werden nicht angerechnet.
 
 Liegt die massgebende Handänderung mehr als 20 Jahre zurück, darf der Steuerpflichtige den amtlichen Verkehrswert vor 20 Jahren oder den höheren Erwerbspreis einschliesslich die bis dahin aufgelaufenen wertvermehrenden Aufwendungen
 in Anrechnung bringen.
-Art. 1082
+Art. 1083
 cb. Aufwendungen
 
 1
@@ -2834,25 +2872,34 @@ cb. Aufwendungen
 Als Aufwendungen sind anrechenbar:
 a) Wertvermehrende Aufwendungen für Bauten, Umbauten, Erschliessung, Planungskosten für ausgeführte Projekte, Meliorationen, und andere dauernde
 Verbesserungen des Grundstücks, nach Abzug allfälliger Versicherungsleistungen und Beiträgen von Bund, Kanton oder Gemeinde;
-b) Grundeigentümerbeiträge, wie Perimeterbeiträge für Strassen, Wege, Wasser,
-Bodenverbesserung;
-c) Durch eigene Arbeitsleistung geschaffene Mehrwerte, soweit diese mit der Einkommenssteuer erfasst wurden oder werden;
-d) Schuldzinsen, soweit sie als Anlagekosten gelten;
-e) Insertionskosten sowie Vermittlungsprovisionen an Drittpersonen, soweit sie
-ortsüblich sind und für eine Tätigkeit entrichtet wurden, die zum Vertragsabschluss geführt hat;
-f) die mit der Handänderung verbundenen Abgaben.
-2
+1 Abgeändert (Abs. 2) durch LdsgB vom 25. April 2004.
+2 Abgeändert (Abs. 3) durch LdsgB vom 25. April 2004.
+3 Abgeändert (Abs. 1 lit. a) durch LdsgB vom 25. April 2004.
 
-Anrechenbar sind die in der massgebenden Besitzesdauer gemachten Aufwendungen, längstens während der letzten 20 Jahre. Bei Teilveräusserungen sind sie
-anrechenbar, soweit sie den veräusserten Anteil betreffen; unausscheidbare Aufwendungen sind quotenmässig anrechenbar. Aufwendungen, die bei der Einkom1 Abgeändert (Abs. 3) durch LdsgB vom 25. April 2004.
-2 Abgeändert (Abs. 1 lit. a) durch LdsgB vom 25. April 2004.
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
 51
+
+b)
+c)
+d)
+e)
+
+f)
 
 640.000
 
-mens- oder Ertragssteuer bereits berücksichtigt worden sind, werden nicht angerechnet.
+Grundeigentümerbeiträge, wie Perimeterbeiträge für Strassen, Wege, Wasser,
+Bodenverbesserung;
+Durch eigene Arbeitsleistung geschaffene Mehrwerte, soweit diese mit der Einkommenssteuer erfasst wurden oder werden;
+Schuldzinsen, soweit sie als Anlagekosten gelten;
+Insertionskosten sowie Vermittlungsprovisionen an Drittpersonen, soweit sie
+ortsüblich sind und für eine Tätigkeit entrichtet wurden, die zum Vertragsabschluss geführt hat;
+die mit der Handänderung verbundenen Abgaben.
+
+2
+
+Anrechenbar sind die in der massgebenden Besitzesdauer gemachten Aufwendungen, längstens während der letzten 20 Jahre. Bei Teilveräusserungen sind sie
+anrechenbar, soweit sie den veräusserten Anteil betreffen; unausscheidbare Aufwendungen sind quotenmässig anrechenbar. Aufwendungen, die bei der Einkommens- oder Ertragssteuer bereits berücksichtigt worden sind, werden nicht angerechnet.
 3
 
 Leistungen Dritter, insbesondere Versicherungsleistungen, Subventionen und Beiträge, für die der Veräusserer nicht ersatz- oder rückerstattungspflichtig ist, werden
@@ -2904,12 +2951,21 @@ vollen 12 Jahren um 26 Prozent
 vollen 13 Jahren um 29 Prozent
 vollen 14 Jahren um 32 Prozent
 vollen 15 Jahren um 35 Prozent
+1 Abgeändert (Abs. 3, 5 und 6) durch LdsgB vom 25. April 2004.
+
+3. Steuerberechnung
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
+
+640.000
+
+52
+
 vollen 16 Jahren um 38 Prozent
 vollen 17 Jahren um 41 Prozent
 vollen 18 Jahren um 44 Prozent
 vollen 19 Jahren um 47 Prozent
-vollen 20 Jahren und mehr um
-50 Prozent
+vollen 20 Jahren und mehr um 50 Prozent
 3
 
 Beträgt die anrechenbare Besitzesdauer weniger als drei Jahre, erhöht sich die
@@ -2922,16 +2978,6 @@ Grundstückgewinne unter Fr. 4’000 werden nicht besteuert.
 
 Werden zu verschiedenen Zeiten erworbene Grundstücke oder Anteile an solchen
 zusammen veräussert, so ist der Gewinn je gesondert zu ermitteln. Der Tarif gemäss Abs. 1 dieses Artikels bemisst sich jedoch nach dem gesamten Gewinn.
-1 Abgeändert (Abs. 3, 5 und 6) durch LdsgB vom 25. April 2004.
-
-3. Steuerberechnung
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
-
-640.000
-
-52
-
 6
 
 Gewinne aus Teilveräusserungen eines ursprünglich zusammengehörenden
@@ -2961,6 +3007,14 @@ Der Steueranspruch entsteht mit Beginn des Kalenderjahres und wird mit der
 Rechnungsstellung fällig.
 Art. 1132
 Steuersubjekt
+1 Abgeändert (Abs. 2) durch LdsgB vom 25. April 2004. Aufgehoben durch LdsgB vom 30. April 2006
+(Inkrafttreten: 1. Januar 2007).
+2 Abgeändert (Abs. 2) durch LdsgB vom 25. April 2004.
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
+53
+
+640.000
 
 1
 
@@ -2971,25 +3025,17 @@ Kalenderjahres Eigentümer oder Nutzniesser des Grundstückes sind.
 Steuerbefreit sind die in Art. 58 lit. a - c dieses Gesetzes aufgeführten öffentlichen
 Gemeinwesen, sofern die Grundstücke unmittelbar öffentlichen oder gemeinnützigen Zwecken dienen.
 Art. 114
-Steuerbemessung
-
 Die Steuer wird nach dem für die Vermögenssteuer massgebenden Wert des
 Grundstückes bemessen. Die Schulden werden nicht berücksichtigt.
-Art. 1153
 
-Steuersatz
-1 Abgeändert (Abs. 2) durch LdsgB vom 25. April 2004. Aufgehoben durch LdsgB vom 30. April 2006
-(Inkrafttreten: 1. Januar 2007).
-2 Abgeändert (Abs. 2) durch LdsgB vom 25. April 2004.
-3 Abgeändert durch LdsgB vom 25. April 2004.
+Steuerbemessung
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
-53
-
-640.000
-
+Art. 1151
 Die zuständigen Bezirks- und Gemeindeorgane bestimmen jährlich den Steuersatz.
 Er beträgt höchstens ein Promille.
+
+Steuersatz
+
 VIII. Handänderungssteuer
 
 Art. 116
@@ -3024,40 +3070,34 @@ Art. 117
 
 Die Steuer wird nach dem Kaufpreis mit allen weiteren Leistungen des Erwerbers
 bemessen.
-
-Steuerbemessung
-
 2
 
 Ist kein Kaufpreis vereinbart oder liegt der Kaufpreis unter dem Verkehrswert, ist
-dieser massgebend. Beim Erwerb von land- oder forstwirtschaftlichen Grundstücken, die für die Vermögenssteuer zum Ertragswert bewertet werden, ist dieser
+dieser massgebend. Beim Erwerb von land- oder forstwirtschaftlichen Grundstü1 Abgeändert durch LdsgB vom 25. April 2004.
+
+Steuerbemessung
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
+
+640.000
+
+54
+
+cken, die für die Vermögenssteuer zum Ertragswert bewertet werden, ist dieser
 massgebend, wenn der Kaufpreis darunter liegt.
 Art. 1181
+Steuerbefreiung
+
 Von der Handänderungssteuer sind befreit:
 a) Handänderungen von Grundstücken, die unmittelbar öffentlichen oder gemeinnützigen Zwecken dienen;
 b) Handänderungen zufolge erbrechtlichen Erwerbs von Grundstücken durch eine
 Erbengemeinschaft, wenn dieser Erwerb innert zwei Jahren nach dem Tod des
 Erblassers im Grundbuch eingetragen wird;
-c) Handänderungen zufolge Landumlegung, Güterzusammenlegung, Quartierplanung, Grenzbereinigung, Abrundung landwirtschaftlicher Heimwesen, Enteig1 Abgeändert (lit. f) durch LdsgB vom 25. April 2004.
-
-Steuerbefreiung
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
-
-640.000
-
-d)
-
-e)
-f)
-
-54
-
-nung oder freiwilliger Abtretung von Grundstücken, an denen ein Enteignungsrecht besteht;
-Handänderungen im Zwangsverwertungs- und gerichtlichen Nachlassverfahren, wenn der Erwerb des Grundstückes durch den Pfandgläubiger, Pfandeigentümer, Pfandbürgen, den nicht entlassenen Pfandschuldner oder den Solidarschuldner zu einem Verlust führt;
-Handänderungen unter Ehegatten;
-Handänderungen bei Umstrukturierungen gemäss Art. 22 und 63 dieses Gesetzes.
-Art. 1191
+c) Handänderungen zufolge Landumlegung, Güterzusammenlegung, Quartierplanung, Grenzbereinigung, Abrundung landwirtschaftlicher Heimwesen, Enteignung oder freiwilliger Abtretung von Grundstücken, an denen ein Enteignungsrecht besteht;
+d) Handänderungen im Zwangsverwertungs- und gerichtlichen Nachlassverfahren, wenn der Erwerb des Grundstückes durch den Pfandgläubiger, Pfandeigentümer, Pfandbürgen, den nicht entlassenen Pfandschuldner oder den Solidarschuldner zu einem Verlust führt;
+e) Handänderungen unter Ehegatten;
+f) Handänderungen bei Umstrukturierungen gemäss Art. 22 und 63 dieses Gesetzes.
+Art. 1192
 
 Steuerberechnung und Steuerverwendung
 
@@ -3082,14 +3122,20 @@ besondere Behörden bezeichnet sind.
 
 Die kantonale Steuerverwaltung sorgt insbesondere für eine vollständige Erfassung aller Steuerpflichtigen, ist Veranlagungs- und Bezugsbehörde und besorgt den
 Verkehr mit den Steuerbehörden anderer Kantone und des Bundes.
+
+1 Abgeändert (lit. f) durch LdsgB vom 25. April 2004.
+2 Abgeändert durch LdsgB vom 25. April 2004.
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
+55
+
+640.000
+
 3
 
 Die Organisation der kantonalen Steuerverwaltung wird durch die Standeskommission bestimmt. Sie übt die Aufsicht über den Vollzug des Gesetzes aus und behandelt Beschwerden wegen Pflichtverletzung.
 B. Allgemeine Verfahrensgrundsätze
-Art. 1212
-1. Amtspflichten
-a. Ausstand
-
+Art. 1211
 1
 
 Personen, die eine Verfügung treffen oder diese vorzubereiten haben, treten in den
@@ -3098,21 +3144,13 @@ a) in der Sache ein persönliches Interesse haben;
 b) selbst, Personen, die mit ihnen verheiratet sind, in eingetragener Partnerschaft
 leben oder eine faktische Lebensgemeinschaft führen, ihre Verwandten und
 Verschwägerten in gerader Linie oder bis zum zweiten Grade in der Seitenlinie,
-1 Abgeändert durch LdsgB vom 25. April 2004.
-2 Abgeändert (Abs. 1) durch LdsgB vom 30. April 2006 (Inkrafttreten: 1. Januar 2007).
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
-55
-
-c)
-d)
-
-640.000
-
 Personen, sofern deren Ehegatten oder eingetragene Partner Geschwister
 sind, ihre Pflege- oder Stiefeltern oder ihre Pflege- und Stiefkinder an der Angelegenheit persönlich beteiligt sind;
-Vertreter einer Partei sind oder für eine Partei in der gleichen Sache tätig waren;
-aus anderen Gründen in der Sache befangen erscheinen.
+c) Vertreter einer Partei sind oder für eine Partei in der gleichen Sache tätig waren;
+d) aus anderen Gründen in der Sache befangen erscheinen.
+
+1. Amtspflichten
+a. Ausstand
 
 2
 
@@ -3128,9 +3166,6 @@ Wer mit dem Vollzug dieses Gesetzes betraut ist oder dazu beigezogen wird, muss
 über Tatsachen, die ihm in Ausübung seines Amtes bekannt werden und über die
 Verhandlungen in den Behörden Stillschweigen bewahren und Dritten den Einblick
 in amtliche Akten verweigern.
-
-b. Amtsgeheimnis
-
 2
 
 Die Steuerverwaltung stellt auf Verlangen des Steuerpflichtigen Ausweise über die
@@ -3141,7 +3176,20 @@ Vermögenssteuern bzw. Gewinn- und Kapitalsteuern gegen Gebühr aus.
 Verwaltungsbehörden und Gerichte erhalten Auskünfte aus den Steuerakten, soweit eine ausdrückliche gesetzliche Grundlage im Recht des Bundes oder des Kantons gegeben ist. Fehlt eine solche Grundlage, ist eine Auskunft nur zulässig, soweit sie im öffentlichen Interesse geboten ist. Über entsprechende Begehren
 entscheidet das Finanzdepartement endgültig. Es kann für bestimmte Auskünfte
 generelle Ermächtigungen erteilen.
+
+1 Abgeändert (Abs. 1) durch LdsgB vom 30. April 2006 (Inkrafttreten: 1. Januar 2007).
+
+b. Amtsgeheimnis
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
+
+640.000
+
+56
+
 Art. 1231
+c. Amtshilfe
+
 1
 
 Die Steuerbehörden erteilen den Steuerbehörden des Bundes und der anderen
@@ -3155,21 +3203,10 @@ von der Steuererklärung und von der Veranlagung.
 Die Verwaltungsbehörden, Strafuntersuchungsbehörden und Gerichte erteilen den
 Steuerbehörden ungeachtet einer allfälligen Geheimhaltungspflicht auf Verlangen
 aus ihren Akten Auskunft und geben ihnen die Daten weiter, die für die Durchführung dieses Gesetzes von Bedeutung sein können.
-
-1 Abgeändert (Abs. 1 und 2) durch LdsgB vom 30. April 2006 (Inkrafttreten: 1. Januar 2007).
-
-c. Amtshilfe
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
-
-640.000
-
-56
-
 3
 
 Die Standeskommission kann Verwaltungsbehörden verpflichten, den Steuerbehörden von sich aus bestimmte, von ihr bezeichnete Tatsachen, die für die Besteuerung erheblich sind, kostenlos zu melden.
-Art. 123bis1
+Art. 123bis2
 d. Datenbearbeitung
 
 1
@@ -3201,29 +3238,29 @@ unter Ehegatten angenommen.
 
 Rechtsmittel und andere Eingaben gelten als rechtzeitig eingereicht, wenn ein
 Ehegatte innert Frist handelt.
-4
+1 Abgeändert (Abs. 1 und 2) durch LdsgB vom 30. April 2006 (Inkrafttreten: 1. Januar 2007).
+2 Eingefügt durch LdsgB vom 30. April 2006 (Inkrafttreten: 1. Januar 2007).
 
-Sämtliche Verfügungen und Mitteilungen der Steuerbehörden an gemeinsam steuerpflichtige Ehegatten werden an diese gemeinsam gerichtet.
-Art. 1252
-3. Verfahrensrechte des Steuerpflichtigen
-a. Akteneinsicht
-
-1
-
-Der Steuerpflichtige kann die Akten, die er eingereicht oder unterzeichnet hat, einsehen. Die übrigen Akten stehen ihm nach abgeschlossener Ermittlung des Sachverhalts zur Einsicht offen, soweit nicht öffentliche oder private Interessen entgegenstehen.
-2
-
-Wird einem Steuerpflichtigen die Einsichtnahme in ein Aktenstück verweigert, darf
-darauf zum Nachteil des Steuerpflichtigen nur abgestellt werden, wenn ihm die Behörde von dem für die Sache wesentlichen Inhalt mündlich oder schriftlich Kenntnis
-
-1 Eingefügt durch LdsgB vom 30. April 2006 (Inkrafttreten: 1. Januar 2007).
-2 Eingefügt (Abs. 3) durch LdsgB vom 30. April 2006 (Inkrafttreten: 1. Januar 2007).
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
 57
 
 640.000
 
+4
+
+Sämtliche Verfügungen und Mitteilungen der Steuerbehörden an gemeinsam steuerpflichtige Ehegatten werden an diese gemeinsam gerichtet.
+Art. 1251
+1
+
+Der Steuerpflichtige kann die Akten, die er eingereicht oder unterzeichnet hat, einsehen. Die übrigen Akten stehen ihm nach abgeschlossener Ermittlung des Sachverhalts zur Einsicht offen, soweit nicht öffentliche oder private Interessen entgegenstehen.
+
+3. Verfahrensrechte des Steuerpflichtigen
+a. Akteneinsicht
+
+2
+
+Wird einem Steuerpflichtigen die Einsichtnahme in ein Aktenstück verweigert, darf
+darauf zum Nachteil des Steuerpflichtigen nur abgestellt werden, wenn ihm die Behörde von dem für die Sache wesentlichen Inhalt mündlich oder schriftlich Kenntnis
 und ausserdem Gelegenheit gegeben hat, sich zu äussern und Gegenbeweismittel
 zu bezeichnen.
 3
@@ -3242,7 +3279,7 @@ müssen eine Rechtsmittelbelehrung enthalten, sofern sie anfechtbar sind.
 
 c. Eröffnung
 
-Art. 1281
+Art. 1282
 1
 
 Der Steuerpflichtige kann sich vor den mit dem Vollzug dieses Gesetzes betrauten
@@ -3263,14 +3300,25 @@ Art. 129
 
 Die gesetzlichen Fristen können nicht erstreckt werden. Für die Fristenberechnung
 gilt das kantonale Gesetz über den Fristenlauf.
+1 Eingefügt (Abs. 3) durch LdsgB vom 30. April 2006 (Inkrafttreten: 1. Januar 2007).
+2 Abgeändert (Abs. 2) durch LdsgB vom 25. April 2004.
 
 4. Fristen
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
+
+640.000
+
+58
 
 2
 
 Eine von einer Behörde angesetzte Frist kann erstreckt werden, wenn zureichende
 Gründe vorliegen und das Erstreckungsgesuch vor Ablauf der Frist gestellt wird.
 Art. 130
+5. Verjährung
+a. Veranlagungsverjährung
+
 1
 
 Das Recht, eine Steuer zu veranlagen, verjährt fünf Jahre nach Ablauf der Steuerperiode. Vorbehalten bleibt die Erhebung von Nachsteuern und Bussen.
@@ -3280,18 +3328,6 @@ Die Verjährung beginnt nicht oder steht still:
 a) während eines Einsprache-, Beschwerde- oder Revisionsverfahrens;
 b) solange die Steuerforderung sichergestellt oder gestundet ist;
 c) solange weder der Steuerpflichtige noch der Mithaftende in der Schweiz steuerrechtlichen Wohnsitz oder Aufenthalt haben.
-
-1 Abgeändert (Abs. 2) durch LdsgB vom 25. April 2004.
-
-5. Verjährung
-a. Veranlagungsverjährung
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
-
-640.000
-
-58
-
 3
 
 Die Verjährung beginnt neu mit:
@@ -3328,29 +3364,30 @@ Steuerbehörden
 
 1
 
-b. Pflichten des
-Steuerpflichtigen
-ba. Steuererklärung
-
-1
-
 Die Steuerbehörden stellen zusammen mit dem Steuerpflichtigen die für eine vollständige und richtige Besteuerung massgebenden tatsächlichen und rechtlichen
 Verhältnisse fest.
+
+1 Abgeändert (Abs. 2) durch LdsgB vom 25. April 2004.
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
+59
+
+640.000
+
 2
 
 Sie können insbesondere Sachverständige beiziehen, Augenscheine durchführen,
 Geschäftsbücher und Belege an Ort und Stelle einsehen. Die sich daraus ergebenden Kosten können ganz oder teilweise dem Steuerpflichtigen oder jeder andern
 zur Auskunft verpflichteten Person auferlegt werden, die diese durch eine schuldhafte Verletzung von Verfahrenspflichten notwendig gemacht haben.
 Art. 133
+1
+
 Die Steuerpflichtigen werden durch öffentliche Bekanntgabe oder Zustellung des
 amtlichen Formulars aufgefordert, die Steuererklärung einzureichen. Steuerpflichtige, die kein Formular erhalten haben, müssen es bei der zuständigen Behörde verlangen.
 
-1 Abgeändert (Abs. 2) durch LdsgB vom 25. April 2004.
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
-59
-
-640.000
+b. Pflichten des
+Steuerpflichtigen
+ba. Steuererklärung
 
 2
 
@@ -3383,19 +3420,27 @@ Art. 135
 
 Der Steuerpflichtige muss alles tun, um eine vollständige und richtige Veranlagung
 zu ermöglichen.
-
-bc. Weitere Mitwirkungspflichten
-
 2
 
 Er muss auf Verlangen der Steuerbehörde insbesondere mündlich oder schriftlich
 Auskunft erteilen, Geschäftsbücher, Belege und weitere Bescheinigungen sowie
 Urkunden über den Geschäftsverkehr vorlegen.
+
+bc. Weitere Mitwirkungspflichten
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
+
+640.000
+
+60
+
 3
 
 Natürliche Personen mit Einkommen aus selbständiger Erwerbstätigkeit und juristische Personen müssen Urkunden und sonstige Belege, die mit ihrer Tätigkeit in
 Zusammenhang stehen, während zehn Jahren aufbewahren.
 Art. 136
+c. Bescheinigungspflicht Dritter
+
 1
 
 Gegenüber dem Steuerpflichtigen sind zur Ausstellung schriftlicher Bescheinigungen verpflichtet:
@@ -3404,24 +3449,10 @@ b) Gläubiger und Schuldner über Bestand, Höhe, Verzinsung und Sicherstellung
 von Forderungen;
 c) Versicherer über den Rückkaufswert von Versicherungen und über die aus
 dem Versicherungsverhältnis ausbezahlten oder geschuldeten Leistungen;
-
-c. Bescheinigungspflicht Dritter
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
-
-640.000
-
-d)
-
-e)
-
-60
-
-Treuhänder, Vermögensverwalter, Pfandgläubiger, Beauftragte und andere
+d) Treuhänder, Vermögensverwalter, Pfandgläubiger, Beauftragte und andere
 Personen, die Vermögen des Steuerpflichtigen in Besitz oder in Verwaltung haben oder hatten, über diese Vermögen und seine Erträgnisse;
-Personen, die mit dem Steuerpflichtigen Geschäfte tätigen oder getätigt haben,
+e) Personen, die mit dem Steuerpflichtigen Geschäfte tätigen oder getätigt haben,
 über die beiderseitigen Ansprüche und Leistungen.
-
 2
 
 Reicht der Steuerpflichtige trotz Mahnung die nötigen Bescheinigungen nicht ein,
@@ -3447,7 +3478,17 @@ b) Einrichtungen der beruflichen Vorsorge und der gebundenen Selbstvorsorge
 c) einfache Gesellschaften und Personengesellschaften über alle Verhältnisse,
 die für die Veranlagung der Teilhaber von Bedeutung sind, insbesondere über
 ihren Anteil an Einkommen und Vermögen der Gesellschaft.
-d) die Arbeitgeber über die geldwerten Vorteile aus echten Mitarbeiterbeteiligungen sowie über die Zuteilung und die Ausübung von Mitarbeiteroptionen.
+d) die Arbeitgeber, die ihren Arbeitnehmern Mitarbeiterbeteiligungen einräumen,
+über alle für deren Veranlagung notwendigen Angaben.
+1 Abgeändert (Abs. 3) durch LdsgB vom 25. April 2010 (Inkrafttreten: 1. Januar 2011). Abgeändert
+(Abs. 1 lit. d eingefügt) durch LdsgB vom 29. April 2012 (Inkrafttreten: 1. Januar 2013). Abgeändert
+(Abs. 1 lit. d) durch LdsgB vom 27. April 2014 (Inkrafttreten: 1. Januar 2015).
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
+61
+
+640.000
+
 2
 
 Dem Steuerpflichtigen ist ein Doppel der Bescheinigung zuzustellen.
@@ -3458,10 +3499,6 @@ Die kollektiven Kapitalanlagen mit direktem Grundbesitz müssen den Veranlagungs
 einreichen, die für die Besteuerung des direkten Grundbesitzes und dessen Erträge
 massgeblich sind.
 Art. 139
-2. Veranlagung
-a. Im Allgemeinen
-aa. Durchführung
-
 1
 
 Die Veranlagungsbehörde prüft die Steuererklärung und nimmt die erforderlichen
@@ -3469,15 +3506,11 @@ Untersuchungen vor.
 2
 
 Der Steuerpflichtige ist berechtigt, seine Steuererklärung vor der Veranlagungsbehörde mündlich zu vertreten.
-1 Abgeändert (Abs. 3) durch LdsgB vom 25. April 2010 (Inkrafttreten: 1. Januar 2011). Abgeändert
-(Abs. 1 lit. d eingefügt) durch LdsgB vom 29. April 2012 (Inkrafttreten: 1. Januar 2013).
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
-61
-
-640.000
-
 3
+
+2. Veranlagung
+a. Im Allgemeinen
+aa. Durchführung
 
 Hat der Steuerpflichtige trotz Mahnung seine Verfahrenspflichten nicht erfüllt oder
 können die Steuerfaktoren mangels zuverlässiger Unterlagen nicht einwandfrei ermittelt werden, so nimmt die Veranlagungsbehörde die Veranlagung nach pflichtgemässem Ermessen vor. Sie kann dabei Erfahrungszahlen, Vermögensentwicklung und Lebensaufwand des Steuerpflichtigen berücksichtigen.
@@ -3508,6 +3541,17 @@ Tod des Erblassers oder des Vorerben der Steuerbehörde einreichen. Die Frist
 kann auf begründetes Gesuch hin verlängert werden. Wird das Erbeninventar nicht
 von allen Erben oder nur von einem Vermächtnisnehmer, vom Willensvollstrecker,
 vom Erbschaftsverwalter oder vom Erbenvertreter unterzeichnet, wird die vertragliche Vertretung für die nicht unterzeichnenden Erben angenommen.
+
+1 Abgeändert (Abs. 1) durch LdsgB vom 25. April 2004.
+
+b. Erbschaftsund Schenkungssteuern
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
+
+640.000
+
+62
+
 2
 
 Willensvollstrecker und Erbschaftsverwalter gelten als Inhaber einer Vertretungsvollmacht des Steuerpflichtigen, für den sie handeln. Sind mehrere Erben am gleichen Nachlass beteiligt, haben sie einen gemeinsamen Vertreter zu bestimmen.
@@ -3522,30 +3566,19 @@ Die Empfänger von Zuwendungen unter Lebenden müssen der Steuerbehörde die
 Zuwendung innert 30 Tagen seit deren Empfang unter Angabe von Gegenstand,
 Wert und verwandtschaftlicher Beziehung zum Schenker anzeigen. Wohnt der
 Empfänger ausserhalb des Kantons, obliegt diese Pflicht dem Schenker.
-
-1 Abgeändert (Abs. 1) durch LdsgB vom 25. April 2004.
-
-b. Erbschaftsund Schenkungssteuern
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
-
-640.000
-
-62
-
 Art. 142
 c. Grundstückgewinnsteuer
 
 Die Grundbuchämter haben bei der Vorbereitung der Steuerveranlagung mitzuwirken und die notwendigen Meldungen zu erstatten. Der Steuerpflichtige hat innert 30
 Tagen seit der Veräusserung eine Steuererklärung und eine Aufstellung mit Belegen über die geltend gemachten Aufwendungen einzureichen. Diese Frist ist erstreckbar. Bei Veräusserungen ohne Grundbucheintrag hat der Steuerpflichtige die
 Steuererklärung unaufgefordert einzureichen.
+Art. 143
 
 3. Einsprache
 a. Voraussetzungen
 
 1
 
-Art. 143
 Gegen die Veranlagungsverfügung kann der Steuerpflichtige innert 30 Tagen nach
 Zustellung bei der Veranlagungsbehörde schriftlich Einsprache erheben.
 2
@@ -3571,12 +3604,19 @@ mündlich zu vertreten.
 3
 
 Einem Rückzug der Einsprache wird keine Folge gegeben, wenn nach den Umständen anzunehmen ist, dass die Veranlagung unrichtig war.
-Art. 1451
-c. Entscheid
 
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
+63
+
+640.000
+
+Art. 1451
 1
 
 Die Veranlagungsbehörde entscheidet gestützt auf die Untersuchung über die Einsprache. Sie kann alle Steuerfaktoren neu festsetzen und, nach Anhören des Steuerpflichtigen, die Veranlagung auch zu dessen Nachteil abändern.
+
+c. Entscheid
+
 2
 
 Der Entscheid wird begründet. Wird die Einsprache gutgeheissen oder stimmt der
@@ -3585,16 +3625,8 @@ Steuerpflichtige schriftlich zu, kann auf eine Begründung verzichtet werden.
 
 Das Einspracheverfahren ist kostenfrei. Art. 132 Abs. 2 dieses Gesetzes bleibt
 vorbehalten.
-
-1 Abgeändert (Abs. 3) durch LdsgB vom 25. April 2004.
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
-63
-
-640.000
-
 D. Verfahren bei der Erhebung der Quellensteuer
-Art. 1461
+Art. 1462
 1
 
 Der Schuldner der steuerbaren Leistung hat alle für die vollständige Steuererhebung notwendigen Massnahmen vorzukehren (Art. 92 dieses Gesetzes). Er hat der
@@ -3611,7 +3643,7 @@ massgebenden Verhältnisse mündlich oder schriftlich Auskunft erteilen. Die Art
 a. Des Schuldners der steuerbaren Leistung
 und des Steuerpflichtigen
 
-Art. 146bis2
+Art. 146bis3
 Bei Quellensteuern auf kleinen Arbeitsentgelten aus unselbständiger Erwerbstätigkeit hat die AHV-Ausgleichskasse
 a. dem Steuerpflichtigen eine Aufstellung oder Bestätigung über die Höhe des
 Steuerabzugs auszustellen;
@@ -3619,11 +3651,25 @@ b. die einkassierten Steuerzahlungen nach Abzug der ihr zustehenden Bezugsprovis
 
 b. Der AHV-Ausgleichskasse
 
-Art. 1473
+Art. 1474
 1
 
 Ist der Steuerpflichtige oder der Schuldner der steuerbaren Leistung mit dem
 Steuerabzug oder der Steuerberechnung nicht einverstanden, so kann er bis Ende
+1 Abgeändert (Abs. 3) durch LdsgB vom 25. April 2004.
+2 Abgeändert durch LdsgB vom 25. April 2004. Neue Fassung durch LdsgB vom 25. April 2010 (Inkrafttreten: 1. Januar 2011).
+3 Eingefügt durch LdsgB vom 25. April 2010 (Inkrafttreten: 1. Januar 2011).
+4 Abgeändert (Abs. 2) durch LdsgB vom 25. April 2004.
+
+2. Verfügung und
+Rechtsmittel
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
+
+640.000
+
+64
+
 März des auf die Fälligkeit der Leistung folgenden Kalenderjahres von der Veranlagungsbehörde eine Verfügung über Bestand und Umfang der Steuerpflicht verlangen.
 2
 
@@ -3634,20 +3680,6 @@ erheben.
 
 Der Schuldner der steuerbaren Leistung bleibt bis zum rechtskräftigen Entscheid
 zum Steuerabzug verpflichtet.
-
-1 Abgeändert durch LdsgB vom 25. April 2004. Neue Fassung durch LdsgB vom 25. April 2010 (Inkrafttreten: 1. Januar 2011).
-2 Eingefügt durch LdsgB vom 25. April 2010 (Inkrafttreten: 1. Januar 2011).
-3 Abgeändert (Abs. 2) durch LdsgB vom 25. April 2004.
-
-2. Verfügung und
-Rechtsmittel
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
-
-640.000
-
-64
-
 Art. 1481
 3. Nachforderung und Rückerstattung
 
@@ -3669,7 +3701,8 @@ Verwaltungsgerichtsbeschwerde
 
 1
 
-Gegen den Einspracheentscheid der Veranlagungsbehörde kann der Steuerpflichtige innert 30 Tagen nach Zustellung schriftlich Beschwerde beim Verwaltungsgericht erheben.
+Gegen den Einspracheentscheid der Veranlagungsbehörde kann der Steuerpflichtige innert 30 Tagen nach Zustellung schriftlich Beschwerde beim Verwaltungsgericht erheben. Das Verfahren richtet sich nach dem Verwaltungsgerichtsgesetz vom
+25. April 2010.
 2
 
 Im Verfahren bei Erhebung der Quellensteuer steht das Beschwerderecht auch
@@ -3679,11 +3712,22 @@ dem Schuldner der steuerbaren Leistung zu.
 Im Beschwerdeverfahren hat das Verwaltungsgericht die gleichen Befugnisse wie
 die Veranlagungsbehörde im Veranlagungsverfahren. Es ist nicht an die Begehren
 der Parteien gebunden.
-F. Änderung rechtskräftiger Verfügungen und Entscheide
-Art. 1503
-1. Revision
-a. Voraussetzungen
+4
 
+Die Gerichtsferien gelten nicht.
+
+1 Abgeändert (Abs. 3) durch LdsgB vom 25. April 2004.
+2 Abgeändert (Abs. 3) durch LdsgB vom 25. April 2004. Abgeändert (Marginalie und Abs. 3) durch
+LdsgB vom 30. April 2006 (Inkrafttreten: 1. Januar 2007). Abgeändert durch LdsgB vom 27. April
+2014 (Inkrafttreten: 1. Januar 2015).
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
+65
+
+640.000
+
+F. Änderung rechtskräftiger Verfügungen und Entscheide
+Art. 1501
 1
 
 Eine rechtskräftige Verfügung kann auf Antrag oder von Amtes wegen zugunsten
@@ -3693,24 +3737,14 @@ b) wenn die erkennende Behörde erhebliche Tatsachen oder entscheidende Beweismi
 c) wenn ein Verbrechen oder ein Vergehen die Verfügung beeinflusst hat;
 d) wenn bei interkantonalen oder internationalen Doppelbesteuerungskonflikten
 die erkennende Behörde zum Schluss kommt, dass nach den anwendbaren
-
-1 Abgeändert (Abs. 3) durch LdsgB vom 25. April 2004.
-2 Abgeändert (Abs. 3) durch LdsgB vom 25. April 2004. Abgeändert (Marginalie und Abs. 3) durch
-LdsgB vom 30. April 2006 (Inkrafttreten: 1. Januar 2007).
-3 Abgeändert (Abs. 1 lit. e und Abs. 2) durch LdsgB vom 25. April 2004.
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
-65
-
-e)
-
-640.000
-
 Regeln zur Vermeidung der Doppelbesteuerung der Kanton Appenzell I. Rh.
 sein Besteuerungsrecht einschränken müsste;
-wenn die Voraussetzungen für einen Aufschub der Grundstückgewinnsteuer
+e) wenn die Voraussetzungen für einen Aufschub der Grundstückgewinnsteuer
 gemäss Art. 104 lit. g - i dieses Gesetzes erst nach rechtskräftiger Veranlagung
 erfüllt werden.
+
+1. Revision
+a. Voraussetzungen
 
 2
 
@@ -3737,8 +3771,16 @@ Für die Behandlung des Revisionsbegehrens ist die Behörde zuständig, welche d
 frühere Verfügung erlassen hat. Erachtet die Behörde das Revisionsbegehren als
 begründet, hebt sie den früheren Entscheid auf und entscheidet von neuem.
 
+1 Abgeändert (Abs. 1 lit. e und Abs. 2) durch LdsgB vom 25. April 2004.
+
 b. Verfahren und
 Entscheid
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
+
+640.000
+
+66
 
 2
 
@@ -3748,6 +3790,10 @@ können die gleichen Rechtsmittel wie gegen die frühere Verfügung ergriffen we
 
 Im Übrigen sind die Vorschriften über das Verfahren anwendbar, in dem die frühere Verfügung ergangen ist.
 Art. 1521
+2. Berichtigung
+von Rechnungsfehlern und
+Schreibversehen
+
 1
 
 Rechnungsfehler und Schreibversehen in rechtskräftigen Verfügungen können
@@ -3756,20 +3802,8 @@ innert fünf Jahren nach Eröffnung auf Antrag oder von Amtes wegen von der Beh�
 
 Gegen die Berichtigung oder ihre Ablehnung können die gleichen Rechtsmittel wie
 gegen die frühere Verfügung erhoben werden.
-
-1 Abgeändert (Abs. 1) durch LdsgB vom 25. April 2004.
-
-2. Berichtigung
-von Rechnungsfehlern und
-Schreibversehen
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
-
-640.000
-
-66
-
 Art. 153
+
 3. Nachsteuer
 a. Voraussetzungen
 
@@ -3795,13 +3829,22 @@ rechtskräftige Veranlagung unvollständig ist.
 2
 
 Das Recht, die Nachsteuer festzusetzen, erlischt 15 Jahre nach Ablauf der Steuerperiode, auf die sie sich bezieht.
-Art. 1551
+Art. 1552
 c. Verfahren
 
 1
 
 Die Einleitung eines Nachsteuerverfahrens wird dem Steuerpflichtigen unter Angabe des Grundes schriftlich mitgeteilt. Dabei wird er auf die Möglichkeit der späteren
 Einleitung eines Strafverfahrens wegen Steuerhinterziehung aufmerksam gemacht,
+
+1 Abgeändert (Abs. 1) durch LdsgB vom 25. April 2004.
+2 Abgeändert (Abs. 1) durch LdsgB vom 25. April 2010 (Inkrafttreten: 1. Januar 2011).
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
+67
+
+640.000
+
 wenn ein solches bei der Einleitung des Nachsteuerverfahrens weder eingeleitet
 wird, noch hängig ist, noch von vornherein ausgeschlossen werden kann.
 2
@@ -3811,29 +3854,17 @@ noch nicht abgeschlossen ist, wird gegenüber den Erben eingeleitet oder fortges
 3
 
 Die Vorschriften über die Verfahrensgrundsätze, das Veranlagungs- und das Beschwerdeverfahren sind sinngemäss anzuwenden.
-Art. 155bis2
-c. Vereinfachte
-Nachbesteuerung von Erben
-
+Art. 155bis1
 1
 
 Die Erben haben unabhängig voneinander Anspruch auf eine vereinfachte Nachbesteuerung der vom Erblasser hinterzogenen Bestandteile von Vermögen und
 Einkommen, wenn:
 a) die Hinterziehung keiner Steuerbehörde bekannt ist,
+b) sie die zuständige Behörde bei der Feststellung der hinterzogenen Vermögensund Einkommenselemente vorbehaltlos unterstützen und
+c) sich ernstlich um die Bezahlung der geschuldeten Nachsteuer bemühen.
 
-1 Abgeändert (Abs. 1) durch LdsgB vom 25. April 2010 (Inkrafttreten: 1. Januar 2011).
-2 Eingefügt durch LdsgB vom 25. April 2010 (Inkrafttreten: 1. Januar 2011).
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
-67
-
-b)
-c)
-
-640.000
-
-sie die zuständige Behörde bei der Feststellung der hinterzogenen Vermögensund Einkommenselemente vorbehaltlos unterstützen und
-sich ernstlich um die Bezahlung der geschuldeten Nachsteuer bemühen.
+c. Vereinfachte
+Nachbesteuerung von Erben
 
 2
 
@@ -3866,7 +3897,15 @@ Art. 157
 
 Gesuche um Steuerbefreiungen sind bei der Veranlagungsbehörde einzureichen.
 
+1 Eingefügt durch LdsgB vom 25. April 2010 (Inkrafttreten: 1. Januar 2011).
+
 Verfahren
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
+
+640.000
+
+68
 
 2
 
@@ -3876,24 +3915,16 @@ gegeben sind. Die Bestimmungen über die Verfahrensgrundsätze, das Veranlagungs
 X. Steuerbezug
 
 Art. 1581
+Bezugsstellen
+
 1
 
 Die Steuern gemäss Art. 1 dieses Gesetzes werden mit Ausnahme der Handänderungssteuern von der kantonalen Steuerverwaltung bezogen.
 2
 
 Die Handänderungssteuern werden durch die Grundbuchämter bezogen.
+Art. 1592
 
-1 Abgeändert durch LdsgB vom 30. April 2006 (Inkrafttreten: 1. Januar 2007).
-
-Bezugsstellen
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
-
-640.000
-
-68
-
-Art. 1591
 Provisorische
 Rechnung und
 Schlussrechnung
@@ -3924,12 +3955,16 @@ eine neue Schlussrechnung.
 5
 
 Steuerrückerstattungen können mit provisorischen Rechnungen oder Schlussrechnungen verrechnet werden.
-Art. 160
-Ausgleichszinsen, Fälligkeit,
-Zahlungsfrist,
-Verzugs- und
-Vergütungszins
 
+1 Abgeändert durch LdsgB vom 30. April 2006 (Inkrafttreten: 1. Januar 2007).
+2 Abgeändert (Abs. 1) durch LdsgB vom 25. April 2004.
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
+69
+
+640.000
+
+Art. 160
 1
 
 In der Schlussrechnung oder mit separater Verfügung werden Ausgleichszinsen
@@ -3937,6 +3972,12 @@ berechnet:
 a) zugunsten des Steuerpflichtigen auf sämtliche Zahlungen, die er aufgrund einer
 provisorischen Rechnung bis zur Schlussrechnung geleistet hat;
 b) zulasten des Steuerpflichtigen auf dem veranlagten Steuerbetrag ab dem Verfalltag.
+
+Ausgleichszinsen, Fälligkeit,
+Zahlungsfrist,
+Verzugs- und
+Vergütungszins
+
 2
 
 Fälligkeit und Verfall werden durch die Verordnung bestimmt.
@@ -3951,14 +3992,6 @@ Die Grundstückgewinnsteuer wird mit der Veräusserung bzw. mit dem Eintrag der
 Handänderung im Grundbuch fällig. Der mutmassliche Steuerbetrag ist vor dem
 Eintrag zu hinterlegen. Die Steuer für eine rückgängiggemachte Veräusserung wird
 ohne Zins zurückerstattet.
-
-1 Abgeändert (Abs. 1) durch LdsgB vom 25. April 2004.
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
-69
-
-640.000
-
 5
 
 Soweit der Bezug der Einkommens- und Vermögenssteuern in Raten erfolgt, kann
@@ -3984,42 +4017,40 @@ Art. 1621
 Gegen die Schlussrechnung und die Verfügung von Ausgleichs- oder Verzugszinsen kann innert 30 Tagen nach Zustellung Einsprache bei der Bezugsstelle und
 gegen den Einspracheentscheid Beschwerde beim Verwaltungsgericht erhoben
 werden.
-
-Rechtsmittel
-
 2
 
 Die Bestimmungen über das Einsprache- und Beschwerdeverfahren bei Veranlagungen gelten sinngemäss.
+
+1 Abgeändert (Abs. 1) durch LdsgB vom 30. April 2006 (Inkrafttreten: 1. Januar 2007) und 29. April
+2012 (Inkrafttreten: 1. Januar 2013).
+
+Rechtsmittel
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
+
+640.000
+
+70
+
 Art. 163
+Betreibung
+
 1
 
 Die Betreibung wird eingeleitet, wenn rechtskräftig geschuldete Beträge trotz Mahnung nicht bezahlt werden.
-
-Betreibung
-
 2
 
 Die rechtskräftigen Verfügungen und Entscheide über Steuern, Bussen, Zinsen
 und Kosten sowie Verfügungen über provisorische Rechnungen sind gemäss Art.
 80 Abs. 2 SchKG vollstreckbaren gerichtlichen Urteilen gleichgestellt.
 Art. 164
+Sicherstellung
+
 1
 
 Hat der Steuerpflichtige keinen Wohnsitz in der Schweiz oder erscheint die Bezahlung der von ihm geschuldeten Steuer als gefährdet, kann die Bezugsstelle jederzeit, auch vor der rechtskräftigen Veranlagung, die Sicherstellung des mutmasslich
 geschuldeten Steuerbetrages verlangen. Die Sicherstellungsverfügung gibt den
 sicherzustellenden Betrag an und ist sofort vollstreckbar. Sie hat im Betreibungsverfahren die gleichen Wirkungen wie ein vollstreckbares Gerichtsurteil.
-
-1 Abgeändert (Abs. 1) durch LdsgB vom 30. April 2006 (Inkrafttreten: 1. Januar 2007) und 29. April
-2012 (Inkrafttreten: 1. Januar 2013).
-
-Sicherstellung
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
-
-640.000
-
-70
-
 2
 
 Die Sicherstellung muss in Geld, durch Hinterlegung sicherer, marktgängiger
@@ -4054,24 +4085,23 @@ Steuererlass
 
 Steuerpflichtigen, deren Leistungsfähigkeit durch besondere Verhältnisse, wie aussergewöhnliche Belastung durch den Unterhalt der Familie, andauernde Arbeitslosigkeit oder Krankheit, Unglücksfälle, Verarmung, Erwerbsunfähigkeit oder andere
 ausserordentliche Umstände beeinträchtigt ist und die deshalb in Not geraten sind,
+1 Abgeändert durch LdsgB vom 25. April 2004.
+2 Abgeändert (Abs. 2) durch LdsgB vom 30. April 2006 (Inkrafttreten: 1. Januar 2007). Abgeändert
+(Abs. 1) durch LdsgB vom 25. April 2010 (Inkrafttreten: 1. Januar 2011). Abgeändert (Abs. 2) durch
+LdsgB vom 27. April 2014 (Inkrafttreten: 1. Januar 2015).
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
+71
+
+640.000
+
 können geschuldete Steuern ganz oder teilweise erlassen werden. Erlassgesuche
 sind innert der Zahlungsfrist schriftlich begründet mit den nötigen Beweismitteln der
 Bezugsstelle einzureichen.
 2
 
 Über Gesuche um gänzlichen oder teilweisen Erlass der Steuern des Kantons, der
-Bezirke und Gemeinden im Gesamtbetrag bis zu Fr. 5'000 entscheidet die Veranlagungsbehörde, über solche von höheren Beträgen die Standeskommission. Diese
-Entscheide sind endgültig.
-
-1 Abgeändert durch LdsgB vom 25. April 2004.
-2 Abgeändert (Abs. 2) durch LdsgB vom 30. April 2006 (Inkrafttreten: 1. Januar 2007). Abgeändert
-(Abs. 1) durch LdsgB vom 25. April 2010 (Inkrafttreten: 1. Januar 2011).
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
-71
-
-640.000
-
+Bezirke und Gemeinden im Gesamtbetrag bis zu Fr. 5'000 entscheidet die Veranlagungsbehörde, über solche von höheren Beträgen die Standeskommission.
 XI. Steuerstrafrecht
 A. Verletzung von Verfahrenspflichten und Steuerhinterziehung
 Art. 168
@@ -4106,13 +4136,6 @@ Art. 169bis2
 Zeigt der Steuerpflichtige erstmals eine Steuerhinterziehung selbst an, wird von
 einer Strafverfolgung abgesehen, wenn:
 a) die Hinterziehung keiner Steuerbehörde bekannt ist,
-b) er die zuständige Behörde bei der Festsetzung der Nachsteuer vorbehaltlos
-unterstützt und
-c) sich ernstlich um die Bezahlung der geschuldeten Nachsteuer bemüht.
-2
-
-Bei jeder weiteren Selbstanzeige wird die Busse unter den Voraussetzungen nach
-Abs. 1 dieses Artikels auf einen Fünftel der hinterzogenen Steuer ermässigt.
 
 1 Abs. 3 aufgehoben und Marginalie geändert durch LdsgB vom 25. April 2010 (Inkrafttreten: 1. Januar 2011).
 2 Eingefügt durch LdsgB vom 25. April 2010 (Inkrafttreten: 1. Januar 2011).
@@ -4120,12 +4143,23 @@ Abs. 1 dieses Artikels auf einen Fünftel der hinterzogenen Steuer ermässigt.
 ab. Straflose
 Selbstanzeige
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
 
 640.000
 
+b)
+c)
+
 72
 
+er die zuständige Behörde bei der Festsetzung der Nachsteuer vorbehaltlos
+unterstützt und
+sich ernstlich um die Bezahlung der geschuldeten Nachsteuer bemüht.
+
+2
+
+Bei jeder weiteren Selbstanzeige wird die Busse unter den Voraussetzungen nach
+Abs. 1 dieses Artikels auf einen Fünftel der hinterzogenen Steuer ermässigt.
 Art. 170
 b. Versuchte
 Steuerhinterziehung
@@ -4178,18 +4212,21 @@ ebenfalls strafbar.
 Zeigt sich eine strafbare Person erstmals selbst an, wird von einer Strafverfolgung
 wegen Verheimlichung oder Beiseiteschaffung von Nachlasswerten im Inventarverfahren und wegen allfälliger anderer in diesem Zusammenhang begangener Straftaten abgesehen, wenn:
 a) die Widerhandlung keiner Steuerbehörde bekannt ist und
-b) die Person die zuständige Behörde bei der Berichtigung des Inventars vorbehaltlos unterstützt.
 
 1 Abs 3 angefügt durch LdsgB vom 25. April 2010 (Inkrafttreten: 1. Januar 2011).
 2 Neue Fassung durch LdsgB vom 25. April 2010 (Inkrafttreten: 1. Januar 2011).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
 73
+
+b)
 
 640.000
 
+die Person die zuständige Behörde bei der Berichtigung des Inventars vorbehaltlos unterstützt.
 Art. 1731
 Art. 1742
+
 Der in rechtlich und tatsächlich ungetrennter Ehe lebende Steuerpflichtige wird nur
 für die Hinterziehung seiner eigenen Steuerfaktoren gebüsst. Art. 171 dieses Gesetzes bleibt vorbehalten.
 
@@ -4228,9 +4265,6 @@ c. sich ernstlich um die Bezahlung der geschuldeten Nachsteuer bemüht.
 Die straflose Selbstanzeige kann auch eingereicht werden:
 1. nach einer Änderung der Firma oder einer Verlegung des Sitzes innerhalb der
 Schweiz;
-2. nach einer Umwandlung nach Art. 53 bis 68 des Fusionsgesetzes vom
-3. Oktober 2003 durch die neue juristische Person für die vor der Umwandlung
-begangenen Steuerhinterziehungen;
 
 1 Aufgehoben durch LdsgB vom 30. April 2006 (Inkrafttreten: 1. Januar 2007).
 2 Abgeändert durch LdsgB vom 25. April 2004.
@@ -4241,14 +4275,19 @@ durch LdsgB vom 25. April 2010 (Inkrafttreten: 1. Januar 2011).
 b. Straflose
 Selbstanzeige
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
 
 640.000
+
+2.
 
 3.
 
 74
 
+nach einer Umwandlung nach Art. 53 bis 68 des Fusionsgesetzes vom
+3. Oktober 2003 durch die neue juristische Person für die vor der Umwandlung
+begangenen Steuerhinterziehungen;
 nach einer Absorption nach Art. 3 Abs. 1 lit. a oder einer Abspaltung nach
 Art. 29 lit. b des Fusionsgesetzes vom 3. Oktober 2003 durch die weiterbestehende juristische Person für die vor der Absorption oder Abspaltung begangenen Steuerhinterziehungen.
 
@@ -4295,21 +4334,22 @@ werden keine Kosten berechnet.
 Die Bussenverfügung wird rechtskräftig, wenn der Fehlbare nicht innert 30 Tagen
 bei der verfügenden Behörde schriftlich Einsprache erhebt oder die Einsprache vor
 Erlass eines Strafbefehls zurückzieht.
-Art. 1782
-c. Untersuchung
-ca. Eröffnung
 
+1 Abgeändert (Abs. 3) durch LdsgB vom 29. April 2012 (Inkrafttreten: 1. Januar 2013).
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
+75
+
+640.000
+
+Art. 1781
 1
 
 Die Einleitung des Untersuchungsverfahrens wegen Steuerhinterziehung wird dem
 Angeschuldigten unter Angabe des Anfangsverdachts schriftlich eröffnet.
-1 Abgeändert (Abs. 3) durch LdsgB vom 29. April 2012 (Inkrafttreten: 1. Januar 2013).
-2 Neuer Abs. 2 eingefügt und bisheriger Abs. 2 wird Abs. 3 durch LdsgB vom 25. April 2010 (Inkrafttreten: 1. Januar 2011).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
-75
-
-640.000
+c. Untersuchung
+ca. Eröffnung
 
 2
 
@@ -4319,7 +4359,7 @@ seine Mitwirkung zu verweigern.
 3
 
 Das Untersuchungsverfahren wegen Verletzung von Verfahrenspflichten wird eröffnet, wenn der Angeschuldigte gegen die Bussenverfügung Einsprache erhebt.
-Art. 1791
+Art. 1792
 1
 
 Im Untersuchungsverfahren vor der Steuerbehörde sind die im Veranlagungsverfahren anwendbaren Bestimmungen über die Verfahrensrechte des Steuerpflichtigen und die Mitwirkungspflichten von Drittpersonen und Amtsstellen sinngemäss
@@ -4342,7 +4382,7 @@ und der Kostenverlegung, die Regelung gemäss Einführungsgesetz zur Schweizeris
 
 Nach Abschluss der Untersuchung trifft die Steuerbehörde eine Einstellungs- oder
 Strafverfügung, die sie dem Betroffenen schriftlich eröffnet.
-Art. 1802
+Art. 1803
 1
 
 Die Strafverfolgung verjährt:
@@ -4350,25 +4390,26 @@ a) bei Verletzung von Verfahrenspflichten zwei Jahre und bei versuchter Steuerhi
 in dem die Verfahrenspflichten verletzt oder die versuchte Steuerhinterziehung
 begangen wurden;
 b) bei vollendeter Steuerhinterziehung zehn Jahre nach dem Ablauf der Steuerperiode, für die der Steuerpflichtige nicht oder unvollständig veranlagt wurde oder
-der Steuerabzug an der Quelle nicht gesetzmässig erfolgte, oder zehn Jahre
-nach Ablauf des Kalenderjahres, in dem eine unrechtmässige Rückerstattung
-oder ein ungerechtfertigter Erlass erwirkt wurde oder Vermögenswerte im Inventarverfahren verheimlicht oder beiseitegeschafft wurden.
-2
-
-Die Verjährung wird durch jede Strafverfolgungshandlung gegenüber dem Steuerpflichtigen oder gegenüber einer der in Art. 171 dieses Gesetzes genannten Perso1 Abgeändert (Abs. 2) durch LdsgB vom 25. April 2004. Neuer Abs. 2 eingefügt und bisherige Abs. 2
+1 Neuer Abs. 2 eingefügt und bisheriger Abs. 2 wird Abs. 3 durch LdsgB vom 25. April 2010 (Inkrafttreten: 1. Januar 2011).
+2 Abgeändert (Abs. 2) durch LdsgB vom 25. April 2004. Neuer Abs. 2 eingefügt und bisherige Abs. 2
 und 3 werden Abs. 3 und 4 durch LdsgB vom 25. April 2010 (Inkrafttreten: 1. Januar 2011). Abgeändert (Abs. 3) durch LdsgB vom 29. April 2012 (Inkrafttreten: 1. Januar 2013).
-2 Abgeändert (Abs. 2) durch LdsgB vom 25. April 2004.
+3 Abgeändert (Abs. 2) durch LdsgB vom 25. April 2004.
 
 5. Verjährung
 der Strafverfolgung
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
 
 640.000
 
 76
 
-nen unterbrochen. Die Unterbrechung wirkt sowohl gegenüber dem Steuerpflichtigen wie gegenüber diesen anderen Personen. Mit jeder Unterbrechnung beginnt
+der Steuerabzug an der Quelle nicht gesetzmässig erfolgte, oder zehn Jahre
+nach Ablauf des Kalenderjahres, in dem eine unrechtmässige Rückerstattung
+oder ein ungerechtfertigter Erlass erwirkt wurde oder Vermögenswerte im Inventarverfahren verheimlicht oder beiseitegeschafft wurden.
+2
+
+Die Verjährung wird durch jede Strafverfolgungshandlung gegenüber dem Steuerpflichtigen oder gegenüber einer der in Art. 171 dieses Gesetzes genannten Personen unterbrochen. Die Unterbrechung wirkt sowohl gegenüber dem Steuerpflichtigen wie gegenüber diesen anderen Personen. Mit jeder Unterbrechnung beginnt
 die Verjährungsfrist neu zu laufen; sie kann aber insgesamt nicht um mehr als die
 Hälfte ihrer ursprünglichen Dauer verlängert werden.
 Art. 180bis1
@@ -4406,35 +4447,35 @@ Die Bestrafung wegen Steuerhinterziehung bleibt vorbehalten.
 Liegt eine Selbstanzeige nach Art. 169bis Abs. 1 oder Art. 175bis Abs. 1 dieses
 Gesetzes vor, wird von einer Strafverfolgung wegen allen anderen Straftaten abgesehen, die zum Zweck dieser Steuerhinterziehung begangen wurden. Diese Bestimmung wird auch in den Fällen nach Art. 171 Abs. 3 und Art. 175bis Abs. 3 und 4
 dieses Gesetzes angewendet.
-Art. 1823
-Veruntreuung
-von Quellensteuern
 
-1
-
-Wer zum Steuerabzug an der Quelle verpflichtet ist und abgezogene Steuern zu
-seinem oder eines andern Nutzen verwendet, wird mit Freiheitsstrafe bis drei Jahren oder Geldstrafe bestraft.
-2
-
-Werden Quellensteuern im Geschäftsbereich einer juristischen Person, eines Personenunternehmens, einer Körperschaft oder Anstalt des öffentlichen Rechts ver1 Eingefügt durch LdsgB vom 29. April 2012 (Inkrafttreten: 1. Januar 2013).
+1 Eingefügt durch LdsgB vom 29. April 2012 (Inkrafttreten: 1. Januar 2013).
 2 Abgeändert (Abs. 1) durch LdsgB vom 25. April 2004. Abgeändert (Abs. 1) durch LdsgB vom
 24. April 2005 (Inkrafttreten: 1. Januar 2007). Abs. 3 angefügt durch LdsgB vom 25. April 2010 (Inkrafttreten: 1. Januar 2011).
-3 Abgeändert (Abs. 2) durch LdsgB vom 25. April 2004. Abgeändert (Abs. 1) durch LdsgB vom
-24. April 2005 (Inkrafttreten: 1. Januar 2007). Abs. 3 angefügt durch LdsgB vom 25. April 2010 (Inkrafttreten: 1. Januar 2011).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
 77
 
 640.000
 
-untreut, ist Abs. 1 dieses Artikels auf die Personen anwendbar, die für sie gehandelt
+Art. 1821
+1
+
+Wer zum Steuerabzug an der Quelle verpflichtet ist und abgezogene Steuern zu
+seinem oder eines andern Nutzen verwendet, wird mit Freiheitsstrafe bis drei Jahren oder Geldstrafe bestraft.
+
+Veruntreuung
+von Quellensteuern
+
+2
+
+Werden Quellensteuern im Geschäftsbereich einer juristischen Person, eines Personenunternehmens, einer Körperschaft oder Anstalt des öffentlichen Rechts veruntreut, ist Abs. 1 dieses Artikels auf die Personen anwendbar, die für sie gehandelt
 haben oder hätten handeln sollen.
 3
 
 Liegt eine Selbstanzeige nach Art. 169bis Abs. 1 oder Art. 175bis Abs. 1 dieses
 Gesetzes vor, wird von einer Strafverfolgung wegen Veruntreuung von Quellensteuern und anderen Straftaten, die zum Zweck der Veruntreuung von Quellensteuern begangen wurden, abgesehen. Diese Bestimmung wird auch in den Fällen nach
 Art. 171 Abs. 3 und Art. 175bis Abs. 3 und 4 dieses Gesetzes angewendet.
-Art. 1831
+Art. 1832
 1
 
 Vermutet die Steuerbehörde, es sei ein Vergehen nach den Art. 181 - 182 dieses
@@ -4446,16 +4487,12 @@ Verfahren
 2
 
 Das Verfahren richtet sich nach den Regeln des EG StPO.
-Art. 1842
+Art. 1843
 
 1
 
 Die Strafverfolgung der Steuervergehen verjährt nach Ablauf von sieben Jahren,
 seitdem der Täter die letzte strafbare Tätigkeit ausgeführt hat.
-
-Verjährung der
-Strafverfolgung
-
 2
 
 Die Verjährung wird durch jede Strafverfolgungshandlung gegenüber dem Täter,
@@ -4463,25 +4500,31 @@ dem Anstifter oder den Gehilfen unterbrochen. Die Unterbrechung wirkt gegenüber
 jeder dieser Personen. Mit jeder Unterbrechung beginnt die Verjährungsfrist neu zu
 laufen; sie kann aber insgesamt nicht um mehr als fünf Jahre hinausgeschoben
 werden.
-XII. Schlussbestimmungen
-A. Ausführungsbestimmungen
-Art. 185
-Der Grosse Rat erlässt die zu diesem Gesetz erforderlichen Ausführungsbestimmungen.
 
-1 Abgeändert durch LdsgB vom 25. April 2004 und 30. April 2006 (Abs. 1). Abgeändert (Abs. 2) durch
+1 Abgeändert (Abs. 2) durch LdsgB vom 25. April 2004. Abgeändert (Abs. 1) durch LdsgB vom
+24. April 2005 (Inkrafttreten: 1. Januar 2007). Abs. 3 angefügt durch LdsgB vom 25. April 2010 (Inkrafttreten: 1. Januar 2011).
+2 Abgeändert durch LdsgB vom 25. April 2004 und 30. April 2006 (Abs. 1). Abgeändert (Abs. 2) durch
 LdsgB vom 29. April 2012 (Inkrafttreten: 1. Januar 2013).
-2 Abgeändert (Abs. 1) durch LdsgB vom 24. April 2005 (Inkrafttreten: 1. Januar 2007).
+3 Abgeändert (Abs. 1) durch LdsgB vom 24. April 2005 (Inkrafttreten: 1. Januar 2007).
 
-Ausführungsbestimmungen
+Verjährung der
+Strafverfolgung
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
 
 640.000
 
 78
 
+XII. Schlussbestimmungen
+A. Ausführungsbestimmungen
+Art. 185
+Ausführungsbestimmungen
+
+Der Grosse Rat erlässt die zu diesem Gesetz erforderlichen Ausführungsbestimmungen.
 B. Übergangsbestimmungen
 Art. 1861
+
 1. Aufhebung
 bisherigen
 Rechts
@@ -4517,32 +4560,33 @@ a) zu 60 Prozent, wenn der Anspruch ausschliesslich aus eigenen Mitteln erworben
 b) zu 80 Prozent, wenn der Anspruch teilweise, mindestens aber zu einem Fünftel
 aus eigenen Mitteln erworben wurde;
 c) zum vollen Betrag in allen übrigen Fällen.
+
+1 Abgeändert durch LdsgB vom 25. April 2004.
+2 Abgeändert (Abs. 1) durch LdsgB vom 25. April 2004.
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
+79
+
+640.000
+
 Art. 189
+Erträge aus rückkaufsfähigen Kapitalversicherungen mit Einmalprämie, die bis Ende 1993 abgeschlossen worden sind, bleiben steuerfrei, wenn bei Auszahlung das
+Vertragsverhältnis wenigstens zehn Jahre gedauert oder der Versicherte das 60.
+Altersjahr vollendet hat.
 
 4. Kapitalversicherungen
 mit Einmalprämie
 
-Erträge aus rückkaufsfähigen Kapitalversicherungen mit Einmalprämie, die bis Ende 1993 abgeschlossen worden sind, bleiben steuerfrei, wenn bei Auszahlung das
-Vertragsverhältnis wenigstens zehn Jahre gedauert oder der Versicherte das 60.
-Altersjahr vollendet hat.
 Art. 190
-
-5. Beiträge für
-den Einkauf von
-Beitragsjahren
-
 Beiträge des Vorsorgenehmers an Einrichtungen der beruflichen Vorsorge für den
 Einkauf von Beitragsjahren sind nicht von den steuerbaren Einkünften abziehbar,
 wenn das Vorsorgeverhältnis am 31. Dezember 1984 bereits bestanden hat und
 nach Gesetz, Statuten oder Reglement der Vorsorgeeinrichtung Altersleistungen
 vor dem 1. Januar 2002 ausgerichtet werden können.
-1 Abgeändert durch LdsgB vom 25. April 2004.
-2 Abgeändert (Abs. 1) durch LdsgB vom 25. April 2004.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
-79
-
-640.000
+5. Beiträge für
+den Einkauf von
+Beitragsjahren
 
 Art. 1911
 Für die Berechnung der ergänzenden Vermögenssteuer gemäss Art. 43 dieses Gesetzes gilt als frühester Zeitpunkt der 1. Januar 2001.
@@ -4557,9 +4601,6 @@ Kapitalgewinne auf Beteiligungen sowie der Erlös aus dem Verkauf von zugehörig
 dieses Gesetzes nicht berücksichtigt, wenn die betreffenden Beteiligungen schon
 vor dem 1. Januar 1997 im Besitze der Kapitalgesellschaft oder Genossenschaft
 waren und die erwähnten Gewinne vor dem 1. Januar 2007 erzielt werden.
-
-7. Kapitalgewinne bei gemischten Beteiligungsgesellschaften
-
 2
 
 Für Beteiligungen, die vor dem 1. Januar 1997 im Besitz der Kapitalgesellschaft
@@ -4571,9 +4612,25 @@ dem 1. Januar 1997 in ihrem Besitz war, auf eine ausländische Konzerngesellscha
 1997 gehaltenen Beteiligungen. Gleichzeitig ist die Kapitalgesellschaft oder Genossenschaft berechtigt, in der Höhe dieser Differenz eine unbesteuerte Reserve zu
 bilden. Diese Reserve ist steuerlich wirksam aufzulösen, wenn die übertragene Beteiligung an einen konzernfremden Dritten veräussert wird, wenn die Gesellschaft,
 deren Beteiligungsrechte übertragen wurden, ihre Aktiven und Passiven in wesentlichem Umfang veräussert oder wenn sie liquidiert wird. Die Kapitalgesellschaft oder
-Genossenschaft hat jeder Steuererklärung ein Verzeichnis der Beteiligungen beizulegen, für die eine unbesteuerte Reserve im Sinne dieses Artikels besteht. Am 31.
+Genossenschaft hat jeder Steuererklärung ein Verzeichnis der Beteiligungen beizu1 Abgeändert durch LdsgB vom 25. April 2004.
+2 Abgeändert (Abs. 1) durch LdsgB vom 25. April 2004.
+
+7. Kapitalgewinne bei gemischten Beteiligungsgesellschaften
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
+
+640.000
+
+80
+
+legen, für die eine unbesteuerte Reserve im Sinne dieses Artikels besteht. Am 31.
 Dezember 2006 wird die unbesteuerte Reserve steuerneutral aufgelöst.
 Art. 193
+8. Wechsel der
+zeitlichen Bemessung für
+natürliche Personen
+a. Allgemeines
+
 1
 
 Die Einkommens- und Vermögenssteuer für die Steuerperiode 2001 wird nach
@@ -4582,22 +4639,8 @@ neuem Recht veranlagt.
 
 Im Jahr 2001 muss eine nach altem Recht ausgefüllte Steuererklärung eingereicht
 werden. Sie kann bei der Festlegung des Steuerbetrages der provisorischen Steuerrechnung berücksichtigt werden.
-
-1 Abgeändert durch LdsgB vom 25. April 2004.
-2 Abgeändert (Abs. 1) durch LdsgB vom 25. April 2004.
-
-8. Wechsel der
-zeitlichen Bemessung für
-natürliche Personen
-a. Allgemeines
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
-
-640.000
-
-80
-
 Art. 194
+
 b. Ausserordentliche Einkünfte
 und Aufwendungen
 
@@ -4631,19 +4674,20 @@ c) Krankheits-, Unfall-, Invaliditäts- und Weiterbildungskosten, soweit diese d
 bereits berücksichtigten Aufwendungen übersteigen.
 Bereits rechtskräftige Veranlagungen werden auf Antrag revidiert. Der entsprechende Antrag ist bis spätestens 31. Dezember 2001 einzureichen. Zuviel bezahlte
 Steuerbeträge werden ohne Zins zurückerstattet oder mit laufenden Steuern verrechnet.
-Art. 195
-9. Steuerbezug
 
-Das Verfahren und die Zuständigkeiten für den Steuerbezug der Steuerjahre bis
-und mit 2000 richten sich vollumfänglich nach bisherigem Recht.
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2013
+Gesetzessammlung Appenzell I. Rh. – Januar 2015
 81
 
 640.000
 
+Art. 195
+Das Verfahren und die Zuständigkeiten für den Steuerbezug der Steuerjahre bis
+und mit 2000 richten sich vollumfänglich nach bisherigem Recht.
+
+9. Steuerbezug
+
 C. Übergangsbestimmung der Revision vom 30. April 2006
-195bis1
+Art. 195bis1
 Vom Reineinkommen werden für die Steuerberechnung in den Steuerperioden
 2007 und 2008 Fr. 5'000 für das erste und zweite und Fr. 6'000 für jedes weitere
 unter der elterlichen Sorge oder Obhut stehende Kind sowie für jedes volljährige, in
@@ -4659,10 +4703,18 @@ den Steuerperioden 2007 und
 Abs. 1 lit. a StG)
 
 Cbis. Übergangsbestimmung der Revision vom 25. April 20102
-195ter3
+Art. 195ter3
 Auf Erbgänge, die vor dem 1. Januar 2010 eröffnet wurden, wird Art. 155bis dieses
 Gesetzes nicht angewendet.
 
+Vereinfachte
+Nachbesteuerung von Erben
+ab 2010
+Art. 155bis StG)
+
+Art. 195quater4
+Für Personen, die am 1. Januar 2015 nach dem Aufwand besteuert werden, gilt
+während fünf Jahren weiterhin Art. 17 dieses Gesetzes in der bisherigen Fassung.
 D. Inkrafttreten
 Art. 196
 Dieses Gesetz tritt nach Annahme durch die Landsgemeinde am 1. Januar 2001 in
@@ -4671,8 +4723,7 @@ Kraft.
 1 Eingefügt durch LdsgB vom 30. April 2006 (Inkrafttreten: 1. Januar 2007).
 2 Titel eingefügt durch LdsgB vom 25. April 2010 (Inkrafttreten: 1. Januar 2011).
 3 Eingefügt durch LdsgB vom 25. April 2010 (Inkrafttreten: 1. Januar 2011).
+4 Eingefügt durch LdsgB vom 27. April 2014 (Inkrafttreten: 1. Januar 2015).
 
-Vereinfachte
-Nachbesteuerung von Erben
-ab 2010
-Art. 155bis StG)
+Besteuerung
+nach dem Aufwand
