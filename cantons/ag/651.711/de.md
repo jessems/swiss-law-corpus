@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "651.711"
 title: "Verordnung über die Quellensteuer"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/180575/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/180577/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32076"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über die Quellensteuer (QStV-AG)
-Vom 22. November 2000 (Stand 1. Januar 2014)
+Vom 22. November 2000 (Stand 1. Januar 2015)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 114 Abs. 1, 119 Abs. 2, 122 Abs. 4, 125 Abs. 3, 136 Abs. 1, 137
@@ -31,7 +31,7 @@ b) * Tarifcode B: in rechtlich und tatsächlich ungetrennter Ehe lebenden Ehegat
 c) * Tarifcode C: in rechtlich und tatsächlich ungetrennter Ehe lebenden Ehegatten, bei denen beide Ehegatten erwerbstätig sind;
 d) * Tarifcode D:
 1.
-Personen, die eine Nebenerwerbstätigkeit ausüben, für die Ne-benerwerbseinkünfte,
+Personen, die eine Nebenerwerbstätigkeit ausüben, für die Nebenerwerbseinkünfte,
 2.
 Personen, die vom Versicherer Ersatzeinkünfte gemäss § 113 Abs. 2
 lit. b des Gesetzes beziehen, für diese Einkünfte;
@@ -393,7 +393,13 @@ Beschluss
 04.07.2007
 24.10.2007
 24.10.2007
+10.11.2010
+10.11.2010
 11.05.2011
+09.11.2011
+09.11.2011
+07.11.2012
+07.11.2012
 18.12.2013
 18.12.2013
 18.12.2013
@@ -429,6 +435,8 @@ Beschluss
 18.12.2013
 18.12.2013
 18.12.2013
+19.11.2014
+19.11.2014
 
 Inkrafttreten
 01.01.2003
@@ -446,7 +454,13 @@ Inkrafttreten
 01.01.2008
 01.01.2008
 01.01.2008
+01.01.2011
+01.01.2011
 01.08.2011
+01.01.2012
+01.01.2012
+01.01.2013
+01.01.2013
 01.01.2014
 01.01.2014
 01.01.2014
@@ -482,6 +496,8 @@ Inkrafttreten
 01.01.2014
 01.01.2014
 01.01.2014
+01.01.2015
+01.01.2015
 
 Element
 §4
@@ -499,7 +515,13 @@ Titel 3bis.
 § 20f
 § 2 Abs. 4
 § 17 Abs. 1, lit. b)
+Anhang 2
+Anhang 3
 § 15 Abs. 2
+Anhang 2
+Anhang 3
+Anhang 2
+Anhang 3
 Titel 1.
 §1
 § 1 Abs. 1
@@ -535,6 +557,8 @@ Titel 1bis.
 § 20c
 Anhang 2
 Anhang 3
+Anhang 2
+Anhang 3
 
 Änderung
 totalrevidiert
@@ -552,7 +576,13 @@ eingefügt
 eingefügt
 geändert
 aufgehoben
+Inhalt geändert
+Inhalt geändert
 geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 geändert
 Titel geändert
 geändert
@@ -586,6 +616,8 @@ geändert
 geändert
 eingefügt
 Titel geändert
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 
@@ -605,7 +637,13 @@ AGS2007 S.364
 AGS 2007 S. 364
 AGS2007 S.383
 AGS2007 S.383
+AGS 2010/5-27
+AGS 2010/5-27
 AGS 2011/3-28
+AGS 2011/6-23
+AGS 2011/6-23
+AGS 2012/7-32
+AGS 2012/7-32
 AGS 2013/7-35
 AGS 2013/7-35
 AGS 2013/7-35
@@ -641,6 +679,8 @@ AGS 2013/7-35
 AGS 2013/7-35
 AGS 2013/7-35
 AGS 2013/7-35
+AGS 2014/6-19
+AGS 2014/6-19
 
 9
 
@@ -698,6 +738,14 @@ Titel 3bis.
 § 20e
 § 20f
 Anhang 2
+Anhang 2
+Anhang 2
+Anhang 2
+Anhang 2
+Anhang 3
+Anhang 3
+Anhang 3
+Anhang 3
 Anhang 3
 
 10
@@ -752,8 +800,16 @@ Beschluss
 04.07.2007
 04.07.2007
 04.07.2007
+10.11.2010
+09.11.2011
+07.11.2012
 18.12.2013
+19.11.2014
+10.11.2010
+09.11.2011
+07.11.2012
 18.12.2013
+19.11.2014
 
 Inkrafttreten
 01.01.2014
@@ -805,8 +861,16 @@ Inkrafttreten
 01.01.2008
 01.01.2008
 01.01.2008
+01.01.2011
+01.01.2012
+01.01.2013
 01.01.2014
+01.01.2015
+01.01.2011
+01.01.2012
+01.01.2013
 01.01.2014
+01.01.2015
 
 Änderung
 geändert
@@ -860,6 +924,14 @@ eingefügt
 eingefügt
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 
 AGS Fundstelle
 AGS 2013/7-35
@@ -911,8 +983,16 @@ AGS 2013/7-35
 AGS2007 S.364
 AGS2007 S.364
 AGS 2007 S. 364
+AGS 2010/5-27
+AGS 2011/6-23
+AGS 2012/7-32
 AGS 2013/7-35
+AGS 2014/6-19
+AGS 2010/5-27
+AGS 2011/6-23
+AGS 2012/7-32
 AGS 2013/7-35
+AGS 2014/6-19
 
 651.711
 
@@ -951,15 +1031,16910 @@ Fr. 1'000.– im Kalenderjahr
 
 Anhang 1
 
+651.711
+
 Quellensteuer
-2014
+2015
+Monatstarif ohne Kirchensteuer (N)
+
+Anhang 2 zur Verordnung über die
+Quellensteuer vom 22. November 2000 (SAR 651.711)
+Gültig ab 1. Januar 2015
+52524
+
+INHALTSVERZEICHNIS
+Seite
+Erläuterungen
+
+4–5
+
+Tarif für Alleinstehende AN
+
+6 – 23
+
+Tarif für Verheiratete (Alleinverdiener) BN
+
+24 – 41
+
+Tarif für Verheiratete (Doppelverdiener) CN
+
+42 – 59
+
+Tarif für Halbfamilien (Alleinerziehende) HN
+
+60 – 77
+
+Tarif für Nebenerwerb D
+
+76 – 77
+
+Tarif für Grenzgänger Deutschland L – P
+
+76 – 77
+
+Tarifeinstufungen
+
+78 – 79
+
+In diesen Tarifen sind folgende Steuern enthalten:
+Kantons- und Gemeindesteuern
+Direkte Bundessteuer
+Feuerwehrsteuer
+
+2
+
+3
+
+ERLÄUTERUNGEN
+1.
+
+3.
+
+Beginn Steuerpflicht
+Die Steuerpflicht für quellensteuerpflichtige Personen (auch minderjährige
+Kinder) beginnt in demjenigen Monat, in welchem Einkünfte erstmals von einer Leistungsschuldnerin oder einem Leistungsschuldner ausgerichtet werden.
+
+4.
+
+Bewertung der Naturalleistungen
+Es sind grundsätzlich die jeweiligen Ansätze der Eidgenössischen Alters- und
+Hinterlassenenversicherung massgebend. Sie betragen gegenwärtig:
+
+Berechnungsbeispiele
+Gratifikationen, 13. Monatslohn, Treueprämien, Nachzahlungen von Teuerungszulagen, Provisionen und ähnliche Leistungen
+Massgebend für die Besteuerung der Einmalzahlungen ist der im Tarif abgelesene Betrag bzw. Steuersatz, der sich aus der Summe von Monatslohn
+und Einmalzahlung ergibt. Der so ermittelte Steuersatz ist auf die effektive
+Gesamtauszahlung in der entsprechenden Zahltagsperiode anzuwenden.
+
+Volle freie Station
+BEISPIEL:
+
+Lediger (Tarif A0N)
+Monatslohn
+Gratifikation
+
+CHF 6125.–
+CHF 3000.–
+
+Gesamtzahlung
+
+CHF 9125.–
+
+im Tag
+im Monat
+im Jahr
+
+CHF
+CHF
+CHF
+
+33.00
+990.00
+11880.00
+
+Falls nicht die volle freie Station gewährt wird, gelten folgende Ansätze:
+Für den Quellensteuerabzug ist der im Schnittpunkt der Einkommensstufe
+CHF 9101.– bis 9150.– und der Kolonne Alleinstehende (A0N) aufgeführte
+Steuersatz von 13,0 % anzuwenden. Die Steuer beträgt CHF 1186.25.
+Teilsteuer-Berechnung (angebrochene Zahltagsperiode)
+Bei Ein- und Austritten während der Zahltagsperiode ist eine Teilsteuer-­
+Berechnung vorzunehmen. Mit Hilfe des Prozentsatzes im Tarif lässt sich die
+Teilsteuer genau ermitteln.
+BEISPIEL:
+
+Verheirateter (Ehefrau nicht erwerbstätig)
+2 Kinder (Tarif B2N)
+Monatslohn
+Teileinkommen in 10 Tagen
+
+4
+
+Kinderabzug
+Der Kinderabzug kann gewährt werden für Kinder, die unter elterlicher Sorge
+stehen (minderjährige Kinder) sowie für volljährige Kinder, die in Ausbildung
+stehen und die steuerpflichtige Person zur Hauptsache für deren Unterhalt
+aufkommt.
+
+CHF
+CHF
+CHF
+CHF
+
+3.50
+10.00
+8.00
+11.50
+
+5.
+
+Nebenerwerb (Tarif D)
+Der Tarif D (Pauschalsatz von 10 %) ist anzuwenden auf dem Nebenerwerbseinkommen einer quellensteuerpflichtigen Person, sofern diese eine Haupterwerbstätigkeit ausübt. Als Haupterwerb gilt das höchste Erwerbseinkommen. Alle anderen Tätigkeiten stellen in der Folge Nebenerwerbstätigkeiten
+dar und sind somit mit dem Tarif D zu besteuern.
+
+6.
+
+Besteuerung von echten Grenzgängern aus Deutschland
+(Tarif L, M, N, O, P)
+Auf den an echte Grenzgänger aus Deutschland bezahlten Bruttolöhnen
+(ohne Spesenanteile) ist eine Quellensteuer zum Einheitssatz von 4,5 % in
+Abzug zu bringen. Echte Grenzgänger sind Personen, die grundsätzlich jeden Tag an ihren deutschen Wohnsitz zurückkehren können.
+
+CHF 6000.–
+CHF 2000.–
+
+Bei der Einkommensstufe CHF 6000.– und der Kolonne «2 Kinder» ergibt sich
+ein Steuersatz von 2,0 %. Auf das Teileinkommen von CHF 2000.– ergibt sich
+eine Steuer von CHF 40.–.
+2.
+
+für Morgenessen
+für Mittagessen
+für Nachtessen
+für Unterkunft
+
+Die echte Grenzgängereigenschaft geht verloren, wenn pro Jahr mehr als
+60 beruflich bedingte Nichtrückkehrtage vorliegen. In diesen Fällen erfolgt
+die Besteuerung nach den ordentlichen Quellensteuertarifen (siehe spezielles
+Merkblatt für Grenzgänger aus Deutschland).
+
+5
+
+AN
+ALLEINSTEHENDE
+
+BruttoMonatseinkommen
+(Bar- und Naturallohn einschliesslich
+sämtliche Zulagen wie Kinderzulagen
+und Nebenleistungen)
+
+Ledige, Getrennte,
+Geschiedene, Verwitwete
+
+Der Tarif A gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt lebende
+und verwitwete steuerpflichtige Personen, die nicht mit Kindern im gleichen Haushalt
+zusammen leben. Anwendung Tarife A1–A6 siehe Tarifeinstufungen Seite 78.
+
+0 Kinder
+
+1 Kind
+
+2 Kinder
+
+3 Kinder
+
+4 Kinder
+
+5 Kinder
+
+6 Kinder
+
+A0N
+
+A1N
+
+A2N
+
+A3N
+
+A4N
+
+A5N
+
+A6N
+
+CHF
+
+6
+
+Ausgabe 2015
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+0 – 250
+251 – 300
+301 – 350
+351 – 400
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+401 – 450
+451 – 500
+501 – 550
+551 – 600
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+601 – 650
+651 – 700
+701 – 750
+751 – 800
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+801 – 850
+851 – 900
+901 – 950
+951 – 1000
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+1001 – 1050
+1051 – 1100
+1101 – 1150
+1151 – 1200
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+1201 – 1250
+1251 – 1300
+1301 – 1350
+1351 – 1400
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+1401 – 1450
+1451 – 1500
+1501 – 1550
+1551 – 1600
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+%
+
+7
+
+AN
+ALLEINSTEHENDE
+
+BruttoMonatseinkommen
+(Bar- und Naturallohn einschliesslich
+sämtliche Zulagen wie Kinderzulagen
+und Nebenleistungen)
+
+Ledige, Getrennte,
+Geschiedene, Verwitwete
+
+Der Tarif A gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt lebende
+und verwitwete steuerpflichtige Personen, die nicht mit Kindern im gleichen Haushalt
+zusammen leben. Anwendung Tarife A1–A6 siehe Tarifeinstufungen Seite 78.
+
+0 Kinder
+
+1 Kind
+
+2 Kinder
+
+3 Kinder
+
+4 Kinder
+
+5 Kinder
+
+6 Kinder
+
+A0N
+
+A1N
+
+A2N
+
+A3N
+
+A4N
+
+A5N
+
+A6N
+
+CHF
+
+8
+
+Ausgabe 2015
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+1601 – 1650
+1651 – 1700
+1701 – 1750
+1751 – 1800
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+1801 – 1850
+1851 – 1900
+1901 – 1950
+1951 – 2000
+
+2
+2
+9
+9
+
+0.5
+0.5
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2001 – 2050
+2051 – 2100
+2101 – 2150
+2151 – 2200
+
+12
+14
+14
+17
+
+0.6
+0.7
+0.7
+0.8
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2201 – 2250
+2251 – 2300
+2301 – 2350
+2351 – 2400
+
+17
+20
+23
+26
+
+0.8
+0.9
+1.0
+1.1
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2401 – 2450
+2451 – 2500
+2501 – 2550
+2551 – 2600
+
+29
+59
+63
+66
+
+1.2
+2.4
+2.5
+2.6
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2601 – 2650
+2651 – 2700
+2701 – 2750
+2751 – 2800
+
+70
+74
+79
+83
+
+2.7
+2.8
+2.9
+3.0
+
+2
+2
+2
+8
+
+0.3
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2801 – 2850
+2851 – 2900
+2901 – 2950
+2951 – 3000
+
+87
+92
+96
+101
+
+3.1
+3.2
+3.3
+3.4
+
+11
+11
+14
+14
+
+0.4
+0.4
+0.5
+0.5
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+%
+
+9
+
+AN
+ALLEINSTEHENDE
+
+BruttoMonatseinkommen
+(Bar- und Naturallohn einschliesslich
+sämtliche Zulagen wie Kinderzulagen
+und Nebenleistungen)
+
+10
+
+Ausgabe 2015
+
+Ledige, Getrennte,
+Geschiedene, Verwitwete
+
+Der Tarif A gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt lebende
+und verwitwete steuerpflichtige Personen, die nicht mit Kindern im gleichen Haushalt
+zusammen leben. Anwendung Tarife A1–A6 siehe Tarifeinstufungen Seite 78.
+
+0 Kinder
+
+1 Kind
+
+2 Kinder
+
+3 Kinder
+
+4 Kinder
+
+5 Kinder
+
+6 Kinder
+
+A0N
+
+A1N
+
+A2N
+
+A3N
+
+A4N
+
+A5N
+
+A6N
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+3001 – 3050
+3051 – 3100
+3101 – 3150
+3151 – 3200
+
+114
+116
+121
+127
+
+3.8
+3.8
+3.9
+4.0
+
+18
+21
+21
+25
+
+0.6
+0.7
+0.7
+0.8
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3201 – 3250
+3251 – 3300
+3301 – 3350
+3351 – 3400
+
+132
+137
+142
+148
+
+4.1
+4.2
+4.3
+4.4
+
+29
+29
+63
+64
+
+0.9
+0.9
+1.9
+1.9
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3401 – 3450
+3451 – 3500
+3501 – 3550
+3551 – 3600
+
+154
+159
+165
+178
+
+4.5
+4.6
+4.7
+5.0
+
+68
+72
+77
+78
+
+2.0
+2.1
+2.2
+2.2
+
+3
+3
+3
+7
+
+0.1
+0.1
+0.1
+0.2
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3601 – 3650
+3651 – 3700
+3701 – 3750
+3751 – 3800
+
+184
+191
+197
+200
+
+5.1
+5.2
+5.3
+5.3
+
+83
+88
+93
+98
+
+2.3
+2.4
+2.5
+2.6
+
+10
+11
+14
+15
+
+0.3
+0.3
+0.4
+0.4
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3801 – 3850
+3851 – 3900
+3901 – 3950
+3951 – 4000
+
+206
+213
+219
+222
+
+5.4
+5.5
+5.6
+5.6
+
+103
+116
+121
+123
+
+2.7
+3.0
+3.1
+3.1
+
+19
+19
+23
+23
+
+0.5
+0.5
+0.6
+0.6
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+4001 – 4050
+4051 – 4100
+4101 – 4150
+4151 – 4200
+
+229
+236
+255
+258
+
+5.7
+5.8
+6.2
+6.2
+
+128
+134
+140
+146
+
+3.2
+3.3
+3.4
+3.5
+
+28
+28
+61
+62
+
+0.7
+0.7
+1.5
+1.5
+
+4
+4
+4
+4
+
+0.1
+0.1
+0.1
+0.1
+
+4
+4
+4
+4
+
+0.1
+0.1
+0.1
+0.1
+
+4
+4
+4
+4
+
+0.1
+0.1
+0.1
+0.1
+
+4
+4
+4
+4
+
+0.1
+0.1
+0.1
+0.1
+
+4201 – 4250
+4251 – 4300
+4301 – 4350
+4351 – 4400
+
+266
+273
+281
+284
+
+6.3
+6.4
+6.5
+6.5
+
+152
+153
+160
+166
+
+3.6
+3.6
+3.7
+3.8
+
+67
+72
+73
+78
+
+1.6
+1.7
+1.7
+1.8
+
+4
+4
+4
+4
+
+0.1
+0.1
+0.1
+0.1
+
+4
+4
+4
+4
+
+0.1
+0.1
+0.1
+0.1
+
+4
+4
+4
+4
+
+0.1
+0.1
+0.1
+0.1
+
+4
+4
+4
+4
+
+0.1
+0.1
+0.1
+0.1
+
+11
+
+AN
+ALLEINSTEHENDE
+
+BruttoMonatseinkommen
+(Bar- und Naturallohn einschliesslich
+sämtliche Zulagen wie Kinderzulagen
+und Nebenleistungen)
+
+12
+
+Ausgabe 2015
+
+Ledige, Getrennte,
+Geschiedene, Verwitwete
+
+Der Tarif A gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt lebende
+und verwitwete steuerpflichtige Personen, die nicht mit Kindern im gleichen Haushalt
+zusammen leben. Anwendung Tarife A1–A6 siehe Tarifeinstufungen Seite 78.
+
+0 Kinder
+
+1 Kind
+
+2 Kinder
+
+3 Kinder
+
+4 Kinder
+
+5 Kinder
+
+6 Kinder
+
+A0N
+
+A1N
+
+A2N
+
+A3N
+
+A4N
+
+A5N
+
+A6N
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+4401 – 4450
+4451 – 4500
+4501 – 4550
+4551 – 4600
+
+292
+295
+303
+311
+
+6.6
+6.6
+6.7
+6.8
+
+181
+187
+194
+196
+
+4.1
+4.2
+4.3
+4.3
+
+84
+85
+90
+96
+
+1.9
+1.9
+2.0
+2.1
+
+8
+8
+13
+18
+
+0.2
+0.2
+0.3
+0.4
+
+4
+4
+4
+4
+
+0.1
+0.1
+0.1
+0.1
+
+4
+4
+4
+4
+
+0.1
+0.1
+0.1
+0.1
+
+4
+4
+4
+4
+
+0.1
+0.1
+0.1
+0.1
+
+4601 – 4650
+4651 – 4700
+4701 – 4750
+4751 – 4800
+
+314
+322
+330
+339
+
+6.8
+6.9
+7.0
+7.1
+
+203
+210
+212
+219
+
+4.4
+4.5
+4.5
+4.6
+
+97
+102
+118
+124
+
+2.1
+2.2
+2.5
+2.6
+
+18
+18
+23
+23
+
+0.4
+0.4
+0.5
+0.5
+
+4
+4
+4
+4
+
+0.1
+0.1
+0.1
+0.1
+
+4
+4
+4
+4
+
+0.1
+0.1
+0.1
+0.1
+
+4
+4
+4
+4
+
+0.1
+0.1
+0.1
+0.1
+
+4801 – 4850
+4851 – 4900
+4901 – 4950
+4951 – 5000
+
+342
+351
+359
+368
+
+7.1
+7.2
+7.3
+7.4
+
+226
+234
+236
+258
+
+4.7
+4.8
+4.8
+5.2
+
+125
+131
+137
+144
+
+2.6
+2.7
+2.8
+2.9
+
+24
+29
+29
+59
+
+0.5
+0.6
+0.6
+1.2
+
+4
+4
+4
+4
+
+0.1
+0.1
+0.1
+0.1
+
+4
+4
+4
+4
+
+0.1
+0.1
+0.1
+0.1
+
+4
+4
+4
+4
+
+0.1
+0.1
+0.1
+0.1
+
+5001 – 5050
+5051 – 5100
+5101 – 5150
+5151 – 5200
+
+376
+385
+389
+398
+
+7.5
+7.6
+7.6
+7.7
+
+261
+268
+276
+279
+
+5.2
+5.3
+5.4
+5.4
+
+145
+152
+158
+165
+
+2.9
+3.0
+3.1
+3.2
+
+65
+71
+71
+77
+
+1.3
+1.4
+1.4
+1.5
+
+5
+5
+5
+5
+
+0.1
+0.1
+0.1
+0.1
+
+5
+5
+5
+5
+
+0.1
+0.1
+0.1
+0.1
+
+5
+5
+5
+5
+
+0.1
+0.1
+0.1
+0.1
+
+5201 – 5250
+5251 – 5300
+5301 – 5350
+5351 – 5400
+
+407
+411
+420
+430
+
+7.8
+7.8
+7.9
+8.0
+
+287
+295
+298
+306
+
+5.5
+5.6
+5.6
+5.7
+
+167
+184
+191
+193
+
+3.2
+3.5
+3.6
+3.6
+
+78
+84
+90
+91
+
+1.5
+1.6
+1.7
+1.7
+
+5
+10
+15
+16
+
+0.1
+0.2
+0.3
+0.3
+
+5
+5
+5
+5
+
+0.1
+0.1
+0.1
+0.1
+
+5
+5
+5
+5
+
+0.1
+0.1
+0.1
+0.1
+
+5401 – 5450
+5451 – 5500
+5501 – 5550
+5551 – 5600
+
+434
+443
+453
+462
+
+8.0
+8.1
+8.2
+8.3
+
+314
+323
+331
+334
+
+5.8
+5.9
+6.0
+6.0
+
+200
+208
+209
+217
+
+3.7
+3.8
+3.8
+3.9
+
+97
+104
+116
+122
+
+1.8
+1.9
+2.1
+2.2
+
+16
+21
+22
+22
+
+0.3
+0.4
+0.4
+0.4
+
+5
+5
+5
+5
+
+0.1
+0.1
+0.1
+0.1
+
+5
+5
+5
+5
+
+0.1
+0.1
+0.1
+0.1
+
+5601 – 5650
+5651 – 5700
+5701 – 5750
+5751 – 5800
+
+466
+482
+486
+496
+
+8.3
+8.5
+8.5
+8.6
+
+343
+357
+360
+369
+
+6.1
+6.3
+6.3
+6.4
+
+225
+232
+240
+259
+
+4.0
+4.1
+4.2
+4.5
+
+123
+130
+137
+144
+
+2.2
+2.3
+2.4
+2.5
+
+28
+28
+34
+63
+
+0.5
+0.5
+0.6
+1.1
+
+5
+5
+5
+5
+
+0.1
+0.1
+0.1
+0.1
+
+5
+5
+5
+5
+
+0.1
+0.1
+0.1
+0.1
+
+13
+
+AN
+ALLEINSTEHENDE
+
+BruttoMonatseinkommen
+(Bar- und Naturallohn einschliesslich
+sämtliche Zulagen wie Kinderzulagen
+und Nebenleistungen)
+
+14
+
+Ausgabe 2015
+
+Ledige, Getrennte,
+Geschiedene, Verwitwete
+
+Der Tarif A gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt lebende
+und verwitwete steuerpflichtige Personen, die nicht mit Kindern im gleichen Haushalt
+zusammen leben. Anwendung Tarife A1–A6 siehe Tarifeinstufungen Seite 78.
+
+0 Kinder
+
+1 Kind
+
+2 Kinder
+
+3 Kinder
+
+4 Kinder
+
+5 Kinder
+
+6 Kinder
+
+A0N
+
+A1N
+
+A2N
+
+A3N
+
+A4N
+
+A5N
+
+A6N
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+5801 – 5850
+5851 – 5900
+5901 – 5950
+5951 – 6000
+
+506
+517
+527
+531
+
+8.7
+8.8
+8.9
+8.9
+
+378
+387
+396
+406
+
+6.5
+6.6
+6.7
+6.8
+
+267
+276
+278
+286
+
+4.6
+4.7
+4.7
+4.8
+
+151
+158
+159
+167
+
+2.6
+2.7
+2.7
+2.8
+
+69
+70
+77
+77
+
+1.2
+1.2
+1.3
+1.3
+
+5
+5
+5
+5
+
+0.1
+0.1
+0.1
+0.1
+
+5
+5
+5
+5
+
+0.1
+0.1
+0.1
+0.1
+
+6001 – 6050
+6051 – 6100
+6101 – 6150
+6151 – 6200
+
+542
+552
+563
+568
+
+9.0
+9.1
+9.2
+9.2
+
+415
+425
+434
+438
+
+6.9
+7.0
+7.1
+7.1
+
+295
+303
+312
+314
+
+4.9
+5.0
+5.1
+5.1
+
+186
+188
+196
+203
+
+3.1
+3.1
+3.2
+3.3
+
+84
+91
+98
+98
+
+1.4
+1.5
+1.6
+1.6
+
+12
+12
+18
+18
+
+0.2
+0.2
+0.3
+0.3
+
+6
+6
+6
+6
+
+0.1
+0.1
+0.1
+0.1
+
+6201 – 6250
+6251 – 6300
+6301 – 6350
+6351 – 6400
+
+578
+589
+594
+605
+
+9.3
+9.4
+9.4
+9.5
+
+448
+458
+468
+478
+
+7.2
+7.3
+7.4
+7.5
+
+323
+332
+341
+350
+
+5.2
+5.3
+5.4
+5.5
+
+211
+219
+221
+229
+
+3.4
+3.5
+3.5
+3.6
+
+105
+119
+126
+127
+
+1.7
+1.9
+2.0
+2.0
+
+18
+25
+25
+25
+
+0.3
+0.4
+0.4
+0.4
+
+6
+6
+6
+6
+
+0.1
+0.1
+0.1
+0.1
+
+6401 – 6450
+6451 – 6500
+6501 – 6550
+6551 – 6600
+
+616
+628
+632
+644
+
+9.6
+9.7
+9.7
+9.8
+
+488
+492
+502
+512
+
+7.6
+7.6
+7.7
+7.8
+
+359
+369
+378
+387
+
+5.6
+5.7
+5.8
+5.9
+
+237
+259
+261
+269
+
+3.7
+4.0
+4.0
+4.1
+
+134
+142
+150
+157
+
+2.1
+2.2
+2.3
+2.4
+
+32
+64
+65
+72
+
+0.5
+1.0
+1.0
+1.1
+
+6
+6
+6
+6
+
+0.1
+0.1
+0.1
+0.1
+
+6601 – 6650
+6651 – 6700
+6701 – 6750
+6751 – 6800
+
+655
+660
+672
+684
+
+9.9
+9.9
+10.0
+10.1
+
+523
+527
+538
+548
+
+7.9
+7.9
+8.0
+8.1
+
+397
+400
+410
+420
+
+6.0
+6.0
+6.1
+6.2
+
+278
+287
+289
+298
+
+4.2
+4.3
+4.3
+4.4
+
+159
+166
+181
+189
+
+2.4
+2.5
+2.7
+2.8
+
+72
+80
+80
+88
+
+1.1
+1.2
+1.2
+1.3
+
+6
+6
+13
+13
+
+0.1
+0.1
+0.2
+0.2
+
+6801 – 6850
+6851 – 6900
+6901 – 6950
+6951 – 7000
+
+689
+701
+713
+718
+
+10.1
+10.2
+10.3
+10.3
+
+559
+570
+574
+585
+
+8.2
+8.3
+8.3
+8.4
+
+429
+440
+443
+453
+
+6.3
+6.4
+6.4
+6.5
+
+307
+316
+325
+327
+
+4.5
+4.6
+4.7
+4.7
+
+197
+199
+207
+216
+
+2.9
+2.9
+3.0
+3.1
+
+95
+96
+103
+118
+
+1.4
+1.4
+1.5
+1.7
+
+13
+20
+20
+20
+
+0.2
+0.3
+0.3
+0.3
+
+7001 – 7050
+7051 – 7100
+7101 – 7150
+7151 – 7200
+
+730
+742
+748
+760
+
+10.4
+10.5
+10.5
+10.6
+
+597
+601
+612
+624
+
+8.5
+8.5
+8.6
+8.7
+
+463
+474
+484
+487
+
+6.6
+6.7
+6.8
+6.8
+
+337
+346
+356
+365
+
+4.8
+4.9
+5.0
+5.1
+
+224
+226
+235
+243
+
+3.2
+3.2
+3.3
+3.4
+
+126
+127
+135
+136
+
+1.8
+1.8
+1.9
+1.9
+
+28
+28
+28
+35
+
+0.4
+0.4
+0.4
+0.5
+
+15
+
+AN
+ALLEINSTEHENDE
+
+BruttoMonatseinkommen
+(Bar- und Naturallohn einschliesslich
+sämtliche Zulagen wie Kinderzulagen
+und Nebenleistungen)
+
+16
+
+Ausgabe 2015
+
+Ledige, Getrennte,
+Geschiedene, Verwitwete
+
+Der Tarif A gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt lebende
+und verwitwete steuerpflichtige Personen, die nicht mit Kindern im gleichen Haushalt
+zusammen leben. Anwendung Tarife A1–A6 siehe Tarifeinstufungen Seite 78.
+
+0 Kinder
+
+1 Kind
+
+2 Kinder
+
+3 Kinder
+
+4 Kinder
+
+5 Kinder
+
+6 Kinder
+
+A0N
+
+A1N
+
+A2N
+
+A3N
+
+A4N
+
+A5N
+
+A6N
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+7201 – 7250
+7251 – 7300
+7301 – 7350
+7351 – 7400
+
+765
+778
+791
+796
+
+10.6
+10.7
+10.8
+10.8
+
+628
+640
+651
+656
+
+8.7
+8.8
+8.9
+8.9
+
+498
+509
+520
+523
+
+6.9
+7.0
+7.1
+7.1
+
+375
+385
+388
+398
+
+5.2
+5.3
+5.3
+5.4
+
+260
+269
+278
+280
+
+3.6
+3.7
+3.8
+3.8
+
+144
+152
+161
+162
+
+2.0
+2.1
+2.2
+2.2
+
+65
+65
+73
+73
+
+0.9
+0.9
+1.0
+1.0
+
+7401 – 7450
+7451 – 7500
+7501 – 7550
+7551 – 7600
+
+809
+814
+827
+840
+
+10.9
+10.9
+11.0
+11.1
+
+668
+680
+692
+696
+
+9.0
+9.1
+9.2
+9.2
+
+534
+545
+556
+560
+
+7.2
+7.3
+7.4
+7.4
+
+408
+418
+428
+431
+
+5.5
+5.6
+5.7
+5.7
+
+289
+299
+301
+310
+
+3.9
+4.0
+4.0
+4.1
+
+170
+186
+195
+196
+
+2.3
+2.5
+2.6
+2.6
+
+81
+89
+90
+98
+
+1.1
+1.2
+1.2
+1.3
+
+7601 – 7650
+7651 – 7700
+7701 – 7750
+7751 – 7800
+
+846
+859
+865
+878
+
+11.1
+11.2
+11.2
+11.3
+
+709
+713
+726
+738
+
+9.3
+9.3
+9.4
+9.5
+
+571
+583
+594
+598
+
+7.5
+7.6
+7.7
+7.7
+
+442
+452
+463
+466
+
+5.8
+5.9
+6.0
+6.0
+
+320
+330
+339
+342
+
+4.2
+4.3
+4.4
+4.4
+
+205
+214
+216
+225
+
+2.7
+2.8
+2.8
+2.9
+
+99
+115
+123
+124
+
+1.3
+1.5
+1.6
+1.6
+
+7801 – 7850
+7851 – 7900
+7901 – 7950
+7951 – 8000
+
+892
+897
+911
+925
+
+11.4
+11.4
+11.5
+11.6
+
+743
+756
+768
+773
+
+9.5
+9.6
+9.7
+9.7
+
+610
+622
+626
+638
+
+7.8
+7.9
+7.9
+8.0
+
+477
+488
+499
+502
+
+6.1
+6.2
+6.3
+6.3
+
+352
+362
+372
+382
+
+4.5
+4.6
+4.7
+4.8
+
+234
+236
+261
+263
+
+3.0
+3.0
+3.3
+3.3
+
+133
+133
+142
+151
+
+1.7
+1.7
+1.8
+1.9
+
+8001 – 8050
+8051 – 8100
+8101 – 8150
+8151 – 8200
+
+930
+944
+958
+964
+
+11.6
+11.7
+11.8
+11.8
+
+786
+791
+804
+809
+
+9.8
+9.8
+9.9
+9.9
+
+650
+654
+666
+678
+
+8.1
+8.1
+8.2
+8.3
+
+513
+524
+536
+539
+
+6.4
+6.5
+6.6
+6.6
+
+385
+395
+406
+416
+
+4.8
+4.9
+5.0
+5.1
+
+272
+282
+284
+294
+
+3.4
+3.5
+3.5
+3.6
+
+152
+161
+170
+188
+
+1.9
+2.0
+2.1
+2.3
+
+8201 – 8250
+8251 – 8300
+8301 – 8350
+8351 – 8400
+
+978
+993
+999
+1013
+
+11.9
+12.0
+12.0
+12.1
+
+822
+835
+840
+854
+
+10.0
+10.1
+10.1
+10.2
+
+682
+695
+707
+711
+
+8.3
+8.4
+8.5
+8.5
+
+551
+562
+566
+577
+
+6.7
+6.8
+6.8
+6.9
+
+419
+430
+441
+443
+
+5.1
+5.2
+5.3
+5.3
+
+304
+306
+316
+326
+
+3.7
+3.7
+3.8
+3.9
+
+189
+198
+199
+209
+
+2.3
+2.4
+2.4
+2.5
+
+8401 – 8450
+8451 – 8500
+8501 – 8550
+8551 – 8600
+
+1027
+1033
+1048
+1063
+
+12.2
+12.2
+12.3
+12.4
+
+859
+872
+886
+891
+
+10.2
+10.3
+10.4
+10.4
+
+724
+737
+741
+754
+
+8.6
+8.7
+8.7
+8.8
+
+589
+593
+605
+617
+
+7.0
+7.0
+7.1
+7.2
+
+454
+466
+477
+480
+
+5.4
+5.5
+5.6
+5.6
+
+337
+339
+349
+360
+
+4.0
+4.0
+4.1
+4.2
+
+219
+220
+230
+240
+
+2.6
+2.6
+2.7
+2.8
+
+17
+
+AN
+ALLEINSTEHENDE
+
+BruttoMonatseinkommen
+(Bar- und Naturallohn einschliesslich
+sämtliche Zulagen wie Kinderzulagen
+und Nebenleistungen)
+
+18
+
+Ausgabe 2015
+
+Ledige, Getrennte,
+Geschiedene, Verwitwete
+
+Der Tarif A gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt lebende
+und verwitwete steuerpflichtige Personen, die nicht mit Kindern im gleichen Haushalt
+zusammen leben. Anwendung Tarife A1–A6 siehe Tarifeinstufungen Seite 78.
+
+0 Kinder
+
+1 Kind
+
+2 Kinder
+
+3 Kinder
+
+4 Kinder
+
+5 Kinder
+
+6 Kinder
+
+A0N
+
+A1N
+
+A2N
+
+A3N
+
+A4N
+
+A5N
+
+A6N
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+8601 – 8650
+8651 – 8700
+8701 – 8750
+8751 – 8800
+
+1069
+1084
+1099
+1105
+
+12.4
+12.5
+12.6
+12.6
+
+905
+919
+933
+938
+
+10.5
+10.6
+10.7
+10.7
+
+759
+772
+785
+789
+
+8.8
+8.9
+9.0
+9.0
+
+621
+633
+645
+649
+
+7.2
+7.3
+7.4
+7.4
+
+491
+503
+514
+517
+
+5.7
+5.8
+5.9
+5.9
+
+370
+373
+383
+394
+
+4.3
+4.3
+4.4
+4.5
+
+241
+260
+270
+280
+
+2.8
+3.0
+3.1
+3.2
+
+8801 – 8850
+8851 – 8900
+8901 – 8950
+8951 – 9000
+
+1120
+1127
+1142
+1157
+
+12.7
+12.7
+12.8
+12.9
+
+953
+967
+972
+987
+
+10.8
+10.9
+10.9
+11.0
+
+803
+807
+821
+825
+
+9.1
+9.1
+9.2
+9.2
+
+661
+674
+678
+691
+
+7.5
+7.6
+7.6
+7.7
+
+529
+541
+544
+556
+
+6.0
+6.1
+6.1
+6.2
+
+405
+408
+419
+430
+
+4.6
+4.6
+4.7
+4.8
+
+282
+292
+294
+305
+
+3.2
+3.3
+3.3
+3.4
+
+9001 – 9050
+9051 – 9100
+9101 – 9150
+9151 – 9200
+
+1164
+1179
+1186
+1201
+
+12.9
+13.0
+13.0
+13.1
+
+1001
+1007
+1022
+1036
+
+11.1
+11.1
+11.2
+11.3
+
+839
+853
+857
+871
+
+9.3
+9.4
+9.4
+9.5
+
+703
+707
+720
+734
+
+7.8
+7.8
+7.9
+8.0
+
+568
+571
+584
+596
+
+6.3
+6.3
+6.4
+6.5
+
+433
+444
+456
+458
+
+4.8
+4.9
+5.0
+5.0
+
+315
+317
+328
+339
+
+3.5
+3.5
+3.6
+3.7
+
+9201 – 9250
+9251 – 9300
+9301 – 9350
+9351 – 9400
+
+1208
+1224
+1240
+1246
+
+13.1
+13.2
+13.3
+13.3
+
+1042
+1057
+1072
+1078
+
+11.3
+11.4
+11.5
+11.5
+
+876
+890
+904
+918
+
+9.5
+9.6
+9.7
+9.8
+
+738
+751
+755
+768
+
+8.0
+8.1
+8.1
+8.2
+
+599
+612
+624
+628
+
+6.5
+6.6
+6.7
+6.7
+
+470
+482
+494
+496
+
+5.1
+5.2
+5.3
+5.3
+
+350
+352
+363
+375
+
+3.8
+3.8
+3.9
+4.0
+
+9401 – 9450
+9451 – 9500
+9501 – 9550
+9551 – 9600
+
+1262
+1269
+1285
+1292
+
+13.4
+13.4
+13.5
+13.5
+
+1093
+1099
+1114
+1129
+
+11.6
+11.6
+11.7
+11.8
+
+923
+938
+952
+957
+
+9.8
+9.9
+10.0
+10.0
+
+782
+786
+800
+804
+
+8.3
+8.3
+8.4
+8.4
+
+640
+644
+657
+670
+
+6.8
+6.8
+6.9
+7.0
+
+508
+521
+523
+536
+
+5.4
+5.5
+5.5
+5.6
+
+386
+388
+400
+411
+
+4.1
+4.1
+4.2
+4.3
+
+9601 – 9650
+9651 – 9700
+9701 – 9750
+9751 – 9800
+
+1309
+1315
+1332
+1339
+
+13.6
+13.6
+13.7
+13.7
+
+1135
+1151
+1157
+1173
+
+11.8
+11.9
+11.9
+12.0
+
+972
+986
+991
+1006
+
+10.1
+10.2
+10.2
+10.3
+
+818
+822
+836
+840
+
+8.5
+8.5
+8.6
+8.6
+
+673
+686
+700
+703
+
+7.0
+7.1
+7.2
+7.2
+
+548
+551
+564
+566
+
+5.7
+5.7
+5.8
+5.8
+
+413
+425
+437
+439
+
+4.3
+4.4
+4.5
+4.5
+
+9801 – 9850
+9851 – 9900
+9901 – 9950
+9951 – 10000
+
+1355
+1362
+1379
+1386
+
+13.8
+13.8
+13.9
+13.9
+
+1188
+1194
+1210
+1216
+
+12.1
+12.1
+12.2
+12.2
+
+1021
+1027
+1042
+1047
+
+10.4
+10.4
+10.5
+10.5
+
+854
+869
+873
+887
+
+8.7
+8.8
+8.8
+8.9
+
+717
+730
+734
+748
+
+7.3
+7.4
+7.4
+7.5
+
+579
+592
+595
+608
+
+5.9
+6.0
+6.0
+6.1
+
+451
+464
+466
+478
+
+4.6
+4.7
+4.7
+4.8
+
+19
+
+AN
+ALLEINSTEHENDE
+
+BruttoMonatseinkommen
+(Bar- und Naturallohn einschliesslich
+sämtliche Zulagen wie Kinderzulagen
+und Nebenleistungen)
+
+Ledige, Getrennte,
+Geschiedene, Verwitwete
+
+Der Tarif A gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt lebende
+und verwitwete steuerpflichtige Personen, die nicht mit Kindern im gleichen Haushalt
+zusammen leben. Anwendung Tarife A1–A6 siehe Tarifeinstufungen Seite 78.
+
+0 Kinder
+
+1 Kind
+
+2 Kinder
+
+3 Kinder
+
+4 Kinder
+
+5 Kinder
+
+6 Kinder
+
+A0N
+
+A1N
+
+A2N
+
+A3N
+
+A4N
+
+A5N
+
+A6N
+
+CHF
+
+20
+
+Ausgabe 2015
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+10001 – 10500
+10501 – 11000
+11001 – 11500
+11501 – 12000
+
+14.2
+14.6
+15.1
+15.6
+
+12.5
+13.0
+13.5
+14.0
+
+10.9
+11.5
+12.0
+12.5
+
+9.3
+9.9
+10.5
+11.1
+
+7.8
+8.4
+9.1
+9.7
+
+6.4
+7.1
+7.6
+8.3
+
+5.1
+5.8
+6.4
+6.9
+
+12001 – 12500
+12501 – 13000
+13001 – 13500
+13501 – 14000
+
+16.1
+16.5
+16.9
+17.3
+
+14.6
+15.0
+15.5
+15.9
+
+13.0
+13.6
+14.1
+14.5
+
+11.6
+12.1
+12.7
+13.2
+
+10.3
+10.8
+11.3
+11.8
+
+8.9
+9.5
+10.0
+10.6
+
+7.6
+8.2
+8.8
+9.4
+
+14001 – 14500
+14501 – 15000
+15001 – 15500
+15501 – 16000
+
+17.7
+18.0
+18.4
+18.7
+
+16.3
+16.7
+17.1
+17.5
+
+15.0
+15.4
+15.8
+16.2
+
+13.7
+14.1
+14.5
+14.9
+
+12.3
+12.8
+13.3
+13.7
+
+11.0
+11.6
+12.1
+12.5
+
+9.9
+10.3
+10.9
+11.4
+
+16001 – 16500
+16501 – 17000
+17001 – 17500
+17501 – 18000
+
+19.0
+19.3
+19.6
+19.9
+
+17.8
+18.1
+18.4
+18.7
+
+16.6
+16.9
+17.3
+17.6
+
+15.3
+15.7
+16.1
+16.5
+
+14.1
+14.5
+15.0
+15.4
+
+13.0
+13.4
+13.8
+14.2
+
+11.8
+12.3
+12.7
+13.1
+
+18001 – 18500
+18501 – 19000
+19001 – 19500
+19501 – 20000
+
+20.2
+20.5
+20.8
+21.1
+
+19.0
+19.4
+19.7
+20.0
+
+17.9
+18.2
+18.6
+18.9
+
+16.8
+17.1
+17.5
+17.8
+
+15.7
+16.1
+16.4
+16.7
+
+14.6
+15.0
+15.4
+15.7
+
+13.5
+13.9
+14.3
+14.7
+
+20001 – 20500
+20501 – 21000
+21001 – 21500
+21501 – 22000
+
+21.4
+21.6
+21.8
+22.1
+
+20.3
+20.6
+20.8
+21.1
+
+19.2
+19.5
+19.8
+20.1
+
+18.1
+18.4
+18.8
+19.1
+
+17.1
+17.4
+17.7
+18.0
+
+16.0
+16.4
+16.7
+17.0
+
+15.0
+15.4
+15.7
+16.0
+
+22001 – 22500
+22501 – 23000
+23001 – 23500
+23501 – 24000
+
+22.3
+22.5
+22.7
+22.9
+
+21.3
+21.5
+21.7
+22.0
+
+20.3
+20.6
+20.8
+21.0
+
+19.3
+19.6
+19.9
+20.1
+
+18.3
+18.6
+18.9
+19.2
+
+17.4
+17.7
+18.0
+18.3
+
+16.4
+16.7
+17.0
+17.3
+
+21
+
+AN
+ALLEINSTEHENDE
+
+BruttoMonatseinkommen
+(Bar- und Naturallohn einschliesslich
+sämtliche Zulagen wie Kinderzulagen
+und Nebenleistungen)
+
+Ledige, Getrennte,
+Geschiedene, Verwitwete
+
+Der Tarif A gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt lebende
+und verwitwete steuerpflichtige Personen, die nicht mit Kindern im gleichen Haushalt
+zusammen leben. Anwendung Tarife A1–A6 siehe Tarifeinstufungen Seite 78.
+
+0 Kinder
+
+1 Kind
+
+2 Kinder
+
+3 Kinder
+
+4 Kinder
+
+5 Kinder
+
+6 Kinder
+
+A0N
+
+A1N
+
+A2N
+
+A3N
+
+A4N
+
+A5N
+
+A6N
+
+CHF
+
+22
+
+Ausgabe 2015
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+24001 – 24500
+24501 – 25000
+25001 – 25500
+25501 – 26000
+
+23.1
+23.2
+23.4
+23.5
+
+22.1
+22.3
+22.5
+22.7
+
+21.2
+21.5
+21.7
+21.8
+
+20.3
+20.6
+20.8
+21.0
+
+19.4
+19.7
+19.9
+20.1
+
+18.5
+18.8
+19.1
+19.3
+
+17.6
+17.9
+18.2
+18.4
+
+26001 – 26500
+26501 – 27000
+27001 – 27500
+27501 – 28000
+
+23.7
+23.9
+24.0
+24.1
+
+22.9
+23.0
+23.2
+23.3
+
+22.0
+22.2
+22.4
+22.5
+
+21.2
+21.4
+21.6
+21.8
+
+20.4
+20.6
+20.8
+21.0
+
+19.5
+19.8
+20.0
+20.2
+
+18.7
+18.9
+19.2
+19.4
+
+28001 – 28500
+28501 – 29000
+29001 – 29500
+29501 – 30000
+
+24.3
+24.4
+24.5
+24.6
+
+23.5
+23.6
+23.8
+23.9
+
+22.7
+22.9
+23.0
+23.2
+
+21.9
+22.1
+22.3
+22.4
+
+21.2
+21.3
+21.5
+21.7
+
+20.4
+20.6
+20.8
+21.0
+
+19.6
+19.8
+20.0
+20.2
+
+23
+
+BN
+BruttoMonatseinkommen
+(Bar- und Naturallohn einschliesslich
+sämtliche Zulagen wie Kinderzulagen
+und Nebenleistungen)
+
+Der Tarif B gilt für Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe
+leben und bei denen sich die Erwerbstätigkeit auf einen Ehegatten beschränkt.
+Gilt auch für eingetragene Partnerschaften.
+
+VERHEIRATETE
+Alleinverdiener
+0 Kinder
+
+1 Kind
+
+2 Kinder
+
+3 Kinder
+
+4 Kinder
+
+5 Kinder
+
+6 Kinder
+
+B0N
+
+B1N
+
+B2N
+
+B3N
+
+B4N
+
+B5N
+
+B6N
+
+CHF
+
+24
+
+Ausgabe 2015
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+0 – 250
+251 – 300
+301 – 350
+351 – 400
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+401 – 450
+451 – 500
+501 – 550
+551 – 600
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+601 – 650
+651 – 700
+701 – 750
+751 – 800
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+801 – 850
+851 – 900
+901 – 950
+951 – 1000
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+1001 – 1050
+1051 – 1100
+1101 – 1150
+1151 – 1200
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+1201 – 1250
+1251 – 1300
+1301 – 1350
+1351 – 1400
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+1401 – 1450
+1451 – 1500
+1501 – 1550
+1551 – 1600
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+%
+
+25
+
+BN
+BruttoMonatseinkommen
+(Bar- und Naturallohn einschliesslich
+sämtliche Zulagen wie Kinderzulagen
+und Nebenleistungen)
+
+Der Tarif B gilt für Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe
+leben und bei denen sich die Erwerbstätigkeit auf einen Ehegatten beschränkt.
+Gilt auch für eingetragene Partnerschaften.
+
+VERHEIRATETE
+Alleinverdiener
+0 Kinder
+
+1 Kind
+
+2 Kinder
+
+3 Kinder
+
+4 Kinder
+
+5 Kinder
+
+6 Kinder
+
+B0N
+
+B1N
+
+B2N
+
+B3N
+
+B4N
+
+B5N
+
+B6N
+
+CHF
+
+26
+
+Ausgabe 2015
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+1601 – 1650
+1651 – 1700
+1701 – 1750
+1751 – 1800
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+1801 – 1850
+1851 – 1900
+1901 – 1950
+1951 – 2000
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2001 – 2050
+2051 – 2100
+2101 – 2150
+2151 – 2200
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2201 – 2250
+2251 – 2300
+2301 – 2350
+2351 – 2400
+
+2
+4
+4
+4
+
+0.2
+0.2
+0.2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2401 – 2450
+2451 – 2500
+2501 – 2550
+2551 – 2600
+
+7
+7
+7
+7
+
+0.3
+0.3
+0.3
+0.3
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2601 – 2650
+2651 – 2700
+2701 – 2750
+2751 – 2800
+
+10
+10
+24
+24
+
+0.4
+0.4
+0.9
+0.9
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2801 – 2850
+2851 – 2900
+2901 – 2950
+2951 – 3000
+
+25
+28
+29
+32
+
+0.9
+1.0
+1.0
+1.1
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+%
+
+27
+
+BN
+BruttoMonatseinkommen
+(Bar- und Naturallohn einschliesslich
+sämtliche Zulagen wie Kinderzulagen
+und Nebenleistungen)
+
+28
+
+Ausgabe 2015
+Der Tarif B gilt für Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe
+leben und bei denen sich die Erwerbstätigkeit auf einen Ehegatten beschränkt.
+Gilt auch für eingetragene Partnerschaften.
+
+VERHEIRATETE
+Alleinverdiener
+0 Kinder
+
+1 Kind
+
+2 Kinder
+
+3 Kinder
+
+4 Kinder
+
+5 Kinder
+
+6 Kinder
+
+B0N
+
+B1N
+
+B2N
+
+B3N
+
+B4N
+
+B5N
+
+B6N
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+3001 – 3050
+3051 – 3100
+3101 – 3150
+3151 – 3200
+
+33
+33
+37
+38
+
+1.1
+1.1
+1.2
+1.2
+
+3
+3
+3
+6
+
+0.1
+0.1
+0.1
+0.2
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3201 – 3250
+3251 – 3300
+3301 – 3350
+3351 – 3400
+
+38
+45
+49
+50
+
+1.2
+1.4
+1.5
+1.5
+
+6
+6
+6
+6
+
+0.2
+0.2
+0.2
+0.2
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3401 – 3450
+3451 – 3500
+3501 – 3550
+3551 – 3600
+
+54
+55
+59
+60
+
+1.6
+1.6
+1.7
+1.7
+
+10
+10
+21
+25
+
+0.3
+0.3
+0.6
+0.7
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3601 – 3650
+3651 – 3700
+3701 – 3750
+3751 – 3800
+
+65
+66
+70
+71
+
+1.8
+1.8
+1.9
+1.9
+
+25
+25
+29
+30
+
+0.7
+0.7
+0.8
+0.8
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3801 – 3850
+3851 – 3900
+3901 – 3950
+3951 – 4000
+
+80
+81
+86
+87
+
+2.1
+2.1
+2.2
+2.2
+
+30
+34
+35
+35
+
+0.8
+0.9
+0.9
+0.9
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+4001 – 4050
+4051 – 4100
+4101 – 4150
+4151 – 4200
+
+92
+97
+99
+104
+
+2.3
+2.4
+2.4
+2.5
+
+40
+44
+49
+50
+
+1.0
+1.1
+1.2
+1.2
+
+4
+4
+8
+8
+
+0.1
+0.1
+0.2
+0.2
+
+4
+4
+4
+4
+
+0.1
+0.1
+0.1
+0.1
+
+4
+4
+4
+4
+
+0.1
+0.1
+0.1
+0.1
+
+4
+4
+4
+4
+
+0.1
+0.1
+0.1
+0.1
+
+4
+4
+4
+4
+
+0.1
+0.1
+0.1
+0.1
+
+4201 – 4250
+4251 – 4300
+4301 – 4350
+4351 – 4400
+
+109
+111
+116
+126
+
+2.6
+2.6
+2.7
+2.9
+
+54
+55
+56
+61
+
+1.3
+1.3
+1.3
+1.4
+
+8
+8
+8
+21
+
+0.2
+0.2
+0.2
+0.5
+
+4
+4
+4
+4
+
+0.1
+0.1
+0.1
+0.1
+
+4
+4
+4
+4
+
+0.1
+0.1
+0.1
+0.1
+
+4
+4
+4
+4
+
+0.1
+0.1
+0.1
+0.1
+
+4
+4
+4
+4
+
+0.1
+0.1
+0.1
+0.1
+
+29
+
+BN
+BruttoMonatseinkommen
+(Bar- und Naturallohn einschliesslich
+sämtliche Zulagen wie Kinderzulagen
+und Nebenleistungen)
+
+30
+
+Ausgabe 2015
+Der Tarif B gilt für Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe
+leben und bei denen sich die Erwerbstätigkeit auf einen Ehegatten beschränkt.
+Gilt auch für eingetragene Partnerschaften.
+
+VERHEIRATETE
+Alleinverdiener
+0 Kinder
+
+1 Kind
+
+2 Kinder
+
+3 Kinder
+
+4 Kinder
+
+5 Kinder
+
+6 Kinder
+
+B0N
+
+B1N
+
+B2N
+
+B3N
+
+B4N
+
+B5N
+
+B6N
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+4401 – 4450
+4451 – 4500
+4501 – 4550
+4551 – 4600
+
+128
+134
+135
+141
+
+2.9
+3.0
+3.0
+3.1
+
+61
+67
+67
+68
+
+1.4
+1.5
+1.5
+1.5
+
+26
+26
+27
+27
+
+0.6
+0.6
+0.6
+0.6
+
+4
+4
+4
+4
+
+0.1
+0.1
+0.1
+0.1
+
+4
+4
+4
+4
+
+0.1
+0.1
+0.1
+0.1
+
+4
+4
+4
+4
+
+0.1
+0.1
+0.1
+0.1
+
+4
+4
+4
+4
+
+0.1
+0.1
+0.1
+0.1
+
+4601 – 4650
+4651 – 4700
+4701 – 4750
+4751 – 4800
+
+143
+149
+151
+157
+
+3.1
+3.2
+3.2
+3.3
+
+74
+79
+80
+85
+
+1.6
+1.7
+1.7
+1.8
+
+32
+32
+33
+38
+
+0.7
+0.7
+0.7
+0.8
+
+4
+4
+4
+4
+
+0.1
+0.1
+0.1
+0.1
+
+4
+4
+4
+4
+
+0.1
+0.1
+0.1
+0.1
+
+4
+4
+4
+4
+
+0.1
+0.1
+0.1
+0.1
+
+4
+4
+4
+4
+
+0.1
+0.1
+0.1
+0.1
+
+4801 – 4850
+4851 – 4900
+4901 – 4950
+4951 – 5000
+
+159
+165
+167
+174
+
+3.3
+3.4
+3.4
+3.5
+
+86
+92
+93
+99
+
+1.8
+1.9
+1.9
+2.0
+
+38
+39
+44
+49
+
+0.8
+0.8
+0.9
+1.0
+
+4
+4
+4
+4
+
+0.1
+0.1
+0.1
+0.1
+
+4
+4
+4
+4
+
+0.1
+0.1
+0.1
+0.1
+
+4
+4
+4
+4
+
+0.1
+0.1
+0.1
+0.1
+
+4
+4
+4
+4
+
+0.1
+0.1
+0.1
+0.1
+
+5001 – 5050
+5051 – 5100
+5101 – 5150
+5151 – 5200
+
+175
+182
+189
+191
+
+3.5
+3.6
+3.7
+3.7
+
+100
+106
+107
+113
+
+2.0
+2.1
+2.1
+2.2
+
+50
+55
+56
+56
+
+1.0
+1.1
+1.1
+1.1
+
+10
+10
+10
+10
+
+0.2
+0.2
+0.2
+0.2
+
+5
+5
+5
+5
+
+0.1
+0.1
+0.1
+0.1
+
+5
+5
+5
+5
+
+0.1
+0.1
+0.1
+0.1
+
+5
+5
+5
+5
+
+0.1
+0.1
+0.1
+0.1
+
+5201 – 5250
+5251 – 5300
+5301 – 5350
+5351 – 5400
+
+198
+200
+202
+209
+
+3.8
+3.8
+3.8
+3.9
+
+120
+126
+127
+134
+
+2.3
+2.4
+2.4
+2.5
+
+62
+63
+63
+69
+
+1.2
+1.2
+1.2
+1.3
+
+20
+26
+26
+26
+
+0.4
+0.5
+0.5
+0.5
+
+5
+5
+5
+5
+
+0.1
+0.1
+0.1
+0.1
+
+5
+5
+5
+5
+
+0.1
+0.1
+0.1
+0.1
+
+5
+5
+5
+5
+
+0.1
+0.1
+0.1
+0.1
+
+5401 – 5450
+5451 – 5500
+5501 – 5550
+5551 – 5600
+
+211
+219
+226
+228
+
+3.9
+4.0
+4.1
+4.1
+
+135
+136
+143
+144
+
+2.5
+2.5
+2.6
+2.6
+
+70
+76
+82
+83
+
+1.3
+1.4
+1.5
+1.5
+
+27
+32
+33
+33
+
+0.5
+0.6
+0.6
+0.6
+
+5
+5
+5
+5
+
+0.1
+0.1
+0.1
+0.1
+
+5
+5
+5
+5
+
+0.1
+0.1
+0.1
+0.1
+
+5
+5
+5
+5
+
+0.1
+0.1
+0.1
+0.1
+
+5601 – 5650
+5651 – 5700
+5701 – 5750
+5751 – 5800
+
+236
+238
+246
+248
+
+4.2
+4.2
+4.3
+4.3
+
+151
+153
+160
+167
+
+2.7
+2.7
+2.8
+2.9
+
+90
+90
+97
+98
+
+1.6
+1.6
+1.7
+1.7
+
+39
+39
+45
+51
+
+0.7
+0.7
+0.8
+0.9
+
+5
+5
+5
+5
+
+0.1
+0.1
+0.1
+0.1
+
+5
+5
+5
+5
+
+0.1
+0.1
+0.1
+0.1
+
+5
+5
+5
+5
+
+0.1
+0.1
+0.1
+0.1
+
+31
+
+BN
+BruttoMonatseinkommen
+(Bar- und Naturallohn einschliesslich
+sämtliche Zulagen wie Kinderzulagen
+und Nebenleistungen)
+
+32
+
+Ausgabe 2015
+Der Tarif B gilt für Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe
+leben und bei denen sich die Erwerbstätigkeit auf einen Ehegatten beschränkt.
+Gilt auch für eingetragene Partnerschaften.
+
+VERHEIRATETE
+Alleinverdiener
+0 Kinder
+
+1 Kind
+
+2 Kinder
+
+3 Kinder
+
+4 Kinder
+
+5 Kinder
+
+6 Kinder
+
+B0N
+
+B1N
+
+B2N
+
+B3N
+
+B4N
+
+B5N
+
+B6N
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+5801 – 5850
+5851 – 5900
+5901 – 5950
+5951 – 6000
+
+256
+264
+266
+274
+
+4.4
+4.5
+4.5
+4.6
+
+168
+176
+177
+185
+
+2.9
+3.0
+3.0
+3.1
+
+104
+105
+112
+119
+
+1.8
+1.8
+1.9
+2.0
+
+52
+52
+59
+59
+
+0.9
+0.9
+1.0
+1.0
+
+5
+11
+11
+23
+
+0.1
+0.2
+0.2
+0.4
+
+5
+5
+5
+5
+
+0.1
+0.1
+0.1
+0.1
+
+5
+5
+5
+5
+
+0.1
+0.1
+0.1
+0.1
+
+6001 – 6050
+6051 – 6100
+6101 – 6150
+6151 – 6200
+
+277
+285
+294
+296
+
+4.6
+4.7
+4.8
+4.8
+
+186
+194
+196
+203
+
+3.1
+3.2
+3.2
+3.3
+
+126
+127
+134
+135
+
+2.1
+2.1
+2.2
+2.2
+
+66
+66
+67
+74
+
+1.1
+1.1
+1.1
+1.2
+
+24
+24
+30
+30
+
+0.4
+0.4
+0.5
+0.5
+
+6
+6
+6
+6
+
+0.1
+0.1
+0.1
+0.1
+
+6
+6
+6
+6
+
+0.1
+0.1
+0.1
+0.1
+
+6201 – 6250
+6251 – 6300
+6301 – 6350
+6351 – 6400
+
+305
+313
+316
+325
+
+4.9
+5.0
+5.0
+5.1
+
+205
+213
+215
+223
+
+3.3
+3.4
+3.4
+3.5
+
+143
+144
+151
+153
+
+2.3
+2.3
+2.4
+2.4
+
+80
+81
+88
+89
+
+1.3
+1.3
+1.4
+1.4
+
+31
+37
+37
+38
+
+0.5
+0.6
+0.6
+0.6
+
+6
+6
+6
+6
+
+0.1
+0.1
+0.1
+0.1
+
+6
+6
+6
+6
+
+0.1
+0.1
+0.1
+0.1
+
+6401 – 6450
+6451 – 6500
+6501 – 6550
+6551 – 6600
+
+334
+336
+345
+348
+
+5.2
+5.2
+5.3
+5.3
+
+224
+233
+234
+243
+
+3.5
+3.6
+3.6
+3.7
+
+160
+161
+169
+170
+
+2.5
+2.5
+2.6
+2.6
+
+96
+97
+104
+105
+
+1.5
+1.5
+1.6
+1.6
+
+44
+45
+52
+52
+
+0.7
+0.7
+0.8
+0.8
+
+6
+6
+6
+6
+
+0.1
+0.1
+0.1
+0.1
+
+6
+6
+6
+6
+
+0.1
+0.1
+0.1
+0.1
+
+6601 – 6650
+6651 – 6700
+6701 – 6750
+6751 – 6800
+
+357
+367
+369
+379
+
+5.4
+5.5
+5.5
+5.6
+
+245
+253
+262
+264
+
+3.7
+3.8
+3.9
+3.9
+
+178
+180
+188
+189
+
+2.7
+2.7
+2.8
+2.8
+
+106
+120
+121
+128
+
+1.6
+1.8
+1.8
+1.9
+
+59
+60
+60
+67
+
+0.9
+0.9
+0.9
+1.0
+
+6
+20
+26
+27
+
+0.1
+0.3
+0.4
+0.4
+
+6
+6
+6
+6
+
+0.1
+0.1
+0.1
+0.1
+
+6801 – 6850
+6851 – 6900
+6901 – 6950
+6951 – 7000
+
+382
+391
+394
+404
+
+5.6
+5.7
+5.7
+5.8
+
+273
+275
+283
+285
+
+4.0
+4.0
+4.1
+4.1
+
+197
+199
+207
+209
+
+2.9
+2.9
+3.0
+3.0
+
+129
+137
+138
+139
+
+1.9
+2.0
+2.0
+2.0
+
+68
+68
+76
+83
+
+1.0
+1.0
+1.1
+1.2
+
+27
+27
+34
+34
+
+0.4
+0.4
+0.5
+0.5
+
+6
+6
+6
+6
+
+0.1
+0.1
+0.1
+0.1
+
+7001 – 7050
+7051 – 7100
+7101 – 7150
+7151 – 7200
+
+414
+417
+427
+430
+
+5.9
+5.9
+6.0
+6.0
+
+295
+304
+306
+315
+
+4.2
+4.3
+4.3
+4.4
+
+217
+219
+228
+229
+
+3.1
+3.1
+3.2
+3.2
+
+147
+155
+156
+157
+
+2.1
+2.2
+2.2
+2.2
+
+84
+91
+92
+93
+
+1.2
+1.3
+1.3
+1.3
+
+35
+35
+42
+50
+
+0.5
+0.5
+0.6
+0.7
+
+7
+7
+7
+7
+
+0.1
+0.1
+0.1
+0.1
+
+33
+
+BN
+BruttoMonatseinkommen
+(Bar- und Naturallohn einschliesslich
+sämtliche Zulagen wie Kinderzulagen
+und Nebenleistungen)
+
+34
+
+Ausgabe 2015
+Der Tarif B gilt für Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe
+leben und bei denen sich die Erwerbstätigkeit auf einen Ehegatten beschränkt.
+Gilt auch für eingetragene Partnerschaften.
+
+VERHEIRATETE
+Alleinverdiener
+0 Kinder
+
+1 Kind
+
+2 Kinder
+
+3 Kinder
+
+4 Kinder
+
+5 Kinder
+
+6 Kinder
+
+B0N
+
+B1N
+
+B2N
+
+B3N
+
+B4N
+
+B5N
+
+B6N
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+7201 – 7250
+7251 – 7300
+7301 – 7350
+7351 – 7400
+
+440
+451
+454
+464
+
+6.1
+6.2
+6.2
+6.3
+
+317
+327
+336
+339
+
+4.4
+4.5
+4.6
+4.6
+
+231
+240
+249
+250
+
+3.2
+3.3
+3.4
+3.4
+
+166
+174
+175
+177
+
+2.3
+2.4
+2.4
+2.4
+
+101
+101
+109
+110
+
+1.4
+1.4
+1.5
+1.5
+
+50
+50
+58
+59
+
+0.7
+0.7
+0.8
+0.8
+
+7
+7
+7
+7
+
+0.1
+0.1
+0.1
+0.1
+
+7401 – 7450
+7451 – 7500
+7501 – 7550
+7551 – 7600
+
+475
+478
+489
+499
+
+6.4
+6.4
+6.5
+6.6
+
+348
+351
+361
+371
+
+4.7
+4.7
+4.8
+4.9
+
+259
+261
+270
+272
+
+3.5
+3.5
+3.6
+3.6
+
+185
+186
+195
+196
+
+2.5
+2.5
+2.6
+2.6
+
+118
+127
+127
+136
+
+1.6
+1.7
+1.7
+1.8
+
+59
+67
+67
+68
+
+0.8
+0.9
+0.9
+0.9
+
+22
+22
+30
+30
+
+0.3
+0.3
+0.4
+0.4
+
+7601 – 7650
+7651 – 7700
+7701 – 7750
+7751 – 7800
+
+503
+514
+517
+528
+
+6.6
+6.7
+6.7
+6.8
+
+373
+383
+386
+396
+
+4.9
+5.0
+5.0
+5.1
+
+282
+283
+293
+295
+
+3.7
+3.7
+3.8
+3.8
+
+205
+207
+216
+217
+
+2.7
+2.7
+2.8
+2.8
+
+137
+138
+146
+147
+
+1.8
+1.8
+1.9
+1.9
+
+76
+84
+84
+85
+
+1.0
+1.1
+1.1
+1.1
+
+30
+30
+38
+38
+
+0.4
+0.4
+0.5
+0.5
+
+7801 – 7850
+7851 – 7900
+7901 – 7950
+7951 – 8000
+
+532
+543
+546
+558
+
+6.8
+6.9
+6.9
+7.0
+
+399
+409
+420
+422
+
+5.1
+5.2
+5.3
+5.3
+
+305
+307
+317
+319
+
+3.9
+3.9
+4.0
+4.0
+
+219
+228
+229
+239
+
+2.8
+2.9
+2.9
+3.0
+
+156
+157
+166
+167
+
+2.0
+2.0
+2.1
+2.1
+
+93
+94
+95
+103
+
+1.2
+1.2
+1.2
+1.3
+
+39
+47
+47
+55
+
+0.5
+0.6
+0.6
+0.7
+
+8001 – 8050
+8051 – 8100
+8101 – 8150
+8151 – 8200
+
+569
+573
+585
+588
+
+7.1
+7.1
+7.2
+7.2
+
+433
+444
+446
+457
+
+5.4
+5.5
+5.5
+5.6
+
+329
+331
+333
+343
+
+4.1
+4.1
+4.1
+4.2
+
+240
+250
+251
+261
+
+3.0
+3.1
+3.1
+3.2
+
+176
+177
+186
+188
+
+2.2
+2.2
+2.3
+2.3
+
+104
+113
+121
+122
+
+1.3
+1.4
+1.5
+1.5
+
+56
+56
+56
+65
+
+0.7
+0.7
+0.7
+0.8
+
+8201 – 8250
+8251 – 8300
+8301 – 8350
+8351 – 8400
+
+600
+604
+616
+619
+
+7.3
+7.3
+7.4
+7.4
+
+468
+471
+482
+485
+
+5.7
+5.7
+5.8
+5.8
+
+345
+355
+357
+360
+
+4.2
+4.3
+4.3
+4.3
+
+263
+273
+274
+284
+
+3.2
+3.3
+3.3
+3.4
+
+189
+198
+199
+209
+
+2.3
+2.4
+2.4
+2.5
+
+131
+132
+133
+142
+
+1.6
+1.6
+1.6
+1.7
+
+65
+66
+74
+83
+
+0.8
+0.8
+0.9
+1.0
+
+8401 – 8450
+8451 – 8500
+8501 – 8550
+8551 – 8600
+
+631
+635
+647
+651
+
+7.5
+7.5
+7.6
+7.6
+
+497
+500
+511
+523
+
+5.9
+5.9
+6.0
+6.1
+
+370
+372
+383
+385
+
+4.4
+4.4
+4.5
+4.5
+
+286
+296
+298
+308
+
+3.4
+3.5
+3.5
+3.6
+
+210
+220
+221
+222
+
+2.5
+2.6
+2.6
+2.6
+
+143
+152
+153
+154
+
+1.7
+1.8
+1.8
+1.8
+
+84
+84
+93
+94
+
+1.0
+1.0
+1.1
+1.1
+
+35
+
+BN
+BruttoMonatseinkommen
+(Bar- und Naturallohn einschliesslich
+sämtliche Zulagen wie Kinderzulagen
+und Nebenleistungen)
+
+36
+
+Ausgabe 2015
+Der Tarif B gilt für Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe
+leben und bei denen sich die Erwerbstätigkeit auf einen Ehegatten beschränkt.
+Gilt auch für eingetragene Partnerschaften.
+
+VERHEIRATETE
+Alleinverdiener
+0 Kinder
+
+1 Kind
+
+2 Kinder
+
+3 Kinder
+
+4 Kinder
+
+5 Kinder
+
+6 Kinder
+
+B0N
+
+B1N
+
+B2N
+
+B3N
+
+B4N
+
+B5N
+
+B6N
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+8601 – 8650
+8651 – 8700
+8701 – 8750
+8751 – 8800
+
+664
+667
+680
+693
+
+7.7
+7.7
+7.8
+7.9
+
+526
+537
+540
+552
+
+6.1
+6.2
+6.2
+6.3
+
+396
+399
+410
+421
+
+4.6
+4.6
+4.7
+4.8
+
+310
+320
+322
+324
+
+3.6
+3.7
+3.7
+3.7
+
+232
+234
+244
+245
+
+2.7
+2.7
+2.8
+2.8
+
+163
+164
+174
+175
+
+1.9
+1.9
+2.0
+2.0
+
+94
+104
+104
+105
+
+1.1
+1.2
+1.2
+1.2
+
+8801 – 8850
+8851 – 8900
+8901 – 8950
+8951 – 9000
+
+697
+710
+714
+726
+
+7.9
+8.0
+8.0
+8.1
+
+555
+568
+571
+583
+
+6.3
+6.4
+6.4
+6.5
+
+423
+434
+437
+448
+
+4.8
+4.9
+4.9
+5.0
+
+335
+337
+348
+350
+
+3.8
+3.8
+3.9
+3.9
+
+255
+257
+267
+269
+
+2.9
+2.9
+3.0
+3.0
+
+185
+186
+187
+197
+
+2.1
+2.1
+2.1
+2.2
+
+123
+124
+124
+134
+
+1.4
+1.4
+1.4
+1.5
+
+9001 – 9050
+9051 – 9100
+9101 – 9150
+9151 – 9200
+
+731
+744
+757
+761
+
+8.1
+8.2
+8.3
+8.3
+
+586
+598
+602
+614
+
+6.5
+6.6
+6.6
+6.7
+
+460
+462
+474
+477
+
+5.1
+5.1
+5.2
+5.2
+
+351
+363
+365
+376
+
+3.9
+4.0
+4.0
+4.1
+
+279
+281
+282
+293
+
+3.1
+3.1
+3.1
+3.2
+
+198
+208
+209
+211
+
+2.2
+2.3
+2.3
+2.3
+
+135
+136
+146
+146
+
+1.5
+1.5
+1.6
+1.6
+
+9201 – 9250
+9251 – 9300
+9301 – 9350
+9351 – 9400
+
+774
+779
+792
+796
+
+8.4
+8.4
+8.5
+8.5
+
+618
+630
+634
+646
+
+6.7
+6.8
+6.8
+6.9
+
+488
+491
+503
+515
+
+5.3
+5.3
+5.4
+5.5
+
+378
+380
+391
+403
+
+4.1
+4.1
+4.2
+4.3
+
+295
+306
+307
+318
+
+3.2
+3.3
+3.3
+3.4
+
+221
+222
+233
+234
+
+2.4
+2.4
+2.5
+2.5
+
+147
+157
+158
+168
+
+1.6
+1.7
+1.7
+1.8
+
+9401 – 9450
+9451 – 9500
+9501 – 9550
+9551 – 9600
+
+810
+814
+828
+833
+
+8.6
+8.6
+8.7
+8.7
+
+659
+663
+676
+679
+
+7.0
+7.0
+7.1
+7.1
+
+518
+530
+533
+545
+
+5.5
+5.6
+5.6
+5.7
+
+405
+407
+419
+421
+
+4.3
+4.3
+4.4
+4.4
+
+320
+322
+333
+335
+
+3.4
+3.4
+3.5
+3.5
+
+235
+246
+247
+258
+
+2.5
+2.6
+2.6
+2.7
+
+169
+170
+180
+181
+
+1.8
+1.8
+1.9
+1.9
+
+9601 – 9650
+9651 – 9700
+9701 – 9750
+9751 – 9800
+
+847
+851
+865
+869
+
+8.8
+8.8
+8.9
+8.9
+
+693
+706
+709
+723
+
+7.2
+7.3
+7.3
+7.4
+
+548
+561
+564
+576
+
+5.7
+5.8
+5.8
+5.9
+
+433
+435
+447
+449
+
+4.5
+4.5
+4.6
+4.6
+
+346
+348
+350
+361
+
+3.6
+3.6
+3.6
+3.7
+
+259
+270
+272
+273
+
+2.7
+2.8
+2.8
+2.8
+
+192
+193
+194
+205
+
+2.0
+2.0
+2.0
+2.1
+
+9801 – 9850
+9851 – 9900
+9901 – 9950
+9951 – 10000
+
+884
+888
+903
+907
+
+9.0
+9.0
+9.1
+9.1
+
+727
+740
+744
+758
+
+7.4
+7.5
+7.5
+7.6
+
+579
+592
+595
+608
+
+5.9
+6.0
+6.0
+6.1
+
+461
+464
+466
+478
+
+4.7
+4.7
+4.7
+4.8
+
+363
+375
+377
+379
+
+3.7
+3.8
+3.8
+3.8
+
+284
+286
+297
+299
+
+2.9
+2.9
+3.0
+3.0
+
+206
+217
+218
+219
+
+2.1
+2.2
+2.2
+2.2
+
+37
+
+BN
+BruttoMonatseinkommen
+(Bar- und Naturallohn einschliesslich
+sämtliche Zulagen wie Kinderzulagen
+und Nebenleistungen)
+
+Der Tarif B gilt für Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe
+leben und bei denen sich die Erwerbstätigkeit auf einen Ehegatten beschränkt.
+Gilt auch für eingetragene Partnerschaften.
+
+VERHEIRATETE
+Alleinverdiener
+0 Kinder
+
+1 Kind
+
+2 Kinder
+
+3 Kinder
+
+4 Kinder
+
+5 Kinder
+
+6 Kinder
+
+B0N
+
+B1N
+
+B2N
+
+B3N
+
+B4N
+
+B5N
+
+B6N
+
+CHF
+
+38
+
+Ausgabe 2015
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+10001 – 10500
+10501 – 11000
+11001 – 11500
+11501 – 12000
+
+9.4
+9.9
+10.4
+10.8
+
+7.9
+8.4
+8.9
+9.4
+
+6.4
+7.0
+7.5
+8.0
+
+5.0
+5.5
+6.1
+6.7
+
+4.1
+4.5
+4.9
+5.4
+
+3.2
+3.6
+4.1
+4.5
+
+2.5
+2.9
+3.3
+3.7
+
+12001 – 12500
+12501 – 13000
+13001 – 13500
+13501 – 14000
+
+11.3
+11.7
+12.2
+12.6
+
+9.9
+10.3
+10.8
+11.3
+
+8.5
+9.0
+9.5
+9.9
+
+7.2
+7.7
+8.2
+8.7
+
+5.9
+6.4
+6.9
+7.4
+
+4.8
+5.3
+5.7
+6.2
+
+4.1
+4.4
+4.8
+5.2
+
+14001 – 14500
+14501 – 15000
+15001 – 15500
+15501 – 16000
+
+13.1
+13.5
+14.0
+14.5
+
+11.7
+12.1
+12.6
+13.1
+
+10.4
+10.8
+11.3
+11.7
+
+9.1
+9.6
+10.0
+10.5
+
+7.9
+8.4
+8.8
+9.3
+
+6.7
+7.2
+7.7
+8.1
+
+5.6
+6.1
+6.6
+7.0
+
+16001 – 16500
+16501 – 17000
+17001 – 17500
+17501 – 18000
+
+15.0
+15.4
+15.8
+16.2
+
+13.6
+14.0
+14.5
+14.9
+
+12.2
+12.7
+13.2
+13.7
+
+10.9
+11.4
+11.9
+12.4
+
+9.7
+10.2
+10.6
+11.1
+
+8.6
+9.0
+9.5
+9.9
+
+7.5
+7.9
+8.4
+8.8
+
+18001 – 18500
+18501 – 19000
+19001 – 19500
+19501 – 20000
+
+16.6
+16.9
+17.2
+17.5
+
+15.3
+15.7
+16.1
+16.4
+
+14.1
+14.5
+14.9
+15.3
+
+12.8
+13.3
+13.7
+14.1
+
+11.6
+12.1
+12.5
+13.0
+
+10.4
+10.9
+11.4
+11.8
+
+9.3
+9.7
+10.2
+10.7
+
+20001 – 20500
+20501 – 21000
+21001 – 21500
+21501 – 22000
+
+17.8
+18.1
+18.4
+18.7
+
+16.7
+17.0
+17.3
+17.6
+
+15.6
+15.9
+16.3
+16.6
+
+14.5
+14.9
+15.2
+15.5
+
+13.4
+13.8
+14.1
+14.5
+
+12.3
+12.7
+13.1
+13.5
+
+11.2
+11.6
+12.0
+12.4
+
+22001 – 22500
+22501 – 23000
+23001 – 23500
+23501 – 24000
+
+19.0
+19.2
+19.4
+19.7
+
+17.9
+18.2
+18.4
+18.7
+
+16.9
+17.2
+17.4
+17.7
+
+15.9
+16.1
+16.5
+16.8
+
+14.8
+15.2
+15.5
+15.8
+
+13.8
+14.2
+14.5
+14.8
+
+12.8
+13.2
+13.5
+13.9
+
+39
+
+BN
+BruttoMonatseinkommen
+(Bar- und Naturallohn einschliesslich
+sämtliche Zulagen wie Kinderzulagen
+und Nebenleistungen)
+
+Der Tarif B gilt für Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe
+leben und bei denen sich die Erwerbstätigkeit auf einen Ehegatten beschränkt.
+Gilt auch für eingetragene Partnerschaften.
+
+VERHEIRATETE
+Alleinverdiener
+0 Kinder
+
+1 Kind
+
+2 Kinder
+
+3 Kinder
+
+4 Kinder
+
+5 Kinder
+
+6 Kinder
+
+B0N
+
+B1N
+
+B2N
+
+B3N
+
+B4N
+
+B5N
+
+B6N
+
+CHF
+
+40
+
+Ausgabe 2015
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+24001 – 24500
+24501 – 25000
+25001 – 25500
+25501 – 26000
+
+19.9
+20.1
+20.3
+20.5
+
+18.9
+19.2
+19.4
+19.6
+
+18.0
+18.2
+18.5
+18.7
+
+17.0
+17.3
+17.6
+17.8
+
+16.1
+16.4
+16.7
+16.9
+
+15.1
+15.4
+15.7
+16.0
+
+14.2
+14.5
+14.8
+15.1
+
+26001 – 26500
+26501 – 27000
+27001 – 27500
+27501 – 28000
+
+20.7
+20.9
+21.1
+21.2
+
+19.8
+20.0
+20.2
+20.4
+
+18.9
+19.2
+19.4
+19.6
+
+18.1
+18.3
+18.5
+18.7
+
+17.2
+17.4
+17.7
+17.9
+
+16.3
+16.6
+16.8
+17.1
+
+15.4
+15.7
+16.0
+16.2
+
+28001 – 28500
+28501 – 29000
+29001 – 29500
+29501 – 30000
+
+21.4
+21.6
+21.7
+21.9
+
+20.6
+20.8
+20.9
+21.1
+
+19.8
+19.9
+20.1
+20.3
+
+18.9
+19.1
+19.3
+19.5
+
+18.1
+18.3
+18.5
+18.7
+
+17.3
+17.5
+17.7
+18.0
+
+16.5
+16.7
+17.0
+17.2
+
+41
+
+CN
+BruttoMonatseinkommen
+(Bar- und Naturallohn einschliesslich
+sämtliche Zulagen wie Kinderzulagen
+und Nebenleistungen)
+
+Der Tarif C gilt für Ehepaare, die in rechtlich und tatsächlich ungetrennter
+Ehe leben, und bei welchen beide Ehegatten erwerbstätig sind. Der Tarif C
+wird auch angewandt bei eingetragenen Partnerschaften.
+
+VERHEIRATETE
+Doppelverdiener
+0 Kinder
+
+1 Kind
+
+2 Kinder
+
+3 Kinder
+
+4 Kinder
+
+5 Kinder
+
+6 Kinder
+
+C0N
+
+C1N
+
+C2N
+
+C3N
+
+C4N
+
+C5N
+
+C6N
+
+CHF
+
+42
+
+Ausgabe 2015
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+0 – 250
+251 – 300
+301 – 350
+351 – 400
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+401 – 450
+451 – 500
+501 – 550
+551 – 600
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+601 – 650
+651 – 700
+701 – 750
+751 – 800
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+801 – 850
+851 – 900
+901 – 950
+951 – 1000
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+1001 – 1050
+1051 – 1100
+1101 – 1150
+1151 – 1200
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+1201 – 1250
+1251 – 1300
+1301 – 1350
+1351 – 1400
+
+2
+3
+3
+5
+
+0.3
+0.3
+0.4
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+1401 – 1450
+1451 – 1500
+1501 – 1550
+1551 – 1600
+
+11
+13
+15
+17
+
+0.8
+0.9
+1.0
+1.1
+
+2
+2
+3
+3
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+0.2
+0.2
+
+%
+
+43
+
+CN
+BruttoMonatseinkommen
+(Bar- und Naturallohn einschliesslich
+sämtliche Zulagen wie Kinderzulagen
+und Nebenleistungen)
+
+44
+
+Ausgabe 2015
+Der Tarif C gilt für Ehepaare, die in rechtlich und tatsächlich ungetrennter
+Ehe leben, und bei welchen beide Ehegatten erwerbstätig sind. Der Tarif C
+wird auch angewandt bei eingetragenen Partnerschaften.
+
+VERHEIRATETE
+Doppelverdiener
+0 Kinder
+
+1 Kind
+
+2 Kinder
+
+3 Kinder
+
+4 Kinder
+
+5 Kinder
+
+6 Kinder
+
+C0N
+
+C1N
+
+C2N
+
+C3N
+
+C4N
+
+C5N
+
+C6N
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+1601 – 1650
+1651 – 1700
+1701 – 1750
+1751 – 1800
+
+19
+23
+25
+28
+
+1.2
+1.4
+1.5
+1.6
+
+3
+5
+5
+7
+
+0.2
+0.3
+0.3
+0.4
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+1801 – 1850
+1851 – 1900
+1901 – 1950
+1951 – 2000
+
+31
+33
+36
+41
+
+1.7
+1.8
+1.9
+2.1
+
+12
+15
+15
+17
+
+0.7
+0.8
+0.8
+0.9
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2001 – 2050
+2051 – 2100
+2101 – 2150
+2151 – 2200
+
+44
+47
+51
+54
+
+2.2
+2.3
+2.4
+2.5
+
+20
+22
+25
+28
+
+1.0
+1.1
+1.2
+1.3
+
+4
+4
+4
+6
+
+0.2
+0.2
+0.2
+0.3
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2201 – 2250
+2251 – 2300
+2301 – 2350
+2351 – 2400
+
+60
+63
+67
+71
+
+2.7
+2.8
+2.9
+3.0
+
+31
+34
+34
+40
+
+1.4
+1.5
+1.5
+1.7
+
+13
+13
+16
+16
+
+0.6
+0.6
+0.7
+0.7
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2401 – 2450
+2451 – 2500
+2501 – 2550
+2551 – 2600
+
+75
+79
+83
+87
+
+3.1
+3.2
+3.3
+3.4
+
+43
+47
+50
+54
+
+1.8
+1.9
+2.0
+2.1
+
+19
+19
+25
+28
+
+0.8
+0.8
+1.0
+1.1
+
+2
+4
+5
+5
+
+0.2
+0.2
+0.2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2601 – 2650
+2651 – 2700
+2701 – 2750
+2751 – 2800
+
+91
+93
+98
+102
+
+3.5
+3.5
+3.6
+3.7
+
+60
+64
+65
+69
+
+2.3
+2.4
+2.4
+2.5
+
+28
+32
+35
+38
+
+1.1
+1.2
+1.3
+1.4
+
+13
+13
+16
+16
+
+0.5
+0.5
+0.6
+0.6
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2801 – 2850
+2851 – 2900
+2901 – 2950
+2951 – 3000
+
+107
+112
+114
+119
+
+3.8
+3.9
+3.9
+4.0
+
+73
+77
+81
+86
+
+2.6
+2.7
+2.8
+2.9
+
+42
+46
+49
+50
+
+1.5
+1.6
+1.7
+1.7
+
+19
+20
+23
+26
+
+0.7
+0.7
+0.8
+0.9
+
+2
+2
+5
+5
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+0.2
+0.2
+
+CHF
+
+%
+
+CHF
+
+%
+
+45
+
+CN
+BruttoMonatseinkommen
+(Bar- und Naturallohn einschliesslich
+sämtliche Zulagen wie Kinderzulagen
+und Nebenleistungen)
+
+46
+
+Ausgabe 2015
+Der Tarif C gilt für Ehepaare, die in rechtlich und tatsächlich ungetrennter
+Ehe leben, und bei welchen beide Ehegatten erwerbstätig sind. Der Tarif C
+wird auch angewandt bei eingetragenen Partnerschaften.
+
+VERHEIRATETE
+Doppelverdiener
+0 Kinder
+
+1 Kind
+
+2 Kinder
+
+3 Kinder
+
+4 Kinder
+
+5 Kinder
+
+6 Kinder
+
+C0N
+
+C1N
+
+C2N
+
+C3N
+
+C4N
+
+C5N
+
+C6N
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+3001 – 3050
+3051 – 3100
+3101 – 3150
+3151 – 3200
+
+124
+129
+137
+142
+
+4.1
+4.2
+4.4
+4.5
+
+90
+92
+96
+101
+
+3.0
+3.0
+3.1
+3.2
+
+54
+61
+65
+69
+
+1.8
+2.0
+2.1
+2.2
+
+30
+30
+34
+34
+
+1.0
+1.0
+1.1
+1.1
+
+6
+12
+15
+15
+
+0.2
+0.4
+0.5
+0.5
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3201 – 3250
+3251 – 3300
+3301 – 3350
+3351 – 3400
+
+148
+153
+156
+162
+
+4.6
+4.7
+4.7
+4.8
+
+106
+108
+113
+118
+
+3.3
+3.3
+3.4
+3.5
+
+70
+75
+79
+84
+
+2.2
+2.3
+2.4
+2.5
+
+41
+42
+46
+50
+
+1.3
+1.3
+1.4
+1.5
+
+19
+19
+23
+27
+
+0.6
+0.6
+0.7
+0.8
+
+3
+3
+3
+6
+
+0.1
+0.1
+0.1
+0.2
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3401 – 3450
+3451 – 3500
+3501 – 3550
+3551 – 3600
+
+167
+173
+179
+185
+
+4.9
+5.0
+5.1
+5.2
+
+123
+128
+133
+135
+
+3.6
+3.7
+3.8
+3.8
+
+89
+90
+95
+100
+
+2.6
+2.6
+2.7
+2.8
+
+54
+59
+63
+67
+
+1.6
+1.7
+1.8
+1.9
+
+27
+31
+31
+35
+
+0.8
+0.9
+0.9
+1.0
+
+6
+13
+14
+14
+
+0.2
+0.4
+0.4
+0.4
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3601 – 3650
+3651 – 3700
+3701 – 3750
+3751 – 3800
+
+188
+194
+201
+207
+
+5.2
+5.3
+5.4
+5.5
+
+141
+147
+152
+158
+
+3.9
+4.0
+4.1
+4.2
+
+105
+106
+111
+117
+
+2.9
+2.9
+3.0
+3.1
+
+68
+73
+78
+83
+
+1.9
+2.0
+2.1
+2.2
+
+39
+44
+44
+49
+
+1.1
+1.2
+1.2
+1.3
+
+18
+18
+22
+26
+
+0.5
+0.5
+0.6
+0.7
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3801 – 3850
+3851 – 3900
+3901 – 3950
+3951 – 4000
+
+214
+217
+223
+230
+
+5.6
+5.6
+5.7
+5.8
+
+160
+166
+172
+174
+
+4.2
+4.3
+4.4
+4.4
+
+122
+127
+129
+135
+
+3.2
+3.3
+3.3
+3.4
+
+87
+89
+94
+99
+
+2.3
+2.3
+2.4
+2.5
+
+53
+58
+62
+67
+
+1.4
+1.5
+1.6
+1.7
+
+26
+31
+31
+35
+
+0.7
+0.8
+0.8
+0.9
+
+3
+11
+11
+15
+
+0.1
+0.3
+0.3
+0.4
+
+4001 – 4050
+4051 – 4100
+4101 – 4150
+4151 – 4200
+
+237
+244
+251
+258
+
+5.9
+6.0
+6.1
+6.2
+
+181
+187
+189
+196
+
+4.5
+4.6
+4.6
+4.7
+
+140
+146
+152
+154
+
+3.5
+3.6
+3.7
+3.7
+
+104
+105
+111
+112
+
+2.6
+2.6
+2.7
+2.7
+
+68
+73
+78
+79
+
+1.7
+1.8
+1.9
+1.9
+
+40
+40
+45
+50
+
+1.0
+1.0
+1.1
+1.2
+
+16
+20
+20
+25
+
+0.4
+0.5
+0.5
+0.6
+
+4201 – 4250
+4251 – 4300
+4301 – 4350
+4351 – 4400
+
+261
+269
+276
+284
+
+6.2
+6.3
+6.4
+6.5
+
+202
+209
+211
+218
+
+4.8
+4.9
+4.9
+5.0
+
+160
+166
+168
+175
+
+3.8
+3.9
+3.9
+4.0
+
+118
+123
+129
+135
+
+2.8
+2.9
+3.0
+3.1
+
+84
+89
+90
+96
+
+2.0
+2.1
+2.1
+2.2
+
+50
+55
+60
+65
+
+1.2
+1.3
+1.4
+1.5
+
+25
+29
+30
+35
+
+0.6
+0.7
+0.7
+0.8
+
+47
+
+CN
+BruttoMonatseinkommen
+(Bar- und Naturallohn einschliesslich
+sämtliche Zulagen wie Kinderzulagen
+und Nebenleistungen)
+
+48
+
+Ausgabe 2015
+Der Tarif C gilt für Ehepaare, die in rechtlich und tatsächlich ungetrennter
+Ehe leben, und bei welchen beide Ehegatten erwerbstätig sind. Der Tarif C
+wird auch angewandt bei eingetragenen Partnerschaften.
+
+VERHEIRATETE
+Doppelverdiener
+0 Kinder
+
+1 Kind
+
+2 Kinder
+
+3 Kinder
+
+4 Kinder
+
+5 Kinder
+
+6 Kinder
+
+C0N
+
+C1N
+
+C2N
+
+C3N
+
+C4N
+
+C5N
+
+C6N
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+4401 – 4450
+4451 – 4500
+4501 – 4550
+4551 – 4600
+
+292
+299
+303
+311
+
+6.6
+6.7
+6.7
+6.8
+
+225
+232
+239
+247
+
+5.1
+5.2
+5.3
+5.4
+
+181
+183
+190
+192
+
+4.1
+4.1
+4.2
+4.2
+
+137
+143
+149
+155
+
+3.1
+3.2
+3.3
+3.4
+
+101
+102
+108
+114
+
+2.3
+2.3
+2.4
+2.5
+
+66
+71
+76
+77
+
+1.5
+1.6
+1.7
+1.7
+
+35
+40
+45
+45
+
+0.8
+0.9
+1.0
+1.0
+
+4601 – 4650
+4651 – 4700
+4701 – 4750
+4751 – 4800
+
+319
+327
+335
+343
+
+6.9
+7.0
+7.1
+7.2
+
+254
+257
+264
+272
+
+5.5
+5.5
+5.6
+5.7
+
+198
+205
+212
+214
+
+4.3
+4.4
+4.5
+4.5
+
+157
+163
+170
+171
+
+3.4
+3.5
+3.6
+3.6
+
+115
+121
+127
+133
+
+2.5
+2.6
+2.7
+2.8
+
+83
+88
+89
+95
+
+1.8
+1.9
+1.9
+2.0
+
+50
+51
+61
+62
+
+1.1
+1.1
+1.3
+1.3
+
+4801 – 4850
+4851 – 4900
+4901 – 4950
+4951 – 5000
+
+352
+355
+364
+373
+
+7.3
+7.3
+7.4
+7.5
+
+279
+287
+295
+298
+
+5.8
+5.9
+6.0
+6.0
+
+221
+229
+236
+238
+
+4.6
+4.7
+4.8
+4.8
+
+178
+180
+187
+194
+
+3.7
+3.7
+3.8
+3.9
+
+135
+141
+147
+149
+
+2.8
+2.9
+3.0
+3.0
+
+101
+102
+108
+109
+
+2.1
+2.1
+2.2
+2.2
+
+67
+68
+73
+79
+
+1.4
+1.4
+1.5
+1.6
+
+5001 – 5050
+5051 – 5100
+5101 – 5150
+5151 – 5200
+
+381
+390
+394
+403
+
+7.6
+7.7
+7.7
+7.8
+
+306
+314
+322
+331
+
+6.1
+6.2
+6.3
+6.4
+
+246
+248
+256
+263
+
+4.9
+4.9
+5.0
+5.1
+
+195
+203
+210
+217
+
+3.9
+4.0
+4.1
+4.2
+
+155
+162
+164
+170
+
+3.1
+3.2
+3.2
+3.3
+
+115
+121
+128
+129
+
+2.3
+2.4
+2.5
+2.5
+
+80
+86
+92
+93
+
+1.6
+1.7
+1.8
+1.8
+
+5201 – 5250
+5251 – 5300
+5301 – 5350
+5351 – 5400
+
+412
+422
+431
+435
+
+7.9
+8.0
+8.1
+8.1
+
+339
+348
+356
+360
+
+6.5
+6.6
+6.7
+6.7
+
+266
+274
+282
+290
+
+5.1
+5.2
+5.3
+5.4
+
+219
+226
+234
+236
+
+4.2
+4.3
+4.4
+4.4
+
+177
+179
+186
+188
+
+3.4
+3.4
+3.5
+3.5
+
+135
+142
+143
+150
+
+2.6
+2.7
+2.7
+2.8
+
+99
+100
+106
+112
+
+1.9
+1.9
+2.0
+2.1
+
+5401 – 5450
+5451 – 5500
+5501 – 5550
+5551 – 5600
+
+444
+454
+458
+468
+
+8.2
+8.3
+8.3
+8.4
+
+368
+377
+381
+390
+
+6.8
+6.9
+6.9
+7.0
+
+298
+301
+309
+317
+
+5.5
+5.5
+5.6
+5.7
+
+244
+246
+254
+256
+
+4.5
+4.5
+4.6
+4.6
+
+195
+202
+204
+211
+
+3.6
+3.7
+3.7
+3.8
+
+157
+158
+165
+167
+
+2.9
+2.9
+3.0
+3.0
+
+113
+120
+121
+128
+
+2.1
+2.2
+2.2
+2.3
+
+5601 – 5650
+5651 – 5700
+5701 – 5750
+5751 – 5800
+
+472
+482
+486
+496
+
+8.4
+8.5
+8.5
+8.6
+
+399
+402
+412
+415
+
+7.1
+7.1
+7.2
+7.2
+
+320
+329
+337
+340
+
+5.7
+5.8
+5.9
+5.9
+
+264
+266
+274
+277
+
+4.7
+4.7
+4.8
+4.8
+
+213
+221
+223
+231
+
+3.8
+3.9
+3.9
+4.0
+
+168
+175
+183
+184
+
+3.0
+3.1
+3.2
+3.2
+
+129
+136
+137
+144
+
+2.3
+2.4
+2.4
+2.5
+
+49
+
+CN
+BruttoMonatseinkommen
+(Bar- und Naturallohn einschliesslich
+sämtliche Zulagen wie Kinderzulagen
+und Nebenleistungen)
+
+50
+
+Ausgabe 2015
+Der Tarif C gilt für Ehepaare, die in rechtlich und tatsächlich ungetrennter
+Ehe leben, und bei welchen beide Ehegatten erwerbstätig sind. Der Tarif C
+wird auch angewandt bei eingetragenen Partnerschaften.
+
+VERHEIRATETE
+Doppelverdiener
+0 Kinder
+
+1 Kind
+
+2 Kinder
+
+3 Kinder
+
+4 Kinder
+
+5 Kinder
+
+6 Kinder
+
+C0N
+
+C1N
+
+C2N
+
+C3N
+
+C4N
+
+C5N
+
+C6N
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+5801 – 5850
+5851 – 5900
+5901 – 5950
+5951 – 6000
+
+500
+511
+521
+525
+
+8.6
+8.7
+8.8
+8.8
+
+425
+434
+438
+448
+
+7.3
+7.4
+7.4
+7.5
+
+349
+352
+361
+370
+
+6.0
+6.0
+6.1
+6.2
+
+285
+287
+296
+298
+
+4.9
+4.9
+5.0
+5.0
+
+233
+240
+248
+250
+
+4.0
+4.1
+4.2
+4.2
+
+186
+193
+201
+203
+
+3.2
+3.3
+3.4
+3.4
+
+145
+152
+154
+161
+
+2.5
+2.6
+2.6
+2.7
+
+6001 – 6050
+6051 – 6100
+6101 – 6150
+6151 – 6200
+
+536
+540
+551
+555
+
+8.9
+8.9
+9.0
+9.0
+
+451
+461
+471
+475
+
+7.5
+7.6
+7.7
+7.7
+
+373
+382
+392
+395
+
+6.2
+6.3
+6.4
+6.4
+
+307
+309
+318
+321
+
+5.1
+5.1
+5.2
+5.2
+
+259
+261
+269
+271
+
+4.3
+4.3
+4.4
+4.4
+
+204
+212
+214
+222
+
+3.4
+3.5
+3.5
+3.6
+
+162
+170
+171
+179
+
+2.7
+2.8
+2.8
+2.9
+
+6201 – 6250
+6251 – 6300
+6301 – 6350
+6351 – 6400
+
+566
+571
+581
+586
+
+9.1
+9.1
+9.2
+9.2
+
+485
+489
+499
+503
+
+7.8
+7.8
+7.9
+7.9
+
+404
+414
+417
+427
+
+6.5
+6.6
+6.6
+6.7
+
+329
+332
+341
+350
+
+5.3
+5.3
+5.4
+5.5
+
+280
+282
+284
+293
+
+4.5
+4.5
+4.5
+4.6
+
+230
+232
+240
+242
+
+3.7
+3.7
+3.8
+3.8
+
+180
+188
+189
+197
+
+2.9
+3.0
+3.0
+3.1
+
+6401 – 6450
+6451 – 6500
+6501 – 6550
+6551 – 6600
+
+597
+602
+613
+618
+
+9.3
+9.3
+9.4
+9.4
+
+514
+518
+528
+532
+
+8.0
+8.0
+8.1
+8.1
+
+430
+440
+450
+453
+
+6.7
+6.8
+6.9
+6.9
+
+353
+362
+365
+374
+
+5.5
+5.6
+5.6
+5.7
+
+295
+304
+306
+315
+
+4.6
+4.7
+4.7
+4.8
+
+250
+252
+261
+263
+
+3.9
+3.9
+4.0
+4.0
+
+199
+207
+208
+216
+
+3.1
+3.2
+3.2
+3.3
+
+6601 – 6650
+6651 – 6700
+6701 – 6750
+6751 – 6800
+
+629
+634
+645
+650
+
+9.5
+9.5
+9.6
+9.6
+
+543
+554
+558
+569
+
+8.2
+8.3
+8.3
+8.4
+
+463
+467
+477
+481
+
+7.0
+7.0
+7.1
+7.1
+
+384
+387
+396
+406
+
+5.8
+5.8
+5.9
+6.0
+
+318
+327
+329
+338
+
+4.8
+4.9
+4.9
+5.0
+
+271
+273
+282
+284
+
+4.1
+4.1
+4.2
+4.2
+
+218
+226
+228
+230
+
+3.3
+3.4
+3.4
+3.4
+
+6801 – 6850
+6851 – 6900
+6901 – 6950
+6951 – 7000
+
+662
+666
+678
+683
+
+9.7
+9.7
+9.8
+9.8
+
+573
+584
+588
+599
+
+8.4
+8.5
+8.5
+8.6
+
+491
+501
+505
+516
+
+7.2
+7.3
+7.3
+7.4
+
+409
+419
+422
+432
+
+6.0
+6.1
+6.1
+6.2
+
+341
+350
+353
+355
+
+5.0
+5.1
+5.1
+5.1
+
+293
+295
+304
+306
+
+4.3
+4.3
+4.4
+4.4
+
+238
+240
+249
+251
+
+3.5
+3.5
+3.6
+3.6
+
+7001 – 7050
+7051 – 7100
+7101 – 7150
+7151 – 7200
+
+695
+700
+712
+717
+
+9.9
+9.9
+10.0
+10.0
+
+604
+615
+619
+631
+
+8.6
+8.7
+8.7
+8.8
+
+519
+530
+534
+545
+
+7.4
+7.5
+7.5
+7.6
+
+442
+445
+456
+459
+
+6.3
+6.3
+6.4
+6.4
+
+365
+374
+377
+380
+
+5.2
+5.3
+5.3
+5.3
+
+309
+318
+320
+330
+
+4.4
+4.5
+4.5
+4.6
+
+259
+268
+270
+272
+
+3.7
+3.8
+3.8
+3.8
+
+51
+
+CN
+BruttoMonatseinkommen
+(Bar- und Naturallohn einschliesslich
+sämtliche Zulagen wie Kinderzulagen
+und Nebenleistungen)
+
+52
+
+Ausgabe 2015
+Der Tarif C gilt für Ehepaare, die in rechtlich und tatsächlich ungetrennter
+Ehe leben, und bei welchen beide Ehegatten erwerbstätig sind. Der Tarif C
+wird auch angewandt bei eingetragenen Partnerschaften.
+
+VERHEIRATETE
+Doppelverdiener
+0 Kinder
+
+1 Kind
+
+2 Kinder
+
+3 Kinder
+
+4 Kinder
+
+5 Kinder
+
+6 Kinder
+
+C0N
+
+C1N
+
+C2N
+
+C3N
+
+C4N
+
+C5N
+
+C6N
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+7201 – 7250
+7251 – 7300
+7301 – 7350
+7351 – 7400
+
+729
+734
+747
+752
+
+10.1
+10.1
+10.2
+10.2
+
+635
+647
+651
+663
+
+8.8
+8.9
+8.9
+9.0
+
+549
+560
+571
+575
+
+7.6
+7.7
+7.8
+7.8
+
+469
+472
+483
+494
+
+6.5
+6.5
+6.6
+6.7
+
+390
+392
+402
+405
+
+5.4
+5.4
+5.5
+5.5
+
+332
+341
+344
+354
+
+4.6
+4.7
+4.7
+4.8
+
+281
+283
+293
+295
+
+3.9
+3.9
+4.0
+4.0
+
+7401 – 7450
+7451 – 7500
+7501 – 7550
+7551 – 7600
+
+757
+769
+775
+787
+
+10.2
+10.3
+10.3
+10.4
+
+668
+680
+692
+696
+
+9.0
+9.1
+9.2
+9.2
+
+586
+590
+602
+606
+
+7.9
+7.9
+8.0
+8.0
+
+497
+508
+511
+522
+
+6.7
+6.8
+6.8
+6.9
+
+415
+426
+428
+439
+
+5.6
+5.7
+5.7
+5.8
+
+356
+358
+368
+371
+
+4.8
+4.8
+4.9
+4.9
+
+304
+306
+316
+318
+
+4.1
+4.1
+4.2
+4.2
+
+7601 – 7650
+7651 – 7700
+7701 – 7750
+7751 – 7800
+
+793
+805
+811
+824
+
+10.4
+10.5
+10.5
+10.6
+
+701
+713
+718
+730
+
+9.2
+9.3
+9.3
+9.4
+
+617
+621
+633
+637
+
+8.1
+8.1
+8.2
+8.2
+
+533
+537
+548
+552
+
+7.0
+7.0
+7.1
+7.1
+
+442
+452
+463
+466
+
+5.8
+5.9
+6.0
+6.0
+
+381
+383
+393
+396
+
+5.0
+5.0
+5.1
+5.1
+
+327
+330
+339
+342
+
+4.3
+4.3
+4.4
+4.4
+
+7801 – 7850
+7851 – 7900
+7901 – 7950
+7951 – 8000
+
+829
+834
+847
+853
+
+10.6
+10.6
+10.7
+10.7
+
+735
+748
+752
+765
+
+9.4
+9.5
+9.5
+9.6
+
+649
+653
+665
+677
+
+8.3
+8.3
+8.4
+8.5
+
+563
+567
+578
+582
+
+7.2
+7.2
+7.3
+7.3
+
+477
+480
+491
+502
+
+6.1
+6.1
+6.2
+6.3
+
+406
+409
+420
+422
+
+5.2
+5.2
+5.3
+5.3
+
+344
+354
+356
+366
+
+4.4
+4.5
+4.5
+4.6
+
+8001 – 8050
+8051 – 8100
+8101 – 8150
+8151 – 8200
+
+866
+872
+885
+891
+
+10.8
+10.8
+10.9
+10.9
+
+770
+783
+788
+801
+
+9.6
+9.7
+9.7
+9.8
+
+682
+694
+698
+703
+
+8.5
+8.6
+8.6
+8.6
+
+593
+597
+609
+613
+
+7.4
+7.4
+7.5
+7.5
+
+505
+516
+520
+531
+
+6.3
+6.4
+6.4
+6.5
+
+433
+436
+438
+449
+
+5.4
+5.4
+5.4
+5.5
+
+369
+379
+381
+384
+
+4.6
+4.7
+4.7
+4.7
+
+8201 – 8250
+8251 – 8300
+8301 – 8350
+8351 – 8400
+
+904
+910
+924
+929
+
+11.0
+11.0
+11.1
+11.1
+
+806
+819
+824
+829
+
+9.8
+9.9
+9.9
+9.9
+
+715
+728
+732
+737
+
+8.7
+8.8
+8.8
+8.8
+
+625
+637
+641
+644
+
+7.6
+7.7
+7.7
+7.7
+
+534
+546
+549
+561
+
+6.5
+6.6
+6.6
+6.7
+
+452
+463
+466
+477
+
+5.5
+5.6
+5.6
+5.7
+
+394
+397
+407
+410
+
+4.8
+4.8
+4.9
+4.9
+
+8401 – 8450
+8451 – 8500
+8501 – 8550
+8551 – 8600
+
+935
+949
+954
+968
+
+11.1
+11.2
+11.2
+11.3
+
+842
+847
+861
+866
+
+10.0
+10.0
+10.1
+10.1
+
+749
+762
+767
+771
+
+8.9
+9.0
+9.0
+9.0
+
+657
+669
+673
+686
+
+7.8
+7.9
+7.9
+8.0
+
+564
+576
+588
+591
+
+6.7
+6.8
+6.9
+6.9
+
+480
+491
+494
+505
+
+5.7
+5.8
+5.8
+5.9
+
+421
+423
+434
+437
+
+5.0
+5.0
+5.1
+5.1
+
+53
+
+CN
+BruttoMonatseinkommen
+(Bar- und Naturallohn einschliesslich
+sämtliche Zulagen wie Kinderzulagen
+und Nebenleistungen)
+
+54
+
+Ausgabe 2015
+Der Tarif C gilt für Ehepaare, die in rechtlich und tatsächlich ungetrennter
+Ehe leben, und bei welchen beide Ehegatten erwerbstätig sind. Der Tarif C
+wird auch angewandt bei eingetragenen Partnerschaften.
+
+VERHEIRATETE
+Doppelverdiener
+0 Kinder
+
+1 Kind
+
+2 Kinder
+
+3 Kinder
+
+4 Kinder
+
+5 Kinder
+
+6 Kinder
+
+C0N
+
+C1N
+
+C2N
+
+C3N
+
+C4N
+
+C5N
+
+C6N
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+8601 – 8650
+8651 – 8700
+8701 – 8750
+8751 – 8800
+
+974
+988
+994
+1009
+
+11.3
+11.4
+11.4
+11.5
+
+879
+884
+898
+903
+
+10.2
+10.2
+10.3
+10.3
+
+784
+789
+802
+807
+
+9.1
+9.1
+9.2
+9.2
+
+690
+702
+706
+719
+
+8.0
+8.1
+8.1
+8.2
+
+603
+607
+619
+623
+
+7.0
+7.0
+7.1
+7.1
+
+508
+520
+532
+535
+
+5.9
+6.0
+6.1
+6.1
+
+439
+451
+453
+465
+
+5.1
+5.2
+5.2
+5.3
+
+8801 – 8850
+8851 – 8900
+8901 – 8950
+8951 – 9000
+
+1014
+1020
+1035
+1041
+
+11.5
+11.5
+11.6
+11.6
+
+917
+923
+937
+942
+
+10.4
+10.4
+10.5
+10.5
+
+820
+825
+838
+843
+
+9.3
+9.3
+9.4
+9.4
+
+723
+736
+740
+753
+
+8.2
+8.3
+8.3
+8.4
+
+635
+639
+651
+655
+
+7.2
+7.2
+7.3
+7.3
+
+547
+550
+562
+565
+
+6.2
+6.2
+6.3
+6.3
+
+467
+479
+481
+493
+
+5.3
+5.4
+5.4
+5.5
+
+9001 – 9050
+9051 – 9100
+9101 – 9150
+9151 – 9200
+
+1055
+1061
+1076
+1082
+
+11.7
+11.7
+11.8
+11.8
+
+956
+961
+967
+981
+
+10.6
+10.6
+10.6
+10.7
+
+857
+862
+876
+880
+
+9.5
+9.5
+9.6
+9.6
+
+758
+771
+775
+789
+
+8.4
+8.5
+8.5
+8.6
+
+667
+671
+684
+688
+
+7.4
+7.4
+7.5
+7.5
+
+577
+580
+593
+596
+
+6.4
+6.4
+6.5
+6.5
+
+496
+499
+511
+513
+
+5.5
+5.5
+5.6
+5.6
+
+9201 – 9250
+9251 – 9300
+9301 – 9350
+9351 – 9400
+
+1088
+1103
+1109
+1125
+
+11.8
+11.9
+11.9
+12.0
+
+987
+1001
+1007
+1021
+
+10.7
+10.8
+10.8
+10.9
+
+885
+899
+904
+918
+
+9.6
+9.7
+9.7
+9.8
+
+793
+806
+811
+825
+
+8.6
+8.7
+8.7
+8.8
+
+701
+704
+718
+731
+
+7.6
+7.6
+7.7
+7.8
+
+608
+612
+624
+637
+
+6.6
+6.6
+6.7
+6.8
+
+525
+528
+531
+543
+
+5.7
+5.7
+5.7
+5.8
+
+9401 – 9450
+9451 – 9500
+9501 – 9550
+9551 – 9600
+
+1131
+1137
+1152
+1158
+
+12.0
+12.0
+12.1
+12.1
+
+1027
+1032
+1047
+1053
+
+10.9
+10.9
+11.0
+11.0
+
+923
+938
+942
+957
+
+9.8
+9.9
+9.9
+10.0
+
+829
+843
+847
+852
+
+8.8
+8.9
+8.9
+8.9
+
+735
+748
+752
+756
+
+7.8
+7.9
+7.9
+7.9
+
+640
+653
+657
+670
+
+6.8
+6.9
+6.9
+7.0
+
+546
+559
+561
+574
+
+5.8
+5.9
+5.9
+6.0
+
+9601 – 9650
+9651 – 9700
+9701 – 9750
+9751 – 9800
+
+1174
+1180
+1186
+1202
+
+12.2
+12.2
+12.2
+12.3
+
+1068
+1073
+1089
+1094
+
+11.1
+11.1
+11.2
+11.2
+
+962
+977
+982
+997
+
+10.0
+10.1
+10.1
+10.2
+
+866
+870
+884
+889
+
+9.0
+9.0
+9.1
+9.1
+
+770
+783
+787
+791
+
+8.0
+8.1
+8.1
+8.1
+
+673
+686
+690
+703
+
+7.0
+7.1
+7.1
+7.2
+
+587
+590
+602
+606
+
+6.1
+6.1
+6.2
+6.2
+
+9801 – 9850
+9851 – 9900
+9901 – 9950
+9951 – 10000
+
+1208
+1224
+1230
+1236
+
+12.3
+12.4
+12.4
+12.4
+
+1110
+1115
+1121
+1137
+
+11.3
+11.3
+11.3
+11.4
+
+1002
+1017
+1022
+1027
+
+10.2
+10.3
+10.3
+10.3
+
+903
+908
+923
+927
+
+9.2
+9.2
+9.3
+9.3
+
+805
+809
+823
+827
+
+8.2
+8.2
+8.3
+8.3
+
+707
+720
+724
+738
+
+7.2
+7.3
+7.3
+7.4
+
+618
+622
+635
+638
+
+6.3
+6.3
+6.4
+6.4
+
+55
+
+CN
+BruttoMonatseinkommen
+(Bar- und Naturallohn einschliesslich
+sämtliche Zulagen wie Kinderzulagen
+und Nebenleistungen)
+
+Der Tarif C gilt für Ehepaare, die in rechtlich und tatsächlich ungetrennter
+Ehe leben, und bei welchen beide Ehegatten erwerbstätig sind. Der Tarif C
+wird auch angewandt bei eingetragenen Partnerschaften.
+
+VERHEIRATETE
+Doppelverdiener
+0 Kinder
+
+1 Kind
+
+2 Kinder
+
+3 Kinder
+
+4 Kinder
+
+5 Kinder
+
+6 Kinder
+
+C0N
+
+C1N
+
+C2N
+
+C3N
+
+C4N
+
+C5N
+
+C6N
+
+CHF
+
+56
+
+Ausgabe 2015
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+10001 – 10500
+10501 – 11000
+11001 – 11500
+11501 – 12000
+
+12.7
+13.1
+13.6
+14.0
+
+11.6
+12.0
+12.5
+12.9
+
+10.6
+11.0
+11.5
+11.9
+
+9.6
+10.0
+10.5
+10.9
+
+8.6
+9.1
+9.5
+10.0
+
+7.7
+8.1
+8.6
+9.1
+
+6.7
+7.2
+7.7
+8.2
+
+12001 – 12500
+12501 – 13000
+13001 – 13500
+13501 – 14000
+
+14.5
+15.0
+15.4
+15.8
+
+13.4
+13.9
+14.4
+14.8
+
+12.4
+12.9
+13.3
+13.8
+
+11.4
+11.9
+12.3
+12.8
+
+10.5
+10.9
+11.4
+11.8
+
+9.6
+10.0
+10.5
+10.9
+
+8.7
+9.2
+9.6
+10.1
+
+14001 – 14500
+14501 – 15000
+15001 – 15500
+15501 – 16000
+
+16.2
+16.6
+16.9
+17.2
+
+15.2
+15.6
+16.0
+16.4
+
+14.3
+14.7
+15.1
+15.5
+
+13.3
+13.8
+14.2
+14.6
+
+12.3
+12.8
+13.3
+13.7
+
+11.4
+11.8
+12.3
+12.8
+
+10.5
+11.0
+11.4
+11.9
+
+16001 – 16500
+16501 – 17000
+17001 – 17500
+17501 – 18000
+
+17.5
+17.8
+18.1
+18.4
+
+16.7
+17.0
+17.3
+17.6
+
+15.9
+16.2
+16.5
+16.9
+
+15.0
+15.4
+15.7
+16.1
+
+14.2
+14.6
+14.9
+15.3
+
+13.3
+13.7
+14.1
+14.5
+
+12.4
+12.8
+13.3
+13.7
+
+18001 – 18500
+18501 – 19000
+19001 – 19500
+19501 – 20000
+
+18.7
+19.0
+19.2
+19.5
+
+17.9
+18.2
+18.5
+18.8
+
+17.2
+17.5
+17.8
+18.0
+
+16.4
+16.7
+17.0
+17.3
+
+15.6
+16.0
+16.3
+16.6
+
+14.9
+15.2
+15.6
+15.9
+
+14.1
+14.5
+14.8
+15.2
+
+20001 – 20500
+20501 – 21000
+21001 – 21500
+21501 – 22000
+
+19.7
+19.9
+20.1
+20.3
+
+19.0
+19.2
+19.5
+19.7
+
+18.3
+18.6
+18.8
+19.1
+
+17.6
+17.9
+18.2
+18.4
+
+16.9
+17.2
+17.5
+17.8
+
+16.2
+16.5
+16.8
+17.1
+
+15.5
+15.8
+16.1
+16.4
+
+22001 – 22500
+22501 – 23000
+23001 – 23500
+23501 – 24000
+
+20.5
+20.7
+20.9
+21.1
+
+19.9
+20.1
+20.3
+20.5
+
+19.3
+19.5
+19.7
+19.9
+
+18.7
+18.9
+19.1
+19.3
+
+18.0
+18.3
+18.5
+18.7
+
+17.4
+17.6
+17.9
+18.1
+
+16.7
+17.0
+17.3
+17.5
+
+57
+
+CN
+BruttoMonatseinkommen
+(Bar- und Naturallohn einschliesslich
+sämtliche Zulagen wie Kinderzulagen
+und Nebenleistungen)
+
+Der Tarif C gilt für Ehepaare, die in rechtlich und tatsächlich ungetrennter
+Ehe leben, und bei welchen beide Ehegatten erwerbstätig sind. Der Tarif C
+wird auch angewandt bei eingetragenen Partnerschaften.
+
+VERHEIRATETE
+Doppelverdiener
+0 Kinder
+
+1 Kind
+
+2 Kinder
+
+3 Kinder
+
+4 Kinder
+
+5 Kinder
+
+6 Kinder
+
+C0N
+
+C1N
+
+C2N
+
+C3N
+
+C4N
+
+C5N
+
+C6N
+
+CHF
+
+58
+
+Ausgabe 2015
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+24001 – 24500
+24501 – 25000
+25001 – 25500
+25501 – 26000
+
+21.2
+21.4
+21.5
+21.7
+
+20.7
+20.8
+21.0
+21.2
+
+20.1
+20.3
+20.5
+20.6
+
+19.5
+19.7
+19.9
+20.1
+
+19.0
+19.2
+19.4
+19.6
+
+18.4
+18.6
+18.8
+19.0
+
+17.8
+18.0
+18.3
+18.5
+
+26001 – 26500
+26501 – 27000
+27001 – 27500
+27501 – 28000
+
+21.8
+22.0
+22.1
+22.3
+
+21.3
+21.5
+21.6
+21.8
+
+20.8
+21.0
+21.1
+21.3
+
+20.3
+20.5
+20.6
+20.8
+
+19.8
+20.0
+20.1
+20.3
+
+19.2
+19.4
+19.6
+19.8
+
+18.7
+18.9
+19.1
+19.3
+
+28001 – 28500
+28501 – 29000
+29001 – 29500
+29501 – 30000
+
+22.4
+22.5
+22.7
+22.8
+
+21.9
+22.1
+22.2
+22.3
+
+21.4
+21.6
+21.7
+21.9
+
+20.9
+21.1
+21.2
+21.4
+
+20.5
+20.6
+20.8
+20.9
+
+20.0
+20.2
+20.3
+20.5
+
+19.5
+19.7
+19.8
+20.0
+
+59
+
+HN
+BruttoMonatseinkommen
+(Bar- und Naturallohn einschliesslich
+sämtliche Zulagen wie Kinderzulagen
+und Nebenleistungen)
+
+Der Tarif H gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt
+lebende und verwitwete steuerpflichtige Personen, die mit Kindern
+im gleichen Haushalt zusammen leben (Alleinerziehende).
+
+HALBFAMILIEN
+Alleinerziehende
+1 Kind
+
+2 Kinder
+
+3 Kinder
+
+4 Kinder
+
+5 Kinder
+
+6 Kinder
+
+H1N
+
+H2N
+
+H3N
+
+H4N
+
+H5N
+
+H6N
+
+CHF
+
+60
+
+Ausgabe 2015
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+0 – 250
+251 – 300
+301 – 350
+351 – 400
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+401 – 450
+451 – 500
+501 – 550
+551 – 600
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+601 – 650
+651 – 700
+701 – 750
+751 – 800
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+801 – 850
+851 – 900
+901 – 950
+951 – 1000
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+1001 – 1050
+1051 – 1100
+1101 – 1150
+1151 – 1200
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+1201 – 1250
+1251 – 1300
+1301 – 1350
+1351 – 1400
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+1401 – 1450
+1451 – 1500
+1501 – 1550
+1551 – 1600
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+%
+
+61
+
+HN
+BruttoMonatseinkommen
+(Bar- und Naturallohn einschliesslich
+sämtliche Zulagen wie Kinderzulagen
+und Nebenleistungen)
+
+Der Tarif H gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt
+lebende und verwitwete steuerpflichtige Personen, die mit Kindern
+im gleichen Haushalt zusammen leben (Alleinerziehende).
+
+HALBFAMILIEN
+Alleinerziehende
+1 Kind
+
+2 Kinder
+
+3 Kinder
+
+4 Kinder
+
+5 Kinder
+
+6 Kinder
+
+H1N
+
+H2N
+
+H3N
+
+H4N
+
+H5N
+
+H6N
+
+CHF
+
+62
+
+Ausgabe 2015
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+1601 – 1650
+1651 – 1700
+1701 – 1750
+1751 – 1800
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+1801 – 1850
+1851 – 1900
+1901 – 1950
+1951 – 2000
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2001 – 2050
+2051 – 2100
+2101 – 2150
+2151 – 2200
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2201 – 2250
+2251 – 2300
+2301 – 2350
+2351 – 2400
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2401 – 2450
+2451 – 2500
+2501 – 2550
+2551 – 2600
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2601 – 2650
+2651 – 2700
+2701 – 2750
+2751 – 2800
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2801 – 2850
+2851 – 2900
+2901 – 2950
+2951 – 3000
+
+2
+2
+5
+5
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+0.2
+0.2
+
+%
+
+63
+
+HN
+BruttoMonatseinkommen
+(Bar- und Naturallohn einschliesslich
+sämtliche Zulagen wie Kinderzulagen
+und Nebenleistungen)
+
+64
+
+Ausgabe 2015
+Der Tarif H gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt
+lebende und verwitwete steuerpflichtige Personen, die mit Kindern
+im gleichen Haushalt zusammen leben (Alleinerziehende).
+
+HALBFAMILIEN
+Alleinerziehende
+1 Kind
+
+2 Kinder
+
+3 Kinder
+
+4 Kinder
+
+5 Kinder
+
+6 Kinder
+
+H1N
+
+H2N
+
+H3N
+
+H4N
+
+H5N
+
+H6N
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+3001 – 3050
+3051 – 3100
+3101 – 3150
+3151 – 3200
+
+6
+6
+6
+9
+
+0.2
+0.2
+0.2
+0.3
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3201 – 3250
+3251 – 3300
+3301 – 3350
+3351 – 3400
+
+9
+9
+23
+23
+
+0.3
+0.3
+0.7
+0.7
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3401 – 3450
+3451 – 3500
+3501 – 3550
+3551 – 3600
+
+27
+27
+28
+32
+
+0.8
+0.8
+0.8
+0.9
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3601 – 3650
+3651 – 3700
+3701 – 3750
+3751 – 3800
+
+32
+33
+37
+37
+
+0.9
+0.9
+1.0
+1.0
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3801 – 3850
+3851 – 3900
+3901 – 3950
+3951 – 4000
+
+38
+46
+51
+51
+
+1.0
+1.2
+1.3
+1.3
+
+3
+7
+7
+7
+
+0.1
+0.2
+0.2
+0.2
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+4001 – 4050
+4051 – 4100
+4101 – 4150
+4151 – 4200
+
+52
+57
+57
+62
+
+1.3
+1.4
+1.4
+1.5
+
+8
+8
+20
+25
+
+0.2
+0.2
+0.5
+0.6
+
+4
+4
+4
+4
+
+0.1
+0.1
+0.1
+0.1
+
+4
+4
+4
+4
+
+0.1
+0.1
+0.1
+0.1
+
+4
+4
+4
+4
+
+0.1
+0.1
+0.1
+0.1
+
+4
+4
+4
+4
+
+0.1
+0.1
+0.1
+0.1
+
+4201 – 4250
+4251 – 4300
+4301 – 4350
+4351 – 4400
+
+63
+64
+69
+70
+
+1.5
+1.5
+1.6
+1.6
+
+25
+25
+30
+30
+
+0.6
+0.6
+0.7
+0.7
+
+4
+4
+4
+4
+
+0.1
+0.1
+0.1
+0.1
+
+4
+4
+4
+4
+
+0.1
+0.1
+0.1
+0.1
+
+4
+4
+4
+4
+
+0.1
+0.1
+0.1
+0.1
+
+4
+4
+4
+4
+
+0.1
+0.1
+0.1
+0.1
+
+65
+
+HN
+BruttoMonatseinkommen
+(Bar- und Naturallohn einschliesslich
+sämtliche Zulagen wie Kinderzulagen
+und Nebenleistungen)
+
+66
+
+Ausgabe 2015
+Der Tarif H gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt
+lebende und verwitwete steuerpflichtige Personen, die mit Kindern
+im gleichen Haushalt zusammen leben (Alleinerziehende).
+
+HALBFAMILIEN
+Alleinerziehende
+1 Kind
+
+2 Kinder
+
+3 Kinder
+
+4 Kinder
+
+5 Kinder
+
+6 Kinder
+
+H1N
+
+H2N
+
+H3N
+
+H4N
+
+H5N
+
+H6N
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+4401 – 4450
+4451 – 4500
+4501 – 4550
+4551 – 4600
+
+79
+80
+85
+86
+
+1.8
+1.8
+1.9
+1.9
+
+30
+31
+36
+36
+
+0.7
+0.7
+0.8
+0.8
+
+4
+4
+4
+4
+
+0.1
+0.1
+0.1
+0.1
+
+4
+4
+4
+4
+
+0.1
+0.1
+0.1
+0.1
+
+4
+4
+4
+4
+
+0.1
+0.1
+0.1
+0.1
+
+4
+4
+4
+4
+
+0.1
+0.1
+0.1
+0.1
+
+4601 – 4650
+4651 – 4700
+4701 – 4750
+4751 – 4800
+
+87
+93
+94
+100
+
+1.9
+2.0
+2.0
+2.1
+
+37
+42
+47
+47
+
+0.8
+0.9
+1.0
+1.0
+
+4
+4
+4
+9
+
+0.1
+0.1
+0.1
+0.2
+
+4
+4
+4
+4
+
+0.1
+0.1
+0.1
+0.1
+
+4
+4
+4
+4
+
+0.1
+0.1
+0.1
+0.1
+
+4
+4
+4
+4
+
+0.1
+0.1
+0.1
+0.1
+
+4801 – 4850
+4851 – 4900
+4901 – 4950
+4951 – 5000
+
+101
+107
+108
+119
+
+2.1
+2.2
+2.2
+2.4
+
+53
+53
+59
+59
+
+1.1
+1.1
+1.2
+1.2
+
+9
+9
+9
+19
+
+0.2
+0.2
+0.2
+0.4
+
+4
+4
+4
+4
+
+0.1
+0.1
+0.1
+0.1
+
+4
+4
+4
+4
+
+0.1
+0.1
+0.1
+0.1
+
+4
+4
+4
+4
+
+0.1
+0.1
+0.1
+0.1
+
+5001 – 5050
+5051 – 5100
+5101 – 5150
+5151 – 5200
+
+120
+126
+128
+134
+
+2.4
+2.5
+2.5
+2.6
+
+60
+65
+66
+67
+
+1.2
+1.3
+1.3
+1.3
+
+25
+25
+25
+31
+
+0.5
+0.5
+0.5
+0.6
+
+5
+5
+5
+5
+
+0.1
+0.1
+0.1
+0.1
+
+5
+5
+5
+5
+
+0.1
+0.1
+0.1
+0.1
+
+5
+5
+5
+5
+
+0.1
+0.1
+0.1
+0.1
+
+5201 – 5250
+5251 – 5300
+5301 – 5350
+5351 – 5400
+
+135
+137
+143
+145
+
+2.6
+2.6
+2.7
+2.7
+
+73
+79
+79
+86
+
+1.4
+1.5
+1.5
+1.6
+
+31
+31
+31
+37
+
+0.6
+0.6
+0.6
+0.7
+
+5
+5
+5
+5
+
+0.1
+0.1
+0.1
+0.1
+
+5
+5
+5
+5
+
+0.1
+0.1
+0.1
+0.1
+
+5
+5
+5
+5
+
+0.1
+0.1
+0.1
+0.1
+
+5401 – 5450
+5451 – 5500
+5501 – 5550
+5551 – 5600
+
+151
+153
+160
+161
+
+2.8
+2.8
+2.9
+2.9
+
+86
+93
+93
+100
+
+1.6
+1.7
+1.7
+1.8
+
+37
+38
+44
+50
+
+0.7
+0.7
+0.8
+0.9
+
+5
+5
+5
+5
+
+0.1
+0.1
+0.1
+0.1
+
+5
+5
+5
+5
+
+0.1
+0.1
+0.1
+0.1
+
+5
+5
+5
+5
+
+0.1
+0.1
+0.1
+0.1
+
+5601 – 5650
+5651 – 5700
+5701 – 5750
+5751 – 5800
+
+168
+175
+177
+184
+
+3.0
+3.1
+3.1
+3.2
+
+101
+107
+108
+121
+
+1.8
+1.9
+1.9
+2.1
+
+50
+56
+57
+57
+
+0.9
+1.0
+1.0
+1.0
+
+5
+11
+11
+23
+
+0.1
+0.2
+0.2
+0.4
+
+5
+5
+5
+5
+
+0.1
+0.1
+0.1
+0.1
+
+5
+5
+5
+5
+
+0.1
+0.1
+0.1
+0.1
+
+67
+
+HN
+BruttoMonatseinkommen
+(Bar- und Naturallohn einschliesslich
+sämtliche Zulagen wie Kinderzulagen
+und Nebenleistungen)
+
+68
+
+Ausgabe 2015
+Der Tarif H gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt
+lebende und verwitwete steuerpflichtige Personen, die mit Kindern
+im gleichen Haushalt zusammen leben (Alleinerziehende).
+
+HALBFAMILIEN
+Alleinerziehende
+1 Kind
+
+2 Kinder
+
+3 Kinder
+
+4 Kinder
+
+5 Kinder
+
+6 Kinder
+
+H1N
+
+H2N
+
+H3N
+
+H4N
+
+H5N
+
+H6N
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+5801 – 5850
+5851 – 5900
+5901 – 5950
+5951 – 6000
+
+186
+193
+195
+203
+
+3.2
+3.3
+3.3
+3.4
+
+122
+129
+130
+137
+
+2.1
+2.2
+2.2
+2.3
+
+64
+64
+71
+71
+
+1.1
+1.1
+1.2
+1.2
+
+23
+29
+29
+29
+
+0.4
+0.5
+0.5
+0.5
+
+5
+5
+5
+5
+
+0.1
+0.1
+0.1
+0.1
+
+5
+5
+5
+5
+
+0.1
+0.1
+0.1
+0.1
+
+6001 – 6050
+6051 – 6100
+6101 – 6150
+6151 – 6200
+
+204
+212
+214
+222
+
+3.4
+3.5
+3.5
+3.6
+
+138
+145
+147
+154
+
+2.3
+2.4
+2.4
+2.5
+
+78
+85
+85
+92
+
+1.3
+1.4
+1.4
+1.5
+
+30
+36
+36
+37
+
+0.5
+0.6
+0.6
+0.6
+
+6
+6
+6
+6
+
+0.1
+0.1
+0.1
+0.1
+
+6
+6
+6
+6
+
+0.1
+0.1
+0.1
+0.1
+
+6201 – 6250
+6251 – 6300
+6301 – 6350
+6351 – 6400
+
+224
+232
+234
+242
+
+3.6
+3.7
+3.7
+3.8
+
+155
+163
+164
+172
+
+2.5
+2.6
+2.6
+2.7
+
+93
+94
+101
+102
+
+1.5
+1.5
+1.6
+1.6
+
+37
+50
+50
+51
+
+0.6
+0.8
+0.8
+0.8
+
+6
+6
+6
+6
+
+0.1
+0.1
+0.1
+0.1
+
+6
+6
+6
+6
+
+0.1
+0.1
+0.1
+0.1
+
+6401 – 6450
+6451 – 6500
+6501 – 6550
+6551 – 6600
+
+244
+252
+261
+269
+
+3.8
+3.9
+4.0
+4.1
+
+173
+181
+182
+190
+
+2.7
+2.8
+2.8
+2.9
+
+109
+116
+123
+124
+
+1.7
+1.8
+1.9
+1.9
+
+57
+58
+58
+65
+
+0.9
+0.9
+0.9
+1.0
+
+6
+19
+26
+26
+
+0.1
+0.3
+0.4
+0.4
+
+6
+6
+6
+6
+
+0.1
+0.1
+0.1
+0.1
+
+6601 – 6650
+6651 – 6700
+6701 – 6750
+6751 – 6800
+
+271
+280
+282
+291
+
+4.1
+4.2
+4.2
+4.3
+
+198
+200
+201
+210
+
+3.0
+3.0
+3.0
+3.1
+
+132
+133
+141
+142
+
+2.0
+2.0
+2.1
+2.1
+
+66
+73
+80
+81
+
+1.0
+1.1
+1.2
+1.2
+
+26
+26
+33
+33
+
+0.4
+0.4
+0.5
+0.5
+
+6
+6
+6
+6
+
+0.1
+0.1
+0.1
+0.1
+
+6801 – 6850
+6851 – 6900
+6901 – 6950
+6951 – 7000
+
+300
+302
+311
+320
+
+4.4
+4.4
+4.5
+4.6
+
+211
+220
+221
+230
+
+3.1
+3.2
+3.2
+3.3
+
+150
+151
+159
+160
+
+2.2
+2.2
+2.3
+2.3
+
+81
+89
+90
+97
+
+1.2
+1.3
+1.3
+1.4
+
+34
+34
+41
+48
+
+0.5
+0.5
+0.6
+0.7
+
+6
+6
+6
+6
+
+0.1
+0.1
+0.1
+0.1
+
+7001 – 7050
+7051 – 7100
+7101 – 7150
+7151 – 7200
+
+323
+332
+334
+344
+
+4.6
+4.7
+4.7
+4.8
+
+231
+240
+242
+251
+
+3.3
+3.4
+3.4
+3.5
+
+168
+169
+178
+179
+
+2.4
+2.4
+2.5
+2.5
+
+98
+106
+106
+107
+
+1.4
+1.5
+1.5
+1.5
+
+49
+49
+57
+57
+
+0.7
+0.7
+0.8
+0.8
+
+7
+7
+7
+7
+
+0.1
+0.1
+0.1
+0.1
+
+69
+
+HN
+BruttoMonatseinkommen
+(Bar- und Naturallohn einschliesslich
+sämtliche Zulagen wie Kinderzulagen
+und Nebenleistungen)
+
+70
+
+Ausgabe 2015
+Der Tarif H gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt
+lebende und verwitwete steuerpflichtige Personen, die mit Kindern
+im gleichen Haushalt zusammen leben (Alleinerziehende).
+
+HALBFAMILIEN
+Alleinerziehende
+1 Kind
+
+2 Kinder
+
+3 Kinder
+
+4 Kinder
+
+5 Kinder
+
+6 Kinder
+
+H1N
+
+H2N
+
+H3N
+
+H4N
+
+H5N
+
+H6N
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+7201 – 7250
+7251 – 7300
+7301 – 7350
+7351 – 7400
+
+354
+356
+366
+368
+
+4.9
+4.9
+5.0
+5.0
+
+252
+261
+271
+272
+
+3.5
+3.6
+3.7
+3.7
+
+180
+189
+190
+199
+
+2.5
+2.6
+2.6
+2.7
+
+122
+123
+131
+132
+
+1.7
+1.7
+1.8
+1.8
+
+57
+65
+65
+66
+
+0.8
+0.9
+0.9
+0.9
+
+21
+21
+29
+29
+
+0.3
+0.3
+0.4
+0.4
+
+7401 – 7450
+7451 – 7500
+7501 – 7550
+7551 – 7600
+
+378
+388
+391
+401
+
+5.1
+5.2
+5.2
+5.3
+
+282
+284
+293
+295
+
+3.8
+3.8
+3.9
+3.9
+
+200
+209
+210
+219
+
+2.7
+2.8
+2.8
+2.9
+
+133
+142
+142
+151
+
+1.8
+1.9
+1.9
+2.0
+
+74
+82
+82
+83
+
+1.0
+1.1
+1.1
+1.1
+
+29
+29
+37
+37
+
+0.4
+0.4
+0.5
+0.5
+
+7601 – 7650
+7651 – 7700
+7701 – 7750
+7751 – 7800
+
+404
+414
+424
+427
+
+5.3
+5.4
+5.5
+5.5
+
+297
+307
+316
+318
+
+3.9
+4.0
+4.1
+4.1
+
+221
+230
+231
+241
+
+2.9
+3.0
+3.0
+3.1
+
+152
+161
+162
+171
+
+2.0
+2.1
+2.1
+2.2
+
+91
+92
+100
+101
+
+1.2
+1.2
+1.3
+1.3
+
+38
+46
+46
+54
+
+0.5
+0.6
+0.6
+0.7
+
+7801 – 7850
+7851 – 7900
+7901 – 7950
+7951 – 8000
+
+438
+448
+451
+462
+
+5.6
+5.7
+5.7
+5.8
+
+320
+330
+332
+342
+
+4.1
+4.2
+4.2
+4.3
+
+242
+252
+253
+263
+
+3.1
+3.2
+3.2
+3.3
+
+172
+181
+182
+191
+
+2.2
+2.3
+2.3
+2.4
+
+101
+110
+118
+127
+
+1.3
+1.4
+1.5
+1.6
+
+54
+55
+63
+63
+
+0.7
+0.7
+0.8
+0.8
+
+8001 – 8050
+8051 – 8100
+8101 – 8150
+8151 – 8200
+
+473
+476
+487
+490
+
+5.9
+5.9
+6.0
+6.0
+
+345
+355
+357
+359
+
+4.3
+4.4
+4.4
+4.4
+
+264
+274
+276
+277
+
+3.3
+3.4
+3.4
+3.4
+
+192
+193
+203
+204
+
+2.4
+2.4
+2.5
+2.5
+
+128
+129
+138
+138
+
+1.6
+1.6
+1.7
+1.7
+
+64
+64
+73
+81
+
+0.8
+0.8
+0.9
+1.0
+
+8201 – 8250
+8251 – 8300
+8301 – 8350
+8351 – 8400
+
+501
+504
+516
+527
+
+6.1
+6.1
+6.2
+6.3
+
+370
+372
+382
+393
+
+4.5
+4.5
+4.6
+4.7
+
+287
+289
+299
+301
+
+3.5
+3.5
+3.6
+3.6
+
+213
+215
+216
+226
+
+2.6
+2.6
+2.6
+2.7
+
+139
+148
+149
+159
+
+1.7
+1.8
+1.8
+1.9
+
+82
+82
+91
+92
+
+1.0
+1.0
+1.1
+1.1
+
+8401 – 8450
+8451 – 8500
+8501 – 8550
+8551 – 8600
+
+530
+542
+545
+557
+
+6.3
+6.4
+6.4
+6.5
+
+395
+406
+417
+420
+
+4.7
+4.8
+4.9
+4.9
+
+311
+313
+323
+325
+
+3.7
+3.7
+3.8
+3.8
+
+227
+237
+238
+248
+
+2.7
+2.8
+2.8
+2.9
+
+160
+169
+170
+171
+
+1.9
+2.0
+2.0
+2.0
+
+101
+101
+102
+111
+
+1.2
+1.2
+1.2
+1.3
+
+71
+
+HN
+BruttoMonatseinkommen
+(Bar- und Naturallohn einschliesslich
+sämtliche Zulagen wie Kinderzulagen
+und Nebenleistungen)
+
+72
+
+Ausgabe 2015
+Der Tarif H gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt
+lebende und verwitwete steuerpflichtige Personen, die mit Kindern
+im gleichen Haushalt zusammen leben (Alleinerziehende).
+
+HALBFAMILIEN
+Alleinerziehende
+1 Kind
+
+2 Kinder
+
+3 Kinder
+
+4 Kinder
+
+5 Kinder
+
+6 Kinder
+
+H1N
+
+H2N
+
+H3N
+
+H4N
+
+H5N
+
+H6N
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+8601 – 8650
+8651 – 8700
+8701 – 8750
+8751 – 8800
+
+560
+572
+575
+587
+
+6.5
+6.6
+6.6
+6.7
+
+431
+442
+444
+456
+
+5.0
+5.1
+5.1
+5.2
+
+336
+338
+340
+351
+
+3.9
+3.9
+3.9
+4.0
+
+250
+260
+261
+272
+
+2.9
+3.0
+3.0
+3.1
+
+181
+182
+191
+193
+
+2.1
+2.1
+2.2
+2.2
+
+112
+121
+130
+131
+
+1.3
+1.4
+1.5
+1.5
+
+8801 – 8850
+8851 – 8900
+8901 – 8950
+8951 – 9000
+
+591
+603
+615
+619
+
+6.7
+6.8
+6.9
+6.9
+
+458
+470
+473
+484
+
+5.2
+5.3
+5.3
+5.4
+
+353
+363
+365
+376
+
+4.0
+4.1
+4.1
+4.2
+
+273
+284
+285
+287
+
+3.1
+3.2
+3.2
+3.2
+
+202
+204
+205
+215
+
+2.3
+2.3
+2.3
+2.4
+
+132
+142
+142
+143
+
+1.5
+1.6
+1.6
+1.6
+
+9001 – 9050
+9051 – 9100
+9101 – 9150
+9151 – 9200
+
+631
+635
+647
+651
+
+7.0
+7.0
+7.1
+7.1
+
+496
+499
+511
+513
+
+5.5
+5.5
+5.6
+5.6
+
+379
+381
+392
+394
+
+4.2
+4.2
+4.3
+4.3
+
+297
+299
+310
+311
+
+3.3
+3.3
+3.4
+3.4
+
+216
+226
+228
+229
+
+2.4
+2.5
+2.5
+2.5
+
+153
+154
+164
+165
+
+1.7
+1.7
+1.8
+1.8
+
+9201 – 9250
+9251 – 9300
+9301 – 9350
+9351 – 9400
+
+664
+667
+680
+693
+
+7.2
+7.2
+7.3
+7.4
+
+525
+528
+540
+543
+
+5.7
+5.7
+5.8
+5.8
+
+405
+408
+419
+421
+
+4.4
+4.4
+4.5
+4.5
+
+322
+324
+335
+337
+
+3.5
+3.5
+3.6
+3.6
+
+239
+241
+251
+253
+
+2.6
+2.6
+2.7
+2.7
+
+166
+176
+177
+187
+
+1.8
+1.9
+1.9
+2.0
+
+9401 – 9450
+9451 – 9500
+9501 – 9550
+9551 – 9600
+
+697
+710
+714
+727
+
+7.4
+7.5
+7.5
+7.6
+
+556
+559
+571
+584
+
+5.9
+5.9
+6.0
+6.1
+
+433
+435
+438
+450
+
+4.6
+4.6
+4.6
+4.7
+
+339
+350
+352
+363
+
+3.6
+3.7
+3.7
+3.8
+
+263
+265
+276
+277
+
+2.8
+2.8
+2.9
+2.9
+
+188
+189
+200
+201
+
+2.0
+2.0
+2.1
+2.1
+
+9601 – 9650
+9651 – 9700
+9701 – 9750
+9751 – 9800
+
+731
+744
+758
+762
+
+7.6
+7.7
+7.8
+7.8
+
+587
+599
+602
+615
+
+6.1
+6.2
+6.2
+6.3
+
+452
+464
+466
+478
+
+4.7
+4.8
+4.8
+4.9
+
+365
+367
+379
+381
+
+3.8
+3.8
+3.9
+3.9
+
+279
+290
+291
+303
+
+2.9
+3.0
+3.0
+3.1
+
+211
+212
+213
+224
+
+2.2
+2.2
+2.2
+2.3
+
+9801 – 9850
+9851 – 9900
+9901 – 9950
+9951 – 10000
+
+776
+780
+794
+798
+
+7.9
+7.9
+8.0
+8.0
+
+618
+632
+635
+648
+
+6.3
+6.4
+6.4
+6.5
+
+481
+493
+496
+508
+
+4.9
+5.0
+5.0
+5.1
+
+393
+395
+397
+408
+
+4.0
+4.0
+4.0
+4.1
+
+304
+316
+317
+319
+
+3.1
+3.2
+3.2
+3.2
+
+225
+227
+238
+239
+
+2.3
+2.3
+2.4
+2.4
+
+73
+
+HN
+BruttoMonatseinkommen
+(Bar- und Naturallohn einschliesslich
+sämtliche Zulagen wie Kinderzulagen
+und Nebenleistungen)
+
+Der Tarif H gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt
+lebende und verwitwete steuerpflichtige Personen, die mit Kindern
+im gleichen Haushalt zusammen leben (Alleinerziehende).
+
+HALBFAMILIEN
+Alleinerziehende
+1 Kind
+
+2 Kinder
+
+3 Kinder
+
+4 Kinder
+
+5 Kinder
+
+6 Kinder
+
+H1N
+
+H2N
+
+H3N
+
+H4N
+
+H5N
+
+H6N
+
+CHF
+
+74
+
+Ausgabe 2015
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+10001 – 10500
+10501 – 11000
+11001 – 11500
+11501 – 12000
+
+8.3
+8.8
+9.3
+9.8
+
+6.8
+7.4
+7.9
+8.4
+
+5.4
+5.9
+6.5
+7.0
+
+4.3
+4.8
+5.2
+5.7
+
+3.5
+3.9
+4.3
+4.7
+
+2.7
+3.1
+3.5
+3.9
+
+12001 – 12500
+12501 – 13000
+13001 – 13500
+13501 – 14000
+
+10.3
+10.8
+11.2
+11.7
+
+8.9
+9.4
+9.9
+10.3
+
+7.6
+8.1
+8.6
+9.1
+
+6.3
+6.8
+7.3
+7.8
+
+5.1
+5.6
+6.1
+6.6
+
+4.3
+4.6
+5.0
+5.4
+
+14001 – 14500
+14501 – 15000
+15001 – 15500
+15501 – 16000
+
+12.1
+12.6
+13.1
+13.6
+
+10.8
+11.3
+11.7
+12.2
+
+9.5
+10.0
+10.5
+10.9
+
+8.3
+8.7
+9.2
+9.7
+
+7.1
+7.6
+8.0
+8.5
+
+5.9
+6.4
+6.9
+7.4
+
+16001 – 16500
+16501 – 17000
+17001 – 17500
+17501 – 18000
+
+14.1
+14.5
+15.0
+15.4
+
+12.7
+13.2
+13.7
+14.1
+
+11.3
+11.8
+12.4
+12.8
+
+10.1
+10.6
+11.1
+11.6
+
+9.0
+9.4
+9.9
+10.3
+
+7.8
+8.3
+8.8
+9.2
+
+18001 – 18500
+18501 – 19000
+19001 – 19500
+19501 – 20000
+
+15.8
+16.1
+16.5
+16.8
+
+14.5
+14.9
+15.3
+15.7
+
+13.3
+13.7
+14.1
+14.5
+
+12.1
+12.5
+13.0
+13.4
+
+10.8
+11.3
+11.8
+12.2
+
+9.6
+10.1
+10.6
+11.1
+
+20001 – 20500
+20501 – 21000
+21001 – 21500
+21501 – 22000
+
+17.1
+17.4
+17.7
+18.0
+
+16.0
+16.3
+16.6
+17.0
+
+14.9
+15.3
+15.6
+15.9
+
+13.8
+14.2
+14.5
+14.9
+
+12.7
+13.1
+13.5
+13.8
+
+11.6
+12.0
+12.4
+12.8
+
+22001 – 22500
+22501 – 23000
+23001 – 23500
+23501 – 24000
+
+18.3
+18.6
+18.8
+19.1
+
+17.2
+17.5
+17.8
+18.1
+
+16.2
+16.5
+16.8
+17.1
+
+15.2
+15.5
+15.8
+16.1
+
+14.2
+14.5
+14.8
+15.2
+
+13.2
+13.5
+13.9
+14.2
+
+75
+
+HN
+BruttoMonatseinkommen
+
+Ausgabe 2015
+
+Alleinerziehende
+
+(Bar- und Naturallohn einschliesslich
+sämtliche Zulagen wie Kinderzulagen
+und Nebenleistungen)
+
+1 Kind
+
+2 Kinder
+
+3 Kinder
+
+4 Kinder
+
+5 Kinder
+
+6 Kinder
+
+H1N
+
+H2N
+
+H3N
+
+H4N
+
+H5N
+
+H6N
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+24001 – 24500
+24501 – 25000
+25001 – 25500
+25501 – 26000
+
+19.3
+19.5
+19.7
+19.9
+
+18.3
+18.6
+18.8
+19.0
+
+17.4
+17.6
+17.9
+18.1
+
+16.4
+16.7
+17.0
+17.2
+
+15.5
+15.8
+16.1
+16.3
+
+14.5
+14.8
+15.1
+15.4
+
+26001 – 26500
+26501 – 27000
+27001 – 27500
+27501 – 28000
+
+20.1
+20.3
+20.5
+20.7
+
+19.3
+19.5
+19.7
+19.9
+
+18.4
+18.6
+18.8
+19.0
+
+17.5
+17.7
+18.0
+18.2
+
+16.6
+16.9
+17.1
+17.4
+
+15.7
+16.0
+16.3
+16.5
+
+28001 – 28500
+28501 – 29000
+29001 – 29500
+29501 – 30000
+
+20.9
+21.0
+21.2
+21.4
+
+20.1
+20.2
+20.4
+20.6
+
+19.2
+19.4
+19.6
+19.8
+
+18.4
+18.6
+18.8
+19.0
+
+17.6
+17.8
+18.0
+18.2
+
+16.8
+17.0
+17.2
+17.5
+
+D
+
+10 %
+
+L – P 4.5 %
+
+76
+
+Der Tarif H gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt
+lebende und verwitwete steuerpflichtige Personen, die mit Kindern
+im gleichen Haushalt zusammen leben (Alleinerziehende).
+
+HALBFAMILIEN
+
+Nebenerwerb
+Echte Grenzgänger aus Deutschland
+
+77
+
+TARIFEINSTUFUNGEN
+Tarif A
+
+Der Tarif A gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt lebende und verwitwete Personen, die nicht mit Kindern im gleichen Haushalt leben. Die Tarife A1 bis A6 dürfen nur nach vorheriger
+Rücksprache und Abklärung mit dem Kantonalen Steueramt, Sektion
+Quellensteuer, angewandt werden.
+
+Tarif B
+
+Der Tarif B gilt für Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe leben und bei denen sich die Erwerbstätigkeit auf einen
+Ehegatten beschränkt. Der Tarif B gilt auch für gleichgeschlechtliche
+eingetragene Partnerschaften, bei denen sich die Erwerbstätigkeit auf
+einen Partner beschränkt.
+
+Tarif C
+
+78
+
+Der Tarif C gilt für Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe leben und bei denen beide Ehegatten erwerbstätig sind
+(sogenannte Doppelverdiener). Der Tarif C gilt auch für gleichgeschlechtliche eingetragene Partnerschaften, sofern beide Partner erwerbstätig sind. Ab 1.1.2014 ist der Tarif C auch anzuwenden wenn
+der eine Ehegatte oder der eine eingetragene Partner eine Erwerbstätigkeit im Ausland ausübt.
+
+Tarif H
+
+Der Tarif H gilt für ledige, geschiedene, gerichtlich oder tatsächlich
+getrennt lebende und verwitwete Personen, die mit Kindern im gleichen Haushalt zusammen leben und deren Unterhalt zur Hauptsache
+bestreiten (Alleinerziehende).
+
+Tarif D
+
+Der Tarif D (Pauschalsatz von 10%) ist anzuwenden auf dem Nebenerwerbseinkommen einer Person, sofern diese eine Haupterwerbstätigkeit ausübt. Als Haupterwerb gilt das höchste Erwerbseinkommen.
+Alle anderen Tätigkeiten stellen in der Folge Nebenerwerbstätigkeiten
+dar und sind somit mit dem Tarif D zu besteuern.
+
+Tarife L-P
+
+Die Tarife L-P gelten für echte Grenzgängerinnen und Grenzgänger
+aus Deutschland. Gemäss Bestimmungen des Doppelbesteuerungsabkommens CH-BRD sind echte Grenzgängerinnen und Grenzgänger
+Personen, die grundsätzlich jeden Tag an ihren deutschen Wohnsitz
+zurückkehren. Der Steuerabzug beträgt bei allen Tarifen L-P pauschal
+immer 4,5% des Bruttolohnes. Zwecks statistischer Erhebungen sind
+die Tarife wie folgt anzuwenden:
+Tarif L gilt für Grenzgängerinnen und Grenzgänger, welche die Voraussetzungen gemäss Tarif A erfüllen.
+Tarif M gilt für Grenzgängerinnen und Grenzgänger, welche die Voraussetzungen gemäss Tarif B erfüllen.
+Tarif N gilt für Grenzgängerinnen und Grenzgänger, welche die Voraussetzungen gemäss Tarif C erfüllen.
+Tarif O gilt für Grenzgängerinnen und Grenzgänger, welche die Voraussetzungen gemäss Tarif D erfüllen.
+Tarif P gilt für Grenzgängerinnen und Grenzgänger, welche die Voraussetzungen gemäss Tarif H erfüllen.
+
+79
+
+Herausgeber
+DEPARTEMENT
+FINANZEN UND RESSOURCEN
+Kantonales Steueramt
+Sektion Quellensteuer
+Tellistrasse 67
+5001 Aarau
+quellensteuer@ag.ch
+www.ag.ch/steuern
+
+80
+
+Quellensteuer
+2015
 Monatstarif mit Kirchensteuer (Y)
 
 Anhang 2 zur Verordnung über die
 Quellensteuer vom 22. November 2000
-Gültig ab 1. Januar 2014
-
-2
+Gültig ab 1. Januar 2015
+52523
 
 INHALTSVERZEICHNIS
 Seite
@@ -1001,10 +17976,24 @@ Direkte Bundessteuer
 Feuerwehrsteuer
 Kirchensteuer
 
+2
+
 3
 
 ERLÄUTERUNGEN
 1.
+
+3.
+
+Beginn Steuerpflicht
+Die Steuerpflicht für quellensteuerpflichtige Personen (auch minderjährige
+Kinder) beginnt in demjenigen Monat, in welchem Einkünfte erstmals von einer Leistungsschuldnerin oder einem Leistungsschuldner ausgerichtet werden.
+
+4.
+
+Bewertung der Naturalleistungen
+Es sind grundsätzlich die jeweiligen Ansätze der Eidgenössischen Alters- und
+Hinterlassenenversicherung massgebend. Sie betragen gegenwärtig:
 
 Berechnungsbeispiele
 Gratifikationen, 13. Monatslohn, Treueprämien, Nachzahlungen von Teuerungszulagen, Provisionen und ähnliche Leistungen
@@ -1012,6 +18001,7 @@ Massgebend für die Besteuerung der Einmalzahlungen ist der im Tarif abgelesene 
 und Einmalzahlung ergibt. Der so ermittelte Steuersatz ist auf die effektive
 Gesamtauszahlung in der entsprechenden Zahltagsperiode anzuwenden.
 
+Volle freie Station
 BEISPIEL:
 
 Lediger (Tarif A0Y)
@@ -1025,9 +18015,22 @@ Gesamtzahlung
 
 CHF 9125.–
 
+im Tag
+im Monat
+im Jahr
+
+CHF
+CHF
+CHF
+
+33.00
+990.00
+11880.00
+
+Falls nicht die volle freie Station gewährt wird, gelten folgende Ansätze:
 Für den Quellensteuerabzug ist der im Schnittpunkt der Einkommensstufe
 CHF 9101.– bis 9150.– und der Kolonne Alleinstehende (A0Y) aufgeführte
-Steuersatz von 14,3 % anzuwenden. Die Steuer beträgt CHF 1304.90.
+Steuersatz von 14,1 % anzuwenden. Die Steuer beträgt CHF 1286.65.
 Teilsteuer-Berechnung (angebrochene Zahltagsperiode)
 Bei Ein- und Austritten während der Zahltagsperiode ist eine Teilsteuer-Berechnung vorzunehmen. Mit Hilfe des Prozentsatzes im Tarif lässt sich die
 Teilsteuer genau ermitteln.
@@ -1038,14 +18041,6 @@ Verheirateter (Ehefrau nicht erwerbstätig)
 Monatslohn
 Teileinkommen in 10 Tagen
 
-CHF 6000.–
-CHF 2000.–
-
-Bei der Einkommensstufe CHF 6000.– und der Kolonne «2 Kinder» ergibt sich
-ein Steuersatz von 2,4 %. Auf das Teileinkommen von CHF 2000.– ergibt sich
-eine Steuer von CHF 48.–.
-2.
-
 4
 
 Kinderabzug
@@ -1053,36 +18048,6 @@ Der Kinderabzug kann gewährt werden für Kinder, die unter elterlicher Sorge
 stehen (minderjährige Kinder) sowie für volljährige Kinder, die in Ausbildung
 stehen und die steuerpflichtige Person zur Hauptsache für deren Unterhalt
 aufkommt.
-
-3.
-
-Beginn Steuerpflicht
-Die Steuerpflicht für quellensteuerpflichtige Personen (auch minderjährige
-Kinder) beginnt in demjenigen Monat, in welchem Einkünfte erstmals von einer Leistungsschuldnerin oder einem Leistungsschuldner ausgerichtet werden.
-
-4.
-
-Bewertung der Naturalleistungen
-Es sind grundsätzlich die jeweiligen Ansätze der Eidgenössischen Alters- und
-Hinterlassenenversicherung massgebend. Sie betragen gegenwärtig:
-Volle freie Station
-im Tag
-im Monat
-im Jahr
-
-CHF
-CHF
-CHF
-
-33.00
-990.00
-11880.00
-
-Falls nicht die volle freie Station gewährt wird, gelten folgende Ansätze:
-für Morgenessen
-für Mittagessen
-für Nachtessen
-für Unterkunft
 
 CHF
 CHF
@@ -1107,16775 +18072,6 @@ Besteuerung von echten Grenzgängern aus Deutschland
 Auf den an echte Grenzgänger aus Deutschland bezahlten Bruttolöhnen
 (ohne Spesenanteile) ist eine Quellensteuer zum Einheitssatz von 4,5 % in
 Abzug zu bringen. Echte Grenzgänger sind Personen, die grundsätzlich jeden Tag an ihren deutschen Wohnsitz zurückkehren können.
-Die echte Grenzgängereigenschaft geht verloren, wenn pro Jahr mehr als
-60 beruflich bedingte Nichtrückkehrtage vorliegen. In diesen Fällen erfolgt
-die Besteuerung nach den ordentlichen Quellensteuertarifen (siehe spezielles
-Merkblatt für Grenzgänger aus Deutschland).
-
-5
-
-AY
-ALLEINSTEHENDE
-
-BruttoMonatseinkommen
-(Bar- und Naturallohn einschliesslich
-sämtliche Zulagen wie Kinderzulagen
-und Nebenleistungen)
-
-Ledige, Getrennte,
-Geschiedene, Verwitwete
-0 Kinder
-
-1 Kind
-
-A0Y
-
-A1Y
-
-CHF
-
-6
-
-%
-
-CHF
-
-0 – 250
-251 – 300
-301 – 350
-351 – 400
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-401 – 450
-451 – 500
-501 – 550
-551 – 600
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-601 – 650
-651 – 700
-701 – 750
-751 – 800
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-801 – 850
-851 – 900
-901 – 950
-951 – 1000
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-1001 – 1050
-1051 – 1100
-1101 – 1150
-1151 – 1200
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-1201 – 1250
-1251 – 1300
-1301 – 1350
-1351 – 1400
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-1401 – 1450
-1451 – 1500
-1501 – 1550
-1551 – 1600
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-%
-
-Ausgabe 2014
-Der Tarif A gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt
-lebende und verwitwete steuerpflichtige Personen, die nicht mit Kindern
-im gleichen Haushalt zusammen leben.
-2 Kinder
-
-3 Kinder
-
-4 Kinder
-
-5 Kinder
-
-6 Kinder
-
-A2Y
-
-A3Y
-
-A4Y
-
-A5Y
-
-A6Y
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-%
-
-7
-
-AY
-ALLEINSTEHENDE
-
-BruttoMonatseinkommen
-(Bar- und Naturallohn einschliesslich
-sämtliche Zulagen wie Kinderzulagen
-und Nebenleistungen)
-
-Ledige, Getrennte,
-Geschiedene, Verwitwete
-0 Kinder
-
-1 Kind
-
-A0Y
-
-A1Y
-
-CHF
-
-8
-
-%
-
-CHF
-
-%
-
-1601 – 1650
-1651 – 1700
-1701 – 1750
-1751 – 1800
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-1801 – 1850
-1851 – 1900
-1901 – 1950
-1951 – 2000
-
-2
-2
-9
-11
-
-0.5
-0.6
-
-2
-2
-2
-2
-
-2001 – 2050
-2051 – 2100
-2101 – 2150
-2151 – 2200
-
-14
-14
-17
-19
-
-0.7
-0.7
-0.8
-0.9
-
-2
-2
-2
-2
-
-2201 – 2250
-2251 – 2300
-2301 – 2350
-2351 – 2400
-
-20
-22
-23
-28
-
-0.9
-1.0
-1.0
-1.2
-
-2
-2
-2
-2
-
-2401 – 2450
-2451 – 2500
-2501 – 2550
-2551 – 2600
-
-31
-64
-68
-72
-
-1.3
-2.6
-2.7
-2.8
-
-2
-2
-2
-2
-
-2601 – 2650
-2651 – 2700
-2701 – 2750
-2751 – 2800
-
-76
-80
-84
-88
-
-2.9
-3.0
-3.1
-3.2
-
-2
-10
-10
-13
-
-0.4
-0.4
-0.5
-
-2801 – 2850
-2851 – 2900
-2901 – 2950
-2951 – 3000
-
-96
-97
-105
-110
-
-3.4
-3.4
-3.6
-3.7
-
-14
-17
-17
-20
-
-0.5
-0.6
-0.6
-0.7
-
-Ausgabe 2014
-Der Tarif A gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt
-lebende und verwitwete steuerpflichtige Personen, die nicht mit Kindern
-im gleichen Haushalt zusammen leben.
-2 Kinder
-
-3 Kinder
-
-4 Kinder
-
-5 Kinder
-
-6 Kinder
-
-A2Y
-
-A3Y
-
-A4Y
-
-A5Y
-
-A6Y
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-%
-
-9
-
-AY
-ALLEINSTEHENDE
-
-BruttoMonatseinkommen
-(Bar- und Naturallohn einschliesslich
-sämtliche Zulagen wie Kinderzulagen
-und Nebenleistungen)
-
-10
-
-Ledige, Getrennte,
-Geschiedene, Verwitwete
-0 Kinder
-
-1 Kind
-
-A0Y
-
-A1Y
-
-CHF
-
-%
-
-CHF
-
-%
-
-3001 – 3050
-3051 – 3100
-3101 – 3150
-3151 – 3200
-
-124
-129
-134
-139
-
-4.1
-4.2
-4.3
-4.4
-
-21
-24
-28
-31
-
-0.7
-0.8
-0.9
-1.0
-
-3201 – 3250
-3251 – 3300
-3301 – 3350
-3351 – 3400
-
-145
-150
-156
-162
-
-4.5
-4.6
-4.7
-4.8
-
-64
-68
-73
-77
-
-2.0
-2.1
-2.2
-2.3
-
-3401 – 3450
-3451 – 3500
-3501 – 3550
-3551 – 3600
-
-167
-173
-179
-196
-
-4.9
-5.0
-5.1
-5.5
-
-82
-83
-91
-92
-
-2.4
-2.4
-2.6
-2.6
-
-3601 – 3650
-3651 – 3700
-3701 – 3750
-3751 – 3800
-
-203
-209
-216
-222
-
-5.6
-5.7
-5.8
-5.9
-
-97
-102
-108
-124
-
-2.7
-2.8
-2.9
-3.3
-
-3801 – 3850
-3851 – 3900
-3901 – 3950
-3951 – 4000
-
-229
-236
-243
-250
-
-6.0
-6.1
-6.2
-6.3
-
-130
-131
-141
-143
-
-3.4
-3.4
-3.6
-3.6
-
-4001 – 4050
-4051 – 4100
-4101 – 4150
-4151 – 4200
-
-257
-260
-284
-288
-
-6.4
-6.4
-6.9
-6.9
-
-148
-154
-160
-167
-
-3.7
-3.8
-3.9
-4.0
-
-4201 – 4250
-4251 – 4300
-4301 – 4350
-4351 – 4400
-
-295
-303
-307
-315
-
-7.0
-7.1
-7.1
-7.2
-
-173
-179
-198
-201
-
-4.1
-4.2
-4.6
-4.6
-
-Ausgabe 2014
-Der Tarif A gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt
-lebende und verwitwete steuerpflichtige Personen, die nicht mit Kindern
-im gleichen Haushalt zusammen leben.
-2 Kinder
-
-3 Kinder
-
-4 Kinder
-
-5 Kinder
-
-6 Kinder
-
-A2Y
-
-A3Y
-
-A4Y
-
-A5Y
-
-A6Y
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-10
-10
-14
-14
-
-0.3
-0.3
-0.4
-0.4
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-18
-18
-18
-22
-
-0.5
-0.5
-0.5
-0.6
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-26
-27
-31
-63
-
-0.7
-0.7
-0.8
-1.6
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-68
-73
-78
-79
-
-1.7
-1.8
-1.9
-1.9
-
-4
-4
-4
-8
-
-0.1
-0.1
-0.1
-0.2
-
-4
-4
-4
-4
-
-0.1
-0.1
-0.1
-0.1
-
-4
-4
-4
-4
-
-0.1
-0.1
-0.1
-0.1
-
-4
-4
-4
-4
-
-0.1
-0.1
-0.1
-0.1
-
-84
-89
-95
-100
-
-2.0
-2.1
-2.2
-2.3
-
-12
-12
-12
-17
-
-0.3
-0.3
-0.3
-0.4
-
-4
-4
-4
-4
-
-0.1
-0.1
-0.1
-0.1
-
-4
-4
-4
-4
-
-0.1
-0.1
-0.1
-0.1
-
-4
-4
-4
-4
-
-0.1
-0.1
-0.1
-0.1
-
-11
-
-AY
-ALLEINSTEHENDE
-
-BruttoMonatseinkommen
-(Bar- und Naturallohn einschliesslich
-sämtliche Zulagen wie Kinderzulagen
-und Nebenleistungen)
-
-12
-
-Ledige, Getrennte,
-Geschiedene, Verwitwete
-0 Kinder
-
-1 Kind
-
-A0Y
-
-A1Y
-
-CHF
-
-%
-
-CHF
-
-%
-
-4401 – 4450
-4451 – 4500
-4501 – 4550
-4551 – 4600
-
-323
-331
-339
-343
-
-7.3
-7.4
-7.5
-7.5
-
-207
-214
-221
-228
-
-4.7
-4.8
-4.9
-5.0
-
-4601 – 4650
-4651 – 4700
-4701 – 4750
-4751 – 4800
-
-351
-359
-368
-377
-
-7.6
-7.7
-7.8
-7.9
-
-235
-243
-245
-253
-
-5.1
-5.2
-5.2
-5.3
-
-4801 – 4850
-4851 – 4900
-4901 – 4950
-4951 – 5000
-
-381
-390
-398
-407
-
-7.9
-8.0
-8.1
-8.2
-
-260
-268
-285
-293
-
-5.4
-5.5
-5.8
-5.9
-
-5001 – 5050
-5051 – 5100
-5101 – 5150
-5151 – 5200
-
-417
-426
-430
-439
-
-8.3
-8.4
-8.4
-8.5
-
-301
-309
-312
-320
-
-6.0
-6.1
-6.1
-6.2
-
-5201 – 5250
-5251 – 5300
-5301 – 5350
-5351 – 5400
-
-449
-458
-463
-473
-
-8.6
-8.7
-8.7
-8.8
-
-329
-337
-346
-354
-
-6.3
-6.4
-6.5
-6.6
-
-5401 – 5450
-5451 – 5500
-5501 – 5550
-5551 – 5600
-
-482
-492
-502
-512
-
-8.9
-9.0
-9.1
-9.2
-
-358
-366
-375
-384
-
-6.6
-6.7
-6.8
-6.9
-
-5601 – 5650
-5651 – 5700
-5701 – 5750
-5751 – 5800
-
-523
-533
-543
-548
-
-9.3
-9.4
-9.5
-9.5
-
-393
-402
-412
-421
-
-7.0
-7.1
-7.2
-7.3
-
-Ausgabe 2014
-Der Tarif A gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt
-lebende und verwitwete steuerpflichtige Personen, die nicht mit Kindern
-im gleichen Haushalt zusammen leben.
-2 Kinder
-
-3 Kinder
-
-4 Kinder
-
-5 Kinder
-
-6 Kinder
-
-A2Y
-
-A3Y
-
-A4Y
-
-A5Y
-
-A6Y
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-101
-107
-122
-128
-
-2.3
-2.4
-2.7
-2.8
-
-17
-17
-22
-27
-
-0.4
-0.4
-0.5
-0.6
-
-4
-4
-4
-4
-
-0.1
-0.1
-0.1
-0.1
-
-4
-4
-4
-4
-
-0.1
-0.1
-0.1
-0.1
-
-4
-4
-4
-4
-
-0.1
-0.1
-0.1
-0.1
-
-134
-140
-141
-148
-
-2.9
-3.0
-3.0
-3.1
-
-27
-32
-33
-66
-
-0.6
-0.7
-0.7
-1.4
-
-4
-4
-4
-4
-
-0.1
-0.1
-0.1
-0.1
-
-4
-4
-4
-4
-
-0.1
-0.1
-0.1
-0.1
-
-4
-4
-4
-4
-
-0.1
-0.1
-0.1
-0.1
-
-154
-160
-167
-174
-
-3.2
-3.3
-3.4
-3.5
-
-72
-78
-78
-84
-
-1.5
-1.6
-1.6
-1.7
-
-4
-4
-4
-9
-
-0.1
-0.1
-0.1
-0.2
-
-4
-4
-4
-4
-
-0.1
-0.1
-0.1
-0.1
-
-4
-4
-4
-4
-
-0.1
-0.1
-0.1
-0.1
-
-175
-182
-199
-207
-
-3.5
-3.6
-3.9
-4.0
-
-90
-91
-97
-103
-
-1.8
-1.8
-1.9
-2.0
-
-10
-15
-15
-15
-
-0.2
-0.3
-0.3
-0.3
-
-5
-5
-5
-5
-
-0.1
-0.1
-0.1
-0.1
-
-5
-5
-5
-5
-
-0.1
-0.1
-0.1
-0.1
-
-214
-221
-228
-236
-
-4.1
-4.2
-4.3
-4.4
-
-109
-110
-127
-134
-
-2.1
-2.1
-2.4
-2.5
-
-20
-26
-26
-26
-
-0.4
-0.5
-0.5
-0.5
-
-5
-5
-5
-5
-
-0.1
-0.1
-0.1
-0.1
-
-5
-5
-5
-5
-
-0.1
-0.1
-0.1
-0.1
-
-238
-246
-254
-262
-
-4.4
-4.5
-4.6
-4.7
-
-135
-142
-149
-156
-
-2.5
-2.6
-2.7
-2.8
-
-32
-32
-66
-72
-
-0.6
-0.6
-1.2
-1.3
-
-5
-5
-5
-5
-
-0.1
-0.1
-0.1
-0.1
-
-5
-5
-5
-5
-
-0.1
-0.1
-0.1
-0.1
-
-281
-295
-297
-306
-
-5.0
-5.2
-5.2
-5.3
-
-163
-170
-177
-184
-
-2.9
-3.0
-3.1
-3.2
-
-78
-85
-85
-92
-
-1.4
-1.5
-1.5
-1.6
-
-5
-11
-11
-11
-
-0.1
-0.2
-0.2
-0.2
-
-5
-5
-5
-5
-
-0.1
-0.1
-0.1
-0.1
-
-13
-
-AY
-ALLEINSTEHENDE
-
-BruttoMonatseinkommen
-(Bar- und Naturallohn einschliesslich
-sämtliche Zulagen wie Kinderzulagen
-und Nebenleistungen)
-
-14
-
-Ledige, Getrennte,
-Geschiedene, Verwitwete
-0 Kinder
-
-1 Kind
-
-A0Y
-
-A1Y
-
-CHF
-
-%
-
-CHF
-
-%
-
-5801 – 5850
-5851 – 5900
-5901 – 5950
-5951 – 6000
-
-559
-569
-580
-591
-
-9.6
-9.7
-9.8
-9.9
-
-431
-440
-450
-460
-
-7.4
-7.5
-7.6
-7.7
-
-6001 – 6050
-6051 – 6100
-6101 – 6150
-6151 – 6200
-
-602
-613
-624
-629
-
-10.0
-10.1
-10.2
-10.2
-
-469
-479
-490
-500
-
-7.8
-7.9
-8.0
-8.1
-
-6201 – 6250
-6251 – 6300
-6301 – 6350
-6351 – 6400
-
-641
-652
-664
-675
-
-10.3
-10.4
-10.5
-10.6
-
-510
-520
-531
-541
-
-8.2
-8.3
-8.4
-8.5
-
-6401 – 6450
-6451 – 6500
-6501 – 6550
-6551 – 6600
-
-681
-692
-704
-716
-
-10.6
-10.7
-10.8
-10.9
-
-552
-556
-567
-578
-
-8.6
-8.6
-8.7
-8.8
-
-6601 – 6650
-6651 – 6700
-6701 – 6750
-6751 – 6800
-
-728
-734
-746
-758
-
-11.0
-11.0
-11.1
-11.2
-
-589
-600
-611
-616
-
-8.9
-9.0
-9.1
-9.1
-
-6801 – 6850
-6851 – 6900
-6901 – 6950
-6951 – 7000
-
-771
-776
-789
-795
-
-11.3
-11.3
-11.4
-11.4
-
-627
-639
-650
-662
-
-9.2
-9.3
-9.4
-9.5
-
-7001 – 7050
-7051 – 7100
-7101 – 7150
-7151 – 7200
-
-807
-820
-826
-839
-
-11.5
-11.6
-11.6
-11.7
-
-674
-679
-691
-703
-
-9.6
-9.6
-9.7
-9.8
-
-Ausgabe 2014
-Der Tarif A gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt
-lebende und verwitwete steuerpflichtige Personen, die nicht mit Kindern
-im gleichen Haushalt zusammen leben.
-2 Kinder
-
-3 Kinder
-
-4 Kinder
-
-5 Kinder
-
-6 Kinder
-
-A2Y
-
-A3Y
-
-A4Y
-
-A5Y
-
-A6Y
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-314
-323
-331
-340
-
-5.4
-5.5
-5.6
-5.7
-
-203
-211
-219
-227
-
-3.5
-3.6
-3.7
-3.8
-
-99
-105
-106
-125
-
-1.7
-1.8
-1.8
-2.1
-
-17
-17
-23
-23
-
-0.3
-0.3
-0.4
-0.4
-
-5
-5
-5
-5
-
-0.1
-0.1
-0.1
-0.1
-
-349
-358
-367
-376
-
-5.8
-5.9
-6.0
-6.1
-
-234
-236
-245
-253
-
-3.9
-3.9
-4.0
-4.1
-
-132
-133
-140
-148
-
-2.2
-2.2
-2.3
-2.4
-
-30
-30
-36
-67
-
-0.5
-0.5
-0.6
-1.1
-
-6
-6
-6
-6
-
-0.1
-0.1
-0.1
-0.1
-
-385
-395
-404
-414
-
-6.2
-6.3
-6.4
-6.5
-
-261
-282
-290
-299
-
-4.2
-4.5
-4.6
-4.7
-
-155
-163
-170
-178
-
-2.5
-2.6
-2.7
-2.8
-
-74
-75
-82
-89
-
-1.2
-1.2
-1.3
-1.4
-
-6
-6
-12
-12
-
-0.1
-0.1
-0.2
-0.2
-
-424
-433
-437
-447
-
-6.6
-6.7
-6.7
-6.8
-
-308
-310
-319
-328
-
-4.8
-4.8
-4.9
-5.0
-
-179
-200
-208
-216
-
-2.8
-3.1
-3.2
-3.3
-
-89
-97
-104
-111
-
-1.4
-1.5
-1.6
-1.7
-
-12
-12
-19
-19
-
-0.2
-0.2
-0.3
-0.3
-
-457
-467
-477
-487
-
-6.9
-7.0
-7.1
-7.2
-
-337
-347
-356
-365
-
-5.1
-5.2
-5.3
-5.4
-
-225
-233
-242
-243
-
-3.4
-3.5
-3.6
-3.6
-
-125
-126
-134
-142
-
-1.9
-1.9
-2.0
-2.1
-
-26
-26
-26
-33
-
-0.4
-0.4
-0.4
-0.5
-
-498
-508
-519
-530
-
-7.3
-7.4
-7.5
-7.6
-
-375
-385
-394
-397
-
-5.5
-5.6
-5.7
-5.7
-
-252
-261
-283
-292
-
-3.7
-3.8
-4.1
-4.2
-
-150
-158
-159
-167
-
-2.2
-2.3
-2.3
-2.4
-
-68
-75
-76
-83
-
-1.0
-1.1
-1.1
-1.2
-
-540
-551
-555
-566
-
-7.7
-7.8
-7.8
-7.9
-
-414
-417
-427
-437
-
-5.9
-5.9
-6.0
-6.1
-
-302
-304
-313
-322
-
-4.3
-4.3
-4.4
-4.5
-
-175
-183
-199
-208
-
-2.5
-2.6
-2.8
-2.9
-
-84
-91
-99
-100
-
-1.2
-1.3
-1.4
-1.4
-
-15
-
-AY
-ALLEINSTEHENDE
-
-BruttoMonatseinkommen
-(Bar- und Naturallohn einschliesslich
-sämtliche Zulagen wie Kinderzulagen
-und Nebenleistungen)
-
-16
-
-Ledige, Getrennte,
-Geschiedene, Verwitwete
-0 Kinder
-
-1 Kind
-
-A0Y
-
-A1Y
-
-CHF
-
-%
-
-CHF
-
-%
-
-7201 – 7250
-7251 – 7300
-7301 – 7350
-7351 – 7400
-
-852
-865
-871
-885
-
-11.8
-11.9
-11.9
-12.0
-
-715
-727
-732
-744
-
-9.9
-10.0
-10.0
-10.1
-
-7401 – 7450
-7451 – 7500
-7501 – 7550
-7551 – 7600
-
-891
-904
-918
-924
-
-12.0
-12.1
-12.2
-12.2
-
-757
-762
-775
-787
-
-10.2
-10.2
-10.3
-10.4
-
-7601 – 7650
-7651 – 7700
-7701 – 7750
-7751 – 7800
-
-937
-951
-957
-971
-
-12.3
-12.4
-12.4
-12.5
-
-793
-805
-818
-831
-
-10.4
-10.5
-10.6
-10.7
-
-7801 – 7850
-7851 – 7900
-7901 – 7950
-7951 – 8000
-
-985
-992
-1006
-1020
-
-12.6
-12.6
-12.7
-12.8
-
-837
-850
-855
-869
-
-10.7
-10.8
-10.8
-10.9
-
-8001 – 8050
-8051 – 8100
-8101 – 8150
-8151 – 8200
-
-1035
-1041
-1056
-1070
-
-12.9
-12.9
-13.0
-13.1
-
-882
-896
-901
-915
-
-11.0
-11.1
-11.1
-11.2
-
-8201 – 8250
-8251 – 8300
-8301 – 8350
-8351 – 8400
-
-1077
-1092
-1107
-1113
-
-13.1
-13.2
-13.3
-13.3
-
-929
-935
-949
-954
-
-11.3
-11.3
-11.4
-11.4
-
-8401 – 8450
-8451 – 8500
-8501 – 8550
-8551 – 8600
-
-1128
-1144
-1150
-1166
-
-13.4
-13.5
-13.5
-13.6
-
-968
-983
-988
-1003
-
-11.5
-11.6
-11.6
-11.7
-
-Ausgabe 2014
-Der Tarif A gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt
-lebende und verwitwete steuerpflichtige Personen, die nicht mit Kindern
-im gleichen Haushalt zusammen leben.
-2 Kinder
-
-3 Kinder
-
-4 Kinder
-
-5 Kinder
-
-6 Kinder
-
-A2Y
-
-A3Y
-
-A4Y
-
-A5Y
-
-A6Y
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-578
-589
-600
-604
-
-8.0
-8.1
-8.2
-8.2
-
-447
-458
-468
-479
-
-6.2
-6.3
-6.4
-6.5
-
-332
-341
-344
-354
-
-4.6
-4.7
-4.7
-4.8
-
-216
-225
-234
-236
-
-3.0
-3.1
-3.2
-3.2
-
-108
-123
-131
-132
-
-1.5
-1.7
-1.8
-1.8
-
-616
-627
-639
-651
-
-8.3
-8.4
-8.5
-8.6
-
-482
-493
-504
-515
-
-6.5
-6.6
-6.7
-6.8
-
-363
-373
-383
-393
-
-4.9
-5.0
-5.1
-5.2
-
-245
-254
-263
-280
-
-3.3
-3.4
-3.5
-3.7
-
-141
-149
-158
-159
-
-1.9
-2.0
-2.1
-2.1
-
-655
-667
-679
-691
-
-8.6
-8.7
-8.8
-8.9
-
-526
-537
-548
-559
-
-6.9
-7.0
-7.1
-7.2
-
-396
-406
-417
-427
-
-5.2
-5.3
-5.4
-5.5
-
-289
-299
-309
-311
-
-3.8
-3.9
-4.0
-4.0
-
-167
-176
-177
-202
-
-2.2
-2.3
-2.3
-2.6
-
-704
-708
-721
-733
-
-9.0
-9.0
-9.1
-9.2
-
-563
-574
-586
-598
-
-7.2
-7.3
-7.4
-7.5
-
-438
-448
-451
-462
-
-5.6
-5.7
-5.7
-5.8
-
-320
-330
-340
-350
-
-4.1
-4.2
-4.3
-4.4
-
-211
-212
-221
-231
-
-2.7
-2.7
-2.8
-2.9
-
-746
-750
-763
-776
-
-9.3
-9.3
-9.4
-9.5
-
-609
-613
-625
-637
-
-7.6
-7.6
-7.7
-7.8
-
-473
-484
-495
-506
-
-5.9
-6.0
-6.1
-6.2
-
-353
-363
-373
-376
-
-4.4
-4.5
-4.6
-4.6
-
-240
-242
-251
-261
-
-3.0
-3.0
-3.1
-3.2
-
-781
-794
-807
-812
-
-9.5
-9.6
-9.7
-9.7
-
-649
-653
-666
-678
-
-7.9
-7.9
-8.0
-8.1
-
-518
-521
-532
-544
-
-6.3
-6.3
-6.4
-6.5
-
-386
-397
-407
-418
-
-4.7
-4.8
-4.9
-5.0
-
-279
-289
-299
-301
-
-3.4
-3.5
-3.6
-3.6
-
-825
-839
-843
-857
-
-9.8
-9.9
-9.9
-10.0
-
-690
-703
-707
-720
-
-8.2
-8.3
-8.3
-8.4
-
-556
-567
-571
-583
-
-6.6
-6.7
-6.7
-6.8
-
-429
-432
-443
-454
-
-5.1
-5.1
-5.2
-5.3
-
-311
-322
-332
-334
-
-3.7
-3.8
-3.9
-3.9
-
-17
-
-AY
-ALLEINSTEHENDE
-
-BruttoMonatseinkommen
-(Bar- und Naturallohn einschliesslich
-sämtliche Zulagen wie Kinderzulagen
-und Nebenleistungen)
-
-18
-
-Ledige, Getrennte,
-Geschiedene, Verwitwete
-0 Kinder
-
-1 Kind
-
-A0Y
-
-A1Y
-
-CHF
-
-%
-
-CHF
-
-%
-
-8601 – 8650
-8651 – 8700
-8701 – 8750
-8751 – 8800
-
-1181
-1188
-1204
-1219
-
-13.7
-13.7
-13.8
-13.9
-
-1017
-1032
-1038
-1053
-
-11.8
-11.9
-11.9
-12.0
-
-8801 – 8850
-8851 – 8900
-8901 – 8950
-8951 – 9000
-
-1226
-1242
-1258
-1265
-
-13.9
-14.0
-14.1
-14.1
-
-1067
-1082
-1088
-1103
-
-12.1
-12.2
-12.2
-12.3
-
-9001 – 9050
-9051 – 9100
-9101 – 9150
-9151 – 9200
-
-1281
-1288
-1304
-1321
-
-14.2
-14.2
-14.3
-14.4
-
-1110
-1125
-1140
-1146
-
-12.3
-12.4
-12.5
-12.5
-
-9201 – 9250
-9251 – 9300
-9301 – 9350
-9351 – 9400
-
-1328
-1344
-1352
-1368
-
-14.4
-14.5
-14.5
-14.6
-
-1162
-1177
-1193
-1200
-
-12.6
-12.7
-12.8
-12.8
-
-9401 – 9450
-9451 – 9500
-9501 – 9550
-9551 – 9600
-
-1376
-1392
-1400
-1417
-
-14.6
-14.7
-14.7
-14.8
-
-1215
-1222
-1238
-1254
-
-12.9
-12.9
-13.0
-13.1
-
-9601 – 9650
-9651 – 9700
-9701 – 9750
-9751 – 9800
-
-1424
-1441
-1449
-1466
-
-14.8
-14.9
-14.9
-15.0
-
-1260
-1277
-1283
-1300
-
-13.1
-13.2
-13.2
-13.3
-
-9801 – 9850
-9851 – 9900
-9901 – 9950
-9951 – 10000
-
-1483
-1491
-1508
-1516
-
-15.1
-15.1
-15.2
-15.2
-
-1316
-1323
-1339
-1346
-
-13.4
-13.4
-13.5
-13.5
-
-Ausgabe 2014
-Der Tarif A gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt
-lebende und verwitwete steuerpflichtige Personen, die nicht mit Kindern
-im gleichen Haushalt zusammen leben.
-2 Kinder
-
-3 Kinder
-
-4 Kinder
-
-5 Kinder
-
-6 Kinder
-
-A2Y
-
-A3Y
-
-A4Y
-
-A5Y
-
-A6Y
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-871
-876
-889
-903
-
-10.1
-10.1
-10.2
-10.3
-
-733
-737
-750
-763
-
-8.5
-8.5
-8.6
-8.7
-
-595
-607
-610
-623
-
-6.9
-7.0
-7.0
-7.1
-
-465
-477
-479
-491
-
-5.4
-5.5
-5.5
-5.6
-
-345
-355
-366
-368
-
-4.0
-4.1
-4.2
-4.2
-
-908
-923
-937
-942
-
-10.3
-10.4
-10.5
-10.5
-
-767
-781
-794
-807
-
-8.7
-8.8
-8.9
-9.0
-
-635
-647
-651
-664
-
-7.2
-7.3
-7.3
-7.4
-
-503
-514
-526
-529
-
-5.7
-5.8
-5.9
-5.9
-
-379
-390
-401
-403
-
-4.3
-4.4
-4.5
-4.5
-
-956
-961
-976
-990
-
-10.6
-10.6
-10.7
-10.8
-
-812
-825
-839
-844
-
-9.0
-9.1
-9.2
-9.2
-
-676
-689
-693
-706
-
-7.5
-7.6
-7.6
-7.7
-
-541
-553
-565
-568
-
-6.0
-6.1
-6.2
-6.2
-
-415
-426
-438
-440
-
-4.6
-4.7
-4.8
-4.8
-
-996
-1010
-1025
-1040
-
-10.8
-10.9
-11.0
-11.1
-
-857
-862
-876
-890
-
-9.3
-9.3
-9.4
-9.5
-
-719
-723
-736
-750
-
-7.8
-7.8
-7.9
-8.0
-
-581
-593
-606
-609
-
-6.3
-6.4
-6.5
-6.5
-
-452
-463
-475
-478
-
-4.9
-5.0
-5.1
-5.1
-
-1046
-1061
-1076
-1081
-
-11.1
-11.2
-11.3
-11.3
-
-895
-909
-923
-928
-
-9.5
-9.6
-9.7
-9.7
-
-763
-767
-781
-794
-
-8.1
-8.1
-8.2
-8.3
-
-622
-634
-638
-651
-
-6.6
-6.7
-6.7
-6.8
-
-490
-502
-514
-526
-
-5.2
-5.3
-5.4
-5.5
-
-1097
-1112
-1118
-1133
-
-11.4
-11.5
-11.5
-11.6
-
-943
-957
-962
-977
-
-9.8
-9.9
-9.9
-10.0
-
-798
-812
-816
-830
-
-8.3
-8.4
-8.4
-8.5
-
-664
-677
-680
-694
-
-6.9
-7.0
-7.0
-7.1
-
-529
-541
-554
-557
-
-5.5
-5.6
-5.7
-5.7
-
-1149
-1155
-1171
-1187
-
-11.7
-11.7
-11.8
-11.9
-
-982
-997
-1012
-1017
-
-10.0
-10.1
-10.2
-10.2
-
-844
-849
-863
-877
-
-8.6
-8.6
-8.7
-8.8
-
-707
-720
-724
-738
-
-7.2
-7.3
-7.3
-7.4
-
-569
-582
-595
-598
-
-5.8
-5.9
-6.0
-6.0
-
-19
-
-AY
-ALLEINSTEHENDE
-
-BruttoMonatseinkommen
-(Bar- und Naturallohn einschliesslich
-sämtliche Zulagen wie Kinderzulagen
-und Nebenleistungen)
-
-Ledige, Getrennte,
-Geschiedene, Verwitwete
-0 Kinder
-
-1 Kind
-
-A0Y
-
-A1Y
-
-CHF
-
-20
-
-%
-
-CHF
-
-%
-
-10001 – 10500
-10501 – 11000
-11001 – 11500
-11501 – 12000
-
-15.5
-16.0
-16.5
-17.0
-
-13.8
-14.4
-14.9
-15.5
-
-12001 – 12500
-12501 – 13000
-13001 – 13500
-13501 – 14000
-
-17.5
-18.0
-18.4
-18.7
-
-16.0
-16.5
-17.0
-17.4
-
-14001 – 14500
-14501 – 15000
-15001 – 15500
-15501 – 16000
-
-19.2
-19.5
-19.9
-20.3
-
-17.8
-18.2
-18.6
-19.0
-
-16001 – 16500
-16501 – 17000
-17001 – 17500
-17501 – 18000
-
-20.6
-21.0
-21.3
-21.6
-
-19.4
-19.7
-20.1
-20.4
-
-18001 – 18500
-18501 – 19000
-19001 – 19500
-19501 – 20000
-
-21.9
-22.2
-22.5
-22.8
-
-20.7
-21.0
-21.4
-21.7
-
-20001 – 20500
-20501 – 21000
-21001 – 21500
-21501 – 22000
-
-23.0
-23.3
-23.5
-23.7
-
-22.0
-22.2
-22.5
-22.7
-
-22001 – 22500
-22501 – 23000
-23001 – 23500
-23501 – 24000
-
-24.0
-24.2
-24.4
-24.6
-
-23.0
-23.2
-23.4
-23.6
-
-Ausgabe 2014
-Der Tarif A gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt
-lebende und verwitwete steuerpflichtige Personen, die nicht mit Kindern
-im gleichen Haushalt zusammen leben.
-2 Kinder
-
-3 Kinder
-
-4 Kinder
-
-5 Kinder
-
-6 Kinder
-
-A2Y
-
-A3Y
-
-A4Y
-
-A5Y
-
-A6Y
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-12.2
-12.8
-13.4
-14.0
-
-10.6
-11.3
-11.9
-12.5
-
-9.1
-9.8
-10.4
-11.1
-
-7.7
-8.4
-9.0
-9.7
-
-6.4
-7.1
-7.7
-8.4
-
-14.5
-15.1
-15.6
-16.0
-
-13.1
-13.6
-14.2
-14.7
-
-11.7
-12.3
-12.8
-13.4
-
-10.3
-10.9
-11.5
-12.1
-
-9.0
-9.6
-10.2
-10.8
-
-16.5
-16.9
-17.3
-17.7
-
-15.2
-15.6
-16.1
-16.5
-
-13.9
-14.4
-14.9
-15.3
-
-12.6
-13.1
-13.6
-14.1
-
-11.4
-11.9
-12.4
-12.9
-
-18.1
-18.5
-18.9
-19.3
-
-16.9
-17.3
-17.7
-18.1
-
-15.7
-16.1
-16.5
-17.0
-
-14.5
-15.0
-15.4
-15.8
-
-13.4
-13.9
-14.3
-14.7
-
-19.6
-19.9
-20.2
-20.6
-
-18.5
-18.8
-19.1
-19.5
-
-17.3
-17.7
-18.1
-18.4
-
-16.2
-16.6
-17.0
-17.4
-
-15.1
-15.6
-16.0
-16.4
-
-20.9
-21.2
-21.5
-21.7
-
-19.8
-20.1
-20.4
-20.7
-
-18.7
-19.1
-19.4
-19.7
-
-17.7
-18.1
-18.4
-18.8
-
-16.7
-17.1
-17.4
-17.8
-
-22.0
-22.2
-22.5
-22.7
-
-21.0
-21.3
-21.6
-21.8
-
-20.1
-20.3
-20.6
-20.9
-
-19.1
-19.4
-19.7
-20.0
-
-18.1
-18.4
-18.7
-19.1
-
-21
-
-AY
-ALLEINSTEHENDE
-
-BruttoMonatseinkommen
-(Bar- und Naturallohn einschliesslich
-sämtliche Zulagen wie Kinderzulagen
-und Nebenleistungen)
-
-Ledige, Getrennte,
-Geschiedene, Verwitwete
-0 Kinder
-
-1 Kind
-
-A0Y
-
-A1Y
-
-CHF
-
-22
-
-%
-
-CHF
-
-%
-
-24001 – 24500
-24501 – 25000
-25001 – 25500
-25501 – 26000
-
-24.7
-24.9
-25.1
-25.2
-
-23.8
-24.0
-24.2
-24.4
-
-26001 – 26500
-26501 – 27000
-27001 – 27500
-27501 – 28000
-
-25.4
-25.5
-25.7
-25.8
-
-24.6
-24.7
-24.9
-25.0
-
-28001 – 28500
-28501 – 29000
-29001 – 29500
-29501 – 30000
-
-26.0
-26.1
-26.2
-26.4
-
-25.2
-25.3
-25.5
-25.6
-
-Ausgabe 2014
-Der Tarif A gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt
-lebende und verwitwete steuerpflichtige Personen, die nicht mit Kindern
-im gleichen Haushalt zusammen leben.
-2 Kinder
-
-3 Kinder
-
-4 Kinder
-
-5 Kinder
-
-6 Kinder
-
-A2Y
-
-A3Y
-
-A4Y
-
-A5Y
-
-A6Y
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-22.9
-23.1
-23.4
-23.5
-
-22.0
-22.3
-22.5
-22.7
-
-21.1
-21.4
-21.6
-21.9
-
-20.3
-20.5
-20.8
-21.0
-
-19.4
-19.6
-19.9
-20.2
-
-23.7
-23.9
-24.1
-24.3
-
-22.9
-23.1
-23.3
-23.5
-
-22.1
-22.3
-22.5
-22.7
-
-21.2
-21.5
-21.7
-21.9
-
-20.4
-20.7
-20.9
-21.1
-
-24.4
-24.6
-24.7
-24.9
-
-23.7
-23.8
-24.0
-24.1
-
-22.9
-23.1
-23.2
-23.4
-
-22.1
-22.3
-22.5
-22.7
-
-21.3
-21.6
-21.8
-22.0
-
-23
-
-BY
-BruttoMonatseinkommen
-(Bar- und Naturallohn einschliesslich
-sämtliche Zulagen wie Kinderzulagen
-und Nebenleistungen)
-
-VERHEIRATETE
-Alleinverdiener
-0 Kinder
-
-1 Kind
-
-B0Y
-
-B1Y
-
-CHF
-
-24
-
-%
-
-CHF
-
-0 – 250
-251 – 300
-301 – 350
-351 – 400
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-401 – 450
-451 – 500
-501 – 550
-551 – 600
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-601 – 650
-651 – 700
-701 – 750
-751 – 800
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-801 – 850
-851 – 900
-901 – 950
-951 – 1000
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-1001 – 1050
-1051 – 1100
-1101 – 1150
-1151 – 1200
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-1201 – 1250
-1251 – 1300
-1301 – 1350
-1351 – 1400
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-1401 – 1450
-1451 – 1500
-1501 – 1550
-1551 – 1600
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-%
-
-Ausgabe 2014
-
-Der Tarif B gilt für Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe
-leben und bei denen sich die Erwerbstätigkeit auf einen Ehegatten beschränkt.
-2 Kinder
-
-3 Kinder
-
-4 Kinder
-
-5 Kinder
-
-6 Kinder
-
-B2Y
-
-B3Y
-
-B4Y
-
-B5Y
-
-B6Y
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-%
-
-25
-
-BY
-BruttoMonatseinkommen
-(Bar- und Naturallohn einschliesslich
-sämtliche Zulagen wie Kinderzulagen
-und Nebenleistungen)
-
-VERHEIRATETE
-Alleinverdiener
-0 Kinder
-
-1 Kind
-
-B0Y
-
-B1Y
-
-CHF
-
-26
-
-%
-
-CHF
-
-1601 – 1650
-1651 – 1700
-1701 – 1750
-1751 – 1800
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-1801 – 1850
-1851 – 1900
-1901 – 1950
-1951 – 2000
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2001 – 2050
-2051 – 2100
-2101 – 2150
-2151 – 2200
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2201 – 2250
-2251 – 2300
-2301 – 2350
-2351 – 2400
-
-2
-4
-4
-4
-
-0.2
-0.2
-0.2
-
-2
-2
-2
-2
-
-2401 – 2450
-2451 – 2500
-2501 – 2550
-2551 – 2600
-
-7
-7
-7
-10
-
-0.3
-0.3
-0.3
-0.4
-
-2
-2
-2
-2
-
-2601 – 2650
-2651 – 2700
-2701 – 2750
-2751 – 2800
-
-10
-10
-24
-27
-
-0.4
-0.4
-0.9
-1.0
-
-2
-2
-2
-2
-
-2801 – 2850
-2851 – 2900
-2901 – 2950
-2951 – 3000
-
-28
-31
-32
-35
-
-1.0
-1.1
-1.1
-1.2
-
-2
-2
-2
-2
-
-%
-
-Ausgabe 2014
-
-Der Tarif B gilt für Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe
-leben und bei denen sich die Erwerbstätigkeit auf einen Ehegatten beschränkt.
-2 Kinder
-
-3 Kinder
-
-4 Kinder
-
-5 Kinder
-
-6 Kinder
-
-B2Y
-
-B3Y
-
-B4Y
-
-B5Y
-
-B6Y
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-%
-
-27
-
-BY
-BruttoMonatseinkommen
-(Bar- und Naturallohn einschliesslich
-sämtliche Zulagen wie Kinderzulagen
-und Nebenleistungen)
-
-28
-
-VERHEIRATETE
-Alleinverdiener
-0 Kinder
-
-1 Kind
-
-B0Y
-
-B1Y
-
-CHF
-
-%
-
-CHF
-
-%
-
-3001 – 3050
-3051 – 3100
-3101 – 3150
-3151 – 3200
-
-36
-36
-40
-41
-
-1.2
-1.2
-1.3
-1.3
-
-3
-6
-6
-6
-
-0.1
-0.2
-0.2
-0.2
-
-3201 – 3250
-3251 – 3300
-3301 – 3350
-3351 – 3400
-
-45
-52
-53
-57
-
-1.4
-1.6
-1.6
-1.7
-
-6
-9
-9
-10
-
-0.2
-0.3
-0.3
-0.3
-
-3401 – 3450
-3451 – 3500
-3501 – 3550
-3551 – 3600
-
-61
-62
-66
-67
-
-1.8
-1.8
-1.9
-1.9
-
-10
-24
-28
-28
-
-0.3
-0.7
-0.8
-0.8
-
-3601 – 3650
-3651 – 3700
-3701 – 3750
-3751 – 3800
-
-68
-73
-74
-79
-
-1.9
-2.0
-2.0
-2.1
-
-32
-33
-33
-37
-
-0.9
-0.9
-0.9
-1.0
-
-3801 – 3850
-3851 – 3900
-3901 – 3950
-3951 – 4000
-
-87
-89
-94
-95
-
-2.3
-2.3
-2.4
-2.4
-
-38
-38
-43
-43
-
-1.0
-1.0
-1.1
-1.1
-
-4001 – 4050
-4051 – 4100
-4101 – 4150
-4151 – 4200
-
-100
-105
-111
-112
-
-2.5
-2.6
-2.7
-2.7
-
-52
-52
-57
-58
-
-1.3
-1.3
-1.4
-1.4
-
-4201 – 4250
-4251 – 4300
-4301 – 4350
-4351 – 4400
-
-118
-119
-125
-135
-
-2.8
-2.8
-2.9
-3.1
-
-63
-64
-69
-70
-
-1.5
-1.5
-1.6
-1.6
-
-Ausgabe 2014
-
-Der Tarif B gilt für Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe
-leben und bei denen sich die Erwerbstätigkeit auf einen Ehegatten beschränkt.
-2 Kinder
-
-3 Kinder
-
-4 Kinder
-
-5 Kinder
-
-6 Kinder
-
-B2Y
-
-B3Y
-
-B4Y
-
-B5Y
-
-B6Y
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-7
-7
-
-0.1
-0.1
-0.2
-0.2
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-8
-8
-8
-12
-
-0.2
-0.2
-0.2
-0.3
-
-4
-4
-4
-4
-
-0.1
-0.1
-0.1
-0.1
-
-4
-4
-4
-4
-
-0.1
-0.1
-0.1
-0.1
-
-4
-4
-4
-4
-
-0.1
-0.1
-0.1
-0.1
-
-4
-4
-4
-4
-
-0.1
-0.1
-0.1
-0.1
-
-25
-25
-30
-30
-
-0.6
-0.6
-0.7
-0.7
-
-4
-4
-4
-4
-
-0.1
-0.1
-0.1
-0.1
-
-4
-4
-4
-4
-
-0.1
-0.1
-0.1
-0.1
-
-4
-4
-4
-4
-
-0.1
-0.1
-0.1
-0.1
-
-4
-4
-4
-4
-
-0.1
-0.1
-0.1
-0.1
-
-29
-
-BY
-BruttoMonatseinkommen
-(Bar- und Naturallohn einschliesslich
-sämtliche Zulagen wie Kinderzulagen
-und Nebenleistungen)
-
-30
-
-VERHEIRATETE
-Alleinverdiener
-0 Kinder
-
-1 Kind
-
-B0Y
-
-B1Y
-
-CHF
-
-%
-
-CHF
-
-%
-
-4401 – 4450
-4451 – 4500
-4501 – 4550
-4551 – 4600
-
-141
-143
-149
-150
-
-3.2
-3.2
-3.3
-3.3
-
-75
-76
-76
-86
-
-1.7
-1.7
-1.7
-1.9
-
-4601 – 4650
-4651 – 4700
-4701 – 4750
-4751 – 4800
-
-157
-158
-165
-171
-
-3.4
-3.4
-3.5
-3.6
-
-87
-93
-94
-100
-
-1.9
-2.0
-2.0
-2.1
-
-4801 – 4850
-4851 – 4900
-4901 – 4950
-4951 – 5000
-
-173
-180
-182
-189
-
-3.6
-3.7
-3.7
-3.8
-
-101
-107
-108
-114
-
-2.1
-2.2
-2.2
-2.3
-
-5001 – 5050
-5051 – 5100
-5101 – 5150
-5151 – 5200
-
-195
-197
-205
-207
-
-3.9
-3.9
-4.0
-4.0
-
-115
-121
-133
-134
-
-2.3
-2.4
-2.6
-2.6
-
-5201 – 5250
-5251 – 5300
-5301 – 5350
-5351 – 5400
-
-214
-216
-223
-225
-
-4.1
-4.1
-4.2
-4.2
-
-141
-142
-143
-150
-
-2.7
-2.7
-2.7
-2.8
-
-5401 – 5450
-5451 – 5500
-5501 – 5550
-5551 – 5600
-
-233
-235
-243
-250
-
-4.3
-4.3
-4.4
-4.5
-
-151
-158
-160
-167
-
-2.8
-2.9
-2.9
-3.0
-
-5601 – 5650
-5651 – 5700
-5701 – 5750
-5751 – 5800
-
-253
-261
-269
-271
-
-4.5
-4.6
-4.7
-4.7
-
-174
-175
-183
-184
-
-3.1
-3.1
-3.2
-3.2
-
-Ausgabe 2014
-
-Der Tarif B gilt für Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe
-leben und bei denen sich die Erwerbstätigkeit auf einen Ehegatten beschränkt.
-2 Kinder
-
-3 Kinder
-
-4 Kinder
-
-5 Kinder
-
-6 Kinder
-
-B2Y
-
-B3Y
-
-B4Y
-
-B5Y
-
-B6Y
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-30
-35
-36
-36
-
-0.7
-0.8
-0.8
-0.8
-
-4
-4
-4
-4
-
-0.1
-0.1
-0.1
-0.1
-
-4
-4
-4
-4
-
-0.1
-0.1
-0.1
-0.1
-
-4
-4
-4
-4
-
-0.1
-0.1
-0.1
-0.1
-
-4
-4
-4
-4
-
-0.1
-0.1
-0.1
-0.1
-
-41
-42
-42
-52
-
-0.9
-0.9
-0.9
-1.1
-
-4
-4
-4
-9
-
-0.1
-0.1
-0.1
-0.2
-
-4
-4
-4
-4
-
-0.1
-0.1
-0.1
-0.1
-
-4
-4
-4
-4
-
-0.1
-0.1
-0.1
-0.1
-
-4
-4
-4
-4
-
-0.1
-0.1
-0.1
-0.1
-
-53
-58
-59
-59
-
-1.1
-1.2
-1.2
-1.2
-
-9
-9
-9
-24
-
-0.2
-0.2
-0.2
-0.5
-
-4
-4
-4
-4
-
-0.1
-0.1
-0.1
-0.1
-
-4
-4
-4
-4
-
-0.1
-0.1
-0.1
-0.1
-
-4
-4
-4
-4
-
-0.1
-0.1
-0.1
-0.1
-
-65
-65
-71
-72
-
-1.3
-1.3
-1.4
-1.4
-
-25
-30
-30
-31
-
-0.5
-0.6
-0.6
-0.6
-
-5
-5
-5
-5
-
-0.1
-0.1
-0.1
-0.1
-
-5
-5
-5
-5
-
-0.1
-0.1
-0.1
-0.1
-
-5
-5
-5
-5
-
-0.1
-0.1
-0.1
-0.1
-
-73
-79
-85
-91
-
-1.4
-1.5
-1.6
-1.7
-
-31
-36
-37
-37
-
-0.6
-0.7
-0.7
-0.7
-
-5
-5
-5
-5
-
-0.1
-0.1
-0.1
-0.1
-
-5
-5
-5
-5
-
-0.1
-0.1
-0.1
-0.1
-
-5
-5
-5
-5
-
-0.1
-0.1
-0.1
-0.1
-
-92
-93
-99
-100
-
-1.7
-1.7
-1.8
-1.8
-
-43
-43
-49
-55
-
-0.8
-0.8
-0.9
-1.0
-
-5
-5
-5
-11
-
-0.1
-0.1
-0.1
-0.2
-
-5
-5
-5
-5
-
-0.1
-0.1
-0.1
-0.1
-
-5
-5
-5
-5
-
-0.1
-0.1
-0.1
-0.1
-
-106
-113
-114
-121
-
-1.9
-2.0
-2.0
-2.1
-
-56
-62
-62
-69
-
-1.0
-1.1
-1.1
-1.2
-
-11
-22
-28
-28
-
-0.2
-0.4
-0.5
-0.5
-
-5
-5
-5
-5
-
-0.1
-0.1
-0.1
-0.1
-
-5
-5
-5
-5
-
-0.1
-0.1
-0.1
-0.1
-
-31
-
-BY
-BruttoMonatseinkommen
-(Bar- und Naturallohn einschliesslich
-sämtliche Zulagen wie Kinderzulagen
-und Nebenleistungen)
-
-32
-
-VERHEIRATETE
-Alleinverdiener
-0 Kinder
-
-1 Kind
-
-B0Y
-
-B1Y
-
-CHF
-
-%
-
-CHF
-
-%
-
-5801 – 5850
-5851 – 5900
-5901 – 5950
-5951 – 6000
-
-279
-287
-290
-298
-
-4.8
-4.9
-4.9
-5.0
-
-192
-199
-201
-209
-
-3.3
-3.4
-3.4
-3.5
-
-6001 – 6050
-6051 – 6100
-6101 – 6150
-6151 – 6200
-
-307
-309
-318
-327
-
-5.1
-5.1
-5.2
-5.3
-
-210
-218
-226
-228
-
-3.5
-3.6
-3.7
-3.7
-
-6201 – 6250
-6251 – 6300
-6301 – 6350
-6351 – 6400
-
-336
-338
-347
-357
-
-5.4
-5.4
-5.5
-5.6
-
-236
-238
-246
-248
-
-3.8
-3.8
-3.9
-3.9
-
-6401 – 6450
-6451 – 6500
-6501 – 6550
-6551 – 6600
-
-359
-369
-378
-381
-
-5.6
-5.7
-5.8
-5.8
-
-257
-265
-267
-276
-
-4.0
-4.1
-4.1
-4.2
-
-6601 – 6650
-6651 – 6700
-6701 – 6750
-6751 – 6800
-
-390
-400
-403
-413
-
-5.9
-6.0
-6.0
-6.1
-
-278
-287
-295
-298
-
-4.2
-4.3
-4.4
-4.4
-
-6801 – 6850
-6851 – 6900
-6901 – 6950
-6951 – 7000
-
-423
-433
-436
-446
-
-6.2
-6.3
-6.3
-6.4
-
-307
-309
-318
-320
-
-4.5
-4.5
-4.6
-4.6
-
-7001 – 7050
-7051 – 7100
-7101 – 7150
-7151 – 7200
-
-456
-466
-470
-480
-
-6.5
-6.6
-6.6
-6.7
-
-330
-339
-349
-351
-
-4.7
-4.8
-4.9
-4.9
-
-Ausgabe 2014
-
-Der Tarif B gilt für Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe
-leben und bei denen sich die Erwerbstätigkeit auf einen Ehegatten beschränkt.
-2 Kinder
-
-3 Kinder
-
-4 Kinder
-
-5 Kinder
-
-6 Kinder
-
-B2Y
-
-B3Y
-
-B4Y
-
-B5Y
-
-B6Y
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-133
-135
-142
-143
-
-2.3
-2.3
-2.4
-2.4
-
-69
-70
-77
-77
-
-1.2
-1.2
-1.3
-1.3
-
-29
-35
-35
-35
-
-0.5
-0.6
-0.6
-0.6
-
-5
-5
-5
-5
-
-0.1
-0.1
-0.1
-0.1
-
-5
-5
-5
-5
-
-0.1
-0.1
-0.1
-0.1
-
-150
-151
-159
-160
-
-2.5
-2.5
-2.6
-2.6
-
-90
-91
-98
-98
-
-1.5
-1.5
-1.6
-1.6
-
-36
-42
-42
-49
-
-0.6
-0.7
-0.7
-0.8
-
-6
-6
-6
-6
-
-0.1
-0.1
-0.1
-0.1
-
-6
-6
-6
-6
-
-0.1
-0.1
-0.1
-0.1
-
-168
-169
-177
-184
-
-2.7
-2.7
-2.8
-2.9
-
-105
-106
-113
-114
-
-1.7
-1.7
-1.8
-1.8
-
-56
-56
-56
-63
-
-0.9
-0.9
-0.9
-1.0
-
-6
-12
-12
-25
-
-0.1
-0.2
-0.2
-0.4
-
-6
-6
-6
-6
-
-0.1
-0.1
-0.1
-0.1
-
-186
-194
-195
-203
-
-2.9
-3.0
-3.0
-3.1
-
-122
-129
-137
-138
-
-1.9
-2.0
-2.1
-2.1
-
-64
-71
-71
-78
-
-1.0
-1.1
-1.1
-1.2
-
-25
-32
-32
-32
-
-0.4
-0.5
-0.5
-0.5
-
-6
-6
-6
-6
-
-0.1
-0.1
-0.1
-0.1
-
-205
-213
-215
-223
-
-3.1
-3.2
-3.2
-3.3
-
-145
-146
-154
-155
-
-2.2
-2.2
-2.3
-2.3
-
-79
-86
-94
-94
-
-1.2
-1.3
-1.4
-1.4
-
-39
-40
-40
-40
-
-0.6
-0.6
-0.6
-0.6
-
-6
-6
-6
-6
-
-0.1
-0.1
-0.1
-0.1
-
-232
-233
-235
-244
-
-3.4
-3.4
-3.4
-3.5
-
-163
-165
-173
-174
-
-2.4
-2.4
-2.5
-2.5
-
-102
-103
-103
-111
-
-1.5
-1.5
-1.5
-1.6
-
-47
-55
-55
-62
-
-0.7
-0.8
-0.8
-0.9
-
-6
-6
-6
-13
-
-0.1
-0.1
-0.1
-0.2
-
-252
-254
-263
-265
-
-3.6
-3.6
-3.7
-3.7
-
-182
-183
-192
-193
-
-2.6
-2.6
-2.7
-2.7
-
-112
-120
-128
-136
-
-1.6
-1.7
-1.8
-1.9
-
-63
-63
-71
-71
-
-0.9
-0.9
-1.0
-1.0
-
-28
-28
-28
-28
-
-0.4
-0.4
-0.4
-0.4
-
-33
-
-BY
-BruttoMonatseinkommen
-(Bar- und Naturallohn einschliesslich
-sämtliche Zulagen wie Kinderzulagen
-und Nebenleistungen)
-
-34
-
-VERHEIRATETE
-Alleinverdiener
-0 Kinder
-
-1 Kind
-
-B0Y
-
-B1Y
-
-CHF
-
-%
-
-CHF
-
-%
-
-7201 – 7250
-7251 – 7300
-7301 – 7350
-7351 – 7400
-
-491
-494
-505
-516
-
-6.8
-6.8
-6.9
-7.0
-
-361
-371
-373
-383
-
-5.0
-5.1
-5.1
-5.2
-
-7401 – 7450
-7451 – 7500
-7501 – 7550
-7551 – 7600
-
-519
-530
-541
-545
-
-7.0
-7.1
-7.2
-7.2
-
-393
-396
-406
-416
-
-5.3
-5.3
-5.4
-5.5
-
-7601 – 7650
-7651 – 7700
-7701 – 7750
-7751 – 7800
-
-556
-567
-571
-583
-
-7.3
-7.4
-7.4
-7.5
-
-427
-429
-440
-450
-
-5.6
-5.6
-5.7
-5.8
-
-7801 – 7850
-7851 – 7900
-7901 – 7950
-7951 – 8000
-
-586
-598
-610
-614
-
-7.5
-7.6
-7.7
-7.7
-
-461
-464
-475
-486
-
-5.9
-5.9
-6.0
-6.1
-
-8001 – 8050
-8051 – 8100
-8101 – 8150
-8151 – 8200
-
-625
-629
-641
-645
-
-7.8
-7.8
-7.9
-7.9
-
-489
-500
-511
-515
-
-6.1
-6.2
-6.3
-6.3
-
-8201 – 8250
-8251 – 8300
-8301 – 8350
-8351 – 8400
-
-658
-670
-674
-686
-
-8.0
-8.1
-8.1
-8.2
-
-526
-529
-541
-552
-
-6.4
-6.4
-6.5
-6.6
-
-8401 – 8450
-8451 – 8500
-8501 – 8550
-8551 – 8600
-
-699
-703
-716
-720
-
-8.3
-8.3
-8.4
-8.4
-
-556
-567
-579
-583
-
-6.6
-6.7
-6.8
-6.8
-
-Ausgabe 2014
-
-Der Tarif B gilt für Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe
-leben und bei denen sich die Erwerbstätigkeit auf einen Ehegatten beschränkt.
-2 Kinder
-
-3 Kinder
-
-4 Kinder
-
-5 Kinder
-
-6 Kinder
-
-B2Y
-
-B3Y
-
-B4Y
-
-B5Y
-
-B6Y
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-274
-283
-285
-295
-
-3.8
-3.9
-3.9
-4.0
-
-202
-210
-212
-221
-
-2.8
-2.9
-2.9
-3.0
-
-137
-145
-146
-154
-
-1.9
-2.0
-2.0
-2.1
-
-72
-80
-87
-88
-
-1.0
-1.1
-1.2
-1.2
-
-36
-36
-36
-44
-
-0.5
-0.5
-0.5
-0.6
-
-297
-306
-308
-318
-
-4.0
-4.1
-4.1
-4.2
-
-222
-224
-233
-234
-
-3.0
-3.0
-3.1
-3.1
-
-155
-164
-165
-174
-
-2.1
-2.2
-2.2
-2.3
-
-96
-97
-105
-106
-
-1.3
-1.3
-1.4
-1.4
-
-44
-52
-52
-60
-
-0.6
-0.7
-0.7
-0.8
-
-320
-330
-339
-342
-
-4.2
-4.3
-4.4
-4.4
-
-244
-253
-254
-264
-
-3.2
-3.3
-3.3
-3.4
-
-175
-184
-185
-194
-
-2.3
-2.4
-2.4
-2.5
-
-114
-115
-115
-132
-
-1.5
-1.5
-1.5
-1.7
-
-61
-61
-69
-69
-
-0.8
-0.8
-0.9
-0.9
-
-352
-354
-356
-366
-
-4.5
-4.5
-4.5
-4.6
-
-266
-275
-277
-287
-
-3.4
-3.5
-3.5
-3.6
-
-195
-204
-206
-215
-
-2.5
-2.6
-2.6
-2.7
-
-133
-141
-142
-151
-
-1.7
-1.8
-1.8
-1.9
-
-70
-78
-79
-87
-
-0.9
-1.0
-1.0
-1.1
-
-377
-379
-390
-392
-
-4.7
-4.7
-4.8
-4.8
-
-296
-298
-308
-310
-
-3.7
-3.7
-3.8
-3.8
-
-216
-226
-227
-228
-
-2.7
-2.8
-2.8
-2.8
-
-152
-153
-162
-163
-
-1.9
-1.9
-2.0
-2.0
-
-88
-96
-97
-106
-
-1.1
-1.2
-1.2
-1.3
-
-403
-413
-416
-427
-
-4.9
-5.0
-5.0
-5.1
-
-320
-322
-333
-335
-
-3.9
-3.9
-4.0
-4.0
-
-238
-239
-249
-251
-
-2.9
-2.9
-3.0
-3.0
-
-172
-173
-183
-184
-
-2.1
-2.1
-2.2
-2.2
-
-106
-107
-116
-117
-
-1.3
-1.3
-1.4
-1.4
-
-429
-440
-443
-454
-
-5.1
-5.2
-5.2
-5.3
-
-345
-347
-358
-360
-
-4.1
-4.1
-4.2
-4.2
-
-261
-271
-272
-282
-
-3.1
-3.2
-3.2
-3.3
-
-193
-194
-204
-205
-
-2.3
-2.3
-2.4
-2.4
-
-134
-135
-136
-145
-
-1.6
-1.6
-1.6
-1.7
-
-35
-
-BY
-BruttoMonatseinkommen
-(Bar- und Naturallohn einschliesslich
-sämtliche Zulagen wie Kinderzulagen
-und Nebenleistungen)
-
-36
-
-VERHEIRATETE
-Alleinverdiener
-0 Kinder
-
-1 Kind
-
-B0Y
-
-B1Y
-
-CHF
-
-%
-
-CHF
-
-%
-
-8601 – 8650
-8651 – 8700
-8701 – 8750
-8751 – 8800
-
-733
-746
-750
-763
-
-8.5
-8.6
-8.6
-8.7
-
-595
-598
-610
-614
-
-6.9
-6.9
-7.0
-7.0
-
-8801 – 8850
-8851 – 8900
-8901 – 8950
-8951 – 9000
-
-776
-781
-794
-798
-
-8.8
-8.8
-8.9
-8.9
-
-626
-639
-642
-655
-
-7.1
-7.2
-7.2
-7.3
-
-9001 – 9050
-9051 – 9100
-9101 – 9150
-9151 – 9200
-
-812
-825
-830
-844
-
-9.0
-9.1
-9.1
-9.2
-
-658
-671
-684
-688
-
-7.3
-7.4
-7.5
-7.5
-
-9201 – 9250
-9251 – 9300
-9301 – 9350
-9351 – 9400
-
-848
-862
-876
-881
-
-9.2
-9.3
-9.4
-9.4
-
-701
-714
-718
-731
-
-7.6
-7.7
-7.7
-7.8
-
-9401 – 9450
-9451 – 9500
-9501 – 9550
-9551 – 9600
-
-895
-900
-914
-919
-
-9.5
-9.5
-9.6
-9.6
-
-735
-748
-762
-766
-
-7.8
-7.9
-8.0
-8.0
-
-9601 – 9650
-9651 – 9700
-9701 – 9750
-9751 – 9800
-
-933
-938
-953
-957
-
-9.7
-9.7
-9.8
-9.8
-
-779
-793
-797
-811
-
-8.1
-8.2
-8.2
-8.3
-
-9801 – 9850
-9851 – 9900
-9901 – 9950
-9951 – 10000
-
-972
-977
-992
-997
-
-9.9
-9.9
-10.0
-10.0
-
-815
-829
-833
-847
-
-8.3
-8.4
-8.4
-8.5
-
-Ausgabe 2014
-
-Der Tarif B gilt für Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe
-leben und bei denen sich die Erwerbstätigkeit auf einen Ehegatten beschränkt.
-2 Kinder
-
-3 Kinder
-
-4 Kinder
-
-5 Kinder
-
-6 Kinder
-
-B2Y
-
-B3Y
-
-B4Y
-
-B5Y
-
-B6Y
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-457
-468
-471
-482
-
-5.3
-5.4
-5.4
-5.5
-
-370
-373
-383
-386
-
-4.3
-4.3
-4.4
-4.4
-
-284
-294
-296
-307
-
-3.3
-3.4
-3.4
-3.5
-
-215
-216
-226
-228
-
-2.5
-2.5
-2.6
-2.6
-
-146
-156
-157
-157
-
-1.7
-1.8
-1.8
-1.8
-
-494
-505
-508
-520
-
-5.6
-5.7
-5.7
-5.8
-
-397
-408
-410
-421
-
-4.5
-4.6
-4.6
-4.7
-
-308
-319
-321
-332
-
-3.5
-3.6
-3.6
-3.7
-
-229
-239
-240
-251
-
-2.6
-2.7
-2.7
-2.8
-
-167
-168
-178
-179
-
-1.9
-1.9
-2.0
-2.0
-
-523
-535
-547
-550
-
-5.8
-5.9
-6.0
-6.0
-
-424
-435
-438
-449
-
-4.7
-4.8
-4.8
-4.9
-
-333
-344
-346
-357
-
-3.7
-3.8
-3.8
-3.9
-
-252
-263
-264
-275
-
-2.8
-2.9
-2.9
-3.0
-
-189
-190
-200
-201
-
-2.1
-2.1
-2.2
-2.2
-
-562
-565
-578
-590
-
-6.1
-6.1
-6.2
-6.3
-
-452
-463
-466
-478
-
-4.9
-5.0
-5.0
-5.1
-
-359
-371
-373
-384
-
-3.9
-4.0
-4.0
-4.1
-
-276
-287
-289
-300
-
-3.0
-3.1
-3.1
-3.2
-
-202
-213
-214
-225
-
-2.2
-2.3
-2.3
-2.4
-
-593
-606
-609
-622
-
-6.3
-6.4
-6.4
-6.5
-
-480
-492
-495
-507
-
-5.1
-5.2
-5.2
-5.3
-
-386
-397
-400
-411
-
-4.1
-4.2
-4.2
-4.3
-
-301
-312
-314
-325
-
-3.2
-3.3
-3.3
-3.4
-
-226
-236
-238
-239
-
-2.4
-2.5
-2.5
-2.5
-
-625
-638
-651
-654
-
-6.5
-6.6
-6.7
-6.7
-
-510
-522
-525
-527
-
-5.3
-5.4
-5.4
-5.4
-
-413
-425
-427
-439
-
-4.3
-4.4
-4.4
-4.5
-
-327
-338
-340
-351
-
-3.4
-3.5
-3.5
-3.6
-
-250
-251
-262
-263
-
-2.6
-2.6
-2.7
-2.7
-
-668
-681
-684
-698
-
-6.8
-6.9
-6.9
-7.0
-
-540
-543
-555
-558
-
-5.5
-5.5
-5.6
-5.6
-
-442
-454
-456
-468
-
-4.5
-4.6
-4.6
-4.7
-
-353
-355
-367
-369
-
-3.6
-3.6
-3.7
-3.7
-
-275
-276
-287
-289
-
-2.8
-2.8
-2.9
-2.9
-
-37
-
-BY
-BruttoMonatseinkommen
-(Bar- und Naturallohn einschliesslich
-sämtliche Zulagen wie Kinderzulagen
-und Nebenleistungen)
-
-VERHEIRATETE
-Alleinverdiener
-0 Kinder
-
-1 Kind
-
-B0Y
-
-B1Y
-
-CHF
-
-38
-
-%
-
-CHF
-
-%
-
-10001 – 10500
-10501 – 11000
-11001 – 11500
-11501 – 12000
-
-10.3
-10.9
-11.4
-11.9
-
-8.8
-9.3
-9.9
-10.5
-
-12001 – 12500
-12501 – 13000
-13001 – 13500
-13501 – 14000
-
-12.4
-12.9
-13.4
-13.8
-
-11.0
-11.5
-12.0
-12.5
-
-14001 – 14500
-14501 – 15000
-15001 – 15500
-15501 – 16000
-
-14.3
-14.8
-15.3
-15.8
-
-12.9
-13.4
-13.9
-14.4
-
-16001 – 16500
-16501 – 17000
-17001 – 17500
-17501 – 18000
-
-16.3
-16.7
-17.1
-17.5
-
-14.9
-15.4
-15.8
-16.3
-
-18001 – 18500
-18501 – 19000
-19001 – 19500
-19501 – 20000
-
-17.9
-18.3
-18.6
-19.0
-
-16.7
-17.1
-17.4
-17.8
-
-20001 – 20500
-20501 – 21000
-21001 – 21500
-21501 – 22000
-
-19.3
-19.6
-19.9
-20.2
-
-18.2
-18.5
-18.8
-19.1
-
-22001 – 22500
-22501 – 23000
-23001 – 23500
-23501 – 24000
-
-20.5
-20.7
-21.0
-21.2
-
-19.4
-19.7
-20.0
-20.2
-
-Ausgabe 2014
-
-Der Tarif B gilt für Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe
-leben und bei denen sich die Erwerbstätigkeit auf einen Ehegatten beschränkt.
-2 Kinder
-
-3 Kinder
-
-4 Kinder
-
-5 Kinder
-
-6 Kinder
-
-B2Y
-
-B3Y
-
-B4Y
-
-B5Y
-
-B6Y
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-7.3
-7.9
-8.5
-9.0
-
-5.9
-6.5
-7.1
-7.7
-
-4.9
-5.4
-5.9
-6.4
-
-4.0
-4.5
-5.0
-5.4
-
-3.2
-3.7
-4.1
-4.6
-
-9.6
-10.1
-10.6
-11.1
-
-8.2
-8.8
-9.3
-9.9
-
-6.9
-7.5
-8.1
-8.6
-
-5.9
-6.3
-6.8
-7.4
-
-5.0
-5.5
-5.9
-6.3
-
-11.6
-12.1
-12.6
-13.1
-
-10.3
-10.8
-11.3
-11.8
-
-9.1
-9.6
-10.1
-10.6
-
-7.9
-8.4
-8.9
-9.4
-
-6.7
-7.3
-7.8
-8.3
-
-13.5
-14.0
-14.5
-15.0
-
-12.3
-12.7
-13.2
-13.7
-
-11.0
-11.5
-12.0
-12.5
-
-9.9
-10.3
-10.8
-11.3
-
-8.8
-9.2
-9.7
-10.2
-
-15.4
-15.9
-16.3
-16.6
-
-14.2
-14.7
-15.1
-15.5
-
-13.0
-13.5
-13.9
-14.4
-
-11.8
-12.3
-12.8
-13.2
-
-10.7
-11.1
-11.6
-12.1
-
-17.0
-17.4
-17.7
-18.1
-
-15.9
-16.3
-16.7
-17.0
-
-14.8
-15.2
-15.6
-16.0
-
-13.7
-14.1
-14.5
-14.9
-
-12.6
-13.0
-13.4
-13.9
-
-18.4
-18.7
-19.0
-19.3
-
-17.4
-17.7
-18.0
-18.3
-
-16.3
-16.7
-17.0
-17.3
-
-15.3
-15.7
-16.0
-16.4
-
-14.2
-14.6
-15.0
-15.4
-
-39
-
-BY
-BruttoMonatseinkommen
-(Bar- und Naturallohn einschliesslich
-sämtliche Zulagen wie Kinderzulagen
-und Nebenleistungen)
-
-VERHEIRATETE
-Alleinverdiener
-0 Kinder
-
-1 Kind
-
-B0Y
-
-B1Y
-
-CHF
-
-40
-
-%
-
-CHF
-
-%
-
-24001 – 24500
-24501 – 25000
-25001 – 25500
-25501 – 26000
-
-21.4
-21.6
-21.9
-22.1
-
-20.5
-20.7
-20.9
-21.2
-
-26001 – 26500
-26501 – 27000
-27001 – 27500
-27501 – 28000
-
-22.2
-22.4
-22.6
-22.8
-
-21.4
-21.6
-21.8
-21.9
-
-28001 – 28500
-28501 – 29000
-29001 – 29500
-29501 – 30000
-
-22.9
-23.1
-23.3
-23.5
-
-22.1
-22.3
-22.5
-22.7
-
-Ausgabe 2014
-
-Der Tarif B gilt für Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe
-leben und bei denen sich die Erwerbstätigkeit auf einen Ehegatten beschränkt.
-2 Kinder
-
-3 Kinder
-
-4 Kinder
-
-5 Kinder
-
-6 Kinder
-
-B2Y
-
-B3Y
-
-B4Y
-
-B5Y
-
-B6Y
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-19.5
-19.8
-20.0
-20.3
-
-18.6
-18.8
-19.1
-19.4
-
-17.6
-17.9
-18.2
-18.5
-
-16.7
-17.0
-17.3
-17.6
-
-15.7
-16.1
-16.4
-16.7
-
-20.5
-20.7
-20.9
-21.1
-
-19.6
-19.8
-20.1
-20.3
-
-18.7
-19.0
-19.2
-19.5
-
-17.9
-18.1
-18.4
-18.6
-
-17.0
-17.3
-17.5
-17.8
-
-21.3
-21.5
-21.7
-21.9
-
-20.5
-20.7
-20.9
-21.1
-
-19.7
-19.9
-20.1
-20.3
-
-18.9
-19.1
-19.3
-19.5
-
-18.1
-18.3
-18.5
-18.8
-
-41
-
-CY
-BruttoMonatseinkommen
-(Bar- und Naturallohn einschliesslich
-sämtliche Zulagen wie Kinderzulagen
-und Nebenleistungen)
-
-VERHEIRATETE
-Doppelverdiener
-0 Kinder
-
-1 Kind
-
-C0Y
-
-C1Y
-
-CHF
-
-42
-
-%
-
-CHF
-
-0 – 250
-251 – 300
-301 – 350
-351 – 400
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-401 – 450
-451 – 500
-501 – 550
-551 – 600
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-601 – 650
-651 – 700
-701 – 750
-751 – 800
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-801 – 850
-851 – 900
-901 – 950
-951 – 1000
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-1001 – 1050
-1051 – 1100
-1101 – 1150
-1151 – 1200
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-1201 – 1250
-1251 – 1300
-1301 – 1350
-1351 – 1400
-
-2
-3
-5
-5
-
-0.3
-0.4
-0.4
-
-2
-2
-2
-2
-
-1401 – 1450
-1451 – 1500
-1501 – 1550
-1551 – 1600
-
-12
-14
-16
-18
-
-0.9
-1.0
-1.1
-1.2
-
-2
-2
-3
-3
-
-%
-
-0.2
-0.2
-
-Ausgabe 2014
-Der Tarif C gilt für Ehepaare, die in rechtlich und tatsächlich ungetrennter
-Ehe leben, und bei welchen beide Ehegatten erwerbstätig sind. Der Tarif C
-wird auch angewandt bei eingetragenen Partnerschaften.
-2 Kinder
-
-3 Kinder
-
-4 Kinder
-
-5 Kinder
-
-6 Kinder
-
-C2Y
-
-C3Y
-
-C4Y
-
-C5Y
-
-C6Y
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-%
-
-43
-
-CY
-BruttoMonatseinkommen
-(Bar- und Naturallohn einschliesslich
-sämtliche Zulagen wie Kinderzulagen
-und Nebenleistungen)
-
-44
-
-VERHEIRATETE
-Doppelverdiener
-0 Kinder
-
-1 Kind
-
-C0Y
-
-C1Y
-
-CHF
-
-%
-
-CHF
-
-%
-
-1601 – 1650
-1651 – 1700
-1701 – 1750
-1751 – 1800
-
-21
-26
-29
-31
-
-1.3
-1.6
-1.7
-1.8
-
-4
-5
-6
-14
-
-0.3
-0.3
-0.4
-0.8
-
-1801 – 1850
-1851 – 1900
-1901 – 1950
-1951 – 2000
-
-34
-37
-40
-45
-
-1.9
-2.0
-2.1
-2.3
-
-16
-16
-19
-21
-
-0.9
-0.9
-1.0
-1.1
-
-2001 – 2050
-2051 – 2100
-2101 – 2150
-2151 – 2200
-
-48
-51
-55
-58
-
-2.4
-2.5
-2.6
-2.7
-
-22
-26
-29
-32
-
-1.1
-1.3
-1.4
-1.5
-
-2201 – 2250
-2251 – 2300
-2301 – 2350
-2351 – 2400
-
-66
-70
-74
-78
-
-3.0
-3.1
-3.2
-3.3
-
-35
-38
-44
-47
-
-1.6
-1.7
-1.9
-2.0
-
-2401 – 2450
-2451 – 2500
-2501 – 2550
-2551 – 2600
-
-82
-86
-90
-95
-
-3.4
-3.5
-3.6
-3.7
-
-50
-54
-58
-61
-
-2.1
-2.2
-2.3
-2.4
-
-2601 – 2650
-2651 – 2700
-2701 – 2750
-2751 – 2800
-
-99
-104
-109
-113
-
-3.8
-3.9
-4.0
-4.1
-
-68
-72
-76
-77
-
-2.6
-2.7
-2.8
-2.8
-
-2801 – 2850
-2851 – 2900
-2901 – 2950
-2951 – 3000
-
-115
-120
-125
-130
-
-4.1
-4.2
-4.3
-4.4
-
-84
-89
-93
-95
-
-3.0
-3.1
-3.2
-3.2
-
-Ausgabe 2014
-Der Tarif C gilt für Ehepaare, die in rechtlich und tatsächlich ungetrennter
-Ehe leben, und bei welchen beide Ehegatten erwerbstätig sind. Der Tarif C
-wird auch angewandt bei eingetragenen Partnerschaften.
-2 Kinder
-
-3 Kinder
-
-4 Kinder
-
-5 Kinder
-
-6 Kinder
-
-C2Y
-
-C3Y
-
-C4Y
-
-C5Y
-
-C6Y
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-3
-3
-
-0.2
-0.2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-4
-6
-6
-15
-
-0.2
-0.3
-0.3
-0.7
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-15
-18
-20
-21
-
-0.7
-0.8
-0.9
-0.9
-
-2
-2
-4
-4
-
-0.2
-0.2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-26
-29
-32
-33
-
-1.1
-1.2
-1.3
-1.3
-
-4
-7
-12
-15
-
-0.2
-0.3
-0.5
-0.6
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-36
-40
-43
-47
-
-1.4
-1.5
-1.6
-1.7
-
-18
-18
-21
-22
-
-0.7
-0.7
-0.8
-0.8
-
-2
-2
-2
-5
-
-0.2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-50
-54
-58
-65
-
-1.8
-1.9
-2.0
-2.2
-
-28
-28
-32
-35
-
-1.0
-1.0
-1.1
-1.2
-
-5
-5
-14
-14
-
-0.2
-0.2
-0.5
-0.5
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-%
-
-45
-
-CY
-BruttoMonatseinkommen
-(Bar- und Naturallohn einschliesslich
-sämtliche Zulagen wie Kinderzulagen
-und Nebenleistungen)
-
-46
-
-VERHEIRATETE
-Doppelverdiener
-0 Kinder
-
-1 Kind
-
-C0Y
-
-C1Y
-
-CHF
-
-%
-
-CHF
-
-%
-
-3001 – 3050
-3051 – 3100
-3101 – 3150
-3151 – 3200
-
-136
-141
-150
-155
-
-4.5
-4.6
-4.8
-4.9
-
-99
-104
-109
-114
-
-3.3
-3.4
-3.5
-3.6
-
-3201 – 3250
-3251 – 3300
-3301 – 3350
-3351 – 3400
-
-161
-167
-172
-178
-
-5.0
-5.1
-5.2
-5.3
-
-119
-124
-129
-135
-
-3.7
-3.8
-3.9
-4.0
-
-3401 – 3450
-3451 – 3500
-3501 – 3550
-3551 – 3600
-
-184
-191
-197
-203
-
-5.4
-5.5
-5.6
-5.7
-
-140
-145
-151
-153
-
-4.1
-4.2
-4.3
-4.3
-
-3601 – 3650
-3651 – 3700
-3701 – 3750
-3751 – 3800
-
-210
-216
-223
-230
-
-5.8
-5.9
-6.0
-6.1
-
-159
-165
-171
-177
-
-4.4
-4.5
-4.6
-4.7
-
-3801 – 3850
-3851 – 3900
-3901 – 3950
-3951 – 4000
-
-237
-244
-251
-258
-
-6.2
-6.3
-6.4
-6.5
-
-183
-189
-196
-198
-
-4.8
-4.9
-5.0
-5.0
-
-4001 – 4050
-4051 – 4100
-4101 – 4150
-4151 – 4200
-
-265
-273
-276
-283
-
-6.6
-6.7
-6.7
-6.8
-
-205
-211
-218
-225
-
-5.1
-5.2
-5.3
-5.4
-
-4201 – 4250
-4251 – 4300
-4301 – 4350
-4351 – 4400
-
-291
-299
-307
-315
-
-6.9
-7.0
-7.1
-7.2
-
-232
-235
-242
-249
-
-5.5
-5.5
-5.6
-5.7
-
-Ausgabe 2014
-Der Tarif C gilt für Ehepaare, die in rechtlich und tatsächlich ungetrennter
-Ehe leben, und bei welchen beide Ehegatten erwerbstätig sind. Der Tarif C
-wird auch angewandt bei eingetragenen Partnerschaften.
-2 Kinder
-
-3 Kinder
-
-4 Kinder
-
-5 Kinder
-
-6 Kinder
-
-C2Y
-
-C3Y
-
-C4Y
-
-C5Y
-
-C6Y
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-69
-73
-78
-79
-
-2.3
-2.4
-2.5
-2.5
-
-39
-43
-46
-50
-
-1.3
-1.4
-1.5
-1.6
-
-18
-18
-21
-25
-
-0.6
-0.6
-0.7
-0.8
-
-3
-3
-3
-6
-
-0.1
-0.1
-0.1
-0.2
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-83
-88
-93
-97
-
-2.6
-2.7
-2.8
-2.9
-
-51
-55
-59
-67
-
-1.6
-1.7
-1.8
-2.0
-
-29
-32
-33
-37
-
-0.9
-1.0
-1.0
-1.1
-
-6
-13
-16
-16
-
-0.2
-0.4
-0.5
-0.5
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-102
-107
-112
-117
-
-3.0
-3.1
-3.2
-3.3
-
-71
-76
-77
-82
-
-2.1
-2.2
-2.2
-2.3
-
-37
-45
-45
-50
-
-1.1
-1.3
-1.3
-1.4
-
-17
-20
-21
-28
-
-0.5
-0.6
-0.6
-0.8
-
-3
-3
-3
-7
-
-0.1
-0.1
-0.1
-0.2
-
-119
-124
-130
-135
-
-3.3
-3.4
-3.5
-3.6
-
-87
-91
-96
-101
-
-2.4
-2.5
-2.6
-2.7
-
-54
-58
-67
-67
-
-1.5
-1.6
-1.8
-1.8
-
-29
-33
-33
-37
-
-0.8
-0.9
-0.9
-1.0
-
-7
-14
-14
-18
-
-0.2
-0.4
-0.4
-0.5
-
-141
-147
-153
-159
-
-3.7
-3.8
-3.9
-4.0
-
-103
-108
-113
-119
-
-2.7
-2.8
-2.9
-3.0
-
-72
-77
-78
-83
-
-1.9
-2.0
-2.0
-2.1
-
-42
-46
-51
-51
-
-1.1
-1.2
-1.3
-1.3
-
-19
-19
-27
-27
-
-0.5
-0.5
-0.7
-0.7
-
-165
-167
-173
-179
-
-4.1
-4.1
-4.2
-4.3
-
-124
-126
-132
-137
-
-3.1
-3.1
-3.2
-3.3
-
-88
-93
-99
-100
-
-2.2
-2.3
-2.4
-2.4
-
-56
-61
-66
-70
-
-1.4
-1.5
-1.6
-1.7
-
-32
-32
-37
-37
-
-0.8
-0.8
-0.9
-0.9
-
-185
-192
-194
-201
-
-4.4
-4.5
-4.5
-4.6
-
-143
-149
-155
-157
-
-3.4
-3.5
-3.6
-3.6
-
-105
-111
-116
-118
-
-2.5
-2.6
-2.7
-2.7
-
-76
-76
-82
-87
-
-1.8
-1.8
-1.9
-2.0
-
-42
-47
-51
-52
-
-1.0
-1.1
-1.2
-1.2
-
-47
-
-CY
-BruttoMonatseinkommen
-(Bar- und Naturallohn einschliesslich
-sämtliche Zulagen wie Kinderzulagen
-und Nebenleistungen)
-
-48
-
-VERHEIRATETE
-Doppelverdiener
-0 Kinder
-
-1 Kind
-
-C0Y
-
-C1Y
-
-CHF
-
-%
-
-CHF
-
-%
-
-4401 – 4450
-4451 – 4500
-4501 – 4550
-4551 – 4600
-
-323
-331
-339
-347
-
-7.3
-7.4
-7.5
-7.6
-
-256
-264
-271
-279
-
-5.8
-5.9
-6.0
-6.1
-
-4601 – 4650
-4651 – 4700
-4701 – 4750
-4751 – 4800
-
-356
-364
-373
-382
-
-7.7
-7.8
-7.9
-8.0
-
-286
-294
-297
-305
-
-6.2
-6.3
-6.3
-6.4
-
-4801 – 4850
-4851 – 4900
-4901 – 4950
-4951 – 5000
-
-386
-394
-403
-412
-
-8.0
-8.1
-8.2
-8.3
-
-313
-321
-334
-343
-
-6.5
-6.6
-6.8
-6.9
-
-5001 – 5050
-5051 – 5100
-5101 – 5150
-5151 – 5200
-
-422
-431
-440
-445
-
-8.4
-8.5
-8.6
-8.6
-
-346
-355
-363
-372
-
-6.9
-7.0
-7.1
-7.2
-
-5201 – 5250
-5251 – 5300
-5301 – 5350
-5351 – 5400
-
-454
-464
-473
-483
-
-8.7
-8.8
-8.9
-9.0
-
-381
-390
-399
-408
-
-7.3
-7.4
-7.5
-7.6
-
-5401 – 5450
-5451 – 5500
-5501 – 5550
-5551 – 5600
-
-493
-498
-508
-512
-
-9.1
-9.1
-9.2
-9.2
-
-417
-421
-430
-434
-
-7.7
-7.7
-7.8
-7.8
-
-5601 – 5650
-5651 – 5700
-5701 – 5750
-5751 – 5800
-
-523
-533
-538
-548
-
-9.3
-9.4
-9.4
-9.5
-
-444
-454
-458
-467
-
-7.9
-8.0
-8.0
-8.1
-
-Ausgabe 2014
-Der Tarif C gilt für Ehepaare, die in rechtlich und tatsächlich ungetrennter
-Ehe leben, und bei welchen beide Ehegatten erwerbstätig sind. Der Tarif C
-wird auch angewandt bei eingetragenen Partnerschaften.
-2 Kinder
-
-3 Kinder
-
-4 Kinder
-
-5 Kinder
-
-6 Kinder
-
-C2Y
-
-C3Y
-
-C4Y
-
-C5Y
-
-C6Y
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-207
-214
-221
-228
-
-4.7
-4.8
-4.9
-5.0
-
-163
-170
-176
-183
-
-3.7
-3.8
-3.9
-4.0
-
-123
-129
-135
-141
-
-2.8
-2.9
-3.0
-3.1
-
-92
-93
-99
-105
-
-2.1
-2.1
-2.2
-2.3
-
-57
-62
-67
-73
-
-1.3
-1.4
-1.5
-1.6
-
-231
-238
-245
-253
-
-5.0
-5.1
-5.2
-5.3
-
-185
-191
-198
-205
-
-4.0
-4.1
-4.2
-4.3
-
-148
-149
-155
-162
-
-3.2
-3.2
-3.3
-3.4
-
-106
-112
-118
-124
-
-2.3
-2.4
-2.5
-2.6
-
-74
-79
-85
-85
-
-1.6
-1.7
-1.8
-1.8
-
-260
-263
-270
-278
-
-5.4
-5.4
-5.5
-5.6
-
-212
-219
-221
-228
-
-4.4
-4.5
-4.5
-4.6
-
-168
-170
-177
-184
-
-3.5
-3.5
-3.6
-3.7
-
-125
-131
-137
-144
-
-2.6
-2.7
-2.8
-2.9
-
-91
-97
-103
-104
-
-1.9
-2.0
-2.1
-2.1
-
-281
-289
-297
-300
-
-5.6
-5.7
-5.8
-5.8
-
-236
-243
-251
-253
-
-4.7
-4.8
-4.9
-4.9
-
-190
-197
-199
-207
-
-3.8
-3.9
-3.9
-4.0
-
-150
-152
-158
-165
-
-3.0
-3.0
-3.1
-3.2
-
-110
-116
-117
-124
-
-2.2
-2.3
-2.3
-2.4
-
-308
-316
-324
-333
-
-5.9
-6.0
-6.1
-6.2
-
-261
-269
-271
-279
-
-5.0
-5.1
-5.1
-5.2
-
-214
-221
-228
-231
-
-4.1
-4.2
-4.3
-4.3
-
-167
-174
-181
-188
-
-3.2
-3.3
-3.4
-3.5
-
-130
-137
-138
-145
-
-2.5
-2.6
-2.6
-2.7
-
-341
-350
-359
-362
-
-6.3
-6.4
-6.5
-6.5
-
-287
-290
-298
-301
-
-5.3
-5.3
-5.4
-5.4
-
-238
-246
-248
-256
-
-4.4
-4.5
-4.5
-4.6
-
-189
-197
-204
-206
-
-3.5
-3.6
-3.7
-3.7
-
-151
-153
-160
-161
-
-2.8
-2.8
-2.9
-2.9
-
-371
-380
-383
-392
-
-6.6
-6.7
-6.7
-6.8
-
-309
-312
-320
-329
-
-5.5
-5.5
-5.6
-5.7
-
-258
-266
-269
-277
-
-4.6
-4.7
-4.7
-4.8
-
-213
-221
-223
-231
-
-3.8
-3.9
-3.9
-4.0
-
-168
-175
-177
-184
-
-3.0
-3.1
-3.1
-3.2
-
-49
-
-CY
-BruttoMonatseinkommen
-(Bar- und Naturallohn einschliesslich
-sämtliche Zulagen wie Kinderzulagen
-und Nebenleistungen)
-
-50
-
-VERHEIRATETE
-Doppelverdiener
-0 Kinder
-
-1 Kind
-
-C0Y
-
-C1Y
-
-CHF
-
-%
-
-CHF
-
-%
-
-5801 – 5850
-5851 – 5900
-5901 – 5950
-5951 – 6000
-
-553
-564
-574
-579
-
-9.5
-9.6
-9.7
-9.7
-
-477
-481
-491
-501
-
-8.2
-8.2
-8.3
-8.4
-
-6001 – 6050
-6051 – 6100
-6101 – 6150
-6151 – 6200
-
-590
-595
-606
-617
-
-9.8
-9.8
-9.9
-10.0
-
-506
-516
-526
-531
-
-8.4
-8.5
-8.6
-8.6
-
-6201 – 6250
-6251 – 6300
-6301 – 6350
-6351 – 6400
-
-622
-633
-638
-650
-
-10.0
-10.1
-10.1
-10.2
-
-541
-545
-556
-567
-
-8.7
-8.7
-8.8
-8.9
-
-6401 – 6450
-6451 – 6500
-6501 – 6550
-6551 – 6600
-
-661
-666
-678
-683
-
-10.3
-10.3
-10.4
-10.4
-
-571
-582
-593
-598
-
-8.9
-9.0
-9.1
-9.1
-
-6601 – 6650
-6651 – 6700
-6701 – 6750
-6751 – 6800
-
-695
-700
-712
-718
-
-10.5
-10.5
-10.6
-10.6
-
-609
-614
-625
-630
-
-9.2
-9.2
-9.3
-9.3
-
-6801 – 6850
-6851 – 6900
-6901 – 6950
-6951 – 7000
-
-730
-735
-747
-753
-
-10.7
-10.7
-10.8
-10.8
-
-641
-653
-657
-669
-
-9.4
-9.5
-9.5
-9.6
-
-7001 – 7050
-7051 – 7100
-7101 – 7150
-7151 – 7200
-
-765
-778
-783
-796
-
-10.9
-11.0
-11.0
-11.1
-
-674
-686
-698
-703
-
-9.6
-9.7
-9.8
-9.8
-
-Ausgabe 2014
-Der Tarif C gilt für Ehepaare, die in rechtlich und tatsächlich ungetrennter
-Ehe leben, und bei welchen beide Ehegatten erwerbstätig sind. Der Tarif C
-wird auch angewandt bei eingetragenen Partnerschaften.
-2 Kinder
-
-3 Kinder
-
-4 Kinder
-
-5 Kinder
-
-6 Kinder
-
-C2Y
-
-C3Y
-
-C4Y
-
-C5Y
-
-C6Y
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-401
-405
-414
-424
-
-6.9
-6.9
-7.0
-7.1
-
-332
-340
-343
-352
-
-5.7
-5.8
-5.8
-5.9
-
-285
-287
-296
-298
-
-4.9
-4.9
-5.0
-5.0
-
-233
-240
-248
-250
-
-4.0
-4.1
-4.2
-4.2
-
-186
-193
-195
-203
-
-3.2
-3.3
-3.3
-3.4
-
-427
-437
-447
-450
-
-7.1
-7.2
-7.3
-7.3
-
-361
-364
-373
-376
-
-6.0
-6.0
-6.1
-6.1
-
-307
-309
-318
-321
-
-5.1
-5.1
-5.2
-5.2
-
-259
-261
-269
-271
-
-4.3
-4.3
-4.4
-4.4
-
-210
-212
-220
-222
-
-3.5
-3.5
-3.6
-3.6
-
-460
-470
-474
-484
-
-7.4
-7.5
-7.5
-7.6
-
-385
-389
-398
-408
-
-6.2
-6.2
-6.3
-6.4
-
-329
-332
-341
-350
-
-5.3
-5.3
-5.4
-5.5
-
-280
-282
-290
-299
-
-4.5
-4.5
-4.6
-4.7
-
-230
-238
-240
-248
-
-3.7
-3.8
-3.8
-3.9
-
-494
-498
-508
-512
-
-7.7
-7.7
-7.8
-7.8
-
-417
-420
-430
-433
-
-6.5
-6.5
-6.6
-6.6
-
-353
-362
-365
-374
-
-5.5
-5.6
-5.6
-5.7
-
-301
-310
-313
-322
-
-4.7
-4.8
-4.8
-4.9
-
-250
-259
-261
-269
-
-3.9
-4.0
-4.0
-4.1
-
-523
-534
-538
-548
-
-7.9
-8.0
-8.0
-8.1
-
-443
-453
-457
-467
-
-6.7
-6.8
-6.8
-6.9
-
-377
-387
-396
-399
-
-5.7
-5.8
-5.9
-5.9
-
-324
-333
-336
-345
-
-4.9
-5.0
-5.0
-5.1
-
-278
-280
-289
-291
-
-4.2
-4.2
-4.3
-4.3
-
-559
-563
-574
-578
-
-8.2
-8.2
-8.3
-8.3
-
-477
-481
-491
-495
-
-7.0
-7.0
-7.1
-7.1
-
-409
-412
-422
-425
-
-6.0
-6.0
-6.1
-6.1
-
-348
-357
-360
-369
-
-5.1
-5.2
-5.2
-5.3
-
-300
-302
-311
-313
-
-4.4
-4.4
-4.5
-4.5
-
-590
-601
-605
-617
-
-8.4
-8.5
-8.5
-8.6
-
-505
-516
-520
-530
-
-7.2
-7.3
-7.3
-7.4
-
-435
-438
-448
-452
-
-6.2
-6.2
-6.3
-6.3
-
-372
-382
-391
-394
-
-5.3
-5.4
-5.5
-5.5
-
-323
-325
-334
-337
-
-4.6
-4.6
-4.7
-4.7
-
-51
-
-CY
-BruttoMonatseinkommen
-(Bar- und Naturallohn einschliesslich
-sämtliche Zulagen wie Kinderzulagen
-und Nebenleistungen)
-
-52
-
-VERHEIRATETE
-Doppelverdiener
-0 Kinder
-
-1 Kind
-
-C0Y
-
-C1Y
-
-CHF
-
-%
-
-CHF
-
-%
-
-7201 – 7250
-7251 – 7300
-7301 – 7350
-7351 – 7400
-
-801
-814
-820
-833
-
-11.1
-11.2
-11.2
-11.3
-
-715
-720
-732
-737
-
-9.9
-9.9
-10.0
-10.0
-
-7401 – 7450
-7451 – 7500
-7501 – 7550
-7551 – 7600
-
-839
-852
-857
-871
-
-11.3
-11.4
-11.4
-11.5
-
-749
-754
-767
-780
-
-10.1
-10.1
-10.2
-10.3
-
-7601 – 7650
-7651 – 7700
-7701 – 7750
-7751 – 7800
-
-876
-890
-896
-909
-
-11.5
-11.6
-11.6
-11.7
-
-785
-798
-803
-816
-
-10.3
-10.4
-10.4
-10.5
-
-7801 – 7850
-7851 – 7900
-7901 – 7950
-7951 – 8000
-
-915
-929
-935
-949
-
-11.7
-11.8
-11.8
-11.9
-
-821
-834
-840
-853
-
-10.5
-10.6
-10.6
-10.7
-
-8001 – 8050
-8051 – 8100
-8101 – 8150
-8151 – 8200
-
-954
-969
-975
-981
-
-11.9
-12.0
-12.0
-12.0
-
-858
-872
-877
-891
-
-10.7
-10.8
-10.8
-10.9
-
-8201 – 8250
-8251 – 8300
-8301 – 8350
-8351 – 8400
-
-995
-1001
-1015
-1021
-
-12.1
-12.1
-12.2
-12.2
-
-896
-910
-915
-929
-
-10.9
-11.0
-11.0
-11.1
-
-8401 – 8450
-8451 – 8500
-8501 – 8550
-8551 – 8600
-
-1036
-1042
-1057
-1063
-
-12.3
-12.3
-12.4
-12.4
-
-935
-949
-954
-968
-
-11.1
-11.2
-11.2
-11.3
-
-Ausgabe 2014
-Der Tarif C gilt für Ehepaare, die in rechtlich und tatsächlich ungetrennter
-Ehe leben, und bei welchen beide Ehegatten erwerbstätig sind. Der Tarif C
-wird auch angewandt bei eingetragenen Partnerschaften.
-2 Kinder
-
-3 Kinder
-
-4 Kinder
-
-5 Kinder
-
-6 Kinder
-
-C2Y
-
-C3Y
-
-C4Y
-
-C5Y
-
-C6Y
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-628
-632
-644
-649
-
-8.7
-8.7
-8.8
-8.8
-
-541
-545
-556
-567
-
-7.5
-7.5
-7.6
-7.7
-
-462
-465
-476
-479
-
-6.4
-6.4
-6.5
-6.5
-
-404
-407
-417
-420
-
-5.6
-5.6
-5.7
-5.7
-
-346
-349
-358
-361
-
-4.8
-4.8
-4.9
-4.9
-
-660
-665
-677
-689
-
-8.9
-8.9
-9.0
-9.1
-
-571
-583
-586
-598
-
-7.7
-7.8
-7.8
-7.9
-
-490
-500
-504
-515
-
-6.6
-6.7
-6.7
-6.8
-
-430
-433
-443
-446
-
-5.8
-5.8
-5.9
-5.9
-
-371
-373
-383
-386
-
-5.0
-5.0
-5.1
-5.1
-
-693
-706
-710
-723
-
-9.1
-9.2
-9.2
-9.3
-
-610
-614
-625
-637
-
-8.0
-8.0
-8.1
-8.2
-
-518
-529
-540
-544
-
-6.8
-6.9
-7.0
-7.0
-
-457
-460
-471
-474
-
-6.0
-6.0
-6.1
-6.1
-
-396
-399
-409
-419
-
-5.2
-5.2
-5.3
-5.4
-
-735
-740
-752
-757
-
-9.4
-9.4
-9.5
-9.5
-
-641
-653
-657
-669
-
-8.2
-8.3
-8.3
-8.4
-
-555
-559
-570
-582
-
-7.1
-7.1
-7.2
-7.3
-
-485
-488
-499
-502
-
-6.2
-6.2
-6.3
-6.3
-
-422
-433
-435
-446
-
-5.4
-5.5
-5.5
-5.6
-
-770
-775
-788
-792
-
-9.6
-9.6
-9.7
-9.7
-
-682
-686
-698
-703
-
-8.5
-8.5
-8.6
-8.6
-
-585
-597
-609
-613
-
-7.3
-7.4
-7.5
-7.5
-
-513
-516
-528
-531
-
-6.4
-6.4
-6.5
-6.5
-
-449
-460
-463
-474
-
-5.6
-5.7
-5.7
-5.8
-
-806
-819
-824
-837
-
-9.8
-9.9
-9.9
-10.0
-
-715
-719
-732
-737
-
-8.7
-8.7
-8.8
-8.8
-
-625
-628
-641
-653
-
-7.6
-7.6
-7.7
-7.8
-
-542
-546
-557
-561
-
-6.6
-6.6
-6.7
-6.7
-
-477
-488
-491
-502
-
-5.8
-5.9
-5.9
-6.0
-
-842
-855
-861
-874
-
-10.0
-10.1
-10.1
-10.2
-
-749
-762
-767
-780
-
-8.9
-9.0
-9.0
-9.1
-
-657
-669
-673
-686
-
-7.8
-7.9
-7.9
-8.0
-
-564
-576
-588
-591
-
-6.7
-6.8
-6.9
-6.9
-
-505
-516
-520
-531
-
-6.0
-6.1
-6.1
-6.2
-
-53
-
-CY
-BruttoMonatseinkommen
-(Bar- und Naturallohn einschliesslich
-sämtliche Zulagen wie Kinderzulagen
-und Nebenleistungen)
-
-54
-
-VERHEIRATETE
-Doppelverdiener
-0 Kinder
-
-1 Kind
-
-C0Y
-
-C1Y
-
-CHF
-
-%
-
-CHF
-
-%
-
-8601 – 8650
-8651 – 8700
-8701 – 8750
-8751 – 8800
-
-1078
-1084
-1099
-1105
-
-12.5
-12.5
-12.6
-12.6
-
-974
-988
-994
-1009
-
-11.3
-11.4
-11.4
-11.5
-
-8801 – 8850
-8851 – 8900
-8901 – 8950
-8951 – 9000
-
-1111
-1127
-1133
-1148
-
-12.6
-12.7
-12.7
-12.8
-
-1014
-1029
-1035
-1050
-
-11.5
-11.6
-11.6
-11.7
-
-9001 – 9050
-9051 – 9100
-9101 – 9150
-9151 – 9200
-
-1155
-1170
-1177
-1192
-
-12.8
-12.9
-12.9
-13.0
-
-1055
-1070
-1076
-1091
-
-11.7
-11.8
-11.8
-11.9
-
-9201 – 9250
-9251 – 9300
-9301 – 9350
-9351 – 9400
-
-1199
-1215
-1221
-1237
-
-13.0
-13.1
-13.1
-13.2
-
-1097
-1103
-1119
-1125
-
-11.9
-11.9
-12.0
-12.0
-
-9401 – 9450
-9451 – 9500
-9501 – 9550
-9551 – 9600
-
-1244
-1250
-1266
-1273
-
-13.2
-13.2
-13.3
-13.3
-
-1140
-1146
-1162
-1168
-
-12.1
-12.1
-12.2
-12.2
-
-9601 – 9650
-9651 – 9700
-9701 – 9750
-9751 – 9800
-
-1289
-1296
-1312
-1319
-
-13.4
-13.4
-13.5
-13.5
-
-1183
-1190
-1205
-1212
-
-12.3
-12.3
-12.4
-12.4
-
-9801 – 9850
-9851 – 9900
-9901 – 9950
-9951 – 10000
-
-1336
-1343
-1349
-1366
-
-13.6
-13.6
-13.6
-13.7
-
-1228
-1234
-1250
-1256
-
-12.5
-12.5
-12.6
-12.6
-
-Ausgabe 2014
-Der Tarif C gilt für Ehepaare, die in rechtlich und tatsächlich ungetrennter
-Ehe leben, und bei welchen beide Ehegatten erwerbstätig sind. Der Tarif C
-wird auch angewandt bei eingetragenen Partnerschaften.
-2 Kinder
-
-3 Kinder
-
-4 Kinder
-
-5 Kinder
-
-6 Kinder
-
-C2Y
-
-C3Y
-
-C4Y
-
-C5Y
-
-C6Y
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-879
-893
-898
-912
-
-10.2
-10.3
-10.3
-10.4
-
-784
-798
-802
-816
-
-9.1
-9.2
-9.2
-9.3
-
-698
-702
-715
-719
-
-8.1
-8.1
-8.2
-8.2
-
-603
-615
-619
-631
-
-7.0
-7.1
-7.1
-7.2
-
-534
-546
-549
-552
-
-6.2
-6.3
-6.3
-6.3
-
-917
-931
-937
-951
-
-10.4
-10.5
-10.5
-10.6
-
-820
-834
-847
-852
-
-9.3
-9.4
-9.5
-9.5
-
-732
-736
-749
-762
-
-8.3
-8.3
-8.4
-8.5
-
-635
-647
-660
-664
-
-7.2
-7.3
-7.4
-7.4
-
-564
-568
-580
-583
-
-6.4
-6.4
-6.5
-6.5
-
-956
-971
-976
-990
-
-10.6
-10.7
-10.7
-10.8
-
-866
-871
-885
-889
-
-9.6
-9.6
-9.7
-9.7
-
-767
-780
-784
-798
-
-8.5
-8.6
-8.6
-8.7
-
-676
-680
-693
-706
-
-7.5
-7.5
-7.6
-7.7
-
-595
-598
-611
-614
-
-6.6
-6.6
-6.7
-6.7
-
-996
-1010
-1016
-1031
-
-10.8
-10.9
-10.9
-11.0
-
-904
-908
-923
-928
-
-9.8
-9.8
-9.9
-9.9
-
-802
-816
-820
-834
-
-8.7
-8.8
-8.8
-8.9
-
-710
-723
-727
-740
-
-7.7
-7.8
-7.8
-7.9
-
-618
-630
-634
-646
-
-6.7
-6.8
-6.8
-6.9
-
-1036
-1051
-1057
-1072
-
-11.0
-11.1
-11.1
-11.2
-
-942
-947
-962
-967
-
-10.0
-10.0
-10.1
-10.1
-
-848
-852
-866
-871
-
-9.0
-9.0
-9.1
-9.1
-
-754
-758
-771
-775
-
-8.0
-8.0
-8.1
-8.1
-
-650
-663
-676
-679
-
-6.9
-7.0
-7.1
-7.1
-
-1078
-1093
-1098
-1114
-
-11.2
-11.3
-11.3
-11.4
-
-981
-986
-1001
-1006
-
-10.2
-10.2
-10.3
-10.3
-
-885
-890
-904
-909
-
-9.2
-9.2
-9.3
-9.3
-
-789
-793
-807
-811
-
-8.2
-8.2
-8.3
-8.3
-
-693
-696
-709
-723
-
-7.2
-7.2
-7.3
-7.4
-
-1120
-1135
-1141
-1147
-
-11.4
-11.5
-11.5
-11.5
-
-1021
-1027
-1042
-1047
-
-10.4
-10.4
-10.5
-10.5
-
-923
-928
-942
-947
-
-9.4
-9.4
-9.5
-9.5
-
-825
-829
-843
-847
-
-8.4
-8.4
-8.5
-8.5
-
-727
-740
-744
-758
-
-7.4
-7.5
-7.5
-7.6
-
-55
-
-CY
-BruttoMonatseinkommen
-(Bar- und Naturallohn einschliesslich
-sämtliche Zulagen wie Kinderzulagen
-und Nebenleistungen)
-
-VERHEIRATETE
-Doppelverdiener
-0 Kinder
-
-1 Kind
-
-C0Y
-
-C1Y
-
-CHF
-
-56
-
-%
-
-CHF
-
-%
-
-10001 – 10500
-10501 – 11000
-11001 – 11500
-11501 – 12000
-
-13.9
-14.4
-14.8
-15.3
-
-12.9
-13.3
-13.8
-14.2
-
-12001 – 12500
-12501 – 13000
-13001 – 13500
-13501 – 14000
-
-15.8
-16.3
-16.7
-17.1
-
-14.7
-15.2
-15.7
-16.2
-
-14001 – 14500
-14501 – 15000
-15001 – 15500
-15501 – 16000
-
-17.5
-17.9
-18.3
-18.7
-
-16.6
-17.0
-17.4
-17.8
-
-16001 – 16500
-16501 – 17000
-17001 – 17500
-17501 – 18000
-
-19.0
-19.3
-19.6
-19.9
-
-18.2
-18.5
-18.8
-19.2
-
-18001 – 18500
-18501 – 19000
-19001 – 19500
-19501 – 20000
-
-20.2
-20.5
-20.7
-21.0
-
-19.4
-19.7
-20.0
-20.3
-
-20001 – 20500
-20501 – 21000
-21001 – 21500
-21501 – 22000
-
-21.2
-21.4
-21.6
-21.8
-
-20.5
-20.8
-21.0
-21.2
-
-22001 – 22500
-22501 – 23000
-23001 – 23500
-23501 – 24000
-
-22.0
-22.2
-22.4
-22.6
-
-21.4
-21.6
-21.8
-22.0
-
-Ausgabe 2014
-Der Tarif C gilt für Ehepaare, die in rechtlich und tatsächlich ungetrennter
-Ehe leben, und bei welchen beide Ehegatten erwerbstätig sind. Der Tarif C
-wird auch angewandt bei eingetragenen Partnerschaften.
-2 Kinder
-
-3 Kinder
-
-4 Kinder
-
-5 Kinder
-
-6 Kinder
-
-C2Y
-
-C3Y
-
-C4Y
-
-C5Y
-
-C6Y
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-11.8
-12.3
-12.8
-13.2
-
-10.8
-11.3
-11.8
-12.3
-
-9.8
-10.3
-10.8
-11.3
-
-8.8
-9.4
-9.9
-10.4
-
-7.9
-8.4
-9.0
-9.5
-
-13.7
-14.2
-14.7
-15.2
-
-12.8
-13.2
-13.7
-14.2
-
-11.8
-12.3
-12.8
-13.2
-
-10.9
-11.4
-11.8
-12.3
-
-10.0
-10.5
-11.0
-11.5
-
-15.6
-16.1
-16.5
-16.9
-
-14.7
-15.1
-15.6
-16.0
-
-13.7
-14.2
-14.7
-15.1
-
-12.8
-13.3
-13.7
-14.2
-
-11.9
-12.4
-12.8
-13.3
-
-17.3
-17.7
-18.0
-18.4
-
-16.4
-16.8
-17.2
-17.6
-
-15.6
-16.0
-16.4
-16.8
-
-14.7
-15.1
-15.6
-16.0
-
-13.8
-14.3
-14.7
-15.1
-
-18.7
-19.0
-19.3
-19.6
-
-17.9
-18.3
-18.6
-18.9
-
-17.1
-17.5
-17.8
-18.2
-
-16.4
-16.7
-17.1
-17.4
-
-15.6
-16.0
-16.4
-16.7
-
-19.9
-20.1
-20.4
-20.6
-
-19.2
-19.4
-19.7
-20.0
-
-18.5
-18.8
-19.0
-19.3
-
-17.8
-18.1
-18.4
-18.7
-
-17.1
-17.4
-17.7
-18.0
-
-20.8
-21.0
-21.3
-21.5
-
-20.2
-20.4
-20.7
-20.9
-
-19.6
-19.8
-20.1
-20.3
-
-19.0
-19.2
-19.5
-19.7
-
-18.3
-18.6
-18.9
-19.1
-
-57
-
-CY
-BruttoMonatseinkommen
-(Bar- und Naturallohn einschliesslich
-sämtliche Zulagen wie Kinderzulagen
-und Nebenleistungen)
-
-VERHEIRATETE
-Doppelverdiener
-0 Kinder
-
-1 Kind
-
-C0Y
-
-C1Y
-
-CHF
-
-58
-
-%
-
-CHF
-
-%
-
-24001 – 24500
-24501 – 25000
-25001 – 25500
-25501 – 26000
-
-22.8
-23.0
-23.1
-23.3
-
-22.2
-22.4
-22.6
-22.8
-
-26001 – 26500
-26501 – 27000
-27001 – 27500
-27501 – 28000
-
-23.5
-23.6
-23.8
-23.9
-
-22.9
-23.1
-23.3
-23.4
-
-28001 – 28500
-28501 – 29000
-29001 – 29500
-29501 – 30000
-
-24.1
-24.2
-24.4
-24.5
-
-23.6
-23.7
-23.9
-24.0
-
-Ausgabe 2014
-Der Tarif C gilt für Ehepaare, die in rechtlich und tatsächlich ungetrennter
-Ehe leben, und bei welchen beide Ehegatten erwerbstätig sind. Der Tarif C
-wird auch angewandt bei eingetragenen Partnerschaften.
-2 Kinder
-
-3 Kinder
-
-4 Kinder
-
-5 Kinder
-
-6 Kinder
-
-C2Y
-
-C3Y
-
-C4Y
-
-C5Y
-
-C6Y
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-21.7
-21.8
-22.0
-22.2
-
-21.1
-21.3
-21.5
-21.7
-
-20.5
-20.7
-21.0
-21.1
-
-20.0
-20.2
-20.4
-20.6
-
-19.4
-19.6
-19.9
-20.1
-
-22.4
-22.6
-22.8
-22.9
-
-21.9
-22.1
-22.3
-22.4
-
-21.3
-21.5
-21.7
-21.9
-
-20.8
-21.0
-21.2
-21.4
-
-20.3
-20.5
-20.7
-20.9
-
-23.1
-23.3
-23.4
-23.6
-
-22.6
-22.8
-22.9
-23.1
-
-22.1
-22.3
-22.5
-22.6
-
-21.6
-21.8
-22.0
-22.2
-
-21.1
-21.3
-21.5
-21.7
-
-59
-
-HY
-BruttoMonatseinkommen
-(Bar- und Naturallohn einschliesslich
-sämtliche Zulagen wie Kinderzulagen
-und Nebenleistungen)
-
-HALBFAMILIEN
-Alleinerziehende
-1 Kind
-
-2 Kinder
-
-H1Y
-
-H2Y
-
-CHF
-
-60
-
-%
-
-CHF
-
-0 – 250
-251 – 300
-301 – 350
-351 – 400
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-401 – 450
-451 – 500
-501 – 550
-551 – 600
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-601 – 650
-651 – 700
-701 – 750
-751 – 800
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-801 – 850
-851 – 900
-901 – 950
-951 – 1000
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-1001 – 1050
-1051 – 1100
-1101 – 1150
-1151 – 1200
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-1201 – 1250
-1251 – 1300
-1301 – 1350
-1351 – 1400
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-1401 – 1450
-1451 – 1500
-1501 – 1550
-1551 – 1600
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-%
-
-Ausgabe 2014
-Der Tarif H gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt
-lebende und verwitwete steuerpflichtige Personen, die mit Kindern
-im gleichen Haushalt zusammen leben (Alleinerziehende).
-3 Kinder
-
-4 Kinder
-
-5 Kinder
-
-6 Kinder
-
-H3Y
-
-H4Y
-
-H5Y
-
-H6Y
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-%
-
-61
-
-HY
-BruttoMonatseinkommen
-(Bar- und Naturallohn einschliesslich
-sämtliche Zulagen wie Kinderzulagen
-und Nebenleistungen)
-
-HALBFAMILIEN
-Alleinerziehende
-1 Kind
-
-2 Kinder
-
-H1Y
-
-H2Y
-
-CHF
-
-62
-
-%
-
-CHF
-
-1601 – 1650
-1651 – 1700
-1701 – 1750
-1751 – 1800
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-1801 – 1850
-1851 – 1900
-1901 – 1950
-1951 – 2000
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2001 – 2050
-2051 – 2100
-2101 – 2150
-2151 – 2200
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2201 – 2250
-2251 – 2300
-2301 – 2350
-2351 – 2400
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2401 – 2450
-2451 – 2500
-2501 – 2550
-2551 – 2600
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2601 – 2650
-2651 – 2700
-2701 – 2750
-2751 – 2800
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2801 – 2850
-2851 – 2900
-2901 – 2950
-2951 – 3000
-
-5
-5
-5
-5
-
-0.2
-0.2
-0.2
-0.2
-
-2
-2
-2
-2
-
-%
-
-Ausgabe 2014
-Der Tarif H gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt
-lebende und verwitwete steuerpflichtige Personen, die mit Kindern
-im gleichen Haushalt zusammen leben (Alleinerziehende).
-3 Kinder
-
-4 Kinder
-
-5 Kinder
-
-6 Kinder
-
-H3Y
-
-H4Y
-
-H5Y
-
-H6Y
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-%
-
-63
-
-HY
-BruttoMonatseinkommen
-(Bar- und Naturallohn einschliesslich
-sämtliche Zulagen wie Kinderzulagen
-und Nebenleistungen)
-
-64
-
-HALBFAMILIEN
-Alleinerziehende
-1 Kind
-
-2 Kinder
-
-H1Y
-
-H2Y
-
-CHF
-
-%
-
-CHF
-
-%
-
-3001 – 3050
-3051 – 3100
-3101 – 3150
-3151 – 3200
-
-9
-9
-9
-9
-
-0.3
-0.3
-0.3
-0.3
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3201 – 3250
-3251 – 3300
-3301 – 3350
-3351 – 3400
-
-25
-26
-26
-30
-
-0.8
-0.8
-0.8
-0.9
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3401 – 3450
-3451 – 3500
-3501 – 3550
-3551 – 3600
-
-30
-34
-35
-35
-
-0.9
-1.0
-1.0
-1.0
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3601 – 3650
-3651 – 3700
-3701 – 3750
-3751 – 3800
-
-39
-40
-40
-49
-
-1.1
-1.1
-1.1
-1.3
-
-3
-7
-7
-7
-
-0.1
-0.2
-0.2
-0.2
-
-3801 – 3850
-3851 – 3900
-3901 – 3950
-3951 – 4000
-
-53
-54
-58
-59
-
-1.4
-1.4
-1.5
-1.5
-
-7
-7
-11
-23
-
-0.2
-0.2
-0.3
-0.6
-
-4001 – 4050
-4051 – 4100
-4101 – 4150
-4151 – 4200
-
-64
-65
-70
-70
-
-1.6
-1.6
-1.7
-1.7
-
-24
-28
-28
-29
-
-0.6
-0.7
-0.7
-0.7
-
-4201 – 4250
-4251 – 4300
-4301 – 4350
-4351 – 4400
-
-76
-76
-86
-87
-
-1.8
-1.8
-2.0
-2.0
-
-33
-34
-38
-39
-
-0.8
-0.8
-0.9
-0.9
-
-Ausgabe 2014
-Der Tarif H gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt
-lebende und verwitwete steuerpflichtige Personen, die mit Kindern
-im gleichen Haushalt zusammen leben (Alleinerziehende).
-3 Kinder
-
-4 Kinder
-
-5 Kinder
-
-6 Kinder
-
-H3Y
-
-H4Y
-
-H5Y
-
-H6Y
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-4
-4
-4
-4
-
-0.1
-0.1
-0.1
-0.1
-
-4
-4
-4
-4
-
-0.1
-0.1
-0.1
-0.1
-
-4
-4
-4
-4
-
-0.1
-0.1
-0.1
-0.1
-
-4
-4
-4
-4
-
-0.1
-0.1
-0.1
-0.1
-
-4
-4
-4
-4
-
-0.1
-0.1
-0.1
-0.1
-
-4
-4
-4
-4
-
-0.1
-0.1
-0.1
-0.1
-
-4
-4
-4
-4
-
-0.1
-0.1
-0.1
-0.1
-
-4
-4
-4
-4
-
-0.1
-0.1
-0.1
-0.1
-
-65
-
-HY
-BruttoMonatseinkommen
-(Bar- und Naturallohn einschliesslich
-sämtliche Zulagen wie Kinderzulagen
-und Nebenleistungen)
-
-66
-
-HALBFAMILIEN
-Alleinerziehende
-1 Kind
-
-2 Kinder
-
-H1Y
-
-H2Y
-
-CHF
-
-%
-
-CHF
-
-%
-
-4401 – 4450
-4451 – 4500
-4501 – 4550
-4551 – 4600
-
-92
-93
-99
-100
-
-2.1
-2.1
-2.2
-2.2
-
-39
-40
-49
-50
-
-0.9
-0.9
-1.1
-1.1
-
-4601 – 4650
-4651 – 4700
-4701 – 4750
-4751 – 4800
-
-101
-107
-108
-114
-
-2.2
-2.3
-2.3
-2.4
-
-55
-56
-61
-62
-
-1.2
-1.2
-1.3
-1.3
-
-4801 – 4850
-4851 – 4900
-4901 – 4950
-4951 – 5000
-
-115
-121
-132
-139
-
-2.4
-2.5
-2.7
-2.8
-
-67
-68
-68
-74
-
-1.4
-1.4
-1.4
-1.5
-
-5001 – 5050
-5051 – 5100
-5101 – 5150
-5151 – 5200
-
-140
-142
-148
-150
-
-2.8
-2.8
-2.9
-2.9
-
-75
-81
-87
-87
-
-1.5
-1.6
-1.7
-1.7
-
-5201 – 5250
-5251 – 5300
-5301 – 5350
-5351 – 5400
-
-156
-158
-165
-166
-
-3.0
-3.0
-3.1
-3.1
-
-94
-94
-101
-102
-
-1.8
-1.8
-1.9
-1.9
-
-5401 – 5450
-5451 – 5500
-5501 – 5550
-5551 – 5600
-
-173
-175
-182
-183
-
-3.2
-3.2
-3.3
-3.3
-
-108
-109
-116
-117
-
-2.0
-2.0
-2.1
-2.1
-
-5601 – 5650
-5651 – 5700
-5701 – 5750
-5751 – 5800
-
-191
-198
-200
-207
-
-3.4
-3.5
-3.5
-3.6
-
-129
-136
-137
-144
-
-2.3
-2.4
-2.4
-2.5
-
-Ausgabe 2014
-Der Tarif H gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt
-lebende und verwitwete steuerpflichtige Personen, die mit Kindern
-im gleichen Haushalt zusammen leben (Alleinerziehende).
-3 Kinder
-
-4 Kinder
-
-5 Kinder
-
-6 Kinder
-
-H3Y
-
-H4Y
-
-H5Y
-
-H6Y
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-4
-8
-9
-9
-
-0.1
-0.2
-0.2
-0.2
-
-4
-4
-4
-4
-
-0.1
-0.1
-0.1
-0.1
-
-4
-4
-4
-4
-
-0.1
-0.1
-0.1
-0.1
-
-4
-4
-4
-4
-
-0.1
-0.1
-0.1
-0.1
-
-9
-9
-9
-23
-
-0.2
-0.2
-0.2
-0.5
-
-4
-4
-4
-4
-
-0.1
-0.1
-0.1
-0.1
-
-4
-4
-4
-4
-
-0.1
-0.1
-0.1
-0.1
-
-4
-4
-4
-4
-
-0.1
-0.1
-0.1
-0.1
-
-28
-29
-29
-34
-
-0.6
-0.6
-0.6
-0.7
-
-4
-4
-4
-4
-
-0.1
-0.1
-0.1
-0.1
-
-4
-4
-4
-4
-
-0.1
-0.1
-0.1
-0.1
-
-4
-4
-4
-4
-
-0.1
-0.1
-0.1
-0.1
-
-35
-35
-35
-41
-
-0.7
-0.7
-0.7
-0.8
-
-5
-5
-5
-5
-
-0.1
-0.1
-0.1
-0.1
-
-5
-5
-5
-5
-
-0.1
-0.1
-0.1
-0.1
-
-5
-5
-5
-5
-
-0.1
-0.1
-0.1
-0.1
-
-41
-42
-53
-53
-
-0.8
-0.8
-1.0
-1.0
-
-5
-5
-10
-10
-
-0.1
-0.1
-0.2
-0.2
-
-5
-5
-5
-5
-
-0.1
-0.1
-0.1
-0.1
-
-5
-5
-5
-5
-
-0.1
-0.1
-0.1
-0.1
-
-54
-60
-60
-66
-
-1.0
-1.1
-1.1
-1.2
-
-10
-10
-27
-27
-
-0.2
-0.2
-0.5
-0.5
-
-5
-5
-5
-5
-
-0.1
-0.1
-0.1
-0.1
-
-5
-5
-5
-5
-
-0.1
-0.1
-0.1
-0.1
-
-67
-73
-74
-80
-
-1.2
-1.3
-1.3
-1.4
-
-28
-34
-34
-34
-
-0.5
-0.6
-0.6
-0.6
-
-5
-5
-5
-5
-
-0.1
-0.1
-0.1
-0.1
-
-5
-5
-5
-5
-
-0.1
-0.1
-0.1
-0.1
-
-67
-
-HY
-BruttoMonatseinkommen
-(Bar- und Naturallohn einschliesslich
-sämtliche Zulagen wie Kinderzulagen
-und Nebenleistungen)
-
-68
-
-HALBFAMILIEN
-Alleinerziehende
-1 Kind
-
-2 Kinder
-
-H1Y
-
-H2Y
-
-CHF
-
-%
-
-CHF
-
-%
-
-5801 – 5850
-5851 – 5900
-5901 – 5950
-5951 – 6000
-
-209
-217
-225
-227
-
-3.6
-3.7
-3.8
-3.8
-
-145
-152
-154
-161
-
-2.5
-2.6
-2.6
-2.7
-
-6001 – 6050
-6051 – 6100
-6101 – 6150
-6151 – 6200
-
-234
-236
-245
-247
-
-3.9
-3.9
-4.0
-4.0
-
-168
-170
-177
-179
-
-2.8
-2.8
-2.9
-2.9
-
-6201 – 6250
-6251 – 6300
-6301 – 6350
-6351 – 6400
-
-255
-263
-265
-274
-
-4.1
-4.2
-4.2
-4.3
-
-186
-188
-196
-204
-
-3.0
-3.0
-3.1
-3.2
-
-6401 – 6450
-6451 – 6500
-6501 – 6550
-6551 – 6600
-
-282
-284
-293
-302
-
-4.4
-4.4
-4.5
-4.6
-
-205
-213
-215
-223
-
-3.2
-3.3
-3.3
-3.4
-
-6601 – 6650
-6651 – 6700
-6701 – 6750
-6751 – 6800
-
-304
-313
-322
-325
-
-4.6
-4.7
-4.8
-4.8
-
-225
-233
-235
-243
-
-3.4
-3.5
-3.5
-3.6
-
-6801 – 6850
-6851 – 6900
-6901 – 6950
-6951 – 7000
-
-334
-343
-346
-355
-
-4.9
-5.0
-5.0
-5.1
-
-252
-254
-263
-265
-
-3.7
-3.7
-3.8
-3.8
-
-7001 – 7050
-7051 – 7100
-7101 – 7150
-7151 – 7200
-
-365
-367
-377
-387
-
-5.2
-5.2
-5.3
-5.4
-
-273
-283
-285
-294
-
-3.9
-4.0
-4.0
-4.1
-
-Ausgabe 2014
-Der Tarif H gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt
-lebende und verwitwete steuerpflichtige Personen, die mit Kindern
-im gleichen Haushalt zusammen leben (Alleinerziehende).
-3 Kinder
-
-4 Kinder
-
-5 Kinder
-
-6 Kinder
-
-H3Y
-
-H4Y
-
-H5Y
-
-H6Y
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-87
-88
-94
-95
-
-1.5
-1.5
-1.6
-1.6
-
-40
-41
-41
-47
-
-0.7
-0.7
-0.7
-0.8
-
-5
-5
-5
-5
-
-0.1
-0.1
-0.1
-0.1
-
-5
-5
-5
-5
-
-0.1
-0.1
-0.1
-0.1
-
-102
-103
-110
-117
-
-1.7
-1.7
-1.8
-1.9
-
-54
-54
-61
-61
-
-0.9
-0.9
-1.0
-1.0
-
-6
-12
-12
-24
-
-0.1
-0.2
-0.2
-0.4
-
-6
-6
-6
-6
-
-0.1
-0.1
-0.1
-0.1
-
-118
-131
-132
-140
-
-1.9
-2.1
-2.1
-2.2
-
-68
-69
-69
-76
-
-1.1
-1.1
-1.1
-1.2
-
-24
-31
-31
-31
-
-0.4
-0.5
-0.5
-0.5
-
-6
-6
-6
-6
-
-0.1
-0.1
-0.1
-0.1
-
-141
-148
-150
-157
-
-2.2
-2.3
-2.3
-2.4
-
-77
-84
-91
-92
-
-1.2
-1.3
-1.4
-1.4
-
-38
-38
-39
-39
-
-0.6
-0.6
-0.6
-0.6
-
-6
-6
-6
-6
-
-0.1
-0.1
-0.1
-0.1
-
-159
-166
-168
-176
-
-2.4
-2.5
-2.5
-2.6
-
-99
-100
-107
-108
-
-1.5
-1.5
-1.6
-1.6
-
-53
-53
-53
-60
-
-0.8
-0.8
-0.8
-0.9
-
-6
-6
-6
-13
-
-0.1
-0.1
-0.1
-0.2
-
-184
-185
-193
-195
-
-2.7
-2.7
-2.8
-2.8
-
-116
-116
-131
-132
-
-1.7
-1.7
-1.9
-1.9
-
-61
-68
-69
-69
-
-0.9
-1.0
-1.0
-1.0
-
-27
-27
-27
-34
-
-0.4
-0.4
-0.4
-0.5
-
-203
-205
-213
-215
-
-2.9
-2.9
-3.0
-3.0
-
-140
-141
-149
-150
-
-2.0
-2.0
-2.1
-2.1
-
-77
-77
-85
-93
-
-1.1
-1.1
-1.2
-1.3
-
-35
-35
-35
-43
-
-0.5
-0.5
-0.5
-0.6
-
-69
-
-HY
-BruttoMonatseinkommen
-(Bar- und Naturallohn einschliesslich
-sämtliche Zulagen wie Kinderzulagen
-und Nebenleistungen)
-
-70
-
-HALBFAMILIEN
-Alleinerziehende
-1 Kind
-
-2 Kinder
-
-H1Y
-
-H2Y
-
-CHF
-
-%
-
-CHF
-
-%
-
-7201 – 7250
-7251 – 7300
-7301 – 7350
-7351 – 7400
-
-397
-407
-410
-420
-
-5.5
-5.6
-5.6
-5.7
-
-296
-305
-307
-317
-
-4.1
-4.2
-4.2
-4.3
-
-7401 – 7450
-7451 – 7500
-7501 – 7550
-7551 – 7600
-
-430
-433
-443
-454
-
-5.8
-5.8
-5.9
-6.0
-
-319
-328
-338
-340
-
-4.3
-4.4
-4.5
-4.5
-
-7601 – 7650
-7651 – 7700
-7701 – 7750
-7751 – 7800
-
-465
-468
-478
-489
-
-6.1
-6.1
-6.2
-6.3
-
-350
-353
-363
-365
-
-4.6
-4.6
-4.7
-4.7
-
-7801 – 7850
-7851 – 7900
-7901 – 7950
-7951 – 8000
-
-492
-504
-515
-518
-
-6.3
-6.4
-6.5
-6.5
-
-375
-378
-388
-398
-
-4.8
-4.8
-4.9
-5.0
-
-8001 – 8050
-8051 – 8100
-8101 – 8150
-8151 – 8200
-
-529
-541
-544
-555
-
-6.6
-6.7
-6.7
-6.8
-
-401
-411
-414
-425
-
-5.0
-5.1
-5.1
-5.2
-
-8201 – 8250
-8251 – 8300
-8301 – 8350
-8351 – 8400
-
-567
-570
-582
-586
-
-6.9
-6.9
-7.0
-7.0
-
-427
-438
-449
-452
-
-5.2
-5.3
-5.4
-5.4
-
-8401 – 8450
-8451 – 8500
-8501 – 8550
-8551 – 8600
-
-598
-601
-613
-625
-
-7.1
-7.1
-7.2
-7.3
-
-463
-474
-485
-488
-
-5.5
-5.6
-5.7
-5.7
-
-Ausgabe 2014
-Der Tarif H gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt
-lebende und verwitwete steuerpflichtige Personen, die mit Kindern
-im gleichen Haushalt zusammen leben (Alleinerziehende).
-3 Kinder
-
-4 Kinder
-
-5 Kinder
-
-6 Kinder
-
-H3Y
-
-H4Y
-
-H5Y
-
-H6Y
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-223
-225
-234
-236
-
-3.1
-3.1
-3.2
-3.2
-
-151
-160
-168
-169
-
-2.1
-2.2
-2.3
-2.3
-
-93
-101
-102
-103
-
-1.3
-1.4
-1.4
-1.4
-
-43
-50
-51
-59
-
-0.6
-0.7
-0.7
-0.8
-
-245
-246
-255
-265
-
-3.3
-3.3
-3.4
-3.5
-
-178
-179
-188
-189
-
-2.4
-2.4
-2.5
-2.5
-
-111
-112
-120
-128
-
-1.5
-1.5
-1.6
-1.7
-
-59
-59
-67
-68
-
-0.8
-0.8
-0.9
-0.9
-
-266
-276
-278
-287
-
-3.5
-3.6
-3.6
-3.7
-
-198
-199
-208
-209
-
-2.6
-2.6
-2.7
-2.7
-
-137
-138
-146
-147
-
-1.8
-1.8
-1.9
-1.9
-
-68
-76
-77
-85
-
-0.9
-1.0
-1.0
-1.1
-
-289
-299
-301
-311
-
-3.7
-3.8
-3.8
-3.9
-
-219
-220
-229
-231
-
-2.8
-2.8
-2.9
-2.9
-
-148
-157
-158
-167
-
-1.9
-2.0
-2.0
-2.1
-
-93
-94
-95
-103
-
-1.2
-1.2
-1.2
-1.3
-
-312
-323
-325
-335
-
-3.9
-4.0
-4.0
-4.1
-
-240
-242
-251
-253
-
-3.0
-3.0
-3.1
-3.1
-
-168
-177
-178
-188
-
-2.1
-2.2
-2.2
-2.3
-
-104
-113
-113
-114
-
-1.3
-1.4
-1.4
-1.4
-
-337
-347
-349
-360
-
-4.1
-4.2
-4.2
-4.3
-
-263
-264
-274
-276
-
-3.2
-3.2
-3.3
-3.3
-
-189
-198
-199
-209
-
-2.3
-2.4
-2.4
-2.5
-
-131
-132
-141
-142
-
-1.6
-1.6
-1.7
-1.7
-
-370
-372
-383
-385
-
-4.4
-4.4
-4.5
-4.5
-
-286
-288
-298
-300
-
-3.4
-3.4
-3.5
-3.5
-
-210
-220
-221
-222
-
-2.5
-2.6
-2.6
-2.6
-
-143
-152
-153
-162
-
-1.7
-1.8
-1.8
-1.9
-
-71
-
-HY
-BruttoMonatseinkommen
-(Bar- und Naturallohn einschliesslich
-sämtliche Zulagen wie Kinderzulagen
-und Nebenleistungen)
-
-72
-
-HALBFAMILIEN
-Alleinerziehende
-1 Kind
-
-2 Kinder
-
-H1Y
-
-H2Y
-
-CHF
-
-%
-
-CHF
-
-%
-
-8601 – 8650
-8651 – 8700
-8701 – 8750
-8751 – 8800
-
-629
-641
-645
-658
-
-7.3
-7.4
-7.4
-7.5
-
-500
-511
-514
-526
-
-5.8
-5.9
-5.9
-6.0
-
-8801 – 8850
-8851 – 8900
-8901 – 8950
-8951 – 9000
-
-670
-674
-687
-700
-
-7.6
-7.6
-7.7
-7.8
-
-529
-541
-553
-556
-
-6.0
-6.1
-6.2
-6.2
-
-9001 – 9050
-9051 – 9100
-9101 – 9150
-9151 – 9200
-
-703
-716
-730
-734
-
-7.8
-7.9
-8.0
-8.0
-
-568
-571
-584
-587
-
-6.3
-6.3
-6.4
-6.4
-
-9201 – 9250
-9251 – 9300
-9301 – 9350
-9351 – 9400
-
-747
-751
-764
-778
-
-8.1
-8.1
-8.2
-8.3
-
-599
-612
-615
-628
-
-6.5
-6.6
-6.6
-6.7
-
-9401 – 9450
-9451 – 9500
-9501 – 9550
-9551 – 9600
-
-782
-795
-800
-813
-
-8.3
-8.4
-8.4
-8.5
-
-631
-644
-657
-660
-
-6.7
-6.8
-6.9
-6.9
-
-9601 – 9650
-9651 – 9700
-9701 – 9750
-9751 – 9800
-
-827
-832
-846
-850
-
-8.6
-8.6
-8.7
-8.7
-
-673
-686
-690
-703
-
-7.0
-7.1
-7.1
-7.2
-
-9801 – 9850
-9851 – 9900
-9901 – 9950
-9951 – 10000
-
-864
-878
-883
-897
-
-8.8
-8.9
-8.9
-9.0
-
-717
-720
-734
-738
-
-7.3
-7.3
-7.4
-7.4
-
-Ausgabe 2014
-Der Tarif H gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt
-lebende und verwitwete steuerpflichtige Personen, die mit Kindern
-im gleichen Haushalt zusammen leben (Alleinerziehende).
-3 Kinder
-
-4 Kinder
-
-5 Kinder
-
-6 Kinder
-
-H3Y
-
-H4Y
-
-H5Y
-
-H6Y
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-396
-399
-410
-412
-
-4.6
-4.6
-4.7
-4.7
-
-310
-312
-322
-324
-
-3.6
-3.6
-3.7
-3.7
-
-232
-234
-244
-245
-
-2.7
-2.7
-2.8
-2.8
-
-163
-173
-174
-184
-
-1.9
-2.0
-2.0
-2.1
-
-423
-434
-437
-448
-
-4.8
-4.9
-4.9
-5.0
-
-335
-337
-348
-350
-
-3.8
-3.8
-3.9
-3.9
-
-255
-257
-267
-269
-
-2.9
-2.9
-3.0
-3.0
-
-185
-195
-196
-197
-
-2.1
-2.2
-2.2
-2.2
-
-451
-462
-465
-477
-
-5.0
-5.1
-5.1
-5.2
-
-361
-363
-374
-376
-
-4.0
-4.0
-4.1
-4.1
-
-279
-281
-292
-293
-
-3.1
-3.1
-3.2
-3.2
-
-207
-208
-219
-220
-
-2.3
-2.3
-2.4
-2.4
-
-479
-491
-494
-506
-
-5.2
-5.3
-5.3
-5.4
-
-387
-398
-400
-412
-
-4.2
-4.3
-4.3
-4.4
-
-304
-306
-317
-318
-
-3.3
-3.3
-3.4
-3.4
-
-230
-231
-233
-243
-
-2.5
-2.5
-2.5
-2.6
-
-508
-511
-523
-536
-
-5.4
-5.4
-5.5
-5.6
-
-414
-426
-428
-440
-
-4.4
-4.5
-4.5
-4.6
-
-329
-331
-342
-344
-
-3.5
-3.5
-3.6
-3.6
-
-245
-255
-257
-268
-
-2.6
-2.7
-2.7
-2.8
-
-539
-541
-554
-557
-
-5.6
-5.6
-5.7
-5.7
-
-442
-454
-457
-469
-
-4.6
-4.7
-4.7
-4.8
-
-356
-357
-369
-371
-
-3.7
-3.7
-3.8
-3.8
-
-269
-280
-282
-293
-
-2.8
-2.9
-2.9
-3.0
-
-569
-572
-585
-588
-
-5.8
-5.8
-5.9
-5.9
-
-471
-483
-486
-498
-
-4.8
-4.9
-4.9
-5.0
-
-383
-385
-397
-399
-
-3.9
-3.9
-4.0
-4.0
-
-294
-306
-307
-319
-
-3.0
-3.1
-3.1
-3.2
-
-73
-
-HY
-BruttoMonatseinkommen
-(Bar- und Naturallohn einschliesslich
-sämtliche Zulagen wie Kinderzulagen
-und Nebenleistungen)
-
-HALBFAMILIEN
-Alleinerziehende
-1 Kind
-
-2 Kinder
-
-H1Y
-
-H2Y
-
-CHF
-
-74
-
-%
-
-CHF
-
-%
-
-10001 – 10500
-10501 – 11000
-11001 – 11500
-11501 – 12000
-
-9.2
-9.8
-10.4
-10.9
-
-7.8
-8.3
-8.9
-9.5
-
-12001 – 12500
-12501 – 13000
-13001 – 13500
-13501 – 14000
-
-11.5
-12.0
-12.4
-12.9
-
-10.0
-10.6
-11.1
-11.6
-
-14001 – 14500
-14501 – 15000
-15001 – 15500
-15501 – 16000
-
-13.4
-13.9
-14.4
-14.9
-
-12.1
-12.5
-13.0
-13.5
-
-16001 – 16500
-16501 – 17000
-17001 – 17500
-17501 – 18000
-
-15.4
-15.9
-16.3
-16.7
-
-14.0
-14.5
-15.0
-15.5
-
-18001 – 18500
-18501 – 19000
-19001 – 19500
-19501 – 20000
-
-17.1
-17.5
-17.9
-18.2
-
-15.9
-16.3
-16.7
-17.1
-
-20001 – 20500
-20501 – 21000
-21001 – 21500
-21501 – 22000
-
-18.6
-18.9
-19.2
-19.5
-
-17.5
-17.8
-18.1
-18.5
-
-22001 – 22500
-22501 – 23000
-23001 – 23500
-23501 – 24000
-
-19.8
-20.1
-20.3
-20.6
-
-18.8
-19.1
-19.3
-19.6
-
-Ausgabe 2014
-Der Tarif H gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt
-lebende und verwitwete steuerpflichtige Personen, die mit Kindern
-im gleichen Haushalt zusammen leben (Alleinerziehende).
-3 Kinder
-
-4 Kinder
-
-5 Kinder
-
-6 Kinder
-
-H3Y
-
-H4Y
-
-H5Y
-
-H6Y
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-6.3
-6.9
-7.5
-8.1
-
-5.2
-5.7
-6.2
-6.8
-
-4.3
-4.8
-5.2
-5.7
-
-3.4
-3.9
-4.4
-4.8
-
-8.7
-9.2
-9.7
-10.3
-
-7.3
-7.9
-8.5
-9.0
-
-6.1
-6.6
-7.2
-7.8
-
-5.3
-5.7
-6.1
-6.6
-
-10.8
-11.2
-11.7
-12.2
-
-9.5
-10.0
-10.5
-11.0
-
-8.3
-8.8
-9.3
-9.8
-
-7.1
-7.6
-8.2
-8.7
-
-12.7
-13.2
-13.7
-14.2
-
-11.5
-11.9
-12.4
-13.0
-
-10.3
-10.7
-11.2
-11.7
-
-9.1
-9.6
-10.1
-10.6
-
-14.7
-15.1
-15.5
-15.9
-
-13.5
-13.9
-14.4
-14.8
-
-12.2
-12.7
-13.2
-13.7
-
-11.0
-11.5
-12.1
-12.5
-
-16.3
-16.7
-17.1
-17.4
-
-15.2
-15.6
-16.0
-16.4
-
-14.1
-14.5
-14.9
-15.3
-
-13.0
-13.4
-13.8
-14.3
-
-17.7
-18.1
-18.4
-18.7
-
-16.7
-17.0
-17.4
-17.7
-
-15.7
-16.0
-16.4
-16.7
-
-14.6
-15.0
-15.4
-15.7
-
-75
-
-HY
-BruttoMonatseinkommen
-
-HALBFAMILIEN
-Alleinerziehende
-
-(Bar- und Naturallohn einschliesslich
-sämtliche Zulagen wie Kinderzulagen
-und Nebenleistungen)
-
-1 Kind
-
-2 Kinder
-
-H1Y
-
-H2Y
-
-CHF
-
-%
-
-%
-
-24001 – 24500
-24501 – 25000
-25001 – 25500
-25501 – 26000
-
-20.8
-21.1
-21.3
-21.5
-
-19.9
-20.1
-20.4
-20.6
-
-26001 – 26500
-26501 – 27000
-27001 – 27500
-27501 – 28000
-
-21.7
-21.9
-22.1
-22.3
-
-20.8
-21.0
-21.2
-21.4
-
-28001 – 28500
-28501 – 29000
-29001 – 29500
-29501 – 30000
-
-22.4
-22.6
-22.8
-23.0
-
-21.6
-21.8
-22.0
-22.2
-
-D
-
-10 %
-
-L – P 4.5 %
-
-76
-
-CHF
-
-Ausgabe 2014
-Der Tarif H gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt
-lebende und verwitwete steuerpflichtige Personen, die mit Kindern
-im gleichen Haushalt zusammen leben (Alleinerziehende).
-3 Kinder
-
-4 Kinder
-
-5 Kinder
-
-6 Kinder
-
-H3Y
-
-H4Y
-
-H5Y
-
-H6Y
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-18.9
-19.2
-19.5
-19.7
-
-18.0
-18.3
-18.5
-18.8
-
-17.0
-17.3
-17.6
-17.9
-
-16.1
-16.4
-16.7
-17.0
-
-19.9
-20.2
-20.4
-20.6
-
-19.1
-19.3
-19.5
-19.8
-
-18.2
-18.4
-18.7
-18.9
-
-17.3
-17.6
-17.9
-18.1
-
-20.8
-21.0
-21.2
-21.4
-
-20.0
-20.2
-20.4
-20.6
-
-19.2
-19.4
-19.6
-19.8
-
-18.4
-18.6
-18.8
-19.1
-
-Nebenerwerb
-Echte Grenzgänger aus Deutschland
-
-77
-
-TARIFEINSTUFUNGEN
-
-78
-
-Tarif A
-
-Der Tarif A gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt lebende und verwitwete Personen, die nicht mit Kindern im gleichen Haushalt leben. Die Tarife A1 bis A6 dürfen nur nach vorheriger
-Rücksprache und Abklärung mit dem Kantonalen Steueramt, Sektion
-Quellensteuer, angewandt werden.
-
-Tarif B
-
-Der Tarif B gilt für Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe leben und bei denen sich die Erwerbstätigkeit auf einen
-Ehegatten beschränkt. Der Tarif B gilt auch für gleichgeschlechtliche
-eingetragene Partnerschaften, bei denen sich die Erwerbstätigkeit auf
-einen Partner beschränkt.
-
-Tarif C
-
-Der Tarif C gilt für Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe leben und bei denen beide Ehegatten erwerbstätig sind
-(sogenannte Doppelverdiener). Der Tarif C gilt auch für gleichgeschlechtliche eingetragene Partnerschaften, sofern beide Partner erwerbstätig sind. Ab 1.1.2014 ist der Tarif C auch anzuwenden wenn
-der eine Ehegatte oder der eine eingetragene Partner eine Erwerbstätigkeit im Ausland ausübt.
-
-Tarif H
-
-Der Tarif H gilt für ledige, geschiedene, gerichtlich oder tatsächlich
-getrennt lebende und verwitwete Personen, die mit Kindern im gleichen Haushalt zusammen leben und deren Unterhalt zur Hauptsache
-bestreiten (Alleinerziehende).
-
-Tarif D
-
-Der Tarif D (Pauschalsatz von 10%) ist anzuwenden auf dem Nebenerwerbseinkommen einer Person, sofern diese eine Haupterwerbstätigkeit ausübt. Als Haupterwerb gilt das höchste Erwerbseinkommen.
-Alle anderen Tätigkeiten stellen in der Folge Nebenerwerbstätigkeiten
-dar und sind somit mit dem Tarif D zu besteuern.
-
-Tarife L-P
-
-Die Tarife L-P gelten für echte Grenzgängerinnen und Grenzgänger
-aus Deutschland. Gemäss Bestimmungen des Doppelbesteuerungsabkommens CH-BRD sind echte Grenzgängerinnen und Grenzgänger
-Personen, die grundsätzlich jeden Tag an ihren deutschen Wohnsitz
-zurückkehren. Der Steuerabzug beträgt bei allen Tarifen L-P pauschal
-immer 4,5% des Bruttolohnes. Zwecks statistischer Erhebungen sind
-die Tarife wie folgt anzuwenden:
-Tarif L gilt für Grenzgängerinnen und Grenzgänger, welche die Voraussetzungen gemäss Tarif A erfüllen.
-Tarif M gilt für Grenzgängerinnen und Grenzgänger, welche die Voraussetzungen gemäss Tarif B erfüllen.
-Tarif N gilt für Grenzgängerinnen und Grenzgänger, welche die Voraussetzungen gemäss Tarif C erfüllen.
-Tarif O gilt für Grenzgängerinnen und Grenzgänger, welche die Voraussetzungen gemäss Tarif D erfüllen.
-Tarif P gilt für Grenzgängerinnen und Grenzgänger, welche die Voraussetzungen gemäss Tarif H erfüllen.
-
-79
-
-Herausgeber
-DEPARTEMENT
-FINANZEN UND RESSOURCEN
-Kantonales Steueramt
-Sektion Quellensteuer
-Tellistrasse 67
-5001 Aarau
-quellensteuer@ag.ch
-www.ag.ch/steuern
-
-Quellensteuer
-2014
-Monatstarif ohne Kirchensteuer (N)
-
-Anhang 2 zur Verordnung über die
-Quellensteuer vom 22. November 2000
-Gültig ab 1. Januar 2014
-
-2
-
-INHALTSVERZEICHNIS
-Seite
-Erläuterungen
-
-4–5
-
-Tarif für Alleinstehende AN
-
-6 – 23
-
-Tarif für Verheiratete (Alleinverdiener) BN
-
-24 – 41
-
-Tarif für Verheiratete (Doppelverdiener) CN
-
-42 – 59
-
-Tarif für Halbfamilien (Alleinerziehende) HN
-
-60 – 77
-
-Tarif für Nebenerwerb D
-
-76 – 77
-
-Tarif für Grenzgänger Deutschland L – P
-
-76 – 77
-
-Tarifeinstufungen
-
-78 – 79
-
-In diesen Tarifen sind folgende Steuern enthalten:
-Kantons- und Gemeindesteuern
-Direkte Bundessteuer
-Feuerwehrsteuer
-
-3
-
-ERLÄUTERUNGEN
-1.
-
-Berechnungsbeispiele
-Gratifikationen, 13. Monatslohn, Treueprämien, Nachzahlungen von Teuerungszulagen, Provisionen und ähnliche Leistungen
-Massgebend für die Besteuerung der Einmalzahlungen ist der im Tarif abgelesene Betrag bzw. Steuersatz, der sich aus der Summe von Monatslohn
-und Einmalzahlung ergibt. Der so ermittelte Steuersatz ist auf die effektive
-Gesamtauszahlung in der entsprechenden Zahltagsperiode anzuwenden.
-
-BEISPIEL:
-
-Lediger (Tarif A0N)
-Monatslohn
-Gratifikation
-
-CHF 6125.–
-CHF 3000.–
-
-Gesamtzahlung
-
-CHF 9125.–
-
-Für den Quellensteuerabzug ist der im Schnittpunkt der Einkommensstufe
-CHF 9101.– bis 9150.– und der Kolonne Alleinstehende (A0N) aufgeführte
-Steuersatz von 13,2 % anzuwenden. Die Steuer beträgt CHF 1204.50.
-Teilsteuer-Berechnung (angebrochene Zahltagsperiode)
-Bei Ein- und Austritten während der Zahltagsperiode ist eine Teilsteuer-­
-Berechnung vorzunehmen. Mit Hilfe des Prozentsatzes im Tarif lässt sich die
-Teilsteuer genau ermitteln.
-BEISPIEL:
-
-Verheirateter (Ehefrau nicht erwerbstätig)
-2 Kinder (Tarif B2N)
-Monatslohn
-Teileinkommen in 10 Tagen
 
 CHF 6000.–
 CHF 2000.–
@@ -17885,67 +18081,11 @@ ein Steuersatz von 2,2 %. Auf das Teileinkommen von CHF 2000.– ergibt sich
 eine Steuer von CHF 44.–.
 2.
 
-4
-
-Kinderabzug
-Der Kinderabzug kann gewährt werden für Kinder, die unter elterlicher Sorge
-stehen (minderjährige Kinder) sowie für volljährige Kinder, die in Ausbildung
-stehen und die steuerpflichtige Person zur Hauptsache für deren Unterhalt
-aufkommt.
-
-3.
-
-Beginn Steuerpflicht
-Die Steuerpflicht für quellensteuerpflichtige Personen (auch minderjährige
-Kinder) beginnt in demjenigen Monat, in welchem Einkünfte erstmals von einer Leistungsschuldnerin oder einem Leistungsschuldner ausgerichtet werden.
-
-4.
-
-Bewertung der Naturalleistungen
-Es sind grundsätzlich die jeweiligen Ansätze der Eidgenössischen Alters- und
-Hinterlassenenversicherung massgebend. Sie betragen gegenwärtig:
-Volle freie Station
-im Tag
-im Monat
-im Jahr
-
-CHF
-CHF
-CHF
-
-33.00
-990.00
-11880.00
-
-Falls nicht die volle freie Station gewährt wird, gelten folgende Ansätze:
 für Morgenessen
 für Mittagessen
 für Nachtessen
 für Unterkunft
 
-CHF
-CHF
-CHF
-CHF
-
-3.50
-10.00
-8.00
-11.50
-
-5.
-
-Nebenerwerb (Tarif D)
-Der Tarif D (Pauschalsatz von 10 %) ist anzuwenden auf dem Nebenerwerbseinkommen einer quellensteuerpflichtigen Person, sofern diese eine Haupterwerbstätigkeit ausübt. Als Haupterwerb gilt das höchste Erwerbseinkommen. Alle anderen Tätigkeiten stellen in der Folge Nebenerwerbstätigkeiten
-dar und sind somit mit dem Tarif D zu besteuern.
-
-6.
-
-Besteuerung von echten Grenzgängern aus Deutschland
-(Tarif L, M, N, O, P)
-Auf den an echte Grenzgänger aus Deutschland bezahlten Bruttolöhnen
-(ohne Spesenanteile) ist eine Quellensteuer zum Einheitssatz von 4,5 % in
-Abzug zu bringen. Echte Grenzgänger sind Personen, die grundsätzlich jeden Tag an ihren deutschen Wohnsitz zurückkehren können.
 Die echte Grenzgängereigenschaft geht verloren, wenn pro Jahr mehr als
 60 beruflich bedingte Nichtrückkehrtage vorliegen. In diesen Fällen erfolgt
 die Besteuerung nach den ordentlichen Quellensteuertarifen (siehe spezielles
@@ -17953,7 +18093,7 @@ Merkblatt für Grenzgänger aus Deutschland).
 
 5
 
-AN
+AY
 ALLEINSTEHENDE
 
 BruttoMonatseinkommen
@@ -17963,17 +18103,64 @@ und Nebenleistungen)
 
 Ledige, Getrennte,
 Geschiedene, Verwitwete
+
+Der Tarif A gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt lebende
+und verwitwete steuerpflichtige Personen, die nicht mit Kindern im gleichen Haushalt
+zusammen leben. Anwendung Tarife A1–A6 siehe Tarifeinstufungen Seite 78.
+
 0 Kinder
 
 1 Kind
 
-A0N
+2 Kinder
 
-A1N
+3 Kinder
+
+4 Kinder
+
+5 Kinder
+
+6 Kinder
+
+A0Y
+
+A1Y
+
+A2Y
+
+A3Y
+
+A4Y
+
+A5Y
+
+A6Y
 
 CHF
 
 6
+
+Ausgabe 2015
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
 
 %
 
@@ -17983,6 +18170,31 @@ CHF
 251 – 300
 301 – 350
 351 – 400
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
 
 2
 2
@@ -18009,10 +18221,60 @@ CHF
 2
 2
 
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
 601 – 650
 651 – 700
 701 – 750
 751 – 800
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
 
 2
 2
@@ -18039,10 +18301,60 @@ CHF
 2
 2
 
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
 1001 – 1050
 1051 – 1100
 1101 – 1150
 1151 – 1200
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
 
 2
 2
@@ -18069,204 +18381,35 @@ CHF
 2
 2
 
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
 1401 – 1450
 1451 – 1500
 1501 – 1550
 1551 – 1600
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-%
-
-Ausgabe 2014
-Der Tarif A gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt
-lebende und verwitwete steuerpflichtige Personen, die nicht mit Kindern
-im gleichen Haushalt zusammen leben.
-2 Kinder
-
-3 Kinder
-
-4 Kinder
-
-5 Kinder
-
-6 Kinder
-
-A2N
-
-A3N
-
-A4N
-
-A5N
-
-A6N
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
 
 2
 2
@@ -18307,7 +18450,7 @@ CHF
 
 7
 
-AN
+AY
 ALLEINSTEHENDE
 
 BruttoMonatseinkommen
@@ -18317,28 +18460,98 @@ und Nebenleistungen)
 
 Ledige, Getrennte,
 Geschiedene, Verwitwete
+
+Der Tarif A gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt lebende
+und verwitwete steuerpflichtige Personen, die nicht mit Kindern im gleichen Haushalt
+zusammen leben. Anwendung Tarife A1–A6 siehe Tarifeinstufungen Seite 78.
+
 0 Kinder
 
 1 Kind
 
-A0N
+2 Kinder
 
-A1N
+3 Kinder
+
+4 Kinder
+
+5 Kinder
+
+6 Kinder
+
+A0Y
+
+A1Y
+
+A2Y
+
+A3Y
+
+A4Y
+
+A5Y
+
+A6Y
 
 CHF
 
 8
 
+Ausgabe 2015
+
 %
 
 CHF
 
 %
 
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
 1601 – 1650
 1651 – 1700
 1701 – 1750
 1751 – 1800
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
 
 2
 2
@@ -18358,10 +18571,35 @@ CHF
 2
 2
 9
-9
+11
 
 0.5
-0.5
+0.6
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
 
 2
 2
@@ -18373,15 +18611,40 @@ CHF
 2101 – 2150
 2151 – 2200
 
-12
 14
 14
 17
+17
 
-0.6
 0.7
 0.7
 0.8
+0.8
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
 
 2
 2
@@ -18394,14 +18657,39 @@ CHF
 2351 – 2400
 
 20
-20
+22
 23
-26
+28
 
 0.9
-0.9
 1.0
-1.1
+1.0
+1.2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
 
 2
 2
@@ -18413,15 +18701,40 @@ CHF
 2501 – 2550
 2551 – 2600
 
-29
-59
-63
-66
+31
+64
+68
+72
 
-1.2
-2.4
-2.5
+1.3
 2.6
+2.7
+2.8
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
 
 2
 2
@@ -18433,241 +18746,72 @@ CHF
 2701 – 2750
 2751 – 2800
 
-70
-74
-79
-83
+76
+80
+84
+88
 
-2.7
-2.8
 2.9
 3.0
+3.1
+3.2
 
 2
-8
-10
+2
+2
 11
 
-0.3
 0.4
-0.4
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
 
 2801 – 2850
 2851 – 2900
 2901 – 2950
 2951 – 3000
 
-87
-92
-96
-101
+93
+97
+105
+107
 
-3.1
-3.2
 3.3
 3.4
+3.6
+3.6
 
+11
 14
 14
 17
-17
 
+0.4
 0.5
 0.5
 0.6
-0.6
-
-Ausgabe 2014
-Der Tarif A gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt
-lebende und verwitwete steuerpflichtige Personen, die nicht mit Kindern
-im gleichen Haushalt zusammen leben.
-2 Kinder
-
-3 Kinder
-
-4 Kinder
-
-5 Kinder
-
-6 Kinder
-
-A2N
-
-A3N
-
-A4N
-
-A5N
-
-A6N
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
 
 2
 2
@@ -18698,7 +18842,7 @@ CHF
 
 9
 
-AN
+AY
 ALLEINSTEHENDE
 
 BruttoMonatseinkommen
@@ -18708,15 +18852,62 @@ und Nebenleistungen)
 
 10
 
+Ausgabe 2015
+
 Ledige, Getrennte,
 Geschiedene, Verwitwete
+
+Der Tarif A gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt lebende
+und verwitwete steuerpflichtige Personen, die nicht mit Kindern im gleichen Haushalt
+zusammen leben. Anwendung Tarife A1–A6 siehe Tarifeinstufungen Seite 78.
+
 0 Kinder
 
 1 Kind
 
-A0N
+2 Kinder
 
-A1N
+3 Kinder
+
+4 Kinder
+
+5 Kinder
+
+6 Kinder
+
+A0Y
+
+A1Y
+
+A2Y
+
+A3Y
+
+A4Y
+
+A5Y
+
+A6Y
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
 
 CHF
 
@@ -18731,539 +18922,495 @@ CHF
 3101 – 3150
 3151 – 3200
 
-114
-116
-125
-127
+124
+129
+134
+136
 
-3.8
-3.8
-4.0
-4.0
+4.1
+4.2
+4.3
+4.3
 
+18
 21
-24
-28
+25
 28
 
+0.6
 0.7
 0.8
 0.9
-0.9
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
 
 3201 – 3250
 3251 – 3300
 3301 – 3350
 3351 – 3400
 
-135
-137
-142
-148
+145
+150
+156
+162
 
-4.2
-4.2
-4.3
-4.4
+4.5
+4.6
+4.7
+4.8
 
-61
-62
+29
+32
 66
 70
 
-1.9
-1.9
+0.9
+1.0
 2.0
 2.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
 
 3401 – 3450
 3451 – 3500
 3501 – 3550
 3551 – 3600
 
-154
-159
-165
-182
+167
+170
+179
+196
 
-4.5
-4.6
-4.7
+4.9
+4.9
 5.1
+5.5
 
 75
-76
-84
+79
+81
 85
 
 2.2
-2.2
+2.3
+2.3
 2.4
-2.4
+
+3
+3
+3
+10
+
+0.1
+0.1
+0.1
+0.3
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
 
 3601 – 3650
 3651 – 3700
 3701 – 3750
 3751 – 3800
 
-188
-194
-201
 203
+205
+212
+218
 
-5.2
-5.3
-5.4
-5.4
+5.6
+5.6
+5.7
+5.8
 
 90
 95
 100
-113
+105
 
 2.5
 2.6
 2.7
-3.0
+2.8
+
+10
+11
+14
+15
+
+0.3
+0.3
+0.4
+0.4
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
 
 3801 – 3850
 3851 – 3900
 3901 – 3950
 3951 – 4000
 
-210
-217
-223
-230
+225
+228
+239
+242
 
-5.5
-5.6
-5.7
-5.8
+5.9
+5.9
+6.1
+6.1
 
-118
+110
 124
 129
-131
+135
 
-3.1
+2.9
 3.2
 3.3
-3.3
+3.4
+
+19
+23
+23
+27
+
+0.5
+0.6
+0.6
+0.7
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
 
 4001 – 4050
 4051 – 4100
 4101 – 4150
 4151 – 4200
 
-237
-240
-259
-267
+249
+256
+276
+283
 
-5.9
-5.9
+6.2
 6.3
-6.4
+6.7
+6.8
 
-136
-142
-148
-154
+140
+146
+152
+158
 
-3.4
 3.5
 3.6
 3.7
+3.8
+
+28
+32
+66
+66
+
+0.7
+0.8
+1.6
+1.6
+
+4
+4
+4
+4
+
+0.1
+0.1
+0.1
+0.1
+
+4
+4
+4
+4
+
+0.1
+0.1
+0.1
+0.1
+
+4
+4
+4
+4
+
+0.1
+0.1
+0.1
+0.1
+
+4
+4
+4
+4
+
+0.1
+0.1
+0.1
+0.1
 
 4201 – 4250
 4251 – 4300
 4301 – 4350
 4351 – 4400
 
-270
-277
-285
-288
+291
+294
+302
+310
+
+6.9
+6.9
+7.0
+7.1
+
+164
+166
+173
+179
+
+3.9
+3.9
+4.0
+4.1
+
+71
+76
+82
+83
 
-6.4
-6.5
-6.6
-6.6
-
-160
-162
-181
-188
-
-3.8
-3.8
-4.2
-4.3
-
-Ausgabe 2014
-Der Tarif A gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt
-lebende und verwitwete steuerpflichtige Personen, die nicht mit Kindern
-im gleichen Haushalt zusammen leben.
-2 Kinder
-
-3 Kinder
-
-4 Kinder
-
-5 Kinder
-
-6 Kinder
-
-A2N
-
-A3N
-
-A4N
-
-A5N
-
-A6N
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-10
-10
-10
-14
-
-0.3
-0.3
-0.3
-0.4
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-14
-18
-18
-18
-
-0.4
-0.5
-0.5
-0.5
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-22
-27
-31
-59
-
-0.6
-0.7
-0.8
-1.5
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-64
-65
-70
-75
-
-1.6
-1.6
 1.7
 1.8
-
-4
-4
-4
-8
-
-0.1
-0.1
-0.1
-0.2
-
-4
-4
-4
-4
-
-0.1
-0.1
-0.1
-0.1
-
-4
-4
-4
-4
-
-0.1
-0.1
-0.1
-0.1
-
-4
-4
-4
-4
-
-0.1
-0.1
-0.1
-0.1
-
-80
-81
-86
-91
-
 1.9
 1.9
-2.0
-2.1
 
-8
-12
-12
-13
+4
+4
+4
+4
 
-0.2
-0.3
-0.3
-0.3
+0.1
+0.1
+0.1
+0.1
 
 4
 4
@@ -19297,7 +19444,7 @@ CHF
 
 11
 
-AN
+AY
 ALLEINSTEHENDE
 
 BruttoMonatseinkommen
@@ -19307,15 +19454,62 @@ und Nebenleistungen)
 
 12
 
+Ausgabe 2015
+
 Ledige, Getrennte,
 Geschiedene, Verwitwete
+
+Der Tarif A gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt lebende
+und verwitwete steuerpflichtige Personen, die nicht mit Kindern im gleichen Haushalt
+zusammen leben. Anwendung Tarife A1–A6 siehe Tarifeinstufungen Seite 78.
+
 0 Kinder
 
 1 Kind
 
-A0N
+2 Kinder
 
-A1N
+3 Kinder
+
+4 Kinder
+
+5 Kinder
+
+6 Kinder
+
+A0Y
+
+A1Y
+
+A2Y
+
+A3Y
+
+A4Y
+
+A5Y
+
+A6Y
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
 
 CHF
 
@@ -19330,284 +19524,190 @@ CHF
 4501 – 4550
 4551 – 4600
 
-296
-304
-312
-315
+318
+322
+330
+333
 
-6.7
-6.8
-6.9
-6.9
+7.2
+7.2
+7.3
+7.3
 
-194
-196
-203
-210
+199
+201
+208
+215
 
-4.4
-4.4
+4.5
 4.5
 4.6
+4.7
+
+88
+93
+99
+105
+
+2.0
+2.1
+2.2
+2.3
+
+8
+13
+13
+18
+
+0.2
+0.3
+0.3
+0.4
+
+4
+4
+4
+4
+
+0.1
+0.1
+0.1
+0.1
+
+4
+4
+4
+4
+
+0.1
+0.1
+0.1
+0.1
+
+4
+4
+4
+4
+
+0.1
+0.1
+0.1
+0.1
 
 4601 – 4650
 4651 – 4700
 4701 – 4750
 4751 – 4800
 
-323
-331
-335
-343
+342
+350
+359
+367
 
-7.0
-7.1
-7.1
-7.2
+7.4
+7.5
+7.6
+7.7
 
-217
-224
-226
-233
+222
+229
+231
+238
 
-4.7
-4.8
 4.8
 4.9
+4.9
+5.0
+
+106
+112
+127
+133
+
+2.3
+2.4
+2.7
+2.8
+
+18
+23
+23
+23
+
+0.4
+0.5
+0.5
+0.5
+
+4
+4
+4
+4
+
+0.1
+0.1
+0.1
+0.1
+
+4
+4
+4
+4
+
+0.1
+0.1
+0.1
+0.1
+
+4
+4
+4
+4
+
+0.1
+0.1
+0.1
+0.1
 
 4801 – 4850
 4851 – 4900
 4901 – 4950
 4951 – 5000
 
-352
-360
-369
-378
+376
+385
+389
+398
 
-7.3
-7.4
-7.5
-7.6
-
-241
-248
-265
-273
-
-5.0
-5.1
-5.4
-5.5
-
-5001 – 5050
-5051 – 5100
-5101 – 5150
-5151 – 5200
-
-381
-390
-399
-408
-
-7.6
-7.7
 7.8
 7.9
-
-276
-284
-287
-294
-
-5.5
-5.6
-5.6
-5.7
-
-5201 – 5250
-5251 – 5300
-5301 – 5350
-5351 – 5400
-
-412
-422
-426
-435
-
 7.9
 8.0
-8.0
-8.1
 
-303
-311
-314
-322
+246
+253
+261
+278
 
-5.8
-5.9
-5.9
-6.0
+5.1
+5.2
+5.3
+5.6
 
-5401 – 5450
-5451 – 5500
-5501 – 5550
-5551 – 5600
+135
+141
+147
+154
 
-444
-454
-464
-468
-
-8.2
-8.3
-8.4
-8.4
-
-330
-339
-348
-356
-
-6.1
-6.2
-6.3
-6.4
-
-5601 – 5650
-5651 – 5700
-5701 – 5750
-5751 – 5800
-
-478
-488
-498
-508
-
-8.5
-8.6
-8.7
-8.8
-
-365
-374
-383
-386
-
-6.5
-6.6
-6.7
-6.7
-
-Ausgabe 2014
-Der Tarif A gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt
-lebende und verwitwete steuerpflichtige Personen, die nicht mit Kindern
-im gleichen Haushalt zusammen leben.
-2 Kinder
-
-3 Kinder
-
-4 Kinder
-
-5 Kinder
-
-6 Kinder
-
-A2N
-
-A3N
-
-A4N
-
-A5N
-
-A6N
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-97
-98
-113
-118
-
-2.2
-2.2
-2.5
-2.6
-
-17
-17
-22
-22
-
-0.4
-0.4
-0.5
-0.5
-
-4
-4
-4
-4
-
-0.1
-0.1
-0.1
-0.1
-
-4
-4
-4
-4
-
-0.1
-0.1
-0.1
-0.1
-
-4
-4
-4
-4
-
-0.1
-0.1
-0.1
-0.1
-
-120
-126
-132
-138
-
-2.6
-2.7
 2.8
 2.9
+3.0
+3.1
 
-27
 28
-33
-62
+29
+34
+64
 
 0.6
 0.6
@@ -19644,25 +19744,4248 @@ CHF
 0.1
 0.1
 
-144
-146
-152
-159
+5001 – 5050
+5051 – 5100
+5101 – 5150
+5151 – 5200
 
+407
+416
+425
+434
+
+8.1
+8.2
+8.3
+8.4
+
+286
+294
+297
+305
+
+5.7
+5.8
+5.8
+5.9
+
+160
+167
+169
+175
+
+3.2
+3.3
+3.3
+3.4
+
+70
+76
+76
+82
+
+1.4
+1.5
+1.5
+1.6
+
+5
+5
+5
+5
+
+0.1
+0.1
+0.1
+0.1
+
+5
+5
+5
+5
+
+0.1
+0.1
+0.1
+0.1
+
+5
+5
+5
+5
+
+0.1
+0.1
+0.1
+0.1
+
+5201 – 5250
+5251 – 5300
+5301 – 5350
+5351 – 5400
+
+438
+448
+457
+467
+
+8.4
+8.5
+8.6
+8.7
+
+313
+321
+324
+333
+
+6.0
+6.1
+6.1
+6.2
+
+182
+200
+207
+209
+
+3.5
+3.8
+3.9
+3.9
+
+88
+89
+95
+102
+
+1.7
+1.7
+1.8
+1.9
+
+5
+10
+15
+16
+
+0.1
+0.2
+0.3
+0.3
+
+5
+5
+5
+5
+
+0.1
+0.1
+0.1
+0.1
+
+5
+5
+5
+5
+
+0.1
+0.1
+0.1
+0.1
+
+5401 – 5450
+5451 – 5500
+5501 – 5550
+5551 – 5600
+
+471
+481
+491
+501
+
+8.7
+8.8
+8.9
+9.0
+
+341
+350
+359
+367
+
+6.3
+6.4
+6.5
+6.6
+
+217
+224
+232
+239
+
+4.0
+4.1
+4.2
+4.3
+
+103
+109
+127
+133
+
+1.9
+2.0
+2.3
+2.4
+
+16
+21
+22
+27
+
+0.3
+0.4
+0.4
+0.5
+
+5
+5
+5
+5
+
+0.1
+0.1
+0.1
+0.1
+
+5
+5
+5
+5
+
+0.1
+0.1
+0.1
+0.1
+
+5601 – 5650
+5651 – 5700
+5701 – 5750
+5751 – 5800
+
+511
+522
+532
+537
+
+9.1
+9.2
+9.3
+9.3
+
+376
+385
+395
+404
+
+6.7
+6.8
+6.9
+7.0
+
+247
+255
+263
+282
+
+4.4
+4.5
+4.6
+4.9
+
+135
+141
+148
+155
+
+2.4
+2.5
+2.6
+2.7
+
+28
+34
+34
+69
+
+0.5
+0.6
+0.6
+1.2
+
+5
+5
+5
+5
+
+0.1
+0.1
+0.1
+0.1
+
+5
+5
+5
+5
+
+0.1
+0.1
+0.1
+0.1
+
+13
+
+AY
+ALLEINSTEHENDE
+
+BruttoMonatseinkommen
+(Bar- und Naturallohn einschliesslich
+sämtliche Zulagen wie Kinderzulagen
+und Nebenleistungen)
+
+14
+
+Ausgabe 2015
+
+Ledige, Getrennte,
+Geschiedene, Verwitwete
+
+Der Tarif A gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt lebende
+und verwitwete steuerpflichtige Personen, die nicht mit Kindern im gleichen Haushalt
+zusammen leben. Anwendung Tarife A1–A6 siehe Tarifeinstufungen Seite 78.
+
+0 Kinder
+
+1 Kind
+
+2 Kinder
+
+3 Kinder
+
+4 Kinder
+
+5 Kinder
+
+6 Kinder
+
+A0Y
+
+A1Y
+
+A2Y
+
+A3Y
+
+A4Y
+
+A5Y
+
+A6Y
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+5801 – 5850
+5851 – 5900
+5901 – 5950
+5951 – 6000
+
+547
+558
+568
+579
+
+9.4
+9.5
+9.6
+9.7
+
+413
+423
+432
+442
+
+7.1
+7.2
+7.3
+7.4
+
+291
+299
+308
+310
+
+5.0
+5.1
+5.2
+5.2
+
+163
+170
+177
+185
+
+2.8
+2.9
 3.0
+3.1
+
+75
+76
+82
+89
+
+1.3
+1.3
+1.4
+1.5
+
+5
+5
+5
+5
+
+0.1
+0.1
+0.1
+0.1
+
+5
+5
+5
+5
+
+0.1
+0.1
+0.1
+0.1
+
+6001 – 6050
+6051 – 6100
+6101 – 6150
+6151 – 6200
+
+590
+595
+606
+617
+
+9.8
+9.8
+9.9
+10.0
+
+451
+461
+471
+475
+
+7.5
+7.6
+7.7
+7.7
+
+319
+328
+336
+345
+
+5.3
+5.4
+5.5
+5.6
+
+198
+206
+214
+222
+
+3.3
+3.4
+3.5
+3.6
+
+90
+97
+104
+111
+
+1.5
+1.6
+1.7
+1.8
+
+12
+18
+18
+18
+
+0.2
+0.3
+0.3
+0.3
+
+6
+6
+6
+6
+
+0.1
+0.1
+0.1
+0.1
+
+6201 – 6250
+6251 – 6300
+6301 – 6350
+6351 – 6400
+
+628
+640
+645
+656
+
+10.1
+10.2
+10.2
+10.3
+
+485
+495
+506
+516
+
+7.8
+7.9
+8.0
+8.1
+
+354
+363
+373
+382
+
+5.7
+5.8
+5.9
+6.0
+
+230
+232
+240
+248
+
+3.7
+3.7
+3.8
+3.9
+
+112
+131
+132
+140
+
+1.8
+2.1
+2.1
+2.2
+
+24
+25
+25
+31
+
+0.4
+0.4
+0.4
+0.5
+
+6
+6
+6
+6
+
+0.1
+0.1
+0.1
+0.1
+
+6401 – 6450
+6451 – 6500
+6501 – 6550
+6551 – 6600
+
+668
+679
+685
+696
+
+10.4
+10.5
+10.5
+10.6
+
+526
+537
+548
+558
+
+8.2
+8.3
+8.4
+8.5
+
+391
+401
+411
+420
+
+6.1
+6.2
+6.3
+6.4
+
+257
+278
+287
+295
+
+4.0
+4.3
+4.4
+4.5
+
+147
+155
+163
+170
+
+2.3
+2.4
+2.5
+2.6
+
+32
+64
+71
+78
+
+0.5
+1.0
+1.1
+1.2
+
+6
+6
+6
+6
+
+0.1
+0.1
+0.1
+0.1
+
+6601 – 6650
+6651 – 6700
+6701 – 6750
+6751 – 6800
+
+708
+720
+726
+738
+
+10.7
+10.8
+10.8
+10.9
+
+563
+574
+585
+596
+
+8.5
+8.6
+8.7
+8.8
+
+430
+440
+443
+453
+
+6.5
+6.6
+6.6
+6.7
+
+304
+307
+316
+325
+
+4.6
+4.6
+4.7
+4.8
+
+172
+180
+201
+203
+
+2.6
+2.7
+3.0
+3.0
+
+79
+86
+87
+94
+
+1.2
+1.3
+1.3
+1.4
+
+6
+6
+13
+13
+
+0.1
+0.1
+0.2
+0.2
+
+6801 – 6850
+6851 – 6900
+6901 – 6950
+6951 – 7000
+
+750
+763
+768
+781
+
+11.0
+11.1
+11.1
+11.2
+
+607
+611
+623
+634
+
+8.9
+8.9
+9.0
+9.1
+
+464
+474
+484
+495
+
+6.8
+6.9
+7.0
+7.1
+
+334
+343
+353
+355
+
+4.9
+5.0
+5.1
+5.1
+
+211
+220
+221
+230
+
+3.1
+3.2
+3.2
+3.3
+
+102
+110
+110
+125
+
+1.5
+1.6
+1.6
+1.8
+
+20
+20
+20
+20
+
+0.3
+0.3
+0.3
+0.3
+
+7001 – 7050
+7051 – 7100
+7101 – 7150
+7151 – 7200
+
+793
+799
+812
+825
+
+11.3
+11.3
+11.4
+11.5
+
+646
+657
+662
+674
+
+9.2
+9.3
+9.3
+9.4
+
+505
+516
+520
+530
+
+7.2
+7.3
+7.3
+7.4
+
+372
+382
+384
+394
+
+5.3
+5.4
+5.4
+5.5
+
+238
+247
+256
+265
+
+3.4
+3.5
+3.6
+3.7
+
+133
+141
+142
+150
+
+1.9
+2.0
+2.0
+2.1
+
+28
+28
+35
+35
+
+0.4
+0.4
+0.5
+0.5
+
+15
+
+AY
+ALLEINSTEHENDE
+
+BruttoMonatseinkommen
+(Bar- und Naturallohn einschliesslich
+sämtliche Zulagen wie Kinderzulagen
+und Nebenleistungen)
+
+16
+
+Ausgabe 2015
+
+Ledige, Getrennte,
+Geschiedene, Verwitwete
+
+Der Tarif A gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt lebende
+und verwitwete steuerpflichtige Personen, die nicht mit Kindern im gleichen Haushalt
+zusammen leben. Anwendung Tarife A1–A6 siehe Tarifeinstufungen Seite 78.
+
+0 Kinder
+
+1 Kind
+
+2 Kinder
+
+3 Kinder
+
+4 Kinder
+
+5 Kinder
+
+6 Kinder
+
+A0Y
+
+A1Y
+
+A2Y
+
+A3Y
+
+A4Y
+
+A5Y
+
+A6Y
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+7201 – 7250
+7251 – 7300
+7301 – 7350
+7351 – 7400
+
+830
+843
+857
+862
+
+11.5
+11.6
+11.7
+11.7
+
+686
+691
+703
+715
+
+9.5
+9.5
+9.6
+9.7
+
+541
+552
+564
+567
+
+7.5
+7.6
+7.7
+7.7
+
+404
+414
+424
+435
+
+5.6
+5.7
+5.8
+5.9
+
+281
+291
+300
+309
+
+3.9
+4.0
+4.1
+4.2
+
+158
+167
+168
+177
+
+2.2
+2.3
+2.3
+2.4
+
+72
+72
+80
+81
+
+1.0
+1.0
+1.1
+1.1
+
+7401 – 7450
+7451 – 7500
+7501 – 7550
+7551 – 7600
+
+876
+882
+895
+909
+
+11.8
+11.8
+11.9
+12.0
+
+727
+732
+744
+757
+
+9.8
+9.8
+9.9
+10.0
+
+579
+590
+602
+613
+
+7.8
+7.9
+8.0
+8.1
+
+445
+448
+459
+469
+
+6.0
+6.0
+6.1
+6.2
+
+311
+321
+331
+340
+
+4.2
+4.3
+4.4
+4.5
+
+185
+201
+210
+219
+
+2.5
+2.7
+2.8
+2.9
+
+89
+89
+97
+106
+
+1.2
+1.2
+1.3
+1.4
+
+7601 – 7650
+7651 – 7700
+7701 – 7750
+7751 – 7800
+
+915
+928
+942
+948
+
+12.0
+12.1
+12.2
+12.2
+
+770
+775
+787
+800
+
+10.1
+10.1
+10.2
+10.3
+
+617
+629
+641
+653
+
+8.1
+8.2
+8.3
+8.4
+
+480
+491
+502
+513
+
+6.3
+6.4
+6.5
+6.6
+
+343
+353
+363
+373
+
+4.5
+4.6
+4.7
+4.8
+
+221
+230
+239
+248
+
+2.9
 3.0
 3.1
 3.2
 
+106
+122
+131
+139
+
+1.4
+1.6
+1.7
+1.8
+
+7801 – 7850
+7851 – 7900
+7901 – 7950
+7951 – 8000
+
+962
+976
+982
+996
+
+12.3
+12.4
+12.4
+12.5
+
+805
+819
+832
+837
+
+10.3
+10.4
+10.5
+10.5
+
+657
+669
+681
+693
+
+8.4
+8.5
+8.6
+8.7
+
+516
+527
+538
+550
+
+6.6
+6.7
+6.8
+6.9
+
+383
+393
+404
+414
+
+4.9
+5.0
+5.1
+5.2
+
+250
+259
+277
+287
+
+3.2
+3.3
+3.5
+3.6
+
+140
+149
+158
+159
+
+1.8
+1.9
+2.0
+2.0
+
+8001 – 8050
+8051 – 8100
+8101 – 8150
+8151 – 8200
+
+1011
+1025
+1031
+1046
+
+12.6
+12.7
+12.7
+12.8
+
+850
+864
+869
+882
+
+10.6
+10.7
+10.7
+10.8
+
+698
+710
+723
+727
+
+8.7
+8.8
+8.9
+8.9
+
+561
+565
+576
+588
+
+7.0
+7.0
+7.1
+7.2
+
+425
+427
+438
+449
+
+5.3
+5.3
+5.4
+5.5
+
+296
+306
+308
+318
+
+3.7
+3.8
+3.8
+3.9
+
+168
+177
+178
+196
+
+2.1
+2.2
+2.2
+2.4
+
+8201 – 8250
+8251 – 8300
+8301 – 8350
+8351 – 8400
+
+1061
+1075
+1082
+1097
+
+12.9
+13.0
+13.0
+13.1
+
+896
+901
+915
+921
+
+10.9
+10.9
+11.0
+11.0
+
+740
+753
+765
+770
+
+9.0
+9.1
+9.2
+9.2
+
+600
+604
+616
+628
+
+7.3
+7.3
+7.4
+7.5
+
+460
+471
+474
+485
+
+5.6
+5.7
+5.7
+5.8
+
+329
+331
+341
+351
+
+4.0
+4.0
+4.1
+4.2
+
+205
+215
+216
+226
+
+2.5
+2.6
+2.6
+2.7
+
+8401 – 8450
+8451 – 8500
+8501 – 8550
+8551 – 8600
+
+1112
+1118
+1133
+1149
+
+13.2
+13.2
+13.3
+13.4
+
+935
+949
+954
+968
+
+11.1
+11.2
+11.2
+11.3
+
+783
+796
+801
+814
+
+9.3
+9.4
+9.4
+9.5
+
+640
+644
+656
+668
+
+7.6
+7.6
+7.7
+7.8
+
+497
+508
+511
+523
+
+5.9
+6.0
+6.0
+6.1
+
+362
+372
+383
+385
+
+4.3
+4.4
+4.5
+4.5
+
+235
+245
+247
+257
+
+2.8
+2.9
+2.9
+3.0
+
+17
+
+AY
+ALLEINSTEHENDE
+
+BruttoMonatseinkommen
+(Bar- und Naturallohn einschliesslich
+sämtliche Zulagen wie Kinderzulagen
+und Nebenleistungen)
+
+18
+
+Ausgabe 2015
+
+Ledige, Getrennte,
+Geschiedene, Verwitwete
+
+Der Tarif A gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt lebende
+und verwitwete steuerpflichtige Personen, die nicht mit Kindern im gleichen Haushalt
+zusammen leben. Anwendung Tarife A1–A6 siehe Tarifeinstufungen Seite 78.
+
+0 Kinder
+
+1 Kind
+
+2 Kinder
+
+3 Kinder
+
+4 Kinder
+
+5 Kinder
+
+6 Kinder
+
+A0Y
+
+A1Y
+
+A2Y
+
+A3Y
+
+A4Y
+
+A5Y
+
+A6Y
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+8601 – 8650
+8651 – 8700
+8701 – 8750
+8751 – 8800
+
+1155
+1171
+1186
+1193
+
+13.4
+13.5
+13.6
+13.6
+
+983
+997
+1003
+1017
+
+11.4
+11.5
+11.5
+11.6
+
+828
+832
+846
+859
+
+9.6
+9.6
+9.7
+9.8
+
+672
+685
+698
+710
+
+7.8
+7.9
+8.0
+8.1
+
+534
+546
+558
+561
+
+6.2
+6.3
+6.4
+6.4
+
+396
+407
+418
+429
+
+4.6
+4.7
+4.8
+4.9
+
+267
+286
+296
+298
+
+3.1
+3.3
+3.4
+3.4
+
+8801 – 8850
+8851 – 8900
+8901 – 8950
+8951 – 9000
+
+1209
+1224
+1231
+1247
+
+13.7
+13.8
+13.8
+13.9
+
+1032
+1047
+1053
+1068
+
+11.7
+11.8
+11.8
+11.9
+
+864
+878
+892
+897
+
+9.8
+9.9
+10.0
+10.0
+
+714
+727
+740
+744
+
+8.1
+8.2
+8.3
+8.3
+
+573
+585
+597
+601
+
+6.5
+6.6
+6.7
+6.7
+
+432
+443
+455
+466
+
+4.9
+5.0
+5.1
+5.2
+
+308
+319
+321
+332
+
+3.5
+3.6
+3.6
+3.7
+
+9001 – 9050
+9051 – 9100
+9101 – 9150
+9151 – 9200
+
+1254
+1270
+1286
+1293
+
+13.9
+14.0
+14.1
+14.1
+
+1083
+1089
+1104
+1119
+
+12.0
+12.0
+12.1
+12.2
+
+911
+916
+930
+945
+
+10.1
+10.1
+10.2
+10.3
+
+758
+771
+784
+789
+
+8.4
+8.5
+8.6
+8.6
+
+613
+626
+638
+642
+
+6.8
+6.9
+7.0
+7.0
+
+469
+480
+492
+504
+
+5.2
+5.3
+5.4
+5.5
+
+342
+344
+355
+367
+
+3.8
+3.8
+3.9
+4.0
+
+9201 – 9250
+9251 – 9300
+9301 – 9350
+9351 – 9400
+
+1309
+1317
+1333
+1350
+
+14.2
+14.2
+14.3
+14.4
+
+1125
+1140
+1156
+1171
+
+12.2
+12.3
+12.4
+12.5
+
+950
+964
+979
+993
+
+10.3
+10.4
+10.5
+10.6
+
+802
+806
+820
+834
+
+8.7
+8.7
+8.8
+8.9
+
+654
+658
+671
+684
+
+7.1
+7.1
+7.2
+7.3
+
+507
+519
+531
+543
+
+5.5
+5.6
+5.7
+5.8
+
+378
+389
+400
+403
+
+4.1
+4.2
+4.3
+4.3
+
+9401 – 9450
+9451 – 9500
+9501 – 9550
+9551 – 9600
+
+1357
+1373
+1381
+1397
+
+14.4
+14.5
+14.5
+14.6
+
+1178
+1193
+1200
+1216
+
+12.5
+12.6
+12.6
+12.7
+
+999
+1013
+1028
+1043
+
+10.6
+10.7
+10.8
+10.9
+
+838
+852
+866
+871
+
+8.9
+9.0
+9.1
+9.1
+
+697
+701
+714
+727
+
+7.4
+7.4
+7.5
+7.6
+
+546
+559
+571
+584
+
+5.8
+5.9
+6.0
+6.1
+
+414
+426
+428
+440
+
+4.4
+4.5
+4.5
+4.6
+
+9601 – 9650
+9651 – 9700
+9701 – 9750
+9751 – 9800
+
+1405
+1422
+1429
+1446
+
+14.6
+14.7
+14.7
+14.8
+
+1232
+1238
+1254
+1260
+
+12.8
+12.8
+12.9
+12.9
+
+1049
+1064
+1079
+1085
+
+10.9
+11.0
+11.1
+11.1
+
+885
+890
+904
+918
+
+9.2
+9.2
+9.3
+9.4
+
+731
+744
+758
+762
+
+7.6
+7.7
+7.8
+7.8
+
+587
+599
+612
+615
+
+6.1
+6.2
+6.3
+6.3
+
+452
+464
+466
+478
+
+4.7
+4.8
+4.8
+4.9
+
+9801 – 9850
+9851 – 9900
+9901 – 9950
+9951 – 10000
+
+1454
+1471
+1478
+1496
+
+14.8
+14.9
+14.9
+15.0
+
+1277
+1293
+1300
+1316
+
+13.0
+13.1
+13.1
+13.2
+
+1100
+1115
+1121
+1137
+
+11.2
+11.3
+11.3
+11.4
+
+923
+938
+952
+957
+
+9.4
+9.5
+9.6
+9.6
+
+776
+790
+794
+807
+
+7.9
+8.0
+8.0
+8.1
+
+628
+641
+645
+658
+
+6.4
+6.5
+6.5
+6.6
+
+491
+493
+506
+518
+
+5.0
+5.0
+5.1
+5.2
+
+19
+
+AY
+ALLEINSTEHENDE
+
+BruttoMonatseinkommen
+(Bar- und Naturallohn einschliesslich
+sämtliche Zulagen wie Kinderzulagen
+und Nebenleistungen)
+
+Ledige, Getrennte,
+Geschiedene, Verwitwete
+
+Der Tarif A gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt lebende
+und verwitwete steuerpflichtige Personen, die nicht mit Kindern im gleichen Haushalt
+zusammen leben. Anwendung Tarife A1–A6 siehe Tarifeinstufungen Seite 78.
+
+0 Kinder
+
+1 Kind
+
+2 Kinder
+
+3 Kinder
+
+4 Kinder
+
+5 Kinder
+
+6 Kinder
+
+A0Y
+
+A1Y
+
+A2Y
+
+A3Y
+
+A4Y
+
+A5Y
+
+A6Y
+
+CHF
+
+20
+
+Ausgabe 2015
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+10001 – 10500
+10501 – 11000
+11001 – 11500
+11501 – 12000
+
+15.3
+15.7
+16.3
+16.8
+
+13.5
+14.1
+14.6
+15.1
+
+11.8
+12.4
+13.0
+13.5
+
+10.0
+10.7
+11.4
+12.0
+
+8.4
+9.1
+9.8
+10.5
+
+7.0
+7.6
+8.2
+8.9
+
+5.6
+6.3
+6.9
+7.5
+
+12001 – 12500
+12501 – 13000
+13001 – 13500
+13501 – 14000
+
+17.3
+17.7
+18.1
+18.5
+
+15.7
+16.2
+16.6
+17.1
+
+14.0
+14.6
+15.1
+15.6
+
+12.6
+13.1
+13.6
+14.2
+
+11.1
+11.7
+12.2
+12.7
+
+9.6
+10.3
+10.8
+11.4
+
+8.2
+8.9
+9.5
+10.1
+
+14001 – 14500
+14501 – 15000
+15001 – 15500
+15501 – 16000
+
+19.0
+19.3
+19.7
+20.1
+
+17.5
+17.9
+18.3
+18.7
+
+16.1
+16.5
+16.9
+17.4
+
+14.7
+15.2
+15.6
+16.0
+
+13.3
+13.8
+14.3
+14.8
+
+11.9
+12.4
+13.0
+13.5
+
+10.6
+11.1
+11.7
+12.2
+
+16001 – 16500
+16501 – 17000
+17001 – 17500
+17501 – 18000
+
+20.4
+20.7
+21.0
+21.3
+
+19.1
+19.4
+19.7
+20.1
+
+17.8
+18.2
+18.5
+18.9
+
+16.5
+16.9
+17.3
+17.7
+
+15.2
+15.6
+16.1
+16.5
+
+13.9
+14.4
+14.8
+15.3
+
+12.7
+13.2
+13.7
+14.1
+
+18001 – 18500
+18501 – 19000
+19001 – 19500
+19501 – 20000
+
+21.6
+22.0
+22.3
+22.5
+
+20.4
+20.7
+21.1
+21.4
+
+19.2
+19.5
+19.9
+20.2
+
+18.0
+18.3
+18.7
+19.0
+
+16.8
+17.2
+17.6
+17.9
+
+15.7
+16.1
+16.5
+16.8
+
+14.5
+15.0
+15.4
+15.7
+
+20001 – 20500
+20501 – 21000
+21001 – 21500
+21501 – 22000
+
+22.8
+23.1
+23.3
+23.6
+
+21.7
+22.0
+22.2
+22.5
+
+20.5
+20.8
+21.1
+21.4
+
+19.4
+19.7
+20.0
+20.4
+
+18.2
+18.6
+18.9
+19.3
+
+17.2
+17.5
+17.9
+18.2
+
+16.1
+16.5
+16.8
+17.2
+
+22001 – 22500
+22501 – 23000
+23001 – 23500
+23501 – 24000
+
+23.8
+24.0
+24.2
+24.4
+
+22.7
+23.0
+23.2
+23.4
+
+21.7
+21.9
+22.2
+22.4
+
+20.6
+20.9
+21.2
+21.5
+
+19.6
+19.9
+20.2
+20.5
+
+18.6
+18.9
+19.2
+19.5
+
+17.5
+17.9
+18.2
+18.5
+
+21
+
+AY
+ALLEINSTEHENDE
+
+BruttoMonatseinkommen
+(Bar- und Naturallohn einschliesslich
+sämtliche Zulagen wie Kinderzulagen
+und Nebenleistungen)
+
+Ledige, Getrennte,
+Geschiedene, Verwitwete
+
+Der Tarif A gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt lebende
+und verwitwete steuerpflichtige Personen, die nicht mit Kindern im gleichen Haushalt
+zusammen leben. Anwendung Tarife A1–A6 siehe Tarifeinstufungen Seite 78.
+
+0 Kinder
+
+1 Kind
+
+2 Kinder
+
+3 Kinder
+
+4 Kinder
+
+5 Kinder
+
+6 Kinder
+
+A0Y
+
+A1Y
+
+A2Y
+
+A3Y
+
+A4Y
+
+A5Y
+
+A6Y
+
+CHF
+
+22
+
+Ausgabe 2015
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+24001 – 24500
+24501 – 25000
+25001 – 25500
+25501 – 26000
+
+24.6
+24.7
+24.9
+25.1
+
+23.6
+23.8
+24.0
+24.2
+
+22.7
+22.9
+23.1
+23.3
+
+21.7
+21.9
+22.2
+22.4
+
+20.7
+21.0
+21.3
+21.5
+
+19.8
+20.1
+20.3
+20.6
+
+18.8
+19.1
+19.4
+19.7
+
+26001 – 26500
+26501 – 27000
+27001 – 27500
+27501 – 28000
+
+25.2
+25.4
+25.6
+25.7
+
+24.4
+24.5
+24.7
+24.9
+
+23.5
+23.7
+23.8
+24.0
+
+22.6
+22.8
+23.0
+23.2
+
+21.7
+21.9
+22.1
+22.3
+
+20.8
+21.1
+21.3
+21.5
+
+19.9
+20.2
+20.4
+20.7
+
+28001 – 28500
+28501 – 29000
+29001 – 29500
+29501 – 30000
+
+25.8
+26.0
+26.1
+26.2
+
+25.0
+25.2
+25.3
+25.4
+
+24.2
+24.4
+24.5
+24.7
+
+23.4
+23.5
+23.7
+23.9
+
+22.5
+22.7
+22.9
+23.1
+
+21.7
+21.9
+22.1
+22.3
+
+20.9
+21.1
+21.3
+21.5
+
+23
+
+BY
+BruttoMonatseinkommen
+(Bar- und Naturallohn einschliesslich
+sämtliche Zulagen wie Kinderzulagen
+und Nebenleistungen)
+
+Der Tarif B gilt für Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe
+leben und bei denen sich die Erwerbstätigkeit auf einen Ehegatten beschränkt.
+Gilt auch für eingetragene Partnerschaften.
+
+VERHEIRATETE
+Alleinverdiener
+0 Kinder
+
+1 Kind
+
+2 Kinder
+
+3 Kinder
+
+4 Kinder
+
+5 Kinder
+
+6 Kinder
+
+B0Y
+
+B1Y
+
+B2Y
+
+B3Y
+
+B4Y
+
+B5Y
+
+B6Y
+
+CHF
+
+24
+
+Ausgabe 2015
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+0 – 250
+251 – 300
+301 – 350
+351 – 400
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+401 – 450
+451 – 500
+501 – 550
+551 – 600
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+601 – 650
+651 – 700
+701 – 750
+751 – 800
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+801 – 850
+851 – 900
+901 – 950
+951 – 1000
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+1001 – 1050
+1051 – 1100
+1101 – 1150
+1151 – 1200
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+1201 – 1250
+1251 – 1300
+1301 – 1350
+1351 – 1400
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+1401 – 1450
+1451 – 1500
+1501 – 1550
+1551 – 1600
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+%
+
+25
+
+BY
+BruttoMonatseinkommen
+(Bar- und Naturallohn einschliesslich
+sämtliche Zulagen wie Kinderzulagen
+und Nebenleistungen)
+
+Der Tarif B gilt für Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe
+leben und bei denen sich die Erwerbstätigkeit auf einen Ehegatten beschränkt.
+Gilt auch für eingetragene Partnerschaften.
+
+VERHEIRATETE
+Alleinverdiener
+0 Kinder
+
+1 Kind
+
+2 Kinder
+
+3 Kinder
+
+4 Kinder
+
+5 Kinder
+
+6 Kinder
+
+B0Y
+
+B1Y
+
+B2Y
+
+B3Y
+
+B4Y
+
+B5Y
+
+B6Y
+
+CHF
+
+26
+
+Ausgabe 2015
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+1601 – 1650
+1651 – 1700
+1701 – 1750
+1751 – 1800
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+1801 – 1850
+1851 – 1900
+1901 – 1950
+1951 – 2000
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2001 – 2050
+2051 – 2100
+2101 – 2150
+2151 – 2200
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2201 – 2250
+2251 – 2300
+2301 – 2350
+2351 – 2400
+
+2
+4
+4
+4
+
+0.2
+0.2
+0.2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2401 – 2450
+2451 – 2500
+2501 – 2550
+2551 – 2600
+
+7
+7
+7
+10
+
+0.3
+0.3
+0.3
+0.4
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2601 – 2650
+2651 – 2700
+2701 – 2750
+2751 – 2800
+
+10
+10
+24
+27
+
+0.4
+0.4
+0.9
+1.0
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2801 – 2850
+2851 – 2900
+2901 – 2950
+2951 – 3000
+
+28
+31
+32
+35
+
+1.0
+1.1
+1.1
+1.2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+%
+
+27
+
+BY
+BruttoMonatseinkommen
+(Bar- und Naturallohn einschliesslich
+sämtliche Zulagen wie Kinderzulagen
+und Nebenleistungen)
+
+28
+
+Ausgabe 2015
+Der Tarif B gilt für Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe
+leben und bei denen sich die Erwerbstätigkeit auf einen Ehegatten beschränkt.
+Gilt auch für eingetragene Partnerschaften.
+
+VERHEIRATETE
+Alleinverdiener
+0 Kinder
+
+1 Kind
+
+2 Kinder
+
+3 Kinder
+
+4 Kinder
+
+5 Kinder
+
+6 Kinder
+
+B0Y
+
+B1Y
+
+B2Y
+
+B3Y
+
+B4Y
+
+B5Y
+
+B6Y
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+3001 – 3050
+3051 – 3100
+3101 – 3150
+3151 – 3200
+
+36
+36
+40
+41
+
+1.2
+1.2
+1.3
+1.3
+
+3
+3
+3
+6
+
+0.1
+0.1
+0.1
+0.2
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3201 – 3250
+3251 – 3300
+3301 – 3350
+3351 – 3400
+
+45
+52
+53
+57
+
+1.4
+1.6
+1.6
+1.7
+
+6
+6
+6
+10
+
+0.2
+0.2
+0.2
+0.3
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3401 – 3450
+3451 – 3500
+3501 – 3550
+3551 – 3600
+
+58
+62
+63
 67
+
+1.7
+1.8
+1.8
+1.9
+
+10
+10
+24
+25
+
+0.3
+0.3
+0.7
+0.7
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3601 – 3650
+3651 – 3700
+3701 – 3750
+3751 – 3800
+
 68
 73
+74
 79
+
+1.9
+2.0
+2.0
+2.1
+
+29
+29
+29
+33
+
+0.8
+0.8
+0.8
+0.9
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3801 – 3850
+3851 – 3900
+3901 – 3950
+3951 – 4000
+
+87
+89
+94
+95
+
+2.3
+2.3
+2.4
+2.4
+
+34
+34
+39
+39
+
+0.9
+0.9
+1.0
+1.0
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+4001 – 4050
+4051 – 4100
+4101 – 4150
+4151 – 4200
+
+100
+105
+111
+112
+
+2.5
+2.6
+2.7
+2.7
+
+44
+48
+53
+54
+
+1.1
+1.2
+1.3
+1.3
+
+4
+8
+8
+8
+
+0.1
+0.2
+0.2
+0.2
+
+4
+4
+4
+4
+
+0.1
+0.1
+0.1
+0.1
+
+4
+4
+4
+4
+
+0.1
+0.1
+0.1
+0.1
+
+4
+4
+4
+4
+
+0.1
+0.1
+0.1
+0.1
+
+4
+4
+4
+4
+
+0.1
+0.1
+0.1
+0.1
+
+4201 – 4250
+4251 – 4300
+4301 – 4350
+4351 – 4400
+
+118
+119
+125
+135
+
+2.8
+2.8
+2.9
+3.1
+
+59
+59
+64
+65
 
 1.4
 1.4
 1.5
+1.5
+
+8
+8
+12
+26
+
+0.2
+0.2
+0.3
+0.6
+
+4
+4
+4
+4
+
+0.1
+0.1
+0.1
+0.1
+
+4
+4
+4
+4
+
+0.1
+0.1
+0.1
+0.1
+
+4
+4
+4
+4
+
+0.1
+0.1
+0.1
+0.1
+
+4
+4
+4
+4
+
+0.1
+0.1
+0.1
+0.1
+
+29
+
+BY
+BruttoMonatseinkommen
+(Bar- und Naturallohn einschliesslich
+sämtliche Zulagen wie Kinderzulagen
+und Nebenleistungen)
+
+30
+
+Ausgabe 2015
+Der Tarif B gilt für Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe
+leben und bei denen sich die Erwerbstätigkeit auf einen Ehegatten beschränkt.
+Gilt auch für eingetragene Partnerschaften.
+
+VERHEIRATETE
+Alleinverdiener
+0 Kinder
+
+1 Kind
+
+2 Kinder
+
+3 Kinder
+
+4 Kinder
+
+5 Kinder
+
+6 Kinder
+
+B0Y
+
+B1Y
+
+B2Y
+
+B3Y
+
+B4Y
+
+B5Y
+
+B6Y
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+4401 – 4450
+4451 – 4500
+4501 – 4550
+4551 – 4600
+
+141
+143
+149
+150
+
+3.2
+3.2
+3.3
+3.3
+
+66
+71
+72
+77
+
+1.5
 1.6
+1.6
+1.7
+
+26
+26
+31
+32
+
+0.6
+0.6
+0.7
+0.7
+
+4
+4
+4
+4
+
+0.1
+0.1
+0.1
+0.1
+
+4
+4
+4
+4
+
+0.1
+0.1
+0.1
+0.1
+
+4
+4
+4
+4
+
+0.1
+0.1
+0.1
+0.1
+
+4
+4
+4
+4
+
+0.1
+0.1
+0.1
+0.1
+
+4601 – 4650
+4651 – 4700
+4701 – 4750
+4751 – 4800
+
+157
+158
+165
+167
+
+3.4
+3.4
+3.5
+3.5
+
+78
+88
+89
+90
+
+1.7
+1.9
+1.9
+1.9
+
+32
+37
+37
+38
+
+0.7
+0.8
+0.8
+0.8
+
+4
+4
+4
+4
+
+0.1
+0.1
+0.1
+0.1
+
+4
+4
+4
+4
+
+0.1
+0.1
+0.1
+0.1
+
+4
+4
+4
+4
+
+0.1
+0.1
+0.1
+0.1
+
+4
+4
+4
+4
+
+0.1
+0.1
+0.1
+0.1
+
+4801 – 4850
+4851 – 4900
+4901 – 4950
+4951 – 5000
+
+173
+180
+182
+189
+
+3.6
+3.7
+3.7
+3.8
+
+96
+102
+103
+109
+
+2.0
+2.1
+2.1
+2.2
+
+38
+43
+49
+54
+
+0.8
+0.9
+1.0
+1.1
 
 4
 4
@@ -19694,135 +24017,60 @@ CHF
 0.1
 0.1
 
-160
-167
-184
-191
-
-3.2
-3.3
-3.6
-3.7
-
-80
-86
-92
-93
-
-1.6
-1.7
-1.8
-1.8
-
-10
-15
-15
-15
-
-0.2
-0.3
-0.3
-0.3
-
-5
-5
-5
-5
+4
+4
+4
+4
 
 0.1
 0.1
 0.1
 0.1
 
-5
-5
-5
-5
+5001 – 5050
+5051 – 5100
+5101 – 5150
+5151 – 5200
 
-0.1
-0.1
-0.1
-0.1
-
-198
+190
+197
 205
 207
-215
 
 3.8
 3.9
-3.9
+4.0
 4.0
 
-99
-105
+110
+111
 117
-123
+119
 
-1.9
-2.0
+2.2
 2.2
 2.3
-
-20
-21
-21
-26
-
-0.4
-0.4
-0.4
-0.5
-
-5
-5
-5
-5
-
-0.1
-0.1
-0.1
-0.1
-
-5
-5
-5
-5
-
-0.1
-0.1
-0.1
-0.1
-
-222
-229
-237
-239
-
-4.1
-4.2
-4.3
-4.3
-
-124
-131
-138
-144
-
 2.3
-2.4
-2.5
-2.6
 
-27
-32
-60
-66
+55
+55
+61
+62
 
-0.5
-0.6
+1.1
 1.1
 1.2
+1.2
+
+10
+10
+10
+10
+
+0.2
+0.2
+0.2
+0.2
 
 5
 5
@@ -19844,45 +24092,145 @@ CHF
 0.1
 0.1
 
-258
-266
-274
-282
+5
+5
+5
+5
 
-4.6
-4.7
-4.8
-4.9
+0.1
+0.1
+0.1
+0.1
 
-151
-158
-160
-167
+5201 – 5250
+5251 – 5300
+5301 – 5350
+5351 – 5400
+
+214
+216
+223
+225
+
+4.1
+4.1
+4.2
+4.2
+
+130
+137
+138
+145
+
+2.5
+2.6
+2.6
+2.7
+
+67
+68
+69
+75
+
+1.3
+1.3
+1.3
+1.4
+
+26
+26
+26
+32
+
+0.5
+0.5
+0.5
+0.6
+
+5
+5
+5
+5
+
+0.1
+0.1
+0.1
+0.1
+
+5
+5
+5
+5
+
+0.1
+0.1
+0.1
+0.1
+
+5
+5
+5
+5
+
+0.1
+0.1
+0.1
+0.1
+
+5401 – 5450
+5451 – 5500
+5501 – 5550
+5551 – 5600
+
+233
+235
+243
+250
+
+4.3
+4.3
+4.4
+4.5
+
+146
+153
+154
+161
 
 2.7
 2.8
 2.8
 2.9
 
-73
-73
-80
-86
+75
+87
+88
+89
 
-1.3
-1.3
 1.4
-1.5
+1.6
+1.6
+1.6
+
+32
+32
+38
+39
+
+0.6
+0.6
+0.7
+0.7
 
 5
-11
-11
-11
+5
+5
+5
 
 0.1
-0.2
-0.2
-0.2
+0.1
+0.1
+0.1
 
 5
 5
@@ -19894,27 +24242,155 @@ CHF
 0.1
 0.1
 
-13
+5
+5
+5
+5
 
-AN
-ALLEINSTEHENDE
+0.1
+0.1
+0.1
+0.1
 
+5601 – 5650
+5651 – 5700
+5701 – 5750
+5751 – 5800
+
+253
+261
+263
+271
+
+4.5
+4.6
+4.6
+4.7
+
+163
+170
+177
+179
+
+2.9
+3.0
+3.1
+3.1
+
+95
+102
+103
+109
+
+1.7
+1.8
+1.8
+1.9
+
+39
+45
+51
+51
+
+0.7
+0.8
+0.9
+0.9
+
+5
+5
+5
+5
+
+0.1
+0.1
+0.1
+0.1
+
+5
+5
+5
+5
+
+0.1
+0.1
+0.1
+0.1
+
+5
+5
+5
+5
+
+0.1
+0.1
+0.1
+0.1
+
+31
+
+BY
 BruttoMonatseinkommen
 (Bar- und Naturallohn einschliesslich
 sämtliche Zulagen wie Kinderzulagen
 und Nebenleistungen)
 
-14
+32
 
-Ledige, Getrennte,
-Geschiedene, Verwitwete
+Ausgabe 2015
+Der Tarif B gilt für Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe
+leben und bei denen sich die Erwerbstätigkeit auf einen Ehegatten beschränkt.
+Gilt auch für eingetragene Partnerschaften.
+
+VERHEIRATETE
+Alleinverdiener
 0 Kinder
 
 1 Kind
 
-A0N
+2 Kinder
 
-A1N
+3 Kinder
+
+4 Kinder
+
+5 Kinder
+
+6 Kinder
+
+B0Y
+
+B1Y
+
+B2Y
+
+B3Y
+
+B4Y
+
+B5Y
+
+B6Y
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
 
 CHF
 
@@ -19929,180 +24405,547 @@ CHF
 5901 – 5950
 5951 – 6000
 
-518
-528
-539
-543
+279
+282
+290
+298
 
-8.9
-9.0
-9.1
-9.1
+4.8
+4.8
+4.9
+5.0
 
-396
-405
-414
-424
+186
+188
+195
+203
 
-6.8
-6.9
-7.0
-7.1
+3.2
+3.2
+3.3
+3.4
+
+110
+117
+118
+131
+
+1.9
+2.0
+2.0
+2.2
+
+58
+58
+65
+65
+
+1.0
+1.0
+1.1
+1.1
+
+5
+11
+11
+23
+
+0.1
+0.2
+0.2
+0.4
+
+5
+5
+5
+5
+
+0.1
+0.1
+0.1
+0.1
+
+5
+5
+5
+5
+
+0.1
+0.1
+0.1
+0.1
 
 6001 – 6050
 6051 – 6100
 6101 – 6150
 6151 – 6200
 
-554
-564
-575
-580
+301
+309
+318
+327
 
-9.2
-9.3
-9.4
-9.4
+5.0
+5.1
+5.2
+5.3
 
-433
-443
-453
-463
+204
+212
+214
+222
 
-7.2
-7.3
-7.4
-7.5
+3.4
+3.5
+3.5
+3.6
+
+138
+139
+147
+148
+
+2.3
+2.3
+2.4
+2.4
+
+66
+72
+73
+80
+
+1.1
+1.2
+1.2
+1.3
+
+24
+30
+30
+30
+
+0.4
+0.5
+0.5
+0.5
+
+6
+6
+6
+6
+
+0.1
+0.1
+0.1
+0.1
+
+6
+6
+6
+6
+
+0.1
+0.1
+0.1
+0.1
 
 6201 – 6250
 6251 – 6300
 6301 – 6350
 6351 – 6400
 
-591
-602
-613
-624
+329
+338
+347
+350
 
-9.5
-9.6
-9.7
-9.8
+5.3
+5.4
+5.5
+5.5
 
-466
-476
-487
-497
+224
+232
+234
+242
 
-7.5
-7.6
-7.7
-7.8
+3.6
+3.7
+3.7
+3.8
+
+155
+156
+164
+165
+
+2.5
+2.5
+2.6
+2.6
+
+87
+87
+94
+95
+
+1.4
+1.4
+1.5
+1.5
+
+37
+37
+37
+44
+
+0.6
+0.6
+0.6
+0.7
+
+6
+6
+6
+6
+
+0.1
+0.1
+0.1
+0.1
+
+6
+6
+6
+6
+
+0.1
+0.1
+0.1
+0.1
 
 6401 – 6450
 6451 – 6500
 6501 – 6550
 6551 – 6600
 
-629
-641
-652
-657
+359
+369
+371
+381
 
-9.8
-9.9
-10.0
-10.0
+5.6
+5.7
+5.7
+5.8
 
-507
-518
-522
-532
+244
+252
+261
+263
 
-7.9
-8.0
-8.0
-8.1
+3.8
+3.9
+4.0
+4.0
+
+173
+174
+182
+190
+
+2.7
+2.7
+2.8
+2.9
+
+102
+103
+110
+111
+
+1.6
+1.6
+1.7
+1.7
+
+51
+51
+52
+59
+
+0.8
+0.8
+0.8
+0.9
+
+6
+6
+6
+6
+
+0.1
+0.1
+0.1
+0.1
+
+6
+6
+6
+6
+
+0.1
+0.1
+0.1
+0.1
 
 6601 – 6650
 6651 – 6700
 6701 – 6750
 6751 – 6800
 
-669
-680
-685
-697
+390
+393
+403
+406
 
-10.1
-10.2
-10.2
-10.3
+5.9
+5.9
+6.0
+6.0
 
-543
-554
-564
-569
+271
+273
+282
+291
 
-8.2
-8.3
-8.4
-8.4
+4.1
+4.1
+4.2
+4.3
+
+192
+200
+201
+210
+
+2.9
+3.0
+3.0
+3.1
+
+119
+133
+134
+135
+
+1.8
+2.0
+2.0
+2.0
+
+59
+66
+67
+67
+
+0.9
+1.0
+1.0
+1.0
+
+13
+26
+26
+27
+
+0.2
+0.4
+0.4
+0.4
+
+6
+6
+6
+6
+
+0.1
+0.1
+0.1
+0.1
 
 6801 – 6850
 6851 – 6900
 6901 – 6950
 6951 – 7000
 
-709
-715
-727
-739
+416
+426
+429
+439
 
-10.4
-10.4
-10.5
-10.6
+6.1
+6.2
+6.2
+6.3
 
-580
-591
-602
-606
+293
+302
+304
+313
 
-8.5
-8.6
-8.7
-8.7
+4.3
+4.4
+4.4
+4.5
+
+211
+220
+221
+230
+
+3.1
+3.2
+3.2
+3.3
+
+143
+144
+152
+153
+
+2.1
+2.1
+2.2
+2.2
+
+75
+75
+83
+90
+
+1.1
+1.1
+1.2
+1.3
+
+27
+34
+34
+34
+
+0.4
+0.5
+0.5
+0.5
+
+6
+6
+6
+6
+
+0.1
+0.1
+0.1
+0.1
 
 7001 – 7050
 7051 – 7100
 7101 – 7150
 7151 – 7200
 
-744
-757
-762
-774
+442
+452
+463
+466
 
-10.6
-10.7
-10.7
-10.8
+6.3
+6.4
+6.5
+6.5
 
-618
-629
-641
-645
+323
+332
+334
+344
 
-8.8
-8.9
-9.0
-9.0
+4.6
+4.7
+4.7
+4.8
 
-Ausgabe 2014
-Der Tarif A gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt
-lebende und verwitwete steuerpflichtige Personen, die nicht mit Kindern
-im gleichen Haushalt zusammen leben.
+231
+240
+242
+251
+
+3.3
+3.4
+3.4
+3.5
+
+161
+162
+171
+179
+
+2.3
+2.3
+2.4
+2.5
+
+91
+99
+99
+107
+
+1.3
+1.4
+1.4
+1.5
+
+42
+42
+42
+50
+
+0.6
+0.6
+0.6
+0.7
+
+7
+7
+7
+7
+
+0.1
+0.1
+0.1
+0.1
+
+33
+
+BY
+BruttoMonatseinkommen
+(Bar- und Naturallohn einschliesslich
+sämtliche Zulagen wie Kinderzulagen
+und Nebenleistungen)
+
+34
+
+Ausgabe 2015
+Der Tarif B gilt für Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe
+leben und bei denen sich die Erwerbstätigkeit auf einen Ehegatten beschränkt.
+Gilt auch für eingetragene Partnerschaften.
+
+VERHEIRATETE
+Alleinverdiener
+0 Kinder
+
+1 Kind
+
 2 Kinder
 
 3 Kinder
@@ -20113,15 +24956,31 @@ im gleichen Haushalt zusammen leben.
 
 6 Kinder
 
-A2N
+B0Y
 
-A3N
+B1Y
 
-A4N
+B2Y
 
-A5N
+B3Y
 
-A6N
+B4Y
+
+B5Y
+
+B6Y
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
 
 CHF
 
@@ -20139,381 +24998,4366 @@ CHF
 
 %
 
-CHF
+7201 – 7250
+7251 – 7300
+7301 – 7350
+7351 – 7400
 
-%
+476
+487
+498
+501
 
-291
-299
-308
-310
+6.6
+6.7
+6.8
+6.8
 
+346
+356
+366
+368
+
+4.8
+4.9
 5.0
-5.1
-5.2
-5.2
+5.0
 
-186
-193
-201
-209
-
-3.2
-3.3
-3.4
-3.5
-
-93
-94
-100
-113
-
-1.6
-1.6
-1.7
-1.9
-
-17
-17
-23
-23
-
-0.3
-0.3
-0.4
-0.4
-
-5
-5
-5
-5
-
-0.1
-0.1
-0.1
-0.1
-
-319
-328
-336
-345
-
-5.3
-5.4
-5.5
-5.6
-
-210
-218
-226
-234
+252
+261
+271
+272
 
 3.5
 3.6
 3.7
+3.7
+
+180
+189
+190
+199
+
+2.5
+2.6
+2.6
+2.7
+
+108
+116
+117
+118
+
+1.5
+1.6
+1.6
+1.6
+
+50
+58
+58
+66
+
+0.7
+0.8
+0.8
+0.9
+
+7
+7
+7
+7
+
+0.1
+0.1
+0.1
+0.1
+
+7401 – 7450
+7451 – 7500
+7501 – 7550
+7551 – 7600
+
+512
+515
+526
+537
+
+6.9
+6.9
+7.0
+7.1
+
+378
+381
+391
+401
+
+5.1
+5.1
+5.2
+5.3
+
+282
+284
+293
+295
+
 3.8
+3.8
+3.9
+3.9
 
-120
-127
+200
+209
+210
+219
+
+2.7
+2.8
+2.8
+2.9
+
+133
 134
-135
+142
+143
 
-2.0
-2.1
-2.2
-2.2
+1.8
+1.8
+1.9
+1.9
 
-24
-30
-30
-61
+66
+67
+75
+75
 
-0.4
-0.5
-0.5
+0.9
+0.9
+1.0
 1.0
 
-6
-6
-6
-6
+22
+29
+30
+30
 
-0.1
-0.1
-0.1
-0.1
+0.3
+0.4
+0.4
+0.4
 
-354
-363
-373
-382
+7601 – 7650
+7651 – 7700
+7701 – 7750
+7751 – 7800
 
-5.7
-5.8
-5.9
-6.0
+549
+552
+563
+567
 
-242
-263
-265
-274
+7.2
+7.2
+7.3
+7.3
 
-3.9
+404
+414
+424
+427
+
+5.3
+5.4
+5.5
+5.5
+
+305
+314
+316
+326
+
+4.0
+4.1
+4.1
 4.2
-4.2
-4.3
 
-143
-150
-158
-159
+221
+230
+231
+241
 
-2.3
-2.4
-2.5
-2.5
+2.9
+3.0
+3.0
+3.1
 
-68
-69
-75
-82
+152
+153
+162
+163
+
+2.0
+2.0
+2.1
+2.1
+
+83
+84
+92
+93
 
 1.1
 1.1
 1.2
+1.2
+
+30
+38
+38
+38
+
+0.4
+0.5
+0.5
+0.5
+
+7801 – 7850
+7851 – 7900
+7901 – 7950
+7951 – 8000
+
+579
+590
+594
+606
+
+7.4
+7.5
+7.5
+7.6
+
+438
+448
+451
+462
+
+5.6
+5.7
+5.7
+5.8
+
+328
+338
+340
+350
+
+4.2
+4.3
+4.3
+4.4
+
+242
+244
+253
+263
+
+3.1
+3.1
+3.2
+3.3
+
+172
+173
+182
+183
+
+2.2
+2.2
+2.3
+2.3
+
+101
+102
+110
+111
+
 1.3
+1.3
+1.4
+1.4
 
-6
-6
-6
-12
+39
+47
+55
+55
 
-0.1
-0.1
-0.1
-0.2
+0.5
+0.6
+0.7
+0.7
 
-385
-394
-404
-414
+8001 – 8050
+8051 – 8100
+8101 – 8150
+8151 – 8200
 
+609
+621
+625
+637
+
+7.6
+7.7
+7.7
+7.8
+
+473
+476
+487
+498
+
+5.9
+5.9
 6.0
 6.1
-6.2
-6.3
 
-282
-291
-293
-302
+353
+363
+365
+376
 
 4.4
 4.5
 4.5
 4.6
 
-167
-187
-189
-197
+264
+274
+276
+286
 
-2.6
-2.9
-2.9
-3.0
+3.3
+3.4
+3.4
+3.5
 
-83
-90
-97
-98
+192
+193
+203
+204
 
-1.3
+2.4
+2.4
+2.5
+2.5
+
+112
+121
+130
+138
+
 1.4
 1.5
-1.5
+1.6
+1.7
 
-12
-12
-19
-19
+56
+64
+65
+65
 
-0.2
-0.2
-0.3
-0.3
+0.7
+0.8
+0.8
+0.8
 
-424
-433
-437
-447
+8201 – 8250
+8251 – 8300
+8301 – 8350
+8351 – 8400
+
+649
+653
+666
+670
+
+7.9
+7.9
+8.0
+8.0
+
+501
+513
+524
+527
+
+6.1
+6.2
+6.3
+6.3
+
+378
+388
+391
+393
+
+4.6
+4.7
+4.7
+4.7
+
+287
+297
+299
+309
+
+3.5
+3.6
+3.6
+3.7
+
+213
+215
+216
+226
+
+2.6
+2.6
+2.6
+2.7
+
+139
+140
+149
+150
+
+1.7
+1.7
+1.8
+1.8
+
+74
+74
+74
+83
+
+0.9
+0.9
+0.9
+1.0
+
+8401 – 8450
+8451 – 8500
+8501 – 8550
+8551 – 8600
+
+682
+686
+699
+703
+
+8.1
+8.1
+8.2
+8.2
+
+539
+550
+554
+565
 
 6.4
 6.5
 6.5
 6.6
 
-311
-320
-329
-331
+404
+406
+417
+420
 
-4.7
+4.8
 4.8
 4.9
 4.9
 
-205
-213
-221
-223
+311
+322
+323
+334
 
-3.1
-3.2
-3.3
-3.3
+3.7
+3.8
+3.8
+3.9
 
-112
-120
-127
-128
+227
+237
+238
+248
 
-1.7
-1.8
+2.7
+2.8
+2.8
+2.9
+
+160
+161
+170
+171
+
 1.9
 1.9
+2.0
+2.0
 
-19
-26
-26
-33
+92
+93
+93
+102
 
-0.3
-0.4
-0.4
-0.5
+1.1
+1.1
+1.1
+1.2
 
-457
-467
-477
-488
+35
 
+BY
+BruttoMonatseinkommen
+(Bar- und Naturallohn einschliesslich
+sämtliche Zulagen wie Kinderzulagen
+und Nebenleistungen)
+
+36
+
+Ausgabe 2015
+Der Tarif B gilt für Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe
+leben und bei denen sich die Erwerbstätigkeit auf einen Ehegatten beschränkt.
+Gilt auch für eingetragene Partnerschaften.
+
+VERHEIRATETE
+Alleinverdiener
+0 Kinder
+
+1 Kind
+
+2 Kinder
+
+3 Kinder
+
+4 Kinder
+
+5 Kinder
+
+6 Kinder
+
+B0Y
+
+B1Y
+
+B2Y
+
+B3Y
+
+B4Y
+
+B5Y
+
+B6Y
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+8601 – 8650
+8651 – 8700
+8701 – 8750
+8751 – 8800
+
+715
+728
+732
+745
+
+8.3
+8.4
+8.4
+8.5
+
+569
+581
+584
+596
+
+6.6
+6.7
 6.7
 6.8
-6.9
-7.0
 
-341
-350
-360
-369
+431
+433
+444
+456
 
+5.0
 5.0
 5.1
 5.2
-5.3
 
-232
-240
-263
-265
-
-3.4
-3.5
-3.8
-3.8
-
-136
-144
-152
-153
-
-2.0
-2.1
-2.2
-2.2
-
-61
-68
-69
-76
-
-0.9
-1.0
-1.0
-1.1
-
-498
-502
-513
-523
-
-7.1
-7.1
-7.2
-7.3
-
-379
-389
-391
-401
-
-5.4
-5.5
-5.5
-5.6
-
-273
-283
-285
-294
+336
+347
+349
+359
 
 3.9
 4.0
 4.0
 4.1
 
-161
-169
-185
+250
+260
+261
+272
+
+2.9
+3.0
+3.0
+3.1
+
+181
+182
+191
 193
 
-2.3
-2.4
-2.6
-2.7
+2.1
+2.1
+2.2
+2.2
 
-77
-84
-92
-93
+103
+112
+113
+114
 
-1.1
 1.2
 1.3
 1.3
+1.3
 
-15
+8801 – 8850
+8851 – 8900
+8901 – 8950
+8951 – 9000
 
-AN
-ALLEINSTEHENDE
+750
+763
+776
+780
 
+8.5
+8.6
+8.7
+8.7
+
+608
+612
+624
+628
+
+6.9
+6.9
+7.0
+7.0
+
+458
+470
+481
+484
+
+5.2
+5.3
+5.4
+5.4
+
+361
+372
+374
+385
+
+4.1
+4.2
+4.2
+4.3
+
+273
+284
+285
+296
+
+3.1
+3.2
+3.2
+3.3
+
+194
+204
+205
+215
+
+2.2
+2.3
+2.3
+2.4
+
+132
+133
+142
+143
+
+1.5
+1.5
+1.6
+1.6
+
+9001 – 9050
+9051 – 9100
+9101 – 9150
+9151 – 9200
+
+794
+807
+812
+825
+
+8.8
+8.9
+8.9
+9.0
+
+640
+644
+657
+660
+
+7.1
+7.1
+7.2
+7.2
+
+496
+508
+511
+522
+
+5.5
+5.6
+5.6
+5.7
+
+388
+399
+401
+403
+
+4.3
+4.4
+4.4
+4.4
+
+297
+308
+310
+321
+
+3.3
+3.4
+3.4
+3.5
+
+216
+226
+228
+238
+
+2.4
+2.5
+2.5
+2.6
+
+144
+154
+155
+155
+
+1.6
+1.7
+1.7
+1.7
+
+9201 – 9250
+9251 – 9300
+9301 – 9350
+9351 – 9400
+
+830
+844
+857
+862
+
+9.0
+9.1
+9.2
+9.2
+
+673
+686
+690
+703
+
+7.3
+7.4
+7.4
+7.5
+
+535
+537
+550
+553
+
+5.8
+5.8
+5.9
+5.9
+
+415
+417
+428
+431
+
+4.5
+4.5
+4.6
+4.6
+
+322
+333
+335
+346
+
+3.5
+3.6
+3.6
+3.7
+
+239
+241
+251
+253
+
+2.6
+2.6
+2.7
+2.7
+
+166
+166
+177
+178
+
+1.8
+1.8
+1.9
+1.9
+
+9401 – 9450
+9451 – 9500
+9501 – 9550
+9551 – 9600
+
+876
+881
+895
+900
+
+9.3
+9.3
+9.4
+9.4
+
+706
+720
+733
+737
+
+7.5
+7.6
+7.7
+7.7
+
+565
+568
+581
+593
+
+6.0
+6.0
+6.1
+6.2
+
+442
+445
+457
+459
+
+4.7
+4.7
+4.8
+4.8
+
+348
+360
+361
+373
+
+3.7
+3.8
+3.8
+3.9
+
+263
+265
+276
+277
+
+2.8
+2.8
+2.9
+2.9
+
+188
+189
+200
+201
+
+2.0
+2.0
+2.1
+2.1
+
+9601 – 9650
+9651 – 9700
+9701 – 9750
+9751 – 9800
+
+914
+919
+933
+938
+
+9.5
+9.5
+9.6
+9.6
+
+750
+764
+768
+782
+
+7.8
+7.9
+7.9
+8.0
+
+596
+609
+612
+625
+
+6.2
+6.3
+6.3
+6.4
+
+471
+474
+486
+488
+
+4.9
+4.9
+5.0
+5.0
+
+375
+377
+389
+391
+
+3.9
+3.9
+4.0
+4.0
+
+288
+290
+301
+303
+
+3.0
+3.0
+3.1
+3.1
+
+202
+212
+213
+224
+
+2.1
+2.2
+2.2
+2.3
+
+9801 – 9850
+9851 – 9900
+9901 – 9950
+9951 – 10000
+
+953
+957
+972
+977
+
+9.7
+9.7
+9.8
+9.8
+
+786
+799
+813
+817
+
+8.0
+8.1
+8.2
+8.2
+
+628
+641
+645
+658
+
+6.4
+6.5
+6.5
+6.6
+
+501
+503
+516
+518
+
+5.1
+5.1
+5.2
+5.2
+
+402
+404
+406
+418
+
+4.1
+4.1
+4.1
+4.2
+
+314
+316
+327
+329
+
+3.2
+3.2
+3.3
+3.3
+
+225
+237
+238
+239
+
+2.3
+2.4
+2.4
+2.4
+
+37
+
+BY
 BruttoMonatseinkommen
 (Bar- und Naturallohn einschliesslich
 sämtliche Zulagen wie Kinderzulagen
 und Nebenleistungen)
 
-16
+Der Tarif B gilt für Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe
+leben und bei denen sich die Erwerbstätigkeit auf einen Ehegatten beschränkt.
+Gilt auch für eingetragene Partnerschaften.
 
-Ledige, Getrennte,
-Geschiedene, Verwitwete
+VERHEIRATETE
+Alleinverdiener
 0 Kinder
 
 1 Kind
 
-A0N
+2 Kinder
 
-A1N
+3 Kinder
+
+4 Kinder
+
+5 Kinder
+
+6 Kinder
+
+B0Y
+
+B1Y
+
+B2Y
+
+B3Y
+
+B4Y
+
+B5Y
+
+B6Y
+
+CHF
+
+38
+
+Ausgabe 2015
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+10001 – 10500
+10501 – 11000
+11001 – 11500
+11501 – 12000
+
+10.1
+10.7
+11.2
+11.7
+
+8.5
+9.1
+9.6
+10.1
+
+6.9
+7.5
+8.1
+8.6
+
+5.5
+6.0
+6.7
+7.2
+
+4.5
+4.9
+5.4
+5.8
+
+3.5
+4.0
+4.4
+4.9
+
+2.7
+3.1
+3.6
+4.0
+
+12001 – 12500
+12501 – 13000
+13001 – 13500
+13501 – 14000
+
+12.2
+12.6
+13.1
+13.6
+
+10.7
+11.2
+11.6
+12.1
+
+9.2
+9.7
+10.2
+10.7
+
+7.8
+8.3
+8.9
+9.4
+
+6.4
+7.0
+7.5
+8.1
+
+5.3
+5.7
+6.3
+6.8
+
+4.4
+4.8
+5.3
+5.7
+
+14001 – 14500
+14501 – 15000
+15001 – 15500
+15501 – 16000
+
+14.0
+14.5
+15.0
+15.5
+
+12.6
+13.1
+13.5
+14.0
+
+11.2
+11.7
+12.2
+12.6
+
+9.9
+10.3
+10.8
+11.3
+
+8.6
+9.1
+9.6
+10.0
+
+7.3
+7.8
+8.3
+8.8
+
+6.1
+6.6
+7.2
+7.7
+
+16001 – 16500
+16501 – 17000
+17001 – 17500
+17501 – 18000
+
+16.0
+16.5
+16.9
+17.3
+
+14.6
+15.0
+15.5
+16.0
+
+13.1
+13.6
+14.1
+14.6
+
+11.8
+12.2
+12.8
+13.3
+
+10.5
+11.0
+11.5
+12.0
+
+9.3
+9.8
+10.2
+10.7
+
+8.1
+8.6
+9.1
+9.6
+
+18001 – 18500
+18501 – 19000
+19001 – 19500
+19501 – 20000
+
+17.7
+18.0
+18.4
+18.7
+
+16.4
+16.8
+17.2
+17.5
+
+15.1
+15.5
+15.9
+16.3
+
+13.8
+14.3
+14.7
+15.1
+
+12.5
+13.0
+13.5
+13.9
+
+11.2
+11.7
+12.2
+12.7
+
+10.0
+10.5
+11.0
+11.5
+
+20001 – 20500
+20501 – 21000
+21001 – 21500
+21501 – 22000
+
+19.0
+19.3
+19.6
+19.9
+
+17.9
+18.2
+18.5
+18.8
+
+16.7
+17.0
+17.4
+17.7
+
+15.5
+15.9
+16.2
+16.6
+
+14.3
+14.7
+15.1
+15.5
+
+13.2
+13.6
+14.0
+14.4
+
+12.0
+12.5
+12.9
+13.3
+
+22001 – 22500
+22501 – 23000
+23001 – 23500
+23501 – 24000
+
+20.2
+20.5
+20.7
+21.0
+
+19.1
+19.4
+19.6
+19.9
+
+18.0
+18.3
+18.6
+18.9
+
+16.9
+17.2
+17.5
+17.9
+
+15.9
+16.2
+16.5
+16.8
+
+14.8
+15.1
+15.5
+15.8
+
+13.7
+14.1
+14.5
+14.8
+
+39
+
+BY
+BruttoMonatseinkommen
+(Bar- und Naturallohn einschliesslich
+sämtliche Zulagen wie Kinderzulagen
+und Nebenleistungen)
+
+Der Tarif B gilt für Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe
+leben und bei denen sich die Erwerbstätigkeit auf einen Ehegatten beschränkt.
+Gilt auch für eingetragene Partnerschaften.
+
+VERHEIRATETE
+Alleinverdiener
+0 Kinder
+
+1 Kind
+
+2 Kinder
+
+3 Kinder
+
+4 Kinder
+
+5 Kinder
+
+6 Kinder
+
+B0Y
+
+B1Y
+
+B2Y
+
+B3Y
+
+B4Y
+
+B5Y
+
+B6Y
+
+CHF
+
+40
+
+Ausgabe 2015
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+24001 – 24500
+24501 – 25000
+25001 – 25500
+25501 – 26000
+
+21.2
+21.4
+21.6
+21.8
+
+20.2
+20.4
+20.7
+20.9
+
+19.2
+19.4
+19.7
+19.9
+
+18.2
+18.4
+18.7
+19.0
+
+17.1
+17.4
+17.8
+18.0
+
+16.1
+16.5
+16.8
+17.1
+
+15.2
+15.5
+15.8
+16.1
+
+26001 – 26500
+26501 – 27000
+27001 – 27500
+27501 – 28000
+
+22.0
+22.2
+22.4
+22.6
+
+21.1
+21.3
+21.5
+21.7
+
+20.2
+20.4
+20.6
+20.8
+
+19.2
+19.5
+19.7
+19.9
+
+18.3
+18.6
+18.8
+19.1
+
+17.4
+17.7
+17.9
+18.2
+
+16.4
+16.7
+17.0
+17.3
+
+28001 – 28500
+28501 – 29000
+29001 – 29500
+29501 – 30000
+
+22.8
+22.9
+23.1
+23.2
+
+21.9
+22.1
+22.2
+22.4
+
+21.0
+21.2
+21.4
+21.6
+
+20.2
+20.4
+20.6
+20.8
+
+19.3
+19.5
+19.7
+19.9
+
+18.4
+18.7
+18.9
+19.1
+
+17.6
+17.8
+18.1
+18.3
+
+41
+
+CY
+BruttoMonatseinkommen
+(Bar- und Naturallohn einschliesslich
+sämtliche Zulagen wie Kinderzulagen
+und Nebenleistungen)
+
+Der Tarif C gilt für Ehepaare, die in rechtlich und tatsächlich ungetrennter
+Ehe leben, und bei welchen beide Ehegatten erwerbstätig sind. Der Tarif C
+wird auch angewandt bei eingetragenen Partnerschaften.
+
+VERHEIRATETE
+Doppelverdiener
+0 Kinder
+
+1 Kind
+
+2 Kinder
+
+3 Kinder
+
+4 Kinder
+
+5 Kinder
+
+6 Kinder
+
+C0Y
+
+C1Y
+
+C2Y
+
+C3Y
+
+C4Y
+
+C5Y
+
+C6Y
+
+CHF
+
+42
+
+Ausgabe 2015
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+0 – 250
+251 – 300
+301 – 350
+351 – 400
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+401 – 450
+451 – 500
+501 – 550
+551 – 600
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+601 – 650
+651 – 700
+701 – 750
+751 – 800
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+801 – 850
+851 – 900
+901 – 950
+951 – 1000
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+1001 – 1050
+1051 – 1100
+1101 – 1150
+1151 – 1200
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+1201 – 1250
+1251 – 1300
+1301 – 1350
+1351 – 1400
+
+2
+3
+5
+5
+
+0.3
+0.4
+0.4
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+1401 – 1450
+1451 – 1500
+1501 – 1550
+1551 – 1600
+
+12
+14
+16
+18
+
+0.9
+1.0
+1.1
+1.2
+
+2
+2
+3
+3
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+0.2
+0.2
+
+%
+
+43
+
+CY
+BruttoMonatseinkommen
+(Bar- und Naturallohn einschliesslich
+sämtliche Zulagen wie Kinderzulagen
+und Nebenleistungen)
+
+44
+
+Ausgabe 2015
+Der Tarif C gilt für Ehepaare, die in rechtlich und tatsächlich ungetrennter
+Ehe leben, und bei welchen beide Ehegatten erwerbstätig sind. Der Tarif C
+wird auch angewandt bei eingetragenen Partnerschaften.
+
+VERHEIRATETE
+Doppelverdiener
+0 Kinder
+
+1 Kind
+
+2 Kinder
+
+3 Kinder
+
+4 Kinder
+
+5 Kinder
+
+6 Kinder
+
+C0Y
+
+C1Y
+
+C2Y
+
+C3Y
+
+C4Y
+
+C5Y
+
+C6Y
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+1601 – 1650
+1651 – 1700
+1701 – 1750
+1751 – 1800
+
+21
+25
+29
+31
+
+1.3
+1.5
+1.7
+1.8
+
+3
+5
+5
+7
+
+0.2
+0.3
+0.3
+0.4
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+1801 – 1850
+1851 – 1900
+1901 – 1950
+1951 – 2000
+
+34
+37
+40
+45
+
+1.9
+2.0
+2.1
+2.3
+
+14
+15
+17
+19
+
+0.8
+0.8
+0.9
+1.0
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2001 – 2050
+2051 – 2100
+2101 – 2150
+2151 – 2200
+
+48
+51
+55
+58
+
+2.4
+2.5
+2.6
+2.7
+
+20
+24
+27
+30
+
+1.0
+1.2
+1.3
+1.4
+
+4
+4
+6
+6
+
+0.2
+0.2
+0.3
+0.3
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2201 – 2250
+2251 – 2300
+2301 – 2350
+2351 – 2400
+
+66
+70
+74
+76
+
+3.0
+3.1
+3.2
+3.2
+
+33
+36
+39
+45
+
+1.5
+1.6
+1.7
+1.9
+
+13
+15
+16
+19
+
+0.6
+0.7
+0.7
+0.8
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2401 – 2450
+2451 – 2500
+2501 – 2550
+2551 – 2600
+
+80
+86
+90
+95
+
+3.3
+3.5
+3.6
+3.7
+
+46
+49
+53
+56
+
+1.9
+2.0
+2.1
+2.2
+
+19
+22
+27
+30
+
+0.8
+0.9
+1.1
+1.2
+
+2
+4
+5
+5
+
+0.2
+0.2
+0.2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2601 – 2650
+2651 – 2700
+2701 – 2750
+2751 – 2800
+
+99
+104
+109
+111
+
+3.8
+3.9
+4.0
+4.0
+
+65
+69
+70
+74
+
+2.5
+2.6
+2.6
+2.7
+
+31
+34
+38
+44
+
+1.2
+1.3
+1.4
+1.6
+
+13
+16
+16
+19
+
+0.5
+0.6
+0.6
+0.7
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2801 – 2850
+2851 – 2900
+2901 – 2950
+2951 – 3000
+
+115
+120
+125
+130
+
+4.1
+4.2
+4.3
+4.4
+
+79
+83
+87
+92
+
+2.8
+2.9
+3.0
+3.1
+
+45
+48
+52
+56
+
+1.6
+1.7
+1.8
+1.9
+
+19
+23
+26
+29
+
+0.7
+0.8
+0.9
+1.0
+
+2
+2
+5
+5
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+0.2
+0.2
+
+CHF
+
+%
+
+CHF
+
+%
+
+45
+
+CY
+BruttoMonatseinkommen
+(Bar- und Naturallohn einschliesslich
+sämtliche Zulagen wie Kinderzulagen
+und Nebenleistungen)
+
+46
+
+Ausgabe 2015
+Der Tarif C gilt für Ehepaare, die in rechtlich und tatsächlich ungetrennter
+Ehe leben, und bei welchen beide Ehegatten erwerbstätig sind. Der Tarif C
+wird auch angewandt bei eingetragenen Partnerschaften.
+
+VERHEIRATETE
+Doppelverdiener
+0 Kinder
+
+1 Kind
+
+2 Kinder
+
+3 Kinder
+
+4 Kinder
+
+5 Kinder
+
+6 Kinder
+
+C0Y
+
+C1Y
+
+C2Y
+
+C3Y
+
+C4Y
+
+C5Y
+
+C6Y
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+3001 – 3050
+3051 – 3100
+3101 – 3150
+3151 – 3200
+
+136
+141
+150
+155
+
+4.5
+4.6
+4.8
+4.9
+
+96
+101
+106
+111
+
+3.2
+3.3
+3.4
+3.5
+
+60
+67
+71
+73
+
+2.0
+2.2
+2.3
+2.3
+
+30
+33
+37
+38
+
+1.0
+1.1
+1.2
+1.2
+
+6
+15
+15
+19
+
+0.2
+0.5
+0.5
+0.6
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3201 – 3250
+3251 – 3300
+3301 – 3350
+3351 – 3400
+
+161
+167
+172
+178
+
+5.0
+5.1
+5.2
+5.3
+
+116
+117
+123
+128
+
+3.6
+3.6
+3.7
+3.8
+
+77
+81
+86
+91
+
+2.4
+2.5
+2.6
+2.7
+
+45
+49
+53
+54
+
+1.4
+1.5
+1.6
+1.6
+
+19
+19
+26
+27
+
+0.6
+0.6
+0.8
+0.8
+
+3
+3
+3
+6
+
+0.1
+0.1
+0.1
+0.2
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3401 – 3450
+3451 – 3500
+3501 – 3550
+3551 – 3600
+
+184
+187
+193
+200
+
+5.4
+5.4
+5.5
+5.6
+
+133
+139
+144
+150
+
+3.9
+4.0
+4.1
+4.2
+
+95
+100
+105
+110
+
+2.8
+2.9
+3.0
+3.1
+
+58
+66
+70
+75
+
+1.7
+1.9
+2.0
+2.1
+
+30
+34
+35
+39
+
+0.9
+1.0
+1.0
+1.1
+
+6
+13
+14
+17
+
+0.2
+0.4
+0.4
+0.5
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3601 – 3650
+3651 – 3700
+3701 – 3750
+3751 – 3800
+
+206
+213
+219
+226
+
+5.7
+5.8
+5.9
+6.0
+
+155
+161
+167
+169
+
+4.3
+4.4
+4.5
+4.5
+
+112
+117
+122
+128
+
+3.1
+3.2
+3.3
+3.4
+
+76
+80
+85
+90
+
+2.1
+2.2
+2.3
+2.4
+
+43
+47
+52
+52
+
+1.2
+1.3
+1.4
+1.4
+
+18
+22
+22
+26
+
+0.5
+0.6
+0.6
+0.7
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3801 – 3850
+3851 – 3900
+3901 – 3950
+3951 – 4000
+
+233
+236
+243
+250
+
+6.1
+6.1
+6.2
+6.3
+
+175
+182
+188
+190
+
+4.6
+4.7
+4.8
+4.8
+
+133
+139
+141
+147
+
+3.5
+3.6
+3.6
+3.7
+
+95
+96
+102
+107
+
+2.5
+2.5
+2.6
+2.7
+
+57
+65
+66
+71
+
+1.5
+1.7
+1.7
+1.8
+
+30
+31
+35
+35
+
+0.8
+0.8
+0.9
+0.9
+
+7
+11
+15
+15
+
+0.2
+0.3
+0.4
+0.4
+
+4001 – 4050
+4051 – 4100
+4101 – 4150
+4151 – 4200
+
+257
+264
+272
+279
+
+6.4
+6.5
+6.6
+6.7
+
+197
+203
+210
+212
+
+4.9
+5.0
+5.1
+5.1
+
+152
+158
+165
+167
+
+3.8
+3.9
+4.0
+4.0
+
+112
+118
+119
+125
+
+2.8
+2.9
+2.9
+3.0
+
+76
+81
+82
+87
+
+1.9
+2.0
+2.0
+2.1
+
+44
+44
+49
+54
+
+1.1
+1.1
+1.2
+1.3
+
+20
+20
+20
+25
+
+0.5
+0.5
+0.5
+0.6
+
+4201 – 4250
+4251 – 4300
+4301 – 4350
+4351 – 4400
+
+287
+294
+302
+306
+
+6.8
+6.9
+7.0
+7.0
+
+219
+226
+233
+240
+
+5.2
+5.3
+5.4
+5.5
+
+173
+179
+185
+192
+
+4.1
+4.2
+4.3
+4.4
+
+130
+136
+142
+144
+
+3.1
+3.2
+3.3
+3.3
+
+92
+98
+99
+105
+
+2.2
+2.3
+2.3
+2.4
+
+54
+59
+64
+70
+
+1.3
+1.4
+1.5
+1.6
+
+29
+29
+34
+35
+
+0.7
+0.7
+0.8
+0.8
+
+47
+
+CY
+BruttoMonatseinkommen
+(Bar- und Naturallohn einschliesslich
+sämtliche Zulagen wie Kinderzulagen
+und Nebenleistungen)
+
+48
+
+Ausgabe 2015
+Der Tarif C gilt für Ehepaare, die in rechtlich und tatsächlich ungetrennter
+Ehe leben, und bei welchen beide Ehegatten erwerbstätig sind. Der Tarif C
+wird auch angewandt bei eingetragenen Partnerschaften.
+
+VERHEIRATETE
+Doppelverdiener
+0 Kinder
+
+1 Kind
+
+2 Kinder
+
+3 Kinder
+
+4 Kinder
+
+5 Kinder
+
+6 Kinder
+
+C0Y
+
+C1Y
+
+C2Y
+
+C3Y
+
+C4Y
+
+C5Y
+
+C6Y
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+4401 – 4450
+4451 – 4500
+4501 – 4550
+4551 – 4600
+
+314
+322
+330
+338
+
+7.1
+7.2
+7.3
+7.4
+
+243
+255
+262
+269
+
+5.5
+5.7
+5.8
+5.9
+
+194
+201
+208
+210
+
+4.4
+4.5
+4.6
+4.6
+
+150
+156
+162
+169
+
+3.4
+3.5
+3.6
+3.7
+
+110
+116
+117
+123
+
+2.5
+2.6
+2.6
+2.7
+
+75
+76
+81
+86
+
+1.7
+1.7
+1.8
+1.9
+
+39
+44
+49
+50
+
+0.9
+1.0
+1.1
+1.1
+
+4601 – 4650
+4651 – 4700
+4701 – 4750
+4751 – 4800
+
+346
+355
+363
+372
+
+7.5
+7.6
+7.7
+7.8
+
+272
+280
+288
+296
+
+5.9
+6.0
+6.1
+6.2
+
+217
+224
+231
+238
+
+4.7
+4.8
+4.9
+5.0
+
+171
+177
+184
+186
+
+3.7
+3.8
+3.9
+3.9
+
+129
+135
+137
+143
+
+2.8
+2.9
+2.9
+3.0
+
+92
+93
+99
+105
+
+2.0
+2.0
+2.1
+2.2
+
+55
+56
+66
+71
+
+1.2
+1.2
+1.4
+1.5
+
+4801 – 4850
+4851 – 4900
+4901 – 4950
+4951 – 5000
+
+381
+390
+394
+402
+
+7.9
+8.0
+8.0
+8.1
+
+303
+312
+320
+328
+
+6.3
+6.4
+6.5
+6.6
+
+241
+248
+256
+263
+
+5.0
+5.1
+5.2
+5.3
+
+193
+199
+206
+208
+
+4.0
+4.1
+4.2
+4.2
+
+149
+156
+162
+164
+
+3.1
+3.2
+3.3
+3.3
+
+110
+112
+118
+124
+
+2.3
+2.3
+2.4
+2.5
+
+72
+78
+78
+84
+
+1.5
+1.6
+1.6
+1.7
+
+5001 – 5050
+5051 – 5100
+5101 – 5150
+5151 – 5200
+
+412
+421
+430
+439
+
+8.2
+8.3
+8.4
+8.5
+
+336
+345
+353
+357
+
+6.7
+6.8
+6.9
+6.9
+
+266
+274
+281
+284
+
+5.3
+5.4
+5.5
+5.5
+
+216
+223
+230
+232
+
+4.3
+4.4
+4.5
+4.5
+
+170
+177
+179
+186
+
+3.4
+3.5
+3.5
+3.6
+
+125
+131
+138
+144
+
+2.5
+2.6
+2.7
+2.8
+
+90
+91
+97
+103
+
+1.8
+1.8
+1.9
+2.0
+
+5201 – 5250
+5251 – 5300
+5301 – 5350
+5351 – 5400
+
+449
+453
+463
+473
+
+8.6
+8.6
+8.7
+8.8
+
+365
+374
+383
+392
+
+7.0
+7.1
+7.2
+7.3
+
+292
+300
+308
+317
+
+5.6
+5.7
+5.8
+5.9
+
+240
+247
+255
+258
+
+4.6
+4.7
+4.8
+4.8
+
+193
+195
+202
+209
+
+3.7
+3.7
+3.8
+3.9
+
+146
+152
+159
+161
+
+2.8
+2.9
+3.0
+3.0
+
+109
+110
+117
+118
+
+2.1
+2.1
+2.2
+2.2
+
+5401 – 5450
+5451 – 5500
+5501 – 5550
+5551 – 5600
+
+482
+487
+497
+507
+
+8.9
+8.9
+9.0
+9.1
+
+401
+410
+414
+423
+
+7.4
+7.5
+7.5
+7.6
+
+325
+328
+337
+345
+
+6.0
+6.0
+6.1
+6.2
+
+265
+268
+276
+284
+
+4.9
+4.9
+5.0
+5.1
+
+211
+219
+226
+228
+
+3.9
+4.0
+4.1
+4.1
+
+168
+175
+176
+183
+
+3.1
+3.2
+3.2
+3.3
+
+124
+131
+132
+139
+
+2.3
+2.4
+2.4
+2.5
+
+5601 – 5650
+5651 – 5700
+5701 – 5750
+5751 – 5800
+
+511
+522
+526
+537
+
+9.1
+9.2
+9.2
+9.3
+
+433
+436
+446
+456
+
+7.7
+7.7
+7.8
+7.9
+
+348
+357
+366
+375
+
+6.2
+6.3
+6.4
+6.5
+
+286
+295
+297
+306
+
+5.1
+5.2
+5.2
+5.3
+
+236
+238
+246
+254
+
+4.2
+4.2
+4.3
+4.4
+
+185
+192
+194
+202
+
+3.3
+3.4
+3.4
+3.5
+
+140
+147
+148
+155
+
+2.5
+2.6
+2.6
+2.7
+
+49
+
+CY
+BruttoMonatseinkommen
+(Bar- und Naturallohn einschliesslich
+sämtliche Zulagen wie Kinderzulagen
+und Nebenleistungen)
+
+50
+
+Ausgabe 2015
+Der Tarif C gilt für Ehepaare, die in rechtlich und tatsächlich ungetrennter
+Ehe leben, und bei welchen beide Ehegatten erwerbstätig sind. Der Tarif C
+wird auch angewandt bei eingetragenen Partnerschaften.
+
+VERHEIRATETE
+Doppelverdiener
+0 Kinder
+
+1 Kind
+
+2 Kinder
+
+3 Kinder
+
+4 Kinder
+
+5 Kinder
+
+6 Kinder
+
+C0Y
+
+C1Y
+
+C2Y
+
+C3Y
+
+C4Y
+
+C5Y
+
+C6Y
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+5801 – 5850
+5851 – 5900
+5901 – 5950
+5951 – 6000
+
+541
+552
+562
+567
+
+9.3
+9.4
+9.5
+9.5
+
+460
+470
+474
+483
+
+7.9
+8.0
+8.0
+8.1
+
+378
+387
+396
+400
+
+6.5
+6.6
+6.7
+6.7
+
+308
+317
+319
+328
+
+5.3
+5.4
+5.4
+5.5
+
+256
+264
+266
+274
+
+4.4
+4.5
+4.5
+4.6
+
+203
+211
+219
+221
+
+3.5
+3.6
+3.7
+3.7
+
+163
+164
+171
+173
+
+2.8
+2.8
+2.9
+2.9
+
+6001 – 6050
+6051 – 6100
+6101 – 6150
+6151 – 6200
+
+578
+583
+594
+605
+
+9.6
+9.6
+9.7
+9.8
+
+494
+498
+508
+518
+
+8.2
+8.2
+8.3
+8.4
+
+409
+419
+422
+432
+
+6.8
+6.9
+6.9
+7.0
+
+331
+340
+343
+351
+
+5.5
+5.6
+5.6
+5.7
+
+277
+285
+294
+296
+
+4.6
+4.7
+4.8
+4.8
+
+228
+230
+238
+240
+
+3.8
+3.8
+3.9
+3.9
+
+180
+182
+189
+197
+
+3.0
+3.0
+3.1
+3.2
+
+6201 – 6250
+6251 – 6300
+6301 – 6350
+6351 – 6400
+
+610
+621
+626
+637
+
+9.8
+9.9
+9.9
+10.0
+
+522
+533
+537
+548
+
+8.4
+8.5
+8.5
+8.6
+
+441
+445
+455
+465
+
+7.1
+7.1
+7.2
+7.3
+
+354
+363
+366
+382
+
+5.7
+5.8
+5.8
+6.0
+
+305
+307
+316
+318
+
+4.9
+4.9
+5.0
+5.0
+
+249
+251
+259
+267
+
+4.0
+4.0
+4.1
+4.2
+
+199
+207
+208
+216
+
+3.2
+3.3
+3.3
+3.4
+
+6401 – 6450
+6451 – 6500
+6501 – 6550
+6551 – 6600
+
+642
+653
+659
+670
+
+10.0
+10.1
+10.1
+10.2
+
+552
+563
+574
+578
+
+8.6
+8.7
+8.8
+8.8
+
+469
+479
+482
+493
+
+7.3
+7.4
+7.4
+7.5
+
+385
+394
+404
+407
+
+6.0
+6.1
+6.2
+6.2
+
+327
+330
+339
+341
+
+5.1
+5.1
+5.2
+5.2
+
+269
+278
+280
+289
+
+4.2
+4.3
+4.3
+4.4
+
+218
+226
+228
+236
+
+3.4
+3.5
+3.5
+3.6
+
+6601 – 6650
+6651 – 6700
+6701 – 6750
+6751 – 6800
+
+682
+687
+699
+704
+
+10.3
+10.3
+10.4
+10.4
+
+589
+594
+605
+616
+
+8.9
+8.9
+9.0
+9.1
+
+503
+507
+517
+528
+
+7.6
+7.6
+7.7
+7.8
+
+417
+427
+430
+440
+
+6.3
+6.4
+6.4
+6.5
+
+351
+353
+363
+365
+
+5.3
+5.3
+5.4
+5.4
+
+291
+300
+302
+311
+
+4.4
+4.5
+4.5
+4.6
+
+238
+246
+248
+257
+
+3.6
+3.7
+3.7
+3.8
+
+6801 – 6850
+6851 – 6900
+6901 – 6950
+6951 – 7000
+
+716
+721
+734
+739
+
+10.5
+10.5
+10.6
+10.6
+
+621
+632
+637
+648
+
+9.1
+9.2
+9.2
+9.3
+
+532
+543
+547
+558
+
+7.8
+7.9
+7.9
+8.0
+
+450
+453
+463
+467
+
+6.6
+6.6
+6.7
+6.7
+
+375
+378
+387
+390
+
+5.5
+5.5
+5.6
+5.6
+
+320
+323
+332
+334
+
+4.7
+4.7
+4.8
+4.8
+
+259
+268
+270
+279
+
+3.8
+3.9
+3.9
+4.0
+
+7001 – 7050
+7051 – 7100
+7101 – 7150
+7151 – 7200
+
+751
+757
+769
+774
+
+10.7
+10.7
+10.8
+10.8
+
+653
+665
+676
+681
+
+9.3
+9.4
+9.5
+9.5
+
+569
+573
+584
+588
+
+8.1
+8.1
+8.2
+8.2
+
+477
+488
+491
+502
+
+6.8
+6.9
+6.9
+7.0
+
+400
+403
+413
+416
+
+5.7
+5.7
+5.8
+5.8
+
+337
+346
+356
+358
+
+4.8
+4.9
+5.0
+5.0
+
+281
+290
+292
+301
+
+4.0
+4.1
+4.1
+4.2
+
+51
+
+CY
+BruttoMonatseinkommen
+(Bar- und Naturallohn einschliesslich
+sämtliche Zulagen wie Kinderzulagen
+und Nebenleistungen)
+
+52
+
+Ausgabe 2015
+Der Tarif C gilt für Ehepaare, die in rechtlich und tatsächlich ungetrennter
+Ehe leben, und bei welchen beide Ehegatten erwerbstätig sind. Der Tarif C
+wird auch angewandt bei eingetragenen Partnerschaften.
+
+VERHEIRATETE
+Doppelverdiener
+0 Kinder
+
+1 Kind
+
+2 Kinder
+
+3 Kinder
+
+4 Kinder
+
+5 Kinder
+
+6 Kinder
+
+C0Y
+
+C1Y
+
+C2Y
+
+C3Y
+
+C4Y
+
+C5Y
+
+C6Y
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
 
 CHF
 
@@ -20531,236 +29375,62 @@ CHF
 787
 792
 805
-818
+811
 
 10.9
 10.9
 11.0
-11.1
+11.0
 
-657
-669
-673
-685
+693
+698
+710
+715
 
-9.1
-9.2
-9.2
-9.3
-
-7401 – 7450
-7451 – 7500
-7501 – 7550
-7551 – 7600
-
-824
-837
-842
-855
-
-11.1
-11.2
-11.2
-11.3
-
-697
-702
-714
-727
-
-9.4
-9.4
-9.5
 9.6
-
-7601 – 7650
-7651 – 7700
-7701 – 7750
-7751 – 7800
-
-869
-874
-888
-894
-
-11.4
-11.4
-11.5
-11.5
-
-732
-744
-757
-761
-
 9.6
 9.7
-9.8
-9.8
+9.7
 
-7801 – 7850
-7851 – 7900
-7901 – 7950
-7951 – 8000
+599
+603
+615
+626
 
-907
-921
-927
-941
+8.3
+8.3
+8.4
+8.5
 
-11.6
-11.7
-11.7
-11.8
+512
+516
+527
+538
 
-774
-779
-792
-805
+7.1
+7.1
+7.2
+7.3
 
-9.9
-9.9
-10.0
-10.1
+426
+429
+439
+442
 
-8001 – 8050
-8051 – 8100
-8101 – 8150
-8151 – 8200
-
-954
-960
-975
-989
-
-11.9
-11.9
-12.0
-12.1
-
-810
-823
-836
-842
-
-10.1
-10.2
-10.3
-10.3
-
-8201 – 8250
-8251 – 8300
-8301 – 8350
-8351 – 8400
-
-995
-1009
-1023
-1030
-
-12.1
-12.2
-12.3
-12.3
-
-855
-860
-874
-879
-
-10.4
-10.4
-10.5
-10.5
-
-8401 – 8450
-8451 – 8500
-8501 – 8550
-8551 – 8600
-
-1044
-1059
-1065
-1080
-
-12.4
-12.5
-12.5
-12.6
-
-893
-906
-912
-926
-
-10.6
-10.7
-10.7
-10.8
-
-Ausgabe 2014
-Der Tarif A gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt
-lebende und verwitwete steuerpflichtige Personen, die nicht mit Kindern
-im gleichen Haushalt zusammen leben.
-2 Kinder
-
-3 Kinder
-
-4 Kinder
-
-5 Kinder
-
-6 Kinder
-
-A2N
-
-A3N
-
-A4N
-
-A5N
-
-A6N
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-534
-545
-549
-560
-
-7.4
-7.5
-7.5
-7.6
-
-411
-421
-432
-435
-
-5.7
-5.8
 5.9
 5.9
+6.0
+6.0
+
+361
+371
+380
+383
+
+5.0
+5.1
+5.2
+5.2
 
 303
 312
@@ -20772,85 +29442,125 @@ CHF
 4.4
 4.4
 
-195
-203
-212
-221
+7401 – 7450
+7451 – 7500
+7501 – 7550
+7551 – 7600
 
-2.7
-2.8
-2.9
-3.0
+824
+829
+842
+848
 
-101
-116
-117
-125
+11.1
+11.1
+11.2
+11.2
 
-1.4
-1.6
-1.6
-1.7
+727
+732
+744
+757
 
-571
-575
-586
-598
+9.8
+9.8
+9.9
+10.0
 
-7.7
-7.7
-7.8
-7.9
+631
+642
+647
+659
 
-445
-455
-466
+8.5
+8.6
+8.6
+8.7
+
+542
+553
+556
+568
+
+7.3
+7.4
+7.4
+7.5
+
+452
+463
+474
 477
 
-6.0
 6.1
 6.2
 6.3
+6.3
+
+386
+396
+398
+409
+
+5.2
+5.3
+5.3
+5.4
 
 334
-343
-353
-356
+336
+346
+348
 
 4.5
+4.5
 4.6
-4.7
-4.7
+4.6
 
-222
-231
-240
-257
+7601 – 7650
+7651 – 7700
+7701 – 7750
+7751 – 7800
 
-3.0
-3.1
-3.2
-3.4
+854
+867
+872
+886
 
-133
-134
-142
-151
+11.2
+11.3
+11.3
+11.4
 
-1.8
-1.8
-1.9
-2.0
+762
+775
+780
+793
 
-610
-614
-625
-637
+10.0
+10.1
+10.1
+10.2
 
-8.0
-8.0
-8.1
-8.2
+671
+675
+687
+691
+
+8.8
+8.8
+8.9
+8.9
+
+579
+583
+594
+598
+
+7.6
+7.6
+7.7
+7.7
 
 488
 491
@@ -20862,257 +29572,390 @@ CHF
 6.5
 6.6
 
-366
-376
-386
-396
-
-4.8
-4.9
-5.0
-5.1
-
-266
-276
-278
-287
-
-3.5
-3.6
-3.6
-3.7
-
-152
-161
-169
-186
-
-2.0
-2.1
-2.2
-2.4
-
-649
-653
-665
-677
-
-8.3
-8.3
-8.4
-8.5
-
-524
-527
-538
-550
-
-6.7
-6.7
-6.8
-6.9
-
-399
-409
-420
-430
-
-5.1
-5.2
-5.3
-5.4
-
-297
-299
-309
-319
-
-3.8
-3.8
-3.9
-4.0
-
-187
-196
-206
-215
-
-2.4
-2.5
-2.6
-2.7
-
-682
-694
-706
-711
-
-8.5
-8.6
-8.7
-8.7
-
-561
-565
-576
-588
-
-7.0
-7.0
-7.1
-7.2
-
-433
-444
-455
-465
+411
+422
+424
+435
 
 5.4
 5.5
+5.5
 5.6
-5.7
 
-329
-331
-341
-351
-
-4.1
-4.1
-4.2
-4.3
-
-216
-226
-235
-237
-
-2.7
-2.8
-2.9
-2.9
-
-723
-736
-740
-753
-
-8.8
-8.9
-8.9
-9.0
-
-600
-604
-616
-628
-
-7.3
-7.3
-7.4
-7.5
-
-477
-479
-491
-502
-
-5.8
-5.8
-5.9
-6.0
-
-361
-364
-374
-385
-
-4.4
-4.4
-4.5
-4.6
-
-263
-264
-274
-276
-
-3.2
-3.2
-3.3
-3.3
-
-758
-771
-784
-788
-
-9.0
-9.1
-9.2
-9.2
-
-631
-644
-656
-660
-
-7.5
-7.6
-7.7
-7.7
-
-513
-516
-528
-540
-
-6.1
-6.1
-6.2
-6.3
-
-395
-398
-409
-420
+358
+360
+370
+373
 
 4.7
 4.7
 4.8
+4.8
+
+7801 – 7850
+7851 – 7900
+7901 – 7950
+7951 – 8000
+
+892
+905
+911
+925
+
+11.4
+11.5
+11.5
+11.6
+
+798
+811
+816
+829
+
+10.2
+10.3
+10.3
+10.4
+
+704
+708
+721
+733
+
+9.0
+9.0
+9.1
+9.2
+
+610
+614
+626
+638
+
+7.8
+7.8
+7.9
+8.0
+
+516
+527
+538
+542
+
+6.6
+6.7
+6.8
+6.8
+
+438
+448
+451
+462
+
+5.6
+5.7
+5.7
+5.8
+
+383
+385
+388
+398
+
 4.9
+4.9
+4.9
+5.0
 
-286
-296
-298
-308
+8001 – 8050
+8051 – 8100
+8101 – 8150
+8151 – 8200
 
-3.4
-3.5
-3.5
-3.6
+930
+944
+950
+964
 
-17
+11.6
+11.7
+11.7
+11.8
 
-AN
-ALLEINSTEHENDE
+834
+847
+853
+858
 
+10.4
+10.5
+10.5
+10.5
+
+738
+750
+755
+768
+
+9.2
+9.3
+9.3
+9.4
+
+642
+654
+658
+670
+
+8.0
+8.1
+8.1
+8.2
+
+553
+557
+568
+580
+
+6.9
+6.9
+7.0
+7.1
+
+465
+476
+479
+490
+
+5.8
+5.9
+5.9
+6.0
+
+401
+411
+414
+425
+
+5.0
+5.1
+5.1
+5.2
+
+8201 – 8250
+8251 – 8300
+8301 – 8350
+8351 – 8400
+
+970
+984
+990
+1005
+
+11.8
+11.9
+11.9
+12.0
+
+871
+877
+890
+896
+
+10.6
+10.6
+10.7
+10.7
+
+773
+786
+790
+804
+
+9.4
+9.5
+9.5
+9.6
+
+674
+686
+699
+703
+
+8.2
+8.3
+8.4
+8.4
+
+583
+595
+599
+611
+
+7.1
+7.2
+7.2
+7.3
+
+493
+504
+507
+519
+
+6.0
+6.1
+6.1
+6.2
+
+427
+438
+441
+452
+
+5.2
+5.3
+5.3
+5.4
+
+8401 – 8450
+8451 – 8500
+8501 – 8550
+8551 – 8600
+
+1011
+1025
+1031
+1046
+
+12.0
+12.1
+12.1
+12.2
+
+909
+915
+929
+934
+
+10.8
+10.8
+10.9
+10.9
+
+808
+822
+826
+840
+
+9.6
+9.7
+9.7
+9.8
+
+716
+720
+733
+737
+
+8.5
+8.5
+8.6
+8.6
+
+615
+627
+639
+643
+
+7.3
+7.4
+7.5
+7.5
+
+522
+533
+545
+548
+
+6.2
+6.3
+6.4
+6.4
+
+454
+466
+468
+480
+
+5.4
+5.5
+5.5
+5.6
+
+53
+
+CY
 BruttoMonatseinkommen
 (Bar- und Naturallohn einschliesslich
 sämtliche Zulagen wie Kinderzulagen
 und Nebenleistungen)
 
-18
+54
 
-Ledige, Getrennte,
-Geschiedene, Verwitwete
+Ausgabe 2015
+Der Tarif C gilt für Ehepaare, die in rechtlich und tatsächlich ungetrennter
+Ehe leben, und bei welchen beide Ehegatten erwerbstätig sind. Der Tarif C
+wird auch angewandt bei eingetragenen Partnerschaften.
+
+VERHEIRATETE
+Doppelverdiener
 0 Kinder
 
 1 Kind
 
-A0N
+2 Kinder
 
-A1N
+3 Kinder
+
+4 Kinder
+
+5 Kinder
+
+6 Kinder
+
+C0Y
+
+C1Y
+
+C2Y
+
+C3Y
+
+C4Y
+
+C5Y
+
+C6Y
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
 
 CHF
 
@@ -21127,439 +29970,355 @@ CHF
 8701 – 8750
 8751 – 8800
 
-1086
-1101
-1116
-1123
+1052
+1067
+1073
+1079
 
-12.6
-12.7
-12.8
-12.8
+12.2
+12.3
+12.3
+12.3
 
-940
+948
 954
-959
+968
 974
 
-10.9
 11.0
 11.0
 11.1
+11.1
+
+845
+858
+863
+877
+
+9.8
+9.9
+9.9
+10.0
+
+750
+763
+767
+780
+
+8.7
+8.8
+8.8
+8.9
+
+655
+659
+671
+675
+
+7.6
+7.6
+7.7
+7.7
+
+560
+572
+575
+587
+
+6.5
+6.6
+6.6
+6.7
+
+483
+494
+497
+508
+
+5.6
+5.7
+5.7
+5.8
 
 8801 – 8850
 8851 – 8900
 8901 – 8950
 8951 – 9000
 
-1138
-1153
-1160
-1175
+1094
+1100
+1115
+1121
 
-12.9
-13.0
-13.0
-13.1
+12.4
+12.4
+12.5
+12.5
 
-979
+988
 994
 1008
 1014
 
-11.1
+11.2
 11.2
 11.3
 11.3
+
+882
+896
+901
+915
+
+10.0
+10.1
+10.1
+10.2
+
+785
+798
+803
+816
+
+8.9
+9.0
+9.0
+9.1
+
+688
+692
+705
+718
+
+7.8
+7.8
+7.9
+8.0
+
+591
+603
+606
+619
+
+6.7
+6.8
+6.8
+6.9
+
+511
+523
+526
+538
+
+5.8
+5.9
+5.9
+6.0
 
 9001 – 9050
 9051 – 9100
 9101 – 9150
 9151 – 9200
 
-1182
-1197
-1204
-1220
+1137
+1143
+1158
+1165
 
-13.1
-13.2
-13.2
-13.3
+12.6
+12.6
+12.7
+12.7
 
 1028
-1043
+1034
 1049
-1064
+1055
 
+11.4
 11.4
 11.5
 11.5
-11.6
+
+920
+934
+939
+954
+
+10.2
+10.3
+10.3
+10.4
+
+821
+834
+839
+853
+
+9.1
+9.2
+9.2
+9.3
+
+722
+735
+739
+752
+
+8.0
+8.1
+8.1
+8.2
+
+631
+635
+647
+651
+
+7.0
+7.0
+7.1
+7.1
+
+541
+544
+556
+559
+
+6.0
+6.0
+6.1
+6.1
 
 9201 – 9250
 9251 – 9300
 9301 – 9350
 9351 – 9400
 
-1226
-1242
-1258
-1265
-
-13.3
-13.4
-13.5
-13.5
-
-1079
-1085
-1100
-1106
-
-11.7
-11.7
-11.8
-11.8
-
-9401 – 9450
-9451 – 9500
-9501 – 9550
-9551 – 9600
-
-1272
-1288
-1295
-1311
-
-13.5
-13.6
-13.6
-13.7
-
-1121
-1137
-1143
-1158
-
-11.9
-12.0
-12.0
-12.1
-
-9601 – 9650
-9651 – 9700
-9701 – 9750
-9751 – 9800
-
-1328
-1335
-1342
-1358
-
-13.8
-13.8
-13.8
-13.9
-
-1164
 1180
-1186
-1202
+1187
+1193
+1209
 
-12.1
-12.2
-12.2
-12.3
+12.8
+12.8
+12.8
+12.9
 
-9801 – 9850
-9851 – 9900
-9901 – 9950
-9951 – 10000
+1070
+1075
+1091
+1096
 
-1375
-1382
-1399
-1406
+11.6
+11.6
+11.7
+11.7
 
-14.0
-14.0
-14.1
-14.1
+959
+973
+979
+993
 
-1218
-1224
-1240
-1246
+10.4
+10.5
+10.5
+10.6
 
-12.4
-12.4
-12.5
-12.5
-
-Ausgabe 2014
-Der Tarif A gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt
-lebende und verwitwete steuerpflichtige Personen, die nicht mit Kindern
-im gleichen Haushalt zusammen leben.
-2 Kinder
-
-3 Kinder
-
-4 Kinder
-
-5 Kinder
-
-6 Kinder
-
-A2N
-
-A3N
-
-A4N
-
-A5N
-
-A6N
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-802
-815
-820
-833
+857
+871
+876
+890
 
 9.3
 9.4
 9.4
 9.5
 
-672
-685
-689
-702
+756
+769
+783
+787
 
-7.8
-7.9
-7.9
-8.0
-
-543
-555
-567
-579
-
-6.3
-6.4
-6.5
-6.6
-
-422
-433
-444
-456
-
-4.9
-5.0
-5.1
-5.2
-
-319
-329
-331
-342
-
-3.7
-3.8
-3.8
-3.9
-
-838
-852
-865
-870
-
-9.5
-9.6
-9.7
-9.7
-
-714
-718
-731
-744
-
-8.1
-8.1
 8.2
 8.3
-
-582
-594
-606
-610
-
-6.6
-6.7
-6.8
-6.8
-
-458
-470
-481
-493
-
-5.2
-5.3
-5.4
-5.5
-
-353
-355
-365
-376
-
-4.0
-4.0
-4.1
-4.2
-
-884
-889
-903
-908
-
-9.8
-9.8
-9.9
-9.9
-
-749
-762
-766
-779
-
-8.3
 8.4
 8.4
-8.5
-
-622
-635
-638
-651
-
-6.9
-7.0
-7.0
-7.1
-
-496
-508
-520
-532
-
-5.5
-5.6
-5.7
-5.8
-
-379
-390
-401
-403
-
-4.2
-4.3
-4.4
-4.4
-
-922
-936
-951
-956
-
-10.0
-10.1
-10.2
-10.2
-
-793
-797
-811
-815
-
-8.6
-8.6
-8.7
-8.7
 
 664
 667
 680
-693
+684
 
 7.2
 7.2
 7.3
-7.4
+7.3
 
-535
-547
-559
-562
+571
+575
+587
+590
 
-5.8
-5.9
-6.0
-6.0
+6.2
+6.2
+6.3
+6.3
 
-415
-426
-438
-440
+9401 – 9450
+9451 – 9500
+9501 – 9550
+9551 – 9600
 
-4.5
-4.6
-4.7
-4.7
+1215
+1231
+1238
+1244
 
-970
-975
-990
-1005
+12.9
+13.0
+13.0
+13.0
 
-10.3
-10.3
-10.4
-10.5
+1112
+1118
+1133
+1139
 
-829
-843
-847
-861
+11.8
+11.8
+11.9
+11.9
 
-8.8
-8.9
-8.9
-9.0
+999
+1013
+1019
+1034
+
+10.6
+10.7
+10.7
+10.8
+
+895
+909
+914
+928
+
+9.5
+9.6
+9.6
+9.7
+
+801
+805
+819
+823
+
+8.5
+8.5
+8.6
+8.6
 
 697
 710
@@ -21571,149 +30330,233 @@ CHF
 7.5
 7.6
 
-574
-587
-590
 603
-
-6.1
-6.2
-6.2
-6.3
-
-452
-464
-466
-478
-
-4.8
-4.9
-4.9
-5.0
-
-1010
-1025
-1040
-1045
-
-10.5
-10.6
-10.7
-10.7
-
-866
-880
-894
-899
-
-9.0
-9.1
-9.2
-9.2
-
-741
-744
-758
-762
-
-7.7
-7.7
-7.8
-7.8
-
-616
+606
 619
-632
-635
+622
 
 6.4
 6.4
 6.5
 6.5
 
-490
-493
-505
-518
+9601 – 9650
+9651 – 9700
+9701 – 9750
+9751 – 9800
 
-5.1
-5.1
-5.2
-5.3
+1260
+1267
+1283
+1290
 
-1061
-1076
-1081
-1097
+13.1
+13.1
+13.2
+13.2
+
+1155
+1161
+1167
+1182
+
+12.0
+12.0
+12.0
+12.1
+
+1039
+1054
+1060
+1075
 
 10.8
 10.9
 10.9
 11.0
 
-913
-918
-932
-937
+933
+948
+953
+967
 
-9.3
-9.3
-9.4
-9.4
+9.7
+9.8
+9.8
+9.9
 
-776
-790
-794
-807
+837
+841
+855
+860
 
-7.9
-8.0
-8.0
-8.1
+8.7
+8.7
+8.8
+8.8
 
+731
+744
+748
+762
+
+7.6
+7.7
+7.7
+7.8
+
+635
 648
-661
+651
 664
-678
 
 6.6
 6.7
 6.7
 6.8
 
-530
-533
-545
-548
+9801 – 9850
+9851 – 9900
+9901 – 9950
+9951 – 10000
 
-5.4
-5.4
-5.5
-5.5
+1306
+1313
+1329
+1336
 
-19
+13.3
+13.3
+13.4
+13.4
 
-AN
-ALLEINSTEHENDE
+1188
+1204
+1210
+1226
 
+12.1
+12.2
+12.2
+12.3
+
+1080
+1096
+1101
+1117
+
+11.0
+11.1
+11.1
+11.2
+
+972
+987
+992
+1007
+
+9.9
+10.0
+10.0
+10.1
+
+874
+878
+893
+897
+
+8.9
+8.9
+9.0
+9.0
+
+766
+780
+794
+798
+
+7.8
+7.9
+8.0
+8.0
+
+668
+681
+684
+698
+
+6.8
+6.9
+6.9
+7.0
+
+55
+
+CY
 BruttoMonatseinkommen
 (Bar- und Naturallohn einschliesslich
 sämtliche Zulagen wie Kinderzulagen
 und Nebenleistungen)
 
-Ledige, Getrennte,
-Geschiedene, Verwitwete
+Der Tarif C gilt für Ehepaare, die in rechtlich und tatsächlich ungetrennter
+Ehe leben, und bei welchen beide Ehegatten erwerbstätig sind. Der Tarif C
+wird auch angewandt bei eingetragenen Partnerschaften.
+
+VERHEIRATETE
+Doppelverdiener
 0 Kinder
 
 1 Kind
 
-A0N
+2 Kinder
 
-A1N
+3 Kinder
+
+4 Kinder
+
+5 Kinder
+
+6 Kinder
+
+C0Y
+
+C1Y
+
+C2Y
+
+C3Y
+
+C4Y
+
+C5Y
+
+C6Y
 
 CHF
 
-20
+56
+
+Ausgabe 2015
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
 
 %
 
@@ -21726,110 +30569,299 @@ CHF
 11001 – 11500
 11501 – 12000
 
-14.4
-14.8
-15.4
-15.8
+13.6
+14.1
+14.6
+15.1
 
-12.8
+12.5
+13.0
 13.4
 13.9
-14.4
+
+11.4
+11.9
+12.4
+12.8
+
+10.4
+10.8
+11.3
+11.8
+
+9.3
+9.8
+10.3
+10.8
+
+8.3
+8.8
+9.3
+9.8
+
+7.3
+7.8
+8.4
+8.9
 
 12001 – 12500
 12501 – 13000
 13001 – 13500
 13501 – 14000
 
-16.3
-16.7
-17.1
-17.4
+15.6
+16.0
+16.5
+16.9
 
+14.4
 14.9
-15.3
-15.8
-16.2
+15.4
+15.9
+
+13.3
+13.8
+14.3
+14.8
+
+12.3
+12.8
+13.3
+13.8
+
+11.3
+11.8
+12.3
+12.8
+
+10.4
+10.8
+11.3
+11.8
+
+9.4
+9.9
+10.4
+10.9
 
 14001 – 14500
 14501 – 15000
 15001 – 15500
 15501 – 16000
 
-17.8
-18.2
-18.6
-18.9
-
-16.6
-16.9
 17.3
 17.7
+18.1
+18.4
+
+16.3
+16.7
+17.1
+17.5
+
+15.3
+15.8
+16.2
+16.6
+
+14.3
+14.8
+15.2
+15.7
+
+13.2
+13.8
+14.3
+14.7
+
+12.3
+12.8
+13.3
+13.8
+
+11.3
+11.8
+12.3
+12.8
 
 16001 – 16500
 16501 – 17000
 17001 – 17500
 17501 – 18000
 
-19.3
-19.6
-19.9
-20.1
+18.7
+19.0
+19.4
+19.7
 
-18.1
-18.4
+17.8
+18.2
+18.5
 18.8
-19.1
+
+17.0
+17.3
+17.7
+18.0
+
+16.1
+16.5
+16.8
+17.2
+
+15.2
+15.6
+16.0
+16.4
+
+14.2
+14.7
+15.1
+15.5
+
+13.3
+13.8
+14.3
+14.7
 
 18001 – 18500
 18501 – 19000
 19001 – 19500
 19501 – 20000
 
+19.9
+20.2
 20.5
-20.8
-21.0
-21.3
+20.7
 
-19.3
+19.1
+19.4
 19.7
 20.0
-20.3
+
+18.3
+18.7
+19.0
+19.2
+
+17.5
+17.9
+18.2
+18.5
+
+16.7
+17.1
+17.4
+17.7
+
+15.9
+16.3
+16.6
+17.0
+
+15.1
+15.5
+15.9
+16.2
 
 20001 – 20500
 20501 – 21000
 21001 – 21500
 21501 – 22000
 
-21.6
-21.8
-22.0
-22.2
-
-20.5
-20.8
 21.0
-21.3
+21.2
+21.4
+21.6
+
+20.3
+20.5
+20.7
+21.0
+
+19.5
+19.8
+20.1
+20.3
+
+18.8
+19.1
+19.4
+19.6
+
+18.1
+18.4
+18.7
+18.9
+
+17.3
+17.6
+17.9
+18.2
+
+16.6
+16.9
+17.2
+17.6
 
 22001 – 22500
 22501 – 23000
 23001 – 23500
 23501 – 24000
 
-22.4
-22.6
-22.8
-23.0
-
-21.5
-21.7
-21.9
+21.8
+22.0
 22.2
+22.4
 
-Ausgabe 2014
-Der Tarif A gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt
-lebende und verwitwete steuerpflichtige Personen, die nicht mit Kindern
-im gleichen Haushalt zusammen leben.
+21.2
+21.4
+21.6
+21.8
+
+20.5
+20.8
+21.0
+21.2
+
+19.9
+20.1
+20.4
+20.6
+
+19.2
+19.5
+19.7
+20.0
+
+18.5
+18.8
+19.1
+19.3
+
+17.9
+18.2
+18.4
+18.7
+
+57
+
+CY
+BruttoMonatseinkommen
+(Bar- und Naturallohn einschliesslich
+sämtliche Zulagen wie Kinderzulagen
+und Nebenleistungen)
+
+Der Tarif C gilt für Ehepaare, die in rechtlich und tatsächlich ungetrennter
+Ehe leben, und bei welchen beide Ehegatten erwerbstätig sind. Der Tarif C
+wird auch angewandt bei eingetragenen Partnerschaften.
+
+VERHEIRATETE
+Doppelverdiener
+0 Kinder
+
+1 Kind
+
 2 Kinder
 
 3 Kinder
@@ -21840,17 +30872,25 @@ im gleichen Haushalt zusammen leben.
 
 6 Kinder
 
-A2N
+C0Y
 
-A3N
+C1Y
 
-A4N
+C2Y
 
-A5N
+C3Y
 
-A6N
+C4Y
+
+C5Y
+
+C6Y
 
 CHF
+
+58
+
+Ausgabe 2015
 
 %
 
@@ -21870,204 +30910,7 @@ CHF
 
 %
 
-11.3
-11.9
-12.4
-12.9
-
-9.8
-10.4
-11.0
-11.6
-
-8.4
-9.0
-9.6
-10.2
-
-7.1
-7.7
-8.3
-8.9
-
-5.9
-6.5
-7.1
-7.7
-
-13.5
-14.0
-14.5
-14.9
-
-12.1
-12.6
-13.1
-13.7
-
-10.8
-11.4
-11.9
-12.4
-
-9.6
-10.1
-10.7
-11.2
-
-8.3
-8.9
-9.5
-10.0
-
-15.3
-15.7
-16.1
-16.5
-
-14.1
-14.5
-14.9
-15.3
-
-12.9
-13.4
-13.8
-14.2
-
-11.7
-12.2
-12.7
-13.1
-
-10.5
-11.0
-11.5
-12.0
-
-16.9
-17.3
-17.6
-18.0
-
-15.7
-16.1
-16.5
-16.9
-
-14.6
-15.0
-15.4
-15.8
-
-13.5
-13.9
-14.3
-14.7
-
-12.5
-12.9
-13.3
-13.7
-
-18.3
-18.6
-18.9
-19.2
-
-17.2
-17.6
-17.9
-18.2
-
-16.2
-16.5
-16.9
-17.2
-
-15.1
-15.5
-15.9
-16.2
-
-14.1
-14.5
-14.9
-15.2
-
-19.5
-19.8
-20.1
-20.4
-
-18.5
-18.8
-19.1
-19.4
-
-17.5
-17.8
-18.1
-18.5
-
-16.6
-16.9
-17.2
-17.5
-
-15.6
-15.9
-16.3
-16.6
-
-20.6
-20.8
-21.1
-21.3
-
-19.7
-19.9
-20.2
-20.4
-
-18.8
-19.0
-19.3
-19.6
-
-17.8
-18.1
-18.4
-18.7
-
-16.9
-17.2
-17.5
-17.8
-
-21
-
-AN
-ALLEINSTEHENDE
-
-BruttoMonatseinkommen
-(Bar- und Naturallohn einschliesslich
-sämtliche Zulagen wie Kinderzulagen
-und Nebenleistungen)
-
-Ledige, Getrennte,
-Geschiedene, Verwitwete
-0 Kinder
-
-1 Kind
-
-A0N
-
-A1N
-
 CHF
-
-22
 
 %
 
@@ -22080,50 +30923,137 @@ CHF
 25001 – 25500
 25501 – 26000
 
-23.2
-23.4
-23.5
-23.7
-
-22.3
-22.5
+22.6
 22.7
 22.9
+23.1
+
+22.0
+22.2
+22.4
+22.5
+
+21.4
+21.6
+21.8
+22.0
+
+20.8
+21.0
+21.2
+21.4
+
+20.2
+20.4
+20.6
+20.8
+
+19.6
+19.8
+20.1
+20.3
+
+19.0
+19.2
+19.5
+19.7
 
 26001 – 26500
 26501 – 27000
 27001 – 27500
 27501 – 28000
 
-23.8
-24.0
-24.1
-24.2
-
-23.0
 23.2
 23.4
 23.5
+23.7
+
+22.7
+22.8
+23.0
+23.1
+
+22.1
+22.3
+22.5
+22.6
+
+21.6
+21.8
+21.9
+22.1
+
+21.0
+21.2
+21.4
+21.6
+
+20.5
+20.7
+20.9
+21.1
+
+19.9
+20.1
+20.3
+20.5
 
 28001 – 28500
 28501 – 29000
 29001 – 29500
 29501 – 30000
 
-24.4
-24.5
-24.6
-24.8
-
-23.6
 23.8
-23.9
 24.0
+24.1
+24.2
 
-Ausgabe 2014
-Der Tarif A gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt
-lebende und verwitwete steuerpflichtige Personen, die nicht mit Kindern
-im gleichen Haushalt zusammen leben.
+23.3
+23.4
+23.6
+23.7
+
+22.8
+22.9
+23.1
+23.2
+
+22.3
+22.4
+22.6
+22.7
+
+21.8
+21.9
+22.1
+22.3
+
+21.3
+21.4
+21.6
+21.8
+
+20.7
+20.9
+21.1
+21.3
+
+59
+
+HY
+BruttoMonatseinkommen
+(Bar- und Naturallohn einschliesslich
+sämtliche Zulagen wie Kinderzulagen
+und Nebenleistungen)
+
+Der Tarif H gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt
+lebende und verwitwete steuerpflichtige Personen, die mit Kindern
+im gleichen Haushalt zusammen leben (Alleinerziehende).
+
+HALBFAMILIEN
+Alleinerziehende
+1 Kind
+
 2 Kinder
 
 3 Kinder
@@ -22134,17 +31064,23 @@ im gleichen Haushalt zusammen leben.
 
 6 Kinder
 
-A2N
+H1Y
 
-A3N
+H2Y
 
-A4N
+H3Y
 
-A5N
+H4Y
 
-A6N
+H5Y
+
+H6Y
 
 CHF
+
+60
+
+Ausgabe 2015
 
 %
 
@@ -22161,105 +31097,6 @@ CHF
 %
 
 CHF
-
-%
-
-21.5
-21.7
-21.9
-22.1
-
-20.7
-20.9
-21.1
-21.3
-
-19.8
-20.0
-20.3
-20.5
-
-19.0
-19.2
-19.5
-19.7
-
-18.1
-18.4
-18.6
-18.9
-
-22.3
-22.4
-22.6
-22.8
-
-21.5
-21.7
-21.8
-22.0
-
-20.7
-20.9
-21.1
-21.3
-
-19.9
-20.1
-20.3
-20.5
-
-19.1
-19.4
-19.6
-19.8
-
-22.9
-23.1
-23.2
-23.4
-
-22.2
-22.4
-22.5
-22.7
-
-21.5
-21.6
-21.8
-22.0
-
-20.7
-20.9
-21.1
-21.3
-
-20.0
-20.2
-20.4
-20.6
-
-23
-
-BN
-BruttoMonatseinkommen
-(Bar- und Naturallohn einschliesslich
-sämtliche Zulagen wie Kinderzulagen
-und Nebenleistungen)
-
-VERHEIRATETE
-Alleinverdiener
-0 Kinder
-
-1 Kind
-
-B0N
-
-B1N
-
-CHF
-
-24
 
 %
 
@@ -22269,6 +31106,26 @@ CHF
 251 – 300
 301 – 350
 351 – 400
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
 
 2
 2
@@ -22295,10 +31152,50 @@ CHF
 2
 2
 
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
 601 – 650
 651 – 700
 701 – 750
 751 – 800
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
 
 2
 2
@@ -22325,10 +31222,50 @@ CHF
 2
 2
 
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
 1001 – 1050
 1051 – 1100
 1101 – 1150
 1151 – 1200
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
 
 2
 2
@@ -22355,6 +31292,26 @@ CHF
 2
 2
 
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
 1401 – 1450
 1451 – 1500
 1501 – 1550
@@ -22370,12 +31327,44 @@ CHF
 2
 2
 
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
 %
 
-Ausgabe 2014
+61
 
-Der Tarif B gilt für Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe
-leben und bei denen sich die Erwerbstätigkeit auf einen Ehegatten beschränkt.
+HY
+BruttoMonatseinkommen
+(Bar- und Naturallohn einschliesslich
+sämtliche Zulagen wie Kinderzulagen
+und Nebenleistungen)
+
+Der Tarif H gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt
+lebende und verwitwete steuerpflichtige Personen, die mit Kindern
+im gleichen Haushalt zusammen leben (Alleinerziehende).
+
+HALBFAMILIEN
+Alleinerziehende
+1 Kind
+
 2 Kinder
 
 3 Kinder
@@ -22386,17 +31375,23 @@ leben und bei denen sich die Erwerbstätigkeit auf einen Ehegatten beschränkt.
 
 6 Kinder
 
-B2N
+H1Y
 
-B3N
+H2Y
 
-B4N
+H3Y
 
-B5N
+H4Y
 
-B6N
+H5Y
+
+H6Y
 
 CHF
+
+62
+
+Ausgabe 2015
 
 %
 
@@ -22413,205 +31408,6 @@ CHF
 %
 
 CHF
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-%
-
-25
-
-BN
-BruttoMonatseinkommen
-(Bar- und Naturallohn einschliesslich
-sämtliche Zulagen wie Kinderzulagen
-und Nebenleistungen)
-
-VERHEIRATETE
-Alleinverdiener
-0 Kinder
-
-1 Kind
-
-B0N
-
-B1N
-
-CHF
-
-26
 
 %
 
@@ -22621,6 +31417,26 @@ CHF
 1651 – 1700
 1701 – 1750
 1751 – 1800
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
 
 2
 2
@@ -22647,10 +31463,50 @@ CHF
 2
 2
 
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
 2001 – 2050
 2051 – 2100
 2101 – 2150
 2151 – 2200
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
 
 2
 2
@@ -22668,13 +31524,29 @@ CHF
 2351 – 2400
 
 2
-4
-4
-4
+2
+2
+2
 
-0.2
-0.2
-0.2
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
 
 2
 2
@@ -22686,15 +31558,30 @@ CHF
 2501 – 2550
 2551 – 2600
 
-7
-7
-7
-7
+2
+2
+2
+2
 
-0.3
-0.3
-0.3
-0.3
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
 
 2
 2
@@ -22706,15 +31593,30 @@ CHF
 2701 – 2750
 2751 – 2800
 
-10
-10
-24
-24
+2
+2
+2
+2
 
-0.4
-0.4
-0.9
-0.9
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
 
 2
 2
@@ -22726,27 +31628,60 @@ CHF
 2901 – 2950
 2951 – 3000
 
-28
-28
-29
-32
-
-1.0
-1.0
-1.0
-1.1
+2
+2
+5
+5
 
 2
 2
 2
 2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+2
+2
+2
+2
+
+0.2
+0.2
 
 %
 
-Ausgabe 2014
+63
 
-Der Tarif B gilt für Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe
-leben und bei denen sich die Erwerbstätigkeit auf einen Ehegatten beschränkt.
+HY
+BruttoMonatseinkommen
+(Bar- und Naturallohn einschliesslich
+sämtliche Zulagen wie Kinderzulagen
+und Nebenleistungen)
+
+64
+
+Ausgabe 2015
+Der Tarif H gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt
+lebende und verwitwete steuerpflichtige Personen, die mit Kindern
+im gleichen Haushalt zusammen leben (Alleinerziehende).
+
+HALBFAMILIEN
+Alleinerziehende
+1 Kind
+
 2 Kinder
 
 3 Kinder
@@ -22757,19 +31692,17 @@ leben und bei denen sich die Erwerbstätigkeit auf einen Ehegatten beschränkt.
 
 6 Kinder
 
-B2N
+H1Y
 
-B3N
+H2Y
 
-B4N
+H3Y
 
-B5N
+H4Y
 
-B6N
+H5Y
 
-CHF
-
-%
+H6Y
 
 CHF
 
@@ -22785,202 +31718,7 @@ CHF
 
 CHF
 
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
 %
-
-27
-
-BN
-BruttoMonatseinkommen
-(Bar- und Naturallohn einschliesslich
-sämtliche Zulagen wie Kinderzulagen
-und Nebenleistungen)
-
-28
-
-VERHEIRATETE
-Alleinverdiener
-0 Kinder
-
-1 Kind
-
-B0N
-
-B1N
 
 CHF
 
@@ -22995,180 +31733,475 @@ CHF
 3101 – 3150
 3151 – 3200
 
-33
-33
-37
-38
+6
+6
+9
+9
 
-1.1
-1.1
-1.2
-1.2
+0.2
+0.2
+0.3
+0.3
 
 3
 3
-6
-6
+3
+3
 
 0.1
 0.1
-0.2
-0.2
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
 
 3201 – 3250
 3251 – 3300
 3301 – 3350
 3351 – 3400
 
-41
-45
-49
-54
-
-1.3
-1.4
-1.5
-1.6
-
-6
-6
 9
-10
+9
+26
+27
 
-0.2
-0.2
 0.3
 0.3
+0.8
+0.8
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
 
 3401 – 3450
 3451 – 3500
 3501 – 3550
 3551 – 3600
 
-54
-59
-59
-60
+27
+31
+31
+32
 
-1.6
-1.7
-1.7
-1.7
+0.8
+0.9
+0.9
+0.9
 
-10
-24
-24
-25
+3
+3
+3
+3
 
-0.3
-0.7
-0.7
-0.7
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
 
 3601 – 3650
 3651 – 3700
 3701 – 3750
 3751 – 3800
 
-65
-66
-70
-71
+36
+36
+40
+41
 
-1.8
-1.8
-1.9
-1.9
+1.0
+1.0
+1.1
+1.1
 
-29
-29
-33
-33
+3
+3
+3
+3
 
-0.8
-0.8
-0.9
-0.9
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
 
 3801 – 3850
 3851 – 3900
 3901 – 3950
 3951 – 4000
 
-80
-81
-86
-87
+42
+50
+54
+55
 
-2.1
-2.1
-2.2
-2.2
+1.1
+1.3
+1.4
+1.4
 
-34
-34
-39
-39
+7
+7
+7
+7
 
-0.9
-0.9
-1.0
-1.0
+0.2
+0.2
+0.2
+0.2
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
+
+3
+3
+3
+3
+
+0.1
+0.1
+0.1
+0.1
 
 4001 – 4050
 4051 – 4100
 4101 – 4150
 4151 – 4200
 
-92
-97
-103
-104
+60
+61
+66
+66
 
-2.3
-2.4
-2.5
-2.5
+1.5
+1.5
+1.6
+1.6
 
-48
-48
-53
-54
+8
+12
+24
+25
 
-1.2
-1.2
-1.3
-1.3
+0.2
+0.3
+0.6
+0.6
+
+4
+4
+4
+4
+
+0.1
+0.1
+0.1
+0.1
+
+4
+4
+4
+4
+
+0.1
+0.1
+0.1
+0.1
+
+4
+4
+4
+4
+
+0.1
+0.1
+0.1
+0.1
+
+4
+4
+4
+4
+
+0.1
+0.1
+0.1
+0.1
 
 4201 – 4250
 4251 – 4300
 4301 – 4350
 4351 – 4400
 
-109
-111
-116
-126
+67
+72
+73
+78
 
-2.6
-2.6
-2.7
-2.9
+1.6
+1.7
+1.7
+1.8
 
-59
-59
-60
+25
+29
+30
+30
+
+0.6
+0.7
+0.7
+0.7
+
+4
+4
+4
+4
+
+0.1
+0.1
+0.1
+0.1
+
+4
+4
+4
+4
+
+0.1
+0.1
+0.1
+0.1
+
+4
+4
+4
+4
+
+0.1
+0.1
+0.1
+0.1
+
+4
+4
+4
+4
+
+0.1
+0.1
+0.1
+0.1
+
 65
 
-1.4
-1.4
-1.4
-1.5
+HY
+BruttoMonatseinkommen
+(Bar- und Naturallohn einschliesslich
+sämtliche Zulagen wie Kinderzulagen
+und Nebenleistungen)
 
-Ausgabe 2014
+66
 
-Der Tarif B gilt für Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe
-leben und bei denen sich die Erwerbstätigkeit auf einen Ehegatten beschränkt.
+Ausgabe 2015
+Der Tarif H gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt
+lebende und verwitwete steuerpflichtige Personen, die mit Kindern
+im gleichen Haushalt zusammen leben (Alleinerziehende).
+
+HALBFAMILIEN
+Alleinerziehende
+1 Kind
+
 2 Kinder
 
 3 Kinder
@@ -23179,19 +32212,17 @@ leben und bei denen sich die Erwerbstätigkeit auf einen Ehegatten beschränkt.
 
 6 Kinder
 
-B2N
+H1Y
 
-B3N
+H2Y
 
-B4N
+H3Y
 
-B5N
+H4Y
 
-B6N
+H5Y
 
-CHF
-
-%
+H6Y
 
 CHF
 
@@ -23208,376 +32239,6 @@ CHF
 CHF
 
 %
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-7
-7
-
-0.1
-0.1
-0.2
-0.2
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-8
-8
-8
-8
-
-0.2
-0.2
-0.2
-0.2
-
-4
-4
-4
-4
-
-0.1
-0.1
-0.1
-0.1
-
-4
-4
-4
-4
-
-0.1
-0.1
-0.1
-0.1
-
-4
-4
-4
-4
-
-0.1
-0.1
-0.1
-0.1
-
-4
-4
-4
-4
-
-0.1
-0.1
-0.1
-0.1
-
-25
-25
-25
-26
-
-0.6
-0.6
-0.6
-0.6
-
-4
-4
-4
-4
-
-0.1
-0.1
-0.1
-0.1
-
-4
-4
-4
-4
-
-0.1
-0.1
-0.1
-0.1
-
-4
-4
-4
-4
-
-0.1
-0.1
-0.1
-0.1
-
-4
-4
-4
-4
-
-0.1
-0.1
-0.1
-0.1
-
-29
-
-BN
-BruttoMonatseinkommen
-(Bar- und Naturallohn einschliesslich
-sämtliche Zulagen wie Kinderzulagen
-und Nebenleistungen)
-
-30
-
-VERHEIRATETE
-Alleinverdiener
-0 Kinder
-
-1 Kind
-
-B0N
-
-B1N
 
 CHF
 
@@ -23592,279 +32253,90 @@ CHF
 4501 – 4550
 4551 – 4600
 
-128
-134
-135
-141
+88
+89
+90
+96
 
-2.9
-3.0
-3.0
-3.1
+2.0
+2.0
+2.0
+2.1
 
-66
-71
-72
-77
+35
+35
+36
+41
 
-1.5
-1.6
-1.6
-1.7
+0.8
+0.8
+0.8
+0.9
+
+4
+4
+4
+4
+
+0.1
+0.1
+0.1
+0.1
+
+4
+4
+4
+4
+
+0.1
+0.1
+0.1
+0.1
+
+4
+4
+4
+4
+
+0.1
+0.1
+0.1
+0.1
+
+4
+4
+4
+4
+
+0.1
+0.1
+0.1
+0.1
 
 4601 – 4650
 4651 – 4700
 4701 – 4750
 4751 – 4800
 
-143
-149
-151
-157
-
-3.1
-3.2
-3.2
-3.3
-
-83
-84
-85
-90
-
-1.8
-1.8
-1.8
-1.9
-
-4801 – 4850
-4851 – 4900
-4901 – 4950
-4951 – 5000
-
-159
-165
-167
-174
-
-3.3
-3.4
-3.4
-3.5
-
-91
 97
-98
-104
-
-1.9
-2.0
-2.0
-2.1
-
-5001 – 5050
-5051 – 5100
-5101 – 5150
-5151 – 5200
-
-180
-182
-189
-191
-
-3.6
-3.6
-3.7
-3.7
-
-105
-111
-123
-124
+102
+103
+109
 
 2.1
 2.2
-2.4
-2.4
+2.2
+2.3
 
-5201 – 5250
-5251 – 5300
-5301 – 5350
-5351 – 5400
+41
+42
+51
+52
 
-198
-200
-207
-209
-
-3.8
-3.8
-3.9
-3.9
-
-125
-131
-133
-139
-
-2.4
-2.5
-2.5
-2.6
-
-5401 – 5450
-5451 – 5500
-5501 – 5550
-5551 – 5600
-
-217
-219
-226
-228
-
-4.0
-4.0
-4.1
-4.1
-
-141
-142
-149
-150
-
-2.6
-2.6
-2.7
-2.7
-
-5601 – 5650
-5651 – 5700
-5701 – 5750
-5751 – 5800
-
-236
-238
-246
-254
-
-4.2
-4.2
-4.3
-4.4
-
-157
-164
-166
-173
-
-2.8
-2.9
-2.9
-3.0
-
-Ausgabe 2014
-
-Der Tarif B gilt für Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe
-leben und bei denen sich die Erwerbstätigkeit auf einen Ehegatten beschränkt.
-2 Kinder
-
-3 Kinder
-
-4 Kinder
-
-5 Kinder
-
-6 Kinder
-
-B2N
-
-B3N
-
-B4N
-
-B5N
-
-B6N
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-30
-31
-31
-36
-
-0.7
-0.7
-0.7
-0.8
-
-4
-4
-4
-4
-
-0.1
-0.1
-0.1
-0.1
-
-4
-4
-4
-4
-
-0.1
-0.1
-0.1
-0.1
-
-4
-4
-4
-4
-
-0.1
-0.1
-0.1
-0.1
-
-4
-4
-4
-4
-
-0.1
-0.1
-0.1
-0.1
-
-37
-37
-37
-47
-
-0.8
-0.8
-0.8
-1.0
+0.9
+0.9
+1.1
+1.1
 
 4
 4
@@ -23906,15 +32378,30 @@ CHF
 0.1
 0.1
 
-48
-53
-54
-54
+4801 – 4850
+4851 – 4900
+4901 – 4950
+4951 – 5000
 
-1.0
-1.1
-1.1
-1.1
+110
+117
+118
+129
+
+2.3
+2.4
+2.4
+2.6
+
+57
+58
+64
+64
+
+1.2
+1.2
+1.3
+1.3
 
 9
 9
@@ -23956,75 +32443,40 @@ CHF
 0.1
 0.1
 
-60
-60
-61
-67
+5001 – 5050
+5051 – 5100
+5101 – 5150
+5151 – 5200
 
-1.2
-1.2
-1.2
-1.3
+135
+137
+143
+144
 
-25
-25
-25
-31
+2.7
+2.7
+2.8
+2.8
 
-0.5
-0.5
-0.5
-0.6
-
-5
-5
-5
-5
-
-0.1
-0.1
-0.1
-0.1
-
-5
-5
-5
-5
-
-0.1
-0.1
-0.1
-0.1
-
-5
-5
-5
-5
-
-0.1
-0.1
-0.1
-0.1
-
-67
-73
-79
-80
+65
+71
+71
+77
 
 1.3
 1.4
+1.4
 1.5
-1.5
 
+25
+25
+30
 31
-31
-31
-37
 
+0.5
+0.5
 0.6
 0.6
-0.6
-0.7
 
 5
 5
@@ -24056,35 +32508,40 @@ CHF
 0.1
 0.1
 
-81
-87
-88
-94
+5201 – 5250
+5251 – 5300
+5301 – 5350
+5351 – 5400
+
+146
+152
+154
+161
+
+2.8
+2.9
+2.9
+3.0
+
+78
+84
+90
+91
 
 1.5
 1.6
-1.6
+1.7
 1.7
 
+31
+36
 37
-38
-44
-50
+37
 
+0.6
 0.7
 0.7
-0.8
-0.9
-
-5
-5
-5
-11
-
-0.1
-0.1
-0.1
-0.2
+0.7
 
 5
 5
@@ -24106,35 +32563,125 @@ CHF
 0.1
 0.1
 
-95
-102
-108
-109
+5
+5
+5
+5
 
-1.7
+0.1
+0.1
+0.1
+0.1
+
+5401 – 5450
+5451 – 5500
+5501 – 5550
+5551 – 5600
+
+162
+169
+171
+178
+
+3.0
+3.1
+3.1
+3.2
+
+97
+98
+104
+105
+
+1.8
 1.8
 1.9
 1.9
 
+37
+43
+49
 50
+
+0.7
+0.8
+0.9
+0.9
+
+5
+5
+5
+5
+
+0.1
+0.1
+0.1
+0.1
+
+5
+5
+5
+5
+
+0.1
+0.1
+0.1
+0.1
+
+5
+5
+5
+5
+
+0.1
+0.1
+0.1
+0.1
+
+5601 – 5650
+5651 – 5700
+5701 – 5750
+5751 – 5800
+
+185
+187
+194
+202
+
+3.3
+3.3
+3.4
+3.5
+
+112
+113
+120
+132
+
+2.0
+2.0
+2.1
+2.3
+
 56
-57
+56
+62
 63
 
-0.9
 1.0
 1.0
 1.1
+1.1
 
 11
-22
-22
+11
+11
 23
 
 0.2
+0.2
+0.2
 0.4
-0.4
-0.4
 
 5
 5
@@ -24156,25 +32703,62 @@ CHF
 0.1
 0.1
 
-31
+67
 
-BN
+HY
 BruttoMonatseinkommen
 (Bar- und Naturallohn einschliesslich
 sämtliche Zulagen wie Kinderzulagen
 und Nebenleistungen)
 
-32
+68
 
-VERHEIRATETE
-Alleinverdiener
-0 Kinder
+Ausgabe 2015
+Der Tarif H gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt
+lebende und verwitwete steuerpflichtige Personen, die mit Kindern
+im gleichen Haushalt zusammen leben (Alleinerziehende).
 
+HALBFAMILIEN
+Alleinerziehende
 1 Kind
 
-B0N
+2 Kinder
 
-B1N
+3 Kinder
+
+4 Kinder
+
+5 Kinder
+
+6 Kinder
+
+H1Y
+
+H2Y
+
+H3Y
+
+H4Y
+
+H5Y
+
+H6Y
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
 
 CHF
 
@@ -24189,239 +32773,35 @@ CHF
 5901 – 5950
 5951 – 6000
 
-256
-264
-272
-274
-
-4.4
-4.5
-4.6
-4.6
-
-174
-182
-183
-191
-
-3.0
-3.1
-3.1
-3.2
-
-6001 – 6050
-6051 – 6100
-6101 – 6150
-6151 – 6200
-
-283
-285
-294
-302
-
-4.7
-4.7
-4.8
-4.9
-
-192
-200
-202
-209
-
-3.2
-3.3
-3.3
-3.4
-
-6201 – 6250
-6251 – 6300
-6301 – 6350
-6351 – 6400
-
-305
-313
-322
-325
-
-4.9
-5.0
-5.1
-5.1
-
+203
 211
-219
+213
 221
-229
 
-3.4
-3.5
 3.5
 3.6
-
-6401 – 6450
-6451 – 6500
-6501 – 6550
-6551 – 6600
-
-334
-336
-345
-355
-
-5.2
-5.2
-5.3
-5.4
-
-237
-239
-247
-249
-
+3.6
 3.7
-3.7
-3.8
-3.8
 
-6601 – 6650
-6651 – 6700
-6701 – 6750
-6751 – 6800
+133
+141
+142
+149
 
-357
-367
-376
-379
+2.3
+2.4
+2.4
+2.5
 
-5.4
-5.5
-5.6
-5.6
+69
+70
+77
+77
 
-258
-260
-269
-271
-
-3.9
-3.9
-4.0
-4.0
-
-6801 – 6850
-6851 – 6900
-6901 – 6950
-6951 – 7000
-
-389
-398
-401
-411
-
-5.7
-5.8
-5.8
-5.9
-
-279
-288
-290
-299
-
-4.1
-4.2
-4.2
-4.3
-
-7001 – 7050
-7051 – 7100
-7101 – 7150
-7151 – 7200
-
-421
-431
-434
-444
-
-6.0
-6.1
-6.1
-6.2
-
-302
-311
-320
-322
-
-4.3
-4.4
-4.5
-4.5
-
-Ausgabe 2014
-
-Der Tarif B gilt für Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe
-leben und bei denen sich die Erwerbstätigkeit auf einen Ehegatten beschränkt.
-2 Kinder
-
-3 Kinder
-
-4 Kinder
-
-5 Kinder
-
-6 Kinder
-
-B2N
-
-B3N
-
-B4N
-
-B5N
-
-B6N
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-122
-123
-130
-131
-
-2.1
-2.1
-2.2
-2.2
-
-64
-64
-71
-71
-
-1.1
-1.1
 1.2
 1.2
+1.3
+1.3
 
 29
 29
@@ -24453,95 +32833,125 @@ CHF
 0.1
 0.1
 
-138
-139
-147
-148
+6001 – 6050
+6051 – 6100
+6101 – 6150
+6151 – 6200
 
-2.3
-2.3
-2.4
-2.4
+222
+230
+238
+240
 
-78
-85
-85
-92
+3.7
+3.8
+3.9
+3.9
 
-1.3
-1.4
+150
+157
+159
+166
+
+2.5
+2.6
+2.6
+2.7
+
+84
+91
+91
+98
+
 1.4
 1.5
-
-36
-36
-36
-49
-
-0.6
-0.6
-0.6
-0.8
-
-6
-6
-6
-6
-
-0.1
-0.1
-0.1
-0.1
-
-6
-6
-6
-6
-
-0.1
-0.1
-0.1
-0.1
-
-155
-156
-164
-165
-
-2.5
-2.5
-2.6
-2.6
-
-93
-100
-101
-108
-
 1.5
 1.6
+
+36
+36
+36
+43
+
+0.6
+0.6
+0.6
+0.7
+
+6
+6
+6
+6
+
+0.1
+0.1
+0.1
+0.1
+
+6
+6
+6
+6
+
+0.1
+0.1
+0.1
+0.1
+
+6201 – 6250
+6251 – 6300
+6301 – 6350
+6351 – 6400
+
+249
+251
+259
+261
+
+4.0
+4.0
+4.1
+4.1
+
+174
+175
+183
+184
+
+2.8
+2.8
+2.9
+2.9
+
+99
+106
+107
+114
+
 1.6
 1.7
+1.7
+1.8
 
-49
+43
 50
 56
 57
 
-0.8
+0.7
 0.8
 0.9
 0.9
 
 6
 6
-12
-25
+6
+6
 
 0.1
 0.1
-0.2
-0.4
+0.1
+0.1
 
 6
 6
@@ -24553,25 +32963,40 @@ CHF
 0.1
 0.1
 
-173
-174
-182
-184
+6401 – 6450
+6451 – 6500
+6501 – 6550
+6551 – 6600
 
-2.7
-2.7
-2.8
-2.8
+269
+278
+280
+289
 
-109
-123
-123
-131
+4.2
+4.3
+4.3
+4.4
 
-1.7
-1.9
-1.9
+192
+200
+202
+210
+
+3.0
+3.1
+3.1
+3.2
+
+115
+129
+137
+138
+
+1.8
 2.0
+2.1
+2.1
 
 64
 64
@@ -24583,15 +33008,15 @@ CHF
 1.0
 1.1
 
+12
 25
-25
-32
-32
+26
+26
 
+0.2
 0.4
 0.4
-0.5
-0.5
+0.4
 
 6
 6
@@ -24603,45 +33028,60 @@ CHF
 0.1
 0.1
 
-192
-193
-201
-203
+6601 – 6650
+6651 – 6700
+6701 – 6750
+6751 – 6800
 
-2.9
-2.9
-3.0
-3.0
+298
+307
+309
+318
 
-132
-133
-141
-142
+4.5
+4.6
+4.6
+4.7
 
-2.0
-2.0
-2.1
-2.1
+212
+220
+221
+230
+
+3.2
+3.3
+3.3
+3.4
+
+145
+146
+147
+155
+
+2.2
+2.2
+2.2
+2.3
 
 72
 80
-80
+87
 88
 
 1.1
 1.2
-1.2
+1.3
 1.3
 
 33
 33
-40
-40
+33
+33
 
 0.5
 0.5
-0.6
-0.6
+0.5
+0.5
 
 6
 6
@@ -24653,45 +33093,60 @@ CHF
 0.1
 0.1
 
-211
-213
-221
-223
+6801 – 6850
+6851 – 6900
+6901 – 6950
+6951 – 7000
 
-3.1
-3.1
-3.2
-3.2
+327
+330
+339
+348
 
-150
-151
-159
-160
+4.8
+4.8
+4.9
+5.0
 
-2.2
-2.2
+232
+240
+242
+251
+
+3.4
+3.5
+3.5
+3.6
+
+156
+165
+173
+174
+
 2.3
-2.3
+2.4
+2.5
+2.5
 
-88
+95
 96
 96
 104
 
-1.3
+1.4
 1.4
 1.4
 1.5
 
-47
+40
+41
+41
 48
-55
-55
 
+0.6
+0.6
+0.6
 0.7
-0.7
-0.8
-0.8
 
 6
 6
@@ -24703,75 +33158,127 @@ CHF
 0.1
 0.1
 
-231
-233
-242
-243
+7001 – 7050
+7051 – 7100
+7101 – 7150
+7151 – 7200
 
-3.3
-3.3
-3.4
-3.4
+351
+360
+370
+373
 
-168
-169
-178
-179
+5.0
+5.1
+5.2
+5.2
 
-2.4
-2.4
-2.5
-2.5
+252
+261
+270
+272
+
+3.6
+3.7
+3.8
+3.8
+
+182
+183
+192
+193
+
+2.6
+2.6
+2.7
+2.7
 
 105
 113
-121
+114
 121
 
 1.5
 1.6
-1.7
+1.6
 1.7
 
 56
-63
-64
+56
+57
 64
 
 0.8
+0.8
+0.8
 0.9
-0.9
-0.9
 
-21
-28
-28
-28
+7
+7
+7
+14
 
-0.3
-0.4
-0.4
-0.4
+0.1
+0.1
+0.1
+0.2
 
-33
+69
 
-BN
+HY
 BruttoMonatseinkommen
 (Bar- und Naturallohn einschliesslich
 sämtliche Zulagen wie Kinderzulagen
 und Nebenleistungen)
 
-34
+70
 
-VERHEIRATETE
-Alleinverdiener
-0 Kinder
+Ausgabe 2015
+Der Tarif H gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt
+lebende und verwitwete steuerpflichtige Personen, die mit Kindern
+im gleichen Haushalt zusammen leben (Alleinerziehende).
 
+HALBFAMILIEN
+Alleinerziehende
 1 Kind
 
-B0N
+2 Kinder
 
-B1N
+3 Kinder
+
+4 Kinder
+
+5 Kinder
+
+6 Kinder
+
+H1Y
+
+H2Y
+
+H3Y
+
+H4Y
+
+H5Y
+
+H6Y
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
 
 CHF
 
@@ -24786,449 +33293,305 @@ CHF
 7301 – 7350
 7351 – 7400
 
-447
-458
-468
-472
+382
+392
+395
+405
 
-6.2
-6.3
-6.4
-6.4
+5.3
+5.4
+5.4
+5.5
 
-332
-334
-344
-354
+281
+283
+293
+295
 
-4.6
-4.6
-4.7
-4.8
+3.9
+3.9
+4.0
+4.0
+
+202
+203
+212
+213
+
+2.8
+2.8
+2.9
+2.9
+
+130
+138
+139
+147
+
+1.8
+1.9
+1.9
+2.0
+
+65
+72
+73
+73
+
+0.9
+1.0
+1.0
+1.0
+
+21
+29
+29
+29
+
+0.3
+0.4
+0.4
+0.4
 
 7401 – 7450
 7451 – 7500
 7501 – 7550
 7551 – 7600
 
-482
-493
-496
-507
+408
+418
+428
+431
 
-6.5
-6.6
-6.6
-6.7
+5.5
+5.6
+5.7
+5.7
 
-356
-366
-376
-378
+304
+306
+316
+325
 
-4.8
-4.9
-5.0
-5.0
+4.1
+4.1
+4.2
+4.3
+
+222
+224
+233
+234
+
+3.0
+3.0
+3.1
+3.1
+
+148
+149
+158
+166
+
+2.0
+2.0
+2.1
+2.2
+
+81
+89
+90
+90
+
+1.1
+1.2
+1.2
+1.2
+
+37
+37
+37
+37
+
+0.5
+0.5
+0.5
+0.5
 
 7601 – 7650
 7651 – 7700
 7701 – 7750
 7751 – 7800
 
-510
-521
-533
-536
+442
+452
+455
+466
 
-6.7
-6.8
-6.9
-6.9
+5.8
+5.9
+5.9
+6.0
 
-388
-399
-409
-412
+327
+337
+339
+349
 
-5.1
-5.2
-5.3
-5.3
+4.3
+4.4
+4.4
+4.5
+
+244
+245
+254
+256
+
+3.2
+3.2
+3.3
+3.3
+
+167
+176
+177
+186
+
+2.2
+2.3
+2.3
+2.4
+
+99
+99
+108
+108
+
+1.3
+1.3
+1.4
+1.4
+
+45
+46
+54
+54
+
+0.6
+0.6
+0.7
+0.7
 
 7801 – 7850
 7851 – 7900
 7901 – 7950
 7951 – 8000
 
-547
-551
-562
-566
+477
+480
+491
+502
 
-7.0
-7.0
-7.1
-7.1
+6.1
+6.1
+6.2
+6.3
 
-422
-425
-435
-446
+352
+362
+364
+374
 
-5.4
-5.4
-5.5
-5.6
+4.5
+4.6
+4.6
+4.7
+
+266
+267
+277
+287
+
+3.4
+3.4
+3.5
+3.6
+
+187
+196
+198
+207
+
+2.4
+2.5
+2.5
+2.6
+
+117
+118
+134
+135
+
+1.5
+1.5
+1.7
+1.7
+
+62
+63
+63
+71
+
+0.8
+0.8
+0.8
+0.9
 
 8001 – 8050
 8051 – 8100
 8101 – 8150
 8151 – 8200
 
-577
-581
-593
-596
-
-7.2
-7.2
-7.3
-7.3
-
-449
-460
-471
-474
-
-5.6
-5.7
-5.8
-5.8
-
-8201 – 8250
-8251 – 8300
-8301 – 8350
-8351 – 8400
-
-608
-612
-624
-636
-
-7.4
-7.4
-7.5
-7.6
-
-485
-488
-499
-502
-
-5.9
-5.9
-6.0
-6.0
-
-8401 – 8450
-8451 – 8500
-8501 – 8550
-8551 – 8600
-
-640
-652
-656
-668
-
-7.6
-7.7
-7.7
-7.8
-
-513
-525
+505
+516
 528
-540
+531
 
-6.1
-6.2
-6.2
 6.3
+6.4
+6.5
+6.5
 
-Ausgabe 2014
+377
+387
+390
+392
 
-Der Tarif B gilt für Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe
-leben und bei denen sich die Erwerbstätigkeit auf einen Ehegatten beschränkt.
-2 Kinder
+4.7
+4.8
+4.8
+4.8
 
-3 Kinder
+288
+298
+300
+310
 
-4 Kinder
-
-5 Kinder
-
-6 Kinder
-
-B2N
-
-B3N
-
-B4N
-
-B5N
-
-B6N
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-252
-254
-263
-265
-
-3.5
-3.5
 3.6
-3.6
-
-187
-189
-197
-199
-
-2.6
-2.6
-2.7
-2.7
-
-130
-130
-139
-140
-
-1.8
-1.8
-1.9
-1.9
-
-72
-72
-80
-81
-
-1.0
-1.0
-1.1
-1.1
-
-28
-36
-36
-36
-
-0.4
-0.5
-0.5
-0.5
-
-274
-276
-285
-287
-
 3.7
 3.7
 3.8
-3.8
 
-207
-209
-210
+208
+218
 219
+220
 
-2.8
-2.8
-2.8
-2.9
-
-141
-149
-150
-159
-
-1.9
-2.0
-2.0
-2.1
-
-89
-89
-97
-98
-
-1.2
-1.2
-1.3
-1.3
-
-37
-44
-52
-53
-
-0.5
-0.6
-0.7
-0.7
-
-297
-299
-309
-311
-
-3.9
-3.9
-4.0
-4.0
-
-221
-230
-231
-241
-
-2.9
-3.0
-3.0
-3.1
-
-160
-168
-169
-178
-
-2.1
-2.2
-2.2
-2.3
-
-99
-107
-108
-124
-
-1.3
-1.4
-1.4
-1.6
-
-53
-61
-61
-62
-
-0.7
-0.8
-0.8
-0.8
-
-320
-322
-332
-334
-
-4.1
-4.1
-4.2
-4.2
-
-242
-252
-253
-263
-
-3.1
-3.2
-3.2
-3.3
-
-179
-189
-190
-191
-
-2.3
-2.4
-2.4
-2.4
-
-125
-126
-134
-135
-
-1.6
-1.6
-1.7
-1.7
-
-70
-70
-71
-79
-
-0.9
-0.9
-0.9
-1.0
-
-345
-347
-357
-359
-
-4.3
-4.3
-4.4
-4.4
-
-264
-274
-276
-286
-
-3.3
-3.4
-3.4
-3.5
-
-200
-201
-211
-212
-
-2.5
-2.5
 2.6
-2.6
+2.7
+2.7
+2.7
 
 136
 145
@@ -25240,95 +33603,125 @@ CHF
 1.8
 1.9
 
-80
-88
-89
+72
+72
+81
 89
 
+0.9
+0.9
 1.0
 1.1
-1.1
-1.1
 
-370
-372
-382
-385
+8201 – 8250
+8251 – 8300
+8301 – 8350
+8351 – 8400
 
-4.5
-4.5
-4.6
-4.6
+542
+554
+557
+569
 
-287
-297
-299
-309
+6.6
+6.7
+6.7
+6.8
 
-3.5
-3.6
-3.6
-3.7
+403
+405
+416
+427
 
-222
-223
-224
-234
+4.9
+4.9
+5.0
+5.1
 
-2.7
-2.7
-2.7
+312
+322
+324
+335
+
+3.8
+3.9
+3.9
+4.0
+
+230
+231
+241
+242
+
 2.8
+2.8
+2.9
+2.9
 
 156
-165
+157
 166
 167
 
 1.9
-2.0
+1.9
 2.0
 2.0
 
-98
+90
+91
 99
-108
-108
+100
 
+1.1
+1.1
 1.2
 1.2
-1.3
-1.3
 
-395
-406
-409
-411
+8401 – 8450
+8451 – 8500
+8501 – 8550
+8551 – 8600
 
-4.7
-4.8
-4.8
-4.8
+581
+584
+596
+600
 
-311
-322
-323
-325
+6.9
+6.9
+7.0
+7.0
 
-3.7
-3.8
-3.8
-3.8
+438
+440
+451
+463
 
-244
-245
-247
-257
+5.2
+5.2
+5.3
+5.4
 
-2.9
-2.9
-2.9
+337
+347
+349
+360
+
+4.0
+4.1
+4.1
+4.2
+
+252
+254
+264
+265
+
 3.0
+3.0
+3.1
+3.1
 
 176
 177
@@ -25340,35 +33733,72 @@ CHF
 2.2
 2.2
 
-117
-127
-127
-128
+109
+110
+110
+120
 
+1.3
+1.3
+1.3
 1.4
-1.5
-1.5
-1.5
 
-35
+71
 
-BN
+HY
 BruttoMonatseinkommen
 (Bar- und Naturallohn einschliesslich
 sämtliche Zulagen wie Kinderzulagen
 und Nebenleistungen)
 
-36
+72
 
-VERHEIRATETE
-Alleinverdiener
-0 Kinder
+Ausgabe 2015
+Der Tarif H gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt
+lebende und verwitwete steuerpflichtige Personen, die mit Kindern
+im gleichen Haushalt zusammen leben (Alleinerziehende).
 
+HALBFAMILIEN
+Alleinerziehende
 1 Kind
 
-B0N
+2 Kinder
 
-B1N
+3 Kinder
+
+4 Kinder
+
+5 Kinder
+
+6 Kinder
+
+H1Y
+
+H2Y
+
+H3Y
+
+H4Y
+
+H5Y
+
+H6Y
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
 
 CHF
 
@@ -25383,8499 +33813,155 @@ CHF
 8701 – 8750
 8751 – 8800
 
-681
-685
-698
-702
-
-7.9
-7.9
-8.0
-8.0
-
-543
-555
-558
-570
-
-6.3
-6.4
-6.4
-6.5
-
-8801 – 8850
-8851 – 8900
-8901 – 8950
-8951 – 9000
-
-714
-727
-731
-744
-
-8.1
-8.2
-8.2
-8.3
-
-573
-585
-589
-601
-
-6.5
-6.6
-6.6
-6.7
-
-9001 – 9050
-9051 – 9100
-9101 – 9150
-9151 – 9200
-
-749
-762
-766
-779
-
-8.3
-8.4
-8.4
-8.5
-
-613
-617
-629
-633
-
-6.8
-6.8
-6.9
-6.9
-
-9201 – 9250
-9251 – 9300
-9301 – 9350
-9351 – 9400
-
-784
-797
-811
-815
-
-8.5
-8.6
-8.7
-8.7
-
-645
-658
-662
-675
-
-7.0
-7.1
-7.1
-7.2
-
-9401 – 9450
-9451 – 9500
-9501 – 9550
-9551 – 9600
-
-819
-833
-838
-852
-
-8.7
-8.8
-8.8
-8.9
-
-678
-691
-695
-708
-
-7.2
-7.3
-7.3
-7.4
-
-9601 – 9650
-9651 – 9700
-9701 – 9750
-9751 – 9800
-
-856
-870
-875
-889
-
-8.9
-9.0
-9.0
-9.1
-
-721
-725
-739
-742
-
-7.5
-7.5
-7.6
-7.6
-
-9801 – 9850
-9851 – 9900
-9901 – 9950
-9951 – 10000
-
-894
-908
-913
-927
-
-9.1
-9.2
-9.2
-9.3
-
-756
-760
-774
-778
-
-7.7
-7.7
-7.8
-7.8
-
-Ausgabe 2014
-
-Der Tarif B gilt für Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe
-leben und bei denen sich die Erwerbstätigkeit auf einen Ehegatten beschränkt.
-2 Kinder
-
-3 Kinder
-
-4 Kinder
-
-5 Kinder
-
-6 Kinder
-
-B2N
-
-B3N
-
-B4N
-
-B5N
-
-B6N
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-422
-425
-436
-447
-
-4.9
-4.9
-5.0
-5.1
-
-336
-347
-349
-359
-
-3.9
-4.0
-4.0
-4.1
-
-258
-268
-270
-280
-
-3.0
-3.1
-3.1
-3.2
-
-198
-199
-200
-210
-
-2.3
-2.3
-2.3
-2.4
-
-138
-138
-139
-149
-
-1.6
-1.6
-1.6
-1.7
-
-450
-461
-473
-475
-
-5.1
-5.2
-5.3
-5.3
-
-361
-372
-374
-385
-
-4.1
-4.2
-4.2
-4.3
-
-282
-292
-294
-305
-
-3.2
-3.3
-3.3
-3.4
-
-211
-221
-223
-224
-
-2.4
-2.5
-2.5
-2.5
-
-150
-159
-160
-170
-
-1.7
-1.8
-1.8
-1.9
-
-487
-490
-501
-504
-
-5.4
-5.4
-5.5
-5.5
-
-388
-399
-401
-412
-
-4.3
-4.4
-4.4
-4.5
-
-306
-308
-319
-321
-
-3.4
-3.4
-3.5
-3.5
-
-234
-235
-246
-247
-
-2.6
-2.6
-2.7
-2.7
-
-171
-172
-182
-183
-
-1.9
-1.9
-2.0
-2.0
-
-516
-519
-531
-534
-
-5.6
-5.6
-5.7
-5.7
-
-415
-417
-428
-431
-
-4.5
-4.5
-4.6
-4.6
-
-332
-333
-345
-346
-
-3.6
-3.6
-3.7
-3.7
-
-258
-259
-270
-271
-
-2.8
-2.8
-2.9
-2.9
-
-193
-194
-195
-206
-
-2.1
-2.1
-2.1
-2.2
-
-546
-549
-561
-574
-
-5.8
-5.8
-5.9
-6.0
-
-442
-445
-457
-459
-
-4.7
-4.7
-4.8
-4.8
-
-358
-360
-371
-373
-
-3.8
-3.8
-3.9
-3.9
-
-282
-284
-285
-296
-
-3.0
-3.0
-3.0
-3.1
-
-207
-217
-219
-220
-
-2.2
-2.3
-2.3
-2.3
-
-577
-590
-593
-606
-
-6.0
-6.1
-6.1
-6.2
-
-471
-474
-476
-488
-
-4.9
-4.9
-4.9
-5.0
-
-385
-387
-398
-400
-
-4.0
-4.0
-4.1
-4.1
-
-298
-309
-311
-322
-
-3.1
-3.2
-3.2
-3.3
-
-231
-232
-243
-244
-
-2.4
-2.4
-2.5
-2.5
-
-618
-622
-635
-638
-
-6.3
-6.3
-6.4
-6.4
-
-491
-503
-506
-508
-
-5.0
-5.1
-5.1
-5.1
-
-412
-414
-416
-428
-
-4.2
-4.2
-4.2
-4.3
-
-324
-325
-337
-339
-
-3.3
-3.3
-3.4
-3.4
-
-255
-256
-258
-269
-
-2.6
-2.6
-2.6
-2.7
-
-37
-
-BN
-BruttoMonatseinkommen
-(Bar- und Naturallohn einschliesslich
-sämtliche Zulagen wie Kinderzulagen
-und Nebenleistungen)
-
-VERHEIRATETE
-Alleinverdiener
-0 Kinder
-
-1 Kind
-
-B0N
-
-B1N
-
-CHF
-
-38
-
-%
-
-CHF
-
-%
-
-10001 – 10500
-10501 – 11000
-11001 – 11500
-11501 – 12000
-
-9.6
-10.1
-10.6
-11.1
-
-8.1
-8.6
-9.2
-9.7
-
-12001 – 12500
-12501 – 13000
-13001 – 13500
-13501 – 14000
-
-11.5
-12.0
-12.4
-12.9
-
-10.2
-10.7
-11.1
-11.6
-
-14001 – 14500
-14501 – 15000
-15001 – 15500
-15501 – 16000
-
-13.3
-13.8
-14.3
-14.7
-
-12.0
-12.5
-12.9
-13.4
-
-16001 – 16500
-16501 – 17000
-17001 – 17500
-17501 – 18000
-
-15.2
-15.6
-16.0
-16.4
-
-13.9
-14.3
-14.8
-15.2
-
-18001 – 18500
-18501 – 19000
-19001 – 19500
-19501 – 20000
-
-16.7
-17.1
-17.5
-17.8
-
-15.6
-16.0
-16.3
-16.7
-
-20001 – 20500
-20501 – 21000
-21001 – 21500
-21501 – 22000
-
-18.1
-18.4
-18.7
-18.9
-
-17.0
-17.3
-17.6
-17.9
-
-22001 – 22500
-22501 – 23000
-23001 – 23500
-23501 – 24000
-
-19.2
-19.4
-19.7
-19.9
-
-18.2
-18.5
-18.7
-19.0
-
-Ausgabe 2014
-
-Der Tarif B gilt für Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe
-leben und bei denen sich die Erwerbstätigkeit auf einen Ehegatten beschränkt.
-2 Kinder
-
-3 Kinder
-
-4 Kinder
-
-5 Kinder
-
-6 Kinder
-
-B2N
-
-B3N
-
-B4N
-
-B5N
-
-B6N
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-6.7
-7.3
-7.8
-8.3
-
-5.4
-6.0
-6.5
-7.0
-
-4.5
-4.9
-5.4
-5.8
-
-3.7
-4.1
-4.5
-5.0
-
-2.9
-3.3
-3.8
-4.2
-
-8.9
-9.4
-9.8
-10.3
-
-7.6
-8.1
-8.6
-9.1
-
-6.4
-6.9
-7.4
-7.9
-
-5.4
-5.8
-6.2
-6.8
-
-4.6
-5.0
-5.4
-5.8
-
-10.8
-11.2
-11.7
-12.1
-
-9.6
-10.0
-10.5
-10.9
-
-8.4
-8.9
-9.3
-9.8
-
-7.3
-7.8
-8.2
-8.7
-
-6.2
-6.7
-7.2
-7.6
-
-12.6
-13.1
-13.6
-14.0
-
-11.4
-11.8
-12.3
-12.8
-
-10.2
-10.7
-11.1
-11.6
-
-9.1
-9.6
-10.0
-10.5
-
-8.1
-8.5
-9.0
-9.4
-
-14.4
-14.8
-15.2
-15.6
-
-13.2
-13.7
-14.1
-14.5
-
-12.1
-12.6
-13.0
-13.4
-
-10.9
-11.4
-11.9
-12.3
-
-9.9
-10.3
-10.8
-11.2
-
-15.9
-16.3
-16.6
-16.9
-
-14.9
-15.2
-15.6
-15.9
-
-13.8
-14.2
-14.5
-14.9
-
-12.8
-13.2
-13.5
-13.9
-
-11.7
-12.1
-12.5
-12.9
-
-17.2
-17.5
-17.8
-18.1
-
-16.2
-16.6
-16.8
-17.1
-
-15.3
-15.6
-15.9
-16.2
-
-14.3
-14.6
-15.0
-15.3
-
-13.3
-13.7
-14.0
-14.4
-
-39
-
-BN
-BruttoMonatseinkommen
-(Bar- und Naturallohn einschliesslich
-sämtliche Zulagen wie Kinderzulagen
-und Nebenleistungen)
-
-VERHEIRATETE
-Alleinverdiener
-0 Kinder
-
-1 Kind
-
-B0N
-
-B1N
-
-CHF
-
-40
-
-%
-
-CHF
-
-%
-
-24001 – 24500
-24501 – 25000
-25001 – 25500
-25501 – 26000
-
-20.1
-20.3
-20.5
-20.7
-
-19.2
-19.4
-19.7
-19.9
-
-26001 – 26500
-26501 – 27000
-27001 – 27500
-27501 – 28000
-
-20.9
-21.1
-21.3
-21.4
-
-20.1
-20.3
-20.4
-20.6
-
-28001 – 28500
-28501 – 29000
-29001 – 29500
-29501 – 30000
-
-21.6
-21.7
-21.9
-22.1
-
-20.8
-21.0
-21.1
-21.3
-
-Ausgabe 2014
-
-Der Tarif B gilt für Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe
-leben und bei denen sich die Erwerbstätigkeit auf einen Ehegatten beschränkt.
-2 Kinder
-
-3 Kinder
-
-4 Kinder
-
-5 Kinder
-
-6 Kinder
-
-B2N
-
-B3N
-
-B4N
-
-B5N
-
-B6N
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-18.3
-18.6
-18.8
-19.0
-
-17.4
-17.7
-17.9
-18.2
-
-16.5
-16.8
-17.1
-17.3
-
-15.6
-15.9
-16.2
-16.5
-
-14.7
-15.0
-15.3
-15.6
-
-19.2
-19.4
-19.6
-19.8
-
-18.4
-18.6
-18.8
-19.0
-
-17.6
-17.8
-18.0
-18.3
-
-16.7
-17.0
-17.2
-17.5
-
-15.9
-16.2
-16.4
-16.7
-
-20.0
-20.2
-20.4
-20.6
-
-19.3
-19.4
-19.6
-19.8
-
-18.5
-18.7
-18.9
-19.1
-
-17.7
-17.9
-18.1
-18.3
-
-16.9
-17.2
-17.4
-17.6
-
-41
-
-CN
-BruttoMonatseinkommen
-(Bar- und Naturallohn einschliesslich
-sämtliche Zulagen wie Kinderzulagen
-und Nebenleistungen)
-
-VERHEIRATETE
-Doppelverdiener
-0 Kinder
-
-1 Kind
-
-C0N
-
-C1N
-
-CHF
-
-42
-
-%
-
-CHF
-
-0 – 250
-251 – 300
-301 – 350
-351 – 400
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-401 – 450
-451 – 500
-501 – 550
-551 – 600
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-601 – 650
-651 – 700
-701 – 750
-751 – 800
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-801 – 850
-851 – 900
-901 – 950
-951 – 1000
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-1001 – 1050
-1051 – 1100
-1101 – 1150
-1151 – 1200
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-1201 – 1250
-1251 – 1300
-1301 – 1350
-1351 – 1400
-
-2
-3
-3
-5
-
-0.3
-0.3
-0.4
-
-2
-2
-2
-2
-
-1401 – 1450
-1451 – 1500
-1501 – 1550
-1551 – 1600
-
-12
-13
-15
-17
-
-0.9
-0.9
-1.0
-1.1
-
-2
-2
-3
-3
-
-%
-
-0.2
-0.2
-
-Ausgabe 2014
-Der Tarif C gilt für Ehepaare, die in rechtlich und tatsächlich ungetrennter
-Ehe leben, und bei welchen beide Ehegatten erwerbstätig sind. Der Tarif C
-wird auch angewandt bei eingetragenen Partnerschaften.
-2 Kinder
-
-3 Kinder
-
-4 Kinder
-
-5 Kinder
-
-6 Kinder
-
-C2N
-
-C3N
-
-C4N
-
-C5N
-
-C6N
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-%
-
-43
-
-CN
-BruttoMonatseinkommen
-(Bar- und Naturallohn einschliesslich
-sämtliche Zulagen wie Kinderzulagen
-und Nebenleistungen)
-
-44
-
-VERHEIRATETE
-Doppelverdiener
-0 Kinder
-
-1 Kind
-
-C0N
-
-C1N
-
-CHF
-
-%
-
-CHF
-
-%
-
-1601 – 1650
-1651 – 1700
-1701 – 1750
-1751 – 1800
-
-19
-23
-25
-30
-
-1.2
-1.4
-1.5
-1.7
-
-4
-5
-5
-12
-
-0.3
-0.3
-0.3
-0.7
-
-1801 – 1850
-1851 – 1900
-1901 – 1950
-1951 – 2000
-
-31
-33
-36
-41
-
-1.7
-1.8
-1.9
-2.1
-
-14
-16
-17
-19
-
-0.8
-0.9
-0.9
-1.0
-
-2001 – 2050
-2051 – 2100
-2101 – 2150
-2151 – 2200
-
-44
-47
-51
-54
-
-2.2
-2.3
-2.4
-2.5
-
-20
-24
-27
-30
-
-1.0
-1.2
-1.3
-1.4
-
-2201 – 2250
-2251 – 2300
-2301 – 2350
-2351 – 2400
-
-60
-63
-67
-71
-
-2.7
-2.8
-2.9
-3.0
-
-33
-34
-39
-42
-
-1.5
-1.5
-1.7
-1.8
-
-2401 – 2450
-2451 – 2500
-2501 – 2550
-2551 – 2600
-
-75
-79
-83
-87
-
-3.1
-3.2
-3.3
-3.4
-
-46
-49
-53
-56
-
-1.9
-2.0
-2.1
-2.2
-
-2601 – 2650
-2651 – 2700
-2701 – 2750
-2751 – 2800
-
-91
-93
-98
-102
-
-3.5
-3.5
-3.6
-3.7
-
-63
-66
-68
-72
-
-2.4
-2.5
-2.5
-2.6
-
-2801 – 2850
-2851 – 2900
-2901 – 2950
-2951 – 3000
-
-107
-112
-117
-121
-
-3.8
-3.9
-4.0
-4.1
-
-76
-80
-84
-89
-
-2.7
-2.8
-2.9
-3.0
-
-Ausgabe 2014
-Der Tarif C gilt für Ehepaare, die in rechtlich und tatsächlich ungetrennter
-Ehe leben, und bei welchen beide Ehegatten erwerbstätig sind. Der Tarif C
-wird auch angewandt bei eingetragenen Partnerschaften.
-2 Kinder
-
-3 Kinder
-
-4 Kinder
-
-5 Kinder
-
-6 Kinder
-
-C2N
-
-C3N
-
-C4N
-
-C5N
-
-C6N
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-3
-3
-
-0.2
-0.2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-4
-6
-6
-13
-
-0.2
-0.3
-0.3
-0.6
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-15
-15
-18
-19
-
-0.7
-0.7
-0.8
-0.8
-
-2
-2
-4
-4
-
-0.2
-0.2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-24
-27
-30
-30
-
-1.0
-1.1
-1.2
-1.2
-
-4
-4
-12
-15
-
-0.2
-0.2
-0.5
-0.6
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-34
-37
-40
-44
-
-1.3
-1.4
-1.5
-1.6
-
-15
-18
-19
-19
-
-0.6
-0.7
-0.7
-0.7
-
-2
-2
-2
-5
-
-0.2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-48
-51
-52
-59
-
-1.7
-1.8
-1.8
-2.0
-
-25
-28
-29
-32
-
-0.9
-1.0
-1.0
-1.1
-
-5
-5
-14
-14
-
-0.2
-0.2
-0.5
-0.5
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-%
-
-45
-
-CN
-BruttoMonatseinkommen
-(Bar- und Naturallohn einschliesslich
-sämtliche Zulagen wie Kinderzulagen
-und Nebenleistungen)
-
-46
-
-VERHEIRATETE
-Doppelverdiener
-0 Kinder
-
-1 Kind
-
-C0N
-
-C1N
-
-CHF
-
-%
-
-CHF
-
-%
-
-3001 – 3050
-3051 – 3100
-3101 – 3150
-3151 – 3200
-
-127
-129
-137
-142
-
-4.2
-4.2
-4.4
-4.5
-
-93
-95
-100
-104
-
-3.1
-3.1
-3.2
-3.3
-
-3201 – 3250
-3251 – 3300
-3301 – 3350
-3351 – 3400
-
-148
-153
-159
-165
-
-4.6
-4.7
-4.8
-4.9
-
-109
-114
-119
-121
-
-3.4
-3.5
-3.6
-3.6
-
-3401 – 3450
-3451 – 3500
-3501 – 3550
-3551 – 3600
-
-167
-173
-179
-185
-
-4.9
-5.0
-5.1
-5.2
-
-126
-132
-137
-143
-
-3.7
-3.8
-3.9
-4.0
-
-3601 – 3650
-3651 – 3700
-3701 – 3750
-3751 – 3800
-
-192
-198
-204
-211
-
-5.3
-5.4
-5.5
-5.6
-
-148
-150
-156
-162
-
-4.1
-4.1
-4.2
-4.3
-
-3801 – 3850
-3851 – 3900
-3901 – 3950
-3951 – 4000
-
-218
-224
-231
-234
-
-5.7
-5.8
-5.9
-5.9
-
-168
-174
-176
-182
-
-4.4
-4.5
-4.5
-4.6
-
-4001 – 4050
-4051 – 4100
-4101 – 4150
-4151 – 4200
-
-241
-248
-255
-263
-
-6.0
-6.1
-6.2
-6.3
-
-189
-195
-202
-204
-
-4.7
-4.8
-4.9
-4.9
-
-4201 – 4250
-4251 – 4300
-4301 – 4350
-4351 – 4400
-
-270
-273
-281
-288
-
-6.4
-6.4
-6.5
-6.6
-
-211
-218
-220
-227
-
-5.0
-5.1
-5.1
-5.2
-
-Ausgabe 2014
-Der Tarif C gilt für Ehepaare, die in rechtlich und tatsächlich ungetrennter
-Ehe leben, und bei welchen beide Ehegatten erwerbstätig sind. Der Tarif C
-wird auch angewandt bei eingetragenen Partnerschaften.
-2 Kinder
-
-3 Kinder
-
-4 Kinder
-
-5 Kinder
-
-6 Kinder
-
-C2N
-
-C3N
-
-C4N
-
-C5N
-
-C6N
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-63
-67
-71
-73
-
-2.1
-2.2
-2.3
-2.3
-
-36
-39
-43
-44
-
-1.2
-1.3
-1.4
-1.4
-
-15
-18
-18
-25
-
-0.5
-0.6
-0.6
-0.8
-
-3
-3
-3
-6
-
-0.1
-0.1
-0.1
-0.2
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-77
-81
-86
-91
-
-2.4
-2.5
-2.6
-2.7
-
-48
-52
-56
-60
-
-1.5
-1.6
-1.7
-1.8
-
-25
-29
-29
-33
-
-0.8
-0.9
-0.9
-1.0
-
-6
-13
-13
-16
-
-0.2
-0.4
-0.4
-0.5
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-95
-97
-102
-107
-
-2.8
-2.8
-2.9
-3.0
-
-65
-69
-70
-75
-
-1.9
-2.0
-2.0
-2.1
-
-37
-41
-42
-46
-
-1.1
-1.2
-1.2
-1.3
-
-17
-17
-21
-25
-
-0.5
-0.5
-0.6
-0.7
-
-3
-3
-3
-7
-
-0.1
-0.1
-0.1
-0.2
-
-112
-113
-119
-124
-
-3.1
-3.1
-3.2
-3.3
-
-79
-84
-89
-90
-
-2.2
-2.3
-2.4
-2.4
-
-50
-55
-59
-64
-
-1.4
-1.5
-1.6
-1.7
-
-29
-29
-33
-33
-
-0.8
-0.8
-0.9
-0.9
-
-7
-14
-14
-15
-
-0.2
-0.4
-0.4
-0.4
-
-130
-135
-141
-143
-
-3.4
-3.5
-3.6
-3.6
-
-95
-100
-105
-107
-
-2.5
-2.6
-2.7
-2.7
-
-65
-69
-74
-79
-
-1.7
-1.8
-1.9
-2.0
-
-38
-42
-47
-47
-
-1.0
-1.1
-1.2
-1.2
-
-19
-19
-23
-27
-
-0.5
-0.5
-0.6
-0.7
-
-148
-154
-160
-162
-
-3.7
-3.8
-3.9
-3.9
-
-112
-118
-123
-125
-
-2.8
-2.9
-3.0
-3.0
-
-80
-85
-90
-91
-
-2.0
-2.1
-2.2
-2.2
-
-52
-52
-61
-62
-
-1.3
-1.3
-1.5
-1.5
-
-28
-32
-33
-33
-
-0.7
-0.8
-0.8
-0.8
-
-169
-175
-181
-183
-
-4.0
-4.1
-4.2
-4.2
-
-130
-136
-142
-144
-
-3.1
-3.2
-3.3
-3.3
-
-97
-102
-103
-109
-
-2.3
-2.4
-2.4
-2.5
-
-67
-72
-73
-78
-
-1.6
-1.7
-1.7
-1.8
-
-42
-42
-47
-48
-
-1.0
-1.0
-1.1
-1.1
-
-47
-
-CN
-BruttoMonatseinkommen
-(Bar- und Naturallohn einschliesslich
-sämtliche Zulagen wie Kinderzulagen
-und Nebenleistungen)
-
-48
-
-VERHEIRATETE
-Doppelverdiener
-0 Kinder
-
-1 Kind
-
-C0N
-
-C1N
-
-CHF
-
-%
-
-CHF
-
-%
-
-4401 – 4450
-4451 – 4500
-4501 – 4550
-4551 – 4600
-
-296
-304
-312
-320
-
-6.7
-6.8
-6.9
-7.0
-
-234
-241
-248
-256
-
-5.3
-5.4
-5.5
-5.6
-
-4601 – 4650
-4651 – 4700
-4701 – 4750
-4751 – 4800
-
-328
-336
-344
-348
-
-7.1
-7.2
-7.3
-7.3
-
-263
-266
-274
-281
-
-5.7
-5.7
-5.8
-5.9
-
-4801 – 4850
-4851 – 4900
-4901 – 4950
-4951 – 5000
-
-357
-365
-374
-383
-
-7.4
-7.5
-7.6
-7.7
-
-289
-297
-305
-313
-
-6.0
-6.1
-6.2
-6.3
-
-5001 – 5050
-5051 – 5100
-5101 – 5150
-5151 – 5200
-
-386
-395
-404
-414
-
-7.7
-7.8
-7.9
-8.0
-
-321
-329
-338
-341
-
-6.4
-6.5
-6.6
-6.6
-
-5201 – 5250
-5251 – 5300
-5301 – 5350
-5351 – 5400
-
-423
-427
-436
-446
-
-8.1
-8.1
-8.2
-8.3
-
-350
-358
-367
-376
-
-6.7
-6.8
-6.9
-7.0
-
-5401 – 5450
-5451 – 5500
-5501 – 5550
-5551 – 5600
-
-455
-459
-469
-473
-
-8.4
-8.4
-8.5
-8.5
-
-385
-388
-397
-401
-
-7.1
-7.1
-7.2
-7.2
-
-5601 – 5650
-5651 – 5700
-5701 – 5750
-5751 – 5800
-
-483
-493
-498
-508
-
-8.6
-8.7
-8.7
-8.8
-
-410
-419
-423
-433
-
-7.3
-7.4
-7.4
-7.5
-
-Ausgabe 2014
-Der Tarif C gilt für Ehepaare, die in rechtlich und tatsächlich ungetrennter
-Ehe leben, und bei welchen beide Ehegatten erwerbstätig sind. Der Tarif C
-wird auch angewandt bei eingetragenen Partnerschaften.
-2 Kinder
-
-3 Kinder
-
-4 Kinder
-
-5 Kinder
-
-6 Kinder
-
-C2N
-
-C3N
-
-C4N
-
-C5N
-
-C6N
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-190
-196
-203
-210
-
-4.3
-4.4
-4.5
-4.6
-
-150
-156
-162
-164
-
-3.4
-3.5
-3.6
-3.6
-
-115
-120
-122
-128
-
-2.6
-2.7
-2.7
-2.8
-
-84
-89
-90
-96
-
-1.9
-2.0
-2.0
-2.1
-
-53
-58
-63
-64
-
-1.2
-1.3
-1.4
-1.4
-
-212
-219
-226
-229
-
-4.6
-4.7
-4.8
-4.8
-
-171
-177
-184
-186
-
-3.7
-3.8
-3.9
-3.9
-
-134
-140
-141
-148
-
-2.9
-3.0
-3.0
-3.1
-
-101
-102
-108
-109
-
-2.2
-2.2
-2.3
-2.3
-
-69
-74
-75
-81
-
-1.5
-1.6
-1.6
-1.7
-
-236
-243
-246
-253
-
-4.9
-5.0
-5.0
-5.1
-
-193
-199
-206
-208
-
-4.0
-4.1
-4.2
-4.2
-
-154
-156
-162
-169
-
-3.2
-3.2
-3.3
-3.4
-
-115
-121
-128
-129
-
-2.4
-2.5
-2.6
-2.6
-
-86
-87
-93
-99
-
-1.8
-1.8
-1.9
-2.0
-
-261
-263
-271
-274
-
-5.2
-5.2
-5.3
-5.3
-
-216
-223
-225
-232
-
-4.3
-4.4
-4.4
-4.5
-
-175
-177
-184
-191
-
-3.5
-3.5
-3.6
-3.7
-
-135
-142
-143
-150
-
-2.7
-2.8
-2.8
-2.9
-
-100
-106
-107
-113
-
-2.0
-2.1
-2.1
-2.2
-
-282
-290
-298
-306
-
-5.4
-5.5
-5.6
-5.7
-
-240
-242
-250
-258
-
-4.6
-4.6
-4.7
-4.8
-
-198
-200
-207
-215
-
-3.8
-3.8
-3.9
-4.0
-
-156
-158
-165
-172
-
-3.0
-3.0
-3.1
-3.2
-
-120
-121
-127
-134
-
-2.3
-2.3
-2.4
-2.5
-
-314
-323
-325
-334
-
-5.8
-5.9
-5.9
-6.0
-
-260
-268
-270
-278
-
-4.8
-4.9
-4.9
-5.0
-
-217
-224
-226
-234
-
-4.0
-4.1
-4.1
-4.2
-
-173
-180
-187
-189
-
-3.2
-3.3
-3.4
-3.4
-
-135
-142
-143
-150
-
-2.5
-2.6
-2.6
-2.7
-
-343
-346
-354
-358
-
-6.1
-6.1
-6.2
-6.2
-
-281
-289
-291
-300
-
-5.0
-5.1
-5.1
-5.2
-
-236
-244
-246
-254
-
-4.2
-4.3
-4.3
-4.4
-
-196
-198
-206
-207
-
-3.5
-3.5
-3.6
-3.6
-
-151
-158
-166
-167
-
-2.7
-2.8
-2.9
-2.9
-
-49
-
-CN
-BruttoMonatseinkommen
-(Bar- und Naturallohn einschliesslich
-sämtliche Zulagen wie Kinderzulagen
-und Nebenleistungen)
-
-50
-
-VERHEIRATETE
-Doppelverdiener
-0 Kinder
-
-1 Kind
-
-C0N
-
-C1N
-
-CHF
-
-%
-
-CHF
-
-%
-
-5801 – 5850
-5851 – 5900
-5901 – 5950
-5951 – 6000
-
-512
-522
-527
-537
-
-8.8
-8.9
-8.9
-9.0
-
-436
-446
-450
-460
-
-7.5
-7.6
-7.6
-7.7
-
-6001 – 6050
-6051 – 6100
-6101 – 6150
-6151 – 6200
-
-542
-552
-563
-568
-
-9.0
-9.1
-9.2
-9.2
-
-469
-473
-483
-487
-
-7.8
-7.8
-7.9
-7.9
-
-6201 – 6250
-6251 – 6300
-6301 – 6350
-6351 – 6400
-
-578
-583
-594
-599
-
-9.3
-9.3
-9.4
-9.4
-
-498
-508
-512
-522
-
-8.0
-8.1
-8.1
-8.2
-
-6401 – 6450
-6451 – 6500
-6501 – 6550
-6551 – 6600
-
-610
+612
 615
-626
+628
 631
 
-9.5
-9.5
-9.6
-9.6
-
-526
-537
-548
-552
-
-8.2
-8.3
-8.4
-8.4
-
-6601 – 6650
-6651 – 6700
-6701 – 6750
-6751 – 6800
-
-642
-647
-659
-663
-
-9.7
-9.7
-9.8
-9.8
-
-563
-567
-578
-582
-
-8.5
-8.5
-8.6
-8.6
-
-6801 – 6850
-6851 – 6900
-6901 – 6950
-6951 – 7000
-
-675
-680
-692
-697
-
-9.9
-9.9
-10.0
-10.0
-
-593
-598
-609
-613
-
-8.7
-8.7
-8.8
-8.8
-
-7001 – 7050
-7051 – 7100
-7101 – 7150
-7151 – 7200
-
-709
-714
-726
-731
-
-10.1
-10.1
-10.2
-10.2
-
-625
-636
-641
-652
-
-8.9
-9.0
-9.0
-9.1
-
-Ausgabe 2014
-Der Tarif C gilt für Ehepaare, die in rechtlich und tatsächlich ungetrennter
-Ehe leben, und bei welchen beide Ehegatten erwerbstätig sind. Der Tarif C
-wird auch angewandt bei eingetragenen Partnerschaften.
-2 Kinder
-
-3 Kinder
-
-4 Kinder
-
-5 Kinder
-
-6 Kinder
-
-C2N
-
-C3N
-
-C4N
-
-C5N
-
-C6N
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-366
-376
-379
-388
-
-6.3
-6.4
-6.4
-6.5
-
-302
-311
-314
-322
-
-5.2
-5.3
-5.3
-5.4
-
-256
-264
-272
-274
-
-4.4
-4.5
-4.6
-4.6
-
-215
-217
-225
-233
-
-3.7
-3.7
-3.8
-3.9
-
-168
-176
-183
-185
-
-2.9
-3.0
-3.1
-3.1
-
-397
-400
-410
-413
-
-6.6
-6.6
-6.7
-6.7
-
-325
-334
-343
-345
-
-5.4
-5.5
-5.6
-5.6
-
-277
-285
-287
-296
-
-4.6
-4.7
-4.7
-4.8
-
-234
-243
-245
-253
-
-3.9
-4.0
-4.0
-4.1
-
-192
-194
-202
-203
-
-3.2
-3.2
-3.3
-3.3
-
-423
-432
-436
-446
-
-6.8
-6.9
-6.9
-7.0
-
-354
-357
-366
-376
-
-5.7
-5.7
-5.8
-5.9
-
-298
-307
-309
-318
-
-4.8
-4.9
-4.9
-5.0
-
-255
-263
-265
-274
-
-4.1
-4.2
-4.2
-4.3
-
-211
-213
-221
-229
-
-3.4
-3.4
-3.5
-3.6
-
-449
-459
-469
-473
-
-7.0
-7.1
-7.2
-7.2
-
-379
-388
-391
-401
-
-5.9
-6.0
-6.0
-6.1
-
-327
-330
-339
-341
-
-5.1
-5.1
-5.2
-5.2
-
-276
-284
-287
-295
-
-4.3
-4.4
-4.4
-4.5
-
-231
-239
-241
-249
-
-3.6
-3.7
-3.7
-3.8
-
-483
-487
-497
-501
-
-7.3
-7.3
-7.4
-7.4
-
-410
-413
-423
-426
-
-6.2
-6.2
-6.3
-6.3
-
-351
-353
-363
-365
-
-5.3
-5.3
-5.4
-5.4
-
-298
-307
-309
-311
-
-4.5
-4.6
-4.6
-4.6
-
-251
-260
-262
-271
-
-3.8
-3.9
-3.9
-4.0
-
-511
-522
-526
-537
-
-7.5
-7.6
-7.6
-7.7
-
-436
-440
-450
-460
-
-6.4
-6.4
-6.5
-6.6
-
-375
-378
-387
-390
-
-5.5
-5.5
-5.6
-5.6
-
-320
-323
-332
-334
-
-4.7
-4.7
-4.8
-4.8
-
-273
-281
-283
-292
-
-4.0
-4.1
-4.1
-4.2
-
-540
-551
-562
-566
-
-7.7
-7.8
-7.9
-7.9
-
-463
-474
-477
-487
-
-6.6
-6.7
-6.7
-6.8
-
-393
-403
-406
-416
-
-5.6
-5.7
-5.7
-5.8
-
-344
-353
-356
-358
-
-4.9
-5.0
-5.0
-5.0
-
-295
-304
-306
-308
-
-4.2
-4.3
-4.3
-4.3
-
-51
-
-CN
-BruttoMonatseinkommen
-(Bar- und Naturallohn einschliesslich
-sämtliche Zulagen wie Kinderzulagen
-und Nebenleistungen)
-
-52
-
-VERHEIRATETE
-Doppelverdiener
-0 Kinder
-
-1 Kind
-
-C0N
-
-C1N
-
-CHF
-
-%
-
-CHF
-
-%
-
-7201 – 7250
-7251 – 7300
-7301 – 7350
-7351 – 7400
-
-744
-749
-761
-767
-
-10.3
-10.3
-10.4
-10.4
-
-657
-669
-673
-685
-
-9.1
-9.2
-9.2
-9.3
-
-7401 – 7450
-7451 – 7500
-7501 – 7550
-7551 – 7600
-
-779
-784
-797
-802
-
-10.5
-10.5
-10.6
-10.6
-
-690
-702
-707
-719
-
-9.3
-9.4
-9.4
-9.5
-
-7601 – 7650
-7651 – 7700
-7701 – 7750
-7751 – 7800
-
-815
-821
-826
-839
-
-10.7
-10.7
-10.7
-10.8
-
-724
-736
-741
-754
-
-9.5
-9.6
-9.6
-9.7
-
-7801 – 7850
-7851 – 7900
-7901 – 7950
-7951 – 8000
-
-845
-858
-863
-877
-
-10.8
-10.9
-10.9
-11.0
-
-759
-771
-776
-789
-
-9.7
-9.8
-9.8
-9.9
-
-8001 – 8050
-8051 – 8100
-8101 – 8150
-8151 – 8200
-
-882
-896
-901
-915
-
-11.0
-11.1
-11.1
-11.2
-
-794
-807
-812
-825
-
-9.9
-10.0
-10.0
-10.1
-
-8201 – 8250
-8251 – 8300
-8301 – 8350
-8351 – 8400
-
-921
-935
-940
-946
-
-11.2
-11.3
-11.3
-11.3
-
-830
-844
-849
-854
-
-10.1
-10.2
-10.2
-10.2
-
-8401 – 8450
-8451 – 8500
-8501 – 8550
-8551 – 8600
-
-960
-966
-980
-986
-
-11.4
-11.4
-11.5
-11.5
-
-867
-872
-886
-891
-
-10.3
-10.3
-10.4
-10.4
-
-Ausgabe 2014
-Der Tarif C gilt für Ehepaare, die in rechtlich und tatsächlich ungetrennter
-Ehe leben, und bei welchen beide Ehegatten erwerbstätig sind. Der Tarif C
-wird auch angewandt bei eingetragenen Partnerschaften.
-2 Kinder
-
-3 Kinder
-
-4 Kinder
-
-5 Kinder
-
-6 Kinder
-
-C2N
-
-C3N
-
-C4N
-
-C5N
-
-C6N
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-578
-582
-593
-597
-
-8.0
-8.0
-8.1
-8.1
-
-491
-501
-512
-516
-
-6.8
-6.9
-7.0
-7.0
-
-419
-429
-432
-442
-
-5.8
-5.9
-5.9
-6.0
-
-368
-371
-380
-383
-
-5.1
-5.1
-5.2
-5.2
-
-317
-320
-329
-331
-
-4.4
-4.4
-4.5
-4.5
-
-608
-612
-624
-636
-
-8.2
-8.2
-8.3
-8.4
-
-527
-530
-541
-552
-
 7.1
 7.1
 7.2
-7.3
-
-445
-455
-466
-469
-
-6.0
-6.1
-6.2
-6.2
-
-393
-396
-406
-409
-
-5.3
-5.3
-5.4
-5.4
-
-341
-343
-353
-356
-
-4.6
-4.6
-4.7
-4.7
-
-640
-652
-656
-668
-
-8.4
-8.5
-8.5
-8.6
-
-556
-567
-571
-583
-
-7.3
-7.4
-7.4
-7.5
-
-480
-483
-494
-497
-
-6.3
-6.3
-6.4
-6.4
-
-419
-422
-432
-435
-
-5.5
-5.5
-5.6
-5.6
-
-366
-368
-378
-380
-
-4.8
-4.8
-4.9
-4.9
-
-672
-685
-689
-701
-
-8.6
-8.7
-8.7
-8.8
-
-594
-598
-610
-614
-
-7.6
-7.6
-7.7
-7.7
-
-508
-519
-523
-534
-
-6.5
-6.6
-6.6
-6.7
-
-446
-448
-451
-462
-
-5.7
-5.7
-5.7
-5.8
-
-391
-393
-396
-406
-
-5.0
-5.0
-5.0
-5.1
-
-706
-718
-723
-735
-
-8.8
-8.9
-8.9
-9.0
-
-625
-629
-641
-645
-
-7.8
-7.8
-7.9
-7.9
-
-537
-549
-552
-564
-
-6.7
-6.8
-6.8
-6.9
+7.2
 
 465
-476
-479
-490
-
-5.8
-5.9
-5.9
-6.0
-
-409
-419
-422
-433
-
-5.1
-5.2
-5.2
-5.3
-
-740
-753
-757
-770
-
-9.0
-9.1
-9.1
-9.2
-
-658
-662
-674
-678
-
-8.0
-8.0
-8.1
-8.1
-
-575
-579
-591
-594
-
-7.0
-7.0
-7.1
-7.1
-
-493
-504
-507
-510
-
-6.0
-6.1
-6.1
-6.1
-
-435
-446
-449
-460
-
-5.3
-5.4
-5.4
-5.5
-
-775
-788
-792
-806
-
-9.2
-9.3
-9.3
-9.4
-
-690
-703
-707
-720
-
-8.2
-8.3
-8.3
-8.4
-
-606
-610
-622
-634
-
-7.2
-7.2
-7.3
-7.4
-
-522
-525
-537
-540
-
-6.2
-6.2
-6.3
-6.3
-
-463
-474
 477
-480
-
-5.5
-5.6
-5.6
-5.6
-
-53
-
-CN
-BruttoMonatseinkommen
-(Bar- und Naturallohn einschliesslich
-sämtliche Zulagen wie Kinderzulagen
-und Nebenleistungen)
-
-54
-
-VERHEIRATETE
-Doppelverdiener
-0 Kinder
-
-1 Kind
-
-C0N
-
-C1N
-
-CHF
-
-%
-
-CHF
-
-%
-
-8601 – 8650
-8651 – 8700
-8701 – 8750
-8751 – 8800
-
-991
-1006
-1012
-1026
-
-11.5
-11.6
-11.6
-11.7
-
-905
-910
-924
-930
-
-10.5
-10.5
-10.6
-10.6
-
-8801 – 8850
-8851 – 8900
-8901 – 8950
-8951 – 9000
-
-1032
-1047
-1053
-1059
-
-11.7
-11.8
-11.8
-11.8
-
-944
-949
-963
-969
-
-10.7
-10.7
-10.8
-10.8
-
-9001 – 9050
-9051 – 9100
-9101 – 9150
-9151 – 9200
-
-1073
-1079
-1095
-1101
-
-11.9
-11.9
-12.0
-12.0
-
-974
-989
-994
-1009
-
-10.8
-10.9
-10.9
-11.0
-
-9201 – 9250
-9251 – 9300
-9301 – 9350
-9351 – 9400
-
-1116
-1122
-1137
-1143
-
-12.1
-12.1
-12.2
-12.2
-
-1014
-1029
-1035
-1050
-
-11.0
-11.1
-11.1
-11.2
-
-9401 – 9450
-9451 – 9500
-9501 – 9550
-9551 – 9600
-
-1149
-1165
-1171
-1187
-
-12.2
-12.3
-12.3
-12.4
-
-1055
-1061
-1076
-1081
-
-11.2
-11.2
-11.3
-11.3
-
-9601 – 9650
-9651 – 9700
-9701 – 9750
-9751 – 9800
-
-1193
-1199
-1215
-1221
-
-12.4
-12.4
-12.5
-12.5
-
-1097
-1102
-1118
-1124
-
-11.4
-11.4
-11.5
-11.5
-
-9801 – 9850
-9851 – 9900
-9901 – 9950
-9951 – 10000
-
-1237
-1244
-1260
-1266
-
-12.6
-12.6
-12.7
-12.7
-
-1129
-1145
-1151
-1167
-
-11.5
-11.6
-11.6
-11.7
-
-Ausgabe 2014
-Der Tarif C gilt für Ehepaare, die in rechtlich und tatsächlich ungetrennter
-Ehe leben, und bei welchen beide Ehegatten erwerbstätig sind. Der Tarif C
-wird auch angewandt bei eingetragenen Partnerschaften.
-2 Kinder
-
-3 Kinder
-
-4 Kinder
-
-5 Kinder
-
-6 Kinder
-
-C2N
-
-C3N
-
-C4N
-
-C5N
-
-C6N
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-810
-824
-828
-842
-
-9.4
-9.5
-9.5
-9.6
-
-724
-737
-741
-754
-
-8.4
-8.5
-8.5
-8.6
-
-638
-650
-654
-666
-
-7.4
-7.5
-7.5
-7.6
-
-552
-563
-567
-579
-
-6.4
-6.5
-6.5
-6.6
-
+488
 491
-494
-506
-508
 
-5.7
-5.7
-5.8
-5.8
-
-847
-860
-865
-879
-
-9.6
-9.7
-9.7
-9.8
-
-758
-772
-776
-789
-
-8.6
-8.7
-8.7
-8.8
-
-670
-683
-687
-700
-
-7.6
-7.7
-7.7
-7.8
-
-582
-594
-606
-610
-
-6.6
-6.7
-6.8
-6.8
-
-511
-523
-526
-538
-
-5.8
-5.9
-5.9
-6.0
-
-884
-898
-903
-917
-
-9.8
-9.9
-9.9
-10.0
-
-794
-807
-812
-825
-
-8.8
-8.9
-8.9
-9.0
-
-703
-716
-720
-734
-
-7.8
-7.9
-7.9
-8.0
-
-622
-626
-638
-642
-
-6.9
-6.9
-7.0
-7.0
-
-541
-544
-556
-559
-
-6.0
-6.0
-6.1
-6.1
-
-922
-936
-941
-956
-
-10.0
-10.1
-10.1
-10.2
-
-830
-844
-848
-862
-
-9.0
-9.1
-9.1
-9.2
-
-738
-751
-755
-768
-
-8.0
-8.1
-8.1
-8.2
-
-654
-658
-671
-684
-
-7.1
-7.1
-7.2
-7.3
-
-571
-575
-578
-590
-
-6.2
-6.2
-6.2
-6.3
-
-961
-966
-981
-986
-
-10.2
-10.2
-10.3
-10.3
-
-867
-881
-885
-890
-
-9.2
-9.3
-9.3
-9.3
-
-772
-786
-790
-804
-
-8.2
-8.3
-8.3
-8.4
-
-688
-701
-704
-718
-
-7.3
-7.4
-7.4
-7.5
-
-603
-606
-619
-622
-
-6.4
-6.4
-6.5
-6.5
-
-1001
-1006
-1021
-1026
-
-10.4
-10.4
-10.5
-10.5
-
-904
-909
-923
-928
-
-9.4
-9.4
-9.5
-9.5
-
-808
-822
-826
-840
-
-8.4
-8.5
-8.5
-8.6
-
-721
-735
-739
-752
-
-7.5
-7.6
-7.6
-7.7
-
-635
-638
-651
-654
-
-6.6
-6.6
-6.7
-6.7
-
-1041
-1046
-1052
-1067
-
-10.6
-10.6
-10.6
-10.7
-
-943
-948
-962
-967
-
-9.6
-9.6
-9.7
-9.7
-
-844
-859
-863
-877
-
-8.6
-8.7
-8.7
-8.8
-
-756
-770
-774
-788
-
-7.7
-7.8
-7.8
-7.9
-
-668
-681
-684
-698
-
-6.8
-6.9
-6.9
-7.0
-
-55
-
-CN
-BruttoMonatseinkommen
-(Bar- und Naturallohn einschliesslich
-sämtliche Zulagen wie Kinderzulagen
-und Nebenleistungen)
-
-VERHEIRATETE
-Doppelverdiener
-0 Kinder
-
-1 Kind
-
-C0N
-
-C1N
-
-CHF
-
-56
-
-%
-
-CHF
-
-%
-
-10001 – 10500
-10501 – 11000
-11001 – 11500
-11501 – 12000
-
-12.9
-13.4
-13.8
-14.3
-
-11.9
-12.4
-12.8
-13.2
-
-12001 – 12500
-12501 – 13000
-13001 – 13500
-13501 – 14000
-
-14.7
-15.2
-15.6
-16.0
-
-13.7
-14.2
-14.6
-15.1
-
-14001 – 14500
-14501 – 15000
-15001 – 15500
-15501 – 16000
-
-16.4
-16.8
-17.1
-17.5
-
-15.5
-15.9
-16.3
-16.6
-
-16001 – 16500
-16501 – 17000
-17001 – 17500
-17501 – 18000
-
-17.8
-18.1
-18.4
-18.7
-
-17.0
-17.3
-17.6
-17.9
-
-18001 – 18500
-18501 – 19000
-19001 – 19500
-19501 – 20000
-
-18.9
-19.2
-19.4
-19.7
-
-18.2
-18.5
-18.8
-19.0
-
-20001 – 20500
-20501 – 21000
-21001 – 21500
-21501 – 22000
-
-19.9
-20.1
-20.3
-20.5
-
-19.3
-19.5
-19.7
-19.9
-
-22001 – 22500
-22501 – 23000
-23001 – 23500
-23501 – 24000
-
-20.7
-20.9
-21.1
-21.2
-
-20.1
-20.3
-20.5
-20.7
-
-Ausgabe 2014
-Der Tarif C gilt für Ehepaare, die in rechtlich und tatsächlich ungetrennter
-Ehe leben, und bei welchen beide Ehegatten erwerbstätig sind. Der Tarif C
-wird auch angewandt bei eingetragenen Partnerschaften.
-2 Kinder
-
-3 Kinder
-
-4 Kinder
-
-5 Kinder
-
-6 Kinder
-
-C2N
-
-C3N
-
-C4N
-
-C5N
-
-C6N
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-10.9
-11.4
-11.8
-12.3
-
-10.0
-10.4
-10.9
-11.4
-
-9.1
-9.5
-10.0
-10.5
-
-8.1
-8.6
-9.1
-9.6
-
-7.2
-7.8
-8.3
-8.7
-
-12.7
-13.2
-13.7
-14.1
-
-11.8
-12.3
-12.7
-13.2
-
-10.9
-11.4
-11.8
-12.3
-
-10.0
-10.5
-11.0
-11.4
-
-9.2
-9.7
-10.1
-10.6
-
-14.6
-15.0
-15.4
-15.8
-
-13.7
-14.1
-14.5
-14.9
-
-12.7
-13.2
-13.7
-14.1
-
-11.9
-12.3
-12.8
-13.2
-
-11.0
-11.5
-11.9
-12.4
-
-16.2
-16.5
-16.9
-17.2
-
-15.3
-15.7
-16.1
-16.4
-
-14.5
-14.9
-15.3
-15.7
-
-13.7
-14.1
-14.5
-14.9
-
-12.8
-13.3
-13.7
-14.1
-
-17.5
-17.8
-18.1
-18.3
-
-16.8
-17.1
-17.4
-17.7
-
-16.0
-16.4
-16.7
-17.0
-
-15.3
-15.6
-16.0
-16.3
-
-14.5
-14.9
-15.3
-15.6
-
-18.6
-18.9
-19.1
-19.3
-
-18.0
-18.2
-18.5
-18.7
-
-17.3
-17.6
-17.8
-18.1
-
-16.6
-16.9
-17.2
-17.5
-
-16.0
-16.3
-16.6
-16.9
-
-19.5
-19.7
-20.0
-20.1
-
-19.0
-19.2
-19.4
-19.6
-
-18.4
-18.6
-18.8
-19.0
-
-17.8
-18.0
-18.3
-18.5
-
-17.2
-17.4
-17.7
-17.9
-
-57
-
-CN
-BruttoMonatseinkommen
-(Bar- und Naturallohn einschliesslich
-sämtliche Zulagen wie Kinderzulagen
-und Nebenleistungen)
-
-VERHEIRATETE
-Doppelverdiener
-0 Kinder
-
-1 Kind
-
-C0N
-
-C1N
-
-CHF
-
-58
-
-%
-
-CHF
-
-%
-
-24001 – 24500
-24501 – 25000
-25001 – 25500
-25501 – 26000
-
-21.4
-21.6
-21.8
-21.9
-
-20.9
-21.0
-21.2
-21.4
-
-26001 – 26500
-26501 – 27000
-27001 – 27500
-27501 – 28000
-
-22.1
-22.2
-22.4
-22.5
-
-21.6
-21.7
-21.9
-22.0
-
-28001 – 28500
-28501 – 29000
-29001 – 29500
-29501 – 30000
-
-22.6
-22.8
-22.9
-23.0
-
-22.2
-22.3
-22.5
-22.6
-
-Ausgabe 2014
-Der Tarif C gilt für Ehepaare, die in rechtlich und tatsächlich ungetrennter
-Ehe leben, und bei welchen beide Ehegatten erwerbstätig sind. Der Tarif C
-wird auch angewandt bei eingetragenen Partnerschaften.
-2 Kinder
-
-3 Kinder
-
-4 Kinder
-
-5 Kinder
-
-6 Kinder
-
-C2N
-
-C3N
-
-C4N
-
-C5N
-
-C6N
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-20.3
-20.5
-20.7
-20.9
-
-19.8
-20.0
-20.2
-20.4
-
-19.3
-19.5
-19.7
-19.9
-
-18.7
-18.9
-19.1
-19.3
-
-18.2
-18.4
-18.6
-18.8
-
-21.1
-21.2
-21.4
-21.6
-
-20.5
-20.7
-20.9
-21.1
-
-20.0
-20.2
-20.4
-20.6
-
-19.5
-19.7
-19.9
-20.1
-
-19.0
-19.2
-19.4
-19.6
-
-21.7
-21.9
-22.0
-22.2
-
-21.2
-21.4
-21.6
-21.7
-
-20.8
-20.9
-21.1
-21.3
-
-20.3
-20.5
-20.6
-20.8
-
-19.8
-20.0
-20.2
-20.4
-
-59
-
-HN
-BruttoMonatseinkommen
-(Bar- und Naturallohn einschliesslich
-sämtliche Zulagen wie Kinderzulagen
-und Nebenleistungen)
-
-HALBFAMILIEN
-Alleinerziehende
-1 Kind
-
-2 Kinder
-
-H1N
-
-H2N
-
-CHF
-
-60
-
-%
-
-CHF
-
-0 – 250
-251 – 300
-301 – 350
-351 – 400
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-401 – 450
-451 – 500
-501 – 550
-551 – 600
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-601 – 650
-651 – 700
-701 – 750
-751 – 800
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-801 – 850
-851 – 900
-901 – 950
-951 – 1000
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-1001 – 1050
-1051 – 1100
-1101 – 1150
-1151 – 1200
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-1201 – 1250
-1251 – 1300
-1301 – 1350
-1351 – 1400
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-1401 – 1450
-1451 – 1500
-1501 – 1550
-1551 – 1600
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-%
-
-Ausgabe 2014
-Der Tarif H gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt
-lebende und verwitwete steuerpflichtige Personen, die mit Kindern
-im gleichen Haushalt zusammen leben (Alleinerziehende).
-3 Kinder
-
-4 Kinder
-
-5 Kinder
-
-6 Kinder
-
-H3N
-
-H4N
-
-H5N
-
-H6N
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-%
-
-61
-
-HN
-BruttoMonatseinkommen
-(Bar- und Naturallohn einschliesslich
-sämtliche Zulagen wie Kinderzulagen
-und Nebenleistungen)
-
-HALBFAMILIEN
-Alleinerziehende
-1 Kind
-
-2 Kinder
-
-H1N
-
-H2N
-
-CHF
-
-62
-
-%
-
-CHF
-
-1601 – 1650
-1651 – 1700
-1701 – 1750
-1751 – 1800
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-1801 – 1850
-1851 – 1900
-1901 – 1950
-1951 – 2000
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2001 – 2050
-2051 – 2100
-2101 – 2150
-2151 – 2200
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2201 – 2250
-2251 – 2300
-2301 – 2350
-2351 – 2400
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2401 – 2450
-2451 – 2500
-2501 – 2550
-2551 – 2600
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2601 – 2650
-2651 – 2700
-2701 – 2750
-2751 – 2800
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2801 – 2850
-2851 – 2900
-2901 – 2950
-2951 – 3000
-
-5
-5
-5
-5
-
-0.2
-0.2
-0.2
-0.2
-
-2
-2
-2
-2
-
-%
-
-Ausgabe 2014
-Der Tarif H gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt
-lebende und verwitwete steuerpflichtige Personen, die mit Kindern
-im gleichen Haushalt zusammen leben (Alleinerziehende).
-3 Kinder
-
-4 Kinder
-
-5 Kinder
-
-6 Kinder
-
-H3N
-
-H4N
-
-H5N
-
-H6N
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-2
-2
-2
-2
-
-%
-
-63
-
-HN
-BruttoMonatseinkommen
-(Bar- und Naturallohn einschliesslich
-sämtliche Zulagen wie Kinderzulagen
-und Nebenleistungen)
-
-64
-
-HALBFAMILIEN
-Alleinerziehende
-1 Kind
-
-2 Kinder
-
-H1N
-
-H2N
-
-CHF
-
-%
-
-CHF
-
-%
-
-3001 – 3050
-3051 – 3100
-3101 – 3150
-3151 – 3200
-
-6
-9
-9
-9
-
-0.2
-0.3
-0.3
-0.3
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3201 – 3250
-3251 – 3300
-3301 – 3350
-3351 – 3400
-
-22
-22
-26
-27
-
-0.7
-0.7
-0.8
-0.8
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3401 – 3450
-3451 – 3500
-3501 – 3550
-3551 – 3600
-
-30
-31
-31
-35
-
-0.9
-0.9
-0.9
-1.0
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3601 – 3650
-3651 – 3700
-3701 – 3750
-3751 – 3800
-
-36
-36
-40
-45
-
-1.0
-1.0
-1.1
-1.2
-
-3
-7
-7
-7
-
-0.1
-0.2
-0.2
-0.2
-
-3801 – 3850
-3851 – 3900
-3901 – 3950
-3951 – 4000
-
-49
-50
-54
-55
-
-1.3
-1.3
-1.4
-1.4
-
-7
-7
-7
-23
-
-0.2
-0.2
-0.2
-0.6
-
-4001 – 4050
-4051 – 4100
-4101 – 4150
-4151 – 4200
-
-60
-61
-61
-66
-
-1.5
-1.5
-1.5
-1.6
-
-24
-24
-28
-29
-
-0.6
-0.6
-0.7
-0.7
-
-4201 – 4250
-4251 – 4300
-4301 – 4350
-4351 – 4400
-
-67
-68
-77
-78
-
-1.6
-1.6
-1.8
-1.8
-
-29
-34
-34
-35
-
-0.7
-0.8
-0.8
-0.8
-
-Ausgabe 2014
-Der Tarif H gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt
-lebende und verwitwete steuerpflichtige Personen, die mit Kindern
-im gleichen Haushalt zusammen leben (Alleinerziehende).
-3 Kinder
-
-4 Kinder
-
-5 Kinder
-
-6 Kinder
-
-H3N
-
-H4N
-
-H5N
-
-H6N
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-3
-3
-3
-3
-
-0.1
-0.1
-0.1
-0.1
-
-4
-4
-4
-4
-
-0.1
-0.1
-0.1
-0.1
-
-4
-4
-4
-4
-
-0.1
-0.1
-0.1
-0.1
-
-4
-4
-4
-4
-
-0.1
-0.1
-0.1
-0.1
-
-4
-4
-4
-4
-
-0.1
-0.1
-0.1
-0.1
-
-4
-4
-4
-4
-
-0.1
-0.1
-0.1
-0.1
-
-4
-4
-4
-4
-
-0.1
-0.1
-0.1
-0.1
-
-4
-4
-4
-4
-
-0.1
-0.1
-0.1
-0.1
-
-4
-4
-4
-4
-
-0.1
-0.1
-0.1
-0.1
-
-65
-
-HN
-BruttoMonatseinkommen
-(Bar- und Naturallohn einschliesslich
-sämtliche Zulagen wie Kinderzulagen
-und Nebenleistungen)
-
-66
-
-HALBFAMILIEN
-Alleinerziehende
-1 Kind
-
-2 Kinder
-
-H1N
-
-H2N
-
-CHF
-
-%
-
-CHF
-
-%
-
-4401 – 4450
-4451 – 4500
-4501 – 4550
-4551 – 4600
-
-84
-85
-90
-91
-
-1.9
-1.9
-2.0
-2.0
-
-35
-40
-45
-50
-
-0.8
-0.9
-1.0
-1.1
-
-4601 – 4650
-4651 – 4700
-4701 – 4750
-4751 – 4800
-
-97
-98
-103
-105
-
-2.1
-2.1
-2.2
-2.2
-
-50
-51
-56
-57
-
-1.1
-1.1
-1.2
-1.2
-
-4801 – 4850
-4851 – 4900
-4901 – 4950
-4951 – 5000
-
-106
-112
-123
-124
-
-2.2
-2.3
-2.5
-2.5
-
-57
-63
-64
-69
-
-1.2
-1.3
-1.3
-1.4
-
-5001 – 5050
-5051 – 5100
-5101 – 5150
-5151 – 5200
-
-130
-131
-133
-139
-
-2.6
-2.6
-2.6
-2.7
-
-70
-71
-82
-82
-
-1.4
-1.4
-1.6
-1.6
-
-5201 – 5250
-5251 – 5300
-5301 – 5350
-5351 – 5400
-
-141
-147
-149
-155
-
-2.7
-2.8
-2.8
-2.9
-
-83
-89
-90
-96
-
-1.6
-1.7
-1.7
-1.8
-
-5401 – 5450
-5451 – 5500
-5501 – 5550
-5551 – 5600
-
-157
-164
-165
-172
-
-2.9
-3.0
-3.0
-3.1
-
-97
-104
-104
-111
-
-1.8
-1.9
-1.9
-2.0
-
-5601 – 5650
-5651 – 5700
-5701 – 5750
-5751 – 5800
-
-174
-181
-183
-190
-
-3.1
-3.2
-3.2
-3.3
-
-118
-124
-125
-132
-
-2.1
-2.2
-2.2
-2.3
-
-Ausgabe 2014
-Der Tarif H gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt
-lebende und verwitwete steuerpflichtige Personen, die mit Kindern
-im gleichen Haushalt zusammen leben (Alleinerziehende).
-3 Kinder
-
-4 Kinder
-
-5 Kinder
-
-6 Kinder
-
-H3N
-
-H4N
-
-H5N
-
-H6N
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-4
-4
-9
-9
-
-0.1
-0.1
-0.2
-0.2
-
-4
-4
-4
-4
-
-0.1
-0.1
-0.1
-0.1
-
-4
-4
-4
-4
-
-0.1
-0.1
-0.1
-0.1
-
-4
-4
-4
-4
-
-0.1
-0.1
-0.1
-0.1
-
-9
-9
-9
-23
-
-0.2
-0.2
-0.2
-0.5
-
-4
-4
-4
-4
-
-0.1
-0.1
-0.1
-0.1
-
-4
-4
-4
-4
-
-0.1
-0.1
-0.1
-0.1
-
-4
-4
-4
-4
-
-0.1
-0.1
-0.1
-0.1
-
-24
-29
-29
-29
-
-0.5
-0.6
-0.6
-0.6
-
-4
-4
-4
-4
-
-0.1
-0.1
-0.1
-0.1
-
-4
-4
-4
-4
-
-0.1
-0.1
-0.1
-0.1
-
-4
-4
-4
-4
-
-0.1
-0.1
-0.1
-0.1
-
-30
-35
-35
-36
-
-0.6
-0.7
-0.7
-0.7
-
-5
-5
-5
-5
-
-0.1
-0.1
-0.1
-0.1
-
-5
-5
-5
-5
-
-0.1
-0.1
-0.1
-0.1
-
-5
-5
-5
-5
-
-0.1
-0.1
-0.1
-0.1
-
-36
-42
-47
-48
-
-0.7
-0.8
-0.9
-0.9
-
-5
-5
-5
-10
-
-0.1
-0.1
-0.1
-0.2
-
-5
-5
-5
-5
-
-0.1
-0.1
-0.1
-0.1
-
-5
-5
-5
-5
-
-0.1
-0.1
-0.1
-0.1
-
-54
-54
-55
-61
-
-1.0
-1.0
-1.0
-1.1
-
-10
-10
-22
-27
-
-0.2
-0.2
-0.4
-0.5
-
-5
-5
-5
-5
-
-0.1
-0.1
-0.1
-0.1
-
-5
-5
-5
-5
-
-0.1
-0.1
-0.1
-0.1
-
-61
-68
-68
-69
-
-1.1
-1.2
-1.2
-1.2
-
-28
-28
-34
-34
-
-0.5
-0.5
-0.6
-0.6
-
-5
-5
-5
-5
-
-0.1
-0.1
-0.1
-0.1
-
-5
-5
-5
-5
-
-0.1
-0.1
-0.1
-0.1
-
-67
-
-HN
-BruttoMonatseinkommen
-(Bar- und Naturallohn einschliesslich
-sämtliche Zulagen wie Kinderzulagen
-und Nebenleistungen)
-
-68
-
-HALBFAMILIEN
-Alleinerziehende
-1 Kind
-
-2 Kinder
-
-H1N
-
-H2N
-
-CHF
-
-%
-
-CHF
-
-%
-
-5801 – 5850
-5851 – 5900
-5901 – 5950
-5951 – 6000
-
-192
-199
-201
-209
-
-3.3
-3.4
-3.4
-3.5
-
-133
-141
-142
-149
-
-2.3
-2.4
-2.4
-2.5
-
-6001 – 6050
-6051 – 6100
-6101 – 6150
-6151 – 6200
-
-210
-218
-220
-228
-
-3.5
-3.6
-3.6
-3.7
-
-150
-157
-159
-166
-
-2.5
-2.6
-2.6
-2.7
-
-6201 – 6250
-6251 – 6300
-6301 – 6350
-6351 – 6400
-
-236
-238
-246
-248
-
-3.8
-3.8
-3.9
-3.9
-
-168
-175
-177
-184
-
-2.7
-2.8
-2.8
-2.9
-
-6401 – 6450
-6451 – 6500
-6501 – 6550
-6551 – 6600
-
-257
-259
-267
-276
-
-4.0
-4.0
-4.1
-4.2
-
-192
-194
-195
-203
-
-3.0
-3.0
-3.0
-3.1
-
-6601 – 6650
-6651 – 6700
-6701 – 6750
-6751 – 6800
-
-284
-287
-295
-298
-
-4.3
-4.3
-4.4
-4.4
-
-212
-213
-215
-223
-
-3.2
-3.2
-3.2
-3.3
-
-6801 – 6850
-6851 – 6900
-6901 – 6950
-6951 – 7000
-
-307
-316
-318
-327
-
-4.5
-4.6
-4.6
-4.7
-
-232
-233
-242
-244
-
-3.4
-3.4
-3.5
-3.5
-
-7001 – 7050
-7051 – 7100
-7101 – 7150
-7151 – 7200
-
-337
-339
-349
-358
-
-4.8
-4.8
-4.9
-5.0
-
-252
-254
-263
-265
-
-3.6
-3.6
-3.7
-3.7
-
-Ausgabe 2014
-Der Tarif H gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt
-lebende und verwitwete steuerpflichtige Personen, die mit Kindern
-im gleichen Haushalt zusammen leben (Alleinerziehende).
-3 Kinder
-
-4 Kinder
-
-5 Kinder
-
-6 Kinder
-
-H3N
-
-H4N
-
-H5N
-
-H6N
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-81
-82
-88
-89
-
-1.4
-1.4
-1.5
-1.5
-
-34
-35
-41
-47
-
-0.6
-0.6
-0.7
-0.8
-
-5
-5
-5
-5
-
-0.1
-0.1
-0.1
-0.1
-
-5
-5
-5
-5
-
-0.1
-0.1
-0.1
-0.1
-
-96
-97
-104
-104
-
-1.6
-1.6
-1.7
-1.7
-
-48
-54
-55
-55
-
-0.8
-0.9
-0.9
-0.9
-
-6
-12
-12
-24
-
-0.1
-0.2
-0.2
-0.4
-
-6
-6
-6
-6
-
-0.1
-0.1
-0.1
-0.1
-
-112
-119
-126
-127
-
-1.8
-1.9
-2.0
-2.0
-
-62
-62
-63
-70
-
-1.0
-1.0
-1.0
-1.1
-
-24
-25
-31
-31
-
-0.4
-0.4
-0.5
-0.5
-
-6
-6
-6
-6
-
-0.1
-0.1
-0.1
-0.1
-
-128
-135
-137
-144
-
-2.0
-2.1
-2.1
-2.2
-
-70
-77
-84
-85
-
-1.1
-1.2
-1.3
-1.3
-
-32
-32
-39
-39
-
-0.5
-0.5
-0.6
-0.6
-
-6
-6
-6
-6
-
-0.1
-0.1
-0.1
-0.1
-
-145
-153
-154
-162
-
-2.2
-2.3
-2.3
-2.4
-
-92
-93
-94
-101
-
-1.4
-1.4
-1.4
-1.5
-
-46
-46
-53
-54
-
-0.7
-0.7
-0.8
-0.8
-
-6
-6
-6
-6
-
-0.1
-0.1
-0.1
-0.1
-
-163
-171
-173
-181
-
-2.4
-2.5
-2.5
-2.6
-
-102
-110
-117
-125
-
-1.5
-1.6
-1.7
-1.8
-
-54
-61
-62
-62
-
-0.8
-0.9
-0.9
-0.9
-
-20
-27
-27
-27
-
-0.3
-0.4
-0.4
-0.4
-
-182
-191
-192
-200
-
-2.6
-2.7
-2.7
-2.8
-
-126
-134
-135
-136
-
-1.8
-1.9
-1.9
-1.9
-
-70
-70
-78
-86
-
-1.0
-1.0
-1.1
-1.2
-
-28
-35
-35
-35
-
-0.4
-0.5
-0.5
-0.5
-
-69
-
-HN
-BruttoMonatseinkommen
-(Bar- und Naturallohn einschliesslich
-sämtliche Zulagen wie Kinderzulagen
-und Nebenleistungen)
-
-70
-
-HALBFAMILIEN
-Alleinerziehende
-1 Kind
-
-2 Kinder
-
-H1N
-
-H2N
-
-CHF
-
-%
-
-CHF
-
-%
-
-7201 – 7250
-7251 – 7300
-7301 – 7350
-7351 – 7400
-
-361
-371
-380
-383
-
-5.0
-5.1
-5.2
-5.2
-
-274
-276
-285
-287
-
-3.8
-3.8
-3.9
-3.9
-
-7401 – 7450
-7451 – 7500
-7501 – 7550
-7551 – 7600
-
-393
-403
-413
-416
-
-5.3
 5.4
 5.5
-5.5
-
-297
-299
-308
-310
-
-4.0
-4.0
-4.1
-4.1
-
-7601 – 7650
-7651 – 7700
-7701 – 7750
-7751 – 7800
-
-427
-429
-440
-450
-
 5.6
 5.6
-5.7
-5.8
-
-320
-322
-332
-334
-
-4.2
-4.2
-4.3
-4.3
-
-7801 – 7850
-7851 – 7900
-7901 – 7950
-7951 – 8000
-
-453
-464
-475
-478
-
-5.8
-5.9
-6.0
-6.0
-
-344
-346
-356
-358
-
-4.4
-4.4
-4.5
-4.5
-
-8001 – 8050
-8051 – 8100
-8101 – 8150
-8151 – 8200
-
-489
-492
-503
-515
-
-6.1
-6.1
-6.2
-6.3
-
-369
-371
-381
-384
-
-4.6
-4.6
-4.7
-4.7
-
-8201 – 8250
-8251 – 8300
-8301 – 8350
-8351 – 8400
-
-518
-529
-532
-544
-
-6.3
-6.4
-6.4
-6.5
-
-394
-405
-407
-418
-
-4.8
-4.9
-4.9
-5.0
-
-8401 – 8450
-8451 – 8500
-8501 – 8550
-8551 – 8600
-
-547
-559
-562
-574
-
-6.5
-6.6
-6.6
-6.7
-
-429
-432
-443
-445
-
-5.1
-5.1
-5.2
-5.2
-
-Ausgabe 2014
-Der Tarif H gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt
-lebende und verwitwete steuerpflichtige Personen, die mit Kindern
-im gleichen Haushalt zusammen leben (Alleinerziehende).
-3 Kinder
-
-4 Kinder
-
-5 Kinder
-
-6 Kinder
-
-H3N
-
-H4N
-
-H5N
-
-H6N
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-202
-210
-212
-221
-
-2.8
-2.9
-2.9
-3.0
-
-144
-145
-153
-154
-
-2.0
-2.0
-2.1
-2.1
-
-86
-87
-95
-95
-
-1.2
-1.2
-1.3
-1.3
-
-36
-43
-51
-51
-
-0.5
-0.6
-0.7
-0.7
-
-222
-224
-233
-242
-
-3.0
-3.0
-3.1
-3.2
-
-163
-164
-173
-174
-
-2.2
-2.2
-2.3
-2.3
-
-103
-104
-105
-121
-
-1.4
-1.4
-1.4
-1.6
-
-51
-59
-60
-60
-
-0.7
-0.8
-0.8
-0.8
-
-244
-253
-254
-264
-
-3.2
-3.3
-3.3
-3.4
-
-183
-184
-193
-194
-
-2.4
-2.4
-2.5
-2.5
-
-122
-130
-131
-132
-
-1.6
-1.7
-1.7
-1.7
-
-68
-69
-69
-77
-
-0.9
-0.9
-0.9
-1.0
-
-266
-275
-277
-287
-
-3.4
-3.5
-3.5
-3.6
-
-195
-204
-206
-215
-
-2.5
-2.6
-2.6
-2.7
-
-140
-141
-150
-151
-
-1.8
-1.8
-1.9
-1.9
-
-86
-86
-87
-95
-
-1.1
-1.1
-1.1
-1.2
-
-288
-298
-300
-302
-
-3.6
-3.7
-3.7
-3.7
-
-216
-226
-227
-237
-
-2.7
-2.8
-2.8
-2.9
-
-160
-161
-162
-171
-
-2.0
-2.0
-2.0
-2.1
-
-96
-104
-105
-106
-
-1.2
-1.3
-1.3
-1.3
-
-312
-314
-324
-326
-
-3.8
-3.8
-3.9
-3.9
-
-238
-248
-249
-259
-
-2.9
-3.0
-3.0
-3.1
-
-172
-182
-183
-192
-
-2.1
-2.2
-2.2
-2.3
-
-123
-124
-124
-134
-
-1.5
-1.5
-1.5
-1.6
-
-337
-339
-349
-351
-
-4.0
-4.0
-4.1
-4.1
-
-261
-271
-272
-274
-
-3.1
-3.2
-3.2
-3.2
-
-193
-194
-204
-205
-
-2.3
-2.3
-2.4
-2.4
-
-134
-135
-144
-145
-
-1.6
-1.6
-1.7
-1.7
-
-71
-
-HN
-BruttoMonatseinkommen
-(Bar- und Naturallohn einschliesslich
-sämtliche Zulagen wie Kinderzulagen
-und Nebenleistungen)
-
-72
-
-HALBFAMILIEN
-Alleinerziehende
-1 Kind
-
-2 Kinder
-
-H1N
-
-H2N
-
-CHF
-
-%
-
-CHF
-
-%
-
-8601 – 8650
-8651 – 8700
-8701 – 8750
-8751 – 8800
-
-577
-589
-602
-605
-
-6.7
-6.8
-6.9
-6.9
-
-457
-468
-471
-482
-
-5.3
-5.4
-5.4
-5.5
-
-8801 – 8850
-8851 – 8900
-8901 – 8950
-8951 – 9000
-
-617
-630
-633
-646
-
-7.0
-7.1
-7.1
-7.2
-
-485
-497
-508
-511
-
-5.5
-5.6
-5.7
-5.7
-
-9001 – 9050
-9051 – 9100
-9101 – 9150
-9151 – 9200
-
-649
-662
-675
-678
-
-7.2
-7.3
-7.4
-7.4
-
-523
-526
-538
-541
-
-5.8
-5.8
-5.9
-5.9
-
-9201 – 9250
-9251 – 9300
-9301 – 9350
-9351 – 9400
-
-691
-695
-708
-712
-
-7.5
-7.5
-7.6
-7.6
-
-553
-556
-568
-571
-
-6.0
-6.0
-6.1
-6.1
-
-9401 – 9450
-9451 – 9500
-9501 – 9550
-9551 – 9600
-
-725
-739
-742
-756
-
-7.7
-7.8
-7.8
-7.9
-
-584
-596
-600
-612
-
-6.2
-6.3
-6.3
-6.4
-
-9601 – 9650
-9651 – 9700
-9701 – 9750
-9751 – 9800
-
-760
-774
-778
-791
-
-7.9
-8.0
-8.0
-8.1
-
-616
-628
-641
-645
-
-6.4
-6.5
-6.6
-6.6
-
-9801 – 9850
-9851 – 9900
-9901 – 9950
-9951 – 10000
-
-795
-809
-813
-827
-
-8.1
-8.2
-8.2
-8.3
-
-658
-661
-674
-678
-
-6.7
-6.7
-6.8
-6.8
-
-Ausgabe 2014
-Der Tarif H gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt
-lebende und verwitwete steuerpflichtige Personen, die mit Kindern
-im gleichen Haushalt zusammen leben (Alleinerziehende).
-3 Kinder
-
-4 Kinder
-
-5 Kinder
-
-6 Kinder
-
-H3N
-
-H4N
-
-H5N
-
-H6N
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
 
 362
 373
 375
-377
+386
 
 4.2
 4.3
 4.3
-4.3
+4.4
 
-284
-286
-296
-298
+276
+277
+287
+289
 
+3.2
+3.2
 3.3
 3.3
-3.4
-3.4
 
-215
-216
-218
-228
+198
+199
+209
+210
 
-2.5
-2.5
-2.5
-2.6
+2.3
+2.3
+2.4
+2.4
 
-155
-156
-157
-166
+120
+130
+139
+140
 
-1.8
-1.8
-1.8
-1.9
+1.4
+1.5
+1.6
+1.6
+
+8801 – 8850
+8851 – 8900
+8901 – 8950
+8951 – 9000
+
+644
+656
+660
+673
+
+7.3
+7.4
+7.4
+7.5
+
+503
+514
+517
+529
+
+5.7
+5.8
+5.8
+5.9
 
 388
-399
+390
 401
 403
 
 4.4
-4.5
+4.4
 4.5
 4.5
 
-308
-310
-321
-323
+300
+301
+312
+314
 
+3.4
+3.4
 3.5
 3.5
-3.6
-3.6
 
-229
-239
-240
-251
+220
+221
+232
+233
 
+2.5
+2.5
 2.6
-2.7
-2.7
-2.8
+2.6
 
-167
-177
-178
-188
+150
+150
+151
+161
 
-1.9
-2.0
-2.0
-2.1
+1.7
+1.7
+1.7
+1.8
+
+9001 – 9050
+9051 – 9100
+9101 – 9150
+9151 – 9200
+
+676
+689
+702
+706
+
+7.5
+7.6
+7.7
+7.7
+
+532
+544
+556
+559
+
+5.9
+6.0
+6.1
+6.1
 
 415
 417
@@ -33888,34 +33974,59 @@ CHF
 4.7
 
 324
-335
-346
-348
+326
+337
+339
 
 3.6
+3.6
 3.7
-3.8
-3.8
+3.7
 
-252
-263
-264
-275
+234
+245
+246
+256
 
+2.6
+2.7
+2.7
 2.8
-2.9
-2.9
-3.0
 
-189
-190
-200
-201
+162
+172
+173
+183
 
-2.1
-2.1
-2.2
-2.2
+1.8
+1.9
+1.9
+2.0
+
+9201 – 9250
+9251 – 9300
+9301 – 9350
+9351 – 9400
+
+719
+723
+736
+750
+
+7.8
+7.8
+7.9
+8.0
+
+571
+575
+587
+600
+
+6.2
+6.2
+6.3
+6.4
 
 442
 445
@@ -33928,162 +34039,241 @@ CHF
 4.9
 
 350
-361
-373
-375
+352
+363
+365
 
 3.8
+3.8
 3.9
-4.0
-4.0
+3.9
 
-276
-287
-289
-300
+258
+268
+270
+281
+
+2.8
+2.9
+2.9
+3.0
+
+184
+185
+195
+196
+
+2.0
+2.0
+2.1
+2.1
+
+9401 – 9450
+9451 – 9500
+9501 – 9550
+9551 – 9600
+
+754
+767
+771
+785
+
+8.0
+8.1
+8.1
+8.2
+
+603
+615
+619
+631
+
+6.4
+6.5
+6.5
+6.6
+
+471
+473
+485
+488
+
+5.0
+5.0
+5.1
+5.1
+
+377
+379
+381
+392
+
+4.0
+4.0
+4.0
+4.1
+
+282
+293
+295
+306
 
 3.0
 3.1
 3.1
 3.2
 
-212
-213
-214
-225
+207
+208
+219
+220
 
+2.2
+2.2
 2.3
 2.3
-2.3
-2.4
 
-471
-473
-476
-488
+9601 – 9650
+9651 – 9700
+9701 – 9750
+9751 – 9800
 
-5.0
-5.0
-5.0
-5.1
+798
+803
+816
+821
 
-377
-388
-390
-402
+8.3
+8.3
+8.4
+8.4
 
-4.0
-4.1
-4.1
-4.2
+635
+648
+651
+664
 
-301
-303
-314
-315
+6.6
+6.7
+6.7
+6.8
 
-3.2
-3.2
-3.3
-3.3
-
-226
-236
-238
-248
-
-2.4
-2.5
-2.5
-2.6
-
-490
+500
 503
-505
-508
+515
+518
 
-5.1
 5.2
 5.2
-5.2
+5.3
+5.3
 
-404
-416
-418
-430
+394
+406
+408
+420
 
+4.1
+4.2
 4.2
 4.3
-4.3
-4.4
 
-327
-328
-330
-342
+308
+319
+320
+332
 
+3.2
+3.3
+3.3
 3.4
-3.4
-3.4
-3.5
 
-250
-251
-262
-263
+221
+232
+233
+244
 
-2.6
-2.6
-2.7
-2.7
+2.3
+2.4
+2.4
+2.5
 
-520
+9801 – 9850
+9851 – 9900
+9901 – 9950
+9951 – 10000
+
+835
+849
+853
+867
+
+8.5
+8.6
+8.6
+8.7
+
+677
+681
+694
+698
+
+6.9
+6.9
+7.0
+7.0
+
+530
 533
-535
-538
+545
+548
 
-5.3
 5.4
 5.4
-5.4
+5.5
+5.5
 
-432
-444
-446
+422
+434
+436
 448
 
+4.3
+4.4
 4.4
 4.5
-4.5
-4.5
 
-343
-355
-357
-369
+334
+335
+347
+349
 
+3.4
+3.4
 3.5
-3.6
-3.6
-3.7
+3.5
 
-275
-276
-287
-289
+245
+256
+258
+259
 
-2.8
-2.8
-2.9
-2.9
+2.5
+2.6
+2.6
+2.6
 
 73
 
-HN
+HY
 BruttoMonatseinkommen
 (Bar- und Naturallohn einschliesslich
 sämtliche Zulagen wie Kinderzulagen
 und Nebenleistungen)
+
+Der Tarif H gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt
+lebende und verwitwete steuerpflichtige Personen, die mit Kindern
+im gleichen Haushalt zusammen leben (Alleinerziehende).
 
 HALBFAMILIEN
 Alleinerziehende
@@ -34091,13 +34281,47 @@ Alleinerziehende
 
 2 Kinder
 
-H1N
+3 Kinder
 
-H2N
+4 Kinder
+
+5 Kinder
+
+6 Kinder
+
+H1Y
+
+H2Y
+
+H3Y
+
+H4Y
+
+H5Y
+
+H6Y
 
 CHF
 
 74
+
+Ausgabe 2015
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
 
 %
 
@@ -34110,288 +34334,253 @@ CHF
 11001 – 11500
 11501 – 12000
 
+9.0
+9.5
+10.1
+10.6
+
+7.4
+8.0
 8.5
 9.1
-9.6
-10.1
 
-7.2
-7.7
-8.2
-8.8
+5.9
+6.5
+7.1
+7.6
+
+4.7
+5.2
+5.6
+6.2
+
+3.8
+4.2
+4.7
+5.1
+
+2.9
+3.4
+3.8
+4.2
 
 12001 – 12500
 12501 – 13000
 13001 – 13500
 13501 – 14000
 
-10.6
 11.1
 11.6
-12.0
+12.1
+12.6
 
+9.6
+10.2
+10.6
+11.1
+
+8.2
+8.7
 9.3
 9.8
-10.3
-10.7
+
+6.8
+7.4
+7.9
+8.5
+
+5.5
+6.1
+6.6
+7.2
+
+4.7
+5.1
+5.5
+5.9
 
 14001 – 14500
 14501 – 15000
 15001 – 15500
 15501 – 16000
 
-12.5
-12.9
-13.4
-13.9
+13.1
+13.5
+14.0
+14.6
 
-11.2
 11.6
 12.1
 12.6
-
-16001 – 16500
-16501 – 17000
-17001 – 17500
-17501 – 18000
-
-14.4
-14.8
-15.3
-15.7
-
 13.1
-13.6
-14.0
-14.5
 
-18001 – 18500
-18501 – 19000
-19001 – 19500
-19501 – 20000
+10.3
+10.8
+11.3
+11.7
 
-16.0
-16.4
-16.7
-17.1
-
-14.9
-15.3
-15.6
-16.0
-
-20001 – 20500
-20501 – 21000
-21001 – 21500
-21501 – 22000
-
-17.4
-17.7
-18.0
-18.3
-
-16.3
-16.7
-17.0
-17.3
-
-22001 – 22500
-22501 – 23000
-23001 – 23500
-23501 – 24000
-
-18.6
-18.8
-19.1
-19.3
-
-17.6
-17.9
-18.1
-18.4
-
-Ausgabe 2014
-Der Tarif H gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt
-lebende und verwitwete steuerpflichtige Personen, die mit Kindern
-im gleichen Haushalt zusammen leben (Alleinerziehende).
-3 Kinder
-
-4 Kinder
-
-5 Kinder
-
-6 Kinder
-
-H3N
-
-H4N
-
-H5N
-
-H6N
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-5.8
-6.4
-6.9
-7.4
-
-4.8
-5.2
-5.7
-6.2
-
-3.9
-4.4
-4.8
-5.2
-
-3.1
-3.6
-4.0
-4.4
-
-8.0
-8.5
 9.0
 9.5
-
-6.7
-7.3
-7.8
-8.3
-
-5.6
-6.1
-6.6
-7.1
-
-4.8
-5.2
-5.6
-6.0
-
 10.0
 10.4
-10.9
-11.3
 
-8.8
-9.3
-9.7
-10.2
-
-7.6
-8.1
-8.6
-9.1
+7.7
+8.2
+8.7
+9.2
 
 6.5
 7.0
 7.5
 8.0
 
-11.8
-12.3
-12.8
-13.3
+16001 – 16500
+16501 – 17000
+17001 – 17500
+17501 – 18000
 
-10.6
-11.1
-11.6
-12.1
-
-9.5
-9.9
-10.4
-10.9
-
-8.4
-8.9
-9.3
-9.8
-
-13.7
-14.1
-14.5
-14.9
-
-12.5
-13.0
-13.4
-13.8
-
-11.4
-11.8
-12.3
-12.7
-
-10.2
-10.7
-11.2
-11.7
-
-15.3
+15.1
 15.6
 16.0
-16.3
+16.4
+
+13.6
+14.1
+14.6
+15.1
+
+12.2
+12.7
+13.3
+13.8
+
+10.9
+11.4
+11.9
+12.4
+
+9.7
+10.2
+10.6
+11.1
+
+8.5
+9.0
+9.5
+9.9
+
+18001 – 18500
+18501 – 19000
+19001 – 19500
+19501 – 20000
+
+16.8
+17.2
+17.6
+17.9
+
+15.5
+16.0
+16.4
+16.7
 
 14.2
-14.6
-14.9
-15.3
+14.7
+15.1
+15.5
 
-13.2
-13.5
+12.9
+13.4
 13.9
 14.3
 
-12.1
-12.5
+11.6
+12.2
+12.7
+13.1
+
+10.4
+10.9
+11.4
+11.9
+
+20001 – 20500
+20501 – 21000
+21001 – 21500
+21501 – 22000
+
+18.3
+18.6
+18.9
+19.2
+
+17.1
+17.4
+17.8
+18.1
+
+15.9
+16.3
+16.6
+17.0
+
+14.8
+15.1
+15.5
+15.9
+
+13.6
+14.0
+14.4
+14.8
+
+12.4
 12.9
 13.3
+13.7
 
+22001 – 22500
+22501 – 23000
+23001 – 23500
+23501 – 24000
+
+19.5
+19.8
+20.0
+20.3
+
+18.4
+18.7
+19.0
+19.3
+
+17.3
+17.6
+17.9
+18.2
+
+16.2
 16.6
 16.9
 17.2
-17.5
 
-15.6
-16.0
-16.3
-16.6
+15.2
+15.5
+15.8
+16.2
 
-14.7
-15.0
-15.3
-15.6
-
-13.7
-14.0
-14.4
-14.7
+14.1
+14.5
+14.8
+15.2
 
 75
 
-HN
+HY
 BruttoMonatseinkommen
 
-HALBFAMILIEN
+Ausgabe 2015
+
 Alleinerziehende
 
 (Bar- und Naturallohn einschliesslich
@@ -34402,13 +34591,47 @@ und Nebenleistungen)
 
 2 Kinder
 
-H1N
+3 Kinder
 
-H2N
+4 Kinder
+
+5 Kinder
+
+6 Kinder
+
+H1Y
+
+H2Y
+
+H3Y
+
+H4Y
+
+H5Y
+
+H6Y
 
 CHF
 
 %
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
+
+%
+
+CHF
 
 %
 
@@ -34417,45 +34640,105 @@ CHF
 25001 – 25500
 25501 – 26000
 
-19.6
+20.5
+20.8
+21.0
+21.2
+
+19.5
 19.8
 20.0
-20.2
+20.3
 
-18.7
-18.9
+18.5
+18.8
 19.1
 19.3
+
+17.5
+17.8
+18.1
+18.4
+
+16.5
+16.8
+17.1
+17.4
+
+15.5
+15.8
+16.2
+16.5
 
 26001 – 26500
 26501 – 27000
 27001 – 27500
 27501 – 28000
 
-20.4
-20.6
-20.8
-20.9
+21.4
+21.6
+21.8
+22.0
 
-19.5
+20.5
+20.7
+20.9
+21.1
+
+19.6
 19.8
-19.9
-20.1
+20.0
+20.2
+
+18.6
+18.9
+19.1
+19.4
+
+17.7
+18.0
+18.2
+18.5
+
+16.8
+17.1
+17.3
+17.6
 
 28001 – 28500
 28501 – 29000
 29001 – 29500
 29501 – 30000
 
-21.1
-21.3
-21.4
-21.6
+22.2
+22.4
+22.5
+22.7
 
-20.3
+21.3
+21.5
+21.7
+21.9
+
 20.5
 20.7
-20.8
+20.9
+21.1
+
+19.6
+19.8
+20.0
+20.2
+
+18.7
+19.0
+19.2
+19.4
+
+17.9
+18.1
+18.4
+18.6
 
 D
 
@@ -34465,103 +34748,11 @@ L – P 4.5 %
 
 76
 
-CHF
-
-Ausgabe 2014
 Der Tarif H gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt
 lebende und verwitwete steuerpflichtige Personen, die mit Kindern
 im gleichen Haushalt zusammen leben (Alleinerziehende).
-3 Kinder
 
-4 Kinder
-
-5 Kinder
-
-6 Kinder
-
-H3N
-
-H4N
-
-H5N
-
-H6N
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-CHF
-
-%
-
-17.8
-18.0
-18.3
-18.5
-
-16.8
-17.1
-17.4
-17.6
-
-15.9
-16.2
-16.5
-16.8
-
-15.0
-15.3
-15.7
-15.9
-
-18.7
-18.9
-19.1
-19.3
-
-17.9
-18.1
-18.3
-18.6
-
-17.0
-17.3
-17.5
-17.8
-
-16.2
-16.5
-16.7
-17.0
-
-19.5
-19.7
-19.9
-20.1
-
-18.8
-19.0
-19.2
-19.4
-
-18.0
-18.2
-18.4
-18.6
-
-17.2
-17.4
-17.7
-17.9
+HALBFAMILIEN
 
 Nebenerwerb
 Echte Grenzgänger aus Deutschland
@@ -34569,9 +34760,6 @@ Echte Grenzgänger aus Deutschland
 77
 
 TARIFEINSTUFUNGEN
-
-78
-
 Tarif A
 
 Der Tarif A gilt für ledige, geschiedene, gerichtlich oder tatsächlich getrennt lebende und verwitwete Personen, die nicht mit Kindern im gleichen Haushalt leben. Die Tarife A1 bis A6 dürfen nur nach vorheriger
@@ -34586,6 +34774,8 @@ eingetragene Partnerschaften, bei denen sich die Erwerbstätigkeit auf
 einen Partner beschränkt.
 
 Tarif C
+
+78
 
 Der Tarif C gilt für Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe leben und bei denen beide Ehegatten erwerbstätig sind
 (sogenannte Doppelverdiener). Der Tarif C gilt auch für gleichgeschlechtliche eingetragene Partnerschaften, sofern beide Partner erwerbstätig sind. Ab 1.1.2014 ist der Tarif C auch anzuwenden wenn
@@ -34629,14 +34819,13 @@ Tellistrasse 67
 quellensteuer@ag.ch
 www.ag.ch/steuern
 
-80
-
-Anhang 3 zur Verordnung über die Quellensteuer vom 22. November 2000
+651.711
+Anhang 3 zur Verordnung über die Quellensteuer vom 22. November 2000 1
 
 Tarif
 für die Quellensteuer auf Kapitalleistungen aus Vorsorge an
 Personen mit Wohnsitz im Ausland
-(gültig ab 1. Januar 2014 bis auf weiteres)
+Gültig ab 1. Januar 2015
 
 Tarif A
 Alleinstehende:
@@ -34661,94 +34850,61 @@ Personen, die in eingetragenen Partnerschaften leben.
 Zu beziehen
 beim Kantonalen Steueramt, Sektion Quellensteuer, Tellistrasse 67, Postfach 2531, 5001 Aarau
 
+1
+
+Anhang 3 zur Verordnung über die Quellensteuer (QStV-AG) vom 22. November 2000
+(SAR 651.711)
+
+651.711
+
 Tarif A
+
 Alleinstehende
-Ausgabe 2014
+Ausgabe 2015
 
 Kapitalleistung
 CHF
-CHF
-CHF
-CHF
-CHF
-CHF
-CHF
-CHF
-CHF
-CHF
-CHF
-CHF
-CHF
-CHF
-CHF
-CHF
-CHF
-CHF
-CHF
-CHF
-CHF
-CHF
-CHF
-CHF
-CHF
-CHF
-CHF
-CHF
-CHF
-CHF
-CHF
-CHF
-CHF
-CHF
-CHF
-CHF
-CHF
-CHF
-CHF
-CHF
-CHF
-
 0
-16'001
-17'001
-19'001
-20'001
-21'001
-22'001
-24'001
-25'001
-26'001
-27'001
-29'001
-30'001
-31'001
-32'001
-34'001
-35'001
-37'001
-39'001
-40'001
-42'001
-44'001
-46'001
-48'001
-50'001
-52'001
-54'001
-56'001
-58'001
-60'001
-63'001
-66'001
-68'001
-71'001
-74'001
-77'001
-81'001
-84'001
-88'001
-92'001
-96'001
+CHF 16'001
+CHF 17'001
+CHF 19'001
+CHF 20'001
+CHF 21'001
+CHF 22'001
+CHF 24'001
+CHF 25'001
+CHF 26'001
+CHF 27'001
+CHF 29'001
+CHF 30'001
+CHF 32'001
+CHF 33'001
+CHF 35'001
+CHF 36'001
+CHF 38'001
+CHF 40'001
+CHF 41'001
+CHF 43'001
+CHF 45'001
+CHF 47'001
+CHF 49'001
+CHF 51'001
+CHF 53'001
+CHF 55'001
+CHF 58'001
+CHF 60'001
+CHF 63'001
+CHF 65'001
+CHF 68'001
+CHF 71'001
+CHF 74'001
+CHF 77'001
+CHF 80'001
+CHF 84'001
+CHF 87'001
+CHF 91'001
+CHF 95'001
+CHF 100'001
 
 Steuersatz
 bis 16'000
@@ -34763,35 +34919,35 @@ bis 26'000
 bis 27'000
 bis 29'000
 bis 30'000
-bis 31'000
 bis 32'000
-bis 34'000
+bis 33'000
 bis 35'000
-bis 37'000
-bis 39'000
+bis 36'000
+bis 38'000
 bis 40'000
-bis 42'000
-bis 44'000
-bis 46'000
-bis 48'000
-bis 50'000
-bis 52'000
-bis 54'000
-bis 56'000
+bis 41'000
+bis 43'000
+bis 45'000
+bis 47'000
+bis 49'000
+bis 51'000
+bis 53'000
+bis 55'000
 bis 58'000
 bis 60'000
 bis 63'000
-bis 66'000
+bis 65'000
 bis 68'000
 bis 71'000
 bis 74'000
 bis 77'000
-bis 81'000
+bis 80'000
 bis 84'000
-bis 88'000
-bis 92'000
-bis 96'000
+bis 87'000
+bis 91'000
+bis 95'000
 bis 100'000
+bis 104'000
 
 1.0
 1.1
@@ -34920,46 +35076,46 @@ CHF
 CHF
 CHF
 
-100'001
 104'001
-109'001
-114'001
-119'001
-125'001
-129'001
-134'001
-140'001
-145'001
-151'001
-156'001
-161'001
+108'001
+113'001
+118'001
+123'001
+128'001
+133'001
+138'001
+143'001
+149'001
+154'001
+160'001
 166'001
-172'001
-178'001
-185'001
-192'001
-200'001
-209'001
-218'001
-229'001
-240'001
-252'001
-266'001
-282'001
-299'001
-315'001
-332'001
-351'001
-373'001
-397'001
-425'001
-457'001
-494'001
-538'001
-591'001
-654'001
-734'001
-835'001
+171'001
+177'001
+184'001
+190'001
+198'001
+206'001
+215'001
+224'001
+235'001
+246'001
+258'001
+272'001
+288'001
+305'001
+325'001
+344'001
+364'001
+387'001
+414'001
+444'001
+478'001
+519'001
+567'001
+625'001
+696'001
+785'001
+902'001
 
 Steuersatz
 bis
@@ -35004,45 +35160,45 @@ bis
 bis
 über
 
-104'000
-109'000
-114'000
-119'000
-125'000
-129'000
-134'000
-140'000
-145'000
-151'000
-156'000
-161'000
+108'000
+113'000
+118'000
+123'000
+128'000
+133'000
+138'000
+143'000
+149'000
+154'000
+160'000
 166'000
-172'000
-178'000
-185'000
-192'000
-200'000
-209'000
-218'000
-229'000
-240'000
-252'000
-266'000
-282'000
-299'000
-315'000
-332'000
-351'000
-373'000
-397'000
-425'000
-457'000
-494'000
-538'000
-591'000
-654'000
-734'000
-835'000
+171'000
+177'000
+184'000
+190'000
+198'000
+206'000
+215'000
+224'000
+235'000
+246'000
+258'000
+272'000
+288'000
+305'000
+325'000
+344'000
+364'000
+387'000
+414'000
+444'000
+478'000
+519'000
+567'000
+625'000
+696'000
+785'000
+902'000
 1'000'000
 1'000'000
 
@@ -35130,9 +35286,12 @@ bis
 %
 %
 
+651.711
+
 Tarif B
+
 Verheiratete / Halbfamilien / Partnerschaften
-Ausgabe 2014
+Ausgabe 2015
 
 Kapitalleistung
 CHF
@@ -35183,78 +35342,118 @@ CHF
 40'001
 42'001
 45'001
-47'001
-49'001
+48'001
+50'001
 52'001
 54'001
-56'001
+57'001
 59'001
-61'001
-63'001
-66'001
-69'001
-72'001
-75'001
-77'001
-80'001
-83'001
-86'001
-89'001
-92'001
+62'001
+65'001
+67'001
+70'001
+73'001
+76'001
+79'001
+82'001
+85'001
+88'001
+91'001
 95'001
-99'001
+98'001
 102'001
-106'001
+105'001
 109'001
 113'001
 117'001
 121'001
-126'001
-130'001
+125'001
+129'001
 133'001
 137'001
-142'001
+141'001
+146'001
 
 Steuersatz
-bis 31'000
-bis 33'000
-bis 36'000
-bis 38'000
-bis 40'000
-bis 42'000
-bis 45'000
-bis 47'000
-bis 49'000
-bis 52'000
-bis 54'000
-bis 56'000
-bis 59'000
-bis 61'000
-bis 63'000
-bis 66'000
-bis 69'000
-bis 72'000
-bis 75'000
-bis 77'000
-bis 80'000
-bis 83'000
-bis 86'000
-bis 89'000
-bis 92'000
-bis 95'000
-bis 99'000
-bis 102'000
-bis 106'000
-bis 109'000
-bis 113'000
-bis 117'000
-bis 121'000
-bis 126'000
-bis 130'000
-bis 133'000
-bis 137'000
-bis 142'000
-bis 146'000
+bis
+bis
+bis
+bis
+bis
+bis
+bis
+bis
+bis
+bis
+bis
+bis
+bis
+bis
+bis
+bis
+bis
+bis
+bis
+bis
+bis
+bis
+bis
+bis
+bis
+bis
+bis
+bis
+bis
+bis
+bis
+bis
+bis
+bis
+bis
+bis
+bis
+bis
+bis
+
+31'000
+33'000
+36'000
+38'000
+40'000
+42'000
+45'000
+48'000
+50'000
+52'000
+54'000
+57'000
+59'000
+62'000
+65'000
+67'000
+70'000
+73'000
+76'000
+79'000
+82'000
+85'000
+88'000
+91'000
+95'000
+98'000
+102'000
+105'000
+109'000
+113'000
+117'000
+121'000
+125'000
+129'000
+133'000
+137'000
+141'000
+146'000
+150'000
 
 1.0
 1.1
@@ -35337,126 +35536,165 @@ bis 146'000
 %
 
 Kapitalleistung
-CHF 146'001
-CHF 151'001
-CHF 155'001
-CHF 159'001
-CHF 164'001
-CHF 169'001
-CHF 174'001
-CHF 180'001
-CHF 185'001
-CHF 191'001
-CHF 197'001
-CHF 204'001
-CHF 211'001
-CHF 218'001
-CHF 226'001
-CHF 235'001
-CHF 245'001
-CHF 255'001
-CHF 266'001
-CHF 278'001
-CHF 290'001
-CHF 303'001
-CHF 317'001
-CHF 331'001
-CHF 348'001
-CHF 366'001
-CHF 386'001
-CHF 408'001
-CHF 433'001
-CHF 462'001
-CHF 494'001
-CHF 531'001
-CHF 574'001
-CHF 619'001
-CHF 662'001
-CHF 712'001
-CHF 770'001
-CHF 839'001
-CHF 929'001
+CHF
+CHF
+CHF
+CHF
+CHF
+CHF
+CHF
+CHF
+CHF
+CHF
+CHF
+CHF
+CHF
+CHF
+CHF
+CHF
+CHF
+CHF
+CHF
+CHF
+CHF
+CHF
+CHF
+CHF
+CHF
+CHF
+CHF
+CHF
+CHF
+CHF
+CHF
+CHF
+CHF
+CHF
+CHF
+CHF
+CHF
+CHF
 CHF
 
+150'001
+154'001
+159'001
+163'001
+168'001
+173'001
+178'001
+184'001
+190'001
+196'001
+204'001
+210'001
+218'001
+225'001
+234'001
+242'001
+252'001
+262'001
+273'001
+286'001
+299'001
+314'001
+330'001
+345'001
+362'001
+380'001
+401'001
+424'001
+449'001
+478'001
+511'001
+548'001
+592'001
+643'001
+693'001
+748'001
+811'001
+886'001
+
+bis
+bis
+bis
+bis
+bis
+bis
+bis
+bis
+bis
+bis
+bis
+bis
+bis
+bis
+bis
+bis
+bis
+bis
+bis
+bis
+bis
+bis
+bis
+bis
+bis
+bis
+bis
+bis
+bis
+bis
+bis
+bis
+bis
+bis
+bis
+bis
+bis
+bis
+über
+
 Steuersatz
-bis
-151'000
-bis
-155'000
-bis
+154'000
 159'000
-bis
-164'000
-bis
-169'000
-bis
-174'000
-bis
-180'000
-bis
-185'000
-bis
-191'000
-bis
-197'000
-bis
+163'000
+168'000
+173'000
+178'000
+184'000
+190'000
+196'000
 204'000
-bis
-211'000
-bis
+210'000
 218'000
-bis
-226'000
-bis
-235'000
-bis
-245'000
-bis
-255'000
-bis
-266'000
-bis
-278'000
-bis
-290'000
-bis
-303'000
-bis
-317'000
-bis
-331'000
-bis
-348'000
-bis
-366'000
-bis
-386'000
-bis
-408'000
-bis
-433'000
-bis
-462'000
-bis
-494'000
-bis
-531'000
-bis
-574'000
-bis
-619'000
-bis
-662'000
-bis
-712'000
-bis
-770'000
-bis
-839'000
-bis
-929'000
-bis 1'000'000
-über 1'000'000
+225'000
+234'000
+242'000
+252'000
+262'000
+273'000
+286'000
+299'000
+314'000
+330'000
+345'000
+362'000
+380'000
+401'000
+424'000
+449'000
+478'000
+511'000
+548'000
+592'000
+643'000
+693'000
+748'000
+811'000
+886'000
+1'000'000
+1'000'000
 
 4.9
 5.0
@@ -35496,10 +35734,8 @@ bis 1'000'000
 8.4
 8.5
 8.6
-8.7
-8.7
+8.6
 
-%
 %
 %
 %
