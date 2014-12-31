@@ -1,10 +1,10 @@
 ---
 jurisdiction: "SG"
 number: "331.538.1"
-title: "Regierungsbeschluss über die Prämienverbilligung 2014 für in der Schweiz obligatorisch versicherte Personen in einem EU-Mitgliedstaat"
+title: "Regierungsbeschluss über die Prämienverbilligung 2015 für in der Schweiz obligatorisch versicherte Personen in einem EU-Mitgliedstaat"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/79832/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/79833/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16110"
 format: "pdf"
 ---
@@ -14,9 +14,9 @@ Gesetzessammlung des Kantons St.Gallen
 331.538.1
 
 Regierungsbeschluss
-über die Prämienverbilligung 2014 für in der Schweiz
+über die Prämienverbilligung 2015 für in der Schweiz
 obligatorisch versicherte Personen in einem EU-Mitgliedstaat
-vom 10. Dezember 2013 (Stand 1. Januar 2014)
+vom 9. Dezember 2014 (Stand 1. Januar 2015)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -26,7 +26,7 @@ als Beschluss: 2
 I. Referenzprämien
 Art. 1
 
-(I.)
+(1.)
 
 Prämienregionen
 a) Grundsatz
@@ -39,8 +39,7 @@ Art. 2
 
 b) Zugehörigkeit
 
-Die Zugehörigkeit zur Prämienregion richtet sich nach dem Arbeitsort im Zeitpunkt der Antragstellung. Eine Änderung in der Zugehörigkeit zur Prämienregion
-wird im Folgejahr berücksichtigt.
+Die Zugehörigkeit zur Prämienregion richtet sich nach dem Arbeitsort im Zeitpunkt der Antragstellung.
 1
 
 Art. 3
@@ -48,35 +47,35 @@ Art. 3
 Höhe
 
 Die regionalen Referenzprämien betragen:
-a) für eine erwachsene Person
-1. Region 1: Fr. 3742.20
-2. Region 2: Fr. 3394.20
-3. Region 3: Fr. 3279.–
+a) für eine erwachsene Person ab dem 26. Altersjahr
+1. Region 1: Fr. 3867.00
+2. Region 2: Fr. 3520.20
+3. Region 3: Fr. 3387.00
 1
 
 1
 2
 
 sGS 331.111.
-Im Amtsblatt veröffentlicht am 23. Dezember 2013, ABl 2013, 3516 ff.; in Vollzug ab 1. Januar
-2014.
+Im Amtsblatt veröffentlicht am 22. Dezember 2014, ABl 2014, 3553 ff.; in Vollzug ab 1. Januar
+2015.
 
-nGS 2014–031
+nGS 2015-035
 
 331.538.1
 b) für eine erwachsene Person bis zum vollendeten 25. Altersjahr
-1. Region 1: Fr. 3548.40
-2. Region 2: Fr. 3235.20
-3. Region 3: Fr. 3130.80
+1. Region 1: Fr. 3718.80
+2. Region 2: Fr. 3404.40
+3. Region 3: Fr. 3262.80
 c) für ein Kind
-1. Region 1: Fr. 844.80
-2. Region 2: Fr. 775.20
-3. Region 3: Fr. 756.–
+1. Region 1: Fr. 866.40
+2. Region 2: Fr. 789.60
+3. Region 3: Fr. 768.00
 
 II. Belastungsgrenzen
 Art. 4
 
-(II.)
+(2.)
 
 Massgebendes Einkommen
 
@@ -91,22 +90,22 @@ Höhe
 
 Die Belastungsgrenzen in Prozent betragen:
 a) für erwerbstätige Personen
-1. massgebendes Einkommen bis Fr. 7500.–: 11,8 Prozent
-2. massgebendes Einkommen von Fr. 7501.– bis Fr. 12 500.–: 13,8 Prozent
-3. massgebendes Einkommen ab Fr. 12 501.–: 14,8 Prozent
+1. massgebendes Einkommen bis Fr. 7500.–: 12,4 Prozent
+2. massgebendes Einkommen von Fr. 7501.– bis Fr. 12 500.–: 14,4 Prozent
+3. massgebendes Einkommen ab Fr. 12 501.–: 15,4 Prozent
 b) für erwerbstätige Personen und mitversicherte Ehepartnerinnen oder -partner
-1. massgebendes Einkommen bis Fr. 10 000.–: 11,8 Prozent
-2. massgebendes Einkommen von Fr. 10 001.– bis Fr. 15 000.–: 13,8 Prozent
-3. massgebendes Einkommen ab Fr. 15 001.–: 14,8 Prozent
+1. massgebendes Einkommen bis Fr. 10 000.–: 12,4 Prozent
+2. massgebendes Einkommen von Fr. 10 001.– bis Fr. 15 000.–: 14,4 Prozent
+3. massgebendes Einkommen ab Fr. 15 001.–: 15,4 Prozent
 c) für erwerbstätige Personen und mitversicherte Kinder
-1. massgebendes Einkommen bis Fr. 10 000.–: 11,8 Prozent
-2. massgebendes Einkommen von Fr. 10 001.– bis Fr. 15 000.–: 13,8 Prozent
-3. massgebendes Einkommen ab Fr. 15 001.–: 15,8 Prozent
+1. massgebendes Einkommen bis Fr. 10 000.–: 12,4 Prozent
+2. massgebendes Einkommen von Fr. 10 001.– bis Fr. 15 000.–: 14,4 Prozent
+3. massgebendes Einkommen ab Fr. 15 001.–: 16,4 Prozent
 d) für erwerbstätige Personen und mitversicherte Ehepartnerinnen oder -partner
-mit Kindern
-1. massgebendes Einkommen bis Fr. 15 000.–: 11,8 Prozent
-2. massgebendes Einkommen von Fr. 15 001.– bis Fr. 20 000.–: 13,8 Prozent
-3. massgebendes Einkommen ab Fr. 20 001.–: 15,8 Prozent
+sowie mitversicherte Kinder
+1. massgebendes Einkommen bis Fr. 15 000.–: 12,4 Prozent
+2. massgebendes Einkommen von Fr. 15 001.– bis Fr. 20 000.–: 14,4 Prozent
+3. massgebendes Einkommen ab Fr. 20 001.–: 16,4 Prozent
 1
 
 3
@@ -120,7 +119,7 @@ sGS 331.111.
 III. Obergrenze des Einkommens
 Art. 6
 
-(III.)
+(3.)
 
 Betrag
 
@@ -139,7 +138,8 @@ k) für Verheiratete mit vier Kindern Fr. 103 400.–
 l) für Verheiratete mit fünf und mehr Kindern Fr. 106 700.–
 1
 
-Art. 12 Abs. 3 und 4 der Verordnung zum Einführungsgesetz zur Bundesgesetzgebung über die Krankenversicherung vom 12. Dezember 19955 werden sachgemäss angewendet.
+Art. 12 Abs. 3 der Verordnung zum Einführungsgesetz zur Bundesgesetzgebung
+über die Krankenversicherung vom 12. Dezember 19955 wird sachgemäss angewendet.
 2
 
 Art. 7
@@ -148,44 +148,33 @@ Kaufkraftindex
 
 Für die Umrechnung des anrechenbaren Einkommens in die Kaufkraft im Wohnsitzstaat der anspruchsberechtigten Person werden die Umrechnungsfaktoren nach
 Art. 1 der Verordnung des Eidgenössischen Departementes des Innern über die
-Preisniveauindizes und die Durchschnittsprämien 2014 für den Anspruch auf Prämienverbilligung in der Europäischen Union, in Island und in Norwegen 6 angewendet.
+Preisniveauindizes und die Durchschnittsprämien 2015 für den Anspruch auf Prämienverbilligung in der Europäischen Union, in Island und in Norwegen 6 angewendet.
 1
-
-4
-5
-6
-
-SR 832.10.
-sGS 331.111.
-SR 832.112.51.
-
-3
-
-331.538.1
 
 IV. Schlussbestimmungen
 Art. 8
 
-(IV.)
-
-Aufhebung bisherigen Rechts
-
-Der Regierungsbeschluss über die Prämienverbilligung 2013 für in der Schweiz
-obligatorisch versicherte Personen in einem EU-Mitgliedstaat vom 4. Dezember 20127 wird aufgehoben.
-1
-
-Art. 9
-1
-
 7
 
+Art. 9
+
+8
+
 4
+5
+6
+7
+8
 
-Vollzugsbeginn
+(4.)
 
-Dieser Erlass wird ab 1. Januar 2014 angewendet.
+SR 832.10.
+sGS 331.111.
+SR 832.112.51.
+Die Aufhebung bisherigen Rechts wird nicht aufgeführt.
+Der Vollzugsbeginn wird nicht aufgeführt.
 
-nGS 48–32 (sGS 331.538.1).
+3
 
 331.538.1
 
@@ -197,16 +186,18 @@ Erlass
 Grunderlass
 
 nGS-Fundstelle
-2014–031
+2015-035
 
 Erlassdatum Vollzugsbeginn
-10.12.2013
-01.01.2014
+09.12.2014
+01.01.2015
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum Vollzugsbeginn
-10.12.2013
-01.01.2014
+09.12.2014
+01.01.2015
+
+4
 
 Bestimmung
 Erlass
@@ -215,6 +206,4 @@ Erlass
 Grunderlass
 
 nGS-Fundstelle
-2014–031
-
-5
+2015-035
