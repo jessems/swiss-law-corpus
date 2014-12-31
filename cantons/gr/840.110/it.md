@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "840.110"
 title: "Verordnung zum Brandschutzgesetz"
 lang: "it"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/52123/it"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/52129/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9825"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 840.110
 
 Ordinanza relativa alla legge sulla protezione antincendio
-del 26 ottobre 2010 (stato 1 gennaio 2013)
+del 26 ottobre 2010 (stato 1 gennaio 2015)
 
 emanata dal Governo il 26 ottobre 2010
 visto l'art. 45 cpv. 1 della Costituzione cantonale1)
@@ -31,23 +31,19 @@ Definizione
 1. Edifici e impianti senza particolare pericolo
 1
 Sono considerati edifici e impianti senza particolare pericolo:
-a)
-edifici abitativi massicci fino al limite degli edifici alti;
-b)
-edifici abitativi realizzati con costruzione di tipo combustibile con un massimo di tre piani;
+a) * edifici abitativi massicci della categoria altezza ridotta e media;
+b) * edifici abitativi realizzati con costruzione di tipo combustibile della categoria
+altezza ridotta;
 c)
 autorimesse per veicoli a motore con una superficie del piano fino a 600 m²;
 d)
 edifici rurali e aziende agricole con un volume fino a 3000 m³;
 e)
 piccole aziende artigianali che non sono a rischio di incendio o di esplosione;
-f)
-esercizi pubblici con un'occupazione massima di 100 persone;
-g)
-edifici annessi (ad es. casette da giardino, ripari per biciclette, stalle per piccoli animali, piccoli depositi).
-h)
-dispositivi tecnici di protezione antincendio e impianti tecnici dell'edificio per
-edifici e impianti secondo le lettere a-g.
+f) * esercizi pubblici e locali di vendita situati al pianterreno con un'occupazione
+massima di 100 persone;
+g) * edifici con dimensioni ridotte;
+h) * edifici annessi (ad es. casette da giardino, ripari per biciclette, stalle per piccoli animali, piccoli depositi);
 1)
 
 CSC 110.100
@@ -57,6 +53,11 @@ CSC 110.100
 1
 
 840.110
+i) *
+
+dispositivi tecnici di protezione antincendio e impianti tecnici dell'edificio per
+edifici e impianti secondo le lettere a-h.
+
 Art. 3
 2. Edifici e impianti con particolare pericolo
 1
@@ -77,9 +78,8 @@ eventi con una concentrazione di persone che supera l'occupazione dei locali
 determinante per le vie di fuga necessarie;
 b)
 eventi con attività incompatibili con le vie di fuga dei locali;
-c)
-eventi all'aperto a partire da 500 persone e in costruzioni provvisorie a partire
-da 200 persone.
+c) * eventi all'aperto a partire da 1000 persone e in tende o costruzioni provvisorie
+a partire da 300 persone.
 Art. 5
 Quantità che possono essere depositate senza autorizzazione
 1
@@ -170,49 +170,36 @@ Art. 10
 Vanno controllati ogni due anni:
 a)
 gli edifici a rischio d'incendio e di esplosione;
-b)
-le attività di alloggio quali ospedali, case di riposo e di cura che ospitano dieci
-o più persone non autosufficienti;
-c)
-negozi e grandi magazzini con una superficie globale di vendita superiore a
-1200 m²;
-d)
-costruzioni e impianti con locali a grande concentrazione di persone, in particolare sale multiuso, palestre e padiglioni espositivi, edifici scolastici con sale
-multiuso, stazioni ferroviarie, teatri, cinema, ristoranti ed edifici simili dotati
-di spazi in cui possono trattenersi più di 100 persone;
-e)
-esercizi artigianali e industriali.
+b) * negozi con una superficie complessiva, collegata come compartimenti tagliafuoco, superiore a 2400 m².
+c) * …
+d) * …
+e) * …
 2
 Vanno controllati ogni cinque anni:
-a)
-le attività di alloggio quali alberghi, pensioni e colonie di vacanza che ospitano quindici o più persone autosufficienti;
-b)
-le attività di alloggio isolate;
-c)
-edifici alti il cui ultimo piano si trova a oltre 22 m sopra il terreno limitrofo riservato ai pompieri, o con un'altezza di gronda superiore a 25 m.
-d)
-edifici rurali e aziende agricole con un volume superiore a 3000 m³;
-e)
-locali di vendita con una superficie di vendita di meno di 1200 m², nella misura in cui il numero massimo di persone sia superiore a 100;
-f)
-autorimesse per veicoli a motore con una superficie del piano superiore a
-600 m²;
-g)
-piccole aziende artigianali che non sono a rischio di incendio o di esplosione;
-h)
-esercizi pubblici fino a un massimo di 100 persone.
+a) * le attività di alloggio quali ospedali, case per anziani e di cura che ospitano
+costantemente o temporaneamente 20 o più persone non autosufficienti;
+b) * le attività di alloggio quali alberghi, pensioni e colonie di vacanza che ospitano costantemente o temporaneamente 20 o più persone autosufficienti;
+c) * le attività di alloggio isolate, non completamente allacciate che ospitano costantemente o temporaneamente 20 o più persone in grado di muoversi in
+montagna;
+d) * grattacieli con un'altezza complessiva superiore ai 30 m;
+e) * edifici rurali e aziende agricole con un volume superiore a 3000 m³;
+f) * negozi con una superficie complessiva, collegata come compartimenti tagliafuoco, superiore a 1200 m², fino a 2400 m²;
+g) * locali di vendita con una superficie di vendita superiore a 600 m², fino a 1200
+m²;
+h) * locali a grande concentrazione di persone in cui possono trattenersi più di 300
+persone, in particolare sale multiuso, palestre e padiglioni espositivi, sale, teatri, cinema, ristoranti e luoghi di riunione simili;
+i) * parcheggi con una superficie del piano superiore a 600 m²;
+k) * esercizi artigianali e industriali;
+l) * edifici scolastici, scuole dell'infanzia, strutture di custodia collettiva diurna.
 3
 Vanno controllati ogni dieci anni:
-a)
-edifici abitativi con impianti di combustione individuali;
-b)
-autosili e autorimesse per veicoli a motore con una superficie del piano fino a
+a) * autorimesse per veicoli a motore con una superficie del piano da 150 m² a
 600 m²;
-c)
-edifici amministrativi
-d)
-locali di vendita con una superficie di vendita inferiore ai 1200 m², qualora il
-numero di persone non sia superiore a 100;
+b) * edifici amministrativi;
+c) * locali di vendita con una superficie di vendita da 100 m² a 600 m²;
+d) * locali con concentrazione di persone ridotta in cui possono trattenersi da 50 a
+300 persone, in particolare sale multiuso, palestre e padiglioni espositivi, sale,
+teatri, cinema, ristoranti.
 4
 L'autorità di controllo competente può prolungare l'intervallo del controllo periodico per edifici e impianti con una valutazione positiva dei rischi di polizia del fuoco o
 con uno stato impeccabile di protezione antincendio, mentre può abbreviarlo per edifici e impianti con una valutazione negativa dei rischi o in uno stato di protezione
@@ -550,18 +537,152 @@ AGS 1995, 3449; CSC 838.350
 Tabella modifiche - Secondo decisione
 Decisione
 26.10.2010
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
 
 Entrata in vigore
 01.01.2011
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
 
 Elemento
 atto normativo
+Art. 2 cpv. 1, a)
+Art. 2 cpv. 1, b)
+Art. 2 cpv. 1, f)
+Art. 2 cpv. 1, g)
+Art. 2 cpv. 1, h)
+Art. 2 cpv. 1, i)
+Art. 4 cpv. 1, c)
+Art. 10 cpv. 1, b)
+Art. 10 cpv. 1, c)
+Art. 10 cpv. 1, d)
+Art. 10 cpv. 1, e)
+Art. 10 cpv. 2, a)
+Art. 10 cpv. 2, b)
+Art. 10 cpv. 2, c)
+Art. 10 cpv. 2, d)
+Art. 10 cpv. 2, e)
+Art. 10 cpv. 2, f)
+Art. 10 cpv. 2, g)
+Art. 10 cpv. 2, h)
+Art. 10 cpv. 2, i)
+Art. 10 cpv. 2, k)
+Art. 10 cpv. 2, l)
+Art. 10 cpv. 3, a)
+Art. 10 cpv. 3, b)
+Art. 10 cpv. 3, c)
+Art. 10 cpv. 3, d)
+Allegato 1
 
 Cambiamento
 prima versione
+modifica
+modifica
+modifica
+modifica
+modifica
+introduzione
+modifica
+modifica
+abrogazione
+abrogazione
+abrogazione
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+introduzione
+introduzione
+introduzione
+modifica
+modifica
+modifica
+modifica
+contenuto modificato
 
 Rimando AGS
--
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
 
 11
 
@@ -570,127 +691,235 @@ Rimando AGS
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
+Art. 2 cpv. 1, a)
+Art. 2 cpv. 1, b)
+Art. 2 cpv. 1, f)
+Art. 2 cpv. 1, g)
+Art. 2 cpv. 1, h)
+Art. 2 cpv. 1, i)
+Art. 4 cpv. 1, c)
+Art. 10 cpv. 1, b)
+Art. 10 cpv. 1, c)
+Art. 10 cpv. 1, d)
+Art. 10 cpv. 1, e)
+Art. 10 cpv. 2, a)
+Art. 10 cpv. 2, b)
+Art. 10 cpv. 2, c)
+Art. 10 cpv. 2, d)
+Art. 10 cpv. 2, e)
+Art. 10 cpv. 2, f)
+Art. 10 cpv. 2, g)
+Art. 10 cpv. 2, h)
+Art. 10 cpv. 2, i)
+Art. 10 cpv. 2, k)
+Art. 10 cpv. 2, l)
+Art. 10 cpv. 3, a)
+Art. 10 cpv. 3, b)
+Art. 10 cpv. 3, c)
+Art. 10 cpv. 3, d)
+Allegato 1
 
 12
 
 Decisione
 26.10.2010
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
+16.12.2014
 
 Entrata in vigore
 01.01.2011
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
 
 Cambiamento
 prima versione
+modifica
+modifica
+modifica
+modifica
+modifica
+introduzione
+modifica
+modifica
+abrogazione
+abrogazione
+abrogazione
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+introduzione
+introduzione
+introduzione
+modifica
+modifica
+modifica
+modifica
+contenuto modificato
 
 Rimando AGS
--
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
+2014-040
 
 840.110-A1
 
-Appendice 1: Art. 1
-(stato 1° gennaio 2013)
+Appendice 1: art. 1
+(Stato 1° gennaio 2015)
 
-1. Prescrizioni di protezione antincendio dell'Associazione degli
-istituti cantonali di assicurazione antincendio
+1.
+Prescrizioni di protezione antincendio dell'Associazione
+degli istituti cantonali di assicurazione antincendio
 
-1.1. NORMA DI PROTEZIONE ANTINCENDIO
--
+NORMA DI PROTEZIONE ANTINCENDIO
+–
 
-Norma di protezione antincendio, n. 1-03
+Norma di protezione antincendio, n. 1-15
 
-1.2. DIRETTIVE DI PROTEZIONE ANTINCENDIO
--
+DIRETTIVE DI PROTEZIONE ANTINCENDIO
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
 
-Prevenzione antincendio – Sicurezza nelle aziende e nei cantieri, n. 11-03
-Materiali da costruzione e parti della costruzione – Classificazione, n. 12-03
-Utilizzo di materiali da costruzione combustibili, n. 13-03
-Strutture portanti, n. 14-03
-Distanze di sicurezza – Compartimenti tagliafuoco, n. 15-03
-Vie di fuga e di soccorso, n. 16-03
-Segnalazione delle vie di fuga – Illuminazione di sicurezza – Alimentazione
-elettrica di emergenza, n. 17-03
-Dispositivi di spegnimento, n. 18-03
-Impianti sprinkler, n. 19-03
-Impianti di rivelazione d'incendio, n. 20-03
-Impianti di rivelazione di gas, n. 21-03
-Impianti di evacuazione di fumo e calore, n. 22-03
-Impianti parafulmine, n. 23-03
-Impianti ascensori, n. 24-03
-Impianti termotecnici, n. 25-03
-Impianti tecnici di aerazione, n. 26-03
-Sostanze pericolose, n. 27-03
-Liquidi combustibili, n. 28-03
+Concetti e definizioni, n. 10-15
+Garanzia della qualità nella protezione antincendio, n. 11-15
+Prevenzione incendi e protezione antincendio organizzativa, n. 12-15
+Materiali da costruzione e parti della costruzione, n. 13-15
+Utilizzo di materiali da costruzione, n. 14-15
+Distanze di sicurezza antincendio, Strutture portanti, Compartimenti tagliafuoco,
+n. 15-15
+Vie di fuga e di soccorso, n. 16-15
+Segnalazione delle vie di fuga, Illuminazione di sicurezza, Alimentazione elettrica d'emergenza, n. 17-15
+Dispositivi di spegnimento, n. 18-15
+Impianti sprinkler, n. 19-15
+Impianti di rivelazione d'incendio, n. 20-15
+Impianti d'evacuazione di fumo e calore, n. 21-15
+Sistemi parafulmine, n. 22-15
+Impianti di trasporto, n. 23-15
+Impianti termotecnici, n. 24-15
+Impianti tecnici d'aerazione, n. 25-15
+Sostanze pericolose, n. 26-15
+Procedura di comprova nella protezione antincendio, n. 27-15
+Procedura di riconoscimento, n. 28-15
 
 1
 
 840.110-A1
-2. Direttive e linee guida di organizzazioni del settore dichiarate
-vincolanti dall'Associazione degli istituti cantonali di
-assicurazione antincendio
 
-2.1. DIRETTIVE CONCERNENTI GAS LIQUEFATTI DELLA
-COMMISSIONE FEDERALE DI COORDINAMENTO
-PER LA SICUREZZA SUL LAVORO (CFSL) SU:
--
-
-Parte 1: Recipienti, stoccaggio, carico e travaso
-Parte 2: Uso di gas liquefatti nell'economia domestica, nell'artigianato e nell'industria
-
-2.2. DIRETTIVE DELLA SOCIETÀ SVIZZERA DELL'
-INDUSTRIA DEL GAS E DELLE ACQUE (SSIGA) SU:
--
-
-Direttive gas (installazioni a gas, installazione di apparecchi a gas, condotte di
-raccordo domestico) G1
-Direttive sui riscaldamenti a gas con potenza nominale superiore a 70 kW e
-pressione d'esercizio fino a 5 bar, G3
-Radiatori a gas e impianti di riscaldamento dell'aria a gas, G5
-
-2.3. LINEE GUIDA DELL'ASSOCIAZIONE SVIZZERA
-DEGLI ELETTROTECNICI (ELECTROSUISSE) SU:
--
-
-4022: Sistemi parafulmine,
-4113: Collegamento a terra,
-
-3. Istruzioni dell'Assicurazione fabbricati
--
+2.
+–
+–
+–
+–
+–
+–
 
 2
 
-Istruzione GR n. 01 "Organizzazione della protezione antincendio nei comuni"
-Istruzione GR n. 02 "Distanze di sicurezza"
-Istruzione GR n. 03 "Tetti in scandole di legno"
-Istruzione GR n. 04 "Dispositivi di spegnimento"
-Istruzione GR n. 05 "Rivestimento delle porte EI 30"
-Istruzione GR n. 06 "Sussidiamento di impianti di rivelazione e di estinzione
-incendi e di parafulmini"
-Istruzione GR n. 07 "Protezione antincendio in cantieri"
-Istruzione GR n. 08 "Serrande tagliafuoco in edifici abitativi e amministrativi"
-
-840.110-A1
--
-
-Istruzione GR n. 09 "Esame del progetto, collaudo e controllo periodico degli
-impianti sprinkler"
-Istruzione GR n. 10 "Termini di controllo e di pulizia di impianti di combustione
-(servizio spazzacamini)"
-Istruzione GR n. 11 "Capitolato degli oneri per gli incaricati della sicurezza in
-alberghi, ospizi, istituti, ospedali e simili"
-Istruzione GR n. 12 "Impianti meccanici di evacuazione di fumo e calore in
-autosili e rimesse per veicoli a motore"
-Istruzione GR n. 13 "Tende / Costruzioni temporanee"
-Istruzione GR n. 14 "Garage e tettoie per veicoli a motore con una superficie di
-base di fino a 150 m2"
-Istruzione GR n. 15 "Impianti di evacuazione di fumo e calore (EFC) in ambienti con grande concentrazione di persone e in locali di vendita"
-Istruzione GR n. 16 "Finiture di uffici pluriuso e a spazio aperto (open space)"
-Promemoria GR n. 17 "Impianti di evacuazione di fumo e calore (EFC) in negozi e grandi magazzini"
-Istruzione GR n. 18 "Impianti di evacuazione di fumo e calore a depressione di
-protezione dal fumo in locali commerciali e in magazzini"
-Istruzione GR n. 19 "Dimensionamento e costruzione di scale in edifici abitativi"
-Istruzione GR n. 20 "Apparecchi di comando combinati nelle vie di fuga"
-
-3
+Istruzioni dell'Assicurazione fabbricati
+Istruzione "Organizzazione della protezione antincendio nei comuni"
+Istruzione "Sussidiamento di impianti di rivelazione e di estinzione incendi e di
+parafulmini"
+Istruzione "Protezione antincendio in cantieri"
+Istruzione "Esame del progetto, collaudo e controllo periodico degli impianti
+sprinkler"
+Istruzione "Termini di controllo e di pulizia di impianti di combustione"
+Istruzione "Capitolato degli oneri per gli incaricati della sicurezza in alberghi,
+ospizi, istituti, ospedali e simili"
 
 840.110-A2
 
