@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "761.11"
 title: "Verordnung über den Feuerschutz"
 lang: "de"
-version: "2014-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/761.11/versions/1222/show_as_json"
+version: "2015-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/761.11/versions/1223/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3605"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über den Feuerschutz
 
-Vom 09.12.1997 (Stand 01.01.2014)
+Vom 09.12.1997 (Stand 01.01.2015)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -46,11 +46,11 @@ beschliesst:
 
 <sup>1</sup> Die Brandschutz-Vorschriften der Vereinigung Kantonaler Feuerversicherungen (VKF) werden verbindlich erklärt (§ 6 FeuG).
 
-<sup>2</sup> Sie bestehen aus
+<sup>2</sup> Sie bestehen aus: \*
 
-- a. der Brandschutznorm VKF, Ausgabe 2003;
+- a. \* der Brandschutznorm VKF, Ausgabe 2015;
 - b. den Brandschutzrichtlinien;
-- c. den Prüfbestimmungen.
+- c. \* den Prüfvorschriften.
 
 ###### § 2a Weitere verbindliche technische Vorschriften
 
@@ -224,6 +224,9 @@ GS 32.1038
 | 27.08.2013 | 01.01.2014 | § 17 | aufgehoben | GS 38.248 |
 | 27.08.2013 | 01.01.2014 | § 18 | aufgehoben | GS 38.248 |
 | 27.08.2013 | 01.01.2014 | § 19 | aufgehoben | GS 38.248 |
+| 10.03.2015 | 01.01.2015 | § 2 Abs. 2 | geändert | GS 2015.014 |
+| 10.03.2015 | 01.01.2015 | § 2 Abs. 2, Bst. a. | geändert | GS 2015.014 |
+| 10.03.2015 | 01.01.2015 | § 2 Abs. 2, Bst. c. | geändert | GS 2015.014 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -231,6 +234,9 @@ GS 32.1038
 |---|---|---|---|---|
 | Erlass | 09.12.1997 | 01.01.1998 | Erstfassung | GS 32.1038 |
 | § 2 | 14.12.2004 | 01.01.2005 | totalrevidiert | GS 35.385 |
+| § 2 Abs. 2 | 10.03.2015 | 01.01.2015 | geändert | GS 2015.014 |
+| § 2 Abs. 2, Bst. a. | 10.03.2015 | 01.01.2015 | geändert | GS 2015.014 |
+| § 2 Abs. 2, Bst. c. | 10.03.2015 | 01.01.2015 | geändert | GS 2015.014 |
 | § 2a Abs. 1 | 14.12.2004 | 01.01.2005 | geändert | GS 35.385 |
 | § 3 Abs. 1, Bst. e. | 14.12.2004 | 01.01.2005 | geändert | GS 35.385 |
 | § 3 Abs. 1, Bst. h. | 14.12.2004 | 01.01.2005 | geändert | GS 35.385 |
