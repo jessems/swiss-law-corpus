@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/1704_1704_1704"
 title: "Verordnung vom 25. Juni 1997 über die Aus-, Ein- und Durchfuhr zivil und militärisch verwendbarer Güter sowie besonderer militärischer Güter (Güterkontrollverordnung, GKV)"
 short: "GKV"
 lang: "de"
-version: "2014-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1704_1704_1704/20140901/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1704_1704_1704-20140901-de-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1704_1704_1704/20150101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1704_1704_1704-20150101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ militärischer Güter
 946.202.1
 
 (Güterkontrollverordnung, GKV)
-vom 25. Juni 1997 (Stand am 1. September 2014)
+vom 25. Juni 1997 (Stand am 1. Januar 2015)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 2 Absatz 2, 11 und 22 Absatz 1 des Güterkontrollgesetzes
@@ -652,8 +652,7 @@ innert sechs Monaten nach der Ausstellung des Einfuhrzertifikates einführen. Di
 Frist kann auf ein schriftlich begründetes Gesuch verlängert werden.
 2 Er muss dem SECO die erfolgte Einfuhr mit den Originalen der Veranlagungsver-
 
-fügungen und den entsprechenden Fakturen des Lieferanten nachweisen. Der Nachweis ist umgehend nach dem Ausstellen der Zollveranlagungsverfügungen zu
-erbringen. Das Zollverfahren der vorübergehenden Verwendung oder temporäre
+fügungen und den entsprechenden Fakturen des Lieferanten nachweisen. Der Nachweis ist umgehend nach dem Ausstellen der Zollveranlagungsverfügungen zu erbringen. Das Zollverfahren der vorübergehenden Verwendung oder temporäre
 Einfuhren mit Carnet ATA stellen keine Einfuhrveranlagung dar.43
 Art. 24
 
@@ -837,22 +836,25 @@ Die Änderungen können unter AS 1997 1704 und 2002 349 konsultiert werden.
 
 Aussenhandel
 
-Anhänge 1–357
-(Art. 3 Abs. 1)
+Anhänge 1 und 257
+Anhang 358
 
 57
 
+58
+
 14
 
-Der Text der Anhänge 1–3 wird weder in der AS noch in der SR publiziert (siehe
-AS 2012 1773 4353, 2014 2507). Er kann beim SECO, Ressort Exportkontrollen,
-Holzikofenweg 36, 3003 Bern bestellt werden oder unter www.seco.admin.ch >Themen
-> Aussenwirtschaft > Exportkontrollen > Industrieprodukte eingesehen werden.
+Der Text der Anhänge 1 und 2 wird weder in der AS noch in der SR publiziert (siehe
+AS 2014 4553). Er kann beim SECO, Ressort Exportkontrollen, Holzikofenweg 36, 3003
+Bern bestellt werden oder unter www.seco.admin.ch >Themen > Aussenwirtschaft > Exportkontrollen > Industrieprodukte eingesehen werden.
+Der Text des Anhangs 3 wird weder in der AS noch in der SR publiziert (siehe
+AS 2012 1773, 2014 2507). Er kann beim SECO, Ressort Exportkontrollen, Holzikofenweg 36, 3003 Bern bestellt werden oder unter www.seco.admin.ch >Themen > Aussenwirtschaft > Exportkontrollen > Industrieprodukte eingesehen werden.
 
 Güterkontrollverordnung
 
 946.202.1
-Anhang 458
+Anhang 459
 (Art. 8 und 13)
 
 Liste der Länder nach den Artikeln 8 und 13
@@ -886,7 +888,7 @@ Ukraine
 Ungarn
 Vereinigte Staaten von Amerika
 
-58
+59
 
 Fassung gemäss Ziff. I der V des WBF vom 1. Juli 2005, in Kraft seit 1. Aug. 2005
 (AS 2005 3537).
@@ -897,16 +899,16 @@ Fassung gemäss Ziff. I der V des WBF vom 1. Juli 2005, in Kraft seit 1. Aug. 20
 
 Aussenhandel
 
-Anhang 559
+Anhang 560
 (Art. 3 Abs. 1)
 
 Güter, die nicht international abgestimmten Ausfuhrkontrollen
 unterliegen
 
-59
 60
-
 61
+
+62
 
 16
 
@@ -917,12 +919,12 @@ Munitionsbestandteile nach dem Waffengesetz vom 20. Juni 1997, die nicht
 der Kriegsmaterialgesetzgebung unterliegen und von Anhang 3 nicht erfasst
 werden. Ausgenommen sind im nichtgewerbsmässigen Verkehr Dolche und
 Messer nach Artikel 7 Absatz 2 der Waffenverordnung vom 21. September
-199860.
+199861.
 
 2.
 
 Sprengmittel und Schiesspulver nach dem Sprengstoffgesetz vom 25. März
-197761, die nicht der Kriegsmaterialgesetzgebung unterliegen und nicht von
+197762, die nicht der Kriegsmaterialgesetzgebung unterliegen und nicht von
 den Anhängen 2 und 3 erfasst werden.
 
 3.
@@ -940,44 +942,44 @@ SR 941.41
 Güterkontrollverordnung
 
 946.202.1
-Anhang 662
+Anhang 663
 (Art. 13 Abs. 4)
 
 Schengen-Assoziierungsabkommen
 Die Schengen-Assoziierungsabkommen umfassen:
 
-62
 63
 64
 65
 66
 67
+68
 
 a.
 
-Abkommen vom 26. Oktober 200463 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei der Umsetzung, Anwendung
+Abkommen vom 26. Oktober 200464 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei der Umsetzung, Anwendung
 und Entwicklung des Schengen-Besitzstands (SAA);
 
 b.
 
-Abkommen vom 26. Oktober 200464 in Form eines Briefwechsels zwischen
+Abkommen vom 26. Oktober 200465 in Form eines Briefwechsels zwischen
 dem Rat der Europäischen Union und der Schweizerischen Eidgenossenschaft über die Ausschüsse, die die Europäische Kommission bei der Ausübung ihrer Durchführungsbefugnisse unterstützen;
 
 c.
 
-Übereinkommen vom 17. Dezember 200465 zwischen der Schweizerischen
+Übereinkommen vom 17. Dezember 200466 zwischen der Schweizerischen
 Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über
 die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands
 und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags;
 
 d.
 
-Abkommen vom 28. April 200566 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Umsetzung, Anwendung
+Abkommen vom 28. April 200567 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Umsetzung, Anwendung
 und Entwicklung derjenigen Teile des Schengen-Besitzstands, die auf Bestimmungen des Titels IV des Vertrags zur Gründung der Europäischen Gemeinschaft basieren;
 
 e.
 
-Protokoll vom 28. Februar 200867 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union, der Europäischen Gemeinschaft und
+Protokoll vom 28. Februar 200868 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union, der Europäischen Gemeinschaft und
 dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zum Abkommen zwischen der Schweizerischen Eidgenossenschaft, der
 Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung der Schweizerischen Eidgenossenschaft bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands.
 
