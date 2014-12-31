@@ -3,207 +3,73 @@ jurisdiction: "BS"
 number: "955.480"
 title: "Abgabetarif der Schweizerischen Rheinhäfen"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/20803/de"
+version: "2015-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/955.480/versions/3483/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4762"
-format: "pdf"
+format: "lexwork"
 ---
 
-Schweizerische Rheinhäfen: Abgabetarif
-
 955.480
 
-Abgabetarif der Schweizerischen Rheinhäfen 1)
-Vom 7. April 2010 (Stand 1. Januar 2011)
+Abgabetarif der Schweizerischen Rheinhäfen[^1]
+
+Vom 17. Dezember 2014 (Stand 1. Januar 2015)
+
 Die Schweizerischen Rheinhäfen,
-gestützt auf § 30 des Staatsvertrags über die Zusammenlegung der
-Rheinschifffahrtsdirektion Basel und der Rheinhäfen des Kantons
-Basel-Landschaft zu einer Anstalt öffentlichen Rechts mit eigener
-Rechtspersönlichkeit unter dem Namen «Schweizerische Rheinhäfen»
-(«Ports Rhénans Suisses», «Swiss Rhine Ports») (Rheinhafen-Vertrag)
-vom 20./13. Juni 2006 2)
+
+gestützt auf § 30 des Staatsvertrags über die Zusammenlegung der Rheinschifffahrtsdirektion Basel und der Rheinhäfen des Kantons Basel-Landschaft zu einer Anstalt öffentlichen Rechts mit eigener Rechtspersönlichkeit unter dem Namen "Schweizerische Rheinhäfen"[^2],
+
 erlassen folgenden Abgabetarif:
 
-§ 1.
+###### § 1 Grundsätze
 
-Grundsätze
+<sup>1</sup> Für die Benutzung der Schweizerischen Rheinhäfen ist eine Hafenabgabe zu entrichten. In der Tarifordnung sind die Aufwendungen, insbesondere für Erstellung, Betrieb und Unterhalt der Anlagen, für Verzinsung und Abschreibungen, der Aufwand für die Hafenverwaltung sowie die Absicherung der Risiken zu berücksichtigen. Allfällige Mehrerträge sind zulässig.[^3]
 
-Für die Benützung der Schweizerischen Rheinhäfen ist eine Hafenabgabe zu entrichten. In der Tarifordnung sind die Aufwendungen,
-insbesondere für Erstellung, Betrieb und Unterhalt der Anlagen, für
-Verzinsung und Abschreibungen, der Aufwand für die Hafenverwaltung sowie die Absicherung der Risiken zu berücksichtigen. Allfällige
-Mehrerträge sind zulässig. 3)
-2
-Die Hafenabgabe wird auf den Gütern erhoben, die mit Schiffen in
-die Rheinhäfen gelangen und daselbst umgeschlagen und weiterbefördert werden und die von der Landseite her in die Häfen gelangen und
-entweder auf Schiffe zur Weiterbeförderung umgeschlagen werden
-oder auf dem Landweg die Häfen wieder verlassen.
-3
-Die Hafenabgabe wird beim Schiff-/Land-Umschlag sowie beim
-Land-/Land-Umschlag nur einmal erhoben. Für Güter die nicht direkt, sondern über ein Lager umgeschlagen werden, muss die Zuordnung der Tarife mit folgender Analogie-Formel berechnet werden:
-Der Abgangsverkehr auf der Strasse wird im gleichen Verhältnis zum
-vollen Tarif (Schiffsankunft), bzw. halben Tarif (Bahnankunft) berechnet wie das Verhältnis des Zugangsverkehrs Schiff / Bahn ist. Beim
-Containerverkehr wird die Abgabe unabhängig vom Verkehrsträger
-erhoben.
-1
+<sup>2</sup> Die Hafenabgabe wird auf den Gütern erhoben, die mit Schiffen in die Rheinhäfen gelangen und daselbst umgeschlagen und weiterbefördert werden und die von der Landseite her in die Häfen gelangen und entweder auf Schiffen zur Weiterbeförderung umgeschlagen werden oder auf dem Landweg die Häfen wieder verlassen.
 
-Vom Regierungsrat des Kantons Basel-Stadt genehmigt am 14. 9. 2010, vom
-Regierungsrat des Kantons Basel-Landschaft genehmigt am 14. 9. 2010.
-SG 955.400, SGS 421.1.
-3)
-§ 1 Abs. 1: § 31 Abs. 1 Staatsvertrag.
-1)
+<sup>3</sup> Die Hafenabgabe wird aufgrund der monatlichen Mitteilungen der Umschlagsfirmen an die Schweizerischen Rheinhäfen ermittelt. Dafür ist ausschliesslich das auf der Homepage der Schweizerischen Rheinhäfen abrufbare Meldeformular zu verwenden. Meldetermin ist der fünfte Arbeitstag des Folgemonates.
 
-2)
+###### § 2 Tarifstruktur
 
-1
+<sup>1</sup> Es gilt folgende Tarifstruktur im Bereich Flüssiggüter, Trockengüter und Container:
 
-955.480
-§ 2.
+- a) Flüssiggüter werden im Umschlag per Camion tarifiert, jährlich ermittelt und wirksam jeweils ab dem 1. Januar, basierend auf dem Umschlag der vergangenen 12 Monate September bis August, im Verhältnis des Eingangs per Schiff (CHF 2.28 pro Tonne) zum Eingang per Landverkehr (CHF 1.14 pro Tonne).
+- b) Trockengüter werden für Umschlagsbewegungen im Eingang und im Ausgang tarifiert, mit CHF 0.25 pro Tonne im Schiffsverkehr und CHF 0.80 pro Tonne im Camionverkehr. Für spezielle Güter im Bereich Baustoffe können die Schweizerischen Rheinhäfen nach Bedarf im Interesse der Schifffahrt Tarifreduktionen vornehmen.
+- c) Für Container gelten pro beladenem und pro leerem Container für jede ein und jede ausgehende Bewegung beim Umschlag per Schiff CHF 2.50 und per Camion CHF 4.00. Für ein- und ausgehende Leercontainer im nationalen Verkehr kann der Tarif reduziert werden.
 
-Schifffahrt / Rheinhäfen
+###### § 3 Neuverkehre
 
-Tarifstruktur
+<sup>1</sup> Für Neuverkehre kann ein zeitlich befristeter Rabatt (bis max. 3 Jahre) gewährt werden, im ersten Jahr 40 %, im zweiten Jahr 25 % und im dritten Jahr 10 %. Diese Regelung gilt für Gütergruppen der Bereiche Flüssiggüter und Trockengüter. Ihre Umsetzung wird auf Antrag individuell mit jeder Umschlagsfirma für jedes Umschlagsgut auf ihr Potenzial geprüft und vereinbart.
 
-Es gilt folgende Tarifstruktur im Bereich Flüssig- und Trockengüter
-(CHF pro Tonne):
-1
+<sup>2</sup> Als Neuverkehr gilt der Umschlag
 
-Strassenverkehr (LKW)
+- a) von Gütern, die bisher nicht über die Schweizerischen Rheinhäfen umgeschlagen wurden,
+- b) von Gütern, die von einer Umschlagsfirma noch nie oder mindestens seit den vergangenen 3 Jahren nicht umgeschlagen wurden und nicht von einem in den Schweizerischen Rheinhäfen ansässigen Mitbewerber abgeworben wurde,
+- c) deren Endkunde ein neuer Endkunde ist, bzw. seit mindestens 3 Jahren erstmalig wieder über die Schweizerischen Rheinhäfen umschlägt.
 
-Tarif neu
-Wasser/Land
-CHF
+<sup>3</sup> Bisher abgeschlossene Verträge behalten ihre Gültigkeit. Falls die neuen Tarife gemäss § 2 günstiger sind, als die in den abgeschlossenen Verträgen, können auf Antrag der Hafenfirmen diese neuen Tarife die abgeschlossenen Verträge ersetzen.
 
-Tarif neu
-Land/Land
-CHF
+<sup>4</sup> Die Schweizerischen Rheinhäfen stellen auf ihrer Homepage ein Antragsformular ein.
 
-Nr.
+###### § 4 Schlussbestimmungen
 
-EG-Gütergrup- 100 %
-pe
+<sup>1</sup> Dieser Abgabetarif ist zu publizieren. Er bedarf der Genehmigung der Regierungen der Kantone Basel-Landschaft und Basel-Stadt. Der Tarif wird rückwirkend per 1. Januar 2015 wirksam.[^4] Der Abgabetarif vom 7. April 2010 wird auf diesen Zeitpunkt hin aufgehoben.
 
-50 %
+KB 18.03.2015
 
-0+1
+# Änderungstabelle - Nach Beschluss
 
-Landwirtschaft- 1.50
-liche Erzeugnisse / Nahrungs- und Futtermittel
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 17.12.2014 | 01.01.2015 | Erlass | Erstfassung | KB 18.03.2015 |
 
-0.75
+# Änderungstabelle - Nach Artikel
 
-2
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 17.12.2014 | 01.01.2015 | Erstfassung | KB 18.03.2015 |
 
-Feste minerali- 1.90
-sche Brennstoffe
-
-0.95
-
-3
-
-Erdöl, Mineralöl-Erzeugnisse
-
-2.28
-
-1.14
-
-4+5
-
-Erze und Metallabfälle / Eisen, Stahl, NeMetalle
-
-2.10
-
-1.05
-
-6
-
-Steine, Erden,
-Baustoffe
-
-1.80
-
-0.90
-
-612
-
-Sand und Kies
-für Beton
-
-0.60
-
-0.30
-
-7+8
-
-Düngemittel,
-chemische Erzeugnisse
-
-1.90
-
-0.95
-
-9
-
-Fahrzeuge, Ma- 2.50
-schinen
-
-1.25
-
-951
-
-Glas
-
-0.60
-
-0.30
-
-99
-
-Übrige Güter
-
-2.50
-
-1.25
-
-Es gilt folgender Tarif im Bereich Container: CHF 9.00 pro umgeschlagener, beladener Container.
-2
-
-2
-
-Schweizerische Rheinhäfen: Abgabetarif
-
-§ 3.
-
-955.480
-
-Neuverkehre
-
-Für Neuverkehre kann ein zeitlich befristeter Rabatt (bis max. 3 Jahre) gewährt werden, im ersten Jahr 40%, im zweiten Jahr 25% und im
-dritten Jahr 10%. Diese Regelung gilt bis 30. Juni 2011 für alle Gütergruppen. Ihre Umsetzung wird auf Antrag individuell mit jeder Umschlagsfirma für jedes Umschlagsgut auf ihr Potenzial geprüft und vereinbart.
-2
-Als Neuverkehr gilt der Umschlag
-– von Gütern, die bisher nicht über die Schweizerischen Rheinhäfen
-umgeschlagen wurden,
-– von Gütern, die von einer Umschlagsfirma noch nie oder mindestens seit den vergangenen 3 Jahren nicht umgeschlagen wurden und
-nicht von einem in den schweizerischen Rheinhäfen ansässigen Mitbewerber abgeworben wurden,
-– deren Endkunde ein neuer Endkunde, bzw. seit mindestens 3 Jahren
-erstmalig wieder über die Schweizerischen Rheinhäfen umschlagen
-oder
-– durch Umschlagsfirmen, die sich neu in den Schweizerischen Rheinhäfen niederlassen.
-3
-Die Schweizerischen Rheinhäfen stellen auf ihrer Homepage ein Antragsformular ein.
-1
-
-§ 4.
-
-Schlussbestimmung
-
-Dieser Tarif ist zu publizieren. Er bedarf der Genehmigung der Regierungen der Kantone Basel-Stadt und Basel-Landschaft. Mit Ausnahme von § 2 wird der Tarif sofort wirksam. 4) § 2 wird am 1. Januar
-2011 wirksam.
-1
-
-4)
-
-Wirksam seit 24. 10. 2010.
-
-3
+[^1]: Von den Regierungsräten der Kantone Basel-Stadt und Basel-Landschaft genehmigt am 10. 2. 2015.
+[^2]: SG 955.400, SGS 421.1.
+[^3]: § 31 Abs. 1 Staatsvertrag.
+[^4]: Publiziert am 18. 3. 2015.
