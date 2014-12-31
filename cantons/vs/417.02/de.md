@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "417.02"
 title: "Gesetz über das Dienstverhältnis des Personals der Fachhochschule Wallis (FH-Wallis)"
 lang: "de"
-version: "2012-09-01"
-source: "https://www.lexfind.ch/tolv/96935/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/96936/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19081"
 format: "pdf"
 ---
@@ -33,10 +33,10 @@ Das vorliegende Gesetz bestimmt das Dienstverhältnis des Personals der
 Fachhochschule Wallis (nachstehend FH-Wallis).
 2
 Es legt die Voraussetzungen und die Anstellungsbedingungen des Personals
-fest. 1
+fest.1
 3
 Es hält die Rechte und Pflichten des Personals fest und bestimmt die
-Anstellungsbehörden. 1
+Anstellungsbehörden.1
 Art. 2
 Geltungsbereich
 1
@@ -49,7 +49,7 @@ Für diese Kategorien und die Fälle, die im vorliegenden Gesetz nicht geregelt
 sind, gelten analog die Bestimmungen des Gesetzes über das Personal des
 Staates Wallis. Dasselbe gilt für die Anstellung und das Dienstverhältnis des
 technischen und des administrativen Personals; ausgenommen sind die
-besonderen Bestimmungen der Artikel 25 und 26 des vorliegenden Gesetzes. 1
+besonderen Bestimmungen der Artikel 25 und 26 des vorliegenden Gesetzes.1
 Art. 3
 Gleichstellungsprinzip
 Jede Bezeichnung der Person, des Statuts oder der Funktion gilt
@@ -63,10 +63,10 @@ Schulleitung angehörend bestimmen.
 2
 Dem Lehrkörper gehören die FH-Dozenten (Dozenten im Sinne des
 Ausführungsgesetzes über die Fachhochschule Wallis), die Dozenten
+(Lehrbeauftragte im Sinne des Ausführungsgesetzes über die Fachhochschule
 
 417.02
--2(Lehrbeauftragte im Sinne des Ausführungsgesetzes über die Fachhochschule
-Wallis) und die Gastdozenten an. Der Staatsrat kann andere Funktionen als
+-2Wallis) und die Gastdozenten an. Der Staatsrat kann andere Funktionen als
 dem Lehrkörper angehörend bestimmen. Als FH-Dozenten gelten auch die
 Leiter eines Studiengangs (Dekan) oder eines Forschungszentrums.
 3
@@ -127,11 +127,13 @@ Anstellungsverfügung
 1
 Mitglieder der obersten Schulleitung, FH-Dozenten, Dozenten sowie
 wissenschaftliche Mitarbeiter werden mittels eines Verwaltungsentscheids
+angestellt, der den interessierten Personen schriftlich zugestellt wird. Die
 
 417.02
--3angestellt, der den interessierten Personen schriftlich zugestellt wird. Die
-Verfügung beinhaltet insbesondere: 1
-a) Art der Anstellung (provisorisch, bestimmte / unbestimmte Zeit); 1
+-31
+
+Verfügung beinhaltet insbesondere:
+a) Art der Anstellung (provisorisch, bestimmte / unbestimmte Zeit);1
 b) die vergebene Stelle;
 c) den Beschäftigungsgrad, gegebenenfalls die möglichen Variationen
 (Grenzen);
@@ -142,7 +144,7 @@ g) den oder die Arbeitsort(e).
 2
 Die Verpflichtung von Gastdozenten wird durch einen privatrechtlichen
 Vertrag geregelt. Die Assistenten werden mit einem verwaltungsrechtlichen
-Vertrag angestellt. 1
+Vertrag angestellt.1
 3
 In Ausnahmefällen kann der Staatsrat Mitglieder des Lehrkörpers und des
 Mittelbaus mittels eines privatrechtlichen Vertrags verpflichten.
@@ -182,11 +184,13 @@ Schuldirektion per schriftlichen Neuentscheid der zuständigen Behörde.
 Art. 11b 1 Anstellung auf bestimmte Zeit
 Am Ende der provisorischen Anstellung und soweit die Person zufrieden
 stellend arbeitet, bildet die Anstellung auf bestimmte Zeit eine Ausnahme und
+muss durch spezielle Umstände oder durch gegenseitige Vereinbarung
+gerechtfertigt sein.
 
 417.02
--4muss durch spezielle Umstände oder durch gegenseitige Vereinbarung
-gerechtfertigt sein.
-Art. 11c 1 Beendigung des Dienstverhältnisses ohne Kündigung
+-41
+
+Art. 11c Beendigung des Dienstverhältnisses ohne Kündigung
 Das Dienstverhältnis endet ohne Kündigung:
 a) bei der durch die AHV vorgesehenen Altersgrenze;
 b) beim Tod des Betroffenen;
@@ -237,13 +241,17 @@ Art. 15 1
 
 Aufgehoben
 
-417.02
--5Art. 16
+Art. 16
 Anstellung von Assistenten
 Die Anstellungsdauer der Assistenten ist im Vertrag festgelegt. Sie beträgt
 grundsätzlich zwei Jahre und kann ein Mal für höchstens zwei Jahre
 verlängert werden.
-Art. 17 1 Verwaltungsjahr
+
+417.02
+-51
+
+Art. 17
+Verwaltungsjahr
 Für die Direktionsmitglieder, die Dozenten FH und die Professoren beginnt
 das Verwaltungsjahr grundsätzlich am 1. Oktober und endet am 30.
 September.
@@ -256,7 +264,7 @@ des Lehrkörpers und des Mittelbaus
 1
 Der Staatsrat bestimmt die Anstellungsbedingungen für die Mitglieder der
 obersten Schulleitung, des Lehrkörpers und des Mittelbaus. Er kann die
-Modalitäten zur Auswahl der Kandidaten festlegen. 1
+Modalitäten zur Auswahl der Kandidaten festlegen.1
 2
 Zu den zu beachtenden Kriterien zählen namentlich:
 a) Diplome;
@@ -296,16 +304,15 @@ anderen
 Ausbildungsund
 Forschungsinstituten in der Schweiz und im Ausland.
 C. besondere pädagogische, wissenschaftliche oder administrative Aufträge.
-
-417.02
--6Bei der Ausführung dieser Tätigkeiten sollen die Mitglieder des Lehrkörpers
+2
+Bei der Ausführung dieser Tätigkeiten sollen die Mitglieder des Lehrkörpers
 Wert auf Teamarbeit legen.
 3
 Sie unterhalten und bauen allgemein die nötigen Beziehungen mit den
 entsprechenden Kreisen (Wirtschaft, Wissenschaft und Berufsverbänden) aus.
-2
 
-Art. 21
+417.02
+-6Art. 21
 Aufgaben der Kategorien
 1
 Die FH-Dozenten sind verpflichtet, die unter Buchstaben A und B des
@@ -360,15 +367,15 @@ Erfindungen
 Erfindungen, patentierbar oder nicht, die im Rahmen der Berufsausführung
 vom Personal gemacht werden, sind Eigentum des Kantons, welcher deren
 Nutzung in einem Reglement der FH-Wallis überträgt. Vorbehalten bleiben
-
-417.02
--7die Rechtsansprüche Dritter bei Beteiligungen der FH-Wallis an gemeinsamen
+die Rechtsansprüche Dritter bei Beteiligungen der FH-Wallis an gemeinsamen
 Forschungs- und Entwicklungsprogrammen mit anderen Schulen,
 Institutionen oder Unternehmen.
 2
 Für Erfindungen von einer wirtschaftlichen Bedeutung hat der Erfinder
 Anrecht auf eine angemessene Entschädigung, welche vom Staatsrat
-festgelegt wird.
+
+417.02
+-7festgelegt wird.
 Art. 26
 Ferien
 1
@@ -378,7 +385,7 @@ Vorgesetzten, um den reibungslosen Ablauf der Arbeit nicht zu stören.
 2
 Die Dauer der Ferien der Mitglieder der obersten Schulleitung, des
 technischen und des administrativen Personals sowie des Mittelbaus
-entspricht derjenigen des Staatspersonals. 1
+entspricht derjenigen des Staatspersonals.1
 3
 Die Oberste Schulleitung der FH-Wallis kann - bedingt durch die
 Arbeitsumstände - die Ferienzeit für das Gesamtpersonal der FH-Wallis
@@ -388,7 +395,7 @@ Urlaub
 1
 Das gesamte Personal der FH-Wallis hat gemäss Gesetz über das Personal
 des Staates Wallis Anrecht auf Sonderurlaub (Hochzeit, Geburt, Todesfall
-usw.), vorausgesetzt, das Ereignis trifft ausserhalb der Ferien ein. 1
+usw.), vorausgesetzt, das Ereignis trifft ausserhalb der Ferien ein.1
 2
 Der Staatsrat kann FH-Dozenten und Dozenten unbezahlten Urlaub
 gewähren, sofern die Aktivitäten der FH-Wallis nicht spürbar darunter leiden.
@@ -421,9 +428,7 @@ für ihre Tätigkeiten die Arbeitszeit auf, welche ihrer Ernennung entspricht.
 3
 Die Arbeitszeit des Lehrkörpers wird jährlich gemäss Pflichtenblatt
 aufgeteilt.
-
-417.02
--8Art. 30
+Art. 30
 Aufteilung der Arbeitszeit für den Lehrkörper
 1
 1 Die Anteile der mit den verschiedenen Tätigkeitsbereichen im Sinne von
@@ -431,7 +436,9 @@ Artikel 20 verbundenen Arbeitszeit ist im Pflichtenblatt festgelegt,
 insbesondere:
 a) die für die gängigen Unterrichtstätigkeiten nötige Zeit;
 b) die für die anderen FH-Tätigkeiten nötige Zeit;
-c) die für besondere Aufgaben vorgesehene Zeit.
+
+417.02
+-8c) die für besondere Aufgaben vorgesehene Zeit.
 Ein Reglement legt namentlich fest:
 a) den gemäss den Empfehlungen der HES-SO festgelegten Koeffizienten
 zur Umrechnung von wöchentlichen Unterrichtsperioden in
@@ -480,9 +487,7 @@ Weiterbildung
 1
 Die FH-Dozenten und die Dozenten sind für ihre Weiterbildung
 verantwortlich und müssen sich zu diesem Zweck dauernd über die
-
-417.02
--9wissenschaftliche und pädagogische Entwicklung auf dem Laufenden halten.
+wissenschaftliche und pädagogische Entwicklung auf dem Laufenden halten.
 2
 Die Oberste Schulleitung der FH-Wallis begünstigt die berufliche
 Weiterbildung des Lehrkörpers.
@@ -490,10 +495,13 @@ Art. 34
 Amtsgeheimnis
 1
 Das gesamte Personal ist an das Amtsgeheimnis gebunden.
-2
-Es darf sich vor Gericht über Erkenntnisse in Ausübung seines Amtes nur
+
+417.02
+-9Es darf sich vor Gericht über Erkenntnisse in Ausübung seines Amtes nur
 mit Ermächtigung des Staatsrats äussern. Diese Ermächtigung ist auch nach
 Auflösung des Dienstverhältnisses erforderlich.
+2
+
 Art. 35
 Nebenbeschäftigungen
 1
@@ -538,12 +546,13 @@ Staatsrats kann beim Kantonsgericht Beschwerde eingereicht werden.
 2
 Gegen die auf dem vorliegenden Gesetz begründeten Verfügungen der
 Obersten Schulleitung kann beim Staatsrat Beschwerde eingereicht werden.
-
-417.02
-- 10 Das erstinstanzliche Verfahren und das Beschwerdeverfahren richten sich
+3
+Das erstinstanzliche Verfahren und das Beschwerdeverfahren richten sich
 nach dem Gesetz über das Verwaltungsverfahren und die
 Verwaltungsrechtspflege.
-3
+
+417.02
+- 10 -
 
 7. Abschnitt:
 
@@ -592,24 +601,33 @@ So angenommen in zweiter Lesung im Grossen Rate, zu Sitten, den 26. Juni
 2000.
 Der Präsident des Grossen Rates: Yves-Gérard Rebord
 Die Schriftführer: Hans-Peter Constantin, Madeleine Mayor
-
-417.02
-- 11 Titel und Änderungen
+Titel und Änderungen
+Gesetz über das Dienstverhältnis des
+Personals der Fachhochschule Wallis (FH
+Wallis) vom 26. Juni 2000
 1
-
 Fassung gemäss Art. 92 Ziff. 2 des Gesetzes
 über das Personal der obligatorischen Schulzeit
 und der allgemeinen Mittelschule und
 Berufsfachschule vom 14.09.2011
+Aufgehoben (Gesetz über die Fachhochschule
+Westschweiz Valais/Wallis (HES-SO
+Valais/Wallis) vom 16. November 2012, Art.
+41 Ziff. 3)
 
 Powered by TCPDF (www.tcpdf.org)
 
 Veröffentlichung
+GS/VS 2001,
 
 Inkrafftreten
+1.11.2001
 
-GS/VS 2001,
 Abl. Nr. 38/2011
 
-1.11.2001
 1.09.2012
+
+Abl. Nr. 50/2012;
+Abl. Nr. 52/2014
+
+01.01.2015

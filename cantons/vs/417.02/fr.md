@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "417.02"
 title: "Gesetz über das Dienstverhältnis des Personals der Fachhochschule Wallis (FH-Wallis)"
 lang: "fr"
-version: "2012-09-01"
-source: "https://www.lexfind.ch/tolv/96935/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/96936/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19081"
 format: "pdf"
 ---
@@ -31,10 +31,10 @@ But
 La présente loi définit le statut du personnel affecté à la Haute école
 spécialisée Valais (ci-après HES-Valais).
 2
-Elle fixe les conditions et les principes d'engagement du personnel. 1
+Elle fixe les conditions et les principes d'engagement du personnel.1
 3
 Elle arrête les droits et devoirs de ce personnel et détermine les autorités
-d'engagement. 1
+d'engagement.1
 Art. 2
 Champ d'application
 1
@@ -47,7 +47,7 @@ Pour ces catégories et dans les cas non réglés par la présente loi, les
 dispositions de la loi sur le personnel de l'Etat du Valais sont applicables par
 analogie. Il en va de même pour l’engagement et les rapports de service du
 personnel technique et administratif sous réserve des articles 25 et 26 de la
-présente loi. 1
+présente loi.1
 Art. 3
 Principe d'égalité
 Toute désignation de personne, de statut ou de fonction s'entend
@@ -63,10 +63,10 @@ Le corps professoral réunit les professeurs HES (professeurs au sens de la loi
 HES-Valais), les professeurs (chargés de cours au sens de la loi HES-Valais)
 et les professeurs invités. Le Conseil d'Etat peut constituer d'autres fonctions
 intégrées au corps professoral. Sont ainsi également considérés comme
+professeurs HES, les responsables d'une filière (doyen) ou d'un centre de
 
 417.02
--2professeurs HES, les responsables d'une filière (doyen) ou d'un centre de
-recherche.
+-2recherche.
 3
 Les adjoints scientifiques et les assistants forment le corps intermédiaire.
 4
@@ -106,7 +106,7 @@ de professeur invité et d'assistant font exception à la règle.
 Art. 7
 Autorités d'engagement
 1
-Le Conseil d'Etat engage: 1
+Le Conseil d'Etat engage:1
 a) les membres de la direction générale ;
 b) les membres du corps professoral - à l'exception des professeurs invités ainsi que les professeurs en charge des fonctions prévues à l'article 4,
 alinéa 2;
@@ -122,12 +122,11 @@ Décision d'engagement
 Les membres de la direction générale, les professeurs HES, les professeurs
 ainsi que les adjoints scientifiques sont nommés par décision administrative
 notifiée par écrit aux intéressés. La décision mentionne notamment :
+a) la nature de l’engagement (à l’essai ou de durée déterminée/
+indéterminée);1
 
 417.02
--3a) la nature de l’engagement (à l’essai ou de durée déterminée/ indéterminée);
-1
-
-b) le poste attribué;
+-3b) le poste attribué;
 c) le degré d'occupation, le cas échéant la possibilité de variations (limites);
 d) la date d'entrée en fonction;
 e) la classe de traitement et les éléments de calcul;
@@ -135,7 +134,7 @@ f) l'affiliation à la caisse de retraite;
 g) le ou les site(s) de travail.
 2
 Les professeurs invités sont engagés par contrat de droit privé. Les assistants
-sont engagés par contrat de droit administratif. 1
+sont engagés par contrat de droit administratif.1
 3
 Le Conseil d'Etat peut engager des membres du corps professoral et du corps
 intermédiaire par contrat de droit privé dans des situations exceptionnelles.
@@ -176,15 +175,13 @@ Au terme de l’engagement à l’essai et dans la mesure où la personne donne
 satisfaction, l’engagement pour une période déterminée est en principe
 exceptionnel et doit se justifier soit par des circonstances particulières, ou
 d’entente entre les parties.
-
-417.02
--41
-
-Art. 11c Fin des rapports de service sans résiliation
+Art. 11c 1 Fin des rapports de service sans résiliation
 Les rapports de service prennent fin sans résiliation:
 a) à l’âge limite prévu par l’âge légal AVS;
 b) au décès de l’intéressé;
-c) trois mois après la disparition de l’intéressé en danger de mort, ou resté
+
+417.02
+-4c) trois mois après la disparition de l’intéressé en danger de mort, ou resté
 sans donner de nouvelles;
 d) à l’expiration du temps d’engagement à durée déterminée; la prolongation
 de l’engagement est réservée.
@@ -232,17 +229,17 @@ Engagement des assistants
 La durée de l'engagement des assistants est précisée dans le contrat. Elle est
 en principe de deux ans et peut être prolongée une fois, pour deux ans au
 maximum.
-
-417.02
--51
-
-Art. 17
-Année administrative
+Art. 17 1 Année administrative
 Pour les membres de la direction, les professeurs HES et les professeurs,
 l'année administrative commence en principe le 1er octobre et se termine le 30
 septembre.
-Art. 18 1
+
+417.02
+-5Art. 18
 Abrogé
+
+1
+
 Art. 19
 
 Conditions d’engagement des membres de la direction, du corps
@@ -250,7 +247,7 @@ professoral et du corps intermédiaire
 1
 Le Conseil d'Etat précise les conditions d’engagement des membres de la
 direction, du corps professoral et du corps intermédiaire. Il peut fixer les
-modalités d'évaluation des candidatures. 1
+modalités d'évaluation des candidatures.1
 2
 Au nombre des critères à prendre en compte, il prévoit notamment:
 a) les titres;
@@ -293,17 +290,16 @@ Dans l'exécution de leurs activités, les membres du corps professoral veillent
 3
 De manière générale, ils entretiennent et développent les relations
 nécessaires avec les milieux concernés (économiques, scientifiques et les
-
-417.02
--6groupements professionnels).
+groupements professionnels).
 Art. 21
 Tâches des catégories
 1
 Les professeurs HES sont tenus de remplir les tâches prévues aux lettres A et
 B de l'article 20. Ils peuvent en outre être appelés à remplir les missions
 prévues à la lettre C.
-2
-Les professeurs sont tenus de remplir les tâches prévues à la lettre A de
+
+417.02
+-6Les professeurs sont tenus de remplir les tâches prévues à la lettre A de
 l'article 20. Ils peuvent en outre être appelés à remplir les missions prévues à
 la lettre C.
 3
@@ -317,6 +313,8 @@ personnel et à la gestion des ressources matérielles.
 Les assistants effectuent des tâches de recherche appliquée-développement,
 de transfert de technologie et/ou d'assistance à l'enseignement lors de
 l'exécution de travaux pratiques et de projets.
+2
+
 Art. 22
 Cahier des charges et feuille des charges
 1
@@ -353,23 +351,22 @@ un membre du personnel, sont propriété du canton, qui par règlement, en
 confie l'exploitation à la HES-Valais; sont réservés les droits des tiers en cas
 de participation de la HES-Valais à des programmes communs de recherche
 appliquée-développement avec d'autres écoles, institutions ou entreprises.
-
-417.02
--7Pour une invention ayant une réelle importance économique, l'auteur a droit à
-une équitable indemnité fixée par le Conseil d'Etat.
 2
-
+Pour une invention ayant une réelle importance économique, l'auteur a droit à
+une équitable indemnité fixée par le Conseil d'Etat.
 Art. 26
 Vacances
 1
 Les professeurs HES et les professeurs ont droit à sept semaines de vacances
 par année. Ils organisent leurs périodes de vacances d'entente avec le
 supérieur direct, de manière à éviter de perturber la bonne exécution du
-travail.
+
+417.02
+-7travail.
 2
 La durée des vacances des membres de la direction générale, du personnel
 technique et administratif ainsi que du corps intermédiaire est la même que
-celle du personnel de l’Etat. 1
+celle du personnel de l’Etat.1
 3
 La direction de la HES-Valais peut - en fonction des contraintes de travail fixer les périodes de vacances pour l'ensemble du personnel de la HES-Valais.
 Art. 27
@@ -377,7 +374,7 @@ Congés
 1
 L'ensemble du personnel de la HES-Valais a droit aux congés spéciaux
 (mariage, naissance, décès, etc....) tels que prévus par la loi sur le personnel de
-l’Etat, pour autant que l'événement intervienne en dehors des vacances. 1
+l’Etat, pour autant que l'événement intervienne en dehors des vacances.1
 2
 Le Conseil d'Etat peut accorder des congés non payés aux professeurs HES et
 aux professeurs, pour autant que l'activité de la HES-Valais ne soit pas
@@ -415,9 +412,7 @@ Division du temps de travail pour le corps professoral
 1
 Les fractions de temps liées aux divers champs d'activités au sens de l'article
 20 sont mentionnées dans la feuille des charges, qui précise notamment :
-
-417.02
--8a) le temps nécessaire à l'accomplissement des tâches courantes
+a) le temps nécessaire à l'accomplissement des tâches courantes
 d'enseignement ;
 b) le temps nécessaire aux autres tâches HES;
 c) le temps consacré aux missions particulières.
@@ -425,7 +420,9 @@ Un règlement précise notamment :
 a) le coefficient fixé conformément aux recommandations de la HES-SO qui
 permet de convertir les périodes hebdomadaires d'enseignement en heures
 de travail;
-b) le quota d'heures attribuées par étudiant pour le suivi des travaux de
+
+417.02
+-8b) le quota d'heures attribuées par étudiant pour le suivi des travaux de
 semestre et de diplôme;
 c) la durée des semestres.
 2
@@ -471,9 +468,7 @@ scientifique et pédagogique.
 2
 La direction de la HES-Valais favorise le perfectionnement professionnel des
 membres du corps professoral.
-
-417.02
--9Art. 34
+Art. 34
 Secret de fonction
 1
 L'ensemble du personnel est tenu au secret de fonction.
@@ -481,7 +476,9 @@ L'ensemble du personnel est tenu au secret de fonction.
 Il ne peut déposer en justice sur des faits dont il a eu connaissance dans
 l'exercice de sa fonction qu'avec l'autorisation du Conseil d'Etat. Cette
 autorisation reste nécessaire même lorsque l'engagement a pris fin.
-Art. 35
+
+417.02
+-9Art. 35
 Activités accessoires
 1
 Les membres de la direction générale, du corps professoral et du corps
@@ -527,9 +524,6 @@ d'un recours au Conseil d'Etat.
 Les procédures de première instance et de recours sont régies par la loi sur la
 procédure et la juridiction administratives.
 
-417.02
-- 10 -
-
 Section 7:
 
 Dispositions transitoires et finales
@@ -543,7 +537,9 @@ Dispositions particulières
 1
 Le personnel affecté à la HES-Valais est soumis à la présente loi dès son
 entrée en vigueur. Le personnel en place est exempté d'une nouvelle période
-probatoire.
+
+417.02
+- 10 probatoire.
 2
 Les enseignants nommés à plein temps selon l'ancien régime peuvent
 compléter leurs activités par des missions particulières au sens de l'article 20,
@@ -570,20 +566,30 @@ Ainsi adopté en seconds débats en séance du Grand Conseil, à Sion, le 26 jui
 Le président du Grand Conseil: Yves-Gérard Rebord
 Les secrétaires: Madeleine Mayor, Hans-Peter Constantin
 Intitulé et modifications
-1
 
+Publication
+
+Loi sur le statut du personnel de la Haute
+RO/VS 2001,
+école spécialisée Valais (HES-Valais) du 26
+juin 2000
+1
 Nouvelle teneur selon l'art. 92 ch. 2 de la loi
+BO No 38/2011
 sur le personnel de la scolarité obligatoire et de
 l'enseignement secondaire du deuxième degré
 général et professionnel du 14.09.2011
+Abrogé (Loi sur la Haute Ecole spécialisée de BO No 50/2012; BO
+Suisse occidentale Valais/Wallis (HES-SO
+No 52/2014
+Valais/Wallis) du 16 novembre 2012, art. 41
+ch. 3)
 
 Powered by TCPDF (www.tcpdf.org)
-
-Publication
-RO/VS 2001,
-BO No 38/2011
 
 Entrée en
 vigueur
 1.11.2001
 1.09.2012
+
+01.01.2015
