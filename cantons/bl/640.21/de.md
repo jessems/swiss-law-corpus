@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "640.21"
 title: "Verordnung über die schulische Laufbahn"
 lang: "de"
-version: "2014-08-01"
-source: "https://www.lexfind.ch/tolv/7575/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/7577/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2079"
 format: "pdf"
 ---
@@ -15,9 +15,11 @@ format: "pdf"
 
 Verordnung
 über die schulische Laufbahn (Laufbahnverordnung)
-Vom 11. Juni 2013 (Stand 1. August 2014)
+Vom 11. Juni 2013 (Stand 1. Januar 2015)
 
-Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 88 Buchstabe f des Bildungsgesetzes vom 6. Juni 20021), beschliesst:
+Der Regierungsrat des Kantons Basel-Landschaft,
+gestützt auf § 88 Buchstabe f des Bildungsgesetzes vom 6. Juni 20021),
+beschliesst:
 
 1 Allgemeines
 
@@ -53,8 +55,7 @@ g.
 Fachmaturität;
 h.
 Gymnasiale Maturität.
-
-1) GS 34.637, SGS 640
+1) SGS 640, GS 34.637
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -197,7 +198,7 @@ Benutzung von unerlaubten Hilfsmitteln oder der Aneignung von fremdem geistigem 
 erreichte Prädikat für die Prüfung, die Klausur oder Arbeit bis zur tiefst möglichen Bewertung reduzieren oder eine Wiederholung der Leistungserhebung
 anordnen.
 2
-Die verspätete Abgabe von Arbeiten kann mit einem Abzug von einem Notenpunkt oder mit einer Verminderung des Prädikats um eine Stufe geahndet werden.
+Die verspätete Abgabe von Arbeiten kann mit einem Abzug von einem Notenpunkt oder mit einer Verminderung des Prädikats um 1 Stufe geahndet werden.
 
 1.2 Zeugnis und Beförderungsentscheid
 § 11
@@ -422,17 +423,19 @@ GS 38.0147
 § 23
 Umgang mit fehlenden sprachlichen Voraussetzungen
 1
-Für fremdsprachige Schülerinnen und Schüler, die beim Eintritt in die Volksschule noch nicht drei Jahre im deutschen Sprachgebiet wohnhaft gewesen
-sind oder die über wenig Deutschkenntnisse verfügen, entscheidet der Klassenkonvent nach dem ersten Schuljahr im deutschen Sprachgebiet über die
-Beförderung aufgrund einer Gesamtbeurteilung der Schülerin oder des Schülers. Der Vermerk im Zeugnis lautet «Beförderungsentscheid gemäss § 23 Absatz 1».
+Für fremdsprachige Schülerinnen und Schüler, die beim Eintritt in die Volksschule noch nicht 3 Jahre im deutschen Sprachgebiet wohnhaft gewesen sind
+oder die über wenig Deutschkenntnisse verfügen, entscheidet der Klassenkonvent nach dem 1. Schuljahr im deutschen Sprachgebiet über die Beförderung
+aufgrund einer Gesamtbeurteilung der Schülerin oder des Schülers. Der Vermerk im Zeugnis lautet «Beförderungsentscheid gemäss § 23 Absatz 1».
 2
-In den beiden folgenden Schuljahren sind in Fächern, in denen sie wegen ihrer Anderssprachigkeit die Lernziele nach Lehrplan voraussichtlich nicht erreichen können, während maximal zwei Schuljahren entsprechend angepasste individuelle Lernziele festzusetzen. Die §§ 19 und 20 gelten sinngemäss.
+In den beiden folgenden Schuljahren sind in Fächern, in denen sie wegen ihrer Anderssprachigkeit die Lernziele nach Lehrplan voraussichtlich nicht erreichen können, während maximal 2 Schuljahren entsprechend angepasste individuelle Lernziele festzusetzen. Die §§ 19 und 20 gelten sinngemäss.
 3
 Für den Übertritt an eine weiterführende Schule oder in die duale Berufsbildung gelten die allgemeinen Übertrittsbedingungen. Die Absätze 1 und 2 kommen nicht zur Anwendung.
 4
 Schülerinnen und Schüler am Gymnasium und an der Fachmittelschule, die
 gemäss dem Reglement über die Förderung zugezogener Schülerinnen und
-Schüler in den Sprachen Deutsch und Französisch einen Förderunterricht während maximal zwei Schuljahren besuchen, wird die Note des Fachs, in der Förderunterricht besucht wird, im Zeugnis nicht angerechnet. Der Vermerk im
+Schüler in den Sprachen Deutsch und Französisch einen Förderunterricht
+während maximal 2 Schuljahren besuchen, wird die Note des Fachs, in der
+Förderunterricht besucht wird, im Zeugnis nicht angerechnet. Der Vermerk im
 Zeugnis lautet «keine Anrechnung der Note gemäss § 23 Absatz 4».
 5
 Im letzten Unterrichtsjahr eines Faches werden keine Ausnahmeregelungen
@@ -530,8 +533,9 @@ schlägt allenfalls Massnahmen vor.
 § 31
 Beförderung in der 3. bis 6. Klasse der Primarschule
 1
-Die Beförderung in der 3. bis 5. Klasse erfolgt, wenn der Durchschnitt der drei
-Noten aus den Fächern Deutsch, Mathematik sowie NMG mindestens 4.0 beträgt.
+Die Beförderung in der 3. bis 5. Klasse erfolgt, wenn der Durchschnitt der
+3 Noten aus den Fächern Deutsch, Mathematik sowie NMG mindestens 4.0
+beträgt.
 2
 Erreicht eine Schülerin oder ein Schüler den erforderlichen Notendurchschnitt
 nicht, findet zwischen den Erziehungsberechtigten und der Klassenlehrerin
@@ -560,9 +564,9 @@ Wird eine Schülerin oder ein Schüler nicht befördert, muss das Schuljahr wied
 § 33
 Wiederholte Nichtbeförderung
 1
-An der Primarschule kann maximal einmal ein Schuljahr wiederholt werden.
+An der Primarschule kann maximal einmal 1 Schuljahr wiederholt werden.
 2
-Wird die Schülerin oder der Schüler ein zweites Mal nicht befördert, ordnet die
+Wird die Schülerin oder der Schüler ein 2. Mal nicht befördert, ordnet die
 Schulleitung Fördermassnahmen an oder leitet das Verfahren für Verstärkte
 Massnahmen (Integrative Schulung, Kleinklassen, Spezielle Förderung an Privatschulen, Sonderschulung) ein.
 § 34
@@ -594,7 +598,7 @@ Sind die Erziehungsberechtigten mit dem Vorschlag nicht einverstanden, melden si
 § 36
 Durchführung der Übertrittsprüfung
 1
-Die Übertrittsprüfung wird vom Amt für Volksschulen im dritten Quartal der 6.
+Die Übertrittsprüfung wird vom Amt für Volksschulen im 3. Quartal der 6.
 Klasse durchgeführt.
 * Änderungstabellen am Schluss des Erlasses
 
@@ -673,15 +677,14 @@ Zeugnis und Beförderungsentscheid
 Am Ende der 1. und der 2. Klasse wird ein Zeugnis mit Entscheid über die
 Beförderung oder Nichtbeförderung ausgestellt.
 2
-Am Ende des ersten und zweiten Semesters der 3. Klasse wird ein Zeugnis
-ohne Beförderungsentscheid ausgestellt.
+Am Ende des 1. und 2. Semesters der 3. Klasse wird ein Zeugnis ohne Beförderungsentscheid ausgestellt.
 § 41
 Voraussetzungen der Beförderung
 1
 Die Beförderung erfolgt, wenn in den promotionsrelevanten Fächern gemäss
 Anhang die beiden folgenden Bedingungen erfüllt sind:
 a.
-höchstens drei Noten unter 4;
+höchstens 3 Noten unter 4;
 b.
 mindestens doppelt so viele Pluspunkte (Summe der Abweichungen aller
 Zeugnisnoten über 4 von der Note 4) als Minuspunkte (Summe der Abweichungen aller Zeugnisnoten unter 4 von der Note 4).
@@ -710,12 +713,11 @@ GS 38.0147
 Wiederholte Nichtbeförderung
 1
 Die Schülerin oder der Schüler, die oder der im gleichen Leistungszug zum
-zweiten Mal nicht befördert wird, tritt ohne Wiederholung in einen Leistungszug
-mit tieferen Anforderungen über.
+2. Mal nicht befördert wird, tritt ohne Wiederholung in einen Leistungszug mit
+tieferen Anforderungen über.
 2
-Wird eine Schülerin oder ein Schüler im Leistungszug A ein zweites Mal nicht
-befördert, leitet die Schulleitung das Verfahren für Verstärkte Massnahmen (Integrative Schulung, Kleinklassen, Spezielle Förderung an Privatschulen,
-Sonderschulung) ein. Besteht keine Indikation für Verstärkte Massnahmen, erfolgt eine zweite Wiederholung mit Fördermassnahmen.
+Wird eine Schülerin oder ein Schüler im Leistungszug A ein 2. Mal nicht befördert, leitet die Schulleitung das Verfahren für Verstärkte Massnahmen (Integrative Schulung, Kleinklassen, Spezielle Förderung an Privatschulen, Sonderschulung) ein. Besteht keine Indikation für Verstärkte Massnahmen, erfolgt
+eine 2. Wiederholung mit Fördermassnahmen.
 § 44
 Freiwillige Wiederholung
 1
@@ -729,7 +731,7 @@ Die freiwillige Wiederholung der 3. Klasse ist nicht zulässig.
 Wechsel des Leistungszugs
 1
 Die Schülerin oder der Schüler kann ohne Wiederholung in den Leistungszug
-mit den nächst höheren Anforderungen übertreten, wenn folgende drei Bedingungen erfüllt sind:
+mit den nächst höheren Anforderungen übertreten, wenn folgende 3 Bedingungen erfüllt sind:
 a.
 Empfehlung des Klassenkonvents aufgrund der Gesamtbeurteilung;
 b.
@@ -776,8 +778,7 @@ Notendurchschnitt von 4.0 erreicht wird.
 Bei Schülerinnen und Schülern mit reduzierten individuellen Lernzielen entscheidet der Klassenkonvent, ob die grundlegenden Anforderungen erfüllt sind.
 5
 Sind im Zeugnis am Ende der 3. Klasse die grundlegenden Anforderungen für
-den Volksschulabschluss nicht erfüllt, wird die 3. Klasse einmal wiederholt, sofern keine Anschlusslösung in der beruflichen Grundbildung oder einem
-Brückenangebot vorliegt.
+den Volksschulabschluss nicht erfüllt, wird die 3. Klasse einmal wiederholt, sofern keine Anschlusslösung in der beruflichen Grundbildung oder einem Brückenangebot vorliegt.
 6
 Über Ausnahmen zu Absatz 4 entscheidet das Amt für Volksschulen auf Antrag der Erziehungsberechtigten oder der volljährigen Schülerin oder des volljährigen Schülers.
 § 47
@@ -792,8 +793,7 @@ b.
 die Semesterleistungen in den Fachbereichen Deutsch, Mathematik,
 Fremdsprachen und NT der 3. Klasse der Sekundarstufe I;
 c
-das Ergebnis der Projektarbeit des zweiten Semesters der 3. Klasse der
-Sekundarstufe I;
+das Ergebnis der Projektarbeit des 2. Semesters der 3. Klasse der Sekundarstufe I;
 d.
 das Ergebnis des Checks in der 3. Klasse der Sekundarstufe I.
 
@@ -819,14 +819,14 @@ GS 38.0147
 Die Voraussetzungen für die Aufnahme in die Berufsvorbereitende Schule 2
 sind:
 a.
-im ersten Zeugnis der 3. Klasse ein Durchschnitt der Zeugnisnoten aller
-promotionsrelevanten Fächer von mindestens 5.25 sowie eine Punktesumme von mindestens 40 aus den einfach zählenden Zeugnisnoten in
-den Fächern Englisch und Französisch sowie den doppelt zählenden
-Zeugnisnoten in den Fächern Deutsch, Mathematik und NT;
+im 1. Zeugnis der 3. Klasse ein Durchschnitt der Zeugnisnoten aller promotionsrelevanten Fächer von mindestens 5.25 sowie eine Punktesumme
+von mindestens 40 aus den einfach zählenden Zeugnisnoten in den
+Fächern Englisch und Französisch sowie den doppelt zählenden Zeugnisnoten in den Fächern Deutsch, Mathematik und NT;
 b.
 eine Empfehlung des Klassenkonvents.
 2
-Wird der verlangte Notendurchschnitt auch im zweiten Zeugnis erreicht, erfolgt die Aufnahme definitiv, andernfalls provisorisch.
+Wird der verlangte Notendurchschnitt auch im 2. Zeugnis erreicht, erfolgt die
+Aufnahme definitiv, andernfalls provisorisch.
 § 50
 Übertritt aus dem Leistungszug A in die Brückenangebote
 1
@@ -856,7 +856,7 @@ zählenden Zeugnisnoten in den Fächern Deutsch, Mathematik und NT.
 Die Aufnahme in die Berufsvorbereitende Schule 2 setzt einen Durchschnitt
 der Zeugnisnoten aller promotionsrelevanten Fächer von mindestens 4.0 voraus.
 
-1) GS 33.1377, SGS 640.61
+1) SGS 640.61, GS 33.1377
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -869,10 +869,12 @@ GS 38.0147
 4
 
 Werden die Bedingungen gemäss den Absätzen 1 bis 3 in beiden Zeugnissen
-der 3. Klasse der Sekundarschule erreicht, erfolgt die Aufnahme an die Maturitätsabteilung des Gymnasiums, die Fachmittelschule, die Wirtschaftsmittelschule und die Berufsvorbereitende Schule 2 definitiv, werden sie nur in einem
-der Zeugnisse erreicht, erfolgt die Aufnahme provisorisch.
+der 3. Klasse der Sekundarschule erreicht, erfolgt die Aufnahme an die Maturitätsabteilung des Gymnasiums, die Fachmittelschule und die Berufsvorbereitende Schule 2 definitiv; werden sie nur in einem der Zeugnisse erreicht, erfolgt
+die Aufnahme provisorisch. *
 5
-Die Aufnahme in die Berufsmaturitätsschule erfolgt bei Erfüllung der Bedingungen gemäss Absatz 2 in jedem Fall definitiv.
+Die Aufnahme in die Berufsmaturitätsschule und die Wirtschaftsmittelschule
+erfolgt bei Erfüllung der Bedingungen gemäss Absatz 2 im 1. oder 2. Zeugnis
+definitiv. *
 § 52
 Übertritte aus dem Leistungszug E in die Brückenangebote
 1
@@ -898,15 +900,13 @@ eine Punktesumme von mindestens 32 aus den einfach zählenden Zeugnisnoten in de
 zählenden Zeugnisnoten in den Fächern Deutsch, Mathematik und NT.
 3
 Werden die Bedingungen gemäss den Absätzen 1 und 2 in beiden Zeugnissen der 3. Klasse der Sekundarschule erreicht, erfolgt die Aufnahme an die
-Maturitätsabteilung des Gymnasiums, die Fachmittelschule, die Wirtschaftsmittelschule definitiv, werden sie nur in einem der Zeugnisse erreicht, erfolgt die
-Aufnahme provisorisch.
+Maturitätsabteilung des Gymnasiums und die Fachmittelschule definitiv; werden sie nur in einem der Zeugnisse erreicht, erfolgt die Aufnahme provisorisch. *
 4
-Die Aufnahme in die Berufsmaturitätsschule erfolgt bei Erfüllung der Bedingungen gemäss Absatz 2 in jedem Fall definitiv.
-§ 54
-Übertrittsprüfung
-1
-Schülerinnen und Schüler, die in keinem Zeugnis der 3. Klasse der Sekundarstufe I die Anforderungen zum Übertritt in die Maturitätsabteilung des Gymnasiums, die Berufsmaturitätsschule, die Fachmittelschule oder die Wirtschaftsmittelschule erreicht haben, können sich für die Übertrittsprüfung anmelden.
-1) GS 33.1377, SGS 640.61
+Die Aufnahme in die Berufsmaturitätsschule und die Wirtschaftsmittelschule
+erfolgt bei Erfüllung der Bedingungen gemäss Absatz 2 im 1. oder 2. Zeugnis
+definitiv. *
+
+1) SGS 640.61, GS 33.1377
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -916,15 +916,17 @@ GS 38.0147
 
 640.21
 
+§ 54
+Übertrittsprüfung
+1
+Schülerinnen und Schüler, die in keinem Zeugnis der 3. Klasse der Sekundarstufe I die Anforderungen zum Übertritt in die Maturitätsabteilung des Gymnasiums, die Berufsmaturitätsschule, die Fachmittelschule oder die Wirtschaftsmittelschule erreicht haben, können sich für die Übertrittsprüfung anmelden.
 2
-
 Die Übertrittsprüfung wird vom Amt für Volksschulen in Koordination mit dem
 Kanton Basel-Stadt durchgeführt.
 3
 Die Bildungs-, Kultur- und Sportdirektion erlässt ein Reglement über die Inhalte der Übertrittsprüfung, insbesondere über die Art, Durchführung und Gewichtung und die geforderten Bedingungen für den Zugang zu den jeweiligen weiterführenden Schulen.
 4
-Nach erfolgreicher Absolvierung erfolgt die Aufnahme in die Maturitätsabteilung des Gymnasiums, die Fachmittelschule oder die Wirtschaftsmittelschule
-provisorisch, in die Berufsmaturitätsschule definitiv.
+Nach erfolgreicher Absolvierung erfolgt die Aufnahme in die Maturitätsabteilung des Gymnasiums oder die Fachmittelschule provisorisch, in die Berufsmaturitätsschule oder die Wirtschaftsmittelschule definitiv. *
 5
 Beschwerden gegen Entscheide betreffend die Übertrittsprüfungen haben keine aufschiebende Wirkung.
 
@@ -932,26 +934,21 @@ Beschwerden gegen Entscheide betreffend die Übertrittsprüfungen haben keine au
 § 55
 Übertritt aus der Kaufmännischen Vorbereitungsschule (KVS)
 1
-Die Aufnahme in die Wirtschaftsmittelschule setzt im ersten Zeugnis der KVS
-einen Durchschnitt der Zeugnisnoten in den Fächern Deutsch, Französisch,
-Englisch und Mathematik von mindestens 5.0 voraus. Wird der verlangte
-Notendurchschnitt auch im zweiten Zeugnis erreicht, erfolgt die Aufnahme definitiv, andernfalls provisorisch.
+Die Aufnahme in die Wirtschaftsmittelschule setzt im 1. oder 2. Zeugnis der
+KVS einen Durchschnitt der Zeugnisnoten in den Fächern Deutsch, Französisch, Englisch und Mathematik von mindestens 5.0 voraus. Die Aufnahme erfolgt definitiv. *
 § 56
 
 Übertritt aus dem Schulischen Brückenangebot plus (SBA
 plus)
 1
-Die Aufnahme in die Wirtschaftsmittelschule setzt im ersten Zeugnis des SBA
-plus einen Durchschnitt der Zeugnisnoten in den Fächern Deutsch, Französisch, Englisch und Mathematik von mindestens 5.0 voraus. Die Noten aus den
-Fächern Französisch und Englisch werden dabei als eine Note gerechnet. Wird
-der verlangte Notendurchschnitt auch im zweiten Zeugnis erreicht, erfolgt die
-Aufnahme definitiv, andernfalls provisorisch.
+Die Aufnahme in die Wirtschaftsmittelschule setzt im 1. oder 2. Zeugnis des
+SBA plus einen Durchschnitt der Zeugnisnoten in den Fächern Deutsch,
+Französisch, Englisch und Mathematik von mindestens 5.0 voraus. Die Noten
+aus den Fächern Französisch und Englisch werden dabei als 1 Note gerechnet. Die Aufnahme erfolgt definitiv. *
 2
-Die Aufnahme in die Fachmittelschule setzt im ersten Zeugnis des SBA plus
-einen Durchschnitt der Zeugnisnoten aus den Fächern Deutsch, Französisch,
-Englisch, Mathematik und Naturwissenschaften von mindestens 5.0 voraus.
-Die Noten aus den Fächern Französisch und Englisch werden dabei als eine
-Note gerechnet. Wird der verlangte Notendurchschnitt auch im zweiten Zeugnis erreicht, erfolgt die Aufnahme definitiv, andernfalls provisorisch.
+Die Aufnahme in die Fachmittelschule setzt im 1. Zeugnis des SBA plus einen
+Durchschnitt der Zeugnisnoten aus den Fächern Deutsch, Französisch, Englisch, Mathematik und Naturwissenschaften von mindestens 5.0 voraus. Die
+Noten aus den Fächern Französisch und Englisch werden dabei als 1 Note gerechnet. Wird der verlangte Notendurchschnitt auch im 2. Zeugnis erreicht, erfolgt die Aufnahme definitiv, andernfalls provisorisch.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1014,41 +1011,46 @@ Beförderung an der Fachmittelschule, der Berufsvorbereitenden Schule 2 und an d
 1
 Die Beförderung erfolgt, wenn die beiden folgenden Bedingungen erfüllt sind:
 a.
-höchstens drei Noten unter 4;
+höchstens 3 Noten unter 4;
 b.
 mindestens doppelt so viele Pluspunkte (Summe der Abweichungen aller
 Noten über 4 von der Note 4) als Minuspunkte (Summe der Abweichungen aller Noten unter 4 von der Note 4).
 2
-Erfolgt die Aufnahme an die Fachmittelschule, die Berufsvorbereitende Schule 2 oder die Maturitätsabteilung des Gymnasiums provisorisch, ist eine Repetition am Ende des ersten Schuljahres nicht möglich. Bei Nichtbeförderung erfolgt der Austritt aus der Schule.
+Erfolgt die Aufnahme an die Fachmittelschule, die Berufsvorbereitende Schule 2 oder die Maturitätsabteilung des Gymnasiums provisorisch, ist eine Repetition am Ende des 1. Schuljahres nicht möglich. Bei Nichtbeförderung erfolgt
+der Austritt aus der Schule.
 § 61
 Beförderung an der Wirtschaftsmittelschule
 1
-Die definitive Beförderung erfolgt, wenn die drei folgenden Bedingungen erfüllt sind:
+Die definitive Beförderung erfolgt, wenn die 3 folgenden Bedingungen erfüllt
+sind:
 a.
-höchstens drei Noten unter 4;
+höchstens 3 Noten unter 4;
 b.
-höchstens zwei Minuspunkte (Summe der Abweichungen aller Noten unter 4 von der Note 4);
+höchstens 2 Minuspunkte (Summe der Abweichungen aller Noten unter 4
+von der Note 4);
 c.
 Notendurchschnitt mindestens 4.0.
 2
 Wer die Voraussetzungen nach Absatz 1 nicht erfüllt, wird provisorisch befördert.
 3
 Erfolgt die Aufnahme an die Wirtschaftsmittelschule provisorisch, erfolgt bei
-Nichtbeförderung im ersten Semester der 1. Klasse der Austritt aus der Schule.
+Nichtbeförderung im 1. Semester der 1. Klasse der Austritt aus der Schule.
 § 62
 Beförderung an der Berufsmaturitätsschule
 1
-Die definitive Beförderung erfolgt, wenn die drei folgenden Bedingungen erfüllt sind:
+Die definitive Beförderung erfolgt, wenn die 3 folgenden Bedingungen erfüllt
+sind:
 a.
-höchstens zwei Noten unter 4;
+höchstens 2 Noten unter 4;
 b.
-höchstens zwei Minuspunkte (Summe der Abweichungen aller Noten unter 4 von der Note 4);
+höchstens 2 Minuspunkte (Summe der Abweichungen aller Noten unter 4
+von der Note 4);
 c.
 Notendurchschnitt mindestens 4.0.
 2
-Wer die Voraussetzungen nach Absatz 1 nicht erfüllt, wird provisorisch befördert, jedoch nur ein Mal während der ganzen Ausbildung.
+Wer die Voraussetzungen nach Absatz 1 nicht erfüllt, wird provisorisch befördert, jedoch nur einmal während der ganzen Ausbildung.
 3
-Bei der zweiten provisorischen Beförderung erfolgt der Ausschluss vom Berufsmaturitätsunterricht.
+Bei der 2. provisorischen Beförderung erfolgt der Ausschluss vom Berufsmaturitätsunterricht.
 § 63
 Nichtbeförderung
 1
@@ -1059,9 +1061,10 @@ erreicht werden.
 
 GS 38.0147
 
+22
+
 640.21
 
-22
 2
 
 An der Fachmittelschule, der Berufsvorbereitenden Schule 2 und an der Maturitätsabteilung des Gymnasiums kann bei Nichtbeförderung das Schuljahr
@@ -1084,7 +1087,7 @@ möglich.
 § 64
 Wiederholte Nichtbeförderung
 1
-Mit der zweiten Nichtbeförderung erfolgt der Austritt aus der Schule.
+Mit der 2. Nichtbeförderung erfolgt der Austritt aus der Schule.
 § 65
 Nicht erbrachte Leistungen
 1
@@ -1126,7 +1129,9 @@ Besondere Übertrittsregelungen
 Die Schulleitungen der aufnehmenden Schulen entscheiden bei Übertritten,
 die weder durch diese Verordnung noch durch die Reglemente der Dienststel len bestimmt sind.
 2
-Ist voraussehbar, dass die Nachfrage nach Ausbildungsplätzen an der Wirtschaftsmittelschule das Angebot an Praktikumsplätzen im vierten Ausbildungsjahr übersteigen wird, kann die Bildungs-, Kultur- und Sportdirektion die Zulassung beschränken und vom Bestehen eines Eignungsverfahrens abhängig machen.
+Ist voraussehbar, dass die Nachfrage nach Ausbildungsplätzen an der Wirtschaftsmittelschule das Angebot an Praktikumsplätzen im 4. Ausbildungsjahr
+übersteigen wird, kann die Bildungs-, Kultur- und Sportdirektion die Zulassung
+beschränken und vom Bestehen eines Eignungsverfahrens abhängig machen.
 3
 Die Dienststelle Gymnasien und das Amt für Berufsbildung und Berufsberatung regeln je für ihren Bereich:
 a.
@@ -1198,23 +1203,22 @@ b.
 die auf das Schuljahr 2016/2017 oder später in die Sekundarstufe I eintreten;
 c.
 die auf das Schuljahr 2019/20 in ein Brückenangebot eintreten;
+*
 d.
 die auf das Schuljahr 2014/2015 oder später in die Sekundarstufe II eintreten, wobei die Übertrittsbedingungen aus der Sekundarstufe I erst für
-die Eintritte auf das Schuljahr 2019/2020 und später gelten;
+die Eintritte auf das Schuljahr 2019/2020 gelten und für die Promotion
+und die Nichtpromotion an der Wirtschaftsmittelschule für Schülerinnen
+und Schülerin, die im Schuljahr 2014/15 eingetreten sind, die §§ 61 und
+63 Absatz 4 in der Version vom 11. Juni 20139) dieser Verordnung gelten;
 e.
-die auf das Schuljahr 2014/2015 in die Sekundarstufe I eintreten oder früher eingetreten sind und im Rahmen von Förderangeboten und Verstärkten Massnahmen bzw. Spezieller Förderung und Sonderschulung mit individuellen Lernzielen gefördert werden oder aufgrund einer Lernstörung,
-Sprachstörung oder Behinderung bei Leistungserhebungen benachteiligt
-sind. Für diese gelten die Bestimmungen zur Individuellen Beurteilung in
-den §§ 18, 19, 20 und 21 ausser in Bezug auf den Übertritt in die Sekundarstufe II.
-2
-Die Verordnung vom 9. November 20049) über die Beurteilung, Beförderung,
-Zeugnis und Übertritt (VO BBZ) gilt für Schülerinnen und Schüler beziehungsweise Lernende, die:
-a.
-auf das Schuljahr 2014/2015 in die Sekundarstufe I eintreten oder früher
-eingetreten sind (für die Sekundarstufe I);
-b.
-auf das Schuljahr 2013/2014 in die Sekundarstufe II eintreten oder früher
-eingetreten sind (für die Sekundarstufe II);
+die auf das Schuljahr 2014/2015 in die Sekundarstufe I eintreten oder
+früher eingetreten sind und im Rahmen von Förderangeboten und Verstärkten Massnahmen bzw. Spezieller Förderung und Sonderschulung
+mit individuellen Lernzielen gefördert werden oder aufgrund einer
+Lernstörung, Sprachstörung oder Behinderung bei Leistungserhebungen
+benachteiligt sind. Für diese gelten die Bestimmungen zur Individuellen
+Beurteilung in den §§ 18, 19, 20 und 21 ausser in Bezug auf den Übertritt
+in die Sekundarstufe II.
+
 1)
 2)
 3)
@@ -1233,7 +1237,7 @@ GS 34.985, SGS 643.11
 wg. GS 38.147
 GS 36.1022, SGS 681.11
 wg. GS 38.147
-GS 35.273, SGS 640.21
+GS 38.0147
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1243,16 +1247,30 @@ GS 38.0147
 
 640.21
 
+Die Verordnung vom 9. November 20041) über die Beurteilung, Beförderung,
+Zeugnis und Übertritt (Vo BBZ) gilt für Schülerinnen und Schüler beziehungsweise Lernende, die: *
+a.
+auf das Schuljahr 2014/2015 in die Sekundarstufe I eintreten oder früher
+eingetreten sind (für die Sekundarstufe I);
+b.
+auf das Schuljahr 2013/2014 in die Sekundarstufe II eintreten oder früher
+eingetreten sind (für die Sekundarstufe II);
+*
 c.
-
 auf die Schuljahre 2015/2016, 2016/2017, 2017/2018 und 2018/2019 in
-die Sekundarstufe II übertreten (für die Übertrittsbedingungen).
+die Sekundarstufe II übertreten (für die Übertrittsbedingungen), wobei die
+Aufnahme an die Wirtschaftsmittelschule bei Erfüllung der Bedingungen
+in den §§ 41, 42, 42a und 42b Vo BBZ in einem der beiden Zeugnisse definitiv erfolgt.
 3
 Bei Remotionen oder anderen Verzögerungen der schulischen Laufbahn sowie bei Beschleunigungen derselben kommen die Bestimmungen für die entsprechende Jahrgangsstufe zur Anwendung.
+2
+
 § 71
 Inkrafttreten
 1
 Diese Verordnung tritt am 1. August 2014 in Kraft.
+
+1) GS 35.0273, SGS 640.21
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1293,6 +1311,106 @@ geändert
 
 wg. GS 2014.063
 
+10.03.2015
+
+01.01.2015
+
+§ 51 Abs. 4
+
+geändert
+
+GS 2015.015
+
+10.03.2015
+
+01.01.2015
+
+§ 51 Abs. 5
+
+geändert
+
+GS 2015.015
+
+10.03.2015
+
+01.01.2015
+
+§ 53 Abs. 3
+
+geändert
+
+GS 2015.015
+
+10.03.2015
+
+01.01.2015
+
+§ 53 Abs. 4
+
+geändert
+
+GS 2015.015
+
+10.03.2015
+
+01.01.2015
+
+§ 54 Abs. 4
+
+geändert
+
+GS 2015.015
+
+10.03.2015
+
+01.01.2015
+
+§ 55 Abs. 1
+
+geändert
+
+GS 2015.015
+
+10.03.2015
+
+01.01.2015
+
+§ 56 Abs. 1
+
+geändert
+
+GS 2015.015
+
+10.03.2015
+
+01.01.2015
+
+§ 70 Abs. 1, lit. d.
+
+geändert
+
+GS 2015.015
+
+10.03.2015
+
+01.01.2015
+
+§ 70 Abs. 2
+
+geändert
+
+GS 2015.015
+
+10.03.2015
+
+01.01.2015
+
+§ 70 Abs. 2, lit. c.
+
+geändert
+
+GS 2015.015
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 38.0147
@@ -1322,6 +1440,76 @@ Erstfassung
 
 GS 38.0147
 
+§ 51 Abs. 4
+
+10.03.2015
+
+01.01.2015
+
+geändert
+
+GS 2015.015
+
+§ 51 Abs. 5
+
+10.03.2015
+
+01.01.2015
+
+geändert
+
+GS 2015.015
+
+§ 53 Abs. 3
+
+10.03.2015
+
+01.01.2015
+
+geändert
+
+GS 2015.015
+
+§ 53 Abs. 4
+
+10.03.2015
+
+01.01.2015
+
+geändert
+
+GS 2015.015
+
+§ 54 Abs. 4
+
+10.03.2015
+
+01.01.2015
+
+geändert
+
+GS 2015.015
+
+§ 55 Abs. 1
+
+10.03.2015
+
+01.01.2015
+
+geändert
+
+GS 2015.015
+
+§ 56 Abs. 1
+
+10.03.2015
+
+01.01.2015
+
+geändert
+
+GS 2015.015
+
 § 65 Abs. 1
 
 24.06.2014
@@ -1331,6 +1519,36 @@ GS 38.0147
 geändert
 
 wg. GS 2014.063
+
+§ 70 Abs. 1, lit. d.
+
+10.03.2015
+
+01.01.2015
+
+geändert
+
+GS 2015.015
+
+§ 70 Abs. 2
+
+10.03.2015
+
+01.01.2015
+
+geändert
+
+GS 2015.015
+
+§ 70 Abs. 2, lit. c.
+
+10.03.2015
+
+01.01.2015
+
+geändert
+
+GS 2015.015
 
 * Änderungstabellen am Schluss des Erlasses
 
