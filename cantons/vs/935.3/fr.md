@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "935.3"
 title: "Gesetz über die Beherbergung, die Bewirtung und den Kleinhandel mit alkoholischen Getränken"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/97737/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/97738/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19184"
 format: "pdf"
 ---
@@ -21,7 +21,7 @@ vu les articles 27 et 105 de la Constitution fédérale;
 vu les articles 41 ss de la loi fédérale sur l'alcool du 21 juin 1932;
 vu les articles 15, 31 et 42 alinéa 1 de la Constitution cantonale;
 sur la proposition du Conseil d'Etat,
-ordonne: 1
+ordonne:
 
 Chapitre 1: Dispositions générales
 Section 1:
@@ -62,9 +62,6 @@ patients et résidents des établissements à caractère médical, social, éduc
 ou religieux;
 c) l'offre de mets et/ou de boissons avec ou sans alcool exclusivement
 réservée aux employés dans des réfectoires du personnel, des cantines
-1
-
-RO/VS 2004, 58
 
 935.3
 -2d'entreprises et de chantiers;
@@ -303,17 +300,16 @@ Fonds cantonal pour la formation et la formation continue
 Le fonds cantonal pour la formation et la formation continue est un fonds
 spécial de financement au sens de la loi sur la gestion et le contrôle
 administratifs et financiers du canton. Il est alimenté selon l'article 22 alinéa 1
-de la présente loi, rapporte des intérêts et assume également les frais
-engendrés par sa gestion.
+de la présente loi et assume également les frais engendrés par sa gestion.2
+2
+Les moyens du fonds cantonal sont utilisés, et ceci en respectant la politique
+cantonale du tourisme, en principe pour le financement des cours de formation
 
 935.3
--6Les moyens du fonds cantonal sont utilisés, et ceci en respectant la politique
-cantonale du tourisme, en principe pour le financement des cours de formation
-et de formation continue effectivement dispensés et pour la valorisation des
+-6et de formation continue effectivement dispensés et pour la valorisation des
 professions de l'hébergement et de la restauration.
 3
 Le Conseil d'Etat règle le détail dans l'ordonnance.
-2
 
 Chapitre 3: Commerce de détail de boissons alcoolisées
 Art. 24
@@ -408,7 +404,7 @@ ainsi que dans la commune concernée.
 4
 Les oppositions à l'encontre d'une demande peuvent être déposées auprès de
 l'autorité compétente, dans les 30 jours dès la publication dans le Bulletin
-Officiel.2
+Officiel.1
 
 Chapitre 5: Voies de droit et dispositions pénales
 Art. 31
@@ -423,16 +419,12 @@ recours auprès du Conseil d'Etat.
 3
 En outre, les dispositions de la loi sur la procédure et la juridiction
 administratives sont applicables.
-2
-
-Nouvelle teneur selon ch. I de la modification du 12 nov. 2009, en vigueur depuis le 1er janv. 2010 (BO No 1/2010)
+4
+Le recours contre une décision de fermeture n'a pas d'effet suspensif, sauf si
+l'autorité de recours le restitue.
 
 935.3
--8Le recours contre une décision de fermeture n'a pas d'effet suspensif, sauf si
-l'autorité de recours le restitue.
-4
-
-Art. 32
+-8Art. 32
 Dispositions pénales
 1
 Tout contrevenant aux prescriptions de la présente loi, à ses dispositions
@@ -473,14 +465,42 @@ Référendum et entrée en vigueur
 1
 La présente loi est soumise au référendum facultatif.
 2
-Le Conseil d'Etat fixe la date d'entrée en vigueur.3
+Le Conseil d'Etat fixe la date d'entrée en vigueur.1
 Ainsi adopté en deuxième lecture en séance du Grand Conseil, à Sion, le 8
 avril 2004.
 Le président du Grand Conseil: Jean-Paul Duroux
 Le chef du Service parlementaire: Claude Bumann
 
-3
+1
+
+Entrée en vigueur le 1er janv. 2005 selon l'arrêté du 3 nov. 2004 (RO/VS 2004, 383)
+
+935.3
+-9Intitulé et modifications
+
+Publication
+
+Loi sur l'hébergement, la restauration et le
+RO/VS 2004, 58;
+commerce de détail de boissons alcoolisées
+RO/VS 2004, 383
+du 8 avril 2004
+1
+Nouvelle teneur selon ch. I de la modification
+BO No 1/2010
+du 12 nov. 2009
+2
+Modification du 12 mars 2014 (Décret
+BO No 15/2014; BO
+concernant la première phase de l'examen des
+No 41/2014
+tâches et des structures de l'Etat du 12 mars
+2014 (ETS 1), chiff. 11)
 
 Powered by TCPDF (www.tcpdf.org)
 
-Entrée en vigueur le 1er janv. 2005 selon l'arrêté du 3 nov. 2004 (RO/VS 2004, 383)
+Entrée en
+vigueur
+01.01.2005
+01.01.2010
+01.01.2015

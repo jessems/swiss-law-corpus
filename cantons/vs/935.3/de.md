@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "935.3"
 title: "Gesetz über die Beherbergung, die Bewirtung und den Kleinhandel mit alkoholischen Getränken"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/97737/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/97738/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19184"
 format: "pdf"
 ---
@@ -22,7 +22,7 @@ eingesehen die Artikel 41ff. des Bundesgesetzes über die gebrannten Wasser
 vom 21. Juni 1932 (Alkoholgesetz);
 eingesehen die Artikel 15, 31 und 42 Absatz 1 der Kantonsverfassung;
 auf Antrag des Staatsrates,
-verordnet: 1
+verordnet:
 
 1. Kapitel:
 1. Abschnitt:
@@ -63,9 +63,6 @@ Nicht den Bestimmungen des vorliegenden Gesetzes unterstehen:
 a) jede Form der Beherbergung ohne jegliche hotelmässige Leistung;
 b) das Angebot der Beherbergung, von Speisen, von alkoholischen oder
 alkoholfreien Getränken an Patienten und Bewohner von Anstalten mit
-1
-
-GS/VS 2004, 61
 
 935.3
 -2medizinischem, sozialem, erzieherischem oder religiösem Charakter;
@@ -324,9 +321,10 @@ Der Grosse Rat kann durch Beschluss die Prozentsätze abändern.
 Kantonaler Fonds für die Aus- und Weiterbildung
 1
 Der kantonale Fonds für die Aus- und Weiterbildung ist ein Spezialfonds im
-Sinne des Finanzhaushaltgesetzes. Er wird gemäss Artikel 22 Absatz 1 des
-vorliegenden Gesetzes geäufnet, verzinst und trägt auch die durch seine
-Verwaltung anfallenden Kosten.
+Sinne des Gesetzes über die Geschäftsführung und den Finanzhaushalt des
+Kantons und deren Kontrolle. Er wird gemäss Artikel 22 Absatz 1 des
+vorliegenden Gesetzes geäufnet und trägt auch die durch seine Verwaltung
+anfallenden Kosten.2
 2
 Die Mittel des kantonalen Fonds werden in Berücksichtigung der kantonalen
 Tourismuspolitik grundsätzlich zur Finanzierung der tatsächlich
@@ -436,11 +434,7 @@ betreffenden Gemeinde zu veröffentlichen. Davon ausgenommen ist das
 Gesuch für das gelegentliche Angebot von Speisen und Getränken.
 4
 Einsprachen gegen ein Gesuch können bei der Entscheidbehörde innerhalb
-von 30 Tagen ab Veröffentlichung im Amtsblatt eingereicht werden.2
-
-2
-
-Fassung gemäss Ziff. I der Änderung vom 12. Nov. 2009, in Kraft seit dem 1. Jan. 2010 (Abl. Nr. 1/2010)
+von 30 Tagen ab Veröffentlichung im Amtsblatt eingereicht werden.1
 
 935.3
 -8-
@@ -508,15 +502,40 @@ Referendum und In-Kraft-Treten
 1
 Das vorliegende Gesetz untersteht dem fakultativen Referendum.
 2
-Der Staatsrat bestimmt den Zeitpunkt des In-Kraft-Tretens.3
-3
-
-Inkrafttreten am 1. Jan. 2005 gemäss Beschluss vom 3. Nov. 2004 (GS/VS 2004, 391)
+Der Staatsrat bestimmt den Zeitpunkt des In-Kraft-Tretens.
 
 935.3
 -9So angenommen in zweiter Lesung im Grossen Rat in Sitten, den 8. April
 2004.
 Der Präsident des Grossen Rates: Jean-Paul Duroux
 Der Chef des Parlamentsdienstes: Claude Bumann
+Titel und Änderungen
+Gesetz über die Beherbergung, die
+Bewirtung und den Kleinhandel mit
+alkoholischen Getränken vom 8. April 2004
+1
+Fassung gemäss Ziff. I der Änderung vom 12.
+Nov. 2009
+2
+Änderung vom 12. März 2014 (Dekret über
+die erste Phase der Prüfung der Aufgaben und
+Strukturen des Staates vom 12. März 2014
+(PAS 1), Ziff. 11)
 
 Powered by TCPDF (www.tcpdf.org)
+
+Veröffentlichung
+GS/VS 2004, 61;
+GS/VS 2004, 391
+
+Inkrafftreten
+01.01.2005
+
+Abl. Nr. 1/2010
+
+01.01.2010
+
+Abl. Nr. 15/2014;
+Abl. Nr. 41/2014
+
+01.01.2015
