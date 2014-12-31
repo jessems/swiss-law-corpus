@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/371"
 title: "Ordinanza dell' 8 settembre 1999 relativa alla legge federale sull'archiviazione (Ordinanza sull'archiviazione, OLAr)"
 short: "OLAr"
 lang: "it"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/371/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-371-20140101-it-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/371/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-371-20150101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ relativa alla legge federale sull’archiviazione
 152.11
 
 (Ordinanza sull’archiviazione, OLAr)
-dell’8 settembre 1999 (Stato 1° gennaio 2014)
+dell’8 settembre 1999 (Stato 1° gennaio 2015)
 
 Il Consiglio federale svizzero,
 visto l’articolo 24 della legge del 26 giugno 19981 sull’archiviazione (legge, LAr),
@@ -64,7 +64,7 @@ RS 152.1
 152.11
 Art. 3
 
-Diritti fondamentali
+Libertà d'opinione e d'informazione
 
 Verifica dell’attività
 (art. 2 cpv. 2, 5 cpv. 2 e 3 LAr)
@@ -123,11 +123,11 @@ di istruzioni emanate dall’Archivio federale.
 
 FF 1999 4679
 
-Ordinanza sull’archiviazione
+152.11
+
+Archiviazione. O
 
 Art. 6
-
-152.11
 
 Determinazione del valore archivistico
 (art. 7 e 8 LAr)
@@ -169,7 +169,14 @@ costi dell’archiviazione.
 
 menti si adoperano, nel loro settore di competenza, affinché le loro attività possano
 essere verificate e comprovate sulla scorta dei loro documenti.
+Art. 8
 
+Garanzia di una prassi uniforme di archiviazione
+(art. 4 cpv. 3–5 LAr)
+
+1 I servizi che archiviano in maniera autonoma i loro documenti, di cui all’articolo 1
+
+capoverso 1 lettere d, e e h della legge, concludono con l’Archivio federale un
 3
 
 Nuovo testo giusta il n. IV 2 dell’O del 22 ago. 2007 concernente l’aggiornamento
@@ -178,16 +185,9 @@ formale del diritto federale, in vigore dal 1° ago. 2008 (RU 2007 4477, 2008 34
 3
 
 152.11
-Art. 8
 
-Diritti fondamentali
+Libertà d'opinione e d'informazione
 
-Garanzia di una prassi uniforme di archiviazione
-(art. 4 cpv. 3–5 LAr)
-
-1 I servizi che archiviano in maniera autonoma i loro documenti, di cui all’articolo 1
-
-capoverso 1 lettere d, e e h della legge, concludono con l’Archivio federale un
 accordo sulla produzione, la presa in consegna, la conservazione e la comunicazione
 dei documenti. Mettono a disposizione le necessarie risorse finanziarie, nonché il
 personale e i locali necessari.
@@ -225,8 +225,6 @@ Principi
 denza dei termini di protezione di cui agli articoli 9, 11 e 12 della legge.
 2 Il diritto di consultare gli archivi comprende in particolare:
 
-4
-
 a.
 
 la consultazione dei mezzi di ricerca;
@@ -245,11 +243,7 @@ la riproduzione e lo sfruttamento delle informazioni ottenute, fatte salve le
 disposizioni relative alla protezione della personalità e in particolare alla
 protezione dei dati.
 
-Ordinanza sull’archiviazione
-
 Art. 11
-
-152.11
 
 Emolumenti
 (art. 24 cpv. 1 LAr)
@@ -258,6 +252,12 @@ Emolumenti
 
 consultazione dei documenti sono gratuiti, sempre che essi siano compatibili con una
 gestione amministrativa razionale.
+4
+
+152.11
+
+Archiviazione. O
+
 2 Per ulteriori servizi quali ad esempio riproduzioni, i costi vengono fatturati in base
 
 al tempo impiegato e alle spese per il materiale.
@@ -306,12 +306,6 @@ b.
 
 se la critica contestuale delle fonti richiede la consultazione di tutti i documenti.
 
-5
-
-152.11
-
-Diritti fondamentali
-
 Art. 14
 
 Proroga del termine di protezione
@@ -321,6 +315,13 @@ Proroga del termine di protezione
 
 degni di particolare protezione o profili della personalità si applica il termine di
 protezione prorogato a 50 anni di cui all’articolo 11 della legge, che nel caso particolare può essere raccorciato conformemente agli articoli 11 e 13 della legge o prorogato conformemente all’articolo 12 capoverso 2 della legge.
+
+5
+
+152.11
+
+Libertà d'opinione e d'informazione
+
 2 Se un interesse pubblico o privato preponderante degno di protezione si oppone
 
 alla consultazione da parte di terzi, il termine di protezione ordinario di cui all’articolo 9 della legge può essere prorogato per determinate categorie di archivi o nel
@@ -366,14 +367,7 @@ vate per scritto.
 
 protezione occorre se del caso provare che essi erano già accessibili al pubblico,
 sempre che l’accesso al pubblico non sia disciplinato per legge.
-
-6
-
-Ordinanza sull’archiviazione
-
 Art. 16
-
-152.11
 
 Richieste di consultazione durante il termine di protezione prorogato
 di cui all’articolo 11 della legge
@@ -393,6 +387,12 @@ la persona interessata è deceduta da almeno tre anni.
 2 Qualora si tratti di una ricerca che non si riferisce espressamente a persone, basta
 
 una corrispondente dichiarazione scritta del richiedente.
+
+6
+
+152.11
+
+Archiviazione. O
 
 Sezione 4: Decisione dell’autorità
 Art. 17
@@ -442,18 +442,18 @@ Oneri e condizioni
 1 L’autorità che decide può subordinare l’autorizzazione di consultazione durante i
 
 termini di protezione a oneri e condizioni quali il divieto di sfruttamento di determinate parti di fascicoli o l’obbligo di rendere anonimi i dati.
-7
-
-152.11
-
-Diritti fondamentali
-
 2 L’Archivio federale può richiedere alla persona che consulta gli archivi una dichia-
 
 razione scritta in cui essa afferma di aver preso conoscenza degli oneri e delle condizioni.
 3 In casi particolari l’autorità può esigere che il testo le venga presentato prima della
 
 pubblicazione.
+
+7
+
+152.11
+
+Libertà d'opinione e d'informazione
 
 Sezione 5: Protezione dei dati; procedura
 Art. 20
@@ -500,16 +500,19 @@ le informazioni
 1 Prima di una decisione negativa o parzialmente positiva, al richiedente dev’essere
 
 concesso il diritto di essere udito. Su richiesta viene emanata una decisione impugnabile con ricorso.
-
-8
-
-Ordinanza sull’archiviazione
-
-152.11
-
 2 La procedura è disciplinata dalle disposizioni della legge del 20 dicembre 19684
 sulla procedura amministrativa. È fatta salva la procedura secondo l’articolo 15
 capoverso 1 della legge.
+
+4
+
+8
+
+RS 172.021
+
+152.11
+
+Archiviazione. O
 
 Capitolo 4: Utilizzazione degli archivi a fini commerciali
 Art. 23
@@ -562,24 +565,25 @@ Eccezioni all’inalienabilità degli archivi
 Gli archivi non possono essere alienati, salvo se essi sono disponibili in due o più
 esemplari identici e le copie non sono più necessarie.
 
-4
-5
-
-RS 172.021
-RS 172.021
-
-9
-
-152.11
-
-Diritti fondamentali
-
 Capitolo 5: Disposizioni finali
 Art. 26
 
 Diritto vigente: abrogazione
 
 1 Il regolamento del 15 luglio 19666 per l’Archivio federale è abrogato.
+
+5
+6
+
+RS 172.021
+[RU 1966 934, 1973 1591]
+
+9
+
+152.11
+
+Libertà d'opinione e d'informazione
+
 2 L’articolo 15 dell’ordinanza del 14 giugno 19937 relativa alla legge federale sulla
 
 protezione dei dati è abrogato.
@@ -594,28 +598,35 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° ottobre 1999.
 
-6
 7
 8
 
 10
 
-[RU 1966 934, 1973 1591]
 RS 235.11
 Le mod. possono essere consultate alla RU 1999 2424.
 
 152.11
 
-Ordinanza sull’archiviazione
+Archiviazione. O
 
 Allegato 19
 (art. 2 cpv. 1)
 
 Elenco degli organi federali
 (art. 1 cpv. 1 lett. b–d LAr)
-a. Unità amministrative dell’Amministrazione federale centrale:
+
+a.
+
+Unità amministrative dell’Amministrazione federale centrale:
+
 Conformemente all’allegato dell’ordinanza del 25 novembre 199810 sull’organizzazione del Governo e dell’Amministrazione.
-b. Unità amministrative dell’Amministrazione federale decentralizzate:
+
+b.
+
+Unità amministrative dell’Amministrazione federale
+decentralizzate:
+
 Cancelleria federale
 –
 
@@ -651,11 +662,6 @@ Autorità federale di sorveglianza dei mercati finanziari12
 Dipartimento federale dell'economia, della formazione e della ricerca13
 –
 
-Commissione della concorrenza
-
-Dipartimento federale dell’ambiente, dei trasporti, dell’energia
-e delle comunicazioni
-
 9
 
 10
@@ -663,13 +669,7 @@ e delle comunicazioni
 12
 13
 
-–
-
-Ufficio d’inchiesta sugli infortuni aeronautici
-
-–
-
-Ufficio d’inchiesta sugli infortuni di ferrovie, funivie e battelli
+Commissione della concorrenza
 
 Nuovo testo giusta il n. I dell’O del DFI del 31 ott. 2003 (RU 2003 4525). Aggiornato dal
 n. IV 2 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale,
@@ -687,7 +687,17 @@ con effetto dal 1° gen. 2013.
 
 152.11
 
-Diritti fondamentali
+Libertà d'opinione e d'informazione
+
+Dipartimento federale dell’ambiente, dei trasporti, dell’energia
+e delle comunicazioni
+–
+
+Ufficio d’inchiesta sugli infortuni aeronautici
+
+–
+
+Ufficio d’inchiesta sugli infortuni di ferrovie, funivie e battelli
 
 –
 
@@ -702,7 +712,9 @@ Commissione federale sugli infortuni aeronautici
 
 Commissione federale delle comunicazioni
 
-c. Formazioni dell’esercito:
+c.
+
+Formazioni dell’esercito:
 –
 
 Stato maggiore dell’esercito
@@ -719,8 +731,13 @@ Corpi di truppa
 
 Unità di truppa
 
-d. Rappresentanze diplomatiche e consolari svizzere
-e. Commissioni federali di ricorso e di arbitrato
+d.
+
+Rappresentanze diplomatiche e consolari svizzere
+
+e.
+
+Commissioni federali di ricorso e di arbitrato
 
 12
 
@@ -739,7 +756,7 @@ Autorità indipendente di ricorso in materia radiotelevisiva (AIRR)
 
 152.11
 
-Ordinanza sull’archiviazione
+Archiviazione. O
 
 Allegato 214
 (art. 2 cpv. 2)
@@ -747,7 +764,11 @@ Allegato 214
 Elenco degli istituti federali autonomi e delle istituzioni
 simili della Confederazione
 (art. 1 cpv. 1 lett. e LAr)
-a. Istituti e istituzioni che archiviano in maniera autonoma i loro documenti:
+
+a.
+
+Istituti e istituzioni che archiviano in maniera autonoma i loro
+documenti:
 –
 
 La Posta
@@ -793,11 +814,12 @@ Swissmedic, Istituto svizzero per gli agenti terapeutici
 
 Ispettorato federale della sicurezza nucleare
 
-b. Istituti tenuti a offrire i loro documenti:
+b.
+
+Istituti tenuti a offrire i loro documenti:
+–
 
 14
-
-–
 
 Istituto federale della proprietà intellettuale
 
@@ -818,7 +840,7 @@ metrologia, in vigore dal 1° gen. 2013 (RU 2012 6887).
 
 152.11
 
-Diritti fondamentali
+Libertà d'opinione e d'informazione
 
 Allegato 315
 (art. 14 cpv. 5)
@@ -827,13 +849,15 @@ Elenco degli archivi con termine di protezione prorogato
 (art. 12 cpv. 1 LAr)
 –
 
-Archivi soggetti a un termine di protezione prorogato di norma a 50 anni, conformemente all’articolo 12 capoverso 1 LAr e all’articolo 14 capoverso 5 OLAr.
+Archivi soggetti a un termine di protezione prorogato di norma a 50 anni,
+conformemente all’articolo 12 capoverso 1 LAr e all’articolo 14 capoverso 5
+OLAr.
 
 –
 
-L’elenco può essere modificato o completato dal Dipartimento federale dell’interno. L’elenco più attuale viene conservato presso l’Archivio federale ed è
-accessibile al pubblico. L’allegato attualizzato è pubblicato annualmente nella
-Raccolta ufficiale.
+L’elenco può essere modificato o completato dal Dipartimento federale dell’interno. L’elenco più attuale viene conservato presso l’Archivio federale ed
+è accessibile al pubblico. L’allegato attualizzato è pubblicato annualmente
+nella Raccolta ufficiale.
 
 Segnatura
 
@@ -871,8 +895,8 @@ Bundeskanzlei:
 Handakten Hanna Muralt-Müller,
 Vizekanzlerin (1991–2005)
 Bundeskanzlei:
-Handakten Achille Casanova, Vizekanzler
-(1981–2005)
+Handakten Achille Casanova,
+Vizekanzler (1981–2005)
 
 50 anni
 
@@ -902,12 +926,12 @@ E1030.6
 50 anni
 50 anni
 
-Nuovo testo giusta il n. I dell’O del DFI del 29 ago. 2013, in vigore dal 1° gen. 2014
-(RU 2013 3327).
+Nuovo testo giusta il n. I dell’O del DFI del 6 nov. 2014, in vigore dal 1° gen. 2015
+(RU 2014 3327).
 
 152.11
 
-Ordinanza sull’archiviazione
+Archiviazione. O
 
 Segnatura
 
@@ -921,14 +945,12 @@ Bundeskanzlei:
 Handakten Annemarie Huber-Hotz,
 Bundeskanzlerin (2000–2007)
 Bundeskanzlei:
-Handakten Oswald Sigg, Vizekanzler
-(2005–2009)
+Handakten Oswald Sigg,
+Vizekanzler (2005–2009)
 Bundesversammlung:
-Finanzkommissionen und Finanzdelegation
-(1993–2000)
+Finanzkommissionen und Finanzdelegation (1993–2000)
 Bundesversammlung:
-Finanzkommissionen und Finanzdelegation
-(2001–)
+Finanzkommissionen und Finanzdelegation (2001–)
 Bundesversammlung:
 Geschäftsprüfungskommissionen
 (1969–1994)
@@ -959,14 +981,14 @@ Sicherheitspolitische Kommission
 Ständerat:
 Sicherheitspolitische Kommission
 (1996–2001)
-Parlamentarische Untersuchungskommission des eidgenössischen Justizund Polizeidepartements:
+Parlamentarische Untersuchungskommission des eidgenössischen
+Justiz- und Polizeidepartements:
 Zentrale Ablage (1989–1990)
-Parlamentarische Untersuchungskommission des eidgenössischen Justizund Polizeidepartements:
+Parlamentarische Untersuchungskommission des eidgenössischen
+Justiz- und Polizeidepartements:
 Tonaufnahmen und Schlussbericht
 (1989–1990)
-Parlamentarische Untersuchungskommission des eidgenössischen
-Militärdepartements:
-Zentrale Ablage (1990–1991)
+Parlamentarische Untersuchungskommission des eidgenössischen Militärdepartements: Zentrale Ablage (1990–1991)
 
 E1050.32-01A
 E1060.1
@@ -1003,16 +1025,16 @@ termine di protezione prorogato
 
 50 anni
 
-Fatto salvo l’art. 7 capoverso 1 dell’O del 3 ott. 2003 sull’amministrazione parlamentare
-(RS 171.115), ossia a condizione che i verbali delle deliberazioni in merito ad atti
-contenenti norme di diritto siano disponibili per inchieste scientifiche e per l’applicazione
-del diritto dopo la votazione finale, se del caso dopo la scadenza del termine di referendum o dopo la votazione popolare.
+Fatto salvo l’art. 7 cpv. 1 dell’O del 3 ott. 2003 sull’amministrazione parlamentare
+(RS 171.115), ossia a condizione che i verbali delle deliberazioni in merito ad atti contenenti norme di diritto siano disponibili per inchieste scientifiche e per l’applicazione del
+diritto dopo la votazione finale, se del caso dopo la scadenza del termine di referendum o
+dopo la votazione popolare.
 
 15
 
 152.11
 
-Diritti fondamentali
+Libertà d'opinione e d'informazione
 
 Segnatura
 
@@ -1022,9 +1044,7 @@ Osservazioni
 
 E1060.3
 
-Parlamentarische Untersuchungskommission der eidgenössischen
-Versicherungskasse:
-Zentrale Ablage (1995–1996)
+Parlamentarische Untersuchungskommission der eidgenössischen Versicherungskasse: Zentrale Ablage (1995–1996)
 Bundesversammlung:
 Geschäftsdossiers (1848–2001)
 
@@ -1088,6 +1108,12 @@ Bundesversammlung:
 Parlamentarische Geschäfte, Räte und
 Ratsorgane (2001–)
 
+E1070-04
+
+Bundesversammlung:
+Parlamentarische Geschäfte, Räte und
+Ratsorgane (2001–)
+
 16
 
 50 anni; vale solo per gli affari
@@ -1104,9 +1130,10 @@ gestione; vale solo per la
 posizione 103-05 e per il
 versamento 2011/107
 50 anni; documenti prodotti
-dalla Delegazione delle Commissioni della gestione; vale
-solo per la posizione 103-08 e
-305-04
+dalla Delegazione delle
+Commissioni della gestione;
+vale solo per la posizione
+103-08 e 305-04
 50 anni; documenti prodotti
 dalla Delegazione delle
 finanze; vale solo per la posizione 103-02 e 305-03
@@ -1116,139 +1143,30 @@ della NFTA; vale solo per il
 versamento 2010/265 e
 2011/147
 80 anni; documenti prodotti
-dalle Commissioni della
+delle Commissioni della
 politica di sicurezza; vale solo
 per il versamento 2010/293
 50 anni; documenti prodotti
-dalle Commissioni della
+delle Commissioni della
 politica di sicurezza; vale solo
 per il versamento 2010/292
 50 anni; documenti prodotti
-dalle Commissioni
+delle Commissioni
 dell’economia e dei tributi;
 vale solo per il versamento
 2010/296
 50 anni; documenti prodotti
-dalle Commissioni degli affari
+delle Commissioni degli affari
 giuridici; vale solo per il
 versamento 2010/294
-
-152.11
-
-Ordinanza sull’archiviazione
-
-Segnatura
-
-Titolo
-
-Osservazioni
-
-E1070-04
-
-Bundesversammlung:
-Parlamentarische Geschäfte, Räte und
-Ratsorgane (2001–)
-
-E1070-04
-
-Bundesversammlung:
-Parlamentarische Geschäfte, Räte und
-Ratsorgane (2001–)
-
-E2001E
-
-Abteilung für politische Angelegenheiten:
-Zentrale Ablage (1950–1973)
-
-E2001E
-
-Abteilung für politische Angelegenheiten:
-Zentrale Ablage (1950–1973)
-
-E2001E
-
-Abteilung für politische Angelegenheiten:
-Zentrale Ablage (1950–1973)
-
-E2001E
-
-Abteilung für politische Angelegenheiten:
-Zentrale Ablage (1950–1973)
-
-E2001E
-
-Abteilung für politische Angelegenheiten:
-Zentrale Ablage (1950–1973)
-
-E2001E
-
-Abteilung für politische Angelegenheiten:
-Zentrale Ablage (1950–1973)
-
-E2001E
-
-Abteilung für politische Angelegenheiten:
-Zentrale Ablage (1950–1973)
-
-E2001E
-
-Abteilung für politische Angelegenheiten:
-Zentrale Ablage (1950–1973)
-
 50 anni; documenti prodotti
-dalla Commissione giudiziaria;
+della Commissione giudiziaria;
 vale solo per la posizione
 302-23
-50 anni; documenti prodotti
-dalla Commissione di riabilitazione; vale solo per il versamento 2010/295
-50 anni; vale solo per i documenti relativi a mandati di
-rappresentanza di interessi
-esteri (posizione B.24), ad
-eccezione dei mandati conclusi
-prima del 1966
-Posizione B.31.22.1.1
-nell’accessione 1978/84
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione B.51.14.21.20
-nell’accessione 1972/33;
-1976/17; 1978/84; 1980/83
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione B.51.14.21.20Uch
-nell’accessione 1978/84
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione B.51.14.21.20.05a
-nell’accessione 1978/84;
-1980/83
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione B.51.14.21.20.21
-nell’accessione 1980/83
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione B.51.14.21.20.26
-nell’accessione 1980/83
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione C.41.124.1
-nell’accessione 1980/83
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-
-17
 
 152.11
 
-Diritti fondamentali
+Archiviazione. O
 
 Segnatura
 
@@ -1256,141 +1174,17 @@ Titolo
 
 Osservazioni
 
-E2001E
+E1070-04
 
-Abteilung für politische Angelegenheiten:
-Zentrale Ablage (1950–1973)
-
-E2001E
-
-Abteilung für politische Angelegenheiten:
-Zentrale Ablage (1950–1973)
+Bundesversammlung:
+Parlamentarische Geschäfte, Räte und
+Ratsorgane (2001–)
 
 E2001E
 
-Abteilung für politische Angelegenheiten:
+Abteilung für politische
+Angelegenheiten:
 Zentrale Ablage (1950–1973)
-
-E2001E-01
-
-Politische Direktion:
-Zentrale Ablage (1973–1981)
-
-E2001E-01
-
-Politische Direktion:
-Zentrale Ablage (1973–1981)
-
-E2001E-01
-
-Politische Direktion:
-Zentrale Ablage (1973–1981)
-
-E2001E-01
-
-Politische Direktion:
-Zentrale Ablage (1973–1981)
-
-E2001E-01
-
-Politische Direktion:
-Zentrale Ablage (1973–1981)
-
-E2001E-01
-
-Politische Direktion:
-Zentrale Ablage (1973–1981)
-
-Posizione C.41.152.0
-nell’accessione 1978/84;
-1980/83
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione C.41.157.0
-nell’accessione 1972/33;
-1978/84; 1980/83
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione C.41.157.01
-nell’accessione 1980/83
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-50 anni; vale solo per i documenti relativi a mandati di
-rappresentanza di interessi
-esteri (posizione B.24), ad
-eccezione dei mandati conclusi
-prima del 1966
-Posizione B.31.01
-nell’accessione 1991/17
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione B.31.22.1.1
-nell’accessione 1991/17
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione B.51.14.21.20
-nell’accessione 1982/58;
-1987/78; 1988/16; 1991/17
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione B.51.14.21.20Uch
-nell’accessione 1987/78
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione B.51.14.21.20.05a
-nell’accessione 1982/58
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-
-18
-
-152.11
-
-Ordinanza sull’archiviazione
-
-Segnatura
-
-Titolo
-
-Osservazioni
-
-E2001E-01
-
-Politische Direktion:
-Zentrale Ablage (1973–1981)
-
-E2001E-01
-
-Politische Direktion:
-Zentrale Ablage (1973–1981)
-
-E2001E-01
-
-Politische Direktion:
-Zentrale Ablage (1973–1981)
-
-E2001E-01
-
-Politische Direktion:
-Zentrale Ablage (1973–1981)
-
-E2001E-01
-
-Politische Direktion:
-Zentrale Ablage (1973–1981)
-
-E2001E-01
-
-Politische Direktion:
-Zentrale Ablage (1973–1981)
 
 E2001E-01
 
@@ -1405,43 +1199,19 @@ Fremde Interessen (1950–1972)
 Politische Direktion:
 Fremde Interessen (1973–1984)
 
-Posizione B.51.14.21.20.08
-nell’accessione 1982/58
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione B.51.14.21.20.9
-nell’accessione 1987/78
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione B.51.14.21.20.21
-nell’accessione 1982/58
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione B.51.14.21.20.26
-nell’accessione 1982/58
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione B.51.14.21.20.27
-nell’accessione 1987/78
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione C.41.152.0
-nell’accessione 1987/78,
-1982/58; 1988/16; 1991/17
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione C.41.157.0
-nell’accessione 1982/58;
-1988/16; 1991/17
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
+50 anni; documenti prodotti
+della Commissione di riabilitazione; vale solo per il versamento 2010/295
+50 anni; vale solo per i
+documenti relativi a mandati
+di rappresentanza di interessi
+esteri (posizione B.24), ad
+eccezione dei mandati conclusi
+prima del 1966
+50 anni; vale solo per i documenti relativi a mandati di
+rappresentanza di interessi
+esteri (posizione B.24), ad
+eccezione dei mandati conclusi
+prima del 1966
 50 anni; ad eccezione dei
 documenti relativi a mandati
 conclusi prima del 1966
@@ -1454,253 +1224,29 @@ conclusi prima del 1966
 E2003-06
 E2006A
 
+E2010A
+
+E2023-01A
+E2026-20
+E2200 […]
+
 Eidgenössisches Departement
 für auswärtige Angelegenheiten:
 Zentrale Ablage des Einheitsregistraturplans EDA (1997–)
-
-19
-
-152.11
-
-Diritti fondamentali
-
-Segnatura
-
-Titolo
-
-Osservazioni
-
-E2010A
-
 Politische Direktion:
 Zentrale Ablage (1982–2000)
-
-E2010A
-
-Politische Direktion:
-Zentrale Ablage (1982–2000)
-
-E2023-01A
-
 Politische Direktion:
 Fremde Interessen (1985–)
+Direktion für Entwicklung und
+Zusammenarbeit: Koordinationsbüro
+Bamako (1970–)
 Schweizerische Vertretung, [Ort]:
 Zentrale Ablage
 
-50 anni, vale solo per i documenti relativi a mandati di
-rappresentanza di interessi
-esteri (posizione B.24)
-Posizione C.41.152
-nell’accessione 1995/313
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-50 anni
+E2200 […]
 
-E2200.[…]
-
-E2200.13
-
-Schweizerische Vertretung, Kapstadt:
-Zentrale Ablage (1916–)
-
-E2200.35
-
-Schweizerische Vertretung, Johannesburg:
-Zentrale Ablage (1895–)
-
-E2200.35
-
-Schweizerische Vertretung, Johannesburg:
-Zentrale Ablage (1895–)
-
-E2200.35
-
-Schweizerische Vertretung, Johannesburg:
-Zentrale Ablage (1895–)
-
-E2200.178-01
-
-Schweizerische Vertretung, Pretoria:
-Zentrale Ablage (1887–)
-
-E2200.178-01
-
-Schweizerische Vertretung, Pretoria:
-Zentrale Ablage (1887–)
-
-20
-
-50 anni, vale solo per i documenti relativi a mandati di
-rappresentanza di interessi
-esteri (dal 1966 nella posizione
-82 e in altre posizioni), ad
-eccezione dei mandati conclusi
-prima del 1966; vale solo per i
-documenti d’adozione in
-particolare per le posizioni
-123.32 e 141.2
-Posizione 521.7 nell’accessione
-1993/242
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione 512.0 nell’accessione
-1989/74, 1990/245
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione 512.1 nell’accessione
-1990/245, 1993/6
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione 521.7 nell’accessione
-2000/36
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione Q.3.2 nell’accessione
-1979/103
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione 335.0 nell’accessione
-1991/276, 1993/7
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-
-152.11
-
-Ordinanza sull’archiviazione
-
-Segnatura
-
-Titolo
-
-Osservazioni
-
-E2200.178
-
-Schweizerische Vertretung, Pretoria:
-Zentrale Ablage (1887–)
-
-E2200.178
-
-Schweizerische Vertretung, Pretoria:
-Zentrale Ablage (1887–)
-
-E2200.178
-
-Schweizerische Vertretung, Pretoria:
-Zentrale Ablage (1887–)
-
-E2200.178
-
-Schweizerische Vertretung, Pretoria:
-Zentrale Ablage (1887–)
-
-E2200.178
-
-Schweizerische Vertretung, Pretoria:
-Zentrale Ablage (1887–)
-
-E2200.178
-
-Schweizerische Vertretung, Pretoria:
-Zentrale Ablage (1887–)
-
-E2200.178
-
-Schweizerische Vertretung, Pretoria:
-Zentrale Ablage (1887–)
-
-E2200.178
-
-Schweizerische Vertretung, Pretoria:
-Zentrale Ablage (1887–)
-
-Posizione 360.1 nell’accessione
-1998/191, 2000/44
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione 512.01
-nell’accessione 1991/276
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione 512.10
-nell’accessione 1984/167,
-1985/134, 1991/276, 1993/7
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione 512.11
-nell’accessione 1984/167,
-1991/276, 1993/7, 2000/47,
-2000/50
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione 512.12
-nell’accessione 1984/167,
-1985/134, 1991/276, 1993/7,
-1998/191
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione 512.210
-nell’accessione 1985/134,
-1991/276, 1993/7, 2000/46
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione 521.61
-nell’accessione 1985/134;
-1991/276; 1993/7, 2000/46
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione 521.70
-nell’accessione 1985/134;
-1991/276; 1993/7
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-
-21
-
-152.11
-
-Diritti fondamentali
-
-Segnatura
-
-Titolo
-
-Osservazioni
-
-E2200.178
-
-Schweizerische Vertretung, Pretoria:
-Zentrale Ablage (1887–)
-
-E2200.178
-
-Schweizerische Vertretung, Pretoria:
-Zentrale Ablage (1887–)
-
-E2200.178
-
-Schweizerische Vertretung,
-Pretoria: Zentrale Ablage (1887–)
-
-E2200.178
-
-Schweizerische Vertretung, Pretoria:
-Zentrale Ablage (1887–)
+Schweizerische Vertretung, [Ort]:
+Zentrale Ablage
 
 E2210.7-05
 
@@ -1713,83 +1259,31 @@ E3240A
 Direktion der eidgenössischen Bauten:
 Zentrale Ablage (1848–1995)
 
-E3240B
-
-Amt für Bundesbauten:
-Zentrale Ablage (1996–1998)
-Direktion der eidgenössischen Bauten:
-Liegenschaftsverträge (1848–1998)
-
-Posizione 522.32
-nell’accessione 1991/276
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione 522.6 nell’accessione
-1991/276, 1993/7
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione 541.211
-nell’accessione 1984/167;
-1985/134
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione R.5.1 nell’accessione
-1976/181; 1979/103
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
+50 anni, vale solo per i documenti relativi a mandati di
+rappresentanza di interessi
+esteri (posizione B.24)
+50 anni
+50 anni; vale solo per il versamento 2013/262
+50 anni, vale solo per i documenti relativi a mandati di
+rappresentanza di interessi
+esteri (dal 1966 nella posizione
+82 e in altre posizioni), ad
+eccezione dei mandati conclusi
+prima del 1966
+120 anni, vale solo per i documenti relativi ad adozioni, in
+particolare nelle posizioni
+123.32 e 141.2
 50 anni; vale solo per i documenti del gruppo principale 1
 (Organisations Internationales,
 Missions Permanentes)
 50 anni; vale per i documenti
 che riguardano edifici e infrastrutture ancora in funzione
-80 anni
 
-E3241
-E3242
-E4001D
-
-E4001D
-
-E4001E
-
-22
-
-Direktion der eidgenössischen Bauten:
-Ingenieurbau (Tiefbau) (1848–1998)
-Departementssekretariat
-des eidgenössischen Justiz- und
-Polizeidepartements:
-Zentrale Ablage (1952–1979)
-Departementssekretariat
-des eidgenössischen Justiz- und
-Polizeidepartements:
-Zentrale Ablage (1952–1979)
-Departementssekretariat des eidgenössischen Justiz- und Polizeidepartements:
-Zentrale Ablage (1952–1979)
-
-50 anni; vale per i documenti
-che riguardano edifici e infrastrutture ancora in funzione
-80 anni
-50 anni; vale solo per i documenti classificati nella posizione 006 (Ministero pubblico
-della Confederazione)
-Posizione 014.04
-nell’accessione 1973/126
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione 014.04
-nell’accessione 1987/91
-Fino all’ abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
+17
 
 152.11
 
-Ordinanza sull’archiviazione
+Libertà d'opinione e d'informazione
 
 Segnatura
 
@@ -1797,26 +1291,22 @@ Titolo
 
 Osservazioni
 
+E3240B
+
+Amt für Bundesbauten:
+Zentrale Ablage (1996–1998)
+Direktion der eidgenössischen Bauten:
+Liegenschaftsverträge (1848–1998)
+
+80 anni
+
+E3241
+E3242
+E4001D
+
 E4001E
 
-Generalsekretariat des eidgenössischen
-Justiz- und Polizeidepartements:
-Zentrale Ablage (1979–1984)
-
 E4002-01
-
-Stab Bundesrat Abteilung Presse und
-Funkspruch:
-Zentrale Ablage (1997–2004)
-Stab Bundesrat Abteilung Presse und
-Funkspruch:
-Info Regiment 1 (1997–2004)
-Sonderbeauftragter für Staatsschutzakten: Zentrale Ablage (1991–1996)
-
-50 anni; vale solo per i documenti classificati nella posizione 0006 (Ministero pubblico
-della Confederazione)
-50 anni; vale solo per i versamenti 2005/385 e 2006/59
-
 E4002-02
 E4005
 
@@ -1827,26 +1317,65 @@ E4010A
 E4010-02
 
 E4113A
-E4160A
+E4114A
 
-E4160B
-
-E4160D
-
-E4161
-E4268-02
-
+Direktion der eidgenössischen Bauten:
+Ingenieurbau (Tiefbau) (1848–1998)
+Departementssekretariat
+des eidgenössischen Justiz- und
+Polizeidepartements:
+Zentrale Ablage (1952–1979)
+Generalsekretariat des eidgenössischen
+Justiz- und Polizeidepartements:
+Zentrale Ablage (1979–1984)
+Stab Bundesrat Abteilung Presse und
+Funkspruch: Zentrale Ablage (1997–2004)
+Stab Bundesrat Abteilung Presse und
+Funkspruch: Info Regiment 1 (1997–2004)
+Sonderbeauftragter für Staatsschutzakten: Zentrale Ablage (1991–1996)
 Sonderbeauftragter für Staatsschutzakten: Datenbank zur Geschäftskontrolle
 (SOBE) (1991–1996)
 Arbeitsgruppe Kreis zur Aufarbeitung
-des Staatsschutzes in der Schweiz:
-Zentrale Ablage (1990–1993)
+des Staatsschutzes in der Schweiz: Zentrale
+Ablage (1990–1993)
 Generalsekretariat des eidgenössischen
 Justiz- und Polizeidepartements:
 Zentrale Ablage (1983–1996)
+Generalsekretariat des eidgenössischen
+Justiz- und Polizeidepartements:
+Programmorganisation Schengen/Dublin
+(2007–2009)
+Dienst für kriegsnotrechtliche Sonderfragen: Zentrale Ablage (1963–1983)
+Bundesamt für Justiz: Zentrale Ablage
+1984–)
 
-50 anni; vale solo per i versamenti 2005/80 e 2008/166
-50 anni; vale solo per i versamenti 1994/79, 1995/1,
+E4160A
+
+Eidgenössisches Amt für das Zivilstandswesen: Zentrale Ablage (1923–1934)
+
+E4160B
+
+Eidgenössisches Amt für das Zivilstandswesen: Zentrale Ablage (1935–1947)
+
+18
+
+50 anni; vale per i documenti
+che riguardano edifici e infrastrutture ancora in funzione
+80 anni
+50 anni; vale solo per i
+documenti classificati nella
+posizione 006 (Ministero
+pubblico della Confederazione)
+50 anni; vale solo per i
+documenti classificati nella
+posizione 0006 (Ministero
+pubblico della Confederazione)
+50 anni; vale solo per i
+versamenti 2005/385 e 2006/59
+50 anni; vale solo per i
+versamenti 2005/80 e 2008/166
+50 anni; vale solo per i
+versamenti 1994/79, 1995/1,
 1995/41, 1995/44, 1995/304,
 1995/305
 50 anni
@@ -1855,44 +1384,22 @@ Zentrale Ablage (1983–1996)
 della Confederazione)
 50 anni
 
-Generalsekretariat des eidgenössischen
-Justiz- und Polizeidepartements:
-Programmorganisation Schengen/Dublin
-(2007–2009)
-Dienst für kriegsnotrechtliche Sonderfragen: 50 anni
-Zentrale Ablage (1963–1983)
-Eidgenössisches Amt für das Zivilstands120 anni; vale solo per i
-wesen:
+50 anni
+120 anni; vale solo per i
+documenti d’adozione nella
+posizione 74
+120 anni; vale solo per i
 documenti classificati nella
 posizione H.4 (diritto che
-Zentrale Ablage (1923–1934)
 regola i minori)
-Eidgenössisches Amt für das Zivilstands120 anni; vale solo per i
-wesen:
+120 anni; vale solo per i
 documenti classificati nelle
-posizione J (diritto che regola i
-Zentrale Ablage (1935–1947)
+posizioni J (diritto che regola i
 minori) e P (adozioni)
-Eidgenössisches Amt für das Zivilstands50 anni; vale per il versamento
-wesen:
-2002/56
-Zentrale Ablage (1964–)
-120 anni; vale per il versamento 1994/263 e per i documenti classificati nella posizione D 12 (documenti
-d’adozione) dei versamenti
-2002/56 e 2011/90
-120 anni; vale per il versamenEidgenössisches Amt für das Zivilstandsto 1994/184 (schedario relativo
-wesen:
-alle comunicazioni d’adozione)
-Parallelakten (1923–)
-Bundesamt für Polizei:
-50 anni
-Informatisiertes Staatsschutz-InformationsSystem (ISIS) (1994–)
-
-23
 
 152.11
 
-Diritti fondamentali
+Archiviazione. O
 
 Segnatura
 
@@ -1900,16 +1407,33 @@ Titolo
 
 Osservazioni
 
-E4268-05
+E4160D
 
+Eidgenössisches Amt für das Zivilstandswesen: Zentrale Ablage (1964–)
+
+E4161
+
+Eidgenössisches Amt für das Zivilstandswesen: Parallelakten (1923–)
+
+E4268-02
+
+Bundesamt für Polizei:
+Informatisiertes Staatsschutz-InformationsSystem (ISIS) (1994–)
 Bundesamt für Polizei:
 Dienst für Analyse und Prävention
 (2000–)
 Bundesamt für Polizei:
 Ablage Registratur (2000–)
 
+120 anni; vale per i documenti
+d’adozione classificati nella
+posizione D 12 dei versamenti
+1998/170 e 2001/57
+120 anni; vale per il versamento 1994/184 (schedario relativo
+alle comunicazioni d’adozione)
 50 anni
 
+E4268-05
 E4268-06
 E4320B
 E4320C
@@ -1925,12 +1449,6 @@ E4321A
 E4321-01
 
 E4322
-E4323A
-E4324A
-E4326A
-E4327
-
-24
 
 Bundesanwaltschaft:
 Polizeidienst (1931–1959)
@@ -1955,9 +1473,8 @@ Ablage Ungarn des Polizeidienstes
 Bundesanwaltschaft:
 Verbindungsbüro des Polizeidienstes
 (1960–1992)
-Bundesanwaltschaft:
-Registraturfindmittel des Rechtsdienstes
-(1931–2003)
+Bundesanwaltschaft: Registraturfindmittel
+des Rechtsdienstes (1931–2003)
 Bundesanwaltschaft:
 Rechtsdienst (1931–2003)
 Bundesanwaltschaft:
@@ -1966,15 +1483,8 @@ Aktenverwaltungs- und Geschäftskontrollsystem des Rechtsdienstes
 Schweizerisches Zentralpolizeibüro:
 Datensammlungen und
 Dokumentationen (1848–1992)
-Schweizerisches Zentralpolizeibüro:
-Falschgeld (1848–1992)
-Schweizerisches Zentralpolizeibüro:
-Betäubungsmittel (1848–1992)
-Schweizerisches Zentralpolizeibüro:
-Interpol-Dienst (1848–1992)
-Bundesanwaltschaft:
-Registraturfindmittel und diverse Unterlagen des Polizeidienstes (1935–1992)
 
+50 anni
 50 anni; vale solo per i documenti del gruppo principale 1
 (categorie di fatti)
 50 anni
@@ -1991,15 +1501,12 @@ Registraturfindmittel und diverse Unterlagen des Polizeidienstes (1935–1992)
 50 anni
 
 50 anni
-50 anni
-50 anni
-50 anni
-50 anni; vale solo per i documenti concernenti la protezione
-dello Stato
+
+19
 
 152.11
 
-Ordinanza sull’archiviazione
+Libertà d'opinione e d'informazione
 
 Segnatura
 
@@ -2007,8 +1514,18 @@ Titolo
 
 Osservazioni
 
-E4333-02
+E4323A
 
+Schweizerisches Zentralpolizeibüro:
+Falschgeld (1848–1992)
+Schweizerisches Zentralpolizeibüro:
+Betäubungsmittel (1848–1992)
+Schweizerisches Zentralpolizeibüro:
+Interpol-Dienst (1848–1992)
+Bundesanwaltschaft:
+Registraturfindmittel und diverse
+Unterlagen des Polizeidienstes
+(1935–1992)
 Bundesanwaltschaft:
 Diverses Polizei- und Rechtsdienst
 (1944–2001)
@@ -2020,6 +1537,11 @@ Zentrale Ablage (1979–1995)
 
 50 anni
 
+E4324A
+E4326A
+E4327
+
+E4333-02
 E4380A
 E4380B
 
@@ -2031,21 +1553,19 @@ Zentrale Ablage (1976–2002)
 E4800.3
 
 Bundesanwaltschaft:
-Handakten Rudolf Gerber, Bundesanwalt
-(1974–1989)
+Handakten Rudolf Gerber,
+Bundesanwalt (1974–1989)
 Bundesanwaltschaft:
-Handakten Rudolf Gerber, Bundesanwalt
-(1974–1993)
+Handakten Rudolf Gerber,
+Bundesanwalt (1974–1993)
 Bundesanwaltschaft:
-Handakten Adrian Florian, Adjunkt
-(1931–2000)
+Handakten Adrian Florian,
+Adjunkt (1931–2000)
 Bundesanwaltschaft:
 Handakten Carla del Ponte,
 Bundesanwältin (1994–1998)
 Direktion der eidgenössischen Militärverwaltung: Zentrale Ablage (1959–1971)
-Direktion der eidgenössischen
-Militärverwaltung:
-Zentrale Ablage (1959–1991)
+Direktion der eidgenössischen Militärverwaltung: Zentrale Ablage (1959–1991)
 
 E4800.3-01
 E4800.7
@@ -2053,19 +1573,23 @@ E4800-01
 E5001F
 E5001G
 
-E5001G
+E5003-01
 
-Direktion der eidgenössischen
-Militärverwaltung:
-Zentrale Ablage (1959–1991)
+20
 
-E5001G
+Eidgenössische Militärbibliothek:
+Dokumentation zu Fragen der
+Atombewaffnung (1945–1996)
 
-Direktion der eidgenössischen
-Militärverwaltung:
-Zentrale Ablage (1959–1991)
-
-50 anni; vale solo per i documenti classificati nella posizione 162
+50 anni
+50 anni
+50 anni; vale solo per i
+documenti concernenti la
+protezione dello Stato
+50 anni
+50 anni; vale solo per i
+documenti classificati nella
+posizione 162
 50 anni; vale solo per i documenti classificati nella posizione 226.1 (Reintegrazione –
 casi singoli)
 50 anni; vale solo per i documenti classificati nella posizione 100.8 (relazioni con altri
@@ -2075,293 +1599,6 @@ stati)
 50 anni
 50 anni
 80 anni
-Posizione 013.3 nell’accessione
-1986/106; 1992/71; 1992/72;
-1993/173; 1993/174; 1994/118;
-1994/119
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione 791.02
-nell’accessione 1982/19;
-1993/173
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione 793 nell’accessione
-1972/47; 1972/48; 1973/23
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-
-25
-
-152.11
-
-Diritti fondamentali
-
-Segnatura
-
-Titolo
-
-Osservazioni
-
-E5001G
-
-Direktion der eidgenössischen
-Militärverwaltung:
-Zentrale Ablage (1959–1991)
-
-E5001G
-
-Direktion der eidgenössischen
-Militärverwaltung:
-Zentrale Ablage (1959–1991)
-
-E5001G
-
-Direktion der eidgenössischen
-Militärverwaltung:
-Zentrale Ablage (1959–1991)
-
-E5001G
-
-Direktion der eidgenössischen
-Militärverwaltung:
-Zentrale Ablage (1959–1991)
-
-E5001G
-
-Direktion der eidgenössischen
-Militärverwaltung:
-Zentrale Ablage (1959–1991)
-
-E5001G
-
-Direktion der eidgenössischen
-Militärverwaltung:
-Zentrale Ablage (1959–1991)
-
-E5001G
-
-Direktion der eidgenössischen
-Militärverwaltung:
-Zentrale Ablage (1959–1991)
-
-Posizione 793.01
-nell’accessione 1979/56;
-1980/30; 1980/31; 1982/18;
-1982/19; 1982/121; 1985/218;
-1985/219; 1985/220; 1986/105;
-1986/106; 1992/71; 1992/72;
-1992/143; 1993/173; 1993/174
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione 793.02
-nell’accessione 1979/56;
-1986/106; 1992/71; 1992/72;
-1993/173
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione 793.03
-nell’accessione 1972/48;
-1986/105; 1992/71; 1992/72,
-1992/143; 1993/173; 1993/174;
-1994/118
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione 793.04
-nell’accessione 1979/56;
-1992/71, 1992/72, 1993/173
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione 793.06
-nell’accessione 1977/71;
-1985/218; 1992/71
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione 793.07
-nell’accessione 1980/31
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione 793.08
-nell’accessione 1982/18
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-
-26
-
-152.11
-
-Ordinanza sull’archiviazione
-
-Segnatura
-
-Titolo
-
-Osservazioni
-
-E5001G
-
-Direktion der eidgenössischen
-Militärverwaltung:
-Zentrale Ablage (1959–1991)
-
-E5001G
-
-Direktion der eidgenössischen
-Militärverwaltung:
-Zentrale Ablage (1959–1991)
-
-E5001G
-
-Direktion der eidgenössischen
-Militärverwaltung:
-Zentrale Ablage (1959–1991)
-
-E5001G
-
-Direktion der eidgenössischen
-Militärverwaltung:
-Zentrale Ablage (1959–1991)
-
-E5001G
-
-Direktion der eidgenössischen
-Militärverwaltung:
-Zentrale Ablage (1959–1991)
-
-E5001G
-
-Direktion der eidgenössischen
-Militärverwaltung:
-Zentrale Ablage (1959–1991)
-
-E5001G
-
-Direktion der eidgenössischen
-Militärverwaltung:
-Zentrale Ablage (1959–1991)
-
-E5001G
-
-Direktion der eidgenössischen
-Militärverwaltung:
-Zentrale Ablage (1959–1991)
-
-E5001G
-
-Direktion der eidgenössischen
-Militärverwaltung:
-Zentrale Ablage (1959–1991)
-
-Posizione 793.010
-nell’accessione 1986/107
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione 793.011
-nell’accessione 1986/105
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione 793.014
-nell’accessione 1992/72
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione 793.019
-nell’accessione 1977/71;
-1980/30
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione 793.21
-nell’accessione 1982/19;
-1982/121
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione 793.22
-nell’accessione 1982/19
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione 793.23
-nell’accessione 1979/56
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione 793.25
-nell’accessione 1986/106
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione 793.29
-nell’accessione 1992/72
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-
-27
-
-152.11
-
-Diritti fondamentali
-
-Segnatura
-
-Titolo
-
-Osservazioni
-
-E5001G
-
-Direktion der eidgenössischen
-Militärverwaltung:
-Zentrale Ablage (1959–1991)
-
-E5001G
-
-Direktion der eidgenössischen
-Militärverwaltung:
-Zentrale Ablage (1959–1991)
-
-E5001G
-
-Direktion der eidgenössischen
-Militärverwaltung:
-Zentrale Ablage (1959–1991)
-
-E5003-01
-
-Eidgenössische Militärbibliothek:
-Dokumentation zu Fragen der
-Atombewaffnung (1945–1996)
-Eidgenössische Militärbibliothek:
-Diverse Provenienzen Eidgenössisches
-Militärdepartement (1848–1997)
-Kriegstechnische Abteilung:
-Zentrale Ablage (1908–1967)
-
-Posizione 793.30
-nell’accessione 1982/121;
-1992/72
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione 793.47
-nell’accessione 1985/220
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
 80 anni; vale per i versamenti
 1970/5, 1972/47, 1972/48,
 1973/23, 1974/84, 1977/71,
@@ -2375,64 +1612,47 @@ del 16 aprile 2003
 1998/265, 1999/336
 85 anni
 
-E5003-02
-E5150A
-
-E5150A
-
-Kriegstechnische Abteilung
-
-E5150B
-
-Kriegstechnische Abteilung:
-Zentrale Ablage (1949–1967)
-Gruppe für Rüstungsdienste:
-Zentrale Ablage (1968–1986)
-
-E5150C
-
-E5150C-01
-E5159-01
-E5205-01
-
-28
-
-Kriegstechnische Abteilung:
-Zentrale Ablage (1930–1968)
-Labor Spiez:
-Zentrale Ablage (2004–)
-Eidgenössische Konstruktionswerkstätte,
-Thun:
-Handakten der Direktion (1863–1995)
-
-50 anni; vale solo per il versamento 2009/193
-80 anni; vale solo per i volumi
-16, 17, 18, 19, 20, 21, 22, 23,
-24, 25, 26 del versamento
-1968/9
-80 anni; vale solo per i versamenti 1968/9 e 2008/190
-80 anni; vale solo per il versamento 1986/38
-Posizione 000 nell’accessione
-1981/207
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-80 anni; vale solo per il versamento 1971/203
-50 anni; vale solo per il versamento 2005/207
-80 anni; vale solo per i documenti del gruppo principale 3
-(documenti riguardanti i
-blindati) e 5 (artiglieria di
-fortezza)
-
 152.11
 
-Ordinanza sull’archiviazione
+Archiviazione. O
 
 Segnatura
 
 Titolo
 
 Osservazioni
+
+E5003-02
+
+Eidgenössische Militärbibliothek:
+Diverse Provenienzen Eidgenössisches
+Militärdepartement (1848–1997)
+Kriegstechnische Abteilung:
+Zentrale Ablage (1908–1967)
+
+50 anni; vale solo per il versamento 2009/193
+
+E5150A
+
+E5150A
+
+Kriegstechnische Abteilung
+
+E5150C-01
+
+Kriegstechnische Abteilung:
+Zentrale Ablage (1930–1968)
+Gruppe für Rüstungsdienste:
+Schiessversuche (1968–1995)
+Labor Spiez:
+Zentrale Ablage (2004–)
+Eidgenössische Konstruktionswerkstätte,
+Thun: Handakten der Direktion
+(1863–1995)
+
+E5156B
+E5159-01
+E5205-01
 
 E5206
 
@@ -2441,54 +1661,86 @@ Konstruktivwerkstätte Thun
 E5230-01
 
 Schweizerische Unternehmung für
-Waffensysteme:
-Geschäftsleitung (1996–1999)
+Waffensysteme: Geschäftsleitung
+(1996–1999)
 
 E5301-08
 
 Führungsstab der Armee/Personelles
-der Armee:
-Armeeorganisation & Personalsteuerung
-Führungsstab der Armee/Personelles
-der Armee:
-Zentrale Datenbank für die Armeeführung
-(ZDA 1)
+der Armee: Armeeorganisation &
+Personalsteuerung
+Personelles der Armee: Zentrale
+Datenbank für die Armeeführung (ZDA 1)
 Militärakademie an der ETH Zürich:
-Handakten A. Stahel, Dozent an der militärischen Führungsschule (2002–2005)
+Handakten A. Stahel, Dozent an der
+militärischen Führungsschule
+(2002–2005)
 Stab der Gruppe für Ausbildung:
 Zentrale Ablage (1945–1995)
 Abteilung für Flugwesen und
 Fliegerabwehr:
 Zentrale Ablage (1950–1975)
 Bundesamt für Militärflugwesen und
-Fliegerabwehr:
-Zentrale Ablage (1976–1995)
+Fliegerabwehr: Zentrale Ablage
+(1976–1995)
 Bundesamt für Militärflugwesen
-und Fliegerabwehr:
-Elektronische Kriegsführung
-(1979–1995)
-Kommando der Flieger- und Fliegerabwehrtruppen:
-Führung und Einsatz (1968–1976)
-Kommando der Flieger- und Fliegerabwehrtruppen:
-Führung und Einsatz (1977–1995)
+und Fliegerabwehr: Elektronische
+Kriegsführung (1979–1995)
+Kommando der Flieger- und Fliegerabwehrtruppen: Führung und Einsatz
+(1968–1976)
 
-80 anni; vale solo per il versamento 1997/229
-80 anni; vale solo per i documenti del gruppo principale 3
-(documenti riguardanti i
-blindati) e 5 (artiglieria di
-fortezza)
-50 anni
-
-E5301-10
-
+E5301-09
 E5307-02
+
 E5360A
 E5460A
 E5460B
 E5460-01
-
 E5461A
+
+80 anni; vale solo per i volumi
+16, 17, 18, 19, 20, 21, 22, 23,
+24, 25, 26 del versamento
+1968/9
+80 anni; vale solo per i versamenti 1968/9 e 2008/190
+80 anni; vale solo per il versamento 1971/203
+80 anni, vale solo per il versamento 1986/38
+50 anni; vale solo per il versamento 2005/207
+80 anni; vale solo per i documenti dei gruppi principali 3
+(documenti riguardanti i
+blindati) e 5 (artiglieria di
+fortezza)
+80 anni; vale solo per il versamento 1997/229
+80 anni; vale solo per i documenti dei gruppi principali 3
+(documenti riguardanti i
+blindati) e 5 (artiglieria di
+fortezza)
+50 anni
+50 anni
+50 anni
+
+80 anni, vale solo per i versamenti 1968/1, 1968/88, 1969/5
+80 anni
+80 anni
+80 anni
+80 anni
+
+21
+
+152.11
+
+Libertà d'opinione e d'informazione
+
+Segnatura
+
+Titolo
+
+Osservazioni
+
 E5461B
+
+Kommando der Flieger- und Fliegerabwehrtruppen: Führung und Einsatz
+(1977–1995)
 
 E5462A
 
@@ -2505,46 +1757,36 @@ Direktion der Militärflugplätze:
 Zentrale Ablage (1936–1968)
 Abteilung für Militärflugplätze:
 Zentrale Ablage (1972–1979)
-
-E5465C
-
-50 anni
-
-50 anni
-80 anni, vale solo per i versamenti 1968/1, 1968/88, 1969/5
-80 anni
-80 anni
-80 anni
-
-80 anni
-50 anni; vale solo per i documenti classificati contrassegnati in modo speciale di cui
-all’art. 15 cpv. 2 dell’ordinanza
-del 1° maggio 1990 sulla protezione d’informazioni militari
-50 anni; vale solo per i documenti classificati contrassegnati in modo speciale di cui
-all’art. 15 cpv. 2 dell’ordinanza
-del 1° maggio 1990 sulla protezione d’informazioni militari
-80 anni
-80 anni
-80 anni
-80 anni
-
-29
-
-152.11
-
-Diritti fondamentali
-
-Segnatura
-
-Titolo
-
-Osservazioni
-
-E5465C-01
-
 Abteilung für Militärflugplätze
 
+50 anni; vale solo per i documenti classificati contrassegnati in modo speciale di cui
+all’art. 15 cpv. 2 dell’ordinanza
+del 1° maggio 1990 sulla protezione d’informazioni militari
+50 anni; vale solo per i documenti classificati contrassegnati in modo speciale di cui
+all’art. 15 cpv. 2 dell’ordinanza
+del 1° maggio 1990 sulla protezione d’informazioni militari
+80 anni
+80 anni
+80 anni
+
+E5465C
+E5465C-01
 E5465D
+E5471-02
+E5480A
+E5480A-01
+E5480B
+E5480C
+E5480-02
+E5481
+E5485A
+E5486A
+E5520A
+E5522-01
+E5522-02
+E5522-03
+
+22
 
 Bundesamt für Militärflugplätze:
 Zentrale Ablage (1979–1995)
@@ -2575,47 +1817,10 @@ Untergruppe Führungsunterstützung:
 Zentrale Ablage (1996)
 Untergruppe Führungsunterstützung:
 Zentrale Ablage (1996–2003)
-Bundesamt für Unterstützungstruppen
-(1996–2003):
-Altablagen des Bundesamtes für
-Unterstützungstruppen und Vorgänger
-(1943–2003)
-Generalstabsabteilung:
-Zentrale Ablage (1946–1968)
-Stab der Gruppe für Generalstabsdienste:
-Zentrale Ablage (1964–1995)
-Stab der Gruppe für Generalstabsdienste:
-Zentrale Ablage (1964–1995)
 
+80 anni
 80 anni; vale solo per il versamento1986/122
 80 anni
-
-E5471-02
-E5480A
-E5480A-01
-E5480B
-E5480C
-E5480-02
-E5481
-E5485A
-E5486A
-E5520A
-E5522-01
-E5522-02
-E5522-03
-E5523-01
-
-E5560C
-E5560D
-E5560D
-
-E5560D-01
-
-30
-
-Untergruppe Ausbildungsführung:
-Teilregistratur Kommando Generalstabsschule (1996)
-
 50 anni; vale solo per il versamento 2004/582
 80 anni
 80 anni
@@ -2629,20 +1834,10 @@ Teilregistratur Kommando Generalstabsschule (1996)
 50 anni
 50 anni; vale solo per il versamento 2004/445
 80 anni
-50 anni; vale solo per il versamento 2005/261
-
-80 anni
-80 anni
-Posizione 137.1 nell’accessione
-1996/188; 1998/166
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-80 anni
 
 152.11
 
-Ordinanza sull’archiviazione
+Archiviazione. O
 
 Segnatura
 
@@ -2650,21 +1845,30 @@ Titolo
 
 Osservazioni
 
-E5560D-03
+E5523-01
 
+Bundesamt für Unterstützungstruppen
+(1996–2003):
+Altablagen des Bundesamtes für
+Unterstützungstruppen und Vorgänger
+(1943–2003)
+Generalstabsabteilung:
+Zentrale Ablage (1946–1968)
+Stab der Gruppe für Generalstabsdienste: Zentrale Ablage (1964–1995)
+Untergruppe Ausbildungsführung:
+Teilregistratur Kommando Generalstabsschule (1996)
 Untergruppe Planung:
 Zentrale Ablage (1996–2003)
 Generalstab:
 Rechtsdienst (1996–2003)
-Untergruppe Logistik:
-Altablagen diverser Vorläuferorganisationen (1996–2001)
+Untergruppe Logistik: Altablagen diverser
+Vorläuferorganisationen (1996–2001)
 Militärische Sicherheitsdienste:
 Zentrale Ablage (1972–1991)
-Stab der Gruppe für Generalstabsdienste:
-Projekt 26 (1968–1995)
+Stab der Gruppe für Generalstabsdienste: Projekt 26 (1968–1995)
 Untergruppe Nachrichtendienst und
-Abwehr:
-Verschiedene Unterlagen (1969–1991)
+Abwehr: Verschiedene Unterlagen
+(1969–1991)
 Nachrichtendienst des Bundes:
 Informatisiertes Staatsschutz-InformationsSystem Neue Technologie (ISIS-NT)
 (2005–)
@@ -2672,8 +1876,13 @@ Generalstab:
 Bau und Liegenschaftswesen
 (1996–2003)
 
-80 anni
+50 anni; vale solo per il
+versamento 2005/261
 
+E5560C
+E5560D
+E5560D-01
+E5560D-03
 E5560-01
 E5560-03
 E5562
@@ -2706,6 +1915,46 @@ E5676
 
 Gebirgsdivision 9
 
+E5571-03
+E5572-01
+
+80 anni
+80 anni
+80 anni
+80 anni
+50 anni; vale solo
+per il versamento 2005/258
+80 anni
+50 anni
+50 anni
+50 anni
+50 anni
+
+50 anni; vale solo
+per il versamento 2003/351
+80 anni; vale solo per i versamenti 2002/8, 2003/112,
+2003/181
+80 anni; vale solo per i versamenti 2010/107 e 2010/144
+
+50 anni; vale solo
+per il versamento 2007/166
+80 anni
+80 anni
+80 anni; vale solo per il versamento 2000/9
+80 anni; vale solo per il versamento 1995/405
+
+23
+
+152.11
+
+Libertà d'opinione e d'informazione
+
+Segnatura
+
+Titolo
+
+Osservazioni
+
 E5680
 
 Gebirgsdivision 9
@@ -2720,51 +1969,6 @@ Grenzbrigade 4:
 Zentrale Ablage (1938–1995)
 Grenzbrigade 5:
 Zentrale Ablage (1938–1995)
-
-E5571-03
-E5572-01
-
-E5716-01
-E5717-01
-E5718-01
-
-50 anni; vale solo per il versamento 2005/258
-80 anni
-50 anni
-50 anni
-50 anni
-50 anni
-
-50 anni; vale solo per il versamento 2003/351
-80 anni; vale solo per i versamenti 2002/8, 2003/112,
-2003/181
-80 anni; vale solo per i versamenti 2010/107 e 2010/144
-
-50 anni; vale solo per il versamento 2007/166
-80 anni
-80 anni
-80 anni; vale solo per il versamento 2000/9
-80 anni; vale solo per il versamento 1995/405
-80 anni; vale solo per il versamento 1999/145
-50 anni
-50 anni
-50 anni; vale solo per il versamento 2003/158
-50 anni; vale solo per il versamento 2003/148
-
-31
-
-152.11
-
-Diritti fondamentali
-
-Segnatura
-
-Titolo
-
-Osservazioni
-
-E5719-03
-
 Grenzbrigade 6:
 Zentrale Ablage 1938–1995
 Flugwaffenbrigade 31:
@@ -2803,20 +2007,14 @@ Festungsbrigade 13:
 Zentrale Ablage (1951–1994)
 Festungsbrigade 13:
 Zentrale Ablage (1951–1997)
-Festungsbrigade 13:
-Büro (1995–2003)
-Festungsbrigade 23:
-Zentrale Ablage (1951–1995)
-Festungsbrigade 23:
-Zentrale Ablage (1995–2003)
-Festungsbrigade 23:
-Kommando (1951–1995)
-Festungsbrigade 23:
-Büro und Stab (1995–2003)
 
-50 anni; vale solo per il versamento 2003/162
+80 anni; vale solo per il versamento 1999/145
 50 anni
 
+E5716-01
+E5717-01
+E5718-01
+E5719-03
 E5725
 E5725-01
 E5725-02
@@ -2835,40 +2033,46 @@ E5736
 E5736-01
 E5737
 E5737-02
-E5737-04
-E5738
-E5738-01
-E5738-02
-E5738-03
 
-32
+24
 
+50 anni
+50 anni; vale solo
+per il versamento 2003/158
+50 anni; vale solo
+per il versamento 2003/148
+50 anni; vale solo
+per il versamento 2003/162
+50 anni
 50 anni
 80 anni
-50 anni; vale solo per il versamento 2004/189
-50 anni; vale solo per il versamento 2004/192
+50 anni; vale solo
+per il versamento 2004/189
+50 anni; vale solo
+per il versamento 2004/192
 50 anni
 50 anni
-50 anni; vale solo per il versamento 2003/464
+50 anni; vale solo
+per il versamento 2003/464
 50 anni
 50 anni
-50 anni; vale solo per il versamento 2004/285
+50 anni; vale solo
+per il versamento 2004/285
 50 anni
-50 anni; vale solo per il versamento 2004/280
-50 anni; vale solo per il versamento 2003/174
-50 anni; vale solo per il versamento 2004/199
-50 anni; vale solo per il versamento 2004/197
+50 anni; vale solo
+per il versamento 2004/280
+50 anni; vale solo
+per il versamento 2003/174
+50 anni; vale solo
+per il versamento 2004/199
+50 anni; vale solo
+per il versamento 2004/197
 50 anni
 50 anni
-50 anni; vale solo per il versamento 2004/310
-50 anni; vale solo per il versamento 1999/384
-50 anni; vale solo per i versamenti 2004/8 e 2004/308
-50 anni
-50 anni; vale solo per il versamento 2004/306
 
 152.11
 
-Ordinanza sull’archiviazione
+Archiviazione. O
 
 Segnatura
 
@@ -2876,8 +2080,18 @@ Titolo
 
 Osservazioni
 
-E5739
+E5737-04
 
+Festungsbrigade 13:
+Büro (1995–2003)
+Festungsbrigade 23:
+Zentrale Ablage (1951–1995)
+Festungsbrigade 23:
+Zentrale Ablage (1995–2003)
+Festungsbrigade 23:
+Kommando (1951–1995)
+Festungsbrigade 23:
+Büro und Stab (1995–2003)
 Reduitbrigade 21:
 Zentrale Ablage (1948–1995)
 Reduitbrigade 22:
@@ -2899,9 +2113,18 @@ Büro (1996–2003)
 Telecombrigade 40:
 Zentrale Ablage (1996–2003)
 
-50 anni; vale solo per il versamento 1999/377
-80 anni
+50 anni; vale solo
+per il versamento 2004/310
+50 anni; vale solo
+per il versamento 1999/384
+50 anni; vale solo per i versamenti 2004/8 e 2004/308
+50 anni
 
+E5738
+E5738-01
+E5738-02
+E5738-03
+E5739
 E5741
 E5742
 E5743
@@ -2922,6 +2145,53 @@ E5757-05
 Armeetruppen:
 Zentrale Ablage (1995–2003)
 
+50 anni; vale solo
+per il versamento 2004/306
+50 anni; vale solo
+per il versamento 1999/377
+80 anni
+50 anni; vale solo
+per il versamento 1999/386
+50 anni
+50 anni
+50 anni
+50 anni; vale solo
+per il versamento 1999/385
+50 anni; vale solo
+per il versamento 2004/322
+50 anni; vale solo
+per il versamento 2004/352
+50 anni; vale solo per la posizione 01 (ordini del comando
+del Servizio dei telefoni e del
+telegrafo da campo, raccolta di
+ordini, Brigata Telecom 40,
+messa fuori uso)
+50 anni; vale solo per la posizione 03-01 (Servizio
+dell’informazione alla truppa),
+posizione 04-01 (preparazione
+ed esecuzione dei servizi
+d’istruzione), posizione 04-06
+(esercizi), posizione 05-01
+(preparazione ed esecuzione
+dei servizi d’istruzione, parte 1
+e 2) nel versamento 2004/25
+50 anni; vale solo per la posizione 01-03-03-01 (preparazione ed esecuzione dei servizi
+d’istruzione, parte 1 e 2) nel
+versamento 2004/24 e per il
+versamento 2004/183
+
+25
+
+152.11
+
+Libertà d'opinione e d'informazione
+
+Segnatura
+
+Titolo
+
+Osservazioni
+
 E5757-06
 
 Armeetruppen:
@@ -2935,57 +2205,6 @@ Festungsbrigade 10:
 Büro (1995–2003)
 Mechanisierte Division 1:
 Zentrale Ablage (1961–1995)
-
-E5757-07
-E5758-02
-E5758-04
-E5759-01
-
-50 anni; vale solo per il versamento 1999/386
-50 anni
-50 anni
-50 anni
-50 anni; vale solo per il versamento 1999/385
-50 anni; vale solo per il versamento 2004/322
-50 anni; vale solo per il versamento 2004/352
-50 anni; vale solo per la posizione 01 (ordini del comando
-del Servizio dei telefoni e del
-telegrafo da campo, raccolta di
-ordini, Brigata Telecom 40,
-messa fuori uso)
-50 anni; vale solo per la posizione 03-01 (Servizio
-dell’informazione alla truppa),
-posizione 04-01 (preparazione
-e esecuzione dei servizi
-d’istruzione), posizione 04-06
-(esercizi), posizione 05-01
-(preparazione e esecuzione dei
-servizi d’istruzione, parte 1 e 2)
-nel versamento 2004/25
-50 anni; vale solo per la posizione 01-03-03-01 (preparazione e esecuzione dei servizi
-d’istruzione, parte 1 e 2) nel
-versamento 2004/24 e per il
-versamento 2004/183
-50 anni; vale solo per il versamento 2004/20
-50 anni; vale solo per il versamento 2004/180
-50 anni; vale solo per il versamento 2003/171
-50 anni; vale solo per il versamento 2003/476
-50 anni; vale solo per i versamenti 2003/163 e 2004/339
-
-33
-
-152.11
-
-Diritti fondamentali
-
-Segnatura
-
-Titolo
-
-Osservazioni
-
-E5760-02
-
 Mechanisierte Division 4:
 Büro (1961–1995)
 Territorialdivision 1:
@@ -3024,19 +2243,14 @@ Felddivision 3:
 Kommando (1961–1995)
 Felddivision 3:
 Büro und Stab (1995–2003)
-Felddivision 5:
-Büro (1995–2003)
-Felddivision 6:
-Büro (1961–2003)
-Felddivision 6:
-Zentrale Ablage (1961–2003)
-Felddivision 7:
-Zentrale Ablage (1961–1995)
-Felddivision 7:
-Zentrale Ablage (1981–2003)
 
-50 anni
+50 anni; vale solo per il versamento 2004/20
 
+E5757-07
+E5758-02
+E5758-04
+E5759-01
+E5760-02
 E5761-04
 E5762-02
 E5762-03
@@ -3055,41 +2269,51 @@ E5769-03
 E5769-04
 E5772-01
 E5772-05
-E5773-05
-E5774-01
-E5774-06
-E5775-01
-E5775-03
 
-34
+26
 
+50 anni; vale solo per il versamento 2004/180
+50 anni; vale solo per il versamento 2003/171
+50 anni; vale solo per il versamento 2003/476
+50 anni; vale solo per i versamenti 2003/163 e 2004/339
+50 anni
 50 anni; vale solo per il versamento 2004/325
 50 anni; vale solo per il versamento 2004/110
-50 anni; vale solo per il versamento 2004/112
-50 anni; vale solo per il versamento 2004/302
-50 anni; vale solo per il versamento 2004/297
-50 anni; vale solo per il versamento 2004/300
-50 anni; vale solo per il versamento 2004/172
-50 anni; vale solo per il versamento 2004/260
+50 anni; vale solo
+per il versamento 2004/112
+50 anni; vale solo
+per il versamento 2004/302
+50 anni; vale solo
+per il versamento 2004/297
+50 anni; vale solo
+per il versamento 2004/300
+50 anni; vale solo
+per il versamento 2004/172
+50 anni; vale solo
+per il versamento 2004/260
 50 anni
-50 anni; vale solo per il versamento 2004/258
-50 anni; vale solo per il versamento 2004/255
-50 anni; vale solo per il versamento 2003/485
-50 anni; vale solo per il versamento 2004/147
-50 anni; vale solo per il versamento 2004/293
-50 anni; vale solo per il versamento 1999/381
-50 anni; vale solo per il versamento 2004/295
-50 anni; vale solo per il versamento 2003/157
-50 anni; vale solo per il versamento 2004/246
-50 anni; vale solo per il versamento 2003/313
-50 anni; vale solo per il versamento 2004/123
-50 anni; vale solo per il versamento 2004/125
-50 anni
-50 anni; vale solo per il versamento 2004/118
+50 anni; vale solo
+per il versamento 2004/258
+50 anni; vale solo
+per il versamento 2004/255
+50 anni; vale solo
+per il versamento 2003/485
+50 anni; vale solo
+per il versamento 2004/147
+50 anni; vale solo
+per il versamento 2004/293
+50 anni; vale solo
+per il versamento 1999/381
+50 anni; vale solo
+per il versamento 2004/295
+50 anni; vale solo
+per il versamento 2003/157
+50 anni; vale solo
+per il versamento 2004/246
 
 152.11
 
-Ordinanza sull’archiviazione
+Archiviazione. O
 
 Segnatura
 
@@ -3097,8 +2321,18 @@ Titolo
 
 Osservazioni
 
-E5775-04
+E5773-05
 
+Felddivision 5:
+Büro (1995–2003)
+Felddivision 6:
+Büro (1961–2003)
+Felddivision 6:
+Zentrale Ablage (1961–2003)
+Felddivision 7:
+Zentrale Ablage (1961–1995)
+Felddivision 7:
+Zentrale Ablage (1981–2003)
 Felddivision 7:
 Büro (1995–2003)
 Gebirgsdivision 9
@@ -3112,22 +2346,21 @@ Feldarmeekorps 4:
 Zentrale Ablage (1995–2003)
 Feldarmeekorps 4:
 Zentrale Ablage (1961–1998)
-Feldarmeekorps 4:
-Büro (1995–2003)
-Eidgenössisches Departement für Verteidigung, Bevölkerungsschutz und Sport:
-Handakten Samuel Schmid, Bundesrat
-(2001–2008)
-Eidgenössische Finanzverwaltung:
-Zentrale Ablage (1950–1989)
+Feldarmeekorps 4: Büro (1995–2003)
 
-50 anni; vale solo per il versamento 2004/115
-80 anni
-50 anni; vale solo per il versamento 2004/290
-50 anni; vale solo per il versamento 2004/187
-50 anni; vale solo per il versamento 2004/417
-50 anni; vale solo per il versamento 2004/130
+50 anni; vale solo
+per il versamento 2003/313
+50 anni; vale solo
+per il versamento 2004/123
+50 anni; vale solo
+per il versamento 2004/125
 50 anni
 
+E5774-01
+E5774-06
+E5775-01
+E5775-03
+E5775-04
 E5776
 E5776-03
 E5778
@@ -3137,1175 +2370,126 @@ E5782-06
 E5782-07
 E5850.3
 
-E6100B
-
 E6104
-E6356G
-E6501
-E6521C
+E6310-01
+E6351G
 
+Eidgenössisches Departement für
+Verteidigung, Bevölkerungsschutz und
+Sport: Handakten Samuel Schmid,
+Bundesrat (2001–2008)
 Kontrollstelle für die Bekämpfung
 der Geldwäscherei:
 Zentrale Ablage (1995–2008)
-Eidgenössische Zollverwaltung:
-Tarifwesen, Ursprung und Veredelungsverkehr
+Eidgenössische Steuerverwaltung:
+Mehrwertsteuer (1994–)
+Oberzolldirektion: Zentrale Ablage
+(1960–2000)
+
+E6351H-01
+
+Oberzolldirektion: Zentrale Ablage
+(1996–)
+
+E6501
+
 Bundesamt für Organisation:
 Betrieblich-organisatorische
 Bauplanung (1979–1990)
 Eidgenössische Bankenkommission:
 Banken und Sparkassen (1997–2008)
 
-E7001C
+E6521C
 
-Generalsekretariat des eidgenössischen
-Volkswirtschaftsdepartements:
-Zentrale Ablage (1956–1994)
-
-E7001C
-
-Generalsekretariat des eidgenössischen
-Volkswirtschaftsdepartements:
-Zentrale Ablage (1956–1994)
-
-50 anni; vale solo per il versamento 2004/132
+50 anni; vale solo
+per il versamento 2004/118
+50 anni; vale solo
+per il versamento 2004/115
+80 anni
+50 anni; vale solo
+per il versamento 2004/290
+50 anni; vale solo
+per il versamento 2004/187
+50 anni; vale solo
+per il versamento 2004/417
+50 anni; vale solo
+per il versamento 2004/130
+50 anni
+50 anni; vale solo
+per il versamento 2004/132
 50 anni
 
-Posizione 2240.2 nell’accessione 1972/96
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-50 anni; vale solo per il versamento 2008/287
-50 anni
-50 anni; vale solo per il versamento 1988/160
+50 anni; vale solo
+per il versamento 2008/287
+100 anni
+50 anni; vale solo per i documenti delle posizioni 3, 3.00,
+da 3.00-501 a 3.00-600, da
+3.01-601 a 3.01-615
+50 anni; vale solo per i documenti delle posizioni da 31-01
+a 31-97, da 322 a 329 e 363
+50 anni; vale solo
+per il versamento 1988/160
 50 anni; vale solo per i documenti delle posizioni 101, 103,
 111.1, 111.3, 112.1, 112.2, 113,
 12, 13, 14, 17-2, 182, 190, 404
-Posizione 151.7 nell’accessione
-1975/52
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione 1611.1 nell’accessione 1990/278; 1992/281
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
 
-35
+27
 
 152.11
 
-Diritti fondamentali
+Libertà d'opinione e d'informazione
 
 Segnatura
 
 Titolo
 
 Osservazioni
-
-E7001C
-
-Generalsekretariat des eidgenössischen
-Volkswirtschaftsdepartements:
-Zentrale Ablage (1956–1994)
-
-E7001C
-
-Generalsekretariat des eidgenössischen
-Volkswirtschaftsdepartements:
-Zentrale Ablage (1956–1994)
-
-E7001C
-
-Generalsekretariat des eidgenössischen
-Volkswirtschaftsdepartements:
-Zentrale Ablage (1956–1994)
-
-E7001C
-
-Generalsekretariat des eidgenössischen
-Volkswirtschaftsdepartements:
-Zentrale Ablage (1956–1994)
-
-E7001C
-
-Generalsekretariat des eidgenössischen
-Volkswirtschaftsdepartements:
-Zentrale Ablage (1956–1994)
-
-E7001C
-
-Generalsekretariat des eidgenössischen
-Volkswirtschaftsdepartements:
-Zentrale Ablage (1956–1994)
-
-E7001C
-
-Generalsekretariat des eidgenössischen
-Volkswirtschaftsdepartements:
-Zentrale Ablage (1956–1994)
-
-E7001C
-
-Generalsekretariat des eidgenössischen
-Volkswirtschaftsdepartements:
-Zentrale Ablage (1956–1994)
-
-E7001C
-
-Generalsekretariat des eidgenössischen
-Volkswirtschaftsdepartements:
-Zentrale Ablage (1956–1994)
-
-Posizione 1611.10
-nell’accessione 1982/118
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione 1611.13 nell’accessione 1984/201; 1985/232
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione 1611.14 nell’accessione 1987/101
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione 1611.15 nell’accessione 1984/201
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione 1611.16 nell’accessione 1978/58; 1989/59;
-1989/204
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione 1611.19 nell’accessione 1984/201; 1985/231
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione 1611. 2 nell’accessione 1984/200; 1992/9
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione 1611.21 nell’accessione 1982/118; 1984/201;
-1989/59
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione. 1611.23 nell’accessione 1989/59
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-
-36
-
-152.11
-
-Ordinanza sull’archiviazione
-
-Segnatura
-
-Titolo
-
-Osservazioni
-
-E7001C
-
-Generalsekretariat des eidgenössischen
-Volkswirtschaftsdepartements:
-Zentrale Ablage (1956–1994)
-
-E7001C
-
-Generalsekretariat des eidgenössischen
-Volkswirtschaftsdepartements:
-Zentrale Ablage (1956–1994)
-
-E7001C
-
-Generalsekretariat des eidgenössischen
-Volkswirtschaftsdepartements:
-Zentrale Ablage (1956–1994)
-
-E7001C
-
-Generalsekretariat des eidgenössischen
-Volkswirtschaftsdepartements:
-Zentrale Ablage (1956–1994)
-
-E7001C
-
-Generalsekretariat des eidgenössischen
-Volkswirtschaftsdepartements:
-Zentrale Ablage (1956–1994)
-
-E7001C
-
-Generalsekretariat des eidgenössischen
-Volkswirtschaftsdepartements:
-Zentrale Ablage (1956–1994)
-
-E7001C
-
-Generalsekretariat des eidgenössischen
-Volkswirtschaftsdepartements:
-Zentrale Ablage (1956–1994)
-
-E7001C
-
-Generalsekretariat des eidgenössischen
-Volkswirtschaftsdepartements:
-Zentrale Ablage (1956–1994)
-
-E7001C
-
-Generalsekretariat des eidgenössischen
-Volkswirtschaftsdepartements:
-Zentrale Ablage (1956–1994)
-
-E7001C
-
-Generalsekretariat des eidgenössischen
-Volkswirtschaftsdepartements:
-Zentrale Ablage (1956–1994)
-
-Posizione 1611.24 nell’accessione 1985/231
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione 1611.25 nell’accessione 1982/116; 1987/102
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione. 1611.27 nell’accessione 1989/59
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione 1611.30 nell’accessione 1985/232
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione 1611.31 nell’accessione 1975/77
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione 1611.32 nell’accessione 1975/77
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione 1611.35 nell’accessione 1978/59
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione 1611.39 nell’accessione 1984/200
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione 1611.44 nell’accessione 1982/118
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione 1611.45 nell’accessione 1982/115; 1982/116
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-
-37
-
-152.11
-
-Diritti fondamentali
-
-Segnatura
-
-Titolo
-
-Osservazioni
-
-E7001C
-
-Generalsekretariat des eidgenössischen
-Volkswirtschaftsdepartements:
-Zentrale Ablage (1956–1994)
-
-E7001C
-
-Generalsekretariat des eidgenössischen
-Volkswirtschaftsdepartements: Zentrale
-Ablage (1956–1994)
-
-E7001C
-
-Generalsekretariat des eidgenössischen
-Volkswirtschaftsdepartements:
-Zentrale Ablage (1956–1994)
-
-E7001C
-
-Generalsekretariat des eidgenössischen
-Volkswirtschaftsdepartements:
-Zentrale Ablage (1956–1994)
-
-E7001C
-
-Generalsekretariat des eidgenössischen
-Volkswirtschaftsdepartements:
-Zentrale Ablage (1956–1994)
-
-E7001C
-
-Generalsekretariat des eidgenössischen
-Volkswirtschaftsdepartements:
-Zentrale Ablage (1956–1994)
-
-E7001C
-
-Generalsekretariat des eidgenössischen
-Volkswirtschaftsdepartements:
-Zentrale Ablage (1956–1994)
-
-E7001C
-
-Generalsekretariat des eidgenössischen
-Volkswirtschaftsdepartements:
-Zentrale Ablage (1956–1994)
-
-E7001C
-
-Generalsekretariat des eidgenössischen
-Volkswirtschaftsdepartements:
-Zentrale Ablage (1956–1994)
-
-E7001C
-
-Generalsekretariat des eidgenössischen
-Volkswirtschaftsdepartements:
-Zentrale Ablage (1956–1994)
-
-Posizione 1611.47 nell’accessione 1985/231
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione 1611.5 nell’accessione 1994/105
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione 1611.50 nell’accessione 1989/59
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione 1611.54 nell’accessione 1987/101
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione 1611.59 nell’accessione 1984/201
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione 1611.6 nell’accessione 1989/204
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione 1611.60 nell’accessione 1987/101
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione 1611.62 nell’accessione 1987/102
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione 1611.64 nell’accessione 1985/232
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione 1611.66 nell’accessione 1984/200
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-
-38
-
-152.11
-
-Ordinanza sull’archiviazione
-
-Segnatura
-
-Titolo
-
-Osservazioni
-
-E7001C
-
-Generalsekretariat des eidgenössischen
-Volkswirtschaftsdepartements:
-Zentrale Ablage (1956–1994)
-
-E7001C
-
-Generalsekretariat des eidgenössischen
-Volkswirtschaftsdepartements:
-Zentrale Ablage (1956–1994)
-
-E7001C
-
-Generalsekretariat des eidgenössischen
-Volkswirtschaftsdepartements:
-Zentrale Ablage (1956–1994)
-
-E7001C
-
-Generalsekretariat des eidgenössischen
-Volkswirtschaftsdepartements:
-Zentrale Ablage (1956–1994)
-
-E7001C
-
-Generalsekretariat des eidgenössischen
-Volkswirtschaftsdepartements:
-Zentrale Ablage (1956–1994)
-
-E7001C
-
-Generalsekretariat des eidgenössischen
-Volkswirtschaftsdepartements:
-Zentrale Ablage (1956–1994)
-
-E7001C
-
-Generalsekretariat des eidgenössischen
-Volkswirtschaftsdepartements:
-Zentrale Ablage (1956–1994)
-
-E7001C
-
-Generalsekretariat des eidgenössischen
-Volkswirtschaftsdepartements:
-Zentrale Ablage (1956–1994)
-
-E7001C
-
-Generalsekretariat des eidgenössischen
-Volkswirtschaftsdepartements:
-Zentrale Ablage (1956–1994)
-
-E7001C
-
-Generalsekretariat des eidgenössischen
-Volkswirtschaftsdepartements:
-Zentrale Ablage (1956–1994)
-
-Posizione 1611.70 nell’accessione 1984/200
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione 1611.72 nell’accessione 1984/201
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione 1611.78 nell’accessione 1987/101
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione 1611.79 nell’accessione 1987/101
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione 1611.8 nell’accessione 1985/232
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione 1611.81 nell’accessione 1984/201
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione 1611.82 nell’accessione 1987/102
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione 1611.85 nell’accessione 1987/101
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione 1611.87 nell’accessione 1985/232
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione 1611.88 nell’accessione 1984/201
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-
-39
-
-152.11
-
-Diritti fondamentali
-
-Segnatura
-
-Titolo
-
-Osservazioni
-
-E7001C
-
-Generalsekretariat des eidgenössischen
-Volkswirtschaftsdepartements:
-Zentrale Ablage (1956–1994)
-
-E7001C
-
-Generalsekretariat des eidgenössischen
-Volkswirtschaftsdepartements:
-Zentrale Ablage (1956–1994)
-
-E7001C
-
-Generalsekretariat des eidgenössischen
-Volkswirtschaftsdepartements:
-Zentrale Ablage (1956–1994)
-
-E7001C
-
-Generalsekretariat des eidgenössischen
-Volkswirtschaftsdepartements:
-Zentrale Ablage (1956–1994)
-
-E7001C
-
-Generalsekretariat des eidgenössischen
-Volkswirtschaftsdepartements:
-Zentrale Ablage (1956–1994)
-
-E7001C
-
-Generalsekretariat des eidgenössischen
-Volkswirtschaftsdepartements:
-Zentrale Ablage (1956–1994)
-
-E7001C
-
-Generalsekretariat des eidgenössischen
-Volkswirtschaftsdepartements:
-Zentrale Ablage (1956–1994)
-
-E7001C
-
-Generalsekretariat des eidgenössischen
-Volkswirtschaftsdepartements:
-Zentrale Ablage (1956–1994)
-
-E7001C
-
-Generalsekretariat des eidgenössischen
-Volkswirtschaftsdepartements:
-Zentrale Ablage (1956–1994)
-
-E7001C
-
-Generalsekretariat des eidgenössischen
-Volkswirtschaftsdepartements:
-Zentrale Ablage (1956–1994)
-
-Posizione 1611.9 nell’accessione 1982/115; 1989/59
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione 1611.92 nell’accessione 1984/200; 1987/102
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione 1611.96 nell’accessione 1989/204; 1987/102
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione 1611.97 nell’accessione 1987/101
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione 1611.98 nell’accessione 1987/101; 1989/204
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione 1611.100 nell’accessione 1987/101
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione 1611.101 nell’accessione 1984/200; 1987/101
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione 1611.109 nell’accessione 1987/101; 1987/102
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione 1611.126 nell’accessione 1989/59
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione 1611.134 nell’accessione 1989/59
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-
-40
-
-152.11
-
-Ordinanza sull’archiviazione
-
-Segnatura
-
-Titolo
-
-Osservazioni
-
-E7001C
-
-Generalsekretariat des eidgenössischen
-Volkswirtschaftsdepartements:
-Zentrale Ablage (1956–1994)
-
-E7001C
-
-Generalsekretariat des eidgenössischen
-Volkswirtschaftsdepartements:
-Zentrale Ablage (1956–1994)
-
-E7001C
-
-Generalsekretariat des eidgenössischen
-Volkswirtschaftsdepartements:
-Zentrale Ablage (1956–1994)
-
-E7001C
-
-Generalsekretariat des eidgenössischen
-Volkswirtschaftsdepartements:
-Zentrale Ablage (1956–1994)
-
-E7001C
-
-Generalsekretariat des eidgenössischen
-Volkswirtschaftsdepartements:
-Zentrale Ablage (1956–1994)
-
-E7001C
-
-Generalsekretariat des eidgenössischen
-Volkswirtschaftsdepartements:
-Zentrale Ablage (1956–1994)
-
-E7001C
-
-Generalsekretariat des eidgenössischen
-Volkswirtschaftsdepartements:
-Zentrale Ablage (1956–1994)
-
-E7001C
-
-Generalsekretariat des eidgenössischen
-Volkswirtschaftsdepartements:
-Zentrale Ablage (1956–1994)
-
-E7001C
-
-Generalsekretariat des eidgenössischen
-Volkswirtschaftsdepartements:
-Zentrale Ablage (1956–1994)
-
-E7001C
-
-Generalsekretariat des eidgenössischen
-Volkswirtschaftsdepartements:
-Zentrale Ablage (1956–1994)
-
-Posizione 1611.151 nell’accessione 1989/204
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione 1611.198 nell’accessione 1989/204
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione 1611.200 nell’accessione 1989/204
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione 1612.02 nell’accessione 1984/200
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione 1612.05 nell’accessione 1978/58
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione 1612.11 nell’accessione 1975/63
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione 1612.14 nell’accessione 1982/117
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione 1612.15 nell’accessione 1984/201
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione 1612.3 nell’accessione 1985/231
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione 1612.39 nell’accessione 1984/200
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-
-41
-
-152.11
-
-Diritti fondamentali
-
-Segnatura
-
-Titolo
-
-Osservazioni
-
-E7001C
-
-Generalsekretariat des eidgenössischen
-Volkswirtschaftsdepartements:
-Zentrale Ablage (1956–1994)
-
-E7001C
-
-Generalsekretariat des eidgenössischen
-Volkswirtschaftsdepartements:
-Zentrale Ablage (1956–1994)
-
-E7001C
-
-Generalsekretariat des eidgenössischen
-Volkswirtschaftsdepartements:
-Zentrale Ablage (1956–1994)
-
-E7001C
-
-Generalsekretariat des eidgenössischen
-Volkswirtschaftsdepartements:
-Zentrale Ablage (1956–1994)
-
-E7001C
-
-Generalsekretariat des eidgenössischen
-Volkswirtschaftsdepartements:
-Zentrale Ablage (1956–1994)
-
-E7001C
-
-Generalsekretariat des eidgenössischen
-Volkswirtschaftsdepartements:
-Zentrale Ablage (1956–1994)
-
-E7001C
-
-Generalsekretariat des eidgenössischen
-Volkswirtschaftsdepartements:
-Zentrale Ablage (1956–1994)
-
-E7001C
-
-Generalsekretariat des eidgenössischen
-Volkswirtschaftsdepartements:
-Zentrale Ablage (1956–1994)
-
-E7110
-
-Handelsabteilung:
-Zentrale Ablage (1916–1979)
-
-Posizione 1612.41 nell’accessione 1982/115
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione 1612.42 nell’accessione 1982/118
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione 1612.48 nell’accessione 1982/118
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione 1612.49 nell’accessione 1984/200
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione 1612.59 nell’accessione 1982/118
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione 1612.6 nell’accessione 1982/118
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione 1612.63 nell’accessione 1982/118
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione 2310.1 nell’accessione 1982/115; 1987/102
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione 241/241.0 nell’accessione 1970/304, 1972/32,
-1973/41, 1977/9, 1979/14,
-1981/41, 1982/108, 1983/13,
-1984/70, 1985/87, 1986/24,
-1987/20
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-
-42
-
-152.11
-
-Ordinanza sull’archiviazione
-
-Segnatura
-
-Titolo
-
-Osservazioni
-
-E7110
-
-Handelsabteilung:
-Zentrale Ablage (1916–1979)
-
-E7110
-
-Handelsabteilung:
-Zentrale Ablage (1916–1979)
-
-E7110
-
-Handelsabteilung:
-Zentrale Ablage (1916–1979)
-
-E7110
-
-Handelsabteilung:
-Zentrale Ablage (1916–1979)
-
-E7110
-
-Handelsabteilung:
-Zentrale Ablage (1916–1979)
-
-E7110
-
-Handelsabteilung:
-Zentrale Ablage (1916–1979)
-
-E7110
-
-Handelsabteilung:
-Zentrale Ablage (1916–1979)
-
-Posizione 380/380.0 nell’accessione 1970/304, 1974/31,
-1978/50, 1982/108, 1983/13,
-1985/97, 1986/24, 1987/20
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione 840.7 nell’accessione
-1972/32, 1973/41, 1974/31,
-1975/31, 1976/21, 1977/9,
-1978/50, 1979/14, 1980/63,
-1981/41, 1982/108, 1983/13,
-1985/97, 1986/24
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione 841.8 nell’accessione
-1970/304, 1973/41, 1977/9,
-1980/63, 1981/41, 1982/108,
-1983/13, 1984/70, 1985/97,
-1986/24
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione 842/842.0 nell’accessione 1972/32, 1973/41,
-1974/31, 1975/31, 1976/21,
-1977/9, 1979/14, 1980/63,
-1982/108, 1983/13, 1984/70,
-1985/97, 1986/24, 1987/20,
-1989/32
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione 842.0-9 nell’accessione 1972/32
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione 861.0 nell’accessione
-1973/41, 1974/31, 1977/9,
-1978/50, 1979/14, 1980/63,
-1982/108, 1983/13, 1987/20
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione 861.1 nell’accessione
-1981/41, 1985/97
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-
-43
-
-152.11
-
-Diritti fondamentali
-
-Segnatura
-
-Titolo
-
-Osservazioni
-
-E7110
-
-Handelsabteilung:
-Zentrale Ablage (1916–1979)
-
-E7110
-
-Handelsabteilung:
-Zentrale Ablage (1916–1979)
-
-E7110
-
-Handelsabteilung:
-Zentrale Ablage (1916–1979)
-
-E7110
-
-Handelsabteilung:
-Zentrale Ablage (1916–1979)
-
-E7110
-
-Handelsabteilung:
-Zentrale Ablage (1916–1979)
-
-E7110
-
-Handelsabteilung:
-Zentrale Ablage (1916–1979)
-
-E7110
-
-Handelsabteilung:
-Zentrale Ablage (1916–1979)
-
-E7110
-
-Handelsabteilung:
-Zentrale Ablage (1916–1979)
-
-Posizione 861.5 nell’accessione
-1970/304, 1972/32, 1973/41,
-1976/21, 1977/9, 1978/50,
-1979/14, 1980/63, 1983/13
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione 863.9 nell’accessione
-1977/9, 1978/50, 1979/14,
-1980/63, 1986/24, 1989/32
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione 870 nell’accessione
-1974/31, 1986/24
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione 871.4 nell’accessione
-1973/41, 1974/31, 1975/31,
-1980/63, 1981/41, 1984/70,
-1987/20
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione 872.1 nell’accessione
-1970/304, 1972/32, 1973/41,
-1974/31, 1975/31, 1976/21,
-1977/9, 1978/50, 1979/14,
-1981/41, 1983/13, 1989/32
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione 890.1 nell’accessione
-1970/304
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione 892.0 nell’accessione
-1973/41, 1975/31
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione 892.1 nell’accessione
-1972/32, 1978/50, 1979/14,
-1981/41, 1986/24, 1989/32
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-
-44
-
-152.11
-
-Ordinanza sull’archiviazione
-
-Segnatura
-
-Titolo
-
-Osservazioni
-
-E7115A
-
-Bundesamt für Aussenwirtschaft:
-Zentrale Ablage (1979–1993)
-
-E7115A
-
-Bundesamt für Aussenwirtschaft:
-Zentrale Ablage (1979–1993)
-
-E7115A
-
-Bundesamt für Aussenwirtschaft:
-Zentrale Ablage (1979–1993)
-
-E7115A
-
-Bundesamt für Aussenwirtschaft:
-Zentrale Ablage (1979–1993)
-
-E7115A
-
-Bundesamt für Aussenwirtschaft:
-Zentrale Ablage (1979–1993)
-
-E7115A
-
-Bundesamt für Aussenwirtschaft:
-Zentrale Ablage (1979–1993)
-
-E7115A
-
-Bundesamt für Aussenwirtschaft:
-Zentrale Ablage (1979–1993)
-
-E7115A
-
-Bundesamt für Aussenwirtschaft:
-Zentrale Ablage (1979–1993)
-
-E7115A
-
-Bundesamt für Aussenwirtschaft:
-Zentrale Ablage (1979–1993)
-
-Posizione 842/842.0
-nell’accessione 1990/60;
-1991/189
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione 861.0 nell’accessione
-1990/60; 1993/137
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione 861.1 nell’accessione
-1991/189
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione 861.5 nell’accessione
-1992/24; 1993/137
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione 863.9 nell’accessione
-1990/60; 1991/189
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione 870/870.0
-nell’accessione 1990/60;
-1991/189; 1992/24; 1993/137
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione 872.1 nell’accessione
-1990/60; 1991/189; 1993/137
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione 875.2 nell’accessione
-1993/137
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-Posizione 892.1 nell’accessione
-1993/137
-Fino all’abrogazione del
-decreto del Consiglio federale
-del 16 aprile 2003
-
-45
-
-152.11
-
-Diritti fondamentali
-
-Segnatura
-
-Titolo
 
 E7310B
 
-Delegierter für wirtschaftliche Kriegsvorsorge:
+Delegierter für wirtschaftliche
+Kriegsvorsorge:
 Zentrale Ablage (1969–1979)
 
+E8003
+
+Büro für Flugunfalluntersuchungen:
+Zentrale Ablage (1960–)
+
 E8170D
-E8171
-E9500.52
-E9500.222
 
-46
-
-Osservazioni
+Eidgenössisches Amt für
+Wasserwirtschaft:
+Zentrale Ablage (1938–1979)
+Eidgenössisches Amt für
+Wasserwirtschaft:
+Teilregistratur Flussbau und
+Talsperren (1930–1979)
+Kommission für militärische
+Landesverteidigung:
+Zentrale Ablage (1968–1995)
+Aktenkommission Kinder
+der Landstrasse:
+Zentrale Ablage (1928–1993)
 
 50 anni; vale solo per i documenti classificati nella posizione 159.2 (trasferimento di
 sede)
-Eidgenössisches Amt für Wasserwirtschaft: 50 anni; vale solo per la posiZentrale Ablage (1938–1979)
-zione 33 (sbarramenti e misure
+50 anni; vale solo per i documenti classificati nella posizione 2 (infortuni aeronautici), 3
+(infortuni aeronautici con
+rapporto finale) e 5 (grandi
+infortuni aeronautici)
+50 anni; vale solo per la posizione 33 (sbarramenti e misure
 d’economia di guerra)
-Eidgenössisches Amt für Wasserwirtschaft: 80 anni
-Teilregistratur Flussbau und
-Talsperren (1930–1979)
 80 anni
-Kommission für militärische Landesverteidigung:
-Zentrale Ablage (1968–1995)
-Aktenkommission Kinder der Landstrasse: 100 anni; ad eccezione degli
-Zentrale Ablage (1928–1993)
-atti generali dei volumi 1–6 del
-versamento 1993/116
+
+E8171
+
+E9500.52
+E9500.222
+
+28
+
+80 anni
+100 anni; ad eccezione degli
+atti generali dei volumi 1–6
+del versamento 1993/116
