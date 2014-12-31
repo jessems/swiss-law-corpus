@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "165.170"
 title: "Dekret über Spesen, Sitzungsgelder und übrige Entschädigungen"
 lang: "de"
-version: "2013-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/165.170/versions/1613/show_as_json"
+version: "2015-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/165.170/versions/2056/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Dekret<br>über Spesen, Sitzungsgelder und übrige Entschädigungen
 
-Vom 14.03.2000 (Stand 01.01.2013)
+Vom 14.03.2000 (Stand 01.01.2015)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -61,11 +61,13 @@ beschliesst:
 - c) für Lehrpersonen gemäss § 3 Abs. 3 an Stelle des Sitzungsgeldes sowie einer allfälligen Pauschalentschädigung eine entsprechende Reduktion des Pensums festlegen;
 - d) im Einzelfall für Kurzsitzungen bis höchstens eine Stunde Dauer das Sitzungsgeld bis auf drei Viertel des Ansatzes für den halben Tag festlegen.
 
-###### § 5 Verwaltungsexterne Gremien
+# 2<sup>bis</sup> Verwaltungsexterne Gremien \*
 
-<sup>1</sup> Honorare für Einsitznahme oder Mitarbeit von Amtes wegen in verwaltungsexternen Gremien sind der Staatskasse abzuliefern.
+###### § 5 Entschädigungen \*
 
-<sup>2</sup> Sitzungsgelder aus Einsitznahmen von Amtes wegen in verwaltungsexternen Gremien sind nicht abzuliefern, sofern die Sitzung nicht als Arbeitszeit angerechnet wird.
+<sup>1</sup> … \*
+
+<sup>2</sup> Sämtliche Entschädigungen, Sitzungsgelder und Spesen aus der Ausübung amtlicher Mandate in verwaltungsexternen Gremien sind der Staatskasse abzuliefern, wenn das Mandat in Erfüllung dienstlicher Pflichten wahrgenommen wird. \*
 
 # 3. Übrige Entschädigungen
 
@@ -111,6 +113,10 @@ i.V. Meier
 |---|---|---|---|---|
 | 14.03.2000 | 01.04.2001 | Erlass | Erstfassung | 2001 S. 1 |
 | 06.12.2011 | 01.01.2013 | § 4 Abs. 3 | geändert | 2012/6-05 |
+| 25.11.2014 | 01.01.2015 | Titel 2<sup>bis</sup> | eingefügt | 2014/6-21 |
+| 25.11.2014 | 01.01.2015 | § 5 | Titel geändert | 2014/6-21 |
+| 25.11.2014 | 01.01.2015 | § 5 Abs. 1 | aufgehoben | 2014/6-21 |
+| 25.11.2014 | 01.01.2015 | § 5 Abs. 2 | geändert | 2014/6-21 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -118,6 +124,10 @@ i.V. Meier
 |---|---|---|---|---|
 | Erlass | 14.03.2000 | 01.04.2001 | Erstfassung | 2001 S. 1 |
 | § 4 Abs. 3 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-05 |
+| Titel 2<sup>bis</sup> | 25.11.2014 | 01.01.2015 | eingefügt | 2014/6-21 |
+| § 5 | 25.11.2014 | 01.01.2015 | Titel geändert | 2014/6-21 |
+| § 5 Abs. 1 | 25.11.2014 | 01.01.2015 | aufgehoben | 2014/6-21 |
+| § 5 Abs. 2 | 25.11.2014 | 01.01.2015 | geändert | 2014/6-21 |
 
 [^1]: AGS Bd. 2 S. 297; Bd. 6 S. 298; Bd. 7 S. 308; Bd. 8 S. 774; Bd. 10 S. 526; Bd. 12 S. 489
 [^2]: RRB vom 20. Dezember 2000 (AGS 2001 S. 4)
