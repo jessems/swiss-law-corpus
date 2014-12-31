@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/804"
 title: "Loi fédérale du 6 octobre 2006 sur les prestations complémentaires à l'AVS et à l'AI (Loi sur les prestations complémentaires, LPC)"
 short: "LPC"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/804/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-804-20130101-fr-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/804/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-804-20150101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ l’AVS et à l’AI
 831.30
 
 (Loi sur les prestations complémentaires, LPC)
-du 6 octobre 20061 (Etat le 1er janvier 2013)
+du 6 octobre 20061 (Etat le 1er janvier 2015)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 112a et 112c, al. 2, de la Constitution2,
@@ -33,9 +33,9 @@ Art. 1
 
 sociales (LPGA)4 s’applique aux prestations versées en vertu du chap. 2, à moins
 que la présente loi ne déroge expressément à la LPGA.
-2 Les art. 32 et 33 LPGA s’appliquent aux prestations des institutions d’utilité publi-
+2 Les art. 32 et 33 LPGA s’appliquent aux prestations des institutions d’utilité pu-
 
-que visées au chap. 3.
+blique visées au chap. 3.
 
 Chapitre 2
 Section 1
@@ -109,8 +109,8 @@ Suisse ont droit à des prestations complémentaires dès lors qu’elles:
 a.7 perçoivent une rente de vieillesse de l’assurance-vieillesse et survivants
 (AVS);
 abis.8 ont droit à une rente de veuve ou de veuf de l’AVS tant qu’elles n’ont pas
-atteint l’âge de la retraite au sens de l’art. 21 de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants (LAVS)9 ou ont droit à une
-rente d’orphelin de l’AVS;
+atteint l’âge de la retraite au sens de l’art. 21 de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants (LAVS)9 ou ont droit à
+une rente d’orphelin de l’AVS;
 ater.10 perçoivent, en vertu de l’art. 24b LAVS, une rente de veuve ou de veuf en
 lieu et place d’une rente de vieillesse;
 b.11 auraient droit à une rente de l’AVS:
@@ -145,15 +145,15 @@ oeuvre), en vigueur depuis le 1er janv. 2012 (RO 2011 4745; FF 2011 519).
 Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 17 juin 2011 (Amélioration de la
 mise en oeuvre), en vigueur depuis le 1er janv. 2012 (RO 2011 4745; FF 2011 519).
 
-Prestations complémentaires. LF
+L sur les prestations complémentaires
 
 831.30
 
 d.12 auraient droit à une rente de l’AI si elles justifiaient de la durée de cotisation
 minimale requise à l’art. 36, al. 1, de la loi du 19 juin 1959 sur l’assuranceinvalidité13.
-2 Ont aussi droit à des prestations complémentaires les époux séparés et les person-
+2 Ont aussi droit à des prestations complémentaires les époux séparés et les per-
 
-nes divorcées qui ont leur domicile et leur résidence habituelle (art. 13 LPGA) en
+sonnes divorcées qui ont leur domicile et leur résidence habituelle (art. 13 LPGA) en
 Suisse, s’ils perçoivent une rente complémentaire de l’AVS ou de l’AI.
 Art. 5
 
@@ -290,14 +290,14 @@ dans un home ou dans un hôpital (personnes vivant à domicile), les dépenses r
 
 RS 832.10
 
-Prestations complémentaires. LF
+L sur les prestations complémentaires
 
 831.30
 
 a.17 les montants destinés à la couverture des besoins vitaux, soit, par année:
-1. 19 210 francs pour les personnes seules,
-2. 28 815 francs pour les couples,
-3. 10 035 francs pour les enfants ayant droit à une rente d’orphelin ou
+1. 19 290 francs pour les personnes seules,
+2. 28 935 francs pour les couples,
+3. 10 080 francs pour les enfants ayant droit à une rente d’orphelin ou
 donnant droit à une rente pour enfant de l’AVS ou de l’AI; la totalité du
 montant déterminant étant prise en compte pour les deux premiers
 enfants, les deux tiers pour deux autres enfants et un tiers pour chacun
@@ -327,6 +327,7 @@ un montant, arrêté par les cantons, pour les dépenses personnelles.
 3 Sont en outre reconnus comme dépenses, pour toutes les personnes:
 
 17
+
 18
 
 a.
@@ -336,16 +337,16 @@ l’activité lucrative;
 
 b.
 
-les frais d’entretien des bâtiments et les intérêts hypothécaires, jusqu’à
-concurrence du rendement brut de l’immeuble;
+les frais d’entretien des bâtiments et les intérêts hypothécaires, jusqu’à concurrence du rendement brut de l’immeuble;
 
 c.
 
 les cotisations aux assurances sociales de la Confédération, à l’exclusion des
 primes d’assurance-maladie;
 
-Montants adaptés selon l’art. 1 de l’O 13 du 21 sept. 2012, en vigueur depuis le
-1er janv. 2013 (RO 2012 6343).
+Montants adaptés selon l’art. 1 de l’O 15 du 15 oct. 2014 concernant les adaptations dans
+le régime des prestations complémentaires à l’AVS/AI, en vigueur depuis le
+1er janv. 2015 (RO 2014 3341).
 Nouvelle teneur selon le ch. I 2 de la LF du 13 juin 2008 sur le nouveau régime de
 financement des soins, en vigueur depuis le 1er janv. 2011 (RO 2009 3517 6847 ch. I;
 FF 2005 1911).
@@ -386,10 +387,10 @@ b.
 le produit de la fortune mobilière et immobilière;
 
 c.19 un quinzième de la fortune nette, un dixième pour les bénéficiaires de rentes
-de vieillesse, dans la mesure où elle dépasse 37 500 francs pour les personnes seules, 60 000 francs pour les couples et 15 000 francs pour les orphelins
-et les enfants donnant droit à des rentes pour enfants de l’AVS ou de l’AI; si
-le bénéficiaire de prestations complémentaires ou une autre personne comprise dans le calcul de ces prestations est propriétaire d’un immeuble qui sert
-d’habitation à l’une de ces personnes au moins, seule la valeur de
+de vieillesse, dans la mesure où elle dépasse 37 500 francs pour les personnes seules, 60 000 francs pour les couples et 15 000 francs pour les orphelins et les enfants donnant droit à des rentes pour enfants de l’AVS ou de
+l’AI; si le bénéficiaire de prestations complémentaires ou une autre personne
+comprise dans le calcul de ces prestations est propriétaire d’un immeuble qui
+sert d’habitation à l’une de ces personnes au moins, seule la valeur de
 l’immeuble supérieure à 112 500 francs entre en considération au titre de la
 fortune;
 d.
@@ -431,7 +432,7 @@ Nouvelle teneur selon le ch. I 2 de la LF du 13 juin 2008 sur le nouveau régime
 financement des soins, en vigueur depuis le 1er janv. 2011 (RO 2009 3517 6847 ch. I;
 FF 2005 1911).
 
-Prestations complémentaires. LF
+L sur les prestations complémentaires
 
 b.
 
@@ -592,25 +593,19 @@ RS 832.10
 
 831.30
 
-Prestations complémentaires. LF
+L sur les prestations complémentaires
 
-a.
-
-b.
-
-pour les personnes vivant à domicile
+a. pour les personnes vivant à domicile
 1. personnes seules ou veuves,
 conjoints de personnes vivant dans un home
 ou un hôpital:
 2. couples:
 3. orphelins de père et de mère:
+b. pour les personnes vivant dans un home ou un hôpital
 
 25 000 francs
 50 000 francs
 10 000 francs
-
-pour les personnes vivant dans un home ou un hôpital
-
 6 000 francs
 
 4 Pour les personnes vivant à domicile qui ont droit à une allocation pour impotent
@@ -649,15 +644,6 @@ Financement
 
 Les cantons financent les prestations prévues à l’art. 14.
 
-Chapitre 3
-
-Prestations des institutions d’utilité publique
-
-Art. 17
-
-Subventions
-
-1 La Confédération alloue annuellement:
 26
 
 Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 18 mars 2011 (6e révision de l’AI,
@@ -668,6 +654,16 @@ premier volet), en vigueur depuis le 1er janv. 2012 (RO 2011 5659; FF 2010 1647)
 831.30
 
 Assurance-vieillesse et survivants, assurance-invalidité
+
+Chapitre 3
+
+Prestations des institutions d’utilité publique
+
+Art. 17
+
+Subventions
+
+1 La Confédération alloue annuellement:
 
 a.
 
@@ -701,8 +697,9 @@ Affectation
 
 a.
 
-au versement de prestations uniques ou périodiques à des ressortissants suisses dans le besoin qui ont leur domicile et leur résidence habituelle en Suisse
-et qui sont âgés, veufs, orphelins ou invalides;
+au versement de prestations uniques ou périodiques à des ressortissants
+suisses dans le besoin qui ont leur domicile et leur résidence habituelle en
+Suisse et qui sont âgés, veufs, orphelins ou invalides;
 
 b.
 
@@ -723,13 +720,19 @@ cier des prestations visées à l’al. 1, let. a et b.
 des subventions.
 4 Le Conseil fédéral peut:
 
+a.
+
 27
 
 10
 
-a.
-
 édicter des dispositions complémentaires sur l’affectation des subventions;
+
+RS 831.10
+
+L sur les prestations complémentaires
+
+831.30
 
 b.
 
@@ -741,10 +744,6 @@ c.
 
 délimiter le champ d’activité des diverses institutions.
 
-RS 831.10
-
-Prestations complémentaires. LF
-
 Chapitre 4
 
 Dispositions communes
@@ -752,8 +751,6 @@ Dispositions communes
 Art. 19
 
 Adaptation des prestations
-
-831.30
 
 Le Conseil fédéral peut, lorsqu’il fixe les nouvelles rentes conformément à
 l’art. 33ter LAVS28, adapter de manière appropriée le montant des dépenses reconnues (art. 10, al. 1), des revenus déterminants (art. 11, al. 1) et des frais de maladie et
@@ -786,12 +783,6 @@ Versement du montant forfaitaire de l’assurance-maladie
 
 En dérogation à l’art. 20 LPGA30, le montant forfaitaire annuel pour l’assurance
 obligatoire des soins visé à l’art. 10, al. 3, let. d, de la présente loi est versé directement à l’assureur-maladie.
-Art. 22
-
-Comptabilité
-
-Le Conseil fédéral édicte les dispositions nécessaires concernant la comptabilité des
-organes visés à l’art. 21, al. 2.
 
 28
 29
@@ -805,9 +796,15 @@ RS 830.1
 11
 
 831.30
-Art. 23
+Art. 22
 
 Assurance-vieillesse et survivants, assurance-invalidité
+
+Comptabilité
+
+Le Conseil fédéral édicte les dispositions nécessaires concernant la comptabilité des
+organes visés à l’art. 21, al. 2.
+Art. 23
 
 Révision
 
@@ -848,11 +845,6 @@ Application de dispositions de la LAVS
 
 Les dispositions de la LAVS34 sur le traitement de données personnelles et la communication de données, y compris celles qui dérogent à la LPGA35, ainsi que les
 dispositions de la LAVS sur le numéro d’assuré sont applicables par analogie.
-Art. 26a36
-
-Registre des prestations complémentaires
-
-La Centrale de compensation tient un registre qui recense les bénéficiaires de prestations complémentaires.
 
 31
 32
@@ -860,7 +852,6 @@ La Centrale de compensation tient un registre qui recense les bénéficiaires de
 
 34
 35
-36
 
 12
 
@@ -871,14 +862,17 @@ financière et de la répartition des tâches entre la Confédération et les ca
 en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
 RS 831.10
 RS 830.1
-Introduit par le ch. 3 de l’annexe à la LF du 17 juin 2011 (Amélioration de la mise en
-oeuvre), en vigueur depuis le 1er janv. 2012 (RO 2011 4745; FF 2011 519).
 
-Prestations complémentaires. LF
+L sur les prestations complémentaires
 
-Art. 27
+Art. 26a36
 
 831.30
+
+Registre des prestations complémentaires
+
+La Centrale de compensation tient un registre qui recense les bénéficiaires de prestations complémentaires.
+Art. 27
 
 Effet suspensif
 
@@ -921,9 +915,26 @@ Dispositions pénales
 élevée par le code pénal39, d’une peine pécuniaire n’excédant pas 180 jours-amende:
 a.
 
+36
+37
+38
+39
+
 celui qui, par des indications fausses ou incomplètes, ou de toute autre
 manière, obtient d’un canton ou d’une institution d’utilité publique, pour luimême ou pour autrui, l’octroi indu d’une prestation au sens de la présente
 loi;
+
+Introduit par le ch. 3 de l’annexe à la LF du 17 juin 2011 (Amélioration de la mise en
+oeuvre), en vigueur depuis le 1er janv. 2012 (RO 2011 4745; FF 2011 519).
+RS 831.10
+RS 830.1
+RS 311.0
+
+13
+
+831.30
+
+Assurance-vieillesse et survivants, assurance-invalidité
 
 b.
 
@@ -937,21 +948,6 @@ l’application de la présente loi, de sa fonction ou tire avantage de sa situa
 professionnelle au détriment de tiers ou pour son propre profit;
 
 d.40 celui qui manque à son obligation de communiquer (art. 31, al. 1, LPGA41).
-
-37
-38
-39
-
-RS 831.10
-RS 830.1
-RS 311.0
-
-13
-
-831.30
-
-Assurance-vieillesse et survivants, assurance-invalidité
-
 2 Est puni d’une amende de 5000 francs au plus, à moins que les faits ne relèvent de
 
 l’al. 1:
@@ -982,9 +978,6 @@ circulation des personnes (accord sur la libre circulation des personnes)45
 dans la version des protocoles du 26 octobre 200446 et du 27 mai 200847
 relatifs à l’extension de l’accord sur la libre circulation des personnes
 
-aux nouveaux Etats membres de la CE, son annexe II et les règlements
-nos 1408/71 et 574/7248 dans leur version adaptée;
-
 40
 41
 42
@@ -995,7 +988,6 @@ nos 1408/71 et 574/7248 dans leur version adaptée;
 45
 46
 47
-48
 
 14
 
@@ -1014,16 +1006,14 @@ de l’ac. sur la libre circulation à la Bulgarie et à la Roumanie), en vigueu
 RS 0.142.112.681
 RO 2006 995
 RS 0.142.112.681.1
-R (CEE) no 574/72 du Conseil du 21 mars 1972 fixant les modalités d’application du R
-(CEE) 1408/71 relatif à l’application des régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non salariés et aux membres de leur famille qui se déplacent à
-l’intérieur de la Communauté; dans la dernière version en vigueur selon l’Ac. sur la libre
-circulation des personnes (RS 0.831.109.268.11) et la Conv. AELE révisée.
 
-Prestations complémentaires. LF
-
-b.
+L sur les prestations complémentaires
 
 831.30
+
+aux nouveaux Etats membres de la CE, son annexe II et les règlements
+nos 1408/71 et 574/7248 dans leur version adaptée;
+b.
 
 la Convention du 4 janvier 1960 instituant l’Association européenne de
 libre-échange (AELE)49 dans la version de l’Accord du 21 juin 2001
@@ -1063,6 +1053,7 @@ Abrogation du droit en vigueur
 
 La loi fédérale du 19 mars 1965 sur les prestations complémentaires à l’assurancevieillesse, survivants et invalidité52 est abrogée.
 Date de l’entrée en vigueur: 1er janvier 200853
+48
 
 49
 50
@@ -1071,6 +1062,10 @@ Date de l’entrée en vigueur: 1er janvier 200853
 
 53
 
+R (CEE) no 574/72 du Conseil du 21 mars 1972 fixant les modalités d’application du R
+(CEE) 1408/71 relatif à l’application des régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non salariés et aux membres de leur famille qui se déplacent à
+l’intérieur de la Communauté; dans la dernière version en vigueur selon l’Ac. sur la libre
+circulation des personnes (RS 0.831.109.268.11) et la Conv. AELE révisée.
 RS 0.632.31
 [RO 1998 239, 2000 81, 2002 3728, 2003 4299, 2004 5399. RO 2007 5823 ch. II 9]
 RO 2007 5779

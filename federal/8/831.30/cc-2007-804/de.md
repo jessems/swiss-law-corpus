@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/804"
 title: "Bundesgesetz vom 6. Oktober 2006 über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELG)"
 short: "ELG"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/804/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-804-20130101-de-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/804/20150101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-804-20150101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Hinterlassenen- und Invalidenversicherung
 831.30
 
 (ELG)
-vom 6. Oktober 2006 (Stand am 1. Januar 2013)
+vom 6. Oktober 2006 (Stand am 1. Januar 2015)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 112a und 112c Absatz 2 der Bundesverfassung1,
@@ -121,7 +121,7 @@ SR 831.10
 Eingefügt durch Anhang Ziff. 3 des BG vom 17. Juni 2011 (Verbesserung der Durchführung), in Kraft seit 1. Jan. 2012 (AS 2011 4745; BBl 2011 543).
 Fassung gemäss Anhang Ziff. 3 des BG vom 17. Juni 2011 (Verbesserung der Durchführung), in Kraft seit 1. Jan. 2012 (AS 2011 4745; BBl 2011 543).
 
-Ergänzungsleistungen. BG
+Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung. BG
 
 831.30
 
@@ -258,15 +258,15 @@ Anerkannte Ausgaben
 
 SR 832.10
 
-Ergänzungsleistungen. BG
+Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung. BG
 
 831.30
 
 a.16 als Betrag für den allgemeinen Lebensbedarf pro Jahr:
-1. bei alleinstehenden Personen: 19 210 Franken,
-2. bei Ehepaaren: 28 815 Franken,
+1. bei alleinstehenden Personen: 19 290 Franken,
+2. bei Ehepaaren: 28 935 Franken,
 3. bei rentenberechtigten Waisen und bei Kindern, die einen Anspruch auf
-eine Kinderrente der AHV oder IV begründen: 10 035 Franken; dabei
+eine Kinderrente der AHV oder IV begründen: 10 080 Franken; dabei
 gelten für die ersten zwei Kinder der volle Betrag, für zwei weitere
 Kinder je zwei Drittel und für die übrigen Kinder je ein Drittel dieses
 Betrages;
@@ -319,8 +319,8 @@ e.
 
 geleistete familienrechtliche Unterhaltsbeiträge.
 
-Beträge angepasst gemäss Art. 1 der V 13 vom 21. Sept. 2012, in Kraft seit 1. Jan. 2013
-(AS 2012 6343).
+Beträge angepasst gemäss Art. 1 der V 15 vom 15. Okt. 2014 über Anpassungen bei den
+Ergänzungsleistungen zur AHV/IV, in Kraft seit 1. Jan. 2015 (AS 2014 3341).
 Fassung gemäss Ziff. I 2 des BG vom 13. Juni 2008 über die Neuordnung der Pflegefinanzierung, in Kraft seit 1. Jan. 2011 (AS 2009 3517 6847 Ziff. I; BBl 2005 2033).
 
 5
@@ -397,7 +397,7 @@ den Vermögensverzehr auf höchstens einen Fünftel erhöhen.
 Fassung gemäss Ziff. I 2 des BG vom 13. Juni 2008 über die Neuordnung der Pflegefinanzierung, in Kraft seit 1. Jan. 2011 (AS 2009 3517 6847 Ziff. I; BBl 2005 2033).
 Eingefügt durch Ziff. I 2 des BG vom 13. Juni 2008 über die Neuordnung der Pflegefinanzierung, in Kraft seit 1. Jan. 2011 (AS 2009 3517 6847 Ziff. I; BBl 2005 2033).
 
-Ergänzungsleistungen. BG
+Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung. BG
 
 831.30
 
@@ -459,19 +459,15 @@ Mietzins nach Artikel 10 Absatz 1 Buchstabe b Ziffer 1 und für die anerkannten
 Ausgaben nach Artikel 10 Absatz 3 durch die anrechenbaren Einnahmen nicht
 gedeckt sind; die mit dem Heim- oder Spitalaufenthalt in direktem Zusammenhang
 stehenden Einnahmen werden dabei nicht berücksichtigt. Den Rest tragen die Kantone.
-3 Die Beiträge des Bundes werden aus allgemeinen Mitteln finanziert, soweit sie
 
-nicht der Rückstellung nach Artikel 111 AHVG23 entnommen werden können.
 20
 21
 22
-23
 
 SR 210
 Eingefügt durch Anhang Ziff. 5 des BG vom 18. März 2011 (6. IV-Revision, erstes
 Massnahmenpaket), in Kraft seit 1. Jan. 2012 (AS 2011 5659; BBl 2010 1817).
 SR 830.1
-SR 831.10
 
 7
 
@@ -479,6 +475,9 @@ SR 831.10
 
 Alters-, Hinterlassenen- und Invalidenversicherung
 
+3 Die Beiträge des Bundes werden aus allgemeinen Mitteln finanziert, soweit sie
+
+nicht der Rückstellung nach Artikel 111 AHVG23 entnommen werden können.
 4 Der Bundesrat kann Regelungen für eine einfachere Berechnung des Bundesanteils
 
 erlassen; er regelt das Verfahren für dessen Ausrichtung.
@@ -550,20 +549,19 @@ bei in Heimen oder Spitälern lebenden Personen:
 4 Bei zu Hause lebenden Personen mit einem Anspruch auf eine Hilflosenentschädi-
 
 gung der IV oder der Unfallversicherung erhöht sich der Mindestbetrag nach Absatz 3 Buchstabe a Ziffer 1 bei schwerer Hilflosigkeit auf 90 000 Franken, soweit die
-Kosten für Pflege und Betreuung durch die Hilflosenentschädigung und den Assistenzbeitrag der AHV oder der IV nicht gedeckt sind.25 Der Bundesrat regelt die
+Kosten für Pflege und Betreuung durch die Hilflosenentschädigung und den Assis23
 24
-25
 
 8
 
+SR 831.10
 SR 832.10
-Fassung gemäss Anhang Ziff. 5 des BG vom 18. März 2011 (6. IV-Revision, erstes
-Massnahmenpaket), in Kraft seit 1. Jan. 2012 (AS 2011 5659; BBl 2010 1817).
 
-Ergänzungsleistungen. BG
+Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung. BG
 
 831.30
 
+tenzbeitrag der AHV oder der IV nicht gedeckt sind.25 Der Bundesrat regelt die
 entsprechende Erhöhung bei mittelschwerer Hilflosigkeit und die Erhöhung des
 Betrages für Ehepaare.
 5 Der Betrag wird auch bei Bezügerinnen und Bezügern einer Hilflosenentschä-
@@ -621,13 +619,12 @@ Stiftung Pro Juventute.
 2 Der Bundesrat erhöht die Obergrenze der Beiträge nach Absatz 1 bei der Neufest-
 
 setzung der Renten nach Artikel 33ter AHVG26.
-3 Er setzt die Höhe der jährlichen Beiträge fest. Er erlässt Bestimmungen über die
 
-Verteilung der Beiträge zwischen den zentralen und den kantonalen oder regionalen
-Organen der gemeinnützigen Institutionen.
-
+25
 26
 
+Fassung gemäss Anhang Ziff. 5 des BG vom 18. März 2011 (6. IV-Revision, erstes
+Massnahmenpaket), in Kraft seit 1. Jan. 2012 (AS 2011 5659; BBl 2010 1817).
 SR 831.10
 
 9
@@ -636,6 +633,10 @@ SR 831.10
 
 Alters-, Hinterlassenen- und Invalidenversicherung
 
+3 Er setzt die Höhe der jährlichen Beiträge fest. Er erlässt Bestimmungen über die
+
+Verteilung der Beiträge zwischen den zentralen und den kantonalen oder regionalen
+Organen der gemeinnützigen Institutionen.
 4 Die Beiträge an die Stiftungen Pro Senectute und Pro Juventute werden aus Mitteln
 
 der AHV, jene an die Vereinigung Pro Infirmis aus Mitteln der IV geleistet.
@@ -696,14 +697,13 @@ Art. 20
 Sicherung der Leistungen
 
 Die Leistungen nach diesem Gesetz sind der Zwangsvollstreckung entzogen.
-
 27
 
 10
 
 SR 831.10
 
-Ergänzungsleistungen. BG
+Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung. BG
 
 Art. 21
 
@@ -839,7 +839,7 @@ SR 830.1
 Eingefügt durch Anhang Ziff. 3 des BG vom 17. Juni 2011 (Verbesserung der Durchführung), in Kraft seit 1. Jan. 2012 (AS 2011 4745; BBl 2011 543).
 SR 831.10
 
-Ergänzungsleistungen. BG
+Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung. BG
 
 Art. 29
 
@@ -889,8 +889,7 @@ nicht ein Tatbestand gemäss Absatz 1 vorliegt, wird mit Busse bis zu
 5000 Franken bestraft, wer:
 a.
 
-in Verletzung der Auskunftspflicht wissentlich unwahre Auskunft erteilt
-oder die Auskunft verweigert;
+in Verletzung der Auskunftspflicht wissentlich unwahre Auskunft erteilt oder die Auskunft verweigert;
 
 b.
 
@@ -973,7 +972,7 @@ Verordnung (EWG) Nr. 1408/71 zur Anwendung der Systeme der sozialen Sicherheit a
 Arbeitnehmer und Selbstständige sowie deren Familienangehörige, die innerhalb der Gemeinschaft zu- und abwandern; in der jeweils gültigen Fassung des Freizügigkeitsabkommens (SR 0.831.109.268.11) bzw. des revidierten EFTA-Übereinkommens.
 SR 0.632.31
 
-Ergänzungsleistungen. BG
+Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung. BG
 
 Art. 34
 

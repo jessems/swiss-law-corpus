@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/804"
 title: "Legge federale del 6 ottobre 2006 sulle prestazioni complementari all'assicurazione per la vecchiaia, i superstiti e l'invalidità (LPC)"
 short: "LPC"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/804/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-804-20130101-it-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/804/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-804-20150101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ per la vecchiaia, i superstiti e l’invalidità
 831.30
 
 (LPC)
-del 6 ottobre 20061 (Stato 1° gennaio 2013)
+del 6 ottobre 20061 (Stato 1° gennaio 2015)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 112a e 112c capoverso 2 della Costituzione federale2;
@@ -130,7 +130,8 @@ in vigore dal 1° gen. 2012 (RU 2011 4745; FF 2011 497).
 Nuovo testo giusta il n. 3 dell’all. alla LF del 17 giu. 2011 (Miglioramento
 dell’esecuzione), in vigore dal 1° gen. 2012 (RU 2011 4745; FF 2011 497).
 
-Prestazioni complementari . LF
+Prestazioni complementari all’assicurazione per la
+vecchiaia, i superstiti e l’invalidità. LF
 
 831.30
 
@@ -270,25 +271,23 @@ a.17 importo destinato alla copertura del fabbisogno generale vitale, per anno:
 4
 
 RS 832.10
-Importi adattati giusta l’art. 1 dell’O 13 del 21 set. 2012, in vigore dal 1° gen. 2013
-(RU 2012 6343).
+Nuovi importi giusta l’art. 1 dell’O 15 del 15 ott. 2014, sull’adeguamento delle
+prestazioni complementari all’AVS/AI, in vigore dal 1° gen. 2015 (RU 2014 3341).
 
-Prestazioni complementari . LF
+Prestazioni complementari all’assicurazione per la
+vecchiaia, i superstiti e l’invalidità. LF
 
 1.
 2.
 3.
-
 b.
 
 831.30
 
-19 210 franchi per le persone sole,
-28 815 franchi per i coniugi,
-10 035 franchi per gli orfani che hanno diritto a una rendita e per i figli
-che danno diritto a una rendita per i figli dell’AVS o dell’AI; per i due
-primi figli si prende in considerazione la totalità dell’importo determinante, per altri due figli due terzi ciascuno e per ogni altro figlio un
-terzo;
+19 290 franchi per le persone sole;
+28 935 franchi per i coniugi;
+10 080 franchi per gli orfani che hanno diritto a una rendita e per i figli
+che danno diritto a una rendita per i figli dell’AVS o dell’AI.
 
 la pigione di un appartamento e le relative spese accessorie; in caso di conguaglio per le spese accessorie, non si tiene conto né del saldo attivo né di
 quello passivo; l’importo massimo annuo riconosciuto è il seguente:
@@ -420,7 +419,8 @@ Introdotto dal n. I 2 della LF del 13 giu. 2008 concernente il nuovo ordinamento
 del finanziamento delle cure, in vigore dal 1° gen. 2011 (RU 2009 3517 6847 n. I;
 FF 2005 1839).
 
-Prestazioni complementari . LF
+Prestazioni complementari all’assicurazione per la
+vecchiaia, i superstiti e l’invalidità. LF
 
 831.30
 
@@ -586,7 +586,8 @@ RS 832.10
 Nuovo testo giusta il n. 5 dell’all. alla LF del 18 mar. 2011 (6a revisione AI, primo
 pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
 
-Prestazioni complementari . LF
+Prestazioni complementari all’assicurazione per la
+vecchiaia, i superstiti e l’invalidità. LF
 
 831.30
 
@@ -734,7 +735,8 @@ non fondano una nuova competenza.
 
 RS 831.10
 
-Prestazioni complementari . LF
+Prestazioni complementari all’assicurazione per la
+vecchiaia, i superstiti e l’invalidità. LF
 
 831.30
 
@@ -867,7 +869,8 @@ Introdotto dal n. 3 dell’all. alla LF del 17 giu. 2011 (Miglioramento dell’e
 in vigore dal 1° gen. 2012 (RU 2011 4745; FF 2011 497).
 RS 831.10
 
-Prestazioni complementari . LF
+Prestazioni complementari all’assicurazione per la
+vecchiaia, i superstiti e l’invalidità. LF
 
 831.30
 
@@ -921,11 +924,6 @@ modo lo impedisce.
 
 3 L’articolo 90 LAVS42 è applicabile.
 
-Capitolo 5: Rapporto con il diritto europeo
-Art. 32
-1 Per le persone designate nell’articolo 2 del regolamento n. 1408/7143 e in relazione
-
-con le prestazioni previste nell’articolo 4 di questo regolamento, purché siano comprese nel campo d’applicazione della presente legge, sono applicabili anche:
 38
 39
 40
@@ -945,6 +943,11 @@ RS 831.10
 
 Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
+Capitolo 5: Rapporto con il diritto europeo
+Art. 32
+1 Per le persone designate nell’articolo 2 del regolamento n. 1408/7143 e in relazione
+
+con le prestazioni previste nell’articolo 4 di questo regolamento, purché siano comprese nel campo d’applicazione della presente legge, sono applicabili anche:
 a.44 l’Accordo del 21 giugno 199945 tra la Confederazione Svizzera, da una
 parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera
 circolazione delle persone, nella versione dei Protocolli del 26 ottobre
@@ -962,7 +965,7 @@ n. 1408/71 e n. 574/72 nella loro versione aggiornata.
 
 Stati parte dell’Accordo di cui al capoverso 1 lettera a.
 
-Sezione 6: Disposizioni finali
+Capitolo 6: Disposizioni finali
 Art. 33
 
 Disposizioni d’esecuzione
@@ -974,10 +977,6 @@ Disposizione transitoria
 
 Finché i Cantoni non hanno designato le spese che possono essere rimborsate secondo l’articolo 14 capoverso 1, gli articoli 3–18 dell’ordinanza del 29 dicembre 199750
 sul rimborso delle spese di malattia e delle spese dovute all’invalidità in materia di
-prestazioni complementarinella versione in vigore il 31 dicembre dell’anno precedente l’entrata in vigore della legge federale del 6 ottobre 200651 che emana e modifica atti legislativi per la nuova impostazione della perequazione finanziaria e della
-ripartizione dei compiti tra Confederazione e Cantoni si applicano per analogia, ma
-per una durata massima di tre anni a contare dall’entrata in vigore della presente
-legge.
 43
 
 44
@@ -989,7 +988,6 @@ legge.
 
 49
 50
-51
 
 14
 
@@ -1010,13 +1008,17 @@ spostano all’interno della Comunità; nella versione in vigore dell’Acc. sul
 circolazione delle persone (RS 0.831.109.268.11), risp. dell’Acc. AELS riveduto.
 RS 0.632.31
 [RU 1998 239, 2000 81, 2002 3728, 2003 4299, 2004 5399. RU 2007 5823 n. II 9]
-RU 2007 5779
 
-Prestazioni complementari . LF
-
-Art. 35
+Prestazioni complementari all’assicurazione per la
+vecchiaia, i superstiti e l’invalidità. LF
 
 831.30
+
+prestazioni complementarinella versione in vigore il 31 dicembre dell’anno precedente l’entrata in vigore della legge federale del 6 ottobre 200651 che emana e modifica atti legislativi per la nuova impostazione della perequazione finanziaria e della
+ripartizione dei compiti tra Confederazione e Cantoni si applicano per analogia, ma
+per una durata massima di tre anni a contare dall’entrata in vigore della presente
+legge.
+Art. 35
 
 Diritto previgente: abrogazione
 
@@ -1027,12 +1029,14 @@ Disposizione transitoria della modifica del 19 marzo 201054
 I Cantoni sono autorizzati ad applicare l’articolo 21a soltanto a partire dall’entrata in
 vigore della modifica del sistema di riduzione dei premi di cui all’articolo 65 capoverso 1 LAMal55.
 
+51
 52
 
 53
 54
 55
 
+RU 2007 5779
 [RU 1965 535, 1972 2314 n. III, 1974 1589, 1978 391 n. II 2, 1985 2017, 1986 699,
 1996 2466 all. n. 4, 1997 2952, 2000 2687, 2002 701 n. I 6 3371 all. n. 9 3453,
 2003 3837 all. n. 4, 2006 979 art. 2 n. 8, 2007 5259 n. IV].
