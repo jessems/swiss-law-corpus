@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "852.1"
 title: "Kinder- und Jugendhilfegesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/128496/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/128499/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22899"
 format: "pdf"
 ---
@@ -49,7 +49,7 @@ Dritte:
 andere öffentlich-rechtliche und privatrechtliche
 Träger der ambulanten Kinder- und Jugendhilfe.
 
-1. 1. 13 - 79
+1. 4. 16 - 92
 
 1
 
@@ -145,7 +145,7 @@ a. plant die ambulante Kinder- und Jugendhilfe,
 b. koordiniert die Leistungen, die nach diesem Gesetz erbracht werden, und leistet fachliche und organisatorische Unterstützung,
 c. erlässt fachliche Mindestanforderungen für die Leistungen nach
 diesem Gesetz,
-1. 1. 13 - 79
+1. 4. 16 - 92
 
 3
 
@@ -234,7 +234,7 @@ bleibt der Aufenthalt zu Ausbildungszwecken während höchstens eines
 Jahres an einer staatlichen oder staatlich anerkannten Schule.
 2 Kein Anspruch auf Alimentenbevorschussung oder Überbrückungshilfe besteht, wenn die unterhaltspflichtige Person mit den
 unterhaltsberechtigten Kindern und Jugendlichen während mindestens der Hälfte der Woche im gleichen Haushalt lebt.
-1. 1. 13 - 79
+1. 4. 16 - 92
 
 5
 
@@ -315,7 +315,7 @@ setzt die Abklärung durch eine Abklärungsstelle voraus.
 Massnahme. Verneint die Abklärungsstelle die Notwendigkeit gegen
 den Willen der Eltern bzw. der oder des mündigen Jugendlichen, überweist sie die Akten der Direktion zum Entscheid.
 
-1. 1. 13 - 79
+1. 4. 16 - 92
 
 7
 
@@ -403,7 +403,7 @@ e. gemäss § 36 Abs. 1 lit. k: die entsprechenden Leistungsanbieterinnen und -a
 Fällen, insbesondere aus Gründen des Kindeswohls, ganz oder teilweise
 erlassen.
 
-1. 1. 13 - 79
+1. 4. 16 - 92
 
 9
 
@@ -425,8 +425,9 @@ Bevölkerung der Gemeinden multipliziert. Der Kostenanteil entspricht
 
 Subventionen
 
-§ 40.10 1 Die Direktion kann an Gemeinden und Dritte, die zusätzliche Aufgaben im Bereich der ambulanten Kinder- und Jugendhilfe
-erfüllen, Subventionen ausrichten.
+§ 40. 1 Die Direktion kann an Gemeinden und Dritte, die zusätzliche Aufgaben im Bereich der ambulanten Kinder- und Jugendhilfe
+erfüllen, Subventionen bis zu zwei Dritteln der anrechenbaren Kosten
+ausrichten.13
 2 Zusätzliche Aufgaben sind insbesondere:
 a. Angebote zur gezielten Förderung von Kindern im Vorschulalter,
 b. die Erprobung besonderer Angebots- und Betreuungsformen,
@@ -490,8 +491,11 @@ ABl 2010, 17.
 11 Inkrafttreten: 1. Januar 2013 (OS 67, 642).
 12 Fassung gemäss Einführungsgesetz zum Kindes- und Erwachsenenschutzrecht
 vom 25. Juni 2012 (OS 67, 443; ABl 2011, 2567). In Kraft seit 1. Januar 2013.
+13 Fassung gemäss Gesetz über die Anpassung der Gesetzgebung im Bereich der
+Bildungsdirektion an das Gesetz über die Information und den Datenschutz
+vom 24. August 2015 (OS 71, 9; ABl 2014-11-14). In Kraft seit 1. Januar 2015.
 2
 
-1. 1. 13 - 79
+1. 4. 16 - 92
 
 11
