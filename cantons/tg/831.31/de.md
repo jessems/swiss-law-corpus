@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "831.31"
 title: "Verordnung des Regierungsrates zum Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/831.31/versions/883/show_as_json"
+version: "2015-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/831.31/versions/1107/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18482"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung des Regierungsrates zum Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung
 
-vom 11.12.2007 (Stand 01.01.2014)
+vom 11.12.2007 (Stand 01.01.2015)
 
 # 1. Allgemeine Bestimmungen
 
@@ -35,7 +35,7 @@ vom 11.12.2007 (Stand 01.01.2014)
 
 <sup>1</sup> Ungeachtet der gewählten Franchise wird höchstens eine Kostenbeteiligung im Rahmen von Artikel 103 der Verordnung über die Krankenversicherung (KVV)[^1] vergütet.
 
-<sup>2</sup> Bei vorübergehendem Aufenthalt in einem Spital wird die Kostenbeteiligung nach Artikel 64 Absatz 5 des Bundesgesetzes über die Krankenversicherung[^2] nicht vergütet.
+<sup>2</sup> Bei vorübergehendem Aufenthalt in einem Spital wird die Kostenbeteiligung nach Artikel 64 Absatz 5 des Bundesgesetzes über die Krankenversicherung (KVG)[^2] nicht vergütet. \*
 
 ###### § 4 Transportkosten
 
@@ -44,11 +44,13 @@ vom 11.12.2007 (Stand 01.01.2014)
 - 1. für einen Notfalltransport in der Schweiz;
 - 2. für eine notwendige Verlegung;
 - 3. \* für den Transport zum nächstgelegenen medizinischen Behandlungsort;
-- 4. \* für den Transport von Bezügerinnen und Bezügern einer IV-Rente oder einer IV-Hilflosenentschädigung zu einer Tagesstruktur.
+- 4. \* für den Transport zur nächstgelegenen Tagesstruktur nach § 12.
 
-<sup>2</sup> Für den Transport zum nächstgelegenen medizinischen Behandlungsort oder zu Tagesstrukturen werden nur die Kosten vergütet, die dem günstigsten Tarif der öffentlichen Transportmittel für Fahrten auf dem direkten Weg entsprechen, sofern die versicherte Person wegen ihrer Behinderung nicht auf die Benützung eines anderen Transportmittels angewiesen ist. \*
+<sup>2</sup> Für den Transport nach Absatz 1 Ziffern 3 und 4 werden nur die Kosten vergütet, die dem günstigsten Tarif der öffentlichen Transportmittel für Fahrten auf dem direkten Weg entsprechen. \*
 
-<sup>3</sup> Für Personenwagen werden pauschal höchstens 70 Rp./km vergütet. Erfolgen Abgabe und Amortisation durch die IV, beträgt der Ansatz höchstens 25 Rp./km. Ist ein Rollstuhltaxi nötig, werden neben den Ansätzen für Personenwagen zusätzlich pauschal 10 Franken pro Tag für das Ein- und Ausladen eines Rollstuhls vergütet. \*
+<sup>3</sup> Ist der versicherten Person wegen ihrer Krankheit oder Behinderung die Benützung der öffentlichen Transportmittel nicht möglich, werden die Kosten eines anderen, zumutbaren Transportmittels vergütet. \*
+
+<sup>4</sup> Für private Personenwagen werden pauschal höchstens 70 Rp./km vergütet; erfolgen Abgabe oder Amortisation durch die IV, beträgt der Ansatz höchstens 25 Rp./km. \*
 
 ###### § 5 Vergütung nach dem Tod
 
@@ -62,7 +64,18 @@ vom 11.12.2007 (Stand 01.01.2014)
 
 # 2. Heim-, Spital- oder Kuraufenthalte
 
-###### § 6 Heim, Spital
+###### § 5b \* Anerkannte Heime
+
+<sup>1</sup> Anerkannte Heime im Kanton Thurgau im Sinne von Artikel 25a Absatz 1 der Verordnung über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELV)[^3] sind:
+
+- 1. Einrichtungen, die auf der Spitalliste gemäss § 29 KVG[^4] und der Pflegeheimliste gemäss § 25 der Verordnung des Regierungsrates zum Gesetz über die Krankenversicherung[^5] aufgeführt sind;
+- 2. Einrichtungen mit Betriebsbewilligung gemäss § 6b des Gesetzes über die öffentliche Sozialhilfe (SHG)[^6];
+- 3. Einrichtungen für stationäre Aufenthalte mit Betriebsbewilligung gemäss § 6c SHG;
+- 4. Einrichtungen mit Betriebsbewilligung gemäss Artikel 13 Absatz 1 Buchstabe a der Verordnung über die Aufnahme von Pflegekindern (PAVO)[^7];
+- 5. Pflegefamilien mit Bewilligung gemäss Artikel 4 PAVO;
+- 6. Sonderschulheime mit Betriebsbewilligung gemäss § 7 der Verordnung des Regierungsrates über die Sonderschulung, Heilpädagogische Früherziehung, Spitalschulung und spezielle Unterstützungsangebote[^8].
+
+###### § 6 Maximal anrechenbare Tagestaxe \*
 
 <sup>1</sup> Bei Aufenthalt in einer inner- oder ausserkantonalen Institution werden höchstens folgende Tagestaxen für Hotellerie und Betreuung vergütet: \*
 
@@ -92,13 +105,13 @@ vom 11.12.2007 (Stand 01.01.2014)
 
 ###### § 8 Verpflegungsbeitrag
 
-<sup>1</sup> Bei vorübergehendem Aufenthalt in einem Heim, Spital oder Heilbad wird für die Verpflegung ein Betrag abgezogen. Der Abzug richtet sich nach Artikel 11 der Verordnung über die Alters- und Hinterlassenenversicherung[^3].
+<sup>1</sup> Bei vorübergehendem Aufenthalt in einem Heim, Spital oder Heilbad wird für die Verpflegung ein Betrag abgezogen. Der Abzug richtet sich nach Artikel 11 der Verordnung über die Alters- und Hinterlassenenversicherung[^9].
 
 # 3. Hilfe, Pflege und Betreuung zu Hause und in Tagesstrukturen
 
 ###### § 9 Spitexorganisationen
 
-<sup>1</sup> Kosten von nach Artikel 51 KVV[^4] anerkannten Spitexorganisationen für die Behandlungs- und Grundpflege werden zum Tarif vergütet, welcher zwischen den Versicherern und den Leistungserbringern vereinbart wurde.
+<sup>1</sup> Kosten von nach Artikel 51 KVV[^10] anerkannten Spitexorganisationen für die Behandlungs- und Grundpflege werden zum Tarif vergütet, welcher zwischen den Versicherern und den Leistungserbringern vereinbart wurde.
 
 ###### § 9a \* Eigenanteil an ambulante Pflegeleistungen
 
@@ -117,7 +130,8 @@ vom 11.12.2007 (Stand 01.01.2014)
 <sup>1</sup> Kosten für Pflege und Betreuung von zu Hause wohnenden Bezügerinnen und Bezügern mit einer Hilflosenentschädigung für mittelschwere oder schwere Hilflosigkeit durch Familienangehörige oder durch die Partnerin oder den Partner in faktischer Lebensgemeinschaft werden nur vergütet, wenn diese Personen: \*
 
 - 1. nicht in der EL-Berechnung eingeschlossen sind und
-- 2. durch die Pflege und Betreuung eine länger dauernde, wesentliche Erwerbseinbusse erleiden.
+- 2. \* durch die Pflege und Betreuung eine länger dauernde, wesentliche Erwerbseinbusse erleiden und
+- 3. \* das ordentliche Rentenalter noch nicht erreicht haben und keine vorbezogene AHV-Altersrente beziehen.
 
 <sup>2</sup> Die Kosten werden im Umfang des Erwerbsausfalls vergütet, höchstens jedoch mit 40 000 Franken pro Jahr (einschliesslich der Sozialversicherungsabgaben).
 
@@ -127,12 +141,12 @@ vom 11.12.2007 (Stand 01.01.2014)
 
 ###### § 12 Tagesstrukturen
 
-<sup>1</sup> Kosten für Hilfe, Pflege und Betreuung in anerkannten Tagesstätten im Sinne von Artikel 3 Absatz 1 Buchstabe c des Bundesgesetzes über die Institutionen zur Förderung der Eingliederung von invaliden Personen[^5] oder in Tagesstrukturen von anerkannten Heimen werden bei einem Aufenthalt von zwei bis fünf zusammenhängenden Stunden mit 25 Franken und ab fünf zusammenhängenden Stunden mit 50 Franken pro Tag vergütet, sofern die Notwendigkeit der Beanspruchung ärztlich bescheinigt ist.
+<sup>1</sup> Kosten für Hilfe, Pflege und Betreuung in anerkannten Tagesstätten im Sinne von Artikel 3 Absatz 1 Buchstabe c des Bundesgesetzes über die Institutionen zur Förderung der Eingliederung von invaliden Personen[^11] oder in Tagesstrukturen von anerkannten Heimen werden bei einem Aufenthalt von zwei bis fünf zusammenhängenden Stunden mit 25 Franken und ab fünf zusammenhängenden Stunden mit 50 Franken pro Tag vergütet, sofern die Notwendigkeit der Beanspruchung ärztlich bescheinigt ist.
 
 <sup>2</sup> Keine Kosten werden vergütet:
 
 - 1. bei Beschäftigung mit einer Entlöhnung von über 100 Franken pro Monat;
-- 2. bei Heimaufenthalt mit EL-Berechnung nach Artikel 10 Absatz 2 des Bundesgesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELG)[^6].
+- 2. bei Heimaufenthalt mit EL-Berechnung nach Artikel 10 Absatz 2 des Bundesgesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELG)[^12].
 
 ###### § 13 Haushaltshilfe
 
@@ -155,7 +169,7 @@ vom 11.12.2007 (Stand 01.01.2014)
 
 ###### § 15 Anrechnung der Hilflosenentschädigung
 
-<sup>1</sup> Erhöht sich der Betrag der Kostenvergütung nach Artikel 14 Absatz 4 ELG[^7], so wird die Hilflosenentschädigung der Invaliden- und der Unfallversicherung von den Pflege- und Betreuungskosten nach den §§ 9 bis 11 abgezogen. Der Mindestbeitrag nach Artikel 14 Absatz 3 ELG darf jedoch nicht unterschritten werden.
+<sup>1</sup> Erhöht sich der Betrag der Kostenvergütung nach Artikel 14 Absatz 4 ELG[^13], so wird die Hilflosenentschädigung der Invaliden- und der Unfallversicherung von den Pflege- und Betreuungskosten nach den §§ 9 bis 11 abgezogen. Der Mindestbeitrag nach Artikel 14 Absatz 3 ELG darf jedoch nicht unterschritten werden.
 
 <sup>2</sup> Hat die Krankenversicherung für ihre Vergütung von Pflege- und Betreuungskosten zu Hause die Hilflosenentschädigung der Invaliden- oder der Unfallversicherung angerechnet, so wird die Hilflosenentschädigung im Umfang der Anrechnung nicht von den Kosten abgezogen.
 
@@ -208,7 +222,7 @@ vom 11.12.2007 (Stand 01.01.2014)
 
 ###### § 22 Inkrafttreten
 
-<sup>1</sup> Diese Verordnung tritt am 1. Januar 2008 in Kraft.[^8]
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2008 in Kraft.[^14]
 
 ABl. 50/2007
 
@@ -217,13 +231,20 @@ ABl. 50/2007
 | Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
 |---|---|---|---|---|
 | Erlass | 11.12.2007 | 01.01.2008 | Erstfassung | ABl. 50/2007 |
+| § 3 Abs. 2 | 28.10.2014 | 01.01.2015 | geändert | 44/2014 |
 | § 4 Abs. 1, 3. | 27.11.2012 | 01.01.2013 | geändert | 48/2012 |
 | § 4 Abs. 1, 3. | 03.12.2013 | 01.01.2014 | geändert | 49/2013 |
 | § 4 Abs. 1, 4. | 03.12.2013 | 01.01.2014 | eingefügt | 49/2013 |
+| § 4 Abs. 1, 4. | 28.10.2014 | 01.01.2015 | geändert | 44/2014 |
 | § 4 Abs. 2 | 27.11.2012 | 01.01.2013 | eingefügt | 48/2012 |
+| § 4 Abs. 2 | 28.10.2014 | 01.01.2015 | geändert | 44/2014 |
 | § 4 Abs. 3 | 27.11.2012 | 01.01.2013 | eingefügt | 48/2012 |
+| § 4 Abs. 3 | 28.10.2014 | 01.01.2015 | geändert | 44/2014 |
+| § 4 Abs. 4 | 28.10.2014 | 01.01.2015 | eingefügt | 44/2014 |
 | § 5a | 14.12.2010 | 01.01.2011 | geändert | 50/2010 |
 | § 5a Abs. 2 | 03.12.2013 | 01.01.2014 | geändert | 49/2013 |
+| § 5b | 28.10.2014 | 01.01.2015 | eingefügt | 44/2014 |
+| § 6 | 28.10.2014 | 01.01.2015 | Titel geändert | 44/2014 |
 | § 6 Abs. 1 | 27.11.2012 | 01.01.2013 | geändert | 48/2012 |
 | § 6 Abs. 1, 1. | 14.12.2010 | 01.01.2011 | geändert | 50/2010 |
 | § 6 Abs. 1, 2. | 14.12.2010 | 01.01.2011 | geändert | 50/2010 |
@@ -250,6 +271,8 @@ ABl. 50/2007
 | § 10 Abs. 3 | 27.11.2012 | 01.01.2013 | eingefügt | 48/2012 |
 | § 11 | 03.12.2013 | 01.01.2014 | Titel geändert | 49/2013 |
 | § 11 Abs. 1 | 03.12.2013 | 01.01.2014 | geändert | 49/2013 |
+| § 11 Abs. 1, 2. | 28.10.2014 | 01.01.2015 | geändert | 44/2014 |
+| § 11 Abs. 1, 3. | 28.10.2014 | 01.01.2015 | eingefügt | 44/2014 |
 | § 11 Abs. 3 | 14.12.2010 | 01.01.2011 | geändert | 50/2010 |
 | § 11 Abs. 3 | 03.12.2013 | 01.01.2014 | geändert | 49/2013 |
 | § 11 Abs. 4 | 14.12.2010 | 01.01.2011 | geändert | 50/2010 |
@@ -259,9 +282,15 @@ ABl. 50/2007
 
 [^1]: SR 832.102
 [^2]: SR 832.10
-[^3]: SR 831.101
-[^4]: SR 832.102
-[^5]: SR 831.26
-[^6]: SR 831.30
-[^7]: SR 831.30
-[^8]: vom Bund genehmigt am 10. März 2008.
+[^3]: SR 831.301
+[^4]: 832.1
+[^5]: 832.10
+[^6]: 850.1
+[^7]: SR 211.222.338
+[^8]: 411.411
+[^9]: SR 831.101
+[^10]: SR 832.102
+[^11]: SR 831.26
+[^12]: SR 831.30
+[^13]: SR 831.30
+[^14]: vom Bund genehmigt am 10. März 2008.
