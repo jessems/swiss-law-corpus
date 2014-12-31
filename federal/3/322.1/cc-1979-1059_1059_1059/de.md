@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1979/1059_1059_1059"
 title: "Militärstrafprozess vom 23. März 1979 (MStP)"
 short: "MStP"
 lang: "de"
-version: "2013-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1059_1059_1059/20130501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1979-1059_1059_1059-20130501-de-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1059_1059_1059/20150101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1979-1059_1059_1059-20150101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Militärstrafprozess
 322.1
 
 (MStP)
-vom 23. März 1979 (Stand am 1. Mai 2013)
+vom 23. März 1979 (Stand am 1. Januar 2015)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 20 der Bundesverfassung1,2
@@ -1246,10 +1246,7 @@ Militärstrafprozess
 
 4 Der Inhaber der Räume oder Gegenstände wird zur Durchsuchung beigezogen. Ist
 
-er abwesend, so ist bei Wehrmännern ein Dienstkamerad, bei Zivilpersonen ein
-erwachsener Angehöriger oder Hausgenosse beizuziehen. Ist er abwesend, so ist bei
-Angehörigen der Armee ein Dienstkamerad, bei Zivilpersonen ein erwachsener
-Angehöriger oder Hausgenosse beizuziehen43.
+er abwesend, so ist bei Angehörigen der Armee ein Dienstkamerad, bei Zivilpersonen ein erwachsener Angehöriger oder Hausgenosse beizuziehen.43
 5 Findet die Durchsuchung bei einer Zivilperson statt, so ist wenn möglich eine
 
 Amtsperson der Gemeinde oder des Kantons beizuziehen.
@@ -1290,14 +1287,15 @@ Vermögenswerte werden rechtzeitig verwertet. Der Erlös wird während der genan
 4 Sind anspruchsberechtigte Dritte nicht anders zu ermitteln, so kann die zuständige
 
 Stelle eine einmalige Ausschreibung im Bundesblatt veranlassen.
+
 43
 
 44
 45
 
-Eingefügt durch Ziff. II des BG vom 3. Okt. 2008 (Korrekturen infolge der Revision des
-AT MStG und weitere Anpassungen), in Kraft seit 1. März 2009 (AS 2009 701;
-BBl 2007 8353).
+Fassung des zweiten Satzes gemäss Ziff. II des BG vom 3. Okt. 2008 (Korrekturen
+infolge der Revision des AT MStG und weitere Anpassungen), in Kraft seit 1. März 2009
+(AS 2009 701; BBl 2007 8353).
 Fassung gemäss Anhang Ziff. 1 des BG vom 21. März 2003, in Kraft seit 1. Jan. 2007
 (AS 2006 3389; BBl 1999 1979).
 SR 321.0
@@ -3297,7 +3295,7 @@ oder über eine Rückversetzung (Art. 89 StGB111) zu entscheiden ist;
 c.112 bei unbekanntem Aufenthalt des Beschuldigten oder wenn dieser keine Zustelladresse in der Schweiz hat;
 d.113 wenn bestrittene zivilrechtliche Ansprüche zu beurteilen sind;
 e.114 wenn eine Degradation (Art. 35 MStG), ein Ausschluss aus der Armee
-(Art. 48 und 49 MStG) oder eine Massnahme gemäss Artikel 47 oder 50
+(Art. 48 und 49 MStG) oder eine Massnahme gemäss Artikel 47, 50 oder 50b
 MStG als angezeigt erscheint.
 Art. 120
 
@@ -3356,8 +3354,8 @@ BBl 2007 8353).
 Eingefügt durch Anhang Ziff. 4 des Opferhilfegesetzes vom 4. Okt. 1991, in Kraft seit
 1. Jan. 1993 (AS 1992 2465; BBl 1990 II 961).
 Eingefügt durch Ziff. II des BG vom 3. Okt. 2008 (Korrekturen infolge der Revision
-des AT MStG und weitere Anpassungen), in Kraft seit 1. März 2009 (AS 2009 701;
-BBl 2007 8353).
+des AT MStG und weitere Anpassungen) (AS 2009 701; BBl 2007 8353). Fassung gemäss
+Anhang Ziff. 3 des BG vom 13. Dez. 2013 über das Tätigkeitsverbot und das Kontaktund Rayonverbot, in Kraft seit 1. Jan. 2015 (AS 2014 2055; BBl 2012 8819).
 
 Militärstrafprozess
 
@@ -3922,9 +3920,6 @@ Begehren um Aufhebung des Abwesenheitsurteils; Wirkung
 ihm das Abwesenheitsurteil mit Begründung durch die Polizei oder den Untersuchungsrichter ausgehändigt. Der Verurteilte kann innert zehn Tagen die Aufhebung des Abwesenheitsurteils verlangen. Das Begehren kann ohne Begründung
 schriftlich oder mündlich zu Protokoll gestellt werden. Es ist zulässig, sofern die
 Strafe noch nicht verjährt ist. In diesem Fall kann der Präsident des Militärgerichtes125 die Ergänzung der Voruntersuchung durch den Untersuchungsrichter anordnen. Dieser überweist anschliessend die Akten dem Auditor.
-2 Das Gesuch um Aufhebung hemmt den Vollzug des Abwesenheitsurteils, wenn der
-
-Präsident des Militärgerichts nichts anderes verfügt.
 
 124
 
@@ -3939,6 +3934,9 @@ Fassung gemäss Anhang Ziff. 4 des Opferhilfegesetzes vom 4. Okt. 1991, in Kraft
 
 Militärstrafrechtspflege
 
+2 Das Gesuch um Aufhebung hemmt den Vollzug des Abwesenheitsurteils, wenn der
+
+Präsident des Militärgerichts nichts anderes verfügt.
 3 Nach Aufhebung des Abwesenheitsurteils durch das Gericht findet die Neubeurtei-
 
 lung im ordentlichen Verfahren statt.
