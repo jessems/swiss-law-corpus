@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "870.110"
 title: "Regolamento sull’armonizzazione e il coordinamento delle prestazioni sociali (Laps)"
 lang: "it"
-version: "2013-08-27"
-source: "https://www.lexfind.ch/tolv/118160/it"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/118161/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21460"
 format: "pdf"
 ---
@@ -202,34 +202,35 @@ sono computate al proprietario dell’abitazione.
 H. Spesa per l’alloggio
 21
 (art. 9 Laps)
+22
+1Riservati gli importi massimi di cui all’art. 9 cpv. 1 Laps, la spesa per l’alloggio è
 Art. 5
-La spesa per l’alloggio è definita come segue:
+definita come segue:
 a) per l’inquilino, la pigione netta maggiorata del 15% per le spese accessorie;
 b) per il proprietario, il valore locativo dell’abitazione primaria, maggiorato del 15% per le spese
 accessorie.
+2In caso di convivenza con una o più persone che non fanno parte dell’unità di riferimento, gli
+importi di cui all’art. 9 cpv. 1 Laps sono applicati in considerazione del numero di persone che
+occupano l’appartamento o l’abitazione e la spesa per l’alloggio è computata fino ad un massimo
+pari alla quota-parte imputabile ai membri dell’unità di riferimento.
 I. Informazione e consulenza
 (art. 18 cpv. 3 Laps)
-22
+23
 Art. 5a
 Possono essere fatturate le spese amministrative di cancelleria per la riproduzione di
 documenti. L’ammontare dell’emolumento corrisponde agli importi fissati negli articoli 14 e 16
 dell’ordinanza federale del 10 settembre 1969 sulle tasse e spese nella procedura amministrativa
 (RS 172.041.0).
 L. Decorrenza delle prestazioni
-23
-(art. 23 Laps)
 24
+(art. 23 Laps)
+25
 Art. 6
 Per il calcolo della decorrenza delle prestazioni fa stato la data in cui il richiedente si
 annuncia al Comune di domicilio per la domanda di prestazioni.
 M. Revisione e riconsiderazione
-25
+26
 (art. 24 Laps)
-Art. 7
-È considerata di notevole importanza ai sensi dell’art. 24 cpv. 2 lett. b) della legge la
-modifica che comporta una variazione del reddito disponibile residuale dell’unità di riferimento di fr.
-600.-- annui almeno.
-N. Revisione periodica e revisione straordinaria
 18
 
 Art. introdotto dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
@@ -239,24 +240,35 @@ Art. introdotto dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
 21
 Nota marginale modificata dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
 22
-Art. introdotto dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
+Art. modificato dal R 17.12.2014; in vigore dal 1.1.2015 - BU 2014, 568.
 23
-Nota marginale modificata dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
+Art. introdotto dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
 24
-Art. modificato dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
-25
 Nota marginale modificata dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
+25
+Art. modificato dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
 19
 
-26
-
-(art. 27 Laps)
+Art. 7
+È considerata di notevole importanza ai sensi dell’art. 24 cpv. 2 lett. b) della legge la
+modifica che comporta una variazione del reddito disponibile residuale dell’unità di riferimento di fr.
+600.-- annui almeno.
+N. Revisione periodica
 27
-Art. 8
-Le revisioni periodiche sono effettuate alla scadenza di un anno dalla decorrenza del
-diritto o dalla data dell’ultima revisione periodica.
-O. Accesso ai dati protetti
+(art. 27 cpv. 1 e cpv. 2 lett. a) Laps)
 28
+Art. 8
+Le revisioni periodiche sono effettuate:
+a) per le prestazioni di cui all’art. 2 cpv. 1 lett. f) Laps:
+1. dall’organo competente per la decisione, alla scadenza di un anno dalla decorrenza del
+diritto;
+2. dallo sportello, alla scadenza di un anno dalla revisione di cui alla cifra 1;
+b) per le prestazioni di cui all’art. 2 cpv. 1 lett. g) Laps, dallo sportello alla scadenza di un anno
+dalla decorrenza del diritto;
+c) per le prestazioni combinate di cui all’art. 2 cpv. 1 lett. f) e lett. h) Laps, dall’organo
+competente per la decisione almeno una volta ogni due anni dalla decorrenza del diritto.
+O. Accesso ai dati protetti
+29
 (art. 28 Laps)
 1La protezione dei dati è garantita da un controllo degli accessi alla banca dati comune
 Art. 9
@@ -269,7 +281,7 @@ consultare i dati fiscali delle persone facenti parte dell’unità di riferimen
 4Tutte le operazioni di consultazione di dati fiscali e i nominativi di chi le effettua sono registrati dal
 sistema informatico.
 P. Notificazione in caso di cambiamento
-29
+30
 delle condizioni (art. 30 Laps)
 Art. 10
 È considerato cambiamento rilevante:
@@ -279,7 +291,7 @@ b) una variazione della composizione dell’unità di riferimento.
 Q. Eccezioni all’obbligo del segreto
 (art. 31 Laps)
 I. Principio
-30
+31
 Art. 10a 1Purché nessun interesse privato preponderante vi si opponga, gli organi incaricati di
 applicare la legge, nonché di controllarne o sorvegliarne l’esecuzione possono comunicare i dati,
 conformemente all’articolo 31 della legge:
@@ -294,7 +306,25 @@ responsabile.
 legge, di controllarne o sorvegliarne l’esecuzione possono comunicare i dati, conformemente
 all’articolo 31 della legge, in singoli casi, in particolare:
 a) alle autorità istruttorie penali, qualora ne necessitino per denunciare o impedire un crimine;
-b) ai tribunali civili, qualora ne necessitino per giudicare una controversia relativa al diritto di
+26
+
+Nota marginale modificata dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
+Nota marginale modificata dal R 17.12.2014; in vigore dal 1.1.2015 - BU 2014, 569; precedente
+modifica: BU 2006, 396.
+28
+Art. modificato dal R 17.12.2014; in vigore dal 1.1.2015 - BU 2014, 569; precedente modifica: BU
+2006, 396.
+29
+Nota marginale modificata dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
+30
+Nota marginale modificata dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
+31
+Art. introdotto dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
+27
+
+b)
+
+ai tribunali civili, qualora ne necessitino per giudicare una controversia relativa al diritto di
 famiglia o successorio;
 c) ai tribunali penali e alle autorità istruttorie penali, qualora ne necessitino per accertare un
 crimine o un delitto;
@@ -310,21 +340,7 @@ della legge possono essere pubblicati. L’anonimato degli utenti deve essere ga
 5Negli altri casi, conformemente all’art. 31 della legge, i dati possono essere comunicati a terzi alle
 seguenti condizioni:
 a) per i dati non personali: se la comunicazione è giustificata da un interesse preponderante;
-26
-
-Nota marginale modificata dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
-Art. modificato dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
-28
-Nota marginale modificata dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
-29
-Nota marginale modificata dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
-30
-Art. introdotto dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
-27
-
-b)
-
-per i dati personali: se, nel caso specifico, la persona interessata ha dato il suo consenso
+b) per i dati personali: se, nel caso specifico, la persona interessata ha dato il suo consenso
 scritto o, qualora non sia possibile ottenerlo, le circostanze permettono di presumere che la
 comunicazione dei dati sia nell’interesse dell’utente.
 6I dati sono di norma comunicati per iscritto e gratuitamente. Un emolumento può essere riscosso
@@ -337,12 +353,12 @@ condonato in caso di indigenza del richiedente o per altri gravi motivi.
 personali del 9 marzo 1987.
 II. Vertenze relative alle eccezioni
 all’obbligo del segreto
-31
+32
 Art. 10b Alle vertenze relative alle eccezioni all’obbligo del segreto si applica la legge sulla
 protezione dei dati personali del 9 marzo 1987.
 R. Versamento a terzi che hanno effettuato anticipi
 (art. 32 Laps)
-32
+33
 Art. 10c 1L’organismo pubblico che ha beneficiato degli anticipi prende contatto con l’organismo
 pubblico che ha versato gli anticipi.
 2L’organismo pubblico che ha versato gli anticipi comunica all’organismo che ne ha beneficiato:
@@ -352,10 +368,10 @@ b) il periodo per il quale ha effettuato l’anticipo.
 necessario rimborso.
 Capitolo II
 Procedura
-33
+34
 
 A. Ruolo dei Comuni
-34
+35
 1Prima di inoltrare una richiesta per l’ottenimento di una delle prestazioni sociali di cui
 Art. 11
 all’art. 2 cpv. 1 lett. a), d), e), f), g) e h) il cittadino si rivolge al suo Comune di domicilio per
@@ -366,6 +382,16 @@ sportello competente.
 dell’appuntamento allo sportello.
 B. Inoltro della richiesta
 I. Organi competenti
+32
+
+Art. introdotto dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
+Art. introdotto dal R 23.6.2009; in vigore dal 1.1.2009 - BU 2009, 292.
+34
+Nota marginale modificata dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
+35
+Art. modificato dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
+33
+
 1Per la compilazione e l’inoltro della richiesta il cittadino si rivolge:
 Art. 12
 a) all’Istituto delle assicurazioni sociali per la partecipazione al premio dell’assicurazione contro
@@ -379,30 +405,18 @@ ha solo il domicilio assistenziale nel Cantone;
 d) allo sportello competente negli altri casi (art. 19).
 2La richiesta di revisione ordinaria segue la procedura descritta dall’art. 11; la richiesta di revisione
 straordinaria ai sensi degli art. 24 cpv. 1 e 27 cpv. 5 lett. c) della legge va presentata all’organo
-35
+36
 designato dalla legge speciale.
+
 II. Modulo di richiesta
-31
-
-Art. introdotto dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
-Art. introdotto dal R 23.6.2009; in vigore dal 1.1.2009 - BU 2009, 292.
-33
-Nota marginale modificata dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
-34
-Art. modificato dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
-35
-Cpv. modificato dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
-32
-
 1A conclusione della procedura di determinazione dell’unità di riferimento e del reddito
 Art. 13
 disponibile residuale l’utente conferma mediante la sua firma la correttezza dei dati immessi. Tale
 documento costituisce la richiesta di prestazione.
 2Con la firma il richiedente autorizza gli organi comunali e cantonali competenti ad accedere a
 tutte le informazioni necessarie all’accertamento del diritto.
-
 III. Documentazione
-36
+37
 1Il richiedente deve fornire allo sportello ogni documento e informazione necessari
 Art. 14
 all’accertamento dell’unità di riferimento, del reddito disponibile residuale e del diritto alla
@@ -430,14 +444,24 @@ f) i rimedi di diritto.
 3Nel caso in cui non fosse rilevabile quale tipo di prestazione viene richiesta e,
 conseguentemente, quale siano la legge speciale applicabile e l’organo ivi designato, spetta al
 servizio centrale delle prestazioni sociali dell’Istituto delle assicurazioni sociali di applicare la
-37
+38
 procedura di cui all’art. 14 cpv. 3 ed emanare la decisione di non entrata in materia.
 4Contro la decisione sono dati i rimedi di diritto di cui all’art. 33 della legge, ricordato che il rimedio
-38
+39
 va inoltrato contro ogni singola decisione.
 Capitolo III
 Organizzazione
 A. Principio
+36
+
+Cpv. modificato dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
+Art. modificato dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
+38
+Cpv. modificato dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
+39
+Cpv. introdotto dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
+37
+
 1Il Consiglio di Stato vigila sulla corretta applicazione della Legge e dei suoi principi.
 Art. 16
 2Sono competenti per l’applicazione della legge:
@@ -445,6 +469,7 @@ a) gli organi di cui all’art. 12;
 b) il Servizio centrale delle prestazioni sociali dell’Istituto delle assicurazioni sociali;
 c) gli uffici dell’amministrazione cantonale competenti per l’erogazione delle singole prestazioni
 sociali in virtù della legge speciale.
+
 B. Sportelli Laps
 a) Istituzione
 1È costituita una rete di sportelli con le competenze di cui all’art. 18.
@@ -455,20 +480,9 @@ compenso finanziario corrisposto ai Comuni interessati.
 b) Competenze
 1Lo sportello ha il compito di:
 Art. 18
-36
-
-Art. modificato dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
-Cpv. modificato dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
-38
-Cpv. introdotto dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
-37
-
-a)
-b)
-
-informare il richiedente sulle prestazioni sociali oggetto della legge;
-compilare la richiesta di prestazioni o di revisione periodica con il richiedente e ricevere la
-39
+a) informare il richiedente sulle prestazioni sociali oggetto della legge;
+b) compilare la richiesta di prestazioni o di revisione periodica con il richiedente e ricevere la
+40
 stessa;
 c) determinare l’unità di riferimento e il reddito disponibile residuale;
 d) trasmettere la richiesta all’organo competente per la decisione.
@@ -478,7 +492,7 @@ se i requisiti di legge per ottenere le prestazioni sociali manifestamente non s
 il diritto del richiedente di chiedere una decisione formale all’organo competente in virtù dell’art.
 21.
 c) Ubicazione e comprensori
-40
+41
 1Gli sportelli sono così distribuiti:
 Art. 19
 a
@@ -520,15 +534,23 @@ Mendrisio per i Comuni di Brusino-Arsizio, Castel S. Pietro, Coldrerio, Mendrisi
 Vitale, Stabio;
 a
 Chiasso per i Comuni di Balerna, Breggia (Morbio Superiore), Chiasso, Morbio Inferiore,
-41
+42
 Novazzano, Vacallo.
+40
+
+Lett. modificata dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
+Art. modificato dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396; precedente modifica: BU
+2004, 164.
+41
+
 2Sono inoltre istituiti degli sportelli presso le sedi di Lugano e Locarno dell’Ufficio del patronato e
+
 presso il penitenziario cantonale per l’inoltro delle domande dei loro utenti.
 3L’Ufficio delle borse di studio e dei sussidi funge da sportello per le richieste di aiuto sociale allo
 studio, di assegno di studio e di assegno complementare per il perfezionamento e la
 riqualificazione professionale.
 C. Servizio centrale delle prestazioni sociali
-42
+43
 1Il Servizio centrale delle prestazioni sociali propone al Consiglio di Stato l’emanazione
 Art. 20
 di direttive sull’applicazione della legge. A tale scopo esso si avvale di un comitato di
@@ -537,20 +559,8 @@ per ogni ufficio competente per l’erogazione delle prestazioni sociali interes
 2Il Servizio centrale delle prestazioni sociali ha le seguenti competenze:
 a) emanare istruzioni operative;
 b) coordinare le attività degli organi competenti per l’applicazione della legge;
-39
-
-Lett. modificata dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
-Art. modificato dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396; precedente modifica: BU
-2004, 164.
-41
-Cpv. modificato dal R 20.8.2013; in vigore dal 27.8.2013 - BU 2013, 369; precedente modifica: BU
-2008, 219.
-42
-Art. modificato dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
-40
-
-determinare l’unità di riferimento e il reddito disponibile residuale nei casi dubbi;
-autorizzare la modifica dell’unità di riferimento o del reddito disponibile residuale in caso di
+c) determinare l’unità di riferimento e il reddito disponibile residuale nei casi dubbi;
+d) autorizzare la modifica dell’unità di riferimento o del reddito disponibile residuale in caso di
 contestazione da parte del richiedente o dell’organo competente per la decisione;
 e) consigliare gli organi coinvolti su problemi informatici e procedurali;
 f) fungere da amministratore di sistema dell’applicativo informativo;
@@ -565,9 +575,6 @@ emanare decisioni di non entrata in materia (art. 15 cpv. 3 Reg. Laps).
 3La gestione del Servizio centrale delle prestazioni sociali è attribuita conformemente all’art. 63
 cpv. 4 della Legge federale del 20 dicembre 1946 sull’assicurazione per la vecchiaia e per i
 superstiti alla Cassa cantonale di compensazione AVS/AI/IPG.
-c)
-d)
-
 D. Organi designati dalle leggi speciali
 1L’organo designato dalla legge speciale è competente per l’emanazione della
 Art. 21
@@ -591,3 +598,10 @@ diritto in occasione della revisione periodica o di una revisione straordinaria.
 durata inferiore all’anno non vengono adeguate.
 
 Pubblicato nel BU 2003, 34.
+
+42
+
+Cpv. modificato dal R 20.8.2013; in vigore dal 27.8.2013 - BU 2013, 369; precedente modifica: BU
+2008, 219.
+43
+Art. modificato dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
