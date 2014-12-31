@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "923.12"
 title: "Fischereireglement"
 lang: "de"
-version: "2009-01-01"
-source: "https://zh.odat.ch/cc/923.12-064.html"
+version: "2015-01-01"
+source: "https://zh.odat.ch/cc/923.12-087.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22355"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -26,9 +26,9 @@ verfügt:
 
 <sup>1</sup> Fischereiberechtigungen mit einer Gültigkeitsdauer von mindestens einem Monat dürfen nur an Personen mit einem Sachkundeausweis ausgegeben werden.
 
-<sup>2</sup> An Fischgewässern mit privaten Sonderrechten müssen Inhaber von Jahres- oder Monatsbewilligungen den Sachkundeausweis auf sich tragen.
+<sup>2</sup> Inhaberinnen und Inhaber von Jahres- oder Monatsbewilligungen müssen den Sachkundeausweis bei der Fischereiausübung auf sich tragen.[^4]
 
-<sup>3</sup> Personen, die in den Jahren 2004 bis 2008 nachweislich mindestens eine Fischereibewilligung mit der Gültigkeitsdauer von mindestens einem Monat gelöst haben, werden als sachkundig anerkannt.
+<sup>3</sup> Personen mit einem Übergangs-Sachkundeausweis werden als sachkundig anerkannt.[^4]
 
 <sup>4</sup> Die Einzelheiten zur Anerkennung von Sachkundekursen und Sachkundeausweisen werden durch das Amt für Landschaft und Natur (ALN) geregelt.
 
@@ -38,13 +38,15 @@ Die Fischereiausübung ist nur mit einer gültigen Fischereikarte erlaubt. Auf A
 
 - a. Netzfischerkarte; sie berechtigt die Inhaberin oder den Inhaber zur Ausübung der Fischerei mit den in der Karte angeführten Netzgerätschaften.
 - b. Anglerkarte; sie berechtigt die Inhaberin oder den Inhaber zur Ausübung der Fischerei mit der Rute.
-- c. Gästekarte; die Pächter sind zur Abgabe von Gästekarten von beschränkter Dauer berechtigt. Pro Revier darf mindestens eine Gästekarte bezogen werden. Bei Revieren mit vorgeschriebenen Mindestkartenzahlen dürfen Gästekarten nicht mehr als ein Fünftel aller Anglerkarten ausmachen.
+- c. [^4] Gästekarte; die Pächter sind zur Abgabe von Gästekarten von beschränkter Dauer berechtigt. Pro Revier darf eine Gästekarte bezogen werden. Wenn die vorgeschriebene Mindestzahl von Jahreskarten erreicht ist, können auch mehr Gästekarten bezogen werden.
 - d. Jugendkarte; sie darf an Jugendliche vom Kalenderjahr an, in dem das 10. Altersjahr vollendet wird, bis zum Ende des Kalenderjahrs, in dem das 18. Altersjahr vollendet wird, abgegeben werden.
-- e. Tageskarte; die Pächter sind zur Abgabe von Tageskarten verpflichtet, sofern dies im Pachtvertrag festgehalten ist und wenn gegen die Bewerber keine Ausschlussgründe gemäss § 7 des Fischereigesetzes[^4] vorliegen. Die Tageskarte kostet Fr. 25. Patentausgabestellen können eine Patentausstell-Gebühr von Fr. 5 erheben. Die oder der Revierbevollmächtigte gibt der Fischerei- und Jagdverwaltung (FJV) die mit der Kartenausgabe betraute Stelle bekannt.
+- e. Tageskarte; die Pächter sind zur Abgabe von Tageskarten verpflichtet, sofern dies im Pachtvertrag festgehalten ist und wenn gegen die Bewerber keine Ausschlussgründe gemäss § 7 des Fischereigesetzes[^5] vorliegen. Die Tageskarte kostet Fr. 25. Patentausgabestellen können eine Patentausstell-Gebühr von Fr. 5 erheben. Die oder der Revierbevollmächtigte gibt der Fischerei- und Jagdverwaltung (FJV) die mit der Kartenausgabe betraute Stelle bekannt.
 
-###### § 3 Angelfischereiberechtigungen für Patentgewässer
+###### § 3[^4] Angelfischereiberechtigungen für Patentgewässer
 
-<sup>1</sup> Die in nachstehender Tabelle aufgeführten Patentkategorien und -preise gelten für den zürcherischen Teil des Zürichsees, den Greifensee und den Pfäffikersee. Im Dreiseen-Jahrespatent ist das Zürichsee+-Zusatzpatent inbegriffen, das zur Fischerei im sanktgallischen und schwyzerischen Teil des Zürichsees berechtigt.
+<sup>1</sup> Die in nachstehender Tabelle aufgeführten Patentkategorien und -preise gelten für den zürcherischen Teil des Zürichsees, den Greifensee und den Pfäffikersee. Im Dreiseen-Jahrespatent ist das Zürichsee<sup>+</sup>
+
+- Zusatzpatent inbegriffen, das zur Fischerei im st. gallischen und schwyzerischen Teil des Zürichsees berechtigt.
 
 |  | Nur ein See |  | Alle drei Seen 1 Jahr |
 |---|---|---|---|
@@ -52,19 +54,21 @@ Die Fischereiausübung ist nur mit einer gültigen Fischereikarte erlaubt. Auf A
 | Kategorie | Fr. | Fr. | Fr. |
 | Boot (Personen über 16 Jahre<sup>1</sup>) | 230 | 25 | 300 |
 | Boot (Personen von 10 bis 16 Jahren<sup>1, 2</sup>) | 70 | 10 | 140 |
-| Bootsgast-Zusatzpatent<sup>3</sup> | 50 |  | 50 |
+| Gast-Zusatzpatent<sup>3</sup> | 50 |  | 50 |
 | Ufer (Personen über 16 Jahre) | 90 |  | 140 |
 | Ufer (Personen von 10 bis 16 Jahren<sup>2</sup>) | 30 |  | 50 |
 
 <sup>1</sup> Bootspatente berechtigen auch zur patentpflichtigen Uferfischerei.
 
-<sup>2</sup> Patente zum reduzierten Tarif können vom Kalenderjahr an, in dem das 10.Alterjahr vollendet wird, bis zum Ende des Kalenderjahrs, in dem das 16. Altersjahr vollendet wird, bezogen werden.
+<sup>2</sup> Patente zum reduzierten Tarif können vom Kalenderjahr an, in dem das 10. Altersjahr vollendet wird, bis zum Ende des Kalenderjahrs, in dem das 16. Altersjahr vollendet wird, bezogen werden.
 
-<sup>3</sup> Mit dem Bootsgast-Zusatzpatent können Bootspatentinhaber ohne Verwendung von zusätzlichen Gerätschaften und bei gleich bleibenden Tagesfanglimiten eine Gastperson im Boot mitfischen lassen. Alle gefangenen Fische müssen in die Fangstatistik des Patentinhabers eingetragen werden.
+<sup>3</sup> Mit dem Gast-Zusatzpatent können Patentinhaber ohne Verwendung von zusätzlichen Gerätschaften und bei gleichbleibenden Tagesfanglimiten eine Gastperson vom Ufer aus oder im selben Boot mitfischen lassen. Alle gefangenen Fische müssen in die Fangstatistik des Patentinhabers eingetragen werden. Bei der Uferfischerei darf die Gastperson maximal in Wurfweite vom Patentinhaber entfernt fischen. Das Gast-Zusatzpatent gilt für Dreiseen-Patentinhaber nicht auf dem Hoheitsgebiet der Kantone Schwyz und St. Gallen.
 
 <sup>2</sup> Patentausgabestellen können eine Patentausstell-Gebühr von Fr. 5 erheben.
 
 <sup>3</sup> Die FJV kann an Personen, welche die Fischereiaufsicht ausüben, unentgeltlich ein Fischerei-Jahrespatent abgeben.
+
+<sup>4</sup> Jahrespatente gelten für ein Kalenderjahr.
 
 ###### § 4 Pauschalbewilligungen für die Angelfischerei
 
@@ -72,9 +76,9 @@ Die Fischereiausübung ist nur mit einer gültigen Fischereikarte erlaubt. Auf A
 
 <sup>2</sup> Die Gebühr für eine Pauschalbewilligung beträgt Fr. 100, für Jungfischeranlässe Fr. 30.
 
-###### § 5 Duplikate
+###### § 5[^4] Duplikate
 
-Die Gebühr für Duplikate von verloren gegangenen Patenten, Karten und Fangstatistiken beträgt Fr. 20.
+Die Gebühr für Duplikate von verloren gegangenen Patenten, Karten und Fangstatistiken beträgt Fr. 30.
 
 ###### § 6 Krebsfang
 
@@ -94,7 +98,7 @@ Die Gebühr für Duplikate von verloren gegangenen Patenten, Karten und Fangstat
 
 ###### § 8 MithilfeRegelung
 
-<sup>1</sup> Zur Mithilfe bei der Angelfischerei ohne besondere Gastkarte, ohne zusätzliche Geräte und unter Beibehaltung der Tagesfanglimite des Bewilligungsinhabers dürfen nur Personen unter 14 Jahren zugezogen werden. Diese Mithilferegelung gilt nur für die Pachtgewässer sowie für die Bootsfischerei auf den Patentgewässern. Für Revierpächter gilt zusätzlich die Regelung nach § 16 des Fischereigesetzes[^4].
+<sup>1</sup> Zur Mithilfe bei der Angelfischerei ohne besondere Gastkarte, ohne zusätzliche Geräte und unter Beibehaltung der Tagesfanglimite des Bewilligungsinhabers dürfen nur Personen unter 14 Jahren zugezogen werden. Diese Mithilferegelung gilt nur für die Pachtgewässer sowie für die Bootsfischerei auf den Patentgewässern. Für Revierpächter gilt zusätzlich die Regelung nach § 16 des Fischereigesetzes[^5].
 
 <sup>2</sup> Von der Hilfsperson gefangene Fische müssen in der Fangstatistik des Bewilligungsinhabers eingetragen werden.
 
@@ -106,8 +110,8 @@ Die Gebühr für Duplikate von verloren gegangenen Patenten, Karten und Fangstat
 
 Es sind folgende Geräte und Hilfsmittel erlaubt (gilt nicht für den Zürichsee):
 
-- a. ein Köder pro Schnur/Zügel oder Rute (Ausnahme: Hegene),
-- b. die Hegene mit höchstens fünf Ködern (ohne natürliche Köderfische) mit Einfachhaken,
+- a. [^4] ein Köder pro Schnur/Zügel oder Rute; vorbehalten bleiben die Hegene sowie § 23 Abs. 1,
+- b. [^4] die Hegene mit höchstens fünf künstlichen Ködern mit je einem Einfachhaken, die mit Maden bestückt sein dürfen,
 - c. höchstens drei Einzel-, Zwillings- oder Drillingshaken pro Köder,
 - d. Angelhaken ohne Widerhaken; § 19 bleibt vorbehalten,
 - e. Feumer (Kescher),
@@ -121,25 +125,21 @@ Angelfischer haben von ausgelegten Netzen einen Mindestabstand von 50 Metern ein
 
 ###### § 11 Bootsfischerei
 
-Die Bootsfischerei ist nur von immatrikulierten Booten aus erlaubt.
+<sup>1</sup> Die Bootsfischerei ist nur von immatrikulierten Booten aus erlaubt.
 
-###### § 12 Köderfische
+<sup>2</sup> Die Fischereiausübung aus mit Ruderschlägen oder laufendem Motor bewegten Booten gilt als Schleppangelfischerei.[^6]
+
+###### § 12[^4] Köderfische
 
 <sup>1</sup> Es dürfen nur tote Köderfische verwendet werden.
 
-<sup>2</sup> Im Greifen-, Pfäffiker- und Türlersee sowie in vom ALN besonders bezeichneten Kleingewässern mit einer Fläche bis 30 ha dürfen an der Mundregion befestigte lebende Köderfische verwendet werden. Im Greifen-, Pfäffiker- und Türlersee dürfen lebende Köderfische nur in der Uferregion bis zur 7-Meter-Tiefenlinie verwendet werden.
+<sup>2</sup> Im Gewässer, für das eine Fischereibewilligung vorliegt, dürfen Bewilligungsinhaberinnen und -inhaber Köderfische für den Eigenbedarf zusätzlich zur Rute auch von Hand, mit einem Aquarienkescher, einer Köderfischflasche oder mit einer Köderfischreuse fangen.
 
-<sup>3</sup> Die Schleppfischerei mit lebenden Köderfischen ist nicht erlaubt.
-
-<sup>4</sup> Im Gewässer, für das eine Fischereibewilligung vorliegt, dürfen Bewilligungsinhaber Köderfische für den Eigenbedarf zusätzlich zur Rute auch von Hand, mit einem Aquarienkescher, einer Köderfischflasche, einer Köderfischreuse oder einem Senknetz mit höchstens 1 m² Netzfläche fangen.
-
-###### § 13 Fischfangstatistik
+###### § 13[^4] Fischfangstatistik
 
 <sup>1</sup> Die Fischereiberechtigten sind verpflichtet, die Fischfangstatistik entsprechend den Weisungen wahrheitsgetreu zu führen und termingerecht abzugeben. Bei Pacht- und Privatrevieren werden die Statistiken durch die Pächter bzw. durch die Fischereirechtsinhaber gesammelt und ausgewertet. Die so zusammengezogenen Fangzahlen sind an die FJV zu übermitteln.
 
-<sup>2</sup> Ohne Abgabe der Fischfangstatistiken werden keine neuen Bewilligungen für die Patent- und Pachtgewässer ausgestellt.
-
-<sup>3</sup> Für verspätet eingereichte Fangstatistiken wird eine Umtriebsgebühr von Fr. 30 verrechnet.
+<sup>2</sup> Für verspätet oder nicht eingereichte Fangstatistiken wird eine Umtriebsgebühr von Fr. 30 verrechnet.
 
 ###### § 14 Geschützte Fischarten
 
@@ -200,11 +200,13 @@ Es gelten folgende Fangmindestmasse, von der Kopf- bis zur Schwanzspitze gemesse
 
 Gewässer mit gemischten Fischbeständen (Reviere G) sind: Rhein, Thur, Glatt, Limmat, Schanzengraben, Sihl von Sihlbrugg an abwärts, Lorze sowie weitere vom ALN im Pachtvertrag und Revierverzeichnis bezeichnete Gewässer.
 
-###### § 23 Angelfischerei
+###### § 23[^4] Angelfischerei
 
-<sup>1</sup> Die Angelfischerei darf mit einer einzigen Angelrute und einem Köder vom Ufer oder vom Boot ausgeübt werden, sofern nicht andere Vorschriften das Befahren des Gewässers mit Booten verbieten. In Fliessgewässern ist das Waten erlaubt.
+<sup>1</sup> Die Angelfischerei darf mit einer einzigen Angelrute und einem Köder vom Ufer oder vom Boot ausgeübt werden, sofern nicht andere Vorschriften das Befahren des Gewässers mit Booten verbieten. Bei Verwendung von künstlichen Fliegen und Nymphen dürfen zwei Köder gefischt werden.
 
-<sup>2</sup> In Rhein und Limmat ist die Fischerei mit zwei Ruten und je einem Köder gestattet.
+<sup>2</sup> Im Rhein und in der Limmat ist die Fischerei mit zwei Ruten gestattet.
+
+<sup>3</sup> In Fliessgewässern ist das Waten nur mit Schuhwerk ohne Filzsohlen erlaubt.
 
 ###### § 24 Fangausübung in Forellengewässern
 
@@ -227,21 +229,21 @@ Es gelten folgende Schonzeiten
 | Edelkrebs | 1. Oktober bis 15. Juli |
 | Steinkrebs | 1. Oktober bis 31. Juli |
 
-###### § 27 Fangmindestmasse
+###### § 27[^4] Fangmindestmasse
 
 Je nach Revierkategorie gelten folgende Fangmindestmasse (in cm), von der Kopf- bis zur Schwanzspitze, bei Krebsen vom Stirnschnabel bis zum Schwanzende gemessen:
 
 |  | G-Reviere | F-Reviere | B-Reviere | Rhein |
 |---|---|---|---|---|
-| Forellen | 28 | 25 | 22 | 28 |
-| Äsche | 35 | 35 | 35 | 30 |
-| Felchen | 25 | 25 | 25 | 25 |
+| Forelle | 28 | 25 | 22 | 35 |
+| Äsche | 35 | 35 | 35 | 35 |
+| Felche | 25 | 25 | 25 | 25 |
 | Hecht | 45 |  |  | 45 |
 | Zander |  |  |  | 40 |
 | Egli |  |  |  | 15 |
 | Barbe |  |  |  | 30 |
 | Schleie |  |  |  | 25 |
-| Aal |  |  |  | 35 |
+| Aal |  |  |  | 50 |
 | Edelkrebs | 12 | 12 | 12 | 12 |
 | Steinkrebs | 9 | 9 | 9 | 9 |
 
@@ -263,7 +265,7 @@ Für den Zürichsee gelten die besonderen Ausführungsbestimmungen über die Fis
 
 <sup>2</sup> Netze werden in nassem Zustand gemessen. Bei der Messung werden sie bis zur Streckung angespannt, dürfen dabei aber nicht gedehnt werden.
 
-<sup>3</sup> Die Maschenweiten fabrikneuer Kunstfasernetze bis 0,30 mm Faden oder 800 dtex (= g/10 000 m Garn) Garnstärke dürfen nach mindestens 24-stündiger Wässerung die Mindestmasse nicht unterschreiten, wenn senkrecht fünf Maschen und seitlich, je nach Fadenstärke, die nachstehende Anzahl von Maschen mit einem Zuggewicht von 300 g angespannt werden:
+<sup>3</sup> Die Maschenweiten fabrikneuer Kunstfasernetze bis 0,30 mm Faden oder 800 dtex (= g/10000 m Garn) Garnstärke dürfen nach mindestens 24-stündiger Wässerung die Mindestmasse nicht unterschreiten, wenn senkrecht fünf Maschen und seitlich, je nach Fadenstärke, die nachstehende Anzahl von Maschen mit einem Zuggewicht von 300 g angespannt werden:
 
 | Fadenstärke | Anzahl der seitlich einzuspannenden Maschen |
 |---|---|
@@ -291,4 +293,6 @@ Veröffentlichung in der Gesetzessammlung.
 [^1]: OS 64, 57. Vom UVEK genehmigt am 3. Dezember 2008.
 [^2]: LS 923.11.
 [^3]: LS 923.721.
-[^4]: LS 923.1.
+[^4]: Fassung gemäss Vfg. vom 21. Oktober 2014 (OS 69, 503; ABl 2014-10-24). In Kraft seit 1. Januar 2015.
+[^5]: LS 923.1.
+[^6]: Eingefügt durch Vfg. vom 21. Oktober 2014 (OS 69, 503; ABl 2014-10-24). In Kraft seit 1. Januar 2015.
