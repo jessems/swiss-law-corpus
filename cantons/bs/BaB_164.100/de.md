@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "BaB 164.100"
 title: "Ordnung betreffend Entlöhnung der Mitarbeiterinnen und Mitarbeiter der Bürgergemeinde der Stadt Basel"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/22119/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/22120/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5048"
 format: "pdf"
 ---
@@ -16,11 +16,11 @@ Lohnordnung
 Ordnung betreffend Entlöhnung der Mitarbeiterinnen und
 Mitarbeiter der Bürgergemeinde der Stadt Basel
 (Lohnordnung)
-Vom 2. April 1996 (Stand 1. Januar 2013)
+Vom 2. April 1996 (Stand 1. Januar 2015)
 Der Bürgergemeinderat der Stadt Basel
-erlässt, gestützt auf § 9 Abs. 1 Ziff. 6 des Gemeindegesetzes vom
-17. Oktober 1984 1) und § 11 Abs. 1 Ziff. 7 der Gemeindeordnung der
-Bürgergemeinde der Stadt Basel vom 22. Oktober 1985 2), die folgende Ordnung:
+erlässt, gestützt auf § 9 Abs. 1 Ziff. 6 des Gemeindegesetzes vom 17.
+Oktober 1984 1) und § 11 Abs. 1 Ziff. 7 der Gemeindeordnung der Bürgergemeinde der Stadt Basel vom 22. Oktober 1985 2), die folgende
+Ordnung:
 § 1. 3)
 
 Geltungsbereich
@@ -43,7 +43,8 @@ verschiedenen organisatorischen Stufen. 4)
 Es besteht aus den sieben Lohnbereichen gemäss Anhang zu dieser
 Ordnung sowie einem Einreihungsschema mit Musterfunktionen.
 3
-Der Bürgerrat stellt das Einreihungsschema auf, indem er die erforderliche Anzahl Musterfunktionen bestimmt, diese nach Aufgabenbereich und Anforderungsprofil systematisch und vergleichend beschreibt und unter Berücksichtigung des Arbeitsmarktes, den Lohnbereichen zuteilt. Ausserdem schafft er weitere notwendige Grundlagen zur einheitlichen Umsetzung des Lohnsystems. 5)
+Der Bürgerrat stellt das Einreihungsschema auf, indem er die erforderliche Anzahl Musterfunktionen bestimmt, diese nach Aufgabenbereich und Anforderungsprofil systematisch und vergleichend beschreibt und unter Berücksichtigung des Arbeitsmarktes, den Lohnbereichen zuteilt. Ausserdem schafft er weitere notwendige Grundlagen
+zur einheitlichen Umsetzung des Lohnsystems. 5)
 1
 
 § 3. 6)
@@ -86,9 +87,9 @@ zutreffenden Musterfunktion liegt.
 
 Entwicklung der gesamten Lohnsumme
 
-Alljährlich bestimmt der Bürgergemeinderat, auf Antrag des Bürgerrats, als Teil der Beschlüsse über das Budget, den Betrag, um den
-im nächsten Jahr die Gesamtlohnsumme gegenüber dem laufenden
-Jahr verändert wird.
+Alljährlich bestimmt der Bürgergemeinderat, auf Antrag des Bürgerrats, als Teil der Beschlüsse über das Budget, den Betrag, um den im
+nächsten Jahr die Gesamtlohnsumme gegenüber dem laufenden Jahr
+verändert wird.
 2
 Dabei werden die Entwicklung der Lebenshaltungskosten und die
 Situation auf dem Arbeitsmarkt sowie die Lohnentwicklung bei anderen Körperschaften, Institutionen und Unternehmungen, die mit der
@@ -105,7 +106,8 @@ Ferner kann der Bürgergemeinderat eine einmalige Auszahlung eines Geldbetrages 
 Lohnanpassungen
 
 Den für eine generelle Lohnanpassung bestimmten Teilbetrag verwendet der Bürgerrat für eine gleichmässige prozentuale Erhöhung
-der Löhne, gegebenenfalls differenziert nach der absoluten Lohnhöhe. Ob diese Anpassungen lohnbereichsrelevant sind oder nicht, entscheidet der Bürgergemeinderat.
+der Löhne, gegebenenfalls differenziert nach der absoluten Lohnhöhe.
+Ob diese Anpassungen lohnbereichsrelevant sind oder nicht, entscheidet der Bürgergemeinderat.
 2
 Der andere Teilbetrag steht für individuelle Lohnanpassungen zur
 Verfügung, die insbesondere aufgrund von Leistung und Erfahrung
@@ -153,9 +155,10 @@ Einzelheiten, wie der Anspruch von Teilzeitbeschäftigten und Alleinerziehenden,
 
 Unterhaltszulage
 
-Mitarbeiterinnen und Mitarbeitern, die nach dieser Ordnung oder
-im Zusammenhang mit einem Anspruch auf Alimente Familienzulagen beziehen, steht eine Unterhaltszulage zu, deren Höhe von der
-Anzahl der Familienzulagen abhängt. 13)
+Mitarbeiterinnen und Mitarbeitern, die nach dieser Ordnung oder im
+Zusammenhang mit einem Anspruch auf Alimente Familienzulagen
+beziehen, steht eine Unterhaltszulage zu, deren Höhe von der Anzahl
+der Familienzulagen abhängt. 13)
 2
 Ebenfalls Anspruch auf eine Unterhaltszulage haben Mitarbeiterinnen und Mitarbeiter, wenn sie im Sinne von Art. 328 ZGB für den
 Unterhalt von Blutsverwandten aufkommen, mit denen sie im gleichen Haushalt leben.
@@ -194,8 +197,7 @@ Amtswohnung
 13)
 § 9 Abs. 1 in der Fassung des BGB vom 16. 9. 2008 (wirksam seit 1. 1. 2009).
 14)
-§ 10 Abs. 2 in der Fassung des BGB vom 13. 12. 2011 (wirksam seit 1. 1.
-2012).
+§ 10 Abs. 2 in der Fassung des BGB vom 13. 12. 2011 (wirksam seit 1. 1. 2012).
 15)
 § 11 Titel in der Fassung des BGB vom 16. 9. 2008 (wirksam seit 1. 1. 2009).
 16)
@@ -222,17 +224,16 @@ allfällige Familienangehörige sowie Mitbewohnerinnen und Mitbewohner zu entric
 
 Vergütung von Spesen
 
-Mitarbeiterinnen und Mitarbeiter, welche im Rahmen ihrer Tätigkeit funktionsbedingte Auslagen haben, erhalten diese im Sinne einer
-vollen oder teilweisen Spesen-beziehungsweise Kostenvergütung zurückerstattet. Der Bürgerrat kann im Einzelnen Bestimmungen dazu
-erlassen.
+Mitarbeiterinnen und Mitarbeiter, welche im Rahmen ihrer Tätigkeit
+funktionsbedingte Auslagen haben, erhalten diese im Sinne einer vollen oder teilweisen Spesen-beziehungsweise Kostenvergütung zurückerstattet. Der Bürgerrat kann im Einzelnen Bestimmungen dazu erlassen.
 1
 
 § 14. 18)
 
 Weitere Einkünfte aufgrund des Anstellungsverhältnisses
 
-Werden Mitarbeiterinnen oder Mitarbeiter durch den Arbeitgeber
-in Behörden, Kommissionen oder Institutionen delegiert, so haben sie
+Werden Mitarbeiterinnen oder Mitarbeiter durch den Arbeitgeber in
+Behörden, Kommissionen oder Institutionen delegiert, so haben sie
 die ihnen dafür zukommenden Vergütungen der Anstellungsbehörde
 zu deklarieren. Sofern für diese Aufgaben Arbeitszeit beansprucht
 wird, kann die Anstellungsbehörde die Vergütungen ganz oder teilweise einfordern.
@@ -242,7 +243,8 @@ wird, kann die Anstellungsbehörde die Vergütungen ganz oder teilweise einforde
 
 Dienstjubiläen
 
-Jeweils nach Vollendung des fünften und je weiterer fünf Dienstjahre wird ein Jubiläumsgeschenk in Form von Geld ausgerichtet.
+Jeweils nach Vollendung des fünften und je weiterer fünf Dienstjahre
+wird ein Jubiläumsgeschenk in Form von Geld ausgerichtet.
 1
 
 § 16.
@@ -282,7 +284,8 @@ Lohnordnung
 
 Weiterzahlung des Lohnes im Todesfall
 
-Den nächsten Angehörigen, an deren Lebensunterhalt die verstorbene Mitarbeiterin oder der verstorbene Mitarbeiter wesentlich beigetragen hat, wird bis Ende des dritten dem Todestag folgenden Monats der Lohn im Umfang des bisherigen Lohnes weiter ausgerichtet. 22)
+Den nächsten Angehörigen, an deren Lebensunterhalt die verstorbene Mitarbeiterin oder der verstorbene Mitarbeiter wesentlich beigetragen hat, wird bis Ende des dritten dem Todestag folgenden Monats
+der Lohn im Umfang des bisherigen Lohnes weiter ausgerichtet. 22)
 2
 In besonderen Fällen kann der Bürgerrat die Weiterzahlung um
 höchstens drei Monate verlängern.
@@ -296,9 +299,9 @@ Lebensunterhalt nicht beigetragen hat.
 
 Sozialpartnerschaftliche Begutachtungskommission
 
-Die paritätisch zusammengesetzte Begutachtungskommission begutachtet zuhanden des Bürgerrates alle grundsätzlichen Fragen der
-Ausgestaltung und Handhabung des Lohnsystems sowie von Vorschlägen zur Änderung der Lohnordnung und zum Erlass und zur
-Änderung der zugehörigen Ausführungsbestimmungen.
+Die paritätisch zusammengesetzte Begutachtungskommission begutachtet zuhanden des Bürgerrates alle grundsätzlichen Fragen der Ausgestaltung und Handhabung des Lohnsystems sowie von Vorschlägen
+zur Änderung der Lohnordnung und zum Erlass und zur Änderung
+der zugehörigen Ausführungsbestimmungen.
 1
 
 § 19. 24)
@@ -313,7 +316,8 @@ Richtlinien oder Einzelbeschlüssen.
 
 Überführung
 
-Der Bürgerrat trifft alle erforderlichen Anordnungen zur Umsetzung von geänderten Bestimmungen.
+Der Bürgerrat trifft alle erforderlichen Anordnungen zur Umsetzung
+von geänderten Bestimmungen.
 1
 
 § 21. 26)
@@ -325,8 +329,8 @@ Besitzstand
 Rechtskraft und Wirksamkeit
 
 Diese Ordnung ist zu publizieren; sie unterliegt dem Referendum
-und wird nach Eintritt der Rechtskraft rückwirkend per 1. Januar
-1996 wirksam. 27)
+und wird nach Eintritt der Rechtskraft rückwirkend per 1. Januar 1996
+wirksam. 27)
 1
 
 § 23.
@@ -361,7 +365,7 @@ BaB 164.100
 Anhang 1 )
 
 Aktuelle Lohnbereiche:
-Jahreslöhne 2013
+Jahreslöhne 2015
 (inkl. 13. Monatslohn)
 Lohnbereich 1
 Lohnbereich 2
@@ -374,38 +378,38 @@ Lohnbereich 7
 1)
 
 a
-41’200 –
-47’739 –
-58’500 –
-69’418 –
-87’921 –
-109’634 –
-145’000 –
+41’612 –
+48’216 –
+59’085 –
+70’112 –
+88’800 –
+110’730 –
+146’450 –
 
 b
-62’036
-75’000
-91’000
-115’000
-150’000
-185’000
-250’000
+62’656
+75’750
+91’910
+116’150
+151’500
+186’850
+252’500
 
-47’485 –
-57’951 –
-68’844 –
-85’195 –
-108’293 –
-135’367 –
-185’000 –
+47’960 –
+58’531 –
+69’532 –
+86’047 –
+109’376 –
+136’721 –
+186’850 –
 
-71’992
-83’224
-105’000
-130’000
-159’223
-210’000
-280’000
+72’712
+84’056
+106’050
+131’300
+160’815
+212’100
+282’800
 
-Anhang in der Fassung des BGB vom 11. 12. 2012 (wirksam seit 1. 1. 2013).
+Anhang in der Fassung des BGB vom 9. 12. 2014 (wirksam seit 1. 1. 2015).
 1
