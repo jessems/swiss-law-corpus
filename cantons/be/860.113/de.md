@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.113"
 title: "Verordnung über die Angebote zur sozialen Integration"
 lang: "de"
-version: "2014-08-01"
-source: "https://www.lexfind.ch/tolv/102590/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/102597/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19855"
 format: "pdf"
 ---
@@ -568,7 +568,7 @@ Anhebung der Gehälter anpassen.
 Art. 35
 Grundsatz
 Zum Lastenausgleich zugelassen sind die anrechenbaren Beiträge der Gemeinde an die
-Leistungserbringer abzüglich eines Selbstbehalts gemäss Artikel 42[Gemeint ist Artikel 41] .
+Leistungserbringer abzüglich eines Selbstbehalts gemäss Artikel 42 [Gemeint ist Artikel 41] .
 Art. 36
 Anrechenbare Beiträge
 Die anrechenbaren Beiträge berechnen sich wie folgt:
@@ -596,14 +596,14 @@ Normkosten
 besetzten Betreuungsplätze oder Betreuungsstunden.
 2 Die Normkosten für die Betreuung je Kind und Stunde betragen bei maximal neun Stunden pro Tag und
 
-240 Tagen pro Jahr [Absatz 2 Fassung vom 3. 3. 2014]
+240 Tagen pro Jahr [Absatz 2 Fassung vom 27. 4. 2015]
 a
 
-in Kindertagesstätten 11.65 Franken und
+in Kindertagesstätten 11.79 Franken und
 
 b
 
-in Tagesfamilien 8.96 Franken.
+in Tagesfamilien 9.07 Franken.
 
 3 Die vollen Normkosten können nur geltend gemacht werden, sofern das Angebot bei Kindertagesstätten
 
@@ -837,7 +837,7 @@ Höchstbetrag der anrechenbaren Beiträge
 
 a
 
-einem Grundbetrag von 75.75 Franken [Fassung vom 3. 3. 2014] multipliziert mit der Anzahl
+einem Grundbetrag von 76.66 Franken [Fassung vom 27. 4. 2015] multipliziert mit der Anzahl
 Kinder und Jugendliche bis zum vollendeten zwanzigsten Altersjahr des entsprechenden
 Einzugsgebiets,
 
@@ -930,3 +930,5 @@ BAG 12–32, in Kraft am 1. 1. 2012 bzw. 1. 8. 2012 (Art. 25 und Art. 29)
 BAG 12–76, in Kraft am 1. 8. 2012
 3.3.2014 V
 BAG 14–33, in Kraft am 1. 1. 2014 bzw. 1. 8. 2014 (Art. 25 und Art. 29)
+27.4.2015 V
+BAG 15–38, in Kraft am 1. 1. 2015
