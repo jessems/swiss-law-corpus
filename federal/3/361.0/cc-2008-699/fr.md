@@ -4,8 +4,8 @@ sr: "361.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/699"
 title: "Ordonnance du 15 octobre 2008 sur le système de recherches informatisées de police (Ordonnance RIPOL)"
 lang: "fr"
-version: "2011-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/699/20110401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-699-20110401-fr-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/699/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-699-20150101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur le système de recherches informatisées de police
 361.0
 
 (Ordonnance RIPOL)
-du 15 octobre 2008 (Etat le 1er janvier 2010)
+du 15 octobre 2008 (Etat le 1er janvier 2015)
 
 Le Conseil fédéral suisse,
 vu l’art. 19 de la loi fédérale du 13 juin 2008 sur les systèmes d’information de
@@ -89,8 +89,8 @@ RS 361
 Coordination et prestation de service de la police
 
 Section 2
-Tâches d’inscription, d’annonce et de collaboration des autorités
-concernées
+Tâches d’inscription, d’annonce et de collaboration
+des autorités concernées
 Art. 3
 
 Autorités autorisées à annoncer et à introduire des signalements
@@ -110,8 +110,8 @@ de la justice, aux fins énoncées à l’art. 15, al. 1, let. a et g, LSIP;
 
 c.
 
-l’Office fédéral des migrations, aux fins énoncées à l’art. 15, al. 1, let. d,
-LSIP;
+le Secrétariat d’Etat aux migrations2, aux fins énoncées à l’art. 15, al. 1,
+let. d, LSIP;
 
 d.
 
@@ -136,7 +136,7 @@ h.
 
 l’autorité centrale chargée de la lutte contre les enlèvements internationaux
 d’enfants selon la Convention du 25 octobre 1980 sur les aspects civils de
-l’enlèvement international d’enfants2 de l’Office fédéral de la justice, pour
+l’enlèvement international d’enfants3 de l’Office fédéral de la justice, pour
 accomplir les tâches prévues à l’art. 15, al. 1, let. c et h, LSIP;
 
 i
@@ -154,6 +154,8 @@ introduire directement des signalements dans le système:
 
 2
 
+3
+
 2
 
 a.
@@ -166,15 +168,18 @@ b.
 
 le Ministère public de la Confédération, dans le cadre de ses compétences en
 matière de répression de crimes et de délits internationaux, et en matière de
-poursuite d’infractions relevant de la juridiction fédérale conformément à
-l’art. 15, al. 1, let. a, LSIP;
 
+La désignation de l’unité administrative a été adaptée au 1er janv. 2015 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+été tenu compte de cette mod. dans tout le texte.
 RS 0.211.230.02
 
 361.0
 
 O RIPOL
 
+poursuite d’infractions relevant de la juridiction fédérale conformément à
+l’art. 15, al. 1, let. a, LSIP;
 c.
 
 l’Office fédéral de la justice, à des fins d’entraide judiciaire internationale et
@@ -183,7 +188,7 @@ l’art. 15, al. 1, let. a à c et i, LSIP;
 
 d.
 
-l’Office fédéral des migrations, aux fins énoncées à l’art. 15, al. 1, let. d,
+le Secrétariat d’Etat aux migrations, aux fins énoncées à l’art. 15, al. 1, let. d,
 LSIP;
 
 e.
@@ -208,9 +213,6 @@ Autorités bénéficiant de droits d’accès
 
 Dans l’accomplissement de leurs tâches légales, les autorités suivantes peuvent
 consulter des données directement (en ligne):
-
-3
-
 a.
 
 fedpol, le Ministère public de la Confédération, l’Administration fédérale
@@ -222,6 +224,10 @@ les représentations suisses à l’étranger assumant des tâches consulaires, 
 ce qui concerne les signalements de personnes ainsi que les infractions non
 élucidées, y compris la recherche d’objets;
 
+bbis.4la Direction consulaire, en ce qui concerne les signalements de personnes;
+
+4
+
 c.
 
 l’Office fédéral de la justice, le Service des recours du Département fédéral
@@ -230,7 +236,7 @@ concerne les signalements de personnes;
 
 d.
 
-l’Office fédéral des migrations;
+le Secrétariat d’Etat aux migrations;
 
 e.
 
@@ -242,6 +248,16 @@ f.
 
 les offices de la circulation routière, en ce qui concerne les véhicules;
 
+Introduite par le ch. I 4 de l’O du 5 nov. 2014 (Transfert de l’unité «Aide sociale aux
+Suisses de l’étranger» du DFJP au DFAE), en vigueur depuis le 1er janv. 2015
+(RO 2014 3789).
+
+3
+
+361.0
+
+Coordination et prestation de service de la police
+
 g.
 
 le Secrétariat général d’Interpol et les bureaux nationaux d’Interpol, en ce
@@ -251,22 +267,14 @@ se rapportant à des personnes;
 h.
 
 les autorités fédérales qui effectuent les contrôles de sécurité relatifs aux
-personnes visés à l’art. 2, al. 4, let. c, de la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure3;
-
-RS 120
-
-3
-
-361.0
-
-Coordination et prestation de service de la police
+personnes visés à l’art. 2, al. 4, let. c, de la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure5;
 
 i.
 
 les autorités d’établissement selon la loi du 22 juin 2001 sur les documents
-d’identité4, afin de déterminer d’éventuels motifs de refus;
+d’identité6, afin de déterminer d’éventuels motifs de refus;
 
-j.5
+j.7
 
 le Service de renseignement de la Confédération (SRC), pour la recherche
 du lieu de séjour de personnes et la recherche de véhicules, en vertu de la loi
@@ -301,7 +309,7 @@ Accès aux données
 
 droits d’accès des utilisateurs. Les mises en garde (alarmes) au sens de l’art. 12,
 al. 1, ne peuvent être consultées que par fedpol, les autorités de police, les organes
-de surveillance des frontières, le SRC et les services douaniers.6
+de surveillance des frontières, le SRC et les services douaniers.8
 
 Section 4
 
@@ -315,13 +323,25 @@ Communication des données figurant dans le RIPOL
 
 suisse des signalements de personnes» ainsi que le «Bulletin des avis de recherches
 RIPOL».
-2 Ces données peuvent être remises aux autorités suivantes en vue de l’accomplissement de leurs tâches légales au sens de l’art. 15 LSIP, ou de l’exécution d’obligations internationales:
-
-4
 5
 6
+7
+8
 
 4
+
+RS 120
+RS 143.1
+Nouvelle teneur selon le ch. II 15 de l’annexe 4 à l’O du 4 déc. 2009 sur le Service de
+renseignement de la Confédération, en vigueur depuis le 1er janv. 2010 (RO 2009 6937).
+Nouvelle teneur selon le ch. II 15 de l’annexe 4 à l’O du 4 déc. 2009 sur le Service de
+renseignement de la Confédération, en vigueur depuis le 1er janv. 2010 (RO 2009 6937).
+
+361.0
+
+O RIPOL
+
+2 Ces données peuvent être remises aux autorités suivantes en vue de l’accomplissement de leurs tâches légales au sens de l’art. 15 LSIP, ou de l’exécution d’obligations internationales:
 
 a.
 
@@ -331,16 +351,6 @@ b.
 
 les organes de surveillance des frontières et services douaniers bénéficiant
 d’un accès aux données;
-
-RS 143.1
-Nouvelle teneur selon le ch. II 15 de l'annexe 4 à l'O du 4 déc. 2009 sur le Service de
-renseignement de la Confédération, en vigueur depuis le 1er janv. 2010 (RS 121.1).
-Nouvelle teneur selon le ch. II 15 de l'annexe 4 à l'O du 4 déc. 2009 sur le Service de
-renseignement de la Confédération, en vigueur depuis le 1er janv. 2010 (RS 121.1).
-
-361.0
-
-O RIPOL
 
 c.
 
@@ -363,7 +373,7 @@ celles-ci en ont besoin pour accomplir leurs tâches légales.
 
 rant dans le RIPOL à l’Office européen de police (Europol) dans le cadre de la
 coopération en matière de lutte contre la criminalité internationale dans les domaines
-de la criminalité visés à l’art. 3 de l’Accord du 24 septembre 2004 entre la Confédération suisse et l’Office européen de police7.
+de la criminalité visés à l’art. 3 de l’Accord du 24 septembre 2004 entre la Confédération suisse et l’Office européen de police9.
 5 La communication de données doit être assortie d’une remarque précisant que les
 
 renseignements doivent être traités de manière confidentielle et qu’ils ne peuvent
@@ -395,7 +405,7 @@ Contenu de la banque de données concernant des personnes
 
 1 Les données concernant les personnes sont les suivantes:
 
-7
+9
 
 a.
 
@@ -408,6 +418,13 @@ date, lieu, pays de naissance;
 c.
 
 sexe;
+RS 0.362.2
+
+5
+
+361.0
+
+Coordination et prestation de service de la police
 
 d.
 
@@ -428,14 +445,6 @@ conjoint;
 h.
 
 genre de nom;
-
-RS 0.362.2
-
-5
-
-361.0
-
-Coordination et prestation de service de la police
 
 i.
 
@@ -518,6 +527,9 @@ l.
 peine;
 
 m. indices de révocation et de recherche;
+
+6
+
 n.
 
 adresse;
@@ -542,12 +554,13 @@ s.
 
 indices liés à l’ordre de publication.
 
+361.0
+
+O RIPOL
+
 3 La diffusion active des recherches concernant les personnes connues nominalement
 
 contient les données suivantes:
-
-6
-
 a.
 
 no de référence;
@@ -563,10 +576,6 @@ priorité;
 d.
 
 ordre de recherche;
-
-361.0
-
-O RIPOL
 
 e.
 
@@ -669,6 +678,11 @@ couleur;
 f.
 
 motif de la recherche;
+7
+
+361.0
+
+Coordination et prestation de service de la police
 
 g.
 
@@ -693,11 +707,6 @@ date de révocation;
 l.
 
 auteurs (seulement le nombre);
-7
-
-361.0
-
-Coordination et prestation de service de la police
 
 m. date de saisie;
 n.
@@ -776,8 +785,8 @@ indices de recherche.
 
 Art. 11
 
-Banque de données concernant les infractions non élucidées
-et la recherche d’objets
+Banque de données concernant les infractions non élucidées et la
+recherche d’objets
 
 1 L’entité principale «Evénements» contient les données suivantes:
 
@@ -803,6 +812,8 @@ e.
 
 date de la plainte;
 
+O RIPOL
+
 f.
 
 diffusion (nationale ou régionale), traitement, publication;
@@ -827,13 +838,11 @@ k.
 
 alarme;
 
-O RIPOL
-
 l.
 
-361.0
-
 article de loi, prescription, mode opératoire, moyen auxiliaire utilisé;
+
+361.0
 
 m. butin et montant du délit, dégâts, remarque;
 n.
@@ -932,6 +941,11 @@ photo, visage, barbe;
 i.
 
 couleur, nuance et longueur des cheveux;
+9
+
+361.0
+
+Coordination et prestation de service de la police
 
 j.
 
@@ -949,12 +963,8 @@ m. caractéristiques corporelles particulières, partie du corps, position et de
 n.
 
 date et motif de la révocation;
-9
 
-361.0
 o.
-
-Coordination et prestation de service de la police
 
 date et lieu de la découverte.
 
@@ -1023,6 +1033,8 @@ date et lieu de la découverte.
 
 5 L’entité principale «Traces» contient les données suivantes:
 
+10
+
 a.
 
 no de la trace (attribué automatiquement par le système);
@@ -1059,6 +1071,10 @@ i.
 
 archivage, résultat, référence de la semelle, système automatique d’identification des empreintes digitales AFIS (à disposition dans AFIS: oui ou non);
 
+361.0
+
+O RIPOL
+
 j.
 
 grandeur, calibre;
@@ -1072,60 +1088,6 @@ l.
 autre description;
 
 m. date et motif de la révocation.
-
-10
-
-361.0
-
-O RIPOL
-
-6 L’entité principale «Données concernant le véhicule relatives à l’auteur et à la
-
-victime» contient les données suivantes:
-a.
-
-no du véhicule (attribué automatiquement par le système);
-
-b.
-
-date, heure et auteur de la saisie;
-
-c.
-
-détenteur original et détenteur actif des données;
-
-d.
-
-date, heure et responsable de la mutation
-
-e.
-
-traitement;
-
-f.
-
-code du véhicule;
-
-g.
-
-genre de véhicule, marque, type, couleur;
-
-h.
-
-plaque d’immatriculation;
-
-i.
-
-remarque;
-
-j.
-
-date et motif de la révocation;
-
-k.
-
-date et lieu de la découverte.
-
 Art. 12
 
 Mises en garde et indicateurs
@@ -1135,7 +1097,7 @@ Mises en garde et indicateurs
 (art. 9 à 11):
 a.
 
-T
+T pour terroriste;
 
 b.
 
@@ -1143,10 +1105,7 @@ W pour individu armé;
 
 c.
 
-G
-
-pour terroriste;
-pour individu violent;
+G pour individu violent;
 
 d.
 
@@ -1154,9 +1113,7 @@ M pour substance dangereuse;
 
 e.
 
-B
-
-pour trafiquant de stupéfiants;
+B pour trafiquant de stupéfiants;
 
 f.
 
@@ -1172,71 +1129,46 @@ pour risque de suicide;
 
 h.
 
-L
-
-pour maladie mortelle;
+L pour maladie mortelle;
 
 i.
 
-R
-
-pour rayonnement ionisant (radioactivité).
+R pour rayonnement ionisant (radioactivité).
 
 2 Les indicateurs suivants peuvent être apposés sur les signalements de personnes
 
 (art. 9):
 a.
 
-E
-
-pour placer en détention aux fins d’extradition;
+E pour placer en détention aux fins d’extradition;
 
 b.
 
-Ü
-
-pour surveiller discrètement;
+Ü pour surveiller discrètement;
 
 c.
 
-A
-
-pour requérant débouté;
+A pour requérant débouté;
 
 d.
 
-X
-
-pour décision non notifiée;
+X pour décision non notifiée;
 
 e.
 
-V
-
-pour couverture d’assurance;
+V pour couverture d’assurance;
 
 f.
 
-Y
-
-pour conversion des arrêts ou amende;
+Y pour conversion des arrêts ou amende;
 
 g.
 
-Q
-
-pour délit poursuivi sur plainte;
-11
-
-361.0
-
-Coordination et prestation de service de la police
+Q pour délit poursuivi sur plainte;
 
 h.
 
-Z
-
-pour personne disparue, malade, sous tutelle, toxicomane, tombée dans
+Z pour personne disparue, malade, sous tutelle, toxicomane, tombée dans
 la déchéance ou recherchée pour d’autres motifs d’ordre civil (personne
 recherchée «administrativement»);
 
@@ -1245,6 +1177,12 @@ i.
 §
 
 pour annonce télégraphique ou télécopie.
+
+11
+
+361.0
+
+Coordination et prestation de service de la police
 
 Section 6
 
@@ -1298,16 +1236,16 @@ Recherche de véhicules
 
 leur saisie par les autorités cantonales de police. L’autorité requérante peut modifier
 un signalement pendant un mois. Un avis de recherche de véhicule est radié après
+deux mois si l’autorité requérante ne le maintient pas expressément. Lorsque le
+signalement est maintenu, fedpol le contrôle et confirme le caractère définitif de la
+recherche dans le RIPOL.
+2 Fedpol indique dans le Système de gestion des véhicules à moteur de la Confédération (MOFIS) de l’Office fédéral des armes et des services de la logistique les véhicules dont le signalement figure dans le RIPOL.
+
 12
 
 361.0
 
 O RIPOL
-
-deux mois si l’autorité requérante ne le maintient pas expressément. Lorsque le
-signalement est maintenu, fedpol le contrôle et confirme le caractère définitif de la
-recherche dans le RIPOL.
-2 Fedpol indique dans le Système de gestion des véhicules à moteur de la Confédération (MOFIS) de l’Office fédéral des armes et des services de la logistique les véhicules dont le signalement figure dans le RIPOL.
 
 Art. 16
 
@@ -1346,7 +1284,7 @@ Droits des personnes concernées
 1 Les droits des personnes concernées, notamment le droit à la consultation, à la
 
 rectification et à la suppression de données, sont régis par les dispositions de la loi
-fédérale du 19 juin 1992 sur la protection des données8.
+fédérale du 19 juin 1992 sur la protection des données10.
 2 Pour faire valoir ses droits, la personne concernée doit justifier de son identité et
 
 présenter une demande écrite à fedpol ou à une autorité cantonale de police.
@@ -1364,10 +1302,20 @@ tâches consulaires ainsi qu’aux bureaux nationaux d’Interpol se fait sous f
 chiffrée.
 2 La sécurité des données est garantie par l’ordonnance du 14 juin 1993 relative à la
 
-loi fédérale sur la protection des données9, par le chapitre 1, section 3, de l’ordonnance du 26 septembre 2003 sur l’informatique dans l’administration fédérale10 et
-8
-9
+loi fédérale sur la protection des données11, par le chapitre 1, section 3, de l’ordonnance du 26 septembre 2003 sur l’informatique dans l’administration fédérale12 et
+par les directives du CI du 27 septembre 2004 concernant la sécurité informatique
+dans l’administration fédérale.
+3 Les autorités concernées adoptent, dans leur domaine, les mesures organisation-
+
+nelles et techniques qui s’imposent conformément aux dispositions légales sur la
+protection des données.
+4 Le fournisseur de prestations informatiques mandaté par le DFJP veille à ce que les
+
+données et les programmes du RIPOL puissent être reconstitués en cas de panne, de
+vol ou de perte.
 10
+11
+12
 
 RS 235.1
 RS 235.11
@@ -1379,16 +1327,6 @@ RS 172.010.58
 
 Coordination et prestation de service de la police
 
-par les directives du CI du 27 septembre 2004 concernant la sécurité informatique
-dans l’administration fédérale.
-3 Les autorités concernées adoptent, dans leur domaine, les mesures organisation-
-
-nelles et techniques qui s’imposent conformément aux dispositions légales sur la
-protection des données.
-4 Le fournisseur de prestations informatiques mandaté par le DFJP veille à ce que les
-
-données et les programmes du RIPOL puissent être reconstitués en cas de panne, de
-vol ou de perte.
 Art. 19
 
 Journalisation
@@ -1440,26 +1378,19 @@ au plus.
 4 Les dispositions suivantes s’appliquent aux infractions non élucidées et à la re-
 
 cherche d’objets:
-a.
 
 14
+
+a.
 
 les signalements peuvent être consultés au plus tard jusqu’à ce que:
 1. l’auteur de l’infraction ait pu être identifié,
 2. l’objet concerné ait été trouvé sans qu’aucun auteur d’infraction ne soit
 recherché,
-
-O RIPOL
-
-361.0
-
-3.
-
-l’auteur de l’infraction ait été identifié et que l’objet concerné ait été
+3. l’auteur de l’infraction ait été identifié et que l’objet concerné ait été
 trouvé,
-l’infraction soit frappée de prescription absolue;
+4. l’infraction soit frappée de prescription absolue;
 
-4.
 b.
 
 lorsque l’une des conditions énoncées à la let. a, ch. 1 à 3, est remplie, les
@@ -1467,12 +1398,16 @@ données peuvent encore être consultées pendant une année sous la même
 forme de diffusion; durant cette période, l’autorité requérante peut opérer
 des mutations dans les données (radiation, modification, complément, etc.),
 conformément aux instructions du DFJP; à l’échéance de ce délai, les données ne peuvent plus faire l’objet de mutations et seul le canton ayant émis
+
+361.0
+
+O RIPOL
+
 le signalement est encore autorisé à les consulter; les données sont encore
 conservées dans le système pendant cinq ans au maximum si elles concernent une infraction dont l’auteur est passible d’une peine privative de liberté
 de cinq ans au plus, et pendant dix ans au maximum si elles concernent une
 infraction dont l’auteur est passible d’une peine privative de liberté de cinq
 ans ou plus;
-
 c.
 
 les contraventions sont radiées après une année, lorsque les conditions mentionnées à la let. a, ch. 1 à 3, se sont concrétisées; les données relatives à des
@@ -1509,12 +1444,6 @@ Fedpol tient à la disposition de l’Office fédéral de la statistique, après
 rendues anonymes, les données du RIPOL dont cet office a besoin pour accomplir
 ses tâches.
 
-15
-
-361.0
-
-Coordination et prestation de service de la police
-
 Section 9
 
 Dispositions finales
@@ -1530,6 +1459,13 @@ raccordement et le fonctionnement des circuits de transmission des données jusq
 un dispositif central de connexion (distributeur principal) sis dans le chef-lieu du
 canton. Les cantons assument les frais d’installation et d’exploitation du réseau de
 redistribution sur leur territoire.
+
+15
+
+361.0
+
+Coordination et prestation de service de la police
+
 2 Les terminaux prévus pour un usage externe à la Confédération doivent répondre
 
 aux exigences techniques des ordinateurs de la Confédération. Le DFJP édicte les
@@ -1538,25 +1474,25 @@ Art. 24
 
 Abrogation du droit en vigueur
 
-L’ordonnance RIPOL du 19 juin 199511 est abrogée.
+L’ordonnance RIPOL du 19 juin 199513 est abrogée.
 Art. 25
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 5 décembre 2008.
 
-11
+13
 
 16
 
-[RO 1995 3641, 1996 2685 appendice 3 ch. 3, 2000 2951, 2002 3151 art. 60 ch. 3,
-2004 4813 annexe ch. 8, 2006 937]
+[RO 1995 3641, 1996 2685 app. 3 ch. 3, 2000 2951, 2002 3151 art. 60 ch. 3, 2004 4813
+annexe ch. 8, 2006 937]
 
 361.0
 
 O RIPOL
 
-Annexe12
+Annexe14
 (art. 6, al. 1)
 
 Autorisation de traiter ou de visualiser les données enregistrées dans le RIPOL
@@ -1566,76 +1502,71 @@ C = visualisation uniquement des étrangers enregistrés
 M = mutation
 Abréviations:
 OFP
-fedpol
 MPC
-Ministère public de la Confédération
 OFJ
-Office fédéral de la justice
-ODM
-Office fédéral des migrations
+SEM
 SR
-Service des recours du DFJP
 AFD
-Administration fédérale des douanes
-CP,AS
-chef de projet et administrateurs du système
+CP, AS
 OCEAF
-Office central d’encaissement de l’Administration des finances
 SECO
-Secrétariat d’Etat à l’économie
 CFMJ
-Commission fédérale des maisons de jeu
 JM
-autorités de la justice militaire
 SRC
-Service de renseignement de la Confédération
 
-POCA
-POLET
-OCR
-OCIAMT
-POMU
-POCO
-PM
-RE
-IP
-
-autorités cantonales de police
-autorités assumant des tâches relevant du droit des étrangers
-offices de la circulation routière
-offices cantonaux de l’industrie, des arts et métiers et du travail
-polices municipales
-polices communales
-autorités chargées de l’exécution des peines et mesures
-représentations suisses à l’étranger
-Service d’Interpol et Secrétariat général
-
-OFP MPC OFJ ODM SR AFD CP,AS OCEAF SECO CFMJ JM SRC
-
-1. Banque de données concernant
-des personnes
-B = RIPOL
-Contrôle si enregistré ou pas
-12
+14
 
 17
 
-B
+fedpol
+Ministère public de la Confédération
+Office fédéral de la justice
+Secrétariat d’Etat aux migrations
+Service des recours du DFJP
+Administration fédérale des douanes
+chef de projet et administrateurs du système
+Office central d’encaissement de l’Administration des finances
+Secrétariat d’Etat à l’économie
+Commission fédérale des maisons de jeu
+autorités de la justice militaire
+Service de renseignement de la Confédération
 
-POCA POLET OCR OCIAMT POMU POCO PM RE IP
+POCA
+autorités cantonales de police
+POLET autorités assumant des tâches relevant du droit des étrangers
+OCR
+offices de la circulation routière
+OCIAMT offices cantonaux de l’industrie, des arts et métiers et du travail
+polices municipales
+POMU
+POCO
+polices communales
+PM
+autorités chargées de l’exécution des peines et mesures
+RE
+représentations suisses à l’étranger
+IP
+Service d’Interpol et Secrétariat général
 
-B
-
-Nouvelle teneur selon le ch. II 15 de l'annexe 4 à l'O du 4 déc. 2009 sur le Service de renseignement de la Confédération, en vigueur depuis le 1er janv. 2010
-(RS 121.1).
+Nouvelle teneur selon le ch. II 15 de l’annexe 4 à l’O du 4 déc. 2009 sur le Service de renseignement de la Confédération, en vigueur depuis le 1er janv. 2010
+(RO 2009 6937).
 
 361.0
 
 Coordination et prestation de service de la police
 
-OFP MPC OFJ ODM SR AFD CP,AS OCEAF SECO CFMJ JM SRC
+OFP MPC OFJ SEM SR AFD CP,AS OCEAF SECO CFMJ JM SRC
+
+1. Banque de données concernant
+des personnes
+B = RIPOL
+Contrôle si enregistré ou pas
 
 POCA POLET OCR OCIAMT POMU POCO PM RE IP
+
+B
+
+B
 
 a. Schéma de données de personnes
 Nom, prénom:
@@ -1738,18 +1669,6 @@ A
 
 A
 
-A A
-
-M
-
-C
-
-M
-
-A
-
-A A
-
 Etat civil:
 
 M
@@ -1763,18 +1682,6 @@ A A
 M
 
 A
-
-A A
-
-M
-
-C
-
-M
-
-A
-
-A A
 
 Parents:
 
@@ -1790,18 +1697,6 @@ M
 
 A
 
-A A
-
-M
-
-C
-
-M
-
-A
-
-A A
-
 Conjoint:
 
 M
@@ -1815,18 +1710,6 @@ A A
 M
 
 A
-
-A A
-
-M
-
-C
-
-M
-
-A
-
-A A
 
 Genre de nom:
 
@@ -1842,18 +1725,6 @@ M
 
 A
 
-A A
-
-M
-
-C
-
-M
-
-A
-
-A A
-
 Données de:
 
 M
@@ -1866,20 +1737,6 @@ A A
 
 M
 
-A
-
-A A
-
-M
-
-C
-
-M
-
-A
-
-A A
-
 Dossiers:
 
 M
@@ -1890,43 +1747,11 @@ M A
 
 A A
 
-M
-
-A
-
-A A
-
-M
-
-C
-
-M
-
-A
-
-A A
-
 Date de saisie:
 
 A
 
 A
-
-A
-
-A
-
-A A
-
-A
-
-A
-
-A A
-
-A
-
-C
 
 A
 
@@ -1944,52 +1769,10 @@ A
 
 A
 
-A A
-
-M
-
-A
-
-A A
-
-M
-
-C
-
-A
-
-A
-
-A A
-
 Révocation de la personne (seulement
 identité complémentaire):
 
 M
-
-–
-
-–
-
-–
-
-–
-
-–
-
-M
-
-–
-
-–
-
-A
-
-M
-
-–
-
-–
 
 –
 
@@ -2003,6 +1786,94 @@ A
 
 A
 
+18
+
+A A
+
+M
+
+C
+
+M
+
+A
+
+A A
+
+A A
+
+M
+
+C
+
+M
+
+A
+
+A A
+
+A A
+
+M
+
+C
+
+M
+
+A
+
+A A
+
+A A
+
+M
+
+C
+
+M
+
+A
+
+A A
+
+A A
+
+M
+
+C
+
+M
+
+A
+
+A A
+
+A
+
+A A
+
+M
+
+C
+
+M
+
+A
+
+A A
+
+M
+
+A
+
+A A
+
+M
+
+C
+
+M
+
 A
 
 A A
@@ -2022,6 +1893,82 @@ A
 A
 
 A A
+
+A A
+
+M
+
+A
+
+A A
+
+M
+
+C
+
+A
+
+A
+
+A A
+
+–
+
+–
+
+–
+
+M
+
+–
+
+–
+
+A
+
+M
+
+–
+
+–
+
+–
+
+–
+
+A
+
+A A
+
+A
+
+A
+
+A A
+
+A
+
+C
+
+A
+
+A
+
+A A
+
+A
+
+A
+
+–
+
+361.0
+
+O RIPOL
+
+OFP MPC OFJ SEM SR AFD CP,AS OCEAF SECO CFMJ JM SRC
+
+POCA POLET OCR OCIAMT POMU POCO PM RE IP
 
 Alarme:
 
@@ -2037,6 +1984,8 @@ A
 
 A
 
+A
+
 M
 
 C
@@ -2046,24 +1995,6 @@ M
 A
 
 A
-
-18
-
-A
-
-A
-
-A
-
-–
-
-361.0
-
-O RIPOL
-
-OFP MPC OFJ ODM SR AFD CP,AS OCEAF SECO CFMJ JM SRC
-
-POCA POLET OCR OCIAMT POMU POCO PM RE IP
 
 Indices d’identification:
 
@@ -2157,17 +2088,17 @@ A A
 
 Date d’évasion:
 
+A A
+
 M
 
-A
+C
 
 A
 
 A
 
 A A
-
-M
 
 A
 
@@ -2183,22 +2114,6 @@ A
 
 A A
 
-Ordre de recherche, motif de la recherche et de la publication:
-
-M
-
-A
-
-A
-
-A
-
-A A
-
-M
-
-A
-
 A A
 
 M
@@ -2211,38 +2126,52 @@ A
 
 A A
 
+M
+
+A
+
+A
+
+A
+
+A A
+
+M
+
+A
+
+Ordre de recherche, motif de la reM
+cherche et de la publication:
 M
 Date de contrôle, d’expiration
 d’impression, d’échéance et de décision
 et de saisie de la recherche:
-
-A
-
-A
-
-A
-
-A A
-
-M
-
-A
-
-A A
-
-M
-
-C
-
-A
-
-A
-
-A A
-
 Publication:
+M
+
+A
+
+A
+
+A
+
+A A
 
 M
+
+A
+
+A
+
+A
+
+A
+
+A A
+
+M
+
+A
 
 A
 
@@ -2272,8 +2201,6 @@ A A
 
 Autorité, no de dossier:
 
-M
-
 A
 
 A
@@ -2299,6 +2226,12 @@ A
 A
 
 A A
+
+A
+
+A
+
+M
 
 Plaque d’immatriculation et catégorie:
 
@@ -2313,22 +2246,6 @@ A
 A A
 
 M
-
-A
-
-A
-
-A A
-
-M
-
-C
-
-A
-
-A
-
-A A
 
 Code d’erreur:
 
@@ -2346,20 +2263,6 @@ M
 
 M
 
-–
-
-A
-
-M
-
-–
-
-–
-
-–
-
-–
-
 Statut de la recherche:
 
 M
@@ -2373,18 +2276,6 @@ A
 A A
 
 M
-
-A A
-
-M
-
-C
-
-A
-
-A
-
-A A
 
 Indices de révocation et de recherche
 
@@ -2401,20 +2292,6 @@ M
 –
 
 M
-
-–
-
-A
-
-M
-
-–
-
-–
-
-–
-
-–
 
 Peine:
 
@@ -2434,18 +2311,6 @@ A
 
 A
 
-A A
-
-M
-
-C
-
-A
-
-A
-
-A A
-
 Indices de révocation et de recherche:
 
 M
@@ -2463,36 +2328,6 @@ M
 A
 
 A
-
-A A
-
-M
-
-C
-
-A
-
-A
-
-A A
-
-19
-
-A
-
-A
-
-–
-
-–
-
-361.0
-
-Coordination et prestation de service de la police
-
-OFP MPC OFJ ODM SR AFD CP,AS OCEAF SECO CFMJ JM SRC
-
-POCA POLET OCR OCIAMT POMU POCO PM RE IP
 
 Adresse:
 
@@ -2512,6 +2347,10 @@ A
 
 –
 
+19
+
+A
+
 A A
 
 M
@@ -2523,6 +2362,94 @@ A
 A
 
 A A
+
+–
+
+A
+
+M
+
+–
+
+–
+
+–
+
+–
+
+A A
+
+M
+
+C
+
+A
+
+A
+
+A A
+
+–
+
+A
+
+M
+
+–
+
+–
+
+–
+
+–
+
+A A
+
+M
+
+C
+
+A
+
+A
+
+A A
+
+A A
+
+M
+
+C
+
+A
+
+A
+
+A A
+
+A A
+
+M
+
+C
+
+A
+
+A
+
+A A
+
+–
+
+–
+
+361.0
+
+Coordination et prestation de service de la police
+
+OFP MPC OFJ SEM SR AFD CP,AS OCEAF SECO CFMJ JM SRC
+
+POCA POLET OCR OCIAMT POMU POCO PM RE IP
 
 Profession:
 
@@ -2888,6 +2815,8 @@ M
 
 A
 
+A
+
 A A
 
 M
@@ -2899,20 +2828,6 @@ M
 A
 
 A A
-
-20
-
-A
-
-–
-
-361.0
-
-O RIPOL
-
-OFP MPC OFJ ODM SR AFD CP,AS OCEAF SECO CFMJ JM SRC
-
-POCA POLET OCR OCIAMT POMU POCO PM RE IP
 
 Motif de la recherche:
 
@@ -2941,6 +2856,8 @@ M
 A
 
 A A
+
+–
 
 Indications liées à la recherche:
 
@@ -3025,6 +2942,16 @@ M
 A
 
 A A
+
+20
+
+361.0
+
+O RIPOL
+
+OFP MPC OFJ SEM SR AFD CP,AS OCEAF SECO CFMJ JM SRC
+
+POCA POLET OCR OCIAMT POMU POCO PM RE IP
 
 Date de révocation:
 
@@ -3236,8 +3163,6 @@ M
 
 –
 
-A
-
 M
 
 M
@@ -3298,18 +3223,6 @@ A
 
 A A
 
-21
-
-–
-
-361.0
-
-Coordination et prestation de service de la police
-
-OFP MPC OFJ ODM SR AFD CP,AS OCEAF SECO CFMJ JM SRC
-
-POCA POLET OCR OCIAMT POMU POCO PM RE IP
-
 a. Schéma de données de véhicules:
 Genre, groupe de véhicule:
 
@@ -3329,11 +3242,7 @@ A
 
 M
 
-A
-
 M
-
-A
 
 A
 
@@ -3368,6 +3277,7 @@ A
 A
 
 No de châssis (préfixe, no d’ordre,
+chiffre terminal):
 
 M
 
@@ -3422,6 +3332,27 @@ A
 A
 
 A
+
+A
+
+–
+
+2. Banque de données concernant
+les véhicules
+
+21
+
+A
+
+A
+
+361.0
+
+Coordination et prestation de service de la police
+
+OFP MPC OFJ SEM SR AFD CP,AS OCEAF SECO CFMJ JM SRC
+
+POCA POLET OCR OCIAMT POMU POCO PM RE IP
 
 Couleur:
 
@@ -3675,21 +3606,6 @@ A
 
 A
 
-2. Banque de données concernant
-les véhicules
-
-chiffre terminal):
-
-22
-
-361.0
-
-O RIPOL
-
-OFP MPC OFJ ODM SR AFD CP,AS OCEAF SECO CFMJ JM SRC
-
-POCA POLET OCR OCIAMT POMU POCO PM RE IP
-
 Statut:
 
 M
@@ -3903,7 +3819,17 @@ A
 
 A
 
+22
+
 A
+
+361.0
+
+O RIPOL
+
+OFP MPC OFJ SEM SR AFD CP,AS OCEAF SECO CFMJ JM SRC
+
+POCA POLET OCR OCIAMT POMU POCO PM RE IP
 
 No et nationalité:
 
@@ -4073,16 +3999,6 @@ A
 
 A
 
-23
-
-361.0
-
-Coordination et prestation de service de la police
-
-OFP MPC OFJ ODM SR AFD CP,AS OCEAF SECO CFMJ JM SRC
-
-POCA POLET OCR OCIAMT POMU POCO PM RE IP
-
 Statut:
 
 M
@@ -4189,16 +4105,6 @@ A
 
 A
 
-3. Banque de données concernant
-les infractions non élucidées
-et la recherche d’objets
-a. Entité principale événement
-No de l’événement:
-
-A
-
-A
-
 A
 
 A
@@ -4214,6 +4120,16 @@ A
 A
 
 A A
+
+A
+
+3. Banque de données concernant
+les infractions non élucidées et la
+recherche d’objets
+a. Entité principale événement
+No de l’événement:
+
+A
 
 Date, heure et auteur de la saisie:
 
@@ -4260,8 +4176,8 @@ A
 
 A A
 
-Date, heure et responsable de
-la mutation:
+Date, heure et responsable de la
+mutation:
 
 A
 
@@ -4282,6 +4198,18 @@ A
 A
 
 A A
+
+23
+
+A
+
+361.0
+
+Coordination et prestation de service de la police
+
+OFP MPC OFJ SEM SR AFD CP,AS OCEAF SECO CFMJ JM SRC
+
+POCA POLET OCR OCIAMT POMU POCO PM RE IP
 
 Date de la plainte:
 
@@ -4372,18 +4300,6 @@ M
 A
 
 A A
-
-24
-
-A
-
-361.0
-
-O RIPOL
-
-OFP MPC OFJ ODM SR AFD CP,AS OCEAF SECO CFMJ JM SRC
-
-POCA POLET OCR OCIAMT POMU POCO PM RE IP
 
 Autorité requérante:
 
@@ -4584,6 +4500,22 @@ A
 
 A A
 
+b. Entité principale lésés témoins,
+représentants légaux, détenteurs,
+auteurs de la découverte
+No du lésé (attribué automatiquement
+par le système):
+
+24
+
+361.0
+
+O RIPOL
+
+OFP MPC OFJ SEM SR AFD CP,AS OCEAF SECO CFMJ JM SRC
+
+POCA POLET OCR OCIAMT POMU POCO PM RE IP
+
 Date, heure et auteur de la saisie:
 
 A
@@ -4651,22 +4583,6 @@ A
 A
 
 A A
-
-b. Entité principale lésés témoins,
-représentants légaux, détenteurs,
-auteurs de la découverte
-No du lésé (attribué automatiquement
-par le système):
-
-25
-
-361.0
-
-Coordination et prestation de service de la police
-
-OFP MPC OFJ ODM SR AFD CP,AS OCEAF SECO CFMJ JM SRC
-
-POCA POLET OCR OCIAMT POMU POCO PM RE IP
 
 Genre d’identité:
 
@@ -4916,6 +4832,16 @@ A
 
 A A
 
+25
+
+361.0
+
+Coordination et prestation de service de la police
+
+OFP MPC OFJ SEM SR AFD CP,AS OCEAF SECO CFMJ JM SRC
+
+POCA POLET OCR OCIAMT POMU POCO PM RE IP
+
 Traitement:
 
 M
@@ -4959,16 +4885,6 @@ M
 A
 
 A A
-
-26
-
-361.0
-
-O RIPOL
-
-OFP MPC OFJ ODM SR AFD CP,AS OCEAF SECO CFMJ JM SRC
-
-POCA POLET OCR OCIAMT POMU POCO PM RE IP
 
 Taille, corpulence, âge, sexe, type,
 couleur de peau:
@@ -5260,13 +5176,13 @@ A
 
 A A A
 
-27
+26
 
 361.0
 
-Coordination et prestation de service de la police
+O RIPOL
 
-OFP MPC OFJ ODM SR AFD CP,AS OCEAF SECO CFMJ JM SRC
+OFP MPC OFJ SEM SR AFD CP,AS OCEAF SECO CFMJ JM SRC
 
 POCA POLET OCR OCIAMT POMU POCO PM RE IP
 
@@ -5581,16 +5497,6 @@ A
 
 A A
 
-28
-
-361.0
-
-O RIPOL
-
-OFP MPC OFJ ODM SR AFD CP,AS OCEAF SECO CFMJ JM SRC
-
-POCA POLET OCR OCIAMT POMU POCO PM RE IP
-
 Détenteur original et détenteur actif
 des données:
 
@@ -5613,6 +5519,16 @@ A
 A
 
 A A
+
+27
+
+361.0
+
+Coordination et prestation de service de la police
+
+OFP MPC OFJ SEM SR AFD CP,AS OCEAF SECO CFMJ JM SRC
+
+POCA POLET OCR OCIAMT POMU POCO PM RE IP
 
 Date, heure et responsable de la
 mutation:
@@ -5850,8 +5766,6 @@ relatives à l’auteur/ à la victime
 No du véhicule (attribué automatiqueA
 ment par le système):
 
-29
-
 A
 A
 
@@ -5862,14 +5776,6 @@ A
 A
 
 A
-
-361.0
-
-Coordination et prestation de service de la police
-
-OFP MPC OFJ ODM SR AFD CP,AS OCEAF SECO CFMJ JM SRC
-
-POCA POLET OCR OCIAMT POMU POCO PM RE IP
 
 Date, heure et auteur de la saisie:
 
@@ -5915,6 +5821,16 @@ A
 A
 
 A A
+
+28
+
+361.0
+
+O RIPOL
+
+OFP MPC OFJ SEM SR AFD CP,AS OCEAF SECO CFMJ JM SRC
+
+POCA POLET OCR OCIAMT POMU POCO PM RE IP
 
 Date, heure et responsable de la
 mutation:
@@ -6094,4 +6010,10 @@ A
 
 A A
 
+29
+
+Coordination et prestation de service de la police
+
 30
+
+361.0
