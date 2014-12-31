@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "171.21"
 title: "Loi d’organisation du Parlement de la République et Canton du Jura"
 lang: "fr"
-version: "2012-07-01"
-source: "https://www.lexfind.ch/tolv/47874/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/47877/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9017"
 format: "pdf"
 ---
@@ -660,8 +660,8 @@ séances
 Art. 40 1 Le Gouvernement assiste aux séances du Parlement et rapporte sur
 tous les objets qu’il lui soumet ou sur lesquels il est requis de donner son
 avis. Cette même faculté appartient à chacun de ses membres. La présence
-de fonctionnaires cantonaux dans la salle des débats est autorisée lorsqu’elle
-est souhaitée par un ministre.
+d’employés de l’administration cantonale dans la salle des débats est
+autorisée lorsqu’elle est souhaitée par un ministre.15)
 2
 
 Le président du Gouvernement assiste aux séances du Bureau avec voix
@@ -849,6 +849,10 @@ Nouvelle teneur selon le ch. I de la loi du 28 mars 2012, en vigueur depuis le 1
 Introduit par le ch. I de la loi du 28 mars 2012, en vigueur depuis le 1er juillet 2012
 14)
 RSJU 171.211
+15)
+Nouvelle teneur selon le ch. II de la loi du 1er octobre 2014 portant modification des actes
+législatifs liés au changement de statut des magistrats, fonctionnaires, employés de l’Etat
+et des enseignants, en vigueur depuis le 1er janvier 2015
 2)
 
 15
