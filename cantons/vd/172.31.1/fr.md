@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "172.31.1"
 title: "RÈGLEMENT d'application de la loi du 12 novembre 2001 sur le personnel de l'Etat de Vaud"
 lang: "fr"
-version: "2010-04-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/82c1a3e6-537a-4743-8b2f-77e3ab8b13b5/html"
+version: "2015-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/f427a44b-8f9e-40b4-9f2c-f07465b74b0b/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22180"
 format: "portal-html"
 ---
@@ -393,14 +393,9 @@ arrête
 
 <sup>1</sup> Les collaborateurs reçoivent les allocations pour enfants conformément aux dispositions de la législation vaudoise sur les allocations familiales[^19] .
 
-<sup>2</sup> Le montant des allocations est fixé comme suit :
+<sup>2</sup> Le Conseil d'Etat fixe par voie de directive le montant des allocations. Sont réservées les dispositions du droit fédéral relatives au calcul des allocations différentielles.
 
-- a. allocation mensuelle : 200 francs ;
-- b. allocation de formation professionnelle : 250 francs ;
-- c. allocation de naissance : 1'600 francs ;
-- d. allocation pour famille nombreuse : 170 francs.
-
-<sup>3</sup> En cas de réduction du salaire pour cause de maladie, de service militaire, de protection civile ou de service civil, les allocations continuent à être versées en entier.
+<sup>3</sup> …
 
 ###### Art. 58 Paiement du salaire en cas d'incapacité de travail[^20] – a) Durée (Lpers, art. 33 al. 1)
 
