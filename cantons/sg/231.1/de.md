@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "231.1"
 title: "Einführungsgesetz zur Bundesgesetzgebung über die Berufsbildung"
 lang: "de"
-version: "2014-08-01"
-source: "https://www.lexfind.ch/tolv/78004/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/78007/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15661"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Einführungsgesetz
 zur Bundesgesetzgebung über die Berufsbildung
-vom 23. September 2007 (Stand 1. August 2014)
+vom 23. September 2007 (Stand 1. Januar 2015)
 
 Der Kantonsrat des Kantons St.Gallen
 hat von der Botschaft der Regierung vom 3. Oktober 20061 Kenntnis genommen
@@ -654,6 +654,13 @@ b) andere Qualifikationsverfahren;
 c) weitere Angebote der Berufs-, Studien- und Laufbahnberatung.
 1
 
+Art. 37a*
+
+Gebühren von höchstens 80 Prozent der Kosten
+
+Der Kanton erhebt Gebühren von höchstens 80 Prozent der Kosten für die Bildung der Berufsbildnerinnen und Berufsbildner. 20
+1
+
 Art. 38
 
 Kostendeckende Gebühren
@@ -686,10 +693,19 @@ Art. 40
 Grundsatz
 
 Verwaltungsverfahren und Rechtsschutz richten sich nach dem Gesetz über die
-Verwaltungsrechtspflege vom 16. Mai 196520, soweit dieser Erlass nichts anderes
+Verwaltungsrechtspflege vom 16. Mai 196521, soweit dieser Erlass nichts anderes
 bestimmt.
 1
 
+20
+21
+
+Art. 45 BBG, SR 412.10.
+sGS 951.1.
+
+11
+
+231.1
 Art. 41
 
 Rekurs
@@ -699,13 +715,6 @@ Verfügungen unterer Organe der Berufsfachschule können mit Rekurs bei der
 Rektorin oder beim Rektor angefochten werden.
 1
 
-20
-
-sGS 951.1.
-
-11
-
-231.1
 Art. 42
 
 b) Berufsfachschulkommission
@@ -744,10 +753,10 @@ Art. 45
 Akteneinsicht im Strafverfahren
 
 Die Strafbehörden gewähren der zuständigen Stelle des Kantons Akteneinsicht in
-Strafverfahren nach Art. 62 oder 63 des eidgenössischen Berufsbildungsgesetzes. 21
+Strafverfahren nach Art. 62 oder 63 des eidgenössischen Berufsbildungsgesetzes. 22
 1
 
-21
+22
 
 12
 
@@ -758,11 +767,11 @@ SR 412.10.
 VII. Schlussbestimmungen
 Art. 46
 
-22
+23
 
 Art. 47
 
-23
+24
 
 Art. 48
 
@@ -771,7 +780,7 @@ Aufhebung bisherigen Rechts
 (7.)
 
 Das Einführungsgesetz zur Bundesgesetzgebung über die Berufsbildung vom
-19. Juni 198324 wird aufgehoben.
+19. Juni 198325 wird aufgehoben.
 1
 
 Art. 49
@@ -786,12 +795,12 @@ Vollzugsbeginn
 
 Referendum
 
-Dieser Beschluss untersteht dem obligatorischen Finanzreferendum. 25
+Dieser Beschluss untersteht dem obligatorischen Finanzreferendum. 26
 
-22
 23
 24
 25
+26
 
 Änderungen bisherigen Rechts werden nicht aufgeführt.
 Änderungen bisherigen Rechts werden nicht aufgeführt.
@@ -813,6 +822,7 @@ Art. 27a
 Art. 27b
 Art. 36
 Art. 36a
+Art. 37a
 
 Änderungstyp
 Grunderlass
@@ -823,6 +833,7 @@ eingefügt
 eingefügt
 eingefügt
 geändert
+eingefügt
 eingefügt
 
 nGS-Fundstelle
@@ -835,6 +846,7 @@ nGS-Fundstelle
 2014–051
 47–43
 47–43
+2014-066
 
 Erlassdatum
 23.09.2007
@@ -846,6 +858,7 @@ Erlassdatum
 29.04.2014
 31.01.2012
 31.01.2012
+05.08.2014
 
 Vollzugsbeginn
 01.01.2008
@@ -857,6 +870,7 @@ keine Angabe
 01.08.2014
 keine Angabe
 keine Angabe
+01.01.2015
 
 Änderungstyp
 Grunderlass
@@ -865,6 +879,7 @@ geändert
 eingefügt
 eingefügt
 geändert
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -879,6 +894,7 @@ nGS-Fundstelle
 2014–051
 2014–051
 2014–051
+2014-066
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -891,6 +907,7 @@ Erlassdatum
 29.04.2014
 29.04.2014
 29.04.2014
+05.08.2014
 
 14
 
@@ -904,6 +921,7 @@ keine Angabe
 01.08.2014
 01.08.2014
 01.08.2014
+01.01.2015
 
 Bestimmung
 Erlass
@@ -915,3 +933,4 @@ Art. 9, Abs. 2
 Gliederungstitel 4.1
 Art. 27a
 Art. 27b
+Art. 37a
