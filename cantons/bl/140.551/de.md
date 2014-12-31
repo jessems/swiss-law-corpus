@@ -1,393 +1,250 @@
 ---
 jurisdiction: "BL"
 number: "140.551"
-title: "Benutzungsreglement Informatik-Mittel"
+title: "Benutzungsreglement Informatikmittel"
 lang: "de"
-version: "2006-09-01"
-source: "https://www.lexfind.ch/tolv/12869/de"
+version: "2015-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/140.551/versions/1829/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3180"
-format: "pdf"
+format: "lexwork"
 ---
 
-1
-
 140.551
 
-Benutzungsreglement Informatik-Mittel
-Vom 17. Dezember 2002 (Stand 1. Januar 2003)
-
-Der Regierungsrat des Kantons Basel-Landschaft beschliesst:
-§ 1
-Verantwortung
-1
-Die Linienvorgesetzten und Projektleitenden sind für die Durchsetzung, die
-Mitarbeitenden für die Einhaltung dieses Reglements verantwortlich.
-§ 2
-Sicherheitsrichtlinien des Datenschutzes
-1
-Beim Einsatz der Informatikmittel sind die Sicherheitsrichtlinien des Datenschutzes zu beachten. Besonders erwähnt sei dazu die Broschüre mit dem Titel «Sicher ist sicher... », welche allgemeine Sicherheitstipps im Umgang mit
-Informatik beinhaltet. Sie ist abrufbar auf dem Internet des Kantons Basel-Landschaft unter www.bl.ch/datenschutz.
-§ 3
-Installation und Konfiguration der Informatikmittel
-1
-Die Informatikmittel werden durch die Informatikdienste der Direktionen nach
-deren Richtlinien und Standards eingerichtet und gewartet.
-2
-Die Installation von privater Hard- und/oder Software ist grundsätzlich untersagt. In speziellen Fällen ist die ausdrückliche Zustimmung der Informatikstelle
-der Direktion erforderlich.
-§ 4
-Berufliche Nutzung der Informatikmittel
-1
-Alle Informatikgeräte (z.B. PCs, Laptops, PDAs, Smartphones, Mobiltelefone)
-und Anwendungen sind für geschäftliche Zwecke, d.h. zur Erfüllung der zugewiesenen beruflichen Aufgaben einzusetzen. *
-2
-Dienststellenleitende können den Gebrauch von Informatikgeräten ausserhalb
-des Arbeitsplatzes bewilligen, wenn eine dienstliche Notwendigkeit vorliegt. Sie
-tragen für die Verantwortung für die vollständige und korrekte Instruktion der
-Mitarbeitenden.
-§ 5
-Vorgehen zur Nutzung der Informatikmittel
-1
-Die Mitarbeitenden erhalten mit der erstmaligen Nutzung von Informatikmitteln dieses Reglement und bestätigen dessen inhaltliche Kenntnisnahme und
-Befolgung mit Unterschrift.
-2
-Für jeden Mitarbeitenden wird in der Folge ein persönlicher Login Name für
-den Zugang zum Netzwerk sowie für E-Mails und (bei Bedarf) Internet erstellt.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0771
-
-2
-
-140.551
-
-3
-
-In begründeten Fällen sind im Bereich der Spitäler Funktionsaccounts für Organisationseinheiten zugelassen.
-§ 6
-Umgang mit Benutzerkennung und Passwörter
-1
-Persönliche Benutzerkennungen und dazugehörige Passwörter dürfen nicht
-für eine Benutzung an Dritte weitergegeben werden.
-2
-Die Mitarbeitenden sind für den Gebrauch der vorhandenen Zugangskontrolleinrichtungen und -massnahmen (z.B. Passwort, Passwortwahl, -aufbau und
--verwahrung usw.) verantwortlich.
-§ 7
-Internet
-1
-Alle am Verwaltungsnetzwerk angeschlossenen Geräte haben ausschliesslich
-den zentral angebotenen Internet Zugang zu verwenden.
-2
-Es besteht kein Rechtsanspruch auf den Zugang zum Internet. Der Regierungsrat behält sich das Recht vor, Informationen/Publikationen mit ungeeignetem Inhalt (bspw. pornografisch, rassendiskriminierend, unethisch, unmoralisch) oder mit erkennbaren Risiken für die Verwaltung (Virengefahr) zu sperren
-oder zu filtern.
-§ 8
-E-Mail
-1
-E-Mails sind zur Beschleunigung und Vereinfachung von Vorgängen gegenüber der Briefpost und Fax vorrangig zu nutzen, sofern keine technischen,
-rechtlichen oder wirtschaftlichen Gründe entgegenstehen.
-2
-Die automatische Umleitung von E-Mails ins Internet (z. B. bei Abwesenheit)
-an E-Mail-Adressen ausserhalb der kantonalen Verwaltung (z. B. die eigene
-private Mailbox) ist nicht erlaubt. In berechtigten Fällen wird ein alternativer Zugang eingerichtet.
-3
-Besonders schützenswerte, wie personenbezogene Informationen dürfen
-nicht unverschlüsselt via E-Mail nach Extern versendet werden. Dies gilt nicht
-nur für den Inhalt von E-Mails, sondern auch für beigefügte Dokumente/Anla gen (Attachments). Intern, d.h. innerhalb des Verwaltungsnetzwerkes, gilt diese Einschränkung nicht.
-4
-Ein Massenversand an alle Mitarbeitenden einer oder mehrerer Direktionen
-darf nur mit Bewilligung der Direktion erfolgen. Die Durchführung des Versan des für die ganze Verwaltung wird von den Zentralen Informatikdiensten wahrgenommen.
-§ 9
-Fernzugriff
-1
-Fernzugriff ist der Zugang auf das Verwaltungsnetzwerk oder an dessen angeschlossene Geräte, wenn dieser ausserhalb von Räumlichkeiten der kantonalen Verwaltung erfolgt.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0771
-
-3
-
-140.551
-
-2
-
-Das Generalsekretariat / der 2. Landschreiber / die Spitalleitung erteilen auf
-schriftlichen Antrag hin die Bewilligung für den Fernzugriff auf das Verwaltungsnetzwerk, wenn aus ihrer Sicht eine dienstliche Notwendigkeit vorliegt.
-3
-Es werden nur die von der Direktionsinformatik bzw. der Spitalinformatik bezeichneten Geräte unterstützt.
-4
-Die Installation von Software, welche den Zugriff auf das Verwaltungsnetzwerk ermöglicht, ist auf privaten Geräten ausgeschlossen.
-5
-Der Fernzugriff wird so konfiguriert, dass die Verbindungsgebühren in der
-Verwaltung anfallen werden. Prinzipiell werden keine Installations- oder
-Betriebskosten vergütet (Strom, Telefon usw.).
-§ 10
-Unangemessene und private Benutzung
-1
-Die Benutzung der Rechner, des Internets und von E-Mail muss unter Berücksichtigung der Interessen der Verwaltung erfolgen, wobei insbesondere
-rechtliche und operationelle Risiken auszuschliessen sind.
-2
-Es ist insbesondere verboten, auf Material mit widerrechtlichem, urheberrechtsverletzendem, rassistischem, beleidigendem, pornografischem oder herabwürdigendem Inhalt zuzugreifen oder solches zu verbreiten.
-3
-Die private Nutzung der Office-Anwendungen, des Internets, von E Mail und
-Telefongesprächen ist erlaubt, sofern die beanspruchten Ressourcen (Arbeitszeit, Netzwerkkapazität, Speicherplatz, Verbindungszeit- und -volumen) vernachlässigbar sind. Die private Nutzung darf die Erfüllung zugewiesener Aufgaben nicht beeinträchtigen und ist auf das absolut Notwendige zu beschränken.
-Ausserhalb der Arbeitszeit sind den Mitarbeitenden über das Notwendige hinausgehende Verbindungen (Gespräche, Email-Abruf etc.) erlaubt, wenn sie die
-Kosten übernehmen. *
-4
-Private Daten (inkl. private E-Mails) sind in einem separaten Ordner abzulegen, der den Namen «Privat» oder «Persönlich» trägt.
-5
-Die Direktionen behalten sich vor, bei unsachgemässem Gebrauch, technische Einschränkungen vorzunehmen oder einzelne Benutzerkennungen zu
-sperren.
-§ 11
-Herunterladen (Download) oder Kopieren von Informationen
-1
-Den Mitarbeitenden ist es untersagt, Softwareprogramme aus dem Internet
-bzw. E-Mail oder von anderen Datenträgern zu kopieren bzw. herunterzuladen
-und dann zu installieren oder zu verteilen. Davon ausgenommen sind die unter
-§ 3 Absatz 1 bezeichneten Stellen.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0771
-
-4
-
-140.551
-
-2
-
-Andere Daten (einschliesslich solcher mit Multimediainhalten) dürfen nur unter den folgenden Bedingungen auf das Netzwerk der Verwaltung heruntergeladen werden:
-a.
-Die Daten müssen geschäftsrelevant sein oder es dürfen die speziellen
-Bestimmungen über die private Nutzung (oben § 10) nicht verletzt werden;
-b.
-Die Daten müssen unter Einhaltung aller Anforderungen der Verwaltung
-sowie den gesetzlichen Bestimmungen beschafft oder verwendet werden;
-c.
-Die Daten dürfen durch den auf allen Computern der Verwaltung installierten Virenscanner nicht als sicherheitskritisch gemeldet werden.
-§ 12
-Newsletter
-1
-Bestellte Newsletters sind bei Austritt aus dem Kanton oder bei einem Dienststellenwechsel abzubestellen.
-§ 13
-Sicherheitsrelevante Ereignisse
-1
-Alle sicherheitsrelevanten Ereignisse (z. B. Verlust eines Gerätes, unerklärliches Systemverhalten, Verlust oder Veränderung von Daten und Programmen,
-Verfügbarkeit nicht explizit freigegebener Dienste, Verdacht auf Missbrauch der
-eigenen Benutzerkennung usw.) sind sofort dem Informatikdienst zu melden,
-welcher die Ursachen prüft und allenfalls weitere Massnahmen ergreift. Achtung! Ausser bei einem Geräteverlust unternehmen Sie keinesfalls eigene Aufklärungsversuche, weil dabei allenfalls wertvolle Hinweise und Spuren verwischt werden oder verloren gehen können.
-2
-Bei Verlust eines Gerätes ist zwingend auf dem Polizeiposten eine Diebstahloder Verlustanzeige zu erstatten. Die Simcard (Mobiltelefonnummer) ist sofort
-zu sperren. Eine allfällige Schadensbeteiligung des Mitarbeitenden richtet sich
-nach dem Verantwortlichkeitsgesetz. *
-§ 14
-Kontrollen und Protokollierung
-1
-Die Protokolldaten dienen ausschliesslich der Datensicherung und zur Sicherstellung eines ordnungsgemässen Betriebes, zu Zwecken der Datenschutzkontrolle und der IT-Revision. Sie werden nicht für Zwecke einer präventiven Verhaltens- oder Leistungsbewertung verwendet.
-2
-Die Protokollierung berücksichtigt das Datenschutzgesetz des Kantons BaselLandschaft, den Schutz der Privatsphäre im Rahmen der anwendbaren gesetzlichen Bestimmungen und weitere Bestimmungen zur Aufbewahrung von Dokumenten.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0771
-
-5
-
-140.551
-
-3
-
-Um die Sicherheitsanforderungen der Verwaltung zu gewährleisten, prüfen
-die von den Generalsekretärinnen oder Generalsekretären bezeichneten Stellen periodisch eine summarische Auswertung (ohne Rückschluss auf bestimmte Personen) der Benutzung der Systeme, Anwendungen, Netzwerke, E-Mail,
-Fernzugriff und Internet sowie die auf den Servern abgelegten Datenbestände.
-Ergibt sich aus der Überprüfung ein Verdacht auf Verstoss gegen dieses Reglement, so bleiben angemessene personenbezogene Prüfungen vorbehalten.
-Eine präventive personenbezogene Kontrolle ist nicht erlaubt.
-4
-Grundsätzlich werden die Mitarbeitenden im Voraus darüber informiert, wenn
-eine personenbezogene Prüfung vorgenommen wird. Auf die Vorankündigung
-kann verzichtet werden, wenn
-1.
-die Datensicherheit, insbesondere die Verfügbarkeit des Systems nicht
-mehr garantiert werden kann oder
-2.
-Anhaltspunkte für ein rechtswidriges, insbesondere strafbares Handeln
-vorliegen.
-Wird aufgrund der personenbezogenen Prüfung ein Missbrauch festgestellt,
-wird die zuständige Dienststelle bzw. die Strafverfolgungsbehörde informiert.
-5
-Die vorgesetzte Person darf die geschäftlichen Daten überprüfen, soweit dies
-für seine/ihre Aufsichtstätigkeit notwendig ist. Besondere Geheimhaltungsbestimmungen sowie die Bestimmungen über das Amtsgeheimnis bleiben vorbehalten.
-§ 14a * Geräterückgabe
-1
-Mitarbeitende sind verpflichtet, bei einem Stellenwechsel oder bei einem
-Wegfall der Gründe, die zur Geräteabgabe geführt haben, die Geräte zurückzugeben.
-§ 15
-Inkrafttreten
-1
-Dieses Reglement wurde vom Regierungsrat am 1. Januar 2003 in Kraft gesetzt.
-2
-Das Benutzungsreglement Informatik-Mittel ist von allen Mitarbeitenden, welche Informatikmittel einsetzen, zu unterschreiben. Die Direktionen regeln das
-Vorgehen zur Unterzeichnung.
-3
-Änderungen des Reglements haben für die Mitarbeitenden auch ohne schriftliche Bestätigung Gültigkeit, sofern ein anderer Erlass dies nicht erfordert. *
+Benutzungsreglement Informatikmittel
 
-* Änderungstabellen am Schluss des Erlasses
+Vom 16.12.2014 (Stand 01.01.2015)
 
-GS 34.0771
+Der Regierungsrat des Kantons Basel-Landschaft,
 
-140.551
+gestützt auf § 74 Absatz 2 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^1], § 4 Absatz 1 des Gesetzes vom 6. Juni 1983[^2] über die Organisation des Regierungsrates und der kantonalen Verwaltung und § 8 Absatz 3 des Gesetzes vom 10. Februar 2011[^3] über die Information und den Datenschutz,
 
-6
+beschliesst:
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+# 1 Allgemeine Bestimmungen
 
-Inkraft seit
+###### § 1 Geltungsbereich
 
-Element
+<sup>1</sup> Dieses Reglement gilt für die Mitarbeitenden der kantonalen Verwaltung (exkl. Schulen), die Mitglieder des Regierungsrates, die Mitarbeitenden der Finanzkontrolle, der Aufsichtsstelle Datenschutz, des Ombudsman sowie der Gerichte des Kantons Basel-Landschaft (nachfolgend «Mitarbeitende»).
 
-Wirkung
+<sup>2</sup> Das Reglement ist von allen Mitarbeitenden, die Informatikmittel nutzen, zu unterschreiben. Die vorgesetzten Stellen regeln das Vorgehen zur Unterzeichnung.
 
-Publiziert mit
+<sup>3</sup> Änderungen des Reglements sind den Mitarbeitenden in geeigneter Weise zu kommunizieren, haben für diese jedoch auch ohne schriftliche Bestätigung Gültigkeit, sofern nicht ein anderer Erlass dies erfordert.
 
-17.12.2002
+###### § 2 Zweck
 
-01.01.2003
+<sup>1</sup> Das Reglement ordnet die sichere und rechtmässige Benutzung von Informatikmitteln.
 
-Erlass
+<sup>2</sup> Es hat zum Zweck, die elektronischen Informationen bezüglich Vertraulichkeit, Verfügbarkeit und Integrität zu schützen, den wirtschaftlichen Einsatz der Informatikmittel zu gewährleisten sowie die Persönlichkeitsrechte der Mitarbeitenden zu wahren.
 
-Erstfassung
+###### § 3 Verantwortung
 
-GS 34.0771
+<sup>1</sup> Die Mitarbeitenden sind für die Verwendung der durch sie genutzten Informatikmittel im Rahmen der geltenden Rechtsordnung und dieses Reglements persönlich verantwortlich.
 
-22.08.2006
+<sup>2</sup> Die Vorgesetzten und die Projektleitenden sind verantwortlich für die Kommunikation und Durchsetzung des Reglements.
 
-01.09.2006
+###### § 4 Datenschutz und Informationssicherheit
 
-§ 4 Abs. 1
+<sup>1</sup> Beim Einsatz der Informatikmittel gelten insbesondere das Gesetz vom 10. Februar 2011[^4] über die Information und den Datenschutz, die Verordnung vom 4. Dezember 2012[^5] zum Gesetz über die Information und den Datenschutz sowie die Verordnung vom 11. März 2008[^6] über die Informationssicherheit und darauf basierende Regelungen.
 
-geändert
+###### § 5 Begriffe
 
-GS 35.955
+<sup>1</sup> Im Sinne dieses Reglements gelten als:
 
-22.08.2006
+- a. «Informatikmittel»: die zur Erfüllung geschäftlicher Aufgaben genutzte Hard- und Software inkl. Telefonie, Zugänge zu den Netzwerken der kantonalen Verwaltung sowie Dienste und Dienstleistungen, die intern und/oder von Dritten angeboten werden (z. B. Cloud);
+- b. «Hardware»: sämtliche technischen Geräte, welche die Bearbeitung, die Speicherung oder die Übermittlung von Daten ermöglichen (z. B. Computer, Notebooks, Memory Sticks, Mobiltelefone, Smartphones und Tablets);
+- c. «Software»: alle auf der Hardware zur Verfügung gestellten Betriebssysteme und Programme;
+- d. «Daten»: vom Kanton zur Erfüllung seiner Aufgaben bearbeitete oder dabei anfallende Informationen, unabhängig vom Datenträger (z. B. Festplatten, Memory Sticks, Notebooks);
+- e. «Cloud»: virtuelle Infrastruktur oder Dienstleistungen, die über ein Netzwerk angeboten werden (z.B. Datenspeicher, Rechenkapazität, Anwendungen);
+- f. «Social Media»: digitale Medien und Technologien, die einen Austausch von Kommunikation, Meinungen und medialen Inhalten einzeln oder in Gemeinschaft ermöglichen;
+- g. «Fernzugriff»: der Zugang zu den Netzwerken der kantonalen Verwaltung oder an diese angeschlossenen Systeme von ausserhalb der Räumlichkeiten der kantonalen Verwaltung (z.B. Telearbeitsplatz, Installation auf Drittgeräten).
 
-01.09.2006
+# 2 Nutzung der Informatikmittel
 
-§ 10 Abs. 3
+###### § 6 Sorgfältiger Gebrauch
 
-geändert
+<sup>1</sup> Die Mitarbeitenden haben die durch sie genutzten Informatikmittel sorgfältig und ressourcenschonend einzusetzen. Insbesondere sind sie dafür verantwortlich, dass die Nutzung keine Schäden an den Informatikmitteln selber, den damit verbundenen Systemen und Netzwerken oder an den darauf gespeicherten Daten zur Folge hat.
 
-GS 35.955
+<sup>2</sup> Die vom Kanton getroffenen Sicherheitsvorkehrungen dürfen nicht manipuliert oder entfernt werden.
 
-22.08.2006
+<sup>3</sup> Wenn eine Mitarbeitende bzw. ein Mitarbeitender ein Informatikmittel nicht unmittelbar in Gebrauch hat, ist der Zugang hierzu so zu sperren, dass dieser nur mit der persönlichen Zugangskennung entsperrt werden kann.
 
-01.09.2006
+<sup>4</sup> Die Mitarbeitenden haben sicherzustellen, dass ausgedruckte Dokumente mit besonderen Personendaten oder anderem schützenswertem Inhalt nicht von Unberechtigten eingesehen bzw. behändigt werden können.
 
-§ 13 Abs. 2
+###### § 7 Umgang mit Benutzerkennung und Passwörtern
 
-eingefügt
+<sup>1</sup> Die Mitarbeitenden sind für den sachgerechten Gebrauch der vorhandenen Zugangskontrolleinrichtungen und -massnahmen (z. B. Passwortwahl und –verwahrung, Zertifikate, SmartCard) verantwortlich.
 
-GS 35.955
+<sup>2</sup> Passwörter zu persönlichen Identifikationsmitteln wie z.B. Benutzerkennungen oder SmartCard sind vertraulich zu behandeln und dürfen nicht weitergegeben werden.
 
-22.08.2006
+###### § 8 Beschaffung, Installation und Rückgabe von Informatikmitteln
 
-01.09.2006
+<sup>1</sup> Die Informatikmittel werden durch die zuständige Beschaffungsstelle nach den geltenden Richtlinien und Standards beschafft.
 
-§ 14a
+<sup>2</sup> Die Installation und Verwendung von nicht vom Kanton zur Verfügung gestellter Hard- und/oder Software ist grundsätzlich untersagt. Ausnahmen bedürfen eines Beschlusses der Fachgruppe Informatik, des ITO-Rates oder des Regierungsrates.
 
-eingefügt
+<sup>3</sup> Mitarbeitende sind verpflichtet, bei einem Stellenwechsel oder bei einem Wegfall der Gründe, die zur Abgabe von Informatikmitteln geführt haben, diese unaufgefordert zurückzugeben.
 
-GS 35.955
+<sup>4</sup> Vor dem Austritt leiten die Mitarbeitenden die geschäftsrelevanten Daten aus ihrer persönlichen (nicht privaten) Ablage an die durch die vorgesetzte Person bezeichnete Stelle weiter. Nach dem Austritt werden Benutzerkonten und E-Mail-Account (wie alle anderen persönlichen und privaten Datenablagen) deaktiviert und anschliessend gelöscht. Die privaten E-Mails und Daten können die Mitarbeitenden mitnehmen.
 
-22.08.2006
+###### § 9 Fernzugriff
 
-01.09.2006
+<sup>1</sup> Aus betrieblichen oder geschäftlichen Gründen kann die vorgesetzte Person auf Antrag hin eine Bewilligung für den Fernzugriff erteilen. Die Bewilligung von Telearbeit erfolgt gemäss Richtlinie des Personalamtes betreffend Telearbeit beim Kanton Basel-Landschaft.
 
-§ 15 Abs. 3
+<sup>2</sup> Wird Fernzugriff über ein Drittgerät bewilligt, ist die bzw. der Mitarbeitende für einen funktionierenden und aktuellen Malwareschutz auf diesem Gerät verantwortlich.
 
-eingefügt
+<sup>3</sup> Für den Fernzugriff stellen die zentralen Informatikdienste sichere Zugänge zur Verfügung.
 
-GS 35.955
+<sup>4</sup> Im Falle eines Fernzugriffs werden den Mitarbeitenden keine Installations- oder Betriebskosten vergütet (Strom, Telefon etc.).
 
-* Änderungstabellen am Schluss des Erlasses
+###### § 10 Nutzung von E-Mail
 
-GS 34.0771
+<sup>1</sup> Die automatische Weiterleitung aus einem persönlichen kantonalen E-Mail-Account an interne oder externe E-Mail-Adressen ist nicht erlaubt.
 
-140.551
+<sup>2</sup> Bei Abwesenheit wird in der automatischen Abwesenheitsmeldung des kantonalen E-Mail-Accounts eine alternative Ansprechstelle bezeichnet.
 
-7
+###### § 11 Versand vertraulicher E-Mails und Daten
 
-Änderungstabelle - Nach Artikel
-Element
+<sup>1</sup> Vertrauliche E-Mails sind mit der Vertraulichkeitsoption «Vertraulich» zu markieren und zu versenden.
 
-Beschluss
+<sup>2</sup> Vertrauliche Daten, insbesondere Personendaten, dürfen nur verschlüsselt oder passwortgeschützt an E-Mail-Adressen ausserhalb der Verwaltung versendet werden. Es sind dafür die vom Kanton angebotenen Techniken zu verwenden.
 
-Inkraft seit
+###### § 12 Versand privater E-Mails
 
-Wirkung
+<sup>1</sup> Private E-Mails sind mit der Vertraulichkeitsoption «Privat» zu kennzeichnen und unter den Voraussetzungen von § 17 ohne kantonale Signatur zu versenden.
 
-Publiziert mit
+<sup>2</sup> Die Ablage privater E-Mails hat im Verzeichnis «Privat» zu erfolgen.
 
-Erlass
+<sup>3</sup> Die kantonale E-Mail-Adresse darf nicht für private Newsletter, Bestellungen, Wettbewerbe, soziale Netzwerke oder ähnliches verwendet werden.
 
-17.12.2002
+###### § 13 E-Mail-Versand an alle Mitarbeitenden
 
-01.01.2003
+<sup>1</sup> Jeder Massenversand an alle Mitarbeitenden der kantonalen Verwaltung bedarf der Bewilligung der für den Inhalt verantwortlichen Generalsekretärin bzw. des Generalsekretärs, der Landschreiberin bzw. des Landschreibers, der Leitungen der Finanzkontrolle und der Aufsichtsstelle Datenschutz, des Ombudsman oder der Gerichtsverwaltung.
 
-Erstfassung
+<sup>2</sup> Die Generalsekretären-Konferenz legt fest, wer die technische Berechtigung für einen solchen Versand erhält.
 
-GS 34.0771
+###### § 14 Nutzung des Kalenders
 
-§ 4 Abs. 1
+<sup>1</sup> Private und vertrauliche Kalendertermine sind mit der Vertraulichkeitsoption «Privat» zu kennzeichnen.
 
-22.08.2006
+<sup>2</sup> Vertrauliche Dokumente dürfen nur «Privat» markierten Kalenderterminen angehängt werden.
 
-01.09.2006
+###### § 15 Nutzung des Internets
 
-geändert
+<sup>1</sup> Alle an die Netzwerke der kantonalen Verwaltung angeschlossenen Geräte verwenden ausschliesslich den zentral angebotenen Internetzugang.
 
-GS 35.955
+<sup>2</sup> Es besteht kein Rechtsanspruch auf Zugang zum Internet.
 
-§ 10 Abs. 3
+<sup>3</sup> Der Regierungsrat behält sich das Recht vor, Informationen/Publikationen mit ungeeignetem Inhalt (z.B. pornografisch, rassendiskriminierend, unethisch, unmoralisch) zu sperren oder zu filtern.
 
-22.08.2006
+<sup>4</sup> Definitive Sperrungen aufgrund von sicherheitsrelevanten oder technischen Erfordernissen benötigen die Bewilligung der zuständigen IT-Gremien.
 
-01.09.2006
+###### § 16 Unangemessene Nutzung
 
-geändert
+<sup>1</sup> Die Nutzung der Informatikmittel muss unter Einhaltung der geltenden Rechtsordnung sowie unter Berücksichtigung der Interessen des Kantons erfolgen.
 
-GS 35.955
+<sup>2</sup> Es ist insbesondere verboten, auf Daten mit widerrechtlichem, urheberrechtsverletzendem, rassistischem, beleidigendem, pornografischem oder herabwürdigendem Inhalt zuzugreifen oder solche zu verbreiten.
 
-§ 13 Abs. 2
+###### § 17 Private Nutzung
 
-22.08.2006
+<sup>1</sup> Die private Nutzung der Informatikmittel ist erlaubt, sofern die beanspruchten Ressourcen (Arbeitszeit, Netzwerkkapazität, Speicherplatz, Verbindungszeit und -volumen) vernachlässigbar sind.
 
-01.09.2006
+<sup>2</sup> Die private Nutzung während der Arbeitszeit darf die Erfüllung zugewiesener Aufgaben nicht beeinträchtigen und ist auf das absolut Notwendige zu beschränken.
 
-eingefügt
+<sup>3</sup> Ausserhalb der Arbeitszeit ist den Mitarbeitenden eine über das Notwendige hinausgehende Nutzung (Gespräche, Datenvolumen, Kurzmitteilungen etc.) erlaubt, wenn sie die Kosten übernehmen.
 
-GS 35.955
+<sup>4</sup> Die Kosten für Nutzungen gemäss Absatz 3 sind von den Mitarbeitenden gemäss Instruktionen der Finanz- und Kirchendirektion als Negativspesen im ERP-System zu erfassen, wenn die private Nutzung eines Geräts den Betrag von monatlich 10 Franken übersteigt.
 
-§ 14a
+###### § 18 Datenablage und -speicherung
 
-22.08.2006
+<sup>1</sup> Daten, die nicht öffentlich oder zur Veröffentlichung bestimmt sind, müssen auf den Datenablagen der Zentralen Informatikdienste gespeichert werden. Insbesondere ist es untersagt, solche Daten auf privaten Datenträgern oder im Internet zu speichern (z. B. auf einer Website, einer Social Media-Plattform oder mittels eines persönlich eröffneten Cloud-Accounts).
 
-01.09.2006
+<sup>2</sup> Ausnahmen bedürfen der Bewilligung durch den ITO-Rat auf der Basis einer Risikoanalyse.
 
-eingefügt
+<sup>3</sup> Der Transport vertraulicher Daten, insbesondere Personendaten, auf Datenträgern darf nur verschlüsselt erfolgen. Diese Datenträger sind bei der zuständigen Beschaffungsstelle zu beziehen.
 
-GS 35.955
+<sup>4</sup> Private Daten sind (unter den Voraussetzungen von § 17) in einem mit dem Namen «Privat» bezeichneten Ordner abzulegen.
 
-§ 15 Abs. 3
+###### § 19 Datenzugriff bei unvorhersehbaren Abwesenheiten
 
-22.08.2006
+<sup>1</sup> Kommt es zu einer unvorhersehbaren Abwesenheit einer bzw. eines Mitarbeitenden und muss in dieser Zeit auf dessen bzw. deren Geschäftsdaten zugegriffen werden, muss ein solcher Datenzugriff durch die Generalsekretärin bzw. den Generalsekretär, die Landschreiberin bzw. den Landschreiber, die Leitungen der Finanzkontrolle und der Aufsichtsstelle Datenschutz, den Ombudsman oder die Gerichtsverwaltung im Einzelfall bewilligt werden.
 
-01.09.2006
+<sup>2</sup> Der Zugriff erfolgt durch die vorgesetzte Person sowie eine weitere Person nach dem 4-Augen-Prinzip.
 
-eingefügt
+<sup>3</sup> Der Vorgang wird protokolliert. Das Protokoll wird der abwesenden Person nach deren Rückkehr ausgehändigt.
 
-GS 35.955
+<sup>4</sup> Falls möglich, ist die abwesende Person vorgängig über den Zugriff zu informieren.
 
-* Änderungstabellen am Schluss des Erlasses
+# 3 Meldepflicht
 
-GS 34.0771
+###### § 20 Technische Mängel und sicherheitsrelevante Vorkommnisse
+
+<sup>1</sup> Feststellungen über technische Mängel und sicherheitsrelevante Vorkommnisse mit Bezug zu Informatikmitteln (z.B. unerklärliches Systemverhalten, Verlust oder Veränderung von Daten und Programmen, Verdacht auf Missbrauch der eigenen Benutzerkennung usw.) sind unverzüglich dem Service Desk zu melden.
+
+<sup>2</sup> Könnte die Information des Service Desk zu einem Interessenkonflikt führen oder ist dieser nicht erreichbar, ist die bzw. der Vorgesetzte zu informieren.
+
+###### § 21 Verlust
+
+<sup>1</sup> Bei Verlust eines Gerätes ist zwingend der Service Desk zu informieren und bei der zuständigen Polizeibehörde eine Diebstahl- oder Verlustanzeige zu erstatten.
+
+<sup>2</sup> Die SIM-Card ist durch den Mitarbeitenden umgehend vom Mobildienstanbieter sperren zu lassen.
+
+<sup>3</sup> Eine allfällige Schadensbeteiligung des bzw. der Mitarbeitenden richtet sich nach dem Gesetz vom 24. April 2008[^7] über die Haftung des Kantons und der Gemeinden.
+
+# 4 Kontroll- und Überwachungsmassnahmen
+
+###### § 22 Protokollierung
+
+<sup>1</sup> Protokolldaten dienen ausschliesslich der Datensicherheit und zur Sicherstellung eines ordnungsgemässen Betriebes, zu Zwecken der Datenschutzkontrolle und der IT-Revision. Sie werden nicht für eine präventive Verhaltens- oder Leistungsbewertung verwendet.
+
+<sup>2</sup> Die Protokollierung berücksichtigt die kantonalen Erlasse zu Datenschutz und Informationssicherheit und weitere Bestimmungen zur Aufbewahrung von Dokumenten.
+
+###### § 23 Kontrollen
+
+<sup>1</sup> Die von der Generalsekretärin bzw. dem Generalsekretär, der Landschreiberin bzw. dem Landschreiber, der Leitungen der Finanzkontrolle und der Aufsichtsstelle Datenschutz, dem Ombudsman und der Gerichtsverwaltung bezeichneten Stellen prüfen periodisch eine summarische, anonyme Auswertung (ohne Rückschluss auf bestimmte Personen) der Benutzung der Systeme, der Anwendungen, der Netzwerke, des E-Mail-Verkehrs, des Fernzugriffs und des Internetzugangs sowie die auf den Servern abgelegten Datenbestände.
+
+<sup>2</sup> Ergibt sich aus der Überprüfung ein Verdacht auf Verstoss gegen dieses Reglement, so bleiben angemessene personenbezogene Prüfungen vorbehalten.
+
+<sup>3</sup> Eine präventive personenbezogene Kontrolle ist nicht erlaubt.
+
+<sup>4</sup> Grundsätzlich werden die Mitarbeitenden im Voraus darüber informiert, wenn eine personenbezogene Prüfung vorgenommen wird. Auf die Vorankündigung kann verzichtet werden, wenn
+
+- a. die Datensicherheit, insbesondere die Verfügbarkeit des Systems, nicht mehr garantiert werden kann, oder
+- b. Anhaltspunkte für ein rechtswidriges, insbesondere strafbares Handeln vorliegen.
+
+<sup>5</sup> Wird aufgrund der personenbezogenen Prüfung ein Missbrauch festgestellt, wird die zuständige Dienststelle bzw. die Strafverfolgungsbehörde informiert.
+
+<sup>6</sup> Die vorgesetzte Person darf die geschäftlichen Daten überprüfen, soweit dies für ihre Aufsichtstätigkeit notwendig ist. Besondere Geheimhaltungsbestimmungen sowie die Bestimmungen über das Amtsgeheimnis bleiben vorbehalten.
+
+# 5 Schlussbestimmungen
+
+###### § 24 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Das Benutzungsreglement Informatik-Mittel vom 17. Dezember 2002[^8] wird aufgehoben.
+
+###### § 25 In-Kraft-Treten
+
+<sup>1</sup> Dieses Reglement tritt am 1. Januar 2015 in Kraft.
+
+GS 2014.123
+
+# Änderungstabelle - Nach Beschlussdatum
+
+| Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| 16.12.2014 | 01.01.2015 | Erlass | Erstfassung | GS 2014.123 |
+
+# Änderungstabelle - Nach Paragraf
+
+| Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| Erlass | 16.12.2014 | 01.01.2015 | Erstfassung | GS 2014.123 |
+
+[^1]: GS 29.276, SGS 100
+[^2]: GS 28.436, SGS 140
+[^3]: GS 37.1165, SGS 162
+[^4]: GS 37.1165, SGS 162
+[^5]: GS 37.1185, SGS 162.11
+[^6]: GS 36.0543, SGS 162.51
+[^7]: GS 36.0732, SGS 105
+[^8]: GS 34.0771, SGS 140.551
