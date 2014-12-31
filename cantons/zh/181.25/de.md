@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "181.25"
 title: "Reglement über die Entschädigungen an Mitglieder und Beauftragte landeskirchlicher Behörden und Kommissionen"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/127027/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/127030/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22696"
 format: "pdf"
 ---
@@ -50,7 +50,7 @@ c. Spesen:
 Fr. 125
 – als Reiseentschädigung die Reisekosten 2. Klasse für die Benützung öffentlicher Verkehrsmittel
 
-1. 1. 12 - 75
+1. 1. 15 - 87
 
 1
 
@@ -138,22 +138,38 @@ jährlichen Beitrag von Fr. 75.
 30. Juni.
 
 3. Landeskirchliche Rekurskommission
-§ 12. Mitglieder der landeskirchlichen Rekurskommission erhal- Besondere Entschädigungen
-ten neben den Entschädigungen gemäss § 1:
+§ 12.8 1 Die Mitglieder der landeskirchlichen Rekurskommission Besondere Enterhalten für die Behandlung von Rekursfällen neben den Entschädi- schädigungen
+gungen gemäss § 1 lit. a und c:
 – Zulage für die persönliche Vorbereitungsarbeit
-(Aktenstudium), pro Fall
+(Akten- und Rechtsstudium), pro Fall
 Fr. 135
-– Referatsentschädigung
+– Referatsentschädigung, pro Referat
 Fr. 440
-– Sitzungsprotokoll und Ausfertigung des Rekursentscheids Fr. 330
+– Sitzungsprotokoll
+Fr. 165
+– Ausfertigung des Rekursentscheids, pro Entscheid
+Fr. 165
+2 Die Geschäftsleitung der Rekurskommission kann bei umfangreicheren Fällen die Entschädigungen gemäss Abs. 1 auf höchstens den
+vierfachen Betrag erhöhen.
 
-1. 1. 12 - 75
+1. 1. 15 - 87
 
 3
 
 181.25
 
 Entschädigungsreglement
+
+Sekretariatsentschädigung
+
+§ 12 a.7 Die Mitglieder der landeskirchlichen Rekurskommission
+erhalten neben den Entschädigungen gemäss §§ 1 und 12 eine Entschädigung von Fr. 50 pro Stunde für umfangreichere Sekretariatsarbeiten.
+
+Auslagenersatz
+
+§ 12 b.7 Ausgewiesene Auslagen, namentlich für Büromaterialien,
+Porti und Telefonspesen, werden aufgrund jährlicher Abrechnungen
+vergütet.
 
 4. Kirchenrat
 Mitglieder des
@@ -193,17 +209,14 @@ b. Auslagenersatz
 
 § 18. Ausgewiesene Auslagen, namentlich für Büromaterialien
 und Telefonspesen, werden aufgrund jährlicher Abrechnungen vergütet.
-
-Dekanat, Diakonatskapitelspräsidium
-
-§ 19. Der Kirchenrat regelt die Entschädigungen und den Auslagenersatz für Dekaninnen und Dekane, Vizedekaninnen und Vizedekane, Präsidentinnen und Präsidenten sowie Vizepräsidentinnen
-und Vizepräsidenten der Diakonatskapitel.
-
 4
 
 Entschädigungsreglement
 
 181.25
+
+§ 19. Der Kirchenrat regelt die Entschädigungen und den Aus- Dekanat, Dialagenersatz für Dekaninnen und Dekane, Vizedekaninnen und Vize- konatskapitelsdekane, Präsidentinnen und Präsidenten sowie Vizepräsidentinnen präsidium
+und Vizepräsidenten der Diakonatskapitel.
 
 6. Schlussbestimmungen
 § 20. Änderungen dieses Reglements werden von der Kirchen- Revision
@@ -223,8 +236,12 @@ seit 1. Oktober 2011.
 seit 1. Oktober 2011.
 6 Fassung gemäss B vom 14. Juni 2011 (OS 66, 497; ABl 2011, 1834). In Kraft
 seit 1. Januar 2012.
+7 Eingefügt durch B vom 25. November 2014 (OS 69, 602; ABl 2014-11-28). In
+Kraft seit 1. Januar 2015.
+8 Fassung gemäss B vom 25. November 2014 (OS 69, 602; ABl 2014-11-28). In
+Kraft seit 1. Januar 2015.
 2
 
-1. 1. 12 - 75
+1. 1. 15 - 87
 
 5
