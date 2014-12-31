@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "581.111"
 title: "Verordnung zum Feuerwehrgesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/581.111/versions/1642/show_as_json"
+version: "2015-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/581.111/versions/2046/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1020"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Feuerwehrgesetz
 
 (Feuerwehrverordnung, FwV)
 
-Vom 04.12.1996 (Stand 01.01.2013)
+Vom 04.12.1996 (Stand 01.01.2015)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -137,7 +137,7 @@ beschliesst:
 
 <sup>1</sup> Die Brandschutzgesetzgebung legt fest, welche Betriebe als feuergefährlich gelten sowie welche Bauten und Räume zur Aufnahme einer grösseren Zahl von Personen dienen.
 
-<sup>2</sup> Die Kontrolle der Funktionsbereitschaft der besonderen Löscheinrichtungen, wie insbesondere von Löschposten und Handfeuerlöschern, hat nach der Brandschutzrichtlinie «Löscheinrichtungen», Ausgabe 2003, der Vereinigung Kantonaler Feuerversicherungen (VKF) zu erfolgen. \*
+<sup>2</sup> Die Kontrolle der Funktionsbereitschaft der besonderen Löscheinrichtungen, wie insbesondere von Löschposten und Handfeuerlöschern, hat nach der Brandschutzrichtlinie «Löscheinrichtungen»[^3], 01.01.2015/18-15de, der Vereinigung Kantonaler Feuerversicherungen (VKF) zu erfolgen. \*
 
 <sup>3</sup> Landwirtschaftliche Siedlungsbetriebe sind gewerblichen Betrieben gleichgestellt.
 
@@ -311,8 +311,8 @@ beschliesst:
 
 <sup>2</sup> Durch diese Verordnung werden aufgehoben:
 
-- 1. Die Verordnung zum Gesetz über das Feuerwehrwesen vom 18. Dezember 1972[^3];
-- 2. das Reglement des Verwaltungsrates der Gebäudeversicherungsanstalt über die Ausbildung von Feuerwehrinstruktoren, Chargierten und Spezialisten sowie die Durchführung von Einführungs- und Wiederholungskursen, Rapporten, Inspektionen und Übungskontrollen vom 15. Mai 1973[^4].
+- 1. Die Verordnung zum Gesetz über das Feuerwehrwesen vom 18. Dezember 1972[^4];
+- 2. das Reglement des Verwaltungsrates der Gebäudeversicherungsanstalt über die Ausbildung von Feuerwehrinstruktoren, Chargierten und Spezialisten sowie die Durchführung von Einführungs- und Wiederholungskursen, Rapporten, Inspektionen und Übungskontrollen vom 15. Mai 1973[^5].
 
 ###### § 32 Anpassung der Reglemente
 
@@ -377,6 +377,7 @@ Pfirter
 | 02.05.2007 | 01.01.2008 | § 30 | totalrevidiert | 2007 S. 193 |
 | 03.11.2010 | 01.01.2012 | § 22 Abs. 5 | geändert | 2011/6-02 |
 | 27.06.2012 | 01.01.2013 | § 11 Abs. 4 | geändert | 2012/6-10 |
+| 05.11.2014 | 01.01.2015 | § 13 Abs. 2 | geändert | 2014/6-17 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -396,6 +397,7 @@ Pfirter
 | § 11 Abs. 5 | 02.05.2007 | 01.01.2008 | geändert | 2007 S. 193 |
 | § 11 Abs. 6 | 02.05.2007 | 01.01.2008 | geändert | 2007 S. 193 |
 | § 13 Abs. 2 | 02.05.2007 | 01.01.2008 | geändert | 2007 S. 193 |
+| § 13 Abs. 2 | 05.11.2014 | 01.01.2015 | geändert | 2014/6-17 |
 | § 14 Abs. 1 | 02.05.2007 | 01.01.2008 | geändert | 2007 S. 193 |
 | § 14 Abs. 2 | 02.05.2007 | 01.01.2008 | geändert | 2007 S. 193 |
 | § 15 Abs. 1 | 02.05.2007 | 01.01.2008 | geändert | 2007 S. 193 |
@@ -424,5 +426,6 @@ Pfirter
 
 [^1]: SAR 581.100
 [^2]: Heute: Gemeindegesetz (SAR 171.100)
-[^3]: AGS Bd. 8 S. 396; Bd. 9 S. 455; Bd. 13 S. 261
-[^4]: Nicht in der AGS publiziert.
+[^3]: Anhang 10 zur Brandschutzverordnung (BSV) vom 23. März 2005 (SAR 585.113)
+[^4]: AGS Bd. 8 S. 396; Bd. 9 S. 455; Bd. 13 S. 261
+[^5]: Nicht in der AGS publiziert.
