@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "231.1"
 title: "Einführungsgesetz zur Bundesgesetzgebung über die Berufsbildung"
 lang: "de"
-version: "2014-08-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/231.1/versions/1592/show_as_json"
+version: "2015-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/231.1/versions/1763/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15661"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz<br>zur Bundesgesetzgebung über die Berufsbildung
 
 (EG-BB)
 
-vom 23.09.2007 (Stand 01.08.2014)
+vom 23.09.2007 (Stand 01.01.2015)
 
 Der Kantonsrat des Kantons St.Gallen
 
@@ -341,6 +341,10 @@ als Gesetz:[^3]
 - b) andere Qualifikationsverfahren;
 - c) weitere Angebote der Berufs-, Studien- und Laufbahnberatung.
 
+###### Art. 37a\* Gebühren von höchstens 80 Prozent der Kosten
+
+<sup>1</sup> Der Kanton erhebt Gebühren von höchstens 80 Prozent der Kosten für die Bildung der Berufsbildnerinnen und Berufsbildner.[^20]
+
 ###### Art. 38 Kostendeckende Gebühren
 
 <sup>1</sup> Der Kanton erhebt kostendeckende Gebühren:
@@ -360,7 +364,7 @@ als Gesetz:[^3]
 
 ###### Art. 40 Grundsatz
 
-<sup>1</sup> Verwaltungsverfahren und Rechtsschutz richten sich nach dem Gesetz über die Verwaltungsrechtspflege vom 16. Mai 1965[^20], soweit dieser Erlass nichts anderes bestimmt.
+<sup>1</sup> Verwaltungsverfahren und Rechtsschutz richten sich nach dem Gesetz über die Verwaltungsrechtspflege vom 16. Mai 1965[^21], soweit dieser Erlass nichts anderes bestimmt.
 
 ###### Art. 41 Rekurs a) Rektorin oder Rektor
 
@@ -390,17 +394,17 @@ als Gesetz:[^3]
 
 ###### Art. 45 Akteneinsicht im Strafverfahren
 
-<sup>1</sup> Die Strafbehörden gewähren der zuständigen Stelle des Kantons Akteneinsicht in Strafverfahren nach Art. 62 oder 63 des eidgenössischen Berufsbildungsgesetzes.[^21]
+<sup>1</sup> Die Strafbehörden gewähren der zuständigen Stelle des Kantons Akteneinsicht in Strafverfahren nach Art. 62 oder 63 des eidgenössischen Berufsbildungsgesetzes.[^22]
 
 # (7.) VII. Schlussbestimmungen
 
-###### Art. 46 [^22]
+###### Art. 46 [^23]
 
-###### Art. 47 [^23]
+###### Art. 47 [^24]
 
 ###### Art. 48 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Das Einführungsgesetz zur Bundesgesetzgebung über die Berufsbildung vom 19. Juni 1983[^24] wird aufgehoben.
+<sup>1</sup> Das Einführungsgesetz zur Bundesgesetzgebung über die Berufsbildung vom 19. Juni 1983[^25] wird aufgehoben.
 
 ###### Art. 49 Vollzugsbeginn
 
@@ -408,7 +412,7 @@ als Gesetz:[^3]
 
 ###### Art. 50 Referendum
 
-<sup>1</sup> Dieser Beschluss untersteht dem obligatorischen Finanzreferendum.[^25]
+<sup>1</sup> Dieser Beschluss untersteht dem obligatorischen Finanzreferendum.[^26]
 
 nGS 42-115
 
@@ -425,6 +429,7 @@ nGS 42-115
 | Art. 27b | eingefügt | 2014–051 | 29.04.2014 | 01.08.2014 |
 | Art. 36 | geändert | 47–43 | 31.01.2012 | *keine Angabe* |
 | Art. 36a | eingefügt | 47–43 | 31.01.2012 | *keine Angabe* |
+| Art. 37a | eingefügt | 2014-066 | 05.08.2014 | 01.01.2015 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
@@ -439,6 +444,7 @@ nGS 42-115
 | 29.04.2014 | 01.08.2014 | Gliederungstitel 4.1 | eingefügt | 2014–051 |
 | 29.04.2014 | 01.08.2014 | Art. 27a | eingefügt | 2014–051 |
 | 29.04.2014 | 01.08.2014 | Art. 27b | eingefügt | 2014–051 |
+| 05.08.2014 | 01.01.2015 | Art. 37a | eingefügt | 2014-066 |
 
 [^1]: ABl 2006, 2733 ff.
 [^2]: Bundesgesetz über die Berufsbildung vom 13. Dezember 2002 (SR 412.10; abgekürzt BBG); eidgenössische Verordnung über die Berufsbildung vom 19. November 2003 (SR 412.101; abgekürzt BBV).
@@ -459,9 +465,10 @@ nGS 42-115
 [^17]: Vgl. Art. 42 ff. BBG, Art. 23 ff. BBV.
 [^18]: Art. 9 Abs. 3 dieses Erlasses.
 [^19]: Vgl. Art. 6 ff. StipG, sGS 211.5.
-[^20]: sGS 951.1.
-[^21]: SR 412.10.
-[^22]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^20]: Art. 45 BBG, SR 412.10.
+[^21]: sGS 951.1.
+[^22]: SR 412.10.
 [^23]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^24]: nGS 36–76 (sGS 231.1)
-[^25]: Art. 6 RIG, sGS 125.1.
+[^24]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^25]: nGS 36–76 (sGS 231.1)
+[^26]: Art. 6 RIG, sGS 125.1.
