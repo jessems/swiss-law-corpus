@@ -1,10 +1,10 @@
 ---
 jurisdiction: "SG"
 number: "216.13"
-title: "Gebührentarif der Pädagogischen Hochschule des Kantons St.Gallen"
+title: "Gebührentarif der Pädagogischen Hochschule St.Gallen"
 lang: "de"
-version: "2014-09-01"
-source: "https://www.lexfind.ch/tolv/78764/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/185436/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15825"
 format: "pdf"
 ---
@@ -14,13 +14,13 @@ Gesetzessammlung des Kantons St.Gallen
 216.13
 
 Gebührentarif
-der Pädagogischen Hochschule des Kantons St.Gallen
-vom 16. August 2007 (Stand 1. September 2014)
+der Pädagogischen Hochschule St.Gallen*
+vom 16. August 2007 (Stand 1. Januar 2015)
 
-Der Rat der Pädagogischen Hochschule des Kantons St.Gallen
+Der Rat der Pädagogischen Hochschule St.Gallen
 erlässt
 gestützt auf Art. 6 und 14 Bst. a des Gesetzes über die Pädagogische Hochschule
-des Kantons St.Gallen vom 19. April 20061
+St.Gallen vom 19. April 20061*
 als Gebührentarif:2
 
 I. Grundsätze
@@ -30,7 +30,8 @@ Art. 1
 
 Geltungsbereich
 
-Der Gebührentarif der Pädagogischen Hochschule des Kantons St.Gallen (im Folgenden: PHSG) regelt die Erhebung:
+Der Gebührentarif der Pädagogischen Hochschule St.Gallen (im Folgenden:
+PHSG) regelt die Erhebung:*
 a) von Gebühren bei immatrikulierten Studierenden sowie übrigen Teilnehmenden an Lehrveranstaltungen;
 b) von Administrativ-, Benützungs- und übrigen Gebühren.
 1
@@ -47,21 +48,26 @@ Der Hochschulrat setzt die Gebühren fest.
 
 Die Regierung genehmigt den Gebührentarif.
 
-1
-2
-
-sGS 216.0.
-Von der Regierung genehmigt am 18. September 2007; im Amtsblatt veröffentlicht am 1. Oktober 2007, ABl 2007, 2821 ff.; in Vollzug ab 1. September 2007.
-
-nGS 42–111
-
-216.13
 Art. 3
 
 Gebührenreglement
 
-Art und Höhe der Gebühren sind im Anhang 3 zu diesem Erlass als Gebührenreglement geregelt.
+Art und Höhe der Gebühren sind im Anhang3 zu diesem Erlass als Gebührenreglement geregelt.
 1
+
+1
+2
+3
+
+sGS 216.0.
+Von der Regierung genehmigt am 18. September 2007; im Amtsblatt veröffentlicht am 1.
+Oktober 2007, ABl 2007, 2821 ff.; in Vollzug ab 1. September 2007.
+In der Gesetzessammlung nicht veröffentlicht; zu beziehen beim Rektorat der Pädagogischen
+Hochschule St.Gallen, Notkerstrasse 27, 9000 St.Gallen.
+
+nGS 42–111
+
+216.13
 
 II. Zulassungsgebühren
 Art. 4
@@ -78,7 +84,8 @@ Art. 5
 
 Immatrikulationsgebühr
 
-Die Immatrikulation an der PHSG erfolgt gegen Gebühr. Bei Nichtantritt des Studiums erfolgt keine Rückerstattung.
+Die Immatrikulation an der PHSG erfolgt gegen Gebühr. Bei Nichtantritt des
+Studiums erfolgt keine Rückerstattung.
 1
 
 III. Studiengebühren
@@ -112,36 +119,26 @@ b) für Teilnehmende an Weiterbildungsveranstaltungen
 Teilnehmerinnen und Teilnehmer an Lehrveranstaltungen der Weiterbildung bezahlen die vom Veranstalter festgelegte Gebühr.
 1
 
-3
-
-2
-
-In der Gesetzessammlung nicht veröffentlicht; zu beziehen beim Rektorat der Pädagogischen
-Hochschule des Kantons St.Gallen, Notkerstrasse 27, 9000 St.Gallen.
-
-216.13
-
 IV. Prüfungsgebühren
-Art. 9
+Art. 9*
 
-(4.)
-
-Aufnahmeprüfung Studiengang Kindergarten- und Primarstufe
-
-Die Gebühr für die Aufnahmeprüfung für den Studiengang Kindergarten- und
-Primarstufe wird bei der Anmeldung erhoben.
-1
+…
 
 Art. 10
 
 Zwischenprüfung und Studienabschluss*
 
-Es wird eine Gebühr für die Zwischenprüfung und eine Gebühr für den Studien abschluss erhoben.*
+(4.)
+
+Es wird eine Gebühr für die Zwischenprüfung und eine Gebühr für den Studienabschluss erhoben.*
 1
 
 Die einzelnen Modulabschlüsse für immatrikulierte Studierende sowie die Korrektur der Semester- und Diplomarbeiten sind gebührenfrei.
 2
 
+2
+
+216.13
 Art. 11
 
 Wiederholung der Zwischenprüfung*
@@ -169,8 +166,8 @@ Die Gebühren für die Erbringung von Verwaltungsleistungen durch die PHSG
 sind in einem separaten Tarif festgelegt.
 1
 
-Die Benützung der Infrastruktur und die Inanspruchnahme von Dienstleistungen
-der PHSG sind gebührenpflichtig. Art und Höhe der Tarife werden durch die Verwaltungsdirektion festgelegt.
+Die Benützung der Infrastruktur und die Inanspruchnahme von Dienstleistungen der PHSG sind gebührenpflichtig. Art und Höhe der Tarife werden durch die
+Verwaltungsdirektion festgelegt.
 2
 
 Art. 14
@@ -179,10 +176,6 @@ Gebührenrahmen
 
 Im Gebührenreglement wird der Rahmen für die Entscheid- und Rekursgebühren festgelegt.
 1
-
-3
-
-216.13
 
 VI. Gebührenerlass
 Art. 15
@@ -202,6 +195,10 @@ b) Studierende eines Studienaustauschs
 Studierende, die im Rahmen eines Austauschprogramms an der PHSG studieren,
 haben keine Studiengebühren zu entrichten.
 1
+
+3
+
+216.13
 
 VII. Schlussbestimmungen
 Art. 17
@@ -243,10 +240,18 @@ nGS 38–71 (sGS 216.13).
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
+Erlasstitel
+Ingress
+Art. 1, Abs. 1
+Art. 9
 Art. 10
 
 Änderungstyp
 Grunderlass
+geändert
+geändert
+geändert
+aufgehoben
 Artikeltitel geändert
 geändert
 Artikeltitel geändert
@@ -258,12 +263,26 @@ Art. 11, Abs. 1
 
 nGS-Fundstelle
 42–111
+2015-066
+2015-066
+2015-066
+2015-066
 2014-063
 
-Erlassdatum Vollzugsbeginn
+Erlassdatum
 16.08.2007
+24.06.2015
+24.06.2015
+24.06.2015
+24.06.2015
+18.06.2014
+
+Vollzugsbeginn
 01.09.2007
-18.06.2014
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
 01.09.2014
 
 2014-063
@@ -280,29 +299,15 @@ Erlassdatum Vollzugsbeginn
 18.06.2014
 
 01.09.2014
-
-Änderungstyp
-Grunderlass
-Artikeltitel geändert
-geändert
-Artikeltitel geändert
-geändert
-
-nGS-Fundstelle
-42–111
-2014-063
 
 * Änderungstabelle - Nach Erlassdatum
-Erlassdatum Vollzugsbeginn
+Erlassdatum Vollzugsbeginn Bestimmung
 16.08.2007
 01.09.2007
+Erlass
 18.06.2014
 01.09.2014
-
-Bestimmung
-Erlass
 Art. 10
-
 18.06.2014
 18.06.2014
 
@@ -313,13 +318,43 @@ Art. 10, Abs. 1
 Art. 11
 
 18.06.2014
+24.06.2015
+24.06.2015
+24.06.2015
+24.06.2015
 
 01.09.2014
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
 
 Art. 11, Abs. 1
+Erlasstitel
+Ingress
+Art. 1, Abs. 1
+Art. 9
 
+Änderungstyp
+Grunderlass
+Artikeltitel geändert
+geändert
+Artikeltitel geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+
+nGS-Fundstelle
+42–111
 2014-063
 2014-063
 2014-063
+2014-063
+2015-066
+2015-066
+2015-066
+2015-066
 
 5
