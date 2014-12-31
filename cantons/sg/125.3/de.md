@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "125.3"
 title: "Gesetz über die Urnenabstimmungen"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/125.3/versions/1351/show_as_json"
+version: "2015-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/125.3/versions/1756/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16194"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Urnenabstimmungen
 
 (UAG)
 
-vom 04.07.1971 (Stand 01.01.2013)
+vom 04.07.1971 (Stand 01.01.2015)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -91,9 +91,9 @@ als Gesetz:[^4]
 
 - a) Name, Vorname, Jahrgang und Adresse des Stimmberechtigten;
 - b) Datum der Abstimmung;
-- c) Erklärung für die briefliche Stimmabgabe, wenn es der Rat beschliesst.
+- c)\* Erklärung für die briefliche Stimmabgabe.
 
-<sup>2</sup> Die Gemeinde kann den Stimmausweis auf das für das Stimmmaterial oder auf das für die briefliche Stimmabgabe bestimmte Kuvert aufdrucken.
+<sup>2</sup> …\*
 
 <sup>3</sup> Bei unterschiedlicher Stimmberechtigung unterscheiden sich die Stimmausweise in der Farbe.
 
@@ -272,7 +272,7 @@ als Gesetz:[^4]
 <sup>2</sup> Die zuständige Stelle der Gemeinde, bei kantonalen Wahlen das zuständige Departement, entscheidet über das Zustandekommen der stillen Wahl und veröffentlicht den Entscheid:
 
 - a) bei der Wahl der Mitglieder von Ständerat und Regierung sowie von Kreisgerichten im kantonalen Amtsblatt;
-- b) bei der Wahl von Gemeindebehörden durch öffentlichen Anschlag sowie in den amtlichen Publikationsorganen.
+- b)\* bei der Wahl von Gemeindebehörden in den amtlichen Publikationsorganen.
 
 ###### Art. 21 Abgabe von Adressen
 
@@ -298,6 +298,8 @@ als Gesetz:[^4]
 <sup>1</sup> Der Stimmzettel trägt die Bezeichnung «Stimmzettel» und nennt den Kreis, das Datum und den Gegenstand der Abstimmung.
 
 <sup>2</sup> Zur Unterscheidung verschiedener Vorlagen können die Stimmzettel verschiedene Farben aufweisen, durch Ziffern gekennzeichnet und mit weiteren Unterscheidungsmerkmalen versehen werden.
+
+<sup>3</sup> Für Wahlen und Sachabstimmungen werden gesonderte Stimmzettel verwendet.\*
 
 ###### Art. 23<sup>bis</sup>\* b) Inhalt
 
@@ -402,7 +404,7 @@ als Gesetz:[^4]
 - d) mit nichtamtlichen Kontrollzeichen;
 - e) mit ehrverletzenden Bemerkungen.
 
-###### Art. 33 Wahlen a) massgebendes Stimmenmehr
+###### Art. 33 Majorzwahlen a) massgebendes Stimmenmehr\*
 
 <sup>1</sup> Im ersten Wahlgang entscheidet das absolute Mehr. Es ist erreicht, wenn ein Kandidat mehr als die Hälfte der gültigen Stimmen auf sich vereinigt.
 
@@ -416,7 +418,7 @@ als Gesetz:[^4]
 
 <sup>2</sup> Erhalten mehrere Kandidaten gleich viele Stimmen, so entscheidet das Los.
 
-<sup>3</sup> Das Los wird für die kantonalen Wahlen durch den Landammann in Anwesenheit der Regierung, bei den übrigen Wahlen in Anwesenheit des Stimmbüros durch den Vorsitzenden gezogen.\*
+<sup>3</sup> Das Los wird für die kantonalen Wahlen durch den Regierungspräsidenten in Anwesenheit der Regierung, bei den übrigen Wahlen in Anwesenheit des Stimmbüros durch den Vorsitzenden gezogen.\*
 
 ###### Art. 35\* c) Bereinigung der gültigen Stimmzettel
 
@@ -500,7 +502,7 @@ als Gesetz:[^4]
 
 ###### Art. 43 Veröffentlichung
 
-<sup>1</sup> Das Gemeindeergebnis wird vom Stimmbüro durch öffentlichen Anschlag bekanntgegeben.
+<sup>1</sup> Das Stimmbüro gibt das Ergebnis von Gemeindeabstimmungen bekannt. Der Rat bezeichnet die Form der Bekanntgabe.\*
 
 <sup>2</sup> In eidgenössischen und kantonalen Abstimmungen gibt das zuständige Departement[^13], das vorläufige kantonale Ergebnis bekannt.\*
 
@@ -658,6 +660,8 @@ nGS 42–84
 | Art. 5a | eingefügt | 44–96 | 16.06.2009 | *keine Angabe* |
 | Art. 5<sup>bis</sup> | geändert | 38–39 | 03.04.2003 | *keine Angabe* |
 | Art. 5<sup>ter</sup> | eingefügt | 24–53 | 09.11.1989 | *keine Angabe* |
+| Art. 5<sup>ter</sup>, Abs. 1, c) | geändert | 2014-057 | 05.08.2014 | 01.01.2015 |
+| Art. 5<sup>ter</sup>, Abs. 2 | aufgehoben | 2014-057 | 05.08.2014 | 01.01.2015 |
 | Art. 6, Abs. 1 | geändert | 24–53 | 09.11.1989 | *keine Angabe* |
 | Art. 6, Abs. 2 | geändert | 24–53 | 09.11.1989 | *keine Angabe* |
 | Art. 7, Abs. 1 | geändert | 24–53 | 09.11.1989 | *keine Angabe* |
@@ -685,8 +689,10 @@ nGS 42–84
 | Art. 20<sup>bis</sup>a | geändert | 41–63 | 30.05.2006 | *keine Angabe* |
 | Art. 20<sup>ter</sup> | geändert | 44–52 | 01.06.2008 | *keine Angabe* |
 | Art. 20<sup>quater</sup> | geändert | 44–52 | 01.06.2008 | *keine Angabe* |
+| Art. 20<sup>quater</sup>, Abs. 2, b) | geändert | 2014-057 | 05.08.2014 | 01.01.2015 |
 | Art. 22 | geändert | 41–63 | 30.05.2006 | *keine Angabe* |
 | Art. 23 | geändert | 41–63 | 30.05.2006 | *keine Angabe* |
+| Art. 23, Abs. 3 | eingefügt | 2014-057 | 05.08.2014 | 01.01.2015 |
 | Art. 23<sup>bis</sup> | eingefügt | 41–63 | 30.05.2006 | *keine Angabe* |
 | Art. 24 | aufgehoben | 41–63 | 30.05.2006 | *keine Angabe* |
 | Art. 24<sup>bis</sup> | aufgehoben | 41–63 | 30.05.2006 | *keine Angabe* |
@@ -699,7 +705,9 @@ nGS 42–84
 | Art. 30, Abs. 2 | geändert | 24–53 | 09.11.1989 | *keine Angabe* |
 | Art. 31, Abs. 2 | geändert | 24–53 | 09.11.1989 | *keine Angabe* |
 | Art. 32 | geändert | 41–63 | 30.05.2006 | *keine Angabe* |
+| Art. 33 | Artikeltitel geändert | 2014-057 | 05.08.2014 | 01.01.2015 |
 | Art. 34, Abs. 3 | geändert | 34–42 | 01.04.1999 | *keine Angabe* |
+| Art. 34, Abs. 3 | geändert | 2014-057 | 05.08.2014 | 01.01.2015 |
 | Art. 35 | geändert | 41–63 | 30.05.2006 | *keine Angabe* |
 | Art. 37 | geändert | 38–54 | 07.01.2002 | *keine Angabe* |
 | Art. 38, Abs. 1 | geändert | 24–53 | 09.11.1989 | *keine Angabe* |
@@ -712,6 +720,7 @@ nGS 42–84
 | Art. 41<sup>bis</sup> | eingefügt | 24–53 | 09.11.1989 | *keine Angabe* |
 | Art. 42 | geändert | 38–39 | 03.04.2003 | *keine Angabe* |
 | Art. 42, Abs. 1, c) | aufgehoben | 34–42 | 01.04.1999 | *keine Angabe* |
+| Art. 43, Abs. 1 | geändert | 2014-057 | 05.08.2014 | 01.01.2015 |
 | Art. 43, Abs. 2 | geändert | 24–53 | 09.11.1989 | *keine Angabe* |
 | Art. 43, Abs. 2 | geändert | 34–42 | 01.04.1999 | *keine Angabe* |
 | Art. 43, Abs. 3 | geändert | 34–42 | 01.04.1999 | *keine Angabe* |
@@ -839,6 +848,13 @@ nGS 42–84
 | 16.06.2009 | *keine Angabe* | Art. 65 | geändert | 44–96 |
 | 24.04.2012 | 01.01.2013 | Art. 3<sup>bis</sup> | eingefügt | 47–149 |
 | 07.08.2012 | 01.01.2013 | Art. 16<sup>bis</sup> | geändert | 47–139 |
+| 05.08.2014 | 01.01.2015 | Art. 5<sup>ter</sup>, Abs. 1, c) | geändert | 2014-057 |
+| 05.08.2014 | 01.01.2015 | Art. 5<sup>ter</sup>, Abs. 2 | aufgehoben | 2014-057 |
+| 05.08.2014 | 01.01.2015 | Art. 20<sup>quater</sup>, Abs. 2, b) | geändert | 2014-057 |
+| 05.08.2014 | 01.01.2015 | Art. 23, Abs. 3 | eingefügt | 2014-057 |
+| 05.08.2014 | 01.01.2015 | Art. 33 | Artikeltitel geändert | 2014-057 |
+| 05.08.2014 | 01.01.2015 | Art. 34, Abs. 3 | geändert | 2014-057 |
+| 05.08.2014 | 01.01.2015 | Art. 43, Abs. 1 | geändert | 2014-057 |
 
 [^1]: ABl 1969, 1465.
 [^2]: nGS 25-61 (sGS 111.1)
