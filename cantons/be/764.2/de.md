@@ -3,159 +3,152 @@ jurisdiction: "BE"
 number: "764.2"
 title: "Personentransportverordnung"
 lang: "de"
-version: "2012-03-01"
-source: "https://www.lexfind.ch/tolv/106210/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/253545/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20220"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-764.2
-17. September 1997
-
 Personentransportverordnung (PTV)
+
+vom 17.09.1997 (Stand 01.01.2015)
+
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 36 der Verordnung des Bundesrates vom 4. November 2009 über die
-Personenbeförderung (VPB [SR 745.11]), [Ingress Fassung vom 21. 12. 2011]
-auf Antrag der Bau-, Verkehrs- und Energiedirektion,
+
+gestützt auf Artikel 36 der Verordnung des Bundesrates vom 4. November 2009 über die Personenbeförderung (VPB[^1]),
+
+auf Antrag der Bau-, Verkehrs- und Energiedirektion, \*
+
 beschliesst:
-I. Zuständigkeiten und Bewilligungsvoraussetzungen
-Art. 1 [Fassung vom 29. 1. 2003]
-Zweck,
-Geltungsbereich
-Diese Verordnung regelt die Erteilung von kantonalen Personentransportbewilligungen (Art. 7 und 30 VPB
-[Fassung vom 21. 12. 2011] ).
 
-Art. 2
-Zuständige Behörden
-1 Das Amt für öffentlichen Verkehr (AÖV) ist zuständig für die Erteilung, Erneuerung, Übertragung,
+# 1 Zuständigkeiten und Bewilligungsvoraussetzungen
 
-Änderung und den Widerruf der Personentransportbewilligungen.
-2 Es übt die Aufsicht über die Personentransporte aus, soweit es sich nicht um Belange der
+###### Art. 1 \* Zweck, Geltungsbereich
 
-Strassenverkehrsgesetzgebung handelt.
-Art. 3
-Bewilligungserfordernis und -voraussetzungen
-1 Das Bundesrecht regelt, für welche Personenbeförderungen eine kantonale
+<sup>1</sup> Diese Verordnung regelt die Erteilung von kantonalen Personentransportbewilligungen (Art. 7 und 30 VPB). \*
 
-Personentransportbewilligung nötig ist und unter welchen Voraussetzungen sie erteilt wird (Art. 7 und 30
-VPB [Fassung vom 21. 12. 2011] ). [Fassung vom 29. 1. 2003]
-2 Mit der Bewilligung können Bedingungen und Auflagen verbunden werden.
+###### Art. 2 Zuständige Behörden
 
-Art. 4
-Dauer
-Eine Personentransportbewilligung wird für höchstens zehn Jahre, eine Bewilligung für einen
-Versuchsbetrieb in der Regel für drei Jahre erteilt.
-Art. 4a [Eingefügt am 29. 1. 2003]
-Bewilligungsinhaberin oder Bewilligungsinhaber
-1 Die Bewilligung gilt für die Gesuchstellenden.
-2 Die Bewilligungsinhaberin oder der Bewilligungsinhaber kann den Transportdienst durch Dritte
+<sup>1</sup> Das Amt für öffentlichen Verkehr und Verkehrskoordination (AöV) ist zuständig für die Erteilung, Erneuerung, Übertragung, Änderung und den Widerruf der Personentransportbewilligungen. \*
 
-durchführen lassen.
-3 Wenn Dritte den Transportdienst durchführen, sind dem AÖV deren Namen, Vornamen und
+<sup>2</sup> Es übt die Aufsicht über die Personentransporte aus, soweit es sich nicht um Belange der Strassenverkehrsgesetzgebung handelt.
 
-Wohnadresse oder Firma, Sitz und Adresse zu melden.
-II. Verfahren
-Art. 5
-Gesuche
-1 Gesuche um Erteilung, Erneuerung, Übertragung oder Änderung der Bewilligung sind in zwei
+###### Art. 3 Bewilligungserfordernis und -voraussetzungen
 
-Exemplaren dem AÖV spätestens drei Monate vor dem Zeitpunkt, auf welchen die Fahrten aufgenommen
-werden sollen, einzureichen.
+<sup>1</sup> Das Bundesrecht regelt, für welche Personenbeförderungen eine kantonale Personentransportbewilligung nötig ist und unter welchen Voraussetzungen sie erteilt wird (Art. 7 und 30 VPB). \*
 
-2 Die Gesuche haben zu enthalten
+<sup>2</sup> Mit der Bewilligung können Bedingungen und Auflagen verbunden werden.
 
-a
+###### Art. 4 Dauer
 
-Namen, Vornamen und Wohnadresse oder Firma, Sitz und Adresse der oder des
-Gesuchstellenden,
+<sup>1</sup> Eine Personentransportbewilligung wird für höchstens zehn Jahre, eine Bewilligung für einen Versuchsbetrieb in der Regel für drei Jahre erteilt.
 
-b
+###### Art. 4a \* Bewilligungsinhaberin oder Bewilligungsinhaber
 
-die Begründung des Bedürfnisses für die beantragte Verkehrsverbindung,
+<sup>1</sup> Die Bewilligung gilt für die Gesuchstellenden.
 
-c
+<sup>2</sup> Die Bewilligungsinhaberin oder der Bewilligungsinhaber kann den Transportdienst durch Dritte durchführen lassen.
 
-eine topografische Karte mit Angabe der vorgesehenen Fahrstrecken, Angabe und Bezeichnung
-der Haltestellen und Angabe der Entfernungen,
+<sup>3</sup> Wenn Dritte den Transportdienst durchführen, sind dem AÖV deren Namen, Vornamen und Wohnadresse oder Firma, Sitz und Adresse zu melden.
 
-d
+# 2 Verfahren
 
-Angaben, ob die Linie ganzjährig oder nur während einer bestimmten Zeitspanne des Jahres
-geführt wird,
+###### Art. 5 Gesuche
 
-e
+<sup>1</sup> Gesuche um Erteilung, Erneuerung, Übertragung oder Änderung der Bewilligung sind in zwei Exemplaren dem AÖV spätestens drei Monate vor dem Zeitpunkt, auf welchen die Fahrten aufgenommen werden sollen, einzureichen.
 
-die Bezeichnung der zum Einsatz vorgesehenen Fahrzeuge und Schiffe (Marke, Typ, Jahrgang,
-Platzzahl), soweit sie nicht bereits im konzessionierten Verkehr eingesetzt werden, [Fassung vom
-29. 1. 2003]
+<sup>2</sup> Die Gesuche haben zu enthalten
 
-f
+- a Namen, Vornamen und Wohnadresse oder Firma, Sitz und Adresse der oder des Gesuchstellenden,
+- b die Begründung des Bedürfnisses für die beantragte Verkehrsverbindung,
+- c eine topografische Karte mit Angabe der vorgesehenen Fahrstrecken, Angabe und Bezeichnung der Haltestellen und Angabe der Entfernungen,
+- d Angaben, ob die Linie ganzjährig oder nur während einer bestimmten Zeitspanne des Jahres geführt wird,
+- e \* die Bezeichnung der zum Einsatz vorgesehenen Fahrzeuge und Schiffe (Marke, Typ, Jahrgang, Platzzahl), soweit sie nicht bereits im konzessionierten Verkehr eingesetzt werden,
+- f den Zeitpunkt der vorgesehenen Betriebsaufnahme,
+- g die gewünschte Bewilligungsdauer,
+- h \* den Fahrplan und den Tarif,
+- i \* bei Durchführung des Transportdienstes durch Dritte (Art. 4a) deren Namen, Vornamen und Wohnadresse oder Firma, Sitz und Adresse.
 
-den Zeitpunkt der vorgesehenen Betriebsaufnahme,
+<sup>3</sup> Das AÖV kann weitere Unterlagen verlangen.
 
-g
+###### Art. 6 Anhörungsverfahren
 
-die gewünschte Bewilligungsdauer,
+<sup>1</sup> Vor der Erteilung einer Personentransportbewilligung kann das AÖV die betroffenen Gemeinden, betroffene Dritte und Behörden anhören.
 
-h
+###### Art. 7 Aufnahme des Fahrbetriebs
 
-den Fahrplan und den Tarif, [Fassung vom 29. 1. 2003]
+<sup>1</sup> Der Fahrbetrieb darf erst aufgenommen werden, wenn die Bewilligung erteilt ist.
 
-i
+###### Art. 8 \* Technische und persönliche Vorschriften
 
-bei Durchführung des Transportdienstes durch Dritte (Art. 4a) deren Namen, Vornamen und
-Wohnadresse oder Firma, Sitz und Adresse. [Eingefügt am 29. 1. 2003]
+<sup>1</sup> Fahrzeuge, Schiffe und deren Führerinnen und Führer müssen die Anforderungen der Gesetzgebung über die entsprechenden Verkehrsträger und deren Führung erfüllen.
 
-3 Das AÖV kann weitere Unterlagen verlangen.
+###### Art. 9 Gebühren
 
-Art. 6
-Anhörungsverfahren
-Vor der Erteilung einer Personentransportbewilligung kann das AÖV die betroffenen Gemeinden,
-betroffene Dritte und Behörden anhören.
-Art. 7
-Aufnahme des Fahrbetriebs
-Der Fahrbetrieb darf erst aufgenommen werden, wenn die Bewilligung erteilt ist.
-Art. 8 [Fassung vom 29. 1. 2003]
-Technische und persönliche Vorschriften
-Fahrzeuge, Schiffe und deren Führerinnen und Führer müssen die Anforderungen der Gesetzgebung
-über die entsprechenden Verkehrsträger und deren Führung erfüllen.
-Art. 9
-Gebühren
-Die Gebühren werden nach Zeitaufwand bemessen und richten sich nach der Verordnung vom 22.
-Februar 1995 über die Gebühren der Kantonsverwaltung [BSG 154.21] (Gebührenverordnung, GebV).
-Art. 10 [Fassung vom 29. 1. 2003]
-Meldepflicht
-Wer regelmässig und gewerbsmässig Personen befördert, hat dem AÖV Auskunft über seinen Betrieb zu
-erteilen.
-III. Übergangs- und Schlussbestimmungen
-Art. 11
-Übergangsbestimmungen
-1 Über Gesuche, die beim Inkrafttreten dieser Verordnung hängig sind, wird nach dieser Verordnung
+<sup>1</sup> Die Gebühren werden nach Zeitaufwand bemessen und richten sich nach der Verordnung vom 22. Februar 1995 über die Gebühren der Kantonsverwaltung[^2] (Gebührenverordnung, GebV).
 
-entschieden.
-2 Über den Widerruf von Bewilligungen, die der Bund in den Jahren 1996 und 1997 erteilt hat, entscheidet
+###### Art. 10 Meldepflicht
 
-das AÖV.
-Art. 12
+<sup>1</sup> Wer regelmässig und gewerbsmässig Personen befördert, hat dem AÖV Auskunft über seinen Betrieb zu erteilen. \*
 
-Vollzug
-Das AÖV vollzieht diese Verordnung.
-Art. 13
-Änderung eines Erlasses
-Die Verordnung vom 22. Februar 1995 über die Gebühren der Kantonsverwaltung [BSG 154.21]
-(Gebührenverordnung; GebV) wird wie folgt geändert:
-Art. 14
-Inkrafttreten
-Diese Verordnung tritt am 1. Januar 1998 in Kraft.
-Bern, 17. September 1997
-Im Namen des Regierungsrates
-Die Präsidentin: Zölch
-Der Staatsschreiber: Nuspliger
-Anhang
-17.9.1997 V
-BAG 97–75, in Kraft am 1. 1. 1998
-Änderungen
-29.1.2003 V
-BAG 03–25, in Kraft am 1. 4. 2003
-21.12.2011 V
-über das Angebot im öffentlichen Verkehr, BAG 12–13 (II.), in Kraft am 1. 3. 2012
+# 3 Übergangs- und Schlussbestimmungen
+
+###### Art. 11 Übergangsbestimmungen
+
+<sup>1</sup> Über Gesuche, die beim Inkrafttreten dieser Verordnung hängig sind, wird nach dieser Verordnung entschieden.
+
+<sup>2</sup> Über den Widerruf von Bewilligungen, die der Bund in den Jahren 1996 und 1997 erteilt hat, entscheidet das AÖV.
+
+###### Art. 12 Vollzug
+
+<sup>1</sup> Das AÖV vollzieht diese Verordnung.
+
+###### Art. 13 Änderung eines Erlasses
+
+<sup>1</sup> Die Verordnung vom 22. Februar 1995 über die Gebühren der Kantonsverwaltung[^3] (Gebührenverordnung; GebV) wird wie folgt geändert:
+
+###### Art. 14 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 1998 in Kraft.
+
+Bern, 17. September 1997 Im Namen des Regierungsrates Die Präsidentin: Zölch Der Staatsschreiber: Nuspliger
+
+Änderungstabelle - nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| 17.09.1997 | 01.01.1998 | Erlass | Erstfassung | 97-75 |
+| 29.01.2003 | 01.04.2003 | Art. 1 | geändert | 03-25 |
+| 29.01.2003 | 01.04.2003 | Art. 3 Abs. 1 | geändert | 03-25 |
+| 29.01.2003 | 01.04.2003 | Art. 4a | eingefügt | 03-25 |
+| 29.01.2003 | 01.04.2003 | Art. 5 Abs. 2, e | geändert | 03-25 |
+| 29.01.2003 | 01.04.2003 | Art. 5 Abs. 2, h | geändert | 03-25 |
+| 29.01.2003 | 01.04.2003 | Art. 5 Abs. 2, i | eingefügt | 03-25 |
+| 29.01.2003 | 01.04.2003 | Art. 8 | geändert | 03-25 |
+| 29.01.2003 | 01.04.2003 | Art. 10 Abs. 1 | geändert | 03-25 |
+| 21.12.2011 | 01.03.2012 | Ingress | geändert | 12-13 |
+| 21.12.2011 | 01.03.2012 | Art. 1 Abs. 1 | geändert | 12-13 |
+| 21.12.2011 | 01.03.2012 | Art. 3 Abs. 1 | geändert | 12-13 |
+| 29.10.2014 | 01.01.2015 | Art. 2 Abs. 1 | geändert | 14-100 |
+
+Änderungstabelle - nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| Erlass | 17.09.1997 | 01.01.1998 | Erstfassung | 97-75 |
+| Ingress | 21.12.2011 | 01.03.2012 | geändert | 12-13 |
+| Art. 1 | 29.01.2003 | 01.04.2003 | geändert | 03-25 |
+| Art. 1 Abs. 1 | 21.12.2011 | 01.03.2012 | geändert | 12-13 |
+| Art. 2 Abs. 1 | 29.10.2014 | 01.01.2015 | geändert | 14-100 |
+| Art. 3 Abs. 1 | 29.01.2003 | 01.04.2003 | geändert | 03-25 |
+| Art. 3 Abs. 1 | 21.12.2011 | 01.03.2012 | geändert | 12-13 |
+| Art. 4a | 29.01.2003 | 01.04.2003 | eingefügt | 03-25 |
+| Art. 5 Abs. 2, e | 29.01.2003 | 01.04.2003 | geändert | 03-25 |
+| Art. 5 Abs. 2, h | 29.01.2003 | 01.04.2003 | geändert | 03-25 |
+| Art. 5 Abs. 2, i | 29.01.2003 | 01.04.2003 | eingefügt | 03-25 |
+| Art. 8 | 29.01.2003 | 01.04.2003 | geändert | 03-25 |
+| Art. 10 Abs. 1 | 29.01.2003 | 01.04.2003 | geändert | 03-25 |
+
+[^1]: SR 745.11
+[^2]: BSG 154.21
+[^3]: BSG 154.21
