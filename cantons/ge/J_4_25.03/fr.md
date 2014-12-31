@@ -3,15 +3,15 @@ jurisdiction: "GE"
 number: "J 4 25.03"
 title: "Règlement relatif aux prestations cantonales complémentaires à l'assurance-vieillesse et survivants et à l’assurance-invalidité"
 lang: "fr"
-version: "2014-02-15"
-source: "https://www.lexfind.ch/tolv/180103/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/180105/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31912"
 format: "pdf"
 ---
 
 Règlement relatif aux prestations cantonales
 complémentaires à l'assurance-vieillesse et
-survivants et à l’assurance-invalidité(17) (a)
+survivants et à l’assurance-invalidité(a)
 (RPCC-AVS/AI)
 
 J 4 25.03
@@ -22,7 +22,7 @@ du 25 juin 1999
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu l'article 47 de la loi sur les prestations complémentaires cantonales, du 25 octobre 1968; (17)
-vu l'ordonnance 13 concernant les adaptations dans le régime des prestations complémentaires à l'AVS/AI, du 21 septembre 2012, (18)
+vu l'ordonnance 15 concernant les adaptations dans le régime des prestations complémentaires à l'AVS/AI, du 15 octobre 2014, (22)
 arrête :
 
 Chapitre I Conditions pour bénéficier des prestations
@@ -45,21 +45,21 @@ départ. Dans le cas contraire, le délai de carence recommence à courir.
 
 Chapitre II Règles pour le calcul des prestations
 Art. 3 Montants
-1 Le revenu minimum cantonal d'aide sociale garanti, dès le 1 er janvier 2013, s'élève à :
-a) 25 555 F, s’il s’agit d’une personne célibataire, veuve, divorcée, dont le partenariat enregistré a été dissous, ou qui vit séparée de son conjoint ou de son partenaire enregistré;
-b) 38 333 F, s’il s’agit d’un couple, dont l’un des conjoints ou des partenaires enregistrés a atteint l’âge de la retraite;
-c) 12 778 F, s’il s’agit d’un orphelin;
-d) 25 555 F, s’il s’agit d’un invalide dont le taux d’invalidité est inférieur à 70%;
-e) 29 388 F, s’il s’agit d’un invalide dont le taux d’invalidité est de 70% ou plus;
-f) 38 333 F, s’il s’agit d’un invalide dont le taux d’invalidité est inférieur à 70% et dont le conjoint ou le partenaire enregistré est soit une personne valide, soit une personne invalide
+1 Le revenu minimum cantonal d'aide sociale garanti, dès le 1 er janvier 2015, s'élève à :
+a) 25 661 F, s’il s’agit d’une personne célibataire, veuve, divorcée, dont le partenariat enregistré a été dissous, ou qui vit séparée de son conjoint ou de son partenaire enregistré;
+b) 38 492 F, s’il s’agit d’un couple, dont l’un des conjoints ou des partenaires enregistrés a atteint l’âge de la retraite;
+c) 12 831 F, s’il s’agit d’un orphelin;
+d) 25 661 F, s’il s’agit d’un invalide dont le taux d’invalidité est inférieur à 70%;
+e) 29 510 F, s’il s’agit d’un invalide dont le taux d’invalidité est de 70% ou plus;
+f) 38 492 F, s’il s’agit d’un invalide dont le taux d’invalidité est inférieur à 70% et dont le conjoint ou le partenaire enregistré est soit une personne valide, soit une personne invalide
 dont le taux d’invalidité est inférieur à 70%;
-g) 42 166 F, s’il s’agit d’un invalide dont le taux d’invalidité est de 70% ou plus et dont le conjoint ou le partenaire enregistré est soit une personne valide, soit une personne
+g) 42 341 F, s’il s’agit d’un invalide dont le taux d’invalidité est de 70% ou plus et dont le conjoint ou le partenaire enregistré est soit une personne valide, soit une personne
 invalide dont le taux d’invalidité est inférieur à 70%;
-h) 44 721 F, s’il s’agit d’un invalide dont le taux d’invalidité est de 70% ou plus et dont le conjoint ou le partenaire enregistré est un invalide dont le taux d’invalidité est de 70% ou
+h) 44 907 F, s’il s’agit d’un invalide dont le taux d’invalidité est de 70% ou plus et dont le conjoint ou le partenaire enregistré est un invalide dont le taux d’invalidité est de 70% ou
 plus;
-i) 12 778 F, pour le 1 er et 2 e enfant à charge;
-j) 8 433 F, pour le 3 e et 4 e enfant ou orphelin;
-k) 4 217 F, à partir du 5 e enfant ou orphelin et pour les suivants. (18)
+i) 12 831 F, pour le 1 er et 2 e enfant à charge;
+j) 8 468 F, pour le 3 e et 4 e enfant ou orphelin;
+k) 4 234 F, à partir du 5 e enfant ou orphelin et pour les suivants. (22)
 2 Lorsque le bénéficiaire d'une prestation d'invalidité atteint l'âge de la retraite, son revenu minimum cantonal d'aide sociale est calculé avec les montants prévus pour la couverture
 des besoins vitaux des invalides. S'il est marié ou lié par un partenariat enregistré, le montant prévu pour la couverture des besoins vitaux du couple correspond aux montants prévus
 sous lettres g ou h, mentionnés ci-dessus.(5)
@@ -213,6 +213,7 @@ l’assurance-invalidité
 24.04.2013
 05.02.2014
 15.02.2014
+26.11.2014
 
 01.01.2005
 01.01.2007
@@ -233,6 +234,7 @@ l’assurance-invalidité
 01.05.2013
 12.02.2014
 15.02.2014
+01.01.2015
 
 Modifications et commentaire :
 1. n.t. : 3/1, 4/1, 13
@@ -259,3 +261,4 @@ a. changement de la référence du règlement (anc. J 7 15.01)
 19. n.t. : Remplacement de « service des tutelles d'adultes » par « service de protection de l’adulte » : 1/2
 20. n.t. : 3/3
 21. n.t. : rectification selon 7C/1, B 2 05 (2/1)
+22. n.t. : 2°cons., 3/1
