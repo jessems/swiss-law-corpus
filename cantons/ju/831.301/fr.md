@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "831.301"
 title: "Ordonnance sur les prestations complémentaires à l'assurance-vieillesse, survivants et invalidité"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/49336/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/49337/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9306"
 format: "pdf"
 ---
@@ -71,8 +71,8 @@ dans un établissement avec lequel le canton du Jura a conclu une convention.
 b) Dépenses
 personnelles
 
-Art. 4 Le montant laissé à la disposition des pensionnaires des homes ou
-des hôpitaux, pour les dépenses personnelles, est fixé à 277 francs par mois.
+Art. 410) Le montant laissé à la disposition des pensionnaires des homes ou
+des hôpitaux, pour les dépenses personnelles, est fixé à 240 francs par mois.
 CHAPITRE III : Revenus déterminants
 
 Fortune
@@ -519,6 +519,8 @@ Le président : Charles Juillard
 Le chancelier : Sigismond Jacquod
 
 Approuvée par le Département fédéral de l'intérieur le 10 janvier 2011
+La modification du 21 octobre 2014 a été approuvée par le Département
+fédéral de l'intérieur le 3 décembre 2014
 
 9
 
@@ -643,24 +645,27 @@ Potences
 l'ordonnance).
 
 1)
-2)
-3)
-4)
-5)
-6)
-7)
-8)
-9)
 
 RSJU 831.30
 RS 210
+3)
 RS 831.30
+4)
 RS 831.301
+5)
 RS 832.10
+6)
 RSJU 832.11
+7)
 RS 832.102
+8)
 RS 831.101
+9)
 RS 831.135.1
+10)
+Nouvelle teneur selon le ch. I de l'ordonnance du 21 octobre 2014, en vigueur depuis le
+1er janvier 2015
+2)
 
 11
 
