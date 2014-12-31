@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "140"
 title: "Gesetz über die Organisation des Regierungsrates und der kantonalen Verwaltung"
 lang: "de"
-version: "2014-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/140/versions/1017/show_as_json"
+version: "2015-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/140/versions/1112/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3204"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Organisation des Regierungsrates und der kantonalen Verwaltu
 
 (Verwaltungsorganisationsgesetz)
 
-Vom 06.06.1983 (Stand 01.01.2014)
+Vom 06.06.1983 (Stand 01.01.2015)
 
 Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
@@ -271,9 +271,9 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
 ## 3.3 Stabsstellen der Direktionen
 
-###### § 35 Das Direktionssekretariat
+###### § 35 Das Generalsekretariat \*
 
-<sup>1</sup> Das Direktionssekretariat ist die allgemeine Stabsstelle der Direktion.
+<sup>1</sup> Das Generalsekretariat ist die allgemeine Stabsstelle der Direktion. \*
 
 <sup>2</sup> Es können ihm auch andere als Stabsaufgaben übertragen werden.
 
@@ -379,7 +379,7 @@ GS 28.436
 
 # Anhänge
 
-- [Anhang 1: Vademekum](https://bl.clex.ch/api/annex_document_dictionaries/581)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/810)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -407,6 +407,9 @@ GS 28.436
 | 22.03.2012 | 01.01.2014 | § 45 | aufgehoben | GS 37.1080 |
 | 22.03.2012 | 01.01.2014 | § 46 | aufgehoben | GS 37.1080 |
 | 22.03.2012 | 01.01.2014 | § 47 | aufgehoben | GS 37.1080 |
+| 13.02.2014 | 01.01.2015 | § 35 | Titel geändert | GS 2014.067 |
+| 13.02.2014 | 01.01.2015 | § 35 Abs. 1 | geändert | GS 2014.067 |
+| 13.02.2014 | 01.01.2015 | Anhang 1 | Name und Inhalt geändert | GS 2014.067 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -419,6 +422,8 @@ GS 28.436
 | § 31 | 25.09.2008 | 01.01.2009 | totalrevidiert | GS 36.874 |
 | § 31a | 25.09.2008 | 01.01.2009 | eingefügt | GS 36.874 |
 | § 32 | 25.09.2008 | 01.01.2009 | totalrevidiert | GS 36.874 |
+| § 35 | 13.02.2014 | 01.01.2015 | Titel geändert | GS 2014.067 |
+| § 35 Abs. 1 | 13.02.2014 | 01.01.2015 | geändert | GS 2014.067 |
 | § 38 Abs. 1 | 22.03.2012 | 01.01.2014 | aufgehoben | GS 37.1080 |
 | § 38 Abs. 1 | 22.03.2012 | 01.01.2014 | aufgehoben | GS 37.1080 |
 | Titel 4 | 22.03.2012 | 01.01.2014 | aufgehoben | GS 37.1080 |
@@ -434,6 +439,7 @@ GS 28.436
 | § 46 | 22.03.2012 | 01.01.2014 | aufgehoben | GS 37.1080 |
 | § 47 | 22.03.2012 | 01.01.2014 | aufgehoben | GS 37.1080 |
 | § 49 | 21.11.1995 | 01.07.1995 | aufgehoben | GS 32.75 |
+| Anhang 1 | 13.02.2014 | 01.01.2015 | Name und Inhalt geändert | GS 2014.067 |
 
 [^1]: In der Volksabstimmung vom 4. Dezember 1983 angenommen.
 [^2]: GS 21.303
