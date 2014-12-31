@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "721.800"
 title: "Reglement betreffend die Ausführung des Gesetzes über die Nutzbarmachung der Wasserkräfte"
 lang: "de"
-version: "2013-12-20"
-source: "https://www.lexfind.ch/tolv/95627/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/95629/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18904"
 format: "pdf"
 ---
@@ -456,9 +456,7 @@ Art. 36
 Vorausfinanzierungsfonds WEG (Art. 71, Abs. 2 WRG-VS)
 1
 Beim nach Artikel 71, Absatz 2 WRG-VS gebildeten Fonds handelt es sich
-um einen Spezialfonds der vom Finanzdepartement verwaltet wird. Diesem
-obliegt die sichere Anlage der hinterlegten Summen zu den bestmöglichen
-Ertragsbedingungen.
+um einen Spezialfonds der vom Finanzdepartement verwaltet wird.2
 2
 Sobald das Aktienkapital der Walliser Elektrizitätsgesellschaft AG erhöht
 wird, verlangt die Verwaltung der Gesellschaft beim Staatsrat, dass Beträge
@@ -485,13 +483,12 @@ Dieses Formular soll auch alle erforderlichen Angaben für das Steuerwesen
 enthaltenwie die Berechnung der Leistung der Anfangsgebühr, des jährlichen
 Wasserzinses, der Spezialsteuer und das Datum der hauptsächlichen
 Grundbucheintragungen.
+5
+Sämtliche Werke sind mit ihren Transportleitungen auf eine Übersichtskarte
+im Massstab von 1:50 000 zu übertragen.
 
 721.800
--9Sämtliche Werke sind mit ihren Transportleitungen auf eine Übersichtskarte
-im Massstab von 1:50 000 zu übertragen.
-5
-
-Art. 38
+-9Art. 38
 Ermittlung der Wasserrechte (Art. 79 WRG-VS)
 1
 Der Staatsrat kann jederzeit die Aufnahme der an den öffentlichen
@@ -543,13 +540,13 @@ Stromexporteure
 Die Exporteure von elektrischer Energie übermitteln dem Energiedepartement
 jeweilen auf Ende April eine Tabelle mit den monatlich produzierten
 Strommengen und den Ausfuhrmengen aus dem Kanton.
-
-721.800
-- 10 Art. 41
+Art. 41
 Inkrafttreten
 Das vorliegende Reglement hebt dasjenige vom 15. Oktober 1986 auf und tritt
 mit seiner Veröffentlichung im Amtsblatt in Kraft. Es findet erstmals für die
-Berechnung der Wasserzinse und der besonderen Wasserkraftsteuer und der
+
+721.800
+- 10 Berechnung der Wasserzinse und der besonderen Wasserkraftsteuer und der
 Pumpwerkabgabe des Jahres 1990 Anwendung.
 So beschlossen im Staatsrate zu Sitten, den 4. Juli 1990.
 Der Präsident des Staatsrates: Dr. Bernard Bornet
@@ -565,6 +562,13 @@ im Grossen Rat zu Sitten den 25. September
 vom 9. Dezember 2013, Genehmigt an der
 Sitzung des Grossen Rates in Sitten am 12.
 Dezember 2013.
+2
+Änderung vom 18. Dezember 2013 (Die
+Dauer der vorliegenden Änderung wird
+begrenzt auf die Gültigkeitsdauer des Dekrets
+betreffend die erste Phase der Überprüfung der
+Aufgaben und Strukturen des Staates (PAS1)
+vom 12. März 2014)
 
 Powered by TCPDF (www.tcpdf.org)
 
@@ -576,3 +580,8 @@ Inkrafftreten
 Abl. Nr. 51/2013
 
 20.12.13
+
+Abl. Nr. 15/2014;
+Abl. Nr. 41/2014
+
+01.01.2015
