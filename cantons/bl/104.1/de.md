@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "104.1"
 title: "Dekret zum Gesetz über die Gewaltentrennung"
 lang: "de"
-version: "2009-07-01"
-source: "https://www.lexfind.ch/tolv/15715/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/221963/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3681"
 format: "pdf"
 ---
@@ -15,8 +15,7 @@ format: "pdf"
 
 Dekret
 zum Gesetz über die Gewaltentrennung
-Vom 23. Juni 1999 (Stand 1. Juli 2009)
-
+Vom 23. Juni 1999 (Stand 1. Januar 2015)
 Der Landrat,
 gestützt auf § 4 des Gesetzes vom 23. Juni 19991) über die Gewaltentrennung,
 beschliesst:
@@ -30,10 +29,8 @@ a.
 die Mitarbeiter und Mitarbeiterinnen der Landeskanzlei mit Ausnahme des Staatsarchivs
 2.
 Finanz- und Kirchendirektion:
-a. * der Leiter oder die Leiterin der Abteilung Finanz- und Volkswirtschaft
-im Generalsekretariat der Finanz- und Kirchendirektion
-3.
-Volkswirtschafts- und Sanitätsdirektion:
+a. * der Leiter oder die Leiterin der Abteilung Finanz- und Volkswirtschaft im Generalsekretariat der Finanz- und Kirchendirektion
+3. * Volkswirtschafts- und Gesundheitsdirektion:
 a.
 der Leiter oder die Leiterin der Hauptabteilung Gesundheit (Kantonsarzt/Kantonsärztin)
 b.
@@ -56,7 +53,6 @@ a.
 der Leiter oder die Leiterin des Informationsdienstes
 b.
 die juristischen Mitarbeiter und Mitarbeiterinnen der Rechtsabteilung
-
 1) SGS 104, GS 33.823
 
 * Änderungstabellen am Schluss des Erlasses
@@ -68,9 +64,9 @@ GS 33.0901
 2
 c.
 
-5.
+5. *
 
-6.
+6. *
 
 7. *
 
@@ -79,7 +75,7 @@ d.
 der Leiter oder die Leiterin der Abteilung öffentlicher Verkehr
 e.
 der Leiter oder die Leiterin der Stabsstelle Umweltschutz
-Justiz-, Polizei- und Militärdirektion:
+Sicherheitsdirektion:
 a.
 die Leiter und Leiterinnen der Zivilrechtsabteilungen
 b.
@@ -93,7 +89,7 @@ der Leiter oder die Leiterin der Stabsstelle für Kommunikation
 f.
 die juristischen Mitarbeiter und Mitarbeiterinnen des Rechtsdienstes
 des Regierungsrates
-Erziehungs- und Kulturdirektion:
+Bildungs-, Kultur- und Sportdirektion:
 a.
 der Leiter oder die Leiterin der Hauptabteilung Pädagogische
 Arbeitsstelle
@@ -109,9 +105,9 @@ die Mitarbeiter und Mitarbeiterinnen der Finanzkontrolle
 
 § 2
 1
-Der Regierungsrat beschliesst das Inkrafttreten. 1)
+Der Regierungsrat beschliesst das Inkrafttreten. 2)
 
-1) Vom Regierungsrat am 19. Oktober 1999 auf den 1. Juli 2003 in Kraft gesetzt.
+2) Vom Regierungsrat am 19. Oktober 1999 auf den 1. Juli 2003 in Kraft gesetzt.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -121,8 +117,8 @@ GS 33.0901
 
 3
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -161,6 +157,46 @@ GS 36.1126
 eingefügt
 
 GS 36.1126
+
+16.01.2014
+
+01.01.2015
+
+§ 1 Abs. 1, lit. 3.
+
+geändert
+
+GS 2014.048
+
+16.01.2014
+
+01.01.2015
+
+§ 1 Abs. 1, lit. 5.
+
+geändert
+
+GS 2014.048
+
+16.01.2014
+
+01.01.2015
+
+§ 1 Abs. 1, lit. 6.
+
+geändert
+
+GS 2014.048
+
+16.01.2014
+
+01.01.2015
+
+Anhang 1
+
+Name und Inhalt geändert
+
+GS 2014.048
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -173,7 +209,7 @@ GS 33.0901
 Änderungstabelle - Nach Artikel
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -201,6 +237,36 @@ geändert
 
 GS 36.1126
 
+§ 1 Abs. 1, lit. 3.
+
+16.01.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.048
+
+§ 1 Abs. 1, lit. 5.
+
+16.01.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.048
+
+§ 1 Abs. 1, lit. 6.
+
+16.01.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.048
+
 § 1 Abs. 1, lit. 7.
 
 10.12.2008
@@ -210,6 +276,16 @@ GS 36.1126
 eingefügt
 
 GS 36.1126
+
+Anhang 1
+
+16.01.2014
+
+01.01.2015
+
+Name und Inhalt geändert
+
+GS 2014.048
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -244,6 +320,14 @@ GS-Nr.
 In Kraft seit
 
 Bemerkungen
+
+16.01.2014
+
+2014.048
+
+01.01.2015
+
+LRV 2012/227
 
 10.12.2008
 
