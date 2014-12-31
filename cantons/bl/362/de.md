@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "362"
 title: "Einführungsgesetz zum Bundesgesetz über die Krankenversicherung"
 lang: "de"
-version: "2014-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/362/versions/903/show_as_json"
+version: "2015-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/362/versions/1051/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2684"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zum Bundesgesetz über die Krankenversicherung
 
 (EG KVG)
 
-Vom 25.03.1996 (Stand 01.01.2014)
+Vom 25.03.1996 (Stand 01.01.2015)
 
 Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
@@ -85,20 +85,25 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
 <sup>1</sup> Obligatorisch Krankenpflegeversicherte mit unteren und mittleren Einkommen haben Anspruch auf Prämienverbilligung.
 
+<sup>1<sup>bis</sup></sup> Junge Erwachsene bis 25 Jahre haben keinen Anspruch auf Prämienverbilligung, wenn ihre Eltern in günstigen wirtschaftlichen Verhältnissen leben und wenn für sie eine Ausbildungszulage nach dem Bundesgesetz über die Familienzulagen[^3] ausgerichtet wird. Dies gilt nicht für Personen, die verheiratet sind oder in eingetragener Partnerschaft leben oder denen bei der Staatssteuer ein Kinderabzug gewährt wird oder die Sozialhilfe beziehen. \*
+
 <sup>2</sup> Die Höhe der Prämienverbilligung entspricht der Differenz zwischen der Jahresrichtprämie und einem Prozentanteil am massgebenden Jahreseinkommen.
 
 <sup>2<sup>bis</sup></sup> Der ausbezahlte Betrag darf die tatsächlich bezahlte Prämie nicht übersteigen. \*
 
 <sup>3</sup> Für anspruchsberechtigte Kinder sowie anspruchsberechtigten jungen Erwachsenen bis 25 Jahre wird mindestens 50% der entsprechenden kantonalen Jahresrichtprämie ausgerichtet.
 
-###### § 8a \* Einkommensobergrenzen, Prozentanteil und Jahresrichtprämie \*
+###### § 8a \* Einkommensobergrenzen, Prozentanteil, Jahresrichtprämie und günstige wirtschaftliche Verhältnisse \*
 
 <sup>1</sup> Der Landrat legt fest: \*
 
 - a. für verschiedene Berechnungseinheiten die anspruchsabschliessenden Obergrenzen des massgebenden Jahreseinkommens,
 - b. den Prozentanteil am massgebenden Jahreseinkommen.
 
-<sup>2</sup> Der Regierungsrat legt die Jahresrichtprämien für jede bundesrechtliche Prämienkategorie fest. Diejenige für Erwachsene legt er mindestens 20% unter dem kantonalen Prämiendurchschnitt für die obligatorische Krankenpflegeversicherung fest.
+<sup>2</sup> Der Regierungsrat legt fest: \*
+
+- a. \* die Jahresrichtprämien für jede bundesrechtliche Prämienkategorie, wobei diejenige für Erwachsene mindestens 20% unter dem kantonalen Prämiendurchschnitt für die obligatorische Krankenpflegeversicherung liegt;
+- b. \* die Untergrenzen des massgebenden Jahreseinkommens für günstige, wirtschaftliche Verhältnisse von Eltern junger Erwachsener, wobei diese mindestens um den Faktor 2,75 grösser sind als die anspruchsabschliessenden Obergrenzen des massgebenden Jahreinkommens der jeweiligen Berechnungseinheiten.
 
 ###### § 9 \* Massgebendes Jahreseinkommen
 
@@ -159,13 +164,15 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
 <sup>1</sup> Personen, die Anspruch auf Prämienverbilligung erheben, haben den Vollzugsbehörden alle zur Abklärung der Anspruchsberechtigung erforderlichen Angaben wahrheitsgetreu zu vermitteln. Dies gilt auch für Angaben zur Vermeidung von Mehrfachsubventionen.
 
+<sup>2</sup> Bei der Bearbeitung von Gesuchen von jungen Erwachsenen können zur Überprüfung der wirtschaftlichen Verhältnisse ihrer Eltern deren Steuerdaten beigezogen werden, wenn diese im Kanton Basel-Landschaft Wohnsitz haben. \*
+
 ###### § 12a \* …
 
 ###### § 12b \* Mitwirkung der Krankenversicherer
 
 <sup>1</sup> Die im Kanton Basel-Landschaft tätigen Krankenversicherer erteilen der Ausgleichskasse auf Anfrage Auskunft über das Versicherungsverhältnis nach KVG einer Person mit Anspruch auf Prämienverbilligung.
 
-<sup>2</sup> Die im Kanton Basel-Landschaft tätigen Krankenversicherer melden der Ausgleichskasse auf Anfrage den gesamten Versichertenbestand nach KVG für den Abgleich der Datenbestände gemäss Verordnung des EDI über den Datenaustausch für die Prämienverbilligung[^3].
+<sup>2</sup> Die im Kanton Basel-Landschaft tätigen Krankenversicherer melden der Ausgleichskasse auf Anfrage den gesamten Versichertenbestand nach KVG für den Abgleich der Datenbestände gemäss Verordnung des EDI über den Datenaustausch für die Prämienverbilligung[^4].
 
 <sup>3</sup> Die Ausgleichskasse meldet einem im Kanton Basel-Landschaft tätigen Krankenversicherer auf Anfrage den gesamten Verfügungsbestand der bei diesem Krankenversicherer nach KVG versicherten Personen für den Abgleich der Datenbestände.
 
@@ -177,7 +184,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
 ###### § 13 Rückerstattungen
 
-<sup>1</sup> Zu Unrecht ausgerichtete Leistungen sind zurückzuerstatten. Das Verfahren richtet sich nach den Bestimmungen des Bundesgesetzes vom 6. Oktober 2000[^4] über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG). \*
+<sup>1</sup> Zu Unrecht ausgerichtete Leistungen sind zurückzuerstatten. Das Verfahren richtet sich nach den Bestimmungen des Bundesgesetzes vom 6. Oktober 2000[^5] über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG). \*
 
 <sup>2</sup> Kleinbeträge werden nicht zurückerstattet. Der Regierungsrat legt die Grenze fest. \*
 
@@ -246,17 +253,17 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
 ###### § 16 Änderung bisherigen Rechts
 
-<sup>1</sup> Die Verwaltungsprozessordnung vom 16. Dezember 1993[^5] wird wie folgt geändert: ...[^6]
+<sup>1</sup> Die Verwaltungsprozessordnung vom 16. Dezember 1993[^6] wird wie folgt geändert: ...[^7]
 
-<sup>2</sup> Das Spitalgesetz vom 24. Juni 1976[^7] wird wie folgt geändert: ...[^8]
+<sup>2</sup> Das Spitalgesetz vom 24. Juni 1976[^8] wird wie folgt geändert: ...[^9]
 
-<sup>3</sup> Das Schulgesetz vom 26. April 1979[^9] wird wie folgt geändert: ...[^10]
+<sup>3</sup> Das Schulgesetz vom 26. April 1979[^10] wird wie folgt geändert: ...[^11]
 
 ###### § 17 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Das Gesetz vom 18. Mai 1989[^11] über die Krankenpflegeversicherung (GKV) wird aufgehoben.
+<sup>1</sup> Das Gesetz vom 18. Mai 1989[^12] über die Krankenpflegeversicherung (GKV) wird aufgehoben.
 
-<sup>2</sup> Das Dekret vom 5. Juni 1989[^12] über die Krankenpflegeversicherung (DKV) wird aufgehoben.
+<sup>2</sup> Das Dekret vom 5. Juni 1989[^13] über die Krankenpflegeversicherung (DKV) wird aufgehoben.
 
 ###### § 17a \* …
 
@@ -266,13 +273,13 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
 ###### § 18 Inkrafttreten
 
-<sup>1</sup> Dieses Gesetz tritt am 1. Januar 1996 in Kraft. Es untersteht der nachträglichen Volksabstimmung innert 6 Monaten gemäss § 63 Absatz 4 der Kantonsverfassung vom 17. Mai 1984[^13].
+<sup>1</sup> Dieses Gesetz tritt am 1. Januar 1996 in Kraft. Es untersteht der nachträglichen Volksabstimmung innert 6 Monaten gemäss § 63 Absatz 4 der Kantonsverfassung vom 17. Mai 1984[^14].
 
 GS 32.474
 
 # Anhänge
 
-- [Anhang 1: Vademekum](https://bl.clex.ch/api/annex_document_dictionaries/447)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/649)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -319,6 +326,13 @@ GS 32.474
 | 31.10.2013 | 01.01.2014 | § 9 Abs. 2 | geändert | GS 2014.001 |
 | 14.11.2013 | 01.01.2014 | § 12b | eingefügt | GS 2014.013 |
 | 14.11.2013 | 01.01.2014 | § 12c | eingefügt | GS 2014.013 |
+| 08.05.2014 | 01.01.2015 | § 8 Abs. 1<sup>bis</sup> | eingefügt | GS 2014.078 |
+| 08.05.2014 | 01.01.2015 | § 8a | Titel geändert | GS 2014.078 |
+| 08.05.2014 | 01.01.2015 | § 8a Abs. 2 | geändert | GS 2014.078 |
+| 08.05.2014 | 01.01.2015 | § 8a Abs. 2, Bst. a. | eingefügt | GS 2014.078 |
+| 08.05.2014 | 01.01.2015 | § 8a Abs. 2, Bst. b. | eingefügt | GS 2014.078 |
+| 08.05.2014 | 01.01.2015 | § 12 Abs. 2 | eingefügt | GS 2014.078 |
+| 08.05.2014 | 01.01.2015 | Anhang 1 | Name und Inhalt geändert | GS 2014.078 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -333,10 +347,15 @@ GS 32.474
 | § 6c | 01.12.2011 | 01.07.2011 | eingefügt | GS 37.823 |
 | § 6d | 01.12.2011 | 01.07.2011 | eingefügt | GS 37.823 |
 | § 8 | 21.09.2006 | 01.01.2007 | totalrevidiert | GS 35.1057 |
+| § 8 Abs. 1<sup>bis</sup> | 08.05.2014 | 01.01.2015 | eingefügt | GS 2014.078 |
 | § 8 Abs. 2<sup>bis</sup> | 01.12.2011 | 01.07.2011 | eingefügt | GS 37.823 |
 | § 8a | 06.06.2002 | 01.01.2003 | eingefügt | GS 34.598 |
 | § 8a | 21.09.2006 | 01.01.2007 | Titel geändert | GS 35.1057 |
+| § 8a | 08.05.2014 | 01.01.2015 | Titel geändert | GS 2014.078 |
 | § 8a Abs. 1 | 21.09.2006 | 01.01.2007 | geändert | GS 35.1057 |
+| § 8a Abs. 2 | 08.05.2014 | 01.01.2015 | geändert | GS 2014.078 |
+| § 8a Abs. 2, Bst. a. | 08.05.2014 | 01.01.2015 | eingefügt | GS 2014.078 |
+| § 8a Abs. 2, Bst. b. | 08.05.2014 | 01.01.2015 | eingefügt | GS 2014.078 |
 | § 9 | 06.06.2002 | 01.01.2003 | totalrevidiert | GS 34.598 |
 | § 9 Abs. 1 | 31.10.2013 | 01.01.2014 | geändert | GS 2014.001 |
 | § 9 Abs. 2 | 31.10.2013 | 01.01.2014 | geändert | GS 2014.001 |
@@ -348,6 +367,7 @@ GS 32.474
 | § 11 Abs. 1 | 01.12.2011 | 01.07.2011 | geändert | GS 37.823 |
 | § 11a | 01.12.2011 | 01.07.2011 | aufgehoben | GS 37.823 |
 | § 11b | 21.09.2006 | 01.01.2007 | aufgehoben | GS 35.1057 |
+| § 12 Abs. 2 | 08.05.2014 | 01.01.2015 | eingefügt | GS 2014.078 |
 | § 12a | 01.12.2011 | 01.07.2011 | aufgehoben | GS 37.823 |
 | § 12b | 14.11.2013 | 01.01.2014 | eingefügt | GS 2014.013 |
 | § 12c | 14.11.2013 | 01.01.2014 | eingefügt | GS 2014.013 |
@@ -365,17 +385,19 @@ GS 32.474
 | § 15e | 09.12.2010 | 01.01.2011 | eingefügt | GS 37.481 |
 | § 17a | 01.12.2011 | 01.07.2011 | aufgehoben | GS 37.823 |
 | § 17b | 01.12.2011 | 01.07.2011 | totalrevidiert | GS 37.823 |
+| Anhang 1 | 08.05.2014 | 01.01.2015 | Name und Inhalt geändert | GS 2014.078 |
 
 [^1]: In der Volksabstimmung vom 9. Juni 1996 angenommen.
 [^2]: SR 832.10
-[^3]: SR 832.102.2
-[^4]: SR 830.1
-[^5]: GS 31.847, SGS 271
-[^6]: GS 32.477
-[^7]: GS 26.187, SGS 930
-[^8]: GS 32.477
-[^9]: GS 27.169, SGS 640
-[^10]: GS 32.478
-[^11]: GS 30.160, SGS 362
-[^12]: GS 30.166, SGS 362.1
-[^13]: GS 29.276, SGS 100
+[^3]: SR 836.2
+[^4]: SR 832.102.2
+[^5]: SR 830.1
+[^6]: GS 31.847, SGS 271
+[^7]: GS 32.477
+[^8]: GS 26.187, SGS 930
+[^9]: GS 32.477
+[^10]: GS 27.169, SGS 640
+[^11]: GS 32.478
+[^12]: GS 30.160, SGS 362
+[^13]: GS 30.166, SGS 362.1
+[^14]: GS 29.276, SGS 100
