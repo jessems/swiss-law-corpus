@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "104"
 title: "Gesetz über die Gewaltentrennung"
 lang: "de"
-version: "2003-07-01"
-source: "https://www.lexfind.ch/tolv/15729/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/15739/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3684"
 format: "pdf"
 ---
@@ -15,10 +15,11 @@ format: "pdf"
 
 Gesetz
 über die Gewaltentrennung
-Vom 23. Juni 1999 (Stand 1. Juli 2003)
+Vom 23. Juni 1999 (Stand 1. Januar 2015)
 
-Der Landrat des Kantons Basel-Landschaft, gestützt auf § 51 Absatz 3 der
-Kantonsverfassung1), beschliesst:2)
+Der Landrat des Kantons Basel-Landschaft,
+gestützt auf § 51 Absatz 3 der Kantonsverfassung1),
+beschliesst:2)
 § 1
 Erstinstanzliche Gerichte
 1
@@ -28,8 +29,9 @@ Gerichtsschreiberinnen der erstinstanzlichen Gerichte dem Landrat nicht angehör
 Selbständige kantonale Betriebe
 1
 Die Mitglieder des Bankrates und der Direktion der Basellandschaftlichen
-Kantonalbank, der Verwaltungskommission und der Direktion der Basellandschaftlichen Gebäudeversicherung, der Verwaltungskommission und der Geschäftsführung der Basellandschaftlichen Pensionskasse sowie der Aufsichtskommission und der Geschäftsleitung der Sozialversicherungsanstalt Basel-Landschaft, der Geschäftsleitung der BLT Baselland Transport AG, der
-Fachhochschuldirektion sowie der Direktion des Universitäts-Kinderspitals beider Basel können dem Landrat nicht angehören.
+Kantonalbank, der Verwaltungskommission und der Direktion der Basellandschaftlichen Gebäudeversicherung, des Verwaltungsrates und der Geschäftsleitung der Basellandschaftlichen Pensionskasse sowie der Aufsichtskommission und der Geschäftsleitung der Sozialversicherungsanstalt Basel-Landschaft,
+der Geschäftsleitung der BLT Baselland Transport AG, der Fachhochschuldirektion sowie der Direktion des Universitäts-Kinderspitals beider Basel können
+dem Landrat nicht angehören. *
 § 3
 Kantonale Verwaltung
 1
@@ -42,12 +44,6 @@ regelmässig an Vorlagen des Regierungsrates an den Landrat mitarbeiten;
 c.
 den Parlamentsdiensten des Landrates (Landeskanzlei, Finanzkontrolle,
 Rechtsdienst des Regierungsrates) angehören.
-2
-Insbesondere können dem Landrat nicht angehören:
-a.
-die Landschreiber und Landschreiberinnen;
-b.
-die Staatsanwälte und Staatsanwältinnen;
 
 1) GS 29.276, SGS 100
 2) In der Volksabstimmung vom 26. September 1999 angenommen.
@@ -60,19 +56,23 @@ GS 33.0823
 
 104
 
-c.
+2
 
+Insbesondere können dem Landrat nicht angehören:
+a.
+die Landschreiber und Landschreiberinnen;
+b.
+die Staatsanwälte und Staatsanwältinnen;
+c.
 die Leiter und Leiterinnen der Dienststellen sowie deren Stellvertreter und
 Stellvertreterinnen;
+d.
 die Leiter und Leiterinnen der Rechtsabteilungen der Direktionen sowie
 deren Stellvertreter und Stellvertreterinnen;
-der Chief Controller oder die Chief Controllerin;
-die Direktionscontroller und Direktionscontrollerinnen.
-
-d.
 e.
+der Chief Controller oder die Chief Controllerin;
 f.
-
+die Direktionscontroller und Direktionscontrollerinnen.
 § 4
 Dekret
 1
@@ -124,6 +124,26 @@ Erstfassung
 
 GS 33.0823
 
+16.05.2013
+
+01.01.2015
+
+§ 2 Abs. 1
+
+geändert
+
+GS 38.0273
+
+16.05.2013
+
+01.01.2015
+
+Anhang 1
+
+Name und Inhalt geändert
+
+GS 38.0273
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.0823
@@ -152,6 +172,26 @@ Erlass
 Erstfassung
 
 GS 33.0823
+
+§ 2 Abs. 1
+
+16.05.2013
+
+01.01.2015
+
+geändert
+
+GS 38.0273
+
+Anhang 1
+
+16.05.2013
+
+01.01.2015
+
+Name und Inhalt geändert
+
+GS 38.0273
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -186,3 +226,19 @@ GS-Nr.
 In Kraft seit
 
 Bemerkungen
+
+10.04.2014
+
+2014.099
+
+01.07.2014
+
+wg. Geschäftsführung Landrat
+
+16.05.2013
+
+38.0273
+
+01.01.2015
+
+LRV 2012/176
