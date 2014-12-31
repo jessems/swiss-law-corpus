@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 4 10.03"
 title: "Règlement fixant le tarif des frais en matière pénale"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/179912/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/179913/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31877"
 format: "pdf"
 ---
@@ -78,10 +78,20 @@ j) demande de rapports ou de renseignements
 
 10 à 50 F
 
+k) délivrance d'une photo radar
+
+80 F(2)
+
+l) tableaux élaborés par les analystes financiers
+
+100 à 1 000 F (2)
+
 2 Pour les prestations recensées aux lettres a à e de l’alinéa 1, les autorités pénales peuvent exiger l'avance des frais, sauf envers les prévenus bénéficiant d'une défense d'office et les
 parties plaignantes bénéficiant de l'assistance judiciaire.
+3 En cas de numérisation d'actes et de remise d'un support électronique, l'alinéa 1, lettres a à c, est applicable. S'ajoute le coût du support électronique. En cas de délivrance d'un
+support électronique de contenu identique à plusieurs parties, l'émolument peut être réduit jusqu'à 50%.(2)
 Art. 5 (1) Emoluments de l'autorité pénale compétente en matière de contraventions
-L'autorité pénale compétente en matière de contraventions peut prélever les émoluments forfaitaires suivants :
+L'autorité pénale compétente en matière de contraventions peut prélever, outre les émoluments généraux, les émoluments forfaitaires suivants : (2)
 a) prononcé d'une amende jusqu'à 20 F
 
 50 F
@@ -90,12 +100,30 @@ b) prononcé d'une amende entre 21 et 150 F
 
 100 F
 
-c) prononcé d'une amende entre 151 et 300 F 150 F
-d) prononcé d'une amende entre 301 et 500 F 200 F
-e) prononcé d'une amende supérieure à 500 F 500 F
+c) prononcé d'une amende entre 151 et 300 F
+
+150 F
+
+d) prononcé d'une amende entre 301 et 500 F
+
+200 F
+
+e) prononcé d'une amende supérieure à 500 F
+
+500 F
+
 f) rappel individuel ou global
 
 20 F
+
+g) administration des preuves et prononcé d'une décision postérieure à une ordonnance pénale 100 F (2)
+h) ordonnance pénale de conversion
+
+100 F (2)
+
+i) toute autre décision ou ordonnance, par page ou fraction de page
+
+10 F(2)
 
 Art. 6 Emoluments du Ministère public
 Le Ministère public peut prélever, outre les émoluments généraux, les émoluments suivants :
@@ -121,6 +149,22 @@ d) ordonnance de confiscation
 
 e) toute autre ordonnance, rédaction d'une commission rogatoire, d'un acte d'accusation ou d'une demande de mesures pour prévenu irresponsable, d'une demande au
 Tribunal des mesures de contrainte, d'actes et de mémoires de recours et d'appel, par page ou fraction de page
+f) acte d'accusation au Tribunal de police
+
+10 F
+100 à
+500 F (2)
+
+g) acte d'accusation au Tribunal correctionnel
+
+500 à
+2 500 F(2)
+
+h) acte d'accusation au Tribunal criminel
+
+1 000 à
+5 000 F(2)
+
 Art. 7 Emoluments du Tribunal des mesures de contrainte
 Le Tribunal des mesures de contraintes peut prélever, outre les émoluments généraux, les émoluments suivants :
 a) ordonnance en matière de détention
@@ -128,8 +172,6 @@ a) ordonnance en matière de détention
 50 à 500 F
 
 b) ordonnance concernant d'autres mesures de contrainte 50 à 2 000 F
-
-10 F
 
 Art. 8 Emoluments du Tribunal des mineurs
 Le Tribunal des mineurs peut prélever, outre les émoluments généraux, les émoluments suivants :
@@ -226,19 +268,21 @@ Art. 13 Emoluments de la chambre pénale de recours
 1 La chambre pénale de recours peut prélever, outre les émoluments généraux, les émoluments suivants :
 a) ordonnance indépendante
 
-50 à
-15 000 F
+50 à 15 000 F
 
-b) irrecevabilité ou rejet d'une demande de récusation concernant un membre du Ministère public, de l'autorité pénale compétente en matière de contravention ou du
-Tribunal pénal de première instance
+b) irrecevabilité ou rejet d'une demande de récusation concernant un membre du Ministère public, de l'autorité pénale compétente en matière de contravention ou
+du Tribunal pénal
+
+100 à 2 000 F
+
+c) décision sur recours
+
+100 à 20 000 F
+
+d) autre décision indépendante
 
 100 à
-2 000 F
-
-c) autre décision indépendante
-
-100 à
-20 000 F
+20 000 F(2)
 
 2 Les sûretés prévues par l'article 383 du code de procédure pénale suisse, du 5 octobre 2007, sont fixées par la direction de la procédure sous forme d'avance des frais encourus
 selon l'alinéa 1 du présent article.
@@ -267,7 +311,6 @@ e) jugement
 2 Les sûretés prévues par l'article 383 du code de procédure pénale suisse, du 5 octobre 2007, sont fixées par la direction de la procédure sous forme d'avance des frais encourus
 selon l'alinéa 1 du présent article.
 Art. 15 Circonstances exceptionnelles
-
 En cas de circonstances exceptionnelles liées notamment au volume et à la durée de la procédure, à l'ampleur des débats ou à la situation financière des parties ou des autres
 participants à la procédure, l'autorité pénale ou, si elle est compétente, la direction de la procédure, peut déroger au plafond des émoluments prévus aux articles 4 à 13, et augmenter
 ceux-ci dans une juste mesure.
@@ -336,8 +379,12 @@ Entrée en vigueur
 01.01.2011
 
 28.08.2013
+17.12.2014
 
 01.01.2014
+01.01.2015
 
-Modification :
+Modifications :
 1. n.t. : 5
+2. n. : 4/1k, 4/1l, 4/3, 5/g, 5/h, 5/i, 6/f, 6/g, 6/h;
+n.t. : 5 phr. 1, 13/1
