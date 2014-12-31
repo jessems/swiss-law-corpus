@@ -4,212 +4,91 @@ sr: "814.018.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/149"
 title: "Ordonnance du DETEC du 15 février 2000 sur l'indemnisation des cantons pour leur contribution à l'exécution de l'ordonnance sur la taxe d'incitation sur les composés organiques volatils"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/149/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-149-20130101-fr-pdf-a.pdf"
-format: "pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/149/20150101/fr/xml/fedlex-data-admin-ch-eli-cc-2000-149-20150101-fr-xml-1.xml"
+format: "akn"
 ---
 
 814.018.21
-Ordonnance du DETEC
-sur l’indemnisation des cantons pour leur
-contribution à l’exécution de l’ordonnance sur la taxe
-d’incitation sur les composés organiques volatils1
-du 15 février 2000 (Etat le 1er janvier 2013)
 
-Le Département fédéral de l’environnement, des transports, de l’énergie
-et de la communication (DETEC),
-vu l’art. 4, al. 6, de l’ordonnance du 12 novembre 1997 sur la taxe d’incitation
-sur les composés organiques volatils (OCOV)2,
-en accord avec le Département fédéral des finances,3
+Ordonnance du DETEC<br>sur l’indemnisation des cantons pour leur contribution à l’exécution de l’ordonnance sur la taxe d’incitation sur les composés organiques volatils**[^1]**
+
+du 15 février 2000 (Etat le 1<sup>er</sup> janvier 2015)
+
+Le Département fédéral de l’environnement, des transports, de l’énergie et de la communication (DETEC),
+
+vu l’art. 4, al. 6, de l’ordonnance du 12 novembre 1997 sur la taxe d’incitation sur les composés organiques volatils (OCOV)[^2],<br>en accord avec le Département fédéral des finances,[^3]
+
 arrête:
-Art. 1
-La Confédération verse aux cantons une indemnité forfaitaire annuelle pour leur
-contribution à l’exécution de l’OCOV. L’Office fédéral de l’environnement4 est
-chargé de verser cette indemnité.
-Art. 25
-L’indemnisation annuelle comprend:
-a.
 
-l’indemnisation de base de 150 000 francs par unité à indemniser, et
+###### Art. 1
 
-b.
+La Confédération verse aux cantons une indemnité forfaitaire annuelle pour leur contribution à l’exécution de l’OCOV. L’Office fédéral de l’environnement[^4] est chargé de verser cette indemnité.
 
-le supplément.
+###### Art. 2[^5]
 
-Art. 36
-Les unités à indemniser et les suppléments par canton sont fixés en annexe.
-Art. 4
+<sup>1</sup> L’indemnisation annuelle est répartie entre les cantons selon leur quote-part.
+
+<sup>2</sup>
+
+Lors de la détermination de la quote-part, sont prises en compte:
+
+- a. les bilans de COV contrôlés par le canton au sens de l’art. 10 OCOV;
+- b. les installations stationnaires exploitées sur le territoire du canton qui sont exonérées de la taxe sur les COV au sens de l’art. 9 OCOV.
+
+###### Art. 3[^6]
+
+<sup>1</sup> L’indemnisation annuelle par canton est fixée en annexe.
+
+<sup>2</sup> L’annexe sera adaptée si la charge d’exécution des cantons subit une modification importante.
+
+###### Art. 4
+
 Le versement est effectué à fin juin de chaque année.
 
-RO 2000 986
-1
-Nouvelle teneur selon le ch. I de l’O du DETEC du 18 mars 2013, en vigueur depuis le
-1er janv. 2013 (RO 2013 1027).
-2
-RS 814.018
-3
-Nouvelle teneur selon le ch. I de l’O du DETEC du 18 mars 2013, en vigueur depuis le
-1er janv. 2013 (RO 2013 1027).
-4
-La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
-l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
-5
-Nouvelle teneur selon le ch. I de l’O du DETEC du 18 mars 2013, en vigueur depuis le
-1er janv. 2013 (RO 2013 1027).
-6
-Nouvelle teneur selon le ch. I de l’O du DETEC du 18 mars 2013, en vigueur depuis le
-1er janv. 2013 (RO 2013 1027).
+###### Art. 5
 
-1
+La présente ordonnance entre en vigueur le 1<sup>er</sup> mars 2000.
 
-814.018.21
+Annexe
 
-Protection de l’équilibre écologique
+(art. 3, al. 1)
 
-Art. 5
-La présente ordonnance entre en vigueur le 1er mars 2000.
+# Indemnisation annuelle pour les cantons et la Principauté de Liechtenstein
 
-2
+| Canton | Indemnisation annuelle en francs |
+|---|---|
+| AG | 262 000 |
+| AI | 2 000 |
+| AR | 12 000 |
+| BE | 170 000 |
+| BL | 187 000 |
+| BS | 92 000 |
+| FL | 6 000 |
+| FR | 39 000 |
+| GE | 47 000 |
+| GL | 27 000 |
+| GR | 8 000 |
+| JU | 29 000 |
+| LU | 79 000 |
+| NE | 83 000 |
+| NW | 5 000 |
+| OW | 13 000 |
+| SG | 176 000 |
+| SH | 36 000 |
+| SO | 81 000 |
+| SZ | 20 000 |
+| TG | 61 000 |
+| TI | 95 000 |
+| UR | 8 000 |
+| VD | 73 000 |
+| VS | 127 000 |
+| ZG | 30 000 |
+| ZH | 158 000 |
 
-Indemnisation des cantons pour leur contribution à l’exécution de
-l’ordonnance sur la taxe d’incitation sur les composés organiques volatils
-
-814.018.21
-
-Annexe7
-(art. 2 et 3)
-
-Unités à indemniser et suppléments
-Canton
-
-Unités à indemniser
-
-Suppléments
-
-Indemnisation annuelle
-(en francs)
-
-ZH
-BE
-AG
-SG
-VD
-LU
-SO
-BS
-BL
-TI
-TG
-GE
-NE
-VS
-FR
-ZG
-SZ
-GR
-SH
-JU
-FL
-AR
-GL
-UR
-NW
-OW
-AI
-
-1.20
-1.00
-0.80
-0.80
-0.70
-0.60
-0.60
-0.60
-0.60
-0.60
-0.60
-0.50
-0.50
-0.50
-0.50
-0.40
-0.40
-0.40
-0.40
-0.40
-0.30
-0.20
-0.20
-0.10
-0.10
-0.10
-0.10
-
-22 000
-16 000
-66 000
-28 000
-2 000
-8 000
-14 000
-94 000
-56 000
-12 000
-4 000
-42 000
-0
-98 000
-6 000
-4 000
-2 000
-10 000
-6 000
-0
-0
-0
-4 000
-0
-0
-2 000
-0
-
-202 000
-166 000
-186 000
-148 000
-107 000
-98 000
-104 000
-184 000
-146 000
-102 000
-94 000
-117 000
-75 000
-173 000
-81 000
-64 000
-62 000
-70 000
-66 000
-60 000
-45 000
-30 000
-34 000
-15 000
-15 000
-17 000
-15 000
-
-7
-
-Nouvelle teneur selon le ch. II de l’O du DETEC du 18 mars 2013, en vigueur depuis le
-1er janv. 2013 (RO 2013 1027).
-
-3
-
-814.018.21
-
-4
-
-Protection de l’équilibre écologique
+[^1]: Nouvelle teneur selon le ch. I de l’O du DETEC du 18 mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 1027).
+[^2]: RS 814.018
+[^3]: Nouvelle teneur selon le ch. I de l’O du DETEC du 18 mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 1027).
+[^4]: La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
+[^5]: Nouvelle teneur selon le ch. I de l’O du DETEC du 25 nov. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 4387).
+[^6]: Nouvelle teneur selon le ch. I de l’O du DETEC du 25 nov. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 4387).
