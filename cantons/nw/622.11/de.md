@@ -3,14 +3,14 @@ jurisdiction: "NW"
 number: "622.11"
 title: "Vollziehungsverordnung zum Gesetz über den Bau und Unterhalt der Strassen"
 lang: "de"
-version: "2005-04-15"
-source: "https://www.lexfind.ch/tolv/65136/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/65138/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12599"
 format: "pdf"
 ---
 
 622.11 Vollziehungsverordnung zum Gesetz über den Bau und Unterhalt der Strassen
-(Strassenverordnung)
+(Strassenverordnung, StrV 12 )
 vom 09. Juli 1966 1
 Der Landrat,
 gestützt auf Art. 60 der Kantonsverfassung, in Anwendung von Art. 82 des Gesetzes vom 24. April 1966 über den Bau
@@ -186,12 +186,12 @@ Projektunterlagen verbindliche Weisungen erteilen.
 
 § 11
 
-Einsprachen gegen Ausführungsprojekte
+Einwendungen gegen Ausführungsprojekte 12
 
-Einsprachen gegen Ausführungsprojekte oder Baulinien sind im Doppel für Kantonsstrassen beim Regierungsrat und für
-Gemeindestrassen, öffentliche Strassen privater Eigentümer und Privatstrassen beim Gemeinderat einzureichen; sie
+Einwendungen gegen Ausführungsprojekte oder Baulinien sind im Doppel für Kantonsstrassen beim Regierungsrat und
+für Gemeindestrassen, öffentliche Strassen privater Eigentümer und Privatstrassen beim Gemeinderat einzureichen; sie
 müssen eine Begründung enthalten.
-§ 11 bis
+§ 11bis
 
 Grundbuchanmerkung 6
 
@@ -205,8 +205,8 @@ Entschädigung für Beschränkungen des Grundeigentums durch Baulinien
 1 Entschädigungsansprüche wegen Beschränkung des Grundeigentums durch Baulinien sind schriftlich und begründet
 für Kantonsstrassen beim Regierungsrat und für Gemeindestrassen beim Gemeinderat anzumelden.
 2 Die genannten Behörden entscheiden über die Anerkennung der Forderungen; ihr Entscheid kann binnen 30 Tagen
-an den Enteignungsrichter weitergezogen werden.
 
+an den Enteignungsrichter weitergezogen werden.
 § 13
 
 Ausbauvorschriften für Nebenanlagen
@@ -222,11 +222,11 @@ LANDERWERB
 
 § 14
 
-... 10
+… 10
 
 § 15
 
-... 10
+… 10
 
 § 16
 
@@ -283,14 +283,14 @@ Bewilligungsverfahren
 innerhalb von Projektierungszonen ist die Bewilligung der Strassenaufsichtsbehörde einzuholen.
 2 Dem Bewilligungsgesuch sind beizulegen:
 
-1.
+1. 12
 
-für Hochbauten die in Art. 55 des Baugesetzes 3 genannten Unterlagen in einfacher Ausfertigung;
+für Hochbauten die gemäss Planungs- und Baugesetzgebung 13 erforderlichen Unterlagen zum Baugesuch in
+einfacher Ausfertigung;
 
 2.
 
 für Tiefbauarbeiten und Geländeveränderungen:
-
 a)
 
 eine genaue Bezeichnung des oder der Grundstücke und deren Eigentümer (Grundbuchplan im Massstab
@@ -308,13 +308,13 @@ beabsichtigten Vorkehren und Einrichtungen mit entsprechenden Plänen.
 2. für Nebenanlagen
 
 1 Dem Bewilligungsgesuch für den Bau oder die Erweiterung einer Nebenanlage im Sinne von Art. 30 des
+
 Strassengesetzes 2 sind beizulegen:
-
-1.
-
-für Hochbauten die in Art. 55 des Baugesetzes 3 genannten Unterlagen in zweifacher Ausfertigung;
-
+1. 12
 2.
+
+für Hochbauten die gemäss Planungs- und Baugesetzgebung 13 erforderlichen Unterlagen zum Baugesuch in
+zweifacher Ausfertigung;
 
 für die Ein- und Ausfahrt:
 a)
@@ -336,7 +336,6 @@ Regelquerschnitt.
 3. für Massnahmen im Bereich von Strassen
 
 1 Bewilligungsgesuche für Massnahmen im Bereich von Strassen im Sinne von Art. 50, Art. 68, Art. 69 Abs. 4, Art. 70
-
 Abs. 3 und Art. 74 Ziff. 3 des Strassengesetzes 2 haben sinngemäss die in § 21 genannten Unterlagen zu enthalten.
 2 Die Bewilligungsbehörde veranlasst die Vorkehren, die zur Sicherheit des Verkehrs auf der Strasse sowie zur
 Vermeidung der Gefahr für Personen und Sachen notwendig sind; die Kosten gehen zulasten des Bewilligungsinhabers.
@@ -381,22 +380,23 @@ FINANZIELLE BESTIMMUNGEN
 
 § 26
 
-... 7
+… 7
 
 § 27
 
 Verleihungsgebühr 8
 
 Die Verleihungsgebühr für den Bau oder die Erweiterung von Nebenanlagen an Kantonsstrassen im Sinne von Art. 30
-des Strassengesetzes 2 beträgt Fr. 100.- bis Fr. 2500.-.
+
+des Strassengesetzes 2 beträgt Fr. 100.– bis Fr. 2500.–.
 § 28
 
 Bewilligungsgebühr für Sondergebrauch 8
-
 a) allgemein
+
 1 Die Gebühr für die Bewilligung von Sondergebrauch einer Kantonsstrasse, insbesondere für die vorübergehende
 Inanspruchnahme einer Strasse durch Baugerüste, Baubaracken, Bauarbeiten, Marktstände oder Ablagerungen wird
-durch die Bewilligungsbehörde im Rahmen von Fr. 100.- bis Fr. 1000.- festgesetzt.
+durch die Bewilligungsbehörde im Rahmen von Fr. 100.– bis Fr. 1000.– festgesetzt.
 2 Die Gebühr für die Bewilligung von Ausnahmetransporten und von sportlichen Veranstaltungen richtet sich nach den
 
 Tarifen der Vollziehungsverordnung zum Einführungsgesetz zur Bundesgesetzgebung über den Strassenverkehr 4 .
@@ -407,12 +407,12 @@ Tarifen der Vollziehungsverordnung zum Einführungsgesetz zur Bundesgesetzgebung
 b) Strassenaufbruch 8
 
 1 Die Gebühr für die Bewilligung der Ausführung eines Strassenaufbruches wird durch die Bewilligungsbehörde im
-Rahmen von Fr. 100.- bis Fr. 1000.- festgesetzt; ist der Strassenaufbruch für die Vornahme einer Leitungsreparatur
+Rahmen von Fr. 100.– bis Fr. 1000.– festgesetzt; ist der Strassenaufbruch für die Vornahme einer Leitungsreparatur
 erforderlich, wird keine Gebühr erhoben.
 2 Für die Inanspruchnahme einer Kantonsstrasse für Anlagen der Zuleitung und Verteilung elektrischer Energie haben
 kantonale und kommunale Elektrizitätswerke keine Gebühr zu bezahlen.
 3 Die Entschädigung für die Instandstellung des Deckbelages einer Kantonsstrasse im Zusammenhang mit einem
-Strassenaufbruch beträgt je m2 Fr. 30.- bis Fr. 70.-; beträgt die Fläche mehr als 100 m2, richtet sich die Entschädigung
+Strassenaufbruch beträgt je m2 Fr. 30.– bis Fr. 70.–; beträgt die Fläche mehr als 100 m2, richtet sich die Entschädigung
 nach den tatsächlichen Auslagen.
 
 § 30
@@ -422,27 +422,26 @@ Verfahrensgebühren 8
 Die zuständige Behörde erhebt die folgenden Verfahrensgebühren:
 1.
 
-Bewilligung für die Errichtung von Anlagen gemäss Art. 65 Abs. 2 des Strassengesetzes 2 Fr. 50.- bis Fr. 200.-;
+Bewilligung für die Errichtung von Anlagen gemäss Art. 65 Abs. 2 des Strassengesetzes 2 Fr. 50.– bis Fr. 200.–;
 
 2.
 
-Bewilligung von Haltestellen gemäss Art. 66 des Strassengesetzes 2 Fr. 100.- bis Fr. 150.-;
+Bewilligung von Haltestellen gemäss Art. 66 des Strassengesetzes 2 Fr. 100.– bis Fr. 150.–;
 
 3.
 
 Bewilligung von baulichen Umgestaltungen im Bereich von Kantonsstrassen gemäss Art. 50 des Strassengesetzes
-2 Fr. 50.- bis Fr. 200.-;
+2 Fr. 50.– bis Fr. 200.–;
 
 4.
 
-Baubewilligung innerhalb von Projektierungszonen gemäss Art. 25 des Strassengesetzes 2 Fr. 50.- bis Fr. 200.-.
+Baubewilligung innerhalb von Projektierungszonen gemäss Art. 25 des Strassengesetzes 2 Fr. 50.– bis Fr. 200.–.
 
 § 31
 
 Gebühren für dauernde oder regelmässige Parkierung von Fahrzeugen
 
 1 Gemeinden, die aufgrund von Art. 65 Abs. 3 des Strassengesetzes 2 Parkierungsgebühren erheben wollen, haben
-
 diese in einem Reglement festzusetzen.
 2 Das Reglement über die Parkierungsgebühren bedarf der Genehmigung durch den Regierungsrat.
 
@@ -480,8 +479,8 @@ Verordnung betreffend Benützung der öffentlichen Strassen vom 29. Dezember 190
 Verordnung zum Gesetz vom 25. April 1954 betreffend den Neubau der Hauptstrasse Nr. 4 im Abschnitt
 Kantonsgrenze Luzern bis Stansstad und zum Gesetz vom 11. November 1956 betreffend die Abänderung und
 Ergänzung des Gesetzes vom 25. April 1954 über den Neubau der Hauptstrasse Nr. 4 im Abschnitt Kantonsgrenze
-
 Luzern bis Stansstad vom 28. Dezember 1957;
+
 4.
 
 Verordnung vom 23. April 1842 über die Ausmarchung der Landstrassen und Beaufsichtigung derselben;
@@ -500,7 +499,7 @@ Verordnung über die Erstellung von Einfriedungen mit Drahthägen oder Mauern vo
 
 8.
 
-Landratsbeschluss betreffend den Holztransport auf der Strasse Emmetten - Beckenried vom 8. Februar 1902;
+Landratsbeschluss betreffend den Holztransport auf der Strasse Emmetten–Beckenried vom 8. Februar 1902;
 
 9.
 
@@ -570,4 +569,12 @@ Fassung gemäss Landratsbeschluss vom 26. Januar 2005, A 2005, 171, 547; in Kraf
 
 11
 
-Der Begriff "Baudirektion" wurde durch "zuständige Direktion" ersetzt; A 2005, 176, 547
+Der Begriff "Baudirektion" wurde durch "zuständige Direktion" ersetzt, A 2005, 176, 547
+
+12
+
+Fassung gemäss Landratsbeschluss vom 21. Mai 2014, A 2014, 874, 2227, 2228; in Kraft seit 1. Januar 2015
+
+13
+
+NG 611.1
