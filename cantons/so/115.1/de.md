@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "115.1"
 title: "Gesetz über die wirkungsorientierte Verwaltungsführung"
 lang: "de"
-version: "2013-05-07"
-source: "https://bgs.so.ch/api/de/texts_of_law/115.1/versions/4154/show_as_json"
+version: "2015-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/115.1/versions/4332/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15829"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die wirkungsorientierte Verwaltungsführung
 
 (WoV-G)
 
-Vom 03.09.2003 (Stand 07.05.2013)
+Vom 03.09.2003 (Stand 01.01.2015)
 
 Der Kantonsrat von Solothurn
 
@@ -227,6 +227,8 @@ beschliesst:
 <sup>1</sup> Die Mehrheit der Mitglieder des Kantonsrates kann ausnahmsweise im Voranschlag einen Aufwandüberschuss beschliessen.
 
 <sup>2</sup> Ein Verlustvortrag muss innert vier Jahren seit dem erstmaligen Entstehen abgetragen werden.
+
+<sup>3</sup> Ein Verlustvortrag, der nach Absatz 2 abzutragen ist, liegt vor, wenn die Bilanz ohne Anrechnung der als Folge der Ausfinanzierung der Pensionskasse am 1. Januar 2015 erfolgten Verpflichtung einen Fehlbetrag aufweist.\*
 
 ###### § 24 Geschäftsbericht
 
@@ -879,6 +881,7 @@ GS 98, 185
 | 12.12.2012 | 07.05.2013 | § 18 Abs. 1 | geändert | GS 2012, 83 |
 | 12.12.2012 | 07.05.2013 | § 18 Abs. 2 | geändert | GS 2012, 83 |
 | 12.12.2012 | 07.05.2013 | § 20 Abs. 1 | geändert | GS 2012, 83 |
+| 28.09.2014 | 01.01.2015 | § 23<sup>bis</sup> Abs. 3 | eingefügt | GS 2014, 47 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -895,6 +898,7 @@ GS 98, 185
 | § 19 Abs. 1 | 22.03.2011 | 01.01.2012 | geändert | GS 2011, 10 |
 | § 20 Abs. 1 | 12.12.2012 | 07.05.2013 | geändert | GS 2012, 83 |
 | § 23<sup>bis</sup> | 29.08.2007 | 01.01.2008 | eingefügt | - |
+| § 23<sup>bis</sup> Abs. 3 | 28.09.2014 | 01.01.2015 | eingefügt | GS 2014, 47 |
 | § 33<sup>bis</sup> | 30.10.2007 | 01.01.2008 | eingefügt | - |
 | § 37 Abs. 1 | 22.03.2011 | 01.01.2012 | geändert | GS 2011, 10 |
 | § 37 Abs. 1, a) | 22.03.2011 | 01.01.2012 | eingefügt | GS 2011, 10 |
