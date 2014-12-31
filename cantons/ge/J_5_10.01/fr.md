@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 5 10.01"
 title: "Règlement d’exécution de la loi sur les allocations familiales"
 lang: "fr"
-version: "2014-02-15"
-source: "https://www.lexfind.ch/tolv/178178/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/178179/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31679"
 format: "pdf"
 ---
@@ -135,7 +135,7 @@ employeurs dont le siège se situe également en dehors du canton.
 
 Chapitre VI Couverture financière
 Art. 12 Taux de contribution et taux de frais de gestion – Art. 27 de la loi
-1 Le taux de contribution s'élève à 2,3% des salaires et/ou revenus soumis à cotisation AVS. L'article 13, alinéa 3, du présent règlement est réservé. (9)
+1 Le taux de contribution s'élève à 2,4% des salaires et/ou revenus soumis à cotisation AVS. L'article 13, alinéa 3, du présent règlement est réservé. (11)
 2 Le taux de frais de gestion s'élève à 0,12% des salaires et/ou revenus soumis à cotisation AVS, à l’exception de celui de la caisse d’allocations familiales pour personnes sans activité
 (CAFNA), dont le taux de frais de gestion s'élève à 4,2% des prestations versées.(7)
 3 Le taux de frais de gestion pour le traitement des dossiers des personnes de condition indépendante qui s'acquittent de la contribution minimale annuelle fixée par l'article 13, alinéa
@@ -228,6 +228,7 @@ Entrée en vigueur
 21.11.2012
 06.11.2013
 15.02.2014
+12.11.2014
 
 01.01.2009
 11.11.2010
@@ -239,6 +240,7 @@ Entrée en vigueur
 01.01.2013
 01.01.2014
 15.02.2014
+01.01.2015
 
 Modifications :
 1. n. : 2/2, 2/3, 11A
@@ -251,3 +253,4 @@ Modifications :
 8. n.t. : 12/1
 9. n.t. : 12/1
 10. n.t. : rectification selon 7C/1, B 2 05 (5/2)
+11. n.t. : 12/1
