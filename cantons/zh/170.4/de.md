@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "170.4"
 title: "Gesetz über die Information und den Datenschutz"
 lang: "de"
-version: "2013-05-06"
-source: "https://www.lexfind.ch/tolv/131716/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/131728/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23437"
 format: "pdf"
 ---
@@ -31,7 +31,10 @@ Handelns zu erleichtern,
 b. die Grundrechte von Personen zu schützen, über welche die öffentlichen Organe Daten bearbeiten.
 § 2. 1 Dieses Gesetz gilt für die öffentlichen Organe. Für die Geltungsbereich
 Gerichte gilt es nur, soweit sie Verwaltungsaufgaben erfüllen.
-2 Es gilt nicht, soweit öffentliche Organe am wirtschaftlichen Wettbewerb teilnehmen und dabei nicht hoheitlich handeln.
+2 Es gilt nicht:23
+a. soweit öffentliche Organe am wirtschaftlichen Wettbewerb teilnehmen und dabei nicht hoheitlich handeln,
+b. für das Verhältnis zwischen dem Kantonsrat sowie seinen ständigen Kommissionen und den Behörden und Anstalten, die seiner
+Oberaufsicht unterstehen.
 § 3. In diesem Gesetz bedeuten:
 Begriffe
 Öffentliche Organe:
@@ -39,8 +42,7 @@ a. Der Kantonsrat, die Gemeindeparlamente sowie die Gemeindeversammlungen,
 b. Behörden und Verwaltungen des Kantons und der Gemeinden,
 c. Organisationen und Personen des öffentlichen und privaten Rechts,
 soweit sie mit der Erfüllung öffentlicher Aufgaben betraut sind.
-
-1. 1. 14 - 83
+1. 1. 15 - 87
 
 1
 
@@ -117,7 +119,7 @@ jeweiligen Stand der Technik.
 und erforderlich ist.
 2 Das Bearbeiten besonderer Personendaten bedarf einer hinreichend bestimmten Regelung in einem formellen Gesetz.
 
-1. 1. 14 - 83
+1. 1. 15 - 87
 
 3
 
@@ -217,7 +219,7 @@ tung für nicht personenbezogene Zwecke bekannt geben, sofern dies personenbezog
 nicht durch eine rechtliche Bestimmung ausgeschlossen ist.
 Zwecke
 
-1. 1. 14 - 83
+1. 1. 15 - 87
 
 5
 
@@ -303,7 +305,7 @@ ren und betrifft das Gesuch Personendaten oder als vertraulich klas- betroffener
 sifizierte Informationen, gibt das öffentliche Organ den betroffenen Dritter
 Dritten Gelegenheit zur Stellungnahme innert angemessener Frist.
 
-1. 1. 14 - 83
+1. 1. 15 - 87
 
 7
 
@@ -390,7 +392,7 @@ d. vermittelt zwischen betroffenen Personen und öffentlichen Organen bei Streit
 e. informiert die Öffentlichkeit über Anliegen des Datenschutzes,
 f. beurteilt Erlasse und Vorhaben, die den Datenschutz betreffen,
 g. bietet Aus- und Weiterbildungen in Fragen des Datenschutzes an.
-1. 1. 14 - 83
+1. 1. 15 - 87
 
 9
 
@@ -479,7 +481,7 @@ a. Gesetz über das Gemeindewesen (Gemeindegesetz) vom 6. Juni anderer Erlasse
 b. Gesetz über die Organisation und die Geschäftsordnung des Kantonsrates (Kantonsratsgesetz) vom 5. April 19817: . . .16
 c. Gesetz über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz) vom 24. Mai 19599: . . .16
 
-1. 1. 14 - 83
+1. 1. 15 - 87
 
 11
 
@@ -536,6 +538,8 @@ ABl 2010, 513). In Kraft seit 1. Januar 2011.
 2012, 189). In Kraft seit 6. Mai 2013.
 22 Aufgehoben durch Kantonsratsgesetz vom 17. Dezember 2012 (OS 68, 149;
 ABl 2012, 189). In Kraft seit 6. Mai 2013.
-1. 1. 14 - 83
+23 Fassung gemäss Gesetz über die Stärkung der Informationsrechte der Aufsichtskommissionen vom 26. Mai 2014 (OS 69, 482; ABl 2014-01-10). In Kraft
+seit 1. Januar 2015.
+1. 1. 15 - 87
 
 13
