@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "780"
 title: "Umweltschutzgesetz Basel-Landschaft"
 lang: "de"
-version: "2014-10-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/780/versions/1034/show_as_json"
+version: "2015-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/780/versions/1337/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3592"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Umweltschutzgesetz Basel-Landschaft
 
 (USG BL)
 
-Vom 27.02.1991 (Stand 01.10.2014)
+Vom 27.02.1991 (Stand 01.01.2015)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -367,15 +367,15 @@ beschliesst:[^2]
 - d. die mechanische Verdichtung des Bodens;
 - e. Bodenerosion und Bodenschwund.
 
-###### § 34 Bodenuntersuchungen
+###### § 34 Beratung in Fragen der umweltverträglichen Bewirtschaftung \*
 
-<sup>1</sup> Landwirtschaftliche Betriebe und gewerbsmässige Gärtnereien müssen den Boden, den sie bewirtschaften, regelmässig auf wesentliche Bodeneigenschaften und den Gehalt an Pflanzennährstoffen untersuchen lassen.
+<sup>1</sup> Der Kanton sorgt dafür, dass die landwirtschaftlichen Betriebe und die Gärtnereien in Fragen der umweltverträglichen Bodenbewirtschaftung und Düngung beraten werden. Die Beratung ist kostenlos. \*
 
-<sup>2</sup> Der Kanton sorgt wenn nötig dafür, dass die Bodenproben in Laboratorien analysiert und ausgewertet werden. Er beteiligt sich an den Kosten.
+<sup>2</sup> Die Gemeinden und der Kanton beraten die Bewirtschafterinnen und Bewirtschafter von Familien- und Pflanzlandgärten in gleicher Weise. \*
 
-<sup>3</sup> Der Kanton sorgt dafür, dass die landwirtschaftlichen Betriebe und die Gärtnereien entsprechend den Untersuchungsresultaten über eine umweltverträgliche Bodenbewirtschaftung und Düngung beraten werden. Die Beratung ist kostenlos.
+<sup>3</sup> … \*
 
-<sup>4</sup> Die Gemeinden und der Kanton beraten die Bewirtschafterinnen und Bewirtschafter von Familien- und Pflanzlandgärten in gleicher Weise.
+<sup>4</sup> … \*
 
 ###### § 35 Erhaltung der Bodenfruchtbarkeit
 
@@ -574,7 +574,7 @@ GS 30.787
 
 # Anhänge
 
-- [Anhang 1: Vademekum](https://bl.clex.ch/api/annex_document_dictionaries/612)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/637)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -598,6 +598,12 @@ GS 30.787
 | 20.02.2014 | 01.10.2014 | § 20 Abs. 5 | eingefügt | GS 2014.080 |
 | 20.02.2014 | 01.10.2014 | § 22 Abs. 2 | aufgehoben | GS 2014.080 |
 | 20.02.2014 | 01.10.2014 | § 22 Abs. 3 | aufgehoben | GS 2014.080 |
+| 29.01.2015 | 01.01.2015 | § 34 | Titel geändert | GS 2015.052 |
+| 29.01.2015 | 01.01.2015 | § 34 Abs. 1 | geändert | GS 2015.052 |
+| 29.01.2015 | 01.01.2015 | § 34 Abs. 2 | geändert | GS 2015.052 |
+| 29.01.2015 | 01.01.2015 | § 34 Abs. 3 | aufgehoben | GS 2015.052 |
+| 29.01.2015 | 01.01.2015 | § 34 Abs. 4 | aufgehoben | GS 2015.052 |
+| 29.01.2015 | 01.01.2015 | Anhang 1 | Name und Inhalt geändert | GS 2015.052 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -617,10 +623,16 @@ GS 30.787
 | § 21 Abs. 5 | 10.04.2003 | 01.01.2004 | eingefügt | GS 34.1294 |
 | § 22 Abs. 2 | 20.02.2014 | 01.10.2014 | aufgehoben | GS 2014.080 |
 | § 22 Abs. 3 | 20.02.2014 | 01.10.2014 | aufgehoben | GS 2014.080 |
+| § 34 | 29.01.2015 | 01.01.2015 | Titel geändert | GS 2015.052 |
+| § 34 Abs. 1 | 29.01.2015 | 01.01.2015 | geändert | GS 2015.052 |
+| § 34 Abs. 2 | 29.01.2015 | 01.01.2015 | geändert | GS 2015.052 |
+| § 34 Abs. 3 | 29.01.2015 | 01.01.2015 | aufgehoben | GS 2015.052 |
+| § 34 Abs. 4 | 29.01.2015 | 01.01.2015 | aufgehoben | GS 2015.052 |
 | § 47 | 13.12.2006 | 01.05.2007 | aufgehoben | GS 36.89 |
 | § 51 Abs. 1 | 21.04.2005 | 01.01.2007 | geändert | GS 35.1088 |
 | § 51 Abs. 2 | 21.04.2005 | 01.01.2007 | geändert | GS 35.1088 |
 | § 56a | 22.09.2011 | 01.02.2012 | eingefügt | GS 37.801 |
+| Anhang 1 | 29.01.2015 | 01.01.2015 | Name und Inhalt geändert | GS 2015.052 |
 
 [^1]: GS 29.276, SGS 100
 [^2]: In der Volksabstimmung vom 2. Juni 1991 angenommen.
