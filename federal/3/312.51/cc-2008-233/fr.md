@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/233"
 title: "Ordonnance du 27 février 2008 sur l'aide aux victimes d'infractions (Ordonnance sur l'aide aux victimes, OAVI)"
 short: "OAVI"
 lang: "fr"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/233/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-233-20090101-fr-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/233/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-233-20150101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,22 +16,24 @@ sur l’aide aux victimes d’infractions
 312.51
 
 (Ordonnance sur l’aide aux victimes, OAVI)
-du 27 février 2008 (Etat le 1er janvier 2009)
+du 27 février 2008 (Etat le 1er janvier 2015)
 
 Le Conseil fédéral suisse,
 vu la loi du 23 mars 2007 sur l’aide aux victimes (LAVI)1,
 arrête:
 
 Section 1
-Art. 1
 
 Revenus pris en considération
+
+Art. 1
+
 Principe et exceptions
 (art. 6 LAVI)
 
-1 Les revenus déterminants se calculent selon l’art. 11, al. 1 et 3, de la loi du 6 octo-
+1 Les revenus déterminants se calculent selon l’art. 11, al. 1 et 3, de la loi du 6 oc-
 
-bre 2006 sur les prestations complémentaires (LPC)2 et les dispositions fédérales y
+tobre 2006 sur les prestations complémentaires (LPC)2 et les dispositions fédérales y
 relatives.
 2 En dérogation à l’al. 1:
 
@@ -102,8 +104,8 @@ montant, le montant de la contribution aux frais (contribution) se calcule selon
 formule suivante:
 contribution = frais –
 
-(revenus déterminants – 2 x montant LPC) x frais
-2 x montant LPC
+(revenus déterminants – 2 × montant LPC) × frais
+2 × montant LPC
 
 Section 3
 Contribution forfaitaire aux coûts des prestations fournies par les
@@ -116,25 +118,38 @@ prestations peut demander à l’autre canton le versement d’une contribution 
 a.
 
 a reçu des conseils pour une durée de 30 minutes au moins, une autre aide ou
-une contribution aux frais pour l’aide à plus long terme fournie par un tiers,
+une contribution aux frais pour l’aide à plus long terme fournie par un tiers;
 et
 
 b.
 
-avait son domicile civil dans l’autre canton lorsqu’elle s’est adressée au centre de consultation.
+avait son domicile civil dans l’autre canton lorsqu’elle s’est adressée au
+centre de consultation.
 
-2 La contribution forfaitaire s’élève à 825 francs. L’Office fédéral de la justice (OFJ)
+2 La
 
-adapte le montant de la contribution tous les cinq ans. Sont déterminants:
+contribution forfaitaire s’élève à 12065 francs. Le Département fédéral de
+justice et police (DFJP) adapte le montant de la contribution tous les cinq ans.6 Sont
+déterminants:
+a.
 
 4
+5
+6
 
 2
 
-a.
-
 le nombre de dossiers établis par les centres de consultation selon la dernière
-statistique de l’aide aux victimes, et
+statistique de l’aide aux victimes; et
+RS 831.30
+Nouvelle teneur selon le ch. I de l’O du DFJP du 11 sept. 2014 sur l’aide aux victimes, en
+vigueur depuis le 1er janv. 2015 (RO 2014 3043).
+Nouvelle teneur de la phrase selon le ch. I de l’O du 27 août 2014, en vigueur depuis le
+1er janv. 2015 (RO 2014 2775).
+
+312.51
+
+O sur l’aide aux victimes
 
 b.
 
@@ -142,20 +157,16 @@ les dépenses des cantons relatives aux coûts d’exploitation des centres de
 consultation et aux coûts de l’aide immédiate et de l’aide à plus long terme,
 pour l’année précédente.
 
-RS 831.30
-
-Ordonnance sur l’aide aux victimes
-
-312.51
-
 3 Les cantons fournissent à l’OFJ, sur demande, les données nécessaires à la déter-
 
 mination des dépenses.
 
 Section 4
-Art. 5
 
 Indemnisation par le canton
+
+Art. 5
+
 Frais d’avocat
 (art. 19, al. 3, LAVI)
 
@@ -166,13 +177,13 @@ Calcul de l’indemnisation
 (art. 20, al. 2, let. b, LAVI)
 
 Si les revenus déterminants de l’ayant droit se situent entre le montant destiné à la
-couverture des besoins vitaux (montant LPC5) et le quadruple de ce montant,
+couverture des besoins vitaux (montant LPC7) et le quadruple de ce montant,
 l’indemnité se calcule selon la formule suivante:
 indemnité = dommage –
 Art. 7
 
-(revenus déterminants – montant LPC) x dommage
-3 x montant LPC
+(revenus déterminants – montant LPC) × dommage
+3 × montant LPC
 
 Remboursement de la provision
 (art. 21 LAVI)
@@ -190,9 +201,11 @@ différence doit être remboursée.
 requérant à la gêne.
 
 Section 5
-Art. 8
 
 Prestations financières et tâches de la Confédération
+
+Art. 8
+
 Formation
 (art. 31 LAVI)
 
@@ -200,12 +213,17 @@ Formation
 
 de formation conçus pour l’ensemble de la Suisse ou au moins pour l’ensemble
 d’une région linguistique qui sont destinés:
-
-5
-
 a.
+7
 
 au personnel des centres de consultation;
+RS 831.30
+
+3
+
+312.51
+
+Procédure pénale
 
 b.
 
@@ -214,14 +232,6 @@ au personnel des tribunaux et aux fonctionnaires de police;
 c.
 
 aux autres personnes chargées de l’aide aux victimes.
-
-RS 831.30
-
-3
-
-312.51
-
-Procédure pénale
 
 2 Dans les limites des crédits ouverts, l’OFJ alloue des aides financières sous la
 
@@ -250,7 +260,7 @@ Art. 11
 Coopération internationale
 
 L’OFJ est l’autorité centrale désignée selon l’art. 12 de la Convention européenne du
-24 novembre 1983 relative au dédommagement des victimes d’infractions violentes6.
+24 novembre 1983 relative au dédommagement des victimes d’infractions violentes8.
 
 Section 6
 
@@ -260,26 +270,23 @@ Art. 12
 
 Abrogation et modification du droit en vigueur
 
-1 L’ordonnance du 18 novembre 1992 sur l’aide aux victimes d’infractions7 est
+1 L’ordonnance du 18 novembre 1992 sur l’aide aux victimes d’infractions9 est
 
 abrogée.
-2 L’ordonnance du 24 octobre 1979 concernant la justice pénale militaire8 est modi-
+2 …10
 
-fiée comme suit:
-Art. 42a
-Abrogé
 Art. 13
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2009.
 
-6
-7
 8
+9
+10
 
 4
 
 RS 0.312.5
 [RO 1992 2479, 1993 192, 1997 2824]
-RS 322.2
+La mod. peut être consultée au RO 2008 1627.
