@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.752"
 title: "Verfügung über die Delegation der Befugnisse der Sicherheitsdirektion im Bereich des strafrechtlichen Justizvollzugs gegenüber Erwachsenen an den Vollzugs- und Bewährungsdienst (VBD)"
 lang: "de"
-version: "2012-06-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/153.752/versions/959/show_as_json"
+version: "2015-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/153.752/versions/1397/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21087"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verfügung über die Delegation der Befugnisse der Sicherheitsdirektion im Berei
 
 (VBD)
 
-Vom 17. Dezember 2010 (Stand 1. Juni 2012)
+Vom 17. Dezember 2010 (Stand 1. Januar 2015)
 
 Die Sicherheitsdirektion des Kantons Zug,
 
@@ -77,6 +77,15 @@ verfügt:
 - 48. Prüfung und Entscheid betreffend Vorliegen neuer wissenschaftlicher Erkenntnisse, dies gestützt auf den Bericht der Eidgenössischen Fachkommission zur Beurteilung der Behandelbarkeit lebenslänglich verwahrter Straftäter (Art. 64c Abs. 1 StGB);
 - 49. Anbieten einer Behandlung für den Fall des Vorliegens einer Behandelbarkeit (Art. 64c Abs. 2 StGB);
 - 50. Antragstellung auf Änderung der Sanktion (Art. 65 StGB);
+- 50a \* Prüfung und Antragstellung beim Gericht auf Verlängerung der befristeten Verbote um jeweils höchstens fünf Jahre (Art. 67 Abs. 6 StGB);
+- 50b \* Durchführung der Bewährungshilfe (Art. 67 Abs. 7 StGB);
+- 50c \* Entscheid Einsatz und Durchführung Vollzug des Verbots mit technischen Geräten (Art. 67b Abs. 3 StGB);
+- 50d \* Durchführung der Bewährungshilfe (Art. 67b Abs. 4 StGB);
+- 50e \* Prüfung und Antragstellung beim Gericht auf Verlängerung des Verbots um jeweils höchstens fünf Jahre (Art. 67b Abs. 5 StGB);
+- 50f \* Berichterstattung an das Gericht oder die Vollzugsbehörde bei Missachtung des Tätigkeits-, Kontakt- oder Rayonverbotes, Entziehung der damit verbundenen Bewährungshilfe oder bei Nichtdurchführbarkeit oder Nichterforderlichkeit der Bewährungshilfe. Weiter Prüfung und Entscheid der Vollzugsbehörde betreffend Aufhebung oder Neuanordnung der Bewährungshilfe (Art. 67c Abs. 7 StGB);
+- 50g \* Feststellung Entziehung von der Bewährungshilfe (Art. 67c Abs. 8 StGB);
+- 50h \* Prüfung und Antragstellung beim Gericht auf nachträgliche Erweiterung des Verbots oder zusätzliche Anordnung eines Verbots (Art. 67d Abs. 1 StGB);
+- 50i \* Prüfung und Antragstellung beim Gericht auf nachträgliche Anordnung des Verbots (Art. 67d Abs. 2 StGB);
 - 51. Entscheide über einen nachträglichen Vollzugsverzicht einer Freiheitsstrafe anschliessend an eine bedingte oder endgültige Entlassung (Art. 75 Abs. 6 StGB);
 - 52. Abklärung der Gemeingefährlichkeit (Art. 75a Abs. 1 Bst. b StGB i.V.m. Abs. 3);
 - 53. Entscheide betreffend Einweisung in eine geschlossene oder offene Strafanstalt (Art. 76 StGB);
@@ -101,10 +110,11 @@ verfügt:
 - 72. Entscheide über die Unterbrechung des Vollzugs (Art. 92 StGB);
 - 73. Entscheide, Leistung und Vermittlung der erforderlichen Sozial- und Fachhilfe (Art. 93 Abs. 1 StGB);
 - 74. Entscheide und Durchführung der Weisungen (Art. 94 StGB);
-- 75. Einholung von Berichten bei der zuständigen Behörde vor dem Entscheid der Anordnung einer Bewährungshilfe oder von Weisungen (Art. 95 Abs. 1 StGB);
+- 75. \* Einholung von Berichten vor dem Entscheid der Anordnung einer Bewährungshilfe oder von Weisungen bei der für die Bewährungshilfe, die Kontrolle der Weisungen oder dem Vollzug der Tätigkeits-, Kontakt- und Rayonverbote zuständigen Behörde (Art. 95 Abs. 1 StGB);
 - 76. Berichterstattung bezüglich Notwendigkeit und Einhaltung von Weisungen oder bezüglich Durchführbarkeit der Bewährungshilfe sowie daran anschliessende Durchführung der Bewährungshilfe und der Weisungen (Art. 95 Abs. 3 StGB);
 - 77. Verlängerung der Probezeit, Aufhebung oder Neuanordnung der Bewährungshilfe sowie Änderung, Aufhebung oder Neuanordnung von Weisungen (Art. 95 Abs. 4 StGB);
 - 78. Durchführung der freiwilligen sozialen Betreuung bei nicht inhaftierten Erwachsenen für die Dauer des Strafverfahrens (Art. 96 StGB);
+- 78a \* Feststellung Entziehung von der Bewährungshilfe oder Missachtung der von den Vollzugsbehörden angeordneten Weisungen (Art. 295 StGB);
 - 79. Bearbeitung von Personendaten über Verurteilungen im Register (Art. 367 Abs. 1 Bst. d StGB);
 - 80. Einsichtnahme durch ein Abrufverfahren in Personendaten über Verurteilungen (Art. 367 Abs. 2 Bst. a StGB);
 - 81. Bezahlung und Rechnungstellung der Kosten im Straf- und Massnahmenvollzug sowie Entscheide bezüglich der Beteiligungen der verurteilten Personen an den Kosten (Art. 380 Abs. 1 und 2 StGB);
@@ -172,12 +182,34 @@ GS 30, 817
 |---|---|---|---|---|
 | 17.12.2010 | 01.01.2011 | Erlass | Erstfassung | GS 30, 817 |
 | 25.04.2012 | 01.06.2012 | Ziff. 3 Abs. 1, 3. | geändert | GS 31, 477 |
+| 18.12.2014 | 01.01.2015 | Ziff. 1 Abs. 1, 50a | eingefügt | GS 2014/074 |
+| 18.12.2014 | 01.01.2015 | Ziff. 1 Abs. 1, 50b | eingefügt | GS 2014/074 |
+| 18.12.2014 | 01.01.2015 | Ziff. 1 Abs. 1, 50c | eingefügt | GS 2014/074 |
+| 18.12.2014 | 01.01.2015 | Ziff. 1 Abs. 1, 50d | eingefügt | GS 2014/074 |
+| 18.12.2014 | 01.01.2015 | Ziff. 1 Abs. 1, 50e | eingefügt | GS 2014/074 |
+| 18.12.2014 | 01.01.2015 | Ziff. 1 Abs. 1, 50f | eingefügt | GS 2014/074 |
+| 18.12.2014 | 01.01.2015 | Ziff. 1 Abs. 1, 50g | eingefügt | GS 2014/074 |
+| 18.12.2014 | 01.01.2015 | Ziff. 1 Abs. 1, 50h | eingefügt | GS 2014/074 |
+| 18.12.2014 | 01.01.2015 | Ziff. 1 Abs. 1, 50i | eingefügt | GS 2014/074 |
+| 18.12.2014 | 01.01.2015 | Ziff. 1 Abs. 1, 75. | geändert | GS 2014/074 |
+| 18.12.2014 | 01.01.2015 | Ziff. 1 Abs. 1, 78a | eingefügt | GS 2014/074 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 17.12.2010 | 01.01.2011 | Erstfassung | GS 30, 817 |
+| Ziff. 1 Abs. 1, 50a | 18.12.2014 | 01.01.2015 | eingefügt | GS 2014/074 |
+| Ziff. 1 Abs. 1, 50b | 18.12.2014 | 01.01.2015 | eingefügt | GS 2014/074 |
+| Ziff. 1 Abs. 1, 50c | 18.12.2014 | 01.01.2015 | eingefügt | GS 2014/074 |
+| Ziff. 1 Abs. 1, 50d | 18.12.2014 | 01.01.2015 | eingefügt | GS 2014/074 |
+| Ziff. 1 Abs. 1, 50e | 18.12.2014 | 01.01.2015 | eingefügt | GS 2014/074 |
+| Ziff. 1 Abs. 1, 50f | 18.12.2014 | 01.01.2015 | eingefügt | GS 2014/074 |
+| Ziff. 1 Abs. 1, 50g | 18.12.2014 | 01.01.2015 | eingefügt | GS 2014/074 |
+| Ziff. 1 Abs. 1, 50h | 18.12.2014 | 01.01.2015 | eingefügt | GS 2014/074 |
+| Ziff. 1 Abs. 1, 50i | 18.12.2014 | 01.01.2015 | eingefügt | GS 2014/074 |
+| Ziff. 1 Abs. 1, 75. | 18.12.2014 | 01.01.2015 | geändert | GS 2014/074 |
+| Ziff. 1 Abs. 1, 78a | 18.12.2014 | 01.01.2015 | eingefügt | GS 2014/074 |
 | Ziff. 3 Abs. 1, 3. | 25.04.2012 | 01.06.2012 | geändert | GS 31, 477 |
 
 [^1]: BGS 153.1
