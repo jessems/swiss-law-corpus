@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "213.1"
 title: "Volksschulgesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/213.1/versions/1567/show_as_json"
+version: "2015-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/213.1/versions/1871/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16116"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Volksschulgesetz
 
 (VSG)
 
-vom 13.01.1983 (Stand 27.11.2012)
+vom 13.01.1983 (Stand 01.01.2015)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -33,7 +33,12 @@ als Gesetz:[^3]
 
 <sup>1</sup> Dieses Gesetz gilt für die öffentliche Volksschule.
 
-<sup>2</sup> Für den Privatunterricht regelt es die Aufsicht des Staates.
+<sup>1<sup>bis</sup></sup> Für die anerkannten privaten Sonderschulen als Teil der öffentlichen Volksschule gelten:\*
+
+- a) die Bestimmungen dieses Gesetzes über die sonderpädagogischen Massnahmen;
+- b) bei der Anwendung der Bestimmungen dieses Gesetzes über die sonderpädagogischen Massnahmen sachgemäss die übrigen Bestimmungen dieses Gesetzes.
+
+<sup>2</sup> Für den Privatunterricht regelt dieses Gesetz die Aufsicht des Staates.\*
 
 ###### Art. 2\* Begriff
 
@@ -300,67 +305,153 @@ als Gesetz:[^3]
 
 <sup>3</sup> Sie wird vom Schulrat erlassen und bedarf der Genehmigung des zuständigen Departementes.[^8]
 
-## (3.3.) 3. Fördernde Massnahmen
+## (3.3.) 3. Sonderpädagogische Massnahmen a) Allgemeine Bestimmungen\*
 
-###### Art. 34\* Therapien und Stützunterricht a) Arten und Zuständigkeit
+###### Art. 34\* Voraussetzungen a) besonderer Bildungsbedarf\*
 
-<sup>1</sup> Die Schulgemeinde sorgt für:
+<sup>1</sup> Sonderpädagogische Massnahmen unterstützen Kinder mit besonderem Bildungsbedarf, namentlich mit Schulschwierigkeiten, Verzögerungen oder Beeinträchtigungen in der Entwicklung, Behinderungen oder besonderen Begabungen.[^9]\*
 
-- a) Förderung zurückgestellter Kinder;
-- b) Nachhilfeunterricht für Schülerinnen und Schüler, die wegen Fremdsprachigkeit, Krankheit, Wohnortswechsels, besonderer familiärer Verhältnisse oder aus ähnlichen Gründen Schulschwierigkeiten haben;
-- c) Behandlung von Schülerinnen und Schülern mit Lern-, Leistungs- oder Verhaltensstörungen.
+- a)\* …
+- b)\* …
+- c)\* …
 
-<sup>2</sup> Die Regierung bezeichnet durch Verordnung die zulässigen Therapien und den zulässigen Stützunterricht.
+<sup>2</sup> …\*
 
-<sup>3</sup> Der Schulrat ordnet Therapien und Stützunterricht nach Anhören der Eltern und der Lehrperson an. Lehrperson, Schulpsychologin oder Schulpsychologe und Schulärztin oder Schularzt sind antragsberechtigt.
+<sup>3</sup> …\*
 
-###### Art. 34<sup>bis</sup>\* abis) Durchführung
+###### Art. 34<sup>bis</sup>\* b) Schulpflicht\*
 
-<sup>1</sup> Der Schulrat befristet Therapien und Stützunterricht. Er überwacht sie.
+<sup>1</sup> Sonderpädagogische Massnahmen unterstützen schulpflichtige Kinder.\*
 
-<sup>2</sup> Die Schulräte mehrerer Schulgemeinden treffen regionale Lösungen, wenn eine kostengünstige Durchführung in einer Schulgemeinde nicht gewährleistet ist.
+<sup>2</sup> Vorbehalten bleiben:\*
 
-###### Art. 35\* b) Kosten
+- a)\* die heilpädagogische Frühförderung vor der Schulpflicht, wenn insbesondere eine Verzögerung oder Beeinträchtigung in der Entwicklung oder eine Behinderung voraussichtlich die Fähigkeit einschränkt, dem Unterricht zu folgen. Heilpädagogische Früherziehung kann auch Kinder unterstützen, die den Kindergarten besuchen;
+- b)\* die berufliche Nachbetreuung nach dem Besuch der dritten Kleinklasse der Oberstufe;
+- c)\* die fortgesetzte Sonderschulung nach der Schulpflicht, solange grundsätzlich die Eingliederung in Arbeitswelt oder Gesellschaft verbessert werden kann, längstens bis zum Ablauf des Schuljahrs nach Vollendung des 20. Altersjahrs. Vorbehalten bleiben Leistungen des Bundes.
 
-<sup>1</sup> Die Schulgemeinde trägt die Kosten von Therapien und Stützunterricht, soweit nicht Dritte aus Gesetz oder Vertrag dafür aufkommen.
+###### Art. 35\* Kindeswohl und Verhältnismässigkeit[^10] a) allgemein\*
 
-###### Art. 35<sup>bis</sup>\* Kleinklassen a) Einführungsklasse
+<sup>1</sup> Sonderpädagogische Massnahmen orientieren sich am Bedarf der Kinder in Erfüllung des Erziehungs- und Bildungsauftrags,[^11] unter Berücksichtigung des Aufwandes von Schulgemeinde und Kanton.\*
 
-<sup>1</sup> Der Schulrat kann teilweise schulreife Kinder mit Zustimmung der Eltern und nach Anhören der Lehrperson der Einführungsklasse zuweisen.
+<sup>2</sup> Einem Kind mit ausgewiesenem Bedarf steht eine ausgewiesene Massnahme zu.\*
 
-<sup>2</sup> In Ausnahmefällen kann er die Zuweisung ohne Zustimmung der Eltern vornehmen. Er holt das Gutachten einer Fachstelle ein.
+<sup>3</sup> Sonderpädagogische Massnahmen werden in der Regel befristet verfügt.\*
 
-<sup>3</sup> Lehrperson, Schulpsychologin oder Schulpsychologe und Schulärztin oder Schularzt sind antragsberechtigt.
+###### Art. 35<sup>bis</sup>\* b) Regelschule oder Sonderschule\*
 
-###### Art. 36 b) übrige
+<sup>1</sup> Schülerinnen und Schüler mit besonderem Bildungsbedarf besuchen die Regelklasse oder Kleinklasse, wenn:\*
 
-<sup>1</sup> Der Schulrat kann Kinder mit Schulschwierigkeiten nach Anhören der Eltern und der Lehrperson Kleinklassen zuweisen.
+- a)\* sie vom Unterricht profitieren und das soziale Gefüge der Klasse wahrnehmen können;
+- b)\* der Besuch für die Erfüllung des Erziehungs- und Bildungsauftrags geeignet, erforderlich und zumutbar ist;
+- c)\* nicht überwiegende Interessen der Klasse oder des Umfeldes entgegen stehen.
 
-<sup>2</sup> Stimmen die Eltern der Zuweisung nicht zu, so holt er das Gutachten einer Fachstelle ein.
+<sup>2</sup> Der Kanton sorgt für behinderungsspezifische Beratung und Unterstützung.\*
 
-<sup>3</sup> Lehrperson, Schulpsychologin oder Schulpsychologe und Schulärztin oder Schularzt sind antragsberechtigt.
+<sup>3</sup> Sind die Voraussetzungen nach Abs. 1 dieser Bestimmung nicht erfüllt, besuchen Schülerinnen und Schüler mit besonderem Bildungsbedarf eine Sonderschule.\*
 
-###### Art. 37\* Sonderschulung a) Anordnung
+###### Art. 35<sup>ter</sup>\* c) Regelschule oder Schule für Hochbegabte
 
-<sup>1</sup> Der Schulrat ordnet für behinderte Kinder, die nicht in Regel- und Kleinklassen geschult werden können, den Besuch einer Sonderschule an.
+<sup>1</sup> Schülerinnen und Schüler mit besonderen Begabungen besuchen die Regelklasse, wenn ihnen nicht wegen besonderer Umstände der Besuch einer Schule für Hochbegabte gestattet worden ist.[^12]
 
-<sup>2</sup> Das Verfahren richtet sich nach Art. 36 dieses Gesetzes.
+###### Art. 36 Verfahren a) Grundsätze\*
 
-<sup>3</sup> Der Besuch einer Sonderschule kann auch auf Bericht und Antrag einer von der eidgenössischen Invalidenversicherung anerkannten Fachstelle angeordnet werden.[^9]
+<sup>1</sup> Es verfügen:\*
 
-###### Art. 38\* b) Durchführung
+- a)\* der Schulrat heilpädagogische Früherziehung für Kinder, die den Kindergarten besuchen, sonderpädagogische Massnahmen in der Regelschule, einschliesslich Kindergarten, und den Besuch einer Sonderschule;
+- b)\* die zuständige Stelle des Staates heilpädagogische Frühförderung vor der Schulpflicht, behinderungsspezifische Beratung und Unterstützung sowie eine fortgesetzte Sonderschulung nach der Schulpflicht.
 
-<sup>1</sup> Die Eltern sorgen in Zusammenarbeit mit dem Schulrat für die Sonderschulung.
+<sup>2</sup> Verfügt der Schulrat den Besuch einer Sonderschule, bestimmt er nach Absprache mit den Eltern und der Sonderschule die geeignete Sonderschule. Lehnen die Eltern eine stationäre Unterbringung ab und erachtet er diese als im dringenden Interesse des Kindes liegend, ersucht er die Kindes- und Erwachsenenschutzbehörde, die stationäre Unterbringung anzuordnen.\*
 
-<sup>2</sup> Vernachlässigen sie diese Pflicht, so benachrichtigt der Schulrat die Kindes- und Erwachsenenschutzbehörde.
+<sup>3</sup> Die Sonderschule nimmt die Schülerin oder den Schüler im Rahmen des kantonalen Sonderpädagogik-Konzeptes und der mit ihr abgeschlossenen Leistungsvereinbarung auf.\*
 
-###### Art. 39 c) Staats- und Gemeindebeiträge
+###### Art. 36<sup>bis</sup>\* b) Gutachten der zentralen Abklärungsstelle
 
-<sup>1</sup> Staat und Schulgemeinde gewähren an die Kosten von Schülerinnen und Schülern in Sonderschulen Beiträge nach besonderen gesetzlichen Vorschriften.[^10]
+<sup>1</sup> Der Schulrat holt das Gutachten der zentralen Abklärungsstelle ein, bevor er den Besuch einer Kleinklasse oder einer Sonderschule verfügt.
 
-###### Art. 40\* Rückversetzung
+<sup>2</sup> Der Erziehungsrat kann vorschreiben, dass der Schulrat das Gutachten der zentralen Abklärungsstelle einholt, bevor er individuelle Lernziele oder die Befreiung von Lehrplaninhalten verfügt.[^13]
 
-<sup>1</sup> Der Schulrat prüft jährlich die Möglichkeit der Rückversetzung von Schülerinnen und Schülern der Kleinklasse in die Regelklasse und von Schülerinnen und Schülern der Sonderschule in die Kleinklasse oder in die Regelklasse.
+<sup>3</sup> Die zentrale Abklärungsstelle und ihre Mitarbeitenden führen sonderpädagogische Massnahmen nicht selbst durch.
+
+## (3.4) b) Kantonales Sonderpädagogik-Konzept\*
+
+###### Art. 37\* Inhalt und Verfahren a) allgemein\*
+
+<sup>1</sup> Das kantonale Sonderpädagogik-Konzept vollzieht die Grundsätze dieses Gesetzes zu den sonderpädagogischen Massnahmen.[^14]\*
+
+<sup>2</sup> Es regelt insbesondere:\*
+
+- a)\* die weiteren Grundlagen der Sonderpädagogik in fachlich-pädagogischer und organisatorisch-betrieblicher Hinsicht;
+- b)\* die Grundlagen der Förderkonzepte und Förderplanungen der Schulgemeinden und der Sonderschulen;
+- c)\* wirkungsorientierte Instrumente zur Überwachung und Steuerung der sonderpädagogischen Massnahmen. Ausgaben der Schulgemeinden für sonderpädagogische Massnahmen sind gebunden,[^15] wenn sie die Vorgaben der Instrumente einhalten oder im Einzelfall ausgewiesen[^16] sind;
+- d)\* die Grundlagen für die Tätigkeit der zentralen Abklärungsstelle;
+- e)\* den Berufsauftrag von Lehrpersonen und schulischem Fachpersonal;
+- f)\* Voraussetzungen und Verfahren zur Bewilligung des ausnahmsweisen Besuchs einer ausserkantonalen Sonderschule.
+
+<sup>3</sup> …\*
+
+###### Art. 37<sup>bis</sup>\* b) Versorgungskonzept für den Sonderschulunterricht
+
+<sup>1</sup> Für den Sonderschulunterricht enthält das kantonale Sonderpädagogik-Konzept ein Versorgungskonzept.
+
+<sup>2</sup> Das Versorgungskonzept:
+
+- a) erfasst die Bedarfs- und Angebots- sowie die Standort- und Belegungsplanung;
+- b) ist Grundlage der Anerkennung der privaten Sonderschulen und der Leistungsvereinbarungen mit ihnen;
+- c) ist Gegenstand von Prüfung, Berichterstattung und Anpassung mit Bezug auf die Wirksamkeit.
+
+###### Art. 37<sup>ter</sup>\* c) Anhörung, Erlass und Genehmigung
+
+<sup>1</sup> Der Erziehungsrat erlässt das kantonale Sonderpädagogik-Konzept in fachlich-pädagogischer, das zuständige Departement in organisatorisch-betrieblicher Hinsicht. Sie hören vor dem Erlass insbesondere die Schulgemeinden und die anerkannten privaten Sonderschulen sowie zum Versorgungskonzept für den Sonderschulunterricht zusätzlich die politischen Gemeinden an.
+
+<sup>2</sup> Das Konzept bedarf der Genehmigung der Regierung. Sie entscheidet bei fehlender Übereinstimmung von fachlich-pädagogischen und organisatorisch-betrieblichen Inhalten.
+
+###### Art. 38\* Vollzug a) Schulgemeinde\*
+
+<sup>1</sup> Die Schulgemeinde führt die sonderpädagogischen Massnahmen der Regelschule durch.\*
+
+<sup>2</sup> Der Schulrat:\*
+
+- a)\* erlässt das Förderkonzept und die Förderplanungen der Schulgemeinde;
+- b)\* setzt die Instrumente zur Überwachung und Steuerung der sonderpädagogischen Massnahmen ein.[^17]
+
+###### Art. 39 b) private Sonderschulen 1. Anerkennung\*
+
+<sup>1</sup> Die anerkannten privaten Sonderschulen führen die Sonderschulung durch.\*
+
+<sup>2</sup> Das zuständige Departement kann eine private Sonderschule nach Massgabe des Versorgungskonzeptes für den Sonderschulunterricht[^18] anerkennen.\*
+
+###### Art. 39<sup>bis</sup>\* 2. Finanzierung
+
+<sup>1</sup> Der Kanton trägt den Aufwand der anerkannten privaten Sonderschule für die Erfüllung der Leistungsvereinbarung, unter Abzug von Beiträgen der Eltern sowie unter Berücksichtigung von Unterhalt und Sanierung der Infrastruktur.
+
+<sup>2</sup> Er richtet leistungsabhängige Pauschalen aus. Die Sonderschule führt einen Schwankungsfonds zum Ausgleich des in Erfüllung der Leistungsvereinbarung erzielten Betriebsergebnisses.
+
+<sup>3</sup> Die Schulgemeinde leistet dem Kanton jährlich einen pauschalen Beitrag von Fr. 36'000.– je schulpflichtige Schülerin oder schulpflichtigen Schüler in einer Sonderschule. Das zuständige Departement passt den Beitrag jährlich an die Entwicklung der durchschnittlichen Kosten des Besuchs einer Sonderschule, einschliesslich eines Internats, im Kanton an.
+
+###### Art. 39<sup>ter</sup>\* 3. Verordnung
+
+<sup>1</sup> Die Regierung erlässt durch Verordnung nähere Vorschriften über Anerkennung und Finanzierung von privaten Sonderschulen.
+
+###### Art. 40\* c) Kanton 1. Genehmigung\*
+
+<sup>1</sup> Die zuständige Stelle des Staates genehmigt die Förderkonzepte der Schulgemeinden.[^19]\*
+
+###### Art. 40<sup>bis</sup>\* 2. Leistungsvereinbarungen
+
+<sup>1</sup> Das zuständige Departement schliesst die Leistungsvereinbarung ab:
+
+- a) mit den anerkannten privaten Sonderschulen nach Massgabe des Versorgungskonzeptes für den Sonderschulunterricht[^20];
+- b) mit der zentralen Abklärungsstelle. Sie bedarf der Genehmigung des Erziehungsrates.
+
+###### Art. 40<sup>ter</sup>\* 3. öffentliche Sonderschule
+
+<sup>1</sup> Die Regierung kann durch Verordnung bestimmen, dass der Kanton eine öffentliche Sonderschule führt, wenn ein dringender Versorgungsbedarf nicht durch anerkannte private Sonderschulen gedeckt wird.
+
+<sup>2</sup> Die Vorschriften dieses Gesetzes über die Finanzierung der anerkannten privaten Sonderschulen werden für den Besuch einer durch den Kanton geführten Sonderschule sachgemäss angewendet.
+
+###### Art. 40<sup>quater</sup>\* Finanzierung des Besuchs von ausserkantonalen Sonderschulen
+
+<sup>1</sup> Beim Besuch von ausserkantonalen Sonderschulen im Rahmen zwischenstaatlicher Vereinbarungen wird Art. 39bis Abs. 3 dieses Gesetzes angewendet.[^21]
 
 ## (3.4.) 4. Schulische Dienste
 
@@ -372,13 +463,19 @@ als Gesetz:[^3]
 
 ###### Art. 42\* …
 
-###### Art. 43 Schulpsychologische Dienste a) im allgemeinen
+###### Art. 43 Schulpsychologische Versorgung a) im Allgemeinen\*
 
-<sup>1</sup> Der Staat sorgt für die schulpsychologischen Dienste. Er beteiligt sich an Institutionen oder schafft eigene Dienste.
+<sup>1</sup> Kanton und Schulgemeinden sorgen gemeinsam für die schulpsychologische Versorgung.\*
 
-<sup>2</sup> Über Art und Umfang der Beteiligung sowie über die Schaffung eigener Dienste beschliesst die Regierung im Rahmen der vom Grossen Rat bewilligten Kredite.
+<sup>2</sup> Sie tragen die Kosten der Grundleistungen hälftig. Die Schulgemeinden können Zusatzleistungen erwerben.\*
 
-<sup>3</sup> Die Schulgemeinden können zu Beiträgen verpflichtet werden.
+<sup>3</sup> …\*
+
+###### Art. 43<sup>bis</sup>\* abis) Stadt St.Gallen
+
+<sup>1</sup> Die Stadt St.Gallen kann selbständig für die schulpsychologische Versorgung sorgen.
+
+<sup>2</sup> Art. 43 Abs. 2 dieses Gesetzes wird sachgemäss angewendet.
 
 ###### Art. 44 b) Zusammenarbeit
 
@@ -416,11 +513,7 @@ als Gesetz:[^3]
 - a) entlässt auf Antrag der Eltern Schülerinnen und Schüler, die drei Jahre die Oberstufe besucht haben, aus der Schulpflicht;
 - b) kann aus wichtigen Gründen Schülerinnen und Schüler, die elf Jahre die Schule besucht haben, aus der Schulpflicht entlassen.
 
-###### Art. 50\* Befreiung
-
-<sup>1</sup> Der Schulrat befreit ein Kind, das durch Unterricht nicht gefördert werden kann, nach Anhören der Schulärztin oder des Schularztes von der Schulpflicht.
-
-<sup>2</sup> Er benachrichtigt die Kindes- und Erwachsenenschutzbehörde.
+###### Art. 50\* …
 
 ## (4.2.) 2. Schulbesuch
 
@@ -456,7 +549,7 @@ als Gesetz:[^3]
 
 <sup>1</sup> Bei auswärtiger zivilrechtlicher Unterbringung in ein Kinder- oder Jugendheim entrichtet die zuständige politische Gemeinde der Schulgemeinde am Ort, wo die Schülerin oder der Schüler untergebracht ist, das Schulgeld.
 
-<sup>2</sup> Bei zivilrechtlicher Unterbringung in ein ausserkantonales Kinder- und Jugendheim entspricht das zu entrichtende Schulgeld den tatsächlichen Kosten, höchstens aber dem Durchschnitt der Kosten je Schülerin und Schüler der Volksschule im Kanton St.Gallen nach Art. 21 des Finanzausgleichsgesetzes vom 23. September 2007.[^11]
+<sup>2</sup> Bei zivilrechtlicher Unterbringung in ein ausserkantonales Kinder- und Jugendheim entspricht das zu entrichtende Schulgeld den tatsächlichen Kosten, höchstens aber dem Durchschnitt der Kosten je Schülerin und Schüler der Volksschule im Kanton St.Gallen nach Art. 21 des Finanzausgleichsgesetzes vom 23. September 2007.[^22]
 
 ## (4.3.) 3. Verhalten
 
@@ -544,7 +637,7 @@ als Gesetz:[^3]
 
 <sup>1</sup> Schulgemeinde und gewählte Lehrperson begründen das Arbeitsverhältnis durch schriftlichen öffentlich-rechtlichen Vertrag.
 
-<sup>2</sup> Führt die politische Gemeinde die Volksschule und wurde einer Schulkommission die unmittelbare Führung der Schule übertragen[^12],wird das Arbeitsverhältnis zwischen Schulkommission und Lehrperson begründet.\*
+<sup>2</sup> Führt die politische Gemeinde die Volksschule und wurde einer Schulkommission die unmittelbare Führung der Schule übertragen[^23],wird das Arbeitsverhältnis zwischen Schulkommission und Lehrperson begründet.\*
 
 ###### Art. 65\* …
 
@@ -591,7 +684,7 @@ als Gesetz:[^3]
 
 ###### Art. 71<sup>bis</sup>\* Kündigungsschutz
 
-<sup>1</sup> Für den Kündigungsschutz wird das Personalgesetz vom 25. Januar 2011[^13] sachgemäss angewendet.
+<sup>1</sup> Für den Kündigungsschutz wird das Personalgesetz vom 25. Januar 2011[^24] sachgemäss angewendet.
 
 ###### Art. 72\* Auflösung des Arbeitsverhältnisses a) aus wichtigen Gründen
 
@@ -623,7 +716,7 @@ als Gesetz:[^3]
 
 ###### Art. 76 Lehr- und Erziehungspflicht
 
-<sup>1</sup> Die Lehrperson hat durch ihre Tätigkeit und durch ihr Vorbild die Erfüllung des Erziehungs- und Bildungsauftrags zu fördern und den Unterricht nach den Vorschriften der Gesetzgebung, des Lehrplans und den Weisungen der Schulbehörde zu erteilen. Sie arbeitet mit ihren Kolleginnen und Kollegen[^14] und den weiteren Stellen zusammen, die für die Schule tätig sind.\*
+<sup>1</sup> Die Lehrperson hat durch ihre Tätigkeit und durch ihr Vorbild die Erfüllung des Erziehungs- und Bildungsauftrags zu fördern und den Unterricht nach den Vorschriften der Gesetzgebung, des Lehrplans und den Weisungen der Schulbehörde zu erteilen. Sie arbeitet mit ihren Kolleginnen und Kollegen[^25] und den weiteren Stellen zusammen, die für die Schule tätig sind.\*
 
 <sup>2</sup> Sie benachrichtigt nach Rücksprache mit den Eltern und dem Schulrat die zuständige Stelle, wenn für eine Schülerin oder einen Schüler besondere Fürsorgemassnahmen angezeigt erscheinen.
 
@@ -672,7 +765,7 @@ als Gesetz:[^3]
 
 ###### Art. 81\* Grundsatz
 
-<sup>1</sup> Für personalrechtliche Massnahmen wird das Personalgesetz vom 25. Januar 2011[^15] sachgemäss angewendet.
+<sup>1</sup> Für personalrechtliche Massnahmen wird das Personalgesetz vom 25. Januar 2011[^26] sachgemäss angewendet.
 
 ###### Art. 82\* …
 
@@ -688,13 +781,13 @@ als Gesetz:[^3]
 
 ###### Art. 86<sup>bis</sup>\* Grundsatz
 
-<sup>1</sup> Für die Streiterledigung wird das Personalgesetz vom 25. Januar 2011[^16] sachgemäss angewendet, soweit dieses Gesetz nichts Besonderes bestimmt.
+<sup>1</sup> Für die Streiterledigung wird das Personalgesetz vom 25. Januar 2011[^27] sachgemäss angewendet, soweit dieses Gesetz nichts Besonderes bestimmt.
 
 ###### Art. 86<sup>ter</sup>\* Schlichtungsverfahren a) Schlichtungsstelle
 
 <sup>1</sup> Führt die Schlichtungsstelle in Personalsachen ein Schlichtungsverfahren für eine Lehrperson nach diesem Gesetz durch, gehören ihr neben der oder dem Vorsitzenden oder der oder dem stellvertretenden Vorsitzenden an:
 
-- a) je ein von den Organen der Mitverantwortung, die vom Erziehungsrat bezeichnet wurden,[^17] bezeichnetes Mitglied und Ersatzmitglied;
+- a) je ein von den Organen der Mitverantwortung, die vom Erziehungsrat bezeichnet wurden,[^28] bezeichnetes Mitglied und Ersatzmitglied;
 - b) je ein vom Erziehungsrat bezeichnetes Mitglied und Ersatzmitglied als Vertretung der Schulgemeinden.
 
 ###### Art. 86<sup>quater</sup>\* b) Eröffnung des Abschlusses
@@ -742,27 +835,27 @@ als Gesetz:[^3]
 
 ###### Art. 91 Teilnahme an Sitzungen des Schulrates
 
-<sup>1</sup> An den Sitzungen von Schulrat und Kommissionen mit schulrätlichen Befugnissen nimmt wenigstens eine von den Lehrpersonen gewählte Vertretung[^18] mit beratender Stimme teil. Die Schulgemeindeordnung kann die Teilnahme weiterer Lehrpersonen vorsehen.
+<sup>1</sup> An den Sitzungen von Schulrat und Kommissionen mit schulrätlichen Befugnissen nimmt wenigstens eine von den Lehrpersonen gewählte Vertretung[^29] mit beratender Stimme teil. Die Schulgemeindeordnung kann die Teilnahme weiterer Lehrpersonen vorsehen.
 
 <sup>2</sup> Die Lehrpersonen sind wie die Behördemitglieder zur Verschwiegenheit verpflichtet.
 
-<sup>3</sup> Der Ausstand richtet sich nach dem Gesetz über die Verwaltungsrechtspflege[^19]. Schulrat und Kommissionen mit schulrätlichen Befugnissen können den Ausstand ausserdem verlangen, wenn schutzwürdige Interessen es erfordern.
+<sup>3</sup> Der Ausstand richtet sich nach dem Gesetz über die Verwaltungsrechtspflege[^30]. Schulrat und Kommissionen mit schulrätlichen Befugnissen können den Ausstand ausserdem verlangen, wenn schutzwürdige Interessen es erfordern.
 
-## (5.4.) 4. Fachlehrpersonen[^20] für Therapien und Stützunterricht\*
+## (5.4.) 4. Fachlehrpersonen[^31] für Therapien und Stützunterricht\*
 
 ###### Art. 91<sup>bis</sup>\* Anwendbares Recht
 
-<sup>1</sup> Für die Fachlehrpersonen[^21] für Therapien und Stützunterricht werden die Vorschriften dieses Gesetzes über die Lehrpersonen sachgemäss angewendet, soweit dieses Gesetz keine besonderen Bestimmungen enthält.\*
+<sup>1</sup> Für die Fachlehrpersonen[^32] für Therapien und Stützunterricht werden die Vorschriften dieses Gesetzes über die Lehrpersonen sachgemäss angewendet, soweit dieses Gesetz keine besonderen Bestimmungen enthält.\*
 
 ###### Art. 91<sup>ter</sup>\* Volles Pensum
 
 <sup>1</sup> Das volle Pensum nach Art. 77 Abs. 1 Bst. a dieses Gesetzes beträgt 30 Lektionen.
 
-<sup>2</sup> Die Regierung regelt durch Verordnung, welche Fachlehrpersonen[^22] zur Teilnahme an Veranstaltungen nach Art. 77 Abs. 2 dieses Gesetzes verpflichtet sind. Für diese Fachlehrpersonen [^23]beträgt das volle Pensum nach Art. 77 Abs. 1 Bst. a dieses Gesetzes 28 Lektionen.
+<sup>2</sup> Die Regierung regelt durch Verordnung, welche Fachlehrpersonen[^33] zur Teilnahme an Veranstaltungen nach Art. 77 Abs. 2 dieses Gesetzes verpflichtet sind. Für diese Fachlehrpersonen [^34]beträgt das volle Pensum nach Art. 77 Abs. 1 Bst. a dieses Gesetzes 28 Lektionen.
 
 ###### Art. 91<sup>quater</sup>\* Teilpensum
 
-<sup>1</sup> Für die Fachlehrpersonen [^24]mit einem Teilpensum wird Art. 77<sup>bis</sup> dieses Gesetzes sachgemäss angewendet.
+<sup>1</sup> Für die Fachlehrpersonen [^35]mit einem Teilpensum wird Art. 77<sup>bis</sup> dieses Gesetzes sachgemäss angewendet.
 
 # (6.) VI. Eltern
 
@@ -846,11 +939,11 @@ als Gesetz:[^3]
 
 <sup>3</sup> Er erlässt ein Geschäftsreglement.
 
-###### Art. 101 Präsidentin oder Präsident und Sekretärin oder Sekretär[^25]
+###### Art. 101 Präsidentin oder Präsident und Sekretärin oder Sekretär[^36]
 
-<sup>1</sup> Die Vorsteherin oder der Vorsteher[^26] des zuständigen Departementes[^27] gehört dem Erziehungsrat von Amtes wegen als Präsidentin oder Präsident[^28] an.\*
+<sup>1</sup> Die Vorsteherin oder der Vorsteher[^37] des zuständigen Departementes[^38] gehört dem Erziehungsrat von Amtes wegen als Präsidentin oder Präsident[^39] an.\*
 
-<sup>2</sup> Die Generalsekretärin oder der Generalsekretär[^29] des zuständigen Departementes[^30] nimmt an den Sitzungen als Sekretärin oder Sekretär[^31] mit beratender Stimme teil.
+<sup>2</sup> Die Generalsekretärin oder der Generalsekretär[^40] des zuständigen Departementes[^41] nimmt an den Sitzungen als Sekretärin oder Sekretär[^42] mit beratender Stimme teil.
 
 ###### Art. 102 Fachkommissionen
 
@@ -862,7 +955,7 @@ als Gesetz:[^3]
 
 ###### Art. 103\* Stellung und Aufgaben
 
-<sup>1</sup> Das zuständige Departement[^32] erfüllt die Aufgaben, die ihm durch Gesetz, Verordnung oder Beschluss der Regierung übertragen werden.
+<sup>1</sup> Das zuständige Departement[^43] erfüllt die Aufgaben, die ihm durch Gesetz, Verordnung oder Beschluss der Regierung übertragen werden.
 
 ## (7.4.) 4. Regionale Schulaufsicht\*
 
@@ -886,7 +979,7 @@ als Gesetz:[^3]
 
 <sup>1</sup> Der Erziehungsrat wählt vier Rekursstellen Volksschule und bestimmt deren Einzugsgebiete.
 
-<sup>2</sup> Eine Rekursstelle Volksschule besteht aus fünf nebenamtlich tätigen Mitgliedern. Wenigstens ein Mitglied verfügt über ein juristisches Studium mit Lizentiats- oder Master-Abschluss nach Art. 7 Abs. 1 Bst. a des eidgenössischen Anwaltsgesetzes vom 23. Juni 2000[^33].
+<sup>2</sup> Eine Rekursstelle Volksschule besteht aus fünf nebenamtlich tätigen Mitgliedern. Wenigstens ein Mitglied verfügt über ein juristisches Studium mit Lizentiats- oder Master-Abschluss nach Art. 7 Abs. 1 Bst. a des eidgenössischen Anwaltsgesetzes vom 23. Juni 2000[^44].
 
 ###### Art. 110<sup>ter</sup>\* Unvereinbarkeit
 
@@ -951,9 +1044,9 @@ als Gesetz:[^3]
 <sup>3</sup> Die Schulgemeinde trägt die Kosten. Sie kann:
 
 - a) von den Eltern Jugendlicher, die das 17. Altersjahr noch nicht vollendet haben, einen Beitrag an die Kosten der Verpflegung verlangen;
-- b) von Interessentinnen und Interessenten[^34], die das 17. Altersjahr vollendet haben, ein angemessenes Schulgeld verlangen.
+- b) von Interessentinnen und Interessenten[^45], die das 17. Altersjahr vollendet haben, ein angemessenes Schulgeld verlangen.
 
-# (8.) VIII. Privatunterricht[^35]
+# (8.) VIII. Privatunterricht[^46]
 
 ###### Art. 115 Aufsicht
 
@@ -996,7 +1089,7 @@ als Gesetz:[^3]
 
 ###### Art. 122 Meldepflicht
 
-<sup>1</sup> Die Inhaberin oder der Inhaber[^36] der Privatschule meldet Eintritt und Austritt von Schülerinnen oder Schülern innert vierzehn Tagen dem zuständigen Schulrat am Wohnsitz der Eltern.
+<sup>1</sup> Die Inhaberin oder der Inhaber[^47] der Privatschule meldet Eintritt und Austritt von Schülerinnen oder Schülern innert vierzehn Tagen dem zuständigen Schulrat am Wohnsitz der Eltern.
 
 <sup>2</sup> Besucht die Schülerin oder der Schüler eine ausserkantonale Privatschule, so haben die Eltern dem Schulrat eine Bestätigung der Schule einzureichen.
 
@@ -1008,13 +1101,13 @@ als Gesetz:[^3]
 
 ###### Art. 124 Private Sonderschulen
 
-<sup>1</sup> Für private Sonderschulen, die Staatsbeiträge erhalten, bleiben besondere gesetzliche Vorschriften[^37] vorbehalten.
+<sup>1</sup> Für private Sonderschulen, die Staatsbeiträge erhalten, bleiben besondere gesetzliche Vorschriften[^48] vorbehalten.
 
 # (9.) IX. Verwaltungsverfahren und Rechtspflege
 
 ###### Art. 125 Grundsatz
 
-<sup>1</sup> Verwaltungsverfahren und Rechtspflege richten sich nach dem Gesetz über die Verwaltungsrechtspflege[^38], soweit dieses Gesetz nichts anderes bestimmt.
+<sup>1</sup> Verwaltungsverfahren und Rechtspflege richten sich nach dem Gesetz über die Verwaltungsrechtspflege[^49], soweit dieses Gesetz nichts anderes bestimmt.
 
 ###### Art. 126\* …
 
@@ -1038,7 +1131,7 @@ als Gesetz:[^3]
 - d) Noten und Zeugnis;
 - e) Beförderung in die nächsthöhere Klasse, Wiederholen von Klassen, Übertritt in die Oberstufe, Übertritt aus einer Privatschule in die öffentliche Schule sowie Wechsel zwischen Real- und Sekundarschule;
 - f) Überspringen einer Klasse;
-- g) fördernde Massnahmen, ausgenommen Zuweisung zu einer Kleinklasse oder Sonderschule;
+- g)\* sonderpädagogische Massnahmen, ausgenommen der Besuch einer Kleinklasse oder Sonderschule;
 - h) Disziplinarmassnahmen der Lehrperson, ausgenommen die Anmerkung einer Beanstandung im Zeugnis.
 
 ###### Art. 129<sup>bis</sup>\* …
@@ -1065,24 +1158,24 @@ als Gesetz:[^3]
 
 <sup>1</sup> Die Regierung erlässt durch Verordnung die zum Vollzug dieses Gesetzes erforderlichen Vorschriften.
 
-###### Art. 133 [^39]
+###### Art. 133 [^50]
 
-###### Art. 134 [^40]
+###### Art. 134 [^51]
 
-###### Art. 135 [^41]
+###### Art. 135 [^52]
 
-###### Art. 136 [^42]
+###### Art. 136 [^53]
 
-###### Art. 137 [^43]
+###### Art. 137 [^54]
 
-###### Art. 138 [^44]
+###### Art. 138 [^55]
 
 ###### Art. 139 Aufhebung bisherigen Rechts
 
 <sup>1</sup> Es werden aufgehoben:
 
-- a) das Erziehungsgesetz vom 7. April 1952;[^45]
-- b) das Gesetz über das Fortbildungsschulwesen vom 26. Februar 1945.[^46]
+- a) das Erziehungsgesetz vom 7. April 1952;[^56]
+- b) das Gesetz über das Fortbildungsschulwesen vom 26. Februar 1945.[^57]
 
 ###### Art. 140 Übergangsbestimmungen a) Neuorganisation der Schulgemeinden
 
@@ -1102,9 +1195,9 @@ als Gesetz:[^3]
 
 <sup>1</sup> Gewählte Lehrpersonen, die vor Vollzugsbeginn dieses Gesetzes ohne die entsprechende Ausbildung Unterricht an Sonderklassen oder an Realklassen erteilen, dürfen weiterhin unterrichten.
 
-<sup>2</sup> Sie können vom zuständigen Departement[^47] zum Besuch besonderer Kurse verpflichtet werden.
+<sup>2</sup> Sie können vom zuständigen Departement[^58] zum Besuch besonderer Kurse verpflichtet werden.
 
-<sup>3</sup> [^48]
+<sup>3</sup> [^59]
 
 ###### Art. 144 e) Privatschulen
 
@@ -1116,7 +1209,7 @@ als Gesetz:[^3]
 
 <sup>1</sup> Die Regierung bestimmt den Vollzugsbeginn dieses Gesetzes.\*
 
-**Übergangsbestimmung des XII. Nachtrags vom 26. Juni 2012**[^49]
+**Übergangsbestimmung des XII. Nachtrags vom 26. Juni 2012**[^60]
 
 III.
 
@@ -1131,6 +1224,8 @@ nGS 18–9
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 18–9 | 13.01.1983 | 16.04.1983 |
+| Art. 1, Abs. 1<sup>bis</sup> | eingefügt | 2014-061 | 19.11.2013 | 01.01.2015 |
+| Art. 1, Abs. 2 | geändert | 2014-061 | 19.11.2013 | 01.01.2015 |
 | Art. 2 | geändert | 43–85 | 31.07.2007 | *keine Angabe* |
 | Art. 4, Abs. 2 | geändert | 30–71 | 22.06.1995 | *keine Angabe* |
 | Art. 4, Abs. 3 | geändert | 43–38 | 23.09.2007 | *keine Angabe* |
@@ -1163,21 +1258,88 @@ nGS 18–9
 | Art. 31<sup>bis</sup> | eingefügt | 30–71 | 22.06.1995 | *keine Angabe* |
 | Art. 31<sup>bis</sup> | geändert | 39–53 | 29.06.2004 | *keine Angabe* |
 | Art. 32 | geändert | 30–71 | 22.06.1995 | *keine Angabe* |
+| Gliederungstitel 3.3. | geändert | 2014-061 | 19.11.2013 | 01.01.2015 |
 | Art. 34 | geändert | 39–54 | 19.06.2003 | *keine Angabe* |
+| Art. 34 | Artikeltitel geändert | 2014-061 | 19.11.2013 | 01.01.2015 |
+| Art. 34, Abs. 1 | geändert | 2014-061 | 19.11.2013 | 01.01.2015 |
+| Art. 34, Abs. 1, a) | aufgehoben | 2014-061 | 19.11.2013 | 01.01.2015 |
+| Art. 34, Abs. 1, b) | aufgehoben | 2014-061 | 19.11.2013 | 01.01.2015 |
+| Art. 34, Abs. 1, c) | aufgehoben | 2014-061 | 19.11.2013 | 01.01.2015 |
+| Art. 34, Abs. 2 | aufgehoben | 2014-061 | 19.11.2013 | 01.01.2015 |
+| Art. 34, Abs. 3 | aufgehoben | 2014-061 | 19.11.2013 | 01.01.2015 |
 | Art. 34<sup>bis</sup> | eingefügt | 28–38 | 14.01.1993 | *keine Angabe* |
 | Art. 34<sup>bis</sup> | geändert | 39–54 | 19.06.2003 | *keine Angabe* |
+| Art. 34<sup>bis</sup> | Artikeltitel geändert | 2014-061 | 19.11.2013 | 01.01.2015 |
+| Art. 34<sup>bis</sup>, Abs. 1 | geändert | 2014-061 | 19.11.2013 | 01.01.2015 |
+| Art. 34<sup>bis</sup>, Abs. 2 | geändert | 2014-061 | 19.11.2013 | 01.01.2015 |
+| Art. 34<sup>bis</sup>, Abs. 2, a) | eingefügt | 2014-061 | 19.11.2013 | 01.01.2015 |
+| Art. 34<sup>bis</sup>, Abs. 2, b) | eingefügt | 2014-061 | 19.11.2013 | 01.01.2015 |
+| Art. 34<sup>bis</sup>, Abs. 2, c) | eingefügt | 2014-061 | 19.11.2013 | 01.01.2015 |
 | Art. 35 | geändert | 39–54 | 19.06.2003 | *keine Angabe* |
+| Art. 35 | Artikeltitel geändert | 2014-061 | 19.11.2013 | 01.01.2015 |
+| Art. 35, Abs. 1 | geändert | 2014-061 | 19.11.2013 | 01.01.2015 |
+| Art. 35, Abs. 2 | eingefügt | 2014-061 | 19.11.2013 | 01.01.2015 |
+| Art. 35, Abs. 3 | eingefügt | 2014-061 | 19.11.2013 | 01.01.2015 |
 | Art. 35<sup>bis</sup> | eingefügt | 30–71 | 22.06.1995 | *keine Angabe* |
+| Art. 35<sup>bis</sup> | Artikeltitel geändert | 2014-061 | 19.11.2013 | 01.01.2015 |
+| Art. 35<sup>bis</sup>, Abs. 1 | geändert | 2014-061 | 19.11.2013 | 01.01.2015 |
+| Art. 35<sup>bis</sup>, Abs. 1, a) | eingefügt | 2014-061 | 19.11.2013 | 01.01.2015 |
+| Art. 35<sup>bis</sup>, Abs. 1, b) | eingefügt | 2014-061 | 19.11.2013 | 01.01.2015 |
+| Art. 35<sup>bis</sup>, Abs. 1, c) | eingefügt | 2014-061 | 19.11.2013 | 01.01.2015 |
+| Art. 35<sup>bis</sup>, Abs. 2 | geändert | 2014-061 | 19.11.2013 | 01.01.2015 |
+| Art. 35<sup>bis</sup>, Abs. 3 | geändert | 2014-061 | 19.11.2013 | 01.01.2015 |
+| Art. 35<sup>ter</sup> | eingefügt | 2014-061 | 19.11.2013 | 01.01.2015 |
+| Art. 36 | Artikeltitel geändert | 2014-061 | 19.11.2013 | 01.01.2015 |
+| Art. 36, Abs. 1 | geändert | 2014-061 | 19.11.2013 | 01.01.2015 |
+| Art. 36, Abs. 1, a) | eingefügt | 2014-061 | 19.11.2013 | 01.01.2015 |
+| Art. 36, Abs. 1, b) | eingefügt | 2014-061 | 19.11.2013 | 01.01.2015 |
+| Art. 36, Abs. 2 | geändert | 2014-061 | 19.11.2013 | 01.01.2015 |
+| Art. 36, Abs. 3 | geändert | 2014-061 | 19.11.2013 | 01.01.2015 |
+| Art. 36<sup>bis</sup> | eingefügt | 2014-061 | 19.11.2013 | 01.01.2015 |
+| Gliederungstitel 3.4 | eingefügt | 2014-061 | 19.11.2013 | 01.01.2015 |
 | Art. 37 | geändert | 30–71 | 22.06.1995 | *keine Angabe* |
+| Art. 37 | Artikeltitel geändert | 2014-061 | 19.11.2013 | 01.01.2015 |
+| Art. 37, Abs. 1 | geändert | 2014-061 | 19.11.2013 | 01.01.2015 |
+| Art. 37, Abs. 2 | geändert | 2014-061 | 19.11.2013 | 01.01.2015 |
+| Art. 37, Abs. 2, a) | eingefügt | 2014-061 | 19.11.2013 | 01.01.2015 |
+| Art. 37, Abs. 2, b) | eingefügt | 2014-061 | 19.11.2013 | 01.01.2015 |
+| Art. 37, Abs. 2, c) | eingefügt | 2014-061 | 19.11.2013 | 01.01.2015 |
+| Art. 37, Abs. 2, d) | eingefügt | 2014-061 | 19.11.2013 | 01.01.2015 |
+| Art. 37, Abs. 2, e) | eingefügt | 2014-061 | 19.11.2013 | 01.01.2015 |
+| Art. 37, Abs. 2, f) | eingefügt | 2014-061 | 19.11.2013 | 01.01.2015 |
+| Art. 37, Abs. 3 | aufgehoben | 2014-061 | 19.11.2013 | 01.01.2015 |
+| Art. 37<sup>bis</sup> | eingefügt | 2014-061 | 19.11.2013 | 01.01.2015 |
+| Art. 37<sup>ter</sup> | eingefügt | 2014-061 | 19.11.2013 | 01.01.2015 |
 | Art. 38 | geändert | 47–149 | 24.04.2012 | 01.01.2013 |
+| Art. 38 | Artikeltitel geändert | 2014-061 | 19.11.2013 | 01.01.2015 |
+| Art. 38, Abs. 1 | geändert | 2014-061 | 19.11.2013 | 01.01.2015 |
+| Art. 38, Abs. 2 | geändert | 2014-061 | 19.11.2013 | 01.01.2015 |
+| Art. 38, Abs. 2, a) | eingefügt | 2014-061 | 19.11.2013 | 01.01.2015 |
+| Art. 38, Abs. 2, b) | eingefügt | 2014-061 | 19.11.2013 | 01.01.2015 |
+| Art. 39 | Artikeltitel geändert | 2014-061 | 19.11.2013 | 01.01.2015 |
+| Art. 39, Abs. 1 | geändert | 2014-061 | 19.11.2013 | 01.01.2015 |
+| Art. 39, Abs. 2 | eingefügt | 2014-061 | 19.11.2013 | 01.01.2015 |
+| Art. 39<sup>bis</sup> | eingefügt | 2014-061 | 19.11.2013 | 01.01.2015 |
+| Art. 39<sup>ter</sup> | eingefügt | 2014-061 | 19.11.2013 | 01.01.2015 |
 | Art. 40 | geändert | 30–71 | 22.06.1995 | *keine Angabe* |
+| Art. 40 | Artikeltitel geändert | 2014-061 | 19.11.2013 | 01.01.2015 |
+| Art. 40, Abs. 1 | geändert | 2014-061 | 19.11.2013 | 01.01.2015 |
+| Art. 40<sup>bis</sup> | eingefügt | 2014-061 | 19.11.2013 | 01.01.2015 |
+| Art. 40<sup>ter</sup> | eingefügt | 2014-061 | 19.11.2013 | 01.01.2015 |
+| Art. 40<sup>quater</sup> | eingefügt | 2014-061 | 19.11.2013 | 01.01.2015 |
 | Art. 42 | aufgehoben | 42–115 | 23.09.2007 | *keine Angabe* |
+| Art. 43 | Artikeltitel geändert | 2014-061 | 19.11.2013 | 01.01.2015 |
+| Art. 43, Abs. 1 | geändert | 2014-061 | 19.11.2013 | 01.01.2015 |
+| Art. 43, Abs. 2 | geändert | 2014-061 | 19.11.2013 | 01.01.2015 |
+| Art. 43, Abs. 3 | aufgehoben | 2014-061 | 19.11.2013 | 01.01.2015 |
+| Art. 43<sup>bis</sup> | eingefügt | 2014-061 | 19.11.2013 | 01.01.2015 |
 | Art. 45 | geändert | 43–85 | 31.07.2007 | *keine Angabe* |
 | Art. 46 | geändert | 30–71 | 22.06.1995 | *keine Angabe* |
 | Art. 47 | aufgehoben | 43–85 | 31.07.2007 | *keine Angabe* |
 | Art. 48 | geändert | 37–3 | 08.11.2001 | *keine Angabe* |
 | Art. 49 | geändert | 47–85 | 26.06.2012 | *keine Angabe* |
 | Art. 50 | geändert | 47–149 | 24.04.2012 | 01.01.2013 |
+| Art. 50 | aufgehoben | 2014-061 | 19.11.2013 | 01.01.2015 |
 | Art. 53<sup>bis</sup> | eingefügt | 42–6 | 21.11.2006 | *keine Angabe* |
 | Art. 53<sup>ter</sup> | eingefügt | 47–54 | 31.01.2012 | *keine Angabe* |
 | Art. 55 | geändert | 37–3 | 08.11.2001 | *keine Angabe* |
@@ -1280,6 +1442,7 @@ nGS 18–9
 | Art. 126 | aufgehoben | 47–85 | 26.06.2012 | *keine Angabe* |
 | Art. 128 | geändert | 47–85 | 26.06.2012 | 01.09.2012 |
 | Art. 129 | geändert | 47–85 | 26.06.2012 | 01.09.2012 |
+| Art. 129, Abs. 1, g) | geändert | 2014-061 | 19.11.2013 | 01.01.2015 |
 | Art. 129<sup>bis</sup> | aufgehoben | 47–85 | 26.06.2012 | 01.09.2012 |
 | Art. 130 | geändert | 47–85 | 26.06.2012 | 01.09.2012 |
 | Art. 131 | geändert | 42–30 | 21.11.2006 | *keine Angabe* |
@@ -1445,6 +1608,76 @@ nGS 18–9
 | 07.08.2012 | *keine Angabe* | Art. 17 | geändert | 47–86 |
 | 07.08.2012 | *keine Angabe* | Art. 18 | geändert | 47–86 |
 | 27.11.2012 | 27.11.2012 | Art. 64, Abs. 2 | eingefügt | 48–3 |
+| 19.11.2013 | 01.01.2015 | Art. 1, Abs. 1<sup>bis</sup> | eingefügt | 2014-061 |
+| 19.11.2013 | 01.01.2015 | Art. 1, Abs. 2 | geändert | 2014-061 |
+| 19.11.2013 | 01.01.2015 | Gliederungstitel 3.3. | geändert | 2014-061 |
+| 19.11.2013 | 01.01.2015 | Art. 34 | Artikeltitel geändert | 2014-061 |
+| 19.11.2013 | 01.01.2015 | Art. 34, Abs. 1 | geändert | 2014-061 |
+| 19.11.2013 | 01.01.2015 | Art. 34, Abs. 1, a) | aufgehoben | 2014-061 |
+| 19.11.2013 | 01.01.2015 | Art. 34, Abs. 1, b) | aufgehoben | 2014-061 |
+| 19.11.2013 | 01.01.2015 | Art. 34, Abs. 1, c) | aufgehoben | 2014-061 |
+| 19.11.2013 | 01.01.2015 | Art. 34, Abs. 2 | aufgehoben | 2014-061 |
+| 19.11.2013 | 01.01.2015 | Art. 34, Abs. 3 | aufgehoben | 2014-061 |
+| 19.11.2013 | 01.01.2015 | Art. 34<sup>bis</sup> | Artikeltitel geändert | 2014-061 |
+| 19.11.2013 | 01.01.2015 | Art. 34<sup>bis</sup>, Abs. 1 | geändert | 2014-061 |
+| 19.11.2013 | 01.01.2015 | Art. 34<sup>bis</sup>, Abs. 2 | geändert | 2014-061 |
+| 19.11.2013 | 01.01.2015 | Art. 34<sup>bis</sup>, Abs. 2, a) | eingefügt | 2014-061 |
+| 19.11.2013 | 01.01.2015 | Art. 34<sup>bis</sup>, Abs. 2, b) | eingefügt | 2014-061 |
+| 19.11.2013 | 01.01.2015 | Art. 34<sup>bis</sup>, Abs. 2, c) | eingefügt | 2014-061 |
+| 19.11.2013 | 01.01.2015 | Art. 35 | Artikeltitel geändert | 2014-061 |
+| 19.11.2013 | 01.01.2015 | Art. 35, Abs. 1 | geändert | 2014-061 |
+| 19.11.2013 | 01.01.2015 | Art. 35, Abs. 2 | eingefügt | 2014-061 |
+| 19.11.2013 | 01.01.2015 | Art. 35, Abs. 3 | eingefügt | 2014-061 |
+| 19.11.2013 | 01.01.2015 | Art. 35<sup>bis</sup> | Artikeltitel geändert | 2014-061 |
+| 19.11.2013 | 01.01.2015 | Art. 35<sup>bis</sup>, Abs. 1 | geändert | 2014-061 |
+| 19.11.2013 | 01.01.2015 | Art. 35<sup>bis</sup>, Abs. 1, a) | eingefügt | 2014-061 |
+| 19.11.2013 | 01.01.2015 | Art. 35<sup>bis</sup>, Abs. 1, b) | eingefügt | 2014-061 |
+| 19.11.2013 | 01.01.2015 | Art. 35<sup>bis</sup>, Abs. 1, c) | eingefügt | 2014-061 |
+| 19.11.2013 | 01.01.2015 | Art. 35<sup>bis</sup>, Abs. 2 | geändert | 2014-061 |
+| 19.11.2013 | 01.01.2015 | Art. 35<sup>bis</sup>, Abs. 3 | geändert | 2014-061 |
+| 19.11.2013 | 01.01.2015 | Art. 35<sup>ter</sup> | eingefügt | 2014-061 |
+| 19.11.2013 | 01.01.2015 | Art. 36 | Artikeltitel geändert | 2014-061 |
+| 19.11.2013 | 01.01.2015 | Art. 36, Abs. 1 | geändert | 2014-061 |
+| 19.11.2013 | 01.01.2015 | Art. 36, Abs. 1, a) | eingefügt | 2014-061 |
+| 19.11.2013 | 01.01.2015 | Art. 36, Abs. 1, b) | eingefügt | 2014-061 |
+| 19.11.2013 | 01.01.2015 | Art. 36, Abs. 2 | geändert | 2014-061 |
+| 19.11.2013 | 01.01.2015 | Art. 36, Abs. 3 | geändert | 2014-061 |
+| 19.11.2013 | 01.01.2015 | Art. 36<sup>bis</sup> | eingefügt | 2014-061 |
+| 19.11.2013 | 01.01.2015 | Gliederungstitel 3.4 | eingefügt | 2014-061 |
+| 19.11.2013 | 01.01.2015 | Art. 37 | Artikeltitel geändert | 2014-061 |
+| 19.11.2013 | 01.01.2015 | Art. 37, Abs. 1 | geändert | 2014-061 |
+| 19.11.2013 | 01.01.2015 | Art. 37, Abs. 2 | geändert | 2014-061 |
+| 19.11.2013 | 01.01.2015 | Art. 37, Abs. 2, a) | eingefügt | 2014-061 |
+| 19.11.2013 | 01.01.2015 | Art. 37, Abs. 2, b) | eingefügt | 2014-061 |
+| 19.11.2013 | 01.01.2015 | Art. 37, Abs. 2, c) | eingefügt | 2014-061 |
+| 19.11.2013 | 01.01.2015 | Art. 37, Abs. 2, d) | eingefügt | 2014-061 |
+| 19.11.2013 | 01.01.2015 | Art. 37, Abs. 2, e) | eingefügt | 2014-061 |
+| 19.11.2013 | 01.01.2015 | Art. 37, Abs. 2, f) | eingefügt | 2014-061 |
+| 19.11.2013 | 01.01.2015 | Art. 37, Abs. 3 | aufgehoben | 2014-061 |
+| 19.11.2013 | 01.01.2015 | Art. 37<sup>bis</sup> | eingefügt | 2014-061 |
+| 19.11.2013 | 01.01.2015 | Art. 37<sup>ter</sup> | eingefügt | 2014-061 |
+| 19.11.2013 | 01.01.2015 | Art. 38 | Artikeltitel geändert | 2014-061 |
+| 19.11.2013 | 01.01.2015 | Art. 38, Abs. 1 | geändert | 2014-061 |
+| 19.11.2013 | 01.01.2015 | Art. 38, Abs. 2 | geändert | 2014-061 |
+| 19.11.2013 | 01.01.2015 | Art. 38, Abs. 2, a) | eingefügt | 2014-061 |
+| 19.11.2013 | 01.01.2015 | Art. 38, Abs. 2, b) | eingefügt | 2014-061 |
+| 19.11.2013 | 01.01.2015 | Art. 39 | Artikeltitel geändert | 2014-061 |
+| 19.11.2013 | 01.01.2015 | Art. 39, Abs. 1 | geändert | 2014-061 |
+| 19.11.2013 | 01.01.2015 | Art. 39, Abs. 2 | eingefügt | 2014-061 |
+| 19.11.2013 | 01.01.2015 | Art. 39<sup>bis</sup> | eingefügt | 2014-061 |
+| 19.11.2013 | 01.01.2015 | Art. 39<sup>ter</sup> | eingefügt | 2014-061 |
+| 19.11.2013 | 01.01.2015 | Art. 40 | Artikeltitel geändert | 2014-061 |
+| 19.11.2013 | 01.01.2015 | Art. 40, Abs. 1 | geändert | 2014-061 |
+| 19.11.2013 | 01.01.2015 | Art. 40<sup>bis</sup> | eingefügt | 2014-061 |
+| 19.11.2013 | 01.01.2015 | Art. 40<sup>ter</sup> | eingefügt | 2014-061 |
+| 19.11.2013 | 01.01.2015 | Art. 40<sup>quater</sup> | eingefügt | 2014-061 |
+| 19.11.2013 | 01.01.2015 | Art. 43 | Artikeltitel geändert | 2014-061 |
+| 19.11.2013 | 01.01.2015 | Art. 43, Abs. 1 | geändert | 2014-061 |
+| 19.11.2013 | 01.01.2015 | Art. 43, Abs. 2 | geändert | 2014-061 |
+| 19.11.2013 | 01.01.2015 | Art. 43, Abs. 3 | aufgehoben | 2014-061 |
+| 19.11.2013 | 01.01.2015 | Art. 43<sup>bis</sup> | eingefügt | 2014-061 |
+| 19.11.2013 | 01.01.2015 | Art. 50 | aufgehoben | 2014-061 |
+| 19.11.2013 | 01.01.2015 | Art. 129, Abs. 1, g) | geändert | 2014-061 |
 
 [^1]: ABl 1981, 1073.
 [^2]: Aufgehoben; siehe nunmehr Art. 2 Bst. m sowie Art. 3 Bst. a und b KV, sGS 111.1.
@@ -1454,44 +1687,55 @@ nGS 18–9
 [^6]: sGS 151.2.
 [^7]: sGS 813.
 [^8]: Bildungsdepartement; Art. 23 Bst. a GeschR, sGS 141.3.
-[^9]: überholt.
-[^10]: SoG, sGS 213.95.
-[^11]: sGS 813.1.
-[^12]: Art. 91 und 92 GG, sGS 151.2.
-[^13]: sGS 143.1.
-[^14]: Geändert in sachgemässer Anwendung vom Abschnitt l Ziff.2 des X. Nachtrags.
-[^15]: sGS 143.1.
-[^16]: sGS 143.1.
-[^17]: Art. 87 Abs. 1 Bst. b des Volksschulgesetzes, sGS 213.1.
-[^18]: Geändert in sachgemässer Anwendung von Abschnitt l Ziff. 2 des X. Nachtrags.
-[^19]: sGS 951.1.
-[^20]: Geändert in sachgemässer Anwendung von Abschnitt I Ziff. 2 des X. Nachtrags.
-[^21]: Geändert in sachgemässer Anwendung von Abschnitt l Ziff.2 des X. Nachtrags.
-[^22]: Geändert in sachgemässer Anwendung vom Abschnitt l Ziff.2 des X. Nachtrags.
-[^23]: Geändert in sachgemässer Anwendung vom Abschnitt l Ziff.2 des X. Nachtrags.
-[^24]: Geändert in sachgemässer Anwendung vom Abschnitt l Ziff.2 des X. Nachtrags.
+[^9]: Die Aufzählung in Abs.1 wurde mit dem XIV. Nachtrag zum Volksschulgesetz (nGS 2014-061) aufgehoben. Die Buchstabierung (a bis c) wird aus technischen Gründen aber weiterhin abgebildet.
+[^10]: Art. 5 Abs. 2 BV, SR 101; Art. 8 Abs. 2 KV, sGS 111.1.
+[^11]: Art. 3 VSG, sGS 213.1.
+[^12]: Vgl. Art. 31<sup>bis</sup> und 53<sup>bis</sup> VSG, sGS 213.1.
+[^13]: Art. 14 Abs. 1 Bst. b VSG, sGS 213.1.
+[^14]: Art. 34 bis 36bis VSG, sGS 213.1.
+[^15]: Art. 118 Bst. b und Art. 120 Abs. 3 GG, sGS 151.2.
+[^16]: Art. 35 Abs. 2 VSG, sGS 213.1.
+[^17]: Art. 37 Abs. 2 Bst. c VSG, sGS 213.1.
+[^18]: Art. 37<sup>bis</sup> VSG, sGS 213.1.
+[^19]: Art. 38 Abs. 2 Bst. a VSG, sGS 213.1.
+[^20]: Art. 37<sup>bis</sup> VSG, sGS 213.1.
+[^21]: IVSE, sGS 381.31.
+[^22]: sGS 813.1.
+[^23]: Art. 91 und 92 GG, sGS 151.2.
+[^24]: sGS 143.1.
 [^25]: Geändert in sachgemässer Anwendung vom Abschnitt l Ziff.2 des X. Nachtrags.
-[^26]: Geändert in sachgemässer Anwendung vom Abschnitt l Ziff.2 des X. Nachtrags.
-[^27]: Bildungsdepartement; Art. 23 lit. a GeschR, sGS 141.3.
-[^28]: Geändert in sachgemässer Anwendung vom Abschnitt l Ziff.2 des X. Nachtrags.
-[^29]: Geändert in sachgemässer Anwendung vom Abschnitt l Ziff.2 des X. Nachtrags.
-[^30]: Bildungsdepartement; Art. 23 lit. a GeschR, sGS 141.3.
-[^31]: Geändert in sachgemässer Anwendung vom Abschnitt l Ziff.2 des X. Nachtrags.
-[^32]: Bildungsdepartement; Art. 23 lit. a GeschR, sGS 143.3.
-[^33]: SR 935.61.
+[^26]: sGS 143.1.
+[^27]: sGS 143.1.
+[^28]: Art. 87 Abs. 1 Bst. b des Volksschulgesetzes, sGS 213.1.
+[^29]: Geändert in sachgemässer Anwendung von Abschnitt l Ziff. 2 des X. Nachtrags.
+[^30]: sGS 951.1.
+[^31]: Geändert in sachgemässer Anwendung von Abschnitt I Ziff. 2 des X. Nachtrags.
+[^32]: Geändert in sachgemässer Anwendung von Abschnitt l Ziff.2 des X. Nachtrags.
+[^33]: Geändert in sachgemässer Anwendung vom Abschnitt l Ziff.2 des X. Nachtrags.
 [^34]: Geändert in sachgemässer Anwendung vom Abschnitt l Ziff.2 des X. Nachtrags.
-[^35]: Art. 3 Bst. a KV, sGS 111.1.
+[^35]: Geändert in sachgemässer Anwendung vom Abschnitt l Ziff.2 des X. Nachtrags.
 [^36]: Geändert in sachgemässer Anwendung vom Abschnitt l Ziff.2 des X. Nachtrags.
-[^37]: SoG, sGS 213.95.
-[^38]: sGS 951.1.
-[^39]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^40]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^41]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^42]: Überholt durch Art. 36 FAG, nGS 37–72 (sGS 813.1); Randtitel siehe nGS 18–9.
-[^43]: Überholt durch Art. 19 UeStG, sGS 921.1; Randtitel siehe nGS 18–9.
-[^44]: Überholt durch III. NG zum VRP; Randtitel siehe nGS 26–84.
-[^45]: nGS 8, 1; nGS 9, 859 (sGS 211.1).
-[^46]: bGS 1, 462 (sGS 214.1).
-[^47]: Bildungsdepartement; Art. 23 lit. a GeschR, sGS 141.3.
-[^48]: Abs. 3 überholt durch VI. NG zum LBG und II. NG.
-[^49]: nGS 47–85.
+[^37]: Geändert in sachgemässer Anwendung vom Abschnitt l Ziff.2 des X. Nachtrags.
+[^38]: Bildungsdepartement; Art. 23 lit. a GeschR, sGS 141.3.
+[^39]: Geändert in sachgemässer Anwendung vom Abschnitt l Ziff.2 des X. Nachtrags.
+[^40]: Geändert in sachgemässer Anwendung vom Abschnitt l Ziff.2 des X. Nachtrags.
+[^41]: Bildungsdepartement; Art. 23 lit. a GeschR, sGS 141.3.
+[^42]: Geändert in sachgemässer Anwendung vom Abschnitt l Ziff.2 des X. Nachtrags.
+[^43]: Bildungsdepartement; Art. 23 lit. a GeschR, sGS 143.3.
+[^44]: SR 935.61.
+[^45]: Geändert in sachgemässer Anwendung vom Abschnitt l Ziff.2 des X. Nachtrags.
+[^46]: Art. 3 Bst. a KV, sGS 111.1.
+[^47]: Geändert in sachgemässer Anwendung vom Abschnitt l Ziff.2 des X. Nachtrags.
+[^48]: SoG, sGS 213.95.
+[^49]: sGS 951.1.
+[^50]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^51]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^52]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^53]: Überholt durch Art. 36 FAG, nGS 37–72 (sGS 813.1); Randtitel siehe nGS 18–9.
+[^54]: Überholt durch Art. 19 UeStG, sGS 921.1; Randtitel siehe nGS 18–9.
+[^55]: Überholt durch III. NG zum VRP; Randtitel siehe nGS 26–84.
+[^56]: nGS 8, 1; nGS 9, 859 (sGS 211.1).
+[^57]: bGS 1, 462 (sGS 214.1).
+[^58]: Bildungsdepartement; Art. 23 lit. a GeschR, sGS 141.3.
+[^59]: Abs. 3 überholt durch VI. NG zum LBG und II. NG.
+[^60]: nGS 47–85.
