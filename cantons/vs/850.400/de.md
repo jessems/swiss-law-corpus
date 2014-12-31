@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "850.400"
 title: "Verordnung betreffend verschiedene Einrichtungen für die Jugend"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/95805/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/95806/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18933"
 format: "pdf"
 ---
@@ -358,38 +358,42 @@ Vertrag zwischen dem Staatsrat und der anerkannten privaten Stelle geregelt.
 -7-
 
 4. Abschnitt:
-Art. 22bis 4
 
 Erziehungshilfe und
 Erziehungsbeistandschaft
-Grundsätze und Finanzierungsmodus
 
+Art. 22bis 4, 7 Grundsätze und Finanzierungsmodus
 1
 
-Erteilt die Vormundschaftsbehörde ein Mandat für Erziehungshilfe oder
-Erziehungsbeistandschaft,
-stellt
-die
-zuständige
-Stelle
-der
-Vormundschaftsbehörde des Wohnortes des Kindes vierteljährlich einen
-Betrag von monatlich 300 Franken in Rechnung.
+Erteilt die Kinder- und Erwachsenenschutzbehörde (KESB) der zuständigen
+Stelle ein Mandat für Erziehungshilfe oder Erziehungsbeistandschaft, so wird
+der Wohnsitzgemeinde des Kindes jährlich eine Pauschale von monatlich 300
+Franken pro Kind oder mehrere Kinder der gleichen Familie in Rechnung
+gestellt.7
 2
-Die Kosten des Mandats, das der zuständigen Stelle erteilt wird, übernimmt
-die am Wohnsitz des Kindes tätige Vormundschaftsbehörde bis zu 65 Prozent
-der übrige Betrag wird vom Kind oder seinen Eltern bestritten. Sollte dies
-nicht möglich sein, übernehmen die gemäss den Bestimmungen des Gesetzes
-über die Eingliederung und die Sozialhilfe verantwortlichen Körperschaften
-die verbleibenden 35 Prozent.
+Bei Wohnsitzwechsel des Kindes im Laufe des Jahres bleibt die alte
+Wohnsitzgemeinde für die Kosten der Massnahme bis zum Ende des
+Kalenderjahres zuständig. Die neue Wohnsitzgemeinde übernimmt die Kosten
+der Massnahme ab dem 1. Januar des folgenden Jahres.7
 3
-Eine Weisung des Departements legt die Modalitäten betreffend die
-Aufteilung der Massnahmen fest, namentlich was die Anzahl Dossiers für die
-im Kindesschutz tätigen Fachpersonen oder die Anzahl Mindestinterventionen
-pro Monat angeht.
+Die Fakturierung des Pauschalbetrages beginnt mit der Einreichung des
+Mandates durch die KESB bei der zuständigen Stelle. Die Fakturierung endet
+nach Bekanntgabe der Entscheidung über die Aufhebung der Massnahme
+durch die KESB bei der zuständigen Stelle.7
 4
-Die vorliegenden Modalitäten werden nach zwei Jahren ihrer Umsetzung
-einer Überprüfung unterzogen.
+Die Kosten des Mandats, das der zuständigen Stelle erteilt wird, werden im
+Prinzip vollständig durch die Wohnsitzgemeinde des Kindes getragen, wenn
+es sich um Erziehungshilfe im Sinne des Artikels 307 Abs. 3 des
+Schweizerischen Zivilgesetzbuches und Erziehungsbeistandschaft im Sinne
+des Artikels 308 Abs. 1 des Schweizerischen Zivilgesetzbuches handelt.7
+5
+Wenn die KESB einen Beistand für die Überwachung des persönlichen
+Verkehrs im Sinne des Artikels 308 Abs. 2 des Schweizerischen
+Zivilgesetzbuches beantragt und diese Massnahme insbesondere in Anbetracht
+des bestehenden Konfliktes zwischen den Eltern beantragt werden muss, kann
+die KESB eine Beteiligung des Elternteils oder der Eltern an den Kosten der
+Massnahme festlegen. Diese darf im Prinzip aber den Betrag von 100 Franken
+pro Monat nicht überschreiten.7
 
 4. Kapitel:
 
@@ -416,7 +420,9 @@ Die Bewilligung wird durch das Departement erteilt.
 5
 Die Bewilligung kann nur erteilt werden, nachdem der Bedürfnisnachweis
 erbracht wurde.
-Art. 24
+
+850.400
+-8Art. 24
 Leistungen
 Die zur Erbringung dieser Leistungen beauftragte Stelle verpflichtet sich:
 a) die Sicherheit des Kindes zu gewährleisten;
@@ -425,9 +431,7 @@ persönlichen Beziehungen zwischen dem Elternteil, dem die elterliche
 Obhut nicht zuerkannt wurde, und dem Kind Hilfe und Unterstützung;
 c) die Wiederaufnahme von selbstständigen persönlichen Beziehungen
 fördern;
-
-850.400
--8d) ihren Auftrag in enger Absprache und Zusammenarbeit mit allen Partnern,
+d) ihren Auftrag in enger Absprache und Zusammenarbeit mit allen Partnern,
 welche im selben Tätigkeitsbereich wirken, wahrzunehmen.
 Art. 25
 Ausbildung
@@ -481,15 +485,15 @@ Stunden in der Folge und höchstens 12 Stunden am Tag geöffnet ist.
 Es handelt sich um folgende Betreuungsstrukturen:
 a) die Säuglingskrippe: Aufnahme von Kleinkindern im Alter von 1 bis 18
 Monaten;
-b) die Kinderkrippe: Aufnahme von Kindern im Alter von 18 Monaten bis 6
+
+850.400
+-9b) die Kinderkrippe: Aufnahme von Kindern im Alter von 18 Monaten bis 6
 Jahren;
 c) der Kinderhort: Aufnahme von Kindern im Alter von 18 Monaten bis 6
 Jahren;
 d) die ausserschulischen Betreuungseinrichtungen für Schüler (ABES):
 Aufnahme von Kindergarten- und Primarschülern.
-
-850.400
--9Art. 29
+Art. 29
 
 Definition der Betreuungsstrukturen mit eingeschränkten
 Öffnungszeiten
@@ -552,7 +556,9 @@ Die Betreuungsstrukturen, namentlich verbunden mit einer kulturellen
 Aktivität (Messe, Ausstellung oder anderes) sowie die Kurzzeit-Kinderhorte
 eines Sport- oder Freizeitzentrums müssen über eine ausreichende Anzahl von
 Betreuungspersonen und einer angemessenen materiellen Einrichtung
-hinsichtlich der jeweiligen Betreuungsstruktur verfügen.
+
+850.400
+- 10 hinsichtlich der jeweiligen Betreuungsstruktur verfügen.
 2
 Die Kurzzeit-Kinderhorte von Einkaufszentren, welche während des Tages
 geöffnet sind, unterstehen denselben Bewilligungskriterien wie die
@@ -561,9 +567,7 @@ Kinderhorte mit erweiterten Öffnungszeiten.
 Eine Weisung des Departements legt die Anzahl der notwendigen
 Arbeitsstellen für die Betreuung sowie die erforderliche Einrichtung und das
 notwendige Material fest.
-
-850.400
-- 10 Art. 34
+Art. 34
 
 Bewilligungsverfahren für eine Betreuungsstruktur mit erweiterter
 Öffnungszeit
@@ -611,7 +615,9 @@ f) ein Strafregisterauszug und ein Leumundszeugnis des Betriebsführers.
 2
 Die Einrichtung muss namentlich die Vorschriften im Bereiche der
 Baupolizei, der Feuerpolizei, der Hygiene und der Lebensmittel einhalten.
-Art. 36
+
+850.400
+- 11 Art. 36
 Bewilligung
 1
 Die Betriebsbewilligung für die Betreuungsstrukturen mit erweiterten oder
@@ -621,9 +627,7 @@ Sie kann für eine Probedauer erteilt oder an Bedingungen geknüpft werden
 (provisorische Bewilligung).
 3
 Die Bewilligung legt die höchste Aufnahmezahl der Kinder fest.
-
-850.400
-- 11 Art. 37
+Art. 37
 Bewilligungsdauer
 Grundsätzlich wird die Bewilligung für eine Dauer von fünf Jahren erteilt. Die
 Bewilligung kann erneuert werden, wenn die Bewilligungsvoraussetzungen
@@ -660,22 +664,24 @@ c) diplomierte Fachperson im Bereiche der Sozialpädagogik, der Pädagogik
 oder einer Fachperson mit einer vom Departement als gleichwertig
 anerkannten Ausbildung (Ausserschulische Betreuungseinrichtungen für
 Schüler).
-Art. 41
-Bewilligung und Aufsicht
+Art. 41 7
 1
-Die Tageseltern, die ein oder mehrere Kinder während des Tages
-aufzunehmen wünschen, müssen sich an das Departement oder an einen vom
-Departement anerkannten Verein wenden.
+
+Bewilligung und Aufsicht
+
+Tageseltern, die ein oder mehrere Kinder während des Tages aufzunehmen
+wünschen, müssen über eine Bewilligung des Kantons oder einer durch
+letzteren anerkannte Organisation verfügen.7
 2
 Das Departement kann eine Vereinbarung oder einen Leistungsvertrag mit
 einem Dachverband, der aus den verschiedenen anerkannten Vereinigungen
-besteht, abschliessen.
-3
-Eine Weisung des Departements legt die zu erfüllenden Bedingungen für
-diese Aufnahmeart fest.
+besteht, abschliessen. Die Tageseltern müssen wiederum bei einer
+anerkannten Vereinigung angestellt sein.7
 
 850.400
-- 12 -
+- 12 Eine Weisung des Departements legt die zu erfüllenden Bedingungen für
+diese Aufnahmeart fest.
+3
 
 4. Abschnitt:
 Art. 42 1
@@ -720,10 +726,9 @@ Ausbildungen, die Liste der öffentlichen, halböffentlichen und anerkannten
 privaten Schulen sowie die berücksichtigte Gehaltsliste für die Berechnung
 der Beteiligung des Kantons fest.
 Art. 44 4
+1
 
 Beteiligung am Erziehungsmaterial
-
-1
 
 Für den Kauf und die Erneuerung des anerkannten Erziehungsmaterials
 leistet der Kanton eine Pauschale von 30 Franken pro Betreuungsplatz. Dieser
@@ -733,16 +738,17 @@ angepasst.6
 Der Kanton kann Kontrollen durchführen, um sich zu vergewissern, dass die
 entsprechende Pauschale effektiv zum Kauf von Erziehungsmaterial
 verwendet wird.
-Art. 45
+
+850.400
+- 13 Art. 45
 Tageseltern
 1
 Das Departement kann Vereinbarungen oder einen Leistungsvertrag mit
 einem Walliser Dachverband für familienexterne Tagesbetreuung durch
 Tageseltern abschliessen, um ihm die Aufsicht und die Evaluation der
 Tagesfamilien zu delegieren.
-
-850.400
-- 13 Der Kanton übernimmt 30 Prozent der Gehälter der Personen, die eine
+2
+Der Kanton übernimmt 30 Prozent der Gehälter der Personen, die eine
 Tätigkeit als Tageseltern ausüben.
 3
 Der Stundenansatz für Tageseltern sowie die Art der Finanzierung wird
@@ -756,7 +762,6 @@ Ein Staatsratsentscheid, welcher im Amtsblatt veröffentlicht wird, legt die
 Stundenansätze, die anerkannten Ausbildungen, die Gehaltsstufe der
 Koordinatorinnen, welche für die Berechnung der Beteiligung des Kantons
 berücksichtigt wird, sowie die Finanzierungsmodalitäten, fest.
-2
 
 6. Kapitel:
 
@@ -779,12 +784,54 @@ Für Platzierungen, welche nicht von einer richterlichen oder einer
 vormundschaftlichen Behörde angeordnet worden sind, ist vorerst eine
 Kostengutsprache der Wohnortsgemeinde des Kindes einzuholen.
 Vorbehalten bleiben Notfälle.
-Art. 47
-Bewilligung für die Platzierung
+Art. 46bis 7
+
+Bedingungen für die Dienstleistungsangebote im Bereich der
+Platzierung mit Unterbringung bei Pflegeeltern
 1
+Jede juristische Person, die entgeltlich oder unentgeltlich Dienstleistungen in
+der Familienpflege anbietet (Anbieterin oder Anbieter), ist gegenüber der
+Dienststelle oder der zentralen kantonalen Behörde, wo sich der Hauptsitz
+befindet, meldepflichtig und deren Aufsicht unterstellt, insbesondere:7
+a) wenn sie Pflegeplätze für Minderjährige bei Pflegeeltern vermittelt;7
+b) wenn sie das Pflegeverhältnis sozialpädagogisch begleitet;7
+c) Pflegeeltern aus- und weiterbildet oder7
+d) Beratungen und Therapien für Pflegekinder durchführt.7
+2
+Die Meldung der Anbieterin oder des Anbieters muss mindestens die
+Angaben und Belege gemäss Artikel 20b der Verordnung vom 19. Oktober
+
+850.400
+- 14 1977 über die Aufnahme von Pflegekindern enthalten (Bundesverordnung).7
+3
+Die Anbieterinnen und Anbieter müssen wesentliche Änderungen der
+Tätigkeit, insbesondere solche, die Gegenstand der Meldepflicht waren, der
+Dienststelle oder der zentralen kantonalen Behörde, wo sich der Hauptsitz
+befindet, unverzüglich und unaufgefordert melden.7
+4
+Die Anbieterinnen und Anbieter müssen mindestens eine Vertretung im
+Kanton Wallis haben, um innert einer Stunde intervenieren zu können um so
+den im Wallis wohnhaften Pflegefamilien eine ausreichende Unterstützung zu
+gewähren.7
+5
+Die Anbieterinnen und Anbieter müssen jährlich Verzeichnisse führen über
+die Pflegeeltern, mit denen sie zusammenarbeiten und bei denen sie
+Pflegeplätze vermitteln sowie über die Kinder, für die sie Pflegeplätze
+vermittelt haben. Die Verzeichnisse müssen mindestens die Angaben gemäss
+Artikel 20d der Bundesverordnung enthalten.7
+6
+Die Anbieterinnen und Anbieter bilden Gegenstand einer Aufsicht durch die
+Dienststelle oder der zentralen kantonalen Behörde, wo sich der Hauptsitz
+befindet.7
+Art. 47 7
+
+Bewilligung für die Platzierung
+
+1
+
 Jede vorgenommene Platzierung bei Pflegeeltern oder bei professionellen
-Pflegeeltern muss vorgängig durch die Dienststelle schriftlich bewilligt
-werden.
+Pflegeeltern muss innert spätestens 10 Tagen durch die Dienststelle schriftlich
+bewilligt werden.7
 2
 Die Bewilligung enthält den Namen und Vornamen des Kindes, die
 Vaterschaft, den legalen Wohnsitz, die Identität und die Adresse der
@@ -792,31 +839,57 @@ Pflegeeltern, das Datum des Beginns der Platzierung sowie deren
 wahrscheinliche Dauer und die verantwortlichen Personen/Instanzen für die
 Bezahlung der Rechnungen.
 3
-Die Platzierung bildet Gegenstand einer Aufsicht durch die Dienststelle.
+Bei Kindern, die ihren Wohnort nicht im Kanton Wallis haben, sind
+Platzierungen in einer Familie in Ausnahmesituationen gestattet, wenn es eine
+enge Familienbeziehung oder eine dauerhafte vorher existierende Beziehung
+oder bei einer Platzierung im Hinblick auf eine Adoption gibt.7
+4
+Pflegeeltern und professionelle Pflegeeltern müssen der Dienststelle
+ebenfalls unverzüglich mitteilen, wenn Kinder mit Wohnsitz ausserhalb des
+Kantons Wallis aufgenommen werden.7
 
 1. Abschnitt:
 
 Die Pflegeeltern
 
+7
+
 Art. 48
 Definition
 Als Pflegeeltern gilt jede Familie, deren Elternteil oder Eltern in ihrem
 Haushalt höchstens zwei Kinder aufnimmt, deren Entwicklung gestört oder
-gefährdet ist.
+gefährdet ist. Wenn es sich um Geschwister handelt, kann die Anzahl
+ausnahmsweise überschritten werden.
+Art. 49 7
+1
+
+Bewilligung und Aufsicht
+
+Die Pflegeeltern müssen im Besitz einer Aufnahmebewilligung sein, welche
+von der Dienststelle erteilt wird.7
 
 850.400
-- 14 Art. 49
-Bewilligung und Aufsicht
-1
-Die Pflegeeltern müssen im Besitz einer Aufnahmebewilligung sein, welche
-von der Dienststelle erteilt wird und eine Haftpflichtversicherung
-abgeschlossen haben.
-2
-Die Bewilligung wird erteilt nach Prüfung der erzieherischen Kompetenzen,
-der moralischen Eigenschaften, der wirtschaftlichen Situation sowie der
-Wohnqualität in der Familie.
+- 15 Die Bewilligung ist drei Jahre gültig und wird erteilt nach Prüfung der
+Persönlichkeit, der erzieherischen Eignung, der wirtschaftlichen Situation, der
+Gesundheit sowie der Wohnverhältnisse der Pflegeeltern und deren
+Mitbewohner.7
+Die Prüfung oben erwähnter Bedingungen muss eine gute Pflege, Erziehung
+und Ausbildung des Kindes sowie das Wohl anderer in der Pflegefamilie
+lebender Kinder gewährleisten.7
+Zu diesem Zweck verlangt unter anderem die Dienststelle von den
+Pflegeeltern folgende
+Unterlagen:7
+a) ein Arztzeugnis;7
+b) ein Auszug aus dem Strafregister, inklusive der volljährigen
+Mitbewohner;7
+c) die letzte Steuerveranlagung;7
+d) eine schriftliche Einwilligung zur Einholung von Auskünften bei
+Personen, Behörden und Dienststellen, die Informationen liefern können,
+welche für die Prüfung der oben erwähnten Bedingungen nützlich sind.7
 3
 Sie werden von der Dienststelle beaufsichtigt.
+2
+
 Art. 50
 Bewilligungsentzug
 Wenn festgestellt wird, dass die Pflegeeltern nicht mehr den
@@ -834,9 +907,11 @@ Als professionelle Pflegeeltern gilt jede Familie, dessen Elternteil oder Eltern
 hauptberuflich in ihrem Haushalt mindestens drei und jedoch höchstens sechs
 Kinder aufnimmt, deren Entwicklung gestört oder gefährdet ist, und einer
 speziellen Betreuung bedürfen.
-Art. 52
-Bewilligung und Aufsicht
+Art. 52 7
 1
+
+Bewilligung und Aufsicht
+
 Die
 professionellen
 Pflegeeltern
@@ -847,20 +922,34 @@ einer
 Aufnahmebewilligung sein, welche durch die Dienststelle erteilt wird und eine
 Haftpflichtversicherung abgeschlossen haben.
 2
-Die Bewilligung wird erteilt, wenn:
-a) das Erziehungskonzept genehmigt worden ist;
+Die Bewilligung ist drei Jahre gültig und wird erteilt, sobald:7
+a) das Erziehungskonzept genehmigt worden ist;7
 b) die persönlichen Qualitäten, der Gesundheitszustand, die erzieherischen
 Eignungen und die Ausbildung der verantwortlichen Person als
-angemessen beurteilt werden;
-c) die wirtschaftliche Situation als gewährleistet angesehen wird;
+angemessen beurteilt wurden;7
+c) die wirtschaftliche Situation als gewährleistet angesehen wird;7
 d) die Unterkunft den hygienischen Anforderungen und dem Feuerschutz
-entspricht;
+entspricht;7
 e) die Aufnahme und Übernahme während des ganzen Jahres gewährleistet
-ist;
-f) sie sich verpflichten, kein Personal für erzieherische Aufgaben
-anzustellen.
+ist;7
+f) das Kind über eine gute Pflege, Erziehung und Ausbildung verfügt;7
+
+850.400
+- 16 7
+g)
+h) das Wohl anderer in der Pflegefamilie lebender Kinder gewährleistet ist;
+die Gewissheit besteht, dass kein Personal für erzieherische Aufgaben
+7
+angestellt wird.
 3
-Die Aufnahmebewilligung kann andere Bedingungen enthalten.
+Hierfür verlangt die Dienststelle von den Pflegeeltern folgende Unterlagen:7
+a) ein Arztzeugnis;7
+b) ein Auszug aus dem Strafregister, inklusive der volljährigen
+Mitbewohner;7
+c) die letzte Steuerveranlagung;7
+d) eine schriftliche Einwilligung zur Einholung von Auskünften bei
+Personen, Behörden und Dienststellen, die Informationen liefern können,
+welche für die Prüfung der oben erwähnten Bedingungen nützlich sind.7
 4
 Die professionellen Pflegeeltern werden von der Dienststelle beaufsichtigt.
 Art. 53
@@ -870,11 +959,9 @@ Wenn die geforderten Bedingungen der Bewilligung nicht mehr erfüllt sind,
 so werden die professionellen Pflegeeltern aufgefordert, unverzüglich die
 notwendigen Massnahmen zu ergreifen, um die festgestellten Mängel zu
 beheben.
-
-850.400
-- 15 Wenn diese Massnahmen nicht die erhoffte Wirkung zeigen, kann die
-Dienststelle die erteilte Bewilligung entziehen.
 2
+Wenn diese Massnahmen nicht die erhoffte Wirkung zeigen, kann die
+Dienststelle die erteilte Bewilligung entziehen.
 
 3. Abschnitt:
 
@@ -908,6 +995,28 @@ persönlichen Budget, welche primär durch das Kind oder seine Eltern zu
 tragen sind. Im gegenteiligen Falle wird dies durch die verantwortlichen
 Körperschaften gemäss Artikel 17 des Gesetzes über die Eingliederung und
 die Sozialhilfe übernommen.
+
+850.400
+- 17 Art. 55bis
+
+7
+
+Ausserkantonale Pflegeeltern
+
+1
+
+Die Finanzierung der durch die Dienststelle bewilligten Platzierungen wird
+durch den Kanton sichergestellt.7
+2
+Die Platzierungskosten, welche einem Beherbergungsbeitrag und dem
+persönlichen Budget entsprechen, werden in erster Linie durch das Kind oder
+seine Eltern getragen und erst subsidiär durch die verantwortliche
+Körperschaft gemäss den kantonalen Bestimmungen über die Eingliederung
+und die Sozialhilfe übernommen.7
+3
+Der Betrag zu Lasten des Kindes oder seiner Eltern wird durch einen
+Beschluss des Staatsrates, welcher im Amtsblatt veröffentlicht wird,
+festgelegt.7
 Art. 56
 Persönliches Budget
 Das persönliche Budget eines platzierten Kindes wird gemäss den internen
@@ -927,17 +1036,16 @@ Als Lager gilt jeder Aufenthalt der Kinder von mehr als drei Tagen, welcher
 für Walliser Kinder angeboten wird.
 
 1. Abschnitt:
-Art. 58
 
 Bewilligung
+
+Art. 58
 
 Bewilligungsverfahren zum Betrieb einer Ferienkolonie oder
 Ferienhauses
 1
 Das Bewilligungsgesuch muss Folgendes enthalten:
-
-850.400
-- 16 a) den Namen des Eigentümers der Wohnstruktur, wenn es sich um eine
+a) den Namen des Eigentümers der Wohnstruktur, wenn es sich um eine
 natürliche Person handelt, oder die Statuten und den Namen des
 Präsidenten des Direktionsorgans, wenn es sich um eine juristische Person
 handelt;
@@ -951,20 +1059,22 @@ Gesuchsformular für die Bewilligung aufgeführt sind.
 Die Wohnstruktur muss namentlich die Vorschriften im Bereiche der
 Baupolizei, Feuerpolizei, Hygiene und Lebensmittel erfüllen.
 Art. 59 2
+1
 
 Betriebsbewilligung
 
-1
-
 Die Betriebsbewilligung für diese Art von Wohnstruktur wird durch die
 Dienststelle erteilt.
-2
-Die Bewilligung legt im Übrigen die höchste Anzahl der Kinder fest, welche
+
+850.400
+- 18 Die Bewilligung legt im Übrigen die höchste Anzahl der Kinder fest, welche
 gleichzeitig aufgenommen werden können und kann versuchshalber
 (provisorische Bewilligung) für eine beschränkte Zeitdauer oder verbunden
 mit Bedingungen erteilt werden.
 3
 Die Gültigkeitsdauer einer Bewilligung beträgt vier Jahre.
+2
+
 Art. 60 2
 
 Erneuerung der Bewilligung
@@ -972,6 +1082,7 @@ Erneuerung der Bewilligung
 1
 
 Die Gemeinde ist zuständig für die Erneuerung der Betriebsbewilligung.
+2
 Wenn die Grundvorschriften eingehalten sind, wird die Gemeinde die
 Bewilligung für weitere vier Jahre erneuern.
 3
@@ -984,7 +1095,6 @@ mehr erfüllen.
 5
 Sie kann eine Gebühr für die Bewilligungserneuerung und die
 Jahreskontrollen von 50 bis 300 Franken erheben.
-2
 
 2. Abschnitt:
 
@@ -1004,15 +1114,10 @@ sein und müsste mindestens 2 Jahre älter als die ältesten Teilnehmer sein.
 3
 Der Gruppenhilfsleiter muss zum Zeitpunkt des Lagers mindestens 16 Jahre
 alt sein und müsste mindestens 2 Jahre älter als die ältesten Teilnehmer sein.
-
-850.400
-- 17 Art. 62
-
-2
+Art. 62 2
+1
 
 Anzahl
-
-1
 
 Die zuständigen Verantwortlichen für die Organisation und Durchführung
 von Ferienkolonien und Ferienlager sind verpflichtet dafür zu sorgen, dass die
@@ -1029,7 +1134,9 @@ sein.
 4
 Befinden sich die Kinder nicht mehr im schulpflichtigen Alter, muss das
 Betreuungspersonal bezüglich der Anzahl Teilnehmer ausreichend sein.
-Art. 63
+
+850.400
+- 19 Art. 63
 Funktion des Lagerleiters
 Der Lagerleiter muss namentlich:
 a) den guten Ablauf des Aufenthalts in Übereinstimmung mit dem
@@ -1064,19 +1171,13 @@ Weiterbildungskurse fördern.
 Art. 65 2
 Aufgehoben
 
-850.400
-- 18 -
-
 3. Abschnitt:
-Art. 66
-
-2
+Art. 66 2
+1
 
 Technische Einrichtungen und Sicherheit
 
 Erholungsräume in Ferienkolonien und Ferienhäusern
-
-1
 
 Die Räume, die zur Erholung dienen, müssen der Mindestnorm von 10 m3
 pro Kind entsprechen.
@@ -1096,7 +1197,9 @@ verfügen.
 Es ist verboten, Kinder im Untergeschoss oder im Estrich unterzubringen,
 falls diese keinen natürlichen Luftumlauf, kein natürliches Tageslicht und
 keinen leichten Zugang aufweisen.
-Art. 67
+
+850.400
+- 20 Art. 67
 Sanitärinstallationen
 Die Sanitärinstallationen müssen nachfolgenden Minimalnormen entsprechen:
 a) ein Lavabo oder ein Wasserhahn mit Waschbecken pro 4 Kinder;
@@ -1133,9 +1236,8 @@ wurden, können Ausnahmen gewährt werden).
 3
 Die Zugänge zu den Haupttreppen müssen direkt nach aussen führen und
 eine Minimalbreite von 1,20 m aufweisen.
-
-850.400
-- 19 Die Notausgänge müssen mit einer Vorrichtung ausgerüstet sein, die vor dem
+4
+Die Notausgänge müssen mit einer Vorrichtung ausgerüstet sein, die vor dem
 Aufkommen von Panik schützt und gemäss den Instruktionen der hierfür
 zuständigen Dienststelle gekennzeichnet sein.
 5
@@ -1149,15 +1251,15 @@ Sicherheitsbeleuchtung und mit Feuermelder versehen sein.
 7
 Die elektrischen Einrichtungen müssen kontrolliert sein und den geltenden
 Vorschriften entsprechen.
-4
-
 Art. 71
 Ausnahme
 Ausnahmen bezüglich den technischen und Sicherheitsvorschriften können für
 Gebäude, die sich im Mittel- oder Hochgebirge befinden, wenn diese Orte
 nicht mit Strom und fliessendem Wasser erschlossen sind, mit der
 Zustimmung der betreffenden technischen Dienststellen gewährt werden.
-Art. 72
+
+850.400
+- 21 Art. 72
 Vorbehalt
 Vorbehalten bleiben die kantonalen und kommunalen Bauvorschriften und die
 Bestimmungen bezüglich des Abwassers.
@@ -1193,9 +1295,6 @@ haben, mittel- und langfristig Kinder aufzunehmen, für sie zu sorgen und
 ihnen eine Ausbildung zukommen zu lassen, ohne jedoch sozialpädagogische
 Leistungen anzubieten.
 
-850.400
-- 20 -
-
 1. Abschnitt:
 
 Bewilligung ein Internat oder ein Kinderheim
@@ -1219,7 +1318,9 @@ Betriebsführers.
 2
 Die Einrichtung muss namentlich die Vorschriften im Bereiche der
 Baupolizei, Feuerpolizei, Hygiene und Lebensmittel erfüllen.
-Art. 76
+
+850.400
+- 22 Art. 76
 Betriebsbewilligung
 1
 Die Betriebsbewilligung für diese Art von Einrichtungen wird durch die
@@ -1255,9 +1356,6 @@ Die persönlichen Qualitäten, die erzieherischen Eignungen des
 Betriebsleiters und seiner Mitarbeiter müssen es ihnen erlauben, ihre
 Aufgaben wahrzunehmen.
 
-850.400
-- 21 -
-
 3. Abschnitt:
 
 Technische Einrichtungen und Sicherheit
@@ -1286,7 +1384,9 @@ b) ein WC für 5 Kinder (im Minimum 2 WC falls Knaben und Mädchen
 Teilnehmer sind);
 c) eine Dusche für 5 Kinder, welche die Möglichkeit bietet, individuell
 duschen zu können (im Minimum 2 Duschen, falls Knaben und Mädchen
-Teilnehmer sind).
+
+850.400
+- 23 Teilnehmer sind).
 Art. 81
 Speisesaal, Esszimmer, Freizeiträume
 1
@@ -1318,15 +1418,12 @@ Das Gebäude muss so eingerichtet sein, dass die Bekämpfung des Feuers im
 Haus (Feuerlöscher) und ausserhalb durch eine Feuerbekämpfungseinrichtung
 möglich ist und es muss ein Hydrant vorhanden sein, welcher höchstens 50 m
 vom Gebäude entfernt sein darf.
-
-850.400
-- 22 Das Gebäude muss mit einem Blitzableiter versehen sein, einer
+6
+Das Gebäude muss mit einem Blitzableiter versehen sein, einer
 automatischen Sicherheitsbeleuchtung und mit Feuermelder.
 7
 Die elektrischen Einrichtungen müssen kontrolliert sein und den geltenden
 Vorschriften entsprechen.
-6
-
 Art. 83
 Vorbehalt
 Vorbehalten bleiben die kantonalen und kommunalen Bauvorschriften und die
@@ -1347,41 +1444,43 @@ werden.
 2
 Die Platzierung kann mehrere Ziele verfolgen: die Beobachtung,
 sozialpädagogische Betreuung und die Berufsausbildung.
-3
-Für Platzierungen, welche nicht von einer richterlichen oder einer
+
+850.400
+- 24 Für Platzierungen, welche nicht von einer richterlichen oder einer
 vormundschaftlichen Behörde angeordnet worden sind, ist vorerst eine
 Kostengutsprache der Wohnortsgemeinde des Kindes einzuholen.
 Vorbehalten bleiben Notfälle.
 4
 Der Staatrat kann diese Aufgaben einer privaten Organisation anvertrauen.
+3
 
 1. Abschnitt:
+Art. 85
 
 Sozialpädagogische Einrichtungen
 
-Art. 85
 Definition
-Als sozialpädagogische Einrichtungen gelten alle Betriebe, welche sich mit
-Kindern befassen, deren Entwicklung oder soziales Verhalten in schwerer
-Weise gestört ist oder die Gefahr dazu besteht, namentlich:
-a) die Einrichtungen (Tagesheime und Kleinkinderheime), die Kinder
-aufnehmen, welche ausserhalb der Einrichtung die Schule besuchen oder
-einer beruflichen Ausbildung nachgehen;
-b) die Einrichtungen, die Kinder aufnehmen, welche innerhalb der Institution
-die Schule besuchen;
-c) die Einrichtungen, welche Kinder zwecks beruflicher Orientierung,
-Berufsvorbereitung, Berufsausbildung oder einer Betätigung innerhalb der
-Institution aufnehmen;
-d) die spezialisierten Einrichtungen für Kinder, wie
-- die Therapieheime und Anstalten für Nacherziehung (gemäss Art.
-93ter StGB);
-- die Arbeitserziehungsanstalten (gemäss Art. 93bis und 100bis StGB);
-- die Durchgangsheime und solche für Notaufnahmen;
-- die Haftanstalten für Kinder;
-- die Heime für Suchtabhängige.
 
-850.400
-- 23 -
+Als sozialpädagogische Einrichtungen gelten alle Betriebe, welche sich mit
+Kindern befassen, deren Entwicklung oder deren soziales Verhalten in
+schwerer Weise gestört ist oder die Gefahr dazu besteht, namentlich:7
+a) Einrichtungen, die Kinder zwischen 0 und 12 Jahren aufnehmen, welche
+ausserhalb der Einrichtung die Schule besuchen oder einer beruflichen
+Ausbildung nachgehen;7
+b) Einrichtungen (Tagesheime), die Kinder ab 7 Jahren aufnehmen, welche
+ausserhalb der Einrichtung die Schule besuchen oder einer beruflichen
+Ausbildung nachgehen;7
+c) Einrichtungen, die Kinder ab 7 Jahren aufnehmen, welche innerhalb der
+Institution die Schule besuchen;7
+d) Einrichtungen, welche Jugendliche zwecks beruflicher Orientierung,
+Berufsvorbereitung, Berufsausbildung oder einer Betätigung innerhalb der
+Institution aufnehmen;7
+e) spezialisierte Einrichtungen für Kinder, wie7
+- Therapieheime und Anstalten für Nacherziehung (gemäss JStG);7
+- Arbeitserziehungsanstalten (gemäss Art. 61 und weitere StGB);7
+- Durchgangsheime und solche für Notaufnahmen;7
+- Haftanstalten für Kinder;7
+- Heime für Suchtabhängige.7
 
 2. Abschnitt:
 
@@ -1405,8 +1504,12 @@ Sicherheit für den Betrieb eines Internats oder Kinderheimes erfüllen.
 4
 Die sozialpädagogischen Einrichtungen sind unter die Aufsicht der
 Dienststelle gemäss Artikel 19 der Bundesverordnung gestellt.
+
+850.400
 5
-Vorbehalten bleiben die verschiedenen bundesrechtlichen Bestimmungen.
+
+- 25 Vorbehalten bleiben die verschiedenen bundesrechtlichen Bestimmungen.
+
 Art. 87
 Anerkennung der sozialpädagogischen Einrichtungen
 1
@@ -1444,19 +1547,15 @@ Bezahlung der Rechnungen.
 3
 Die angeordneten Platzierungen durch die Gerichtsbehörden bleiben
 vorbehalten.
-
-850.400
 4
-
-- 24 Die Platzierung bildet Gegenstand einer Aufsicht durch die Dienststelle.
+Die Platzierung bildet Gegenstand einer Aufsicht durch die Dienststelle.
 
 4. Abschnitt:
+Art. 90
 
 Kostenverteilung für die Platzierung der
 Kinder in sozialpädagogische Einrichtungen
 (Art. 47 JG)
-
-Art. 90
 
 Sozialpädagogische Einrichtungen anerkannt durch den Kanton
 und das Bundesamt für Justiz oder nur durch den Kanton
@@ -1468,25 +1567,27 @@ einem Beherbergungsbeitrag und dem persönlichen Budget entsprechen, in
 erster Linie durch das Kind oder seine Eltern getragen und erst subsidiär durch
 die verantwortliche Körperschaft gemäss den kantonalen Bestimmungen über
 die Eingliederung und die Sozialhilfe übernommen.
-2
-Der Betrag zu Lasten des Kindes oder seiner Eltern wird durch einen
+
+850.400
+- 26 Der Betrag zu Lasten des Kindes oder seiner Eltern wird durch einen
 Beschluss des Staatsrates, welcher im Amtsblatt veröffentlicht wird,
 festgelegt.4
-Art. 91
+2
 
-Ausserkantonale sozialpädagogische Einrichtungen die durch das
-Bundesamt für Justiz anerkannt sind
+Art. 91 4, 7
+
+Ausserkantonale sozialpädagogische Einrichtungen die durch
+das Bundesamt für Justiz anerkannt sind
 1
 Wenn ein Kind in eine ausserkantonale vom Bundesamt für Justiz anerkannte
-sozialpädagogische Einrichtung platziert wird, werden die Platzierungskosten,
-welche einem Beherbergungsbeitrag und dem persönlichen Budget
-entsprechen, in erster Linie durch das Kind oder seine Eltern getragen und erst
-subsidiär durch die verantwortliche Körperschaft gemäss den kantonalen
-Bestimmungen über die Eingliederung und die Sozialhilfe übernommen.
+sozialpädagogische Einrichtung platziert wird, werden die Platzierungskosten
+durch den Kanton übernommen.7
 2
-Der Betrag zu Lasten des Kindes oder seiner Eltern wird durch einen
-Beschluss des Staatsrates, welcher im Amtsblatt veröffentlicht wird,
-festgelegt.4
+Die Platzierungskosten, welche einem Beherbergungsbeitrag und dem
+persönlichen Budget entsprechen, werden in erster Linie durch das Kind oder
+seine Eltern getragen und erst subsidiär durch die verantwortliche
+Körperschaft gemäss den kantonalen Bestimmungen über die Eingliederung
+und die Sozialhilfe übernommen.4, 7
 3
 Aufgehoben4
 
@@ -1511,16 +1612,12 @@ Der Betrag zu Lasten des Kindes oder seiner Eltern sowie das persönliche
 Budget wird durch einen Staatsratsentscheid, welcher im Amtsblatt
 veröffentlicht wird, festgelegt.
 
-850.400
-- 25 -
-
 6. Abschnitt:
+Art. 93 7
 
 Die Modalitäten der Teilnahme des Kantons
 an den Betriebs- und Baukosten einer
 sozialpädagogischen Einrichtung (Art. 47 JG)
-
-Art. 93
 
 Beitrag
 an
@@ -1536,13 +1633,34 @@ Die Subventionierung stützt sich auf die Anzahl Tage der platzierten und im
 Wallis wohnhaften Kinder. Diese Betriebssubvention kann nicht 100 Prozent
 der Kosten der anerkannten Leistungen überschreiten.5
 2
-Für die Berechnung des Subventionsbetrages wird die Kapazität der
-Selbstfinanzierung der Einrichtung mitberücksichtigt.
+Aufgehoben7
 3
 Der Staatsrat kann einen Leistungsvertrag mit den sozialpädagogischen
 Einrichtungen abschliessen. Dieser Vertrag beinhaltet die zu erbringenden
 Leistungen, die Einführung von Qualitätsstandards, das erforderliche Personal
-und ein Globalbudget.
+
+850.400
+- 27 und ein Globalbudget.
+Art. 93bis 7
+
+Beitrag an die Betriebskosten der sozialpädagogischen
+Einrichtungen anerkannt nur durch den Kanton
+
+Der Staat beteiligt sich monatlich an den Betriebskosten mittels einer
+Tagespauschale pro Kind. Dieser Betrag wird durch einen Beschluss des
+Staatsrates, welcher im Amtsblatt veröffentlicht wird, festgelegt.7
+Die Platzierungskosten, welche einem Beherbergungsbeitrag und dem
+persönlichen Budget entsprechen, werden in erster Linie durch das Kind oder
+seine Eltern getragen und erst subsidiär durch die verantwortliche
+Körperschaft gemäss den kantonalen Bestimmungen über die Eingliederung
+und die Sozialhilfe übernommen.7
+Der Betrag zu Lasten des Kindes oder seiner Eltern wird durch einen
+Beschluss des Staatsrates, welcher im Amtsblatt veröffentlicht wird,
+festgelegt.7
+Der Staatsrat kann einen Leistungsvertrag mit den sozialpädagogischen
+Einrichtungen abschliessen. Dieser Vertrag beinhaltet die zu erbringenden
+Leistungen, die Einführung von Qualitätsstandards und das erforderliche
+Personal.7
 Art. 94
 
 Bedingung für die Gewährung einer Subvention an die
@@ -1562,10 +1680,12 @@ Kontrollorgane präsentieren.
 Jede Auszahlung von Subventionen wird bis zur Genehmigung dieser
 Dokumente durch das Departement sistiert.
 Art. 95
+1
 
 Subventionierung von Investitionen der sozialpädagogischen
-Einrichtungen
-1
+Einrichtungen anerkannt durch den Kanton und das Bundesamt
+für Justiz 7
+
 Der Staat kann an die Bau-, Erweiterungs- und Renovationskosten der in
 Artikel 85 aufgeführten Betriebe eine Investitionssubvention von 10 bis 55
 Prozent der zugelassenen Ausgaben beisteuern.
@@ -1576,7 +1696,9 @@ festgelegt.
 Die Subvention ist dazu bestimmt, einen Teil der Kosten zum Erwerb von
 Boden, des Gebäudes, des Bauwerks, der Erweiterung und der Renovation des
 Gebäudes sowie für die Einrichtungen und Ausrüstungen zu decken.
-Art. 96
+
+850.400
+- 28 Art. 96
 
 Bedingungen für die Erteilung einer Subvention an die
 Investitionskosten
@@ -1584,9 +1706,7 @@ Investitionskosten
 Um eine Subvention an die Investitionskosten zu erhalten, müssen die
 sozialpädagogischen Einrichtungen ihr Gesuch dem Departement
 unterbreiten, welches die Angaben im Antrag prüft und die betroffenen
-
-850.400
-- 26 Departemente konsultiert. Die Antragsteller liefern alle notwendigen
+Departemente konsultiert. Die Antragsteller liefern alle notwendigen
 Informationen zur Prüfung des Gesuchs.
 2
 Anzahlungen können gestützt auf den, durch den Staatsrat genehmigten,
@@ -1630,6 +1750,9 @@ Das Departement kann jederzeit von seinem Einsichtsrecht in den Betrieb,
 die Geschäftsbücher, die Belege und die Akten der begünstigten Einrichtung
 Gebrauch machen.
 
+850.400
+- 29 -
+
 7. Abschnitt:
 
 Freiheitsbeschränkende Massnahme für
@@ -1647,9 +1770,8 @@ Ziel einer disziplinarischen Sanktion ist, die Ordnung in der Einrichtung
 aufrechtzuerhalten, das Verantwortungsbewusstsein der Minderjährigen zu
 stärken und diese zugunsten einer verbesserten Integration in der Einrichtung
 und der Öffentlichkeit zu beeinflussen.
-
-850.400
-- 27 Sicherheitsmassnahmen und Zwangsmittel dienen dem Schutz der
+3
+Sicherheitsmassnahmen und Zwangsmittel dienen dem Schutz der
 Minderjährigen sowie des Personals der Einrichtungen und der Gemeinschaft.
 4
 Freiheitsbeschränkende Massnahmen dürfen nur dann angewendet werden,
@@ -1674,8 +1796,6 @@ Entwicklungsstand und die Persönlichkeit des Minderjährigen berücksichtigt.
 10
 Sobald der Grund für den Einsatz von Zwangsmitteln und/oder
 Sicherheitsmassnahmen nicht mehr besteht, werden diese unmittelbar beendet.
-3
-
 Art. 98b 5 Disziplinartatbestände
 1
 
@@ -1693,7 +1813,9 @@ sowie der Missbrauch von Medikamenten;
 c) das Weglaufen oder jegliche diesbezügliche Vorbereitung;
 d) rechtswidrige Eingriffe in fremde Vermögenswerte;
 e) Störung des Erziehungsprogramms, der Arbeit oder der Kurse;
-f) die missbräuchliche Nutzung von elektronischen Kommunikationsgeräten
+
+850.400
+- 30 f) die missbräuchliche Nutzung von elektronischen Kommunikationsgeräten
 oder Unterhaltungselektronik, Software und Hardware;
 g) der Besitz von unerlaubten Gegenständen;
 h) jede andere Handlung, die vom Strafgesetz geahndet wird.
@@ -1711,9 +1833,7 @@ Art. 98c 5 Disziplinarische Sanktionen
 
 Disziplinarische Sanktionen sind:
 a) der Verweis;
-
-850.400
-- 28 b) die schriftliche Verwarnung;
+b) die schriftliche Verwarnung;
 c) die Reduktion des Taschengeldes;
 d) die Einschränkung der Teilnahme an Freizeitveranstaltungen;
 e) der Entzug oder die Einschränkung des Urlaubsrechts;
@@ -1752,8 +1872,9 @@ wird.
 Richtet sich die Widerhandlung gegen die Direktion, werden die
 disziplinarischen Sanktionen von der zuständigen Aufsichtsbehörde
 ausgesprochen.
-3
-Sofern keine Gefahr weiterbesteht, wird dem Minderjährigen vor dem Erlass
+
+850.400
+- 31 Sofern keine Gefahr weiterbesteht, wird dem Minderjährigen vor dem Erlass
 der disziplinarischen Sanktion schriftlich oder mündlich das rechtliche Gehör
 gewährt.
 4
@@ -1765,22 +1886,21 @@ Ebenfalls berücksichtigt werden die persönliche Situation des
 Minderjährigen und die Auswirkung der Sanktion auf seine Entwicklung.
 6
 Versuch, Anstiftung und Gehilfenschaft können sanktioniert werden.
+3
+
 Art. 98e 5 Bestimmungen bezüglich die Schaffung eines geschlossenen
 Zimmers
 1
 Das geschlossene Zimmer muss mit einer ausreichenden Frischluftzufuhr
 versehen werden und Tageslicht einlassen. Es stehen angemessene sanitäre
 Einrichtungen zur Verfügung.
-
-850.400
-- 29 In seiner Anordnung unterscheidet es sich nicht von einem normalen
+2
+In seiner Anordnung unterscheidet es sich nicht von einem normalen
 Zimmer. Das geschlossene Zimmer muss mit einer Gegensprechanlage
 ausgerüstet sein, die während 24 Stunden in Betrieb ist.
 3
 Zudem sind bei der Schaffung eines solchen Zimmers die vom Bundesamt
 für Justiz erlassenen Normen einzuhalten.
-2
-
 Art. 98f 5 Bedingungen für die Benutzung eines geschlossenen Zimmers
 1
 
@@ -1811,8 +1931,9 @@ c) oberflächliche Leibesvisitation, wobei sich die untersuchte Person der
 Bekleidung entledigt, sofern es die Umstände erfordern;
 d) invasive Leibesvisitation;
 e) körperliche Untersuchungen (Atem, Blut, Urin, usw.).
-2
-Die oberflächliche Leibesvisitation mit Bekleidung wird durch eine Person
+
+850.400
+- 32 Die oberflächliche Leibesvisitation mit Bekleidung wird durch eine Person
 gleichen Geschlechts durchgeführt.
 3
 Die oberflächliche Leibesvisitation ohne Bekleidung wird durch eine Person
@@ -1822,20 +1943,15 @@ durchgeführt.
 Die invasive Leibesvisitation kann nicht vom Personal der Einrichtung
 durchgeführt werden, sondern ist an medizinisches und/oder dazu
 ausgebildetes Personal zu delegieren.
+2
+
 Art. 98h 5 Zwangsmittel
 Die Direktion der Institution oder das von ihr bezeichnete Personal können bei
 unmittelbarer Gefahr für den Minderjährigen, für Dritte oder Sachen sowie bei
 Weglaufen oder einem entsprechenden Versuch körperliche Zwangsmittel
 einsetzen, sofern keine andere Möglichkeit besteht, die Gefährdung
 abzuwenden.
-
-850.400
-- 30 Art. 98i
-
-5
-
-Gütliche Einigung
-
+Art. 98i 5 Gütliche Einigung
 1
 
 Bei Beschwerden gegen eine Verfügung über freiheitsbeschränkende
@@ -1875,10 +1991,13 @@ Kantonsgebiet sicher.
 2
 Die Amtsstelle, welche zur Erbringung der heilpädagogischen Frühberatung
 beauftragt ist, ist das Amt für heilpädagogische Frühberatung (AHF).
-3
-Das Departement kann eine Vereinbarung oder einen Leistungsvertrag mit
+
+850.400
+- 33 Das Departement kann eine Vereinbarung oder einen Leistungsvertrag mit
 einem privaten Verein abschliessen, welcher befähigt ist, diese Art von
 Leistungen zu erbringen.
+3
+
 Art. 101 Ausbildung
 1
 Um Leistungen der heilpädagogischen Frühberatung erbringen zu können,
@@ -1893,9 +2012,7 @@ Die Fachperson der heilpädagogischen Frühberatung hat die Pflicht, sich
 über die theoretische und praktische Berufsentwicklung auf dem Laufenden
 zu halten. Interne Weisungen regeln die Weiterbildung und Fortbildung im
 Rahmen des AHF.
-
-850.400
-- 31 Art. 102 Besuche
+Art. 102 Besuche
 1
 Im Allgemeinen begibt sich die Fachperson an den Wohnsitz des Kindes. Die
 Besuche dauern in der Regel zwischen 45 und 90 Minuten und erfolgen 2 bis
@@ -1934,8 +2051,11 @@ Kindsmisshandlung), hat er die Pflicht, sich an den Dienstchef oder an seinen
 Vorgesetzen zu wenden, wenn die Fachperson im Rahmen eines Privatvereins
 tätig ist, gegebenenfalls an den Vorstand, welcher den Sachverhalt beim
 Strafuntersuchungsrichter anzeigt.
+
+850.400
 3
-Der Artikel 54 des Jugendgesetzes findet Anwendung.
+
+- 34 Der Artikel 54 des Jugendgesetzes findet Anwendung.
 
 2. Abschnitt:
 
@@ -1961,9 +2081,7 @@ Wenn die Leistungen der heilpädagogischen Frühberatung finanziell durch
 die eidgenössische Invalidenversicherung nicht übernommen werden
 (ausländische Kinder zwecks Adoption, nicht anerkannte Behinderung usw.),
 können diese durch den öffentlichen Dienst im Rahmen seiner finanziellen
-
-850.400
-- 32 Möglichkeiten übernommen werden. Wenn die Massnahme von der
+Möglichkeiten übernommen werden. Wenn die Massnahme von der
 Dienststelle einer privaten Vereinigung übertragen wird, sind die Tarife der
 eidgenössischen Invalidenversicherung anwendbar.
 2
@@ -1997,7 +2115,9 @@ b) die Einrichtung entspricht einem nachweisbaren Bedürfnis und wird von
 der kommunalen oder regionalen Planung genehmigt;
 c) ein Leistungsvertrag oder eine Vereinbarung zwischen der Dienststelle
 und der Betreuungsstruktur wurde unterzeichnet.
-Art. 110 Ferienkolonien und Lager (Art. 56 bis 62 JG)
+
+850.400
+- 35 Art. 110 Ferienkolonien und Lager (Art. 56 bis 62 JG)
 Die Bewilligungsgesuche, welche zur Zeit bearbeitet werden und vor dem
 Inkrafttreten des neuen JG eingereicht wurden, werden nach den neuen
 Bestimmungen geregelt.
@@ -2015,9 +2135,7 @@ Platzierung von Kindern in anerkannten ausserkantonalen
 sozialpädagogischen Einrichtungen (Art. 91)
 Die Neuaufteilung der Platzierungskosten von Kindern in einer anerkannten
 ausserkantonalen sozialpädagogischen Einrichtung tritt am 1. Januar 2002 in
-
-850.400
-- 33 Kraft.
+Kraft.
 Art. 113 Aufhebung bisherigen Rechts
 Die im Widerspruch zu dieser Verordnung stehenden Bestimmungen sind
 aufgehoben. Es handelt sich namentlich um :
@@ -2029,16 +2147,22 @@ Ausführungsreglements zum Gesetz über die Hilfs- und Sonderschulen
 vom 25. Februar 1987.
 Art. 114 Vollzug
 Das Departement ist mit dem Vollzug dieser Verordnung beauftragt.
-Art. 115 Veröffentlichung und Inkrafttreten
-Diese Verordnung wird im Amtsblatt publiziert und tritt gleichzeitig mit dem
-Gesetz in Kraft.
-So angenommen im Staatsrat zu Sitten, den 9. Mai 2001.
-Der Präsident des Staatsrates: Wilhelm Schnyder
-Der Staatskanzler: Henri v. Roten
-Titel und Änderungen
+Art. 115
+
+Veröffentlichung und Inkrafttreten
+
+Die vorliegende Verordnung wird im Amtsblatt veröffentlicht und tritt am 1.
+Januar 2015 in Kraft.7
+So beschlossen im Staatsrat zu Sitten, den 14. Januar 2015.
+Der Präsident des Staatsrates: Jean-Michel Cina
+Der Staatskanzler: Philipp Spörri
+
+850.400
+- 36 Titel und Änderungen
 1
 
 Änderung vom 4.06.2003
+2
 Änderung vom 28.06.2006
 3
 Fassung gemäss Art. 10 Ziff. 16 des
@@ -2051,28 +2175,31 @@ Zivilprozessordnung (EGZPO) vom
 Änderung vom 21.11.2012
 6
 Änderung vom 16. April 2014
-2
+7
+Änderung vom 14. Januar 2015
 
 Powered by TCPDF (www.tcpdf.org)
 
 Veröffentlichung
+
+Inkrafftreten
+
 GS/VS 2001, 335
 GS/VS 2003, 150
 GS/VS 2006, 125
+Abl. Nr. 26/2010
 
-Inkrafftreten
 1.06.2001
 1.06.2003
 1.07.2006
-
-Abl. Nr. 26/2010
-
 1.01.2011
 
 Abl. Nr. 52/2011
 Abl. Nr. 48/2012
 Abl. Nr. 17/2014
+Abl. Nr. 4/2015
 
 1.01.2012
 1.01.2013
 01.01.14
+01.01.2015

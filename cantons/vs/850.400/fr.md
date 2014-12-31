@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "850.400"
 title: "Verordnung betreffend verschiedene Einrichtungen für die Jugend"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/95805/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/95806/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18933"
 format: "pdf"
 ---
@@ -337,30 +337,38 @@ Section 4:
 Art. 22bis
 1
 
-4
+4, 7
 
 Assistance éducative et curatelle éducative
 Principes et mode de financement
 
-Lorsqu’un mandat d’assistance éducative ou curatelle éducative est confié par
-l’autorité tutélaire, un montant de 300 francs mensuel est facturé chaque
-trimestre par l’office compétent à l’autorité tutélaire de domicile de l’enfant.
+Lorsqu'un mandat d'assistance éducative ou curatelle éducative est confié à
+l'office compétent par l'autorité de protection de l'enfant et de l'adulte (APEA),
+un forfait de 300 francs mensuel par enfant ou fratrie est facturé une fois par
+année par l'office compétent à la commune de domicile de l'enfant.7
 2
-Le coût du mandat confié à l’office compétent est supporté jusqu’à hauteur de
-65 pour cent par l’autorité tutélaire de domicile de l’enfant et le solde par
-l’enfant ou ses parents. A défaut, le solde restant de 35 pour cent est pris en
-charge par les corporations responsables selon les dispositions de la loi sur
-l’intégration et l’aide sociale.
+En cas de changement de domicile de l'enfant dans le courant de l'année,
+l'ancienne commune de domicile demeure responsable du coût de la mesure
+jusqu'au terme de l'année civile. La nouvelle commune de domicile est
+responsable du coût de la mesure dès le 1er janvier de l'année suivante.7
 3
-Une directive du Département précise les modalités de prise en charge de ces
-mesures, notamment le nombre de dossiers par intervenant en protection de
-l’enfant ainsi que le nombre d’interventions mensuelles minimales.
+La facturation du forfait débute dès la réception du mandat à l'Office
+compétent transmis par l'APEA. La date de la notification de la décision de
+levée de la mesure par l'APEA à l'office compétent détermine la fin de la
+facturation.7
 4
-Les présentes modalités feront l’objet d’une évaluation au terme des deux
-premières années de leur mise en place.
+Le coût du mandat confié à l'office compétent est supporté en principe dans
+sa totalité par la commune de domicile de l'enfant lorsqu'il s'agit d'une mesure
 
 850.400
--7-
+-7d'assistance éducative au sens de l'article 307 al. 3 du Code civil Suisse et
+d'une curatelle éducative au sens de l'article 308 al. 1 du Code civil Suisse.7
+5
+Lorsque l'APEA ordonne une curatelle de surveillance des relations
+personnelles aux sens de l'article 308 al. 2 du Code civil Suisse et que cette
+mesure doit être ordonnée notamment en raison du conflit existant entre les
+parents, l'APEA peut fixer une participation du ou des parent(s) aux frais de la
+mesure qui ne peut pas excéder en principe 100 francs par mois.7
 
 Chapitre 4: Exercice des relations personnelles surveillées
 Art. 23
@@ -404,7 +412,9 @@ théorique et pratique de la profession.
 Art. 26
 Devoir de discrétion, devoir de signalement et dossiers
 Les articles 17, 18 et 19 s'appliquent.
-Art. 27
+
+850.400
+-8Art. 27
 Financement
 1
 Lors d'une décision judiciaire ou tutélaire d'instaurer un droit de visite
@@ -417,11 +427,9 @@ ces montants sont pris en charge par les corporations responsables, selon l'art.
 Les personnes, les instances et les services qui recourent aux prestations de
 cet organisme en assument eux-mêmes les coûts, lesquels sont fixés selon
 entente avec les partenaires.
-
-850.400
--8Un contrat de prestations peut être passé avec l'organisme privé et le
-Département.
 3
+Un contrat de prestations peut être passé avec l'organisme privé et le
+Département.
 
 Chapitre 5: Placements d'enfants à la journée (art. 31 et 33 LJe)
 Section 1:
@@ -458,17 +466,18 @@ Le Département peut soutenir l'intégration dans les structures définies aux a
 25 et 26 d'enfants présentant un handicap.
 
 Section 2:
+Art. 31
 
 Autorisation et surveillance
-
-Art. 31
 
 Critères d'autorisation pour les structures d'accueil à temps
 d'ouverture élargi et restreint
 1
 Ces structures d'accueil doivent disposer, en fonction de l'offre de garde
 proposée et de la durée de séjour, d'un personnel et d'un équipement matériel
-adéquats.
+
+850.400
+-9adéquats.
 2
 Une directive du Département définit le nombre de postes requis pour
 l'encadrement ainsi que l'équipement et le matériel nécessaires.
@@ -481,12 +490,9 @@ Les structures d'accueil exploitées dans des régions touristiques doivent
 disposer, en fonction de l'offre de garde proposée et de leur temps d'ouverture,
 d'un nombre suffisant de personnes pour l'encadrement et d'un équipement
 matériel adéquat.
-
-850.400
--9Une directive du Département définit le nombre de postes requis pour
-l'encadrement ainsi que l'équipement et le matériel nécessaires.
 2
-
+Une directive du Département définit le nombre de postes requis pour
+l'encadrement ainsi que l'équipement et le matériel nécessaires.
 Art. 33
 
 Critères d'autorisation pour les structures d'accueil liées à une
@@ -530,7 +536,9 @@ l'exploitant.
 2
 La structure doit notamment respecter les prescriptions en matière de police
 des constructions, du feu, d'hygiène, des denrées alimentaires.
-Art. 35
+
+850.400
+- 10 Art. 35
 
 Procédure d'autorisation pour une structure d'accueil à temps
 d'ouverture restreint
@@ -543,9 +551,7 @@ comité et les statuts s'il s'agit d'une personne morale;
 b) le plan des locaux et leur l'aménagement;
 c) le nombre et l'âge des enfants;
 d) le nom, les buts de l'institution et ses heures d'ouverture;
-
-850.400
-- 10 e) le préavis positif de la part des services cantonaux tel que prévu dans le
+e) le préavis positif de la part des services cantonaux tel que prévu dans le
 formulaire de demande d'autorisation;
 f) un extrait du casier judiciaire et une attestation de bonnes moeurs de
 l'exploitant.
@@ -593,22 +599,27 @@ L'accueil familial à la journée est un accueil qui s'effectue à domicile soit
 a) par un parent d'accueil;
 b) par un professionnel diplômé de la petite enfance (nursery à domicile,
 garderie à domicile, crèche à domicile);
-c) par un professionnel diplômé dans le domaine éducatif ou pédagogique ou
-d'une formation jugée équivalente par le Département (unité d'accueil pour
-écoliers à domicile).
-Art. 41
-Autorisation et surveillance
-1
-Les parents désirant accueillir un ou plusieurs enfants à la journée doivent
-s'annoncer au Département ou à un organisme reconnu par celui-ci.
-2
-Le Département peut passer une convention ou un contrat de prestations avec
-la fédération qui regroupe l'ensemble des associations reconnues.
 
 850.400
-- 11 Une directive du Département définit les conditions à remplir pour ce type
-d'accueil.
+- 11 c) par un professionnel diplômé dans le domaine éducatif ou pédagogique ou
+d'une formation jugée équivalente par le Département (unité d'accueil pour
+écoliers à domicile).
+Art. 41 7
+
+Autorisation et surveillance
+
+1
+
+Les parents désirant accueillir un ou plusieurs enfants à la journée doivent
+être au bénéfice d'une autorisation d'accueil délivré par le canton ou par un
+organisme reconnu par celui-ci.7
+2
+Le Département peut passer une convention ou un contrat de prestations avec
+la fédération qui regroupe l'ensemble des associations reconnues auprès
+desquelles les parents d'accueil à la journée doivent être engagés.7
 3
+Une directive du Département définit les conditions à remplir pour ce type
+d'accueil.
 
 Section 4:
 Art. 42 1
@@ -648,7 +659,11 @@ Une décision du Conseil d'Etat publiée dans le Bulletin officiel précise les
 formations, la liste des écoles publiques, semi-publiques et privées reconnues
 ainsi que l'échelle salariale prise en compte pour le calcul de la participation
 du canton.
-Art. 44 4
+
+850.400
+- 12 Art. 44
+
+4
 
 Participation au matériel éducatif
 
@@ -669,9 +684,8 @@ surveillance et l'évaluation des familles d'accueil.
 2
 Le canton prend en charge le 30 pour cent du salaire des personnes exerçant
 l'activité de parent d'accueil à la journée.
-
-850.400
-- 12 Le salaire horaire des parents d'accueil ainsi que les modalités de
+3
+Le salaire horaire des parents d'accueil ainsi que les modalités de
 financement sont fixés par une décision du Conseil d'Etat publiée au Bulletin
 officiel.
 4
@@ -682,7 +696,6 @@ Une décision du Conseil d'Etat publiée au Bulletin officiel précise les salai
 horaires, les formations reconnues, l'échelle salariale des coordinateurs prise
 en compte pour le calcul de la participation du canton, ainsi que les modalités
 de financement.
-3
 
 Chapitre 6: Placements avec hébergement auprès de familles
 d'accueil (art. 34 LJe)
@@ -690,31 +703,80 @@ Art. 46
 Conditions
 1
 Lorsque le développement d'un enfant est entravé ou en danger de l'être et
-qu'il n'est pas possible de le protéger ou de lui venir en aide par d'autres
+qu'il n'est pas possible de le protéger et de lui venir en aide par d'autres
 mesures, notamment par des mesures ambulatoires, il peut être placé dans une
 famille d'accueil ou dans une famille d'accueil professionnelle.
 2
 Le Service peut procurer à ces familles un soutien notamment sous la forme
-d'une formation de base et d'un perfectionnement.
+d'une formation de vase et d'un perfectionnement.
 3
 Pour les placements non décidés par une autorité judiciaire ou tutélaire, une
-garantie financière préalable de la commune de domicile de l'enfant doit être
+garantie financière préalable commune de domicile de l'enfant doit être
 requise. Demeurent réservés les cas d'urgence.
-Art. 47
-Autorisation de placement
+Art. 46 bis 7
+
+Conditions pour les prestations fournies dans le cadre du
+placement chez les familles d'accueil
 1
+Est tenue de s'annoncer auprès du Service ou de l'autorité cantonale, où se
+trouve le siège principal, et de se soumettre à la surveillance de celui-ci, toute
+personne morale qui fournit des prestations dans le cadre du placement
+d'enfant auprès de familles d'accueil (prestataire), contre rémunération ou non,
+et notamment:7
+a) place des enfants dans des familles d'accueil;7
+
+850.400
+- 13 b) assure un suivi socio-pédagogique du lien nourricier7
+c) donne une formation de base et une formation complémentaire aux
+familles d'accueil ou7
+d) dispense conseils et thérapies aux enfants placés.7
+2
+L'annonce doit être accompagnée au minimum des indications et des
+justificatifs mentionnés à l'art. 20b de l'Ordonnance fédérale du 19 octobre
+1977 réglant le placement d'enfants (ci-après Ordonnance fédérale).7
+3
+Le prestataire communique en temps utile et de sa propre initiative au
+Service et de l'autorité cantonale, où se trouve le siège principal, toute
+modification importante de son activité, et notamment des éléments relevant
+de son obligation de s'annoncer.7
+4
+Le prestataire doit avoir au moins un représentant présent dans le canton du
+Valais afin de pouvoir intervenir dans l'heure et apporter un soutien suffisant
+aux familles d'accueil domiciliées en Valais.7
+5
+Il fournit annuellement au Service une liste des familles d'accueil avec
+lesquelles il collabore ainsi que des enfants qui y sont placés. La liste contient
+au minimum les informations mentionnées à l'art. 20d de l'Ordonnance
+fédérale.7
+6
+Le prestataire fait l'objet d'une surveillance par le Service ou de l'autorité
+cantonale, où se trouve le siège principal.7
+Art. 47 7
+
+Autorisation de placement
+
+1
+
 Tout placement effectué auprès d'une famille d'accueil ou d'une famille
-d'accueil professionnelle doit être préalablement autorisé par écrit par le
-Service.
+d'accueil professionnelle doit être autorisé dans les 10 jours au plus tard par
+écrit par le Service.7
 2
 L'autorisation mentionne le nom et le prénom de l'enfant, la filiation, le
 domicile légal, l'identité et l'adresse de la famille d'accueil, la date du début du
 placement ainsi que sa durée probable, la ou les personnes/instances
 responsables du paiement des factures.
 3
-Le placement fait l'objet d'une surveillance par le Service.
+Les placements sous la forme d'un accueil familial peuvent
+exceptionnellement être autorisés pour des enfants domiciliés hors du
+territoire cantonal, lorsqu'il existe un lien familial proche ou un lien
+préexistant durable ou lors d'un placement en vue d'une adoption.7
+4
+Les familles d'accueil ou familles d'accueil professionnelles sont également
+tenues d'annoncer au Service en temps utile l'accueil d'enfant domicilié dans
+un autre canton.7
 
 Section 1:
+7
 
 Familles d'accueil
 
@@ -722,19 +784,37 @@ Art. 48
 Définition
 Par famille d'accueil, il faut entendre toute famille dont le ou les parent(s)
 accueille(nt) dans son (leur) foyer au maximum deux enfants dont le
-développement est entravé ou en danger de l'être.
-Art. 49
-Autorisation et surveillance
-1
-Les familles d'accueil doivent être au bénéfice d'une autorisation d'accueil
-délivrée par le Service et avoir contracté une assurance en responsabilité
-civile.
-2
-L'autorisation est délivrée après examen des ressources éducatives, de la
-moralité, de la situation économique ainsi que des conditions de logement de
+développement est entravé ou en danger de l'être, exceptionnellement le
+nombre d'enfants peut être dépassé en cas de fratrie.
 
 850.400
-- 13 la famille.
+- 14 Art. 49
+
+7
+
+Autorisation et surveillance
+
+1
+
+Les familles d'accueil doivent être au bénéfice d'une autorisation d'accueil
+délivrée par le Service.7
+2
+L'autorisation est valable trois ans et délivrée après examen des qualités
+personnelles, des aptitudes éducatives, de la situation économique, de l'état de
+santé et des conditions de logement de toutes les personnes constituant la
+famille d'accueil et/ou faisant ménage commun avec ces dernières.
+L'examen des conditions ci-avant doit offrir toutes les garanties que l'enfant
+placé bénéficiera de soins, d'une éducation et d'une formation adéquats et que
+le bien-être des autres enfants vivant dans la famille est sauvegardé.
+Dans ce but le Service exige notamment les documents suivants des familles
+d'accueil:7
+a) un certificat médical;7
+b) un extrait du casier judiciaire, y compris les autres personnes majeures
+vivant dans leur ménage;7
+c) la dernière taxation d'impôt;7
+d) une autorisation écrite de prise de renseignements auprès de personnes,
+autorités et services susceptibles de fournir des informations utiles à
+l'examen des conditions précités.7
 3
 Elles sont soumises à la surveillance du Service.
 Art. 50
@@ -753,25 +833,40 @@ Par famille d'accueil professionnelle, il faut entendre toute famille dont le ou
 les parent(s) accueille(nt) à titre principal dans son (leur) foyer au moins trois
 enfants et au maximum six enfants dont le développement est entravé ou en
 danger de l'être et qui nécessitent un encadrement particulier.
-Art. 52
-Autorisation et surveillance
+Art. 52 7
 1
+
+Autorisation et surveillance
+
 Les familles d'accueil professionnelles doivent être au bénéfice d'une
 autorisation d'accueil délivrée par le Service et avoir contracté une assurance
 en responsabilité civile.
 2
-L'autorisation est délivrée si:
-a) le projet éducatif est approuvé;
+L'autorisation est valable trois ans et délivrée si7
+a) le projet éducatif est approuvé;7
 b) les qualités personnelles, l'état de santé, les aptitudes éducatives et la
-formation de la personne responsable sont jugées adéquates;
-c) la situation économique est assurée;
+formation de la personne responsable sont jugées adéquates;7
+c) la situation économique est assurée;7
 d) le logement satisfait aux exigences de l'hygiène et de la protection contre
-l'incendie;
-e) l'accueil et la prise en charge sont effectués durant toute l'année;
-f) la famille s'engage à ne pas recourir à du personnel pour les tâches
-éducatives.
+l'incendie;7
+e) l'accueil et la prise en charge sont effectués durant toute l'année;7
+
+850.400
+- 15 f) l'enfant placé bénéficie de soins, d'une éducation et d'une formation
+adéquates;7
+g) le bien-être des autres enfants vivant dans la famille est sauvegardé;7
+h) la famille s'engage à ne pas recourir à du personnel pour les tâches
+éducatives.7
 3
-L'autorisation d'accueil peut contenir d'autres conditions.
+Dans ce but le Service exige notamment les documents suivants des familles
+d'accueil:7
+a) un certificat médical;7
+b) un extrait du casier judiciaire, y compris les autres personnes majeures
+vivant dans leur ménage;7
+c) la dernière taxation d'impôt;7
+d) une autorisation écrite de prise de renseignements auprès de personnes,
+autorités et services susceptibles de fournir des informations utiles à
+l'examen des conditions précités.7
 4
 Les familles d'accueil professionnelles sont soumises à la surveillance du
 Service.
@@ -795,9 +890,7 @@ Familles d'accueil
 1
 Le tarif mensuel et journalier du placement d'un enfant dans une famille
 d'accueil autorisée par le Service est fixé par une décision du Conseil d'Etat
-
-850.400
-- 14 publiée au Bulletin officiel.
+publiée au Bulletin officiel.
 2
 Les frais de placement correspondant aux frais d'hébergement ainsi qu'au
 budget personnel sont supportés en premier lieu par l'enfant ou par ses
@@ -814,6 +907,26 @@ Les frais de placement correspondant aux frais d'hébergement ainsi qu'au
 budget personnel sont supportés en premier lieu par l'enfant ou par ses
 parents, à défaut ces montants sont pris en charge par les corporations
 responsables selon l'art. 17 de la loi sur l'intégration et l'aide sociale.
+
+850.400
+- 16 Art. 55 bis
+
+7
+
+Familles d'accueil hors-canton
+
+1
+
+Le financement des placements autorisés par le Service est pris en charge par
+le canton.7
+2
+Les frais de placement correspondant à une participation aux frais
+d'hébergement ainsi qu'au budget personnel sont supportés en premier lieu par
+l'enfant ou ses parents, subsidiairement par les corporations responsables
+selon les dispositions cantonales réglant l'intégration et l'aide sociale.7
+3
+Le montant à la charge de l'enfant ou de ses parents est fixé par un arrêté du
+Conseil d'Etat publié dans le Bulletin officiel.7
 Art. 56
 Budget personnel
 Le budget personnel d'un enfant placé est établi conformément aux directives
@@ -830,9 +943,10 @@ Par camp, il faut entendre tout séjour de plus de trois jours offert à des
 enfants valaisans.
 
 Section 1:
-Art. 58
 
 Autorisation
+
+Art. 58
 
 Procédure d'autorisation d'exploiter une colonie ou maison de
 vacances
@@ -850,15 +964,10 @@ formulaire de demande d'autorisation.
 2
 La structure doit notamment respecter les prescriptions en matière de police
 des constructions, du feu, d'hygiène, des denrées alimentaires.
-
-850.400
-- 15 Art. 59
-
-2
+Art. 59 2
+1
 
 Autorisation d'exploiter
-
-1
 
 L'autorisation d'exploiter ce type de structures d'accueil est délivrée par le
 Service.
@@ -866,8 +975,12 @@ Service.
 L'autorisation fixe en outre le nombre maximum d'enfants pouvant être
 accueillis en même temps et peut être délivrée à titre d'essai (autorisation
 provisoire), limitée dans le temps ou assortie de conditions.
+
+850.400
 3
-La durée de validité de l'autorisation est de quatre ans.
+
+- 17 La durée de validité de l'autorisation est de quatre ans.
+
 Art. 60 2
 
 Renouvellement de l'autorisation
@@ -907,9 +1020,10 @@ plus que le plus âgé des participants.
 L'aide-moniteur doit être âgé de 16 ans révolus au moment du camp et
 devrait avoir au moins deux ans de plus que le plus âgé des participants.
 Art. 62 2
-1
 
 Nombre
+
+1
 
 Les responsables de l'organisation de séjours en colonies ou camps de
 vacances ont l'obligation de veiller à ce que les mineurs accueillis bénéficient
@@ -925,9 +1039,7 @@ soient couverts par des moniteurs et 1/3 couverts par des aide-moniteurs.
 4
 L'effectif des accompagnants doit être suffisant par rapport au nombre de
 participants si ceux-ci ne sont plus en âge de scolarité obligatoire.
-
-850.400
-- 16 Art. 63
+Art. 63
 Rôle du responsable
 Le responsable doit notamment:
 a) garantir le bon déroulement du séjour en accord avec le projet
@@ -935,7 +1047,9 @@ pédagogique;
 b) coordonner l'ensemble des activités et des tâches de l'équipe d'animation;
 c) garantir l'intégrité, la dignité et la sécurité des participants en toutes
 circonstances;
-d) veiller à ce qu'un membre de l'équipe soit chargé d'assurer les premiers
+
+850.400
+- 18 d) veiller à ce qu'un membre de l'équipe soit chargé d'assurer les premiers
 soins en cas de maladie bénigne ou d'accident de faible gravité.
 Art. 64 2
 
@@ -960,11 +1074,10 @@ Art. 65 2
 Abrogé
 
 Section 3:
-Art. 66
 
 Aménagement technique et sécurité
 
-2
+Art. 66 2
 
 Locaux servant au repos dans les colonies et les maisons de
 vacances
@@ -991,16 +1104,16 @@ a) un lavabo ou un robinet installé sur un bassin pour quatre enfants;
 b) un WC pour huit enfants (au minimum deux en cas de mixité);
 c) une douche pour dix enfants; la possibilité doit exister de se doucher
 individuellement.
-
-850.400
-- 17 Art. 68
+Art. 68
 Réfectoires, salles à manger, salles de jeux et de bricolage
 1
 L'établissement doit disposer d'un réfectoire et/ou de locaux communs tels
 qu'une salle de jeux ou de bricolage.
 2
 Ces locaux doivent jouir d'un bon éclairage naturel.
-Art. 69
+
+850.400
+- 19 Art. 69
 Installations techniques
 1
 L'établissement doit être desservi par l'électricité et le téléphone et alimenté
@@ -1048,9 +1161,6 @@ Réserve
 Sont réservées les dispositions cantonales et communales de la construction et
 celles relatives à l'évacuation des eaux usées.
 
-850.400
-- 18 -
-
 Section 4:
 
 Charte de qualité
@@ -1061,13 +1171,15 @@ Le Département contribue à l'élaboration d'une charte de qualité en
 collaboration avec les différentes organisations actives dans l'organisation de
 camps dans un délai de deux ans dès la mise en vigueur de la présente
 ordonnance.
-2
-Cette charte vise à garantir la sécurité physique et psychologique des
+
+850.400
+- 20 Cette charte vise à garantir la sécurité physique et psychologique des
 participants et la prise en compte de leurs besoins.
 3
 Les organisations répondant aux critères de cette charte peuvent obtenir une
 certification délivrée par le Département sur préavis de la commission pour la
 promotion et la protection de la jeunesse.
+2
 
 Chapitre 8: Homes et internats ne dispensant pas de prestations
 d'éducation spécialisée (art. 40 et ss LJe)
@@ -1109,11 +1221,8 @@ Service.
 L'autorisation fixe en outre le nombre maximum de pensionnaires et peut être
 délivrée à titre d'essai (autorisation provisoire), limitée dans le temps ou
 assortie de conditions.
-
-850.400
 3
-
-- 19 La durée de validité de l'autorisation est de cinq ans.
+La durée de validité de l'autorisation est de cinq ans.
 
 Section 2:
 
@@ -1124,10 +1233,13 @@ Nombre
 1
 Le nombre minimum de personnes en charge de l'encadrement doit être d'un
 adulte pour sept enfants en âge de scolarité obligatoire.
-2
-L'effectif du personnel d'encadrement doit être en nombre suffisant par
+
+850.400
+- 21 L'effectif du personnel d'encadrement doit être en nombre suffisant par
 rapport au nombre de pensionnaires dans les établissements accueillant des
 enfants ayant terminé leur scolarité obligatoire.
+2
+
 Art. 78
 Compétences exigées
 1
@@ -1172,9 +1284,7 @@ et/ou de locaux communs tels qu'une salle pour les loisirs (minimum 2 m2 par
 enfant).
 2
 Ces locaux devront jouir d'un bon éclairage naturel.
-
-850.400
-- 20 Art. 82
+Art. 82
 Prescriptions de sécurité
 1
 Le bâtiment ne peut en aucun cas être situé dans une zone menacée par des
@@ -1185,8 +1295,9 @@ législations relatives à la protection de l'environnement.
 Les portes doivent s'ouvrir vers l'extérieur et être protégées des
 accumulations de neige (les constructions antérieures à 1976 peuvent faire
 l'objet de dérogations sur ce point).
-3
-Les voies d'accès aux escaliers principaux doivent déboucher directement sur
+
+850.400
+- 22 Les voies d'accès aux escaliers principaux doivent déboucher directement sur
 l'extérieur et avoir une largeur minimale de 1,20 mètre.
 4
 Les sorties de secours sont dotées d'un dispositif anti-panique et clairement
@@ -1202,6 +1313,8 @@ automatique et de détecteurs de fumée.
 7
 Les circuits électriques doivent être contrôlés et conformes aux normes en
 vigueur.
+3
+
 Art. 83
 Réserve
 Sont réservés les règlements cantonaux et communaux de la construction et
@@ -1226,32 +1339,35 @@ requise. Demeurent réservés les cas d'urgence.
 Le Conseil d'Etat peut confier cette tâche à des organisations privées.
 
 Section 1:
+Art. 85
+
+7
 
 Institutions d'éducation spécialisée
-
-Art. 85
 Définition
+
 Par institution d'éducation spécialisée, il faut entendre tout établissement
 s'occupant d'enfants dont le développement ou le comportement social est
-gravement perturbé ou en danger de l'être, notamment:
+gravement perturbé ou en danger de l'être, notamment:7
+a) les établissements accueillant des enfants de 0 à 12 ans qui effectuent leur
+scolarité ou leur formation professionnelle à l'extérieur de l'institution;7
+b) les établissements (homes, foyers) accueillant des enfants dès 7 ans qui
+effectuent leur scolarité ou leur formation professionnelle à l'extérieur de
+l'institution;7
+c) les établissements accueillant des enfants dès 7 ans qui effectuent leur
+scolarité à l'intérieur de l'institution;7
 
 850.400
-- 21 a) les établissements (maisons d'enfants, homes, foyers) accueillant des
-enfants qui effectuent leur scolarité ou leur formation professionnelle à
-l'extérieur de l'institution;
-b) les établissements accueillant des enfants qui effectuent leur scolarité à
-l'intérieur de l'institution;
-c) les établissements accueillant des adolescents qui effectuent une
+- 23 d) les établissements accueillant des adolescents qui effectuent une
 orientation professionnelle, une préformation, une formation
 professionnelle ou qui proposent une période de mise au travail à
-l'intérieur de l'institution;
-d) les établissements spéciaux pour enfants, tels que:
-- les maisons de thérapie et les maisons de rééducation (au sens de l'art.
-93ter du CPS);
-- les maisons d'éducation au travail (art. 93bis et 100bis du CPS);
-- les centres de transition ou d'accueil d'urgence;
-- les centres de détention pour enfants;
-- les centres pour toxicomanes.
+l'intérieur de l'institution;7
+e) les établissements spéciaux pour enfants, tels que: 7
+- les maisons de thérapie et les maisons de rééducation (au sens du DPmin);7
+- les maisons d'éducation au travail (art. 61 et suivants du CPS);7
+- les centres de transition ou d'accueil d'urgence;7
+- les centres de détention pour enfants;7
+- les centres pour toxicomanes.7
 
 Section 2:
 
@@ -1290,13 +1406,14 @@ c) l'institution dépend d'une personne morale;
 d) l'organigramme du personnel éducatif, des maîtres socioprofessionnels,
 des enseignants spécialisés et des autres spécialistes s'occupant des enfants
 a été approuvé.
-
-850.400
-- 22 Art. 88
+Art. 88
 Retrait de l'autorisation
 L'autorisation peut en tout temps être retirée si l'institution ne remplit plus les
 conditions d'autorisation, selon la procédure prévue à l'art. 20 de l'Ordonnance
 fédérale réglant le placement d'enfants.
+
+850.400
+- 24 -
 
 Section 3:
 
@@ -1339,25 +1456,19 @@ l'intégration et l'aide sociale.
 2
 Le montant à la charge de l’enfant ou de ses parents est fixé par un arrêté du
 Conseil d’Etat publié dans le Bulletin officiel.4
-Art. 91
-
-Institutions d’éducation spécialisée hors canton reconnues par
+Art. 91 4,7 Institutions d’éducation spécialisée hors canton reconnues par
 l’Office fédéral de la justice
 1
 Lorsqu'un enfant est placé dans une institution d'éducation spécialisée hors
-canton reconnue par l'Office fédéral de la justice, les frais de placement
-correspondant à une participation aux frais d'hébergement ainsi qu'au budget
-personnel sont supportés en premier lieu par l'enfant ou ses parents,
-subsidiairement par les corporations responsables selon les dispositions
-cantonales réglant l'intégration et l'aide sociale
+canton reconnue par l'Office fédéral de la justice, les frais de placement sont
+pris en charge par le canton.7
 2
-Le montant à la charge de l’enfant ou de ses parents est fixé par un arrêté du
-Conseil d’Etat publié dans le Bulletin officiel.4
+Les frais de placement correspondant à une participation aux frais
+d'hébergement ainsi qu'au budget personnel sont supportés en premier lieu par
+l'enfant ou ses parents, subsidiairement par les corporations responsables
+selon les dispositions cantonales réglant l'intégration et l'aide sociale. 4, 7
 3
 Abrogé4
-
-850.400
-- 23 -
 
 Section 5:
 
@@ -1367,7 +1478,9 @@ Art. 92
 1
 La prise en charge éducative d'un enfant (PCE) après sa sortie d'une
 institution d'éducation spécialisée est réglée par une directive du Service. Les
-demandes pour cette prestation sont soumises à l'approbation du Service et de
+
+850.400
+- 25 demandes pour cette prestation sont soumises à l'approbation du Service et de
 la commune de domicile.
 2
 Les frais de prise en charge extérieure ainsi que le budget personnel sont
@@ -1385,10 +1498,10 @@ Modalités de participation du canton aux frais
 d'exploitation et de construction des institutions
 d'éducation spécialisée (art. 47 LJe)
 
-Art. 93
+Art. 93 5, 7
 
-Contribution aux frais d'exploitation des institutions d'éducation
-spécialisée reconnues
+Contribution aux frais d'exploitation des institutions
+d'éducation spécialisée reconnues
 1
 L’Etat participe aux frais d’exploitation par une subvention pouvant atteindre
 au maximum 75 pour cent des charges d’exploitation reconnues du nombre de
@@ -1396,13 +1509,32 @@ journées concernant les enfants placés qui sont domiciliés en Valais. Cette
 subvention ne peut cependant pas excéder 100 pour cent du coût des
 prestations reconnues.5
 2
-Pour le calcul du subventionnement, il est tenu compte des capacités
-d'autofinancement des institutions.
+Abrogé7
 3
 Le Conseil d'Etat peut passer un contrat de prestations avec les institutions
 d'éducation spécialisée. Ce dernier prévoit notamment les prestations à
 fournir, l'introduction de standards de qualité, le personnel nécessaire et le
 montant de l'enveloppe budgétaire à disposition.
+Art. 93bis 7
+
+Contribution aux frais d'exploitation des institu- tions
+d'éducation spécialisée reconnues unique- ment par le canton
+1
+L'Etat prend en charge mensuellement les frais d'exploitation par un montant
+forfaitaire à la journée par enfant. Ce montant est fixé par un arrêté du Conseil
+d'Etat publié dans le Bulletin officiel.7
+2
+Les frais de placement correspondant à une participation aux frais
+d'hébergement ainsi qu'au budget personnel sont supportés en premier lieu par
+l'enfant ou ses parents, subsidiairement par les corporations responsables
+selon les dispositions cantonales réglant l'intégration et l'aide sociale.7
+3
+Le montant à la charge de l'enfant ou de ses parents est fixé par un arrêté du
+Conseil d'Etat publié dans le Bulletin officiel.7
+4
+Le Conseil d'Etat peut passer un contrat de prestations avec les institutions
+d'éducation spécialisée. Ce dernier prévoit notamment les prestations à
+fournir, l'introduction de standards de qualité et le personnel nécessaire.7
 Art. 94
 
 Conditions pour l'octroi d'un subventionnement aux frais
@@ -1410,7 +1542,9 @@ d'exploitation
 1
 Les institutions d'éducation spécialisée ayant droit à une subvention
 d'exploitation doivent présenter leur budget au Service, ce qui fait office de
-demande.
+
+850.400
+- 26 demande.
 2
 Des acomptes peuvent être accordés sur la base du budget approuvé par le
 Département.
@@ -1421,13 +1555,15 @@ de l'organe de contrôle.
 4
 Tout versement de subvention est suspendu jusqu'à l'approbation de ces
 documents par le Département.
-
-850.400
-- 24 Art. 95
+Art. 95
 
 Subvention d'investissement des institutions d'éducation
-spécialisée reconnues
+spécialisée
+reconnues par le canton et l'Office fédéral de la justice
+7
+
 1
+
 L'Etat peut contribuer aux frais de construction, d'agrandissement et de
 rénovation des établissements mentionnés à l'article 85 par une subvention
 d'investissement allant de 10 pour cent à 55 pour cent de la dépense admise.
@@ -1473,9 +1609,12 @@ En cas d'aliénation, le Conseil d'Etat peut renoncer à tout ou partie de la
 restitution lorsque l'acquéreur est un organisme de droit privé ou de droit
 public visant des buts d'éducation spécialisée et qu'il remplit les conditions
 donnant droit à la subvention et assume toutes les obligations du destinataire.
-5
-Le destinataire de la subvention doit informer sans tarder et par écrit le
+
+850.400
+- 27 Le destinataire de la subvention doit informer sans tarder et par écrit le
 Conseil d'Etat de toute désaffectation ou aliénation.
+5
+
 Art. 98
 Plan comptable et contrôle administratif
 1
@@ -1484,9 +1623,6 @@ comptable agréé par le Département.
 2
 Le Département a en tout temps un droit de regard dans l'exploitation, les
 livres, les justificatifs et les dossiers des institutions bénéficiaires.
-
-850.400
-- 25 -
 
 Section 7:
 
@@ -1541,7 +1677,9 @@ ou de l'autorité de placement.
 2
 Sont notamment considérés comme éléments constitutifs d'une infraction
 disciplinaire:
-a) la violence physique, sexuelle ou verbale contre le personnel, d'autres
+
+850.400
+- 28 a) la violence physique, sexuelle ou verbale contre le personnel, d'autres
 résidents ou des tiers présents au sein de l’institution;
 b) le commerce d'alcool ou de stupéfiants, leur possession et leur
 consommation ainsi que l'usage abusif de médicaments;
@@ -1551,9 +1689,7 @@ e) la perturbation du programme éducatif, du travail ou des cours;
 f) l'utilisation abusive d'appareils électroniques de communication ou de
 divertissement, de logiciels et d'équipement informatique;
 g) la possession d'objets interdits;
-
-850.400
-- 26 h) tout autre acte tombant sur le coup de la loi pénale.
+h) tout autre acte tombant sur le coup de la loi pénale.
 3
 Les institutions peuvent prévoir d'autres éléments constitutifs d'infractions
 disciplinaires dans leur règlement, approuvé par l'autorité de surveillance.
@@ -1601,8 +1737,9 @@ Art. 98d 5 Organe compétent et quotité de la sanction
 
 Les sanctions disciplinaires sont prononcées par écrit par la direction de
 l'institution qui veille à ce que le sens en soit explicité à son destinataire.
-2
-Les sanctions disciplinaires sont prononcées par le service compétent chargé
+
+850.400
+- 29 Les sanctions disciplinaires sont prononcées par le service compétent chargé
 de surveillance de l’institution lorsque la direction est concernée par
 l'infraction.
 3
@@ -1612,13 +1749,12 @@ sanction disciplinaire, sauf en situation de péril en la demeure.
 La sanction disciplinaire est fixée notamment en fonction de l'importance de
 la faute ou de l'infraction, de la mise en danger de l'ordre et de la sécurité de
 l'institution.
-
-850.400
-- 27 Il est également tenu compte de la situation personnelle du mineur et de
+5
+Il est également tenu compte de la situation personnelle du mineur et de
 l'effet de la sanction sur son évolution.
 6
 La tentative, l'incitation et la complicité peuvent être sanctionnées.
-5
+2
 
 Art. 98e 5 Modalités de création d’une chambre d’isolement
 1
@@ -1663,8 +1799,9 @@ c) fouille corporelle superficielle avec déshabillage lorsque la situation
 l’impose;
 d) fouille corporelle invasive;
 e) examen corporel (haleine, analyse du sang, urine, etc.).
-2
-La fouille corporelle superficielle sans déshabillage est effectuée par une
+
+850.400
+- 30 La fouille corporelle superficielle sans déshabillage est effectuée par une
 personne du même sexe.
 3
 La fouille corporelle superficielle avec déshabillage est effectuée par une
@@ -1673,11 +1810,9 @@ personne du même sexe, en présence d'une tierce personne du même sexe.
 La fouille corporelle invasive ne peut pas être effectuée par le personnel de
 l’institution, mais doit être exécutée par du personnel médical et/ou dûment
 formé à cet effet.
+2
 
-850.400
-- 28 5
-
-Art. 98h Moyens de contrainte
+Art. 98h 5 Moyens de contrainte
 La direction de l'institution ou le personnel désigné par ses soins peut recourir
 à des moyens de contrainte physique en cas de risque immédiat pour le
 mineur, pour des tiers ou pour des objets ainsi que dans les cas de fugue ou de
@@ -1728,16 +1863,16 @@ spécialisée est l'Office éducatif itinérant (ci-après OEI).
 3
 Le Département peut passer une convention ou un contrat de prestation avec
 une association privée susceptible de fournir ce type de prestation.
-Art. 101 Formation
+
+850.400
+- 31 Art. 101 Formation
 1
 Pour être autorisé à fournir des prestations d'éducation précoce spécialisée, le
 praticien doit remplir les conditions suivantes:
 a) être porteur soit d'un diplôme en pédagogie spécialisée ou en pédagogie
 curative, soit d'un titre attestant d'une formation jugée équivalente par le
 Département;
-
-850.400
-- 29 b) avoir acquis (ou s'engager à le faire) une formation complémentaire pour
+b) avoir acquis (ou s'engager à le faire) une formation complémentaire pour
 pédagogue en éducation précoce spécialisée.
 2
 Le praticien en éducation précoce spécialisée a l'obligation de se tenir au
@@ -1779,6 +1914,9 @@ faits au juge d'instruction pénale.
 3
 L'article 54 de la loi en faveur de la jeunesse s'applique.
 
+850.400
+- 32 -
+
 Section 2:
 
 Financement
@@ -1791,9 +1929,7 @@ Art. 107 Mesures non prises en charge par l'Assurance invalidité.
 1
 Lorsque la prise en charge financière de la prestation d'éducation précoce
 spécialisée n'est pas assumée par l'Assurance invalidité (enfants étrangers en
-
-850.400
-- 30 voie d'adoption, handicap non reconnu, etc.) celle-ci peut être prise en charge
+voie d'adoption, handicap non reconnu, etc.) celle-ci peut être prise en charge
 par le service public dans les limites de ses disponibilités budgétaires. Lorsque
 la mesure est confiée par le Service à une association privée, le tarif de
 l'Assurance invalidité est appliqué.
@@ -1836,7 +1972,9 @@ Art. 111 Personnel d'encadrement (art. 61 à 65)
 1
 Les prescriptions concernant le personnel d'encadrement pour ce qui
 concerne leur âge, leur nombre et leur rôle entrent en vigueur au 1er janvier
-2002.
+
+850.400
+- 33 2002.
 2
 L'obligation pour les personnes responsables de l'encadrement des enfants
 ainsi que les aides-moniteurs d'être au bénéfice d'une formation spécifique de
@@ -1848,9 +1986,7 @@ Placement de mineurs hors canton dans des institutions
 d'éducation spécialisées reconnues (art. 91)
 La nouvelle répartition des frais de placement concernant des mineurs placés
 dans des institutions reconnues hors canton prend effet au 1er janvier 2002.
-
-850.400
-- 31 Art. 113 Abrogation
+Art. 113 Abrogation
 Toutes dispositions contraires à la présente ordonnance sont abrogées,
 notamment:
 a) le règlement du 27 septembre 1972 concernant la surveillance des enfants
@@ -1862,12 +1998,16 @@ c) lettre a de l'article 27, l'alinéa 1 de l'article 28, l'article 29 du règle
 d'exécution de la loi sur l'enseignement spécialisé du 25 février 1987.
 Art. 114 Exécution
 L'exécution de la présente ordonnance est confiée au Département.
-Art. 115 Publication et entrée en vigueur
-La présente ordonnance sera publiée au Bulletin officiel et entre en vigueur en
-même temps que la loi.
-Ainsi adopté en Conseil d'Etat à Sion, le 9 mai 2001.
-Le président du Conseil d'Etat: Wilhelm Schnyder
-Le chancelier d'Etat: Henri v. Roten
+Art. 115
+
+Publication et entrée en vigueur
+
+La présente ordonnance est publiée dans le Bulletin officiel et entre en vigueur
+le 1er janvier 20157
+Ainsi adopté en Conseil d'Etat, à Sion, le 14 janvier 2015.
+Le président du Conseil d'Etat: Jean-Michel Cina
+Le chancelier d'Etat: Philipp Spörri
+
 Intitulé et modifications
 1
 
@@ -1884,8 +2024,6 @@ Modification du 21.12.2011
 Modification du 21.11.2012
 6
 Modification du 16 avril 2014
-
-Powered by TCPDF (www.tcpdf.org)
 
 Publication
 RO/VS 2001, 331
@@ -1907,3 +2045,14 @@ BO No 17/2014
 1.01.2012
 1.01.2013
 01.01.14
+
+850.400
+- 34 7
+
+Powered by TCPDF (www.tcpdf.org)
+
+Modification du 14 janvier 2015
+
+BO No 4/2015
+
+01.01.2015
