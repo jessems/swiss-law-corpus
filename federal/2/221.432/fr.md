@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/812"
 title: "Ordonnance du 21 novembre 2012 sur les normes comptables reconnues (ONCR)"
 short: "ONCR"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/812/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-812-20130101-fr-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/812/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-812-20150101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les normes comptables reconnues
 221.432
 
 (ONCR)
-du 21 novembre 2012 (Etat le 1er janvier 2013)
+du 21 novembre 2012 (Etat le 1er janvier 2015)
 
 Le Conseil fédéral suisse,
 vu l’art. 962a, al. 5, du code des obligations (CO)1,
@@ -24,6 +24,7 @@ vu l’art. 6b, al. 1 et 2, de la loi fédérale du 8 novembre 1934 sur les banq
 l’art. 16, al. 2, de la loi fédérale du 24 mars 1995 sur les bourses3
 et l’art. 87 de la loi fédérale du 23 juin 2006 sur les placements collectifs4,
 arrête:
+
 Art. 1
 
 Normes comptables reconnues
@@ -88,15 +89,14 @@ Prescriptions de la FINMA en matière d’établissement des comptes
 
 1 Les prescriptions en matière d’établissement des comptes pour les banques et les
 
-négociants en valeurs mobilières (art. 28 de l’O du 17 mai 1972 sur les banques et
-les caisses d’épargne9) de l’Autorité fédérale de surveillance des marchés financiers
-(FINMA) équivalent à une norme comptable reconnue pour les banques conformément à la loi du 8 novembre 1934 sur les banques et pour les négociants en valeurs
-mobilières conformément à la loi du 24 mars 1995 sur les bourses.
+négociants en valeurs mobilières (art. 25 à 42 de l’O du 30 avril 2014 sur les banques9) de l’Autorité fédérale de surveillance des marchés financiers (FINMA) équivalent à une norme comptable reconnue pour les banques conformément à la loi du
+8 novembre 1934 sur les banques et pour les négociants en valeurs mobilières
+conformément à la loi du 24 mars 1995 sur les bourses.10
 2 Les prescriptions de la FINMA en matière de placements collectifs de capitaux
 
 (art. 91 LPCC) équivalent à une norme comptable reconnue pour les placements
 collectifs de capitaux au sens de la loi fédérale du 23 juin 2006 sur les placements
-collectifs de capitaux (LPCC)10.
+collectifs de capitaux (LPCC)11.
 Art. 3
 
 Modification du droit en vigueur
@@ -110,22 +110,25 @@ La présente ordonnance entre en vigueur le 1er janvier 2013.
 
 9
 10
+11
 
 2
 
 RS 952.02
+Nouvelle teneur selon le ch. 1 de l’annexe 2 à l’O du 30 avr. 2014 sur les banques, en
+vigueur depuis le 1er janv. 2015 (RO 2014 1269).
 RS 951.31
 
-Normes comptables reconnues
+Normes comptables reconnues. O
 
 221.432
 Annexe
 (art. 3)
 
 Modification du droit en vigueur
-…11
+…12
 
-11
+12
 
 La mod. peut être consultée au RO 2012 6709.
 
