@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "185"
 title: "Finanzausgleichsgesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/11230/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/11238/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2942"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 1
 
 Finanzausgleichsgesetz (FAG)
-Vom 25. Juni 2009 (Stand 1. Januar 2013)
+Vom 25. Juni 2009 (Stand 1. Januar 2015)
 
 Der Landrat des Kantons Basel-Landschaft,
 gestützt auf § 135 der Kantonsverfassung vom 17. Mai 19841),
@@ -214,9 +214,9 @@ Er orientiert sich dabei an empirischen Grenz- oder Durchschnittskosten.
 
 GS 36.1176
 
-185
-
 5
+
+185
 
 § 15
 Kumulierte Sonderlasten
@@ -229,21 +229,27 @@ Absatz 3.
 3
 Die Summe der auszurichtenden Beiträge beträgt 20% der Summe der gemäss den §§ 11-14 berechneten Abgeltungen. Die für diese Abgeltungen auszurichtenden Beiträge werden anteilsmässig vermindert.
 
-4 Kompensationsleistung *
+4 Kompensationsleistungen *
 § 15a * Leistung der Einwohnergemeinden
 1
-Zur Kompensation von Aufgabenverschiebungen leisten die Einwohnergemeinden dem Kanton
-a.
-im Jahr 2011 5'586'250 Fr.,
-*
-b.
-im Jahr 2012 13'407'000 Fr.,
-c. * in den folgenden Jahren je 7'550'000 Franken.
+Zur Kompensation der Aufgabenverschiebungen «Realschulbautenübernahme» und «Kindes- und Erwachsenenschutzbehörde» leisten die Einwohnergemeinden dem Kanton jährlich 7'550'000 Franken. *
+a. * …
+b. * …
+c. * …
 1bis
-Zur Korrektur der Kompensationszahlungen 2011 und 2012 erstattet der
-Kanton den Einwohnergemeinden insgesamt 6'300'000 Franken zurück. *
+…*
 2
 Der einzelne Gemeindeanteil richtet sich nach der Einwohnerzahl.
+§ 15b * Leistung des Kantons, Primarschule
+1
+Zur Kompensation der Aufgabenverschiebung «6. Primarschuljahr» leistet der
+Kanton den Einwohnergemeinden:
+a.
+im Jahr 2015 14'537'500 Franken,
+b.
+in den folgenden Jahren jährlich 34'890'000 Franken.
+2
+Der Anteil einer Einwohnergemeinde richtet sich nach deren Anzahl Primarschülerinnen und -schüler.
 
 5 Schlussbestimmungen
 § 16
@@ -251,21 +257,8 @@ Der einzelne Gemeindeanteil richtet sich nach der Einwohnerzahl.
 1
 Das Gesetz vom 18. April 1985 1) zur Förderung des öffentlichen Verkehrs
 wird wie folgt geändert: ...2)
-§ 17
-Änderung des Ergänzungsleistungsgesetzes
-1
-Das Ergänzungsleistungsgesetz vom 15. Februar 1973 3) zur AHV und zur IV
-wird wie folgt geändert: ...4)
-
-1)
-2)
-3)
-4)
-
-GS 29.89, SGS 480
-GS 36.1180
-GS 25.130, SGS 833
-GS 36.1180
+1) GS 29.89, SGS 480
+2) GS 36.1180
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -275,22 +268,35 @@ GS 36.1176
 
 6
 
+§ 17
+Änderung des Ergänzungsleistungsgesetzes
+1
+Das Ergänzungsleistungsgesetz vom 15. Februar 1973 1) zur AHV und zur IV
+wird wie folgt geändert: ...2)
 § 18
 Änderung des Sozialhilfegesetzes
 1
-Das Gesetz vom 21. Juni 2001 1) über die Sozial-, die Jugend- und die Behindertenhilfe (Sozialhilfegesetz, SHG) wird wie folgt geändert: ...2)
+Das Gesetz vom 21. Juni 2001 3) über die Sozial-, die Jugend- und die Behindertenhilfe (Sozialhilfegesetz, SHG) wird wie folgt geändert: ...4)
 § 19
 Aufhebung bisherigen Rechts
 1
-Das Finanzausgleichsgesetz vom 5. Juni 20033) wird aufgehoben.
+Das Finanzausgleichsgesetz vom 5. Juni 20035) wird aufgehoben.
 § 20
 Inkrafttreten
 1
 Dieses Gesetz tritt am 1. Januar 2010 in Kraft.
 
-1) GS 34.143, SGS 850
-2) GS 36.1180
-3) GS 34.1130, SGS 185
+1)
+2)
+3)
+4)
+5)
+
+GS 25.130, SGS 833
+GS 36.1180
+GS 34.143, SGS 850
+GS 36.1180
+GS 34.1130, SGS 185
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -391,6 +397,86 @@ eingefügt
 
 GS 38.228
 
+18.09.2014
+
+01.01.2015
+
+Titel 4
+
+geändert
+
+GS 2014.119
+
+18.09.2014
+
+01.01.2015
+
+§ 15a Abs. 1
+
+geändert
+
+GS 2014.119
+
+18.09.2014
+
+01.01.2015
+
+§ 15a Abs. 1, lit. a.
+
+aufgehoben
+
+GS 2014.119
+
+18.09.2014
+
+01.01.2015
+
+§ 15a Abs. 1, lit. b.
+
+aufgehoben
+
+GS 2014.119
+
+18.09.2014
+
+01.01.2015
+
+§ 15a Abs. 1, lit. c.
+
+aufgehoben
+
+GS 2014.119
+
+18.09.2014
+
+01.01.2015
+
+§ 15a Abs. 1bis
+
+aufgehoben
+
+GS 2014.119
+
+18.09.2014
+
+01.01.2015
+
+§ 15b
+
+eingefügt
+
+GS 2014.119
+
+18.09.2014
+
+01.01.2015
+
+Anhang 1
+
+Name und Inhalt geändert
+
+GS 2014.119
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.1176
@@ -450,6 +536,16 @@ eingefügt
 
 GS 37.509
 
+Titel 4
+
+18.09.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.119
+
 § 15a
 
 10.02.2011
@@ -459,6 +555,26 @@ GS 37.509
 eingefügt
 
 GS 37.509
+
+§ 15a Abs. 1
+
+18.09.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.119
+
+§ 15a Abs. 1, lit. a.
+
+18.09.2014
+
+01.01.2015
+
+aufgehoben
+
+GS 2014.119
 
 § 15a Abs. 1, lit. b.
 
@@ -470,6 +586,16 @@ geändert
 
 wg. GS 37.893
 
+§ 15a Abs. 1, lit. b.
+
+18.09.2014
+
+01.01.2015
+
+aufgehoben
+
+GS 2014.119
+
 § 15a Abs. 1, lit. c.
 
 30.05.2013
@@ -480,6 +606,16 @@ geändert
 
 GS 38.228
 
+§ 15a Abs. 1, lit. c.
+
+18.09.2014
+
+01.01.2015
+
+aufgehoben
+
+GS 2014.119
+
 § 15a Abs. 1bis
 
 30.05.2013
@@ -489,6 +625,36 @@ GS 38.228
 eingefügt
 
 GS 38.228
+
+§ 15a Abs. 1bis
+
+18.09.2014
+
+01.01.2015
+
+aufgehoben
+
+GS 2014.119
+
+§ 15b
+
+18.09.2014
+
+01.01.2015
+
+eingefügt
+
+GS 2014.119
+
+Anhang 1
+
+18.09.2014
+
+01.01.2015
+
+Name und Inhalt geändert
+
+GS 2014.119
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -523,6 +689,14 @@ GS-Nr.
 In Kraft seit
 
 Bemerkungen
+
+18.09.2014
+
+2014.119
+
+01.01.2015
+
+LRV 2014/089
 
 30.05.2013
 
