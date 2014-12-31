@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/172"
 title: "Verordnung vom 9. März 2007 über Frequenzmanagement und Funkkonzessionen (FKV)"
 short: "FKV"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/172/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-172-20130101-de-pdf-a.pdf"
+version: "2015-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/172/20150101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-172-20150101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über Frequenzmanagement und Funkkonzessionen
 (FKV)
-vom 9. März 2007 (Stand am 1. Januar 2013)
+vom 9. März 2007 (Stand am 1. Januar 2015)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 13a Absatz 3, 22 Absatz 3, 24 Absätze 1bis und 2,
@@ -60,7 +60,8 @@ Als Störung im Sinne dieser Verordnung gilt die Auswirkung einer durch eine
 Aussendung, Ausstrahlung oder Induktion entstehenden unerwünschten Energie auf
 den Empfang in einem Funksystem. Diese Auswirkung macht sich bemerkbar durch
 Verschlechterung der Übertragungsgüte oder durch Entstellung oder Verlust von
-
+Nachrichteninhalt, welcher bei Fehlen dieser unerwünschten Energie verfügbar
+wäre.
 AS 2007 1005
 1
 SR 784.10
@@ -75,9 +76,6 @@ Fassung gemäss Ziff I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
 784.102.1
 
 Fernmeldeverkehr
-
-Nachrichteninhalt, welcher bei Fehlen dieser unerwünschten Energie verfügbar
-wäre.
 
 2. Kapitel: Frequenzverwaltung
 Art. 3
@@ -125,6 +123,7 @@ Nutzerinnen und Nutzern zu.
 
 militärisch und zivil gemeinsam zugewiesenen Frequenzbändern teilt das
 BAKOM in Absprache mit der zuständigen militärischen Stelle auf der Basis des
+Frequenzzuweisungsplans und der Frequenzverteilungspläne die einzelnen Frequenzen den zivilen Nutzerinnen und Nutzern zu.
 
 4
 5
@@ -140,10 +139,9 @@ Fassung gemäss Ziff I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
 
 Frequenzmanagement und Funkkonzessionen. V
 
-784.102.1
-
-Frequenzzuweisungsplans und der Frequenzverteilungspläne die einzelnen Frequenzen den zivilen Nutzerinnen und Nutzern zu.
 Art. 67
+
+784.102.1
 
 Frequenzklassen
 
@@ -191,15 +189,19 @@ f.10 mit Fernmeldeendeinrichtungen für die Benützung von Fernmeldediensten;
 g.11 mit Funkanlagen, die unter der Kontrolle eines Netzes auf konzessionierten
 Frequenzen senden, mit Ausnahme von Frequenznutzungen im Direct Mode
 (DMO).
+
 7
 8
 9
 10
 11
 
-Fassung gemäss Ziff. I der V vom 7. Dez. 2007 (AS 2007 7085).
-Fassung gemäss Ziff. I der V vom 7. Dez. 2007 (AS 2007 7085).
-Fassung gemäss Ziff. I der V vom 7. Dez. 2007 (AS 2007 7085).
+Fassung gemäss Ziff. I der V vom 7. Dez. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 7085).
+Fassung gemäss Ziff. I der V vom 7. Dez. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 7085).
+Fassung gemäss Ziff. I der V vom 7. Dez. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 7085).
 Fassung gemäss Ziff I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 5841).
 Eingefügt durch Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013
@@ -211,11 +213,9 @@ Eingefügt durch Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013
 
 Fernmeldeverkehr
 
-2 Das
+2 Das BAKOM erlässt die technischen und administrativen Vorschriften. Es be-
 
-BAKOM erlässt die technischen und administrativen Vorschriften. Es
-bestimmt insbesondere die von der Konzessionspflicht ausgenommenen Frequenzbereiche.12
-
+stimmt insbesondere die von der Konzessionspflicht ausgenommenen Frequenzbereiche.12
 Art. 9
 
 Kontrolle zur Abklärung der Konzessionspflicht
@@ -256,8 +256,7 @@ stellen-Anforderungen nach Artikel 3 Absatz 1 der Verordnung vom 14. Juni 200216
 über Fernmeldeanlagen erstellt und betrieben werden.
 2 Programmierbare Funkanlagen dürfen nur für diejenigen Frequenzen programmiert
 
-werden, die in der Konzession beschrieben oder deren Gebrauch von der Konzessionspflicht ausgenommen sind. Alle programmierten Frequenzen gelten als benutzte
-Frequenzen.
+werden, die in der Konzession beschrieben oder deren Gebrauch von der Konzessi-
 
 12
 13
@@ -267,19 +266,23 @@ Frequenzen.
 
 4
 
-Fassung gemäss Ziff. I der V vom 7. Dez. 2007 (AS 2007 7085).
+Fassung gemäss Ziff. I der V vom 7. Dez. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 7085).
 Fassung gemäss Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013
 (AS 2012 6569).
 Fassung gemäss Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013
 (AS 2012 6569).
-Eingefügt durch Ziff. I der V vom 16. April 2008 (AS 2008 1913).
+Eingefügt durch Ziff. I der V vom 16. April 2008, in Kraft seit 15. Mai 2008
+(AS 2008 1913).
 SR 784.101.2
 
 Frequenzmanagement und Funkkonzessionen. V
 
-Art. 11
-
 784.102.1
+
+onspflicht ausgenommen sind. Alle programmierten Frequenzen gelten als benutzte
+Frequenzen.
+Art. 11
 
 Benützung von Funkanlagen
 
@@ -299,13 +302,11 @@ Konzessionärinnen ohne Kundenbeziehung im Fernmeldebereich.18
 
 a.
 
-natürlichen Personen, die für die Konzessionärin arbeiten oder von ihr
-beauftragt werden;
+natürlichen Personen, die für die Konzessionärin arbeiten oder von ihr beauftragt werden;
 
 b.
 
-Personen, die mit der Konzessionärin eine einfache Gesellschaft bilden,
-soweit die Nutzung der Verfolgung des Zwecks der Gesellschaft dient;
+Personen, die mit der Konzessionärin eine einfache Gesellschaft bilden, soweit die Nutzung der Verfolgung des Zwecks der Gesellschaft dient;
 
 c.
 
@@ -327,17 +328,13 @@ Störungen des Fernmeldeverkehrs oder des Rundfunks
 
 1 Das BAKOM versucht auf Verlangen, die Ursache einer Störung zu ermitteln.
 2 Das BAKOM entscheidet über die zu ergreifenden Massnahmen, um die Störung
-zu beheben, und erhebt eine Gebühr für die entstandenen Ermittlungskosten.21
-3 Entspricht die gestörte Anlage nicht dem Stand der Technik, so muss die Betreibe-
+zu beheben, sowie gegebenenfalls über die Verteilung der Kosten dieser Massnahmen.21
 
-rin oder der Betreiber der gestörten Anlage die erforderlichen Massnahmen selbst
-ergreifen.22
 17
 18
 19
 20
 21
-22
 
 Fassung gemäss Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013
 (AS 2012 6569).
@@ -346,10 +343,8 @@ Fassung gemäss Ziff I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
 Fassung gemäss Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013
 (AS 2012 6569).
 SR 0.784.403.1
-Fassung gemäss Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013
-(AS 2012 6569).
-Fassung gemäss Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013
-(AS 2012 6569).
+Fassung gemäss Ziff. I der V vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 4171).
 
 5
 
@@ -357,10 +352,30 @@ Fassung gemäss Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013
 
 Fernmeldeverkehr
 
+2bis Die Betreiberin oder der Betreiber der gestörten Fernmeldeanlage muss die
+erforderlichen Massnahmen selbst ergreifen, wenn diese:
+
+a.
+
+nicht dem Stand der Technik entspricht;
+
+b.
+
+nicht gemäss den Anweisungen des Herstellers und den anerkannten Regeln
+der Technik in Betrieb genommen wurde; oder
+
+c.
+
+im Widerspruch zu den geltenden Vorschriften benutzt worden ist.22
+
+3 Das BAKOM erhebt bei der Betreiberin oder beim Betreiber der gestörten oder
+
+störenden Fernmeldeanlage eine Gebühr für die entstandenen Ermittlungskosten,
+wenn die Ursache der Störung in einer Tatsache nach Absatz 2bis liegt.23
 4 Betreiberinnen und Betreiber von Funkanlagen müssen dem BAKOM unentgelt-
 
 lich Zutritt zu den Anlagen gewähren und Auskunft erteilen.
-Art. 1423
+Art. 1424
 
 Meldepflicht für persönliche Notfunkbaken
 
@@ -387,9 +402,27 @@ in der von ihr bestimmten Form einreichen.
 
 und der Konzessionsvoraussetzungen und für den Inhalt der Konzession erforderlich
 sind. Sie bezeichnet auf Verlangen eine technisch verantwortliche Person.
+
+22
+23
+24
+
+6
+
+Eingefügt durch Ziff. I der V vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 4171).
+Fassung gemäss Ziff. I der V vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 4171).
+Fassung gemäss Ziff I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 5841).
+
+Frequenzmanagement und Funkkonzessionen. V
+
+784.102.1
+
 2bis Gesuchstellerinnen mit Sitz im Ausland müssen eine Korrespondenzadresse in
 der Schweiz bezeichnen, an welche insbesondere Mitteilungen, Vorladungen und
-Verfügungen rechtsgültig zugestellt werden können.24
+Verfügungen rechtsgültig zugestellt werden können.25
 3 Die Gesuchstellerin darf das Frequenzspektrum erst nutzen, wenn ihr die Konzes-
 
 sionsbehörde die Konzession erteilt hat.
@@ -405,21 +438,7 @@ Standort und Sendezeit, in einem funktechnischen Netzbeschrieb fest.
 3 Die Konzessionärin darf die Merkmale nur mit Bewilligung der Konzessions-
 
 behörde ändern.
-23
-24
-
-6
-
-Fassung gemäss Ziff I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 5841).
-Eingefügt durch Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013
-(AS 2012 6569).
-
-Frequenzmanagement und Funkkonzessionen. V
-
-Art. 1825
-
-784.102.1
+Art. 1826
 
 Entzug, Widerruf, Suspendierung, Auflagen
 
@@ -454,6 +473,20 @@ gern, wenn sich eine öffentliche Ausschreibung nach Artikel 24 Absatz 1 FMG nic
 rechtfertigt.
 2 Die Konzession kann eine automatische Verlängerung oder Erneuerung vorsehen.
 
+25
+26
+
+Eingefügt durch Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6569).
+Fassung gemäss Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6569).
+
+7
+
+784.102.1
+
+Fernmeldeverkehr
+
 2. Abschnitt: Ausschreibung von Funkkonzessionen
 Art. 20
 
@@ -477,18 +510,7 @@ bewerbs oder einer Auktion erfolgt. Der Auktion kann eine Vorselektion vorausgeh
 
 Hinblick auf eine Konzessionserteilung kann die Konzessionsbehörde zur
 Vorbereitung und Durchführung des Verfahrens sowie zur Auswertung der Angebote unabhängige Fachleute beiziehen.
-
-25
-
-Fassung gemäss Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013
-(AS 2012 6569).
-
-7
-
-784.102.1
 Art. 22
-
-Fernmeldeverkehr
 
 Konzessionserteilung mittels Kriterienwettbewerb
 
@@ -525,7 +547,15 @@ der Verwaltungsgebühren für die Ausschreibung und Erteilung der Konzession.
 2 Die Konzessionsbehörde kann von den Bewerberinnen Sicherheiten für die Zah-
 
 lung des gebotenen Preises verlangen. Der Zuschlagspreis ist unmittelbar nach der
-Konzessionserteilung in einem Mal zu entrichten. Eine Rückerstattung bei Einschränkung, Aussetzung, Widerruf oder Entzug der Konzession sowie bei vorzeitigem Verzicht auf die Konzession ist nicht möglich.
+Konzessionserteilung in einem Mal zu entrichten. Eine Rückerstattung bei Ein-
+
+8
+
+Frequenzmanagement und Funkkonzessionen. V
+
+784.102.1
+
+schränkung, Aussetzung, Widerruf oder Entzug der Konzession sowie bei vorzeitigem Verzicht auf die Konzession ist nicht möglich.
 3 Artikel 22 Absätze 3 und 4 gelten sinngemäss.
 
 Art. 24
@@ -537,12 +567,6 @@ Konzessionserteilung wesentliche Voraussetzungen, so kann die Konzessionsbehörd
 Bedingungen das Mindestgebot ändern oder das Verfahren anpassen, sistieren oder
 abbrechen.
 
-8
-
-Frequenzmanagement und Funkkonzessionen. V
-
-784.102.1
-
 3. Abschnitt:
 Funkkonzessionen für die Verbreitung von Radio- und
 Fernsehprogrammen
@@ -551,8 +575,7 @@ Art. 25
 Anwendungsbereich
 
 Die Bestimmungen dieses Abschnitts sind anwendbar auf Funkkonzessionen, die
-ganz oder teilweise für die Verbreitung von Radio- und Fernsehprogrammen
-bestimmt sind.
+ganz oder teilweise für die Verbreitung von Radio- und Fernsehprogrammen bestimmt sind.
 Art. 26
 
 Erteilung
@@ -564,22 +587,29 @@ Gemeinschaft bezeichneten Mitglied ohne Ausschreibung erteilt, wenn:
 a.
 
 gestützt auf Artikel 47 der Radio- und Fernsehverordnung vom 9. März
-200726 von der verfügbaren Übertragungskapazität vorgesehen sind:
+200727 von der verfügbaren Übertragungskapazität vorgesehen sind:
 1. mindestens 75 Prozent für die Verbreitung von Programmen mit oder
 ohne Zugangsrecht, und
-2. mindestens 50 Prozent für die Verbreitung von Programmen mit
-Zugangsrecht; und
+2. mindestens 50 Prozent für die Verbreitung von Programmen mit Zugangsrecht; und
 
 b.
 
-der Veranstalter oder die Gemeinschaft von der für Programme mit
-Zugangsrecht vorgesehenen Übertragungskapazität mehr als die Hälfte für
-seine oder ihre Programme mit Zugangsrecht beansprucht.
+der Veranstalter oder die Gemeinschaft von der für Programme mit Zugangsrecht vorgesehenen Übertragungskapazität mehr als die Hälfte für seine oder ihre Programme mit Zugangsrecht beansprucht.
 
 2 Sind die Voraussetzungen nach Absatz 1 nicht erfüllt, so werden die Funkkon-
 
 zessionen nach Artikel 25 in der Regel nach öffentlicher Ausschreibung erteilt.
+
+27
+
+SR 784.401
+
+9
+
+784.102.1
 Art. 27
+
+Fernmeldeverkehr
 
 Übertragung
 
@@ -601,17 +631,7 @@ mit ihnen verbundenen Veranstalterkonzessionen.
 
 endet mit der erneuten ordentlichen Erteilung dieser Konzession, spätestens aber mit
 dem Ablauf der ursprünglichen Konzessionsdauer.
-
-26
-
-SR 784.401
-
-9
-
-784.102.1
-Art. 28a27
-
-Fernmeldeverkehr
+Art. 28a28
 
 Besondere Vorschriften für die digitale Nutzung von
 UKW-Frequenzen
@@ -646,14 +666,26 @@ Verbreitung der Programme und Fernmeldedienste.
 5 Die Konzessionsbehörde regelt die Einzelheiten für den Betrieb der UKW-Fre-
 
 quenzen in digitaler Technik in der Funkkonzession.
+
+28
+
+10
+
+Eingefügt durch Ziff I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 5841).
+
+Frequenzmanagement und Funkkonzessionen. V
+
 Art. 29
+
+784.102.1
 
 Übernahme des Programmsignals
 
 Bei digitaler Übertragung übernimmt die Funkkonzessionärin das Signal eines Programms mit Zugangsrecht am Einspeisepunkt der Signalzusammenschaltung (Multiplexer).
 
 4. Abschnitt: Amateurfunk
-Art. 3028
+Art. 3029
 
 Amateurfunkkonzession
 
@@ -665,20 +697,6 @@ Radiotelefonie, Faksimile und Fernsehen zu benützen.
 2 Die Amateurfunkkonzession 3 berechtigt die Konzessionärin, eine Funkanlage auf
 
 den für diese Konzessionsart vorgesehenen Frequenzbändern des Amateurfunks in
-
-27
-28
-
-10
-
-Eingefügt durch Ziff I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 5841).
-Fassung gemäss Ziff. I der V vom 7. Dez. 2007 (AS 2007 7085).
-
-Frequenzmanagement und Funkkonzessionen. V
-
-784.102.1
-
 den Betriebsarten Morsetelegrafie, Fernschreiben, Packet Radio, Radiotelefonie und
 Faksimile zu benützen.
 Art. 31
@@ -707,7 +725,18 @@ für die Amateurfunkkonzession 3:
 3 Für das Betreiben unbedienter Funkanlagen wird die Konzession nur Amateur-
 
 funkvereinen erteilt.
+
+29
+
+Fassung gemäss Ziff. I der V vom 7. Dez. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 7085).
+
+11
+
+784.102.1
 Art. 32
+
+Fernmeldeverkehr
 
 Frequenzbänder und Rufzeichenzusätze
 
@@ -741,13 +770,6 @@ oder des Luftfahrzeugführers in allen Höhen erlaubt.
 4 Wer eine Amateurfunkkonzession CEPT oder eine Amateurfunkkonzession 1 oder
 
 2 besitzt, darf seine Funkanlage ohne Zustimmung der Konzessionsbehörde ändern.
-
-11
-
-784.102.1
-
-Fernmeldeverkehr
-
 5 Wer eine Amateurfunkkonzession 3 besitzt, darf nur im Handel erhältliche Funk-
 
 anlagen betreiben. Anpassungen an diesen Geräten sind zulässig, sofern sie nicht
@@ -760,8 +782,7 @@ Die Konzessionärin muss über ihre Funkanlage eine Dokumentation führen und
 diese der Konzessionsbehörde auf Verlangen zur Verfügung stellen. Die Dokumentation muss enthalten:
 a.
 
-ein Verzeichnis der Sender und Empfänger mit Angaben über die Frequenzbänder, die Sendearten und die Leistung sowie die Charakteristiken der
-Antennenanlage;
+ein Verzeichnis der Sender und Empfänger mit Angaben über die Frequenzbänder, die Sendearten und die Leistung sowie die Charakteristiken der Antennenanlage;
 
 b.
 
@@ -779,7 +800,13 @@ Funkanlage eines Amateurfunkvereins
 
 Wer Funkanlagen eines Amateurfunkvereins benützen will, muss den entsprechenden Fähigkeitsausweis besitzen.
 
-5. Abschnitt:29 Vorführungen von Funkanlagen
+12
+
+Frequenzmanagement und Funkkonzessionen. V
+
+784.102.1
+
+5. Abschnitt:30 Vorführungen von Funkanlagen
 Art. 37
 Die Funkkonzession für Vorführungen berechtigt die Konzessionärin, in einem
 räumlich und zeitlich begrenzten Rahmen das Funkfrequenzspektrum mit Funkanlagen, die den Vorschriften entsprechen, zu benützen, um sie Dritten vorzuführen.
@@ -789,35 +816,18 @@ Art. 38
 
 Funkversuchskonzession
 
-1 Die
+1 Die Funkversuchskonzession berechtigt die Konzessionärin zur Nutzung bestimm-
 
-Funkversuchskonzession berechtigt die Konzessionärin zur Nutzung
-bestimmter Frequenzen, um neue Technologien, neue Angebote oder Funkanlagen,
-die nicht den Vorschriften entsprechen, zu entwickeln, zu erproben und vorzuführen.30
-
-29
-30
-
-12
-
-Fassung gemäss Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013
-(AS 2012 6569).
-Fassung gemäss Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013
-(AS 2012 6569).
-
-Frequenzmanagement und Funkkonzessionen. V
-
-784.102.1
-
+ter Frequenzen, um neue Technologien, neue Angebote oder Funkanlagen, die nicht
+den Vorschriften entsprechen, zu entwickeln, zu erproben und vorzuführen.31
 2 Der Versuch und die Berichterstattung werden in der Konzession umschrieben.
 3 Funkversuche sind lediglich in einem von der Konzessionsbehörde bestimmten
 
 Rahmen zulässig. Die Behörde schränkt die Versuche insbesondere in räumlicher
-und zeitlicher Hinsicht sowie in Bezug auf die Teilnehmerzahl ein.
+und zeitlicher Hinsicht ein.32
 4 Eine Funkversuchskonzession wird nur erteilt, wenn die für den Versuch bean-
 
-spruchten Frequenzen verfügbar sind und der Versuch keinen aktuellen oder
-zukünftigen Regelbetrieb im beanspruchten Frequenzbereich beeinträchtigt.
+spruchten Frequenzen verfügbar sind und der Versuch keinen aktuellen oder zukünftigen Regelbetrieb im beanspruchten Frequenzbereich beeinträchtigt.
 Art. 39
 
 Besondere Voraussetzungen
@@ -830,6 +840,11 @@ eine technische Leiterin oder einen technischen Leiter verpflichten.
 
 2 Als technische Leiterinnen und Leiter anerkannt sind:
 
+30
+31
+32
+33
+
 a.
 
 diplomierte Ingenieurinnen und Ingenieure ETH, FH oder HTL der Ausbildungsrichtung Elektrotechnik;
@@ -837,19 +852,33 @@ diplomierte Ingenieurinnen und Ingenieure ETH, FH oder HTL der Ausbildungsrichtu
 b.
 
 Elektroingenieurinnen und -ingenieure, die im Register A oder B der Stiftung der Schweizerischen Register der Ingenieure, der Architekten und der
-Techniker31 eingetragen sind;
+Techniker33 eingetragen sind;
 
 c.
 
 diplomierte Physikerinnen und Physiker einer schweizerischen Hochschule
 oder Universität.
+Fassung gemäss Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6569).
+Fassung gemäss Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6569).
+Fassung gemäss Ziff. I der V vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 4171).
+Stiftung der Schweizerischen Register der Ingenieure, der Architekten und der Techniker,
+Weinbergstrasse 47, 8006 Zürich.
+
+13
+
+784.102.1
+
+Fernmeldeverkehr
 
 3 Das BAKOM kann im Einzelfall Personen mit gleichwertiger Ausbildung oder
 
 geeigneten Qualifikationen für die Durchführung der Versuche als technische Leiterinnen und Leiter anerkennen.
 
 7. Abschnitt: …
-Art. 40– 4232
+Art. 40–4234
 
 8. Abschnitt: See-, Rhein- und Flugfunkanlagen
 Art. 43
@@ -858,42 +887,56 @@ Grundlagen der Benützung von See-, Rhein- und Flugfunkanlagen
 
 1 Die Benützung von Funkanlagen auf einem Seeschiff richtet sich nach dem Radio-
 
-reglement vom 17. November 199533.
-
-31
-32
-33
-
-Stiftung der Schweizerischen Register der Ingenieure, der Architekten und der Techniker,
-Weinbergstrasse 47, 8006 Zürich.
-Aufgehoben durch Ziff. I der V vom 31. Okt. 2012, mit Wirkung seit 1. Jan. 2013
-(AS 2012 6569).
-SR 0.784.403.1
-
-13
-
-784.102.1
-
-Fernmeldeverkehr
-
+reglement vom 17. November 199535.
 2 Die Benützung von Funkanlagen auf einem Rheinschiff richtet sich nach dem
 
-Radioreglement, der Regionalen Vereinbarung über den Binnenschifffahrtsfunk34
-und dem Handbuch Binnenschifffahrtsfunk35.
+Radioreglement vom 17. November 1995, der Regionalen Vereinbarung vom
+18. April 201236 über den Binnenschifffahrtsfunk und dem Handbuch Binnenschifffahrtsfunk37.38
 3 Für die Teilnahme am Flugfunk richtet sich die Benützung der Funkanlagen nach
 
-dem Radioreglement, den Vorschriften der Internationalen Zivilluftfahrtsorganisation (ICAO)36 und dem Luftfahrthandbuch der Schweiz (AIP)37.
+dem Radioreglement, den Vorschriften der Internationalen Zivilluftfahrtsorganisation (ICAO)39 und dem Luftfahrthandbuch der Schweiz (AIP)40.
 Art. 44
 
 Benützung von Funkanlagen auf einem Seeschiff
 
 Wer eine Funkanlage auf einem Seeschiff benützen will, das den Bestimmungen des
-Internationalen Übereinkommens vom 1. November 197438 zum Schutz des
+Internationalen Übereinkommens vom 1. November 197441 zum Schutz des
 menschlichen Lebens auf See (SOLAS; Safety of Life at Sea) unterstellt ist, muss
-einen der folgenden nach dem Radioreglement vom 17. November 199539 ausgestellten Fähigkeitsausweise besitzen:
+einen der folgenden nach dem Radioreglement vom 17. November 199542 ausgestellten Fähigkeitsausweise besitzen:
 a.
+34
+35
+36
+
+37
+38
+39
+40
+41
+42
+
+14
 
 Funkelektronikzeugnis 1. Klasse;
+
+Aufgehoben durch Ziff. I der V vom 31. Okt. 2012, mit Wirkung seit 1. Jan. 2013
+(AS 2012 6569).
+SR 0.784.403.1
+Der Text der Vereinbarung kann unter Kostenauflage beim Bundesamt für Kommunikation, Zukunftstrasse 44, Postfach, 2501 Biel, oder kostenlos unter www.bakom.ch >
+Frequenzen und Antennen > Frequenznutzung mit oder ohne Konzession > Funkanlagen
+auf Binnenseen bezogen werden.
+Bei der Binnenschifffahrts-Verlag G.m.b.H., Dammstrasse 15–17, D-47119 Duisburg 13
+erhältlich.
+Fassung gemäss Ziff. I der V vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015
+(AS 2014 4171).
+Beim Bundesamt für Zivilluftfahrt, Maulbeerstrasse 9, 3003 Bern erhältlich.
+Beim Bundesamt für Zivilluftfahrt, Maulbeerstrasse 9, 3003 Bern erhältlich.
+SR 0.747.363.33
+SR 0.784.403.1
+
+Frequenzmanagement und Funkkonzessionen. V
+
+784.102.1
 
 b.
 
@@ -914,7 +957,7 @@ Sportschifffahrt mit GMDSS-Anlagen
 
 Wer eine Funkanlage für das weltweite Seenot- und Sicherheitsfunksystem GMDSS
 (Global Maritime Distress and Safety System) auf einem Wasserfahrzeug der Sportschifffahrt benützen will, muss einen der folgenden nach dem Radioreglement vom
-17. November 199540 ausgestellten Fähigkeitsausweise besitzen:
+17. November 199543 ausgestellten Fähigkeitsausweise besitzen:
 a.
 
 Fähigkeitsausweis nach Artikel 44;
@@ -934,31 +977,8 @@ Sportschifffahrt ohne GMDSS-Anlagen
 
 Wer eine Funkanlage auf einem Wasserfahrzeug der Sportschifffahrt benützen will,
 das nicht nach dem weltweiten Seenot- und Sicherheitsfunksystem GMDSS (Global
-34
-35
-36
-37
-38
-39
-40
-
-14
-
-In der AS nicht veröffentlicht.
-Bei der Binnenschifffahrts-Verlag G.m.b.H., Dammstrasse 15–17, D-47119 Duisburg 13
-(Ruhrort) erhältlich.
-Beim Bundesamt für Zivilluftfahrt, Maulbeerstrasse 9, 3003 Bern erhältlich.
-Beim Bundesamt für Zivilluftfahrt, Maulbeerstrasse 9, 3003 Bern erhältlich.
-SR 0.747.363.33
-SR 0.784.403.1
-SR 0.784.403.1
-
-Frequenzmanagement und Funkkonzessionen. V
-
-784.102.1
-
 Maritime Distress and Safety System) ausgerüstet ist, muss einen der folgenden
-nach dem Radioreglement vom 17. November 199541 ausgestellten Fähigkeitsausweise besitzen:
+nach dem Radioreglement vom 17. November 199544 ausgestellten Fähigkeitsausweise besitzen:
 a.
 
 Fähigkeitsausweis nach Artikel 44 oder 45;
@@ -976,14 +996,29 @@ d.
 Eingeschränkter Radiotelefonistenausweis des beweglichen Seefunkdienstes
 (gültig auf Jachten).
 
-Art. 46a42
+Art. 46a45
 
 Benützung einer Handsprechseefunkanlage mit DSC
 
 Wer eine Handsprechseefunkanlage mit DSC (digital selective calling/digitaler
 Selektivruf) benützen will, muss einen der Fähigkeitsausweise nach Artikel 45
 besitzen.
+
+43
+44
+45
+
+SR 0.784.403.1
+SR 0.784.403.1
+Eingefügt durch Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6569).
+
+15
+
+784.102.1
 Art. 47
+
+Fernmeldeverkehr
 
 Benützung einer Sprechfunkanlage auf einem Rheinschiff
 
@@ -995,7 +1030,7 @@ Fähigkeitsausweis nach Artikel 44, 45 oder 46;
 
 b.
 
-UKW-Sprechfunkausweis nach der Regionalen Vereinbarung über den Binnenschifffahrtsfunk43;
+UKW-Sprechfunkausweis nach der Regionalen Vereinbarung über den Binnenschifffahrtsfunk46;
 
 c.
 
@@ -1009,21 +1044,6 @@ Benützung von Funkanlagen in einem Luftfahrzeug
 Das Bundesamt für Zivilluftfahrt bestimmt, welche Fähigkeitsausweise für die
 Benützung von Flugfunkanlagen erforderlich sind. Es ist zuständig für die Anerkennung von Flugfunkausweisen.
 
-41
-42
-43
-
-SR 0.784.403.1
-Eingefügt durch Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013
-(AS 2012 6569).
-In der AS nicht veröffentlicht.
-
-15
-
-784.102.1
-
-Fernmeldeverkehr
-
 5. Kapitel:
 Störende Fernmeldeanlagen sowie Ortungs- und
 Überwachungssysteme
@@ -1032,7 +1052,7 @@ Art. 49
 
 Bewilligungspflicht und -entzug
 
-1 Fernmeldeanlagen nach Artikel 6 Absatz 4 der Verordnung vom 14. Juni 200244
+1 Fernmeldeanlagen nach Artikel 6 Absatz 4 der Verordnung vom 14. Juni 200247
 
 über Fernmeldeanlagen (FAV) dürfen nur mit einer Bewilligung des BAKOM in
 Betrieb genommen, erstellt und betrieben werden.
@@ -1055,7 +1075,19 @@ besetzt ist. Als technische Leiterinnen und Leiter sind die in Artikel 39 Absatz
 genannten Personen anerkannt.
 3 Artikel 39 Absatz 3 gilt sinngemäss.
 
+46
+47
+
+16
+
+In der AS nicht veröffentlicht.
+SR 784.101.2
+
+Frequenzmanagement und Funkkonzessionen. V
+
 Art. 51
+
+784.102.1
 
 Voraussetzungen für den Betrieb von störenden Fernmeldeanlagen
 sowie von Ortungs- und Überwachungssystemen
@@ -1078,16 +1110,6 @@ kann.
 
 Betrieb von nicht den Vorschriften entsprechenden Ortungs- und Überwachungssystemen wird nur bewilligt, wenn auf dem Markt keine den Vorschriften
 entsprechenden Anlagen erhältlich sind, die den gleichen Zweck erfüllen.
-
-44
-
-16
-
-SR 784.101.2
-
-Frequenzmanagement und Funkkonzessionen. V
-
-784.102.1
 
 2. Abschnitt: Fest installierte störende Anlagen
 Art. 52
@@ -1123,7 +1145,12 @@ werden, ist die Anlage oder das System unverzüglich auszuschalten. Der Betrieb
 darf erst wieder aufgenommen werden, nachdem die Störung behoben worden ist.
 Das BAKOM ist über die Ursache der Störung und die eingeleiteten Massnahmen
 zur Störungsbehebung zu informieren.
+17
+
+784.102.1
 Art. 55
+
+Fernmeldeverkehr
 
 Änderungen an fest installierten störenden Fernmeldeanlagen
 
@@ -1149,11 +1176,6 @@ Allgemeines Betriebszeugnis für die Sportschifffahrt (Long Range Certificate);
 c.
 
 UKW-Sprechfunkausweis für den Binnenschifffahrtsfunk;
-17
-
-784.102.1
-
-Fernmeldeverkehr
 
 d.
 
@@ -1194,11 +1216,18 @@ Störquellen.
 2 Der ausschliesslich militärisch genutzte Bereich des Frequenzspektrums wird für
 
 militärische Nutzungen durch militärische Stellen kontrolliert.
+
+18
+
+Frequenzmanagement und Funkkonzessionen. V
+
 Art. 60
+
+784.102.1
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 6. Oktober 199745 über Frequenzmanagement und Funkkonzessionen wird aufgehoben.
+Die Verordnung vom 6. Oktober 199748 über Frequenzmanagement und Funkkonzessionen wird aufgehoben.
 Art. 61
 
 Konzessionen nach bisherigem Recht
@@ -1215,17 +1244,6 @@ Art. 62
 Nationaler Frequenzzuweisungsplan
 
 1 Der nationale Frequenzzuweisungsplan bleibt unverändert in Kraft.
-
-45
-
-18
-
-[AS 1997 2868, 1999 376, 2000 1088, 2001 2725, 2002 2121, 2003 4773, 2005 685]
-
-Frequenzmanagement und Funkkonzessionen. V
-
-784.102.1
-
 2 Innert zwei Jahren ab Inkrafttreten dieser Verordnung unterbreitet das BAKOM
 
 dem Bundesrat den Frequenzzuweisungsplan zur Genehmigung.
@@ -1234,6 +1252,10 @@ Art. 63
 Inkrafttreten
 
 Diese Verordnung tritt am 1. April 2007 in Kraft.
+
+48
+
+[AS 1997 2868, 1999 376, 2000 1088, 2001 2725, 2002 2121, 2003 4773, 2005 685]
 
 19
 
