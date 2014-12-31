@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "145.51"
 title: "Dienstordnung des Amtes für Militär und Bevölkerungsschutz"
 lang: "de"
-version: "2013-03-01"
-source: "https://www.lexfind.ch/tolv/12449/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/12454/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3106"
 format: "pdf"
 ---
@@ -15,10 +15,12 @@ format: "pdf"
 
 Dienstordnung
 des Amtes für Militär und Bevölkerungsschutz
-Vom 9. Dezember 2002 (Stand 1. März 2013)
+Vom 9. Dezember 2002 (Stand 1. Januar 2015)
 
-Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 8 des Verwaltungsorganisationsgesetzes vom 6. Juni 19831) und § 6 des Dekrets vom
-6. Juni 19832) zum Verwaltungsorganisationsgesetz, beschliesst:
+Der Regierungsrat des Kantons Basel-Landschaft,
+gestützt auf § 8 des Verwaltungsorganisationsgesetzes vom 6. Juni 19831) und
+§ 6 des Dekrets vom 6. Juni 19832) zum Verwaltungsorganisationsgesetz,
+beschliesst:
 § 1*
 Unterstellung
 1
@@ -28,14 +30,14 @@ oder der Vorsteherin der Sicherheitsdirektion.
 Amtsleitung
 1
 Der Dienststellenleiter oder die Dienststellenleiterin leitet das Amt für Militär
-und Bevölkerungsschutz gemäss den Führungsrichtlinien und dem Pflichtenheft. Ist er oder sie abwesend oder verhindert, so hat sein Stellvertreter oder
-seine Stellvertreterin in entscheidrelevanten Fragen die gleichen Befugnisse.
+und Bevölkerungsschutz gemäss den Führungsrichtlinien und dem Stellenbeschrieb. Ist er oder sie abwesend oder verhindert, so hat sein Stellvertreter
+oder seine Stellvertreterin in entscheidrelevanten Fragen die gleichen Befugnisse. *
 2
 Der Dienststellenleiter oder die Dienststellenleiterin ist in seiner oder ihrer
 Funktion Leiter oder Leiterin des Kantonalen Krisenstabes (KKS).
 3
-Der Dienststellenleiter oder die Dienststellenleiterin erlässt Pflichtenhefte für
-die übrigen Mitarbeiter und Mitarbeiterinnen.
+Der Dienststellenleiter oder die Dienststellenleiterin erlässt Stellenbeschriebe
+für die übrigen Mitarbeiter und Mitarbeiterinnen. *
 § 3
 Organisation
 1
@@ -51,7 +53,6 @@ Die Direktion kann die Bereiche weiter unterteilen.
 Organigramm
 1
 Das Organigramm gemäss Anhang ist Bestandteil dieser Dienstordnung.
-
 1) GS 28.436, SGS 140
 2) GS 28.448, SGS 140.1
 
@@ -326,6 +327,26 @@ geändert
 
 wg. GS 38.12
 
+28.10.2014
+
+01.01.2015
+
+§ 2 Abs. 1
+
+geändert
+
+GS 2014.107
+
+28.10.2014
+
+01.01.2015
+
+§ 2 Abs. 3
+
+geändert
+
+GS 2014.107
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0737
@@ -364,6 +385,26 @@ GS 34.0737
 totalrevidiert
 
 wg. GS 38.12
+
+§ 2 Abs. 1
+
+28.10.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.107
+
+§ 2 Abs. 3
+
+28.10.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.107
 
 § 3 Abs. 1, lit. a.
 
