@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "419.20"
 title: "Gesetz zur Schaffung der Fachhochschule Wallis für Gesundheit und Soziale Arbeit (FHW-GS)"
 lang: "de"
-version: "2002-10-01"
-source: "https://www.lexfind.ch/tolv/94443/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/94446/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18736"
 format: "pdf"
 ---
@@ -614,6 +614,25 @@ Die Präsidentin des Grossen Rates: Marie-Therese Schwery
 Die Schriftführer: Werner Lagger, Roland Carron
 1
 
+In-Kraft-Treten am 1. Oktober 2002
+
+Titel und Änderungen
+Gesetz zur Schaffung der Fachhochschule
+Wallis für Gesundheit und Soziale Arbeit
+(FHW-GS) vom 22. März 2002
+Aufgehoben (Gesetz über die Fachhochschule
+Westschweiz Valais/Wallis (HES-SO
+Valais/Wallis) vom 16. November 2012, Art.
+41 Ziff. 2)
+
 Powered by TCPDF (www.tcpdf.org)
 
-In-Kraft-Treten am 1. Oktober 2002
+Veröffentlichung
+
+Inkrafftreten
+01.10.2002
+
+Abl. Nr. 50/2012;
+Abl. Nr. 52/2014
+
+01.01.2015

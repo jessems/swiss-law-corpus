@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "419.20"
 title: "Gesetz zur Schaffung der Fachhochschule Wallis für Gesundheit und Soziale Arbeit (FHW-GS)"
 lang: "fr"
-version: "2002-10-01"
-source: "https://www.lexfind.ch/tolv/94443/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/94446/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18736"
 format: "pdf"
 ---
@@ -573,9 +573,29 @@ en fixe l'entrée en vigueur.1
 La présente loi est soumise au référendum facultatif.
 Ainsi adopté en deuxième lecture en séance du Grand Conseil, à Sion, le 22
 mars 2002.
+
+1
+
 La présidente du Grand Conseil: Marie-Therese Schwery
 Les secrétaires: Roland Carron, Werner Lagger
-1
 Entrée en vigueur le 1er octobre 2002
 
+Intitulé et modifications
+
+Publication
+
+Loi créant la Haute école spécialisée
+santé-social Valais (HEVs2) du 22 mars
+2002
+Abrogé (Loi sur la Haute Ecole spécialisée de BO No 50/2012; BO
+Suisse occidentale Valais/Wallis (HES-SO
+No 52/2014
+Valais/Wallis) du 16 novembre 2012, art. 41
+ch.2)
+
 Powered by TCPDF (www.tcpdf.org)
+
+Entrée en
+vigueur
+01.10.2002
+01.01.2015
