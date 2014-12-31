@@ -1,896 +1,204 @@
 ---
 jurisdiction: "FR"
 number: "834.2.12"
-title: "Beschluss über die Beurteilung des Pflege- und Betreuungsbedarfs"
+title: "Verordnung über die Ermittlung des Pflege- und Betreuungsbedarfs"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/19201/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/19204/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4456"
 format: "pdf"
 ---
 
 834.2.12
-Arrêté
-du 4 décembre 2001
+Ordonnance
+du 3 décembre 2013
 
-sur l’évaluation des besoins en soins et en accompagnement
+sur les besoins en soins et en accompagnement
 
 Le Conseil d’Etat du canton de Fribourg
 Vu les articles 5 al. 3, 21 al. 2 et 22 al. 4 de la loi du 23 mars 2000 sur les
 établissements médico-sociaux pour personnes âgées ;
-Sur la proposition de la Direction de la santé publique et des affaires
-sociales,
+Considérant :
+La méthode d’évaluation des besoins en soins et en accompagnement doit
+être adaptée au nouveau régime de financement des soins.
+Par ailleurs, dès lors que les établissements médico-sociaux ne fournissent
+pas que des prestations de type résidentiel, il convient de procéder à une
+adaptation terminologique.
+Sur la proposition de la Direction de la santé et des affaires sociales,
 
 Arrête :
 Art. 1
-Critères d’évaluation
-Les degrés de dépendance des résidants et résidantes des établissements
-médico-sociaux du canton de Fribourg sont évalués selon les critères
-reproduits dans l’annexe « Évaluation du degré de dépendance dans les
-établissements médico-sociaux », selon le nombre de points obtenus, et
-répartis en cinq degrés.
+
+Méthode d’évaluation des soins et de l’accompagnement
+
+1 Les niveaux de soins et les niveaux d’accompagnement des bénéficiaires
+
+de prestations de soins et d’accompagnement se fondent sur l’évaluation de
+leurs besoins selon l’outil RAI-NH (Resident Assessment Instrument
+Nursing Home).
+2 Le niveau de soins est fonction du nombre de minutes dédiées
+quotidiennement aux soins. Il est évalué sur douze niveaux, chaque niveau
+correspondant à un des douze paliers de l’article 7a al. 3 let. a à l de
+l’ordonnance fédérale du 29 septembre 1995 sur les prestations de
+l’assurance des soins.
+3 Le niveau d’accompagnement est déterminé sur la base de trente-six
+groupes iso-ressources principaux RAI-NH, selon la clé suivante :
+Niveau d’accompagnement Groupes iso-ressources principaux
+0
+PA0, PA1, CA1
+A
+PA2, CA2
+
+1
+
+Besoins en soins et en accompagnement – O
+
+B
+
+BA1, PB1, PB2, PC1, PC2, SE1, SE2, SE3,
+RLA, RLB, RMA, RMB, RMC
+BA2, BB1, BB2, CB1, CB2, CC1, CC2,
+IA1, IA2, PD1, PD2, PE1, PE2, SSA, SSB
+IB1, IB2, SSC
+
+C
+D
 Art. 2
 
-Non-dépendance
+834.2.12
 
-Le degré I (1 à 15 pts) signifie que la personne concernée ne nécessite
-pratiquement pas de soins ni d’accompagnement. Les personnes qui
-tombent dans cette catégorie ne peuvent pas prétendre des assureurs la prise
-en charge des frais de soins. Elles ne peuvent non plus faire valoir une
-participation des pouvoirs publics aux frais de l’accompagnement.
+Participation au coût des soins et de l’accompagnement
+
+Seules les personnes dont l’évaluation des besoins répond aux critères fixés
+à l’article 1 peuvent prétendre à la participation des assureurs et des
+pouvoirs publics au coût des soins ainsi que requérir la participation des
+pouvoirs publics aux frais d’accompagnement.
 Art. 3
-
-Dépendance
-
-Les personnes qui tombent dans le degré de dépendance A (16 à 21 pts), B
-(22 à 30 pts), C (31 à 40 pts) et D (41 à 81 pts) peuvent prétendre des
-assureurs la prise en charge des frais de soins et peuvent, conformément
-aux dispositions légales, faire valoir leur droit aux participations accordées
-par les pouvoirs publics pour les frais de l’accompagnement.
-Art. 4
 
 Effectif requis
 
+La dotation en personnel de soins et d’accompagnement est déterminée
+pour chaque bénéficiaire de prestation socio-médicale, sur la base de son
+niveau de soins et de son niveau d’accompagnement.
+a) Niveau de soins :
 1
-
-Les degrés de dépendance sont applicables tant aux soins qu’à
-l’accompagnement. Pour les soins et l’accompagnement, la dotation en
-1
-
-Evaluation des besoins en soins et en accompagnement – A
-
-834.2.12
-
-personnel est fixée pour chaque résidant et résidante en fonction du degré
-de dépendance :
-a) degré de dépendance A
-0,15 unité de personnel plein temps
-b) degré de dépendance B
-0,34 unité de personnel plein temps
-c) degré de dépendance C
-0,64 unité de personnel plein temps
-d) degré de dépendance D
-1,02 unité de personnel plein temps.
-2 Les fournisseurs de soins et les assureurs conviennent, conformément aux
-prescriptions de la législation sur l’assurance-maladie, de la part des frais
-de soins à la charge des assureurs.
-3 La dotation en personnel de soins est déterminée en fonction du taux de
-répartition entre le coût des soins et les frais d’accompagnement fixé en
-application de l’article 15 al. 2 du règlement du 4 décembre 2001 sur les
-établissements médico-sociaux pour personnes âgées.
-Art. 5
-Exécution de l’évaluation
-1 L’évaluation est faite par un infirmier ou une infirmière diplômé-e de
-l’établissement dans lequel séjourne le résidant ou la résidante. Elle doit
-être confirmée et contresignée par un ou une médecin.
-2 En règle générale, l’évaluation survient au terme d’un séjour de trois
-semaines dans l’établissement et après que le résidant ou la résidante s’est
-accoutumé-e à son nouvel environnement.
-Art. 6
-Décision
-1 L’évaluation détaillée et le degré de dépendance qui en résulte font l’objet
-d’une décision écrite de l’établissement qui indique que celle-ci peut être
-attaquée par voie de recours à la commission d’experts, dans les trente jours
-dès sa réception.
-2 La décision est communiquée, avec les documents relatifs à l’évaluation,
-au résidant ou à la résidante ou à son représentant légal. L’assureurmaladie, la Caisse cantonale de compensation AVS, le Service du médecin
-cantonal et le Service de la prévoyance sociale reçoivent copie de la
-décision, sans les annexes. Toutefois, le certificat médical est transmis,
-sous enveloppe fermée, au ou à la médecin-conseil de l’assureur-maladie et
-au ou à la médecin cantonal-e.
-Art. 7
-
-Évaluation / Réévaluation
-
-1 L’évaluation du degré de dépendance est faite pour une durée identique à
-
-celle qui est prévue par la législation sur l’assurance-maladie ; elle est
-modifiée lorsque l’état de santé du résidant ou de la résidante s’améliore ou
-
+0,07 unité de personnel à plein temps
+2
+0,15 unité de personnel à plein temps
+3
+0,22 unité de personnel à plein temps
+4
+0,29 unité de personnel à plein temps
+5
+0,36 unité de personnel à plein temps
+6
+0,43 unité de personnel à plein temps
+7
+0,50 unité de personnel à plein temps
+8
+0,58 unité de personnel à plein temps
+9
+0,65 unité de personnel à plein temps
+10
+0,72 unité de personnel à plein temps
+11
+0,79 unité de personnel à plein temps
+12
+0,90 unité de personnel à plein temps
+b) Niveau d’accompagnement :
+0
+0,05 unité de personnel à plein temps
+A
+0,15 unité de personnel à plein temps
+B
+0,25 unité de personnel à plein temps
+C
+0,35 unité de personnel à plein temps
+D
+0,45 unité de personnel à plein temps
 2
 
-Evaluation des besoins en soins et en accompagnement – A
+Besoins en soins et en accompagnement – O
+
+Art. 4
 
 834.2.12
 
-s’aggrave durablement et sensiblement. Sans cette modification, le degré de
-dépendance reste inchangé.
-2 Le home établit un rapport à l’intention du résidant ou de la résidante ou
-de son représentant légal pour justifier une modification du degré de
-dépendance. Ce rapport se fonde sur les mêmes conditions que l’évaluation
-initiale.
-Art. 8
+Procédure d’évaluation
 
-Entrée en vigueur et publication
+L’évaluation est effectuée selon les directives de la Direction de la santé et
+des affaires sociales.
+Art. 5
 
-1 Cet arrêté entre en vigueur le 1er janvier 2002.
-2 Il est publié dans la Feuille officielle et inséré dans le Bulletin des lois.
+Décision
 
+1 L’évaluation détaillée et les niveaux de soins et d’accompagnement qui en
+
+résultent font l’objet d’une décision écrite de l’établissement, qui indique
+que celle-ci peut être attaquée par voie de recours à la commission
+d’experts, dans les trente jours dès sa réception.
+2 La décision est communiquée, avec les documents relatifs à l’évaluation,
+au bénéficiaire des prestations de soins et d’accompagnement ou à son
+représentant légal. L’assureur-maladie et la Caisse cantonale de
+compensation AVS reçoivent copie de la décision, sans les annexes.
+Art. 6
+Période transitoire
+1 Pendant une période transitoire, le niveau d’accompagnement est évalué
+comme il suit :
+Niveau d’accompagnement Groupes iso-ressources principaux
+0
+PA0, CA1
+0+
+PA1
+A
+PA2, CA2
+B
+BA1, PB1, PB2, PC1, PC2, SE1, SE2, SE3,
+RLA, RLB, RMA, RMB, RMC
+C
+BA2, BB1, BB2, CB1, CB2, CC1, CC2,
+IA1, IA2, PD1, PD2, PE1, PE2, SSA, SSB
+D
+IB1, IB2, SSC
+2 Pendant la période transitoire, l’effectif requis, déterminé sur la base du
+niveau d’accompagnement, est évalué comme il suit :
+0
+0,05 unité de personnel à plein temps
+0+
+0,09 unité de personnel à plein temps
+A
+0,15 unité de personnel à plein temps
+B
+0,25 unité de personnel à plein temps
+C
+0,35 unité de personnel à plein temps
+D
+0,45 unité de personnel à plein temps
+3 La période transitoire débute à l’entrée en vigueur de la présente
+ordonnance et s’achève le 31 décembre 2016.
 3
 
-2 points
+Besoins en soins et en accompagnement – O
 
-pas besoin de
-surveillance pour
-assurer sa sécurité
+834.2.12
 
-totalement
-se déplace seul avec
-indépendant, se déplace « tintébin », cadre
-seul,
-de marche, 2 cannes
-ou en poussant
-avec une canne,
-chaise roulante
-sans aide à l’intérieur
-se déplace seul en
-et à l’extérieur de
-chaise roulante,
-l’institution
-autonome à
-l’intérieur de
-l’institution
+4 Si, pendant la période transitoire, la dotation effective globale ne devait
 
-1. MOBILITE
+pas se révéler stable par rapport à la dotation prévue pour l’année 2014
+(1887 EPT), les effectifs requis par niveau de soins et par niveau
+d’accompagnement seraient corrigés en conséquence, sous réserve d’une
+variation de la dotation globale requise ensuite d’une reconnaissance de
+nouveaux lits ou d’une variation du niveau moyen des soins.
+Art. 7
 
-1 point
+Abrogation
 
-CRITÈRES D’ÉVALUATION
+L’arrêté du 4 décembre 2001 sur l’évaluation des besoins en soins et en
+accompagnement (RSF 834.2.12) est abrogé.
+Art. 8
 
-donner le bras pour
-surmonter un
-obstacle
+Entrée en vigueur
 
-installation dans
-chaise roulante,
-
-aide pour départ,
-donner les cannes,
-
-ne peut se déplacer
-que sous
-surveillance d’une
-tierce personne avec
-ou sans moyen
-auxiliaire
-
-3 points
-
-se déplace avec
-l’aide d’une
-personne avec ou
-sans chaise
-roulante
-
-4 points
-
-a des mouvements
-coordonnés
-
-en fauteuil ou au
-lit
-
-ne peut se
-déplacer qu’avec
-l’aide de 2
-personnes
-
-5 points
-
-Annexe
-Évaluation du degré de dépendance dans les établissements médico-sociaux
-
-Evaluation des besoins en soins et en accompagnement – A
-
-sans
-mouvement
-coordonné
-
-totalement
-dépendant
-
-6 points
+La présente ordonnance entre en vigueur le 1er janvier 2015.
 
 4
-
-834.2.12
-
-peut manger seul
-dans la mesure où
-les aliments sont
-coupés, tartinés
-
-le soignant apporte
-les collations
-
-(noter sous soins
-préventifs tout régime
-et son contrôle)
-
-aide occasionnelle
-bain/douche
-1 x par semaine
-
-2 points
-
-totalement
-indépendant, le
-soignant ne fait
-qu’apporter le plateau
-
-3. ALIMENTATION
-
-indépendant
-
-2. TOILETTE ET
-HABILLAGE
-
-1 point
-
-peut manger seul
-par moments
-
-présence du
-soignant tous les
-jours pour aide,
-stimulation,
-contrôle toilette et
-habillage
-
-4 points
-
-sonde naso-gastrique nécessite
-surveillance,
-stimulation
-
-a besoin
-d’encouragement
-a besoin d’une
-verbal, de compagnie aide pour certains
-aliments
-alimentation par
-
-peut manger seul,
-
-aide régulière mais
-partielle pour
-toilette, habillage et
-contrôle de 2 à 6 x
-par semaine
-
-3 points
-
-Evaluation des besoins en soins et en accompagnement – A
-
-assistance totale
-sans difficulté
-
-a des mouvements
-de collaboration,
-peut se laver le
-visage, les mains
-
-toilette complète
-et habillage par le
-personnel sans
-difficulté
-particulière
-
-5 points
-
-5
-
-assistance totale
-avec difficultés
-
-ne participe pas
-du tout
-
-le résident est
-totalement
-dépendant du
-soignant
-
-6 points
-
-834.2.12
-
-indépendant
-
-4. CONTINENCE
-
-1 point
-
-1 ou plusieurs x par
-semaine
-
-incontinence
-accidentelle, selles
-ou urines
-demandant
-l’intervention du
-personnel
-
-2 points
-
-ou porteur de sonde
-
-1 ou 2 x / 24h
-
-incontinence
-demandant
-l’intervention du
-personnel
-
-3 points
-
-Evaluation des besoins en soins et en accompagnement – A
-
-plus de 5 x / 24h
-
-6
-
-plus de 5 x /
-24h et nécessite
-l’intervention
-de 2 personnes
-
-changements de
-protection
-
-protection
-
-changements de
-protection
-3 à 5 x / 24h
-
-6 points
-
-conduites
-conduites
-régulières aux WC fréquentes aux
-WC
-changements de
-
-5 points
-
-conduites aux WC
-
-4 points
-
-834.2.12
-
-ou personne
-désorientée mais calme
-dans son monde ne
-nécessitant pas de
-temps spécifique lié à
-la désorientation
-
-orienté
-
-6. ORIENTATION
-
-indépendant
-
-5. SOMMEIL ET
-REPOS
-
-1 point
-
-désorientation faible besoin de donner
-ou occasionnelle
-quotidiennement des
-repères (espacetemps)
-
-2 ou 3 x par nuit
-
-insomnies
-demandant
-l’intervention du
-personnel
-
-5 points
-
-désorientation
-nécessitant
-accompagnement
-et surveillance
-reconnaissance des permanente
-proches
-fausse
-reconnaissance des
-proches
-
-désorientation
-nécessitant une
-surveillance
-régulière
-
-sieste avec aide
-pour coucher et
-lever
-
-sieste occasionnelle
-avec aide
-1 à 3 x par semaine
-
-1 x par nuit
-
-1 à 6 x par semaine
-
-1 à 3 x par mois
-
-insomnies
-demandant
-l’intervention du
-personnel
-
-4 points
-
-insomnies
-demandant
-l’intervention du
-personnel
-
-3 points
-
-insomnies
-demandant
-l’intervention du
-personnel
-
-2 points
-
-Evaluation des besoins en soins et en accompagnement – A
-
-désorientation
-totale avec
-agitation,
-angoisse,
-fugues
-
-7
-
-plus de 3 x par
-nuit
-
-inversion du
-rythme
-nycthéméral,
-état d’agitation
-nocturne
-demandant
-l’intervention
-du personnel
-
-6 points
-
-834.2.12
-
-humeur égale et stable
-
-8. ETAT
-PSYCHIQUE ET
-TROUBLES DU
-COMPORTEMENT
-
-spontanée et efficace
-
-7.
-COLLABORATION
-
-1 point
-
-besoin d’un soutien
-occasionnel
-
-collaboration avec
-de rares phases de
-non-participation
-
-2 points
-
-instabilité
-émotionnelle avec
-besoin régulier
-d’attention, d’écoute,
-de soutien
-
-passivité,
-collaboration avec
-stimulation
-occasionnelle
-
-3 points
-
-Evaluation des besoins en soins et en accompagnement – A
-
-perte de tout
-intérêt, de l’envie
-de vivre, état
-dépressif
-nécessitant une
-intervention et un
-soutien important
-
-négociations
-difficiles
-
-possibilités de
-négocier
-
-instabilité
-émotionnelle à
-tendance
-agressive,
-difficulté dans
-l’approche de la
-personne
-
-passivité,
-collaboration avec
-stimulation
-constante
-
-5 points
-
-collaboration
-difficile avec
-opposition et/ou
-stimulation
-
-4 points
-
-8
-
-troubles
-importants du
-comportement,
-agressivité
-marquée,
-angoisse +++,
-agitation
-
-pas de
-négociation
-possible
-
-attitude
-d’opposition
-(sabotage,
-agressivité,
-refus)
-
-6 points
-
-834.2.12
-
-sans problème
-
-9.
-COMMUNICATION
-SE FAIRE
-COMPRENDRE ET
-ETRE COMPRIS
-DES AUTRES
-
-1 point
-
-porteur d’appareil
-acoustique
-(entretien par le
-personnel)
-
-exprime
-partiellement ses
-besoins, nécessite
-une attention
-particulière du
-personnel
-
-2 points
-
-langage difficile à
-saisir, par
-exemple : troubles
-du langage, surdité
-importante
-
-4 points
-
-besoin de temps pour personne avec
-comprendre, avis,
-laquelle la
-sentiment
-communication ne
-peut se faire
-qu’avec des
-moyens non
-verbaux
-
-ne parle que sur
-stimulation,
-sollicitation,
-difficultés malgré
-appareil acoustique
-
-3 points
-
-Evaluation des besoins en soins et en accompagnement – A
-
-beaucoup de
-temps pour
-essayer de
-comprendre,
-décodage
-souvent
-impossible
-
-prend beaucoup de
-temps pour
-décoder les
-messages
-
-9
-
-incohérence par
-troubles
-psychiques
-
-6 points
-
-gros troubles de la
-diction, absence
-de communication
-
-5 points
-
-834.2.12
-
-aucun
-
-(soins donnés dans le
-but d’éviter un état
-pathologique)
-
-11. SOINS
-PREVENTIFS ET
-PRELEVEMENTS
-
-le résident prend seul
-ou pourrait prendre
-seul ses médicaments
-
-10. MEDICATION
-
-1 point
-
-préparation,
-distribution et
-contrôle de la prise
-par le personnel
-soignant, les
-médicaments sont
-pris en présence du
-soignant
-
-3 points
-
-occasionnel
-ou
-durée : jusqu’à
-15 minutes/jour
-durée :
-jusqu’à 30 minutes
-
-quotidien
-
-soin(s) préventif(s) soin(s) préventif(s)
-et/ou prélèvement(s) et/ou prélèvement(s)
-
-distribution des
-médicaments par le
-personnel soignant,
-le résident ne peut
-pas les préparer seul
-
-2 points
-
-Evaluation des besoins en soins et en accompagnement – A
-
-5 points
-
-quotidien
-
-soin(s)
-préventif(s)
-et/ou
-prélèvement(s)
-
-6 points
-
-10
-
-quotidien
-durée :
-durée :
-de 30 à 60 minutes de 60 à 90 minutes durée : plus de
-90 minutes
-
-quotidien
-
-soin(s) préventif(s) soin(s)
-et/ou
-préventif(s) et/ou
-prélèvement(s)
-prélèvement(s)
-
-4 points
-
-834.2.12
-
-quotidien
-durée : jusqu’à
-30 minutes/jour
-
-1 à 2 x par semaine
-
-au minimum
-30 minutes/semaine
-
-aucun
-
-de 30 à 60
-minutes/jour
-
-durée :
-durée :
-durée : plus de
-de 30 à 60 minutes de 60 à 90 minutes 90 minutes
-
-de 60 à 90
-minutes/jour
-
-11
-
-plus de
-90 minutes/jour
-
-quotidien
-
-durée :
-jusqu’à 30 minutes
-
-quotidien
-
-quotidien
-
-soin(s)
-thérapeutique(s)
-
-6 points
-
-quotidien
-
-soin(s)
-thérapeutique(s)
-
-5 points
-
-occasionnel
-ou
-durée : jusqu’à 15
-minutes/jour
-
-soin(s)
-thérapeutique(s)
-
-4 points
-
-soin(s)
-thérapeutique(s)
-
-3 points
-
-834.2.12
-
-soin(s)
-thérapeutique(s)
-
-2 points
-
-13. SOINS DE
-MAINTENANCE DE
-L’AUTONOMIE
-REEDUCATION
-
-aucun
-
-12. SOINS
-THERAPEUTIQUES
-
-1 point
-
-Evaluation des besoins en soins et en accompagnement – A
-
-–
-–
-
-–
-
-2 points
-
-soutien occasionnel
-1 à 2 x par semaine :
-au minimum
-30 minutes/semaine
-soutien régulier au
-minimum 3 x par
-semaine :
-au minimum
-2 heures/semaine
-
-3 points
-
-5 points
-
-6 points
-
-soutien quotidien : soutien quotidien : soutien
-30 minutes/jour
-de 30 à 60
-quotidien : de
-minutes/jour
-plus de
-60 minutes/jour
-
-4 points
-
-834.2.12
-
-12
-
-Chacun des critères varie de 1 à 6 en fonction de l’augmentation du temps d’intervention des soignants. En cas de
-doute, de lacune dans le descriptif, il faut toujours tenir compte du temps effectivement demandé.
-L’évaluation tient compte des soins nécessaires selon les besoins des résidants et donnés sur 24 heures.
-Rappel des scores :
-I 14–15
-A 16–21
-B 22–30
-C 31–40
-D 41–81
-
-Remarques générales
-
-échange social
-
-au résident et à son
-entourage
-
-14. SOINS
-RELATIONNELS
-
-1 point
-
-Evaluation des besoins en soins et en accompagnement – A
