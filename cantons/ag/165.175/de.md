@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "165.175"
 title: "Verordnung über die Löhne besonderer Personalkategorien"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/420/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/422/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/87"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über die Löhne besonderer Personalkategorien
-Vom 19. September 2001 (Stand 1. Januar 2013)
+Vom 19. September 2001 (Stand 1. Januar 2015)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 25 Abs. 1 des Gesetzes über die Grundzüge des Personalrechts (Personalgesetz, PersG) vom 16. Mai 2000 1) und § 2 Abs. 1 lit. a und b sowie Anhang II
@@ -63,8 +63,8 @@ Kriterien von § 10 des Dekrets über die Löhne des kantonalen Personals (Lohnd
 Festlegung des Lohns
 1
 Die Monatslöhne der Mitarbeiterinnen und Mitarbeiter in Ausbildung werden in
-den Anhängen 1–4 dieser Verordnung festgelegt. Es besteht Anspruch auf einen 13.
-Monatslohn.
+den Anhängen 1–4 dieser Verordnung festgelegt. Es besteht Anspruch auf einen
+13. Monatslohn.
 § 4*
 Zulagen
 1
@@ -218,7 +218,15 @@ Beschluss
 03.06.2009
 23.02.2011
 23.02.2011
+23.02.2011
+23.02.2011
+23.02.2011
+23.02.2011
+23.02.2011
 27.06.2012
+18.06.2014
+18.06.2014
+18.06.2014
 
 6
 
@@ -234,7 +242,15 @@ Inkrafttreten
 01.09.2009
 01.08.2011
 01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
 01.01.2013
+01.01.2015
+01.01.2015
+01.01.2015
 
 Element
 §2
@@ -248,7 +264,15 @@ Element
 § 12 Abs. 3
 § 1 Abs. 1, lit. c)
 Titel 3.
+Anhang I
+Anhang II
 Anhang III
+Anhang IV
+Anhang V
+Anhang III
+Anhang I
+Anhang III
+Anhang IV
 
 Änderung
 totalrevidiert
@@ -263,6 +287,14 @@ eingefügt
 geändert
 geändert
 Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 
 AGS Fundstelle
 AGS 2005 S. 357
@@ -276,7 +308,15 @@ AGS 2006 S. 169
 AGS 2009 S. 168
 AGS 2011/3-16
 AGS 2011/3-16
+AGS 2011/3-16
+AGS 2011/3-16
+AGS 2011/3-16
+AGS 2011/3-16
+AGS 2011/3-16
 AGS 2012/5-9
+AGS 2014/5-2
+AGS 2014/5-2
+AGS 2014/5-2
 
 165.175
 
@@ -293,7 +333,15 @@ Titel 3.
 § 10 Abs. 1
 § 12
 § 12 Abs. 3
+Anhang I
+Anhang I
+Anhang II
 Anhang III
+Anhang III
+Anhang III
+Anhang IV
+Anhang IV
+Anhang V
 
 Beschluss
 23.02.2011
@@ -307,7 +355,15 @@ Beschluss
 16.08.2006
 16.08.2006
 03.06.2009
+23.02.2011
+18.06.2014
+23.02.2011
+23.02.2011
 27.06.2012
+18.06.2014
+23.02.2011
+18.06.2014
+23.02.2011
 
 Inkrafttreten
 01.08.2011
@@ -321,7 +377,15 @@ Inkrafttreten
 01.01.2007
 01.01.2007
 01.09.2009
+01.08.2011
+01.01.2015
+01.08.2011
+01.08.2011
 01.01.2013
+01.01.2015
+01.08.2011
+01.01.2015
+01.08.2011
 
 Änderung
 geändert
@@ -336,6 +400,14 @@ geändert
 totalrevidiert
 eingefügt
 Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 
 AGS Fundstelle
 AGS 2011/3-16
@@ -349,7 +421,15 @@ AGS 2011/3-16
 AGS 2006 S. 169
 AGS 2006 S. 169
 AGS 2009 S. 168
+AGS 2011/3-16
+AGS 2014/5-2
+AGS 2011/3-16
+AGS 2011/3-16
 AGS 2012/5-9
+AGS 2014/5-2
+AGS 2011/3-16
+AGS 2014/5-2
+AGS 2011/3-16
 
 7
 
@@ -672,7 +752,7 @@ Sozialarbeiterinnen und Sozialarbeiter berufsbegleitend ab vollendetem
 
 165.175
 
-Anhang III 1 (Stand 1. Januar 2013)
+Anhang III 1 (Stand 1. Januar 2015) 2
 Lohnansätze für Praktikantinnen und Praktikanten (mit Ausnahme der Berufspraktikantinnen und Berufspraktikanten gemäss § 6 Abs. 1)
 Ziff. 1
 Praktikum vor Aufnahme der Ausbildung
@@ -684,19 +764,18 @@ Lohnrahmen
 Nutzen eher gering. Hilfskraft ohne grosse
 Verantwortung. Kurze Einsatzdauer (bis 12 Wochen).
 
-550.– bis 1'000.–
+700.– bis 1'200.–
 
-Erheblicher Nutzen. Übernahme von
-Verantwortung. Längere Einsatzdauer
-(ab 12 Wochen).
+Erheblicher Nutzen. Übernahme von Verantwortung.
+Längere Einsatzdauer (ab 12 Wochen).
 
-1'000.– bis 1'600.–
+1'200.– bis 1'800.–
 
 Ziff. 1a
 Verwaltungs-Praktikum für Maturandinnen und Maturanden
 Jahrespraktikum (100 %)
 
-Fr. 1'600.- pro Monat
+Fr. 1'800.- pro Monat
 
 Ziff. 2
 Praktikum während des Studiums an einer höheren Fachschule respektive
@@ -707,20 +786,21 @@ Lohnrahmen
 (Monatslohn in Fr.)
 
 Nutzen eher gering. Kurz nach Beginn des Studiums.
-Kurze Einsatzdauer
-(bis 12 Wochen).
+Kurze Einsatzdauer (bis 12 Wochen).
 
-900.– bis 1'300.–
+1'700.– bis 2'200.–
 
 Erheblicher Nutzen. Übernahme von Verantwortung.
 Längere Einsatzdauer (ab 12 Wochen). Studierende kurz
 vor Abschluss des Bachelor-Diploms.
 
-1'300.– bis 1'800.–
+2'200.– bis 2'500.–
 
 1
+2
 
 Anhang III zur Verordnung über die Löhne besonderer Personalkategorien vom 19. September 2001 (SAR 165.175)
+AGS 2014/5-2
 
 1
 
@@ -737,14 +817,21 @@ Lohnrahmen
 Nutzen eher gering. Kurze Einsatzdauer (bis 12
 Wochen).
 
-1'100.– bis 1'800.–
+2'200.– bis 2'900.–
 
 Erheblicher Nutzen. Übernahme von Verantwortung.
 Längere Einsatzdauer (ab 12 Wochen). Eventuell mit
 Erfahrung und Vorkenntnissen.
 
-1'800.– bis 2'500.–
+2'800.– bis 3'100.–
 
+Ziff. 3a
+Bei Praktikantinnen und Praktikanten, die während oder nach einer Zweitausbildung
+ein Praktikum gemäss Ziffer 3 (nach Abschluss einer höheren Fachschule respektive
+nach Abschluss des Bachelor-Studiums oder während des Master-Studiums an einer
+Hochschule) absolvieren und bereits über eine abgeschlossene Berufsausbildung
+sowie über mehrjährige Berufserfahrung verfügen, kann der Lohnrahmen gemäss
+Anhang III Ziffer 4 festgelegt werden.
 Ziff. 4
 Praktikum nach Abschluss des Master-Studiums an einer Hochschule
 Nutzen Arbeitgeber
@@ -755,13 +842,16 @@ Lohnrahmen
 Nutzen eher gering. In der Regel kurze Einsatzdauer (bis
 12 Wochen). Aufgabenbereich weniger anspruchsvoll.
 
-2'000.– bis 3'000.–
+3'100.– bis 3'500.–
 
 Erheblicher Nutzen. Längere Einsatzdauer (ab 12
 Wochen). Anspruchsvoller Aufgabenbereich.
 
-3'000.– bis 4'500.–
+3'500.– bis 4'500.–
 
+2
+
+165.175
 Ziff. 5
 Rechtspraktika
 1
@@ -769,28 +859,27 @@ Rechtspraktika
 Nach Abschluss des Bachelor-Studiums oder während des Master-Studiums
 
 Nutzen Arbeitgeber
-Erheblicher Nutzen. In der Regel 6 Monate oder länger.
-Anspruchsvoller Aufgabenbereich.
-
-2
 
 Lohnrahmen
 (Monatslohn in Fr.)
-2'200.– bis 2'800.–
 
-165.175
-
+Erheblicher Nutzen. In der Regel 6 Monate oder länger.
+Anspruchsvoller Aufgabenbereich.
 2
+
+2'800.– bis 3'100.–
 
 Nach Abschluss des Master-Studiums
 
 Nutzen Arbeitgeber
-Erheblicher Nutzen. In der Regel 6 Monate oder länger.
-Anspruchsvoller Aufgabenbereich.
 
 Lohnrahmen
 (Monatslohn in Fr.)
-3'000.– bis 4'500.–
+
+Erheblicher Nutzen. In der Regel 6 Monate oder länger.
+Anspruchsvoller Aufgabenbereich.
+
+3'500.– bis 4'500.–
 
 Ziff. 6
 Bei der Festlegung des Nutzens und der individuellen Lohnfindung sind folgende
@@ -824,17 +913,20 @@ Fr. 1'500.– pro Monat
 
 3
 
-Anhang IV
-
 165.175
-
-Anhang IV
+Anhang IV 1 (Stand 1. Januar 2015) 2
 Ausbildung
 Polizist/in
 
+1
+2
+
 Monatslohn
 Fr.
-4'370.– bis 4'700.–
+4'400.– bis 4'850.–
+
+Anhang IV zur Verordnung über die Löhne besonderer Personalkategorien vom 19. September 2001 (SAR 165.175)
+AGS 2014/5-2
 
 1
 
