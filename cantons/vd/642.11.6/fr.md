@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "642.11.6"
 title: "RÈGLEMENT concernant la perception des contributions"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/130097/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/130109/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23120"
 format: "pdf"
 ---
 
-Adopté le 16.03.2005, entrée en vigueur le 01.01.2005 - Etat au 01.01.2014 (en vigueur)
+Adopté le 16.03.2005, entrée en vigueur le 01.01.2005 - Etat au 01.01.2015 (en vigueur)
 
 RÈGLEMENT
 concernant la perception des contributions
@@ -38,8 +38,8 @@ Art. 2 3, 5, 7, 8
 1
 
 L'intérêt rémunératoire sur les montants versés avant les échéances fixées par les règlements du Conseil d'Etat relatifs à la
-perception échelonnée des impôts des personnes physiques Aet des personnes morales B(art. 223, al. 2 LI C) est calculé au
-taux de :
+perception échelonnée des impôts des personnes physiques et des personnes morales (art. 223, al. 2 LI) est calculé au taux
+de :
 – 1,5 % l'an dès le 1er janvier 2001 ;
 – 2 % l'an dès le 1er mars 2001 ;
 – 1,5 % l'an dès le 1er mars 2002 ;
@@ -129,7 +129,7 @@ Art. 9
 
 L'escompte en cas de remboursement d'avances (art. 226, al. 1 LI A) est égal à la moitié de l'intérêt rémunératoire versé sur
 les avances remboursées. Il est au minimum de 20 francs.
-Art. 10 1, 2, 3, 4, 5, 6, 7, 8, 9
+Art. 10 1, 2, 3, 4, 5, 6, 7, 8, 9, 10
 1
 
 Pour la période fiscale 2003, le montant des tranches fixé sur la base de l'impôt 2002 est indexé de 8 % pour l'impôt sur le
@@ -172,6 +172,9 @@ des personnes physiques. Il n'y a pas d'indexation pour l'impôt sur la fortune.
 12
 Pour le calcul des tranches 2014, l'indexation se rapportant à la période fiscale2014 est de 2% pour l'impôt sur le revenu
 des personnes physiques. Il n'y a pas d'indexation pour l'impôt sur la fortune.
+13
+Pour le calcul des tranches 2015, l'indexation se rapportant à la période fiscale 2015 est de 2% pour l'impôt sur le revenu
+et pour l'impôt sur la fortune des personnes physiques.
 Art. 11 1
 
 …
@@ -234,7 +237,7 @@ Art. 19
 Le Département des finances est chargé de l'exécution du présent règlement qui entre en vigueur le 1er janvier 2005.
 
 en vigueur
-Etat au 01.01.2014
+Etat au 01.01.2015
 
 Tableau des modifications ( RPerc )
 
@@ -642,9 +645,66 @@ Art.
 Alinéa(s)
 13
 
+642.11.6-11
+
+En vigueur le
+
+modif. en
+bloc le 16.12.2015
+
+Etat
+Introduction
+
+(RA/FAO 29.12.2015)
+
+historique
+
+ev le 01.01.2016
+
+(RA/FAO 29.12.2015)
+Actes liés
+
+Art.
+2
+
+Alinéa(s)
+1
+
+3
+
 En vigueur le
 
 Etat
+Modification
+
+historique
+
+1
+
+Modification
+
+historique
+
+4
+
+1
+
+Modification
+
+historique
+
+5
+
+1
+
+Modification
+
+historique
+
+10
+
+14
+
 Introduction
 
 historique
@@ -673,8 +733,12 @@ lien vers article
 
 Comm. A : Règlement du 22.11.2006 relatif à la perception échelonnée des impôts des personnes
 physiques (RSV 642.11.7)
+Comm. A : Règlement du 28.01.2004 relatif à la perception échelonnée des impôts des personnes
+physiques (RSV 642.11.7)
 Comm. B : Règlement du 12.03.2003 relatif à la perception échelonnée des impôts des personnes
 morales (RSV 642.11.8)
+Comm. B : Règlement du 28.01.2004 relatif à la perception échelonnée des impôts des personnes
+physiques (RSV 642.11.7)
 Comm. C : Loi du 04.07.2000 sur les impôts directs cantonaux (RSV 642.11)
 
 Art. 3
