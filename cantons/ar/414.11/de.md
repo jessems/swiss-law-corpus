@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "414.11"
 title: "Einführungsgesetz zum Bundesgesetz über die Berufsbildung"
 lang: "de"
-version: "2008-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/414.11/versions/400/show_as_json"
+version: "2015-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/414.11/versions/879/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2153"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz<br>zum Bundesgesetz über die Berufsbildung
 
 (EG zum BBG)
 
-vom 24.09.2007 (Stand 01.01.2008)
+vom 24.09.2007 (Stand 01.01.2015)
 
 Der Kantonsrat von Appenzell Ausserrhoden,
 
@@ -60,6 +60,14 @@ beschliesst:
 - d) Art und Umfang der Leistungen;
 - e) die Aufsicht durch den Kanton.
 
+# (2.1) II.a Lehrende \*
+
+###### Art. 4a \*
+
+<sup>1</sup> Der Inhalt des Berufsauftrages für Lehrende an der Berufsfachschule richtet sich nach den Bestimmungen des Gesetzes über die Mittel- und Hochschulen[^4].
+
+<sup>2</sup> Die Netto-Gesamtarbeitszeit richtet sich nach der Personalgesetzgebung.
+
 # (3.) III. Organe
 
 ###### Art. 5 Regierungsrat
@@ -83,7 +91,7 @@ beschliesst:
 
 ###### Art. 8 Prüfungskommission
 
-<sup>1</sup> Der Regierungsrat wählt eine Prüfungskommission, welche die Prüfungen der Bildung in beruflicher Praxis und der berufskundlichen schulischen Bildung[^4] beaufsichtigt. Er regelt die Zusammensetzung und die Aufgaben sowie die weiteren Einzelheiten.
+<sup>1</sup> Der Regierungsrat wählt eine Prüfungskommission, welche die Prüfungen der Bildung in beruflicher Praxis und der berufskundlichen schulischen Bildung[^5] beaufsichtigt. Er regelt die Zusammensetzung und die Aufgaben sowie die weiteren Einzelheiten.
 
 ###### Art. 9 Schulleitung der Berufsfachschule
 
@@ -125,9 +133,13 @@ beschliesst:
 
 <sup>1</sup> Der Kanton sorgt für den Zugang zu Schulen der höheren Berufsbildung sowie zu Kursen, die auf Berufs- und höhere Fachprüfungen vorbereiten.
 
+###### Art. 14a \* Anerkennung von Ausbildungsgängen
+
+<sup>1</sup> Für die Anerkennung von Bildungsgängen der höheren Berufsbildung gelten die Regelungen des Gesetzes über die Mittel- und Hochschulen[^6] sinngemäss.
+
 ###### Art. 15 Fachkundige individuelle Begleitung
 
-<sup>1</sup> Ist in der beruflichen Grundbildung[^5] der Bildungserfolg gefährdet, so entscheidet das Departement Bildung nach Anhörung der lernenden Person und des Anbietenden der Bildung über eine fachkundige individuelle Begleitung.
+<sup>1</sup> Ist in der beruflichen Grundbildung[^7] der Bildungserfolg gefährdet, so entscheidet das Departement Bildung nach Anhörung der lernenden Person und des Anbietenden der Bildung über eine fachkundige individuelle Begleitung.
 
 ###### Art. 16 Allgemeine Weiterbildung
 
@@ -163,7 +175,7 @@ beschliesst:
 
 ###### Art. 21 Überbetriebliche Kurse
 
-<sup>1</sup> Die Organisationen der Arbeitswelt[^6] bieten überbetriebliche Kurse[^7] an. Sie werden bei dieser Aufgabe durch den Kanton insbesondere finanziell unterstützt.
+<sup>1</sup> Die Organisationen der Arbeitswelt[^8] bieten überbetriebliche Kurse[^9] an. Sie werden bei dieser Aufgabe durch den Kanton insbesondere finanziell unterstützt.
 
 # (6.) VI. Qualifikationsverfahren und Ausweise
 
@@ -281,7 +293,7 @@ beschliesst:
 
 ###### Art. 35 Verfahren
 
-<sup>1</sup> Verfügungen, die aufgrund dieses Gesetzes erlassen worden sind, können nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege[^8] angefochten werden.
+<sup>1</sup> Verfügungen, die aufgrund dieses Gesetzes erlassen worden sind, können nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege[^10] angefochten werden.
 
 ###### Art. 36 Disziplinarmassnahmen in kantonalen Berufsfachschulen
 
@@ -295,27 +307,27 @@ beschliesst:
 
 ###### Art. 37 Meldepflicht für Strafurteile
 
-<sup>1</sup> Spricht eine Behörde gestützt auf das Bundesgesetz über die Berufsbildung[^9] eine Strafe aus, meldet sie den Sachverhalt und die Höhe der ausgesprochenen Busse und allfällige Massnahmen dem Departement Bildung. Das Departement Bildung ist ermächtigt, die Urteile für die Ausübung der Aufsicht zu verwenden.
+<sup>1</sup> Spricht eine Behörde gestützt auf das Bundesgesetz über die Berufsbildung[^11] eine Strafe aus, meldet sie den Sachverhalt und die Höhe der ausgesprochenen Busse und allfällige Massnahmen dem Departement Bildung. Das Departement Bildung ist ermächtigt, die Urteile für die Ausübung der Aufsicht zu verwenden.
 
 # (11.) XI. Schlussbestimmungen
 
 ###### Art. 38 Änderung bisherigen Rechts
 
-<sup>1</sup> Die nachstehenden Erlasse werden wie folgt geändert:[^10]
+<sup>1</sup> Die nachstehenden Erlasse werden wie folgt geändert:[^12]
 
-- a) Gesetz vom 24. September 2000 über Schule und Bildung [^11];
-- b) Gesetz vom 7. Juni 1998 über die Landwirtschaft [^12];
-- c) Verordnung vom 26. März 2001 zum Gesetz über Schule und Bildung[^13].
+- a) Gesetz vom 24. September 2000 über Schule und Bildung [^13];
+- b) Gesetz vom 7. Juni 1998 über die Landwirtschaft [^14];
+- c) Verordnung vom 26. März 2001 zum Gesetz über Schule und Bildung[^15].
 
 ###### Art. 39 Aufhebung bisherigen Rechts
 
 <sup>1</sup> Die nachstehenden Erlasse werden aufgehoben:
 
-- a) Gesetz vom 26. April 1987 über die Einführung des Bundesgesetzes vom 19. April 1978 über die Berufsbildung[^14];
-- b) Verordnung vom 13. Juni 1988 zum Einführungsgesetz vom 26. April 1987 zum Bundesgesetz über die Berufsbildung[^15];
-- c) Verordnung vom 29. März 1976 über die Aufgaben der Berufsberater[^16];
-- d) Verordnung vom 25. Mai 1993 über die Lehrabschlussprüfungen[^17];
-- e) Verordnung vom 11. Juli 1995 über die landwirtschaftliche Berufsbildung[^18].
+- a) Gesetz vom 26. April 1987 über die Einführung des Bundesgesetzes vom 19. April 1978 über die Berufsbildung[^16];
+- b) Verordnung vom 13. Juni 1988 zum Einführungsgesetz vom 26. April 1987 zum Bundesgesetz über die Berufsbildung[^17];
+- c) Verordnung vom 29. März 1976 über die Aufgaben der Berufsberater[^18];
+- d) Verordnung vom 25. Mai 1993 über die Lehrabschlussprüfungen[^19];
+- e) Verordnung vom 11. Juli 1995 über die landwirtschaftliche Berufsbildung[^20].
 
 ###### Art. 40 Übergangsbestimmung
 
@@ -323,9 +335,9 @@ beschliesst:
 
 ###### Art. 41 Inkrafttreten
 
-<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum[^19].
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum[^21].
 
-<sup>2</sup> Der Regierungsrat bestimmt das Inkrafttreten[^20].
+<sup>2</sup> Der Regierungsrat bestimmt das Inkrafttreten[^22].
 
 Lf. Nr. / Abl. 1003
 
@@ -334,30 +346,38 @@ Lf. Nr. / Abl. 1003
 | Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | 24.09.2007 | 01.01.2008 | Erlass | Erstfassung | 1003 |
+| 24.03.2014 | 01.01.2015 | Titel 2.1 | eingefügt | 1271 / 2014, S. 351 |
+| 24.03.2014 | 01.01.2015 | Art. 4a | eingefügt | 1271 / 2014, S. 351 |
+| 24.03.2014 | 01.01.2015 | Art. 14a | eingefügt | 1271 / 2014, S. 351 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 24.09.2007 | 01.01.2008 | Erstfassung | 1003 |
+| Titel 2.1 | 24.03.2014 | 01.01.2015 | eingefügt | 1271 / 2014, S. 351 |
+| Art. 4a | 24.03.2014 | 01.01.2015 | eingefügt | 1271 / 2014, S. 351 |
+| Art. 14a | 24.03.2014 | 01.01.2015 | eingefügt | 1271 / 2014, S. 351 |
 
 [^1]: KV (bGS 111.1)
 [^2]: BBG (SR 412.10)
 [^3]: Art. 33 ff. BBG
-[^4]: Art. 16 Abs. 1 lit. a und b BBG
-[^5]: Art. 17 Abs. 2 BBG
-[^6]: Art. 1 Abs. 1 BBG
-[^7]: Art. 23 Abs. 2 BBG
-[^8]: bGS 143.1
-[^9]: Art. 62 und 63 BBG
-[^10]: Die Änderungen wurden in den betroffenen Erlassen eingefügt.
-[^11]: Schulgesetz (bGS 411.0)
-[^12]: bGS 920.1
-[^13]: Schulverordnung (bGS 411.1)
-[^14]: bGS 414.11 (lf. Nr. 250)
-[^15]: bGS 414.111 (lf. Nr. 281)
-[^16]: bGS 414.112 (aGS V/704)
-[^17]: bGS 414.23 (lf. Nr. 431)
-[^18]: bGS 924.1 (lf. Nr. 566)
-[^19]: Die Referendumsfrist ist am 27. November 2007 unbenutzt abgelaufen (Abl. 2007, S. 1304).
-[^20]: 1. Januar 2008 (Abl. 2007, S. 1335)
+[^4]: MHG (bGS 413.1)
+[^5]: Art. 16 Abs. 1 lit. a und b BBG
+[^6]: MHG (bGS 413.1)
+[^7]: Art. 17 Abs. 2 BBG
+[^8]: Art. 1 Abs. 1 BBG
+[^9]: Art. 23 Abs. 2 BBG
+[^10]: bGS 143.1
+[^11]: Art. 62 und 63 BBG
+[^12]: Die Änderungen wurden in den betroffenen Erlassen eingefügt.
+[^13]: Schulgesetz (bGS 411.0)
+[^14]: bGS 920.1
+[^15]: Schulverordnung (bGS 411.1)
+[^16]: bGS 414.11 (lf. Nr. 250)
+[^17]: bGS 414.111 (lf. Nr. 281)
+[^18]: bGS 414.112 (aGS V/704)
+[^19]: bGS 414.23 (lf. Nr. 431)
+[^20]: bGS 924.1 (lf. Nr. 566)
+[^21]: Die Referendumsfrist ist am 27. November 2007 unbenutzt abgelaufen (Abl. 2007, S. 1304).
+[^22]: 1. Januar 2008 (Abl. 2007, S. 1335)
