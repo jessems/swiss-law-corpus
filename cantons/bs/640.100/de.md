@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "640.100"
 title: "Gesetz über die direkten Steuern"
 lang: "de"
-version: "2014-07-01"
-source: "https://www.lexfind.ch/tolv/12425/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/12428/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3099"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Steuergesetz
 640.100
 
 Gesetz über die direkten Steuern (Steuergesetz)
-Vom 12. April 2000 (Stand 1. Juli 2014)
+Vom 12. April 2000 (Stand 1. Januar 2015)
 Der Grosse Rat des Kantons Basel-Stadt
 beschliesst:
 
@@ -111,8 +111,7 @@ haben.
 
 b) Andere steuerbare Werte
 
-Natürliche Personen ohne steuerrechtlichen Wohnsitz oder Aufenthalt in der Schweiz sind aufgrund wirtschaftlicher Zugehörigkeit
-steuerpflichtig, wenn sie:
+Natürliche Personen ohne steuerrechtlichen Wohnsitz oder Aufenthalt in der Schweiz sind aufgrund wirtschaftlicher Zugehörigkeit steuerpflichtig, wenn sie:
 a)
 im Kanton eine Erwerbstätigkeit ausüben;
 1
@@ -195,7 +194,8 @@ Die Steuerpflicht beginnt mit dem Tag, an dem die steuerpflichtige
 Person im Kanton steuerrechtlichen Wohnsitz oder Aufenthalt nimmt
 oder im Kanton steuerbare Werte erwirbt.
 2
-Die Steuerpflicht endet mit dem Tode oder dem Wegzug der steuerpflichtigen Person aus dem Kanton oder mit dem Wegfall der im Kanton steuerbaren Werte.
+Die Steuerpflicht endet mit dem Tode oder dem Wegzug der steuerpflichtigen Person aus dem Kanton oder mit dem Wegfall der im
+Kanton steuerbaren Werte.
 3
 Bei Zuzug aus einem anderen Kanton beginnt die Steuerpflicht auf
 Grund persönlicher Zugehörigkeit am ersten Tag der Steuerperiode,
@@ -206,9 +206,11 @@ vorangehenden Steuerperiode. Kapitalleistungen gemäss § 39 sind
 steuerbar, wenn die steuerpflichtige Person im Zeitpunkt der Fälligkeit im Kanton steuerrechtlichen Wohnsitz hat. 5)
 4
 Bei wirtschaftlicher Zugehörigkeit im Kanton und steuerrechtlichem
-Wohnsitz in einem anderen Kanton besteht die Steuerpflicht im Kanton für die Dauer der gesamten Steuerperiode, auch wenn die wirtschaftliche Zugehörigkeit im Laufe des Jahres begründet, verändert
-oder aufgehoben wird. Bei der Vermögenssteuer wird der Wert der
-Vermögensobjekte im Verhältnis zur Dauer ihrer Zugehörigkeit bemessen. Das Gleiche gilt sinngemäss auch bei wirtschaftlicher Zugehörigkeit in einem anderen Kanton und steuerrechtlichem Wohnsitz
+Wohnsitz in einem anderen Kanton besteht die Steuerpflicht im
+Kanton für die Dauer der gesamten Steuerperiode, auch wenn die
+wirtschaftliche Zugehörigkeit im Laufe des Jahres begründet, verändert oder aufgehoben wird. Bei der Vermögenssteuer wird der Wert
+der Vermögensobjekte im Verhältnis zur Dauer ihrer Zugehörigkeit
+bemessen. Das Gleiche gilt sinngemäss auch bei wirtschaftlicher Zugehörigkeit in einem anderen Kanton und steuerrechtlichem Wohnsitz
 im Kanton. Im Übrigen werden das Einkommen und das Vermögen
 zwischen den beteiligten Kantonen in sinngemässer Anwendung der
 Grundsätze des Bundesrechts über das Verbot der interkantonalen
@@ -1345,7 +1347,7 @@ bisherigen Titel 2. und 3. zu 3. und 4.
 2013; Geschäftsnr. 13.0779).
 67)
 § 37 Abs. 3: Die Frankenbeträge dieser Bestimmung werden gemäss § 37 an
-die Teuerung angepasst; die Anpassungen sind im Anhang 1 aufgeführt.
+die Teuerung angepasst; die Anpassungen sind im Anhang 1 aufgeführt. Ausgleich der kalten Progression: Siehe zudem Anhang 3.
 62)
 
 24
@@ -1969,8 +1971,8 @@ Allgemeine Steuern
 (1. Teil/3. Abschn./A./IV.) 2. Mithaftung
 § 65.
 Endet die Steuerpflicht einer juristischen Person, haften die mit ihrer
-Verwaltung und die mit ihrer Liquidation betrauten Personen solidarisch für die von ihr geschuldeten Steuern bis zum Betrag des Liquidationsergebnisses oder, falls die juristische Person ihren Sitz oder
-die tatsächliche Verwaltung ins Ausland verlegt, bis zum Betrag ihres
+Verwaltung und die mit ihrer Liquidation betrauten Personen solidarisch für die von ihr geschuldeten Steuern bis zum Betrag des Liquidationsergebnisses oder, falls die juristische Person ihren Sitz oder die
+tatsächliche Verwaltung ins Ausland verlegt, bis zum Betrag ihres
 Reinvermögens. Die Haftung entfällt, wenn die haftende Person nachweist, dass sie alle nach den Umständen gebotene Sorgfalt angewendet hat.
 2
 Mit der steuerpflichtigen juristischen Person haften solidarisch die
@@ -2206,7 +2208,9 @@ Kapitalzuwachs aus Erbschaft, Vermächtnis oder Schenkung.
 
 d) Unternehmensumstrukturierungen
 
-Stille Reserven einer juristischen Person werden bei Umstrukturierungen, insbesondere im Fall der Fusion, Spaltung oder Umwandlung, nicht besteuert, soweit die Steuerpflicht in der Schweiz fortbesteht und die bisher für die Gewinnsteuer massgeblichen Werte übernommen werden:
+Stille Reserven einer juristischen Person werden bei Umstrukturierungen, insbesondere im Fall der Fusion, Spaltung oder Umwandlung,
+nicht besteuert, soweit die Steuerpflicht in der Schweiz fortbesteht
+und die bisher für die Gewinnsteuer massgeblichen Werte übernommen werden:
 a)
 bei der Umwandlung in eine Personenunternehmung oder in
 eine andere juristische Person;
@@ -2284,9 +2288,9 @@ e) Ersatzbeschaffungen
 
 Werden Gegenstände des betriebsnotwendigen Anlagevermögens
 ersetzt, so können die stillen Reserven auf die als Ersatz erworbenen
-Anlagegüter übertragen werden, wenn diese ebenfalls betriebsnotwendig sind und sich in der Schweiz befinden. Vorbehalten bleibt
-die Besteuerung beim Ersatz von Liegenschaften durch Gegenstände
-des beweglichen Vermögens. 94)
+Anlagegüter übertragen werden, wenn diese ebenfalls betriebsnotwendig sind und sich in der Schweiz befinden. Vorbehalten bleibt die
+Besteuerung beim Ersatz von Liegenschaften durch Gegenstände des
+beweglichen Vermögens. 94)
 1bis
 Beim Ersatz von Beteiligungen können die stillen Reserven auf
 eine neue Beteiligung übertragen werden, sofern die veräusserte Beteiligung mindestens 10 Prozent des Grund- oder Stammkapitals oder
@@ -2298,8 +2302,7 @@ Findet die Ersatzbeschaffung nicht im gleichen Geschäftsjahr statt,
 kann im Umfang der stillen Reserven eine Rückstellung gebildet werden. Diese Rückstellung ist innert angemessener Frist zur Abschreibung auf dem Ersatzobjekt zu verwenden oder zugunsten der Erfolgsrechnung aufzulösen.
 3
 Als betriebsnotwendig gilt nur Anlagevermögen, das dem Betrieb
-unmittelbar dient; ausgeschlossen sind insbesondere Vermögensobjekte, die dem Unternehmen nur als Vermögensanlage oder nur
-durch ihren Ertrag dienen.
+unmittelbar dient; ausgeschlossen sind insbesondere Vermögensobjekte, die dem Unternehmen nur als Vermögensanlage oder nur durch ihren Ertrag dienen.
 1
 
 94)
@@ -2389,8 +2392,7 @@ Domizilgesellschaften
 
 a) Beteiligungsabzug 99)
 
-Die Gewinnsteuer einer Kapitalgesellschaft oder Genossenschaft ermässigt sich im Verhältnis des Nettoertrages aus den Beteiligungsrechten zum gesamten Reingewinn, wenn die Gesellschaft oder
-Genossenschaft: 100)
+Die Gewinnsteuer einer Kapitalgesellschaft oder Genossenschaft ermässigt sich im Verhältnis des Nettoertrages aus den Beteiligungsrechten zum gesamten Reingewinn, wenn die Gesellschaft oder Genossenschaft: 100)
 a)
 zu mindestens 10 Prozent am Grund- oder Stammkapital einer anderen Gesellschaft beteiligt ist;
 b)
@@ -2544,8 +2546,8 @@ Steuergesetz
 (1. Teil/3. Abschn./B./II.) 3. Vereine, Stiftungen, kollektive
 Kapitalanlagen und übrige juristische Personen 104)
 § 81. 105)
-Die Gewinnsteuer der Vereine, Stiftungen, kollektiven Kapitalanlagen mit direktem Grundbesitz und der übrigen juristischen
-Personen beträgt 9 Prozent des steuerbaren Reingewinns.
+Die Gewinnsteuer der Vereine, Stiftungen, kollektiven Kapitalanlagen mit direktem Grundbesitz und der übrigen juristischen Personen
+beträgt 9 Prozent des steuerbaren Reingewinns.
 1
 
 (1. Teil/3. Abschn./B.) III. Zeitliche Grundlagen
@@ -2721,7 +2723,8 @@ Ansätzen bewertet.
 
 (1. Teil/4. Abschn./I.) 3. Steuertarif
 § 92.
-Die Steuerverwaltung bestimmt die Höhe des Steuerabzugs entsprechend den für die Einkommenssteuer natürlicher Personen geltenden Steuersätzen.
+Die Steuerverwaltung bestimmt die Höhe des Steuerabzugs entsprechend den für die Einkommenssteuer natürlicher Personen geltenden
+Steuersätzen.
 2
 Bei der Festsetzung der Steuertarife werden Pauschalen für Berufsunkosten (§ 27) und Versicherungsprämien (§ 32 Abs. 1 lit. d, f und g)
 sowie Abzüge für Familienlasten (§ 35) berücksichtigt.
@@ -3054,8 +3057,9 @@ nach Abs. 3.
 
 b) Besitzdauerabzug
 
-Zur Abgeltung der Besitzesdauer wird auf dem nach § 106 ermittelten Gewinn ein Abzug vorgenommen. Er beträgt ab dem sechsten und für jedes weitere Besitzjahr 3 Prozent, höchstens jedoch 60
-Prozent des Gewinns.
+Zur Abgeltung der Besitzesdauer wird auf dem nach § 106 ermittelten Gewinn ein Abzug vorgenommen. Er beträgt ab dem sechsten und
+für jedes weitere Besitzjahr 3 Prozent, höchstens jedoch 60 Prozent
+des Gewinns.
 2
 Als Besitzesdauer gilt der Zeitraum, während welchem die steuerpflichtige Person Eigentümerin des veräusserten Grundstücks war
 oder die wirtschaftliche Verfügungsgewalt darüber hatte. Für ihre Berechnung gelten die Bestimmungen über die Entstehung der Steuer
@@ -3324,9 +3328,8 @@ Lebenden an Erben oder Nichterben und die Errichtung einer Stiftung zu Lebzeiten
 
 c) Versicherungsansprüche
 
-Die Erbschafts- und Schenkungssteuer wird erhoben auf Zuwendungen von Versicherungsbeträgen, die mit oder nach dem Tod
-des Erblassers oder der Erblasserin oder zu Lebzeiten des Schenkers
-oder der Schenkerin fällig werden, soweit sie nicht der Einkommenssteuer unterliegen.
+Die Erbschafts- und Schenkungssteuer wird erhoben auf Zuwendungen von Versicherungsbeträgen, die mit oder nach dem Tod des Erblassers oder der Erblasserin oder zu Lebzeiten des Schenkers oder der
+Schenkerin fällig werden, soweit sie nicht der Einkommenssteuer unterliegen.
 1
 
 § 124.
@@ -3560,9 +3563,9 @@ als der Mehrbetrag des Vermögensanfalls. 127)
 
 (1. Teil/7. Abschn./V.) 3. Berechnungsregeln
 § 132.
-In die Berechnung der Steuer einzubeziehen sind frühere Zuwendungen der verstorbenen oder der schenkenden Person an den
-gleichen Empfänger oder die gleiche Empfängerin, einschliesslich solcher nach § 126 lit. d–f. Für frühere Zuwendungen bezahlte Steuern
-sind anzurechnen.
+In die Berechnung der Steuer einzubeziehen sind frühere Zuwendungen der verstorbenen oder der schenkenden Person an den gleichen Empfänger oder die gleiche Empfängerin, einschliesslich solcher
+nach § 126 lit. d–f. Für frühere Zuwendungen bezahlte Steuern sind
+anzurechnen.
 1
 
 126)
@@ -3638,11 +3641,7 @@ Die Steuerverwaltung steht unter der Aufsicht des Finanzdepartementes.
 
 (2. Teil/1. Abschn.) II. Steuerrekurskommission
 § 136.
-Die Rechtsprechung über Rekurse gegen Entscheide der Steuerverwaltung obliegt der Steuerrekurskommission. Ebenso ist die
-Steuerrekurskommission zuständig für die Rechtsprechung über Rekurse gegen Einspracheentscheide der Landgemeinden betreffend die
-kommunale Einkommens- oder Grundstückgewinnsteuer, sofern die
-Steuerrekurskommission in den kommunalen Steuerordnungen als
-Rekursinstanz bezeichnet wird. 128)
+Die Rechtsprechung über Rekurse gegen Entscheide der Steuerverwaltung obliegt der Steuerrekurskommission. Ebenso ist die Steuerrekurskommission zuständig für die Rechtsprechung über Rekurse gegen Einspracheentscheide der Landgemeinden betreffend die kommunale Einkommens- oder Grundstückgewinnsteuer, sofern die Steuerrekurskommission in den kommunalen Steuerordnungen als Rekursinstanz bezeichnet wird. 128)
 2
 Die Steuerrekurskommission wird vom Regierungsrat bestellt. Sie
 besteht aus einem Präsidenten oder einer Präsidentin, einem Stellvertreter oder einer Stellvertreterin sowie zehn weiteren Mitgliedern.
@@ -3751,10 +3750,9 @@ Kantone um Amtshilfe ersuchen.
 
 d) Amtshilfe an andere Behörden
 
-Die Steuerbehörden erteilen den Verwaltungs- und Gerichtsbehörden des Kantons und der Gemeinden auf Ersuchen hin
-oder von sich aus alle erforderlichen Auskünfte, soweit hiefür ein vorrangiges öffentliches Interesse besteht und soweit diese Behörden die
-Auskünfte zur Erfüllung ihrer gesetzlichen Aufgaben benötigen. Die
-Auskunftspflicht besteht auch gegenüber den Verwaltungs- und Gerichtsbehörden anderer Kantone, soweit der andere Kanton Gegenrecht hält.
+Die Steuerbehörden erteilen den Verwaltungs- und Gerichtsbehörden des Kantons und der Gemeinden auf Ersuchen hin oder von sich
+aus alle erforderlichen Auskünfte, soweit hiefür ein vorrangiges öffentliches Interesse besteht und soweit diese Behörden die Auskünfte
+zur Erfüllung ihrer gesetzlichen Aufgaben benötigen. Die Auskunftspflicht besteht auch gegenüber den Verwaltungs- und Gerichtsbehörden anderer Kantone, soweit der andere Kanton Gegenrecht hält.
 1
 
 (2. Teil/2. Abschn./A./I.) 3. Datenbearbeitung
@@ -3805,13 +3803,12 @@ steuerpflichtigen Person
 (2. Teil/2. Abschn./A./II.) 1. Ehegatten
 § 142.
 Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe leben,
-üben die nach diesem Gesetz der steuerpflichtigen Person zukommenden Verfahrensrechte und Verfahrenspflichten gemeinsam
-aus.
+üben die nach diesem Gesetz der steuerpflichtigen Person zukommenden Verfahrensrechte und Verfahrenspflichten gemeinsam aus.
 2
-Sie unterschreiben die Steuererklärung gemeinsam. Ist die Steuererklärung nur von einem der beiden Ehegatten unterzeichnet, wird
-dem nichtunterzeichnenden Ehegatten eine Frist eingeräumt. Nach
-deren unbenutztem Ablauf wird die vertragliche Vertretung unter
-Ehegatten angenommen.
+Sie unterschreiben die Steuererklärung gemeinsam. Ist die Steuererklärung nur von einem der beiden Ehegatten unterzeichnet, wird dem
+nichtunterzeichnenden Ehegatten eine Frist eingeräumt. Nach deren
+unbenutztem Ablauf wird die vertragliche Vertretung unter Ehegatten
+angenommen.
 3
 Rechtsmittel und andere Eingaben gelten als rechtzeitig eingereicht,
 wenn ein Ehegatte innert Frist handelt.
@@ -3983,7 +3980,8 @@ von Verfahrenspflichten verursacht haben.
 a) Steuererklärung
 
 Die Steuerpflichtigen werden durch öffentliche Bekanntgabe oder
-Zustellung des Formulars aufgefordert, die Steuererklärung einzureichen. Steuerpflichtige, die kein Formular erhalten, haben ein solches bei der Steuerverwaltung zu verlangen.
+Zustellung des Formulars aufgefordert, die Steuererklärung einzureichen. Steuerpflichtige, die kein Formular erhalten, haben ein solches
+bei der Steuerverwaltung zu verlangen.
 1
 
 73
@@ -4102,11 +4100,9 @@ Allgemeine Steuern
 
 (2. Teil/2. Abschn./B./II.) 5. Auskunftspflicht Dritter
 § 156.
-Gesellschafter,
-Gesellschafterinnen,
-Miteigentümer,
-Miteigentümerinnen sowie Gesamteigentümer und Gesamteigentümerinnen müssen auf Verlangen den Steuerbehörden über ihr Rechtsverhältnis zur steuerpflichtigen Person Auskunft erteilen, insbesondere
-über deren Anteile, Ansprüche und Bezüge.
+Gesellschafter, Gesellschafterinnen, Miteigentümer, Miteigentümerinnen sowie Gesamteigentümer und Gesamteigentümerinnen müssen auf Verlangen den Steuerbehörden über ihr Rechtsverhältnis zur
+steuerpflichtigen Person Auskunft erteilen, insbesondere über deren
+Anteile, Ansprüche und Bezüge.
 1
 
 (2. Teil/2. Abschn./B./II.) 6. Meldepflicht Dritter
@@ -4176,7 +4172,8 @@ der Unterschrift zugelassen werden.
 (2. Teil/2. Abschn./C.) 1. Voraussetzungen und Inhalt der
 Einsprache
 § 160.
-Gegen die Veranlagung oder eine sonstige Verfügung der Steuerverwaltung kann die betroffene Person innert 30 Tagen nach Zustellung bei der Steuerverwaltung schriftlich Einsprache erheben.
+Gegen die Veranlagung oder eine sonstige Verfügung der Steuerverwaltung kann die betroffene Person innert 30 Tagen nach Zustellung
+bei der Steuerverwaltung schriftlich Einsprache erheben.
 1
 
 140)
@@ -4249,8 +4246,7 @@ Mit dem Rekurs können alle Mängel des angefochtenen Entscheids
 und des vorangegangenen Verfahrens gerügt werden. Die Parteien
 sind ausserdem befugt, neue Tatsachen und Beweismittel, die ihre Begehren stützen, vorzubringen.
 4
-Der Rekurs hat grundsätzlich aufschiebende Wirkung. Diese kann
-jedoch entzogen werden. 142)
+Der Rekurs hat grundsätzlich aufschiebende Wirkung. Diese kann jedoch entzogen werden. 142)
 1
 
 (2. Teil/2. Abschn./D./I.) 2. Verfahren
@@ -4264,8 +4260,8 @@ dieses Gesetzes nach den Vorschriften des Gesetzes über die Verfassungs- und Ve
 
 § 165a. 144)
 Die Instruktion des Verfahrens obliegt der Präsidentin oder dem
-Präsidenten der Steuerrekurskommission. Sie oder er trifft alle nötigen prozessleitenden Massnahmen wie die Bewilligung der unentgeltlichen Rechtspflege, den Entzug der aufschiebenden Wirkung oder
-die Anordnung der erforderlichen Untersuchungs- und Beweismassnahmen.
+Präsidenten der Steuerrekurskommission. Sie oder er trifft alle nötigen prozessleitenden Massnahmen wie die Bewilligung der unentgeltlichen Rechtspflege, den Entzug der aufschiebenden Wirkung oder die
+Anordnung der erforderlichen Untersuchungs- und Beweismassnahmen.
 2
 Das Präsidium kann Kommissionssekretärinnen und Kommissionssekretäre mit der stellvertretenden Wahrnehmung von Instruktionsaufgaben beauftragen.
 1
@@ -4363,8 +4359,7 @@ Geschäftsnr. 10.0197).
 Steuergesetz
 
 Die Präsidentin oder der Präsident kann eine Streitsache an die
-Steuerrekurskommission zur Entscheidung vorlegen, wenn die Bedeutung des Falles oder der zu entscheidenden Rechtsfragen dies als
-angezeigt erscheinen lässt.
+Steuerrekurskommission zur Entscheidung vorlegen, wenn die Bedeutung des Falles oder der zu entscheidenden Rechtsfragen dies als angezeigt erscheinen lässt.
 3
 Der Vizepräsidentin oder dem Vizepräsidenten, gegebenenfalls einem anderen Mitglied der Steuerrekurskommission stehen die gleichen Befugnisse zu wie der Präsidentin oder dem Präsidenten der
 Steuerrekurskommission.
@@ -4447,7 +4442,8 @@ Gesetzes über die Verwaltungsrechtspflege. 155)
 § 172. 157)
 Gegen den Entscheid des Verwaltungsgerichts können die betroffene
 Person, die kantonale Steuerverwaltung oder die Eidgenössische
-Steuerverwaltung beim Bundesgericht nach Massgabe des Bundesgerichtsgesetzes vom 17. Juni 2005 Beschwerde in öffentlich-rechtlichen Angelegenheiten erheben.
+Steuerverwaltung beim Bundesgericht nach Massgabe des Bundesgerichtsgesetzes vom 17. Juni 2005 Beschwerde in öffentlich-rechtlichen
+Angelegenheiten erheben.
 1
 
 § 170 Abs. 5 in der Fassung des GRB vom 8. 9. 2010 (wirksam seit 24. 10.
@@ -4528,8 +4524,9 @@ in dem der frühere Entscheid ergangen ist.
 (2. Teil/2. Abschn./E.) II. Berichtigung von Rechnungsfehlern und
 Schreibversehen
 § 176.
-Rechnungsfehler und Schreibversehen in rechtskräftigen Verfügungen und Entscheiden können innert fünf Jahren nach Eröffnung
-auf Antrag oder von Amtes wegen von der Behörde, der sie unterlaufen sind, berichtigt werden.
+Rechnungsfehler und Schreibversehen in rechtskräftigen Verfügungen und Entscheiden können innert fünf Jahren nach Eröffnung auf
+Antrag oder von Amtes wegen von der Behörde, der sie unterlaufen
+sind, berichtigt werden.
 2
 Gegen die Berichtigung oder ihre Ablehnung können die gleichen
 Rechtsmittel wie gegen die Verfügung oder den Entscheid ergriffen
@@ -4670,7 +4667,8 @@ zuständig.
 
 b) Sicherung der Inventaraufnahme
 
-Die Erben und Erbinnen und die Personen, die das Nachlassvermögen verwalten oder verwahren, dürfen über dieses vor Aufnahme des Inventars nur mit Zustimmung der Inventarbehörde verfügen.
+Die Erben und Erbinnen und die Personen, die das Nachlassvermögen verwalten oder verwahren, dürfen über dieses vor Aufnahme des
+Inventars nur mit Zustimmung der Inventarbehörde verfügen.
 1
 
 86
@@ -4774,8 +4772,10 @@ Der Schuldner oder die Schuldnerin der steuerbaren Leistung ist
 verpflichtet, sämtliche zur richtigen Steuererhebung notwendigen
 Massnahmen vorzunehmen, insbesondere:
 a)
-bei Fälligkeit von Geldleistungen, ungeachtet allfälliger Einwände oder Lohnpfändungen, die geschuldete Steuer zurückzubehalten und bei anderen Leistungen (insbesondere Naturalleistungen und Trinkgeldern) die geschuldete Steuer von
-der steuerpflichtigen Person einzufordern;
+bei Fälligkeit von Geldleistungen, ungeachtet allfälliger
+Einwände oder Lohnpfändungen, die geschuldete Steuer zurückzubehalten und bei anderen Leistungen (insbesondere
+Naturalleistungen und Trinkgeldern) die geschuldete Steuer
+von der steuerpflichtigen Person einzufordern;
 b)
 der steuerpflichtigen Person eine Aufstellung oder eine Bestätigung über den Steuerabzug auszustellen;
 c)
@@ -4957,9 +4957,8 @@ Die provisorisch bezogene Steuer wird in der definitiven Steuerabrechnung angere
 Die provisorische Steuerrechnung kann in Form einer anfechtbaren
 und nach § 198 vollstreckbaren Verfügung (Akontozahlungsverfügung) eröffnet werden.
 5
-Innert 30 Tagen nach Zustellung kann gegen die Verfügung schriftlich Einsprache bei der Steuerverwaltung und gegen den Einspracheentscheid Rekurs bei der Steuerrekurskommission erhoben werden.
-Mit der Einsprache oder dem Rekurs kann nur geltend gemacht werden, dass keine Steuerpflicht besteht oder dass der voraussichtliche
-Steuerbetrag tiefer ist als die in Rechnung gestellte Forderung. 166)
+Innert 30 Tagen nach Zustellung kann gegen die Verfügung schriftlich Einsprache bei der Steuerverwaltung und gegen den Einspracheentscheid Rekurs bei der Steuerrekurskommission erhoben werden. Mit der Einsprache oder dem Rekurs kann nur geltend gemacht
+werden, dass keine Steuerpflicht besteht oder dass der voraussichtliche Steuerbetrag tiefer ist als die in Rechnung gestellte Forderung. 166)
 6
 Bei Kapitalleistungen aus Vorsorge im Sinne von § 39 erfolgt eine
 provisorische Steuerrechnung nach Abs. 4 von Amtes wegen. Eine
@@ -5161,10 +5160,10 @@ Allgemeine Steuern
 (2. Teil/3. Abschn.) 12. Steuerpfandrecht
 § 205.
 Zur Sicherstellung der Steuern auf Gewinnen aus der Veräusserung
-von Grundstücken durch Personen, die im Zeitpunkt der Eigentumsübertragung Sitz oder Wohnsitz im Ausland haben, steht sowohl
-dem Kanton als den Gemeinden ein gesetzliches Pfandrecht zu. Wird
-das Pfandrecht nicht innert sechs Monaten seit der Eigentumsübertragung auf Antrag des Kantons oder einer Gemeinde im Grundbuch
-eingetragen, fällt es dahin.
+von Grundstücken durch Personen, die im Zeitpunkt der Eigentumsübertragung Sitz oder Wohnsitz im Ausland haben, steht sowohl dem
+Kanton als den Gemeinden ein gesetzliches Pfandrecht zu. Wird das
+Pfandrecht nicht innert sechs Monaten seit der Eigentumsübertragung
+auf Antrag des Kantons oder einer Gemeinde im Grundbuch eingetragen, fällt es dahin.
 1
 
 (2. Teil/3. Abschn.) 13. Bezugsverfahren
@@ -5573,8 +5572,7 @@ auch in den Fällen nach den §§ 211 Abs. 4 und 215a Abs. 3 und 4 an wendbar. 1
 
 (3. Teil/B.) 3. Verhältnis zum allgemeinen Strafrecht
 § 225.
-Die allgemeinen Bestimmungen des schweizerischen Strafgesetzbuches sind anwendbar, soweit dieses Gesetz nichts anderes
-vorschreibt.
+Die allgemeinen Bestimmungen des schweizerischen Strafgesetzbuches sind anwendbar, soweit dieses Gesetz nichts anderes vorschreibt.
 1
 
 (3. Teil/B.) 4. Verfahren
@@ -5622,13 +5620,20 @@ Steuerhoheiten 187)
 (4. Teil) 1. Einkommens- und Vermögenssteuer der natürlichen
 Personen
 § 228. 188)
-Der Kanton erhebt von den Steuerpflichtigen der Einwohnergemeinden Bettingen und Riehen 55% (Kantonssteuerquote) der
-nach den Bestimmungen dieses Gesetzes berechneten Einkommensund Vermögenssteuer der natürlichen Personen. Den Einwohnergemeinden verbleiben 45% (Gemeindesteuerquote) zur Ausschöpfung.
-Auf dem in der Stadt Basel gelegenen unbeweglichen Vermögen und
-auf den daraus fliessenden Erträgen erhebt der Kanton die volle Steuer.
+Der Kanton erhebt von den Steuerpflichtigen der Einwohnergemeinden Bettingen und Riehen 55% (Kantonssteuerquote) der nach
+den Bestimmungen dieses Gesetzes berechneten Einkommens- und
+Vermögenssteuer der natürlichen Personen. Den Einwohnergemeinden verbleiben 45% (Gemeindesteuerquote) zur Ausschöpfung. Auf
+dem in der Stadt Basel gelegenen unbeweglichen Vermögen und auf
+den daraus fliessenden Erträgen erhebt der Kanton die volle Steuer.
 2
 Bei einem Wohnsitzwechsel oder bei Änderung der wirtschaftlichen
-Zugehörigkeit im Verhältnis zwischen der Stadt Basel und den Einwohnergemeinden Bettingen und Riehen oder zwischen den Gemeinden ist § 8 Abs. 3 und 4 sinngemäss anwendbar.
+Zugehörigkeit im Verhältnis zwischen der Stadt Basel und den
+Einwohnergemeinden Bettingen und Riehen oder zwischen den
+Gemeinden ist § 8 Abs. 3 und 4 sinngemäss anwendbar.
+3
+Die Einwohnergemeinden Bettingen und Riehen erhalten unter
+Ausschluss eigener Besteuerungsbefugnisse einen Anteil an der Quellensteuer der ihnen persönlich oder wirtschaftlich zugehörigen steuerpflichtigen Personen in der Höhe der Gemeindesteuerquote gemäss
+Abs. 1.
 1
 
 § 226 Abs. 3 in der Fassung des GRB vom 7. 11. 2007 (wirksam seit 23. 12.
@@ -5648,11 +5653,6 @@ Nr. 03.1664.02, Kommissionsbericht Nr. 03.1664.05).
 
 Allgemeine Steuern
 
-Die Einwohnergemeinden Bettingen und Riehen erhalten unter
-Ausschluss eigener Besteuerungsbefugnisse einen Anteil an der Quellensteuer der ihnen persönlich oder wirtschaftlich zugehörigen steuerpflichtigen Personen in der Höhe der Gemeindesteuerquote gemäss
-Abs. 1.
-3
-
 (4. Teil) 2. Gewinn-, Kapital- und Grundstücksteuer der
 juristischen Personen
 § 228a.
@@ -5661,8 +5661,8 @@ Ausschluss eigener Besteuerungsbefugnisse einen Anteil in der Höhe
 der Gemeindesteuerquote gemäss § 228 Abs. 1 der progressiven (nicht
 jedoch der proportionalen) Gewinnsteuer, der Kapitalsteuer und der
 Grundstücksteuer, welche juristische Personen als Inhaber oder Teilhaber eines Geschäftsbetriebs oder einer Betriebsstätte im Gebiet der
-Einwohnergemeinden oder für Eigentums-, dingliche oder gleichkommende persönliche Nutzungsrechte an Grundstücken im Gebiet
-der Einwohnergemeinden bezahlt haben.
+Einwohnergemeinden oder für Eigentums-, dingliche oder gleichkommende persönliche Nutzungsrechte an Grundstücken im Gebiet der
+Einwohnergemeinden bezahlt haben.
 2
 Bei Verlegung des Sitzes oder der tatsächlichen Verwaltung oder bei
 Änderung der wirtschaftlichen Zugehörigkeit im Verhältnis zwischen
@@ -5687,11 +5687,16 @@ Einwohnergemeinden Bettingen und Riehen ein Steuerpfandrecht
 nach § 205 zu.
 1
 
+§ 229. 191)
+
 § 228a samt Titel 2. eingefügt durch § 13 des Finanz- und Lastenausgleichsgesetzes vom 6. 6. 2007 (wirksam seit 1. 1. 2008, SG 170.600; Ratschlag
 Nr. 03.1664.02, Kommissionsbericht Nr. 03.1664.05).
 190)
 § 228b samt Titel 3. eingefügt durch § 13 des Finanz- und Lastenausgleichsgesetzes vom 6. 6. 2007 (wirksam seit 1. 1. 2008, SG 170.600; Ratschlag
 Nr. 03.1664.02, Kommissionsbericht Nr. 03.1664.05).
+191)
+§ 229 aufgehoben durch § 13 des Finanz- und Lastenausgleichsgesetzes vom
+6. 6. 2007 (wirksam seit 1. 1. 2008, SG 170.600; Ratschlag Nr. 03.1664.02, Kommissionsbericht Nr. 03.1664.05).
 189)
 
 106
@@ -5700,15 +5705,13 @@ Steuergesetz
 
 640.100
 
-§ 229. 191)
-
 5. Teil: Schlussbestimmungen
 (5. Teil) I. Ausführungsbestimmungen
 § 230.
-Der Regierungsrat kann, auch wenn es nicht ausdrücklich vorgesehen ist, die erforderlichen Ausführungsbestimmungen zu diesem
-Gesetz erlassen.
+Der Regierungsrat kann, auch wenn es nicht ausdrücklich vorgesehen ist, die erforderlichen Ausführungsbestimmungen zu diesem Gesetz erlassen.
 2
-Er kann Gebühren für Mahnungen, Amtliche Einschätzungen, Bescheinigungen und andere Verfahrensmassnahmen der mit dem Vollzug des Gesetzes betrauten Behörden festsetzen.
+Er kann Gebühren für Mahnungen, Amtliche Einschätzungen, Bescheinigungen und andere Verfahrensmassnahmen der mit dem
+Vollzug des Gesetzes betrauten Behörden festsetzen.
 1
 
 (5. Teil) II. Aufhebung und Änderung geltenden Rechts
@@ -5729,15 +5732,14 @@ Das Gesetz über die Handänderungssteuer vom 26. Juni 1996 193) wird
 wie folgt geändert: 194)
 1
 
-§ 229 aufgehoben durch § 13 des Finanz- und Lastenausgleichsgesetzes vom
-6. 6. 2007 (wirksam seit 1. 1. 2008, SG 170.600; Ratschlag Nr. 03.1664.02, Kommissionsbericht Nr. 03.1664.05).
-192)
+(5. Teil) III. Übergangsbestimmungen
+
 SG 253.100.
-193)
 SG 650.100.
 194)
 § 233: Diese Änderung wird hier nicht abgedruckt.
-191)
+192)
+193)
 
 107
 
@@ -5745,11 +5747,12 @@ SG 650.100.
 
 Allgemeine Steuern
 
-(5. Teil) III. Übergangsbestimmungen
 (5. Teil/III.) 1. Wohnsitzwechsel im Verhältnis zu
 Praenumerandokantonen
 § 233a. 195)
-Bei Wechsel des steuerrechtlichen Wohnsitzes im Verhältnis zu einem Kanton mit zweijähriger Vergangenheitsbemessung (Praenumerandoveranlagung) sind für die zeitliche Bemessung und die Fälligkeit der Steuer die Regeln über den Wohnsitzwechsel im internationalen Verhältnis anwendbar.
+Bei Wechsel des steuerrechtlichen Wohnsitzes im Verhältnis zu einem Kanton mit zweijähriger Vergangenheitsbemessung (Praenumerandoveranlagung) sind für die zeitliche Bemessung und die Fälligkeit
+der Steuer die Regeln über den Wohnsitzwechsel im internationalen
+Verhältnis anwendbar.
 1
 
 (5. Teil/III.) 2. Erstmalige Anwendung des neuen Rechts 196)
@@ -5889,10 +5892,10 @@ die §§ 19 Abs. 2, 19a, 19b, 21 Abs. 1 lit. c, 1 bis und 3, 29 Abs. 1,
 38b, 46 Abs. 6, 69 Abs. 4, 73 Abs. 1 und 1bis, 77 Abs. 1 und 5 lit.
 b sowie 152 Abs. 3 für die Steuern der Steuerperiode 2011.
 17
-Die Änderungen und Ergänzungen werden mit Eintritt der Rechtskraft des Grossratsbeschlusses vom 8. September 2010 wirksam. Sie
-gelten auch für Rekurse, die im Zeitpunkt der Inkraftsetzung bei der
-Steuerrekurskommission bereits hängig sind, für die jedoch noch kein
-Entscheid ergangen ist. 210)
+Die Änderungen und Ergänzungen werden mit Eintritt der
+Rechtskraft des Grossratsbeschlusses vom 8. September 2010 wirksam. Sie gelten auch für Rekurse, die im Zeitpunkt der Inkraftsetzung
+bei der Steuerrekurskommission bereits hängig sind, für die jedoch
+noch kein Entscheid ergangen ist. 210)
 18
 Die Änderungen und Ergänzungen gemäss Grossratsbeschluss vom
 10. November 2010 zur Einkommenssteuer betreffend § 35 Abs. 1 lit.
@@ -6157,7 +6160,7 @@ Titel 6b eingefügt durch GRB vom 23. 10. 2013 (wirksam seit 8. 12. 2013; Gesch�
 § 239c eingefügt durch GRB vom 23. 10. 2013 (wirksam seit 8. 12. 2013; Ge schäftsnr. 13.0779).
 229)
 § 239c: Für die Steuerperiode 2014 ist hinsichtlich der Einkommenssteuer
-der natürlichen Personen kein Ausgleich der kalten Progression vorzunehmen (RRB vom 17. 12. 2013, KtBl 2013 2157).
+der natürlichen Personen kein Ausgleich der kalten Progression vorgenommen worden (RRB vom 17. 12. 2013, KtBl 2013 2157).
 230)
 7. Titel: Durch Einfügen von § 233a samt Titel wurden die bisherigen Titel 1.–
 6. zu Titel 2.–7., durch Einfügen von § 239a samt Titel wurden die bisherigen
@@ -6182,9 +6185,8 @@ Bei Dauer der Steuerpflicht nur während eines Teils der Steuerperiode wird die 
 b) Bezüger und Bezügerinnen von Kinderalimenten
 
 Zur Milderung der steuerlichen Mehrbelastung infolge der vollen
-Besteuerung der Unterhaltsbeiträge ermässigt sich die Einkommenssteuer für Personen, die aufgrund eines vor dem 1. Januar 2001
-wirksam gewordenen richterlichen Entscheids oder rechtsgültigen
-Vertrags Unterhaltsbeiträge für die bei ihnen lebenden Kinder beziehen, um 500 Franken.
+Besteuerung der Unterhaltsbeiträge ermässigt sich die Einkommenssteuer für Personen, die aufgrund eines vor dem 1. Januar 2001 wirksam gewordenen richterlichen Entscheids oder rechtsgültigen Vertrags Unterhaltsbeiträge für die bei ihnen lebenden Kinder beziehen,
+um 500 Franken.
 2
 Bei beschränkter Steuerpflicht ist eine Ermässigung nach Abs. 1 ausgeschlossen.
 3
@@ -6237,8 +6239,8 @@ Wert gemäss § 4 Abs. 1 des Finanzhaushaltsgesetzes lag.
 (5. Teil/III.) 9. Gemischte Beteiligungsgesellschaften 235)
 § 242.
 Kapitalgewinne auf Beteiligungen sowie der Erlös aus dem Verkauf
-von zugehörigen Bezugsrechten werden bei der Berechnung des Nettoertrags nach § 77 nicht berücksichtigt, wenn die betreffenden Beteiligungen schon vor dem 1. Januar 1997 im Besitze der Kapitalgesellschaft oder Genossenschaft waren und die erwähnten Gewinne
-vor dem 1. Januar 2007 erzielt werden.
+von zugehörigen Bezugsrechten werden bei der Berechnung des Nettoertrags nach § 77 nicht berücksichtigt, wenn die betreffenden Beteiligungen schon vor dem 1. Januar 1997 im Besitze der Kapitalgesellschaft oder Genossenschaft waren und die erwähnten Gewinne vor
+dem 1. Januar 2007 erzielt werden.
 2
 Für Beteiligungen, die vor dem 1. Januar 1997 im Besitze der Kapitalgesellschaft oder Genossenschaft waren, gelten die steuerlich massgeblichen Buchwerte (Gewinnsteuerwerte) zu Beginn des Geschäftsjahres, das im Kalenderjahr 1997 endete, als Gestehungskosten im Sinne der §§ 69 Abs. 4 und 77 Abs. 5 lit. a.
 1
@@ -6618,5 +6620,23 @@ b) betreffend Befreiung von der Erbschaftssteuer: Deutschland,
 Frankreich (auch Schenkungssteuer), Israel, Bundesstaat Kalifornien.
 Die Gegenrechtsregelungen sind publiziert in:
 www.steuerverwaltung.bs.ch/stgg-gesetze.html
+
+1
+
+Steuergesetz
+
+Anhang 3
+
+640.100
+
+Anhang zu § 37
+
+Ausgleich der kalten Progression:
+– Für die Steuerperiode 2015 ist hinsichtlich der Einkommenssteuer der
+natürlichen Personen kein Ausgleich der kalten Progression vorzunehmen
+(RRB vom 19. 8. 2014, KtBl 2014 1477).
+– Für die Steuerperiode 2016 ist hinsichtlich der Einkommenssteuer der
+natürlichen Personen kein Ausgleich der kalten Progression vorzunehmen
+(RRB vom 25. 8. 2015, KtBl 2015 II 1669).
 
 1
