@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "830.113"
 title: "Taxordnung des Kantonsspitals"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/70369/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/70370/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13902"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 830.113
 Taxordnung
 des Kantonsspitals *
-vom 6. November 1990 (Stand 1. Januar 2013)
+vom 6. November 1990 (Stand 1. Januar 2015)
 Der Regierungsrat des Kantons Obwalden,
 gestützt auf Artikel 8 Buchstabe g des Gesundheitsgesetzes vom 20. Oktober 19911), *
 genehmigt folgende Taxordnung:
@@ -212,7 +212,8 @@ Die in den Tagestaxen oder Fallpreispauschalen nicht inbegriffenen Leistungen be
 2
 
 Den Ausländern werden die Honorare von Beleg- und Konsiliarärzten,
-Implantate sowie die externen Untersuchungen und Behandlungen zusätzlich in Rechnung gestellt. *
+Implantate sowie die externen Untersuchungen und Behandlungen
+zusätzlich in Rechnung gestellt. *
 Art. 15 *
 
 b. Privatabteilung
@@ -331,7 +332,9 @@ geändert durch:
 - Nachtrag vom 12. Mai 2009, in Kraft rückwirkend seit 1. Januar 2009
 (OGS 2009, 27),
 - Nachtrag vom 20. April 2010, in Kraft rückwirkend seit 1. Januar 2010
-(OGS 2010, 22)
+(OGS 2010, 22),
+- Nachtrag vom 11. Mai 2015, in Kraft rückwirkend seit 1 Januar 2015
+(OGS 2015, 25)
 
 6
 
@@ -390,20 +393,6 @@ Art. 17 Abs. 3
 Art. 17 Abs. 3
 Anhang 1
 
-Erstfassung
-geändert
-geändert
-geändert
-totalrevidiert
-geändert
-totalrevidiert
-totalrevidiert
-geändert
-geändert
-geändert
-aufgehoben
-Name und Inhalt geändert
-
 OGS 1991, 35
 OGS 1995, 99
 OGS 1995, 99
@@ -417,6 +406,29 @@ OGS 2003, 47
 OGS 2004, 21
 OGS 2005, 44
 OGS 2013, 16
+
+11.05.2015
+
+01.01.2015
+
+Anhang 1
+
+Erstfassung
+geändert
+geändert
+geändert
+totalrevidiert
+geändert
+totalrevidiert
+totalrevidiert
+geändert
+geändert
+geändert
+aufgehoben
+Name und Inhalt geändert
+Inhalt geändert
+
+OGS 2015, 25
 
 7
 
@@ -475,20 +487,6 @@ Anhang 1
 01.07.2005
 01.01.2013
 
-Erstfassung
-geändert
-geändert
-geändert
-totalrevidiert
-totalrevidiert
-geändert
-geändert
-totalrevidiert
-geändert
-geändert
-aufgehoben
-Name und Inhalt geändert
-
 OGS 1991, 35
 OGS 1995, 99
 OGS 2003, 47
@@ -503,11 +501,35 @@ OGS 2004, 21
 OGS 2005, 44
 OGS 2013, 16
 
+Anhang 1
+
+11.05.2015
+
+01.01.2015
+
+Erstfassung
+geändert
+geändert
+geändert
+totalrevidiert
+totalrevidiert
+geändert
+geändert
+totalrevidiert
+geändert
+geändert
+aufgehoben
+Name und Inhalt geändert
+Inhalt geändert
+
 8
 
+OGS 2015, 25
+
 830.113
+
 Anhang A 1
-Taxordnung 2013 des Kantonsspitals
+Taxordnung 2015 des Kantonsspitals
 1
 
 Akutsomatische Klinik
@@ -524,35 +546,35 @@ Fr.
 
 – tarifsuisse
 
-9 690.–
+9 590.–
 
 – HSK-Gruppe (Helsana, Sanitas, KPT)
 
-9 690.–
+9 620.–
 
 112
 
 UV/IV/MV
 
-9 875.–
+9 785.–
 
 113
 
 Selbstzahler (z.B. Ausländer ohne E111)
 
-10 342.–
+12 450.–
 
 12
 
 Halbprivate Abteilung (Kantons- und
 Nichtkantonseinwohner)
 
-*13 432.–
+*13 700.–
 
 13
 
 Private Abteilung (Kantons- und
-*18 392.–
+*18 760.–
 Nichtkantonseinwohner)
 * Referenzpreis (mit diversen Krankenversicherungen bestehen
 individuelle Verträge)
@@ -560,7 +582,7 @@ individuelle Verträge)
 Bei obgenannten Preisen handelt es sich um Fallpauschalen nach
 SwissDRG, d.h. um den Basispreis bei Fallgewicht 1.0.
 Der Kostenteiler (Kanton/Krankenversicherer) für Obwaldner Patienten
-der allgemeinen Abteilung beträgt 47% Kanton und 53%
+der allgemeinen Abteilung beträgt 51% Kanton und 49%
 Krankenversicherer.
 Zusätzlich verrechenbar gemäss gültigen Verträgen sind:
 – Medikamente und Verbandsstoffe, ausgehändigt bei Patientenaustritt
@@ -571,13 +593,13 @@ Patient)
 
 1
 
-Fassung gemäss Nachtrag vom 26. März 2013 (OGS 2013, 15). Der Anhang A
-wurde mehrfach geändert (OGS 1991, 87, OGS 1993, 66, OGS 1993, 131, OGS
-1995 43, OGS 1995, 99, OGS 1997, 18, OGS 1997, 110, OGS 1999, 52, OGS
-1999, 92, OGS 1999, 111, OGS 2003, 47, OGS 2004, 5,OGS 2004, 21, OGS 2009,
-27, OGS 2010, 22). Der Anhang B (geändert durch OGS 1991, 87, OGS 1993, 66,
-OGS 1993, 131, OGS 1995, 45) wurde per 1. Januar 1996 aufgehoben (OGS 1995,
-99)
+Fassung gemäss Nachtrag vom 11. Mai 2015, in Kraft rückwirkend seit 1. Januar
+2015 (OGS 2015, 25). Der Anhang A wurde mehrfach geändert (OGS 1991, 87,
+OGS 1993, 66, OGS 1993, 131, OGS 1995 43, OGS 1995, 99, OGS 1997, 18,
+OGS 1997, 110, OGS 1999, 52, OGS 1999, 92, OGS 1999, 111, OGS 2003, 47,
+OGS 2004, 5,OGS 2004, 21, OGS 2009, 27, OGS 2010, 22, OGS 2013, 15). Der
+Anhang B (geändert durch OGS 1991, 87, OGS 1993, 66, OGS 1993, 131, OGS
+1995, 45) wurde per 1. Januar 1996 aufgehoben (OGS 1995, 99)
 
 830.113
 
@@ -598,23 +620,23 @@ Fr.
 
 – tarifsuisse
 
-589.–
+610.–
 
 – HSK-Gruppe (Helsana, Sanitas, KPT)
 
-589.–
+610.–
 
 212
 
 Selbstzahler mit Wohnsitz Schweiz
 
-650.–
+670.–
 
 213
 
 Selbstzahler mit Wohnsitz Ausland
 
-700.–
+720.–
 
 22
 
@@ -626,20 +648,20 @@ Fr.
 
 Krankenkassen
 
-*660.–
+*700.–
 
 222
 
 Selbstzahler mit Wohnsitz Schweiz
 
-700.–
+740.–
 
 223
 Selbstzahler mit Wohnsitz Ausland
 * Referenzpreis (mit diversen Krankenversicherungen bestehen
 individuelle Verträge)
 
-750.–
+790.–
 
 23
 
@@ -649,13 +671,13 @@ Private Abteilung
 
 Krankenkassen
 
-*700.–
+*740.–
 
 232
 
 Selbstzahler mit Wohnsitz Schweiz
 
-750.–
+790.–
 
 233
 Selbstzahler mit Wohnsitz Ausland
@@ -664,13 +686,16 @@ individuelle Verträge)
 
 Fr.
 
-800.–
+840.–
 
 Der Kostenteiler (Kanton/Krankenversicherer) für Obwaldner Patienten
-der allgemeinen Abteilung beträgt 47% Kanton und 53%
+der allgemeinen Abteilung beträgt 51% Kanton und 49%
 Krankenversicherer.
-Für Nidwaldner Patienten beträgt der Kostenteiler 47% Kanton und 53%
+Für Nidwaldner Patienten beträgt der Kostenteiler 51% Kanton und 49%
 Krankenversicherer.
 Zusätzlich verrechenbar gemäss gültigen Verträgen sind:
 – Medikamente und Verbandstoffe, ausgehändigt bei Patientenaustritt
 – Primär-Krankentransporte
+– Spitalexterne Dialysen
+– Nicht kassenpflichtige Eingriffe / Untersuchungen (verrechenbar an
+Patient)
