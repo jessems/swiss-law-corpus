@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "761.43"
 title: "Arrêté concernant les émoluments perçus par le service cantonal des automobiles et de la navigation"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/56516/fr"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/56517/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10648"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ des automobiles et de la navigation
 
 Etat au
 er
-1 janvier 2014
+1 janvier 2015
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la circulation routière (LCR), du 19 décembre 19581);
@@ -34,7 +34,7 @@ territoire,
 arrête:
 
 Article premier5) Le service cantonal des automobiles et de la navigation
-perçoit les émoluments suivants :
+perçoit les émoluments suivants:
 1.
 
 Demande pour l'obtention d'un permis de conduire
@@ -59,6 +59,7 @@ Examen pratique, catégories
 - A1-M................................................................................
 - B-B1-BE-D1-F-G-TPP .....................................................
 - C-CE-C1-C1E-D1-D1E ....................................................
+- D-Trolleybus ....................................................................
 
 1.2.
 
@@ -73,7 +74,7 @@ Fr.
 
 30.-
 
-40.40.40.120.70.100.80.120.180.-
+40.40.40.120.70.100.80.120.180.240.-
 
 o
 
@@ -88,17 +89,20 @@ RS 747.201
 RSN 766.10
 5)
 er
-Teneur selon A du 5 décembre 2011 (FO 2011 N° 49) avec effet au 1 janvier 2012, A du 19
+Teneur selon A du 19 décembre 2012 (FO 2012 N°51) avec effet au 1 janvier 2013, A du
 er
-décembre 2012 (FO 2012 N°51) avec effet au 1 janvier 2013 et A du 18 décembre 2013
+18 décembre 2013 (FO 2013 N° 51) avec effet au 1 janvier 2014 et A du 17 décembre 2014
 er
-(FO 2013 N° 51) avec effet au 1 janvier 2014
+(FO 2014 N° 51) avec effet au 1 janvier 2015
 
 1
 
 761.43
-
 1.7.
+
+- D-Trolleybus ....................................................................
+Les examens supplémentaires lors d’échec théorique ou
+pratique sont facturés selon ch. 1.2 à 1.6
 
 2.
 
@@ -107,9 +111,6 @@ Dispositions concernant les conducteurs
 2.1.
 
 Permis de conduire (PCC) format carte de crédit:
-
-240.240.-
-
 - Établissement, ajout, suppression de catégorie ...............
 
 55.-
@@ -217,28 +218,20 @@ Permis de circulation
 
 Permis de circulation, toutes catégories, sauf pour
 cyclomoteurs
-- Établissement ..................................................................
-- Duplicata, changement de nom, d'assurance, reprise
+- Etablissement ..................................................................
+65.- Duplicata, changement de nom, d'assurance, reprise
+plaques interchangeables, etc.........................................
+40.- Ajout, suppression ou modification d'un chiffre ................ 2222222220000000040.20.-
 
 3.2.
 3.3.
 
 2
 
-- D-Trolleybus ....................................................................
-- D-Trolleybus ....................................................................
-Les défauts et les examens non effectués pour des
-raisons de non-conformités de documents, de véhicules
-et d'équipements de sécurité exigés, ainsi que les
-examens supplémentaires lors d’échec théorique ou
-pratique sont facturés selon ch.1.2 à 1.6
-
-70.-
+240.-
 
 761.43
-
-plaques interchangeables, etc.........................................
-40.- ajout, suppression ou modification d'un chiffre ................ 2222222220000000040.20.4.2.
+4.2.
 
 4.3.
 
@@ -354,19 +347,23 @@ Contrôle ou visa pour authentification de documents
 (divers rapports d'expertises, etc.) ....................................
 5.15.
 
-80.130.40.-
+80.110.40.-
 
 Attribution de plaques professionnelles
 - Nouveau dossier..............................................................
 - Enquête partielle pour changement de situation et
 demande d'attribution supplémentaire.............................
 Autres expertises, contrôles, enquêtes, renseignements,
-
-20.à 200.300.100.180.3
-
-761.43
 étude de dossier, non mentionnés expressément. Selon
 temps consacré, recherches effectuées et appareils
+
+20.à 200.300.100.-
+
+180.-
+
+3
+
+761.43
 utilisés (frais de déplacement non compris) par heure .......
 5.17.
 
@@ -493,16 +490,17 @@ Examen pratique, catégories
 120.240.-
 
 8.4.
+
 4
 
 Dispense de présenter les véhicules neufs au contrôle:
 - enquête, formation et délivrance de la dispense ou
 modification ou mutation .................................................
 
-Les défauts et les examens supplémentaires lors d’échec
+Les examens supplémentaires lors d’échec théorique ou
+pratique sont facturés selon ch. 8.2 et 8.3.
 
 761.43
-théorique ou pratique sont facturés selon ch. 8.2 et 8.3.
 8.5.
 
 Etablissement du permis de conduire ................................
@@ -547,6 +545,8 @@ inspection périodique)
 
 d'admission
 
+60.-
+
 ou
 
 Bateaux de sport et de plaisance pour la conduite
@@ -590,14 +590,6 @@ les appareils utilisés (frais de déplacement non compris)
 par heure ...........................................................................
 
 9.11.
-9.12.
-
-9.13.
-10
-
-60.-
-
-180.-
 
 Enquête et inspection locale en vue de l'attribution de
 plaques professionnelles, au dépôt de la demande ...........
@@ -615,15 +607,23 @@ l'étranger (assurance non comprise) ..................................
 
 70.-
 
+9.12.
+
+9.13.
+10
+
 Dispositions concernant le louage de bateaux et les
 écoles de navigation
-5
 
-761.43
 10.1.
 
 Autorisation d'exploiter une entreprise de louage ...............
 
+180.-
+
+300.5
+
+761.43
 10.2.
 
 Contrôle périodique des bateaux de location, par
@@ -640,8 +640,9 @@ des conducteurs de véhicules et de bateaux
 11.1.
 
 Avertissement, retrait du permis d'élève conducteur ou du
-permis de conduire, non reconnaissance d'un permis
-étranger .............................................................................
+permis de conduire, refus de délivrance d'un permis
+d'élève conducteur, interdiction de conduire en Suisse,
+non reconnaissance d'un permis étranger .........................
 
 11.2.
 
@@ -690,7 +691,7 @@ fixées par l'article 79 OCR
 Transports exceptionnels dont les poids et dimensions
 excèdent les normes fixées par l'article 79 OCR
 
-300.30.60.-
+30.60.-
 
 50.- à 500.-
 
@@ -1005,8 +1006,7 @@ recherche informatisé de police RIPOL est facturé 50 francs.
 
 La notification d'une décision de retrait du permis de conduire par la police est
 assujettie à un émolument de 60 francs.
-Art. 3 1Le SCAN édicte des directives d'application, en accord avec la
-législation fédérale, de l'article 16a de la loi sur la taxe des véhicules
+
 6)
 
 8
@@ -1016,6 +1016,8 @@ er
 Teneur selon A du 5 décembre 2011 (FO 2011 n° 49) avec effet au 1 janvier 2012
 
 761.43
+Art. 3 1Le SCAN édicte des directives d'application, en accord avec la
+législation fédérale, de l'article 16a de la loi sur la taxe des véhicules
 automobiles, des remorques et des bateaux concernant la mise aux enchères
 et la vente des plaques de contrôle. Ces directives sont publiques.
 2Les
@@ -1055,28 +1057,36 @@ Art. 7 Les frais postaux peuvent être mis à la charge de l’administré.
 Art. 8 Le service peut facturer des frais aux administrés.
 Art. 9 Les plaques de contrôle déposées restent à la disposition du détenteur
 durant une période limitée d’une année.
-Art. 10 L'usager qui est dûment convoqué à une opération et qui fait défaut,
-sans excuse parvenue à l'autorité 72 heures à l'avance, et qui se présente
-sans les documents prescrits ou, lors de l'examen pratique avec un véhicule
-ou un équipement de sécurité ou un bateau non conformes, est astreint au
-paiement de l'émolument de la prestation.
+Art. 108) 1L'usager qui ne se présente pas pour une prestation sur rendezvous doit s'acquitter de l'émolument y relatif à moins qu'il n'ait informé le
+service par écrit dans les délais suivants:
+- pour les examens pratiques: 10 jours ouvrables à l'avance;
+- pour les autres prestations: 3 jours ouvrables à l'avance.
 
 7)
+8)
 
 er
 
 Teneur selon A du 5 décembre 211 (FO 2011 N° 49) avec effet au 1 janvier 2012
+er
+Teneur selon A du 17 décembre 2014 (FO 2014 N° 51) avec effet au 1 janvier 2015
 
 9
 
 761.43
+2
+
+L'usager qui se présente pour une prestation sur rendez-vous sans les
+documents prescrits, ou, lors de l'examen pratique, avec un véhicule, un
+équipement de sécurité ou un bateau non conforme, est astreint au paiement
+de l'émolument y relatif.
 Art. 11 Une avance de frais est exigée des clients ayant des dettes vis-à-vis
 du SCAN.
 Art. 12 Sont abrogés:
 - l'arrêté concernant les émoluments perçus par le service cantonal des
-automobiles et de la navigation, du 2 avril 20038);
+automobiles et de la navigation, du 2 avril 20039);
 - toutes autres dispositions contraires.
-Art. 139) Le Département du développement territorial et de l'environnement
+Art. 1310) Le Département du développement territorial et de l'environnement
 est chargé de l'application du présent arrêté qui entre en vigueur le 1er
 septembre 2010.
 2
@@ -1084,8 +1094,8 @@ septembre 2010.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-8)
 9)
+10)
 
 10
 
