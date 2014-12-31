@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "141.41"
 title: "Ermächtigungsverordnung"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/79348/de"
+version: "2015-01-01"
+source: "https://www.lexfind.ch/tolv/79352/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15975"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 141.41
 
 Ermächtigungsverordnung
-vom 4. Januar 2011 (Stand 1. Januar 2014)
+vom 4. Januar 2011 (Stand 1. Januar 2015)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -154,7 +154,11 @@ nGS 45–2 (sGS 141.41).
 Bestimmung
 Erlass
 Anhang 2
+Anhang 2
+Anhang 2
 Anhang 3
+Anhang 4
+Anhang 5
 Anhang 7
 
 Änderungstyp
@@ -162,23 +166,39 @@ Grunderlass
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 
 nGS-Fundstelle
 46–2
 2014-020
+2015-042
+2015-041
 2013-001
+2015-020
+2015-019
 2013-016
 
 Erlassdatum
 04.01.2011
 03.12.2013
+09.12.2014
+09.12.2014
 11.06.2013
+03.02.2015
+27.01.2015
 08.10.2013
 
 Vollzugsbeginn
 01.02.2011
 01.01.2014
+01.01.2015
+01.01.2015
 01.07.2013
+01.01.2015
+01.01.2015
 01.11.2013
 
 Änderungstyp
@@ -186,12 +206,20 @@ Grunderlass
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 
 nGS-Fundstelle
 46–2
 2013-001
 2013-016
 2014-020
+2015-042
+2015-041
+2015-019
+2015-020
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -199,6 +227,10 @@ Erlassdatum
 11.06.2013
 08.10.2013
 03.12.2013
+09.12.2014
+09.12.2014
+27.01.2015
+03.02.2015
 
 4
 
@@ -207,12 +239,20 @@ Vollzugsbeginn
 01.07.2013
 01.11.2013
 01.01.2014
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
 
 Bestimmung
 Erlass
 Anhang 3
 Anhang 7
 Anhang 2
+Anhang 2
+Anhang 2
+Anhang 5
+Anhang 4
 
 141.41
 Anhang
@@ -1010,10 +1050,10 @@ Arbeitsvermittlung vom 22. Januar 2013, nGS 48– 60 (sGS 361.11).
 
 141.41
 Angelegenheit
-Nr.
-
 Zuständige
 Dienststelle
+
+Nr.
 
 Ermächtigte
 Mitarbeiterinnen
@@ -1022,12 +1062,6 @@ und Mitarbeiter
 Umschreibung
 
 Grundlage
-
-VD.B.02.02 18 Amt für
-Wirtschaft
-und Arbeit
-(als kantonale
-Amtsstelle)
 
 Vollzug der Arbeitslosenversicherung:
 Vertragsabschluss
@@ -1046,7 +1080,7 @@ Leiterin oder Leiter
 des Rechtsdienstes:
 kollektiv zu zweien
 
-VD.B.02.03 19 Amt für
+Amt für
 Wirtschaft
 und Arbeit
 
@@ -1105,9 +1139,7 @@ Regionalförsterin
 oder
 Regionalförster
 
-VD.B.04.01
-
-Landwirtschaftsamt
+VD.B.04.01 20 Landwirtschaftsamt
 
 Vollzug der
 Direktzahlungsverordnung
@@ -1116,41 +1148,37 @@ Art. 2 der
 Landwirtschaftsverordnung
 
 Leiterin oder
-Leiter der
-Abteilung Vollzug
+Leiter der Abteilung
+Direktzahlungen
 
-VD.B.04.02
+VD.B.04.02 21 Landwirtschaftsamt
 
-Landwirtschaftsamt
-
-Vollzug der
-Ackerbaubeitragsverordnung
+Vollzug der Einzelkulturbeitrags­
+verordnung
 
 Art. 2 der
 Landwirtschaftsverordnung
 
 Leiterin oder
-Leiter der
-Abteilung Vollzug
+Leiter der Abteilung
+Direktzahlungen
 
-VD.B.04.03
+VD.B.02.02 18 Amt für
+Wirtschaft
+und Arbeit
+(als kantonale
+Amtsstelle)
 
-Landwirtschaftsamt
+VD.B.02.03
 
-Vollzug der
-Sömmerungsbeitragsverordnung
-
-Art. 2 der
-Landwirtschaftsverordnung
-
-Leiterin oder
-Leiter der
-Abteilung Vollzug
+19
 
 18	Geändert durch Abschnitt II Ziff. 1 des Nachtrags zur V über die Arbeitslosenversicherung und
 Arbeitsvermittlung vom 22. Januar 2013, nGS 48– 60 (sGS 361.11).
 19	Geändert durch Abschnitt II Ziff. 1 des Nachtrags zur V über die Arbeitslosenversicherung und
 Arbeitsvermittlung vom 22. Januar 2013, nGS 48– 60 (sGS 361.11).
+20	Geändert durch Abschnitt II des IV. Nachtrags zur Landwirtschaftsverordnung vom 9. Dezember 2014, nGS 2015-041.
+21	Geändert durch Abschnitt II des IV. Nachtrags zur Landwirtschaftsverordnung vom 9. Dezember 2014, nGS 2015-041.
 
 141.41
 Angelegenheit
@@ -1162,7 +1190,15 @@ Ermächtigte
 Mitarbeiterinnen
 und Mitarbeiter
 
-VD.B.04.04
+VD.B.04.03 22 …
+
+…
+
+…
+
+…
+
+VD.B.04.04 23
 
 Landwirtschaftsamt
 
@@ -1173,8 +1209,8 @@ Art. 2 der
 Landwirtschaftsverordnung
 
 Leiterin oder
-Leiter der
-Abteilung Vollzug
+Leiter der Abteilung
+Direktzahlungen
 
 VD.B.04.05
 
@@ -1255,32 +1291,18 @@ Bundesgesetzes
 in Verbindung mit
 Art. 2 der Landwirtschaftsverordnung
 
+Nr.
+
+Zuständige
+Dienststelle
+
 Sachbearbeiterin
 oder Sachbearbeiter des Bereichs
 landwirtschaftliche
 Pacht
 
-VD.B.04.09
-
-Landwirtschaftsamt
-
-Grundbuchanmerkungen bei
-Strukturverbesserungen: Bodenverbesserungen
-
-Art. 104 des
-eidgenössischen
-Landwirtschaftsgesetzes und
-Art. 42 der eidgenössischen Strukturverbesserungsverordnung
-
-Leiterin
-oder Leiter
-der Abteilung
-Melioration
-
-Nr.
-
-Zuständige
-Dienststelle
+22	Aufgehoben durch Abschnitt II des IV. Nachtrags zur Landwirtschaftsverordnung vom 9. Dezember 2014, nGS 2015-041.
+23	Geändert durch Abschnitt II des IV. Nachtrags zur Landwirtschaftsverordnung vom 9. Dezember 2014, nGS 2015-041.
 
 141.41
 Angelegenheit
@@ -1297,9 +1319,21 @@ Umschreibung
 
 Grundlage
 
-VD.B.04.10
+VD.B.04.09 24 Landwirtschaftsamt
 
-Landwirtschaftsamt
+Grundbuchanmerkungen bei
+Strukturverbesserungen: Bodenverbesserungen
+
+Art. 104 des
+eidgenössischen
+Landwirtschaftsgesetzes und
+Art. 42 der eidgenössischen Strukturverbesserungsverordnung
+
+Leiterin oder Leiter
+der Abteilung
+Strukturverbesserungen und BGBB
+
+VD.B.04.10 25 Landwirtschaftsamt
 
 Grundbuchanmerkungen bei
 Strukturverbesserungen: Landwirtschaftliche Gebäude
@@ -1309,47 +1343,71 @@ eidgenössischen
 Landwirtschaftsgesetzes und
 Art. 42 der eidgenössischen Strukturverbesserungsverordnung
 
-Landwirtschaftliche Kreditkasse
+Landwirtschaftliche Kreditgenossenschaft des
+Kantons St.Gallen
 
-VD.B.04.11
-
-Landwirtschaftsamt
+VD.B.04.11 26 Landwirtschaftsamt
 
 Vollzug des
 Pflanzenschutzes
+im Bereich Landwirtschaft und
+produzierender
+Gartenbau
 
 Eidgenössische und
 kantonale Gesetzgebung über den
 Pflanzenschutz;
-Art. 34 der
-eidgenössischen
-Pflanzenschutzverordnung
+Art. 56 Abs. 1 und 2
+der eidgenössischen
+Pflanzenschutz­
+verordnung
 
 Leiterin oder
 Leiter der
 Fachstelle für
 Pflanzenschutz
 
-VD.B.04.12
+VD.B.04.12 27 Landwirtschaftsamt
 
-Landwirtschaftsamt
-
-Vollzug des
-Pflanzenschutzes:
-Anordnung von
-Bekämpfungsmassnahmen
-gegen andere
+Vollzug des Pflanzenschutzes im Bereich
+Landwirtschaft und
+produzierender
+Gartenbau:
+Vorschriften zur
+Überwachung,
+Information und
+Bekämpfung anderer
 Schadorganismen
 
 Eidgenössische und
 kantonale Gesetzgebung über den
 Pflanzenschutz;
-Art. 34 der
+Art. 56 Abs. 3 der
 eidgenössischen
 Pflanzenschutzverordnung
 
 Amtsleiterin
 oder Amtsleiter
+
+24	Geändert durch Abschnitt II des IV. Nachtrags zur Landwirtschaftsverordnung vom 9. Dezember 2014, nGS 2015-041.
+25	Geändert durch Abschnitt II des IV. Nachtrags zur Landwirtschaftsverordnung vom 9. Dezember 2014, nGS 2015-041.
+26	Geändert durch Abschnitt II des IV. Nachtrags zur Landwirtschaftsverordnung vom 9. Dezember 2014, nGS 2015-041.
+27	Geändert durch Abschnitt II des IV. Nachtrags zur Landwirtschaftsverordnung vom 9. Dezember 2014, nGS 2015-041.
+
+141.41
+Angelegenheit
+Nr.
+
+Zuständige
+Dienststelle
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
+Umschreibung
+
+Grundlage
 
 VD.B.04.13
 
@@ -1411,24 +1469,7 @@ des Amtes für
 Natur, Jagd und
 Fischerei
 
-141.41
-Angelegenheit
-Nr.
-
-Zuständige
-Dienststelle
-
-Ermächtigte
-Mitarbeiterinnen
-und Mitarbeiter
-
-Umschreibung
-
-Grundlage
-
-VD.B.05.02
-
-Amt für Natur,
+VD.B.05.02 28 Amt für Natur,
 Jagd und
 Fischerei
 
@@ -1446,14 +1487,50 @@ und Art. 19 der
 Fischereiverordnung
 
 Leiterin oder Leiter
-der Abteilung Jagd
-des Amtes für
-Natur, Jagd und
+der Abteilung
+Fischerei des Amtes
+für Natur, Jagd und
 Fischerei
 
-VD.B.05.03
+VD.B.05.02.01 Amt für Natur,
+29
+Jagd und
+Fischerei
 
-Amt für Natur,
+Bewilligung für
+technische Eingriffe
+
+Art. 8 des
+Bundesgesetzes
+über die Fischerei
+
+Leiterin oder Leiter
+der Abteilung
+Fischerei des Amtes
+für Natur, Jagd und
+Fischerei
+
+28	Geändert durch Abschnitt II der V zum Gesetz über die Abgeltung ökologischer Leistungen
+vom 9. Dezember 2014, nGS 2015-042.
+29	Eingefügt durch Abschnitt II der V zum Gesetz über die Abgeltung ökologischer Leistungen
+vom 9. Dezember 2014, nGS 2015-042.
+
+141.41
+Angelegenheit
+Nr.
+
+Zuständige
+Dienststelle
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
+Umschreibung
+
+Grundlage
+
+VD.B.05.03 30 Amt für Natur,
 Jagd und
 Fischerei
 
@@ -1475,10 +1552,39 @@ Abs. 2 und Art. 26
 der Naturschutzverordnung
 
 Leiterin oder Leiter
-der Abteilung
-Natur- und Landschaftsschutz des
+und Sachbearbei­
+terin oder Sachbearbeiter der
+Abteilung Natur
+und Landschaft des
 Amtes für Natur,
 Jagd und Fischerei
+
+VD.B.05.04 31 Amt für Natur,
+Jagd und
+Fischerei
+
+Genehmigung von
+Bewirtschaftungsverträgen und
+Abrechnungslisten
+
+Art. 14 Abs. 1 Bst. a
+und b des Gesetzes
+über die Abgeltung
+ökologischer
+Leistungen
+
+Leiterin oder Leiter
+und Sachbearbei­
+terin oder Sachbearbeiter der
+Abteilung Natur
+und Landschaft des
+Amtes für Natur,
+Jagd und Fischerei
+
+30	Geändert durch Abschnitt II der V zum Gesetz über die Abgeltung ökologischer Leistungen
+vom 9. Dezember 2014, nGS 2015-042.
+31	Eingefügt durch Abschnitt II der V zum Gesetz über die Abgeltung ökologischer Leistungen
+vom 9. Dezember 2014, nGS 2015-042.
 
 141.41
 Anhang
@@ -2929,87 +3035,45 @@ Leiterin oder
 Leiter des Amtes
 für Mittelschulen
 
-BLD.A.07
+BLD.A.07 2
 
-Bildungsdepartement
+…
 
-Genehmigung
-des Stellenplans
-der anerkannten
-Sonderschulen
-(Bewilligung
-des Pensenpools)
+…
 
-Art. 11 und 14
-des Gesetzes über
-Kantonsbeiträge
-an private
-Sonderschulen
+…
 
-Leiterin oder
-Leiter der Abteilung Sonderpädagogik
-des Amtes für
-Volksschule
+…
 
-BLD.A.08
+BLD.A.08 3
 
-Bildungsdepartement
+…
 
-Erneuerung
-der Anerkennung
-von Sonderschulen
+…
 
-Art. 14 der
-Sonderschulverordnung
+…
 
-Leiterin oder
-Leiter der Abteilung Sonderpädagogik
-des Amtes für
-Volksschule
+…
 
-BLD.A.09
+BLD.A.09 4
 
-Bildungsdepartement
+…
 
-Kostengutsprache
-vor dem Eintritt
-in eine ausserkantonale Sonderschule
+…
 
-Art. 21bis des
-Gesetzes über
-Kantonsbeiträge
-an private Sonderschulen in Verbindung mit Art. 37
-der Sonderschulverordnung
+…
 
-Leiterin oder
-Leiter des Amtes
-für Volksschule
+…
 
-BLD.A.10
+BLD.A.10 5
 
-Bildungsdepartement
+…
 
-Verfügung der
-Beitragsberechtigung vor Beginn
-der Sonderschulung
-im Einzelfall
+…
 
-Art. 37bis der
-Sonderschulverordnung
+…
 
-Leiterin oder
-Leiter des Amtes
-für Volksschule
-
-141.41
-Angelegenheit
-Umschreibung
-
-Grundlage
-
-Ermächtigte
-Mitarbeiterinnen
-und Mitarbeiter
+…
 
 BLD.A.11
 
@@ -3049,6 +3113,30 @@ Leiterin oder
 Leiter des Amtes
 für Mittelschulen
 
+2	Aufgehoben durch II. Abschnitt 2. der Verordnung über die Anerkennung und Finanzierung
+von privaten Sonderschulen (Sonderschulverordnung) vom 3. Februar 2015, nGS 2015-020.
+3	Aufgehoben durch II. Abschnitt 2. der Verordnung über die Anerkennung und Finanzierung
+von privaten Sonderschulen (Sonderschulverordnung) vom 3. Februar 2015, nGS 2015-020.
+4	Aufgehoben durch II. Abschnitt 2. der Verordnung über die Anerkennung und Finanzierung
+von privaten Sonderschulen (Sonderschulverordnung) vom 3. Februar 2015, nGS 2015-020.
+5	Aufgehoben durch II. Abschnitt 2. der Verordnung über die Anerkennung und Finanzierung
+von privaten Sonderschulen (Sonderschulverordnung) vom 3. Februar 2015, nGS 2015-020.
+
+141.41
+Angelegenheit
+Nr.
+
+Zuständige
+Dienststelle
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
+Umschreibung
+
+Grundlage
+
 BLD.A.13
 
 Bildungsdepartement
@@ -3066,6 +3154,62 @@ Leiterin oder
 Leiter des Amtes
 für Berufsbildung
 
+BLD.A.14 6
+
+Bildungsdepartement
+
+Verfügung der
+heilpädagogischen
+Frühförderung vor
+der Schulpflicht
+
+Art. 36 Abs. 1 Bst. b
+des Volksschul­
+gesetzes
+
+Sachbearbeiterin
+oder Sachbearbeiter der Abteilung
+Sonderpädagogik
+des Amtes für
+Volksschule
+
+BLD.A.15 7
+
+Bildungsdepartement
+
+Verfügung von
+behinderungsspezifischer Beratung
+und Unterstützung
+
+Art. 36 Abs. 1 Bst. b
+des Volksschul­
+gesetzes
+
+Sachbearbeiterin
+oder Sachbearbeiter der Abteilung
+Sonderpädagogik
+des Amtes für
+Volksschule
+
+BLD.A.16 8
+
+Bildungsdepartement
+
+Verfügung der
+fortgesetzten
+Sonderschulung
+nach der Schulpflicht
+
+Art. 36 Abs. 1 Bst. b
+des Volksschul­
+gesetzes
+
+Leiterin oder Leiter
+der Abteilung
+Sonderpädagogik
+des Amtes für
+Volksschule
+
 BLD.B.01.01 Stipendienabteilung
 
 Zusprache von
@@ -3078,10 +3222,12 @@ der Stipendienverordnung
 Sachbearbeiterin
 oder Sachbearbeiter der Stipendienabteilung
 
-Nr.
-
-Zuständige
-Dienststelle
+6	Eingefügt durch II. Abschnitt 2. der Verordnung über die Anerkennung und Finanzierung
+von privaten Sonderschulen (Sonderschulverordnung) vom 3. Februar 2015, nGS 2015-020.
+7	Eingefügt durch II. Abschnitt 2. der Verordnung über die Anerkennung und Finanzierung
+von privaten Sonderschulen (Sonderschulverordnung) vom 3. Februar 2015, nGS 2015-020.
+8	Eingefügt durch II. Abschnitt 2. der Verordnung über die Anerkennung und Finanzierung
+von privaten Sonderschulen (Sonderschulverordnung) vom 3. Februar 2015, nGS 2015-020.
 
 141.41
 Anhang
@@ -3141,147 +3287,76 @@ gegen Urteile
 Leiterin oder
 Leiter des Rechtsdienstes
 
-FD.A.03
+FD.A.03 2
 
-Finanzdepartement
+…
 
-Erteilung der
-Zustimmung zur
-Vergütung von
-Überzeit, die von
-Mitarbeiterinnen
-oder Mitarbeitern
-in den Besoldungsklassen 23 und höher
-oder von Hauswarten geleistet worden
-ist
+…
 
-Art. 70 Bst. b in
-Verbindung mit
-Art. 24 Abs. 2 der
-Verordnung über
-den Staatsdienst
+…
 
-Leiterin oder
-Leiter des Personalamtes
+…
 
-FD.A.04
+FD.A.04 3
 
-Finanzdepartement
+…
 
-Verbleib in der
-Versicherungskasse
-für das Staatspersonal beim
-Übertritt in eine
-andere öffentliche
-oder gemeinnützige
-Institution sowie
-Verlängerung
-des Anspruchs auf
-eine Waisenrente
+…
 
-Art. 23 Abs. 2
-und Art. 48 Abs. 3
-der Verordnung
-über die Versicherungskasse für das
-Staatspersonal
+…
 
-Leiterin oder
-Leiter des Personalamtes
+…
+
+FD.A.05 4
+
+…
+
+…
+
+…
+
+…
+
+FD.A.06 5
+
+…
+
+…
+
+…
+
+…
+
+FD.A.07 6
+
+…
+
+…
+
+…
+
+…
 
 1
+2
+3
+4
+5
+6
 
 sGS 140.1.
+Aufgehoben durch IV. Nachtrag vom 27. Januar 2015, nGS 2015-019.
+Aufgehoben durch IV. Nachtrag vom 27. Januar 2015, nGS 2015-019.
+Aufgehoben durch IV. Nachtrag vom 27. Januar 2015, nGS 2015-019.
+Aufgehoben durch IV. Nachtrag vom 27. Januar 2015, nGS 2015-019.
+Aufgehoben durch IV. Nachtrag vom 27. Januar 2015, nGS 2015-019.
 
 141.41
 Angelegenheit
-Nr.
-
 Zuständige
 Dienststelle
 
-Umschreibung
-
-Grundlage
-
-Ermächtigte
-Mitarbeiterinnen
-und Mitarbeiter
-
-FD.A.05
-
-Finanzdepartement
-
-Abschluss von
-Verträgen über den
-Kauf und Verkauf von
-Grundstücken, Begründung beschränkter
-dinglicher Rechte
-(insbesondere Abschluss von Grunddienstbarkeits- und
-Grundlastverträgen)
-sowie Vollzug der
-Grundbuchgeschäfte
-im Bereich des
-Sondervermögens
-(Pensionskassen und
-Gebäudeversicherungsanstalt)
-
-Leiterin oder
-Leiter des Amtes
-für Vermögensverwaltung und
-Leiterin oder Leiter
-der Abteilung
-Liegenschaften
-
-FD.A.06
-
-Finanzdepartement
-
-Einreichung von
-Baugesuchen,
-Gestaltungs- und
-Überbauungsplänen
-sowie Ergreifen
-von Rechtsmitteln
-im Bereich des
-Sondervermögens
-(Pensionskassen
-und Gebäudeversicherungsanstalt)
-
-Leiterin oder
-Leiter des Amtes
-für Vermögensverwaltung und
-Leiterin oder Leiter
-der Abteilung
-Liegenschaften
-
-FD.A.07
-
-Finanzdepartement
-
-Zuschlag und
-Widerruf sowie
-Befugnisse nach
-Art. 5 dieses Erlasses im Bereich des
-Sondervermögens
-(Pensionskassen
-und Gebäudeversicherungsanstalt)
-
-Öffentliches
-Beschaffungswesen
-
-Leiterin oder
-Leiter des Amtes
-für Vermögensverwaltung und
-Leiterin oder Leiter
-der Abteilung
-Liegenschaften
-
-141.41
-Angelegenheit
 Nr.
-
-Zuständige
-Dienststelle
 
 Ermächtigte
 Mitarbeiterinnen
@@ -3291,7 +3366,7 @@ Umschreibung
 
 Grundlage
 
-FD.A.08
+FD.A.08 7
 
 Finanzdepartement
 
@@ -3306,50 +3381,6 @@ Art. 36 Abs. 2
 Ziff. 2 der
 Finanzhaushaltsverordnung
 
-FD.B.01.01
-
-Amt für
-Vermögensverwaltung
-
-Begründung,
-Änderung und
-Löschung von
-Grundpfandrechten
-im Bereich der
-Sondervermögen
-
-Leiterin oder
-Leiter des Amtes
-für Vermögensverwaltung, Stellvertreterin oder
-Stellvertreter der
-Amtsleiterin oder
-des Amtsleiters,
-Leiterin oder Leiter
-der Abteilung
-Liegenschaften
-oder Stellvertreterin oder Stellver­
-treter der Leiterin
-oder des Leiters
-der Abteilung
-Liegenschaften
-
-FD.B.01.02
-
-Amt für
-Vermögensverwaltung
-
-Abschluss und
-Kündigung der
-Geschäftsmietverträge
-
-Leiterin oder Leiter
-der Abteilung
-Liegenschaften
-oder Stellvertreterin oder Stellvertreter der Leiterin
-oder des Leiters
-der Abteilung
-Liegenschaften
-
 Leiterin oder
 Leiter des Amtes
 für Finanzdienstleistungen,
@@ -3358,83 +3389,110 @@ oder Stellvertreter
 der Leiterin
 oder des Leiters
 des Amtes für
-Finanzdienstleistungen, volkswirtschaftliche Mitarbeiterin oder volkswirtschaftlicher
-Mitarbeiter des
-Amtes für Finanzdienstleistungen;
-jeweils kollektiv
-zu zweien
+Finanzdienstleistungen, Mitarbei­te­
+rin oder Mitarbeiter des Amtes für
+Finanzdienstleistungen; jeweils
+kollektiv zu zweien
+
+FD.B.01.018
+
+Amt für
+Finanzdienstleistungen
+
+Begründung,
+Änderung und
+Löschung von
+Grundpfandrechten
+im Bereich der
+Sondervermögen
+
+Art. 35 Abs. 3
+Ziff. 1 der
+Finanzhaushaltsverordnung
+
+Leiterin oder Leiter
+des Amtes für
+Finanzdienstleistungen, Stellvertreterin oder
+Stellvertreter der
+Leiterin oder des
+Leiters des Amtes
+für Finanzdienstleistungen
+
+FD.B.01.02 9
+
+…
+
+…
+
+…
+
+…
+
+FD.B.01.03 10
+
+…
+
+…
+
+…
+
+…
+
+FD.B.01.04 11
+
+…
+
+…
+
+…
+
+…
+
+FD.B.01.05 12
+
+…
+
+…
+
+…
+
+…
+
+FD.B.01.06 13 …
+
+…
+
+…
+
+…
+
+7
+8
+9
+10
+11
+12
+13
+
+Geändert durch IV. Nachtrag vom 27. Januar 2015, nGS 2015-019.
+Geändert durch IV. Nachtrag vom 27. Januar 2015, nGS 2015-019.
+Aufgehoben durch IV. Nachtrag vom 27. Januar 2015, nGS 2015-019.
+Aufgehoben durch IV. Nachtrag vom 27. Januar 2015, nGS 2015-019.
+Aufgehoben durch IV. Nachtrag vom 27. Januar 2015, nGS 2015-019.
+Aufgehoben durch IV. Nachtrag vom 27. Januar 2015, nGS 2015-019.
+Aufgehoben durch IV. Nachtrag vom 27. Januar 2015, nGS 2015-019.
 
 141.41
 Angelegenheit
-Nr.
-
-Zuständige
-Dienststelle
-
-Umschreibung
-
-Grundlage
 
 Ermächtigte
 Mitarbeiterinnen
 und Mitarbeiter
 
-FD.B.01.03
+Nr.
 
-Amt für
-Vermögensverwaltung
-
-Abschluss und
-Kündigung der
-Wohnmietverträge
-sowie rechtsgeschäftlicher Verkehr
-mit den Mietern
-
-Mitarbeiterin
-oder Mitarbeiter
-der Abteilung
-Liegenschaften
-
-FD.B.01.04
-
-Amt für
-Vermögensverwaltung
-
-Vertretung in
-Schlichtungsverhandlungen
-
-Mitarbeiterin
-oder Mitarbeiter
-der Abteilung
-Liegenschaften
-
-FD.B.01.05
-
-Amt für
-Vermögensverwaltung
-
-Erhebung von
-Einsprachen und
-Rekursen in Bauund Strassensachen
-
-Mitarbeiterin
-oder Mitarbeiter
-der Abteilung
-Liegenschaften
-
-FD.B.01.06
-
-Amt für
-Vermögensverwaltung
-
-Verkehr mit Unternehmern und Handwerkern (Baukontrolle, Abnahme,
-Wahrnehmung der
-Mängelrechte usw.)
-
-Mitarbeiterin
-oder Mitarbeiter
-der Abteilung
-Liegenschaften
+Zuständige
+Dienststelle
 
 FD.B.02.01
 
@@ -3464,14 +3522,6 @@ Verfügungen über
 Steuerrechnungen,
 Steuerrückerstattungen und Zinsen
 
-Hauptabteilungsleiterin oder
-Hauptabteilungsleiter, Abteilungsleiterin oder
-Abteilungsleiter, Steuer­
-kommissärin oder
-Steuerkommissär,
-Fachfrau oder
-Fachmann
-
 Art. 210 ff. des
 Steuergesetzes;
 Art. 160 ff. des
@@ -3479,21 +3529,13 @@ Bundesgesetzes
 über die direkte
 Bundessteuer
 
-141.41
-Angelegenheit
-
-Ermächtigte
-Mitarbeiterinnen
-und Mitarbeiter
-
-Nr.
-
-Zuständige
-Dienststelle
-
-Umschreibung
-
-Grundlage
+Hauptabteilungsleiterin oder
+Hauptabteilungsleiter, Abteilungsleiterin oder
+Abteilungsleiter, Steuer­
+kommissärin oder
+Steuerkommissär,
+Fachfrau oder
+Fachmann
 
 FD.B.02.03
 
@@ -3531,6 +3573,26 @@ Steuergesetzes
 Hauptabteilungsleiterin oder
 Hauptabteilungsleiter, Steuerkommissärin oder
 Steuerkommissär
+
+Umschreibung
+
+Grundlage
+
+141.41
+Angelegenheit
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
+Nr.
+
+Zuständige
+Dienststelle
+
+Umschreibung
+
+Grundlage
 
 FD.B.02.05
 
@@ -3591,22 +3653,6 @@ Mitarbeiterin oder
 Mitarbeiter der
 Rechtsabteilung
 
-141.41
-Angelegenheit
-
-Ermächtigte
-Mitarbeiterinnen
-und Mitarbeiter
-
-Nr.
-
-Zuständige
-Dienststelle
-
-Umschreibung
-
-Grundlage
-
 FD.B.02.08
 
 Steueramt
@@ -3660,6 +3706,22 @@ Mitarbeiterin oder
 Mitarbeiter der
 Rechtsabteilung
 
+141.41
+Angelegenheit
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
+Nr.
+
+Zuständige
+Dienststelle
+
+Umschreibung
+
+Grundlage
+
 FD.B.02.11
 
 Steueramt
@@ -3702,22 +3764,6 @@ Steuerkommissär,
 Mitarbeiterin oder
 Mitarbeiter der
 Rechtsabteilung
-
-141.41
-Angelegenheit
-
-Ermächtigte
-Mitarbeiterinnen
-und Mitarbeiter
-
-Nr.
-
-Zuständige
-Dienststelle
-
-Umschreibung
-
-Grundlage
 
 FD.B.02.13
 
@@ -3765,6 +3811,22 @@ Mitarbeiterin oder
 Mitarbeiter der
 Rechtsabteilung
 
+141.41
+Angelegenheit
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
+Nr.
+
+Zuständige
+Dienststelle
+
+Umschreibung
+
+Grundlage
+
 FD.B.02.15
 
 Steueramt
@@ -3810,22 +3872,6 @@ Sachbearbeiterin
 oder Sachbearbeiter
 Stundung und
 Erlass
-
-141.41
-Angelegenheit
-
-Ermächtigte
-Mitarbeiterinnen
-und Mitarbeiter
-
-Nr.
-
-Zuständige
-Dienststelle
-
-Umschreibung
-
-Grundlage
 
 FD.B.02.17
 
@@ -3873,6 +3919,22 @@ und Fachfrau oder
 Fachmann für
 Verfahrensbussen
 
+141.41
+Angelegenheit
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
+Nr.
+
+Zuständige
+Dienststelle
+
+Umschreibung
+
+Grundlage
+
 FD.B.02.19
 
 Steueramt
@@ -3919,22 +3981,6 @@ und Fachfrau oder
 Fachmann für
 Quellensteuern
 
-141.41
-Angelegenheit
-
-Ermächtigte
-Mitarbeiterinnen
-und Mitarbeiter
-
-Nr.
-
-Zuständige
-Dienststelle
-
-Umschreibung
-
-Grundlage
-
 FD.B.02.21
 
 Steueramt
@@ -3976,6 +4022,22 @@ Schenkungs­
 steuern, Fachfrau
 oder Fachmann für
 Inventarisationen
+
+141.41
+Angelegenheit
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
+Nr.
+
+Zuständige
+Dienststelle
+
+Umschreibung
+
+Grundlage
 
 FD.B.02.23
 
@@ -4024,21 +4086,10 @@ oder Bereichsleiter
 technischer
 Brandschutz
 
-141.41
-Angelegenheit
-Nr.
-
 FD.B.03.02
-
-Zuständige
-Dienststelle
 
 Amt für
 Feuerschutz
-
-Umschreibung
-
-Grundlage
 
 Aufforderung zur
 Mängelbehebung
@@ -4049,10 +4100,6 @@ Bewilligungen
 Art. 21 der Vollzugsverordnung
 zum Gesetz über
 den Feuerschutz
-
-Ermächtigte
-Mitarbeiterinnen
-und Mitarbeiter
 
 Leiterin oder
 Leiter der Abteilung Brandschutz
