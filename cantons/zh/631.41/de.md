@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "631.41"
 title: "Verordnung über die Quellensteuer für ausländische Arbeitnehmer"
 lang: "de"
-version: "2010-08-01"
-source: "https://zh.odat.ch/cc/631.41-070.html"
+version: "2015-01-01"
+source: "https://zh.odat.ch/cc/631.41-087.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22955"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -203,9 +203,9 @@ Hat der Schuldner der steuerbaren Leistung den Steuerabzug nicht oder ungenügen
 
 ###### § 31 IX. Bezugsprovision
 
-<sup>1</sup> Der Schuldner der steuerbaren Leistung erhält für seine Mitwirkung eine Bezugsprovision von 4% des abgelieferten Steuerbetrags.
+<sup>1</sup> Der Schuldner der steuerbaren Leistung erhält für seine Mitwirkung eine Bezugsprovision von 3% des abgelieferten Steuerbetrages.[^6]
 
-<sup>2</sup> Verletzt der Schuldner der steuerbaren Leistung seine Verfahrenspflichten, kann das kantonale Steueramt die Bezugsprovision herabsetzen. Muss mangels Einreichung einer Abrechnung vom kantonalen Steueramt eine Schätzung vorgenommen oder muss gemäss § 29 eine Nachforderung verfügt werden, entfällt die Bezugsprovision.[^6]
+<sup>2</sup> Verletzt der Schuldner der steuerbaren Leistung seine Verfahrenspflichten, kann das kantonale Steueramt die Bezugsprovision herabsetzen. Muss mangels Einreichung einer Abrechnung vom kantonalen Steueramt eine Schätzung vorgenommen oder muss gemäss § 29 eine Nachforderung verfügt werden, entfällt die Bezugsprovision.[^7]
 
 # G. Steuerbezug
 
@@ -217,13 +217,13 @@ Die Vorschriften des Steuergesetzes und der entsprechenden Ausführungsbestimmun
 
 Die Quellensteuern werden durch das kantonale Steueramt bezogen.
 
-###### § 34[^6] III. Fälligkeit und Zahlungsfrist
+###### § 34[^7] III. Fälligkeit und Zahlungsfrist
 
 <sup>1</sup> Der Steuerbetrag wird mit Ablauf der Abrechnungsfrist (§ 13 Abs. 1 lit. d) fällig.
 
 <sup>2</sup> Die Zahlungsfrist beträgt 30 Tage nach Rechnungsstellung.
 
-###### § 35[^6] IV. Zinsen
+###### § 35[^7] IV. Zinsen
 
 <sup>1</sup> Für verspätet abgerechnete Quellensteuern werden Ausgleichszinsen belastet.
 
@@ -231,7 +231,7 @@ Die Quellensteuern werden durch das kantonale Steueramt bezogen.
 
 # H. Aufteilung des Steuerertrags
 
-###### § 36[^6] I. Aufteilung zwischen Bund, Kanton und Gemeinde
+###### § 36[^7] I. Aufteilung zwischen Bund, Kanton und Gemeinde
 
 <sup>1</sup> Vom Bruttobetrag der aufgrund dieser Verordnung erhobenen Quellensteuern werden vorweg die Anteile für die direkte Bundessteuer sowie für die Personalsteuer ausgeschieden.
 
@@ -259,7 +259,7 @@ Der Besteuerung nach den Vorschriften dieser Verordnung sind alle nach dem 31. D
 
 ###### § 41 II. Nachträgliche Veranlagung
 
-Steuerpflichtige, die 1994 der nachträglichen Veranlagung unterlagen, werden bis Ende 1995 im nachträglichen Verfahren veranlagt, auch wenn die durch die Finanzdirekton ab 1. Januar 1995 festgelegte Limite unterschritten wird.
+Steuerpflichtige, die 1994 der nachträglichen Veranlagung unterlagen, werden bis Ende 1995 im nachträglichen Verfahren veranlagt, auch wenn die durch die Finanzdirektion ab 1. Januar 1995 festgelegte Limite unterschritten wird.
 
 ###### § 42 III. Inkrafttreten
 
@@ -270,4 +270,5 @@ Die Verordnung tritt nach Genehmigung durch den Kantonsrat am 1. Januar 1995 in 
 [^3]: Fassung gemäss RRB vom 3. Juni 1998 (OS 54, 617). In Kraft seit 1. Januar 1999.
 [^4]: LS 631.1.
 [^5]: LS 631.11.
-[^6]: Fassung gemäss RRB vom 30. Juni 2010 (OS 65, 466; ABl 2010, 1481). In Kraft seit 1. August 2010.
+[^6]: Fassung gemäss RRB vom 2. Juli 2014 (OS 69, 335; ABl 2014-07-11). In Kraft seit 1. Januar 2015.
+[^7]: Fassung gemäss RRB vom 30. Juni 2010 (OS 65, 466; ABl 2010, 1481). In Kraft seit 1. August 2010.
